@@ -539,8 +539,10 @@ export function handleOmniSearchInput(val) {
         }).join('');
 
         const tablicaQuickLink = `
-            <div style="padding:10px 14px; margin-top:4px; border-top:1px solid rgba(255,255,255,0.08); display:flex; justify-content:space-between; align-items:center; font-size:0.80rem;">
-                <span style="color:#94a3b8;">Szukasz wpisów lub świadectw?</span>
+            <div style="padding:10px 14px; margin-top:4px; border-top:1px solid rgba(255,255,255,0.08); display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; font-size:0.80rem;">
+                <a href="/wyszukiwarka?q=${encodeURIComponent(queryRaw)}" onclick="if(window.CCSearchCore){event.preventDefault();window.CCSearchCore.open('${escapeHtml(queryRaw).replace(/'/g, '')}');}" style="color:#C4A35A; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:5px;">
+                    <i class="fa-solid fa-globe"></i> Szukaj w całym CC (@w) ➔
+                </a>
                 <a href="lumina-tablica.html?q=${encodeURIComponent(queryRaw)}" style="color:#facc15; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:5px;">
                     <i class="fa-solid fa-magnifying-glass"></i> Otwórz Tablicę (${matches.length} trafień) ➔
                 </a>
@@ -593,10 +595,37 @@ function escapeHtml(text) {
         .replace(/'/g, '&#039;');
 }
 
-// Expose globally
+// Expose globally & register as canonical domain adapter in CCSearchCore (Etap 02)
 if (typeof window !== 'undefined') {
     window.handleOmniSearchInput = handleOmniSearchInput;
     window.executeOmniSearch = executeOmniSearch;
     window.getAllSearchableProfiles = getAllSearchableProfiles;
     window.normalizeSearchString = normalizeSearchString;
+    if (window.CCSearchCore && typeof window.CCSearchCore.registerAdapter === 'function') {
+        window.CCSearchCore.registerAdapter('lumina-profiles', {
+            category: 'community',
+            search(normQ) {
+                return getAllSearchableProfiles()
+                    .filter(p => {
+                        const hay = normalizeSearchString([
+                            p.name, p.handle, p.city, p.job, p.bio,
+                            Array.isArray(p.aliases) ? p.aliases.join(' ') : '',
+                            Array.isArray(p.tags) ? p.tags.join(' ') : ''
+                        ].join(' '));
+                        return hay.includes(normQ);
+                    })
+                    .map(p => ({
+                        id: 'profile:' + (p.slug || p.id),
+                        slug: p.slug || p.id,
+                        title: p.name,
+                        description: p.job || p.bio || p.city || 'Profil LUMINA',
+                        category: 'community',
+                        url: window.CCSearchCore.canonicalizeUrl(p.url, p),
+                        tags: p.tags || [],
+                        aliases: p.aliases || [],
+                        visibility: 'public'
+                    }));
+            }
+        });
+    }
 }

@@ -87,6 +87,19 @@
     // The 40DM embed is routed by LumiLiveRooms and keeps its room through auth changes.
     if (dedicatedPrayerRoom) return;
     request = next;
+    // Etap 04: Dedykowana ścieżka dla prawdziwego AI dla Jezusa (oddzielona od deterministycznego CCAssistant)
+    if (next.tab === 'ai' || next.aiDlaJezusa === true) {
+      if (window.CCAiEverywhere && typeof window.CCAiEverywhere.startContextAction === 'function') {
+        const aiRes = window.CCAiEverywhere.startContextAction(next.context || null, {
+          mode: next.mode || 'cc_auto',
+          conversationId: next.conversationId || null
+        });
+        if (aiRes && aiRes.ok) {
+          window.dispatchEvent(new window.CustomEvent('cc-messenger-ai-open', { detail: aiRes }));
+          return;
+        }
+      }
+    }
     const isAssistantReq =
       next.tab === 'assistant' ||
       next.partner === 'cc-assistant' ||
@@ -172,6 +185,19 @@
   }
   function open(next = {}) {
     request = { tab: 'public', ...next };
+    // Etap 04: Dedykowana ścieżka dla prawdziwego AI dla Jezusa (oddzielona od deterministycznego CCAssistant)
+    if (next.tab === 'ai' || next.aiDlaJezusa === true) {
+      if (window.CCAiEverywhere && typeof window.CCAiEverywhere.startContextAction === 'function') {
+        const aiRes = window.CCAiEverywhere.startContextAction(next.context || null, {
+          mode: next.mode || 'cc_auto',
+          conversationId: next.conversationId || null
+        });
+        if (aiRes && aiRes.ok) {
+          window.dispatchEvent(new window.CustomEvent('cc-messenger-ai-open', { detail: aiRes }));
+          return;
+        }
+      }
+    }
     const isAssistantReq =
       request.tab === 'assistant' ||
       request.partner === 'cc-assistant' ||

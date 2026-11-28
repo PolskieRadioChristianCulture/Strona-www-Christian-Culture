@@ -15,6 +15,7 @@ import { handleAnalyticsMissionControlApi } from './services/cc-analytics-mc/ana
 import { handleKazaniaApi } from './services/kazania/kazania-service.js';
 import { handleMojKosciolApi } from './services/moj-kosciol/moj-kosciol-service.js';
 import { handleAppRegistryRequest } from './services/cc-one/app-registry.js';
+import { handleKnowledgeGraphApi } from './services/cc-one/knowledge-graph-service.js';
 import { handleIdentityMe, handleProEntitlementApi } from './services/cc-one/identity-pro-service.js';
 
 const BLOCKED_PREFIXES = [
@@ -1957,6 +1958,9 @@ export default {
     if (url.pathname === '/api/cc-one/registry') {
       return handleAppRegistryRequest(request);
     }
+    if (url.pathname === '/api/cc-one/knowledge-graph') {
+      return handleKnowledgeGraphApi(request);
+    }
     if (url.pathname === '/api/cc-support/entitlement' || url.pathname === '/api/cc-support/entitlement/start-trial') {
       return handleProEntitlementApi(request, env, { verifyToken: (tok) => verifyFirebaseIdToken(tok) });
     }
@@ -2011,7 +2015,10 @@ export default {
       });
     }
     if (url.pathname.startsWith('/api/ai-dla-jezusa/v1')) {
-      return handleAiDlaJezusaApi(request, env, { verifyToken: (tok) => verifyAiOwnerToken(tok, env) });
+      return handleAiDlaJezusaApi(request, env, {
+        verifyToken: (tok) => verifyAiOwnerToken(tok, env),
+        verifyUserToken: (tok) => verifyFirebaseIdToken(tok)
+      });
     }
     if (url.pathname.startsWith('/api/newsletter')) {
       return handleNewsletterApiRequest(request, env, (tok) => verifyFirebaseIdToken(tok));

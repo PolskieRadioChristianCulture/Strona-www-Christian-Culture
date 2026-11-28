@@ -36,6 +36,7 @@ import {
   ccBibleGospelSynopsis
 } from './scholar-tools.js';
 import { handleAiChatRequest, handleAiTranscribeRequest } from './chat-service.js';
+import { handleAiConversationsApi } from './conversation-sync-service.js';
 import { handleOwnerSessionRequest, handleOwnerActionRequest } from './owner-workspace.js';
 import { handleAiFeedbackPost, handleOwnerFeedbackGet } from './feedback-service.js';
 import { readLimitedText } from './cost-guard.js';
@@ -78,6 +79,7 @@ export async function handleAiDlaJezusaApi(request, env = {}, deps = {}) {
 
   const privateApi = [
     '/chat',
+    '/conversations',
     '/transcribe',
     '/feedback',
     '/owner/session',
@@ -91,7 +93,7 @@ export async function handleAiDlaJezusaApi(request, env = {}, deps = {}) {
     '/canva/oauth/disconnect',
     '/tts/session',
     '/tts/synthesize'
-  ].some(suffix => path === '/api/ai-dla-jezusa/v1' + suffix);
+  ].some(suffix => path === '/api/ai-dla-jezusa/v1' + suffix || (suffix === '/conversations' && path.startsWith('/api/ai-dla-jezusa/v1/conversations/')));
   if (privateApi && request.headers.has('Origin') &&
       request.headers.get('Origin') !== url.origin) {
     return Response.json({ ok: false, error: 'origin_not_allowed' }, { status: 403, headers: { 'Cache-Control': 'no-store' } });
@@ -321,6 +323,12 @@ export async function handleAiDlaJezusaApi(request, env = {}, deps = {}) {
   // 0b. Rozmowy konwersacyjne + RAG + Transkrypcja mowy:
   if (path === '/api/ai-dla-jezusa/v1/chat') {
     return handleAiChatRequest(request, env, deps);
+  }
+  if (path === '/api/ai-dla-jezusa/v1/conversations' || path.startsWith('/api/ai-dla-jezusa/v1/conversations/')) {
+    return handleAiConversationsApi(request, env, {
+      ...deps,
+      verifyToken: deps.verifyUserToken || deps.verifyToken
+    });
   }
   if (path === '/api/ai-dla-jezusa/v1/transcribe') {
     return handleAiTranscribeRequest(request, env, deps);

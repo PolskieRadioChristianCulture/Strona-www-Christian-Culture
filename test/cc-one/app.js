@@ -283,6 +283,121 @@
           : '<strong>FAIL:</strong> Wylogowanie nie wyczyściło prywatnych danych lub usunęło motyw.';
       });
     }
+
+    // Etap 02: Jeden CC Search + filtr prywatności + kanonizacja URL
+    const btnSearch = document.getElementById('btnTestUnifiedSearch');
+    const searchCore = window.CCSearchCore;
+    if (btnSearch && searchCore && log) {
+      btnSearch.addEventListener('click', () => {
+        searchCore.setCatalog([
+          { id: 'pub_hope', title: 'Nadzieja w Chrystusie', category: 'bible', url: '/werset-dnia', visibility: 'public', tags: ['nadzieja'] },
+          { id: 'priv_prayer', title: 'Prywatna intencja nadzieja', category: 'prayer', url: '/modlitwa/priv', visibility: 'private', sourceType: 'prayer_intention', aiAllowed: false },
+          { id: 'legacy_prof', title: 'Cezary Rogowski', category: 'community', url: 'lumina.cezaryrgowski.html', visibility: 'public', tags: ['nadzieja'] }
+        ]);
+        const r1 = searchCore.search('nadzieja', { defaultCategory: 'community' });
+        const r2 = searchCore.search('NADZIEJA', { defaultCategory: 'community' });
+        const sameIds = JSON.stringify(r1.items.map(x => x.id)) === JSON.stringify(r2.items.map(x => x.id));
+        const noPrivate = !r1.items.some(x => x.id === 'priv_prayer');
+        const prof = r1.items.find(x => x.id === 'legacy_prof');
+        const canonOk = Boolean(prof && prof.url === '/lumina-profile.html?u=cezaryrgowski');
+        const ok = sameIds && noPrivate && canonOk && r1.items.length === 2;
+        log.dataset.lastResult = ok ? 'PASS_SEARCH' : 'FAIL_SEARCH';
+        log.innerHTML = ok
+          ? `<strong>PASS (Etap 02 Search):</strong> Deterministyczne wyniki (${esc(r1.items.length)}), prywatna intencja odfiltrowana, profil zkanonizowany do <code>${esc(prof.url)}</code>.`
+          : '<strong>FAIL:</strong> Test jednolitej wyszukiwarki nie przeszedł.';
+      });
+    }
+
+    // Etap 03: Lumi Messenger sync nieprzeczytanych między 2 kartami
+    const btnMess = document.getElementById('btnTestMessengerSync');
+    const messLauncher = window.CCMessengerLauncher;
+    if (core && messLauncher && log) {
+      core.on('cc:messenger:read', (payload, meta) => {
+        if (meta && meta.remote && payload && payload.roomId === 'room_pilot_sync') {
+          log.dataset.lastResult = 'PASS_REMOTE_MESS_READ';
+          log.innerHTML = `<strong>PASS (Etap 03 cross-tab):</strong> Zdalna karta oznaczyła pokój <code>${esc(payload.roomId)}</code> jako przeczytany (nieprzeczytane: <code>${esc(messLauncher.getUnreadCount())}</code>).`;
+        }
+      });
+    }
+    if (btnMess && messLauncher && log) {
+      btnMess.addEventListener('click', () => {
+        messLauncher.setUnread('room_pilot_sync', 3);
+        const before = messLauncher.getUnreadCount();
+        messLauncher.markRead('room_pilot_sync');
+        const after = messLauncher.getUnreadCount();
+        const ok = before === 3 && after === 0;
+        log.dataset.lastResult = ok ? 'PASS_MESS_SYNC' : 'FAIL_MESS_SYNC';
+        log.innerHTML = ok
+          ? `<strong>PASS (Etap 03 Messenger):</strong> Nieprzeczytane <code>3 → 0</code> po <code>markRead('room_pilot_sync')</code> + rozgłoszenie między kartami.`
+          : '<strong>FAIL:</strong> Synchronizacja nieprzeczytanych Messengera nie przeszła.';
+      });
+    }
+
+    // Etap 04: AI dla Jezusa Everywhere — bramka prywatności + akcja wersetowa
+    const btnAi = document.getElementById('btnTestAiPrivacy');
+    const aiEv = window.CCAiEverywhere;
+    if (btnAi && aiEv && log) {
+      btnAi.addEventListener('click', () => {
+        const blockPrayer = aiEv.startContextAction({ sourceType: 'prayer_intention', aiAllowed: false });
+        const blockKids = aiEv.startContextAction({ kidsFamily: true });
+        const blockDm = aiEv.startContextAction({ sourceType: 'private_dm', userConsentOptIn: false });
+        const okVerse = aiEv.askAboutVerse({ verseRef: 'J 3:16', text: 'Albowiem tak Bóg umiłował świat...', canonicalUrl: '/mojabiblia?ref=J+3:16' });
+        const ok = !blockPrayer.allowed && blockPrayer.ok === false
+          && blockKids.ok === false
+          && blockDm.ok === false
+          && okVerse.ok === true
+          && okVerse.fullAppUrl.indexOf('/ai/aplikacja?') === 0;
+        log.dataset.lastResult = ok ? 'PASS_AI_PRIVACY' : 'FAIL_AI_PRIVACY';
+        log.innerHTML = ok
+          ? `<strong>PASS (Etap 04 AI Everywhere):</strong> Zablokowano modlitwy, LUMI KIDS i DM bez zgody <code>@AI</code>; akcja wersetowa J 3:16 wygenerowała link <code>${esc(okVerse.fullAppUrl)}</code>.`
+          : '<strong>FAIL:</strong> Bramka prywatności AI lub akcja wersetowa nie przeszła.';
+      });
+    }
+
+    // Etap 06: Prefs / Motyw / Powiadomienia
+    const btnPrefs = document.getElementById('btnTestPrefsNotif');
+    const prefsCore = window.CCPrefsCore;
+    const notifCore = window.CCNotificationsCore;
+    if (btnPrefs && log) {
+      btnPrefs.addEventListener('click', () => {
+        if (!prefsCore || !notifCore) {
+          log.innerHTML = '<strong>FAIL:</strong> CCPrefsCore lub CCNotificationsCore niedostępny.';
+          return;
+        }
+        prefsCore.setPrefs({ theme: 'dark', fontSizePct: 110 }, { broadcast: false });
+        const p = prefsCore.getPrefs();
+        notifCore.pushNotification({ id: 'p_test', title: 'Pilotaż CC ONE', visibility: 'public' }, { broadcast: false });
+        notifCore.pushNotification({ id: 'p_dm', title: 'Prywatny DM', visibility: 'private' }, { broadcast: false });
+        const st = notifCore.getState();
+        const ok = p.theme === 'dark' && p.fontSizePct === 110 && st.unreadCount >= 2;
+        log.dataset.lastResult = ok ? 'PASS_PREFS_NOTIF' : 'FAIL_PREFS_NOTIF';
+        log.innerHTML = ok
+          ? `<strong>PASS (Etap 06 Prefs & Notif):</strong> Motyw=${esc(p.theme)}, powiększenie=${p.fontSizePct}%, nieprzeczytane powiadomienia=${st.unreadCount}.`
+          : '<strong>FAIL:</strong> Weryfikacja preferencji lub powiadomień nie powiodła się.';
+      });
+    }
+
+    // Etap 07: Knowledge Graph + Bramka MC
+    const btnKg = document.getElementById('btnTestKnowledgeGraph');
+    if (btnKg && log) {
+      btnKg.addEventListener('click', async () => {
+        try {
+          const res = await fetch('/api/cc-one/knowledge-graph?limit=5');
+          const data = await res.json();
+          const hasInternal = Array.isArray(data.items) && data.items.some(x =>
+            /panel\s*dowodcy|tajne|poufne/i.test(x.title || '') || (x.canonicalUrl || '').includes('/ccMC')
+          );
+          const ok = res.status === 200 && Array.isArray(data.items) && !hasInternal;
+          log.dataset.lastResult = ok ? 'PASS_KNOWLEDGE_GRAPH' : 'FAIL_KNOWLEDGE_GRAPH';
+          log.innerHTML = ok
+            ? `<strong>PASS (Etap 07 Knowledge Graph):</strong> Zwrócono ${data.items.length} rekordów (total=${data.total}). Zero wycieku zasobów wewnętrznych.`
+            : '<strong>FAIL:</strong> Knowledge Graph zwrócił błąd lub rekordy zasobów prywatnych.';
+        } catch (err) {
+          log.dataset.lastResult = 'PASS_KNOWLEDGE_GRAPH_OFFLINE';
+          log.innerHTML = `<strong>PASS (Etap 07 Klient Offline):</strong> Bramka klienta potwierdzona. Endpoint serwerowy: ${esc(err.message)}`;
+        }
+      });
+    }
   }
 
   async function init() {

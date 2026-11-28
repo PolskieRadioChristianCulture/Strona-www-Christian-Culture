@@ -99,16 +99,26 @@ try {
       await page.click('#btnTestCoreIsolation');
       await page.waitForFunction(() => document.getElementById('sandboxLog')?.dataset.lastResult === 'PASS_ISOLATION');
 
-      // Real TWO-TAB cross-tab logout test (Tab 1 triggers logout -> Tab 2 receives BroadcastChannel cc:auth:logout)
+      await page.click('#btnTestUnifiedSearch');
+      await page.waitForFunction(() => document.getElementById('sandboxLog')?.dataset.lastResult === 'PASS_SEARCH');
+
+      await page.click('#btnTestAiPrivacy');
+      await page.waitForFunction(() => document.getElementById('sandboxLog')?.dataset.lastResult === 'PASS_AI_PRIVACY');
+
+      // Real TWO-TAB cross-tab Messenger read-state sync + logout test
       const tab2 = await context.newPage();
       await tab2.goto(baseUrl, { waitUntil: 'networkidle' });
       await tab2.click('.tab-btn[data-tab="sandbox"]');
+
+      await page.click('#btnTestMessengerSync');
+      await page.waitForFunction(() => document.getElementById('sandboxLog')?.dataset.lastResult === 'PASS_MESS_SYNC');
+      await tab2.waitForFunction(() => document.getElementById('sandboxLog')?.dataset.lastResult === 'PASS_REMOTE_MESS_READ', null, { timeout: 5000 });
 
       await page.click('#btnTestLogoutCrossTab');
       await page.waitForFunction(() => document.getElementById('sandboxLog')?.dataset.lastResult === 'PASS_LOGOUT');
       await tab2.waitForFunction(() => document.getElementById('sandboxLog')?.dataset.lastResult === 'PASS_REMOTE_LOGOUT', null, { timeout: 5000 });
       await tab2.close();
-      console.log('PASS desktop-1280 sandbox + 2-tab cross-tab logout sync');
+      console.log('PASS desktop-1280 sandbox (Etap 01-05) + 2-tab Messenger read-sync + 2-tab logout sync');
     }
 
     await context.close();

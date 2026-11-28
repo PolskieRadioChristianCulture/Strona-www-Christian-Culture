@@ -11,7 +11,7 @@
 <body>
   <div class="pilot-banner" role="region" aria-label="Informacja o środowisku testowym">
     <span class="pilot-pill">ŚRODOWISKO TESTOWE · NOINDEX</span>
-    <span>CC ONE Pilotaż (Etap 00 + Etap 01 Shared Core + Etap 05 Serwerowy PRO/Identity) — izolowana gałąź, zero zmian na produkcji.</span>
+    <span>CC ONE Pilotaż (Etapy 00–07: Shared Core, Search, Messenger, AI Everywhere, Identity/PRO, Prefs/Notif, Knowledge Graph) — izolowana gałąź, zero zmian na produkcji.</span>
   </div>
 
   <header class="site-header">
@@ -58,7 +58,7 @@
         Lista odbiorowa (15)
       </button>
       <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="sandbox">
-        Sandbox Etap 01 &amp; 05
+        Sandbox Etapy 01–07
       </button>
     </nav>
 
@@ -144,13 +144,28 @@
       </p>
       <div class="controls-row">
         <button type="button" id="btnTestProTamper" class="btn-primary">
-          Test odporności PRO na fałszowanie localStorage
+          Etap 05: Test odporności PRO (localStorage)
         </button>
         <button type="button" id="btnTestCoreIsolation" class="btn-secondary">
-          Test izolacji awarii CCCore
+          Etap 01: Izolacja awarii CCCore
         </button>
         <button type="button" id="btnTestLogoutCrossTab" class="btn-secondary">
-          Test wylogowania między kartami
+          Etap 05: Wylogowanie 2 karty
+        </button>
+        <button type="button" id="btnTestUnifiedSearch" class="btn-secondary">
+          Etap 02: Jeden CC Search + Prywatność
+        </button>
+        <button type="button" id="btnTestMessengerSync" class="btn-secondary">
+          Etap 03: Messenger sync 2 karty
+        </button>
+        <button type="button" id="btnTestAiPrivacy" class="btn-secondary">
+          Etap 04: AI Everywhere + Bramka @AI
+        </button>
+        <button type="button" id="btnTestPrefsNotif" class="btn-secondary">
+          Etap 06: Prefs / Motyw / Powiadomienia
+        </button>
+        <button type="button" id="btnTestKnowledgeGraph" class="btn-secondary">
+          Etap 07: Knowledge Graph + Bramka MC
         </button>
       </div>
       <div class="list-card" id="sandboxOutput" aria-live="polite">
@@ -175,6 +190,11 @@
   <script src="/js/cc-core.js?v=20261128_ccone1" defer></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
   <script src="/js/cc-pro-manager.js?v=20261128_ccone5" defer></script>
+  <script src="/js/cc-search-core.js?v=20261128_ccone2" defer></script>
+  <script src="/js/cc-messenger-launcher.js?v=20261128_ccone3" defer></script>
+  <script src="/js/cc-ai-everywhere.js?v=20261128_ccone4" defer></script>
+  <script src="/js/cc-prefs-core.js?v=20261128_ccone6" defer></script>
+  <script src="/js/cc-notifications-core.js?v=20261128_ccone6" defer></script>
   <script src="./app.js" defer></script>
 </body>
 </html>

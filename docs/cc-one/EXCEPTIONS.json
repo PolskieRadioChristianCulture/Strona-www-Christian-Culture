@@ -1,0 +1,22 @@
+{
+  "$schema": "https://polskieradio.cc/schemas/cc-one-exceptions.v1.json",
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-11-28T21:48:00+01:00",
+  "policy": "Wszelkie wyjątki od reguł CC ONE (duplikaty lub tymczasowy dryf wersji ?v=) wymagają jawnego zatwierdzenia przez Cezarego Rogowskiego (L0) oraz daty wygaśnięcia.",
+  "exceptions": [
+    {
+      "id": "EXC-001",
+      "scope": "cctv24-worship.html, cctv24-worship-live.html, stream-scene.html, cctv24.html, snadaniowa-live-worship.html, zapolske-live.html",
+      "reason": "Zamrożone produkcyjne kanały LIVE (ochrona przed regresją nadawczą — wyłącznie READ-ONLY).",
+      "approvedBy": "Cezary Rogowski (L0)",
+      "permanent": true
+    },
+    {
+      "id": "EXC-002",
+      "scope": "js/cc-assistant.js (Rut/Lea/Noemi)",
+      "reason": "Deterministyczny bezkosztowy przewodnik nawigacji zachowany jako tryb offline obok AI dla Jezusa.",
+      "approvedBy": "CC ONE Specyfikacja (Etap 04)",
+      "expiresAt": "2027-06-30"
+    }
+  ]
+}
