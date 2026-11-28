@@ -83,10 +83,10 @@ test('CC Integration Guardian snapshot computes honest metrics from real invento
   assert.ok(snapshot.confirmedDuplicates.length >= 20, 'Guardian must detect real confirmed duplicates');
   assert.ok(snapshot.versionDrifts.length >= 10, 'Guardian must detect real ?v= version drift');
 
-  // Must include all 15 acceptance criteria and NOT fake PASS on PRO localStorage
+  // Must include all 15 acceptance criteria and NOT fake PASS on PRO before production D1 rollout
   assert.equal(snapshot.acceptanceChecklist.length, 15);
   const proItem = snapshot.acceptanceChecklist.find(x => x.id === 7);
-  assert.equal(proItem.status, 'FAIL', 'PRO localStorage vulnerability must be reported as FAIL until Etap 05');
+  assert.ok(['FAIL', 'PARTIAL'].includes(proItem.status), 'PRO must not report full PASS before production rollout');
 });
 
 test('isolated pilot /test/cc-one/ enforces noindex, test banner, 44px touch targets, and no Mission Control leak', () => {

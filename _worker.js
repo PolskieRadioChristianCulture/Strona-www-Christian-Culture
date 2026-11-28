@@ -14,6 +14,8 @@ import { handlePrayerCounter } from './services/prayer-40dm/counter-service.js';
 import { handleAnalyticsMissionControlApi } from './services/cc-analytics-mc/analytics-mc-service.js';
 import { handleKazaniaApi } from './services/kazania/kazania-service.js';
 import { handleMojKosciolApi } from './services/moj-kosciol/moj-kosciol-service.js';
+import { handleAppRegistryRequest } from './services/cc-one/app-registry.js';
+import { handleIdentityMe, handleProEntitlementApi } from './services/cc-one/identity-pro-service.js';
 
 const BLOCKED_PREFIXES = [
   '/.git/', '/.codex/', '/.cursor/', '/.claude/', '/repozytoria-cc/', '/joma_shared_memory/',
@@ -1952,6 +1954,29 @@ export default {
     if (url.pathname.startsWith('/api/moj-kosciol/v1')) {
       return handleMojKosciolApi(request, env, { verifyToken: (tok) => verifyFirebaseIdToken(tok) });
     }
+    if (url.pathname === '/api/cc-one/registry') {
+      return handleAppRegistryRequest(request);
+    }
+    if (url.pathname === '/api/cc-support/entitlement' || url.pathname === '/api/cc-support/entitlement/start-trial') {
+      return handleProEntitlementApi(request, env, { verifyToken: (tok) => verifyFirebaseIdToken(tok) });
+    }
+    if (url.pathname === '/test/cc-one' || url.pathname === '/test/cc-one/' || url.pathname === '/test/cc-one/index.html') {
+      const targetUrl = new URL(request.url);
+      targetUrl.pathname = '/test/cc-one/index.html';
+      targetUrl.search = '';
+      const assetResp = await env.ASSETS.fetch(new Request(targetUrl.toString(), { method: 'GET', headers: { Accept: 'text/html' } }));
+      const body = await assetResp.arrayBuffer();
+      return new Response(body, {
+        status: assetResp.status === 404 ? 404 : 200,
+        headers: {
+          'Content-Type': 'text/html; charset=utf-8',
+          'Cache-Control': 'no-store, no-cache, must-revalidate',
+          'X-Robots-Tag': 'noindex, nofollow, noarchive',
+          'X-Content-Type-Options': 'nosniff',
+          'Referrer-Policy': 'strict-origin-when-cross-origin'
+        }
+      });
+    }
     if (url.pathname === '/test/sba/moj-kosciol' || url.pathname === '/test/sba/moj-kosciol/' || url.pathname === '/test/sba/moj-kosciol/index.html') {
       const targetUrl = new URL(request.url);
       targetUrl.pathname = '/test/sba/moj-kosciol/index.html';
@@ -2895,10 +2920,7 @@ export default {
     }
 
     if (url.pathname === '/api/auth/me') {
-      return new Response(
-        JSON.stringify({ user: null, isAdmin: false, firebaseAdminReady: true }),
-        { headers: { 'Content-Type': 'application/json' } }
-      );
+      return handleIdentityMe(request, env, { verifyToken: (tok) => verifyFirebaseIdToken(tok) });
     }
 
     if (url.pathname === '/api/keys/validate-gemini' && request.method === 'POST') {

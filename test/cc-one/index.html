@@ -11,7 +11,7 @@
 <body>
   <div class="pilot-banner" role="region" aria-label="Informacja o środowisku testowym">
     <span class="pilot-pill">ŚRODOWISKO TESTOWE · NOINDEX</span>
-    <span>CC ONE Pilotaż (Etap 00 · Audyt READ ONLY) — dane wyłącznie ze skanu repozytorium, zero zmian na produkcji.</span>
+    <span>CC ONE Pilotaż (Etap 00 + Etap 01 Shared Core + Etap 05 Serwerowy PRO/Identity) — izolowana gałąź, zero zmian na produkcji.</span>
   </div>
 
   <header class="site-header">
@@ -56,6 +56,9 @@
       </button>
       <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="acceptance">
         Lista odbiorowa (15)
+      </button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="sandbox">
+        Sandbox Etap 01 &amp; 05
       </button>
     </nav>
 
@@ -130,9 +133,33 @@
 
     <section class="panel" id="panel-acceptance" role="tabpanel" hidden>
       <p class="panel-note">
-        15 kryteriów odbiorowych (Sekcja 13 specyfikacji CC ONE) ocenionych na podstawie twardych dowodów Etapu 00.
+        15 kryteriów odbiorowych (Sekcja 13 specyfikacji CC ONE) ocenionych na podstawie twardych dowodów Etapu 00–05.
       </p>
       <ol class="card-list" id="acceptanceList"></ol>
+    </section>
+
+    <section class="panel" id="panel-sandbox" role="tabpanel" hidden>
+      <p class="panel-note">
+        Interaktywna weryfikacja na żywo modułów <strong>Etapu 01 (<code>CCCore</code>)</strong> i <strong>Etapu 05 (<code>CCIdentity</code> + serwerowy <code>CCProManager</code>)</strong>.
+      </p>
+      <div class="controls-row">
+        <button type="button" id="btnTestProTamper" class="btn-primary">
+          Test odporności PRO na fałszowanie localStorage
+        </button>
+        <button type="button" id="btnTestCoreIsolation" class="btn-secondary">
+          Test izolacji awarii CCCore
+        </button>
+        <button type="button" id="btnTestLogoutCrossTab" class="btn-secondary">
+          Test wylogowania między kartami
+        </button>
+      </div>
+      <div class="list-card" id="sandboxOutput" aria-live="polite">
+        <div class="list-card-head">
+          <strong>Status rdzenia CC Shared Core</strong>
+          <span class="badge badge-pass" id="coreVersionBadge">Ładowanie…</span>
+        </div>
+        <p id="sandboxLog">Wybierz test powyżej, aby uruchomić weryfikację na żywo w przeglądarce.</p>
+      </div>
     </section>
 
     <section class="protected-section" id="protectedSection" aria-label="Status chronionych kanałów LIVE">
@@ -145,6 +172,9 @@
     <p>Christian Culture · CC ONE Integration Guardian (Pilotaż izolowany) · ZERO COST · ZERO REGRESSION · Dane zweryfikowane ze skanu repozytorium.</p>
   </footer>
 
+  <script src="/js/cc-core.js?v=20261128_ccone1" defer></script>
+  <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
+  <script src="/js/cc-pro-manager.js?v=20261128_ccone5" defer></script>
   <script src="./app.js" defer></script>
 </body>
 </html>

@@ -89,6 +89,26 @@ try {
       await page.click('#themeToggle');
       const theme = await page.evaluate(() => document.documentElement.getAttribute('data-theme'));
       assert.equal(theme, 'light', 'Expected theme toggle to light');
+
+      // Etap 01 & 05 Live Sandbox checks
+      await page.click('.tab-btn[data-tab="sandbox"]');
+      await page.click('#btnTestProTamper');
+      const tamperRes = await page.getAttribute('#sandboxLog', 'data-last-result');
+      assert.equal(tamperRes, 'PASS_PRO_TAMPER', 'Expected PASS_PRO_TAMPER on localStorage forgery attempt');
+
+      await page.click('#btnTestCoreIsolation');
+      await page.waitForFunction(() => document.getElementById('sandboxLog')?.dataset.lastResult === 'PASS_ISOLATION');
+
+      // Real TWO-TAB cross-tab logout test (Tab 1 triggers logout -> Tab 2 receives BroadcastChannel cc:auth:logout)
+      const tab2 = await context.newPage();
+      await tab2.goto(baseUrl, { waitUntil: 'networkidle' });
+      await tab2.click('.tab-btn[data-tab="sandbox"]');
+
+      await page.click('#btnTestLogoutCrossTab');
+      await page.waitForFunction(() => document.getElementById('sandboxLog')?.dataset.lastResult === 'PASS_LOGOUT');
+      await tab2.waitForFunction(() => document.getElementById('sandboxLog')?.dataset.lastResult === 'PASS_REMOTE_LOGOUT', null, { timeout: 5000 });
+      await tab2.close();
+      console.log('PASS desktop-1280 sandbox + 2-tab cross-tab logout sync');
     }
 
     await context.close();

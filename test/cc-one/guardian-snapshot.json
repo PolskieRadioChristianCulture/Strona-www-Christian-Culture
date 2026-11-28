@@ -1648,14 +1648,14 @@
     {
       "id": 6,
       "title": "Jedno logowanie, poprawna autoryzacja, skuteczne wylogowanie",
-      "status": "FAIL",
-      "evidence": "5 nakładających się kluczy localStorage tożsamości i 8 wersji ?v= cc-global-auth.js; brak spięcia wylogowania dla /ai, /sba, /spiewnik-biblijny."
+      "status": "PARTIAL",
+      "evidence": "Etap 05 (pilotaż): /api/auth/me weryfikuje Firebase JWT + owner; js/cc-identity-core.js czyści 5 kluczy legacy i propaguje wylogowanie między kartami (test 2-kartowy PASS). Czeka na rollout na 748 stronach po zgodzie L0."
     },
     {
       "id": 7,
       "title": "Jeden status wspieramTO i uprawnienia PRO, bez możliwości fałszowania przez localStorage",
-      "status": "FAIL",
-      "evidence": "KRYTYCZNE: js/cc-pro-manager.js:208-326 czyta status owner/patron/trial bezpośrednio z localStorage."
+      "status": "PARTIAL",
+      "evidence": "Etap 05 (pilotaż): /api/cc-support/entitlement (D1 cc_verified_support + cc_pro_trials + HMAC-SHA256) oraz CCProManager.getVerifiedStatus odrzucają fałszowanie localStorage (test penetracyjny PASS). Czeka na migrację D1 i rollout po zgodzie L0."
     },
     {
       "id": 8,

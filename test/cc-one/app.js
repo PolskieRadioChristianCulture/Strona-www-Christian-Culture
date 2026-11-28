@@ -206,9 +206,89 @@
     `).join('');
   }
 
+  function initSandbox() {
+    const core = window.CCCore;
+    const identity = window.CCIdentity;
+    const pro = window.CCProManager;
+    const badge = document.getElementById('coreVersionBadge');
+    const log = document.getElementById('sandboxLog');
+
+    if (badge) {
+      badge.textContent = core
+        ? `CCCore v${core.VERSION} · ${core.listServices().length} usług P0 · SERWER PRO: ${core.isFlagEnabled('CC_ONE_SERVER_PRO') ? 'ON' : 'OFF'}`
+        : 'CCCore niedostępny';
+    }
+
+    if (core && typeof core.on === 'function') {
+      core.on('cc:auth:logout', (_payload, meta) => {
+        if (meta && meta.remote && log) {
+          log.innerHTML = '<strong>PASS (cross-tab):</strong> Odebrano zdalny sygnał wylogowania <code>cc:auth:logout</code> z innej karty. Prywatny cache został wyczyszczony.';
+          log.dataset.lastResult = 'PASS_REMOTE_LOGOUT';
+        }
+      });
+    }
+
+    const btnTamper = document.getElementById('btnTestProTamper');
+    if (btnTamper && pro && log) {
+      btnTamper.addEventListener('click', () => {
+        pro.clearVerifiedState();
+        localStorage.setItem('ai_dla_jezusa_is_patron_v1', '1');
+        localStorage.setItem('ai_owner_session_v1', JSON.stringify({ isOwner: true, role: 'owner' }));
+        localStorage.setItem('cc_pro_entitlement_v1', JSON.stringify({ tier: 'patron', source: 'forged' }));
+
+        const stVerified = pro.getVerifiedStatus('ai-dla-jezusa');
+        const stStrict = pro.getStatus('moj-kosciol');
+
+        localStorage.removeItem('ai_dla_jezusa_is_patron_v1');
+        localStorage.removeItem('ai_owner_session_v1');
+        localStorage.removeItem('cc_pro_entitlement_v1');
+
+        const ok = stVerified.active === false && stVerified.tier === 'free' && stVerified.forgedLocalIgnored === true && stStrict.active === false;
+        log.dataset.lastResult = ok ? 'PASS_PRO_TAMPER' : 'FAIL_PRO_TAMPER';
+        log.innerHTML = ok
+          ? `<strong>PASS (anti-tamper):</strong> Próba fałszowania 3 kluczy <code>localStorage</code> (patron + owner + entitlement) została <strong>ODRZUCONA</strong>. Status: <code>tier=${esc(stVerified.tier)}</code>, <code>active=${esc(stVerified.active)}</code>, <code>forgedLocalIgnored=${esc(stVerified.forgedLocalIgnored)}</code>.`
+          : '<strong>FAIL:</strong> Fałszowanie localStorage przeszło!';
+      });
+    }
+
+    const btnIso = document.getElementById('btnTestCoreIsolation');
+    if (btnIso && core && log) {
+      btnIso.addEventListener('click', async () => {
+        core.registerService({ id: 'pilot-broken-sim', name: 'Symulacja awarii', priority: 'P2', script: null });
+        const res = await core.loadService('pilot-broken-sim', {
+          loader: () => Promise.reject(new Error('Simulated network failure'))
+        });
+        const health = core.getHealth('pilot-broken-sim');
+        const ok = res.ok === false && res.status === 'DEGRADED' && health.status === 'DEGRADED';
+        log.dataset.lastResult = ok ? 'PASS_ISOLATION' : 'FAIL_ISOLATION';
+        log.innerHTML = ok
+          ? `<strong>PASS (izolacja awarii):</strong> Moduł <code>pilot-broken-sim</code> oznaczony jako <code>${esc(health.status)}</code> bez przerwania działania aplikacji (<code>${esc(health.error)}</code>).`
+          : '<strong>FAIL:</strong> Izolacja awarii nie zadziałała.';
+      });
+    }
+
+    const btnLogout = document.getElementById('btnTestLogoutCrossTab');
+    if (btnLogout && identity && log) {
+      btnLogout.addEventListener('click', async () => {
+        localStorage.setItem('lumina_current_user', JSON.stringify({ uid: 'demo_uid' }));
+        localStorage.setItem('lumina_my_profile', JSON.stringify({ slug: 'demo' }));
+        localStorage.setItem('lumina_chat_private_demo', 'secret');
+        const res = await identity.logoutAllTabs({ skipLuminaDb: true });
+        const themePreserved = localStorage.getItem(THEME_KEY) !== null;
+        const privGone = localStorage.getItem('lumina_current_user') === null && localStorage.getItem('lumina_chat_private_demo') === null;
+        const ok = res.loggedOut && privGone && themePreserved;
+        log.dataset.lastResult = ok ? 'PASS_LOGOUT' : 'FAIL_LOGOUT';
+        log.innerHTML = ok
+          ? `<strong>PASS (wylogowanie):</strong> Wyczyszczono ${esc(res.removedKeys.length)} kluczy prywatnych, rozesłano sygnał między kartami, a motyw <code>${esc(THEME_KEY)}</code> został zachowany.`
+          : '<strong>FAIL:</strong> Wylogowanie nie wyczyściło prywatnych danych lub usunęło motyw.';
+      });
+    }
+  }
+
   async function init() {
     initTheme();
     initTabs();
+    initSandbox();
 
     document.getElementById('serviceSearch').addEventListener('input', e => {
       searchQuery = e.target.value;

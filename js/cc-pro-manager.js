@@ -149,10 +149,27 @@
         'Dostęp do zamkniętych debat i spotkań autorskich z twórcami',
         'Bezpośredni udział w konsultacjach strategicznych misji'
       ]
+    },
+    {
+      id: 'moj-kosciol',
+      name: 'Mój Kościół PRO',
+      category: 'media-spolecznosc',
+      tagline: 'USŁUGI W WERSJI PRO dla zborów w Scrolluj Biblię — synchronizacja LIVE nabożeństwa, ogłoszenia, finanse i Szkoła Sobotnia',
+      url: '/test/sba/moj-kosciol/',
+      icon: 'fa-solid fa-church',
+      badge: 'PRO · KOŚCIÓŁ',
+      benefits: [
+        'USŁUGI W WERSJI PRO powiązane wyłącznie ze WspieramTO (bez odrębnych opłat)',
+        'Synchronizacja planu nabożeństwa na żywo z rolami RBAC i eksportem wydarzeń .ics',
+        'Prywatne intencje modlitewne (aiAllowed: false) i dwustopniowo zatwierdzane cele darów'
+      ]
     }
   ];
 
   var listeners = [];
+  var ENTITLEMENT_ENDPOINT = '/api/cc-support/entitlement';
+  var START_TRIAL_ENDPOINT = '/api/cc-support/entitlement/start-trial';
+  var _verifiedServerState = null; // Wyłącznie pamięć RAM (odporna na manipulację localStorage)
 
   function safeGetStorage(key) {
     try {
@@ -201,12 +218,228 @@
     return null;
   }
 
+  function isStrictServerMode() {
+    try {
+      if (typeof globalThis !== 'undefined' && globalThis.CCCore && typeof globalThis.CCCore.isFlagEnabled === 'function') {
+        return globalThis.CCCore.isFlagEnabled('CC_ONE_SERVER_PRO');
+      }
+    } catch (e) {}
+    return false;
+  }
+
+  function formatVerifiedServerStatus(srv, serviceId) {
+    if (!srv || srv.serverVerified !== true) return null;
+    if (typeof srv.expiresAt === 'number' && Date.now() > srv.expiresAt) return null;
+    var active = srv.active === true;
+    var tier = srv.tier || 'free';
+    var daysLeft = typeof srv.daysLeft === 'number' ? srv.daysLeft : (tier === 'free' ? 0 : null);
+    var label = 'PRO';
+    var badge = 'PRO';
+    var percent = 0;
+
+    if (tier === 'owner') {
+      label = 'PRO · WŁAŚCICIEL';
+      badge = '★ WŁAŚCICIEL';
+      percent = 100;
+    } else if (tier === 'patron') {
+      label = 'PRO · PATRON CC';
+      badge = '★ MECENAS CC';
+      percent = 100;
+    } else if (tier === 'trial' && active) {
+      var dl = daysLeft || 1;
+      label = 'PRO · ' + dl + 'd';
+      badge = 'PRO · ' + dl + ' dni';
+      percent = Math.round((dl / TRIAL_DAYS) * 100);
+    }
+
+    var serviceAccess = active;
+    if (serviceId && Array.isArray(srv.services) && srv.services.length > 0) {
+      serviceAccess = active && srv.services.indexOf(String(serviceId)) !== -1;
+    }
+
+    return {
+      active: active,
+      tier: tier,
+      label: label,
+      badge: badge,
+      source: srv.source || 'wspieramto',
+      supportMethod: srv.supportMethod || null,
+      confirmedAt: srv.confirmedAt || null,
+      daysLeft: daysLeft,
+      percent: percent,
+      supportUrl: '/wspieramto',
+      panelUrl: PANEL_URL,
+      servicesCount: CC_PRO_SERVICES.length,
+      serviceAccess: serviceAccess,
+      serverVerified: true,
+      signature: srv.signature || null,
+      expiresAt: srv.expiresAt || null
+    };
+  }
+
+  function buildUnverifiedFreeStatus() {
+    var hasLocalTamperHint = Boolean(
+      safeGetStorage(LEGACY_AI_PATRON_KEY) === '1' ||
+      safeGetStorage(OWNER_SESSION_KEY) ||
+      (readStoredEntitlement() && readStoredEntitlement().tier === 'patron')
+    );
+    return {
+      active: false,
+      tier: 'free',
+      label: 'PRO',
+      badge: 'PRO',
+      source: 'unverified_local_ignored',
+      daysLeft: 0,
+      percent: 0,
+      supportUrl: '/wspieramto',
+      panelUrl: PANEL_URL,
+      servicesCount: CC_PRO_SERVICES.length,
+      serviceAccess: false,
+      serverVerified: false,
+      forgedLocalIgnored: hasLocalTamperHint
+    };
+  }
+
+  /**
+   * Zwraca WYŁĄCZNIE zweryfikowany serwerowo status PRO.
+   * KATEGORYCZNIE ignoruje localStorage (niemożliwe do sfałszowania w DevTools).
+   * @param {string} [serviceId]
+   */
+  function getVerifiedStatus(serviceId) {
+    var formatted = formatVerifiedServerStatus(_verifiedServerState, serviceId);
+    if (formatted) return formatted;
+    return buildUnverifiedFreeStatus();
+  }
+
+  function hasVerifiedAccess(serviceId) {
+    return Boolean(getVerifiedStatus(serviceId).serviceAccess);
+  }
+
+  function isServerVerified() {
+    return Boolean(formatVerifiedServerStatus(_verifiedServerState));
+  }
+
+  function clearVerifiedState() {
+    _verifiedServerState = null;
+    notifyListeners();
+  }
+
+  /**
+   * Pobiera podpisany serwerowo status uprawnień WspieramTO PRO (GET /api/cc-support/entitlement).
+   * @param {string} [idToken] - Firebase ID Token
+   * @param {object} [options]
+   */
+  async function syncFromServer(idToken, options) {
+    options = options || {};
+    var fetchImpl = options.fetchImpl || (typeof fetch === 'function' ? fetch : null);
+    var endpoint = options.endpoint || ENTITLEMENT_ENDPOINT;
+    if (!fetchImpl) {
+      _verifiedServerState = null;
+      notifyListeners();
+      return getVerifiedStatus(options.serviceId);
+    }
+    var headers = {};
+    if (idToken) {
+      headers['Authorization'] = 'Bearer ' + String(idToken).trim();
+    }
+    try {
+      var res = await fetchImpl(endpoint, {
+        method: 'GET',
+        cache: 'no-store',
+        headers: headers
+      });
+      if (!res.ok) {
+        _verifiedServerState = null;
+        notifyListeners();
+        return getVerifiedStatus(options.serviceId);
+      }
+      var data = await res.json();
+      if (data && data.serverVerified === true && typeof data.tier === 'string') {
+        _verifiedServerState = Object.freeze({
+          serverVerified: true,
+          authenticated: Boolean(data.authenticated),
+          uid: data.uid || null,
+          active: data.active === true,
+          tier: data.tier,
+          source: data.source || 'wspieramto',
+          supportMethod: data.supportMethod || null,
+          confirmedAt: data.confirmedAt || null,
+          daysLeft: typeof data.daysLeft === 'number' ? data.daysLeft : null,
+          services: Array.isArray(data.services) ? data.services.slice() : [],
+          signature: data.signature || null,
+          issuedAt: data.issuedAt || Date.now(),
+          expiresAt: data.expiresAt || (Date.now() + 900000)
+        });
+      } else {
+        _verifiedServerState = null;
+      }
+    } catch (e) {
+      _verifiedServerState = null;
+    }
+    notifyListeners();
+    return getVerifiedStatus(options.serviceId);
+  }
+
+  async function startServerTrial(idToken, options) {
+    options = options || {};
+    var fetchImpl = options.fetchImpl || (typeof fetch === 'function' ? fetch : null);
+    var endpoint = options.endpoint || START_TRIAL_ENDPOINT;
+    if (!fetchImpl || !idToken) {
+      return { ok: false, error: 'auth_required', status: getVerifiedStatus() };
+    }
+    try {
+      var res = await fetchImpl(endpoint, {
+        method: 'POST',
+        cache: 'no-store',
+        headers: {
+          'Authorization': 'Bearer ' + String(idToken).trim()
+        }
+      });
+      var data = await res.json();
+      if (!res.ok) {
+        return { ok: false, error: data.error || ('HTTP ' + res.status), status: getVerifiedStatus() };
+      }
+      if (data && data.serverVerified === true) {
+        _verifiedServerState = Object.freeze({
+          serverVerified: true,
+          authenticated: Boolean(data.authenticated),
+          uid: data.uid || null,
+          active: data.active === true,
+          tier: data.tier,
+          source: data.source || 'server_trial',
+          supportMethod: data.supportMethod || null,
+          confirmedAt: data.confirmedAt || null,
+          daysLeft: typeof data.daysLeft === 'number' ? data.daysLeft : null,
+          services: Array.isArray(data.services) ? data.services.slice() : [],
+          signature: data.signature || null,
+          issuedAt: data.issuedAt || Date.now(),
+          expiresAt: data.expiresAt || (Date.now() + 900000)
+        });
+        notifyListeners();
+      }
+      return { ok: true, status: getVerifiedStatus() };
+    } catch (e) {
+      return { ok: false, error: e && e.message ? e.message : 'network_error', status: getVerifiedStatus() };
+    }
+  }
+
   /**
    * Zwraca aktualny stan uprawnień mecenatu PRO dla użytkownika.
+   * Jeśli dostępny jest stan zweryfikowany serwerowo lub włączona jest flaga CC_ONE_SERVER_PRO,
+   * źródłem prawdy jest WYŁĄCZNIE serwer (localStorage nie może sfałszować uprawnień).
    * @param {string} [serviceId] - Opcjonalny identyfikator konkretnej usługi
    */
   function getStatus(serviceId) {
-    // 1. Sprawdź sesję Właściciela / Nazira
+    // 0. Priorytet: stan zweryfikowany serwerowo (Etap 05)
+    var verified = formatVerifiedServerStatus(_verifiedServerState, serviceId);
+    if (verified) {
+      return verified;
+    }
+    if (isStrictServerMode()) {
+      return buildUnverifiedFreeStatus();
+    }
+
+    // 1. Sprawdź sesję Właściciela / Nazira (tryb legacy bez CCCore)
     if (isOwnerSessionActive()) {
       return {
         active: true,
@@ -574,17 +807,31 @@
     }
   }
 
+  // Nasłuchiwanie zdarzenia wylogowania z CC Shared Core (Etap 05)
+  if (typeof globalThis !== 'undefined' && globalThis.CCCore && typeof globalThis.CCCore.on === 'function') {
+    globalThis.CCCore.on('cc:auth:logout', function () {
+      clearVerifiedState();
+    });
+  }
+
   return {
     STORAGE_KEY: STORAGE_KEY,
     WALLET_LOG_KEY: WALLET_LOG_KEY,
     PANEL_URL: PANEL_URL,
     TRIAL_DAYS: TRIAL_DAYS,
+    ENTITLEMENT_ENDPOINT: ENTITLEMENT_ENDPOINT,
     SERVICES: CC_PRO_SERVICES,
     getServices: getServices,
     getService: getService,
     registerService: registerService,
     getStatus: getStatus,
+    getVerifiedStatus: getVerifiedStatus,
     hasAccess: hasAccess,
+    hasVerifiedAccess: hasVerifiedAccess,
+    isServerVerified: isServerVerified,
+    syncFromServer: syncFromServer,
+    startServerTrial: startServerTrial,
+    clearVerifiedState: clearVerifiedState,
     activatePatron: activatePatron,
     deactivatePatron: deactivatePatron,
     getWalletLog: getWalletLog,
