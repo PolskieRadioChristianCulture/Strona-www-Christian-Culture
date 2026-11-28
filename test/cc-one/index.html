@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>CC Integration Guardian — Pilotaż CC ONE (Etap 00 · READ ONLY)</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23C4A35A'/%3E%3Ctext x='16' y='22' font-size='15' font-family='sans-serif' font-weight='900' text-anchor='middle' fill='%230b0d14'%3ECC%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="pilot-banner" role="region" aria-label="Informacja o środowisku testowym">
+    <span class="pilot-pill">ŚRODOWISKO TESTOWE · NOINDEX</span>
+    <span>CC ONE Pilotaż (Etap 00 · Audyt READ ONLY) — dane wyłącznie ze skanu repozytorium, zero zmian na produkcji.</span>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">CC</span>
+        <div>
+          <h1>CC Integration Guardian</h1>
+          <p class="subtitle">Rzeczywiste pokrycie integracji, duplikaty, dryf wersji i kryteria odbiorowe CC ONE</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button type="button" id="themeToggle" class="btn-secondary" aria-label="Przełącz motyw jasny lub ciemny">
+          Motyw: Ciemny
+        </button>
+        <button type="button" id="exportJsonBtn" class="btn-primary">
+          Eksportuj raport JSON
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="mainContent">
+    <section class="meta-bar" id="metaBar" aria-live="polite">
+      Ładowanie zweryfikowanego snapshotu repozytorium…
+    </section>
+
+    <section class="kpi-grid" id="kpiGrid" aria-label="Kluczowe wskaźniki oparte na dowodach"></section>
+
+    <nav class="tabs" role="tablist" aria-label="Sekcje audytu CC ONE">
+      <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab="services">
+        Rejestr 30 usług
+      </button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="matrix">
+        Macierz 24 × 8
+      </button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="duplicates">
+        Duplikaty (<span id="dupCountBadge">0</span>)
+      </button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="drift">
+        Dryf wersji ?v= (<span id="driftCountBadge">0</span>)
+      </button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="acceptance">
+        Lista odbiorowa (15)
+      </button>
+    </nav>
+
+    <section class="panel is-active" id="panel-services" role="tabpanel">
+      <div class="controls-row">
+        <label class="sr-only" for="serviceSearch">Szukaj usługi</label>
+        <input id="serviceSearch" type="search" class="input-field" placeholder="Szukaj po nazwie, ID lub ścieżce źródłowej…">
+        <div class="filter-pills" role="group" aria-label="Filtr priorytetu">
+          <button type="button" class="pill-btn is-active" data-priority="ALL">Wszystkie</button>
+          <button type="button" class="pill-btn" data-priority="P0">P0</button>
+          <button type="button" class="pill-btn" data-priority="P1">P1</button>
+          <button type="button" class="pill-btn" data-priority="P2">P2</button>
+        </div>
+      </div>
+      <div class="table-wrap" tabindex="0" aria-label="Tabela 30 usług globalnych CC ONE">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Usługa</th>
+              <th>Priorytet</th>
+              <th>Status</th>
+              <th>Konsumenci HTML</th>
+              <th>Duplikaty</th>
+              <th>Etap</th>
+              <th>Źródło kanoniczne</th>
+            </tr>
+          </thead>
+          <tbody id="servicesBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-matrix" role="tabpanel" hidden>
+      <p class="panel-note">
+        Procent integracji jest obliczany wyłącznie jako udział zweryfikowanych obowiązkowych powiązań (<code>BOUND</code>) w całej macierzy.
+        Ścieżki generowane w buildzie lub przekierowywane przez Worker oznaczono uczciwie jako <code>NIEZWERYFIKOWANE</code> (nigdy jako PASS).
+      </p>
+      <div class="table-wrap" tabindex="0" aria-label="Macierz pokrycia integracji stron i usług">
+        <table class="data-table matrix-table">
+          <thead id="matrixHead"></thead>
+          <tbody id="matrixBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-duplicates" role="tabpanel" hidden>
+      <p class="panel-note">
+        Potwierdzone w audycie statycznym duplikaty silników, kluczy <code>localStorage</code> oraz katalogów danych.
+      </p>
+      <ul class="card-list" id="duplicatesList"></ul>
+    </section>
+
+    <section class="panel" id="panel-drift" role="tabpanel" hidden>
+      <p class="panel-note">
+        Współdzielone skrypty ładowane z więcej niż jednym wariantem parametru <code>?v=</code> na stronach HTML.
+      </p>
+      <div class="table-wrap" tabindex="0" aria-label="Tabela dryfu wersji skryptów">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Skrypt</th>
+              <th>Strony HTML</th>
+              <th>Liczba wersji ?v=</th>
+              <th>Wykryte warianty</th>
+            </tr>
+          </thead>
+          <tbody id="driftBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-acceptance" role="tabpanel" hidden>
+      <p class="panel-note">
+        15 kryteriów odbiorowych (Sekcja 13 specyfikacji CC ONE) ocenionych na podstawie twardych dowodów Etapu 00.
+      </p>
+      <ol class="card-list" id="acceptanceList"></ol>
+    </section>
+
+    <section class="protected-section" id="protectedSection" aria-label="Status chronionych kanałów LIVE">
+      <h2>Ochrona zamrożonych kanałów LIVE (READ-ONLY)</h2>
+      <div class="protected-grid" id="protectedGrid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Christian Culture · CC ONE Integration Guardian (Pilotaż izolowany) · ZERO COST · ZERO REGRESSION · Dane zweryfikowane ze skanu repozytorium.</p>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

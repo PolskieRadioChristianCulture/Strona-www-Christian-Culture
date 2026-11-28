@@ -1,0 +1,7740 @@
+{
+  "generatedAt": "2026-11-28T16:12:28.448Z",
+  "git": {
+    "branch": "feat/cc-one-unified-ecosystem",
+    "headCommit": "c141706be5d0ec5b42f7e6c9759b30bce52331b8",
+    "headShort": "c141706b",
+    "headTree": null,
+    "headSubject": "feat(pro,scholar): add WspieramTO User Panel (/wspieramto/panel), CCProManager.registerService & complete Stage 4 Scholar (SBLGNT/OSHB morphology, Theographic, Synopsis)"
+  },
+  "counts": {
+    "totalFiles": 12020,
+    "htmlFiles": 2250,
+    "rootHtmlPages": 284,
+    "appHtmlEntrypoints": 1461,
+    "codeFiles": 2610,
+    "sqlFiles": 15,
+    "serviceWorkers": 6,
+    "manifests": 13,
+    "extCounts": {
+      ".json": 2862,
+      ".md": 378,
+      ".py": 15,
+      "(no-ext)": 21,
+      ".resolved": 1,
+      ".swift": 2,
+      ".jpg": 1178,
+      ".mdc": 4,
+      ".example": 3,
+      ".yml": 6,
+      ".txt": 66,
+      ".html": 2250,
+      ".js": 851,
+      ".png": 926,
+      ".webp": 939,
+      ".css": 230,
+      ".mp4": 43,
+      ".mp3": 131,
+      ".exe": 2,
+      ".epub": 5,
+      ".pdf": 21,
+      ".zip": 4,
+      ".webm": 1,
+      ".m4a": 2,
+      ".csv": 5,
+      ".gif": 11,
+      ".xlsx": 2,
+      ".svg": 69,
+      ".lock": 1,
+      ".mjs": 1462,
+      ".ics": 2,
+      ".jsonc": 3,
+      ".lrc": 47,
+      ".vtt": 47,
+      ".docx": 2,
+      ".bak-reconcile-2026-11-02": 1,
+      ".bak-reconcile-2026-11-09": 1,
+      ".sql": 15,
+      ".cjs": 124,
+      ".yaml": 3,
+      ".jpeg": 10,
+      ".bat": 10,
+      ".xml": 23,
+      ".rules": 3,
+      ".backup-phase1": 1,
+      ".woff2": 2,
+      ".webmanifest": 3,
+      ".bak_accordion": 3,
+      ".ps1": 32,
+      ".ico": 2,
+      ".tsx": 106,
+      ".ts": 54,
+      ".bak-a007-20261102c": 5,
+      ".bak-20261113": 1,
+      ".bak-a007-20261104": 1,
+      ".template": 1,
+      ".disabled-20261124": 1,
+      ".vbs": 8,
+      ".bak-a007-20261102": 1,
+      ".bak-a007-20261116": 1,
+      ".bak-a007-20261102b": 1,
+      ".vue": 13,
+      ".map": 1,
+      ".toml": 1
+    }
+  },
+  "protectedLiveFiles": [
+    {
+      "file": "cctv24-worship.html",
+      "exists": true
+    },
+    {
+      "file": "cctv24-worship-live.html",
+      "exists": true
+    },
+    {
+      "file": "stream-scene.html",
+      "exists": true
+    },
+    {
+      "file": "cctv24.html",
+      "exists": true
+    },
+    {
+      "file": "snadaniowa-live-worship.html",
+      "exists": true
+    },
+    {
+      "file": "zapolske-live.html",
+      "exists": true
+    }
+  ],
+  "directories": {
+    "services": [
+      {
+        "name": "ai-dla-jezusa",
+        "type": "dir"
+      },
+      {
+        "name": "cc-analytics-mc",
+        "type": "dir"
+      },
+      {
+        "name": "cc-ark-contest",
+        "type": "dir"
+      },
+      {
+        "name": "cc-assistant",
+        "type": "dir"
+      },
+      {
+        "name": "cc-mission-calendar",
+        "type": "dir"
+      },
+      {
+        "name": "cc-newsletter",
+        "type": "dir"
+      },
+      {
+        "name": "cc-volunteer",
+        "type": "dir"
+      },
+      {
+        "name": "kazania",
+        "type": "dir"
+      },
+      {
+        "name": "lumi-chat",
+        "type": "dir"
+      },
+      {
+        "name": "moj-kosciol",
+        "type": "dir"
+      },
+      {
+        "name": "prayer-40dm",
+        "type": "dir"
+      },
+      {
+        "name": "spiritual-sounds",
+        "type": "dir"
+      },
+      {
+        "name": "topten",
+        "type": "dir"
+      }
+    ],
+    "functions": [
+      {
+        "name": ".gitignore",
+        "type": "file"
+      },
+      {
+        "name": "index.js",
+        "type": "file"
+      },
+      {
+        "name": "lumina-badges-functions.js",
+        "type": "file"
+      },
+      {
+        "name": "lumina-chat-push-functions.js",
+        "type": "file"
+      },
+      {
+        "name": "lumina-ckd-sync-function.js",
+        "type": "file"
+      },
+      {
+        "name": "lumina-photo-verification-functions.js",
+        "type": "file"
+      },
+      {
+        "name": "package-lock.json",
+        "type": "file"
+      },
+      {
+        "name": "package.json",
+        "type": "file"
+      }
+    ],
+    "components": [
+      {
+        "name": "cc-global-chat-button.js",
+        "type": "file"
+      },
+      {
+        "name": "cc-home-video-banner.js",
+        "type": "file"
+      },
+      {
+        "name": "cc-infolinia-nadzieja-modal.js",
+        "type": "file"
+      },
+      {
+        "name": "cc-media-mutex.js",
+        "type": "file"
+      },
+      {
+        "name": "cc-omni-search.js",
+        "type": "file"
+      },
+      {
+        "name": "cc-pro.css",
+        "type": "file"
+      },
+      {
+        "name": "cc-support-footer.js",
+        "type": "file"
+      },
+      {
+        "name": "cc-topten-card.js",
+        "type": "file"
+      },
+      {
+        "name": "cc-warm-welcome.js",
+        "type": "file"
+      },
+      {
+        "name": "cc-wspieramto-modal.js",
+        "type": "file"
+      },
+      {
+        "name": "ccn-audio-player.js",
+        "type": "file"
+      },
+      {
+        "name": "ccre-catalog.js",
+        "type": "file"
+      },
+      {
+        "name": "ccre-progress.js",
+        "type": "file"
+      },
+      {
+        "name": "ccre-today.js",
+        "type": "file"
+      },
+      {
+        "name": "ekocc-info.js",
+        "type": "file"
+      },
+      {
+        "name": "lumi-agent-chat.js",
+        "type": "file"
+      },
+      {
+        "name": "lumi-agent-client.js",
+        "type": "file"
+      },
+      {
+        "name": "lumi-chat-readiness.js",
+        "type": "file"
+      },
+      {
+        "name": "lumi-direct-dock-adapter.js",
+        "type": "file"
+      },
+      {
+        "name": "lumi-direct-dock.js",
+        "type": "file"
+      },
+      {
+        "name": "lumi-family-client.js",
+        "type": "file"
+      },
+      {
+        "name": "lumi-family-host.js",
+        "type": "file"
+      },
+      {
+        "name": "lumi-family-view.js",
+        "type": "file"
+      },
+      {
+        "name": "lumi-planner-omega.js",
+        "type": "file"
+      },
+      {
+        "name": "lumi-room-navigation-boot.js",
+        "type": "file"
+      },
+      {
+        "name": "lumi-room-navigation.js",
+        "type": "file"
+      }
+    ],
+    "src": [
+      {
+        "name": "App.vue",
+        "type": "file"
+      },
+      {
+        "name": "components",
+        "type": "dir"
+      },
+      {
+        "name": "features",
+        "type": "dir"
+      },
+      {
+        "name": "lumi-direct-dock",
+        "type": "dir"
+      },
+      {
+        "name": "main.ts",
+        "type": "file"
+      },
+      {
+        "name": "services",
+        "type": "dir"
+      },
+      {
+        "name": "stores",
+        "type": "dir"
+      },
+      {
+        "name": "styles",
+        "type": "dir"
+      },
+      {
+        "name": "types",
+        "type": "dir"
+      }
+    ],
+    "migrations": [
+      {
+        "name": "0003_cc_mission_calendar.sql",
+        "type": "file"
+      },
+      {
+        "name": "0004_ark_of_fire_contest.sql",
+        "type": "file"
+      },
+      {
+        "name": "0005_prayer_40dm.sql",
+        "type": "file"
+      },
+      {
+        "name": "001_cc_newsletter.sql",
+        "type": "file"
+      },
+      {
+        "name": "ai-cost",
+        "type": "dir"
+      },
+      {
+        "name": "moj-kosciol",
+        "type": "dir"
+      },
+      {
+        "name": "seed_mission_routines.sql",
+        "type": "file"
+      },
+      {
+        "name": "topten",
+        "type": "dir"
+      }
+    ]
+  },
+  "serviceWorkers": [
+    "firebase-messaging-sw.js",
+    "go/sw.js",
+    "portals/kultura/sw.js",
+    "sba/sw.js",
+    "topTEN/sw.js",
+    "werset-dnia/sw.js"
+  ],
+  "manifests": [
+    "data/bible/ubg-2025/manifest.json",
+    "docs/ark-of-fire/manifest.json",
+    "factory/singing-bible/02_TEKSTY_DO_SUNO/GEN-002/MANIFEST_GEN-002.json",
+    "go/manifest.webmanifest",
+    "lumi-kids/app/manifest.webmanifest",
+    "manifest-ai.json",
+    "manifest-lumi.json",
+    "manifest-lumina.json",
+    "manifest-tv.json",
+    "manifest.json",
+    "portals/kultura/manifest.json",
+    "sba/manifest.json",
+    "test/katolik/manifest.webmanifest"
+  ],
+  "desktopClientFiles": [
+    "aplikacje/wyszukiwarka-windows/Wyszukiwarka-CC-Setup-2.4.1.exe",
+    "aplikacje/wyszukiwarka-windows/Wyszukiwarka-CC-Setup.exe",
+    "js/cc-windows-app-banner.js",
+    "list_tracks.ps1",
+    "Register-WorshipSync.ps1",
+    "restore_accordion.ps1",
+    "scripts/cc-ram-guard.ps1",
+    "scripts/click_obs_normal.ps1",
+    "scripts/deploy_nadajnik_stabilization.ps1",
+    "scripts/firebase-hosting-preflight.ps1",
+    "scripts/inspect_aitum_audio.ps1",
+    "scripts/inspect_openbot.ps1",
+    "scripts/kill_profile_chrome.ps1",
+    "scripts/launch_obs_task.ps1",
+    "scripts/restart_robert_output.ps1",
+    "scripts/restore_pp.ps1",
+    "scripts/run_apokalipsa_dunkel_daily.ps1",
+    "scripts/run_clicker_task.ps1",
+    "scripts/run_gbp_daily.ps1",
+    "scripts/set_service_key.ps1",
+    "scripts/start_obs_remote.ps1",
+    "scripts/straznik-wydanie-20261007.ps1",
+    "scripts/straznik-wydanie-kanaly-20261008.ps1",
+    "scripts/temp_key.ps1",
+    "scripts/temp_men.ps1",
+    "scripts/temp_update_key.ps1",
+    "scripts/update_cctv_key.ps1",
+    "scripts/update_output_key.ps1",
+    "scripts/update_specific_keys.ps1",
+    "scripts/update_women_key.ps1",
+    "setup_daily_routine.ps1",
+    "setup_worship_sync.ps1",
+    "sync-lumina.ps1",
+    "sync_worship_playlist.ps1",
+    "windows_tools/share_to_lumina.ps1"
+  ],
+  "sqlTables": [
+    {
+      "file": "docs/bible-intelligence/schemas.sql",
+      "tables": [
+        "sources",
+        "editions",
+        "books",
+        "verses",
+        "tokens",
+        "lemmas",
+        "cross_references",
+        "places",
+        "topics",
+        "topic_links",
+        "media",
+        "media_segments"
+      ]
+    },
+    {
+      "file": "integracja/schema.sql",
+      "tables": [
+        "cc_support_preferences",
+        "cc_verified_support"
+      ]
+    },
+    {
+      "file": "migrations/0003_cc_mission_calendar.sql",
+      "tables": [
+        "mc_users",
+        "mc_events",
+        "mc_occurrence_overrides",
+        "mc_api_clients",
+        "mc_push_subscriptions",
+        "mc_audit_log",
+        "mc_outbox"
+      ]
+    },
+    {
+      "file": "migrations/0004_ark_of_fire_contest.sql",
+      "tables": [
+        "ark_contest_entries",
+        "ark_contest_config",
+        "ark_contest_rate_limits"
+      ]
+    },
+    {
+      "file": "migrations/0005_prayer_40dm.sql",
+      "tables": [
+        "prayer_40dm_confirmations"
+      ]
+    },
+    {
+      "file": "migrations/001_cc_newsletter.sql",
+      "tables": [
+        "newsletter_subscribers",
+        "newsletter_topics",
+        "newsletter_preferences",
+        "newsletter_consent_events",
+        "newsletter_tokens",
+        "newsletter_campaigns",
+        "newsletter_deliveries",
+        "newsletter_suppressions"
+      ]
+    },
+    {
+      "file": "migrations/ai-cost/0001_daily_attempts.sql",
+      "tables": [
+        "ai_daily_attempts"
+      ]
+    },
+    {
+      "file": "migrations/ai-cost/0002_ai_feedback.sql",
+      "tables": [
+        "ai_feedback"
+      ]
+    },
+    {
+      "file": "migrations/ai-cost/0003_canva_oauth.sql",
+      "tables": [
+        "canva_oauth_states",
+        "canva_oauth_sessions"
+      ]
+    },
+    {
+      "file": "migrations/moj-kosciol/0001_init.sql",
+      "tables": [
+        "mk_licenses",
+        "mk_churches",
+        "mk_memberships",
+        "mk_services",
+        "mk_agenda_items",
+        "mk_live_states",
+        "mk_announcements",
+        "mk_giving_targets",
+        "mk_private_notes",
+        "mk_study_groups",
+        "mk_lesson_sessions",
+        "mk_personal_study_progress",
+        "mk_events",
+        "mk_event_rsvps",
+        "mk_church_follows",
+        "mk_notification_preferences",
+        "mk_volunteer_opportunities",
+        "mk_prayer_requests",
+        "mk_moderation_reports",
+        "mk_audit_logs"
+      ]
+    },
+    {
+      "file": "migrations/seed_mission_routines.sql",
+      "tables": []
+    },
+    {
+      "file": "migrations/topten/0001_topten.sql",
+      "tables": [
+        "topten_tracks",
+        "topten_nominations",
+        "topten_events",
+        "topten_follows",
+        "topten_push_subscriptions",
+        "topten_notifications",
+        "topten_audit_log"
+      ]
+    },
+    {
+      "file": "migrations/topten/0002_naturalna_rywalizacja.sql",
+      "tables": [
+        "topten_flags",
+        "topten_weeks",
+        "topten_week_roster",
+        "topten_week_standings",
+        "topten_awards",
+        "topten_roster_transitions",
+        "topten_song_archive",
+        "topten_week_totals"
+      ]
+    },
+    {
+      "file": "migrations/topten/0003_alerty_glosow.sql",
+      "tables": []
+    },
+    {
+      "file": "scripts/d1_mission_control_schema.sql",
+      "tables": [
+        "command_queue",
+        "daily_inspirations",
+        "whatsapp_groups",
+        "system_status"
+      ]
+    }
+  ],
+  "workerRoutes": [
+    "/api/40dm/counter",
+    "/api/admin/agents-map",
+    "/api/ai",
+    "/api/ai-dla-jezusa/v1",
+    "/api/ai/",
+    "/api/analytics-mc",
+    "/api/answer",
+    "/api/ark-contest",
+    "/api/assistant/idea",
+    "/api/auth/me",
+    "/api/bible/ubg/info",
+    "/api/biblijne-uwielbienie/patron/acknowledgments",
+    "/api/biblijne-uwielbienie/patron/config",
+    "/api/biblijne-uwielbienie/patron/declare",
+    "/api/bu/v1/",
+    "/api/calendar",
+    "/api/cc-support/",
+    "/api/cc-support/consent",
+    "/api/cc-support/session",
+    "/api/cc-support/thanks",
+    "/api/direction/ai-direct",
+    "/api/drama/generate-script",
+    "/api/elevenlabs/voices",
+    "/api/kazania/",
+    "/api/keys/validate-gemini",
+    "/api/live/news",
+    "/api/lumi-chat",
+    "/api/mc/",
+    "/api/mc/inspirations/today",
+    "/api/mc/queue/pending",
+    "/api/mc/queue/push",
+    "/api/mc/queue/update",
+    "/api/mc/status",
+    "/api/milion/count",
+    "/api/mission-calendar",
+    "/api/moj-kosciol/v1",
+    "/api/newsletter",
+    "/api/search-rag",
+    "/api/spiritual-sounds/feed",
+    "/api/spiritual-sounds/playlist",
+    "/api/topten/",
+    "/api/tresci-18/",
+    "/api/tts/synthesize",
+    "/api/volunteer-applications",
+    "/api/wolontariat"
+  ],
+  "apiEndpointsCalled": [
+    {
+      "endpoint": "/api/milion/count",
+      "callerCount": 11,
+      "callers": [
+        "_worker.js",
+        "embed/milion-counter.html",
+        "embed/milion-counter/index.html",
+        "js/cc-radio-milion.js",
+        "milion.html",
+        "milion/index.html",
+        "tests/biblia-spiewana-live-karaoke.test.mjs",
+        "tests/ewangelia-premium.test.mjs",
+        "widget.html",
+        "widget/index.html"
+      ]
+    },
+    {
+      "endpoint": "/api/newsletter/subscribe",
+      "callerCount": 5,
+      "callers": [
+        "js/cc-newsletter.js",
+        "newsletter.html",
+        "newsletter/index.html",
+        "services/cc-newsletter/newsletter-service.js",
+        "tests/cc-newsletter-live-letter.test.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/newsletter/manage/request-link",
+      "callerCount": 5,
+      "callers": [
+        "js/cc-newsletter.js",
+        "newsletter.html",
+        "newsletter/index.html",
+        "services/cc-newsletter/newsletter-service.js",
+        "tests/cc-newsletter-live-letter.test.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/keys/validate-gemini",
+      "callerCount": 4,
+      "callers": [
+        "_worker.js",
+        "assets/index-DDaZyPX9.js",
+        "assets/index-Ir_puCg5.js",
+        "studio-assets/index-D9ucwiys.js"
+      ]
+    },
+    {
+      "endpoint": "/api/elevenlabs/voices",
+      "callerCount": 4,
+      "callers": [
+        "_worker.js",
+        "assets/index-DDaZyPX9.js",
+        "assets/index-Ir_puCg5.js",
+        "studio-assets/index-D9ucwiys.js"
+      ]
+    },
+    {
+      "endpoint": "/api/drama/generate-script",
+      "callerCount": 4,
+      "callers": [
+        "_worker.js",
+        "assets/index-DDaZyPX9.js",
+        "assets/index-Ir_puCg5.js",
+        "studio-assets/index-D9ucwiys.js"
+      ]
+    },
+    {
+      "endpoint": "/api/direction/ai-direct",
+      "callerCount": 4,
+      "callers": [
+        "_worker.js",
+        "assets/index-DDaZyPX9.js",
+        "assets/index-Ir_puCg5.js",
+        "studio-assets/index-D9ucwiys.js"
+      ]
+    },
+    {
+      "endpoint": "/api/tts/synthesize",
+      "callerCount": 4,
+      "callers": [
+        "_worker.js",
+        "assets/index-DDaZyPX9.js",
+        "assets/index-Ir_puCg5.js",
+        "studio-assets/index-D9ucwiys.js"
+      ]
+    },
+    {
+      "endpoint": "/api/newsletter/preferences",
+      "callerCount": 4,
+      "callers": [
+        "newsletter.html",
+        "newsletter/index.html",
+        "services/cc-newsletter/newsletter-service.js",
+        "tests/cc-newsletter-live-letter.test.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/newsletter/unsubscribe",
+      "callerCount": 4,
+      "callers": [
+        "newsletter.html",
+        "newsletter/index.html",
+        "services/cc-newsletter/newsletter-service.js",
+        "tests/cc-newsletter-live-letter.test.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/biblijne-uwielbienie/patron/declare",
+      "callerCount": 4,
+      "callers": [
+        "_worker.js",
+        "biblijne-uwielbienie.html",
+        "biblijne-uwielbienie/index.html",
+        "tests/biblijne-uwielbienie.test.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/plugins",
+      "callerCount": 3,
+      "callers": [
+        "ai/app.js",
+        "services/ai-dla-jezusa/api-v1.js",
+        "test/bible-scholar/index.html"
+      ]
+    },
+    {
+      "endpoint": "/api/bu/v1",
+      "callerCount": 3,
+      "callers": [
+        "assets/bu/karaoke-top100.js",
+        "biblijne-uwielbienie.html",
+        "biblijne-uwielbienie/index.html"
+      ]
+    },
+    {
+      "endpoint": "/api/bible/ubg/chapter",
+      "callerCount": 3,
+      "callers": [
+        "assets/index-DDaZyPX9.js",
+        "assets/index-Ir_puCg5.js",
+        "studio-assets/index-D9ucwiys.js"
+      ]
+    },
+    {
+      "endpoint": "/api/tts/clear-cache",
+      "callerCount": 3,
+      "callers": [
+        "assets/index-DDaZyPX9.js",
+        "assets/index-Ir_puCg5.js",
+        "studio-assets/index-D9ucwiys.js"
+      ]
+    },
+    {
+      "endpoint": "/api/audio/render-master",
+      "callerCount": 3,
+      "callers": [
+        "assets/index-DDaZyPX9.js",
+        "assets/index-Ir_puCg5.js",
+        "studio-assets/index-D9ucwiys.js"
+      ]
+    },
+    {
+      "endpoint": "/api/video/render-mp4",
+      "callerCount": 3,
+      "callers": [
+        "assets/index-DDaZyPX9.js",
+        "assets/index-Ir_puCg5.js",
+        "studio-assets/index-D9ucwiys.js"
+      ]
+    },
+    {
+      "endpoint": "/api/assistant/idea",
+      "callerCount": 3,
+      "callers": [
+        "_worker.js",
+        "js/cc-assistant.js",
+        "tests/cc-assistant-e2e.test.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/tresci-18/",
+      "callerCount": 3,
+      "callers": [
+        "_worker.js",
+        "js/ksiazki.js",
+        "js/prawda-bez-filtra-brama.js"
+      ]
+    },
+    {
+      "endpoint": "/api/bu/v1/ranking",
+      "callerCount": 3,
+      "callers": [
+        "lib/bu-voting-worker.js",
+        "scripts/test-bu-karaoke-top100-playwright.mjs",
+        "scripts/verify-hero-karaoke-render.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/bu/v1/my-votes",
+      "callerCount": 3,
+      "callers": [
+        "lib/bu-voting-worker.js",
+        "scripts/test-bu-karaoke-top100-playwright.mjs",
+        "scripts/verify-hero-karaoke-render.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/moj-kosciol/v1",
+      "callerCount": 3,
+      "callers": [
+        "_worker.js",
+        "scripts/moj-kosciol-e2e.mjs",
+        "test/sba/moj-kosciol/app.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1",
+      "callerCount": 3,
+      "callers": [
+        "_worker.js",
+        "services/ai-dla-jezusa/api-v1.js",
+        "tests/ai-p0-security.test.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/newsletter/public-stats",
+      "callerCount": 3,
+      "callers": [
+        "newsletter.html",
+        "newsletter/index.html",
+        "services/cc-newsletter/newsletter-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/newsletter/confirm",
+      "callerCount": 3,
+      "callers": [
+        "newsletter.html",
+        "newsletter/index.html",
+        "services/cc-newsletter/newsletter-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/40dm/counter",
+      "callerCount": 2,
+      "callers": [
+        "40DM/community.js",
+        "_worker.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/chat",
+      "callerCount": 2,
+      "callers": [
+        "ai/app.js",
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/owner/session",
+      "callerCount": 2,
+      "callers": [
+        "ai/app.js",
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/owner/action",
+      "callerCount": 2,
+      "callers": [
+        "ai/app.js",
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/tts/synthesize",
+      "callerCount": 2,
+      "callers": [
+        "ai/app.js",
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/feedback",
+      "callerCount": 2,
+      "callers": [
+        "ai/app.js",
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/health",
+      "callerCount": 2,
+      "callers": [
+        "ai/app.js",
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/openapi.json",
+      "callerCount": 2,
+      "callers": [
+        "ai/app.js",
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/canva/oauth/disconnect",
+      "callerCount": 2,
+      "callers": [
+        "ai/app.js",
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/canva/brief",
+      "callerCount": 2,
+      "callers": [
+        "ai/app.js",
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/canva/draft",
+      "callerCount": 2,
+      "callers": [
+        "ai/app.js",
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/tts/session",
+      "callerCount": 2,
+      "callers": [
+        "ai/app.js",
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/transcribe",
+      "callerCount": 2,
+      "callers": [
+        "ai/app.js",
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ark-contest/status",
+      "callerCount": 2,
+      "callers": [
+        "ArkOfFire/assets/app.js",
+        "services/cc-ark-contest/contest-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ark-contest/submit",
+      "callerCount": 2,
+      "callers": [
+        "ArkOfFire/assets/app.js",
+        "services/cc-ark-contest/contest-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/cc-support",
+      "callerCount": 2,
+      "callers": [
+        "assets/cc-support/support-pilot.js",
+        "assets/cc-support/support.js"
+      ]
+    },
+    {
+      "endpoint": "/api/mission-calendar/auth/session",
+      "callerCount": 2,
+      "callers": [
+        "ccMC/app.js",
+        "tests/cc-mission-calendar.test.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/lumi-chat",
+      "callerCount": 2,
+      "callers": [
+        "_worker.js",
+        "components/cc-global-chat-button.js"
+      ]
+    },
+    {
+      "endpoint": "/api/topten/charts",
+      "callerCount": 2,
+      "callers": [
+        "components/cc-topten-card.js",
+        "services/topten/topten-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/answer",
+      "callerCount": 2,
+      "callers": [
+        "_worker.js",
+        "data/cc-search-rag-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/cc-support/",
+      "callerCount": 2,
+      "callers": [
+        "_worker.js",
+        "integracja/support-api.js"
+      ]
+    },
+    {
+      "endpoint": "/api/cc-support/thanks",
+      "callerCount": 2,
+      "callers": [
+        "_worker.js",
+        "integracja/support-api.js"
+      ]
+    },
+    {
+      "endpoint": "/api/cc-support/session",
+      "callerCount": 2,
+      "callers": [
+        "_worker.js",
+        "integracja/support-api.js"
+      ]
+    },
+    {
+      "endpoint": "/api/cc-support/consent",
+      "callerCount": 2,
+      "callers": [
+        "_worker.js",
+        "integracja/support-api.js"
+      ]
+    },
+    {
+      "endpoint": "/api/admin/agents-map",
+      "callerCount": 2,
+      "callers": [
+        "_worker.js",
+        "js/mapa-ekosystemu.js"
+      ]
+    },
+    {
+      "endpoint": "/api/kazania/community",
+      "callerCount": 2,
+      "callers": [
+        "kazania/kazania.js",
+        "services/kazania/kazania-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/kazania/submit",
+      "callerCount": 2,
+      "callers": [
+        "kazania/kazania.js",
+        "services/kazania/kazania-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/kazania/moderate",
+      "callerCount": 2,
+      "callers": [
+        "kazania/kazania.js",
+        "services/kazania/kazania-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/kazania/item/",
+      "callerCount": 2,
+      "callers": [
+        "kazania/kazania.js",
+        "services/kazania/kazania-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/sources",
+      "callerCount": 2,
+      "callers": [
+        "scripts/ccn-editorial-panel.html",
+        "scripts/ccn-editorial-panel.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/intake",
+      "callerCount": 2,
+      "callers": [
+        "scripts/ccn-editorial-panel.html",
+        "scripts/ccn-editorial-panel.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/queue",
+      "callerCount": 2,
+      "callers": [
+        "scripts/ccn-editorial-panel.html",
+        "scripts/ccn-editorial-panel.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/action",
+      "callerCount": 2,
+      "callers": [
+        "scripts/ccn-editorial-panel.html",
+        "scripts/ccn-editorial-panel.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/stage",
+      "callerCount": 2,
+      "callers": [
+        "scripts/ccn-editorial-panel.html",
+        "scripts/ccn-editorial-panel.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/health",
+      "callerCount": 2,
+      "callers": [
+        "server.js",
+        "werset-dnia/server.cjs"
+      ]
+    },
+    {
+      "endpoint": "/api/wolontariat",
+      "callerCount": 2,
+      "callers": [
+        "_worker.js",
+        "server.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/scholar/licenses",
+      "callerCount": 2,
+      "callers": [
+        "services/ai-dla-jezusa/api-v1.js",
+        "test/bible-scholar/index.html"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/canva/oauth/start",
+      "callerCount": 2,
+      "callers": [
+        "services/ai-dla-jezusa/api-v1.js",
+        "services/ai-dla-jezusa/canva-adapter.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ark-contest/admin/entries",
+      "callerCount": 2,
+      "callers": [
+        "ArkOfFire/admin/index.html",
+        "services/cc-ark-contest/contest-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ark-contest/admin/config",
+      "callerCount": 2,
+      "callers": [
+        "ArkOfFire/admin/index.html",
+        "services/cc-ark-contest/contest-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ark-contest/admin/notify-winner",
+      "callerCount": 2,
+      "callers": [
+        "ArkOfFire/admin/index.html",
+        "services/cc-ark-contest/contest-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/topten/cycles",
+      "callerCount": 2,
+      "callers": [
+        "services/topten/topten-service.js",
+        "topTEN/app.js"
+      ]
+    },
+    {
+      "endpoint": "/api/topten/youtube",
+      "callerCount": 2,
+      "callers": [
+        "services/topten/topten-service.js",
+        "topTEN/app.js"
+      ]
+    },
+    {
+      "endpoint": "/api/topten/archive",
+      "callerCount": 2,
+      "callers": [
+        "services/topten/topten-service.js",
+        "topTEN/app.js"
+      ]
+    },
+    {
+      "endpoint": "/api/topten/me",
+      "callerCount": 2,
+      "callers": [
+        "services/topten/topten-service.js",
+        "topTEN/app.js"
+      ]
+    },
+    {
+      "endpoint": "/api/topten/nominations",
+      "callerCount": 2,
+      "callers": [
+        "services/topten/topten-service.js",
+        "topTEN/nominacje/index.html"
+      ]
+    },
+    {
+      "endpoint": "/api/topten/push/key",
+      "callerCount": 2,
+      "callers": [
+        "services/topten/topten-service.js",
+        "topTEN/app.js"
+      ]
+    },
+    {
+      "endpoint": "/api/topten/push/subscribe",
+      "callerCount": 2,
+      "callers": [
+        "services/topten/topten-service.js",
+        "topTEN/app.js"
+      ]
+    },
+    {
+      "endpoint": "/api/topten/push/pending",
+      "callerCount": 2,
+      "callers": [
+        "services/topten/topten-service.js",
+        "topTEN/sw.js"
+      ]
+    },
+    {
+      "endpoint": "/api/topten/admin/nominations",
+      "callerCount": 2,
+      "callers": [
+        "services/topten/topten-service.js",
+        "topTEN/panel/index.html"
+      ]
+    },
+    {
+      "endpoint": "/api/topten/admin/events",
+      "callerCount": 2,
+      "callers": [
+        "services/topten/topten-service.js",
+        "topTEN/panel/index.html"
+      ]
+    },
+    {
+      "endpoint": "/api/topten/admin/alerts",
+      "callerCount": 2,
+      "callers": [
+        "services/topten/topten-service.js",
+        "topTEN/panel/index.html"
+      ]
+    },
+    {
+      "endpoint": "/api/topten/admin/flags",
+      "callerCount": 2,
+      "callers": [
+        "services/topten/topten-service.js",
+        "topTEN/panel/index.html"
+      ]
+    },
+    {
+      "endpoint": "/api/topten/admin/roster/preview-next",
+      "callerCount": 2,
+      "callers": [
+        "services/topten/topten-service.js",
+        "topTEN/panel/index.html"
+      ]
+    },
+    {
+      "endpoint": "/api/topten/admin/mail-retry",
+      "callerCount": 2,
+      "callers": [
+        "services/topten/topten-service.js",
+        "topTEN/panel/index.html"
+      ]
+    },
+    {
+      "endpoint": "/api/biblijne-uwielbienie/patron/config",
+      "callerCount": 2,
+      "callers": [
+        "_worker.js",
+        "tests/biblijne-uwielbienie.test.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/biblijne-uwielbienie/patron/acknowledgments",
+      "callerCount": 2,
+      "callers": [
+        "_worker.js",
+        "tests/biblijne-uwielbienie.test.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/bu/v1/",
+      "callerCount": 2,
+      "callers": [
+        "_worker.js",
+        "tests/bu-karaoke-top100.test.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/ai",
+      "callerCount": 2,
+      "callers": [
+        "_worker.js",
+        "tests/cc-ai-gateway/runtime.test.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/mission-calendar/me",
+      "callerCount": 1,
+      "callers": [
+        "ccMC/app.js"
+      ]
+    },
+    {
+      "endpoint": "/api/search-rag/health",
+      "callerCount": 1,
+      "callers": [
+        "data/cc-search-rag-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/admin",
+      "callerCount": 1,
+      "callers": [
+        "js/cc-assistant.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai/complete",
+      "callerCount": 1,
+      "callers": [
+        "lib/cc-ai-gateway/index.js"
+      ]
+    },
+    {
+      "endpoint": "/api/version",
+      "callerCount": 1,
+      "callers": [
+        "server.js"
+      ]
+    },
+    {
+      "endpoint": "/api/sync-cuda",
+      "callerCount": 1,
+      "callers": [
+        "server.js"
+      ]
+    },
+    {
+      "endpoint": "/api/cuda-today",
+      "callerCount": 1,
+      "callers": [
+        "server.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/mcp",
+      "callerCount": 1,
+      "callers": [
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/mcp/",
+      "callerCount": 1,
+      "callers": [
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/mcp-clients",
+      "callerCount": 1,
+      "callers": [
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/plugins/package-plan",
+      "callerCount": 1,
+      "callers": [
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/scholar/lexicon",
+      "callerCount": 1,
+      "callers": [
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/scholar/tokens",
+      "callerCount": 1,
+      "callers": [
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/scholar/xrefs",
+      "callerCount": 1,
+      "callers": [
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/scholar/concordance",
+      "callerCount": 1,
+      "callers": [
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/scholar/compare",
+      "callerCount": 1,
+      "callers": [
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/scholar/study-questions",
+      "callerCount": 1,
+      "callers": [
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/scholar/study-template",
+      "callerCount": 1,
+      "callers": [
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/scholar/mind-map-seed",
+      "callerCount": 1,
+      "callers": [
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/scholar/morphology",
+      "callerCount": 1,
+      "callers": [
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/scholar/entities",
+      "callerCount": 1,
+      "callers": [
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/scholar/synopsis",
+      "callerCount": 1,
+      "callers": [
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/canva/oauth/callback",
+      "callerCount": 1,
+      "callers": [
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/canva/status",
+      "callerCount": 1,
+      "callers": [
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/canva/designs",
+      "callerCount": 1,
+      "callers": [
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/owner/feedback",
+      "callerCount": 1,
+      "callers": [
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/search",
+      "callerCount": 1,
+      "callers": [
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/documents/",
+      "callerCount": 1,
+      "callers": [
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/topics",
+      "callerCount": 1,
+      "callers": [
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ark-contest/admin",
+      "callerCount": 1,
+      "callers": [
+        "services/cc-ark-contest/contest-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ark-contest/admin/export",
+      "callerCount": 1,
+      "callers": [
+        "services/cc-ark-contest/contest-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/newsletter/webhooks/delivery",
+      "callerCount": 1,
+      "callers": [
+        "services/cc-newsletter/newsletter-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/newsletter/admin/gdpr",
+      "callerCount": 1,
+      "callers": [
+        "services/cc-newsletter/newsletter-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/newsletter/topics",
+      "callerCount": 1,
+      "callers": [
+        "services/cc-newsletter/newsletter-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/newsletter/manage",
+      "callerCount": 1,
+      "callers": [
+        "services/cc-newsletter/newsletter-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/newsletter/admin",
+      "callerCount": 1,
+      "callers": [
+        "services/cc-newsletter/newsletter-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/newsletter/admin/overview",
+      "callerCount": 1,
+      "callers": [
+        "services/cc-newsletter/newsletter-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/newsletter/admin/campaigns",
+      "callerCount": 1,
+      "callers": [
+        "services/cc-newsletter/newsletter-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/moj-kosciol/v1/health",
+      "callerCount": 1,
+      "callers": [
+        "services/moj-kosciol/moj-kosciol-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/moj-kosciol/v1/templates",
+      "callerCount": 1,
+      "callers": [
+        "services/moj-kosciol/moj-kosciol-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/moj-kosciol/v1/churches",
+      "callerCount": 1,
+      "callers": [
+        "services/moj-kosciol/moj-kosciol-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/moj-kosciol/v1/sabbath-school/current",
+      "callerCount": 1,
+      "callers": [
+        "services/moj-kosciol/moj-kosciol-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/moj-kosciol/v1/sabbath-school/sources",
+      "callerCount": 1,
+      "callers": [
+        "services/moj-kosciol/moj-kosciol-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/moj-kosciol/v1/sabbath-school/import-full",
+      "callerCount": 1,
+      "callers": [
+        "services/moj-kosciol/moj-kosciol-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/moj-kosciol/v1/hymns",
+      "callerCount": 1,
+      "callers": [
+        "services/moj-kosciol/moj-kosciol-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/moj-kosciol/v1/me/notes",
+      "callerCount": 1,
+      "callers": [
+        "services/moj-kosciol/moj-kosciol-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/moj-kosciol/v1/me/study-progress",
+      "callerCount": 1,
+      "callers": [
+        "services/moj-kosciol/moj-kosciol-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/moj-kosciol/v1/me/data",
+      "callerCount": 1,
+      "callers": [
+        "services/moj-kosciol/moj-kosciol-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/topten/weeks/",
+      "callerCount": 1,
+      "callers": [
+        "services/topten/topten-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/topten/debuts/queue",
+      "callerCount": 1,
+      "callers": [
+        "services/topten/topten-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/topten/songs/",
+      "callerCount": 1,
+      "callers": [
+        "services/topten/topten-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/topten/weeks/current",
+      "callerCount": 1,
+      "callers": [
+        "services/topten/topten-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/topten/admin/",
+      "callerCount": 1,
+      "callers": [
+        "services/topten/topten-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/mission-calendar/events",
+      "callerCount": 1,
+      "callers": [
+        "tests/cc-mission-calendar.test.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/mission-calendar/agents",
+      "callerCount": 1,
+      "callers": [
+        "tests/cc-mission-calendar.test.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/mission-calendar/agent/tasks",
+      "callerCount": 1,
+      "callers": [
+        "tests/cc-mission-calendar.test.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/mission-calendar/push/subscribe",
+      "callerCount": 1,
+      "callers": [
+        "tests/cc-mission-calendar.test.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/mission-calendar/push/test",
+      "callerCount": 1,
+      "callers": [
+        "tests/cc-mission-calendar.test.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/mission-calendar/autopilot/reconcile",
+      "callerCount": 1,
+      "callers": [
+        "tests/cc-mission-calendar.test.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/mission-calendar/tts",
+      "callerCount": 1,
+      "callers": [
+        "tests/cc-mission-calendar.test.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/mission-calendar/gcal/live-report",
+      "callerCount": 1,
+      "callers": [
+        "tests/cc-mission-calendar.test.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/mission-calendar/voice/emitted",
+      "callerCount": 1,
+      "callers": [
+        "tests/cc-mission-calendar.test.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/semantic-verse",
+      "callerCount": 1,
+      "callers": [
+        "werset-dnia/server.cjs"
+      ]
+    },
+    {
+      "endpoint": "/api/lumina/save-verse",
+      "callerCount": 1,
+      "callers": [
+        "werset-dnia/server.cjs"
+      ]
+    },
+    {
+      "endpoint": "/api/topten/",
+      "callerCount": 1,
+      "callers": [
+        "_worker.js"
+      ]
+    },
+    {
+      "endpoint": "/api/spiritual-sounds/feed",
+      "callerCount": 1,
+      "callers": [
+        "_worker.js"
+      ]
+    },
+    {
+      "endpoint": "/api/spiritual-sounds/playlist",
+      "callerCount": 1,
+      "callers": [
+        "_worker.js"
+      ]
+    },
+    {
+      "endpoint": "/api/kazania/",
+      "callerCount": 1,
+      "callers": [
+        "_worker.js"
+      ]
+    },
+    {
+      "endpoint": "/api/newsletter",
+      "callerCount": 1,
+      "callers": [
+        "_worker.js"
+      ]
+    },
+    {
+      "endpoint": "/api/volunteer-applications",
+      "callerCount": 1,
+      "callers": [
+        "_worker.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ark-contest",
+      "callerCount": 1,
+      "callers": [
+        "_worker.js"
+      ]
+    },
+    {
+      "endpoint": "/api/mission-calendar",
+      "callerCount": 1,
+      "callers": [
+        "_worker.js"
+      ]
+    },
+    {
+      "endpoint": "/api/calendar",
+      "callerCount": 1,
+      "callers": [
+        "_worker.js"
+      ]
+    },
+    {
+      "endpoint": "/api/analytics-mc",
+      "callerCount": 1,
+      "callers": [
+        "_worker.js"
+      ]
+    },
+    {
+      "endpoint": "/api/search-rag",
+      "callerCount": 1,
+      "callers": [
+        "_worker.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai/",
+      "callerCount": 1,
+      "callers": [
+        "_worker.js"
+      ]
+    },
+    {
+      "endpoint": "/api/bible/ubg/info",
+      "callerCount": 1,
+      "callers": [
+        "_worker.js"
+      ]
+    },
+    {
+      "endpoint": "/api/mc/",
+      "callerCount": 1,
+      "callers": [
+        "_worker.js"
+      ]
+    },
+    {
+      "endpoint": "/api/mc/queue/pending",
+      "callerCount": 1,
+      "callers": [
+        "_worker.js"
+      ]
+    },
+    {
+      "endpoint": "/api/mc/queue/push",
+      "callerCount": 1,
+      "callers": [
+        "_worker.js"
+      ]
+    },
+    {
+      "endpoint": "/api/mc/queue/update",
+      "callerCount": 1,
+      "callers": [
+        "_worker.js"
+      ]
+    },
+    {
+      "endpoint": "/api/mc/inspirations/today",
+      "callerCount": 1,
+      "callers": [
+        "_worker.js"
+      ]
+    },
+    {
+      "endpoint": "/api/mc/status",
+      "callerCount": 1,
+      "callers": [
+        "_worker.js"
+      ]
+    },
+    {
+      "endpoint": "/api/auth/me",
+      "callerCount": 1,
+      "callers": [
+        "_worker.js"
+      ]
+    },
+    {
+      "endpoint": "/api/live/news",
+      "callerCount": 1,
+      "callers": [
+        "_worker.js"
+      ]
+    },
+    {
+      "endpoint": "/api/topten/admin/nominations/",
+      "callerCount": 1,
+      "callers": [
+        "topTEN/panel/index.html"
+      ]
+    },
+    {
+      "endpoint": "/api/topten/admin/events/",
+      "callerCount": 1,
+      "callers": [
+        "topTEN/panel/index.html"
+      ]
+    },
+    {
+      "endpoint": "/api/topten/admin/weeks/",
+      "callerCount": 1,
+      "callers": [
+        "topTEN/panel/index.html"
+      ]
+    },
+    {
+      "endpoint": "/api/topten/admin/songs/",
+      "callerCount": 1,
+      "callers": [
+        "topTEN/panel/index.html"
+      ]
+    }
+  ],
+  "localStorageKeys": [
+    {
+      "key": "apok_done",
+      "fileCount": 161,
+      "files": [
+        "akademia/apokalipsa/lekcja-01.html",
+        "akademia/apokalipsa/lekcja-01/index.html",
+        "akademia/apokalipsa/lekcja-02.html",
+        "akademia/apokalipsa/lekcja-02/index.html",
+        "akademia/apokalipsa/lekcja-03.html",
+        "akademia/apokalipsa/lekcja-03/index.html",
+        "akademia/apokalipsa/lekcja-04.html",
+        "akademia/apokalipsa/lekcja-04/index.html"
+      ]
+    },
+    {
+      "key": "kc_font_pref",
+      "fileCount": 138,
+      "files": [
+        "akademia/kurscodzienny/dzien-06.html",
+        "akademia/kurscodzienny/dzien-06/index.html",
+        "akademia/kurscodzienny/dzien-07.html",
+        "akademia/kurscodzienny/dzien-07/index.html",
+        "akademia/kurscodzienny/dzien-08.html",
+        "akademia/kurscodzienny/dzien-08/index.html",
+        "akademia/kurscodzienny/dzien-09.html",
+        "akademia/kurscodzienny/dzien-09/index.html"
+      ]
+    },
+    {
+      "key": "kc_reader_font",
+      "fileCount": 82,
+      "files": [
+        "akademia/kurscodzienny/dzien-01.html",
+        "akademia/kurscodzienny/dzien-01/index.html",
+        "akademia/kurscodzienny/dzien-02.html",
+        "akademia/kurscodzienny/dzien-02/index.html",
+        "akademia/kurscodzienny/dzien-03.html",
+        "akademia/kurscodzienny/dzien-03/index.html",
+        "akademia/kurscodzienny/dzien-04.html",
+        "akademia/kurscodzienny/dzien-04/index.html"
+      ]
+    },
+    {
+      "key": "kc_reader_zoom",
+      "fileCount": 82,
+      "files": [
+        "akademia/kurscodzienny/dzien-01.html",
+        "akademia/kurscodzienny/dzien-01/index.html",
+        "akademia/kurscodzienny/dzien-02.html",
+        "akademia/kurscodzienny/dzien-02/index.html",
+        "akademia/kurscodzienny/dzien-03.html",
+        "akademia/kurscodzienny/dzien-03/index.html",
+        "akademia/kurscodzienny/dzien-04.html",
+        "akademia/kurscodzienny/dzien-04/index.html"
+      ]
+    },
+    {
+      "key": "lumina_current_user",
+      "fileCount": 33,
+      "files": [
+        "assets/biznes-index-BlRpQTJh.js",
+        "assets/kultura-index-0GR2_Agh.js",
+        "ccMC/app.js",
+        "components/cc-global-chat-button.js",
+        "components/cc-omni-search.js",
+        "holos.html",
+        "js/cc-global-auth.js",
+        "js/holos-calendar-sync.js"
+      ]
+    },
+    {
+      "key": "lumina_current_user_profile",
+      "fileCount": 32,
+      "files": [
+        "assets/biznes-index-BlRpQTJh.js",
+        "assets/kultura-index-0GR2_Agh.js",
+        "js/cc-global-auth.js",
+        "js/lumina-courses-engine.js",
+        "js/lumina-editor.js",
+        "js/lumina-followed-friends.js",
+        "js/lumina-messenger-composer.js",
+        "js/lumina-presence.js"
+      ]
+    },
+    {
+      "key": "lumina_theme",
+      "fileCount": 29,
+      "files": [
+        "embed/bar.html",
+        "embed/player.html",
+        "js/cc-course-theme.js",
+        "js/cc-mobile-edge.js",
+        "js/lumina-theme-manager.js",
+        "lumina-pilot.html",
+        "lumina-profile.html",
+        "lumina.andrzejthiel.html"
+      ]
+    },
+    {
+      "key": "lumina_my_profile",
+      "fileCount": 21,
+      "files": [
+        "assets/biznes-index-BlRpQTJh.js",
+        "assets/kultura-index-0GR2_Agh.js",
+        "js/cc-global-auth.js",
+        "js/lumina-messenger-composer.js",
+        "js/lumina-start-preferences.js",
+        "lumina-bottom-nav.js",
+        "lumina-db.js",
+        "lumina-profile.html"
+      ]
+    },
+    {
+      "key": "lumina_current_user_slug",
+      "fileCount": 17,
+      "files": [
+        "js/lumi-dashboard.js",
+        "js/lumina-groups-engine.js",
+        "js/lumina-messenger-composer.js",
+        "lumina-badges-engine.js",
+        "lumina-chat-typing.js",
+        "lumina-db.js",
+        "lumina-login.html",
+        "lumina-notifications.js"
+      ]
+    },
+    {
+      "key": "lumina_user_session",
+      "fileCount": 16,
+      "files": [
+        "ccMC/app.js",
+        "components/cc-omni-search.js",
+        "js/cc-daily-course-subscription.js",
+        "js/cc-global-auth.js",
+        "lumina-bottom-nav.js",
+        "lumina-db.js",
+        "mojeradio/index.html",
+        "portals/cc-global/src/auth.js"
+      ]
+    },
+    {
+      "key": "lumina_lang",
+      "fileCount": 16,
+      "files": [
+        "components/cc-omni-search.js",
+        "js/cc-polonia-hub.js",
+        "js/cc-universal-tts.js",
+        "js/lumina-speech-reader.js",
+        "kalendarz.html",
+        "lumina-i18n.js",
+        "lumina-profile.html",
+        "lumina.ccwomen.html"
+      ]
+    },
+    {
+      "key": "cc_theme",
+      "fileCount": 10,
+      "files": [
+        "cc-semantic-index/scripts/build-index.mjs",
+        "indeks.html",
+        "indeks/index.html",
+        "index/index.html",
+        "polityka-redakcyjna.html",
+        "polityka-redakcyjna/index.html",
+        "scripts/verify-mobile-szukaj.mjs",
+        "semantic-index.html"
+      ]
+    },
+    {
+      "key": "cc_user_lang_choice",
+      "fileCount": 9,
+      "files": [
+        "components/cc-omni-search.js",
+        "js/cc-universal-tts.js",
+        "js/lumina-speech-reader.js",
+        "master-live.html",
+        "master.html",
+        "master/index.html",
+        "scripts/apply_master_fixes.mjs",
+        "test/wyszukiwarka/cc-omni-search-test.js"
+      ]
+    },
+    {
+      "key": "lumina_cloud_posts_cache",
+      "fileCount": 8,
+      "files": [
+        "js/lumina-messenger-composer.js",
+        "lumina-admin-profile-suite.js",
+        "lumina-db.js",
+        "lumina-profile.html",
+        "lumina-sharing-suite.js",
+        "lumina.jolawojcik.html",
+        "lumina.studiodobregoslowa.html",
+        "lumina.wiolettarogowska.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_11_",
+      "fileCount": 8,
+      "files": [
+        "akademia/kurscodzienny/dzien-11.html",
+        "akademia/kurscodzienny/dzien-11/index.html",
+        "akademia/kurscodzienny/dzien-12.html",
+        "akademia/kurscodzienny/dzien-12/index.html",
+        "kursy/kurscodzienny/dzien-11.html",
+        "kursy/kurscodzienny/dzien-11/index.html",
+        "kursy/kurscodzienny/dzien-12.html",
+        "kursy/kurscodzienny/dzien-12/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_11_checklist",
+      "fileCount": 8,
+      "files": [
+        "akademia/kurscodzienny/dzien-11.html",
+        "akademia/kurscodzienny/dzien-11/index.html",
+        "akademia/kurscodzienny/dzien-12.html",
+        "akademia/kurscodzienny/dzien-12/index.html",
+        "kursy/kurscodzienny/dzien-11.html",
+        "kursy/kurscodzienny/dzien-11/index.html",
+        "kursy/kurscodzienny/dzien-12.html",
+        "kursy/kurscodzienny/dzien-12/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_11_complete",
+      "fileCount": 8,
+      "files": [
+        "akademia/kurscodzienny/dzien-11.html",
+        "akademia/kurscodzienny/dzien-11/index.html",
+        "akademia/kurscodzienny/dzien-12.html",
+        "akademia/kurscodzienny/dzien-12/index.html",
+        "kursy/kurscodzienny/dzien-11.html",
+        "kursy/kurscodzienny/dzien-11/index.html",
+        "kursy/kurscodzienny/dzien-12.html",
+        "kursy/kurscodzienny/dzien-12/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_11_faith",
+      "fileCount": 8,
+      "files": [
+        "akademia/kurscodzienny/dzien-11.html",
+        "akademia/kurscodzienny/dzien-11/index.html",
+        "akademia/kurscodzienny/dzien-12.html",
+        "akademia/kurscodzienny/dzien-12/index.html",
+        "kursy/kurscodzienny/dzien-11.html",
+        "kursy/kurscodzienny/dzien-11/index.html",
+        "kursy/kurscodzienny/dzien-12.html",
+        "kursy/kurscodzienny/dzien-12/index.html"
+      ]
+    },
+    {
+      "key": "lumina_profile_",
+      "fileCount": 7,
+      "files": [
+        "js/lumina-community-posts.js",
+        "js/lumina-db-profiles.js",
+        "js/lumina-editor.js",
+        "lumina-admin-profile-suite.js",
+        "lumina-db.js",
+        "lumina-premium-video-avatar.js",
+        "lumina-profile.html"
+      ]
+    },
+    {
+      "key": "lumina_cookie_consent",
+      "fileCount": 7,
+      "files": [
+        "lumina-bottom-nav.js",
+        "lumina-profile.html",
+        "lumina-safety.html",
+        "lumina.cezaryrogowski.html",
+        "lumina.wiolettarogowska.html",
+        "uslugi.html",
+        "uslugi/index.html"
+      ]
+    },
+    {
+      "key": "cc-radio-skin",
+      "fileCount": 7,
+      "files": [
+        "mojeradio/index.html",
+        "radiostyle/index.html",
+        "skin/index.html",
+        "skins.html",
+        "skins/index.html",
+        "vibe.html",
+        "vibe/index.html"
+      ]
+    },
+    {
+      "key": "cc_app_start_choice",
+      "fileCount": 6,
+      "files": [
+        "assets/biznes-index-BlRpQTJh.js",
+        "assets/kultura-index-0GR2_Agh.js",
+        "portals/kultura/components/LoginScreen.tsx",
+        "scripts/capture_lumina_light.cjs",
+        "scripts/capture_lumina_portal_light.cjs",
+        "scripts/test_screens.cjs"
+      ]
+    },
+    {
+      "key": "kc_dzien_23_checklist",
+      "fileCount": 5,
+      "files": [
+        "akademia/kurscodzienny/dzien-23.html",
+        "akademia/kurscodzienny/dzien-23/index.html",
+        "kursy/kurscodzienny/dzien-23.html",
+        "kursy/kurscodzienny/dzien-23/index.html",
+        "scripts/create-day23-files.mjs"
+      ]
+    },
+    {
+      "key": "kc_dzien_23_complete",
+      "fileCount": 5,
+      "files": [
+        "akademia/kurscodzienny/dzien-23.html",
+        "akademia/kurscodzienny/dzien-23/index.html",
+        "kursy/kurscodzienny/dzien-23.html",
+        "kursy/kurscodzienny/dzien-23/index.html",
+        "scripts/create-day23-files.mjs"
+      ]
+    },
+    {
+      "key": "kc_dzien_23_faith",
+      "fileCount": 5,
+      "files": [
+        "akademia/kurscodzienny/dzien-23.html",
+        "akademia/kurscodzienny/dzien-23/index.html",
+        "kursy/kurscodzienny/dzien-23.html",
+        "kursy/kurscodzienny/dzien-23/index.html",
+        "scripts/create-day23-files.mjs"
+      ]
+    },
+    {
+      "key": "kc_day24_quiz",
+      "fileCount": 5,
+      "files": [
+        "akademia/kurscodzienny/dzien-24.html",
+        "akademia/kurscodzienny/dzien-24/index.html",
+        "kursy/kurscodzienny/dzien-24.html",
+        "kursy/kurscodzienny/dzien-24/index.html",
+        "scripts/create-day24-files.mjs"
+      ]
+    },
+    {
+      "key": "kc_day24_completed",
+      "fileCount": 5,
+      "files": [
+        "akademia/kurscodzienny/dzien-24.html",
+        "akademia/kurscodzienny/dzien-24/index.html",
+        "kursy/kurscodzienny/dzien-24.html",
+        "kursy/kurscodzienny/dzien-24/index.html",
+        "scripts/create-day24-files.mjs"
+      ]
+    },
+    {
+      "key": "kc_dzien_21_",
+      "fileCount": 5,
+      "files": [
+        "akademia/kurscodzienny/dzien-21.html",
+        "akademia/kurscodzienny/dzien-21/index.html",
+        "kursy/kurscodzienny/dzien-21.html",
+        "kursy/kurscodzienny/dzien-21/index.html",
+        "scripts/generate-day21-lesson.mjs"
+      ]
+    },
+    {
+      "key": "kc_dzien_21_checklist",
+      "fileCount": 5,
+      "files": [
+        "akademia/kurscodzienny/dzien-21.html",
+        "akademia/kurscodzienny/dzien-21/index.html",
+        "kursy/kurscodzienny/dzien-21.html",
+        "kursy/kurscodzienny/dzien-21/index.html",
+        "scripts/generate-day21-lesson.mjs"
+      ]
+    },
+    {
+      "key": "kc_dzien_21_complete",
+      "fileCount": 5,
+      "files": [
+        "akademia/kurscodzienny/dzien-21.html",
+        "akademia/kurscodzienny/dzien-21/index.html",
+        "kursy/kurscodzienny/dzien-21.html",
+        "kursy/kurscodzienny/dzien-21/index.html",
+        "scripts/generate-day21-lesson.mjs"
+      ]
+    },
+    {
+      "key": "kc_dzien_21_faith",
+      "fileCount": 5,
+      "files": [
+        "akademia/kurscodzienny/dzien-21.html",
+        "akademia/kurscodzienny/dzien-21/index.html",
+        "kursy/kurscodzienny/dzien-21.html",
+        "kursy/kurscodzienny/dzien-21/index.html",
+        "scripts/generate-day21-lesson.mjs"
+      ]
+    },
+    {
+      "key": "kc_day25_quiz",
+      "fileCount": 5,
+      "files": [
+        "akademia/kurscodzienny/dzien-25.html",
+        "akademia/kurscodzienny/dzien-25/index.html",
+        "kursy/kurscodzienny/dzien-25.html",
+        "kursy/kurscodzienny/dzien-25/index.html",
+        "scripts/generate-day25-lesson.mjs"
+      ]
+    },
+    {
+      "key": "kc_day25_completed",
+      "fileCount": 5,
+      "files": [
+        "akademia/kurscodzienny/dzien-25.html",
+        "akademia/kurscodzienny/dzien-25/index.html",
+        "kursy/kurscodzienny/dzien-25.html",
+        "kursy/kurscodzienny/dzien-25/index.html",
+        "scripts/generate-day25-lesson.mjs"
+      ]
+    },
+    {
+      "key": "kc_day32_quiz",
+      "fileCount": 5,
+      "files": [
+        "akademia/kurscodzienny/dzien-32.html",
+        "akademia/kurscodzienny/dzien-32/index.html",
+        "kursy/kurscodzienny/dzien-32.html",
+        "kursy/kurscodzienny/dzien-32/index.html",
+        "scripts/generate-day32-html-and-sync.mjs"
+      ]
+    },
+    {
+      "key": "kc_day32_completed",
+      "fileCount": 5,
+      "files": [
+        "akademia/kurscodzienny/dzien-32.html",
+        "akademia/kurscodzienny/dzien-32/index.html",
+        "kursy/kurscodzienny/dzien-32.html",
+        "kursy/kurscodzienny/dzien-32/index.html",
+        "scripts/generate-day32-html-and-sync.mjs"
+      ]
+    },
+    {
+      "key": "cc_real_total",
+      "fileCount": 5,
+      "files": [
+        "embed/milion-counter.html",
+        "embed/milion-counter/index.html",
+        "radio_christian_culture_widget_milion.html",
+        "widget.html",
+        "widget/index.html"
+      ]
+    },
+    {
+      "key": "cc_million_v4_reset",
+      "fileCount": 5,
+      "files": [
+        "embed/milion-counter.html",
+        "embed/milion-counter/index.html",
+        "radio_christian_culture_widget_milion.html",
+        "widget.html",
+        "widget/index.html"
+      ]
+    },
+    {
+      "key": "cc_team",
+      "fileCount": 4,
+      "files": [
+        "40DM/analytics.js",
+        "ai/app.js",
+        "js/cc-analytics.js",
+        "the-journal/analytics.js"
+      ]
+    },
+    {
+      "key": "ekocc_locale",
+      "fileCount": 4,
+      "files": [
+        "ArkOfFire/assets/app.js",
+        "ArkOfFire/index.html",
+        "Welch.html",
+        "Welch/index.html"
+      ]
+    },
+    {
+      "key": "lumina_public_chat_cache",
+      "fileCount": 4,
+      "files": [
+        "components/cc-global-chat-button.js",
+        "lumina-db.js",
+        "lumina-profile.html",
+        "lumina.wiolettarogowska.html"
+      ]
+    },
+    {
+      "key": "dzj_stream_image",
+      "fileCount": 4,
+      "files": [
+        "fix_header_and_bg.js",
+        "fix_real_bg.js",
+        "live-window-manager.js",
+        "zapolske-live.html"
+      ]
+    },
+    {
+      "key": "lumina_element_overrides",
+      "fileCount": 4,
+      "files": [
+        "js/lumina-identity-guard.js",
+        "lumina-admin-profile-suite.js",
+        "lumina-profile.html",
+        "lumina.wiolettarogowska.html"
+      ]
+    },
+    {
+      "key": "lumina_custom_avatar_",
+      "fileCount": 4,
+      "files": [
+        "js/lumina-messenger-composer.js",
+        "lumina-admin-profile-suite.js",
+        "lumina-profile.html",
+        "lumina.wiolettarogowska.html"
+      ]
+    },
+    {
+      "key": "lumina_avatar_",
+      "fileCount": 4,
+      "files": [
+        "js/lumina-messenger-composer.js",
+        "lumina-admin-profile-suite.js",
+        "lumina-profile.html",
+        "lumina.wiolettarogowska.html"
+      ]
+    },
+    {
+      "key": "lumina_messages_unread_count",
+      "fileCount": 4,
+      "files": [
+        "lumina-bottom-nav.js",
+        "lumina-db.js",
+        "lumina-profile.html",
+        "lumina.wiolettarogowska.html"
+      ]
+    },
+    {
+      "key": "lumina_guest_id",
+      "fileCount": 4,
+      "files": [
+        "lumina-core.js",
+        "lumina-db.js",
+        "lumina-profile.html",
+        "lumina.wiolettarogowska.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_06_",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-06.html",
+        "akademia/kurscodzienny/dzien-06/index.html",
+        "kursy/kurscodzienny/dzien-06.html",
+        "kursy/kurscodzienny/dzien-06/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_06_checklist",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-06.html",
+        "akademia/kurscodzienny/dzien-06/index.html",
+        "kursy/kurscodzienny/dzien-06.html",
+        "kursy/kurscodzienny/dzien-06/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_06_complete",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-06.html",
+        "akademia/kurscodzienny/dzien-06/index.html",
+        "kursy/kurscodzienny/dzien-06.html",
+        "kursy/kurscodzienny/dzien-06/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_06_faith",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-06.html",
+        "akademia/kurscodzienny/dzien-06/index.html",
+        "kursy/kurscodzienny/dzien-06.html",
+        "kursy/kurscodzienny/dzien-06/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_07_",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-07.html",
+        "akademia/kurscodzienny/dzien-07/index.html",
+        "kursy/kurscodzienny/dzien-07.html",
+        "kursy/kurscodzienny/dzien-07/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_07_checklist",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-07.html",
+        "akademia/kurscodzienny/dzien-07/index.html",
+        "kursy/kurscodzienny/dzien-07.html",
+        "kursy/kurscodzienny/dzien-07/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_07_complete",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-07.html",
+        "akademia/kurscodzienny/dzien-07/index.html",
+        "kursy/kurscodzienny/dzien-07.html",
+        "kursy/kurscodzienny/dzien-07/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_07_faith",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-07.html",
+        "akademia/kurscodzienny/dzien-07/index.html",
+        "kursy/kurscodzienny/dzien-07.html",
+        "kursy/kurscodzienny/dzien-07/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_08_",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-08.html",
+        "akademia/kurscodzienny/dzien-08/index.html",
+        "kursy/kurscodzienny/dzien-08.html",
+        "kursy/kurscodzienny/dzien-08/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_08_checklist",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-08.html",
+        "akademia/kurscodzienny/dzien-08/index.html",
+        "kursy/kurscodzienny/dzien-08.html",
+        "kursy/kurscodzienny/dzien-08/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_08_complete",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-08.html",
+        "akademia/kurscodzienny/dzien-08/index.html",
+        "kursy/kurscodzienny/dzien-08.html",
+        "kursy/kurscodzienny/dzien-08/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_08_faith",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-08.html",
+        "akademia/kurscodzienny/dzien-08/index.html",
+        "kursy/kurscodzienny/dzien-08.html",
+        "kursy/kurscodzienny/dzien-08/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_09_",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-09.html",
+        "akademia/kurscodzienny/dzien-09/index.html",
+        "kursy/kurscodzienny/dzien-09.html",
+        "kursy/kurscodzienny/dzien-09/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_09_checklist",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-09.html",
+        "akademia/kurscodzienny/dzien-09/index.html",
+        "kursy/kurscodzienny/dzien-09.html",
+        "kursy/kurscodzienny/dzien-09/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_09_complete",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-09.html",
+        "akademia/kurscodzienny/dzien-09/index.html",
+        "kursy/kurscodzienny/dzien-09.html",
+        "kursy/kurscodzienny/dzien-09/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_09_faith",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-09.html",
+        "akademia/kurscodzienny/dzien-09/index.html",
+        "kursy/kurscodzienny/dzien-09.html",
+        "kursy/kurscodzienny/dzien-09/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_10_",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-10.html",
+        "akademia/kurscodzienny/dzien-10/index.html",
+        "kursy/kurscodzienny/dzien-10.html",
+        "kursy/kurscodzienny/dzien-10/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_10_checklist",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-10.html",
+        "akademia/kurscodzienny/dzien-10/index.html",
+        "kursy/kurscodzienny/dzien-10.html",
+        "kursy/kurscodzienny/dzien-10/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_10_complete",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-10.html",
+        "akademia/kurscodzienny/dzien-10/index.html",
+        "kursy/kurscodzienny/dzien-10.html",
+        "kursy/kurscodzienny/dzien-10/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_10_faith",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-10.html",
+        "akademia/kurscodzienny/dzien-10/index.html",
+        "kursy/kurscodzienny/dzien-10.html",
+        "kursy/kurscodzienny/dzien-10/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_13_",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-13.html",
+        "akademia/kurscodzienny/dzien-13/index.html",
+        "kursy/kurscodzienny/dzien-13.html",
+        "kursy/kurscodzienny/dzien-13/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_13_checklist",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-13.html",
+        "akademia/kurscodzienny/dzien-13/index.html",
+        "kursy/kurscodzienny/dzien-13.html",
+        "kursy/kurscodzienny/dzien-13/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_13_complete",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-13.html",
+        "akademia/kurscodzienny/dzien-13/index.html",
+        "kursy/kurscodzienny/dzien-13.html",
+        "kursy/kurscodzienny/dzien-13/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_13_faith",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-13.html",
+        "akademia/kurscodzienny/dzien-13/index.html",
+        "kursy/kurscodzienny/dzien-13.html",
+        "kursy/kurscodzienny/dzien-13/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_14_",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-14.html",
+        "akademia/kurscodzienny/dzien-14/index.html",
+        "kursy/kurscodzienny/dzien-14.html",
+        "kursy/kurscodzienny/dzien-14/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_14_checklist",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-14.html",
+        "akademia/kurscodzienny/dzien-14/index.html",
+        "kursy/kurscodzienny/dzien-14.html",
+        "kursy/kurscodzienny/dzien-14/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_14_complete",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-14.html",
+        "akademia/kurscodzienny/dzien-14/index.html",
+        "kursy/kurscodzienny/dzien-14.html",
+        "kursy/kurscodzienny/dzien-14/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_14_faith",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-14.html",
+        "akademia/kurscodzienny/dzien-14/index.html",
+        "kursy/kurscodzienny/dzien-14.html",
+        "kursy/kurscodzienny/dzien-14/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_15_",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-15.html",
+        "akademia/kurscodzienny/dzien-15/index.html",
+        "kursy/kurscodzienny/dzien-15.html",
+        "kursy/kurscodzienny/dzien-15/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_15_checklist",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-15.html",
+        "akademia/kurscodzienny/dzien-15/index.html",
+        "kursy/kurscodzienny/dzien-15.html",
+        "kursy/kurscodzienny/dzien-15/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_15_complete",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-15.html",
+        "akademia/kurscodzienny/dzien-15/index.html",
+        "kursy/kurscodzienny/dzien-15.html",
+        "kursy/kurscodzienny/dzien-15/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_15_faith",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-15.html",
+        "akademia/kurscodzienny/dzien-15/index.html",
+        "kursy/kurscodzienny/dzien-15.html",
+        "kursy/kurscodzienny/dzien-15/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_16_",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-16.html",
+        "akademia/kurscodzienny/dzien-16/index.html",
+        "kursy/kurscodzienny/dzien-16.html",
+        "kursy/kurscodzienny/dzien-16/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_16_checklist",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-16.html",
+        "akademia/kurscodzienny/dzien-16/index.html",
+        "kursy/kurscodzienny/dzien-16.html",
+        "kursy/kurscodzienny/dzien-16/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_16_complete",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-16.html",
+        "akademia/kurscodzienny/dzien-16/index.html",
+        "kursy/kurscodzienny/dzien-16.html",
+        "kursy/kurscodzienny/dzien-16/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_16_faith",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-16.html",
+        "akademia/kurscodzienny/dzien-16/index.html",
+        "kursy/kurscodzienny/dzien-16.html",
+        "kursy/kurscodzienny/dzien-16/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_17_",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-17.html",
+        "akademia/kurscodzienny/dzien-17/index.html",
+        "kursy/kurscodzienny/dzien-17.html",
+        "kursy/kurscodzienny/dzien-17/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_17_checklist",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-17.html",
+        "akademia/kurscodzienny/dzien-17/index.html",
+        "kursy/kurscodzienny/dzien-17.html",
+        "kursy/kurscodzienny/dzien-17/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_17_complete",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-17.html",
+        "akademia/kurscodzienny/dzien-17/index.html",
+        "kursy/kurscodzienny/dzien-17.html",
+        "kursy/kurscodzienny/dzien-17/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_17_faith",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-17.html",
+        "akademia/kurscodzienny/dzien-17/index.html",
+        "kursy/kurscodzienny/dzien-17.html",
+        "kursy/kurscodzienny/dzien-17/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_18_",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-18.html",
+        "akademia/kurscodzienny/dzien-18/index.html",
+        "kursy/kurscodzienny/dzien-18.html",
+        "kursy/kurscodzienny/dzien-18/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_18_checklist",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-18.html",
+        "akademia/kurscodzienny/dzien-18/index.html",
+        "kursy/kurscodzienny/dzien-18.html",
+        "kursy/kurscodzienny/dzien-18/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_18_complete",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-18.html",
+        "akademia/kurscodzienny/dzien-18/index.html",
+        "kursy/kurscodzienny/dzien-18.html",
+        "kursy/kurscodzienny/dzien-18/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_18_faith",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-18.html",
+        "akademia/kurscodzienny/dzien-18/index.html",
+        "kursy/kurscodzienny/dzien-18.html",
+        "kursy/kurscodzienny/dzien-18/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_19_",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-19.html",
+        "akademia/kurscodzienny/dzien-19/index.html",
+        "kursy/kurscodzienny/dzien-19.html",
+        "kursy/kurscodzienny/dzien-19/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_19_checklist",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-19.html",
+        "akademia/kurscodzienny/dzien-19/index.html",
+        "kursy/kurscodzienny/dzien-19.html",
+        "kursy/kurscodzienny/dzien-19/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_19_complete",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-19.html",
+        "akademia/kurscodzienny/dzien-19/index.html",
+        "kursy/kurscodzienny/dzien-19.html",
+        "kursy/kurscodzienny/dzien-19/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_19_faith",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-19.html",
+        "akademia/kurscodzienny/dzien-19/index.html",
+        "kursy/kurscodzienny/dzien-19.html",
+        "kursy/kurscodzienny/dzien-19/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_20_",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-20.html",
+        "akademia/kurscodzienny/dzien-20/index.html",
+        "kursy/kurscodzienny/dzien-20.html",
+        "kursy/kurscodzienny/dzien-20/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_20_checklist",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-20.html",
+        "akademia/kurscodzienny/dzien-20/index.html",
+        "kursy/kurscodzienny/dzien-20.html",
+        "kursy/kurscodzienny/dzien-20/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_20_complete",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-20.html",
+        "akademia/kurscodzienny/dzien-20/index.html",
+        "kursy/kurscodzienny/dzien-20.html",
+        "kursy/kurscodzienny/dzien-20/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_20_faith",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-20.html",
+        "akademia/kurscodzienny/dzien-20/index.html",
+        "kursy/kurscodzienny/dzien-20.html",
+        "kursy/kurscodzienny/dzien-20/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_22_",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-22.html",
+        "akademia/kurscodzienny/dzien-22/index.html",
+        "kursy/kurscodzienny/dzien-22.html",
+        "kursy/kurscodzienny/dzien-22/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_22_checklist",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-22.html",
+        "akademia/kurscodzienny/dzien-22/index.html",
+        "kursy/kurscodzienny/dzien-22.html",
+        "kursy/kurscodzienny/dzien-22/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_22_complete",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-22.html",
+        "akademia/kurscodzienny/dzien-22/index.html",
+        "kursy/kurscodzienny/dzien-22.html",
+        "kursy/kurscodzienny/dzien-22/index.html"
+      ]
+    },
+    {
+      "key": "kc_dzien_22_faith",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-22.html",
+        "akademia/kurscodzienny/dzien-22/index.html",
+        "kursy/kurscodzienny/dzien-22.html",
+        "kursy/kurscodzienny/dzien-22/index.html"
+      ]
+    },
+    {
+      "key": "kc_day26_quiz",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-26.html",
+        "akademia/kurscodzienny/dzien-26/index.html",
+        "kursy/kurscodzienny/dzien-26.html",
+        "kursy/kurscodzienny/dzien-26/index.html"
+      ]
+    },
+    {
+      "key": "kc_day26_completed",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-26.html",
+        "akademia/kurscodzienny/dzien-26/index.html",
+        "kursy/kurscodzienny/dzien-26.html",
+        "kursy/kurscodzienny/dzien-26/index.html"
+      ]
+    },
+    {
+      "key": "kc_day27_quiz",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-27.html",
+        "akademia/kurscodzienny/dzien-27/index.html",
+        "kursy/kurscodzienny/dzien-27.html",
+        "kursy/kurscodzienny/dzien-27/index.html"
+      ]
+    },
+    {
+      "key": "kc_day27_completed",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-27.html",
+        "akademia/kurscodzienny/dzien-27/index.html",
+        "kursy/kurscodzienny/dzien-27.html",
+        "kursy/kurscodzienny/dzien-27/index.html"
+      ]
+    },
+    {
+      "key": "kc_day28_quiz",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-28.html",
+        "akademia/kurscodzienny/dzien-28/index.html",
+        "kursy/kurscodzienny/dzien-28.html",
+        "kursy/kurscodzienny/dzien-28/index.html"
+      ]
+    },
+    {
+      "key": "kc_day28_completed",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-28.html",
+        "akademia/kurscodzienny/dzien-28/index.html",
+        "kursy/kurscodzienny/dzien-28.html",
+        "kursy/kurscodzienny/dzien-28/index.html"
+      ]
+    },
+    {
+      "key": "kc_day29_quiz",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-29.html",
+        "akademia/kurscodzienny/dzien-29/index.html",
+        "kursy/kurscodzienny/dzien-29.html",
+        "kursy/kurscodzienny/dzien-29/index.html"
+      ]
+    },
+    {
+      "key": "kc_day29_completed",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-29.html",
+        "akademia/kurscodzienny/dzien-29/index.html",
+        "kursy/kurscodzienny/dzien-29.html",
+        "kursy/kurscodzienny/dzien-29/index.html"
+      ]
+    },
+    {
+      "key": "kc_day30_quiz",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-30.html",
+        "akademia/kurscodzienny/dzien-30/index.html",
+        "kursy/kurscodzienny/dzien-30.html",
+        "kursy/kurscodzienny/dzien-30/index.html"
+      ]
+    },
+    {
+      "key": "kc_day30_completed",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-30.html",
+        "akademia/kurscodzienny/dzien-30/index.html",
+        "kursy/kurscodzienny/dzien-30.html",
+        "kursy/kurscodzienny/dzien-30/index.html"
+      ]
+    },
+    {
+      "key": "kc_day31_quiz",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-31.html",
+        "akademia/kurscodzienny/dzien-31/index.html",
+        "kursy/kurscodzienny/dzien-31.html",
+        "kursy/kurscodzienny/dzien-31/index.html"
+      ]
+    },
+    {
+      "key": "kc_day31_completed",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-31.html",
+        "akademia/kurscodzienny/dzien-31/index.html",
+        "kursy/kurscodzienny/dzien-31.html",
+        "kursy/kurscodzienny/dzien-31/index.html"
+      ]
+    },
+    {
+      "key": "kc_day33_quiz",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-33.html",
+        "akademia/kurscodzienny/dzien-33/index.html",
+        "kursy/kurscodzienny/dzien-33.html",
+        "kursy/kurscodzienny/dzien-33/index.html"
+      ]
+    },
+    {
+      "key": "kc_day33_completed",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-33.html",
+        "akademia/kurscodzienny/dzien-33/index.html",
+        "kursy/kurscodzienny/dzien-33.html",
+        "kursy/kurscodzienny/dzien-33/index.html"
+      ]
+    },
+    {
+      "key": "kc_day34_quiz",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-34.html",
+        "akademia/kurscodzienny/dzien-34/index.html",
+        "kursy/kurscodzienny/dzien-34.html",
+        "kursy/kurscodzienny/dzien-34/index.html"
+      ]
+    },
+    {
+      "key": "kc_day34_completed",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-34.html",
+        "akademia/kurscodzienny/dzien-34/index.html",
+        "kursy/kurscodzienny/dzien-34.html",
+        "kursy/kurscodzienny/dzien-34/index.html"
+      ]
+    },
+    {
+      "key": "kc_day35_quiz",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-35.html",
+        "akademia/kurscodzienny/dzien-35/index.html",
+        "kursy/kurscodzienny/dzien-35.html",
+        "kursy/kurscodzienny/dzien-35/index.html"
+      ]
+    },
+    {
+      "key": "kc_day35_completed",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-35.html",
+        "akademia/kurscodzienny/dzien-35/index.html",
+        "kursy/kurscodzienny/dzien-35.html",
+        "kursy/kurscodzienny/dzien-35/index.html"
+      ]
+    },
+    {
+      "key": "kc_day36_quiz",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-36.html",
+        "akademia/kurscodzienny/dzien-36/index.html",
+        "kursy/kurscodzienny/dzien-36.html",
+        "kursy/kurscodzienny/dzien-36/index.html"
+      ]
+    },
+    {
+      "key": "kc_day36_completed",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-36.html",
+        "akademia/kurscodzienny/dzien-36/index.html",
+        "kursy/kurscodzienny/dzien-36.html",
+        "kursy/kurscodzienny/dzien-36/index.html"
+      ]
+    },
+    {
+      "key": "kc_day37_quiz",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-37.html",
+        "akademia/kurscodzienny/dzien-37/index.html",
+        "kursy/kurscodzienny/dzien-37.html",
+        "kursy/kurscodzienny/dzien-37/index.html"
+      ]
+    },
+    {
+      "key": "kc_day37_completed",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-37.html",
+        "akademia/kurscodzienny/dzien-37/index.html",
+        "kursy/kurscodzienny/dzien-37.html",
+        "kursy/kurscodzienny/dzien-37/index.html"
+      ]
+    },
+    {
+      "key": "kc_day38_quiz",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-38.html",
+        "akademia/kurscodzienny/dzien-38/index.html",
+        "kursy/kurscodzienny/dzien-38.html",
+        "kursy/kurscodzienny/dzien-38/index.html"
+      ]
+    },
+    {
+      "key": "kc_day38_completed",
+      "fileCount": 4,
+      "files": [
+        "akademia/kurscodzienny/dzien-38.html",
+        "akademia/kurscodzienny/dzien-38/index.html",
+        "kursy/kurscodzienny/dzien-38.html",
+        "kursy/kurscodzienny/dzien-38/index.html"
+      ]
+    },
+    {
+      "key": "cc_user_persona_v3",
+      "fileCount": 3,
+      "files": [
+        "assets/biznes-index-BlRpQTJh.js",
+        "assets/kultura-index-0GR2_Agh.js",
+        "scripts/test_screens.cjs"
+      ]
+    },
+    {
+      "key": "cc_bu_display_mode",
+      "fileCount": 3,
+      "files": [
+        "assets/bu/karaoke-top100.js",
+        "biblijne-uwielbienie.html",
+        "biblijne-uwielbienie/index.html"
+      ]
+    },
+    {
+      "key": "cc_worship_dimmer",
+      "fileCount": 3,
+      "files": [
+        "assets/bu/karaoke-top100.js",
+        "biblijne-uwielbienie.html",
+        "biblijne-uwielbienie/index.html"
+      ]
+    },
+    {
+      "key": "bu_voted_chapters",
+      "fileCount": 3,
+      "files": [
+        "assets/bu/karaoke-top100.js",
+        "biblijne-uwielbienie.html",
+        "biblijne-uwielbienie/index.html"
+      ]
+    },
+    {
+      "key": "lumina_chat_sound_enabled",
+      "fileCount": 3,
+      "files": [
+        "components/cc-global-chat-button.js",
+        "lumina-profile.html",
+        "lumina.wiolettarogowska.html"
+      ]
+    },
+    {
+      "key": "lumina_user_email",
+      "fileCount": 3,
+      "files": [
+        "js/lumi-dashboard.js",
+        "lumina-db.js",
+        "portals/cc-global/src/auth.js"
+      ]
+    },
+    {
+      "key": "lumina_academy_local_completed",
+      "fileCount": 3,
+      "files": [
+        "js/lumina-courses-engine.js",
+        "js/lumina-lesson-page.js",
+        "moje-centrum.html"
+      ]
+    },
+    {
+      "key": "lumina_completed_ids",
+      "fileCount": 3,
+      "files": [
+        "js/lumina-courses-engine.js",
+        "js/lumina-lesson-page.js",
+        "moje-centrum.html"
+      ]
+    },
+    {
+      "key": "lumina_user_slug",
+      "fileCount": 3,
+      "files": [
+        "js/lumina-followed-friends.js",
+        "portals/ccn-finanse/src/components/Header.tsx",
+        "portals/ccn-news/src/components/Header.tsx"
+      ]
+    },
+    {
+      "key": "lumina_current_user_name",
+      "fileCount": 3,
+      "files": [
+        "js/lumina-messenger-composer.js",
+        "lumina-profile.html",
+        "scripts/agent-matrix/launch_grid.js"
+      ]
+    },
+    {
+      "key": "lumina_avatar_video_",
+      "fileCount": 3,
+      "files": [
+        "lumina-admin-profile-suite.js",
+        "lumina-premium-video-avatar.js",
+        "lumina-profile.html"
+      ]
+    },
+    {
+      "key": "lumina_auth_token",
+      "fileCount": 3,
+      "files": [
+        "lumina-auto-repair.js",
+        "lumina-core.js",
+        "lumina-db.js"
+      ]
+    },
+    {
+      "key": "lumina_unread_rooms_json",
+      "fileCount": 3,
+      "files": [
+        "lumina-db.js",
+        "lumina-profile.html",
+        "lumina.wiolettarogowska.html"
+      ]
+    },
+    {
+      "key": "lumina_custom_shorts",
+      "fileCount": 3,
+      "files": [
+        "lumina-db.js",
+        "lumina-shorts.html",
+        "rolki.html"
+      ]
+    },
+    {
+      "key": "lumina_radio_playing",
+      "fileCount": 3,
+      "files": [
+        "lumina-profile.html",
+        "lumina-radio.js",
+        "lumina.wiolettarogowska.html"
+      ]
+    },
+    {
+      "key": "ccn_bookmarks",
+      "fileCount": 3,
+      "files": [
+        "portals/ccn-finanse/src/App.tsx",
+        "portals/ccn-news/src/App.tsx",
+        "scripts/verify_biblioteka_and_bookmarks.cjs"
+      ]
+    },
+    {
+      "key": "preferred_lang",
+      "fileCount": 3,
+      "files": [
+        "ArkOfFire/index.html",
+        "Welch.html",
+        "Welch/index.html"
+      ]
+    },
+    {
+      "key": "cc_bu_favs",
+      "fileCount": 3,
+      "files": [
+        "biblijne-uwielbienie.html",
+        "biblijne-uwielbienie/index.html",
+        "moje-centrum.html"
+      ]
+    },
+    {
+      "key": "cc_connected_plugins_v1",
+      "fileCount": 2,
+      "files": [
+        "ai/app.js",
+        "components/cc-global-chat-button.js"
+      ]
+    },
+    {
+      "key": "cc_community_announcements",
+      "fileCount": 2,
+      "files": [
+        "assets/ogloszenia-index-cc20261123.js",
+        "js/cc-ogloszenia-store.js"
+      ]
+    },
+    {
+      "key": "cc_mc_theme",
+      "fileCount": 2,
+      "files": [
+        "ccMC/app.js",
+        "ccMC/index.html"
+      ]
+    },
+    {
+      "key": "lumi_mess_quiet_hours",
+      "fileCount": 2,
+      "files": [
+        "components/cc-global-chat-button.js",
+        "lumina-db.js"
+      ]
+    },
+    {
+      "key": "cc_search_gaps",
+      "fileCount": 2,
+      "files": [
+        "components/cc-omni-search.js",
+        "test/wyszukiwarka/cc-omni-search-test.js"
+      ]
+    },
+    {
+      "key": "cc_user_favorites",
+      "fileCount": 2,
+      "files": [
+        "components/cc-omni-search.js",
+        "test/wyszukiwarka/cc-omni-search-test.js"
+      ]
+    },
+    {
+      "key": "cc_user_visit_history",
+      "fileCount": 2,
+      "files": [
+        "components/cc-omni-search.js",
+        "test/wyszukiwarka/cc-omni-search-test.js"
+      ]
+    },
+    {
+      "key": "cc_search_engine",
+      "fileCount": 2,
+      "files": [
+        "js/cc-omni-search-v2-addon.js",
+        "test/wyszukiwarka/cc-omni-search-v2-addon.js"
+      ]
+    },
+    {
+      "key": "lumina_deleted_profiles",
+      "fileCount": 2,
+      "files": [
+        "js/lumina-followed-friends.js",
+        "lumina-db.js"
+      ]
+    },
+    {
+      "key": "lumina_profile_cezaryrgowski",
+      "fileCount": 2,
+      "files": [
+        "js/lumina-messenger-composer.js",
+        "lumina-db.js"
+      ]
+    },
+    {
+      "key": "lumina_custom_users_list",
+      "fileCount": 2,
+      "files": [
+        "lumina-admin-profile-suite.js",
+        "lumina-db.js"
+      ]
+    },
+    {
+      "key": "lumina_agent_notes",
+      "fileCount": 2,
+      "files": [
+        "lumina-admin-profile-suite.js",
+        "lumina-db.js"
+      ]
+    },
+    {
+      "key": "lumina_cover_",
+      "fileCount": 2,
+      "files": [
+        "lumina-admin-profile-suite.js",
+        "lumina-profile.html"
+      ]
+    },
+    {
+      "key": "lumina_inapp_notifications",
+      "fileCount": 2,
+      "files": [
+        "lumina-db.js",
+        "lumina-notifications.js"
+      ]
+    },
+    {
+      "key": "lumina_admin",
+      "fileCount": 2,
+      "files": [
+        "lumina-db.js",
+        "scripts/test_repost_feature.cjs"
+      ]
+    },
+    {
+      "key": "lumina_auth_master_admin",
+      "fileCount": 2,
+      "files": [
+        "lumina-db.js",
+        "lumina-profile.html"
+      ]
+    },
+    {
+      "key": "lumina_profile_wiolettarogowska",
+      "fileCount": 2,
+      "files": [
+        "lumina-db.js",
+        "lumina.wiolettarogowska.html"
+      ]
+    },
+    {
+      "key": "lumina_user_uid",
+      "fileCount": 2,
+      "files": [
+        "lumina-db.js",
+        "lumina-login.html"
+      ]
+    },
+    {
+      "key": "mb_bookmarks",
+      "fileCount": 2,
+      "files": [
+        "mojabiblia-engine.js",
+        "moje-centrum.html"
+      ]
+    },
+    {
+      "key": "yis_orders_history",
+      "fileCount": 2,
+      "files": [
+        "projektant.html",
+        "scripts/apply-yis-etap4.cjs"
+      ]
+    },
+    {
+      "key": "lumina_welcome_screen_hidden",
+      "fileCount": 2,
+      "files": [
+        "scripts/capture_lumina_light.cjs",
+        "scripts/capture_lumina_portal_light.cjs"
+      ]
+    },
+    {
+      "key": "urgentPrayerCount",
+      "fileCount": 2,
+      "files": [
+        "modlitwa.html",
+        "update_interaction.js"
+      ]
+    },
+    {
+      "key": "hasPrayedUrgent",
+      "fileCount": 2,
+      "files": [
+        "modlitwa.html",
+        "update_interaction.js"
+      ]
+    },
+    {
+      "key": "bcm24_resume",
+      "fileCount": 2,
+      "files": [
+        "BCM24.html",
+        "BCM24/index.html"
+      ]
+    },
+    {
+      "key": "cc_patron_declarations",
+      "fileCount": 2,
+      "files": [
+        "biblijne-uwielbienie.html",
+        "biblijne-uwielbienie/index.html"
+      ]
+    },
+    {
+      "key": "cc_patron_events",
+      "fileCount": 2,
+      "files": [
+        "biblijne-uwielbienie.html",
+        "biblijne-uwielbienie/index.html"
+      ]
+    },
+    {
+      "key": "lumina_feed_cache",
+      "fileCount": 2,
+      "files": [
+        "lumina-profile.html",
+        "lumina.wiolettarogowska.html"
+      ]
+    },
+    {
+      "key": "lumina_amen_",
+      "fileCount": 2,
+      "files": [
+        "lumina-shorts.html",
+        "rolki.html"
+      ]
+    },
+    {
+      "key": "lumina_userName",
+      "fileCount": 2,
+      "files": [
+        "lumina-shorts.html",
+        "rolki.html"
+      ]
+    },
+    {
+      "key": "lumina_userSlug",
+      "fileCount": 2,
+      "files": [
+        "lumina-shorts.html",
+        "rolki.html"
+      ]
+    },
+    {
+      "key": "lumina_userAvatar",
+      "fileCount": 2,
+      "files": [
+        "lumina-shorts.html",
+        "rolki.html"
+      ]
+    },
+    {
+      "key": "lumina_shorts_autoadvance",
+      "fileCount": 2,
+      "files": [
+        "lumina-shorts.html",
+        "rolki.html"
+      ]
+    },
+    {
+      "key": "cc_wa_",
+      "fileCount": 2,
+      "files": [
+        "wa-publisher.html",
+        "wa-publisher/index.html"
+      ]
+    },
+    {
+      "key": "cc_ai_analytics_consent",
+      "fileCount": 1,
+      "files": [
+        "ai/app.js"
+      ]
+    },
+    {
+      "key": "cc_user_session",
+      "fileCount": 1,
+      "files": [
+        "assets/ogloszenia-index-cc20261123.js"
+      ]
+    },
+    {
+      "key": "cc_google_user",
+      "fileCount": 1,
+      "files": [
+        "assets/ogloszenia-index-cc20261123.js"
+      ]
+    },
+    {
+      "key": "cc_user_name",
+      "fileCount": 1,
+      "files": [
+        "assets/ogloszenia-index-cc20261123.js"
+      ]
+    },
+    {
+      "key": "cc_podcasts_favorites",
+      "fileCount": 1,
+      "files": [
+        "assets/podcasts/podcasts.js"
+      ]
+    },
+    {
+      "key": "cc_podcasts_history",
+      "fileCount": 1,
+      "files": [
+        "assets/podcasts/podcasts.js"
+      ]
+    },
+    {
+      "key": "cc_mc_voice_alerts",
+      "fileCount": 1,
+      "files": [
+        "ccMC/app.js"
+      ]
+    },
+    {
+      "key": "lumi_mess_last_read_",
+      "fileCount": 1,
+      "files": [
+        "components/cc-global-chat-button.js"
+      ]
+    },
+    {
+      "key": "lumina_chat_",
+      "fileCount": 1,
+      "files": [
+        "components/cc-global-chat-button.js"
+      ]
+    },
+    {
+      "key": "lumi_mess_read_receipts",
+      "fileCount": 1,
+      "files": [
+        "components/cc-global-chat-button.js"
+      ]
+    },
+    {
+      "key": "lumi-direct-dock-prefs-v1",
+      "fileCount": 1,
+      "files": [
+        "components/lumi-direct-dock.js"
+      ]
+    },
+    {
+      "key": "lumi_dock_position_v1",
+      "fileCount": 1,
+      "files": [
+        "components/lumi-direct-dock.js"
+      ]
+    },
+    {
+      "key": "cc_planner_omega_51015",
+      "fileCount": 1,
+      "files": [
+        "components/lumi-planner-omega.js"
+      ]
+    },
+    {
+      "key": "cc_ewangelia_lang",
+      "fileCount": 1,
+      "files": [
+        "Ewangelia/app.js"
+      ]
+    },
+    {
+      "key": "dzj_stream_image_forced_v1",
+      "fileCount": 1,
+      "files": [
+        "fix_header_and_bg.js"
+      ]
+    },
+    {
+      "key": "ccgo_favorites_v2",
+      "fileCount": 1,
+      "files": [
+        "go/app.js"
+      ]
+    },
+    {
+      "key": "bog_milosc_tts_progress",
+      "fileCount": 1,
+      "files": [
+        "js/bog-jest-miloscia.js"
+      ]
+    },
+    {
+      "key": "bog_milosc_ch",
+      "fileCount": 1,
+      "files": [
+        "js/bog-jest-miloscia.js"
+      ]
+    },
+    {
+      "key": "bog_milosc_fav",
+      "fileCount": 1,
+      "files": [
+        "js/bog-jest-miloscia.js"
+      ]
+    },
+    {
+      "key": "cc_sms_subscribers",
+      "fileCount": 1,
+      "files": [
+        "js/cc-sms-gateway-client.js"
+      ]
+    },
+    {
+      "key": "cc_sms_subscribed",
+      "fileCount": 1,
+      "files": [
+        "js/cc-sms-gateway-client.js"
+      ]
+    },
+    {
+      "key": "cc_sms_my_phone",
+      "fileCount": 1,
+      "files": [
+        "js/cc-sms-gateway-client.js"
+      ]
+    },
+    {
+      "key": "holos_wheel_data_guest",
+      "fileCount": 1,
+      "files": [
+        "js/holos-2027-engine.js"
+      ]
+    },
+    {
+      "key": "kod_zrodlowy_tts_progress",
+      "fileCount": 1,
+      "files": [
+        "js/kod.js"
+      ]
+    },
+    {
+      "key": "kod_zrodlowy_ch",
+      "fileCount": 1,
+      "files": [
+        "js/kod.js"
+      ]
+    },
+    {
+      "key": "kod_zrodlowy_fav",
+      "fileCount": 1,
+      "files": [
+        "js/kod.js"
+      ]
+    },
+    {
+      "key": "lumina_liked_profiles",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-actions.js"
+      ]
+    },
+    {
+      "key": "lumina_media_replacements",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-admin-media-replacer.js"
+      ]
+    },
+    {
+      "key": "lumina_pwa_banner_dismissed",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-background-mission-service.js"
+      ]
+    },
+    {
+      "key": "lumina_academy_local_decisions",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-courses-engine.js"
+      ]
+    },
+    {
+      "key": "lumina_active_prayers_map",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-db/live-lounge.js"
+      ]
+    },
+    {
+      "key": "lumina_prayer_event_broadcast",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-db/live-lounge.js"
+      ]
+    },
+    {
+      "key": "lumina_sync_state_",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-db/live-lounge.js"
+      ]
+    },
+    {
+      "key": "lumina_sync_reaction_broadcast",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-db/live-lounge.js"
+      ]
+    },
+    {
+      "key": "lumina_active_mission_persona",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-db/mission-accounts.js"
+      ]
+    },
+    {
+      "key": "lumina_coffee_invites",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-db/mission-accounts.js"
+      ]
+    },
+    {
+      "key": "lumina_joined_events",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-events-engine.js"
+      ]
+    },
+    {
+      "key": "lumina_friend_",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-followed-friends.js"
+      ]
+    },
+    {
+      "key": "lumina_following_",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-followed-friends.js"
+      ]
+    },
+    {
+      "key": "lumina_user_gender",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-groups-engine.js"
+      ]
+    },
+    {
+      "key": "lumina_auth_owner_wiolettarogowska",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-messenger-composer.js"
+      ]
+    },
+    {
+      "key": "lumina_current_user_avatar",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-messenger-composer.js"
+      ]
+    },
+    {
+      "key": "lumina_profile_current",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-presence.js"
+      ]
+    },
+    {
+      "key": "lumina_share_payload_",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-share.js"
+      ]
+    },
+    {
+      "key": "mapa_ctrl_bar_hidden",
+      "fileCount": 1,
+      "files": [
+        "js/mapa-ekosystemu.js"
+      ]
+    },
+    {
+      "key": "lumina_id_token",
+      "fileCount": 1,
+      "files": [
+        "js/mapa-ekosystemu.js"
+      ]
+    },
+    {
+      "key": "pokonac_goliata_tts_progress",
+      "fileCount": 1,
+      "files": [
+        "js/pokonac-goliata.js"
+      ]
+    },
+    {
+      "key": "pokonac_goliata_ch",
+      "fileCount": 1,
+      "files": [
+        "js/pokonac-goliata.js"
+      ]
+    },
+    {
+      "key": "pokonac_goliata_fav",
+      "fileCount": 1,
+      "files": [
+        "js/pokonac-goliata.js"
+      ]
+    },
+    {
+      "key": "prawda_bez_filtra_tts_progress",
+      "fileCount": 1,
+      "files": [
+        "js/prawda-bez-filtra.js"
+      ]
+    },
+    {
+      "key": "prawda_bez_filtra_ch",
+      "fileCount": 1,
+      "files": [
+        "js/prawda-bez-filtra.js"
+      ]
+    },
+    {
+      "key": "prawda_bez_filtra_fav",
+      "fileCount": 1,
+      "files": [
+        "js/prawda-bez-filtra.js"
+      ]
+    },
+    {
+      "key": "kzpTheme",
+      "fileCount": 1,
+      "files": [
+        "kazania/kazania.js"
+      ]
+    },
+    {
+      "key": "kzpSaved",
+      "fileCount": 1,
+      "files": [
+        "kazania/kazania.js"
+      ]
+    },
+    {
+      "key": "lumikids.noMotion",
+      "fileCount": 1,
+      "files": [
+        "lumi-kids/app/app.js"
+      ]
+    },
+    {
+      "key": "lumina_blocked_profiles",
+      "fileCount": 1,
+      "files": [
+        "lumina-admin-profile-suite.js"
+      ]
+    },
+    {
+      "key": "lumina_auth_owner_",
+      "fileCount": 1,
+      "files": [
+        "lumina-bottom-nav.js"
+      ]
+    },
+    {
+      "key": "lumina_fcm_token",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "key": "lumina_profile_andrzejthiel",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "key": "lumina_profile_andrzej",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "key": "lumina_profile_robertlukaszpio",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "key": "lumina_profile_robertukaszpio",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "key": "lumina_profile_u_robertukaszpio_5668",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "key": "lumina_profile_jidflt3g8ohgpcowmcljaz9i5d42",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "key": "lumina_last_authenticated_uid",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "key": "lumina_community_posts_cache",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "key": "lumina_posts_zbyszekgieron",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "key": "lumina_cc_campaigns",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "key": "lumina_main_user_profile",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "key": "lumina_profile_u_ccwomen_9055",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "key": "lumina_profile_u_ccmen_8841",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "key": "lumina_cloud_shorts_cache",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "key": "lumina_blocked_users",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "key": "cc_lang",
+      "fileCount": 1,
+      "files": [
+        "lumina-i18n.js"
+      ]
+    },
+    {
+      "key": "lumina_notif_prefs",
+      "fileCount": 1,
+      "files": [
+        "lumina-notifications.js"
+      ]
+    },
+    {
+      "key": "lumina_push_prompt_dismissed",
+      "fileCount": 1,
+      "files": [
+        "lumina-notifications.js"
+      ]
+    },
+    {
+      "key": "lumina_last_daily_blessing_date",
+      "fileCount": 1,
+      "files": [
+        "lumina-notifications.js"
+      ]
+    },
+    {
+      "key": "lumina_reinstalled_v415",
+      "fileCount": 1,
+      "files": [
+        "lumina-pwa-installer.js"
+      ]
+    },
+    {
+      "key": "lumina_reinstalled_v414",
+      "fileCount": 1,
+      "files": [
+        "lumina-pwa-installer.js"
+      ]
+    },
+    {
+      "key": "lumina_radio_last_active",
+      "fileCount": 1,
+      "files": [
+        "lumina-radio.js"
+      ]
+    },
+    {
+      "key": "lumina_recent_published_post",
+      "fileCount": 1,
+      "files": [
+        "lumina-sharing-suite.js"
+      ]
+    },
+    {
+      "key": "lumina_push_enabled",
+      "fileCount": 1,
+      "files": [
+        "lumina-sharing-suite.js"
+      ]
+    },
+    {
+      "key": "mb_mode",
+      "fileCount": 1,
+      "files": [
+        "mojabiblia-engine.js"
+      ]
+    },
+    {
+      "key": "mb_mode_v2",
+      "fileCount": 1,
+      "files": [
+        "mojabiblia-engine.js"
+      ]
+    },
+    {
+      "key": "mb_reverse_interlinear",
+      "fileCount": 1,
+      "files": [
+        "mojabiblia-engine.js"
+      ]
+    },
+    {
+      "key": "mb_reverse_interlinear_v2",
+      "fileCount": 1,
+      "files": [
+        "mojabiblia-engine.js"
+      ]
+    },
+    {
+      "key": "mb_active_trans",
+      "fileCount": 1,
+      "files": [
+        "mojabiblia-engine.js"
+      ]
+    },
+    {
+      "key": "mb_notes",
+      "fileCount": 1,
+      "files": [
+        "mojabiblia-engine.js"
+      ]
+    },
+    {
+      "key": "mb_highlights",
+      "fileCount": 1,
+      "files": [
+        "mojabiblia-engine.js"
+      ]
+    },
+    {
+      "key": "mb_reader_default_migrated_v1",
+      "fileCount": 1,
+      "files": [
+        "mojabiblia-engine.js"
+      ]
+    },
+    {
+      "key": "lumina_pending_post_draft",
+      "fileCount": 1,
+      "files": [
+        "mojabiblia-engine.js"
+      ]
+    },
+    {
+      "key": "ccg-lang",
+      "fileCount": 1,
+      "files": [
+        "portals/cc-global/src/main.js"
+      ]
+    },
+    {
+      "key": "cc_music_favorites_v1",
+      "fileCount": 1,
+      "files": [
+        "portals/ccn-music/src/App.tsx"
+      ]
+    },
+    {
+      "key": "onboarding_completed_2026",
+      "fileCount": 1,
+      "files": [
+        "portals/kultura/components/AdminPanel.tsx"
+      ]
+    },
+    {
+      "key": "cc_global_install_sim",
+      "fileCount": 1,
+      "files": [
+        "portals/kultura/components/InstallationCounterModal.tsx"
+      ]
+    },
+    {
+      "key": "cc-sba-deep-study-theme",
+      "fileCount": 1,
+      "files": [
+        "sba/studium/app.js"
+      ]
+    },
+    {
+      "key": "lumina_current_user_role",
+      "fileCount": 1,
+      "files": [
+        "scripts/agent-matrix/launch_grid.js"
+      ]
+    },
+    {
+      "key": "lumina_matrix_simulated",
+      "fileCount": 1,
+      "files": [
+        "scripts/agent-matrix/launch_grid.js"
+      ]
+    },
+    {
+      "key": "cc_mcr_error_log",
+      "fileCount": 1,
+      "files": [
+        "scripts/apply-yt-fallback-patch.mjs"
+      ]
+    },
+    {
+      "key": "lumi_messenger_theme",
+      "fileCount": 1,
+      "files": [
+        "scripts/lumi-page.mjs"
+      ]
+    },
+    {
+      "key": "cc_spiewnik_scale",
+      "fileCount": 1,
+      "files": [
+        "spiewnik-biblijny/app.js"
+      ]
+    },
+    {
+      "key": "cc_spiewnik_theme",
+      "fileCount": 1,
+      "files": [
+        "spiewnik-biblijny/app.js"
+      ]
+    },
+    {
+      "key": "ai_owner_session_v1",
+      "fileCount": 1,
+      "files": [
+        "wspieramto/panel/panel.js"
+      ]
+    },
+    {
+      "key": "dzj_v916_date",
+      "fileCount": 1,
+      "files": [
+        "dzj-vertical-live.html"
+      ]
+    },
+    {
+      "key": "dzj_v916_day",
+      "fileCount": 1,
+      "files": [
+        "dzj-vertical-live.html"
+      ]
+    },
+    {
+      "key": "pawel_murawski_custom_avatar",
+      "fileCount": 1,
+      "files": [
+        "holistyczny-coaching.html"
+      ]
+    },
+    {
+      "key": "holos_gemini_api_key",
+      "fileCount": 1,
+      "files": [
+        "holos.html"
+      ]
+    },
+    {
+      "key": "lumina_profile_andrzejhamera",
+      "fileCount": 1,
+      "files": [
+        "lumina-profile.html"
+      ]
+    },
+    {
+      "key": "lumina_avatar_u_bibliaaudiochristianculture_3248",
+      "fileCount": 1,
+      "files": [
+        "lumina-profile.html"
+      ]
+    },
+    {
+      "key": "lumina_avatar_video_u_bibliaaudiochristianculture_3248",
+      "fileCount": 1,
+      "files": [
+        "lumina-profile.html"
+      ]
+    },
+    {
+      "key": "lumina_cover_u_bibliaaudiochristianculture_3248",
+      "fileCount": 1,
+      "files": [
+        "lumina-profile.html"
+      ]
+    },
+    {
+      "key": "lumina_carousel_",
+      "fileCount": 1,
+      "files": [
+        "lumina-profile.html"
+      ]
+    },
+    {
+      "key": "lumina_avatar_u_",
+      "fileCount": 1,
+      "files": [
+        "lumina-profile.html"
+      ]
+    },
+    {
+      "key": "lumina_profile_u_",
+      "fileCount": 1,
+      "files": [
+        "lumina-profile.html"
+      ]
+    },
+    {
+      "key": "lumina_cover_u_",
+      "fileCount": 1,
+      "files": [
+        "lumina-profile.html"
+      ]
+    },
+    {
+      "key": "lumina_andrzej_reactions",
+      "fileCount": 1,
+      "files": [
+        "lumina.andrzejthiel.html"
+      ]
+    },
+    {
+      "key": "lumina_cuda_image",
+      "fileCount": 1,
+      "files": [
+        "lumina.andrzejthiel.html"
+      ]
+    },
+    {
+      "key": "lumina_posts_jolawojcik",
+      "fileCount": 1,
+      "files": [
+        "lumina.jolawojcik.html"
+      ]
+    },
+    {
+      "key": "lumina_jola_deleted_posts",
+      "fileCount": 1,
+      "files": [
+        "lumina.jolawojcik.html"
+      ]
+    },
+    {
+      "key": "lumina_profile_magdalena",
+      "fileCount": 1,
+      "files": [
+        "lumina.magdalena.html"
+      ]
+    },
+    {
+      "key": "lumina_profile_magda",
+      "fileCount": 1,
+      "files": [
+        "lumina.magdalena.html"
+      ]
+    },
+    {
+      "key": "lumina_posts_pawelmurawski",
+      "fileCount": 1,
+      "files": [
+        "lumina.pawelmurawski.html"
+      ]
+    },
+    {
+      "key": "lumina_cover_studiodobregoslowa",
+      "fileCount": 1,
+      "files": [
+        "lumina.studiodobregoslowa.html"
+      ]
+    },
+    {
+      "key": "lumina_cover_video_studiodobregoslowa",
+      "fileCount": 1,
+      "files": [
+        "lumina.studiodobregoslowa.html"
+      ]
+    },
+    {
+      "key": "lumina_cover_pos_studiodobregoslowa",
+      "fileCount": 1,
+      "files": [
+        "lumina.studiodobregoslowa.html"
+      ]
+    },
+    {
+      "key": "lumina_posts_studiodobregoslowa",
+      "fileCount": 1,
+      "files": [
+        "lumina.studiodobregoslowa.html"
+      ]
+    },
+    {
+      "key": "lumina_deleted_posts_studiodobregoslowa",
+      "fileCount": 1,
+      "files": [
+        "lumina.studiodobregoslowa.html"
+      ]
+    },
+    {
+      "key": "lumina_sds_hide_pinned_broadcast",
+      "fileCount": 1,
+      "files": [
+        "lumina.studiodobregoslowa.html"
+      ]
+    },
+    {
+      "key": "lumina_avatar_studiodobregoslowa",
+      "fileCount": 1,
+      "files": [
+        "lumina.studiodobregoslowa.html"
+      ]
+    },
+    {
+      "key": "lumina_avatar_video_studiodobregoslowa",
+      "fileCount": 1,
+      "files": [
+        "lumina.studiodobregoslowa.html"
+      ]
+    },
+    {
+      "key": "lumina_profile_studiodobregoslowa",
+      "fileCount": 1,
+      "files": [
+        "lumina.studiodobregoslowa.html"
+      ]
+    },
+    {
+      "key": "lumina_owner_auth_wiolettarogowska",
+      "fileCount": 1,
+      "files": [
+        "lumina.wiolettarogowska.html"
+      ]
+    },
+    {
+      "key": "lumina_posts_zofiadudek",
+      "fileCount": 1,
+      "files": [
+        "lumina.zofiadudek.html"
+      ]
+    },
+    {
+      "key": "cc-player-library-v1",
+      "fileCount": 1,
+      "files": [
+        "player.html"
+      ]
+    },
+    {
+      "key": "yis_project_draft",
+      "fileCount": 1,
+      "files": [
+        "projektant.html"
+      ]
+    },
+    {
+      "key": "yis_theme",
+      "fileCount": 1,
+      "files": [
+        "projektant.html"
+      ]
+    },
+    {
+      "key": "matrix_cc_phones_v2",
+      "fileCount": 1,
+      "files": [
+        "scripts/agent-matrix/device_studio.html"
+      ]
+    },
+    {
+      "key": "matrix_cc_phones_v3",
+      "fileCount": 1,
+      "files": [
+        "scripts/agent-matrix/device_studio.html"
+      ]
+    },
+    {
+      "key": "matrix_cc_phones_v4",
+      "fileCount": 1,
+      "files": [
+        "scripts/agent-matrix/device_studio.html"
+      ]
+    },
+    {
+      "key": "matrix_cc_phones_v5",
+      "fileCount": 1,
+      "files": [
+        "scripts/agent-matrix/device_studio.html"
+      ]
+    },
+    {
+      "key": "matrix_header_collapsed",
+      "fileCount": 1,
+      "files": [
+        "scripts/agent-matrix/device_studio.html"
+      ]
+    },
+    {
+      "key": "cc_smart_tv_session",
+      "fileCount": 1,
+      "files": [
+        "smart-tv.html"
+      ]
+    },
+    {
+      "key": "cc_katolik_theme_v1",
+      "fileCount": 1,
+      "files": [
+        "test/katolik/index.html"
+      ]
+    },
+    {
+      "key": "epafraz_playlist_idx",
+      "fileCount": 1,
+      "files": [
+        "tv-epafraz-live.html"
+      ]
+    },
+    {
+      "key": "vod_user_proposals",
+      "fileCount": 1,
+      "files": [
+        "vod.html"
+      ]
+    },
+    {
+      "key": "wioletta_last_chapter",
+      "fileCount": 1,
+      "files": [
+        "Wioletta/pardon-czy-to-milosc/index.html"
+      ]
+    },
+    {
+      "key": "dzj_stream_image_forced_autumn_v1",
+      "fileCount": 1,
+      "files": [
+        "zapolske-live.html"
+      ]
+    },
+    {
+      "key": "dzj_reflection_pos_right_v2",
+      "fileCount": 1,
+      "files": [
+        "zapolske-live.html"
+      ]
+    },
+    {
+      "key": "live_win_cfg_reflection-canvas-card",
+      "fileCount": 1,
+      "files": [
+        "zapolske-live.html"
+      ]
+    }
+  ],
+  "sessionStorageKeys": [
+    {
+      "key": "cc_biometric_auth",
+      "fileCount": 3,
+      "files": [
+        "components/lumi-planner-omega.js",
+        "lumina-profile.html",
+        "lumina.wiolettarogowska.html"
+      ]
+    },
+    {
+      "key": "cc_commander_biometric_unlocked",
+      "fileCount": 3,
+      "files": [
+        "components/lumi-planner-omega.js",
+        "lumina-profile.html",
+        "lumina.wiolettarogowska.html"
+      ]
+    },
+    {
+      "key": "lumina_auth_owner_",
+      "fileCount": 3,
+      "files": [
+        "lumina-bottom-nav.js",
+        "lumina-db.js",
+        "lumina-profile.html"
+      ]
+    },
+    {
+      "key": "cc_active_assistant_id",
+      "fileCount": 2,
+      "files": [
+        "components/cc-global-chat-button.js",
+        "js/cc-assistant.js"
+      ]
+    },
+    {
+      "key": "lumina_explicit_en",
+      "fileCount": 2,
+      "files": [
+        "js/cc-polonia-hub.js",
+        "prod_index.html"
+      ]
+    },
+    {
+      "key": "cc_auth_redirect_target",
+      "fileCount": 2,
+      "files": [
+        "lumina-db.js",
+        "portals/cc-global/src/auth.js"
+      ]
+    },
+    {
+      "key": "cc_asst_rot_idx",
+      "fileCount": 1,
+      "files": [
+        "components/cc-global-chat-button.js"
+      ]
+    },
+    {
+      "key": "cc_teaser_dismissed",
+      "fileCount": 1,
+      "files": [
+        "components/cc-global-chat-button.js"
+      ]
+    },
+    {
+      "key": "cc_lumimes_context_v1",
+      "fileCount": 1,
+      "files": [
+        "components/cc-global-chat-button.js"
+      ]
+    },
+    {
+      "key": "cc_lumimes_suggestions_v1",
+      "fileCount": 1,
+      "files": [
+        "components/cc-global-chat-button.js"
+      ]
+    },
+    {
+      "key": "cc_dismissed_sug_",
+      "fileCount": 1,
+      "files": [
+        "js/cc-language-switcher.js"
+      ]
+    },
+    {
+      "key": "cc_nowosci_offset",
+      "fileCount": 1,
+      "files": [
+        "js/cc-omni-search-v2-addon.js"
+      ]
+    },
+    {
+      "key": "cc_polonia_tracked",
+      "fileCount": 1,
+      "files": [
+        "js/cc-polonia-hub.js"
+      ]
+    },
+    {
+      "key": "lumina_auth_owner_wiolettarogowska",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-messenger-composer.js"
+      ]
+    },
+    {
+      "key": "lumina_auth_owner_cezaryrgowski",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-presence.js"
+      ]
+    },
+    {
+      "key": "lumina_id_token",
+      "fileCount": 1,
+      "files": [
+        "js/mapa-ekosystemu.js"
+      ]
+    },
+    {
+      "key": "lumina_admin_hud_minimized",
+      "fileCount": 1,
+      "files": [
+        "lumina-admin-profile-suite.js"
+      ]
+    },
+    {
+      "key": "lumina_presence_session_id",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "key": "lumina_founder_telemetry_cache",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "key": "lumina_carousel_seed",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "key": "lumina_internal_history_stack",
+      "fileCount": 1,
+      "files": [
+        "lumina-mobile-back-guard.js"
+      ]
+    },
+    {
+      "key": "lumina_push_prompt_dismissed",
+      "fileCount": 1,
+      "files": [
+        "lumina-sharing-suite.js"
+      ]
+    },
+    {
+      "key": "cc_ambient_exit_shown",
+      "fileCount": 1,
+      "files": [
+        "ambientsleep.html"
+      ]
+    },
+    {
+      "key": "lumina_private_access_",
+      "fileCount": 1,
+      "files": [
+        "lumina-profile.html"
+      ]
+    },
+    {
+      "key": "lumina_local_hud_minimized",
+      "fileCount": 1,
+      "files": [
+        "lumina-profile.html"
+      ]
+    },
+    {
+      "key": "lumina_photo_prompt_dismissed",
+      "fileCount": 1,
+      "files": [
+        "lumina-profile.html"
+      ]
+    },
+    {
+      "key": "lumina_private_access_wiolettarogowska",
+      "fileCount": 1,
+      "files": [
+        "lumina.wiolettarogowska.html"
+      ]
+    },
+    {
+      "key": "yis_lumina_popup_seen",
+      "fileCount": 1,
+      "files": [
+        "projektant.html"
+      ]
+    }
+  ],
+  "broadcastChannels": [
+    {
+      "name": "lumina_comments_channel",
+      "files": [
+        "js/lumina-comments-engine.js",
+        "lumina-db.js"
+      ]
+    },
+    {
+      "name": "lumina_prayer_network",
+      "files": [
+        "js/lumina-db/live-lounge.js"
+      ]
+    },
+    {
+      "name": "lumina_sync_faith_lounge",
+      "files": [
+        "js/lumina-db/live-lounge.js"
+      ]
+    },
+    {
+      "name": "cc_moj_kosciol_live_v2",
+      "files": [
+        "test/sba/moj-kosciol/app.js"
+      ]
+    },
+    {
+      "name": "cc_smart_tv_sync",
+      "files": [
+        "smart-tv.html"
+      ]
+    }
+  ],
+  "customEvents": [
+    {
+      "name": "google-credential-response",
+      "fileCount": 13,
+      "files": [
+        "biznes.html",
+        "biznes/index.html",
+        "kuchnia.html",
+        "kuchnia/index.html",
+        "kultura.html",
+        "kultura/index.html",
+        "ogloszenia.html",
+        "ogloszenia/index.html"
+      ]
+    },
+    {
+      "name": "ccn-audio-play",
+      "fileCount": 3,
+      "files": [
+        "components/ccn-audio-player.js",
+        "portals/ccn-finanse/src/components/CcnAudioPlayer.tsx",
+        "portals/ccn-news/src/components/CcnAudioPlayer.tsx"
+      ]
+    },
+    {
+      "name": "luminathemechange",
+      "fileCount": 3,
+      "files": [
+        "js/cc-course-theme.js",
+        "js/cc-mobile-edge.js",
+        "js/lumina-theme-manager.js"
+      ]
+    },
+    {
+      "name": "lumina_post_published",
+      "fileCount": 3,
+      "files": [
+        "js/lumina-messenger-composer.js",
+        "lumina-db.js",
+        "lumina-sharing-suite.js"
+      ]
+    },
+    {
+      "name": "ekocc:locale-changed",
+      "fileCount": 2,
+      "files": [
+        "js/ekocc-i18n-core.js",
+        "sba/app.js"
+      ]
+    },
+    {
+      "name": "cc:radio-start",
+      "fileCount": 2,
+      "files": [
+        "Welch/app.js",
+        "portals/cc-global/src/main.js"
+      ]
+    },
+    {
+      "name": "cc-milion-action",
+      "fileCount": 2,
+      "files": [
+        "milion.html",
+        "milion/index.html"
+      ]
+    },
+    {
+      "name": "cc-home-radio-state",
+      "fileCount": 1,
+      "files": [
+        "app.js"
+      ]
+    },
+    {
+      "name": "cc-media-mutex-pause",
+      "fileCount": 1,
+      "files": [
+        "components/cc-media-mutex.js"
+      ]
+    },
+    {
+      "name": "cc-media-mutex-release",
+      "fileCount": 1,
+      "files": [
+        "components/cc-media-mutex.js"
+      ]
+    },
+    {
+      "name": "cc-language-changed",
+      "fileCount": 1,
+      "files": [
+        "js/cc-language-switcher.js"
+      ]
+    },
+    {
+      "name": "cc-analytics-event",
+      "fileCount": 1,
+      "files": [
+        "js/cc-language-switcher.js"
+      ]
+    },
+    {
+      "name": "cc:mission-config",
+      "fileCount": 1,
+      "files": [
+        "js/cc-live-mission-feed.js"
+      ]
+    },
+    {
+      "name": "cc:new-day",
+      "fileCount": 1,
+      "files": [
+        "js/cc-new-day.js"
+      ]
+    },
+    {
+      "name": "ccLanguageChanged",
+      "fileCount": 1,
+      "files": [
+        "js/cc-polonia-hub.js"
+      ]
+    },
+    {
+      "name": "cc:hero-verse-shown",
+      "fileCount": 1,
+      "files": [
+        "js/cc-sanctification-path.js"
+      ]
+    },
+    {
+      "name": "holos-calendar-state-changed",
+      "fileCount": 1,
+      "files": [
+        "js/holos-calendar-sync.js"
+      ]
+    },
+    {
+      "name": "lumina:profile_like",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-actions.js"
+      ]
+    },
+    {
+      "name": "lumina:profile_follow",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-actions.js"
+      ]
+    },
+    {
+      "name": "lumina:dbReady",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-admin-media-replacer.js"
+      ]
+    },
+    {
+      "name": "lumina:mediaReplaced",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-admin-media-replacer.js"
+      ]
+    },
+    {
+      "name": "lumina:carousel-people",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-community-people.js"
+      ]
+    },
+    {
+      "name": "lumina-course-progress-updated",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-courses-engine.js"
+      ]
+    },
+    {
+      "name": "lumina-persona-changed",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-db/mission-accounts.js"
+      ]
+    },
+    {
+      "name": "lumina:friendshipChange",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-followed-friends.js"
+      ]
+    },
+    {
+      "name": "lumina:followChange",
+      "fileCount": 1,
+      "files": [
+        "js/lumina-followed-friends.js"
+      ]
+    },
+    {
+      "name": "cc:wioletta-intro-closed",
+      "fileCount": 1,
+      "files": [
+        "js/wioletta-intro.js"
+      ]
+    },
+    {
+      "name": "liveWindowManagerBgChange",
+      "fileCount": 1,
+      "files": [
+        "live-window-manager.js"
+      ]
+    },
+    {
+      "name": "lumina-admin-mode-changed",
+      "fileCount": 1,
+      "files": [
+        "lumina-admin-profile-suite.js"
+      ]
+    },
+    {
+      "name": "lumina-push-message",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "name": "lumina-auth-state",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "name": "lumina:profileDeleted",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "name": "lumina_short_published",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "name": "lumina-chat-history-error",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "name": "lumina:family-chats",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "name": "lumina:profile-completed",
+      "fileCount": 1,
+      "files": [
+        "lumina-db.js"
+      ]
+    },
+    {
+      "name": "lumina:langChanged",
+      "fileCount": 1,
+      "files": [
+        "lumina-i18n.js"
+      ]
+    },
+    {
+      "name": "cc-trigger-mute-warning",
+      "fileCount": 1,
+      "files": [
+        "portals/kultura/components/VoiceAssistantModal.tsx"
+      ]
+    },
+    {
+      "name": "topten-auth",
+      "fileCount": 1,
+      "files": [
+        "topTEN/auth.js"
+      ]
+    },
+    {
+      "name": "worshipTrackChanged",
+      "fileCount": 1,
+      "files": [
+        "biblia-spiewana-live.html"
+      ]
+    }
+  ],
+  "auditAreas": {
+    "search": [
+      {
+        "path": "components/cc-omni-search.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 498983,
+        "lines": 11128,
+        "windowExports": [
+          "CCOmniSearchInitialized",
+          "__ccSearchCatalog",
+          "ccLoginWithGoogle",
+          "ccTrack",
+          "__ccOmniInlineAudio",
+          "CCOmniSearch"
+        ],
+        "htmlConsumerCount": 227,
+        "htmlConsumersSample": [
+          "BramkaSMS.html",
+          "BramkaSMS/index.html",
+          "BądźBlisko/index.html",
+          "CezaryRogowski.html",
+          "CezaryRogowski/index.html",
+          "Ewangelia.html",
+          "Ewangelia/index.html",
+          "SpiritualSounds/en/index.html",
+          "SpiritualSounds/index.html",
+          "SpiritualSounds/tv/index.html",
+          "Wioletta.html",
+          "Wioletta/index.html",
+          "aplikacje/en/index.html",
+          "aplikacje/index.html",
+          "audioteka.html"
+        ],
+        "versionVariants": {
+          "v=20261030_feat11": 128,
+          "v=20261026_1": 2,
+          "v=20261105_help3": 80,
+          "(none)": 11,
+          "v=20261122_w20": 3,
+          "v=20261125_ag4": 1,
+          "v=20261128_1": 1,
+          "v=20261126_1": 1
+        }
+      },
+      {
+        "path": "js/lumina-search.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 28557,
+        "lines": 603,
+        "windowExports": [
+          "openCommunityProfile",
+          "scrollToSection",
+          "handleOmniSearchInput",
+          "executeOmniSearch",
+          "getAllSearchableProfiles",
+          "normalizeSearchString"
+        ],
+        "htmlConsumerCount": 6,
+        "htmlConsumersSample": [
+          "lumina-profile.html",
+          "lumina-tablica-light.html",
+          "lumina-tablica.html",
+          "lumina.cezaryrgowski.html",
+          "lumina.html",
+          "lumina.wiolettarogowska.html"
+        ],
+        "versionVariants": {
+          "v=1786937908032": 6
+        }
+      },
+      {
+        "path": "js/cc-omni-search-v2-addon.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 24266,
+        "lines": 568,
+        "windowExports": [],
+        "htmlConsumerCount": 2,
+        "htmlConsumersSample": [
+          "wyszukiwarka.html",
+          "wyszukiwarka/index.html"
+        ],
+        "versionVariants": {
+          "v=20261126_1": 2
+        }
+      },
+      {
+        "path": "szukaj/index.html",
+        "exists": true,
+        "type": "file",
+        "bytes": 76066,
+        "lines": 2049,
+        "windowExports": [],
+        "htmlConsumerCount": 0,
+        "htmlConsumersSample": [],
+        "versionVariants": {}
+      },
+      {
+        "path": "wyszukiwarka/index.html",
+        "exists": true,
+        "type": "file",
+        "bytes": 17510,
+        "lines": 427,
+        "windowExports": [],
+        "htmlConsumerCount": 0,
+        "htmlConsumersSample": [],
+        "versionVariants": {}
+      },
+      {
+        "path": "data/cc-search-index.json",
+        "exists": true,
+        "type": "file",
+        "bytes": 728984,
+        "lines": 16018,
+        "windowExports": [],
+        "htmlConsumerCount": 0,
+        "htmlConsumersSample": [],
+        "versionVariants": {}
+      },
+      {
+        "path": "szukaj/catalog.json",
+        "exists": true,
+        "type": "file",
+        "bytes": 728984,
+        "lines": 16018,
+        "windowExports": [],
+        "htmlConsumerCount": 0,
+        "htmlConsumersSample": [],
+        "versionVariants": {}
+      }
+    ],
+    "messenger": [
+      {
+        "path": "js/cc-chat-integration.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 20266,
+        "lines": 349,
+        "windowExports": [
+          "CCChatRadio",
+          "CCChatRadioReady",
+          "openChatWith",
+          "openDirectMessagesModal",
+          "CCUnifiedChat",
+          "openLuminaChatModal"
+        ],
+        "htmlConsumerCount": 4,
+        "htmlConsumersSample": [
+          "lumina-profile.html",
+          "lumina-tablica-light.html",
+          "lumina-tablica.html",
+          "lumina.html"
+        ],
+        "versionVariants": {
+          "v=20261110_asst3": 3,
+          "v=20261120_prayer40dm": 1
+        }
+      },
+      {
+        "path": "components/cc-global-chat-button.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 413341,
+        "lines": 8226,
+        "windowExports": [
+          "CCGlobalChatButton",
+          "setCCChatMode",
+          "selectAssistantAndRefresh",
+          "getComputedStyle",
+          "ccAutosizeComposer",
+          "__ccDeferredInstall",
+          "toggleChatSoundSetting",
+          "ccLumiOpenOnboarding",
+          "ccLumiMaybeShowOnboarding",
+          "openChatSettingsModal",
+          "ccRetryPublicMessage",
+          "__ccChatViewportBound",
+          "ccResetUnreadAnchors",
+          "ccEnsureLuminaDb",
+          "ccStartTypingWatch",
+          "__ccFabGestureCleanup",
+          "Event",
+          "dispatchEvent",
+          "matchMedia",
+          "updateLuminaMessagesBadge"
+        ],
+        "htmlConsumerCount": 140,
+        "htmlConsumersSample": [
+          "BądźBlisko/index.html",
+          "SpiritualSounds/en/index.html",
+          "SpiritualSounds/index.html",
+          "SpiritualSounds/tv/index.html",
+          "aplikacje/en/index.html",
+          "aplikacje/index.html",
+          "audioteka.html",
+          "audioteka/index.html",
+          "badz-blisko/ar/index.html",
+          "badz-blisko/en/index.html",
+          "badz-blisko/es/index.html",
+          "badz-blisko/fr/index.html",
+          "badz-blisko/hi/index.html",
+          "badz-blisko/id/index.html",
+          "badz-blisko/index.html"
+        ],
+        "versionVariants": {
+          "v=20261119_gold2": 139,
+          "v=20261125_chat13": 1
+        }
+      },
+      {
+        "path": "components/lumi-direct-dock-adapter.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 17939,
+        "lines": 382,
+        "windowExports": [],
+        "htmlConsumerCount": 0,
+        "htmlConsumersSample": [],
+        "versionVariants": {}
+      },
+      {
+        "path": "js/lumina-messenger-composer.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 58592,
+        "lines": 1022,
+        "windowExports": [
+          "getLuminaActiveUser",
+          "updateMsgComposerAuthorUI",
+          "switchMessengerMainTab",
+          "insertMsgComposerVerse",
+          "handleMsgComposerImageSelect",
+          "removeMsgComposerImage",
+          "promptMsgComposerYoutube",
+          "removeMsgComposerYt",
+          "openGoogleDriveModalForMessenger",
+          "_gdriveTarget",
+          "openGoogleDriveModal",
+          "attachGdriveToMessenger",
+          "removeMsgComposerGdrive",
+          "confirmAttachGoogleDrive",
+          "publishMsgComposerPost",
+          "triggerLuminaLoginModal",
+          "triggerOwnerPinModal",
+          "closeGoogleDriveModal",
+          "closeGoogleDriveModalDirect",
+          "openMyGoogleDriveExternal"
+        ],
+        "htmlConsumerCount": 6,
+        "htmlConsumersSample": [
+          "lumina-profile.html",
+          "lumina-tablica-light.html",
+          "lumina-tablica.html",
+          "lumina.cezaryrgowski.html",
+          "lumina.html",
+          "lumina.wiolettarogowska.html"
+        ],
+        "versionVariants": {
+          "v=20261007_guardian2": 6
+        }
+      },
+      {
+        "path": "mess.html",
+        "exists": false
+      },
+      {
+        "path": "lumina-mess.html",
+        "exists": false
+      },
+      {
+        "path": "services/lumi-chat",
+        "exists": true,
+        "type": "dir",
+        "fileCount": 1,
+        "files": [
+          "services/lumi-chat/lumi-chat-service.js"
+        ]
+      }
+    ],
+    "ai": [
+      {
+        "path": "ai/app.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 395466,
+        "lines": 9965,
+        "windowExports": [
+          "dataLayer",
+          "gtag",
+          "__ccAiAnalyticsLog"
+        ],
+        "htmlConsumerCount": 2,
+        "htmlConsumersSample": [
+          "ai/index.html",
+          "test/ai/index.html"
+        ],
+        "versionVariants": {
+          "v=20261128_ai43_toolbar_personalization": 2
+        }
+      },
+      {
+        "path": "ai/index.html",
+        "exists": true,
+        "type": "file",
+        "bytes": 60053,
+        "lines": 726,
+        "windowExports": [],
+        "htmlConsumerCount": 0,
+        "htmlConsumersSample": [],
+        "versionVariants": {}
+      },
+      {
+        "path": "ai/aplikacja/index.html",
+        "exists": false
+      },
+      {
+        "path": "js/cc-assistant.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 123957,
+        "lines": 2867,
+        "windowExports": [],
+        "htmlConsumerCount": 1,
+        "htmlConsumersSample": [
+          "lumina.html"
+        ],
+        "versionVariants": {
+          "v=20261120_mess_clean1": 1
+        }
+      },
+      {
+        "path": "components/lumi-agent-chat.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 4383,
+        "lines": 64,
+        "windowExports": [],
+        "htmlConsumerCount": 0,
+        "htmlConsumersSample": [],
+        "versionVariants": {}
+      },
+      {
+        "path": "components/lumi-agent-client.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 2089,
+        "lines": 40,
+        "windowExports": [],
+        "htmlConsumerCount": 0,
+        "htmlConsumersSample": [],
+        "versionVariants": {}
+      },
+      {
+        "path": "services/ai-dla-jezusa",
+        "exists": true,
+        "type": "dir",
+        "fileCount": 19,
+        "files": [
+          "services/ai-dla-jezusa/api-v1.js",
+          "services/ai-dla-jezusa/canva-adapter.js",
+          "services/ai-dla-jezusa/canva-oauth.js",
+          "services/ai-dla-jezusa/cc-domain-tools.js",
+          "services/ai-dla-jezusa/chat-service.js",
+          "services/ai-dla-jezusa/cost-guard.js",
+          "services/ai-dla-jezusa/ecosystem-media.js",
+          "services/ai-dla-jezusa/feedback-service.js",
+          "services/ai-dla-jezusa/knowledge-hub.js",
+          "services/ai-dla-jezusa/mcp-client-registry.js",
+          "services/ai-dla-jezusa/mcp-server.js",
+          "services/ai-dla-jezusa/mojabiblia-bridge.js",
+          "services/ai-dla-jezusa/morphology-decoder.js",
+          "services/ai-dla-jezusa/openapi.js",
+          "services/ai-dla-jezusa/owner-workspace.js",
+          "services/ai-dla-jezusa/plugin-registry.js",
+          "services/ai-dla-jezusa/scholar-tools.js",
+          "services/ai-dla-jezusa/tts-byok-service.js",
+          "services/ai-dla-jezusa/workspace-tools.js"
+        ]
+      }
+    ],
+    "identity": [
+      {
+        "path": "js/cc-global-auth.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 42937,
+        "lines": 936,
+        "windowExports": [
+          "_ccGlobalAuthInitialized",
+          "ccLoginWithGoogle",
+          "loginWithGoogle",
+          "syncUserAuthProfile",
+          "ccLogout",
+          "toggleCcUserDropdown",
+          "ccOpenAppSettings",
+          "_ccSupportFooterLoaded"
+        ],
+        "htmlConsumerCount": 748,
+        "htmlConsumersSample": [
+          "BCM.html",
+          "BCM/index.html",
+          "BramkaSMS.html",
+          "BramkaSMS/index.html",
+          "BądźBlisko/index.html",
+          "Halloween.html",
+          "Halloween/index.html",
+          "SpiritualSounds/en/index.html",
+          "SpiritualSounds/index.html",
+          "SpiritualSounds/tv/index.html",
+          "akademia.html",
+          "akademia/apokalipsa/lekcja-01.html",
+          "akademia/apokalipsa/lekcja-01/index.html",
+          "akademia/apokalipsa/lekcja-02.html",
+          "akademia/apokalipsa/lekcja-02/index.html"
+        ],
+        "versionVariants": {
+          "v=20260930_auth_v10": 160,
+          "v=20261007_auth_v2": 424,
+          "v=20261116_a007_auth": 133,
+          "v=20261013_auth2": 6,
+          "v=20260907_auth1": 4,
+          "v=20261011_auth_v3": 17,
+          "v=20261013_auth_notifsafe1": 6,
+          "v=20261011_auth": 2
+        }
+      },
+      {
+        "path": "js/lumina-identity-guard.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 10966,
+        "lines": 229,
+        "windowExports": [
+          "LuminaIdentityGuard"
+        ],
+        "htmlConsumerCount": 6,
+        "htmlConsumersSample": [
+          "lumina-profile.html",
+          "lumina-tablica-light.html",
+          "lumina-tablica.html",
+          "lumina.cezaryrgowski.html",
+          "lumina.html",
+          "lumina.wiolettarogowska.html"
+        ],
+        "versionVariants": {
+          "v=20260924_tijani_real_avatar": 1,
+          "(none)": 5
+        }
+      },
+      {
+        "path": "firebase-config.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 643,
+        "lines": 16,
+        "windowExports": [],
+        "htmlConsumerCount": 0,
+        "htmlConsumersSample": [],
+        "versionVariants": {}
+      },
+      {
+        "path": "lumina-login.html",
+        "exists": true,
+        "type": "file",
+        "bytes": 17667,
+        "lines": 381,
+        "windowExports": [],
+        "htmlConsumerCount": 0,
+        "htmlConsumersSample": [],
+        "versionVariants": {}
+      }
+    ],
+    "pro_wspieramto": [
+      {
+        "path": "js/cc-pro-manager.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 20094,
+        "lines": 598,
+        "windowExports": [
+          "openWspieramToModal"
+        ],
+        "htmlConsumerCount": 5,
+        "htmlConsumersSample": [
+          "moje-centrum.html",
+          "test/ai/index.html",
+          "wspieramto.html",
+          "wspieramto/index.html",
+          "wspieramto/panel/index.html"
+        ],
+        "versionVariants": {
+          "(none)": 5
+        }
+      },
+      {
+        "path": "components/cc-wspieramto-modal.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 20755,
+        "lines": 583,
+        "windowExports": [
+          "_ccWspieramToModalInitialized",
+          "CCWspieramTo",
+          "openWspieramToModal"
+        ],
+        "htmlConsumerCount": 123,
+        "htmlConsumersSample": [
+          "SpiritualSounds/tv/index.html",
+          "biblia-audio.html",
+          "biblia-audio/index.html",
+          "biblia-do-pobrania.html",
+          "index.html",
+          "kartki/index.html",
+          "kazania/index.html",
+          "lumina-tablica-light.html",
+          "lumina-tablica.html",
+          "lumina.html",
+          "milion-gestow.html",
+          "milion-gestow/index.html",
+          "mojabiblia.html",
+          "moje-centrum.html",
+          "player.html"
+        ],
+        "versionVariants": {
+          "v=20261124_funnel1": 9,
+          "v=20261121_1": 102,
+          "v=20261125_attr1": 4,
+          "v=20261127_wt4": 1,
+          "(none)": 5,
+          "v=20261122_1": 2
+        }
+      },
+      {
+        "path": "wspieramto/panel/index.html",
+        "exists": true,
+        "type": "file",
+        "bytes": 23722,
+        "lines": 405,
+        "windowExports": [],
+        "htmlConsumerCount": 0,
+        "htmlConsumersSample": [],
+        "versionVariants": {}
+      },
+      {
+        "path": "wspieraj.html",
+        "exists": true,
+        "type": "file",
+        "bytes": 41418,
+        "lines": 413,
+        "windowExports": [],
+        "htmlConsumerCount": 0,
+        "htmlConsumersSample": [],
+        "versionVariants": {}
+      },
+      {
+        "path": "ai/app.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 395466,
+        "lines": 9965,
+        "windowExports": [
+          "dataLayer",
+          "gtag",
+          "__ccAiAnalyticsLog"
+        ],
+        "htmlConsumerCount": 2,
+        "htmlConsumersSample": [
+          "ai/index.html",
+          "test/ai/index.html"
+        ],
+        "versionVariants": {
+          "v=20261128_ai43_toolbar_personalization": 2
+        }
+      }
+    ],
+    "media_player_tv": [
+      {
+        "path": "js/audio-master-director.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 18502,
+        "lines": 403,
+        "windowExports": [
+          "AudioDirector"
+        ],
+        "htmlConsumerCount": 2,
+        "htmlConsumersSample": [
+          "lumina-shorts.html",
+          "rolki.html"
+        ],
+        "versionVariants": {
+          "(none)": 2
+        }
+      },
+      {
+        "path": "js/lumina-mini-player.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 20283,
+        "lines": 502,
+        "windowExports": [
+          "LuminaMiniPlayer"
+        ],
+        "htmlConsumerCount": 15,
+        "htmlConsumersSample": [
+          "BądźBlisko/index.html",
+          "badz-blisko/ar/index.html",
+          "badz-blisko/en/index.html",
+          "badz-blisko/es/index.html",
+          "badz-blisko/fr/index.html",
+          "badz-blisko/hi/index.html",
+          "badz-blisko/id/index.html",
+          "badz-blisko/index.html",
+          "badz-blisko/pt/index.html",
+          "lumina-profile.html",
+          "lumina-tablica-light.html",
+          "lumina-tablica.html",
+          "lumina.cctv.html",
+          "lumina.html",
+          "lumina.radiocc.html"
+        ],
+        "versionVariants": {
+          "(none)": 9,
+          "v=20261013_fab_col_v1": 5,
+          "v=20261122_lazy1": 1
+        }
+      },
+      {
+        "path": "components/cc-media-mutex.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 9546,
+        "lines": 285,
+        "windowExports": [
+          "closeCinemaModal",
+          "closeDetailModal"
+        ],
+        "htmlConsumerCount": 1,
+        "htmlConsumersSample": [
+          "vod.html"
+        ],
+        "versionVariants": {
+          "(none)": 1
+        }
+      },
+      {
+        "path": "js/cc-radio-catalog.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 1555,
+        "lines": 16,
+        "windowExports": [
+          "CCRadioStations"
+        ],
+        "htmlConsumerCount": 5,
+        "htmlConsumersSample": [
+          "stacje/index.html",
+          "uslugi.html",
+          "uslugi/index.html",
+          "wizytowka.html",
+          "wizytowka/index.html"
+        ],
+        "versionVariants": {
+          "(none)": 1,
+          "v=20261025_repertoire": 4
+        }
+      },
+      {
+        "path": "player.html",
+        "exists": true,
+        "type": "file",
+        "bytes": 173844,
+        "lines": 2276,
+        "windowExports": [],
+        "htmlConsumerCount": 0,
+        "htmlConsumersSample": [],
+        "versionVariants": {}
+      },
+      {
+        "path": "biblia-audio/index.html",
+        "exists": true,
+        "type": "file",
+        "bytes": 17128,
+        "lines": 331,
+        "windowExports": [],
+        "htmlConsumerCount": 0,
+        "htmlConsumersSample": [],
+        "versionVariants": {}
+      }
+    ],
+    "navigation": [
+      {
+        "path": "js/cc-edge-plus.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 23516,
+        "lines": 637,
+        "windowExports": [],
+        "htmlConsumerCount": 131,
+        "htmlConsumersSample": [
+          "SpiritualSounds/en/index.html",
+          "SpiritualSounds/index.html",
+          "SpiritualSounds/tv/index.html",
+          "aplikacje/en/index.html",
+          "aplikacje/index.html",
+          "ccwomen.html",
+          "ccwomen/index.html",
+          "kartki/index.html",
+          "kazania/index.html",
+          "lumina-pilot.html",
+          "milion-gestow.html",
+          "milion-gestow/index.html",
+          "network-pilot.html",
+          "network.html",
+          "network/index.html"
+        ],
+        "versionVariants": {
+          "v=20261110_edgep2": 131
+        }
+      },
+      {
+        "path": "js/cc-eco-bars.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 8511,
+        "lines": 104,
+        "windowExports": [],
+        "htmlConsumerCount": 12,
+        "htmlConsumersSample": [
+          "holos.html",
+          "infolinia-nadzieja/index.html",
+          "kartki/index.html",
+          "test/oferta/index.html",
+          "test/wspieramto/index.html",
+          "wizytowka.html",
+          "wizytowka/index.html",
+          "wizytowki.html",
+          "wizytowki/index.html",
+          "wspieramto.html",
+          "wspieramto/index.html",
+          "wspieramto/panel/index.html"
+        ],
+        "versionVariants": {
+          "v=20261125_promo1": 12
+        }
+      },
+      {
+        "path": "js/cc-mobile-edge.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 38457,
+        "lines": 765,
+        "windowExports": [
+          "toggleMobileNavbarSearch",
+          "toggleLuminaTheme",
+          "applyLuminaTheme",
+          "openCcWspieramtoModal",
+          "loadCcWspieramtoModal",
+          "CCMobileEdge"
+        ],
+        "htmlConsumerCount": 233,
+        "htmlConsumersSample": [
+          "ArkOfFire/en/index.html",
+          "ArkOfFire/pl/index.html",
+          "BramkaSMS.html",
+          "BramkaSMS/index.html",
+          "BądźBlisko/index.html",
+          "Ewa/index.html",
+          "Global.html",
+          "Global/articles/5800-new-testament-manuscripts-reliability/index.html",
+          "Global/articles/95-theses-martin-luther-wittenberg-1517/index.html",
+          "Global/articles/ark-of-fire-artist-showcase-it-is-finished/index.html",
+          "Global/articles/biblical-worship-sing-the-word-of-god/index.html",
+          "Global/articles/cbdc-sunday-law-and-revelation-13/index.html",
+          "Global/articles/did-jesus-really-exist-historical-evidence/index.html",
+          "Global/articles/es/es-jesus-realmente-dios-pruebas-biblicas/index.html",
+          "Global/articles/es/existio-jesus-realmente-evidencia-historica/index.html"
+        ],
+        "versionVariants": {
+          "v=20261030_edge10": 20,
+          "v=20261110_edge12": 130,
+          "v=20261029_edge5": 4,
+          "v=20261030_1": 4,
+          "v=20261105_i18n2": 9,
+          "v=20261030_edge11": 2,
+          "v=20261107_mod20": 1,
+          "v=20261029_standard1": 33,
+          "v=20261023_heart1": 3,
+          "v=20261029_edge4": 22,
+          "v=20261119_gold3": 1,
+          "v=20261029_edge_lumina": 3,
+          "v=20261104_journal1": 1
+        }
+      },
+      {
+        "path": "components/cc-global-nav.js",
+        "exists": false
+      }
+    ],
+    "notifications": [
+      {
+        "path": "lumina-notifications.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 58804,
+        "lines": 1268,
+        "windowExports": [
+          "_lastLuminaChimeTime",
+          "requestLuminaPushPermission",
+          "openChatWith",
+          "openDirectMessagesModal",
+          "switchMessengerMainTab",
+          "showToast",
+          "luminaNotify",
+          "LuminaNotifications",
+          "showLuminaToast",
+          "syncLuminaPushTokenSilently",
+          "showLuminaContextualPushPrompt",
+          "handleContextualPushConfirm"
+        ],
+        "htmlConsumerCount": 7,
+        "htmlConsumersSample": [
+          "lumina-profile.html",
+          "lumina-tablica-light.html",
+          "lumina-tablica.html",
+          "lumina.ccwomen.html",
+          "lumina.cezaryrgowski.html",
+          "lumina.html",
+          "lumina.wiolettarogowska.html"
+        ],
+        "versionVariants": {
+          "v=20261013_notifsafe1": 6,
+          "v=20261122_lazy1": 1
+        }
+      },
+      {
+        "path": "js/lumina-notifications.js",
+        "exists": false
+      },
+      {
+        "path": "firebase-messaging-sw.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 25174,
+        "lines": 518,
+        "windowExports": [],
+        "htmlConsumerCount": 0,
+        "htmlConsumersSample": [],
+        "versionVariants": {}
+      },
+      {
+        "path": "functions/lumina-chat-push-functions.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 33516,
+        "lines": 674,
+        "windowExports": [],
+        "htmlConsumerCount": 0,
+        "htmlConsumersSample": [],
+        "versionVariants": {}
+      }
+    ],
+    "tts": [
+      {
+        "path": "js/cc-universal-tts.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 19722,
+        "lines": 597,
+        "windowExports": [
+          "CCUniversalTTS"
+        ],
+        "htmlConsumerCount": 682,
+        "htmlConsumersSample": [
+          "apologetyka/art-co-z-tym-michalem-czy-archaniol-michal-to-jezus-chrystus.html",
+          "apologetyka/art-co-z-tym-michalem-czy-archaniol-michal-to-jezus-chrystus/index.html",
+          "apologetyka/art-czy-jezus-naprawde-byl-bogiem-biblijne-dowody.html",
+          "apologetyka/art-czy-jezus-naprawde-byl-bogiem-biblijne-dowody/index.html",
+          "apologetyka/co-z-tym-michalem-czy-archaniol-michal-to-jezus-chrystus.html",
+          "apologetyka/co-z-tym-michalem-czy-archaniol-michal-to-jezus-chrystus/index.html",
+          "apologetyka/czy-jezus-naprawde-byl-bogiem-biblijne-dowody.html",
+          "apologetyka/czy-jezus-naprawde-byl-bogiem-biblijne-dowody/index.html",
+          "biblia/art-co-z-tym-michalem-czy-archaniol-michal-to-jezus-chrystus.html",
+          "biblia/art-co-z-tym-michalem-czy-archaniol-michal-to-jezus-chrystus/index.html",
+          "biblia/art-czy-jezus-naprawde-byl-bogiem-biblijne-dowody.html",
+          "biblia/art-czy-jezus-naprawde-byl-bogiem-biblijne-dowody/index.html",
+          "biblia/co-na-to-bog-chrzescijan-jan-pawel-ii-koran.html",
+          "biblia/co-na-to-bog-chrzescijan-jan-pawel-ii-koran/index.html",
+          "biblia/co-z-tym-michalem-czy-archaniol-michal-to-jezus-chrystus.html"
+        ],
+        "versionVariants": {
+          "v=20261029_1": 682
+        }
+      },
+      {
+        "path": "js/lumina-speech-reader.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 14343,
+        "lines": 350,
+        "windowExports": [
+          "LuminaSpeechReader"
+        ],
+        "htmlConsumerCount": 16,
+        "htmlConsumersSample": [
+          "lumina-profile.html",
+          "lumina-tablica-light.html",
+          "lumina-tablica.html",
+          "lumina.andrzejthiel.html",
+          "lumina.ccmen.html",
+          "lumina.cctv.html",
+          "lumina.ccwomen.html",
+          "lumina.cezaryrgowski.html",
+          "lumina.jolawojcik.html",
+          "lumina.magdalena.html",
+          "lumina.osobowoscplus.html",
+          "lumina.pawelmurawski.html",
+          "lumina.radiocc.html",
+          "lumina.studiodobregoslowa.html",
+          "lumina.wiolettarogowska.html"
+        ],
+        "versionVariants": {
+          "v=20260921_speech_reader_v2": 16
+        }
+      },
+      {
+        "path": "js/lumina-reflection-tts.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 9136,
+        "lines": 230,
+        "windowExports": [
+          "LuminaReflectionTTS"
+        ],
+        "htmlConsumerCount": 16,
+        "htmlConsumersSample": [
+          "lumina-profile.html",
+          "lumina-tablica-light.html",
+          "lumina-tablica.html",
+          "lumina.andrzejthiel.html",
+          "lumina.ccmen.html",
+          "lumina.cctv.html",
+          "lumina.ccwomen.html",
+          "lumina.cezaryrgowski.html",
+          "lumina.jolawojcik.html",
+          "lumina.magdalena.html",
+          "lumina.osobowoscplus.html",
+          "lumina.pawelmurawski.html",
+          "lumina.radiocc.html",
+          "lumina.studiodobregoslowa.html",
+          "lumina.wiolettarogowska.html"
+        ],
+        "versionVariants": {
+          "v=20260921_1": 16
+        }
+      }
+    ],
+    "content_knowledge": [
+      {
+        "path": "js/content-registry.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 74790,
+        "lines": 1507,
+        "windowExports": [
+          "openDetailModal"
+        ],
+        "htmlConsumerCount": 1,
+        "htmlConsumersSample": [
+          "content-registry.html"
+        ],
+        "versionVariants": {
+          "v=20261012_sdk1012": 1
+        }
+      },
+      {
+        "path": "content-registry.html",
+        "exists": true,
+        "type": "file",
+        "bytes": 111049,
+        "lines": 1365,
+        "windowExports": [],
+        "htmlConsumerCount": 0,
+        "htmlConsumersSample": [],
+        "versionVariants": {}
+      },
+      {
+        "path": "cc-semantic-index",
+        "exists": true,
+        "type": "dir",
+        "fileCount": 10,
+        "files": [
+          "cc-semantic-index/config/exclusions.json",
+          "cc-semantic-index/config/sources.json",
+          "cc-semantic-index/config/taxonomy.json",
+          "cc-semantic-index/data/registry.json",
+          "cc-semantic-index/schema/resource.schema.json",
+          "cc-semantic-index/scripts/build-index.mjs",
+          "cc-semantic-index/scripts/health-check.mjs",
+          "cc-semantic-index/scripts/normalize.mjs",
+          "cc-semantic-index/scripts/validate.mjs",
+          "cc-semantic-index/scripts/verify-ui-playwright.mjs"
+        ]
+      }
+    ],
+    "personalization": [
+      {
+        "path": "js/cc-favorites.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 39603,
+        "lines": 1019,
+        "windowExports": [
+          "CCFavoritesInitialized",
+          "CCFavorites"
+        ],
+        "htmlConsumerCount": 193,
+        "htmlConsumersSample": [
+          "BądźBlisko/index.html",
+          "Ewangelia.html",
+          "Ewangelia/index.html",
+          "SpiritualSounds/en/index.html",
+          "SpiritualSounds/index.html",
+          "SpiritualSounds/tv/index.html",
+          "aplikacje/en/index.html",
+          "aplikacje/index.html",
+          "badz-blisko/ar/index.html",
+          "badz-blisko/en/index.html",
+          "badz-blisko/es/index.html",
+          "badz-blisko/fr/index.html",
+          "badz-blisko/hi/index.html",
+          "badz-blisko/id/index.html",
+          "badz-blisko/index.html"
+        ],
+        "versionVariants": {
+          "v=20261114_favz1": 125,
+          "v=20261015_topbar1": 56,
+          "(none)": 7,
+          "v=20261120_fav4": 3,
+          "v=20261119_fav2": 2
+        }
+      },
+      {
+        "path": "js/lumina-theme-manager.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 6980,
+        "lines": 159,
+        "windowExports": [
+          "applyLuminaTheme",
+          "toggleLuminaTheme"
+        ],
+        "htmlConsumerCount": 24,
+        "htmlConsumersSample": [
+          "lumina-app.html",
+          "lumina-login.html",
+          "lumina-profile.html",
+          "lumina-safety.html",
+          "lumina-shorts.html",
+          "lumina-tablica-light.html",
+          "lumina-tablica.html",
+          "lumina.andrzejthiel.html",
+          "lumina.ccmen.html",
+          "lumina.cctv.html",
+          "lumina.ccwomen.html",
+          "lumina.cezaryrgowski.html",
+          "lumina.cezaryrogowski.html",
+          "lumina.html",
+          "lumina.jolawojcik.html"
+        ],
+        "versionVariants": {
+          "v=20261007_guardian2": 23,
+          "v=20261003_wallpaper_v4": 1
+        }
+      },
+      {
+        "path": "js/ekocc-i18n-core.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 17674,
+        "lines": 436,
+        "windowExports": [
+          "EkoCCI18n"
+        ],
+        "htmlConsumerCount": 5,
+        "htmlConsumersSample": [
+          "Wioletta.html",
+          "Wioletta/index.html",
+          "test/wyszukiwarka/index.html",
+          "wyszukiwarka.html",
+          "wyszukiwarka/index.html"
+        ],
+        "versionVariants": {
+          "v=20261029_1": 5
+        }
+      },
+      {
+        "path": "js/lumina-share.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 14075,
+        "lines": 341,
+        "windowExports": [
+          "shareToLumina",
+          "openQuickPostComposer",
+          "handleQpImageUrl",
+          "detectQp916Video",
+          "showToast",
+          "createLuminaShareButtonHTML"
+        ],
+        "htmlConsumerCount": 33,
+        "htmlConsumersSample": [
+          "akademia.html",
+          "akademia/index.html",
+          "biznes.html",
+          "biznes/index.html",
+          "bog-jest-miloscia.html",
+          "index.html",
+          "kod.html",
+          "kuchnia.html",
+          "kuchnia/index.html",
+          "kursy.html",
+          "kursy/index.html",
+          "modlitwa.html",
+          "mojabiblia.html",
+          "ogloszenia.html",
+          "ogloszenia/index.html"
+        ],
+        "versionVariants": {
+          "(none)": 33
+        }
+      }
+    ],
+    "bible_apps": [
+      {
+        "path": "mojabiblia.html",
+        "exists": true,
+        "type": "file",
+        "bytes": 105137,
+        "lines": 3261,
+        "windowExports": [],
+        "htmlConsumerCount": 0,
+        "htmlConsumersSample": [],
+        "versionVariants": {}
+      },
+      {
+        "path": "sba/index.html",
+        "exists": true,
+        "type": "file",
+        "bytes": 15372,
+        "lines": 252,
+        "windowExports": [],
+        "htmlConsumerCount": 0,
+        "htmlConsumersSample": [],
+        "versionVariants": {}
+      },
+      {
+        "path": "sba/app.js",
+        "exists": true,
+        "type": "file",
+        "bytes": 95417,
+        "lines": 2270,
+        "windowExports": [
+          "ccTrack",
+          "EkoCCI18n",
+          "CCAppSettings"
+        ],
+        "htmlConsumerCount": 1,
+        "htmlConsumersSample": [
+          "sba/index.html"
+        ],
+        "versionVariants": {
+          "v=20261128_sba15": 1
+        }
+      },
+      {
+        "path": "spiewnik-biblijny/index.html",
+        "exists": true,
+        "type": "file",
+        "bytes": 5575,
+        "lines": 92,
+        "windowExports": [],
+        "htmlConsumerCount": 0,
+        "htmlConsumersSample": [],
+        "versionVariants": {}
+      },
+      {
+        "path": "test/sba/moj-kosciol/index.html",
+        "exists": true,
+        "type": "file",
+        "bytes": 6716,
+        "lines": 104,
+        "windowExports": [],
+        "htmlConsumerCount": 0,
+        "htmlConsumersSample": [],
+        "versionVariants": {}
+      },
+      {
+        "path": "services/moj-kosciol",
+        "exists": true,
+        "type": "dir",
+        "fileCount": 2,
+        "files": [
+          "services/moj-kosciol/moj-kosciol-service.js",
+          "services/moj-kosciol/sabbath-school-provider.js"
+        ]
+      }
+    ]
+  },
+  "topSharedScripts": [
+    {
+      "script": "js/cc-analytics.js",
+      "consumerCount": 1978,
+      "versionCount": 2,
+      "versions": {
+        "v=20261026_1": 1998,
+        "v=20261122_3": 3
+      }
+    },
+    {
+      "script": "components/cc-support-footer.js",
+      "consumerCount": 957,
+      "versionCount": 4,
+      "versions": {
+        "v=20261119_gold2": 18,
+        "(none)": 815,
+        "v=20261116_a007_column": 120,
+        "v=20261119_gold3": 4
+      }
+    },
+    {
+      "script": "js/cc-global-auth.js",
+      "consumerCount": 748,
+      "versionCount": 8,
+      "versions": {
+        "v=20260930_auth_v10": 160,
+        "v=20261007_auth_v2": 424,
+        "v=20261116_a007_auth": 133,
+        "v=20261013_auth2": 6,
+        "v=20260907_auth1": 4,
+        "v=20261011_auth_v3": 17,
+        "v=20261013_auth_notifsafe1": 6,
+        "v=20261011_auth": 2
+      }
+    },
+    {
+      "script": "components/ekocc-info.js",
+      "consumerCount": 719,
+      "versionCount": 6,
+      "versions": {
+        "v=20261020_1": 702,
+        "v=20261105_i18n1": 9,
+        "(none)": 3,
+        "v=20261119_info2": 3,
+        "v=20261122_lazy1": 1,
+        "v=20261121_toolbar_safe": 1
+      }
+    },
+    {
+      "script": "js/cc-universal-tts.js",
+      "consumerCount": 682,
+      "versionCount": 1,
+      "versions": {
+        "v=20261029_1": 682
+      }
+    },
+    {
+      "script": "cc-pomoc/catalog.js",
+      "consumerCount": 400,
+      "versionCount": 1,
+      "versions": {
+        "v=20261027": 400
+      }
+    },
+    {
+      "script": "cc-pomoc/series.js",
+      "consumerCount": 396,
+      "versionCount": 1,
+      "versions": {
+        "v=20261027": 396
+      }
+    },
+    {
+      "script": "js/cc-daily-course-share.js",
+      "consumerCount": 256,
+      "versionCount": 1,
+      "versions": {
+        "v=20261114_share2": 256
+      }
+    },
+    {
+      "script": "js/cc-course-theme.js",
+      "consumerCount": 254,
+      "versionCount": 2,
+      "versions": {
+        "v=20261008_desktop_icons_v3": 252,
+        "v=20261011_onas_v1": 2
+      }
+    },
+    {
+      "script": "js/cc-mobile-edge.js",
+      "consumerCount": 233,
+      "versionCount": 13,
+      "versions": {
+        "v=20261030_edge10": 20,
+        "v=20261110_edge12": 130,
+        "v=20261029_edge5": 4,
+        "v=20261030_1": 4,
+        "v=20261105_i18n2": 9,
+        "v=20261030_edge11": 2,
+        "v=20261107_mod20": 1,
+        "v=20261029_standard1": 33,
+        "v=20261023_heart1": 3,
+        "v=20261029_edge4": 22,
+        "v=20261119_gold3": 1,
+        "v=20261029_edge_lumina": 3,
+        "v=20261104_journal1": 1
+      }
+    },
+    {
+      "script": "components/cc-omni-search.js",
+      "consumerCount": 227,
+      "versionCount": 8,
+      "versions": {
+        "v=20261030_feat11": 128,
+        "v=20261026_1": 2,
+        "v=20261105_help3": 80,
+        "(none)": 11,
+        "v=20261122_w20": 3,
+        "v=20261125_ag4": 1,
+        "v=20261128_1": 1,
+        "v=20261126_1": 1
+      }
+    },
+    {
+      "script": "js/cc-back-to-top.js",
+      "consumerCount": 196,
+      "versionCount": 8,
+      "versions": {
+        "v=20261116_btt5": 130,
+        "v=20261029_playing2": 9,
+        "v=20261107_mod20": 1,
+        "v=20261013_col2": 51,
+        "v=20261119_btt7": 1,
+        "v=20261009_top1": 2,
+        "v=20261024_player_truth1": 1,
+        "v=20261104_journal1": 1
+      }
+    },
+    {
+      "script": "js/cc-favorites.js",
+      "consumerCount": 193,
+      "versionCount": 5,
+      "versions": {
+        "v=20261114_favz1": 125,
+        "v=20261015_topbar1": 56,
+        "(none)": 7,
+        "v=20261120_fav4": 3,
+        "v=20261119_fav2": 2
+      }
+    },
+    {
+      "script": "components/cc-global-chat-button.js",
+      "consumerCount": 140,
+      "versionCount": 2,
+      "versions": {
+        "v=20261119_gold2": 139,
+        "v=20261125_chat13": 1
+      }
+    },
+    {
+      "script": "js/cc-edge-plus.js",
+      "consumerCount": 131,
+      "versionCount": 1,
+      "versions": {
+        "v=20261110_edgep2": 131
+      }
+    },
+    {
+      "script": "components/cc-wspieramto-modal.js",
+      "consumerCount": 123,
+      "versionCount": 6,
+      "versions": {
+        "v=20261124_funnel1": 9,
+        "v=20261121_1": 102,
+        "v=20261125_attr1": 4,
+        "v=20261127_wt4": 1,
+        "(none)": 5,
+        "v=20261122_1": 2
+      }
+    },
+    {
+      "script": "js/lumina-lesson-page.js",
+      "consumerCount": 112,
+      "versionCount": 1,
+      "versions": {
+        "v=20260927_seq1": 112
+      }
+    },
+    {
+      "script": "test/adventist-world/aw-eco.js",
+      "consumerCount": 100,
+      "versionCount": 1,
+      "versions": {
+        "v=20261121_aw4": 100
+      }
+    },
+    {
+      "script": "test/adventist-world/aw.js",
+      "consumerCount": 100,
+      "versionCount": 1,
+      "versions": {
+        "v=20261121_aw4": 100
+      }
+    },
+    {
+      "script": "js/ccn-footer-fb.js",
+      "consumerCount": 36,
+      "versionCount": 1,
+      "versions": {
+        "v=20261120_1": 36
+      }
+    },
+    {
+      "script": "js/lumina-share.js",
+      "consumerCount": 33,
+      "versionCount": 1,
+      "versions": {
+        "(none)": 33
+      }
+    },
+    {
+      "script": "js/wioletta-reader-data.js",
+      "consumerCount": 27,
+      "versionCount": 1,
+      "versions": {
+        "(none)": 27
+      }
+    },
+    {
+      "script": "js/wioletta-reader-tts.js",
+      "consumerCount": 25,
+      "versionCount": 1,
+      "versions": {
+        "(none)": 25
+      }
+    },
+    {
+      "script": "js/lumina-theme-manager.js",
+      "consumerCount": 24,
+      "versionCount": 2,
+      "versions": {
+        "v=20261007_guardian2": 23,
+        "v=20261003_wallpaper_v4": 1
+      }
+    },
+    {
+      "script": "js/lumina-comments-engine.js",
+      "consumerCount": 23,
+      "versionCount": 2,
+      "versions": {
+        "v=20261007_guardian2": 22,
+        "v=20260919_v26": 1
+      }
+    },
+    {
+      "script": "lumina-db.js",
+      "consumerCount": 21,
+      "versionCount": 2,
+      "versions": {
+        "v=20261013_notifsafe1": 20,
+        "v=4.1.0_20260830": 1
+      }
+    },
+    {
+      "script": "Global/static/index-wNRxIwQO.js",
+      "consumerCount": 20,
+      "versionCount": 1,
+      "versions": {
+        "(none)": 20
+      }
+    },
+    {
+      "script": "js/lumina-mission-blik.js",
+      "consumerCount": 20,
+      "versionCount": 1,
+      "versions": {
+        "(none)": 20
+      }
+    },
+    {
+      "script": "lumina-auto-repair.js",
+      "consumerCount": 19,
+      "versionCount": 1,
+      "versions": {
+        "v=20260919_jola_fix": 19
+      }
+    },
+    {
+      "script": "js/lumina-support-project.js",
+      "consumerCount": 19,
+      "versionCount": 2,
+      "versions": {
+        "v=20260921_support_project_v3": 18,
+        "(none)": 1
+      }
+    },
+    {
+      "script": "lumina-core.js",
+      "consumerCount": 18,
+      "versionCount": 1,
+      "versions": {
+        "v=20261013_notifsafe1": 18
+      }
+    },
+    {
+      "script": "lumina-security.js",
+      "consumerCount": 18,
+      "versionCount": 1,
+      "versions": {
+        "v=20261013_notifsafe1": 18
+      }
+    },
+    {
+      "script": "lumina-admin-profile-suite.js",
+      "consumerCount": 18,
+      "versionCount": 1,
+      "versions": {
+        "v=20261120_hud_off_default": 18
+      }
+    },
+    {
+      "script": "js/lumina-photo-nudge.js",
+      "consumerCount": 18,
+      "versionCount": 1,
+      "versions": {
+        "v=20261011_1": 18
+      }
+    },
+    {
+      "script": "js/lumina-reflection-tts.js",
+      "consumerCount": 16,
+      "versionCount": 1,
+      "versions": {
+        "v=20260921_1": 16
+      }
+    },
+    {
+      "script": "js/lumina-speech-reader.js",
+      "consumerCount": 16,
+      "versionCount": 1,
+      "versions": {
+        "v=20260921_speech_reader_v2": 16
+      }
+    },
+    {
+      "script": "js/lumina-mini-player.js",
+      "consumerCount": 15,
+      "versionCount": 3,
+      "versions": {
+        "(none)": 9,
+        "v=20261013_fab_col_v1": 5,
+        "v=20261122_lazy1": 1
+      }
+    },
+    {
+      "script": "js/lumina-profile-actions.js",
+      "consumerCount": 15,
+      "versionCount": 1,
+      "versions": {
+        "v=20261008_compact_v1": 15
+      }
+    },
+    {
+      "script": "js/lumina-followed-friends.js",
+      "consumerCount": 15,
+      "versionCount": 2,
+      "versions": {
+        "v=20260923_honest_zero_friends_v7": 1,
+        "v=20260918_green_dot_clean": 14
+      }
+    },
+    {
+      "script": "live-window-manager.js",
+      "consumerCount": 14,
+      "versionCount": 2,
+      "versions": {
+        "(none)": 13,
+        "v=20261019_reflection1": 1
+      }
+    },
+    {
+      "script": "lumina-pwa-installer.js",
+      "consumerCount": 14,
+      "versionCount": 2,
+      "versions": {
+        "v=4.1.6": 7,
+        "v=4.0.0": 7
+      }
+    },
+    {
+      "script": "lumina-mobile-back-guard.js",
+      "consumerCount": 13,
+      "versionCount": 2,
+      "versions": {
+        "v=20260825_urszula_real_face_v370": 6,
+        "v=20260825_v1": 7
+      }
+    },
+    {
+      "script": "lumina-premium-video-avatar.js",
+      "consumerCount": 13,
+      "versionCount": 2,
+      "versions": {
+        "v=20261008_compact_v1": 11,
+        "v=20261123": 2
+      }
+    },
+    {
+      "script": "js/cc-broadcast-guard.js",
+      "consumerCount": 12,
+      "versionCount": 1,
+      "versions": {
+        "v=20261008_kanaly2": 12
+      }
+    },
+    {
+      "script": "js/cc-eco-bars.js",
+      "consumerCount": 12,
+      "versionCount": 1,
+      "versions": {
+        "v=20261125_promo1": 12
+      }
+    },
+    {
+      "script": "js/cc-live-viewer-chat.js",
+      "consumerCount": 11,
+      "versionCount": 3,
+      "versions": {
+        "v=20261019_a007c": 8,
+        "v=20261020_a002": 2,
+        "v=20261020_a002b": 1
+      }
+    },
+    {
+      "script": "biblioteka-pionierow/pioneers-library.js",
+      "consumerCount": 11,
+      "versionCount": 1,
+      "versions": {
+        "v=20261123prod1": 11
+      }
+    },
+    {
+      "script": "lumina-bottom-nav.js",
+      "consumerCount": 11,
+      "versionCount": 1,
+      "versions": {
+        "v=20261014_luminav1": 11
+      }
+    },
+    {
+      "script": "js/cc-radio-milion.js",
+      "consumerCount": 10,
+      "versionCount": 2,
+      "versions": {
+        "v=20261011_2": 8,
+        "v=20261024_playing": 2
+      }
+    },
+    {
+      "script": "assets/music-index-BpJF8xpy.js",
+      "consumerCount": 10,
+      "versionCount": 1,
+      "versions": {
+        "(none)": 10
+      }
+    },
+    {
+      "script": "badz-blisko/i18n.js",
+      "consumerCount": 9,
+      "versionCount": 1,
+      "versions": {
+        "v=20261105_2": 9
+      }
+    },
+    {
+      "script": "badz-blisko/radio.js",
+      "consumerCount": 9,
+      "versionCount": 1,
+      "versions": {
+        "v=20261105_radio1": 9
+      }
+    },
+    {
+      "script": "badz-blisko/dni.js",
+      "consumerCount": 9,
+      "versionCount": 1,
+      "versions": {
+        "v=20261106_1": 9
+      }
+    },
+    {
+      "script": "app.js",
+      "consumerCount": 8,
+      "versionCount": 5,
+      "versions": {
+        "v=14": 2,
+        "(none)": 3,
+        "v=20261121_pozytywne1": 1,
+        "v=20261110_ccwomen5": 1,
+        "v=20261119_stations1": 1
+      }
+    },
+    {
+      "script": "js/cc-ramowka.js",
+      "consumerCount": 8,
+      "versionCount": 2,
+      "versions": {
+        "v=20261107_mod20": 1,
+        "v=20261027_v1": 7
+      }
+    },
+    {
+      "script": "components/ccn-audio-player.js",
+      "consumerCount": 8,
+      "versionCount": 1,
+      "versions": {
+        "(none)": 8
+      }
+    },
+    {
+      "script": "js/cc-newsletter.js",
+      "consumerCount": 8,
+      "versionCount": 3,
+      "versions": {
+        "v=20261030_nl1": 5,
+        "v=20261030_liveletter1": 2,
+        "v=20261104_journal1": 1
+      }
+    },
+    {
+      "script": "lumina-radio.js",
+      "consumerCount": 8,
+      "versionCount": 2,
+      "versions": {
+        "v=4.1.1_20260909": 4,
+        "v=1": 4
+      }
+    },
+    {
+      "script": "lumina-badges-engine.js",
+      "consumerCount": 8,
+      "versionCount": 3,
+      "versions": {
+        "v=4.1.1_20260909": 6,
+        "v=4.0.0": 1,
+        "v=4.1.0_20260830": 1
+      }
+    },
+    {
+      "script": "sba/sba-context-bridge.js",
+      "consumerCount": 7,
+      "versionCount": 1,
+      "versions": {
+        "v=1": 7
+      }
+    }
+  ],
+  "pageMatrix": {
+    "index.html": {
+      "exists": true,
+      "services": {
+        "search_omni": true,
+        "search_lumina": false,
+        "search_v2": false,
+        "chat_integration": false,
+        "chat_global_btn": false,
+        "chat_dock": false,
+        "auth_global": true,
+        "auth_guard": false,
+        "pro_manager": false,
+        "wspieramto_modal": true,
+        "audio_director": false,
+        "mini_player": false,
+        "media_mutex": false,
+        "edge_plus": false,
+        "eco_bars": false,
+        "mobile_edge": true,
+        "notifications": false,
+        "tts_universal": false,
+        "favorites": true,
+        "theme_manager": false,
+        "i18n_core": false,
+        "share": true,
+        "ai_assistant": false
+      }
+    },
+    "lumina.html": {
+      "exists": true,
+      "services": {
+        "search_omni": false,
+        "search_lumina": true,
+        "search_v2": false,
+        "chat_integration": true,
+        "chat_global_btn": false,
+        "chat_dock": false,
+        "auth_global": true,
+        "auth_guard": true,
+        "pro_manager": false,
+        "wspieramto_modal": true,
+        "audio_director": false,
+        "mini_player": true,
+        "media_mutex": false,
+        "edge_plus": false,
+        "eco_bars": false,
+        "mobile_edge": true,
+        "notifications": true,
+        "tts_universal": false,
+        "favorites": false,
+        "theme_manager": true,
+        "i18n_core": false,
+        "share": false,
+        "ai_assistant": true
+      }
+    },
+    "lumina-tablica.html": {
+      "exists": true,
+      "services": {
+        "search_omni": false,
+        "search_lumina": true,
+        "search_v2": false,
+        "chat_integration": true,
+        "chat_global_btn": false,
+        "chat_dock": false,
+        "auth_global": true,
+        "auth_guard": true,
+        "pro_manager": false,
+        "wspieramto_modal": true,
+        "audio_director": false,
+        "mini_player": true,
+        "media_mutex": false,
+        "edge_plus": false,
+        "eco_bars": false,
+        "mobile_edge": true,
+        "notifications": true,
+        "tts_universal": false,
+        "favorites": false,
+        "theme_manager": true,
+        "i18n_core": false,
+        "share": false,
+        "ai_assistant": false
+      }
+    },
+    "lumina-profile.html": {
+      "exists": true,
+      "services": {
+        "search_omni": false,
+        "search_lumina": true,
+        "search_v2": false,
+        "chat_integration": true,
+        "chat_global_btn": false,
+        "chat_dock": false,
+        "auth_global": true,
+        "auth_guard": true,
+        "pro_manager": false,
+        "wspieramto_modal": false,
+        "audio_director": false,
+        "mini_player": true,
+        "media_mutex": false,
+        "edge_plus": false,
+        "eco_bars": false,
+        "mobile_edge": true,
+        "notifications": true,
+        "tts_universal": false,
+        "favorites": true,
+        "theme_manager": true,
+        "i18n_core": false,
+        "share": false,
+        "ai_assistant": false
+      }
+    },
+    "lumina-login.html": {
+      "exists": true,
+      "services": {
+        "search_omni": false,
+        "search_lumina": false,
+        "search_v2": false,
+        "chat_integration": false,
+        "chat_global_btn": false,
+        "chat_dock": false,
+        "auth_global": false,
+        "auth_guard": false,
+        "pro_manager": false,
+        "wspieramto_modal": false,
+        "audio_director": false,
+        "mini_player": false,
+        "media_mutex": false,
+        "edge_plus": false,
+        "eco_bars": false,
+        "mobile_edge": false,
+        "notifications": false,
+        "tts_universal": false,
+        "favorites": false,
+        "theme_manager": true,
+        "i18n_core": false,
+        "share": false,
+        "ai_assistant": false
+      }
+    },
+    "mess.html": {
+      "exists": false
+    },
+    "player.html": {
+      "exists": true,
+      "services": {
+        "search_omni": false,
+        "search_lumina": false,
+        "search_v2": false,
+        "chat_integration": false,
+        "chat_global_btn": false,
+        "chat_dock": false,
+        "auth_global": true,
+        "auth_guard": false,
+        "pro_manager": false,
+        "wspieramto_modal": true,
+        "audio_director": false,
+        "mini_player": false,
+        "media_mutex": false,
+        "edge_plus": false,
+        "eco_bars": false,
+        "mobile_edge": true,
+        "notifications": false,
+        "tts_universal": false,
+        "favorites": false,
+        "theme_manager": false,
+        "i18n_core": false,
+        "share": true,
+        "ai_assistant": false
+      }
+    },
+    "mojabiblia.html": {
+      "exists": true,
+      "services": {
+        "search_omni": false,
+        "search_lumina": false,
+        "search_v2": false,
+        "chat_integration": false,
+        "chat_global_btn": false,
+        "chat_dock": false,
+        "auth_global": true,
+        "auth_guard": false,
+        "pro_manager": false,
+        "wspieramto_modal": true,
+        "audio_director": false,
+        "mini_player": false,
+        "media_mutex": false,
+        "edge_plus": false,
+        "eco_bars": false,
+        "mobile_edge": true,
+        "notifications": false,
+        "tts_universal": false,
+        "favorites": false,
+        "theme_manager": false,
+        "i18n_core": false,
+        "share": true,
+        "ai_assistant": false
+      }
+    },
+    "sba/index.html": {
+      "exists": true,
+      "services": {
+        "search_omni": false,
+        "search_lumina": false,
+        "search_v2": false,
+        "chat_integration": false,
+        "chat_global_btn": false,
+        "chat_dock": false,
+        "auth_global": false,
+        "auth_guard": false,
+        "pro_manager": false,
+        "wspieramto_modal": false,
+        "audio_director": false,
+        "mini_player": false,
+        "media_mutex": false,
+        "edge_plus": false,
+        "eco_bars": false,
+        "mobile_edge": false,
+        "notifications": false,
+        "tts_universal": false,
+        "favorites": false,
+        "theme_manager": false,
+        "i18n_core": false,
+        "share": false,
+        "ai_assistant": false
+      }
+    },
+    "ai/index.html": {
+      "exists": true,
+      "services": {
+        "search_omni": false,
+        "search_lumina": false,
+        "search_v2": false,
+        "chat_integration": false,
+        "chat_global_btn": false,
+        "chat_dock": false,
+        "auth_global": false,
+        "auth_guard": false,
+        "pro_manager": false,
+        "wspieramto_modal": false,
+        "audio_director": false,
+        "mini_player": false,
+        "media_mutex": false,
+        "edge_plus": false,
+        "eco_bars": false,
+        "mobile_edge": false,
+        "notifications": false,
+        "tts_universal": false,
+        "favorites": false,
+        "theme_manager": false,
+        "i18n_core": false,
+        "share": false,
+        "ai_assistant": false
+      }
+    },
+    "ai/aplikacja/index.html": {
+      "exists": false
+    },
+    "akademia.html": {
+      "exists": true,
+      "services": {
+        "search_omni": false,
+        "search_lumina": false,
+        "search_v2": false,
+        "chat_integration": false,
+        "chat_global_btn": false,
+        "chat_dock": false,
+        "auth_global": true,
+        "auth_guard": false,
+        "pro_manager": false,
+        "wspieramto_modal": false,
+        "audio_director": false,
+        "mini_player": false,
+        "media_mutex": false,
+        "edge_plus": false,
+        "eco_bars": false,
+        "mobile_edge": true,
+        "notifications": false,
+        "tts_universal": false,
+        "favorites": false,
+        "theme_manager": false,
+        "i18n_core": false,
+        "share": true,
+        "ai_assistant": false
+      }
+    },
+    "akademia/kurscodzienny/index.html": {
+      "exists": true,
+      "services": {
+        "search_omni": false,
+        "search_lumina": false,
+        "search_v2": false,
+        "chat_integration": false,
+        "chat_global_btn": false,
+        "chat_dock": false,
+        "auth_global": true,
+        "auth_guard": false,
+        "pro_manager": false,
+        "wspieramto_modal": false,
+        "audio_director": false,
+        "mini_player": false,
+        "media_mutex": false,
+        "edge_plus": false,
+        "eco_bars": false,
+        "mobile_edge": false,
+        "notifications": false,
+        "tts_universal": false,
+        "favorites": false,
+        "theme_manager": false,
+        "i18n_core": false,
+        "share": false,
+        "ai_assistant": false
+      }
+    },
+    "biblia-audio/index.html": {
+      "exists": true,
+      "services": {
+        "search_omni": false,
+        "search_lumina": false,
+        "search_v2": false,
+        "chat_integration": false,
+        "chat_global_btn": false,
+        "chat_dock": false,
+        "auth_global": false,
+        "auth_guard": false,
+        "pro_manager": false,
+        "wspieramto_modal": true,
+        "audio_director": false,
+        "mini_player": false,
+        "media_mutex": false,
+        "edge_plus": false,
+        "eco_bars": false,
+        "mobile_edge": true,
+        "notifications": false,
+        "tts_universal": false,
+        "favorites": false,
+        "theme_manager": false,
+        "i18n_core": false,
+        "share": false,
+        "ai_assistant": false
+      }
+    },
+    "vod.html": {
+      "exists": true,
+      "services": {
+        "search_omni": false,
+        "search_lumina": false,
+        "search_v2": false,
+        "chat_integration": false,
+        "chat_global_btn": false,
+        "chat_dock": false,
+        "auth_global": true,
+        "auth_guard": false,
+        "pro_manager": false,
+        "wspieramto_modal": true,
+        "audio_director": false,
+        "mini_player": false,
+        "media_mutex": true,
+        "edge_plus": false,
+        "eco_bars": false,
+        "mobile_edge": true,
+        "notifications": false,
+        "tts_universal": false,
+        "favorites": false,
+        "theme_manager": false,
+        "i18n_core": false,
+        "share": true,
+        "ai_assistant": false
+      }
+    },
+    "szukaj/index.html": {
+      "exists": true,
+      "services": {
+        "search_omni": true,
+        "search_lumina": false,
+        "search_v2": false,
+        "chat_integration": false,
+        "chat_global_btn": false,
+        "chat_dock": false,
+        "auth_global": false,
+        "auth_guard": false,
+        "pro_manager": false,
+        "wspieramto_modal": false,
+        "audio_director": false,
+        "mini_player": false,
+        "media_mutex": false,
+        "edge_plus": false,
+        "eco_bars": false,
+        "mobile_edge": false,
+        "notifications": false,
+        "tts_universal": false,
+        "favorites": true,
+        "theme_manager": false,
+        "i18n_core": false,
+        "share": false,
+        "ai_assistant": false
+      }
+    },
+    "wyszukiwarka/index.html": {
+      "exists": true,
+      "services": {
+        "search_omni": true,
+        "search_lumina": false,
+        "search_v2": true,
+        "chat_integration": false,
+        "chat_global_btn": false,
+        "chat_dock": false,
+        "auth_global": false,
+        "auth_guard": false,
+        "pro_manager": false,
+        "wspieramto_modal": false,
+        "audio_director": false,
+        "mini_player": false,
+        "media_mutex": false,
+        "edge_plus": false,
+        "eco_bars": false,
+        "mobile_edge": true,
+        "notifications": false,
+        "tts_universal": false,
+        "favorites": false,
+        "theme_manager": false,
+        "i18n_core": true,
+        "share": false,
+        "ai_assistant": false
+      }
+    },
+    "wspieraj.html": {
+      "exists": true,
+      "services": {
+        "search_omni": false,
+        "search_lumina": false,
+        "search_v2": false,
+        "chat_integration": false,
+        "chat_global_btn": false,
+        "chat_dock": false,
+        "auth_global": true,
+        "auth_guard": false,
+        "pro_manager": false,
+        "wspieramto_modal": true,
+        "audio_director": false,
+        "mini_player": false,
+        "media_mutex": false,
+        "edge_plus": false,
+        "eco_bars": false,
+        "mobile_edge": false,
+        "notifications": false,
+        "tts_universal": false,
+        "favorites": false,
+        "theme_manager": false,
+        "i18n_core": false,
+        "share": false,
+        "ai_assistant": false
+      }
+    },
+    "wspieramto/panel/index.html": {
+      "exists": true,
+      "services": {
+        "search_omni": true,
+        "search_lumina": false,
+        "search_v2": false,
+        "chat_integration": false,
+        "chat_global_btn": true,
+        "chat_dock": false,
+        "auth_global": true,
+        "auth_guard": false,
+        "pro_manager": true,
+        "wspieramto_modal": true,
+        "audio_director": false,
+        "mini_player": false,
+        "media_mutex": false,
+        "edge_plus": true,
+        "eco_bars": true,
+        "mobile_edge": true,
+        "notifications": false,
+        "tts_universal": false,
+        "favorites": true,
+        "theme_manager": false,
+        "i18n_core": false,
+        "share": false,
+        "ai_assistant": false
+      }
+    },
+    "mapa.html": {
+      "exists": true,
+      "services": {
+        "search_omni": false,
+        "search_lumina": false,
+        "search_v2": false,
+        "chat_integration": false,
+        "chat_global_btn": false,
+        "chat_dock": false,
+        "auth_global": true,
+        "auth_guard": false,
+        "pro_manager": false,
+        "wspieramto_modal": false,
+        "audio_director": false,
+        "mini_player": false,
+        "media_mutex": false,
+        "edge_plus": false,
+        "eco_bars": false,
+        "mobile_edge": true,
+        "notifications": false,
+        "tts_universal": false,
+        "favorites": false,
+        "theme_manager": false,
+        "i18n_core": false,
+        "share": false,
+        "ai_assistant": false
+      }
+    },
+    "spiewnik-biblijny/index.html": {
+      "exists": true,
+      "services": {
+        "search_omni": false,
+        "search_lumina": false,
+        "search_v2": false,
+        "chat_integration": false,
+        "chat_global_btn": false,
+        "chat_dock": false,
+        "auth_global": false,
+        "auth_guard": false,
+        "pro_manager": false,
+        "wspieramto_modal": false,
+        "audio_director": false,
+        "mini_player": false,
+        "media_mutex": false,
+        "edge_plus": false,
+        "eco_bars": false,
+        "mobile_edge": false,
+        "notifications": false,
+        "tts_universal": false,
+        "favorites": false,
+        "theme_manager": false,
+        "i18n_core": false,
+        "share": false,
+        "ai_assistant": false
+      }
+    },
+    "test/sba/moj-kosciol/index.html": {
+      "exists": true,
+      "services": {
+        "search_omni": false,
+        "search_lumina": false,
+        "search_v2": false,
+        "chat_integration": false,
+        "chat_global_btn": false,
+        "chat_dock": false,
+        "auth_global": false,
+        "auth_guard": false,
+        "pro_manager": false,
+        "wspieramto_modal": false,
+        "audio_director": false,
+        "mini_player": false,
+        "media_mutex": false,
+        "edge_plus": false,
+        "eco_bars": false,
+        "mobile_edge": false,
+        "notifications": false,
+        "tts_universal": false,
+        "favorites": false,
+        "theme_manager": false,
+        "i18n_core": false,
+        "share": false,
+        "ai_assistant": false
+      }
+    },
+    "content-registry.html": {
+      "exists": true,
+      "services": {
+        "search_omni": false,
+        "search_lumina": false,
+        "search_v2": false,
+        "chat_integration": false,
+        "chat_global_btn": false,
+        "chat_dock": false,
+        "auth_global": true,
+        "auth_guard": false,
+        "pro_manager": false,
+        "wspieramto_modal": false,
+        "audio_director": false,
+        "mini_player": false,
+        "media_mutex": false,
+        "edge_plus": false,
+        "eco_bars": false,
+        "mobile_edge": false,
+        "notifications": false,
+        "tts_universal": false,
+        "favorites": false,
+        "theme_manager": false,
+        "i18n_core": false,
+        "share": false,
+        "ai_assistant": false
+      }
+    },
+    "news.html": {
+      "exists": true,
+      "services": {
+        "search_omni": false,
+        "search_lumina": false,
+        "search_v2": false,
+        "chat_integration": false,
+        "chat_global_btn": false,
+        "chat_dock": false,
+        "auth_global": false,
+        "auth_guard": false,
+        "pro_manager": false,
+        "wspieramto_modal": false,
+        "audio_director": false,
+        "mini_player": false,
+        "media_mutex": false,
+        "edge_plus": false,
+        "eco_bars": false,
+        "mobile_edge": false,
+        "notifications": false,
+        "tts_universal": false,
+        "favorites": false,
+        "theme_manager": false,
+        "i18n_core": false,
+        "share": false,
+        "ai_assistant": false
+      }
+    }
+  }
+}
