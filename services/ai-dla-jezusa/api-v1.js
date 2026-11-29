@@ -40,6 +40,7 @@ import { handleOwnerSessionRequest, handleOwnerActionRequest } from './owner-wor
 import { handleAiFeedbackPost, handleOwnerFeedbackGet } from './feedback-service.js';
 import { readLimitedText } from './cost-guard.js';
 import { getMcpClientRegistry } from './mcp-client-registry.js';
+import { probeRemoteMcp, callRemoteMcpTool, takeRateToken } from './custom-apps.js';
 import {
   getCanvaStatus,
   listCanvaDesigns,
@@ -90,7 +91,9 @@ export async function handleAiDlaJezusaApi(request, env = {}, deps = {}) {
     '/canva/draft',
     '/canva/oauth/disconnect',
     '/tts/session',
-    '/tts/synthesize'
+    '/tts/synthesize',
+    '/apps/probe',
+    '/apps/call'
   ].some(suffix => path === '/api/ai-dla-jezusa/v1' + suffix);
   if (privateApi && request.headers.has('Origin') &&
       request.headers.get('Origin') !== url.origin) {
@@ -158,6 +161,25 @@ export async function handleAiDlaJezusaApi(request, env = {}, deps = {}) {
       externalProviders: EXTERNAL_AI_PROVIDERS,
       mcpEndpoint: 'https://polskieradio.cc/api/ai-dla-jezusa/v1/mcp'
     }, { status: 200, headers: JSON_HEADERS });
+  }
+
+  // 0a3. Dowolne aplikacje przez MCP (klient zdalnych serwerów MCP, anty-SSRF, bez zapisu tokenów)
+  if ((path === '/api/ai-dla-jezusa/v1/apps/probe' || path === '/api/ai-dla-jezusa/v1/apps/call') && request.method === 'POST') {
+    if (String(env?.AI_CUSTOM_APPS_ENABLED || '').toLowerCase() === 'false') {
+      return privateJson({ ok: false, status: 503, error: 'custom_apps_disabled' });
+    }
+    const clientKey = request.headers.get('CF-Connecting-IP') || 'anon';
+    if (!takeRateToken(`apps:${clientKey}`, { limit: 30, windowMs: 60_000 })) {
+      return privateJson({ ok: false, status: 429, error: 'rate_limited', message: 'Zbyt wiele żądań — spróbuj za minutę.' });
+    }
+    const parsed = await readSafeJson(16384);
+    if (!parsed.ok) return privateJson(parsed);
+    const body = parsed.data || {};
+    const remoteOpts = { bearerToken: body.bearerToken, fetchImpl: deps.fetchImpl };
+    const result = path.endsWith('/probe')
+      ? await probeRemoteMcp(body.mcpEndpoint, remoteOpts)
+      : await callRemoteMcpTool(body.mcpEndpoint, body.tool, body.arguments, { ...remoteOpts, userConfirmed: body.userConfirmed === true });
+    return privateJson(result);
   }
 
   if (path === '/api/ai-dla-jezusa/v1/plugins/package-plan' && request.method === 'POST') {

@@ -5881,3 +5881,137 @@ body.ambient-bg-off .main-workspace {
   border-color: rgba(255, 255, 255, 0.08);
   cursor: not-allowed;
 }
+
+/* Dowolne aplikacje przez MCP (@007, 2026-11-29) */
+.custom-apps-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px 14px;
+  margin: 10px 0 16px;
+}
+.custom-apps-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #d6d3cb;
+}
+.custom-apps-field input {
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.04);
+  color: #f4f2ec;
+  font-size: 14px;
+}
+.custom-apps-field input:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 1px;
+}
+.custom-apps-error {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: #fca5a5;
+  font-size: 13px;
+}
+.custom-apps-submit {
+  grid-column: 1 / -1;
+  justify-self: start;
+  min-height: 44px;
+}
+.custom-app-card {
+  flex-wrap: wrap;
+}
+.custom-app-card .plugin-card-actions > a.connect-btn {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+.custom-app-tools {
+  flex-basis: 100%;
+  width: 100%;
+}
+.custom-app-status {
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: #cfcdc5;
+}
+.custom-app-tools .mcp-tool-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.custom-app-run {
+  min-height: 44px;
+  margin-left: auto;
+}
+.custom-apps-list {
+  display: grid;
+  gap: 12px;
+}
+.custom-app-card {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 10px 14px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(196, 163, 90, 0.38);
+  background: linear-gradient(145deg, rgba(196, 163, 90, 0.1), rgba(20, 20, 26, 0.92));
+}
+.custom-app-card .plugin-card-icon {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+}
+.custom-app-card .plugin-card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+.custom-app-card .plugin-card-name {
+  color: #f4f2ec;
+  font-size: 15px;
+}
+.custom-app-card .plugin-card-tagline {
+  color: #cfcdc5;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.custom-app-card .plugin-card-actions,
+.custom-app-card .custom-app-tools {
+  grid-column: 1 / -1;
+}
+.custom-app-card .plugin-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.custom-app-tools .mcp-tool-list {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  max-height: 320px;
+  overflow: auto;
+  display: grid;
+  gap: 6px;
+}
+.custom-app-tools .mcp-tool-item {
+  padding: 6px 8px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 12px;
+  color: #d6d3cb;
+}
+.custom-app-tools .mcp-tool-item > span {
+  flex: 1 1 200px;
+  min-width: 0;
+}
