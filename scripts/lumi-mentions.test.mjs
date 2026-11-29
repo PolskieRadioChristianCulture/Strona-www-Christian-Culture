@@ -192,3 +192,11 @@ test('/mess: odpowiedź AI z HTML nie jest wstrzykiwana (textContent)', async ()
   assert.equal(list.querySelector('img[src="x"]'), null);
   await win.happyDOM.abort(); win.close();
 });
+
+test('/mess i lumina.html wczytują tę samą, nową wersję cc-assistant.js (CDN trzyma stare ?v= do 7 dni)', () => {
+  const page = fs.readFileSync('scripts/lumi-page.mjs', 'utf8').match(/cc-assistant\.js\?v=([\w.-]+)'/);
+  const html = fs.readFileSync('lumina.html', 'utf8').match(/\/js\/cc-assistant\.js\?v=([\w.-]+)"/);
+  assert.ok(page && html, 'wersje cc-assistant.js w lumi-page.mjs i lumina.html');
+  assert.equal(page[1], html[1]);
+  assert.notEqual(page[1], '20261127_mobile_layout', 'stara wersja bez obsługi „@”');
+});

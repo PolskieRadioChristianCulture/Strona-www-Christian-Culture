@@ -49,7 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
 <link rel="stylesheet" href="/css/lumi-standalone.css?v=20261112_message_menu">
 <link rel="stylesheet" href="/css/lumi-messenger-design.css?v=20261127_light_contrast_v5">
 <link rel="stylesheet" href="/css/cc-assistant.css?v=20261127_mobile_layout">
-${assistantScript.replace(/cc-assistant\.js[^"]*/, 'cc-assistant.js?v=20261127_mobile_layout')}
+${assistantScript.replace(/cc-assistant\.js[^"]*/, 'cc-assistant.js?v=20261129_mentions2')}
 <script defer src="/js/lumi-standalone.js?v=20261127_compact_theme"></script>
 <script defer src="/js/lumi-dashboard.js?v=20261121_more_options"></script>
 <script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@type':'WebApplication',name:'LUMI Messenger',url:'https://polskieradio.cc/mess',applicationCategory:'CommunicationApplication',description,inLanguage:'pl'})}</script>
