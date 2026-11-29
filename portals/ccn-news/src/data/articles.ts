@@ -41,6 +41,7 @@ export const AUTHORS: Record<string, Author> = {
 };
 
 export const BREAKING_NEWS: string[] = [
+  "PIERWSZA NIEDZIELA ADWENTU | NOWY ARTYKUŁ CCN BIBLIA & TEOLOGIA: Adwent bez religijnych złudzeń. Na kogo naprawdę czekasz? Historia od 380 r., CBOS i egzegeza UBG (Tt 2:11–14; Mt 24–25) — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/adwent-bez-religijnych-zludzen-na-kogo-naprawde-czekasz)",
   "NOWY ARTYKUŁ CCN NEWS & BIBLIA: Czy będę musiał zapłacić karę finansową w Kościele? Dekret KEP, stawki na 2027 r. i dar łaski, którego nie kupisz — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/czy-zaplace-kare-finansowa-w-kosciele-grzywny-laska)",
   "NOWY ARTYKUŁ eM (@MCC): Miłość do bliźniego w praktyce: jeden telefon, który może zmienić dzień — analiza naukowa i egzegeza Łk 10:25–37 UBG Cezarego Rogowskiego (https://polskieradio.cc/news/milosc-do-blizniego-w-praktyce-jeden-telefon-ktory-moze-zmienic-dzien)",
   "START KAMPANII WSPÓLNOTOWEJ: Milion Drobnych Gestów — Mały gest. Wielka misja. Wspieraj bezpłatne Radio 24/7, Biblię Audio i 15 języków Ewangelii już od 2 lub 5 zł (https://polskieradio.cc/milion-gestow)",
@@ -107,6 +108,81 @@ export const BREAKING_NEWS: string[] = [
 
 export const INITIAL_ARTICLES: Article[] = [
   {
+    "id": "art-adwent-bez-religijnych-zludzen-na-kogo-naprawde-czekasz",
+    "title": "Adwent bez religijnych złudzeń. Na kogo naprawdę czekasz?",
+    "slug": "adwent-bez-religijnych-zludzen-na-kogo-naprawde-czekasz",
+    "seoTitle": "Adwent bez złudzeń. Na kogo naprawdę czekasz? (Biblia UBG)",
+    "metaDescription": "Historia Adwentu (od 380 r.), dane CBOS i egzegeza UBG (Tt 2:11–14; Mt 24–25; Łk 12:35). Zobacz, czym biblijne oczekiwanie różni się od religijnych złudzeń.",
+    "excerpt": "W niedzielę 29 listopada 2026 r. rozpoczyna się Adwent. Greckie słowo parousia (adventus) znaczyło coś więcej niż sezonowa dekoracja: trzeźwe oczekiwanie powrotu Króla. Fakty historyczne, badania CBOS i egzegeza UBG (Tt 2:11–14; Mt 24–25; Łk 12:35–40) odpowiadają uczciwie: czy czekamy jeszcze na żywego Jezusa Chrystusa?",
+    "content": [
+      "W niedzielę 29 listopada 2026 roku w kalendarzu zachodniego chrześcijaństwa rozpoczyna się Adwent — czas, który w przestrzeni publicznej coraz częściej kojarzy się z listopadowymi reklamami, czekoladkami w kalendarzach i przedświątecznym pośpiechem. Tymczasem historyczne źródła z IV–VI wieku oraz oryginalne greckie słowo parousia (łac. adventus) wskazują na coś zupełnie innego niż sezonowa dekoracja: na trzeźwe oczekiwanie powrotu Króla.",
+      "1. FAKTY HISTORYCZNE I SPOŁECZNE: SKĄD WZIĄŁ SIĘ ADWENT I JAK PRZEŻYWAMY GO DZIŚ?",
+      "Zanim otworzymy komentarz teologiczny, oddzielmy sprawdzalne fakty historyczne i socjologiczne od późniejszych interpretacji. W Piśmie Świętym Nowego Testamentu nie ma nakazu obchodzenia czterotygodniowego okresu liturgicznego poprzedzającego 25 grudnia. Jak odnotowuje Encyclopædia Britannica oraz zachowane dokumenty synodalne, kształtowanie się Adwentu na Zachodzie było wieloetapowym procesem rozłożonym na ponad dwa stulecia. Najwcześniejszy zachowany zapis prawny pochodzi z synodu w Saragossie w 380 roku (kanon 4). Około 480 roku biskup Perpetuus z Tours wprowadził post trzy razy w tygodniu od 11 listopada do Bożego Narodzenia. Dopiero pod koniec VI wieku, za pontyfikatu Grzegorza I Wielkiego (ok. 591–592 r.), tradycja ujednoliciła Adwent do czterech niedziel. Współczesny obraz przygotowań w Polsce pokazują badania CBOS nr 155/2023: 62% ankietowanych postrzega święta przede wszystkim jako uroczystość rodzinną, natomiast dla 19% są one głównie przeżyciem religijnym.",
+      "2. SŁOWO \u201eADWENT\" I GRECKA \u201ePARUZJA\": CO ZNACZYŁO W ŚWIECIE STAROŻYTNYM?",
+      "Łacińskie słowo adventus (nadejście, przybycie) powstało jako odpowiednik greckiego terminu παρουσία (parousia, Strong G3952). W świecie hellenistycznym i w Cesarstwie Rzymskim terminy te miały konkretne znaczenie polityczno-obywatelskie: określano nimi oficjalną wizytę cesarza lub wysokiego namiestnika w mieście prowincjonalnym, co udokumentował biblista Adolf Deissmann. Autorzy Nowego Testamentu odwrócili polityczny sens tego słowa: prawdziwym Panem i Zbawicielem, którego przyjście przynosi sprawiedliwy pokój, nie był rzymski cesarz, lecz zmartwychwstały Jezus Chrystus.",
+      "3. KOMENTARZ TEOLOGICZNY I EGZEGEZA UBG: DWA PRZYJŚCIA JEDNEGO ZBAWICIELA",
+      "Apostoł Paweł w Liście do Tytusa 2:11–14 (UBG) spina oba \u201eobjawienia\" Chrystusa jedną klamrą łaski: \u201eObjawiła się bowiem łaska Boga, niosąca zbawienie wszystkim ludziom; Pouczająca nas, abyśmy wyrzekłszy się bezbożności i światowych pożądliwości, trzeźwo, sprawiedliwie i pobożnie żyli na tym świecie; Oczekując błogosławionej nadziei i chwalebnego objawienia się wielkiego Boga i Zbawiciela naszego, Jezusa Chrystusa\". Zbawienie jest darem łaski przez wiarę: \u201eŁaską bowiem jesteście zbawieni przez wiarę, i to nie jest z was, jest to dar Boga. Nie z uczynków, aby nikt się nie chlubił\" (Ef 2:8–9 UBG).",
+      "4. TRZY RELIGIJNE ZŁUDZENIA, KTÓRE ZASTĘPUJĄ ŻYWE OCZEKIWANIE",
+      "W świetle Ewangelii adwentowe oczekiwanie łatwo rozminąć z jego prawdziwym celem przez trzy powszechne złudzenia. Pierwszym jest złudzenie nastroju i konsumpcji. Pan Jezus ostrzega przed nim w Łukasza 21:34–36 (UBG): \u201ePilnujcie się, aby wasze serca nie były obciążone obżarstwem, pijaństwem i troską o to życie\". Drugim złudzeniem jest zewnętrzna pobożność pozbawiona wewnętrznego życia z Bogiem — jak pięć głupich dziewic z Mt 25:1–13 (UBG), które miały lampy, lecz nie wzięły oliwy. Trzecim złudzeniem jest eschatologiczna sensacja i wyznaczanie terminów. Chrystus ucina wszelkie rachunki kalendarzowe: \u201eLecz o tym dniu i godzinie nikt nie wie, nawet aniołowie niebiescy, tylko sam mój Ojciec\" (Mt 24:36 UBG).",
+      "5. DLACZEGO CHRYSTUS \u201eZWLEKA\" I JAK WYGLĄDA GOTOWOŚĆ BEZ LĘKU?",
+      "Apostoł Piotr odpowiada sceptykom: \u201eNie zwleka Pan ze spełnieniem obietnicy... ale okazuje względem nas cierpliwość, nie chcąc, aby ktokolwiek zginął, lecz aby wszyscy doszli do pokuty\" (2 P 3:9 UBG). List do Hebrajczyków 9:27–28 przypomina: Chrystus \u201edrugi raz ukaże się bez grzechu tym, którzy go oczekują dla zbawienia\". Ten, kto przyjął przebaczenie pod krzyżem, nie czeka na powrót Chrystusa jak skazaniec na wyrok, lecz jak obywatel nieba oczekujący Zbawiciela (Flp 3:20–21 UBG).",
+      "6. PIĘĆ KROKÓW TRZEŹWEGO ADWENTU: PRAKTYKA DLA SUMIENIA I DOMU",
+      "Jak przeżyć najbliższe tygodnie bez religijnego udawania i bez utonięcia w komercyjnym zgiełku? Pięć prostych decyzji: (1) Postaw żywego Chrystusa ponad religijny kalendarz — zacznij dzień od osobistego czytania Ewangelii. (2) Nazwij uczciwie to, co naprawdę zajmuje Twoje serce (Łk 21:34 UBG). (3) Zadbaj o modlitwę i społeczność wiary — nie odkładaj rozmowy z Bogiem. (4) Odrzuć straszenie datami i przemień lęk w odpowiedzialną miłość (Mt 24:36 UBG). (5) Pamiętaj o cierpliwości Boga wobec tych, którzy jeszcze Go nie znają (2 P 3:9 UBG).",
+      "Na kogo naprawdę czekasz w nadchodzącym Adwencie? Pismo Święte w przekładzie UBG zaprasza nas do wyjścia poza oba skrajne złudzenia: zarówno poza pusty rytuał bez nawrócenia, jak i poza pogoń za sensacją dat. Prawdziwe oczekiwanie (parousia) jest spokojną, trzeźwą pewnością opartą na łasce Jezusa Chrystusa: Ten, który raz przyszedł, aby zgładzić nasze grzechy, przyjdzie po raz drugi jako wierny Król i Zbawiciel."
+    ],
+    "category": "wiara",
+    "categoryLabel": "CCN Biblia & Teologia",
+    "author": AUTHORS.cezary,
+    "publishedAt": "2026-11-29T09:00:00+01:00",
+    "dateFormatted": "29 listopada 2026",
+    "imageUrl": "/images/news/art-adwent-bez-religijnych-zludzen-na-kogo-naprawde-czekasz.jpg",
+    "imageAlt": "Otwarte Pismo Święte i zapalone świece adwentowe na drewnianym stole — symbol biblijnego czuwania i oczekiwania na Chrystusa bez komercyjnego zgiełku.",
+    "imageCaption": "Ilustracja redakcyjna wygenerowana przez AI (nie fotografia dokumentalna): Cichy stół o poranku z otwartym Pismem Świętym i lampką oraz skromną świecą adwentową.",
+    "readTimeMinutes": 10,
+    "isHero": true,
+    "isPopular": true,
+    "popularRank": 1,
+    "series": "Biblia & Teologia — Egzegeza UBG",
+    "tags": [
+      "Adwent",
+      "Paruzja",
+      "Biblia UBG",
+      "Egzegeza",
+      "Jezus Chrystus",
+      "Drugie Przyjście",
+      "Cezary Rogowski",
+      "CCN News"
+    ],
+    "scriptureReference": {
+      "verse": "Tt 2:11–14; Mt 24:36; Łk 12:35–40; 2 P 3:9",
+      "text": "Objawiła się bowiem łaska Boga, niosąca zbawienie wszystkim ludziom; Oczekując błogosławionej nadziei i chwalebnego objawienia się wielkiego Boga i Zbawiciela naszego, Jezusa Chrystusa."
+    },
+    "sources": [
+      {
+        "label": "Encyclopædia Britannica — Advent (geneza historyczno-liturgiczna: synod Saragossa 380 r., Perpetuus z Tours ok. 480, Mâcon 581, Grzegorz I ok. 591–592)",
+        "url": "https://www.britannica.com/topic/Advent"
+      },
+      {
+        "label": "CBOS — Komunikat z badań nr 155/2023 Boże Narodzenie 2023 (62% rodzinne vs 19% religijne)",
+        "url": "https://www.cbos.pl"
+      },
+      {
+        "label": "MojaBiblia CC — konkordancja Stronga (parousia G3952, apantēsis G0529, adventus)",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "Uwspółcześniona Biblia Gdańska (UBG) — Tt 2:11–14; Mt 24:36–44; 25:1–13; Łk 12:35–40; 21:34–36; Hbr 9:27–28; 2 P 3:9–13; Ef 2:8–10",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "28 Zasad Wiary Kościoła Bożego — Zasady 1, 4, 9, 10, 25, 28",
+        "url": "https://polskieradio.cc"
+      }
+    ],
+    "primaryPortalUrl": "https://polskieradio.cc/news/adwent-bez-religijnych-zludzen-na-kogo-naprawde-czekasz",
+    "primaryPortalLabel": "CCN Biblia & Teologia"
+  },
+  {
     "id": "art-czy-zaplace-kare-finansowa-w-kosciele-grzywny-laska",
     "title": "Czy będę musiał zapłacić karę finansową w Kościele? A kto zapłaci za mój grzech przed Bogiem?",
     "slug": "czy-zaplace-kare-finansowa-w-kosciele-grzywny-laska",
@@ -154,9 +230,9 @@ export const INITIAL_ARTICLES: Article[] = [
     "imageAlt": "Waga sprawiedliwości, monety, otwarta Biblia i krzyż — ilustracja kościelnej kary i zbawienia z łaski.",
     "imageCaption": "Ilustracja redakcyjna wygenerowana przez AI (nie fotografia dokumentalna): waga sprawiedliwości, monety, otwarta Biblia i krzyż.",
     "readTimeMinutes": 8,
-    "isHero": true,
+    "isHero": false,
     "isPopular": true,
-    "popularRank": 1,
+    "popularRank": 2,
     "series": "Ziemskie pytania — Niebiańskie odpowiedzi",
     "tags": [
       "Prawo kanoniczne",
