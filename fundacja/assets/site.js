@@ -99,7 +99,7 @@
 
   /* ---------- przewijanie: pasek postępu, nagłówek, paralaksa ---------- */
   const header = $('.site-header'), bar = $('.progress span');
-  const para = $$('.photo3d, .join-bg');
+  const para = [];
   let ticking = false;
   function onScroll() {
     ticking = false;

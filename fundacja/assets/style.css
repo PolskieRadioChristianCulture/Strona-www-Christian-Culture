@@ -204,7 +204,7 @@ nav .btn{margin-left:10px}
 
 /* photo */
 .photo3d{margin:0;position:relative;border-radius:24px;overflow:hidden;box-shadow:0 40px 80px -36px rgba(16,38,63,.45),0 0 0 1px var(--line)}
-.photo3d img{display:block;width:100%;height:auto;transform:scale(1.12) translate3d(0,var(--py,0px),0);transition:transform .2s linear}
+.photo3d img{display:block;width:100%;height:auto} /* grafika z logo zawsze w całości (L0 29.11.2026) */
 
 /* statute */
 .statute{background:linear-gradient(180deg,var(--bg),var(--bg2));border-top:1px solid var(--line)}
@@ -243,7 +243,8 @@ nav .btn{margin-left:10px}
 
 /* join */
 .join{position:relative;text-align:center;overflow:hidden;border-top:1px solid var(--line);isolation:isolate}
-.join-bg{position:absolute;inset:-15% 0;z-index:-2;background:url("/fundacja/assets/hero.webp") center/cover;opacity:.55;transform:translate3d(0,var(--py,0px),0) scale(1.1);filter:blur(2px)}
+.join-photo{margin:0 auto 48px;max-width:960px;border-radius:24px;overflow:hidden;box-shadow:0 40px 80px -36px rgba(16,38,63,.45)}
+.join-photo img{display:block;width:100%;height:auto}
 .join::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(65% 85% at 50% 50%,rgba(255,255,255,.93),rgba(255,255,255,.8) 60%,rgba(255,255,255,.6))}
 .join h2{font-size:clamp(2.2rem,5vw,4rem)}
 .join .big{margin-inline:auto;color:var(--ink2)}
@@ -327,7 +328,7 @@ footer{border-top:1px solid var(--line);background:var(--bg2)}
 [data-theme="dark"] .card{background:linear-gradient(165deg,rgba(26,52,86,.5),rgba(10,22,40,.55));box-shadow:none}
 [data-theme="dark"] .card:hover{box-shadow:0 30px 60px -25px rgba(0,0,0,.8),0 0 40px -12px rgba(214,168,78,.35)}
 [data-theme="dark"] .symbol{background:radial-gradient(circle at 30% 25%,rgba(243,213,143,.25),rgba(214,168,78,.06))}
-[data-theme="dark"] .photo3d::after{content:"";position:absolute;inset:0;background:linear-gradient(200deg,transparent 50%,rgba(7,15,28,.5));pointer-events:none}
+
 [data-theme="dark"] .statute{background:linear-gradient(180deg,var(--bg),var(--bg2))}
 [data-theme="dark"] .draft-note{background:rgba(214,168,78,.08);border-color:rgba(214,168,78,.3)}
 [data-theme="dark"] .badge{background:var(--gold2);color:#1a1205}
@@ -335,7 +336,7 @@ footer{border-top:1px solid var(--line);background:var(--bg2)}
 [data-theme="dark"] .chapter summary:hover{background:rgba(255,255,255,.03)}
 [data-theme="dark"] .chapter[open] .ch-icon{background:var(--gold2)}
 [data-theme="dark"] .chapter[open] .ch-icon::before,[data-theme="dark"] .chapter[open] .ch-icon::after{background:#1a1205}
-[data-theme="dark"] .join-bg{opacity:.25;filter:blur(2px) saturate(1.1)}
+
 [data-theme="dark"] .join::before{background:radial-gradient(65% 85% at 50% 50%,rgba(7,15,28,.65),rgba(7,15,28,.82) 60%,var(--bg) 96%)}
 [data-theme="dark"] footer{background:#040911}
 [data-theme="dark"] .footer img{mix-blend-mode:normal;border-radius:18px}
