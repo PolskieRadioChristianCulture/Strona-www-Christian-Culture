@@ -13,10 +13,10 @@
 <meta property="og:description" content="Wielka misja zaczyna się od małych gestów.">
 <meta property="og:image" content="https://polskieradio.cc/fundacja/assets/hero.webp">
 <link rel="icon" href="/fundacja/assets/emblem.webp" type="image/webp">
-<link rel="preload" href="/fundacja/assets/emblem.webp" as="image" type="image/webp">
+<link rel="preload" href="/fundacja/assets/emblem-hd.webp" as="image" type="image/webp">
 <script>(function(){var d=document.documentElement,t='light';d.classList.add('js');try{var s=localStorage.getItem('cc-theme');if(s)t=s;else if(matchMedia('(prefers-color-scheme: dark)').matches)t='dark'}catch(e){}d.setAttribute('data-theme',t==='dark'?'dark':'light')})()</script>
-<link rel="stylesheet" href="/fundacja/assets/style.css?v=6">
-<script defer src="/fundacja/assets/site.js?v=6"></script>
+<link rel="stylesheet" href="/fundacja/assets/style.css?v=7">
+<script defer src="/fundacja/assets/site.js?v=7"></script>
 </head>
 <body>
 <a class="skip" href="#main">Przejdź do treści</a>
@@ -51,8 +51,14 @@
 <section class="hero" aria-labelledby="hero-title">
   <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
   <div class="rays" aria-hidden="true"></div>
-  <canvas id="gl" aria-hidden="true"></canvas>
-  <img class="hero-fallback" src="/fundacja/assets/emblem.webp" alt="" width="256" height="256" aria-hidden="true">
+  <div class="emblem-stage" aria-hidden="true">
+    <div class="emblem-halo"></div>
+    <div class="emblem-tilt">
+      <img class="emblem-img on-light" src="/fundacja/assets/emblem-hd.webp" alt="" width="578" height="578" fetchpriority="high">
+      <img class="emblem-img on-dark" src="/fundacja/assets/emblem-hd-light.webp" alt="" width="578" height="578">
+      <span class="emblem-sheen"></span>
+    </div>
+  </div>
   <div class="wrap hero-inner">
     <div class="hero-copy">
       <span class="pill" data-reveal><span class="dot" aria-hidden="true"></span>Inicjatywa w trakcie tworzenia</span>
