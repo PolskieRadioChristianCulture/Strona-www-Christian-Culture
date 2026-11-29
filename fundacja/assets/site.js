@@ -109,7 +109,7 @@
   $$('[data-reveal]').forEach(el => io.observe(el));
 
   /* ---------- aktywna pozycja menu ---------- */
-  const links = new Map($$('nav a[href^="#"]').map(a => [a.getAttribute('href').slice(1), a]));
+  const links = new Map($('#navlinks a[href^="#"]').map(a => [a.getAttribute('href').slice(1), a]));
   const navIO = new IntersectionObserver(entries => {
     entries.forEach(en => {
       const a = links.get(en.target.id); if (!a) return;
