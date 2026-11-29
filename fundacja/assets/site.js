@@ -14,12 +14,31 @@
   nav.addEventListener('click', e => { if (e.target.closest('a')) closeMenu(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { closeMenu(); menu.focus(); } });
 
+  /* ---------- GA4: zdarzenia fundacji (standard: JOMA STANDARD_ANALITYKA_GA4_CC.md) ---------- */
+  const ga = (name, params) => { try { if (window.ccTrack) window.ccTrack(name, params || {}); } catch (e) {} };
+  document.addEventListener('click', e => {
+    const a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    const href = a.getAttribute('href') || '';
+    const card = a.closest('.card');
+    if (card) ga('fundacja_project_click', { project: card.id || 'karta', link_url: a.href });
+    else if (href === '#wsparcie') ga('fundacja_support_click', { place: a.closest('header') ? 'menu' : (a.closest('.hero') ? 'hero' : (a.closest('#kontakt') ? 'kontakt' : 'inne')) });
+  }, true);
+  const seen = new Set();
+  const secIO = new IntersectionObserver(entries => entries.forEach(en => {
+    if (!en.isIntersecting || seen.has(en.target.id)) return;
+    seen.add(en.target.id);
+    ga('fundacja_section_view', { section: en.target.id });
+    if (en.target.id === 'wsparcie') ga('support_view', { page_path: location.pathname, place: 'fundacja_wsparcie' });
+  }), { rootMargin: '-40% 0px -40% 0px' });
+  ['misja', 'wsparcie', 'projekty', 'finanse', 'statut', 'kontakt'].forEach(id => { const s = document.getElementById(id); if (s) secIO.observe(s); });
+
   /* ---------- udostępnianie ---------- */
   $('#share').addEventListener('click', async () => {
-    const status = $('#share-status'), url = 'https://polskieradio.cc/fundacja';
+    const status = $('#share-status'), url = 'https://polskieradio.cc/fundacja/';
     try {
       if (navigator.share) await navigator.share({ title: 'Fundacja Christian Culture', url });
-      else if (navigator.clipboard) { await navigator.clipboard.writeText(url); status.textContent = 'Adres skopiowany.'; }
+      else if (navigator.clipboard) { await navigator.clipboard.writeText(url); status.textContent = 'Adres skopiowany.'; ga('share', { method: 'copy_link', content_url: url }); }
       else status.textContent = 'Adres do udostępnienia: ' + url;
     } catch (e) { if (e.name !== 'AbortError') status.textContent = 'Adres do udostępnienia: ' + url; }
   });
@@ -37,6 +56,7 @@
     const t = isDark() ? 'light' : 'dark';
     root.setAttribute('data-theme', t);
     try { localStorage.setItem('cc-theme', t); } catch (e) {}
+    ga('fundacja_theme_toggle', { theme: t });
   });
   new MutationObserver(syncTheme).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
   // bez ręcznego wyboru strona podąża za motywem systemu, także po jego zmianie
@@ -51,7 +71,8 @@
   if (toggleAll) {
     const chapters = $$('.chapter');
     const sync = () => { const all = chapters.every(d => d.open); toggleAll.textContent = all ? 'Zwiń wszystko' : 'Rozwiń wszystko'; toggleAll.setAttribute('aria-pressed', String(all)); };
-    toggleAll.addEventListener('click', () => { const open = !chapters.every(d => d.open); chapters.forEach(d => { d.open = open; }); sync(); });
+    toggleAll.addEventListener('click', () => { const open = !chapters.every(d => d.open); chapters.forEach(d => { d.open = open; }); sync(); if (open) ga('fundacja_statut_expand_all', {}); });
+    chapters.forEach(d => d.addEventListener('toggle', () => { if (d.open && !d._ccTracked) { d._ccTracked = true; ga('fundacja_statut_open', { chapter: (d.querySelector('.ch-num') || {}).textContent || '' }); } }));
     chapters.forEach(d => d.addEventListener('toggle', sync));
   }
 
