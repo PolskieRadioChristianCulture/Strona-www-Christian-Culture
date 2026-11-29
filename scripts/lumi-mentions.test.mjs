@@ -116,3 +116,79 @@ test('czat LUMI MESS: wysyłka sprawdza „@” przed trybem, AI dla Jezusa tylk
   assert.match(CHAT, /const who = entry\.persona \|\| asst;/);
   assert.match(CHAT, /\/components\/lumi-mentions\.js\?v=/);
 });
+
+// ── Widok asystentki na /mess (js/cc-assistant.js) ──
+const ASSISTANT = fs.readFileSync('js/cc-assistant.js', 'utf8');
+
+async function mountMessAssistant() {
+  const win = new Window({ url: 'https://polskieradio.cc/mess', settings: { disableJavaScriptFileLoading: true, disableCSSFileLoading: true, disableIframePageLoading: true } });
+  win.document.body.className = 'user-is-guest lumi-standalone';
+  win.document.body.innerHTML = '<div id="lumiLanding"></div><div id="directMessagesModal" class="modal-overlay"><div class="dm-container"><div id="dmConversationsList"></div><div id="messengerPublicView"></div><div id="messengerPrivateView"></div></div></div>';
+  const calls = [];
+  const fakeFetch = async (url, init) => {
+    if (url === '/data/cc-search-index.json') return { ok: true, json: async () => ({ items: [] }) };
+    const body = JSON.parse(init.body);
+    calls.push({ url, body });
+    return { ok: true, json: async () => ({ ok: true, reply: `Odpowiedź z ${url}` }) };
+  };
+  win.fetch = fakeFetch;
+  const ctx = vm.createContext({
+    window: win, globalThis: win, document: win.document, location: win.location,
+    localStorage: win.localStorage, sessionStorage: win.sessionStorage, navigator: win.navigator,
+    URLSearchParams, URL, Event: win.Event, CustomEvent: win.CustomEvent, console,
+    setTimeout: (fn) => { fn(); return 1; }, clearTimeout: () => {}, fetch: fakeFetch,
+  });
+  vm.runInContext(SRC, ctx);
+  vm.runInContext(ASSISTANT, ctx);
+  win.ccLumiMentionTargets = () => TARGETS;
+  const opened = [];
+  win.openChatWith = (name, slug) => opened.push({ name, slug });
+  return { win, api: win.CCAssistant, calls, opened };
+}
+
+const flush = () => new Promise((r) => setTimeout(r, 0));
+
+test('/mess: @AI dla Jezusa odpowiada w rozmowie, darmowy tryb auto, link /ai', async () => {
+  const { win, api, calls } = await mountMessAssistant();
+  api.open();
+  assert.equal(api.UIController.handleMention('@AI dla Jezusa czym jest łaska?'), true);
+  for (let i = 0; i < 5; i += 1) await flush();
+  assert.equal(calls.length, 1);
+  assert.equal(calls[0].url, '/api/ai-dla-jezusa/v1/chat');
+  assert.equal(calls[0].body.preferredModel, 'auto');
+  assert.equal(calls[0].body.message, 'czym jest łaska?');
+  const thread = api.ConversationAdapter.getMessages();
+  const bot = thread.at(-1);
+  assert.equal(bot.personaName, 'AI dla Jezusa');
+  assert.equal(bot.text, 'Odpowiedź z /api/ai-dla-jezusa/v1/chat');
+  assert.equal(thread.at(-2).text, '@AI dla Jezusa czym jest łaska?');
+  assert.ok(api.SafetyPolicy.isAllowedPublicUrl('/ai'), 'przycisk „Kontynuuj w AI dla Jezusa” musi być linkiem');
+  await win.happyDOM.abort(); win.close();
+});
+
+test('/mess: @Noemi → /api/lumi-chat z jej id; @Wioletta Rogowska → rozmowa 1:1; zwykła wiadomość bez zmian', async () => {
+  const { win, api, calls, opened } = await mountMessAssistant();
+  api.open();
+  api.UIController.handleMention('@Noemi polecisz psalm?');
+  for (let i = 0; i < 5; i += 1) await flush();
+  assert.equal(calls.at(-1).url, '/api/lumi-chat');
+  assert.equal(calls.at(-1).body.assistantId, 'asystentka-3');
+  assert.equal(api.ConversationAdapter.getMessages().at(-1).personaName, 'Noemi');
+  assert.equal(api.UIController.handleMention('@Wioletta Rogowska proszę o modlitwę'), true);
+  assert.deepEqual({ ...opened[0] }, { name: 'Wioletta Rogowska', slug: 'wiolettarogowska' });
+  assert.equal(api.UIController.handleMention('Jak posłuchać radia?'), false);
+  await win.happyDOM.abort(); win.close();
+});
+
+test('/mess: odpowiedź AI z HTML nie jest wstrzykiwana (textContent)', async () => {
+  const { win, api } = await mountMessAssistant();
+  api.open();
+  win.fetch = async () => ({ ok: true, json: async () => ({ ok: true, reply: '<img src=x onerror=alert(1)>' }) });
+  api.UIController.handleMention('@Rut test');
+  for (let i = 0; i < 5; i += 1) await flush();
+  api.UIController.renderMessages();
+  const list = win.document.getElementById('ccAsstMessagesList');
+  assert.ok(list, 'lista wiadomości');
+  assert.equal(list.querySelector('img[src="x"]'), null);
+  await win.happyDOM.abort(); win.close();
+});

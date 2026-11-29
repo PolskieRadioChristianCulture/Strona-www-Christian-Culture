@@ -172,6 +172,9 @@
     s.addEventListener('load', () => { if (window.LumiMentions) cb(window.LumiMentions); });
   }
 
+  window.ccLumiMentionTargets = getLumiMentionTargets;
+  window.ccEnsureLumiMentions = ensureLumiMentions;
+
   function getActiveAssistant() {
     try {
       const storedId = sessionStorage.getItem('cc_active_assistant_id');
