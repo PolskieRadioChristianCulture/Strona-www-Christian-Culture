@@ -196,3 +196,28 @@ test('UI /ai/aplikacja: sekcja „Dodaj dowolną aplikację (MCP)”, potwierdze
   const css = fs.readFileSync(new URL('../ai/styles.css', import.meta.url), 'utf8');
   assert.match(css, /\.custom-apps-field input \{[^}]*min-height: 44px/);
 });
+
+test('Proponowane integracje: Claude, ChatGPT, Kalendarz i Dysk Google, uczciwe rodzaje połączeń, style katalogu', () => {
+  const src = fs.readFileSync(new URL('../ai/app.js', import.meta.url), 'utf8');
+  const css = fs.readFileSync(new URL('../ai/styles.css', import.meta.url), 'utf8');
+  assert.match(src, /function buildIntegrationsHub\(/);
+  assert.match(src, /wrap\.appendChild\(buildIntegrationsHub\(\)\)/);
+  for (const label of ['Dodaj integrację', 'Zarządzaj integracjami', 'Proponowane integracje']) assert.ok(src.includes(label), label);
+  const start = src.indexOf('const CC_SUGGESTED_INTEGRATIONS');
+  const block = src.slice(start, src.indexOf(']);', start));
+  for (const name of ["'Claude'", "'ChatGPT'", "'Kalendarz Google'", "'Dysk Google'", "'Gmail'", "'GitHub'"]) assert.ok(block.includes(name), name);
+  // każdy wpis MCP wskazuje na publiczny https i przechodzi walidację anty-SSRF serwera
+  const endpoints = [...block.matchAll(/mcpEndpoint: '([^']+)'/g)].map((m) => m[1]);
+  assert.ok(endpoints.length >= 6);
+  for (const ep of endpoints) assert.equal(checkSafeRemoteUrl(ep).ok, true, ep);
+  // skróty Google nie udają dostępu do danych
+  assert.match(block, /Kalendarza Google\. Dostęp AI do Twoich wydarzeń wymaga logowania Google \(OAuth\) — jeszcze niedostępny/);
+  // eksport do Claude/ChatGPT używa publicznego adresu serwera MCP CC
+  assert.match(src, /const CC_MCP_PUBLIC_URL = 'https:\/\/polskieradio\.cc\/api\/ai-dla-jezusa\/v1\/mcp'/);
+  // przyciski w prawym panelu (Google Calendar, GitHub) prowadzą do prawdziwego połączenia
+  assert.match(src, /appName === 'Google Calendar' \? 'google-calendar'/);
+  // style bazowe katalogu wtyczek i cele dotyku
+  for (const sel of ['.plugins-grid {', '.plugin-card {', '.connect-section {', '.plugin-card-icon {', '.mcp-tool-item {', '.integrations-row {']) assert.ok(css.includes(sel), sel);
+  assert.match(css, /\.integrations-connect \{[^}]*min-height: 44px/);
+  assert.match(css, /\.integrations-nav-row \{[^}]*min-height: 56px/);
+});

@@ -2180,30 +2180,21 @@ function buildCustomAppsSection() {
     if (url === null) return showError('Adres strony musi być publicznym adresem https://.');
     if (mcpEndpoint === null) return showError('Adres serwera MCP musi być publicznym adresem https://.');
     if (!url && !mcpEndpoint) return showError('Podaj adres strony albo adres serwera MCP.');
-    const apps = getCustomApps();
-    const slug = name.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ł/g, 'l')
-      .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 40) || 'aplikacja';
-    let id = `custom-${slug}`;
-    let n = 2;
-    while (apps.some((a) => a.id === id)) id = `custom-${slug}-${n++}`;
-    if (apps.length >= MAX_CUSTOM_APPS_CLIENT) return showError(`Możesz dodać maksymalnie ${MAX_CUSTOM_APPS_CLIENT} własnych aplikacji.`);
-    const iconRaw = fIcon.input.value.trim();
-    const app = {
-      id,
+    const added = addCustomAppRecord({
+      id: form.dataset.suggestedId || '',
       name,
-      icon: iconRaw && !/[<>"'&]/.test(iconRaw) ? Array.from(iconRaw).slice(0, 2).join('') : '🧩',
+      icon: fIcon.input.value,
       url: url || '',
       mcpEndpoint: mcpEndpoint || '',
-      description: fDesc.input.value.replace(/\s+/g, ' ').trim().slice(0, 200),
-      custom: true,
-      addedAt: new Date().toISOString()
-    };
-    const token = fToken.input.value.trim();
-    if (token) { try { sessionStorage.setItem(CUSTOM_APPS_TOKEN_PREFIX + id, token); } catch (_) {} }
-    saveCustomApps([...apps, app]);
-    trackAiEvent('ai_custom_app_add', { has_mcp: Boolean(app.mcpEndpoint) });
+      description: fDesc.input.value,
+      token: fToken.input.value
+    });
+    if (!added.ok) return showError(added.message);
+    const app = added.app;
+    delete form.dataset.suggestedId;
     form.reset();
     renderList();
+    refreshSuggestedIntegrations();
     showToast(`Dodano aplikację „${app.name}”.`);
     if (app.mcpEndpoint) {
       const card = list.querySelector(`[data-plugin-id="${CSS.escape(app.id)}"]`);
@@ -2213,6 +2204,326 @@ function buildCustomAppsSection() {
 
   renderList();
   sec.append(h3, intro, form, list);
+  if (customAppsPendingProbe) {
+    const pendingId = customAppsPendingProbe;
+    customAppsPendingProbe = '';
+    setTimeout(() => {
+      const card = list.querySelector(`[data-plugin-id="${CSS.escape(pendingId)}"]`);
+      card?.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      card?.querySelector('.custom-app-probe')?.click();
+    }, 60);
+  }
+  return sec;
+}
+
+// Wspólna ścieżka dodawania aplikacji (formularz + „Proponowane integracje”).
+let customAppsPendingProbe = '';
+function addCustomAppRecord(spec = {}) {
+  const name = String(spec.name || '').replace(/\s+/g, ' ').trim().slice(0, 60);
+  const url = customAppsSafeHttpsUrl(spec.url);
+  const mcpEndpoint = customAppsSafeHttpsUrl(spec.mcpEndpoint);
+  if (name.length < 2) return { ok: false, message: 'Podaj nazwę aplikacji (min. 2 znaki).' };
+  if (url === null || mcpEndpoint === null) return { ok: false, message: 'Adresy muszą być publicznymi adresami https://.' };
+  if (!url && !mcpEndpoint) return { ok: false, message: 'Podaj adres strony albo adres serwera MCP.' };
+  const apps = getCustomApps();
+  let id = /^custom-[a-z0-9-]{1,48}$/.test(String(spec.id || '')) ? spec.id : '';
+  if (id && apps.some((a) => a.id === id)) return { ok: true, app: apps.find((a) => a.id === id), existed: true };
+  if (!id) {
+    const slug = name.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ł/g, 'l')
+      .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 40) || 'aplikacja';
+    id = `custom-${slug}`;
+    let n = 2;
+    while (apps.some((a) => a.id === id)) id = `custom-${slug}-${n++}`;
+  }
+  if (apps.length >= MAX_CUSTOM_APPS_CLIENT) return { ok: false, message: `Możesz dodać maksymalnie ${MAX_CUSTOM_APPS_CLIENT} własnych aplikacji.` };
+  const iconRaw = String(spec.icon || '').trim();
+  const app = {
+    id,
+    name,
+    icon: iconRaw && !/[<>"'&]/.test(iconRaw) ? Array.from(iconRaw).slice(0, 2).join('') : '🧩',
+    url: url || '',
+    mcpEndpoint: mcpEndpoint || '',
+    description: String(spec.description || '').replace(/\s+/g, ' ').trim().slice(0, 200),
+    custom: true,
+    addedAt: new Date().toISOString()
+  };
+  const token = String(spec.token || '').trim();
+  if (token) { try { sessionStorage.setItem(CUSTOM_APPS_TOKEN_PREFIX + id, token); } catch (_) {} }
+  saveCustomApps([...apps, app]);
+  trackAiEvent('ai_custom_app_add', { has_mcp: Boolean(app.mcpEndpoint), suggested: Boolean(spec.id) });
+  return { ok: true, app };
+}
+
+// =========================================================================
+// PROPONOWANE INTEGRACJE (@007 · 2026-11-29 · polecenie L0)
+// Trzy uczciwe rodzaje połączeń:
+//  - mcp:    prawdziwe narzędzia przez serwer MCP (sprawdzone 29.11.2026 bez logowania; GitHub z tokenem),
+//  - export: AI dla Jezusa jako konektor w innym AI (Claude, ChatGPT, Gemini CLI, VS Code) — kopiujemy adres MCP,
+//  - link:   skrót do aplikacji (dostęp AI do danych konta Google wymaga OAuth — jeszcze niedostępny).
+// =========================================================================
+const CC_MCP_PUBLIC_URL = 'https://polskieradio.cc/api/ai-dla-jezusa/v1/mcp';
+const CC_INTEGRATIONS_EXPORTED_KEY = 'cc_integrations_exported_v1';
+const CC_SUGGESTED_INTEGRATIONS = Object.freeze([
+  { id: 'claude', name: 'Claude', kind: 'export', glyph: '✳', color: '#D97757', beta: false,
+    hint: 'Dodaj AI dla Jezusa jako konektor w Claude',
+    openUrl: 'https://claude.ai/settings/connectors',
+    steps: ['1. Adres serwera MCP AI dla Jezusa jest już skopiowany.', '2. W Claude otwórz Ustawienia → Konektory → „Dodaj własny konektor”.', '3. Nazwa: AI dla Jezusa. Adres: wklej skopiowany adres i zapisz.', '4. W rozmowie z Claude włącz konektor — Claude będzie cytował Biblię UBG i materiały Christian Culture.'] },
+  { id: 'chatgpt', name: 'ChatGPT', kind: 'export', glyph: '◎', color: '#10A37F', beta: true,
+    hint: 'Dodaj AI dla Jezusa jako aplikację w ChatGPT',
+    openUrl: 'https://chatgpt.com/#settings/Connectors',
+    steps: ['1. Adres serwera MCP AI dla Jezusa jest już skopiowany.', '2. W ChatGPT otwórz Ustawienia → Aplikacje i konektory → Zaawansowane i włącz tryb dewelopera.', '3. Wybierz „Utwórz”, nazwa: AI dla Jezusa, adres: wklej skopiowany adres, uwierzytelnianie: brak.', '4. W nowej rozmowie wybierz AI dla Jezusa z listy narzędzi.'] },
+  { id: 'google-calendar', name: 'Kalendarz Google', kind: 'link', glyph: '31', color: '#1A73E8',
+    hint: 'Otwiera Twój kalendarz', url: 'https://calendar.google.com/',
+    description: 'Skrót do Kalendarza Google. Dostęp AI do Twoich wydarzeń wymaga logowania Google (OAuth) — jeszcze niedostępny.' },
+  { id: 'google-drive', name: 'Dysk Google', kind: 'link', glyph: '▲', color: '#1E8E3E',
+    hint: 'Otwiera Twoje pliki', url: 'https://drive.google.com/',
+    description: 'Skrót do Dysku Google. Dostęp AI do Twoich plików wymaga logowania Google (OAuth) — jeszcze niedostępny.' },
+  { id: 'gmail', name: 'Gmail', kind: 'link', glyph: 'M', color: '#EA4335',
+    hint: 'Otwiera Twoją pocztę', url: 'https://mail.google.com/',
+    description: 'Skrót do Gmaila. AI dla Jezusa nie czyta Twojej poczty.' },
+  { id: 'github', name: 'GitHub', kind: 'mcp', glyph: '⌥', color: '#24292F', beta: true, needsToken: true,
+    hint: 'Repozytoria i zgłoszenia przez oficjalny serwer MCP (wymaga Twojego tokenu)',
+    url: 'https://github.com/', mcpEndpoint: 'https://api.githubcopilot.com/mcp/',
+    description: 'Oficjalny serwer MCP GitHub. Wymaga Twojego tokenu (najlepiej fine-grained, tylko odczyt).' },
+  { id: 'youtube', name: 'YouTube — Christian Culture', kind: 'link', glyph: '▶', color: '#FF0000',
+    hint: 'Kanał wideo Christian Culture', url: 'https://www.youtube.com/channel/UCG5Y4dwJi5436Gu6QH3nNUQ',
+    description: 'Skrót do filmów Christian Culture na YouTube.' },
+  { id: 'spotify', name: 'Spotify', kind: 'link', glyph: '♫', color: '#1DB954',
+    hint: 'Muzyka i podcasty', url: 'https://open.spotify.com/',
+    description: 'Skrót do Spotify — muzyka uwielbienia i podcasty.' },
+  { id: 'whatsapp', name: 'WhatsApp', kind: 'link', glyph: '✆', color: '#25D366',
+    hint: 'Rozmowy z bliskimi', url: 'https://web.whatsapp.com/',
+    description: 'Skrót do WhatsApp Web. AI dla Jezusa nie czyta Twoich rozmów.' },
+  { id: 'deepwiki', name: 'DeepWiki', kind: 'mcp', glyph: 'DW', color: '#3B5BDB', beta: true,
+    hint: 'Pytania o dokumentację projektów open source',
+    url: 'https://deepwiki.com/', mcpEndpoint: 'https://mcp.deepwiki.com/mcp',
+    description: 'Odpowiedzi na pytania o publiczne repozytoria GitHub (3 narzędzia, bez logowania).' },
+  { id: 'context7', name: 'Context7', kind: 'mcp', glyph: 'C7', color: '#0F766E', beta: true,
+    hint: 'Aktualna dokumentacja bibliotek programistycznych',
+    url: 'https://context7.com/', mcpEndpoint: 'https://mcp.context7.com/mcp',
+    description: 'Aktualna dokumentacja bibliotek dla programistów (bez logowania).' },
+  { id: 'microsoft-learn', name: 'Microsoft Learn', kind: 'mcp', glyph: 'MS', color: '#0078D4', beta: true,
+    hint: 'Oficjalna dokumentacja Microsoft',
+    url: 'https://learn.microsoft.com/', mcpEndpoint: 'https://learn.microsoft.com/api/mcp',
+    description: 'Wyszukiwanie w dokumentacji Microsoft i przykłady kodu (bez logowania).' },
+  { id: 'hugging-face', name: 'Hugging Face', kind: 'mcp', glyph: '🤗', color: '#FFB000', beta: true,
+    hint: 'Modele i zbiory danych AI',
+    url: 'https://huggingface.co/', mcpEndpoint: 'https://huggingface.co/mcp',
+    description: 'Wyszukiwanie modeli, zbiorów danych i aplikacji AI (bez logowania).' },
+  { id: 'cloudflare-docs', name: 'Cloudflare Docs', kind: 'mcp', glyph: '☁', color: '#F38020', beta: true,
+    hint: 'Dokumentacja Cloudflare',
+    url: 'https://developers.cloudflare.com/', mcpEndpoint: 'https://docs.mcp.cloudflare.com/mcp',
+    description: 'Wyszukiwanie w dokumentacji Cloudflare (bez logowania).' },
+  { id: 'gemini-cli', name: 'Gemini CLI', kind: 'export', glyph: '✦', color: '#4285F4', beta: true,
+    hint: 'Dodaj AI dla Jezusa do Gemini CLI',
+    copyText: JSON.stringify({ mcpServers: { 'ai-dla-jezusa': { httpUrl: CC_MCP_PUBLIC_URL } } }, null, 2),
+    steps: ['1. Fragment konfiguracji jest już skopiowany.', '2. Otwórz plik ~/.gemini/settings.json i wklej go (połącz z istniejącym „mcpServers”).', '3. Uruchom ponownie Gemini CLI i wpisz /mcp, aby zobaczyć narzędzia AI dla Jezusa.'] },
+  { id: 'vscode', name: 'VS Code / Cursor', kind: 'export', glyph: '{ }', color: '#007ACC', beta: true,
+    hint: 'Dodaj AI dla Jezusa do edytora kodu',
+    copyText: JSON.stringify({ servers: { 'ai-dla-jezusa': { type: 'http', url: CC_MCP_PUBLIC_URL } } }, null, 2),
+    steps: ['1. Fragment konfiguracji jest już skopiowany.', '2. VS Code: utwórz plik .vscode/mcp.json i wklej go. Cursor: Ustawienia → MCP → dodaj serwer z tym adresem.', '3. W czacie edytora włącz narzędzia AI dla Jezusa.'] }
+]);
+
+function getExportedIntegrations() {
+  try {
+    const parsed = JSON.parse(localStorage.getItem(CC_INTEGRATIONS_EXPORTED_KEY) || '[]');
+    return new Set(Array.isArray(parsed) ? parsed.filter((x) => typeof x === 'string') : []);
+  } catch (_) { return new Set(); }
+}
+
+function isSuggestedIntegrationConnected(item) {
+  if (item.kind === 'export') return getExportedIntegrations().has(item.id);
+  return getCustomApps().some((a) => a.id === `custom-${item.id}`);
+}
+
+async function copyTextSafe(text) {
+  try { await navigator.clipboard.writeText(text); return true; } catch (_) { return false; }
+}
+
+function scrollToCustomApps(focusForm = false) {
+  const sec = document.getElementById('customAppsSection');
+  if (!sec) return;
+  sec.scrollIntoView({ block: 'start', behavior: 'smooth' });
+  if (focusForm) setTimeout(() => document.getElementById('customAppName')?.focus({ preventScroll: true }), 350);
+}
+
+async function connectSuggestedIntegration(item) {
+  if (item.kind === 'export') {
+    const text = item.copyText || CC_MCP_PUBLIC_URL;
+    const copied = await copyTextSafe(text);
+    const set = getExportedIntegrations();
+    set.add(item.id);
+    try { localStorage.setItem(CC_INTEGRATIONS_EXPORTED_KEY, JSON.stringify([...set])); } catch (_) {}
+    trackAiEvent('ai_integration_export', { integration: item.id });
+    if (item.openUrl) window.open(item.openUrl, '_blank', 'noopener,noreferrer');
+    const steps = copied ? item.steps : [`Skopiuj ręcznie: ${text}`, ...item.steps.slice(1)];
+    openDialog(`Połącz ${item.name} z AI dla Jezusa`, steps);
+    refreshSuggestedIntegrations();
+    return;
+  }
+  if (item.needsToken && !getCustomApps().some((a) => a.id === `custom-${item.id}`)) {
+    const form = document.querySelector('.custom-apps-form');
+    if (!form) return;
+    form.dataset.suggestedId = `custom-${item.id}`;
+    document.getElementById('customAppName').value = item.name;
+    document.getElementById('customAppIcon').value = '';
+    document.getElementById('customAppUrl').value = item.url || '';
+    document.getElementById('customAppMcp').value = item.mcpEndpoint || '';
+    document.getElementById('customAppDesc').value = item.description || '';
+    scrollToCustomApps();
+    setTimeout(() => document.getElementById('customAppToken')?.focus({ preventScroll: true }), 400);
+    showToast(`Wklej swój token ${item.name} w polu „Token dostępu” i kliknij „Dodaj aplikację”.`);
+    return;
+  }
+  const res = addCustomAppRecord({
+    id: `custom-${item.id}`,
+    name: item.name,
+    icon: /^[\p{Extended_Pictographic}]/u.test(item.glyph) ? item.glyph : '',
+    url: item.url,
+    mcpEndpoint: item.mcpEndpoint || '',
+    description: item.description || item.hint
+  });
+  if (!res.ok) { showToast(res.message); return; }
+  if (res.app.mcpEndpoint && !res.existed) customAppsPendingProbe = res.app.id;
+  showToast(res.existed ? `${item.name} jest już na liście Twoich aplikacji.` : `Połączono: ${item.name}.`);
+  renderModule('Wtyczki i aplikacje');
+}
+
+let suggestedIntegrationsRenderer = null;
+let pendingSuggestedConnect = '';
+
+function syncSidebarIntegrationButtons() {
+  [['Google Calendar', 'google-calendar'], ['GitHub', 'github']].forEach(([appName, id]) => {
+    const item = CC_SUGGESTED_INTEGRATIONS.find((x) => x.id === id);
+    const btn = document.querySelector(`#rightSidebar .connect-btn[data-app="${appName}"]`);
+    if (!item || !btn) return;
+    const on = isSuggestedIntegrationConnected(item);
+    btn.classList.toggle('connected', on);
+    btn.textContent = on ? 'Połączono' : 'Połącz';
+  });
+}
+function refreshSuggestedIntegrations() {
+  if (typeof suggestedIntegrationsRenderer === 'function') suggestedIntegrationsRenderer();
+}
+
+function buildIntegrationsHub() {
+  const sec = document.createElement('section');
+  sec.className = 'connect-section integrations-hub';
+  sec.id = 'integrationsHub';
+
+  const title = document.createElement('h3');
+  title.className = 'integrations-hub-title';
+  title.textContent = 'Integracje';
+
+  const actionsCard = document.createElement('div');
+  actionsCard.className = 'integrations-card';
+  const navRow = (icon, label, onClick, id) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'integrations-nav-row';
+    if (id) btn.id = id;
+    const ic = document.createElement('span');
+    ic.className = 'integrations-nav-icon';
+    ic.setAttribute('aria-hidden', 'true');
+    ic.textContent = icon;
+    const tx = document.createElement('span');
+    tx.className = 'integrations-nav-label';
+    tx.textContent = label;
+    const chev = document.createElement('span');
+    chev.className = 'integrations-chevron';
+    chev.setAttribute('aria-hidden', 'true');
+    chev.textContent = '›';
+    btn.append(ic, tx, chev);
+    btn.addEventListener('click', onClick);
+    return btn;
+  };
+  actionsCard.append(
+    navRow('+', 'Dodaj integrację', () => scrollToCustomApps(true), 'integrationsAddBtn'),
+    navRow('⚙', 'Zarządzaj integracjami', () => {
+      const list = document.querySelector('.custom-apps-list');
+      if (list && list.querySelector('.custom-app-card')) list.scrollIntoView({ block: 'start', behavior: 'smooth' });
+      else { scrollToCustomApps(); showToast('Nie masz jeszcze własnych integracji — wybierz z listy proponowanych.'); }
+    }, 'integrationsManageBtn')
+  );
+
+  const subTitle = document.createElement('h4');
+  subTitle.className = 'integrations-subtitle';
+  subTitle.textContent = 'Proponowane integracje';
+
+  const listCard = document.createElement('div');
+  listCard.className = 'integrations-card integrations-list';
+  listCard.setAttribute('role', 'list');
+
+  const render = () => {
+    syncSidebarIntegrationButtons();
+    listCard.replaceChildren();
+    CC_SUGGESTED_INTEGRATIONS.forEach((item) => {
+      const connected = isSuggestedIntegrationConnected(item);
+      const row = document.createElement('div');
+      row.className = 'integrations-row' + (connected ? ' is-connected' : '');
+      row.setAttribute('role', 'listitem');
+      row.dataset.integrationId = item.id;
+
+      const logo = document.createElement('span');
+      logo.className = 'integrations-logo';
+      logo.setAttribute('aria-hidden', 'true');
+      logo.style.background = item.color;
+      logo.textContent = item.glyph;
+      if (item.glyph.length > 1 && !/\p{Extended_Pictographic}/u.test(item.glyph)) logo.classList.add('is-text');
+
+      const meta = document.createElement('span');
+      meta.className = 'integrations-meta';
+      const nameLine = document.createElement('span');
+      nameLine.className = 'integrations-name';
+      nameLine.textContent = item.name;
+      if (item.beta) {
+        const beta = document.createElement('span');
+        beta.className = 'integrations-beta';
+        beta.textContent = 'Beta';
+        nameLine.appendChild(beta);
+      }
+      const hint = document.createElement('small');
+      hint.className = 'integrations-hint';
+      const kindLabel = item.kind === 'mcp' ? 'Narzędzia MCP' : (item.kind === 'export' ? 'Konektor' : 'Skrót');
+      hint.textContent = `${kindLabel} · ${item.hint}`;
+      meta.append(nameLine, hint);
+
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'integrations-connect' + (connected ? ' is-connected' : '');
+      btn.textContent = connected ? 'Połączono ✓' : 'Połącz';
+      btn.setAttribute('aria-label', `${connected ? 'Połączono' : 'Połącz'}: ${item.name}`);
+      btn.addEventListener('click', () => {
+        if (connected && item.kind !== 'export') {
+          const card = document.querySelector(`.custom-app-card[data-plugin-id="custom-${CSS.escape(item.id)}"]`);
+          card?.scrollIntoView({ block: 'center', behavior: 'smooth' });
+          return;
+        }
+        connectSuggestedIntegration(item);
+      });
+
+      row.append(logo, meta, btn);
+      listCard.appendChild(row);
+    });
+  };
+  render();
+  suggestedIntegrationsRenderer = render;
+  if (pendingSuggestedConnect) {
+    const item = CC_SUGGESTED_INTEGRATIONS.find((x) => x.id === pendingSuggestedConnect);
+    pendingSuggestedConnect = '';
+    if (item) {
+      setTimeout(() => {
+        sec.scrollIntoView({ block: 'start', behavior: 'smooth' });
+        if (!isSuggestedIntegrationConnected(item)) connectSuggestedIntegration(item);
+      }, 120);
+    }
+  }
+
+  const note = document.createElement('p');
+  note.className = 'integrations-note';
+  note.textContent = 'Narzędzia MCP działają od razu. „Skrót” otwiera aplikację — dostęp AI do danych Twojego konta (np. Google) wymaga logowania OAuth i nie jest jeszcze dostępny. AI dla Jezusa nigdy nie zapisuje Twoich tokenów na serwerze.';
+
+  sec.append(title, actionsCard, subTitle, listCard, note);
   return sec;
 }
 
@@ -2253,8 +2564,10 @@ function buildCustomAppCard(app, rerender) {
     toolsBox.querySelectorAll('.mcp-tool-list').forEach((n) => n.remove());
     if (!probe || !Array.isArray(probe.tools)) return;
     const serverLabel = probe.serverInfo?.name ? ` (${probe.serverInfo.name})` : '';
-    status.textContent = probe.tools.length
-      ? `Połączono${serverLabel}: ${probe.tools.length} narzędzi MCP.`
+    const n = probe.tools.length;
+    const word = n === 1 ? 'narzędzie' : ([2, 3, 4].includes(n % 10) && ![12, 13, 14].includes(n % 100) ? 'narzędzia' : 'narzędzi');
+    status.textContent = n
+      ? `Połączono${serverLabel}: ${n} ${word} MCP.`
       : `Połączono${serverLabel}, ale aplikacja nie udostępnia narzędzi.`;
     const ul = document.createElement('ul');
     ul.className = 'mcp-tool-list';
@@ -6479,6 +6792,7 @@ function renderModule(name) {
         err.className = 'module-empty';
         err.textContent = 'Nie udało się załadować wtyczek. Spróbuj ponownie.';
         wrap.appendChild(err);
+        wrap.appendChild(buildIntegrationsHub());
         wrap.appendChild(buildCustomAppsSection());
         return;
       }
@@ -6533,6 +6847,7 @@ function renderModule(name) {
 
       pkgActions.append(installPkgBtn, scholarConsoleLink);
       pkgBox.append(pkgTitle, pkgDesc, pkgActions);
+      wrap.appendChild(buildIntegrationsHub());
       wrap.appendChild(pkgBox);
 
       // --- Filtry i zakładki kategorii ---
@@ -8512,10 +8827,19 @@ $$('.connect-btn').forEach((btn) => {
       setEcosystemAppConnected('biblia-audio', true);
       return;
     }
+    const suggestedId = appName === 'Google Calendar' ? 'google-calendar' : (appName === 'GitHub' ? 'github' : '');
+    if (suggestedId) {
+      pendingSuggestedConnect = suggestedId;
+      showModuleView('Wtyczki i aplikacje');
+      closeDrawers();
+      return;
+    }
     showModuleView('Połączenia');
     closeDrawers();
   });
 });
+
+try { syncSidebarIntegrationButtons(); } catch (_) {}
 
 $('#allProjectsLink')?.addEventListener('click', () => {
   showModuleView('Projekty');
