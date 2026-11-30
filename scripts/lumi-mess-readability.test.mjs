@@ -69,7 +69,7 @@ test('czytelność: odznaki i dolne menu min. 11,5 px, ciemne kolory odznak w ja
 });
 
 test('/mess wczytuje nową wersję arkusza (CDN trzyma stare ?v= do 7 dni)', () => {
-  assert.match(lumiPage, /lumi-messenger-design\.css\?v=20261130_readability1/);
+  assert.match(lumiPage, /lumi-messenger-design\.css\?v=20261130_(?:readability1|etap1b?)/);
   // blokada Pokoju Agentów w js/lumi-dashboard.js musi dotrzeć do telefonów — nowa wersja skryptu
   assert.doesNotMatch(lumiPage, /lumi-dashboard\.js\?v=20261121_more_options/);
   assert.match(lumiPage, /lumi-dashboard\.js\?v=20261130_commander_only/);

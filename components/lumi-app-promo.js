@@ -83,6 +83,8 @@
   .lumi-app-promo a.lap-go{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:22px;background:#FF7A00;
     color:#1A0D00;font-weight:800;font-size:15px;text-decoration:none;white-space:nowrap}
   .lumi-app-promo button.lap-x{min-width:44px;min-height:44px;border:0;border-radius:22px;background:transparent;color:#EAF4FA;font-size:22px;cursor:pointer}
+  @media (max-width:400px){.lumi-app-promo{gap:10px;padding:10px 8px 10px 12px}.lumi-app-promo b{font-size:14px}.lumi-app-promo span{display:none}
+    .lumi-app-promo a.lap-go{padding:0 14px}}
   .lumi-app-update{position:fixed;inset:0;z-index:2147483001;display:grid;place-items:center;padding:20px;background:rgba(5,10,18,.62)}
   .lumi-app-update .lau-card{width:min(420px,100%);border-radius:22px;background:#0A1420;color:#EAF4FA;border:1px solid rgba(127,227,242,.35);
     padding:22px 20px 18px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.55);font-family:inherit}

@@ -133,6 +133,72 @@
             finishBootWhenReady();
         }
         setupNotificationCleanup();
+        setupExclusiveViews();
+        setupSettingsTidy();
+    }
+    // @007 (L0 30.11.2026, etap 1): asystentka i „Napisz post” nigdy nie są widoczne naraz
+    // (wcześniej pod polem asystentki wyciekał formularz Tablicy).
+    function setupExclusiveViews() {
+        const ids = ['messengerPostView', 'messengerAssistantView'];
+        const shown = el => el && getComputedStyle(el).display !== 'none';
+        const hide = el => {
+            el.style.setProperty('display', 'none', 'important');
+            el.classList.remove('cc-asst-active');
+        };
+        const watch = () => {
+            const els = ids.map(id => document.getElementById(id));
+            if (els.some(e => !e) || typeof MutationObserver !== 'function') return false;
+            els.forEach((el, i) => {
+                new MutationObserver(() => {
+                    const other = els[1 - i];
+                    if (shown(el) && shown(other)) hide(other);
+                }).observe(el, { attributes: true, attributeFilter: ['style', 'class'] });
+            });
+            return true;
+        };
+        let tries = 0;
+        const retry = () => { if (!watch() && tries++ < 40 && typeof setTimeout === 'function') setTimeout(retry, 250); };
+        retry();
+    }
+    // @007 (etap 1): ustawienia — „Zalogowano jako” i „Wyloguj” od razu pod kartą konta,
+    // bez „Otwórz w nowej karcie” (to już komunikator), zdjęcie konta zamiast logo LUMINA.
+    function tidySettings() {
+        const modal = document.getElementById('chatSettingsModal');
+        const card = document.getElementById('chatSettingsProfileCard');
+        const logoutBtn = document.getElementById('btnChatSettingsLogout');
+        if (!modal || !card || !logoutBtn) return;
+        const logoutBox = logoutBtn.parentElement;
+        if (logoutBox && card.nextElementSibling !== logoutBox && logoutBox.parentElement === card.parentElement) {
+            card.after(logoutBox);
+            logoutBox.style.marginBottom = '16px';
+        }
+        const newTab = [...modal.querySelectorAll('a')].find(a => /nowej karcie/i.test(a.textContent || ''));
+        if (newTab && newTab.parentElement) newTab.parentElement.classList.add('lumi-hide-in-app');
+        const user = window.LuminaDB?.getCurrentUser?.();
+        const member = Boolean(user && !user.isAnonymous);
+        const role = document.getElementById('chatSettingsRole');
+        const name = document.getElementById('chatSettingsName')?.textContent?.trim();
+        if (role && member && name) {
+            role.textContent = `Zalogowano jako: ${name}`;
+            role.style.color = '#047857';
+        }
+        const avatar = document.getElementById('chatSettingsAvatar');
+        if (avatar && member && /lumina_icon\.jpg$/.test(avatar.getAttribute('src') || '') && user.photoURL) {
+            avatar.src = user.photoURL;
+        }
+    }
+    function setupSettingsTidy() {
+        const wrap = () => {
+            const orig = window.openChatSettingsModal;
+            if (typeof orig !== 'function' || orig.__lumiTidy) return typeof orig === 'function';
+            const wrapped = function () { const r = orig.apply(this, arguments); try { tidySettings(); } catch (_) {} return r; };
+            wrapped.__lumiTidy = true;
+            window.openChatSettingsModal = wrapped;
+            return true;
+        };
+        let tries = 0;
+        const retry = () => { if (!wrap() && tries++ < 40 && typeof setTimeout === 'function') setTimeout(retry, 250); };
+        retry();
     }
     // @007 (L0 30.11.2026): ekran startowy z logo znika dopiero, gdy czat ogólny jest otwarty i ma wiadomości.
     function finishBoot() {
