@@ -9,16 +9,13 @@
   const $ = id => document.getElementById(id);
   const currentUser = () => window.LuminaDB?.getCurrentUser?.();
   const isMember = () => Boolean(currentUser()?.uid && !currentUser().isAnonymous);
+  // Pokój Agentów — wyłącznie Dowódca (L0 30.11.2026: „powinien być widoczny tylko dla mnie”).
+  // Tylko zweryfikowane konto Google z Firebase Auth; bez furtki z localStorage (zostawała po wylogowaniu
+  // i dało się ją wpisać ręcznie). Pulpit przerysowuje się po zdarzeniu „lumina-auth-state”.
   function isCommander() {
-    if (typeof window.isUserCommanderAuthorized === 'function' && window.isUserCommanderAuthorized()) return true;
-    const u = window.LuminaDB?.getFirebaseAuthUser?.() || currentUser();
-    if (u && !u.isAnonymous && u.email?.toLowerCase().trim() === 'nazirczarkes@gmail.com') return true;
-    try {
-      const email = localStorage.getItem('lumina_user_email') || '';
-      const slug = localStorage.getItem('lumina_current_user_slug') || '';
-      if (email.toLowerCase().trim() === 'nazirczarkes@gmail.com' || slug === 'cezaryrgowski') return true;
-    } catch (_) {}
-    return false;
+    if (typeof window.isUserCommanderAuthorized === 'function') return window.isUserCommanderAuthorized() === true;
+    const u = window.LuminaDB?.getFirebaseAuthUser?.();
+    return Boolean(u && !u.isAnonymous && u.emailVerified && u.email?.toLowerCase().trim() === 'nazirczarkes@gmail.com');
   }
   function openBcm24Room() {
     if (window.LumiLiveRooms?.enterRoom) {
@@ -39,8 +36,8 @@
     }
   }
   function openCommanderRoom() {
-    if (!isCommander() && !isMember()) {
-      location.href = `/lumina-login?next=${encodeURIComponent('/mess?openCommander=1')}`;
+    if (!isCommander()) {
+      if (!isMember()) location.href = `/lumina-login?next=${encodeURIComponent('/mess?openCommander=1')}`;
       return;
     }
     if (typeof window.openDirectMessagesModal === 'function') {
