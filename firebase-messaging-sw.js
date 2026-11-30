@@ -4,6 +4,9 @@
 // Register before Firebase so our deep links also handle SDK-displayed notifications.
 self.addEventListener('notificationclick', handleLuminaNotificationClick);
 let fcmBackgroundReady = false;
+// @007 (L0 30.11.2026): powiadomienia czatu jak w komunikatorze — zdjęcie nadawcy, licznik, ostatnie linijki.
+try { importScripts('/js/cc-push-chat.js?v=20261130_1'); } catch (err) { console.warn('[SW] cc-push-chat unavailable'); }
+function ccIsChatPush(data) { return !!(self.CCPushChat && self.CCPushChat.isChatPush(data)); }
 
 try {
     importScripts('https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js');
@@ -25,6 +28,7 @@ try {
         // Only data-only messages need our custom display callback.
         if (payload.notification) return;
         const data = payload.data || {};
+        if (ccIsChatPush(data)) return self.CCPushChat.showChatNotification(self.registration, data).then(ccUpdateAppBadge);
         const notification = payload.notification || {};
         const type = data.type || 'general';
 
@@ -252,6 +256,10 @@ self.addEventListener('push', (event) => {
     const notification = payload.notification || {};
     // FCM's own push listener owns these messages (foreground and background).
     if (payload.from && fcmBackgroundReady) return;
+    if (ccIsChatPush(data) && !payload.notification) {
+        event.waitUntil(self.CCPushChat.showChatNotification(self.registration, data).then(ccUpdateAppBadge));
+        return;
+    }
     const type = data.type || 'general';
 
     const origin = (self.location && self.location.origin) ? self.location.origin : 'https://polskieradio.cc';
@@ -402,7 +410,8 @@ function handleLuminaNotificationClickDefault(event) {
             : `/lumina-tablica.html?postId=${encodeURIComponent(postId || '')}${authorSlug ? '&author=' + encodeURIComponent(authorSlug) : ''}`;
     } else if (isPublic) {
         // @007 (L0 23.11.2026): otwórz czat ogólny od razu przy tej wiadomości (przewinięcie + złota ramka).
-        targetUrl = `/lumina?openPublicChat=1` + (msgId ? '&messageId=' + encodeURIComponent(msgId) : '');
+        // L0 30.11.2026: w LUMI MESS (/mess), nie w portalu LUMINA.
+        targetUrl = `/mess?room=public&openPublicChat=1` + (msgId ? '&messageId=' + encodeURIComponent(msgId) : '');
     } else if (sender) {
         // Prywatna wiadomość: zawsze kanoniczny LUMI Messenger (/mess) i konkretny pokój rozmowy.
         const senderName = String(data.senderName || '').slice(0, 80);

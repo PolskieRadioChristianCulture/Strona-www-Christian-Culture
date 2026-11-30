@@ -116,6 +116,22 @@
         window.addEventListener('resize', () => window.requestAnimationFrame(syncViewport), { passive: true });
         syncViewport();
         if (new URLSearchParams(location.search).get('room') === 'public') openChat();
+        setupNotificationCleanup();
+    }
+    // @007 (L0 30.11.2026): otwarty komunikator = czat ogólny przeczytany — zbiorcze powiadomienie znika z belki.
+    const PUBLIC_TAGS = ['lumina-public-chat', 'lumina-mention-public'];
+    function clearPublicChatNotifications() {
+        if (document.visibilityState !== 'visible' || !('serviceWorker' in navigator)) return;
+        if (!document.getElementById('directMessagesModal')?.classList.contains('open')) return;
+        navigator.serviceWorker.getRegistration('/').then(reg => {
+            if (!reg || !reg.getNotifications) return;
+            return Promise.all(PUBLIC_TAGS.map(tag => reg.getNotifications({ tag }).then(list => list.forEach(n => n.close()))));
+        }).catch(() => {});
+    }
+    function setupNotificationCleanup() {
+        document.addEventListener('visibilitychange', clearPublicChatNotifications);
+        window.addEventListener('focus', clearPublicChatNotifications);
+        if (typeof setTimeout === 'function') setTimeout(clearPublicChatNotifications, 2500);
     }
     function setupIntro() {
         const overlay = document.getElementById('lumiIntroOverlay');
