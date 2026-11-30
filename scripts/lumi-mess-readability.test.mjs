@@ -74,3 +74,14 @@ test('/mess wczytuje nową wersję arkusza (CDN trzyma stare ?v= do 7 dni)', () 
   assert.doesNotMatch(lumiPage, /lumi-dashboard\.js\?v=20261121_more_options/);
   assert.match(lumiPage, /lumi-dashboard\.js\?v=20261130_commander_only/);
 });
+
+test('akapity: podział linii w treści wiadomości jest widoczny na wszystkich stronach z czatem', () => {
+  const shell = fs.readFileSync('css/lumina-shared-shell.css', 'utf8');
+  assert.match(shell, /\.lumina-msg-text-body\{white-space:pre-line\}/);
+  const pages = ['lumina.html', 'lumina-profile.html', 'lumina-tablica.html', 'lumina-tablica-light.html', 'lumina.cezaryrgowski.html', 'lumina.wiolettarogowska.html'];
+  for (const p of pages) {
+    const html = fs.readFileSync(p, 'utf8');
+    assert.match(html, /\/css\/lumina-shared-shell\.css\?v=20261130_akapity1/, `${p}: nowa wersja arkusza`);
+    assert.match(html, /class="lumina-msg-text-body"/, `${p}: szablon wiadomości`);
+  }
+});

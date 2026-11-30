@@ -774,3 +774,7 @@
         transition: none !important;
     }
 }
+
+/* @007 30.11.2026 akapity (L0): podział linii w treści wiadomości czatu = nowa linia / akapit.
+   Np. Wiadomość z Nieba ma 17 podziałów (wstęp, werset, rozważanie, zaproszenia) — bez tego wszystko było zlane. */
+.lumina-msg-text-body{white-space:pre-line}
