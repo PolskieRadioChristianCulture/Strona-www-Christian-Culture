@@ -63,8 +63,9 @@ test('czytelność: odznaki i dolne menu min. 11,5 px, ciemne kolory odznak w ja
   assert.match(tail, /\.lumi-bottom-navigation :is\(button,a\)\{font-size:11\.5px!important\}/);
   assert.match(tail, /\.lumi-commander-card \.lumi-card-role\{color:#6B4E0E!important/);
   assert.match(tail, /\.lumi-family-card \.lumi-card-role\{color:#065F46!important/);
+  assert.match(tail, /#directMessagesModal#directMessagesModal#directMessagesModal \.chat-header-sub,/);
   assert.match(tail, /\.chat-header-sub\{color:#475467!important\}/);
-  assert.match(tail, /\.lumina-reply-btn\{font-size:12\.5px!important\}/);
+  assert.match(tail, /\.lumina-reply-btn\{font-size:12px!important;white-space:nowrap!important\}/);
 });
 
 test('/mess wczytuje nową wersję arkusza (CDN trzyma stare ?v= do 7 dni)', () => {

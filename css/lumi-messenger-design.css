@@ -604,8 +604,13 @@ html.lumi-mess-page body #lumiLanding .lumi-card-role{font-size:11.5px!important
 html.lumi-mess-page[data-lumina-theme="light"] body #lumiLanding .lumi-commander-card .lumi-card-role{color:#6B4E0E!important;background:rgba(196,163,90,0.18)!important;border-color:rgba(150,115,40,0.55)!important}
 html.lumi-mess-page[data-lumina-theme="light"] body #lumiLanding .lumi-family-card .lumi-card-role{color:#065F46!important;background:rgba(16,185,129,0.14)!important;border-color:rgba(5,150,105,0.5)!important}
 html.lumi-mess-page body #lumiLanding.lumi-dashboard .lumi-bottom-navigation :is(button,a){font-size:11.5px!important}
+/* 3×ID: przebija regułę z lumina-chat-premium.css (#directMessagesModal .chat-header-bar > … !important) */
+html.lumi-mess-page[data-lumina-theme="light"] body #directMessagesModal#directMessagesModal#directMessagesModal .chat-header-sub,
 html.lumi-mess-page[data-lumina-theme="light"] body .chat-header-sub{color:#475467!important}
 /* wiersz pod wiadomością: godzina, „Odpowiedz”, „Napisz Priv” (styl 0.65rem wpisany w szablon lumina.html) */
 html.lumi-mess-page body :is(.lumina-bubble-theirs,.lumina-bubble-mine) div[style*="font-size:0.65rem"],
 html.lumi-mess-page body :is(.lumina-bubble-theirs,.lumina-bubble-mine) button[style*="font-size:0.65rem"],
-html.lumi-mess-page body .lumina-reply-btn{font-size:12.5px!important}
+html.lumi-mess-page body .lumina-reply-btn{font-size:12px!important;white-space:nowrap!important}
+/* większy tekst nie może wypychać przycisków poza dymek: wiersz zawija się na wąskich dymkach */
+html.lumi-mess-page body :is(.lumina-bubble-theirs,.lumina-bubble-mine) div[style*="font-size:0.65rem"]{flex-wrap:wrap!important;row-gap:2px!important}
+html.lumi-mess-page body :is(.lumina-bubble-theirs,.lumina-bubble-mine) div[style*="font-size:0.65rem"] > div{flex-wrap:wrap!important;justify-content:flex-end!important;margin-left:auto!important;gap:4px!important}
