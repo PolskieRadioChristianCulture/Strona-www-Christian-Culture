@@ -37,7 +37,25 @@ test('ekran główny: jasny panel, wyszukiwarka bez białego prostokąta, dolny 
   assert.match(css, /grid-template-columns:repeat\(5,minmax\(0,1fr\)\)!important/);
 });
 test('/mess ładuje nowe wersje plików', () => {
-  assert.match(page, /lumi-messenger-design\.css\?v=20261130_etap1b/);
-  assert.match(page, /lumi-standalone\.js\?v=20261130_etap1/);
+  assert.match(page, /lumi-messenger-design\.css\?v=20261130_etap(?:1b|2)/);
+  assert.match(page, /lumi-standalone\.js\?v=20261130_etap[12]/);
   assert.match(page, /lumi-app-promo\.js\?v=20261130_2/);
+});
+
+test('etap 2: jedna tożsamość w aplikacji — LUMI MESS, logo LM, pomarańczowy kolor akcji', async () => {
+  const { renderLumiPage } = await import('./lumi-page.mjs');
+  const html = renderLumiPage(fs.readFileSync('lumina.html', 'utf8'));
+  assert.match(html, /<title>LUMI MESS — /);
+  assert.match(html, /<h3>LUMI MESS<\/h3>/);
+  assert.match(html, /class="chat-header-logo-icon lumi-mess-logo"><img src="\/images\/chat\/lumi-mess-logo-96\.webp"/);
+  assert.ok(!/<h3>LUMI Messenger<\/h3>/.test(html), 'w aplikacji nie ma już starej nazwy w nagłówku');
+  assert.match(html, /LUMI MESS &bull; Ustawienia i konto/);
+  assert.match(html, /<h1 id="lumiTitle">LUMI <small>MESS<\/small><\/h1>/);
+  assert.ok(fs.existsSync('images/chat/lumi-mess-logo-96.webp'));
+  const manifest = JSON.parse(fs.readFileSync('manifest-lumi.json', 'utf8'));
+  assert.equal(manifest.short_name, 'LUMI MESS');
+  assert.ok(manifest.icons.every((i) => i.src.startsWith('/aplikacje/lumi-mess/lumi-mess-ikona-') && fs.existsSync(i.src.slice(1))));
+  const css2 = fs.readFileSync('css/lumi-messenger-design.css', 'utf8');
+  assert.match(css2, /\.lumi-category\.is-active\{background:linear-gradient\(135deg,#FF8C33,#FF7A00\)!important/);
+  assert.match(css2, /\[style\*="linear-gradient"\],\s*\nhtml\.lumi-mess-page\[data-lumina-theme="light"\] body #directMessagesModal button\.lumi-main-room\[style\*="#ec4899,#8b5cf6"\]\{background:linear-gradient\(135deg,#FF8C33,#FF7A00\)/);
 });

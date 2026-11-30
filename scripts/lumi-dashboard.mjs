@@ -30,10 +30,10 @@ export function renderLumiDashboard() {
   ];
   return `<main id="lumiLanding" class="lumi-dashboard" aria-labelledby="lumiTitle">
   <header class="lumi-dashboard-header">
-    <a class="lumi-brand" href="/mess" aria-label="LUMI Messenger"><span class="lumi-brand-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><path d="M24 6C13 6 6 12 6 20c0 4 2 8 5 10l-2 7 8-4c2 1 4 1 7 1 11 0 18-6 18-14S35 6 24 6Z"/><path d="M33 28c-2 5-7 9-14 9 4 5 12 7 17 4l7 3-2-6c3-4 3-9 0-12l-8 2Z"/></svg></span><span><h1 id="lumiTitle">LUMI <small>Messenger</small></h1></span></a>
+    <a class="lumi-brand" href="/mess" aria-label="LUMI MESS"><span class="lumi-brand-icon lumi-brand-logo" aria-hidden="true"><img src="/images/chat/lumi-mess-logo-96.webp" alt="" width="56" height="56"></span><span><h1 id="lumiTitle">LUMI <small>MESS</small></h1></span></a>
     <button type="button" class="lumi-icon-button" id="lumiMoreButton" aria-label="Więcej opcji" aria-expanded="false" aria-controls="lumiMorePanel">${icon('more')}</button>
   </header>
-  <section id="lumiMorePanel" aria-label="Opcje LUMI Messenger" hidden>
+  <section id="lumiMorePanel" aria-label="Opcje LUMI MESS" hidden>
     <div class="lumi-search-row"><label class="lumi-search-field">${icon('search')}<input id="lumiDirectorySearch" type="search" placeholder="Wyszukaj osoby i rozmowy…" aria-label="Wyszukaj osoby i rozmowy" autocomplete="off"></label></div>
     <div id="lumiMoreOptions">
       <nav id="lumiFilters" class="lumi-filter-bar" aria-label="Filtry rozmów"><button type="button" data-lumi-filter="all" aria-pressed="true">${icon('users')}Wszyscy</button><button type="button" data-lumi-filter="unread" aria-pressed="false">${icon('bell')}Nieprzeczytane</button><button type="button" data-lumi-filter="recent" aria-pressed="false">${icon('clock')}Ostatnie</button><button type="button" data-lumi-filter="mine" aria-pressed="false">${icon('chat')}Moje czaty</button><button type="button" data-lumi-category="channels" aria-pressed="false">${icon('radio')}Kanały</button><button type="button" id="lumiFilterBcm24" class="lumi-filter-bcm24" aria-label="Biblijny Czas Modlitwy LIVE" title="Otwórz pokój Biblijny Czas Modlitwy LIVE na żywo">${icon('flame')}<span>BCM24 LIVE</span></button></nav>

@@ -1,19 +1,19 @@
 {
   "id": "/lumi-messenger",
-  "name": "LUMI Messenger",
-  "short_name": "LumiMess",
+  "name": "LUMI MESS",
+  "short_name": "LUMI MESS",
   "description": "Chrześcijański komunikator społeczności LUMINA i Christian Culture.",
   "start_url": "/mess?source=lumi_app",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#101827",
+  "background_color": "#0A1420",
   "theme_color": "#101827",
   "lang": "pl-PL",
   "categories": ["social", "communication"],
   "prefer_related_applications": false,
   "icons": [
-    {"src": "/lumina-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
-    {"src": "/lumina-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+    {"src": "/aplikacje/lumi-mess/lumi-mess-ikona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/aplikacje/lumi-mess/lumi-mess-ikona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
   ],
-  "shortcuts": [{"name": "Rozmowy LUMI", "url": "/mess"}]
+  "shortcuts": [{"name": "Czat ogólny", "url": "/mess?room=public"}]
 }

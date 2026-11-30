@@ -26,7 +26,7 @@
     window.addEventListener('beforeinstallprompt', event => {
         event.preventDefault(); installPrompt = event;
         const btn = document.getElementById('lumiInstall');
-        if (btn) btn.textContent = 'Zainstaluj LUMI Messenger';
+        if (btn) btn.textContent = 'Zainstaluj LUMI MESS';
     });
     function setup() {
         setupChatAppearance();
@@ -92,7 +92,7 @@
             finally { install.disabled = false; install.textContent = 'Dodaj LUMI do urządzenia'; }
         });
         window.addEventListener('appinstalled', () => {
-            installPrompt = null; install.hidden = true; status.textContent = 'LUMI Messenger zostało zainstalowane.';
+            installPrompt = null; install.hidden = true; status.textContent = 'LUMI MESS jest zainstalowany.';
         });
         // Reuse the existing push worker; no new scope, cache purge or push consent.
         if ('serviceWorker' in navigator) {
