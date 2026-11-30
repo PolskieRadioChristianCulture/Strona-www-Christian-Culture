@@ -104,19 +104,67 @@
         updateAccount();
         window.addEventListener('lumina-auth-state', updateAccount);
         setupIntro();
+        // @007 (L0 30.11.2026): klawiatura bez „skakania” — jedna aktualizacja na klatkę, bez drobnych drgań,
+        // a tryb kompaktowy z histerezą (wcześniej przełączał się w kółko przy ~500 px i przesuwał pole pisania).
         const viewport = window.visualViewport;
+        const rootEl = document.documentElement;
+        let lastH = -1, lastTop = -1, frame = 0;
         const syncViewport = () => {
+            frame = 0;
             if (!viewport || Math.abs(viewport.scale - 1) > 0.02) return;
-            document.documentElement.style.setProperty('--lumi-viewport-height', `${viewport.height}px`);
-            document.documentElement.classList.toggle('lumi-compact-viewport', viewport.height < 500);
-            document.documentElement.style.setProperty('--lumi-viewport-top', `${viewport.offsetTop}px`);
+            const h = Math.round(viewport.height);
+            const top = Math.max(0, Math.round(viewport.offsetTop));
+            if (Math.abs(h - lastH) >= 2) { lastH = h; rootEl.style.setProperty('--lumi-viewport-height', `${h}px`); }
+            if (Math.abs(top - lastTop) >= 2) { lastTop = top; rootEl.style.setProperty('--lumi-viewport-top', `${top}px`); }
+            const compact = rootEl.classList.contains('lumi-compact-viewport');
+            if (!compact && h < 470) rootEl.classList.add('lumi-compact-viewport');
+            else if (compact && h > 540) rootEl.classList.remove('lumi-compact-viewport');
         };
-        viewport?.addEventListener('resize', syncViewport, { passive: true });
-        viewport?.addEventListener('scroll', syncViewport, { passive: true });
-        window.addEventListener('resize', () => window.requestAnimationFrame(syncViewport), { passive: true });
+        const scheduleSync = () => {
+            if (frame) return;
+            frame = typeof window.requestAnimationFrame === 'function' ? window.requestAnimationFrame(syncViewport) : (syncViewport(), 0);
+        };
+        viewport?.addEventListener('resize', scheduleSync, { passive: true });
+        viewport?.addEventListener('scroll', scheduleSync, { passive: true });
+        window.addEventListener('resize', scheduleSync, { passive: true });
         syncViewport();
-        if (new URLSearchParams(location.search).get('room') === 'public') openChat();
+        if (new URLSearchParams(location.search).get('room') === 'public') {
+            openChat();
+            finishBootWhenReady();
+        }
         setupNotificationCleanup();
+    }
+    // @007 (L0 30.11.2026): ekran startowy z logo znika dopiero, gdy czat ogólny jest otwarty i ma wiadomości.
+    function finishBoot() {
+        const root = document.documentElement;
+        const boot = document.getElementById('lumiBoot');
+        if (!root.classList.contains('lumi-booting')) return;
+        if (!boot) { root.classList.remove('lumi-booting'); return; }
+        boot.classList.add('is-done');
+        const done = () => root.classList.remove('lumi-booting');
+        if (typeof setTimeout === 'function') setTimeout(done, 320); else done();
+    }
+    function finishBootWhenReady() {
+        if (!document.documentElement.classList.contains('lumi-booting') || typeof setTimeout !== 'function') return;
+        const started = Date.now();
+        let openedAt = 0, lastTry = 0;
+        const check = () => {
+            const modal = document.getElementById('directMessagesModal');
+            const open = modal && modal.classList.contains('open');
+            if (open && !openedAt) openedAt = Date.now();
+            const box = document.getElementById('publicChatMessagesBox');
+            const hasMessages = box && box.querySelector('[data-message-id], .lumina-msg, .chat-message, .message-row, .msg-row, .lumina-msg-text-body');
+            const waited = openedAt ? Date.now() - openedAt : 0;
+            if ((open && (hasMessages || waited > 2500)) || Date.now() - started > 8000) { finishBoot(); return; }
+            // Silnik czatu mógł nie być gotowy przy pierwszej próbie — ponów otwarcie czatu ogólnego (co 1 s).
+            if (!open && typeof window.openDirectMessagesModal === 'function' && Date.now() - lastTry > 1000) {
+                lastTry = Date.now();
+                window.CCGlobalChat?.close?.();
+                window.openDirectMessagesModal('public');
+            }
+            setTimeout(check, 120);
+        };
+        check();
     }
     // @007 (L0 30.11.2026): otwarty komunikator = czat ogólny przeczytany — zbiorcze powiadomienie znika z belki.
     const PUBLIC_TAGS = ['lumina-public-chat', 'lumina-mention-public'];

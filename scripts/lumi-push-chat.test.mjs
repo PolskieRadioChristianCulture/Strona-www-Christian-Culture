@@ -98,7 +98,16 @@ test('wdrożenie: service worker, funkcje i strona używają nowego toru', () =>
   assert.equal((fn.match(/sendChatDataPush\(/g) || []).length >= 5, true, 'DM, prośba, wzmianka, czat ogólny + definicja');
   assert.doesNotMatch(fn, /lumina\.html\?openChat|lumina\.html\?openPublicChat/);
   assert.match(fs.readFileSync('functions/index.js', 'utf8'), /exports\.onMessageRequestCreated/);
-  assert.match(fs.readFileSync('scripts/lumi-page.mjs', 'utf8'), /lumi-standalone\.js\?v=20261130_push1/);
+  const page = fs.readFileSync('scripts/lumi-page.mjs', 'utf8');
+  assert.match(page, /lumi-standalone\.js\?v=20261130_boot1/);
+  // Start aplikacji: logo aż czat ogólny gotowy; klawiatura zmienia rozmiar strony (bez skakania pola pisania).
+  assert.match(page, /interactive-widget=resizes-content/);
+  assert.match(page, /id="lumiBoot" role="dialog"/);
+  assert.match(page, /get\('room'\) === 'public'\) lumiRoot\.classList\.add\('lumi-booting'\)/);
+  assert.ok(fs.existsSync('images/chat/lumi-boot-288.png'));
+  const sa = fs.readFileSync('js/lumi-standalone.js', 'utf8');
+  assert.match(sa, /h < 470\) rootEl\.classList\.add\('lumi-compact-viewport'\)/, 'histereza trybu kompaktowego');
+  assert.match(sa, /finishBootWhenReady\(\)/);
   assert.match(fs.readFileSync('js/lumi-standalone.js', 'utf8'), /lumina-public-chat/);
 });
 

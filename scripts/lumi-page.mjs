@@ -9,6 +9,7 @@ export function renderLumiPage(html) {
   const title = 'LUMI Messenger — chrześcijański komunikator | Christian Culture';
   const description = 'Rozmawiaj, poznawaj społeczność i dziel się wiarą. LUMI Messenger łączy rozmowy LUMINA i Christian Culture w jednym miejscu.';
   html = html.replace(/<html(?:\s+[^>]*)?>/i, '<html lang="pl" data-lumina-theme="light" class="lumi-mess-page" data-no-onboarding="true">')
+    .replace(/<meta name="viewport" content="[^"]*">/i, '<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">')
     .replace(/<title>[\s\S]*?<\/title>/i, `<title>${title}</title>`)
     .replace(/(<meta (?:name|property)="(?:description|og:description|twitter:description)" content=")[^"]*(">)/g, `$1${description}$2`)
     .replace(/(<meta (?:name|property)="(?:og:title|twitter:title)" content=")[^"]*(">)/g, `$1${title}$2`)
@@ -31,6 +32,8 @@ export function renderLumiPage(html) {
     .replace('</head>', `<script>
 const lumiRoot = document.documentElement;
 if (new URLSearchParams(location.search).get('embed') === '1') lumiRoot.classList.add('cc-mess-embedded');
+// @007 (L0 30.11.2026): start aplikacji = logo, potem od razu czat ogólny (bez mignięcia ekranu powitalnego).
+if (new URLSearchParams(location.search).get('room') === 'public') lumiRoot.classList.add('lumi-booting');
 try {
   if (localStorage.getItem('lumi_messenger_theme') === 'dark') lumiRoot.dataset.luminaTheme = 'dark';
 } catch(e) {}
@@ -45,17 +48,23 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 </script>
-<style>html.cc-mess-embedded #lumiLanding,html.cc-mess-embedded #lumiIntroOverlay{display:none!important}</style>
+<style>html.cc-mess-embedded #lumiLanding,html.cc-mess-embedded #lumiIntroOverlay{display:none!important}
+#lumiBoot{display:none}
+html.lumi-booting #lumiBoot{display:flex!important;position:fixed;inset:0;z-index:2147483646;align-items:center;justify-content:center;background:#0A1420;transition:opacity .28s ease}
+html.lumi-booting #lumiBoot.is-done{opacity:0;pointer-events:none}
+#lumiBoot img{width:144px;height:144px}
+html.lumi-booting #lumiIntroOverlay{display:none!important}</style>
 <link rel="stylesheet" href="/css/lumi-standalone.css?v=20261112_message_menu">
 <link rel="stylesheet" href="/css/lumi-messenger-design.css?v=20261130_readability1">
 <link rel="stylesheet" href="/css/cc-assistant.css?v=20261127_mobile_layout">
 ${assistantScript.replace(/cc-assistant\.js[^"]*/, 'cc-assistant.js?v=20261129_mentions2')}
-<script defer src="/js/lumi-standalone.js?v=20261130_push1"></script>
+<script defer src="/js/lumi-standalone.js?v=20261130_boot1"></script>
 <script defer src="/js/lumi-dashboard.js?v=20261130_commander_only"></script>
 <script defer src="/components/lumi-app-promo.js?v=20261130_1"></script>
 <script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@type':'WebApplication',name:'LUMI Messenger',url:'https://polskieradio.cc/mess',applicationCategory:'CommunicationApplication',description,inLanguage:'pl'})}</script>
 </head>`)
     .replace('<body class="user-is-guest">', `<body class="user-is-guest lumi-standalone">
+<div id="lumiBoot" role="dialog" aria-modal="false" aria-label="Uruchamianie LUMI MESS"><img src="/images/chat/lumi-boot-288.png" alt="LUMI MESS" width="144" height="144" fetchpriority="high"></div>
 <div id="lumiIntroOverlay" class="lumi-intro-overlay" role="region" aria-label="Intro LUMI Messenger">
   <div class="lumi-intro-video-wrap">
     <video id="lumiIntroVideo" class="lumi-intro-video" playsinline muted preload="none" poster="/images/chat/lumi-intro-poster.webp">
