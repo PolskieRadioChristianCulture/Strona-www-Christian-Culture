@@ -77,9 +77,15 @@
     const name = clip(data.senderName, 60) || 'Ktoś';
     const text = clip(data.text || data.body, 160) || (data.imageUrl ? '📷 Zdjęcie' : 'Nowa wiadomość');
     const before = prev && Number.isFinite(prev.count) ? prev : { count: 0, lines: [], alertAt: 0 };
-    const count = before.count + 1;
-    const line = (type === 'public_chat' || type === 'mention') ? `${name}: ${text}` : text;
-    const lines = [...(Array.isArray(before.lines) ? before.lines : []), line].slice(-MAX_LINES);
+    // Serwer może przysłać paczkę kilku wiadomości naraz (czat ogólny co minutę): count + lines.
+    const batch = Math.max(1, parseInt(data.count, 10) || 1);
+    let incoming = null;
+    try { incoming = data.lines ? JSON.parse(data.lines) : null; } catch (_) { incoming = null; }
+    if (!Array.isArray(incoming) || !incoming.length) {
+      incoming = [(type === 'public_chat' || type === 'mention') ? `${name}: ${text}` : text];
+    }
+    const count = before.count + batch;
+    const lines = [...(Array.isArray(before.lines) ? before.lines : []), ...incoming.map((l) => clip(l, 200))].slice(-MAX_LINES);
 
     let title;
     if (type === 'public_chat') title = count > 1 ? `Czat ogólny · ${plNewMessages(count)}` : 'Czat ogólny';

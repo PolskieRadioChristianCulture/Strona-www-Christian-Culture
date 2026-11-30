@@ -5,7 +5,7 @@
 self.addEventListener('notificationclick', handleLuminaNotificationClick);
 let fcmBackgroundReady = false;
 // @007 (L0 30.11.2026): powiadomienia czatu jak w komunikatorze — zdjęcie nadawcy, licznik, ostatnie linijki.
-try { importScripts('/js/cc-push-chat.js?v=20261130_1'); } catch (err) { console.warn('[SW] cc-push-chat unavailable'); }
+try { importScripts('/js/cc-push-chat.js?v=20261130_2'); } catch (err) { console.warn('[SW] cc-push-chat unavailable'); }
 function ccIsChatPush(data) { return !!(self.CCPushChat && self.CCPushChat.isChatPush(data)); }
 
 try {

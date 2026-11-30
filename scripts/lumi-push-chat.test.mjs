@@ -101,3 +101,12 @@ test('wdrożenie: service worker, funkcje i strona używają nowego toru', () =>
   assert.match(fs.readFileSync('scripts/lumi-page.mjs', 'utf8'), /lumi-standalone\.js\?v=20261130_push1/);
   assert.match(fs.readFileSync('js/lumi-standalone.js', 'utf8'), /lumina-public-chat/);
 });
+
+test('telefon: paczka z serwera (czat ogólny co minutę) dodaje się do licznika', () => {
+  const first = chat.buildChatNotification({ type: 'public_chat', senderName: 'Ewa', text: 'x', count: '3', lines: JSON.stringify(['Jan: a', 'Ola: b', 'Ewa: c']) }, null, 0, O);
+  assert.equal(first.title, 'Czat ogólny · 3 nowe wiadomości');
+  assert.equal(first.options.body, 'Jan: a\nOla: b\nEwa: c');
+  const next = chat.buildChatNotification({ type: 'public_chat', senderName: 'Piotr', text: 'd', count: '2', lines: JSON.stringify(['Piotr: d', 'Piotr: e']) }, first.options.data.cc, 60_000, O);
+  assert.equal(next.title, 'Czat ogólny · 5 nowych wiadomości');
+  assert.equal(next.options.body, 'Ola: b\nEwa: c\nPiotr: d\nPiotr: e');
+});
