@@ -154,6 +154,11 @@ small{display:block;font-size:.85rem;line-height:1.5}
 .timeline .done::before{content:"✓";background:linear-gradient(135deg,var(--gold2),var(--gold-deep));color:#fff;border-color:transparent}
 .timeline .current{color:var(--ink);font-weight:750}
 .timeline .current::before{border:2px solid var(--gold);color:var(--gold-deep);animation:pulse 2s infinite}
+/* Krok „zbiórka trwa” prowadzi prosto na Patronite (L0 30.11.2026); kolor akcji CC #FF7A00 */
+.step-link{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;color:inherit;text-decoration:none}
+.step-cta{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 18px;border-radius:999px;background:#FF7A00;color:#fff;font-weight:750;font-size:.92rem;transition:background .2s,transform .2s}
+.step-link:hover .step-cta,.step-link:focus-visible .step-cta{background:#E66A00;transform:translateY(-1px)}
+.step-link:focus-visible{outline:2px solid #FF7A00;outline-offset:4px;border-radius:12px}
 
 /* funding */
 .funding{position:relative;background:radial-gradient(70% 100% at 85% 50%,rgba(217,180,105,.14),transparent 60%),var(--bg2);border-block:1px solid var(--line)}
