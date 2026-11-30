@@ -34,6 +34,14 @@ const lumiRoot = document.documentElement;
 if (new URLSearchParams(location.search).get('embed') === '1') lumiRoot.classList.add('cc-mess-embedded');
 // @007 (L0 30.11.2026): start aplikacji = logo, potem od razu czat ogólny (bez mignięcia ekranu powitalnego).
 if (new URLSearchParams(location.search).get('room') === 'public') lumiRoot.classList.add('lumi-booting');
+// @007 1.1.0: token powiadomień aplikacji Android przychodzi we fragmencie — przenieś do sesji i wyczyść adres.
+try {
+  const lumiNative = /(?:^#|&)lumi_native=([^&]+)/.exec(location.hash);
+  if (lumiNative) {
+    sessionStorage.setItem('lumi_native_fcm', decodeURIComponent(lumiNative[1]));
+    history.replaceState(history.state, '', location.pathname + location.search);
+  }
+} catch(e) {}
 try {
   if (localStorage.getItem('lumi_messenger_theme') === 'dark') lumiRoot.dataset.luminaTheme = 'dark';
 } catch(e) {}
@@ -61,6 +69,7 @@ ${assistantScript.replace(/cc-assistant\.js[^"]*/, 'cc-assistant.js?v=20261129_m
 <script defer src="/js/lumi-standalone.js?v=20261130_boot1"></script>
 <script defer src="/js/lumi-dashboard.js?v=20261130_commander_only"></script>
 <script defer src="/components/lumi-app-promo.js?v=20261130_1"></script>
+<script defer src="/components/lumi-native-push.js?v=20261130_1"></script>
 <script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@type':'WebApplication',name:'LUMI Messenger',url:'https://polskieradio.cc/mess',applicationCategory:'CommunicationApplication',description,inLanguage:'pl'})}</script>
 </head>`)
     .replace('<body class="user-is-guest">', `<body class="user-is-guest lumi-standalone">

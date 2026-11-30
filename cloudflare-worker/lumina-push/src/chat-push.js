@@ -166,7 +166,7 @@ export async function dispatchPublicChat(deps) {
     for (const row of page.rows) {
       if (budget <= 0) { stopped = true; break; }
       fan.after = row.name;
-      if (row.uid && row.uid === fan.skipUid) continue;
+      if (!row.token || (row.uid && row.uid === fan.skipUid)) continue;
       budget--;
       if (await deps.send(row.token, fan.data)) summary.sent++;
     }

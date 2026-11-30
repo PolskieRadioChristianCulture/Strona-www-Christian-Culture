@@ -102,3 +102,11 @@ test('rozsyłka: wzmianka „@Imię Nazwisko” daje osobne, głośne powiadomie
   assert.equal(mention.token, 't2');
   assert.equal(mention.data.title, 'Jan wspomina o Tobie');
 });
+
+test('rozsyłka: tokeny przeglądarki zastąpione przez aplikację są pomijane, kursor idzie dalej', async () => {
+  const devices = Array.from({ length: 35 }, (_, i) => ({ ...dev(i, `U${i}`), token: i < 30 ? '' : `t${i}` }));
+  const h = harness({ messages: [{ id: 'a', senderAuthUid: 'X', senderId: 'x', senderName: 'X', text: 'Hej', sentAtMs: 5 }], devices });
+  for (let i = 0; i < 4 && (i === 0 || h.state.fan); i += 1) await dispatchPublicChat(h.deps);
+  assert.equal(h.state.fan, null, 'nie zapętla się na stronie samych pominiętych tokenów');
+  assert.deepEqual(h.sent.map((s) => s.token), ['t30', 't31', 't32', 't33', 't34']);
+});

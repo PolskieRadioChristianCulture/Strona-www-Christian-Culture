@@ -170,7 +170,10 @@ async function queryTokens(field, receiverId, accessToken, env) {
   const rows = await response.json();
   return rows
     .filter((row) => row.document?.fields)
-    .map((row) => decodeFirestoreFields(row.document.fields).token)
+    .map((row) => decodeFirestoreFields(row.document.fields))
+    // @007 1.1.0: token przeglądarki zastąpiony przez aplikację Android na tym telefonie — bez dubli.
+    .filter((doc) => doc.nativeApp !== true)
+    .map((doc) => doc.token)
     .filter(Boolean);
 }
 
@@ -354,7 +357,7 @@ function publicChatDeps(env, accessToken) {
       if (after) q.startAt = { values: [{ referenceValue: after }], before: false };
       const rows = await runQueryRows(q, accessToken, env);
       return {
-        rows: rows.map((row) => { const d = decodeFirestoreFields(row.document.fields); return { name: row.document.name, token: d.token, uid: d.uid || '' }; }).filter((r) => r.token),
+        rows: rows.map((row) => { const d = decodeFirestoreFields(row.document.fields); return { name: row.document.name, token: d.nativeApp === true ? '' : (d.token || ''), uid: d.uid || '' }; }),
         next: rows.length === limit
       };
     },
