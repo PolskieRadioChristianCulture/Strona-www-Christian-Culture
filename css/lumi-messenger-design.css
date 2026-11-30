@@ -709,3 +709,22 @@ html.lumi-mess-page[data-lumina-theme="light"] body #lumiLanding #lumiMoreButton
 html.lumi-mess-page body #lumiLanding #lumiNewConversation{background:linear-gradient(135deg,#FF8C33,#FF7A00)!important;color:#1A0D00!important}
 html.lumi-mess-page[data-lumina-theme="light"] body #directMessagesModal :is(#tabBtnPublicChat,#tabBtnPrivateChat,#tabBtnGroupsChat):not([style*="linear-gradient"]){background:transparent!important;color:#475569!important}
 html.lumi-mess-page body.lumi-standalone #directMessagesModal .cc-chat-radio button{background:linear-gradient(135deg,#FF8C33,#FF7A00)!important;color:#1A0D00!important;border-color:#FF7A00!important}
+
+/* ══ @007 30.11.2026 — ETAP 3: jedna, czytelna nawigacja w czacie LUMI MESS ══ */
+/* Zakładki z podpisami: dwie ikony „ludzi” były nie do odróżnienia. */
+html.lumi-mess-page body #directMessagesModal :is(#tabBtnPublicChat,#tabBtnPrivateChat,#tabBtnGroupsChat,#tabBtnMoreRooms){
+  display:inline-flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:3px!important;min-height:52px!important;padding:6px 2px!important}
+html.lumi-mess-page body #directMessagesModal :is(#tabBtnPublicChat,#tabBtnPrivateChat,#tabBtnGroupsChat) .tab-label{display:none!important}
+html.lumi-mess-page body #directMessagesModal :is(#tabBtnPublicChat,#tabBtnPrivateChat,#tabBtnGroupsChat,#tabBtnMoreRooms)::after{
+  font-size:11px;font-weight:700;line-height:1.1;letter-spacing:-.01em;white-space:nowrap;font-family:inherit}
+html.lumi-mess-page body #directMessagesModal #tabBtnPublicChat::after{content:"Czat ogólny"}
+html.lumi-mess-page body #directMessagesModal #tabBtnPrivateChat::after{content:"Prywatne"}
+html.lumi-mess-page body #directMessagesModal #tabBtnGroupsChat::after{content:"Grupy"}
+html.lumi-mess-page body #directMessagesModal #tabBtnMoreRooms::after{content:"Więcej"}
+/* „Ekran główny” po lewej zamiast × po prawej; strzałka w nagłówku pokoju zdublowana — ukryta. */
+html.lumi-mess-page body #directMessagesModal .lumi-home-btn{display:inline-grid!important;place-items:center!important;width:40px!important;height:40px!important;min-width:40px!important;margin-right:2px!important;border-radius:12px!important;border:1px solid #D8DFE9!important;background:#FFFFFF!important;color:#0F172A!important;font-size:16px!important;cursor:pointer}
+html.lumi-mess-page body #directMessagesModal .chat-header-brand{gap:8px!important;min-width:0!important}
+html.lumi-mess-page body #directMessagesModal .chat-header-titles{min-width:0!important}
+html.lumi-mess-page body #directMessagesModal .chat-header-sub{white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important}
+html.lumi-mess-page body #directMessagesModal .lumi-room-subheader .lumi-room-back-btn{display:none!important}
+html.lumi-mess-page body #directMessagesModal #btnChatFullscreen{display:none!important}

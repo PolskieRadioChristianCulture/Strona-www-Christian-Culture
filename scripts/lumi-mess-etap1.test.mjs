@@ -37,8 +37,8 @@ test('ekran główny: jasny panel, wyszukiwarka bez białego prostokąta, dolny 
   assert.match(css, /grid-template-columns:repeat\(5,minmax\(0,1fr\)\)!important/);
 });
 test('/mess ładuje nowe wersje plików', () => {
-  assert.match(page, /lumi-messenger-design\.css\?v=20261130_etap(?:1b|2)/);
-  assert.match(page, /lumi-standalone\.js\?v=20261130_etap[12]/);
+  assert.match(page, /lumi-messenger-design\.css\?v=20261130_etap(?:1b|2|3)/);
+  assert.match(page, /lumi-standalone\.js\?v=20261130_etap[123]/);
   assert.match(page, /lumi-app-promo\.js\?v=20261130_2/);
 });
 
@@ -58,4 +58,17 @@ test('etap 2: jedna tożsamość w aplikacji — LUMI MESS, logo LM, pomarańczo
   const css2 = fs.readFileSync('css/lumi-messenger-design.css', 'utf8');
   assert.match(css2, /\.lumi-category\.is-active\{background:linear-gradient\(135deg,#FF8C33,#FF7A00\)!important/);
   assert.match(css2, /\[style\*="linear-gradient"\],\s*\nhtml\.lumi-mess-page\[data-lumina-theme="light"\] body #directMessagesModal button\.lumi-main-room\[style\*="#ec4899,#8b5cf6"\]\{background:linear-gradient\(135deg,#FF8C33,#FF7A00\)/);
+});
+
+test('etap 3: zakładki z podpisami, „Ekran główny” zamiast ×, nazwa pokoju w nagłówku', () => {
+  const css3 = fs.readFileSync('css/lumi-messenger-design.css', 'utf8');
+  for (const [id, label] of [['tabBtnPublicChat', 'Czat ogólny'], ['tabBtnPrivateChat', 'Prywatne'], ['tabBtnGroupsChat', 'Grupy'], ['tabBtnMoreRooms', 'Więcej']]) {
+    assert.ok(css3.includes(`#${id}::after{content:"${label}"}`), `podpis ${label}`);
+  }
+  assert.match(css3, /\.lumi-room-subheader \.lumi-room-back-btn\{display:none!important\}/);
+  const sa3 = fs.readFileSync('js/lumi-standalone.js', 'utf8');
+  assert.match(sa3, /home\.setAttribute\('aria-label', 'Ekran główny LUMI MESS'\)/);
+  assert.match(sa3, /\['messengerPublicView', 'Czat ogólny'\]/);
+  assert.match(sa3, /setupChatHeaderWhenReady\(\);/);
+  assert.match(fs.readFileSync('scripts/lumi-page.mjs', 'utf8'), /lumi-standalone\.js\?v=20261130_etap3/);
 });

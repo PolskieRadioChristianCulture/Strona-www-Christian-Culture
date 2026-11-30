@@ -135,6 +135,7 @@
         setupNotificationCleanup();
         setupExclusiveViews();
         setupSettingsTidy();
+        setupChatHeaderWhenReady();
     }
     // @007 (L0 30.11.2026, etap 1): asystentka i „Napisz post” nigdy nie są widoczne naraz
     // (wcześniej pod polem asystentki wyciekał formularz Tablicy).
@@ -198,6 +199,68 @@
         };
         let tries = 0;
         const retry = () => { if (!wrap() && tries++ < 40 && typeof setTimeout === 'function') setTimeout(retry, 250); };
+        retry();
+    }
+    // @007 (L0 30.11.2026, etap 3): „Ekran główny” (←) po lewej zamiast × i nazwa bieżącego pokoju pod „LUMI MESS”.
+    const ROOM_NAMES = [
+        ['messengerAssistantView', 'Asystentki CC'],
+        ['messengerPostView', 'Napisz post'],
+        ['messengerLiveView', 'Telewizja LIVE'],
+        ['messengerGroupsView', 'Grupy i pokoje'],
+        ['messengerPrivateView', 'Rozmowy prywatne'],
+        ['messengerPublicView', 'Czat ogólny'],
+    ];
+    function currentRoomName() {
+        for (const [id, name] of ROOM_NAMES) {
+            const el = document.getElementById(id);
+            if (el && getComputedStyle(el).display !== 'none' && el.getBoundingClientRect().height > 0) return name;
+        }
+        return '';
+    }
+    function setupChatHeader() {
+        const brand = document.querySelector('#directMessagesModal .chat-header-brand');
+        const close = document.querySelector('#directMessagesModal .chat-header-actions .chat-close-btn');
+        if (!brand || !close) return false;
+        if (!brand.querySelector('.lumi-home-btn')) {
+            const home = document.createElement('button');
+            home.type = 'button';
+            home.className = 'lumi-home-btn';
+            home.setAttribute('aria-label', 'Ekran główny LUMI MESS');
+            home.title = 'Ekran główny';
+            home.innerHTML = '<i class="fa-solid fa-arrow-left" aria-hidden="true"></i>';
+            home.addEventListener('click', () => close.click());
+            brand.prepend(home);
+            close.style.setProperty('display', 'none', 'important');
+        }
+        const sub = document.querySelector('#directMessagesModal .chat-header-sub');
+        if (sub) {
+            let label = sub.querySelector('.lumi-room-name');
+            if (!label) {
+                label = document.createElement('span');
+                label.className = 'lumi-room-name';
+                [...sub.childNodes].forEach(n => { if (n.nodeType === 3) n.remove(); });
+                sub.append(label);
+            }
+            const update = () => {
+                const name = currentRoomName();
+                const text = name ? ` ${name}` : ' Na żywo w Chrystusie';
+                if (label.textContent !== text) label.textContent = text;
+            };
+            update();
+            const modal = document.getElementById('directMessagesModal');
+            if (modal && typeof MutationObserver === 'function') {
+                let frame = 0;
+                new MutationObserver(() => {
+                    if (frame) return;
+                    frame = typeof requestAnimationFrame === 'function' ? requestAnimationFrame(() => { frame = 0; update(); }) : (update(), 0);
+                }).observe(modal, { attributes: true, subtree: true, attributeFilter: ['style', 'class'] });
+            }
+        }
+        return true;
+    }
+    function setupChatHeaderWhenReady() {
+        let tries = 0;
+        const retry = () => { if (!setupChatHeader() && tries++ < 40 && typeof setTimeout === 'function') setTimeout(retry, 250); };
         retry();
     }
     // @007 (L0 30.11.2026): ekran startowy z logo znika dopiero, gdy czat ogólny jest otwarty i ma wiadomości.

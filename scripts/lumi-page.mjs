@@ -67,10 +67,10 @@ html.lumi-booting #lumiBoot.is-done{opacity:0;pointer-events:none}
 #lumiBoot img{width:144px;height:144px}
 html.lumi-booting #lumiIntroOverlay{display:none!important}</style>
 <link rel="stylesheet" href="/css/lumi-standalone.css?v=20261112_message_menu">
-<link rel="stylesheet" href="/css/lumi-messenger-design.css?v=20261130_etap2">
+<link rel="stylesheet" href="/css/lumi-messenger-design.css?v=20261130_etap3">
 <link rel="stylesheet" href="/css/cc-assistant.css?v=20261127_mobile_layout">
 ${assistantScript.replace(/cc-assistant\.js[^"]*/, 'cc-assistant.js?v=20261129_mentions2')}
-<script defer src="/js/lumi-standalone.js?v=20261130_etap2"></script>
+<script defer src="/js/lumi-standalone.js?v=20261130_etap3"></script>
 <script defer src="/js/lumi-dashboard.js?v=20261130_commander_only"></script>
 <script defer src="/components/lumi-app-promo.js?v=20261130_2"></script>
 <script defer src="/components/lumi-native-push.js?v=20261130_1"></script>
