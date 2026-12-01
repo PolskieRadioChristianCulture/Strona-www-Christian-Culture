@@ -122,7 +122,7 @@
     if (/^\/(akademia|kursy)(\/|$|\.html)/.test(p)) return 'akademia';
     if (/^\/ai(\/|$)/.test(p)) return 'ai_dla_jezusa';
     if (/^\/($|index\.html$|player(\.html|\/|$)|radio(\.html|\/|$)|en\/?$|de\/?$|es\/?$|fr\/?$|uk\/?$|ru\/?$)/.test(p)) return 'radio';
-    if (/-live(\.html|\/|$)|^\/(vod|filmy|studio-dobrego-slowa|cctv24)(\/|$|\.html)/.test(p)) return 'tv_vod';
+    if (/-live(\.html|\/|$)|^\/(vod|filmy|studio-dobrego-slowa|cctv24|zeworionatv24)(\/|$|\.html)/.test(p)) return 'tv_vod';
     if (/^\/(lumina|tablica|mess|czat|pomogebomoge|ogloszenia|network)(\b|\/|$|\.html|-)/.test(p)) return 'spolecznosc_lumina';
     if (/^\/(wspieraj|wspieramto|milion|patron|mecenas)(\b|\/|$|\.html|-)/.test(p)) return 'wsparcie';
     if (/^\/(newsletter|wiadomosc-z-nieba|kartki|werset-dnia)(\/|$|\.html)/.test(p)) return 'ewangelizacja';

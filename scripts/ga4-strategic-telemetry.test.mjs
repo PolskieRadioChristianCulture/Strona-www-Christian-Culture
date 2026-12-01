@@ -102,7 +102,8 @@ test('Domknięcie luk GA4: kluczowe powierzchnie mają G-Y4EFTVBPE3 i cc-analyti
     'lumina-tablica.html',
     'lumina-tablica-light.html',
     'lumina-profile.html',
-    'lumina-safety.html'
+    'lumina-safety.html',
+    'ZewOrionaTV24/index.html'
   ];
   for (const file of canonicalFiles) {
     const html = readFileSync(file, 'utf8');
@@ -126,7 +127,8 @@ test('ccTrack wzbogaca zdarzenia o service_group, ui_lang i polonia_hub oraz wyk
     ['/pl-us/', 'polonia', 'pl', 'pl-us'],
     ['/en/', 'radio', 'en', undefined],
     ['/newsletter', 'ewangelizacja', 'pl', undefined],
-    ['/wiadomosc-z-nieba/', 'ewangelizacja', 'pl', undefined]
+    ['/wiadomosc-z-nieba/', 'ewangelizacja', 'pl', undefined],
+    ['/ZewOrionaTV24/', 'tv_vod', 'pl', undefined]
   ];
   for (const [path, group, lang, hub] of cases) {
     const { events, win } = createTelemetrySandbox(path, { lang });
