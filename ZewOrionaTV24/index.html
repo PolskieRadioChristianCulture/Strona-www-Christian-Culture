@@ -27,7 +27,7 @@
 <meta property="og:url" content="https://polskieradio.cc/ZewOrionaTV24">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/webp" href="/ZewOrionaTV24/zew-oriona-logo-240.webp">
-<link rel="preload" as="image" href="/ZewOrionaTV24/zew-oriona-hero-1280.webp" imagesrcset="/ZewOrionaTV24/zew-oriona-hero-860.webp 860w, /ZewOrionaTV24/zew-oriona-hero-1280.webp 1280w" imagesizes="(max-width:1180px) 100vw, 1180px">
+<link rel="preload" as="image" href="/ZewOrionaTV24/zew-oriona-hero2-1120.webp" imagesrcset="/ZewOrionaTV24/zew-oriona-hero2-860.webp 860w, /ZewOrionaTV24/zew-oriona-hero2-1120.webp 1120w" imagesizes="100vw">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://www.youtube-nocookie.com">
@@ -94,11 +94,12 @@ h1,h2,h3{font-family:var(--f-display);font-weight:800;letter-spacing:.01em;text-
 @media (max-width:420px){.brand .nm{font-size:14px}.nav .cta{padding:0 12px;font-size:13px}}
 
 /* ── HERO na pełny ekran (L0 01.12: bez ramki) ── */
-.hero{position:relative;height:calc(100vh - 68px);height:calc(100svh - 68px - env(safe-area-inset-top,0px));min-height:320px;overflow:hidden;background:#020614;isolation:isolate}
-.hero .blur{position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(28px) brightness(.55) saturate(1.2);z-index:-2}
-.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;display:block;z-index:-1}
-.hero::after{content:"";position:absolute;inset:auto 0 0;height:22%;background:linear-gradient(180deg,transparent,var(--bg));pointer-events:none}
-#sparkle{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:screen}
+/* Niebo pod przezroczystą grafiką (L0 01.12): granat kosmosu, mgławice, migoczące gwiazdy (Canvas #sparkle) */
+.hero{position:relative;height:calc(100vh - 68px);height:calc(100svh - 68px - env(safe-area-inset-top,0px));min-height:320px;overflow:hidden;isolation:isolate;
+  background:radial-gradient(60% 45% at 50% 105%,rgba(61,139,255,.55),transparent 70%),radial-gradient(40% 35% at 18% 22%,rgba(90,70,200,.28),transparent 70%),radial-gradient(45% 40% at 85% 30%,rgba(40,110,255,.25),transparent 70%),radial-gradient(120% 90% at 50% 40%,#0a1a4a 0%,#050d2a 45%,#020614 100%)}
+#sparkle{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.hero .bg{position:absolute;left:0;right:0;bottom:0;width:100%;height:calc(100% - 20px);object-fit:contain;object-position:50% 100%;display:block;z-index:1;filter:drop-shadow(0 0 40px rgba(242,193,78,.25))}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:12%;z-index:1;background:linear-gradient(180deg,transparent,var(--bg));pointer-events:none}
 .hero .chip{position:absolute;z-index:2;left:max(16px,env(safe-area-inset-left,0px));top:clamp(14px,2.4vw,28px);display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 10px;border-radius:99px;background:rgba(3,8,23,.55);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);font-weight:800;font-size:13px;color:#fff;max-width:calc(100% - 140px);min-height:44px}
 .scroll-cue{position:absolute;z-index:2;left:50%;bottom:max(10px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:48px;height:56px}
 .scroll-cue::before{content:"";position:absolute;left:11px;top:7px;width:26px;height:42px;border-radius:14px;border:2px solid rgba(255,255,255,.5);box-sizing:border-box}
@@ -106,10 +107,11 @@ h1,h2,h3{font-family:var(--f-display);font-weight:800;letter-spacing:.01em;text-
 @keyframes cue{60%{transform:translateY(12px);opacity:0}}
 /* Telefon w pionie: cała grafika widoczna (bez przycinania napisu), tło z rozmytej grafiki */
 @media (max-aspect-ratio:1/1){
-  .hero{height:auto;min-height:0;aspect-ratio:16/9}
-  .hero .blur,.hero .scroll-cue{display:none}
-  .hero::after{height:14%}
-  .hero .chip{top:auto;bottom:8px;left:8px;font-size:12px;padding:4px 12px 4px 9px;max-width:calc(100% - 16px)}
+  .hero{height:calc(100vw * .5628 + 120px);min-height:0}
+  .hero .bg{height:auto;bottom:6px}
+  .hero .scroll-cue{display:none}
+  .hero::after{height:10%}
+  .hero .chip{font-size:12px;padding:4px 12px 4px 9px;max-width:calc(100% - 32px)}
 }
 .station{padding-top:clamp(18px,3vw,36px)}
 .station-in{border-radius:24px;overflow:hidden;background:var(--bg);border:1px solid var(--line);box-shadow:0 40px 120px -50px rgba(61,139,255,.5)}
@@ -292,9 +294,8 @@ footer.mini .brandrow .zo{width:34px;border-radius:50%}
 <main id="main">
   <!-- HERO: wizytówka na pełny ekran -->
   <section class="hero" aria-label="Zew Oriona TV24 — Ewangelia wieczna">
-    <img class="blur" src="/ZewOrionaTV24/zew-oriona-hero-860.webp" alt="" aria-hidden="true" width="860" height="484">
-    <img class="bg" src="/ZewOrionaTV24/zew-oriona-hero-1280.webp" srcset="/ZewOrionaTV24/zew-oriona-hero-860.webp 860w, /ZewOrionaTV24/zew-oriona-hero-1280.webp 1280w" sizes="100vw" alt="Ewangelia wieczna — trzej aniołowie z trąbami nad Ziemią, znak Zew Oriona" width="1280" height="720" fetchpriority="high">
     <canvas id="sparkle" aria-hidden="true"></canvas>
+    <img class="bg" src="/ZewOrionaTV24/zew-oriona-hero2-1120.webp" srcset="/ZewOrionaTV24/zew-oriona-hero2-860.webp 860w, /ZewOrionaTV24/zew-oriona-hero2-1120.webp 1120w" sizes="100vw" alt="Ewangelia wieczna — trzej aniołowie z trąbami nad Ziemią, znak Zew Oriona" width="1120" height="630" fetchpriority="high">
     <a class="chip" href="#ekran"><span class="dot" aria-hidden="true"></span>Teraz:&nbsp;<b id="heroNow">Zew Oriona TV24</b></a>
     <a class="scroll-cue" href="#tv" aria-label="Przewiń do telewizji"></a>
   </section>
@@ -601,50 +602,49 @@ footer.mini .brandrow .zo{width:34px;border-radius:50%}
     requestAnimationFrame(draw);
   })();
 
-  // ── Migotanie gwiazd na grafice hero: wykrywamy prawdziwe gwiazdy obrazu (jasny punkt na ciemnym niebie) i nakładamy błyski ──
-  (function sparkle() {
-    var c = $('sparkle'), img = document.querySelector('.hero .bg'); if (!c || !c.getContext || !img) return;
-    var g = c.getContext('2d'), dpr = Math.min(devicePixelRatio || 1, 2), stars = [], map = null, run = true;
-    function findStars() {
-      var src = new Image(); src.src = '/ZewOrionaTV24/zew-oriona-hero-860.webp';
-      src.onload = function () {
-        var W = src.naturalWidth, H = src.naturalHeight, o = document.createElement('canvas'); o.width = W; o.height = H;
-        var x2 = o.getContext('2d', { willReadFrequently: true }); x2.drawImage(src, 0, 0);
-        var d = x2.getImageData(0, 0, W, H).data, lum = function (x, y) { var i = (y * W + x) * 4; return d[i] * .3 + d[i + 1] * .59 + d[i + 2] * .11; }, cand = [];
-        for (var y = 6; y < H - 6; y += 2) for (var x = 6; x < W - 6; x += 2) {
-          var i = (y * W + x) * 4, L = lum(x, y); if (L < 175) continue;
-          if (d[i + 2] < d[i] * .85) continue; // pomijamy złote skrzydła i litery
-          var ring = (lum(x - 5, y) + lum(x + 5, y) + lum(x, y - 5) + lum(x, y + 5)) / 4; if (ring > 95) continue;
-          cand.push({ x: x / W, y: y / H, b: L - ring });
-        }
-        cand.sort(function (a, b) { return b.b - a.b; });
-        cand.forEach(function (p) { if (stars.length >= 150) return; for (var k = 0; k < stars.length; k++) { var dx = (stars[k].x - p.x) * W, dy = (stars[k].y - p.y) * H; if (dx * dx + dy * dy < 140) return; } p.p = Math.random() * 6.28; p.s = .6 + Math.random() * 1.6; p.r = .8 + Math.min(1, p.b / 160) * 1.6; stars.push(p); });
-        size();
-      };
-    }
-    // Te same przeliczenia co object-fit (cover na komputerze, contain na telefonie w pionie).
+  // ── Niebo pod grafiką hero (L0 01.12): migoczące gwiazdy, błyski czteroramienne i co jakiś czas spadająca gwiazda ──
+  (function sky() {
+    var c = $('sparkle'); if (!c || !c.getContext) return;
+    var g = c.getContext('2d'), dpr = Math.min(devicePixelRatio || 1, 2), w = 0, h = 0, stars = [], run = true, shoot = null, nextShoot = 2500;
     function size() {
-      var w = c.clientWidth, h = c.clientHeight; c.width = w * dpr; c.height = h * dpr; g.setTransform(dpr, 0, 0, dpr, 0, 0);
-      var fit = getComputedStyle(img).objectFit, ir = 16 / 9, s = fit === 'contain' ? Math.min(w / 1, h * ir) : Math.max(w, h * ir), iw = s, ih = s / ir;
-      map = { x0: (w - iw) / 2, y0: fit === 'contain' ? (h - ih) / 2 : (h - ih) * .45, iw: iw, ih: ih };
+      w = c.clientWidth; h = c.clientHeight; c.width = w * dpr; c.height = h * dpr; g.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var n = Math.min(1100, Math.max(260, Math.round(w * h / 1500))); stars = [];
+      for (var i = 0; i < n; i++) {
+        var big = Math.random() < .12;
+        stars.push({ x: Math.random() * w, y: Math.random() * h, r: big ? 1.3 + Math.random() * 1.4 : .35 + Math.random() * .9, big: big,
+          p: Math.random() * 6.28, s: .5 + Math.random() * 1.8, col: Math.random() < .22 ? '255,226,150' : (Math.random() < .5 ? '190,215,255' : '255,255,255') });
+      }
     }
-    addEventListener('resize', size);
+    size(); addEventListener('resize', size);
     if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { run = es[0].isIntersecting; }).observe(c);
+    var last = 0;
     function draw(t) {
       requestAnimationFrame(draw);
-      if (!run || !map || document.hidden) return;
-      g.clearRect(0, 0, c.clientWidth, c.clientHeight);
-      var k = Math.max(.7, map.iw / 1100);
-      stars.forEach(function (p) {
-        var s = Math.sin(p.p + t / 1000 * p.s * 2), a = Math.pow(Math.max(0, s), 3); if (a < .03) return;
-        var x = map.x0 + p.x * map.iw, y = map.y0 + p.y * map.ih, r = p.r * k, L = r * (3 + 5 * a);
-        var gr = g.createRadialGradient(x, y, 0, x, y, r * 4); gr.addColorStop(0, 'rgba(255,255,255,' + a + ')'); gr.addColorStop(.4, 'rgba(170,205,255,' + (a * .5) + ')'); gr.addColorStop(1, 'rgba(120,170,255,0)');
-        g.fillStyle = gr; g.beginPath(); g.arc(x, y, r * 4, 0, 6.283); g.fill();
-        g.strokeStyle = 'rgba(235,244,255,' + (a * .9) + ')'; g.lineWidth = Math.max(.6, r * .45);
-        g.beginPath(); g.moveTo(x - L, y); g.lineTo(x + L, y); g.moveTo(x, y - L); g.lineTo(x, y + L); g.stroke();
-      });
+      if (!run || document.hidden) return;
+      var dt = Math.min(64, t - last); last = t;
+      g.clearRect(0, 0, w, h);
+      for (var i = 0; i < stars.length; i++) {
+        var p = stars[i], s = (Math.sin(p.p + t / 1000 * p.s * 2.4) + 1) / 2, a = .28 + .72 * Math.pow(s, 2);
+        g.fillStyle = 'rgba(' + p.col + ',' + a.toFixed(3) + ')';
+        g.beginPath(); g.arc(p.x, p.y, p.r, 0, 6.283); g.fill();
+        if (p.big && a > .55) {
+          var k = (a - .55) / .45, L = p.r * (4 + 7 * k);
+          var gr = g.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r * 5); gr.addColorStop(0, 'rgba(' + p.col + ',' + (k * .7).toFixed(3) + ')'); gr.addColorStop(1, 'rgba(' + p.col + ',0)');
+          g.fillStyle = gr; g.beginPath(); g.arc(p.x, p.y, p.r * 5, 0, 6.283); g.fill();
+          g.strokeStyle = 'rgba(240,246,255,' + (k * .85).toFixed(3) + ')'; g.lineWidth = Math.max(.6, p.r * .4);
+          g.beginPath(); g.moveTo(p.x - L, p.y); g.lineTo(p.x + L, p.y); g.moveTo(p.x, p.y - L); g.lineTo(p.x, p.y + L); g.stroke();
+        }
+      }
+      nextShoot -= dt;
+      if (!shoot && nextShoot <= 0) { shoot = { x: Math.random() * w * .7 + w * .15, y: Math.random() * h * .35, vx: -(4 + Math.random() * 3), vy: 2 + Math.random() * 1.5, life: 1 }; nextShoot = 5000 + Math.random() * 7000; }
+      if (shoot) {
+        var tl = 22; g.strokeStyle = 'rgba(255,240,200,' + shoot.life.toFixed(3) + ')'; g.lineWidth = 1.6;
+        g.beginPath(); g.moveTo(shoot.x, shoot.y); g.lineTo(shoot.x - shoot.vx * tl, shoot.y - shoot.vy * tl); g.stroke();
+        shoot.x += shoot.vx * dt / 16; shoot.y += shoot.vy * dt / 16; shoot.life -= .012 * dt / 16;
+        if (shoot.life <= 0) shoot = null;
+      }
     }
-    findStars(); requestAnimationFrame(draw);
+    requestAnimationFrame(draw);
   })();
 })();
 </script>
