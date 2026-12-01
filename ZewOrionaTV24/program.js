@@ -63,6 +63,6 @@ window.ZEW_ORIONA_PROGRAM = {
     { znak: 'NOWA APLIKACJA', tekst: 'Scrolluj Biblię — Biblia UBG wers po wersie, z Biblią Audio', url: '/sba' },
     { znak: 'NOWA APLIKACJA', tekst: 'AI dla Jezusa — asystent, który cytuje Biblię UBG', url: '/ai/' },
     { znak: 'ZEW ORIONA', tekst: 'Subskrybuj kanał Zew Oriona na YouTube', url: 'https://www.youtube.com/@ZbyszekRutkowski' },
-    { znak: 'TV24', tekst: 'Zew Oriona TV24 — na żywo przez całą dobę na polskieradio.cc/ZewOrionaTV24', url: '/ZewOrionaTV24' }
+    { znak: 'TV24', tekst: 'Zew Oriona TV24 — na żywo przez całą dobę na PolskieRadio.cc/ZewOrionaTV24/', url: '/ZewOrionaTV24/' }
   ]
 };

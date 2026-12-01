@@ -250,6 +250,21 @@ const CONTEXT_GUIDES = {
 // --- 2. GŁÓWNE PLATFORMY I MODUŁY EKOSYSTEMU ---
 const CORE_PROJECTS = [
 {
+  title: "Zew Oriona TV24 — Telewizja Chrześcijańska na Żywo 24/7",
+  category: "Radio & Live",
+  url: "https://polskieradio.cc/ZewOrionaTV24/",
+  image: "/ZewOrionaTV24/zew-oriona-og.jpg",
+  description: "Całodobowa stacja Christian Culture nadająca filmy kanału Zew Oriona (@ZbyszekRutkowski): film wprowadzający „Dlaczego taki tytuł kanału?”, Słowo Boże, Psalmy, Słowa Nadziei Boga, Zasady Wiary, Jezus i Jego Świątynia, Doświadczenia i Poezja Ducha.",
+  tags: [
+    "zew oriona", "zew oriona tv24", "zeworionatv24", "zbyszek rutkowski",
+    "ewangelia wieczna", "objawienie 14", "telewizja chrześcijańska", "tv24",
+    "kanał 24/7", "na żywo", "live", "psalmy", "słowa nadziei boga",
+    "zasady wiary", "jezus i jego świątynia", "doświadczenia", "poezja ducha",
+    "dlaczego taki tytuł kanału", "wizytówka", "telewizja"
+  ],
+  featured: true
+},
+{
   title: "Kazania z Pasją — Biblioteka Konspektów Kazań Biblijnych",
   category: "Biblia i formacja",
   url: "https://polskieradio.cc/kazania/",
