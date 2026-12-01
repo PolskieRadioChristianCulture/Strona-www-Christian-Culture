@@ -214,10 +214,10 @@
     var pv = { url: $('pUrl'), field: $('pField'), name: $('pName'), desc: $('pDesc') };
     var slug = function (s) { return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l').replace(/Ł/g, 'L').replace(/[^A-Za-z0-9]+/g, '').slice(0, 28) || 'TwojaMisja'; };
     function msg() {
-      return 'Szczęść Boże! Zgłaszam wizytówkę do Christian Culture.\n\nNazwa: ' + (f.name.value.trim() || '—') + '\nDziedzina: ' + f.field.value + '\nO mnie / o misji: ' + (f.desc.value.trim() || '—') + '\nProponowany adres: polskieradio.cc/' + slug(f.name.value) + '\n\nRazem możemy więcej. Ku chwale Boga i dla dobra ludzi!';
+      return 'Szczęść Boże! Zgłaszam wizytówkę do Christian Culture.\n\nNazwa: ' + (f.name.value.trim() || '—') + '\nDziedzina: ' + f.field.value + '\nO mnie / o misji: ' + (f.desc.value.trim() || '—') + '\nProponowany adres: PolskieRadio.cc/' + slug(f.name.value) + '\n\nRazem możemy więcej. Ku chwale Boga i dla dobra ludzi!';
     }
     function paint() {
-      pv.url.textContent = 'polskieradio.cc/' + slug(f.name.value);
+      pv.url.textContent = 'PolskieRadio.cc/' + slug(f.name.value);
       pv.field.textContent = f.field.value;
       pv.name.textContent = f.name.value.trim() || 'Twoja Misja w Christian Culture';
       pv.desc.textContent = f.desc.value.trim() || 'Tworzę chrześcijańską muzykę, dzielę się świadectwem wiary i chcę służyć swoimi talentami ku chwale Boga i dla dobra ludzi.';

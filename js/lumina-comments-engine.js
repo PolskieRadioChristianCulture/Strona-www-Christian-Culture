@@ -642,7 +642,7 @@
                     <div class="comment-preview-body">
                         <div class="comment-preview-badge-row">
                             <span class="comment-preview-badge"><i class="fa-solid fa-heart"></i> Kurs Małżeński</span>
-                            <span class="comment-preview-domain">polskieradio.cc</span>
+                            <span class="comment-preview-domain">PolskieRadio.cc</span>
                         </div>
                         <h4 class="comment-preview-title">Randki & Małżeństwo • Roman Chałupka</h4>
                         <p class="comment-preview-desc">Prawdziwe szczęście w rodzinie – 18 odcinków wykładów biblijnych dla narzeczonych, par i małżeństw. Oglądaj bez opłat.</p>
@@ -666,7 +666,7 @@
                     <div class="comment-preview-body">
                         <div class="comment-preview-badge-row">
                             <span class="comment-preview-badge"><i class="fa-solid fa-film"></i> Kino Chrześcijańskie</span>
-                            <span class="comment-preview-domain">polskieradio.cc/vod</span>
+                            <span class="comment-preview-domain">PolskieRadio.cc/vod</span>
                         </div>
                         <h4 class="comment-preview-title">Kino VOD Christian Culture • Bez Opłat i Bez Reklam</h4>
                         <p class="comment-preview-desc">Poruszające filmy fabularne, biografie wiary i historyczne dramaty z polskim lektorem na żądanie 24/7.</p>
@@ -690,7 +690,7 @@
                     <div class="comment-preview-body">
                         <div class="comment-preview-badge-row">
                             <span class="comment-preview-badge"><i class="fa-solid fa-hands-praying"></i> Wstawiennictwo Live</span>
-                            <span class="comment-preview-domain">polskieradio.cc/modlitwa</span>
+                            <span class="comment-preview-domain">PolskieRadio.cc/modlitwa</span>
                         </div>
                         <h4 class="comment-preview-title">Narodowy Dom Modlitwy • Zjednoczeni za Polskę</h4>
                         <p class="comment-preview-desc">Wstawiennictwo czasu rzeczywistego. Zgłoś swoją intencję i módl się razem z tysiącami wierzących.</p>
@@ -711,7 +711,7 @@
                     <div class="comment-preview-body">
                         <div class="comment-preview-badge-row">
                             <span class="comment-preview-badge"><i class="fa-solid fa-book-bible"></i> Pismo Święte</span>
-                            <span class="comment-preview-domain">polskieradio.cc/mojabiblia</span>
+                            <span class="comment-preview-domain">PolskieRadio.cc/mojabiblia</span>
                         </div>
                         <h4 class="comment-preview-title">MojaBiblia • Interlinearne Studium Słowa Bożego</h4>
                         <p class="comment-preview-desc">Tekst Pisma Świętego UBG, kody Stronga, słowniki greki i hebrajskiego oraz rozważania.</p>
@@ -732,7 +732,7 @@
                     <div class="comment-preview-body">
                         <div class="comment-preview-badge-row">
                             <span class="comment-preview-badge"><i class="fa-solid fa-radio"></i> Radio na Żywo</span>
-                            <span class="comment-preview-domain">polskieradio.cc</span>
+                            <span class="comment-preview-domain">PolskieRadio.cc</span>
                         </div>
                         <h4 class="comment-preview-title">Polskie Radio Christian Culture Live</h4>
                         <p class="comment-preview-desc">Muzyka Uwielbienia & Słowo Boże 24/7. Transmisja bez przerw, budująca wiarę w Twoim domu.</p>

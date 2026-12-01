@@ -39,7 +39,7 @@
     ['.mobile-sublinks [data-modal="modalKontakt"]', { en: 'CONTACT', de: 'KONTAKT' }],
 
     // Stopka
-    ['.footer-fade-text', { en: ' · Author page (polskieradio.cc/Wioletta)', de: ' · Autorinnenseite (polskieradio.cc/Wioletta)' }],
+    ['.footer-fade-text', { en: ' · Author page (PolskieRadio.cc/Wioletta)', de: ' · Autorinnenseite (PolskieRadio.cc/Wioletta)' }],
     ['.footer-fade-line', {
       en: 'Novel in preparation · The Christian Culture ecosystem is not affiliated with the Polish public broadcaster.',
       de: 'Roman in Vorbereitung · Das Christian-Culture-Ökosystem ist nicht mit dem polnischen öffentlichen Rundfunk verbunden.'

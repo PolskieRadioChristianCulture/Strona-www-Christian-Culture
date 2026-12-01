@@ -21,7 +21,7 @@
       hEn: 'Christian Culture Cards',
       p: 'Bezpłatna promocja chrześcijańskich twórców, autorów i inicjatyw — zgłoś się na WhatsApp.',
       pEn: 'Free promotion for Christian creators, authors and initiatives.',
-      u: 'polskieradio.cc/wizytowka'
+      u: 'PolskieRadio.cc/wizytowka'
     },
     {
       id: 'lumina',
@@ -33,7 +33,7 @@
       hEn: 'LUMINA — Christian Portal',
       p: 'Rozmowy, modlitwa, relacje, wiadomości i spotkania online w gronie wierzących.',
       pEn: 'Conversations, prayer, community fellowship and messenger rooms online.',
-      u: 'polskieradio.cc/lumina'
+      u: 'PolskieRadio.cc/lumina'
     },
     {
       id: 'biblia-audio',
@@ -45,7 +45,7 @@
       hEn: 'Biblia Audio CC',
       p: 'Profesjonalne nagrania rozdziałów Pisma Świętego UBG — słuchaj codziennie bez reklam.',
       pEn: 'Daily Scripture chapters in clear audio — listen freely without ads.',
-      u: 'polskieradio.cc/biblia-audio'
+      u: 'PolskieRadio.cc/biblia-audio'
     },
     {
       id: 'kurscodzienny',
@@ -57,7 +57,7 @@
       hEn: 'Daily Bible Course',
       p: '10 minut z Biblią każdego ranka — lekcje tekstowe, audio i rozważania na dziś.',
       pEn: 'Ten mindful minutes with Scripture every morning — text, audio and daily study.',
-      u: 'polskieradio.cc/akademia'
+      u: 'PolskieRadio.cc/akademia'
     },
     {
       id: '40dm',
@@ -71,7 +71,7 @@
       hEn: '40 Days of Prayer',
       p: 'Chrześcijański plan 40 dni z czytaniem Słowa, pokojem modlitwy i zachętą wspólnoty.',
       pEn: 'Guided 40-day Christian prayer journey with daily Scripture and fellowship room.',
-      u: 'polskieradio.cc/40DM'
+      u: 'PolskieRadio.cc/40DM'
     },
     {
       id: 'vod',
@@ -83,7 +83,7 @@
       hEn: 'Christian Cinema VOD',
       p: 'Wartościowe filmy fabularne, świadectwa, dokumenty i wykłady bez reklam.',
       pEn: 'Inspiring Christian feature films, testimonies and biblical documentaries.',
-      u: 'polskieradio.cc/vod'
+      u: 'PolskieRadio.cc/vod'
     },
     {
       id: 'spiritual-sounds',
@@ -96,7 +96,7 @@
       hEn: 'Spiritual Sounds — Psalms 24/7',
       p: 'Psalmy i Słowo Boże w muzyce do modlitwy, wyciszenia i uwielbienia.',
       pEn: 'Psalms and Scripture in peaceful worship music, streaming non-stop.',
-      u: 'polskieradio.cc/SpiritualSounds'
+      u: 'PolskieRadio.cc/SpiritualSounds'
     },
     {
       id: 'ccwomen',
@@ -108,7 +108,7 @@
       hEn: 'Christian Culture Women',
       p: 'Kobieca przestrzeń wiary, modlitwy, piękna i wzajemnego wsparcia w Chrystusie.',
       pEn: 'A dedicated space of faith, prayer, beauty and encouragement.',
-      u: 'polskieradio.cc/ccwomen'
+      u: 'PolskieRadio.cc/ccwomen'
     },
     {
       id: 'wspieraj',
@@ -120,7 +120,7 @@
       hEn: 'I support this — Christian Culture',
       p: 'Wszystkie aplikacje i stacje działają bezpłatnie 24/7 dzięki wsparciu ludzi dobrej woli.',
       pEn: 'Every app and broadcast remains free 24/7 thanks to community generosity.',
-      u: 'polskieradio.cc/wspieraj'
+      u: 'PolskieRadio.cc/wspieraj'
     }
   ];
 

@@ -63,7 +63,7 @@
             time: safeFormatTimestamp('2026-11-23T07:20:00+01:00', '23 listopada 2026 • 📌 Tablica Ogłoszeń'),
             title: 'Dodawaj ogłoszenia za darmo! Otwarta tablica dla społeczności Christian Culture',
             text: `Drodzy Przyjaciele i Bracia w wierze!\n\nOddajemy w Wasze ręce otwartą, w 100% bezpłatną tablicę ogłoszeń w ekosystemie Christian Culture: https://polskieradio.cc/ogloszenia\n\nTo bezpieczna przestrzeń wzajemnego wsparcia, handlu, pracy i współpracy bez prowizji, bez komercyjnego szumu i z poszanowaniem chrześcijańskich wartości.\n\nCo możesz dodać na tablicy?\n• 🤝 Kupuję, Sprzedaję, Wymieniam — książki, sprzęt, artykuły domowe, samochody\n• 💼 Praca i Usługi — zlecenia, poszukiwanie rzetelnych fachowców, oferty zatrudnienia\n• 🏠 Mieszkania i Pokoje — wynajem, poszukiwanie lokum wśród wierzących\n• ✝️ Współpraca w misji i Wydarzenia — spotkania, wolontariat, inicjatywy lokalne\n• 🎁 Oddam za darmo / Dary serca — pomoc potrzebującym\n\nDodanie ogłoszenia zajmuje zaledwie minutę i jest całkowicie bezpłatne!\n\n👉 Przejdź i dodaj ogłoszenie: https://polskieradio.cc/ogloszenia`,
-            desc: 'Kupuję, Sprzedaję, Wymieniam, Szukam, Usługi, Wydarzenia, Współpraca w misji. Dodawaj ogłoszenia za darmo na polskieradio.cc/ogloszenia.',
+            desc: 'Kupuję, Sprzedaję, Wymieniam, Szukam, Usługi, Wydarzenia, Współpraca w misji. Dodawaj ogłoszenia za darmo na PolskieRadio.cc/ogloszenia.',
             image: '/images/ogloszenia/cc-ogloszenia-promo-square.jpg',
             imageUrl: '/images/ogloszenia/cc-ogloszenia-promo-square.jpg',
             actionText: 'Dodaj ogłoszenie za darmo ➔',

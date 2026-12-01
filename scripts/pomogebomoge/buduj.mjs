@@ -3,6 +3,7 @@
 // Wynik: pomogebomoge.html (pl) oraz pomogebomoge/{en,de,es,fr}.html.  Uruchom: node scripts/pomogebomoge/buduj.mjs
 import fs from 'node:fs';
 import path from 'node:path';
+import { styleDomainHtml } from '../cc-domain-display-style.mjs'; // zapis „PolskieRadio.cc” w tekście (L0 01.12.2026)
 
 export const JEZYKI = ['pl', 'en', 'de', 'es', 'fr'];
 const ROOT = process.cwd();
@@ -38,6 +39,10 @@ function karta(id, L, tresc, ukryta) {
 const kopiuj = (L, wartosc, metoda) => `<button class="kopiuj" data-kopiuj="${esc(wartosc)}" data-ga-metoda="${metoda}">${esc(L.panel.kopiuj)}</button>`;
 
 export function strona(j, wszystkie) {
+  return styleDomainHtml(stronaBezStylu(j, wszystkie)).html;
+}
+
+function stronaBezStylu(j, wszystkie) {
   const L = wszystkie[j];
   const P = L.panel;
   const domyslna = P.kolejnosc[0];
