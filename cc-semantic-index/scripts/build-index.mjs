@@ -1025,7 +1025,7 @@ ${JSON.stringify(schemaJsonLd, null, 2)}
             <a href="${it.url}" target="_blank" rel="noopener">${it.title}</a>
           </h3>
           <p class="resource-card-desc">${it.description}</p>
-          <div class="resource-card-url">${it.url.replace(/^https?:\/\//, '')}</div>
+          <div class="resource-card-url">${it.url.replace(/^https?:\/\//, '').replace(/^polskieradio\.cc/i, 'PolskieRadio.cc')}</div>
           <div class="resource-card-footer">
             <span class="resource-tag">${categoryNames[it.primaryCategory] || it.primaryCategory}</span>
             <a href="${it.url}" class="cat-link" target="_blank" rel="noopener">Otwórz ${ICONS_SVG['arrow-up-right']}</a>
