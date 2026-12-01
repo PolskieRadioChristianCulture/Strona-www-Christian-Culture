@@ -29,6 +29,12 @@ database_name = "ai-cost-db"
 database_id = "a116cdf2-ac1c-4922-949c-f69dcb585c60"
 migrations_dir = "migrations/ai-cost"
 
+[[d1_databases]]
+binding = "CC_SUPPORT_DB"
+database_name = "cc-support-db"
+database_id = "2ca06280-36f2-4d9e-9de7-59a58625e6a9"
+migrations_dir = "migrations/cc-one"
+
 [vars]
 FIREBASE_PROJECT_ID = "lumina-cc"
 
@@ -61,3 +67,9 @@ binding = "AI_COST_DB"
 database_name = "ai-cost-db"
 database_id = "a116cdf2-ac1c-4922-949c-f69dcb585c60"
 migrations_dir = "migrations/ai-cost"
+
+[[env.production.d1_databases]]
+binding = "CC_SUPPORT_DB"
+database_name = "cc-support-db"
+database_id = "2ca06280-36f2-4d9e-9de7-59a58625e6a9"
+migrations_dir = "migrations/cc-one"

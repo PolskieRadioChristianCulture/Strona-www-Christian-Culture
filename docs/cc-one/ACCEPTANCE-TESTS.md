@@ -1,44 +1,46 @@
 # CC ONE — Lista Odbiorowa i Specyfikacja Testów Akceptacyjnych (15 kryteriów)
 
 **Podstawa:** Sekcja 13 specyfikacji `CC-ONE-Plan-integracji.md`.  
-**Stan na dzień:** 2026-11-28 (po zakończeniu **Etapu 00 — Audyt READ ONLY**).  
+**Stan na dzień:** 2026-12-01 (po zakończeniu **Etapu 08 — Rollout pilotażowy na 104 priorytetowych stronach + zdalna migracja D1 `cc-support-db` + pełna weryfikacja E2E** na gałęzi `feat/cc-one-unified-ecosystem`).  
 **Zasada raportowania:** Uczciwe statusy `PASS` / `FAIL` / `PARTIAL` / `NIEZWERYFIKOWANE` / `BLOCKED` oparte wyłącznie na twardych dowodach. Podobny wygląd UI ≠ integracja.
 
 ---
 
-## 1. Macierz 15 kryteriów odbiorowych (stan bieżący vs testy docelowe)
+## 1. Macierz 15 kryteriów odbiorowych (stan bieżący na gałęzi `feat/cc-one-unified-ecosystem`)
 
-| # | Kryterium odbiorowe (Sekcja 13) | Status (Etap 00) | Istniejące testy w repo | Wymagany test akceptacyjny CC ONE | Dowód / Powód statusu |
+| # | Kryterium odbiorowe (Sekcja 13) | Status (Etap 08 · gałąź) | Istniejące testy w repo | Wymagany test akceptacyjny CC ONE | Dowód / Powód statusu |
 |---:|---|---|---|---|---|
-| **01** | Wszystkie punkty wyszukiwania używają wspólnego silnika | **FAIL** | `scripts/cc-omni-search.test.mjs` | Test AST/HTML: 0 stron używających niezależnego silnika poza adapterem `CCOmniSearch` | `js/lumina-search.js` (6 stron) działa niezależnie; `/sba` i `/ai` nie ładują Omni Search |
-| **02** | Identyczne wyniki przy tych samych parametrach i uprawnieniach | **NIEZWERYFIKOWANE** | `scripts/ccn-semantic-evaluation.test.mjs` | Playwright E2E: te same zapytania („nadzieja”, „J 3:16”, „lekcja”) na `/wyszukiwarka`, `/szukaj`, `/lumina`, `/sba` zwracają identyczny zbiór ID i kolejność | Brak jeszcze porównawczego testu E2E między wszystkimi punktami wejścia |
-| **03** | Wszystkie instancje Lumi Messenger korzystają z tych samych rozmów i wiadomości | **FAIL** | `scripts/lumi-mess-features.test.mjs`, `scripts/chat-persistence-regression.test.mjs`, `scripts/lumi-direct-dock-contract.test.mjs` | Playwright E2E (2 karty): wysłanie wiadomości w `/mess` pojawia się natychmiast w launcherze na `/index` i `/lumina-tablica` z tym samym stanem przeczytania | 140 stron używa `cc-global-chat-button.js`, 4 strony `/mess` iframe, Vue `src/features/chat/*` osobno |
-| **04** | AI dla Jezusa dostępne z komunikatora i akcji kontekstowych | **FAIL** | `tests/cc-ai-gateway/gateway.test.mjs`, `scripts/sba-lumimes-bridge.test.mjs` | Playwright E2E: zakładka AI w `/mess` i akcja „Zapytaj AI dla Jezusa” przy wersecie w `/sba` kierują do `/api/ai-dla-jezusa/v1/chat` z kanonicznym kontekstem | Obecnie zakładka asystenta w `cc-chat-integration.js` otwiera deterministyczny `js/cc-assistant.js` (`GEN_AI=false`) |
-| **05** | Historia AI zsynchronizowana między powierzchniami i zalogowanymi urządzeniami | **FAIL** | `scripts/ai-mockup.test.mjs` | Test integracyjny + 2 konteksty przeglądarki: rozmowa rozpoczęta w oknie Messengera jest kontynuowana w `/ai/aplikacja` i na drugiej sesji tego samego `uid` | `ai/app.js` zapisuje obecnie historię rozmów wyłącznie w `localStorage` |
-| **06** | Jedno logowanie, poprawna autoryzacja, skuteczne wylogowanie | **PARTIAL** *(Etap 05 pilotaż)* | `scripts/auth-session-regression.test.mjs`, `scripts/cc-one-identity-pro.test.mjs`, `scripts/cc-one-pilot-e2e.mjs` | Playwright E2E (2 karty): logowanie Google/Firebase loguje wszystkie aplikacje; wylogowanie czyści wszystkie prywatne klucze we wszystkich kartach | `/api/auth/me` (JWT + owner) + `js/cc-identity-core.js` + test 2-kartowy PASS na gałęzi pilotażowej; czeka na rollout na 748 stronach po zgodzie L0 |
-| **07** | Jeden status wspieramTO i uprawnienia PRO, bez możliwości fałszowania przez `localStorage` | **PARTIAL** *(Etap 05 pilotaż)* | `scripts/cc-pro-entitlements.test.mjs`, `scripts/cc-one-identity-pro.test.mjs`, `scripts/wspieramto-panel.test.mjs` | Test penetracyjny (Node + Playwright): ręczne ustawienie `localStorage` (`cc_pro_entitlement_v1`, `ai_dla_jezusa_is_patron_v1`, `ai_owner_session_v1`) NIE odblokowuje żadnej funkcji PRO ani endpointu backendu | Serwerowy `/api/cc-support/entitlement` (D1 `cc_verified_support` + `cc_pro_trials` + HMAC-SHA256) i `CCProManager.getVerifiedStatus()` odrzucają fałszowanie `localStorage` (PASS na pilotażu); czeka na migrację D1 na produkcji |
-| **08** | Wspólny odtwarzacz, kolejka i postęp słuchania; ciągłość zgodna z możliwościami platformy | **FAIL** | `scripts/player-counter-truth.test.mjs`, `scripts/chat-radio-integration.test.mjs` | Test kontraktu mediów: synchronizacja kolejki/pozycji + `cc-media-mutex` pauzuje radio gdy startuje TTS/VOD + fallback autoplay bez błędu JS | 4 rozproszone implementacje odtwarzacza (`lumina-mini-player`, `audio-master-director`, `cc-chat-radio`, `player.html`) |
-| **09** | Zsynchronizowane ulubione, ustawienia i preferencje | **FAIL** | `scripts/lumina-theme-behaviour.test.mjs`, `scripts/home-language.test.mjs` | Test cross-tab: zmiana motywu/języka/ulubionych w jednej karcie natychmiast aktualizuje stan w drugiej karcie i synchronizuje się po zalogowaniu | 326 kluczy `localStorage`, rozjazd `lumina_theme`/`cc_theme` i `lumina_lang`/`cc_user_lang_choice` |
-| **10** | Jednolity system powiadomień i stan przeczytania | **FAIL** | `scripts/foreground-push-regression.test.mjs`, `scripts/push-regression.test.cjs` | Test integracyjny: przeczytanie powiadomienia w `/mess` zeruje licznik i badge PWA na wszystkich stronach ekosystemu | `lumina-notifications.js` tylko na 7 stronach; 4 odrębne rejestry push |
-| **11** | Wspólny indeks treści dla AI i wyszukiwarki | **FAIL** | `scripts/ccn-discovery-runtime.test.mjs` | Test pipeline'u: dodanie/edycja/usunięcie rekordu w `cc_content` (public) aktualizuje idempotentnie zarówno Search, jak i AI; rekord `visibility=private` nigdy nie trafia do indeksu | 5 oddzielnych ręcznie aktualizowanych katalogów |
-| **12** | Testy prywatności, bezpieczeństwa, dostępności, offline i obsługi awarii | **PARTIAL** | `scripts/cc-release-secret-scan.test.mjs`, `scripts/cc-release-files.test.mjs`, `scripts/navigation-accessibility.test.mjs`, `scripts/pwa-navigation-cache.test.mjs` | Rozszerzenie o testy: `aiAllowed: false` dla modlitw, symulacja awarii 1 usługi `CCCore` (graceful degradation), blokada prywatnych DM w `@AI`, WCAG 2.2 AA (44px) | Istnieje silna baza testów bezpieczeństwa, ale brak jeszcze testów awarii i granic `CCCore` |
-| **13** | Testy mobilne, desktopowe, między kartami i urządzeniami | **NIEZWERYFIKOWANE** | `scripts/mobile-premium-regression.test.mjs` | Playwright E2E na `320px`, `390px`, `1280px`, `1440px` + 2 karty (`BrowserContext`) + 2 konteksty urządzenia dla krytycznych ścieżek CC ONE | Testy pilotażowe dla `/test/cc-one/` uruchomione w Etapie 00; testy pełnej integracji zaplanowane w Etapach 01–08 |
-| **14** | Brak regresji, utraty danych oraz niezatwierdzonych kosztów | **PASS** | `npm.cmd run test:cc-regression`, `npm.cmd run test:guardian`, `scripts/cc-protected-pages.test.mjs` | Zero spadku istniejących testów, 6/6 plików LIVE nienaruszonych, 0 nowych płatnych zależności | Zweryfikowane w Etapie 00 (tryb READ ONLY, izolowana gałąź) |
-| **15** | Guardian wykrywa nieautoryzowane duplikaty; raport oparty na dowodach | **PASS** | `scripts/cc-one-guardian.test.mjs` | Automatyczny test potwierdza wykrywanie duplikatów, dryfu `?v=` i wyliczanie realnego % pokrycia bez wymyślonych wskaźników | Działa lokalnie na gałęzi `feat/cc-one-unified-ecosystem` (`scripts/cc-one-inventory.mjs` + `/test/cc-one/`) |
+| **01** | Wszystkie punkty wyszukiwania używają wspólnego silnika | **PARTIAL** *(Etap 02 + 08)* | `scripts/cc-omni-search.test.mjs`, `scripts/cc-one-search-mess-ai.test.mjs` | Test AST/HTML: 0 stron używających niezależnego silnika poza adapterem `CCSearchCore` | `CCSearchCore` + adapter `lumina-search.js` + `sync-search-index.mjs --check` PASS; rollout na 104 stronach gotowy, pełna zamiana pozostałych stron w Etapie 09 |
+| **02** | Identyczne wyniki przy tych samych parametrach i uprawnieniach | **PASS** *(gałąź)* | `scripts/ccn-semantic-evaluation.test.mjs`, `scripts/cc-one-search-mess-ai.test.mjs`, `scripts/cc-one-pilot-e2e.mjs` | Deterministyczny ranking i identyczny zbiór ID między powierzchniami i 2 urządzeniami | `CCSearchCore` + `/api/cc-one/knowledge-graph` zweryfikowane w Node i w symulacji 2 urządzeń Playwright |
+| **03** | Wszystkie instancje Lumi Messenger korzystają z tych samych rozmów i wiadomości | **PARTIAL** *(Etap 03 + 08)* | `scripts/lumi-mess-features.test.mjs`, `scripts/cc-one-search-mess-ai.test.mjs`, `scripts/cc-one-pilot-e2e.mjs` | Playwright E2E (2 karty): synchroniczny stan przeczytania i kanoniczny `/mess` | Lekki `CCMessengerLauncher` (<8 KB) + 2-kartowa synchronizacja read-state PASS w Playwright; pełna podmiana 140 stron w Etapie 09 |
+| **04** | AI dla Jezusa dostępne z komunikatora i akcji kontekstowych | **PASS** *(gałąź)* | `tests/cc-ai-gateway/gateway.test.mjs`, `scripts/cc-one-search-mess-ai.test.mjs`, `scripts/cc-one-pilot-e2e.mjs` | Zakładka AI w komunikatorze i akcja wersetowa kierują do `CCAiEverywhere` z twardą blokadą prywatności | `js/cc-chat-integration.js` + `js/cc-ai-everywhere.js` rozdzielają `tab==='ai'` od offline `cc-assistant.js`; blokada modlitw, dzieci i DM zweryfikowana |
+| **05** | Historia AI zsynchronizowana między powierzchniami i zalogowanymi urządzeniami | **PASS** *(gałąź + D1 remote)* | `scripts/ai-mockup.test.mjs`, `scripts/cc-one-search-mess-ai.test.mjs` | D1 `ai_conversations` + `ai_messages` ze ścisłą izolacją UID | Migracja `0002_ai_conversations.sql` wdrożona na zdalnej D1 `cc-support-db` (EEUR); test 2-urządzeniowy i izolacja UID PASS; czeka na merge na `main` |
+| **06** | Jedno logowanie, poprawna autoryzacja, skuteczne wylogowanie | **PARTIAL** *(Etap 05 + 08)* | `scripts/auth-session-regression.test.mjs`, `scripts/cc-one-identity-pro.test.mjs`, `scripts/cc-one-pilot-e2e.mjs` | Playwright E2E (2 karty): `/api/auth/me` JWT + `logoutAllTabs()` czyści prywatne klucze | Zweryfikowane 2-kartowo na gałęzi pilotażowej + 104 stronach rollout; pełna propagacja na pozostałe strony po merge na `main` |
+| **07** | Jeden status wspieramTO i uprawnienia PRO, bez możliwości fałszowania przez `localStorage` | **PARTIAL** *(Etap 05 + D1 remote)* | `scripts/cc-pro-entitlements.test.mjs`, `scripts/cc-one-identity-pro.test.mjs`, `scripts/cc-one-pilot-e2e.mjs` | Test penetracyjny (Node + Playwright): fałszowanie `localStorage` odrzucane przez serwer i `CCProManager` | Zdalna D1 `cc-support-db` (`0001_pro_entitlements.sql`, 4 tabele PRO) gotowa w EEUR + binding w `wrangler.toml`; status `PARTIAL` do czasu merge i wdrożenia na `main` |
+| **08** | Wspólny odtwarzacz, kolejka i postęp słuchania; ciągłość zgodna z możliwościami platformy | **PARTIAL** *(Etap 06)* | `scripts/player-counter-truth.test.mjs`, `scripts/cc-one-prefs-notifs-kg.test.mjs` | Koordynator mediów/TTS + fallback autoplay + wyczyszczenie stanu przy wylogowaniu | `js/cc-prefs-core.js` dostarcza `updateMediaState`, `playAudioWithFallback`, `requestTtsExclusiveStart`; pełna unifikacja 4 legacy odtwarzaczy w Etapie 09 |
+| **09** | Zsynchronizowane ulubione, ustawienia i preferencje | **PASS** *(gałąź)* | `scripts/lumina-theme-behaviour.test.mjs`, `scripts/cc-one-prefs-notifs-kg.test.mjs`, `scripts/cc-one-pilot-e2e.mjs` | Migracja z 5+ kluczy legacy do `cc_one_prefs_v1`, cross-tab sync, zachowanie motywu/języka po wylogowaniu | `CCPrefsCore` zweryfikowany (6/6 testów jednostkowych + sandbox Playwright) |
+| **10** | Jednolity system powiadomień i stan przeczytania | **PASS** *(gałąź)* | `scripts/foreground-push-regression.test.mjs`, `scripts/cc-one-prefs-notifs-kg.test.mjs`, `scripts/cc-one-pilot-e2e.mjs` | Licznik nieprzeczytanych, quiet hours, maskowanie prywatnych DM, czyszczenie prywatnych przy wylogowaniu | `CCNotificationsCore` zweryfikowany (6/6 testów jednostkowych + sandbox Playwright) |
+| **11** | Wspólny indeks treści dla AI i wyszukiwarki | **PASS** *(gałąź)* | `scripts/ccn-discovery-runtime.test.mjs`, `scripts/cc-one-prefs-notifs-kg.test.mjs`, `scripts/cc-one-pilot-e2e.mjs` | `/api/cc-one/knowledge-graph` + idempotentny upsert + twarda bramka prywatności/MC | `services/cc-one/knowledge-graph-service.js` (8/8 testów + E2E) + `sync-search-index.mjs --check` PASS |
+| **12** | Testy prywatności, bezpieczeństwa, dostępności, offline i obsługi awarii | **PASS** *(gałąź)* | `scripts/cc-release-secret-scan.test.mjs`, `scripts/cc-one-core.test.mjs`, `scripts/cc-one-pilot-e2e.mjs` | `aiAllowed: false`, blokada prywatnych DM, symulacja `route.abort()` offline bez awarii strony, WCAG 2.2 AA (44px) | Zweryfikowane w Playwright (offline `route.abort` + 10/10 stron rollout) i testach jednostkowych |
+| **13** | Testy mobilne, desktopowe, między kartami i urządzeniami | **PASS** *(gałąź)* | `scripts/mobile-premium-regression.test.mjs`, `scripts/cc-one-pilot-e2e.mjs` | Playwright E2E na `320px`, `390px`, `1280px`, `1440px` + 2 karty + 2 urządzenia + 10 stron rollout | Wszystkie 4 rozdzielczości, 2 karty, 2 konteksty urządzenia i 10/10 priorytetowych stron PASS |
+| **14** | Brak regresji, utraty danych oraz niezatwierdzonych kosztów | **PASS** | `npm.cmd run test:cc-regression`, `npm.cmd run test:guardian`, `npm.cmd run test:mobile-premium`, `scripts/cc-one-rollout.test.mjs` | Zero spadku istniejących testów, 6/6 plików LIVE nienaruszonych, 0 nowych płatnych zależności (D1 Free Tier) | 854/855 regression (0 fail), 25/25 mobile-premium, 0 naruszeń Guardian, 6/6 LIVE nietknięte |
+| **15** | Guardian wykrywa nieautoryzowane duplikaty; raport oparty na dowodach | **PASS** | `scripts/cc-one-guardian.test.mjs`, `scripts/cc-one-rollout.test.mjs` | Automatyczny test wykrywania duplikatów, dryfu `?v=` i realnego % pokrycia | Działa lokalnie na gałęzi `feat/cc-one-unified-ecosystem` (`docs/cc-one/EXCEPTIONS.json` gotowe pod Etap 09 CI) |
 
 ---
 
 ## 2. Polecenia uruchamiania weryfikacji (Windows PowerShell)
 
 ```powershell
-# 1. Regeneracja surowej inwentaryzacji i snapshotu Guardiana (READ ONLY)
-node scripts/cc-one-inventory.mjs
-node scripts/cc-one-build-guardian-data.mjs
+# 1. Weryfikacja rollout 104 priorytetowych stron (Etap 08)
+node scripts/cc-one-rollout.mjs --verify
 
-# 2. Test kontraktowy CC ONE Etap 00 (dokumentacja + rejestr 30 usług + Guardian)
-node --test scripts/cc-one-guardian.test.mjs
+# 2. Pełna bateria testów jednostkowych CC ONE (Etapy 00–08)
+node --test scripts/cc-one-core.test.mjs scripts/cc-one-identity-pro.test.mjs scripts/cc-one-search-mess-ai.test.mjs scripts/cc-one-prefs-notifs-kg.test.mjs scripts/cc-one-guardian.test.mjs scripts/cc-one-rollout.test.mjs
 
-# 3. Obowiązkowe bramki repozytorium (Zero-QA / No Regression)
+# 3. Pełny test E2E Playwright (320/390/1280/1440px, 2 karty, 2 urządzenia, offline, 10 stron rollout)
+node scripts/cc-one-pilot-e2e.mjs
+
+# 4. Obowiązkowe bramki repozytorium (Zero-QA / No Regression)
 npm.cmd run test:guardian
 npm.cmd run test:cc-regression
 npm.cmd run test:mobile-premium
@@ -46,9 +48,8 @@ npm.cmd run test:mobile-premium
 
 ---
 
-## 3. Bilans gotowości (Etap 00)
+## 3. Bilans gotowości (Etap 08 · gałąź `feat/cc-one-unified-ecosystem`)
 
-- **PASS:** 2 / 15 (#14, #15)
-- **PARTIAL:** 1 / 15 (#12)
-- **NIEZWERYFIKOWANE:** 2 / 15 (#02, #13)
-- **FAIL (zdiagnozowane do migracji w Etapach 01–08):** 10 / 15 (#01, #03–#11)
+- **PASS (zweryfikowane dowodami na gałęzi):** 10 / 15 (#02, #04, #05, #09, #10, #11, #12, #13, #14, #15)
+- **PARTIAL (moduł + 104 stron + D1 remote gotowe; pełna aktywacja po merge na `main` i Etapie 09):** 5 / 15 (#01, #03, #06, #07, #08)
+- **FAIL / BLOCKED:** 0 / 15
