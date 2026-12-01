@@ -136,6 +136,10 @@ h1,h2,h3{font-family:var(--f-display);font-weight:800;letter-spacing:.01em;text-
 .bc-clock small{display:block;font-size:max(8px,.85cqw);letter-spacing:.2em;color:var(--gold2);margin-top:.3cqw;text-shadow:0 1px 6px #000,0 0 2px #000}
 .bc-bug{position:absolute;right:1.6cqw;top:1.2cqw;width:8.4cqw;height:8.4cqw;min-width:40px;min-height:40px;border-radius:50%;box-shadow:0 0 2cqw rgba(242,193,78,.55);opacity:.95}
 .bc-l3{position:absolute;left:2.2cqw;bottom:calc(max(30px,4.6cqw) + 1.6cqw);display:flex;align-items:stretch;max-width:76%;filter:drop-shadow(0 .6cqw 1.6cqw rgba(0,0,0,.6))}
+/* Belka „TERAZ” (L0 01.12): wjeżdża slajdem, stoi kilka sekund i chowa się, żeby nie zasłaniać twarzy mówcy.
+   Celowo bez zależności od prefers-reduced-motion — inaczej u L0 belka nie chowałaby się wcale. */
+.bc-l3{transform:translateX(calc(-100% - 8cqw));opacity:0;visibility:hidden;transition:transform .8s cubic-bezier(.2,.8,.2,1),opacity .6s ease,visibility 0s linear .8s!important}
+.bc-l3.show{transform:none;opacity:1;visibility:visible;transition:transform .8s cubic-bezier(.2,.8,.2,1),opacity .4s ease,visibility 0s!important}
 .bc-l3 .tag{display:flex;align-items:center;background:linear-gradient(135deg,var(--gold2),var(--gold) 50%,var(--gold3));color:#1b1203;font-family:var(--f-display);font-weight:900;font-size:max(10px,1.5cqw);letter-spacing:.08em;padding:0 1.4cqw;border-radius:.8cqw 0 0 .8cqw}
 .bc-l3 .txt{background:rgba(3,8,23,.88);border:1px solid var(--line-strong);border-left:0;padding:.7cqw 1.6cqw;border-radius:0 .8cqw .8cqw 0;min-width:0}
 .bc-l3 .k{font-size:max(9px,1cqw);font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--glow)}
@@ -516,7 +520,16 @@ footer.mini .brandrow .zo{width:34px;border-radius:50%}
     var c = slotAt(new Date()), m = pasmoMeta(c.s.pasmo);
     return { key: c.s.from + '_' + m.key, meta: m, slot: c.s, index: startIndex(m, c.s) };
   }
+  // ── Belka „TERAZ”: pokaz 8 s przy nowym filmie / paśmie, potem co 45 s; poza tym schowana ──
+  var L3_SHOW_MS = 8000, L3_EVERY_MS = 45000, l3Timer = null, l3Seen = false;
+  function showL3() {
+    var el = document.querySelector('.bc-l3'); if (!el) return;
+    el.classList.add('show'); clearTimeout(l3Timer);
+    l3Timer = setTimeout(function () { el.classList.remove('show'); }, L3_SHOW_MS);
+  }
+  setInterval(function () { if (started) showL3(); }, L3_EVERY_MS);
   function loadPlan(plan, withBumper) {
+    setTimeout(showL3, 1500);
     curKey = plan.key;
     if (withBumper) showPoster('ZA CHWILĘ W ZEW ORIONA TV24', slotName(plan.slot), plan.meta.opis);
     player.loadPlaylist({ list: plan.meta.list, listType: 'playlist', index: plan.index, startSeconds: 0 });
@@ -534,7 +547,9 @@ footer.mini .brandrow .zo{width:34px;border-radius:50%}
           if (e.data === YT.PlayerState.PLAYING) {
             hidePoster();
             var d = player.getVideoData ? player.getVideoData() : null;
-            if (d && d.title) $('bcTitle').textContent = d.title;
+            if (d && d.title && d.title !== $('bcTitle').textContent) { $('bcTitle').textContent = d.title; showL3(); }
+            else if (d && d.title && !l3Seen) showL3();
+            l3Seen = true;
             if (!started) { started = true; track('video_start', { video_provider: 'youtube', source: 'zew_oriona_tv24' }); }
           }
         },
