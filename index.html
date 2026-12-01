@@ -2628,7 +2628,7 @@
 
                 <!-- Przycisk Udostępnij & TV -->
                 <div style="text-align: center; margin: 30px 0 15px 0; display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
-                    <button onclick="window.shareDzjContent()" style="background: var(--gold-primary); color: #000; border: none; padding: 14px 28px; border-radius: 30px; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 4px 15px rgba(226, 184, 89, 0.4); font-family: inherit; font-size: 0.85rem; letter-spacing: 0.05em; transition: var(--transition-smooth);">
+                    <button onclick="window.shareDzjContent()" style="background: var(--gold-primary); color: #000; border: none; min-height: 44px; padding: 14px 28px; border-radius: 30px; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 4px 15px rgba(226, 184, 89, 0.4); font-family: inherit; font-size: 0.85rem; letter-spacing: 0.05em; transition: var(--transition-smooth);">
                         <i class="fa-solid fa-share-nodes"></i> UDOSTĘPNIJ ROZWAŻANIE
                     </button>
                     <button type="button" class="lumina-share-btn-l" onclick="if(window.shareToLumina){window.shareToLumina({title: window.currentDzjTitle || 'Dobrze, że jesteś — rozważanie dnia', text: window.currentDzjText || '', url: window.location.origin + '/?dzj=true'});}" title="Opublikuj całe rozważanie na Tablicy Społeczności LUMINA">
@@ -4000,7 +4000,7 @@
                         <span style="display: block; font-size: 0.68rem; font-weight: 700; color: #94A3B8; text-transform: uppercase; letter-spacing: 0.05em;">Numer telefonu:</span>
                         <a href="tel:+48730958583" id="helplineModalPhoneLink" style="font-size: 1.35rem; font-weight: 900; color: #FFFFFF; text-decoration: none; letter-spacing: 0.5px; font-family: 'Montserrat', sans-serif;">+48 730 958 583</a>
                     </div>
-                    <button type="button" id="helplineCopyBtn" style="padding: 8px 14px; background: rgba(245, 197, 24, 0.15); border: 1px solid rgba(245, 197, 24, 0.5); color: #F5C518; border-radius: 10px; font-weight: 700; font-size: 0.82rem; cursor: pointer; transition: all 0.2s;" aria-label="Skopiuj numer telefonu">
+                    <button type="button" id="helplineCopyBtn" style="min-height: 44px; min-width: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 8px 14px; background: rgba(245, 197, 24, 0.15); border: 1px solid rgba(245, 197, 24, 0.5); color: #F5C518; border-radius: 10px; font-weight: 700; font-size: 0.82rem; cursor: pointer; transition: all 0.2s;" aria-label="Skopiuj numer telefonu">
                         <i class="fa-regular fa-copy"></i> Kopiuj
                     </button>
                 </div>

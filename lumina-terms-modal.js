@@ -182,7 +182,7 @@
                         <img src="lumina_icon.jpg" onerror="this.src='icon.png'" alt="LUMINA" style="width: 28px; height: 28px; border-radius: 50%;">
                         <span style="font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 1.1rem; color: #facc15;">LUMINA • Zasady & Bezpieczeństwo</span>
                     </div>
-                    <button type="button" onclick="window.closeLuminaLegalModal()" style="background: none; border: none; color: #94a3b8; font-size: 1.2rem; cursor: pointer; padding: 4px;" title="Zamknij"><i class="fa-solid fa-xmark"></i></button>
+                    <button type="button" onclick="window.closeLuminaLegalModal()" style="background: none; border: none; color: #94a3b8; font-size: 1.2rem; cursor: pointer; padding: 4px; min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; touch-action: manipulation;" title="Zamknij" aria-label="Zamknij"><i class="fa-solid fa-xmark"></i></button>
                 </div>
 
                 <div class="lumina-legal-tabs">
