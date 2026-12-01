@@ -24,6 +24,15 @@ window.ZEW_ORIONA_PROGRAM = {
   OPIS_GLOWNEJ: 'Filmy kanału Zew Oriona: Słowo Boże, nauczanie i rozważania',
   TYLKO_PLAYLISTA_GLOWNA: false,
 
+  // Film wprowadzający przed kanałem TV24 na stronie stacji (L0 01.12.2026).
+  FILM_WPROWADZAJACY: {
+    id: 'I8CuyeUaG2U',
+    url: 'https://youtu.be/I8CuyeUaG2U',
+    etykieta: 'Zanim włączysz TV24 · Wprowadzenie',
+    tytul: 'Zew Oriona — dlaczego taki tytuł kanału?',
+    opis: 'Krótka opowieść o tym, skąd wzięła się nazwa „Zew Oriona” i jakie przesłanie niesie ten kanał — zanim przejdziesz do transmisji 24/7.'
+  },
+
   // Playlisty kanału Zew Oriona (stan 01.12.2026).
   PASMA: {
     psalmy:      { list: 'PLzjiYRhzlQX_gws1SEiOnSGFXuUJDze1F', tytul: 'Psalmy — nauczanie', opis: 'Nauczanie z Księgi Psalmów', filmy: 24 },
