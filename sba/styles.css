@@ -49,7 +49,7 @@ html body header.top .top-actions #ccTopBarFavBtn { display: inline-grid !import
 .startup { display: grid; place-content: center; height: 100%; text-align: center; padding: 20px; }
 .feed { position: absolute; inset: 0; overflow-y: auto; overscroll-behavior: contain; scroll-snap-type: y mandatory; scrollbar-width: none; padding-block: 0; }
 .feed::-webkit-scrollbar { display: none; }
-.verse { min-height: var(--verse-space, 320px); width: 100%; display: grid; align-content: center; justify-items: center; padding: 24px 18px; scroll-snap-align: center; scroll-snap-stop: always; opacity: .42; filter: blur(3px); user-select: none; -webkit-touch-callout: none; }
+.verse { min-height: var(--verse-space, 320px); width: 100%; display: grid; align-content: center; justify-items: center; padding: 24px 18px; scroll-snap-align: center; scroll-snap-stop: always; opacity: 0; /* L0 01.12.2026: bez rozmytych wersetów nad i pod aktywnym (tapeta tła) */ user-select: none; -webkit-touch-callout: none; }
 .verse.active { opacity: 1; filter: none; }
 .verse .body { text-align: center; max-width: min(650px, 86vw); transform: scale(.94); will-change: transform; }
 .feed.is-ready .verse { transition: opacity .22s ease, filter .22s ease; }
