@@ -20,7 +20,8 @@ jobs:
         run: npm ci --ignore-scripts
       - name: Verify published CCN and LUMINA contracts
         run: npm run test:cc-regression
-      - name: Verify mobile contracts and Guardian
+      - name: Verify mobile contracts, CC ONE Guardian and Strażnik Kodu
         run: |
           node --test scripts/mobile-premium-regression.test.mjs
+          npm run test:cc-one
           node scripts/straznik-kodu-check.js

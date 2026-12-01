@@ -1,25 +1,25 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-28T16:12:28.448Z",
+  "generatedAt": "2026-12-01T17:48:01.415Z",
   "git": {
     "branch": "feat/cc-one-unified-ecosystem",
-    "headCommit": "c141706be5d0ec5b42f7e6c9759b30bce52331b8",
-    "headShort": "c141706b",
+    "headCommit": "cdbc6118849fb7ae041daf2087b6c7b7a7980bb3",
+    "headShort": "cdbc6118",
     "headTree": null,
-    "headSubject": "feat(pro,scholar): add WspieramTO User Panel (/wspieramto/panel), CCProManager.registerService & complete Stage 4 Scholar (SBLGNT/OSHB morphology, Theographic, Synopsis)"
+    "headSubject": "feat(cc-one): Etap 08 — gradual rollout on 104 priority pages + D1 cc-support-db remote migrations + full 4-viewport/2-device E2E"
   },
   "environment": "ISOLATED_PILOT_READ_ONLY",
   "counts": {
-    "totalFiles": 12020,
+    "totalFiles": 12043,
     "htmlFiles": 2250,
     "rootHtmlPages": 284,
     "appHtmlEntrypoints": 1461,
-    "codeFiles": 2610,
-    "sqlFiles": 15,
+    "codeFiles": 2629,
+    "sqlFiles": 17,
     "serviceWorkers": 6,
     "manifests": 13,
     "extCounts": {
-      ".json": 2862,
+      ".json": 2863,
       ".md": 378,
       ".py": 15,
       "(no-ext)": 21,
@@ -31,7 +31,7 @@
       ".yml": 6,
       ".txt": 66,
       ".html": 2250,
-      ".js": 851,
+      ".js": 862,
       ".png": 926,
       ".webp": 939,
       ".css": 230,
@@ -48,7 +48,7 @@
       ".xlsx": 2,
       ".svg": 69,
       ".lock": 1,
-      ".mjs": 1462,
+      ".mjs": 1470,
       ".ics": 2,
       ".jsonc": 3,
       ".lrc": 47,
@@ -56,7 +56,7 @@
       ".docx": 2,
       ".bak-reconcile-2026-11-02": 1,
       ".bak-reconcile-2026-11-09": 1,
-      ".sql": 15,
+      ".sql": 17,
       ".cjs": 124,
       ".yaml": 3,
       ".jpeg": 10,
@@ -71,6 +71,7 @@
       ".ico": 2,
       ".tsx": 106,
       ".ts": 54,
+      ".log": 1,
       ".bak-a007-20261102c": 5,
       ".bak-20261113": 1,
       ".bak-a007-20261104": 1,
@@ -123,11 +124,11 @@
     "measuredCoveragePct": 31.3,
     "strictMatrixCoveragePct": 28.6,
     "confirmedDuplicatesCount": 33,
-    "scriptsWithVersionDriftCount": 28,
-    "localStorageKeysCount": 326,
+    "scriptsWithVersionDriftCount": 19,
+    "localStorageKeysCount": 329,
     "sessionStorageKeysCount": 28,
-    "workerRoutesCount": 45,
-    "apiEndpointsCalledCount": 173
+    "workerRoutesCount": 49,
+    "apiEndpointsCalledCount": 179
   },
   "mandatoryColumns": [
     {
@@ -601,26 +602,6 @@
   ],
   "versionDrifts": [
     {
-      "script": "js/cc-mobile-edge.js",
-      "consumerCount": 233,
-      "versionCount": 13,
-      "versions": {
-        "v=20261030_edge10": 20,
-        "v=20261110_edge12": 130,
-        "v=20261029_edge5": 4,
-        "v=20261030_1": 4,
-        "v=20261105_i18n2": 9,
-        "v=20261030_edge11": 2,
-        "v=20261107_mod20": 1,
-        "v=20261029_standard1": 33,
-        "v=20261023_heart1": 3,
-        "v=20261029_edge4": 22,
-        "v=20261119_gold3": 1,
-        "v=20261029_edge_lumina": 3,
-        "v=20261104_journal1": 1
-      }
-    },
-    {
       "script": "js/cc-global-auth.js",
       "consumerCount": 748,
       "versionCount": 8,
@@ -633,21 +614,6 @@
         "v=20261011_auth_v3": 17,
         "v=20261013_auth_notifsafe1": 6,
         "v=20261011_auth": 2
-      }
-    },
-    {
-      "script": "components/cc-omni-search.js",
-      "consumerCount": 227,
-      "versionCount": 8,
-      "versions": {
-        "v=20261030_feat11": 128,
-        "v=20261026_1": 2,
-        "v=20261105_help3": 80,
-        "(none)": 11,
-        "v=20261122_w20": 3,
-        "v=20261125_ag4": 1,
-        "v=20261128_1": 1,
-        "v=20261126_1": 1
       }
     },
     {
@@ -676,31 +642,6 @@
         "v=20261119_info2": 3,
         "v=20261122_lazy1": 1,
         "v=20261121_toolbar_safe": 1
-      }
-    },
-    {
-      "script": "components/cc-wspieramto-modal.js",
-      "consumerCount": 123,
-      "versionCount": 6,
-      "versions": {
-        "v=20261124_funnel1": 9,
-        "v=20261121_1": 102,
-        "v=20261125_attr1": 4,
-        "v=20261127_wt4": 1,
-        "(none)": 5,
-        "v=20261122_1": 2
-      }
-    },
-    {
-      "script": "js/cc-favorites.js",
-      "consumerCount": 193,
-      "versionCount": 5,
-      "versions": {
-        "v=20261114_favz1": 125,
-        "v=20261015_topbar1": 56,
-        "(none)": 7,
-        "v=20261120_fav4": 3,
-        "v=20261119_fav2": 2
       }
     },
     {
@@ -767,24 +708,6 @@
       }
     },
     {
-      "script": "js/cc-analytics.js",
-      "consumerCount": 1978,
-      "versionCount": 2,
-      "versions": {
-        "v=20261026_1": 1998,
-        "v=20261122_3": 3
-      }
-    },
-    {
-      "script": "js/cc-course-theme.js",
-      "consumerCount": 254,
-      "versionCount": 2,
-      "versions": {
-        "v=20261008_desktop_icons_v3": 252,
-        "v=20261011_onas_v1": 2
-      }
-    },
-    {
       "script": "components/cc-global-chat-button.js",
       "consumerCount": 140,
       "versionCount": 2,
@@ -794,39 +717,12 @@
       }
     },
     {
-      "script": "js/lumina-theme-manager.js",
-      "consumerCount": 24,
-      "versionCount": 2,
-      "versions": {
-        "v=20261007_guardian2": 23,
-        "v=20261003_wallpaper_v4": 1
-      }
-    },
-    {
-      "script": "js/lumina-comments-engine.js",
-      "consumerCount": 23,
-      "versionCount": 2,
-      "versions": {
-        "v=20261007_guardian2": 22,
-        "v=20260919_v26": 1
-      }
-    },
-    {
       "script": "lumina-db.js",
       "consumerCount": 21,
       "versionCount": 2,
       "versions": {
         "v=20261013_notifsafe1": 20,
         "v=4.1.0_20260830": 1
-      }
-    },
-    {
-      "script": "js/lumina-support-project.js",
-      "consumerCount": 19,
-      "versionCount": 2,
-      "versions": {
-        "v=20260921_support_project_v3": 18,
-        "(none)": 1
       }
     },
     {

@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-11-28T16:12:28.448Z",
+  "generatedAt": "2026-12-01T17:48:01.415Z",
   "git": {
     "branch": "feat/cc-one-unified-ecosystem",
-    "headCommit": "c141706be5d0ec5b42f7e6c9759b30bce52331b8",
-    "headShort": "c141706b",
+    "headCommit": "cdbc6118849fb7ae041daf2087b6c7b7a7980bb3",
+    "headShort": "cdbc6118",
     "headTree": null,
-    "headSubject": "feat(pro,scholar): add WspieramTO User Panel (/wspieramto/panel), CCProManager.registerService & complete Stage 4 Scholar (SBLGNT/OSHB morphology, Theographic, Synopsis)"
+    "headSubject": "feat(cc-one): Etap 08 — gradual rollout on 104 priority pages + D1 cc-support-db remote migrations + full 4-viewport/2-device E2E"
   },
   "counts": {
-    "totalFiles": 12020,
+    "totalFiles": 12043,
     "htmlFiles": 2250,
     "rootHtmlPages": 284,
     "appHtmlEntrypoints": 1461,
-    "codeFiles": 2610,
-    "sqlFiles": 15,
+    "codeFiles": 2629,
+    "sqlFiles": 17,
     "serviceWorkers": 6,
     "manifests": 13,
     "extCounts": {
-      ".json": 2862,
+      ".json": 2863,
       ".md": 378,
       ".py": 15,
       "(no-ext)": 21,
@@ -29,7 +29,7 @@
       ".yml": 6,
       ".txt": 66,
       ".html": 2250,
-      ".js": 851,
+      ".js": 862,
       ".png": 926,
       ".webp": 939,
       ".css": 230,
@@ -46,7 +46,7 @@
       ".xlsx": 2,
       ".svg": 69,
       ".lock": 1,
-      ".mjs": 1462,
+      ".mjs": 1470,
       ".ics": 2,
       ".jsonc": 3,
       ".lrc": 47,
@@ -54,7 +54,7 @@
       ".docx": 2,
       ".bak-reconcile-2026-11-02": 1,
       ".bak-reconcile-2026-11-09": 1,
-      ".sql": 15,
+      ".sql": 17,
       ".cjs": 124,
       ".yaml": 3,
       ".jpeg": 10,
@@ -69,6 +69,7 @@
       ".ico": 2,
       ".tsx": 106,
       ".ts": 54,
+      ".log": 1,
       ".bak-a007-20261102c": 5,
       ".bak-20261113": 1,
       ".bak-a007-20261104": 1,
@@ -133,6 +134,10 @@
       },
       {
         "name": "cc-newsletter",
+        "type": "dir"
+      },
+      {
+        "name": "cc-one",
         "type": "dir"
       },
       {
@@ -364,6 +369,10 @@
         "type": "dir"
       },
       {
+        "name": "cc-one",
+        "type": "dir"
+      },
+      {
         "name": "moj-kosciol",
         "type": "dir"
       },
@@ -521,6 +530,22 @@
       ]
     },
     {
+      "file": "migrations/cc-one/0001_pro_entitlements.sql",
+      "tables": [
+        "cc_support_preferences",
+        "cc_verified_support",
+        "cc_pro_trials",
+        "cc_pro_audit_log"
+      ]
+    },
+    {
+      "file": "migrations/cc-one/0002_ai_conversations.sql",
+      "tables": [
+        "ai_conversations",
+        "ai_messages"
+      ]
+    },
+    {
       "file": "migrations/moj-kosciol/0001_init.sql",
       "tables": [
         "mk_licenses",
@@ -605,8 +630,12 @@
     "/api/biblijne-uwielbienie/patron/declare",
     "/api/bu/v1/",
     "/api/calendar",
+    "/api/cc-one/knowledge-graph",
+    "/api/cc-one/registry",
     "/api/cc-support/",
     "/api/cc-support/consent",
+    "/api/cc-support/entitlement",
+    "/api/cc-support/entitlement/start-trial",
     "/api/cc-support/session",
     "/api/cc-support/thanks",
     "/api/direction/ai-direct",
@@ -755,6 +784,15 @@
       ]
     },
     {
+      "endpoint": "/api/ai-dla-jezusa/v1/chat",
+      "callerCount": 3,
+      "callers": [
+        "ai/app.js",
+        "js/cc-ai-everywhere.js",
+        "services/ai-dla-jezusa/api-v1.js"
+      ]
+    },
+    {
       "endpoint": "/api/ai-dla-jezusa/v1/plugins",
       "callerCount": 3,
       "callers": [
@@ -809,12 +847,48 @@
       ]
     },
     {
+      "endpoint": "/api/ai-dla-jezusa/v1/conversations",
+      "callerCount": 3,
+      "callers": [
+        "js/cc-ai-everywhere.js",
+        "services/ai-dla-jezusa/api-v1.js",
+        "services/ai-dla-jezusa/conversation-sync-service.js"
+      ]
+    },
+    {
       "endpoint": "/api/assistant/idea",
       "callerCount": 3,
       "callers": [
         "_worker.js",
         "js/cc-assistant.js",
         "tests/cc-assistant-e2e.test.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/cc-one/registry",
+      "callerCount": 3,
+      "callers": [
+        "_worker.js",
+        "js/cc-core.js",
+        "scripts/cc-one-pilot-e2e.mjs"
+      ]
+    },
+    {
+      "endpoint": "/api/cc-support/entitlement",
+      "callerCount": 3,
+      "callers": [
+        "_worker.js",
+        "js/cc-pro-manager.js",
+        "services/cc-one/identity-pro-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/cc-support/entitlement/start-trial",
+      "callerCount": 3,
+      "callers": [
+        "_worker.js",
+        "js/cc-pro-manager.js",
+        "services/cc-one/identity-pro-service.js"
       ]
     },
     {
@@ -886,14 +960,6 @@
       "callers": [
         "40DM/community.js",
         "_worker.js"
-      ]
-    },
-    {
-      "endpoint": "/api/ai-dla-jezusa/v1/chat",
-      "callerCount": 2,
-      "callers": [
-        "ai/app.js",
-        "services/ai-dla-jezusa/api-v1.js"
       ]
     },
     {
@@ -1073,6 +1139,14 @@
       ]
     },
     {
+      "endpoint": "/api/auth/me",
+      "callerCount": 2,
+      "callers": [
+        "_worker.js",
+        "js/cc-identity-core.js"
+      ]
+    },
+    {
       "endpoint": "/api/admin/agents-map",
       "callerCount": 2,
       "callers": [
@@ -1110,6 +1184,14 @@
       "callers": [
         "kazania/kazania.js",
         "services/kazania/kazania-service.js"
+      ]
+    },
+    {
+      "endpoint": "/api/cc-one/knowledge-graph",
+      "callerCount": 2,
+      "callers": [
+        "_worker.js",
+        "scripts/cc-one-pilot-e2e.mjs"
       ]
     },
     {
@@ -1399,6 +1481,13 @@
       "callerCount": 1,
       "callers": [
         "server.js"
+      ]
+    },
+    {
+      "endpoint": "/api/ai-dla-jezusa/v1/conversations/",
+      "callerCount": 1,
+      "callers": [
+        "services/ai-dla-jezusa/api-v1.js"
       ]
     },
     {
@@ -1934,13 +2023,6 @@
       ]
     },
     {
-      "endpoint": "/api/auth/me",
-      "callerCount": 1,
-      "callers": [
-        "_worker.js"
-      ]
-    },
-    {
       "endpoint": "/api/live/news",
       "callerCount": 1,
       "callers": [
@@ -2035,7 +2117,7 @@
     },
     {
       "key": "lumina_current_user",
-      "fileCount": 33,
+      "fileCount": 34,
       "files": [
         "assets/biznes-index-BlRpQTJh.js",
         "assets/kultura-index-0GR2_Agh.js",
@@ -2077,7 +2159,7 @@
     },
     {
       "key": "lumina_my_profile",
-      "fileCount": 21,
+      "fileCount": 22,
       "files": [
         "assets/biznes-index-BlRpQTJh.js",
         "assets/kultura-index-0GR2_Agh.js",
@@ -3666,6 +3748,14 @@
       ]
     },
     {
+      "key": "ai_owner_session_v1",
+      "fileCount": 2,
+      "files": [
+        "test/cc-one/app.js",
+        "wspieramto/panel/panel.js"
+      ]
+    },
+    {
       "key": "urgentPrayerCount",
       "fileCount": 2,
       "files": [
@@ -4476,10 +4566,24 @@
       ]
     },
     {
-      "key": "ai_owner_session_v1",
+      "key": "ai_dla_jezusa_is_patron_v1",
       "fileCount": 1,
       "files": [
-        "wspieramto/panel/panel.js"
+        "test/cc-one/app.js"
+      ]
+    },
+    {
+      "key": "cc_pro_entitlement_v1",
+      "fileCount": 1,
+      "files": [
+        "test/cc-one/app.js"
+      ]
+    },
+    {
+      "key": "lumina_chat_private_demo",
+      "fileCount": 1,
+      "files": [
+        "test/cc-one/app.js"
       ]
     },
     {
@@ -5378,22 +5482,15 @@
           "audioteka.html"
         ],
         "versionVariants": {
-          "v=20261030_feat11": 128,
-          "v=20261026_1": 2,
-          "v=20261105_help3": 80,
-          "(none)": 11,
-          "v=20261122_w20": 3,
-          "v=20261125_ag4": 1,
-          "v=20261128_1": 1,
-          "v=20261126_1": 1
+          "v=20261128_1": 227
         }
       },
       {
         "path": "js/lumina-search.js",
         "exists": true,
         "type": "file",
-        "bytes": 28557,
-        "lines": 603,
+        "bytes": 30290,
+        "lines": 632,
         "windowExports": [
           "openCommunityProfile",
           "scrollToSection",
@@ -5435,7 +5532,7 @@
         "path": "szukaj/index.html",
         "exists": true,
         "type": "file",
-        "bytes": 76066,
+        "bytes": 76080,
         "lines": 2049,
         "windowExports": [],
         "htmlConsumerCount": 0,
@@ -5446,7 +5543,7 @@
         "path": "wyszukiwarka/index.html",
         "exists": true,
         "type": "file",
-        "bytes": 17510,
+        "bytes": 17509,
         "lines": 427,
         "windowExports": [],
         "htmlConsumerCount": 0,
@@ -5481,8 +5578,8 @@
         "path": "js/cc-chat-integration.js",
         "exists": true,
         "type": "file",
-        "bytes": 20266,
-        "lines": 349,
+        "bytes": 21572,
+        "lines": 375,
         "windowExports": [
           "CCChatRadio",
           "CCChatRadioReady",
@@ -5701,13 +5798,14 @@
         "path": "services/ai-dla-jezusa",
         "exists": true,
         "type": "dir",
-        "fileCount": 19,
+        "fileCount": 20,
         "files": [
           "services/ai-dla-jezusa/api-v1.js",
           "services/ai-dla-jezusa/canva-adapter.js",
           "services/ai-dla-jezusa/canva-oauth.js",
           "services/ai-dla-jezusa/cc-domain-tools.js",
           "services/ai-dla-jezusa/chat-service.js",
+          "services/ai-dla-jezusa/conversation-sync-service.js",
           "services/ai-dla-jezusa/cost-guard.js",
           "services/ai-dla-jezusa/ecosystem-media.js",
           "services/ai-dla-jezusa/feedback-service.js",
@@ -5822,21 +5920,23 @@
         "path": "js/cc-pro-manager.js",
         "exists": true,
         "type": "file",
-        "bytes": 20094,
-        "lines": 598,
+        "bytes": 29287,
+        "lines": 845,
         "windowExports": [
           "openWspieramToModal"
         ],
-        "htmlConsumerCount": 5,
+        "htmlConsumerCount": 6,
         "htmlConsumersSample": [
           "moje-centrum.html",
           "test/ai/index.html",
+          "test/cc-one/index.html",
           "wspieramto.html",
           "wspieramto/index.html",
           "wspieramto/panel/index.html"
         ],
         "versionVariants": {
-          "(none)": 5
+          "(none)": 5,
+          "v=20261128_ccone5": 1
         }
       },
       {
@@ -5869,19 +5969,14 @@
           "player.html"
         ],
         "versionVariants": {
-          "v=20261124_funnel1": 9,
-          "v=20261121_1": 102,
-          "v=20261125_attr1": 4,
-          "v=20261127_wt4": 1,
-          "(none)": 5,
-          "v=20261122_1": 2
+          "v=20261127_wt4": 123
         }
       },
       {
         "path": "wspieramto/panel/index.html",
         "exists": true,
         "type": "file",
-        "bytes": 23722,
+        "bytes": 23713,
         "lines": 405,
         "windowExports": [],
         "htmlConsumerCount": 0,
@@ -5892,7 +5987,7 @@
         "path": "wspieraj.html",
         "exists": true,
         "type": "file",
-        "bytes": 41418,
+        "bytes": 41420,
         "lines": 413,
         "windowExports": [],
         "htmlConsumerCount": 0,
@@ -6016,8 +6111,8 @@
         "path": "player.html",
         "exists": true,
         "type": "file",
-        "bytes": 173844,
-        "lines": 2276,
+        "bytes": 173941,
+        "lines": 2278,
         "windowExports": [],
         "htmlConsumerCount": 0,
         "htmlConsumersSample": [],
@@ -6124,19 +6219,7 @@
           "Global/articles/es/existio-jesus-realmente-evidencia-historica/index.html"
         ],
         "versionVariants": {
-          "v=20261030_edge10": 20,
-          "v=20261110_edge12": 130,
-          "v=20261029_edge5": 4,
-          "v=20261030_1": 4,
-          "v=20261105_i18n2": 9,
-          "v=20261030_edge11": 2,
-          "v=20261107_mod20": 1,
-          "v=20261029_standard1": 33,
-          "v=20261023_heart1": 3,
-          "v=20261029_edge4": 22,
-          "v=20261119_gold3": 1,
-          "v=20261029_edge_lumina": 3,
-          "v=20261104_journal1": 1
+          "v=20261119_gold3": 233
         }
       },
       {
@@ -6380,11 +6463,7 @@
           "badz-blisko/index.html"
         ],
         "versionVariants": {
-          "v=20261114_favz1": 125,
-          "v=20261015_topbar1": 56,
-          "(none)": 7,
-          "v=20261120_fav4": 3,
-          "v=20261119_fav2": 2
+          "v=20261120_fav4": 193
         }
       },
       {
@@ -6416,8 +6495,7 @@
           "lumina.jolawojcik.html"
         ],
         "versionVariants": {
-          "v=20261007_guardian2": 23,
-          "v=20261003_wallpaper_v4": 1
+          "v=20261007_guardian2": 24
         }
       },
       {
@@ -6483,8 +6561,8 @@
         "path": "mojabiblia.html",
         "exists": true,
         "type": "file",
-        "bytes": 105137,
-        "lines": 3261,
+        "bytes": 105234,
+        "lines": 3263,
         "windowExports": [],
         "htmlConsumerCount": 0,
         "htmlConsumersSample": [],
@@ -6558,10 +6636,9 @@
     {
       "script": "js/cc-analytics.js",
       "consumerCount": 1978,
-      "versionCount": 2,
+      "versionCount": 1,
       "versions": {
-        "v=20261026_1": 1998,
-        "v=20261122_3": 3
+        "v=20261026_1": 2001
       }
     },
     {
@@ -6638,45 +6715,25 @@
     {
       "script": "js/cc-course-theme.js",
       "consumerCount": 254,
-      "versionCount": 2,
+      "versionCount": 1,
       "versions": {
-        "v=20261008_desktop_icons_v3": 252,
-        "v=20261011_onas_v1": 2
+        "v=20261008_desktop_icons_v3": 254
       }
     },
     {
       "script": "js/cc-mobile-edge.js",
       "consumerCount": 233,
-      "versionCount": 13,
+      "versionCount": 1,
       "versions": {
-        "v=20261030_edge10": 20,
-        "v=20261110_edge12": 130,
-        "v=20261029_edge5": 4,
-        "v=20261030_1": 4,
-        "v=20261105_i18n2": 9,
-        "v=20261030_edge11": 2,
-        "v=20261107_mod20": 1,
-        "v=20261029_standard1": 33,
-        "v=20261023_heart1": 3,
-        "v=20261029_edge4": 22,
-        "v=20261119_gold3": 1,
-        "v=20261029_edge_lumina": 3,
-        "v=20261104_journal1": 1
+        "v=20261119_gold3": 233
       }
     },
     {
       "script": "components/cc-omni-search.js",
       "consumerCount": 227,
-      "versionCount": 8,
+      "versionCount": 1,
       "versions": {
-        "v=20261030_feat11": 128,
-        "v=20261026_1": 2,
-        "v=20261105_help3": 80,
-        "(none)": 11,
-        "v=20261122_w20": 3,
-        "v=20261125_ag4": 1,
-        "v=20261128_1": 1,
-        "v=20261126_1": 1
+        "v=20261128_1": 227
       }
     },
     {
@@ -6697,13 +6754,9 @@
     {
       "script": "js/cc-favorites.js",
       "consumerCount": 193,
-      "versionCount": 5,
+      "versionCount": 1,
       "versions": {
-        "v=20261114_favz1": 125,
-        "v=20261015_topbar1": 56,
-        "(none)": 7,
-        "v=20261120_fav4": 3,
-        "v=20261119_fav2": 2
+        "v=20261120_fav4": 193
       }
     },
     {
@@ -6726,14 +6779,9 @@
     {
       "script": "components/cc-wspieramto-modal.js",
       "consumerCount": 123,
-      "versionCount": 6,
+      "versionCount": 1,
       "versions": {
-        "v=20261124_funnel1": 9,
-        "v=20261121_1": 102,
-        "v=20261125_attr1": 4,
-        "v=20261127_wt4": 1,
-        "(none)": 5,
-        "v=20261122_1": 2
+        "v=20261127_wt4": 123
       }
     },
     {
@@ -6742,6 +6790,14 @@
       "versionCount": 1,
       "versions": {
         "v=20260927_seq1": 112
+      }
+    },
+    {
+      "script": "js/cc-core.js",
+      "consumerCount": 107,
+      "versionCount": 1,
+      "versions": {
+        "v=20261128_ccone1": 107
       }
     },
     {
@@ -6795,19 +6851,17 @@
     {
       "script": "js/lumina-theme-manager.js",
       "consumerCount": 24,
-      "versionCount": 2,
+      "versionCount": 1,
       "versions": {
-        "v=20261007_guardian2": 23,
-        "v=20261003_wallpaper_v4": 1
+        "v=20261007_guardian2": 24
       }
     },
     {
       "script": "js/lumina-comments-engine.js",
       "consumerCount": 23,
-      "versionCount": 2,
+      "versionCount": 1,
       "versions": {
-        "v=20261007_guardian2": 22,
-        "v=20260919_v26": 1
+        "v=20261007_guardian2": 23
       }
     },
     {
@@ -6846,10 +6900,9 @@
     {
       "script": "js/lumina-support-project.js",
       "consumerCount": 19,
-      "versionCount": 2,
+      "versionCount": 1,
       "versions": {
-        "v=20260921_support_project_v3": 18,
-        "(none)": 1
+        "v=20260921_support_project_v3": 19
       }
     },
     {
@@ -7102,14 +7155,6 @@
         "v=4.1.1_20260909": 6,
         "v=4.0.0": 1,
         "v=4.1.0_20260830": 1
-      }
-    },
-    {
-      "script": "sba/sba-context-bridge.js",
-      "consumerCount": 7,
-      "versionCount": 1,
-      "versions": {
-        "v=1": 7
       }
     }
   ],
