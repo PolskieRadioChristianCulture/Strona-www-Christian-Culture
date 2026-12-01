@@ -752,6 +752,14 @@
     }
     @media(max-width:760px){.ll-topbar-inner{gap:8px}.ll-brand{min-width:0;gap:8px;font-size:11px}.ll-brand img{width:32px;height:32px;flex-shrink:0}.ll-status-pill{display:none}.ll-nav-links{gap:0}.ll-nav-links>a:not([href="/wspieraj"]){display:none}.ll-nav-link{padding:10px 8px;white-space:nowrap}.ll-topbar-inner>div{flex-shrink:0}}
   </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y4EFTVBPE3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config','G-Y4EFTVBPE3',(function(){try{var s=location.search,k='cc_team';if(/[?&]cc_team=1/.test(s))localStorage.setItem(k,'1');if(/[?&]cc_team=0/.test(s))localStorage.removeItem(k);if(localStorage.getItem(k)==='1'||/[?&]in_mcr=1/.test(s)||window.obsstudio)return{traffic_type:'internal'}}catch(e){}return{}})());
+</script><script src="/js/cc-analytics.js?v=20261026_1" defer></script>
 </head>
 <body>
   <!-- ══════════ STICKY TOPBAR ══════════ -->
@@ -1187,6 +1195,9 @@
         const data = await res.json().catch(() => ({}));
 
         if (res.ok) {
+          if (typeof window.ccTrack === 'function') {
+            window.ccTrack('newsletter_signup_submit', { topics_count: checkedTopics.length, locale: 'pl', content_type: 'newsletter' });
+          }
           feedback.innerHTML = '<i class="fa-solid fa-circle-check"></i> <b>Sprawdź skrzynkę e-mail.</b> Potwierdź zapis otrzymanym linkiem (Double Opt-In). Do tego momentu zapis nie jest aktywny.';
           feedback.classList.add('success');
           form.reset();
@@ -1263,7 +1274,7 @@
           controls.disabled=false;unsub.disabled=false;
         }).catch(()=>{info.textContent='Link jest nieprawidłowy, wygasł lub nie można go teraz sprawdzić.';});
         form.addEventListener('submit',async e=>{e.preventDefault();if(save.disabled||controls.disabled)return;const topics=[...list.querySelectorAll('input:checked')].map(i=>i.value);if(!topics.length){show('error','Wybierz temat albo skorzystaj z przycisku wypisu.');return;}save.disabled=true;try{const res=await fetch('/api/newsletter/preferences',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({token,topics})});const data=await res.json();if(!res.ok||data.ok===false)throw Error('Save failed');show('success','Zapisano wybrane zainteresowania.');}catch{show('error','Nie udało się zapisać zmian. Wybrane tematy pozostają w formularzu.');}finally{save.disabled=false;}});
-        unsub.addEventListener('click',async()=>{if(unsub.disabled)return;unsub.disabled=true;try{const res=await fetch('/api/newsletter/unsubscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({token})});const data=await res.json();if(!res.ok||data.ok===false)throw Error('Unsubscribe failed');controls.disabled=true;show('success','Subskrypcja została zakończona.');}catch{unsub.disabled=false;show('error','Nie udało się zakończyć subskrypcji. Spróbuj ponownie.');}});
+        unsub.addEventListener('click',async()=>{if(unsub.disabled)return;unsub.disabled=true;try{const res=await fetch('/api/newsletter/unsubscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({token})});const data=await res.json();if(!res.ok||data.ok===false)throw Error('Unsubscribe failed');if(typeof window.ccTrack==='function'){window.ccTrack('newsletter_unsubscribed',{locale:'pl',content_type:'newsletter'});}controls.disabled=true;show('success','Subskrypcja została zakończona.');}catch{unsub.disabled=false;show('error','Nie udało się zakończyć subskrypcji. Spróbuj ponownie.');}});
         return;
       }
 
@@ -1291,6 +1302,9 @@
               });
               const out = await res.json().catch(() => ({}));
               if (res.ok && out.status === 'active') {
+                if (typeof window.ccTrack === 'function') {
+                  window.ccTrack('newsletter_confirmed', { locale: 'pl', content_type: 'newsletter' });
+                }
                 detailsEl.innerHTML = '<i class="fa-solid fa-circle-check" style="color:#22c55e;"></i> <b>Dziękujemy!</b> Twoja subskrypcja została aktywowana. Od teraz będziesz otrzymywać wybrane treści.';
                 actionBtn.style.display = 'none';
                 loadPublicCommunityCounter();
@@ -1317,6 +1331,9 @@
             });
             const out = await res.json().catch(() => ({}));
             if (res.ok) {
+              if (typeof window.ccTrack === 'function') {
+                window.ccTrack('newsletter_unsubscribed', { locale: 'pl', content_type: 'newsletter' });
+              }
               unsubFeedback.innerHTML = '<i class="fa-solid fa-circle-check"></i> Twoja subskrypcja została natychmiast zakończona. Nie wyślemy więcej wiadomości.';
               unsubFeedback.className = 'll-status-feedback success';
               unsubBtn.style.display = 'none';

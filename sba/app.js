@@ -70,10 +70,15 @@ let playerError = '';
 let returningFocus;
 const trackedVerses = new Set();
 
+// CC Analytics 360° P0-0 (RODO art. 9): bez profilu czytanych/ulubionych wersetów w GA4.
+const SBA_PRIVATE_ANALYTICS_KEYS = ['verse_key', 'book', 'chapter', 'verse', 'verse_ref', 'verse_text'];
+
 function trackEvent(eventName, params = {}) {
   try {
     if (typeof window.ccTrack === 'function') {
-      window.ccTrack(eventName, { app: 'scrolluj_biblie', ...params });
+      const safe = { ...params };
+      for (const k of SBA_PRIVATE_ANALYTICS_KEYS) delete safe[k];
+      window.ccTrack(eventName, { app: 'scrolluj_biblie', ...safe });
     }
   } catch {
     /* keep reader resilient if analytics is blocked */

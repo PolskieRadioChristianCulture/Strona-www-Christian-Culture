@@ -71,7 +71,10 @@ function runAnalytics(pathname, extra = {}) {
 test('cc-analytics: lekcja, radio (raz na źródło), wsparcie, kontakt', () => {
   const { events, click, HTMLAudioElement } = runAnalytics('/akademia/kurscodzienny/dzien-07');
   assert.deepEqual(events[0].name, 'lesson_view');
-  assert.deepEqual({ ...events[0].params, transport_type: undefined }, { course: 'kurscodzienny', lesson: 'dzien-07', transport_type: undefined });
+  assert.deepEqual(
+    { ...events[0].params, transport_type: undefined },
+    { course: 'kurscodzienny', lesson: 'dzien-07', service_group: 'akademia', ui_lang: 'pl', transport_type: undefined }
+  );
 
   const radio = new HTMLAudioElement();
   radio.src = 'https://stream.zeno.fm/abc123';
@@ -108,7 +111,7 @@ test('cc-analytics: wyszukiwarka wysyła search po pauzie, bez powtórek i bez d
   ctx.document.getElementById = (id) => (id === 'ccOmniInput' ? input : null);
   const type = (v) => { input.value = v; listeners.input.forEach((fn) => fn({ target: input })); };
   const enter = () => listeners.keydown.forEach((fn) => fn({ key: 'Enter', target: input }));
-  const searches = () => events.filter((e) => e.name === 'search').map((e) => e.params.search_term);
+  const searches = () => events.filter((e) => e.name === 'search').map((e) => e.params.query_length);
 
   type('j'); type('je'); type('jezus');
   assert.equal(searches().length, 0, 'nic przed końcem pauzy');
@@ -118,7 +121,8 @@ test('cc-analytics: wyszukiwarka wysyła search po pauzie, bez powtórek i bez d
   type('jan@example.com'); pending();
   type('tel 600 123 456'); pending();
   type('Apokalipsa'); enter();
-  assert.deepEqual(searches(), ['jezus', 'Apokalipsa']);
+  assert.deepEqual(searches(), ['4-10', '4-10']);
+  assert.ok(events.every((e) => !('search_term' in e.params)), 'search_term nie trafia do GA4');
 
   const a = { href: 'https://polskieradio.cc/player?q=x' };
   listeners.click.forEach((fn) => fn({ target: { closest: (s) => (s === '#ccOmniBody a' ? a : null) } }));

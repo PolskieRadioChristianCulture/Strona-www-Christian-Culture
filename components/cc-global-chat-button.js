@@ -5274,6 +5274,7 @@
         if (id && !String(id).startsWith('local_')) {
           pending._status = 'sent';
           pending._realId = id;
+          if (typeof window.ccTrack === 'function') window.ccTrack('mess_message_sent', { room_type: 'public', content_type: 'lumi_mess' });
         } else {
           pending._status = 'failed';
         }
@@ -5540,7 +5541,10 @@
             senderAvatar: user.avatar,
             senderBadge: user.badge,
             recipientId: partnerId
-          })).then(() => scrollToBottom()).catch(err => console.warn('Direct chat send error:', err));
+          })).then(() => {
+            if (typeof window.ccTrack === 'function') window.ccTrack('mess_message_sent', { room_type: 'direct', content_type: 'lumi_mess' });
+            scrollToBottom();
+          }).catch(err => console.warn('Direct chat send error:', err));
         }
       }
     }

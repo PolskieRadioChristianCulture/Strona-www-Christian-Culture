@@ -9589,7 +9589,7 @@ ${isStandalonePage ? '' : `
       if (currentQuery !== query) return;
       lastLoggedGapQuery = clean;
       if (typeof window.ccTrack === 'function') {
-        window.ccTrack('search_gap', { search_term: clean.slice(0, 80) });
+        window.ccTrack('search_gap', { query_length: clean.length <= 10 ? '4-10' : (clean.length <= 30 ? '11-30' : '31+') });
       }
       try {
         const gaps = JSON.parse(localStorage.getItem('cc_search_gaps') || '[]');
