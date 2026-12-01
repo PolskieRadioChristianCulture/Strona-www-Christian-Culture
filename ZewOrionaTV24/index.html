@@ -9,7 +9,7 @@
   gtag('js', new Date());
 
   gtag('config','G-Y4EFTVBPE3',(function(){try{var s=location.search,k='cc_team';if(/[?&]cc_team=1/.test(s))localStorage.setItem(k,'1');if(/[?&]cc_team=0/.test(s))localStorage.removeItem(k);if(localStorage.getItem(k)==='1'||/[?&]in_mcr=1/.test(s)||window.obsstudio)return{traffic_type:'internal'}}catch(e){}return{}})());
-</script>
+</script><script src="/js/cc-analytics.js?v=20261026_1" defer></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="index,follow,max-image-preview:large">
@@ -33,7 +33,6 @@
 <link rel="preconnect" href="https://www.youtube-nocookie.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800;900&family=Manrope:wght@400;500;700;800&display=swap">
 <link rel="stylesheet" href="/css/cc-mobile-edge.css?v=20261113_edge13">
-<script src="/js/cc-analytics.js?v=20261026_1" defer></script>
 <script src="/js/cc-global-auth.js?v=20261116_a007_auth" defer></script>
 <script src="/js/cc-mobile-edge.js?v=20261110_edge12" defer></script>
 <script src="/js/cc-edge-plus.js?v=20261110_edgep2" defer></script>
@@ -94,14 +93,27 @@ h1,h2,h3{font-family:var(--f-display);font-weight:800;letter-spacing:.01em;text-
 @media (max-width:900px){.nav a:not(.cta),.nav button{display:none}.brand .sep,.brand .cc{display:none}}
 @media (max-width:420px){.brand .nm{font-size:14px}.nav .cta{padding:0 12px;font-size:13px}}
 
-/* ── Stacja: wizytówka + telewizor w jednej obudowie ── */
-.station{padding-top:clamp(16px,3vw,32px)}
-.station-card{position:relative;border-radius:30px;padding:clamp(6px,1vw,12px);background:linear-gradient(160deg,rgba(242,193,78,.55),rgba(61,139,255,.25) 40%,rgba(242,193,78,.4));box-shadow:0 40px 120px -40px rgba(61,139,255,.55),0 0 0 1px rgba(255,255,255,.04)}
-.station-in{border-radius:24px;overflow:hidden;background:var(--bg)}
-.banner{position:relative;aspect-ratio:16/9;background:#020614}
-.banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.banner .chip{position:absolute;left:clamp(10px,2vw,22px);top:clamp(10px,2vw,22px);display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 10px;border-radius:99px;background:rgba(3,8,23,.55);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);font-weight:800;font-size:13px;color:#fff;max-width:calc(100% - 140px);min-height:32px}
-.banner .chip b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;color:var(--gold2)}
+/* ── HERO na pełny ekran (L0 01.12: bez ramki) ── */
+.hero{position:relative;height:calc(100vh - 68px);height:calc(100svh - 68px - env(safe-area-inset-top,0px));min-height:320px;overflow:hidden;background:#020614;isolation:isolate}
+.hero .blur{position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(28px) brightness(.55) saturate(1.2);z-index:-2}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;display:block;z-index:-1}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:22%;background:linear-gradient(180deg,transparent,var(--bg));pointer-events:none}
+#sparkle{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:screen}
+.hero .chip{position:absolute;z-index:2;left:max(16px,env(safe-area-inset-left,0px));top:clamp(14px,2.4vw,28px);display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 10px;border-radius:99px;background:rgba(3,8,23,.55);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);font-weight:800;font-size:13px;color:#fff;max-width:calc(100% - 140px);min-height:44px}
+.scroll-cue{position:absolute;z-index:2;left:50%;bottom:max(10px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:48px;height:56px}
+.scroll-cue::before{content:"";position:absolute;left:11px;top:7px;width:26px;height:42px;border-radius:14px;border:2px solid rgba(255,255,255,.5);box-sizing:border-box}
+.scroll-cue::after{content:"";position:absolute;left:50%;top:15px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--gold2);animation:cue 1.8s infinite}
+@keyframes cue{60%{transform:translateY(12px);opacity:0}}
+/* Telefon w pionie: cała grafika widoczna (bez przycinania napisu), tło z rozmytej grafiki */
+@media (max-aspect-ratio:1/1){
+  .hero{height:auto;min-height:0;aspect-ratio:16/9}
+  .hero .blur,.hero .scroll-cue{display:none}
+  .hero::after{height:14%}
+  .hero .chip{top:auto;bottom:8px;left:8px;font-size:12px;padding:4px 12px 4px 9px;max-width:calc(100% - 16px)}
+}
+.station{padding-top:clamp(18px,3vw,36px)}
+.station-in{border-radius:24px;overflow:hidden;background:var(--bg);border:1px solid var(--line);box-shadow:0 40px 120px -50px rgba(61,139,255,.5)}
+.hero .chip b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;color:var(--gold2)}
 .dot{width:10px;height:10px;border-radius:50%;background:#ff3b3b;box-shadow:0 0 0 0 rgba(255,59,59,.7);animation:pulse 1.8s infinite;flex:none}
 @keyframes pulse{70%{box-shadow:0 0 0 12px rgba(255,59,59,0)}100%{box-shadow:0 0 0 0 rgba(255,59,59,0)}}
 /* Złącze wizytówki z telewizorem */
@@ -230,7 +242,7 @@ section.sec{padding:clamp(60px,8vw,110px) 0 0}
 
 /* ── O kanale ── */
 .about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:center}
-.about .logo{justify-self:center;width:min(100%,320px);aspect-ratio:1;border-radius:50%;box-shadow:0 0 80px rgba(242,193,78,.35),0 0 0 1px var(--line-strong)}
+.about .logo{justify-self:center;width:min(100%,320px);height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:50%;box-shadow:0 0 80px rgba(242,193,78,.35),0 0 0 1px var(--line-strong)}
 .about p{color:var(--muted);font-size:17px}
 .verse{margin:24px 0 0;padding:22px 26px;border-radius:20px;background:linear-gradient(120deg,rgba(242,193,78,.12),transparent);border:1px solid var(--line)}
 .verse q{display:block;font-family:var(--f-display);font-weight:600;font-size:clamp(19px,2.2vw,26px);line-height:1.35;color:#fff3cf;quotes:"„" "”"}
@@ -278,14 +290,18 @@ footer.mini .brandrow .zo{width:34px;border-radius:50%}
 </header>
 
 <main id="main">
-  <!-- STACJA: wizytówka złączona z telewizorem -->
+  <!-- HERO: wizytówka na pełny ekran -->
+  <section class="hero" aria-label="Zew Oriona TV24 — Ewangelia wieczna">
+    <img class="blur" src="/ZewOrionaTV24/zew-oriona-hero-860.webp" alt="" aria-hidden="true" width="860" height="484">
+    <img class="bg" src="/ZewOrionaTV24/zew-oriona-hero-1280.webp" srcset="/ZewOrionaTV24/zew-oriona-hero-860.webp 860w, /ZewOrionaTV24/zew-oriona-hero-1280.webp 1280w" sizes="100vw" alt="Ewangelia wieczna — trzej aniołowie z trąbami nad Ziemią, znak Zew Oriona" width="1280" height="720" fetchpriority="high">
+    <canvas id="sparkle" aria-hidden="true"></canvas>
+    <a class="chip" href="#ekran"><span class="dot" aria-hidden="true"></span>Teraz:&nbsp;<b id="heroNow">Zew Oriona TV24</b></a>
+    <a class="scroll-cue" href="#tv" aria-label="Przewiń do telewizji"></a>
+  </section>
+
+  <!-- STACJA: pod wizytówką telewizor -->
   <div class="wrap station" id="tv">
-    <div class="station-card">
       <div class="station-in">
-        <div class="banner">
-          <img src="/ZewOrionaTV24/zew-oriona-hero-1280.webp" srcset="/ZewOrionaTV24/zew-oriona-hero-860.webp 860w, /ZewOrionaTV24/zew-oriona-hero-1280.webp 1280w" sizes="(max-width:1180px) 100vw, 1180px" alt="Ewangelia wieczna — trzej aniołowie z trąbami nad Ziemią, znak Zew Oriona" width="1280" height="720" fetchpriority="high">
-          <a class="chip" href="#ekran"><span class="dot" aria-hidden="true"></span>Teraz:&nbsp;<b id="heroNow">Zew Oriona TV24</b></a>
-        </div>
         <div class="joint">
           <h1><span class="gold">Zew Oriona TV24</span><small>Ewangelia wieczna przez całą dobę · filmy kanału Zew Oriona na żywo</small></h1>
           <button type="button" class="btn orange" id="jointPlay">▶ Oglądaj z dźwiękiem</button>
@@ -320,7 +336,6 @@ footer.mini .brandrow .zo{width:34px;border-radius:50%}
           <button type="button" class="btn ghost" id="tvFull">⛶ Pełny ekran</button>
         </div>
       </div>
-    </div>
 
     <div class="stats" aria-label="Zew Oriona TV24 w liczbach">
       <div class="stat"><div class="n gold">24/7</div><p>nadajemy przez całą dobę</p></div>
@@ -576,10 +591,60 @@ footer.mini .brandrow .zo{width:34px;border-radius:50%}
     function draw(t) {
       if (document.hidden) { requestAnimationFrame(draw); return; }
       g.clearRect(0, 0, w, h);
-      pts.forEach(function (p) { var a = .35 + .45 * Math.sin(p.p + t / 1000 * p.s); g.fillStyle = 'rgba(' + (p.r > 1.2 ? '255,221,133,' : '190,215,255,') + a.toFixed(2) + ')'; g.beginPath(); g.arc(p.x, p.y, p.r, 0, 6.283); g.fill(); });
+      pts.forEach(function (p) {
+        var s = Math.sin(p.p + t / 1000 * p.s * 2.2), a = .12 + .88 * Math.pow((s + 1) / 2, 2.2);
+        g.fillStyle = 'rgba(' + (p.r > 1.2 ? '255,221,133,' : '200,222,255,') + a.toFixed(2) + ')'; g.beginPath(); g.arc(p.x, p.y, p.r, 0, 6.283); g.fill();
+        if (p.r > 1.1 && a > .75) { g.strokeStyle = 'rgba(255,240,200,' + ((a - .75) * 2).toFixed(2) + ')'; g.lineWidth = .8; var L = p.r * 5; g.beginPath(); g.moveTo(p.x - L, p.y); g.lineTo(p.x + L, p.y); g.moveTo(p.x, p.y - L); g.lineTo(p.x, p.y + L); g.stroke(); }
+      });
       requestAnimationFrame(draw);
     }
     requestAnimationFrame(draw);
+  })();
+
+  // ── Migotanie gwiazd na grafice hero: wykrywamy prawdziwe gwiazdy obrazu (jasny punkt na ciemnym niebie) i nakładamy błyski ──
+  (function sparkle() {
+    var c = $('sparkle'), img = document.querySelector('.hero .bg'); if (!c || !c.getContext || !img) return;
+    var g = c.getContext('2d'), dpr = Math.min(devicePixelRatio || 1, 2), stars = [], map = null, run = true;
+    function findStars() {
+      var src = new Image(); src.src = '/ZewOrionaTV24/zew-oriona-hero-860.webp';
+      src.onload = function () {
+        var W = src.naturalWidth, H = src.naturalHeight, o = document.createElement('canvas'); o.width = W; o.height = H;
+        var x2 = o.getContext('2d', { willReadFrequently: true }); x2.drawImage(src, 0, 0);
+        var d = x2.getImageData(0, 0, W, H).data, lum = function (x, y) { var i = (y * W + x) * 4; return d[i] * .3 + d[i + 1] * .59 + d[i + 2] * .11; }, cand = [];
+        for (var y = 6; y < H - 6; y += 2) for (var x = 6; x < W - 6; x += 2) {
+          var i = (y * W + x) * 4, L = lum(x, y); if (L < 175) continue;
+          if (d[i + 2] < d[i] * .85) continue; // pomijamy złote skrzydła i litery
+          var ring = (lum(x - 5, y) + lum(x + 5, y) + lum(x, y - 5) + lum(x, y + 5)) / 4; if (ring > 95) continue;
+          cand.push({ x: x / W, y: y / H, b: L - ring });
+        }
+        cand.sort(function (a, b) { return b.b - a.b; });
+        cand.forEach(function (p) { if (stars.length >= 150) return; for (var k = 0; k < stars.length; k++) { var dx = (stars[k].x - p.x) * W, dy = (stars[k].y - p.y) * H; if (dx * dx + dy * dy < 140) return; } p.p = Math.random() * 6.28; p.s = .6 + Math.random() * 1.6; p.r = .8 + Math.min(1, p.b / 160) * 1.6; stars.push(p); });
+        size();
+      };
+    }
+    // Te same przeliczenia co object-fit (cover na komputerze, contain na telefonie w pionie).
+    function size() {
+      var w = c.clientWidth, h = c.clientHeight; c.width = w * dpr; c.height = h * dpr; g.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var fit = getComputedStyle(img).objectFit, ir = 16 / 9, s = fit === 'contain' ? Math.min(w / 1, h * ir) : Math.max(w, h * ir), iw = s, ih = s / ir;
+      map = { x0: (w - iw) / 2, y0: fit === 'contain' ? (h - ih) / 2 : (h - ih) * .45, iw: iw, ih: ih };
+    }
+    addEventListener('resize', size);
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { run = es[0].isIntersecting; }).observe(c);
+    function draw(t) {
+      requestAnimationFrame(draw);
+      if (!run || !map || document.hidden) return;
+      g.clearRect(0, 0, c.clientWidth, c.clientHeight);
+      var k = Math.max(.7, map.iw / 1100);
+      stars.forEach(function (p) {
+        var s = Math.sin(p.p + t / 1000 * p.s * 2), a = Math.pow(Math.max(0, s), 3); if (a < .03) return;
+        var x = map.x0 + p.x * map.iw, y = map.y0 + p.y * map.ih, r = p.r * k, L = r * (3 + 5 * a);
+        var gr = g.createRadialGradient(x, y, 0, x, y, r * 4); gr.addColorStop(0, 'rgba(255,255,255,' + a + ')'); gr.addColorStop(.4, 'rgba(170,205,255,' + (a * .5) + ')'); gr.addColorStop(1, 'rgba(120,170,255,0)');
+        g.fillStyle = gr; g.beginPath(); g.arc(x, y, r * 4, 0, 6.283); g.fill();
+        g.strokeStyle = 'rgba(235,244,255,' + (a * .9) + ')'; g.lineWidth = Math.max(.6, r * .45);
+        g.beginPath(); g.moveTo(x - L, y); g.lineTo(x + L, y); g.moveTo(x, y - L); g.lineTo(x, y + L); g.stroke();
+      });
+    }
+    findStars(); requestAnimationFrame(draw);
   })();
 })();
 </script>
