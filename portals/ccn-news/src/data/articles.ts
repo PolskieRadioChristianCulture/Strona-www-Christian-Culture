@@ -41,6 +41,7 @@ export const AUTHORS: Record<string, Author> = {
 };
 
 export const BREAKING_NEWS: string[] = [
+  "NOWY ARTYKUŁ eM (@MCC): Grudniowy rachunek sumienia: komu jestem winien przeprosiny? Badania psychologiczne (Lewicki, Schumann, Witvliet) i egzegeza UBG (Ps 139:23–24; Mt 5:23–24; Łk 19:8) — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/grudniowy-rachunek-sumienia-komu-jestem-winien-przeprosiny)",
   "SPRAWOZDANIE MISYJNE LISTOPAD 2026: 3 144 aktywnych użytkowników z 37 krajów świata (GA4) i 31,32 godz. strumienia w dobowym raporcie — oficjalny raport Cezarego Rogowskiego (https://polskieradio.cc/news/sprawozdanie-misyjne-listopad-2026)",
   "PIERWSZA NIEDZIELA ADWENTU | NOWY ARTYKUŁ CCN BIBLIA & TEOLOGIA: Adwent bez religijnych złudzeń. Na kogo naprawdę czekasz? Historia od 380 r., CBOS i egzegeza UBG (Tt 2:11–14; Mt 24–25) — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/adwent-bez-religijnych-zludzen-na-kogo-naprawde-czekasz)",
   "NOWY ARTYKUŁ CCN NEWS & BIBLIA: Czy będę musiał zapłacić karę finansową w Kościele? Dekret KEP, stawki na 2027 r. i dar łaski, którego nie kupisz — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/czy-zaplace-kare-finansowa-w-kosciele-grzywny-laska)",
@@ -108,6 +109,100 @@ export const BREAKING_NEWS: string[] = [
 ];
 
 export const INITIAL_ARTICLES: Article[] = [
+  {
+    "id": "art-grudniowy-rachunek-sumienia-komu-jestem-winien-przeprosiny",
+    "title": "Grudniowy rachunek sumienia: komu jestem winien przeprosiny?",
+    "slug": "grudniowy-rachunek-sumienia-komu-jestem-winien-przeprosiny",
+    "seoTitle": "Grudniowy rachunek sumienia: komu winien jestem przeprosiny?",
+    "metaDescription": "Dlaczego unikamy przeprosin i jak pojednać się mądrze przed końcem roku? Badania (Lewicki 2016, Schumann 2018, Witvliet 2020) i egzegeza Biblii UBG.",
+    "excerpt": "Początek grudnia co roku przyspiesza rytm domów, kalendarzy i list zakupów, ale w zgiełku przygotowań często zostawiamy za sobą niezałatwione rozmowy i rany zadane najbliższym. Łatwiej kupić drogi upominek niż spojrzeć komuś w oczy i powiedzieć bez wymówek: „Przepraszam, zawiniłem”. Rzetelne badania psychologiczne nad strukturą skutecznych przeprosin (Lewicki, Polin i Lount, 2016; Schumann, 2014, 2018; Witvliet i in., 2020) oraz egzegeza Pisma Świętego w przekładzie UBG pokazują wyraźnie, jak uwolnić serce od dumy i odzyskać czyste sumienie przed Bogiem i ludźmi.",
+    "content": [
+      "Początek grudnia co roku przyspiesza rytm domów, kalendarzy i list zakupów, ale w zgiełku przygotowań często zostawiamy za sobą niezałatwione rozmowy i rany zadane najbliższym. Łatwiej kupić drogi upominek niż spojrzeć komuś w oczy i powiedzieć bez wymówek: „Przepraszam, zawiniłem”. Rzetelne badania psychologiczne nad strukturą skutecznych przeprosin (Lewicki, Polin i Lount, 2016; Schumann, 2014, 2018; Witvliet i in., 2020) oraz egzegeza Pisma Świętego w przekładzie UBG pokazują wyraźnie, jak uwolnić serce od dumy i odzyskać czyste sumienie przed Bogiem i ludźmi.",
+      "1. DLACZEGO ŁATWIEJ KUPIĆ PREZENT NIŻ POWIEDZIEĆ „PRZEPRASZAM”?",
+      "W pierwszych dniach grudnia wiele rodzin próbuje przykryć napięcia całego roku atmosferą świątecznych światełek i pospieszną życzliwością. Zdarza się, że przy jednym stole siadają ludzie, którzy od miesięcy noszą w sobie nieopowiedziany żal po ostrym słowie, niespełnionej obietnicy albo cichym lekceważeniu. Zamiast nazwać krzywdę po imieniu, liczymy na to, że upływ czasu sam ją rozmyje i pozwoli udawać, iż nic się nie stało.",
+      "Takie pozorne rozejmy rzadko przynoszą prawdziwy pokój, ponieważ niewyjaśnione przewinienie zostawia w relacji ukryty dystans. Słowo „rachunek sumienia” bywa przy tym kojarzone z ciężkim poczuciem winy lub formalnym obrządkiem religijnym, dlatego wiele osób odkłada szczerą refleksję na bliżej nieokreśloną przyszłość. Aby uczciwie odpowiedzieć na pytanie z tytułu, oddzielmy w tym artykule dwie płaszczyzny: najpierw przyjrzyjmy się zweryfikowanym ustaleniom psychologii społecznej i badań nad naprawą relacji, a następnie przejdźmy do wyraźnie wyodrębnionego komentarza biblijnego.",
+      "2. FAKTY NAUKOWE: DLACZEGO UNIKAMY PRZEPROSIN I CO NAPRAWDĘ LECZY ZAUFANIE?",
+      "Współczesna psychologia relacji bardzo precyzyjnie opisuje wewnętrzny opór przed przyznaniem się do winy. Karina Schumann w przeglądzie badań „The Psychology of Offering an Apology: Understanding the Barriers to Apologizing and How to Overcome Them” (Current Directions in Psychological Science, 2018; DOI: 10.1177/0963721417741709) wskazuje trzy główne bariery blokujące szczere przeprosiny: niską troskę o skrzywdzoną osobę lub relację, obawę przed nieskutecznością i odrzuceniem oraz — co szczególnie silne — zagrożenie dla własnego obrazu siebie. Człowiek chce postrzegać siebie jako osobę dobrą i kompetentną, więc w chwili konfrontacji z własnym błędem często ucieka w obronę ego: umniejsza szkodę, szuka usprawiedliwień lub przerzuca część winy na drugą stronę.",
+      "Wcześniejszy eksperyment tej samej badaczki „An affirmed self and a better apology: The effect of self-affirmation on transgressors’ responses to victims” (Journal of Experimental Social Psychology, 2014, t. 54, s. 89–96; DOI: 10.1016/j.jesp.2014.04.013) pokazał jednak ważną drogę przełamania tej blokady. Gdy sprawcy przypominali sobie o swoich najgłębszych wartościach i zachowywali poczucie wewnętrznej integralności niezależnie od pojedynczego błędu, spadała ich reakcja obronna, a ich przeprosiny stawały się znacznie pełniejsze i uczciwsze. Człowiek nie potrzebuje więc niszczyć samego siebie, by przyznać się do zła — potrzebuje zakotwiczenia, które pozwala mu przyjąć prawdę o błędzie bez paniki.",
+      "Równie konkretne wnioski przynosi głośne badanie „An Exploration of the Structure of Effective Apologies” autorstwa Roya J. Lewickiego, Beth Polin i Roberta B. Lounta Jr. (Negotiation and Conflict Management Research, 2016, t. 9, nr 2, s. 177–196; DOI: 10.1111/ncmr.12073), przeprowadzone w dwóch próbach eksperymentalnych (333 pracujących dorosłych w badaniu pierwszym oraz 422 studentów w badaniu drugim). Autorzy wyodrębnili sześć elementów przeprosin: wyrażenie żalu, wyjaśnienie okoliczności, wzięcie odpowiedzialności, deklarację poprawy, ofertę zadośćuczynienia oraz prośbę o przebaczenie. Im więcej składników zawierały przeprosiny, tym wyżej oceniano ich wiarygodność, ale dwa elementy okazały się absolutnie kluczowe: jednoznaczne przyjęcie odpowiedzialności bez słowa „ale” oraz gotowość do realnej naprawy wyrządzonej szkody.",
+      "Znaczenie odpowiedzialnej naprawy potwierdzają także pomiary psychofizjologiczne. Charlotte V. O. Witvliet, Lindsey Root Luna, Everett L. Worthington Jr. i Jo-Ann Tsang w pracy „Apology and Restitution: The Psychophysiology of Forgiveness After Accountable Relational Repair Responses” (Frontiers in Psychology, 2020, t. 11, art. 284; DOI: 10.3389/fpsyg.2020.00284) zbadali reakcje emocjonalne i fizjologiczne osób skrzywdzonych. Zarówno przeprosiny, jak i zadośćuczynienie niezależnie podnosiły empatię, wdzięczność oraz gotowość do przebaczenia, obniżając jednocześnie gniew i urazę. Co więcej, usłyszenie pełnych przeprosin obniżało tętno oraz napięcie mięśni twarzy związane ze stresem, co pokazuje, że uczciwe słowo i realna naprawa odciążają drugiego człowieka również na poziomie ciała.",
+      "3. KOMENTARZ TEOLOGICZNY: BIBLIJNY RACHUNEK SUMIENIA W ŚWIETLE ŁASKI (UBG)",
+      "Przechodząc od danych naukowych do wyraźnie oddzielonego komentarza biblijnego i teologicznego w duchu Pisma Świętego (Uwspółcześniona Biblia Gdańska — UBG) oraz 28 Zasad Wiary Kościoła Bożego, warto wyjaśnić samo pojęcie „rachunku sumienia”. W polskiej tradycji kulturowej bywa ono utożsamiane z przygotowaniem do spowiedzi przed człowiekiem albo z próbą zasłużenia na Bożą przychylność przez listę własnych niedoskonałości. Tymczasem Biblia naucza jasno zasady Sola Scriptura, Solus Christus i Sola Gratia: jedynym Pośrednikiem między Bogiem a ludźmi jest Jezus Chrystus (1 Tm 2:5 UBG), a zbawienie jest wyłącznie darem Bożej łaski, nie nagrodą za nasze wyznania czy poprawę: „Łaską bowiem jesteście zbawieni przez wiarę, i to nie jest z was, jest to dar Boga. Nie z uczynków, aby nikt się nie chlubił” (Ef 2:8–9 UBG).",
+      "Właśnie dlatego biblijne badanie serca nigdy nie służy wpędzaniu człowieka w rozpacz ani pogardę wobec samego siebie — apostoł Paweł przypomina w Rzymian 8:1 (UBG): „Dlatego teraz żadnego potępienia nie ma dla tych, którzy są w Jezusie Chrystusie, którzy nie postępują według ciała, ale według Ducha”. W świetle odkryć psychologii (Schumann, 2014) to właśnie pewność Bożej miłości i przebaczenia w Chrystusie zdejmuje z nas lęk przed utratą twarzy i daje odwagę do całkowitej szczerości. Możemy stanąć przed Bogiem w modlitwie Psalmu 139:23–24 (UBG): „Przeniknij mnie, Boże, i poznaj moje serce; wypróbuj mnie i poznaj moje myśli; I zobacz, czy jest we mnie droga nieprawości, a prowadź mnie drogą wieczną”, gdzie hebrajski czasownik חָקַר (chaqar, Strong H2713) oznacza głębokie, cierpliwe zbadanie tego, co ukryte.",
+      "To samo światło towarzyszy wezwaniu z Lamentacji Jeremiasza 3:40 (UBG): „Doświadczajmy i badajmy nasze drogi, nawróćmy się do PANA” oraz zachęcie apostoła Pawła w 2 Liście do Koryntian 13:5 (UBG): „Badajcie samych siebie, czy jesteście w wierze, samych siebie doświadczajcie” (gr. δοκιμάζω, dokimazō, Strong G1381 — sprawdzać jak kruszec w próbie). Biblia uczy, że chowanie grzechu pod dywan odbiera człowiekowi pokój: „Kto ukrywa swe grzechy, nie będzie miał szczęścia, ale kto je wyznaje i porzuca, dostąpi miłosierdzia” (Prz 28:13 UBG; hebr. יָדָה, yadah, Strong H3034). Natomiast przyznanie prawdy przed Bogiem otwiera drogę do oczyszczenia: „Jeśli mówimy, że nie mamy grzechu, sami siebie zwodzimy i nie ma w nas prawdy. Jeśli wyznajemy nasze grzechy, Bóg jest wierny i sprawiedliwy, aby nam przebaczyć grzechy i oczyścić nas z wszelkiej nieprawości” (1 J 1:8–9 UBG; gr. ὁμολογέω, homologeō, Strong G3670 — mówić to samo co Bóg, zgadzać się z prawdą).",
+      "4. NAJPIERW POJEDNAJ SIĘ Z BRATEM: ZADOŚĆUCZYNIENIE I MĄDRE GRANICE (MT 5:23–24; ŁK 19:8–9 UBG)",
+      "W nauczaniu Pana Jezusa uczciwość przed Bogiem jest nierozerwalnie związana z postawą wobec bliźniego. W Kazaniu na Górze Chrystus stawia sprawę niezwykle konkretnie: „Jeśli więc przyniesiesz swój dar na ołtarz i tam przypomnisz sobie, że twój brat ma coś przeciwko tobie; Zostaw swój dar tam przed ołtarzem, idź i najpierw pojednaj się ze swoim bratem, a potem przyjdź i ofiaruj swój dar” (Mt 5:23–24 UBG). Grecki czasownik διαλλάσσω (diallassō, Strong G1259) oznacza przejście od wrogości do zgody i usunięcie przeszkody w relacji, zanim zaczniemy składać pobożne deklaracje. W ten sam sposób Jezus ostrzega przed naprawianiem cudzych błędów przy ślepocie na własne winy: „Obłudniku, wyjmij najpierw belkę ze swego oka, a wtedy przejrzysz, aby wyjąć źdźbło z oka twego brata” (Mt 7:5 UBG).",
+      "Ewangelia pokazuje również, jak wygląda skrucha połączona z realną naprawą szkody, czyli to, co współczesna nauka nazywa ofertą restytucji (Lewicki i in., 2016; Witvliet i in., 2020). Kiedy przełożony celników Zacheusz spotkał Jezusa w Jerychu, nie ograniczył się do emocjonalnego wzruszenia, lecz stanął i powiedział: „Panie, oto połowę mojego majątku daję ubogim, a jeśli kogoś w czymś oszukałem, oddaję poczwórnie” (Łk 19:8 UBG). List Jakuba 5:16 (UBG) dodaje do tego życie wspólnotowe: „Wyznawajcie sobie nawzajem upadki i módlcie się jedni za drugich, abyście byli uzdrowieni” (gr. ἐξομολογέομαι, exomologeomai, Strong G1843), a List do Kolosan 3:13 (UBG) wskazuje wzór: „Znosząc jedni drugich i przebaczając sobie nawzajem, jeśli ktoś ma skargę przeciw drugiemu: jak i Chrystus przebaczył wam, tak i wy” (gr. χαρίζομαι, charizomai, Strong G5483 — okazywać łaskę). Słowo „przepraszam” ma ciężar gatunkowy dopiero wtedy, gdy przestajemy szukać własnej chwały i zaczynamy troszczyć się o naprawę krzywdy jako owoc nowego życia w Chrystusie (Ef 2:10 UBG).",
+      "Uczciwość duszpasterska wymaga w tym miejscu wyraźnego zastrzeżenia chroniącego osoby skrzywdzone. Gdy apostoł Paweł pisze w Rzymian 12:18 (UBG): „Jeśli to możliwe, o ile to od was zależy, ze wszystkimi ludźmi żyjcie w pokoju”, słowami „jeśli to możliwe” uznaje, że pokój nie zależy wyłącznie od jednej strony. Artykuł o przeprosinach wzywa do odpowiedzialności za własne przewinienia — nigdy nie nakłada na ofiary przemocy, manipulacji czy nadużyć obowiązku przepraszania sprawcy za jego agresję ani powrotu do relacji zagrażającej życiu lub zdrowiu. Tam, gdzie w grę wchodzi przemoc, poważne uzależnienie lub głęboka trauma, potrzebna jest profesjonalna pomoc psychoterapeutyczna, wsparcie prawne i bezpieczne granice, których modlitwa i dobre chęci nie zastępują.",
+      "5. PIĘĆ KROKÓW GRUDNIOWEGO POJEDNANIA: PRZEWODNIK eM PRZED KOŃCEM ROKU",
+      "Aby grudniowy rachunek sumienia nie pozostał jedynie chwilowym wzruszeniem przy wieczornej herbacie, warto przełożyć go na spokojny, konkretny plan działania. Redakcja eM Christian Culture proponuje pięć prostych kroków, które pomogą przejść od lęku przed konfrontacją do uczciwej rozmowy jeszcze przed końcem roku:",
+      "1. Zatrzymaj się na dziesięć minut w ciszy z otwartym Psalmem 139:23–24 (UBG). Poproś Boga o trzeźwe spojrzenie na ostatnie dwanaście miesięcy i zapisz imiona maksymalnie dwóch lub trzech osób — w domu, w rodzinie, w pracy lub we wspólnocie — wobec których czujesz, że zostałeś dłużny słowo wyjaśnienia, naprawy lub przeprosin.",
+      "2. Nazwij własny błąd bez wymówek i przypominania win drugiej strony (Mt 7:3–5; Prz 28:13 UBG). Zamiast zdania „Przepraszam, jeśli poczułeś się urażony, ale byłem wtedy zmęczony”, przygotuj jasne wyznanie oparte na strukturze odpowiedzialności: „Źle postąpiłem, mówiąc to w gniewie; to była moja wina i przykro mi, że Cię zraniłem”.",
+      "3. Pomyśl o konkretnym zadośćuczynieniu (Łk 19:8; Mt 5:24 UBG). Jeśli zawiodłeś w sprawach finansowych, oddaj dług lub ustal realny termin spłaty; jeśli zlekceważyłeś czyjś czas lub obmówiłeś kogoś za plecami, napraw dobre imię tej osoby tam, gdzie je naruszyłeś, zamiast poprzestawać na ogólnym „jakoś to będzie”.",
+      "4. Zadbaj o formę rozmowy i szanuj tempo drugiej osoby (Rz 12:18 UBG). Przeproś osobiście lub w spokojnej rozmowie telefonicznej, a jeśli kontakt bezpośredni jest trudny albo naruszałby czyjeś granice — wyślij krótki, pokorny list bez naciskania na natychmiastową odpowiedź, pamiętając, że masz wpływ na swoją uczciwość, a nie na gotowość drugiej strony.",
+      "5. Jeśli ktoś przeprasza Ciebie — nie podnoś poprzeczki z pozycji sędziego, lecz pamiętaj o łasce, którą sam otrzymałeś w Chrystusie (Kol 3:13; Ef 2:8–9 UBG). Zdrowe granice pozostają ważne tam, gdzie zaufanie wymaga czasu na odbudowę, ale rezygnacja z pielęgnowania goryczy uwalnia serce szybciej niż jakiekolwiek wyczekiwanie na idealną satysfakcję.",
+      "Komu więc jestem winien przeprosiny na progu grudnia? Przede wszystkim tej osobie w moim najbliższym otoczeniu — współmałżonkowi, dziecku, rodzicowi, współpracownikowi, sąsiadowi czy bratu we wspólnocie — którą zraniłem ostrym słowem, milczącym lekceważeniem albo niespełnioną obietnicą, i wobec której do dziś chowałem się za wymówką „jakoś minie”. Zarówno badania empiryczne (Schumann, 2014, 2018; Lewicki i in., 2016; Witvliet i in., 2020), jak i Pismo Święte w przekładzie UBG (Ps 139:23–24; Prz 28:13; Mt 5:23–24; Łk 19:8; 1 J 1:9; Ef 2:8–10) prowadzą do jednego wniosku: gdy nasza tożsamość jest bezpieczna w łasce Chrystusa, nie musimy bronić własnego ego za wszelką cenę. Prawda nazwana z pokorą i połączona z realną naprawą szkody nie gwarantuje, że każda relacja natychmiast odżyje, ale przywraca człowiekowi coś bezcennego — czyste sumienie przed Bogiem i pokój serca, którego nie zastąpi żaden grudniowy prezent.",
+      "Zanim skończy się dzisiejszy dzień, weź czystą kartkę, przeczytaj spokojnie Psalm 139:23–24 oraz Ewangelię Mateusza 5:23–24 w przekładzie UBG na MojaBiblia CC (https://polskieradio.cc/mojabiblia) i zapisz jedno nazwisko osoby, z którą warto porozmawiać jeszcze w tym tygodniu bez zrzucania winy na okoliczności. Jeśli ten tekst poruszył w Tobie ważną myśl, prześlij go komuś, kto szuka odwagi do pierwszego kroku w stronę zgody. Możesz też powierzyć tę decyzję Bogu w krótkiej modlitwie:\n\n„Panie Jezu Chryste, Ty znasz każdy zakamarek mojego serca, moje słowa wypowiedziane w pośpiechu i rany, które zadałem innym lub których sam doświadczyłem. Dziękuję Ci, że w Twojej łasce nie ma potępienia dla tych, którzy przychodzą do Ciebie w prawdzie, i że nie muszę ukrywać swoich błędów za murami dumy. Daj mi światło Ducha Świętego, abym zobaczył, komu jestem winien szczere przeprosiny i naprawę szkody, oraz odwagę, by zrobić ten krok z pokorą, szacunkiem i mądrością. Uzdrowij nasze relacje i naucz nas przebaczać tak, jak Ty przebaczyłeś nam. Amen.”"
+    ],
+    "category": "wiara",
+    "categoryLabel": "eM — Motywacja Christian Culture",
+    "author": AUTHORS.cezary,
+    "publishedAt": "2026-12-01T18:50:00+01:00",
+    "dateFormatted": "1 grudnia 2026",
+    "imageUrl": "/images/em/art-grudniowy-rachunek-sumienia-komu-jestem-winien-przeprosiny.jpg",
+    "imageAlt": "Otwarte Pismo Święte, czysty notatnik, pióro i kubek herbaty na drewnianym stole — symbol grudniowego rachunku sumienia i pojednania.",
+    "imageCaption": "Ilustracja AI (poglądowa, nieprzedstawiająca konkretnego wydarzenia): Spokojny grudniowy wieczór przy drewnianym stole domowym z otwartym Pismem Świętym, czystym notatnikiem, piórem i kubkiem herbaty — symbol cichej refleksji sumienia oraz gotowości do pokornego pojednania.",
+    "readTimeMinutes": 9,
+    "isHero": true,
+    "isPopular": true,
+    "popularRank": 1,
+    "series": "eM — Motywacja Christian Culture",
+    "tags": [
+      "Rachunek sumienia",
+      "Przeprosiny",
+      "Pojednanie",
+      "Biblia UBG",
+      "Motywacja eM",
+      "Cezary Rogowski",
+      "CCN News"
+    ],
+    "scriptureReference": {
+      "verse": "Ps 139:23–24; Mt 5:23–24; Łk 19:8; 1 J 1:9",
+      "text": "Przeniknij mnie, Boże, i poznaj moje serce; wypróbuj mnie i poznaj moje myśli; I zobacz, czy jest we mnie droga nieprawości, a prowadź mnie drogą wieczną."
+    },
+    "sources": [
+      {
+        "label": "Lewicki R. J., Polin B., Lount R. B. Jr. — „An Exploration of the Structure of Effective Apologies”, Negotiation and Conflict Management Research, 2016, Vol. 9, Issue 2, s. 177–196 (Badanie 1: n=333; Badanie 2: n=422)",
+        "url": "https://doi.org/10.1111/ncmr.12073"
+      },
+      {
+        "label": "Schumann K. — „An affirmed self and a better apology: The effect of self-affirmation on transgressors’ responses to victims”, Journal of Experimental Social Psychology, 2014, Vol. 54, s. 89–96",
+        "url": "https://doi.org/10.1016/j.jesp.2014.04.013"
+      },
+      {
+        "label": "Schumann K. — „The Psychology of Offering an Apology: Understanding the Barriers to Apologizing and How to Overcome Them”, Current Directions in Psychological Science, 2018, Vol. 27, No. 2, s. 74–78",
+        "url": "https://doi.org/10.1177/0963721417741709"
+      },
+      {
+        "label": "Witvliet C. V. O., Root Luna L., Worthington E. L. Jr., Tsang J.-A. — „Apology and Restitution: The Psychophysiology of Forgiveness After Accountable Relational Repair Responses”, Frontiers in Psychology, 2020, Vol. 11, art. 284",
+        "url": "https://doi.org/10.3389/fpsyg.2020.00284"
+      },
+      {
+        "label": "Uwspółcześniona Biblia Gdańska (UBG-2025) — Księga Psalmów 139:23–24; Księga Przysłów 28:13; Lamentacje Jeremiasza 3:40; Ewangelia według św. Mateusza 5:23–24; 7:3–5; Ewangelia według św. Łukasza 19:8–9; List do Rzymian 8:1; 12:18; 2 List do Koryntian 13:5; List do Efezjan 2:8–10; List do Kolosan 3:12–13; 1 List do Tymoteusza 2:5; List Jakuba 5:16; 1 List św. Jana 1:8–9",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "Strong’s Hebrew & Greek Concordance (słownik interlinearny MojaBiblia CC) — Hasła: H2713 (chaqar — badać, przenikać), H3034 (yadah — wyznawać), G1259 (diallassō — pojednać się), G1381 (dokimazō — doświadczać), G1843 (exomologeomai — wyznawać otwarcie), G3670 (homologeō — przyznawać prawdę), G5483 (charizomai — okazywać łaskę, darować winę)",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "28 Zasad Wiary Kościoła Bożego — Zasady 1 (Pismo Święte jedynym autorytetem), 4 (Syn Boży), 10 (Zbawienie z łaski przez wiarę) oraz 14 (Jedność w Chrystusie)",
+        "url": "https://polskieradio.cc"
+      }
+    ],
+    "primaryPortalUrl": "https://polskieradio.cc/news/grudniowy-rachunek-sumienia-komu-jestem-winien-przeprosiny",
+    "primaryPortalLabel": "eM — Motywacja CC"
+  },
   {
     "id": "art-sprawozdanie-misyjne-listopad-2026",
     "title": "Sprawozdanie misyjne Christian Culture za listopad 2026: 37 krajów świata, 3 144 aktywnych użytkowników i nieprzerwana misja Słowa",
@@ -232,7 +327,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "imageAlt": "Otwarte Pismo Święte i zapalone świece adwentowe na drewnianym stole — symbol biblijnego czuwania i oczekiwania na Chrystusa bez komercyjnego zgiełku.",
     "imageCaption": "Ilustracja redakcyjna wygenerowana przez AI (nie fotografia dokumentalna): Cichy stół o poranku z otwartym Pismem Świętym i lampką oraz skromną świecą adwentową.",
     "readTimeMinutes": 10,
-    "isHero": true,
+    "isHero": false,
     "isPopular": true,
     "popularRank": 1,
     "series": "Biblia & Teologia — Egzegeza UBG",
@@ -796,7 +891,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "imageUrl": "/images/news/art-islam-najwieksza-religia-2035-co-czeka-europe-3x1.jpg",
     "imageCaption": "Ilustracja redakcyjna CCN News — Kaaba i pielgrzymi w Mekce. Obraz użyty w kontekście danych demograficznych; nie łączyć religii z zagrożeniem ani przestępczością.",
     "readTimeMinutes": 7,
-    "isHero": true,
+    "isHero": false,
     "isPopular": true,
     "popularRank": 1,
     "tags": [
@@ -885,7 +980,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "imageUrl": "/images/news/art-silni-az-do-wyczerpania-dlaczego-mezczyzni-wciaz-boja-sie-prosic-o-pomoc.jpg",
     "imageCaption": "Ilustracja AI (poglądowa, nieprzedstawiająca konkretnego wydarzenia): Zmęczony mężczyzna w ciemnym swetrze rozmawia szczerze przy kuchennym stole w ciepłym świetle wieczornej lampy z zaufanym przyjacielem, który słucha go z uwagą — symbol przełamania samotności i odwagi proszenia o pomoc.",
     "readTimeMinutes": 7,
-    "isHero": true,
+    "isHero": false,
     "isPopular": true,
     "popularRank": 1,
     "tags": [
@@ -1339,7 +1434,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "imageUrl": "/images/finanse/art-jak-przygotowac-domowy-budzet-na-grudzien-bez-kredytu.jpg",
     "imageCaption": "Ilustracja redakcyjna: Spokojne planowanie domowego budżetu przy filiżance herbaty, kalkulatorze i otwartym Piśmie Świętym — wolność od grudniowego pośpiechu i długów (ilustracja poglądowa wygenerowana na potrzeby publikacji edukacyjnej).",
     "readTimeMinutes": 11,
-    "isHero": true,
+    "isHero": false,
     "isPopular": true,
     "popularRank": 1,
     "tags": [
@@ -1438,7 +1533,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "imageUrl": "/images/news/art-czy-jezus-naprawde-byl-bogiem-biblijne-dowody.jpg",
     "imageCaption": "Artystyczne przedstawienie Jezusa, krzyża i Pisma Świętego z pytaniem o Jego boskość. Ilustracja edytorska AI, nie fotografia historyczna.",
     "readTimeMinutes": 9,
-    "isHero": true,
+    "isHero": false,
     "isPopular": true,
     "popularRank": 1,
     "tags": [
@@ -1744,7 +1839,7 @@ export const INITIAL_ARTICLES: Article[] = [
   "imageUrl": "/images/news/art-dobroc-nie-jest-slaboscia-7-decyzji-ktore-zmieniaja-relacje.jpg",
   "imageCaption": "Ilustracja redakcyjna eM / Christian Culture: Spokojna, dojrzała rozmowa dwojga dorosłych ludzi przy drewnianym stole w ciepłym świetle poranka, z otwartym Pismem Świętym — biblijny symbol życzliwości, siły pod kontrolą (praotes) i przymierza wiernej miłości (chesed).",
   "readTimeMinutes": 8,
-  "isHero": true,
+  "isHero": false,
   "isPopular": true,
   "popularRank": 1,
   "tags": [
@@ -3300,7 +3395,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "imageUrl": "/images/news/art-gerald-welch-the-call.jpg",
     "imageCaption": "Gerald Welch — THE CALL. Okładka albumu i oficjalna analiza redakcyjna Christian Culture Network",
     "readTimeMinutes": 7,
-    "isHero": true,
+    "isHero": false,
     "isPopular": true,
     "popularRank": 2,
     "tags": [
@@ -3423,7 +3518,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "imageUrl": "/images/news/art-jaka-jest-twoja-poboznosc-wiara-czy-maska.jpg",
     "imageCaption": "Człowiek z Biblią trzyma maskę, w tle kontrast publicznej pobożności i prywatnej krzywdy — Cezary Rogowski",
     "readTimeMinutes": 6,
-    "isHero": true,
+    "isHero": false,
     "isPopular": true,
     "popularRank": 1,
     "tags": [
@@ -3502,7 +3597,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "imageUrl": "/images/news/art-osobisty-sukces-chrzescijanina-w-perspektywie-wiecznosci.jpg",
     "imageCaption": "Christian Culture / eM Motywacja: Jak zdefiniować sukces w chrześcijaństwie? Cezary Rogowski",
     "readTimeMinutes": 7,
-    "isHero": true,
+    "isHero": false,
     "isPopular": true,
     "popularRank": 1,
     "tags": [
@@ -3874,7 +3969,7 @@ export const INITIAL_ARTICLES: Article[] = [
   "imageUrl": "/images/news/art-kim-jestem-gdy-nikt-nie-patrzy-uczciwosc-sumienie.jpg",
   "imageCaption": "Christian Culture / ilustracja wygenerowana.",
   "readTimeMinutes": 7,
-  "isHero": true,
+  "isHero": false,
   "isPopular": true,
   "popularRank": 1,
   "tags": [
@@ -4048,7 +4143,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "imageUrl": "/images/news/art-prosicie-a-bedzie-wam-dane.jpg",
     "imageCaption": "Cezary Rogowski — eM Motywacja Christian Culture: Proście, a będzie wam dane! Fot. EkoCC SDS / Christian Culture",
     "readTimeMinutes": 6,
-    "isHero": true,
+    "isHero": false,
     "isPopular": true,
     "popularRank": 1,
     "tags": [
@@ -4145,7 +4240,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "imageUrl": "/images/news/survival-christian-culture-przygotowanie-na-trudne-czasy.jpg",
     "imageCaption": "Cezary Rogowski — inauguracja projektu SURVIVAL Christian Culture na tle górskiego krajobrazu i oficjalnego symbolu 3D.",
     "readTimeMinutes": 8,
-    "isHero": true,
+    "isHero": false,
     "isPopular": true,
     "popularRank": 1,
     "tags": [
@@ -4495,7 +4590,7 @@ export const INITIAL_ARTICLES: Article[] = [
       "imageUrl": "/images/news/art-cbdc-prawo-niedzielne-apokalipsa-13.jpg",
       "imageCaption": "Ilustracja redakcyjna: Otwarta Biblia obok tradycyjnego pieniądza i cyfrowego systemu transakcyjnego — pytanie o granice kontroli finansowej i wolność sumienia (ilustracja poglądowa wygenerowana z pomocą AI).",
       "readTimeMinutes": 9,
-      "isHero": true,
+      "isHero": false,
       "isPopular": true,
       "popularRank": 1,
       "tags": [
@@ -6493,7 +6588,7 @@ export const INITIAL_ARTICLES: Article[] = [
   "imageUrl": "https://i.ytimg.com/vi/ZQfzarxSDkU/hqdefault.jpg",
   "imageCaption": "Studio Dobrego Słowa — Odc. 26: Dlaczego SĄD jest dobrą nowiną? (studiods.pl)",
   "readTimeMinutes": 4,
-  "isHero": true,
+  "isHero": false,
   "isPopular": true,
   "popularRank": 1,
   "youtubeVideoId": "ZQfzarxSDkU",
