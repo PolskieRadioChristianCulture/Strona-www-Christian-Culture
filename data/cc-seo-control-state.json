@@ -1,14 +1,14 @@
 {
   "standardVersion": "CCN Global SEO & AI Search 2026 v1.0",
-  "generatedAt": "2026-11-28T05:06:15.459Z",
+  "generatedAt": "2026-12-01T17:40:40.294Z",
   "zeroFakeDataPolicy": true,
   "counts": {
-    "totalValidatedUrls": 110,
-    "validUrls": 110,
+    "totalValidatedUrls": 112,
+    "validUrls": 112,
     "invalidUrls": 0,
-    "newsArticlesCount": 104,
-    "googleNews48hCount": 58,
-    "akademiaUrlsCount": 90,
+    "newsArticlesCount": 106,
+    "googleNews48hCount": 60,
+    "akademiaUrlsCount": 93,
     "bibliaUrlsCount": 7,
     "muzykaUrlsCount": 9,
     "videoUrlsCount": 12,
@@ -31,31 +31,31 @@
     {
       "path": "/feed.xml",
       "exists": true,
-      "sizeBytes": 24419,
+      "sizeBytes": 24272,
       "status": "OK"
     },
     {
       "path": "/news/feed.xml",
       "exists": true,
-      "sizeBytes": 33642,
+      "sizeBytes": 33018,
       "status": "OK"
     },
     {
       "path": "/sitemaps/news.xml",
       "exists": true,
-      "sizeBytes": 48822,
+      "sizeBytes": 49809,
       "status": "OK"
     },
     {
       "path": "/sitemaps/news-google.xml",
       "exists": true,
-      "sizeBytes": 46218,
+      "sizeBytes": 47792,
       "status": "OK"
     },
     {
       "path": "/sitemaps/akademia.xml",
       "exists": true,
-      "sizeBytes": 17026,
+      "sizeBytes": 17593,
       "status": "OK"
     },
     {
@@ -92,9 +92,9 @@
   "indexNow": {
     "keyConfigured": true,
     "keyNote": "Skonfigurowany (cc77...8e)",
-    "totalQueued": 64,
+    "totalQueued": 66,
     "pendingCount": 0,
-    "submittedCount": 64,
+    "submittedCount": 66,
     "failedCount": 0,
     "recentItems": [
       {
@@ -291,7 +291,7 @@
         "url": "https://polskieradio.cc/edukacja/tragedia-szkola-wyszkow-przemoc-biblia",
         "section": "edukacja",
         "publishedAt": "2026-10-17T08:15:00Z",
-        "queuedAt": "2026-11-28T05:06:15.447Z",
+        "queuedAt": "2026-12-01T17:40:40.265Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -310,7 +310,7 @@
         "url": "https://polskieradio.cc/rodzina/tragedia-szkola-wyszkow-przemoc-biblia",
         "section": "rodzina",
         "publishedAt": "2026-10-17T08:15:00Z",
-        "queuedAt": "2026-11-28T05:06:15.447Z",
+        "queuedAt": "2026-12-01T17:40:40.265Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -329,7 +329,7 @@
         "url": "https://polskieradio.cc/misje/wojna-ukraina-jezus-pokoj-znaki-czasow",
         "section": "misje",
         "publishedAt": "2026-10-17T08:00:00Z",
-        "queuedAt": "2026-11-28T05:06:15.447Z",
+        "queuedAt": "2026-12-01T17:40:40.265Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -348,7 +348,7 @@
         "url": "https://polskieradio.cc/spoleczenstwo/wojna-ukraina-jezus-pokoj-znaki-czasow",
         "section": "spoleczenstwo",
         "publishedAt": "2026-10-17T08:00:00Z",
-        "queuedAt": "2026-11-28T05:06:15.447Z",
+        "queuedAt": "2026-12-01T17:40:40.265Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -367,7 +367,7 @@
         "url": "https://polskieradio.cc/akademia/dzien-17",
         "section": "akademia",
         "publishedAt": "2026-10-17T04:00:00Z",
-        "queuedAt": "2026-11-28T05:06:15.447Z",
+        "queuedAt": "2026-12-01T17:40:40.265Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -382,11 +382,7 @@
         },
         "status": "SUBMITTED"
       }
-    ],
-    "keyMasked": "cc777b...c28e",
-    "totalIndexedUrls": 516,
-    "lastSubmittedCount": 516,
-    "lastSubmittedAt": "2026-11-28T05:06:17.160Z"
+    ]
   },
   "externalWebmasterTools": {
     "googleSearchConsole": {
@@ -402,6 +398,22 @@
   },
   "alerts": [],
   "sampleValidatedPages": [
+    {
+      "file": "news/sprawozdanie-misyjne-listopad-2026.html",
+      "canonicalUrl": "https://polskieradio.cc/news/sprawozdanie-misyjne-listopad-2026",
+      "section": "news",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "news/adwent-bez-religijnych-zludzen-na-kogo-naprawde-czekasz.html",
+      "canonicalUrl": "https://polskieradio.cc/news/adwent-bez-religijnych-zludzen-na-kogo-naprawde-czekasz",
+      "section": "news",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
     {
       "file": "news/czy-zaplace-kare-finansowa-w-kosciele-grzywny-laska.html",
       "canonicalUrl": "https://polskieradio.cc/news/czy-zaplace-kare-finansowa-w-kosciele-grzywny-laska",
@@ -585,23 +597,6 @@
       "valid": true,
       "errors": [],
       "warnings": []
-    },
-    {
-      "file": "news/mlody-inwestor-chrzescijanski-zloto-nieruchomosci-nawyki.html",
-      "canonicalUrl": "https://polskieradio.cc/news/mlody-inwestor-chrzescijanski-zloto-nieruchomosci-nawyki",
-      "section": "news",
-      "valid": true,
-      "errors": [],
-      "warnings": []
-    },
-    {
-      "file": "news/czy-zyczliwosc-bez-granic-moze-nas-wyczerpac-biblia-o-madrym-pomaganiu.html",
-      "canonicalUrl": "https://polskieradio.cc/news/czy-zyczliwosc-bez-granic-moze-nas-wyczerpac-biblia-o-madrym-pomaganiu",
-      "section": "news",
-      "valid": true,
-      "errors": [],
-      "warnings": []
     }
-  ],
-  "lastInstantIndexingAt": "2026-11-28T05:06:17.160Z"
+  ]
 }

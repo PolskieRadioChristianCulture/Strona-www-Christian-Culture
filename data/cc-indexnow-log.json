@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "timestamp": "2026-12-01T17:40:40.287Z",
+      "level": "INFO",
+      "event": "INDEXNOW_ENQUEUED",
+      "count": 24,
+      "sampleUrls": [
+        "https://polskieradio.cc/finanse/cbdc-prawo-niedzielne-apokalipsa-13",
+        "https://polskieradio.cc/finanse",
+        "https://polskieradio.cc/news/sprawozdanie-misyjne-listopad-2026",
+        "https://polskieradio.cc/news/adwent-bez-religijnych-zludzen-na-kogo-naprawde-czekasz",
+        "https://polskieradio.cc/news/czy-zaplace-kare-finansowa-w-kosciele-grzywny-laska"
+      ]
+    },
+    {
+      "timestamp": "2026-12-01T17:38:36.965Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMITTED",
+      "httpStatus": 200,
+      "urlCount": 2,
+      "maskedKey": "cc77...8e"
+    },
+    {
+      "timestamp": "2026-12-01T17:38:34.739Z",
+      "level": "INFO",
+      "event": "INDEXNOW_ENQUEUED",
+      "count": 24,
+      "sampleUrls": [
+        "https://polskieradio.cc/finanse/cbdc-prawo-niedzielne-apokalipsa-13",
+        "https://polskieradio.cc/finanse",
+        "https://polskieradio.cc/news/sprawozdanie-misyjne-listopad-2026",
+        "https://polskieradio.cc/news/adwent-bez-religijnych-zludzen-na-kogo-naprawde-czekasz",
+        "https://polskieradio.cc/news/czy-zaplace-kare-finansowa-w-kosciele-grzywny-laska"
+      ]
+    },
+    {
       "timestamp": "2026-11-28T05:06:17.158Z",
       "level": "INFO",
       "event": "INDEXNOW_SUBMIT_SUCCESS",

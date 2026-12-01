@@ -41,6 +41,7 @@ export const AUTHORS: Record<string, Author> = {
 };
 
 export const BREAKING_NEWS: string[] = [
+  "SPRAWOZDANIE MISYJNE LISTOPAD 2026: 3 144 aktywnych użytkowników z 37 krajów świata (GA4) i 31,32 godz. strumienia w dobowym raporcie — oficjalny raport Cezarego Rogowskiego (https://polskieradio.cc/news/sprawozdanie-misyjne-listopad-2026)",
   "PIERWSZA NIEDZIELA ADWENTU | NOWY ARTYKUŁ CCN BIBLIA & TEOLOGIA: Adwent bez religijnych złudzeń. Na kogo naprawdę czekasz? Historia od 380 r., CBOS i egzegeza UBG (Tt 2:11–14; Mt 24–25) — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/adwent-bez-religijnych-zludzen-na-kogo-naprawde-czekasz)",
   "NOWY ARTYKUŁ CCN NEWS & BIBLIA: Czy będę musiał zapłacić karę finansową w Kościele? Dekret KEP, stawki na 2027 r. i dar łaski, którego nie kupisz — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/czy-zaplace-kare-finansowa-w-kosciele-grzywny-laska)",
   "NOWY ARTYKUŁ eM (@MCC): Miłość do bliźniego w praktyce: jeden telefon, który może zmienić dzień — analiza naukowa i egzegeza Łk 10:25–37 UBG Cezarego Rogowskiego (https://polskieradio.cc/news/milosc-do-blizniego-w-praktyce-jeden-telefon-ktory-moze-zmienic-dzien)",
@@ -107,6 +108,98 @@ export const BREAKING_NEWS: string[] = [
 ];
 
 export const INITIAL_ARTICLES: Article[] = [
+  {
+    "id": "art-sprawozdanie-misyjne-listopad-2026",
+    "title": "Sprawozdanie misyjne Christian Culture za listopad 2026: 37 krajów świata, 3 144 aktywnych użytkowników i nieprzerwana misja Słowa",
+    "slug": "sprawozdanie-misyjne-listopad-2026",
+    "seoTitle": "Sprawozdanie misyjne CC — Listopad 2026 (GA4 i Radio)",
+    "metaDescription": "Oficjalne sprawozdanie misyjne Christian Culture za listopad 2026: 3 144 użytkowników z 37 krajów (GA4), raport radia oraz nowe narzędzia biblijne.",
+    "excerpt": "Z głęboką wdzięcznością wobec Boga i naszych Patronów prezentujemy oficjalne, transparentne sprawozdanie misyjne Christian Culture za listopad 2026 roku. Zestawienie łączy pełne miesięczne statystyki Google Analytics 4 (1–30 listopada 2026) z dobowym raportem serwerów strumieniowych Radia Christian Culture, Biblii Audio oraz Christian Culture Global. W minionym miesiącu nasz główny portal odwiedziło 3 144 aktywnych użytkowników z 37 krajów świata (4 477 sesji, 9 644 odsłon), a na portalu społecznościowym LUMINA wskaźnik zaangażowania sięgnął 69,0%.",
+    "content": [
+      "1. Wiara ze słuchania i wierność Słowu Bożemu (Rz 10:17; Iz 55:11 UBG)",
+      "Miniony listopad 2026 roku był w Misji Christian Culture czasem wyjątkowej dynamiki, modlitwy i oddania na rzecz bezpłatnego głoszenia Ewangelii w świecie cyfrowym. Wszystko, co budujemy — od całodobowych stacji radiowych i Biblii Audio, przez interlinearną MojaBiblia CC, aż po nowe portale ewangelizacyjne — opiera się na apostolskim fundamencie: „Wiara więc jest ze słuchania, a słuchanie – przez słowo Boże” (Rz 10:17 UBG).",
+      "Ufamy obietnicy zapisanej u proroka Izajasza: „Tak będzie z moim słowem, które wyjdzie z moich ust: nie wróci do mnie na próżno, ale uczyni to, co mi się podoba, i poszczęści mu się w tym, do czego je poślę” (Iz 55:11 UBG). Z pełną transparentnością dzielimy się dzisiaj oficjalnymi danymi Google Analytics 4 za cały listopad 2026 r. oraz najnowszym raportem naszych serwerów strumieniowych.",
+      "2. Statystyki Google Analytics 4 (1–30 listopada 2026): 3 144 aktywnych użytkowników w 37 krajach",
+      "Pełny miesięczny odczyt Google Analytics 4 dla głównego ekosystemu polskieradio.cc (usługa G-Y4EFTVBPE3) za okres od 1 do 30 listopada 2026 roku potwierdza wyraźny, zdrowy zasięg międzynarodowy oraz głębokie zaangażowanie odbiorców:",
+      "• Zasięg i ruch ogólny: 3 144 aktywnych użytkowników (3 161 użytkowników łącznie), którzy zrealizowali 4 477 sesji oraz 9 644 odsłony stron i wygenerowali 39 198 zdarzeń w ekosystemie.",
+      "• Głębia uwagi: 1 752 sesje z wysokim zaangażowaniem, przy średnim czasie trwania jednej sesji wynoszącym 5 minut i 44 sekundy (344 sekundy).",
+      "• Geografia 37 państw: najwięcej aktywnych użytkowników odnotowano ze Stanów Zjednoczonych (1 466 użytkowników, 1 468 sesji), Portugalii (681 użytkowników, 682 sesje) oraz Polski (589 użytkowników, którzy wygenerowali aż 1 724 sesje — najwięcej powrotów na jednego odbiorcę). Silną obecność zanotowaliśmy także w Szwecji (106 użytkowników, 147 sesji), Irlandii (98 użytkowników), Niemczech (49 użytkowników, 124 sesje), Singapurze (25), Wielkiej Brytanii (23), Hiszpanii (18), Francji (17) i Chinach (15), a pojedyncze i grupowe wejścia docierały m.in. z Holandii, Indii, Austrii, Grecji, Japonii, Korei Południowej, Brazylii, Kanady, Australii oraz Filipin.",
+      "• Języki odbiorców: dominowały sesje w języku angielskim (1 679 aktywnych użytkowników / 1 752 sesje) i polskim (1 417 aktywnych użytkowników / 2 583 sesje), a także niemieckim (28 użytkowników), rosyjskim (27), chińskim (11) i francuskim (6) — łącznie w 17 językach przeglądarek.",
+      "• Najchętniej wybierane miejsca w ekosystemie: poza stroną główną (1 192 odsłony) odbiorcy najczęściej otwierali kanał /tvw-women-live (674 odsłony), interlinearną Biblię /mojabiblia (421 odsłon), wyszukiwarkę /wyszukiwarka (601 odsłon łącznie), /master-live (388 odsłon), odtwarzacz /player (259 odsłon), /biblia-spiewana-live (210 odsłon), /biblia-audio/ (203 odsłony), portal /news (203 odsłony), /spiewajmy-panu-live (197 odsłon), listę /topTEN/ (188 odsłon), Akademię Biblijną /akademia (167 odsłon), /zapolske-live (152 odsłony) oraz /ai/aplikacja (146 odsłon).",
+      "• Osobna usługa społecznościowa LUMINA (G-M24C85RG49): portal wspólnotowy odnotował w listopadzie 81 aktywnych użytkowników, 213 sesji, 481 odsłon i aż 147 sesji z zaangażowaniem (69,0% wskaźnika zaangażowania) przy średnim czasie sesji 6 minut i 26 sekund (386 sekund) w 9 krajach świata (m.in. USA, Polska, Irlandia, Niemcy, Wielka Brytania, Szwecja).",
+      "3. Raport serwerów strumieniowych: 46 sesji, 31,32 godziny słuchania i 1,78 GB audio w dobowym oknie pomiarowym",
+      "Równolegle z miesięcznym bilansem Google Analytics prezentujemy szczegółowy dobowy raport telemetryczny serwerów strumieniowych (00:00–23:59), który pokazuje, jak słuchacze korzystają ze stacji audio w ciągu całej doby — od nocnego czuwania po wieczorne wyciszenie:",
+      "• Łączny bilans doby: 46 sesji słuchania, 31,32 godziny łącznego czasu odsłuchu (Total Listening Hours – TLH) oraz 1,78 GB przesłanego strumienia audio w najwyższej jakości (oraz 13 emisji spotów autopromocyjnych misji).",
+      "• Podział na kanały radiowe: Radio Christian Culture zgromadziło 24 sesje (4,78 godziny odsłuchu na obu strumieniach), Biblia Audio Christian Culture odnotowała 17 sesji i 12,85 godziny bezpośredniego wsłuchiwania się w Pismo Święte, natomiast Christian Culture Global wygenerowało 5 sesji i aż 13,68 godziny emisji (w tym wielogodzinną nocną sesję ciągłą o godzinie 02:00).",
+      "• Geografia strumienia audio: w dobowym oknie geograficznym dominowała Polska — 26 sesji z 14 unikalnych adresów IP i 15,69 godziny słuchania (68,42% przypisanych sesji; m.in. Warszawa, Kozienice, Siedlce, Poznań, Ostrowiec Świętokrzyski, Gdańsk, Kraków, Rzeszów). Za granicą słuchano nas w Niemczech (7 sesji, 3 IP, 0,84 godz. — Monachium, Frankfurt nad Menem, Norden), Wielkiej Brytanii (2 sesje, 0,51 godz. — Coventry, Stalybridge), Algierii (2 sesje, 0,10 godz.), Szwecji (1 sesja w Malmö, 0,27 godz.) oraz w Stanach Zjednoczonych (Atlanta w stanie Georgia — 13,65 godziny nieprzerwanego odsłuchu).",
+      "4. Na jakich urządzeniach towarzyszy Wam Słowo Boże?",
+      "Zarówno dane Google Analytics 4, jak i telemetria serwerów radiowych potwierdzają, że Christian Culture towarzyszy Wam w drodze, w pracy i w domowym zaciszu:",
+      "• W raporcie Google Analytics 4 (cały listopad): smartfony i urządzenia mobilne wygenerowały 2 269 sesji (1 654 użytkowników), komputery stacjonarne i laptopy (Desktop) — 2 178 sesji (1 493 użytkowników), tablety — 50 sesji, a telewizory Smart TV — 3 sesje.",
+      "• W raporcie serwerów strumieniowych (44 sesje z rozpoznanym urządzeniem): liderem pod względem liczby uruchomień był Android — 28 sesji (63,64%, średni czas słuchania 15,57 minuty). Komputery Desktop odpowiadały za 11 sesji (25,00%) ze znakomitym średnim czasem 89,97 minuty (blisko półtorej godziny na sesję!), tablety iPad — za 4 sesje (9,09%, średnio aż 100,26 minuty), a inteligentne głośniki domowe (Smart Speaker) — za 1 sesję trwającą 37,29 minuty.",
+      "5. Kluczowe dzieła misyjne zrealizowane w listopadzie 2026",
+      "Listopad 2026 roku przyniósł uruchomienie i rozwój szeregu strategicznych narzędzi służących bezpłatnej ewangelizacji i codziennemu wzrostowi duchowemu:",
+      "• Kazania z Pasją (/kazania/): uruchomiliśmy nowy portal z biblioteką konspektów kazań biblijnych opartych na przekładzie UBG-2025, codzienną publikacją nowego materiału oraz możliwością bezpiecznego dzielenia się własnymi kazaniami (audio MP3, PDF, Dokumenty Google) przez zalogowanych użytkowników.",
+      "• Scrolluj Biblię (/sba oraz /sba/studium/): udostępniliśmy mobilny czytnik wersetów Pisma Świętego UBG z pełnym kontekstem rozdziału, trybem głębokiego studiowania i odtwarzaczem Biblii Audio.",
+      "• AI dla Jezusa (/ai/aplikacja): rozbudowaliśmy chrześcijańskiego asystenta AI o panele personalizacji oraz narzędzia zakotwiczone w zweryfikowanym tekście Biblii.",
+      "• Infolinia NADZIEJA (/infolinia-nadzieja/) oraz HOLOS 2027 (/holos): uruchomiliśmy ponadwyznaniowy wolontariat rozmów i wsparcia duchowego oraz chrześcijański system budowania zdrowych nawyków wiary.",
+      "• Biblia Audio CC i Kurs Codzienny „Z Biblią za Pan Brat”: opublikowaliśmy kolejne słuchowiska Księgi Rodzaju (w tym odcinek GEN-041) i kontynuowaliśmy nieprzerwaną codzienną publikację lekcji studium biblijnego (dochodząc do Dnia 59 w Księdze Wyjścia).",
+      "6. Zostań Patronem bezpłatnej Ewangelii („Wspieram to”)",
+      "Cały ekosystem Christian Culture — radio 24/7, Biblia Audio, Akademia Biblijna, MojaBiblia, Kazania z Pasją oraz portale CCN News — pozostaje w 100% bezpłatny, wolny od reklam komercyjnych i barier płatnego dostępu. Utrzymanie serwerów strumieniowych, baz danych i codziennej pracy twórczej jest możliwe wyłącznie dzięki Bożej łasce i dobrowolnemu wsparciu naszych Przyjaciół oraz Patronów.",
+      "Pismo Święte przypomina nam zasadę radosnego szafarstwa: „Każdy jak postanowił w swym sercu, tak niech zrobi, nie z żalem ani z przymusu, gdyż radosnego dawcę Bóg miłuje. A Bóg ma moc udzielić wam obficie wszelkiej łaski, abyście, mając zawsze wszystkiego pod dostatkiem, obfitowali we wszelki dobry uczynek” (2 Kor 9:7–8 UBG).",
+      "Jeśli audycje Polskiego Radia CC, konspekty kazań czy codzienne rozważania wzmacniają Twoją wiarę, możesz wesprzeć misję poprzez bezpieczną stronę https://polskieradio.cc/wspieraj lub profil Patronite (patronite.pl/osobowoscplus), klikając poniższy pomarańczowy przycisk „Wspieram to”.",
+      "PODSUMOWANIE REDAKCYJNE CCN",
+      "Listopad 2026 roku zamykamy z głębokim dziękczynieniem: 3 144 aktywnych użytkowników z 37 krajów w statystykach Google Analytics 4 oraz dziesiątki godzin ciągłego zasłuchania w Słowo Boże potwierdzają, że cyfrowa misja Christian Culture trafia do serc na całym świecie. Dziękujemy za każdą modlitwę, udostępnienie i dar serca.",
+      "WEZWANIE DO DZIAŁANIA I MODLITWA",
+      "Trzy kroki na początek grudnia 2026: 1. Podziękuj Bogu w modlitwie za 37 krajów, do których dotarła Ewangelia przez Polskie Radio CC, i módl się o nowych słuchaczy. 2. Poleć naszym bliskim portale /kazania/, /sba oraz radio na polskieradio.cc. 3. Rozważ stałe lub jednorazowe wsparcie misji przyciskiem „Wspieram to”, aby Słowo Boże mogło brzmieć bezpłatnie kolejnym tysiącom odbiorców."
+    ],
+    "category": "Misje i Społeczeństwo",
+    "categoryLabel": "CCN MISJE & RAPORT MIESIĘCZNY • LISTOPAD 2026",
+    "publishedAt": "2026-12-01T18:30:00+01:00",
+    "dateFormatted": "1 grudnia 2026",
+    "author": AUTHORS.cezary,
+    "imageUrl": "/images/news/art-sprawozdanie-misyjne-listopad-2026.jpg",
+    "imageAlt": "Cezary i Wioletta Rogowscy — Założyciele Misji Christian Culture, PolskieRadio.cc oraz portalu Lumina",
+    "imageCaption": "Cezary i Wioletta Rogowscy — Założyciele Misji Christian Culture, PolskieRadio.cc oraz portalu społecznościowego Lumina.",
+    "readTimeMinutes": 7,
+    "isHero": false,
+    "isPopular": true,
+    "popularRank": 1,
+    "tags": [
+      "@CezaryRogowski",
+      "@WiolettaRogowska",
+      "@ChristianCulture",
+      "@PolskieRadioCC",
+      "@Lumina",
+      "@BibliaAudio",
+      "#MisjaCC",
+      "#SprawozdanieMisyjne",
+      "#Listopad2026",
+      "#Ewangelizacja",
+      "#GoogleAnalytics",
+      "#WspieramTo",
+      "#Patronat",
+      "#UBG"
+    ],
+    "scriptureReference": {
+      "verse": "Rz 10:17; Iz 55:11; 2 Kor 9:7–8 (UBG)",
+      "text": "Wiara więc jest ze słuchania, a słuchanie – przez słowo Boże. Tak będzie z moim słowem, które wyjdzie z moich ust: nie wróci do mnie na próżno, ale uczyni to, co mi się podoba, i poszczęści mu się w tym, do czego je poślę.",
+      "strongCode": "G4102"
+    },
+    "sources": [
+      {
+        "label": "Google Analytics 4 (1–30.11.2026) i Statystyki Serwerów Strumieniowych Christian Culture Global",
+        "url": "https://polskieradio.cc/o-nas"
+      },
+      {
+        "label": "Uwspółcześniona Biblia Gdańska (UBG) — MojaBiblia CC",
+        "url": "https://polskieradio.cc/mojabiblia"
+      }
+    ],
+    "sourceCitation": {
+      "sourceName": "Google Analytics 4 (1–30 listopada 2026) & Statystyki serwerów strumieniowych Christian Culture Global",
+      "sourceUrl": "https://polskieradio.cc/o-nas"
+    }
+  },
   {
     "id": "art-adwent-bez-religijnych-zludzen-na-kogo-naprawde-czekasz",
     "title": "Adwent bez religijnych złudzeń. Na kogo naprawdę czekasz?",
