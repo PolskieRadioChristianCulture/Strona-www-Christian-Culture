@@ -154,7 +154,7 @@ test('ordinary Web Push continues to render without Firebase envelope', async ()
 for (const [name, data, expected] of [
     ['Firebase direct-message click', { FCM_MSG: { data: { type: 'direct_message', senderId: 'anna', messageId: 'm1' } } }, '/mess?openChat=anna&messageId=m1'],
     ['direct-message click carries sender name to the room', { type: 'direct_message', senderId: 'kid1', senderName: 'Syn', messageId: 'm2' }, '/mess?openChat=kid1&messageId=m2&name=Syn'],
-    ['public chat with sender', { type: 'public_chat', senderId: 'anna' }, '/lumina?openPublicChat=1'],
+    ['public chat with sender', { type: 'public_chat', senderId: 'anna' }, '/mess?room=public&openPublicChat=1'],
     ['foreign redirect rejected', { url: 'https://example.org/' }, '/lumina'],
     ['daily course opens its canonical lesson', { type:'daily_course_lesson', url:'https://polskieradio.cc/akademia/kurscodzienny/dzien-08' }, '/akademia/kurscodzienny/dzien-08'],
     ['owner test opens lesson without fabricating a chat', { FCM_MSG:{data:{type:'owner_push_test',url:'https://polskieradio.cc/akademia/kurscodzienny/dzien-08'}} }, '/akademia/kurscodzienny/dzien-08'],

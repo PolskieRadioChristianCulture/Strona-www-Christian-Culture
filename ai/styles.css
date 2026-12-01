@@ -5881,3 +5881,514 @@ body.ambient-bg-off .main-workspace {
   border-color: rgba(255, 255, 255, 0.08);
   cursor: not-allowed;
 }
+
+/* Dowolne aplikacje przez MCP (@007, 2026-11-29) */
+.custom-apps-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px 14px;
+  margin: 10px 0 16px;
+}
+.custom-apps-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #d6d3cb;
+}
+.custom-apps-field input {
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.04);
+  color: #f4f2ec;
+  font-size: 14px;
+}
+.custom-apps-field input:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 1px;
+}
+.custom-apps-error {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: #fca5a5;
+  font-size: 13px;
+}
+.custom-apps-submit {
+  grid-column: 1 / -1;
+  justify-self: start;
+  min-height: 44px;
+}
+.custom-app-card {
+  flex-wrap: wrap;
+}
+.custom-app-card .plugin-card-actions > a.connect-btn {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+.custom-app-tools {
+  flex-basis: 100%;
+  width: 100%;
+}
+.custom-app-status {
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: #cfcdc5;
+}
+.custom-app-tools .mcp-tool-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.custom-app-run {
+  min-height: 44px;
+  margin-left: auto;
+}
+.custom-apps-list {
+  display: grid;
+  gap: 12px;
+}
+.custom-app-card {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 10px 14px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(196, 163, 90, 0.38);
+  background: linear-gradient(145deg, rgba(196, 163, 90, 0.1), rgba(20, 20, 26, 0.92));
+}
+.custom-app-card .plugin-card-icon {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+}
+.custom-app-card .plugin-card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+.custom-app-card .plugin-card-name {
+  color: #f4f2ec;
+  font-size: 15px;
+}
+.custom-app-card .plugin-card-tagline {
+  color: #cfcdc5;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.custom-app-card .plugin-card-actions,
+.custom-app-card .custom-app-tools {
+  grid-column: 1 / -1;
+}
+.custom-app-card .plugin-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.custom-app-tools .mcp-tool-list {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  max-height: 320px;
+  overflow: auto;
+  display: grid;
+  gap: 6px;
+}
+.custom-app-tools .mcp-tool-item {
+  padding: 6px 8px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 12px;
+  color: #d6d3cb;
+}
+.custom-app-tools .mcp-tool-item > span {
+  flex: 1 1 200px;
+  min-width: 0;
+}
+
+/* ===== Katalog wtyczek — style bazowe (@007, 2026-11-29: karty renderowały się jako goły tekst) ===== */
+.connect-section {
+  margin: 0 0 18px;
+  padding: 16px 18px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.025);
+}
+.connect-section-title {
+  margin: 0 0 10px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #f4f2ec;
+}
+.plugins-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+  gap: 12px;
+}
+.plugin-card {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 10px 12px;
+  align-content: start;
+  padding: 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(20, 20, 26, 0.7);
+  transition: border-color 160ms ease, background-color 160ms ease;
+}
+.plugin-card:hover {
+  border-color: rgba(196, 163, 90, 0.45);
+}
+.plugin-card--connected {
+  border-color: rgba(72, 168, 92, 0.45);
+  background: linear-gradient(145deg, rgba(72, 168, 92, 0.08), rgba(20, 20, 26, 0.85));
+}
+.plugin-card-icon {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+}
+.plugin-card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+.plugin-card-name {
+  font-size: 14px;
+  color: #f4f2ec;
+}
+.plugin-card-tagline {
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: #b9b6ad;
+  overflow-wrap: anywhere;
+}
+.plugin-card-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.plugin-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+}
+.plugin-badge--on {
+  background: rgba(72, 168, 92, 0.16);
+  color: #8be09a;
+  border: 1px solid rgba(72, 168, 92, 0.4);
+}
+.plugin-badge--off {
+  background: rgba(230, 184, 76, 0.1);
+  color: var(--gold);
+  border: 1px solid rgba(230, 184, 76, 0.3);
+}
+.plugin-card-actions > .connect-btn,
+.scholar-pkg-actions > .connect-btn,
+.connect-row-actions > .connect-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  text-decoration: none;
+  cursor: pointer;
+}
+.connect-btn--connect {
+  background: rgba(230, 184, 76, 0.16);
+  border-color: var(--gold);
+  color: #f6e7bd;
+}
+.connect-btn--disconnect {
+  border-color: rgba(255, 255, 255, 0.18);
+  background: transparent;
+  color: #cfcdc5;
+}
+.connect-btn--lumimes,
+.connect-btn--copy {
+  border-color: rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.05);
+  color: #e8e5dc;
+}
+.connect-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  padding: 10px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+.connect-row:first-of-type {
+  border-top: 0;
+}
+.connect-row-label {
+  color: #e8e5dc;
+  font-size: 14px;
+}
+.connect-row-actions > .connect-btn {
+  min-height: 44px;
+}
+.mcp-tool-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 6px;
+}
+.mcp-tool-item {
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: #cfcdc5;
+}
+.mcp-tool-item code {
+  color: var(--gold);
+  font-size: 12px;
+}
+
+/* ===== Integracje + Proponowane integracje (@007, 2026-11-29) ===== */
+.integrations-hub {
+  border: 0;
+  background: transparent;
+  padding: 0;
+}
+.integrations-hub-title {
+  margin: 0 0 10px 4px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #b9b6ad;
+}
+.integrations-subtitle {
+  margin: 18px 0 10px 4px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #b9b6ad;
+}
+.integrations-card {
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  overflow: hidden;
+}
+.integrations-nav-row {
+  width: 100%;
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 18px;
+  border: 0;
+  background: transparent;
+  color: #f4f2ec;
+  font-size: 15px;
+  text-align: left;
+  cursor: pointer;
+}
+.integrations-nav-row + .integrations-nav-row {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+.integrations-nav-row:hover,
+.integrations-nav-row:focus-visible {
+  background: rgba(255, 255, 255, 0.04);
+}
+.integrations-nav-icon {
+  width: 24px;
+  text-align: center;
+  font-size: 20px;
+  color: #d6d3cb;
+}
+.integrations-nav-label {
+  flex: 1;
+}
+.integrations-chevron {
+  font-size: 22px;
+  color: #85837d;
+}
+.integrations-row {
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 10px 8px 18px;
+}
+.integrations-row + .integrations-row {
+  border-top: 1px solid rgba(255, 255, 255, 0.04);
+}
+.integrations-logo {
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1;
+}
+.integrations-logo.is-text {
+  font-size: 11px;
+  letter-spacing: -0.02em;
+}
+.integrations-meta {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.integrations-name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #f4f2ec;
+  font-size: 15px;
+  font-weight: 500;
+}
+.integrations-beta {
+  padding: 1px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #b9b6ad;
+  font-size: 11px;
+  font-weight: 500;
+}
+.integrations-hint {
+  color: #85837d;
+  font-size: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.integrations-connect {
+  flex: 0 0 auto;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: #b9b6ad;
+  font-size: 15px;
+  cursor: pointer;
+}
+.integrations-connect:hover,
+.integrations-connect:focus-visible {
+  color: var(--gold);
+  background: rgba(230, 184, 76, 0.08);
+}
+.integrations-connect.is-connected {
+  color: #8be09a;
+}
+.integrations-note {
+  margin: 10px 4px 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #85837d;
+}
+@media (max-width: 480px) {
+  .integrations-hint {
+    white-space: normal;
+  }
+}
+
+/* ===== Kalendarz Google w Integracjach (@007, 2026-11-29) ===== */
+.gcal-panel {
+  margin-top: 12px;
+  padding: 14px 16px;
+}
+.gcal-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  color: #f4f2ec;
+  font-size: 15px;
+}
+.gcal-panel-badge {
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.gcal-panel-badge--on { background: rgba(72, 168, 92, 0.16); color: #8be09a; border: 1px solid rgba(72, 168, 92, 0.4); }
+.gcal-panel-badge--warn { background: rgba(245, 158, 11, 0.14); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.4); }
+.gcal-panel-badge--err { background: rgba(239, 68, 68, 0.14); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.4); }
+.gcal-panel-error {
+  margin: 8px 0 0;
+  color: #fca5a5;
+  font-size: 12.5px;
+  overflow-wrap: anywhere;
+}
+.gcal-panel-list {
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 6px;
+}
+.gcal-panel-list li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 13px;
+}
+.gcal-panel-when {
+  flex: 0 0 auto;
+  color: var(--gold);
+  font-variant-numeric: tabular-nums;
+}
+.gcal-panel-what {
+  flex: 1 1 160px;
+  min-width: 0;
+  color: #e8e5dc;
+  overflow-wrap: anywhere;
+}
+.gcal-panel-empty {
+  color: #85837d;
+}
+.gcal-panel-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.gcal-panel-actions > .connect-btn {
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.gcal-panel-note {
+  margin: 10px 0 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #85837d;
+}

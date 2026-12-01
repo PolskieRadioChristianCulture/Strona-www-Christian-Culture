@@ -412,7 +412,7 @@ class HolosCalendarSyncEngine {
 
         const body = {
             summary,
-            description: `${description ? description + '\n\n' : ''}[Utworzono w HOLOS Life OS · polskieradio.cc/holos]`,
+            description: `${description ? description + '\n\n' : ''}[Utworzono w HOLOS Life OS · PolskieRadio.cc/holos]`,
             start: { dateTime: new Date(startTime).toISOString() },
             end: { dateTime: new Date(endTime).toISOString() }
         };

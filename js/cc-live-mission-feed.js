@@ -30,11 +30,11 @@ export const mcDb = getFirestore(mcApp);
 
 export const DEFAULT_CCN_NEWS_ITEMS = [
     { topic: "DZIŚ W EKOSYSTEMIE", text: "Nowe rozważania „Dobrze, że jesteś” (Cezary Rogowski) oraz „Cuda Każdego Dnia” (Andrzej Thiel)" },
-    { topic: "BIBLIA ŚPIEWANA LIVE 24/7", text: "Śpiewane Przypowieści Salomona z dynamicznym karaoke TV na żywo (polskieradio.cc/biblia-spiewana-live)" },
-    { topic: "CELUJEMY W PIERWSZY MILION", text: "Licznik aktywności ekosystemu na żywo na polskieradio.cc/milion" },
-    { topic: "PORTAL LUMINA", text: "Społeczność wiary, profile autorów i dyskusje na polskieradio.cc/lumina" },
-    { topic: "AKADEMIA BIBLIJNA", text: "Kurs Codzienny „Z Biblią za Pan Brat” na polskieradio.cc/akademia" },
-    { topic: "INTERLINEARNA MOJA BIBLIA", text: "Kody Stronga, hebrajski i greka na polskieradio.cc/mojabiblia" },
+    { topic: "BIBLIA ŚPIEWANA LIVE 24/7", text: "Śpiewane Przypowieści Salomona z dynamicznym karaoke TV na żywo (PolskieRadio.cc/biblia-spiewana-live)" },
+    { topic: "CELUJEMY W PIERWSZY MILION", text: "Licznik aktywności ekosystemu na żywo na PolskieRadio.cc/milion" },
+    { topic: "PORTAL LUMINA", text: "Społeczność wiary, profile autorów i dyskusje na PolskieRadio.cc/lumina" },
+    { topic: "AKADEMIA BIBLIJNA", text: "Kurs Codzienny „Z Biblią za Pan Brat” na PolskieRadio.cc/akademia" },
+    { topic: "INTERLINEARNA MOJA BIBLIA", text: "Kody Stronga, hebrajski i greka na PolskieRadio.cc/mojabiblia" },
     { topic: "BEZPŁATNA BIBLIA PAPIEROWA", text: "Wyślij bezpłatny SMS: BIBLIA pod numer 507 821 789" },
     { topic: "INFOLINIA NADZIEJA CC", text: "Darmowa linia wsparcia duchowego i modlitwy: +48 730 958 583" }
 ];
@@ -43,11 +43,17 @@ export function rdsHtml(message) {
     return `<span style="background: #FF0033; color: #FFFFFF; padding: 2px 10px; border-radius: 4px; font-weight: 900; font-family: 'Montserrat', sans-serif; margin-right: 15px; display: inline-block; box-shadow: 0 0 10px rgba(255,0,51,0.6);"><i class="fa-solid fa-bullhorn"></i> WIADOMOŚĆ SPECJALNA RDS</span> <span style="color: #FFD700; font-weight: 800; margin-right: 25px;">${message}</span> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`;
 }
 
+// Zapis adresu w tekście paska: „PolskieRadio.cc” (L0 01.12.2026). Tylko sama domena w zwykłym
+// tekście — bez e-maili, subdomen, atrybutów i adresów z https:// (domena jest nieczuła na wielkość liter).
+export function displayDomain(text) {
+    return String(text ?? '').replace(/(?<![\w@.\-\/"'=])polskieradio\.cc(?![\w\-])/g, 'PolskieRadio.cc');
+}
+
 export function ccnNewsHtml(items) {
     const list = Array.isArray(items) && items.length > 0 ? items : DEFAULT_CCN_NEWS_ITEMS;
     const body = list.map((item, idx) => {
         const prefix = idx > 0 ? `<span style="color: #C4A35A; margin-right: 12px;">✦</span>` : '';
-        return `${prefix}<span style="color: #f3d993; font-weight: 800; font-family: 'Montserrat', sans-serif;">${item.topic}:</span> <span style="color: #FFFFFF; font-weight: 600;">${item.text}</span>`;
+        return `${prefix}<span style="color: #f3d993; font-weight: 800; font-family: 'Montserrat', sans-serif;">${displayDomain(item.topic)}:</span> <span style="color: #FFFFFF; font-weight: 600;">${displayDomain(item.text)}</span>`;
     }).join(' &nbsp;&nbsp;&nbsp;&nbsp; ');
 
     return `<span style="background: linear-gradient(135deg, #FFD700 0%, #C4A35A 50%, #8A6E35 100%); color: #000000; padding: 2px 10px; border-radius: 4px; font-weight: 900; font-family: 'Montserrat', sans-serif; margin-right: 15px; display: inline-block; box-shadow: 0 0 12px rgba(196,163,90,0.4);"><i class="fa-solid fa-newspaper"></i> WIADOMOŚCI CCN</span> ${body} &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`;

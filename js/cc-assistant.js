@@ -200,6 +200,7 @@
     '/go',
     '/lumina',
     '/mess',
+    '/ai', // AI dla Jezusa — cel przycisku po wywołaniu „@AI dla Jezusa” (@007, 29.11.2026)
     '/wyszukiwarka',
     '/biblia-audio',
     '/mojabiblia',
@@ -1835,6 +1836,45 @@
       };
     }
 
+    // „@” (L0 29.11.2026): pytanie do wywołanej AI + odpowiedź z jej imieniem i awatarem.
+    appendMentionExchange(text, persona) {
+      const cleanText = SafetyPolicy.sanitizeText(text, 500);
+      if (!cleanText) return { ok: false, error: 'EMPTY_MESSAGE' };
+      const uid = this.getCurrentUserId();
+      const thread = this.ensureInitialized(uid);
+      const now = Date.now();
+      const userMsg = {
+        id: `user-${now}-${Math.random().toString(36).slice(2, 6)}`,
+        senderId: uid,
+        senderName: 'Ty',
+        role: 'user',
+        text: cleanText,
+        timestamp: now,
+      };
+      const botMsg = {
+        id: `mention-${now}-${Math.random().toString(36).slice(2, 6)}`,
+        senderId: String(persona.id || 'ai'),
+        senderName: String(persona.name || 'AI'),
+        personaName: String(persona.name || 'AI'),
+        personaAvatar: String(persona.avatar || ''),
+        role: 'assistant',
+        text: `${persona.name} przygotowuje odpowiedź…`,
+        timestamp: now + 1,
+      };
+      this._saveMessages([...thread, userMsg, botMsg], uid);
+      return { ok: true, userMessage: userMsg, assistantMessage: botMsg };
+    }
+
+    updateMessage(id, patch) {
+      const uid = this.getCurrentUserId();
+      const thread = this.getMessages(uid);
+      const idx = thread.findIndex((m) => m && m.id === id);
+      if (idx === -1) return false;
+      thread[idx] = { ...thread[idx], ...patch };
+      this._saveMessages(thread, uid);
+      return true;
+    }
+
     clearCurrentThread() {
       const uid = this.getCurrentUserId();
       const key = this._storageKey(uid);
@@ -2104,8 +2144,16 @@
           input.value = '';
           const showcase = view.querySelector('#ccAsstShowcase');
           if (showcase) showcase.classList.add('is-collapsed');
+          if (this.handleMention(val)) return;
           this.sendUserQuery(val);
         });
+        // „@” — podpowiedzi rozmówców (moduł wspólny z czatem pływającym LUMI MESS)
+        const attachMentions = () => {
+          if (typeof root.ccEnsureLumiMentions !== 'function' || typeof root.ccLumiMentionTargets !== 'function') return;
+          root.ccEnsureLumiMentions((LM) => LM.attach(input, { getTargets: root.ccLumiMentionTargets, container: form }));
+        };
+        attachMentions();
+        input.addEventListener('focus', attachMentions);
       }
 
       // Bind header tools
@@ -2344,16 +2392,19 @@
         const meta = root.document.createElement('div');
         meta.className = 'cc-asst-msg-meta';
         if (isBot) {
+          // „@”: odpowiedź wywołanej AI ma jej imię i awatar
+          const whoName = msg.personaName || asst.name;
+          const whoAvatar = msg.personaAvatar || asst.avatar;
           const img = root.document.createElement('img');
           img.className = 'cc-asst-msg-meta-avatar';
-          img.src = asst.avatar;
-          img.alt = asst.name;
+          img.src = whoAvatar;
+          img.alt = whoName;
           img.width = 22;
           img.height = 22;
           img.onerror = function () { if (this.src !== asst.avatarFallback) this.src = asst.avatarFallback; };
           meta.appendChild(img);
           const nameSpan = root.document.createElement('span');
-          nameSpan.textContent = asst.name;
+          nameSpan.textContent = whoName;
           meta.appendChild(nameSpan);
         } else {
           meta.textContent = msg.senderName || 'Ty';
@@ -2362,8 +2413,12 @@
 
         const bubble = root.document.createElement('div');
         bubble.className = 'cc-asst-bubble';
-        // Safe textContent rendering prevents XSS (T14)
-        bubble.textContent = msg.text || '';
+        // Safe textContent rendering prevents XSS (T14); wzmianka „@” — HTML tylko z escapowaniem (highlightHtml)
+        if (!isBot && root.LumiMentions && typeof root.ccLumiMentionTargets === 'function' && String(msg.text || '').includes('@')) {
+          bubble.innerHTML = root.LumiMentions.highlightHtml(msg.text || '', root.ccLumiMentionTargets());
+        } else {
+          bubble.textContent = msg.text || '';
+        }
         item.appendChild(bubble);
 
         if (isBot && msg.assistantPayload && Array.isArray(msg.assistantPayload.actions)) {
@@ -2412,6 +2467,83 @@
         if (scrollBody) scrollBody.scrollTop = scrollBody.scrollHeight;
         list.scrollTop = list.scrollHeight;
       }
+    },
+
+    // „@” (L0 29.11.2026): @AI dla Jezusa / @Rut / @Lea / @Noemi / @Miriam → odpowiedź tej AI tutaj;
+    // @Osoba → rozmowa 1:1 z wpisaną treścią (użytkownik sam wysyła).
+    handleMention(text) {
+      const LM = root && root.LumiMentions;
+      if (!LM || typeof root.ccLumiMentionTargets !== 'function') return false;
+      const m = LM.parseMention(text, root.ccLumiMentionTargets());
+      if (!m) return false;
+      const target = m.target;
+      if (target.type === 'person') {
+        if (typeof root.openChatWith !== 'function') return false;
+        this.closeAssistantView();
+        root.openChatWith(target.name, target.id);
+        if (m.rest) {
+          setTimeout(() => {
+            const dm = root.document.getElementById('activeChatInput');
+            if (!dm) return;
+            dm.value = m.rest;
+            dm.focus();
+            if (typeof root.handleActiveChatInputChange === 'function') root.handleActiveChatInputChange(dm.value);
+          }, 300);
+        }
+        return true;
+      }
+      if (!m.rest) {
+        const input = root.document.getElementById('ccAsstInput');
+        if (input) { input.value = `@${target.name} `; input.focus(); }
+        return true;
+      }
+      const res = conversationAdapter.appendMentionExchange(text, target);
+      if (!res.ok) return false;
+      this.renderMessages();
+      const botId = res.assistantMessage.id;
+      const finish = (reply, actions) => {
+        conversationAdapter.updateMessage(botId, { text: reply, assistantPayload: { actions } });
+        this.renderMessages();
+      };
+      const isAidj = target.api === 'ai-dla-jezusa';
+      const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+      const timer = ctrl ? setTimeout(() => ctrl.abort(), isAidj ? 30000 : 9000) : null;
+      const url = isAidj ? '/api/ai-dla-jezusa/v1/chat' : '/api/lumi-chat';
+      const body = isAidj
+        ? { message: m.rest, history: [], assistantId: 'ai-dla-jezusa', preferredModel: 'auto', responseDepth: 'balanced', module: 'lumi-mess' }
+        : { assistantId: target.id, message: m.rest, history: [] };
+      const fallback = () => {
+        if (isAidj) {
+          finish('AI dla Jezusa nie odpowiada w tej chwili. Spróbuj za chwilę albo otwórz pełną aplikację.',
+            [{ type: 'open_url', url: '/ai', label: 'Otwórz AI dla Jezusa', primary: true }]);
+        } else {
+          const routed = IntentRouter.route(m.rest);
+          finish(routed.replyText, routed.actions || []);
+        }
+      };
+      root.fetch(url, {
+        method: 'POST',
+        signal: ctrl ? ctrl.signal : undefined,
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(body),
+      })
+        .then((r) => (r.ok ? r.json() : null))
+        .then((data) => {
+          if (timer) clearTimeout(timer);
+          if (data && data.ok && data.reply) {
+            const actions = isAidj
+              ? [{ type: 'open_url', url: '/ai', label: 'Kontynuuj w AI dla Jezusa', primary: true }]
+              : (Array.isArray(data.actions) ? data.actions.filter((a) => a && a.url && SafetyPolicy.isAllowedPublicUrl(a.url)).map((a) => ({ type: 'open_url', url: a.url, label: a.label })) : []);
+            finish(String(data.reply), actions);
+          } else {
+            fallback();
+          }
+        })
+        .catch(() => {
+          if (timer) clearTimeout(timer);
+          fallback();
+        });
+      return true;
     },
 
     sendUserQuery(queryText) {

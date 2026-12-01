@@ -11,12 +11,12 @@ test('dedicated LUMI page reuses the complete canonical chat with separate SEO a
   const doc = win.document;
   assert.equal(doc.querySelector('link[rel="manifest"]').getAttribute('href'), '/manifest-lumi.json');
   assert.equal(doc.querySelector('link[rel="canonical"]').getAttribute('href'), 'https://polskieradio.cc/mess');
-  assert.equal(doc.querySelector('#lumiTitle').textContent, 'LUMI Messenger');
+  assert.equal(doc.querySelector('#lumiTitle').textContent, 'LUMI MESS'); // @007 etap 2 (L0 30.11.2026): jedna nazwa aplikacji
   assert.equal(doc.querySelector('#lumiOpen').disabled, true);
   for (const id of ['directMessagesModal','activeChatInput','messengerPrivateView','messengerPublicView','lumiInstall','lumiInstallHelp']) assert.ok(doc.getElementById(id), id);
   assert.ok(!doc.querySelector('script[src^="lumina-pwa-installer.js"]'));
   const manifest = JSON.parse(await readFile('manifest-lumi.json','utf8'));
-  assert.equal(manifest.name,'LUMI Messenger'); assert.equal(manifest.start_url,'/mess?source=lumi_app');
+  assert.equal(manifest.name,'LUMI MESS'); assert.equal(manifest.start_url,'/mess?source=lumi_app');
   for (const file of ['manifest.json','manifest-lumina.json']) assert.notEqual(manifest.id,JSON.parse(await readFile(file,'utf8')).id);
   const redirects = await readFile('_redirects','utf8');
   for (const alias of ['czat','lumi','messenger','lumimess']) assert.match(redirects,new RegExp('^/'+alias+' /mess 301$','m'));

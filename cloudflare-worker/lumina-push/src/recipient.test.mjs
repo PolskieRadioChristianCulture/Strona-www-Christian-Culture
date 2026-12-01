@@ -27,3 +27,15 @@ for (const scenario of [
     assert.equal(reads, scenario.reads);
   });
 }
+
+test('bez dubli: aplikacja LUMI MESS na Androidzie zastępuje przeglądarkę Androida tego konta (L0 01.12.2026)', async () => {
+  const { withoutAndroidBrowserDuplicates } = await import('./index.js');
+  const docs = [
+    { token: 'app', platform: 'android_native' },
+    { token: 'chrome-android', platform: 'android' },
+    { token: 'desktop', platform: 'web' },
+    { token: 'marked', platform: 'android', nativeApp: true },
+  ];
+  assert.deepEqual(withoutAndroidBrowserDuplicates(docs).map((d) => d.token), ['app', 'desktop']);
+  assert.deepEqual(withoutAndroidBrowserDuplicates(docs.slice(1)).map((d) => d.token), ['chrome-android', 'desktop'], 'bez aplikacji przeglądarka Androida dalej dostaje');
+});

@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { styleDomainHtml } from '../cc-domain-display-style.mjs'; // zapis „PolskieRadio.cc” w tekście (L0 01.12.2026)
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const DATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'wizytowki-katalog.json'), 'utf8'));
@@ -437,7 +438,7 @@ ${dataScript({ stations: STATIONS })}
   return html;
 }
 
-const K = katalog(), N = nabor();
+const K = styleDomainHtml(katalog()).html, N = styleDomainHtml(nabor()).html;
 for (const [rel, html] of [['wizytowki/index.html', K], ['wizytowki.html', K], ['wizytowka/index.html', N], ['wizytowka.html', N]]) {
   const out = path.join(ROOT, rel);
   fs.mkdirSync(path.dirname(out), { recursive: true });

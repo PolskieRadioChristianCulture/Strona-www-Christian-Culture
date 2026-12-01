@@ -128,6 +128,53 @@
     }
   ];
 
+  // ── WYWOŁANIA „@” W LUMI MESS (@007, L0 29.11.2026) ──
+  // @AI dla Jezusa / @Rut / @Lea / @Noemi / @Miriam — odpowiada AI w bieżącej rozmowie.
+  // @Osoba z listy LUMI MESS — otwiera rozmowę 1:1 i wysyła do niej wiadomość.
+  const LUMI_MENTION_AI = [
+    {
+      type: 'ai',
+      id: 'ai-dla-jezusa',
+      name: 'AI dla Jezusa',
+      aliases: ['AI'],
+      sub: 'Główny Asystent CC · odpowiedzi z Biblią UBG',
+      avatar: '/ai/assets/icon-ai-halo.webp',
+      api: 'ai-dla-jezusa'
+    }
+  ];
+  const LUMI_MENTIONS_SRC = '/components/lumi-mentions.js?v=20261129_mentions1';
+
+  function getLumiMentionTargets() {
+    const ai = LUMI_MENTION_AI.concat(ROTATING_ASSISTANTS.map(a => ({
+      type: 'ai',
+      id: a.id,
+      name: a.shortName,
+      sub: a.role,
+      avatar: a.circleAvatar || a.avatar,
+      api: 'lumi-chat'
+    })));
+    const people = (typeof COMMUNITY_MEMBERS !== 'undefined' ? COMMUNITY_MEMBERS : [])
+      .filter(m => m && !m.isPublic && m.name)
+      .map(m => ({ type: 'person', id: m.id, name: m.name, sub: m.badge || m.desc || '', avatar: m.avatar }));
+    return ai.concat(people);
+  }
+
+  function ensureLumiMentions(cb) {
+    if (window.LumiMentions) { cb(window.LumiMentions); return; }
+    let s = document.querySelector('script[data-lumi-mentions]');
+    if (!s) {
+      s = document.createElement('script');
+      s.src = LUMI_MENTIONS_SRC;
+      s.async = true;
+      s.setAttribute('data-lumi-mentions', '1');
+      document.head.appendChild(s);
+    }
+    s.addEventListener('load', () => { if (window.LumiMentions) cb(window.LumiMentions); });
+  }
+
+  window.ccLumiMentionTargets = getLumiMentionTargets;
+  window.ccEnsureLumiMentions = ensureLumiMentions;
+
   function getActiveAssistant() {
     try {
       const storedId = sessionStorage.getItem('cc_active_assistant_id');
@@ -3973,17 +4020,18 @@
                   <span class="cc-chat-msg-sender">Ty</span>
                   <span>${escapeHtml(entry.timeStr)}</span>
                 </div>
-                <div class="cc-chat-msg-bubble">${escapeHtml(entry.text)}</div>
+                <div class="cc-chat-msg-bubble">${window.LumiMentions ? window.LumiMentions.highlightHtml(entry.text, getLumiMentionTargets()) : escapeHtml(entry.text)}</div>
               </div>
             </div>
           `;
         }
+        const who = entry.persona || asst;
         return `
           <div class="cc-chat-msg-row">
-            <img loading="lazy" decoding="async" src="${escapeHtml(asst.avatar)}" alt="${escapeHtml(asst.name)}" class="cc-chat-msg-avatar" onerror="this.src='${escapeHtml(asst.avatarFallback)}'">
+            <img loading="lazy" decoding="async" src="${escapeHtml(who.avatar)}" alt="${escapeHtml(who.name)}" class="cc-chat-msg-avatar" onerror="this.src='${escapeHtml(asst.avatarFallback)}'">
             <div class="cc-chat-msg-content">
               <div class="cc-chat-msg-meta">
-                <span class="cc-chat-msg-sender">${escapeHtml(asst.name)}</span>
+                <span class="cc-chat-msg-sender">${escapeHtml(who.name)}</span>
                 <span>${escapeHtml(entry.timeStr)}</span>
               </div>
               <div class="cc-chat-msg-bubble">
@@ -4585,6 +4633,14 @@
     const composerPopover = document.getElementById('ccComposerPopover');
     const micBtn = document.getElementById('ccChatMicBtn');
     const scrollBottomBtn = document.getElementById('ccChatScrollBottomBtn');
+    if (chatInput) {
+      ensureLumiMentions((LM) => {
+        LM.attach(chatInput, {
+          getTargets: getLumiMentionTargets,
+          container: chatForm || chatInput.parentElement
+        });
+      });
+    }
 
     // @007 (L0 24.11.2026): pole pisania rośnie razem z wiadomością — widać cały tekst przed wysłaniem.
     const CC_TA_MAX = 132; // ok. 6 linii; dłuższy tekst przewija się wewnątrz pola
@@ -5053,11 +5109,15 @@
     }
 
     // Asystentka CC: wysyłanie wiadomości wyłącznie do wydzielonego strumienia wybranej asystentki
-    function sendAssistantMessage(text) {
+    function sendAssistantMessage(text, opts) {
       if (!text || !text.trim()) return;
       if (chatMode !== 'assistant') setChatMode('assistant');
       const cleanText = text.trim();
       const asst = getActiveAssistant();
+      // „@” (L0 29.11.2026): persona = wywołana AI; odpowiada w tej samej rozmowie, pytanie bez wzmianki.
+      const persona = opts && opts.persona ? opts.persona : null;
+      const questionText = persona && opts.question ? String(opts.question).trim() : cleanText;
+      const replier = persona || asst;
       const now = new Date();
       const timeStr = now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
 
@@ -5081,7 +5141,8 @@
 
       const typingEntry = {
         sender: 'assistant',
-        reply: `${asst.name} przygotowuje odpowiedź…`,
+        reply: `${replier.name} przygotowuje odpowiedź…`,
+        ...(persona ? { persona: { name: persona.name, avatar: persona.avatar } } : {}),
         actions: [],
         timeStr,
         _typing: true
@@ -5099,6 +5160,7 @@
           sender: 'assistant',
           reply: answer.reply,
           actions: answer.actions || [],
+          ...(persona ? { persona: { name: persona.name, avatar: persona.avatar } } : {}),
           timeStr: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
         };
         if (idx !== -1) list[idx] = entry;
@@ -5123,6 +5185,42 @@
         }
       } catch (_) {}
 
+      if (persona && persona.api === 'ai-dla-jezusa') {
+        const aiCtrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+        const aiTimer = aiCtrl ? setTimeout(() => aiCtrl.abort(), 30000) : null;
+        const aiFallback = {
+          reply: 'AI dla Jezusa nie odpowiada w tej chwili. Spróbuj za chwilę albo otwórz pełną aplikację.',
+          actions: [{ label: 'Otwórz AI dla Jezusa', url: '/ai' }]
+        };
+        fetch('/api/ai-dla-jezusa/v1/chat', {
+          method: 'POST',
+          signal: aiCtrl ? aiCtrl.signal : undefined,
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            message: questionText,
+            history: histSnapshot,
+            assistantId: 'ai-dla-jezusa',
+            preferredModel: 'auto',
+            responseDepth: 'balanced',
+            module: 'lumi-mess'
+          })
+        })
+          .then(r => r.ok ? r.json() : null)
+          .then(data => {
+            if (aiTimer) clearTimeout(aiTimer);
+            if (data && data.ok && data.reply) {
+              replaceTyping({ reply: String(data.reply), actions: [{ label: 'Kontynuuj w AI dla Jezusa', url: '/ai' }] });
+            } else {
+              replaceTyping(aiFallback);
+            }
+          })
+          .catch(() => {
+            if (aiTimer) clearTimeout(aiTimer);
+            replaceTyping(aiFallback);
+          });
+        return;
+      }
+
       const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
       const timer = ctrl ? setTimeout(() => ctrl.abort(), 7000) : null;
       fetch('/api/lumi-chat', {
@@ -5130,8 +5228,8 @@
         signal: ctrl ? ctrl.signal : undefined,
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          assistantId: asst.id,
-          message: cleanText,
+          assistantId: replier.id,
+          message: questionText,
           history: histSnapshot,
           ...(pinnedContext ? { context: pinnedContext } : {}),
           ...(activePlugins ? { activePlugins } : {})
@@ -5143,12 +5241,12 @@
           if (data && data.ok && data.reply) {
             replaceTyping({ reply: data.reply, actions: data.actions || [] });
           } else {
-            replaceTyping(getAssistantAnswer(cleanText, asst));
+            replaceTyping(getAssistantAnswer(questionText, replier));
           }
         })
         .catch(() => {
           if (timer) clearTimeout(timer);
-          replaceTyping(getAssistantAnswer(cleanText, asst));
+          replaceTyping(getAssistantAnswer(questionText, replier));
         });
     }
 
@@ -5454,12 +5552,48 @@
       if (!text) return;
       chatInput.value = '';
       if (window.ccAutosizeComposer) window.ccAutosizeComposer();
+      if (handleLumiMention(text)) return;
       if (chatMode === 'assistant') {
         sendAssistantMessage(text);
       } else {
         sendCommunityMessage(text);
       }
     });
+
+    // „@” (L0 29.11.2026): @AI → odpowiedź AI w rozmowie z asystentkami; @Osoba → rozmowa 1:1.
+    function handleLumiMention(text) {
+      const LM = window.LumiMentions;
+      if (!LM) return false;
+      const m = LM.parseMention(text, getLumiMentionTargets());
+      if (!m) return false;
+      const target = m.target;
+      if (!m.rest) {
+        // Samo „@Imię” — otwórz rozmowę i czekaj na treść.
+        if (target.type === 'person') {
+          const member = COMMUNITY_MEMBERS.find(x => x.id === target.id);
+          if (member) { setChatPartner(member); switchTab('live'); }
+        } else if (target.api === 'lumi-chat' && typeof window.selectAssistantAndRefresh === 'function') {
+          window.selectAssistantAndRefresh(target.id, true);
+        } else {
+          setChatMode('assistant');
+          chatInput.value = `@${target.name} `;
+          if (window.ccAutosizeComposer) window.ccAutosizeComposer();
+        }
+        chatInput.focus();
+        return true;
+      }
+      if (target.type === 'person') {
+        const member = COMMUNITY_MEMBERS.find(x => x.id === target.id);
+        if (!member) return false;
+        setChatPartner(member);
+        switchTab('live');
+        sendCommunityMessage(m.rest);
+        return true;
+      }
+      if (chatMode !== 'assistant') setChatMode('assistant');
+      sendAssistantMessage(text, { persona: target, question: m.rest });
+      return true;
+    }
 
     chatInput.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' && !e.shiftKey) {

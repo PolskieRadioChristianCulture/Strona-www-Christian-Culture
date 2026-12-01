@@ -1074,7 +1074,7 @@
           <!-- Idealnie wyśrodkowana inskrypcja bez krzyżyka -->
           <text x="0" y="-28" text-anchor="middle" font-family="'Cinzel', serif" font-size="15" font-weight="700" letter-spacing="1.5" fill="#C4A35A">CHRISTIAN</text>
           <text x="0" y="-8" text-anchor="middle" font-family="'Cinzel', serif" font-size="15" font-weight="700" letter-spacing="1.5" fill="#FFFFFF">CULTURE</text>
-          <text x="0" y="12" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="8.5" font-weight="600" fill="#CBD5E1">polskieradio.cc</text>
+          <text x="0" y="12" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="8.5" font-weight="600" fill="#CBD5E1">PolskieRadio.cc</text>
           <text x="0" y="28" text-anchor="middle" font-family="'Cinzel', serif" font-size="7.5" font-weight="700" letter-spacing="1" fill="#E2CC9A" opacity="0.9">WIĘKSZE ŚWIATŁO</text>
           <text x="0" y="40" text-anchor="middle" font-family="'Cinzel', serif" font-size="6.5" font-weight="600" letter-spacing="0.8" fill="#E2CC9A" opacity="0.75">W REALNYM ŚWIECIE</text>
         </g>

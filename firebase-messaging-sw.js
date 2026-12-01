@@ -4,6 +4,9 @@
 // Register before Firebase so our deep links also handle SDK-displayed notifications.
 self.addEventListener('notificationclick', handleLuminaNotificationClick);
 let fcmBackgroundReady = false;
+// @007 (L0 30.11.2026): powiadomienia czatu jak w komunikatorze — zdjęcie nadawcy, licznik, ostatnie linijki.
+try { importScripts('/js/cc-push-chat.js?v=20261201_1'); } catch (err) { console.warn('[SW] cc-push-chat unavailable'); }
+function ccIsChatPush(data) { return !!(self.CCPushChat && self.CCPushChat.isChatPush(data)); }
 
 try {
     importScripts('https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js');
@@ -25,6 +28,7 @@ try {
         // Only data-only messages need our custom display callback.
         if (payload.notification) return;
         const data = payload.data || {};
+        if (ccIsChatPush(data)) return self.CCPushChat.showChatNotification(self.registration, data).then(ccUpdateAppBadge);
         const notification = payload.notification || {};
         const type = data.type || 'general';
 
@@ -32,7 +36,7 @@ try {
         const body = notification.body || data.body || data.text || 'Masz nowe powiadomienie w portalu LUMINA.';
         const origin = (self.location && self.location.origin) ? self.location.origin : 'https://polskieradio.cc';
         const defaultIcon = origin + '/images/push/push-default-192.png'; // L0 23.11.2026: zamiast białego krzyża
-        const defaultBadge = origin + '/lumina-push-badge-v4.1.5.svg';
+        const defaultBadge = origin + '/images/push/lumi-mess-badge-96.png'; // L0 01.12.2026: LM na pasku Androida (PNG — SVG nie działa)
         const icon = type === 'direct_message'
             ? (data.avatar || data.icon || notification.icon || defaultIcon)
             : (notification.icon || data.icon || defaultIcon);
@@ -121,7 +125,7 @@ try {
 // High-performance caching, stale-while-revalidate & offline navigation
 // ══════════════════════════════════════════════════════════════════════════
 
-const CACHE_NAME = 'lumina-pwa-cache-v4.2.7-20261123-badge';
+const CACHE_NAME = 'lumina-pwa-cache-v4.2.8-20261201-lm-badge';
 const APP_SHELL_ASSETS = [
     './',
     './lumina.html',
@@ -129,6 +133,7 @@ const APP_SHELL_ASSETS = [
     './lumina-profile.html',
     './manifest-lumina.json',
     './lumina-push-badge-v4.1.5.svg',
+    './images/push/lumi-mess-badge-96.png',
     './lumina-badge-monochrome.png',
     './lumina-notif-icon-v2.png',
     './images/push/push-default-192.png',
@@ -252,11 +257,15 @@ self.addEventListener('push', (event) => {
     const notification = payload.notification || {};
     // FCM's own push listener owns these messages (foreground and background).
     if (payload.from && fcmBackgroundReady) return;
+    if (ccIsChatPush(data) && !payload.notification) {
+        event.waitUntil(self.CCPushChat.showChatNotification(self.registration, data).then(ccUpdateAppBadge));
+        return;
+    }
     const type = data.type || 'general';
 
     const origin = (self.location && self.location.origin) ? self.location.origin : 'https://polskieradio.cc';
     const defaultIcon = origin + '/images/push/push-default-192.png'; // L0 23.11.2026: zamiast białego krzyża
-    const defaultBadge = origin + '/lumina-push-badge-v4.1.5.svg';
+    const defaultBadge = origin + '/images/push/lumi-mess-badge-96.png'; // L0 01.12.2026: LM na pasku Androida (PNG — SVG nie działa)
     const title = notification.title || data.title || 'LUMINA • Społeczność Chrześcijańska';
     const body = notification.body || data.body || 'Otrzymałeś nową wiadomość w portalu LUMINA.';
     const icon = type === 'direct_message'
@@ -402,7 +411,8 @@ function handleLuminaNotificationClickDefault(event) {
             : `/lumina-tablica.html?postId=${encodeURIComponent(postId || '')}${authorSlug ? '&author=' + encodeURIComponent(authorSlug) : ''}`;
     } else if (isPublic) {
         // @007 (L0 23.11.2026): otwórz czat ogólny od razu przy tej wiadomości (przewinięcie + złota ramka).
-        targetUrl = `/lumina?openPublicChat=1` + (msgId ? '&messageId=' + encodeURIComponent(msgId) : '');
+        // L0 30.11.2026: w LUMI MESS (/mess), nie w portalu LUMINA.
+        targetUrl = `/mess?room=public&openPublicChat=1` + (msgId ? '&messageId=' + encodeURIComponent(msgId) : '');
     } else if (sender) {
         // Prywatna wiadomość: zawsze kanoniczny LUMI Messenger (/mess) i konkretny pokój rozmowy.
         const senderName = String(data.senderName || '').slice(0, 80);

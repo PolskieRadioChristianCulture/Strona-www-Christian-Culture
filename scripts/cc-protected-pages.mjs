@@ -15,6 +15,12 @@ import path from 'node:path';
 
 export const PROTECTED_PAGES = [
   {
+    file: 'ZewOrionaTV24/index.html',
+    url: 'https://polskieradio.cc/ZewOrionaTV24',
+    approved: 'L0 01.12.2026 (Zew Oriona TV24 — wizytówka + telewizor, ramówka z program.js)',
+    markers: ['id="bcTrack"', 'ZEW_ORIONA_PROGRAM'],
+  },
+  {
     file: 'ccwomen/index.html',
     url: 'https://polskieradio.cc/ccwomen/',
     approved: 'L0 17.11.2026 (/ccwomen ultra premium z TVW, poprawki hero)',

@@ -28,6 +28,7 @@ const app = getApps().length === 0 ? initializeApp() : getApp();
 const db = getFirestore(app);
 const messaging = getMessaging(app);
 const REGION = 'europe-west1';
+const pushFormat = require('./lumina-push-format.js');
 
 /**
  * Pobiera WSZYSTKIE aktywne tokeny FCM danego użytkownika (obsługa wielu
@@ -114,6 +115,67 @@ async function getAllActiveDeviceTokens(excludeUserIds = []) {
     }
 
     return [...tokens];
+}
+
+/**
+ * @007 (L0 30.11.2026): zdjęcie nadawcy do powiadomienia — z wiadomości, a gdy to data:/brak, z profilu.
+ */
+async function resolveSenderAvatar(senderId, raw) {
+    const direct = pushFormat.normalizeAvatar(raw);
+    if (direct || !senderId) return direct;
+    const ids = [...new Set([String(senderId), String(senderId).replace(/^u_/, '')])];
+    for (const id of ids) {
+        try {
+            const snap = await db.doc(`lumina_profiles/${id}`).get();
+            if (snap.exists) {
+                const p = snap.data() || {};
+                const found = pushFormat.normalizeAvatar(p.avatarUrl) || pushFormat.normalizeAvatar(p.avatar) || pushFormat.normalizeAvatar(p.photoURL);
+                if (found) return found;
+            }
+        } catch (_) { /* brak profilu — ikona zastępcza */ }
+    }
+    return null;
+}
+
+async function cleanupDeadTokens(result, tokens) {
+    const cleanupPromises = [];
+    result.responses.forEach((resp, i) => {
+        if (!resp.success && (resp.error?.code || '') === 'messaging/registration-token-not-registered') {
+            cleanupPromises.push(
+                db.collection('LuminaDeviceTokens').where('token', '==', tokens[i]).get()
+                    .then(snap => Promise.all(snap.docs.map(d => d.ref.delete())))
+                    .catch(() => {})
+            );
+        }
+    });
+    if (cleanupPromises.length) await Promise.all(cleanupPromises);
+}
+
+/**
+ * @007 (L0 30.11.2026): wiadomości czatu jako „data-only” — powiadomienie składa service worker
+ * (js/cc-push-chat.js): zdjęcie nadawcy, licznik, ostatnie linijki, ciche kolejne wiadomości czatu ogólnego.
+ */
+async function sendChatDataPush(tokens, data) {
+    if (!tokens || !tokens.length) return { sent: 0, failed: 0 };
+    let sent = 0, failed = 0;
+    for (let i = 0; i < tokens.length; i += 500) {
+        const chunk = tokens.slice(i, i + 500);
+        try {
+            const result = await messaging.sendEachForMulticast({
+                data: Object.fromEntries(Object.entries(data).map(([k, v]) => [k, typeof v === 'string' ? v : JSON.stringify(v)])),
+                android: { priority: 'high' },
+                webpush: { headers: { Urgency: 'high', TTL: '86400' } },
+                tokens: chunk,
+            });
+            sent += result.successCount;
+            failed += result.failureCount;
+            await cleanupDeadTokens(result, chunk);
+        } catch (err) {
+            logger.error('[Push czat] Błąd wysyłki multicast.', { failed: chunk.length });
+            failed += chunk.length;
+        }
+    }
+    return { sent, failed };
 }
 
 /**
@@ -400,27 +462,12 @@ exports.onDirectMessageCreated = onDocumentCreated(
             return;
         }
 
-        const authorAvatar = (senderAvatar && !senderAvatar.startsWith('data:')) ? senderAvatar : 'https://polskieradio.cc/lumina_icon.jpg';
-        const msgBody = imageUrl ? '📷 Przesłał(a) zdjęcie w wiadomości prywatnej' : ((text || '').slice(0, 140) || 'Nowa wiadomość');
-
-        const result = await sendToTokens(tokens, {
-            title: `💬 ${senderName || 'Wiadomość prywatna'}`,
-            body: msgBody,
-            icon: authorAvatar,
-            url: `https://polskieradio.cc/lumina.html?openChat=${encodeURIComponent(senderId)}&messageId=${event.params.messageId || ''}`,
-            tag: `lumina-dm-${senderId}`,
-            requireInteraction: true,
-            data: {
-                type: 'direct_message',
-                senderId: senderId,
-                senderName: senderName || '',
-                messageId: event.params.messageId || ''
-            },
-            actions: [
-                { action: 'reply', title: '💬 Odpowiedz' },
-                { action: 'open', title: 'Otwórz Czat' }
-            ]
-        });
+        const avatar = await resolveSenderAvatar(senderId, senderAvatar);
+        const result = await sendChatDataPush(tokens, pushFormat.chatPushData({
+            type: 'direct_message', senderId, senderName: senderName || 'Wiadomość prywatna',
+            text: imageUrl && !text ? '📷 Zdjęcie' : text, imageUrl, avatar,
+            messageId: event.params.messageId || '', sentAt: Date.now(),
+        }));
 
         logger.info(`[Push DM] [pominięto] → [pominięto]: wysłano ${result.sent}, błędy ${result.failed}`);
     }
@@ -436,16 +483,14 @@ exports.onMessageRequestCreated = onDocumentCreated(
         if (!request?.receiverId || !request?.senderId || request.receiverId === request.senderId) return;
         const tokens = await getTokensForUser(request.receiverId);
         if (!tokens.length) return;
-        const senderName = request.senderName || 'Członek społeczności LUMINA';
-        const result = await sendToTokens(tokens, {
-            title: `💌 ${senderName} chce rozpocząć rozmowę`,
-            body: (request.previewText || 'Otwórz prośbę o rozmowę.').slice(0, 140),
-            icon: request.senderAvatar || 'https://polskieradio.cc/lumina_icon.jpg',
-            url: 'https://polskieradio.cc/lumina.html?openMessages=private',
-            tag: `lumina-request-${request.senderId}`,
-            requireInteraction: true,
-            data: { type: 'direct_message_request', senderId: request.senderId, requestId: event.params.requestId || '' },
-            actions: [{ action: 'open', title: 'Zobacz prośbę' }, { action: 'reply', title: 'Otwórz rozmowy' }]
+        const avatar = await resolveSenderAvatar(request.senderId, request.senderAvatar);
+        const result = await sendChatDataPush(tokens, {
+            ...pushFormat.chatPushData({
+                type: 'direct_message_request', senderId: request.senderId,
+                senderName: request.senderName || 'Członek społeczności LUMINA',
+                text: request.previewText || 'Otwórz, aby przyjąć prośbę o rozmowę.', avatar, sentAt: Date.now(),
+            }),
+            requestId: event.params.requestId || '',
         });
         logger.info(`[Push request] [pominięto] → [pominięto]: wysłano ${result.sent}, błędy ${result.failed}`);
     }
@@ -464,11 +509,11 @@ exports.onPublicChatMessageCreated = onDocumentCreated(
         const msgText = text || (imageUrl ? '📷 Przesłał(a) zdjęcie' : '');
         if (!msgText) return;
 
-        const authorAvatar = (senderAvatar && !senderAvatar.startsWith('data:')) ? senderAvatar : 'https://polskieradio.cc/lumina_icon.jpg';
+        const avatar = await resolveSenderAvatar(senderId, senderAvatar);
+        const base = { senderId, senderName: senderName || 'Ktoś', text: msgText, imageUrl, avatar, messageId: event.params.messageId || '', sentAt: Date.now() };
 
-        // 4A. Wykryj bezpośrednie wzmianki: "@slug" lub "@imie"
-        const mentionMatches = [...msgText.matchAll(/@([a-zA-Z0-9_ąćęłńóśźż]+)/gi)].map(m => m[1].toLowerCase().replace(/\s+/g, ''));
-        const uniqueMentions = [...new Set(mentionMatches)].filter(m => m !== senderId && m !== 'wszyscy' && m !== 'all');
+        // 4A. Wzmianki: "@slug" oraz "@Imię Nazwisko" (→ slug „imienazwisko”)
+        const uniqueMentions = pushFormat.mentionCandidates(msgText).filter(m => m !== String(senderId || '').toLowerCase());
 
         const notifiedTokens = new Set();
 
@@ -479,23 +524,7 @@ exports.onPublicChatMessageCreated = onDocumentCreated(
 
             tokens.forEach(t => notifiedTokens.add(t));
 
-            await sendToTokens(tokens, {
-                title: `📣 ${senderName || 'Ktoś'} wspomniał(a) o Tobie na czacie`,
-                body: msgText.slice(0, 140),
-                icon: authorAvatar,
-                url: `https://polskieradio.cc/lumina.html?openPublicChat=1&messageId=${event.params.messageId || ''}`,
-                tag: `lumina-mention-${mentionedSlug}`,
-                requireInteraction: true,
-                data: {
-                    type: 'mention',
-                    senderId: senderId,
-                    senderName: senderName || ''
-                },
-                actions: [
-                    { action: 'reply', title: '💬 Odpowiedz' },
-                    { action: 'open', title: 'Otwórz Czat' }
-                ]
-            });
+            await sendChatDataPush(tokens, pushFormat.chatPushData({ ...base, type: 'mention' }));
         }
 
         // 4B. Grupowe powiadomienie dla pozostałych uczestników społeczności
@@ -503,21 +532,7 @@ exports.onPublicChatMessageCreated = onDocumentCreated(
         const remainingTokens = allTokens.filter(t => !notifiedTokens.has(t));
 
         if (remainingTokens.length > 0) {
-            const result = await sendToTokens(remainingTokens, {
-                title: `👥 Czat Społeczności • ${senderName || 'Nowa wiadomość'}`,
-                body: msgText.slice(0, 140),
-                icon: authorAvatar,
-                url: `https://polskieradio.cc/lumina.html?openPublicChat=1`,
-                tag: 'lumina-public-chat',
-                data: {
-                    type: 'public_chat',
-                    senderId: senderId,
-                    senderName: senderName || ''
-                },
-                actions: [
-                    { action: 'open', title: '💬 Dołącz do rozmowy' }
-                ]
-            });
+            const result = await sendChatDataPush(remainingTokens, pushFormat.chatPushData({ ...base, type: 'public_chat' }));
             logger.info(`[Push Public Chat] Wysłano ${result.sent} powiadomień grupowych od [pominięto], błędy: ${result.failed}`);
         }
     }

@@ -2,6 +2,7 @@ import { firestoreCourseStore, kvCourseStore, latestCourseLesson, publishedCours
 import { ownerPushTest } from './owner-push-test.js';
 import { backfillCourseSubscriptions } from './course-backfill.js';
 import { classifyFcmResponse } from './fcm-result.js';
+import { chatData, chatFcmMessage, normalizeAvatar, dispatchPublicChat } from './chat-push.js';
 const JSON_HEADERS = { 'content-type': 'application/json; charset=utf-8' };
 const GOOGLE_TOKEN_URL = 'https://oauth2.googleapis.com/token';
 const FIREBASE_LOOKUP_URL = 'https://identitytoolkit.googleapis.com/v1/accounts:lookup';
@@ -13,6 +14,8 @@ const GOOGLE_SCOPES = [
 const MAX_TOKENS_PER_RECIPIENT = 10;
 const PUBLIC_ORIGIN = 'https://polskieradio.cc';
 export const COURSE_LEGACY_BACKFILL_CRON = '2,17,32,47 * * * *';
+// @007 (L0 30.11.2026): co minutę — zbiorcze powiadomienia czatu ogólnego; lekcje kursu nadal co 5 minut.
+export const MINUTE_CRON = '* * * * *';
 
 function json(body, status = 200, extraHeaders = {}) {
   return new Response(JSON.stringify(body), { status, headers: { ...JSON_HEADERS, ...extraHeaders } });
@@ -165,10 +168,23 @@ async function queryTokens(field, receiverId, accessToken, env) {
     throw error;
   }
   const rows = await response.json();
-  return rows
+  return withoutAndroidBrowserDuplicates(rows
     .filter((row) => row.document?.fields)
-    .map((row) => decodeFirestoreFields(row.document.fields).token)
+    .map((row) => decodeFirestoreFields(row.document.fields)))
+    .map((doc) => doc.token)
     .filter(Boolean);
+}
+
+/**
+ * @007 (L0 01.12.2026, „wiadomości przychodzą podwójnie: z logo LUMINA i z logo LUMI MESS”):
+ * gdy konto ma aplikację LUMI MESS na Androidzie (platform android_native), nie wysyłamy już do przeglądarki
+ * na Androidzie (platform android) — to ten sam telefon. Komputer i iPhone dostają powiadomienia jak dotąd.
+ * Token oznaczony przez aplikację jako zastąpiony (nativeApp: true) pomijamy zawsze.
+ */
+export function withoutAndroidBrowserDuplicates(docs) {
+  const live = docs.filter((doc) => doc && doc.nativeApp !== true);
+  const hasNativeApp = live.some((doc) => doc.platform === 'android_native');
+  return hasNativeApp ? live.filter((doc) => doc.platform !== 'android') : live;
 }
 
 export async function getRecipientTokens(receiverAuthUid, receiverId, accessToken, env) {
@@ -279,9 +295,102 @@ async function handlePush(request, env, kind, documentId) {
   }
   const tokens = await getRecipientTokens(record.receiverAuthUid, record.receiverId, accessToken, env);
   if (tokens.length === 0) return { status: 200, body: { delivered: 0, reason: 'no_active_device' } };
-  const notification = notificationFor(kind, documentId, record);
-  const results = await Promise.all(tokens.map((token) => sendFcm(token, notification, accessToken, env)));
+  const avatar = await senderAvatar(record.senderAvatar, record.senderId, accessToken, env);
+  const data = chatData({
+    type: kind === 'request' ? 'direct_message_request' : 'direct_message',
+    senderId: record.senderId, senderName: record.senderName || 'Członek społeczności LUMINA',
+    record: kind === 'request' ? { text: record.previewText || 'Otwórz, aby przyjąć prośbę o rozmowę.' } : record,
+    avatar, messageId: kind === 'request' ? '' : documentId, requestId: kind === 'request' ? documentId : '', sentAt: Date.now()
+  });
+  const results = await Promise.all(tokens.map((token) => sendChatFcm(token, data, accessToken, env)));
   return { status: 200, body: { delivered: results.filter(Boolean).length, attempted: tokens.length } };
+}
+
+// Zdjęcie nadawcy: z wiadomości, a gdy to data:/brak — z profilu (1 odczyt).
+async function senderAvatar(raw, senderId, accessToken, env) {
+  const direct = normalizeAvatar(raw);
+  if (direct || typeof senderId !== 'string' || !senderId || senderId.includes('/')) return direct;
+  try {
+    const p = await getFirestoreDocument(`lumina_profiles/${encodeURIComponent(senderId)}`, accessToken, env);
+    return p ? (normalizeAvatar(p.avatarUrl) || normalizeAvatar(p.avatar) || normalizeAvatar(p.photoURL)) : null;
+  } catch { return null; }
+}
+
+async function sendChatFcm(token, data, accessToken, env) {
+  try {
+    const response = await fetch(`https://fcm.googleapis.com/v1/projects/${encodeURIComponent(env.FIREBASE_PROJECT_ID)}/messages:send`, {
+      method: 'POST',
+      headers: { authorization: `Bearer ${accessToken}`, ...JSON_HEADERS },
+      body: JSON.stringify({ message: chatFcmMessage(token, data) })
+    });
+    return response.ok;
+  } catch { return false; }
+}
+
+async function runQueryRows(structuredQuery, accessToken, env) {
+  const response = await fetch(`${firestoreBaseUrl(env)}:runQuery`, {
+    method: 'POST',
+    headers: { authorization: `Bearer ${accessToken}`, ...JSON_HEADERS },
+    body: JSON.stringify({ structuredQuery })
+  });
+  if (!response.ok) { const e = new Error('firestore_query_failed'); e.providerStatus = response.status; throw e; }
+  return (await response.json()).filter((row) => row.document?.fields);
+}
+
+function publicChatDeps(env, accessToken) {
+  const guard = env.OWNER_PUSH_TEST_GUARD.getByName('public-chat-dispatch-v1');
+  return {
+    state: async (now) => {
+      const r = await guard.courseRead({ afterMs: now, lastIds: [], fan: null });
+      return { data: r.record?.data || {}, revision: r.record?.revision };
+    },
+    save: (next, revision) => guard.courseSave(next, revision),
+    newMessages: async (afterMs, limit) => {
+      const rows = await runQueryRows({
+        from: [{ collectionId: 'lumina_public_chat_messages' }],
+        where: { fieldFilter: { field: { fieldPath: 'timestamp' }, op: 'GREATER_THAN_OR_EQUAL', value: { timestampValue: new Date(afterMs).toISOString() } } },
+        orderBy: [{ field: { fieldPath: 'timestamp' }, direction: 'ASCENDING' }],
+        limit
+      }, accessToken, env);
+      return rows.map((row) => {
+        const d = decodeFirestoreFields(row.document.fields);
+        return { ...d, id: row.document.name.split('/').pop(), sentAtMs: Date.parse(d.timestamp) || afterMs };
+      });
+    },
+    tokensPage: async (after, limit) => {
+      const q = {
+        from: [{ collectionId: 'LuminaDeviceTokens' }],
+        where: { fieldFilter: { field: { fieldPath: 'enabled' }, op: 'EQUAL', value: { booleanValue: true } } },
+        orderBy: [{ field: { fieldPath: '__name__' }, direction: 'ASCENDING' }],
+        limit
+      };
+      if (after) q.startAt = { values: [{ referenceValue: after }], before: false };
+      const rows = await runQueryRows(q, accessToken, env);
+      return {
+        rows: rows.map((row) => { const d = decodeFirestoreFields(row.document.fields); return { name: row.document.name, token: d.nativeApp === true ? '' : (d.token || ''), uid: d.uid || '', platform: d.platform || '' }; }),
+        next: rows.length === limit
+      };
+    },
+    nativeAppUids: async () => {
+      const rows = await runQueryRows({
+        from: [{ collectionId: 'LuminaDeviceTokens' }],
+        where: { compositeFilter: { op: 'AND', filters: [
+          { fieldFilter: { field: { fieldPath: 'enabled' }, op: 'EQUAL', value: { booleanValue: true } } },
+          { fieldFilter: { field: { fieldPath: 'platform' }, op: 'EQUAL', value: { stringValue: 'android_native' } } }
+        ] } },
+        limit: 500
+      }, accessToken, env);
+      return rows.map((row) => decodeFirestoreFields(row.document.fields).uid).filter(Boolean);
+    },
+    profile: async (slug) => {
+      if (!/^[a-z0-9_]{2,80}$/.test(slug)) return null;
+      try { return await getFirestoreDocument(`lumina_profiles/${encodeURIComponent(slug)}`, accessToken, env); } catch { return null; }
+    },
+    tokensForUid: (uid, slug) => getRecipientTokens(uid, slug, accessToken, env).catch(() => []),
+    send: (token, data) => sendChatFcm(token, data, accessToken, env),
+    avatar: (m) => normalizeAvatar(m.senderAvatar),
+    budget: 38
+  };
 }
 
 function courseDeps(env, accessToken, currentHour = null) {
@@ -333,6 +442,18 @@ function courseDeps(env, accessToken, currentHour = null) {
 }
 export default {
   async scheduled(event, env) {
+    if (event?.cron === MINUTE_CRON) {
+      if (env.PUBLIC_CHAT_PUSH_ENABLED === 'true') {
+        try {
+          const result = await dispatchPublicChat(publicChatDeps(env, await getGoogleAccessToken(env)));
+          if (result.newMessages || result.pending) console.log(JSON.stringify({ event: 'public_chat_push', ...result }));
+        } catch (err) {
+          console.error(JSON.stringify({ event: 'public_chat_push_error', error: err instanceof Error ? err.message : 'unknown', providerStatus: err?.providerStatus }));
+        }
+      }
+      // Lekcje kursu jak dotąd: tylko co 5 minut.
+      if (new Date(event.scheduledTime || Date.now()).getUTCMinutes() % 5 !== 0) return;
+    }
     if (env.COURSE_PUSH_ENABLED !== 'true') return;
     const currentHour = event?.cron
       ? Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Warsaw', hour: 'numeric', hourCycle: 'h23' }).format(new Date(event.scheduledTime || Date.now())))

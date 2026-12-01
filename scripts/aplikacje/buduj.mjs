@@ -12,6 +12,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { styleDomainHtml } from '../cc-domain-display-style.mjs'; // zapis „PolskieRadio.cc” w tekście (L0 01.12.2026)
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const ASSETS_V = '20261121_prod2';
@@ -1029,8 +1030,8 @@ ${cardsHtml}
 }
 
 export function buildAll(writeFiles = true) {
-  const plHtml = renderPage('pl');
-  const enHtml = renderPage('en');
+  const plHtml = styleDomainHtml(renderPage('pl')).html;
+  const enHtml = styleDomainHtml(renderPage('en')).html;
   if (writeFiles) {
     fs.mkdirSync(path.join(ROOT, 'aplikacje/en'), { recursive: true });
     fs.writeFileSync(path.join(ROOT, 'aplikacje/index.html'), plHtml, 'utf8');

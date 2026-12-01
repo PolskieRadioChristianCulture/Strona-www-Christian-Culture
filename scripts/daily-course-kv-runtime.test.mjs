@@ -124,6 +124,7 @@ test('workerd KV + SQLite: quota independence, pagination, atomic leases, tombst
 
 test('production has separate delivery and import triggers matching the handler',async()=>{
   const config=JSON.parse(await readFile('cloudflare-worker/lumina-push/wrangler.jsonc','utf8'));
-  const {COURSE_LEGACY_BACKFILL_CRON}=await import('../cloudflare-worker/lumina-push/src/index.js');
-  assert.deepEqual(config.triggers.crons,['*/5 * * * *',COURSE_LEGACY_BACKFILL_CRON]);
+  const {COURSE_LEGACY_BACKFILL_CRON,MINUTE_CRON}=await import('../cloudflare-worker/lumina-push/src/index.js');
+  // @007 30.11.2026: minutowy cron czatu ogólnego; lekcje nadal co 5 min (bramka w scheduled()).
+  assert.deepEqual(config.triggers.crons,[MINUTE_CRON,COURSE_LEGACY_BACKFILL_CRON]);
 });

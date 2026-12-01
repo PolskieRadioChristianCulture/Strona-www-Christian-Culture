@@ -19,10 +19,11 @@
     "FIREBASE_WEB_API_KEY": "AIzaSyAkX7XDMWjeUPeaIk0WdvoY4d9VhIPyD7M",
     "COURSE_PUSH_ENABLED": "true",
     "COURSE_LEGACY_BACKFILL_ENABLED": "true",
-    "COURSE_HISTORICAL_PUSH_ENABLED": "false"
+    "COURSE_HISTORICAL_PUSH_ENABLED": "false",
+    "PUBLIC_CHAT_PUSH_ENABLED": "true"
   },
   "triggers": {
-    "crons": ["*/5 * * * *", "2,17,32,47 * * * *"]
+    "crons": ["* * * * *", "2,17,32,47 * * * *"]
   },
   "observability": {
     "enabled": true,

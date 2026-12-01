@@ -455,6 +455,17 @@
 
 
 
+# LUMI MESS Android (@007, 30.11.2026): informacja o najnowszej wersji zawsze świeża (okienko „Zaktualizuj”),
+# plik APK z typem instalatora Androida; nazwa zawiera wersję, więc może być pamiętany 1 dzień.
+/aplikacje/lumi-mess/version.json
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/aplikacje/lumi-mess/*.apk
+  Content-Type: application/vnd.android.package-archive
+  Content-Disposition: attachment
+  Cache-Control: public, max-age=86400
+  X-Content-Type-Options: nosniff
+
 # Wyszukiwarka CC Windows (@007, 25.11.2026): plik aktualizacji zawsze świeży, inaczej aplikacje nie zobaczą nowej wersji.
 /aplikacje/wyszukiwarka-windows/latest.json
   Cache-Control: no-cache, no-store, must-revalidate

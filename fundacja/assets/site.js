@@ -1,0 +1,200 @@
+'use strict';
+/* Fundacja Christian Culture — interakcje i scena 3D (czysty WebGL, bez bibliotek) */
+(() => {
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const root = document.documentElement;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+  /* ---------- menu ---------- */
+  const menu = $('.menu'), nav = $('#navlinks');
+  const closeMenu = () => { nav.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); };
+  menu.addEventListener('click', () => { const o = nav.classList.toggle('open'); menu.setAttribute('aria-expanded', String(o)); });
+  nav.addEventListener('click', e => { if (e.target.closest('a')) closeMenu(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { closeMenu(); menu.focus(); } });
+
+  /* ---------- GA4: zdarzenia fundacji (standard: JOMA STANDARD_ANALITYKA_GA4_CC.md) ---------- */
+  const ga = (name, params) => { try { if (window.ccTrack) window.ccTrack(name, params || {}); } catch (e) {} };
+  document.addEventListener('click', e => {
+    const a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    const href = a.getAttribute('href') || '';
+    const card = a.closest('.card');
+    if (card) ga('fundacja_project_click', { project: card.id || 'karta', link_url: a.href });
+    else if (href === '#wsparcie') ga('fundacja_support_click', { place: a.closest('header') ? 'menu' : (a.closest('.hero') ? 'hero' : (a.closest('#kontakt') ? 'kontakt' : 'inne')) });
+  }, true);
+  const seen = new Set();
+  const secIO = new IntersectionObserver(entries => entries.forEach(en => {
+    if (!en.isIntersecting || seen.has(en.target.id)) return;
+    seen.add(en.target.id);
+    ga('fundacja_section_view', { section: en.target.id });
+    if (en.target.id === 'wsparcie') ga('support_view', { page_path: location.pathname, place: 'fundacja_wsparcie' });
+  }), { rootMargin: '-40% 0px -40% 0px' });
+  ['misja', 'wsparcie', 'projekty', 'finanse', 'statut', 'kontakt'].forEach(id => { const s = document.getElementById(id); if (s) secIO.observe(s); });
+
+  /* ---------- udostępnianie ---------- */
+  $('#share').addEventListener('click', async () => {
+    const status = $('#share-status'), url = 'https://polskieradio.cc/fundacja/';
+    try {
+      if (navigator.share) await navigator.share({ title: 'Fundacja Christian Culture', url });
+      else if (navigator.clipboard) { await navigator.clipboard.writeText(url); status.textContent = 'Adres skopiowany.'; ga('share', { method: 'copy_link', content_url: url }); }
+      else status.textContent = 'Adres do udostępnienia: ' + url;
+    } catch (e) { if (e.name !== 'AbortError') status.textContent = 'Adres do udostępnienia: ' + url; }
+  });
+
+  /* ---------- motyw jasny / ciemny ---------- */
+  const isDark = () => root.getAttribute('data-theme') === 'dark';
+  const themeBtn = $('.theme-toggle'), themeMeta = $('meta[name="theme-color"]');
+  const syncTheme = () => {
+    const d = isDark();
+    if (themeBtn) { themeBtn.setAttribute('aria-pressed', String(d)); themeBtn.setAttribute('aria-label', d ? 'Włącz jasny motyw' : 'Włącz ciemny motyw'); }
+    if (themeMeta) themeMeta.setAttribute('content', d ? '#070f1c' : '#ffffff');
+    document.dispatchEvent(new Event('cc-theme'));
+  };
+  if (themeBtn) themeBtn.addEventListener('click', () => {
+    const t = isDark() ? 'light' : 'dark';
+    root.setAttribute('data-theme', t);
+    try { localStorage.setItem('cc-theme', t); } catch (e) {}
+    ga('fundacja_theme_toggle', { theme: t });
+  });
+  new MutationObserver(syncTheme).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
+  // bez ręcznego wyboru strona podąża za motywem systemu, także po jego zmianie
+  const sysDark = matchMedia('(prefers-color-scheme: dark)');
+  const hasChoice = () => { try { return !!localStorage.getItem('cc-theme'); } catch (e) { return false; } };
+  const onSys = () => { if (!hasChoice()) root.setAttribute('data-theme', sysDark.matches ? 'dark' : 'light'); };
+  if (sysDark.addEventListener) sysDark.addEventListener('change', onSys); else if (sysDark.addListener) sysDark.addListener(onSys);
+  syncTheme();
+
+  /* ---------- statut: rozwiń / zwiń wszystko ---------- */
+  const toggleAll = $('#toggle-all');
+  if (toggleAll) {
+    const chapters = $$('.chapter');
+    const sync = () => { const all = chapters.every(d => d.open); toggleAll.textContent = all ? 'Zwiń wszystko' : 'Rozwiń wszystko'; toggleAll.setAttribute('aria-pressed', String(all)); };
+    toggleAll.addEventListener('click', () => { const open = !chapters.every(d => d.open); chapters.forEach(d => { d.open = open; }); sync(); if (open) ga('fundacja_statut_expand_all', {}); });
+    chapters.forEach(d => d.addEventListener('toggle', () => { if (d.open && !d._ccTracked) { d._ccTracked = true; ga('fundacja_statut_open', { chapter: (d.querySelector('.ch-num') || {}).textContent || '' }); } }));
+    chapters.forEach(d => d.addEventListener('toggle', sync));
+  }
+
+  /* ---------- marquee: druga kopia dla płynnej pętli ---------- */
+  const track = $('.track');
+  if (track) {
+    const clone = track.cloneNode(true);
+    clone.setAttribute('aria-hidden', 'true');
+    $$('a', clone).forEach(a => a.tabIndex = -1);
+    track.after(clone);
+  }
+
+  /* ---------- licznik kwoty ---------- */
+  const fmt = n => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0') + ' zł';
+  function countUp(el) {
+    const end = +el.dataset.count;
+    if (reduce) { el.textContent = fmt(end); return; }
+    const t0 = performance.now(), dur = 1800;
+    const step = t => { const k = Math.min(1, (t - t0) / dur); el.textContent = fmt(end * (1 - Math.pow(1 - k, 4))); if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  }
+
+  /* ---------- reveal przy przewijaniu ---------- */
+  const io = new IntersectionObserver(entries => {
+    for (const en of entries) {
+      if (!en.isIntersecting) continue;
+      const el = en.target;
+      el.classList.add('in');
+      io.unobserve(el);
+      const amt = $('[data-count]', el); if (amt) countUp(amt);
+      if (el.classList.contains('tilt')) setTimeout(() => el.classList.add('settled'), 1300);
+    }
+  }, { threshold: 0, rootMargin: '0px 0px -8% 0px' });
+  $$('[data-reveal]').forEach(el => io.observe(el));
+
+  /* ---------- aktywna pozycja menu ---------- */
+  const links = new Map($('#navlinks a[href^="#"]').map(a => [a.getAttribute('href').slice(1), a]));
+  const navIO = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      const a = links.get(en.target.id); if (!a) return;
+      if (en.isIntersecting) { links.forEach(l => l.classList.remove('active')); a.classList.add('active'); }
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  links.forEach((_, id) => { const s = document.getElementById(id); if (s) navIO.observe(s); });
+
+  /* ---------- przewijanie: pasek postępu, nagłówek, paralaksa ---------- */
+  const header = $('.site-header'), bar = $('.progress span');
+  const para = [];
+  let ticking = false;
+  function onScroll() {
+    ticking = false;
+    const y = scrollY, max = document.documentElement.scrollHeight - innerHeight;
+    bar.style.setProperty('--p', max > 0 ? (y / max).toFixed(4) : 0);
+    header.classList.toggle('scrolled', y > 30);
+    if (reduce) return;
+    for (const el of para) {
+      const r = el.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > innerHeight) continue;
+      const k = (r.top + r.height / 2 - innerHeight / 2) / innerHeight;
+      const target = el.classList.contains('join-bg') ? el : el.querySelector('img');
+      target.style.setProperty('--py', (k * -50).toFixed(1) + 'px');
+    }
+  }
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+  onScroll();
+
+  /* ---------- efekty wskaźnika (tylko mysz) ---------- */
+  if (fine && !reduce) {
+    const spot = $('.spot');
+    addEventListener('pointermove', e => {
+      root.classList.add('has-pointer');
+      spot.style.setProperty('--x', e.clientX + 'px');
+      spot.style.setProperty('--y', e.clientY + 'px');
+    }, { passive: true });
+    document.addEventListener('pointerleave', () => root.classList.remove('has-pointer'));
+
+    $$('.tilt').forEach(el => {
+      const max = el.classList.contains('card') ? 12 : 7;
+      el.addEventListener('pointermove', e => {
+        const r = el.getBoundingClientRect();
+        const px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
+        el.classList.add('tilting');
+        el.style.setProperty('--ry', ((px - .5) * max).toFixed(2) + 'deg');
+        el.style.setProperty('--rx', ((.5 - py) * max).toFixed(2) + 'deg');
+        el.style.setProperty('--gx', (px * 100).toFixed(1) + '%');
+        el.style.setProperty('--gy', (py * 100).toFixed(1) + '%');
+      });
+      el.addEventListener('pointerleave', () => {
+        el.classList.remove('tilting');
+        el.style.setProperty('--rx', '0deg'); el.style.setProperty('--ry', '0deg');
+      });
+    });
+
+    $$('.magnetic').forEach(b => {
+      b.addEventListener('pointermove', e => {
+        const r = b.getBoundingClientRect();
+        b.style.setProperty('--mx', ((e.clientX - r.left - r.width / 2) * .25).toFixed(1) + 'px');
+        b.style.setProperty('--my', ((e.clientY - r.top - r.height / 2) * .35).toFixed(1) + 'px');
+      });
+      b.addEventListener('pointerleave', () => { b.style.setProperty('--mx', '0px'); b.style.setProperty('--my', '0px'); });
+    });
+  }
+
+  /* ---------- emblemat: pochylenie za wskaźnikiem / żyroskopem ---------- */
+  const hero = $(".hero"), tiltEl = $(".emblem-tilt");
+  if (hero && tiltEl && !reduce) {
+    let tx = 0, ty = 0, cx = 0, cy = 0, raf = 0;
+    const loop = () => {
+      cx += (tx - cx) * .08; cy += (ty - cy) * .08;
+      tiltEl.style.setProperty("--ry", (cx * 7).toFixed(2) + "deg");
+      tiltEl.style.setProperty("--rx", (-cy * 5).toFixed(2) + "deg");
+      raf = (Math.abs(tx - cx) + Math.abs(ty - cy) > .002) ? requestAnimationFrame(loop) : 0;
+    };
+    const kick = () => { if (!raf) raf = requestAnimationFrame(loop); };
+    hero.addEventListener("pointermove", e => {
+      const r = hero.getBoundingClientRect();
+      tx = (e.clientX - r.left) / r.width * 2 - 1; ty = (e.clientY - r.top) / r.height * 2 - 1; kick();
+    }, { passive: true });
+    hero.addEventListener("pointerleave", () => { tx = ty = 0; kick(); });
+    addEventListener("deviceorientation", e => {
+      if (e.gamma == null) return;
+      tx = Math.max(-1, Math.min(1, e.gamma / 35)); ty = Math.max(-1, Math.min(1, (e.beta - 45) / 35)); kick();
+    }, { passive: true });
+  }
+})();

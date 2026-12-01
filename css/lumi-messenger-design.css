@@ -597,3 +597,150 @@ html.lumi-mess-page[data-lumina-theme="light"] body.lumi-standalone #directMessa
   color: #854d0e !important;
   white-space: nowrap !important;
 }
+
+/* ── @007 30.11.2026 czytelność LUMI MESS na telefonie (zgłoszenie L0) ──
+   Pomiar WCAG na /mess 375 px: odznaki 9 px i 1,3:1, podtytuł nagłówka 2,6:1, etykiety 10 px. */
+html.lumi-mess-page body #lumiLanding .lumi-card-role{font-size:11.5px!important;padding:3px 8px!important;line-height:1.3!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiLanding .lumi-commander-card .lumi-card-role{color:#6B4E0E!important;background:rgba(196,163,90,0.18)!important;border-color:rgba(150,115,40,0.55)!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiLanding .lumi-family-card .lumi-card-role{color:#065F46!important;background:rgba(16,185,129,0.14)!important;border-color:rgba(5,150,105,0.5)!important}
+html.lumi-mess-page body #lumiLanding.lumi-dashboard .lumi-bottom-navigation :is(button,a){font-size:11.5px!important}
+/* 3×ID: przebija regułę z lumina-chat-premium.css (#directMessagesModal .chat-header-bar > … !important) */
+html.lumi-mess-page[data-lumina-theme="light"] body #directMessagesModal#directMessagesModal#directMessagesModal .chat-header-sub,
+html.lumi-mess-page[data-lumina-theme="light"] body .chat-header-sub{color:#475467!important}
+/* wiersz pod wiadomością: godzina, „Odpowiedz”, „Napisz Priv” (styl 0.65rem wpisany w szablon lumina.html) */
+html.lumi-mess-page body :is(.lumina-bubble-theirs,.lumina-bubble-mine) div[style*="font-size:0.65rem"],
+html.lumi-mess-page body :is(.lumina-bubble-theirs,.lumina-bubble-mine) button[style*="font-size:0.65rem"],
+html.lumi-mess-page body .lumina-reply-btn{font-size:12px!important;white-space:nowrap!important}
+/* większy tekst nie może wypychać przycisków poza dymek: wiersz zawija się na wąskich dymkach */
+html.lumi-mess-page body :is(.lumina-bubble-theirs,.lumina-bubble-mine) div[style*="font-size:0.65rem"]{flex-wrap:wrap!important;row-gap:2px!important}
+html.lumi-mess-page body :is(.lumina-bubble-theirs,.lumina-bubble-mine) div[style*="font-size:0.65rem"] > div{flex-wrap:wrap!important;justify-content:flex-end!important;margin-left:auto!important;gap:4px!important}
+
+/* ══ @007 30.11.2026 — ETAP 1: rażące błędy wizualne LUMI MESS (zrzuty L0 z telefonu) ══ */
+/* 1. Pasek radia w czacie: wysokość 32 px i odstęp 10 px ucinały nazwę stacji w połowie. */
+html.lumi-mess-page body #directMessagesModal .cc-chat-radio select{padding:0 10px!important;height:32px!important;min-height:32px!important;line-height:32px!important;font-size:13px!important;color:#1f2937!important}
+
+/* 2. Arkusz „Pokoje i działania”: tytuł był granatowy na granatowym; podpisy przycisków ukryte; różne style. */
+html.lumi-mess-page body #lumiMoreRooms #lumiMoreRoomsTitle{color:#F8FAFC!important}
+html.lumi-mess-page body #lumiMoreRooms :is(#tabBtnFamilyRooms,#tabBtnAssistant,#tabBtnLiveTv,#tabBtnCreatePost){
+  display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:6px!important;
+  min-height:64px!important;padding:10px 8px!important;border-radius:16px!important;border:1px solid rgba(248,250,252,.18)!important;
+  background:#1E293B!important;color:#F8FAFC!important;box-shadow:none!important;font-size:13.5px!important;font-weight:700!important;line-height:1.2!important;text-align:center!important}
+html.lumi-mess-page body #lumiMoreRooms :is(#tabBtnFamilyRooms,#tabBtnAssistant,#tabBtnLiveTv,#tabBtnCreatePost).active{border-color:#FF7A00!important;background:#2A1A0A!important}
+html.lumi-mess-page body #lumiMoreRooms #tabBtnCreatePost .tab-label{display:inline!important}
+html.lumi-mess-page body #lumiMoreRooms #tabBtnCreatePost i{color:#FF8C33!important;font-size:20px!important}
+html.lumi-mess-page body #lumiMoreRooms #tabBtnLiveTv > span{font-size:20px!important}
+html.lumi-mess-page body #lumiMoreRooms #tabBtnLiveTv::after{content:"Telewizja LIVE"}
+
+/* 3. Pokoje LIVE TV: szara zasłona (tło rgba(0,0,0,.2) z ciemnego motywu) i biały tekst na jasnym tle. */
+html.lumi-mess-page[data-lumina-theme="light"] body #messengerLiveView .llr-list{background:transparent!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #messengerLiveView .llr-card{background:#FFFFFF!important;border:1px solid #E2E8F0!important;color:#0F172A!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #messengerLiveView .llr-name{color:#0F172A!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #messengerLiveView :is(.llr-desc,.llr-note){color:#475569!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #messengerLiveView .llr-note{background:#FFF7ED!important;border:1px solid #FED7AA!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #messengerLiveView .llr-ico{background:#FFF1E5!important;color:#0F172A!important}
+
+/* 4. Grupy tematyczne: nazwa grupy była biała na białym, a odznaki ściskały wiersz do jednego słowa. */
+html.lumi-mess-page[data-lumina-theme="light"] body #messengerGroupsView h4{color:#0F172A!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #messengerGroupsView h4 + div{color:#475569!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #messengerGroupsView .group-card-item div[style*="color: #fff"]{color:#0F172A!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #messengerGroupsView .group-card-item p{color:#334155!important}
+html.lumi-mess-page body #messengerGroupsView .group-card-item > div:first-child{flex-wrap:wrap!important;row-gap:8px!important}
+html.lumi-mess-page body #messengerGroupsView .group-card-item > div:first-child > div:first-child{flex:1 1 100%!important}
+html.lumi-mess-page body #messengerGroupsView .group-card-item > div:first-child > div:last-child{margin-left:54px!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #messengerGroupsView .group-card-item > div:first-child > div:last-child > span:last-child{background:#FF7A00!important;border-color:#FF7A00!important;color:#1A0D00!important;padding:6px 14px!important;min-height:32px!important;display:inline-flex!important;align-items:center!important}
+
+/* 5. Ustawienia: kolory ciemnego motywu (żółte, jasnoszare) na białym tle. */
+html.lumi-mess-page[data-lumina-theme="light"] body #chatSettingsModal [style*="#facc15"],
+html.lumi-mess-page[data-lumina-theme="light"] body #chatSettingsModal [style*="#fde047"],
+html.lumi-mess-page[data-lumina-theme="light"] body #chatSettingsModal [style*="#FACC15"]{color:#9A3412!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #chatSettingsModal [style*="#cbd5e1"],
+html.lumi-mess-page[data-lumina-theme="light"] body #chatSettingsModal [style*="#94a3b8"]{color:#475569!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #chatSettingsModal button[style*="rgba(250"],
+html.lumi-mess-page[data-lumina-theme="light"] body #chatSettingsModal button[style*="rgba(255,255,255,0.08)"],
+html.lumi-mess-page[data-lumina-theme="light"] body #chatSettingsModal button[style*="rgba(255, 255, 255, 0.08)"]{background:#FFF1E5!important;color:#9A3412!important;border:1px solid #FDBA74!important}
+html.lumi-mess-page body #chatSettingsModal .lumi-hide-in-app{display:none!important}
+html.lumi-mess-page body #chatSettingsModal #chatSettingsProfileCard{border:1px solid #E2E8F0!important}
+
+/* 6. Ekran główny: panel ⋮ jasny jak reszta, pole wyszukiwania bez białego prostokąta, czytelne radio i skróty. */
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiLanding #lumiMorePanel{background:#FFFFFF!important;border:1px solid #E2E8F0!important;color:#0F172A!important;box-shadow:0 8px 24px rgba(15,23,42,.08)!important}
+html.lumi-mess-page body #lumiLanding #lumiDirectorySearch{background:transparent!important;border:0!important;box-shadow:none!important;outline-offset:2px}
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiLanding .lumi-radio-pill :is(small,strong,#lumiRadioName){color:#0F172A!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiLanding .lumi-radio-pill small{color:#475569!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiLanding :is(#lumiOpenAssistant,#lumiOpen,#lumiOpenFamily,#lumiOpenCommander){color:#9A3412!important;font-weight:700!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiLanding .lumi-category:not(.is-active){background:#F4F6FA!important;color:#0F172A!important;border:1px solid #D8DFE9!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiLanding .lumi-category:not(.is-active) svg{color:#9A3412!important}
+/* dolny pasek: „Powiadomienia” wychodził poza pasek, „Odkrywaj” miał cień z innej reguły */
+html.lumi-mess-page body #lumiLanding.lumi-dashboard .lumi-bottom-navigation{grid-template-columns:repeat(5,minmax(0,1fr))!important}
+html.lumi-mess-page body #lumiLanding.lumi-dashboard .lumi-bottom-navigation :is(button,a){min-width:0!important;font-size:10.5px!important;letter-spacing:-.01em!important;text-shadow:none!important}
+html.lumi-mess-page body #lumiLanding.lumi-dashboard .lumi-bottom-navigation :is(button,a) span{white-space:nowrap!important;text-shadow:none!important}
+html.lumi-mess-page body #messengerLiveView .llr-card{height:auto!important;min-height:64px!important;padding:12px 14px!important;align-items:center!important}
+html.lumi-mess-page body #messengerLiveView .llr-name{line-height:1.25!important}
+html.lumi-mess-page body #messengerLiveView .llr-desc{line-height:1.4!important;margin-top:2px!important}
+/* 7. Asystentka: powitanie było ciemnym tekstem na ciemnoszarej chmurce. */
+html.lumi-mess-page[data-lumina-theme="light"] body .cc-asst-welcome-bubble{background:#FFFFFF!important;border:1px solid #E2E8F0!important;color:#1E293B!important;box-shadow:0 2px 10px rgba(15,23,42,.06)!important}
+html.lumi-mess-page[data-lumina-theme="light"] body .cc-asst-welcome-bubble :is(p,span,strong,b,h3,h4,.cc-welcome-lead){color:#1E293B!important;-webkit-text-fill-color:#1E293B!important}
+html.lumi-mess-page[data-lumina-theme="light"] body .cc-asst-welcome-bubble :is(h3,h4,strong,b){color:#0F172A!important;-webkit-text-fill-color:#0F172A!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #messengerAssistantView .cc-asst-send-btn,
+html.lumi-mess-page[data-lumina-theme="light"] body #messengerAssistantView button[type="submit"]{background:#FF7A00!important;color:#1A0D00!important;border-color:#FF7A00!important}
+html.lumi-mess-page body #chatSettingsModal #chatSettingsName{white-space:normal!important;overflow:visible!important;line-height:1.25!important}
+
+/* ══ @007 30.11.2026 — ETAP 2: jedna tożsamość LUMI MESS (logo LM, nazwa, kolor akcji pomarańczowy L0) ══ */
+/* Logo LM w nagłówku czatu (zamiast pomarańczowego dymka) i na ekranie głównym (zamiast różowego). */
+html.lumi-mess-page body.lumi-standalone #directMessagesModal .chat-header-logo-icon.lumi-mess-logo{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;overflow:hidden!important;border-radius:12px!important;width:40px!important;height:40px!important;min-width:40px!important}
+html.lumi-mess-page body.lumi-standalone #directMessagesModal .chat-header-logo-icon.lumi-mess-logo img{display:block;width:40px;height:40px;border-radius:12px}
+html.lumi-mess-page body #lumiLanding .lumi-brand-icon.lumi-brand-logo{background:transparent!important;box-shadow:none!important;border:0!important;overflow:hidden!important;padding:0!important}
+html.lumi-mess-page body #lumiLanding .lumi-brand-icon.lumi-brand-logo img{display:block;width:100%;height:100%;border-radius:inherit}
+html.lumi-mess-page body #lumiLanding #lumiTitle small{display:inline!important;font-size:inherit!important;margin-left:.25em}
+/* Aktywna zakładka czatu: pomarańcz zamiast złota/brązu LUMINA i różu grup. */
+html.lumi-mess-page[data-lumina-theme="light"] body #directMessagesModal :is(#tabBtnPublicChat,#tabBtnPrivateChat,#tabBtnGroupsChat,#tabBtnCommanderChat)[style*="linear-gradient"],
+html.lumi-mess-page[data-lumina-theme="light"] body #directMessagesModal button.lumi-main-room[style*="#ec4899,#8b5cf6"]{background:linear-gradient(135deg,#FF8C33,#FF7A00)!important;color:#1A0D00!important;box-shadow:0 2px 8px rgba(255,122,0,.3)!important;border-color:#FF7A00!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #directMessagesModal :is(#tabBtnPublicChat,#tabBtnPrivateChat,#tabBtnGroupsChat,#tabBtnCommanderChat)[style*="linear-gradient"] i{color:#1A0D00!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #directMessagesModal button.lumi-main-room:not([style*="linear-gradient"]){background:transparent!important;color:#475569!important}
+html.lumi-mess-page body #directMessagesModal #btnChatHeaderMore[aria-expanded="true"],
+html.lumi-mess-page body #directMessagesModal #btnChatHeaderMore:focus-visible{outline:none!important;border-color:#FF7A00!important;box-shadow:0 0 0 3px rgba(255,122,0,.28)!important}
+/* Ekran główny: aktywny kafelek i dolny pasek — pomarańcz zamiast magenty; jasne kółka dzwonka i konta. */
+html.lumi-mess-page body #lumiLanding .lumi-category.is-active{background:linear-gradient(135deg,#FF8C33,#FF7A00)!important;border-color:#FF7A00!important;box-shadow:0 6px 18px rgba(255,122,0,.28)!important;color:#1A0D00!important}
+html.lumi-mess-page body #lumiLanding .lumi-category.is-active :is(svg,span,strong){color:#1A0D00!important}
+html.lumi-mess-page body #lumiLanding .lumi-bottom-navigation .is-active svg{color:#FF7A00!important;filter:none!important}
+html.lumi-mess-page body #lumiLanding .lumi-bottom-navigation .is-active{color:#9A3412!important}
+html.lumi-mess-page body #lumiLanding .lumi-bottom-navigation .is-active::after{background:#FF7A00!important;box-shadow:none!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiLanding .lumi-header-tools .lumi-icon-button{background:#FFFFFF!important;border:1px solid #D8DFE9!important;color:#0F172A!important;box-shadow:none!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiLanding #lumiMoreButton{background:#F4F6FA!important;border:1px solid #D8DFE9!important;color:#0F172A!important}
+html.lumi-mess-page body #lumiLanding #lumiNewConversation{background:linear-gradient(135deg,#FF8C33,#FF7A00)!important;color:#1A0D00!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #directMessagesModal :is(#tabBtnPublicChat,#tabBtnPrivateChat,#tabBtnGroupsChat):not([style*="linear-gradient"]){background:transparent!important;color:#475569!important}
+html.lumi-mess-page body.lumi-standalone #directMessagesModal .cc-chat-radio button{background:linear-gradient(135deg,#FF8C33,#FF7A00)!important;color:#1A0D00!important;border-color:#FF7A00!important}
+
+/* ══ @007 30.11.2026 — ETAP 3: jedna, czytelna nawigacja w czacie LUMI MESS ══ */
+/* Zakładki z podpisami: dwie ikony „ludzi” były nie do odróżnienia. */
+html.lumi-mess-page body #directMessagesModal :is(#tabBtnPublicChat,#tabBtnPrivateChat,#tabBtnGroupsChat,#tabBtnMoreRooms){
+  display:inline-flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:3px!important;min-height:52px!important;padding:6px 2px!important}
+html.lumi-mess-page body #directMessagesModal :is(#tabBtnPublicChat,#tabBtnPrivateChat,#tabBtnGroupsChat) .tab-label{display:none!important}
+html.lumi-mess-page body #directMessagesModal :is(#tabBtnPublicChat,#tabBtnPrivateChat,#tabBtnGroupsChat,#tabBtnMoreRooms)::after{
+  font-size:11px;font-weight:700;line-height:1.1;letter-spacing:-.01em;white-space:nowrap;font-family:inherit}
+html.lumi-mess-page body #directMessagesModal #tabBtnPublicChat::after{content:"Czat ogólny"}
+html.lumi-mess-page body #directMessagesModal #tabBtnPrivateChat::after{content:"Prywatne"}
+html.lumi-mess-page body #directMessagesModal #tabBtnGroupsChat::after{content:"Grupy"}
+html.lumi-mess-page body #directMessagesModal #tabBtnMoreRooms::after{content:"Więcej"}
+/* „Ekran główny” po lewej zamiast × po prawej; strzałka w nagłówku pokoju zdublowana — ukryta. */
+html.lumi-mess-page body #directMessagesModal .lumi-home-btn{display:inline-grid!important;place-items:center!important;width:40px!important;height:40px!important;min-width:40px!important;margin-right:2px!important;border-radius:12px!important;border:1px solid #D8DFE9!important;background:#FFFFFF!important;color:#0F172A!important;font-size:16px!important;cursor:pointer}
+html.lumi-mess-page body #directMessagesModal .chat-header-brand{gap:8px!important;min-width:0!important}
+html.lumi-mess-page body #directMessagesModal .chat-header-titles{min-width:0!important}
+html.lumi-mess-page body #directMessagesModal .chat-header-sub{white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important}
+html.lumi-mess-page body #directMessagesModal .lumi-room-subheader .lumi-room-back-btn{display:none!important}
+html.lumi-mess-page body #directMessagesModal #btnChatFullscreen{display:none!important}
+
+/* ══ @007 01.12.2026 — okno „Pokoje i działania” w kolorach jasnego LUMI MESS (L0: „nadal nie zmieniłeś koloru okna”) ══ */
+/* Jasny motyw (domyślny): białe okno, jasne kafle, ciemny tekst, aktywny kafel pomarańczowy #FF7A00; wszystkie kafle jednakowe (także „Sztab Dowództwa CC”). */
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiMoreRooms{background:#FFFFFF!important;color:#0F172A!important;border:1px solid #E2E8F0!important;box-shadow:0 -12px 40px rgba(15,23,42,.18)!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiMoreRooms::backdrop{background:rgba(15,23,42,.35)}
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiMoreRooms #lumiMoreRoomsTitle{color:#0F172A!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiMoreRooms .lumi-more-close{color:#334155!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiMoreRooms#lumiMoreRooms .lumi-more-items>button{
+  display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:6px!important;
+  min-height:64px!important;padding:10px 8px!important;border-radius:16px!important;border:1px solid #E2E8F0!important;
+  background:#F8FAFC!important;color:#0F172A!important;box-shadow:none!important;font-size:13.5px!important;font-weight:700!important;line-height:1.2!important;text-align:center!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiMoreRooms#lumiMoreRooms .lumi-more-items>button :is(span,.tab-label){color:#0F172A!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiMoreRooms#lumiMoreRooms .lumi-more-items>button i{color:#FF7A00!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiMoreRooms#lumiMoreRooms .lumi-more-items>button:hover{border-color:#FFB37A!important;background:#FFF7ED!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiMoreRooms#lumiMoreRooms .lumi-more-items>button.active{border-color:#FF7A00!important;background:#FFF1E5!important}
+html.lumi-mess-page body #lumiMoreRooms#lumiMoreRooms .lumi-more-items>button:not(#tabBtnLiveTv) .tab-label{display:inline!important;margin-left:0!important}
