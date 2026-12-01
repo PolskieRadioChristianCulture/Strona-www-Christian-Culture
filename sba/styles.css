@@ -44,8 +44,11 @@ html body header.top .top-actions #ccTopBarFavBtn { display: inline-grid !import
 .login { background: var(--sba-surface-btn-hover); }
 .reader { min-height: 0; position: relative; overflow: hidden; isolation: isolate; }
 /* Tapeta tła czytnika: otwarta Biblia i jasne fale (L0 01.12.2026). Książka zawsze przy dolnej krawędzi, nad odtwarzaczem. */
-.reader::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: #f7f6f7 url("/sba/img/sba-tlo-biblia-1672.webp") center bottom / cover no-repeat; }
-@media (max-width: 900px) { .reader::before { background-image: url("/sba/img/sba-tlo-biblia-960.webp"); } }
+/* Tapeta tła (otwarta Biblia, L0 01.12.2026): jedna bryła z górną belką — leży na body, kończy się nad odtwarzaczem,
+   książka przy dolnej krawędzi; belka górna przezroczysta. Proporcje obrazu 1672×941 (1,7768). */
+body { background-image: url("/sba/img/sba-tlo-biblia-1672.webp"); background-repeat: no-repeat; background-position: center bottom var(--player-height); background-size: max(100vw, calc((100dvh - var(--player-height)) * 1.7768)) auto; }
+@media (max-width: 900px) { body { background-image: url("/sba/img/sba-tlo-biblia-960.webp"); } }
+.top { background: transparent; border-bottom-color: transparent; }
 .startup { display: grid; place-content: center; height: 100%; text-align: center; padding: 20px; }
 .feed { position: absolute; inset: 0; overflow-y: auto; overscroll-behavior: contain; scroll-snap-type: y mandatory; scrollbar-width: none; padding-block: 0; }
 .feed::-webkit-scrollbar { display: none; }
