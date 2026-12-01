@@ -158,6 +158,13 @@ export async function dispatchPublicChat(deps) {
     fan = { data: publicBatchData(fresh, deps.avatar), skipUid: authors.length === 1 ? authors[0] : '', after: '' };
   }
 
+  // Konta z aplikacją LUMI MESS na Androidzie: bez drugiego powiadomienia w przeglądarce tego telefonu (L0 01.12.2026).
+  let nativeUids = new Set();
+  if (fan && typeof deps.nativeAppUids === 'function' && budget > 3) {
+    budget--;
+    try { nativeUids = new Set(await deps.nativeAppUids()); } catch (_) { nativeUids = new Set(); }
+  }
+
   // Rozsyłka do wszystkich urządzeń stronami (limit zapytań w darmowym planie Workers).
   while (fan && budget > 2) {
     budget--;
@@ -167,6 +174,7 @@ export async function dispatchPublicChat(deps) {
       if (budget <= 0) { stopped = true; break; }
       fan.after = row.name;
       if (!row.token || (row.uid && row.uid === fan.skipUid)) continue;
+      if (row.platform === 'android' && row.uid && nativeUids.has(row.uid)) continue;
       budget--;
       if (await deps.send(row.token, fan.data)) summary.sent++;
     }

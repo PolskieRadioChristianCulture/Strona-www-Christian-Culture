@@ -110,3 +110,16 @@ test('rozsyłka: tokeny przeglądarki zastąpione przez aplikację są pomijane,
   assert.equal(h.state.fan, null, 'nie zapętla się na stronie samych pominiętych tokenów');
   assert.deepEqual(h.sent.map((s) => s.token), ['t30', 't31', 't32', 't33', 't34']);
 });
+
+test('rozsyłka: konto z aplikacją LUMI MESS — bez drugiego powiadomienia w przeglądarce Androida, komputer zostaje (L0 01.12.2026)', async () => {
+  const devices = [
+    { ...dev(1, 'UA'), platform: 'android_native' },
+    { ...dev(2, 'UA'), platform: 'android' },
+    { ...dev(3, 'UA'), platform: 'web' },
+    { ...dev(4, 'UB'), platform: 'android' },
+  ];
+  const h = harness({ messages: [{ id: 'a', senderAuthUid: 'X', senderId: 'x', senderName: 'X', text: 'Hej', sentAtMs: 5 }], devices });
+  h.deps.nativeAppUids = async () => ['UA'];
+  await dispatchPublicChat(h.deps);
+  assert.deepEqual(h.sent.map((s) => s.token), ['t1', 't3', 't4']);
+});

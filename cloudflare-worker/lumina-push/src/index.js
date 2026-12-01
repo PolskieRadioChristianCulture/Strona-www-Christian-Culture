@@ -168,13 +168,23 @@ async function queryTokens(field, receiverId, accessToken, env) {
     throw error;
   }
   const rows = await response.json();
-  return rows
+  return withoutAndroidBrowserDuplicates(rows
     .filter((row) => row.document?.fields)
-    .map((row) => decodeFirestoreFields(row.document.fields))
-    // @007 1.1.0: token przeglądarki zastąpiony przez aplikację Android na tym telefonie — bez dubli.
-    .filter((doc) => doc.nativeApp !== true)
+    .map((row) => decodeFirestoreFields(row.document.fields)))
     .map((doc) => doc.token)
     .filter(Boolean);
+}
+
+/**
+ * @007 (L0 01.12.2026, „wiadomości przychodzą podwójnie: z logo LUMINA i z logo LUMI MESS”):
+ * gdy konto ma aplikację LUMI MESS na Androidzie (platform android_native), nie wysyłamy już do przeglądarki
+ * na Androidzie (platform android) — to ten sam telefon. Komputer i iPhone dostają powiadomienia jak dotąd.
+ * Token oznaczony przez aplikację jako zastąpiony (nativeApp: true) pomijamy zawsze.
+ */
+export function withoutAndroidBrowserDuplicates(docs) {
+  const live = docs.filter((doc) => doc && doc.nativeApp !== true);
+  const hasNativeApp = live.some((doc) => doc.platform === 'android_native');
+  return hasNativeApp ? live.filter((doc) => doc.platform !== 'android') : live;
 }
 
 export async function getRecipientTokens(receiverAuthUid, receiverId, accessToken, env) {
@@ -357,9 +367,20 @@ function publicChatDeps(env, accessToken) {
       if (after) q.startAt = { values: [{ referenceValue: after }], before: false };
       const rows = await runQueryRows(q, accessToken, env);
       return {
-        rows: rows.map((row) => { const d = decodeFirestoreFields(row.document.fields); return { name: row.document.name, token: d.nativeApp === true ? '' : (d.token || ''), uid: d.uid || '' }; }),
+        rows: rows.map((row) => { const d = decodeFirestoreFields(row.document.fields); return { name: row.document.name, token: d.nativeApp === true ? '' : (d.token || ''), uid: d.uid || '', platform: d.platform || '' }; }),
         next: rows.length === limit
       };
+    },
+    nativeAppUids: async () => {
+      const rows = await runQueryRows({
+        from: [{ collectionId: 'LuminaDeviceTokens' }],
+        where: { compositeFilter: { op: 'AND', filters: [
+          { fieldFilter: { field: { fieldPath: 'enabled' }, op: 'EQUAL', value: { booleanValue: true } } },
+          { fieldFilter: { field: { fieldPath: 'platform' }, op: 'EQUAL', value: { stringValue: 'android_native' } } }
+        ] } },
+        limit: 500
+      }, accessToken, env);
+      return rows.map((row) => decodeFirestoreFields(row.document.fields).uid).filter(Boolean);
     },
     profile: async (slug) => {
       if (!/^[a-z0-9_]{2,80}$/.test(slug)) return null;

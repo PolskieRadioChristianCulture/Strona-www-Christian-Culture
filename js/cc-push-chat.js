@@ -101,7 +101,7 @@
     const options = {
       body: lines.join('\n'),
       icon: safeIcon(data.avatar || data.icon, origin),
-      badge: origin + '/lumina-push-badge-v4.1.5.svg',
+      badge: origin + '/images/push/lumi-mess-badge-96.png', // L0 01.12.2026: LM na pasku Androida
       tag: tagFor(data),
       renotify: loud,
       silent: !loud,
