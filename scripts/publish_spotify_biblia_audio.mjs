@@ -216,7 +216,11 @@ export function buildV7EpisodesInventory() {
     '38_1-30': 'Juda i Tamar, Prawda, Skrucha oraz Narodziny Peresa i Zeracha',
     '39_1-23': 'Józef w Domu Potifara, Próba Wierności i Łaska PANA w Więzieniu',
     '40_1-23': 'Sny w Więzieniu, Wykładnia Józefa i Zapomnienie Podczaszego',
-    '41_1-57': 'Sny Faraona, Wywyższenie Józefa i Ocalenie przed Głodem'
+    '41_1-57': 'Sny Faraona, Wywyższenie Józefa i Ocalenie przed Głodem',
+    '42_1-38': 'Bracia Józefa w Egipcie, Próba Uczciwości i Wyrzuty Sumienia',
+    '43_1-34': 'Druga Podróż do Egiptu z Beniaminem i Uczta w Domu Józefa',
+    '44_1-34': 'Srebrny Kielich Józefa i Wstawiennictwo Judy za Beniaminem',
+    '45_1-28': 'Józef Daje się Poznać Braciom, Przebaczenie i Radość Jakuba'
   };
 
   const items = [];
