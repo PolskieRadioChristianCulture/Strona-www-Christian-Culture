@@ -103,7 +103,62 @@
   // ── 2. SANITYZACJA DANYCH OSOBOWYCH I PRYWATNYCH (STAGE B3, B5, C3) ──
   var PII_EMAIL_RE = /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/g;
   var PII_PHONE_RE = /(?:\+?\d[\d\s\-()]{6,}\d)/g;
-  var SENSITIVE_PARAM_KEYS = /^(email|e-mail|phone|tel|telephone|password|token|id_token|access_token|auth|secret|pesel|iban|account_number|card|amount|kwota|donation_amount|donor_name|full_name|prayer_text|note_text|message_text|private_note)$/i;
+  var SENSITIVE_PARAM_KEYS = /^(email|e-mail|phone|tel|telephone|password|token|id_token|access_token|auth|secret|pesel|iban|account_number|card|amount|kwota|donation_amount|donor_name|full_name|prayer_text|note_text|message_text|private_note|search_term|query|prompt|verse_key|verse_ref|verse_text)$/i;
+
+  // CC Analytics 360° P0-0 (L0 30.11.2026): treść zapytań i konkretne wersety nie trafiają do GA4 (RODO art. 9).
+  function queryLengthBucket(q) {
+    var n = String(q || '').length;
+    if (n <= 3) return '1-3';
+    if (n <= 10) return '4-10';
+    if (n <= 30) return '11-30';
+    return '31+';
+  }
+
+  function detectServiceGroup(pathname) {
+    var p = String(pathname || '/').toLowerCase();
+    if (/^\/sba\/studium(\/|$)/.test(p)) return 'sba_studium';
+    if (/^\/(sba|mojabiblia|scrolluj-biblie)(\/|$|\.html)/.test(p)) return 'biblia_studium';
+    if (/^\/(biblia-audio|biblia-do-pobrania)(\/|$|\.html)/.test(p)) return 'biblia_audio';
+    if (/^\/(akademia|kursy)(\/|$|\.html)/.test(p)) return 'akademia';
+    if (/^\/ai(\/|$)/.test(p)) return 'ai_dla_jezusa';
+    if (/^\/($|index\.html$|player(\.html|\/|$)|radio(\.html|\/|$)|en\/?$|de\/?$|es\/?$|fr\/?$|uk\/?$|ru\/?$)/.test(p)) return 'radio';
+    if (/-live(\.html|\/|$)|^\/(vod|filmy|studio-dobrego-slowa|cctv24)(\/|$|\.html)/.test(p)) return 'tv_vod';
+    if (/^\/(lumina|tablica|mess|czat|pomogebomoge|ogloszenia|network)(\b|\/|$|\.html|-)/.test(p)) return 'spolecznosc_lumina';
+    if (/^\/(wspieraj|wspieramto|milion|patron|mecenas)(\b|\/|$|\.html|-)/.test(p)) return 'wsparcie';
+    if (/^\/(newsletter|wiadomosc-z-nieba|kartki|werset-dnia)(\/|$|\.html)/.test(p)) return 'ewangelizacja';
+    if (/^\/aplikacje(\/|$|\.html)/.test(p)) return 'aplikacje';
+    if (/^\/(polonia|pl-us|pl-uk|pl-de|pl-fr|pl-ca|pl-au)(\/|$|\.html)/.test(p)) return 'polonia';
+    if (/^\/(news|nauka|historia|biologia|prawo|seks|finanse|zdrowie)(\/|$|\.html)/.test(p)) return 'ccn_news';
+    return 'inne';
+  }
+
+  function detectPoloniaHub(pathname) {
+    var m = String(pathname || '').toLowerCase().match(/\/(pl-(?:us|uk|de|fr|ca|au)|polonia)(?:\/|$|\.html)/i);
+    return m ? m[1].toLowerCase() : null;
+  }
+
+  function detectUiLang(pathname) {
+    try {
+      var m = String(pathname || '').toLowerCase().match(/^\/(en|de|es|fr|uk|ru|pt|it|pl)(?:\/|$)/);
+      if (m) return m[1];
+      if (typeof document !== 'undefined' && document.documentElement && document.documentElement.lang) {
+        return String(document.documentElement.lang).toLowerCase().slice(0, 2) || 'pl';
+      }
+    } catch (_) {}
+    return 'pl';
+  }
+
+  function detectSupportMethod(href) {
+    var h = String(href || '').toLowerCase();
+    if (/patronite\.pl/.test(h)) return 'patronite';
+    if (/wspieramto/.test(h)) return 'wspieramto';
+    if (/revolut\.me/.test(h)) return 'revolut';
+    if (/paypal\.(com|me)/.test(h)) return 'paypal';
+    if (/zrzutka\.pl/.test(h)) return 'zrzutka';
+    if (/buycoffee\.to|buymeacoffee\.com/.test(h)) return 'buycoffee';
+    if (/milion-gestow/.test(h)) return 'milion_gestow';
+    return 'wspieraj';
+  }
 
   function sanitizeUrl(rawUrl) {
     if (!rawUrl || typeof rawUrl !== 'string') return '';
@@ -170,6 +225,18 @@
       var trafficType = detectTrafficType();
       if (trafficType && !cleanParams.traffic_type) {
         cleanParams.traffic_type = trafficType;
+      }
+
+      var currentPath = (typeof location !== 'undefined' && location.pathname) ? location.pathname : '/';
+      if (!cleanParams.service_group) {
+        cleanParams.service_group = detectServiceGroup(currentPath);
+      }
+      if (!cleanParams.ui_lang) {
+        cleanParams.ui_lang = detectUiLang(currentPath);
+      }
+      var poloniaHub = detectPoloniaHub(currentPath);
+      if (poloniaHub && !cleanParams.polonia_hub) {
+        cleanParams.polonia_hub = poloniaHub;
       }
 
       var payload = Object.assign({ transport_type: 'beacon' }, cleanParams);
@@ -535,7 +602,8 @@
     if (copyBtn) {
       ccTrack('support_copy_account', {
         currency: (copyBtn.dataset && copyBtn.dataset.currency) || 'PLN',
-        place: copyBtn.id || 'support_section'
+        place: copyBtn.id || 'support_section',
+        support_method: 'bank_transfer'
       });
     }
 
@@ -543,7 +611,8 @@
     var methodBtn = target.closest('[data-support-method]');
     if (methodBtn && methodBtn.dataset && methodBtn.dataset.supportMethod) {
       ccTrack('support_method_select', {
-        method: String(methodBtn.dataset.supportMethod).toLowerCase().slice(0, 40)
+        method: String(methodBtn.dataset.supportMethod).toLowerCase().slice(0, 40),
+        support_method: String(methodBtn.dataset.supportMethod).toLowerCase().slice(0, 40)
       });
     }
 
@@ -563,10 +632,17 @@
     if (!a) return;
     var href = a.getAttribute('href') || '';
     var place = a.closest('[id]') ? a.closest('[id]').id : '';
-    if (SHARE_RE.test(href)) {
+    if (/\.apk(\?|$)/i.test(href)) {
+      ccTrack('app_apk_download', {
+        app_platform: 'android',
+        app_name: /lumi-mess/i.test(href) ? 'lumi_mess' : 'cc_app',
+        link_url: a.href,
+        place: place || 'download_link'
+      });
+    } else if (SHARE_RE.test(href)) {
       ccTrack('share', { method: (href.match(/facebook|twitter|x\.com|whatsapp|wa\.me|linkedin|t\.me/i) || ['link'])[0].toLowerCase() });
     } else if (DONATE_RE.test(href)) {
-      ccTrack('donate_click', { link_url: a.href, place: place });
+      ccTrack('donate_click', { link_url: a.href, place: place, support_method: detectSupportMethod(href) });
     } else if (/^(tel:|mailto:)|wa\.me\/\d|api\.whatsapp\.com\/send\?phone|m\.me\/|messenger\.com\/t\//i.test(href)) {
       var method = /^tel:/i.test(href) ? 'phone' : /^mailto:/i.test(href) ? 'email' : /whatsapp|wa\.me/i.test(href) ? 'whatsapp' : 'messenger';
       ccTrack('contact_click', { method: method, place: place });
@@ -582,7 +658,7 @@
     var q = input ? input.value.trim().replace(/\s+/g, ' ') : '';
     if (q.length < 2 || q === lastQuery || /@|\d[\d\s-]{6,}\d/.test(q)) return;
     lastQuery = q;
-    ccTrack('search', { search_term: q.slice(0, 100) });
+    ccTrack('search', { query_length: queryLengthBucket(q) });
   }
   document.addEventListener('input', function (e) {
     if (e.target && e.target.id === 'ccOmniInput') {
@@ -742,7 +818,8 @@
         return false;
       }
       return ccTrack('bible_search', {
-        search_term: q.slice(0, 80),
+        query_length: queryLengthBucket(q),
+        query_type: /^[GH]\d{1,5}$/i.test(q) ? 'strong' : (/\d+\s*[:,]\s*\d+/.test(q) ? 'reference' : 'text'),
         translation: (params && params.translation) || 'UBG',
         content_type: 'bible_query',
         player_type: (params && params.player_type) || 'reader'
@@ -820,6 +897,10 @@
     },
     _attachMediaListeners: attachMediaListeners,
     _tickMediaProgress: tickMediaProgress,
-    _getMediaState: function (el) { return mediaWatchers ? mediaWatchers.get(el) : null; }
+    _getMediaState: function (el) { return mediaWatchers ? mediaWatchers.get(el) : null; },
+    detectServiceGroup: detectServiceGroup,
+    detectPoloniaHub: detectPoloniaHub,
+    detectUiLang: detectUiLang,
+    queryLengthBucket: queryLengthBucket
   };
 })();

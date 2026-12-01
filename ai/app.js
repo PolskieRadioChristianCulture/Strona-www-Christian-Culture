@@ -615,7 +615,7 @@ const AI_ANALYTICS_CONSENT_KEYS = [
   'lumina_cookie_consent',
   'cc-search-analytics-consent-v1'
 ];
-const AI_GA_SENSITIVE_KEY_RE = /^(email|e-mail|phone|tel|note|comment|opinion_text|text|message|prompt|query|token|key|secret|password|name|full_name)$/i;
+const AI_GA_SENSITIVE_KEY_RE = /^(email|e-mail|phone|tel|note|comment|opinion_text|text|message|prompt|query|search_term|verse_key|verse_ref|verse_text|token|key|secret|password|name|full_name)$/i;
 const AI_GA_EMAIL_RE = /[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/g;
 const AI_GA_PHONE_RE = /(?:\+?\d[\d\s\-()]{6,}\d)/g;
 let aiGtagInitialized = false;
@@ -666,6 +666,11 @@ function sanitizeAiAnalyticsParams(raw) {
     if (!k || AI_GA_SENSITIVE_KEY_RE.test(k)) continue;
     const outKey = k === 'source' ? (Object.prototype.hasOwnProperty.call(raw, 'event_source') ? null : 'event_source') : k;
     if (!outKey || rawVal === undefined || rawVal === null) continue;
+    // P0-0 (RODO art. 9): tylko wbudowane persony; własne asystenty użytkownika jako 'custom'
+    if (outKey === 'assistant_id') {
+      clean[outKey] = Object.prototype.hasOwnProperty.call(AI_PERSONAS, String(rawVal)) ? String(rawVal) : 'custom';
+      continue;
+    }
     if (typeof rawVal === 'string') {
       let v = rawVal.replace(AI_GA_EMAIL_RE, '[EMAIL_REDACTED]').replace(AI_GA_PHONE_RE, '[PHONE_REDACTED]');
       clean[outKey] = v.slice(0, 120);
@@ -742,6 +747,9 @@ function trackAiEvent(name, params = {}) {
     const payload = {
       transport_type: 'beacon',
       app_surface: 'ai_dla_jezusa',
+      service_group: 'ai_dla_jezusa',
+      ui_lang: (typeof document !== 'undefined' && document.documentElement?.lang ? document.documentElement.lang.toLowerCase().slice(0, 2) : 'pl') || 'pl',
+      ...(typeof currentMode === 'string' && !clean.ai_mode ? { ai_mode: currentMode } : {}),
       ...clean
     };
     window.__ccAiAnalyticsLog = window.__ccAiAnalyticsLog || [];
@@ -10849,3 +10857,18 @@ try {
     window.history.replaceState({}, '', cleaned.pathname + (cleaned.search || '') + (cleaned.hash || ''));
   }
 } catch {}
+
+if (typeof document !== 'undefined' && typeof document.addEventListener === 'function') {
+  document.addEventListener('click', (e) => {
+    const link = e.target?.closest?.('#conversationLog a[href], .chat-bubble-ai a[href]');
+    if (!link) return;
+    try {
+      const u = new URL(link.getAttribute('href') || '', window.location.origin);
+      if (u.hostname === 'polskieradio.cc' || u.hostname === window.location.hostname) {
+        trackAiEvent('ai_ecosystem_handoff', {
+          target_path: String(u.pathname || '/').slice(0, 80)
+        });
+      }
+    } catch {}
+  }, true);
+}

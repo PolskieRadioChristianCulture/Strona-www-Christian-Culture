@@ -34,6 +34,20 @@ const el = (tag, cls = '', text = '') => {
   return node;
 };
 
+const STUDIO_PRIVATE_ANALYTICS_KEYS = ['book_code', 'book', 'chapter', 'verse', 'verse_key', 'verse_ref', 'verse_text', 'prayer_text', 'note_text', 'title'];
+let deepStudyStartTracked = false;
+
+function trackStudy(eventName, params = {}) {
+  try {
+    if (typeof window.ccTrack !== 'function') return;
+    const safe = { ...params };
+    for (const k of STUDIO_PRIVATE_ANALYTICS_KEYS) delete safe[k];
+    window.ccTrack(eventName, { app: 'scrolluj_biblie_studium', service_group: 'sba_studium', ...safe });
+  } catch {
+    /* keep study workshop resilient if analytics is blocked */
+  }
+}
+
 const dbEngine = new StudyStorageEngine();
 
 const state = {
@@ -101,6 +115,7 @@ function openModal(title, builder) {
 }
 
 function showStuckHelp() {
+  trackStudy('deep_study_stuck_help', { stage_id: state.currentStage || '01' });
   openModal(STUCK_HELP.title, (body, close) => {
     body.append(el('p', 'ds-lead', STUCK_HELP.lead));
     const list = el('div', 'ds-prayer-verses');
@@ -210,6 +225,10 @@ function enterWorkshop(stageId = '01') {
   if (!state.study.prayerGateCompleted) {
     state.study.prayerGateCompleted = true;
     scheduleSave();
+  }
+  if (!deepStudyStartTracked) {
+    deepStudyStartTracked = true;
+    trackStudy('deep_study_start', { stage_id: stageId });
   }
   state.currentStage = stageId;
   $('#ds-prayer-gate').hidden = true;
@@ -460,7 +479,9 @@ function stageHeaderCard(stageMeta) {
   const isDone = state.study.stageStatus?.[stageMeta.id] === 'done';
   const doneBtn = el('button', 'ds-btn ' + (isDone ? 'ds-btn-ghost' : 'ds-btn-primary'), isDone ? 'Etap ukończony ✓ (Cofnij)' : 'Oznacz etap jako ukończony');
   doneBtn.addEventListener('click', () => {
-    state.study.stageStatus[stageMeta.id] = isDone ? 'in_progress' : 'done';
+    const nextDone = !isDone;
+    state.study.stageStatus[stageMeta.id] = nextDone ? 'done' : 'in_progress';
+    if (nextDone) trackStudy('deep_study_stage_complete', { stage_id: stageMeta.id });
     scheduleSave();
     renderCurrentStage();
     updateStageNavAndProgress();
@@ -877,10 +898,14 @@ function renderStage07(root) {
   expSvgBtn.addEventListener('click', () => {
     const svg = buildMindMapSvgString(state.study.mindMap);
     triggerFileDownload(new Blob([svg], { type: 'image/svg+xml;charset=utf-8' }), 'mapa-mysli-studium.svg');
+    trackStudy('deep_study_mindmap_export', { format: 'svg' });
     notify('Pobrano plik SVG Mapy myśli.');
   });
   const expPngBtn = el('button', 'ds-btn ds-btn-ghost', 'Eksportuj PNG');
-  expPngBtn.addEventListener('click', () => void exportMindMapPng(state.study.mindMap));
+  expPngBtn.addEventListener('click', () => {
+    trackStudy('deep_study_mindmap_export', { format: 'png' });
+    void exportMindMapPng(state.study.mindMap);
+  });
   toolbar.append(viewVisualBtn, viewOutlineBtn, expSvgBtn, expPngBtn);
   mmCard.append(toolbar);
 
@@ -1253,12 +1278,14 @@ function renderStage08(root) {
   const pdfBtn = el('button', 'ds-btn ds-btn-ghost', 'Eksportuj PDF / Drukuj');
   pdfBtn.addEventListener('click', () => {
     buildPrintSheet();
+    trackStudy('deep_study_pdf_print', { stage_id: state.currentStage || '08' });
     window.print();
   });
   const jsonBtn = el('button', 'ds-btn ds-btn-ghost', 'Eksportuj JSON (kopia zapasowa)');
   jsonBtn.addEventListener('click', () => {
     const json = serializeStudyJson(state.study);
     triggerFileDownload(new Blob([json], { type: 'application/json;charset=utf-8' }), `studium-${state.study.bookId}-${state.study.chapter}.json`);
+    trackStudy('deep_study_json_export', { stage_id: state.currentStage || '08' });
     notify('Pobrano kopię zapasową JSON.');
   });
   const histBtn = el('button', 'ds-btn ds-btn-ghost', 'Otwórz Moje studia');
@@ -1340,6 +1367,7 @@ function openAiConsentModal() {
         notify('Zaznacz najpierw pole świadomej zgody powyżej.');
         return;
       }
+      trackStudy('deep_study_ai_handoff', { stage_id: state.currentStage || '08' });
       close();
     });
 
