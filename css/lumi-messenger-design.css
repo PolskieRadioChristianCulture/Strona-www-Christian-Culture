@@ -728,3 +728,19 @@ html.lumi-mess-page body #directMessagesModal .chat-header-titles{min-width:0!im
 html.lumi-mess-page body #directMessagesModal .chat-header-sub{white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important}
 html.lumi-mess-page body #directMessagesModal .lumi-room-subheader .lumi-room-back-btn{display:none!important}
 html.lumi-mess-page body #directMessagesModal #btnChatFullscreen{display:none!important}
+
+/* ══ @007 01.12.2026 — okno „Pokoje i działania” w kolorach jasnego LUMI MESS (L0: „nadal nie zmieniłeś koloru okna”) ══ */
+/* Jasny motyw (domyślny): białe okno, jasne kafle, ciemny tekst, aktywny kafel pomarańczowy #FF7A00; wszystkie kafle jednakowe (także „Sztab Dowództwa CC”). */
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiMoreRooms{background:#FFFFFF!important;color:#0F172A!important;border:1px solid #E2E8F0!important;box-shadow:0 -12px 40px rgba(15,23,42,.18)!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiMoreRooms::backdrop{background:rgba(15,23,42,.35)}
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiMoreRooms #lumiMoreRoomsTitle{color:#0F172A!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiMoreRooms .lumi-more-close{color:#334155!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiMoreRooms#lumiMoreRooms .lumi-more-items>button{
+  display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:6px!important;
+  min-height:64px!important;padding:10px 8px!important;border-radius:16px!important;border:1px solid #E2E8F0!important;
+  background:#F8FAFC!important;color:#0F172A!important;box-shadow:none!important;font-size:13.5px!important;font-weight:700!important;line-height:1.2!important;text-align:center!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiMoreRooms#lumiMoreRooms .lumi-more-items>button :is(span,.tab-label){color:#0F172A!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiMoreRooms#lumiMoreRooms .lumi-more-items>button i{color:#FF7A00!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiMoreRooms#lumiMoreRooms .lumi-more-items>button:hover{border-color:#FFB37A!important;background:#FFF7ED!important}
+html.lumi-mess-page[data-lumina-theme="light"] body #lumiMoreRooms#lumiMoreRooms .lumi-more-items>button.active{border-color:#FF7A00!important;background:#FFF1E5!important}
+html.lumi-mess-page body #lumiMoreRooms#lumiMoreRooms .lumi-more-items>button:not(#tabBtnLiveTv) .tab-label{display:inline!important;margin-left:0!important}
