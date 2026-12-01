@@ -43,6 +43,9 @@ html body header.top .top-actions #ccTopBarFavBtn { display: inline-grid !import
 .icon[aria-pressed=true] svg, button.is-active svg { fill: #f0bbc5; }
 .login { background: var(--sba-surface-btn-hover); }
 .reader { min-height: 0; position: relative; overflow: hidden; isolation: isolate; }
+/* Tapeta tła czytnika: otwarta Biblia i jasne fale (L0 01.12.2026). Książka zawsze przy dolnej krawędzi, nad odtwarzaczem. */
+.reader::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: #f7f6f7 url("/sba/img/sba-tlo-biblia-1672.webp") center bottom / cover no-repeat; }
+@media (max-width: 900px) { .reader::before { background-image: url("/sba/img/sba-tlo-biblia-960.webp"); } }
 .startup { display: grid; place-content: center; height: 100%; text-align: center; padding: 20px; }
 .feed { position: absolute; inset: 0; overflow-y: auto; overscroll-behavior: contain; scroll-snap-type: y mandatory; scrollbar-width: none; padding-block: 0; }
 .feed::-webkit-scrollbar { display: none; }
