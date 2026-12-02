@@ -10,10 +10,10 @@
 
 :root {
   /* --- PALETA BARW (Czyste sacrum & dostojność ikony) --- */
-  --cc-void: #0A0A0F;
-  --cc-void-2: #12121A;
-  --cc-void-card: rgba(18, 18, 26, 0.88);
-  --cc-void-trans: rgba(10, 10, 15, 0.75);
+  --cc-void: #0A0A0A;
+  --cc-void-2: #121212;
+  --cc-void-card: rgba(18, 18, 18, 0.88);
+  --cc-void-trans: rgba(10, 10, 10, 0.75);
 
   /* --- PALETA BARW: CC CHAMPAGNE GOLD (DESIGN SYSTEM 2026) --- */
   --cc-gold: #C4A35A;
@@ -215,7 +215,7 @@
   width: 38px;
   height: 38px;
   border-radius: 50%;
-  background: rgba(10, 10, 15, 0.7);
+  background: rgba(10, 10, 10, 0.7);
   border: 1px solid rgba(212, 169, 74, 0.45);
   color: var(--cc-gold);
   display: flex;
@@ -467,7 +467,7 @@
 .action-pray-now:active, .action-pray-now.pray-now-active {
   background: linear-gradient(135deg, #D4A94A 0%, #B88D34 100%);
   border-color: #F5DC9A;
-  color: #0A0A0F !important;
+  color: #0A0A0A !important;
   box-shadow: 0 0 20px rgba(212, 169, 74, 0.6), inset 0 1px 0 rgba(255,255,255,0.4);
   transform: scale(0.98);
 }
@@ -499,7 +499,7 @@
 .pray-now-active .pray-live-badge {
   background: rgba(0, 0, 0, 0.2);
   border-color: rgba(0, 0, 0, 0.2);
-  color: #0A0A0F;
+  color: #0A0A0A;
 }
 
 .pray-pulse-dot {
@@ -1233,7 +1233,7 @@
 
 .chat-header-sync-btn.active {
   background: linear-gradient(135deg, #D4A94A, #B88D34);
-  color: #0A0A0F;
+  color: #0A0A0A;
   border-color: #F5DC9A;
   box-shadow: 0 0 18px rgba(212, 169, 74, 0.5);
 }
@@ -1319,7 +1319,7 @@
 .sync-faith-lounge-panel {
   display: none;
   flex-direction: column;
-  background: linear-gradient(165deg, rgba(18, 18, 28, 0.98) 0%, rgba(10, 10, 15, 0.99) 100%);
+  background: linear-gradient(165deg, rgba(18, 18, 18, 0.98) 0%, rgba(10, 10, 10, 0.99) 100%);
   border-bottom: 1.5px solid rgba(212, 169, 74, 0.35);
   padding: 12px 14px;
   gap: 10px;
@@ -1486,7 +1486,7 @@
   min-height: 42px !important;
   border-radius: 50%;
   background: linear-gradient(135deg, #D4A94A, #B88D34);
-  color: #0A0A0F;
+  color: #0A0A0A;
   border: none;
   display: inline-flex;
   align-items: center;
@@ -1704,7 +1704,7 @@
 #btnSyncTvToggle.play-state,
 .sync-stream-btn.play-state {
   background: linear-gradient(135deg, #D4A94A, #B88D34) !important;
-  color: #0A0A0F !important;
+  color: #0A0A0A !important;
   border: 1px solid #F5DC9A !important;
   box-shadow: 0 2px 10px rgba(212, 169, 74, 0.35) !important;
 }
@@ -1783,7 +1783,7 @@
   height: 52px !important;
   border-radius: 50% !important;
   background: linear-gradient(135deg, #D4A94A, #B88D34) !important;
-  color: #0A0A0F !important;
+  color: #0A0A0A !important;
   border: none !important;
   font-size: 1.25rem !important;
   display: flex !important;

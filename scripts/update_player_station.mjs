@@ -47,7 +47,7 @@ const gridCardSnippet = [
     'data-category="Christian Culture TV Rozmowy">',
     '                        <div class="absolute inset-x-0 bottom-0 h-1/2 overflow-hidden pointer-events-none opacity-80 group-hover:opacity-100 group-hover:scale-105 transition duration-500">',
     '                            <img loading="lazy" decoding="async" src="/images/player/art-chan-slowo.jpg?v=2" alt="Słowo" class="w-full h-full object-cover object-center">',
-    '                            <div class="absolute inset-0 bg-gradient-to-t from-[#0a0f1d] via-[#0a0f1d]/40 to-transparent"></div>',
+    '                            <div class="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-[#0a0a0a]/40 to-transparent"></div>',
     '                        </div>',
     '                        <div class="relative z-10 flex items-center justify-between">',
     '                            <div class="w-7 h-7 rounded-lg bg-teal-500/30 backdrop-blur-md flex items-center justify-center text-teal-300 text-xs">',
