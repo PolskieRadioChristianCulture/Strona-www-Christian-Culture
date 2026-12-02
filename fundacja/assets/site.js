@@ -212,6 +212,7 @@
     const donationsEl = $('#fund-donations');
     const daysEl = $('#fund-days');
     const remEl = $('#fund-remaining');
+    const bricksEl = $('#fund-bricks');
     const metaEl = $('#fund-meta');
 
     const pctRaw = data.goalPln > 0 ? Math.min(100, (data.raisedPln / data.goalPln) * 100) : 0;
@@ -228,9 +229,12 @@
     }
     if (donationsEl && data.donationsCount != null) donationsEl.textContent = String(data.donationsCount);
     if (daysEl && data.daysLeftText) daysEl.textContent = String(data.daysLeftText);
+    const rem = typeof data.remainingPln === 'number' ? data.remainingPln : Math.max(0, data.goalPln - data.raisedPln);
     if (remEl) {
-      const rem = typeof data.remainingPln === 'number' ? data.remainingPln : Math.max(0, data.goalPln - data.raisedPln);
       remEl.textContent = fmt(rem);
+    }
+    if (bricksEl) {
+      bricksEl.textContent = rem > 0 ? ('~' + Math.ceil(rem / 50) + ' cegiełek po 50 zł') : 'Cel osiągnięty!';
     }
     if (metaEl) {
       const ts = data.fetchedAt || data.verifiedAt;
@@ -266,6 +270,13 @@
   }
   loadLiveFundraise();
 
+  const giftDownloadBtn = $('#fundacja-gift-download');
+  if (giftDownloadBtn) {
+    giftDownloadBtn.addEventListener('click', () => {
+      ga('fundacja_gift_click', { album: 'Najlepsze Utwory CC 2026', place: 'fundacja_prezent' });
+    });
+  }
+
   const copyPostBtn = $('#copy-fundacja-post');
   if (copyPostBtn) {
     copyPostBtn.addEventListener('click', async () => {
@@ -276,14 +287,16 @@
         '',
         'Chcemy, by Biblia Audio, Scrolluj Biblię, radio 24/7 i bezpłatne treści biblijne miały trwałe zaplecze na kolejne lata. Na rejestrację fundacji potrzeba 2 550 zł (obecnie zebrano: ' + raisedText + ').',
         '',
-        'Każda cegiełka i podanie dalej ma znaczenie:',
+        'Każdą formę wsparcia (wpłatę, modlitwę lub udostępnienie) chcemy uhonorować pełnym albumem muzycznym „Najlepsze Utwory CC 2026” — możesz go pobrać bezpośrednio, klikając w link:',
+        'https://drive.google.com/drive/folders/1GIUc1GlNmByFBDCmjmJN4PSukewnzYTc',
+        '',
         'Strona fundacji i projekt statutu: https://polskieradio.cc/fundacja/',
         'Zbiórka na Patronite (0% prowizji): https://patronite.pl/z/fundacja-christian-culture'
       ].join('\n');
       try {
         if (navigator.clipboard) {
           await navigator.clipboard.writeText(postText);
-          if (status) status.textContent = 'Gotowy wpis skopiowany — możesz wkleić na WhatsApp lub Facebooka.';
+          if (status) status.textContent = 'Gotowy wpis z linkiem do albumu skopiowany — możesz wkleić na WhatsApp lub Facebooka.';
           ga('share', { method: 'copy_fundacja_post', content_url: 'https://polskieradio.cc/fundacja/' });
         } else if (status) {
           status.textContent = 'Skopiuj ręcznie link: https://polskieradio.cc/fundacja/';
