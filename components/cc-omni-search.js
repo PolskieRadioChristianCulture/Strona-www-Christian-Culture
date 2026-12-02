@@ -4882,11 +4882,11 @@
       .cc-omni-featured-section {
         width: 100%;
         max-width: 860px;
-        background: linear-gradient(180deg, rgba(16, 21, 36, 0.62) 0%, rgba(10, 14, 24, 0.42) 100%);
-        border: 1px solid rgba(196, 163, 90, 0.22);
+        background: linear-gradient(180deg, rgba(12, 12, 16, 0.84) 0%, rgba(8, 8, 11, 0.72) 100%);
+        border: 1px solid rgba(196, 163, 90, 0.24);
         border-radius: 20px;
         padding: 16px 18px 18px;
-        box-shadow: 0 14px 36px rgba(0, 0, 0, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+        box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.04);
         box-sizing: border-box;
       }
       .cc-omni-featured-head {
@@ -4965,7 +4965,7 @@
         height: 26px;
         border-radius: 8px;
         border: 1px solid rgba(196, 163, 90, 0.32);
-        background: rgba(15, 20, 34, 0.75);
+        background: rgba(14, 14, 18, 0.88);
         color: var(--omni-gold);
         font-size: 0.95rem;
         font-weight: 700;
@@ -5035,7 +5035,7 @@
         padding: 4px 10px;
         border-radius: 999px;
         border: 1px solid rgba(196, 163, 90, 0.22);
-        background: rgba(14, 18, 30, 0.72);
+        background: rgba(14, 14, 18, 0.85);
         color: rgba(243, 229, 200, 0.78);
         font-size: 0.7rem;
         font-weight: 600;
@@ -5073,7 +5073,7 @@
         gap: 14px;
         padding: 15px 16px;
         min-height: 98px;
-        background: linear-gradient(145deg, rgba(16, 21, 36, 0.9) 0%, rgba(11, 15, 26, 0.86) 100%);
+        background: linear-gradient(145deg, rgba(16, 16, 20, 0.94) 0%, rgba(10, 10, 14, 0.90) 100%);
         border: 1px solid rgba(196, 163, 90, 0.28);
         border-radius: 16px;
         text-decoration: none;
@@ -5142,7 +5142,7 @@
       .cc-omni-feat-card:hover, .cc-omni-feat-card:focus-visible {
         transform: translateY(-3px);
         border-color: var(--omni-gold);
-        background: linear-gradient(145deg, rgba(24, 31, 52, 0.95) 0%, rgba(15, 20, 35, 0.92) 100%);
+        background: linear-gradient(145deg, rgba(24, 24, 30, 0.96) 0%, rgba(14, 14, 18, 0.94) 100%);
         box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55), 0 0 18px rgba(196, 163, 90, 0.26);
         outline: none;
       }
@@ -8756,6 +8756,14 @@
       #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-continue-item:hover {
         background: #fffaf5;
         border-color: #FF7A00;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-feat-card::before {
+        display: none;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-feat-icon {
+        background: rgba(255, 122, 0, 0.12);
+        border-color: rgba(255, 122, 0, 0.35);
+        box-shadow: none;
       }
       #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-feat-title,
       #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-continue-title {

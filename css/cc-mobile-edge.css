@@ -42,15 +42,15 @@ body.theme-lumina-light .cc-mobile-edge[data-profile="lumina"] {
 
 /* SEARCH Theme - Wyszukiwarka Christian Culture Palette & 2-Kolumnowy Panel (L0 / START_TUTAJ 29.10.2026) */
 .cc-mobile-edge[data-profile="search"] {
-  --edge-bg:#080c14;
+  --edge-bg:#0a0a0d;
   --edge-text:#EDE6D6;
   --edge-accent:#C4A35A;
   --edge-accent-hover:#FF7A00;
   width:122px;
   max-width:90vw;
-  background:radial-gradient(circle at 50% 20%, #151b28 0%, #080c14 100%);
+  background:#0a0a0d;
   border-right:1.5px solid rgba(196, 163, 90, 0.35);
-  box-shadow:8px 0 32px rgba(0,0,0,0.85), 2px 0 16px rgba(196,163,90,0.2);
+  box-shadow:8px 0 32px rgba(0,0,0,0.85), 2px 0 16px rgba(196,163,90,0.16);
   scrollbar-width:none;
   -ms-overflow-style:none;
   overflow-y:auto;
@@ -62,8 +62,29 @@ body.theme-lumina-light .cc-mobile-edge[data-profile="lumina"] {
   height:0;
 }
 .cc-mobile-edge[data-profile="search"]::backdrop {
-  background:rgba(8, 12, 20, 0.8);
+  background:rgba(5, 5, 8, 0.8);
   backdrop-filter:blur(4px);
+}
+html[data-cc-omni-theme="light"] .cc-mobile-edge[data-profile="search"] {
+  --edge-bg:#ffffff;
+  --edge-text:#0f172a;
+  --edge-accent:#FF7A00;
+  --edge-accent-hover:#E66A00;
+  background:#ffffff;
+  color:#0f172a;
+  border-right:1px solid rgba(15, 23, 42, 0.14);
+  box-shadow:8px 0 28px rgba(0, 0, 0, 0.18);
+}
+html[data-cc-omni-theme="light"] .cc-mobile-edge[data-profile="search"]::backdrop {
+  background:rgba(15, 23, 42, 0.35);
+}
+html[data-cc-omni-theme="light"] .cc-mobile-edge[data-profile="search"] nav :is(a, button):hover,
+html[data-cc-omni-theme="light"] .cc-mobile-edge[data-profile="search"] nav :is(a, button):focus-visible {
+  background:rgba(255, 122, 0, 0.1);
+  color:#d95f00;
+}
+html[data-cc-omni-theme="light"] .cc-mobile-edge[data-profile="search"] .cc-edge-lang-divider {
+  background:rgba(15, 23, 42, 0.12) !important;
 }
 .cc-mobile-edge[data-profile="search"] nav {
   display:grid !important;
