@@ -41,6 +41,7 @@ export const AUTHORS: Record<string, Author> = {
 };
 
 export const BREAKING_NEWS: string[] = [
+  "NOWY ARTYKUŁ CCN RODZINA: Dlaczego żal i wdzięczność mogą współistnieć przy świątecznym stole? Badania (Larsen, Stroebe, Emmons) i egzegeza UBG (Ps 23:4–5; 2 Kor 6:10; 1 Tes 5:18) — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/dlaczego-zal-i-wdziecznosc-moga-wspolistniec-przy-swiatecznym-stole)",
   "NOWY ARTYKUŁ eM (@MCC): Grudniowy rachunek sumienia: komu jestem winien przeprosiny? Badania psychologiczne (Lewicki, Schumann, Witvliet) i egzegeza UBG (Ps 139:23–24; Mt 5:23–24; Łk 19:8) — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/grudniowy-rachunek-sumienia-komu-jestem-winien-przeprosiny)",
   "NOWY ARTYKUŁ CCN BIBLIA: Czy można powiedzieć „nie” rodzinnym oczekiwaniom bez grzechu? Egzegeza Wj 20:12, Ef 6:1–4 i Ga 6:2,5 UBG — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/czy-mozna-powiedziec-nie-rodzinnym-oczekiwaniom-bez-grzechu)",
   "NOWY ARTYKUŁ eM (@MCC): Kto wspiera głowę rodziny, gdy nie ma już siły? O milczącym ciężarze odpowiedzialności — badania i egzegeza UBG Cezarego Rogowskiego (https://polskieradio.cc/news/kto-wspiera-glowe-rodziny-gdy-nie-ma-juz-sily-o-milczacym-ciezarze-odpowiedzialnosci)",
@@ -111,6 +112,104 @@ export const BREAKING_NEWS: string[] = [
 ];
 
 export const INITIAL_ARTICLES: Article[] = [
+  {
+    "id": "art-dlaczego-zal-i-wdziecznosc-moga-wspolistniec-przy-swiatecznym-stole",
+    "title": "Dlaczego żal i wdzięczność mogą współistnieć przy świątecznym stole?",
+    "slug": "dlaczego-zal-i-wdziecznosc-moga-wspolistniec-przy-swiatecznym-stole",
+    "seoTitle": "Dlaczego żal i wdzięczność współistnieją przy stole?",
+    "metaDescription": "Nauka o emocjach mieszanych (Larsen, McGraw, Cacioppo), model żałoby Stroebe i Schuta oraz egzegeza Biblii UBG o tym, jak unieść żal i wdzięczność w święta.",
+    "excerpt": "Kiedy na początku grudnia pojawia się coraz więcej reklam radosnych spotkań przy stole, w wielu domach obok autentycznej wdzięczności za obecnych bliskich budzi się cichy żal — po osobie, której zabrakło, po utraconym zdrowiu albo po niezagojonych słowach z przeszłości. Często wydaje nam się wtedy, że jedna z tych emocji unieważnia drugą: skoro czujemy smutek, rzekomo psujemy święta, a skoro dziękujemy Bogu i rodzinie, nie wolno nam już płakać. Tymczasem zarówno rzetelna psychologia emocji, jak i całe świadectwo Pisma Świętego w przekładzie UBG pokazują, że serce człowieka potrafi pomieścić wdzięczność i żal w tej samej chwili — bez obłudy i bez poczucia winy.",
+    "content": [
+      "Kiedy na początku grudnia pojawia się coraz więcej reklam radosnych spotkań przy stole, w wielu domach obok autentycznej wdzięczności za obecnych bliskich budzi się cichy żal — po osobie, której zabrakło, po utraconym zdrowiu albo po niezagojonych słowach z przeszłości. Często wydaje nam się wtedy, że jedna z tych emocji unieważnia drugą: skoro czujemy smutek, rzekomo psujemy święta, a skoro dziękujemy Bogu i rodzinie, nie wolno nam już płakać. Tymczasem zarówno rzetelna psychologia emocji, jak i całe świadectwo Pisma Świętego w przekładzie UBG pokazują, że serce człowieka potrafi pomieścić wdzięczność i żal w tej samej chwili — bez obłudy i bez poczucia winy.",
+      "1. CZY TRZEBA WYBIERAĆ MIĘDZY ŁZĄ A UŚMIECHEM? FAKTY Z PSYCHOLOGII EMOCJI MIESZANYCH",
+      "W codziennym myśleniu często traktujemy radość i smutek jak dwa końce jednej linijki: im więcej jednego, tym mniej drugiego. Przez dekady spór o to, czy człowiek potrafi jednocześnie przeżywać emocje o przeciwnym znaku, toczył się także w psychologii akademickiej. Przełom przyniosły klasyczne badania Jeffa T. Larsena, A. Petera McGrawa i Johna T. Cacioppo opublikowane w „Journal of Personality and Social Psychology” (2001, tom 81(4), s. 684–696, DOI: 10.1037/0022-3514.81.4.684) pod tytułem „Can people feel happy and sad at the same time?”, rozwinięte następnie w pracy Larsena i McGrawa „Further Evidence for Mixed Emotions” (JPSP, 2011, tom 100(6), s. 1095–1110, DOI: 10.1037/a0021846).",
+      "Autorzy wykazali, że w ramach modelu przestrzeni ewaluatywnej (Evaluative Space Model) układ odpowiedzialny za odczuwanie pozytywne oraz układ reagujący na stratę lub ból mogą działać niezależnie od siebie. W codziennych, rutynowych sytuacjach zwykle dominuje jedno zabarwienie nastroju, lecz w chwilach przełomowych i poruszających — takich jak pożegnania, ważne rocznice czy rodzinne spotkania po trudnych wydarzeniach — znacząca część badanych doświadcza jednocześnie autentycznego szczęścia i autentycznego smutku. Nie jest to błąd pomiaru ani wewnętrzne rozdarcie wymagające natychmiastowej korekty, lecz naturalna zdolność dojrzałej psychiki do widzenia całej prawdy o życiu.",
+      "Z perspektywy zdrowia psychicznego warto dodać ważne rozróżnienie i zastrzeżenie praktyczne. Niniejszy tekst ma charakter edukacyjny i formacyjny, dlatego nie zastępuje konsultacji lekarskiej ani psychoterapii: jeżeli żal po stracie utrzymuje się przez wiele miesięcy w formie paraliżującej codzienne funkcjonowanie, odbiera sen lub wiąże się z myślami rezygnacyjnymi, właściwym krokiem jest zwrócenie się po profesjonalne wsparcie psychoterapeuty, lekarza psychiatry lub ośrodka interwencji kryzysowej.",
+      "2. OSCYLACJA ŻAŁOBY I ODBUDOWY: CO MÓWI MODEL DWUPROCESOWY (STROEBE I SCHUT)",
+      "Świąteczny stół bywa miejscem szczególnie silnego napięcia właśnie dlatego, że łączy w sobie pamięć przeszłości z wymaganiami teraźniejszości. W badaniach nad żałobą i radzeniem sobie ze stratą szeroko przyjętym opisem tego procesu jest model dwuprocesowy (Dual Process Model of Coping with Bereavement), sformułowany przez Margaret Stroebe i Henka Schuta w czasopiśmie „Death Studies” (1999, tom 23(3), s. 197–224, DOI: 10.1080/074811899201046) i rozwinięty o wątek odbudowy sensu przez Roberta A. Neimeyera (2001). Zamiast narzucać sztywną listę etapów, które rzekomo trzeba „odhaczyć”, model ten opisuje zdrowe radzenie sobie jako naturalną oscylację między dwoma biegunami.",
+      "Pierwszy biegun dotyczy samej straty: wracają wtedy wspomnienia, tęsknota za kimś, kto jeszcze niedawno siedział obok, ból po niezrealizowanych planach i łzy nad tym, co bezpowrotnie minęło. Drugi biegun dotyczy odbudowy codzienności: przygotowania posiłku, rozmowy z dziećmi, śmiechu przy stole, podejmowania nowych ról i korzystania z chwil wytchnienia. Według Stroebe i Schuta przechodzenie między zadumą a chwilą ulgi nie jest brakiem szacunku wobec zmarłego ani oznaką lekkomyślności — przeciwnie, to właśnie możliwość wzięcia oddechu wśród codziennych zajęć i żywych relacji pozwala człowiekowi nie ulec przytłoczeniu.",
+      "W tym samym nurcie mieści się rzetelnie rozumiana wdzięczność. Eksperymentalne badania Roberta A. Emmonsa i Michaela E. McCullougha („Counting blessings versus burdens”, JPSP, 2003, tom 84(2), s. 377–389, DOI: 10.1037/0022-3514.84.2.377) dowiodły, że świadome dostrzeganie dobra i okazywanie wdzięczności wspiera odporność psychiczną i relacje z ludźmi. Warunek jest jeden: wdzięczność nie może polegać na wmawianiu sobie, że nic nie boli. Dostrzeżenie ciepła zupy na stole, obecności małżonka czy życzliwego gestu rodzica nie wymazuje tęsknoty, lecz przypomina, że obok rany nadal istnieje dobro, o które warto się troszczyć.",
+      "3. ŚWIĄTECZNA PRESJA IDEALNYCH RADOŚCI A SZACUNEK DLA HISTORII RODZINY",
+      "W grudniu szczególny ciężar nakłada na nas kultura bezbłędnych kadrów: reklamy i media społecznościowe przedstawiają stół rodzinny jako scenę pozbawioną zmęczenia, niedopowiedzeń i pustych miejsc. Gdy rodzina próbuje za wszelką cenę odegrać taki scenariusz, pojawia się ciche poczucie winy — każdy, kto wnosi smutek lub zmęczenie, czuje się jak intruz psujący atmosferę.",
+      "Rozwiązaniem nie jest jednak ani ucieczka od rodziny, ani oskarżanie starszego pokolenia o brak wrażliwości. Nasi rodzice i dziadkowie często sami wychowali się w czasach, w których o stracie i bezsilności nie rozmawiano przy stole, a troskę wyrażano raczej pracą i przygotowaniem posiłku niż słowem o emocjach. Zrozumienie tej różnicy pozwala zachować pełny szacunek wobec bliskich, a jednocześnie dać sobie i domownikom pozwolenie na prostą, spokojną prawdę: dziś cieszymy się tym, że jesteśmy razem, i jednocześnie pamiętamy o tym, kogo lub czego nam brakuje.",
+      "4. ROZDZIELENIE FAKTÓW OD TEOLOGII: CO PISMO ŚWIĘTE (UBG) MÓWI O ŁZACH, STOLE I WDZIĘCZNOŚCI",
+      "Oddzielając ustalenia psychologii od refleksji wiary, sięgamy do Pisma Świętego w przekładzie Uwspółcześnionej Biblii Gdańskiej (UBG), w pełnej zgodności z 28 Zasadami Wiary Kościoła Bożego (Sola Scriptura — Zasada 1, zbawienie z łaski — Zasada 10, nadzieja zmartwychwstania i nowego stworzenia — Zasady 25, 26 i 28). Biblia nigdy nie wymaga od człowieka udawanej pogody ducha. Już starotestamentowa Księga Kaznodziei (tradycja mądrościowa Izraela) otwarcie stwierdza: „Jest pora na wszystko i czas na każdą sprawę pod niebem. Czas płaczu i czas śmiechu, czas smutku i czas pląsów” (Koh 3:1, 4 UBG). Płacz ma przed Bogiem wyznaczony czas tak samo realny jak radość.",
+      "Szczególnie wymowny jest obraz stołu w Psalmie 23, napisanym w kontekście pasterskiej drogi przez zagrożenie i ciemność: „Choćbym nawet chodził doliną cienia śmierci, zła się nie ulęknę, bo ty jesteś ze mną; twoja laska i kij pocieszają mnie. Zastawiasz przede mną stół wobec moich wrogów, namaszczasz mi głowę olejkiem, mój kielich przelewa się” (Ps 23:4–5 UBG). Bóg nie czeka z przygotowaniem stołu, aż znikną wszystkie cienie i lęki — On zastawia stół swojej wierności dokładnie w chwili, gdy człowiek pamięta jeszcze chłód doliny. Hebrajski czasownik nacham (Strong H5162 — pocieszać, współczuć) wskazuje tu na bliską, czułą obecność Pasterza, który idzie obok wędrowca.",
+      "Nowy Testament idzie jeszcze dalej i wprost łączy doświadczenie bólu z prawdą o Bogu, który współcierpi z człowiekiem. Przed grobem Łazarza w Betanii (J 11) wcielony Syn Boży nie poucza zrozpaczonej Marii, że powinna natychmiast okazać entuzjazm. Ewangelista zapisuje dwa najkrótsze, a zarazem niezwykle głębokie słowa: „I Jezus zapłakał” (J 11:35; por. J 11:33 UBG). Z kolei w mowie pożegnalnej w Wieczerniku Pan Jezus mówi uczniom wprost o napięciu między smutkiem (gr. lupē, Strong G3077 — ból duszy, żal) a przyszłą radością (gr. chara, Strong G5479): „Będziecie smutni, ale wasz smutek zamieni się w radość” (J 16:20 UBG; por. J 16:22 UBG).",
+      "Dzięki tej prawdzie apostoł Paweł mógł opisać życie wierzących paradoksalnym zestawieniem: „Jakby smutni, jednak zawsze radośni” (2 Kor 6:10 UBG) oraz wezwać wspólnotę w Rzymie do dzielenia obu tych stanów bez dzielenia ludzi na lepszych i gorszych: „Radujcie się z tymi, którzy się radują, a płaczcie z tymi, którzy płaczą” (Rz 12:15 UBG). Bóg w Liście do Koryntian nazwany jest „Bogiem wszelkiej pociechy” (gr. paraklēsis, Strong G3874, 2 Kor 1:3–4 UBG), który nie gasi naszych łez w każdym ucisku (gr. thlipsis, Strong G2347), lecz staje przy nas, abyśmy potem potrafili pocieszać innych.",
+      "Warto też dobrze zrozumieć werset z Pierwszego Listu do Tesaloniczan: „A nie chcę, bracia, abyście byli w niewiedzy co do tych, którzy zasnęli, abyście się nie smucili jak inni, którzy nie mają nadziei” (1 Tes 4:13 UBG). Paweł — pisząc do zboru w Tesalonice przeżywającego żałobę po zmarłych współwyznawcach (ok. 50–51 r. po Chr.) — nie zakazuje smutku samego w sobie, lecz odróżnia żal beznadziejny od żalu zakotwiczonego w obietnicy zmartwychwstania przy powrocie Chrystusa (1 Tes 4:14 UBG; Zasady 25–26). I dlatego w tym samym liście może napisać: „Za wszystko dziękujcie. Taka jest bowiem wola Boga w Chrystusie Jezusie względem was” (1 Tes 5:18 UBG). Greckie pojęcie eucharistia (Strong G2169 — dziękczynienie, wdzięczność; por. hebr. todah, H8426) nie każe udawać, że cierpienie jest dobre, lecz uczy dziękować Bogu pośród każdej okoliczności, wiedząc, że fundament naszego życia stoi na łasce: „Łaską bowiem jesteście zbawieni przez wiarę, i to nie jest z was, jest to dar Boga” (Ef 2:8–9 UBG).",
+      "5. DLACZEGO DZIĘKCZYNIENIE NIE JEST ZAPRZECZANIEM BÓLOWI: LEKCJA PSALMÓW",
+      "W wielu środowiskach chrześcijańskich pokutuje bolesne nieporozumienie: przekonanie, że jeśli ktoś wspomina stratę, tęsknotę (hebr. yagon, Strong H3015) albo trudne relacje, to brakuje mu wiary lub wdzięczności. Tymczasem Psalmy pokazują zupełnie inną drogę — pełną szczerości przed Bogiem. Psalmista woła bez upiększania rzeczywistości, a zarazem pamięta o wierności Stwórcy: „Choćby płacz trwał przez noc, rankiem nastanie radość” (Ps 30:5 UBG) i przypomina udręczonemu sercu: „Bliski jest Pan skruszonym w sercu i wybawia złamanych na duchu” (Ps 34:18 UBG).",
+      "Równie realistyczny jest Psalm 126: „Ci, którzy sieją we łzach, będą żąć z radością” (Ps 126:5–6 UBG). Człowiek idący z ziarnem w dłoni naprawdę płacze, a mimo to nie wypuszcza ziarna z rąk — nadal kocha, modli się, nakrywa do stołu i służy bliskim, którzy są obok. Łza i ziarno idą tu razem aż do dnia, gdy Bóg spełni swoją ostateczną obietnicę: „I otrze Bóg wszelką łzę z ich oczu, i śmierci już nie będzie ani smutku, ani krzyku, ani bólu nie będzie, bo pierwsze rzeczy przeminęły” (Obj 21:4 UBG).",
+      "6. PIĘĆ SPOKOJNYCH KROKÓW PRZY RODZINNYM STOLE: PRZEWODNIK EkoCC",
+      "Aby grudniowe spotkania przy stole stały się przestrzenią prawdziwej bliskości i pokoju, zamiast ciężarem udawanej doskonałości, warto wdrożyć pięć prostych decyzji:",
+      "1. Nazwij przed Bogiem i sobą oba uczucia naraz (Ps 34:18; 2 Kor 6:10 UBG). Zamiast zwalczać w sobie żal, powiedz uczciwie: „Jestem wdzięczny za tych, którzy dziś tu są, i jednocześnie brakuje mi tej osoby / tego etapu życia”. Już samo nazwanie mieszanych emocji zmniejsza wewnętrzne napięcie.",
+      "2. Zostaw przy stole miejsce na życzliwe wspomnienie bez wymuszania długich mów. Czasem jedno krótkie zdanie pamięci, zapalona świeca lub spokojna modlitwa wdzięczności za minione dobro wystarczą, by uszanować stratę i pozwolić domownikom wrócić do rozmowy o teraźniejszości.",
+      "3. Pozwól sobie i innym na zmianę rytmu w trakcie spotkania (oscylacja według Stroebe i Schuta). Jeśli w połowie wieczoru poczujesz falę smutku, wyjdź na chwilę do kuchni, na krótki spacer lub do cichego pokoju — a potem wróć do rozmowy z dziećmi czy rodzicami bez wyrzutów sumienia.",
+      "4. Wyznacz jedną konkretną rzecz, za którą dziękujesz każdej obecnej osobie (1 Tes 5:18 UBG). Wdzięczność najlepiej chroni przed pustką wtedy, gdy staje się konkretna: podziękuj mamie za wysiłek włożony w obiad, małżonkowi za cierpliwość w trudnym roku, dziecku za uśmiech i obecność.",
+      "5. Obniż poprzeczkę perfekcji na rzecz łagodności (Rz 12:15 UBG). Prostsze menu, wcześniejszy odpoczynek i brak presji na „idealny obrazek” sprawiają, że przy stole pojawia się powietrze — zarówno dla cichego wzruszenia, jak i dla zwykłego, serdecznego śmiechu.",
+      "Żal i wdzięczność mogą współistnieć przy świątecznym stole, ponieważ serce człowieka nie jest jednowymiarowym przełącznikiem — potwierdzają to zarówno badania nad emocjami mieszanymi i modelem dwuprocesowym żałoby, jak i całe świadectwo Pisma Świętego w przekładzie UBG. Bóg nie oczekuje od nas maski bezbłędnej radości, lecz uczy nas stawać w prawdzie: płakać z płaczącymi, dziękować za to, co wciąż otrzymujemy z Jego ręki, i ufać obietnicy, że On sam zastawia przed nami stół nawet pośród cieni — aż do dnia, gdy na nowej ziemi otrze wszelką łzę.",
+      "Zanim zasiądziesz w grudniu do rodzinnego stołu, zatrzymaj się na chwilę ciszy i zapisz dwie krótkie listy: za co dziś szczerze dziękujesz Bogu i ludziom oraz jaki ciężar lub tęsknotę chcesz Mu spokojnie powierzyć. Jeśli wiesz, że ktoś z Twoich bliskich przeżywa te tygodnie po stracie lub w cichym zmęczeniu, wyślij mu ten tekst albo po prostu bądź obok bez pustych sloganów. Możesz też pomodlić się tymi słowami:\n\n„Panie Boże, Ojcze miłosierdzia i Boże wszelkiej pociechy, dziękuję Ci, że znasz każdą łzę i każdą wdzięczność mojego serca. Dziękuję Ci za bliskich, których postawiłeś obok mnie, za chleb na stole i za nadzieję życia w Jezusie Chrystusie, której nie złamie żadna strata. Naucz nasz dom łagodności, szczerości i pokoju, który płynie z Twojej łaski. Amen.”"
+    ],
+    "category": "wiara",
+    "categoryLabel": "Rodzina & Relacje CC",
+    "author": AUTHORS.cezary,
+    "publishedAt": "2026-12-02T06:40:00+01:00",
+    "dateFormatted": "2 grudnia 2026",
+    "imageUrl": "/images/news/art-dlaczego-zal-i-wdziecznosc-moga-wspolistniec-przy-swiatecznym-stole.jpg",
+    "imageAlt": "Wieczorny stół rodzinny wczesną zimą z zapalonymi świecami, Biblią i pustym drewnianym krzesłem — symbol żalu i wdzięczności.",
+    "imageCaption": "Ilustracja AI (poglądowa, nieprzedstawiająca konkretnego wydarzenia): Spokojny wieczorny stół rodzinny wczesną zimą — nakrycie na lnianym bieżniku, zapalone świece, zamknięta Biblia i puste drewniane krzesło w ciepłym świetle lampy, symbol współistnienia cichej pamięci i wdzięczności.",
+    "readTimeMinutes": 9,
+    "isHero": true,
+    "isPopular": true,
+    "popularRank": 1,
+    "series": "Rodzina & Relacje CC",
+    "tags": [
+      "Rodzina i relacje",
+      "Żal i wdzięczność",
+      "Emocje mieszane",
+      "Żałoba",
+      "Biblia UBG",
+      "Cezary Rogowski",
+      "CCN News"
+    ],
+    "scriptureReference": {
+      "verse": "Ps 23:4–5; 2 Kor 6:10; Rz 12:15; 1 Tes 5:18",
+      "text": "Jakby smutni, jednak zawsze radośni; jakby ubodzy, a jednak wielu wzbogacający."
+    },
+    "sources": [
+      {
+        "label": "Larsen J. T., McGraw A. P., Cacioppo J. T. (2001) — „Can people feel happy and sad at the same time?”, Journal of Personality and Social Psychology, 81(4), 684–696 (Evaluative Space Model i współwystępowanie emocji mieszanych)",
+        "url": "https://doi.org/10.1037/0022-3514.81.4.684"
+      },
+      {
+        "label": "Larsen J. T., McGraw A. P. (2011) — „Further Evidence for Mixed Emotions”, Journal of Personality and Social Psychology, 100(6), 1095–1110",
+        "url": "https://doi.org/10.1037/a0021846"
+      },
+      {
+        "label": "Stroebe M., Schut H. (1999) — „The dual process model of coping with bereavement: Rationale and description”, Death Studies, 23(3), 197–224 (oscylacja między stresorami straty i odbudowy) oraz rozdział o nadawaniu sensu w R. A. Neimeyer (red.), Meaning Reconstruction and the Experience of Loss (APA, 2001)",
+        "url": "https://doi.org/10.1080/074811899201046"
+      },
+      {
+        "label": "Emmons R. A., McCullough M. E. (2003) — „Counting blessings versus burdens: An experimental investigation of gratitude and subjective well-being in daily life”, Journal of Personality and Social Psychology, 84(2), 377–389",
+        "url": "https://doi.org/10.1037/0022-3514.84.2.377"
+      },
+      {
+        "label": "Uwspółcześniona Biblia Gdańska (UBG) — Księga Kaznodziei 3:1, 4; Księga Psalmów 23:4–5; 30:5, 11–12; 34:18; 126:5–6; Ewangelia według św. Jana 11:33, 35; 16:20, 22; List do Rzymian 12:15; 2 List do Koryntian 1:3–4; 6:10; 1 List do Tesaloniczan 4:13–14; 5:18; List do Efezjan 2:8–9; Objawienie św. Jana 21:4",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "Strong’s Hebrew & Greek Concordance (słownik interlinearny MojaBiblia CC) — Hasła: H5162 (nacham), H8426 (todah), H3015 (yagon), G3077 (lupē), G5479 (chara), G3874 (paraklēsis), G2347 (thlipsis), G2169 (eucharistia)",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "28 Zasad Wiary Kościoła Bożego — Zasady 1 (Pismo Święte jedynym autorytetem), 10 (Zbawienie z łaski), 25–26 i 28 (Nadzieja zmartwychwstania i nowej ziemi)",
+        "url": "https://polskieradio.cc"
+      }
+    ],
+    "primaryPortalUrl": "https://polskieradio.cc/news/dlaczego-zal-i-wdziecznosc-moga-wspolistniec-przy-swiatecznym-stole",
+    "primaryPortalLabel": "CCN News — Rodzina"
+  },
   {
     "id": "art-grudniowy-rachunek-sumienia-komu-jestem-winien-przeprosiny",
     "title": "Grudniowy rachunek sumienia: komu jestem winien przeprosiny?",
