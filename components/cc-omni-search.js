@@ -4365,24 +4365,23 @@
         overflow-y: auto;
         overscroll-behavior: contain;
         padding: 16px 14px 14px;
-        background: rgba(8, 9, 14, 0.94);
-        backdrop-filter: blur(14px);
-        -webkit-backdrop-filter: blur(14px);
+        background: rgba(10, 15, 28, 0.94);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
         color: var(--omni-ink);
-        border: 1px solid var(--omni-line);
-        border-top: 3px solid var(--omni-gold);
+        border: 1px solid rgba(196, 163, 90, 0.28);
         border-radius: 18px;
-        box-shadow: 0 18px 48px rgba(0, 0, 0, 0.7), 0 0 24px rgba(255, 122, 0, 0.12);
+        box-shadow: 0 18px 48px rgba(0, 0, 0, 0.75);
         box-sizing: border-box;
         scrollbar-width: thin;
-        scrollbar-color: var(--omni-gold) transparent;
+        scrollbar-color: rgba(196, 163, 90, 0.45) transparent;
       }
       .cc-omni-apps[hidden] { display: none; }
       .cc-omni-apps-title {
         margin: 0 0 12px;
         padding: 0 4px 10px;
         border-bottom: 1px solid var(--omni-line);
-        color: var(--omni-gold);
+        color: var(--omni-title);
         font-size: 0.74rem;
         font-weight: 700;
         letter-spacing: 0.08em;
