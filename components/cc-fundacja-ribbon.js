@@ -1,0 +1,212 @@
+/**
+ * Christian Culture — Czerwony pasek informacyjny Fundacji CC z pływającym przyciskiem WspieramTO
+ * Aktywny automatycznie do 2026-12-31 (Europe/Warsaw) pod górną belką stron publicznych.
+ * Podgląd po wygaśnięciu / zamknięciu: ?show_fundacja_ribbon=1
+ */
+(function () {
+  'use strict';
+
+  if (window._ccFundacjaRibbonInit) return;
+  window._ccFundacjaRibbonInit = true;
+
+  var END_DATE = '2026-12-31';
+  var WORKER_URL = 'https://cc-fundacja-zbiorka.nazirczarkes.workers.dev/api/zbiorka';
+  var CACHE_KEY = 'cc_fundacja_live_cache_v1';
+  var CLOSE_KEY = 'cc_fundacja_ribbon_closed_v1';
+  var CACHE_TTL_MS = 5 * 60 * 1000;
+  var forceShow = /[?&]show_fundacja_ribbon=1/.test(location.search);
+
+  function getWarsawDate() {
+    try {
+      return new Intl.DateTimeFormat('en-CA', {
+        timeZone: 'Europe/Warsaw',
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit'
+      }).format(new Date());
+    } catch (e) {
+      return new Date().toISOString().slice(0, 10);
+    }
+  }
+
+  if (!forceShow) {
+    if (getWarsawDate() > END_DATE) return;
+    if (window.obsstudio || /[?&](?:in_mcr=1|embed=1)/.test(location.search)) return;
+    var path = location.pathname || '/';
+    if (/(?:live|stream|obs|embed|admin|mission|cctv24|bcm24|lumi-kids|ccmc|smart-tv|the-journal|^\/ai\/?$)/i.test(path)) return;
+    try {
+      if (sessionStorage.getItem(CLOSE_KEY) === '1') return;
+    } catch (e) {}
+  }
+
+  function formatPln(val) {
+    var n = Math.round(Number(val));
+    if (!Number.isFinite(n)) return '90 zł';
+    return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0') + ' zł';
+  }
+
+  function injectStyles() {
+    if (document.getElementById('ccFundacjaRibbonStyle')) return;
+    var style = document.createElement('style');
+    style.id = 'ccFundacjaRibbonStyle';
+    style.textContent = [
+      '.cc-fr-bar{width:100%;box-sizing:border-box;background:linear-gradient(90deg,#991B1B 0%,#DC2626 50%,#991B1B 100%);color:#FFFFFF;border-bottom:1px solid rgba(255,228,161,.35);box-shadow:0 8px 24px -10px rgba(0,0,0,.45);font-family:Inter,Manrope,system-ui,-apple-system,sans-serif;z-index:9390;}',
+      '.cc-fr-bar.is-fixed{position:fixed;left:0;right:0;top:0;}',
+      '.cc-fr-bar.is-sticky{position:sticky;top:0;}',
+      '.cc-fr-inner{max-width:1280px;margin:0 auto;padding:6px 12px;display:flex;align-items:center;justify-content:center;gap:12px;min-height:48px;}',
+      '.cc-fr-copy{font-size:13.5px;font-weight:700;line-height:1.3;color:#FFFFFF;text-align:center;}',
+      '.cc-fr-copy .cc-fr-mob{display:none;}',
+      '.cc-fr-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 18px;border-radius:999px;background:#FF7A00;color:#FFFFFF !important;text-decoration:none !important;font-size:13.5px;font-weight:800;white-space:nowrap;flex:0 0 auto;border:1px solid rgba(255,255,255,.25);box-shadow:0 6px 18px rgba(0,0,0,.32);animation:ccFrFloat 2.8s ease-in-out infinite;transition:background .2s ease,transform .15s ease;}',
+      '.cc-fr-btn:hover,.cc-fr-btn:focus-visible{background:#FF8C33;outline:2px solid #FFFFFF;outline-offset:2px;}',
+      '.cc-fr-btn:active{background:#E66A00;transform:scale(.97);}',
+      '.cc-fr-close{min-width:44px;min-height:44px;padding:0;border:0;border-radius:10px;background:transparent;color:#FFFFFF;font-size:20px;font-weight:700;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;opacity:.88;transition:background .2s ease,opacity .2s ease;}',
+      '.cc-fr-close:hover,.cc-fr-close:focus-visible{background:rgba(255,255,255,.16);opacity:1;outline:2px solid #FFFFFF;outline-offset:1px;}',
+      '.cc-fr-spacer{width:100%;pointer-events:none;transition:height .15s ease;}',
+      '@keyframes ccFrFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}',
+      '@media(max-width:680px){.cc-fr-inner{padding:5px 8px;gap:8px;justify-content:space-between;}.cc-fr-copy{font-size:12px;text-align:left;}.cc-fr-copy .cc-fr-desk{display:none;}.cc-fr-copy .cc-fr-mob{display:inline;}.cc-fr-btn{padding:0 13px;font-size:12.5px;}}',
+      '@media(prefers-reduced-motion:reduce){.cc-fr-btn{animation:none !important;}}'
+    ].join('');
+    document.head.appendChild(style);
+  }
+
+  function findTopBars() {
+    var candidates = document.querySelectorAll('header, #mainHeader, .site-header, .ak-header, .cin-header, .topbar, .navbar');
+    var fixedBottom = 0;
+    var staticHeader = null;
+    for (var i = 0; i < candidates.length; i++) {
+      var el = candidates[i];
+      if (!el || el.id === 'ccFundacjaRibbon') continue;
+      var st;
+      try { st = getComputedStyle(el); } catch (e) { continue; }
+      if (st.display === 'none' || st.visibility === 'hidden') continue;
+      var rect = el.getBoundingClientRect();
+      if (rect.height < 36 || rect.height > 125 || rect.width < 200) continue;
+      if ((st.position === 'fixed' || st.position === 'sticky') && rect.top <= 12) {
+        if (rect.bottom > fixedBottom) fixedBottom = rect.bottom;
+      } else if (!staticHeader && rect.top >= -5 && rect.top <= 40) {
+        staticHeader = el;
+      }
+    }
+    return { fixedBottom: Math.round(fixedBottom), staticHeader: staticHeader };
+  }
+
+  function mountRibbon() {
+    if (!document.body || document.getElementById('ccFundacjaRibbon')) return;
+    injectStyles();
+
+    var bar = document.createElement('div');
+    bar.id = 'ccFundacjaRibbon';
+    bar.className = 'cc-fr-bar';
+    bar.setAttribute('role', 'region');
+    bar.setAttribute('aria-label', 'Wsparcie założenia Fundacji Christian Culture');
+    bar.innerHTML = [
+      '<div class="cc-fr-inner">',
+      '  <div class="cc-fr-copy">',
+      '    <span class="cc-fr-desk">❤️ Pomóż założyć Fundację Christian Culture (<span data-cc-fr-amount>90 zł</span> / <span data-cc-fr-goal>2 550 zł</span>) • 🎁 Album muzyczny w prezencie</span>',
+      '    <span class="cc-fr-mob">❤️ Fundacja CC (<span data-cc-fr-amount>90 zł</span> / <span data-cc-fr-goal>2 550 zł</span>) • 🎁 Album w prezencie</span>',
+      '  </div>',
+      '  <a class="cc-fr-btn" href="/fundacja/#prezent">WspieramTO</a>',
+      '  <button type="button" class="cc-fr-close" aria-label="Zamknij pasek zbiórki" title="Zamknij">&times;</button>',
+      '</div>'
+    ].join('');
+
+    var spacer = null;
+    var bars = findTopBars();
+    if (bars.fixedBottom > 0) {
+      bar.classList.add('is-fixed');
+      bar.style.top = bars.fixedBottom + 'px';
+      spacer = document.createElement('div');
+      spacer.id = 'ccFundacjaRibbonSpacer';
+      spacer.className = 'cc-fr-spacer';
+      spacer.setAttribute('aria-hidden', 'true');
+      document.body.prepend(spacer);
+      document.body.appendChild(bar);
+    } else if (bars.staticHeader && bars.staticHeader.parentNode) {
+      bar.classList.add('is-sticky');
+      bars.staticHeader.insertAdjacentElement('afterend', bar);
+    } else {
+      bar.classList.add('is-fixed');
+      bar.style.top = '0px';
+      spacer = document.createElement('div');
+      spacer.id = 'ccFundacjaRibbonSpacer';
+      spacer.className = 'cc-fr-spacer';
+      spacer.setAttribute('aria-hidden', 'true');
+      document.body.prepend(spacer);
+      document.body.appendChild(bar);
+    }
+
+    function syncPosition() {
+      if (!document.body.contains(bar)) return;
+      if (bar.classList.contains('is-fixed')) {
+        var b = findTopBars();
+        bar.style.top = b.fixedBottom + 'px';
+        if (spacer) spacer.style.height = bar.offsetHeight + 'px';
+      }
+    }
+    syncPosition();
+    window.addEventListener('resize', syncPosition, { passive: true });
+    if (typeof ResizeObserver === 'function') {
+      try {
+        var ro = new ResizeObserver(syncPosition);
+        ro.observe(bar);
+      } catch (e) {}
+    }
+
+    var cta = bar.querySelector('.cc-fr-btn');
+    if (cta) {
+      cta.addEventListener('click', function () {
+        try {
+          if (window.ccTrack) window.ccTrack('fundacja_ribbon_click', { page_path: location.pathname });
+          else if (typeof window.gtag === 'function') window.gtag('event', 'fundacja_ribbon_click', { page_path: location.pathname });
+        } catch (e) {}
+      });
+    }
+
+    var closeBtn = bar.querySelector('.cc-fr-close');
+    if (closeBtn) {
+      closeBtn.addEventListener('click', function () {
+        try { sessionStorage.setItem(CLOSE_KEY, '1'); } catch (e) {}
+        bar.remove();
+        if (spacer) spacer.remove();
+      });
+    }
+
+    function applyAmount(data) {
+      if (!data || typeof data.raisedPln !== 'number') return;
+      var raisedStr = formatPln(data.raisedPln);
+      var goalStr = formatPln(data.goalPln || 2550);
+      var aNodes = bar.querySelectorAll('[data-cc-fr-amount]');
+      var gNodes = bar.querySelectorAll('[data-cc-fr-goal]');
+      for (var i = 0; i < aNodes.length; i++) aNodes[i].textContent = raisedStr;
+      for (var j = 0; j < gNodes.length; j++) gNodes[j].textContent = goalStr;
+    }
+
+    try {
+      var rawCache = sessionStorage.getItem(CACHE_KEY);
+      if (rawCache) {
+        var parsedCache = JSON.parse(rawCache);
+        if (parsedCache && parsedCache.ts && (Date.now() - parsedCache.ts) < CACHE_TTL_MS && parsedCache.data) {
+          applyAmount(parsedCache.data);
+          return;
+        }
+      }
+    } catch (e) {}
+
+    fetch(WORKER_URL, { cache: 'default' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (data) {
+        if (!data || !data.ok) return;
+        applyAmount(data);
+        try {
+          sessionStorage.setItem(CACHE_KEY, JSON.stringify({ ts: Date.now(), data: data }));
+        } catch (e) {}
+      })
+      .catch(function () {});
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', mountRibbon);
+  } else {
+    mountRibbon();
+  }
+})();

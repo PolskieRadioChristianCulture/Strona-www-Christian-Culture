@@ -77,6 +77,38 @@ export async function prepareDailyReflectionContent({ title, verse, verseRef, te
   if (!displayVerseRef) displayVerseRef = '— Psalm 28, 7 (UBG)';
   if (!displayText) displayText = 'Niech Boży pokój i łaska towarzyszą Ci przez cały dzisiejszy dzień. Rozpoczynaj każdy poranek w obecności Tego, który jest źródłem życia i wszelkiego dobra.';
 
+  const warsawYmd = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Europe/Warsaw',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit'
+  }).format(now);
+  const showFundacjaPs = warsawYmd <= '2026-12-31';
+
+  const fundacjaPsHtml = showFundacjaPs
+    ? `
+      <div style="margin-top: 22px; padding: 14px 16px; border-radius: 12px; border: 1px solid rgba(196,163,90,0.35); background: rgba(185,28,28,0.12);">
+        <p style="margin: 0 0 8px 0; font-size: 13.5px; line-height: 1.6; color: #F8FAFC;">
+          <strong>❤️ PS:</strong> Zakładamy <strong>Fundację Christian Culture</strong> (cel: 2 550 zł), aby Biblia Audio, radio i codzienne rozważania pozostały bezpłatne na lata. Każdą formę wsparcia honorujemy pełnym albumem muzycznym <em>„Najlepsze Utwory CC 2026”</em> do pobrania w 1 klik!
+        </p>
+        <p style="margin: 0; font-size: 13px; line-height: 1.5;">
+          <a href="https://polskieradio.cc/fundacja/#prezent" style="color: #FDE68A; font-weight: 700;">Wesprzyj zbiórkę (stan LIVE) →</a>
+          &nbsp;•&nbsp;
+          <a href="https://drive.google.com/drive/folders/1GIUc1GlNmByFBDCmjmJN4PSukewnzYTc" style="color: #FDE68A; font-weight: 700;">🎁 Pobierz album w prezencie</a>
+        </p>
+      </div>`
+    : '';
+
+  const fundacjaPsText = showFundacjaPs
+    ? `
+--------------------------------------------------
+PS: Zakładamy Fundację Christian Culture (cel: 2 550 zł), aby Biblia Audio i radio pozostały bezpłatne.
+Każdą formę wsparcia honorujemy albumem „Najlepsze Utwory CC 2026” (1-klik):
+https://drive.google.com/drive/folders/1GIUc1GlNmByFBDCmjmJN4PSukewnzYTc
+Stan LIVE i projekt statutu: https://polskieradio.cc/fundacja/#prezent
+`
+    : '';
+
   const htmlBody = `
     <div style="margin-bottom: 24px;">
       <span style="display:inline-block; font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #C4A35A; background: rgba(196,163,90,0.12); border: 1px solid rgba(196,163,90,0.3); padding: 4px 10px; border-radius: 12px; margin-bottom: 12px;">
@@ -108,6 +140,7 @@ export async function prepareDailyReflectionContent({ title, verse, verseRef, te
           Słuchaj Radia na Żywo
         </a>
       </div>
+      ${fundacjaPsHtml}
     </div>
   `;
 
@@ -130,7 +163,7 @@ https://polskieradio.cc/lumina-tablica.html
 
 Słuchaj Radia Christian Culture:
 https://polskieradio.cc/player
-`;
+${fundacjaPsText}`;
 
   return {
     subject: `☀️ Słowo na Dziś: ${displayTitle}`,

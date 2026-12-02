@@ -262,12 +262,23 @@
       wBox.className = 'cc-wa-channel';
       wBox.style.borderColor = 'rgba(196,163,90,0.45)';
       wBox.setAttribute('aria-label', 'WspieramTO — Dom i Nowe Studio Christian Culture');
+      var psHtml = '';
+      try {
+        var todayPl = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Warsaw', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+        if (todayPl <= '2026-12-31') {
+          psHtml = '<p id="ccFundacjaDailyPs" style="margin:14px auto 0;padding-top:12px;border-top:1px solid rgba(196,163,90,0.28);font-size:13.5px;line-height:1.5">'
+            + '❤️ Pomóż założyć <strong>Fundację Christian Culture</strong> (cel 2 550 zł) i odbierz album <em>„Najlepsze Utwory CC 2026”</em> w prezencie: '
+            + '<a href="/fundacja/#prezent" style="display:inline-flex;align-items:center;min-height:44px;margin-top:6px;background:rgba(185,28,28,0.88);color:#fff;padding:0 16px;border-radius:9999px;font-weight:700;text-decoration:none">Wesprzyj i odbierz album →</a>'
+            + '</p>';
+        }
+      } catch (_) {}
       wBox.innerHTML = '<h2 style="color:#E2CC9A">WspieramTO — Budujemy Dom + Nowe Studio CC</h2>'
         + '<p>Wszystkie lekcje Akademii, Biblia Audio i Radio 24/7 są w 100% bezpłatne (ZERO COST). Pomóż nam utrzymać codzienną misję i wybudować Nowe Studio Radiowo-Telewizyjne Christian Culture.</p>'
         + '<div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:10px">'
         + '<a href="/wspieramto" style="background:#FF7A00;color:#fff"><i class="fa-solid fa-heart" aria-hidden="true"></i><span>WspieramTO — Dom + Studio CC →</span></a>'
         + '<a href="/biblia-audio" style="background:#161b26;color:#E2CC9A;border:1px solid rgba(196,163,90,0.45)"><i class="fa-solid fa-headphones" aria-hidden="true"></i><span>Słuchaj Biblii Audio →</span></a>'
-        + '</div>';
+        + '</div>'
+        + psHtml;
       var anchor = document.getElementById('ccDailyAccountInvitation') || box;
       anchor.insertAdjacentElement('afterend', wBox);
     }
