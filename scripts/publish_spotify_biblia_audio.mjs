@@ -220,7 +220,8 @@ export function buildV7EpisodesInventory() {
     '42_1-38': 'Bracia Józefa w Egipcie, Próba Uczciwości i Wyrzuty Sumienia',
     '43_1-34': 'Druga Podróż do Egiptu z Beniaminem i Uczta w Domu Józefa',
     '44_1-34': 'Srebrny Kielich Józefa i Wstawiennictwo Judy za Beniaminem',
-    '45_1-28': 'Józef Daje się Poznać Braciom, Przebaczenie i Radość Jakuba'
+    '45_1-28': 'Józef Daje się Poznać Braciom, Przebaczenie i Radość Jakuba',
+    '46_1-34': 'Wędrówka do Egiptu, Boże Słowo w Beer-Szebie i Powitanie z Józefem'
   };
 
   const items = [];
