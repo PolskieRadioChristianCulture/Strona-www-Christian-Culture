@@ -99,13 +99,17 @@
     bar.className = 'cc-fr-bar';
     bar.setAttribute('role', 'region');
     bar.setAttribute('aria-label', 'Wsparcie założenia Fundacji Christian Culture');
+    // The foundation page already has a separate album link. Its support CTA goes straight to the campaign.
+    var supportUrl = /^\/fundacja\/?$/.test(location.pathname)
+      ? 'https://patronite.pl/z/fundacja-christian-culture'
+      : '/fundacja/#prezent';
     bar.innerHTML = [
       '<div class="cc-fr-inner">',
       '  <div class="cc-fr-copy">',
       '    <span class="cc-fr-desk">❤️ Pomóż założyć Fundację Christian Culture (<span data-cc-fr-amount>90 zł</span> / <span data-cc-fr-goal>2 550 zł</span>) • 🎁 Album muzyczny w prezencie</span>',
       '    <span class="cc-fr-mob">❤️ Fundacja CC (<span data-cc-fr-amount>90 zł</span> / <span data-cc-fr-goal>2 550 zł</span>) • 🎁 Album w prezencie</span>',
       '  </div>',
-      '  <a class="cc-fr-btn" href="/fundacja/#prezent">WspieramTO</a>',
+      '  <a class="cc-fr-btn" href="' + supportUrl + '">WspieramTO</a>',
       '  <button type="button" class="cc-fr-close" aria-label="Zamknij pasek zbiórki" title="Zamknij">&times;</button>',
       '</div>'
     ].join('');
