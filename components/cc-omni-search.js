@@ -4739,7 +4739,7 @@
       .cc-omni-recents-bar {
         width: 100%;
         max-width: 820px;
-        background: rgba(18, 22, 36, 0.75);
+        background: rgba(12, 12, 16, 0.88);
         border: 1px solid rgba(196, 163, 90, 0.25);
         border-radius: 14px;
         padding: 10px 14px;
@@ -5459,26 +5459,26 @@
         gap: 12px;
         padding: 10px 16px;
         min-height: 56px;
-        background: var(--omni-paper);
-        color: var(--omni-paper-ink);
-        border: 1px solid rgba(255, 122, 0, 0.4);
+        background: rgba(14, 14, 18, 0.94);
+        color: #F3E5C8;
+        border: 1px solid rgba(196, 163, 90, 0.28);
         border-radius: 16px;
         text-decoration: none;
-        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
-        transition: border-color 0.15s, box-shadow 0.15s;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+        transition: border-color 0.15s, box-shadow 0.15s, background-color 0.15s;
         box-sizing: border-box;
       }
       .cc-omni-card:hover, .cc-omni-card:focus-visible {
         border-color: var(--omni-gold);
-        box-shadow: 0 6px 20px rgba(255, 122, 0, 0.35);
+        box-shadow: 0 8px 24px rgba(255, 122, 0, 0.28);
         outline: none;
       }
       .cc-omni-card-icon {
         width: 32px;
         height: 32px;
         border-radius: 50%;
-        background: #fff1e5;
-        color: var(--omni-gold-deep);
+        background: rgba(255, 122, 0, 0.16);
+        color: #FF7A00;
         display: inline-flex;
         align-items: center;
         justify-content: center;
@@ -5493,7 +5493,7 @@
       .cc-omni-card small {
         display: block;
         font-size: 0.78rem;
-        color: var(--omni-paper-muted);
+        color: rgba(243, 229, 200, 0.72);
       }
       .cc-omni-shortcuts {
         display: grid;
@@ -5520,8 +5520,8 @@
         width: 54px;
         height: 54px;
         border-radius: 50%;
-        background: rgba(255, 255, 255, 0.92);
-        color: var(--omni-gold-deep);
+        background: rgba(14, 14, 18, 0.92);
+        color: #FF7A00;
         border: 1px solid rgba(255, 122, 0, 0.55);
         display: inline-flex;
         align-items: center;
@@ -5538,14 +5538,15 @@
       button.cc-omni-shortcut { background: none; border: 0; padding: 0; cursor: pointer; font: inherit; font-size: 0.78rem; font-weight: 500; }
       button.cc-omni-shortcut[aria-expanded="true"] span:first-child { background: var(--omni-gold); color: #fff; }
       .cc-omni-continue[hidden] { display: none; }
-      .cc-omni-favs-empty { margin: 0; padding: 16px 18px; font-size: 0.88rem; line-height: 1.5; color: var(--omni-paper-muted); }
+      .cc-omni-favs-empty { margin: 0; padding: 16px 18px; font-size: 0.88rem; line-height: 1.5; color: var(--omni-muted); }
       .cc-omni-continue {
         width: 100%;
-        background: var(--omni-paper);
-        color: var(--omni-paper-ink);
+        background: rgba(12, 12, 16, 0.92);
+        color: #F3E5C8;
         border-radius: 18px;
-        border-top: 4px solid var(--omni-gold);
-        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+        border: 1px solid rgba(196, 163, 90, 0.28);
+        border-top: 3px solid var(--omni-gold);
+        box-shadow: 0 12px 36px rgba(0, 0, 0, 0.55);
         overflow: hidden;
       }
       .cc-omni-continue-head {
@@ -5553,9 +5554,9 @@
         align-items: center;
         gap: 8px;
         padding: 12px 18px;
-        background: linear-gradient(90deg, #fbf5e8, #fffdf8);
-        border-bottom: 1px solid #efe3c8;
-        color: var(--omni-gold-deep);
+        background: rgba(255, 255, 255, 0.03);
+        border-bottom: 1px solid rgba(196, 163, 90, 0.18);
+        color: #E2CC9A;
         font-size: 0.86rem;
         font-weight: 600;
       }
@@ -5575,22 +5576,24 @@
         padding: 10px 12px;
         min-height: 56px;
         border-radius: 12px;
-        background: #fcf8ef;
-        border: 1px solid #efe3c8;
+        background: rgba(18, 18, 24, 0.92);
+        border: 1px solid rgba(196, 163, 90, 0.2);
         text-decoration: none;
-        color: inherit;
+        color: #F3E5C8;
         min-width: 0;
         box-sizing: border-box;
       }
       .cc-omni-continue-item:hover, .cc-omni-continue-item:focus-visible {
         border-color: var(--omni-gold);
+        background: rgba(255, 122, 0, 0.1);
         outline: none;
       }
       .cc-omni-continue-item > span:first-child {
         width: 40px;
         height: 40px;
         border-radius: 10px;
-        background: #1a1712;
+        background: rgba(255, 122, 0, 0.14);
+        border: 1px solid rgba(255, 122, 0, 0.35);
         color: var(--omni-gold);
         display: inline-flex;
         align-items: center;
@@ -5602,6 +5605,7 @@
         display: block;
         font-size: 0.88rem;
         font-weight: 600;
+        color: #ffffff;
         white-space: nowrap;
         overflow: hidden;
         text-overflow: ellipsis;
@@ -5609,7 +5613,7 @@
       .cc-omni-continue-item small {
         display: block;
         font-size: 0.74rem;
-        color: var(--omni-gold-deep);
+        color: #b9b0a0;
       }
       .cc-omni-continue-item > span:last-child { min-width: 0; }
       /* Stan wyników: pole u góry, wyniki na ciemnym tle */
@@ -8775,13 +8779,58 @@
         color: #475569;
       }
       #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-shortcut {
-        background: rgba(255, 255, 255, 0.94);
+        background: transparent;
+        color: #ffffff;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-shortcut span:first-child {
+        background: #ffffff;
+        color: #FF7A00;
+        border-color: rgba(255, 122, 0, 0.45);
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.16);
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-card {
+        background: #ffffff;
+        color: #0f172a;
         border-color: rgba(15, 23, 42, 0.12);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.14);
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-card small {
+        color: #475569;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-continue-head {
+        background: #f8fafc;
+        border-bottom-color: rgba(15, 23, 42, 0.1);
         color: #0f172a;
       }
-      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-shortcut:hover {
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-continue-item > span:first-child {
+        background: #fff7ed;
+        border-color: rgba(255, 122, 0, 0.28);
+        color: #FF7A00;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-continue-item b {
+        color: #0f172a;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-continue-item small {
+        color: #475569;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-hope-card {
         background: #ffffff;
-        border-color: #FF7A00;
+        border-color: rgba(255, 122, 0, 0.38);
+        color: #0f172a;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-hope-title,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-hope-btn-text strong {
+        color: #0f172a;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-hope-desc,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-hope-verse cite,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-hope-btn-text small {
+        color: #475569;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-hope-btn {
+        background: #f8fafc;
+        border-color: rgba(15, 23, 42, 0.12);
+        color: #0f172a;
       }
       #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-feat-arrow {
         background: #f1f5f9;
