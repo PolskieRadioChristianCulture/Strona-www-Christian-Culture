@@ -1387,7 +1387,7 @@
                     </button>
 
                     <button type="button" class="header-btn" id="autoAdvanceBtn" onclick="toggleAutoAdvance()" title="Automatyczne przejście do kolejnej rolki: WŁ" aria-label="Autoodtwarzanie">
-                        <i class="fa-solid fa-forward-step" id="autoAdvanceIcon" style="color:#38bdf8;"></i>
+                        <i class="fa-solid fa-forward-step" id="autoAdvanceIcon" style="color:#C4A35A;"></i>
                     </button>
 
                     <button type="button" class="header-btn header-add-btn" id="openAddReelBtn" onclick="openPublishModal()" title="Opublikuj Rolkę z YouTube, TikTok, IG, FB, MP4" aria-label="Dodaj Rolkę">
@@ -1458,7 +1458,7 @@
 
                 <!-- Podgląd wideo (Dynamic Preview) -->
                 <div id="reelPreviewContainer" class="reel-preview-container" style="display:none;">
-                    <div class="preview-label"><i class="fa-solid fa-eye" style="color:#38bdf8;"></i> Podgląd wideo:</div>
+                    <div class="preview-label"><i class="fa-solid fa-eye" style="color:#C4A35A;"></i> Podgląd wideo:</div>
                     <div id="reelPreviewFrame" class="preview-frame-box"></div>
                 </div>
 
@@ -1476,7 +1476,7 @@
 
                 <!-- Werset biblijny -->
                 <div class="form-group">
-                    <label class="form-label" for="inputReelVerse"><i class="fa-solid fa-book-bible" style="color:#38bdf8;"></i> Werset biblijny (opcjonalnie):</label>
+                    <label class="form-label" for="inputReelVerse"><i class="fa-solid fa-book-bible" style="color:#C4A35A;"></i> Werset biblijny (opcjonalnie):</label>
                     <input type="text" id="inputReelVerse" class="modal-input" placeholder="np. Ew. Jana 3, 16 lub Psalm 23, 1">
                 </div>
 
@@ -2769,7 +2769,7 @@
                     id: 'url_' + Date.now(),
                     label: 'Wideo Online',
                     icon: 'fa-solid fa-video',
-                    color: '#38bdf8',
+                    color: '#C4A35A',
                     badgeClass: 'mp4',
                     embedSrc: url,
                     previewUrl: url
@@ -3010,7 +3010,7 @@
             if (!icon || !btn) return;
             if (isAutoAdvanceEnabled) {
                 icon.className = 'fa-solid fa-forward-step';
-                icon.style.color = '#38bdf8';
+                icon.style.color = '#C4A35A';
                 btn.title = 'Automatyczne przejście do kolejnej losowej rolki: WŁ';
             } else {
                 icon.className = 'fa-solid fa-repeat';

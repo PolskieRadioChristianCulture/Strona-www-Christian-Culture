@@ -21,7 +21,7 @@
     <meta property="og:image" content="https://polskieradio.cc/tlo_tv_dzj.jpg">
     <meta property="og:url" content="https://polskieradio.cc/rolki">
     <meta property="og:type" content="video.other">
-    <meta name="theme-color" content="#030712">
+    <meta name="theme-color" content="#0A0A0A">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,13 +34,13 @@
 
     <style>
         :root {
-            --bg-base: #030712;
+            --bg-base: #0A0A0A;
             --gold: #C4A35A;
             --gold-dark: #A08040;
-            --primary: #38bdf8;
+            --primary: #C4A35A;
             --pink: #ec4899;
-            --text-light: #f8fafc;
-            --text-dim: #94a3b8;
+            --text-light: #FFFFFF;
+            --text-dim: #A3A3A3;
             --sidebar-w: 64px;
         }
 
@@ -79,7 +79,7 @@
             left: 0;
             width: 100vw;
             height: 100vh;
-            background: radial-gradient(circle at 50% 30%, rgba(212, 169, 74, 0.08) 0%, rgba(18, 18, 26, 0.8) 50%, #0A0A0F 90%);
+            background: radial-gradient(circle at 50% 30%, rgba(212, 169, 74, 0.08) 0%, rgba(18, 18, 18, 0.8) 50%, #0A0A0A 90%);
             z-index: 0;
             pointer-events: none;
         }
@@ -127,7 +127,7 @@
             justify-content: space-between;
             gap: 6px;
             z-index: 50;
-            background: linear-gradient(180deg, rgba(3, 7, 18, 0.95) 0%, rgba(3, 7, 18, 0.75) 70%, transparent 100%);
+            background: linear-gradient(180deg, rgba(10, 10, 10, 0.95) 0%, rgba(10, 10, 10, 0.75) 70%, transparent 100%);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
             pointer-events: auto;
@@ -366,7 +366,7 @@
         .header-add-btn:active {
             transform: scale(0.92);
             background: linear-gradient(135deg, #facc15, #d97706);
-            color: #030712;
+            color: #0A0A0A;
             box-shadow: 0 0 16px rgba(250, 204, 21, 0.6);
         }
 
@@ -384,7 +384,7 @@
             backdrop-filter: blur(4px);
         }
         .platform-pill.yt { background: rgba(239, 68, 68, 0.25); color: #f87171; border: 1px solid rgba(239, 68, 68, 0.5); }
-        .platform-pill.tiktok { background: rgba(0, 242, 254, 0.2); color: #38bdf8; border: 1px solid rgba(0, 242, 254, 0.4); }
+        .platform-pill.tiktok { background: rgba(0, 242, 254, 0.2); color: #C4A35A; border: 1px solid rgba(0, 242, 254, 0.4); }
         .platform-pill.instagram { background: rgba(236, 72, 153, 0.25); color: #f472b6; border: 1px solid rgba(236, 72, 153, 0.5); }
         .platform-pill.facebook { background: rgba(24, 119, 242, 0.25); color: #60a5fa; border: 1px solid rgba(24, 119, 242, 0.5); }
         .platform-pill.mp4 { background: rgba(250, 204, 21, 0.2); color: #facc15; border: 1px solid rgba(250, 204, 21, 0.4); }
@@ -397,7 +397,7 @@
             width: 100vw;
             height: 100vh;
             height: 100dvh;
-            background: rgba(3, 7, 18, 0.85);
+            background: rgba(10, 10, 10, 0.85);
             backdrop-filter: blur(12px);
             -webkit-backdrop-filter: blur(12px);
             z-index: 200;
@@ -426,7 +426,7 @@
             gap: 14px;
             scrollbar-width: thin;
             animation: modalScaleIn 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-            color: #f8fafc;
+            color: #FFFFFF;
         }
 
         @keyframes modalScaleIn {
@@ -453,7 +453,7 @@
 
         .modal-subtitle {
             font-size: 0.76rem;
-            color: #94a3b8;
+            color: #A3A3A3;
         }
 
         .modal-close-btn {
@@ -462,7 +462,7 @@
             border-radius: 50%;
             background: rgba(255, 255, 255, 0.08);
             border: 1px solid rgba(255, 255, 255, 0.15);
-            color: #cbd5e1;
+            color: #E5E5E5;
             font-size: 1rem;
             display: flex;
             align-items: center;
@@ -487,7 +487,7 @@
         .form-label {
             font-size: 0.78rem;
             font-weight: 700;
-            color: #cbd5e1;
+            color: #E5E5E5;
             display: flex;
             align-items: center;
             gap: 6px;
@@ -531,7 +531,7 @@
 
         .btn-paste-clipboard:active {
             background: var(--gold);
-            color: #030712;
+            color: #0A0A0A;
             transform: scale(0.92);
         }
 
@@ -542,7 +542,7 @@
 
         .detected-badge-empty {
             font-size: 0.72rem;
-            color: #64748b;
+            color: #737373;
             font-style: italic;
         }
 
@@ -577,7 +577,7 @@
         .preview-label {
             font-size: 0.72rem;
             font-weight: 800;
-            color: #94a3b8;
+            color: #A3A3A3;
             text-transform: uppercase;
             letter-spacing: 0.4px;
             display: flex;
@@ -615,7 +615,7 @@
             border-radius: 14px;
             background: rgba(255, 255, 255, 0.06);
             border: 1px solid rgba(255, 255, 255, 0.14);
-            color: #cbd5e1;
+            color: #E5E5E5;
             font-size: 0.75rem;
             font-weight: 700;
             cursor: pointer;
@@ -635,7 +635,7 @@
             border-radius: 14px;
             background: linear-gradient(135deg, #facc15 0%, #f59e0b 50%, #d97706 100%);
             border: none;
-            color: #030712;
+            color: #0A0A0A;
             font-family: 'Outfit', sans-serif;
             font-size: 0.95rem;
             font-weight: 800;
@@ -966,13 +966,13 @@
 
         .action-circle-btn.bible-btn {
             background: rgba(56, 189, 248, 0.2);
-            border-color: #38bdf8;
-            color: #38bdf8;
+            border-color: #C4A35A;
+            color: #C4A35A;
         }
 
         .action-circle-btn.bible-btn:active {
-            background: #38bdf8;
-            color: #030712;
+            background: #C4A35A;
+            color: #0A0A0A;
         }
 
         .action-label {
@@ -1125,7 +1125,7 @@
             font-size: 0.92rem;
             font-weight: 600;
             line-height: 1.4;
-            color: #f8fafc;
+            color: #FFFFFF;
             text-shadow: 0 2px 6px rgba(0, 0, 0, 0.95);
             display: -webkit-box;
             -webkit-line-clamp: 2;
@@ -1139,7 +1139,7 @@
             gap: 6px;
             background: linear-gradient(135deg, rgba(56, 189, 248, 0.25), rgba(30, 58, 138, 0.4));
             border: 1px solid rgba(56, 189, 248, 0.5);
-            color: #38bdf8;
+            color: #C4A35A;
             font-size: 0.76rem;
             font-weight: 800;
             padding: 4px 12px;
@@ -1161,7 +1161,7 @@
             align-items: center;
             gap: 8px;
             font-size: 0.75rem;
-            color: #cbd5e1;
+            color: #E5E5E5;
             overflow: hidden;
             text-shadow: 0 2px 4px rgba(0, 0, 0, 0.9);
         }
@@ -1277,7 +1277,7 @@
             backdrop-filter: blur(10px);
             -webkit-backdrop-filter: blur(10px);
             border: 1.5px solid rgba(255, 255, 255, 0.18);
-            color: #94a3b8;
+            color: #A3A3A3;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -1387,7 +1387,7 @@
                     </button>
 
                     <button type="button" class="header-btn" id="autoAdvanceBtn" onclick="toggleAutoAdvance()" title="Automatyczne przejście do kolejnej rolki: WŁ" aria-label="Autoodtwarzanie">
-                        <i class="fa-solid fa-forward-step" id="autoAdvanceIcon" style="color:#38bdf8;"></i>
+                        <i class="fa-solid fa-forward-step" id="autoAdvanceIcon" style="color:#C4A35A;"></i>
                     </button>
 
                     <button type="button" class="header-btn header-add-btn" id="openAddReelBtn" onclick="openPublishModal()" title="Opublikuj Rolkę z YouTube, TikTok, IG, FB, MP4" aria-label="Dodaj Rolkę">
@@ -1458,7 +1458,7 @@
 
                 <!-- Podgląd wideo (Dynamic Preview) -->
                 <div id="reelPreviewContainer" class="reel-preview-container" style="display:none;">
-                    <div class="preview-label"><i class="fa-solid fa-eye" style="color:#38bdf8;"></i> Podgląd wideo:</div>
+                    <div class="preview-label"><i class="fa-solid fa-eye" style="color:#C4A35A;"></i> Podgląd wideo:</div>
                     <div id="reelPreviewFrame" class="preview-frame-box"></div>
                 </div>
 
@@ -1476,7 +1476,7 @@
 
                 <!-- Werset biblijny -->
                 <div class="form-group">
-                    <label class="form-label" for="inputReelVerse"><i class="fa-solid fa-book-bible" style="color:#38bdf8;"></i> Werset biblijny (opcjonalnie):</label>
+                    <label class="form-label" for="inputReelVerse"><i class="fa-solid fa-book-bible" style="color:#C4A35A;"></i> Werset biblijny (opcjonalnie):</label>
                     <input type="text" id="inputReelVerse" class="modal-input" placeholder="np. Ew. Jana 3, 16 lub Psalm 23, 1">
                 </div>
 
@@ -2769,7 +2769,7 @@
                     id: 'url_' + Date.now(),
                     label: 'Wideo Online',
                     icon: 'fa-solid fa-video',
-                    color: '#38bdf8',
+                    color: '#C4A35A',
                     badgeClass: 'mp4',
                     embedSrc: url,
                     previewUrl: url
@@ -3010,7 +3010,7 @@
             if (!icon || !btn) return;
             if (isAutoAdvanceEnabled) {
                 icon.className = 'fa-solid fa-forward-step';
-                icon.style.color = '#38bdf8';
+                icon.style.color = '#C4A35A';
                 btn.title = 'Automatyczne przejście do kolejnej losowej rolki: WŁ';
             } else {
                 icon.className = 'fa-solid fa-repeat';

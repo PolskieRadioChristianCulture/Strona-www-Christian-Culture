@@ -7,15 +7,15 @@
 :root,
 [data-theme="dark"] {
   --mc-bg: #000000;
-  --mc-surface: #0a0e17;
-  --mc-surface-elevated: #111827;
-  --mc-surface-card: #0d131f;
+  --mc-surface: #0E0E0E;
+  --mc-surface-elevated: #141414;
+  --mc-surface-card: #101010;
   --mc-border: rgba(196, 163, 90, 0.28);
   --mc-border-subtle: rgba(255, 255, 255, 0.08);
-  --mc-text: #f8fafc;
+  --mc-text: #FFFFFF;
   --mc-text-contrast: #ffffff;
-  --mc-muted: #94a3b8;
-  --mc-input-bg: #050810;
+  --mc-muted: #A3A3A3;
+  --mc-input-bg: #080808;
   --mc-input-border: rgba(196, 163, 90, 0.35);
   --mc-gold: #C4A35A;
   --mc-gold-hover: #D4B578;
@@ -23,7 +23,7 @@
   --mc-btn-orange: #FF7A00;
   --mc-btn-orange-hover: #FF8C33;
   --mc-btn-orange-active: #E66A00;
-  --status-todo: #2563EB;
+  --status-todo: #A08040;
   --status-in-progress: #D97706;
   --status-done: #15803D;
   --status-not-done: #B91C1C;
@@ -32,14 +32,14 @@
 
 [data-theme="light"] {
   --mc-bg: #ffffff;
-  --mc-surface: #f8fafc;
+  --mc-surface: #FFFFFF;
   --mc-surface-elevated: #ffffff;
   --mc-surface-card: #ffffff;
   --mc-border: rgba(196, 163, 90, 0.40);
-  --mc-border-subtle: rgba(15, 23, 42, 0.12);
-  --mc-text: #0f172a;
+  --mc-border-subtle: rgba(14, 14, 14, 0.12);
+  --mc-text: #111111;
   --mc-text-contrast: #000000;
-  --mc-muted: #475569;
+  --mc-muted: #525252;
   --mc-input-bg: #ffffff;
   --mc-input-border: rgba(196, 163, 90, 0.45);
   --mc-gold: #9E7D32;
@@ -48,7 +48,7 @@
   --mc-btn-orange: #FF7A00;
   --mc-btn-orange-hover: #FF8C33;
   --mc-btn-orange-active: #E66A00;
-  --status-todo: #1d4ed8;
+  --status-todo: #A08040;
   --status-in-progress: #b45309;
   --status-done: #15803d;
   --status-not-done: #b91c1c;
@@ -334,7 +334,7 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 }
 
 [data-theme="light"] .mc-btn-icon-push:hover {
-  background: #e2e8f0;
+  background: #E5E5E5;
   border-color: #b48c36;
 }
 
@@ -461,11 +461,11 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 }
 
 [data-theme="light"] .mc-stat-card strong {
-  color: #1e293b;
+  color: #1C1C1C;
 }
 
 [data-theme="light"] .mc-stat-num-todo {
-  color: #2563eb !important;
+  color: #A08040 !important;
 }
 
 [data-theme="light"] .mc-stat-num-in-progress {
@@ -694,7 +694,7 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 }
 
 [data-theme="light"] .mc-day-header {
-  border-bottom-color: rgba(15, 23, 42, 0.08);
+  border-bottom-color: rgba(14, 14, 14, 0.08);
 }
 
 [data-theme="light"] .mc-day-col.mc-day-sabbath {
@@ -969,13 +969,13 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 
 .mc-theme-preview-dark {
   background: #000000;
-  color: #f8fafc;
+  color: #FFFFFF;
   border-color: rgba(196, 163, 90, 0.4);
 }
 
 .mc-theme-preview-light {
   background: #ffffff;
-  color: #0f172a;
+  color: #111111;
   border-color: rgba(196, 163, 90, 0.5);
 }
 
@@ -1048,7 +1048,7 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 }
 
 [data-theme="dark"] #backToTopBtn[data-cc-back-to-top] {
-  background: #0d131f !important;
+  background: #101010 !important;
   color: var(--mc-gold-light) !important;
   border: 1px solid rgba(196, 163, 90, 0.45) !important;
   box-shadow: 0 4px 18px rgba(0, 0, 0, 0.6) !important;
@@ -1069,9 +1069,9 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 }
 
 [data-theme="light"] #backToTopBtn[data-cc-back-to-top]:hover {
-  background: #f8fafc !important;
+  background: #FFFFFF !important;
   border-color: var(--mc-gold-hover) !important;
-  color: #0f172a !important;
+  color: #111111 !important;
   transform: translateY(-2px) !important;
 }
 
@@ -1404,23 +1404,23 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 /* Tryb Jasny */
 [data-theme="light"] .mc-today-hero {
   background: #ffffff;
-  border-color: #e2e8f0;
+  border-color: #E5E5E5;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
 }
 
 [data-theme="light"] .mc-today-live-clock {
-  color: #0f172a;
+  color: #111111;
   text-shadow: none;
 }
 
 [data-theme="light"] .mc-today-stats-chip {
-  background: #f8fafc;
-  border-color: #e2e8f0;
+  background: #FFFFFF;
+  border-color: #E5E5E5;
 }
 
 [data-theme="light"] .mc-today-tile {
   background: #ffffff;
-  border-color: #e2e8f0;
+  border-color: #E5E5E5;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
 }
 
@@ -1430,16 +1430,16 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 
 [data-theme="light"] .mc-past-pill {
   background: #f1f5f9;
-  color: #64748b;
+  color: #737373;
 }
 
 [data-theme="light"] .mc-today-tile-actions {
-  border-top-color: #e2e8f0;
+  border-top-color: #E5E5E5;
 }
 
 [data-theme="light"] .mc-empty-today-card {
   background: #ffffff;
-  border-color: #e2e8f0;
+  border-color: #E5E5E5;
 }
 
 /* ══════════════════════════════════════════════════════════════════════════
@@ -1932,7 +1932,7 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 
 /* Tryb jasny dla zegara biblijnego */
 [data-theme="light"] .mc-dial-wrapper {
-  background: #0f172a;
+  background: #121212;
 }
 
 [data-theme="light"] .mc-dial-center-dot {
@@ -1941,17 +1941,17 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 
 [data-theme="light"] .mc-topbar-clock-btn {
   background: rgba(255, 122, 0, 0.12);
-  color: #0f172a;
+  color: #111111;
 }
 
 [data-theme="light"] .mc-teraz-filter-banner {
-  color: #0f172a;
+  color: #111111;
   background: rgba(255, 122, 0, 0.1);
 }
 
 [data-theme="light"] .mc-clock-more-btn {
   border-color: rgba(0, 0, 0, 0.15);
-  color: #64748b;
+  color: #737373;
 }
 
 [data-theme="light"] .mc-clock-more-btn:hover {
@@ -1968,7 +1968,7 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 }
 
 [data-theme="light"] .mc-btn-clock-menu:hover {
-  background: #f8fafc;
+  background: #FFFFFF;
   color: #000000;
   border-color: var(--mc-btn-orange);
 }
@@ -1980,9 +1980,9 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 }
 
 [data-theme="light"] .mc-drawer-close-btn {
-  background: #f8fafc;
+  background: #FFFFFF;
   border-color: rgba(196, 163, 90, 0.35);
-  color: #0f172a;
+  color: #111111;
 }
 
 /* ══════════════════════════════════════════════════════════════════════════
@@ -2907,7 +2907,7 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 }
 
 [data-theme="light"] .mc-live-box-header {
-  border-bottom-color: rgba(15, 23, 42, 0.08);
+  border-bottom-color: rgba(14, 14, 14, 0.08);
 }
 
 [data-theme="light"] .mc-live-mode-meta {
@@ -2915,8 +2915,8 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 }
 
 [data-theme="light"] .mc-live-rotator-tabs {
-  background: rgba(15, 23, 42, 0.04);
-  border-color: rgba(15, 23, 42, 0.1);
+  background: rgba(14, 14, 14, 0.04);
+  border-color: rgba(14, 14, 14, 0.1);
 }
 
 [data-theme="light"] .mc-live-tab-btn.is-active {
@@ -3466,11 +3466,11 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 }
 
 [data-theme="light"] .mc-dock-btn {
-  color: #475569;
+  color: #525252;
 }
 
 [data-theme="light"] .mc-dock-btn:hover {
-  color: #0f172a;
+  color: #111111;
   background: rgba(0, 0, 0, 0.05);
 }
 
@@ -3480,18 +3480,18 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 }
 
 [data-theme="light"] .mc-teraz-hero-card {
-  background: linear-gradient(135deg, #ffffff, #f8fafc);
+  background: linear-gradient(135deg, #ffffff, #FFFFFF);
   border-color: #FF7A00;
   box-shadow: 0 8px 32px rgba(255, 122, 0, 0.15);
 }
 
 [data-theme="light"] .mc-teraz-hero-title {
-  color: #0f172a;
+  color: #111111;
 }
 
 [data-theme="light"] .mc-clock-pulse-banner {
   background: rgba(255, 122, 0, 0.12);
-  color: #0f172a;
+  color: #111111;
 }
 
 [data-theme="light"] .mc-clock-pulse-banner:hover {
@@ -3726,9 +3726,9 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
   gap: 4px;
   padding: 2px 6px;
   border-radius: 5px;
-  background: rgba(56, 189, 248, 0.22);
-  border: 1px solid rgba(56, 189, 248, 0.55);
-  color: #e0f2fe;
+  background: rgba(255, 122, 0, 0.22);
+  border: 1px solid rgba(255, 122, 0, 0.55);
+  color: #FFF7ED;
   font-size: 10px;
   font-weight: 800;
 }
@@ -3823,8 +3823,8 @@ body.mc-clock-screensaver-idle #backToTopBtn,
 
 /* ==========================================================================
    SYGNALIZACJA NADCHODZĄCEGO RAPORTU (15 SEKUND PRZED KAŻDYM KWADRANSEM):
-   1. Niebieski kolor zegara i sekundnika (#38bdf8 / #60a5fa)
-   2. Niebieska poświata i obrzeże tarczy 3D (#00d2ff -> #38bdf8 -> #2563eb)
+   1. Niebieski kolor zegara i sekundnika (#FF7A00 / #60a5fa)
+   2. Niebieska poświata i obrzeże tarczy 3D (#00d2ff -> #FF7A00 -> #A08040)
    3. Krawędziowe podświetlanie ramy ekranu 16:9 (#mcQuarterEdgeFrame)
    ========================================================================== */
 .mc-quarter-edge-frame {
@@ -3837,10 +3837,10 @@ body.mc-clock-screensaver-idle #backToTopBtn,
   opacity: 0;
   visibility: hidden;
   /* L0 09.11.2026: poświata przed kwadransem zmniejszona — delikatny sygnał zamiast mocnego błysku */
-  border: 1px solid rgba(56, 189, 248, 0.45);
+  border: 1px solid rgba(255, 122, 0, 0.45);
   box-shadow:
-    inset 0 0 16px rgba(56, 189, 248, 0.22),
-    inset 0 0 40px rgba(37, 99, 235, 0.12);
+    inset 0 0 16px rgba(255, 122, 0, 0.22),
+    inset 0 0 40px rgba(196, 163, 90, 0.12);
   transition: opacity 0.35s ease, visibility 0.35s ease;
 }
 
@@ -3853,27 +3853,27 @@ body.is-pre-quarter-blue .mc-quarter-edge-frame {
 
 @keyframes mcQuarterBlueFramePulse {
   0% {
-    border-color: rgba(56, 189, 248, 0.3);
+    border-color: rgba(255, 122, 0, 0.3);
     box-shadow:
-      inset 0 0 12px rgba(56, 189, 248, 0.16),
-      inset 0 0 32px rgba(37, 99, 235, 0.08);
+      inset 0 0 12px rgba(255, 122, 0, 0.16),
+      inset 0 0 32px rgba(196, 163, 90, 0.08);
   }
   100% {
-    border-color: rgba(56, 189, 248, 0.55);
+    border-color: rgba(255, 122, 0, 0.55);
     box-shadow:
-      inset 0 0 20px rgba(56, 189, 248, 0.28),
-      inset 0 0 48px rgba(37, 99, 235, 0.14);
+      inset 0 0 20px rgba(255, 122, 0, 0.28),
+      inset 0 0 48px rgba(196, 163, 90, 0.14);
   }
 }
 
 .mc-dial-wrapper.is-pre-quarter-blue,
 body.is-pre-quarter-blue #mcBiblicalClockHero {
   box-shadow:
-    var(--mc-rim-x) var(--mc-rim-y) 28px -6px rgba(56, 189, 248, 0.38),
-    calc(var(--mc-rim-x) * 0.5) calc(var(--mc-rim-y) * 0.5) 16px -4px rgba(37, 99, 235, 0.28),
-    inset calc(var(--mc-rim-x) * -0.35) calc(var(--mc-rim-y) * -0.35) 20px rgba(56, 189, 248, 0.2),
-    inset 0 0 16px rgba(37, 99, 235, 0.16),
-    0 0 22px rgba(56, 189, 248, 0.22),
+    var(--mc-rim-x) var(--mc-rim-y) 28px -6px rgba(255, 122, 0, 0.38),
+    calc(var(--mc-rim-x) * 0.5) calc(var(--mc-rim-y) * 0.5) 16px -4px rgba(196, 163, 90, 0.28),
+    inset calc(var(--mc-rim-x) * -0.35) calc(var(--mc-rim-y) * -0.35) 20px rgba(255, 122, 0, 0.2),
+    inset 0 0 16px rgba(196, 163, 90, 0.16),
+    0 0 22px rgba(255, 122, 0, 0.22),
     0 22px 54px rgba(0, 0, 0, 0.88) !important;
   animation: mcSpatialRimBeatBlue 2.4s ease-in-out infinite !important;
 }
@@ -3883,20 +3883,20 @@ body.is-pre-quarter-blue #mcBiblicalClockHero::before {
   background: conic-gradient(
     from var(--mc-sec-angle),
     rgba(0, 210, 255, 1) 0deg,
-    rgba(56, 189, 248, 0.92) 32deg,
-    rgba(37, 99, 235, 0.48) 95deg,
-    rgba(56, 189, 248, 0.14) 180deg,
-    rgba(37, 99, 235, 0.45) 310deg,
+    rgba(255, 122, 0, 0.92) 32deg,
+    rgba(196, 163, 90, 0.48) 95deg,
+    rgba(255, 122, 0, 0.14) 180deg,
+    rgba(196, 163, 90, 0.45) 310deg,
     rgba(0, 210, 255, 1) 360deg
   ) !important;
 }
 
 @keyframes mcSpatialRimBeatBlue {
   0%, 100% {
-    filter: drop-shadow(0 0 6px rgba(56, 189, 248, 0.25));
+    filter: drop-shadow(0 0 6px rgba(255, 122, 0, 0.25));
   }
   50% {
-    filter: drop-shadow(0 0 12px rgba(56, 189, 248, 0.42));
+    filter: drop-shadow(0 0 12px rgba(255, 122, 0, 0.42));
   }
 }
 
@@ -3904,32 +3904,32 @@ body.is-pre-quarter-blue #mcBiblicalClockHero::before {
 .mc-dial-wrapper.is-pre-quarter-blue .mc-clock-hm,
 body.is-pre-quarter-blue #digital-time,
 body.is-pre-quarter-blue .mc-clock-hm {
-  color: #e0f2fe !important;
+  color: #FFF7ED !important;
   text-shadow:
-    0 0 22px rgba(56, 189, 248, 0.95),
-    0 0 44px rgba(37, 99, 235, 0.78) !important;
+    0 0 22px rgba(255, 122, 0, 0.95),
+    0 0 44px rgba(196, 163, 90, 0.78) !important;
 }
 
 .mc-dial-wrapper.is-pre-quarter-blue .mc-clock-sec-glow,
 body.is-pre-quarter-blue .mc-clock-sec-glow,
 body.is-pre-quarter-blue #mcClockSecDigits {
-  color: #38bdf8 !important;
+  color: #FF7A00 !important;
   text-shadow:
-    0 0 22px rgba(56, 189, 248, 1),
-    0 0 10px rgba(147, 197, 253, 0.9) !important;
+    0 0 22px rgba(255, 122, 0, 1),
+    0 0 10px rgba(226, 204, 154, 0.9) !important;
 }
 
 .mc-dial-wrapper.is-pre-quarter-blue .mc-dial-center-dot,
 body.is-pre-quarter-blue .mc-dial-center-dot {
-  background: #38bdf8 !important;
-  box-shadow: 0 0 16px #38bdf8, 0 0 28px #2563eb !important;
+  background: #FF7A00 !important;
+  box-shadow: 0 0 16px #FF7A00, 0 0 28px #A08040 !important;
 }
 
 .mc-dial-wrapper.is-pre-quarter-blue .mc-biblical-badge,
 body.is-pre-quarter-blue .mc-biblical-badge {
-  border-color: #38bdf8 !important;
-  color: #e0f2fe !important;
-  box-shadow: 0 0 20px rgba(56, 189, 248, 0.55) !important;
+  border-color: #FF7A00 !important;
+  color: #FFF7ED !important;
+  box-shadow: 0 0 20px rgba(255, 122, 0, 0.55) !important;
 }
 
 
