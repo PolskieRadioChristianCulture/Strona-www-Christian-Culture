@@ -27,9 +27,19 @@ export const CHECKS = [
   ['decyzja', 'Twoja decyzja', (s) => /Pierwsza Decyzja|Twoja decyzja|TWOJA DECYZJA/i.test(s)],
   ['modlitwa', 'Modlitwa', (s) => /Modlitwa|MODLITWA/.test(s)],
   ['zapis', 'Zastosowanie i Twój Zapis (pola + 3 pola wyboru + zapis)', (s) => ['id="kc-input-learned"', 'id="kc-input-decision"', 'id="chk-read"', 'id="chk-understood"', 'id="chk-apply"', 'id="btn-complete-day"'].every((x) => s.includes(x))],
-  ['duchowny', 'Możesz porozmawiać z duchownym', (s) => s.includes('id="kontakt-duchowny"')],
+  ['duchowny', 'Duchowny Mariusz (+48 608 337 477) bez karty kontakt@polskieradio.cc', (s) => s.includes('id="kontakt-duchowny"') && s.includes('Mariusz') && /\+48\s*608\s*337\s*477/.test(s) && s.includes('tel:+48608337477') && s.includes('sms:+48608337477') && !/Wsparcie Duszpasterskie|kontakt@polskieradio\.cc/i.test(s)],
+  ['patronat_share', 'Sekcja „Zostań patronem tej lekcji” (/tablica?share=dzien-NN) przed #jutro, bez statycznego id="ccDailyShare"', (s, d) => s.includes('Zostań patronem tej lekcji') && s.includes(`/tablica?share=dzien-${pad(d)}`) && !/id=["']ccDailyShare["']/.test(s) && s.indexOf('Zostań patronem tej lekcji') < s.indexOf('id="jutro"')],
   ['udostepnij', 'Udostępnianie, subskrypcja, konto (cc-daily-course-share.js, bez kodu w środku znacznika)', (s) => /<script src="\/js\/cc-daily-course-share\.js[^"]*" defer><\/script>/.test(s)],
   ['jutro', 'Zapowiedź „Jutro”', (s) => s.includes('id="jutro"')],
+  ['stopka', 'Stopka LUMINA BIBLE ACADEMY (<footer> po #jutro)', (s) => /<footer\b[\s\S]*LUMINA BIBLE ACADEMY/i.test(s.slice(Math.max(0, s.indexOf('id="jutro"'))))],
+  ['kolejnosc_dolu', 'Kolejność dołu Dnia 1 (Zadanie → Mariusz → Patronat → Jutro → Footer)', (s) => {
+    const a = s.indexOf('id="btn-complete-day"');
+    const b = s.indexOf('id="kontakt-duchowny"');
+    const c = s.indexOf('Zostań patronem tej lekcji');
+    const dIdx = s.indexOf('id="jutro"');
+    const e = s.search(/<footer\b/i);
+    return a > 0 && b > a && c > b && dIdx > c && e > dIdx;
+  }],
   ['dogory', 'Przycisk „Do góry”', (s) => s.includes('id="backToTopBtn"')],
 ];
 

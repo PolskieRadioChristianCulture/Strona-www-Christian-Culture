@@ -96,6 +96,31 @@ export function sprawdzLekcje(html, n) {
   if (/<a\s+<a\b/i.test(html)) {
     bledy.push('uszkodzony podwójny znacznik „<a <a”');
   }
+  if (/Wsparcie Duszpasterskie|kontakt@polskieradio\.cc/i.test(html)) {
+    bledy.push('niedozwolony blok „Wsparcie Duszpasterskie / kontakt@polskieradio.cc” (obowiązuje Duchowny Mariusz +48 608 337 477 wg Dnia 1)');
+  }
+  if (!html.includes('id="kontakt-duchowny"') || !html.includes('Mariusz') || !/\+48\s*608\s*337\s*477/.test(html)) {
+    bledy.push('sekcja #kontakt-duchowny musi wskazywać Duchownego Mariusza (+48 608 337 477) jak w Dniu 1');
+  }
+  if (/id=["']ccDailyShare["']/.test(html)) {
+    bledy.push('statyczny blok id="ccDailyShare" blokuje kanoniczną sekcję „Zostań patronem tej lekcji” ze wzoru Dnia 1');
+  }
+  {
+    const iComp = html.indexOf('id="btn-complete-day"');
+    const iDuch = html.indexOf('id="kontakt-duchowny"');
+    const iPat = html.indexOf('Zostań patronem tej lekcji');
+    const iJutro = html.indexOf('id="jutro"');
+    const iFoot = html.search(/<footer\b/i);
+    if (iPat === -1 || iPat > iJutro) {
+      bledy.push('brak kanonicznej sekcji „Zostań patronem tej lekcji” przed #jutro (wzór Dnia 1)');
+    }
+    if (iFoot === -1 || iFoot < iJutro) {
+      bledy.push('brak kanonicznej stopki <footer> po #jutro (wzór Dnia 1)');
+    }
+    if (!(iComp > 0 && iDuch > iComp && iPat > iDuch && iJutro > iPat && iFoot > iJutro)) {
+      bledy.push('kolejność sekcji dołu strony odbiega od Dnia 1 (Zadanie → Mariusz → Patronat → Jutro → Footer)');
+    }
+  }
   if (/patronite\.pl\/radiocc\b/i.test(html)) {
     bledy.push('link Patronite wskazuje nieistniejący /radiocc zamiast /osobowoscplus');
   }

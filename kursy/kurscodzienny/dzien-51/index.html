@@ -735,23 +735,85 @@
         </div>
       </section>
 
-      <!-- ── ROZMOWA Z DUCHOWNYM ── -->
-      <section class="p-6 rounded-2xl bg-[#0F1420] border border-brand-border/30 text-zinc-300" id="kontakt-duchowny">
-        <div class="flex items-center gap-3 text-amber-400 text-xs font-bold uppercase tracking-widest mb-2">
-          <i class="fa-solid fa-comments"></i>
-          <span>Wsparcie Duszpasterskie</span>
+      <!-- ── POROZMAWIAJ Z DUCHOWNYM ── -->
+    <section class="p-6 rounded-2xl bg-gradient-to-br from-[#121722] to-[#0E121A] border border-amber-500/30 text-zinc-300 shadow-xl" id="kontakt-duchowny">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-4 text-center sm:text-left">
+          <div class="w-14 h-14 rounded-2xl bg-amber-500/15 border border-amber-500/40 flex items-center justify-center text-2xl text-amber-300 shrink-0 shadow-lg">
+            <i class="fa-solid fa-hands-praying"></i>
+          </div>
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-widest text-amber-400 block mb-1">Duchowe wsparcie • Rozmowa</span>
+            <h3 class="font-serif text-lg sm:text-xl font-bold text-white mb-1">Możesz na ten temat porozmawiać z duchownym</h3>
+            <p class="text-xs sm:text-sm text-zinc-300">Duchowny: <strong class="text-white font-semibold">Mariusz</strong> • <span class="text-amber-200 font-mono font-semibold">+48 608 337 477</span></p>
+          </div>
         </div>
-        <h3 class="font-serif text-lg sm:text-xl font-bold text-white mb-2">
-          Potrzebujesz rozmowy lub modlitwy?
-        </h3>
-        <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed mb-4 font-serif">
-          Jeśli zmagasz się z trudnymi pytaniami, walką duchową lub pragniesz oddać swoje życie Jezusowi Chrystusowi, nasi duszpasterze są do Twojej dyspozycji.
-        </p>
-        <a href="mailto:kontakt@polskieradio.cc" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 text-amber-300 hover:text-white border border-brand-border/40 text-xs font-bold transition min-h-[44px]">
-          <i class="fa-solid fa-envelope"></i>
-          <span>Napisz do duszpasterza (kontakt@polskieradio.cc)</span>
-        </a>
-      </section>
+        <div class="flex items-center gap-3 w-full sm:w-auto justify-center shrink-0">
+          <a href="tel:+48608337477" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 text-zinc-950 font-bold text-xs uppercase tracking-wider shadow-lg hover:from-amber-400 hover:to-amber-500 min-h-[44px] transition">
+            <i class="fa-solid fa-phone"></i>
+            <span>Zadzwoń</span>
+          </a>
+          <a href="sms:+48608337477" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-zinc-900 border border-zinc-700 text-zinc-200 hover:text-white hover:border-amber-400 font-bold text-xs uppercase tracking-wider min-h-[44px] transition">
+            <i class="fa-solid fa-comment-sms"></i>
+            <span>Wyślij SMS</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+            <!-- ── WEZWANIE DO DZIAŁANIA: ZOSTAŃ PATRONEM TEJ LEKCJI ── -->
+    <section class="kc-card border-amber-500/30 bg-gradient-to-br from-[#12100a] via-[#0E121A] to-[#07090E] shadow-xl">
+      <div class="text-xs font-bold text-amber-400 uppercase tracking-widest mb-2 flex items-center gap-2">
+        <i class="fa-solid fa-crown text-amber-400" aria-hidden="true"></i>
+        <span>Patronat nad Słowem • Wezwanie do działania</span>
+      </div>
+      <h2 class="text-xl sm:text-2xl font-bold text-white mb-2">Zostań patronem tej lekcji</h2>
+      <p class="text-zinc-300 text-sm leading-relaxed mb-6">
+        Wszystkie materiały i lekcje w Christian Culture są w 100% bezpłatne. Możesz jednak zostać patronem tej lekcji i ponieść Boże Słowo dalej na 3 proste sposoby:
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <!-- Filar 1: Udostępnij w mediach społecznościowych -->
+        <div class="p-4 rounded-2xl bg-zinc-900/80 border border-amber-500/20 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2.5 mb-2">
+              <span class="w-6 h-6 rounded-full bg-amber-400 text-black font-extrabold text-xs flex items-center justify-center shrink-0">1</span>
+              <h3 class="font-bold text-white text-sm">Udostępnij w mediach</h3>
+            </div>
+            <p class="text-xs text-zinc-400 mb-4">Dotrzyj do swoich znajomych i społeczności w sieci.</p>
+          </div>
+          <a href="/tablica?share=dzien-51" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-amber-500/20 border border-amber-500/40 text-amber-300 font-bold text-xs hover:bg-amber-500/30 transition min-h-[44px]">
+            <img src="/images/lumina/lumina-icon-transparent.png" alt="LUMINA" class="w-5 h-5 object-contain shrink-0" width="20" height="20" aria-hidden="true" /> <span>Udostępnij na Tablicy</span>
+          </a>
+        </div>
+
+        <!-- Filar 2: Wyślij kilku znajomym -->
+        <div class="p-4 rounded-2xl bg-zinc-900/80 border border-amber-500/20 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2.5 mb-2">
+              <span class="w-6 h-6 rounded-full bg-amber-400 text-black font-extrabold text-xs flex items-center justify-center shrink-0">2</span>
+              <h3 class="font-bold text-white text-sm">Wyślij kilku znajomym</h3>
+            </div>
+            <p class="text-xs text-zinc-400 mb-4">Przekaż link bliskim, którzy potrzebują dziś zachęty.</p>
+          </div>
+          <a href="https://wa.me/?text=Z%20Bibli%C4%85%20za%20Pan%20Brat%20%E2%80%94%20Dzie%C5%84%2051%3A%20https%3A%2F%2Fpolskieradio.cc%2Fakademia%2Fkurscodzienny%2Fdzien-51" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 font-bold text-xs hover:bg-emerald-500/30 transition min-h-[44px]">
+            <i class="fa-brands fa-whatsapp text-sm" aria-hidden="true"></i> Wyślij na WhatsApp
+          </a>
+        </div>
+
+        <!-- Filar 3: Przekaż uznanie (finansowe) -->
+        <div class="p-4 rounded-2xl bg-zinc-900/80 border border-amber-500/20 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2.5 mb-2">
+              <span class="w-6 h-6 rounded-full bg-amber-400 text-black font-extrabold text-xs flex items-center justify-center shrink-0">3</span>
+              <h3 class="font-bold text-white text-sm">Przekaż uznanie (finansowe)</h3>
+            </div>
+            <p class="text-xs text-zinc-400 mb-4">Wesprzyj nagrania lektora TTS, studio i technologię misji.</p>
+          </div>
+          <a href="https://patronite.pl/osobowoscplus" target="_blank" rel="noopener noreferrer" class="w-[38px] h-[38px] min-w-[38px] min-h-[38px] p-0 rounded-full border border-rose-500/30 text-rose-400 text-xs font-semibold hover:bg-rose-500/10 inline-flex items-center justify-center" title="Wspieraj Misję Christian Culture" aria-label="Wspieraj Misję Christian Culture"><span>❤️</span><span class="sr-only">Wspieraj</span></a>
+        </div>
+      </div>
+    </section>
 
             <!-- ── ZAPOWIEDŹ: JUTRO ── -->
       <section class="p-6 rounded-2xl bg-[#0E121A] border border-brand-line text-zinc-300" id="jutro">
@@ -775,32 +837,25 @@
       </div>
     </section>
 
-      <!-- ── UDOSTĘPNIANIE & MEDIA SPOŁECZNOŚCIOWE ── -->
-      <section class="p-6 rounded-2xl bg-gradient-to-br from-amber-500/10 via-black/40 to-transparent border border-brand-border/30 text-center space-y-4" id="ccDailyShare">
-        <div class="text-xs font-bold uppercase tracking-widest text-brand-gold">
-          Podziel się Słowem Bożym z innymi
-        </div>
-        <p class="text-xs sm:text-sm text-zinc-400 max-w-xl mx-auto font-serif">
-          Nie zatrzymuj tego poselstwa dla siebie. Jedno kliknięcie może przynieść Bożą wolność komuś, kto zmaga się w niewoli kompromisów.
-        </p>
-        <div class="flex items-center justify-center gap-3 flex-wrap">
-          <a href="https://api.whatsapp.com/send?text=Z%20Bibli%C4%85%20za%20Pan%20Brat%20%E2%80%94%20Dzie%C5%84%2051%3A%20PRAWO%20PRZYMIERZA%20%E2%80%94%20GODNO%C5%9A%C4%86%20S%C5%81UGI%2C%20OCHRONA%20%C5%BBYCIA%20I%20SPRAWIEDLIWO%C5%9A%C4%86%20SPO%C5%81ECZNA%20(Wj%2021%3A1%E2%80%9336)" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition flex items-center gap-2 shadow min-h-[44px]">
-            <i class="fa-brands fa-whatsapp text-sm"></i>
-            <span>WhatsApp</span>
-          </a>
-          <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpolskieradio.cc%2Fakademia%2Fkurscodzienny%2Fdzien-51" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold transition flex items-center gap-2 shadow min-h-[44px]">
-            <i class="fa-brands fa-facebook-f text-sm"></i>
-            <span>Facebook</span>
-          </a>
-          <a href="https://twitter.com/intent/tweet?text=Z%20Bibli%C4%85%20za%20Pan%20Brat%20%E2%80%94%20Dzie%C5%84%2051%3A%20PRAWO%20PRZYMIERZA%20%E2%80%94%20GODNO%C5%9A%C4%86%20S%C5%81UGI%2C%20OCHRONA%20%C5%BBYCIA%20I%20SPRAWIEDLIWO%C5%9A%C4%86%20SPO%C5%81ECZNA%20(Wj%2021%3A1%E2%80%9336)" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-white text-xs font-bold transition flex items-center gap-2 shadow min-h-[44px]">
-            <i class="fa-brands fa-x-twitter text-sm"></i>
-            <span>X (Twitter)</span>
-          </a>
-        </div>
-      </section>
+
 
     </section>
   </main>
+
+  <!-- ── FOOTER ── -->
+  <footer class="mt-auto border-t border-brand-line bg-[#07090E] py-8 px-4 text-center text-xs text-zinc-500">
+    <div class="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <span class="font-display font-bold text-brand-gold">LUMINA BIBLE ACADEMY</span>
+        <span>• Z Biblią za Pan Brat © 2026</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="/akademia" class="hover:text-amber-300">Akademia</a>
+        <a href="/mojabiblia" class="hover:text-amber-300">Biblia Online</a>
+        <a href="/lumina" class="hover:text-amber-300">Społeczność LUMINA</a>
+      </div>
+    </div>
+  </footer>
 
   <!-- PRZYCISK DO GÓRY -->
   <button id="backToTopBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="fixed bottom-6 right-6 w-12 h-12 rounded-full bg-brand-gold text-zinc-950 font-bold shadow-xl flex items-center justify-center hover:bg-brand-gold-light transition z-40 min-h-[44px] min-w-[44px]" title="Do góry">
