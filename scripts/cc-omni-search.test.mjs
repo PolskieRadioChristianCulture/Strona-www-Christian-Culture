@@ -1020,3 +1020,31 @@ test('cc-omni-search.js: Wspieram To button in footer (#ccOmniSupport) linking t
   assert.ok(omniSearchCode.includes('#FF7A00'), 'uses canonical #FF7A00 orange action color');
 });
 
+test('cc-omni-search.js: searches by URL/address and finds /stacje/', async () => {
+  const vm = await import('node:vm');
+  const context = {
+    window: { __ccSearchCatalog: catalogData, location: { pathname: '/wyszukiwarka' } },
+    document: { readyState: 'loading', addEventListener() {} },
+    URL
+  };
+  vm.runInNewContext(omniSearchCode, context);
+  const { performSearch } = context.window.CCOmniSearch;
+
+  const r1 = performSearch('polskieradio.cc/stacje');
+  assert.ok(r1.items.length > 0, 'returns results for polskieradio.cc/stacje');
+  assert.equal(r1.items[0].url, 'https://polskieradio.cc/stacje/');
+
+  const r2 = performSearch('polskierario.cc/stacje');
+  assert.ok(r2.items.length > 0, 'handles domain typo before /stacje');
+  assert.equal(r2.items[0].url, 'https://polskieradio.cc/stacje/');
+
+  const r3 = performSearch('/kazania');
+  assert.ok(r3.items.length > 0, 'returns results for /kazania');
+  assert.equal(r3.items[0].url, 'https://polskieradio.cc/kazania/');
+
+  const r4 = performSearch('https://polskieradio.cc/mojabiblia');
+  assert.ok(r4.items.length > 0, 'returns results for full mojabiblia URL');
+  assert.equal(r4.items[0].url, 'https://polskieradio.cc/mojabiblia');
+});
+
+

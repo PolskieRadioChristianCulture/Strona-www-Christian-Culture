@@ -14,9 +14,12 @@
   gap: 8px;
   padding: 8px 10px 8px 14px;
   border-radius: 14px;
-  background: linear-gradient(135deg, #FF7A00 0%, #E66A00 100%);
-  color: #fff;
-  box-shadow: 0 12px 32px rgba(255, 122, 0, 0.42), 0 4px 16px rgba(0, 0, 0, 0.55);
+  background: rgba(10, 15, 28, 0.94);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(196, 163, 90, 0.38);
+  color: #F3E5C8;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.72);
   white-space: nowrap;
   max-width: min(300px, calc(100vw - 24px));
   font-family: inherit;
@@ -25,18 +28,20 @@
 .cc-v2-apps-tooltip::before {
   content: "";
   position: absolute;
-  top: -6px;
+  top: -7px;
   right: 16px;
   width: 12px;
   height: 12px;
-  background: #FF7A00;
+  background: rgba(10, 15, 28, 0.94);
+  border-left: 1px solid rgba(196, 163, 90, 0.38);
+  border-top: 1px solid rgba(196, 163, 90, 0.38);
   transform: rotate(45deg);
   border-radius: 2px;
 }
 .cc-v2-apps-tooltip-btn {
   border: 0;
   background: transparent;
-  color: #fff;
+  color: #F3E5C8;
   font-size: 0.84rem;
   font-weight: 700;
   padding: 2px 0;
@@ -44,13 +49,14 @@
   text-align: left;
   white-space: normal;
 }
+.cc-v2-apps-tooltip-btn:hover { color: #E2CC9A; }
 .cc-v2-apps-tooltip-close {
   min-width: 28px;
   min-height: 28px;
-  border: 0;
+  border: 1px solid rgba(196, 163, 90, 0.25);
   border-radius: 999px;
-  background: rgba(0, 0, 0, 0.24);
-  color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+  color: #F3E5C8;
   font-size: 0.95rem;
   line-height: 1;
   cursor: pointer;
@@ -62,8 +68,8 @@
   margin: 0 0 12px;
   padding: 10px;
   border-radius: 14px;
-  background: rgba(255, 122, 0, 0.1);
-  border: 1px solid rgba(196, 163, 90, 0.35);
+  background: rgba(12, 18, 32, 0.72);
+  border: 1px solid rgba(196, 163, 90, 0.24);
 }
 .cc-v2-install-head {
   font-size: 0.72rem;
@@ -85,7 +91,8 @@
   gap: 8px;
   padding: 6px 8px;
   border-radius: 10px;
-  background: rgba(10, 15, 28, 0.75);
+  background: rgba(8, 12, 22, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.06);
 }
 .cc-v2-install-info {
   min-width: 0;
