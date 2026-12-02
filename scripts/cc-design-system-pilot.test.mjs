@@ -144,11 +144,14 @@ test('Wspieraj 2.0 JSON locales: 5 języków, 100% zgodność kluczy i etapy II/
   assert.ok(i18n.SUPPORT_LOCALE_STAGES.stage3.some(entry => entry.code === 'ar' && entry.dir === 'rtl'));
 });
 
-test('Wspieraj 2.0 CSS: paleta Dark Editorial (#07121D, #101E2B, #F5F3EF, #C8B78C, #93A5B5) + #FF7A00', () => {
+test('Wspieraj 2.0 CSS: paleta Cinema BW / Dark Editorial + #FF7A00', () => {
   const coreCss = fs.readFileSync(new URL('../css/cc-design-core.css', import.meta.url), 'utf8');
   const pilotCss = fs.readFileSync(new URL('../assets/cc-support/support-pilot.css', import.meta.url), 'utf8');
+  for (const token of ['#0A0A0A', '#141414', '#F5F3EF', '#C8B78C', '#A3A3A3']) {
+    assert.ok(coreCss.includes(token), `Brak tokenu palety Cinema BW w cc-design-core.css: ${token}`);
+  }
   for (const token of ['#07121D', '#101E2B', '#F5F3EF', '#C8B78C', '#93A5B5']) {
-    assert.ok(coreCss.includes(token) && pilotCss.includes(token), `Brak tokenu palety Dark Editorial: ${token}`);
+    assert.ok(pilotCss.includes(token), `Brak tokenu palety Dark Editorial w support-pilot.css: ${token}`);
   }
   assert.ok(coreCss.includes('#FF7A00'), 'Zachowano standardowy przycisk pomarańczowy JOMA-D052');
   assert.ok(pilotCss.includes('border-radius: 20px'), 'Karty posiadają zaokrąglenie 18–24px (20px)');
