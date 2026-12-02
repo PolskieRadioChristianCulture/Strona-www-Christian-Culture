@@ -71,7 +71,7 @@
     <!-- Favicons & Mobile Manifest -->
     <link rel="icon" type="image/jpeg" href="logo_vod_cc.jpg">
     <link rel="apple-touch-icon" href="logo_vod_cc.jpg">
-    <meta name="theme-color" content="#07090e">
+    <meta name="theme-color" content="#0A0A0A">
 
     <!-- Google Fonts & Font Awesome -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -401,8 +401,8 @@
     <!-- ══════════ NETFLIX-STYLE CINEMA LUXURY CSS ══════════ -->
     <style>
         :root {
-            --bg-base: var(--cc-void, #0A0A0F);
-            --bg-card: var(--cc-void-card, rgba(18, 18, 26, 0.88));
+            --bg-base: var(--cc-void, #0A0A0A);
+            --bg-card: var(--cc-void-card, rgba(18, 18, 18, 0.88));
             --bg-card-hover: rgba(28, 26, 38, 0.96);
             --gold-accent: var(--cc-gold, #D4A94A);
             --gold-glow: var(--cc-gold-glow, rgba(212, 169, 74, 0.35));
@@ -410,7 +410,7 @@
             --silver-border: rgba(212, 169, 74, 0.22);
             --silver-glow: rgba(212, 169, 74, 0.25);
             --red-badge: var(--cc-ember, #B23A2E);
-            --cyan-accent: #7dd3fc;
+            --cyan-accent: #E2CC9A;
             --font-display: var(--cc-font-serif, 'Fraunces', serif);
             --font-title: var(--cc-font-serif, 'Fraunces', serif);
             --font-body: var(--cc-font-sans, 'Manrope', sans-serif);
@@ -570,7 +570,7 @@
         .vod-ticker-bar {
             margin-top: 68px;
             height: 36px;
-            background: rgba(11, 15, 26, 0.95);
+            background: rgba(12, 12, 12, 0.95);
             border-bottom: 1px solid rgba(255, 255, 255, 0.08);
             display: flex;
             align-items: center;
@@ -606,7 +606,7 @@
             align-items: center;
             gap: 6px;
             margin-right: 40px;
-            color: #cbd5e1;
+            color: #E5E5E5;
         }
         .ticker-item i { color: var(--gold-accent); }
         @keyframes tickerScroll {
@@ -630,7 +630,7 @@
             position: absolute;
             inset: 0;
             background: 
-                linear-gradient(180deg, rgba(7, 9, 14, 0.2) 0%, rgba(7, 9, 14, 0.6) 50%, #07090e 100%),
+                linear-gradient(180deg, rgba(7, 9, 14, 0.2) 0%, rgba(7, 9, 14, 0.6) 50%, #0A0A0A 100%),
                 radial-gradient(circle at 75% 30%, transparent 0%, rgba(7, 9, 14, 0.9) 80%);
             pointer-events: none;
             z-index: 1;
@@ -723,7 +723,7 @@
 
         .hero-meta-line {
             font-size: 0.92rem;
-            color: #cbd5e1;
+            color: #E5E5E5;
             display: flex;
             align-items: center;
             gap: 10px;
@@ -751,7 +751,7 @@
         }
         .btn-hero-play {
             background: linear-gradient(135deg, var(--cc-gold, #D4A94A) 0%, #fcf6ba 30%, var(--cc-gold-glow, #E8C97A) 60%, #b38728 100%);
-            color: #0A0A0F;
+            color: #0A0A0A;
             padding: 12px 28px;
             border-radius: 12px;
             font-size: 1rem;
@@ -770,7 +770,7 @@
         }
 
         .btn-hero-info {
-            background: rgba(18, 18, 26, 0.75);
+            background: rgba(18, 18, 18, 0.75);
             color: var(--cc-parchment, #EDE6D6);
             padding: 12px 24px;
             border-radius: 12px;
@@ -879,7 +879,7 @@
         .movie-card-add {
             flex: 0 0 280px;
             border: 2px dashed rgba(250, 204, 21, 0.5) !important;
-            background: linear-gradient(180deg, rgba(20, 26, 46, 0.75) 0%, rgba(10, 14, 28, 0.95) 100%) !important;
+            background: linear-gradient(180deg, rgba(20, 20, 20, 0.75) 0%, rgba(10, 10, 10, 0.95) 100%) !important;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
@@ -956,7 +956,7 @@
         .movie-card {
             flex: 0 0 280px;
             position: relative;
-            background: linear-gradient(155deg, rgba(212, 169, 74, 0.08), rgba(212, 169, 74, 0.02) 40%), var(--cc-void-2, #12121A);
+            background: linear-gradient(155deg, rgba(212, 169, 74, 0.08), rgba(212, 169, 74, 0.02) 40%), var(--cc-void-2, #121212);
             border: 1px solid rgba(212, 169, 74, 0.3);
             border-radius: 18px;
             overflow: hidden;
@@ -1014,7 +1014,7 @@
             font-weight: 700;
             padding: 2px 8px;
             border-radius: 6px;
-            background: rgba(10, 10, 15, 0.88);
+            background: rgba(10, 10, 10, 0.88);
             border: 1px solid rgba(212, 169, 74, 0.25);
             color: var(--cc-parchment, #EDE6D6);
             z-index: 2;
@@ -1026,7 +1026,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            background: rgba(10, 10, 15, 0.4);
+            background: rgba(10, 10, 10, 0.4);
             opacity: 0;
             transition: opacity 0.2s ease;
             font-size: 2.2rem;
@@ -1077,7 +1077,7 @@
         .btn-card-quickplay {
             flex: 1;
             background: linear-gradient(135deg, var(--cc-gold, #D4A94A) 0%, #fcf6ba 30%, var(--cc-gold-glow, #E8C97A) 60%, #b38728 100%);
-            color: #0A0A0F;
+            color: #0A0A0A;
             border: none;
             border-radius: 8px;
             padding: 6px 10px;
@@ -1100,7 +1100,7 @@
             width: 30px;
             height: 30px;
             border-radius: 50%;
-            background: rgba(18, 18, 26, 0.85);
+            background: rgba(18, 18, 18, 0.85);
             border: 1px solid rgba(212, 169, 74, 0.3);
             color: var(--cc-parchment, #EDE6D6);
             display: flex;
@@ -1137,7 +1137,7 @@
             width: 100%;
             max-width: 1180px;
             max-height: 94vh;
-            background: #0b0e18;
+            background: #0A0A0A;
             border: 1.5px solid var(--silver-border);
             border-radius: 22px;
             overflow: hidden;
@@ -1240,7 +1240,7 @@
             padding: 16px 20px;
             overflow-y: auto;
             max-height: 25vh;
-            color: #cbd5e1;
+            color: #E5E5E5;
             font-size: 0.88rem;
             line-height: 1.6;
         }
@@ -1263,7 +1263,7 @@
             width: 100%;
             max-width: 780px;
             max-height: 90vh;
-            background: #0f1424;
+            background: #121212;
             border: 1.5px solid var(--silver-border);
             border-radius: 22px;
             overflow: hidden;
@@ -1283,7 +1283,7 @@
         .detail-banner-vignette {
             position: absolute;
             inset: 0;
-            background: linear-gradient(180deg, transparent 0%, #0f1424 100%);
+            background: linear-gradient(180deg, transparent 0%, #121212 100%);
         }
         .btn-close-detail {
             position: absolute;
@@ -1396,7 +1396,7 @@
         }
         .qna-answer {
             padding: 4px 20px 18px 58px;
-            color: #cbd5e1;
+            color: #E5E5E5;
             font-size: 0.9rem;
             line-height: 1.6;
             border-top: 1px solid rgba(255, 255, 255, 0.06);
@@ -1411,7 +1411,7 @@
             align-items: center;
             gap: 20px;
             text-align: center;
-            color: #94a3b8;
+            color: #A3A3A3;
             font-size: 0.85rem;
         }
         .footer-links-row {
@@ -1681,7 +1681,7 @@
                         <button type="button" class="btn-nav-action" onclick="shareCurrentPlayingMovie()" style="font-size:0.75rem;"><i class="fa-solid fa-share-nodes"></i> Poleć film</button>
                     </div>
                 </div>
-                <p id="playerModalDesc" style="color:#cbd5e1; font-size:0.86rem;"></p>
+                <p id="playerModalDesc" style="color:#E5E5E5; font-size:0.86rem;"></p>
             </div>
         </div>
     </div>
@@ -1701,8 +1701,8 @@
                 <div style="font-size:0.85rem; color:var(--silver-main); display:flex; gap:12px;" id="detailMeta">
                     <span id="detailYear">2026</span> • <span id="detailDuration">120 min</span> • <span id="detailCategory" style="color:var(--gold-accent);">Dramat</span>
                 </div>
-                <p style="color:#cbd5e1; font-size:0.92rem; line-height:1.6;" id="detailDesc"></p>
-                <div style="font-size:0.82rem; color:#94a3b8; display:flex; flex-direction:column; gap:4px; padding:10px; background:rgba(255,255,255,0.04); border-radius:12px;">
+                <p style="color:#E5E5E5; font-size:0.92rem; line-height:1.6;" id="detailDesc"></p>
+                <div style="font-size:0.82rem; color:#A3A3A3; display:flex; flex-direction:column; gap:4px; padding:10px; background:rgba(255,255,255,0.04); border-radius:12px;">
                     <div><strong>Reżyseria:</strong> <span id="detailDirector" style="color:#fff;">—</span></div>
                     <div><strong>Obsada:</strong> <span id="detailCast" style="color:#fff;">—</span></div>
                 </div>
@@ -1732,7 +1732,7 @@
                 <div style="max-width: 580px;">
                     <span style="background: linear-gradient(135deg, #e11d48, #be123c); color: #fff; font-size: 0.72rem; font-weight: 800; padding: 3px 10px; border-radius: 12px; text-transform: uppercase;"><i class="fa-solid fa-heart"></i> Wsparcie Twórczości</span>
                     <h3 style="font-family: var(--font-display); font-size: 1.35rem; font-weight: 800; color: #ffd700; margin: 6px 0;">Zostań Patronem Misji Christian Culture</h3>
-                    <p style="color: #cbd5e1; font-size: 0.88rem; line-height: 1.5;">Twoje dobrowolne wsparcie pozwala tworzyć i rozwijać dobre kino, 24/7 radio oraz bezpłatną ewangelizację multimedialną w całej Polsce i na świecie. Dołącz do grona Patronów!</p>
+                    <p style="color: #E5E5E5; font-size: 0.88rem; line-height: 1.5;">Twoje dobrowolne wsparcie pozwala tworzyć i rozwijać dobre kino, 24/7 radio oraz bezpłatną ewangelizację multimedialną w całej Polsce i na świecie. Dołącz do grona Patronów!</p>
                 </div>
             </div>
             <div style="display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
@@ -1748,7 +1748,7 @@
 
     <!-- ══════════ AMBIENT SLEEP SPOTLIGHT BANNER ══════════ -->
     <section class="ambient-banner-section" style="padding: 10px 4vw 30px 4vw;">
-        <div style="background: linear-gradient(135deg, rgba(7, 12, 24, 0.95) 0%, rgba(14, 22, 42, 0.98) 100%); border: 1.5px solid rgba(212, 169, 74, 0.4); border-radius: 20px; padding: 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; box-shadow: 0 10px 35px rgba(0, 0, 0, 0.7), 0 0 25px rgba(212, 169, 74, 0.12);">
+        <div style="background: linear-gradient(135deg, rgba(8, 8, 8, 0.95) 0%, rgba(18, 18, 18, 0.98) 100%); border: 1.5px solid rgba(212, 169, 74, 0.4); border-radius: 20px; padding: 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; box-shadow: 0 10px 35px rgba(0, 0, 0, 0.7), 0 0 25px rgba(212, 169, 74, 0.12);">
             <div style="display: flex; align-items: center; gap: 24px; flex-wrap: wrap;">
                 <div style="width: 140px; height: 140px; border-radius: 16px; border: 2px solid rgba(212, 169, 74, 0.5); box-shadow: 0 8px 24px rgba(0,0,0,0.7); overflow: hidden; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
                     <img loading="lazy" decoding="async" src="ambient_promo.webp" alt="Ambient Sleep — Znajdź Swój Idealny Sen" style="width: 100%; height: 100%; object-fit: cover; display: block;">
@@ -1756,7 +1756,7 @@
                 <div style="max-width: 600px;">
                     <span style="background: linear-gradient(135deg, #c5a059, #997839); color: #000; font-size: 0.72rem; font-weight: 800; padding: 3px 10px; border-radius: 12px; text-transform: uppercase;"><i class="fa-solid fa-moon"></i> Wieczorne Wyciszenie</span>
                     <h3 style="font-family: var(--font-display); font-size: 1.35rem; font-weight: 800; color: #ffd700; margin: 6px 0;">Po seansie czas na sen? Włącz Ambient Sleep</h3>
-                    <p style="color: #cbd5e1; font-size: 0.88rem; line-height: 1.5;">Odkryj bezpłatny generator 6 kojących dźwięków: szum brązowy, prawdziwy deszcz, trzaskający ogień, fale oceanu, nocny las ze świerszczami oraz fale binauralne delta (3 Hz). Zapętlenie bez przerw i automatyczny wyłącznik czasowy.</p>
+                    <p style="color: #E5E5E5; font-size: 0.88rem; line-height: 1.5;">Odkryj bezpłatny generator 6 kojących dźwięków: szum brązowy, prawdziwy deszcz, trzaskający ogień, fale oceanu, nocny las ze świerszczami oraz fale binauralne delta (3 Hz). Zapętlenie bez przerw i automatyczny wyłącznik czasowy.</p>
                 </div>
             </div>
             <a href="/AmbientSleep" class="btn-hero-play" style="background: linear-gradient(135deg, #d4a94a, #b88628); color: #000; text-decoration: none; font-weight: 800; box-shadow: 0 6px 20px rgba(212, 169, 74, 0.4); white-space: nowrap; padding: 12px 24px; border-radius: 30px;">
@@ -1771,7 +1771,7 @@
             <div class="qna-header-box">
                 <span class="qna-tag"><i class="fa-solid fa-circle-question"></i> Kino z Wartościami</span>
                 <h2 class="qna-title">Pytania i Odpowiedzi o VOD</h2>
-                <p style="color:#94a3b8; font-size:0.92rem; margin-top:8px;">Wszystko o bezpłatnym kinie chrześcijańskim, polskim lektorze, emisji 24/7 i Smart TV.</p>
+                <p style="color:#A3A3A3; font-size:0.92rem; margin-top:8px;">Wszystko o bezpłatnym kinie chrześcijańskim, polskim lektorze, emisji 24/7 i Smart TV.</p>
             </div>
 
             <div class="qna-accordion">
@@ -1782,7 +1782,7 @@
                             <span class="qna-badge-q">1</span>
                             <span>Czy filmy są w 100% bezpłatne i nie wymagają rejestracji?</span>
                         </div>
-                        <i class="fa-solid fa-chevron-down" style="color:#94a3b8;"></i>
+                        <i class="fa-solid fa-chevron-down" style="color:#A3A3A3;"></i>
                     </summary>
                     <div class="qna-answer">
                         <p><strong>Tak, cały katalog VOD Christian Culture jest w 100% bezpłatny.</strong> Nie pobieramy żadnych opłat, nie wymagamy rejestracji, logowania ani podawania kart płatniczych. Wszystkie pełnometrażowe filmy i ekranizacje udostępniamy w celach ewangelizacyjnych i formacyjnych dla każdego odbiorcy.</p>
@@ -1796,7 +1796,7 @@
                             <span class="qna-badge-q">2</span>
                             <span>Czy filmy posiadają polską wersję językową (Lektor PL)?</span>
                         </div>
-                        <i class="fa-solid fa-chevron-down" style="color:#94a3b8;"></i>
+                        <i class="fa-solid fa-chevron-down" style="color:#A3A3A3;"></i>
                     </summary>
                     <div class="qna-answer">
                         <p><strong>Tak. Wszystkie filmy fabularne w naszym katalogu emitowane są z profesjonalnym polskim lektorem (Lektor PL)</strong> lub polskimi napisami. Dbamy o najwyższy komfort oglądania filmów w gronie rodzinnym, wspólnotowym i małżeńskim.</p>
@@ -1810,7 +1810,7 @@
                             <span class="qna-badge-q">3</span>
                             <span>Jak działa Kino 24/7 i jak wybrać konkretny film na żądanie?</span>
                         </div>
-                        <i class="fa-solid fa-chevron-down" style="color:#94a3b8;"></i>
+                        <i class="fa-solid fa-chevron-down" style="color:#A3A3A3;"></i>
                     </summary>
                     <div class="qna-answer">
                         <p>Wystarczy kliknąć plakat dowolnego filmu w karuzeli kategorii lub skorzystać z wyszukiwarki. Seans rozpoczyna się natychmiast z zachowaniem oficjalnej zapowiedzi misyjnej CC, po czym następuje płynne przejście do filmu głównego.</p>
@@ -1824,7 +1824,7 @@
                             <span class="qna-badge-q">4</span>
                             <span>Jak oglądać filmy VOD na telewizorze Smart TV?</span>
                         </div>
-                        <i class="fa-solid fa-chevron-down" style="color:#94a3b8;"></i>
+                        <i class="fa-solid fa-chevron-down" style="color:#A3A3A3;"></i>
                     </summary>
                     <div class="qna-answer">
                         <p>Możesz oglądać VOD na Smart TV na dwa wygodne sposoby:</p>
@@ -1840,7 +1840,7 @@
                             <span class="qna-badge-q">5</span>
                             <span>Jakie hity kina chrześcijańskiego znajdę w repertuarze?</span>
                         </div>
-                        <i class="fa-solid fa-chevron-down" style="color:#94a3b8;"></i>
+                        <i class="fa-solid fa-chevron-down" style="color:#A3A3A3;"></i>
                     </summary>
                     <div class="qna-answer">
                         <p>W repertuarze VOD Christian Culture znajdziesz m.in. arcydzieła i nagradzane produkcje: <em>Sprawa Chrystusa (The Case for Christ)</em>, <em>Przełęcz ocalonych (Hacksaw Ridge)</em>, <em>Chata (The Shack)</em>, <em>JEZUS wg Ewangelii św. Łukasza</em>, <em>Bóg nie umarł 1 & 2</em>, <em>Luter</em>, <em>Spotkanie 1 & 2</em> oraz <em>I stanie się światło</em>.</p>
@@ -1854,7 +1854,7 @@
                             <span class="qna-badge-q">6</span>
                             <span>Jak mogę wesprzeć rozwój kina chrześcijańskiego?</span>
                         </div>
-                        <i class="fa-solid fa-chevron-down" style="color:#94a3b8;"></i>
+                        <i class="fa-solid fa-chevron-down" style="color:#A3A3A3;"></i>
                     </summary>
                     <div class="qna-answer">
                         <p>Całość projektu rozwija się dzięki modlitwie i dobrowolnemu wsparciu Darczyńców oraz Patronów. Możesz wesprzeć misję bezpośrednio przez <strong><a href="/wspieramto" data-cc-wspieramto="true" style="color:#FF7A00; text-decoration:underline;">WspieramTO — Mecenat Wolnych Mediów Bożych</a></strong> (BLIK, Revolut 1-click, karty i konta walutowe) lub dołączyć na profilu <strong><a href="https://patronite.pl/osobowoscplus" target="_blank" rel="noopener noreferrer" style="color:#facc15;">Patronite • Osobowość Plus</a></strong>.</p>
@@ -1867,9 +1867,9 @@
 
     <!-- ══════════ MODAL DODAWANIA FILMU PRZEZ UŻYTKOWNIKA ══════════ -->
     <div class="detail-modal-overlay" id="addMovieModal" onclick="if(event.target===this) closeAddMovieModal()">
-        <div class="detail-modal-card" style="max-width: 620px; max-height: 92vh; display: flex; flex-direction: column; overflow: hidden; background: #0c101d;">
+        <div class="detail-modal-card" style="max-width: 620px; max-height: 92vh; display: flex; flex-direction: column; overflow: hidden; background: #0E0E0E;">
             <!-- Modal Header -->
-            <div style="padding: 16px 22px; border-bottom: 1px solid rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: space-between; flex-shrink: 0; background: #0f1424;">
+            <div style="padding: 16px 22px; border-bottom: 1px solid rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: space-between; flex-shrink: 0; background: #121212;">
                 <div style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 800; color: #fff; display: flex; align-items: center; gap: 10px;">
                     <i class="fa-solid fa-circle-plus" style="color: var(--gold-accent);"></i>
                     <span>Zaproponuj film do VOD</span>
@@ -1880,15 +1880,15 @@
             <!-- Scrollable Form Body -->
             <form id="addMovieForm" onsubmit="handleMovieProposalSubmit(event)" style="padding: 20px 22px; display: flex; flex-direction: column; gap: 14px; overflow-y: auto; max-height: calc(92vh - 140px);">
                 <div>
-                    <label style="display: block; font-size: 0.85rem; font-weight: 700; color: #cbd5e1; margin-bottom: 6px;">
-                        1. Tytuł filmu <span style="color: #38bdf8; font-size: 0.75rem; font-weight: 600;">(zaciągany automatycznie z linku)</span>
+                    <label style="display: block; font-size: 0.85rem; font-weight: 700; color: #E5E5E5; margin-bottom: 6px;">
+                        1. Tytuł filmu <span style="color: #C4A35A; font-size: 0.75rem; font-weight: 600;">(zaciągany automatycznie z linku)</span>
                     </label>
                     <input type="text" id="proposalTitle" placeholder="Pobierany automatycznie po wklejeniu linku (lub wpisz własny)..." 
                            style="width: 100%; background: rgba(15, 20, 35, 0.9); border: 1px solid var(--silver-border); border-radius: 12px; padding: 11px 14px; color: #fff; font-size: 0.92rem; outline: none;">
                 </div>
 
                 <div>
-                    <label style="display: block; font-size: 0.85rem; font-weight: 700; color: #cbd5e1; margin-bottom: 6px;">
+                    <label style="display: block; font-size: 0.85rem; font-weight: 700; color: #E5E5E5; margin-bottom: 6px;">
                         2. Link do filmu lub kod &lt;iframe&gt; (YouTube / Vider / www) <span style="color: #f43f5e;">*</span>
                     </label>
                     <input type="text" id="proposalUrl" required placeholder="Wklej link (np. YouTube, Vider) lub kod <iframe>..." 
@@ -1897,10 +1897,10 @@
                 </div>
 
                 <div>
-                    <label style="display: block; font-size: 0.85rem; font-weight: 700; color: #cbd5e1; margin-bottom: 6px;">
+                    <label style="display: block; font-size: 0.85rem; font-weight: 700; color: #E5E5E5; margin-bottom: 6px;">
                         3. Kategoria filmu
                     </label>
-                    <select id="proposalCategory" style="width: 100%; background: #0f1424; border: 1px solid var(--silver-border); border-radius: 12px; padding: 11px 14px; color: #fff; font-size: 0.92rem; outline: none;">
+                    <select id="proposalCategory" style="width: 100%; background: #121212; border: 1px solid var(--silver-border); border-radius: 12px; padding: 11px 14px; color: #fff; font-size: 0.92rem; outline: none;">
                         <option value="Hity Kinowe & Superprodukcje">Hity Kinowe & Superprodukcje</option>
                         <option value="Ekranizacje Biblijne & Historia Zbawienia">Ekranizacje Biblijne & Historia Zbawienia</option>
                         <option value="Wykłady & Proroctwa Biblijne">Wykłady & Proroctwa Biblijne</option>
@@ -1911,9 +1911,9 @@
 
                 <!-- Podgląd miniatury / odtwarzacza na żywo -->
                 <div id="proposalPreviewBox" style="display: none; background: rgba(0,0,0,0.55); border: 1px solid var(--silver-border); border-radius: 14px; padding: 12px;">
-                    <div style="font-size: 0.75rem; color: #94a3b8; font-weight: 700; text-transform: uppercase; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center;">
+                    <div style="font-size: 0.75rem; color: #A3A3A3; font-weight: 700; text-transform: uppercase; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center;">
                         <span><i class="fa-solid fa-eye" style="color: var(--gold-accent);"></i> Podgląd wykrytego źródła</span>
-                        <span id="proposalPreviewType" style="color: #38bdf8; font-size: 0.72rem; text-transform: none; font-weight: 600;"></span>
+                        <span id="proposalPreviewType" style="color: #C4A35A; font-size: 0.72rem; text-transform: none; font-weight: 600;"></span>
                     </div>
                     <div style="width: 100%; height: 180px; max-height: 180px; border-radius: 10px; overflow: hidden; background: #000; position: relative;">
                         <img loading="lazy" decoding="async" id="proposalThumbImg" src="" alt="Podgląd" style="width: 100%; height: 100%; object-fit: cover; display: none;">
@@ -1922,14 +1922,14 @@
                     </div>
                 </div>
 
-                <div style="background: rgba(245, 158, 11, 0.1); border: 1px solid rgba(245, 158, 11, 0.3); border-radius: 12px; padding: 11px 13px; font-size: 0.82rem; color: #cbd5e1; line-height: 1.5;">
+                <div style="background: rgba(245, 158, 11, 0.1); border: 1px solid rgba(245, 158, 11, 0.3); border-radius: 12px; padding: 11px 13px; font-size: 0.82rem; color: #E5E5E5; line-height: 1.5;">
                     <strong style="color: #fbbf24;"><i class="fa-solid fa-shield-halved"></i> Procedura weryfikacji:</strong>
                     Każdy zgłoszony seans otrzymuje status <em>„Weryfikowany”</em> i jest sprawdzany przez zespół redakcyjny Christian Culture pod kątem zgodności z wartościami ewangelicznymi i jakości technicznej. Po zatwierdzeniu zostaje dopuszczony do oficjalnej emisji.
                 </div>
             </form>
 
             <!-- Sticky Pinned Footer With Submit Button (ALWAYS VISIBLE) -->
-            <div style="padding: 14px 22px; border-top: 1px solid rgba(255,255,255,0.08); background: #0b0e18; display: flex; gap: 12px; z-index: 10; flex-shrink: 0;">
+            <div style="padding: 14px 22px; border-top: 1px solid rgba(255,255,255,0.08); background: #0A0A0A; display: flex; gap: 12px; z-index: 10; flex-shrink: 0;">
                 <button type="button" class="btn-hero-info" onclick="closeAddMovieModal()" style="flex: 1; justify-content: center;">
                     Anuluj
                 </button>
@@ -1954,7 +1954,7 @@
                 <div style="font-size: 0.85rem; color: #f59e0b; font-weight: 700;">
                     <i class="fa-solid fa-clock"></i> Status: W trakcie weryfikacji redakcyjnej
                 </div>
-                <p style="color: #cbd5e1; font-size: 0.9rem; line-height: 1.6;">
+                <p style="color: #E5E5E5; font-size: 0.9rem; line-height: 1.6;">
                     Dziękujemy za przesłanie propozycji filmu! Seans oczekuje obecnie na sprawdzenie pod kątem wartości chrześcijańskich i jakości dźwięku/obrazu przez redakcję <strong>Christian Culture</strong>. Po pozytywnej weryfikacji film zostanie dopuszczony do całodobowej emisji VOD.
                 </p>
                 <div style="display: flex; gap: 10px; margin-top: 6px;">
@@ -1980,7 +1980,7 @@
             <a href="https://patronite.pl/osobowoscplus" target="_blank" rel="noopener noreferrer">Wsparcie Patronite</a>
             <a href="privacy.html">Polityka Prywatności</a>
         </div>
-        <p style="font-size:0.75rem; color:#64748b;">Misja Ewangelizacji Multimedialnej Christian Culture. Wszystkie prawa zastrzeżone.</p>
+        <p style="font-size:0.75rem; color:#737373;">Misja Ewangelizacji Multimedialnej Christian Culture. Wszystkie prawa zastrzeżone.</p>
     </footer>
 
     <!-- ══════════ SCRIPTS ══════════ -->
@@ -2306,7 +2306,7 @@
                     </div>
                     <div class="movie-card-info" style="text-align:center;">
                         <div class="movie-card-title" style="color:#facc15;">Zaproponuj film</div>
-                        <div class="movie-card-meta" style="justify-content:center; color:#94a3b8;">
+                        <div class="movie-card-meta" style="justify-content:center; color:#A3A3A3;">
                             <span>Kliknij, aby zgłosić seans</span>
                         </div>
                         <div class="movie-card-actions" style="margin-top:4px;">
@@ -2364,7 +2364,7 @@
                         <div class="movie-card-title" style="color:#ffd700;">${ad.title}</div>
                         <div class="movie-card-meta">
                             <span style="color:#f43f5e; font-weight:700;">${ad.subtitle}</span>
-                            <span style="color:#cbd5e1;"><i class="fa-solid fa-gift"></i> Patronite</span>
+                            <span style="color:#E5E5E5;"><i class="fa-solid fa-gift"></i> Patronite</span>
                         </div>
                         <div class="movie-card-actions" onclick="event.stopPropagation();">
                             <a href="${ad.targetUrl}" target="_blank" rel="noopener noreferrer" class="btn-card-quickplay" style="background:linear-gradient(135deg, #e11d48, #be123c); color:#ffffff; text-decoration:none; display:inline-flex; align-items:center; justify-content:center; gap:6px;">
@@ -2690,7 +2690,7 @@
             section.classList.add('show');
 
             if (matches.length === 0) {
-                grid.innerHTML = '<div style="grid-column: 1/-1; text-align:center; padding:30px; color:#94a3b8;">Brak wyników dla podanej frazy.</div>';
+                grid.innerHTML = '<div style="grid-column: 1/-1; text-align:center; padding:30px; color:#A3A3A3;">Brak wyników dla podanej frazy.</div>';
             } else {
                 grid.innerHTML = matches.map(m => createMovieCardHtml(m)).join('');
             }

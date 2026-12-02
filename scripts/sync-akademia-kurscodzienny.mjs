@@ -79,8 +79,8 @@ akademiaHtml = akademiaHtml.replace(
 );
 
 // C. Zapewnij prawidłowe statusy kart w akademia.html
-const HL = 'group block p-5 rounded-2xl bg-[#0E121A] border-2 border-brand-gold hover:border-amber-400 hover:bg-[#161B26] transition-all transform hover:-translate-y-1 shadow-xl shadow-black/50 flex flex-col relative ring-1 ring-amber-500/30';
-const NORMAL = 'group block p-5 rounded-2xl bg-[#0E121A] border border-brand-gold/40 hover:border-amber-500 hover:bg-[#161B26] transition-all transform hover:-translate-y-1 shadow-lg shadow-black/40 flex flex-col';
+const HL = 'group block p-5 rounded-2xl bg-[#0E0E0E] border-2 border-brand-gold hover:border-amber-400 hover:bg-[#181818] transition-all transform hover:-translate-y-1 shadow-xl shadow-black/50 flex flex-col relative ring-1 ring-amber-500/30';
+const NORMAL = 'group block p-5 rounded-2xl bg-[#0E0E0E] border border-brand-gold/40 hover:border-amber-500 hover:bg-[#181818] transition-all transform hover:-translate-y-1 shadow-lg shadow-black/40 flex flex-col';
 const TODAY = '<span class="px-2 py-0.5 rounded-full bg-amber-500/25 text-amber-300 text-[10px] font-extrabold border border-amber-500/50 animate-pulse">DZISIEJSZA LEKCJA</span>';
 const AVAIL = '<span class="px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 text-[10px] font-bold border border-emerald-500/40">DOSTĘPNA TERAZ</span>';
 const TOMORROW = '<span class="px-2 py-0.5 rounded-full bg-amber-500/10 text-amber-300 text-[10px] font-bold border border-amber-500/30">ZAPOWIEDŹ NA JUTRO</span>';

@@ -950,7 +950,7 @@
         <g class="map-node map-node-item" data-id="${escapeHtml(id)}" transform="translate(${pos.x}, ${pos.y})">
           <!-- Złoty punkt węzła z łącznikiem -->
           <circle cx="0" cy="0" r="8" fill="rgba(196, 163, 90, 0.18)" />
-          <circle cx="0" cy="0" r="4" fill="${dotColor}" stroke="rgba(8,15,32,0.9)" stroke-width="1.5" />
+          <circle cx="0" cy="0" r="4" fill="${dotColor}" stroke="rgba(10, 10, 10,0.9)" stroke-width="1.5" />
 
           <!-- Przyciemniona pigułka ochronna pod etykietą projektu -->
           <rect 
@@ -993,7 +993,7 @@
         <g class="map-node map-node-branch" data-branch="${escapeHtml(id)}" transform="translate(${pos.x}, ${pos.y})">
           <!-- Rozświetlająca aura -->
           <circle cx="0" cy="0" r="58" fill="rgba(196, 163, 90, 0.10)" />
-          <circle cx="0" cy="0" r="44" fill="#0D162B" stroke="${ringStroke}" stroke-width="${ringWidth}" style="filter: drop-shadow(0 0 16px rgba(196, 163, 90, 0.45));" />
+          <circle cx="0" cy="0" r="44" fill="#0E0E0E" stroke="${ringStroke}" stroke-width="${ringWidth}" style="filter: drop-shadow(0 0 16px rgba(196, 163, 90, 0.45));" />
           
           <!-- Ikona w okręgu -->
           <text x="0" y="8" text-anchor="middle" font-size="22">${escapeHtml(pos.mockIcon || b.icon)}</text>
@@ -1004,7 +1004,7 @@
             <text x="0" y="3" text-anchor="middle" font-family="'Cinzel', serif" font-size="12" font-weight="700" fill="#F8FAFC">
               ${escapeHtml(b.name)}
             </text>
-            <text x="0" y="17" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="8" font-weight="600" fill="#CBD5E1" letter-spacing="0.08em">
+            <text x="0" y="17" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="8" font-weight="600" fill="#E5E5E5" letter-spacing="0.08em">
               ${escapeHtml(pos.sub || b.tagline)}
             </text>
           </g>
@@ -1020,11 +1020,11 @@
           <!-- Aura sztabowa -->
           <circle cx="0" cy="0" r="135" fill="rgba(196, 163, 90, 0.06)" />
           <circle cx="0" cy="0" r="110" fill="rgba(196, 163, 90, 0.14)" stroke="rgba(196, 163, 90, 0.35)" stroke-width="1.5" />
-          <circle cx="0" cy="0" r="88" fill="#080F20" stroke="#C4A35A" stroke-width="3.5" style="filter: drop-shadow(0 0 28px rgba(196,163,90,0.65));" />
+          <circle cx="0" cy="0" r="88" fill="#0A0A0A" stroke="#C4A35A" stroke-width="3.5" style="filter: drop-shadow(0 0 28px rgba(196,163,90,0.65));" />
           
           <!-- Nad centrum: Czarek — Administrator Misji -->
           <g transform="translate(0, -115)">
-            <rect x="-115" y="-14" width="230" height="28" rx="14" fill="rgba(8, 15, 32, 0.95)" stroke="#C4A35A" stroke-width="1.5" style="filter: drop-shadow(0 4px 12px rgba(0,0,0,0.7));" />
+            <rect x="-115" y="-14" width="230" height="28" rx="14" fill="rgba(10, 10, 10, 0.95)" stroke="#C4A35A" stroke-width="1.5" style="filter: drop-shadow(0 4px 12px rgba(0,0,0,0.7));" />
             <text x="0" y="4" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="10" font-weight="700" fill="#E2CC9A">👑 Czarek — Administrator Misji</text>
           </g>
           <line x1="0" y1="-100" x2="0" y2="-88" stroke="#C4A35A" stroke-width="2" stroke-dasharray="3,3" />
@@ -1033,7 +1033,7 @@
           <text x="0" y="-22" text-anchor="middle" font-size="24">✦</text>
           <text x="0" y="2" text-anchor="middle" font-family="'Cinzel', serif" font-size="12" font-weight="700" letter-spacing="1" fill="#C4A35A">@A CENTRUM</text>
           <text x="0" y="18" text-anchor="middle" font-family="'Cinzel', serif" font-size="12" font-weight="700" letter-spacing="1" fill="#FFFFFF">AGENTÓW MISJI</text>
-          <text x="0" y="34" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="8" font-weight="600" fill="#CBD5E1">11 Dywizji • 37 SubAgentów</text>
+          <text x="0" y="34" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="8" font-weight="600" fill="#E5E5E5">11 Dywizji • 37 SubAgentów</text>
           <text x="0" y="48" text-anchor="middle" font-family="'Cinzel', serif" font-size="7" font-weight="700" letter-spacing="1" fill="#10B981">100% ZERO-COST</text>
         </g>
       `;
@@ -1069,12 +1069,12 @@
           </g>
 
           <!-- Centralny ciemnogranatowy dysk -->
-          <circle cx="0" cy="0" r="85" fill="#080F20" stroke="#C4A35A" stroke-width="3.5" style="filter: drop-shadow(0 0 28px rgba(196,163,90,0.65));" />
+          <circle cx="0" cy="0" r="85" fill="#0A0A0A" stroke="#C4A35A" stroke-width="3.5" style="filter: drop-shadow(0 0 28px rgba(196,163,90,0.65));" />
 
           <!-- Idealnie wyśrodkowana inskrypcja bez krzyżyka -->
           <text x="0" y="-28" text-anchor="middle" font-family="'Cinzel', serif" font-size="15" font-weight="700" letter-spacing="1.5" fill="#C4A35A">CHRISTIAN</text>
           <text x="0" y="-8" text-anchor="middle" font-family="'Cinzel', serif" font-size="15" font-weight="700" letter-spacing="1.5" fill="#FFFFFF">CULTURE</text>
-          <text x="0" y="12" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="8.5" font-weight="600" fill="#CBD5E1">PolskieRadio.cc</text>
+          <text x="0" y="12" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="8.5" font-weight="600" fill="#E5E5E5">PolskieRadio.cc</text>
           <text x="0" y="28" text-anchor="middle" font-family="'Cinzel', serif" font-size="7.5" font-weight="700" letter-spacing="1" fill="#E2CC9A" opacity="0.9">WIĘKSZE ŚWIATŁO</text>
           <text x="0" y="40" text-anchor="middle" font-family="'Cinzel', serif" font-size="6.5" font-weight="600" letter-spacing="0.8" fill="#E2CC9A" opacity="0.75">W REALNYM ŚWIECIE</text>
         </g>
@@ -1398,7 +1398,7 @@
       els.drawerDesc.innerHTML = `
         <div style="margin-bottom: 8px;"><strong>Rola:</strong> ${escapeHtml(agent.role)}</div>
         <p style="margin-bottom: 8px;">${escapeHtml(agent.desc)}</p>
-        <div style="font-size: 0.8rem; color: #CBD5E1; margin-top: 6px;">
+        <div style="font-size: 0.8rem; color: #E5E5E5; margin-top: 6px;">
           <div>🔧 <strong>Narzędzie/Model:</strong> ${escapeHtml(agent.toolOrModel || 'AI Model')}</div>
           <div>📡 <strong>Źródło statusu:</strong> ${escapeHtml(agent.source || 'JOMA Shared Memory')}</div>
           <div>💰 <strong>Budżet:</strong> <span style="color: #10B981; font-weight: 700;">${escapeHtml(agent.limits || '100% Zero-Cost')}</span></div>
@@ -1482,7 +1482,7 @@
       els.drawerDesc.innerHTML = `
         <div style="margin-bottom: 8px;"><strong>Zadanie:</strong> ${escapeHtml(foundSub.role)}</div>
         <p style="margin-bottom: 8px;">${escapeHtml(foundSub.desc)}</p>
-        <div style="font-size: 0.8rem; color: #CBD5E1; margin-top: 6px;">
+        <div style="font-size: 0.8rem; color: #E5E5E5; margin-top: 6px;">
           <div>🔧 <strong>Narzędzie:</strong> ${escapeHtml(foundSub.tool || 'Moduł')}</div>
           <div>📡 <strong>Źródło:</strong> ${escapeHtml(foundSub.source || 'JOMA')}</div>
           <div>📌 <strong>Etap wdrożenia:</strong> <span style="color: #C4A35A; font-weight: 700;">${foundSub.stage === 'deployed' ? 'Wdrożony' : 'Planowany'}</span></div>
