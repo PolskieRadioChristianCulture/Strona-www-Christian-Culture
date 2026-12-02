@@ -421,3 +421,41 @@ footer{border-top:1px solid var(--line);background:var(--bg2)}
   .emblem-sheen{animation:sheen 8s cubic-bezier(.45,.05,.25,1) 1.2s infinite!important}
 }
 @keyframes emblemFade{from{opacity:0}}
+
+/* ===== Licznik LIVE zbiórki i pakiet „Podaj dalej” (QR) ===== */
+.live-fundraise{display:grid;gap:12px;padding:18px 20px;border-radius:16px;background:rgba(16,38,63,.035);border:1px solid var(--line)}
+.fund-head{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--gold-deep)}
+.fund-head-label{display:inline-flex;align-items:center;gap:8px}
+.fund-pct{font-variant-numeric:tabular-nums;padding:3px 10px;border-radius:999px;background:rgba(189,145,61,.16);color:var(--gold-deep)}
+.fund-nums{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;font-size:.98rem;color:var(--muted)}
+.fund-nums strong{font-family:var(--serif);font-size:clamp(1.75rem,3vw,2.2rem);line-height:1.05;color:var(--ink);font-variant-numeric:tabular-nums}
+.fund-bar{height:11px;border-radius:999px;background:rgba(16,38,63,.09);overflow:hidden}
+.fund-bar-fill{display:block;height:100%;min-width:6px;border-radius:inherit;background:linear-gradient(90deg,#FF7A00,var(--gold2));transition:width 1s var(--ease)}
+.fund-stats{display:flex;flex-wrap:wrap;gap:10px 18px;font-size:.88rem;color:var(--muted)}
+.fund-stats b{color:var(--ink);font-variant-numeric:tabular-nums}
+
+.share-kit{margin-top:clamp(32px,5vw,54px);display:grid;grid-template-columns:minmax(220px,320px) 1fr;gap:clamp(22px,4vw,42px);align-items:center}
+.share-kit-media{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 40px -24px rgba(16,38,63,.35);background:#fff}
+.share-kit-media img{display:block;width:100%;height:auto}
+.share-kit-body h3{font-family:var(--serif);font-size:clamp(1.5rem,2.6vw,2rem);font-weight:600;margin-bottom:10px}
+.share-kit-body p{color:var(--ink2);max-width:56ch}
+.share-kit-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.share-kit-actions .btn{min-height:44px}
+.orange-cta{background:#FF7A00;color:#fff;border-color:#FF7A00;box-shadow:0 12px 26px -12px rgba(255,122,0,.6)}
+.orange-cta:hover,.orange-cta:focus-visible{background:#FF8C33;border-color:#FF8C33;box-shadow:0 16px 32px -12px rgba(255,122,0,.72)}
+.orange-cta:active{background:#E66A00;border-color:#E66A00}
+.orange-cta span{color:#fff}
+.copy-status{min-height:1.4em;margin:12px 0 0;font-size:.9rem;color:var(--gold-deep);font-weight:650}
+
+[data-theme="dark"] .live-fundraise{background:rgba(255,255,255,.04);border-color:var(--line)}
+[data-theme="dark"] .fund-pct{background:rgba(214,168,78,.18);color:var(--gold2)}
+[data-theme="dark"] .fund-bar{background:rgba(255,255,255,.1)}
+[data-theme="dark"] .share-kit-media{background:#0b1728}
+
+@media(max-width:780px){
+  .share-kit{grid-template-columns:1fr}
+  .share-kit-media{max-width:340px;margin-inline:auto}
+}
+@media(max-width:600px){
+  .share-kit-actions .btn{width:100%}
+}

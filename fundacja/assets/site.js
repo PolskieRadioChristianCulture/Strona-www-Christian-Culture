@@ -197,4 +197,100 @@
       tx = Math.max(-1, Math.min(1, e.gamma / 35)); ty = Math.max(-1, Math.min(1, (e.beta - 45) / 35)); kick();
     }, { passive: true });
   }
+
+  /* ---------- licznik LIVE zbiórki Patronite + kopiowanie wpisu ---------- */
+  const WORKER_URL = 'https://cc-fundacja-zbiorka.nazirczarkes.workers.dev/api/zbiorka';
+  const FALLBACK_URL = '/fundacja/data/zbiorka.json';
+
+  function applyFundraiseData(data, isLive) {
+    if (!data || typeof data.raisedPln !== 'number' || typeof data.goalPln !== 'number') return;
+    const raisedEl = $('#fund-raised');
+    const goalEl = $('#fund-goal');
+    const pctEl = $('#fund-pct');
+    const fillEl = $('#fund-bar-fill');
+    const barEl = $('#fund-bar');
+    const donationsEl = $('#fund-donations');
+    const daysEl = $('#fund-days');
+    const remEl = $('#fund-remaining');
+    const metaEl = $('#fund-meta');
+
+    const pctRaw = data.goalPln > 0 ? Math.min(100, (data.raisedPln / data.goalPln) * 100) : 0;
+    const pctDisplay = typeof data.percentDisplay === 'number' ? data.percentDisplay : Math.round(pctRaw);
+    const barWidth = data.raisedPln > 0 ? Math.max(2, Math.round(pctRaw * 10) / 10) : 0;
+
+    if (raisedEl) raisedEl.textContent = fmt(data.raisedPln);
+    if (goalEl) goalEl.textContent = fmt(data.goalPln);
+    if (pctEl) pctEl.textContent = pctDisplay + '%';
+    if (fillEl) fillEl.style.width = barWidth + '%';
+    if (barEl) {
+      barEl.setAttribute('aria-valuemax', String(data.goalPln));
+      barEl.setAttribute('aria-valuenow', String(data.raisedPln));
+    }
+    if (donationsEl && data.donationsCount != null) donationsEl.textContent = String(data.donationsCount);
+    if (daysEl && data.daysLeftText) daysEl.textContent = String(data.daysLeftText);
+    if (remEl) {
+      const rem = typeof data.remainingPln === 'number' ? data.remainingPln : Math.max(0, data.goalPln - data.raisedPln);
+      remEl.textContent = fmt(rem);
+    }
+    if (metaEl) {
+      const ts = data.fetchedAt || data.verifiedAt;
+      if (isLive && ts) {
+        const d = new Date(ts);
+        const hm = Number.isNaN(d.getTime()) ? '' : d.toLocaleTimeString('pl-PL', { hour: '2-digit', minute: '2-digit' });
+        metaEl.textContent = 'Stan LIVE z Patronite (odświeżono' + (hm ? ' o ' + hm : '') + '). Wszystkie wpłaty są jawne na stronie zbiórki.';
+      } else {
+        metaEl.textContent = 'Ostatni zweryfikowany stan z Patronite. Aktualne wpłaty zobaczysz też bezpośrednio na stronie zbiórki.';
+      }
+    }
+  }
+
+  async function loadLiveFundraise() {
+    if (!$('#fund-raised')) return;
+    try {
+      const res = await fetch(WORKER_URL, { cache: 'default' });
+      if (res.ok) {
+        const data = await res.json();
+        if (data && data.ok) {
+          applyFundraiseData(data, true);
+          return;
+        }
+      }
+    } catch (e) {}
+    try {
+      const res = await fetch(FALLBACK_URL, { cache: 'no-cache' });
+      if (res.ok) {
+        const data = await res.json();
+        applyFundraiseData(data, false);
+      }
+    } catch (e) {}
+  }
+  loadLiveFundraise();
+
+  const copyPostBtn = $('#copy-fundacja-post');
+  if (copyPostBtn) {
+    copyPostBtn.addEventListener('click', async () => {
+      const status = $('#copy-fundacja-status');
+      const raisedText = ($('#fund-raised') || {}).textContent || '90 zł';
+      const postText = [
+        'Pomóżmy razem założyć Fundację Christian Culture.',
+        '',
+        'Chcemy, by Biblia Audio, Scrolluj Biblię, radio 24/7 i bezpłatne treści biblijne miały trwałe zaplecze na kolejne lata. Na rejestrację fundacji potrzeba 2 550 zł (obecnie zebrano: ' + raisedText + ').',
+        '',
+        'Każda cegiełka i podanie dalej ma znaczenie:',
+        'Strona fundacji i projekt statutu: https://polskieradio.cc/fundacja/',
+        'Zbiórka na Patronite (0% prowizji): https://patronite.pl/z/fundacja-christian-culture'
+      ].join('\n');
+      try {
+        if (navigator.clipboard) {
+          await navigator.clipboard.writeText(postText);
+          if (status) status.textContent = 'Gotowy wpis skopiowany — możesz wkleić na WhatsApp lub Facebooka.';
+          ga('share', { method: 'copy_fundacja_post', content_url: 'https://polskieradio.cc/fundacja/' });
+        } else if (status) {
+          status.textContent = 'Skopiuj ręcznie link: https://polskieradio.cc/fundacja/';
+        }
+      } catch (e) {
+        if (status) status.textContent = 'Nie udało się skopiować automatycznie. Link: https://polskieradio.cc/fundacja/';
+      }
+    });
+  }
 })();
