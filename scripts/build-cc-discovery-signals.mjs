@@ -442,7 +442,7 @@ export async function buildAllDiscoverySignals() {
     for (const f of dayFiles) {
       const dNum = parseInt(f.match(/\d+/)[0], 10);
       const dPad = String(dNum).padStart(2, '0');
-      const dayDate = dNum <= 31 ? `2026-10-${String(dNum).padStart(2, '0')}` : `2026-11-${String(dNum - 31).padStart(2, '0')}`;
+      const dayDate = new Date(Date.UTC(2026, 9, dNum)).toISOString().slice(0, 10);
       akademiaEntries.push({
         loc: `${PRIMARY_ORIGIN}/akademia/kurscodzienny/dzien-${dPad}`,
         lastmod: dayDate,

@@ -1,14 +1,14 @@
 {
   "standardVersion": "CCN Global SEO & AI Search 2026 v1.0",
-  "generatedAt": "2026-12-01T17:40:40.294Z",
+  "generatedAt": "2026-12-01T23:16:55.201Z",
   "zeroFakeDataPolicy": true,
   "counts": {
-    "totalValidatedUrls": 112,
-    "validUrls": 112,
+    "totalValidatedUrls": 115,
+    "validUrls": 115,
     "invalidUrls": 0,
-    "newsArticlesCount": 106,
-    "googleNews48hCount": 60,
-    "akademiaUrlsCount": 93,
+    "newsArticlesCount": 109,
+    "googleNews48hCount": 63,
+    "akademiaUrlsCount": 94,
     "bibliaUrlsCount": 7,
     "muzykaUrlsCount": 9,
     "videoUrlsCount": 12,
@@ -31,31 +31,31 @@
     {
       "path": "/feed.xml",
       "exists": true,
-      "sizeBytes": 24272,
+      "sizeBytes": 24948,
       "status": "OK"
     },
     {
       "path": "/news/feed.xml",
       "exists": true,
-      "sizeBytes": 33018,
+      "sizeBytes": 34093,
       "status": "OK"
     },
     {
       "path": "/sitemaps/news.xml",
       "exists": true,
-      "sizeBytes": 49809,
+      "sizeBytes": 51316,
       "status": "OK"
     },
     {
       "path": "/sitemaps/news-google.xml",
       "exists": true,
-      "sizeBytes": 47792,
+      "sizeBytes": 50109,
       "status": "OK"
     },
     {
       "path": "/sitemaps/akademia.xml",
       "exists": true,
-      "sizeBytes": 17593,
+      "sizeBytes": 17782,
       "status": "OK"
     },
     {
@@ -92,9 +92,9 @@
   "indexNow": {
     "keyConfigured": true,
     "keyNote": "Skonfigurowany (cc77...8e)",
-    "totalQueued": 66,
+    "totalQueued": 69,
     "pendingCount": 0,
-    "submittedCount": 66,
+    "submittedCount": 69,
     "failedCount": 0,
     "recentItems": [
       {
@@ -291,7 +291,7 @@
         "url": "https://polskieradio.cc/edukacja/tragedia-szkola-wyszkow-przemoc-biblia",
         "section": "edukacja",
         "publishedAt": "2026-10-17T08:15:00Z",
-        "queuedAt": "2026-12-01T17:40:40.265Z",
+        "queuedAt": "2026-12-01T23:16:54.459Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -310,7 +310,7 @@
         "url": "https://polskieradio.cc/rodzina/tragedia-szkola-wyszkow-przemoc-biblia",
         "section": "rodzina",
         "publishedAt": "2026-10-17T08:15:00Z",
-        "queuedAt": "2026-12-01T17:40:40.265Z",
+        "queuedAt": "2026-12-01T23:16:54.459Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -329,7 +329,7 @@
         "url": "https://polskieradio.cc/misje/wojna-ukraina-jezus-pokoj-znaki-czasow",
         "section": "misje",
         "publishedAt": "2026-10-17T08:00:00Z",
-        "queuedAt": "2026-12-01T17:40:40.265Z",
+        "queuedAt": "2026-12-01T23:16:54.459Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -348,7 +348,7 @@
         "url": "https://polskieradio.cc/spoleczenstwo/wojna-ukraina-jezus-pokoj-znaki-czasow",
         "section": "spoleczenstwo",
         "publishedAt": "2026-10-17T08:00:00Z",
-        "queuedAt": "2026-12-01T17:40:40.265Z",
+        "queuedAt": "2026-12-01T23:16:54.459Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -367,7 +367,7 @@
         "url": "https://polskieradio.cc/akademia/dzien-17",
         "section": "akademia",
         "publishedAt": "2026-10-17T04:00:00Z",
-        "queuedAt": "2026-12-01T17:40:40.265Z",
+        "queuedAt": "2026-12-01T23:16:54.459Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -382,7 +382,11 @@
         },
         "status": "SUBMITTED"
       }
-    ]
+    ],
+    "keyMasked": "cc777b...c28e",
+    "totalIndexedUrls": 525,
+    "lastSubmittedCount": 525,
+    "lastSubmittedAt": "2026-12-01T23:16:56.928Z"
   },
   "externalWebmasterTools": {
     "googleSearchConsole": {
@@ -399,6 +403,14 @@
   "alerts": [],
   "sampleValidatedPages": [
     {
+      "file": "news/grudniowy-rachunek-sumienia-komu-jestem-winien-przeprosiny.html",
+      "canonicalUrl": "https://polskieradio.cc/news/grudniowy-rachunek-sumienia-komu-jestem-winien-przeprosiny",
+      "section": "news",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
       "file": "news/sprawozdanie-misyjne-listopad-2026.html",
       "canonicalUrl": "https://polskieradio.cc/news/sprawozdanie-misyjne-listopad-2026",
       "section": "news",
@@ -409,6 +421,22 @@
     {
       "file": "news/adwent-bez-religijnych-zludzen-na-kogo-naprawde-czekasz.html",
       "canonicalUrl": "https://polskieradio.cc/news/adwent-bez-religijnych-zludzen-na-kogo-naprawde-czekasz",
+      "section": "news",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "news/czy-mozna-powiedziec-nie-rodzinnym-oczekiwaniom-bez-grzechu.html",
+      "canonicalUrl": "https://polskieradio.cc/news/czy-mozna-powiedziec-nie-rodzinnym-oczekiwaniom-bez-grzechu",
+      "section": "news",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "news/kto-wspiera-glowe-rodziny-gdy-nie-ma-juz-sily-o-milczacym-ciezarze-odpowiedzialnosci.html",
+      "canonicalUrl": "https://polskieradio.cc/news/kto-wspiera-glowe-rodziny-gdy-nie-ma-juz-sily-o-milczacym-ciezarze-odpowiedzialnosci",
       "section": "news",
       "valid": true,
       "errors": [],
@@ -573,30 +601,7 @@
       "valid": true,
       "errors": [],
       "warnings": []
-    },
-    {
-      "file": "news/krakow-strzelanina-7-listopada-2026-chrzescijanski-komentarz.html",
-      "canonicalUrl": "https://polskieradio.cc/news",
-      "section": "news",
-      "valid": true,
-      "errors": [],
-      "warnings": []
-    },
-    {
-      "file": "news/telefon-milczy-od-tygodni-jak-zauwazyc-samotnego-sasiada.html",
-      "canonicalUrl": "https://polskieradio.cc/news",
-      "section": "news",
-      "valid": true,
-      "errors": [],
-      "warnings": []
-    },
-    {
-      "file": "news/czy-patriotyzm-zobowiazuje-do-szacunku-wobec-przeciwnika.html",
-      "canonicalUrl": "https://polskieradio.cc/news",
-      "section": "news",
-      "valid": true,
-      "errors": [],
-      "warnings": []
     }
-  ]
+  ],
+  "lastInstantIndexingAt": "2026-12-01T23:16:56.928Z"
 }

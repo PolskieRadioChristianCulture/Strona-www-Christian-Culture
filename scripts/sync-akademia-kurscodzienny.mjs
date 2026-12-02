@@ -39,8 +39,9 @@ const monthNamesTitle = {
   12: 'Grudnia'
 };
 
-const monthNum = currentDay <= 31 ? 10 : 11;
-const dayOfMonth = currentDay <= 31 ? currentDay : currentDay - 31;
+const cycleDate = new Date(Date.UTC(2026, 9, currentDay));
+const monthNum = cycleDate.getUTCMonth() + 1;
+const dayOfMonth = cycleDate.getUTCDate();
 const monthCaps = monthNamesCaps[monthNum];
 const monthTitle = monthNamesTitle[monthNum];
 const year = '2026';

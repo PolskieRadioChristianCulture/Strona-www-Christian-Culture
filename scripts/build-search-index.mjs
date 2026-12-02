@@ -506,6 +506,30 @@ const CORE_PROJECTS = [
     featured: true
   },
   {
+    title: "Scrolluj Biblię — Czytaj i słuchaj jednocześnie (Biblia UBG)",
+    category: "Biblia i formacja",
+    url: "https://polskieradio.cc/sba",
+    description: "Mobilny czytnik losowych wersetów Uwspółcześnionej Biblii Gdańskiej (UBG) z odtwarzaczem Biblii Audio, trzema stacjami radiowymi 24/7, kontekstem rozdziału i opcją Głębokie studiowanie.",
+    tags: ["scrolluj biblię", "sba", "biblia ubg", "losowy werset", "biblia audio", "czytnik biblii"],
+    featured: true
+  },
+  {
+    title: "Głębokie studium — Warsztat odkrywania Biblii UBG (Scrolluj Biblię)",
+    category: "Biblia i formacja",
+    url: "https://polskieradio.cc/sba/studium/",
+    description: "8-etapowy warsztat głębokiego studiowania Pisma Świętego (UBG) z ekranem modlitwy, Wielką Szóstką i Dwunastką obserwacji, 7 kręgami kontekstu, zasadami egzegezy Sola Scriptura, Studiem Kreatywnym (13 szablonów) oraz interaktywną Mapą myśli (SVG/PNG).",
+    tags: ["głębokie studium", "głębokie studiowanie", "studium biblii", "hermeneutyka", "egzegeza", "mapa myśli", "scrolluj biblię", "sba", "ubg", "obserwacja tekstu"],
+    featured: true
+  },
+  {
+    title: "Fundacja Christian Culture",
+    category: "Narzędzia i misja",
+    url: "https://polskieradio.cc/fundacja/",
+    description: "Inicjatywa utworzenia Fundacji Christian Culture: misja, projekty, zbiórka założycielska i projekt statutu.",
+    tags: ["fundacja", "fundacja christian culture", "fundacja cc", "statut", "statut fundacji", "zbiórka założycielska", "wsparcie misji", "transparentność"],
+    featured: true
+  },
+  {
     title: "Kurs Codzienny: Z Biblią za Pan Brat",
     category: "Biblia i formacja",
     url: "https://polskieradio.cc/kursy/kurscodzienny/",
