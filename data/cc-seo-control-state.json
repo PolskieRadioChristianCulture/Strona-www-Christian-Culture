@@ -1,14 +1,14 @@
 {
   "standardVersion": "CCN Global SEO & AI Search 2026 v1.0",
-  "generatedAt": "2026-12-02T05:29:59.668Z",
+  "generatedAt": "2026-12-02T23:04:38.739Z",
   "zeroFakeDataPolicy": true,
   "counts": {
-    "totalValidatedUrls": 115,
-    "validUrls": 115,
+    "totalValidatedUrls": 116,
+    "validUrls": 116,
     "invalidUrls": 0,
-    "newsArticlesCount": 109,
-    "googleNews48hCount": 63,
-    "akademiaUrlsCount": 94,
+    "newsArticlesCount": 110,
+    "googleNews48hCount": 64,
+    "akademiaUrlsCount": 95,
     "bibliaUrlsCount": 7,
     "muzykaUrlsCount": 9,
     "videoUrlsCount": 12,
@@ -31,31 +31,31 @@
     {
       "path": "/feed.xml",
       "exists": true,
-      "sizeBytes": 24948,
+      "sizeBytes": 25562,
       "status": "OK"
     },
     {
       "path": "/news/feed.xml",
       "exists": true,
-      "sizeBytes": 34093,
+      "sizeBytes": 34403,
       "status": "OK"
     },
     {
       "path": "/sitemaps/news.xml",
       "exists": true,
-      "sizeBytes": 51316,
+      "sizeBytes": 51835,
       "status": "OK"
     },
     {
       "path": "/sitemaps/news-google.xml",
       "exists": true,
-      "sizeBytes": 50109,
+      "sizeBytes": 50902,
       "status": "OK"
     },
     {
       "path": "/sitemaps/akademia.xml",
       "exists": true,
-      "sizeBytes": 17782,
+      "sizeBytes": 17971,
       "status": "OK"
     },
     {
@@ -92,9 +92,9 @@
   "indexNow": {
     "keyConfigured": true,
     "keyNote": "Skonfigurowany (cc77...8e)",
-    "totalQueued": 69,
+    "totalQueued": 70,
     "pendingCount": 0,
-    "submittedCount": 69,
+    "submittedCount": 70,
     "failedCount": 0,
     "recentItems": [
       {
@@ -291,7 +291,7 @@
         "url": "https://polskieradio.cc/edukacja/tragedia-szkola-wyszkow-przemoc-biblia",
         "section": "edukacja",
         "publishedAt": "2026-10-17T08:15:00Z",
-        "queuedAt": "2026-12-02T05:29:59.650Z",
+        "queuedAt": "2026-12-02T23:04:38.172Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -310,7 +310,7 @@
         "url": "https://polskieradio.cc/rodzina/tragedia-szkola-wyszkow-przemoc-biblia",
         "section": "rodzina",
         "publishedAt": "2026-10-17T08:15:00Z",
-        "queuedAt": "2026-12-02T05:29:59.650Z",
+        "queuedAt": "2026-12-02T23:04:38.172Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -329,7 +329,7 @@
         "url": "https://polskieradio.cc/misje/wojna-ukraina-jezus-pokoj-znaki-czasow",
         "section": "misje",
         "publishedAt": "2026-10-17T08:00:00Z",
-        "queuedAt": "2026-12-02T05:29:59.650Z",
+        "queuedAt": "2026-12-02T23:04:38.172Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -348,7 +348,7 @@
         "url": "https://polskieradio.cc/spoleczenstwo/wojna-ukraina-jezus-pokoj-znaki-czasow",
         "section": "spoleczenstwo",
         "publishedAt": "2026-10-17T08:00:00Z",
-        "queuedAt": "2026-12-02T05:29:59.650Z",
+        "queuedAt": "2026-12-02T23:04:38.172Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -367,7 +367,7 @@
         "url": "https://polskieradio.cc/akademia/dzien-17",
         "section": "akademia",
         "publishedAt": "2026-10-17T04:00:00Z",
-        "queuedAt": "2026-12-02T05:29:59.650Z",
+        "queuedAt": "2026-12-02T23:04:38.173Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -384,9 +384,9 @@
       }
     ],
     "keyMasked": "cc777b...c28e",
-    "totalIndexedUrls": 525,
-    "lastSubmittedCount": 525,
-    "lastSubmittedAt": "2026-12-02T05:30:02.187Z"
+    "totalIndexedUrls": 527,
+    "lastSubmittedCount": 527,
+    "lastSubmittedAt": "2026-12-02T23:04:40.312Z"
   },
   "externalWebmasterTools": {
     "googleSearchConsole": {
@@ -402,6 +402,14 @@
   },
   "alerts": [],
   "sampleValidatedPages": [
+    {
+      "file": "news/dlaczego-zal-i-wdziecznosc-moga-wspolistniec-przy-swiatecznym-stole.html",
+      "canonicalUrl": "https://polskieradio.cc/news/dlaczego-zal-i-wdziecznosc-moga-wspolistniec-przy-swiatecznym-stole",
+      "section": "news",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
     {
       "file": "news/grudniowy-rachunek-sumienia-komu-jestem-winien-przeprosiny.html",
       "canonicalUrl": "https://polskieradio.cc/news/grudniowy-rachunek-sumienia-komu-jestem-winien-przeprosiny",
@@ -593,15 +601,7 @@
       "valid": true,
       "errors": [],
       "warnings": []
-    },
-    {
-      "file": "news/czy-w-kosciele-wolno-mowic-o-wlasnym-kryzysie.html",
-      "canonicalUrl": "https://polskieradio.cc/news",
-      "section": "news",
-      "valid": true,
-      "errors": [],
-      "warnings": []
     }
   ],
-  "lastInstantIndexingAt": "2026-12-02T05:30:02.187Z"
+  "lastInstantIndexingAt": "2026-12-02T23:04:40.312Z"
 }
