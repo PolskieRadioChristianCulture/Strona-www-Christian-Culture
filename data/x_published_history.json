@@ -2,6 +2,353 @@
   "version": "1.0",
   "published": [
     {
+      "slug": "vod",
+      "title": "Kino Chrześcijańskie VOD — Dobre Kino 24/7 i bezpłatne filmy z polskim lektorem",
+      "url": "https://polskieradio.cc/vod",
+      "type": "vod",
+      "topicId": null,
+      "image": "vod-christian-culture-01-smarttv.jpg",
+      "publishedAt": "2026-12-02T05:29:40.381Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "sprawozdanie-misyjne-listopad-2026",
+      "title": "Sprawozdanie misyjne Christian Culture za listopad 2026: 37 krajów świata, 3 144 aktywnych użytkowników i nieprzerwana misja Słowa",
+      "url": "https://polskieradio.cc/news/sprawozdanie-misyjne-listopad-2026",
+      "type": "news",
+      "topicId": null,
+      "image": "art-sprawozdanie-misyjne-listopad-2026.jpg",
+      "publishedAt": "2026-12-01T23:35:29.669Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "dzien-32",
+      "title": "Z Biblią za Pan Brat — Dzień 32 (Lekcja 32): W nieskrępowanym rozroście: Nowy król, uciskanie i Boże ocalenie (Wj 1:1–22)",
+      "url": "https://polskieradio.cc/akademia/kurscodzienny/dzien-32",
+      "type": "course",
+      "topicId": null,
+      "image": "kc_day_32_nowy_krol_ucisk_ocalenie.jpg",
+      "publishedAt": "2026-12-01T23:05:52.162Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "ZewOrionaTV24",
+      "title": "Zew Oriona TV24 — Telewizja Chrześcijańska na Żywo 24/7",
+      "url": "https://polskieradio.cc/ZewOrionaTV24/",
+      "type": "music",
+      "topicId": null,
+      "image": "zew-oriona-og.jpg",
+      "publishedAt": "2026-12-01T21:31:21.716Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "Wioletta",
+      "title": "Wioletta Rogowska — Wizytówka autorska & Powieść online",
+      "url": "https://polskieradio.cc/Wioletta",
+      "type": "module",
+      "topicId": null,
+      "image": "cezary-wioletta-radiocc.jpg",
+      "publishedAt": "2026-12-01T21:01:17.902Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "starting-a-business",
+      "title": "CC Help: Starting a business responsibly",
+      "url": "https://polskieradio.cc/en/starting-a-business",
+      "type": "help",
+      "topicId": "wlasna-firma",
+      "image": "topic-starting-a-business-10c56a02.jpg",
+      "publishedAt": "2026-12-01T20:31:18.516Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "werset-dnia?day=361",
+      "title": "Werset Dnia: „Mówi Ten, który to poświadcza: Zaiste, przyjdę niebawem. Amen! Tak, przyjdź, Panie Jezu” (Objawienie Jana 22:20, UBG)",
+      "url": "https://polskieradio.cc/werset-dnia?day=361",
+      "type": "verse",
+      "topicId": null,
+      "image": "werset-day-361-objawienie-jana-22-20.jpg",
+      "publishedAt": "2026-12-01T20:01:15.601Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "moja-ksiazka",
+      "title": "Moja Książka – Biblia Kultura Chrześcijańska | PolskieRadio.cc",
+      "url": "https://polskieradio.cc/moja-ksiazka",
+      "type": "book",
+      "topicId": null,
+      "image": "ogloszenia-biblia-gdanska.jpg",
+      "publishedAt": "2026-12-01T19:31:27.865Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "grudniowy-rachunek-sumienia-komu-jestem-winien-przeprosiny",
+      "title": "Grudniowy rachunek sumienia: komu jestem winien przeprosiny?",
+      "url": "https://polskieradio.cc/news/grudniowy-rachunek-sumienia-komu-jestem-winien-przeprosiny",
+      "type": "news",
+      "topicId": null,
+      "image": "art-grudniowy-rachunek-sumienia-komu-jestem-winien-przeprosiny.jpg",
+      "publishedAt": "2026-12-01T19:01:28.581Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "wizytowki",
+      "title": "Katalog Wizytówek Christian Culture — Ludzie, Służby i Projekty (/wizytowki)",
+      "url": "https://polskieradio.cc/wizytowki",
+      "type": "profile",
+      "topicId": null,
+      "image": "topic-wizytowki-580ee6cf.jpg",
+      "publishedAt": "2026-12-01T18:31:33.444Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "kursy",
+      "title": "LUMINA Bible Academy — 28 Kroków. Jedna Biblia. Droga z Jezusem",
+      "url": "https://polskieradio.cc/kursy",
+      "type": "course",
+      "topicId": null,
+      "image": "z_biblia_za_pan_brat_hero.jpg",
+      "publishedAt": "2026-12-01T18:03:59.571Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "biblia-spiewana",
+      "title": "Kanał Transmisyjny: Biblia Śpiewana Live — Słowo Boże ubrane w natchnioną muzykę",
+      "url": "https://polskieradio.cc/biblia-spiewana",
+      "type": "music",
+      "topicId": null,
+      "image": "Logo_Biblia_Spiewana.jpg",
+      "publishedAt": "2026-12-01T17:31:21.095Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "kod",
+      "title": "Książka: Kod Źródłowy Duszy — Cezary Rogowski",
+      "url": "https://polskieradio.cc/kod",
+      "type": "module",
+      "topicId": null,
+      "image": "cezary-wioletta-radiocc.jpg",
+      "publishedAt": "2026-12-01T17:01:15.280Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "prawnik",
+      "title": "CC Pomoc: Prawnik – poznaj swoje prawa",
+      "url": "https://polskieradio.cc/prawnik",
+      "type": "help",
+      "topicId": "prawnik",
+      "image": "topic-prawnik-c85a6564.jpg",
+      "publishedAt": "2026-12-01T16:31:17.759Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "werset-dnia?day=360",
+      "title": "Werset Dnia: „A Duch i oblubienica mówią: Przyjdź! Kto pragnie, niech przyjdzie, a kto chce, niech darmo weźmie wodę życia” (Objawienie Jana 22:17, UBG)",
+      "url": "https://polskieradio.cc/werset-dnia?day=360",
+      "type": "verse",
+      "topicId": null,
+      "image": "werset-day-360-objawienie-jana-22-17.jpg",
+      "publishedAt": "2026-12-01T16:01:20.821Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "ksiazki-autora",
+      "title": "Półka z Książkami: Cezary Rogowski — Oficjalna Biblioteka Autorska",
+      "url": "https://polskieradio.cc/ksiazki-autora",
+      "type": "book",
+      "topicId": null,
+      "image": "ksiazki-autora-og.jpg",
+      "publishedAt": "2026-12-01T15:31:10.659Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "vod",
+      "title": "Kino Chrześcijańskie VOD — Dobre Kino 24/7 i bezpłatne filmy z polskim lektorem",
+      "url": "https://polskieradio.cc/vod",
+      "type": "vod",
+      "topicId": null,
+      "image": "vod-christian-culture-03-dobre-kino-24-7.jpg",
+      "publishedAt": "2026-12-01T15:01:16.002Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "czy-zyczliwosc-bez-granic-moze-nas-wyczerpac-biblia-o-madrym-pomaganiu",
+      "title": "Czy życzliwość bez granic może nas wyczerpać? Biblia o mądrym pomaganiu",
+      "url": "https://polskieradio.cc/news/czy-zyczliwosc-bez-granic-moze-nas-wyczerpac-biblia-o-madrym-pomaganiu",
+      "type": "news",
+      "topicId": null,
+      "image": "art-czy-zyczliwosc-bez-granic-moze-nas-wyczerpac.jpg",
+      "publishedAt": "2026-12-01T14:31:15.571Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "40DM",
+      "title": "40 Dni Modlitwy i Biblijny Czas Modlitwy — Zjednoczeni w Modlitwie (/40DM & /modlitwa)",
+      "url": "https://polskieradio.cc/40DM/",
+      "type": "profile",
+      "topicId": null,
+      "image": "topic-40dm-8c519078.jpg",
+      "publishedAt": "2026-12-01T14:01:25.184Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "dzien-33",
+      "title": "Z Biblią za Pan Brat — Dzień 33 (Lekcja 33): Narodziny Mojżesza, Sitowie Nilu i Czterdzieści Lat w Madianie (Wj 2:1–25)",
+      "url": "https://polskieradio.cc/akademia/kurscodzienny/dzien-33",
+      "type": "course",
+      "topicId": null,
+      "image": "kc_day_33_ocalenie_mojzesza_nil_madian.jpg",
+      "publishedAt": "2026-12-01T13:31:19.519Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "ulubione",
+      "title": "Twoje ulubione",
+      "url": "https://polskieradio.cc/music/ulubione",
+      "type": "music",
+      "topicId": null,
+      "image": "art-chan-muzyka.jpg",
+      "publishedAt": "2026-12-01T13:01:31.006Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "swiadectwa",
+      "title": "Świadectwa Wiary Live",
+      "url": "https://polskieradio.cc/swiadectwa",
+      "type": "module",
+      "topicId": null,
+      "image": "topic-swiadectwa-2b0debb2.jpg",
+      "publishedAt": "2026-12-01T12:31:12.010Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "specjalisci",
+      "title": "CC Pomoc: Specjaliści Christian Culture – centrum pomocy",
+      "url": "https://polskieradio.cc/specjalisci",
+      "type": "help",
+      "topicId": "specjalisci",
+      "image": "topic-specjalisci-eb52e667.jpg",
+      "publishedAt": "2026-12-01T12:01:23.247Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "werset-dnia?day=359",
+      "title": "Werset Dnia: „Dla was, którzy boicie się mego imienia, wzejdzie Słońce sprawiedliwości z uzdrowieniem w swych skrzydłach” (Księga Malachiasza 4:2, UBG)",
+      "url": "https://polskieradio.cc/werset-dnia?day=359",
+      "type": "verse",
+      "topicId": null,
+      "image": "werset-day-359-ksiega-malachiasza-4-2.jpg",
+      "publishedAt": "2026-12-01T11:31:17.299Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "pokonac-goliata",
+      "title": "Książka: Pokonać Goliata — Cezary Rogowski. Twoja walka, Boże zwycięstwo",
+      "url": "https://polskieradio.cc/pokonac-goliata",
+      "type": "book",
+      "topicId": null,
+      "image": "art-pokonac-goliata.jpg",
+      "publishedAt": "2026-12-01T11:01:17.624Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "adwent-bez-religijnych-zludzen-na-kogo-naprawde-czekasz",
+      "title": "Adwent bez religijnych złudzeń. Na kogo naprawdę czekasz?",
+      "url": "https://polskieradio.cc/news/adwent-bez-religijnych-zludzen-na-kogo-naprawde-czekasz",
+      "type": "news",
+      "topicId": null,
+      "image": "art-adwent-bez-religijnych-zludzen-na-kogo-naprawde-czekasz.jpg",
+      "publishedAt": "2026-12-01T10:31:11.336Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "dzien-34",
+      "title": "Z Biblią za Pan Brat — Dzień 34 (Lekcja 34): Płonący Krzak: Święte Imię Boga i Boże zstąpienie na ratunek (Wj 3:1–22)",
+      "url": "https://polskieradio.cc/akademia/kurscodzienny/dzien-34",
+      "type": "course",
+      "topicId": null,
+      "image": "kc_day_34_plonacy_krzak_horeb.jpg",
+      "publishedAt": "2026-12-01T10:01:21.755Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "lumina",
+      "title": "LUMINA — Portal Społecznościowy",
+      "url": "https://polskieradio.cc/lumina",
+      "type": "profile",
+      "topicId": null,
+      "image": "card-lumina.jpg",
+      "publishedAt": "2026-12-01T09:31:16.589Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "top",
+      "title": "Wybór muzyki",
+      "url": "https://polskieradio.cc/music/top",
+      "type": "music",
+      "topicId": null,
+      "image": "art-chan-muzyka.jpg",
+      "publishedAt": "2026-12-01T09:01:21.595Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "kazania",
+      "title": "Kazania z Pasją — Biblioteka Konspektów Kazań Biblijnych",
+      "url": "https://polskieradio.cc/kazania/",
+      "type": "module",
+      "topicId": null,
+      "image": "topic-kazania-5b670007.jpg",
+      "publishedAt": "2026-12-01T08:31:30.859Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "bible-study",
+      "title": "CC Help: Studying the Bible",
+      "url": "https://polskieradio.cc/en/bible-study",
+      "type": "help",
+      "topicId": "studium-biblii",
+      "image": "topic-bible-study-83420692.jpg",
+      "publishedAt": "2026-12-01T08:01:30.051Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "werset-dnia?day=358",
+      "title": "Werset Dnia: „Przynieście całą dziesięcinę do spichlerza... i wypróbujcie mnie w tym, czy nie otworzę wam okien niebios” (Księga Malachiasza 3:10, UBG)",
+      "url": "https://polskieradio.cc/werset-dnia?day=358",
+      "type": "verse",
+      "topicId": null,
+      "image": "werset-day-358-ksiega-malachiasza-3-10.jpg",
+      "publishedAt": "2026-12-01T07:31:47.476Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "vod",
+      "title": "Kino Chrześcijańskie VOD — Dobre Kino 24/7 i bezpłatne filmy z polskim lektorem",
+      "url": "https://polskieradio.cc/vod",
+      "type": "vod",
+      "topicId": null,
+      "image": "vod-christian-culture-02-rodzina-24-7.jpg",
+      "publishedAt": "2026-12-01T07:01:27.990Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "kod-zrodlowy-duszy-jak-zresetowac-wewnetrzny-system-i-odrzucic-falszywy-blysk-sukcesu",
+      "title": "Książka: Kod Źródłowy Duszy — Cezary Rogowski. Biblijna tożsamość i sens istnienia",
+      "url": "https://polskieradio.cc/news/kod-zrodlowy-duszy-jak-zresetowac-wewnetrzny-system-i-odrzucic-falszywy-blysk-sukcesu",
+      "type": "book",
+      "topicId": null,
+      "image": "art-kod-zrodlowy.jpg",
+      "publishedAt": "2026-12-01T06:31:20.670Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "id": "best-of-cc-1795947315528",
+      "title": "The Best of Christian Culture — darmowy album",
+      "url": "https://polskieradio.cc/?show_video_banner=1",
+      "image": "images/promo/the-best-of-christian-culture-2026.jpg",
+      "publishedAt": "2026-11-29T10:15:15.528Z"
+    },
+    {
       "slug": "22-chrzescijanskie-zachowanie.html",
       "title": "Kurs 28 Kroków — Lekcja 22: Chrześcijańskie Zachowanie — Czystość Serca, Ubiór i Styl Życia",
       "url": "https://polskieradio.cc/kursy/22-chrzescijanskie-zachowanie.html",
@@ -4625,767 +4972,6 @@
       "type": "verse",
       "image": "art-z-biblia-za-pan-brat-dzien-31-bog-obrocil-to-w-dobro.jpg",
       "publishedAt": "2026-11-05T06:33:50.392Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "rozwiaz-problem",
-      "title": "Rozwiąż problem: Rzuć palenie w 14 dni — Praktyczny kurs chrześcijański",
-      "url": "https://polskieradio.cc/rozwiaz-problem",
-      "type": "course",
-      "image": "og-rozwiaz-problem.jpg",
-      "publishedAt": "2026-11-05T06:06:33.491Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "prawda-bez-filtra",
-      "title": "Książka: Prawda Bez Filtra — Cezary Rogowski. Bezkompromisowe chrześcijaństwo",
-      "url": "https://polskieradio.cc/prawda-bez-filtra",
-      "type": "book",
-      "image": "art-prawda-bez-filtra.jpg",
-      "publishedAt": "2026-11-04T22:03:21.543Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "czy-zyczliwosc-bez-granic-moze-nas-wyczerpac-biblia-o-madrym-pomaganiu",
-      "title": "Czy życzliwość bez granic może nas wyczerpać? Biblia o mądrym pomaganiu",
-      "url": "https://polskieradio.cc/news/czy-zyczliwosc-bez-granic-moze-nas-wyczerpac-biblia-o-madrym-pomaganiu",
-      "type": "news",
-      "image": "art-czy-zyczliwosc-bez-granic-moze-nas-wyczerpac.jpg",
-      "publishedAt": "2026-11-04T20:04:35.756Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "the-journal",
-      "title": "THE JOURNAL — 90-Dniowy Przewodnik Rozwoju Osobistego i Wiary",
-      "url": "https://polskieradio.cc/the-journal",
-      "type": "module",
-      "image": "the-journal.png",
-      "publishedAt": "2026-11-04T19:08:14.173Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "lumina.cezaryrgowski",
-      "title": "Wizytówka: Cezary Rogowski — Założyciel Christian Culture & Polskie Radio CC",
-      "url": "https://polskieradio.cc/lumina.cezaryrgowski",
-      "type": "profile",
-      "image": "cezary-wioletta-radiocc.jpg",
-      "publishedAt": "2026-11-04T18:46:16.006Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "topTEN",
-      "title": "topTEN — Oficjalna Lista Przebojów i Notowania Muzyki Chrześcijańskiej",
-      "url": "https://polskieradio.cc/topTEN",
-      "type": "music",
-      "image": "wspieramto-banner.png",
-      "publishedAt": "2026-11-04T11:03:44.959Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "dekalog-bozy",
-      "title": "Werset Dnia: „Pamiętaj o dniu szabatu, aby go święcić” (Wj 20:8, UBG)",
-      "url": "https://polskieradio.cc/prawo/dekalog-bozy",
-      "type": "verse",
-      "image": "art-dekalog-dziesiec-przykazan-wujek.jpg",
-      "publishedAt": "2026-11-04T10:34:43.310Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "player",
-      "title": "Polskie Radio CC — Odtwarzacz Muzyki Chrześcijańskiej Spotify-Style & Transmisje 24/7",
-      "url": "https://polskieradio.cc/player",
-      "type": "music",
-      "image": "art-worship.jpg",
-      "publishedAt": "2026-11-04T09:05:09.026Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "u-boku-diabla",
-      "title": "Książka: U boku Diabła — Cezary Rogowski. Anatomia duchowej walki i zwycięstwa",
-      "url": "https://polskieradio.cc/u-boku-diabla",
-      "type": "book",
-      "image": "art-u-boku-diabla.jpg",
-      "publishedAt": "2026-11-04T08:32:05.070Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "gdy-kamienie-wolaja-archeologia-jerozolima-ezechiasz-tel-dan",
-      "title": "Gdy kamienie wołają w Jerozolimie: Jak bulla króla Ezechiasza, tunel Siloe i stela z Tel Dan weryfikują historię biblijną",
-      "url": "https://polskieradio.cc/news/gdy-kamienie-wolaja-archeologia-jerozolima-ezechiasz-tel-dan",
-      "type": "news",
-      "image": "art-gdy-kamienie-wolaja-archeologia-jerozolima-ezechiasz-tel-dan.jpg",
-      "publishedAt": "2026-11-04T08:04:09.963Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "dzien-32",
-      "title": "Akademia Biblijna: Z Biblią za Pan Brat — Dzień 32 (Wj 1:1–22): Nowy król, ucisk i Boże ocalenie",
-      "url": "https://polskieradio.cc/akademia/kurscodzienny/dzien-32",
-      "type": "module",
-      "image": "art-z-biblia-za-pan-brat-dzien-32-nowy-krol-ucisk-ocalenie.jpg",
-      "publishedAt": "2026-11-04T07:34:47.411Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "mojabiblia?ref=GEN.18.25",
-      "title": "Werset Dnia: „Czyż Sędzia całej ziemi nie postąpi sprawiedliwie?” (Rdz 18:25, UBG)",
-      "url": "https://polskieradio.cc/mojabiblia?ref=GEN.18.25",
-      "type": "verse",
-      "image": "art-rdz18-mamre-wstawiennictwo.jpg",
-      "publishedAt": "2026-11-04T07:06:26.181Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "vod",
-      "title": "Kino VOD & YouTube: Studio Dobrego Słowa — Proroctwa Księgi Apokalipsy",
-      "url": "https://polskieradio.cc/vod",
-      "type": "vod",
-      "image": "art-cbdc-prawo-niedzielne-apokalipsa-13.jpg",
-      "publishedAt": "2026-11-04T06:34:22.283Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "lumina-tablica",
-      "title": "LUMINA — Wolna od Algorytmów Przestrzeń Społeczności Chrześcijańskiej",
-      "url": "https://polskieradio.cc/lumina-tablica",
-      "type": "profile",
-      "image": "card-lumina.jpg",
-      "publishedAt": "2026-11-04T06:18:28.993Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "CezaryRogowski",
-      "title": "Nowość Muzyczna: Cezary Rogowski — Cokolwiek na świecie (Rz 8:38-39 / CC Men)",
-      "url": "https://polskieradio.cc/CezaryRogowski",
-      "type": "music",
-      "image": "cezary-hero.jpg",
-      "publishedAt": "2026-11-03T21:03:07.801Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "kod-zrodlowy-duszy-jak-zresetowac-wewnetrzny-system-i-wrocic-do-ustawien-fabrycznych-boga",
-      "title": "Książka: Kod Źródłowy Duszy — Cezary Rogowski. Biblijna tożsamość i sens istnienia",
-      "url": "https://polskieradio.cc/news/kod-zrodlowy-duszy-jak-zresetowac-wewnetrzny-system-i-wrocic-do-ustawien-fabrycznych-boga",
-      "type": "book",
-      "image": "art-kod-zrodlowy.jpg",
-      "publishedAt": "2026-11-03T20:33:35.509Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "rozwiaz-problem",
-      "title": "Rozwiąż problem: Rzuć palenie w 14 dni — Praktyczny kurs chrześcijański",
-      "url": "https://polskieradio.cc/rozwiaz-problem",
-      "type": "course",
-      "image": "og-rozwiaz-problem.jpg",
-      "publishedAt": "2026-11-03T20:03:51.528Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "mojabiblia?ref=GEN.15.5",
-      "title": "Werset Dnia: „Spójrz ku niebu i policz gwiazdy...” (Rdz 15:5, UBG)",
-      "url": "https://polskieradio.cc/mojabiblia?ref=GEN.15.5",
-      "type": "verse",
-      "image": "art-rdz15-abram-gwiazdy.jpg",
-      "publishedAt": "2026-11-03T19:32:30.793Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "kryzys-infrastrukturalny-blackout-72-godziny-rodzina-roztropnosc",
-      "title": "Kryzys infrastrukturalny, blackout i 72 godziny w domu: Jak mądrze zabezpieczyć rodzinę bez ulegania panice według wytycznych RCB i biblijnej roztropności",
-      "url": "https://polskieradio.cc/news/kryzys-infrastrukturalny-blackout-72-godziny-rodzina-roztropnosc",
-      "type": "news",
-      "image": "art-kryzys-infrastrukturalny-blackout-72-godziny-rodzina-roztropnosc.jpg",
-      "publishedAt": "2026-11-03T19:20:36.095Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "dzien-34",
-      "title": "Akademia Biblijna: Z Biblią za Pan Brat — Dzień 34 (Wj 3:1–22): Płonący krzak i Święte Imię Boga",
-      "url": "https://polskieradio.cc/akademia/kurscodzienny/dzien-34",
-      "type": "module",
-      "image": "art-z-biblia-za-pan-brat-dzien-34-plonacy-krzak-swiete-imie-boga.jpg",
-      "publishedAt": "2026-11-03T18:34:40.062Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "lumina.wiolettarogowska",
-      "title": "Wizytówka: Wioletta Rogowska — Współzałożycielka Christian Culture, Rodzina i Wiara",
-      "url": "https://polskieradio.cc/lumina.wiolettarogowska",
-      "type": "profile",
-      "image": "wioletta-og.jpg",
-      "publishedAt": "2026-11-03T18:04:46.785Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "topTEN",
-      "title": "topTEN — Oficjalna Lista Przebojów i Notowania Muzyki Chrześcijańskiej",
-      "url": "https://polskieradio.cc/topTEN",
-      "type": "music",
-      "image": "wspieramto-banner.png",
-      "publishedAt": "2026-11-03T17:34:51.123Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "mojabiblia?ref=GEN.16.13",
-      "title": "Werset Dnia: „Ty jesteś Bogiem, który mnie widzi” (Rdz 16:13, UBG)",
-      "url": "https://polskieradio.cc/mojabiblia?ref=GEN.16.13",
-      "type": "verse",
-      "image": "art-rdz16-17-hagar-el-roi.jpg",
-      "publishedAt": "2026-11-03T17:03:09.659Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "ksiazki-autora",
-      "title": "Półka z Książkami: Cezary Rogowski — Oficjalna Biblioteka Autorska",
-      "url": "https://polskieradio.cc/ksiazki-autora",
-      "type": "book",
-      "image": "ksiazki-autora-og.jpg",
-      "publishedAt": "2026-11-03T16:36:19.718Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "mojabiblia",
-      "title": "Interlinearna MojaBiblia — Kody Stronga, Greka, Hebrajski i Przekład UBG",
-      "url": "https://polskieradio.cc/mojabiblia",
-      "type": "module",
-      "image": "art-rdz15-abram-gwiazdy.jpg",
-      "publishedAt": "2026-11-03T16:04:58.685Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "werset-dnia",
-      "title": "PREMIERA WIDEO: Werset Dnia UBG — Codzienna dawka Słowa Bożego w pionowym formacie wideo. Dziś Dzień 1: Ewangelia Jana 3:16",
-      "url": "https://polskieradio.cc/werset-dnia",
-      "publishedAt": "2026-11-03T15:55:51.914Z",
-      "method": "playwright_free"
-    },
-    {
-      "slug": "lumina.cezaryrgowski",
-      "title": "Wizytówka: Cezary Rogowski — Założyciel Christian Culture & Polskie Radio CC",
-      "url": "https://polskieradio.cc/lumina.cezaryrgowski",
-      "type": "profile",
-      "image": "cezary-wioletta-radiocc.jpg",
-      "publishedAt": "2026-11-03T15:35:29.401Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "biblia-spiewana",
-      "title": "Kanał Transmisyjny: Biblia Śpiewana Live — Słowo Boże ubrane w natchnioną muzykę",
-      "url": "https://polskieradio.cc/live/biblia-spiewana",
-      "type": "music",
-      "image": "Logo_Biblia_Spiewana.jpg",
-      "publishedAt": "2026-11-03T15:04:55.118Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "vod",
-      "title": "Kino VOD & YouTube: Studio Dobrego Słowa — Proroctwa Księgi Apokalipsy",
-      "url": "https://polskieradio.cc/vod",
-      "type": "vod",
-      "image": "art-cbdc-prawo-niedzielne-apokalipsa-13.jpg",
-      "publishedAt": "2026-11-03T14:06:30.443Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "gdy-kamienie-wolaja-archeologia-jerozolima-ezechiasz-tel-dan",
-      "title": "Gdy kamienie wołają w Jerozolimie: Jak bulla króla Ezechiasza, tunel Siloe i stela z Tel Dan weryfikują historię biblijną",
-      "url": "https://polskieradio.cc/news/gdy-kamienie-wolaja-archeologia-jerozolima-ezechiasz-tel-dan",
-      "type": "news",
-      "image": "art-gdy-kamienie-wolaja-archeologia-jerozolima-ezechiasz-tel-dan.jpg",
-      "publishedAt": "2026-11-03T14:05:17.304Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "dzien-31",
-      "title": "Werset Dnia: „Wy myśleliście o złu przeciwko mnie, ale Bóg obrócił to w dobro” (Rdz 50:20, UBG)",
-      "url": "https://polskieradio.cc/akademia/kurscodzienny/dzien-31",
-      "type": "verse",
-      "image": "art-z-biblia-za-pan-brat-dzien-31-bog-obrocil-to-w-dobro.jpg",
-      "publishedAt": "2026-11-03T13:36:10.917Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "bog-jest-miloscia",
-      "title": "Książka: Bóg jest MIŁOŚCIĄ? — Cezary i Wioletta Rogowscy. Odpowiedź na trudne pytania",
-      "url": "https://polskieradio.cc/bog-jest-miloscia",
-      "type": "book",
-      "image": "art-bog-jest-miloscia.jpg",
-      "publishedAt": "2026-11-03T13:04:31.666Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "rozwiaz-problem",
-      "title": "Rozwiąż problem: Rzuć palenie w 14 dni — Praktyczny kurs chrześcijański",
-      "url": "https://polskieradio.cc/rozwiaz-problem",
-      "type": "course",
-      "image": "og-rozwiaz-problem.jpg",
-      "publishedAt": "2026-11-03T12:32:39.554Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "sprawozdanie-misyjne-pazdziernik-2026",
-      "title": "Sprawozdanie misyjne Christian Culture za październik 2026: Słowo Boże, muzyka i prawda na 5 kontynentach",
-      "url": "https://polskieradio.cc/news/sprawozdanie-misyjne-pazdziernik-2026",
-      "type": "news",
-      "image": "art-sprawozdanie-misyjne-pazdziernik-2026.jpg",
-      "publishedAt": "2026-11-03T12:07:31.340Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "dzien-33",
-      "title": "Akademia Biblijna: Z Biblią za Pan Brat — Dzień 33 (Wj 2:1–25): Z wód Nilu do pustyni Madian",
-      "url": "https://polskieradio.cc/akademia/kurscodzienny/dzien-33",
-      "type": "module",
-      "image": "art-z-biblia-za-pan-brat-dzien-33-ocalenie-mojzesza-nil-madian.jpg",
-      "publishedAt": "2026-11-03T12:07:02.932Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "lumina-tablica",
-      "title": "LUMINA — Wolna od Algorytmów Przestrzeń Społeczności Chrześcijańskiej",
-      "url": "https://polskieradio.cc/lumina-tablica",
-      "type": "profile",
-      "image": "card-lumina.jpg",
-      "publishedAt": "2026-11-03T11:34:59.000Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "gerald-welch-the-call",
-      "title": "Nowość Muzyczna: Gerald Welch — THE CALL. Głębokie uwielbienie w Polskim Radiu CC",
-      "url": "https://polskieradio.cc/news/gerald-welch-the-call",
-      "type": "music",
-      "image": "art-gerald-welch-the-call.jpg",
-      "publishedAt": "2026-11-03T11:06:05.909Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "dekalog-bozy",
-      "title": "Werset Dnia: „Pamiętaj o dniu szabatu, aby go święcić” (Wj 20:8, UBG)",
-      "url": "https://polskieradio.cc/prawo/dekalog-bozy",
-      "type": "verse",
-      "image": "art-dekalog-dziesiec-przykazan-wujek.jpg",
-      "publishedAt": "2026-11-03T11:04:00.497Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "pokonac-goliata",
-      "title": "Książka: Pokonać Goliata — Cezary Rogowski. Twoja walka, Boże zwycięstwo",
-      "url": "https://polskieradio.cc/pokonac-goliata",
-      "type": "book",
-      "image": "art-pokonac-goliata.jpg",
-      "publishedAt": "2026-11-03T10:33:03.906Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "z-biblia-za-pan-brat-dzien-34-plonacy-krzak-swiete-imie-boga",
-      "title": "Z Biblią za Pan Brat: Dzień 34 — Płonący krzak i Święte Imię Boga: teofania na Horebie i Boże zstąpienie w Wj 3",
-      "url": "https://polskieradio.cc/news/z-biblia-za-pan-brat-dzien-34-plonacy-krzak-swiete-imie-boga",
-      "type": "news",
-      "image": "art-z-biblia-za-pan-brat-dzien-34-plonacy-krzak-swiete-imie-boga.jpg",
-      "publishedAt": "2026-11-03T10:10:14.299Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "biblia-audio",
-      "title": "Biblia Audio CC: Księga Rodzaju 12 (GEN-012) — Powołanie Abrama i Boża obietnica narodu",
-      "url": "https://polskieradio.cc/biblia-audio",
-      "type": "module",
-      "image": "rodzaju-hero.jpg",
-      "publishedAt": "2026-11-03T10:06:22.488Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "mojabiblia?ref=GEN.18.25",
-      "title": "Werset Dnia: „Czyż Sędzia całej ziemi nie postąpi sprawiedliwie?” (Rdz 18:25, UBG)",
-      "url": "https://polskieradio.cc/mojabiblia?ref=GEN.18.25",
-      "type": "verse",
-      "image": "art-rdz18-mamre-wstawiennictwo.jpg",
-      "publishedAt": "2026-11-03T09:35:12.402Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "lumina.wiolettarogowska",
-      "title": "Wizytówka: Wioletta Rogowska — Współzałożycielka Christian Culture, Rodzina i Wiara",
-      "url": "https://polskieradio.cc/lumina.wiolettarogowska",
-      "type": "profile",
-      "image": "wioletta-og.jpg",
-      "publishedAt": "2026-11-03T09:13:38.147Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "player",
-      "title": "Polskie Radio CC — Odtwarzacz Muzyki Chrześcijańskiej Spotify-Style & Transmisje 24/7",
-      "url": "https://polskieradio.cc/player",
-      "type": "music",
-      "image": "art-worship.jpg",
-      "publishedAt": "2026-11-03T09:05:37.082Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "prawda-bez-filtra",
-      "title": "Książka: Prawda Bez Filtra — Cezary Rogowski. Bezkompromisowe chrześcijaństwo",
-      "url": "https://polskieradio.cc/prawda-bez-filtra",
-      "type": "book",
-      "image": "art-prawda-bez-filtra.jpg",
-      "publishedAt": "2026-11-03T08:34:43.256Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "vod",
-      "title": "Kino VOD & YouTube: Studio Dobrego Słowa — Proroctwa Księgi Apokalipsy",
-      "url": "https://polskieradio.cc/vod",
-      "type": "vod",
-      "image": "art-cbdc-prawo-niedzielne-apokalipsa-13.jpg",
-      "publishedAt": "2026-11-03T08:05:04.629Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "mojabiblia?ref=GEN.15.5",
-      "title": "Werset Dnia: „Spójrz ku niebu i policz gwiazdy...” (Rdz 15:5, UBG)",
-      "url": "https://polskieradio.cc/mojabiblia?ref=GEN.15.5",
-      "type": "verse",
-      "image": "art-rdz15-abram-gwiazdy.jpg",
-      "publishedAt": "2026-11-03T07:36:53.664Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "lumina.cezaryrgowski",
-      "title": "Wizytówka: Cezary Rogowski — Założyciel Christian Culture & Polskie Radio CC",
-      "url": "https://polskieradio.cc/lumina.cezaryrgowski",
-      "type": "profile",
-      "image": "cezary-wioletta-radiocc.jpg",
-      "publishedAt": "2026-11-03T07:04:35.992Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "rozwiaz-problem",
-      "title": "Rozwiąż problem: Rzuć palenie w 14 dni — Praktyczny kurs chrześcijański",
-      "url": "https://polskieradio.cc/rozwiaz-problem",
-      "type": "course",
-      "image": "og-rozwiaz-problem.jpg",
-      "publishedAt": "2026-11-03T06:10:27.682Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "dzien-34",
-      "title": "Akademia Biblijna: Z Biblią za Pan Brat — Dzień 34 (Wj 3:1–22): Płonący krzak i Święte Imię Boga",
-      "url": "https://polskieradio.cc/akademia/kurscodzienny/dzien-34",
-      "type": "module",
-      "image": "art-z-biblia-za-pan-brat-dzien-34-plonacy-krzak-swiete-imie-boga.jpg",
-      "publishedAt": "2026-11-03T05:08:58.996Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "CezaryRogowski",
-      "title": "Nowość Muzyczna: Cezary Rogowski — Cokolwiek na świecie (Rz 8:38-39 / CC Men)",
-      "url": "https://polskieradio.cc/CezaryRogowski",
-      "type": "music",
-      "image": "cezary-hero.jpg",
-      "publishedAt": "2026-11-03T04:35:50.868Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "mojabiblia?ref=GEN.16.13",
-      "title": "Werset Dnia: „Ty jesteś Bogiem, który mnie widzi” (Rdz 16:13, UBG)",
-      "url": "https://polskieradio.cc/mojabiblia?ref=GEN.16.13",
-      "type": "verse",
-      "image": "art-rdz16-17-hagar-el-roi.jpg",
-      "publishedAt": "2026-11-02T17:37:21.660Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "u-boku-diabla",
-      "title": "Książka: U boku Diabła — Cezary Rogowski. Anatomia duchowej walki i zwycięstwa",
-      "url": "https://polskieradio.cc/u-boku-diabla",
-      "type": "book",
-      "image": "art-u-boku-diabla.jpg",
-      "publishedAt": "2026-11-02T17:14:14.209Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "z-biblia-za-pan-brat-dzien-33-ocalenie-mojzesza-nil-madian",
-      "title": "Z Biblią za Pan Brat: Dzień 33 — Z wód Nilu do pustyni Madian: ocalenie Mojżesza, próba i Boża pamięć w Wj 2",
-      "url": "https://polskieradio.cc/news/z-biblia-za-pan-brat-dzien-33-ocalenie-mojzesza-nil-madian",
-      "type": "news",
-      "image": "art-z-biblia-za-pan-brat-dzien-33-ocalenie-mojzesza-nil-madian.jpg",
-      "publishedAt": "2026-11-02T16:38:25.624Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "mapa",
-      "title": "Żywa Interaktywna Mapa Ekosystemu Christian Culture",
-      "url": "https://polskieradio.cc/mapa",
-      "type": "module",
-      "image": "planeta-poster.jpg",
-      "publishedAt": "2026-11-02T05:37:09.755Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "topTEN",
-      "title": "topTEN — Oficjalna Lista Przebojów i Notowania Muzyki Chrześcijańskiej",
-      "url": "https://polskieradio.cc/topTEN",
-      "type": "music",
-      "image": "wspieramto-banner.png",
-      "publishedAt": "2026-11-01T20:39:06.936Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "lumina-tablica",
-      "title": "LUMINA — Wolna od Algorytmów Przestrzeń Społeczności Chrześcijańskiej",
-      "url": "https://polskieradio.cc/lumina-tablica",
-      "type": "profile",
-      "image": "card-lumina.jpg",
-      "publishedAt": "2026-11-01T20:06:22.084Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "sprawozdanie-misyjne-pazdziernik-2026",
-      "title": "Sprawozdanie misyjne Christian Culture za październik 2026: Słowo Boże, muzyka i prawda na 5 kontynentach",
-      "url": "https://polskieradio.cc/news/sprawozdanie-misyjne-pazdziernik-2026",
-      "type": "news",
-      "image": "art-sprawozdanie-misyjne-pazdziernik-2026.jpg",
-      "publishedAt": "2026-11-01T19:04:48.103Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "biblia-audio",
-      "title": "Biblia Audio CC — Księga Rodzaju w Kinowej Jakości Dźwięku i Słuchowiskach",
-      "url": "https://polskieradio.cc/biblia-audio",
-      "type": "module",
-      "image": "rodzaju-hero.jpg",
-      "publishedAt": "2026-11-01T18:34:02.526Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "lumina.wiolettarogowska",
-      "title": "Wizytówka: Wioletta Rogowska — Współzałożycielka Christian Culture, Rodzina i Wiara",
-      "url": "https://polskieradio.cc/lumina.wiolettarogowska",
-      "type": "profile",
-      "image": "wioletta-og.jpg",
-      "publishedAt": "2026-11-01T18:06:05.934Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "biblia-spiewana",
-      "title": "Kanał Transmisyjny: Biblia Śpiewana Live — Słowo Boże ubrane w natchnioną muzykę",
-      "url": "https://polskieradio.cc/live/biblia-spiewana",
-      "type": "music",
-      "image": "Logo_Biblia_Spiewana.jpg",
-      "publishedAt": "2026-11-01T17:12:23.803Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "vod",
-      "title": "Kino VOD & YouTube: Studio Dobrego Słowa — Proroctwa Księgi Apokalipsy",
-      "url": "https://polskieradio.cc/vod",
-      "type": "vod",
-      "image": "art-cbdc-prawo-niedzielne-apokalipsa-13.jpg",
-      "publishedAt": "2026-11-01T17:11:31.128Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "95-tez-marcina-lutra-wittenberga-1517",
-      "title": "95 tez Marcina Lutra (Wittenberga, 1517) — Kompletny Tekst z Komentarzem",
-      "url": "https://polskieradio.cc/historia/95-tez-marcina-lutra-wittenberga-1517",
-      "type": "news",
-      "image": "95-tez-marcina-lutra-wittenberga-1517.jpg",
-      "publishedAt": "2026-11-01T16:39:04.324Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "lumina.cezaryrgowski",
-      "title": "Wizytówka: Cezary Rogowski — Założyciel Christian Culture & Polskie Radio CC",
-      "url": "https://polskieradio.cc/lumina.cezaryrgowski",
-      "type": "profile",
-      "image": "cezary-wioletta-radiocc.jpg",
-      "publishedAt": "2026-11-01T12:40:51.032Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "gerald-welch-the-call",
-      "title": "Nowość Muzyczna: Gerald Welch — THE CALL. Głębokie uwielbienie w Polskim Radiu CC",
-      "url": "https://polskieradio.cc/news/gerald-welch-the-call",
-      "type": "music",
-      "image": "art-gerald-welch-the-call.jpg",
-      "publishedAt": "2026-11-01T10:34:46.403Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "dekalog-bozy",
-      "title": "Werset Dnia: „Pamiętaj o dniu szabatu, aby go święcić” (Wj 20:8, UBG)",
-      "url": "https://polskieradio.cc/prawo/dekalog-bozy",
-      "type": "verse",
-      "image": "art-dekalog-dziesiec-przykazan-wujek.jpg",
-      "publishedAt": "2026-11-01T09:34:33.180Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "biblioteka",
-      "title": "Książka: Prawda Bez Filtra — Cezary Rogowski. Bezkompromisowe chrześcijaństwo",
-      "url": "https://polskieradio.cc/biblioteka",
-      "type": "book",
-      "image": "art-prawda-bez-filtra.jpg",
-      "publishedAt": "2026-11-01T09:08:32.335Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "kod-zrodlowy-duszy-jak-zresetowac-wewnetrzny-system-i-wrocic-do-ustawien-fabrycznych-boga",
-      "title": "Książka: Kod Źródłowy Duszy — Cezary Rogowski. Biblijna tożsamość i sens istnienia",
-      "url": "https://polskieradio.cc/news/kod-zrodlowy-duszy-jak-zresetowac-wewnetrzny-system-i-wrocic-do-ustawien-fabrycznych-boga",
-      "type": "book",
-      "image": "art-kod-zrodlowy.jpg",
-      "publishedAt": "2026-11-01T09:04:16.062Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "akademia",
-      "title": "Akademia Biblijna & Kurs Codzienny — Systematyczne Studium Słowa Bożego",
-      "url": "https://polskieradio.cc/akademia",
-      "type": "module",
-      "image": "z_biblia_za_pan_brat_hero.jpg",
-      "publishedAt": "2026-11-01T08:37:25.361Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "player",
-      "title": "Polskie Radio CC — Odtwarzacz Muzyki Chrześcijańskiej Spotify-Style & Transmisje 24/7",
-      "url": "https://polskieradio.cc/player",
-      "type": "music",
-      "image": "art-worship.jpg",
-      "publishedAt": "2026-11-01T08:05:04.371Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "dzien-31",
-      "title": "Werset Dnia: „Wy myśleliście o złu przeciwko mnie, ale Bóg obrócił to w dobro” (Rdz 50:20, UBG)",
-      "url": "https://polskieradio.cc/akademia/kurscodzienny/dzien-31",
-      "type": "verse",
-      "image": "art-z-biblia-za-pan-brat-dzien-31-bog-obrocil-to-w-dobro.jpg",
-      "publishedAt": "2026-11-01T07:38:24.419Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "dzien-reformacji-2026-wrocmy-do-pisma-i-ewangelii-laski",
-      "title": "Reformacja nie skończyła się w 1517 roku — wróćmy do Pisma i Ewangelii łaski",
-      "url": "https://polskieradio.cc/news/dzien-reformacji-2026-wrocmy-do-pisma-i-ewangelii-laski",
-      "type": "news",
-      "image": "art-dzien-reformacji-2026.jpg",
-      "publishedAt": "2026-11-01T07:05:57.271Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "dzien-32",
-      "title": "Akademia Biblijna: Z Biblią za Pan Brat — Dzień 32 (Wj 1:1–22): Nowy król, ucisk i Boże ocalenie",
-      "url": "https://polskieradio.cc/akademia/kurscodzienny/dzien-32",
-      "type": "module",
-      "image": "art-z-biblia-za-pan-brat-dzien-32-nowy-krol-ucisk-ocalenie.jpg",
-      "publishedAt": "2026-11-01T06:34:29.479Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "CezaryRogowski",
-      "title": "Nowość Muzyczna: Cezary Rogowski — Cokolwiek na świecie (Rz 8:38-39 / CC Men)",
-      "url": "https://polskieradio.cc/CezaryRogowski",
-      "type": "music",
-      "image": "cezary-hero.jpg",
-      "publishedAt": "2026-11-01T06:06:10.082Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "pokonac-goliata",
-      "title": "Książka: Pokonać Goliata — Cezary Rogowski. Twoja walka, Boże zwycięstwo",
-      "url": "https://polskieradio.cc/pokonac-goliata",
-      "type": "book",
-      "image": "art-pokonac-goliata.jpg",
-      "publishedAt": "2026-11-01T05:35:47.396Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "mojabiblia",
-      "title": "Werset Dnia: „Ty jesteś Bogiem, który mnie widzi” (Rdz 16:13, UBG)",
-      "url": "https://polskieradio.cc/mojabiblia",
-      "type": "verse",
-      "image": "art-rdz16-17-hagar-el-roi.jpg",
-      "publishedAt": "2026-11-01T05:09:59.282Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "dlaczego-christian-culture-mowi-nie-kulturze-halloween-deklaracja-redakcyjna",
-      "title": "DLACZEGO CHRISTIAN CULTURE MÓWI „NIE” KULTURZE HALLOWEEN? BO NIE KAŻDA TRADYCJA JEST OBOJĘTNA DUCHOWO",
-      "url": "https://polskieradio.cc/news/dlaczego-christian-culture-mowi-nie-kulturze-halloween-deklaracja-redakcyjna",
-      "type": "news",
-      "image": "christian_culture_przeciwia_sie_halloween.jpg",
-      "publishedAt": "2026-11-01T04:36:40.523Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "gdy-lek-o-jutro-odbiera-ci-pokoj-5-zasad-cezary-rogowski",
-      "title": "Gdy lęk o jutro odbiera ci pokój: 5 biblijnych zasad uciszenia burzy w sercu według Słowa Bożego",
-      "url": "https://polskieradio.cc/news/gdy-lek-o-jutro-odbiera-ci-pokoj-5-zasad-cezary-rogowski",
-      "type": "news",
-      "image": "art-gdy-lek-o-jutro-odbiera-ci-pokoj-5-zasad-cezary-rogowski.jpg",
-      "publishedAt": "2026-11-01T04:22:35.500Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "art-z-biblia-za-pan-brat-dzien-21",
-      "title": "Z Biblią za Pan Brat — Dzień 21: Bóg działa pośród niedoskonałych rodzin (Rdz 29:1–30:43)",
-      "url": "https://polskieradio.cc/news/art-z-biblia-za-pan-brat-dzien-21",
-      "publishedAt": "2026-10-31T23:12:05.760Z",
-      "method": "playwright_free"
-    },
-    {
-      "slug": "przeglad-ekosystemu-nowe-artykuly-i-lekcje-akademii",
-      "title": "Tętno Misji: Nowe rozważanie, premiera artykułu o pokoju serca i lekcje Akademii Biblijnej",
-      "url": "https://polskieradio.cc/news/przeglad-ekosystemu-nowe-artykuly-i-lekcje-akademii",
-      "type": "news",
-      "image": "art-przeglad-ekosystemu-nowe-artykuly-i-lekcje-akademii.jpg",
-      "publishedAt": "2026-10-31T23:03:15.460Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "cyfrowy-detoks-rodziny-jak-odzyskac-bliskosc-i-spokoj",
-      "title": "Cyfrowy detoks w chrześcijańskim domu: Jak odzyskać prawdziwą bliskość przy wspólnym stole",
-      "url": "https://polskieradio.cc/news/cyfrowy-detoks-rodziny-jak-odzyskac-bliskosc-i-spokoj",
-      "type": "news",
-      "image": "art-cyfrowy-detoks-rodziny-jak-odzyskac-bliskosc-i-spokoj.jpg",
-      "publishedAt": "2026-10-31T22:34:15.967Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "oficjalny-start-newslettera-christian-culture-dolacz",
-      "title": "Oficjalny start Newslettera Christian Culture: Bądź na bieżąco ze Słowem, muzyką i misją",
-      "url": "https://polskieradio.cc/news/oficjalny-start-newslettera-christian-culture-dolacz",
-      "type": "news",
-      "image": "art-oficjalny-start-newslettera-christian-culture-dolacz.jpg",
-      "publishedAt": "2026-10-31T22:05:17.717Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "bioetyka-edycja-genomu-syntetyczne-embriony-biblia",
-      "title": "Bioetyka i granice ingerencji w ludzki genom. CRISPR, syntetyczne embriony a biblijna prawda o początku życia",
-      "url": "https://polskieradio.cc/news/bioetyka-edycja-genomu-syntetyczne-embriony-biblia",
-      "type": "news",
-      "image": "art-bioetyka-edycja-genomu-syntetyczne-embriony-biblia.jpg",
-      "publishedAt": "2026-10-31T21:35:47.375Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "kryzys-infrastrukturalny-blackout-72-godziny-rodzina-roztropnosc",
-      "title": "Kryzys infrastrukturalny, blackout i 72 godziny w domu: Jak mądrze zabezpieczyć rodzinę bez ulegania panice według wytycznych RCB i biblijnej roztropności",
-      "url": "https://polskieradio.cc/news/kryzys-infrastrukturalny-blackout-72-godziny-rodzina-roztropnosc",
-      "type": "news",
-      "image": "art-kryzys-infrastrukturalny-blackout-72-godziny-rodzina-roztropnosc.jpg",
-      "publishedAt": "2026-10-31T21:05:57.682Z",
-      "method": "ccn_auto_broadcaster"
-    },
-    {
-      "slug": "sprawozdanie-misyjne-pazdziernik-2026",
-      "title": "Sprawozdanie misyjne Christian Culture za październik 2026: Słowo Boże, muzyka i prawda na 5 kontynentach",
-      "url": "https://polskieradio.cc/news/sprawozdanie-misyjne-pazdziernik-2026",
-      "type": "news",
-      "image": "art-sprawozdanie-misyjne-pazdziernik-2026.jpg",
-      "publishedAt": "2026-10-31T20:35:16.624Z",
       "method": "ccn_auto_broadcaster"
     }
   ]

@@ -101,8 +101,162 @@
           "failedAt": "2026-11-26T11:08:42.851Z"
         }
       }
+    },
+    "2026-11-29": {
+      "type": "image",
+      "id": "promo_mojabiblia_akademia",
+      "channels": {
+        "Osobowość +": {
+          "status": "ok",
+          "channelId": "UCHmPxDM2zzlUAf5ZvlotPLw",
+          "type": "image",
+          "url": "https://www.youtube.com/channel/UCHmPxDM2zzlUAf5ZvlotPLw/posts",
+          "publishedAt": "2026-11-29T11:00:42.865Z"
+        },
+        "Christian Culture TV": {
+          "status": "ok",
+          "channelId": "UCG5Y4dwJi5436Gu6QH3nNUQ",
+          "type": "image",
+          "url": "https://www.youtube.com/channel/UCG5Y4dwJi5436Gu6QH3nNUQ/posts",
+          "publishedAt": "2026-11-29T11:01:19.065Z"
+        },
+        "Polskie Radio CHRISTIAN CULTURE": {
+          "status": "ok",
+          "channelId": "UCNnCdsJ-K6FXulZzXZHWkjQ",
+          "type": "image",
+          "url": "https://www.youtube.com/channel/UCNnCdsJ-K6FXulZzXZHWkjQ/posts",
+          "publishedAt": "2026-11-29T11:01:53.907Z"
+        },
+        "CC Women": {
+          "status": "ok",
+          "channelId": "UC-LPFt-vmJCeap746DOWMgw",
+          "type": "image",
+          "url": "https://www.youtube.com/channel/UC-LPFt-vmJCeap746DOWMgw/posts",
+          "publishedAt": "2026-11-29T11:02:28.637Z"
+        },
+        "CC Men": {
+          "status": "ok",
+          "channelId": "UCUpuq9JS7jitIcm9iBn0jnA",
+          "type": "image",
+          "url": "https://www.youtube.com/channel/UCUpuq9JS7jitIcm9iBn0jnA/posts",
+          "publishedAt": "2026-11-29T11:03:03.530Z"
+        },
+        "Werset Dnia - Chrześcijański Serwis Biblijny": {
+          "status": "error",
+          "channelId": "UCyOvW5DuDLVq5XWFyijgtbw",
+          "error": "Brak formularza tworzenia posta na karcie /posts (kanał może wymagać włączenia zakładki Posty lub nie przełączył konta).",
+          "failedAt": "2026-11-29T11:03:23.142Z"
+        },
+        "Biblia Audio Christian Culture": {
+          "status": "error",
+          "channelId": "UCCqHRCEuSDhlRcvcQ6qM1Kw",
+          "error": "Brak formularza tworzenia posta na karcie /posts (kanał może wymagać włączenia zakładki Posty lub nie przełączył konta).",
+          "failedAt": "2026-11-29T11:03:42.842Z"
+        }
+      }
+    },
+    "2026-11-30": {
+      "type": "quiz",
+      "id": "quiz_kc_61",
+      "channels": {
+        "Osobowość +": {
+          "status": "error",
+          "channelId": "UCHmPxDM2zzlUAf5ZvlotPLw",
+          "error": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('ytd-backstage-post-dialog-renderer').filter({ has: locator('button[aria-label=\"Opublikuj\"]:visible, button[aria-label=\"Post\"]:visible') }).first().locator('ytd-quiz-choice-input-renderer input, input[placeholder*=\"Odpowiedź\"], input[placeholder*=\"Answer\"]').first() to be visible\u001b[22m\n",
+          "failedAt": "2026-11-30T11:00:39.345Z"
+        },
+        "Christian Culture TV": {
+          "status": "error",
+          "channelId": "UCG5Y4dwJi5436Gu6QH3nNUQ",
+          "error": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('ytd-backstage-post-dialog-renderer').filter({ has: locator('button[aria-label=\"Opublikuj\"]:visible, button[aria-label=\"Post\"]:visible') }).first().locator('ytd-quiz-choice-input-renderer input, input[placeholder*=\"Odpowiedź\"], input[placeholder*=\"Answer\"]').first() to be visible\u001b[22m\n",
+          "failedAt": "2026-11-30T11:01:11.292Z"
+        },
+        "Polskie Radio CHRISTIAN CULTURE": {
+          "status": "error",
+          "channelId": "UCNnCdsJ-K6FXulZzXZHWkjQ",
+          "error": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('ytd-backstage-post-dialog-renderer').filter({ has: locator('button[aria-label=\"Opublikuj\"]:visible, button[aria-label=\"Post\"]:visible') }).first().locator('ytd-quiz-choice-input-renderer input, input[placeholder*=\"Odpowiedź\"], input[placeholder*=\"Answer\"]').first() to be visible\u001b[22m\n",
+          "failedAt": "2026-11-30T11:01:43.670Z"
+        },
+        "CC Women": {
+          "status": "error",
+          "channelId": "UC-LPFt-vmJCeap746DOWMgw",
+          "error": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('ytd-backstage-post-dialog-renderer').filter({ has: locator('button[aria-label=\"Opublikuj\"]:visible, button[aria-label=\"Post\"]:visible') }).first().locator('ytd-quiz-choice-input-renderer input, input[placeholder*=\"Odpowiedź\"], input[placeholder*=\"Answer\"]').first() to be visible\u001b[22m\n",
+          "failedAt": "2026-11-30T11:02:15.774Z"
+        },
+        "CC Men": {
+          "status": "error",
+          "channelId": "UCUpuq9JS7jitIcm9iBn0jnA",
+          "error": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('ytd-backstage-post-dialog-renderer').filter({ has: locator('button[aria-label=\"Opublikuj\"]:visible, button[aria-label=\"Post\"]:visible') }).first().locator('ytd-quiz-choice-input-renderer input, input[placeholder*=\"Odpowiedź\"], input[placeholder*=\"Answer\"]').first() to be visible\u001b[22m\n",
+          "failedAt": "2026-11-30T11:02:46.470Z"
+        },
+        "Werset Dnia - Chrześcijański Serwis Biblijny": {
+          "status": "error",
+          "channelId": "UCyOvW5DuDLVq5XWFyijgtbw",
+          "error": "Brak formularza tworzenia posta na karcie /posts (kanał może wymagać włączenia zakładki Posty lub nie przełączył konta).",
+          "failedAt": "2026-11-30T11:03:05.865Z"
+        },
+        "Biblia Audio Christian Culture": {
+          "status": "error",
+          "channelId": "UCCqHRCEuSDhlRcvcQ6qM1Kw",
+          "error": "Brak formularza tworzenia posta na karcie /posts (kanał może wymagać włączenia zakładki Posty lub nie przełączył konta).",
+          "failedAt": "2026-11-30T11:03:25.305Z"
+        }
+      }
+    },
+    "2026-12-01": {
+      "type": "poll",
+      "id": "poll_morning_habit",
+      "channels": {
+        "Osobowość +": {
+          "status": "ok",
+          "channelId": "UCHmPxDM2zzlUAf5ZvlotPLw",
+          "type": "poll",
+          "url": "https://www.youtube.com/channel/UCHmPxDM2zzlUAf5ZvlotPLw/posts",
+          "publishedAt": "2026-12-01T11:00:46.439Z"
+        },
+        "Christian Culture TV": {
+          "status": "ok",
+          "channelId": "UCG5Y4dwJi5436Gu6QH3nNUQ",
+          "type": "poll",
+          "url": "https://www.youtube.com/channel/UCG5Y4dwJi5436Gu6QH3nNUQ/posts",
+          "publishedAt": "2026-12-01T11:01:24.761Z"
+        },
+        "Polskie Radio CHRISTIAN CULTURE": {
+          "status": "ok",
+          "channelId": "UCNnCdsJ-K6FXulZzXZHWkjQ",
+          "type": "poll",
+          "url": "https://www.youtube.com/channel/UCNnCdsJ-K6FXulZzXZHWkjQ/posts",
+          "publishedAt": "2026-12-01T11:01:56.726Z"
+        },
+        "CC Women": {
+          "status": "ok",
+          "channelId": "UC-LPFt-vmJCeap746DOWMgw",
+          "type": "poll",
+          "url": "https://www.youtube.com/channel/UC-LPFt-vmJCeap746DOWMgw/posts",
+          "publishedAt": "2026-12-01T11:02:28.512Z"
+        },
+        "CC Men": {
+          "status": "ok",
+          "channelId": "UCUpuq9JS7jitIcm9iBn0jnA",
+          "type": "poll",
+          "url": "https://www.youtube.com/channel/UCUpuq9JS7jitIcm9iBn0jnA/posts",
+          "publishedAt": "2026-12-01T11:02:59.185Z"
+        },
+        "Werset Dnia - Chrześcijański Serwis Biblijny": {
+          "status": "error",
+          "channelId": "UCyOvW5DuDLVq5XWFyijgtbw",
+          "error": "Brak formularza tworzenia posta na karcie /posts (kanał może wymagać włączenia zakładki Posty lub nie przełączył konta).",
+          "failedAt": "2026-12-01T11:03:18.733Z"
+        },
+        "Biblia Audio Christian Culture": {
+          "status": "error",
+          "channelId": "UCCqHRCEuSDhlRcvcQ6qM1Kw",
+          "error": "Brak formularza tworzenia posta na karcie /posts (kanał może wymagać włączenia zakładki Posty lub nie przełączył konta).",
+          "failedAt": "2026-12-01T11:03:38.243Z"
+        }
+      }
     }
   },
-  "promoIndex": 2,
-  "pollIndex": 0
+  "promoIndex": 3,
+  "pollIndex": 1
 }

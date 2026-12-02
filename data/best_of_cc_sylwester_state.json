@@ -2,11 +2,11 @@
   "campaignId": "best-of-cc-sylwester-2026",
   "youtubeUrl": "https://youtu.be/vuLnz8S8ABU",
   "spotifyUrl": "https://distrokid.com/hyperfollow/christianculture/the-best-of-christian-culture",
-  "lastXPostAt": "2026-11-24T16:37:01.735Z",
-  "xCount": 1,
-  "xVariantIdx": 1,
-  "lastTablicaPostAt": "2026-11-24T15:11:04.555Z",
-  "tablicaCount": 1,
+  "lastXPostAt": "2026-11-29T10:15:02.777Z",
+  "xCount": 2,
+  "xVariantIdx": 2,
+  "lastTablicaPostAt": "2026-11-29T10:15:02.777Z",
+  "tablicaCount": 2,
   "waSentGroups": {
     "120363368533590919@g.us": {
       "lastSentIso": "2026-11-24T15:11:04.555Z",
@@ -52,10 +52,293 @@
       "lastSentIso": "2026-11-26T16:15:05.076Z",
       "waveId": "wave-1-premiera",
       "groupName": "Radio CC Christian Culture TV"
+    },
+    "120363217285508754@g.us": {
+      "lastSentIso": "2026-11-29T10:15:02.777Z",
+      "waveId": "wave-1-premiera",
+      "groupName": "Tata i Mama - Chrześcijańscy Rodzice"
+    },
+    "120363207995713029@g.us": {
+      "lastSentIso": "2026-11-29T10:15:02.777Z",
+      "waveId": "wave-1-premiera",
+      "groupName": "Jeśli chcesz, pomodlę się o Ciebie"
+    },
+    "120363428844551891@g.us": {
+      "lastSentIso": "2026-11-29T16:15:02.549Z",
+      "waveId": "wave-1-premiera",
+      "groupName": "Inspiracje CC | cclite.pl"
+    },
+    "120363227786528130@g.us": {
+      "lastSentIso": "2026-11-29T16:15:02.549Z",
+      "waveId": "wave-1-premiera",
+      "groupName": "Biblijne Zasady Wiary"
+    },
+    "120363218005964341@g.us": {
+      "lastSentIso": "2026-11-30T10:15:02.418Z",
+      "waveId": "wave-1-premiera",
+      "groupName": "Chrześcijański Dom"
+    },
+    "120363217797943215@g.us": {
+      "lastSentIso": "2026-11-30T10:15:02.418Z",
+      "waveId": "wave-1-premiera",
+      "groupName": "Werset Dnia - CC Network"
+    },
+    "120363298372182865@g.us": {
+      "lastSentIso": "2026-11-30T16:15:03.087Z",
+      "waveId": "wave-1-premiera",
+      "groupName": "Muzyka Miłości"
+    },
+    "120363427337703435@g.us": {
+      "lastSentIso": "2026-11-30T16:15:03.087Z",
+      "waveId": "wave-1-premiera",
+      "groupName": "Aplikacja Christian Culture"
+    },
+    "120363206799448450@g.us": {
+      "lastSentIso": "2026-12-01T10:15:02.823Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "groupName": "Doświadczenia Mocy Bożej"
+    },
+    "120363404255791506@g.us": {
+      "lastSentIso": "2026-12-01T10:15:02.823Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "groupName": "Dzień Dobry"
+    },
+    "120363208685830452@g.us": {
+      "lastSentIso": "2026-12-01T16:15:02.476Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "groupName": "Buduj Swoją Wiarę"
+    },
+    "120363426392847190@g.us": {
+      "lastSentIso": "2026-12-01T16:15:02.476Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "groupName": "Klub Christian Culture"
     }
   },
   "waNazirLastSentAt": "2026-11-24T15:11:04.555Z",
   "history": [
+    {
+      "timestamp": "2026-12-01T16:15:02.476Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "ymd": "2026-12-01",
+      "x": {
+        "ok": false,
+        "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('main').locator('[data-testid=\"tweetButton\"], [data-testid=\"tweetButtonInline\"]').or(locator('main').getByRole('button', { name: /^(Post|Opublikuj)$/i })).last()\u001b[22m\n\u001b[2m    - locator resolved to <button disabled type=\"button\" data-slot=\"xds-button\" class=\"group x-button transition-colors h-9 text-body [&_svg:not([class*='size-'])]:size-[18px] bg-btn-primary text-inverted hover:bg-btn-primary-hover aria-expanded:bg-btn-primary-hover active:bg-btn-primary-pressed px-4 max-w-full overflow-clip\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    57 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+      },
+      "tablica": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_96h"
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363208685830452@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796141755477_pivvx",
+            "status": "pending"
+          },
+          "name": "Buduj Swoją Wiarę"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363426392847190@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796141755663_coq7c",
+            "status": "pending"
+          },
+          "name": "Klub Christian Culture"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-01T10:15:02.823Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "ymd": "2026-12-01",
+      "x": {
+        "ok": false,
+        "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('main').locator('[data-testid=\"tweetButton\"], [data-testid=\"tweetButtonInline\"]').or(locator('main').getByRole('button', { name: /^(Post|Opublikuj)$/i })).last()\u001b[22m\n\u001b[2m    - locator resolved to <button disabled type=\"button\" data-slot=\"xds-button\" class=\"group x-button transition-colors h-9 text-body [&_svg:not([class*='size-'])]:size-[18px] bg-btn-primary text-inverted hover:bg-btn-primary-hover aria-expanded:bg-btn-primary-hover active:bg-btn-primary-pressed px-4 max-w-full overflow-clip\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    57 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+      },
+      "tablica": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_96h"
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363206799448450@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796120155180_wctj7",
+            "status": "pending"
+          },
+          "name": "Doświadczenia Mocy Bożej"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363404255791506@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796120155362_bujvp",
+            "status": "pending"
+          },
+          "name": "Dzień Dobry"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T16:15:03.087Z",
+      "waveId": "wave-1-premiera",
+      "ymd": "2026-11-30",
+      "x": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_48h"
+      },
+      "tablica": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_96h"
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363298372182865@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796055303119_sokk6",
+            "status": "pending"
+          },
+          "name": "Muzyka Miłości"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363427337703435@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796055303348_ndv6b",
+            "status": "pending"
+          },
+          "name": "Aplikacja Christian Culture"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T10:15:02.418Z",
+      "waveId": "wave-1-premiera",
+      "ymd": "2026-11-30",
+      "x": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_48h"
+      },
+      "tablica": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_96h"
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363218005964341@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796033702440_mqkrf",
+            "status": "pending"
+          },
+          "name": "Chrześcijański Dom"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363217797943215@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796033702625_5bk69",
+            "status": "pending"
+          },
+          "name": "Werset Dnia - CC Network"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T16:15:02.549Z",
+      "waveId": "wave-1-premiera",
+      "ymd": "2026-11-29",
+      "x": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_48h"
+      },
+      "tablica": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_96h"
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363428844551891@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1795968902575_huptr",
+            "status": "pending"
+          },
+          "name": "Inspiracje CC | cclite.pl"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363227786528130@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1795968902783_2fzud",
+            "status": "pending"
+          },
+          "name": "Biblijne Zasady Wiary"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T10:15:02.777Z",
+      "waveId": "wave-1-premiera",
+      "ymd": "2026-11-29",
+      "x": {
+        "ok": true,
+        "screenshotPath": null
+      },
+      "tablica": {
+        "ok": true,
+        "docId": "7C8ug7mXjZ1UQAx0Le2y",
+        "voice": "wiolettarogowska",
+        "author": "Wioletta Rogowska",
+        "title": "🎁 Niespodzianka od Christian Culture: darmowy album „The Best of Christian Culture” (12 utworów MP3)",
+        "sourceUrl": "https://polskieradio.cc/?show_video_banner=1#wave-1-premiera-2026-11-29",
+        "imageUrl": "https://polskieradio.cc/images/promo/the-best-of-christian-culture-2026.jpg"
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363217285508754@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1795947320760_tyah3",
+            "status": "pending"
+          },
+          "name": "Tata i Mama - Chrześcijańscy Rodzice"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363207995713029@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1795947320917_uxmv6",
+            "status": "pending"
+          },
+          "name": "Jeśli chcesz, pomodlę się o Ciebie"
+        }
+      ]
+    },
     {
       "timestamp": "2026-11-26T16:15:05.076Z",
       "waveId": "wave-1-premiera",

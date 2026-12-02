@@ -3,7 +3,7 @@
   "series": "What's Up Prof? — Walter Veith & Martin Smith (Clash of Minds)",
   "scheduleOffsetHours": 48,
   "dailyCron": "CRON_TZ=Europe/Warsaw 0 15 * * *",
-  "lastRunAt": "2026-11-26T14:26:13.001Z",
+  "lastRunAt": "2026-12-01T14:22:51.162Z",
   "episodes": {
     "1": {
       "seq": 1,
@@ -879,6 +879,79 @@
         }
       },
       "scheduledYmd": "2026-11-28",
+      "scheduledTime": "15:00"
+    },
+    "13": {
+      "seq": 13,
+      "epCode": "013",
+      "completed": true,
+      "channels": {
+        "Personality Plus": {
+          "status": "ok",
+          "channelId": "UCSwb927uMg2PxIl_Aakht0Q",
+          "videoUrl": "https://youtu.be/hlAj4QNMpYM",
+          "title": "013. The Great Disappointment, 1844 & The Sanctuary | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-01T14:07:28.853Z"
+        },
+        "Biblia Audio Christian Culture": {
+          "status": "ok",
+          "channelId": "UCCqHRCEuSDhlRcvcQ6qM1Kw",
+          "videoUrl": "https://youtu.be/nv00rVEu4gI",
+          "title": "013. Wielkie Rozczarowanie, rok 1844 i Świątynia | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-01T14:09:37.400Z"
+        },
+        "Werset Dnia - Chrześcijański Serwis Biblijny": {
+          "status": "ok",
+          "channelId": "UCyOvW5DuDLVq5XWFyijgtbw",
+          "videoUrl": "https://youtu.be/mHKxq5DwA0E",
+          "title": "013. Wielkie Rozczarowanie, rok 1844 i Świątynia | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-01T14:11:45.434Z"
+        },
+        "Polskie Radio CHRISTIAN CULTURE": {
+          "status": "ok",
+          "channelId": "UCNnCdsJ-K6FXulZzXZHWkjQ",
+          "videoUrl": "https://youtu.be/tv0tOGqYNS4",
+          "title": "013. Wielkie Rozczarowanie, rok 1844 i Świątynia | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-01T14:14:01.690Z"
+        },
+        "Christian Culture TV": {
+          "status": "ok",
+          "channelId": "UCG5Y4dwJi5436Gu6QH3nNUQ",
+          "videoUrl": "https://youtu.be/fFUan8o1tfU",
+          "title": "013. Wielkie Rozczarowanie, rok 1844 i Świątynia | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-01T14:16:14.492Z"
+        },
+        "Osobowość +": {
+          "status": "ok",
+          "channelId": "UCHmPxDM2zzlUAf5ZvlotPLw",
+          "videoUrl": "https://youtu.be/im79ygNhoXY",
+          "title": "013. Wielkie Rozczarowanie, rok 1844 i Świątynia | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-01T14:18:24.120Z"
+        },
+        "CC Women": {
+          "status": "ok",
+          "channelId": "UC-LPFt-vmJCeap746DOWMgw",
+          "videoUrl": "https://youtu.be/R2y91yh8pRA",
+          "title": "013. Wielkie Rozczarowanie, rok 1844 i Świątynia | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-01T14:20:35.951Z"
+        },
+        "CC Men": {
+          "status": "ok",
+          "channelId": "UCUpuq9JS7jitIcm9iBn0jnA",
+          "videoUrl": "https://youtu.be/R4zHkHPuV8k",
+          "title": "013. Wielkie Rozczarowanie, rok 1844 i Świątynia | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-01T14:22:51.162Z"
+        }
+      },
+      "scheduledYmd": "2026-12-03",
       "scheduledTime": "15:00"
     }
   }

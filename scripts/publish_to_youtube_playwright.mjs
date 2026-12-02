@@ -384,18 +384,22 @@ async function uploadToYouTube({ videoPath, metaPath, visibility = 'public', hea
       const publicVisible = await page.locator('tp-yt-paper-radio-button[name="PUBLIC"], [name="PUBLIC"]').first().isVisible().catch(() => false);
       if (publicVisible) break;
 
-      // Jeśli na ekranie jest przełącznik Zarabianie / Monetization (dla kanałów monetyzowanych), włącz je automatycznie
+      // Jeśli na ekranie jest przełącznik Zarabianie / Monetization (dla kanałów monetyzowanych), ustaw je automatycznie
       try {
-        const monDropdown = page.locator('ytcp-video-monetization-basics ytcp-dropdown-trigger, ytcp-icon-button[aria-label*="Zarabianie"], ytcp-video-monetization-basics #select-monetization').first();
-        if (await monDropdown.isVisible().catch(() => false)) {
-          await monDropdown.click().catch(() => {});
-          await page.waitForTimeout(800);
-          const onOpt = page.locator('tp-yt-paper-radio-button:has-text("Włącz"), tp-yt-paper-radio-button:has-text("On")').first();
-          if (await onOpt.isVisible().catch(() => false)) {
-            await onOpt.click().catch(() => {});
-            const doneMon = page.locator('#save-button:has-text("Gotowe"), #save-button:has-text("Done")').first();
-            if (await doneMon.isVisible().catch(() => false)) await doneMon.click().catch(() => {});
-            await page.waitForTimeout(1000);
+        const isMonStep = await page.locator('ytcp-video-monetization-basics, :text("Reklamy na stronie odtwarzania filmu"):visible, :text("Określ, jak chcesz zarabiać"):visible, :text("Choose how you want to monetize"):visible').first().isVisible().catch(() => false);
+        const monDropdown = isMonStep
+          ? page.locator('ytcp-dropdown-trigger:has-text("Wybierz"):visible, ytcp-dropdown-trigger:has-text("Select"):visible, ytcp-video-monetization-basics ytcp-dropdown-trigger:visible').first()
+          : null;
+        if (monDropdown && await monDropdown.isVisible().catch(() => false)) {
+          await monDropdown.click({ force: true }).catch(() => {});
+          await page.waitForTimeout(1000);
+          const onOpt = page.locator('tp-yt-paper-radio-button:has-text("Włącz"):visible, tp-yt-paper-item:has-text("Włącz"):visible, [role="radio"]:has-text("Włącz"):visible, tp-yt-paper-radio-button:has-text("Wyłącz"):visible').first();
+          if (await onOpt.isVisible({ timeout: 4000 }).catch(() => false)) {
+            await onOpt.click({ force: true }).catch(() => {});
+            await page.waitForTimeout(800);
+            const doneMon = page.locator('#save-button:visible, ytcp-button:has-text("Gotowe"):visible, ytcp-button:has-text("Done"):visible').first();
+            if (await doneMon.isVisible().catch(() => false)) await doneMon.click({ force: true }).catch(() => {});
+            await page.waitForTimeout(1500);
           }
         }
         // Zgodność z wymogami reklamodawców (Ad suitability): "Żadne z powyższych" + "Prześlij ocenę"
@@ -411,12 +415,18 @@ async function uploadToYouTube({ videoPath, metaPath, visibility = 'public', hea
         }
       } catch {}
 
-      const nextBtn = page.locator('#next-button, button#next-button').first();
-      if (await nextBtn.isVisible().catch(() => false)) {
+      const nextBtn = page.locator('#next-button:not([aria-disabled="true"]), button#next-button:not([disabled])').first();
+      if (await nextBtn.isVisible({ timeout: 5000 }).catch(() => false)) {
         await nextBtn.click();
-        await page.waitForTimeout(1500);
+        await page.waitForTimeout(1800);
       } else {
-        break;
+        const visStep = page.locator('#step-badge-3, ytcp-stepper button:has-text("Widoczność"), ytcp-stepper button:has-text("Visibility")').first();
+        if (await visStep.isVisible().catch(() => false)) {
+          await visStep.click().catch(() => {});
+          await page.waitForTimeout(1500);
+        } else {
+          break;
+        }
       }
     }
 
