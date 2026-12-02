@@ -74,6 +74,12 @@
       '#ccWinApp button.cc-x{position:absolute;top:6px;right:6px;width:44px;height:44px;border:0;border-radius:50%;background:transparent;' +
       'color:rgba(243,229,200,.7);font-size:18px;cursor:pointer}#ccWinApp button.cc-x:hover{background:rgba(255,255,255,.08);color:#fff}' +
       '#ccWinApp a:focus-visible,#ccWinApp button:focus-visible{outline:3px solid #F3E5C8;outline-offset:2px}' +
+      'html[data-cc-omni-theme="light"] #ccWinApp{background:rgba(255,255,255,.97);border-color:rgba(15,23,42,.14);color:#0f172a;box-shadow:0 18px 50px rgba(0,0,0,.24)}' +
+      'html[data-cc-omni-theme="light"] #ccWinApp h2{color:#0f172a}' +
+      'html[data-cc-omni-theme="light"] #ccWinApp p{color:#475569}' +
+      'html[data-cc-omni-theme="light"] #ccWinApp a.cc-more{color:#d95f00}' +
+      'html[data-cc-omni-theme="light"] #ccWinApp button.cc-x{color:#475569}' +
+      'html[data-cc-omni-theme="light"] #ccWinApp button.cc-x:hover{background:rgba(15,23,42,.08);color:#0f172a}' +
       '@media (prefers-reduced-motion:reduce){#ccWinApp{transition:none;transform:none}}';
     document.head.appendChild(css);
 

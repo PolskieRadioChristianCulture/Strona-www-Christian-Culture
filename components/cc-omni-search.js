@@ -947,6 +947,43 @@
   let currentWallId = 'polska-radio';
   let applyWallGlobal = null;
   const WALL_KEY = 'cc_search_wallpaper';
+  const SURFACE_THEME_KEY = 'cc_omni_surface_theme';
+  let currentSurfaceTheme = 'dark';
+
+  function getSurfaceTheme() {
+    try {
+      const saved = localStorage.getItem(SURFACE_THEME_KEY);
+      if (saved === 'light' || saved === 'dark') return saved;
+    } catch (_) {}
+    return 'dark';
+  }
+
+  function syncSettingsThemeCards() {
+    const cards = document.querySelectorAll('.cc-settings-theme-card[data-surface-theme]');
+    cards.forEach((card) => {
+      const t = card.getAttribute('data-surface-theme');
+      const active = (t === currentSurfaceTheme);
+      card.classList.toggle('is-active', active);
+      card.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+  }
+
+  function applySurfaceTheme(theme) {
+    const next = (theme === 'light') ? 'light' : 'dark';
+    currentSurfaceTheme = next;
+    try { localStorage.setItem(SURFACE_THEME_KEY, next); } catch (_) {}
+    if (typeof document !== 'undefined') {
+      if (document.documentElement) {
+        document.documentElement.setAttribute('data-cc-omni-theme', next);
+      }
+      const overlay = document.getElementById('ccOmniOverlay');
+      if (overlay) {
+        overlay.setAttribute('data-cc-omni-theme', next);
+      }
+      syncSettingsThemeCards();
+    }
+    return next;
+  }
 
   const BIBLE_RAG_REGISTRY = [
   {
@@ -2886,6 +2923,103 @@
     }
   }
 
+  function ensureSettingsModal() {
+    if (typeof document === 'undefined') return;
+    if (document.getElementById('ccSettingsModalBackdrop')) return;
+    const modal = document.createElement('div');
+    modal.className = 'cc-settings-modal-backdrop';
+    modal.id = 'ccSettingsModalBackdrop';
+    modal.style.display = 'none';
+    modal.setAttribute('role', 'dialog');
+    modal.setAttribute('aria-modal', 'true');
+    modal.setAttribute('aria-labelledby', 'ccSettingsModalTitle');
+    modal.innerHTML = `
+      <div class="cc-settings-modal" id="ccOmniSettingsModal">
+        <div class="cc-settings-modal-head">
+          <div class="cc-settings-modal-title" id="ccSettingsModalTitle">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>
+            <span>Ustawienia wyszukiwarki</span>
+          </div>
+          <button type="button" class="cc-settings-modal-close" id="ccSettingsModalClose" aria-label="Zamknij ustawienia">×</button>
+        </div>
+        <div class="cc-settings-modal-body">
+          <div class="cc-settings-group">
+            <h3 class="cc-settings-label">Kolor belki i okien wyszukiwarki</h3>
+            <p class="cc-settings-desc">Wybierz wygląd paska wyszukiwania. Wszystkie okna, menu i karty automatycznie dostosują się do wybranego koloru.</p>
+            <div class="cc-settings-theme-grid">
+              <button type="button" class="cc-settings-theme-card" data-surface-theme="dark" aria-pressed="false">
+                <span class="cc-theme-preview cc-theme-preview-dark" aria-hidden="true">
+                  <span class="cc-tp-bar"></span>
+                  <span class="cc-tp-cards"><span></span><span></span></span>
+                </span>
+                <span class="cc-theme-meta">
+                  <strong>Czarny (domyślny)</strong>
+                  <small>Ciemna belka i nocne szkło okien</small>
+                </span>
+              </button>
+              <button type="button" class="cc-settings-theme-card" data-surface-theme="light" aria-pressed="false">
+                <span class="cc-theme-preview cc-theme-preview-light" aria-hidden="true">
+                  <span class="cc-tp-bar"></span>
+                  <span class="cc-tp-cards"><span></span><span></span></span>
+                </span>
+                <span class="cc-theme-meta">
+                  <strong>Biały</strong>
+                  <small>Jasna belka i jasne okna wyszukiwarki</small>
+                </span>
+              </button>
+            </div>
+          </div>
+          <div class="cc-settings-group cc-settings-wall-row">
+            <div>
+              <h3 class="cc-settings-label">Tło wyszukiwarki</h3>
+              <p class="cc-settings-desc">Zmień oficjalny motyw tła lub wgraj własne zdjęcie.</p>
+            </div>
+            <button type="button" class="cc-settings-wall-btn" id="ccSettingsOpenWallBtn">Zmień tło →</button>
+          </div>
+        </div>
+        <div class="cc-settings-modal-foot">
+          <button type="button" class="cc-settings-done-btn" id="ccSettingsDoneBtn">Gotowe</button>
+        </div>
+      </div>
+    `;
+    const targetRoot = document.getElementById('ccOmniOverlay') || document.body;
+    targetRoot.appendChild(modal);
+
+    modal.querySelector('#ccSettingsModalClose').addEventListener('click', closeSettingsModal);
+    modal.querySelector('#ccSettingsDoneBtn').addEventListener('click', closeSettingsModal);
+    modal.querySelector('#ccSettingsOpenWallBtn').addEventListener('click', () => {
+      closeSettingsModal();
+      openWallpaperModal();
+    });
+    modal.querySelectorAll('.cc-settings-theme-card[data-surface-theme]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        applySurfaceTheme(btn.getAttribute('data-surface-theme'));
+      });
+    });
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeSettingsModal();
+    });
+    syncSettingsThemeCards();
+  }
+
+  function openSettingsModal() {
+    ensureSettingsModal();
+    syncSettingsThemeCards();
+    const modal = document.getElementById('ccSettingsModalBackdrop');
+    if (modal) {
+      modal.style.display = 'flex';
+      document.body.style.overflow = 'hidden';
+    }
+  }
+
+  function closeSettingsModal() {
+    const modal = document.getElementById('ccSettingsModalBackdrop');
+    if (modal) {
+      modal.style.display = 'none';
+      document.body.style.overflow = '';
+    }
+  }
+
   function ensureShareModal() {
     if (typeof document === 'undefined') return;
     if (document.getElementById('ccShareCardModalBackdrop')) return;
@@ -4521,20 +4655,20 @@
         gap: 8px;
         min-height: 56px;
         padding: 0 8px 0 20px;
-        background: rgba(255, 255, 255, 0.15);
-        backdrop-filter: blur(16px);
-        -webkit-backdrop-filter: blur(16px);
+        background: rgba(8, 12, 22, 0.90);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
         color: #ffffff;
         border: 2px solid #FF7A00;
         border-radius: 30px;
-        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4), 0 0 20px rgba(255, 122, 0, 0.3);
-        transition: box-shadow 0.18s, border-color 0.18s, background-color 0.18s;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.55), 0 0 20px rgba(255, 122, 0, 0.28);
+        transition: box-shadow 0.18s, border-color 0.18s, background-color 0.18s, color 0.18s;
         box-sizing: border-box;
       }
       .cc-omni-field:focus-within, .cc-omni-field:hover {
         border-color: #FF8C33;
-        background: rgba(255, 255, 255, 0.22);
-        box-shadow: 0 12px 42px rgba(0, 0, 0, 0.5), 0 0 28px rgba(255, 140, 51, 0.45);
+        background: rgba(10, 15, 28, 0.96);
+        box-shadow: 0 12px 42px rgba(0, 0, 0, 0.65), 0 0 28px rgba(255, 140, 51, 0.42);
       }
       .cc-omni-search-icon {
         color: #FF7A00;
@@ -8329,6 +8463,442 @@
       .cc-mobile-edge .cc-edge-lang-divider { grid-column: 1 / -1 !important; width: 100% !important; height: 1px !important; background: rgba(196, 163, 90, 0.25) !important; margin: 6px 0 2px 0 !important; }
       .cc-mobile-edge .cc-edge-lang-group { grid-column: 1 / -1 !important; display: flex !important; flex-direction: row !important; justify-content: center !important; flex-wrap: wrap !important; gap: 6px 8px !important; width: 100% !important; }
 
+      /* =========================================================================
+         Okno Ustawień Wyszukiwarki (Wybór koloru belki i okien: Czarny / Biały)
+         ========================================================================= */
+      .cc-settings-modal-backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 1000000;
+        background: rgba(0, 0, 0, 0.78);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 16px;
+        box-sizing: border-box;
+      }
+      .cc-settings-modal {
+        width: 100%;
+        max-width: 540px;
+        background: rgba(10, 15, 28, 0.96);
+        border: 1px solid rgba(196, 163, 90, 0.34);
+        border-radius: 20px;
+        color: #F3E5C8;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+        overflow: hidden;
+      }
+      .cc-settings-modal-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 16px 20px;
+        border-bottom: 1px solid rgba(196, 163, 90, 0.18);
+      }
+      .cc-settings-modal-title {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 1.05rem;
+        font-weight: 700;
+        color: #E2CC9A;
+      }
+      .cc-settings-modal-title svg { color: #FF7A00; flex-shrink: 0; }
+      .cc-settings-modal-close {
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        background: rgba(255, 255, 255, 0.08);
+        color: #ffffff;
+        font-size: 1.25rem;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .cc-settings-modal-close:hover { background: rgba(255, 122, 0, 0.2); border-color: #FF7A00; }
+      .cc-settings-modal-body {
+        padding: 18px 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+      }
+      .cc-settings-label {
+        margin: 0 0 4px;
+        font-size: 0.94rem;
+        font-weight: 700;
+        color: #ffffff;
+      }
+      .cc-settings-desc {
+        margin: 0 0 12px;
+        font-size: 0.82rem;
+        line-height: 1.45;
+        color: rgba(243, 229, 200, 0.75);
+      }
+      .cc-settings-theme-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+      @media (max-width: 480px) {
+        .cc-settings-theme-grid { grid-template-columns: 1fr; }
+      }
+      .cc-settings-theme-card {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 12px;
+        min-height: 44px;
+        border-radius: 14px;
+        border: 1.5px solid rgba(196, 163, 90, 0.26);
+        background: rgba(16, 22, 38, 0.82);
+        color: #F3E5C8;
+        text-align: left;
+        cursor: pointer;
+        transition: border-color 0.18s, transform 0.18s, box-shadow 0.18s, background-color 0.18s;
+      }
+      .cc-settings-theme-card:hover {
+        border-color: rgba(255, 122, 0, 0.65);
+        transform: translateY(-1px);
+      }
+      .cc-settings-theme-card.is-active {
+        border-color: #FF7A00;
+        box-shadow: 0 0 0 2px rgba(255, 122, 0, 0.28);
+      }
+      .cc-theme-preview {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        padding: 10px;
+        border-radius: 10px;
+      }
+      .cc-theme-preview-dark {
+        background: #070b14;
+        border: 1px solid rgba(196, 163, 90, 0.25);
+      }
+      .cc-theme-preview-light {
+        background: #e9eef5;
+        border: 1px solid rgba(15, 23, 42, 0.14);
+      }
+      .cc-tp-bar {
+        display: block;
+        height: 12px;
+        border-radius: 999px;
+        border: 1.5px solid #FF7A00;
+      }
+      .cc-theme-preview-dark .cc-tp-bar { background: #0c1220; }
+      .cc-theme-preview-light .cc-tp-bar { background: #ffffff; }
+      .cc-tp-cards {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 6px;
+      }
+      .cc-tp-cards span {
+        display: block;
+        height: 22px;
+        border-radius: 6px;
+      }
+      .cc-theme-preview-dark .cc-tp-cards span {
+        background: #111829;
+        border: 1px solid rgba(196, 163, 90, 0.22);
+      }
+      .cc-theme-preview-light .cc-tp-cards span {
+        background: #ffffff;
+        border: 1px solid rgba(15, 23, 42, 0.12);
+      }
+      .cc-theme-meta strong { display: block; font-size: 0.88rem; color: #ffffff; }
+      .cc-theme-meta small { display: block; font-size: 0.75rem; color: rgba(243, 229, 200, 0.72); margin-top: 2px; }
+      .cc-settings-wall-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding-top: 14px;
+        border-top: 1px solid rgba(196, 163, 90, 0.18);
+      }
+      .cc-settings-wall-row .cc-settings-desc { margin: 0; }
+      .cc-settings-wall-btn {
+        min-height: 44px;
+        padding: 0 16px;
+        border-radius: 999px;
+        border: 1px solid rgba(196, 163, 90, 0.4);
+        background: rgba(255, 255, 255, 0.08);
+        color: #E2CC9A;
+        font-weight: 600;
+        font-size: 0.84rem;
+        cursor: pointer;
+        white-space: nowrap;
+      }
+      .cc-settings-wall-btn:hover { border-color: #FF7A00; color: #ffffff; }
+      .cc-settings-modal-foot {
+        display: flex;
+        justify-content: flex-end;
+        padding: 14px 20px;
+        border-top: 1px solid rgba(196, 163, 90, 0.18);
+      }
+      .cc-settings-done-btn {
+        min-height: 44px;
+        padding: 0 22px;
+        border: 0;
+        border-radius: 999px;
+        background: #FF7A00;
+        color: #ffffff;
+        font-weight: 700;
+        font-size: 0.9rem;
+        cursor: pointer;
+      }
+      .cc-settings-done-btn:hover { background: #FF8C33; }
+
+      /* =========================================================================
+         TRYB BIAŁY (JASNY) — Belka wyszukiwarki + wszystkie okna dopasowane
+         ========================================================================= */
+      #ccOmniOverlay[data-cc-omni-theme="light"] {
+        --omni-ink: #0f172a;
+        --omni-muted: #475569;
+        --omni-title: #1e293b;
+        --omni-line: rgba(15, 23, 42, 0.12);
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-field {
+        background: rgba(255, 255, 255, 0.97);
+        color: #0f172a;
+        border-color: #FF7A00;
+        box-shadow: 0 10px 32px rgba(0, 0, 0, 0.24), 0 0 18px rgba(255, 122, 0, 0.22);
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-field:focus-within,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-field:hover {
+        background: #ffffff;
+        border-color: #FF8C33;
+        box-shadow: 0 14px 40px rgba(0, 0, 0, 0.3), 0 0 24px rgba(255, 140, 51, 0.32);
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-field.cc-engine-google {
+        border-color: #4285F4;
+        box-shadow: 0 10px 32px rgba(66, 133, 244, 0.28);
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] #ccOmniInput {
+        color: #0f172a;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] #ccOmniInput::placeholder {
+        color: #64748b;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-field .cc-omni-btn {
+        color: #475569;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-field .cc-omni-btn:hover,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-field .cc-omni-btn:focus-visible {
+        color: #FF7A00;
+        background: rgba(255, 122, 0, 0.1);
+      }
+
+      /* Menu Wszystko, karty startowe, filtry i paski */
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-apps {
+        background: rgba(255, 255, 255, 0.97);
+        border: 1px solid rgba(15, 23, 42, 0.12);
+        box-shadow: 0 22px 54px rgba(0, 0, 0, 0.26);
+        color: #0f172a;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-apps-title {
+        color: #0f172a;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-apps-sec {
+        color: #64748b;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-apps-grid a {
+        color: #0f172a;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-apps-grid a:hover,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-apps-grid a:focus-visible {
+        background: rgba(255, 122, 0, 0.1);
+        color: #d95f00;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-app-ico {
+        background: #f1f5f9;
+        border-color: rgba(15, 23, 42, 0.1);
+      }
+
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-featured-section,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-continue,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-recents-bar,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-tags-bar {
+        background: rgba(255, 255, 255, 0.94);
+        border: 1px solid rgba(15, 23, 42, 0.12);
+        box-shadow: 0 14px 36px rgba(0, 0, 0, 0.18);
+        color: #0f172a;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-context-pill,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-feat-nav,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-feat-mode-btn,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-filter-chip,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-recent-pill,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-tag-chip {
+        background: #f8fafc;
+        border-color: rgba(15, 23, 42, 0.14);
+        color: #1e293b;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-feat-mode-btn.active,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-filter-chip.cc-active,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-filter-chip[aria-pressed="true"] {
+        background: #FF7A00;
+        border-color: #FF7A00;
+        color: #ffffff;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-feat-card,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-quick-card,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-continue-item {
+        background: #ffffff;
+        border: 1px solid rgba(15, 23, 42, 0.1);
+        color: #0f172a;
+        box-shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-feat-card:hover,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-quick-card:hover,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-continue-item:hover {
+        background: #fffaf5;
+        border-color: #FF7A00;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-feat-title,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-continue-title {
+        color: #0f172a;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-feat-desc,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-continue-sub,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-shortcut-label {
+        color: #475569;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-shortcut {
+        background: rgba(255, 255, 255, 0.94);
+        border-color: rgba(15, 23, 42, 0.12);
+        color: #0f172a;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-shortcut:hover {
+        background: #ffffff;
+        border-color: #FF7A00;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-feat-arrow {
+        background: #f1f5f9;
+        border-color: rgba(15, 23, 42, 0.12);
+        color: #334155;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-stream-bar {
+        background: #fff7ed;
+        border-color: rgba(255, 122, 0, 0.45);
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-stream-bar-title { color: #0f172a; }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-stream-station-btn {
+        background: #ffffff;
+        border-color: rgba(15, 23, 42, 0.14);
+        color: #1e293b;
+      }
+
+      /* Okno wyników wyszukiwania, podgląd i karty biblijne */
+      #ccOmniOverlay[data-cc-omni-theme="light"] #ccOmniModal.cc-has-query .cc-omni-body {
+        background: rgba(255, 255, 255, 0.96);
+        border: 1px solid rgba(15, 23, 42, 0.12);
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.24);
+        color: #0f172a;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-item {
+        background: #ffffff;
+        border-color: rgba(15, 23, 42, 0.08);
+        color: #0f172a;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-item:hover,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-item.cc-active {
+        background: rgba(255, 122, 0, 0.08);
+        border-color: rgba(255, 122, 0, 0.45);
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-item-title,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-preview-title,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-guide-topic {
+        color: #0f172a;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-item-desc,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-preview-desc,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-guide-summary,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-suggestion-desc {
+        color: #475569;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-preview-pane,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-guide,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-scripture-card {
+        background: #f8fafc;
+        border-color: rgba(15, 23, 42, 0.12);
+        color: #0f172a;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-scripture-quote { color: #0f172a; }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-guide-pill {
+        background: #ffffff;
+        border-color: rgba(15, 23, 42, 0.14);
+        color: #0f172a;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-google-go {
+        background: rgba(66, 133, 244, 0.1);
+        color: #0f172a;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-google-go b { color: #0f172a; }
+
+      /* Okna modalne (Ustawienia, Tapeta, Źródła) */
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-settings-modal,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-wallpaper-modal,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-sources-modal {
+        background: #ffffff;
+        border-color: rgba(15, 23, 42, 0.14);
+        color: #0f172a;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.3);
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-settings-modal-head,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-wallpaper-modal-head,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-sources-modal-head,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-settings-modal-foot,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-wallpaper-modal-foot {
+        background: #f8fafc;
+        border-color: rgba(15, 23, 42, 0.1);
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-settings-modal-title,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-wallpaper-modal-title,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-sources-title,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-settings-label,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-theme-meta strong {
+        color: #0f172a;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-settings-desc,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-theme-meta small,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-wallpaper-modal-desc,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-sources-intro {
+        color: #475569;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-settings-theme-card,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-wall-card {
+        background: #f8fafc;
+        border-color: rgba(15, 23, 42, 0.14);
+        color: #0f172a;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-settings-wall-row {
+        border-top-color: rgba(15, 23, 42, 0.1);
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-settings-wall-btn,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-btn-wall-reset-modal {
+        background: #ffffff;
+        border-color: rgba(15, 23, 42, 0.16);
+        color: #0f172a;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-settings-modal-close,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-wallpaper-modal-close,
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-sources-close {
+        background: rgba(15, 23, 42, 0.06);
+        border-color: rgba(15, 23, 42, 0.14);
+        color: #0f172a;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-sources-table th {
+        background: #f1f5f9;
+        color: #0f172a;
+      }
+      #ccOmniOverlay[data-cc-omni-theme="light"] .cc-sources-table td {
+        color: #1e293b;
+        border-bottom-color: rgba(15, 23, 42, 0.08);
+      }
+
 `;
     document.head.appendChild(style);
   }
@@ -8451,6 +9021,9 @@ ${isStandalonePage ? '' : `
               </button>
               <button type="button" id="ccOmniWallBtn" class="cc-omni-iconbtn" aria-label="Zmień tło wyszukiwarki" title="Zmień tło wyszukiwarki (wybierz motyw lub wgraj własne zdjęcie)">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></svg>
+              </button>
+              <button type="button" id="ccOmniSettingsBtn" class="cc-omni-iconbtn" aria-label="Ustawienia wyszukiwarki" title="Ustawienia wyszukiwarki (kolor belki i okien)">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>
               </button>
               <input type="file" id="ccOmniWallFile" accept="image/*" hidden>
             </div>
@@ -8723,6 +9296,16 @@ ${isStandalonePage ? '' : `
       wallBtn.addEventListener('click', (e) => {
         if (e) { e.preventDefault(); e.stopPropagation(); }
         openWallpaperModal();
+      });
+    }
+
+    applySurfaceTheme(getSurfaceTheme());
+
+    const settingsBtn = document.getElementById('ccOmniSettingsBtn');
+    if (settingsBtn) {
+      settingsBtn.addEventListener('click', (e) => {
+        if (e) { e.preventDefault(); e.stopPropagation(); }
+        openSettingsModal();
       });
     }
 
@@ -11129,6 +11712,10 @@ ${isStandalonePage ? '' : `
     openWallpaperModal: openWallpaperModal,
     closeWallpaperModal: closeWallpaperModal,
     renderWallpaperGrid: renderWallpaperGrid,
+    getSurfaceTheme: getSurfaceTheme,
+    setSurfaceTheme: applySurfaceTheme,
+    openSettingsModal: openSettingsModal,
+    closeSettingsModal: closeSettingsModal,
     drawBibleShareCard: drawBibleShareCard,
     openShareModal: openShareModal,
     closeShareModal: closeShareModal,
