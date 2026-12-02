@@ -33,7 +33,7 @@
     gap: 16px;
 }
 .nav-link {
-    color: #cbd5e1;
+    color: #E5E5E5;
     font-size: 0.88rem;
     font-weight: 600;
     text-decoration: none;
@@ -58,7 +58,7 @@
     border-radius: 50%;
     background: rgba(255, 255, 255, 0.08);
     border: 1px solid rgba(255, 255, 255, 0.18);
-    color: #cbd5e1;
+    color: #E5E5E5;
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -99,7 +99,7 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    color: #94a3b8;
+    color: #A3A3A3;
     text-decoration: none;
     font-size: 0.70rem;
     font-weight: 700;
@@ -160,7 +160,7 @@
 
 .btn-action-primary {
     background: linear-gradient(135deg, var(--cc-gold, #D4A94A), var(--cc-gold-soft, #E8C97A)) !important;
-    color: #0A0A0F !important;
+    color: #0A0A0A !important;
     border: none !important;
     box-shadow: 0 4px 14px rgba(212, 169, 74, 0.35) !important;
 }
@@ -180,7 +180,7 @@
 }
 
 .btn-action-follow {
-    background: linear-gradient(135deg, #2563eb, #1d4ed8) !important;
+    background: linear-gradient(135deg, #C4A35A, #A08040) !important;
     color: #fff !important;
     border: none !important;
     box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35) !important;
@@ -192,7 +192,7 @@
 .btn-action-follow.following {
     background: rgba(37, 99, 235, 0.25) !important;
     border: 1px solid rgba(37, 99, 235, 0.6) !important;
-    color: #93c5fd !important;
+    color: #E2CC9A !important;
 }
 
 .btn-action-heart {
@@ -222,7 +222,7 @@
     justify-content: center !important;
     background: rgba(255, 255, 255, 0.08) !important;
     border: 1px solid rgba(255, 255, 255, 0.2) !important;
-    color: #cbd5e1 !important;
+    color: #E5E5E5 !important;
     cursor: pointer !important;
     transition: all 0.2s ease !important;
     flex-shrink: 0 !important;

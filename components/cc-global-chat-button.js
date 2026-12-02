@@ -4,7 +4,7 @@
  * Plik: /components/cc-global-chat-button.js
  * 
  * Standard wdrożenia LUMI MESSENGER PREMIUM UI 2.0:
- * - Design System: Paleta kolorystyczna #0D1020, #15192B, #1D2235, #8547D8, #D8AD57
+ * - Design System: Paleta kolorystyczna #0A0A0A, #121212, #1A1A1A, #8547D8, #D8AD57
  * - Typografia: Inter / system-ui, czytelna hierarchia, min. 44x44px touch targets
  * - Architektura 6 stref:
  *   1. Nagłówek LUMI Messenger ✨ (Na żywo w Chrystusie, logo, notyfikacje, ustawienia, zamknij)
@@ -629,17 +629,17 @@
          LUMI MESSENGER PREMIUM UI 2.0 — DESIGN SYSTEM SPECIFICATION
          ══════════════════════════════════════════════════════════════════ */
       :root {
-        --lumi-bg-main: #0D1020;
-        --lumi-bg-panel: #15192B;
-        --lumi-card-surface: #1D2235;
+        --lumi-bg-main: #0A0A0A;
+        --lumi-bg-panel: #121212;
+        --lumi-card-surface: #1A1A1A;
         --lumi-accent: #8547D8;
         --lumi-accent-light: #B475F5;
         --lumi-gold: #D8AD57;
         --lumi-gold-light: #F2D17C;
-        --lumi-text-main: #F7F8FC;
-        --lumi-text-muted: #A5AEC4;
+        --lumi-text-main: #F5F5F5;
+        --lumi-text-muted: #A3A3A3;
         --lumi-status-online: #20C997;
-        --lumi-border: #343A50;
+        --lumi-border: #2A2A2A;
         --lumi-danger: #EF6474;
       }
 
@@ -686,14 +686,14 @@
       #ccVoiceBar { display: flex !important; align-items: center !important; gap: 10px !important; padding: 8px 12px !important; margin: 0 0 6px !important; border-radius: 14px !important; background: rgba(239,68,68,0.12) !important; border: 1px solid rgba(239,68,68,0.45) !important; color: #FECACA !important; font-weight: 700 !important; font-size: 0.85rem !important; }
       #ccVoiceBar[hidden] { display: none !important; }
       #ccVoiceBar .cc-rec-dot { width: 10px !important; height: 10px !important; border-radius: 50% !important; background: #EF4444 !important; }
-      #ccVoiceBar button { min-height: 44px !important; padding: 0 14px !important; border-radius: 999px !important; font-weight: 800 !important; cursor: pointer !important; border: 1px solid rgba(255,255,255,0.2) !important; background: transparent !important; color: #F7F8FC !important; }
+      #ccVoiceBar button { min-height: 44px !important; padding: 0 14px !important; border-radius: 999px !important; font-weight: 800 !important; cursor: pointer !important; border: 1px solid rgba(255,255,255,0.2) !important; background: transparent !important; color: #F5F5F5 !important; }
       #ccVoiceBar button.is-send { background: #FF7A00 !important; border: 0 !important; color: #fff !important; }
       #ccGlobalChatOverlay .cc-popover-item.is-media { border-color: rgba(216,173,87,0.45) !important; }
       /* @007 (L0 23.11.2026): reakcje, menu wiadomości, „pisze…” */
       #ccGlobalChatOverlay .cc-msg-reactions { display: flex !important; flex-wrap: wrap !important; gap: 6px !important; margin-top: 6px !important; }
       #ccGlobalChatOverlay .cc-react-chip {
         min-height: 44px !important; min-width: 44px !important; padding: 0 12px !important; border-radius: 999px !important; cursor: pointer !important;
-        border: 1px solid rgba(255,255,255,0.14) !important; background: rgba(255,255,255,0.05) !important; color: #F7F8FC !important;
+        border: 1px solid rgba(255,255,255,0.14) !important; background: rgba(255,255,255,0.05) !important; color: #F5F5F5 !important;
         font-size: 0.85rem !important; display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 4px !important;
         touch-action: manipulation !important;
       }
@@ -717,15 +717,15 @@
       }
       #ccChatSheet { position: absolute !important; inset: 0 !important; z-index: 61 !important; display: flex !important; align-items: flex-end !important; justify-content: center !important; background: rgba(5,7,15,0.7) !important; padding: 12px !important; }
       #ccChatSheet[hidden] { display: none !important; }
-      #ccChatSheet .cc-sheet-card { width: 100% !important; max-width: 460px !important; background: #111628 !important; color: #F7F8FC !important; border: 1px solid rgba(216,173,87,0.45) !important; border-radius: 20px !important; padding: 16px !important; }
+      #ccChatSheet .cc-sheet-card { width: 100% !important; max-width: 460px !important; background: #111628 !important; color: #F5F5F5 !important; border: 1px solid rgba(216,173,87,0.45) !important; border-radius: 20px !important; padding: 16px !important; }
       #ccChatSheet h3 { margin: 0 0 10px !important; font-size: 1rem !important; color: #F2D17C !important; }
-      #ccChatSheet .cc-sheet-btn { display: flex !important; align-items: center !important; gap: 10px !important; width: 100% !important; min-height: 52px !important; padding: 0 14px !important; margin-bottom: 6px !important; border-radius: 12px !important; border: 1px solid rgba(255,255,255,0.08) !important; background: rgba(255,255,255,0.04) !important; color: #F7F8FC !important; font-size: 0.95rem !important; font-weight: 600 !important; text-align: left !important; cursor: pointer !important; }
+      #ccChatSheet .cc-sheet-btn { display: flex !important; align-items: center !important; gap: 10px !important; width: 100% !important; min-height: 52px !important; padding: 0 14px !important; margin-bottom: 6px !important; border-radius: 12px !important; border: 1px solid rgba(255,255,255,0.08) !important; background: rgba(255,255,255,0.04) !important; color: #F5F5F5 !important; font-size: 0.95rem !important; font-weight: 600 !important; text-align: left !important; cursor: pointer !important; }
       #ccChatSheet .cc-sheet-btn.is-danger { color: #FCA5A5 !important; }
-      #ccChatSheet textarea { width: 100% !important; min-height: 110px !important; border-radius: 12px !important; padding: 10px !important; background: #0D1020 !important; color: #FFF !important; border: 1px solid rgba(216,173,87,0.45) !important; font: inherit !important; font-size: 0.95rem !important; box-sizing: border-box !important; }
+      #ccChatSheet textarea { width: 100% !important; min-height: 110px !important; border-radius: 12px !important; padding: 10px !important; background: #0A0A0A !important; color: #FFF !important; border: 1px solid rgba(216,173,87,0.45) !important; font: inherit !important; font-size: 0.95rem !important; box-sizing: border-box !important; }
       #ccChatSheet .cc-sheet-row { display: flex !important; gap: 8px !important; margin-top: 10px !important; }
       #ccChatSheet .cc-sheet-row button { flex: 1 !important; min-height: 48px !important; border-radius: 999px !important; font-weight: 800 !important; cursor: pointer !important; border: 1px solid rgba(255,255,255,0.18) !important; background: transparent !important; color: #E5E7EB !important; }
-      #ccChatSheet .cc-sheet-row button.is-primary { background: linear-gradient(135deg,#D8AD57,#B58A38) !important; color: #0D1020 !important; border: 0 !important; }
-      #ccChatSheet .cc-sheet-note { font-size: 0.8rem !important; color: #A5AEC4 !important; margin: 0 0 8px !important; }
+      #ccChatSheet .cc-sheet-row button.is-primary { background: linear-gradient(135deg,#D8AD57,#B58A38) !important; color: #0A0A0A !important; border: 0 !important; }
+      #ccChatSheet .cc-sheet-note { font-size: 0.8rem !important; color: #A3A3A3 !important; margin: 0 0 8px !important; }
       /* @007 (L0 23.11.2026): daty między wiadomościami i separator „Nowe wiadomości” */
       #ccGlobalChatOverlay .cc-chat-day-sep { display: flex !important; justify-content: center !important; margin: 10px 0 4px !important; }
       #ccGlobalChatOverlay .cc-chat-day-sep span {
@@ -744,12 +744,12 @@
       @media (min-width: 768px) { #ccLumiOnboarding { align-items: center !important; } }
       #ccLumiOnboarding .lumi-ob-card {
         width: 100% !important; max-width: 460px !important; max-height: 100% !important; overflow-y: auto !important;
-        overscroll-behavior: contain !important; background: #111628 !important; color: #F7F8FC !important;
+        overscroll-behavior: contain !important; background: #111628 !important; color: #F5F5F5 !important;
         border: 1px solid rgba(216, 173, 87, 0.5) !important; border-radius: 22px !important; padding: 18px 16px 14px !important;
         box-shadow: 0 -12px 40px rgba(0, 0, 0, 0.6) !important; font-size: 0.92rem !important;
       }
       #ccLumiOnboarding h2 { margin: 0 0 4px !important; font-size: 1.15rem !important; color: #F2D17C !important; }
-      #ccLumiOnboarding .lumi-ob-lead { margin: 0 0 14px !important; color: #A5AEC4 !important; font-size: 0.85rem !important; line-height: 1.45 !important; }
+      #ccLumiOnboarding .lumi-ob-lead { margin: 0 0 14px !important; color: #A3A3A3 !important; font-size: 0.85rem !important; line-height: 1.45 !important; }
       #ccLumiOnboarding .lumi-ob-row {
         display: flex !important; align-items: center !important; gap: 12px !important; padding: 12px !important; margin-bottom: 8px !important;
         border-radius: 14px !important; background: rgba(255, 255, 255, 0.04) !important; border: 1px solid rgba(255, 255, 255, 0.08) !important;
@@ -757,7 +757,7 @@
       #ccLumiOnboarding .lumi-ob-ico { font-size: 1.5rem !important; width: 34px !important; text-align: center !important; flex-shrink: 0 !important; }
       #ccLumiOnboarding .lumi-ob-txt { flex: 1 !important; min-width: 0 !important; }
       #ccLumiOnboarding .lumi-ob-txt strong { display: block !important; font-size: 0.92rem !important; }
-      #ccLumiOnboarding .lumi-ob-txt span { display: block !important; font-size: 0.78rem !important; color: #A5AEC4 !important; line-height: 1.4 !important; margin-top: 2px !important; }
+      #ccLumiOnboarding .lumi-ob-txt span { display: block !important; font-size: 0.78rem !important; color: #A3A3A3 !important; line-height: 1.4 !important; margin-top: 2px !important; }
       #ccLumiOnboarding .lumi-ob-btn {
         min-height: 44px !important; min-width: 88px !important; padding: 0 14px !important; border-radius: 999px !important; border: 0 !important;
         background: #FF7A00 !important; color: #FFFFFF !important; font-weight: 800 !important; font-size: 0.82rem !important; cursor: pointer !important; flex-shrink: 0 !important;
@@ -768,11 +768,11 @@
       #ccLumiOnboarding .lumi-ob-actions { display: flex !important; gap: 10px !important; margin-top: 12px !important; }
       #ccLumiOnboarding .lumi-ob-primary {
         flex: 1 !important; min-height: 48px !important; border-radius: 999px !important; border: 0 !important; cursor: pointer !important;
-        background: linear-gradient(135deg, #D8AD57, #B58A38) !important; color: #0D1020 !important; font-weight: 800 !important; font-size: 0.95rem !important;
+        background: linear-gradient(135deg, #D8AD57, #B58A38) !important; color: #0A0A0A !important; font-weight: 800 !important; font-size: 0.95rem !important;
       }
       #ccLumiOnboarding .lumi-ob-later {
         min-height: 48px !important; padding: 0 16px !important; border-radius: 999px !important; cursor: pointer !important;
-        background: transparent !important; color: #A5AEC4 !important; border: 1px solid rgba(255, 255, 255, 0.18) !important; font-weight: 700 !important;
+        background: transparent !important; color: #A3A3A3 !important; border: 1px solid rgba(255, 255, 255, 0.18) !important; font-weight: 700 !important;
       }
       /* @007 (L0 23.11.2026): przy otwartym czacie przewija się tylko czat, nigdy strona pod nim. */
       html.cc-chat-scroll-lock,
@@ -909,7 +909,7 @@
         backdrop-filter: blur(12px) !important;
         -webkit-backdrop-filter: blur(12px) !important;
         border: 1px solid rgba(196, 163, 90, 0.45) !important;
-        color: #f8fafc !important;
+        color: #F5F5F5 !important;
         font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
         font-size: 12px !important;
         font-weight: 600 !important;
@@ -1063,7 +1063,7 @@
         right: 0 !important;
         width: 290px !important;
         max-width: calc(100vw - 36px) !important;
-        background: var(--cc-teaser-bg, linear-gradient(145deg, rgba(21, 25, 43, 0.98), rgba(13, 16, 32, 0.98))) !important;
+        background: var(--cc-teaser-bg, linear-gradient(145deg, rgba(18, 18, 18, 0.98), rgba(10, 10, 10, 0.98))) !important;
         border: 1px solid var(--cc-teaser-border, var(--lumi-border)) !important;
         border-radius: 20px !important;
         padding: 12px 14px !important;
@@ -1115,7 +1115,7 @@
         object-fit: cover !important;
         object-position: center top !important;
         border: 2px solid var(--cc-teaser-ring, var(--lumi-gold)) !important;
-        background: var(--cc-teaser-avatar-bg, #15192B) !important;
+        background: var(--cc-teaser-avatar-bg, #121212) !important;
       }
 
       .cc-chat-teaser-online {
@@ -1257,8 +1257,8 @@
         max-width: calc(100vw - 32px) !important;
         height: 860px !important;
         max-height: calc(100vh - 40px) !important;
-        background: #0D1020 !important;
-        border: 1px solid #343A50 !important;
+        background: #0A0A0A !important;
+        border: 1px solid #2A2A2A !important;
         border-radius: 24px !important;
         box-shadow: 0 28px 80px rgba(0, 0, 0, 0.9), 0 0 35px rgba(133, 71, 216, 0.28), inset 0 1px 1px rgba(255, 255, 255, 0.08) !important;
         display: flex !important;
@@ -1269,7 +1269,7 @@
         opacity: 0 !important;
         transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.25s ease !important;
         font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
-        color: #F7F8FC !important;
+        color: #F5F5F5 !important;
       }
 
       .cc-chat-drawer-overlay.is-open .cc-chat-drawer {
@@ -1290,7 +1290,7 @@
       .cc-thread { margin: 4px 0 2px; }
       .cc-thread-toggle { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 12px 0 6px; border-radius: 999px; border: 1px solid rgba(216,173,87,0.35); background: rgba(216,173,87,0.08); color: #F2D17C; font: 700 0.78rem/1 inherit; cursor: pointer; }
       .cc-thread-faces { display: inline-flex; }
-      .cc-thread-faces img { width: 22px; height: 22px; border-radius: 50%; object-fit: cover; border: 1.5px solid #0D1020; margin-left: -6px; }
+      .cc-thread-faces img { width: 22px; height: 22px; border-radius: 50%; object-fit: cover; border: 1.5px solid #0A0A0A; margin-left: -6px; }
       .cc-thread-faces img:first-child { margin-left: 0; }
       .cc-thread-list { margin: 6px 0 0 14px; padding-left: 12px; border-left: 2px solid rgba(216,173,87,0.6); display: flex; flex-direction: column; gap: 4px; }
       .cc-thread-item { display: flex; align-items: flex-start; gap: 8px; min-height: 44px; padding: 6px 8px; border-radius: 12px; border: 0; background: rgba(255,255,255,0.04); color: #E5E7EB; text-align: left; font-size: 0.8rem; line-height: 1.35; cursor: pointer; }
@@ -1308,7 +1308,7 @@
         height: 11px;
         border-radius: 50%;
         background: #22C55E;
-        border: 2px solid #0D1020;
+        border: 2px solid #0A0A0A;
         box-shadow: 0 0 0 1px rgba(34, 197, 94, 0.45), 0 0 8px rgba(34, 197, 94, 0.55);
         pointer-events: none;
         animation: ccOnlinePop 0.35s ease-out;
@@ -1329,7 +1329,7 @@
         align-items: center !important;
         justify-content: space-between !important;
         padding: 10px 14px 8px 14px !important;
-        background: #0D1020 !important;
+        background: #0A0A0A !important;
         border-bottom: none !important;
         min-height: 58px !important;
         box-sizing: border-box !important;
@@ -1376,7 +1376,7 @@
         font-size: 1.15rem !important;
         font-weight: 700 !important;
         letter-spacing: -0.01em !important;
-        color: #F7F8FC !important;
+        color: #F5F5F5 !important;
         display: flex !important;
         align-items: center !important;
         gap: 5px !important;
@@ -1391,7 +1391,7 @@
       .cc-chat-header-sub {
         font-size: 0.74rem !important;
         font-weight: 500 !important;
-        color: #A5AEC4 !important;
+        color: #A3A3A3 !important;
         display: flex !important;
         align-items: center !important;
         gap: 6px !important;
@@ -1420,9 +1420,9 @@
         min-width: 44px !important;
         min-height: 44px !important;
         border-radius: 50% !important;
-        border: 1px solid #343A50 !important;
-        background: #1D2235 !important;
-        color: #A5AEC4 !important;
+        border: 1px solid #2A2A2A !important;
+        background: #1A1A1A !important;
+        color: #A3A3A3 !important;
         cursor: pointer !important;
         display: inline-flex !important;
         align-items: center !important;
@@ -1454,8 +1454,8 @@
         gap: 8px !important;
         padding: 4px 12px !important;
         margin: 2px 14px 4px 14px !important;
-        background: #15192B !important;
-        border: 1px solid #343A50 !important;
+        background: #121212 !important;
+        border: 1px solid #2A2A2A !important;
         border-radius: 999px !important;
         min-height: 40px !important;
         flex-shrink: 0 !important;
@@ -1565,7 +1565,7 @@
         margin: 0 !important;
         gap: 5px !important;
         padding: 6px 12px !important;
-        background: #0D1020 !important;
+        background: #0A0A0A !important;
         border-bottom: 1px solid rgba(196, 163, 90, 0.2) !important;
         flex-shrink: 0 !important;
       }
@@ -1577,7 +1577,7 @@
         border-radius: 12px !important;
         border: 1px solid rgba(255, 255, 255, 0.06) !important;
         background: #141B2D !important;
-        color: #A5AEC4 !important;
+        color: #A3A3A3 !important;
         font-family: inherit !important;
         font-size: 0.7rem !important;
         font-weight: 600 !important;
@@ -1594,7 +1594,7 @@
       }
 
       .cc-chat-nav-tab:hover {
-        color: #F7F8FC !important;
+        color: #F5F5F5 !important;
         border-color: rgba(196, 163, 90, 0.45) !important;
       }
 
@@ -1647,7 +1647,7 @@
         flex: 1;
         min-height: 0;
         overflow-y: auto;
-        background: #0D1020;
+        background: #0A0A0A;
       }
 
       .cc-chat-tab-panel.is-active {
@@ -1660,7 +1660,7 @@
         align-items: center !important;
         gap: 8px !important;
         padding: 8px 14px 6px 14px !important;
-        background: #0D1020 !important;
+        background: #0A0A0A !important;
         border-bottom: 1px solid rgba(52, 58, 80, 0.55) !important;
         flex-shrink: 0 !important;
       }
@@ -1670,9 +1670,9 @@
         min-height: 44px !important;
         padding: 6px 10px !important;
         border-radius: 12px !important;
-        border: 1px solid #343A50 !important;
-        background: #15192B !important;
-        color: #A5AEC4 !important;
+        border: 1px solid #2A2A2A !important;
+        background: #121212 !important;
+        color: #A3A3A3 !important;
         font-size: 0.8rem !important;
         font-weight: 700 !important;
         font-family: inherit !important;
@@ -1703,7 +1703,7 @@
         align-items: stretch !important;
         gap: 6px !important;
         padding: 8px 14px !important;
-        background: rgba(21, 25, 43, 0.92) !important;
+        background: rgba(18, 18, 18, 0.92) !important;
         border-bottom: 1px solid rgba(133, 71, 216, 0.35) !important;
         flex-shrink: 0 !important;
       }
@@ -1725,8 +1725,8 @@
         min-width: 0 !important;
         padding: 5px 8px !important;
         border-radius: 12px !important;
-        border: 1.5px solid #343A50 !important;
-        background: #1D2235 !important;
+        border: 1.5px solid #2A2A2A !important;
+        background: #1A1A1A !important;
         color: #E2E8F0 !important;
         display: flex !important;
         align-items: center !important;
@@ -1773,7 +1773,7 @@
         height: 8px !important;
         border-radius: 50% !important;
         background: #20C997 !important;
-        border: 1.5px solid #1D2235 !important;
+        border: 1.5px solid #1A1A1A !important;
       }
 
       .cc-asst-pick-meta {
@@ -1794,7 +1794,7 @@
 
       .cc-asst-pick-role {
         font-size: 0.64rem !important;
-        color: #A5AEC4 !important;
+        color: #A3A3A3 !important;
         white-space: nowrap !important;
         overflow: hidden !important;
         text-overflow: ellipsis !important;
@@ -1808,14 +1808,14 @@
         padding: 8px 10px !important;
         margin: 4px 0 6px 0 !important;
         border-radius: 12px !important;
-        background: rgba(21, 25, 43, 0.9) !important;
+        background: rgba(18, 18, 18, 0.9) !important;
         border: 1px solid rgba(52, 58, 80, 0.75) !important;
       }
 
       .cc-public-mode-title {
         font-size: 0.82rem !important;
         font-weight: 700 !important;
-        color: #F7F8FC !important;
+        color: #F5F5F5 !important;
         display: flex !important;
         align-items: center !important;
         gap: 6px !important;
@@ -1933,7 +1933,7 @@
 
       .cc-daily-dialogue-host-names {
         font-size: 0.72rem !important;
-        color: #B8C0D4 !important;
+        color: #A3A3A3 !important;
         font-weight: 600 !important;
         white-space: nowrap !important;
         overflow: hidden !important;
@@ -1948,9 +1948,9 @@
         padding: 0 !important;
         border-radius: 20px !important;
         overflow: hidden !important;
-        border: 1px solid #343A50 !important;
+        border: 1px solid #2A2A2A !important;
         box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6) !important;
-        background: #15192B !important;
+        background: #121212 !important;
         line-height: 0 !important;
         transition: all 0.25s ease !important;
         flex-shrink: 0 !important;
@@ -2118,7 +2118,7 @@
         height: 8px !important;
         border-radius: 50% !important;
         background: #20C997 !important;
-        border: 1.5px solid #0D1020 !important;
+        border: 1.5px solid #0A0A0A !important;
       }
 
       .cc-active-asst-meta {
@@ -2135,7 +2135,7 @@
 
       .cc-active-asst-role {
         font-size: 0.8rem !important;
-        color: #A5AEC4 !important;
+        color: #A3A3A3 !important;
       }
 
       .cc-asst-toggle-showcase-btn {
@@ -2233,11 +2233,11 @@
       .cc-quick-card {
         display: flex !important;
         align-items: center !important;
-        background: #1D2235 !important;
+        background: #1A1A1A !important;
         border-radius: 14px !important;
         padding: 4px 12px 4px 5px !important;
         min-height: 48px !important;
-        color: #F7F8FC !important;
+        color: #F5F5F5 !important;
         text-decoration: none !important;
         cursor: pointer !important;
         transition: transform 0.18s ease, box-shadow 0.18s ease !important;
@@ -2270,7 +2270,7 @@
         overflow: hidden !important;
         flex-shrink: 0 !important;
         margin-right: 10px !important;
-        background: #0D1020 !important;
+        background: #0A0A0A !important;
       }
 
       .cc-qc-thumb-img {
@@ -2299,14 +2299,14 @@
 
       .cc-qc-desc {
         font-size: 0.70rem !important;
-        color: #A5AEC4 !important;
+        color: #A3A3A3 !important;
         white-space: nowrap !important;
         overflow: hidden !important;
         text-overflow: ellipsis !important;
       }
 
       .cc-qc-arrow {
-        color: #A5AEC4 !important;
+        color: #A3A3A3 !important;
         font-size: 1.15rem !important;
         margin-left: 6px !important;
         font-weight: 600 !important;
@@ -2318,7 +2318,7 @@
         align-self: center;
         background: rgba(133, 71, 216, 0.25) !important;
         border: 1px solid rgba(133, 71, 216, 0.5) !important;
-        color: #F7F8FC !important;
+        color: #F5F5F5 !important;
         border-radius: 999px !important;
         padding: 4px 14px !important;
         font-size: 0.74rem !important;
@@ -2332,8 +2332,8 @@
       .cc-chat-composer-premium {
         position: sticky !important;
         bottom: 0 !important;
-        background: #0D1020 !important;
-        border-top: 1px solid #1D2235 !important;
+        background: #0A0A0A !important;
+        border-top: 1px solid #1A1A1A !important;
         padding: 6px 14px calc(6px + env(safe-area-inset-bottom, 0px)) 14px !important;
         flex-shrink: 0 !important;
         z-index: 10 !important;
@@ -2388,7 +2388,7 @@
         border-radius: 12px !important;
         border: 1px solid rgba(255, 255, 255, 0.08) !important;
         background: rgba(255, 255, 255, 0.04) !important;
-        color: #F7F8FC !important;
+        color: #F5F5F5 !important;
         font-size: 1rem !important;
         font-weight: 600 !important;
         text-align: left !important;
@@ -2408,8 +2408,8 @@
         min-width: 44px !important;
         min-height: 44px !important;
         border-radius: 50% !important;
-        background: #1D2235 !important;
-        border: 1.5px solid #343A50 !important;
+        background: #1A1A1A !important;
+        border: 1.5px solid #2A2A2A !important;
         color: #FFFFFF !important;
         font-size: 1.3rem !important;
         font-weight: 400 !important;
@@ -2430,7 +2430,7 @@
 
       .cc-composer-input-wrap {
         flex: 1 !important;
-        background: #0D1020 !important;
+        background: #0A0A0A !important;
         border: 1px solid rgba(216, 173, 87, 0.45) !important;
         border-radius: 999px !important;
         display: flex !important;
@@ -2500,7 +2500,7 @@
       .cc-composer-mic-btn {
         background: transparent !important;
         border: none !important;
-        color: #A5AEC4 !important;
+        color: #A3A3A3 !important;
         cursor: pointer !important;
         min-width: 44px !important;
         min-height: 44px !important;
@@ -2595,7 +2595,7 @@
         align-items: center !important;
         gap: 6px !important;
         font-size: 0.72rem !important;
-        color: #A5AEC4 !important;
+        color: #A3A3A3 !important;
       }
 
       .cc-chat-msg-sender {
@@ -2608,14 +2608,14 @@
       }
 
       .cc-chat-msg-bubble {
-        background: #1D2235 !important;
-        border: 1px solid #343A50 !important;
+        background: #1A1A1A !important;
+        border: 1px solid #2A2A2A !important;
         border-radius: 16px !important;
         border-top-left-radius: 4px !important;
         padding: 10px 14px !important;
         font-size: 0.84rem !important;
         line-height: 1.45 !important;
-        color: #F7F8FC !important;
+        color: #F5F5F5 !important;
         box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25) !important;
         word-break: break-word !important;
       }
@@ -2671,7 +2671,7 @@
         display: flex !important;
         flex-direction: column !important;
         gap: 10px !important;
-        background: #0D1020 !important;
+        background: #0A0A0A !important;
       }
 
       .cc-section-headline {
@@ -2686,12 +2686,12 @@
         display: flex !important;
         align-items: center !important;
         gap: 12px !important;
-        background: #1D2235 !important;
-        border: 1px solid #343A50 !important;
+        background: #1A1A1A !important;
+        border: 1px solid #2A2A2A !important;
         border-radius: 14px !important;
         padding: 10px 14px !important;
         text-decoration: none !important;
-        color: #F7F8FC !important;
+        color: #F5F5F5 !important;
         cursor: pointer !important;
         transition: all 0.18s ease !important;
         min-height: 52px !important;
@@ -2733,7 +2733,7 @@
 
       .cc-card-sub {
         font-size: 0.73rem !important;
-        color: #A5AEC4 !important;
+        color: #A3A3A3 !important;
         line-height: 1.3 !important;
       }
 
@@ -2743,7 +2743,7 @@
 
       .cc-chat-search-input {
         width: 100% !important;
-        background: #15192B !important;
+        background: #121212 !important;
         border: 1px solid rgba(216, 173, 87, 0.45) !important;
         border-radius: 999px !important;
         padding: 10px 16px !important;
@@ -3775,7 +3775,7 @@
             </a>
 
             <a href="tel:+48730958583" class="cc-card-item">
-              <div class="cc-card-icon" style="background:rgba(56,189,248,0.18);color:#38BDF8;">📞</div>
+              <div class="cc-card-icon" style="background:rgba(56,189,248,0.18);color:#E2CC9A;">📞</div>
               <div class="cc-card-info">
                 <span class="cc-card-title">Infolinia Nadzieja</span>
                 <span class="cc-card-sub">Pomoc, rozmowa i wsparcie • +48 730 958 583</span>
@@ -3840,7 +3840,7 @@
             </a>
 
             <a href="/mojabiblia" class="cc-card-item">
-              <div class="cc-card-icon" style="background:rgba(56,189,248,0.18);color:#38BDF8;">📖</div>
+              <div class="cc-card-icon" style="background:rgba(56,189,248,0.18);color:#E2CC9A;">📖</div>
               <div class="cc-card-info">
                 <span class="cc-card-title">Interlinearna MojaBiblia</span>
                 <span class="cc-card-sub">Kody Stronga, morfologia i 4 polskie przekłady</span>
@@ -3918,8 +3918,8 @@
                 <input type="checkbox" id="ccQuietToggle" style="width:24px;height:24px;min-width:24px;min-height:24px;accent-color:#D8AD57;cursor:pointer;" aria-label="Włącz godziny ciszy">
               </div>
               <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:0.84rem;color:var(--lumi-text-main);">
-                <label for="ccQuietStart">od</label><input type="time" id="ccQuietStart" value="22:00" style="min-height:44px;border-radius:10px;padding:0 8px;background:#0D1020;color:#fff;border:1px solid rgba(216,173,87,0.45);">
-                <label for="ccQuietEnd">do</label><input type="time" id="ccQuietEnd" value="07:00" style="min-height:44px;border-radius:10px;padding:0 8px;background:#0D1020;color:#fff;border:1px solid rgba(216,173,87,0.45);">
+                <label for="ccQuietStart">od</label><input type="time" id="ccQuietStart" value="22:00" style="min-height:44px;border-radius:10px;padding:0 8px;background:#0A0A0A;color:#fff;border:1px solid rgba(216,173,87,0.45);">
+                <label for="ccQuietEnd">do</label><input type="time" id="ccQuietEnd" value="07:00" style="min-height:44px;border-radius:10px;padding:0 8px;background:#0A0A0A;color:#fff;border:1px solid rgba(216,173,87,0.45);">
               </div>
               <span id="ccQuietStatus" style="font-size:0.74rem;color:var(--lumi-text-muted);" aria-live="polite"></span>
             </div>
@@ -4328,7 +4328,7 @@
         } else if (/\/(akademia|kurscodzienny|dobrze|modlitwa)/.test(path)) {
           accentRgb = { r: 217, g: 119, b: 6 }; // Akademia / Kurs (#d97706)
         } else if (/\/(mojabiblia|ewangelia|biblia)/.test(path)) {
-          accentRgb = { r: 56, g: 189, b: 248 }; // MojaBiblia (#38bdf8)
+          accentRgb = { r: 196, g: 163, b: 90 }; // MojaBiblia — Champagne Gold (#C4A35A)
         } else if (/\/(player|radio|audycj|biblia-audio)/.test(path)) {
           accentRgb = { r: 255, g: 122, b: 0 }; // Radio / Player (#FF7A00)
         } else if (/\/(vod|rolki|shorts|kino)/.test(path)) {
@@ -4352,9 +4352,9 @@
         return {
           bg: `linear-gradient(145deg, rgba(${br}, ${bg}, ${bb}, 0.98), rgba(${Math.max(236, br - 8)}, ${Math.max(238, bg - 7)}, ${Math.max(244, bb - 4)}, 0.98))`,
           border: `rgba(${ar}, ${ag}, ${ab}, 0.45)`,
-          shadow: `0 14px 36px rgba(15, 23, 42, 0.16), 0 0 18px rgba(${ar}, ${ag}, ${ab}, 0.16)`,
-          text: '#0F172A',
-          muted: '#475569',
+          shadow: `0 14px 36px rgba(12, 12, 12, 0.16), 0 0 18px rgba(${ar}, ${ag}, ${ab}, 0.16)`,
+          text: '#111111',
+          muted: '#525252',
           cta: `rgb(${ctaR}, ${ctaG}, ${ctaB})`,
           ring: `rgb(${ar}, ${ag}, ${ab})`,
           avatarBg: `rgb(${br}, ${bg}, ${bb})`,
@@ -4362,7 +4362,7 @@
         };
       }
 
-      const useDarkBg = (bgLum !== null && bgLum <= 0.56) ? bgRgb : { r: 13, g: 16, b: 32 };
+      const useDarkBg = (bgLum !== null && bgLum <= 0.56) ? bgRgb : { r: 14, g: 14, b: 14 };
       const dr = Math.min(48, Math.max(12, Math.round(useDarkBg.r * 0.8 + ar * 0.08 + 10)));
       const dg = Math.min(54, Math.max(15, Math.round(useDarkBg.g * 0.8 + ag * 0.08 + 12)));
       const db = Math.min(72, Math.max(24, Math.round(useDarkBg.b * 0.8 + ab * 0.08 + 18)));
@@ -4376,8 +4376,8 @@
         bg: `linear-gradient(145deg, rgba(${dr}, ${dg}, ${db}, 0.97), rgba(${d2r}, ${d2g}, ${d2b}, 0.98))`,
         border: `rgba(${ar}, ${ag}, ${ab}, 0.48)`,
         shadow: `0 16px 40px rgba(0, 0, 0, 0.7), 0 0 22px rgba(${ar}, ${ag}, ${ab}, 0.24)`,
-        text: '#F7F8FC',
-        muted: '#B8C0D4',
+        text: '#F5F5F5',
+        muted: '#A3A3A3',
         cta: `rgb(${ctaLr}, ${ctaLg}, ${ctaLb})`,
         ring: `rgb(${ar}, ${ag}, ${ab})`,
         avatarBg: `rgb(${dr}, ${dg}, ${db})`,
@@ -5481,12 +5481,12 @@
           if (prevNotice) prevNotice.remove();
           const notice = document.createElement('div');
           notice.className = 'cc-guest-send-notice';
-          notice.style.cssText = 'text-align:center;padding:14px 16px;margin-top:8px;border-radius:14px;background:rgba(216,173,87,0.1);border:1px solid rgba(216,173,87,0.35);color:#F7F8FC;font-size:0.84rem;line-height:1.5;';
+          notice.style.cssText = 'text-align:center;padding:14px 16px;margin-top:8px;border-radius:14px;background:rgba(216,173,87,0.1);border:1px solid rgba(216,173,87,0.35);color:#F5F5F5;font-size:0.84rem;line-height:1.5;';
           notice.innerHTML = `
             <div style="font-weight:700;color:#E2CC9A;margin-bottom:4px;">Aby wysłać wiadomość do społeczności, zaloguj się do LUMINA</div>
-            <div style="color:#A5AEC4;margin-bottom:10px;">Goście mogą czytać czat lub przełączyć na zakładkę „Asystentki CC (3)”.</div>
+            <div style="color:#A3A3A3;margin-bottom:10px;">Goście mogą czytać czat lub przełączyć na zakładkę „Asystentki CC (3)”.</div>
             <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
-              <a href="/lumina.html?action=login" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:linear-gradient(135deg,#D8AD57,#B58A38);color:#0D1020;font-weight:700;font-size:0.8rem;text-decoration:none;">Zaloguj się 🕊️</a>
+              <a href="/lumina.html?action=login" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:linear-gradient(135deg,#D8AD57,#B58A38);color:#0A0A0A;font-weight:700;font-size:0.8rem;text-decoration:none;">Zaloguj się 🕊️</a>
               <button type="button" class="cc-showcase-pill is-primary" style="min-height:44px;" onclick="window.setCCChatMode('assistant')">✨ Zapytaj Asystentkę CC</button>
             </div>
           `;
@@ -6507,7 +6507,7 @@
           <button type="button" class="cc-wzn-btn-share" onclick="window.wznChatShare(this)" data-wzn-verse="${vEsc}" data-wzn-ref="${rEsc}" data-wzn-date="${dEsc}" data-wzn-url="${uEsc}"
             style="${btn}background:rgba(255,255,255,.06);color:#fff;border:1px solid rgba(255,255,255,.25);" aria-label="Udostępnij grafikę z wersetem">↗ Udostępnij</button>
         </div>
-        <div class="cc-wzn-feedback" aria-live="polite" style="min-height:1.2em;margin-top:4px;font-size:0.75rem;color:#A5AEC4;"></div>
+        <div class="cc-wzn-feedback" aria-live="polite" style="min-height:1.2em;margin-top:4px;font-size:0.75rem;color:#A3A3A3;"></div>
       </div>`;
   }
   function wznWrap(ctx, text, maxW) {
@@ -6642,7 +6642,7 @@
         }
       }
 
-      return `<a href="${cleanUrl}" target="_blank" rel="noopener noreferrer" style="color:#38bdf8; text-decoration:underline; word-break:break-all;">${cleanUrl}</a>${trailingPunct}`;
+      return `<a href="${cleanUrl}" target="_blank" rel="noopener noreferrer" style="color:#E2CC9A; text-decoration:underline; word-break:break-all;">${cleanUrl}</a>${trailingPunct}`;
     });
 
     if (!firstYtId) {
@@ -6665,7 +6665,7 @@
                 <svg viewBox="0 0 24 24" width="22" height="22" fill="#FFFFFF" style="margin-left:3px;"><path d="M8 5v14l11-7z"/></svg>
               </div>
             </div>
-            <span style="position:absolute; top:8px; right:8px; background:rgba(0,0,0,0.75); color:#F8FAFC; font-size:0.65rem; font-weight:700; padding:2px 8px; border-radius:6px; border:1px solid rgba(255,255,255,0.15);">YouTube</span>
+            <span style="position:absolute; top:8px; right:8px; background:rgba(0,0,0,0.75); color:#F5F5F5; font-size:0.65rem; font-weight:700; padding:2px 8px; border-radius:6px; border:1px solid rgba(255,255,255,0.15);">YouTube</span>
           </div>
           <div style="padding:8px 10px; display:flex; align-items:center; justify-content:space-between; gap:8px; background:rgba(255,255,255,0.03);">
             <div style="display:flex; align-items:center; gap:6px; min-width:0; overflow:hidden;">
@@ -6780,11 +6780,11 @@
       const twitterUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent('„' + (text.length > 180 ? text.slice(0, 180) + '…' : text) + '” — ' + sender)}&url=${encUrl}`;
 
       modal.innerHTML = `
-        <div class="modal-card" style="background:#0F172A; border:1px solid rgba(196,163,90,0.5); border-radius:20px; max-width:440px; width:100%; padding:20px; box-shadow:0 20px 50px rgba(0,0,0,0.85); color:#F8FAFC; position:relative; max-height:90vh; overflow-y:auto; font-family:system-ui, -apple-system, sans-serif;">
+        <div class="modal-card" style="background:#111111; border:1px solid rgba(196,163,90,0.5); border-radius:20px; max-width:440px; width:100%; padding:20px; box-shadow:0 20px 50px rgba(0,0,0,0.85); color:#F5F5F5; position:relative; max-height:90vh; overflow-y:auto; font-family:system-ui, -apple-system, sans-serif;">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
             <div style="display:flex; align-items:center; gap:8px;">
               <span style="font-size:1.3rem;">🕊️</span>
-              <h3 style="margin:0; font-size:1.05rem; font-weight:800; color:#F8FAFC; letter-spacing:0.2px;">Prześlij wiadomość dalej</h3>
+              <h3 style="margin:0; font-size:1.05rem; font-weight:800; color:#F5F5F5; letter-spacing:0.2px;">Prześlij wiadomość dalej</h3>
             </div>
             <button type="button" onclick="window.closeShareMessageModal()" style="background:rgba(255,255,255,0.08); border:none; color:#94A3B8; width:44px; height:44px; border-radius:50%; font-size:1.1rem; cursor:pointer; display:flex; align-items:center; justify-content:center;" aria-label="Zamknij okno udostępniania">✕</button>
           </div>
@@ -6800,7 +6800,7 @@
               <span>Udostępnij na WhatsApp</span>
               <span style="margin-left:auto; opacity:0.7;">↗</span>
             </a>
-            <a href="${telegramUrl}" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:12px; padding:12px 16px; border-radius:12px; background:rgba(42,171,238,0.14); border:1px solid rgba(42,171,238,0.4); color:#38BDF8; font-weight:700; font-size:0.88rem; text-decoration:none; min-height:44px;">
+            <a href="${telegramUrl}" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:12px; padding:12px 16px; border-radius:12px; background:rgba(42,171,238,0.14); border:1px solid rgba(42,171,238,0.4); color:#E2CC9A; font-weight:700; font-size:0.88rem; text-decoration:none; min-height:44px;">
               <span style="font-size:1.2rem;">✈️</span>
               <span>Udostępnij na Telegram</span>
               <span style="margin-left:auto; opacity:0.7;">↗</span>
@@ -6810,7 +6810,7 @@
               <span>Udostępnij na Facebook</span>
               <span style="margin-left:auto; opacity:0.7;">↗</span>
             </a>
-            <a href="${twitterUrl}" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:12px; padding:12px 16px; border-radius:12px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.18); color:#F8FAFC; font-weight:700; font-size:0.88rem; text-decoration:none; min-height:44px;">
+            <a href="${twitterUrl}" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:12px; padding:12px 16px; border-radius:12px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.18); color:#F5F5F5; font-weight:700; font-size:0.88rem; text-decoration:none; min-height:44px;">
               <span style="font-size:1.2rem;">𝕏</span>
               <span>Udostępnij na X (Twitter)</span>
               <span style="margin-left:auto; opacity:0.7;">↗</span>
@@ -7036,7 +7036,7 @@
 
     const shownTurns = d.turns.slice(0, liveState.visibleCount);
     const statusBadge = liveState.isLive
-      ? `<span style="display:inline-flex;align-items:center;gap:5px;color:#34D399;font-weight:800;">● NA ŻYWO · ${escapeHtml(liveState.sessionLabel)}</span> <span id="ccDailyDialogueCountdown" style="color:#A5AEC4;font-weight:500;">${liveState.nextInSec > 0 ? `Kolejna myśl za ${liveState.nextInSec} s` : 'Finał sesji na żywo'}</span>`
+      ? `<span style="display:inline-flex;align-items:center;gap:5px;color:#34D399;font-weight:800;">● NA ŻYWO · ${escapeHtml(liveState.sessionLabel)}</span> <span id="ccDailyDialogueCountdown" style="color:#A3A3A3;font-weight:500;">${liveState.nextInSec > 0 ? `Kolejna myśl za ${liveState.nextInSec} s` : 'Finał sesji na żywo'}</span>`
       : `<span>☀️ Rozważanie dnia · Zapis (${escapeHtml(liveState.sessions.join(' i '))} NA ŻYWO)</span>`;
 
     const hosts = ROTATING_ASSISTANTS.slice(0, 4);
@@ -7048,7 +7048,7 @@
     const turnsHtml = dailyDialogueCollapsed ? '' : `
       <div id="ccDailyDialogueBody" style="display:flex;flex-direction:column;gap:8px;margin-top:10px;">
         ${shownTurns.map(t => `
-          <div class="cc-daily-dialogue-turn" style="display:flex;gap:8px;align-items:flex-start;background:rgba(13,16,32,0.55);border:1px solid rgba(255,255,255,0.07);border-radius:12px;padding:8px 10px;">
+          <div class="cc-daily-dialogue-turn" style="display:flex;gap:8px;align-items:flex-start;background:rgba(10, 10, 10,0.55);border:1px solid rgba(255,255,255,0.07);border-radius:12px;padding:8px 10px;">
             <img loading="lazy" decoding="async" src="${escapeHtml(t.avatar)}" alt="${escapeHtml(t.name)}" style="width:28px;height:28px;border-radius:50%;object-fit:cover;border:1.5px solid #D8AD57;flex-shrink:0;margin-top:2px;" onerror="this.src='/images/chat/cc-chat-button-120.webp'">
             <div style="min-width:0;flex:1;">
               <div style="font-size:0.74rem;font-weight:700;color:#E2CC9A;">${escapeHtml(t.name)} <span style="font-weight:500;color:#8E99B3;">· ${escapeHtml(t.role)}</span></div>
@@ -7069,7 +7069,7 @@
         <div id="ccDailyDialogueHeader" class="cc-daily-dialogue-header">
           <div style="min-width:0;flex:1;">
             <div style="font-size:0.72rem;font-weight:800;letter-spacing:0.03em;color:#D8AD57;text-transform:uppercase;">${statusBadge}</div>
-            <div style="font-size:0.86rem;font-weight:700;color:#FFFFFF;margin-top:2px;line-height:1.3;">${escapeHtml(d.title || 'Z Biblią za Pan Brat')}${d.reading ? ` <span style="color:#A5AEC4;font-weight:500;">(${escapeHtml(d.reading)})</span>` : ''}</div>
+            <div style="font-size:0.86rem;font-weight:700;color:#FFFFFF;margin-top:2px;line-height:1.3;">${escapeHtml(d.title || 'Z Biblią za Pan Brat')}${d.reading ? ` <span style="color:#A3A3A3;font-weight:500;">(${escapeHtml(d.reading)})</span>` : ''}</div>
             <div class="cc-daily-dialogue-hosts">
               <span class="cc-daily-dialogue-avatars" aria-label="Prowadzące rozważanie: Rut, Lea, Noemi i Miriam">${hostAvatarsHtml}</span>
               <span class="cc-daily-dialogue-host-names">Prowadzą: ${escapeHtml(hostNamesLabel)}</span>
@@ -7137,7 +7137,7 @@
     return String(v || '').trim().toLowerCase().replace(/^u_/, '');
   }
   function renderPublicMsgStatus(m) {
-    const wrap = (inner) => `<div class="cc-msg-status" style="display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:6px;margin-top:4px;font-size:0.72rem;color:#A5AEC4;">${inner}</div>`;
+    const wrap = (inner) => `<div class="cc-msg-status" style="display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:6px;margin-top:4px;font-size:0.72rem;color:#A3A3A3;">${inner}</div>`;
     if (m._pending) {
       if (m._status === 'failed') {
         return wrap(`<span style="color:#FF8A8A;">⚠️ Nie wysłano</span><button type="button" onclick="window.ccRetryPublicMessage('${escapeHtml(m.id)}')" style="min-height:44px;padding:0 12px;border-radius:999px;border:1px solid rgba(255,138,138,0.5);background:transparent;color:#FFB3B3;font-size:0.75rem;font-weight:700;cursor:pointer;">Spróbuj ponownie</button>`);
@@ -7162,7 +7162,7 @@
       const avRaw = String(e.avatar || (member && member.avatar) || '');
       const av = !avRaw ? '' : (/^(https?:|\/|data:|blob:)/i.test(avRaw) ? avRaw : '/' + avRaw.replace(/^\.\//, ''));
       const initials = name.split(/\s+/).map(w => w[0] || '').join('').slice(0, 2).toUpperCase();
-      const style = `width:22px;height:22px;border-radius:50%;border:1.5px solid #0D1020;margin-left:${i ? '-6px' : '0'};object-fit:cover;display:inline-flex;align-items:center;justify-content:center;background:#2A3150;color:#F2D17C;font-size:9px;font-weight:800;`;
+      const style = `width:22px;height:22px;border-radius:50%;border:1.5px solid #0A0A0A;margin-left:${i ? '-6px' : '0'};object-fit:cover;display:inline-flex;align-items:center;justify-content:center;background:#2A3150;color:#F2D17C;font-size:9px;font-weight:800;`;
       return av
         ? `<img loading="lazy" decoding="async" src="${escapeHtml(av)}" alt="" title="${escapeHtml(name)}" style="${style}" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'${escapeHtml(initials)}',title:'${escapeHtml(name)}',style:this.getAttribute('style')}))">`
         : `<span title="${escapeHtml(name)}" style="${style}">${escapeHtml(initials)}</span>`;
@@ -7222,12 +7222,12 @@
       bar = document.createElement('div');
       bar.id = 'ccReplyBar';
       bar.setAttribute('role', 'status');
-      bar.style.cssText = 'display:flex;align-items:center;gap:8px;padding:6px 10px;margin:0 0 6px;border-radius:12px;background:rgba(216,173,87,0.10);border-left:3px solid #D8AD57;color:#F7F8FC;font-size:0.8rem;';
+      bar.style.cssText = 'display:flex;align-items:center;gap:8px;padding:6px 10px;margin:0 0 6px;border-radius:12px;background:rgba(216,173,87,0.10);border-left:3px solid #D8AD57;color:#F5F5F5;font-size:0.8rem;';
       form.parentNode.insertBefore(bar, form);
     }
     if (bar) {
       bar.hidden = false;
-      bar.innerHTML = `<div style="flex:1;min-width:0;"><div style="font-weight:700;color:#F2D17C;">↩ Odpowiadasz: ${escapeHtml(window.ccReplyTo.name)}</div><div style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#A5AEC4;">${escapeHtml(window.ccReplyTo.text)}</div></div><button type="button" onclick="window.ccCancelReply()" aria-label="Anuluj odpowiedź" style="min-width:44px;min-height:44px;border:none;background:transparent;color:#F7F8FC;font-size:1.1rem;cursor:pointer;">✕</button>`;
+      bar.innerHTML = `<div style="flex:1;min-width:0;"><div style="font-weight:700;color:#F2D17C;">↩ Odpowiadasz: ${escapeHtml(window.ccReplyTo.name)}</div><div style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#A3A3A3;">${escapeHtml(window.ccReplyTo.text)}</div></div><button type="button" onclick="window.ccCancelReply()" aria-label="Anuluj odpowiedź" style="min-width:44px;min-height:44px;border:none;background:transparent;color:#F5F5F5;font-size:1.1rem;cursor:pointer;">✕</button>`;
     }
     const input = document.getElementById('ccChatInput');
     if (input) input.focus();
@@ -7257,13 +7257,13 @@
       v.addEventListener('click', (e) => { if (e.target === v || e.target.closest('[data-viewer-close]')) v.remove(); });
       document.body.appendChild(v);
     }
-    v.innerHTML = `<img loading="lazy" decoding="async" src="${escapeHtml(src)}" alt="Zdjęcie z czatu" style="max-width:100%;max-height:80vh;object-fit:contain;border-radius:12px;"><div style="display:flex;gap:10px;"><button type="button" data-viewer-close style="min-height:48px;padding:0 20px;border-radius:999px;border:1px solid rgba(255,255,255,0.3);background:transparent;color:#fff;font-weight:700;cursor:pointer;">Zamknij</button><a href="${escapeHtml(src)}" download="zdjecie-lumina.jpg" style="min-height:48px;padding:0 20px;border-radius:999px;display:inline-flex;align-items:center;background:linear-gradient(135deg,#D8AD57,#B58A38);color:#0D1020;font-weight:800;text-decoration:none;">Pobierz</a></div>`;
+    v.innerHTML = `<img loading="lazy" decoding="async" src="${escapeHtml(src)}" alt="Zdjęcie z czatu" style="max-width:100%;max-height:80vh;object-fit:contain;border-radius:12px;"><div style="display:flex;gap:10px;"><button type="button" data-viewer-close style="min-height:48px;padding:0 20px;border-radius:999px;border:1px solid rgba(255,255,255,0.3);background:transparent;color:#fff;font-weight:700;cursor:pointer;">Zamknij</button><a href="${escapeHtml(src)}" download="zdjecie-lumina.jpg" style="min-height:48px;padding:0 20px;border-radius:999px;display:inline-flex;align-items:center;background:linear-gradient(135deg,#D8AD57,#B58A38);color:#0A0A0A;font-weight:800;text-decoration:none;">Pobierz</a></div>`;
   }
   window.ccOpenImage = function (src) {
     if (!ccSafeImg(src)) return;
     // Poza otwartym oknem Lumi (np. pełny czat LUMINA) — osobny podgląd na całym ekranie
     if (!document.querySelector('#ccGlobalChatOverlay.is-open, .cc-chat-drawer-overlay.is-open')) { ccStandaloneImageViewer(src); return; }
-    ccSheet(`<h3>Zdjęcie</h3><img loading="lazy" decoding="async" src="${escapeHtml(src)}" alt="Zdjęcie z czatu" style="width:100%;max-height:60vh;object-fit:contain;border-radius:12px;background:#000;"><div class="cc-sheet-row"><button type="button" data-sheet-close>Zamknij</button><a href="${escapeHtml(src)}" download="zdjecie-lumina.jpg" style="flex:1;min-height:48px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#D8AD57,#B58A38);color:#0D1020;font-weight:800;text-decoration:none;">Pobierz</a></div>`);
+    ccSheet(`<h3>Zdjęcie</h3><img loading="lazy" decoding="async" src="${escapeHtml(src)}" alt="Zdjęcie z czatu" style="width:100%;max-height:60vh;object-fit:contain;border-radius:12px;background:#000;"><div class="cc-sheet-row"><button type="button" data-sheet-close>Zamknij</button><a href="${escapeHtml(src)}" download="zdjecie-lumina.jpg" style="flex:1;min-height:48px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#D8AD57,#B58A38);color:#0A0A0A;font-weight:800;text-decoration:none;">Pobierz</a></div>`);
   };
   // Licznik na ikonie aplikacji i powiadomienia czatu znikają po przeczytaniu
   function ccClearChatBadge() {
@@ -7817,10 +7817,10 @@
     if (!msgs || msgs.length === 0) {
       if (currentChatPartner.isPublic) {
         list.innerHTML = dailyHtml + `
-          <div class="cc-chat-empty-state" style="text-align:center;padding:22px 14px;color:#A5AEC4;border:1px dashed rgba(216,173,87,0.22);border-radius:16px;background:rgba(255,255,255,0.02);">
+          <div class="cc-chat-empty-state" style="text-align:center;padding:22px 14px;color:#A3A3A3;border:1px dashed rgba(216,173,87,0.22);border-radius:16px;background:rgba(255,255,255,0.02);">
             <div style="font-size:1.35rem;margin-bottom:6px;" aria-hidden="true">🌐</div>
-            <div style="font-weight:700;color:#F7F8FC;font-size:0.94rem;margin-bottom:4px;">Czat Ogólny Społeczności LUMINA</div>
-            <p style="font-size:0.83rem;line-height:1.5;max-width:300px;margin:0 auto;color:#A5AEC4;">
+            <div style="font-weight:700;color:#F5F5F5;font-size:0.94rem;margin-bottom:4px;">Czat Ogólny Społeczności LUMINA</div>
+            <p style="font-size:0.83rem;line-height:1.5;max-width:300px;margin:0 auto;color:#A3A3A3;">
               Tutaj toczy się wspólna rozmowa społeczności. Jeśli chcesz porozmawiać 1:1 z Rut, Leą, Noemi lub Miriam, wybierz zakładkę „Asystentki CC (4)” powyżej.
             </p>
           </div>
@@ -7829,18 +7829,18 @@
         return;
       } else {
         list.innerHTML = `
-          <div class="cc-chat-empty-state" style="text-align:center;padding:24px 16px;color:#A5AEC4;">
+          <div class="cc-chat-empty-state" style="text-align:center;padding:24px 16px;color:#A3A3A3;">
             <img loading="lazy" decoding="async" src="${escapeHtml(currentChatPartner.avatar || '/images/chat/cc-chat-button-120.webp')}" alt="${escapeHtml(currentChatPartner.name)}" style="width:56px;height:56px;border-radius:50%;margin:0 auto 10px;display:block;border:2px solid #D8AD57;object-fit:cover;box-shadow:0 4px 14px rgba(0,0,0,0.4);" onerror="this.src='/images/chat/cc-chat-button-120.webp'">
-            <div style="font-weight:700;color:#F7F8FC;font-size:0.95rem;margin-bottom:4px;">${escapeHtml(currentChatPartner.name)}</div>
+            <div style="font-weight:700;color:#F5F5F5;font-size:0.95rem;margin-bottom:4px;">${escapeHtml(currentChatPartner.name)}</div>
             <div style="display:inline-block;font-size:0.75rem;color:#D8AD57;background:rgba(216,173,87,0.12);border:1px solid rgba(216,173,87,0.3);padding:2px 10px;border-radius:999px;margin-bottom:10px;">${escapeHtml(currentChatPartner.badge)}</div>
-            <p style="font-size:0.85rem;line-height:1.5;max-width:300px;margin:0 auto;color:#A5AEC4;">
+            <p style="font-size:0.85rem;line-height:1.5;max-width:300px;margin:0 auto;color:#A3A3A3;">
               ${user.isLoggedIn
                 ? 'Rozpocznij bezpośrednią rozmowę. Wiadomości trafiają prosto do skrzynki profilu.'
                 : 'Bezpośrednie wiadomości 1:1 wymagają zalogowanego profilu w portalu LUMINA.'}
             </p>
             ${!user.isLoggedIn ? `
               <div style="margin-top:14px;">
-                <a href="/lumina.html?action=login" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:8px 18px;border-radius:999px;background:linear-gradient(135deg,#D8AD57,#B58A38);color:#0D1020;font-weight:700;font-size:0.8rem;text-decoration:none;box-shadow:0 4px 12px rgba(216,173,87,0.3);">
+                <a href="/lumina.html?action=login" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:8px 18px;border-radius:999px;background:linear-gradient(135deg,#D8AD57,#B58A38);color:#0A0A0A;font-weight:700;font-size:0.8rem;text-decoration:none;box-shadow:0 4px 12px rgba(216,173,87,0.3);">
                   Zaloguj się do LUMINA 🕊️
                 </a>
               </div>

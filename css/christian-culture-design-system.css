@@ -388,9 +388,9 @@
   padding: 3px 10px;
   margin: 1px 2px;
   border-radius: 12px;
-  background: rgba(56, 189, 248, 0.15);
-  border: 1px solid rgba(56, 189, 248, 0.45);
-  color: #38bdf8;
+  background: rgba(196, 163, 90, 0.15);
+  border: 1px solid rgba(196, 163, 90, 0.45);
+  color: #C4A35A;
   font-weight: 800;
   font-size: 0.88em;
   text-decoration: none;
@@ -400,11 +400,11 @@
   white-space: nowrap;
 }
 .lumina-hashtag-pill:hover {
-  background: #0284c7;
+  background: #A08040;
   color: #ffffff;
-  border-color: #38bdf8;
+  border-color: #C4A35A;
   transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(56, 189, 248, 0.4);
+  box-shadow: 0 4px 12px rgba(196, 163, 90, 0.4);
 }
 
 .lumina-mention-pill {
@@ -672,7 +672,7 @@
 .comment-textarea-v2 {
   width: 100%;
   box-sizing: border-box;
-  background: rgba(15, 23, 42, 0.85);
+  background: rgba(12, 12, 12, 0.85);
   border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: 12px;
   padding: 10px 14px;
@@ -699,7 +699,7 @@
 
 .comment-replying-to-badge {
   font-size: 0.74rem;
-  color: #38bdf8;
+  color: #C4A35A;
   display: flex;
   align-items: center;
   gap: 4px;
@@ -715,7 +715,7 @@
 
 .comment-submit-btn-v2 {
   background: linear-gradient(135deg, #d4a94a, #facc15);
-  color: #0b1120;
+  color: #0A0A0A;
   border: none;
   font-weight: 800;
   font-size: 0.82rem;
@@ -831,19 +831,19 @@
 
 .comment-time-v2 {
   font-size: 0.72rem;
-  color: #94a3b8;
+  color: #A3A3A3;
   white-space: nowrap;
 }
 
 .comment-edited-tag {
   font-size: 0.68rem;
-  color: #94a3b8;
+  color: #A3A3A3;
   font-style: italic;
   margin-left: 4px;
 }
 
 .comment-text-content {
-  color: #e2e8f0;
+  color: #EDEDED;
   word-break: break-word;
 }
 
@@ -859,7 +859,7 @@
 .comment-action-link {
   background: none;
   border: none;
-  color: #94a3b8;
+  color: #A3A3A3;
   font-size: 0.75rem;
   font-weight: 600;
   cursor: pointer;
@@ -884,7 +884,7 @@
 .comment-more-btn {
   background: none;
   border: none;
-  color: #64748b;
+  color: #737373;
   cursor: pointer;
   padding: 4px 6px;
   font-size: 0.85rem;
@@ -893,7 +893,7 @@
   margin-left: auto;
 }
 .comment-more-btn:hover {
-  color: #cbd5e1;
+  color: #E5E5E5;
   background: rgba(255, 255, 255, 0.08);
 }
 
@@ -901,7 +901,7 @@
   position: absolute;
   right: 10px;
   top: 30px;
-  background: #0f172a;
+  background: #121212;
   border: 1px solid rgba(255, 255, 255, 0.15);
   border-radius: 12px;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
@@ -918,7 +918,7 @@
 .comment-dropdown-item {
   background: none;
   border: none;
-  color: #cbd5e1;
+  color: #E5E5E5;
   font-size: 0.78rem;
   padding: 7px 10px;
   text-align: left;
@@ -947,7 +947,7 @@
   border-radius: 10px;
   padding: 8px 12px;
   font-size: 0.75rem;
-  color: #94a3b8;
+  color: #A3A3A3;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -972,7 +972,7 @@
 }
 .comment-inline-edit-textarea {
   width: 100%;
-  background: rgba(15, 23, 42, 0.95);
+  background: rgba(12, 12, 12, 0.95);
   border: 1px solid #facc15;
   border-radius: 10px;
   padding: 8px 10px;
@@ -989,7 +989,7 @@
 }
 .comment-edit-btn-save {
   background: #facc15;
-  color: #0b1120;
+  color: #0A0A0A;
   border: none;
   font-weight: 700;
   font-size: 0.74rem;
@@ -999,7 +999,7 @@
 }
 .comment-edit-btn-cancel {
   background: rgba(255, 255, 255, 0.1);
-  color: #cbd5e1;
+  color: #E5E5E5;
   border: none;
   font-size: 0.74rem;
   padding: 4px 10px;
@@ -1011,7 +1011,7 @@
    LUMINA TRUSTED PROFILES RICH LINK PREVIEWS IN COMMENTS (V2)
    ══════════════════════════════════════════════════════════════════════════ */
 .comment-active-link {
-  color: #38bdf8;
+  color: #C4A35A;
   text-decoration: underline;
   text-underline-offset: 3px;
   font-weight: 600;
@@ -1022,12 +1022,12 @@
   transition: color 0.2s ease;
 }
 .comment-active-link:hover {
-  color: #7dd3fc;
+  color: #E2CC9A;
   text-decoration: underline;
 }
 
 .comment-untrusted-link {
-  color: #94a3b8;
+  color: #A3A3A3;
   text-decoration: none;
   font-size: 0.84rem;
   word-break: break-all;
@@ -1036,7 +1036,7 @@
 /* Karta odsłaniająca treść linku w komentarzu */
 .comment-preview-card {
   margin-top: 10px;
-  background: rgba(15, 23, 42, 0.85);
+  background: rgba(12, 12, 12, 0.85);
   border: 1px solid rgba(212, 169, 74, 0.35);
   border-radius: 14px;
   overflow: hidden;
@@ -1092,7 +1092,7 @@
 }
 .comment-preview-card:hover .comment-preview-play-overlay {
   background: #facc15;
-  color: #0b1120;
+  color: #0A0A0A;
   transform: translate(-50%, -50%) scale(1.1);
 }
 
@@ -1133,7 +1133,7 @@
 
 .comment-preview-domain {
   font-size: 0.7rem;
-  color: #94a3b8;
+  color: #A3A3A3;
 }
 
 .comment-preview-title {
@@ -1146,7 +1146,7 @@
 
 .comment-preview-desc {
   font-size: 0.78rem;
-  color: #cbd5e1;
+  color: #E5E5E5;
   line-height: 1.4;
   margin: 0;
   display: -webkit-box;
@@ -1165,7 +1165,7 @@
 
 .comment-preview-btn {
   background: linear-gradient(135deg, #d4a94a, #facc15);
-  color: #0b1120;
+  color: #0A0A0A;
   border: none;
   font-weight: 700;
   font-size: 0.74rem;
@@ -1241,7 +1241,7 @@
 .chat-header-profile-btn {
   background: rgba(255, 255, 255, 0.06);
   border: 1px solid rgba(255, 255, 255, 0.12);
-  color: #cbd5e1;
+  color: #E5E5E5;
   border-radius: 12px;
   padding: 6px 12px;
   font-size: 0.78rem;
@@ -1372,7 +1372,7 @@
 .sync-lounge-close-btn {
   background: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(255, 255, 255, 0.15);
-  color: #94a3b8;
+  color: #A3A3A3;
   width: 26px;
   height: 26px;
   border-radius: 50%;
@@ -1406,7 +1406,7 @@
   border-radius: 7px;
   border: 1px solid transparent;
   background: transparent;
-  color: #94a3b8;
+  color: #A3A3A3;
   font-size: 0.75rem;
   font-weight: 700;
   cursor: pointer;
@@ -1476,7 +1476,7 @@
 
 .sync-radio-sub {
   font-size: 0.72rem;
-  color: #94a3b8;
+  color: #A3A3A3;
 }
 
 .sync-play-btn {
@@ -1523,7 +1523,7 @@
 
 .sync-episode-select {
   width: 100%;
-  background: rgba(10, 10, 18, 0.85);
+  background: rgba(10, 10, 10, 0.85);
   border: 1px solid rgba(212, 169, 74, 0.35);
   color: #F5DC9A;
   padding: 7px 10px;
@@ -1535,7 +1535,7 @@
 }
 
 .sync-episode-select option {
-  background: #0f172a;
+  background: #121212;
   color: #fff;
 }
 
@@ -1689,7 +1689,7 @@
 .sync-stream-btn.secondary {
   background: rgba(255, 255, 255, 0.08) !important;
   border: 1px solid rgba(255, 255, 255, 0.18) !important;
-  color: #cbd5e1 !important;
+  color: #E5E5E5 !important;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25) !important;
 }
 #btnSyncCoursePause:hover,
@@ -1738,7 +1738,7 @@
   box-shadow: 0 0 8px rgba(239, 68, 68, 0.6) !important;
 }
 .sync-pulse-dot.gray {
-  background: #64748b !important;
+  background: #737373 !important;
 }
 
 .sync-media-placeholder {
@@ -1806,7 +1806,7 @@
 }
 .sync-placeholder-hint {
   font-size: 0.72rem !important;
-  color: #e2e8f0 !important;
+  color: #EDEDED !important;
 }
 
 @media (max-width: 640px) {

@@ -5,15 +5,15 @@
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Manrope:wght@300;400;500;600;700;800&display=swap');
 
 :root {
-    --bg-base: var(--cc-bg-void, #0A0A0F);
-    --bg-surface: var(--cc-bg-surface, #12121A);
-    --bg-card: rgba(18, 18, 26, 0.94);
-    --bg-card-hover: rgba(26, 26, 38, 0.98);
+    --bg-base: var(--cc-bg-void, #0A0A0A);
+    --bg-surface: var(--cc-bg-surface, #121212);
+    --bg-card: rgba(18, 18, 18, 0.94);
+    --bg-card-hover: rgba(26, 26, 26, 0.98);
     --border-glass: var(--cc-border, rgba(212, 169, 74, 0.18));
     --border-glass-glow: var(--cc-gold-glow, rgba(212, 169, 74, 0.35));
     
     --text-primary: var(--cc-parchment, #EDE6D6);
-    --text-secondary: #cbd5e1;
+    --text-secondary: #E5E5E5;
     --text-muted: var(--cc-mist, #8A8578);
     
     --accent-gold: var(--cc-gold, #C4A35A);
@@ -45,7 +45,7 @@
 /* ── GLOBAL LUMINA SCROLLBAR STANDARD ── */
 html, body, * {
     scrollbar-width: thin;
-    scrollbar-color: rgba(196, 163, 90, 0.48) #0a0a0c;
+    scrollbar-color: rgba(196, 163, 90, 0.48) #0A0A0A;
 }
 
 ::-webkit-scrollbar {
@@ -54,13 +54,13 @@ html, body, * {
 }
 
 ::-webkit-scrollbar-track {
-    background: #0a0a0c !important;
+    background: #0A0A0A !important;
 }
 
 ::-webkit-scrollbar-thumb {
     background: linear-gradient(180deg, rgba(196, 163, 90, 0.55), rgba(160, 128, 64, 0.55)) !important;
     border-radius: 9999px !important;
-    border: 1.5px solid #0a0a0c !important;
+    border: 1.5px solid #0A0A0A !important;
     transition: background 0.2s ease !important;
 }
 
@@ -79,7 +79,7 @@ html, body, * {
 }
 
 ::-webkit-scrollbar-corner {
-    background: #0a0a0c !important;
+    background: #0A0A0A !important;
 }
 
 body {
@@ -102,7 +102,7 @@ body {
     bottom: 30px;
     left: 50%;
     transform: translateX(-50%) translateY(100px);
-    background: linear-gradient(135deg, rgba(20, 20, 24, 0.96), rgba(10, 10, 12, 0.96));
+    background: linear-gradient(135deg, rgba(20, 20, 20, 0.96), rgba(10, 10, 10, 0.96));
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
     color: #fff;
@@ -142,7 +142,7 @@ body {
     width: 48px;
     height: 48px;
     border-radius: 50%;
-    background: linear-gradient(135deg, #1c1c22, #141418);
+    background: linear-gradient(135deg, #1A1A1A, #121212);
     color: #E2CC9A;
     border: 2px solid rgba(196, 163, 90, 0.72);
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.65), 0 0 18px rgba(196, 163, 90, 0.35);

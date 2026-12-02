@@ -369,7 +369,7 @@
     .profile-nav-tabs button i,
     .profile-tabs-nav button i {
         font-size: 1.2rem !important;
-        color: #94a3b8 !important;
+        color: #A3A3A3 !important;
         margin: 0 !important;
         display: inline-block !important;
         line-height: 1 !important;
@@ -536,7 +536,7 @@
         flex-shrink: 0 !important;
         background: rgba(255, 255, 255, 0.06) !important;
         border: 1px solid rgba(255, 255, 255, 0.1) !important;
-        color: #cbd5e1 !important;
+        color: #E5E5E5 !important;
         text-decoration: none !important;
         touch-action: manipulation !important;
     }
@@ -794,7 +794,7 @@
         border: 1px solid rgba(212, 169, 74, 0.5);
         border-radius: 14px;
         background: linear-gradient(135deg, #D4A94A, #E8C97A);
-        color: #0A0A0F;
+        color: #0A0A0A;
         font: 800 0.9rem/1.2 var(--cc-font-sans, "Manrope", sans-serif);
         box-shadow: 0 8px 24px rgba(212, 169, 74, 0.22);
         cursor: pointer;

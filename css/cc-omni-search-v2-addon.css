@@ -14,7 +14,7 @@
   gap: 8px;
   padding: 8px 10px 8px 14px;
   border-radius: 14px;
-  background: rgba(10, 15, 28, 0.94);
+  background: rgba(14, 14, 14, 0.94);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border: 1px solid rgba(196, 163, 90, 0.38);
@@ -32,7 +32,7 @@
   right: 16px;
   width: 12px;
   height: 12px;
-  background: rgba(10, 15, 28, 0.94);
+  background: rgba(14, 14, 14, 0.94);
   border-left: 1px solid rgba(196, 163, 90, 0.38);
   border-top: 1px solid rgba(196, 163, 90, 0.38);
   transform: rotate(45deg);
@@ -68,7 +68,7 @@
   margin: 0 0 12px;
   padding: 10px;
   border-radius: 14px;
-  background: rgba(12, 18, 32, 0.72);
+  background: rgba(18, 18, 18, 0.72);
   border: 1px solid rgba(196, 163, 90, 0.24);
 }
 .cc-v2-install-head {
@@ -91,7 +91,7 @@
   gap: 8px;
   padding: 6px 8px;
   border-radius: 10px;
-  background: rgba(8, 12, 22, 0.78);
+  background: rgba(10, 10, 10, 0.78);
   border: 1px solid rgba(255, 255, 255, 0.06);
 }
 .cc-v2-install-info {
@@ -129,7 +129,7 @@
 .cc-v2-media-sugs {
   margin-top: 8px;
   width: 100%;
-  background: rgba(11, 16, 30, 0.97);
+  background: rgba(14, 14, 14, 0.97);
   backdrop-filter: blur(18px);
   border: 1px solid rgba(196, 163, 90, 0.45);
   border-radius: 18px;
@@ -177,7 +177,7 @@
   border-radius: 8px;
   object-fit: cover;
   flex-shrink: 0;
-  background: #141c30;
+  background: #141414;
   border: 1px solid rgba(255, 255, 255, 0.1);
 }
 .cc-v2-sug-body {
@@ -211,7 +211,7 @@
 }
 .cc-v2-badge.is-video { background: rgba(229, 9, 20, 0.24); color: #ff99a0; }
 .cc-v2-badge.is-audio { background: rgba(255, 122, 0, 0.24); color: #ffba7a; }
-.cc-v2-badge.is-image { background: rgba(56, 189, 248, 0.22); color: #7dd3fc; }
+.cc-v2-badge.is-image { background: rgba(56, 189, 248, 0.22); color: #E2CC9A; }
 .cc-v2-sug-action {
   min-height: 36px;
   padding: 0 12px;
@@ -265,7 +265,7 @@
   z-index: 1000080;
   max-width: 860px;
   margin: 0 auto;
-  background: rgba(11, 16, 30, 0.97);
+  background: rgba(14, 14, 14, 0.97);
   backdrop-filter: blur(18px);
   border: 1px solid rgba(196, 163, 90, 0.55);
   border-radius: 18px;
@@ -298,7 +298,7 @@
   position: fixed;
   inset: 0;
   z-index: 1000090;
-  background: rgba(3, 6, 12, 0.88);
+  background: rgba(5, 5, 5, 0.88);
   backdrop-filter: blur(10px);
   display: none;
   align-items: center;
@@ -309,7 +309,7 @@
 .cc-v2-modal-box {
   width: 100%;
   max-width: 860px;
-  background: #0d1322;
+  background: #0D0D0D;
   border: 1px solid rgba(196, 163, 90, 0.55);
   border-radius: 20px;
   overflow: hidden;
@@ -358,80 +358,80 @@
 /* TRYB BIAŁY (JASNY) — dopasowanie wszystkich okien dodatku v2 */
 html[data-cc-omni-theme="light"] .cc-v2-apps-tooltip {
   background: rgba(255, 255, 255, 0.97);
-  border-color: rgba(15, 23, 42, 0.14);
-  color: #0f172a;
+  border-color: rgba(0, 0, 0, 0.14);
+  color: #111111;
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
 }
 html[data-cc-omni-theme="light"] .cc-v2-apps-tooltip::before {
   background: rgba(255, 255, 255, 0.97);
-  border-left-color: rgba(15, 23, 42, 0.14);
-  border-top-color: rgba(15, 23, 42, 0.14);
+  border-left-color: rgba(0, 0, 0, 0.14);
+  border-top-color: rgba(0, 0, 0, 0.14);
 }
-html[data-cc-omni-theme="light"] .cc-v2-apps-tooltip-btn { color: #0f172a; }
+html[data-cc-omni-theme="light"] .cc-v2-apps-tooltip-btn { color: #111111; }
 html[data-cc-omni-theme="light"] .cc-v2-apps-tooltip-btn:hover { color: #FF7A00; }
 html[data-cc-omni-theme="light"] .cc-v2-apps-tooltip-close {
-  background: rgba(15, 23, 42, 0.06);
-  border-color: rgba(15, 23, 42, 0.14);
-  color: #475569;
+  background: rgba(0, 0, 0, 0.06);
+  border-color: rgba(0, 0, 0, 0.14);
+  color: #525252;
 }
 
 html[data-cc-omni-theme="light"] .cc-v2-install-box {
-  background: #f8fafc;
-  border-color: rgba(15, 23, 42, 0.12);
+  background: #FAFAFA;
+  border-color: rgba(0, 0, 0, 0.12);
 }
-html[data-cc-omni-theme="light"] .cc-v2-install-head { color: #1e293b; }
+html[data-cc-omni-theme="light"] .cc-v2-install-head { color: #1C1C1C; }
 html[data-cc-omni-theme="light"] .cc-v2-install-row {
   background: #ffffff;
-  border-color: rgba(15, 23, 42, 0.1);
+  border-color: rgba(0, 0, 0, 0.1);
 }
-html[data-cc-omni-theme="light"] .cc-v2-install-info strong { color: #0f172a; }
-html[data-cc-omni-theme="light"] .cc-v2-install-info span { color: #475569; }
+html[data-cc-omni-theme="light"] .cc-v2-install-info strong { color: #111111; }
+html[data-cc-omni-theme="light"] .cc-v2-install-info span { color: #525252; }
 
 html[data-cc-omni-theme="light"] .cc-v2-media-sugs {
   background: rgba(255, 255, 255, 0.98);
-  border-color: rgba(15, 23, 42, 0.14);
+  border-color: rgba(0, 0, 0, 0.14);
   box-shadow: 0 18px 42px rgba(0, 0, 0, 0.22);
 }
 html[data-cc-omni-theme="light"] .cc-v2-sugs-head {
-  color: #475569;
-  border-bottom-color: rgba(15, 23, 42, 0.1);
+  color: #525252;
+  border-bottom-color: rgba(0, 0, 0, 0.1);
 }
-html[data-cc-omni-theme="light"] .cc-v2-sug-item { color: #0f172a; }
+html[data-cc-omni-theme="light"] .cc-v2-sug-item { color: #111111; }
 html[data-cc-omni-theme="light"] .cc-v2-sug-item:hover,
 html[data-cc-omni-theme="light"] .cc-v2-sug-item.is-active {
   background: rgba(255, 122, 0, 0.08);
   border-color: rgba(255, 122, 0, 0.35);
 }
-html[data-cc-omni-theme="light"] .cc-v2-sug-title { color: #0f172a; }
-html[data-cc-omni-theme="light"] .cc-v2-sug-meta { color: #475569; }
+html[data-cc-omni-theme="light"] .cc-v2-sug-title { color: #111111; }
+html[data-cc-omni-theme="light"] .cc-v2-sug-meta { color: #525252; }
 html[data-cc-omni-theme="light"] .cc-v2-sug-promo {
-  background: #f8fafc;
-  border-top-color: rgba(15, 23, 42, 0.1);
-  color: #0f172a;
+  background: #FAFAFA;
+  border-top-color: rgba(0, 0, 0, 0.1);
+  color: #111111;
 }
 
 html[data-cc-omni-theme="light"] .cc-v2-mini-player,
 html[data-cc-omni-theme="light"] .cc-v2-modal-box {
   background: #ffffff;
-  border-color: rgba(15, 23, 42, 0.14);
-  color: #0f172a;
+  border-color: rgba(0, 0, 0, 0.14);
+  color: #111111;
   box-shadow: 0 18px 46px rgba(0, 0, 0, 0.26);
 }
-html[data-cc-omni-theme="light"] .cc-v2-mini-title { color: #0f172a; }
-html[data-cc-omni-theme="light"] .cc-v2-mini-sub { color: #475569; }
+html[data-cc-omni-theme="light"] .cc-v2-mini-title { color: #111111; }
+html[data-cc-omni-theme="light"] .cc-v2-mini-sub { color: #525252; }
 html[data-cc-omni-theme="light"] .cc-v2-close-btn {
-  background: rgba(15, 23, 42, 0.06);
-  border-color: rgba(15, 23, 42, 0.14);
-  color: #0f172a;
+  background: rgba(0, 0, 0, 0.06);
+  border-color: rgba(0, 0, 0, 0.14);
+  color: #111111;
 }
 html[data-cc-omni-theme="light"] .cc-v2-modal-head,
 html[data-cc-omni-theme="light"] .cc-v2-modal-foot {
-  border-color: rgba(15, 23, 42, 0.1);
+  border-color: rgba(0, 0, 0, 0.1);
 }
 html[data-cc-omni-theme="light"] .cc-nowosci-next {
-  background: #f8fafc;
-  border-color: rgba(15, 23, 42, 0.14);
-  color: #1e293b;
+  background: #FAFAFA;
+  border-color: rgba(0, 0, 0, 0.14);
+  color: #1C1C1C;
 }
 html[data-cc-omni-theme="light"] .cc-nowosci-next:hover {
   background: #FF7A00;

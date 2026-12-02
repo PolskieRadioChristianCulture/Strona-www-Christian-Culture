@@ -62,8 +62,8 @@ body.theme-lumina-light .lumina-nav {
     background: rgba(255, 255, 255, 0.92) !important;
     backdrop-filter: blur(24px) !important;
     -webkit-backdrop-filter: blur(24px) !important;
-    border-bottom: 1px solid rgba(15, 23, 42, 0.05) !important;
-    box-shadow: 0 2px 14px rgba(15, 23, 42, 0.03) !important;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05) !important;
+    box-shadow: 0 2px 14px rgba(0, 0, 0, 0.03) !important;
 }
 
 html[data-lumina-theme="light"] .nav-logo-text span,
@@ -75,8 +75,8 @@ html[data-lumina-theme="light"] .nav-action-btn,
 html[data-lumina-theme="light"] .nav-menu-btn,
 body.theme-lumina-light .nav-action-btn,
 body.theme-lumina-light .nav-menu-btn {
-    background: rgba(15, 23, 42, 0.03) !important;
-    border: 1px solid rgba(15, 23, 42, 0.05) !important;
+    background: rgba(0, 0, 0, 0.03) !important;
+    border: 1px solid rgba(0, 0, 0, 0.05) !important;
     color: var(--lumina-l-text-title) !important;
     box-shadow: var(--lumina-l-shadow-sm) !important;
 }
@@ -94,8 +94,8 @@ body.theme-lumina-light .nav-menu-btn:hover {
 html[data-lumina-theme="light"] .top-nav-drawer,
 body.theme-lumina-light .top-nav-drawer {
     background: rgba(255, 255, 255, 0.97) !important;
-    border: 1px solid rgba(15, 23, 42, 0.08) !important;
-    box-shadow: 0 20px 50px rgba(15, 23, 42, 0.15) !important;
+    border: 1px solid rgba(0, 0, 0, 0.08) !important;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15) !important;
     backdrop-filter: blur(24px) !important;
     -webkit-backdrop-filter: blur(24px) !important;
 }
@@ -107,14 +107,14 @@ body.theme-lumina-light .drawer-nav-item {
 
 html[data-lumina-theme="light"] .drawer-nav-item:hover,
 body.theme-lumina-light .drawer-nav-item:hover {
-    background: #f1f5f9 !important;
+    background: #F5F5F5 !important;
     color: var(--lumina-l-gold) !important;
 }
 
 html[data-lumina-theme="light"] .drawer-lang-selector,
 body.theme-lumina-light .drawer-lang-selector {
-    background: #f8fafc !important;
-    border: 1px solid rgba(15, 23, 42, 0.06) !important;
+    background: #FAFAFA !important;
+    border: 1px solid rgba(0, 0, 0, 0.06) !important;
 }
 
 /* Pigułka Zalogowanego Użytkownika w Navbarze */
@@ -123,7 +123,7 @@ body.theme-lumina-light .cc-auth-user-pill {
     background: #ffffff !important;
     border: 1px solid rgba(196, 163, 90, 0.28) !important;
     color: var(--lumina-l-text-title) !important;
-    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06) !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06) !important;
 }
 
 html[data-lumina-theme="light"] .cc-auth-user-name,
@@ -138,8 +138,8 @@ body.theme-lumina-light .lumina-mobile-auth-bar {
     background: rgba(255, 255, 255, 0.96) !important;
     backdrop-filter: blur(20px) !important;
     -webkit-backdrop-filter: blur(20px) !important;
-    border-bottom: 1px solid rgba(15, 23, 42, 0.06) !important;
-    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03) !important;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06) !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03) !important;
 }
 
 html[data-lumina-theme="light"] .mobile-auth-btn,
@@ -154,7 +154,7 @@ body.theme-lumina-light .mobile-auth-btn-login {
 
 html[data-lumina-theme="light"] .mobile-auth-divider,
 body.theme-lumina-light .mobile-auth-divider {
-    color: rgba(15, 23, 42, 0.15) !important;
+    color: rgba(0, 0, 0, 0.15) !important;
 }
 
 /* ── 3. PRZEŁĄCZNIK WIDOKU (TABLICA | NA ŻYWO | ROLKI) ── */
@@ -162,8 +162,8 @@ html[data-lumina-theme="light"] .board-top-switcher-wrap,
 body.theme-lumina-light .board-top-switcher-wrap {
     background: rgba(255, 255, 255, 0.92) !important;
     backdrop-filter: blur(18px) !important;
-    border: 1px solid rgba(15, 23, 42, 0.05) !important;
-    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05) !important;
+    border: 1px solid rgba(0, 0, 0, 0.05) !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05) !important;
 }
 
 html[data-lumina-theme="light"] .board-switcher-btn,
@@ -175,7 +175,7 @@ html[data-lumina-theme="light"] .board-switcher-btn.active,
 body.theme-lumina-light .board-switcher-btn.active {
     background: #ffffff !important;
     color: var(--lumina-l-text-title) !important;
-    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08) !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08) !important;
     border-radius: 12px !important;
 }
 
@@ -186,14 +186,14 @@ body.theme-lumina-light .board-switcher-btn.active i {
 
 html[data-lumina-theme="light"] .board-switcher-divider,
 body.theme-lumina-light .board-switcher-divider {
-    color: rgba(15, 23, 42, 0.12) !important;
+    color: rgba(0, 0, 0, 0.12) !important;
 }
 
 /* ── 4. STORIES BAR (RELACJE WIARY I ROLKI) ── */
 html[data-lumina-theme="light"] .lumina-stories-bar,
 body.theme-lumina-light .lumina-stories-bar {
     background: #ffffff !important;
-    border: 1px solid rgba(15, 23, 42, 0.05) !important;
+    border: 1px solid rgba(0, 0, 0, 0.05) !important;
     border-radius: 20px !important;
     box-shadow: var(--lumina-l-shadow-card) !important;
     backdrop-filter: none !important;
@@ -209,7 +209,7 @@ body.theme-lumina-light .stories-bar-wrap {
 html[data-lumina-theme="light"] .fb-story-create,
 body.theme-lumina-light .fb-story-create {
     background: #ffffff !important;
-    border: 1px solid rgba(15, 23, 42, 0.06) !important;
+    border: 1px solid rgba(0, 0, 0, 0.06) !important;
     box-shadow: var(--lumina-l-shadow-card) !important;
 }
 
@@ -227,15 +227,15 @@ body.theme-lumina-light .fb-story-create-label {
 html[data-lumina-theme="light"] .fb-stories-scroll-btn,
 body.theme-lumina-light .fb-stories-scroll-btn {
     background: #ffffff !important;
-    border: 1px solid rgba(15, 23, 42, 0.08) !important;
+    border: 1px solid rgba(0, 0, 0, 0.08) !important;
     color: var(--lumina-l-text-title) !important;
-    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08) !important;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08) !important;
 }
 
 html[data-lumina-theme="light"] .story-create-card,
 body.theme-lumina-light .story-create-card {
     background: #ffffff !important;
-    border: 1px solid rgba(15, 23, 42, 0.06) !important;
+    border: 1px solid rgba(0, 0, 0, 0.06) !important;
     box-shadow: var(--lumina-l-shadow-card) !important;
 }
 
@@ -252,7 +252,7 @@ body.theme-lumina-light .story-create-text {
 
 html[data-lumina-theme="light"] .story-card,
 body.theme-lumina-light .story-card {
-    border: 1px solid rgba(15, 23, 42, 0.06) !important;
+    border: 1px solid rgba(0, 0, 0, 0.06) !important;
     box-shadow: var(--lumina-l-shadow-card) !important;
 }
 
@@ -260,7 +260,7 @@ body.theme-lumina-light .story-card {
 html[data-lumina-theme="light"] .quick-post-bar-container,
 body.theme-lumina-light .quick-post-bar-container {
     background: #ffffff !important;
-    border: 1px solid rgba(15, 23, 42, 0.05) !important;
+    border: 1px solid rgba(0, 0, 0, 0.05) !important;
     border-radius: 18px !important;
     box-shadow: var(--lumina-l-shadow-card) !important;
 }
@@ -273,14 +273,14 @@ body.theme-lumina-light .quick-post-bar-container:hover {
 
 html[data-lumina-theme="light"] .quick-post-trigger-input,
 body.theme-lumina-light .quick-post-trigger-input {
-    background: #f8fafc !important;
-    border: 1px solid rgba(15, 23, 42, 0.05) !important;
+    background: #FAFAFA !important;
+    border: 1px solid rgba(0, 0, 0, 0.05) !important;
     color: var(--lumina-l-text-title) !important;
 }
 
 html[data-lumina-theme="light"] .quick-post-trigger-input:hover,
 body.theme-lumina-light .quick-post-trigger-input:hover {
-    background: #f1f5f9 !important;
+    background: #F5F5F5 !important;
     border-color: rgba(196, 163, 90, 0.3) !important;
 }
 
@@ -297,16 +297,16 @@ body.theme-lumina-light .quick-post-input-icon {
 
 html[data-lumina-theme="light"] .quick-post-action-btn,
 body.theme-lumina-light .quick-post-action-btn {
-    background: #f8fafc !important;
-    border: 1px solid rgba(15, 23, 42, 0.05) !important;
+    background: #FAFAFA !important;
+    border: 1px solid rgba(0, 0, 0, 0.05) !important;
     color: var(--lumina-l-text-body) !important;
 }
 
 html[data-lumina-theme="light"] .quick-post-action-btn:hover,
 body.theme-lumina-light .quick-post-action-btn:hover {
-    background: #f1f5f9 !important;
+    background: #F5F5F5 !important;
     color: var(--lumina-l-text-title) !important;
-    border-color: rgba(15, 23, 42, 0.09) !important;
+    border-color: rgba(0, 0, 0, 0.09) !important;
 }
 
 html[data-lumina-theme="light"] .quick-post-action-btn.primary-action,
@@ -327,7 +327,7 @@ body.theme-lumina-light .quick-post-action-btn.primary-action:hover {
 html[data-lumina-theme="light"] .profiles-carousel-block,
 body.theme-lumina-light .profiles-carousel-block {
     background: #ffffff !important;
-    border: 1px solid rgba(15, 23, 42, 0.05) !important;
+    border: 1px solid rgba(0, 0, 0, 0.05) !important;
     box-shadow: var(--lumina-l-shadow-card) !important;
 }
 
@@ -343,14 +343,14 @@ body.theme-lumina-light .profiles-carousel-title i {
 
 html[data-lumina-theme="light"] .profile-carousel-card,
 body.theme-lumina-light .profile-carousel-card {
-    background: #f8fafc !important;
-    border: 1px solid rgba(15, 23, 42, 0.04) !important;
+    background: #FAFAFA !important;
+    border: 1px solid rgba(0, 0, 0, 0.04) !important;
 }
 
 html[data-lumina-theme="light"] .profile-carousel-card:hover,
 body.theme-lumina-light .profile-carousel-card:hover {
     background: #ffffff !important;
-    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.07) !important;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.07) !important;
     border-color: rgba(196, 163, 90, 0.2) !important;
 }
 
@@ -375,7 +375,7 @@ body.theme-lumina-light .profile-carousel-btn {
 html[data-lumina-theme="light"] .profiles-carousel-nav-btn,
 body.theme-lumina-light .profiles-carousel-nav-btn {
     background: #ffffff !important;
-    border: 1px solid rgba(15, 23, 42, 0.08) !important;
+    border: 1px solid rgba(0, 0, 0, 0.08) !important;
     color: var(--lumina-l-text-title) !important;
     box-shadow: var(--lumina-l-shadow-sm) !important;
 }
@@ -384,20 +384,20 @@ body.theme-lumina-light .profiles-carousel-nav-btn {
 html[data-lumina-theme="light"] .smart-sort-bar,
 body.theme-lumina-light .smart-sort-bar {
     background: #ffffff !important;
-    border: 1px solid rgba(15, 23, 42, 0.05) !important;
-    box-shadow: 0 2px 12px rgba(15, 23, 42, 0.03) !important;
+    border: 1px solid rgba(0, 0, 0, 0.05) !important;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.03) !important;
 }
 
 html[data-lumina-theme="light"] .smart-sort-bar button,
 body.theme-lumina-light .smart-sort-bar button {
-    background: #f8fafc !important;
-    border: 1px solid rgba(15, 23, 42, 0.04) !important;
+    background: #FAFAFA !important;
+    border: 1px solid rgba(0, 0, 0, 0.04) !important;
     color: var(--lumina-l-text-muted) !important;
 }
 
 html[data-lumina-theme="light"] .smart-sort-bar button:hover,
 body.theme-lumina-light .smart-sort-bar button:hover {
-    background: #f1f5f9 !important;
+    background: #F5F5F5 !important;
     color: var(--lumina-l-text-title) !important;
 }
 
@@ -413,7 +413,7 @@ body.theme-lumina-light .smart-sort-bar button.active {
 html[data-lumina-theme="light"] .post-card-1x1,
 body.theme-lumina-light .post-card-1x1 {
     background: #ffffff !important;
-    border: 1px solid rgba(15, 23, 42, 0.05) !important;
+    border: 1px solid rgba(0, 0, 0, 0.05) !important;
     border-radius: 20px !important;
     box-shadow: var(--lumina-l-shadow-card) !important;
     backdrop-filter: none !important;
@@ -466,41 +466,41 @@ body.theme-lumina-light .post-card-1x1 h2,
 body.theme-lumina-light .post-card-1x1 h3,
 body.theme-lumina-light .post-card-1x1 h4,
 body.theme-lumina-light .post-content-pro h3 {
-    color: #0f172a !important;
+    color: #111111 !important;
 }
 
 /* Podtytuły i opisy pomocnicze */
-html[data-lumina-theme="light"] .post-card-1x1 div[style*="color:#cbd5e1"],
-html[data-lumina-theme="light"] .post-card-1x1 div[style*="color: #cbd5e1"],
-html[data-lumina-theme="light"] .post-card-1x1 span[style*="color:#cbd5e1"],
-html[data-lumina-theme="light"] .post-card-1x1 span[style*="color: #cbd5e1"],
-html[data-lumina-theme="light"] .post-card-1x1 span[style*="color:#94a3b8"],
+html[data-lumina-theme="light"] .post-card-1x1 div[style*="color:#D4D4D4"],
+html[data-lumina-theme="light"] .post-card-1x1 div[style*="color: #D4D4D4"],
+html[data-lumina-theme="light"] .post-card-1x1 span[style*="color:#D4D4D4"],
+html[data-lumina-theme="light"] .post-card-1x1 span[style*="color: #D4D4D4"],
+html[data-lumina-theme="light"] .post-card-1x1 span[style*="color:#8A8A8A"],
 html[data-lumina-theme="light"] .post-card-1x1 .live-subtitle,
-body.theme-lumina-light .post-card-1x1 div[style*="color:#cbd5e1"],
-body.theme-lumina-light .post-card-1x1 div[style*="color: #cbd5e1"],
-body.theme-lumina-light .post-card-1x1 span[style*="color:#cbd5e1"],
-body.theme-lumina-light .post-card-1x1 span[style*="color: #cbd5e1"],
-body.theme-lumina-light .post-card-1x1 span[style*="color:#94a3b8"],
+body.theme-lumina-light .post-card-1x1 div[style*="color:#D4D4D4"],
+body.theme-lumina-light .post-card-1x1 div[style*="color: #D4D4D4"],
+body.theme-lumina-light .post-card-1x1 span[style*="color:#D4D4D4"],
+body.theme-lumina-light .post-card-1x1 span[style*="color: #D4D4D4"],
+body.theme-lumina-light .post-card-1x1 span[style*="color:#8A8A8A"],
 body.theme-lumina-light .post-card-1x1 .live-subtitle {
-    color: #334155 !important;
+    color: #262626 !important;
 }
 
 html[data-lumina-theme="light"] .post-actions-bar,
 body.theme-lumina-light .post-actions-bar {
-    border-top: 1px solid rgba(15, 23, 42, 0.05) !important;
+    border-top: 1px solid rgba(0, 0, 0, 0.05) !important;
     background: #ffffff !important;
 }
 
 html[data-lumina-theme="light"] .post-action-btn,
 body.theme-lumina-light .post-action-btn {
-    background: #f8fafc !important;
-    border: 1px solid rgba(15, 23, 42, 0.05) !important;
+    background: #FAFAFA !important;
+    border: 1px solid rgba(0, 0, 0, 0.05) !important;
     color: var(--lumina-l-text-body) !important;
 }
 
 html[data-lumina-theme="light"] .post-action-btn:hover,
 body.theme-lumina-light .post-action-btn:hover {
-    background: #f1f5f9 !important;
+    background: #F5F5F5 !important;
     color: var(--lumina-l-text-title) !important;
 }
 
@@ -523,8 +523,8 @@ html[data-lumina-theme="light"] .post-comments-box,
 html[data-lumina-theme="light"] .comments-section,
 body.theme-lumina-light .post-comments-box,
 body.theme-lumina-light .comments-section {
-    background: #f8fafc !important;
-    border-top: 1px solid rgba(15, 23, 42, 0.05) !important;
+    background: #FAFAFA !important;
+    border-top: 1px solid rgba(0, 0, 0, 0.05) !important;
 }
 
 html[data-lumina-theme="light"] .comment-bubble,
@@ -532,8 +532,8 @@ html[data-lumina-theme="light"] .comment-item-v2,
 body.theme-lumina-light .comment-bubble,
 body.theme-lumina-light .comment-item-v2 {
     background: #ffffff !important;
-    border: 1px solid rgba(15, 23, 42, 0.06) !important;
-    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03) !important;
+    border: 1px solid rgba(0, 0, 0, 0.06) !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03) !important;
     color: var(--lumina-l-text-body) !important;
 }
 
@@ -550,7 +550,7 @@ html[data-lumina-theme="light"] .comment-textarea-v2,
 body.theme-lumina-light .comment-input,
 body.theme-lumina-light .comment-textarea-v2 {
     background: #ffffff !important;
-    border: 1px solid rgba(15, 23, 42, 0.12) !important;
+    border: 1px solid rgba(0, 0, 0, 0.12) !important;
     color: var(--lumina-l-text-title) !important;
 }
 
@@ -583,7 +583,7 @@ html[data-lumina-theme="light"] .post-content-pro + div a,
 html[data-lumina-theme="light"] .btn-action-live,
 body.theme-lumina-light .btn-action-live {
     background: #ffffff !important;
-    border: 1px solid rgba(15, 23, 42, 0.08) !important;
+    border: 1px solid rgba(0, 0, 0, 0.08) !important;
     color: var(--lumina-l-text-title) !important;
     box-shadow: var(--lumina-l-shadow-sm) !important;
 }
@@ -592,7 +592,7 @@ body.theme-lumina-light .btn-action-live {
 html[data-lumina-theme="light"] .card-916,
 body.theme-lumina-light .card-916 {
     background: #ffffff !important;
-    border: 1px solid rgba(15, 23, 42, 0.06) !important;
+    border: 1px solid rgba(0, 0, 0, 0.06) !important;
     box-shadow: var(--lumina-l-shadow-card) !important;
     backdrop-filter: none !important;
     -webkit-backdrop-filter: none !important;
@@ -607,7 +607,7 @@ body.theme-lumina-light .card-916:hover {
 html[data-lumina-theme="light"] .card-916-header,
 body.theme-lumina-light .card-916-header {
     background: #ffffff !important;
-    border-bottom: 1px solid rgba(15, 23, 42, 0.05) !important;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05) !important;
 }
 
 html[data-lumina-theme="light"] .card-916-header span,
@@ -620,7 +620,7 @@ body.theme-lumina-light .card-916-header a {
 html[data-lumina-theme="light"] .totalny-atak-card-916,
 body.theme-lumina-light .totalny-atak-card-916 {
     border: 1px solid rgba(196, 163, 90, 0.25) !important;
-    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06) !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06) !important;
 }
 
 html[data-lumina-theme="light"] .patron-card-916 h3,
@@ -634,8 +634,8 @@ body.theme-lumina-light .totalny-atak-card-916 h3 {
 html[data-lumina-theme="light"] .modal-card,
 body.theme-lumina-light .modal-card {
     background: #ffffff !important;
-    border: 1px solid rgba(15, 23, 42, 0.08) !important;
-    box-shadow: 0 25px 60px -12px rgba(15, 23, 42, 0.18), 0 0 0 1px rgba(15, 23, 42, 0.04) !important;
+    border: 1px solid rgba(0, 0, 0, 0.08) !important;
+    box-shadow: 0 25px 60px -12px rgba(0, 0, 0, 0.18), 0 0 0 1px rgba(0, 0, 0, 0.04) !important;
     color: var(--lumina-l-text-body) !important;
 }
 
@@ -648,9 +648,9 @@ body.theme-lumina-light .modal-card h3 {
 
 html[data-lumina-theme="light"] .modal-close-btn,
 body.theme-lumina-light .modal-close-btn {
-    background: #f1f5f9 !important;
-    color: #475569 !important;
-    border: 1px solid rgba(15, 23, 42, 0.06) !important;
+    background: #F5F5F5 !important;
+    color: #525252 !important;
+    border: 1px solid rgba(0, 0, 0, 0.06) !important;
 }
 
 html[data-lumina-theme="light"] .modal-card input,
@@ -659,14 +659,14 @@ html[data-lumina-theme="light"] .modal-card select,
 body.theme-lumina-light .modal-card input,
 body.theme-lumina-light .modal-card textarea,
 body.theme-lumina-light .modal-card select {
-    background: #f8fafc !important;
-    border: 1px solid rgba(15, 23, 42, 0.1) !important;
+    background: #FAFAFA !important;
+    border: 1px solid rgba(0, 0, 0, 0.1) !important;
     color: var(--lumina-l-text-title) !important;
 }
 
 html[data-lumina-theme="light"] .modal-card label,
 body.theme-lumina-light .modal-card label {
-    color: #475569 !important;
+    color: #525252 !important;
 }
 
 /* ── 13. COOKIE BANNER W WERSJI JASNEJ ── */
@@ -677,8 +677,8 @@ body.theme-lumina-light .lumina-cookie-banner {
     background: rgba(255, 255, 255, 0.98) !important;
     backdrop-filter: blur(20px) !important;
     -webkit-backdrop-filter: blur(20px) !important;
-    border: 1px solid rgba(15, 23, 42, 0.08) !important;
-    box-shadow: 0 12px 36px rgba(15, 23, 42, 0.12) !important;
+    border: 1px solid rgba(0, 0, 0, 0.08) !important;
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.12) !important;
     color: var(--lumina-l-text-title) !important;
 }
 
@@ -695,8 +695,8 @@ body.theme-lumina-light .mobile-tab-bar {
     background: rgba(255, 255, 255, 0.90) !important;
     backdrop-filter: blur(24px) !important;
     -webkit-backdrop-filter: blur(24px) !important;
-    border-top: 1px solid rgba(15, 23, 42, 0.06) !important;
-    box-shadow: 0 -4px 20px rgba(15, 23, 42, 0.04) !important;
+    border-top: 1px solid rgba(0, 0, 0, 0.06) !important;
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.04) !important;
 }
 
 html[data-lumina-theme="light"] .mobile-tab-btn,
@@ -1026,15 +1026,15 @@ body.theme-lumina-light .search-result-item:hover {
 html[data-lumina-theme="light"] .filter-chip,
 body.theme-lumina-light .filter-chip {
     background: #ffffff !important;
-    border: 1px solid rgba(15, 23, 42, 0.08) !important;
-    color: #334155 !important;
-    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04) !important;
+    border: 1px solid rgba(0, 0, 0, 0.08) !important;
+    color: #262626 !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04) !important;
 }
 
 html[data-lumina-theme="light"] .filter-chip:hover,
 body.theme-lumina-light .filter-chip:hover {
-    background: #f8fafc !important;
-    color: #0f172a !important;
+    background: #FAFAFA !important;
+    color: #111111 !important;
     border-color: rgba(196, 163, 90, 0.3) !important;
 }
 
@@ -1235,7 +1235,7 @@ body.theme-lumina-light .head-user-meta {
 /* Badże i Odznaki w Nagłówku */
 html[data-lumina-theme="light"] .verified-badge,
 body.theme-lumina-light .verified-badge {
-    color: #0284C7 !important;
+    color: #8B6D2E !important;
 }
 
 html[data-lumina-theme="light"] .profile-badge-public,
@@ -1380,7 +1380,7 @@ body.theme-lumina-light .security-status-left span {
 
 html[data-lumina-theme="light"] .security-status-left i,
 body.theme-lumina-light .security-status-left i {
-    color: #0284C7 !important;
+    color: #8B6D2E !important;
 }
 
 html[data-lumina-theme="light"] .btn-admin-auth,
@@ -1585,7 +1585,7 @@ body.theme-lumina-light .info-row i.fa-briefcase {
 }
 html[data-lumina-theme="light"] .info-row i.fa-church,
 body.theme-lumina-light .info-row i.fa-church {
-    color: #0284C7 !important;
+    color: #8B6D2E !important;
 }
 html[data-lumina-theme="light"] .info-row i.fa-ring,
 body.theme-lumina-light .info-row i.fa-ring {
@@ -2001,7 +2001,7 @@ html[data-lumina-theme="light"] .mission-live-broadcast-card .post-content > div
 html[data-lumina-theme="light"] .mission-live-broadcast-card .post-content p,
 body.theme-lumina-light .mission-live-broadcast-card .post-content > div:nth-child(2),
 body.theme-lumina-light .mission-live-broadcast-card .post-content p {
-    color: #334155 !important;
+    color: #262626 !important;
     font-weight: 500 !important;
     font-size: 0.95rem !important;
 }
@@ -2093,7 +2093,7 @@ body.theme-lumina-light .gender-female {
 
 html[data-lumina-theme="light"] .gender-male,
 body.theme-lumina-light .gender-male {
-    color: #0369A1 !important;
+    color: #765414 !important;
     font-weight: 700 !important;
 }
 
@@ -2256,12 +2256,12 @@ body.theme-lumina-light #commanderAiInputText {
 html[data-lumina-theme="light"] div[id*="Modal"] button[onclick*="avatarFileInput"],
 body.theme-lumina-light div[id*="Modal"] button[onclick*="avatarFileInput"] {
     background: #EFF6FF !important;
-    border: 1.5px solid #93C5FD !important;
+    border: 1.5px solid #D4B578 !important;
     color: #1E40AF !important;
 }
 html[data-lumina-theme="light"] div[id*="Modal"] button[onclick*="avatarFileInput"] i,
 body.theme-lumina-light div[id*="Modal"] button[onclick*="avatarFileInput"] i {
-    color: #2563EB !important;
+    color: #A08040 !important;
 }
 
 html[data-lumina-theme="light"] div[id*="Modal"] button[onclick*="coverFileInput"],
@@ -2339,10 +2339,10 @@ body.theme-lumina-light .chat-bubble.bubble-other {
 html[data-lumina-theme="light"] .safety-card,
 body.theme-lumina-light .safety-card {
     background: #ffffff !important;
-    border: 1px solid rgba(15, 23, 42, 0.05) !important;
+    border: 1px solid rgba(0, 0, 0, 0.05) !important;
     border-radius: 20px !important;
-    box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.05) !important;
-    color: #334155 !important;
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05) !important;
+    color: #262626 !important;
 }
 
 html[data-lumina-theme="light"] .safety-card h1,
@@ -2351,26 +2351,26 @@ html[data-lumina-theme="light"] .safety-card h3,
 body.theme-lumina-light .safety-card h1,
 body.theme-lumina-light .safety-card h2,
 body.theme-lumina-light .safety-card h3 {
-    color: #0f172a !important;
+    color: #111111 !important;
 }
 
 /* ── 27. MINI PLAYER & MEDIA WIDGETS ── */
 html[data-lumina-theme="light"] .lumina-mini-player,
 body.theme-lumina-light .lumina-mini-player {
     background: rgba(255, 255, 255, 0.94) !important;
-    border-top: 1px solid rgba(15, 23, 42, 0.06) !important;
-    box-shadow: 0 -4px 20px rgba(15, 23, 42, 0.05) !important;
-    color: #0f172a !important;
+    border-top: 1px solid rgba(0, 0, 0, 0.06) !important;
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.05) !important;
+    color: #111111 !important;
 }
 
 html[data-lumina-theme="light"] .lumina-mini-player .track-title,
 body.theme-lumina-light .lumina-mini-player .track-title {
-    color: #0f172a !important;
+    color: #111111 !important;
 }
 
 html[data-lumina-theme="light"] .lumina-mini-player .track-artist,
 body.theme-lumina-light .lumina-mini-player .track-artist {
-    color: #64748b !important;
+    color: #737373 !important;
 }
 
 
@@ -3095,7 +3095,7 @@ html[data-lumina-theme="light"] {
     color-scheme: light;
     --lumina-l-accent: #806120;
     --lumina-l-accent-soft: #f8f2e5;
-    --lumina-l-border-strong: #cbd5e1;
+    --lumina-l-border-strong: #D4D4D4;
     --lmp-bg: rgba(255,255,255,.96);
     --lmp-border: #dfd1b1;
     --lmp-border-playing: #806120;
@@ -3108,14 +3108,14 @@ html[data-lumina-theme="light"] :is(.lumina-bottom-nav, .lumina-scroll-top, .nav
     border-color: #d8dce8 !important; color: #806120 !important;
     box-shadow: 0 8px 28px rgba(45,25,73,.1) !important;
 }
-html[data-lumina-theme="light"] .lumina-nav-tab { color: #526079 !important; }
+html[data-lumina-theme="light"] .lumina-nav-tab { color: #525252 !important; }
 html[data-lumina-theme="light"] :is(.lumina-nav-tab.active, .lumina-nav-tab:hover,
     .lumina-nav-tab.active i, .lumina-nav-tab:hover i) {
     color: #806120 !important; text-shadow: none !important;
 }
 html[data-lumina-theme="light"] .lumina-nav-tab:hover { background: #f8f2e5 !important; }
-html[data-lumina-theme="light"] .lmp-title { color: #172033; }
-html[data-lumina-theme="light"] .lmp-subtitle { color: #526079; }
+html[data-lumina-theme="light"] .lmp-title { color: #171717; }
+html[data-lumina-theme="light"] .lmp-subtitle { color: #525252; }
 html[data-lumina-theme="light"] :is(.lmp-btn-stations, .lmp-btn-minimize) {
     background: #f8f2e5; border-color: #dfd1b1; color: #806120;
 }
@@ -3126,7 +3126,7 @@ html[data-lumina-theme="light"] .btn-nav-support {
     background: #f8f2e5 !important; color: #806120 !important;
     border-color: #dfd1b1 !important; box-shadow: none !important;
 }
-html[data-lumina-theme="light"] .lumina-login-page .status-msg { color: #526079; }
+html[data-lumina-theme="light"] .lumina-login-page .status-msg { color: #525252; }
 html[data-lumina-theme="light"] .lumina-login-page .status-msg.error { color: #b91c1c; }
 html[data-lumina-theme="light"] .lumina-login-page .status-msg.success { color: #166534; }
 html[data-lumina-theme="light"] :is(.lumina-messenger-modal-card, .notif-dropdown) {
@@ -3137,27 +3137,27 @@ html[data-lumina-theme="light"] .lumina-login-page .container {
     box-shadow: 0 24px 64px rgba(45,25,73,.12);
 }
 html[data-lumina-theme="light"] .lumina-login-page .portal-title {
-    background: none; -webkit-text-fill-color: #172033; color: #172033;
+    background: none; -webkit-text-fill-color: #171717; color: #171717;
 }
 html[data-lumina-theme="light"] .lumina-login-page :is(.portal-tagline, .footer-note) {
-    color: #526079;
+    color: #525252;
 }
 html[data-lumina-theme="light"] .lumina-login-page .footer-note a { color: #806120; }
 html[data-lumina-theme="light"] :is(.modal-card, .cc-nav-modal) select option {
-    background: #fff !important; color: #172033 !important;
+    background: #fff !important; color: #171717 !important;
 }
 html[data-lumina-theme="light"] :is(.lumina-message-request-card, #dmConversationsList > div) {
     background: #faf8f2 !important; border-color: #dfd1b1 !important;
     box-shadow: none !important;
 }
 html[data-lumina-theme="light"] #dmConversationsList :is(span:not(.dm-avatar-badge), div)[style*="color"] {
-    color: #334155 !important;
+    color: #262626 !important;
 }
 html[data-lumina-theme="light"] :is(.lumina-message-request-content strong, .lumina-message-requests-title) {
-    color: #172033 !important;
+    color: #171717 !important;
 }
 html[data-lumina-theme="light"] .lumina-message-request-actions .decline {
-    background: #f1f5f9; color: #334155; border-color: #cbd5e1;
+    background: #F5F5F5; color: #262626; border-color: #D4D4D4;
 }
 html[data-lumina-theme="light"] .lumina-message-request-actions .block {
     background: #fff1f2; color: #9f1239; border-color: #fecdd3;
@@ -3179,7 +3179,7 @@ html[data-lumina-theme="light"] :is(#luminaCookieConsentBanner,
     #luminaPushToastPrompt, .lumina-push-soft-card, .cc-nav-modal > div,
     #luminaFloatingRadioBar) {
     background: #fff !important;
-    color: #334155 !important;
+    color: #262626 !important;
     border-color: #d8dce8 !important;
     box-shadow: 0 16px 48px rgba(30,24,56,.12) !important;
 }
@@ -3238,7 +3238,7 @@ html[data-lumina-theme="light"] .notif-action-btn:hover {
 }
 
 html[data-lumina-theme="light"] .notif-clear-btn {
-    color: #64748B !important;
+    color: #737373 !important;
 }
 
 html[data-lumina-theme="light"] .notif-clear-btn:hover {
@@ -3256,7 +3256,7 @@ html[data-lumina-theme="light"] .notif-close-btn {
     border-radius: 50% !important;
     background: #FFFFFF !important;
     border: 1px solid rgba(196, 163, 90, 0.3) !important;
-    color: #64748B !important;
+    color: #737373 !important;
     font-size: 11px !important;
     display: inline-flex !important;
     align-items: center !important;
@@ -3423,7 +3423,7 @@ html[data-lumina-theme="light"] .push-soft-btn-enable {
 html[data-lumina-theme="light"] .push-soft-btn-close {
     background: #F5F2EB !important;
     border: 1px solid rgba(196, 163, 90, 0.3) !important;
-    color: #64748B !important;
+    color: #737373 !important;
 }
 
 html[data-lumina-theme="light"] .push-soft-btn-close:hover {
@@ -3434,31 +3434,31 @@ html[data-lumina-theme="light"] .push-soft-btn-close:hover {
 
 html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal) :is(.chat-header-bar,
     .chat-input-bar, .messenger-quick-emojis-bar, .chat-quick-bar) {
-    background: #fff !important; border-color: #e2e8f0 !important;
-    color: #334155 !important;
+    background: #fff !important; border-color: #E5E5E5 !important;
+    color: #262626 !important;
 }
 html[data-lumina-theme="light"] :is(#publicChatMessagesBox, #activeChatMessagesBox, #profileChatMessagesBox,
     .messenger-chat-column, .chat-conversation-area) {
     background: #faf8f2 !important;
     background-image: radial-gradient(circle at 95% 0, #f3eddf 0, transparent 45%) !important;
-    color: #334155 !important;
+    color: #262626 !important;
     scrollbar-color: #c4b5dd #faf8f2;
 }
 html[data-lumina-theme="light"] .messenger-inbox-column {
-    background: #fff !important; border-color: #e2e8f0 !important;
+    background: #fff !important; border-color: #E5E5E5 !important;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal) :is(h3, h4, #activeChatName) {
-    color: #172033 !important;
+    color: #171717 !important;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal) :is(.messenger-placeholder-state p,
-    .lumina-typing-indicator) { color: #526079 !important; }
+    .lumina-typing-indicator) { color: #525252 !important; }
 html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal) :is(input, textarea) {
-    background: #fff !important; border-color: #cbd5e1 !important;
-    color: #172033 !important; box-shadow: none !important;
+    background: #fff !important; border-color: #D4D4D4 !important;
+    color: #171717 !important; box-shadow: none !important;
     min-width: 0;
 }
 html[data-lumina-theme="light"] :is(input, textarea)::placeholder {
-    color: #526079 !important; opacity: 1 !important;
+    color: #525252 !important; opacity: 1 !important;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal) :is(.lumina-send-btn-premium,
     #tabBtnPublicChat[style*="linear-gradient"], #tabBtnPrivateChat[style*="linear-gradient"],
@@ -3468,7 +3468,7 @@ html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal) :is(.lu
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal) :is(#tabBtnPublicChat,
     #tabBtnPrivateChat, .dm-filter-chip):not([style*="linear-gradient"]) {
-    background: #f1edf7 !important; color: #526079 !important;
+    background: #f1edf7 !important; color: #525252 !important;
     border-color: #d8dce8 !important;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal) :is(.chat-header-profile-btn,
@@ -3485,12 +3485,12 @@ html[data-lumina-theme="light"] .chat-bubble.bubble-me {
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal) :is(.fb-msg-bubble-them, .lumina-bubble-theirs),
 html[data-lumina-theme="light"] .chat-bubble.bubble-other {
-    background: #fff !important; color: #172033 !important;
+    background: #fff !important; color: #171717 !important;
     border: 1px solid #e3ddec !important;
     box-shadow: 0 2px 8px rgba(30,24,56,.04) !important;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal) :is(.fb-msg-bubble-them, .lumina-bubble-theirs) [style*="color"]:not(.cc-wzn-card, .cc-wzn-card *, .cc-wzn-btn-download, .cc-wzn-btn-download *, .cc-wzn-btn-share, .cc-wzn-btn-share *, a) {
-    color: #526079 !important;
+    color: #525252 !important;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal) .lumina-bubble-mine [style*="color"] {
     color: #fff !important;
@@ -3499,22 +3499,22 @@ html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal) .fb-msg
     color: #f1eaff !important;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal) .fb-msg-bubble-them .fb-msg-meta {
-    color: #526079 !important;
+    color: #525252 !important;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal) .fb-check-read {
     color: #fff !important; text-shadow: none !important;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal) :is(#publicChatMessagesBox, #activeChatMessagesBox) > div > span {
-    background: #f3eddf !important; color: #526079 !important;
+    background: #f3eddf !important; color: #525252 !important;
     border-color: #dfd1b1 !important;
 }
-html[data-lumina-theme="light"] .modal-card :is(h4, p) { color: #334155 !important; }
+html[data-lumina-theme="light"] .modal-card :is(h4, p) { color: #262626 !important; }
 html[data-lumina-theme="light"] :is(.modal-card, .cc-nav-modal) :is(input, textarea, select):focus-visible,
 html[data-lumina-theme="light"] :is(button, a):focus-visible {
     outline: 3px solid #806120 !important; outline-offset: 3px !important;
 }
 html[data-lumina-theme="light"] #lumina-cookie-banner button[onclick="rejectCookies()"] {
-    color: #334155 !important; background: #f1f5f9 !important; border-color: #cbd5e1 !important;
+    color: #262626 !important; background: #F5F5F5 !important; border-color: #D4D4D4 !important;
 }
 @media (max-width: 500px) {
     html[data-lumina-theme="light"] .notif-header { gap: 8px !important; padding: 12px !important; }
@@ -3534,20 +3534,20 @@ html[data-lumina-theme="light"] #lumina-cookie-banner button[onclick="rejectCook
 /* Shared board overlays use inline dark-theme text colors. */
 html[data-lumina-theme="light"] :is(.comments-section-v2, .comment-input-composer-v2,
     .comment-bubble-v2, .comment-dropdown-menu, .comment-preview-card) {
-    background: #faf8f2 !important; color: #172033 !important;
+    background: #faf8f2 !important; color: #171717 !important;
     border-color: #dfd1b1 !important; box-shadow: none !important;
 }
 html[data-lumina-theme="light"] :is(.comment-author-name, .comment-text-content,
-    .comment-preview-title, .comment-dropdown-item) { color: #172033 !important; }
+    .comment-preview-title, .comment-dropdown-item) { color: #171717 !important; }
 html[data-lumina-theme="light"] :is(.comment-time-v2, .comment-edited-tag,
     .comment-action-link, .comment-more-btn, .comment-preview-desc,
-    .comment-preview-domain) { color: #526079 !important; }
+    .comment-preview-domain) { color: #525252 !important; }
 html[data-lumina-theme="light"] :is(.comment-faith-chip, .comment-badge-pill,
     .comment-preview-badge, .comment-replying-to-badge) {
     background: #f3eddf !important; color: #806120 !important; border-color: #dfd1b1 !important;
 }
 html[data-lumina-theme="light"] .comment-textarea-v2 {
-    background: #fff !important; color: #172033 !important; border-color: #cbd5e1 !important;
+    background: #fff !important; color: #171717 !important; border-color: #D4D4D4 !important;
 }
 html[data-lumina-theme="light"] .comment-textarea-v2:focus-visible {
     outline: 2px solid #806120 !important; outline-offset: 2px;
@@ -3567,10 +3567,10 @@ html[data-lumina-theme="light"] .btn-nav-support :is(span, i) {
     color: #806120 !important;
 }
 html[data-lumina-theme="light"] #quickPostModal :is(div, span, label, small)[style*="color"] {
-    color: #334155 !important;
+    color: #262626 !important;
 }
 html[data-lumina-theme="light"] #quickPostModal :is(#qpModalAuthorName, #qpModalMainTitle) {
-    color: #172033 !important;
+    color: #171717 !important;
 }
 html[data-lumina-theme="light"] #quickPostModal button:not(#qpSubmitBtn):not(.modal-close-btn) {
     background: #f8f2e5 !important; color: #806120 !important;
@@ -3656,8 +3656,8 @@ html[data-lumina-theme="light"] #luminaAdvancedFiltersModal .adv-filters-card > 
     color: #FFFFFF !important;
 }
 
-html[data-lumina-theme="light"] #luminaAdvancedFiltersModal .adv-filters-card > div:first-child div[style*="color: #94a3b8"],
-html[data-lumina-theme="light"] #luminaAdvancedFiltersModal .adv-filters-card > div:first-child div[style*="color:#94a3b8"] {
+html[data-lumina-theme="light"] #luminaAdvancedFiltersModal .adv-filters-card > div:first-child div[style*="color: #8A8A8A"],
+html[data-lumina-theme="light"] #luminaAdvancedFiltersModal .adv-filters-card > div:first-child div[style*="color:#8A8A8A"] {
     color: #78716C !important;
 }
 
@@ -3665,7 +3665,7 @@ html[data-lumina-theme="light"] #luminaAdvancedFiltersModal .adv-filters-card > 
 html[data-lumina-theme="light"] #luminaAdvancedFiltersModal .adv-filters-card button[onclick*="closeAdvancedFiltersModal"] {
     background: #FFFFFF !important;
     border: 1px solid rgba(196, 163, 90, 0.35) !important;
-    color: #64748B !important;
+    color: #737373 !important;
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
 }
 
@@ -3792,7 +3792,7 @@ html[data-lumina-theme="light"] #luminaAdvancedFiltersModal .adv-filters-card > 
 html[data-lumina-theme="light"] #luminaAdvancedFiltersModal button[onclick*="resetAdvancedFilters"] {
     background: #FFFFFF !important;
     border: 1px solid rgba(196, 163, 90, 0.35) !important;
-    color: #64748B !important;
+    color: #737373 !important;
     font-weight: 700 !important;
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04) !important;
 }
@@ -3893,7 +3893,7 @@ html[data-lumina-theme="light"] .devotional-date,
 body.theme-lumina-light .devotional-date,
 html[data-theme="light"] .devotional-date,
 body.lumina-light-theme .devotional-date {
-    color: #64748b !important;
+    color: #737373 !important;
     font-weight: 600 !important;
 }
 
@@ -3901,7 +3901,7 @@ html[data-lumina-theme="light"] .devotional-title,
 body.theme-lumina-light .devotional-title,
 html[data-theme="light"] .devotional-title,
 body.lumina-light-theme .devotional-title {
-    color: #0f172a !important;
+    color: #111111 !important;
     font-weight: 800 !important;
 }
 
@@ -3928,7 +3928,7 @@ html[data-theme="light"] .btn-devotional-feed,
 body.lumina-light-theme .btn-devotional-feed {
     background: rgba(2, 132, 199, 0.08) !important;
     border: 1px solid rgba(2, 132, 199, 0.28) !important;
-    color: #0284c7 !important;
+    color: #8B6D2E !important;
     font-weight: 800 !important;
 }
 html[data-lumina-theme="light"] .btn-devotional-feed:hover,
@@ -3937,7 +3937,7 @@ html[data-theme="light"] .btn-devotional-feed:hover,
 body.lumina-light-theme .btn-devotional-feed:hover {
     background: rgba(2, 132, 199, 0.16) !important;
     border-color: rgba(2, 132, 199, 0.45) !important;
-    color: #0369a1 !important;
+    color: #765414 !important;
 }
 
 /* 2. Okno Rozważania (#devotionalModal) */
@@ -3945,7 +3945,7 @@ html[data-lumina-theme="light"] #devotionalModal,
 body.theme-lumina-light #devotionalModal,
 html[data-theme="light"] #devotionalModal,
 body.lumina-light-theme #devotionalModal {
-    background: rgba(15, 23, 42, 0.45) !important;
+    background: rgba(0, 0, 0, 0.45) !important;
     backdrop-filter: blur(16px) !important;
     -webkit-backdrop-filter: blur(16px) !important;
 }
@@ -3957,16 +3957,16 @@ body.lumina-light-theme #devotionalModal .modal-card {
     background: #ffffff !important;
     border: 1.5px solid rgba(196, 163, 90, 0.35) !important;
     box-shadow: 0 24px 64px rgba(28, 25, 23, 0.16), 0 0 32px rgba(184, 142, 62, 0.14) !important;
-    color: #1e293b !important;
+    color: #1F1F1F !important;
 }
 
 html[data-lumina-theme="light"] #devotionalModal .modal-close-btn,
 body.theme-lumina-light #devotionalModal .modal-close-btn,
 html[data-theme="light"] #devotionalModal .modal-close-btn,
 body.lumina-light-theme #devotionalModal .modal-close-btn {
-    background: rgba(15, 23, 42, 0.05) !important;
-    border: 1px solid rgba(15, 23, 42, 0.08) !important;
-    color: #64748b !important;
+    background: rgba(0, 0, 0, 0.05) !important;
+    border: 1px solid rgba(0, 0, 0, 0.08) !important;
+    color: #737373 !important;
 }
 html[data-lumina-theme="light"] #devotionalModal .modal-close-btn:hover,
 body.theme-lumina-light #devotionalModal .modal-close-btn:hover,
@@ -3990,14 +3990,14 @@ html[data-lumina-theme="light"] #devotionalModal .devotional-modal-source,
 body.theme-lumina-light #devotionalModal .devotional-modal-source,
 html[data-theme="light"] #devotionalModal .devotional-modal-source,
 body.lumina-light-theme #devotionalModal .devotional-modal-source {
-    color: #64748b !important;
+    color: #737373 !important;
 }
 
 html[data-lumina-theme="light"] #modalDevotionTitle,
 body.theme-lumina-light #modalDevotionTitle,
 html[data-theme="light"] #modalDevotionTitle,
 body.lumina-light-theme #modalDevotionTitle {
-    color: #0f172a !important;
+    color: #111111 !important;
 }
 
 html[data-lumina-theme="light"] #modalDevotionVerseBox,
@@ -4019,26 +4019,26 @@ html[data-lumina-theme="light"] #modalDevotionBody,
 body.theme-lumina-light #modalDevotionBody,
 html[data-theme="light"] #modalDevotionBody,
 body.lumina-light-theme #modalDevotionBody {
-    color: #334155 !important;
+    color: #262626 !important;
 }
 html[data-lumina-theme="light"] #modalDevotionBody p,
 body.theme-lumina-light #modalDevotionBody p,
 html[data-theme="light"] #modalDevotionBody p,
 body.lumina-light-theme #modalDevotionBody p {
-    color: #334155 !important;
+    color: #262626 !important;
 }
 html[data-lumina-theme="light"] #modalDevotionBody strong,
 body.theme-lumina-light #modalDevotionBody strong,
 html[data-theme="light"] #modalDevotionBody strong,
 body.lumina-light-theme #modalDevotionBody strong {
-    color: #0f172a !important;
+    color: #111111 !important;
 }
 
 html[data-lumina-theme="light"] #devotionalModal .devotional-modal-footer,
 body.theme-lumina-light #devotionalModal .devotional-modal-footer,
 html[data-theme="light"] #devotionalModal .devotional-modal-footer,
 body.lumina-light-theme #devotionalModal .devotional-modal-footer {
-    border-top: 1px solid rgba(15, 23, 42, 0.08) !important;
+    border-top: 1px solid rgba(0, 0, 0, 0.08) !important;
 }
 
 html[data-lumina-theme="light"] #devotionalModal .btn-devotional-modal-board,
@@ -4047,7 +4047,7 @@ html[data-theme="light"] #devotionalModal .btn-devotional-modal-board,
 body.lumina-light-theme #devotionalModal .btn-devotional-modal-board {
     background: rgba(2, 132, 199, 0.08) !important;
     border: 1px solid rgba(2, 132, 199, 0.28) !important;
-    color: #0284c7 !important;
+    color: #8B6D2E !important;
     font-weight: 800 !important;
 }
 html[data-lumina-theme="light"] #devotionalModal .btn-devotional-modal-board:hover,
@@ -4056,7 +4056,7 @@ html[data-theme="light"] #devotionalModal .btn-devotional-modal-board:hover,
 body.lumina-light-theme #devotionalModal .btn-devotional-modal-board:hover {
     background: rgba(2, 132, 199, 0.16) !important;
     border-color: rgba(2, 132, 199, 0.45) !important;
-    color: #0369a1 !important;
+    color: #765414 !important;
 }
 
 /* 3. Bloki Strukturalne Rozważania (Pismo, Zadanie, Modlitwa, Smart-Linki) */
@@ -4093,13 +4093,13 @@ html[data-lumina-theme="light"] .reflection-task-box .task-label,
 body.theme-lumina-light .reflection-task-box .task-label,
 html[data-theme="light"] .reflection-task-box .task-label,
 body.lumina-light-theme .reflection-task-box .task-label {
-    color: #0284c7 !important;
+    color: #8B6D2E !important;
 }
 html[data-lumina-theme="light"] .reflection-task-box p,
 body.theme-lumina-light .reflection-task-box p,
 html[data-theme="light"] .reflection-task-box p,
 body.lumina-light-theme .reflection-task-box p {
-    color: #1e293b !important;
+    color: #1F1F1F !important;
 }
 
 html[data-lumina-theme="light"] .reflection-prayer-box,
@@ -4127,7 +4127,7 @@ html[data-lumina-theme="light"] .reflection-links-container,
 body.theme-lumina-light .reflection-links-container,
 html[data-theme="light"] .reflection-links-container,
 body.lumina-light-theme .reflection-links-container {
-    border-top: 1px solid rgba(15, 23, 42, 0.08) !important;
+    border-top: 1px solid rgba(0, 0, 0, 0.08) !important;
 }
 html[data-lumina-theme="light"] .reflection-links-container div,
 body.theme-lumina-light .reflection-links-container div,
@@ -4160,7 +4160,7 @@ html[data-lumina-theme="light"] .reflection-smart-link.radio-link,
 body.theme-lumina-light .reflection-smart-link.radio-link {
     background: rgba(2, 132, 199, 0.10) !important;
     border: 1.5px solid rgba(2, 132, 199, 0.40) !important;
-    color: #0284c7 !important;
+    color: #8B6D2E !important;
     text-decoration: none !important;
 }
 html[data-lumina-theme="light"] .reflection-smart-link.tv-link,
@@ -4210,7 +4210,7 @@ body.theme-lumina-light .post-content a:not(.post-action-btn) {
     border-bottom: none !important;
     background: rgba(2, 132, 199, 0.08) !important;
     border: 1px solid rgba(2, 132, 199, 0.25) !important;
-    color: #0284c7 !important;
+    color: #8B6D2E !important;
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04) !important;
 }
 
@@ -4226,8 +4226,8 @@ body.theme-lumina-light .post-content a:not(.post-action-btn):hover {
     text-decoration-line: none !important;
     border-bottom: none !important;
     background: rgba(2, 132, 199, 0.15) !important;
-    border-color: #0284c7 !important;
-    color: #0369a1 !important;
+    border-color: #8B6D2E !important;
+    color: #765414 !important;
 }
 
 
@@ -4390,9 +4390,9 @@ body.theme-lumina-light .feed-post-card,
 body.theme-lumina-light .post-card,
 body.theme-lumina-light article.feed-post-card {
     background: #ffffff !important;
-    border: 1px solid rgba(15, 23, 42, 0.06) !important;
+    border: 1px solid rgba(0, 0, 0, 0.06) !important;
     border-radius: 20px !important;
-    box-shadow: 0 2px 16px rgba(15, 23, 42, 0.06) !important;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.06) !important;
     color: #1C1917 !important;
 }
 html[data-lumina-theme="light"] .feed-card p,
@@ -4403,31 +4403,31 @@ body.theme-lumina-light .feed-post-card p,
 body.theme-lumina-light .post-card p {
     color: #1C1917 !important;
 }
-html[data-lumina-theme="light"] .feed-card [style*="color:#e2e8f0"],
-html[data-lumina-theme="light"] .feed-card [style*="color: #e2e8f0"],
-html[data-lumina-theme="light"] .feed-post-card [style*="color:#e2e8f0"],
-html[data-lumina-theme="light"] .feed-post-card [style*="color: #e2e8f0"],
-html[data-lumina-theme="light"] .post-card [style*="color:#e2e8f0"],
-html[data-lumina-theme="light"] .post-card [style*="color: #e2e8f0"],
-body.theme-lumina-light .feed-card [style*="color:#e2e8f0"],
-body.theme-lumina-light .feed-post-card [style*="color:#e2e8f0"],
-body.theme-lumina-light .post-card [style*="color:#e2e8f0"] {
+html[data-lumina-theme="light"] .feed-card [style*="color:#E5E5E5"],
+html[data-lumina-theme="light"] .feed-card [style*="color: #E5E5E5"],
+html[data-lumina-theme="light"] .feed-post-card [style*="color:#E5E5E5"],
+html[data-lumina-theme="light"] .feed-post-card [style*="color: #E5E5E5"],
+html[data-lumina-theme="light"] .post-card [style*="color:#E5E5E5"],
+html[data-lumina-theme="light"] .post-card [style*="color: #E5E5E5"],
+body.theme-lumina-light .feed-card [style*="color:#E5E5E5"],
+body.theme-lumina-light .feed-post-card [style*="color:#E5E5E5"],
+body.theme-lumina-light .post-card [style*="color:#E5E5E5"] {
     color: #1C1917 !important;
 }
-html[data-lumina-theme="light"] .feed-card [style*="color:#94a3b8"],
-html[data-lumina-theme="light"] .feed-card [style*="color: #94a3b8"],
-html[data-lumina-theme="light"] .feed-post-card [style*="color:#94a3b8"],
-html[data-lumina-theme="light"] .post-card [style*="color:#94a3b8"],
-body.theme-lumina-light .feed-card [style*="color:#94a3b8"],
-body.theme-lumina-light .feed-post-card [style*="color:#94a3b8"],
-body.theme-lumina-light .post-card [style*="color:#94a3b8"] {
+html[data-lumina-theme="light"] .feed-card [style*="color:#8A8A8A"],
+html[data-lumina-theme="light"] .feed-card [style*="color: #8A8A8A"],
+html[data-lumina-theme="light"] .feed-post-card [style*="color:#8A8A8A"],
+html[data-lumina-theme="light"] .post-card [style*="color:#8A8A8A"],
+body.theme-lumina-light .feed-card [style*="color:#8A8A8A"],
+body.theme-lumina-light .feed-post-card [style*="color:#8A8A8A"],
+body.theme-lumina-light .post-card [style*="color:#8A8A8A"] {
     color: #44403C !important;
 }
 /* Akapity z hardkodowanym ciemnym kolorem z formatLuminaDevotionalContent */
-html[data-lumina-theme="light"] p[style*="color:#e2e8f0"],
-html[data-lumina-theme="light"] p[style*="color: #e2e8f0"],
-body.theme-lumina-light p[style*="color:#e2e8f0"],
-body.theme-lumina-light p[style*="color: #e2e8f0"] {
+html[data-lumina-theme="light"] p[style*="color:#E5E5E5"],
+html[data-lumina-theme="light"] p[style*="color: #E5E5E5"],
+body.theme-lumina-light p[style*="color:#E5E5E5"],
+body.theme-lumina-light p[style*="color: #E5E5E5"] {
     color: #1C1917 !important;
 }
 /* The Sunday appeal shares the light feed surface; payment buttons keep their accents. */
@@ -4603,9 +4603,9 @@ html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal) button[
    Wyłączone: własne dymki i zawartość przycisków z gradientem. */
 html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal)
   :is([style*="color: #fff;"], [style*="color:#fff;"], [style*="color: #ffffff"], [style*="color:#ffffff"],
-      [style*="color: white"], [style*="color:white"], [style*="color: #f8fafc"], [style*="color:#f8fafc"],
-      [style*="color: #f1f5f9"], [style*="color: #e2e8f0"], [style*="color:#e2e8f0"],
-      [style*="color: #cbd5e1"], [style*="color:#cbd5e1"])
+      [style*="color: white"], [style*="color:white"], [style*="color: #FAFAFA"], [style*="color:#FAFAFA"],
+      [style*="color: #F5F5F5"], [style*="color: #E5E5E5"], [style*="color:#E5E5E5"],
+      [style*="color: #D4D4D4"], [style*="color:#D4D4D4"])
   :not(button, a, [style*="gradient"], .lumina-bubble-mine, .fb-msg-bubble-me,
        .lumina-bubble-mine *, .fb-msg-bubble-me *, button[style*="gradient"] *, button *, #msgComposerImgPreviewBox *, .cc-wzn-card, .cc-wzn-card *) {
     color: #1c1917 !important;
@@ -4624,11 +4624,11 @@ html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal)
     color: #9d174d !important;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal)
-  :is([style*="color: #38bdf8"], [style*="color:#38bdf8"], [style*="color: #7dd3fc"], [style*="color:#7dd3fc"],
-      [style*="color: #93c5fd"], [style*="color:#93c5fd"], [style*="color: #60a5fa"], [style*="color:#60a5fa"],
+  :is([style*="color: #C4A35A"], [style*="color:#C4A35A"], [style*="color: #7dd3fc"], [style*="color:#7dd3fc"],
+      [style*="color: #D4B578"], [style*="color:#D4B578"], [style*="color: #60a5fa"], [style*="color:#60a5fa"],
       [style*="color: #06b6d4"], [style*="color:#06b6d4"], [style*="color: #22d3ee"], [style*="color:#22d3ee"])
   :not(.lumina-bubble-mine *, .fb-msg-bubble-me *, button[style*="gradient"] *, .cc-wzn-card, .cc-wzn-card *) {
-    color: #0369a1 !important;
+    color: #765414 !important;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal)
   :is([style*="color: #10b981"], [style*="color:#10b981"], [style*="color: #34d399"], [style*="color:#34d399"],
@@ -4680,8 +4680,8 @@ html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#dir
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#directMessagesModal, #messageModal#messageModal#messageModal) .cc-wzn-card .cc-wzn-version,
 html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#directMessagesModal, #messageModal#messageModal#messageModal) .cc-wzn-card small {
-    color: #cbd5e1 !important;
-    -webkit-text-fill-color: #cbd5e1 !important;
+    color: #D4D4D4 !important;
+    -webkit-text-fill-color: #D4D4D4 !important;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#directMessagesModal, #messageModal#messageModal#messageModal) .cc-wzn-btn-download,
 html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#directMessagesModal, #messageModal#messageModal#messageModal) .cc-wzn-card-wrap button[onclick*="wznChatDownload"] {
@@ -4704,17 +4704,17 @@ html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal) .cc-wzn
 html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal) .cc-wzn-btn-share,
 html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal) .cc-wzn-card-wrap button[onclick*="wznChatShare"] {
     background: #f4f6fa !important;
-    color: #172033 !important;
-    border: 1.5px solid #cbd5e1 !important;
+    color: #171717 !important;
+    border: 1.5px solid #D4D4D4 !important;
     box-shadow: none !important;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal) .cc-wzn-btn-share:hover,
 html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal) .cc-wzn-card-wrap button[onclick*="wznChatShare"]:hover {
     background: #e9eef5 !important;
-    border-color: #94a3b8 !important;
+    border-color: #8A8A8A !important;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal) .cc-wzn-feedback {
-    color: #475569 !important;
+    color: #525252 !important;
 }
 html[data-lumina-theme="light"] #directMessagesModal .chat-header-logo-icon,
 html[data-lumina-theme="light"] #directMessagesModal .chat-header-bar > div:first-child > div:first-child > div:first-child {
@@ -4729,7 +4729,7 @@ html[data-lumina-theme="light"] #directMessagesModal .chat-header-bar > div:firs
     color: #FFFFFF !important;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal, #messageModal) :is(.fb-msg-bubble-them, .lumina-bubble-theirs) a {
-    color: #0369a1 !important;
+    color: #765414 !important;
     text-decoration: underline !important;
     text-underline-offset: 2px !important;
     overflow-wrap: anywhere !important;
@@ -4738,12 +4738,12 @@ html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#dir
     background: transparent !important;
     border: none !important;
     box-shadow: none !important;
-    color: #64748b !important;
-    -webkit-text-fill-color: #64748b !important;
+    color: #737373 !important;
+    -webkit-text-fill-color: #737373 !important;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#directMessagesModal, #messageModal#messageModal#messageModal) :is(.lumina-bubble-theirs, .fb-msg-bubble-them) .lumina-reaction-add-btn:hover {
-    background: #f1f5f9 !important;
-    color: #0f172a !important;
+    background: #F5F5F5 !important;
+    color: #111111 !important;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#directMessagesModal, #messageModal#messageModal#messageModal) :is(.lumina-bubble-mine, .fb-msg-bubble-me) .lumina-reaction-add-btn {
     background: transparent !important;
@@ -4758,9 +4758,9 @@ html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#dir
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#directMessagesModal, #messageModal#messageModal#messageModal) :is(.lumina-bubble-theirs, .fb-msg-bubble-them) .lumina-reaction-chip {
     background: #f4f6fa !important;
-    border: 1px solid #e2e8f0 !important;
-    color: #1e293b !important;
-    -webkit-text-fill-color: #1e293b !important;
+    border: 1px solid #E5E5E5 !important;
+    color: #1F1F1F !important;
+    -webkit-text-fill-color: #1F1F1F !important;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#directMessagesModal, #messageModal#messageModal#messageModal) :is(.lumina-bubble-mine, .fb-msg-bubble-me) .lumina-reaction-chip {
     background: rgba(255, 255, 255, 0.22) !important;
@@ -4769,11 +4769,11 @@ html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#dir
     -webkit-text-fill-color: #FFFFFF !important;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#directMessagesModal, #messageModal#messageModal#messageModal) .cc-chat-share-btn {
-    color: #475569 !important;
+    color: #525252 !important;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#directMessagesModal, #messageModal#messageModal#messageModal) .cc-chat-share-btn:hover,
 html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#directMessagesModal, #messageModal#messageModal#messageModal) .cc-chat-share-btn:focus-visible {
-    color: #0f172a !important;
+    color: #111111 !important;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#directMessagesModal, #messageModal#messageModal#messageModal) .lumina-reply-btn {
     color: #854d0e !important;
@@ -4809,24 +4809,24 @@ html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#dir
     fill: currentColor !important;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#directMessagesModal, #messageModal#messageModal#messageModal) :is(#btnPublicChatEmoji, .lumi-composer-emoji-btn, .lumi-composer-tool-btn) {
-    color: #475569 !important;
-    -webkit-text-fill-color: #475569 !important;
+    color: #525252 !important;
+    -webkit-text-fill-color: #525252 !important;
     background: transparent !important;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#directMessagesModal, #messageModal#messageModal#messageModal) :is(.lumina-smart-bar-container, #publicChatSmartBar, #activeChatSmartBar) {
     background: #ffffff !important;
-    border-top: 1px solid #e2e8f0 !important;
-    border-bottom: 1px solid #e2e8f0 !important;
+    border-top: 1px solid #E5E5E5 !important;
+    border-bottom: 1px solid #E5E5E5 !important;
     box-shadow: none !important;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#directMessagesModal, #messageModal#messageModal#messageModal) :is(.lumina-smart-bar-container, #publicChatSmartBar, #activeChatSmartBar) :is(.smart-time-badge, button, .smart-chip-btn, .smart-chip-btn.scripture-chip, .smart-action-btn, .smart-cycle-btn) {
     background: #f4f6fa !important;
-    border: 1px solid #cbd5e1 !important;
-    color: #1e293b !important;
-    -webkit-text-fill-color: #1e293b !important;
+    border: 1px solid #D4D4D4 !important;
+    color: #1F1F1F !important;
+    -webkit-text-fill-color: #1F1F1F !important;
     box-shadow: none !important;
 }
 html[data-lumina-theme="light"] :is(#directMessagesModal#directMessagesModal#directMessagesModal, #messageModal#messageModal#messageModal) :is(.lumina-smart-bar-container, #publicChatSmartBar, #activeChatSmartBar) :is(.smart-time-badge, button, .smart-chip-btn, .smart-chip-btn.scripture-chip, .smart-action-btn, .smart-cycle-btn) * {
-    color: #1e293b !important;
-    -webkit-text-fill-color: #1e293b !important;
+    color: #1F1F1F !important;
+    -webkit-text-fill-color: #1F1F1F !important;
 }

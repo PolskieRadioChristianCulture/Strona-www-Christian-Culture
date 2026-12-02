@@ -7,7 +7,7 @@ html:has(body.lumi-standalone),
 html[data-lumina-theme]:has(body.lumi-standalone),
 html.theme-lumina-light:has(body.lumi-standalone),
 html.lumi-mess-page {
-  background-color: #060913 !important;
+  background-color: #0A0A0A !important;
   background-image: none !important;
   color-scheme: dark !important;
 }
@@ -18,18 +18,18 @@ html[data-lumina-theme="light"] body.lumi-standalone,
 html.theme-lumina-light body.lumi-standalone,
 body.lumi-standalone.theme-lumina-light,
 body.lumi-standalone {
-  background-color: #060913 !important;
+  background-color: #0A0A0A !important;
   background-image:
-    radial-gradient(ellipse at center, rgba(6, 9, 19, 0.40) 0%, rgba(6, 9, 19, 0.85) 100%),
+    radial-gradient(ellipse at center, rgba(10, 10, 10, 0.40) 0%, rgba(10, 10, 10, 0.85) 100%),
     url('/images/chat/lumi-mess-bg.png') !important;
   background-image:
-    radial-gradient(ellipse at center, rgba(6, 9, 19, 0.40) 0%, rgba(6, 9, 19, 0.85) 100%),
+    radial-gradient(ellipse at center, rgba(10, 10, 10, 0.40) 0%, rgba(10, 10, 10, 0.85) 100%),
     url('/images/chat/lumi-mess-bg.webp') !important;
   background-repeat: no-repeat !important;
   background-position: center center !important;
   background-size: cover !important;
   background-attachment: fixed !important;
-  color: #f5f7ff !important;
+  color: #F5F5F5 !important;
   margin: 0;
   min-height: 100dvh;
 }
@@ -73,7 +73,7 @@ body.lumi-standalone .ldd-root,
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  color: #f5f7ff !important;
+  color: #F5F5F5 !important;
 }
 
 #lumiLanding nav, #lumiLanding footer {
@@ -91,7 +91,7 @@ body.lumi-standalone .ldd-root,
   min-height: 44px;
   padding: 6px 18px;
   border-radius: 999px;
-  background: rgba(10, 15, 26, 0.75) !important;
+  background: rgba(10, 10, 10, 0.75) !important;
   border: 1px solid rgba(212, 175, 55, 0.45) !important;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
@@ -104,7 +104,7 @@ body.lumi-standalone .ldd-root,
 #lumiLanding nav a:hover {
   color: #ffffff !important;
   border-color: #facc15 !important;
-  background: rgba(20, 28, 48, 0.95) !important;
+  background: rgba(20, 20, 20, 0.95) !important;
   transform: translateY(-2px);
   box-shadow: 0 6px 20px rgba(212, 175, 55, 0.35);
 }
@@ -118,7 +118,7 @@ body.lumi-standalone .ldd-root,
   width: 100%;
   margin: auto;
   text-align: center;
-  background: rgba(10, 15, 26, 0.85) !important;
+  background: rgba(10, 10, 10, 0.85) !important;
   backdrop-filter: blur(24px);
   -webkit-backdrop-filter: blur(24px);
   border: 1.5px solid rgba(212, 175, 55, 0.45) !important;
@@ -126,7 +126,7 @@ body.lumi-standalone .ldd-root,
   border-radius: 28px;
   padding: 36px 28px 30px;
   box-sizing: border-box;
-  color: #f5f7ff !important;
+  color: #F5F5F5 !important;
 }
 
 .lumi-welcome > img {
@@ -229,7 +229,7 @@ body.lumi-standalone .ldd-root,
   padding: 12px 22px;
   border-radius: 16px;
   text-decoration: none;
-  background: rgba(20, 28, 48, 0.7) !important;
+  background: rgba(20, 20, 20, 0.7) !important;
   min-height: 48px;
   box-sizing: border-box;
   display: inline-flex;
@@ -249,7 +249,7 @@ body.lumi-standalone .ldd-root,
 }
 
 #lumiLanding #lumiSettings {
-  background: rgba(20, 28, 48, 0.7) !important;
+  background: rgba(20, 20, 20, 0.7) !important;
   border: 1px solid rgba(250, 204, 21, 0.5) !important;
   color: #fde047 !important;
   font-weight: 700 !important;
@@ -297,7 +297,7 @@ body.lumi-standalone .ldd-root,
 #lumiInstallHelp {
   margin: 12px 0;
   text-align: left;
-  color: #b8c3d9;
+  color: #A3A3A3;
   line-height: 1.6;
 }
 
@@ -353,7 +353,7 @@ html.lumi-mess-page body.user-is-guest .lumi-public-login {
   min-height: 44px;
   flex-shrink: 0;
   padding: 8px 12px max(8px, env(safe-area-inset-bottom));
-  background: #161a2a;
+  background: #141414;
   color: #ffbf87;
   text-align: center;
 }
@@ -437,7 +437,7 @@ body:has(#chatSettingsModal.open) #ccGlobalChatOverlay {
   width: 100vw;
   height: 100dvh;
   z-index: 99990;
-  background: #060913;
+  background: #0A0A0A;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -483,11 +483,11 @@ body:has(#chatSettingsModal.open) #ccGlobalChatOverlay {
 
 .lumi-intro-btn {
   appearance: none;
-  background: rgba(10, 15, 26, 0.76) !important;
+  background: rgba(10, 10, 10, 0.76) !important;
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border: 1px solid rgba(212, 175, 55, 0.5) !important;
-  color: #f5f7ff !important;
+  color: #F5F5F5 !important;
   font-family: Manrope, system-ui, sans-serif;
   font-size: 0.88rem;
   font-weight: 700;
@@ -504,7 +504,7 @@ body:has(#chatSettingsModal.open) #ccGlobalChatOverlay {
 }
 
 .lumi-intro-btn:hover {
-  background: rgba(20, 28, 48, 0.92) !important;
+  background: rgba(20, 20, 20, 0.92) !important;
   border-color: #facc15 !important;
   color: #facc15 !important;
   transform: translateY(-2px);
@@ -545,7 +545,7 @@ body:has(#chatSettingsModal.open) #ccGlobalChatOverlay {
   gap: 10px;
   box-sizing: border-box;
   z-index: 2;
-  color: #f5f7ff !important;
+  color: #F5F5F5 !important;
 }
 
 .lumi-footer-install-info {
@@ -567,11 +567,11 @@ body:has(#chatSettingsModal.open) #ccGlobalChatOverlay {
 .lumi-page-footer #lumiInstallHelp {
   margin: 4px 0 8px;
   text-align: left;
-  color: #cbd5e1 !important;
+  color: #D4D4D4 !important;
   line-height: 1.6;
   max-width: 520px;
   font-size: 0.88rem;
-  background: rgba(10, 15, 26, 0.72) !important;
+  background: rgba(10, 10, 10, 0.72) !important;
   border: 1px solid rgba(212, 175, 55, 0.3) !important;
   border-radius: 14px;
   padding: 8px 16px;
