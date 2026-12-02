@@ -78,10 +78,43 @@ test('cc-fundacja-ribbon.js renders as fixed overlay without spacer or grid hija
     const bar = win.document.getElementById('ccFundacjaRibbon');
     const spacer = win.document.getElementById('ccFundacjaRibbonSpacer');
     assert.ok(bar, 'pasek musi się zamontować');
+    assert.equal(bar.querySelector('.cc-fr-btn').getAttribute('href'), '/fundacja/#prezent');
     assert.ok(bar.classList.contains('is-fixed'), 'na układzie CSS Grid (/sba/) pasek musi być is-fixed poza siatką');
     assert.equal(bar.style.top, '64px', 'pasek musi zaczynać się dokładnie pod headerem');
     assert.equal(spacer, null, 'na CSS Grid / overflow:hidden nie wolno wstrzykiwać #ccFundacjaRibbonSpacer');
     assert.equal(header.nextElementSibling, main, 'kolejnym elementem po headerze w Gridzie musi pozostać <main class="reader">');
+  } finally {
+    await win.happyDOM.close();
+  }
+});
+
+test('ribbon support button on the foundation page opens its Patronite campaign', async () => {
+  const win = new Window({ url: 'https://polskieradio.cc/fundacja/?show_fundacja_ribbon=1' });
+  try {
+    win.document.head.innerHTML = '<style>body{display:grid;grid-template-rows:auto minmax(0,1fr) 106px;overflow:hidden;height:100dvh;}</style>';
+    win.document.body.innerHTML = '<header class="top" style="height:64px">Scrolluj Biblię</header><main class="reader">Werset</main><section class="player">Player</section>';
+    const header = win.document.querySelector('header.top');
+    header.getBoundingClientRect = () => ({ top: 0, bottom: 64, left: 0, right: 1440, width: 1440, height: 64 });
+
+    vm.runInNewContext(ribbonJs, {
+      window: win,
+      document: win.document,
+      location: win.location,
+      sessionStorage: win.sessionStorage,
+      getComputedStyle: (el) => {
+        if (el === win.document.body) return { display: 'grid', overflow: 'hidden', overflowY: 'hidden', position: 'static', visibility: 'visible' };
+        if (el === header) return { display: 'flex', position: 'relative', visibility: 'visible' };
+        return win.getComputedStyle(el);
+      },
+      Intl,
+      fetch: async () => ({ ok: false }),
+      ResizeObserver: undefined,
+      console,
+    });
+
+    const bar = win.document.getElementById('ccFundacjaRibbon');
+    assert.ok(bar, 'pasek musi się zamontować');
+    assert.equal(bar.querySelector('.cc-fr-btn').getAttribute('href'), 'https://patronite.pl/z/fundacja-christian-culture');
   } finally {
     await win.happyDOM.close();
   }
