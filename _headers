@@ -161,6 +161,9 @@
 /components/cc-global-chat-button.js*
   Cache-Control: public, max-age=0, must-revalidate
 
+/components/cc-fundacja-ribbon.js*
+  Cache-Control: no-cache, no-store, must-revalidate
+
 /components/cc-support-footer.js*
   Cache-Control: public, max-age=0, must-revalidate
 

@@ -50,7 +50,7 @@
     var style = document.createElement('style');
     style.id = 'ccFundacjaRibbonStyle';
     style.textContent = [
-      '.cc-fr-bar{width:100%;box-sizing:border-box;background:linear-gradient(90deg,#991B1B 0%,#DC2626 50%,#991B1B 100%);color:#FFFFFF;border-bottom:1px solid rgba(255,228,161,.35);box-shadow:0 8px 24px -10px rgba(0,0,0,.45);font-family:Inter,Manrope,system-ui,-apple-system,sans-serif;z-index:9390;}',
+      '.cc-fr-bar{width:100%;height:auto !important;max-height:110px;flex:0 0 auto !important;align-self:start !important;box-sizing:border-box;background:linear-gradient(90deg,#991B1B 0%,#DC2626 50%,#991B1B 100%);color:#FFFFFF;border-bottom:1px solid rgba(255,228,161,.35);box-shadow:0 8px 24px -10px rgba(0,0,0,.45);font-family:Inter,Manrope,system-ui,-apple-system,sans-serif;z-index:9390;}',
       '.cc-fr-bar.is-fixed{position:fixed;left:0;right:0;top:0;}',
       '.cc-fr-bar.is-sticky{position:sticky;top:0;}',
       '.cc-fr-inner{max-width:1280px;margin:0 auto;padding:6px 12px;display:flex;align-items:center;justify-content:center;gap:12px;min-height:48px;}',
@@ -111,35 +111,56 @@
     ].join('');
 
     var spacer = null;
+    var anchorHeader = null;
+    var bodyStyle = getComputedStyle(document.body);
+    var isGridOrLockedBody = /^(?:inline-)?(?:grid|flex)$/i.test(bodyStyle.display) || bodyStyle.overflow === 'hidden' || bodyStyle.overflowY === 'hidden';
     var bars = findTopBars();
+    var headerParentStyle = (bars.staticHeader && bars.staticHeader.parentNode && bars.staticHeader.parentNode.nodeType === 1)
+      ? getComputedStyle(bars.staticHeader.parentNode)
+      : null;
+    var isHeaderInGridOrFlex = !!(headerParentStyle && /^(?:inline-)?(?:grid|flex)$/i.test(headerParentStyle.display));
+
     if (bars.fixedBottom > 0) {
       bar.classList.add('is-fixed');
       bar.style.top = bars.fixedBottom + 'px';
-      spacer = document.createElement('div');
-      spacer.id = 'ccFundacjaRibbonSpacer';
-      spacer.className = 'cc-fr-spacer';
-      spacer.setAttribute('aria-hidden', 'true');
-      document.body.prepend(spacer);
+      if (!isGridOrLockedBody) {
+        spacer = document.createElement('div');
+        spacer.id = 'ccFundacjaRibbonSpacer';
+        spacer.className = 'cc-fr-spacer';
+        spacer.setAttribute('aria-hidden', 'true');
+        document.body.prepend(spacer);
+      }
       document.body.appendChild(bar);
-    } else if (bars.staticHeader && bars.staticHeader.parentNode) {
+    } else if (bars.staticHeader && bars.staticHeader.parentNode && !isHeaderInGridOrFlex && !isGridOrLockedBody) {
       bar.classList.add('is-sticky');
       bars.staticHeader.insertAdjacentElement('afterend', bar);
+    } else if (bars.staticHeader) {
+      anchorHeader = bars.staticHeader;
+      bar.classList.add('is-fixed');
+      bar.style.top = Math.max(0, Math.round(anchorHeader.getBoundingClientRect().bottom)) + 'px';
+      document.body.appendChild(bar);
     } else {
       bar.classList.add('is-fixed');
       bar.style.top = '0px';
-      spacer = document.createElement('div');
-      spacer.id = 'ccFundacjaRibbonSpacer';
-      spacer.className = 'cc-fr-spacer';
-      spacer.setAttribute('aria-hidden', 'true');
-      document.body.prepend(spacer);
+      if (!isGridOrLockedBody) {
+        spacer = document.createElement('div');
+        spacer.id = 'ccFundacjaRibbonSpacer';
+        spacer.className = 'cc-fr-spacer';
+        spacer.setAttribute('aria-hidden', 'true');
+        document.body.prepend(spacer);
+      }
       document.body.appendChild(bar);
     }
 
     function syncPosition() {
       if (!document.body.contains(bar)) return;
       if (bar.classList.contains('is-fixed')) {
-        var b = findTopBars();
-        bar.style.top = b.fixedBottom + 'px';
+        if (anchorHeader && document.body.contains(anchorHeader)) {
+          bar.style.top = Math.max(0, Math.round(anchorHeader.getBoundingClientRect().bottom)) + 'px';
+        } else {
+          var b = findTopBars();
+          bar.style.top = b.fixedBottom + 'px';
+        }
         if (spacer) spacer.style.height = bar.offsetHeight + 'px';
       }
     }
