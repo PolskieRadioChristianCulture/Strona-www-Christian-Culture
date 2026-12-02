@@ -250,6 +250,22 @@ const CONTEXT_GUIDES = {
 // --- 2. GŁÓWNE PLATFORMY I MODUŁY EKOSYSTEMU ---
 const CORE_PROJECTS = [
 {
+  title: "Christian Culture Radio — 7 Stacji Radiowych (/stacje)",
+  category: "Radio & Audio",
+  url: "https://polskieradio.cc/stacje/",
+  description: "Słuchaj siedmiu stacji Christian Culture Radio na żywo: muzyka uwielbienia, Biblia Audio, Słowo Boże, audycje, ramówka i program na dziś.",
+  tags: ["stacje", "stacje radiowe", "radio", "christian culture radio", "polskieradio.cc/stacje", "muzyka", "ramowka", "audycje", "7 stacji", "live"],
+  featured: true
+},
+{
+  title: "Milion Drobnych Gestów — Mały gest. Wielka misja.",
+  category: "Wspieraj Misję",
+  url: "https://polskieradio.cc/milion-gestow",
+  description: "Wspólnotowa inicjatywa wsparcia bezpłatnego Radia Christian Culture 24/7, Biblii Audio i ewangelizacji w 15 językach już od symbolicznych drobnych gestów.",
+  tags: ["milion gestow", "milion drobnych gestow", "wsparcie", "patronat", "misja", "wspieramto", "polskieradio.cc/milion-gestow"],
+  featured: true
+},
+{
   title: "Zew Oriona TV24 — Telewizja Chrześcijańska na Żywo 24/7",
   category: "Radio & Live",
   url: "https://polskieradio.cc/ZewOrionaTV24/",

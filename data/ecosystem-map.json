@@ -5,6 +5,11 @@
   "updatesLog": [
     {
       "date": "2026-12-02",
+      "topic": "Wyszukiwarka @w (/wyszukiwarka) — obsługa wyszukiwania po adresach URL i ścieżkach oraz indeksacja strony 7 Stacji Radiowych (/stacje/)",
+      "agent": "A"
+    },
+    {
+      "date": "2026-12-02",
       "topic": "CCN News / Kalendarz 365 — publikacja LP29 (Rodzina: żal i wdzięczność przy świątecznym stole) + aktywacja Wiadomości z Nieba 2026-12-02",
       "agent": "A"
     },
@@ -5638,6 +5643,14 @@
         "biblia-audio",
         "mojabiblia"
       ]
+    },
+    {
+      "id": "stacje-radiowe",
+      "label": "Stacje Radiowe CC (/stacje)",
+      "branch": "radio",
+      "url": "https://polskieradio.cc/stacje/",
+      "status": "active",
+      "description": "7 stacji radiowych Christian Culture na żywo z ramówką i programem."
     }
   ],
   "lastUpdated": "2026-12-02",

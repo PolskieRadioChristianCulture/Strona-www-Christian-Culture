@@ -3916,8 +3916,25 @@
     return 0;
   }
 
+  function cleanUrlForMatch(raw) {
+    const s = String(raw || '').trim().toLowerCase()
+      .replace(/^https?:\/\//, '')
+      .replace(/^www\./, '')
+      .split(/[?#]/)[0]
+      .replace(/\/index\.html$/, '')
+      .replace(/\.html$/, '')
+      .replace(/^\/+|\/+$/g, '');
+    const slashIdx = s.indexOf('/');
+    const hasHostPrefix = slashIdx > 0 && s.slice(0, slashIdx).includes('.');
+    const pathPart = hasHostPrefix ? s.slice(slashIdx + 1) : (s.includes('.') ? '' : s);
+    return { full: s, path: pathPart, isUrlLike: /^https?:\/\//i.test(String(raw || '').trim()) || String(raw || '').includes('/') || /\.(cc|pl|com|org|net)(\/|$)/i.test(String(raw || '').trim()) };
+  }
+
   function performSearch(query, filter = 'all', limit = 16) {
     if (!catalogData || !catalogData.items) return { items: [], guide: null, isSuggestion: false, suggestionNote: null };
+
+    const urlQueryInfo = cleanUrlForMatch(query);
+    const urlNoise = new Set(['http', 'https', 'www', 'polskieradio', 'polskierario', 'cc', 'pl', 'html', 'index']);
 
     let normQuery = normalizeStr(query).replace(/[^a-z0-9\s]/g, ' ').replace(/\s+/g, ' ').trim();
     const cbdcAliases = ['cyfrowy pieniadz', 'waluta banku centralnego', 'central bank digital currency'];
@@ -3941,24 +3958,28 @@
       return { items, guide: null, isSuggestion: false, suggestionNote: null };
     }
     const ignoredWords = new Set(['w','z','na','o','do','i','a','oraz','czyli','dla','ze','za','po','od','czy','the','and','of','is']);
-    const queryWords = normQuery.split(/\s+/).filter(w => w && !ignoredWords.has(w));
-    if (!queryWords.length) return { items: [], guide: null, isSuggestion: false, suggestionNote: null, autocorrect: null };
-    const typoCorrection = detectTypoCorrection(normQuery, queryWords);
-    const { synonyms, isTodayQuery, todayDayNum } = expandQueryTerms(normQuery, queryWords);
+    const rawQueryWords = normQuery.split(/\s+/).filter(w => w && !ignoredWords.has(w));
+    const queryWords = urlQueryInfo.isUrlLike
+      ? rawQueryWords.filter(w => !urlNoise.has(w))
+      : rawQueryWords;
+    if (!queryWords.length && !urlQueryInfo.full) return { items: [], guide: null, isSuggestion: false, suggestionNote: null, autocorrect: null };
+    const effectiveQueryWords = queryWords.length ? queryWords : rawQueryWords;
+    const typoCorrection = detectTypoCorrection(normQuery, effectiveQueryWords);
+    const { synonyms, isTodayQuery, todayDayNum } = expandQueryTerms(normQuery, effectiveQueryWords);
     if (typoCorrection) {
       const correctedTokens = typoCorrection.split(/\s+/);
       for (const ct of correctedTokens) {
         if (!synonyms.includes(ct)) synonyms.push(ct);
       }
     }
-    const numberTokens = queryWords.filter(w => /^\d+$/.test(w));
+    const numberTokens = effectiveQueryWords.filter(w => /^\d+$/.test(w));
 
     // Sprawdzenie przewodnika tematycznego
     let matchedGuide = null;
     if (catalogData.contextGuides) {
       for (const [key, g] of Object.entries(catalogData.contextGuides)) {
         const keyNorm = normalizeStr(key);
-        const match = queryWords.some(w => keyNorm.includes(w) || (g.keywords && g.keywords.some(k => normalizeStr(k).includes(w))));
+        const match = effectiveQueryWords.some(w => keyNorm.includes(w) || (g.keywords && g.keywords.some(k => normalizeStr(k).includes(w))));
         if (match) {
           matchedGuide = g;
           break;
@@ -3976,10 +3997,24 @@
       const normTags = normalizeStr(Array.isArray(item.tags) ? item.tags.join(' ') : (item.tags || ''));
       const normContent = normalizeStr(item.contentSnippet || item.fullText || '');
       const itemUrl = normalizeStr(item.url || '');
+      const itemUrlInfo = cleanUrlForMatch(item.url || '');
       const allItemText = `${normTitle} ${normTags} ${normDesc} ${normContent}`;
       const itemWords = allItemText.split(/\s+/).filter(Boolean);
 
       let score = 0;
+
+      // Dopasowanie po adresie URL / ścieżce (np. polskieradio.cc/stacje, /kazania, cclite.pl)
+      if (urlQueryInfo.full && itemUrlInfo.full) {
+        if (itemUrlInfo.full === urlQueryInfo.full) {
+          score += 320;
+        } else if (urlQueryInfo.path && itemUrlInfo.path === urlQueryInfo.path) {
+          score += 260;
+        } else if (urlQueryInfo.isUrlLike && urlQueryInfo.path && itemUrlInfo.path.startsWith(urlQueryInfo.path)) {
+          score += 180;
+        } else if (urlQueryInfo.isUrlLike && itemUrlInfo.full.includes(urlQueryInfo.full)) {
+          score += 160;
+        }
+      }
 
       // Dokładne dopasowanie frazy w tytule
       if (normTitle === normQuery) score += 140;
@@ -3987,11 +4022,14 @@
       else if (containsTerm(normTitle, normQuery)) score += 60;
       else if (containsTerm(normTags, normQuery)) score += 40;
 
-      // Słowa zapytania z tolerancją literówek
+      // Słowa zapytania z tolerancją literówek i obsługą ścieżek URL
       let primaryWordsMatched = 0;
-      for (const w of queryWords) {
+      for (const w of effectiveQueryWords) {
         if (containsTerm(normTitle, w)) {
           score += 35;
+          primaryWordsMatched++;
+        } else if (!urlNoise.has(w) && itemUrlInfo.path && (itemUrlInfo.path === w || itemUrlInfo.path.includes(w))) {
+          score += 85;
           primaryWordsMatched++;
         } else if (containsTerm(normTags, w)) {
           score += 25;
