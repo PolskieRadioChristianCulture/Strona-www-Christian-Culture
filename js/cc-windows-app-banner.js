@@ -57,7 +57,7 @@
     css.textContent =
       '#ccWinApp{position:fixed;right:24px;bottom:24px;z-index:1000001;width:min(380px,calc(100vw - 48px));box-sizing:border-box;' +
       'display:grid;grid-template-columns:48px 1fr;gap:12px 14px;padding:16px 16px 16px 18px;border-radius:18px;' +
-      'background:rgba(11,15,24,.96);border:1px solid rgba(196,163,90,.45);color:#F3E5C8;' +
+      'background:rgba(0,0,0,.96);border:1px solid rgba(196,163,90,.45);color:#F3E5C8;' +
       'box-shadow:0 18px 50px rgba(0,0,0,.6),0 0 24px rgba(255,122,0,.15);font-family:"Segoe UI",system-ui,sans-serif;' +
       'transform:translateY(12px);transition:transform .35s ease}' +
       '#ccWinApp.cc-on{transform:none}' +

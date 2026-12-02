@@ -4499,7 +4499,7 @@
         overflow-y: auto;
         overscroll-behavior: contain;
         padding: 16px 14px 14px;
-        background: rgba(10, 15, 28, 0.94);
+        background: rgba(0, 0, 0, 0.95);
         backdrop-filter: blur(16px);
         -webkit-backdrop-filter: blur(16px);
         color: var(--omni-ink);
@@ -4655,7 +4655,7 @@
         gap: 8px;
         min-height: 56px;
         padding: 0 8px 0 20px;
-        background: rgba(8, 12, 22, 0.90);
+        background: #000000;
         backdrop-filter: blur(18px);
         -webkit-backdrop-filter: blur(18px);
         color: #ffffff;
@@ -4667,7 +4667,7 @@
       }
       .cc-omni-field:focus-within, .cc-omni-field:hover {
         border-color: #FF8C33;
-        background: rgba(10, 15, 28, 0.96);
+        background: #000000;
         box-shadow: 0 12px 42px rgba(0, 0, 0, 0.65), 0 0 28px rgba(255, 140, 51, 0.42);
       }
       .cc-omni-search-icon {
@@ -4739,7 +4739,7 @@
       .cc-omni-recents-bar {
         width: 100%;
         max-width: 820px;
-        background: rgba(12, 12, 16, 0.88);
+        background: rgba(0, 0, 0, 0.90);
         border: 1px solid rgba(196, 163, 90, 0.25);
         border-radius: 14px;
         padding: 10px 14px;
@@ -4882,7 +4882,7 @@
       .cc-omni-featured-section {
         width: 100%;
         max-width: 860px;
-        background: linear-gradient(180deg, rgba(12, 12, 16, 0.84) 0%, rgba(8, 8, 11, 0.72) 100%);
+        background: rgba(0, 0, 0, 0.86);
         border: 1px solid rgba(196, 163, 90, 0.24);
         border-radius: 20px;
         padding: 16px 18px 18px;
@@ -4965,7 +4965,7 @@
         height: 26px;
         border-radius: 8px;
         border: 1px solid rgba(196, 163, 90, 0.32);
-        background: rgba(14, 14, 18, 0.88);
+        background: rgba(12, 12, 12, 0.92);
         color: var(--omni-gold);
         font-size: 0.95rem;
         font-weight: 700;
@@ -5035,7 +5035,7 @@
         padding: 4px 10px;
         border-radius: 999px;
         border: 1px solid rgba(196, 163, 90, 0.22);
-        background: rgba(14, 14, 18, 0.85);
+        background: rgba(12, 12, 12, 0.90);
         color: rgba(243, 229, 200, 0.78);
         font-size: 0.7rem;
         font-weight: 600;
@@ -5073,7 +5073,7 @@
         gap: 14px;
         padding: 15px 16px;
         min-height: 98px;
-        background: linear-gradient(145deg, rgba(16, 16, 20, 0.94) 0%, rgba(10, 10, 14, 0.90) 100%);
+        background: rgba(10, 10, 10, 0.94);
         border: 1px solid rgba(196, 163, 90, 0.28);
         border-radius: 16px;
         text-decoration: none;
@@ -5142,7 +5142,7 @@
       .cc-omni-feat-card:hover, .cc-omni-feat-card:focus-visible {
         transform: translateY(-3px);
         border-color: var(--omni-gold);
-        background: linear-gradient(145deg, rgba(24, 24, 30, 0.96) 0%, rgba(14, 14, 18, 0.94) 100%);
+        background: rgba(18, 18, 18, 0.96);
         box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55), 0 0 18px rgba(196, 163, 90, 0.26);
         outline: none;
       }
@@ -5357,7 +5357,7 @@
         padding: 4px 9px;
         border-radius: 999px;
         border: 1px solid rgba(196, 163, 90, 0.3);
-        background: rgba(12, 16, 28, 0.78);
+        background: rgba(10, 10, 10, 0.88);
         color: rgba(243, 229, 200, 0.85);
         font-size: 0.68rem;
         font-weight: 600;
@@ -5459,7 +5459,7 @@
         gap: 12px;
         padding: 10px 16px;
         min-height: 56px;
-        background: rgba(14, 14, 18, 0.94);
+        background: rgba(8, 8, 8, 0.94);
         color: #F3E5C8;
         border: 1px solid rgba(196, 163, 90, 0.28);
         border-radius: 16px;
@@ -5520,7 +5520,7 @@
         width: 54px;
         height: 54px;
         border-radius: 50%;
-        background: rgba(14, 14, 18, 0.92);
+        background: rgba(8, 8, 8, 0.94);
         color: #FF7A00;
         border: 1px solid rgba(255, 122, 0, 0.55);
         display: inline-flex;
@@ -5541,7 +5541,7 @@
       .cc-omni-favs-empty { margin: 0; padding: 16px 18px; font-size: 0.88rem; line-height: 1.5; color: var(--omni-muted); }
       .cc-omni-continue {
         width: 100%;
-        background: rgba(12, 12, 16, 0.92);
+        background: rgba(0, 0, 0, 0.94);
         color: #F3E5C8;
         border-radius: 18px;
         border: 1px solid rgba(196, 163, 90, 0.28);
@@ -5576,7 +5576,7 @@
         padding: 10px 12px;
         min-height: 56px;
         border-radius: 12px;
-        background: rgba(18, 18, 24, 0.92);
+        background: rgba(12, 12, 12, 0.94);
         border: 1px solid rgba(196, 163, 90, 0.2);
         text-decoration: none;
         color: #F3E5C8;
@@ -5666,7 +5666,7 @@
       #ccOmniModal.cc-has-query .cc-omni-body {
         margin-top: 12px;
         padding: 16px 20px 18px;
-        background: rgba(5, 6, 10, 0.86);
+        background: rgba(0, 0, 0, 0.94);
         border: 1px solid var(--omni-line);
         border-radius: 18px;
         backdrop-filter: blur(6px);
@@ -5796,7 +5796,7 @@
           position: absolute;
           bottom: 8px;
           left: 8px;
-          background: rgba(11, 15, 26, 0.88);
+          background: rgba(8, 8, 8, 0.92);
           border: 1px solid rgba(255, 255, 255, 0.15);
           border-radius: 20px;
           padding: 4px 10px;
@@ -5897,7 +5897,7 @@
 
         /* Karta Pisma Świętego (Direct Scripture Snippet) */
         .cc-scripture-card {
-          background: linear-gradient(135deg, rgba(196, 163, 90, 0.16) 0%, rgba(11, 15, 26, 0.75) 100%);
+          background: linear-gradient(135deg, rgba(196, 163, 90, 0.16) 0%, rgba(0, 0, 0, 0.88) 100%);
           border: 1.5px solid rgba(196, 163, 90, 0.45);
           border-radius: 16px;
           padding: 18px 20px;
@@ -6294,7 +6294,7 @@
 
         /* Karta Tematu Biblijnego (Bible Topic Guide) */
         .cc-bible-topic-card {
-          background: linear-gradient(135deg, rgba(196, 163, 90, 0.14) 0%, rgba(11, 15, 26, 0.82) 100%);
+          background: linear-gradient(135deg, rgba(196, 163, 90, 0.14) 0%, rgba(0, 0, 0, 0.90) 100%);
           border: 1.5px solid rgba(196, 163, 90, 0.45);
           border-radius: 16px;
           padding: 20px;
@@ -6380,7 +6380,7 @@
 
         /* Karta Lematy i Języka Oryginalnego (Biblia Intelligence CC — P1) */
         .cc-lemma-card {
-          background: linear-gradient(135deg, rgba(196, 163, 90, 0.18) 0%, rgba(11, 15, 26, 0.85) 100%);
+          background: linear-gradient(135deg, rgba(196, 163, 90, 0.18) 0%, rgba(0, 0, 0, 0.92) 100%);
           border: 1.5px solid rgba(196, 163, 90, 0.55);
           border-radius: 16px;
           padding: 20px;
@@ -6809,7 +6809,7 @@
         .cc-share-card-modal {
           width: 100%;
           max-width: 480px;
-          background: rgba(14, 20, 32, 0.98);
+          background: rgba(5, 5, 5, 0.98);
           border: 1px solid rgba(196, 163, 90, 0.4);
           border-radius: 18px;
           box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
@@ -7005,7 +7005,7 @@
           margin-top: 14px;
           padding: 16px 18px;
           border-radius: 14px;
-          background: rgba(10, 16, 28, 0.95);
+          background: rgba(5, 5, 5, 0.96);
           border: 1.5px solid rgba(196, 163, 90, 0.4);
           box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
           animation: ccFadeIn 0.25s ease-out;
@@ -7319,7 +7319,7 @@
           margin: 14px 0;
           padding: 16px;
           border-radius: 12px;
-          background: rgba(8, 12, 20, 0.95);
+          background: rgba(0, 0, 0, 0.95);
           border: 1px solid rgba(196, 163, 90, 0.35);
           animation: ccFadeIn 0.2s ease-out;
         }
@@ -7427,7 +7427,7 @@
           margin: 14px 0;
           padding: 18px 20px;
           border-radius: 14px;
-          background: rgba(14, 20, 32, 0.96);
+          background: rgba(5, 5, 5, 0.96);
           border: 1.5px solid rgba(196, 163, 90, 0.5);
           box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
           color: #F3E5C8;
@@ -7551,7 +7551,7 @@
           display: none !important;
         }
         .cc-sources-modal {
-          background: #0B0F1A;
+          background: #050505;
           border: 1.5px solid rgba(196, 163, 90, 0.45);
           border-radius: 18px;
           max-width: 760px;
@@ -7696,7 +7696,7 @@
           to { opacity: 1; }
         }
         .cc-wallpaper-modal {
-          background: #0B0F1A;
+          background: #050505;
           border: 1.5px solid rgba(196, 163, 90, 0.45);
           border-radius: 20px;
           max-width: 680px;
@@ -7906,7 +7906,7 @@
 
         /* Karta Wsparcia & Pomocy Duszpasterskiej (Hope Intent Card) */
         .cc-hope-card {
-          background: linear-gradient(135deg, rgba(255, 122, 0, 0.12) 0%, rgba(11, 15, 26, 0.8) 100%);
+          background: linear-gradient(135deg, rgba(255, 122, 0, 0.12) 0%, rgba(0, 0, 0, 0.92) 100%);
           border: 1.5px solid rgba(255, 122, 0, 0.4);
           border-radius: 16px;
           padding: 18px 20px;
@@ -8486,7 +8486,7 @@
       .cc-settings-modal {
         width: 100%;
         max-width: 540px;
-        background: rgba(10, 15, 28, 0.96);
+        background: #000000;
         border: 1px solid rgba(196, 163, 90, 0.34);
         border-radius: 20px;
         color: #F3E5C8;
@@ -8557,7 +8557,7 @@
         min-height: 44px;
         border-radius: 14px;
         border: 1.5px solid rgba(196, 163, 90, 0.26);
-        background: rgba(16, 22, 38, 0.82);
+        background: #0a0a0a;
         color: #F3E5C8;
         text-align: left;
         cursor: pointer;
@@ -8579,7 +8579,7 @@
         border-radius: 10px;
       }
       .cc-theme-preview-dark {
-        background: #070b14;
+        background: #000000;
         border: 1px solid rgba(196, 163, 90, 0.25);
       }
       .cc-theme-preview-light {
@@ -8592,7 +8592,7 @@
         border-radius: 999px;
         border: 1.5px solid #FF7A00;
       }
-      .cc-theme-preview-dark .cc-tp-bar { background: #0c1220; }
+      .cc-theme-preview-dark .cc-tp-bar { background: #000000; }
       .cc-theme-preview-light .cc-tp-bar { background: #ffffff; }
       .cc-tp-cards {
         display: grid;
@@ -8605,7 +8605,7 @@
         border-radius: 6px;
       }
       .cc-theme-preview-dark .cc-tp-cards span {
-        background: #111829;
+        background: #0f0f0f;
         border: 1px solid rgba(196, 163, 90, 0.22);
       }
       .cc-theme-preview-light .cc-tp-cards span {
