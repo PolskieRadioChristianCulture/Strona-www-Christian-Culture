@@ -71,7 +71,7 @@ test('Markup across all Lumina surfaces contains clean semantic header structure
     assert.ok(html.includes('id="btnChatSettingsModal"'), `${surface} missing btnChatSettingsModal`);
     assert.ok(html.includes('id="btnChatFullscreen"'), `${surface} missing btnChatFullscreen`);
     assert.ok(html.includes('chat-close-btn'), `${surface} missing chat-close-btn`);
-    assert.ok(html.includes('lumina-chat-premium.css?v=20261018_headerfix2'), `${surface} missing lumina-chat-premium.css?v=20261018_headerfix2`);
+    assert.match(html, /lumina-chat-premium\.css\?v=(?:20261018_headerfix2|20261203_chat1)/, `${surface} missing current lumina-chat-premium.css`);
   }
 });
 

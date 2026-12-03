@@ -333,6 +333,17 @@
   }
 
   function installHooks() {
+    const dmInput = document.getElementById('dmUserSearchInput');
+    if (dmInput) {
+      dmInput.style.setProperty('padding-left', '42px', 'important');
+      dmInput.style.setProperty('padding-right', '38px', 'important');
+      dmInput.style.setProperty('box-sizing', 'border-box', 'important');
+      const dmIcon = dmInput.previousElementSibling;
+      if (dmIcon && dmIcon.classList?.contains('fa-magnifying-glass')) {
+        dmIcon.style.setProperty('left', '15px', 'important');
+        dmIcon.style.setProperty('pointer-events', 'none', 'important');
+      }
+    }
     renderHub();
 
     const origSettings = window.openChatSettingsModal;

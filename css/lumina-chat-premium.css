@@ -2835,3 +2835,16 @@ html[data-lumina-theme="light"] .lumi-story-online-dot { border-color: #ffffff; 
   text-overflow: ellipsis;
 }
 html[data-lumina-theme="light"] .lumi-story-name { color: #334155; }
+
+html[data-lumina-theme="light"] #directMessagesModal #dmListView #dmUserSearchInput,
+body.theme-lumina-light #directMessagesModal #dmListView #dmUserSearchInput,
+#directMessagesModal #dmListView #dmUserSearchInput {
+  padding-left: 42px !important;
+  padding-right: 38px !important;
+  box-sizing: border-box !important;
+}
+#directMessagesModal #dmListView .fa-magnifying-glass {
+  left: 15px !important;
+  pointer-events: none !important;
+  z-index: 1;
+}
