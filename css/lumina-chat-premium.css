@@ -2989,3 +2989,28 @@ html[data-lumina-theme="light"] .lumi-relation-card {
   resize: vertical;
   box-sizing: border-box;
 }
+
+/* Wyszukiwarka Christian Culture wywołana z LUMI MESS — wysoki kontrast w motywie jasnym */
+#ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-item-title,
+#ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-item-sitename,
+#ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-hl,
+#ccOmniOverlay[data-cc-omni-theme="light"] #ccOmniClose,
+#ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-toplink {
+  color: #111827 !important;
+}
+#ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-item-crumb,
+#ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-item-desc,
+#ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-tab {
+  color: #475569 !important;
+}
+#ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-tab.is-active,
+#ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-item-badge {
+  color: #b45309 !important;
+}
+#ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-field {
+  background: #ffffff !important;
+  border-color: #FF7A00 !important;
+}
+#ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-field .cc-omni-btn {
+  color: #334155 !important;
+}

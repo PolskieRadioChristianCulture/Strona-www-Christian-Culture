@@ -281,16 +281,27 @@
     window.open(url, '_blank', 'noopener,noreferrer');
   }
 
+  function syncOmniTheme() {
+    const pageTheme = document.documentElement.getAttribute('data-lumina-theme') === 'light' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-cc-omni-theme', pageTheme);
+    const ov = document.getElementById('ccOmniOverlay');
+    if (ov) ov.setAttribute('data-cc-omni-theme', pageTheme);
+  }
+
   function openCcSearch(query) {
     const q = String(query || '').trim();
     if (!q) return;
     if (window.CCOmniSearch && typeof window.CCOmniSearch.open === 'function') {
       window.CCOmniSearch.open(q);
+      syncOmniTheme();
       return;
     }
     const existing = document.querySelector('script[data-cc-omni-dynamic="1"]');
     if (existing) {
-      existing.addEventListener('load', () => window.CCOmniSearch?.open?.(q), { once: true });
+      existing.addEventListener('load', () => {
+        window.CCOmniSearch?.open?.(q);
+        syncOmniTheme();
+      }, { once: true });
       return;
     }
     const s = document.createElement('script');
@@ -300,6 +311,7 @@
     s.onload = () => {
       if (window.CCOmniSearch && typeof window.CCOmniSearch.open === 'function') {
         window.CCOmniSearch.open(q);
+        syncOmniTheme();
       } else {
         window.location.href = '/szukaj/?q=' + encodeURIComponent(q);
       }

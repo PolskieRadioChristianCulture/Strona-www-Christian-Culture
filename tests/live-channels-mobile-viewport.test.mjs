@@ -22,6 +22,7 @@ const SCALED_CHANNELS = [
   { file: 'swiadectwa-live.html', containerId: 'app-container' },
   { file: 'tv-epafraz-live.html', containerId: 'app-container' },
   { file: 'wieczor-ze-slowem-bozym-live.html', containerId: 'scene-wrapper' },
+  { file: 'cctv24-worship.html', containerId: 'app-container' },
 ];
 
 const RESPONSIVE_CHANNELS = [
@@ -65,7 +66,7 @@ function startStaticServer() {
   });
 }
 
-test('live channels static guard: mobile 16:9 viewport lock & safe scaling order across 13 fixed channels', () => {
+test('live channels static guard: mobile 16:9 viewport lock & safe scaling order across 14 fixed channels', () => {
   for (const { file } of [...SCALED_CHANNELS, ...RESPONSIVE_CHANNELS]) {
     const html = fs.readFileSync(path.join(ROOT, file), 'utf8');
     assert.ok(html.includes('CC-MOBILE-16X9-VIEWPORT-FIX'), `${file}: must contain CC-MOBILE-16X9-VIEWPORT-FIX`);
