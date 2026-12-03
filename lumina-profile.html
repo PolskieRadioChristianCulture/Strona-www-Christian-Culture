@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pl">
 <head>
     <meta charset="UTF-8">
@@ -9927,7 +9927,8 @@ function renderPublicChatMessages(messages) {
             const input = document.getElementById('publicChatInput');
             if (!input) return;
             const text = input.value.trim();
-            if (!text) return;
+            const pendingImg = window._lumiPendingChatImage || '';
+            if (!text && !pendingImg) return;
 
             input.value = '';
 
@@ -9960,8 +9961,14 @@ function renderPublicChatMessages(messages) {
                     senderAvatar: senderAvatar,
                     senderBadge: senderBadge,
                     text: text,
+                    ...(pendingImg ? { imageUrl: pendingImg } : {}),
                     ...quotePayload
                 });
+                if (pendingImg) {
+                    window._lumiPendingChatImage = '';
+                    const pv = document.getElementById('lumiComposerAttachPreview');
+                    if (pv) pv.hidden = true;
+                }
             }
         }
 
@@ -11866,6 +11873,6 @@ window.addEventListener('lumina-auth-state', (e) => {
 <script type="module" src="/components/lumi-room-navigation-boot.js?v=20261019_family2"></script>
 <!-- CC ONE CORE -->
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
-  <script defer src="/js/lumi-public-hub.js?v=20261203_9"></script>
+  <script defer src="/js/lumi-public-hub.js?v=20261203_10"></script>
 </body>
 </html>

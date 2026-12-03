@@ -146,14 +146,6 @@
   }
 
   function openRelationCreator() {
-    if (typeof window.openLuminaStoryGenerator === 'function') {
-      window.openLuminaStoryGenerator();
-      return;
-    }
-    if (typeof window.openAddPostModal === 'function') {
-      window.openAddPostModal();
-      return;
-    }
     openInPlaceRelationModal();
   }
 
@@ -567,20 +559,21 @@
     const setPendingImage = (dataUrl) => {
       pendingImage = dataUrl || '';
       window._lumiPendingChatImage = pendingImage;
+      const pubIn = document.getElementById('publicChatInput');
+      const actIn = document.getElementById('activeChatInput');
       if (pendingImage) {
         attachBeforeForm();
         const thumb = document.getElementById('lumiAttachThumb');
         if (thumb) thumb.src = pendingImage;
         preview.hidden = false;
-        const pubIn = document.getElementById('publicChatInput');
-        if (pubIn && !pubIn.value.trim()) pubIn.value = '📷';
-        const actIn = document.getElementById('activeChatInput');
-        if (actIn && !actIn.value.trim()) {
-          actIn.value = '📷';
-          window.handleActiveChatInputChange?.(actIn.value);
+        if (pubIn) pubIn.removeAttribute('required');
+        if (actIn) {
+          actIn.removeAttribute('required');
+          window.handleActiveChatInputChange?.(actIn.value || ' ');
         }
       } else {
         preview.hidden = true;
+        if (actIn) window.handleActiveChatInputChange?.(actIn.value || '');
       }
     };
 
@@ -658,7 +651,20 @@
           return res;
         };
         w.__lumiAttachWrapped = true;
-        window.LuminaDB.sendPublicChatMessage = w;
+        try { window.LuminaDB.sendPublicChatMessage = w; } catch (_) {}
+      }
+      if (window.LuminaDB?.sendDirectMessageToCloud && !window.LuminaDB.sendDirectMessageToCloud.__lumiAttachWrapped) {
+        const origDm = window.LuminaDB.sendDirectMessageToCloud;
+        const wDm = async function (chatId, msgObj) {
+          if (pendingImage && msgObj && !msgObj.imageUrl) {
+            msgObj.imageUrl = pendingImage;
+          }
+          const res = await origDm.call(this, chatId, msgObj);
+          if (res) setPendingImage('');
+          return res;
+        };
+        wDm.__lumiAttachWrapped = true;
+        try { window.LuminaDB.sendDirectMessageToCloud = wDm; } catch (_) {}
       }
     };
     wrapSender();

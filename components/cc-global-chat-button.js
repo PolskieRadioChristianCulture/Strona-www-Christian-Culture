@@ -7494,17 +7494,30 @@
           row.className = 'cc-menu-quick-react';
           row.setAttribute('role', 'group');
           row.setAttribute('aria-label', 'Szybka reakcja');
-          row.style.cssText = 'display:flex;gap:2px;justify-content:space-between;padding:4px 4px 8px;border-bottom:1px solid rgba(255,255,255,0.1);margin-bottom:4px;';
+          row.style.cssText = 'display:flex;flex-wrap:wrap;gap:2px;justify-content:space-between;padding:4px 4px 8px;border-bottom:1px solid rgba(255,255,255,0.1);margin-bottom:4px;max-width:100%;box-sizing:border-box;';
           CC_REACTIONS.slice(0, 6).forEach(em => {
             const b = document.createElement('button');
             b.type = 'button';
             b.textContent = em;
             b.setAttribute('aria-label', 'Zareaguj ' + em);
-            b.style.cssText = 'min-width:44px;min-height:44px;border:0;background:transparent;font-size:1.35rem;cursor:pointer;border-radius:50%;';
+            b.style.cssText = 'min-width:44px;min-height:44px;border:0;background:transparent;font-size:1.35rem;cursor:pointer;border-radius:50%;flex:0 0 auto;';
             b.onclick = () => { menu.remove(); window.handleChatReaction('public', 'public', msgId, em); };
             row.appendChild(b);
           });
           menu.insertBefore(row, menu.firstChild);
+          menu.style.maxWidth = 'calc(100vw - 20px)';
+          menu.style.boxSizing = 'border-box';
+          const rect = menu.getBoundingClientRect();
+          let nx = parseFloat(menu.style.left);
+          let ny = parseFloat(menu.style.top);
+          if (!Number.isFinite(nx)) nx = rect.left;
+          if (!Number.isFinite(ny)) ny = rect.top;
+          if (nx + rect.width > window.innerWidth - 10) nx = Math.max(10, window.innerWidth - rect.width - 10);
+          if (nx < 10) nx = 10;
+          if (ny + rect.height > window.innerHeight - 10) ny = Math.max(10, window.innerHeight - rect.height - 10);
+          if (ny < 10) ny = 10;
+          menu.style.left = Math.round(nx) + 'px';
+          menu.style.top = Math.round(ny) + 'px';
         }
       } catch (_) {}
       return res;

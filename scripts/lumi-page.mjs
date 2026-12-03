@@ -1,4 +1,4 @@
-﻿import { renderLumiDashboard } from './lumi-dashboard.mjs';
+import { renderLumiDashboard } from './lumi-dashboard.mjs';
 // Build a dedicated entry from the canonical renderer; never fork the chat engine.
 export function renderLumiPage(html) {
   if (!html.includes('id="directMessagesModal"') || !html.includes('manifest-lumina.json')) {
@@ -72,7 +72,7 @@ html.lumi-booting #lumiIntroOverlay{display:none!important}</style>
 ${assistantScript.replace(/cc-assistant\.js[^"]*/, 'cc-assistant.js?v=20261129_mentions2')}
 <script defer src="/js/lumi-standalone.js?v=20261203_public_shortcut"></script>
 <script defer src="/js/lumi-dashboard.js?v=20261130_commander_only"></script>
-<script defer src="/js/lumi-public-hub.js?v=20261203_9"></script>
+<script defer src="/js/lumi-public-hub.js?v=20261203_10"></script>
 <script defer src="/components/lumi-app-promo.js?v=20261130_2"></script>
 <script defer src="/components/lumi-native-push.js?v=20261130_1"></script>
 <script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@type':'WebApplication',name:'LUMI MESS',url:'https://polskieradio.cc/mess',applicationCategory:'CommunicationApplication',description,inLanguage:'pl'})}</script>

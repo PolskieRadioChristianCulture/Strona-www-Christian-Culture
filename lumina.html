@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pl">
 <head>
     <meta charset="UTF-8">
@@ -12446,7 +12446,8 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
             const input = document.getElementById('publicChatInput');
             if (!input) return;
             const text = input.value.trim();
-            if (!text) return;
+            const pendingImg = window._lumiPendingChatImage || '';
+            if (!text && !pendingImg) return;
 
             input.value = '';
 
@@ -12473,8 +12474,14 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                     senderAvatar: myProfile?.avatar || myUser?.photoURL || (fromId === 'cezaryrgowski' ? 'avatar_cezary_official.jpg' : (fromId === 'wiolettarogowska' ? 'avatar_wioletta_official.jpg' : 'lumina_icon.jpg')),
                     senderBadge: '',
                     text: text,
+                    ...(pendingImg ? { imageUrl: pendingImg } : {}),
                     ...quotePayload
                 });
+                if (pendingImg) {
+                    window._lumiPendingChatImage = '';
+                    const pv = document.getElementById('lumiComposerAttachPreview');
+                    if (pv) pv.hidden = true;
+                }
             }
         }
 
@@ -13795,7 +13802,8 @@ window.addEventListener('lumina-auth-state', () => {
             if (!input || input.disabled || !activeChatSession) return;
             const draft = input.value;
             const text = draft.trim();
-            if (!text) { input.focus(); return; }
+            const pendingImg = window._lumiPendingChatImage || '';
+            if (!text && !pendingImg) { input.focus(); return; }
             const session = activeChatSession;
             const draftTicket = window.LumiChatDrafts?.capture(session.chatId, draft);
             const submitButton = document.getElementById('btnActiveChatSubmit');
@@ -13811,11 +13819,17 @@ window.addEventListener('lumina-auth-state', () => {
                 const result = await window.LuminaDB.sendDirectMessageToCloud(session.chatId, {
                     receiverId: session.targetId,
                     receiverUid: session.targetUid || null,
-                    text
+                    text,
+                    ...(pendingImg ? { imageUrl: pendingImg } : {})
                 });
                 const saved = (typeof result === 'string' && result.length > 0 && !result.startsWith('local_')) || result?.status === 'request_sent';
                 if (saved) {
                     window.LumiChatDrafts?.confirmed(draftTicket);
+                    if (pendingImg) {
+                        window._lumiPendingChatImage = '';
+                        const pv = document.getElementById('lumiComposerAttachPreview');
+                        if (pv) pv.hidden = true;
+                    }
                     if (activeChatSession === session && input.value === draft) input.value = '';
                     if (result?.status === 'request_sent') showToast?.('Wysłano prośbę o rozmowę. Poczekaj na akceptację.');
                     if (activeChatSession === session) scrollChatToBottom('activeChatMessagesBox', true);
@@ -15152,7 +15166,7 @@ window.addEventListener('lumina-auth-state', () => {
 <script defer src="/components/cc-wspieramto-modal.js?v=20261127_wt4"></script>
 <!-- CC ONE CORE -->
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
-  <script defer src="/js/lumi-public-hub.js?v=20261203_9"></script>
+  <script defer src="/js/lumi-public-hub.js?v=20261203_10"></script>
 </body>
 </html>
 
