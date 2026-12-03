@@ -137,10 +137,21 @@ document.querySelectorAll('.copy-btn[data-copy]').forEach(btn => btn.addEventLis
   const val = btn.dataset.copy;
   const orig = btn.textContent;
   try {
-    if (navigator.clipboard?.writeText) await navigator.clipboard.writeText(val);
+    if (navigator.clipboard?.writeText) {
+      await navigator.clipboard.writeText(val);
+    } else {
+      const ta = document.createElement('textarea');
+      ta.value = val;
+      ta.setAttribute('readonly', '');
+      ta.style.cssText = 'position:fixed;opacity:0;pointer-events:none';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      ta.remove();
+    }
     btn.textContent = 'Copied!';
   } catch {
-    btn.textContent = val;
+    btn.textContent = 'Select & copy';
   }
   setTimeout(() => { btn.textContent = orig; }, 1800);
 }));

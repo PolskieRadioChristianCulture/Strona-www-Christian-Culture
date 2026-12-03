@@ -104,7 +104,7 @@ body.light-mode .hero .scene.is-current{animation:none}
 .support-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:24px}
 .support-head p{color:var(--mute);max-width:58ch;margin-top:10px}
 .support-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
-.pay-card{background:#1f1a1c;border:1px solid #ffffff28;border-radius:14px;padding:18px;display:grid;gap:12px;align-content:space-between}
+.pay-card{background:#1f1a1c;border:1px solid #ffffff28;border-radius:14px;padding:18px;display:grid;gap:12px;align-content:space-between;min-width:0}
 .pay-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
 .pay-head h3{font-size:22px;line-height:1.15}
 .pay-tag{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:999px;background:#e2cc9a22;color:var(--gold);border:1px solid #e2cc9a55}
