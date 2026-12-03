@@ -1,9 +1,9 @@
 {
   "cctv24-worship.html": {
-    "sha256": "5f364e4e48d902d08fee950483872224e203513df878026c8c54dbe40567242f",
-    "date": "2026-11-17",
+    "sha256": "91d0646e56b5220fedd7573c1e56fda8d18cf9b3136decd57b5632b4021e0c9a",
+    "date": "2026-12-03",
     "approvedBy": "Dowódca Cezary Rogowski",
-    "reason": "Bezposrednia zgoda wlasciciela w czacie z @007 (2026-11-17): \"Czy moge poprawic 9 kanalow na zywo (rozwazanie dnia)?\" -> \"✅ TAK, popraw\"; publikacja -> \"✅ TAK, publikuj\". Zakres: wybor rozwazania dnia (dzisiejsze albo najnowsze <= dzis, bez archiwum, bez cofania o polnocy). Bez zmian emisji, zegara i strumienia."
+    "reason": "Bezposrednia zgoda wlasciciela w czacie (2026-12-03): \"Czy dajesz zgode na jednorazowe odblokowanie cctv24-worship.html wylacznie w celu dodania tej samej poprawki wycentrowania 16:9 na telefonach?\" -> \"tak\". Zakres: wylacznie CC-MOBILE-16X9-VIEWPORT-FIX (CSS viewport lock + bezpieczne skalowanie resizeViewport dla Androida), bez zmian wygladu 1920x1080 OBS, emisji ani strumienia."
   },
   "cctv24-worship-live.html": {
     "sha256": "46753d8d4791d65268c52316c5b8a4686b64f9d694c52e67b7b61566715965f2",
