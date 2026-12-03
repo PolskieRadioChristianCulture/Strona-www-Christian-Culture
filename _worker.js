@@ -3140,21 +3140,37 @@ export default {
       });
     }
 
-    if (lowerPath === '/worship') {
-      if (url.pathname !== '/worship') {
-        const canonicalWorship = new URL(request.url);
-        canonicalWorship.pathname = '/worship';
-        return Response.redirect(canonicalWorship.toString(), 301);
+    const LIVE_CHANNEL_CLEAN_ROUTES = {
+      '/worship': '/cctv24-worship',
+      '/wieczor': '/wieczor-ze-slowem-bozym-live',
+      '/wieczor-live': '/wieczor-ze-slowem-bozym-live',
+      '/wieczor-ze-slowem-bozym': '/wieczor-ze-slowem-bozym-live',
+      '/spokoj-serca': '/wieczor-ze-slowem-bozym-live',
+      '/totalny-atak': '/totalny-atak-live',
+      '/ksiega-nadziei': '/apokalipsa-ksiega-nadziei-live',
+      '/codzienne-uwielbienie': '/spiewajmy-panu-live',
+      '/uwielbienie-live': '/spiewajmy-panu-live',
+      '/ambient-live': '/ambient-sleep-live',
+      '/ambientsleep-live': '/ambient-sleep-live',
+      '/ambient-tv': '/ambient-sleep-live',
+      '/epafraz': '/tv-epafraz-live',
+    };
+    if (Object.hasOwn(LIVE_CHANNEL_CLEAN_ROUTES, lowerPath)) {
+      if (url.pathname !== lowerPath) {
+        const canonicalLive = new URL(request.url);
+        canonicalLive.pathname = lowerPath;
+        return Response.redirect(canonicalLive.toString(), 301);
       }
       if (!['GET', 'HEAD'].includes(request.method)) {
         return new Response('Method Not Allowed', { status: 405, headers: { Allow: 'GET, HEAD' } });
       }
-      const worshipUrl = new URL(request.url);
-      worshipUrl.pathname = '/cctv24-worship';
-      let assetResp = await env.ASSETS.fetch(new Request(worshipUrl.toString(), { method: request.method, headers: { Accept: 'text/html' } }));
+      const targetBase = LIVE_CHANNEL_CLEAN_ROUTES[lowerPath];
+      const targetUrl = new URL(request.url);
+      targetUrl.pathname = targetBase;
+      let assetResp = await env.ASSETS.fetch(new Request(targetUrl.toString(), { method: request.method, headers: { Accept: 'text/html' } }));
       if (assetResp.status !== 200) {
-        worshipUrl.pathname = '/cctv24-worship.html';
-        assetResp = await env.ASSETS.fetch(new Request(worshipUrl.toString(), { method: request.method, headers: { Accept: 'text/html' } }));
+        targetUrl.pathname = `${targetBase}.html`;
+        assetResp = await env.ASSETS.fetch(new Request(targetUrl.toString(), { method: request.method, headers: { Accept: 'text/html' } }));
       }
       const headers = new Headers(assetResp.headers);
       headers.set('Content-Type', 'text/html; charset=utf-8');

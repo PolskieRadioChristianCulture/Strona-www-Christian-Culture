@@ -210,89 +210,105 @@ test('Playwright Android Portrait (390x844), Landscape (844x390), and Desktop OB
   }
 });
 
-test('worker /worship short route serves cctv24-worship with clean canonicalization and fallback', async () => {
-  const worshipHtml = fs.readFileSync(path.join(ROOT, 'cctv24-worship.html'), 'utf8');
+test('worker LIVE_CHANNEL_CLEAN_ROUTES serves all 13 short live aliases with clean canonicalization and fallback', async () => {
+  const EXPECTED_ROUTES = {
+    '/worship': '/cctv24-worship',
+    '/wieczor': '/wieczor-ze-slowem-bozym-live',
+    '/wieczor-live': '/wieczor-ze-slowem-bozym-live',
+    '/wieczor-ze-slowem-bozym': '/wieczor-ze-slowem-bozym-live',
+    '/spokoj-serca': '/wieczor-ze-slowem-bozym-live',
+    '/totalny-atak': '/totalny-atak-live',
+    '/ksiega-nadziei': '/apokalipsa-ksiega-nadziei-live',
+    '/codzienne-uwielbienie': '/spiewajmy-panu-live',
+    '/uwielbienie-live': '/spiewajmy-panu-live',
+    '/ambient-live': '/ambient-sleep-live',
+    '/ambientsleep-live': '/ambient-sleep-live',
+    '/ambient-tv': '/ambient-sleep-live',
+    '/epafraz': '/tv-epafraz-live',
+  };
 
-  // 1. Primary hit on /cctv24-worship
-  const fetchedPrimary = [];
-  const resPrimary = await worker.fetch(
-    new Request('https://polskieradio.cc/worship'),
-    {
-      ASSETS: {
-        fetch: async (req) => {
-          fetchedPrimary.push(new URL(req.url).pathname);
-          return new Response(worshipHtml, { status: 200, headers: { 'Content-Type': 'text/html' } });
+  for (const [route, targetBase] of Object.entries(EXPECTED_ROUTES)) {
+    const htmlFile = `${targetBase.slice(1)}.html`;
+    assert.ok(fs.existsSync(path.join(ROOT, htmlFile)), `${route}: target file ${htmlFile} must exist on disk`);
+    const sampleHtml = fs.readFileSync(path.join(ROOT, htmlFile), 'utf8');
+
+    // 1. Primary hit on targetBase
+    const fetchedPrimary = [];
+    const resPrimary = await worker.fetch(
+      new Request(`https://polskieradio.cc${route}`),
+      {
+        ASSETS: {
+          fetch: async (req) => {
+            fetchedPrimary.push(new URL(req.url).pathname);
+            return new Response(sampleHtml, { status: 200, headers: { 'Content-Type': 'text/html' } });
+          },
         },
       },
-    },
-    {}
-  );
-  assert.equal(resPrimary.status, 200);
-  assert.match(resPrimary.headers.get('Content-Type') || '', /text\/html/);
-  assert.deepEqual(fetchedPrimary, ['/cctv24-worship']);
-  const primaryBody = await resPrimary.text();
-  assert.ok(primaryBody.includes('INSTRUMENTAL WORSHIP'));
-  assert.ok(primaryBody.includes('CC-MOBILE-16X9-VIEWPORT-FIX'));
+      {}
+    );
+    assert.equal(resPrimary.status, 200, `${route} primary status`);
+    assert.match(resPrimary.headers.get('Content-Type') || '', /text\/html/);
+    assert.deepEqual(fetchedPrimary, [targetBase]);
 
-  // 2. Fallback to /cctv24-worship.html when /cctv24-worship returns 404
-  const fetchedFallback = [];
-  const resFallback = await worker.fetch(
-    new Request('https://polskieradio.cc/worship'),
-    {
-      ASSETS: {
-        fetch: async (req) => {
-          const p = new URL(req.url).pathname;
-          fetchedFallback.push(p);
-          if (p === '/cctv24-worship.html') {
-            return new Response(worshipHtml, { status: 200, headers: { 'Content-Type': 'text/html' } });
-          }
-          return new Response('Not Found', { status: 404 });
+    // 2. Fallback to targetBase.html when pretty targetBase returns 404
+    const fetchedFallback = [];
+    const resFallback = await worker.fetch(
+      new Request(`https://polskieradio.cc${route}`),
+      {
+        ASSETS: {
+          fetch: async (req) => {
+            const p = new URL(req.url).pathname;
+            fetchedFallback.push(p);
+            if (p === `${targetBase}.html`) {
+              return new Response(sampleHtml, { status: 200, headers: { 'Content-Type': 'text/html' } });
+            }
+            return new Response('Not Found', { status: 404 });
+          },
         },
       },
-    },
-    {}
-  );
-  assert.equal(resFallback.status, 200);
-  assert.deepEqual(fetchedFallback, ['/cctv24-worship', '/cctv24-worship.html']);
-  assert.ok((await resFallback.text()).includes('INSTRUMENTAL WORSHIP'));
+      {}
+    );
+    assert.equal(resFallback.status, 200, `${route} fallback status`);
+    assert.deepEqual(fetchedFallback, [targetBase, `${targetBase}.html`]);
 
-  // 3. HEAD returns 200 with empty body
-  const resHead = await worker.fetch(
-    new Request('https://polskieradio.cc/worship', { method: 'HEAD' }),
-    {
-      ASSETS: {
-        fetch: async (req) => {
-          assert.equal(req.method, 'HEAD');
-          return new Response(null, { status: 200 });
+    // 3. Canonical 301 for trailing slash and uppercase preserving query params
+    for (const variant of [`${route}/?obs=1`, `${route.toUpperCase()}?obs=1`]) {
+      const resRedir = await worker.fetch(new Request(`https://polskieradio.cc${variant}`), {}, {});
+      assert.equal(resRedir.status, 301, variant);
+      assert.equal(resRedir.headers.get('location'), `https://polskieradio.cc${route}?obs=1`);
+    }
+
+    // 4. HEAD returns 200 with empty body
+    const resHead = await worker.fetch(
+      new Request(`https://polskieradio.cc${route}`, { method: 'HEAD' }),
+      {
+        ASSETS: {
+          fetch: async (req) => {
+            assert.equal(req.method, 'HEAD');
+            return new Response(null, { status: 200 });
+          },
         },
       },
-    },
-    {}
-  );
-  assert.equal(resHead.status, 200);
-  assert.equal(await resHead.text(), '');
+      {}
+    );
+    assert.equal(resHead.status, 200, `${route} HEAD status`);
+    assert.equal(await resHead.text(), '');
 
-  // 4. Canonical 301 for /worship/ and /WORSHIP preserving query params
-  for (const variant of ['/worship/?autoplay=1', '/WORSHIP?autoplay=1']) {
-    const resRedir = await worker.fetch(new Request(`https://polskieradio.cc${variant}`), {}, {});
-    assert.equal(resRedir.status, 301, variant);
-    assert.equal(resRedir.headers.get('location'), 'https://polskieradio.cc/worship?autoplay=1');
+    // 5. ?in_mcr=1 sets noindex header
+    const resMcr = await worker.fetch(
+      new Request(`https://polskieradio.cc${route}?in_mcr=1`),
+      {
+        ASSETS: {
+          fetch: async () => new Response(sampleHtml, { status: 200 }),
+        },
+      },
+      {}
+    );
+    assert.equal(resMcr.status, 200, `${route} ?in_mcr=1 status`);
+    assert.equal(resMcr.headers.get('X-Robots-Tag'), 'noindex, follow, noarchive');
+
+    // 6. POST returns 405
+    const resPost = await worker.fetch(new Request(`https://polskieradio.cc${route}`, { method: 'POST' }), {}, {});
+    assert.equal(resPost.status, 405, `${route} POST status`);
   }
-
-  // 5. ?in_mcr=1 sets noindex header
-  const resMcr = await worker.fetch(
-    new Request('https://polskieradio.cc/worship?in_mcr=1'),
-    {
-      ASSETS: {
-        fetch: async () => new Response(worshipHtml, { status: 200 }),
-      },
-    },
-    {}
-  );
-  assert.equal(resMcr.status, 200);
-  assert.equal(resMcr.headers.get('X-Robots-Tag'), 'noindex, follow, noarchive');
-
-  // 6. POST returns 405
-  const resPost = await worker.fetch(new Request('https://polskieradio.cc/worship', { method: 'POST' }), {}, {});
-  assert.equal(resPost.status, 405);
 });
