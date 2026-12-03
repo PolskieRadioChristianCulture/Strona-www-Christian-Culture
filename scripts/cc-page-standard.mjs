@@ -25,6 +25,11 @@ export function applyPageStandard(file, html) {
     if (html.includes('cc-omni-search.js')) return html;
     return html.replace(/<\/body\s*>/i, `<script defer src="${OMNI_SEARCH_SCRIPT}"></script>\n</body>`);
   }
+  // Audio Bible supplies an English broadcast layout and mission strip.
+  if (name === 'audiobible/index.html') {
+    if (html.includes('cc-omni-search.js')) return html;
+    return html.replace(/<\/body\s*>/i, `<script defer src="${OMNI_SEARCH_SCRIPT}"></script>\n</body>`);
+  }
   // THE JOURNAL selects its own approved shared UI modules; do not inject chat or unrelated tracking.
   if (name === 'the-journal/index.html') return html;
   // AI dla Jezusa (/ai/): wierne odwzorowanie makiety UI bez nakładek globalnych.

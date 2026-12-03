@@ -68,6 +68,14 @@ test('Audio Bible keeps the shared search without Polish overlays', () => {
   assert.equal(applyPageStandard('audiobible/index.html', rendered), rendered);
 });
 
+test('Audio Bible keeps the shared search without Polish overlays', () => {
+  const html = '<html lang="en"><head></head><body><main>Audio Bible</main></body></html>';
+  const rendered = applyPageStandard('audiobible/index.html', html);
+  assert.ok(rendered.includes(OMNI_SEARCH_SCRIPT));
+  assert.doesNotMatch(rendered, /cc-fundacja-ribbon|cc-newsletter|cc-infolinia|cc-mobile-edge/);
+  assert.equal(applyPageStandard('audiobible/index.html', rendered), rendered);
+});
+
 test('cc-omni-search.js: search for "cclite" returns cclite.pl as #1 and matches context guide', () => {
   const normQuery = 'cclite';
   const scored = [];

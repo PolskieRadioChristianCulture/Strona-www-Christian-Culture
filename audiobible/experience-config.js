@@ -2,8 +2,10 @@
 const audioBibleConfig = {
   "latestVideoId": "IK12t8xXvcg",
   "latestShortsId": "XQihWCSElNc",
+  "broadcast": { "liveVideoId": "", "playlistId": "" },
   "recordings": {
     "Genesis:1": {
+      "duration": 376.14,
       "src": "/biblia-audio/audio-en/Book_Of_Genesis_1_1-31_Bible_Audio_CC_EN.mp3",
       "youtubeId": "IK12t8xXvcg",
       "shortsId": "XQihWCSElNc",

@@ -18,7 +18,7 @@ let frame = 0;
 let analyser;
 let context;
 let samples;
-let view = 'list';
+let view = 'available';
 let mapObserver;
 let renderedCues;
 let lastSavedSecond = -1;
@@ -28,7 +28,7 @@ function normalizeEntry(entry) {
   const item = catalog.find(book => book.name === entry?.book);
   const number = Number(entry?.chapter);
   const time = Number(entry?.time);
-  if (!item || !Number.isInteger(number) || number < 1 || number > item.count || !Number.isFinite(time) || time < 0) return null;
+  if (!item || !recordings[recordKey(item,number)] || !Number.isInteger(number) || number < 1 || number > item.count || !Number.isFinite(time) || time < 0) return null;
   return {book:item.name, chapter:number, time};
 }
 
@@ -63,7 +63,8 @@ function currentRecording() {
 }
 function prepareTrack(item,number,resumeAt) {
   const recording = recordings[recordKey(item,number)];
-  const source = new URL(recording?.src || demoAudio.src,location.href);
+  if (!recording) return;
+  const source = new URL(recording.src,location.href);
   if (audio.src !== source.href) audio.src = source.href;
   if (!motionDisabled()) {
     for (const element of [hero.querySelector('.screen-book img'),byId('dock-art')]) {
@@ -71,10 +72,10 @@ function prepareTrack(item,number,resumeAt) {
     }
   }
   audio.currentTime = Number.isFinite(audio.duration) && resumeAt >= audio.duration-.1 ? 0 : resumeAt;
-  const label = recording ? 'Scripture audio' : 'Support this chapter';
+  const label = 'English Scripture';
   byId('dock-source').textContent = label;
   byId('screen-source').textContent = label;
-  replaceWaveBars(recording?.wave || (recording ? null : demoAudio.wave));
+  replaceWaveBars(recording.wave || null);
 }
 function currentEntry() {
   return active ? {book:active.item.name, chapter:active.number,time:audio.currentTime} : null;
@@ -175,9 +176,12 @@ renderBooks = function renderLibrary() {
   const query = match[1].trim();
   const requestedChapter = match[2] ? Number(match[2]) : 1;
   const exactReference = match[2] && catalog.some(item => item.name.toLowerCase() === query);
+  const isExpanded = view !== 'available' || Boolean(query) || testament !== 'All';
   const matching = catalog.filter(item => (testament === 'All' || testament === item.group) &&
     (exactReference ? item.name.toLowerCase() === query : item.name.toLowerCase().includes(query)) && requestedChapter >= 1 && requestedChapter <= item.count);
   library.replaceChildren();
+  library.hidden = !isExpanded;
+  if (!isExpanded) return;
   library.className = view === 'map' ? 'constellation' : '';
   if (!matching.length) {
     const message = document.createElement('p');
@@ -186,14 +190,15 @@ renderBooks = function renderLibrary() {
     library.append(message);
     return;
   }
-  if (view === 'list') {
+  if (view !== 'map') {
     const list = document.createElement('ul');
     list.className = 'book-index';
     for (const item of matching) {
       const entry = document.createElement('li');
       const control = makeBookButton(item,requestedChapter);
       const count = document.createElement('small');
-      count.textContent = item.count + (item.count === 1 ? ' chapter' : ' chapters');
+      const available = Object.keys(recordings).filter(key => key.startsWith(item.name + ':')).length;
+      count.textContent = available ? available + ' available' : 'Coming soon';
       control.append(count);
       entry.append(control);
       list.append(entry);
@@ -259,11 +264,11 @@ renderBooks();
 
 function applyCues() {
   const recording = currentRecording();
-  const cues = recording?.cues || demoAudio.cues;
+  const cues = recording?.cues || [];
   focusTitle.textContent = active ? active.item.name + ' ' + active.number : selectedScene.name + ' ' + screenChapter.value;
   room.style.setProperty('--focus-art','url("' + (active?.item.art || selectedScene.art) + '")');
-  byId('focus-label').textContent = recording ? 'Now reading' : 'Audio demo';
-  byId('focus-note').textContent = recording ? 'Timed Scripture' : 'Sample narration · transcript preview';
+  byId('focus-label').textContent = recording ? 'Now reading' : 'Listen by chapter';
+  byId('focus-note').textContent = recording ? 'Timed Scripture' : 'Choose an available recording to follow the text.';
   if (renderedCues === cues) return;
   renderedCues = cues;
   focusTranscript.replaceChildren();
@@ -278,7 +283,7 @@ function syncFocus() {
   applyCues();
   const playing = Boolean(active && !audio.paused && !audio.ended);
   focusPlay.textContent = playing ? 'Pause' : 'Play';
-  focusPlay.setAttribute('aria-label',playing ? 'Pause audio' : 'Play audio');
+  focusPlay.setAttribute('aria-label',playing ? 'Pause chapter' : 'Play chapter');
   for (const [i,line] of [...focusTranscript.children].entries()) {
     const cue = renderedCues[i];
     const current = Boolean(active && audio.currentTime >= cue.start && audio.currentTime < cue.end);
@@ -363,12 +368,15 @@ autoNext.addEventListener('click',() => {
   autoNext.setAttribute('aria-pressed',String(enabled));
   autoNext.textContent = 'Auto-next: ' + (enabled ? 'on' : 'off');
 });
+function nextRecording(item,number) {
+  if (number < item.count) return recordings[recordKey(item,number+1)] ? {item,number:number+1} : null;
+  const next = catalog[catalog.indexOf(item)+1];
+  return next && recordings[recordKey(next,1)] ? {item:next,number:1} : null;
+}
 function advanceChapter() {
   if (!active) return;
-  const {item,number} = active;
-  if (number < item.count) return start(item,number+1);
-  const next = catalog[catalog.indexOf(item)+1];
-  if (next) return start(next,1);
+  const next = nextRecording(active.item,active.number);
+  if (next) return start(next.item,next.number);
 }
 audio.addEventListener('ended',() => {
   if (currentRecording()) {
@@ -493,6 +501,7 @@ const publishedRegions = audioBibleConfig.regions.filter(row => typeof row.regio
   Number.isInteger(row.listeners) && row.listeners >= 20);
 if (publishedRegions.length) {
   const community = byId('community');
+  community.hidden = false;
   community.querySelector('p').textContent = 'Anonymous listening totals by region.';
   const list = document.createElement('ul');
   list.className = 'regional-list';
