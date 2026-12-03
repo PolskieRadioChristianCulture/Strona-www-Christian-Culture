@@ -95,16 +95,28 @@
     if (!document.body || document.getElementById('ccFundacjaRibbon')) return;
     injectStyles();
 
+    var slot = document.querySelector('[data-cc-fundacja-ribbon-slot]');
+    var isEnglish = !!slot && slot.getAttribute('lang') === 'en';
+    var plnEnglish = isEnglish ? new Intl.NumberFormat('en-GB', {style:'currency',currency:'PLN',currencyDisplay:'code',maximumFractionDigits:0}) : null;
     var bar = document.createElement('div');
     bar.id = 'ccFundacjaRibbon';
     bar.className = 'cc-fr-bar';
     bar.setAttribute('role', 'region');
-    bar.setAttribute('aria-label', 'Wsparcie założenia Fundacji Christian Culture');
+    bar.setAttribute('aria-label', isEnglish ? 'Christian Culture Foundation fundraiser' : 'Wsparcie założenia Fundacji Christian Culture');
     // The foundation page already has a separate album link. Its support CTA goes straight to the campaign.
     var supportUrl = /^\/fundacja\/?$/.test(location.pathname)
       ? 'https://patronite.pl/z/fundacja-christian-culture'
       : '/fundacja/#prezent';
-    bar.innerHTML = [
+    bar.innerHTML = isEnglish ? [
+      '<div class="cc-fr-inner">',
+      '<div class="cc-fr-copy">',
+      '<span class="cc-fr-desk">❤️ Help launch the Christian Culture Foundation <span data-cc-fr-progress hidden>(<span data-cc-fr-amount></span> / <span data-cc-fr-goal></span>)</span> · 🎁 Free music album</span>',
+      '<span class="cc-fr-mob">❤️ Christian Culture Foundation <span class="cc-fr-mob-amounts" data-cc-fr-progress hidden>(<span data-cc-fr-amount></span> / <span data-cc-fr-goal></span>)</span><span class="cc-fr-mob-gift">🎁 Free music album</span></span>',
+      '</div>',
+      '<a class="cc-fr-btn" href="/wspieramto?lang=en">Support the mission</a>',
+      '<button type="button" class="cc-fr-close" aria-label="Close fundraising banner" title="Close">&times;</button>',
+      '</div>'
+    ].join('') : [
       '<div class="cc-fr-inner">',
       '  <div class="cc-fr-copy">',
       '    <span class="cc-fr-desk">❤️ Pomóż założyć Fundację Christian Culture (<span data-cc-fr-amount>240 zł</span> / <span data-cc-fr-goal>2 550 zł</span>) • 🎁 Album muzyczny w prezencie</span>',
@@ -125,7 +137,10 @@
       : null;
     var isHeaderInGridOrFlex = !!(headerParentStyle && /^(?:inline-)?(?:grid|flex)$/i.test(headerParentStyle.display));
 
-    if (bars.fixedBottom > 0) {
+    if (slot) {
+      slot.appendChild(bar);
+      slot.hidden = false;
+    } else if (bars.fixedBottom > 0) {
       bar.classList.add('is-fixed');
       bar.style.top = bars.fixedBottom + 'px';
       if (!isGridOrLockedBody) {
@@ -194,17 +209,20 @@
         try { sessionStorage.setItem(CLOSE_KEY, '1'); } catch (e) {}
         bar.remove();
         if (spacer) spacer.remove();
+        if (slot) slot.hidden = true;
       });
     }
 
     function applyAmount(data) {
       if (!data || typeof data.raisedPln !== 'number') return;
-      var raisedStr = formatPln(data.raisedPln);
-      var goalStr = formatPln(data.goalPln || 2550);
+      if (isEnglish && (!Number.isFinite(data.raisedPln) || data.raisedPln < 0 || !Number.isFinite(data.goalPln) || data.goalPln <= 0)) return;
+      var raisedStr = isEnglish ? plnEnglish.format(data.raisedPln) : formatPln(data.raisedPln);
+      var goalStr = isEnglish ? plnEnglish.format(data.goalPln) : formatPln(data.goalPln || 2550);
       var aNodes = bar.querySelectorAll('[data-cc-fr-amount]');
       var gNodes = bar.querySelectorAll('[data-cc-fr-goal]');
       for (var i = 0; i < aNodes.length; i++) aNodes[i].textContent = raisedStr;
       for (var j = 0; j < gNodes.length; j++) gNodes[j].textContent = goalStr;
+      bar.querySelectorAll('[data-cc-fr-progress]').forEach(function (progress) { progress.hidden = false; });
     }
 
     function fetchLiveAmount(ignoreCache) {
