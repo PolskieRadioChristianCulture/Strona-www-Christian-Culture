@@ -71,6 +71,7 @@
       const firstName = name.split(/\s+/)[0] || name;
       out.push({
         slug,
+        uid: String(p.uid || '').trim(),
         name,
         firstName,
         avatar: p.avatar || p.photoURL || 'lumina_icon.jpg',
@@ -96,16 +97,19 @@
 
   function openPersonChat(person) {
     if (!person) return;
-    if (person.slug && typeof window.openPrivateChatSession === 'function') {
-      window.openPrivateChatSession(person.slug, person.name, person.avatar);
+    const targetSlug = person.slug || person.uid || person.name;
+    if (targetSlug && typeof window.openChatWith === 'function') {
+      window.openChatWith(
+        person.name || targetSlug,
+        person.avatar || 'lumina_icon.jpg',
+        targetSlug,
+        undefined,
+        person.uid || undefined
+      );
       return;
     }
     if (person.slug && typeof window.openDirectMessagesModal === 'function') {
-      window.openDirectMessagesModal('private', {
-        targetId: person.slug,
-        targetName: person.name,
-        targetAvatar: person.avatar
-      });
+      window.openDirectMessagesModal('private');
       return;
     }
     if (person.slug) {
