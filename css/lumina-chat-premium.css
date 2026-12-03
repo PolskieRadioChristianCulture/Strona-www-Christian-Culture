@@ -2861,9 +2861,7 @@ body #supportLuminaModal.open,
 body #recommendModal.open,
 body #termsModal.open,
 body #addPostModal.open,
-body #ccOmniOverlay,
-body #ccOmniOverlay.is-open,
-body .cc-omni-overlay {
+body #ccOmniOverlay.cc-open {
   position: fixed !important;
   inset: 0 !important;
   opacity: 1 !important;
@@ -2995,16 +2993,24 @@ html[data-lumina-theme="light"] .lumi-relation-card {
 #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-item-sitename,
 #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-hl,
 #ccOmniOverlay[data-cc-omni-theme="light"] #ccOmniClose,
-#ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-toplink {
+#ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-toplink,
+#ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-shortcut-label,
+#ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-kbd-hints,
+#ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-kbd-hints span,
+#ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-hints,
+#ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-hints span,
+#ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-footer-center {
   color: #111827 !important;
 }
 #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-item-crumb,
 #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-item-desc,
-#ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-tab {
+#ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-tab,
+#ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-continue-sub {
   color: #475569 !important;
 }
 #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-tab.is-active,
-#ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-item-badge {
+#ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-item-badge,
+#ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-yis-link {
   color: #b45309 !important;
 }
 #ccOmniOverlay[data-cc-omni-theme="light"] .cc-omni-field {
