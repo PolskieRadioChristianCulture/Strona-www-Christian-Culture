@@ -26,8 +26,25 @@
 <div class="journey-actions"><button type="button" class="btn primary" id="resume-journey" disabled>Resume listening</button><button type="button" id="bookmark-journey" disabled>Bookmark this moment</button></div>
 <h3>Bookmarks</h3><p id="bookmark-empty">No bookmarks yet.</p><ul class="saved-items" id="bookmark-list"></ul><h3>Recent listening</h3><p id="history-empty">Your listening history will appear here.</p><ul class="saved-items" id="history-list"></ul><p id="journey-note" role="status"></p></div></section>
 <section class="section wrap community" id="community" aria-labelledby="community-title"><h2 id="community-title">The World Is Listening</h2><p>Regional listening activity will appear here when aggregated data is available.</p></section>
-<section class="section wrap media" id="media"><div><h2>Listen &amp; watch</h2><p>Explore Christian Culture in English.</p></div><nav aria-label="Audio and video channels"><a href="#library">Audio Bible <span aria-hidden="true">↗</span></a><a href="#media" data-dialog="radio">English radio <span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/@bibleaudiochristianculture" target="_blank" rel="noopener noreferrer">YouTube channel <span aria-hidden="true">↗</span></a></nav></section>
-<section class="mission" id="foundation"><img src="/audiobible/eden.jpg" loading="lazy" alt=""><article><p class="eyebrow">Christian Culture Foundation</p><h2>Help bring Scripture to more listeners.</h2><p>Support English-language Bible audio, radio and video from Christian Culture.</p><button class="btn primary" data-dialog="support">Explore ways to give</button></article></section>
+<section class="section wrap broadcast-section" id="media" aria-labelledby="tv-heading"><div class="tv-shell">
+  <div class="tv-top"><div><p class="eyebrow">Bible Audio TV &amp; Radio · 24/7 Broadcast</p><h2 id="tv-heading">Watch &amp; Listen 24/7</h2></div><span class="tv-status" role="status" id="broadcast-status"><span class="tv-dot" aria-hidden="true"></span><span>24/7 Channel Active</span></span></div>
+  <p class="tv-lead">Switch between the 24/7 Christian Culture English video playlist and the live global Christian Culture Radio 24/7 audio stream.</p>
+  <div class="tv-tabs" role="tablist" aria-label="24/7 broadcast channels"><button type="button" class="tv-tab" role="tab" aria-selected="true" data-tv-channel="tv_worship">📺 Christian Culture TV 24/7</button><button type="button" class="tv-tab" role="tab" aria-selected="false" data-tv-channel="radio_global">📻 Christian Culture Radio 24/7</button></div>
+  <div class="tv-stage" id="tv-stage"><iframe id="tv-iframe" title="Christian Culture TV 24/7 — English Worship &amp; Word" src="https://www.youtube-nocookie.com/embed/videoseries?list=PL5VKLFQU7nyCuh4U3mIQLwxqcxjilGq1m&amp;playsinline=1&amp;rel=0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><div class="tv-radio-panel" id="tv-radio-panel" hidden><div class="tv-radio-inner"><img src="/audiobible/audio-bible-logo.webp" width="540" height="280" alt="Bible Audio · Christian Culture" loading="lazy"><p class="eyebrow">Live 24/7 English Stream</p><h3>Christian Culture Global Radio</h3><p id="tv-radio-status">Press Play to listen to the continuous 24/7 English broadcast.</p><button type="button" class="btn primary" id="tv-radio-toggle">▶ Play 24/7 Radio</button><audio id="tv-radio-audio" preload="none" src="https://stream.zeno.fm/umej2cuqncluv"></audio></div></div></div>
+  <div class="tv-controls"><button type="button" class="btn primary" id="tv-refresh">▶ Play / Refresh Broadcast</button><button type="button" class="btn" id="tv-fullscreen">⛶ Fullscreen</button><a class="btn" href="https://www.youtube.com/@bibleaudiochristianculture" target="_blank" rel="noopener noreferrer">YouTube Channel ↗</a><a class="btn" href="/Global/">Christian Culture Global ↗</a></div>
+  <p class="tv-note" id="tv-note">Christian Culture Network · 24/7 English broadcast window modeled on CC Women TV 24.</p>
+</div></section>
+<section class="mission" id="foundation"><img src="/audiobible/eden.jpg" loading="lazy" alt=""><article><p class="eyebrow">Christian Culture Foundation</p><h2>Help bring Scripture to more listeners.</h2><p>Support English-language Bible audio, 24/7 radio and video from Christian Culture through WspieramTO — PayPal, Card/Stripe, Revolut and international currency bank transfers.</p><button class="btn primary" data-dialog="support">Explore ways to give</button></article></section>
+<section class="section wrap support-section" id="support-ways" aria-labelledby="support-ways-title">
+  <div class="support-head"><div><p class="eyebrow">WspieramTO · International Giving</p><h2 id="support-ways-title">Support the Mission in English</h2><p>Give securely in USD, GBP, EUR or PLN. Every gift helps expand English Audio Bible chapters and 24/7 Christian broadcasting worldwide.</p></div><a class="btn primary" href="https://polskieradio.cc/wspieramto?lang=en">Open WspieramTO ↗</a></div>
+  <div class="support-grid">
+    <article class="pay-card"><div class="pay-head"><h3>PayPal · Worldwide</h3><span class="pay-tag">USD · GBP · EUR</span></div><div class="pay-qr-row"><img src="/Global/assets/paypal-qr.webp" width="76" height="76" alt="PayPal QR code for Christian Culture" loading="lazy"><p>Instant international giving via PayPal balance, debit or credit card, or scan the QR code.</p></div><a class="btn primary" href="https://paypal.me/christianculture" target="_blank" rel="noopener noreferrer">Donate via PayPal ↗</a></article>
+    <article class="pay-card"><div class="pay-head"><h3>Card · Apple &amp; Google Pay</h3><span class="pay-tag">Stripe</span></div><p>Fast 1-Click checkout in English via Stripe with Apple Pay, Google Pay, or international card.</p><a class="btn" href="https://buy.stripe.com/cNicMZ8xeeIJfJ9bXYbsc00?locale=en" target="_blank" rel="noopener noreferrer">Give by Card / Stripe ↗</a></article>
+    <article class="pay-card"><div class="pay-head"><h3>Revolut Pay · Global</h3><span class="pay-tag">GBP · EUR · USD</span></div><p>Zero-fee direct transfer from Revolut app, Apple Pay or card anywhere in the world.</p><a class="btn" href="https://revolut.me/christianculture" target="_blank" rel="noopener noreferrer">revolut.me/christianculture ↗</a></article>
+    <article class="pay-card"><div class="pay-head"><h3>Currency IBAN (SEPA / SWIFT)</h3><span class="pay-tag">GBP · EUR · USD</span></div><p>Revolut Bank UAB (BIC: <strong>REVOLT21</strong>) — direct multi-currency transfer without hidden conversion fees:</p><div class="copy-box"><code>LT23 3250 0920 7156 6231</code><button type="button" class="copy-btn" data-copy="LT233250092071566231">Copy IBAN</button></div></article>
+    <article class="pay-card"><div class="pay-head"><h3>PLN Bank Account</h3><span class="pay-tag">Poland · PLN</span></div><p>Direct Polish bank transfer (Recipient: Cezary Rogowski, Title: Christian Culture Audio Bible):</p><div class="copy-box"><code>74 2910 0006 2469 8002 1062 8039</code><button type="button" class="copy-btn" data-copy="74291000062469800210628039">Copy PLN</button></div></article>
+  </div>
+</section>
 </main><dialog class="focus-room" id="focus-room" aria-labelledby="focus-title">
 <div class="focus-top"><form method="dialog"><button aria-label="Leave focus mode">← Exit focus</button></form><div class="focus-actions"><button type="button" id="focus-fullscreen" aria-pressed="false">Full screen</button><button type="button" data-night aria-pressed="false">Night mode</button><button type="button" data-motion aria-pressed="false">Reduce motion</button></div></div>
 <article class="focus-center"><p class="eyebrow" id="focus-label">Audio demo</p><h2 id="focus-title">Genesis 1</h2><p class="focus-note" id="focus-note">Sample narration · transcript preview</p><ol class="transcript" id="focus-transcript" aria-label="Timed transcript"></ol></article>
@@ -52,8 +69,8 @@
 </aside><audio id="audio" preload="metadata" src="/audiobible/listening-demo-timed.wav"></audio>
 <dialog id="navigation" class="drawer" aria-labelledby="nav-title"><form method="dialog"><button aria-label="Close menu">×</button></form><h2 id="nav-title">Explore</h2><nav aria-label="Mobile navigation"><a href="#library">Library</a><a href="#journey">My Journey</a><a href="#media">Radio &amp; YouTube</a><a href="#foundation">Foundation</a><button data-dialog="support">Support</button></nav></dialog>
 <dialog id="chapters" aria-labelledby="book-title"><form method="dialog"><button aria-label="Close chapter picker">×</button></form><h2 id="book-title"></h2><p>Choose a chapter to try the player with sample narration.</p><div class="chapter-list" id="chapter-list"></div><button class="btn primary" id="play">▶ Play audio demo</button></dialog>
-<dialog id="radio" aria-labelledby="radio-title"><form method="dialog"><button aria-label="Close">×</button></form><h2 id="radio-title">English radio</h2><p>A dedicated English station is planned, with continuous 24/7 programming built around the Audio Bible playlist.</p></dialog>
-<dialog id="support" aria-labelledby="support-title"><form method="dialog"><button aria-label="Close">×</button></form><h2 id="support-title">Support the foundation</h2><label class="currency">Choose a currency<select id="currency"><option value="USD">US dollar (USD)</option><option value="GBP">British pound (GBP)</option><option value="EUR">Euro (EUR)</option></select></label><p id="give-status" role="status"></p><a class="btn primary" href="https://polskieradio.cc/wspieramto?lang=en">Open WspieramTO ↗</a></dialog>
+<dialog id="radio" aria-labelledby="radio-title"><form method="dialog"><button aria-label="Close">×</button></form><h2 id="radio-title">24/7 English Broadcast</h2><p>Listen to Christian Culture Global Radio 24/7 or watch our 24/7 English video broadcast right on this page.</p><a class="btn primary" href="#media" onclick="document.getElementById('radio').close()">Go to 24/7 Broadcast ↗</a></dialog>
+<dialog id="support" aria-labelledby="support-title"><form method="dialog"><button aria-label="Close">×</button></form><h2 id="support-title">Support the Foundation</h2><label class="currency">Choose a currency<select id="currency"><option value="USD">US dollar (USD)</option><option value="GBP">British pound (GBP)</option><option value="EUR">Euro (EUR)</option></select></label><p id="give-status" role="status"></p><div class="support-dialog-grid"><div class="copy-box"><code>IBAN: LT23 3250 0920 7156 6231 · BIC: REVOLT21</code><button type="button" class="copy-btn" data-copy="LT233250092071566231">Copy IBAN</button></div><div class="copy-box"><code>PLN: 74 2910 0006 2469 8002 1062 8039</code><button type="button" class="copy-btn" data-copy="74291000062469800210628039">Copy PLN</button></div></div><div class="support-dialog-actions"><a class="btn primary" href="https://paypal.me/christianculture" target="_blank" rel="noopener noreferrer">PayPal ↗</a><a class="btn" href="https://buy.stripe.com/cNicMZ8xeeIJfJ9bXYbsc00?locale=en" target="_blank" rel="noopener noreferrer">Card / Stripe ↗</a><a class="btn" href="https://revolut.me/christianculture" target="_blank" rel="noopener noreferrer">Revolut ↗</a><a class="btn" href="https://polskieradio.cc/wspieramto?lang=en">WspieramTO ↗</a></div></dialog>
 <script src="/audiobible/experience-audio.js"></script><script src="/audiobible/experience-config.js"></script>
 <script>
 const byId = id => document.getElementById(id);
@@ -113,8 +130,68 @@ async function start(item, number, resumeAt = 0) {
   catch {byId("dock-play").focus();}
 }
 function updateGiving() {
-  byId('give-status').textContent=byId('currency').value+' selected for this preview. See WspieramTO for current ways to give.';
+  const cur = byId('currency').value;
+  byId('give-status').textContent = cur + ' selected — use PayPal, Stripe, Revolut, or multi-currency IBAN (LT23 3250 0920 7156 6231 · BIC: REVOLT21).';
 }
+document.querySelectorAll('.copy-btn[data-copy]').forEach(btn => btn.addEventListener('click', async () => {
+  const val = btn.dataset.copy;
+  const orig = btn.textContent;
+  try {
+    if (navigator.clipboard?.writeText) await navigator.clipboard.writeText(val);
+    btn.textContent = 'Copied!';
+  } catch {
+    btn.textContent = val;
+  }
+  setTimeout(() => { btn.textContent = orig; }, 1800);
+}));
+const tvIframe = byId('tv-iframe');
+const tvRadioPanel = byId('tv-radio-panel');
+const tvRadioAudio = byId('tv-radio-audio');
+const tvRadioToggle = byId('tv-radio-toggle');
+const tvRadioStatus = byId('tv-radio-status');
+const tvStage = byId('tv-stage');
+let activeTvChannel = 'tv_worship';
+function setTvChannel(ch) {
+  activeTvChannel = ch;
+  document.querySelectorAll('[data-tv-channel]').forEach(t => t.setAttribute('aria-selected', String(t.dataset.tvChannel === ch)));
+  if (ch === 'radio_global') {
+    if (tvIframe) tvIframe.hidden = true;
+    if (tvRadioPanel) tvRadioPanel.hidden = false;
+  } else {
+    if (tvRadioAudio && !tvRadioAudio.paused) tvRadioAudio.pause();
+    if (tvRadioPanel) tvRadioPanel.hidden = true;
+    if (tvIframe) tvIframe.hidden = false;
+  }
+}
+document.querySelectorAll('[data-tv-channel]').forEach(tab => tab.addEventListener('click', () => setTvChannel(tab.dataset.tvChannel)));
+if (tvRadioToggle && tvRadioAudio) {
+  tvRadioToggle.addEventListener('click', async () => {
+    if (tvRadioAudio.paused) {
+      try {
+        await tvRadioAudio.play();
+        tvRadioToggle.textContent = '❚❚ Pause 24/7 Radio';
+        if (tvRadioStatus) tvRadioStatus.textContent = 'Playing Christian Culture Global Radio 24/7.';
+      } catch {
+        if (tvRadioStatus) tvRadioStatus.textContent = 'Could not start stream. Please try again.';
+      }
+    } else {
+      tvRadioAudio.pause();
+      tvRadioToggle.textContent = '▶ Play 24/7 Radio';
+      if (tvRadioStatus) tvRadioStatus.textContent = '24/7 Radio paused.';
+    }
+  });
+}
+byId('tv-refresh')?.addEventListener('click', () => {
+  if (activeTvChannel === 'radio_global') {
+    tvRadioToggle?.click();
+  } else if (tvIframe) {
+    const base = 'https://www.youtube-nocookie.com/embed/videoseries?list=PL5VKLFQU7nyCuh4U3mIQLwxqcxjilGq1m&playsinline=1&rel=0&autoplay=1';
+    tvIframe.src = base;
+  }
+});
+byId('tv-fullscreen')?.addEventListener('click', () => {
+  if (tvStage?.requestFullscreen) tvStage.requestFullscreen().catch(() => {});
+});
 document.querySelectorAll('[data-dialog]').forEach(control=>control.addEventListener('click',event=>{
   event.preventDefault();
   showDialog(control.dataset.dialog);

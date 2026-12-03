@@ -80,3 +80,40 @@ body.light-mode .hero .scene.is-current{animation:none}
 
 .background-tab *, .background-tab *::before,.background-tab *::after{animation-play-state:paused!important}.focus-room.minimal{grid-template-rows:1fr auto}.focus-room #restore-focus{justify-self:end;align-self:end;background:#14131ce8}.regional-list{padding-left:22px;color:var(--gold)}.star-node{min-height:44px}.journey-details button{min-height:44px}.hero .scene.is-current{will-change:transform,opacity}.hero .light-dust i{will-change:opacity,transform}@media(max-width:850px){.hero header nav{display:none}.hero .menu-toggle{display:block;order:-1}.hero header{justify-content:flex-start}}.reveal-ready .reveal-section:not(.is-shown){opacity:.82;transform:translateY(12px)}.reveal-ready .reveal-section{transition:opacity .55s ease,transform .55s ease}.motion-stop .reveal-section,.paused .reveal-section,.night .reveal-section{opacity:1!important;transform:none!important;transition:none!important}@media(prefers-reduced-motion:reduce){.reveal-ready .reveal-section{opacity:1!important;transform:none!important;transition:none!important}}
 .planet-layer{position:absolute;inset:0;pointer-events:none;z-index:-1;width:100%;height:100%;object-fit:cover;object-position:68% 52%;mask-image:radial-gradient(ellipse at 68% 51%,#000 0%,#000 9%,transparent 27%);filter:saturate(1.12) contrast(1.06);transform:translate3d(var(--pan-x),var(--pan-y),0) scale(1.035);animation:orbit-drift 29s ease-in-out infinite alternate}.hero:not([data-environment=creation]) .planet-layer,.light-mode .planet-layer,.night .planet-layer{display:none}@keyframes orbit-drift{to{transform:translate3d(calc(var(--pan-x) + 3px),calc(var(--pan-y) - 5px),0) scale(1.06)}}@media(max-width:740px){.planet-layer{object-position:66% center;mask-image:radial-gradient(ellipse at 70% 48%,#000,transparent 39%)}}@media(prefers-reduced-motion:reduce){.planet-layer{display:none}}
+
+/* ── 24/7 Broadcast Channel Window (CC Women TV 24 standard) ── */
+.broadcast-section{background:#121117}
+.tv-shell{background:linear-gradient(155deg,#1d1a24,#111016);border:1px solid #e2cc9a38;border-radius:20px;padding:clamp(18px,3.2vw,36px);box-shadow:0 18px 54px #05050a70}
+.tv-top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.tv-status{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:#18151d;border:1px solid #ffffff26;font-size:13px;font-weight:650;color:#f5ede0}
+.tv-dot{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 10px #22c55e}
+.tv-lead{color:var(--mute);max-width:66ch;margin:12px 0 18px}
+.tv-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tv-tab{min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid #ffffff30;background:#1a1720;color:var(--ink);font-weight:650;font-size:14px}
+.tv-tab[aria-selected="true"]{background:var(--gold);color:#171211;border-color:var(--gold)}
+.tv-stage{position:relative;width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#08080c;border:1px solid #ffffff24}
+.tv-stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.tv-radio-panel{position:absolute;inset:0;display:grid;place-items:center;padding:24px;text-align:center;background:radial-gradient(circle at 50% 35%,#2b2016,#0c0b10 72%)}
+.tv-radio-inner{display:grid;gap:14px;justify-items:center;max-width:480px}
+.tv-radio-inner img{width:min(190px,46vw);height:auto}
+.tv-controls{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;align-items:center}
+.tv-note{color:var(--mute);font-size:14px;margin-top:12px}
+
+/* ── English WspieramTO Support Cards & Currency Accounts ── */
+.support-section{background:#181519;border-top:1px solid #ffffff16}
+.support-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:24px}
+.support-head p{color:var(--mute);max-width:58ch;margin-top:10px}
+.support-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.pay-card{background:#1f1a1c;border:1px solid #ffffff28;border-radius:14px;padding:18px;display:grid;gap:12px;align-content:space-between}
+.pay-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.pay-head h3{font-size:22px;line-height:1.15}
+.pay-tag{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:999px;background:#e2cc9a22;color:var(--gold);border:1px solid #e2cc9a55}
+.pay-card p{color:var(--mute);font-size:14px;line-height:1.45}
+.pay-qr-row{display:flex;align-items:center;gap:12px}
+.pay-qr-row img{width:76px;height:76px;border-radius:8px;background:#fff;padding:4px;flex:none;object-fit:contain}
+.copy-box{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#121013;border:1px solid #ffffff22;border-radius:8px;padding:8px 10px;min-width:0}
+.copy-box code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;color:var(--gold);overflow-wrap:anywhere}
+.copy-btn{min-height:44px;padding:8px 12px;font-size:13px;font-weight:650;white-space:nowrap}
+.support-dialog-grid{display:grid;gap:10px;margin:14px 0}
+.support-dialog-actions{display:flex;flex-wrap:wrap;gap:10px}
+@media(max-width:740px){.tv-controls .btn,.tv-controls button{flex:1 1 auto}}
