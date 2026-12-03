@@ -669,7 +669,10 @@ body #personalSettingsModal.open,
 body #supportLuminaModal.open,
 body #recommendModal.open,
 body #termsModal.open,
-body #addPostModal.open {
+body #addPostModal.open,
+body #ccOmniOverlay,
+body #ccOmniOverlay.is-open,
+body .cc-omni-overlay {
   position: fixed !important;
   inset: 0 !important;
   display: flex !important;
