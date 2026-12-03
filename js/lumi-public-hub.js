@@ -30,10 +30,18 @@
   }
 
   function resolveAvatarUrl(slug, name, raw) {
-    const candidate = String(raw || '').trim();
+    const sLower = String(slug || '').toLowerCase();
+    const nLower = String(name || '').toLowerCase();
+    let candidate = String(raw || '').trim();
+    // Guard: avatar_mariusz.jpg należy wyłącznie do Mariusza Złotej Rączki, nigdy do Duchownego Mariusza
+    if ((sLower.includes('duchowny') || nLower.includes('duchowny')) && candidate.toLowerCase().includes('avatar_mariusz')) {
+      candidate = '';
+    }
     if (typeof window.resolveChatAvatar === 'function') {
       const resolved = window.resolveChatAvatar(slug, name, candidate, false);
-      if (resolved) return resolved;
+      if (resolved && !((sLower.includes('duchowny') || nLower.includes('duchowny')) && resolved.toLowerCase().includes('avatar_mariusz'))) {
+        return resolved;
+      }
     }
     return candidate || 'lumina_icon.jpg';
   }
@@ -74,38 +82,66 @@
       pools.push(...window.defaultCommunityOnlineList);
     }
 
-    const seen = new Set();
-    const out = [];
+    const byIdentity = new Map();
+    const order = [];
     for (const p of pools) {
       if (!p) continue;
       if (p.deleted || p.isDeleted || p.status === 'withdrawn') continue;
       const slug = String(p.slug || p.uid || p.id || '').trim();
       const name = String(p.name || p.displayName || '').trim();
       if (!name) continue;
-      if (my.uid && slug && slug === my.uid) continue;
-      const key = (slug || name).toLowerCase();
-      if (seen.has(key)) continue;
-      seen.add(key);
+      const normName = name.toLowerCase().replace(/\s+/g, ' ').trim();
+      if (
+        normName === 'czat ogólny społeczności' ||
+        normName === 'użytkownik lumina' ||
+        normName === 'gość' ||
+        normName === 'lumina'
+      ) continue;
 
-      if (q && !name.toLowerCase().includes(q) && !String(p.city || '').toLowerCase().includes(q)) {
+      const normSlug = (window.LuminaDB?.normalizeChatUserId?.(slug) || slug).toLowerCase().replace(/^u_/, '').replace(/_\d+$/, '');
+      if (my.uid && (slug === my.uid || normSlug === my.uid.toLowerCase())) continue;
+
+      if (q && !normName.includes(q) && !String(p.city || '').toLowerCase().includes(q)) {
         continue;
       }
       const firstName = name.split(/\s+/)[0] || name;
       const uid = String(p.uid || '').trim();
       const isOnline = window.LuminaMemberPresence?.state?.(uid, slug) === 'online';
       const avatar = resolveAvatarUrl(slug, name, p.avatar || p.avatarUrl || p.photoURL);
-      out.push({
+      const hasPhoto = isRealPhoto(avatar);
+
+      // Deduplicate across all pools by normalized name OR normalized slug
+      const existingKey = (byIdentity.has('n:' + normName) && 'n:' + normName)
+        || (normSlug && byIdentity.has('s:' + normSlug) && 's:' + normSlug)
+        || null;
+
+      if (existingKey) {
+        const cur = byIdentity.get(existingKey);
+        if (isOnline) cur.isOnline = true;
+        if (!cur.hasPhoto && hasPhoto) {
+          cur.avatar = avatar;
+          cur.hasPhoto = true;
+        }
+        if (!cur.uid && uid) cur.uid = uid;
+        if (!cur.slug && slug) cur.slug = slug;
+        continue;
+      }
+
+      const entry = {
         slug,
         uid,
         name,
         firstName,
         avatar,
-        hasPhoto: isRealPhoto(avatar),
+        hasPhoto,
         isOnline
-      });
+      };
+      byIdentity.set('n:' + normName, entry);
+      if (normSlug) byIdentity.set('s:' + normSlug, entry);
+      order.push(entry);
     }
-    out.sort((a, b) => Number(b.isOnline) - Number(a.isOnline) || Number(b.hasPhoto) - Number(a.hasPhoto));
-    return out.slice(0, 150);
+    order.sort((a, b) => Number(b.isOnline) - Number(a.isOnline) || Number(b.hasPhoto) - Number(a.hasPhoto));
+    return order.slice(0, 150);
   }
 
   function openRelationCreator() {
@@ -185,8 +221,17 @@
             renderStories(inp ? inp.value : '');
           }
           const my = getCurrentIdentity();
-          if (typeof window.LuminaDB?.publishPostToCloud === 'function') {
-            await window.LuminaDB.publishPostToCloud({
+          if (typeof window.LuminaDB?.publishUniversalPost === 'function') {
+            await window.LuminaDB.publishUniversalPost({
+              authorSlug: my.uid,
+              authorName: my.name,
+              authorAvatar: my.avatar,
+              content: txt || '📷 Nowa relacja',
+              image: pendingImg || null,
+              type: 'story'
+            });
+          } else if (typeof window.LuminaDB?.addPostToCloud === 'function') {
+            await window.LuminaDB.addPostToCloud({
               authorSlug: my.uid,
               authorName: my.name,
               authorAvatar: my.avatar,
@@ -502,6 +547,8 @@
     const sheet = document.createElement('div');
     sheet.id = 'lumiComposerPlusSheet';
     sheet.className = 'lumi-composer-plus-sheet';
+    sheet.setAttribute('role', 'dialog');
+    sheet.setAttribute('aria-label', 'Dodaj do wiadomości');
     sheet.hidden = true;
     sheet.innerHTML = [
       '<button type="button" id="lumiPlusPhotoBtn"><span>📷</span><span>Dodaj zdjęcie / grafikę</span></button>',

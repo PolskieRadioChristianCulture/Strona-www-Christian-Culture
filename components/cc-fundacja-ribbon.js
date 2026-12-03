@@ -63,7 +63,8 @@
       '.cc-fr-close:hover,.cc-fr-close:focus-visible{background:rgba(255,255,255,.16);opacity:1;outline:2px solid #FFFFFF;outline-offset:1px;}',
       '.cc-fr-spacer{width:100%;pointer-events:none;transition:height .15s ease;}',
       '@keyframes ccFrFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}',
-      '@media(max-width:680px){.cc-fr-inner{padding:5px 8px;gap:8px;justify-content:space-between;}.cc-fr-copy{font-size:12px;text-align:left;}.cc-fr-copy .cc-fr-desk{display:none;}.cc-fr-copy .cc-fr-mob{display:inline;}.cc-fr-btn{padding:0 13px;font-size:12.5px;}}',
+      '@media(max-width:680px){.cc-fr-inner{padding:6px 8px;gap:6px;justify-content:space-between;}.cc-fr-copy{font-size:11.5px;line-height:1.35;text-align:left;min-width:0;flex:1;}.cc-fr-copy .cc-fr-desk{display:none;}.cc-fr-copy .cc-fr-mob{display:inline;}.cc-fr-mob-amounts{white-space:nowrap;}.cc-fr-mob-gift{display:block;white-space:nowrap;}.cc-fr-btn{min-height:38px;padding:0 11px;font-size:12px;margin-left:auto;}.cc-fr-close{min-width:36px;width:36px;min-height:38px;font-size:18px;}}',
+      'html.lumi-mess-page #ccFundacjaRibbon{margin-top:8px;}',
       '@media(prefers-reduced-motion:reduce){.cc-fr-btn{animation:none !important;}}'
     ].join('');
     document.head.appendChild(style);
@@ -107,7 +108,7 @@
       '<div class="cc-fr-inner">',
       '  <div class="cc-fr-copy">',
       '    <span class="cc-fr-desk">❤️ Pomóż założyć Fundację Christian Culture (<span data-cc-fr-amount>90 zł</span> / <span data-cc-fr-goal>2 550 zł</span>) • 🎁 Album muzyczny w prezencie</span>',
-      '    <span class="cc-fr-mob">❤️ Fundacja CC (<span data-cc-fr-amount>90 zł</span> / <span data-cc-fr-goal>2 550 zł</span>) • 🎁 Album w prezencie</span>',
+      '    <span class="cc-fr-mob">❤️ Fundacja CC <span class="cc-fr-mob-amounts">(<span data-cc-fr-amount>90 zł</span> / <span data-cc-fr-goal>2 550 zł</span>)</span><span class="cc-fr-mob-gift">🎁 Album w prezencie</span></span>',
       '  </div>',
       '  <a class="cc-fr-btn" href="' + supportUrl + '">WspieramTO</a>',
       '  <button type="button" class="cc-fr-close" aria-label="Zamknij pasek zbiórki" title="Zamknij">&times;</button>',
