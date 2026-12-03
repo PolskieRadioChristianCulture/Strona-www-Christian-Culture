@@ -1,0 +1,82 @@
+:root{--signal:0}
+.hero{--pan-x:0px;--pan-y:0px}
+.hero .scene{transform:translate3d(var(--pan-x),var(--pan-y),0) scale(1.035)}
+.hero .scene.is-current{animation:universe-drift 34s ease-in-out infinite alternate}
+@keyframes universe-drift{to{transform:translate3d(calc(var(--pan-x) - 9px),calc(var(--pan-y) + 10px),0) scale(1.085)}}
+.atmosphere,.light-bloom,.light-dust,.ocean-glint{position:absolute;inset:0;pointer-events:none;z-index:-1}
+.atmosphere{inset:-12%;background:radial-gradient(ellipse at 68% 48%,#89caff28,transparent 31%),radial-gradient(ellipse at 38% 23%,#ffd29a26,transparent 34%);mix-blend-mode:screen;animation:atmosphere-drift 23s ease-in-out infinite alternate}
+@keyframes atmosphere-drift{from{transform:translate3d(-1.5%,0,0)}to{transform:translate3d(2%,1.5%,0)}}
+.light-bloom{background:radial-gradient(ellipse at var(--light-x,43%) var(--light-y,24%),#ffd49f31,transparent 38%);opacity:.49;mix-blend-mode:screen;animation:light-breathe 14s ease-in-out infinite alternate}
+@keyframes light-breathe{to{opacity:.94;transform:scale(1.05)}}
+.ocean-glint{inset:65% -10% -8%;background:radial-gradient(ellipse at 46% 29%,#efc88a27,transparent 41%);mix-blend-mode:screen;animation:sea-reflection 17s ease-in-out infinite alternate}
+@keyframes sea-reflection{from{transform:translate3d(-3%,0,0)}to{transform:translate3d(4%,2%,0);opacity:.45}}
+.light-dust i{position:absolute;top:var(--y);left:var(--x);width:var(--size);height:var(--size);border-radius:50%;background:#fff1cf;box-shadow:0 0 8px #f4c77c;animation:star-drift var(--period) ease-in-out infinite alternate;animation-delay:var(--delay)}
+@keyframes star-drift{from{opacity:.15}to{opacity:.76;transform:translate3d(8px,-12px,0)}}
+.hero:not([data-environment=creation]) .light-dust,.hero:not([data-environment=creation]) .ocean-glint{opacity:.12}
+.soundline i{transform:scaleY(calc(.28 + var(--signal) * var(--response, .9)));animation:none!important;transition:opacity .2s}
+.hero.is-playing .soundline{filter:drop-shadow(0 0 9px #f7a94b7a)}
+.scene-picker .scene-choice:focus-visible,.btn:focus-visible,.btn:hover{box-shadow:0 0 18px #e4ad5231}
+.hero header .brand{animation:arrive 1s ease-out both}
+.screen-book.is-changing img{animation:arrive .4s ease-out both}
+.book{transition:transform .28s,border-color .28s}
+@media(hover:hover) and (pointer:fine){.book:hover{transform:perspective(900px) translateY(-4px) rotateX(1.4deg)}}
+body:has(.studio-dock:not([hidden])) .hero-bottom{padding-bottom:91px}
+.journey-actions,.library-modes,.focus-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.library-modes{margin:0 0 14px}
+.library-modes button[aria-pressed=true]{color:var(--gold);border-color:#e2cc9a85;background:#282127}
+.book-index{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:7px}
+.book-index button{width:100%;display:flex;justify-content:space-between;align-items:center;text-align:left;gap:10px}
+.book-index button small{color:var(--gold);white-space:nowrap}
+.constellation{position:relative;isolation:isolate;overflow:hidden;padding:clamp(15px,4vw,36px);border:1px solid #e2cc9a30;border-radius:20px;background:radial-gradient(ellipse at 65% 32%,#182446,#0b0e1c 68%)}
+.constellation fieldset{margin:0 0 12px;padding:12px;border:1px solid #9db1df33;border-radius:14px;min-width:0}
+.constellation legend{padding-inline:7px;color:var(--gold);font-size:14px}
+.star-cluster{position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:3px;z-index:0}
+.star-cluster svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1;overflow:visible}
+.star-node{display:grid;place-items:center;align-content:center;gap:4px;padding:5px 3px;background:#111626a8;border-color:transparent;border-radius:10px;color:var(--ink);font-size:13px;line-height:1.2}
+.star-node span{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px #f4c77c9f}
+.star-node:hover{background:#242d44}
+.experience-tools{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.experience-tools button{padding:7px 10px;font-size:13px;background:#17151e}
+.studio-dock .focus-open{grid-column:auto}
+.listening-journey{background:#15141c;display:grid;grid-template-columns:1fr 1.15fr;gap:22px 7vw}
+.listening-journey h2,.community h2{font-size:clamp(40px,6vw,78px)}
+.journey-details{display:grid;align-content:start;gap:11px}
+.journey-details progress{width:100%;height:10px;accent-color:var(--orange)}
+.journey-details p,.community p{max-width:60ch;color:var(--mute)}
+.journey-details h3{line-height:1.2;font-size:24px}
+.saved-items{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.saved-items:empty{display:none}
+.saved-items li{display:flex;gap:6px;align-items:center}
+.saved-items li>button:first-child{flex:1;text-align:left}
+.community{background:#11101a}
+.community p{margin-block:14px}
+.focus-room{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;border-radius:0;padding:clamp(16px,5vw,75px);background:#07090f;color:var(--ink);isolation:isolate}
+.focus-room:fullscreen{width:100%;height:100%;overflow:auto}
+.focus-room::before,.focus-room::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none}
+.focus-room::before{background:center/cover var(--focus-art,url("/audiobible/creation.jpg"));opacity:.39}
+.focus-room::after{background:radial-gradient(ellipse at 50% 43%,#06070de0,#06070d70)}
+.focus-room[open]{display:grid;grid-template-rows:auto 1fr auto;gap:18px}
+.focus-top,.focus-bottom{display:flex;align-items:center;flex-wrap:wrap;gap:10px;justify-content:space-between}
+.focus-top button,.focus-bottom button,.focus-bottom select{background:#14131ce8}
+.focus-center{align-self:center;justify-self:center;width:min(760px,100%);text-align:center;padding:clamp(10px,4vw,40px)}
+.focus-center h2{font-size:clamp(43px,8vw,95px);margin-bottom:20px}
+.transcript{list-style:none;padding:0;margin:12px 0;display:grid;gap:10px}
+.transcript li{font-family:Georgia,serif;font-size:clamp(17px,3vw,26px);color:#c1b6ab;line-height:1.4}
+.transcript li[aria-current=true]{color:#fff3d4;text-decoration:underline;text-underline-offset:.2em;text-decoration-color:#c4a35a}
+.focus-note{color:#d8cab9}
+.focus-bottom label{display:flex;align-items:center;gap:6px;font-size:14px}
+.focus-bottom select{min-width:104px;width:auto}
+body.night .hero .scene,body.night .focus-room::before{filter:brightness(.63) saturate(.72)}
+body.night .atmosphere,body.night .light-bloom,body.night .ocean-glint,body.night .light-dust{display:none}
+body.motion-stop .hero *,body.motion-stop .hero *::before,body.motion-stop .hero *::after,body.paused .hero *,body.paused .hero *::before,body.paused .hero *::after{animation-play-state:paused!important}
+body.night .hero *,body.night .hero *::before,body.night .hero *::after{animation-play-state:paused!important}
+body.motion-stop .soundline i,body.paused .soundline i,body.night .soundline i{transform:scaleY(.5)}
+body.light-mode .light-dust,body.light-mode .atmosphere,body.light-mode .ocean-glint{display:none}
+body.light-mode .hero .scene.is-current{animation:none}
+[hidden]{display:none!important}
+@media(max-width:740px){.listening-journey{grid-template-columns:1fr}.focus-room[open]{grid-template-rows:auto 1fr auto}.focus-top,.focus-bottom{justify-content:flex-start}.focus-center{padding-inline:0}.hero-copy{padding-top:clamp(73px,12vh,130px)}body:has(.studio-dock:not([hidden])) .hero-bottom{padding-bottom:150px}.dock-actions .focus-open{display:none}}
+@media(max-width:380px){.dock-actions button,.dock-actions .speed-control{width:44px}.dock-book img{display:none}.scene-picker{gap:4px}.scene-choice{font-size:13px;padding-inline:5px}.scene-choice img{width:20px}.hero h1{font-size:clamp(55px,19vw,72px);line-height:.95}.book-index{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.soundline i{transform:scaleY(.5)}.hero .scene,.hero .scene.is-current{transform:none}.book:hover{transform:none}}
+
+.background-tab *, .background-tab *::before,.background-tab *::after{animation-play-state:paused!important}.focus-room.minimal{grid-template-rows:1fr auto}.focus-room #restore-focus{justify-self:end;align-self:end;background:#14131ce8}.regional-list{padding-left:22px;color:var(--gold)}.star-node{min-height:44px}.journey-details button{min-height:44px}.hero .scene.is-current{will-change:transform,opacity}.hero .light-dust i{will-change:opacity,transform}@media(max-width:850px){.hero header nav{display:none}.hero .menu-toggle{display:block;order:-1}.hero header{justify-content:flex-start}}.reveal-ready .reveal-section:not(.is-shown){opacity:.82;transform:translateY(12px)}.reveal-ready .reveal-section{transition:opacity .55s ease,transform .55s ease}.motion-stop .reveal-section,.paused .reveal-section,.night .reveal-section{opacity:1!important;transform:none!important;transition:none!important}@media(prefers-reduced-motion:reduce){.reveal-ready .reveal-section{opacity:1!important;transform:none!important;transition:none!important}}
+.planet-layer{position:absolute;inset:0;pointer-events:none;z-index:-1;width:100%;height:100%;object-fit:cover;object-position:68% 52%;mask-image:radial-gradient(ellipse at 68% 51%,#000 0%,#000 9%,transparent 27%);filter:saturate(1.12) contrast(1.06);transform:translate3d(var(--pan-x),var(--pan-y),0) scale(1.035);animation:orbit-drift 29s ease-in-out infinite alternate}.hero:not([data-environment=creation]) .planet-layer,.light-mode .planet-layer,.night .planet-layer{display:none}@keyframes orbit-drift{to{transform:translate3d(calc(var(--pan-x) + 3px),calc(var(--pan-y) - 5px),0) scale(1.06)}}@media(max-width:740px){.planet-layer{object-position:66% center;mask-image:radial-gradient(ellipse at 70% 48%,#000,transparent 39%)}}@media(prefers-reduced-motion:reduce){.planet-layer{display:none}}
