@@ -66,7 +66,7 @@ html.lumi-booting #lumiBoot{display:flex!important;position:fixed;inset:0;z-inde
 html.lumi-booting #lumiBoot.is-done{opacity:0;pointer-events:none}
 #lumiBoot img{width:144px;height:144px}
 html.lumi-booting #lumiIntroOverlay{display:none!important}</style>
-<link rel="stylesheet" href="/css/lumi-standalone.css?v=20261203_zindex1">
+<link rel="stylesheet" href="/css/lumi-standalone.css?v=20261203_zindex2">
 <link rel="stylesheet" href="/css/lumi-messenger-design.css?v=20261203_public_shortcut">
 <link rel="stylesheet" href="/css/cc-assistant.css?v=20261127_mobile_layout">
 ${assistantScript.replace(/cc-assistant\.js[^"]*/, 'cc-assistant.js?v=20261129_mentions2')}

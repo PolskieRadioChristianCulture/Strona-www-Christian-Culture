@@ -670,5 +670,13 @@ body #supportLuminaModal.open,
 body #recommendModal.open,
 body #termsModal.open,
 body #addPostModal.open {
+  position: fixed !important;
+  inset: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
   z-index: 2147483645 !important;
 }
