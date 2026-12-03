@@ -71,7 +71,7 @@ function prepareTrack(item,number,resumeAt) {
     }
   }
   audio.currentTime = Number.isFinite(audio.duration) && resumeAt >= audio.duration-.1 ? 0 : resumeAt;
-  const label = recording ? 'Scripture audio' : 'Audio demo';
+  const label = recording ? 'Scripture audio' : 'Support this chapter';
   byId('dock-source').textContent = label;
   byId('screen-source').textContent = label;
   replaceWaveBars(recording?.wave || (recording ? null : demoAudio.wave));
