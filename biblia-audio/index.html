@@ -41,7 +41,7 @@
 
   <!-- EkoCC Edge Panel & Page Styles -->
   <link rel="stylesheet" href="/css/cc-mobile-edge.css?v=20261030_1">
-  <link rel="stylesheet" href="/biblia-audio/styles.css?v=20261031_cinema_v2">
+  <link rel="stylesheet" href="/biblia-audio/styles.css?v=20261203_en1">
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -102,7 +102,11 @@
       <a href="/mojabiblia" target="_blank" rel="noopener">MojaBiblia ↗</a>
     </nav>
     <div class="navActions">
-      <a class="btnSupportNav" href="https://polskieradio.cc/wspieramto" data-cc-wspieramto="true" style="background:#FF7A00;color:#FFFFFF;border-color:#FF7A00;min-height:44px;display:inline-flex;align-items:center;gap:6px;padding:0 14px;border-radius:999px;font-weight:800;text-decoration:none;">♡ Wesprzyj Misję</a>
+      <div class="langSwitch" role="group" aria-label="Wybór języka / Language switcher">
+        <button id="langBtnPl" class="langBtn active" type="button" data-lang="pl" aria-pressed="true" aria-label="Wersja polska (UBG)">PL</button>
+        <button id="langBtnEn" class="langBtn" type="button" data-lang="en" aria-pressed="false" aria-label="English version (KJV)">EN</button>
+      </div>
+      <a id="navSupportBtn" class="btnSupportNav" href="https://polskieradio.cc/wspieramto" data-cc-wspieramto="true" style="background:#FF7A00;color:#FFFFFF;border-color:#FF7A00;min-height:44px;display:inline-flex;align-items:center;gap:6px;padding:0 14px;border-radius:999px;font-weight:800;text-decoration:none;">♡ Wesprzyj Misję</a>
       <button id="shareTop" class="smallBtn" type="button" aria-label="Udostępnij stronę">Udostępnij</button>
     </div>
   </header>
@@ -324,7 +328,7 @@
   <!-- EkoCC Mobile Edge Panel Script -->
   <script src="/js/cc-mobile-edge.js?v=20261119_gold3" defer></script>
   <!-- Page Application Logic -->
-  <script type="module" src="/biblia-audio/app.js?v=20261031_cinema_v2"></script>
+  <script type="module" src="/biblia-audio/app.js?v=20261203_en1"></script>
   <script type="module" src="/components/cc-warm-welcome.js?v=20261031_1"></script>
   <script src="/components/cc-wspieramto-modal.js?v=20261127_wt4" defer></script>
 </body>

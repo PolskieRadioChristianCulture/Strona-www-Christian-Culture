@@ -145,11 +145,13 @@ export const CHANNELS = {
   'Top Seven': { id: 'UCdo_1-cjf5TEjSfEG_rxmyw', handle: '@TopSeven_CC', via: '@TopSeven_CC' },
   'CC MUSIC': { id: null, handle: '@CCMUSIC7', via: '@CCMUSIC7' },
   'CC Shorts': { id: null, handle: '@CCShorts77', via: '@CCShorts77' },
-  'Christian Culture POP': { id: null, handle: '@ChristianCulturePOP', via: '@ChristianCulturePOP' }
+  'Christian Culture POP': { id: null, handle: '@ChristianCulturePOP', via: '@ChristianCulturePOP' },
+  'Bible Audio EN': { id: 'UCDwxp128D0b5GdH1qD0P2Zw', handle: '@bibleaudiochristianculture', via: '@osobowośćPLUS' }
 };
 
 // Biblia Audio: KOMPLET (4K + Shorts) na wszystkich 7 głównych kanałach PL — decyzja L0 02.11.2026.
 export const BIBLIA_AUDIO_CHANNELS = Object.keys(CORE_PL_CHANNELS);
+export const BIBLIA_AUDIO_EN_CHANNELS = ['Bible Audio EN'];
 
 async function acquireProfileLock(lockWaitMs) {
   const start = Date.now();
