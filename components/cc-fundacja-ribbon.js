@@ -113,7 +113,7 @@
       '<span class="cc-fr-desk">❤️ Help launch the Christian Culture Foundation <span data-cc-fr-progress hidden>(<span data-cc-fr-amount></span> / <span data-cc-fr-goal></span>)</span> · 🎁 Free music album</span>',
       '<span class="cc-fr-mob">❤️ Christian Culture Foundation <span class="cc-fr-mob-amounts" data-cc-fr-progress hidden>(<span data-cc-fr-amount></span> / <span data-cc-fr-goal></span>)</span><span class="cc-fr-mob-gift">🎁 Free music album</span></span>',
       '</div>',
-      '<a class="cc-fr-btn" href="/wspieramto?lang=en">Support the mission</a>',
+      '<a class="cc-fr-btn" href="/wspieramto?lang=en">I Support This</a>',
       '<button type="button" class="cc-fr-close" aria-label="Close fundraising banner" title="Close">&times;</button>',
       '</div>'
     ].join('') : [

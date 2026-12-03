@@ -13,8 +13,11 @@
 .broadcast-links{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:14px}
 .broadcast-links>a{min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:4px}
 .broadcast-links>a.btn{display:inline-flex;text-decoration:none}
-.hero-audio-section .studio-player,.broadcast-hero .tv-shell{align-self:start;justify-self:end;width:100%;max-width:720px;margin:0;padding:clamp(14px,1.8vw,22px);border:1px solid #e2cc9a50;border-radius:20px;box-shadow:0 12px 60px #0305097a}
-.broadcast-hero .tv-shell{background:#12131bf0}
+.hero-audio-section .studio-player,.broadcast-hero .tv-shell{align-self:start;justify-self:end;width:100%;max-width:720px;margin:0;padding:clamp(14px,1.8vw,22px);border:1px solid #e2cc9a50;border-radius:20px;background:linear-gradient(145deg,rgba(24,21,30,.62),rgba(13,14,22,.70));backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 12px 60px #03050966}
+.hero-audio-section .chapter-control{min-width:76px;text-align:center}
+.hero-audio-section .chapter-control select{appearance:none;-webkit-appearance:none;min-width:76px;min-height:44px;padding:0 30px 0 16px;border-radius:10px;border:1px solid #e2cc9a48;background-color:rgba(255,255,255,.07);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23e2cc9a' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center;background-size:14px 14px;color:var(--ink);font-weight:600;text-align:center;cursor:pointer}
+.hero-audio-section .chapter-control select:hover{border-color:var(--gold);background-color:rgba(255,255,255,.12)}
+.hero-audio-section .chapter-control select option{background:#16141c;color:#f7f1e7}
 .hero-audio-section .studio-controls{justify-content:center;gap:clamp(12px,2vw,24px);margin-top:12px}
 .hero-audio-section .experience-tools{justify-content:center;margin-top:14px}
 .broadcast-heading{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
