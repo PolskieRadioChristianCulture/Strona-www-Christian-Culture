@@ -61,8 +61,7 @@
     return { avatar, name, uid, user, isSelfOnline };
   }
 
-  function collectOnlineUsers(filterTerm) {
-    const q = String(filterTerm || '').trim().toLowerCase();
+  function collectOnlineUsers() {
     const my = getCurrentIdentity();
     const pools = [];
     if (window._cloudProfilesMap && typeof window._cloudProfilesMap === 'object') {
@@ -101,9 +100,6 @@
       const normSlug = (window.LuminaDB?.normalizeChatUserId?.(slug) || slug).toLowerCase().replace(/^u_/, '').replace(/_\d+$/, '');
       if (my.uid && (slug === my.uid || normSlug === my.uid.toLowerCase())) continue;
 
-      if (q && !normName.includes(q) && !String(p.city || '').toLowerCase().includes(q)) {
-        continue;
-      }
       const firstName = name.split(/\s+/)[0] || name;
       const uid = String(p.uid || '').trim();
       const isOnline = window.LuminaMemberPresence?.state?.(uid, slug) === 'online';
@@ -221,21 +217,24 @@
             renderStories(inp ? inp.value : '');
           }
           const my = getCurrentIdentity();
+          const authUid = window.LuminaDB?.getCurrentUser?.()?.uid || null;
           if (typeof window.LuminaDB?.publishUniversalPost === 'function') {
             await window.LuminaDB.publishUniversalPost({
+              author: my.name,
               authorSlug: my.uid,
-              authorName: my.name,
+              authorUid: authUid,
               authorAvatar: my.avatar,
-              content: txt || '📷 Nowa relacja',
+              text: txt || '📷 Nowa relacja',
               image: pendingImg || null,
               type: 'story'
             });
           } else if (typeof window.LuminaDB?.addPostToCloud === 'function') {
             await window.LuminaDB.addPostToCloud({
+              author: my.name,
               authorSlug: my.uid,
-              authorName: my.name,
+              authorUid: authUid,
               authorAvatar: my.avatar,
-              content: txt || '📷 Nowa relacja',
+              text: txt || '📷 Nowa relacja',
               image: pendingImg || null,
               type: 'story'
             });
@@ -411,11 +410,21 @@
       const noteSave = document.getElementById('lumiHubNoteSave');
       const noteCancel = document.getElementById('lumiHubNoteCancel');
 
-      input.addEventListener('input', () => renderStories(input.value));
       form.addEventListener('submit', (e) => {
         e.preventDefault();
         const q = input.value.trim();
         if (q) askAiOrFilter(q);
+      });
+      root.addEventListener('click', (e) => {
+        if (e.target.closest('#lumiHubAddRelationBtn')) {
+          e.preventDefault();
+          openRelationCreator();
+        } else if (e.target.closest('#lumiHubMyNoteBtn')) {
+          e.preventDefault();
+          noteEditor.hidden = false;
+          noteInput.value = getSavedNote();
+          noteInput.focus();
+        }
       });
       if (searchBtn) {
         searchBtn.addEventListener('click', () => openCcSearch(input.value.trim() || ' '));
@@ -487,22 +496,6 @@
 
     strip.innerHTML = selfTile + peerTiles;
     window.LuminaMemberPresence?.render?.();
-
-    const noteBtn = document.getElementById('lumiHubMyNoteBtn');
-    const addBtn = document.getElementById('lumiHubAddRelationBtn');
-    const noteEditor = document.getElementById('lumiHubNoteEditor');
-    const noteInput = document.getElementById('lumiHubNoteInput');
-
-    if (noteBtn && noteEditor && noteInput) {
-      noteBtn.addEventListener('click', () => {
-        noteEditor.hidden = false;
-        noteInput.value = getSavedNote();
-        noteInput.focus();
-      });
-    }
-    if (addBtn) {
-      addBtn.addEventListener('click', openRelationCreator);
-    }
 
     strip.querySelectorAll('.lumi-story-peer[data-peer-idx]').forEach((btn) => {
       btn.addEventListener('click', () => {
