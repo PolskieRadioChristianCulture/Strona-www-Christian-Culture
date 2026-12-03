@@ -3,7 +3,7 @@
   "series": "What's Up Prof? — Walter Veith & Martin Smith (Clash of Minds)",
   "scheduleOffsetHours": 48,
   "dailyCron": "CRON_TZ=Europe/Warsaw 0 15 * * *",
-  "lastRunAt": "2026-12-01T14:22:51.162Z",
+  "lastRunAt": "2026-12-02T14:26:10.793Z",
   "episodes": {
     "1": {
       "seq": 1,
@@ -952,6 +952,79 @@
         }
       },
       "scheduledYmd": "2026-12-03",
+      "scheduledTime": "15:00"
+    },
+    "14": {
+      "seq": 14,
+      "epCode": "014",
+      "completed": true,
+      "channels": {
+        "Personality Plus": {
+          "status": "ok",
+          "channelId": "UCSwb927uMg2PxIl_Aakht0Q",
+          "videoUrl": "https://youtu.be/BJOYbiElZNs",
+          "title": "014. Guidelines For Discernment | Prof. Walter Veith & Martin Smith",
+          "skipped": false,
+          "publishedAt": "2026-12-02T14:08:01.890Z"
+        },
+        "Biblia Audio Christian Culture": {
+          "status": "ok",
+          "channelId": "UCCqHRCEuSDhlRcvcQ6qM1Kw",
+          "videoUrl": "https://youtu.be/q5f2cH78qGc",
+          "title": "014. Zasady duchowego rozeznania | Prof. Walter Veith (What's Up Prof?)",
+          "skipped": false,
+          "publishedAt": "2026-12-02T14:10:36.799Z"
+        },
+        "Werset Dnia - Chrześcijański Serwis Biblijny": {
+          "status": "ok",
+          "channelId": "UCyOvW5DuDLVq5XWFyijgtbw",
+          "videoUrl": "https://youtu.be/x-VCMMloYIs",
+          "title": "014. Zasady duchowego rozeznania | Prof. Walter Veith (What's Up Prof?)",
+          "skipped": false,
+          "publishedAt": "2026-12-02T14:13:06.537Z"
+        },
+        "Polskie Radio CHRISTIAN CULTURE": {
+          "status": "ok",
+          "channelId": "UCNnCdsJ-K6FXulZzXZHWkjQ",
+          "videoUrl": "https://youtu.be/OX7mliLgaJw",
+          "title": "014. Zasady duchowego rozeznania | Prof. Walter Veith (What's Up Prof?)",
+          "skipped": false,
+          "publishedAt": "2026-12-02T14:15:45.834Z"
+        },
+        "Christian Culture TV": {
+          "status": "ok",
+          "channelId": "UCG5Y4dwJi5436Gu6QH3nNUQ",
+          "videoUrl": "https://youtu.be/9ijvPEYQx8w",
+          "title": "014. Zasady duchowego rozeznania | Prof. Walter Veith (What's Up Prof?)",
+          "skipped": false,
+          "publishedAt": "2026-12-02T14:18:19.619Z"
+        },
+        "Osobowość +": {
+          "status": "ok",
+          "channelId": "UCHmPxDM2zzlUAf5ZvlotPLw",
+          "videoUrl": "https://youtu.be/fIECIY1Pzvc",
+          "title": "014. Zasady duchowego rozeznania | Prof. Walter Veith (What's Up Prof?)",
+          "skipped": false,
+          "publishedAt": "2026-12-02T14:20:54.973Z"
+        },
+        "CC Women": {
+          "status": "ok",
+          "channelId": "UC-LPFt-vmJCeap746DOWMgw",
+          "videoUrl": "https://youtu.be/Q_VnIPmTjgc",
+          "title": "014. Zasady duchowego rozeznania | Prof. Walter Veith (What's Up Prof?)",
+          "skipped": false,
+          "publishedAt": "2026-12-02T14:23:31.021Z"
+        },
+        "CC Men": {
+          "status": "ok",
+          "channelId": "UCUpuq9JS7jitIcm9iBn0jnA",
+          "videoUrl": "https://youtu.be/Rz0wO3c6oWA",
+          "title": "014. Zasady duchowego rozeznania | Prof. Walter Veith (What's Up Prof?)",
+          "skipped": false,
+          "publishedAt": "2026-12-02T14:26:10.792Z"
+        }
+      },
+      "scheduledYmd": "2026-12-04",
       "scheduledTime": "15:00"
     }
   }

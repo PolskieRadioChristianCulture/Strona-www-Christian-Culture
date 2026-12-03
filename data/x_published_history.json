@@ -2,6 +2,476 @@
   "version": "1.0",
   "published": [
     {
+      "slug": "o-nas",
+      "title": "O Nas — Wizja i Statut Christian Culture",
+      "url": "https://polskieradio.cc/o-nas",
+      "type": "module",
+      "topicId": null,
+      "image": "cezary-wioletta-radiocc.jpg",
+      "publishedAt": "2026-12-03T05:01:09.632Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "40DM",
+      "title": "40 Dni Modlitwy i Biblijny Czas Modlitwy — Zjednoczeni w Modlitwie (/40DM & /modlitwa)",
+      "url": "https://polskieradio.cc/40DM/",
+      "type": "profile",
+      "topicId": null,
+      "image": "topic-40dm-8c519078.jpg",
+      "publishedAt": "2026-12-03T04:31:20.708Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "personal-insolvency",
+      "title": "CC Help: Personal insolvency",
+      "url": "https://polskieradio.cc/en/personal-insolvency",
+      "type": "help",
+      "topicId": "upadlosc-konsumencka",
+      "image": "topic-personal-insolvency-47595ac5.jpg",
+      "publishedAt": "2026-12-03T04:01:24.594Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "werset-dnia?day=2",
+      "title": "Werset Dnia: „Nawet gdy wszystko się wali, Bóg ma plan” (List do Rzymian 8:28, UBG)",
+      "url": "https://polskieradio.cc/werset-dnia?day=2",
+      "type": "verse",
+      "topicId": null,
+      "image": "werset-day-002-list-do-rzymian-8-28.jpg",
+      "publishedAt": "2026-12-03T03:31:14.127Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "o-nasladowaniu-chrystusa-tomasz-a-kempis",
+      "title": "„O naśladowaniu Chrystusa” Tomasza à Kempis: O Pokoju Serca i Pogardzie Pychy Świata – CCN News",
+      "url": "https://polskieradio.cc/biblioteka/o-nasladowaniu-chrystusa-tomasz-a-kempis",
+      "type": "book",
+      "topicId": null,
+      "image": "topic-o-nasladowaniu-chrystusa-tomasz-a-kempis-08fc9c25.jpg",
+      "publishedAt": "2026-12-03T03:01:12.654Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "z-biblia-za-pan-brat-dzien-33-ocalenie-mojzesza-nil-madian",
+      "title": "Z Biblią za Pan Brat: Dzień 33 — Z wód Nilu do pustyni Madian: ocalenie Mojżesza, próba i Boża pamięć w Wj 2",
+      "url": "https://polskieradio.cc/news/z-biblia-za-pan-brat-dzien-33-ocalenie-mojzesza-nil-madian",
+      "type": "news",
+      "topicId": null,
+      "image": "art-z-biblia-za-pan-brat-dzien-33-ocalenie-mojzesza-nil-madian.jpg",
+      "publishedAt": "2026-12-03T02:31:21.659Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "27-tysiaclecie-i-koniec-grzechu.html",
+      "title": "Kurs 28 Kroków — Lekcja 27: Tysiąclecie i Koniec Grzechu — Sąd Ostateczny i Nowy Początek",
+      "url": "https://polskieradio.cc/kursy/27-tysiaclecie-i-koniec-grzechu.html",
+      "type": "course",
+      "topicId": null,
+      "image": "27.png",
+      "publishedAt": "2026-12-03T02:01:11.728Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "tv-epafraz",
+      "title": "TV Epafraz — Całodobowy Kanał Telewizyjny Zboru w Warszawie (Live 24/7)",
+      "url": "https://polskieradio.cc/tv-epafraz",
+      "type": "music",
+      "topicId": null,
+      "image": "tv_epafraz_thumb.png",
+      "publishedAt": "2026-12-03T01:31:22.383Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "wspieraj",
+      "title": "Wsparcie Misji Christian Culture — Zostań Patronem lub Mecenasem",
+      "url": "https://polskieradio.cc/wspieraj",
+      "type": "module",
+      "topicId": null,
+      "image": "topic-wspieraj-faa3eca1.jpg",
+      "publishedAt": "2026-12-03T01:01:11.176Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "dietetyk",
+      "title": "CC Pomoc: Dietetyk – zdrowe odżywianie",
+      "url": "https://polskieradio.cc/dietetyk",
+      "type": "help",
+      "topicId": "dietetyk",
+      "image": "topic-dietetyk-907fa651.jpg",
+      "publishedAt": "2026-12-03T00:31:16.496Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "lumina",
+      "title": "LUMINA — Portal Społecznościowy",
+      "url": "https://polskieradio.cc/lumina",
+      "type": "profile",
+      "topicId": null,
+      "image": "card-lumina.jpg",
+      "publishedAt": "2026-12-03T00:01:20.271Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "werset-dnia?day=1",
+      "title": "Werset Dnia: „Czy wiesz, jak wielka jest miłość Boga do Ciebie” (Ewangelia Jana 3:16, UBG)",
+      "url": "https://polskieradio.cc/werset-dnia?day=1",
+      "type": "verse",
+      "topicId": null,
+      "image": "werset-day-001-ewangelia-jana-3-16.jpg",
+      "publishedAt": "2026-12-02T23:35:27.651Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "listy-starego-diabla-do-mlodego-cs-lewis-audiobook",
+      "title": "„Listy starego diabła do młodego” C.S. Lewisa: Audiobook z Biblijnym Komentarzem – CCN News",
+      "url": "https://polskieradio.cc/biblioteka/listy-starego-diabla-do-mlodego-cs-lewis-audiobook",
+      "type": "book",
+      "topicId": null,
+      "image": "topic-listy-starego-diabla-do-mlodego-cs-lewis-audiobo-a26b40c1.jpg",
+      "publishedAt": "2026-12-02T23:01:45.892Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "z-biblia-za-pan-brat-dzien-34-plonacy-krzak-swiete-imie-boga",
+      "title": "Z Biblią za Pan Brat: Dzień 34 — Płonący krzak i Święte Imię Boga: teofania na Horebie i Boże zstąpienie w Wj 3",
+      "url": "https://polskieradio.cc/news/z-biblia-za-pan-brat-dzien-34-plonacy-krzak-swiete-imie-boga",
+      "type": "news",
+      "topicId": null,
+      "image": "art-z-biblia-za-pan-brat-dzien-34-plonacy-krzak-swiete-imie-boga.jpg",
+      "publishedAt": "2026-12-02T22:01:25.886Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "26-smierc-i-zmartwychwstanie.html",
+      "title": "Kurs 28 Kroków — Lekcja 26: Śmierć i Zmartwychwstanie — Stan Umarłych i Zwycięstwo Życia",
+      "url": "https://polskieradio.cc/kursy/26-smierc-i-zmartwychwstanie.html",
+      "type": "course",
+      "topicId": null,
+      "image": "26.png",
+      "publishedAt": "2026-12-02T21:32:19.223Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "vod",
+      "title": "Kino Chrześcijańskie VOD — Dobre Kino 24/7 i bezpłatne filmy z polskim lektorem",
+      "url": "https://polskieradio.cc/vod",
+      "type": "vod",
+      "topicId": null,
+      "image": "vod-christian-culture-03-dobre-kino-24-7.jpg",
+      "publishedAt": "2026-12-02T21:01:27.991Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "music",
+      "title": "CC MUSIC Hub — Chrześcijańska Muzyka, Albumy i Lista Przebojów TOP TEN",
+      "url": "https://polskieradio.cc/music",
+      "type": "music",
+      "topicId": null,
+      "image": "art-chan-muzyka.jpg",
+      "publishedAt": "2026-12-02T20:31:14.574Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "pardon-czy-to-milosc",
+      "title": "Powieść: Pardon, Czy To Miłość? — Wioletta Rogowska (Czytnik Online)",
+      "url": "https://polskieradio.cc/Wioletta/pardon-czy-to-milosc/",
+      "type": "module",
+      "topicId": null,
+      "image": "cezary-wioletta-radiocc.jpg",
+      "publishedAt": "2026-12-02T20:01:39.475Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "alkoholizm",
+      "title": "CC Pomoc: Alkoholizm – jak znaleźć pomoc?",
+      "url": "https://polskieradio.cc/alkoholizm",
+      "type": "help",
+      "topicId": "alkoholizm",
+      "image": "topic-alkoholizm-67bec0c7.jpg",
+      "publishedAt": "2026-12-02T19:31:22.102Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "holistyczny-coaching",
+      "title": "Holistyczny Coaching & Terapia Wolności — Paweł Murawski",
+      "url": "https://polskieradio.cc/holistyczny-coaching",
+      "type": "profile",
+      "topicId": null,
+      "image": "avatar_pawel_murawski.jpg",
+      "publishedAt": "2026-12-02T19:01:43.757Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "werset-dnia?day=365",
+      "title": "Werset Dnia: „Droga Boża jest doskonała, słowo Pana wypróbowane w ogniu” (Psalm 18:30, UBG)",
+      "url": "https://polskieradio.cc/werset-dnia?day=365",
+      "type": "verse",
+      "topicId": null,
+      "image": "werset-day-365-psalm-18-30.jpg",
+      "publishedAt": "2026-12-02T18:32:13.205Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "ksiega-psalmow-biblia-audio-cc-przeklad-ubg",
+      "title": "Księga Psalmów – Biblia Audio CC w Przekładzie Uwspółcześnionej Biblii Gdańskiej – CCN News",
+      "url": "https://polskieradio.cc/biblioteka/ksiega-psalmow-biblia-audio-cc-przeklad-ubg",
+      "type": "book",
+      "topicId": null,
+      "image": "topic-ksiega-psalmow-biblia-audio-cc-przeklad-ubg-8c8ae876.jpg",
+      "publishedAt": "2026-12-02T18:01:24.569Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "kto-wspiera-glowe-rodziny-gdy-nie-ma-juz-sily-o-milczacym-ciezarze-odpowiedzialnosci",
+      "title": "Kto wspiera głowę rodziny, gdy nie ma już siły? O milczącym ciężarze odpowiedzialności",
+      "url": "https://polskieradio.cc/news/kto-wspiera-glowe-rodziny-gdy-nie-ma-juz-sily-o-milczacym-ciezarze-odpowiedzialnosci",
+      "type": "news",
+      "topicId": null,
+      "image": "art-kto-wspiera-glowe-rodziny-ciezar-odpowiedzialnosci.jpg",
+      "publishedAt": "2026-12-02T17:31:12.134Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "25-powtorne-przyjscie-chrystusa.html",
+      "title": "Kurs 28 Kroków — Lekcja 25: Powtórne Przyjście Chrystusa — Błogosławiona Nadzieja Chrześcijan",
+      "url": "https://polskieradio.cc/kursy/25-powtorne-przyjscie-chrystusa.html",
+      "type": "course",
+      "topicId": null,
+      "image": "25.png",
+      "publishedAt": "2026-12-02T17:01:30.050Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "podcasty",
+      "title": "Podcasty Christian Culture • Głos, który buduje serce i wiarę (/podcasty)",
+      "url": "https://polskieradio.cc/podcasty",
+      "type": "music",
+      "topicId": null,
+      "image": "hero-podcasts.jpg",
+      "publishedAt": "2026-12-02T16:31:12.605Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "fundacja",
+      "title": "Fundacja Christian Culture",
+      "url": "https://polskieradio.cc/fundacja/",
+      "type": "module",
+      "topicId": null,
+      "image": "topic-fundacja-c4195fef.jpg",
+      "publishedAt": "2026-12-02T16:01:16.318Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "food-assistance",
+      "title": "CC Help: Food and material assistance",
+      "url": "https://polskieradio.cc/en/food-assistance",
+      "type": "help",
+      "topicId": "pomoc-zywnosciowa",
+      "image": "topic-food-assistance-2b2597ef.jpg",
+      "publishedAt": "2026-12-02T15:31:13.803Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "werset-dnia?day=364",
+      "title": "Werset Dnia: „Będę Cię chwalił, Panie, z całego serca, opowiem wszystkie Twoje cuda” (Psalm 9:1-2, UBG)",
+      "url": "https://polskieradio.cc/werset-dnia?day=364",
+      "type": "verse",
+      "topicId": null,
+      "image": "werset-day-364-psalm-9-1-2.jpg",
+      "publishedAt": "2026-12-02T15:01:14.450Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "premier-heatfix",
+      "title": "Premier HeatFix UK — Certyfikowane Usługi Gazowe i Hydrauliczne w Londynie",
+      "url": "https://polskieradio.cc/premier-heatfix",
+      "type": "profile",
+      "topicId": null,
+      "image": "ogloszenia-premier-heatfix.jpg",
+      "publishedAt": "2026-12-02T14:31:35.660Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "komentarz-do-listu-do-rzymian-sprawiedliwosc-z-wiary-pdf",
+      "title": "Komentarz do Listu do Rzymian: Sprawiedliwość z Wiary i Tryumf Bożej Łaski (PDF) – CCN News",
+      "url": "https://polskieradio.cc/biblioteka/komentarz-do-listu-do-rzymian-sprawiedliwosc-z-wiary-pdf",
+      "type": "book",
+      "topicId": null,
+      "image": "topic-komentarz-do-listu-do-rzymian-sprawiedliwosc-z-w-9a9e715f.jpg",
+      "publishedAt": "2026-12-02T14:01:11.224Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "czy-mozna-powiedziec-nie-rodzinnym-oczekiwaniom-bez-grzechu",
+      "title": "Czy można powiedzieć „nie” rodzinnym oczekiwaniom bez grzechu?",
+      "url": "https://polskieradio.cc/news/czy-mozna-powiedziec-nie-rodzinnym-oczekiwaniom-bez-grzechu",
+      "type": "news",
+      "topicId": null,
+      "image": "art-czy-mozna-powiedziec-nie-rodzinnym-oczekiwaniom-bez-grzechu.jpg",
+      "publishedAt": "2026-12-02T13:31:24.724Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "vod",
+      "title": "Kino Chrześcijańskie VOD — Dobre Kino 24/7 i bezpłatne filmy z polskim lektorem",
+      "url": "https://polskieradio.cc/vod",
+      "type": "vod",
+      "topicId": null,
+      "image": "vod-christian-culture-02-rodzina-24-7.jpg",
+      "publishedAt": "2026-12-02T13:01:25.913Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "24-sluzba-chrystusa-w-niebianskiej-swiatyni.html",
+      "title": "Kurs 28 Kroków — Lekcja 24: Służba Chrystusa w Niebiańskiej Świątyni — Arykapłan i Orędownik",
+      "url": "https://polskieradio.cc/kursy/24-sluzba-chrystusa-w-niebianskiej-swiatyni.html",
+      "type": "course",
+      "topicId": null,
+      "image": "24.png",
+      "publishedAt": "2026-12-02T12:31:11.459Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "ambientsleep",
+      "title": "Ambient Sleep — Mikser Dźwięków Snu & Fale Mózgowe (3Hz / 8Hz)",
+      "url": "https://polskieradio.cc/ambientsleep",
+      "type": "music",
+      "topicId": null,
+      "image": "ambient_hero.jpg",
+      "publishedAt": "2026-12-02T12:01:12.496Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "studium",
+      "title": "Głębokie studium — Warsztat odkrywania Biblii UBG (Scrolluj Biblię)",
+      "url": "https://polskieradio.cc/sba/studium/",
+      "type": "module",
+      "topicId": null,
+      "image": "topic-studium-e75c6ddd.jpg",
+      "publishedAt": "2026-12-02T11:31:11.925Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "psycholog-dzieciecy",
+      "title": "CC Pomoc: Psycholog dziecięcy – wsparcie rodziny",
+      "url": "https://polskieradio.cc/psycholog-dzieciecy",
+      "type": "help",
+      "topicId": "psycholog-dzieciecy",
+      "image": "topic-psycholog-dzieciecy-e151496d.jpg",
+      "publishedAt": "2026-12-02T11:01:15.079Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "werset-dnia?day=363",
+      "title": "Werset Dnia: „Rano usłysz mój głos, o Panie; rano zwracam się do Ciebie” (Psalm 5:3, UBG)",
+      "url": "https://polskieradio.cc/werset-dnia?day=363",
+      "type": "verse",
+      "topicId": null,
+      "image": "werset-day-363-psalm-5-3.jpg",
+      "publishedAt": "2026-12-02T10:31:26.205Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "lumina-tablica",
+      "title": "LUMINA — Wolna od Algorytmów Przestrzeń Społeczności Chrześcijańskiej",
+      "url": "https://polskieradio.cc/lumina-tablica",
+      "type": "profile",
+      "topicId": null,
+      "image": "card-lumina.jpg",
+      "publishedAt": "2026-12-02T10:01:20.466Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "gdzie-jestes-anatomia-upadku-i-pierwsza-ewangelia-edenu",
+      "title": "Gdzie jesteś? Anatomia upadku i pierwsza Ewangelia Edenu – CCN News",
+      "url": "https://polskieradio.cc/biblioteka/gdzie-jestes-anatomia-upadku-i-pierwsza-ewangelia-edenu",
+      "type": "book",
+      "topicId": null,
+      "image": "kc_day_03_fall.jpg",
+      "publishedAt": "2026-12-02T09:31:23.331Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "dlaczego-zal-i-wdziecznosc-moga-wspolistniec-przy-swiatecznym-stole",
+      "title": "Dlaczego żal i wdzięczność mogą współistnieć przy świątecznym stole?",
+      "url": "https://polskieradio.cc/news/dlaczego-zal-i-wdziecznosc-moga-wspolistniec-przy-swiatecznym-stole",
+      "type": "news",
+      "topicId": null,
+      "image": "art-dlaczego-zal-i-wdziecznosc-moga-wspolistniec-przy-swiatecznym-stole.jpg",
+      "publishedAt": "2026-12-02T09:01:35.102Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "23-malzenstwo-i-rodzina.html",
+      "title": "Kurs 28 Kroków — Lekcja 23: Małżeństwo i Rodzina — Boży Wzór Przymierza i Wychowania",
+      "url": "https://polskieradio.cc/kursy/23-malzenstwo-i-rodzina.html",
+      "type": "course",
+      "topicId": null,
+      "image": "23.png",
+      "publishedAt": "2026-12-02T08:31:24.407Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "stacje",
+      "title": "Christian Culture Radio — 7 Stacji Radiowych (/stacje)",
+      "url": "https://polskieradio.cc/stacje/",
+      "type": "music",
+      "topicId": null,
+      "image": "topic-stacje-618f833b.jpg",
+      "publishedAt": "2026-12-02T08:01:21.068Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "sba",
+      "title": "Scrolluj Biblię — Czytaj i słuchaj jednocześnie (Biblia UBG)",
+      "url": "https://polskieradio.cc/sba",
+      "type": "module",
+      "topicId": null,
+      "image": "ogloszenia-biblia-gdanska.jpg",
+      "publishedAt": "2026-12-02T07:31:13.249Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "kryzys-malzenski",
+      "title": "CC Pomoc: Kryzys małżeński – czy można odbudować więź?",
+      "url": "https://polskieradio.cc/kryzys-malzenski",
+      "type": "help",
+      "topicId": "kryzys-malzenski",
+      "image": "topic-kryzys-malzenski-ece3e9a5.jpg",
+      "publishedAt": "2026-12-02T07:01:20.527Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "werset-dnia?day=362",
+      "title": "Werset Dnia: „Pan jest moją tarczą i podnosi moją głowę” (Psalm 3:3, UBG)",
+      "url": "https://polskieradio.cc/werset-dnia?day=362",
+      "type": "verse",
+      "topicId": null,
+      "image": "werset-day-362-psalm-3-3.jpg",
+      "publishedAt": "2026-12-02T06:31:18.235Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "dziesiec-przykazan-bozych-biblia-jakub-wujek-bjw-dekalog",
+      "title": "Dziesięć przykazań Bożych wg Biblii w tł. ks. Jakuba Wujka (BJW) – CCN News",
+      "url": "https://polskieradio.cc/biblioteka/dziesiec-przykazan-bozych-biblia-jakub-wujek-bjw-dekalog",
+      "type": "book",
+      "topicId": null,
+      "image": "art-dekalog-dziesiec-przykazan-wujek.jpg",
+      "publishedAt": "2026-12-02T06:01:16.520Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
+      "slug": "mess",
+      "title": "LumiMess — Chrześcijański Komunikator",
+      "url": "https://polskieradio.cc/mess",
+      "type": "profile",
+      "topicId": null,
+      "image": "lumi-mess-bg.webp",
+      "publishedAt": "2026-12-02T05:31:47.813Z",
+      "method": "ccn_auto_broadcaster"
+    },
+    {
       "slug": "vod",
       "title": "Kino Chrześcijańskie VOD — Dobre Kino 24/7 i bezpłatne filmy z polskim lektorem",
       "url": "https://polskieradio.cc/vod",
