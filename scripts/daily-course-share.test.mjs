@@ -76,7 +76,7 @@ test('każda istniejąca lekcja, alias i katalog ładuje jeden wspólny panel i 
       else if (path.endsWith('.html')) {
         const content = readFileSync(path, 'utf8');
         assert.equal((content.match(/cc-daily-course-share\.js/g) || []).length, 1, path);
-        assert.ok(content.includes('cc-daily-course-share.js?v=20261114_share2'),path+' musi ładować aktualną subskrypcję');
+        assert.ok(content.includes('cc-daily-course-share.js?v=20261203_svg1'),path+' musi ładować aktualną subskrypcję');
         assert.ok(content.includes('id="backToTopBtn"'), path + ' musi zawierać id="backToTopBtn"');
         if (path.includes('dzien-')) {
           assert.ok(content.includes('id="kcJumpShareBtn"'), path + ' musi zawierać id="kcJumpShareBtn"');
@@ -203,5 +203,36 @@ test('widok katalogu kursu ma dedykowany nagłówek zaproszenia', () => {
   const w = mount('/akademia#kurscodzienny');
   const panel = w.document.getElementById('ccDailyShare');
   assert.equal(panel.querySelector('h2').textContent, 'Zaproś do codziennego kursu');
+  w.close();
+});
+
+test('panel udostępniania (#ccDailyShare), kanał WhatsApp i WspieramTO używają samowystarczalnych ikon SVG bez CDN FontAwesome', () => {
+  const w = mount('/akademia/kurscodzienny/dzien-64', nav => Object.defineProperty(nav, 'share', {value: async () => {}, configurable: true}));
+  const panel = w.document.getElementById('ccDailyShare');
+  const controls = [...panel.querySelectorAll('.cc-daily-share-actions a, .cc-daily-share-actions button')];
+  assert.equal(controls.length, 8);
+
+  const luminaImg = controls[0].firstElementChild;
+  assert.equal(luminaImg.tagName.toLowerCase(), 'img');
+
+  for (let i = 1; i < controls.length; i++) {
+    const svg = controls[i].firstElementChild;
+    assert.ok(svg, `przycisk #${i} (${controls[i].getAttribute('aria-label')}) musi mieć dziecko SVG`);
+    assert.equal(svg.tagName.toLowerCase(), 'svg', `przycisk #${i} musi renderować natywny <svg>, nie webfont CDN`);
+    assert.equal(svg.getAttribute('viewBox'), '0 0 24 24');
+    assert.ok(svg.querySelector('path, circle, line, polyline, rect'), `SVG #${i} musi posiadać geometrię`);
+    assert.equal(controls[i].querySelector('[class*="fa-"]'), null, 'zakaz zależności od klas FontAwesome CDN w #ccDailyShare');
+  }
+
+  for (const boxId of ['ccWaChannel', 'ccWspieramToCourseBox']) {
+    const box = w.document.getElementById(boxId);
+    assert.ok(box, `${boxId} musi istnieć`);
+    assert.ok(box.querySelector('svg'), `${boxId} musi posiadać samowystarczalną ikonę <svg>`);
+    assert.equal(box.querySelector('[class*="fa-"]'), null, `${boxId} nie może polegać na CDN FontAwesome`);
+  }
+
+  const btt = w.document.getElementById('backToTopBtn');
+  assert.ok(btt.querySelector('i svg'), '#backToTopBtn musi posiadać ikonę <svg> wewnątrz <i>');
+  assert.equal(btt.querySelector('[class*="fa-"]'), null);
   w.close();
 });
