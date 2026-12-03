@@ -63,8 +63,7 @@ function currentRecording() {
 }
 function prepareTrack(item,number,resumeAt) {
   const recording = recordings[recordKey(item,number)];
-  if (!recording) return;
-  const source = new URL(recording.src,location.href);
+  const source = new URL(recording?.src || demoAudio.src,location.href);
   if (audio.src !== source.href) audio.src = source.href;
   if (!motionDisabled()) {
     for (const element of [hero.querySelector('.screen-book img'),byId('dock-art')]) {
@@ -72,10 +71,10 @@ function prepareTrack(item,number,resumeAt) {
     }
   }
   audio.currentTime = Number.isFinite(audio.duration) && resumeAt >= audio.duration-.1 ? 0 : resumeAt;
-  const label = 'English Scripture';
+  const label = recording ? 'English Scripture' : 'Support this chapter';
   byId('dock-source').textContent = label;
   byId('screen-source').textContent = label;
-  replaceWaveBars(recording.wave || null);
+  replaceWaveBars(recording?.wave || demoAudio.wave);
 }
 function currentEntry() {
   return active ? {book:active.item.name, chapter:active.number,time:audio.currentTime} : null;
