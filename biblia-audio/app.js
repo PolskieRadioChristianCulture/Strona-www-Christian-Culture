@@ -42,16 +42,36 @@ function formatTime(sec) {
   return `${m}:${s < 10 ? '0' : ''}${s}`;
 }
 
+const BOOK_NAMES = {
+  genesis: 'Księga Rodzaju',
+  exodus: 'Księga Wyjścia',
+};
+const BOOK_CODES = {
+  genesis: 'GEN',
+  exodus: 'EXO',
+};
+
+function getBookName(bookKey) {
+  return BOOK_NAMES[bookKey] || 'Księga Rodzaju';
+}
+
 async function init() {
   try {
     const res = await fetch('/biblia-audio/data/catalog.json');
     if (!res.ok) throw new Error('HTTP ' + res.status);
     catalog = await res.json();
+
+    const bookSelect = $('#book');
+    const paramId = new URLSearchParams(window.location.search).get('chapter');
+    const matchedParam = paramId ? catalog.find((x) => x.id === paramId) : null;
+    if (bookSelect && matchedParam?.book) {
+      bookSelect.value = matchedParam.book;
+    }
+
     renderChapters();
 
-    const paramId = new URLSearchParams(window.location.search).get('chapter');
-    if (paramId) {
-      chooseChapter(paramId);
+    if (matchedParam) {
+      chooseChapter(matchedParam.id);
     } else {
       chooseChapter('genesis-1');
     }
@@ -65,13 +85,15 @@ async function init() {
 function renderChapters() {
   const searchInput = $('#search');
   const query = searchInput ? searchInput.value.toLocaleLowerCase('pl').trim() : '';
+  const bookSelect = $('#book');
+  const activeBook = bookSelect ? bookSelect.value : 'genesis';
   const container = $('#chapters');
   if (!container) return;
   container.replaceChildren();
 
   const filtered = catalog.filter((item) => {
     const hay = `${item.chapter} ${item.description}`.toLocaleLowerCase('pl');
-    return item.book === 'genesis' && hay.includes(query);
+    return item.book === activeBook && hay.includes(query);
   });
 
   filtered.forEach((item) => {
@@ -100,12 +122,16 @@ function chooseChapter(id) {
   if (!item) return;
 
   selected = item;
+  const bookSelect = $('#book');
+  if (bookSelect && item.book && bookSelect.value !== item.book) {
+    bookSelect.value = item.book;
+  }
   if (chapterAudio) {
-    chapterAudio.dataset.bookCode = (item.book === 'genesis' || !item.book) ? 'GEN' : String(item.book).toUpperCase().slice(0, 6);
+    chapterAudio.dataset.bookCode = BOOK_CODES[item.book] || (item.book ? String(item.book).toUpperCase().slice(0, 6) : 'GEN');
     chapterAudio.dataset.chapterNumber = String(item.chapter || 1);
     chapterAudio.dataset.translation = 'UBG';
   }
-  $('#chapterTitle').textContent = `Księga Rodzaju — Rozdział ${item.chapter}`;
+  $('#chapterTitle').textContent = `${getBookName(item.book)} — Rozdział ${item.chapter}`;
   $('#chapterDescription').textContent = item.description;
 
   // Stop active radio
@@ -359,10 +385,20 @@ document.addEventListener('keydown', (e) => {
   }
 });
 
-// Search input
+// Search input & book selector
 const searchInput = $('#search');
 if (searchInput) {
   searchInput.addEventListener('input', renderChapters);
+}
+const bookSelectEl = $('#book');
+if (bookSelectEl) {
+  bookSelectEl.addEventListener('change', () => {
+    renderChapters();
+    const firstInBook = catalog.find((x) => x.book === bookSelectEl.value);
+    if (firstInBook) {
+      chooseChapter(firstInBook.id);
+    }
+  });
 }
 
 // MojaBiblia Link
@@ -419,7 +455,7 @@ const shareChapterBtn = $('#shareChapter');
 if (shareChapterBtn) {
   shareChapterBtn.onclick = () => {
     const shareTitle = selected
-      ? `Księga Rodzaju ${selected.chapter} — Biblia Audio Christian Culture`
+      ? `${getBookName(selected.book)} ${selected.chapter} — Biblia Audio Christian Culture`
       : 'Biblia Audio Christian Culture';
     shareUrl(window.location.href, shareTitle);
   };
