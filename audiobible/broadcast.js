@@ -186,6 +186,47 @@
   youtube.href = currentLink();
   status.textContent = bibleLabel;
   updateStationLine();
+
+  const tickerBar = document.querySelector('.tv-ticker-bar');
+  const tickerTrack = document.querySelector('.tv-ticker-track');
+  if (tickerBar && tickerTrack) {
+    let offset = 0;
+    let halfWidth = 0;
+    let hoverPaused = false;
+    let last = performance.now();
+
+    function measureTicker() {
+      halfWidth = tickerTrack.scrollWidth / 2;
+      if (halfWidth > 0 && offset >= halfWidth) offset %= halfWidth;
+    }
+
+    tickerBar.addEventListener('pointerenter', event => {
+      if (event.pointerType === 'mouse') hoverPaused = true;
+    });
+    tickerBar.addEventListener('pointerleave', event => {
+      if (event.pointerType === 'mouse') hoverPaused = false;
+    });
+    window.addEventListener('resize', measureTicker, { passive: true });
+    document.fonts?.ready?.then(measureTicker);
+    measureTicker();
+
+    function stepTicker(now) {
+      const dt = Math.min(0.05, Math.max(0, (now - last) / 1000));
+      last = now;
+      if (!halfWidth) measureTicker();
+      const motionPaused = document.hidden || hoverPaused ||
+        document.body.classList.contains('paused') ||
+        document.body.classList.contains('motion-stop');
+      if (!motionPaused && halfWidth > 0) {
+        const speed = window.innerWidth <= 640 ? 34 : 48;
+        offset = (offset + speed * dt) % halfWidth;
+        tickerTrack.style.transform = 'translate3d(' + (-offset.toFixed(2)) + 'px,0,0)';
+      }
+      requestAnimationFrame(stepTicker);
+    }
+    requestAnimationFrame(stepTicker);
+  }
+
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !navigator.connection?.saveData) {
     window.addEventListener('load',() => {
       if (channel === 'bible' && !videoLoaded && audio.paused) startVideo(true);
