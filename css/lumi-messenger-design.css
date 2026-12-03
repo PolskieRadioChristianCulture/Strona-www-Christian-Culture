@@ -1020,3 +1020,15 @@ html[data-lumina-theme="light"] .lumi-story-online-dot {
 html[data-lumina-theme="light"] .lumi-story-name {
   color: #334155;
 }
+
+#directMessagesModal #dmListView #dmUserSearchInput,
+html[data-lumina-theme="light"] #directMessagesModal #dmListView #dmUserSearchInput {
+  padding-left: 42px !important;
+  padding-right: 38px !important;
+  box-sizing: border-box !important;
+}
+#directMessagesModal #dmListView .fa-magnifying-glass {
+  left: 15px !important;
+  pointer-events: none !important;
+  z-index: 1;
+}

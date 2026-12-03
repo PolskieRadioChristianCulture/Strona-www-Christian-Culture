@@ -36,7 +36,7 @@
         width:56px!important; height:56px!important; border:0!important;
     }
     #directMessagesModal .dm-avatar-badge { background:#C4A35A!important; color:#0a0a0c!important; box-shadow:none!important; animation:none!important; }
-    #directMessagesModal #dmUserSearchInput { min-height:44px!important; font-size:16px!important; border-radius:22px!important; }
+    #directMessagesModal #dmUserSearchInput { min-height:44px!important; font-size:16px!important; border-radius:22px!important; padding-left:42px!important; padding-right:38px!important; box-sizing:border-box!important; }
 }
 
 /* --- Wejście nowej wiadomości: delikatne pojawienie się, nie "wyskoczenie" --- */
