@@ -374,8 +374,9 @@ function nextRecording(item,number) {
 }
 function advanceChapter() {
   if (!active) return;
-  const next = nextRecording(active.item,active.number);
-  if (next) return start(next.item,next.number);
+  if (active.number < active.item.count) return start(active.item, active.number + 1);
+  const nextBook = catalog[catalog.indexOf(active.item) + 1];
+  if (nextBook) return start(nextBook, 1);
 }
 audio.addEventListener('ended',() => {
   if (currentRecording()) {
