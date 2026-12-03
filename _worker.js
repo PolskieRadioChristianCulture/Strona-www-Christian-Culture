@@ -3140,6 +3140,34 @@ export default {
       });
     }
 
+    if (lowerPath === '/worship') {
+      if (url.pathname !== '/worship') {
+        const canonicalWorship = new URL(request.url);
+        canonicalWorship.pathname = '/worship';
+        return Response.redirect(canonicalWorship.toString(), 301);
+      }
+      if (!['GET', 'HEAD'].includes(request.method)) {
+        return new Response('Method Not Allowed', { status: 405, headers: { Allow: 'GET, HEAD' } });
+      }
+      const worshipUrl = new URL(request.url);
+      worshipUrl.pathname = '/cctv24-worship';
+      let assetResp = await env.ASSETS.fetch(new Request(worshipUrl.toString(), { method: request.method, headers: { Accept: 'text/html' } }));
+      if (assetResp.status !== 200) {
+        worshipUrl.pathname = '/cctv24-worship.html';
+        assetResp = await env.ASSETS.fetch(new Request(worshipUrl.toString(), { method: request.method, headers: { Accept: 'text/html' } }));
+      }
+      const headers = new Headers(assetResp.headers);
+      headers.set('Content-Type', 'text/html; charset=utf-8');
+      headers.set('Cache-Control', 'public, max-age=0, must-revalidate');
+      if (url.searchParams.has('q') || url.searchParams.has('query') || url.searchParams.has('in_mcr')) {
+        headers.set('X-Robots-Tag', 'noindex, follow, noarchive');
+      }
+      return new Response(request.method === 'HEAD' ? null : assetResp.body, {
+        status: assetResp.status === 200 ? 200 : assetResp.status,
+        headers
+      });
+    }
+
     if (
       url.pathname === '/BiblijneUwielbienie' ||
       url.pathname === '/BiblijneUwielbienie/' ||
