@@ -2,8 +2,9 @@
 .hero-audio-section,.broadcast-hero{grid-column:1/-1;width:100%}
 .hero-audio-section{padding-block:clamp(18px,3.2vw,42px) clamp(14px,2.2vw,26px)}
 .broadcast-hero{padding-block:clamp(8px,1.6vw,18px) 0;background:transparent}
-.broadcast-layout{display:grid;grid-template-columns:minmax(0,.74fr) minmax(0,1.26fr);gap:clamp(18px,4vw,64px);align-items:center}
-.hero-audio-section .hero-copy{padding:0;align-self:center}
+.broadcast-layout{display:grid;grid-template-columns:minmax(0,.74fr) minmax(0,1.26fr);gap:clamp(18px,4vw,64px);align-items:start}
+.hero-audio-section .hero-copy{padding:0;align-self:start}
+.hero-audio-section .hero-copy .eyebrow,.broadcast-intro .eyebrow{margin-top:0;line-height:1.1}
 .hero-audio-section .hero-copy h1{font-size:clamp(54px,6.6vw,120px);line-height:.94;margin-block:10px 14px}
 .hero-audio-section .hero-copy p:not(.eyebrow){max-width:38ch;color:var(--mute);font-size:clamp(16px,1.5vw,21px);margin:14px 0 20px}
 .broadcast-intro h2{font-size:clamp(36px,4.4vw,72px);line-height:.98;margin-block:10px 14px}
@@ -12,7 +13,7 @@
 .broadcast-links{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:14px}
 .broadcast-links>a{min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:4px}
 .broadcast-links>a.btn{display:inline-flex;text-decoration:none}
-.hero-audio-section .studio-player,.broadcast-hero .tv-shell{justify-self:end;width:100%;max-width:720px;margin:0;padding:clamp(14px,1.8vw,22px);border:1px solid #e2cc9a50;border-radius:20px;box-shadow:0 12px 60px #0305097a}
+.hero-audio-section .studio-player,.broadcast-hero .tv-shell{align-self:start;justify-self:end;width:100%;max-width:720px;margin:0;padding:clamp(14px,1.8vw,22px);border:1px solid #e2cc9a50;border-radius:20px;box-shadow:0 12px 60px #0305097a}
 .broadcast-hero .tv-shell{background:#12131bf0}
 .hero-audio-section .studio-controls{justify-content:center;gap:clamp(12px,2vw,24px);margin-top:12px}
 .hero-audio-section .experience-tools{justify-content:center;margin-top:14px}
