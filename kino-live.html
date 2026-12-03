@@ -320,10 +320,58 @@
             padding: 35px;
             max-width: 500px;
             text-align: center;
+        }
         /* HIDE LOCAL TICKER WHEN EMBEDDED IN MASTER CONTROL ROOM (MASTER-LIVE) */
         body.inside-iframe .bottom-ticker-bar,
         html.inside-iframe .bottom-ticker-bar {
             display: none !important;
+        }
+    
+        /* CC-MOBILE-16X9-VIEWPORT-FIX */
+        html, body {
+            position: fixed !important;
+            inset: 0 !important;
+            width: 100% !important;
+            height: 100% !important;
+            height: 100dvh !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            overflow: hidden !important;
+        }
+        @media (max-width: 768px) {
+            .top-header-bar {
+                padding: 0 12px !important;
+                height: 60px !important;
+                gap: 8px !important;
+            }
+            .channel-name {
+                font-size: 0.85rem !important;
+                letter-spacing: 0.5px !important;
+            }
+            .header-center-clock,
+            .header-right-clock,
+            .clock-box {
+                display: none !important;
+            }
+            .film-badge-box {
+                top: 72px !important;
+                left: 12px !important;
+                right: 12px !important;
+                max-width: none !important;
+                padding: 12px 16px !important;
+            }
+            .header-right-badge {
+                padding: 5px 10px !important;
+                font-size: 0.7rem !important;
+                gap: 6px !important;
+            }
+            .bottom-ticker-bar {
+                height: 48px !important;
+            }
+            #startOverlay > div {
+                max-width: calc(100vw - 28px) !important;
+                padding: 20px !important;
+            }
         }
     </style>
     <script>

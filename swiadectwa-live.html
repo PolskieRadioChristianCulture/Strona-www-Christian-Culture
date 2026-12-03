@@ -375,6 +375,25 @@
         html.inside-iframe .bottom-ticker-bar {
             display: none !important;
         }
+    
+        /* CC-MOBILE-16X9-VIEWPORT-FIX */
+        html, body {
+            position: fixed !important;
+            inset: 0 !important;
+            width: 100% !important;
+            height: 100% !important;
+            height: 100dvh !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            overflow: hidden !important;
+            background-color: #000;
+        }
+        #app-container {
+            position: fixed !important;
+            top: 0;
+            left: 0;
+            transform-origin: top left !important;
+        }
     </style>
     <script>
         if (window.location.search.includes('safe_monetization=1')) {
@@ -491,30 +510,44 @@
         function resizeViewport() {
             const container = document.getElementById("app-container");
             if (!container) return;
-            const targetW = 1920;
-            const targetH = 1080;
-            
-            const w = window.innerWidth || document.documentElement.clientWidth || 0;
-            const h = window.innerHeight || document.documentElement.clientHeight || 0;
-            
-            if (w <= 0 || h <= 0) {
+            const docW = document.documentElement ? document.documentElement.clientWidth : 0;
+            const docH = document.documentElement ? document.documentElement.clientHeight : 0;
+            const vvp = window.visualViewport;
+            const useVvp = Boolean(vvp && (!vvp.scale || vvp.scale <= 1.02) && vvp.width > 0 && vvp.height > 0);
+            const w = useVvp ? Math.min(docW || vvp.width, vvp.width) : (docW || window.innerWidth || 0);
+            const h = useVvp ? Math.min(docH || vvp.height, vvp.height) : (docH || window.innerHeight || 0);
+            if (!w || !h) {
+                container.style.transformOrigin = "top left";
                 container.style.transform = "scale(0.29)";
                 container.style.left = "0px";
                 container.style.top = "0px";
                 return;
             }
-            
-            const scaleX = w / targetW;
-            const scaleY = h / targetH;
-            const scale = Math.min(scaleX, scaleY);
-            
+            const scale = Math.min(w / 1920, h / 1080);
+            const leftOffset = Math.max(0, (w - 1920 * scale) / 2);
+            const topOffset = Math.max(0, (h - 1080 * scale) / 2);
+            container.style.transformOrigin = "top left";
             container.style.transform = "scale(" + scale + ")";
-            
-            const leftOffset = (w - (targetW * scale)) / 2;
-            const topOffset = (h - (targetH * scale)) / 2;
             container.style.left = leftOffset + "px";
             container.style.top = topOffset + "px";
         }
+        if (!window.__ccViewportFixBound) {
+            window.__ccViewportFixBound = true;
+            window.addEventListener("resize", resizeViewport);
+            window.addEventListener("load", resizeViewport);
+            if (window.visualViewport) {
+                window.visualViewport.addEventListener("resize", resizeViewport);
+            }
+            window.addEventListener("orientationchange", function () {
+                setTimeout(resizeViewport, 120);
+                setTimeout(resizeViewport, 450);
+            });
+            document.addEventListener("DOMContentLoaded", resizeViewport);
+            setTimeout(resizeViewport, 100);
+            setTimeout(resizeViewport, 500);
+            setTimeout(resizeViewport, 1500);
+        }
+        resizeViewport();
         window.addEventListener("resize", resizeViewport);
         window.addEventListener("load", resizeViewport);
         resizeViewport();
