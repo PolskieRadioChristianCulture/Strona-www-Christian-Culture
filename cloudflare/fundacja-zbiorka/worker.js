@@ -97,6 +97,7 @@ export default {
       return jsonResponse({ ok: false, error: 'NOT_FOUND' }, 404);
     }
 
+    const isFresh = url.searchParams.get('fresh') === '1';
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 8000);
     try {
@@ -105,7 +106,7 @@ export default {
           'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
           'Accept-Language': 'pl-PL,pl;q=0.9'
         },
-        cf: { cacheTtl: 300, cacheEverything: true },
+        cf: isFresh ? { cacheTtl: 0 } : { cacheTtl: 15, cacheEverything: true },
         signal: controller.signal
       });
       if (!upstream.ok) {
@@ -124,7 +125,7 @@ export default {
         },
         200,
         {
-          'Cache-Control': 'public, max-age=300, s-maxage=300, stale-while-revalidate=600'
+          'Cache-Control': isFresh ? 'no-store' : 'public, max-age=15, s-maxage=15, stale-while-revalidate=30'
         }
       );
     } catch (err) {

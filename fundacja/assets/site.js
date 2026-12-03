@@ -9,10 +9,12 @@
 
   /* ---------- menu ---------- */
   const menu = $('.menu'), nav = $('#navlinks');
-  const closeMenu = () => { nav.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); };
-  menu.addEventListener('click', () => { const o = nav.classList.toggle('open'); menu.setAttribute('aria-expanded', String(o)); });
-  nav.addEventListener('click', e => { if (e.target.closest('a')) closeMenu(); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { closeMenu(); menu.focus(); } });
+  const closeMenu = () => { if (nav) nav.classList.remove('open'); if (menu) menu.setAttribute('aria-expanded', 'false'); };
+  if (menu && nav) {
+    menu.addEventListener('click', () => { const o = nav.classList.toggle('open'); menu.setAttribute('aria-expanded', String(o)); });
+    nav.addEventListener('click', e => { if (e.target.closest('a')) closeMenu(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { closeMenu(); menu.focus(); } });
+  }
 
   /* ---------- GA4: zdarzenia fundacji (standard: JOMA STANDARD_ANALITYKA_GA4_CC.md) ---------- */
   const ga = (name, params) => { try { if (window.ccTrack) window.ccTrack(name, params || {}); } catch (e) {} };
@@ -34,13 +36,14 @@
   ['misja', 'wsparcie', 'projekty', 'finanse', 'statut', 'kontakt'].forEach(id => { const s = document.getElementById(id); if (s) secIO.observe(s); });
 
   /* ---------- udostępnianie ---------- */
-  $('#share').addEventListener('click', async () => {
+  const shareBtn = $('#share');
+  if (shareBtn) shareBtn.addEventListener('click', async () => {
     const status = $('#share-status'), url = 'https://polskieradio.cc/fundacja/';
     try {
       if (navigator.share) await navigator.share({ title: 'Fundacja Christian Culture', url });
-      else if (navigator.clipboard) { await navigator.clipboard.writeText(url); status.textContent = 'Adres skopiowany.'; ga('share', { method: 'copy_link', content_url: url }); }
-      else status.textContent = 'Adres do udostępnienia: ' + url;
-    } catch (e) { if (e.name !== 'AbortError') status.textContent = 'Adres do udostępnienia: ' + url; }
+      else if (navigator.clipboard) { await navigator.clipboard.writeText(url); if (status) status.textContent = 'Adres skopiowany.'; ga('share', { method: 'copy_link', content_url: url }); }
+      else if (status) status.textContent = 'Adres do udostępnienia: ' + url;
+    } catch (e) { if (e.name !== 'AbortError' && status) status.textContent = 'Adres do udostępnienia: ' + url; }
   });
 
   /* ---------- motyw jasny / ciemny ---------- */
@@ -109,7 +112,7 @@
   $$('[data-reveal]').forEach(el => io.observe(el));
 
   /* ---------- aktywna pozycja menu ---------- */
-  const links = new Map($('#navlinks a[href^="#"]').map(a => [a.getAttribute('href').slice(1), a]));
+  const links = new Map($$('#navlinks a[href^="#"]').map(a => [a.getAttribute('href').slice(1), a]));
   const navIO = new IntersectionObserver(entries => {
     entries.forEach(en => {
       const a = links.get(en.target.id); if (!a) return;
@@ -125,15 +128,15 @@
   function onScroll() {
     ticking = false;
     const y = scrollY, max = document.documentElement.scrollHeight - innerHeight;
-    bar.style.setProperty('--p', max > 0 ? (y / max).toFixed(4) : 0);
-    header.classList.toggle('scrolled', y > 30);
+    if (bar) bar.style.setProperty('--p', max > 0 ? (y / max).toFixed(4) : 0);
+    if (header) header.classList.toggle('scrolled', y > 30);
     if (reduce) return;
     for (const el of para) {
       const r = el.getBoundingClientRect();
       if (r.bottom < 0 || r.top > innerHeight) continue;
       const k = (r.top + r.height / 2 - innerHeight / 2) / innerHeight;
       const target = el.classList.contains('join-bg') ? el : el.querySelector('img');
-      target.style.setProperty('--py', (k * -50).toFixed(1) + 'px');
+      if (target) target.style.setProperty('--py', (k * -50).toFixed(1) + 'px');
     }
   }
   addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
@@ -142,12 +145,14 @@
   /* ---------- efekty wskaźnika (tylko mysz) ---------- */
   if (fine && !reduce) {
     const spot = $('.spot');
-    addEventListener('pointermove', e => {
-      root.classList.add('has-pointer');
-      spot.style.setProperty('--x', e.clientX + 'px');
-      spot.style.setProperty('--y', e.clientY + 'px');
-    }, { passive: true });
-    document.addEventListener('pointerleave', () => root.classList.remove('has-pointer'));
+    if (spot) {
+      addEventListener('pointermove', e => {
+        root.classList.add('has-pointer');
+        spot.style.setProperty('--x', e.clientX + 'px');
+        spot.style.setProperty('--y', e.clientY + 'px');
+      }, { passive: true });
+      document.addEventListener('pointerleave', () => root.classList.remove('has-pointer'));
+    }
 
     $$('.tilt').forEach(el => {
       const max = el.classList.contains('card') ? 12 : 7;
@@ -201,6 +206,11 @@
   /* ---------- licznik LIVE zbiórki Patronite + kopiowanie wpisu ---------- */
   const WORKER_URL = 'https://cc-fundacja-zbiorka.nazirczarkes.workers.dev/api/zbiorka';
   const FALLBACK_URL = '/fundacja/data/zbiorka.json';
+  const LIVE_CACHE_KEY = 'cc_fundacja_live_cache_v1';
+  const LIVE_REFRESH_INTERVAL_MS = 30000;
+  const LIVE_EVENT_MIN_GAP_MS = 10000;
+  let lastLiveFetchAt = 0;
+  let hasAppliedLive = false;
 
   function applyFundraiseData(data, isLive) {
     if (!data || typeof data.raisedPln !== 'number' || typeof data.goalPln !== 'number') return;
@@ -240,8 +250,8 @@
       const ts = data.fetchedAt || data.verifiedAt;
       if (isLive && ts) {
         const d = new Date(ts);
-        const hm = Number.isNaN(d.getTime()) ? '' : d.toLocaleTimeString('pl-PL', { hour: '2-digit', minute: '2-digit' });
-        metaEl.textContent = 'Stan LIVE z Patronite (odświeżono' + (hm ? ' o ' + hm : '') + '). Wszystkie wpłaty są jawne na stronie zbiórki.';
+        const hms = Number.isNaN(d.getTime()) ? '' : d.toLocaleTimeString('pl-PL', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+        metaEl.textContent = 'Stan LIVE z Patronite (' + (hms ? 'odświeżono o ' + hms + ', ' : '') + 'auto-odświeżanie co 30 s). Wszystkie wpłaty są jawne na stronie zbiórki.';
       } else {
         metaEl.textContent = 'Ostatni zweryfikowany stan z Patronite. Aktualne wpłaty zobaczysz też bezpośrednio na stronie zbiórki.';
       }
@@ -249,26 +259,60 @@
   }
 
   async function loadLiveFundraise() {
-    if (!$('#fund-raised')) return;
+    if (!$('#fund-raised')) return false;
+    lastLiveFetchAt = Date.now();
     try {
-      const res = await fetch(WORKER_URL, { cache: 'default' });
+      const res = await fetch(WORKER_URL, { cache: 'no-store' });
       if (res.ok) {
         const data = await res.json();
         if (data && data.ok) {
+          hasAppliedLive = true;
           applyFundraiseData(data, true);
-          return;
+          try {
+            if (typeof sessionStorage !== 'undefined' && sessionStorage) {
+              sessionStorage.setItem(LIVE_CACHE_KEY, JSON.stringify({ ts: Date.now(), data }));
+            }
+          } catch (e) {}
+          try {
+            if (typeof CustomEvent === 'function' && typeof window !== 'undefined' && typeof window.dispatchEvent === 'function') {
+              window.dispatchEvent(new CustomEvent('cc-fundacja-live-data', { detail: data }));
+            }
+          } catch (e) {}
+          return true;
         }
       }
     } catch (e) {}
-    try {
-      const res = await fetch(FALLBACK_URL, { cache: 'no-cache' });
-      if (res.ok) {
-        const data = await res.json();
-        applyFundraiseData(data, false);
-      }
-    } catch (e) {}
+    if (!hasAppliedLive) {
+      try {
+        const res = await fetch(FALLBACK_URL, { cache: 'no-cache' });
+        if (res.ok) {
+          const data = await res.json();
+          applyFundraiseData(data, false);
+        }
+      } catch (e) {}
+    }
+    return false;
   }
-  loadLiveFundraise();
+
+  function refreshLiveFundraise(force) {
+    if (!force && (Date.now() - lastLiveFetchAt) < LIVE_EVENT_MIN_GAP_MS) return;
+    loadLiveFundraise();
+  }
+
+  refreshLiveFundraise(true);
+  if (typeof setInterval === 'function') {
+    setInterval(() => {
+      if (typeof document === 'undefined' || !document.hidden) refreshLiveFundraise(true);
+    }, LIVE_REFRESH_INTERVAL_MS);
+  }
+  if (typeof document !== 'undefined' && typeof document.addEventListener === 'function') {
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) refreshLiveFundraise(false);
+    });
+  }
+  if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') {
+    window.addEventListener('focus', () => refreshLiveFundraise(false));
+  }
 
   const giftDownloadBtn = $('#fundacja-gift-download');
   if (giftDownloadBtn) {
@@ -281,7 +325,7 @@
   if (copyPostBtn) {
     copyPostBtn.addEventListener('click', async () => {
       const status = $('#copy-fundacja-status');
-      const raisedText = ($('#fund-raised') || {}).textContent || '90 zł';
+      const raisedText = ($('#fund-raised') || {}).textContent || '240 zł';
       const postText = [
         'Pomóżmy razem założyć Fundację Christian Culture.',
         '',

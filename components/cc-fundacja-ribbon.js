@@ -13,7 +13,7 @@
   var WORKER_URL = 'https://cc-fundacja-zbiorka.nazirczarkes.workers.dev/api/zbiorka';
   var CACHE_KEY = 'cc_fundacja_live_cache_v1';
   var CLOSE_KEY = 'cc_fundacja_ribbon_closed_v1';
-  var CACHE_TTL_MS = 5 * 60 * 1000;
+  var CACHE_TTL_MS = 30 * 1000;
   var forceShow = /[?&]show_fundacja_ribbon=1/.test(location.search);
 
   function getWarsawDate() {
@@ -41,7 +41,7 @@
 
   function formatPln(val) {
     var n = Math.round(Number(val));
-    if (!Number.isFinite(n)) return '90 zł';
+    if (!Number.isFinite(n)) return '240 zł';
     return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0') + ' zł';
   }
 
@@ -107,8 +107,8 @@
     bar.innerHTML = [
       '<div class="cc-fr-inner">',
       '  <div class="cc-fr-copy">',
-      '    <span class="cc-fr-desk">❤️ Pomóż założyć Fundację Christian Culture (<span data-cc-fr-amount>90 zł</span> / <span data-cc-fr-goal>2 550 zł</span>) • 🎁 Album muzyczny w prezencie</span>',
-      '    <span class="cc-fr-mob">❤️ Fundacja CC <span class="cc-fr-mob-amounts">(<span data-cc-fr-amount>90 zł</span> / <span data-cc-fr-goal>2 550 zł</span>)</span><span class="cc-fr-mob-gift">🎁 Album w prezencie</span></span>',
+      '    <span class="cc-fr-desk">❤️ Pomóż założyć Fundację Christian Culture (<span data-cc-fr-amount>240 zł</span> / <span data-cc-fr-goal>2 550 zł</span>) • 🎁 Album muzyczny w prezencie</span>',
+      '    <span class="cc-fr-mob">❤️ Fundacja CC <span class="cc-fr-mob-amounts">(<span data-cc-fr-amount>240 zł</span> / <span data-cc-fr-goal>2 550 zł</span>)</span><span class="cc-fr-mob-gift">🎁 Album w prezencie</span></span>',
       '  </div>',
       '  <a class="cc-fr-btn" href="' + supportUrl + '">WspieramTO</a>',
       '  <button type="button" class="cc-fr-close" aria-label="Zamknij pasek zbiórki" title="Zamknij">&times;</button>',
@@ -207,27 +207,49 @@
       for (var j = 0; j < gNodes.length; j++) gNodes[j].textContent = goalStr;
     }
 
-    try {
-      var rawCache = sessionStorage.getItem(CACHE_KEY);
-      if (rawCache) {
-        var parsedCache = JSON.parse(rawCache);
-        if (parsedCache && parsedCache.ts && (Date.now() - parsedCache.ts) < CACHE_TTL_MS && parsedCache.data) {
-          applyAmount(parsedCache.data);
-          return;
-        }
-      }
-    } catch (e) {}
-
-    fetch(WORKER_URL, { cache: 'default' })
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (data) {
-        if (!data || !data.ok) return;
-        applyAmount(data);
+    function fetchLiveAmount(ignoreCache) {
+      if (!ignoreCache) {
         try {
-          sessionStorage.setItem(CACHE_KEY, JSON.stringify({ ts: Date.now(), data: data }));
+          var rawCache = sessionStorage.getItem(CACHE_KEY);
+          if (rawCache) {
+            var parsedCache = JSON.parse(rawCache);
+            if (parsedCache && parsedCache.ts && (Date.now() - parsedCache.ts) < CACHE_TTL_MS && parsedCache.data) {
+              applyAmount(parsedCache.data);
+              return;
+            }
+          }
         } catch (e) {}
-      })
-      .catch(function () {});
+      }
+
+      fetch(WORKER_URL, { cache: 'no-store' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (data) {
+          if (!data || !data.ok) return;
+          applyAmount(data);
+          try {
+            sessionStorage.setItem(CACHE_KEY, JSON.stringify({ ts: Date.now(), data: data }));
+          } catch (e) {}
+        })
+        .catch(function () {});
+    }
+
+    fetchLiveAmount(false);
+
+    if (typeof setInterval === 'function') {
+      setInterval(function () {
+        if (!document.hidden) fetchLiveAmount(true);
+      }, CACHE_TTL_MS);
+    }
+    if (document && typeof document.addEventListener === 'function') {
+      document.addEventListener('visibilitychange', function () {
+        if (!document.hidden) fetchLiveAmount(false);
+      });
+    }
+    if (window && typeof window.addEventListener === 'function') {
+      window.addEventListener('cc-fundacja-live-data', function (ev) {
+        if (ev && ev.detail) applyAmount(ev.detail);
+      });
+    }
   }
 
   if (document.readyState === 'loading') {

@@ -164,6 +164,21 @@
 /components/cc-fundacja-ribbon.js*
   Cache-Control: no-cache, no-store, must-revalidate
 
+/fundacja
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/fundacja/
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/fundacja/index.html
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/fundacja/assets/site.js*
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/fundacja/data/zbiorka.json
+  Cache-Control: no-cache, no-store, must-revalidate
+
 /components/cc-support-footer.js*
   Cache-Control: public, max-age=0, must-revalidate
 
