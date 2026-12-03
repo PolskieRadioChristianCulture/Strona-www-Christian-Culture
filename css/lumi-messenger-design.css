@@ -265,7 +265,7 @@ html.lumi-mess-page #directMessagesModal:not([data-lumi-more-open="true"])
   display: none !important;
 }
 
-html.lumi-mess-page body #directMessagesModal #btnChatHeaderMore {
+html.lumi-mess-page body #directMessagesModal :is(#btnChatHeaderMore, #btnLumiPublicChat) {
   display: inline-flex !important;
   align-items: center;
   justify-content: center;
@@ -387,13 +387,13 @@ html.lumi-mess-page[data-lumina-theme="light"] body.lumi-standalone #directMessa
 html.lumi-mess-page[data-lumina-theme="light"] body.lumi-standalone #directMessagesModal .chat-header-bar h3 {
   color: #0f172a !important;
 }
-html.lumi-mess-page[data-lumina-theme="light"] body.lumi-standalone #directMessagesModal :is(#btnChatHeaderMore, #btnChatSettingsModal, .chat-close-btn) {
+html.lumi-mess-page[data-lumina-theme="light"] body.lumi-standalone #directMessagesModal :is(#btnChatHeaderMore, #btnLumiPublicChat, #btnChatSettingsModal, .chat-close-btn) {
   background: #F5F5F5 !important;
   color: #1e293b !important;
   border: 1px solid #cbd5e1 !important;
   box-shadow: none !important;
 }
-html.lumi-mess-page[data-lumina-theme="light"] body.lumi-standalone #directMessagesModal :is(#btnChatHeaderMore, #btnChatSettingsModal, .chat-close-btn):focus-visible {
+html.lumi-mess-page[data-lumina-theme="light"] body.lumi-standalone #directMessagesModal :is(#btnChatHeaderMore, #btnLumiPublicChat, #btnChatSettingsModal, .chat-close-btn):focus-visible {
   outline: 2px solid #FF7A00 !important;
   outline-offset: 2px !important;
 }
@@ -1055,4 +1055,15 @@ html[data-lumina-theme="light"] #directMessagesModal #dmListView #dmUserSearchIn
   left: 15px !important;
   pointer-events: none !important;
   z-index: 1;
+}
+
+html body #lumiLanding.lumi-dashboard #lumiOpen.lumi-public-shortcut {
+  margin-inline-start: auto;
+  min-width: 44px;
+  min-height: 44px;
+  justify-content: center;
+}
+#lumiLanding #lumiOpen.lumi-public-shortcut svg { width: 22px; height: 22px; }
+@media (max-width: 420px) {
+  #lumiLanding #lumiOpen.lumi-public-shortcut span { display: none; }
 }

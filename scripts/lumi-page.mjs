@@ -27,7 +27,7 @@ export function renderLumiPage(html) {
     .replace('LUMI Messenger &bull; Konfiguracja i Konto', 'LUMI MESS &bull; Ustawienia i konto')
     .replace(/\/js\/cc-chat-integration\.js\?v=[\w-]+/g, '/js/cc-chat-integration.js?v=20261120_prayer40dm')
     .replace(/(<form id="publicChatForm"[^>]*>[\s\S]*?<\/form>)/, '$1<a class="lumi-public-login" href="/lumina?action=login">Zaloguj się, aby napisać na czacie</a>')
-    .replace('<button id="btnChatSettingsModal"', '<button id="btnChatHeaderMore" type="button" class="chat-header-more-btn" aria-expanded="false" aria-label="Radio, rozmowy i opcje pokoju" title="Radio, rozmowy i opcje pokoju"><span aria-hidden="true">⋯</span></button><button id="btnChatSettingsModal"')
+    .replace('<button id="btnChatSettingsModal"', '<button id="btnLumiPublicChat" type="button" class="chat-header-more-btn" aria-label="Czat ogólny" title="Czat ogólny"><i class="fa-solid fa-comments" aria-hidden="true"></i></button><button id="btnChatHeaderMore" type="button" class="chat-header-more-btn" aria-expanded="false" aria-label="Radio, rozmowy i opcje pokoju" title="Radio, rozmowy i opcje pokoju"><span aria-hidden="true">⋯</span></button><button id="btnChatSettingsModal"')
     .replace('<!-- Profile Summary Card -->', `<div class="lumi-theme-setting">
       <label for="lumiChatTheme">Kolor aplikacji</label>
       <select id="lumiChatTheme"><option value="light">Biały</option><option value="dark">Ciemny</option></select>
@@ -67,10 +67,10 @@ html.lumi-booting #lumiBoot.is-done{opacity:0;pointer-events:none}
 #lumiBoot img{width:144px;height:144px}
 html.lumi-booting #lumiIntroOverlay{display:none!important}</style>
 <link rel="stylesheet" href="/css/lumi-standalone.css?v=20261112_message_menu">
-<link rel="stylesheet" href="/css/lumi-messenger-design.css?v=20261203_mess5">
+<link rel="stylesheet" href="/css/lumi-messenger-design.css?v=20261203_public_shortcut">
 <link rel="stylesheet" href="/css/cc-assistant.css?v=20261127_mobile_layout">
 ${assistantScript.replace(/cc-assistant\.js[^"]*/, 'cc-assistant.js?v=20261129_mentions2')}
-<script defer src="/js/lumi-standalone.js?v=20261130_etap3"></script>
+<script defer src="/js/lumi-standalone.js?v=20261203_public_shortcut"></script>
 <script defer src="/js/lumi-dashboard.js?v=20261130_commander_only"></script>
 <script defer src="/js/lumi-public-hub.js?v=20261203_4"></script>
 <script defer src="/components/lumi-app-promo.js?v=20261130_2"></script>

@@ -102,7 +102,7 @@ test('reference dashboard is rendered by the canonical /mess generator, preservi
   const output = renderLumiPage(await readFile('lumina.html', 'utf8'));
   assert.match(output, /lumi-messenger-design\.css\?v=/);
   assert.match(output, /lumi-dashboard\.js\?v=/);
-  for (const id of ['directMessagesModal', 'activeChatInput', 'lumiLanding', 'lumiOpen', 'lumiInstallHelp', 'lumiRadioPlay', 'lumiConversationCards']) assert.ok(output.includes(`id="${id}"`), id);
+  for (const id of ['directMessagesModal', 'activeChatInput', 'lumiLanding', 'lumiOpen', 'btnLumiPublicChat', 'lumiInstallHelp', 'lumiRadioPlay', 'lumiConversationCards']) assert.ok(output.includes(`id="${id}"`), id);
   assert.doesNotMatch(output, /247 osób|12:18 · Dziękuję|data-status="online"/);
 });
 
@@ -142,7 +142,7 @@ test('mobile opens with recent private conversations and New conversation restor
   const more = document.getElementById('lumiMoreButton');
   assert.ok(panel.hidden);
   assert.ok(panel.contains(search));
-  assert.ok(panel.contains(document.getElementById('lumiOpen')));
+  assert.ok(document.querySelector('.lumi-dashboard-header').contains(document.getElementById('lumiOpen')));
   more.click();
   assert.equal(more.getAttribute('aria-expanded'), 'true');
   assert.equal(panel.hidden, false);
@@ -351,7 +351,7 @@ test('embedded 40DM never switches to public chat during authentication', async 
 test('LUMI Messenger default white theme protects WZN card text, colors buttons #FF7A00, keeps white composer with dark text, and cleans header logo', async () => {
   const lumiPage = await readFile('scripts/lumi-page.mjs', 'utf8');
   assert.match(lumiPage, /<html lang="pl" data-lumina-theme="light" class="lumi-mess-page"/);
-  assert.match(lumiPage, /lumi-messenger-design\.css\?v=(?:20261130_(?:readability1|etap1b?|etap2|etap3)|20261201_okno1|20261202_cinema1|20261203_mess[1-5])/);
+  assert.match(lumiPage, /lumi-messenger-design\.css\?v=(?:20261130_(?:readability1|etap1b?|etap2|etap3)|20261201_okno1|20261202_cinema1|20261203_mess[1-5]|20261203_public_shortcut)/);
 
   const designCss = await readFile('css/lumi-messenger-design.css', 'utf8');
   assert.match(designCss, /#directMessagesModal#directMessagesModal#directMessagesModal[\s\S]*?\.cc-wzn-card \.cc-wzn-verse,[\s\S]*?color:\s*#ffffff\s*!important/);

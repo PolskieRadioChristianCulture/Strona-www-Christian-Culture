@@ -37,8 +37,8 @@ test('ekran główny: jasny panel, wyszukiwarka bez białego prostokąta, dolny 
   assert.match(css, /grid-template-columns:repeat\(5,minmax\(0,1fr\)\)!important/);
 });
 test('/mess ładuje nowe wersje plików', () => {
-  assert.match(page, /lumi-messenger-design\.css\?v=(?:20261130_etap(?:1b|2|3)|20261201_okno1|20261202_cinema1|20261203_mess[1-5])/);
-  assert.match(page, /lumi-standalone\.js\?v=20261130_etap[123]/);
+  assert.match(page, /lumi-messenger-design\.css\?v=(?:20261130_etap(?:1b|2|3)|20261201_okno1|20261202_cinema1|20261203_mess[1-5]|20261203_public_shortcut)/);
+  assert.match(page, /lumi-standalone\.js\?v=(?:20261130_etap[123]|20261203_public_shortcut)/);
   assert.match(page, /lumi-app-promo\.js\?v=20261130_2/);
 });
 
@@ -70,12 +70,12 @@ test('etap 3: zakładki z podpisami, „Ekran główny” zamiast ×, nazwa poko
   assert.match(sa3, /home\.setAttribute\('aria-label', 'Ekran główny LUMI MESS'\)/);
   assert.match(sa3, /\['messengerPublicView', 'Czat ogólny'\]/);
   assert.match(sa3, /setupChatHeaderWhenReady\(\);/);
-  assert.match(fs.readFileSync('scripts/lumi-page.mjs', 'utf8'), /lumi-standalone\.js\?v=20261130_etap3/);
+  assert.match(fs.readFileSync('scripts/lumi-page.mjs', 'utf8'), /lumi-standalone\.js\?v=(?:20261130_etap3|20261203_public_shortcut)/);
 });
 
 test('okno „Pokoje i działania” w jasnym motywie: białe tło, ciemny tekst, jednakowe jasne kafle (L0 01.12.2026)', () => {
   assert.match(css, /\[data-lumina-theme="light"\] body #lumiMoreRooms\{background:#FFFFFF!important;color:#0F172A!important/);
   assert.match(css, /\[data-lumina-theme="light"\] body #lumiMoreRooms #lumiMoreRoomsTitle\{color:#0F172A!important\}/);
   assert.match(css, /\[data-lumina-theme="light"\] body #lumiMoreRooms#lumiMoreRooms \.lumi-more-items>button\{[\s\S]*?background:#F8FAFC!important;color:#0F172A!important/);
-  assert.match(page, /lumi-messenger-design\.css\?v=(?:20261201_okno1|20261202_cinema1|20261203_mess[1-5])/);
+  assert.match(page, /lumi-messenger-design\.css\?v=(?:20261201_okno1|20261202_cinema1|20261203_mess[1-5]|20261203_public_shortcut)/);
 });

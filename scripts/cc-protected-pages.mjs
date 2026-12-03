@@ -15,6 +15,13 @@ import path from 'node:path';
 
 export const PROTECTED_PAGES = [
   {
+    file: 'mess.html',
+    sourceFile: 'scripts/lumi-dashboard.mjs',
+    url: 'https://polskieradio.cc/mess',
+    approved: 'L0 21.11.2026 (LUMI MESS z menu ⋮ i piórem)',
+    markers: ['id="lumiMoreButton"', 'id="lumiMorePanel"', 'id="lumiNewConversation"'],
+  },
+  {
     file: 'ZewOrionaTV24/index.html',
     url: 'https://polskieradio.cc/ZewOrionaTV24',
     approved: 'L0 01.12.2026 (Zew Oriona TV24 — wizytówka + telewizor, ramówka z program.js)',
@@ -80,13 +87,14 @@ function gitShow(root, ref, file) {
 export function checkProtectedPages({ root, releaseDir, ref = 'origin/main', pages = PROTECTED_PAGES } = {}) {
   const errors = [];
   for (const page of pages) {
-    const sourcePath = path.join(root, page.file);
+    const sourceFile = page.sourceFile ?? page.file;
+    const sourcePath = path.join(root, sourceFile);
     if (!fs.existsSync(sourcePath)) {
       errors.push(`${page.file}: brak pliku w drzewie wydania`);
       continue;
     }
     const source = fs.readFileSync(sourcePath, 'utf8');
-    const onMain = gitShow(root, ref, page.file);
+    const onMain = gitShow(root, ref, sourceFile);
     if (onMain !== null && normalize(onMain) !== normalize(source)) {
       errors.push(`${page.file}: treść różni się od ${ref} — wydanie cofnęłoby albo pominęło zatwierdzoną wersję (${page.approved})`);
     }

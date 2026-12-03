@@ -31,6 +31,7 @@ export function renderLumiDashboard() {
   return `<main id="lumiLanding" class="lumi-dashboard" aria-labelledby="lumiTitle">
   <header class="lumi-dashboard-header">
     <a class="lumi-brand" href="/mess" aria-label="LUMI MESS"><span class="lumi-brand-icon lumi-brand-logo" aria-hidden="true"><img src="/images/chat/lumi-mess-logo-96.webp" alt="" width="56" height="56"></span><span><h1 id="lumiTitle">LUMI <small>MESS</small></h1></span></a>
+    <button type="button" id="lumiOpen" class="lumi-open-room lumi-public-shortcut" aria-label="Czat ogólny" title="Czat ogólny" disabled>${icon('chat')}<span>Czat ogólny</span></button>
     <button type="button" class="lumi-icon-button" id="lumiMoreButton" aria-label="Więcej opcji" aria-expanded="false" aria-controls="lumiMorePanel">${icon('more')}</button>
   </header>
   <section id="lumiMorePanel" aria-label="Opcje LUMI MESS" hidden>
@@ -43,7 +44,7 @@ export function renderLumiDashboard() {
         <button type="button" class="lumi-icon-button lumi-account" id="lumiAccountAction" aria-label="Konto i logowanie">${icon('user')}</button>
       </div>
       <section id="lumiRadioPanel" class="lumi-radio-panel" aria-label="Radio Christian Culture" hidden><label for="lumiRadioSelect">Stacja radiowa</label><select id="lumiRadioSelect"></select><output id="lumiRadioStatus" role="status" aria-live="polite">Wczytywanie radia…</output></section>
-      <div class="lumi-heading-actions"><button type="button" id="lumiOpenCommander" class="lumi-open-room lumi-open-commander" hidden><span>👑 Pokój Agentów</span> ${icon('chevron')}</button><button type="button" id="lumiOpenFamily" class="lumi-open-room lumi-open-family" hidden><span>👨‍👩‍👧‍👦 Pokój rodzinny</span> ${icon('chevron')}</button><button type="button" id="lumiOpenAssistant" class="lumi-open-room lumi-open-assistant"><span>Asystentki CC</span> ${icon('chevron')}</button><button type="button" id="lumiOpen" class="lumi-open-room" disabled><span>Czat ogólny</span> ${icon('chevron')}</button></div>
+      <div class="lumi-heading-actions"><button type="button" id="lumiOpenCommander" class="lumi-open-room lumi-open-commander" hidden><span>👑 Pokój Agentów</span> ${icon('chevron')}</button><button type="button" id="lumiOpenFamily" class="lumi-open-room lumi-open-family" hidden><span>👨‍👩‍👧‍👦 Pokój rodzinny</span> ${icon('chevron')}</button><button type="button" id="lumiOpenAssistant" class="lumi-open-room lumi-open-assistant"><span>Asystentki CC</span> ${icon('chevron')}</button></div>
       <div class="lumi-discovery">
         <section class="lumi-community-hero" aria-label="Wspólnota LUMINA"><p>Rozmawiaj<br>Inspiruj<br>Wzrastaj<br>razem <span>♡</span></p><div><strong>LUMINA</strong><span>WIĘCEJ NIŻ CZAT<br>TO WSPÓLNOTA</span></div></section>
         <nav class="lumi-category-grid" aria-label="Kategorie społeczności">${categories.map(([key, glyph, name, description]) => `<button type="button" data-lumi-category="${key}" aria-pressed="${key === 'all'}" class="lumi-category${key === 'all' ? ' is-active' : ''}">${icon(glyph)}<strong>${name}</strong><span>${description}</span></button>`).join('')}</nav>

@@ -7,13 +7,14 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { PROTECTED_PAGES, checkProtectedPages, enforceProtectedPages, missingMarkers } from './cc-protected-pages.mjs';
 import { checkLive } from './cc-straznik-wersji.mjs';
+import { renderLumiPage } from './lumi-page.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (p) => fs.readFileSync(path.join(root, p), 'utf8');
 
 test('aktualne drzewo: wszystkie chronione strony mają znaczniki aktualnej wersji', () => {
   for (const page of PROTECTED_PAGES) {
-    assert.deepEqual(missingMarkers(page, read(page.file)), [], page.file);
+    assert.deepEqual(missingMarkers(page, read(page.sourceFile ?? page.file)), [], page.file);
   }
 });
 
@@ -47,7 +48,7 @@ test('aktualna wersja przechodzi; brak strony w wydaniu = odmowa', () => {
 });
 
 test('strażnik wersji wykrywa cofnięcie na żywo (bez sieci — udawana odpowiedź serwera)', async () => {
-  const current = Object.fromEntries(PROTECTED_PAGES.map((p) => [p.url, read(p.file)]));
+  const current = Object.fromEntries(PROTECTED_PAGES.map((p) => [p.url, p.file === 'mess.html' ? renderLumiPage(read('lumina.html')) : read(p.file)]));
   const fakeFetch = (stale) => async (url) => {
     const base = url.split('?')[0];
     const body = stale && base.includes('ccwomen') ? '<title>CC Women TV — stara wersja</title>' : current[base];
@@ -57,6 +58,22 @@ test('strażnik wersji wykrywa cofnięcie na żywo (bez sieci — udawana odpowi
   const problems = await checkLive(PROTECTED_PAGES, fakeFetch(true));
   assert.equal(problems.length, 1);
   assert.match(problems[0], /ccwomen.*cofnięta wersja/);
+});
+
+test('aktualne źródło komunikatora nie przepuszcza starego HTML w paczce', (t) => {
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'cc-protected-mess-'));
+  t.after(() => fs.rmSync(tmp, { recursive: true, force: true }));
+  const releaseDir = path.join(tmp, '.pages-release');
+  const page = PROTECTED_PAGES.find((item) => item.file === 'mess.html');
+  fs.mkdirSync(path.join(tmp, 'scripts'));
+  fs.mkdirSync(releaseDir);
+  fs.writeFileSync(path.join(tmp, page.sourceFile), read(page.sourceFile));
+  const output = path.join(releaseDir, page.file);
+  fs.writeFileSync(output, '<button id="lumiFilterButton">Filtry</button>');
+  const options = { root: tmp, releaseDir, pages: [page] };
+  assert.throws(() => enforceProtectedPages(options), /mess\.html: w wydaniu brak znaczników/);
+  fs.writeFileSync(output, renderLumiPage(read('lumina.html')));
+  assert.deepEqual(checkProtectedPages(options), []);
 });
 
 test('oba skrypty wdrożeniowe mają bramkę gałęzi i ochronę chronionych stron', () => {

@@ -99,7 +99,7 @@ test('wdrożenie: service worker, funkcje i strona używają nowego toru', () =>
   assert.doesNotMatch(fn, /lumina\.html\?openChat|lumina\.html\?openPublicChat/);
   assert.match(fs.readFileSync('functions/index.js', 'utf8'), /exports\.onMessageRequestCreated/);
   const page = fs.readFileSync('scripts/lumi-page.mjs', 'utf8');
-  assert.match(page, /lumi-standalone\.js\?v=20261130_(?:boot1|etap1|etap2|etap3)/);
+  assert.match(page, /lumi-standalone\.js\?v=(?:20261130_(?:boot1|etap1|etap2|etap3)|20261203_public_shortcut)/);
   // Start aplikacji: logo aż czat ogólny gotowy; klawiatura zmienia rozmiar strony (bez skakania pola pisania).
   assert.match(page, /interactive-widget=resizes-content/);
   assert.match(page, /id="lumiBoot" role="dialog"/);

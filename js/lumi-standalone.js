@@ -10,6 +10,11 @@
             more.setAttribute('aria-expanded', String(expanded));
         }
         more.addEventListener('click', () => setExpanded(modal.dataset.lumiMoreOpen !== 'true'));
+        const publicShortcut = document.getElementById('btnLumiPublicChat');
+        publicShortcut?.addEventListener('click', () => {
+            setExpanded(false);
+            window.switchMessengerMainTab?.('public');
+        });
         new MutationObserver(() => {
             if (!modal.classList.contains('open')) setExpanded(false);
         }).observe(modal, { attributes: true, attributeFilter: ['class'] });
