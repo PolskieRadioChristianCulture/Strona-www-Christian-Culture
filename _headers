@@ -1,4 +1,4 @@
-﻿/ccMC
+/ccMC
   Cache-Control: no-cache, no-store, must-revalidate
 
 /ccMC/
@@ -500,13 +500,3 @@
 
 /data/cc-search-media-index.json*
   Cache-Control: no-cache, must-revalidate
-
-
-# Nadpisanie reguły /*.js dla dynamicznie aktualizowanych modułów (usunięcie 7-dniowego max-age=604800)
-/js/cc-daily-course-share*
-  ! Cache-Control
-  Cache-Control: no-cache, no-store, must-revalidate
-
-/fundacja/assets/site.js*
-  ! Cache-Control
-  Cache-Control: no-cache, no-store, must-revalidate
