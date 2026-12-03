@@ -57,6 +57,24 @@
 .station-line strong{color:var(--gold);font-size:12px;font-weight:650}
 .station-dot{width:7px;height:7px;background:#ffb15e;border-radius:50%;box-shadow:0 0 10px #ff9a4c9f;animation:station-signal 3s ease-in-out infinite alternate}
 .station-line::after{content:"";position:absolute;inset:auto 0 0;height:1px;background:linear-gradient(90deg,transparent 15%,#f0c781 50%,transparent 85%);transform:translateX(-100%);animation:station-sweep 9s ease-in-out infinite;pointer-events:none}
+.tv-ticker-bar{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:stretch;margin-top:8px;border-radius:10px;border:1px solid #e2cc9a48;background:linear-gradient(90deg,#09090d 0%,rgba(22,19,28,.88) 28%,rgba(14,15,24,.88) 100%);overflow:hidden;min-height:48px;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.tv-ticker-brand{display:flex;align-items:center;gap:8px;padding:4px 10px 4px 6px;background:linear-gradient(135deg,#08080b 0%,#181410 100%);border-right:1px solid #e2cc9a45;flex:none;z-index:2}
+.tv-ticker-brand img{width:40px;height:40px;border-radius:7px;object-fit:cover;border:1px solid #e2cc9a55;display:block;flex:none}
+.tv-ticker-pill{display:inline-flex;align-items:center;gap:5px;padding:3px 7px;border-radius:999px;background:#b91c1c;color:#fff;font-size:10.5px;font-weight:800;letter-spacing:.08em;white-space:nowrap}
+.tv-ticker-pill i{width:6px;height:6px;border-radius:50%;background:#fde68a;box-shadow:0 0 8px #fde68a;animation:station-signal 1.8s ease-in-out infinite alternate}
+.tv-ticker-marquee{overflow:hidden;display:flex;align-items:center;min-width:0;position:relative;mask-image:linear-gradient(90deg,transparent 0,#000 18px,#000 calc(100% - 18px),transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 18px,#000 calc(100% - 18px),transparent 100%)}
+.tv-ticker-track{display:flex;align-items:center;gap:34px;width:max-content;padding-inline:18px;font-size:13px;color:#f5ede0;white-space:nowrap;animation:tv-ticker-scroll 54s linear infinite}
+.tv-ticker-bar:hover .tv-ticker-track{animation-play-state:paused}
+.tv-ticker-item{display:inline-flex;align-items:center;gap:8px}
+.tv-ticker-item strong{color:#ffe0a2;font-weight:700}
+.tv-ticker-badge{display:inline-flex;align-items:center;padding:2px 8px;border-radius:999px;font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.tv-ticker-badge.is-gold{background:linear-gradient(135deg,#e2cc9a,#c49642);color:#14100b}
+.tv-ticker-badge.is-red{background:#dc2626;color:#fff}
+.tv-ticker-badge.is-blue{background:#1d4ed8;color:#fff}
+@keyframes tv-ticker-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:520px){.tv-ticker-brand{padding:4px 7px 4px 5px;gap:6px}.tv-ticker-brand img{width:34px;height:34px}.tv-ticker-pill{font-size:9.5px;padding:2px 6px}.tv-ticker-track{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.tv-ticker-track,.tv-ticker-pill i{animation:none!important}}
+body.paused .tv-ticker-track,body.motion-stop .tv-ticker-track,body.paused .tv-ticker-pill i,body.motion-stop .tv-ticker-pill i{animation-play-state:paused!important}
 @keyframes station-signal{from{opacity:.52}to{opacity:1}}
 @keyframes station-sweep{0%{transform:translateX(-100%)}48%,100%{transform:translateX(100%)}}
 #screen-play[data-unavailable] svg{display:none}

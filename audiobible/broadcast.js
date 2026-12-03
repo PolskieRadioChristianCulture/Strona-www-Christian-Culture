@@ -21,6 +21,8 @@
     .filter(isVideoId))];
   const playlist = audioBibleConfig.broadcast || {};
   const fallbackChannel = 'https://www.youtube.com/@bibleaudiochristianculture';
+  const personalityPlusChannel = 'https://www.youtube.com/@personalitypluscc';
+  const personalityPlusUploads = 'UUSwb927uMg2PxIl_Aakht0Q';
   const channelTabs = [...tv.querySelectorAll('[data-tv-channel]')];
 
   function isVideoId(id) { return /^[\w-]{11}$/.test(id || ''); }
@@ -37,7 +39,8 @@
     const url = new URL('https://www.youtube-nocookie.com/embed/');
     if (channel === 'tv_worship') {
       url.pathname += 'videoseries';
-      url.searchParams.set('list','PL5VKLFQU7nyCuh4U3mIQLwxqcxjilGq1m');
+      url.searchParams.set('list', personalityPlusUploads);
+      url.searchParams.set('loop', '1');
     } else if (liveId) {
       url.pathname += liveId;
     } else if (playlistId) {
@@ -64,7 +67,7 @@
   }
 
   function currentLink() {
-    if (channel === 'tv_worship') return 'https://www.youtube.com/playlist?list=PL5VKLFQU7nyCuh4U3mIQLwxqcxjilGq1m';
+    if (channel === 'tv_worship') return personalityPlusChannel;
     if (channel === 'radio_global') return '/Global/';
     if (liveId) return 'https://www.youtube.com/watch?v='+liveId;
     if (playlistId) return 'https://www.youtube.com/playlist?list='+playlistId;
@@ -99,10 +102,10 @@
   }
 
   function updateStationLine() {
-    stationMode.textContent = channel === 'bible' ? (liveId ? 'YouTube live' : 'In this rotation') : channel === 'radio_global' ? 'Radio channel' : 'TV channel';
+    stationMode.textContent = channel === 'bible' ? (liveId ? 'YouTube live' : 'In this rotation') : channel === 'radio_global' ? 'Radio channel' : 'Personality Plus TV';
     stationContent.textContent = channel === 'bible' ?
       (selectedEpisode ? 'Genesis 1 · English Scripture' : episodeIds.length ? episodeIds.length + ' Scripture recordings' : 'Bible Audio on YouTube') :
-      channel === 'radio_global' ? 'Christian Culture Global Radio' : 'Christian Culture TV playlist';
+      channel === 'radio_global' ? 'Christian Culture Global Radio' : 'All Personality Plus videos · 24/7 rotation';
   }
 
   function showChannel(next) {
@@ -114,12 +117,13 @@
     const onRadio = channel === 'radio_global';
     poster.hidden = onRadio;
     radioPanel.hidden = !onRadio;
-    status.textContent = onRadio ? 'English radio' : channel === 'bible' ? bibleLabel : 'YouTube playlist';
-    program.textContent = channel === 'bible' ? (selectedEpisode ? 'English Scripture · Genesis 1' : 'English Scripture') : 'Christian Culture TV';
+    status.textContent = onRadio ? 'English radio' : channel === 'bible' ? bibleLabel : 'Personality Plus · 24/7';
+    program.textContent = channel === 'bible' ? (selectedEpisode ? 'English Scripture · Genesis 1' : 'English Scripture') : 'Personality Plus · Christian Culture TV';
     action.textContent = channel === 'bible' ? '▶ Watch Bible Audio TV' : '▶ Watch Christian Culture TV';
-    youtube.textContent = onRadio ? 'Christian Culture Global ↗' : 'Open on YouTube ↗';
+    youtube.textContent = onRadio ? 'Christian Culture Global ↗' : channel === 'tv_worship' ? 'Open Personality Plus ↗' : 'Open on YouTube ↗';
     youtube.href = currentLink();
     updateStationLine();
+    if (!onRadio) startVideo(false);
   }
 
   for (const tab of channelTabs) tab.addEventListener('click',() => showChannel(tab.dataset.tvChannel));
