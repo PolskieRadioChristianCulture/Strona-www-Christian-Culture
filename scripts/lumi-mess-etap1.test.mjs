@@ -37,7 +37,7 @@ test('ekran główny: jasny panel, wyszukiwarka bez białego prostokąta, dolny 
   assert.match(css, /grid-template-columns:repeat\(5,minmax\(0,1fr\)\)!important/);
 });
 test('/mess ładuje nowe wersje plików', () => {
-  assert.match(page, /lumi-messenger-design\.css\?v=(?:20261130_etap(?:1b|2|3)|20261201_okno1|20261202_cinema1|20261203_mess[12])/);
+  assert.match(page, /lumi-messenger-design\.css\?v=(?:20261130_etap(?:1b|2|3)|20261201_okno1|20261202_cinema1|20261203_mess[123])/);
   assert.match(page, /lumi-standalone\.js\?v=20261130_etap[123]/);
   assert.match(page, /lumi-app-promo\.js\?v=20261130_2/);
 });
@@ -77,5 +77,5 @@ test('okno „Pokoje i działania” w jasnym motywie: białe tło, ciemny tekst
   assert.match(css, /\[data-lumina-theme="light"\] body #lumiMoreRooms\{background:#FFFFFF!important;color:#0F172A!important/);
   assert.match(css, /\[data-lumina-theme="light"\] body #lumiMoreRooms #lumiMoreRoomsTitle\{color:#0F172A!important\}/);
   assert.match(css, /\[data-lumina-theme="light"\] body #lumiMoreRooms#lumiMoreRooms \.lumi-more-items>button\{[\s\S]*?background:#F8FAFC!important;color:#0F172A!important/);
-  assert.match(page, /lumi-messenger-design\.css\?v=(?:20261201_okno1|20261202_cinema1|20261203_mess[12])/);
+  assert.match(page, /lumi-messenger-design\.css\?v=(?:20261201_okno1|20261202_cinema1|20261203_mess[123])/);
 });
