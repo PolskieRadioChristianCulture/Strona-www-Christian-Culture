@@ -69,13 +69,15 @@
         continue;
       }
       const firstName = name.split(/\s+/)[0] || name;
+      const uid = String(p.uid || '').trim();
+      const isOnline = window.LuminaMemberPresence?.state?.(uid, slug) === 'online';
       out.push({
         slug,
-        uid: String(p.uid || '').trim(),
+        uid,
         name,
         firstName,
         avatar: p.avatar || p.photoURL || 'lumina_icon.jpg',
-        isOnline: p.isOnline !== false
+        isOnline
       });
       if (out.length >= 24) break;
     }
@@ -117,10 +119,61 @@
     }
   }
 
+  function openTodayReflection() {
+    if (typeof window.openTodayDevotionalModal === 'function') {
+      window.openTodayDevotionalModal();
+      return;
+    }
+    window.location.href = '/cctv24-pl.html';
+  }
+
+  function openAiForJesus(rawPrompt) {
+    const clean = String(rawPrompt || '')
+      .trim()
+      .replace(/^@\s*(?:ai\s+dla\s+jezusa|ai)\b[:\s,-]*/i, '')
+      .replace(/^@\s*/, '')
+      .trim();
+    const url = clean ? '/ai/?q=' + encodeURIComponent(clean) : '/ai/';
+    window.open(url, '_blank', 'noopener,noreferrer');
+  }
+
+  function openCcSearch(query) {
+    const q = String(query || '').trim();
+    if (!q) return;
+    if (window.CCOmniSearch && typeof window.CCOmniSearch.open === 'function') {
+      window.CCOmniSearch.open(q);
+      return;
+    }
+    const existing = document.querySelector('script[data-cc-omni-dynamic="1"]');
+    if (existing) {
+      existing.addEventListener('load', () => window.CCOmniSearch?.open?.(q), { once: true });
+      return;
+    }
+    const s = document.createElement('script');
+    s.src = '/components/cc-omni-search.js';
+    s.async = true;
+    s.dataset.ccOmniDynamic = '1';
+    s.onload = () => {
+      if (window.CCOmniSearch && typeof window.CCOmniSearch.open === 'function') {
+        window.CCOmniSearch.open(q);
+      } else {
+        window.location.href = '/szukaj/?q=' + encodeURIComponent(q);
+      }
+    };
+    s.onerror = () => {
+      window.location.href = '/szukaj/?q=' + encodeURIComponent(q);
+    };
+    document.head.appendChild(s);
+  }
+
   function askAiOrFilter(query) {
     const q = String(query || '').trim();
     if (!q) return;
-    window.open('/ai/?q=' + encodeURIComponent(q), '_blank', 'noopener,noreferrer');
+    if (q.startsWith('@')) {
+      openAiForJesus(q);
+    } else {
+      openCcSearch(q);
+    }
   }
 
   function renderHub() {
@@ -132,19 +185,24 @@
       root.innerHTML = [
         '<form class="lumi-hub-search" id="lumiHubSearchForm" role="search">',
         '  <i class="fa-solid fa-magnifying-glass lumi-hub-search-ico" aria-hidden="true"></i>',
-        '  <input type="search" id="lumiHubSearchInput" class="lumi-hub-search-input" placeholder="Zapytaj AI dla Jezusa lub wyszukaj" aria-label="Zapytaj AI dla Jezusa lub wyszukaj" autocomplete="off">',
-        '  <button type="submit" id="lumiHubAiBtn" class="lumi-hub-ai-btn" title="Zapytaj AI dla Jezusa" aria-label="Zapytaj AI dla Jezusa">AI</button>',
+        '  <input type="search" id="lumiHubSearchInput" class="lumi-hub-search-input" placeholder="Zapytaj @AI dla Jezusa lub wyszukaj" aria-label="Zapytaj @AI dla Jezusa lub wyszukaj" autocomplete="off">',
+        '  <button type="button" id="lumiHubAiBtn" class="lumi-hub-ai-btn" title="Otwórz AI dla Jezusa" aria-label="Otwórz AI dla Jezusa">AI</button>',
         '</form>',
         '<div class="lumi-hub-note-editor" id="lumiHubNoteEditor" hidden>',
         '  <input type="text" id="lumiHubNoteInput" maxlength="60" placeholder="Wpisz własny tekst nad awatarem…" aria-label="Własny tekst nad awatarem">',
         '  <button type="button" id="lumiHubNoteSave" class="lumi-hub-note-save">Zapisz</button>',
         '  <button type="button" id="lumiHubNoteCancel" class="lumi-hub-note-cancel" aria-label="Anuluj">×</button>',
         '</div>',
-        '<div class="lumi-hub-stories" id="lumiHubStories" role="list" aria-label="Twoja relacja i osoby online"></div>'
+        '<div class="lumi-hub-stories-wrap">',
+        '  <button type="button" id="lumiHubRozwazaniaBtn" class="lumi-hub-rozwazania-pill" title="Dzisiejsze rozważanie">Rozważania</button>',
+        '  <div class="lumi-hub-stories" id="lumiHubStories" role="list" aria-label="Twoja relacja i osoby online"></div>',
+        '</div>'
       ].join('');
 
       const form = document.getElementById('lumiHubSearchForm');
       const input = document.getElementById('lumiHubSearchInput');
+      const aiBtn = document.getElementById('lumiHubAiBtn');
+      const rozwBtn = document.getElementById('lumiHubRozwazaniaBtn');
       const noteEditor = document.getElementById('lumiHubNoteEditor');
       const noteInput = document.getElementById('lumiHubNoteInput');
       const noteSave = document.getElementById('lumiHubNoteSave');
@@ -156,6 +214,12 @@
         const q = input.value.trim();
         if (q) askAiOrFilter(q);
       });
+      if (aiBtn) {
+        aiBtn.addEventListener('click', () => openAiForJesus(input.value));
+      }
+      if (rozwBtn) {
+        rozwBtn.addEventListener('click', openTodayReflection);
+      }
 
       noteSave.addEventListener('click', () => {
         saveNote(noteInput.value);
@@ -208,13 +272,14 @@
       '  <span class="lumi-story-note-spacer" aria-hidden="true"></span>',
       '  <span class="lumi-story-avatar-wrap">',
       '    <img src="' + escapeHtml(u.avatar) + '" alt="' + escapeHtml(u.name) + '" loading="lazy" decoding="async">',
-      (u.isOnline ? '    <span class="lumi-story-online-dot" aria-label="Online"></span>' : ''),
+      '    <span class="lumi-story-online-dot" data-lumina-presence-id="' + escapeHtml(u.uid || u.slug) + '" data-lumina-presence-slug="' + escapeHtml(u.slug) + '" aria-label="Online"' + (u.isOnline ? '' : ' hidden') + '></span>',
       '  </span>',
       '  <span class="lumi-story-name">' + escapeHtml(u.firstName) + '</span>',
       '</button>'
     ].join('')).join('');
 
     strip.innerHTML = selfTile + peerTiles;
+    window.LuminaMemberPresence?.render?.();
 
     const noteBtn = document.getElementById('lumiHubMyNoteBtn');
     const addBtn = document.getElementById('lumiHubAddRelationBtn');

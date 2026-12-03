@@ -889,6 +889,30 @@ html[data-lumina-theme="light"] .lumi-hub-note-editor {
   cursor: pointer;
 }
 
+.lumi-hub-stories-wrap {
+  position: relative;
+}
+.lumi-hub-rozwazania-pill {
+  position: absolute;
+  top: 4px;
+  right: 2px;
+  z-index: 2;
+  min-height: 24px;
+  padding: 5px 10px;
+  border-radius: 12px;
+  border: 1px solid #ef4444;
+  background: #dc2626;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.25;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(220, 38, 38, 0.28);
+  white-space: nowrap;
+}
+.lumi-hub-rozwazania-pill:hover {
+  background: #b91c1c;
+}
 .lumi-hub-stories {
   display: flex;
   align-items: flex-end;
@@ -948,7 +972,7 @@ html[data-lumina-theme="light"] .lumi-story-note-bubble {
   box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
 }
 .lumi-story-note-spacer {
-  height: 22px;
+  height: 26px;
   display: block;
 }
 .lumi-story-avatar-btn,

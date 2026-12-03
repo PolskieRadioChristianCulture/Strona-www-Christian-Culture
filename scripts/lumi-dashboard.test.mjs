@@ -351,7 +351,7 @@ test('embedded 40DM never switches to public chat during authentication', async 
 test('LUMI Messenger default white theme protects WZN card text, colors buttons #FF7A00, keeps white composer with dark text, and cleans header logo', async () => {
   const lumiPage = await readFile('scripts/lumi-page.mjs', 'utf8');
   assert.match(lumiPage, /<html lang="pl" data-lumina-theme="light" class="lumi-mess-page"/);
-  assert.match(lumiPage, /lumi-messenger-design\.css\?v=(?:20261130_(?:readability1|etap1b?|etap2|etap3)|20261201_okno1|20261202_cinema1|20261203_mess[1-4])/);
+  assert.match(lumiPage, /lumi-messenger-design\.css\?v=(?:20261130_(?:readability1|etap1b?|etap2|etap3)|20261201_okno1|20261202_cinema1|20261203_mess[1-5])/);
 
   const designCss = await readFile('css/lumi-messenger-design.css', 'utf8');
   assert.match(designCss, /#directMessagesModal#directMessagesModal#directMessagesModal[\s\S]*?\.cc-wzn-card \.cc-wzn-verse,[\s\S]*?color:\s*#ffffff\s*!important/);
