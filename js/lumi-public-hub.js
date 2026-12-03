@@ -61,7 +61,8 @@
     return { avatar, name, uid, user, isSelfOnline };
   }
 
-  function collectOnlineUsers() {
+  function collectOnlineUsers(filterTerm) {
+    const q = String(filterTerm || '').trim().toLowerCase();
     const my = getCurrentIdentity();
     const pools = [];
     if (window._cloudProfilesMap && typeof window._cloudProfilesMap === 'object') {
@@ -106,6 +107,8 @@
       const avatar = resolveAvatarUrl(slug, name, p.avatar || p.avatarUrl || p.photoURL);
       const hasPhoto = isRealPhoto(avatar);
 
+      const isMatch = Boolean(q && (normName.includes(q) || String(p.city || '').toLowerCase().includes(q)));
+
       // Deduplicate across all pools by normalized name OR normalized slug
       const existingKey = (byIdentity.has('n:' + normName) && 'n:' + normName)
         || (normSlug && byIdentity.has('s:' + normSlug) && 's:' + normSlug)
@@ -114,6 +117,7 @@
       if (existingKey) {
         const cur = byIdentity.get(existingKey);
         if (isOnline) cur.isOnline = true;
+        if (isMatch) cur.isMatch = true;
         if (!cur.hasPhoto && hasPhoto) {
           cur.avatar = avatar;
           cur.hasPhoto = true;
@@ -130,13 +134,14 @@
         firstName,
         avatar,
         hasPhoto,
-        isOnline
+        isOnline,
+        isMatch
       };
       byIdentity.set('n:' + normName, entry);
       if (normSlug) byIdentity.set('s:' + normSlug, entry);
       order.push(entry);
     }
-    order.sort((a, b) => Number(b.isOnline) - Number(a.isOnline) || Number(b.hasPhoto) - Number(a.hasPhoto));
+    order.sort((a, b) => Number(b.isMatch) - Number(a.isMatch) || Number(b.isOnline) - Number(a.isOnline) || Number(b.hasPhoto) - Number(a.hasPhoto));
     return order.slice(0, 150);
   }
 
@@ -157,6 +162,7 @@
     if (!user || user.isAnonymous) {
       if (typeof window.openAuthModal === 'function') {
         window.openAuthModal();
+        document.getElementById('authModal')?.classList.add('open');
       } else {
         const auth = document.getElementById('authModal');
         if (auth) auth.classList.add('open');
@@ -410,21 +416,11 @@
       const noteSave = document.getElementById('lumiHubNoteSave');
       const noteCancel = document.getElementById('lumiHubNoteCancel');
 
+      input.addEventListener('input', () => renderStories(input.value));
       form.addEventListener('submit', (e) => {
         e.preventDefault();
         const q = input.value.trim();
         if (q) askAiOrFilter(q);
-      });
-      root.addEventListener('click', (e) => {
-        if (e.target.closest('#lumiHubAddRelationBtn')) {
-          e.preventDefault();
-          openRelationCreator();
-        } else if (e.target.closest('#lumiHubMyNoteBtn')) {
-          e.preventDefault();
-          noteEditor.hidden = false;
-          noteInput.value = getSavedNote();
-          noteInput.focus();
-        }
       });
       if (searchBtn) {
         searchBtn.addEventListener('click', () => openCcSearch(input.value.trim() || ' '));
@@ -620,6 +616,24 @@
     });
 
     document.addEventListener('click', (e) => {
+      if (e.target.closest?.('#lumiHubAddRelationBtn')) {
+        e.preventDefault();
+        e.stopPropagation();
+        openRelationCreator();
+        return;
+      }
+      if (e.target.closest?.('#lumiHubMyNoteBtn')) {
+        e.preventDefault();
+        e.stopPropagation();
+        const noteEditor = document.getElementById('lumiHubNoteEditor');
+        const noteInput = document.getElementById('lumiHubNoteInput');
+        if (noteEditor && noteInput) {
+          noteEditor.hidden = false;
+          noteInput.value = getSavedNote();
+          noteInput.focus();
+        }
+        return;
+      }
       const plusBtn = e.target.closest?.('.lumi-composer-plus-btn');
       if (plusBtn) {
         e.preventDefault();
