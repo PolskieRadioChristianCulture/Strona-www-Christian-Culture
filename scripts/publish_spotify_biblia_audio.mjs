@@ -46,6 +46,7 @@ const DRIVE_MASTER_DIR = 'H:\\Mój dysk\\Biblia Audio Christian Culture (1)';
 const DRIVE_READY_AUDIO_DIR = path.join(DRIVE_MASTER_DIR, 'gotowe_do_emisji');
 const DRIVE_PRODUKCJA_DIR = path.join(DRIVE_MASTER_DIR, 'produkcja');
 const DRIVE_EMISJA_GENESIS_DIR = 'H:\\Mój dysk\\OA - orkiestracja Agentowa\\Biblia Audio CC — Gotowe do Emisji\\01_Stary_Testament\\01_Ksiega_Rodzaju';
+const DRIVE_EMISJA_EXODUS_DIR = 'H:\\Mój dysk\\OA - orkiestracja Agentowa\\Biblia Audio CC — Gotowe do Emisji\\01_Stary_Testament\\02_Ksiega_Wyjscia';
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -137,21 +138,21 @@ export function buildV7EpisodesInventory() {
     ? JSON.parse(fs.readFileSync(CATALOG_PATH, 'utf8'))
     : [];
 
-  const catalogByChapter = new Map();
+  const catalogByKey = new Map();
   for (const entry of catalog) {
-    if (entry.book === 'genesis') {
-      catalogByChapter.set(Number(entry.chapter), entry);
+    if (entry.book === 'genesis' || entry.book === 'exodus') {
+      catalogByKey.set(`${entry.book}-${Number(entry.chapter)}`, entry);
     }
   }
 
-  // Zbierz wszystkie pliki MP3 Księgi Rodzaju z biblia-audio/audio oraz Drive
+  // Zbierz wszystkie pliki MP3 Księgi Rodzaju i Księgi Wyjścia z biblia-audio/audio oraz Drive
   const mp3Map = new Map();
-  const scanDirs = [WEB_AUDIO_DIR, DRIVE_READY_AUDIO_DIR, DRIVE_EMISJA_GENESIS_DIR];
+  const scanDirs = [WEB_AUDIO_DIR, DRIVE_READY_AUDIO_DIR, DRIVE_EMISJA_GENESIS_DIR, DRIVE_EMISJA_EXODUS_DIR];
 
   for (const dir of scanDirs) {
     if (!fs.existsSync(dir)) continue;
     for (const file of fs.readdirSync(dir)) {
-      if (file.startsWith('Ksiega_Rodzaju_') && file.endsWith('_Biblia_Audio_CC.mp3')) {
+      if ((file.startsWith('Ksiega_Rodzaju_') || file.startsWith('Ksiega_Wyjscia_')) && file.endsWith('_Biblia_Audio_CC.mp3')) {
         if (!mp3Map.has(file)) {
           mp3Map.set(file, path.join(dir, file));
         }
@@ -159,13 +160,13 @@ export function buildV7EpisodesInventory() {
     }
   }
 
-  // Sprawdź również podkatalogi produkcja/GEN-XXX
+  // Sprawdź również podkatalogi produkcja/GEN-XXX oraz EXO-XXX
   if (fs.existsSync(DRIVE_PRODUKCJA_DIR)) {
     for (const sub of fs.readdirSync(DRIVE_PRODUKCJA_DIR)) {
       const subDir = path.join(DRIVE_PRODUKCJA_DIR, sub);
       if (!fs.statSync(subDir).isDirectory()) continue;
       for (const file of fs.readdirSync(subDir)) {
-        if (file.startsWith('Ksiega_Rodzaju_') && file.endsWith('_Biblia_Audio_CC.mp3')) {
+        if ((file.startsWith('Ksiega_Rodzaju_') || file.startsWith('Ksiega_Wyjscia_')) && file.endsWith('_Biblia_Audio_CC.mp3')) {
           if (!mp3Map.has(file)) {
             mp3Map.set(file, path.join(subDir, file));
           }
@@ -224,19 +225,31 @@ export function buildV7EpisodesInventory() {
     '46_1-34': 'Wędrówka do Egiptu, Boże Słowo w Beer-Szebie i Powitanie z Józefem'
   };
 
+  const EXODUS_FALLBACK_THEMES = {
+    '1_1-22': 'Ucisk Izraela w Egipcie i Wierność Położnych',
+    '2_1-25': 'Narodziny Mojżesza, Ucieczka do Midian i Wołanie Izraela'
+  };
+
   const items = [];
   for (const [mp3File, mp3Path] of mp3Map.entries()) {
-    const core = mp3File.replace(/^Ksiega_Rodzaju_/, '').replace(/_Biblia_Audio_CC\.mp3$/, '');
+    const isExodus = mp3File.startsWith('Ksiega_Wyjscia_');
+    const bookKey = isExodus ? 'exodus' : 'genesis';
+    const bookDisplay = isExodus ? 'Księga Wyjścia' : 'Księga Rodzaju';
+    const bookShort = isExodus ? 'Wj' : 'Rdz';
+    const bookPrefix = isExodus ? 'Ksiega_Wyjscia_' : 'Ksiega_Rodzaju_';
+    const emissionDir = isExodus ? DRIVE_EMISJA_EXODUS_DIR : DRIVE_EMISJA_GENESIS_DIR;
+
+    const core = mp3File.replace(new RegExp(`^${bookPrefix}`), '').replace(/_Biblia_Audio_CC\.mp3$/, '');
     const parts = core.split('_');
     const chapterNum = Number(parts[0]);
     const versesSlug = parts.slice(1).join('_');
 
-    let code = `GEN-${String(chapterNum).padStart(3, '0')}`;
-    if (core === '1_1-19') code = 'GEN-001-A';
-    if (core === '1_20-31_2_1-3') code = 'GEN-001-B';
+    let code = `${isExodus ? 'EXO' : 'GEN'}-${String(chapterNum).padStart(3, '0')}`;
+    if (!isExodus && core === '1_1-19') code = 'GEN-001-A';
+    if (!isExodus && core === '1_20-31_2_1-3') code = 'GEN-001-B';
 
-    const metaFileName = `Ksiega_Rodzaju_${core}_metadata.json`;
-    const metaPath = path.join(DRIVE_EMISJA_GENESIS_DIR, metaFileName);
+    const metaFileName = `${bookPrefix}${core}_metadata.json`;
+    const metaPath = path.join(emissionDir, metaFileName);
     let meta = null;
     if (fs.existsSync(metaPath)) {
       try {
@@ -244,22 +257,22 @@ export function buildV7EpisodesInventory() {
       } catch {}
     }
 
-    const catEntry = catalogByChapter.get(chapterNum);
-    const theme = FALLBACK_THEMES[core] || meta?.theme || catEntry?.description || `Księga Rodzaju ${chapterNum}`;
-    const verseLabel = core === '1_20-31_2_1-3'
+    const catEntry = catalogByKey.get(`${bookKey}-${chapterNum}`);
+    const theme = (isExodus ? EXODUS_FALLBACK_THEMES[core] : FALLBACK_THEMES[core]) || meta?.theme || catEntry?.description || `${bookDisplay} ${chapterNum}`;
+    const verseLabel = (!isExodus && core === '1_20-31_2_1-3')
       ? '1:20–31; 2:1–3'
       : `${chapterNum}:${versesSlug.replace(/-/g, '–')}`;
 
-    const spotifyTitle = `Księga Rodzaju ${verseLabel} (UBG) — ${theme} | Biblia Audio CC | polskieradio.cc`;
+    const spotifyTitle = `${bookDisplay} ${verseLabel} (UBG) — ${theme} | Biblia Audio CC | polskieradio.cc`;
 
     const spotifyDescription = meta?.description
       ? meta.description.replace(/\s*\[4K UHD\]/g, '').replace(/film/g, 'odcinek')
       : [
           `📖 ${spotifyTitle}`,
           '',
-          catEntry?.description && catEntry.description !== 'Kolejny rozdział Księgi Rodzaju'
+          catEntry?.description && !catEntry.description.startsWith('Kolejny rozdział')
             ? catEntry.description
-            : `Słuchowisko biblijne Christian Culture — Księga Rodzaju ${verseLabel} (${theme}) w przekładzie Uwspółcześnionej Biblii Gdańskiej (UBG).`,
+            : `Słuchowisko biblijne Christian Culture — ${bookDisplay} ${verseLabel} (${theme}) w przekładzie Uwspółcześnionej Biblii Gdańskiej (UBG).`,
           '',
           '🌐 OFICJALNY EKOSYSTEM CHRISTIAN CULTURE:',
           '• Słuchaj całej Biblii Audio online: https://polskieradio.cc/biblia-audio',
@@ -274,13 +287,15 @@ export function buildV7EpisodesInventory() {
           '• Kierownictwo misji: Cezary Rogowski'
         ].join('\n');
 
-    const video4kPath = path.join(DRIVE_EMISJA_GENESIS_DIR, `Ksiega_Rodzaju_${core}_Biblia_Audio_CC_4K.mp4`);
-    const shortsPath = path.join(DRIVE_EMISJA_GENESIS_DIR, `Ksiega_Rodzaju_${core}_Biblia_Audio_CC_Shorts_9x16.mp4`);
+    const video4kPath = path.join(emissionDir, `${bookPrefix}${core}_Biblia_Audio_CC_4K.mp4`);
+    const shortsPath = path.join(emissionDir, `${bookPrefix}${core}_Biblia_Audio_CC_Shorts_9x16.mp4`);
 
     const stat = fs.statSync(mp3Path);
 
     items.push({
       code,
+      book: bookKey,
+      bookShort,
       chapter: chapterNum,
       core,
       verseLabel,
@@ -297,8 +312,10 @@ export function buildV7EpisodesInventory() {
     });
   }
 
-  // Sortowanie chronologiczne
+  // Sortowanie chronologiczne (najpierw Księga Rodzaju, potem Księga Wyjścia)
   items.sort((a, b) => {
+    const order = (x) => (x.book === 'exodus' ? 1 : 0);
+    if (order(a) !== order(b)) return order(a) - order(b);
     if (a.chapter !== b.chapter) return a.chapter - b.chapter;
     return a.code.localeCompare(b.code);
   });
@@ -310,10 +327,13 @@ export function buildV7EpisodesInventory() {
  * Sprawdza czy dany odcinek V7 znajduje się już na Spotify (po tytule lub kodzie rozdziału)
  */
 export function isEpisodeOnSpotify(v7Item, liveEpisodes, localPublished = []) {
-  const chapterRegex = new RegExp(`(Księga\\s+Rodzaju|Rodzaju)\\s+${v7Item.chapter}\\b`, 'i');
+  const isExodus = v7Item.book === 'exodus' || String(v7Item.code || '').startsWith('EXO-');
+  const chapterRegex = isExodus
+    ? new RegExp(`(Księga\\s+Wyjścia|Wyjścia)\\s+${v7Item.chapter}\\b`, 'i')
+    : new RegExp(`(Księga\\s+Rodzaju|Rodzaju)\\s+${v7Item.chapter}\\b`, 'i');
   for (const ep of liveEpisodes) {
     if (chapterRegex.test(ep.name || '')) {
-      if (v7Item.chapter === 1) {
+      if (!isExodus && v7Item.chapter === 1) {
         if (v7Item.code === 'GEN-001-A' && /1[:.,]1[-–]19/.test(ep.name)) return { matched: true, source: 'spotify_live', episode: ep };
         if (v7Item.code === 'GEN-001-B' && /1[:.,]20[-–]31/.test(ep.name)) return { matched: true, source: 'spotify_live', episode: ep };
         if (!/1[:.,](1[-–]19|20[-–]31)/.test(ep.name)) return { matched: true, source: 'spotify_live', episode: ep };
@@ -660,7 +680,7 @@ async function main() {
         b.has4kVideo ? '4K:OK' : '4K:BRAK',
         b.hasShortsVideo ? 'Shorts:OK' : 'Shorts:BRAK'
       ].join(' | ');
-      console.log(`  [${b.code}] Rdz ${b.verseLabel} — ${b.theme} (${b.mp3SizeMb} MB) [${flags}]`);
+      console.log(`  [${b.code}] ${b.bookShort || 'Rdz'} ${b.verseLabel} — ${b.theme} (${b.mp3SizeMb} MB) [${flags}]`);
     }
   }
 
@@ -669,7 +689,7 @@ async function main() {
       (b) =>
         b.code.toLowerCase() === targetEpisodeArg.toLowerCase() ||
         b.mp3File.toLowerCase().includes(targetEpisodeArg.toLowerCase()) ||
-        `genesis-${b.chapter}` === targetEpisodeArg.toLowerCase()
+        `${b.book || 'genesis'}-${b.chapter}` === targetEpisodeArg.toLowerCase()
     );
     if (!match) {
       console.log(`ℹ️ Odcinek "${targetEpisodeArg}" nie znajduje się na liście zaległości lub jest już opublikowany.`);
