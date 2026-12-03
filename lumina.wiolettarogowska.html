@@ -3825,6 +3825,8 @@
                     </div>
                 </div>
 
+                <div id="lumiPublicTopHub" class="lumi-public-top-hub"></div>
+
                 <!-- Public Chat Scroll Box -->
                 <div id="publicChatMessagesBox" style="flex: 1; overflow-y: auto; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; background: rgba(0,0,0,0.2);">
                     <div style="text-align: center; margin: 6px 0;">
@@ -4063,9 +4065,6 @@
                                 </button>
                                 <button type="button" class="lumi-room-action-btn" onclick="switchMessengerMainTab('livetv')" title="Pokoje i transmisje wideo LIVE TV" aria-label="Wideo LIVE TV">
                                     <i class="fa-solid fa-video"></i>
-                                </button>
-                                <button type="button" class="lumi-room-action-btn chat-header-profile-btn" onclick="if(activeChatSession&&activeChatSession.targetId){closeModal('directMessagesModal'); window.location.href='lumina-profile.html?u='+encodeURIComponent(activeChatSession.targetId);}" title="Zobacz pełny profil rozmówcy" aria-label="Zobacz pełny profil rozmówcy">
-                                    <i class="fa-solid fa-circle-info"></i><span class="chat-header-profile-text" style="display:none;"> Profil</span>
                                 </button>
                                 <button type="button" onclick="openChatSettingsModal()" title="Ustawienia czatu i wylogowanie" class="chat-settings-btn" style="align-items:center; justify-content:center; width:36px; height:36px; min-width:36px; max-width:36px; min-height:36px; max-height:36px; border-radius:10px; border:1px solid rgba(250,204,21,0.4); background:rgba(250,204,21,0.12); color:#facc15; font-size:0.95rem; cursor:pointer; transition:all 0.2s; flex:0 0 36px; flex-shrink:0; padding:0; margin:0; box-sizing:border-box;"><i class="fa-solid fa-gear"></i></button>
                                 <button type="button" class="chat-close-btn modal-close-btn" onclick="closeModal('directMessagesModal')" aria-label="Zamknij czat" title="Zamknij czat" style="flex-shrink: 0;"><i class="fa-solid fa-xmark"></i></button>
@@ -8869,5 +8868,6 @@ window.addEventListener('lumina-auth-state', () => {
     <script src="/js/lumina-photo-nudge.js?v=20261011_1" defer></script>
 <!-- CC ONE CORE -->
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
+  <script defer src="/js/lumi-public-hub.js?v=20261203_1"></script>
 </body>
 </html>
