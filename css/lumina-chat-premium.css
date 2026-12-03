@@ -2848,3 +2848,18 @@ body.theme-lumina-light #directMessagesModal #dmListView #dmUserSearchInput,
   pointer-events: none !important;
   z-index: 1;
 }
+
+/* Wszystkie okna modalne wywoływane z poziomu otwartego czatu (#directMessagesModal z-index: 20000000) muszą wyskakiwać NA WIERZCH */
+body .modal-overlay.open:not(#directMessagesModal),
+body .lumina-quick-actions-modal.open,
+body #authModal.open,
+body #devotionalModal.open,
+body #profileModal.open,
+body #modalAllOnlineUsers.open,
+body #personalSettingsModal.open,
+body #supportLuminaModal.open,
+body #recommendModal.open,
+body #termsModal.open,
+body #addPostModal.open {
+  z-index: 2147483645 !important;
+}
