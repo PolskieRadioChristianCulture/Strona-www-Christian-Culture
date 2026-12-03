@@ -1,8 +1,12 @@
 // Populate only with approved English recordings and anonymized regional aggregates.
 const audioBibleConfig = {
+  "latestVideoId": "IK12t8xXvcg",
+  "latestShortsId": "XQihWCSElNc",
   "recordings": {
     "Genesis:1": {
       "src": "/biblia-audio/audio-en/Book_Of_Genesis_1_1-31_Bible_Audio_CC_EN.mp3",
+      "youtubeId": "IK12t8xXvcg",
+      "shortsId": "XQihWCSElNc",
       "cues": [
         {
           "start": 4,
