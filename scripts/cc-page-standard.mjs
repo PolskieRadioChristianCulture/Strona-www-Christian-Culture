@@ -9,6 +9,7 @@ export const MOBILE_EDGE_SCRIPT = '/js/cc-mobile-edge.js?v=20261119_gold3';
 export const EDGE_PLUS_SCRIPT = '/js/cc-edge-plus.js?v=20261110_edgep2';
 export const INFOLINIA_NADZIEJA_SCRIPT = '/components/cc-infolinia-nadzieja-modal.js?v=20261125_in3';
 export const FUNDACJA_RIBBON_SCRIPT = '/components/cc-fundacja-ribbon.js?v=20261202_fr2';
+export const TYPOGRAPHY_ORPHANS_SCRIPT = '/js/cc-typography-orphans.js?v=20261204_1';
 // #TOPTEN na muzycznych stronach EkoCC (spec. naturalnej rywalizacji §25): jeden komponent, zmiana w jednym miejscu.
 // Transmisje na żywo, OBS, embedy i LUMI KIDS są wykluczone wyżej w applyPageStandard.
 // /player celowo pominięty: aplikacja na pełny ekran — karta zasłoniłaby odtwarzacz (komponent i tak to wykrywa).
@@ -55,6 +56,7 @@ export function applyPageStandard(file, html) {
   html = html.replace(/(src=["'])(\/js\/cc-edge-plus\.js)(?:\?[^"']*)?(["'])/g, '$1$2?v=20261110_edgep2$3');
   html = html.replace(/(src=["'])(\/components\/cc-infolinia-nadzieja-modal\.js)(?:\?[^"']*)?(["'])/g, '$1$2?v=20261125_in3$3');
   html = html.replace(/(src=["'])(\/components\/cc-fundacja-ribbon\.js)(?:\?[^"']*)?(["'])/g, '$1$2?v=20261202_fr2$3');
+  html = html.replace(/(src=["'])(\/js\/cc-typography-orphans\.js)(?:\?[^"']*)?(["'])/g, '$1$2?v=20261204_1$3');
   html = html.replace(/(href=["'])(\/css\/cc-mobile-edge\.css)(?:\?[^"']*)?(["'])/g, '$1$2?v=20261113_edge13$3');
 
   // Herbaciarnia Między Słowami: wyjątkowo bez przycisku + w lewym górnym rogu (polecenie L0 08.11.2026)
@@ -88,6 +90,9 @@ export function applyPageStandard(file, html) {
   }
   if (!html.includes('cc-fundacja-ribbon.js')) {
     additions += `<script defer src="${FUNDACJA_RIBBON_SCRIPT}"></script>\n`;
+  }
+  if (!html.includes('cc-typography-orphans.js')) {
+    additions += `<script defer src="${TYPOGRAPHY_ORPHANS_SCRIPT}"></script>\n`;
   }
   if (TOPTEN_CARD_PAGES.has(name) && !html.includes('cc-topten-card.js')) {
     additions += `<script defer src="${TOPTEN_CARD_SCRIPT}"></script>\n`;
