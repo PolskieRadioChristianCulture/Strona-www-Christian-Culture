@@ -31,6 +31,16 @@ function filter() {
   document.querySelector('#empty-results').hidden = count !== 0;
 }
 
+const menu = document.querySelector('#whitenet-menu');
+document.addEventListener('DOMContentLoaded', () => {
+  const edge = window.CCMobileEdge?.mount({ legacy:menu, trigger:menu, hideLegacy:false, profile:'ecosystem' });
+  if (edge) {
+    // The shared drawer also mounts hidden triggers for its floating launcher.
+    delete menu.dataset.edgeKey;
+    menu.hidden = false;
+  }
+});
+
 query.addEventListener('input', filter);
 query.addEventListener('change', () => { if (query.value.trim()) track('search'); });
 category.addEventListener('change', () => { filter(); track('category_open'); });

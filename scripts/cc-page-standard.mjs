@@ -36,8 +36,8 @@ export function applyPageStandard(file, html) {
   // WhiteNet loads shared search on demand and uses the existing mobile navigation.
   if (/^whitenet\/(?:en\/)?index\.html$/.test(name)) {
     const styles = '<link rel="stylesheet" href="' + MOBILE_EDGE_CSS + '">';
-    const scripts = [MOBILE_EDGE_SCRIPT, EDGE_PLUS_SCRIPT, TYPOGRAPHY_ORPHANS_SCRIPT]
-      .map(src => '<script defer src="' + src + '"></script>').join('\n');
+    const scripts = '<script defer data-cc-edge-profile="whitenet" src="' + MOBILE_EDGE_SCRIPT + '"></script>\n'
+      + '<script defer src="' + TYPOGRAPHY_ORPHANS_SCRIPT + '"></script>';
     return html.replace('</head>', styles + '\n</head>').replace('</body>', scripts + '\n</body>');
   }
   // AI dla Jezusa (/ai/): wierne odwzorowanie makiety UI bez nakładek globalnych.
