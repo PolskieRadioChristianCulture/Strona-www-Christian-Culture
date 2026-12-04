@@ -249,3 +249,22 @@ if (window.CCAnalyticsMC) {
   });
   syncAnalytics();
 }
+
+const revealTargets = [...document.querySelectorAll('.reveal')];
+if (revealTargets.length) {
+  const showAll = () => revealTargets.forEach(el => el.classList.add('is-ready'));
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-ready');
+          observer.unobserve(entry.target);
+        }
+      }
+    }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+    revealTargets.forEach(el => observer.observe(el));
+    setTimeout(showAll, 2400);
+  } else {
+    showAll();
+  }
+}
