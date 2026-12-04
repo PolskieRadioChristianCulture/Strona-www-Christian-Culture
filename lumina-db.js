@@ -2241,59 +2241,137 @@ export function subscribeToFeedPosts(onUpdate, options = {}) {
         }
     } catch(e) {}
 
-    if (!db) return () => {};
+    const safeLimit = Math.min(50, Math.max(5, Number(options.limitCount) || 25));
+    let disposed = false;
+    let firestoreUnsub = null;
+    let pollTimer = null;
 
-    try {
-        const safeLimit = Math.min(50, Math.max(5, Number(options.limitCount) || 25));
-        const constraints = [collection(db, 'lumina_posts')];
-        if (options.authorSlug) constraints.push(where('authorSlug', '==', String(options.authorSlug)));
-        if (options.category) constraints.push(where('type', '==', String(options.category)));
-        constraints.push(orderBy('createdAtTimestamp', 'desc'));
-        constraints.push(limit(safeLimit));
-        const postsQuery = query(...constraints);
-
-        return onSnapshot(postsQuery, (snap) => {
-            const cloudPosts = [];
-            snap.forEach(d => {
-                cloudPosts.push({
-                    id: d.id,
-                    ...d.data()
-                });
-            });
-
-            const lastDoc = snap.docs && snap.docs.length ? snap.docs[snap.docs.length - 1] : null;
-            const hasMore = Boolean(snap.docs && snap.docs.length >= safeLimit);
-            if (typeof window !== 'undefined') {
-                window._luminaFeedCursor = lastDoc;
-                window._luminaFeedHasMore = hasMore;
-            }
-            if (typeof options.onMeta === 'function') {
-                options.onMeta({ lastDoc, hasMore, limitCount: safeLimit });
-            }
-
+    const emitFeed = (cloudPosts, { lastDoc = null, hasMore = false } = {}) => {
+        if (disposed) return;
+        if (typeof window !== 'undefined') {
+            window._luminaFeedCursor = lastDoc;
+            window._luminaFeedHasMore = hasMore;
+        }
+        if (typeof options.onMeta === 'function') {
+            options.onMeta({ lastDoc, hasMore, limitCount: safeLimit });
+        }
+        if (!options.authorSlug && !options.category && cloudPosts.length) {
             try {
                 localStorage.setItem('lumina_cloud_posts_cache', JSON.stringify(cloudPosts));
             } catch(e) {}
+        }
+        onUpdate(cloudPosts);
+    };
 
-            onUpdate(cloudPosts);
-        }, (err) => {
-            console.warn('Lumina Realtime Feed error:', err.message);
-        });
-    } catch(err) {
-        console.warn('subscribeToFeedPosts error:', err);
-        return () => {};
+    const startFirestoreFallback = () => {
+        if (disposed || firestoreUnsub || !db) return;
+        try {
+            const constraints = [collection(db, 'lumina_posts')];
+            if (options.authorSlug) constraints.push(where('authorSlug', '==', String(options.authorSlug)));
+            if (options.category) constraints.push(where('type', '==', String(options.category)));
+            constraints.push(orderBy('createdAtTimestamp', 'desc'));
+            constraints.push(limit(safeLimit));
+            const postsQuery = query(...constraints);
+
+            firestoreUnsub = onSnapshot(postsQuery, (snap) => {
+                const cloudPosts = [];
+                snap.forEach(d => {
+                    cloudPosts.push({
+                        id: d.id,
+                        ...d.data()
+                    });
+                });
+                const lastDoc = snap.docs && snap.docs.length ? snap.docs[snap.docs.length - 1] : null;
+                const hasMore = Boolean(snap.docs && snap.docs.length >= safeLimit);
+                emitFeed(cloudPosts, { lastDoc, hasMore });
+            }, (err) => {
+                console.warn('Lumina Realtime Feed error:', err.message);
+            });
+        } catch(err) {
+            console.warn('subscribeToFeedPosts error:', err);
+        }
+    };
+
+    if (options.realtimeFirestore === true) {
+        startFirestoreFallback();
+        return () => {
+            disposed = true;
+            if (typeof firestoreUnsub === 'function') firestoreUnsub();
+        };
     }
+
+    const loadFromEdge = async (fresh = false) => {
+        if (disposed) return;
+        const edge = await fetchEdgeD1Feed({
+            limitCount: safeLimit,
+            authorSlug: options.authorSlug || null,
+            category: options.category || null,
+            fresh
+        });
+        if (edge && Array.isArray(edge.posts) && (edge.posts.length > 0 || edge.firestoreSynced || edge.firestoreQuotaExceeded)) {
+            emitFeed(edge.posts, {
+                lastDoc: edge.nextCursorMs || null,
+                hasMore: Boolean(edge.hasMore)
+            });
+            return;
+        }
+        startFirestoreFallback();
+    };
+
+    loadFromEdge(false);
+
+    const onPublished = () => { loadFromEdge(true); };
+    const onVisible = () => {
+        if (typeof document !== 'undefined' && document.visibilityState === 'visible') {
+            loadFromEdge(false);
+        }
+    };
+    if (typeof window !== 'undefined') {
+        window.addEventListener('lumina:feed-published', onPublished);
+    }
+    if (typeof document !== 'undefined') {
+        document.addEventListener('visibilitychange', onVisible);
+    }
+    if (typeof setInterval === 'function') {
+        pollTimer = setInterval(() => {
+            if (typeof document === 'undefined' || document.visibilityState === 'visible') {
+                loadFromEdge(false);
+            }
+        }, 60000);
+    }
+
+    return () => {
+        disposed = true;
+        if (pollTimer) clearInterval(pollTimer);
+        if (typeof window !== 'undefined') window.removeEventListener('lumina:feed-published', onPublished);
+        if (typeof document !== 'undefined') document.removeEventListener('visibilitychange', onVisible);
+        if (typeof firestoreUnsub === 'function') firestoreUnsub();
+    };
 }
 
 export async function loadFeedPostsPage({ cursor = null, pageSize = 15, authorSlug = null, category = null } = {}) {
-    if (!db) return { posts: [], lastDoc: null, hasMore: false };
+    const safeSize = Math.min(50, Math.max(1, Number(pageSize) || 15));
+    if (typeof cursor === 'number' && cursor > 0) {
+        const edge = await fetchEdgeD1Feed({ limitCount: safeSize, authorSlug, category, beforeMs: cursor });
+        if (edge) {
+            if (typeof window !== 'undefined') {
+                window._luminaFeedCursor = edge.nextCursorMs || null;
+                window._luminaFeedHasMore = Boolean(edge.hasMore);
+            }
+            return { posts: edge.posts, lastDoc: edge.nextCursorMs || null, hasMore: Boolean(edge.hasMore) };
+        }
+    }
+    if (!db) {
+        const edge = await fetchEdgeD1Feed({ limitCount: safeSize, authorSlug, category, beforeMs: typeof cursor === 'number' ? cursor : 0 });
+        if (edge) return { posts: edge.posts, lastDoc: edge.nextCursorMs || null, hasMore: Boolean(edge.hasMore) };
+        return { posts: [], lastDoc: null, hasMore: false };
+    }
     try {
-        const safeSize = Math.min(50, Math.max(1, Number(pageSize) || 15));
         const constraints = [collection(db, 'lumina_posts')];
         if (authorSlug) constraints.push(where('authorSlug', '==', String(authorSlug)));
         if (category) constraints.push(where('type', '==', String(category)));
         constraints.push(orderBy('createdAtTimestamp', 'desc'));
-        if (cursor) constraints.push(startAfter(cursor));
+        if (cursor && typeof cursor !== 'number') constraints.push(startAfter(cursor));
         constraints.push(limit(safeSize + 1));
 
         const snap = await getDocs(query(...constraints));
@@ -2309,6 +2387,14 @@ export async function loadFeedPostsPage({ cursor = null, pageSize = 15, authorSl
         return { posts, lastDoc, hasMore };
     } catch (err) {
         console.warn('loadFeedPostsPage error:', err?.message || err);
+        const edge = await fetchEdgeD1Feed({ limitCount: safeSize, authorSlug, category, beforeMs: typeof cursor === 'number' ? cursor : 0 });
+        if (edge) {
+            if (typeof window !== 'undefined') {
+                window._luminaFeedCursor = edge.nextCursorMs || null;
+                window._luminaFeedHasMore = Boolean(edge.hasMore);
+            }
+            return { posts: edge.posts, lastDoc: edge.nextCursorMs || null, hasMore: Boolean(edge.hasMore) };
+        }
         return { posts: [], lastDoc: null, hasMore: false };
     }
 }
@@ -2325,6 +2411,54 @@ export async function addPostToCloud(postData) {
     } catch(err) {
         console.warn('Lumina: Błąd zapisu posta w Firestore:', err.message);
         return null;
+    }
+}
+
+async function fetchEdgeD1Feed({ limitCount = 25, authorSlug = null, category = null, beforeMs = 0, fresh = false } = {}) {
+    if (typeof fetch !== 'function') return null;
+    try {
+        const params = new URLSearchParams();
+        params.set('limit', String(Math.min(50, Math.max(1, Number(limitCount) || 25))));
+        if (authorSlug) params.set('authorSlug', String(authorSlug));
+        if (category) params.set('category', String(category));
+        if (beforeMs > 0) params.set('beforeMs', String(Math.floor(beforeMs)));
+        if (fresh) params.set('fresh', '1');
+        const res = await fetch('/api/lumina/feed?' + params.toString(), {
+            method: 'GET',
+            headers: { Accept: 'application/json' },
+            cache: fresh ? 'no-store' : 'default'
+        });
+        if (!res.ok) return null;
+        const data = await res.json();
+        if (!data || !data.ok || !Array.isArray(data.posts)) return null;
+        return data;
+    } catch (_) {
+        return null;
+    }
+}
+
+async function mirrorPostToEdgeD1(postPayload, authUser) {
+    if (typeof fetch !== 'function' || !authUser || typeof authUser.getIdToken !== 'function') {
+        return { ok: false, error: 'AUTH_REQUIRED' };
+    }
+    try {
+        const idToken = await authUser.getIdToken();
+        if (!idToken) return { ok: false, error: 'NO_TOKEN' };
+        const res = await fetch('/api/lumina/feed', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'Authorization': 'Bearer ' + idToken
+            },
+            body: JSON.stringify(postPayload)
+        });
+        const data = await res.json().catch(() => null);
+        if (!res.ok || !data || !data.ok) {
+            return { ok: false, error: data?.error || ('HTTP_' + res.status) };
+        }
+        return data;
+    } catch (e) {
+        return { ok: false, error: e?.message || 'NETWORK_ERROR' };
     }
 }
 
@@ -2409,22 +2543,45 @@ export async function publishUniversalPost(postData) {
     try {
         const cloudDoc = await addDoc(collection(db, 'lumina_posts'), sanitizedPayload);
         cloudDocumentId = cloudDoc.id;
+        // Best-effort sync to Cloudflare D1 mirror so Edge Cache stays fresh without extra Firestore reads
+        if (realAuth) {
+            mirrorPostToEdgeD1({ ...normalizedPost, id: cloudDocumentId, storage: 'firestore' }, realAuth).catch(() => {});
+        }
+        if (typeof window !== 'undefined') {
+            window.dispatchEvent(new CustomEvent('lumina:feed-published', { detail: { id: cloudDocumentId, storage: 'firestore' } }));
+        }
     } catch(err) {
         console.error('Lumina Firestore addDoc error:', err);
         let reason = '';
         const errMsg = String(err?.message || '').toLowerCase();
         const errCode = String(err?.code || '').toLowerCase();
+        const isQuota = errCode.includes('resource-exhausted') || errMsg.includes('resource_exhausted') || errMsg.includes('quota');
 
-        if (errCode.includes('permission') || errMsg.includes('permission') || errMsg.includes('missing or insufficient')) {
-            reason = 'Brak uprawnień do publikacji w chmurze LUMINA. Zaloguj się przez konto Google (wymagane zweryfikowane konto).';
-        } else if (errCode.includes('invalid-argument') || errMsg.includes('longer than') || errMsg.includes('size')) {
-            reason = 'Załączona grafika jest zbyt duża dla bazy chmurowej (maks. 800 KB). Wybierz mniejszy plik lub link.';
-        } else if (errCode.includes('unavailable') || errMsg.includes('offline') || errMsg.includes('network')) {
-            reason = 'Brak połączenia z siecią. Sprawdź swoje połączenie internetowe.';
-        } else {
-            reason = 'Błąd zapisu w chmurze LUMINA: ' + (err?.message || err?.code || 'Nieznany błąd');
+        if (isQuota && realAuth) {
+            const d1Res = await mirrorPostToEdgeD1({ ...normalizedPost, storage: 'cloudflare-d1' }, realAuth);
+            if (d1Res && d1Res.ok && d1Res.id) {
+                cloudDocumentId = d1Res.id;
+                normalizedPost.id = cloudDocumentId;
+                if (typeof window !== 'undefined') {
+                    window.dispatchEvent(new CustomEvent('lumina:feed-published', { detail: { id: cloudDocumentId, storage: 'cloudflare-d1' } }));
+                }
+            }
         }
-        throw new Error(reason);
+
+        if (!cloudDocumentId) {
+            if (errCode.includes('permission') || errMsg.includes('permission') || errMsg.includes('missing or insufficient')) {
+                reason = 'Brak uprawnień do publikacji w chmurze LUMINA. Zaloguj się przez konto Google (wymagane zweryfikowane konto).';
+            } else if (errCode.includes('invalid-argument') || errMsg.includes('longer than') || errMsg.includes('size')) {
+                reason = 'Załączona grafika jest zbyt duża dla bazy chmurowej (maks. 800 KB). Wybierz mniejszy plik lub link.';
+            } else if (errCode.includes('unavailable') || errMsg.includes('offline') || errMsg.includes('network')) {
+                reason = 'Brak połączenia z siecią. Sprawdź swoje połączenie internetowe.';
+            } else if (isQuota) {
+                reason = 'Chwilowy limit zapisu w Firestore (RESOURCE_EXHAUSTED). Zaloguj się ponownie, aby użyć zapasowej bazy Cloudflare D1.';
+            } else {
+                reason = 'Błąd zapisu w chmurze LUMINA: ' + (err?.message || err?.code || 'Nieznany błąd');
+            }
+            throw new Error(reason);
+        }
     }
 
     // 2. Save to Author's Local Profile Posts

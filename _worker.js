@@ -17,6 +17,7 @@ import { handleMojKosciolApi } from './services/moj-kosciol/moj-kosciol-service.
 import { handleAppRegistryRequest } from './services/cc-one/app-registry.js';
 import { handleKnowledgeGraphApi } from './services/cc-one/knowledge-graph-service.js';
 import { handleIdentityMe, handleProEntitlementApi } from './services/cc-one/identity-pro-service.js';
+import { handleLuminaFeedApi } from './services/lumina-feed/lumina-feed-d1-service.js';
 
 const BLOCKED_PREFIXES = [
   '/.git/', '/.codex/', '/.cursor/', '/.claude/', '/repozytoria-cc/', '/joma_shared_memory/',
@@ -1963,6 +1964,9 @@ export default {
     }
     if (url.pathname === '/api/cc-support/entitlement' || url.pathname === '/api/cc-support/entitlement/start-trial') {
       return handleProEntitlementApi(request, env, { verifyToken: (tok) => verifyFirebaseIdToken(tok) });
+    }
+    if (url.pathname === '/api/lumina/feed') {
+      return handleLuminaFeedApi(request, env, ctx, { verifyToken: (tok) => verifyFirebaseIdToken(tok) });
     }
     if (url.pathname === '/test/cc-one' || url.pathname === '/test/cc-one/' || url.pathname === '/test/cc-one/index.html') {
       const targetUrl = new URL(request.url);
