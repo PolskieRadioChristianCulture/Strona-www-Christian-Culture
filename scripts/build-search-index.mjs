@@ -400,6 +400,35 @@ const CORE_PROJECTS = [
   featured: false
 },
 {
+  "title": "Audio Bible – Free English Audio Bible Online & 24/7 Broadcast | Christian Culture",
+  "category": "Biblia i formacja",
+  "url": "https://polskieradio.cc/audiobible/",
+  "description": "Free Audio Bible Online in English from Genesis to Revelation (66 books). Dramatic Bible narration, Focus Mode, Bible Audio TV 24/7, Christian Culture Global Radio 24/7, and international English WspieramTO support.",
+  "tags": [
+    "audio bible",
+    "audiobible",
+    "free audio bible",
+    "audio bible online",
+    "english audio bible",
+    "kjv audio bible",
+    "listen to the bible",
+    "bible audio tv",
+    "dramatic audio bible",
+    "bible listening online",
+    "christian radio 24/7",
+    "christian culture global",
+    "global radio",
+    "bible audio",
+    "english bible",
+    "audio scripture",
+    "biblia audio po angielsku",
+    "biblia po angielsku",
+    "biblia audio en",
+    "christian culture"
+  ],
+  "featured": true
+},
+{
   "title": "Christian Culture Global (Międzynarodowa Platforma Chrześcijańska)",
   "category": "Radio i audio",
   "url": "https://polskieradio.cc/Global/",
@@ -1046,8 +1075,56 @@ Object.assign(CONTEXT_GUIDES, {
         "icon": "🎵"
       },
       {
+        "title": "Audio Bible (English · 66 Books)",
+        "url": "https://polskieradio.cc/audiobible/",
+        "icon": "🎧"
+      },
+      {
         "title": "Global Bible Radio 24/7",
         "url": "https://polskieradio.cc/Global/#radio",
+        "icon": "📖"
+      }
+    ]
+  },
+  "audiobible": {
+    "keywords": [
+      "audio bible",
+      "audiobible",
+      "free audio bible",
+      "audio bible online",
+      "english audio bible",
+      "kjv audio bible",
+      "listen to the bible",
+      "bible audio tv",
+      "dramatic audio bible",
+      "bible listening online",
+      "christian radio 24/7",
+      "biblia po angielsku",
+      "biblia audio po angielsku"
+    ],
+    "topic": "Audio Bible (English) — Free Scripture & 24/7 Global Broadcast",
+    "summary": "Listen to the English Audio Bible online for free from Genesis to Revelation (66 books), with Focus Mode, 4K scenes, Bible Audio TV 24/7 and Christian Culture Global Radio 24/7.",
+    "keyVerses": [
+      {
+        "ref": "Rom 10:17",
+        "text": "So then faith comes by hearing, and hearing by the word of God.",
+        "url": "https://polskieradio.cc/audiobible/"
+      }
+    ],
+    "shortcuts": [
+      {
+        "title": "Audio Bible (English)",
+        "url": "https://polskieradio.cc/audiobible/",
+        "icon": "🎧"
+      },
+      {
+        "title": "24/7 TV & Global Radio",
+        "url": "https://polskieradio.cc/audiobible/#media",
+        "icon": "📻"
+      },
+      {
+        "title": "Biblia Audio (Polski)",
+        "url": "https://polskieradio.cc/biblia-audio",
         "icon": "📖"
       }
     ]
