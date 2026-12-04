@@ -143,3 +143,11 @@ node "C:\Users\czark\Desktop\Biblia Audio Christian Culture\skrypty\publish_to_w
 - **4. Priorytetowy Kanał: `CC Women` (`UC-LPFt-vmJCeap746DOWMgw`, `@CCWomen7`)** — dedykowany kobiecy styl wizualny (`wzorce/CC_WOMEN_BIBLIA_AUDIO_STYLE_REF.jpg`: złote światło, kwiaty wiśni, róża, jedwabna fuksjowa wstęga, złota typografia `BIBLIA AUDIO / CHRISTIAN WOMEN`) + oryginalny post Społeczności (`1:1`) publikowany przez `scripts/publish_yt_community_post.mjs --channel "CC Women" --custom-text-file ... --custom-image ... --force`.
 - **Twarda blokada anty-stare-intro:** Kategoryczny zakaz używania intro z poprzedniego rozdziału (np. `GEN-034` w innym rozdziale) oraz sztucznych animacji FFmpeg. W Canvie każdą grafikę rozdziału (`16:9` i `9:16`) zamieniamy na oryginalny **5-sekundowy film MP4** („Zamień obraz w film”).
 - **YouTube Safe Zone i Napisy:** W projektach grafik (szczególnie Shorts `9:16`) oraz przy generowaniu napisów w Canvie napisy umieszczamy **NAD tytułem**, zostawiając czystą strefę omijającą dolny interfejs i boczne ikony YouTube.
+
+---
+
+## 🎙️ Dyrektywa Dowódcy 2026-12-04 — Naturalna Dynamika Nagrania i ZAWSZE „Jahwe” (`JOMA-STD-BIBLIA-AUDIO-DYNAMIKA-JAHWE-20261204`)
+
+- **Naturalne tempo radiowe (ZAKAZ spowolnienia i czytania didaskaliów):** Zabrania się ciężkich, spowalniających didaskaliów w nawiasach kwadratowych (`powoli`, `z ciężarem`, `wiekuisty`, `slowly`, `heavy`). Wszystkie skrypty V7 (`produce_exo006.mjs`, `produce_exo007.mjs`, `produce_en_chapter.mjs` i kolejne) korzystają z `skrypty/biblia_audio_guard.mjs` (`buildNaturalTtsPrompt()` + bramka tempa `verifySpeechPacing()`: `>= 11.5 zn./s` PL, `>= 12.0 zn./s` EN).
+- **ZAWSZE „Jahwe” (PL) / „Yahweh” (EN) — ZAKAZ „Jehowa” / „Johoe”:** W całej Biblii Audio (audio, scenariusze, napisy 4K/Shorts, opisy YouTube/Spotify, WWW) zakaz form `Jehowa*`, `Johoe`, `Jehovah*`; obowiązkowa normalizacja przez `normalizeDivineNamePl()` / `normalizeDivineNameEn()` oraz twarda blokada `assertNoForbiddenDivineName()`.
+- **Zobowiązanie naprawcze `EXO-006`:** Po resecie dziennego limitu Gemini TTS odcinek `EXO-006` podlega ponownej produkcji od czystego zera (bez starego cache `raw_voices/`) i podmianie na Drive, `/biblia-audio` oraz Spotify.
