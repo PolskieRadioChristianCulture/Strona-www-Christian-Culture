@@ -33,6 +33,13 @@ export function applyPageStandard(file, html) {
   }
   // THE JOURNAL selects its own approved shared UI modules; do not inject chat or unrelated tracking.
   if (name === 'the-journal/index.html') return html;
+  // WhiteNet loads shared search on demand and uses the existing mobile navigation.
+  if (/^whitenet\/(?:en\/)?index\.html$/.test(name)) {
+    const styles = '<link rel="stylesheet" href="' + MOBILE_EDGE_CSS + '">';
+    const scripts = [MOBILE_EDGE_SCRIPT, EDGE_PLUS_SCRIPT, TYPOGRAPHY_ORPHANS_SCRIPT]
+      .map(src => '<script defer src="' + src + '"></script>').join('\n');
+    return html.replace('</head>', styles + '\n</head>').replace('</body>', scripts + '\n</body>');
+  }
   // AI dla Jezusa (/ai/): wierne odwzorowanie makiety UI bez nakładek globalnych.
   if (name === 'ai/index.html') return html;
   if (!name.endsWith('.html') || /(?:live|stream|obs|embed|admin|mission.control|pilot|cctv24|bcm24|lumi-kids\/app|ccmc|^test\/wspieraj\/|^test\/analityka\/)/.test(name)) return html;

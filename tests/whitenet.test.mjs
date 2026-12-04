@@ -4,6 +4,7 @@ import { DatabaseSync } from 'node:sqlite';
 import test from 'node:test';
 import { handleWhiteNetSubmission } from '../services/whitenet/submissions.js';
 import { isPublicFile } from '../scripts/cc-release-files.mjs';
+import { applyPageStandard, MOBILE_EDGE_SCRIPT, OMNI_SEARCH_SCRIPT } from '../scripts/cc-page-standard.mjs';
 
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
 
@@ -14,7 +15,10 @@ test('both language pages expose the editorial entries and correct canonical URL
     ['whitenet/en/index.html', 'https://polskieradio.cc/whitenet/en/']
   ]) {
     assert.ok(isPublicFile(file));
-    const html = read(file);
+    const html = applyPageStandard(file, read(file));
+    assert.ok(html.includes('data-search-src="' + OMNI_SEARCH_SCRIPT + '"'));
+    assert.ok(!html.includes('<script defer src="' + OMNI_SEARCH_SCRIPT + '"'));
+    assert.ok(html.includes('src="' + MOBILE_EDGE_SCRIPT + '"'));
     assert.ok(html.includes('rel="canonical" href="' + canonical + '"'));
     const structured = JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
     const items = structured['@graph'].find(item => item['@type'] === 'ItemList');

@@ -36,8 +36,49 @@ query.addEventListener('change', () => { if (query.value.trim()) track('search')
 category.addEventListener('change', () => { filter(); track('category_open'); });
 sort.addEventListener('change', filter);
 const siteSearch = document.querySelector('#site-search');
-siteSearch.hidden = !window.CCOmniSearch;
-siteSearch.addEventListener('click', () => window.CCOmniSearch.open());
+const searchStatus = document.querySelector('#site-search-status');
+siteSearch.hidden = false;
+let searchLoad;
+
+function loadEcosystemSearch() {
+  if (window.CCOmniSearch) return Promise.resolve();
+  searchLoad ||= new Promise((resolve, reject) => {
+    const script = document.createElement('script');
+    script.src = siteSearch.dataset.searchSrc;
+    script.onload = () => window.CCOmniSearch ? resolve() : reject(new Error('Search initialization failed'));
+    script.onerror = () => reject(new Error('Search load failed'));
+    document.head.append(script);
+  }).catch(error => {
+    searchLoad = undefined;
+    throw error;
+  });
+  return searchLoad;
+}
+
+async function openEcosystemSearch() {
+  if (siteSearch.getAttribute('aria-busy') === 'true') return;
+  siteSearch.setAttribute('aria-busy', 'true');
+  searchStatus.hidden = true;
+  try {
+    await loadEcosystemSearch();
+    window.CCOmniSearch.open();
+  } catch {
+    searchStatus.textContent = en ? 'Search could not load. Try again.' : 'Nie udało się uruchomić wyszukiwarki. Spróbuj ponownie.';
+    searchStatus.hidden = false;
+  } finally {
+    siteSearch.removeAttribute('aria-busy');
+  }
+}
+
+siteSearch.addEventListener('click', openEcosystemSearch);
+document.addEventListener('keydown', event => {
+  if (window.CCOmniSearch || event.defaultPrevented || event.repeat) return;
+  const shortcut = (event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k';
+  const slash = event.key === '/' && !event.target.closest?.('input, textarea, select, [contenteditable]');
+  if (!shortcut && !slash) return;
+  event.preventDefault();
+  void openEcosystemSearch();
+});
 document.querySelector('.filters').hidden = false;
 filter();
 for (const shortcut of document.querySelectorAll('[data-category-link]')) {
