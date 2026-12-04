@@ -84,3 +84,167 @@ body.paused .station-line::after,body.paused .station-dot,body.motion-stop .stat
 .hero video.scene,.hero video.scene.is-current{object-position:center center;pointer-events:none;animation:none!important;transform:none!important}
 .hero video.scene.is-current{opacity:1}
 .broadcast-fundraiser{grid-column:1/-1;width:100%;min-width:0}.broadcast-fundraiser .cc-fr-btn,.broadcast-fundraiser .cc-fr-close{min-height:44px}.broadcast-fundraiser .cc-fr-close{min-width:44px}.broadcast-fundraiser .cc-fr-copy{min-width:0}.broadcast-fundraiser .cc-fr-mob-amounts{display:inline-block}@media(max-width:410px){.broadcast-fundraiser .cc-fr-btn{padding-inline:7px}.broadcast-fundraiser .cc-fr-close{padding:0}.broadcast-fundraiser .cc-fr-mob-gift{white-space:normal}}
+
+/* ── Foundation / Mission Editorial Obsidian + Champagne Gold Redesign ── */
+.mission{
+  display:block;
+  padding:clamp(42px,6vw,88px) var(--gutter);
+  background:
+    radial-gradient(ellipse 68% 54% at 24% 48%,rgba(226,204,154,.08),transparent 70%),
+    radial-gradient(ellipse 55% 60% at 80% 50%,rgba(52,72,130,.10),transparent 72%),
+    linear-gradient(180deg,#15141c 0%,#0d0e16 26%,#0d0e16 74%,#181519 100%);
+  border-top:1px solid rgba(226,204,154,.15);
+  border-bottom:1px solid rgba(226,204,154,.15);
+}
+.mission-card{
+  max-width:1320px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:minmax(0,1.06fr) minmax(0,1fr);
+  border-radius:24px;
+  overflow:hidden;
+  border:1px solid rgba(226,204,154,.28);
+  background:linear-gradient(145deg,rgba(22,20,32,.94),rgba(11,12,20,.98));
+  box-shadow:0 28px 80px rgba(3,5,11,.62),inset 0 1px 0 rgba(255,240,210,.08);
+}
+.mission-media{
+  position:relative;
+  min-height:440px;
+  overflow:hidden;
+  background:#0a0b12;
+}
+.mission .mission-media img{
+  width:100%;
+  height:100%;
+  min-height:0;
+  max-height:none;
+  object-fit:cover;
+  object-position:42% 52%;
+  display:block;
+  transition:transform .8s cubic-bezier(.2,.8,.2,1);
+}
+@media(hover:hover) and (pointer:fine){
+  .mission-card:hover .mission-media img{transform:scale(1.035)}
+}
+.mission-media-veil{
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:
+    linear-gradient(90deg,rgba(11,12,20,.12) 0%,rgba(11,12,20,.04) 50%,rgba(13,14,22,.74) 84%,rgba(13,14,22,.98) 100%),
+    linear-gradient(180deg,rgba(11,12,20,.16) 0%,transparent 28%,transparent 68%,rgba(11,12,20,.78) 100%);
+}
+.mission-media-badge{
+  position:absolute;
+  left:clamp(16px,2.2vw,26px);
+  bottom:clamp(16px,2.2vw,26px);
+  z-index:1;
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  padding:8px 14px;
+  border-radius:999px;
+  border:1px solid rgba(226,204,154,.36);
+  background:rgba(13,14,22,.72);
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+  color:#f5ead4;
+  font-size:12.5px;
+  font-weight:600;
+  letter-spacing:.03em;
+}
+.mission-badge-dot{
+  width:7px;
+  height:7px;
+  border-radius:50%;
+  background:var(--gold);
+  box-shadow:0 0 10px rgba(226,204,154,.85);
+  flex:none;
+}
+.mission .mission-body{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:flex-start;
+  padding:clamp(28px,4.5vw,62px);
+  position:relative;
+}
+.mission-body .eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+}
+.mission-body .eyebrow::before{
+  content:"";
+  width:24px;
+  height:1px;
+  background:var(--gold);
+  opacity:.85;
+}
+.mission .mission-body h2{
+  font-size:clamp(34px,4.2vw,60px);
+  line-height:1.02;
+  letter-spacing:-.04em;
+  margin-top:14px;
+}
+.mission .mission-body h2 em{
+  font-style:italic;
+  font-weight:400;
+  color:#ffe0a2;
+}
+.mission .mission-lead{
+  color:#cfc7bc;
+  font-size:clamp(15.5px,1.25vw,18px);
+  line-height:1.6;
+  max-width:46ch;
+  margin-top:18px;
+}
+.mission-pillars{
+  list-style:none;
+  padding:0;
+  margin:20px 0 0;
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+.mission-pillars li{
+  padding:6px 12px;
+  border-radius:999px;
+  border:1px solid rgba(226,204,154,.24);
+  background:rgba(255,255,255,.04);
+  color:var(--gold);
+  font-size:12.5px;
+  font-weight:600;
+}
+.mission-actions{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:12px;
+  margin-top:26px;
+}
+.mission .mission-actions .btn{
+  margin-top:0;
+  min-height:44px;
+}
+@media(max-width:860px){
+  .mission-card{
+    grid-template-columns:1fr;
+    border-radius:18px;
+  }
+  .mission-media{
+    min-height:0;
+    aspect-ratio:16/10;
+  }
+  .mission-media-veil{
+    background:
+      linear-gradient(180deg,rgba(11,12,20,.14) 0%,transparent 35%,rgba(13,14,22,.82) 84%,rgba(13,14,22,.98) 100%);
+  }
+  .mission .mission-body{
+    padding:clamp(22px,5vw,32px);
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .mission .mission-media img{transition:none}
+  .mission-card:hover .mission-media img{transform:none}
+}
