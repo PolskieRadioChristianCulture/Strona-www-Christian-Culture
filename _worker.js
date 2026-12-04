@@ -1,3 +1,4 @@
+import { handleWhiteNetSubmission } from './services/whitenet/submissions.js';
 import ccnArticleRoutes from './data/ccn-article-routes.js';
 import { handleBUApi } from './lib/bu-voting-worker.js';
 import { handleTopTenApi, handleTopTenSharePage, handleTopTenPage, handleTopTenSitemap } from './services/topten/topten-service.js';
@@ -2036,6 +2037,8 @@ export default {
     if (url.pathname.startsWith('/api/ark-contest')) {
       return handleArkContestApiRequest(request, env, { verifyToken: (tok) => verifyFirebaseIdToken(tok) });
     }
+    if (url.pathname === '/api/whitenet/submissions') return handleWhiteNetSubmission(request, env);
+
     if (url.pathname.startsWith('/api/mission-calendar') || url.pathname.startsWith('/api/calendar')) {
       return handleMissionCalendarApi(request, env, ctx, { verifyToken: (tok) => verifyFirebaseIdToken(tok) });
     }
