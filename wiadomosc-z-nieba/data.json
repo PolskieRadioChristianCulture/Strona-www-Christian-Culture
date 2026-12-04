@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T06:00:01.585Z",
+  "generatedAt": "2026-12-03T06:00:02.364Z",
   "environment": "PRODUCTION",
   "mode": "PRODUCTION_LIVE",
   "autoPublishEnabled": true,
@@ -44,104 +44,6 @@
   "tenDays": [
     {
       "dayIndex": 1,
-      "runDate": "2026-11-23",
-      "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-11-23",
-      "idempotencyKey": "wzn:2026-11-23:day:327",
-      "verse": {
-        "day": 327,
-        "reference": "Księga Przysłów 14:12",
-        "referencePl": "Księga Przysłów 14,12",
-        "text": "Jest droga, która człowiekowi wydaje się słuszna, lecz końcem jej jest droga do śmierci.",
-        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
-        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
-        "canonicalVerified": true,
-        "sha256": "6696e917422dd229b66215f91eb5451e53a444280ad3707f7229b2f273333714"
-      },
-      "themeId": "trudne_decyzje",
-      "themeLabel": "Trudne decyzje — Boże prowadzenie i mądrość",
-      "sections": {
-        "hook": "🧭 Zanim podejmiesz ważną decyzję, zatrzymaj się na chwilę.",
-        "verseBlock": "📖 „Jest droga, która człowiekowi wydaje się słuszna, lecz końcem jej jest droga do śmierci.”\nKsięga Przysłów 14,12 — przekład UBG-2025.",
-        "reflection": "Często mamy gotowy plan i oczekujemy jedynie, że wszystko potoczy się dokładnie po naszej myśli. Pismo Święte pokazuje, że prawdziwa dojrzałość polega na oddaniu swoich ścieżek pod mądre prowadzenie Boga. Taka postawa chroni przed pochopnymi błędami i daje spokojniejszą pewność co do kolejnego kroku.",
-        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
-        "signature": "❤️ Wiadomości z nieba | Christian Culture"
-      },
-      "bodyText": "🧭 Zanim podejmiesz ważną decyzję, zatrzymaj się na chwilę.\n\n📖 „Jest droga, która człowiekowi wydaje się słuszna, lecz końcem jej jest droga do śmierci.”\nKsięga Przysłów 14,12 — przekład UBG-2025.\n\nCzęsto mamy gotowy plan i oczekujemy jedynie, że wszystko potoczy się dokładnie po naszej myśli. Pismo Święte pokazuje, że prawdziwa dojrzałość polega na oddaniu swoich ścieżek pod mądre prowadzenie Boga. Taka postawa chroni przed pochopnymi błędami i daje spokojniejszą pewność co do kolejnego kroku.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/werset-dnia/generated/werset-day-327-ksiega-przyslow-14-12.jpg",
-      "actionUrl": "https://polskieradio.cc/werset-dnia",
-      "theology": {
-        "ok": true,
-        "passedCount": 10,
-        "totalCount": 10,
-        "checks": [
-          {
-            "id": "source_verified",
-            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
-            "passed": true,
-            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
-          },
-          {
-            "id": "verbatim_quote_preserved",
-            "label": "Dosłowny cytat biblijny zachowany w 100%",
-            "passed": true,
-            "detail": "Księga Przysłów 14,12"
-          },
-          {
-            "id": "five_elements_present",
-            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
-            "passed": true,
-            "detail": "zdania refleksji: 3, długość: 301 zn."
-          },
-          {
-            "id": "publisher_disclosed",
-            "label": "Jawne oznaczenie wydawcy Christian Culture",
-            "passed": true,
-            "detail": "wydawca: Christian Culture"
-          },
-          {
-            "id": "no_supernatural_impersonation",
-            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_prosperity_or_guilt_manipulation",
-            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_unbiblical_jesus_quotes",
-            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_nonbiblical_traditions",
-            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_internal_jargon",
-            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "link_integrity",
-            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
-            "passed": true,
-            "detail": "https://polskieradio.cc/werset-dnia"
-          }
-        ]
-      }
-    },
-    {
-      "dayIndex": 2,
       "runDate": "2026-11-24",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-11-24",
@@ -239,7 +141,7 @@
       }
     },
     {
-      "dayIndex": 3,
+      "dayIndex": 2,
       "runDate": "2026-11-25",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-11-25",
@@ -337,7 +239,7 @@
       }
     },
     {
-      "dayIndex": 4,
+      "dayIndex": 3,
       "runDate": "2026-11-26",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-11-26",
@@ -435,7 +337,7 @@
       }
     },
     {
-      "dayIndex": 5,
+      "dayIndex": 4,
       "runDate": "2026-11-27",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-11-27",
@@ -533,7 +435,7 @@
       }
     },
     {
-      "dayIndex": 6,
+      "dayIndex": 5,
       "runDate": "2026-11-28",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-11-28",
@@ -631,7 +533,7 @@
       }
     },
     {
-      "dayIndex": 7,
+      "dayIndex": 6,
       "runDate": "2026-11-29",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-11-29",
@@ -729,7 +631,7 @@
       }
     },
     {
-      "dayIndex": 8,
+      "dayIndex": 7,
       "runDate": "2026-11-30",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-11-30",
@@ -827,7 +729,7 @@
       }
     },
     {
-      "dayIndex": 9,
+      "dayIndex": 8,
       "runDate": "2026-12-01",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-01",
@@ -925,7 +827,7 @@
       }
     },
     {
-      "dayIndex": 10,
+      "dayIndex": 9,
       "runDate": "2026-12-02",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-02",
@@ -976,6 +878,104 @@
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
             "detail": "zdania refleksji: 3, długość: 286 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 10,
+      "runDate": "2026-12-03",
+      "status": "PUBLISHED_LIVE",
+      "postId": "wzn_post_2026-12-03",
+      "idempotencyKey": "wzn:2026-12-03:day:337",
+      "verse": {
+        "day": 337,
+        "reference": "Księga Izajasza 30:15",
+        "referencePl": "Księga Izajasza 30,15",
+        "text": "Tak bowiem mówi Pan BÓG, Święty Izraela: W nawróceniu i spokoju będziecie zbawieni; w ciszy i ufności będzie wasza siła. Ale nie chcieliście;",
+        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
+        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
+        "canonicalVerified": true,
+        "sha256": "5d1f1e74c30950c3f54962c864e95b377681656526b626560db56374c0c88a4a"
+      },
+      "themeId": "niepokoj",
+      "themeLabel": "Niepokój — zaufanie i Boży pokój",
+      "sections": {
+        "hook": "💬 Może właśnie tych słów potrzebujesz w natłoku spraw.",
+        "verseBlock": "📖 „Tak bowiem mówi Pan BÓG, Święty Izraela: W nawróceniu i spokoju będziecie zbawieni; w ciszy i ufności będzie wasza siła. Ale nie chcieliście;”\nKsięga Izajasza 30,15 — przekład UBG-2025.",
+        "reflection": "Współczesny pośpiech często podpowiada nam, że wszystko zależy wyłącznie od naszego wysiłku. Biblia kieruje nasze spojrzenie ku Bogu, który prowadzi historie swoich dzieci mądrzej niż nasze własne plany. Pozwól sobie dziś odłożyć nadmiar napięcia i powierzyć ten dzień Chrystusowi.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "💬 Może właśnie tych słów potrzebujesz w natłoku spraw.\n\n📖 „Tak bowiem mówi Pan BÓG, Święty Izraela: W nawróceniu i spokoju będziecie zbawieni; w ciszy i ufności będzie wasza siła. Ale nie chcieliście;”\nKsięga Izajasza 30,15 — przekład UBG-2025.\n\nWspółczesny pośpiech często podpowiada nam, że wszystko zależy wyłącznie od naszego wysiłku. Biblia kieruje nasze spojrzenie ku Bogu, który prowadzi historie swoich dzieci mądrzej niż nasze własne plany. Pozwól sobie dziś odłożyć nadmiar napięcia i powierzyć ten dzień Chrystusowi.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/werset-dnia/generated/werset-day-337-ksiega-izajasza-30-15.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "Księga Izajasza 30,15"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 281 zn."
           },
           {
             "id": "publisher_disclosed",

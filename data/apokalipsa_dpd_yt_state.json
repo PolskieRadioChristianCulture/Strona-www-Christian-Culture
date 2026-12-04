@@ -400,6 +400,54 @@
           "publishedAt": "2026-12-02T06:52:34.043Z"
         }
       }
+    },
+    "11": {
+      "epNum": 11,
+      "title": "APOKALIPSA Dzień Po Dniu - Pan szabatu #011",
+      "channels": {
+        "Biblia Audio Christian Culture": {
+          "status": "error",
+          "channelId": "UCCqHRCEuSDhlRcvcQ6qM1Kw",
+          "error": "locator.setInputFiles: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('input[type=\"file\"]').first()\u001b[22m\n\u001b[2m    - locator resolved to <input multiple type=\"file\" tabindex=\"-1\" name=\"Filedata\" aria-hidden=\"true\"/>\u001b[22m\n",
+          "failedAt": "2026-12-03T06:38:06.977Z"
+        },
+        "Werset Dnia - Chrześcijański Serwis Biblijny": {
+          "status": "ok",
+          "channelId": "UCyOvW5DuDLVq5XWFyijgtbw",
+          "videoUrl": "https://youtu.be/NXkVVHa-99k",
+          "publishedAt": "2026-12-03T06:43:31.826Z"
+        },
+        "Christian Culture TV": {
+          "status": "error",
+          "channelId": "UCG5Y4dwJi5436Gu6QH3nNUQ",
+          "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#title-textarea #textbox, ytcp-social-suggestions-textbox#title-textarea div[contenteditable=\"true\"]').first()\u001b[22m\n",
+          "failedAt": "2026-12-03T06:46:56.378Z"
+        },
+        "Polskie Radio CHRISTIAN CULTURE": {
+          "status": "ok",
+          "channelId": "UCNnCdsJ-K6FXulZzXZHWkjQ",
+          "videoUrl": "https://youtu.be/jfgZE1LOueg",
+          "publishedAt": "2026-12-03T06:51:02.665Z"
+        },
+        "Osobowość +": {
+          "status": "ok",
+          "channelId": "UCHmPxDM2zzlUAf5ZvlotPLw",
+          "videoUrl": "https://youtu.be/gfPhRPYTSr0",
+          "publishedAt": "2026-12-03T06:55:50.695Z"
+        },
+        "CC Men": {
+          "status": "ok",
+          "channelId": "UCUpuq9JS7jitIcm9iBn0jnA",
+          "videoUrl": "https://youtu.be/8n1Rp8MnUNw",
+          "publishedAt": "2026-12-03T06:58:18.751Z"
+        },
+        "CC Women": {
+          "status": "ok",
+          "channelId": "UC-LPFt-vmJCeap746DOWMgw",
+          "videoUrl": "https://youtu.be/90jHXvR_4v0",
+          "publishedAt": "2026-12-03T07:00:44.313Z"
+        }
+      }
     }
   }
 }

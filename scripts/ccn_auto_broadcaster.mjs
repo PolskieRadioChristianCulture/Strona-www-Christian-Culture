@@ -1931,11 +1931,13 @@ async function publishToX(tweetText, imagePath, dryRun = false) {
     console.log('🔘 [CCN Broadcaster] Wysyłam post...');
     await dismissBlockingModals();
     isDialog = await hasComposeDialog(1000);
-    const layersPostBtn = page.locator('#layers [data-testid="tweetButton"]').last();
+    const layersPostBtn = page.locator('#layers [data-testid="tweetButton"]')
+      .or(page.locator('#layers').getByRole('button', { name: /^(Post|Opublikuj|Wpis)$/i }))
+      .last();
     const hasLayersComposer = !isDialog && (await layersPostBtn.isVisible({ timeout: 500 }).catch(() => false));
     const scope = isDialog ? composeDialog : (hasLayersComposer ? page.locator('#layers') : page.locator('main'));
     const postBtn = scope.locator('[data-testid="tweetButton"], [data-testid="tweetButtonInline"]')
-      .or(scope.getByRole('button', { name: /^(Post|Opublikuj)$/i }))
+      .or(scope.getByRole('button', { name: /^(Post|Opublikuj|Wpis)$/i }))
       .last();
 
     const btnVisible = await postBtn.isVisible({ timeout: 5000 }).catch(() => false);
@@ -1982,7 +1984,7 @@ async function publishToX(tweetText, imagePath, dryRun = false) {
     // Weryfikacja: powiadomienie o wysłaniu, zamknięcie modalu dialogowego lub wyczyszczenie pola inline
     const isSentMsg = (txt) => {
       const l = String(txt || '').toLowerCase();
-      return l.includes('sent') || l.includes('wysłano') || l.includes('post was sent');
+      return l.includes('sent') || l.includes('wysłano') || l.includes('wysłany') || l.includes('opublikowano') || l.includes('post was sent');
     };
 
     const isInlineCleared = async () => {

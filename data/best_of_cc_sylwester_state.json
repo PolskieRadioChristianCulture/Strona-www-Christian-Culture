@@ -5,8 +5,8 @@
   "lastXPostAt": "2026-11-29T10:15:02.777Z",
   "xCount": 2,
   "xVariantIdx": 2,
-  "lastTablicaPostAt": "2026-11-29T10:15:02.777Z",
-  "tablicaCount": 2,
+  "lastTablicaPostAt": "2026-12-03T10:18:52.342Z",
+  "tablicaCount": 3,
   "waSentGroups": {
     "120363368533590919@g.us": {
       "lastSentIso": "2026-11-24T15:11:04.555Z",
@@ -132,10 +132,106 @@
       "lastSentIso": "2026-12-02T16:15:03.323Z",
       "waveId": "wave-2-wojownik-tuwim",
       "groupName": "Zwyciężamy w imieniu Jezus!"
+    },
+    "120363407287854319@g.us": {
+      "lastSentIso": "2026-12-03T10:18:52.342Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "groupName": "Czat Christian Culture"
+    },
+    "120363207900745732@g.us": {
+      "lastSentIso": "2026-12-03T10:18:52.342Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "groupName": "Pomogę, bo mogę!"
+    },
+    "120363401034852001@g.us": {
+      "lastSentIso": "2026-12-03T16:15:02.944Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "groupName": "Worship Christian Culture"
+    },
+    "120363253593703122@g.us": {
+      "lastSentIso": "2026-12-03T16:15:02.944Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "groupName": "Kobieta w Bożym Stylu"
     }
   },
   "waNazirLastSentAt": "2026-11-24T15:11:04.555Z",
   "history": [
+    {
+      "timestamp": "2026-12-03T16:15:02.944Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "ymd": "2026-12-03",
+      "x": {
+        "ok": false,
+        "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('main').locator('[data-testid=\"tweetButton\"], [data-testid=\"tweetButtonInline\"]').or(locator('main').getByRole('button', { name: /^(Post|Opublikuj)$/i })).last()\u001b[22m\n\u001b[2m    - locator resolved to <button disabled type=\"button\" data-slot=\"xds-button\" class=\"group x-button transition-colors h-9 text-body [&_svg:not([class*='size-'])]:size-[18px] bg-btn-primary text-inverted hover:bg-btn-primary-hover aria-expanded:bg-btn-primary-hover active:bg-btn-primary-pressed px-4 max-w-full overflow-clip\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    57 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+      },
+      "tablica": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_96h"
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363401034852001@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796314556468_yr677",
+            "status": "pending"
+          },
+          "name": "Worship Christian Culture"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363253593703122@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796314556711_3yl4t",
+            "status": "pending"
+          },
+          "name": "Kobieta w Bożym Stylu"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-03T10:18:52.342Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "ymd": "2026-12-03",
+      "x": {
+        "ok": false,
+        "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('main').locator('[data-testid=\"tweetButton\"], [data-testid=\"tweetButtonInline\"]').or(locator('main').getByRole('button', { name: /^(Post|Opublikuj)$/i })).last()\u001b[22m\n\u001b[2m    - locator resolved to <button disabled type=\"button\" data-slot=\"xds-button\" class=\"group x-button transition-colors h-9 text-body [&_svg:not([class*='size-'])]:size-[18px] bg-btn-primary text-inverted hover:bg-btn-primary-hover aria-expanded:bg-btn-primary-hover active:bg-btn-primary-pressed px-4 max-w-full overflow-clip\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    52 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+      },
+      "tablica": {
+        "ok": true,
+        "docId": "KdzUEg15u1UWzAHNOhbM",
+        "voice": "cezaryrgowski",
+        "author": "Cezary Rogowski",
+        "title": "🎶 Muzyczny prezent na grudzień: „Wojownik Chrystusa”, „Chrystusie (sł. Julian Tuwim)” i 10 innych pieśni za darmo",
+        "sourceUrl": "https://polskieradio.cc/?show_video_banner=1#wave-2-wojownik-tuwim-2026-12-03",
+        "imageUrl": "https://polskieradio.cc/images/promo/the-best-of-christian-culture-2026.jpg"
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363407287854319@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796293249417_q8i9v",
+            "status": "pending"
+          },
+          "name": "Czat Christian Culture"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363207900745732@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796293249597_s1z6e",
+            "status": "pending"
+          },
+          "name": "Pomogę, bo mogę!"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-02T16:15:03.323Z",
       "waveId": "wave-2-wojownik-tuwim",

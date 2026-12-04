@@ -308,6 +308,54 @@
           "failedAt": "2026-12-02T11:12:47.375Z"
         }
       }
+    },
+    "2026-12-03": {
+      "type": "quiz",
+      "id": "quiz_kc_64",
+      "channels": {
+        "Osobowość +": {
+          "status": "error",
+          "channelId": "UCHmPxDM2zzlUAf5ZvlotPLw",
+          "error": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('ytd-backstage-post-dialog-renderer').filter({ has: locator('button[aria-label=\"Opublikuj\"]:visible, button[aria-label=\"Post\"]:visible') }).first().locator('ytd-quiz-choice-input-renderer input, input[placeholder*=\"Odpowiedź\"], input[placeholder*=\"Answer\"]').first() to be visible\u001b[22m\n",
+          "failedAt": "2026-12-03T11:04:25.829Z"
+        },
+        "Christian Culture TV": {
+          "status": "error",
+          "channelId": "UCG5Y4dwJi5436Gu6QH3nNUQ",
+          "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button#avatar-btn').first()\u001b[22m\n\u001b[2m    - locator resolved to <button id=\"avatar-btn\" aria-haspopup=\"true\" aria-label=\"Menu konta\" class=\"style-scope ytd-topbar-menu-button-renderer\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - performing click action\u001b[22m\n",
+          "failedAt": "2026-12-03T11:05:33.326Z"
+        },
+        "Polskie Radio CHRISTIAN CULTURE": {
+          "status": "error",
+          "channelId": "UCNnCdsJ-K6FXulZzXZHWkjQ",
+          "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://www.youtube.com/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+          "failedAt": "2026-12-03T11:06:32.302Z"
+        },
+        "CC Women": {
+          "status": "error",
+          "channelId": "UC-LPFt-vmJCeap746DOWMgw",
+          "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://www.youtube.com/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+          "failedAt": "2026-12-03T11:07:24.519Z"
+        },
+        "CC Men": {
+          "status": "error",
+          "channelId": "UCUpuq9JS7jitIcm9iBn0jnA",
+          "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://www.youtube.com/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+          "failedAt": "2026-12-03T11:08:09.715Z"
+        },
+        "Werset Dnia - Chrześcijański Serwis Biblijny": {
+          "status": "error",
+          "channelId": "UCyOvW5DuDLVq5XWFyijgtbw",
+          "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://www.youtube.com/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+          "failedAt": "2026-12-03T11:09:21.777Z"
+        },
+        "Biblia Audio Christian Culture": {
+          "status": "error",
+          "channelId": "UCCqHRCEuSDhlRcvcQ6qM1Kw",
+          "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://www.youtube.com/\", waiting until \"domcontentloaded\"\u001b[22m\n",
+          "failedAt": "2026-12-03T11:10:30.205Z"
+        }
+      }
     }
   },
   "promoIndex": 1,
