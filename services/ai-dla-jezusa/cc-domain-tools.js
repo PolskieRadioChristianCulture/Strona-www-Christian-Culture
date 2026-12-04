@@ -352,13 +352,16 @@ export async function ccFindAudioBible({ book = '', chapter = null }, env = {}, 
     ok: true,
     tool: 'cc_find_audio_bible',
     count: matched.length,
+    englishAudioBibleUrl: 'https://polskieradio.cc/audiobible/',
+    english24_7BroadcastUrl: 'https://polskieradio.cc/audiobible/#media',
     results: matched.slice(0, 10).map(m => ({
       id: m.id,
       book: m.book,
       chapter: m.chapter,
       description: m.description,
       audioUrl: m.audioUrl ? `https://polskieradio.cc${m.audioUrl}` : null,
-      webUrl: 'https://polskieradio.cc/biblia-audio'
+      webUrl: 'https://polskieradio.cc/biblia-audio',
+      englishUrl: 'https://polskieradio.cc/audiobible/'
     }))
   };
 }

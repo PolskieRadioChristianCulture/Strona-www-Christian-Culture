@@ -227,7 +227,12 @@ export function buildV7EpisodesInventory() {
 
   const EXODUS_FALLBACK_THEMES = {
     '1_1-22': 'Ucisk Izraela w Egipcie i Wierność Położnych',
-    '2_1-25': 'Narodziny Mojżesza, Ucieczka do Midian i Wołanie Izraela'
+    '2_1-25': 'Narodziny Mojżesza, Ucieczka do Midian i Wołanie Izraela',
+    '3_1-22': 'Płonący Krzak na Horebie i Imię JESTEM, KTÓRY JESTEM',
+    '4_1-31': 'Znaki Mocy PANA, Powołanie Aarona i Powrót do Egiptu',
+    '5_1-23': 'Mojżesz i Aaron przed Faraonem, Brak Słomy i Skarga do PANA',
+    '6_1-30': 'Jestem PAN: Przymierze Wyzwolenia oraz Rodowód Mojżesza i Aarona',
+    '7_1-25': 'Laska Aarona Zamieniona w Węża i Pierwsza Plaga Krwi na Nilu'
   };
 
   const items = [];
