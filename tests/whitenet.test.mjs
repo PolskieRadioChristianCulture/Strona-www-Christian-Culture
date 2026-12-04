@@ -18,7 +18,8 @@ test('both language pages expose the editorial entries and correct canonical URL
     const html = applyPageStandard(file, read(file));
     assert.ok(html.includes('data-search-src="' + OMNI_SEARCH_SCRIPT + '"'));
     assert.ok(!html.includes('<script defer src="' + OMNI_SEARCH_SCRIPT + '"'));
-    assert.ok(html.includes('data-cc-edge-profile="whitenet" src="' + MOBILE_EDGE_SCRIPT + '"'));
+    assert.ok(html.includes('data-edge-src="' + MOBILE_EDGE_SCRIPT + '"'));
+    assert.ok(!html.includes('<script defer src="' + MOBILE_EDGE_SCRIPT + '"'));
     assert.ok(html.includes('id="whitenet-menu"'));
     assert.ok(!html.includes('/js/cc-edge-plus.js'));
     assert.ok(html.includes('rel="canonical" href="' + canonical + '"'));

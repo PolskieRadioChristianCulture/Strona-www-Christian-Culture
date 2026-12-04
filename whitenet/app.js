@@ -32,18 +32,40 @@ function filter() {
 }
 
 const menu = document.querySelector('#whitenet-menu');
-document.addEventListener('DOMContentLoaded', () => {
-  const edgeNavigation = window.CCMobileEdge;
-  if (!edgeNavigation || !window.HTMLDialogElement?.prototype.showModal) return;
+if (menu.dataset.edgeSrc && window.HTMLDialogElement?.prototype.showModal) {
   menu.hidden = false;
-  menu.addEventListener('click', () => {
-    const edge = edgeNavigation.mount({ legacy:menu, trigger:menu, hideLegacy:false, profile:'ecosystem' });
-    if (!edge) return;
+  menu.addEventListener('click', openMobileMenu);
+}
+
+async function openMobileMenu() {
+  if (menu.getAttribute('aria-busy') === 'true') return;
+  menu.setAttribute('aria-busy', 'true');
+  const styles = document.createElement('link');
+  styles.rel = 'stylesheet';
+  styles.href = menu.dataset.edgeCss;
+  const script = document.createElement('script');
+  script.dataset.ccEdgeProfile = 'whitenet';
+  script.src = menu.dataset.edgeSrc;
+  const load = element => new Promise((resolve, reject) => {
+    element.onload = resolve;
+    element.onerror = reject;
+    document.head.append(element);
+  });
+  try {
+    await Promise.all([load(styles), load(script)]);
+    const edge = window.CCMobileEdge?.mount({ legacy:menu, trigger:menu, hideLegacy:false, profile:'ecosystem' });
+    if (!edge) throw new Error('Navigation initialization failed');
+    menu.removeEventListener('click', openMobileMenu);
     // The header control is separate from the shared floating launcher.
     delete menu.dataset.edgeKey;
-    queueMicrotask(() => menu.click());
-  }, { once:true });
-});
+    menu.click();
+  } catch {
+    styles.remove();
+    script.remove();
+  } finally {
+    menu.removeAttribute('aria-busy');
+  }
+}
 
 query.addEventListener('input', filter);
 query.addEventListener('change', () => { if (query.value.trim()) track('search'); });
