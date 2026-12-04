@@ -298,6 +298,8 @@ const audioBibleConfig = {
     },
     "Genesis:3": {
       "src": "/biblia-audio/audio-en/Book_Of_Genesis_3_1-24_Bible_Audio_CC_EN.mp3",
+      "youtubeId": "8GFLmC9qUlU",
+      "shortsId": "YMnYdh19oek",
       "cues": [
         {
           "start": 4,
