@@ -225,8 +225,8 @@ a:hover { color: var(--gold-ink); }
 
 @media (max-width: 440px) {
   .brand-sub { display: none; }
-  .support-pill { padding: 0; width: 44px; }
-  .support-pill .support-label {
+  .header-right .support-pill { padding: 0; width: 44px; }
+  .header-right .support-pill .support-label {
     position: absolute;
     width: 1px;
     height: 1px;

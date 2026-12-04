@@ -253,7 +253,7 @@ if (window.CCAnalyticsMC) {
 const revealTargets = [...document.querySelectorAll('.reveal')];
 if (revealTargets.length) {
   const showAll = () => revealTargets.forEach(el => el.classList.add('is-ready'));
-  if ('IntersectionObserver' in window) {
+  if ('IntersectionObserver' in window && !location.hash) {
     const observer = new IntersectionObserver(entries => {
       for (const entry of entries) {
         if (entry.isIntersecting) {
@@ -261,9 +261,9 @@ if (revealTargets.length) {
           observer.unobserve(entry.target);
         }
       }
-    }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+    }, { threshold: 0.04, rootMargin: '0px 0px 80px 0px' });
     revealTargets.forEach(el => observer.observe(el));
-    setTimeout(showAll, 2400);
+    setTimeout(showAll, 800);
   } else {
     showAll();
   }
