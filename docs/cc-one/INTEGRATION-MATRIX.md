@@ -79,3 +79,13 @@ Legenda: ✅ `BOUND` (skrypt podpięty w HTML) | ❌ `MISSING` (brak podpięcia)
 3. **Messenger (`Lumi Messenger`):** rozjazd między `cc-global-chat-button.js` (140 stron) a `cc-chat-integration.js` (4 strony); brak na `index.html`, `player.html`, `mojabiblia.html`, `sba/index.html`, `ai/index.html`.
 4. **AI dla Jezusa:** brak bezpośredniego dostępu z Lumi Messenger (zakładka asystenta otwiera `cc-assistant.js` bez GenAI) oraz brak chmurowej synchronizacji historii rozmów.
 5. **Nowoczesne SPA (`/ai`, `/sba`, `/spiewnik-biblijny`, `/test/sba/moj-kosciol`):** wymagają lekkiego adaptera `CC Shared Core` zamiast wklejania dziesiątek tagów `<script>`.
+
+## WhiteNet, kandydat MVP 2026-12-04
+
+| Usługa | Integracja w kandydacie |
+|---|---|
+| CC-ONE Search | Wspólny komponent i wpis w obu indeksach. Filtry działają tylko na wpisach WhiteNet. |
+| Biblia Audio, MojaBiblia, WspieramTO | Bezpośrednie odsyłacze do istniejących usług. |
+| Analityka | Zdarzenia WhiteNet przez ccTrack wyłącznie po rozpoznaniu zgody. Wysyłka GA4 wymaga weryfikacji. |
+| Moderacja | Prywatna kolejka D1 w istniejącej infrastrukturze. Obsługa redakcyjna przez klienta D1. |
+| Lumina, Messenger, powiadomienia i AI dla Jezusa | Kolejne integracje. W katalogu nie jest wymagane konto. |
