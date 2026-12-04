@@ -33,12 +33,16 @@ function filter() {
 
 const menu = document.querySelector('#whitenet-menu');
 document.addEventListener('DOMContentLoaded', () => {
-  const edge = window.CCMobileEdge?.mount({ legacy:menu, trigger:menu, hideLegacy:false, profile:'ecosystem' });
-  if (edge) {
-    // The shared drawer also mounts hidden triggers for its floating launcher.
+  const edgeNavigation = window.CCMobileEdge;
+  if (!edgeNavigation || !window.HTMLDialogElement?.prototype.showModal) return;
+  menu.hidden = false;
+  menu.addEventListener('click', () => {
+    const edge = edgeNavigation.mount({ legacy:menu, trigger:menu, hideLegacy:false, profile:'ecosystem' });
+    if (!edge) return;
+    // The header control is separate from the shared floating launcher.
     delete menu.dataset.edgeKey;
-    menu.hidden = false;
-  }
+    queueMicrotask(() => menu.click());
+  }, { once:true });
 });
 
 query.addEventListener('input', filter);
