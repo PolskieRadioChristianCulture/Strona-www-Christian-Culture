@@ -97,7 +97,7 @@ jobs:
           echo "::add-mask::$CLOUDFLARE_API_TOKEN"
           export CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID
           { echo "CLOUDFLARE_API_TOKEN=$CLOUDFLARE_API_TOKEN"; echo "CLOUDFLARE_ACCOUNT_ID=$CLOUDFLARE_ACCOUNT_ID"; } >> "$GITHUB_ENV"
-          OUT=$(wrangler pages deployment list --project-name polskieradio --environment production --json 2>&1) || { echo "$OUT" | tail -n 5; echo "::error::Token Cloudflare nie ma dostępu do projektu polskieradio"; exit 1; }
+          OUT=$(wrangler pages deployment list --project-name polskieradio --environment production --json 2>&1) || { echo "$OUT" | grep -iE 'error|code|auth|permission|invalid|header' | head -n 10; echo "::error::Token Cloudflare nie ma dostępu do projektu polskieradio"; exit 1; }
           echo "$OUT" | sed 's/^[^[]*//' | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{const l=JSON.parse(s);console.log('Cloudflare Pages: odczyt OK, wdrożeń produkcyjnych na liście:',l.length,'| ostatnie źródło:',(l[0]&&l[0].Source)||'?');})"
 
       - name: Strona WWW — autopublikacja Kursu Codziennego
