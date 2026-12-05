@@ -78,6 +78,16 @@ jobs:
             echo "::warning::Brak sekretu LUMINA_REPO_TOKEN — push do lumina-repo się nie uda."
           fi
 
+      - name: Cloudflare — kontrola dostępu tokenu do projektu polskieradio (tylko odczyt)
+        if: steps.czas.outputs.ok == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "::error::Brak sekretu CLOUDFLARE_API_TOKEN"; exit 1; fi
+          OUT=$(wrangler pages deployment list --project-name polskieradio --environment production --json 2>&1) || { echo "$OUT" | tail -n 5; echo "::error::Token Cloudflare nie ma dostępu do projektu polskieradio"; exit 1; }
+          echo "$OUT" | sed 's/^[^[]*//' | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{const l=JSON.parse(s);console.log('Cloudflare Pages: odczyt OK, wdrożeń produkcyjnych na liście:',l.length,'| ostatnie źródło:',(l[0]&&l[0].Source)||'?');})"
+
       - name: Strona WWW — autopublikacja Kursu Codziennego
         id: www
         if: steps.czas.outputs.ok == 'true'
