@@ -232,7 +232,9 @@ export function buildV7EpisodesInventory() {
     '4_1-31': 'Znaki Mocy PANA, Powołanie Aarona i Powrót do Egiptu',
     '5_1-23': 'Mojżesz i Aaron przed Faraonem, Brak Słomy i Skarga do PANA',
     '6_1-30': 'Jestem PAN: Przymierze Wyzwolenia oraz Rodowód Mojżesza i Aarona',
-    '7_1-25': 'Laska Aarona Zamieniona w Węża i Pierwsza Plaga Krwi na Nilu'
+    '7_1-25': 'Laska Aarona Zamieniona w Węża i Pierwsza Plaga Krwi na Nilu',
+    '8_1-32': 'Plagi Żab, Wszy i Much oraz Zatwardziałość Faraona',
+    '9_1-35': 'Zaraza na Stada, Wrzody oraz Plaga Gradu i Ognia'
   };
 
   const items = [];
