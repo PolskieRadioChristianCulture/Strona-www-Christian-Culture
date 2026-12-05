@@ -67,24 +67,36 @@ jobs:
       - name: Git — tożsamość, odłączony HEAD, remote lumina-repo
         if: steps.czas.outputs.ok == 'true'
         env:
-          LUMINA_REPO_TOKEN: ${{ secrets.LUMINA_REPO_TOKEN }}
+          LUMINA_DEPLOY_KEY: ${{ secrets.LUMINA_DEPLOY_KEY }}
         run: |
           git config user.name "CC Autopublikacja (GitHub Actions)"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout --quiet --detach origin/main
-          if [ -n "$LUMINA_REPO_TOKEN" ]; then
-            git remote add lumina-repo "https://x-access-token:${LUMINA_REPO_TOKEN}@github.com/PolskieRadioChristianCulture/Lumina-Web-App.git"
+          # Klucz wdrożeniowy (deploy key) z prawem zapisu WYŁĄCZNIE do Lumina-Web-App — plik tylko w katalogu tymczasowym runnera.
+          if [ -n "$LUMINA_DEPLOY_KEY" ]; then
+            install -m 700 -d ~/.ssh
+            printf '%s\n' "$LUMINA_DEPLOY_KEY" > ~/.ssh/lumina_deploy && chmod 600 ~/.ssh/lumina_deploy
+            ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2>/dev/null
+            git remote add lumina-repo git@github.com:PolskieRadioChristianCulture/Lumina-Web-App.git
+            git config core.sshCommand "ssh -i ~/.ssh/lumina_deploy -o IdentitiesOnly=yes"
+            if git ls-remote --heads lumina-repo main > /dev/null; then echo "lumina-repo: dostęp OK"; else echo "::error::Klucz LUMINA_DEPLOY_KEY nie daje dostępu do Lumina-Web-App"; exit 1; fi
           else
-            echo "::warning::Brak sekretu LUMINA_REPO_TOKEN — push do lumina-repo się nie uda."
+            echo "::warning::Brak sekretu LUMINA_DEPLOY_KEY — push do lumina-repo się nie uda."
           fi
 
       - name: Cloudflare — kontrola dostępu tokenu do projektu polskieradio (tylko odczyt)
         if: steps.czas.outputs.ok == 'true'
         env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_TOKEN_RAW: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT_RAW: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
+          # Sekrety wklejane ze schowka bywają z końcówką linii — usuwamy białe znaki (inaczej: "invalid header value").
+          CLOUDFLARE_API_TOKEN=$(printf '%s' "$CF_TOKEN_RAW" | tr -d '[:space:]')
+          CLOUDFLARE_ACCOUNT_ID=$(printf '%s' "$CF_ACCOUNT_RAW" | tr -d '[:space:]')
           if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "::error::Brak sekretu CLOUDFLARE_API_TOKEN"; exit 1; fi
+          echo "::add-mask::$CLOUDFLARE_API_TOKEN"
+          export CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID
+          { echo "CLOUDFLARE_API_TOKEN=$CLOUDFLARE_API_TOKEN"; echo "CLOUDFLARE_ACCOUNT_ID=$CLOUDFLARE_ACCOUNT_ID"; } >> "$GITHUB_ENV"
           OUT=$(wrangler pages deployment list --project-name polskieradio --environment production --json 2>&1) || { echo "$OUT" | tail -n 5; echo "::error::Token Cloudflare nie ma dostępu do projektu polskieradio"; exit 1; }
           echo "$OUT" | sed 's/^[^[]*//' | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{const l=JSON.parse(s);console.log('Cloudflare Pages: odczyt OK, wdrożeń produkcyjnych na liście:',l.length,'| ostatnie źródło:',(l[0]&&l[0].Source)||'?');})"
 
@@ -92,8 +104,6 @@ jobs:
         id: www
         if: steps.czas.outputs.ok == 'true'
         env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CC_JOMA_DIR: ${{ runner.temp }}/joma
           CC_LUSTRO_DIR: ''
           TRYB: ${{ github.event_name == 'schedule' && 'produkcja' || inputs.tryb }}
