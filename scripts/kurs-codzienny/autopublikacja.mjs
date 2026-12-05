@@ -58,13 +58,37 @@ async function pobierz(url) {
   return { status: r.status, tekst: await r.text() };
 }
 
+async function pobierzPrzegladarka(urle) {
+  let chromium;
+  try { ({ chromium } = await import('playwright')); } catch { return null; }
+  const przegl = await chromium.launch();
+  try {
+    const wyniki = [];
+    for (const url of urle) {
+      const strona = await przegl.newPage();
+      const odp = await strona.goto(`${url}${url.includes('?') ? '&' : '?'}kc_auto=${Date.now()}`, { waitUntil: 'domcontentloaded', timeout: 45_000 });
+      wyniki.push({ status: odp ? odp.status() : 0, tekst: await strona.content() });
+      await strona.close();
+    }
+    return wyniki;
+  } finally {
+    await przegl.close();
+  }
+}
+
 /** Niezależny odczyt produkcji: lekcja N i spis kursu. Do 8 prób co 20 s (propagacja CDN). */
 async function sprawdzProdukcje(n) {
   const lekcja = `${DOMENA}/akademia/kurscodzienny/${slugDnia(n)}`;
   const spis = `${DOMENA}/akademia/kurscodzienny`;
+  const urle = [lekcja, spis, `${DOMENA}/akademia/kurscodzienny/${slugDnia(n - 1)}`];
   let ostatni = '';
   for (let proba = 1; proba <= 8; proba++) {
-    const [l, s, p] = await Promise.all([pobierz(lekcja), pobierz(spis), pobierz(`${DOMENA}/akademia/kurscodzienny/${slugDnia(n - 1)}`)]);
+    let [l, s, p] = await Promise.all(urle.map(pobierz));
+    // Z runnera GitHub Actions goły fetch() bywa odrzucany (403) przez ochronę botową — weryfikujemy wtedy prawdziwą przeglądarką Chromium (jak cc-skaner-wizualny).
+    if ([l.status, s.status, p.status].some((kod) => kod === 403)) {
+      const zPrzegl = await pobierzPrzegladarka(urle);
+      if (zPrzegl) [l, s, p] = zPrzegl;
+    }
     const ok = {
       lekcja: l.status === 200 && l.tekst.includes(`<title>Dzień ${n}:`),
       spis: s.status === 200 && s.tekst.includes(`CZYTAJ DZIEŃ ${n} (`) && s.tekst.includes(`/kurscodzienny/${slugDnia(n)}"`),
