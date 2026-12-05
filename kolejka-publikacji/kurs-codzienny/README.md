@@ -15,8 +15,8 @@ Bez `zatwierdzil` i `zatwierdzono` automat odmawia. Po publikacji zapisuje `OPUB
 
 ## Kto i kiedy
 1. Agent przygotowuje paczkę **do 20:00 dnia poprzedniego** na gałęzi roboczej, sprawdza ją (`--data … ` w trybie próby) i wysyła na `main` (commit tylko z folderem paczki — strona się nie zmienia).
-2. Po 00:00 automat: generator → 3 testy → commit → push → wdrożenie z czystej kopii → sprawdzenie produkcji (HTTP i przeglądarka) → `lumina-repo` → lustro LUMINA → KONIEC albo ALARM w Skrzynce.
-3. Automat robi tylko stronę WWW. CCN, Firestore (aplikacja, LUMINA, cclite), WhatsApp i Facebook dalej robią agenci według procedury JOMA.
+2. Od **2026-12-05** głównym automatem o **00:05 i 00:35** czasu polskiego (bez udziału lokalnego PC Dowódcy) jest workflow `.github/workflows/kc-autopublikacja-chmura.yml`, który uruchamia `scripts/kurs-codzienny/autopublikacja.mjs --produkcja` (WWW: generator → 3 testy → commit → push → wdrożenie z czystego drzewa → sprawdzenie produkcji → `lumina-repo`) oraz `scripts/kurs-codzienny/rozwazanie-firestore.mjs` (aplikacja „Dobrze, że jesteś”, Mission Control, LUMINA — idempotentnie).
+3. Lokalne zadania PC (`KC-Autopublikacja`) działają jako idempotentny zapas. CCN, cclite, WhatsApp i Facebook są poza automatem i obsługiwane według procedury JOMA.
 
 ## Ręcznie
 ```

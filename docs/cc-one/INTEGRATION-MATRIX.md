@@ -89,3 +89,40 @@ Legenda: ✅ `BOUND` (skrypt podpięty w HTML) | ❌ `MISSING` (brak podpięcia)
 | Analityka | Zdarzenia WhiteNet przez ccTrack wyłącznie po rozpoznaniu zgody. Wysyłka GA4 wymaga weryfikacji. |
 | Moderacja | Prywatna kolejka D1 w istniejącej infrastrukturze. Obsługa redakcyjna przez klienta D1. |
 | Lumina, Messenger, powiadomienia i AI dla Jezusa | Kolejne integracje. W katalogu nie jest wymagane konto. |
+
+---
+
+## Google Colab MCP (Antigravity, ZERO COST — 2026-12-05)
+
+| Usługa / Aspekt | Status i zasady integracji |
+|---|---|
+| **Serwer MCP (`colab-mcp`)** | Zainstalowany oficjalny pakiet `colab-mcp v1.0.1` (`b9ab3899` z `https://github.com/googlecolab/colab-mcp`, `cpython-3.13.13` przez `uv`) w globalnym `mcp_config.json` Antigravity. |
+| **Pozostałe serwery MCP** | Wszystkie 3 dotychczasowe integracje (`cloudflare-docs`, `cc-shared-memory`, `skrzynka-cc`) zachowane bez zmian i zweryfikowane (`cc_system_health: HEALTHY`, `skrzynka_dyzur: antigravity`). |
+| **Test połączenia i Python** | **PASS (live):** `open_colab_browser_connection` -> `true` (odblokowane 8 narzędzi notatnika), wykonanie komórki w Colab (`Python 3.13.18`, `Linux-6.6.159+`, `2 CPU`, `~12,67 GiB RAM`). |
+| **Test GPU i audio** | **PASS (ZERO COST):** Domyślny darmowy runtime Colab startuje na CPU (`torch 2.14.1+cpu`, `CUDA_AVAILABLE: False`; opcjonalne bezpłatne T4 GPU wybierane ręcznie w UI Colab bez Compute Units). Przetwarzanie audio WAV (`44100 Hz`, fade + normalizacja `-1.0 dBFS`) i konwersja MP3 (`ffmpeg 6.1.1`) wykonane poprawnie w Colab. |
+| **5 testów praktycznych (Python, Drive, Muzyka, Wideo 1080p, Tło)** | **PASS (live 2026-12-05):** TEST 1 Python (`1000×1000` NumPy `57.31 ms`, dysk `225.73 GiB`), TEST 2 Google Drive (`/content/drive/MyDrive/CC_Colab_MCP_Tests/`, `sha256_match: true`), TEST 3 batch audio `ffmpeg` `-16 LUFS` / `MP3 320 kbps` (2 pliki w `1.72 s` + zapis na Drive), TEST 4 film `1920×1080 H.264 + AAC` (`15.85 s`, `515064 B` + zapis na Drive), TEST 5 proces w tle (`PID 3850`, `10` wpisów na Drive). **Ważne ograniczenie bez PC:** darmowy tier Colab przerywa VM po wyłączeniu PC/zamknięciu Chrome (brak płatnego Background Execution z Pro+); do produkcji bez PC w ZERO COST rekomendowane są **Kaggle („Save & Run All”)** lub **GitHub Actions**. |
+| **Ograniczenia i bezpieczeństwo** | Wymaga otwartej zalogowanej karty Chrome i potwierdzenia parowania w 60 s; 1 aktywna sesja na raz; bezwzględny tryb ZERO COST (bez Colab Pro / GCP Billing) oraz zakaz wysyłania sekretów/PII. Pełna instrukcja i raport w prywatnym `JOMA_SHARED_MEMORY/CC_COLAB_MCP_INTEGRACJA_2026-12-05.md`. |
+
+---
+
+## CC Cloud Computing — Etap 2 (ZERO COST, 2026-12-05)
+
+| Komponent / Test | Status i szczegóły techniczne |
+|---|---|
+| **Kaggle Notebooks (praca po wyłączeniu PC)** | **READY_AWAITING_KAGGLE_TOKEN:** Zainstalowano `Kaggle CLI 2.2.5` (`uv`, Python `3.13`), utworzono pakiet `cloudflare/cc-cloud-compute/kaggle/` (`kernel-metadata.json` `is_private: true`, `render_compilation_60m.py`, `push_kaggle_job.mjs --dry-run` PASS). Zdalne uruchamianie po wyłączeniu PC (do 12 h/run, 4 vCPU/~29 GB RAM, do 30 h/tydz. darmowego GPU T4) wymaga jednorazowego wgrania `~/.kaggle/kaggle.json` przez właściciela. |
+| **Test produkcyjny 60-min Full HD -> Google Drive** | **PASS (live w Colab, ZERO COST):** Wygenerowano kompilację `cc_etap2_60min_compilation_1080p.mp4` (6 rozdziałów × 10 min = `3600.523 s`, `1920×1080`, `h264`, `24 fps`, `aac`, `44100 Hz`, stereo `-16 LUFS`, `124 008 844 B`, `275.5 kbps`) w `457.15 s`, zapisano na Dysku Google (`/content/drive/MyDrive/CC_Colab_MCP_Tests/etap2_60min/`) z weryfikacją SHA-256 (`16001b5ae4744750fa881a51a661f8007c8d53fc1c649ea4da7488386620b3c9`) oraz potwierdzono idempotencję (`IDEMPOTENT_SKIP`). |
+| **GitHub Actions & Cloudflare Cron Triggers** | **ZWERYFIKOWANE GOTOWE (szablony):** Oba publiczne repozytoria CC (`private=False`) mają nielimitowane darmowe minuty `ubuntu-latest` (do 6 h/job); `wrangler 4.157.0` zalogowany na konto Free Plan (`cc-support-db`). Szablony orkiestracji i dispatchera D1->GitHub znajdują się w `cloudflare/cc-cloud-compute/triggers/` (nieaktywowane na produkcji bez zgody L0). |
+| **Centralna kolejka CC-ONE i zabezpieczenia** | **PASS (`6/6` testów):** Schemat `cloudflare/cc-cloud-compute/queue/schema.sql` (`cc_cloud_jobs`, `cc_cloud_quota_ledger`, `cc_cloud_audit_log`) i `cloud_queue_manager.mjs` wymuszają `idempotency_key UNIQUE`, checkpointing/lease recovery, miękki limit darmowy GPU (`24 h / 30 h` -> `PAUSED_QUOTA`), zakaz `paidTierAllowed` oraz twardą blokadę publikacji testów (`publishPublic=false`, wykluczenie z `.pages-release`). Pełny raport: `JOMA_SHARED_MEMORY/CC_CLOUD_COMPUTING_ETAP2_2026-12-05.md`. |
+
+---
+
+## CC Cloud Computing — Etap 3 (Faza A + Faza B DONE, 2026-12-05)
+
+| Moduł / Wymaganie | Status i szczegóły techniczne |
+|---|---|
+| **CC Media Factory (`media-factory/`)** | **PASS:** Formaty `16:9` (`1920×1080`), `9:16` (`1080×1920`), `1:1` (`1080×1080`); niezmodyfikowane oryginalne logotypy z `logo_registry.json` (`10/10` SHA-256 `unmodified: true`); bramka YPP i wkładu twórczego człowieka (`creative_brief`); brak autopublikacji (`AWAITING_L0_APPROVAL`). |
+| **Kontrola jakości A/V i anty-duplikaty** | **PASS:** `qc_validator.py` -> `QC_PASS` (`3/3` formaty, `mean_volume: -19.1 dB`, `max_volume: -11.1 dB`); ochrona przed duplikatami `DUPLICATE_BLOCKED` (`content_fingerprint` + `idempotencyKey`). |
+| **Pilotaż kolejki CC-ONE & Zlecenia Agentów** | **PASS:** `agent_order_bridge.mjs` + pilotaż na `C:\CC-Private\CloudQueue\cc-cloud-pilot.sqlite` (zlecenia `codex`/`claude`/`openbot`, deduplikacja między agentami, `COMPLETED` z manifestem `AWAITING_L0_APPROVAL`). |
+| **Higiena sekretów, Zasoby, GH/CF Triggers** | **PASS (`9/9` testów):** `secret_hygiene_check.mjs` (`0` wycieków), `.gitignore` zaktualizowany, `quota_report.mjs` (`WITHIN_FREE_TIER`), `deploy_triggers_preflight.mjs` (`PREFLIGHT_PASS_AWAITING_L0_DEPLOY_APPROVAL`). |
+| **Faza B: Autoryzacja Kaggle, `rclone` i test bez PC** | **PASS (2026-12-05):** `kaggle.json` z blokadą NTFS ACL (`READY_FOR_REMOTE_PUSH`), zdalny kernel `cezaryrogowski/cc-cloud-compilation-60m` = `COMPLETE` w chmurze Kaggle (`265,29 s` render, `3,04 s` concat, `124 008 844 B`, `3600,523 s`, `1920×1080 h264/aac 44,1 kHz`, zgodny `sha256: 4b83674a…3b173d0`). `rclone` (`gdrive_public:`): token OAuth odnowiony, odczyt OK (`5 TiB` / `3.052 TiB` wolne, tryb `drive.readonly`). Raport: `JOMA_SHARED_MEMORY/CC_CLOUD_COMPUTING_ETAP3_2026-12-05.md`. |
+| **Chmurowa autopublikacja rozważań (`kc-autopublikacja-chmura.yml` + `rozwazanie-firestore.mjs`)** | **PARTIAL — czeka na prawidłowy `CLOUDFLARE_API_TOKEN`:** Workflow (`00:05`/`00:35` PL) i skrypt Firestore (`6/6` testów, `app/MC/LUMINA` idempotentnie + blokada daty) wdrożone w repo; `LUMINA_DEPLOY_KEY` (`lumina-repo: dostęp OK`), `FIREBASE_SA_*` i `CLOUDFLARE_ACCOUNT_ID` działają; generator KC naprawiony (`20261203_svg3`, `#0E0E0E/#181818`). W przebiegu `47559867955` krok Firestore zwrócił `PROBA_OK`, natomiast kontrola `CLOUDFLARE_API_TOKEN` odrzuciła zapisany token błędem `400 / code 9106` i `code 6003/6111 (Invalid format for Authorization header)` — do aktywacji WWW w chmurze wymagane jest wklejenie świeżego tokenu Cloudflare (`Pages: Edit`) przez L0. |
