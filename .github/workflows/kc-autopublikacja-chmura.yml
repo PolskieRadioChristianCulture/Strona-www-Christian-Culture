@@ -104,6 +104,8 @@ jobs:
         id: www
         if: steps.czas.outputs.ok == 'true'
         env:
+          # Domena główna polskieradio.cc włącza ochronę botową (HTTP 403) dla IP GitHub Actions — produkcję tego samego projektu polskieradio sprawdzamy przez oficjalny adres Pages (*.pages.dev).
+          CC_PRODUKCJA_URL: https://polskieradio.pages.dev
           CC_JOMA_DIR: ${{ runner.temp }}/joma
           CC_LUSTRO_DIR: ''
           TRYB: ${{ github.event_name == 'schedule' && 'produkcja' || inputs.tryb }}
