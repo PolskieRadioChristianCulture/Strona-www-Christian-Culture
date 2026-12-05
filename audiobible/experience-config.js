@@ -433,6 +433,8 @@ const audioBibleConfig = {
     },
     "Genesis:4": {
       "src": "/biblia-audio/audio-en/Book_Of_Genesis_4_1-26_Bible_Audio_CC_EN.mp3",
+      "youtubeId": "tiMBKCiPQz8",
+      "shortsId": "0_y9j7uCvkI",
       "cues": [
         {
           "start": 4,
