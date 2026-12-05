@@ -1,0 +1,129 @@
+name: KC Autopublikacja w chmurze (bez PC Dowódcy)
+
+# Antigravity, 2026-12-05 — polecenie L0: rozważania mają iść automatycznie bez komputera Dowódcy.
+# Publikuje WYŁĄCZNIE zatwierdzone paczki kolejka-publikacji/kurs-codzienny/<RRRR-MM-DD>/ (meta.json: zatwierdzil + zatwierdzono).
+# Kroki: scripts/kurs-codzienny/autopublikacja.mjs (WWW: generator → 3 testy → commit → push → wdrożenie → sprawdzenie produkcji → lumina-repo)
+#        scripts/kurs-codzienny/rozwazanie-firestore.mjs (aplikacja „Dobrze, że jesteś”, Mission Control, LUMINA — idempotentnie).
+# Lokalne zadania KC-Autopublikacja na PC zostają zapasem; generator i zapisy Firestore są idempotentne.
+# Sekrety wyłącznie w GitHub Secrets — nigdy w repo ani w logach. ZERO COST: ubuntu-latest w publicznym repo.
+
+on:
+  schedule:
+    # 00:05 i 00:35 czasu polskiego: zimą (CET) 23:05/23:35 UTC, latem (CEST) 22:05/22:35 UTC.
+    - cron: '5,35 22,23 * * *'
+  workflow_dispatch:
+    inputs:
+      tryb:
+        description: 'proba = bez push/wdrożenia/zapisów; produkcja = pełna publikacja'
+        required: true
+        default: proba
+        type: choice
+        options: [proba, produkcja]
+      data:
+        description: 'Opcjonalnie RRRR-MM-DD (domyślnie dzisiejsza data polska)'
+        required: false
+        default: ''
+
+concurrency:
+  group: kc-autopublikacja
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publikacja:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Bramka czasu (Europe/Warsaw, tylko godzina 0)
+        id: czas
+        run: |
+          H=$(TZ=Europe/Warsaw date +%-H)
+          echo "Godzina w Warszawie: $H"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$H" = "0" ]; then echo "ok=true" >> "$GITHUB_OUTPUT"; else echo "ok=false" >> "$GITHUB_OUTPUT"; echo "Poza oknem 00:xx — koniec."; fi
+
+      - name: Pobierz repozytorium
+        if: steps.czas.outputs.ok == 'true'
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Node.js
+        if: steps.czas.outputs.ok == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - name: Zależności (npm ci, wrangler, firebase-admin, Chromium)
+        if: steps.czas.outputs.ok == 'true'
+        run: |
+          npm ci --ignore-scripts
+          npm install --no-save --ignore-scripts firebase-admin@13
+          npm install -g wrangler@4
+          npx playwright install --with-deps chromium
+
+      - name: Git — tożsamość, odłączony HEAD, remote lumina-repo
+        if: steps.czas.outputs.ok == 'true'
+        env:
+          LUMINA_REPO_TOKEN: ${{ secrets.LUMINA_REPO_TOKEN }}
+        run: |
+          git config user.name "CC Autopublikacja (GitHub Actions)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --quiet --detach origin/main
+          if [ -n "$LUMINA_REPO_TOKEN" ]; then
+            git remote add lumina-repo "https://x-access-token:${LUMINA_REPO_TOKEN}@github.com/PolskieRadioChristianCulture/Lumina-Web-App.git"
+          else
+            echo "::warning::Brak sekretu LUMINA_REPO_TOKEN — push do lumina-repo się nie uda."
+          fi
+
+      - name: Strona WWW — autopublikacja Kursu Codziennego
+        id: www
+        if: steps.czas.outputs.ok == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CC_JOMA_DIR: ${{ runner.temp }}/joma
+          CC_LUSTRO_DIR: ''
+          TRYB: ${{ github.event_name == 'schedule' && 'produkcja' || inputs.tryb }}
+          DATA_WEJSCIE: ${{ inputs.data }}
+        run: |
+          ARGS=()
+          [ "$TRYB" = "produkcja" ] && ARGS+=(--produkcja)
+          [ -n "$DATA_WEJSCIE" ] && ARGS+=(--data "$DATA_WEJSCIE")
+          node scripts/kurs-codzienny/autopublikacja.mjs "${ARGS[@]}"
+
+      - name: Firestore — aplikacja, Mission Control, LUMINA
+        id: firestore
+        if: always() && steps.czas.outputs.ok == 'true'
+        env:
+          FIREBASE_SA_CUDA: ${{ secrets.FIREBASE_SA_CUDA }}
+          FIREBASE_SA_MC: ${{ secrets.FIREBASE_SA_MC }}
+          FIREBASE_SA_LUMINA: ${{ secrets.FIREBASE_SA_LUMINA }}
+          TRYB: ${{ github.event_name == 'schedule' && 'produkcja' || inputs.tryb }}
+          DATA_WEJSCIE: ${{ inputs.data }}
+        run: |
+          ARGS=()
+          [ "$TRYB" != "produkcja" ] && ARGS+=(--proba)
+          [ -n "$DATA_WEJSCIE" ] && ARGS+=(--data "$DATA_WEJSCIE")
+          node scripts/kurs-codzienny/rozwazanie-firestore.mjs "${ARGS[@]}"
+
+      - name: Raport (log i zrzuty produkcji)
+        if: always() && steps.czas.outputs.ok == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: kc-autopublikacja-${{ github.run_id }}
+          path: ${{ runner.temp }}/joma/SKRZYNKA/raporty/
+          retention-days: 14
+          if-no-files-found: ignore
+
+      - name: Alarm do Mission Control przy błędzie
+        if: failure() && steps.czas.outputs.ok == 'true'
+        env:
+          MISSION_CONTROL_WEBHOOK: ${{ secrets.MISSION_CONTROL_WEBHOOK_URL }}
+        run: |
+          if [ -z "$MISSION_CONTROL_WEBHOOK" ]; then echo "Brak MISSION_CONTROL_WEBHOOK_URL — alarm tylko w GitHub (e-mail o nieudanym przebiegu)."; exit 0; fi
+          payload=$(jq -n --arg ts "$(date -u +%Y-%m-%dT%H:%M:%SZ)" --arg run "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
+            '{agent_id:"CC-KC-CLOUD", agent_name:"KC Autopublikacja w chmurze", timestamp:$ts, event_type:"ALARM", status:"FAILED", detail:$run}')
+          curl -sS -X POST -H "Content-Type: application/json" -d "$payload" "$MISSION_CONTROL_WEBHOOK"

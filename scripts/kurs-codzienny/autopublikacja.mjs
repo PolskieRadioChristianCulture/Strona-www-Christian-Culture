@@ -24,9 +24,10 @@ const TERAZ = (!PRODUKCJA && arg('--symuluj-czas')) ? new Date(arg('--symuluj-cz
 const DATA = arg('--data') || dataPolska(TERAZ);
 const DOMENA = 'https://polskieradio.cc';
 const PROJEKT = 'polskieradio';
-const JOMA = 'C:/Users/czark/Desktop/@ICC/Misja CC/JOMA_SHARED_MEMORY';
+// Ścieżki lokalne (PC Dowódcy) — w chmurze (GitHub Actions) nadpisywane zmiennymi CC_JOMA_DIR / CC_LUSTRO_DIR (pusta = brak lustra).
+const JOMA = process.env.CC_JOMA_DIR || 'C:/Users/czark/Desktop/@ICC/Misja CC/JOMA_SHARED_MEMORY';
 const SKRZYNKA = `${JOMA}/SKRZYNKA/narzedzia/skrzynka.mjs`;
-const LUSTRO = 'C:/Users/czark/Desktop/@ICC/LUMINA';
+const LUSTRO = process.env.CC_LUSTRO_DIR ?? 'C:/Users/czark/Desktop/@ICC/LUMINA';
 const NPX = process.platform === 'win32' ? 'npx.cmd' : 'npx';
 const NPM = process.platform === 'win32' ? 'npm.cmd' : 'npm';
 const BLOKADA = path.join(os.tmpdir(), 'cc-kc-autopublikacja.lock');
@@ -114,6 +115,7 @@ async function sprawdzPrzegladarka(url) {
 
 function skrzynka({ temat, tresc, alarm }) {
   if (!PRODUKCJA) { zapiszLog(`(próba) meldunek pominięty: ${temat}`); return; }
+  if (!fs.existsSync(SKRZYNKA)) { zapiszLog(`meldunek pominięty (brak Skrzynki w tym środowisku): ${temat}`); return; }
   const plik = path.join(os.tmpdir(), `kc-auto-${Date.now()}.md`);
   fs.writeFileSync(plik, tresc);
   const a = [SKRZYNKA, 'wyslij', '--od', 'claude', '--do', 'antigravity, codex', '--temat', temat, '--plik', plik, '--typ', 'raport'];
@@ -123,7 +125,7 @@ function skrzynka({ temat, tresc, alarm }) {
 }
 
 function lustro(pliki) {
-  if (!fs.existsSync(LUSTRO)) return 0;
+  if (!LUSTRO || !fs.existsSync(LUSTRO)) return 0;
   for (const p of pliki) {
     fs.mkdirSync(path.dirname(path.join(LUSTRO, p)), { recursive: true });
     fs.copyFileSync(path.join(ROOT, p), path.join(LUSTRO, p));

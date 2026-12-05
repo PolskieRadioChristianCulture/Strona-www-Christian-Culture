@@ -44,8 +44,9 @@ export function daneLekcji(html, n) {
 }
 
 // ── Karty dni (8 plików spisu) ──────────────────────────────────────────────
-const KLASA_DZIS = 'group block p-5 rounded-2xl bg-[#0E121A] border-2 border-brand-gold hover:border-amber-400 hover:bg-[#161B26] transition-all transform hover:-translate-y-1 shadow-xl shadow-black/50 flex flex-col relative ring-1 ring-amber-500/30';
-const KLASA_DOSTEPNA = 'group block p-5 rounded-2xl bg-[#0E121A] border border-brand-gold/40 hover:border-amber-500 hover:bg-[#161B26] transition-all transform hover:-translate-y-1 shadow-lg shadow-black/40 flex flex-col';
+// Paleta Biel + Kinowa Czerń (cc-cinema-bw-wave2/4): #0E0E0E / #181818 — wycofane #0E121A / #161B26 blokowały testy nocnego automatu.
+const KLASA_DZIS = 'group block p-5 rounded-2xl bg-[#0E0E0E] border-2 border-brand-gold hover:border-amber-400 hover:bg-[#181818] transition-all transform hover:-translate-y-1 shadow-xl shadow-black/50 flex flex-col relative ring-1 ring-amber-500/30';
+const KLASA_DOSTEPNA = 'group block p-5 rounded-2xl bg-[#0E0E0E] border border-brand-gold/40 hover:border-amber-500 hover:bg-[#181818] transition-all transform hover:-translate-y-1 shadow-lg shadow-black/40 flex flex-col';
 const ZNACZEK_DZIS = '<span class="px-2 py-0.5 rounded-full bg-amber-500/25 text-amber-300 text-[10px] font-extrabold border border-amber-500/50 animate-pulse">DZISIEJSZA LEKCJA</span>';
 const ZNACZEK_DOSTEPNA = '<span class="px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 text-[10px] font-bold border border-emerald-500/40">DOSTĘPNA TERAZ</span>';
 const KARTA_RE = /<!-- KARTA DZIEŃ (\d+) -->\s*<a href="[^"]*" class="group[^"]*">[\s\S]*?<\/a>/g;
@@ -80,7 +81,8 @@ export function dodajKarte(html, n, iso, d) {
   // 1. Wszystkie karty „DZISIEJSZA LEKCJA” oraz „ZAPOWIEDŹ NA JUTRO” → „DOSTĘPNA TERAZ”.
   for (const k of [...lista].reverse()) {
     if (!k.blok.includes('DZISIEJSZA LEKCJA') && !k.blok.includes('ZAPOWIEDŹ NA JUTRO')) continue;
-    let nowy = k.blok.replace(`class="${KLASA_DZIS}"`, `class="${KLASA_DOSTEPNA}"`);
+    // Klasa karty „dziś” mogła być ręcznie poprawiona (np. inna paleta) — podmieniamy cały atrybut karty, nie tylko dokładny wzorzec.
+    let nowy = k.blok.replace(/(<a href="[^"]*" )class="group[^"]*"/, `$1class="${KLASA_DOSTEPNA}"`);
     nowy = nowy.replace(/<span class="px-2 py-0.5 rounded-full [^"]*">(?:DZISIEJSZA LEKCJA|ZAPOWIEDŹ NA JUTRO)<\/span>/g, ZNACZEK_DOSTEPNA);
     out = out.slice(0, k.start) + nowy + out.slice(k.koniec);
   }
