@@ -234,7 +234,10 @@ export function buildV7EpisodesInventory() {
     '6_1-30': 'Jestem PAN: Przymierze Wyzwolenia oraz Rodowód Mojżesza i Aarona',
     '7_1-25': 'Laska Aarona Zamieniona w Węża i Pierwsza Plaga Krwi na Nilu',
     '8_1-32': 'Plagi Żab, Wszy i Much oraz Zatwardziałość Faraona',
-    '9_1-35': 'Zaraza na Stada, Wrzody oraz Plaga Gradu i Ognia'
+    '9_1-35': 'Zaraza na Stada, Wrzody oraz Plaga Gradu i Ognia',
+    '10_1-29': 'Plaga Szarańczy, Trzy Dni Ciemności oraz Światło w Domach Izraela',
+    '11_1-10': 'Zapowiedź Ostatniej Plagi i Różnica Między Egiptem a Izraelem',
+    '12_1-51': 'Pascha PANA, Krew Baranka na Odrzwiach i Wyjście Izraela z Egiptu'
   };
 
   const items = [];
