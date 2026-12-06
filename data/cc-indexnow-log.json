@@ -1,6 +1,51 @@
 {
   "entries": [
     {
+      "timestamp": "2026-12-06T05:01:07.950Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "Bing Direct",
+      "httpStatus": 200,
+      "urlCount": 530
+    },
+    {
+      "timestamp": "2026-12-06T05:01:07.423Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "IndexNow Global",
+      "httpStatus": 200,
+      "urlCount": 530
+    },
+    {
+      "timestamp": "2026-12-06T05:01:05.959Z",
+      "level": "INFO",
+      "event": "INDEXNOW_ENQUEUED",
+      "count": 24,
+      "sampleUrls": [
+        "https://polskieradio.cc/finanse/cbdc-prawo-niedzielne-apokalipsa-13",
+        "https://polskieradio.cc/finanse",
+        "https://polskieradio.cc/news/dlaczego-zal-i-wdziecznosc-moga-wspolistniec-przy-swiatecznym-stole",
+        "https://polskieradio.cc/news/grudniowy-rachunek-sumienia-komu-jestem-winien-przeprosiny",
+        "https://polskieradio.cc/news/sprawozdanie-misyjne-listopad-2026"
+      ]
+    },
+    {
+      "timestamp": "2026-12-04T07:32:19.666Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "Bing Direct",
+      "httpStatus": 200,
+      "urlCount": 1
+    },
+    {
+      "timestamp": "2026-12-04T07:32:19.136Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "IndexNow Global",
+      "httpStatus": 200,
+      "urlCount": 1
+    },
+    {
       "timestamp": "2026-12-04T05:36:29.016Z",
       "level": "INFO",
       "event": "INDEXNOW_SUBMIT_SUCCESS",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:00:02.364Z",
+  "generatedAt": "2026-12-05T06:00:01.820Z",
   "environment": "PRODUCTION",
   "mode": "PRODUCTION_LIVE",
   "autoPublishEnabled": true,
@@ -44,202 +44,6 @@
   "tenDays": [
     {
       "dayIndex": 1,
-      "runDate": "2026-11-24",
-      "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-11-24",
-      "idempotencyKey": "wzn:2026-11-24:day:328",
-      "verse": {
-        "day": 328,
-        "reference": "Księga Przysłów 16:9",
-        "referencePl": "Księga Przysłów 16,9",
-        "text": "Serce człowieka obmyśla swe drogi, ale PAN kieruje jego krokami.",
-        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
-        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
-        "canonicalVerified": true,
-        "sha256": "c097e0a7bd432d17ab5c07251aa435c98f5040538408b5d582c2d9d9bb592b29"
-      },
-      "themeId": "trudne_decyzje",
-      "themeLabel": "Trudne decyzje — Boże prowadzenie i mądrość",
-      "sections": {
-        "hook": "💬 Może właśnie tych słów potrzebujesz, gdy stoisz na rozdrożu.",
-        "verseBlock": "📖 „Serce człowieka obmyśla swe drogi, ale PAN kieruje jego krokami.”\nKsięga Przysłów 16,9 — przekład UBG-2025.",
-        "reflection": "Codziennie podejmujemy dziesiątki wyborów — czasem drobnych, a czasem wpływających na całe lata życia. To biblijne przypomnienie zachęca, by nie ufać wyłącznie chwilowym emocjom czy pierwszym wrażeniom, ale pytać o Bożą mądrość. Zanim dziś podejmiesz ostateczną decyzję, zatrzymaj się na chwilę refleksji w świetle Słowa Bożego.",
-        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Przeczytaj dzisiaj fragment Biblii.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.",
-        "signature": "❤️ Wiadomości z nieba | Christian Culture"
-      },
-      "bodyText": "💬 Może właśnie tych słów potrzebujesz, gdy stoisz na rozdrożu.\n\n📖 „Serce człowieka obmyśla swe drogi, ale PAN kieruje jego krokami.”\nKsięga Przysłów 16,9 — przekład UBG-2025.\n\nCodziennie podejmujemy dziesiątki wyborów — czasem drobnych, a czasem wpływających na całe lata życia. To biblijne przypomnienie zachęca, by nie ufać wyłącznie chwilowym emocjom czy pierwszym wrażeniom, ale pytać o Bożą mądrość. Zanim dziś podejmiesz ostateczną decyzję, zatrzymaj się na chwilę refleksji w świetle Słowa Bożego.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/werset-dnia/generated/werset-day-328-ksiega-przyslow-16-9.jpg",
-      "actionUrl": "https://polskieradio.cc/werset-dnia",
-      "theology": {
-        "ok": true,
-        "passedCount": 10,
-        "totalCount": 10,
-        "checks": [
-          {
-            "id": "source_verified",
-            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
-            "passed": true,
-            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
-          },
-          {
-            "id": "verbatim_quote_preserved",
-            "label": "Dosłowny cytat biblijny zachowany w 100%",
-            "passed": true,
-            "detail": "Księga Przysłów 16,9"
-          },
-          {
-            "id": "five_elements_present",
-            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
-            "passed": true,
-            "detail": "zdania refleksji: 3, długość: 328 zn."
-          },
-          {
-            "id": "publisher_disclosed",
-            "label": "Jawne oznaczenie wydawcy Christian Culture",
-            "passed": true,
-            "detail": "wydawca: Christian Culture"
-          },
-          {
-            "id": "no_supernatural_impersonation",
-            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_prosperity_or_guilt_manipulation",
-            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_unbiblical_jesus_quotes",
-            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_nonbiblical_traditions",
-            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_internal_jargon",
-            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "link_integrity",
-            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
-            "passed": true,
-            "detail": "https://polskieradio.cc/werset-dnia"
-          }
-        ]
-      }
-    },
-    {
-      "dayIndex": 2,
-      "runDate": "2026-11-25",
-      "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-11-25",
-      "idempotencyKey": "wzn:2026-11-25:day:329",
-      "verse": {
-        "day": 329,
-        "reference": "Księga Przysłów 16:18",
-        "referencePl": "Księga Przysłów 16,18",
-        "text": "Pycha poprzedza zgubę, a wyniosły duch – upadek.",
-        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
-        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
-        "canonicalVerified": true,
-        "sha256": "4a11d45f2e0fcbbc225f3cacdffbdc8cfb2e89f010bf38b7b47eac1aba43110f"
-      },
-      "themeId": "relacje",
-      "themeLabel": "Relacje — miłość, pojednanie i przebaczenie",
-      "sections": {
-        "hook": "📩 Dobra relacja zaczyna się od uważnego, pokornego serca.",
-        "verseBlock": "📖 „Pycha poprzedza zgubę, a wyniosły duch – upadek.”\nKsięga Przysłów 16,18 — przekład UBG-2025.",
-        "reflection": "Relacje potrzebują prawdy połączonej z cierpliwością, bo same dobre chęci czasem nie wystarczają. Przykład Jezusa pokazuje, że prawdziwa siła przejawia się w szacunku, przebaczeniu i trosce o drugiego człowieka. Warto dziś świadomie wybrać budowanie zamiast oceniania.",
-        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Podziel się tym przesłaniem z kimś bliskim.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.",
-        "signature": "❤️ Wiadomości z nieba | Christian Culture"
-      },
-      "bodyText": "📩 Dobra relacja zaczyna się od uważnego, pokornego serca.\n\n📖 „Pycha poprzedza zgubę, a wyniosły duch – upadek.”\nKsięga Przysłów 16,18 — przekład UBG-2025.\n\nRelacje potrzebują prawdy połączonej z cierpliwością, bo same dobre chęci czasem nie wystarczają. Przykład Jezusa pokazuje, że prawdziwa siła przejawia się w szacunku, przebaczeniu i trosce o drugiego człowieka. Warto dziś świadomie wybrać budowanie zamiast oceniania.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/werset-dnia/generated/werset-day-329-ksiega-przyslow-16-18.jpg",
-      "actionUrl": "https://polskieradio.cc/werset-dnia",
-      "theology": {
-        "ok": true,
-        "passedCount": 10,
-        "totalCount": 10,
-        "checks": [
-          {
-            "id": "source_verified",
-            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
-            "passed": true,
-            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
-          },
-          {
-            "id": "verbatim_quote_preserved",
-            "label": "Dosłowny cytat biblijny zachowany w 100%",
-            "passed": true,
-            "detail": "Księga Przysłów 16,18"
-          },
-          {
-            "id": "five_elements_present",
-            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
-            "passed": true,
-            "detail": "zdania refleksji: 3, długość: 268 zn."
-          },
-          {
-            "id": "publisher_disclosed",
-            "label": "Jawne oznaczenie wydawcy Christian Culture",
-            "passed": true,
-            "detail": "wydawca: Christian Culture"
-          },
-          {
-            "id": "no_supernatural_impersonation",
-            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_prosperity_or_guilt_manipulation",
-            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_unbiblical_jesus_quotes",
-            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_nonbiblical_traditions",
-            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_internal_jargon",
-            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "link_integrity",
-            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
-            "passed": true,
-            "detail": "https://polskieradio.cc/werset-dnia"
-          }
-        ]
-      }
-    },
-    {
-      "dayIndex": 3,
       "runDate": "2026-11-26",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-11-26",
@@ -337,7 +141,7 @@
       }
     },
     {
-      "dayIndex": 4,
+      "dayIndex": 2,
       "runDate": "2026-11-27",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-11-27",
@@ -435,7 +239,7 @@
       }
     },
     {
-      "dayIndex": 5,
+      "dayIndex": 3,
       "runDate": "2026-11-28",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-11-28",
@@ -533,7 +337,7 @@
       }
     },
     {
-      "dayIndex": 6,
+      "dayIndex": 4,
       "runDate": "2026-11-29",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-11-29",
@@ -631,7 +435,7 @@
       }
     },
     {
-      "dayIndex": 7,
+      "dayIndex": 5,
       "runDate": "2026-11-30",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-11-30",
@@ -729,7 +533,7 @@
       }
     },
     {
-      "dayIndex": 8,
+      "dayIndex": 6,
       "runDate": "2026-12-01",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-01",
@@ -827,7 +631,7 @@
       }
     },
     {
-      "dayIndex": 9,
+      "dayIndex": 7,
       "runDate": "2026-12-02",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-02",
@@ -925,7 +729,7 @@
       }
     },
     {
-      "dayIndex": 10,
+      "dayIndex": 8,
       "runDate": "2026-12-03",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-03",
@@ -976,6 +780,202 @@
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
             "detail": "zdania refleksji: 3, długość: 281 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 9,
+      "runDate": "2026-12-04",
+      "status": "PUBLISHED_LIVE",
+      "postId": "wzn_post_2026-12-04",
+      "idempotencyKey": "wzn:2026-12-04:day:338",
+      "verse": {
+        "day": 338,
+        "reference": "Księga Izajasza 40:8",
+        "referencePl": "Księga Izajasza 40,8",
+        "text": "Trawa usycha, kwiat więdnie, ale słowo naszego Boga trwa na wieki.",
+        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
+        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
+        "canonicalVerified": true,
+        "sha256": "39b65ad6f474705a230b5c4bb0315820803ed6a64c93f7ee01729284257e486a"
+      },
+      "themeId": "relacje",
+      "themeLabel": "Relacje — miłość, pojednanie i przebaczenie",
+      "sections": {
+        "hook": "📩 Dobra relacja zaczyna się od uważnego, pokornego serca.",
+        "verseBlock": "📖 „Trawa usycha, kwiat więdnie, ale słowo naszego Boga trwa na wieki.”\nKsięga Izajasza 40,8 — przekład UBG-2025.",
+        "reflection": "Wiele napięć między ludźmi rodzi się z pośpiechu, uporu lub pragnienia postawienia wyłącznie na swoim. Biblia uczy nas, by kierować się pokorą, mądrością i życzliwością, które otwierają drogę do zgody i zaufania. Jedno spokojne, dobre słowo może dzisiaj odmienić atmosferę w Twoim domu lub pracy.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Zatrzymaj się na chwilę modlitwy.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "📩 Dobra relacja zaczyna się od uważnego, pokornego serca.\n\n📖 „Trawa usycha, kwiat więdnie, ale słowo naszego Boga trwa na wieki.”\nKsięga Izajasza 40,8 — przekład UBG-2025.\n\nWiele napięć między ludźmi rodzi się z pośpiechu, uporu lub pragnienia postawienia wyłącznie na swoim. Biblia uczy nas, by kierować się pokorą, mądrością i życzliwością, które otwierają drogę do zgody i zaufania. Jedno spokojne, dobre słowo może dzisiaj odmienić atmosferę w Twoim domu lub pracy.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/werset-dnia/generated/werset-day-338-ksiega-izajasza-40-8.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "Księga Izajasza 40,8"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 296 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 10,
+      "runDate": "2026-12-05",
+      "status": "PUBLISHED_LIVE",
+      "postId": "wzn_post_2026-12-05",
+      "idempotencyKey": "wzn:2026-12-05:day:339",
+      "verse": {
+        "day": 339,
+        "reference": "Księga Izajasza 40:29",
+        "referencePl": "Księga Izajasza 40,29",
+        "text": "On dodaje siły spracowanemu i przymnaża mocy temu, który nie ma żadnej siły.",
+        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
+        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
+        "canonicalVerified": true,
+        "sha256": "9caabf75f697ae83d575519955fdffabbb0869cc2d38737147f202b2acbb19d0"
+      },
+      "themeId": "zmeczenie",
+      "themeLabel": "Zmęczenie — odpoczynek w Chrystusie",
+      "sections": {
+        "hook": "🤍 Nie musisz wszystkiego dźwigać sam.",
+        "verseBlock": "📖 „On dodaje siły spracowanemu i przymnaża mocy temu, który nie ma żadnej siły.”\nKsięga Izajasza 40,29 — przekład UBG-2025.",
+        "reflection": "W świecie, który oczekuje ciągłej wydajności, łatwo zapomnieć o odpoczynku dla duszy. Pismo Święte przypomina, że prawdziwe wytchnienie rodzi się w zaufaniu Bogu, który zna granice naszych możliwości. Ten dzień może być łagodniejszy, gdy przestaniesz nieść wszystko o własnych siłach.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "🤍 Nie musisz wszystkiego dźwigać sam.\n\n📖 „On dodaje siły spracowanemu i przymnaża mocy temu, który nie ma żadnej siły.”\nKsięga Izajasza 40,29 — przekład UBG-2025.\n\nW świecie, który oczekuje ciągłej wydajności, łatwo zapomnieć o odpoczynku dla duszy. Pismo Święte przypomina, że prawdziwe wytchnienie rodzi się w zaufaniu Bogu, który zna granice naszych możliwości. Ten dzień może być łagodniejszy, gdy przestaniesz nieść wszystko o własnych siłach.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/werset-dnia/generated/werset-day-339-ksiega-izajasza-40-29.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "Księga Izajasza 40,29"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 284 zn."
           },
           {
             "id": "publisher_disclosed",

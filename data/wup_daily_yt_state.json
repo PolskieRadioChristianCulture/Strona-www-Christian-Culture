@@ -3,7 +3,7 @@
   "series": "What's Up Prof? — Walter Veith & Martin Smith (Clash of Minds)",
   "scheduleOffsetHours": 48,
   "dailyCron": "CRON_TZ=Europe/Warsaw 0 15 * * *",
-  "lastRunAt": "2026-12-03T14:28:29.502Z",
+  "lastRunAt": "2026-12-05T17:02:34.824Z",
   "episodes": {
     "1": {
       "seq": 1,
@@ -1098,6 +1098,79 @@
         }
       },
       "scheduledYmd": "2026-12-05",
+      "scheduledTime": "15:00"
+    },
+    "16": {
+      "seq": 16,
+      "epCode": "016",
+      "completed": true,
+      "channels": {
+        "Personality Plus": {
+          "status": "ok",
+          "channelId": "UCSwb927uMg2PxIl_Aakht0Q",
+          "videoUrl": "https://youtu.be/xGJZI9z9La8",
+          "title": "016. The Shaking | Prof. Walter Veith & Martin Smith (What's Up Prof?)",
+          "skipped": false,
+          "publishedAt": "2026-12-05T16:42:00.174Z"
+        },
+        "Biblia Audio Christian Culture": {
+          "status": "ok",
+          "channelId": "UCCqHRCEuSDhlRcvcQ6qM1Kw",
+          "videoUrl": "https://youtu.be/XmwU7aM8o4E",
+          "title": "016. Przesiewanie i duchowe wstrząśnienie | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-05T16:44:44.958Z"
+        },
+        "Werset Dnia - Chrześcijański Serwis Biblijny": {
+          "status": "ok",
+          "channelId": "UCyOvW5DuDLVq5XWFyijgtbw",
+          "videoUrl": "https://youtu.be/pW5x9KrUGfM",
+          "title": "016. Przesiewanie i duchowe wstrząśnienie | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-05T16:47:40.110Z"
+        },
+        "Polskie Radio CHRISTIAN CULTURE": {
+          "status": "ok",
+          "channelId": "UCNnCdsJ-K6FXulZzXZHWkjQ",
+          "videoUrl": "https://youtu.be/v_Me3qwcN9M",
+          "title": "016. Przesiewanie i duchowe wstrząśnienie | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-05T16:50:43.590Z"
+        },
+        "Christian Culture TV": {
+          "status": "ok",
+          "channelId": "UCG5Y4dwJi5436Gu6QH3nNUQ",
+          "videoUrl": "https://youtu.be/bJO7aR1Imbo",
+          "title": "016. Przesiewanie i duchowe wstrząśnienie | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-05T16:53:29.582Z"
+        },
+        "Osobowość +": {
+          "status": "ok",
+          "channelId": "UCHmPxDM2zzlUAf5ZvlotPLw",
+          "videoUrl": "https://youtu.be/15IMDYp_nUY",
+          "title": "016. Przesiewanie i duchowe wstrząśnienie | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-05T16:56:12.704Z"
+        },
+        "CC Women": {
+          "status": "ok",
+          "channelId": "UC-LPFt-vmJCeap746DOWMgw",
+          "videoUrl": "https://youtu.be/cj8nlYN03TI",
+          "title": "016. Przesiewanie i duchowe wstrząśnienie | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-05T16:59:03.914Z"
+        },
+        "CC Men": {
+          "status": "ok",
+          "channelId": "UCUpuq9JS7jitIcm9iBn0jnA",
+          "videoUrl": "https://youtu.be/KkW880jz5x4",
+          "title": "016. Przesiewanie i duchowe wstrząśnienie | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-05T17:02:34.824Z"
+        }
+      },
+      "scheduledYmd": "2026-12-07",
       "scheduledTime": "15:00"
     }
   }

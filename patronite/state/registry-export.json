@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-02T15:00:01.328Z",
+  "exportedAt": "2026-12-04T07:00:01.588Z",
   "flags": [
     {
       "key": "kill_switch",
@@ -14,8 +14,8 @@
       "updated_by": "owner_l0_2026-11-20"
     }
   ],
-  "jobsCount": 5,
-  "zrzutkaJobsCount": 5,
+  "jobsCount": 6,
+  "zrzutkaJobsCount": 6,
   "jobs": [
     {
       "job_id": "PAT-20261123-mission-report",
@@ -696,6 +696,142 @@
           "created_at": "2026-12-02T15:00:00.965Z"
         }
       ]
+    },
+    {
+      "job_id": "PAT-20261204-thank-you",
+      "created_at": "2026-12-04T07:00:01.225Z",
+      "scheduled_for": "2026-12-04T10:00:00+01:00",
+      "prep_at": "2026-12-04T08:00:00+01:00",
+      "series_type": "thank-you",
+      "title": "Dzięki, że jesteś: pokój nadziei na próg kolejnego szabatu",
+      "topic_key": "src-thankyou-bible-ISA-40-31",
+      "content_hash": "e1fcc41c17e59976e6a4fbda7057c87f1deaea2167f816f32320e6eb953d288d",
+      "sources_json": "[{\"sourceName\":\"Uwspółcześniona Biblia Gdańska (polskieradio.cc/werset-dnia)\",\"sourceRef\":\"data/bible/szukaj-ubg.json#ISA:40:31\",\"verifiedDate\":\"2026-12-04\",\"status\":\"ZREALIZOWANE\",\"publicUrl\":\"https://polskieradio.cc/werset-dnia\",\"claim\":\"Nadzieja w Chrystusie i spokojne wejście w dzień Pańskiego odpoczynku (Księga Izajasza 40:31)\"}]",
+      "qa_status": "PASS",
+      "qa_details_json": "{\"overallStatus\":\"PASS\",\"passedCount\":12,\"totalCount\":12,\"failedChecks\":[],\"checks\":[{\"id\":\"sources_confirmed\",\"name\":\"Źródła informacji dostępne i potwierdzone\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Potwierdzono 1 źródło(a) faktów.\"},{\"id\":\"language_and_lengths\",\"name\":\"Poprawność językowa oraz limity redakcyjne\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Długości w normie (tytuł 58, zajawka 145, treść 1505).\"},{\"id\":\"no_unverified_promises\",\"name\":\"Brak niepotwierdzonych obietnic, klikbajtu i manipulacji\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw.\"},{\"id\":\"bible_quotes_verified\",\"name\":\"Cytaty biblijne i pełne nazwy ksiąg\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zweryfikowano werset Księga Izajasza 40:31 w UBG-2025.\"},{\"id\":\"mission_doctrine_compliance\",\"name\":\"Zgodność doktrynalna i misyjna Christian Culture\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego.\"},{\"id\":\"graphic_dimensions\",\"name\":\"Grafika 1068 × 630 px i limit 10 MB\",\"passed\":true,\"status\":\"PASS\",\"message\":\"1068×630 png, 910 KB\"},{\"id\":\"logo_integrity\",\"name\":\"Oryginalne proporcje znaków Christian Culture i Patronite\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Proporcja lockupu nienaruszona (8.625).\"},{\"id\":\"safe_zones_and_alt\",\"name\":\"Napisy w bezpiecznych strefach + tekst alternatywny obrazu\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Strefa bezpieczna y<=378 (limit 495).\"},{\"id\":\"copyright_and_privacy\",\"name\":\"Prawa autorskie fotografii i ochrona prywatności\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zatwierdzone źródło foto CC: images/ogloszenia-hero.jpg\"},{\"id\":\"links_valid\",\"name\":\"Weryfikacja poprawności wszystkich odnośników\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zweryfikowano 1 link(i) w repozytorium polskieradio.cc.\"},{\"id\":\"not_duplicate\",\"name\":\"Brak powtórzeń z ostatnich 30 dni\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Temat i treść unikalne w oknie 30 dni.\"},{\"id\":\"visibility_config\",\"name\":\"Poprawna konfiguracja widoczności posta\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Widoczność ustawiona na: PUBLICZNY\"}]}",
+      "graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\drafts\\PAT-20261204-thank-you\\graphic-1068x630.png",
+      "square_graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\drafts\\PAT-20261204-thank-you\\promo-1080x1080.png",
+      "visibility": "PUBLICZNY",
+      "publish_status": "SZKIC",
+      "published_url": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\drafts\\PAT-20261204-thank-you",
+      "remote_post_id": "PAT-20261204-thank-you",
+      "verified_at": "2026-12-04T07:00:01.222Z",
+      "error_code": null,
+      "attempts": 1,
+      "sources": [
+        {
+          "sourceName": "Uwspółcześniona Biblia Gdańska (polskieradio.cc/werset-dnia)",
+          "sourceRef": "data/bible/szukaj-ubg.json#ISA:40:31",
+          "verifiedDate": "2026-12-04",
+          "status": "ZREALIZOWANE",
+          "publicUrl": "https://polskieradio.cc/werset-dnia",
+          "claim": "Nadzieja w Chrystusie i spokojne wejście w dzień Pańskiego odpoczynku (Księga Izajasza 40:31)"
+        }
+      ],
+      "qaDetails": {
+        "overallStatus": "PASS",
+        "passedCount": 12,
+        "totalCount": 12,
+        "failedChecks": [],
+        "checks": [
+          {
+            "id": "sources_confirmed",
+            "name": "Źródła informacji dostępne i potwierdzone",
+            "passed": true,
+            "status": "PASS",
+            "message": "Potwierdzono 1 źródło(a) faktów."
+          },
+          {
+            "id": "language_and_lengths",
+            "name": "Poprawność językowa oraz limity redakcyjne",
+            "passed": true,
+            "status": "PASS",
+            "message": "Długości w normie (tytuł 58, zajawka 145, treść 1505)."
+          },
+          {
+            "id": "no_unverified_promises",
+            "name": "Brak niepotwierdzonych obietnic, klikbajtu i manipulacji",
+            "passed": true,
+            "status": "PASS",
+            "message": "Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw."
+          },
+          {
+            "id": "bible_quotes_verified",
+            "name": "Cytaty biblijne i pełne nazwy ksiąg",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zweryfikowano werset Księga Izajasza 40:31 w UBG-2025."
+          },
+          {
+            "id": "mission_doctrine_compliance",
+            "name": "Zgodność doktrynalna i misyjna Christian Culture",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego."
+          },
+          {
+            "id": "graphic_dimensions",
+            "name": "Grafika 1068 × 630 px i limit 10 MB",
+            "passed": true,
+            "status": "PASS",
+            "message": "1068×630 png, 910 KB"
+          },
+          {
+            "id": "logo_integrity",
+            "name": "Oryginalne proporcje znaków Christian Culture i Patronite",
+            "passed": true,
+            "status": "PASS",
+            "message": "Proporcja lockupu nienaruszona (8.625)."
+          },
+          {
+            "id": "safe_zones_and_alt",
+            "name": "Napisy w bezpiecznych strefach + tekst alternatywny obrazu",
+            "passed": true,
+            "status": "PASS",
+            "message": "Strefa bezpieczna y<=378 (limit 495)."
+          },
+          {
+            "id": "copyright_and_privacy",
+            "name": "Prawa autorskie fotografii i ochrona prywatności",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zatwierdzone źródło foto CC: images/ogloszenia-hero.jpg"
+          },
+          {
+            "id": "links_valid",
+            "name": "Weryfikacja poprawności wszystkich odnośników",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zweryfikowano 1 link(i) w repozytorium polskieradio.cc."
+          },
+          {
+            "id": "not_duplicate",
+            "name": "Brak powtórzeń z ostatnich 30 dni",
+            "passed": true,
+            "status": "PASS",
+            "message": "Temat i treść unikalne w oknie 30 dni."
+          },
+          {
+            "id": "visibility_config",
+            "name": "Poprawna konfiguracja widoczności posta",
+            "passed": true,
+            "status": "PASS",
+            "message": "Widoczność ustawiona na: PUBLICZNY"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "evidence_id": "PAT-20261204-thank-you-EV-1",
+          "job_id": "PAT-20261204-thank-you",
+          "claim": "Nadzieja w Chrystusie i spokojne wejście w dzień Pańskiego odpoczynku (Księga Izajasza 40:31)",
+          "status": "ZREALIZOWANE",
+          "source_name": "Uwspółcześniona Biblia Gdańska (polskieradio.cc/werset-dnia)",
+          "source_ref": "data/bible/szukaj-ubg.json#ISA:40:31",
+          "verified_date": "2026-12-04",
+          "created_at": "2026-12-04T07:00:01.226Z"
+        }
+      ]
     }
   ],
   "zrzutkaJobs": [
@@ -1251,6 +1387,120 @@
             "passed": true,
             "status": "PASS",
             "message": "Zweryfikowano 2 link(i) w repozytorium polskieradio.cc."
+          },
+          {
+            "id": "not_duplicate",
+            "name": "Brak powtórzeń z ostatnich 30 dni",
+            "passed": true,
+            "status": "PASS",
+            "message": "Temat i treść unikalne w oknie 30 dni."
+          },
+          {
+            "id": "visibility_config",
+            "name": "Poprawna konfiguracja widoczności posta",
+            "passed": true,
+            "status": "PASS",
+            "message": "Widoczność ustawiona na: PUBLICZNY"
+          }
+        ]
+      }
+    },
+    {
+      "zrzutka_job_id": "ZRZ-20261204-thank-you",
+      "patronite_job_id": "PAT-20261204-thank-you",
+      "fundraiser_code": "rs4g4v",
+      "created_at": "2026-12-04T07:00:01.584Z",
+      "scheduled_for": "2026-12-04T10:00:00+01:00",
+      "prep_at": "2026-12-04T08:00:00+01:00",
+      "series_type": "thank-you",
+      "title": "Dzięki, że jesteś: pokój nadziei na próg kolejnego szabatu",
+      "topic_key": "src-thankyou-bible-ISA-40-31",
+      "content_hash": "9dece92fd041b467c926a8a172ace94d511dba64f99a0dd9c4bcf207627354aa",
+      "qa_status": "PASS",
+      "qa_details_json": "{\"overallStatus\":\"PASS\",\"passedCount\":12,\"totalCount\":12,\"failedChecks\":[],\"checks\":[{\"id\":\"sources_confirmed\",\"name\":\"Źródła informacji dostępne i potwierdzone\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Potwierdzono 1 źródło(a) faktów.\"},{\"id\":\"language_and_lengths\",\"name\":\"Poprawność językowa oraz limity redakcyjne\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Długości w normie (tytuł 58, zajawka 147, treść 1508).\"},{\"id\":\"no_unverified_promises\",\"name\":\"Brak niepotwierdzonych obietnic, klikbajtu i manipulacji\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw.\"},{\"id\":\"bible_quotes_verified\",\"name\":\"Cytaty biblijne i pełne nazwy ksiąg\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zweryfikowano werset Księga Izajasza 40:31 w UBG-2025.\"},{\"id\":\"mission_doctrine_compliance\",\"name\":\"Zgodność doktrynalna i misyjna Christian Culture\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego.\"},{\"id\":\"graphic_dimensions\",\"name\":\"Grafika 1068 × 630 px i limit 10 MB\",\"passed\":true,\"status\":\"PASS\",\"message\":\"1068×630 png, 908 KB\"},{\"id\":\"logo_integrity\",\"name\":\"Oryginalne proporcje znaków Christian Culture i Zrzutka.pl\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Proporcja lockupu nienaruszona (8.625).\"},{\"id\":\"safe_zones_and_alt\",\"name\":\"Napisy w bezpiecznych strefach + tekst alternatywny obrazu\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Strefa bezpieczna y<=378 (limit 495).\"},{\"id\":\"copyright_and_privacy\",\"name\":\"Prawa autorskie fotografii i ochrona prywatności\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zatwierdzone źródło foto CC: images/ogloszenia-hero.jpg\"},{\"id\":\"links_valid\",\"name\":\"Weryfikacja poprawności wszystkich odnośników\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zweryfikowano 1 link(i) w repozytorium polskieradio.cc.\"},{\"id\":\"not_duplicate\",\"name\":\"Brak powtórzeń z ostatnich 30 dni\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Temat i treść unikalne w oknie 30 dni.\"},{\"id\":\"visibility_config\",\"name\":\"Poprawna konfiguracja widoczności posta\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Widoczność ustawiona na: PUBLICZNY\"}]}",
+      "graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\zrzutka\\drafts\\ZRZ-20261204-thank-you\\graphic-1068x630.png",
+      "square_graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\zrzutka\\drafts\\ZRZ-20261204-thank-you\\promo-1080x1080.png",
+      "publish_status": "SZKIC",
+      "published_url": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\zrzutka\\drafts\\ZRZ-20261204-thank-you",
+      "remote_update_id": "ZRZ-20261204-thank-you",
+      "verified_at": "2026-12-04T07:00:01.583Z",
+      "error_code": null,
+      "attempts": 1,
+      "qaDetails": {
+        "overallStatus": "PASS",
+        "passedCount": 12,
+        "totalCount": 12,
+        "failedChecks": [],
+        "checks": [
+          {
+            "id": "sources_confirmed",
+            "name": "Źródła informacji dostępne i potwierdzone",
+            "passed": true,
+            "status": "PASS",
+            "message": "Potwierdzono 1 źródło(a) faktów."
+          },
+          {
+            "id": "language_and_lengths",
+            "name": "Poprawność językowa oraz limity redakcyjne",
+            "passed": true,
+            "status": "PASS",
+            "message": "Długości w normie (tytuł 58, zajawka 147, treść 1508)."
+          },
+          {
+            "id": "no_unverified_promises",
+            "name": "Brak niepotwierdzonych obietnic, klikbajtu i manipulacji",
+            "passed": true,
+            "status": "PASS",
+            "message": "Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw."
+          },
+          {
+            "id": "bible_quotes_verified",
+            "name": "Cytaty biblijne i pełne nazwy ksiąg",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zweryfikowano werset Księga Izajasza 40:31 w UBG-2025."
+          },
+          {
+            "id": "mission_doctrine_compliance",
+            "name": "Zgodność doktrynalna i misyjna Christian Culture",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego."
+          },
+          {
+            "id": "graphic_dimensions",
+            "name": "Grafika 1068 × 630 px i limit 10 MB",
+            "passed": true,
+            "status": "PASS",
+            "message": "1068×630 png, 908 KB"
+          },
+          {
+            "id": "logo_integrity",
+            "name": "Oryginalne proporcje znaków Christian Culture i Zrzutka.pl",
+            "passed": true,
+            "status": "PASS",
+            "message": "Proporcja lockupu nienaruszona (8.625)."
+          },
+          {
+            "id": "safe_zones_and_alt",
+            "name": "Napisy w bezpiecznych strefach + tekst alternatywny obrazu",
+            "passed": true,
+            "status": "PASS",
+            "message": "Strefa bezpieczna y<=378 (limit 495)."
+          },
+          {
+            "id": "copyright_and_privacy",
+            "name": "Prawa autorskie fotografii i ochrona prywatności",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zatwierdzone źródło foto CC: images/ogloszenia-hero.jpg"
+          },
+          {
+            "id": "links_valid",
+            "name": "Weryfikacja poprawności wszystkich odnośników",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zweryfikowano 1 link(i) w repozytorium polskieradio.cc."
           },
           {
             "id": "not_duplicate",

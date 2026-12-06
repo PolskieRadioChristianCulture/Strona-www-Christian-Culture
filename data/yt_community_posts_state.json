@@ -356,8 +356,114 @@
           "failedAt": "2026-12-03T11:10:30.205Z"
         }
       }
+    },
+    "2026-12-04": {
+      "type": "poll",
+      "id": "poll_prayer_focus",
+      "channels": {
+        "Osobowość +": {
+          "status": "ok",
+          "channelId": "UCHmPxDM2zzlUAf5ZvlotPLw",
+          "type": "poll",
+          "url": "https://www.youtube.com/channel/UCHmPxDM2zzlUAf5ZvlotPLw/posts",
+          "publishedAt": "2026-12-04T11:00:48.338Z"
+        },
+        "Christian Culture TV": {
+          "status": "ok",
+          "channelId": "UCG5Y4dwJi5436Gu6QH3nNUQ",
+          "type": "poll",
+          "url": "https://www.youtube.com/channel/UCG5Y4dwJi5436Gu6QH3nNUQ/posts",
+          "publishedAt": "2026-12-04T11:01:21.991Z"
+        },
+        "Polskie Radio CHRISTIAN CULTURE": {
+          "status": "ok",
+          "channelId": "UCNnCdsJ-K6FXulZzXZHWkjQ",
+          "type": "poll",
+          "url": "https://www.youtube.com/channel/UCNnCdsJ-K6FXulZzXZHWkjQ/posts",
+          "publishedAt": "2026-12-04T11:01:54.563Z"
+        },
+        "CC Women": {
+          "status": "ok",
+          "channelId": "UC-LPFt-vmJCeap746DOWMgw",
+          "type": "poll",
+          "url": "https://www.youtube.com/channel/UC-LPFt-vmJCeap746DOWMgw/posts",
+          "publishedAt": "2026-12-04T11:02:26.393Z"
+        },
+        "CC Men": {
+          "status": "ok",
+          "channelId": "UCUpuq9JS7jitIcm9iBn0jnA",
+          "type": "poll",
+          "url": "https://www.youtube.com/channel/UCUpuq9JS7jitIcm9iBn0jnA/posts",
+          "publishedAt": "2026-12-04T11:02:58.385Z"
+        },
+        "Werset Dnia - Chrześcijański Serwis Biblijny": {
+          "status": "error",
+          "channelId": "UCyOvW5DuDLVq5XWFyijgtbw",
+          "error": "Brak formularza tworzenia posta na karcie /posts (kanał może wymagać włączenia zakładki Posty lub nie przełączył konta).",
+          "failedAt": "2026-12-04T11:03:18.016Z"
+        },
+        "Biblia Audio Christian Culture": {
+          "status": "error",
+          "channelId": "UCCqHRCEuSDhlRcvcQ6qM1Kw",
+          "error": "Brak formularza tworzenia posta na karcie /posts (kanał może wymagać włączenia zakładki Posty lub nie przełączył konta).",
+          "failedAt": "2026-12-04T11:03:37.595Z"
+        }
+      }
+    },
+    "2026-12-05": {
+      "type": "image",
+      "id": "promo_apokalipsa_dpd",
+      "channels": {
+        "Osobowość +": {
+          "status": "ok",
+          "channelId": "UCHmPxDM2zzlUAf5ZvlotPLw",
+          "type": "image",
+          "url": "https://www.youtube.com/channel/UCHmPxDM2zzlUAf5ZvlotPLw/posts",
+          "publishedAt": "2026-12-05T11:01:00.047Z"
+        },
+        "Christian Culture TV": {
+          "status": "ok",
+          "channelId": "UCG5Y4dwJi5436Gu6QH3nNUQ",
+          "type": "image",
+          "url": "https://www.youtube.com/channel/UCG5Y4dwJi5436Gu6QH3nNUQ/posts",
+          "publishedAt": "2026-12-05T11:01:41.464Z"
+        },
+        "Polskie Radio CHRISTIAN CULTURE": {
+          "status": "ok",
+          "channelId": "UCNnCdsJ-K6FXulZzXZHWkjQ",
+          "type": "image",
+          "url": "https://www.youtube.com/channel/UCNnCdsJ-K6FXulZzXZHWkjQ/posts",
+          "publishedAt": "2026-12-05T11:02:17.874Z"
+        },
+        "CC Women": {
+          "status": "ok",
+          "channelId": "UC-LPFt-vmJCeap746DOWMgw",
+          "type": "image",
+          "url": "https://www.youtube.com/channel/UC-LPFt-vmJCeap746DOWMgw/posts",
+          "publishedAt": "2026-12-05T11:02:53.850Z"
+        },
+        "CC Men": {
+          "status": "ok",
+          "channelId": "UCUpuq9JS7jitIcm9iBn0jnA",
+          "type": "image",
+          "url": "https://www.youtube.com/channel/UCUpuq9JS7jitIcm9iBn0jnA/posts",
+          "publishedAt": "2026-12-05T11:03:28.266Z"
+        },
+        "Werset Dnia - Chrześcijański Serwis Biblijny": {
+          "status": "error",
+          "channelId": "UCyOvW5DuDLVq5XWFyijgtbw",
+          "error": "Brak formularza tworzenia posta na karcie /posts (kanał może wymagać włączenia zakładki Posty lub nie przełączył konta).",
+          "failedAt": "2026-12-05T11:03:48.201Z"
+        },
+        "Biblia Audio Christian Culture": {
+          "status": "error",
+          "channelId": "UCCqHRCEuSDhlRcvcQ6qM1Kw",
+          "error": "Brak formularza tworzenia posta na karcie /posts (kanał może wymagać włączenia zakładki Posty lub nie przełączył konta).",
+          "failedAt": "2026-12-05T11:04:07.895Z"
+        }
+      }
     }
   },
-  "promoIndex": 1,
-  "pollIndex": 1
+  "promoIndex": 2,
+  "pollIndex": 2
 }

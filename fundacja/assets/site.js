@@ -88,15 +88,7 @@
     track.after(clone);
   }
 
-  /* ---------- licznik kwoty ---------- */
   const fmt = n => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0') + ' zł';
-  function countUp(el) {
-    const end = +el.dataset.count;
-    if (reduce) { el.textContent = fmt(end); return; }
-    const t0 = performance.now(), dur = 1800;
-    const step = t => { const k = Math.min(1, (t - t0) / dur); el.textContent = fmt(end * (1 - Math.pow(1 - k, 4))); if (k < 1) requestAnimationFrame(step); };
-    requestAnimationFrame(step);
-  }
 
   /* ---------- reveal przy przewijaniu ---------- */
   const io = new IntersectionObserver(entries => {
@@ -105,7 +97,6 @@
       const el = en.target;
       el.classList.add('in');
       io.unobserve(el);
-      const amt = $('[data-count]', el); if (amt) countUp(amt);
       if (el.classList.contains('tilt')) setTimeout(() => el.classList.add('settled'), 1300);
     }
   }, { threshold: 0, rootMargin: '0px 0px -8% 0px' });
@@ -216,6 +207,7 @@
     if (!data || typeof data.raisedPln !== 'number' || typeof data.goalPln !== 'number') return;
     const raisedEl = $('#fund-raised');
     const goalEl = $('#fund-goal');
+    const budgetGoalEl = $('#fund-budget-goal');
     const pctEl = $('#fund-pct');
     const fillEl = $('#fund-bar-fill');
     const barEl = $('#fund-bar');
@@ -231,6 +223,7 @@
 
     if (raisedEl) raisedEl.textContent = fmt(data.raisedPln);
     if (goalEl) goalEl.textContent = fmt(data.goalPln);
+    if (budgetGoalEl) budgetGoalEl.textContent = fmt(data.goalPln);
     if (pctEl) pctEl.textContent = pctDisplay + '%';
     if (fillEl) fillEl.style.width = barWidth + '%';
     if (barEl) {

@@ -396,6 +396,14 @@ footer{border-top:1px solid var(--line);background:var(--bg2)}
 }
 @media(max-width:600px){
   .wrap{padding-inline:16px}
+  .hero{--cy:128px}
+  .hero .emblem-stage{width:128px}
+  .hero-inner{padding-top:205px}
+  .hero-copy{display:flex;flex-direction:column;align-items:flex-start}
+  .hero .pill{margin-bottom:14px}
+  .hero .actions{width:100%}
+  .hero .lead{order:1;margin:20px 0 0}
+  .hero .triad{order:2}
   .cards{grid-template-columns:1fr}
   .actions .btn{width:100%}
   .panel{padding:22px}

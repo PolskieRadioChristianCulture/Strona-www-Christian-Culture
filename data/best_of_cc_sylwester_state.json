@@ -152,10 +152,194 @@
       "lastSentIso": "2026-12-03T16:15:02.944Z",
       "waveId": "wave-2-wojownik-tuwim",
       "groupName": "Kobieta w Bożym Stylu"
+    },
+    "120363418684194571@g.us": {
+      "lastSentIso": "2026-12-04T10:15:03.413Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "groupName": "Głos Misji - Feedback Christian Culture"
+    },
+    "120363401750409289@g.us": {
+      "lastSentIso": "2026-12-04T10:15:03.413Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "groupName": "Jestem Stróżem Brata Mego"
+    },
+    "120363400858200536@g.us": {
+      "lastSentIso": "2026-12-04T16:15:03.442Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "groupName": "Motywacja przez Wiarę"
+    },
+    "120363255340610112@g.us": {
+      "lastSentIso": "2026-12-04T16:15:03.442Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "groupName": "Mężczyzna w Bożym Stylu"
+    },
+    "120363377519295247@g.us": {
+      "lastSentIso": "2026-12-05T10:15:03.229Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "groupName": "#GlobalCry #GlobalCall"
+    },
+    "120363238048922102@g.us": {
+      "lastSentIso": "2026-12-05T10:15:03.229Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "groupName": "Godne Uwagi!"
+    },
+    "120363365345877732@g.us": {
+      "lastSentIso": "2026-12-05T16:15:02.967Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "groupName": "#DobrzeZeJestes"
+    },
+    "120363378470770606@g.us": {
+      "lastSentIso": "2026-12-05T16:15:02.967Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "groupName": "Teologia Biblijna - Pokój Dyskusji"
     }
   },
   "waNazirLastSentAt": "2026-11-24T15:11:04.555Z",
   "history": [
+    {
+      "timestamp": "2026-12-05T16:15:02.967Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "ymd": "2026-12-05",
+      "x": {
+        "ok": false,
+        "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('main').locator('[data-testid=\"tweetButton\"], [data-testid=\"tweetButtonInline\"]').or(locator('main').getByRole('button', { name: /^(Post|Opublikuj)$/i })).last()\u001b[22m\n\u001b[2m    - locator resolved to <button disabled type=\"button\" data-slot=\"xds-button\" class=\"group x-button transition-colors h-9 text-body [&_svg:not([class*='size-'])]:size-[18px] bg-btn-primary text-inverted hover:bg-btn-primary-hover aria-expanded:bg-btn-primary-hover active:bg-btn-primary-pressed px-4 max-w-full overflow-clip\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    57 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+      },
+      "tablica": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_96h"
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363365345877732@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796487356635_zmb98",
+            "status": "pending"
+          },
+          "name": "#DobrzeZeJestes"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363378470770606@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796487356943_edd8k",
+            "status": "pending"
+          },
+          "name": "Teologia Biblijna - Pokój Dyskusji"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-05T10:15:03.229Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "ymd": "2026-12-05",
+      "x": {
+        "ok": false,
+        "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('main').locator('[data-testid=\"tweetButton\"], [data-testid=\"tweetButtonInline\"]').or(locator('main').getByRole('button', { name: /^(Post|Opublikuj)$/i })).last()\u001b[22m\n\u001b[2m    - locator resolved to <button disabled type=\"button\" data-slot=\"xds-button\" class=\"group x-button transition-colors h-9 text-body [&_svg:not([class*='size-'])]:size-[18px] bg-btn-primary text-inverted hover:bg-btn-primary-hover aria-expanded:bg-btn-primary-hover active:bg-btn-primary-pressed px-4 max-w-full overflow-clip\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    57 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+      },
+      "tablica": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_96h"
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363377519295247@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796465759993_c0zt1",
+            "status": "pending"
+          },
+          "name": "#GlobalCry #GlobalCall"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363238048922102@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796465760389_knyal",
+            "status": "pending"
+          },
+          "name": "Godne Uwagi!"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-04T16:15:03.442Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "ymd": "2026-12-04",
+      "x": {
+        "ok": false,
+        "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('main').locator('[data-testid=\"tweetButton\"], [data-testid=\"tweetButtonInline\"]').or(locator('main').getByRole('button', { name: /^(Post|Opublikuj)$/i })).last()\u001b[22m\n\u001b[2m    - locator resolved to <button disabled type=\"button\" data-slot=\"xds-button\" class=\"group x-button transition-colors h-9 text-body [&_svg:not([class*='size-'])]:size-[18px] bg-btn-primary text-inverted hover:bg-btn-primary-hover aria-expanded:bg-btn-primary-hover active:bg-btn-primary-pressed px-4 max-w-full overflow-clip\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    57 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+      },
+      "tablica": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_96h"
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363400858200536@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796400956216_eo12z",
+            "status": "pending"
+          },
+          "name": "Motywacja przez Wiarę"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363255340610112@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796400956430_vo6lh",
+            "status": "pending"
+          },
+          "name": "Mężczyzna w Bożym Stylu"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-04T10:15:03.413Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "ymd": "2026-12-04",
+      "x": {
+        "ok": false,
+        "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('main').locator('[data-testid=\"tweetButton\"], [data-testid=\"tweetButtonInline\"]').or(locator('main').getByRole('button', { name: /^(Post|Opublikuj)$/i })).last()\u001b[22m\n\u001b[2m    - locator resolved to <button disabled type=\"button\" data-slot=\"xds-button\" class=\"group x-button transition-colors h-9 text-body [&_svg:not([class*='size-'])]:size-[18px] bg-btn-primary text-inverted hover:bg-btn-primary-hover aria-expanded:bg-btn-primary-hover active:bg-btn-primary-pressed px-4 max-w-full overflow-clip\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    57 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+      },
+      "tablica": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_96h"
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363418684194571@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796379359607_8pvp8",
+            "status": "pending"
+          },
+          "name": "Głos Misji - Feedback Christian Culture"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363401750409289@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796379359824_l5fat",
+            "status": "pending"
+          },
+          "name": "Jestem Stróżem Brata Mego"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-03T16:15:02.944Z",
       "waveId": "wave-2-wojownik-tuwim",

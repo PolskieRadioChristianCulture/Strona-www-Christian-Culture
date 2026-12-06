@@ -448,6 +448,102 @@
           "publishedAt": "2026-12-03T07:00:44.313Z"
         }
       }
+    },
+    "12": {
+      "epNum": 12,
+      "title": "APOKALIPSA Dzień Po Dniu - Idealna liczba #012",
+      "channels": {
+        "Biblia Audio Christian Culture": {
+          "status": "error",
+          "channelId": "UCCqHRCEuSDhlRcvcQ6qM1Kw",
+          "error": "locator.setInputFiles: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('ytcp-thumbnail-uploader input#file-loader[accept*=\"image\"], input#file-loader[accept*=\"image\"]').first()\u001b[22m\n\u001b[2m    - locator resolved to <input type=\"file\" hidden=\"true\" id=\"file-loader\" accept=\"image/jpeg,image/png\"/>\u001b[22m\n",
+          "failedAt": "2026-12-04T06:37:59.950Z"
+        },
+        "Werset Dnia - Chrześcijański Serwis Biblijny": {
+          "status": "ok",
+          "channelId": "UCyOvW5DuDLVq5XWFyijgtbw",
+          "videoUrl": "https://youtu.be/G8yeZ_q3Xxs",
+          "publishedAt": "2026-12-04T06:41:28.876Z"
+        },
+        "Christian Culture TV": {
+          "status": "error",
+          "channelId": "UCG5Y4dwJi5436Gu6QH3nNUQ",
+          "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#create-icon, ytcp-button#create-icon, button[aria-label*=\"Utwórz\"], button[aria-label*=\"Create\"]').first()\u001b[22m\n\u001b[2m    - locator resolved to <button title=\"\" tabindex=\"0\" aria-label=\"Utwórz\" aria-disabled=\"false\" class=\"ytcpButtonShapeImplHost ytcpButtonShapeImpl--outline ytcpButtonShapeImpl--mono ytcpButtonShapeImpl--size-m ytcpButtonShapeImpl--icon-leading ytcpButtonShapeImpl--enable-backdrop-filter-experiment\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n",
+          "failedAt": "2026-12-04T06:52:38.028Z"
+        },
+        "Polskie Radio CHRISTIAN CULTURE": {
+          "status": "ok",
+          "channelId": "UCNnCdsJ-K6FXulZzXZHWkjQ",
+          "videoUrl": "https://youtu.be/KZJtvSrM5oc",
+          "publishedAt": "2026-12-04T06:58:51.671Z"
+        },
+        "Osobowość +": {
+          "status": "ok",
+          "channelId": "UCHmPxDM2zzlUAf5ZvlotPLw",
+          "videoUrl": "https://youtu.be/0rWuxLbCHqw",
+          "publishedAt": "2026-12-04T07:16:59.339Z"
+        },
+        "CC Men": {
+          "status": "ok",
+          "channelId": "UCUpuq9JS7jitIcm9iBn0jnA",
+          "videoUrl": "https://youtu.be/cZo4sNNGV8g",
+          "publishedAt": "2026-12-04T07:21:34.249Z"
+        },
+        "CC Women": {
+          "status": "error",
+          "channelId": "UC-LPFt-vmJCeap746DOWMgw",
+          "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#title-textarea #textbox, ytcp-social-suggestions-textbox#title-textarea div[contenteditable=\"true\"]').first()\u001b[22m\n",
+          "failedAt": "2026-12-04T07:23:48.445Z"
+        }
+      }
+    },
+    "13": {
+      "epNum": 13,
+      "title": "APOKALIPSA Dzień Po Dniu - Światło w ciemnym świecie #013",
+      "channels": {
+        "Biblia Audio Christian Culture": {
+          "status": "error",
+          "channelId": "UCCqHRCEuSDhlRcvcQ6qM1Kw",
+          "error": "YouTube nie potwierdził publikacji (brak okna udostępniania). Film może być wersją roboczą. Screenshot: youtube_publish_not_confirmed.png",
+          "failedAt": "2026-12-05T06:44:35.682Z"
+        },
+        "Werset Dnia - Chrześcijański Serwis Biblijny": {
+          "status": "ok",
+          "channelId": "UCyOvW5DuDLVq5XWFyijgtbw",
+          "videoUrl": "https://youtu.be/9KKfoDRqPgg",
+          "publishedAt": "2026-12-05T06:46:03.173Z"
+        },
+        "Christian Culture TV": {
+          "status": "ok",
+          "channelId": "UCG5Y4dwJi5436Gu6QH3nNUQ",
+          "videoUrl": "https://youtu.be/1ehnUiJ9Xuo",
+          "publishedAt": "2026-12-05T06:48:14.857Z"
+        },
+        "Polskie Radio CHRISTIAN CULTURE": {
+          "status": "ok",
+          "channelId": "UCNnCdsJ-K6FXulZzXZHWkjQ",
+          "videoUrl": "https://youtu.be/ic6w20L7XJA",
+          "publishedAt": "2026-12-05T06:57:10.649Z"
+        },
+        "Osobowość +": {
+          "status": "ok",
+          "channelId": "UCHmPxDM2zzlUAf5ZvlotPLw",
+          "videoUrl": "https://youtu.be/FXUnIyUfJ7M",
+          "publishedAt": "2026-12-05T07:01:30.127Z"
+        },
+        "CC Men": {
+          "status": "ok",
+          "channelId": "UCUpuq9JS7jitIcm9iBn0jnA",
+          "videoUrl": "https://youtu.be/OalkA9VvEtc",
+          "publishedAt": "2026-12-05T07:03:34.413Z"
+        },
+        "CC Women": {
+          "status": "ok",
+          "channelId": "UC-LPFt-vmJCeap746DOWMgw",
+          "videoUrl": "https://youtu.be/G53_bT7zORk",
+          "publishedAt": "2026-12-05T07:05:34.531Z"
+        }
+      }
     }
   }
 }
