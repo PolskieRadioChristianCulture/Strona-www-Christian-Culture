@@ -55,9 +55,12 @@ test('brak paczki zwraca czytelny błąd BRAK_PACZKI', () => {
   fs.rmSync(tmp, { recursive: true, force: true });
 });
 
-test('workflow chmurowy: 00:05/00:35 PL, bramka godziny 0, sekrety tylko z GitHub Secrets', () => {
+test('workflow chmurowy: 00:05/00:35 PL + zapasy, bramka 00–10 PL (odporna na opóźnienia), sekrety z GitHub Secrets', () => {
   const yml = fs.readFileSync(new URL('../.github/workflows/kc-autopublikacja-chmura.yml', import.meta.url), 'utf8');
   assert.match(yml, /cron: '5,35 22,23 \* \* \*'/);
+  assert.match(yml, /cron: '15 0,1 \* \* \*'/);
+  assert.match(yml, /cron: '10 7,8 \* \* \*'/);
+  assert.match(yml, /"\$H" -le 10/);
   assert.match(yml, /workflow_dispatch/);
   assert.match(yml, /Europe\/Warsaw/);
   assert.match(yml, /secrets\.CLOUDFLARE_API_TOKEN/);
