@@ -119,10 +119,27 @@ const TILE_CATALOG = Object.freeze([
   }
 ]);
 
+const BOOK_SHORT_TABS = Object.freeze({
+  rules: 'Zasady',
+  devotion: 'Słowo',
+  biblePlan: 'Biblia 66',
+  prayer: 'Modlitwa',
+  tasksHabits: 'Priorytety',
+  lifeEvening: 'Życie',
+  monthPlan: 'Miesiąc',
+  goals: 'Cele 2027',
+  yearCal: 'Rok 2027',
+  printQr: 'Druk A5',
+  radio: 'Radio',
+  ecosystem: 'Ekosystem'
+});
+
 const state = {
   monthIndex: 0,
   day: 1,
-  activeTileId: null, // null = ekran główny siatki kafli; string = jeden aktywny kafel na ekranie
+  activeTileId: 'rules', // Domyślnie Strona 1 (Zasady ogólne) w poziomym organizerze
+  programmaticScrollUntil: 0,
+  scrollSyncTimer: null,
   prefs: {
     edition: 'kobieta',
     theme: 'light',
@@ -295,9 +312,8 @@ function applyAppearanceAndEdition() {
   const mq = getMonthlyReflectionQuestions(ed).find((q) => q.key === 'summary_service');
   if (mq) el('monthlyServiceQuestionLabel').textContent = mq.label;
 
-  if (state.activeTileId === null) {
-    renderTilesGrid();
-  }
+  renderBookTabsStrip();
+  renderDrawerOrganizerShortcuts();
 }
 
 function updateLiveWarsawClock() {
@@ -363,7 +379,7 @@ function readDayFormFromDom() {
     growth: '',
     evening: ''
   };
-  document.querySelectorAll('#focusedTileView [data-field]').forEach((node) => {
+  document.querySelectorAll('#organizerBookTrack [data-field]').forEach((node) => {
     const key = node.dataset.field;
     if (!key) return;
     data[key] = node.type === 'checkbox' ? Boolean(node.checked) : String(node.value || '');
@@ -373,7 +389,7 @@ function readDayFormFromDom() {
 
 function applyDayEntryToDom(entry, editable) {
   const e = entry || {};
-  document.querySelectorAll('#focusedTileView [data-field]').forEach((node) => {
+  document.querySelectorAll('#organizerBookTrack [data-field]').forEach((node) => {
     const key = node.dataset.field;
     if (!key) return;
     if (node.type === 'checkbox') {
@@ -433,68 +449,32 @@ function setSaveStatusText(msg) {
 }
 
 /* ============================================================
-   RENDER KAFLI STARTOWYCH & JEDEN AKTYWNY KAFEL NARAZ
+   POZIOMY ORGANIZER: ZAKŁADKI STRON & PRZEWIJANIE 1 KAFEL/STRONA
    ============================================================ */
-function getTileBadgeLabel(tileId) {
-  const editable = canEditMonthIndex(state.monthIndex);
-  const parsed = parseOrganizerDate(currentDateStr());
-  const slice = parsed ? getDailyBiblePlanSlice(parsed.dayIndex) : null;
-  if (tileId === 'rules') return 'Wstęp';
-  if (tileId === 'biblePlan') return slice ? slice.text : '66 ksiąg';
-  if (tileId === 'tasksHabits') {
-    const cnt = readHabitsFromDom().filter(Boolean).length;
-    return `${cnt} z 6 nawyków`;
+function renderBookTabsStrip() {
+  const strip = el('bookTabsStrip');
+  if (!strip) return;
+  if (strip.childElementCount === 0) {
+    TILE_CATALOG.forEach((tile, idx) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'book-tab-btn';
+      btn.dataset.tileId = tile.id;
+      btn.setAttribute('role', 'tab');
+      btn.textContent = `${idx + 1}. ${BOOK_SHORT_TABS[tile.id] || tile.title}`;
+      btn.addEventListener('click', () => openSingleTile(tile.id));
+      strip.append(btn);
+    });
   }
-  if (tileId === 'monthPlan') return MONTH_NAMES_PL[state.monthIndex];
-  if (tileId === 'yearCal') return '365 dni • Nd–So';
-  if (tileId === 'printQr') return '40 / 396 str. A5';
-  if (tileId === 'radio') return 'Na żywo';
-  if (tileId === 'ecosystem') return 'Konto i eksport';
-  if (!editable && !state.currentDayReadOnlyHistory) return 'Patroni';
-  return state.monthIndex === 0 ? 'Styczeń otwarty' : 'Aktywny';
-}
-
-function renderTilesGrid() {
-  const grid = el('tilesGrid');
-  if (!grid) return;
-  grid.replaceChildren();
-  const isFemale = state.prefs.edition !== 'mezczyzna';
-
-  TILE_CATALOG.forEach((tile) => {
-    const btn = document.createElement('button');
-    btn.type = 'button';
-    btn.className = 'app-tile';
-    btn.dataset.tileId = tile.id;
-
-    const topRow = document.createElement('div');
-    topRow.className = 'tile-top-row';
-    const icon = document.createElement('span');
-    icon.className = 'tile-icon';
-    icon.setAttribute('aria-hidden', 'true');
-    icon.textContent = tile.icon;
-
-    const pill = document.createElement('span');
-    pill.className = 'tile-pill';
-    const badge = getTileBadgeLabel(tile.id);
-    if (badge === 'Patroni') pill.classList.add('is-locked');
-    pill.textContent = badge;
-    topRow.append(icon, pill);
-
-    const title = document.createElement('strong');
-    title.className = 'tile-title';
-    title.textContent = tile.title;
-
-    const sub = document.createElement('span');
-    sub.className = 'tile-sub';
-    sub.textContent = isFemale ? tile.descKobieta : tile.descMezczyzna;
-
-    const foot = document.createElement('span');
-    foot.className = 'tile-foot';
-    foot.textContent = 'Otwórz kafel →';
-
-    btn.append(topRow, title, sub, foot);
-    btn.addEventListener('click', () => openSingleTile(tile.id));
-    grid.append(btn);
+  strip.querySelectorAll('.book-tab-btn').forEach((btn) => {
+    const active = btn.dataset.tileId === state.activeTileId;
+    btn.classList.toggle('is-active', active);
+    btn.setAttribute('aria-selected', active ? 'true' : 'false');
+    if (active && typeof btn.scrollIntoView === 'function') {
+      try {
+        btn.scrollIntoView({ behavior: state.prefs.motion === 'reduced' ? 'auto' : 'smooth', inline: 'center', block: 'nearest' });
+      } catch {}
+    }
   });
 }
 
@@ -502,10 +482,10 @@ function renderDrawerOrganizerShortcuts() {
   const host = el('drawerAllTilesGrid');
   if (!host) return;
   host.replaceChildren();
-  TILE_CATALOG.forEach((tile) => {
+  TILE_CATALOG.forEach((tile, idx) => {
     const b = document.createElement('button');
     b.type = 'button';
-    b.textContent = `${tile.icon} ${tile.title}`;
+    b.textContent = `${idx + 1}. ${tile.icon} ${tile.title}`;
     if (state.activeTileId === tile.id) b.classList.add('is-active-tile');
     b.addEventListener('click', () => {
       openSingleTile(tile.id);
@@ -516,53 +496,63 @@ function renderDrawerOrganizerShortcuts() {
 }
 
 function renderActiveSingleTileVisibility() {
-  const hubView = el('tileHubView');
-  const focusedView = el('focusedTileView');
   renderDrawerOrganizerShortcuts();
-
-  if (!state.activeTileId) {
-    hubView.hidden = false;
-    focusedView.hidden = true;
-    renderTilesGrid();
-    return;
-  }
-
-  hubView.hidden = true;
-  focusedView.hidden = false;
+  renderBookTabsStrip();
 
   const idx = TILE_CATALOG.findIndex((t) => t.id === state.activeTileId);
   const safeIdx = idx === -1 ? 0 : idx;
   const tileMeta = TILE_CATALOG[safeIdx];
   state.activeTileId = tileMeta.id;
 
-  el('focusedTileIndicator').textContent = `${tileMeta.icon} ${tileMeta.title} (${safeIdx + 1} / ${TILE_CATALOG.length})`;
+  el('focusedTileIndicator').textContent = `Strona ${safeIdx + 1} / ${TILE_CATALOG.length}`;
 
-  const isLocked = tileMeta.dayGated && !canEditMonthIndex(state.monthIndex) && !state.currentDayReadOnlyHistory;
-  el('lockedCard').hidden = !isLocked;
-  el('readOnlyHistoryBanner').hidden = !state.currentDayReadOnlyHistory || !tileMeta.dayGated;
+  const monthUnlocked = canEditMonthIndex(state.monthIndex) || state.currentDayReadOnlyHistory;
+  const isLockedMonth = !monthUnlocked;
 
-  document.querySelectorAll('.tile-panel').forEach((panel) => {
-    const matches = panel.dataset.tilePanel === tileMeta.id;
-    panel.hidden = !matches || isLocked;
+  if (el('readOnlyHistoryBanner')) {
+    el('readOnlyHistoryBanner').hidden = !state.currentDayReadOnlyHistory || !tileMeta.dayGated;
+  }
+
+  document.querySelectorAll('#organizerBookTrack .organizer-page-slide').forEach((slide) => {
+    const dayGated = slide.dataset.dayGated === '1';
+    const lockBox = slide.querySelector('.tile-lock-box');
+    const bodyBox = slide.querySelector('.tile-protected-body');
+    const gatedLock = dayGated && isLockedMonth;
+    if (lockBox) lockBox.hidden = !gatedLock;
+    if (bodyBox) bodyBox.hidden = gatedLock;
+    slide.setAttribute('aria-current', slide.dataset.tilePanel === tileMeta.id ? 'page' : 'false');
   });
 
   if (tileMeta.id === 'yearCal') renderAnnualCalendar();
   if (tileMeta.id === 'printQr') renderQrGrid();
 }
 
-function openSingleTile(tileId) {
+function alignBookTrackToActiveSlide(instant = false) {
+  const track = el('organizerBookTrack');
+  if (!track) return;
+  const idx = TILE_CATALOG.findIndex((t) => t.id === state.activeTileId);
+  const safeIdx = idx === -1 ? 0 : idx;
+  const targetLeft = safeIdx * track.clientWidth;
+  if (Math.abs(track.scrollLeft - targetLeft) < 2) return;
+  state.programmaticScrollUntil = Date.now() + 500;
+  try {
+    track.scrollTo({
+      left: targetLeft,
+      behavior: instant || state.prefs.motion === 'reduced' ? 'auto' : 'smooth'
+    });
+  } catch {
+    track.scrollLeft = targetLeft;
+  }
+}
+
+function openSingleTile(tileId, options = {}) {
   state.activeTileId = tileId;
   renderActiveSingleTileVisibility();
+  alignBookTrackToActiveSlide(Boolean(options.instant));
   trackOrganizerEvent('organizer_tile_open', {
     content_type: 'organizer_tile',
     tile_id: String(tileId || '').slice(0, 40)
   });
-  el('mainContent').scrollIntoView({ behavior: state.prefs.motion === 'reduced' ? 'auto' : 'smooth', block: 'start' });
-}
-
-function returnToTilesHub() {
-  state.activeTileId = null;
-  renderActiveSingleTileVisibility();
 }
 
 /* ============================================================
@@ -685,8 +675,8 @@ function renderAnnualCalendar() {
     titleBtn.addEventListener('click', () => {
       state.monthIndex = mIdx;
       state.day = 1;
-      state.activeTileId = 'monthPlan';
       loadCurrentMonthAndDay();
+      openSingleTile('monthPlan');
     });
 
     const cal = document.createElement('div');
@@ -775,6 +765,7 @@ function renderQrGrid() {
 function updateAuthUi() {
   const badge = el('accountBadge');
   const authBtn = el('authBtn');
+  const drawerAuthBtn = el('drawerAuthBtn');
   const delAccountBtn = el('btnDeleteAccountData');
   const pdfBtn = el('btnDownloadFullPdf');
   const pdfStatus = el('pdfAccessStatus');
@@ -791,6 +782,10 @@ function updateAuthUi() {
     badge.textContent = `${state.auth.name || state.auth.email || 'Zalogowano'} • ${roleLabel}`;
     authBtn.textContent = 'Wyloguj';
     authBtn.classList.remove('primary');
+    if (drawerAuthBtn) {
+      drawerAuthBtn.textContent = 'Wyloguj z Google (LUMINA)';
+      drawerAuthBtn.classList.remove('primary');
+    }
     delAccountBtn.hidden = false;
 
     if (state.auth.hasYearAccess) {
@@ -806,6 +801,10 @@ function updateAuthUi() {
     badge.textContent = 'Gość • Styczeń otwarty';
     authBtn.textContent = 'Zaloguj (LUMINA)';
     authBtn.classList.add('primary');
+    if (drawerAuthBtn) {
+      drawerAuthBtn.textContent = 'Zaloguj z Google (LUMINA)';
+      drawerAuthBtn.classList.add('primary');
+    }
     delAccountBtn.hidden = true;
     drawerSummary.textContent = 'Styczeń otwarty bez logowania. Luty–grudzień dla patronów.';
   }
@@ -1293,10 +1292,6 @@ function wireEvents() {
       closeRightDrawer();
     }
   });
-  el('drawerGoHubBtn').addEventListener('click', () => {
-    returnToTilesHub();
-    closeRightDrawer();
-  });
   el('drawerThemeBtn').addEventListener('click', () => {
     savePreferences({ theme: state.prefs.theme === 'dark' ? 'light' : 'dark' });
   });
@@ -1349,12 +1344,13 @@ function wireEvents() {
     savePreferences({ theme: state.prefs.theme === 'dark' ? 'light' : 'dark' });
   });
   el('authBtn').addEventListener('click', handleLoginLogout);
-  el('authBtnLocked').addEventListener('click', handleLoginLogout);
+  if (el('drawerAuthBtn')) el('drawerAuthBtn').addEventListener('click', handleLoginLogout);
+  document.querySelectorAll('[data-action="auth-login"]').forEach((b) => b.addEventListener('click', handleLoginLogout));
+  document.querySelectorAll('[data-action="back-to-january"]').forEach((b) => b.addEventListener('click', () => {
+    state.monthIndex = 0; state.day = 1; loadCurrentMonthAndDay();
+  }));
 
-  // Tile Hub Navigation
-  el('btnStartTodayTile').addEventListener('click', () => openSingleTile('devotion'));
-  el('btnOpenRulesTile').addEventListener('click', () => openSingleTile('rules'));
-  el('btnBackToHub').addEventListener('click', returnToTilesHub);
+  // Horizontal Physical Organizer Page Navigation
   el('btnPrevTile').addEventListener('click', () => {
     const i = TILE_CATALOG.findIndex((t) => t.id === state.activeTileId);
     const prev = (i - 1 + TILE_CATALOG.length) % TILE_CATALOG.length;
@@ -1365,6 +1361,41 @@ function wireEvents() {
     const next = (i + 1) % TILE_CATALOG.length;
     openSingleTile(TILE_CATALOG[next].id);
   });
+
+  const bookTrack = el('organizerBookTrack');
+  if (bookTrack) {
+    bookTrack.addEventListener('scroll', () => {
+      if (Date.now() < state.programmaticScrollUntil) return;
+      clearTimeout(state.scrollSyncTimer);
+      state.scrollSyncTimer = setTimeout(() => {
+        const w = bookTrack.clientWidth;
+        if (!w) return;
+        const pageIdx = Math.max(0, Math.min(TILE_CATALOG.length - 1, Math.round(bookTrack.scrollLeft / w)));
+        const slideMeta = TILE_CATALOG[pageIdx];
+        if (slideMeta && slideMeta.id !== state.activeTileId) {
+          state.activeTileId = slideMeta.id;
+          renderActiveSingleTileVisibility();
+          trackOrganizerEvent('organizer_tile_open', {
+            content_type: 'organizer_swipe',
+            tile_id: slideMeta.id
+          });
+        }
+      }, 90);
+    }, { passive: true });
+
+    bookTrack.addEventListener('keydown', (ev) => {
+      const tag = (ev.target && ev.target.tagName) ? ev.target.tagName.toUpperCase() : '';
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+      if (ev.key === 'ArrowRight') {
+        ev.preventDefault();
+        el('btnNextTile').click();
+      } else if (ev.key === 'ArrowLeft') {
+        ev.preventDefault();
+        el('btnPrevTile').click();
+      }
+    });
+  }
+  window.addEventListener('resize', () => alignBookTrackToActiveSlide(true));
 
   document.querySelectorAll('[data-open-tile]').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -1420,10 +1451,6 @@ function wireEvents() {
   document.querySelectorAll('[data-day-nav="prev"]').forEach((b) => b.addEventListener('click', () => stepDay(-1)));
   document.querySelectorAll('[data-day-nav="next"]').forEach((b) => b.addEventListener('click', () => stepDay(1)));
 
-  el('btnBackToJanFromLock').addEventListener('click', () => {
-    state.monthIndex = 0; state.day = 1; loadCurrentMonthAndDay();
-  });
-
   // Actions
   document.querySelectorAll('[data-save-day-btn]').forEach((b) => b.addEventListener('click', saveCurrentDay));
   el('printDayBtn').addEventListener('click', () => window.print());
@@ -1439,7 +1466,7 @@ function wireEvents() {
     el('localImportBanner').hidden = true;
   });
 
-  document.querySelectorAll('#focusedTileView [data-field]').forEach((node) => {
+  document.querySelectorAll('#organizerBookTrack [data-field]').forEach((node) => {
     node.addEventListener('input', scheduleSaveDay);
     if (node.type === 'checkbox') node.addEventListener('change', scheduleSaveDay);
   });
@@ -1474,7 +1501,7 @@ document.addEventListener('DOMContentLoaded', () => {
   applyMonthFormToDom(readStorageJson(LOCAL_MONTH_PREFIX + currentMonthKey(), null), true);
   applyGoalsFormToDom(readStorageJson(LOCAL_GOALS_KEY, null));
   renderMonthSelectorAndCalendar();
-  renderTilesGrid();
+  openSingleTile('rules', { instant: true });
   trackOrganizerEvent('organizer_open', { content_type: 'organizer_hub' });
   refreshBootstrapAndData();
 });

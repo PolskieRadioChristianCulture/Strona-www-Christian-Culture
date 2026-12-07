@@ -138,28 +138,44 @@ async function run() {
     await page.click('#prefForm button[type="submit"]');
     await page.waitForTimeout(150);
 
-    // Distinct Kobieca class & copy + 12 tiles hub visible
+    // Distinct Kobieca class & copy + Horizontal book layout (1 tile per page, Strona 1 / 12 = rules)
     assert.equal(await page.evaluate(() => document.documentElement.classList.contains('edition-kobieta')), true);
     assert.match(await page.textContent('#welcomeHeading'), /Uczennico Jezusa/);
-    assert.equal(await page.isVisible('#tileHubView'), true);
-    assert.equal(await page.isVisible('#focusedTileView'), false);
-    assert.equal(await page.locator('#tilesGrid .app-tile').count(), 12);
-    await page.screenshot({ path: `${shotDir}/desktop_kobieta_hub.png`, fullPage: false });
+    assert.equal(await page.isVisible('#organizerBookStage'), true);
+    assert.equal(await page.locator('#organizerBookTrack .organizer-page-slide').count(), 12);
+    assert.match(await page.textContent('#focusedTileIndicator'), /Strona 1 \/ 12/);
 
-    // Open single tile: Prayer (only 1 tile panel visible at a time!)
-    await page.click('.app-tile[data-tile-id="prayer"]');
-    await page.waitForTimeout(120);
-    assert.equal(await page.isVisible('#tileHubView'), false);
-    assert.equal(await page.isVisible('#focusedTileView'), true);
-    assert.equal(await page.locator('#focusedTileView .tile-panel:visible').count(), 1);
+    // Verify circle-free + button and exact 1-tile-per-page width in 16:9 desktop
+    const layoutMetricsDesktop = await page.evaluate(() => {
+      const plus = document.getElementById('leftEdgeTriggerBtn');
+      const plusStyle = getComputedStyle(plus);
+      const track = document.getElementById('organizerBookTrack');
+      const slides = [...track.querySelectorAll('.organizer-page-slide')];
+      const maxSlideDelta = Math.max(...slides.map((s) => Math.abs(s.getBoundingClientRect().width - track.getBoundingClientRect().width)));
+      return {
+        plusBorderWidth: parseFloat(plusStyle.borderTopWidth || '0'),
+        plusBorderRadius: plusStyle.borderRadius,
+        maxSlideDelta
+      };
+    });
+    assert.equal(layoutMetricsDesktop.plusBorderWidth, 0, 'Top-left + should have no circular border');
+    assert.notEqual(layoutMetricsDesktop.plusBorderRadius, '50%', 'Top-left + should not be a circle');
+    assert.ok(layoutMetricsDesktop.maxSlideDelta <= 2, `Each slide must match track width (1 tile/page), delta=${layoutMetricsDesktop.maxSlideDelta}`);
+
+    await page.screenshot({ path: `${shotDir}/desktop_kobieta_book_16x9.png`, fullPage: false });
+
+    // Open single page: Prayer (via tab strip)
+    await page.click('.book-tab-btn[data-tile-id="prayer"]');
+    await page.waitForTimeout(450);
+    assert.match(await page.textContent('#focusedTileIndicator'), /Strona 4 \/ 12/);
     await page.fill('#fieldPrayer', 'Panie, prowadź każdy krok w 2027 roku.');
     await page.click('[data-tile-panel="prayer"] [data-save-day-btn]');
     await page.waitForTimeout(180);
 
-    // Open Habits & Tasks tile -> 1 panel visible, check 3 habits
+    // Swipe/next page -> Habits & Tasks slide, check 3 habits
     await page.click('#btnNextTile');
-    await page.waitForTimeout(120);
-    assert.equal(await page.locator('#focusedTileView .tile-panel:visible').count(), 1);
+    await page.waitForTimeout(450);
+    assert.match(await page.textContent('#focusedTileIndicator'), /Strona 5 \/ 12/);
     await page.click('input[data-habit-index="0"]');
     await page.click('input[data-habit-index="1"]');
     await page.click('input[data-habit-index="2"]');
@@ -181,37 +197,39 @@ async function run() {
     await page.keyboard.press('Escape');
     await page.waitForTimeout(100);
 
-    // Open Right Organizer Drawer (all 12 organizer options + calendar)
+    // Open Right Organizer Drawer (all 12 organizer options + calendar + auth)
     await page.click('#openRightOrganizerBtn');
-    await page.waitForTimeout(150);
+    await page.waitForTimeout(180);
     assert.equal(await page.isVisible('#rightOrganizerDrawer'), true);
     assert.equal(await page.locator('#drawerAllTilesGrid button').count(), 12);
-    await page.screenshot({ path: `${shotDir}/desktop_mezczyzna_tile_drawer.png`, fullPage: false });
+    assert.equal(await page.isVisible('#drawerAuthBtn'), true);
+    await page.screenshot({ path: `${shotDir}/desktop_mezczyzna_drawer.png`, fullPage: false });
 
-    // Jump to Print & QR tile from Right Drawer -> closes drawer & renders 10 QRs cleanly
+    // Jump to Print & QR page from Right Drawer -> closes drawer & renders 10 QRs cleanly
     await page.click('#drawerAllTilesGrid button:has-text("Edycja A5")');
-    await page.waitForTimeout(200);
+    await page.waitForTimeout(500);
     assert.equal(await page.isVisible('#rightOrganizerDrawer'), false);
-    assert.equal(await page.locator('#focusedTileView .tile-panel:visible').count(), 1);
+    assert.match(await page.textContent('#focusedTileIndicator'), /Strona 10 \/ 12/);
     assert.equal(await page.locator('#qrGrid svg').count(), 10);
 
     // Reload preserves saved prayer & habits
     await page.reload({ waitUntil: 'domcontentloaded' });
-    await page.waitForSelector('#tilesGrid .app-tile');
-    await page.click('.app-tile[data-tile-id="prayer"]');
+    await page.waitForSelector('.book-tab-btn[data-tile-id="prayer"]');
+    await page.click('.book-tab-btn[data-tile-id="prayer"]');
+    await page.waitForTimeout(450);
     assert.equal(await page.inputValue('#fieldPrayer'), 'Panie, prowadź każdy krok w 2027 roku.');
     assert.match(await page.textContent('#progressText'), /3 z 6/);
 
-    // Check Feb gate via Right Drawer nextMonthBtn + selecting day 1 (auto-closes drawer) -> lockedCard visible on prayer tile
+    // Check Feb gate via Right Drawer nextMonthBtn + selecting day 1 -> tile-lock-box visible inside prayer slide
     await page.click('#openRightOrganizerBtn');
     await page.click('#nextMonthBtn');
     await page.click('#calendarGrid button.cal-day:first-of-type');
     await page.waitForTimeout(200);
     assert.equal(await page.isVisible('#rightOrganizerDrawer'), false);
-    assert.equal(await page.isVisible('#lockedCard'), true);
-    await page.click('#btnBackToJanFromLock');
+    assert.equal(await page.isVisible('[data-tile-panel="prayer"] .tile-lock-box'), true);
+    await page.click('[data-tile-panel="prayer"] [data-action="back-to-january"]');
     await page.waitForTimeout(180);
-    assert.equal(await page.isVisible('[data-tile-panel="prayer"]'), true);
+    assert.equal(await page.isVisible('[data-tile-panel="prayer"] .tile-protected-body'), true);
 
     assert.deepEqual(pageErrors, []);
     assert.deepEqual(badResponses, []);
@@ -253,28 +271,40 @@ async function run() {
         const smallBtns = btns
           .map((el) => ({ id: el.id || el.className, h: Math.round(el.getBoundingClientRect().height) }))
           .filter((b) => b.h < 42);
+        const track = document.getElementById('organizerBookTrack');
+        const firstSlide = track.querySelector('.organizer-page-slide');
+        const slideWidthDelta = Math.abs(firstSlide.getBoundingClientRect().width - track.getBoundingClientRect().width);
+        const rightBtn = document.getElementById('openRightOrganizerBtn');
+        const rightVisible = getComputedStyle(rightBtn).display !== 'none' && rightBtn.getBoundingClientRect().width >= 42;
         return {
           scrollWidth: doc.scrollWidth,
           innerWidth: window.innerWidth,
           overflowX: doc.scrollWidth > window.innerWidth,
-          smallBtns
+          smallBtns,
+          slideWidthDelta,
+          rightVisible
         };
       });
       assert.equal(metrics.overflowX, false, `Horizontal overflow at ${vp.w}x${vp.h}: scroll=${metrics.scrollWidth} > inner=${metrics.innerWidth}`);
       assert.equal(metrics.smallBtns.length, 0, `Touch target <42px at ${vp.w}px: ${JSON.stringify(metrics.smallBtns)}`);
+      assert.ok(metrics.slideWidthDelta <= 2, `One tile per page at ${vp.w}px failed: delta=${metrics.slideWidthDelta}`);
+      assert.equal(metrics.rightVisible, true, `Mobile/desktop 3-bar right drawer trigger must be visible at ${vp.w}px`);
 
       if (vp.w === 360) {
-        await p.screenshot({ path: `${shotDir}/mobile_360_kobieta.png`, fullPage: false });
+        await p.screenshot({ path: `${shotDir}/mobile_360_9x16_book.png`, fullPage: false });
+        // Horizontal scroll / next page check on 9:16 phone
+        await p.click('#btnNextTile');
+        await p.waitForTimeout(450);
+        assert.match(await p.textContent('#focusedTileIndicator'), /Strona 2 \/ 12/);
+        await p.click('#openRightOrganizerBtn');
+        await p.waitForTimeout(180);
+        assert.equal(await p.isVisible('#rightOrganizerDrawer'), true);
+        await p.screenshot({ path: `${shotDir}/mobile_360_drawer_menu.png`, fullPage: false });
       }
       if (vp.w === 768) {
         await p.click('#rightEdgeTabBtn');
         await p.waitForTimeout(150);
         await p.screenshot({ path: `${shotDir}/tablet_768_drawer.png`, fullPage: false });
-      }
-      if (vp.w === 360) {
-        await p.click('#openRightOrganizerBtn');
-        await p.waitForTimeout(150);
-        await p.screenshot({ path: `${shotDir}/mobile_360_drawer.png`, fullPage: false });
       }
       await ctx.close();
       results.push({ viewport: `${vp.w}x${vp.h}`, status: 'PASS', scrollWidth: metrics.scrollWidth });
