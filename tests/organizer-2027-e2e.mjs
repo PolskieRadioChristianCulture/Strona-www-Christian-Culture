@@ -185,10 +185,14 @@ async function run() {
       const outlineSvgCount = document.querySelectorAll('[data-tile-panel="rules"] .mock-date-icon svg, [data-tile-panel="rules"] .mock-app-badge svg, [data-tile-panel="rules"] .mock-row-ico svg, [data-tile-panel="biblePlan"] .mock-row-ico svg, [data-tile-panel="yearCal"] .mock-dark-row svg').length;
       const startFolioCount = document.querySelectorAll('[data-tile-panel="rules"] .mock-folio-chip').length;
       const startHeroZoneRect = document.querySelector('[data-tile-panel="rules"] .mock-hero-zone')?.getBoundingClientRect();
-      const startHeroContentRect = document.querySelector('[data-tile-panel="rules"] .mock-hero-content')?.getBoundingClientRect();
-      const startHeroOffsetRatio = (startHeroZoneRect && startHeroContentRect && startHeroZoneRect.height > 0)
-        ? (startHeroContentRect.top - startHeroZoneRect.top) / startHeroZoneRect.height
+      const startHeroTitleRect = document.querySelector('[data-tile-panel="rules"] .mock-hero-title')?.getBoundingClientRect();
+      const startHeroSubRect = document.querySelector('[data-tile-panel="rules"] .mock-hero-sub')?.getBoundingClientRect();
+      const startHeroOffsetRatio = (startHeroZoneRect && startHeroTitleRect && startHeroZoneRect.height > 0)
+        ? (startHeroTitleRect.top - startHeroZoneRect.top) / startHeroZoneRect.height
         : 1;
+      const startHeroSubRatio = (startHeroZoneRect && startHeroSubRect && startHeroZoneRect.height > 0)
+        ? (startHeroSubRect.top - startHeroZoneRect.top) / startHeroZoneRect.height
+        : 0;
       return {
         plusBorderWidth: parseFloat(plusStyle.borderTopWidth || '0'),
         plusBorderRadius: plusStyle.borderRadius,
@@ -210,7 +214,8 @@ async function run() {
         footerText,
         outlineSvgCount,
         startFolioCount,
-        startHeroOffsetRatio
+        startHeroOffsetRatio,
+        startHeroSubRatio
       };
     });
     assert.equal(layoutMetricsDesktop.plusBorderWidth, 0, 'Top-left + should have no circular border');
@@ -234,6 +239,7 @@ async function run() {
     assert.ok(layoutMetricsDesktop.outlineSvgCount >= 12, `Expected >= 12 outline SVG icons across Strona 1/3/9, got ${layoutMetricsDesktop.outlineSvgCount}`);
     assert.equal(layoutMetricsDesktop.startFolioCount, 0, 'STRONA 01 / 12 • START chip must be removed from hero graphic');
     assert.ok(layoutMetricsDesktop.startHeroOffsetRatio < 0.35, `Start hero title must sit in upper area of graphic (ratio=${layoutMetricsDesktop.startHeroOffsetRatio})`);
+    assert.ok(layoutMetricsDesktop.startHeroSubRatio > 0.58, `Start hero subtitle must sit in lower area below face (ratio=${layoutMetricsDesktop.startHeroSubRatio})`);
     const footerLinkDecoration = await page.evaluate(() => getComputedStyle(document.querySelector('.org-footer a')).textDecorationLine);
     assert.equal(footerLinkDecoration, 'none', 'Footer polskieradio.cc link must not be underlined');
 
@@ -557,8 +563,19 @@ async function run() {
       assert.equal(metrics.radioVisible, true, `Header Radio Play/Stop button must be visible at ${vp.w}px`);
 
       if (vp.w === 360) {
-        const mobScrollHeight = await p.evaluate(() => document.documentElement.scrollHeight);
-        assert.ok(mobScrollHeight <= 1300, `Mobile Strona 1 should have no large blank gap, scrollHeight=${mobScrollHeight}`);
+        const mobHeroMetrics = await p.evaluate(() => {
+          const z = document.querySelector('[data-tile-panel="rules"] .mock-hero-zone').getBoundingClientRect();
+          const t = document.querySelector('[data-tile-panel="rules"] .mock-hero-title').getBoundingClientRect();
+          const s = document.querySelector('[data-tile-panel="rules"] .mock-hero-sub').getBoundingClientRect();
+          return {
+            scrollHeight: document.documentElement.scrollHeight,
+            titleRatio: (t.top - z.top) / z.height,
+            subRatio: (s.top - z.top) / z.height
+          };
+        });
+        assert.ok(mobHeroMetrics.scrollHeight <= 1300, `Mobile Strona 1 should have no large blank gap, scrollHeight=${mobHeroMetrics.scrollHeight}`);
+        assert.ok(mobHeroMetrics.titleRatio < 0.2, `Mobile title must sit at top, ratio=${mobHeroMetrics.titleRatio}`);
+        assert.ok(mobHeroMetrics.subRatio > 0.58, `Mobile subtitle must sit below face at bottom, ratio=${mobHeroMetrics.subRatio}`);
         await p.screenshot({ path: `${shotDir}/mobile_360_kobieta_9x16.png`, fullPage: false });
         // Biblia ring page on 9:16 phone
         await p.click('#bottomDockNav [data-open-tile="biblePlan"]');
