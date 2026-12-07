@@ -15,8 +15,8 @@ import {
   getDailyBiblePlanSlice,
   getSabbathNotice,
   getWarsawClockInfo
-} from './organizer-plan.js?v=20261207_19';
-import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_19';
+} from './organizer-plan.js?v=20261207_20';
+import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_20';
 
 const LOCAL_DAY_PREFIX = 'cc-organizer-2027:day:';
 const LOCAL_MONTH_PREFIX = 'cc-organizer-2027:month:';
@@ -2053,15 +2053,7 @@ function wireEvents() {
     el('localImportBanner').hidden = true;
   });
 
-  // Przyciski strzałek < | > dla Windows / desktop na wszystkich 12 stronach organizera
-  const desktopArrowsTpl = document.querySelector('[data-tile-panel="rules"] .desktop-page-arrows');
-  if (desktopArrowsTpl) {
-    document.querySelectorAll('.organizer-page-slide:not([data-tile-panel="rules"]) .mock-card-zone').forEach((zone) => {
-      if (!zone.querySelector('.desktop-page-arrows')) {
-        zone.appendChild(desktopArrowsTpl.cloneNode(true));
-      }
-    });
-  }
+  // Przyciski strzałek < | > dla Windows / desktop (pojedynczy stały kontroler w #bottomDockCluster)
   document.querySelectorAll('[data-page-step]').forEach((btn) => {
     btn.addEventListener('click', () => {
       const step = Number(btn.dataset.pageStep);

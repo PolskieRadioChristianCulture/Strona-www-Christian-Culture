@@ -250,7 +250,7 @@ body {
   color: var(--fg);
   font: 16px/1.48 var(--font-sans);
   text-rendering: optimizeLegibility;
-  padding-bottom: 86px;
+  padding-bottom: calc(108px + env(safe-area-inset-bottom));
 }
 
 .sr-only {
@@ -1331,42 +1331,7 @@ button.rules-collapse-toggle {
   font-size: 0.85rem;
 }
 
-/* Przyciski przełączania stron < | > dla wersji na Windows / desktop */
-.desktop-page-arrows {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: fit-content;
-  margin: 14px auto 0;
-  border-radius: 14px;
-  border: 1px solid var(--line);
-  background: var(--card-item-bg, var(--surface));
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
-  overflow: hidden;
-}
-
-button.desktop-arrow-btn {
-  min-width: 68px;
-  min-height: 44px;
-  padding: 8px 20px;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  color: var(--accent);
-}
-
-button.desktop-arrow-btn:hover:not(:disabled) {
-  background: var(--accent-soft);
-  color: var(--accent-action);
-  border: 0;
-}
-
-.desktop-arrow-sep {
-  width: 1px;
-  height: 22px;
-  background: var(--line);
-  flex-shrink: 0;
-}
+/* Stałe przyciski przełączania stron < | > dla Windows / desktop znajdują się w klastrze .bottom-dock-cluster poniżej */
 
 /* Pierścień postępu rocznego (Strona 3 Biblia — powiększony z efektami specjalnymi) */
 .mock-hero-ring-layout {
@@ -1673,7 +1638,32 @@ button.mock-dark-row:hover {
     position: relative;
     z-index: 3;
     overflow-y: visible;
-    padding: 16px 14px 20px;
+    padding: 16px 14px 28px;
+  }
+  #devotionLinksWrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 8px;
+  }
+  .status-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .status-bar > button,
+  .status-bar > .btn-link {
+    align-self: flex-end;
+  }
+  .status-bar > .quick {
+    width: 100%;
+    justify-content: flex-end;
+  }
+  .mock-card-zone .quick,
+  .tile-lock-box .quick,
+  .import-banner .quick,
+  .drawer-subpanel .quick,
+  #prefForm .quick {
+    justify-content: flex-end;
   }
   .desktop-page-arrows {
     display: none !important;
@@ -1999,13 +1989,14 @@ label.field-label span.lbl-title {
   background: var(--radio-bg);
   border: 1.5px solid var(--radio-border);
   border-radius: 18px;
-  padding: 14px;
+  padding: 16px;
   color: #ffffff;
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
   margin-bottom: 12px;
   display: flex;
   flex-direction: column;
   gap: 12px;
+  overflow: visible;
 }
 
 .org-radio-top {
@@ -2235,6 +2226,40 @@ button.org-radio-mute-btn[aria-pressed="true"] {
   cursor: pointer;
 }
 
+@media (max-width: 859px) {
+  .org-radio-player {
+    padding: 14px 14px 16px;
+    overflow: visible;
+  }
+  .org-radio-bottom {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+  .org-radio-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    width: 100%;
+    gap: 6px;
+  }
+  button.org-radio-tab {
+    width: 100%;
+    padding: 6px 8px;
+    text-align: center;
+  }
+  .org-radio-vol {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .org-radio-slider {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+  }
+}
+
 .qr-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
@@ -2270,14 +2295,23 @@ button.org-radio-mute-btn[aria-pressed="true"] {
   display: block;
 }
 
-/* DOLNY PASEK APLIKACJI PREMIUM (Start · Kalendarz · Biblia · Zadania · Więcej) */
-.bottom-dock-nav {
+/* DOLNY PASEK APLIKACJI PREMIUM + STAŁE STRZAŁKI < | > (Start · Kalendarz · Biblia · Zadania · Więcej) */
+.bottom-dock-cluster {
   position: fixed;
   left: 50%;
   transform: translateX(-50%);
   bottom: max(10px, env(safe-area-inset-bottom));
   z-index: 120;
-  width: min(560px, calc(100% - 20px));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: max-content;
+  max-width: calc(100% - 20px);
+}
+
+.bottom-dock-nav {
+  width: min(560px, calc(100vw - 168px));
   height: 64px;
   border-radius: 28px;
   padding: 5px 8px;
@@ -2292,16 +2326,75 @@ button.org-radio-mute-btn[aria-pressed="true"] {
   align-items: center;
 }
 
-html.edition-kobieta .bottom-dock-nav {
+.desktop-page-arrows {
+  height: 64px;
+  padding: 5px 6px;
+  gap: 2px;
+  border-radius: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: linear-gradient(135deg, rgba(157, 23, 77, 0.94) 0%, rgba(112, 26, 69, 0.96) 100%);
+  border: 1px solid rgba(251, 207, 232, 0.36);
+  box-shadow: 0 12px 32px rgba(112, 26, 69, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+html.edition-kobieta .bottom-dock-nav,
+html.edition-kobieta .desktop-page-arrows {
   background: linear-gradient(135deg, rgba(157, 23, 77, 0.94) 0%, rgba(112, 26, 69, 0.96) 100%);
   border: 1px solid rgba(251, 207, 232, 0.36);
   box-shadow: 0 12px 32px rgba(112, 26, 69, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.24);
 }
 
-html.edition-mezczyzna .bottom-dock-nav {
+html.edition-mezczyzna .bottom-dock-nav,
+html.edition-mezczyzna .desktop-page-arrows {
   background: linear-gradient(135deg, rgba(154, 52, 18, 0.94) 0%, rgba(108, 36, 12, 0.96) 100%);
   border: 1px solid rgba(254, 215, 170, 0.36);
   box-shadow: 0 12px 32px rgba(124, 45, 18, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+
+button.desktop-arrow-btn {
+  width: 52px;
+  height: 52px;
+  min-width: 48px;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 22px;
+  background: transparent;
+  color: #ffffff;
+}
+
+button.desktop-arrow-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+  border: 0;
+}
+
+button.desktop-arrow-btn:active:not(:disabled) {
+  background: rgba(255, 255, 255, 0.26);
+}
+
+.desktop-arrow-sep {
+  width: 1px;
+  height: 24px;
+  background: rgba(255, 255, 255, 0.28);
+  flex-shrink: 0;
+}
+
+@media (max-width: 859px) {
+  .bottom-dock-cluster {
+    width: min(560px, calc(100% - 20px));
+  }
+  .bottom-dock-nav {
+    width: 100%;
+  }
+  .desktop-page-arrows {
+    display: none !important;
+  }
 }
 
 button.dock-btn {
@@ -2453,7 +2546,7 @@ html.reduce-motion .book-track {
 }
 
 @media print {
-  .no-print, header, footer, .right-edge-drawer, .drawer-backdrop, dialog, .book-spine, .bottom-dock-nav {
+  .no-print, header, footer, .right-edge-drawer, .drawer-backdrop, dialog, .book-spine, .bottom-dock-cluster, .bottom-dock-nav {
     display: none !important;
   }
   body { background: #fff !important; color: #000 !important; font-size: 9.5pt; padding-bottom: 0; }

@@ -338,28 +338,49 @@ async function run() {
     await page.evaluate(() => window.scrollTo(0, 0));
     await page.waitForTimeout(80);
 
-    // Verify desktop < | > page-switching arrows sit cleanly below Zasady ogólne & switch slides
+    // Verify single fixed desktop < | > page-switching arrows beside #bottomDockNav & constant position across variable-height slides
     const desktopArrowsMetrics = await page.evaluate(() => {
-      const group = document.querySelector('[data-tile-panel="rules"] .desktop-page-arrows');
-      const rulesBtn = document.getElementById('btnToggleRulesDetails');
+      const arrows = [...document.querySelectorAll('.desktop-page-arrows')];
+      const group = document.getElementById('desktopPageArrows');
+      const dock = document.getElementById('bottomDockNav');
       const gRect = group?.getBoundingClientRect();
-      const rRect = rulesBtn?.getBoundingClientRect();
+      const dRect = dock?.getBoundingClientRect();
       const steps = [...(group?.querySelectorAll('[data-page-step]') || [])].map((b) => b.dataset.pageStep);
       return {
-        visible: Boolean(gRect && gRect.width >= 100 && gRect.height >= 44),
-        belowRules: Boolean(gRect && rRect && gRect.top >= rRect.bottom - 1),
+        count: arrows.length,
+        visible: Boolean(gRect && gRect.width >= 96 && gRect.height >= 44),
+        besideDock: Boolean(gRect && dRect && gRect.left >= dRect.right - 1 && gRect.right <= window.innerWidth - 8),
         steps
       };
     });
-    assert.equal(desktopArrowsMetrics.visible, true, 'Desktop < | > page arrows must be visible below Zasady ogólne');
-    assert.equal(desktopArrowsMetrics.belowRules, true, 'Desktop < | > arrows must appear directly below #btnToggleRulesDetails');
+    assert.equal(desktopArrowsMetrics.count, 1, 'Expected exactly one fixed #desktopPageArrows controller');
+    assert.equal(desktopArrowsMetrics.visible, true, 'Desktop < | > page arrows must be visible beside #bottomDockNav');
+    assert.equal(desktopArrowsMetrics.besideDock, true, 'Desktop < | > arrows must sit beside #bottomDockNav inside viewport');
     assert.deepEqual(desktopArrowsMetrics.steps, ['-1', '1']);
-    await page.click('[data-tile-panel="rules"] .desktop-page-arrows [data-page-step="1"]');
+    await page.click('#desktopPageArrows [data-page-step="1"]');
     await page.waitForTimeout(450);
     assert.match(await page.textContent('#focusedTileIndicator'), /Strona 2 \/ 12/);
-    await page.click('[data-tile-panel="devotion"] .desktop-page-arrows [data-page-step="-1"]');
+    await page.click('#desktopPageArrows [data-page-step="-1"]');
     await page.waitForTimeout(450);
     assert.match(await page.textContent('#focusedTileIndicator'), /Strona 1 \/ 12/);
+
+    const arrowPositions = [];
+    for (const tileId of ['rules', 'devotion', 'prayer', 'monthPlan', 'radio']) {
+      await openDrawerPanel(page, 'pages');
+      await page.click(`#drawerAllTilesGrid button:nth-child(${tileId === 'rules' ? 1 : tileId === 'devotion' ? 2 : tileId === 'prayer' ? 4 : tileId === 'monthPlan' ? 7 : 11})`);
+      await page.waitForTimeout(350);
+      const pos = await page.evaluate(() => {
+        const r = document.getElementById('desktopPageArrows').getBoundingClientRect();
+        return { top: Math.round(r.top * 10) / 10, left: Math.round(r.left * 10) / 10 };
+      });
+      arrowPositions.push({ tileId, ...pos });
+    }
+    const maxArrowTopDelta = Math.max(...arrowPositions.map((p) => Math.abs(p.top - arrowPositions[0].top)));
+    const maxArrowLeftDelta = Math.max(...arrowPositions.map((p) => Math.abs(p.left - arrowPositions[0].left)));
+    assert.ok(maxArrowTopDelta <= 1, `Desktop < | > arrows must stay at fixed vertical position, got ${JSON.stringify(arrowPositions)}`);
+    assert.ok(maxArrowLeftDelta <= 1, `Desktop < | > arrows must stay at fixed horizontal position, got ${JSON.stringify(arrowPositions)}`);
+    await page.click('#bottomDockNav [data-open-tile="rules"]');
+    await page.waitForTimeout(350);
 
     // Check Bottom Dock jump -> Biblia ring & enlarged animated progress ring calculation
     await page.click('#bottomDockNav [data-open-tile="biblePlan"]');
@@ -480,11 +501,20 @@ async function run() {
       const player = document.getElementById('organizerRadioPlayer');
       const pill = getComputedStyle(document.documentElement).getPropertyValue('--radio-pill-active').trim();
       const text = panel ? panel.textContent : '';
+      const playerRect = player ? player.getBoundingClientRect() : null;
+      const clippedControls = player
+        ? [...player.querySelectorAll('button, input')].filter((el) => {
+          const r = el.getBoundingClientRect();
+          return r.bottom > playerRect.bottom + 1 || r.right > playerRect.right + 1 || r.top < playerRect.top - 1 || r.left < playerRect.left - 1;
+        }).map((el) => el.id || el.className)
+        : ['missing-player'];
       return {
         loadBtnCount: document.querySelectorAll('#btnLoadRadioBar').length,
         toggleBtnCount: document.querySelectorAll('#btnToggleRadioBar').length,
         hasForbiddenCopy: /uruchamiany po kliknięciu|Odtwarzacz uruchomiony poniżej|Zwiń odtwarzacz/i.test(text),
-        playerVisible: Boolean(player && player.getBoundingClientRect().height >= 90),
+        playerVisible: Boolean(player && playerRect.height >= 90),
+        noPlayerOverflow: Boolean(player && player.scrollHeight <= player.clientHeight + 2),
+        clippedControls,
         pill
       };
     });
@@ -492,6 +522,8 @@ async function run() {
     assert.equal(radioMaleState.toggleBtnCount, 0);
     assert.equal(radioMaleState.hasForbiddenCopy, false);
     assert.equal(radioMaleState.playerVisible, true);
+    assert.equal(radioMaleState.noPlayerOverflow, true, 'Desktop radio player must not clip vertically');
+    assert.deepEqual(radioMaleState.clippedControls, [], 'All desktop radio controls must fit inside #organizerRadioPlayer');
     assert.equal(radioMaleState.pill.toLowerCase(), '#ff7a00');
 
     // Bi-directional Play/Stop sync between #headerRadioToggleBtn and #organizerRadioPlayer
@@ -733,14 +765,65 @@ async function run() {
         assert.ok(mobHeroMetrics.scrollHeight <= 1300, `Mobile Strona 1 should have no large blank gap, scrollHeight=${mobHeroMetrics.scrollHeight}`);
         assert.ok(mobHeroMetrics.titleRatio < 0.2, `Mobile title must sit at top, ratio=${mobHeroMetrics.titleRatio}`);
         assert.ok(mobHeroMetrics.subRatio > 0.58, `Mobile subtitle must sit below face at bottom, ratio=${mobHeroMetrics.subRatio}`);
-        assert.equal(await p.isVisible('[data-tile-panel="rules"] .desktop-page-arrows'), false, 'Desktop < | > page arrows must stay hidden on mobile');
+        assert.equal(await p.isVisible('#desktopPageArrows'), false, 'Desktop < | > page arrows must stay hidden on mobile');
+        const assertMobileRightAligned = async (btnSel, containerSel, label) => {
+          const m = await p.evaluate(({ bs, cs }) => {
+            const b = document.querySelector(bs);
+            const c = b ? b.closest(cs) : null;
+            if (!b || !c) return { ok: false, reason: 'missing element' };
+            const br = b.getBoundingClientRect();
+            const cr = c.getBoundingClientRect();
+            const rightGap = Math.round((cr.right - br.right) * 10) / 10;
+            const leftGap = Math.round((br.left - cr.left) * 10) / 10;
+            const nearFull = br.width >= cr.width - 36;
+            return {
+              ok: rightGap <= 24 && (nearFull || leftGap >= rightGap),
+              rightGap,
+              leftGap,
+              btnW: Math.round(br.width),
+              contW: Math.round(cr.width)
+            };
+          }, { bs: btnSel, cs: containerSel });
+          assert.equal(m.ok, true, `${label} must be right-aligned on mobile: ${JSON.stringify(m)}`);
+        };
+
         await p.screenshot({ path: `${shotDir}/mobile_360_kobieta_9x16.png`, fullPage: false });
-        // Z Biblią za pan brat (Strona 2) on 9:16 phone
+        // Z Biblią za pan brat (Strona 2) on 9:16 phone + right-aligned action buttons
         await openDrawerPanel(p, 'pages');
         await p.click('#drawerAllTilesGrid button:has-text("Z Biblią za pan brat")');
         await p.waitForTimeout(450);
         assert.match(await p.textContent('#focusedTileIndicator'), /Strona 2 \/ 12/);
+        await assertMobileRightAligned('#devotionLinksWrap a.btn-link', '#devotionLinksWrap', 'Strona 2 Otwórz lekcję');
+        await assertMobileRightAligned('[data-tile-panel="devotion"] [data-save-day-btn]', '.status-bar', 'Strona 2 Zapisz');
         await p.screenshot({ path: `${shotDir}/mobile_360_devotion_9x16.png`, fullPage: false });
+
+        // Modlitwa (Strona 4), Priorytety (Strona 5), Miesiąc (Strona 7), Cele (Strona 8), Ekosystem (Strona 12) right-aligned action buttons
+        await openDrawerPanel(p, 'pages');
+        await p.click('#drawerAllTilesGrid button:has-text("Modlitwa i wdzięczność")');
+        await p.waitForTimeout(400);
+        await assertMobileRightAligned('[data-tile-panel="prayer"] [data-save-day-btn]', '.status-bar', 'Strona 4 Zapisz modlitwę');
+        await p.screenshot({ path: `${shotDir}/mobile_360_prayer_9x16.png`, fullPage: false });
+
+        await openDrawerPanel(p, 'pages');
+        await p.click('#drawerAllTilesGrid button:has-text("Priorytety i 6 nawyków")');
+        await p.waitForTimeout(400);
+        await assertMobileRightAligned('[data-tile-panel="tasksHabits"] [data-save-day-btn]', '.status-bar', 'Strona 5 Zapisz priorytety i nawyki');
+
+        await openDrawerPanel(p, 'pages');
+        await p.click('#drawerAllTilesGrid button:has-text("Plan i refleksja miesiąca")');
+        await p.waitForTimeout(400);
+        await assertMobileRightAligned('#btnSaveMonthNow', '.status-bar', 'Strona 7 Zapisz miesiąc');
+
+        await openDrawerPanel(p, 'pages');
+        await p.click('#drawerAllTilesGrid button:has-text("Cele roczne 2026/2027")');
+        await p.waitForTimeout(400);
+        await assertMobileRightAligned('#btnSaveGoalsNow', '.status-bar', 'Strona 8 Zapisz cele roczne');
+
+        await openDrawerPanel(p, 'pages');
+        await p.click('#drawerAllTilesGrid button:has-text("Ekosystem, prywatność i wsparcie")');
+        await p.waitForTimeout(400);
+        await assertMobileRightAligned('#btnExportData', '.quick', 'Strona 12 Eksportuj moje dane');
+
         // Biblia ring page on 9:16 phone
         await p.click('#bottomDockNav [data-open-tile="biblePlan"]');
         await p.waitForTimeout(450);
@@ -787,7 +870,23 @@ async function run() {
         await openDrawerPanel(p, 'pages');
         await p.click('#drawerAllTilesGrid button:has-text("Radio Christian Culture 24/7")');
         await p.waitForTimeout(450);
+        const mobRadioCheck = await p.evaluate(() => {
+          const player = document.getElementById('organizerRadioPlayer');
+          const pr = player.getBoundingClientRect();
+          const clipped = [...player.querySelectorAll('button, input')].filter((el) => {
+            const r = el.getBoundingClientRect();
+            return r.bottom > pr.bottom + 1 || r.right > pr.right + 1 || r.top < pr.top - 1 || r.left < pr.left - 1;
+          }).map((el) => el.id || el.className);
+          return { noOverflow: player.scrollHeight <= player.clientHeight + 2, clipped };
+        });
+        assert.equal(mobRadioCheck.noOverflow, true, 'Mobile radio player must not clip vertically');
+        assert.deepEqual(mobRadioCheck.clipped, [], 'All mobile radio controls must fit inside #organizerRadioPlayer');
         await p.screenshot({ path: `${shotDir}/mobile_360_radio_mezczyzna.png`, fullPage: false });
+        await openDrawerPanel(p, 'account');
+        await p.click('#drawerThemeBtn');
+        await p.click('#closeRightOrganizerBtn');
+        await p.waitForTimeout(200);
+        await p.screenshot({ path: `${shotDir}/mobile_360_radio_dark.png`, fullPage: false });
       }
       if (vp.w === 768) {
         await p.click('#openRightOrganizerBtn');
