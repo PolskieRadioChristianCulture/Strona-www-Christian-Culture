@@ -3,7 +3,6 @@ import {
   WEEKDAY_SHORT_SUN_FIRST,
   HABIT_LABELS,
   getMonthlyReflectionQuestions,
-  isValidOrganizerDate,
   isJanuary2027,
   getDaysInMonth2027,
   getMonthFirstWeekdaySunFirst,
@@ -21,12 +20,111 @@ const LOCAL_MONTH_PREFIX = 'cc-organizer-2027:month:';
 const LOCAL_GOALS_KEY = 'cc-organizer-2027:goals';
 const LOCAL_PREF_KEY = 'cc-organizer-2027:prefs';
 
+const TILE_CATALOG = Object.freeze([
+  {
+    id: 'rules',
+    icon: '🧭',
+    title: 'Zasady ogólne',
+    descKobieta: 'Rytm dnia, szabat, panele boczne i dostęp całoroczny.',
+    descMezczyzna: 'Zasady działania, plan tygodnia, szabat i nawigacja.',
+    dayGated: false
+  },
+  {
+    id: 'devotion',
+    icon: '🕊️',
+    title: 'Z Biblią za pan brat',
+    descKobieta: 'Dzisiejsze rozważanie i osobiste wnioski dla serca.',
+    descMezczyzna: 'Dzisiejsze rozważanie i konkretne wnioski do wdrożenia.',
+    dayGated: true
+  },
+  {
+    id: 'biblePlan',
+    icon: '📖',
+    title: 'Roczny plan 66 ksiąg',
+    descKobieta: '1189 rozdziałów w 365 dni + MojaBiblia i Biblia Audio.',
+    descMezczyzna: '1189 rozdziałów w 365 dni + MojaBiblia i Biblia Audio.',
+    dayGated: false
+  },
+  {
+    id: 'prayer',
+    icon: '🙏',
+    title: 'Modlitwa i wdzięczność',
+    descKobieta: 'Serce dziękczynne i osoby powierzone opiece Boga.',
+    descMezczyzna: 'Modlitwa wartownika oraz wdzięczność za dary dnia.',
+    dayGated: true
+  },
+  {
+    id: 'tasksHabits',
+    icon: '✅',
+    title: 'Priorytety i 6 nawyków',
+    descKobieta: 'Trzy ważne kroki dnia oraz sześć codziennych nawyków.',
+    descMezczyzna: 'Trzy kluczowe zadania oraz sześć nawyków dyscypliny.',
+    dayGated: true
+  },
+  {
+    id: 'lifeEvening',
+    icon: '🌿',
+    title: 'Rodzina, służba i wieczór',
+    descKobieta: 'Troska o bliskich, miłość w domu, finanse i podsumowanie.',
+    descMezczyzna: 'Odpowiedzialność za dom, pracę, służbę i bilans dnia.',
+    dayGated: true
+  },
+  {
+    id: 'monthPlan',
+    icon: '🗓️',
+    title: 'Plan i refleksja miesiąca',
+    descKobieta: 'Cele miesiąca, modlitwa oraz 5 pytań na zakończenie.',
+    descMezczyzna: 'Cele operacyjne miesiąca, służba oraz podsumowanie.',
+    dayGated: true
+  },
+  {
+    id: 'goals',
+    icon: '✨',
+    title: 'Cele roczne 2027',
+    descKobieta: 'Sześć filarów wzrostu duchowego, relacji i wdzięczności.',
+    descMezczyzna: 'Sześć filarów kierunku na cały 2027 rok.',
+    dayGated: false
+  },
+  {
+    id: 'yearCal',
+    icon: '📅',
+    title: 'Kalendarz 2027 (365 dni)',
+    descKobieta: 'Przejrzysty widok wszystkich 12 miesięcy od Nd do So.',
+    descMezczyzna: 'Pełny podgląd 12 miesięcy 2027 od Nd do So.',
+    dayGated: false
+  },
+  {
+    id: 'printQr',
+    icon: '🖨️',
+    title: 'Edycja A5 do druku & QR',
+    descKobieta: 'PDF stycznia (40 str.), cały rok (396 str.) i 10 kodów QR.',
+    descMezczyzna: 'PDF stycznia (40 str.), cały rok (396 str.) i 10 kodów QR.',
+    dayGated: false
+  },
+  {
+    id: 'radio',
+    icon: '📻',
+    title: 'Radio Christian Culture 24/7',
+    descKobieta: 'Muzyka i Słowo na żywo w oficjalnym odtwarzaczu.',
+    descMezczyzna: 'Sygnał na żywo: Polskie Radio CC, Biblia Audio i CC Lite.',
+    dayGated: false
+  },
+  {
+    id: 'ecosystem',
+    icon: '🌐',
+    title: 'Ekosystem, prywatność i wsparcie',
+    descKobieta: 'LUMI MESS, eksport notatek, usuwanie danych i mecenat.',
+    descMezczyzna: 'Narzędzia CC, eksport/usunięcie danych i mecenat misji.',
+    dayGated: false
+  }
+]);
+
 const state = {
-  monthIndex: 0, // 0..11 (2027)
-  day: 1,        // 1..31
-  activeTab: 'day',
+  monthIndex: 0,
+  day: 1,
+  activeTileId: null, // null = ekran główny siatki kafli; string = jeden aktywny kafel na ekranie
   prefs: {
-    edition: null,
+    edition: 'kobieta',
     theme: 'light',
     motion: 'auto',
     onboardingDone: false
@@ -38,16 +136,19 @@ const state = {
     email: '',
     hasYearAccess: false,
     tier: 'anonymous',
+    revoked: false,
+    expired: false,
     csrfToken: '',
     idToken: ''
   },
-  monthEntriesMap: new Map(), // entryDate -> entry object
+  monthEntriesMap: new Map(),
   currentDayEntry: null,
   currentDayEditable: true,
   currentDayReadOnlyHistory: false,
   currentMonthly: null,
   annualGoals: null,
   importDismissed: false,
+  drawerReturnFocusEl: null,
   saveTimerDay: null,
   saveTimerMonth: null,
   saveTimerGoals: null
@@ -82,9 +183,7 @@ function listLocalJanuaryEntries() {
       const dateStr = k.slice(LOCAL_DAY_PREFIX.length);
       if (!isJanuary2027(dateStr)) continue;
       const val = readStorageJson(k);
-      if (val && typeof val === 'object') {
-        out.push({ entryDate: dateStr, ...val });
-      }
+      if (val && typeof val === 'object') out.push({ entryDate: dateStr, ...val });
     }
   } catch {}
   return out.sort((a, b) => a.entryDate.localeCompare(b.entryDate));
@@ -98,6 +197,10 @@ function currentMonthKey() {
   return `2027-${String(state.monthIndex + 1).padStart(2, '0')}`;
 }
 
+function canEditMonthIndex(monthIdx) {
+  return monthIdx === 0 || state.auth.hasYearAccess;
+}
+
 async function resolveFirebaseIdToken() {
   if (typeof window.__CC_ORGANIZER_TEST_TOKEN === 'string' && window.__CC_ORGANIZER_TEST_TOKEN) {
     return window.__CC_ORGANIZER_TEST_TOKEN;
@@ -109,8 +212,7 @@ async function resolveFirebaseIdToken() {
       if (tok) return tok;
     }
   } catch {}
-  const hasHint = Boolean(readStorageJson('cc_lumina_identity_v1', null));
-  if (!hasHint) return '';
+  if (!readStorageJson('cc_lumina_identity_v1', null)) return '';
   try {
     const timeoutPromise = new Promise((resolve) => setTimeout(() => resolve(''), 2000));
     const loadPromise = import('/lumina-db.js').then(async (mod) => {
@@ -137,46 +239,60 @@ async function apiFetch(path, options = {}) {
       headers.set('X-CC-CSRF', state.auth.csrfToken);
     }
   }
-  return fetch(path, {
-    ...options,
-    headers,
-    cache: 'no-store'
-  });
+  return fetch(path, { ...options, headers, cache: 'no-store' });
 }
 
 function applyAppearanceAndEdition() {
+  const ed = state.prefs.edition === 'mezczyzna' ? 'mezczyzna' : 'kobieta';
   const dark = state.prefs.theme === 'dark';
-  document.documentElement.classList.toggle('dark', dark);
-  document.documentElement.classList.toggle('reduce-motion', state.prefs.motion === 'reduced');
+  const docEl = document.documentElement;
+  docEl.classList.toggle('dark', dark);
+  docEl.classList.toggle('reduce-motion', state.prefs.motion === 'reduced');
+  docEl.classList.toggle('edition-kobieta', ed === 'kobieta');
+  docEl.classList.toggle('edition-mezczyzna', ed === 'mezczyzna');
 
-  const ed = state.prefs.edition;
-  const welcome = el('welcomeHeading');
-  const intro = el('editionIntro');
-  const svcPrompt = el('servicePromptLabel');
-  const monthSvcLabel = el('monthlyServiceQuestionLabel');
+  const isFemale = ed === 'kobieta';
+  el('btnEditionKobieta').setAttribute('aria-pressed', String(isFemale));
+  el('btnEditionMezczyzna').setAttribute('aria-pressed', String(!isFemale));
+  el('drawerEdKobieta').classList.toggle('primary', isFemale);
+  el('drawerEdMezczyzna').classList.toggle('primary', !isFemale);
+  el('brandEditionTag').textContent = isFemale
+    ? 'Edycja Kobieca • Christian Culture'
+    : 'Edycja Męska • Christian Culture';
 
-  if (ed === 'kobieta') {
-    welcome.textContent = 'Dobrze, że jesteś, uczennico Jezusa!';
-    intro.textContent = 'Bądź wierna Bogu w codziennych wyborach. Z Bogiem planuj, działaj i wzrastaj.';
-    svcPrompt.textContent = 'Jak mogę dziś być gotowa do służby i okazania miłości?';
-  } else if (ed === 'mezczyzna') {
-    welcome.textContent = 'Dobrze, że jesteś, uczniu Jezusa!';
-    intro.textContent = 'Bądź wierny Bogu w codziennych wyborach. Z Bogiem planuj, działaj i wzrastaj.';
-    svcPrompt.textContent = 'Jak mogę dziś być gotowy do służby i okazania miłości?';
+  if (isFemale) {
+    el('welcomeHeading').textContent = 'Dobrze, że jesteś, Uczennico Jezusa!';
+    el('editionIntro').textContent = 'Wzrastaj w pokoju serca, czułości, modlitwie i codziennej obecności Boga.';
+    el('reflectionPromptLabel').textContent = 'Co Bóg mówi dzisiaj do mojego serca? (Z Biblią za pan brat)';
+    el('prayerHeading').textContent = 'Serce modlitwy i wdzięczności';
+    el('prayerPromptLabel').textContent = 'Moja modlitwa i osoby powierzone Bogu';
+    el('gratitudePromptLabel').textContent = 'Za co dziś dziękuję z całego serca?';
+    el('lifeHeading').textContent = 'Dom, relacje, troska, finanse i wieczór';
+    el('servicePromptLabel').textContent = 'Jak mogę dziś wnieść pokój, troskę i miłość Jezusa?';
   } else {
-    welcome.textContent = 'Z Bogiem każdego dnia.';
-    intro.textContent = 'Z Bogiem planuj. Z Bogiem działaj. Z Bogiem wzrastaj.';
-    svcPrompt.textContent = 'Co dobrego mogę dzisiaj zrobić?';
+    el('welcomeHeading').textContent = 'Dobrze, że jesteś, Uczniu Jezusa!';
+    el('editionIntro').textContent = 'Bądź mężny, mocny w Panu i wierny w powierzonych zadaniach oraz służbie.';
+    el('reflectionPromptLabel').textContent = 'Co Słowo Boże dziś prostuje, umacnia i zleca mi do wykonania?';
+    el('prayerHeading').textContent = 'Modlitwa wartownika i wdzięczność';
+    el('prayerPromptLabel').textContent = 'O co walczę dzisiaj w modlitwie i kogo niosę przed Boga?';
+    el('gratitudePromptLabel').textContent = 'Za co jako uczeń Chrystusa dziś dziękuję?';
+    el('lifeHeading').textContent = 'Odpowiedzialność, dom, służba, praca i bilans dnia';
+    el('servicePromptLabel').textContent = 'Jak mogę dziś stanąć wiernie w służbie, odpowiedzialności i miłości?';
   }
-  const mq = getMonthlyReflectionQuestions(ed || 'neutral').find((q) => q.key === 'summary_service');
-  if (monthSvcLabel && mq) monthSvcLabel.textContent = mq.label;
+
+  const mq = getMonthlyReflectionQuestions(ed).find((q) => q.key === 'summary_service');
+  if (mq) el('monthlyServiceQuestionLabel').textContent = mq.label;
+
+  if (state.activeTileId === null) {
+    renderTilesGrid();
+  }
 }
 
 function updateLiveWarsawClock() {
   const info = getWarsawClockInfo();
-  const node = el('liveDateHeading');
+  const node = el('topGreetingLine');
   if (node) {
-    node.textContent = `${info.greeting} Dziś: ${info.dateLabel}, godz. ${info.timeText}`;
+    node.textContent = `${info.greeting.toUpperCase()} • ${info.dateLabel.toUpperCase()} • ${info.timeText} (PL)`;
   }
 }
 
@@ -235,7 +351,7 @@ function readDayFormFromDom() {
     growth: '',
     evening: ''
   };
-  document.querySelectorAll('#panelDay [data-field]').forEach((node) => {
+  document.querySelectorAll('#focusedTileView [data-field]').forEach((node) => {
     const key = node.dataset.field;
     if (!key) return;
     data[key] = node.type === 'checkbox' ? Boolean(node.checked) : String(node.value || '');
@@ -245,7 +361,7 @@ function readDayFormFromDom() {
 
 function applyDayEntryToDom(entry, editable) {
   const e = entry || {};
-  document.querySelectorAll('#panelDay [data-field]').forEach((node) => {
+  document.querySelectorAll('#focusedTileView [data-field]').forEach((node) => {
     const key = node.dataset.field;
     if (!key) return;
     if (node.type === 'checkbox') {
@@ -263,16 +379,15 @@ function applyDayEntryToDom(entry, editable) {
       cb.disabled = !editable;
     }
   });
-  el('btnSaveDayNow').disabled = !editable;
+  document.querySelectorAll('[data-save-day-btn]').forEach((btn) => { btn.disabled = !editable; });
   el('btnDeleteDay').disabled = !editable;
   updateHabitProgressUi(habits);
 }
 
 function applyMonthFormToDom(monthly, editable) {
   const m = monthly || {};
-  document.querySelectorAll('#panelMonth [data-month-field]').forEach((node) => {
-    const key = node.dataset.monthField;
-    node.value = typeof m[key] === 'string' ? m[key] : '';
+  document.querySelectorAll('[data-month-field]').forEach((node) => {
+    node.value = typeof m[node.dataset.monthField] === 'string' ? m[node.dataset.monthField] : '';
     node.disabled = !editable;
   });
   el('btnSaveMonthNow').disabled = !editable;
@@ -280,15 +395,14 @@ function applyMonthFormToDom(monthly, editable) {
 
 function applyGoalsFormToDom(goals) {
   const g = goals || {};
-  document.querySelectorAll('#panelGoals [data-goal-field]').forEach((node) => {
-    const key = node.dataset.goalField;
-    node.value = typeof g[key] === 'string' ? g[key] : '';
+  document.querySelectorAll('[data-goal-field]').forEach((node) => {
+    node.value = typeof g[node.dataset.goalField] === 'string' ? g[node.dataset.goalField] : '';
   });
 }
 
 function readMonthFormFromDom() {
   const data = {};
-  document.querySelectorAll('#panelMonth [data-month-field]').forEach((node) => {
+  document.querySelectorAll('[data-month-field]').forEach((node) => {
     data[node.dataset.monthField] = String(node.value || '');
   });
   return data;
@@ -296,16 +410,183 @@ function readMonthFormFromDom() {
 
 function readGoalsFormFromDom() {
   const data = {};
-  document.querySelectorAll('#panelGoals [data-goal-field]').forEach((node) => {
+  document.querySelectorAll('[data-goal-field]').forEach((node) => {
     data[node.dataset.goalField] = String(node.value || '');
   });
   return data;
 }
 
-function canEditMonthIndex(monthIdx) {
-  return monthIdx === 0 || state.auth.hasYearAccess;
+function setSaveStatusText(msg) {
+  document.querySelectorAll('[data-save-status]').forEach((n) => { n.textContent = msg; });
 }
 
+/* ============================================================
+   RENDER KAFLI STARTOWYCH & JEDEN AKTYWNY KAFEL NARAZ
+   ============================================================ */
+function getTileBadgeLabel(tileId) {
+  const editable = canEditMonthIndex(state.monthIndex);
+  const parsed = parseOrganizerDate(currentDateStr());
+  const slice = parsed ? getDailyBiblePlanSlice(parsed.dayIndex) : null;
+  if (tileId === 'rules') return 'Wstęp';
+  if (tileId === 'biblePlan') return slice ? slice.text : '66 ksiąg';
+  if (tileId === 'tasksHabits') {
+    const cnt = readHabitsFromDom().filter(Boolean).length;
+    return `${cnt} z 6 nawyków`;
+  }
+  if (tileId === 'monthPlan') return MONTH_NAMES_PL[state.monthIndex];
+  if (tileId === 'yearCal') return '365 dni • Nd–So';
+  if (tileId === 'printQr') return '40 / 396 str. A5';
+  if (tileId === 'radio') return 'Na żywo';
+  if (tileId === 'ecosystem') return 'Konto i eksport';
+  if (!editable && !state.currentDayReadOnlyHistory) return 'Patroni';
+  return state.monthIndex === 0 ? 'Styczeń otwarty' : 'Aktywny';
+}
+
+function renderTilesGrid() {
+  const grid = el('tilesGrid');
+  if (!grid) return;
+  grid.replaceChildren();
+  const isFemale = state.prefs.edition !== 'mezczyzna';
+
+  TILE_CATALOG.forEach((tile) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'app-tile';
+    btn.dataset.tileId = tile.id;
+
+    const topRow = document.createElement('div');
+    topRow.className = 'tile-top-row';
+    const icon = document.createElement('span');
+    icon.className = 'tile-icon';
+    icon.setAttribute('aria-hidden', 'true');
+    icon.textContent = tile.icon;
+
+    const pill = document.createElement('span');
+    pill.className = 'tile-pill';
+    const badge = getTileBadgeLabel(tile.id);
+    if (badge === 'Patroni') pill.classList.add('is-locked');
+    pill.textContent = badge;
+    topRow.append(icon, pill);
+
+    const title = document.createElement('strong');
+    title.className = 'tile-title';
+    title.textContent = tile.title;
+
+    const sub = document.createElement('span');
+    sub.className = 'tile-sub';
+    sub.textContent = isFemale ? tile.descKobieta : tile.descMezczyzna;
+
+    const foot = document.createElement('span');
+    foot.className = 'tile-foot';
+    foot.textContent = 'Otwórz kafel →';
+
+    btn.append(topRow, title, sub, foot);
+    btn.addEventListener('click', () => openSingleTile(tile.id));
+    grid.append(btn);
+  });
+}
+
+function renderDrawerOrganizerShortcuts() {
+  const host = el('drawerAllTilesGrid');
+  if (!host) return;
+  host.replaceChildren();
+  TILE_CATALOG.forEach((tile) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = `${tile.icon} ${tile.title}`;
+    if (state.activeTileId === tile.id) b.classList.add('is-active-tile');
+    b.addEventListener('click', () => {
+      openSingleTile(tile.id);
+      closeRightDrawer();
+    });
+    host.append(b);
+  });
+}
+
+function renderActiveSingleTileVisibility() {
+  const hubView = el('tileHubView');
+  const focusedView = el('focusedTileView');
+  renderDrawerOrganizerShortcuts();
+
+  if (!state.activeTileId) {
+    hubView.hidden = false;
+    focusedView.hidden = true;
+    renderTilesGrid();
+    return;
+  }
+
+  hubView.hidden = true;
+  focusedView.hidden = false;
+
+  const idx = TILE_CATALOG.findIndex((t) => t.id === state.activeTileId);
+  const safeIdx = idx === -1 ? 0 : idx;
+  const tileMeta = TILE_CATALOG[safeIdx];
+  state.activeTileId = tileMeta.id;
+
+  el('focusedTileIndicator').textContent = `${tileMeta.icon} ${tileMeta.title} (${safeIdx + 1} / ${TILE_CATALOG.length})`;
+
+  const isLocked = tileMeta.dayGated && !canEditMonthIndex(state.monthIndex) && !state.currentDayReadOnlyHistory;
+  el('lockedCard').hidden = !isLocked;
+  el('readOnlyHistoryBanner').hidden = !state.currentDayReadOnlyHistory || !tileMeta.dayGated;
+
+  document.querySelectorAll('.tile-panel').forEach((panel) => {
+    const matches = panel.dataset.tilePanel === tileMeta.id;
+    panel.hidden = !matches || isLocked;
+  });
+
+  if (tileMeta.id === 'yearCal') renderAnnualCalendar();
+  if (tileMeta.id === 'printQr') renderQrGrid();
+}
+
+function openSingleTile(tileId) {
+  state.activeTileId = tileId;
+  renderActiveSingleTileVisibility();
+  el('mainContent').scrollIntoView({ behavior: state.prefs.motion === 'reduced' ? 'auto' : 'smooth', block: 'start' });
+}
+
+function returnToTilesHub() {
+  state.activeTileId = null;
+  renderActiveSingleTileVisibility();
+}
+
+/* ============================================================
+   PRAWY PANEL KRAWĘDZIOWY (WSZYSTKIE OPCJE KALENDARZA)
+   ============================================================ */
+function openRightDrawer() {
+  state.drawerReturnFocusEl = document.activeElement;
+  renderDrawerOrganizerShortcuts();
+  el('rightDrawerBackdrop').hidden = false;
+  el('rightOrganizerDrawer').hidden = false;
+  el('openRightOrganizerBtn').setAttribute('aria-expanded', 'true');
+  el('rightEdgeTabBtn').setAttribute('aria-expanded', 'true');
+  el('closeRightOrganizerBtn').focus();
+}
+
+function closeRightDrawer() {
+  if (el('rightOrganizerDrawer').hidden) return;
+  el('rightOrganizerDrawer').hidden = true;
+  el('rightDrawerBackdrop').hidden = true;
+  el('openRightOrganizerBtn').setAttribute('aria-expanded', 'false');
+  el('rightEdgeTabBtn').setAttribute('aria-expanded', 'false');
+  if (state.drawerReturnFocusEl && typeof state.drawerReturnFocusEl.focus === 'function') {
+    state.drawerReturnFocusEl.focus();
+  }
+}
+
+function openLeftEcosystemEdgePanel() {
+  if (window.CCMobileEdge && typeof window.CCMobileEdge.open === 'function') {
+    window.CCMobileEdge.open();
+    return;
+  }
+  const dlg = document.getElementById('cc-mobile-edge-dialog') || document.querySelector('dialog.cc-mobile-edge');
+  if (dlg && typeof dlg.showModal === 'function' && !dlg.open) {
+    dlg.showModal();
+  }
+}
+
+/* ============================================================
+   KALENDARZ & DANE DNIA
+   ============================================================ */
 function renderMonthSelectorAndCalendar() {
   const select = el('monthJump');
   if (select.options.length === 0) {
@@ -333,9 +614,7 @@ function renderMonthSelectorAndCalendar() {
   });
 
   const firstWd = getMonthFirstWeekdaySunFirst(state.monthIndex);
-  for (let i = 0; i < firstWd; i++) {
-    grid.append(document.createElement('span'));
-  }
+  for (let i = 0; i < firstWd; i++) grid.append(document.createElement('span'));
 
   const daysInMonth = getDaysInMonth2027(state.monthIndex);
   const editableMonth = canEditMonthIndex(state.monthIndex);
@@ -358,11 +637,13 @@ function renderMonthSelectorAndCalendar() {
     btn.setAttribute('aria-pressed', d === state.day ? 'true' : 'false');
     btn.setAttribute(
       'aria-label',
-      `${d} ${MONTH_NAMES_PL[state.monthIndex]} 2027${!editableMonth && !saved ? ' – dostęp dla patronów i mecenasów' : ''}`
+      `${d} ${MONTH_NAMES_PL[state.monthIndex]} 2027${!editableMonth && !saved ? ' – dostęp dla patronów' : ''}`
     );
     btn.addEventListener('click', () => {
       state.day = d;
+      if (!state.activeTileId) state.activeTileId = 'devotion';
       loadCurrentMonthAndDay();
+      closeRightDrawer();
     });
     grid.append(btn);
   }
@@ -388,7 +669,7 @@ function renderAnnualCalendar() {
     titleBtn.addEventListener('click', () => {
       state.monthIndex = mIdx;
       state.day = 1;
-      switchTab('day');
+      state.activeTileId = 'monthPlan';
       loadCurrentMonthAndDay();
     });
 
@@ -406,8 +687,7 @@ function renderAnnualCalendar() {
     for (let d = 1; d <= count; d++) {
       const sp = document.createElement('span');
       sp.textContent = String(d);
-      const wd = (firstWd + d - 1) % 7;
-      if (wd === 6) sp.className = 'sab';
+      if ((firstWd + d - 1) % 7 === 6) sp.className = 'sab';
       cal.append(sp);
     }
     card.append(titleBtn, cal);
@@ -417,16 +697,13 @@ function renderAnnualCalendar() {
 
 function renderQrGrid() {
   const grid = el('qrGrid');
-  if (!grid || grid.childElementCount > 0) return;
-  if (!window.QRCode) return;
+  if (!grid || grid.childElementCount > 0 || !window.QRCode) return;
 
   for (const item of ECOSYSTEM_QR_ITEMS) {
     const fig = document.createElement('figure');
     fig.className = 'qr-card';
-
     const box = document.createElement('div');
     box.className = 'qr-svg-box';
-
     const { count, matrix } = createQrMatrix(item.url, window.QRCode);
     const quiet = 4;
     const total = count + quiet * 2;
@@ -448,9 +725,8 @@ function renderQrGrid() {
       let runStart = -1;
       for (let c = 0; c <= count; c++) {
         const dark = c < count && matrix[r][c];
-        if (dark && runStart === -1) {
-          runStart = c;
-        } else if (!dark && runStart !== -1) {
+        if (dark && runStart === -1) runStart = c;
+        else if (!dark && runStart !== -1) {
           const rect = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
           rect.setAttribute('x', String(runStart + quiet));
           rect.setAttribute('y', String(r + quiet));
@@ -465,17 +741,16 @@ function renderQrGrid() {
     box.appendChild(svg);
 
     const caption = document.createElement('figcaption');
-    const titleLink = document.createElement('a');
-    titleLink.href = item.url;
-    titleLink.target = '_blank';
-    titleLink.rel = 'noopener noreferrer';
-    titleLink.textContent = item.title;
+    const link = document.createElement('a');
+    link.href = item.url;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.textContent = item.title;
     const sub = document.createElement('small');
     sub.style.display = 'block';
     sub.style.color = 'var(--muted)';
     sub.textContent = item.subtitle;
-    caption.append(titleLink, sub);
-
+    caption.append(link, sub);
     fig.append(box, caption);
     grid.append(fig);
   }
@@ -487,7 +762,7 @@ function updateAuthUi() {
   const delAccountBtn = el('btnDeleteAccountData');
   const pdfBtn = el('btnDownloadFullPdf');
   const pdfStatus = el('pdfAccessStatus');
-  const accessNotice = el('accessNotice');
+  const drawerSummary = el('drawerAccessSummary');
 
   if (state.auth.authenticated) {
     const roleLabel = state.auth.tier === 'owner'
@@ -496,35 +771,29 @@ function updateAuthUi() {
         ? 'Zweryfikowany Mecenas CC'
         : state.auth.tier === 'patron'
           ? 'Zweryfikowany Patron CC'
-          : 'Konto standardowe (styczeń otwarty)';
+          : 'Konto (styczeń otwarty)';
     badge.textContent = `${state.auth.name || state.auth.email || 'Zalogowano'} • ${roleLabel}`;
-    authBtn.textContent = 'Wyloguj z konta';
+    authBtn.textContent = 'Wyloguj';
     authBtn.classList.remove('primary');
     delAccountBtn.hidden = false;
 
     if (state.auth.hasYearAccess) {
-      accessNotice.textContent = `Aktywny dostęp całoroczny 2027 (${roleLabel}). Wszystkie 365 dni oraz pełne wydanie 396 stron A5 do druku są odblokowane.`;
-      accessNotice.className = 'notice success';
+      drawerSummary.textContent = `Pełny rok 2027 odblokowany (${roleLabel}).`;
       pdfBtn.textContent = 'Pobierz pełne wydanie 396 stron PDF (A5) ↗';
-      pdfStatus.textContent = 'Twój status patrona/mecenasa umożliwia pobranie pełnej edycji 396 stron A5 do druku.';
-    } else if (state.auth.revoked || state.auth.expired) {
-      accessNotice.textContent = 'Twój status patrona wygasł lub został cofnięty. Styczeń pozostaje otwarty, a wcześniej zapisane notatki z innych miesięcy możesz nadal przeglądać, eksportować lub usunąć.';
-      accessNotice.className = 'notice warn';
-      pdfBtn.textContent = 'Pełny PDF (wymaga aktywnego statusu patrona)';
+      pdfStatus.textContent = 'Status patrona/mecenasa pozwala na pobranie pełnego wydania 396 stron A5.';
     } else {
-      accessNotice.textContent = 'Jesteś zalogowany. Styczeń 2027 zapisuje się na Twoim koncie; luty–grudzień są dostępne dla zweryfikowanych patronów i mecenasów Fundacji CC.';
-      accessNotice.className = 'notice';
+      drawerSummary.textContent = state.auth.revoked || state.auth.expired
+        ? 'Patronat wygasł/cofnięty: zachowano odczyt i eksport własnych notatek.'
+        : 'Styczeń otwarty. Luty–grudzień wymaga statusu patrona.';
     }
   } else {
-    badge.textContent = 'Gość • Styczeń otwarty lokalnie';
-    authBtn.textContent = 'Zaloguj z Google (LUMINA)';
+    badge.textContent = 'Gość • Styczeń otwarty';
+    authBtn.textContent = 'Zaloguj (LUMINA)';
     authBtn.classList.add('primary');
     delAccountBtn.hidden = true;
-    accessNotice.className = 'notice';
-    accessNotice.textContent = 'Styczeń 2027 jest otwarty dla każdego bez logowania. Zaloguj się przez Google (LUMINA), aby synchronizować dane w chmurze lub potwierdzić status patrona na cały rok.';
+    drawerSummary.textContent = 'Styczeń otwarty bez logowania. Luty–grudzień dla patronów.';
   }
 
-  // Pokaż propozycję jawnego importu lokalnych wpisów ze stycznia po zalogowaniu
   const localJan = listLocalJanuaryEntries();
   el('localImportBanner').hidden = !(state.auth.authenticated && localJan.length > 0 && !state.importDismissed);
 }
@@ -549,7 +818,6 @@ async function fetchDevotionForDate(dateStr) {
       linksEl.append(a);
       return;
     }
-
     statusEl.textContent = data.message || 'Rozważanie dla tej daty nie jest jeszcze opublikowane.';
     const archiveLink = document.createElement('a');
     archiveLink.className = 'btn-link';
@@ -558,19 +826,8 @@ async function fetchDevotionForDate(dateStr) {
     archiveLink.rel = 'noopener noreferrer';
     archiveLink.textContent = 'Aktualne lekcje „Z Biblią za pan brat” ↗';
     linksEl.append(archiveLink);
-
-    if (data.latestLesson?.url) {
-      const latestLink = document.createElement('a');
-      latestLink.className = 'btn-link';
-      latestLink.style.marginLeft = '8px';
-      latestLink.href = data.latestLesson.url;
-      latestLink.target = '_blank';
-      latestLink.rel = 'noopener noreferrer';
-      latestLink.textContent = `Ostatnia opublikowana lekcja (#${data.latestLesson.number}) ↗`;
-      linksEl.append(latestLink);
-    }
   } catch {
-    statusEl.textContent = 'Nie udało się połączyć z bazą lekcji. Otwórz Kurs Codzienny bezpośrednio w Akademii.';
+    statusEl.textContent = 'Nie udało się połączyć z bazą lekcji. Otwórz Kurs Codzienny w Akademii.';
     const fallback = document.createElement('a');
     fallback.className = 'btn-link';
     fallback.href = 'https://polskieradio.cc/akademia/kurscodzienny';
@@ -586,20 +843,21 @@ function updateStaticDayMeta() {
   const parsed = parseOrganizerDate(dateStr);
   if (!parsed) return;
 
-  el('dayDateHeading').textContent = parsed.formattedPl.charAt(0).toUpperCase() + parsed.formattedPl.slice(1);
-  el('dayCounterBadge').textContent = `DZIEŃ ${String(parsed.dayNumber).padStart(3, '0')} / 365`;
-  el('previousDayBtn').disabled = parsed.dayIndex === 0;
-  el('nextDayBtn').disabled = parsed.dayIndex === 364;
+  const dayCap = parsed.formattedPl.charAt(0).toUpperCase() + parsed.formattedPl.slice(1);
+  el('activeDatePill').textContent = `${parsed.day} ${MONTH_NAMES_PL[parsed.monthIndex]} 2027 • Dzień ${String(parsed.dayNumber).padStart(3, '0')} / 365`;
+  el('dayDateHeadingDevotion').textContent = `${dayCap.toUpperCase()} • DZIEŃ ${String(parsed.dayNumber).padStart(3, '0')} / 365`;
+  el('biblePlanDayLabel').textContent = `Wybrany dzień roku: ${String(parsed.dayNumber).padStart(3, '0')} / 365 (${dayCap})`;
+  el('jumpDayNumInput').value = String(parsed.dayNumber);
+
+  document.querySelectorAll('[data-day-nav="prev"]').forEach((b) => { b.disabled = parsed.dayIndex === 0; });
+  document.querySelectorAll('[data-day-nav="next"]').forEach((b) => { b.disabled = parsed.dayIndex === 364; });
+  el('drawerPrevDayBtn').disabled = parsed.dayIndex === 0;
+  el('drawerNextDayBtn').disabled = parsed.dayIndex === 364;
 
   const sab = getSabbathNotice(dateStr);
-  const sabNode = el('sabbathNotice');
-  if (sab) {
-    sabNode.hidden = false;
-    sabNode.textContent = sab;
-  } else {
-    sabNode.hidden = true;
-    sabNode.textContent = '';
-  }
+  const sabNode = el('sabbathNoticeDevotion');
+  sabNode.hidden = !sab;
+  sabNode.textContent = sab || '';
 
   const slice = getDailyBiblePlanSlice(parsed.dayIndex);
   if (slice) {
@@ -629,13 +887,10 @@ async function loadCurrentMonthAndDay() {
       } else if (resp.ok) {
         monthPayload = await resp.json();
         state.monthEntriesMap.clear();
-        for (const item of monthPayload.entries || []) {
-          state.monthEntriesMap.set(item.entryDate, item);
-        }
+        for (const item of monthPayload.entries || []) state.monthEntriesMap.set(item.entryDate, item);
         state.currentMonthly = monthPayload.monthly || null;
         if (!monthPayload.editable && monthPayload.readOnlyHistory) {
-          const savedThisDay = state.monthEntriesMap.get(dateStr);
-          if (savedThisDay) {
+          if (state.monthEntriesMap.get(dateStr)) {
             readOnlyHistory = true;
             dayEditable = false;
           } else {
@@ -647,7 +902,7 @@ async function loadCurrentMonthAndDay() {
         }
       }
     } catch {
-      el('saveStatus').textContent = 'Błąd połączenia z serwerem przy wczytywaniu miesiąca.';
+      setSaveStatusText('Błąd połączenia z serwerem przy wczytywaniu miesiąca.');
     }
   } else {
     state.monthEntriesMap.clear();
@@ -662,19 +917,6 @@ async function loadCurrentMonthAndDay() {
   state.currentDayEditable = dayEditable;
   state.currentDayReadOnlyHistory = readOnlyHistory;
 
-  const lockedCard = el('lockedCard');
-  const roBanner = el('readOnlyHistoryBanner');
-  const panelDay = el('panelDay');
-  const panelMonth = el('panelMonth');
-
-  lockedCard.hidden = !showLock;
-  roBanner.hidden = !readOnlyHistory;
-  if (state.activeTab === 'day') {
-    panelDay.hidden = showLock;
-  } else if (state.activeTab === 'month') {
-    panelMonth.hidden = showLock;
-  }
-
   if (!showLock) {
     const dayEntry = state.auth.authenticated
       ? state.monthEntriesMap.get(dateStr) || null
@@ -682,18 +924,17 @@ async function loadCurrentMonthAndDay() {
     state.currentDayEntry = dayEntry;
     applyDayEntryToDom(dayEntry, dayEditable);
     applyMonthFormToDom(state.currentMonthly, state.auth.authenticated ? Boolean(monthPayload?.editable) : state.monthIndex === 0);
-    el('saveStatus').textContent = readOnlyHistory
-      ? 'Podgląd archiwalnych notatek (tylko do odczytu).'
-      : state.auth.authenticated
-        ? 'Zsynchronizowano z kontem.'
-        : 'Tryb lokalny (styczeń 2027 w pamięci przeglądarki).';
-
-    panelDay.classList.remove('section-enter');
-    void panelDay.offsetWidth;
-    panelDay.classList.add('section-enter');
+    setSaveStatusText(
+      readOnlyHistory
+        ? 'Podgląd archiwalnych notatek (tylko do odczytu).'
+        : state.auth.authenticated
+          ? 'Zsynchronizowano z kontem.'
+          : 'Tryb lokalny (styczeń 2027 w przeglądarce).'
+    );
   }
 
   renderMonthSelectorAndCalendar();
+  renderActiveSingleTileVisibility();
   fetchDevotionForDate(dateStr);
 }
 
@@ -705,14 +946,12 @@ async function saveCurrentDay() {
   if (!state.auth.authenticated) {
     if (!isJanuary2027(dateStr)) return;
     const ok = writeStorageJson(LOCAL_DAY_PREFIX + dateStr, payload);
-    el('saveStatus').textContent = ok
-      ? `Zapisano lokalnie w przeglądarce (${dateStr}).`
-      : 'Nie udało się zapisać danych lokalnie.';
+    setSaveStatusText(ok ? `Zapisano lokalnie (${dateStr}).` : 'Nie udało się zapisać lokalnie.');
     renderMonthSelectorAndCalendar();
     return;
   }
 
-  el('saveStatus').textContent = 'Zapisywanie na serwerze...';
+  setSaveStatusText('Zapisywanie na serwerze...');
   try {
     const resp = await apiFetch(`/api/organizer/day?date=${encodeURIComponent(dateStr)}`, {
       method: 'PUT',
@@ -720,29 +959,28 @@ async function saveCurrentDay() {
     });
     if (resp.ok) {
       state.monthEntriesMap.set(dateStr, payload);
-      el('saveStatus').textContent = `Zapisano na koncie (${new Date().toLocaleTimeString('pl-PL', { timeZone: 'Europe/Warsaw', hour: '2-digit', minute: '2-digit' })}).`;
+      setSaveStatusText(`Zapisano na koncie (${new Date().toLocaleTimeString('pl-PL', { timeZone: 'Europe/Warsaw', hour: '2-digit', minute: '2-digit' })}).`);
       renderMonthSelectorAndCalendar();
     } else if (resp.status === 403) {
-      el('saveStatus').textContent = 'Brak aktywnego statusu patrona dla zapisu w tym miesiącu.';
+      setSaveStatusText('Brak aktywnego statusu patrona dla tego miesiąca.');
     } else {
-      el('saveStatus').textContent = 'Nie udało się zapisać zmian na serwerze.';
+      setSaveStatusText('Błąd zapisu na serwerze.');
     }
   } catch {
-    el('saveStatus').textContent = 'Błąd sieci podczas zapisu.';
+    setSaveStatusText('Błąd sieci podczas zapisu.');
   }
 }
 
 async function saveCurrentMonth() {
   const monthKey = currentMonthKey();
   const payload = readMonthFormFromDom();
-
   if (!state.auth.authenticated) {
     if (state.monthIndex !== 0) return;
     writeStorageJson(LOCAL_MONTH_PREFIX + monthKey, payload);
     el('monthSaveStatus').textContent = 'Zapisano plan stycznia lokalnie.';
     return;
   }
-  el('monthSaveStatus').textContent = 'Zapisywanie planu miesiąca...';
+  el('monthSaveStatus').textContent = 'Zapisywanie...';
   try {
     const resp = await apiFetch(`/api/organizer/month?month=${encodeURIComponent(monthKey)}`, {
       method: 'PUT',
@@ -752,10 +990,10 @@ async function saveCurrentMonth() {
       state.currentMonthly = payload;
       el('monthSaveStatus').textContent = 'Plan i refleksja miesiąca zapisane.';
     } else {
-      el('monthSaveStatus').textContent = 'Nie można zapisać tego miesiąca (sprawdź uprawnienia patrona).';
+      el('monthSaveStatus').textContent = 'Brak uprawnień zapisu dla tego miesiąca.';
     }
   } catch {
-    el('monthSaveStatus').textContent = 'Błąd połączenia przy zapisie miesiąca.';
+    el('monthSaveStatus').textContent = 'Błąd połączenia podczas zapisu.';
   }
 }
 
@@ -782,61 +1020,44 @@ async function saveGoals() {
     el('goalsSaveStatus').textContent = 'Cele na 2027 zapisano lokalnie.';
     return;
   }
-  el('goalsSaveStatus').textContent = 'Zapisywanie celów...';
+  el('goalsSaveStatus').textContent = 'Zapisywanie...';
   try {
-    const resp = await apiFetch('/api/organizer/goals', {
-      method: 'PUT',
-      body: JSON.stringify(payload)
-    });
-    el('goalsSaveStatus').textContent = resp.ok ? 'Cele roczne zapisane na koncie.' : 'Błąd zapisu celów rocznych.';
+    const resp = await apiFetch('/api/organizer/goals', { method: 'PUT', body: JSON.stringify(payload) });
+    el('goalsSaveStatus').textContent = resp.ok ? 'Cele roczne zapisane na koncie.' : 'Błąd zapisu celów.';
   } catch {
-    el('goalsSaveStatus').textContent = 'Błąd połączenia podczas zapisu celów.';
+    el('goalsSaveStatus').textContent = 'Błąd sieci przy zapisie celów.';
   }
 }
 
 function scheduleSaveDay() {
   clearTimeout(state.saveTimerDay);
-  state.saveTimerDay = setTimeout(saveCurrentDay, 450);
+  state.saveTimerDay = setTimeout(saveCurrentDay, 420);
 }
 
 function scheduleSaveMonth() {
   clearTimeout(state.saveTimerMonth);
-  state.saveTimerMonth = setTimeout(saveCurrentMonth, 500);
+  state.saveTimerMonth = setTimeout(saveCurrentMonth, 480);
 }
 
 function scheduleSaveGoals() {
   clearTimeout(state.saveTimerGoals);
-  state.saveTimerGoals = setTimeout(saveGoals, 500);
+  state.saveTimerGoals = setTimeout(saveGoals, 480);
 }
 
-function switchTab(tabKey) {
-  state.activeTab = tabKey;
-  const mapping = {
-    day: ['tabDay', 'panelDay'],
-    month: ['tabMonth', 'panelMonth'],
-    goals: ['tabGoals', 'panelGoals'],
-    yearCal: ['tabYearCal', 'panelYearCal'],
-    printQr: ['tabPrintQr', 'panelPrintQr']
-  };
-  Object.entries(mapping).forEach(([k, [tabId, panelId]]) => {
-    const isOn = k === tabKey;
-    el(tabId).setAttribute('aria-selected', String(isOn));
-    el(panelId).hidden = !isOn;
-  });
-  const showLock = !canEditMonthIndex(state.monthIndex) && !state.currentDayReadOnlyHistory && (tabKey === 'day' || tabKey === 'month');
-  el('lockedCard').hidden = !showLock;
-  if (showLock) {
-    el(tabKey === 'day' ? 'panelDay' : 'panelMonth').hidden = true;
+async function savePreferences(prefsPatch) {
+  state.prefs = { ...state.prefs, ...prefsPatch };
+  writeStorageJson(LOCAL_PREF_KEY, state.prefs);
+  applyAppearanceAndEdition();
+  if (state.auth.authenticated) {
+    try {
+      await apiFetch('/api/organizer/preferences', { method: 'PUT', body: JSON.stringify(state.prefs) });
+    } catch {}
   }
-  if (tabKey === 'yearCal') renderAnnualCalendar();
-  if (tabKey === 'printQr') renderQrGrid();
 }
 
 async function refreshBootstrapAndData() {
   const localPrefs = readStorageJson(LOCAL_PREF_KEY, null);
-  if (localPrefs) {
-    state.prefs = { ...state.prefs, ...localPrefs };
-  }
+  if (localPrefs) state.prefs = { ...state.prefs, ...localPrefs };
 
   const token = await resolveFirebaseIdToken();
   state.auth.idToken = token;
@@ -854,7 +1075,6 @@ async function refreshBootstrapAndData() {
       state.auth.revoked = Boolean(data.access?.revoked);
       state.auth.expired = Boolean(data.access?.expired);
       state.auth.csrfToken = data.csrfToken || '';
-
       if (state.auth.authenticated && data.preferences) {
         state.prefs = { ...state.prefs, ...data.preferences };
       }
@@ -874,25 +1094,9 @@ async function refreshBootstrapAndData() {
   }
 }
 
-async function savePreferences(prefsPatch) {
-  state.prefs = { ...state.prefs, ...prefsPatch };
-  writeStorageJson(LOCAL_PREF_KEY, state.prefs);
-  applyAppearanceAndEdition();
-  if (state.auth.authenticated) {
-    try {
-      await apiFetch('/api/organizer/preferences', {
-        method: 'PUT',
-        body: JSON.stringify(state.prefs)
-      });
-    } catch {}
-  }
-}
-
 async function handleLoginLogout() {
   if (state.auth.authenticated) {
-    if (typeof window.ccLogout === 'function') {
-      await window.ccLogout();
-    }
+    if (typeof window.ccLogout === 'function') await window.ccLogout();
     state.auth.idToken = '';
     state.auth.csrfToken = '';
     state.auth.authenticated = false;
@@ -913,14 +1117,14 @@ async function handleDownloadFullPdf() {
     return;
   }
   if (!state.auth.hasYearAccess) {
-    alert('Pełne wydanie 396 stron A5 (luty–grudzień) jest dostępne wyłącznie dla zweryfikowanych patronów i mecenasów Fundacji Christian Culture.');
+    alert('Pełne wydanie 396 stron A5 (luty–grudzień) przysługuje wyłącznie zweryfikowanym patronom i mecenasom.');
     return;
   }
   try {
     const resp = await apiFetch('/api/organizer/print-pdf?scope=year');
     if (!resp.ok) {
       const err = await resp.json().catch(() => ({}));
-      alert(err.error || 'Brak uprawnień lub plik tymczasowo niedostępny.');
+      alert(err.error || 'Brak uprawnień lub plik niedostępny.');
       return;
     }
     const blob = await resp.blob();
@@ -953,15 +1157,13 @@ async function handleExportUserData() {
       return;
     }
   }
-
-  const entries = listLocalJanuaryEntries();
   const payload = {
     exportedAt: new Date().toISOString(),
     scope: 'local_january_2027',
     preferences: state.prefs,
     annualGoals: readStorageJson(LOCAL_GOALS_KEY, null),
     januaryPlan: readStorageJson(LOCAL_MONTH_PREFIX + '2027-01', null),
-    entries
+    entries: listLocalJanuaryEntries()
   };
   const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json; charset=utf-8' });
   const url = URL.createObjectURL(blob);
@@ -977,44 +1179,27 @@ async function handleClearDay() {
   const dateStr = currentDateStr();
   if (!confirm(`Wyczyścić wszystkie wpisy z dnia ${dateStr}?`)) return;
   const empty = {
-    entryDate: dateStr,
-    bibleDone: false,
-    reflection: '',
-    prayer: '',
-    gratitude: '',
-    task1: '',
-    task1Done: false,
-    task2: '',
-    task2Done: false,
-    task3: '',
-    task3Done: false,
+    entryDate: dateStr, bibleDone: false, reflection: '', prayer: '', gratitude: '',
+    task1: '', task1Done: false, task2: '', task2Done: false, task3: '', task3Done: false,
     habits: [false, false, false, false, false, false],
-    service: '',
-    family: '',
-    finance: '',
-    growth: '',
-    evening: ''
+    service: '', family: '', finance: '', growth: '', evening: ''
   };
   applyDayEntryToDom(empty, true);
   if (!state.auth.authenticated) {
     try { localStorage.removeItem(LOCAL_DAY_PREFIX + dateStr); } catch {}
     renderMonthSelectorAndCalendar();
-    el('saveStatus').textContent = 'Wyczyszczono notatki dnia.';
+    setSaveStatusText('Wyczyszczono wpis dnia.');
     return;
   }
-  await apiFetch(`/api/organizer/day?date=${encodeURIComponent(dateStr)}`, {
-    method: 'PUT',
-    body: JSON.stringify(empty)
-  });
+  await apiFetch(`/api/organizer/day?date=${encodeURIComponent(dateStr)}`, { method: 'PUT', body: JSON.stringify(empty) });
   state.monthEntriesMap.delete(dateStr);
   renderMonthSelectorAndCalendar();
-  el('saveStatus').textContent = 'Wyczyszczono notatki dnia na koncie.';
+  setSaveStatusText('Wyczyszczono wpis dnia na koncie.');
 }
 
 async function handleDeleteCloudAccountData() {
   if (!state.auth.authenticated) return;
-  const accepted = confirm('Czy na pewno chcesz trwale usunąć wszystkie swoje wpisy, cele roczne i ustawienia organizera z chmury? Tej operacji nie można cofnąć.');
-  if (!accepted) return;
+  if (!confirm('Czy na pewno trwale usunąć wszystkie wpisy, cele i ustawienia organizera z konta?')) return;
   try {
     const resp = await apiFetch('/api/organizer/data', {
       method: 'DELETE',
@@ -1028,12 +1213,10 @@ async function handleDeleteCloudAccountData() {
       applyMonthFormToDom(null, state.currentDayEditable);
       applyGoalsFormToDom(null);
       renderMonthSelectorAndCalendar();
-      el('saveStatus').textContent = 'Wszystkie Twoje dane organizera zostały usunięte z konta.';
-    } else {
-      alert('Nie udało się usunąć danych.');
+      setSaveStatusText('Wszystkie Twoje dane organizera zostały usunięte z konta.');
     }
   } catch {
-    alert('Błąd sieci podczas usuwania danych.');
+    alert('Błąd podczas usuwania danych.');
   }
 }
 
@@ -1049,11 +1232,24 @@ async function handleExplicitImportLocal() {
       const res = await resp.json();
       state.importDismissed = true;
       el('localImportBanner').hidden = true;
-      el('saveStatus').textContent = `Przeniesiono wpisy ze stycznia na Twoje konto (${res.importedCount}).`;
+      setSaveStatusText(`Przeniesiono wpisy ze stycznia na Twoje konto (${res.importedCount}).`);
       await loadCurrentMonthAndDay();
     }
   } catch {
-    alert('Nie udało się zaimportować lokalnych wpisów.');
+    alert('Import nie powiódł się.');
+  }
+}
+
+function stepDay(delta) {
+  const cur = parseOrganizerDate(currentDateStr());
+  if (!cur) return;
+  const nextIdx = cur.dayIndex + delta;
+  if (nextIdx < 0 || nextIdx > 364) return;
+  const parsed = parseOrganizerDate(getDateFromDayIndex2027(nextIdx));
+  if (parsed) {
+    state.monthIndex = parsed.monthIndex;
+    state.day = parsed.day;
+    loadCurrentMonthAndDay();
   }
 }
 
@@ -1062,29 +1258,57 @@ function wireEvents() {
   updateLiveWarsawClock();
   setInterval(updateLiveWarsawClock, 30000);
 
-  // Onboarding modal & preferences
+  // Left + Right Edge Drawers
+  el('leftEdgeTriggerBtn').addEventListener('click', openLeftEcosystemEdgePanel);
+  el('openRightOrganizerBtn').addEventListener('click', openRightDrawer);
+  el('rightEdgeTabBtn').addEventListener('click', openRightDrawer);
+  el('closeRightOrganizerBtn').addEventListener('click', closeRightDrawer);
+  el('rightDrawerBackdrop').addEventListener('click', closeRightDrawer);
+  document.addEventListener('keydown', (ev) => {
+    if (ev.key === 'Escape' && !el('rightOrganizerDrawer').hidden) {
+      closeRightDrawer();
+    }
+  });
+  el('drawerGoHubBtn').addEventListener('click', () => {
+    returnToTilesHub();
+    closeRightDrawer();
+  });
+  el('drawerThemeBtn').addEventListener('click', () => {
+    savePreferences({ theme: state.prefs.theme === 'dark' ? 'light' : 'dark' });
+  });
+  el('drawerPrefsBtn').addEventListener('click', () => {
+    closeRightDrawer();
+    el('openPreferences').click();
+  });
+  el('drawerJanPdfBtn').addEventListener('click', () => {
+    window.open('/api/organizer/print-pdf?scope=january', '_blank', 'noopener,noreferrer');
+  });
+
+  // Quick edition toggles
+  el('btnEditionKobieta').addEventListener('click', () => savePreferences({ edition: 'kobieta', onboardingDone: true }));
+  el('btnEditionMezczyzna').addEventListener('click', () => savePreferences({ edition: 'mezczyzna', onboardingDone: true }));
+  el('drawerEdKobieta').addEventListener('click', () => savePreferences({ edition: 'kobieta', onboardingDone: true }));
+  el('drawerEdMezczyzna').addEventListener('click', () => savePreferences({ edition: 'mezczyzna', onboardingDone: true }));
+
+  // Preferences Modal
   const modal = el('preferencesModal');
   el('openPreferences').addEventListener('click', () => {
     const form = el('prefForm');
-    if (state.prefs.edition) {
-      const r = form.querySelector(`input[name="edition"][value="${state.prefs.edition}"]`);
-      if (r) r.checked = true;
-    }
+    const r = form.querySelector(`input[name="edition"][value="${state.prefs.edition}"]`);
+    if (r) r.checked = true;
     const th = form.querySelector(`input[name="appearance"][value="${state.prefs.theme === 'dark' ? 'dark' : 'light'}"]`);
     if (th) th.checked = true;
     el('motionPref').checked = state.prefs.motion === 'reduced';
     modal.showModal();
   });
-
   el('closePrefsBtn').addEventListener('click', async () => {
     await savePreferences({ onboardingDone: true });
     modal.close();
   });
-
   el('prefForm').addEventListener('submit', async (ev) => {
     ev.preventDefault();
     const form = ev.currentTarget;
-    const ed = form.querySelector('input[name="edition"]:checked')?.value || 'kobieta';
+    const ed = form.querySelector('input[name="edition"]:checked')?.value === 'mezczyzna' ? 'mezczyzna' : 'kobieta';
     const app = form.querySelector('input[name="appearance"]:checked')?.value === 'dark' ? 'dark' : 'light';
     const mot = el('motionPref').checked ? 'reduced' : 'auto';
     await savePreferences({ edition: ed, theme: app, motion: mot, onboardingDone: true });
@@ -1094,28 +1318,32 @@ function wireEvents() {
   el('themeToggle').addEventListener('click', () => {
     savePreferences({ theme: state.prefs.theme === 'dark' ? 'light' : 'dark' });
   });
-
   el('authBtn').addEventListener('click', handleLoginLogout);
   el('authBtnLocked').addEventListener('click', handleLoginLogout);
 
-  el('startJanuaryBtn').addEventListener('click', () => {
-    state.monthIndex = 0;
-    state.day = 1;
-    switchTab('day');
-    loadCurrentMonthAndDay();
-    el('daySection').scrollIntoView({ behavior: state.prefs.motion === 'reduced' ? 'auto' : 'smooth' });
+  // Tile Hub Navigation
+  el('btnStartTodayTile').addEventListener('click', () => openSingleTile('devotion'));
+  el('btnOpenRulesTile').addEventListener('click', () => openSingleTile('rules'));
+  el('btnBackToHub').addEventListener('click', returnToTilesHub);
+  el('btnPrevTile').addEventListener('click', () => {
+    const i = TILE_CATALOG.findIndex((t) => t.id === state.activeTileId);
+    const prev = (i - 1 + TILE_CATALOG.length) % TILE_CATALOG.length;
+    openSingleTile(TILE_CATALOG[prev].id);
+  });
+  el('btnNextTile').addEventListener('click', () => {
+    const i = TILE_CATALOG.findIndex((t) => t.id === state.activeTileId);
+    const next = (i + 1) % TILE_CATALOG.length;
+    openSingleTile(TILE_CATALOG[next].id);
   });
 
-  el('btnBackToJanFromLock').addEventListener('click', () => {
-    state.monthIndex = 0;
-    state.day = 1;
-    loadCurrentMonthAndDay();
+  document.querySelectorAll('[data-open-tile]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      openSingleTile(btn.dataset.openTile);
+      closeRightDrawer();
+    });
   });
 
-  el('btnQuickPrintJan').addEventListener('click', () => {
-    window.open('/api/organizer/print-pdf?scope=january', '_blank', 'noopener,noreferrer');
-  });
-
+  // Calendar controls in Right Drawer
   el('prevMonthBtn').addEventListener('click', () => {
     if (state.monthIndex > 0) {
       state.monthIndex -= 1;
@@ -1123,7 +1351,6 @@ function wireEvents() {
       loadCurrentMonthAndDay();
     }
   });
-
   el('nextMonthBtn').addEventListener('click', () => {
     if (state.monthIndex < 11) {
       state.monthIndex += 1;
@@ -1131,41 +1358,49 @@ function wireEvents() {
       loadCurrentMonthAndDay();
     }
   });
-
   el('monthJump').addEventListener('change', (ev) => {
     state.monthIndex = Number(ev.target.value) || 0;
     state.day = 1;
     loadCurrentMonthAndDay();
   });
 
-  el('previousDayBtn').addEventListener('click', () => {
-    const cur = parseOrganizerDate(currentDateStr());
-    if (!cur || cur.dayIndex <= 0) return;
-    const prevDate = parseOrganizerDate(getDateFromDayIndex2027(cur.dayIndex - 1));
-    if (prevDate) {
-      state.monthIndex = prevDate.monthIndex;
-      state.day = prevDate.day;
-      loadCurrentMonthAndDay();
+  el('drawerPrevDayBtn').addEventListener('click', () => stepDay(-1));
+  el('drawerNextDayBtn').addEventListener('click', () => stepDay(1));
+  el('drawerJan1Btn').addEventListener('click', () => {
+    state.monthIndex = 0; state.day = 1;
+    if (!state.activeTileId) state.activeTileId = 'devotion';
+    loadCurrentMonthAndDay(); closeRightDrawer();
+  });
+  el('drawerDec31Btn').addEventListener('click', () => {
+    state.monthIndex = 11; state.day = 31;
+    if (!state.activeTileId) state.activeTileId = 'devotion';
+    loadCurrentMonthAndDay(); closeRightDrawer();
+  });
+  el('btnJumpDayNum').addEventListener('click', () => {
+    const num = Math.max(1, Math.min(365, parseInt(el('jumpDayNumInput').value, 10) || 1));
+    const parsed = parseOrganizerDate(getDateFromDayIndex2027(num - 1));
+    if (parsed) {
+      state.monthIndex = parsed.monthIndex; state.day = parsed.day;
+      if (!state.activeTileId) state.activeTileId = 'devotion';
+      loadCurrentMonthAndDay(); closeRightDrawer();
     }
   });
+  el('drawerExportBtn').addEventListener('click', handleExportUserData);
 
-  el('nextDayBtn').addEventListener('click', () => {
-    const cur = parseOrganizerDate(currentDateStr());
-    if (!cur || cur.dayIndex >= 364) return;
-    const nextDate = parseOrganizerDate(getDateFromDayIndex2027(cur.dayIndex + 1));
-    if (nextDate) {
-      state.monthIndex = nextDate.monthIndex;
-      state.day = nextDate.day;
-      loadCurrentMonthAndDay();
-    }
+  document.querySelectorAll('[data-day-nav="prev"]').forEach((b) => b.addEventListener('click', () => stepDay(-1)));
+  document.querySelectorAll('[data-day-nav="next"]').forEach((b) => b.addEventListener('click', () => stepDay(1)));
+
+  el('btnBackToJanFromLock').addEventListener('click', () => {
+    state.monthIndex = 0; state.day = 1; loadCurrentMonthAndDay();
   });
 
+  // Actions
+  document.querySelectorAll('[data-save-day-btn]').forEach((b) => b.addEventListener('click', saveCurrentDay));
   el('printDayBtn').addEventListener('click', () => window.print());
-  el('btnSaveDayNow').addEventListener('click', saveCurrentDay);
+  el('btnDeleteDay').addEventListener('click', handleClearDay);
   el('btnSaveMonthNow').addEventListener('click', saveCurrentMonth);
   el('btnSaveGoalsNow').addEventListener('click', saveGoals);
   el('btnExportData').addEventListener('click', handleExportUserData);
-  el('btnDeleteDay').addEventListener('click', handleClearDay);
   el('btnDeleteAccountData').addEventListener('click', handleDeleteCloudAccountData);
   el('btnDownloadFullPdf').addEventListener('click', handleDownloadFullPdf);
   el('btnConfirmImportLocal').addEventListener('click', handleExplicitImportLocal);
@@ -1174,70 +1409,34 @@ function wireEvents() {
     el('localImportBanner').hidden = true;
   });
 
-  document.querySelectorAll('#panelDay [data-field]').forEach((node) => {
+  document.querySelectorAll('#focusedTileView [data-field]').forEach((node) => {
     node.addEventListener('input', scheduleSaveDay);
     if (node.type === 'checkbox') node.addEventListener('change', scheduleSaveDay);
   });
-  document.querySelectorAll('#panelMonth [data-month-field]').forEach((node) => {
-    node.addEventListener('input', scheduleSaveMonth);
-  });
-  document.querySelectorAll('#panelGoals [data-goal-field]').forEach((node) => {
-    node.addEventListener('input', scheduleSaveGoals);
-  });
+  document.querySelectorAll('[data-month-field]').forEach((node) => node.addEventListener('input', scheduleSaveMonth));
+  document.querySelectorAll('[data-goal-field]').forEach((node) => node.addEventListener('input', scheduleSaveGoals));
 
-  // Tabs
-  el('tabDay').addEventListener('click', () => switchTab('day'));
-  el('tabMonth').addEventListener('click', () => switchTab('month'));
-  el('tabGoals').addEventListener('click', () => switchTab('goals'));
-  el('tabYearCal').addEventListener('click', () => switchTab('yearCal'));
-  el('tabPrintQr').addEventListener('click', () => switchTab('printQr'));
-
-  // Keyboard support for tabs
-  const tabIds = ['tabDay', 'tabMonth', 'tabGoals', 'tabYearCal', 'tabPrintQr'];
-  const tabKeys = ['day', 'month', 'goals', 'yearCal', 'printQr'];
-  tabIds.forEach((id, i) => {
-    el(id).addEventListener('keydown', (ev) => {
-      if (ev.key === 'ArrowRight') {
-        const nextIdx = (i + 1) % tabIds.length;
-        switchTab(tabKeys[nextIdx]);
-        el(tabIds[nextIdx]).focus();
-      } else if (ev.key === 'ArrowLeft') {
-        const prevIdx = (i - 1 + tabIds.length) % tabIds.length;
-        switchTab(tabKeys[prevIdx]);
-        el(tabIds[prevIdx]).focus();
-      }
-    });
-  });
-
-  // Click-to-play Official CC Radio Bar (/embed/bar)
   el('btnLoadRadioBar').addEventListener('click', () => {
     const wrap = el('radioFrameWrap');
     const iframe = el('radioIframe');
-    if (!iframe.src) {
-      iframe.src = '/embed/bar';
-    }
+    if (!iframe.src) iframe.src = '/embed/bar';
     wrap.hidden = false;
     el('btnToggleRadioBar').hidden = false;
     el('btnLoadRadioBar').textContent = 'Odtwarzacz uruchomiony poniżej';
   });
-
   el('btnToggleRadioBar').addEventListener('click', () => {
     const wrap = el('radioFrameWrap');
     wrap.hidden = !wrap.hidden;
     el('btnToggleRadioBar').textContent = wrap.hidden ? 'Rozwiń odtwarzacz' : 'Zwiń odtwarzacz';
   });
 
-  window.addEventListener('lumina-auth-state', () => {
-    refreshBootstrapAndData();
-  });
+  window.addEventListener('lumina-auth-state', refreshBootstrapAndData);
 }
 
 document.addEventListener('DOMContentLoaded', () => {
   wireEvents();
   const localPrefs = readStorageJson(LOCAL_PREF_KEY, null);
-  if (localPrefs) {
-    state.prefs = { ...state.prefs, ...localPrefs };
-  }
+  if (localPrefs) state.prefs = { ...state.prefs, ...localPrefs };
   applyAppearanceAndEdition();
   updateStaticDayMeta();
   const initialJan = readStorageJson(LOCAL_DAY_PREFIX + currentDateStr(), null);
@@ -1245,5 +1444,6 @@ document.addEventListener('DOMContentLoaded', () => {
   applyMonthFormToDom(readStorageJson(LOCAL_MONTH_PREFIX + currentMonthKey(), null), true);
   applyGoalsFormToDom(readStorageJson(LOCAL_GOALS_KEY, null));
   renderMonthSelectorAndCalendar();
+  renderTilesGrid();
   refreshBootstrapAndData();
 });
