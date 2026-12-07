@@ -163,6 +163,19 @@ async function ensureEventsAndRemindersTables(db) {
   } catch {}
 }
 
+async function ensureFeaturePrefsTable(db) {
+  if (!db) return;
+  try {
+    await db.prepare(`
+      CREATE TABLE IF NOT EXISTS organizer_feature_prefs (
+        uid TEXT PRIMARY KEY,
+        show_biblical_feasts INTEGER NOT NULL DEFAULT 0,
+        updated_at TEXT NOT NULL
+      )
+    `).run();
+  } catch {}
+}
+
 function sanitizeTimeHhMm(value, fallback = '07:00') {
   const s = typeof value === 'string' ? value.trim() : '';
   return /^([01]\d|2[0-3]):[0-5]\d$/.test(s) ? s : fallback;
@@ -716,6 +729,7 @@ export async function handleOrganizerApi(request, env, deps = {}) {
       theme: 'light',
       motion: 'auto',
       onboardingDone: false,
+      showBiblicalFeasts: false,
       supportPromoLastShownAt: 0,
       supportPromoLastDismissedAt: 0
     };
@@ -771,6 +785,18 @@ export async function handleOrganizerApi(request, env, deps = {}) {
             LIMIT 1
           `).bind(identity.user.uid).first();
           if (remRow) reminderPrefs = mapReminderPrefsRow(remRow);
+          if (access.hasYearAccess) {
+            await ensureFeaturePrefsTable(db);
+            const featRow = await db.prepare(`
+              SELECT show_biblical_feasts
+              FROM organizer_feature_prefs
+              WHERE uid = ?
+              LIMIT 1
+            `).bind(identity.user.uid).first();
+            preferences.showBiblicalFeasts = Number(featRow?.show_biblical_feasts) === 1;
+          } else {
+            preferences.showBiblicalFeasts = false;
+          }
           const evCounts = await db.prepare(`
             SELECT event_date, COUNT(*) AS cnt
             FROM organizer_events
@@ -992,6 +1018,14 @@ export async function handleOrganizerApi(request, env, deps = {}) {
         const remRow = await db.prepare('SELECT enabled, morning_time, evening_time, sabbath_reminder, sabbath_time, quiet_start, quiet_end, custom_habits_json FROM organizer_reminder_prefs WHERE uid = ? LIMIT 1').bind(uid).first();
         if (remRow) reminderPrefs = mapReminderPrefsRow(remRow);
       } catch {}
+      let showBiblicalFeasts = false;
+      if (access.hasYearAccess) {
+        try {
+          await ensureFeaturePrefsTable(db);
+          const featRow = await db.prepare('SELECT show_biblical_feasts FROM organizer_feature_prefs WHERE uid = ? LIMIT 1').bind(uid).first();
+          showBiblicalFeasts = Number(featRow?.show_biblical_feasts) === 1;
+        } catch {}
+      }
 
       const payload = {
         exportedAt: new Date(nowMs).toISOString(),
@@ -1002,6 +1036,7 @@ export async function handleOrganizerApi(request, env, deps = {}) {
           theme: prefs.theme,
           motion: prefs.motion,
           onboardingDone: Number(prefs.onboarding_done) === 1,
+          showBiblicalFeasts,
           updatedAt: prefs.updated_at
         } : null,
         reminderPrefs,
@@ -1044,6 +1079,7 @@ export async function handleOrganizerApi(request, env, deps = {}) {
       try {
         await db.prepare('DELETE FROM organizer_events WHERE uid = ?').bind(uid).run();
         await db.prepare('DELETE FROM organizer_reminder_prefs WHERE uid = ?').bind(uid).run();
+        await db.prepare('DELETE FROM organizer_feature_prefs WHERE uid = ?').bind(uid).run();
       } catch {}
       try {
         await db.prepare(
@@ -1065,6 +1101,7 @@ export async function handleOrganizerApi(request, env, deps = {}) {
     const theme = bodyRes.data.theme === 'dark' ? 'dark' : 'light';
     const motion = bodyRes.data.motion === 'reduced' ? 'reduced' : 'auto';
     const onboardingDone = bodyRes.data.onboardingDone ? 1 : 0;
+    const showBiblicalFeasts = access.hasYearAccess && bodyRes.data.showBiblicalFeasts === true ? 1 : 0;
     const shownTs = sanitizePromoTimestamp(bodyRes.data.supportPromoLastShownAt, nowMs);
     const dismissedTs = sanitizePromoTimestamp(bodyRes.data.supportPromoLastDismissedAt, nowMs);
     const nowIso = new Date(nowMs).toISOString();
@@ -1107,6 +1144,27 @@ export async function handleOrganizerApi(request, env, deps = {}) {
         }
       } catch {}
 
+      try {
+        await ensureFeaturePrefsTable(db);
+        if (access.hasYearAccess && typeof bodyRes.data.showBiblicalFeasts === 'boolean') {
+          await db.prepare(`
+            INSERT INTO organizer_feature_prefs (uid, show_biblical_feasts, updated_at)
+            VALUES (?, ?, ?)
+            ON CONFLICT(uid) DO UPDATE SET
+              show_biblical_feasts = excluded.show_biblical_feasts,
+              updated_at = excluded.updated_at
+          `).bind(uid, showBiblicalFeasts, nowIso).run();
+        }
+      } catch {}
+
+      let resolvedFeastsPref = false;
+      if (access.hasYearAccess) {
+        try {
+          const featRow = await db.prepare('SELECT show_biblical_feasts FROM organizer_feature_prefs WHERE uid = ? LIMIT 1').bind(uid).first();
+          resolvedFeastsPref = Number(featRow?.show_biblical_feasts) === 1;
+        } catch {}
+      }
+
       return jsonResp({
         saved: true,
         preferences: {
@@ -1114,6 +1172,7 @@ export async function handleOrganizerApi(request, env, deps = {}) {
           theme,
           motion,
           onboardingDone: onboardingDone === 1,
+          showBiblicalFeasts: resolvedFeastsPref,
           supportPromoLastShownAt: supportPromo.lastShownAt,
           supportPromoLastDismissedAt: supportPromo.lastDismissedAt
         },

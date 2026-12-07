@@ -8,7 +8,7 @@ import {
   ot,
   getOrganizerWeekdayShorts,
   getOrganizerHabitLabels
-} from './organizer-i18n.js?v=20261207_28';
+} from './organizer-i18n.js?v=20261207_29';
 
 const LOCAL_EVENTS_KEY = 'cc-organizer-2027:events:v1';
 const LOCAL_REMINDERS_KEY = 'cc-organizer-2027:reminders:v1';
@@ -179,7 +179,11 @@ export function initOrganizerExtensions(ctx) {
     buildHabitsCheckboxes,
     updateHabitProgressUi,
     jumpToDate,
-    trackOrganizerEvent
+    trackOrganizerEvent,
+    BIBLICAL_FEASTS_2027,
+    BIBLICAL_FEASTS_DOCTRINE_NOTE,
+    getBiblicalFeastsForDate,
+    isBiblicalFeastsEnabled
   } = ctx;
 
   let eventsMap = new Map();
@@ -581,6 +585,21 @@ export function initOrganizerExtensions(ctx) {
           reminderMinutes: 15
         });
       }
+      if (typeof isBiblicalFeastsEnabled === 'function' && isBiblicalFeastsEnabled() && typeof getBiblicalFeastsForDate === 'function') {
+        const feasts = getBiblicalFeastsForDate(dStr);
+        const loc = getOrganizerLocale();
+        for (const f of feasts) {
+          if (f.startDate !== dStr) continue;
+          batch.push({
+            id: `feast-${f.id}-${dStr}`,
+            eventDate: dStr,
+            title: `${f.title?.[loc] || f.title?.pl || f.id} (${f.ref})`,
+            allDay: true,
+            category: 'modlitwa',
+            notes: `${f.meaning?.[loc] || f.meaning?.pl || ''} ${f.verseUbg || ''}`.trim()
+          });
+        }
+      }
     }
     downloadFile(`blizej-boga-tydzien-${sundayStr}.ics`, buildIcsContent(batch));
     trackOrganizerEvent?.('organizer_ics_download', { weekStart: sundayStr });
@@ -670,9 +689,16 @@ export function initOrganizerExtensions(ctx) {
           const dStr = addDaysYmd(sundayStr, i);
           const dayNum = Number(dStr.slice(8, 10));
           const evCount = eventsForDate(dStr).length;
+          const dayFeasts = (typeof isBiblicalFeastsEnabled === 'function' && isBiblicalFeastsEnabled() && typeof getBiblicalFeastsForDate === 'function')
+            ? getBiblicalFeastsForDate(dStr)
+            : [];
           const cell = document.createElement('button');
           cell.type = 'button';
-          cell.className = 'cal-week-cell' + (dStr === dateStr ? ' selected' : '') + (i === 6 ? ' sabbath-day' : '');
+          cell.className = 'cal-week-cell' + (dStr === dateStr ? ' selected' : '') + (i === 6 ? ' sabbath-day' : '') + (dayFeasts.length ? ' has-feast' : '');
+          if (dayFeasts.length) {
+            const loc = getOrganizerLocale();
+            cell.title = dayFeasts.map((f) => f.title?.[loc] || f.title?.pl || f.id).join(' • ');
+          }
           cell.setAttribute('aria-pressed', dStr === dateStr ? 'true' : 'false');
           const wd = document.createElement('small');
           wd.textContent = wdShorts[i] || WEEKDAY_SHORT_SUN_FIRST[i];
@@ -680,7 +706,7 @@ export function initOrganizerExtensions(ctx) {
           num.textContent = String(dayNum);
           const meta = document.createElement('span');
           meta.className = 'cal-week-meta';
-          meta.textContent = evCount ? `${evCount} wyd.` : '—';
+          meta.textContent = evCount ? `${evCount} wyd.` : (dayFeasts.length ? '🕯️' : '—');
           cell.append(wd, num, meta);
           cell.addEventListener('click', () => jumpToDate?.(dStr));
           grid.append(cell);
@@ -763,6 +789,107 @@ export function initOrganizerExtensions(ctx) {
           listEl.append(card);
         }
       }
+    }
+    renderBiblicalFeastsUi(dateStr);
+  }
+
+  function renderBiblicalFeastsUi(dateStr) {
+    const dayCard = document.getElementById('biblicalFeastDayCard');
+    const overview = document.getElementById('biblicalFeastsOverview');
+    const summaryEl = document.getElementById('biblicalFeastsOverviewSummary');
+    const bodyEl = document.getElementById('biblicalFeastsOverviewBody');
+    const enabled = typeof isBiblicalFeastsEnabled === 'function' && isBiblicalFeastsEnabled();
+    if (!enabled) {
+      if (dayCard) {
+        dayCard.hidden = true;
+        dayCard.replaceChildren();
+      }
+      if (overview) {
+        overview.hidden = true;
+        overview.open = false;
+      }
+      return;
+    }
+
+    const loc = getOrganizerLocale();
+    const todayFeasts = typeof getBiblicalFeastsForDate === 'function' ? getBiblicalFeastsForDate(dateStr) : [];
+    if (dayCard) {
+      dayCard.replaceChildren();
+      dayCard.hidden = todayFeasts.length === 0;
+      if (todayFeasts.length > 0) {
+        const badge = document.createElement('span');
+        badge.className = 'org-premium-badge';
+        badge.textContent = ot('feastsPremiumBadge');
+        dayCard.append(badge);
+
+        for (const feast of todayFeasts) {
+          const item = document.createElement('div');
+          item.className = 'org-feast-item';
+
+          const head = document.createElement('div');
+          head.className = 'org-feast-head';
+          const titleEl = document.createElement('strong');
+          titleEl.className = 'org-feast-title';
+          titleEl.textContent = `🕯️ ${feast.title?.[loc] || feast.title?.pl || ''}`;
+          const refEl = document.createElement('span');
+          refEl.className = 'org-feast-ref';
+          refEl.textContent = feast.ref || '';
+          head.append(titleEl, refEl);
+
+          const hebEl = document.createElement('small');
+          hebEl.className = 'org-feast-sunset';
+          hebEl.textContent = feast.hebrewDate?.[loc] || feast.hebrewDate?.pl || '';
+
+          const verseEl = document.createElement('p');
+          verseEl.className = 'org-feast-verse';
+          verseEl.textContent = `${ot('feastsVerseLabel')}: ${feast.verseUbg || ''}`;
+
+          const meaningEl = document.createElement('p');
+          meaningEl.className = 'org-feast-meaning';
+          meaningEl.textContent = `${ot('feastsMeaningLabel')}: ${feast.meaning?.[loc] || feast.meaning?.pl || ''}`;
+
+          item.append(head, hebEl, verseEl, meaningEl);
+          dayCard.append(item);
+        }
+
+        const docNote = document.createElement('small');
+        docNote.className = 'org-feasts-doctrine-note';
+        docNote.textContent = BIBLICAL_FEASTS_DOCTRINE_NOTE?.[loc] || BIBLICAL_FEASTS_DOCTRINE_NOTE?.pl || '';
+        dayCard.append(docNote);
+      }
+    }
+
+    if (overview && summaryEl && bodyEl) {
+      overview.hidden = false;
+      summaryEl.textContent = ot('feastsOverviewSummary');
+      bodyEl.replaceChildren();
+      for (const feast of BIBLICAL_FEASTS_2027 || []) {
+        const row = document.createElement('div');
+        row.className = 'org-feasts-row';
+        const meta = document.createElement('div');
+        meta.className = 'org-feasts-row-meta';
+
+        const name = document.createElement('strong');
+        name.textContent = `${feast.title?.[loc] || feast.title?.pl || ''} • ${feast.startDate === feast.endDate ? feast.startDate : `${feast.startDate} – ${feast.endDate}`}`;
+        const sub = document.createElement('small');
+        sub.textContent = `${feast.hebrewDate?.[loc] || feast.hebrewDate?.pl || ''} • ${feast.ref}`;
+        const mean = document.createElement('small');
+        mean.textContent = feast.meaning?.[loc] || feast.meaning?.pl || '';
+        meta.append(name, sub, mean);
+
+        const jumpBtn = document.createElement('button');
+        jumpBtn.type = 'button';
+        jumpBtn.className = 'org-mini-btn';
+        jumpBtn.textContent = ot('feastsJumpBtn');
+        jumpBtn.addEventListener('click', () => jumpToDate?.(feast.startDate));
+
+        row.append(meta, jumpBtn);
+        bodyEl.append(row);
+      }
+      const docNote = document.createElement('small');
+      docNote.className = 'org-feasts-doctrine-note';
+      docNote.textContent = BIBLICAL_FEASTS_DOCTRINE_NOTE?.[loc] || BIBLICAL_FEASTS_DOCTRINE_NOTE?.pl || '';
+      bodyEl.append(docNote);
     }
   }
 
@@ -851,6 +978,11 @@ export function initOrganizerExtensions(ctx) {
         <small id="gcalSyncStatusText" class="org-gcal-status" aria-live="polite">Synchronizacja dotyczy wyłącznie wydarzeń kalendarza (prywatne modlitwy pozostają ukryte).</small>
         <small id="gcalVerifyHint" class="org-gcal-status">Uwaga: pełna synchronizacja API oczekuje na weryfikację Google (ekran „Zaawansowane → Przejdź dalej”). Powyższe 2 przyciski działają od razu bez ostrzeżeń.</small>
       </div>
+      <div id="biblicalFeastDayCard" class="org-feast-day-card" hidden></div>
+      <details id="biblicalFeastsOverview" class="org-feasts-overview no-print" hidden>
+        <summary id="biblicalFeastsOverviewSummary">7 świąt biblijnych (Kpł 23) — kalendarz 2027 i wskazanie na Chrystusa</summary>
+        <div id="biblicalFeastsOverviewBody" class="org-feasts-overview-list"></div>
+      </details>
     `;
     yearCalZone.insertBefore(host, shortcuts || yearCalZone.lastElementChild);
 
@@ -1675,6 +1807,7 @@ export function initOrganizerExtensions(ctx) {
     },
     onDateOrMonthChanged() {
       syncEventsForCurrentMonth();
+      renderCalendarExtras();
       document.getElementById('orgPrayerExtBar')?.__updateAnsweredUi?.();
       applyCustomHabitLabels();
     },

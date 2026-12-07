@@ -151,7 +151,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
   <link rel="stylesheet" href="/css/cc-mobile-edge.css?v=20261207_24" />
-  <link rel="stylesheet" href="/organizer/organizer.css?v=20261207_28" />
+  <link rel="stylesheet" href="/organizer/organizer.css?v=20261207_29" />
 
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
@@ -164,7 +164,7 @@
   <script src="/components/cc-omni-search.js?v=20261128_1" defer></script>
   <script src="/js/cc-back-to-top.js?v=20261116_btt5" defer></script>
   <script src="/js/vendor-qrcode.min.js" defer></script>
-  <script type="module" src="/organizer/organizer-app.js?v=20261207_28"></script>
+  <script type="module" src="/organizer/organizer-app.js?v=20261207_29"></script>
 </head>
 <body>
   <a class="skip-link no-print" href="#mainContent">Przejdź do organizera</a>
@@ -206,6 +206,14 @@
           <input type="checkbox" id="motionPref" />
           <span>Ogranicz animacje</span>
         </label>
+        <div class="org-feasts-setting-card" id="prefsFeastsCard">
+          <span class="org-premium-badge" id="prefsFeastsBadge">PREMIUM • Patroni i Mecenasi</span>
+          <label class="check-wrap">
+            <input type="checkbox" id="biblicalFeastsPref" disabled />
+            <span id="biblicalFeastsPrefLbl">Pokaż 7 świąt biblijnych (Kpł 23)</span>
+          </label>
+          <small id="prefsFeastsHint" class="org-muted-note">Funkcja opcjonalna dla Patronów i Mecenasów misji. Wskazanie na Chrystusa (Kol 2:17) — domyślnie wyłączona.</small>
+        </div>
       </fieldset>
       <p><small>Tydzień zawsze zaczyna się w niedzielę (Nd) i kończy w sobotę (So).</small></p>
       <div class="quick">
@@ -402,6 +410,17 @@
         <div class="quick" style="margin-top:10px">
           <button type="button" class="primary" id="drawerAuthBtn" style="width:100%">Zaloguj z Google (LUMINA)</button>
         </div>
+        <div class="org-feasts-setting-card org-feasts-drawer-card" id="drawerFeastsSettingCard">
+          <div class="org-feasts-setting-head">
+            <span class="org-premium-badge" id="drawerFeastsBadge">PREMIUM • Patroni i Mecenasi</span>
+          </div>
+          <label class="check-wrap org-feasts-check">
+            <input type="checkbox" id="drawerBiblicalFeastsPref" disabled />
+            <span id="drawerBiblicalFeastsLbl">7 świąt biblijnych (Kpł 23)</span>
+          </label>
+          <small id="drawerFeastsHint" class="org-muted-note">Opcja opcjonalna wyłącznie dla Patronów i Mecenasów misji. Święta wskazują na Chrystusa (Kol 2:17).</small>
+          <button type="button" id="btnUnlockFeastsPromo" class="primary" style="width:100%;margin-top:8px" hidden>Odblokuj jako Patron / Mecenas</button>
+        </div>
       </section>
 
       <section class="drawer-subpanel" data-drawer-view="data" aria-label="Twoje dane, PDF i konto" hidden>
@@ -460,6 +479,7 @@
                     </span>
                     <span class="day-badge mock-date-text" id="activeDatePill">1 stycznia 2027 • Dzień 001 / 365</span>
                   </div>
+                  <button type="button" id="startBiblicalFeastPill" class="org-start-feast-pill" hidden></button>
                 </div>
 
                 <button type="button" class="mock-featured-word" data-open-tile="devotion">

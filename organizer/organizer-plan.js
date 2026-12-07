@@ -351,6 +351,175 @@ export function getInitialOrganizerDate(nowMs = Date.now()) {
   return isValidOrganizerDate(dateStr) ? dateStr : '2027-01-01';
 }
 
+// 7 dorocznych świąt biblijnych z 3 Mojż. (Kpł 23) na rok 2027 (kalendarz 5787/5788; dzień biblijny od zachodu słońca).
+export const BIBLICAL_FEASTS_2027 = Object.freeze([
+  {
+    id: 'pascha',
+    startDate: '2027-04-21',
+    endDate: '2027-04-21',
+    hebrewDate: {
+      pl: '14 Nisan 5787 (od zachodu słońca)',
+      en: 'Nisan 14, 5787 (begins at sunset)',
+      de: '14. Nisan 5787 (ab Sonnenuntergang)'
+    },
+    ref: '3 Mojż. 23:5 • 1 Kor 5:7',
+    title: {
+      pl: 'Pascha Pana (Pesach)',
+      en: 'Passover of the LORD',
+      de: 'Passah des HERRN'
+    },
+    verseUbg: '„Chrystus bowiem, nasza Pascha, został ofiarowany za nas.” (1 Kor 5:7, UBG)',
+    meaning: {
+      pl: 'Wskazuje na doskonałą ofiarę Jezusa Chrystusa, Baranka Bożego, który swoją krwią wyzwala z niewoli grzechu i śmierci.',
+      en: 'Points to the perfect sacrifice of Jesus Christ, the Lamb of God, whose blood delivers us from sin and death.',
+      de: 'Weist auf das vollkommene Opfer Jesu Christi hin, des Lammes Gottes, das uns durch sein Blut von Sünde und Tod erlöst.'
+    }
+  },
+  {
+    id: 'prasniki',
+    startDate: '2027-04-22',
+    endDate: '2027-04-28',
+    hebrewDate: {
+      pl: '15–21 Nisan 5787 (7 dni)',
+      en: 'Nisan 15–21, 5787 (7 days)',
+      de: '15.–21. Nisan 5787 (7 Tage)'
+    },
+    ref: '3 Mojż. 23:6 • 1 Kor 5:7',
+    title: {
+      pl: 'Święto Przaśników',
+      en: 'Feast of Unleavened Bread',
+      de: 'Fest der ungesäuerten Brote'
+    },
+    verseUbg: '„Usuńcie więc stary zakwas, abyście byli nowym ciastem, jako że jesteście przaśni.” (1 Kor 5:7, UBG)',
+    meaning: {
+      pl: 'Przypomina o bezgrzesznym życiu Chrystusa i wezwaniu do czystości serca bez zakwasu obłudy oraz grzechu.',
+      en: 'Reminds us of Christ’s sinless life and our calling to walk in sincerity and truth, purged from old leaven.',
+      de: 'Erinnert an Christi sündloses Leben und unseren Ruf zu Reinheit und Wahrheit ohne den alten Sauerteig.'
+    }
+  },
+  {
+    id: 'pierwociny',
+    startDate: '2027-04-23',
+    endDate: '2027-04-23',
+    hebrewDate: {
+      pl: '16 Nisan 5787 (nazajutrz po szabacie)',
+      en: 'Nisan 16, 5787 (day after the Sabbath)',
+      de: '16. Nisan 5787 (Tag nach dem Sabbat)'
+    },
+    ref: '3 Mojż. 23:10–11 • 1 Kor 15:20',
+    title: {
+      pl: 'Święto Pierwocin',
+      en: 'Feast of Firstfruits',
+      de: 'Fest der Erstlingsfrucht'
+    },
+    verseUbg: '„Tymczasem jednak Chrystus został wskrzeszony z martwych i stał się pierwszym plonem tych, którzy zasnęli.” (1 Kor 15:20, UBG)',
+    meaning: {
+      pl: 'Proroczy obraz zmartwychwstania Jezusa Chrystusa jako pierwszego plonu i gwarancji naszego zmartwychwstania.',
+      en: 'Prophetic shadow of the resurrection of Jesus Christ as the Firstfruits and guarantee of believers’ resurrection.',
+      de: 'Prophetisches Bild der Auferstehung Jesu Christi als Erstling und Bürgschaft für unsere eigene Auferstehung.'
+    }
+  },
+  {
+    id: 'piecdziesiatnica',
+    startDate: '2027-06-11',
+    endDate: '2027-06-11',
+    hebrewDate: {
+      pl: '6 Siwan 5787 (Szawuot)',
+      en: 'Sivan 6, 5787 (Shavuot / Weeks)',
+      de: '6. Siwan 5787 (Schawuot / Wochenfest)'
+    },
+    ref: '3 Mojż. 23:16 • Dz 2:1',
+    title: {
+      pl: 'Święto Tygodni (Pięćdziesiątnica)',
+      en: 'Feast of Weeks (Pentecost)',
+      de: 'Wochenfest (Pfingsten)'
+    },
+    verseUbg: '„A gdy nadszedł dzień Pięćdziesiątnicy, wszyscy byli jednomyślnie na tym samym miejscu.” (Dz 2:1, UBG)',
+    meaning: {
+      pl: 'Wskazuje na zesłanie Ducha Świętego, zapisanie Prawa Bożego w sercach wierzących i duchowe żniwo Ewangelii.',
+      en: 'Points to the outpouring of the Holy Spirit, God’s law written on the heart, and the spiritual harvest of the Gospel.',
+      de: 'Weist auf die Ausgießung des Heiligen Geistes, das ins Herz geschriebene Gesetz Gottes und die Ernte des Evangeliums hin.'
+    }
+  },
+  {
+    id: 'traby',
+    startDate: '2027-10-02',
+    endDate: '2027-10-02',
+    hebrewDate: {
+      pl: '1 Tiszri 5788 (od zachodu słońca 1 X)',
+      en: 'Tishri 1, 5788 (begins sunset Oct 1)',
+      de: '1. Tischri 5788 (ab Sonnenuntergang 1.10.)'
+    },
+    ref: '3 Mojż. 23:24 • 1 Tes 4:16',
+    title: {
+      pl: 'Święto Trąb',
+      en: 'Feast of Trumpets',
+      de: 'Posaunenfest'
+    },
+    verseUbg: '„Gdyż sam Pan z okrzykiem, z głosem archanioła i dźwiękiem trąby Bożej zstąpi z nieba, a zmarli w Chrystusie powstaną pierwsi.” (1 Tes 4:16, UBG)',
+    meaning: {
+      pl: 'Wezwanie do przebudzenia duchowego, pokuty i gotowości na powtórne przyjście Pana Jezusa w chwale.',
+      en: 'Calls believers to spiritual awakening, repentance, and readiness for the glorious return of the Lord Jesus.',
+      de: 'Ruft zur geistlichen Wachsamkeit, Buße und Bereitschaft für die herrliche Wiederkunft Jesu Christi auf.'
+    }
+  },
+  {
+    id: 'pojednanie',
+    startDate: '2027-10-11',
+    endDate: '2027-10-11',
+    hebrewDate: {
+      pl: '10 Tiszri 5788 (od zachodu słońca 10 X)',
+      en: 'Tishri 10, 5788 (begins sunset Oct 10)',
+      de: '10. Tischri 5788 (ab Sonnenuntergang 10.10.)'
+    },
+    ref: '3 Mojż. 23:27 • Hebr 9:12',
+    title: {
+      pl: 'Dzień Pojednania (Jom Kippur)',
+      en: 'Day of Atonement (Yom Kippur)',
+      de: 'Versöhnungstag (Jom Kippur)'
+    },
+    verseUbg: '„Ani nie przez krew kozłów i cieląt, ale przez własną krew wszedł raz do Miejsca Najświętszego, zdobywszy wieczne odkupienie.” (Hebr 9:12, UBG)',
+    meaning: {
+      pl: 'Obraz posługi Chrystusa jako naszego Arcykapłana, ostatecznego oczyszczenia z grzechu i sądu w niebiańskiej świątyni.',
+      en: 'Portrays Christ our High Priest entering the Most Holy Place, final cleansing from sin, and the heavenly judgment.',
+      de: 'Zeigt Christus als unseren Hohenpriester im Allerheiligsten, die endgültige Reinigung und das himmlische Gericht.'
+    }
+  },
+  {
+    id: 'namioty',
+    startDate: '2027-10-16',
+    endDate: '2027-10-23',
+    hebrewDate: {
+      pl: '15–22 Tiszri 5788 (Sukkot + 8. dzień)',
+      en: 'Tishri 15–22, 5788 (Sukkot + 8th Day)',
+      de: '15.–22. Tischri 5788 (Sukkot + 8. Tag)'
+    },
+    ref: '3 Mojż. 23:34–36 • Obj 21:3',
+    title: {
+      pl: 'Święto Namiotów (Szałasów)',
+      en: 'Feast of Tabernacles (Sukkot)',
+      de: 'Laubhüttenfest (Sukkot)'
+    },
+    verseUbg: '„Oto przybytek Boga jest z ludźmi i będzie mieszkał z nimi. Oni będą jego ludem, a sam Bóg będzie z nimi i będzie ich Bogiem.” (Obj 21:3, UBG)',
+    meaning: {
+      pl: 'Radosne dziękczynienie za Bożą opiekę w wędrówce życia oraz zapowiedź wiecznego zamieszkania Boga ze zbawionymi na odnowionej ziemi.',
+      en: 'Joyful thanksgiving for God’s faithfulness in our pilgrimage and a foretaste of God dwelling forever with His redeemed.',
+      de: 'Freudiger Dank für Gottes Bewahrung auf dem Lebensweg und Ausblick auf Seine ewige Gemeinschaft mit den Erlösten.'
+    }
+  }
+]);
+
+export const BIBLICAL_FEASTS_DOCTRINE_NOTE = Object.freeze({
+  pl: 'Doroczne święta z 3 Mojż. 23 wskazują proroczo na plan zbawienia w Jezusie — „Są to cienie rzeczy przyszłych, ciało zaś jest Chrystusa” (Kol 2:17, UBG). Należy je odróżnić od cotygodniowego siódmego dnia — Szabatu z Dekalogu.',
+  en: 'The annual feasts in Leviticus 23 prophetically point to salvation in Jesus — “Which are a shadow of things to come; but the body is of Christ” (Col 2:17). They are distinct from the weekly seventh-day Sabbath of the Decalogue.',
+  de: 'Die jährlichen Feste aus 3. Mose 23 weisen prophetisch auf das Heil in Jesus hin — „die ein Schatten der zukünftigen Dinge sind; aber der Leib ist Christus“ (Kol 2,17). Sie unterscheiden sich vom wöchentlichen Sabbat der Zehn Gebote.'
+});
+
+export function getBiblicalFeastsForDate(dateStr) {
+  if (typeof dateStr !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) return [];
+  return BIBLICAL_FEASTS_2027.filter((f) => dateStr >= f.startDate && dateStr <= f.endDate);
+}
+
 export function verifyBiblePlanIntegrity() {
   const booksCount = BIBLE_BOOKS_2027.length;
   const chaptersTotal = ALL_BIBLE_CHAPTERS.length;

@@ -120,7 +120,17 @@ export const ORGANIZER_DICT = Object.freeze({
     shareAppTitle: 'Bliżej Boga — Biblijny Organizer (Christian Culture)',
     shareAppText: 'Polecam aplikację Bliżej Boga — plan 66 ksiąg Biblii, modlitwa, nawyki i kalendarz na Androida, Windows i w przeglądarce:',
     shareAppCopied: 'Skopiowano link aplikacji do schowka ✓',
-    shareAppShared: 'Dziękujemy za polecenie aplikacji Bliżej Boga ✓'
+    shareAppShared: 'Dziękujemy za polecenie aplikacji Bliżej Boga ✓',
+    feastsPremiumBadge: 'PREMIUM • Patroni i Mecenasi',
+    feastsToggleLabel: 'Pokaż 7 świąt biblijnych (Kpł 23)',
+    feastsLockedHint: 'Opcja dodatkowa wyłącznie dla Patronów i Mecenasów misji. Wskazuje na Chrystusa (Kol 2:17) — domyślnie wyłączona.',
+    feastsUnlockedHint: 'Aktywna opcja Patrona/Mecenasa: święta wskazują na Chrystusa (Kol 2:17) i zachowują odrębność Szabatu 7. dnia.',
+    feastsUnlockBtn: 'Odblokuj jako Patron / Mecenas',
+    feastsOverviewSummary: '7 świąt biblijnych (Kpł 23) — kalendarz 2027 i wskazanie na Chrystusa',
+    feastsVerseLabel: 'Słowo (UBG)',
+    feastsMeaningLabel: 'Wskazanie na Chrystusa',
+    feastsJumpBtn: 'Przejdź do daty',
+    feastsStartPill: '{icon} Święto biblijne: {title} ({hebrew}) →'
   },
   en: {
     brandKobieta: "Closer to God {year} • Women's Edition",
@@ -203,7 +213,17 @@ export const ORGANIZER_DICT = Object.freeze({
     shareAppTitle: 'Closer to God — Bible Organizer (Christian Culture)',
     shareAppText: 'I recommend the Closer to God Organizer app — 66-book Bible plan, prayer, habits & calendar for Android, Windows & web:',
     shareAppCopied: 'App link copied to clipboard ✓',
-    shareAppShared: 'Thank you for sharing Closer to God ✓'
+    shareAppShared: 'Thank you for sharing Closer to God ✓',
+    feastsPremiumBadge: 'PREMIUM • Patrons & Benefactors',
+    feastsToggleLabel: 'Show 7 Biblical Feasts (Lev 23)',
+    feastsLockedHint: 'Optional feature exclusively for Patrons & Benefactors. Points to Christ (Col 2:17) — off by default.',
+    feastsUnlockedHint: 'Active Patron/Benefactor option: feasts point to Christ (Col 2:17) while honoring the weekly 7th-day Sabbath.',
+    feastsUnlockBtn: 'Unlock as Patron / Benefactor',
+    feastsOverviewSummary: '7 Biblical Feasts (Lev 23) — 2027 guide & meaning in Christ',
+    feastsVerseLabel: 'Scripture',
+    feastsMeaningLabel: 'Fulfillment in Christ',
+    feastsJumpBtn: 'Go to date',
+    feastsStartPill: '{icon} Biblical Feast: {title} ({hebrew}) →'
   },
   de: {
     brandKobieta: 'Näher bei Gott {year} • Frauen-Edition',
@@ -286,7 +306,17 @@ export const ORGANIZER_DICT = Object.freeze({
     shareAppTitle: 'Näher bei Gott — Bibel-Organizer (Christian Culture)',
     shareAppText: 'Ich empfehle die App Näher bei Gott — 66-Bücher-Bibelleseplan, Gebet, Gewohnheiten & Kalender für Android, Windows & Web:',
     shareAppCopied: 'App-Link in Zwischenablage kopiert ✓',
-    shareAppShared: 'Danke fürs Teilen von Näher bei Gott ✓'
+    shareAppShared: 'Danke fürs Teilen von Näher bei Gott ✓',
+    feastsPremiumBadge: 'PREMIUM • Förderer & Mäzene',
+    feastsToggleLabel: '7 biblische Feste (3. Mo 23) anzeigen',
+    feastsLockedHint: 'Optionale Funktion nur für Förderer & Mäzene. Weist auf Christus hin (Kol 2,17) — standardmäßig aus.',
+    feastsUnlockedHint: 'Aktive Förderer-Option: Feste weisen auf Christus (Kol 2,17) und wahren den wöchentlichen 7.-Tag-Sabbat.',
+    feastsUnlockBtn: 'Als Förderer / Mäzen freischalten',
+    feastsOverviewSummary: '7 biblische Feste (3. Mo 23) — Kalender 2027 & Bedeutung in Christus',
+    feastsVerseLabel: 'Bibelwort',
+    feastsMeaningLabel: 'Hinweis auf Christus',
+    feastsJumpBtn: 'Zum Datum',
+    feastsStartPill: '{icon} Biblisches Fest: {title} ({hebrew}) →'
   }
 });
 
@@ -370,7 +400,12 @@ const STATIC_DOM_TRANSLATIONS = [
   ['#btnEditHabitLabels', { en: 'Rename habits', de: 'Namen bearbeiten' }],
   ['#btnSaveReminders', { en: 'Save reminders', de: 'Erinnerungen speichern' }],
   ['#btnTestReminder', { en: 'Send test reminder', de: 'Testerinnerung senden' }],
-  ['#drawerInstallAndroidBtn', { en: 'Install on Android', de: 'Für Android installieren' }]
+  ['#drawerInstallAndroidBtn', { en: 'Install on Android', de: 'Für Android installieren' }],
+  ['#prefsFeastsBadge', { en: 'PREMIUM • Patrons & Benefactors', de: 'PREMIUM • Förderer & Mäzene' }],
+  ['#biblicalFeastsPrefLbl', { en: 'Show 7 Biblical Feasts (Lev 23)', de: '7 biblische Feste (3. Mo 23) anzeigen' }],
+  ['#drawerFeastsBadge', { en: 'PREMIUM • Patrons & Benefactors', de: 'PREMIUM • Förderer & Mäzene' }],
+  ['#drawerBiblicalFeastsLbl', { en: '7 Biblical Feasts (Lev 23)', de: '7 biblische Feste (3. Mo 23)' }],
+  ['#btnUnlockFeastsPromo', { en: 'Unlock as Patron / Benefactor', de: 'Als Förderer / Mäzen freischalten' }]
 ];
 
 export function applyOrganizerDomTranslations(lang = getOrganizerLocale()) {

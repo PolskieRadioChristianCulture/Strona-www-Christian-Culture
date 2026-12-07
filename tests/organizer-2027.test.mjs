@@ -19,6 +19,9 @@ import {
   getDailyBiblePlanSlice,
   getSabbathNotice,
   getWarsawClockInfo,
+  BIBLICAL_FEASTS_2027,
+  BIBLICAL_FEASTS_DOCTRINE_NOTE,
+  getBiblicalFeastsForDate,
   verifyBiblePlanIntegrity
 } from '../organizer/organizer-plan.js';
 import { ECOSYSTEM_QR_ITEMS, buildQrSvgString } from '../organizer/organizer-qr.js';
@@ -56,6 +59,7 @@ function createMemoryOrganizerD1() {
   const supportPromo = new Map(); // uid -> { uid, last_shown_at, last_dismissed_at, updated_at }
   const events = new Map(); // `${uid}|${id}`
   const reminders = new Map(); // uid
+  const featurePrefs = new Map(); // uid -> { uid, show_biblical_feasts, updated_at }
   const auditLogs = [];
 
   return {
@@ -69,6 +73,7 @@ function createMemoryOrganizerD1() {
     supportPromo,
     events,
     reminders,
+    featurePrefs,
     auditLogs,
     prepare(sql) {
       return {
@@ -86,6 +91,9 @@ function createMemoryOrganizerD1() {
               }
               if (sql.includes('FROM organizer_reminder_prefs')) {
                 return reminders.get(args[0]) || null;
+              }
+              if (sql.includes('FROM organizer_feature_prefs')) {
+                return featurePrefs.get(args[0]) || null;
               }
               if (sql.includes('FROM organizer_goals')) {
                 return goals.get(args[0]) || null;
@@ -244,6 +252,15 @@ function createMemoryOrganizerD1() {
               }
               if (sql.includes('DELETE FROM organizer_reminder_prefs')) {
                 reminders.delete(args[0]);
+                return { success: true };
+              }
+              if (sql.includes('INSERT INTO organizer_feature_prefs')) {
+                const [uid, show_biblical_feasts, updated_at] = args;
+                featurePrefs.set(uid, { uid, show_biblical_feasts: Number(show_biblical_feasts) || 0, updated_at });
+                return { success: true };
+              }
+              if (sql.includes('DELETE FROM organizer_feature_prefs')) {
+                featurePrefs.delete(args[0]);
                 return { success: true };
               }
               if (sql.includes('INSERT INTO cc_pro_audit_log')) {
@@ -926,4 +943,82 @@ test('Organizer PL/EN/DE dictionaries, info-registry /organizer route & LUMI pra
   assert.doesNotMatch(extSrc, /engine\.fullSync/, 'Must not call nonexistent engine.fullSync');
   assert.ok(extSrc.includes('ensureDbReady'), 'Must bootstrap Firebase Auth before holosCalendar.init');
   assert.ok(extSrc.includes('drawerShareAppBanner') && extSrc.includes('btnGcalQuickAddToday'));
+});
+
+test('7 Biblical Feasts (Leviticus 23) catalog, 2027 dates, Christ/Col 2:17 notes & Patron-only opt-in gate', async () => {
+  assert.equal(BIBLICAL_FEASTS_2027.length, 7);
+  const ids = BIBLICAL_FEASTS_2027.map((f) => f.id);
+  assert.deepEqual(ids, ['pascha', 'prasniki', 'pierwociny', 'piecdziesiatnica', 'traby', 'pojednanie', 'namioty']);
+  for (const feast of BIBLICAL_FEASTS_2027) {
+    assert.ok(feast.verseUbg && feast.verseUbg.includes('('), `${feast.id} must cite Scripture`);
+    for (const loc of ['pl', 'en', 'de']) {
+      assert.ok(feast.title[loc] && feast.hebrewDate[loc] && feast.meaning[loc], `Missing ${loc} fields for ${feast.id}`);
+    }
+    assert.doesNotMatch(JSON.stringify(feast), /[✝†✟✠✚➕]/u, `No cross symbols in ${feast.id}`);
+  }
+  assert.doesNotMatch(JSON.stringify(BIBLICAL_FEASTS_DOCTRINE_NOTE), /[✝†✟✠✚➕]/u);
+  assert.match(BIBLICAL_FEASTS_DOCTRINE_NOTE.pl, /Kol 2:17/);
+
+  assert.equal(getBiblicalFeastsForDate('2027-04-21').map((f) => f.id).join(','), 'pascha');
+  assert.equal(getBiblicalFeastsForDate('2027-04-23').map((f) => f.id).join(','), 'prasniki,pierwociny');
+  assert.equal(getBiblicalFeastsForDate('2027-06-11').map((f) => f.id).join(','), 'piecdziesiatnica');
+  assert.equal(getBiblicalFeastsForDate('2027-10-02').map((f) => f.id).join(','), 'traby');
+  assert.equal(getBiblicalFeastsForDate('2027-10-11').map((f) => f.id).join(','), 'pojednanie');
+  assert.equal(getBiblicalFeastsForDate('2027-10-16').map((f) => f.id).join(','), 'namioty');
+
+  // Server gate: free user is forced false; patron defaults false and can opt-in
+  const db = createMemoryOrganizerD1();
+  const env = { AI_OWNER_UID: 'uid_owner_feasts', CC_PRO_SIGNING_SECRET: 'feasts-secret-2027' };
+  const verifyToken = async (tok) => {
+    if (tok === 'tok_free') return { sub: 'uid_free_feast', email: 'free@example.com', email_verified: true, aud: 'lumina-cc', iss: 'https://securetoken.google.com/lumina-cc', name: 'Free' };
+    if (tok === 'tok_patron') return { sub: 'uid_patron_feast', email: 'patron@example.com', email_verified: true, aud: 'lumina-cc', iss: 'https://securetoken.google.com/lumina-cc', name: 'Patron' };
+    return null;
+  };
+  const nowMs = Date.parse('2026-12-07T18:00:00Z');
+  db.grants.set('uid_patron_feast', {
+    uid: 'uid_patron_feast',
+    tier: 'patron',
+    source: 'patronite_verified',
+    expires_at: Date.parse('2028-01-31T23:59:59Z'),
+    revoked: 0,
+    notes: 'test',
+    granted_by: 'test',
+    updated_at: '2026-12-07T18:00:00Z'
+  });
+  const call = (req) => handleOrganizerApi(req, env, { db, verifyToken, fetchAsset: async () => new Response('ok', { status: 200 }), nowMs });
+
+  const bootFree = await (await call(new Request('https://polskieradio.cc/api/organizer/bootstrap', { headers: { Authorization: 'Bearer tok_free' } }))).json();
+  assert.equal(bootFree.access.hasYearAccess, false);
+  assert.equal(bootFree.preferences.showBiblicalFeasts, false);
+
+  const putFreeRes = await call(new Request('https://polskieradio.cc/api/organizer/preferences', {
+    method: 'PUT',
+    headers: { Authorization: 'Bearer tok_free', Origin: 'https://polskieradio.cc', 'X-CC-CSRF': bootFree.csrfToken, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ edition: 'kobieta', theme: 'light', motion: 'auto', onboardingDone: true, showBiblicalFeasts: true })
+  }));
+  assert.equal(putFreeRes.status, 200);
+  const putFreeJson = await putFreeRes.json();
+  assert.equal(putFreeJson.preferences.showBiblicalFeasts, false, 'Non-patron cannot enable biblical feasts');
+
+  const bootPatronInit = await (await call(new Request('https://polskieradio.cc/api/organizer/bootstrap', { headers: { Authorization: 'Bearer tok_patron' } }))).json();
+  assert.equal(bootPatronInit.access.hasYearAccess, true);
+  assert.equal(bootPatronInit.preferences.showBiblicalFeasts, false, 'Must default OFF even for Patron');
+
+  const putPatronOn = await (await call(new Request('https://polskieradio.cc/api/organizer/preferences', {
+    method: 'PUT',
+    headers: { Authorization: 'Bearer tok_patron', Origin: 'https://polskieradio.cc', 'X-CC-CSRF': bootPatronInit.csrfToken, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ edition: 'kobieta', theme: 'light', motion: 'auto', onboardingDone: true, showBiblicalFeasts: true })
+  }))).json();
+  assert.equal(putPatronOn.preferences.showBiblicalFeasts, true);
+
+  const expPatron = await (await call(new Request('https://polskieradio.cc/api/organizer/export', { headers: { Authorization: 'Bearer tok_patron' } }))).json();
+  assert.equal(expPatron.preferences.showBiblicalFeasts, true);
+
+  await call(new Request('https://polskieradio.cc/api/organizer/data', {
+    method: 'DELETE',
+    headers: { Authorization: 'Bearer tok_patron', Origin: 'https://polskieradio.cc', 'X-CC-CSRF': bootPatronInit.csrfToken, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ confirm: 'DELETE_MY_ORGANIZER_DATA' })
+  }));
+  const bootPatronAfterDel = await (await call(new Request('https://polskieradio.cc/api/organizer/bootstrap', { headers: { Authorization: 'Bearer tok_patron' } }))).json();
+  assert.equal(bootPatronAfterDel.preferences.showBiblicalFeasts, false);
 });

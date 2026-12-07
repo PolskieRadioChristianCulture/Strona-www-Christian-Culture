@@ -3520,6 +3520,213 @@ html.edition-kobieta .drawer-share-eyebrow {
   background: #E66A00;
 }
 
+/* --- 7 Swiat Biblijnych (Kpl 23) — opcja PREMIUM dla Patronow i Mecenasow --- */
+.org-feasts-setting-card {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(196, 163, 90, 0.42);
+  background: linear-gradient(135deg, rgba(196, 163, 90, 0.12), rgba(255, 122, 0, 0.05));
+  display: grid;
+  gap: 8px;
+}
+
+.org-feasts-setting-card.is-locked {
+  border-style: dashed;
+  border-color: rgba(196, 163, 90, 0.34);
+  background: linear-gradient(135deg, rgba(196, 163, 90, 0.07), rgba(140, 120, 90, 0.04));
+}
+
+.org-feasts-setting-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.org-premium-badge {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  min-height: 24px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #3B2809;
+  background: linear-gradient(135deg, #E2CC9A, #C4A35A);
+  border: 1px solid rgba(160, 128, 64, 0.55);
+}
+
+.org-feasts-setting-card .check-wrap {
+  min-height: 44px;
+  align-items: center;
+}
+
+.org-feasts-setting-card input[type="checkbox"]:disabled + span {
+  opacity: 0.78;
+}
+
+.org-start-feast-pill {
+  margin-top: 8px;
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(196, 163, 90, 0.55);
+  background: rgba(196, 163, 90, 0.16);
+  color: inherit;
+  font-size: 0.86rem;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+
+.org-start-feast-pill:hover,
+.org-start-feast-pill:focus-visible {
+  background: rgba(196, 163, 90, 0.28);
+}
+
+.cal-day.has-feast,
+.cal-week-cell.has-feast {
+  border-color: #C4A35A;
+  box-shadow: inset 0 -3px 0 #FF7A00;
+}
+
+.cal-day.has-feast::after {
+  content: '';
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #FF7A00;
+}
+
+.cal-day {
+  position: relative;
+}
+
+.mini-cal span.has-feast {
+  border-radius: 6px;
+  background: rgba(196, 163, 90, 0.24);
+  box-shadow: inset 0 -2px 0 #FF7A00;
+  font-weight: 800;
+}
+
+.org-feast-day-card {
+  margin-top: 12px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  border: 1px solid rgba(196, 163, 90, 0.48);
+  background: linear-gradient(135deg, rgba(196, 163, 90, 0.13), rgba(255, 122, 0, 0.06));
+  display: grid;
+  gap: 8px;
+}
+
+.org-feast-item + .org-feast-item {
+  margin-top: 8px;
+  padding-top: 10px;
+  border-top: 1px dashed rgba(196, 163, 90, 0.35);
+}
+
+.org-feast-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.org-feast-title {
+  font-weight: 800;
+  font-size: 1rem;
+}
+
+.org-feast-ref {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #A08040;
+}
+
+html.dark .org-feast-ref {
+  color: #E2CC9A;
+}
+
+.org-feast-verse {
+  margin: 0;
+  font-style: italic;
+  line-height: 1.45;
+  font-size: 0.9rem;
+}
+
+.org-feast-meaning {
+  margin: 0;
+  line-height: 1.45;
+  font-size: 0.88rem;
+}
+
+.org-feast-sunset {
+  display: block;
+  opacity: 0.84;
+  font-size: 0.78rem;
+}
+
+.org-feasts-overview {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(196, 163, 90, 0.34);
+  background: rgba(196, 163, 90, 0.06);
+}
+
+.org-feasts-overview > summary {
+  cursor: pointer;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  font-weight: 700;
+  gap: 8px;
+}
+
+.org-feasts-overview-list {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.org-feasts-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid rgba(196, 163, 90, 0.28);
+}
+
+html.dark .org-feasts-row {
+  background: rgba(20, 22, 30, 0.72);
+}
+
+.org-feasts-row-meta {
+  display: grid;
+  gap: 2px;
+  flex: 1 1 220px;
+}
+
+.org-feasts-doctrine-note {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.79rem;
+  line-height: 1.45;
+  opacity: 0.88;
+}
+
 @media (max-width: 859px) {
   .org-week-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));

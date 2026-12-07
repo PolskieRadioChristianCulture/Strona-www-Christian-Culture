@@ -1048,7 +1048,7 @@ async function run() {
       // (a) Immediate check + quiet guards (prayer / biblePlan / radio) + desktop modal + ESC dismiss + reload 24h cap
       const promoCtx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
       await promoCtx.addInitScript(() => {
-        window.__CC_ORGANIZER_TEST_PROMO_DELAY_MS = 260;
+        window.__CC_ORGANIZER_TEST_PROMO_DELAY_MS = 850;
         HTMLMediaElement.prototype.play = () => Promise.resolve();
         HTMLMediaElement.prototype.pause = () => {};
         localStorage.setItem('cc-organizer-2027:prefs', JSON.stringify({
@@ -1073,16 +1073,16 @@ async function run() {
       // Must NOT interrupt prayer, Bible reading, or active radio playback
       await openDrawerPanel(promoPage, 'pages');
       await promoPage.click('#drawerAllTilesGrid button:has-text("Modlitwa i wdzięczność")');
-      await promoPage.waitForTimeout(420);
+      await promoPage.waitForTimeout(950);
       assert.equal(await promoPage.isVisible('#organizerPromoBannerSlot'), false, 'Promo must not interrupt prayer');
 
       await promoPage.click('#bottomDockNav [data-open-tile="biblePlan"]');
-      await promoPage.waitForTimeout(420);
+      await promoPage.waitForTimeout(950);
       assert.equal(await promoPage.isVisible('#organizerPromoBannerSlot'), false, 'Promo must not interrupt Bible reading');
 
-      await promoPage.click('#bottomDockNav [data-open-tile="rules"]');
       await promoPage.click('#headerRadioToggleBtn');
-      await promoPage.waitForTimeout(420);
+      await promoPage.click('#bottomDockNav [data-open-tile="rules"]');
+      await promoPage.waitForTimeout(950);
       assert.equal(await promoPage.isVisible('#organizerPromoBannerSlot'), false, 'Promo must not interrupt live radio playback');
 
       // Stop radio on calm Start tile -> appears after delay
@@ -1457,6 +1457,9 @@ async function run() {
         document.querySelector('#ccGlobalChatFab .cc-chat-teaser-close')?.click();
         const t = document.querySelector('#ccGlobalChatFab .cc-chat-teaser-bubble');
         if (t) t.style.display = 'none';
+        delete window.__ccGiftOrganizerBanner;
+        document.getElementById('ccGiftOrg')?.remove();
+        document.querySelectorAll('.lumi-app-promo').forEach((n) => n.remove());
         window.__CC_GIFT_BANNER_DELAY_MS = 0;
         const s = document.createElement('script');
         s.src = '/components/cc-gift-organizer-banner.js?v=test_dual';
@@ -1666,6 +1669,154 @@ async function run() {
       }
 
       results.push({ check: 'v2_pwa_apk_calendar_banner', status: 'PASS' });
+    }
+
+    // 7 Biblical Feasts (Leviticus 23) — locked for free users, opt-in PREMIUM for Patrons
+    {
+      const fCtx = await browser.newContext({ viewport: { width: 390, height: 844 } });
+      const fp = await fCtx.newPage();
+      const fErrs = [];
+      fp.on('pageerror', (e) => fErrs.push(e.message));
+      let serverPatron = false;
+      let serverShowFeasts = false;
+      let putShowFeastsSeen = null;
+
+      await fp.route('**/*', (route) => {
+        const u = new URL(route.request().url());
+        if (u.hostname !== '127.0.0.1' && u.hostname !== 'localhost') {
+          return route.abort();
+        }
+        if (u.pathname === '/api/organizer/bootstrap') {
+          return route.fulfill({
+            status: 200,
+            contentType: 'application/json; charset=utf-8',
+            body: JSON.stringify({
+              authenticated: serverPatron,
+              user: serverPatron ? { uid: 'uid_patron_feast_e2e', name: 'Patron Jan', email: 'patron@example.com' } : null,
+              access: { hasYearAccess: serverPatron, tier: serverPatron ? 'patron' : 'free', revoked: false, expired: false },
+              csrfToken: 'csrf_feasts_e2e',
+              preferences: { edition: 'kobieta', theme: 'light', motion: 'auto', onboardingDone: true, showBiblicalFeasts: serverPatron ? serverShowFeasts : false },
+              supportPromo: { lastShownAt: 0, lastDismissedAt: 0 }
+            })
+          });
+        }
+        if (u.pathname === '/api/organizer/preferences' && route.request().method() === 'PUT') {
+          let payload = {};
+          try { payload = JSON.parse(route.request().postData() || '{}'); } catch {}
+          putShowFeastsSeen = payload.showBiblicalFeasts;
+          serverShowFeasts = Boolean(serverPatron && payload.showBiblicalFeasts === true);
+          return route.fulfill({
+            status: 200,
+            contentType: 'application/json; charset=utf-8',
+            body: JSON.stringify({
+              ok: true,
+              preferences: { edition: 'kobieta', theme: 'light', motion: 'auto', onboardingDone: true, showBiblicalFeasts: serverShowFeasts }
+            })
+          });
+        }
+        return route.continue();
+      });
+
+      await fp.goto(`${baseUrl}/organizer`, { waitUntil: 'domcontentloaded' });
+      await fp.waitForSelector('#preferencesModal[open]', { timeout: 10000 });
+      const modalFreeCheck = await fp.evaluate(() => ({
+        disabled: Boolean(document.getElementById('biblicalFeastsPref')?.disabled),
+        checked: Boolean(document.getElementById('biblicalFeastsPref')?.checked),
+        badge: document.getElementById('prefsFeastsBadge')?.textContent || ''
+      }));
+      assert.equal(modalFreeCheck.disabled, true);
+      assert.equal(modalFreeCheck.checked, false);
+      assert.match(modalFreeCheck.badge, /PREMIUM/);
+      await fp.click('#closePrefsBtn');
+      await fp.waitForFunction(() => !document.getElementById('preferencesModal')?.open, { timeout: 5000 });
+
+      await fp.waitForSelector('#openRightOrganizerBtn', { timeout: 10000 });
+      await fp.click('#openRightOrganizerBtn');
+      await fp.click('#drawerMenuView [data-drawer-open="account"]');
+      await fp.waitForSelector('#drawerFeastsSettingCard', { timeout: 5000 });
+
+      const freeCheck = await fp.evaluate(() => ({
+        disabled: Boolean(document.getElementById('drawerBiblicalFeastsPref')?.disabled),
+        checked: Boolean(document.getElementById('drawerBiblicalFeastsPref')?.checked),
+        unlockVisible: !document.getElementById('btnUnlockFeastsPromo')?.hidden,
+        badge: document.getElementById('drawerFeastsBadge')?.textContent || ''
+      }));
+      assert.equal(freeCheck.disabled, true);
+      assert.equal(freeCheck.checked, false);
+      assert.equal(freeCheck.unlockVisible, true);
+      assert.match(freeCheck.badge, /PREMIUM/);
+      await fp.screenshot({ path: `${shotDir}/drawer_account_feasts_locked.png`, fullPage: false });
+
+      // Clicking Unlock CTA opens Promo modal
+      await fp.click('#btnUnlockFeastsPromo');
+      await fp.waitForSelector('#organizerPromoBannerSlot:not([hidden])', { timeout: 5000 });
+
+      // Now verify Patron default OFF -> explicit toggle ON -> 2027-04-21 Pascha UI via overview jump
+      serverPatron = true;
+      await fp.evaluate(() => { localStorage.clear(); });
+      await fp.goto(`${baseUrl}/organizer`, { waitUntil: 'domcontentloaded' });
+      await fp.waitForSelector('#openRightOrganizerBtn', { timeout: 10000 });
+      const patronDefaultCheck = await fp.evaluate(() => ({
+        pillHidden: Boolean(document.getElementById('startBiblicalFeastPill')?.hidden),
+        dayCardHidden: Boolean(document.getElementById('biblicalFeastDayCard')?.hidden),
+        overviewHidden: Boolean(document.getElementById('biblicalFeastsOverview')?.hidden)
+      }));
+      assert.equal(patronDefaultCheck.pillHidden, true, 'Feasts must start OFF even for Patron until enabled');
+      assert.equal(patronDefaultCheck.dayCardHidden, true);
+      assert.equal(patronDefaultCheck.overviewHidden, true);
+
+      await fp.click('#openRightOrganizerBtn');
+      await fp.click('#drawerMenuView [data-drawer-open="account"]');
+      await fp.waitForSelector('#drawerBiblicalFeastsPref:not([disabled])', { timeout: 5000 });
+      assert.equal(await fp.evaluate(() => Boolean(document.getElementById('btnUnlockFeastsPromo')?.hidden)), true);
+      await fp.click('#drawerBiblicalFeastsPref');
+      await fp.waitForTimeout(180);
+      await fp.click('#closeRightOrganizerBtn');
+      await fp.waitForTimeout(200);
+
+      // Open Strona 9 calendar, verify overview collapsed, expand & click 1-click jump to Pascha (2027-04-21)
+      await fp.click('#bottomDockNav [data-open-tile="yearCal"]');
+      await fp.waitForFunction(() => !document.getElementById('biblicalFeastsOverview')?.hidden, { timeout: 5000 });
+      assert.equal(await fp.evaluate(() => Boolean(document.getElementById('biblicalFeastsOverview')?.open)), false);
+      await fp.click('#biblicalFeastsOverviewSummary');
+      await fp.waitForSelector('#biblicalFeastsOverviewBody .org-feasts-row button', { timeout: 3000 });
+      await fp.click('#biblicalFeastsOverviewBody .org-feasts-row button');
+      await fp.waitForFunction(() => !document.getElementById('biblicalFeastDayCard')?.hidden, { timeout: 5000 });
+      await fp.waitForTimeout(260);
+
+      // Verify Strona 1 pill also activated for 2027-04-21
+      const pillText = await fp.evaluate(() => ({
+        hidden: Boolean(document.getElementById('startBiblicalFeastPill')?.hidden),
+        text: document.getElementById('startBiblicalFeastPill')?.textContent || ''
+      }));
+      assert.equal(pillText.hidden, false);
+      assert.match(pillText.text, /Pascha/);
+
+      const patronFeastCheck = await fp.evaluate(() => {
+        const card = document.getElementById('biblicalFeastDayCard');
+        const ov = document.getElementById('biblicalFeastsOverview');
+        if (ov) ov.open = false;
+        card?.scrollIntoView({ block: 'center' });
+        const feastDays = document.querySelectorAll('#pageCalendarGrid .cal-day.has-feast').length;
+        return {
+          cardText: card?.textContent || '',
+          overviewVisible: ov ? !ov.hidden : false,
+          overviewCollapsed: ov ? !ov.open : false,
+          feastDaysCount: feastDays
+        };
+      });
+      assert.match(patronFeastCheck.cardText, /Pascha Pana/);
+      assert.match(patronFeastCheck.cardText, /1 Kor 5:7, UBG/);
+      assert.match(patronFeastCheck.cardText, /Kol 2:17/);
+      assert.doesNotMatch(patronFeastCheck.cardText, /[✝†✟✠✚➕]/u);
+      assert.equal(patronFeastCheck.overviewVisible, true);
+      assert.equal(patronFeastCheck.overviewCollapsed, true);
+      assert.ok(patronFeastCheck.feastDaysCount >= 8, 'April 2027 should mark Passover + Unleavened Bread days');
+      await fp.screenshot({ path: `${shotDir}/feast_pascha_patron_active.png`, fullPage: false });
+
+      assert.deepEqual(fErrs, []);
+      await fCtx.close();
+      results.push({ check: 'biblical_feasts_patron_only', status: 'PASS', putShowFeastsSeen });
     }
 
     console.log(JSON.stringify({ ok: true, results }, null, 2));

@@ -14,10 +14,13 @@ import {
   getDateFromDayIndex2027,
   getDailyBiblePlanSlice,
   getSabbathNotice,
-  getWarsawClockInfo
-} from './organizer-plan.js?v=20261207_28';
-import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_28';
-import { initOrganizerExtensions } from './organizer-extensions.js?v=20261207_28';
+  getWarsawClockInfo,
+  BIBLICAL_FEASTS_2027,
+  BIBLICAL_FEASTS_DOCTRINE_NOTE,
+  getBiblicalFeastsForDate
+} from './organizer-plan.js?v=20261207_29';
+import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_29';
+import { initOrganizerExtensions } from './organizer-extensions.js?v=20261207_29';
 import {
   getOrganizerLocale,
   ot,
@@ -25,7 +28,7 @@ import {
   getOrganizerWeekdayShorts,
   getOrganizerHabitLabels,
   applyOrganizerDomTranslations
-} from './organizer-i18n.js?v=20261207_28';
+} from './organizer-i18n.js?v=20261207_29';
 
 const LOCAL_DAY_PREFIX = 'cc-organizer-2027:day:';
 const LOCAL_MONTH_PREFIX = 'cc-organizer-2027:month:';
@@ -169,7 +172,8 @@ const state = {
     edition: 'kobieta',
     theme: 'light',
     motion: 'auto',
-    onboardingDone: false
+    onboardingDone: false,
+    showBiblicalFeasts: false
   },
   auth: {
     authenticated: false,
@@ -1098,11 +1102,18 @@ function renderMonthGridInto(grid, closeDrawerOnSelect) {
       : (Boolean(meta.openFree) && Boolean(readStorageJson(LOCAL_DAY_PREFIX + dateStr)));
     if (saved) btn.classList.add('has-note');
     if (!editableMonth && !saved) btn.classList.add('locked');
+    const dayFeasts = isBiblicalFeastsEnabled() ? getBiblicalFeastsForDate(dateStr) : [];
+    const loc = getOrganizerLocale();
+    const feastTitles = dayFeasts.map((f) => f.title?.[loc] || f.title?.pl || f.id).join(' • ');
+    if (dayFeasts.length > 0) {
+      btn.classList.add('has-feast');
+      btn.title = feastTitles;
+    }
 
     btn.setAttribute('aria-pressed', d === state.day ? 'true' : 'false');
     btn.setAttribute(
       'aria-label',
-      `${d} ${meta.label}${!editableMonth && !saved ? ' – dostęp dla patronów' : ''}`
+      `${d} ${meta.label}${feastTitles ? ` • ${feastTitles}` : ''}${!editableMonth && !saved ? ' – dostęp dla patronów' : ''}`
     );
     btn.addEventListener('click', () => {
       state.day = d;
@@ -1188,6 +1199,14 @@ function renderAnnualCalendar() {
       const sp = document.createElement('span');
       sp.textContent = String(d);
       if ((firstWd + d - 1) % 7 === 6) sp.className = 'sab';
+      if (isBiblicalFeastsEnabled()) {
+        const dStr = formatOrganizerDateForYear(mMeta.year, mMeta.monthIndex + 1, d);
+        const dayFeasts = getBiblicalFeastsForDate(dStr);
+        if (dayFeasts.length > 0) {
+          sp.classList.add('has-feast');
+          sp.title = dayFeasts.map((f) => f.title?.[loc] || f.title?.pl || f.id).join(' • ');
+        }
+      }
       cal.append(sp);
     }
     card.append(titleBtn, cal);
@@ -1256,6 +1275,48 @@ function renderQrGrid() {
   }
 }
 
+function isBiblicalFeastsEnabled() {
+  return hasActivePatronAccess() && Boolean(state.prefs?.showBiblicalFeasts);
+}
+
+function syncFeastsPreferenceUi() {
+  const isPatron = hasActivePatronAccess();
+  const enabled = isPatron && Boolean(state.prefs?.showBiblicalFeasts);
+  const loc = getOrganizerLocale();
+  const pairs = [
+    { cb: el('biblicalFeastsPref'), card: el('prefsFeastsCard'), hint: el('prefsFeastsHint'), badge: el('prefsFeastsBadge'), lbl: el('biblicalFeastsPrefLbl') },
+    { cb: el('drawerBiblicalFeastsPref'), card: el('drawerFeastsSettingCard'), hint: el('drawerFeastsHint'), badge: el('drawerFeastsBadge'), lbl: el('drawerBiblicalFeastsLbl') }
+  ];
+  for (const p of pairs) {
+    if (p.badge) p.badge.textContent = ot('feastsPremiumBadge');
+    if (p.lbl) p.lbl.textContent = ot('feastsToggleLabel');
+    if (p.cb) {
+      p.cb.disabled = !isPatron;
+      p.cb.checked = enabled;
+    }
+    if (p.card) p.card.classList.toggle('is-locked', !isPatron);
+    if (p.hint) p.hint.textContent = isPatron ? ot('feastsUnlockedHint') : ot('feastsLockedHint');
+  }
+  const unlockBtn = el('btnUnlockFeastsPromo');
+  if (unlockBtn) {
+    unlockBtn.hidden = isPatron;
+    unlockBtn.textContent = ot('feastsUnlockBtn');
+  }
+  const pill = el('startBiblicalFeastPill');
+  if (pill) {
+    const feastsNow = enabled ? getBiblicalFeastsForDate(currentDateStr()) : [];
+    pill.hidden = feastsNow.length === 0;
+    if (feastsNow.length > 0) {
+      const first = feastsNow[0];
+      pill.textContent = ot('feastsStartPill', {
+        icon: '🕯️',
+        title: first.title?.[loc] || first.title?.pl || '',
+        hebrew: first.hebrewDate?.[loc] || first.hebrewDate?.pl || ''
+      });
+    }
+  }
+}
+
 function updateAuthUi() {
   const badge = el('accountBadge');
   const authBtn = el('authBtn');
@@ -1302,6 +1363,7 @@ function updateAuthUi() {
     delAccountBtn.hidden = true;
     drawerSummary.textContent = 'Grudzień 2026 i styczeń 2027 otwarte bez logowania. Luty–grudzień 2027 dla patronów.';
   }
+  syncFeastsPreferenceUi();
 
   const localJan = listLocalJanuaryEntries();
   el('localImportBanner').hidden = !(state.auth.authenticated && localJan.length > 0 && !isLocalImportDismissedFor(localJan));
@@ -1357,9 +1419,7 @@ function updateStaticDayMeta() {
   if (el('heroYearLabel')) el('heroYearLabel').textContent = String(meta.year);
   if (el('brandEditionTag')) {
     const isFemale = state.prefs.edition !== 'mezczyzna';
-    el('brandEditionTag').textContent = isFemale
-      ? `Bliżej Boga ${meta.year} • Edycja Kobieca`
-      : `Bliżej Boga ${meta.year} • Edycja Męska`;
+    el('brandEditionTag').textContent = ot(isFemale ? 'brandKobieta' : 'brandMezczyzna', { year: meta.year });
   }
 
   const dayCap = parsed.formattedPl.charAt(0).toUpperCase() + parsed.formattedPl.slice(1);
@@ -1379,6 +1439,7 @@ function updateStaticDayMeta() {
   const sabNode = el('sabbathNoticeDevotion');
   sabNode.hidden = !sab;
   sabNode.textContent = sab || '';
+  syncFeastsPreferenceUi();
 
   const slice = getDailyBiblePlanSlice(parsed.dayIndex);
   if (slice) {
@@ -1574,9 +1635,19 @@ function scheduleSaveGoals() {
 
 async function savePreferences(prefsPatch) {
   const prevEdition = state.prefs.edition;
+  const prevFeasts = Boolean(state.prefs.showBiblicalFeasts);
   state.prefs = { ...state.prefs, ...prefsPatch };
+  if (!hasActivePatronAccess()) {
+    state.prefs.showBiblicalFeasts = false;
+  }
   writeStorageJson(LOCAL_PREF_KEY, state.prefs);
   applyAppearanceAndEdition();
+  syncFeastsPreferenceUi();
+  if (Boolean(state.prefs.showBiblicalFeasts) !== prevFeasts || Object.prototype.hasOwnProperty.call(prefsPatch || {}, 'showBiblicalFeasts')) {
+    renderMonthSelectorAndCalendar();
+    updateStaticDayMeta();
+    extApi?.onDateOrMonthChanged?.();
+  }
   if (prefsPatch && typeof prefsPatch.edition === 'string' && state.prefs.edition !== prevEdition) {
     trackOrganizerEvent('organizer_edition_select', {
       content_type: 'organizer_preference',
@@ -1665,6 +1736,8 @@ async function refreshBootstrapAndData() {
   const nextAuthKey = `${state.auth.authenticated}:${state.auth.uid || ''}:${state.auth.tier}:${state.auth.hasYearAccess}:${state.auth.localDisplayName}`;
   applyAppearanceAndEdition();
   updateAuthUi();
+  renderMonthSelectorAndCalendar();
+  extApi?.onDateOrMonthChanged?.();
   if (isInitial || prevAuthKey !== nextAuthKey) {
     await Promise.all([loadCurrentMonthAndDay(), loadGoals()]);
   }
@@ -1904,8 +1977,26 @@ function wireEvents() {
     const th = form.querySelector(`input[name="appearance"][value="${state.prefs.theme === 'dark' ? 'dark' : 'light'}"]`);
     if (th) th.checked = true;
     el('motionPref').checked = state.prefs.motion === 'reduced';
+    syncFeastsPreferenceUi();
     modal.showModal();
   };
+
+  el('drawerBiblicalFeastsPref')?.addEventListener('change', async (ev) => {
+    if (!hasActivePatronAccess()) {
+      ev.currentTarget.checked = false;
+      syncFeastsPreferenceUi();
+      openSupportPromoBanner();
+      return;
+    }
+    await savePreferences({ showBiblicalFeasts: Boolean(ev.currentTarget.checked) });
+  });
+  el('btnUnlockFeastsPromo')?.addEventListener('click', () => {
+    closeRightDrawer();
+    openSupportPromoBanner();
+  });
+  el('startBiblicalFeastPill')?.addEventListener('click', () => {
+    openSingleTile('yearCal');
+  });
 
   el('drawerThemeBtn').addEventListener('click', () => {
     savePreferences({ theme: state.prefs.theme === 'dark' ? 'light' : 'dark' });
@@ -1948,7 +2039,8 @@ function wireEvents() {
     const ed = form.querySelector('input[name="edition"]:checked')?.value === 'mezczyzna' ? 'mezczyzna' : 'kobieta';
     const app = form.querySelector('input[name="appearance"]:checked')?.value === 'dark' ? 'dark' : 'light';
     const mot = el('motionPref').checked ? 'reduced' : 'auto';
-    await savePreferences({ edition: ed, theme: app, motion: mot, onboardingDone: true });
+    const showFeasts = hasActivePatronAccess() ? Boolean(el('biblicalFeastsPref')?.checked) : false;
+    await savePreferences({ edition: ed, theme: app, motion: mot, showBiblicalFeasts: showFeasts, onboardingDone: true });
     modal.close();
     scheduleSupportPromoCheck();
   });
@@ -2755,13 +2847,20 @@ document.addEventListener('DOMContentLoaded', () => {
         loadCurrentMonthAndDay();
       }
     },
-    trackOrganizerEvent
+    trackOrganizerEvent,
+    BIBLICAL_FEASTS_2027,
+    BIBLICAL_FEASTS_DOCTRINE_NOTE,
+    getBiblicalFeastsForDate,
+    isBiblicalFeastsEnabled,
+    hasActivePatronAccess,
+    openSupportPromoBanner
   });
   const syncOrganizerLanguage = () => {
     const loc = getOrganizerLocale();
     if (document.documentElement) document.documentElement.lang = loc;
     applyOrganizerDomTranslations(loc);
     applyAppearanceAndEdition();
+    syncFeastsPreferenceUi();
     renderActiveSingleTileVisibility();
     renderMonthSelectorAndCalendar();
     buildHabitsCheckboxes();
