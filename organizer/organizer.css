@@ -653,17 +653,16 @@ main.org-main {
   padding: 0;
 }
 
-.app-top-strip {
-  background: var(--surface);
-  border-bottom: 1px solid var(--line);
-  border-radius: 0;
-  padding: 6px clamp(12px, 2vw, 24px);
-  box-shadow: none;
+.app-top-strip.drawer-status-card {
+  margin-top: 12px;
+  background: var(--card-item-bg, var(--surface));
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 12px;
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 6px 14px;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
 }
 
 .eyebrow {
@@ -682,9 +681,9 @@ main.org-main {
 
 .top-strip-meta {
   display: flex;
-  align-items: center;
-  gap: 12px;
-  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
 }
 
 .badges-row {
@@ -696,26 +695,13 @@ main.org-main {
 .progress-inline {
   display: flex;
   align-items: center;
+  justify-content: space-between;
   gap: 8px;
   flex-wrap: wrap;
 }
 
-@media (max-width: 759px) {
-  .app-top-strip {
-    padding: 6px 10px;
-    border-radius: 12px;
-  }
-  .top-strip-greeting,
-  #accountBadge {
-    display: none;
-  }
-  .top-strip-meta {
-    width: 100%;
-    justify-content: space-between;
-  }
-  .progress-track {
-    width: 78px;
-  }
+.progress-inline .progress-track {
+  flex: 1 1 120px;
 }
 
 .day-badge {
@@ -767,15 +753,16 @@ main.org-main {
   margin-top: 0;
 }
 
-.book-nav-bar {
+.book-nav-bar.drawer-book-nav {
   display: flex;
   align-items: center;
   gap: 6px;
-  padding: 4px clamp(8px, 1.5vw, 18px);
-  margin-bottom: 0;
-  background: var(--surface);
-  border-bottom: 1px solid var(--line);
-  border-radius: 0;
+  padding: 6px 8px;
+  margin-top: 8px;
+  margin-bottom: 4px;
+  background: var(--card-item-bg, var(--surface));
+  border: 1px solid var(--line);
+  border-radius: 14px;
 }
 
 .page-arrow-btn {
@@ -824,18 +811,12 @@ button.book-tab-btn.is-active {
 }
 
 .page-counter-pill {
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   font-weight: 800;
   color: var(--muted);
   white-space: nowrap;
-  padding: 0 6px;
+  padding: 0 4px;
   flex-shrink: 0;
-}
-
-@media (max-width: 560px) {
-  .page-counter-pill {
-    display: none;
-  }
 }
 
 .book-shell {
@@ -899,8 +880,8 @@ button.book-tab-btn.is-active {
   padding: clamp(16px, 2.2vw, 24px) clamp(16px, 2.4vw, 28px) 32px;
   display: flex;
   flex-direction: column;
-  height: calc(100dvh - 242px);
-  min-height: 440px;
+  height: calc(100dvh - 140px);
+  min-height: 460px;
   overflow-y: auto;
   overscroll-behavior-y: contain;
 }
@@ -914,8 +895,8 @@ button.book-tab-btn.is-active {
 .single-tile-card.paper-sheet.mock-split-layout {
   display: grid;
   grid-template-columns: 42% 58%;
-  height: calc(100dvh - 242px);
-  min-height: 440px;
+  height: calc(100dvh - 140px);
+  min-height: 460px;
 }
 
 .mock-hero-zone {
@@ -1337,13 +1318,9 @@ button.mock-dark-row:hover {
 
 /* Mobilny i pionowy (9:16) układ: Hero u góry, biała karta zaokrąglona pod spodem */
 @media (max-width: 859px) {
-  .book-nav-bar {
-    padding: 3px 6px;
-    margin-bottom: 6px;
-  }
   .single-tile-card.paper-sheet {
     height: auto;
-    min-height: calc(100dvh - 156px);
+    min-height: calc(100dvh - 128px);
     max-height: none;
     overflow-y: visible;
     padding: 14px 12px 26px;

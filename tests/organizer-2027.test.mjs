@@ -201,8 +201,12 @@ test('Calendar 2027 & 66-book / 1189-chapter Bible plan integrity (365 non-leap 
   assert.equal(isValidOrganizerDate('2027-02-28'), true);
   assert.equal(isValidOrganizerDate('2027-02-29'), false);
   assert.equal(isValidOrganizerDate('2027-04-31'), false);
-  assert.equal(isValidOrganizerDate('2026-12-31'), false);
+  assert.equal(isValidOrganizerDate('2026-12-07'), true);
+  assert.equal(isValidOrganizerDate('2026-12-31'), true);
+  assert.equal(isValidOrganizerDate('2026-11-30'), false);
   assert.equal(isValidOrganizerDate('2028-01-01'), false);
+  assert.equal(isValidOrganizerMonth('2026-12'), true);
+  assert.equal(isValidOrganizerMonth('2026-11'), false);
   assert.equal(isValidOrganizerMonth('2027-01'), true);
   assert.equal(isValidOrganizerMonth('2027-13'), false);
 
@@ -279,8 +283,12 @@ test('Security, auth, paywall, IDOR, CSRF, export, delete & expiry/revocation en
     return null;
   };
 
+  const rozwazaniaJson = fs.readFileSync(path.join(ROOT, 'rozwazania_baza.json'), 'utf8');
   const fetchAsset = async (assetUrl) => {
     const pathname = new URL(assetUrl).pathname;
+    if (pathname === '/rozwazania_baza.json') {
+      return new Response(rozwazaniaJson, { status: 200, headers: { 'Content-Type': 'application/json; charset=utf-8' } });
+    }
     if (pathname === '/data/daily-course-push.json') {
       return new Response(JSON.stringify({ lessons: [] }), { status: 200, headers: { 'Content-Type': 'application/json' } });
     }
@@ -290,15 +298,23 @@ test('Security, auth, paywall, IDOR, CSRF, export, delete & expiry/revocation en
     return new Response('Not Found', { status: 404 });
   };
 
-  let nowMs = Date.parse('2027-01-12T10:00:00Z');
+  let nowMs = Date.parse('2026-12-07T10:00:00Z');
   const call = (req) => handleOrganizerApi(req, env, { db, verifyToken, fetchAsset, nowMs });
 
-  // 1. Anonymous rules
+  // 1. Anonymous rules (Dec 2026 + Jan 2027 open; Feb–Dec 2027 locked; today's devotion live)
   const anonBoot = await (await call(new Request('https://polskieradio.cc/api/organizer/bootstrap'))).json();
   assert.equal(anonBoot.authenticated, false);
   assert.equal(anonBoot.access.hasYearAccess, false);
   assert.equal(anonBoot.csrfToken, '');
 
+  const decDevRes = await call(new Request('https://polskieradio.cc/api/organizer/devotion?date=2026-12-07'));
+  assert.equal(decDevRes.status, 200);
+  const decDev = await decDevRes.json();
+  assert.equal(decDev.published, true);
+  assert.equal(decDev.lesson?.number, 68);
+  assert.equal(decDev.lesson?.reading, 'Wj 38:1–31');
+
+  assert.equal((await call(new Request('https://polskieradio.cc/api/organizer/entries?month=2026-12'))).status, 200);
   assert.equal((await call(new Request('https://polskieradio.cc/api/organizer/entries?month=2027-01'))).status, 200);
   assert.equal((await call(new Request('https://polskieradio.cc/api/organizer/entries?month=2027-02'))).status, 403);
   assert.equal((await call(new Request('https://polskieradio.cc/api/organizer/day?date=2027-12-31'))).status, 403);

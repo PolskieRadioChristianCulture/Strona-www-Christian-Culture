@@ -145,7 +145,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
   <link rel="stylesheet" href="/css/cc-mobile-edge.css?v=20261113_edge13" />
-  <link rel="stylesheet" href="/organizer/organizer.css?v=20261207_9" />
+  <link rel="stylesheet" href="/organizer/organizer.css?v=20261207_10" />
 
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
@@ -156,7 +156,7 @@
   <script src="/components/cc-omni-search.js?v=20261128_1" defer></script>
   <script src="/js/cc-back-to-top.js?v=20261116_btt5" defer></script>
   <script src="/js/vendor-qrcode.min.js" defer></script>
-  <script type="module" src="/organizer/organizer-app.js?v=20261207_9"></script>
+  <script type="module" src="/organizer/organizer-app.js?v=20261207_10"></script>
 </head>
 <body>
   <a class="skip-link no-print" href="#mainContent">Przejdź do organizera</a>
@@ -268,8 +268,33 @@
       <button type="button" id="closeRightOrganizerBtn" aria-label="Zamknij prawy panel organizera">✕</button>
     </div>
 
+    <!-- PRZENIESIONY PASEK DNIA, STATUSU I POSTĘPU NAWYKÓW -->
+    <section class="app-top-strip drawer-status-card no-print" aria-label="Bieżący dzień i postęp nawyków">
+      <div class="top-strip-greeting">
+        <div class="eyebrow" id="topGreetingLine">ŁADOWANIE CZASU POLSKIEGO...</div>
+        <p class="top-strip-sub" id="editionIntro">Z Bogiem planuj. Z Bogiem działaj. Z Bogiem wzrastaj.</p>
+      </div>
+      <div class="top-strip-meta">
+        <div class="badges-row">
+          <span class="day-badge" id="accountBadge">Gość • Grudzień 2026 i Styczeń 2027 otwarte</span>
+        </div>
+        <div class="progress-inline">
+          <small id="progressText" style="font-weight:700" aria-live="polite">Postęp nawyków dnia: 0 z 6</small>
+          <div class="progress-track" id="progressTrack" role="progressbar" aria-label="Ukończone nawyki dnia" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <div class="drawer-section">
-      <span class="eyebrow">STRONY ORGANIZERA (1 KAFEL NA STRONIE)</span>
+      <span class="eyebrow">NAWIGACJA PO STRONACH (1 KAFEL NA STRONIE)</span>
+      <div class="book-nav-bar drawer-book-nav no-print">
+        <button type="button" id="btnPrevTile" class="page-arrow-btn" aria-label="Poprzednia strona organizera">‹</button>
+        <div class="book-tabs-strip" id="bookTabsStrip" role="tablist" aria-label="Zakładki stron organizera"></div>
+        <span class="page-counter-pill" id="focusedTileIndicator" aria-live="polite">Strona 1 / 12</span>
+        <button type="button" id="btnNextTile" class="page-arrow-btn" aria-label="Następna strona organizera">›</button>
+      </div>
       <div class="drawer-quick-grid" id="drawerAllTilesGrid"></div>
     </div>
 
@@ -299,6 +324,7 @@
       <div class="drawer-quick-grid">
         <button type="button" id="drawerPrevDayBtn">← Poprzedni</button>
         <button type="button" id="drawerNextDayBtn">Następny →</button>
+        <button type="button" id="drawerTodayBtn" class="primary">Dziś (teraz)</button>
         <button type="button" id="drawerJan1Btn">1 stycznia 2027</button>
         <button type="button" id="drawerDec31Btn">31 grudnia 2027</button>
       </div>
@@ -319,31 +345,12 @@
     </div>
   </aside>
 
-  <!-- GŁÓWNA PRZESTRZEŃ ROBOCZA -->
+  <!-- GŁÓWNA PRZESTRZEŃ ROBOCZA (CZYSTY TRYB PEŁNOEKRANOWY BEZ ZBĘDNYCH BELEK U GÓRY) -->
   <main class="org-main" id="mainContent">
-    <!-- KOMPAKTOWA BELKA DNIA I POSTĘPU -->
-    <section class="app-top-strip no-print" aria-label="Bieżący dzień i rytm organizera">
-      <div class="top-strip-greeting">
-        <div class="eyebrow" id="topGreetingLine">TWÓJ CAŁOROCZNY PRZEWODNIK Z JEZUSEM</div>
-        <p class="top-strip-sub" id="editionIntro">Z Bogiem planuj. Z Bogiem działaj. Z Bogiem wzrastaj.</p>
-      </div>
-      <div class="top-strip-meta">
-        <div class="badges-row">
-          <span class="day-badge" id="accountBadge">Gość • Styczeń otwarty</span>
-        </div>
-        <div class="progress-inline">
-          <small id="progressText" style="font-weight:700" aria-live="polite">Postęp nawyków dnia: 0 z 6</small>
-          <div class="progress-track" id="progressTrack" role="progressbar" aria-label="Ukończone nawyki dnia" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0">
-            <div class="progress-fill" id="progressFill"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <section class="import-banner no-print" id="localImportBanner" hidden>
       <div>
-        <strong>Wykryto lokalne notatki ze stycznia na tym urządzeniu</strong>
-        <p style="margin:4px 0 0"><small>Na wspólnym komputerze nie kopiujemy ich automatycznie. Czy przenieść lokalne wpisy ze stycznia na Twoje konto?</small></p>
+        <strong>Wykryto lokalne notatki na tym urządzeniu</strong>
+        <p style="margin:4px 0 0"><small>Na wspólnym komputerze nie kopiujemy ich automatycznie. Czy przenieść lokalne wpisy (grudzień 2026 / styczeń 2027) na Twoje konto?</small></p>
       </div>
       <div class="quick" style="margin:0">
         <button type="button" class="primary" id="btnConfirmImportLocal">Przenieś na konto</button>
@@ -353,13 +360,6 @@
 
     <!-- POZIOMY FIZYCZNY ORGANIZER: 1 KAFEL NA 1 STRONIE (16:9 & 9:16), PRZEWIJANY POZIOMO -->
     <section id="organizerBookStage" class="book-stage" aria-label="Biblijny Organizer — strony do przewijania">
-      <div class="book-nav-bar no-print">
-        <button type="button" id="btnPrevTile" class="page-arrow-btn" aria-label="Poprzednia strona organizera">‹</button>
-        <div class="book-tabs-strip" id="bookTabsStrip" role="tablist" aria-label="Zakładki stron organizera"></div>
-        <span class="page-counter-pill" id="focusedTileIndicator" aria-live="polite">Strona 1 / 12</span>
-        <button type="button" id="btnNextTile" class="page-arrow-btn" aria-label="Następna strona organizera">›</button>
-      </div>
-
       <div id="readOnlyHistoryBanner" class="notice warn" hidden>
         Tryb wyłącznie do odczytu: przeglądasz własne wcześniej zapisane notatki z tego okresu. Aby znów zapisywać od lutego do grudnia, odnów status patrona/mecenasa.
       </div>
@@ -378,7 +378,7 @@
                   <span class="mock-folio-chip">STRONA 01 / 12 • START</span>
                   <div class="mock-hero-title">
                     <span class="mock-title-main">BLIŻEJ BOGA</span>
-                    <span class="mock-title-year">2027</span>
+                    <span class="mock-title-year" id="heroYearLabel">2026</span>
                   </div>
                   <p class="mock-hero-sub">Biblijny Organizer · Przewodnik na każdy dzień</p>
                 </div>

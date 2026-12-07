@@ -3,10 +3,13 @@ import {
   WEEKDAY_SHORT_SUN_FIRST,
   HABIT_LABELS,
   getMonthlyReflectionQuestions,
-  isJanuary2027,
-  getDaysInMonth2027,
-  getMonthFirstWeekdaySunFirst,
-  formatOrganizerDate,
+  isValidOrganizerDate,
+  isOpenFreeOrganizerDate,
+  getDaysInMonthForYear,
+  getMonthFirstWeekdayForYear,
+  formatOrganizerDateForYear,
+  ORGANIZER_MONTHS_LIST,
+  getInitialOrganizerDate,
   parseOrganizerDate,
   getDateFromDayIndex2027,
   getDailyBiblePlanSlice,
@@ -81,17 +84,17 @@ const TILE_CATALOG = Object.freeze([
   {
     id: 'goals',
     icon: '✨',
-    title: 'Cele roczne 2027',
+    title: 'Cele roczne 2026/2027',
     descKobieta: 'Sześć filarów wzrostu duchowego, relacji i wdzięczności.',
-    descMezczyzna: 'Sześć filarów kierunku na cały 2027 rok.',
+    descMezczyzna: 'Sześć filarów kierunku na cały okres 2026/2027.',
     dayGated: false
   },
   {
     id: 'yearCal',
     icon: '📅',
-    title: 'Kalendarz 2027 (365 dni)',
-    descKobieta: 'Przejrzysty widok wszystkich 12 miesięcy od Nd do So.',
-    descMezczyzna: 'Pełny podgląd 12 miesięcy 2027 od Nd do So.',
+    title: 'Kalendarz XII 2026 – XII 2027',
+    descKobieta: 'Przejrzysty widok od grudnia 2026 przez cały 2027 rok.',
+    descMezczyzna: 'Pełny podgląd od grudnia 2026 do końca 2027 od Nd do So.',
     dayGated: false
   },
   {
@@ -135,9 +138,16 @@ const BOOK_SHORT_TABS = Object.freeze({
   ecosystem: 'Ekosystem'
 });
 
+const INITIAL_ORGANIZER_DATE = getInitialOrganizerDate();
+const INITIAL_ORGANIZER_PARSED = parseOrganizerDate(INITIAL_ORGANIZER_DATE);
+const INITIAL_MONTH_LIST_IDX = Math.max(
+  0,
+  ORGANIZER_MONTHS_LIST.findIndex((m) => m.key === (INITIAL_ORGANIZER_PARSED?.monthKey || '2026-12'))
+);
+
 const state = {
-  monthIndex: 0,
-  day: 1,
+  monthListIdx: INITIAL_MONTH_LIST_IDX,
+  day: INITIAL_ORGANIZER_PARSED ? INITIAL_ORGANIZER_PARSED.day : 1,
   activeTileId: 'rules', // Domyślnie Strona 1 (Zasady ogólne) w poziomym organizerze
   programmaticScrollUntil: 0,
   scrollSyncTimer: null,
@@ -151,6 +161,8 @@ const state = {
     authenticated: false,
     uid: null,
     name: '',
+    localDisplayName: '',
+    eventUser: null,
     email: '',
     hasYearAccess: false,
     tier: 'anonymous',
@@ -204,6 +216,133 @@ function writeStorageJson(key, value) {
   }
 }
 
+const POLISH_VOCATIVE_OVERRIDES = Object.freeze({
+  cezary: 'Czarku',
+  czarek: 'Czarku',
+  ewa: 'Ewo',
+  marek: 'Marku',
+  piotr: 'Piotrze',
+  paweł: 'Pawle',
+  pawel: 'Pawle',
+  jan: 'Janie',
+  tomasz: 'Tomaszu',
+  łukasz: 'Łukaszu',
+  lukasz: 'Łukaszu',
+  michał: 'Michale',
+  michal: 'Michale',
+  adam: 'Adamie',
+  krzysztof: 'Krzysztofie',
+  andrzej: 'Andrzeju',
+  mariusz: 'Mariuszu',
+  jakub: 'Jakubie',
+  mateusz: 'Mateuszu',
+  dawid: 'Dawidzie',
+  marcin: 'Marcinie',
+  grzegorz: 'Grzegorzu',
+  maciej: 'Macieju',
+  józef: 'Józefie',
+  jozef: 'Józefie',
+  anna: 'Anno',
+  maria: 'Mario',
+  katarzyna: 'Katarzyno',
+  małgorzata: 'Małgorzato',
+  malgorzata: 'Małgorzato',
+  agnieszka: 'Agnieszko',
+  magdalena: 'Magdaleno',
+  joanna: 'Joanno',
+  zuzanna: 'Zuzanno',
+  wioletta: 'Wioletto',
+  marta: 'Marto',
+  barbara: 'Barbaro',
+  karolina: 'Karolino',
+  natalia: 'Natalio',
+  dorota: 'Doroto',
+  aleksandra: 'Aleksandro',
+  justyna: 'Justyno',
+  julia: 'Julio',
+  monika: 'Moniko',
+  paulina: 'Paulino'
+});
+
+function toPolishVocativeFirstName(rawName) {
+  const clean = String(rawName || '').trim();
+  if (!clean) return '';
+  const firstToken = clean.split(/\s+/)[0] || '';
+  if (!firstToken || firstToken.includes('@')) return '';
+  const stripped = firstToken.replace(/^[^\p{L}]+|[^\p{L}]+$/gu, '');
+  if (!stripped) return '';
+  const lower = stripped.toLowerCase();
+  if (POLISH_VOCATIVE_OVERRIDES[lower]) return POLISH_VOCATIVE_OVERRIDES[lower];
+  const cap = stripped.charAt(0).toUpperCase() + stripped.slice(1);
+  if (/(?:sia|nia|cia|dzia)$/i.test(lower)) return `${cap.slice(0, -1)}u`;
+  if (lower.endsWith('ola')) return `${cap.slice(0, -1)}u`;
+  if (lower.endsWith('a')) return `${cap.slice(0, -1)}o`;
+  if (lower.endsWith('ek') && lower.length > 3) return `${cap.slice(0, -2)}ku`;
+  return cap;
+}
+
+function resolveLocalLuminaSnapshot() {
+  try {
+    const ldb = window.LuminaDB;
+    const u = ldb?.getCurrentUser?.() || ldb?.getFirebaseAuthUser?.() || ldb?.auth?.currentUser || null;
+    if (u && !u.isAnonymous) {
+      const prof = ldb?.getCurrentProfile?.() || null;
+      const ldbName = String(prof?.name || prof?.displayName || u?.displayName || '').trim();
+      return {
+        uid: u?.uid || null,
+        name: ldbName,
+        email: u?.email || prof?.email || '',
+        authenticatedHint: true
+      };
+    }
+  } catch {}
+  try {
+    if (localStorage.getItem('lumina_user_session') === 'active') {
+      const user = readStorageJson('lumina_current_user', null);
+      if (user && (user.uid || user.email)) {
+        let profile = readStorageJson('lumina_current_user_profile', null) || readStorageJson('lumina_my_profile', null);
+        if (profile && profile.uid && user.uid && profile.uid !== user.uid) profile = null;
+        const luminaName = String(profile?.name || profile?.displayName || user?.displayName || '').trim();
+        return {
+          uid: user.uid || null,
+          name: luminaName,
+          email: user.email || profile?.email || '',
+          authenticatedHint: true
+        };
+      }
+    }
+  } catch {}
+  const stored = readStorageJson('cc_lumina_identity_v1', null);
+  if (stored && typeof stored === 'object' && (stored.uid || stored.displayName || stored.name || stored.email)) {
+    const storedName = String(stored.displayName || stored.name || stored.firstName || '').trim();
+    return {
+      uid: stored.uid || null,
+      name: storedName,
+      email: stored.email || '',
+      authenticatedHint: true
+    };
+  }
+  if (state.auth.eventUser && (state.auth.eventUser.uid || state.auth.eventUser.name || state.auth.eventUser.email)) {
+    return {
+      uid: state.auth.eventUser.uid || null,
+      name: String(state.auth.eventUser.name || '').trim(),
+      email: state.auth.eventUser.email || '',
+      authenticatedHint: true
+    };
+  }
+  return { uid: null, name: '', email: '', authenticatedHint: false };
+}
+
+function hasLocalLuminaSessionHint() {
+  try {
+    if (window.LuminaDB) return true;
+    if (localStorage.getItem('lumina_user_session') === 'active') return true;
+    if (readStorageJson('cc_lumina_identity_v1', null)) return true;
+    if (state.auth.eventUser) return true;
+  } catch {}
+  return false;
+}
+
 function listLocalJanuaryEntries() {
   const out = [];
   try {
@@ -211,7 +350,7 @@ function listLocalJanuaryEntries() {
       const k = localStorage.key(i);
       if (!k || !k.startsWith(LOCAL_DAY_PREFIX)) continue;
       const dateStr = k.slice(LOCAL_DAY_PREFIX.length);
-      if (!isJanuary2027(dateStr)) continue;
+      if (!isOpenFreeOrganizerDate(dateStr)) continue;
       const val = readStorageJson(k);
       if (val && typeof val === 'object') out.push({ entryDate: dateStr, ...val });
     }
@@ -219,16 +358,22 @@ function listLocalJanuaryEntries() {
   return out.sort((a, b) => a.entryDate.localeCompare(b.entryDate));
 }
 
+function currentMonthMeta() {
+  return ORGANIZER_MONTHS_LIST[state.monthListIdx] || ORGANIZER_MONTHS_LIST[0];
+}
+
 function currentDateStr() {
-  return formatOrganizerDate(state.monthIndex + 1, state.day);
+  const m = currentMonthMeta();
+  return formatOrganizerDateForYear(m.year, m.monthIndex + 1, state.day);
 }
 
 function currentMonthKey() {
-  return `2027-${String(state.monthIndex + 1).padStart(2, '0')}`;
+  return currentMonthMeta().key;
 }
 
-function canEditMonthIndex(monthIdx) {
-  return monthIdx === 0 || state.auth.hasYearAccess;
+function canEditMonthIndex(monthListIdx) {
+  const meta = ORGANIZER_MONTHS_LIST[monthListIdx];
+  return Boolean(meta && meta.openFree) || state.auth.hasYearAccess;
 }
 
 async function resolveFirebaseIdToken() {
@@ -237,17 +382,35 @@ async function resolveFirebaseIdToken() {
   }
   try {
     const ldb = window.LuminaDB;
-    if (ldb?.auth?.currentUser && typeof ldb.auth.currentUser.getIdToken === 'function') {
-      const tok = await ldb.auth.currentUser.getIdToken();
-      if (tok) return tok;
+    if (ldb) {
+      if (typeof ldb.waitForAuthReady === 'function') {
+        await Promise.race([ldb.waitForAuthReady(), new Promise((r) => setTimeout(r, 1500))]);
+      }
+      let fbUser = ldb.getFirebaseAuthUser?.() || ldb.auth?.currentUser || null;
+      if (!fbUser && typeof ldb.ensureDbReady === 'function') {
+        const ready = await Promise.race([ldb.ensureDbReady(), new Promise((r) => setTimeout(r, 1200))]);
+        fbUser = ready?.auth?.currentUser || null;
+      }
+      if (fbUser && typeof fbUser.getIdToken === 'function') {
+        const tok = await fbUser.getIdToken();
+        if (tok) return tok;
+      }
     }
   } catch {}
-  if (!readStorageJson('cc_lumina_identity_v1', null)) return '';
+  if (!hasLocalLuminaSessionHint()) return '';
   try {
-    const timeoutPromise = new Promise((resolve) => setTimeout(() => resolve(''), 2000));
-    const loadPromise = import('/lumina-db.js').then(async (mod) => {
-      if (mod?.auth?.currentUser && typeof mod.auth.currentUser.getIdToken === 'function') {
-        return (await mod.auth.currentUser.getIdToken()) || '';
+    const timeoutPromise = new Promise((resolve) => setTimeout(() => resolve(''), 1800));
+    const loadPromise = import('/lumina-db.js?v=20261013_notifsafe1').then(async (mod) => {
+      if (typeof mod?.waitForAuthReady === 'function') {
+        await Promise.race([mod.waitForAuthReady(), new Promise((r) => setTimeout(r, 1200))]);
+      }
+      let fbUser = mod?.getFirebaseAuthUser?.() || mod?.auth?.currentUser || null;
+      if (!fbUser && typeof mod?.ensureDbReady === 'function') {
+        const ready = await Promise.race([mod.ensureDbReady(), new Promise((r) => setTimeout(r, 1200))]);
+        fbUser = ready?.auth?.currentUser || null;
+      }
+      if (fbUser && typeof fbUser.getIdToken === 'function') {
+        return (await fbUser.getIdToken()) || '';
       }
       return '';
     });
@@ -286,9 +449,11 @@ function applyAppearanceAndEdition() {
   el('btnEditionMezczyzna').setAttribute('aria-pressed', String(!isFemale));
   el('drawerEdKobieta').classList.toggle('primary', isFemale);
   el('drawerEdMezczyzna').classList.toggle('primary', !isFemale);
+  const activeYear = currentMonthMeta().year;
+  if (el('heroYearLabel')) el('heroYearLabel').textContent = String(activeYear);
   el('brandEditionTag').textContent = isFemale
-    ? 'Bliżej Boga 2027 • Edycja Kobieca'
-    : 'Bliżej Boga 2027 • Edycja Męska';
+    ? `Bliżej Boga ${activeYear} • Edycja Kobieca`
+    : `Bliżej Boga ${activeYear} • Edycja Męska`;
 
   const setImg = (id, src) => {
     const img = el(id);
@@ -298,11 +463,12 @@ function applyAppearanceAndEdition() {
   setImg('heroImgPrayer', isFemale ? '/organizer/assets/hero-kobieta-modlitwa.webp' : '/organizer/assets/hero-mezczyzna-modlitwa.webp');
   setImg('heroImgGoals', isFemale ? '/organizer/assets/hero-kobieta-cele.webp' : '/organizer/assets/hero-mezczyzna-cele.webp');
 
-  const firstName = state.auth.authenticated && state.auth.name
-    ? String(state.auth.name).trim().split(/\s+/)[0]
-    : '';
+  const rawDisplayName = (state.auth.authenticated && state.auth.name)
+    ? state.auth.name
+    : state.auth.localDisplayName || '';
+  const vocativeName = toPolishVocativeFirstName(rawDisplayName);
   const defaultCaller = isFemale ? 'Uczennico Jezusa' : 'Uczniu Jezusa';
-  el('welcomeHeading').textContent = `Dzień dobry, ${firstName || defaultCaller}!`;
+  el('welcomeHeading').textContent = `Dzień dobry, ${vocativeName || defaultCaller}!`;
 
   if (isFemale) {
     el('editionIntro').textContent = 'Wzrastaj w pokoju serca, czułości, modlitwie i codziennej obecności Boga.';
@@ -558,7 +724,7 @@ function renderActiveSingleTileVisibility() {
 
   el('focusedTileIndicator').textContent = `Strona ${safeIdx + 1} / ${TILE_CATALOG.length}`;
 
-  const monthUnlocked = canEditMonthIndex(state.monthIndex) || state.currentDayReadOnlyHistory;
+  const monthUnlocked = canEditMonthIndex(state.monthListIdx) || state.currentDayReadOnlyHistory;
   const isLockedMonth = !monthUnlocked;
 
   if (el('readOnlyHistoryBanner')) {
@@ -672,14 +838,15 @@ function renderMonthGridInto(grid, closeDrawerOnSelect) {
     grid.append(sm);
   });
 
-  const firstWd = getMonthFirstWeekdaySunFirst(state.monthIndex);
+  const meta = currentMonthMeta();
+  const firstWd = getMonthFirstWeekdayForYear(meta.year, meta.monthIndex);
   for (let i = 0; i < firstWd; i++) grid.append(document.createElement('span'));
 
-  const daysInMonth = getDaysInMonth2027(state.monthIndex);
-  const editableMonth = canEditMonthIndex(state.monthIndex);
+  const daysInMonth = getDaysInMonthForYear(meta.year, meta.monthIndex);
+  const editableMonth = canEditMonthIndex(state.monthListIdx);
 
   for (let d = 1; d <= daysInMonth; d++) {
-    const dateStr = formatOrganizerDate(state.monthIndex + 1, d);
+    const dateStr = formatOrganizerDateForYear(meta.year, meta.monthIndex + 1, d);
     const parsed = parseOrganizerDate(dateStr);
     const btn = document.createElement('button');
     btn.type = 'button';
@@ -689,14 +856,14 @@ function renderMonthGridInto(grid, closeDrawerOnSelect) {
     if (parsed && parsed.weekday === 6) btn.classList.add('sabbath-day');
     const saved = state.auth.authenticated
       ? state.monthEntriesMap.has(dateStr)
-      : (state.monthIndex === 0 && Boolean(readStorageJson(LOCAL_DAY_PREFIX + dateStr)));
+      : (Boolean(meta.openFree) && Boolean(readStorageJson(LOCAL_DAY_PREFIX + dateStr)));
     if (saved) btn.classList.add('has-note');
     if (!editableMonth && !saved) btn.classList.add('locked');
 
     btn.setAttribute('aria-pressed', d === state.day ? 'true' : 'false');
     btn.setAttribute(
       'aria-label',
-      `${d} ${MONTH_NAMES_PL[state.monthIndex]} 2027${!editableMonth && !saved ? ' – dostęp dla patronów' : ''}`
+      `${d} ${meta.label}${!editableMonth && !saved ? ' – dostęp dla patronów' : ''}`
     );
     btn.addEventListener('click', () => {
       state.day = d;
@@ -714,22 +881,22 @@ function renderMonthGridInto(grid, closeDrawerOnSelect) {
 function renderMonthSelectorAndCalendar() {
   const select = el('monthJump');
   if (select.options.length === 0) {
-    MONTH_NAMES_PL.forEach((name, idx) => {
+    ORGANIZER_MONTHS_LIST.forEach((m, idx) => {
       const opt = document.createElement('option');
       opt.value = String(idx);
-      opt.textContent = `${name} 2027`;
+      opt.textContent = m.label;
       select.append(opt);
     });
   }
-  select.value = String(state.monthIndex);
-  const monthLabel = `${MONTH_NAMES_PL[state.monthIndex]} 2027`;
+  select.value = String(state.monthListIdx);
+  const monthLabel = currentMonthMeta().label;
   el('monthHeading').textContent = monthLabel;
   if (el('pageMonthHeading')) el('pageMonthHeading').textContent = monthLabel;
   el('monthlyFormHeading').textContent = `${monthLabel} — Plan i podsumowanie`;
-  el('prevMonthBtn').disabled = state.monthIndex === 0;
-  el('nextMonthBtn').disabled = state.monthIndex === 11;
-  if (el('pagePrevMonthBtn')) el('pagePrevMonthBtn').disabled = state.monthIndex === 0;
-  if (el('pageNextMonthBtn')) el('pageNextMonthBtn').disabled = state.monthIndex === 11;
+  el('prevMonthBtn').disabled = state.monthListIdx === 0;
+  el('nextMonthBtn').disabled = state.monthListIdx === ORGANIZER_MONTHS_LIST.length - 1;
+  if (el('pagePrevMonthBtn')) el('pagePrevMonthBtn').disabled = state.monthListIdx === 0;
+  if (el('pageNextMonthBtn')) el('pageNextMonthBtn').disabled = state.monthListIdx === ORGANIZER_MONTHS_LIST.length - 1;
 
   renderMonthGridInto(el('calendarGrid'), true);
   renderMonthGridInto(el('pageCalendarGrid'), false);
@@ -739,7 +906,7 @@ function renderAnnualCalendar() {
   const host = el('annualCalendarGrid');
   if (!host) return;
   host.replaceChildren();
-  MONTH_NAMES_PL.forEach((name, mIdx) => {
+  ORGANIZER_MONTHS_LIST.forEach((mMeta, listIdx) => {
     const card = document.createElement('section');
     card.className = 'mini-month';
     const titleBtn = document.createElement('button');
@@ -748,12 +915,12 @@ function renderAnnualCalendar() {
     titleBtn.style.justifyContent = 'space-between';
     titleBtn.style.marginBottom = '8px';
     const labelSpan = document.createElement('span');
-    labelSpan.textContent = `${name} 2027`;
+    labelSpan.textContent = mMeta.label;
     const tagSpan = document.createElement('small');
-    tagSpan.textContent = mIdx === 0 || state.auth.hasYearAccess ? 'Otwarty' : 'Patroni';
+    tagSpan.textContent = mMeta.openFree || state.auth.hasYearAccess ? 'Otwarty' : 'Patroni';
     titleBtn.append(labelSpan, tagSpan);
     titleBtn.addEventListener('click', () => {
-      state.monthIndex = mIdx;
+      state.monthListIdx = listIdx;
       state.day = 1;
       loadCurrentMonthAndDay();
       openSingleTile('monthPlan');
@@ -767,9 +934,9 @@ function renderAnnualCalendar() {
       if (i === 6) s.className = 'sab';
       cal.append(s);
     });
-    const firstWd = getMonthFirstWeekdaySunFirst(mIdx);
+    const firstWd = getMonthFirstWeekdayForYear(mMeta.year, mMeta.monthIndex);
     for (let i = 0; i < firstWd; i++) cal.append(document.createElement('span'));
-    const count = getDaysInMonth2027(mIdx);
+    const count = getDaysInMonthForYear(mMeta.year, mMeta.monthIndex);
     for (let d = 1; d <= count; d++) {
       const sp = document.createElement('span');
       sp.textContent = String(d);
@@ -858,8 +1025,8 @@ function updateAuthUi() {
         ? 'Zweryfikowany Mecenas CC'
         : state.auth.tier === 'patron'
           ? 'Zweryfikowany Patron CC'
-          : 'Konto (styczeń otwarty)';
-    badge.textContent = `${state.auth.name || state.auth.email || 'Zalogowano'} • ${roleLabel}`;
+          : 'Konto (XII 2026 & I 2027)';
+    badge.textContent = `${state.auth.name || state.auth.localDisplayName || state.auth.email || 'Zalogowano'} • ${roleLabel}`;
     authBtn.textContent = 'Wyloguj';
     authBtn.classList.remove('primary');
     if (drawerAuthBtn) {
@@ -869,16 +1036,16 @@ function updateAuthUi() {
     delAccountBtn.hidden = false;
 
     if (state.auth.hasYearAccess) {
-      drawerSummary.textContent = `Pełny rok 2027 odblokowany (${roleLabel}).`;
+      drawerSummary.textContent = `Pełny okres 2026–2027 odblokowany (${roleLabel}).`;
       pdfBtn.textContent = 'Pobierz pełne wydanie 396 stron PDF (A5) ↗';
       pdfStatus.textContent = 'Status patrona/mecenasa pozwala na pobranie pełnego wydania 396 stron A5.';
     } else {
       drawerSummary.textContent = state.auth.revoked || state.auth.expired
         ? 'Patronat wygasł/cofnięty: zachowano odczyt i eksport własnych notatek.'
-        : 'Styczeń otwarty. Luty–grudzień wymaga statusu patrona.';
+        : 'Grudzień 2026 i styczeń 2027 otwarte. Luty–grudzień 2027 dla patronów.';
     }
   } else {
-    badge.textContent = 'Gość • Styczeń otwarty';
+    badge.textContent = 'Gość • Grudzień 2026 & Styczeń 2027 otwarte';
     authBtn.textContent = 'Zaloguj (LUMINA)';
     authBtn.classList.add('primary');
     if (drawerAuthBtn) {
@@ -886,7 +1053,7 @@ function updateAuthUi() {
       drawerAuthBtn.classList.add('primary');
     }
     delAccountBtn.hidden = true;
-    drawerSummary.textContent = 'Styczeń otwarty bez logowania. Luty–grudzień dla patronów.';
+    drawerSummary.textContent = 'Grudzień 2026 i styczeń 2027 otwarte bez logowania. Luty–grudzień 2027 dla patronów.';
   }
 
   const localJan = listLocalJanuaryEntries();
@@ -903,7 +1070,8 @@ async function fetchDevotionForDate(dateStr) {
     if (!resp.ok) throw new Error('HTTP ' + resp.status);
     const data = await resp.json();
     if (data.published && data.lesson) {
-      statusEl.textContent = `Opublikowana lekcja: ${data.lesson.title}`;
+      const readingSuffix = data.lesson.reading ? ` • Czytanie: ${data.lesson.reading}` : '';
+      statusEl.textContent = `Opublikowana lekcja: ${data.lesson.title}${readingSuffix}`;
       const a = document.createElement('a');
       a.className = 'btn-link';
       a.href = data.lesson.url;
@@ -937,17 +1105,28 @@ function updateStaticDayMeta() {
   const dateStr = currentDateStr();
   const parsed = parseOrganizerDate(dateStr);
   if (!parsed) return;
+  const meta = currentMonthMeta();
+
+  if (el('heroYearLabel')) el('heroYearLabel').textContent = String(meta.year);
+  if (el('brandEditionTag')) {
+    const isFemale = state.prefs.edition !== 'mezczyzna';
+    el('brandEditionTag').textContent = isFemale
+      ? `Bliżej Boga ${meta.year} • Edycja Kobieca`
+      : `Bliżej Boga ${meta.year} • Edycja Męska`;
+  }
 
   const dayCap = parsed.formattedPl.charAt(0).toUpperCase() + parsed.formattedPl.slice(1);
-  el('activeDatePill').textContent = `${parsed.day} ${MONTH_NAMES_PL[parsed.monthIndex]} 2027 • Dzień ${String(parsed.dayNumber).padStart(3, '0')} / 365`;
+  el('activeDatePill').textContent = `${parsed.day} ${meta.label} • Dzień ${String(parsed.dayNumber).padStart(3, '0')} / 365`;
   el('dayDateHeadingDevotion').textContent = `${dayCap.toUpperCase()} • DZIEŃ ${String(parsed.dayNumber).padStart(3, '0')} / 365`;
   el('biblePlanDayLabel').textContent = `Wybrany dzień roku: ${String(parsed.dayNumber).padStart(3, '0')} / 365 (${dayCap})`;
   el('jumpDayNumInput').value = String(parsed.dayNumber);
 
-  document.querySelectorAll('[data-day-nav="prev"]').forEach((b) => { b.disabled = parsed.dayIndex === 0; });
-  document.querySelectorAll('[data-day-nav="next"]').forEach((b) => { b.disabled = parsed.dayIndex === 364; });
-  el('drawerPrevDayBtn').disabled = parsed.dayIndex === 0;
-  el('drawerNextDayBtn').disabled = parsed.dayIndex === 364;
+  const canPrev = dateStr > '2026-12-01';
+  const canNext = dateStr < '2027-12-31';
+  document.querySelectorAll('[data-day-nav="prev"]').forEach((b) => { b.disabled = !canPrev; });
+  document.querySelectorAll('[data-day-nav="next"]').forEach((b) => { b.disabled = !canNext; });
+  el('drawerPrevDayBtn').disabled = !canPrev;
+  el('drawerNextDayBtn').disabled = !canNext;
 
   const sab = getSabbathNotice(dateStr);
   const sabNode = el('sabbathNoticeDevotion');
@@ -970,7 +1149,7 @@ async function loadCurrentMonthAndDay() {
   updateStaticDayMeta();
 
   let monthPayload = null;
-  let dayEditable = canEditMonthIndex(state.monthIndex);
+  let dayEditable = canEditMonthIndex(state.monthListIdx);
   let showLock = false;
   let readOnlyHistory = false;
 
@@ -1004,7 +1183,7 @@ async function loadCurrentMonthAndDay() {
     }
   } else {
     state.monthEntriesMap.clear();
-    if (state.monthIndex !== 0) {
+    if (!currentMonthMeta().openFree) {
       showLock = true;
       dayEditable = false;
     } else {
@@ -1021,13 +1200,16 @@ async function loadCurrentMonthAndDay() {
       : readStorageJson(LOCAL_DAY_PREFIX + dateStr, null);
     state.currentDayEntry = dayEntry;
     applyDayEntryToDom(dayEntry, dayEditable);
-    applyMonthFormToDom(state.currentMonthly, state.auth.authenticated ? Boolean(monthPayload?.editable) : state.monthIndex === 0);
+    applyMonthFormToDom(
+      state.currentMonthly,
+      state.auth.authenticated ? Boolean(monthPayload?.editable) : Boolean(currentMonthMeta().openFree)
+    );
     setSaveStatusText(
       readOnlyHistory
         ? 'Podgląd archiwalnych notatek (tylko do odczytu).'
         : state.auth.authenticated
           ? 'Zsynchronizowano z kontem.'
-          : 'Tryb lokalny (styczeń 2027 w przeglądarce).'
+          : 'Tryb lokalny (grudzień 2026 i styczeń 2027 w przeglądarce).'
     );
   }
 
@@ -1042,7 +1224,7 @@ async function saveCurrentDay() {
   const payload = readDayFormFromDom();
 
   if (!state.auth.authenticated) {
-    if (!isJanuary2027(dateStr)) return;
+    if (!isOpenFreeOrganizerDate(dateStr)) return;
     const ok = writeStorageJson(LOCAL_DAY_PREFIX + dateStr, payload);
     setSaveStatusText(ok ? `Zapisano lokalnie (${dateStr}).` : 'Nie udało się zapisać lokalnie.');
     renderMonthSelectorAndCalendar();
@@ -1073,9 +1255,9 @@ async function saveCurrentMonth() {
   const monthKey = currentMonthKey();
   const payload = readMonthFormFromDom();
   if (!state.auth.authenticated) {
-    if (state.monthIndex !== 0) return;
+    if (!currentMonthMeta().openFree) return;
     writeStorageJson(LOCAL_MONTH_PREFIX + monthKey, payload);
-    el('monthSaveStatus').textContent = 'Zapisano plan stycznia lokalnie.';
+    el('monthSaveStatus').textContent = `Zapisano plan (${currentMonthMeta().label}) lokalnie.`;
     return;
   }
   el('monthSaveStatus').textContent = 'Zapisywanie...';
@@ -1161,13 +1343,29 @@ async function savePreferences(prefsPatch) {
 }
 
 async function refreshBootstrapAndData() {
-  const prevAuthKey = `${state.auth.authenticated}:${state.auth.uid || ''}:${state.auth.tier}:${state.auth.hasYearAccess}`;
+  const prevAuthKey = `${state.auth.authenticated}:${state.auth.uid || ''}:${state.auth.tier}:${state.auth.hasYearAccess}:${state.auth.localDisplayName}`;
   const isInitial = !state.initialBootstrapDone;
   const localPrefs = readStorageJson(LOCAL_PREF_KEY, null);
   if (localPrefs) state.prefs = { ...state.prefs, ...localPrefs };
 
+  const localSnap = resolveLocalLuminaSnapshot();
+  if (localSnap.name) {
+    state.auth.localDisplayName = localSnap.name;
+    applyAppearanceAndEdition();
+  } else if (!localSnap.authenticatedHint) {
+    state.auth.localDisplayName = '';
+  }
+
   const token = await resolveFirebaseIdToken();
   state.auth.idToken = token;
+
+  // Odswiez snapshot jeszcze raz po waitForAuthReady()
+  const postTokenSnap = resolveLocalLuminaSnapshot();
+  if (postTokenSnap.name) {
+    state.auth.localDisplayName = postTokenSnap.name;
+  } else if (!token && !postTokenSnap.authenticatedHint) {
+    state.auth.localDisplayName = '';
+  }
 
   try {
     const resp = await apiFetch('/api/organizer/bootstrap');
@@ -1175,8 +1373,9 @@ async function refreshBootstrapAndData() {
       const data = await resp.json();
       state.auth.authenticated = Boolean(data.authenticated && data.user?.uid);
       state.auth.uid = data.user?.uid || null;
-      state.auth.name = data.user?.name || '';
-      state.auth.email = data.user?.email || '';
+      state.auth.name = data.user?.name || state.auth.localDisplayName || '';
+      if (state.auth.name) state.auth.localDisplayName = state.auth.name;
+      state.auth.email = data.user?.email || postTokenSnap.email || '';
       state.auth.hasYearAccess = Boolean(data.access?.hasYearAccess);
       state.auth.tier = data.access?.tier || 'anonymous';
       state.auth.revoked = Boolean(data.access?.revoked);
@@ -1192,7 +1391,7 @@ async function refreshBootstrapAndData() {
   }
 
   state.initialBootstrapDone = true;
-  const nextAuthKey = `${state.auth.authenticated}:${state.auth.uid || ''}:${state.auth.tier}:${state.auth.hasYearAccess}`;
+  const nextAuthKey = `${state.auth.authenticated}:${state.auth.uid || ''}:${state.auth.tier}:${state.auth.hasYearAccess}:${state.auth.localDisplayName}`;
   applyAppearanceAndEdition();
   updateAuthUi();
   if (isInitial || prevAuthKey !== nextAuthKey) {
@@ -1206,13 +1405,18 @@ async function refreshBootstrapAndData() {
 }
 
 async function handleLoginLogout() {
-  if (state.auth.authenticated) {
+  if (state.auth.authenticated || state.auth.localDisplayName || state.auth.eventUser) {
     if (typeof window.ccLogout === 'function') await window.ccLogout();
     state.auth.idToken = '';
     state.auth.csrfToken = '';
     state.auth.authenticated = false;
+    state.auth.name = '';
+    state.auth.localDisplayName = '';
+    state.auth.eventUser = null;
     state.auth.hasYearAccess = false;
     state.monthEntriesMap.clear();
+    applyAppearanceAndEdition();
+    updateAuthUi();
     await refreshBootstrapAndData();
     return;
   }
@@ -1271,9 +1475,10 @@ async function handleExportUserData() {
   }
   const payload = {
     exportedAt: new Date().toISOString(),
-    scope: 'local_january_2027',
+    scope: 'local_dec2026_jan2027',
     preferences: state.prefs,
     annualGoals: readStorageJson(LOCAL_GOALS_KEY, null),
+    december2026Plan: readStorageJson(LOCAL_MONTH_PREFIX + '2026-12', null),
     januaryPlan: readStorageJson(LOCAL_MONTH_PREFIX + '2027-01', null),
     entries: listLocalJanuaryEntries()
   };
@@ -1352,16 +1557,24 @@ async function handleExplicitImportLocal() {
   }
 }
 
+function jumpToOrganizerDateStr(dateStr) {
+  const parsed = parseOrganizerDate(dateStr);
+  if (!parsed) return false;
+  const listIdx = ORGANIZER_MONTHS_LIST.findIndex((m) => m.key === parsed.monthKey);
+  if (listIdx === -1) return false;
+  state.monthListIdx = listIdx;
+  state.day = parsed.day;
+  loadCurrentMonthAndDay();
+  return true;
+}
+
 function stepDay(delta) {
   const cur = parseOrganizerDate(currentDateStr());
   if (!cur) return;
-  const nextIdx = cur.dayIndex + delta;
-  if (nextIdx < 0 || nextIdx > 364) return;
-  const parsed = parseOrganizerDate(getDateFromDayIndex2027(nextIdx));
-  if (parsed) {
-    state.monthIndex = parsed.monthIndex;
-    state.day = parsed.day;
-    loadCurrentMonthAndDay();
+  const utc = new Date(Date.UTC(cur.year, cur.month - 1, cur.day + delta));
+  const nextStr = `${utc.getUTCFullYear()}-${String(utc.getUTCMonth() + 1).padStart(2, '0')}-${String(utc.getUTCDate()).padStart(2, '0')}`;
+  if (isValidOrganizerDate(nextStr)) {
+    jumpToOrganizerDateStr(nextStr);
   }
 }
 
@@ -1435,7 +1648,7 @@ function wireEvents() {
   if (el('drawerAuthBtn')) el('drawerAuthBtn').addEventListener('click', handleLoginLogout);
   document.querySelectorAll('[data-action="auth-login"]').forEach((b) => b.addEventListener('click', handleLoginLogout));
   document.querySelectorAll('[data-action="back-to-january"]').forEach((b) => b.addEventListener('click', () => {
-    state.monthIndex = 0; state.day = 1; loadCurrentMonthAndDay();
+    jumpToOrganizerDateStr(getInitialOrganizerDate());
   }));
 
   // Horizontal Physical Organizer Page Navigation
@@ -1494,15 +1707,15 @@ function wireEvents() {
 
   // Calendar controls in Right Drawer & Strona 9
   const goPrevMonth = () => {
-    if (state.monthIndex > 0) {
-      state.monthIndex -= 1;
+    if (state.monthListIdx > 0) {
+      state.monthListIdx -= 1;
       state.day = 1;
       loadCurrentMonthAndDay();
     }
   };
   const goNextMonth = () => {
-    if (state.monthIndex < 11) {
-      state.monthIndex += 1;
+    if (state.monthListIdx < ORGANIZER_MONTHS_LIST.length - 1) {
+      state.monthListIdx += 1;
       state.day = 1;
       loadCurrentMonthAndDay();
     }
@@ -1524,30 +1737,40 @@ function wireEvents() {
     });
   }
   el('monthJump').addEventListener('change', (ev) => {
-    state.monthIndex = Number(ev.target.value) || 0;
+    state.monthListIdx = Math.max(0, Math.min(ORGANIZER_MONTHS_LIST.length - 1, Number(ev.target.value) || 0));
     state.day = 1;
     loadCurrentMonthAndDay();
   });
 
   el('drawerPrevDayBtn').addEventListener('click', () => stepDay(-1));
   el('drawerNextDayBtn').addEventListener('click', () => stepDay(1));
+  if (el('drawerTodayBtn')) {
+    el('drawerTodayBtn').addEventListener('click', () => {
+      if (!state.activeTileId) state.activeTileId = 'devotion';
+      jumpToOrganizerDateStr(getInitialOrganizerDate());
+      closeRightDrawer();
+    });
+  }
   el('drawerJan1Btn').addEventListener('click', () => {
-    state.monthIndex = 0; state.day = 1;
     if (!state.activeTileId) state.activeTileId = 'devotion';
-    loadCurrentMonthAndDay(); closeRightDrawer();
+    jumpToOrganizerDateStr('2027-01-01');
+    closeRightDrawer();
   });
   el('drawerDec31Btn').addEventListener('click', () => {
-    state.monthIndex = 11; state.day = 31;
     if (!state.activeTileId) state.activeTileId = 'devotion';
-    loadCurrentMonthAndDay(); closeRightDrawer();
+    jumpToOrganizerDateStr('2027-12-31');
+    closeRightDrawer();
   });
   el('btnJumpDayNum').addEventListener('click', () => {
     const num = Math.max(1, Math.min(365, parseInt(el('jumpDayNumInput').value, 10) || 1));
-    const parsed = parseOrganizerDate(getDateFromDayIndex2027(num - 1));
-    if (parsed) {
-      state.monthIndex = parsed.monthIndex; state.day = parsed.day;
+    const activeYr = currentMonthMeta().year;
+    const utc = new Date(Date.UTC(activeYr, 0, num));
+    const candidateStr = `${utc.getUTCFullYear()}-${String(utc.getUTCMonth() + 1).padStart(2, '0')}-${String(utc.getUTCDate()).padStart(2, '0')}`;
+    const targetStr = isValidOrganizerDate(candidateStr) ? candidateStr : getDateFromDayIndex2027(num - 1);
+    if (targetStr) {
       if (!state.activeTileId) state.activeTileId = 'devotion';
-      loadCurrentMonthAndDay(); closeRightDrawer();
+      jumpToOrganizerDateStr(targetStr);
+      closeRightDrawer();
     }
   });
   el('drawerExportBtn').addEventListener('click', handleExportUserData);
@@ -1597,7 +1820,35 @@ function wireEvents() {
   });
 
   initHeaderRadioControl();
-  window.addEventListener('lumina-auth-state', refreshBootstrapAndData);
+  window.addEventListener('lumina-auth-state', (ev) => {
+    const det = ev?.detail || null;
+    if (det && det.user) {
+      const candidate = det.profile?.name || det.profile?.displayName || det.user?.displayName || det.user?.name || '';
+      state.auth.eventUser = {
+        uid: det.user.uid || null,
+        name: String(candidate).trim(),
+        email: det.user.email || det.profile?.email || ''
+      };
+      if (candidate) state.auth.localDisplayName = String(candidate).trim();
+    } else if (det && det.user === null) {
+      state.auth.eventUser = null;
+      state.auth.localDisplayName = '';
+      state.auth.authenticated = false;
+      state.auth.name = '';
+    } else {
+      const snap = resolveLocalLuminaSnapshot();
+      state.auth.localDisplayName = snap.name || '';
+    }
+    applyAppearanceAndEdition();
+    updateAuthUi();
+    refreshBootstrapAndData();
+  });
+
+  window.addEventListener('storage', (e) => {
+    if (['lumina_user_session', 'lumina_current_user', 'lumina_current_user_profile', 'cc_lumina_identity_v1'].includes(e.key)) {
+      refreshBootstrapAndData();
+    }
+  });
 }
 
 function initHeaderRadioControl() {
@@ -1662,6 +1913,8 @@ document.addEventListener('DOMContentLoaded', () => {
   wireEvents();
   const localPrefs = readStorageJson(LOCAL_PREF_KEY, null);
   if (localPrefs) state.prefs = { ...state.prefs, ...localPrefs };
+  const initialSnap = resolveLocalLuminaSnapshot();
+  if (initialSnap.name) state.auth.localDisplayName = initialSnap.name;
   applyAppearanceAndEdition();
   updateStaticDayMeta();
   const initialJan = readStorageJson(LOCAL_DAY_PREFIX + currentDateStr(), null);

@@ -153,11 +153,12 @@ export const ALL_BIBLE_CHAPTERS = Object.freeze(
 
 export function isValidOrganizerDate(dateStr) {
   if (typeof dateStr !== 'string') return false;
-  const m = /^(2027)-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.exec(dateStr);
+  const m = /^(2026|2027)-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.exec(dateStr);
   if (!m) return false;
   const year = Number(m[1]);
   const month = Number(m[2]);
   const day = Number(m[3]);
+  if (year === 2026 && month !== 12) return false;
   const d = new Date(Date.UTC(year, month - 1, day));
   return (
     d.getUTCFullYear() === year &&
@@ -167,7 +168,7 @@ export function isValidOrganizerDate(dateStr) {
 }
 
 export function isValidOrganizerMonth(monthStr) {
-  return typeof monthStr === 'string' && /^2027-(0[1-9]|1[0-2])$/.test(monthStr);
+  return typeof monthStr === 'string' && /^(2026-12|2027-(0[1-9]|1[0-2]))$/.test(monthStr);
 }
 
 export function isJanuary2027(dateStr) {
@@ -178,29 +179,60 @@ export function isJanuaryMonth2027(monthStr) {
   return monthStr === '2027-01';
 }
 
-export function getDaysInMonth2027(monthIndexZeroBased) {
-  if (!Number.isInteger(monthIndexZeroBased) || monthIndexZeroBased < 0 || monthIndexZeroBased > 11) {
+export function isOpenFreeOrganizerDate(dateStr) {
+  return isValidOrganizerDate(dateStr) && (dateStr.startsWith('2026-12-') || dateStr.startsWith('2027-01-'));
+}
+
+export function isOpenFreeOrganizerMonth(monthStr) {
+  return monthStr === '2026-12' || monthStr === '2027-01';
+}
+
+export function getDaysInMonthForYear(year, monthIndexZeroBased) {
+  if (!Number.isInteger(year) || !Number.isInteger(monthIndexZeroBased) || monthIndexZeroBased < 0 || monthIndexZeroBased > 11) {
     return 0;
   }
-  return new Date(Date.UTC(2027, monthIndexZeroBased + 1, 0)).getUTCDate();
+  return new Date(Date.UTC(year, monthIndexZeroBased + 1, 0)).getUTCDate();
+}
+
+export function getMonthFirstWeekdayForYear(year, monthIndexZeroBased) {
+  if (!Number.isInteger(year) || !Number.isInteger(monthIndexZeroBased) || monthIndexZeroBased < 0 || monthIndexZeroBased > 11) {
+    return 0;
+  }
+  return new Date(Date.UTC(year, monthIndexZeroBased, 1)).getUTCDay();
+}
+
+export function formatOrganizerDateForYear(year, monthOneBased, dayOfMonth) {
+  return `${year}-${String(monthOneBased).padStart(2, '0')}-${String(dayOfMonth).padStart(2, '0')}`;
+}
+
+export const ORGANIZER_MONTHS_LIST = Object.freeze([
+  { year: 2026, monthIndex: 11, key: '2026-12', label: 'Grudzień 2026', openFree: true },
+  ...MONTH_NAMES_PL.map((name, idx) => ({
+    year: 2027,
+    monthIndex: idx,
+    key: `2027-${String(idx + 1).padStart(2, '0')}`,
+    label: `${name} 2027`,
+    openFree: idx === 0
+  }))
+]);
+
+export function getDaysInMonth2027(monthIndexZeroBased) {
+  return getDaysInMonthForYear(2027, monthIndexZeroBased);
 }
 
 export function getMonthFirstWeekdaySunFirst(monthIndexZeroBased) {
-  if (!Number.isInteger(monthIndexZeroBased) || monthIndexZeroBased < 0 || monthIndexZeroBased > 11) {
-    return 0;
-  }
-  return new Date(Date.UTC(2027, monthIndexZeroBased, 1)).getUTCDay();
+  return getMonthFirstWeekdayForYear(2027, monthIndexZeroBased);
 }
 
 export function formatOrganizerDate(monthOneBased, dayOfMonth) {
-  return `2027-${String(monthOneBased).padStart(2, '0')}-${String(dayOfMonth).padStart(2, '0')}`;
+  return formatOrganizerDateForYear(2027, monthOneBased, dayOfMonth);
 }
 
 export function parseOrganizerDate(dateStr) {
   if (!isValidOrganizerDate(dateStr)) return null;
   const [y, m, d] = dateStr.split('-').map(Number);
   const utc = new Date(Date.UTC(y, m - 1, d));
-  const startUtc = Date.UTC(2027, 0, 1);
+  const startUtc = Date.UTC(y, 0, 1);
   const dayIndex = Math.round((utc.getTime() - startUtc) / 86400000);
   const weekday = utc.getUTCDay();
   return {
@@ -208,7 +240,7 @@ export function parseOrganizerDate(dateStr) {
     year: y,
     month: m,
     monthIndex: m - 1,
-    monthKey: `2027-${String(m).padStart(2, '0')}`,
+    monthKey: `${y}-${String(m).padStart(2, '0')}`,
     day: d,
     dayIndex,
     dayNumber: dayIndex + 1,
@@ -312,6 +344,11 @@ export function getWarsawClockInfo(nowMs = Date.now()) {
     greeting,
     dateLabel
   };
+}
+
+export function getInitialOrganizerDate(nowMs = Date.now()) {
+  const { dateStr } = getWarsawClockInfo(nowMs);
+  return isValidOrganizerDate(dateStr) ? dateStr : '2027-01-01';
 }
 
 export function verifyBiblePlanIntegrity() {

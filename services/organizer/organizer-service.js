@@ -11,8 +11,8 @@ import { resolveVerifiedIdentity } from '../cc-one/identity-pro-service.js';
 import {
   isValidOrganizerDate,
   isValidOrganizerMonth,
-  isJanuary2027,
-  isJanuaryMonth2027,
+  isOpenFreeOrganizerDate,
+  isOpenFreeOrganizerMonth,
   getDailyBiblePlanSlice,
   getWarsawClockInfo
 } from '../../organizer/organizer-plan.js';
@@ -389,70 +389,112 @@ async function readJsonBody(request, maxBytes = MAX_BODY_BYTES) {
 
 async function handleDevotionLookup(request, dateStr, fetchAsset) {
   if (!isValidOrganizerDate(dateStr)) {
-    return jsonResp({ error: 'Nieprawidłowa data organizera (wymagany rok 2027).' }, 400);
+    return jsonResp({ error: 'Nieprawidłowa data organizera (wymagany okres 2026-12..2027-12).' }, 400);
   }
   const archiveUrl = 'https://polskieradio.cc/akademia/kurscodzienny';
-  let manifestResp = null;
-  try {
-    const manifestUrl = new URL('/data/daily-course-push.json', request.url).toString();
-    manifestResp = await fetchAsset(manifestUrl);
-  } catch {
-    manifestResp = null;
+
+  const fetchJsonSafe = async (assetPath) => {
+    try {
+      const targetUrl = new URL(assetPath, request.url).toString();
+      const resp = await fetchAsset(targetUrl);
+      if (!resp || !resp.ok) return null;
+      return await resp.json();
+    } catch {
+      return null;
+    }
+  };
+
+  const baseList = await fetchJsonSafe('/rozwazania_baza.json');
+  const baseArr = Array.isArray(baseList) ? baseList : null;
+  if (baseArr) {
+    const exactBase = baseArr.find((item) =>
+      typeof item?.date === 'string' && item.date.slice(0, 10) === dateStr
+    );
+    if (exactBase) {
+      const cleanTitle = sanitizeText(String(exactBase.title || '').replace(/^☀️\s*/, ''), 260);
+      const dayNum = Number.isInteger(exactBase.day) ? exactBase.day : (parseInt(String(exactBase.day || ''), 10) || null);
+      return jsonResp({
+        date: dateStr,
+        published: true,
+        status: 'published',
+        lesson: {
+          number: dayNum,
+          title: cleanTitle || (dayNum ? `Dzień ${dayNum}` : 'Dzisiejsze rozważanie'),
+          reading: sanitizeText(exactBase.reading || '', 120),
+          url: dayNum ? `https://polskieradio.cc/akademia/kurscodzienny/dzien-${dayNum}` : archiveUrl,
+          availableAt: exactBase.date
+        },
+        archiveUrl
+      }, 200);
+    }
   }
 
-  if (!manifestResp || !manifestResp.ok) {
+  const manifest = await fetchJsonSafe('/data/daily-course-push.json');
+  const lessons = Array.isArray(manifest?.lessons) ? manifest.lessons : null;
+  if (lessons) {
+    const exactMatch = lessons.find((item) =>
+      typeof item?.availableAt === 'string' && item.availableAt.slice(0, 10) === dateStr
+    );
+    const latest = lessons.length > 0 ? lessons[lessons.length - 1] : null;
+    if (exactMatch) {
+      return jsonResp({
+        date: dateStr,
+        published: true,
+        status: 'published',
+        lesson: {
+          number: exactMatch.number,
+          title: sanitizeText(exactMatch.title, 260),
+          reading: sanitizeText(exactMatch.reading || '', 120),
+          url: exactMatch.url,
+          availableAt: exactMatch.availableAt
+        },
+        archiveUrl
+      }, 200);
+    }
     return jsonResp({
       date: dateStr,
       published: false,
-      status: 'source_unavailable',
-      message: 'Nie udało się pobrać listy opublikowanych lekcji Kursu Codziennego. Sprawdź bieżące lekcje w Akademii Biblijnej.',
+      status: 'not_published_yet',
+      message: 'Rozważanie „Z Biblią za pan brat” dla tej daty nie zostało jeszcze opublikowane. Możesz otworzyć aktualnie dostępne lekcje w Akademii Biblijnej.',
       archiveUrl,
-      latestLesson: null
+      latestLesson: latest
+        ? {
+            number: latest.number,
+            title: sanitizeText(latest.title, 260),
+            url: latest.url,
+            availableAt: latest.availableAt
+          }
+        : null
     }, 200);
   }
 
-  let manifest = null;
-  try {
-    manifest = await manifestResp.json();
-  } catch {
-    manifest = null;
-  }
-
-  const lessons = Array.isArray(manifest?.lessons) ? manifest.lessons : [];
-  const exactMatch = lessons.find((item) =>
-    typeof item?.availableAt === 'string' && item.availableAt.slice(0, 10) === dateStr
-  );
-  const latest = lessons.length > 0 ? lessons[lessons.length - 1] : null;
-
-  if (exactMatch) {
+  if (baseArr && baseArr.length > 0) {
+    const firstRecent = baseArr.find((x) => typeof x?.date === 'string' && x.day) || baseArr[0];
+    const latestNum = Number.isInteger(firstRecent?.day) ? firstRecent.day : null;
     return jsonResp({
       date: dateStr,
-      published: true,
-      status: 'published',
-      lesson: {
-        number: exactMatch.number,
-        title: sanitizeText(exactMatch.title, 260),
-        url: exactMatch.url,
-        availableAt: exactMatch.availableAt
-      },
-      archiveUrl
+      published: false,
+      status: 'not_published_yet',
+      message: 'Rozważanie „Z Biblią za pan brat” dla tej daty nie zostało jeszcze opublikowane. Możesz otworzyć aktualnie dostępne lekcje w Akademii Biblijnej.',
+      archiveUrl,
+      latestLesson: firstRecent
+        ? {
+            number: latestNum,
+            title: sanitizeText(String(firstRecent.title || '').replace(/^☀️\s*/, ''), 260),
+            url: latestNum ? `https://polskieradio.cc/akademia/kurscodzienny/dzien-${latestNum}` : archiveUrl,
+            availableAt: firstRecent.date || ''
+          }
+        : null
     }, 200);
   }
 
   return jsonResp({
     date: dateStr,
     published: false,
-    status: 'not_published_yet',
-    message: 'Rozważanie „Z Biblią za pan brat” dla tej daty nie zostało jeszcze opublikowane. Możesz otworzyć aktualnie dostępne lekcje w Akademii Biblijnej.',
+    status: 'source_unavailable',
+    message: 'Nie udało się pobrać listy opublikowanych lekcji Kursu Codziennego. Sprawdź bieżące lekcje w Akademii Biblijnej.',
     archiveUrl,
-    latestLesson: latest
-      ? {
-          number: latest.number,
-          title: sanitizeText(latest.title, 260),
-          url: latest.url,
-          availableAt: latest.availableAt
-        }
-      : null
+    latestLesson: null
   }, 200);
 }
 
@@ -488,7 +530,9 @@ export async function handleOrganizerApi(request, env, deps = {}) {
 
   // 1. Public devotion lookup from real Akademia manifest
   if (url.pathname === '/api/organizer/devotion' && request.method === 'GET') {
-    const dateStr = url.searchParams.get('date') || '2027-01-01';
+    const todayWarsaw = getWarsawClockInfo(nowMs).dateStr;
+    const defaultDate = isValidOrganizerDate(todayWarsaw) ? todayWarsaw : '2027-01-01';
+    const dateStr = url.searchParams.get('date') || defaultDate;
     return handleDevotionLookup(request, dateStr, fetchAsset);
   }
 
@@ -589,13 +633,13 @@ export async function handleOrganizerApi(request, env, deps = {}) {
     }, 200);
   }
 
-  // 4. Month entries GET (Styczeń otwarty, Luty–Grudzień chroniony)
+  // 4. Month entries GET (Grudzień 2026 i Styczeń 2027 otwarte, Luty–Grudzień 2027 chronione)
   if (url.pathname === '/api/organizer/entries' && request.method === 'GET') {
     const monthKey = url.searchParams.get('month') || '2027-01';
     if (!isValidOrganizerMonth(monthKey)) {
-      return jsonResp({ error: 'Nieprawidłowy miesiąc organizera (wymagany format 2027-01..2027-12).' }, 400);
+      return jsonResp({ error: 'Nieprawidłowy miesiąc organizera (wymagany format 2026-12 lub 2027-01..2027-12).' }, 400);
     }
-    const isJan = isJanuaryMonth2027(monthKey);
+    const isJan = isOpenFreeOrganizerMonth(monthKey);
     if (!identity.authenticated || !identity.user?.uid) {
       if (!isJan) {
         return jsonResp({
@@ -672,13 +716,13 @@ export async function handleOrganizerApi(request, env, deps = {}) {
     }, 200);
   }
 
-  // 5. Single day GET (Styczeń otwarty, Luty–Grudzień chroniony)
+  // 5. Single day GET (Grudzień 2026 i Styczeń 2027 otwarte, Luty–Grudzień 2027 chronione)
   if (url.pathname === '/api/organizer/day' && request.method === 'GET') {
     const dateStr = url.searchParams.get('date') || '';
     if (!isValidOrganizerDate(dateStr)) {
-      return jsonResp({ error: 'Nieprawidłowa data organizera (2027-01-01..2027-12-31).' }, 400);
+      return jsonResp({ error: 'Nieprawidłowa data organizera (2026-12-01..2027-12-31).' }, 400);
     }
-    const isJan = isJanuary2027(dateStr);
+    const isJan = isOpenFreeOrganizerDate(dateStr);
     if (!identity.authenticated || !identity.user?.uid) {
       if (!isJan) {
         return jsonResp({ error: 'Brak dostępu do tego dnia bez potwierdzonego statusu patrona.', code: 'PATRON_REQUIRED' }, 403);
@@ -911,7 +955,7 @@ export async function handleOrganizerApi(request, env, deps = {}) {
     if (!isValidOrganizerMonth(monthKey)) {
       return jsonResp({ error: 'Nieprawidłowy miesiąc organizera.' }, 400);
     }
-    if (!isJanuaryMonth2027(monthKey) && !access.hasYearAccess) {
+    if (!isOpenFreeOrganizerMonth(monthKey) && !access.hasYearAccess) {
       return jsonResp({
         error: 'Edycja miesięcy od lutego do grudnia dostępna wyłącznie dla zweryfikowanych patronów i mecenasów.',
         code: 'PATRON_REQUIRED'
@@ -964,7 +1008,7 @@ export async function handleOrganizerApi(request, env, deps = {}) {
     if (!isValidOrganizerDate(dateStr)) {
       return jsonResp({ error: 'Nieprawidłowa data wpisu.' }, 400);
     }
-    if (!isJanuary2027(dateStr) && !access.hasYearAccess) {
+    if (!isOpenFreeOrganizerDate(dateStr) && !access.hasYearAccess) {
       return jsonResp({
         error: 'Zapis dni od lutego do grudnia jest dostępny wyłącznie dla zweryfikowanych patronów i mecenasów Fundacji Christian Culture.',
         code: 'PATRON_REQUIRED'
@@ -1045,7 +1089,7 @@ export async function handleOrganizerApi(request, env, deps = {}) {
         if (!item || typeof item !== 'object') continue;
         const dateStr = item.entryDate;
         if (!isValidOrganizerDate(dateStr)) continue;
-        if (!isJanuary2027(dateStr) && !access.hasYearAccess) continue;
+        if (!isOpenFreeOrganizerDate(dateStr) && !access.hasYearAccess) continue;
         const existing = await db.prepare('SELECT entry_date FROM organizer_entries WHERE uid = ? AND entry_date = ? LIMIT 1').bind(uid, dateStr).first();
         if (existing && bodyRes.data.overwrite !== true) continue;
         const habits = parseHabits(item.habits);

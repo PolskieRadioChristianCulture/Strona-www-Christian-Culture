@@ -142,9 +142,16 @@ async function run() {
     // Distinct Kobieca class & copy + Horizontal book layout (1 tile per page, Strona 1 / 12 = rules)
     assert.equal(await page.evaluate(() => document.documentElement.classList.contains('edition-kobieta')), true);
     assert.match(await page.textContent('#welcomeHeading'), /Uczennico Jezusa/);
+    assert.equal(await page.textContent('#heroYearLabel'), '2026');
+    assert.match(await page.textContent('#activeDatePill'), /2026/);
     assert.equal(await page.isVisible('#organizerBookStage'), true);
     assert.equal(await page.locator('#organizerBookTrack .organizer-page-slide').count(), 12);
     assert.match(await page.textContent('#focusedTileIndicator'), /Strona 1 \/ 12/);
+
+    // Habit progress strip & book page navigation are moved into the Right ("Więcej") Drawer
+    assert.equal(await page.isVisible('#progressText'), false, '.app-top-strip must be hidden inside closed drawer');
+    assert.equal(await page.isVisible('.book-nav-bar'), false, '.book-nav-bar must be hidden inside closed drawer');
+    assert.equal(await page.evaluate(() => Boolean(document.querySelector('#rightOrganizerDrawer .app-top-strip') && document.querySelector('#rightOrganizerDrawer .book-nav-bar'))), true);
 
     assert.equal(await page.locator('#rightEdgeTabBtn').count(), 0, 'Duplicate #rightEdgeTabBtn must be removed');
     assert.equal((await page.textContent('#openRightOrganizerBtn')).trim(), '', '#openRightOrganizerBtn must be icon-only without Opcje text');
@@ -218,16 +225,33 @@ async function run() {
     assert.equal(await page.textContent('#bibleProgressPct'), '0%');
     await page.screenshot({ path: `${shotDir}/desktop_bible_ring_16x9.png`, fullPage: false });
 
-    // Open single page: Prayer (via tab strip)
+    // Open Right Drawer ("Więcej") -> verify progress bar + tab strip are visible there -> open Strona 2 (devotion for TODAY 2026-12-07)
+    await page.click('#openRightOrganizerBtn');
+    await page.waitForTimeout(180);
+    assert.equal(await page.isVisible('#progressText'), true);
+    assert.equal(await page.isVisible('.book-nav-bar'), true);
+    await page.click('.book-tab-btn[data-tile-id="devotion"]');
+    await page.click('#closeRightOrganizerBtn');
+    await page.waitForTimeout(450);
+    assert.match(await page.textContent('#focusedTileIndicator'), /Strona 2 \/ 12/);
+    await page.waitForFunction(() => /Dzień\s*68/i.test(document.getElementById('devotionStatusText')?.textContent || ''), { timeout: 5000 });
+
+    // Open single page: Prayer (via Więcej drawer tab strip)
+    await page.click('#openRightOrganizerBtn');
+    await page.waitForTimeout(150);
     await page.click('.book-tab-btn[data-tile-id="prayer"]');
+    await page.click('#closeRightOrganizerBtn');
     await page.waitForTimeout(450);
     assert.match(await page.textContent('#focusedTileIndicator'), /Strona 4 \/ 12/);
     await page.fill('#fieldPrayer', 'Panie, prowadź każdy krok w 2027 roku.');
     await page.click('[data-tile-panel="prayer"] [data-save-day-btn]');
     await page.waitForTimeout(180);
 
-    // Swipe/next page -> Habits & Tasks slide, check 3 habits
+    // Swipe/next page -> Habits & Tasks slide (via drawer #btnNextTile), check 3 habits
+    await page.click('#openRightOrganizerBtn');
+    await page.waitForTimeout(150);
     await page.click('#btnNextTile');
+    await page.click('#closeRightOrganizerBtn');
     await page.waitForTimeout(450);
     assert.match(await page.textContent('#focusedTileIndicator'), /Strona 5 \/ 12/);
     await page.click('input[data-habit-index="0"]');
@@ -237,11 +261,32 @@ async function run() {
     await page.waitForTimeout(180);
     assert.match(await page.textContent('#progressText'), /3 z 6/);
 
-    // Switch to Masculine edition (distinct CSS class, hero art & copy!)
+    // Verify LUMINA login personalization in Polish vocative ("Dzień dobry, Czarku!" / "Dzień dobry, Ewo!") + logout fallback
+    await page.evaluate(() => {
+      window.dispatchEvent(new CustomEvent('lumina-auth-state', {
+        detail: { user: { uid: 'u_ewa', displayName: 'Ewa Kowalska' }, profile: { displayName: 'Ewa Kowalska' } }
+      }));
+    });
+    await page.waitForTimeout(100);
+    assert.equal((await page.textContent('#welcomeHeading')).trim(), 'Dzień dobry, Ewo!');
+
     await page.click('#btnEditionMezczyzna');
-    await page.waitForTimeout(150);
-    assert.equal(await page.evaluate(() => document.documentElement.classList.contains('edition-mezczyzna')), true);
+    await page.evaluate(() => {
+      window.dispatchEvent(new CustomEvent('lumina-auth-state', {
+        detail: { user: { uid: 'u_czarek', displayName: 'Cezary Rogowski' }, profile: { displayName: 'Cezary Rogowski' } }
+      }));
+    });
+    await page.waitForTimeout(100);
+    assert.equal((await page.textContent('#welcomeHeading')).trim(), 'Dzień dobry, Czarku!');
+
+    await page.evaluate(() => {
+      window.dispatchEvent(new CustomEvent('lumina-auth-state', { detail: { user: null, profile: null } }));
+    });
+    await page.waitForTimeout(100);
     assert.match(await page.textContent('#welcomeHeading'), /Uczniu Jezusa/);
+
+    // Switch to Masculine edition hero check
+    assert.equal(await page.evaluate(() => document.documentElement.classList.contains('edition-mezczyzna')), true);
     assert.match(await page.getAttribute('#heroImgStart', 'src'), /hero-mezczyzna-start\.webp/);
     await page.click('#bottomDockNav [data-open-tile="rules"]');
     await page.waitForTimeout(450);
@@ -308,14 +353,58 @@ async function run() {
 
     // Reload preserves saved prayer & habits
     await page.reload({ waitUntil: 'domcontentloaded' });
+    await page.click('#openRightOrganizerBtn');
     await page.waitForSelector('.book-tab-btn[data-tile-id="prayer"]');
     await page.click('.book-tab-btn[data-tile-id="prayer"]');
+    await page.click('#closeRightOrganizerBtn');
     await page.waitForTimeout(450);
     assert.equal(await page.inputValue('#fieldPrayer'), 'Panie, prowadź każdy krok w 2027 roku.');
     assert.match(await page.textContent('#progressText'), /3 z 6/);
 
-    // Check Feb gate via Right Drawer nextMonthBtn + selecting day 1 -> tile-lock-box visible inside prayer slide
+    // Real LUMINA session + localStorage survives full page reload with Polish vocative ("Dzień dobry, Czarku!")
+    const luminaMockBody = `
+      const mockUser = { uid: 'u_czarek_real', displayName: 'Cezary Rogowski', email: 'czarek@example.com', isAnonymous: false, getIdToken: async () => '' };
+      const mockProfile = { uid: 'u_czarek_real', name: 'Cezary Rogowski', displayName: 'Cezary Rogowski', email: 'czarek@example.com' };
+      export const auth = { currentUser: mockUser };
+      export function getCurrentUser() { return mockUser; }
+      export function getCurrentProfile() { return mockProfile; }
+      export function getFirebaseAuthUser() { return mockUser; }
+      export async function waitForAuthReady() { return mockUser; }
+      export async function ensureDbReady() { return { auth }; }
+      export function onAuthChange(cb) { cb(mockUser, mockProfile); return () => {}; }
+      export async function loginWithGoogle() { return { user: mockUser, profile: mockProfile }; }
+      export async function syncUserAuthProfile() { return mockProfile; }
+      if (typeof window !== 'undefined') {
+        window.LuminaDB = { auth, getCurrentUser, getCurrentProfile, getFirebaseAuthUser, waitForAuthReady, ensureDbReady, onAuthChange };
+      }
+    `;
+    const luminaMockHandler = (route) => route.fulfill({
+      status: 200,
+      contentType: 'application/javascript; charset=utf-8',
+      body: luminaMockBody
+    });
+    await page.route('**/lumina-db.js*', luminaMockHandler);
+    await page.evaluate(() => {
+      localStorage.setItem('lumina_user_session', 'active');
+      localStorage.setItem('lumina_current_user', JSON.stringify({ uid: 'u_czarek_real', displayName: 'Cezary Rogowski', email: 'czarek@example.com' }));
+    });
+    await page.reload({ waitUntil: 'domcontentloaded' });
+    await page.waitForTimeout(200);
+    assert.equal((await page.textContent('#welcomeHeading')).trim(), 'Dzień dobry, Czarku!');
+    await page.unroute('**/lumina-db.js*', luminaMockHandler);
+    await page.evaluate(() => {
+      localStorage.removeItem('lumina_user_session');
+      localStorage.removeItem('lumina_current_user');
+    });
+    await page.reload({ waitUntil: 'domcontentloaded' });
     await page.click('#openRightOrganizerBtn');
+    await page.click('.book-tab-btn[data-tile-id="prayer"]');
+    await page.click('#closeRightOrganizerBtn');
+    await page.waitForTimeout(450);
+
+    // Check Feb 2027 gate via Right Drawer (Dec 2026 -> Jan 2027 -> Feb 2027) + selecting day 1 -> tile-lock-box visible inside prayer slide
+    await page.click('#openRightOrganizerBtn');
+    await page.click('#nextMonthBtn');
     await page.click('#nextMonthBtn');
     await page.click('#calendarGrid button.cal-day:first-of-type');
     await page.waitForTimeout(200);
