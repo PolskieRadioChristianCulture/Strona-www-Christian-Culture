@@ -1301,6 +1301,43 @@ button.rules-collapse-toggle {
   font-size: 0.85rem;
 }
 
+/* Przyciski przełączania stron < | > dla wersji na Windows / desktop */
+.desktop-page-arrows {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  margin: 14px auto 0;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--card-item-bg, var(--surface));
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+button.desktop-arrow-btn {
+  min-width: 68px;
+  min-height: 44px;
+  padding: 8px 20px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--accent);
+}
+
+button.desktop-arrow-btn:hover:not(:disabled) {
+  background: var(--accent-soft);
+  color: var(--accent-action);
+  border: 0;
+}
+
+.desktop-arrow-sep {
+  width: 1px;
+  height: 22px;
+  background: var(--line);
+  flex-shrink: 0;
+}
+
 /* Pierścień postępu rocznego (Strona 3 Biblia) */
 .mock-hero-ring-layout {
   align-items: flex-start;
@@ -1481,6 +1518,9 @@ button.mock-dark-row:hover {
     z-index: 3;
     overflow-y: visible;
     padding: 16px 14px 20px;
+  }
+  .desktop-page-arrows {
+    display: none !important;
   }
   .right-edge-drawer {
     inset: 0;

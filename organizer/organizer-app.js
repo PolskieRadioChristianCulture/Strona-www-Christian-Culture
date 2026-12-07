@@ -15,13 +15,14 @@ import {
   getDailyBiblePlanSlice,
   getSabbathNotice,
   getWarsawClockInfo
-} from './organizer-plan.js?v=20261207_16';
-import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_16';
+} from './organizer-plan.js?v=20261207_17';
+import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_17';
 
 const LOCAL_DAY_PREFIX = 'cc-organizer-2027:day:';
 const LOCAL_MONTH_PREFIX = 'cc-organizer-2027:month:';
 const LOCAL_GOALS_KEY = 'cc-organizer-2027:goals';
 const LOCAL_PREF_KEY = 'cc-organizer-2027:prefs';
+const LOCAL_IMPORT_DISMISSED_KEY = 'cc-organizer-2027:import-dismissed';
 const RADIO_LIVE_STREAM_URL = 'https://stream.zeno.fm/vz96pvl3pnktv';
 
 const TILE_CATALOG = Object.freeze([
@@ -343,6 +344,14 @@ function hasLocalLuminaSessionHint() {
   return false;
 }
 
+function hasMeaningfulDayContent(val) {
+  if (!val || typeof val !== 'object') return false;
+  if (val.bibleDone || val.task1Done || val.task2Done || val.task3Done) return true;
+  if (Array.isArray(val.habits) && val.habits.some(Boolean)) return true;
+  const textFields = ['reflection', 'prayer', 'gratitude', 'task1', 'task2', 'task3', 'service', 'family', 'finance', 'growth', 'evening'];
+  return textFields.some((k) => typeof val[k] === 'string' && val[k].trim().length > 0);
+}
+
 function listLocalJanuaryEntries() {
   const out = [];
   try {
@@ -352,10 +361,46 @@ function listLocalJanuaryEntries() {
       const dateStr = k.slice(LOCAL_DAY_PREFIX.length);
       if (!isOpenFreeOrganizerDate(dateStr)) continue;
       const val = readStorageJson(k);
-      if (val && typeof val === 'object') out.push({ entryDate: dateStr, ...val });
+      if (hasMeaningfulDayContent(val)) out.push({ entryDate: dateStr, ...val });
     }
   } catch {}
   return out.sort((a, b) => a.entryDate.localeCompare(b.entryDate));
+}
+
+function computeLocalEntriesFingerprint(entries) {
+  try {
+    return JSON.stringify(entries.map((e) => [
+      e.entryDate,
+      Boolean(e.bibleDone),
+      e.reflection || '',
+      e.prayer || '',
+      e.gratitude || '',
+      e.task1 || '',
+      e.task2 || '',
+      e.task3 || '',
+      Boolean(e.task1Done),
+      Boolean(e.task2Done),
+      Boolean(e.task3Done),
+      Array.isArray(e.habits) ? e.habits.map(Boolean) : [],
+      e.service || '',
+      e.family || '',
+      e.finance || '',
+      e.growth || '',
+      e.evening || ''
+    ]));
+  } catch {
+    return String(entries.length);
+  }
+}
+
+function isLocalImportDismissedFor(entries) {
+  if (state.importDismissed) return true;
+  if (!entries.length) return true;
+  try {
+    return localStorage.getItem(LOCAL_IMPORT_DISMISSED_KEY) === computeLocalEntriesFingerprint(entries);
+  } catch {
+    return false;
+  }
 }
 
 function currentMonthMeta() {
@@ -1160,7 +1205,7 @@ function updateAuthUi() {
   }
 
   const localJan = listLocalJanuaryEntries();
-  el('localImportBanner').hidden = !(state.auth.authenticated && localJan.length > 0 && !state.importDismissed);
+  el('localImportBanner').hidden = !(state.auth.authenticated && localJan.length > 0 && !isLocalImportDismissedFor(localJan));
 }
 
 async function fetchDevotionForDate(dateStr) {
@@ -1643,20 +1688,39 @@ async function handleDeleteCloudAccountData() {
 async function handleExplicitImportLocal() {
   const entries = listLocalJanuaryEntries();
   if (entries.length === 0 || !state.auth.authenticated) return;
+  const btn = el('btnConfirmImportLocal');
+  if (btn) btn.disabled = true;
   try {
     const resp = await apiFetch('/api/organizer/import-local', {
       method: 'POST',
       body: JSON.stringify({ explicitConsent: true, overwrite: false, entries })
     });
     if (resp.ok) {
-      const res = await resp.json();
+      const res = await resp.json().catch(() => ({ importedCount: 0 }));
+      try {
+        for (const item of entries) {
+          localStorage.removeItem(LOCAL_DAY_PREFIX + item.entryDate);
+        }
+        localStorage.removeItem(LOCAL_IMPORT_DISMISSED_KEY);
+      } catch {}
       state.importDismissed = true;
       el('localImportBanner').hidden = true;
-      setSaveStatusText(`Przeniesiono wpisy ze stycznia na Twoje konto (${res.importedCount}).`);
+      setSaveStatusText(
+        res.importedCount > 0
+          ? `Przeniesiono lokalne wpisy na Twoje konto (${res.importedCount}).`
+          : 'Wpisy są już zapisane na Twoim koncie — wyczyszczono lokalną kopię.'
+      );
       await loadCurrentMonthAndDay();
+    } else {
+      const err = await resp.json().catch(() => ({}));
+      const msg = err.error || `Nie udało się przenieść notatek (HTTP ${resp.status}).`;
+      setSaveStatusText(msg);
+      alert(msg);
     }
   } catch {
     alert('Import nie powiódł się.');
+  } finally {
+    if (btn) btn.disabled = false;
   }
 }
 
@@ -1934,8 +1998,29 @@ function wireEvents() {
   el('btnDownloadFullPdf').addEventListener('click', handleDownloadFullPdf);
   el('btnConfirmImportLocal').addEventListener('click', handleExplicitImportLocal);
   el('btnDismissImportLocal').addEventListener('click', () => {
+    const entries = listLocalJanuaryEntries();
+    try {
+      localStorage.setItem(LOCAL_IMPORT_DISMISSED_KEY, computeLocalEntriesFingerprint(entries));
+    } catch {}
     state.importDismissed = true;
     el('localImportBanner').hidden = true;
+  });
+
+  // Przyciski strzałek < | > dla Windows / desktop na wszystkich 12 stronach organizera
+  const desktopArrowsTpl = document.querySelector('[data-tile-panel="rules"] .desktop-page-arrows');
+  if (desktopArrowsTpl) {
+    document.querySelectorAll('.organizer-page-slide:not([data-tile-panel="rules"]) .mock-card-zone').forEach((zone) => {
+      if (!zone.querySelector('.desktop-page-arrows')) {
+        zone.appendChild(desktopArrowsTpl.cloneNode(true));
+      }
+    });
+  }
+  document.querySelectorAll('[data-page-step]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const step = Number(btn.dataset.pageStep);
+      if (step < 0) el('btnPrevTile').click();
+      else if (step > 0) el('btnNextTile').click();
+    });
   });
 
   document.querySelectorAll('#organizerBookTrack [data-field]').forEach((node) => {

@@ -338,6 +338,29 @@ async function run() {
     await page.evaluate(() => window.scrollTo(0, 0));
     await page.waitForTimeout(80);
 
+    // Verify desktop < | > page-switching arrows sit cleanly below Zasady ogólne & switch slides
+    const desktopArrowsMetrics = await page.evaluate(() => {
+      const group = document.querySelector('[data-tile-panel="rules"] .desktop-page-arrows');
+      const rulesBtn = document.getElementById('btnToggleRulesDetails');
+      const gRect = group?.getBoundingClientRect();
+      const rRect = rulesBtn?.getBoundingClientRect();
+      const steps = [...(group?.querySelectorAll('[data-page-step]') || [])].map((b) => b.dataset.pageStep);
+      return {
+        visible: Boolean(gRect && gRect.width >= 100 && gRect.height >= 44),
+        belowRules: Boolean(gRect && rRect && gRect.top >= rRect.bottom - 1),
+        steps
+      };
+    });
+    assert.equal(desktopArrowsMetrics.visible, true, 'Desktop < | > page arrows must be visible below Zasady ogólne');
+    assert.equal(desktopArrowsMetrics.belowRules, true, 'Desktop < | > arrows must appear directly below #btnToggleRulesDetails');
+    assert.deepEqual(desktopArrowsMetrics.steps, ['-1', '1']);
+    await page.click('[data-tile-panel="rules"] .desktop-page-arrows [data-page-step="1"]');
+    await page.waitForTimeout(450);
+    assert.match(await page.textContent('#focusedTileIndicator'), /Strona 2 \/ 12/);
+    await page.click('[data-tile-panel="devotion"] .desktop-page-arrows [data-page-step="-1"]');
+    await page.waitForTimeout(450);
+    assert.match(await page.textContent('#focusedTileIndicator'), /Strona 1 \/ 12/);
+
     // Check Bottom Dock jump -> Biblia ring & live progress ring calculation
     await page.click('#bottomDockNav [data-open-tile="biblePlan"]');
     await page.waitForTimeout(450);
@@ -655,6 +678,7 @@ async function run() {
         assert.ok(mobHeroMetrics.scrollHeight <= 1300, `Mobile Strona 1 should have no large blank gap, scrollHeight=${mobHeroMetrics.scrollHeight}`);
         assert.ok(mobHeroMetrics.titleRatio < 0.2, `Mobile title must sit at top, ratio=${mobHeroMetrics.titleRatio}`);
         assert.ok(mobHeroMetrics.subRatio > 0.58, `Mobile subtitle must sit below face at bottom, ratio=${mobHeroMetrics.subRatio}`);
+        assert.equal(await p.isVisible('[data-tile-panel="rules"] .desktop-page-arrows'), false, 'Desktop < | > page arrows must stay hidden on mobile');
         await p.screenshot({ path: `${shotDir}/mobile_360_kobieta_9x16.png`, fullPage: false });
         // Z Biblią za pan brat (Strona 2) on 9:16 phone
         await openDrawerPanel(p, 'pages');
@@ -708,6 +732,91 @@ async function run() {
       }
       await ctx.close();
       results.push({ viewport: `${vp.w}x${vp.h}`, status: 'PASS', scrollWidth: metrics.scrollWidth });
+    }
+
+    // 2b. Local notes import banner persistence across reloads
+    {
+      const impCtx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+      await impCtx.addInitScript(() => {
+        window.__CC_ORGANIZER_TEST_TOKEN = 'test-token';
+      });
+      const impPage = await impCtx.newPage();
+      await impPage.route('https://**/*', (route) => {
+        const u = route.request().url();
+        if (u.includes('fonts.googleapis.com') || u.includes('fonts.gstatic.com') || u.includes('googletagmanager.com')) {
+          return route.abort();
+        }
+        return route.continue();
+      });
+      await impPage.route('**/api/organizer/**', (route) => {
+        const urlObj = new URL(route.request().url());
+        const json = (obj, status = 200) => route.fulfill({
+          status,
+          contentType: 'application/json; charset=utf-8',
+          body: JSON.stringify(obj)
+        });
+        if (urlObj.pathname === '/api/organizer/bootstrap') {
+          return json({
+            authenticated: true,
+            user: { uid: 'u_test_local', name: 'Cezary Rogowski', email: 'test@polskieradio.cc' },
+            access: { hasYearAccess: false, tier: 'free', revoked: false, expired: false },
+            csrfToken: 'csrf_test',
+            preferences: { edition: 'mezczyzna', onboardingDone: true }
+          });
+        }
+        if (urlObj.pathname === '/api/organizer/import-local') {
+          return json({ ok: true, importedCount: 1 });
+        }
+        if (urlObj.pathname === '/api/organizer/month') {
+          return json({ ok: true, entries: [], month: null, editable: true });
+        }
+        if (urlObj.pathname === '/api/organizer/goals') {
+          return json({ ok: true, goals: {} });
+        }
+        if (urlObj.pathname === '/api/organizer/devotion') {
+          return json({ ok: true, published: false });
+        }
+        return json({ ok: true });
+      });
+
+      // (a) Empty local entry must NOT trigger #localImportBanner
+      await impPage.goto(`${baseUrl}/organizer`, { waitUntil: 'domcontentloaded' });
+      await impPage.evaluate(() => {
+        localStorage.setItem('cc-organizer-2027:day:2027-01-05', JSON.stringify({ reflection: '   ', bibleDone: false }));
+      });
+      await impPage.reload({ waitUntil: 'domcontentloaded' });
+      await impPage.waitForTimeout(350);
+      assert.equal(await impPage.isVisible('#localImportBanner'), false, 'Empty local entry must not show #localImportBanner');
+
+      // (b) Meaningful entry triggers banner -> "Pomiń" hides it permanently across reload
+      await impPage.evaluate(() => {
+        localStorage.setItem('cc-organizer-2027:day:2027-01-05', JSON.stringify({ reflection: 'Notatka ze stycznia', bibleDone: true }));
+      });
+      await impPage.reload({ waitUntil: 'domcontentloaded' });
+      await impPage.waitForSelector('#localImportBanner:not([hidden])', { timeout: 5000 });
+      await impPage.click('#btnDismissImportLocal');
+      await impPage.waitForTimeout(150);
+      assert.equal(await impPage.isVisible('#localImportBanner'), false);
+      await impPage.reload({ waitUntil: 'domcontentloaded' });
+      await impPage.waitForTimeout(350);
+      assert.equal(await impPage.isVisible('#localImportBanner'), false, 'Dismissed import banner must stay hidden after reload');
+
+      // (c) "Przenieś na konto" imports, deletes local key & stays hidden after reload
+      await impPage.evaluate(() => {
+        localStorage.removeItem('cc-organizer-2027:import-dismissed');
+      });
+      await impPage.reload({ waitUntil: 'domcontentloaded' });
+      await impPage.waitForSelector('#localImportBanner:not([hidden])', { timeout: 5000 });
+      await impPage.click('#btnConfirmImportLocal');
+      await impPage.waitForTimeout(300);
+      assert.equal(await impPage.isVisible('#localImportBanner'), false);
+      assert.equal(await impPage.evaluate(() => localStorage.getItem('cc-organizer-2027:day:2027-01-05')), null, 'Imported local note key must be cleared from localStorage');
+      await impPage.reload({ waitUntil: 'domcontentloaded' });
+      await impPage.waitForTimeout(350);
+      assert.equal(await impPage.isVisible('#localImportBanner'), false, 'Imported local note banner must not reappear after reload');
+
+      await impCtx.close();
+      results.push({ check: 'local_import_banner_persistence', status: 'PASS' });
     }
 
     // 3. Direct asset block check
