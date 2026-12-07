@@ -79,3 +79,25 @@ test('okno „Pokoje i działania” w jasnym motywie: białe tło, ciemny tekst
   assert.match(css, /\[data-lumina-theme="light"\] body #lumiMoreRooms#lumiMoreRooms \.lumi-more-items>button\{[\s\S]*?background:#F8FAFC!important;color:#0F172A!important/);
   assert.match(page, /lumi-messenger-design\.css\?v=(?:20261201_okno1|20261202_cinema1|20261203_mess[1-5]|20261203_public_shortcut|20261203_hub5)/);
 });
+
+test('jedna biała wersja LUMI MESS wszędzie (L0 07.12.2026): brak przełącznika dark, wszystkie powierzchnie kierują do /mess', async () => {
+  const { renderLumiPage } = await import('./lumi-page.mjs');
+  const html = renderLumiPage(fs.readFileSync('lumina.html', 'utf8'));
+  assert.match(html, /data-lumina-theme="light"/);
+  assert.ok(!html.includes('id="lumiChatTheme"'), 'w ustawieniach /mess nie ma już przełącznika na starą ciemną wersję');
+  assert.match(html, /lumiRoot\.dataset\.luminaTheme = 'light'/);
+
+  const integration = fs.readFileSync('js/cc-chat-integration.js', 'utf8');
+  assert.match(integration, /#ccUnifiedChatHost\{[^}]*background:#ffffff/);
+  assert.match(integration, /function guardLegacyDirectModal/);
+  assert.match(integration, /addEventListener\('DOMContentLoaded', bindEntries/);
+
+  const fab = fs.readFileSync('components/cc-global-chat-button.js', 'utf8');
+  assert.match(fab, /function openCanonicalWhiteMess/);
+  assert.match(fab, /if \(openCanonicalWhiteMess\(\{ tab: 'public' \}\)\) return;/);
+
+  for (const surface of ['lumina.html', 'lumina-tablica.html', 'lumina-tablica-light.html', 'lumina-profile.html', 'lumina.cezaryrgowski.html', 'lumina.wiolettarogowska.html']) {
+    const src = fs.readFileSync(surface, 'utf8');
+    assert.match(src, /cc-chat-integration\.js\?v=20261207_white1/, `${surface} musi ładować aktualny cc-chat-integration.js`);
+  }
+});

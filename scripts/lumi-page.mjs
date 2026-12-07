@@ -25,13 +25,10 @@ export function renderLumiPage(html) {
     .replace(/<div class="chat-header-logo-icon">\s*<i class="fa-solid fa-comments"><\/i>\s*<\/div>/, '<div class="chat-header-logo-icon lumi-mess-logo"><img src="/images/chat/lumi-mess-logo-96.webp" alt="" width="40" height="40"></div>')
     .replace('<h3>LUMI Messenger</h3>', '<h3>LUMI MESS</h3>')
     .replace('LUMI Messenger &bull; Konfiguracja i Konto', 'LUMI MESS &bull; Ustawienia i konto')
-    .replace(/\/js\/cc-chat-integration\.js\?v=[\w-]+/g, '/js/cc-chat-integration.js?v=20261120_prayer40dm')
+    .replace(/\/js\/cc-chat-integration\.js\?v=[\w-]+/g, '/js/cc-chat-integration.js?v=20261207_white1')
     .replace(/(<form id="publicChatForm"[^>]*>[\s\S]*?<\/form>)/, '$1<a class="lumi-public-login" href="/lumina?action=login">Zaloguj się, aby napisać na czacie</a>')
     .replace('<button id="btnChatSettingsModal"', '<button id="btnLumiPublicChat" type="button" class="chat-header-more-btn" aria-label="Czat ogólny" title="Czat ogólny"><i class="fa-solid fa-comments" aria-hidden="true"></i></button><button id="btnChatHeaderMore" type="button" class="chat-header-more-btn" aria-expanded="false" aria-label="Radio, rozmowy i opcje pokoju" title="Radio, rozmowy i opcje pokoju"><span aria-hidden="true">⋯</span></button><button id="btnChatSettingsModal"')
-    .replace('<!-- Profile Summary Card -->', `<div class="lumi-theme-setting">
-      <label for="lumiChatTheme">Kolor aplikacji</label>
-      <select id="lumiChatTheme"><option value="light">Biały</option><option value="dark">Ciemny</option></select>
-    </div>
+    .replace('<!-- Profile Summary Card -->', `<!-- Jedna biała wersja LUMI MESS (decyzja L0 2026-12-07) -->
     <!-- Profile Summary Card -->`)
     .replace('</head>', `<script>
 const lumiRoot = document.documentElement;
@@ -46,19 +43,11 @@ try {
     history.replaceState(history.state, '', location.pathname + location.search);
   }
 } catch(e) {}
+// Decyzja L0 (2026-12-07): wszędzie jedna biała wersja LUMI MESS — czyścimy ewentualny stary zapis „dark”.
+lumiRoot.dataset.luminaTheme = 'light';
 try {
-  if (localStorage.getItem('lumi_messenger_theme') === 'dark') lumiRoot.dataset.luminaTheme = 'dark';
+  if (localStorage.getItem('lumi_messenger_theme') === 'dark') localStorage.removeItem('lumi_messenger_theme');
 } catch(e) {}
-document.addEventListener('DOMContentLoaded', () => {
-  const theme = document.getElementById('lumiChatTheme');
-  if (!theme) return;
-  theme.value = lumiRoot.dataset.luminaTheme;
-  theme.addEventListener('change', () => {
-    const value = theme.value === 'dark' ? 'dark' : 'light';
-    lumiRoot.dataset.luminaTheme = value;
-    try { localStorage.setItem('lumi_messenger_theme', value); } catch(e) {}
-  });
-});
 </script>
 <style>html.cc-mess-embedded #lumiLanding,html.cc-mess-embedded #lumiIntroOverlay{display:none!important}
 #lumiBoot{display:none}

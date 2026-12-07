@@ -5663,10 +5663,48 @@
       window.visualViewport.addEventListener('scroll', syncGlobalChatViewportHeight);
     }
 
+    function openCanonicalWhiteMess(opts) {
+      if (isCanonicalMessenger) return false;
+      const overlayEl = document.getElementById('ccGlobalChatOverlay');
+      const closeOverlay = () => {
+        if (!overlayEl) return;
+        overlayEl.classList.remove('is-open');
+        overlayEl.setAttribute('aria-hidden', 'true');
+        syncChatOverlayTopLayer(overlayEl, false, false);
+      };
+      if (window.CCUnifiedChat && typeof window.CCUnifiedChat.open === 'function') {
+        closeOverlay();
+        window.CCUnifiedChat.open(opts || { tab: 'public' });
+        return true;
+      }
+      if (typeof window !== 'undefined' && window.location && /^https?:$/.test(window.location.protocol) && window.location.hostname !== 'example.invalid') {
+        closeOverlay();
+        if (!document.getElementById('ccChatIntegrationScript')) {
+          const s = document.createElement('script');
+          s.id = 'ccChatIntegrationScript';
+          s.src = '/js/cc-chat-integration.js?v=20261207_white1';
+          s.onload = () => {
+            if (window.CCUnifiedChat && typeof window.CCUnifiedChat.open === 'function') window.CCUnifiedChat.open(opts || { tab: 'public' });
+            else window.location.href = '/mess';
+          };
+          s.onerror = () => { window.location.href = '/mess'; };
+          document.head.appendChild(s);
+        } else {
+          setTimeout(() => {
+            if (window.CCUnifiedChat && typeof window.CCUnifiedChat.open === 'function') window.CCUnifiedChat.open(opts || { tab: 'public' });
+            else window.location.href = '/mess';
+          }, 150);
+        }
+        return true;
+      }
+      return false;
+    }
+
     function openChat() {
       hideTeaserImmediately();
       const fabWrapCurrent = (btn && typeof btn.closest === 'function' ? btn.closest('.cc-chat-fab-wrap') : null) || document.getElementById('ccGlobalChatFab');
       if (fabWrapCurrent) fabWrapCurrent.classList.remove('has-unread-message');
+      if (openCanonicalWhiteMess({ tab: 'public' })) return;
       syncChatOverlayTopLayer(overlay, true, true);
       overlay.classList.add('is-open');
       overlay.setAttribute('aria-hidden', 'false');
@@ -8152,14 +8190,18 @@
   // Eksport globalnego API
   window.CCGlobalChat = {
     open: function (targetTab, targetPartnerId) {
-      if (!isCanonicalMessenger && window.CCUnifiedChat && targetPartnerId && targetPartnerId !== 'cc-assistant' && !String(targetPartnerId).startsWith('asystentka-')) {
+      if (!isCanonicalMessenger && window.CCUnifiedChat && typeof window.CCUnifiedChat.open === 'function') {
         const overlay = document.getElementById('ccGlobalChatOverlay');
         if (overlay) {
           overlay.classList.remove('is-open');
           overlay.setAttribute('aria-hidden', 'true');
           syncChatOverlayTopLayer(overlay, false, false);
         }
-        window.CCUnifiedChat.open({ tab: targetTab === 'members' ? 'private' : 'public', partner: targetPartnerId });
+        const isAsst = targetTab === 'assistant' || targetPartnerId === 'cc-assistant' || (targetPartnerId && String(targetPartnerId).startsWith('asystentka-'));
+        const req = isAsst
+          ? { tab: 'assistant', assistant: 'cc', assistantId: targetPartnerId && String(targetPartnerId).startsWith('asystentka-') ? targetPartnerId : undefined }
+          : { tab: targetTab === 'members' || targetTab === 'private' ? 'private' : 'public', ...(targetPartnerId && targetPartnerId !== 'public' ? { partner: targetPartnerId } : {}) };
+        window.CCUnifiedChat.open(req);
         return;
       }
       if (typeof revealFabController === 'function') {
