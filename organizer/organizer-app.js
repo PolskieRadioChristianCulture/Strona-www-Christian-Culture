@@ -15,9 +15,9 @@ import {
   getDailyBiblePlanSlice,
   getSabbathNotice,
   getWarsawClockInfo
-} from './organizer-plan.js?v=20261207_24';
-import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_24';
-import { initOrganizerExtensions } from './organizer-extensions.js?v=20261207_24';
+} from './organizer-plan.js?v=20261207_27';
+import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_27';
+import { initOrganizerExtensions } from './organizer-extensions.js?v=20261207_27';
 import {
   getOrganizerLocale,
   ot,
@@ -25,7 +25,7 @@ import {
   getOrganizerWeekdayShorts,
   getOrganizerHabitLabels,
   applyOrganizerDomTranslations
-} from './organizer-i18n.js?v=20261207_24';
+} from './organizer-i18n.js?v=20261207_27';
 
 const LOCAL_DAY_PREFIX = 'cc-organizer-2027:day:';
 const LOCAL_MONTH_PREFIX = 'cc-organizer-2027:month:';
@@ -2180,9 +2180,11 @@ function wireEvents() {
       if (candidate) state.auth.localDisplayName = String(candidate).trim();
     } else if (det && det.user === null) {
       state.auth.eventUser = null;
-      state.auth.localDisplayName = '';
-      state.auth.authenticated = false;
-      state.auth.name = '';
+      if (!window.__CC_ORGANIZER_TEST_TOKEN) {
+        state.auth.localDisplayName = '';
+        state.auth.authenticated = false;
+        state.auth.name = '';
+      }
     } else {
       const snap = resolveLocalLuminaSnapshot();
       state.auth.localDisplayName = snap.name || '';

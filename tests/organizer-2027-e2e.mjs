@@ -1336,7 +1336,7 @@ async function run() {
 
       // PWA manifest & SW links present
       const manifestHref = await v2Page.getAttribute('link[rel="manifest"]', 'href');
-      assert.equal(manifestHref, '/manifest-organizer.json');
+      assert.match(manifestHref || '', /^\/manifest-organizer\.json(\?v=|$)/);
 
       // Open Tile 9: add timed event, verify calendar dot & Week grid
       await v2Page.click('#bottomDockNav [data-open-tile="yearCal"]');
@@ -1615,6 +1615,52 @@ async function run() {
         assert.equal(infoCheck.floatingCount, 0);
         await ep.screenshot({ path: `${shotDir}/organizer_info_modal.png`, fullPage: false });
         await ep.click('#ekoccInfoCloseBtn');
+
+        // Verify Right Drawer bottom App Share Banner (light mode preview) + Reminders/Google Calendar panel
+        await ep.evaluate(() => {
+          document.documentElement.classList.remove('dark');
+          document.getElementById('ccFabHiddenToast')?.remove?.();
+        });
+        await ep.click('#openRightOrganizerBtn');
+        await ep.waitForSelector('#drawerShareAppBanner', { timeout: 5000 });
+        await ep.evaluate(() => {
+          document.getElementById('drawerShareAppBanner')?.scrollIntoView({ block: 'end' });
+        });
+        await ep.waitForTimeout(160);
+        const shareBannerCheck = await ep.evaluate(() => {
+          const menu = document.getElementById('drawerMenuView');
+          const b = document.getElementById('drawerShareAppBanner');
+          return {
+            isLastChild: menu?.lastElementChild === b,
+            hasWa: Boolean(document.getElementById('btnDrawerShareAppWa')?.getAttribute('href')?.startsWith('https://wa.me/')),
+            hasShare: Boolean(document.getElementById('btnDrawerShareApp')),
+            hasCopy: Boolean(document.getElementById('btnDrawerCopyAppLink')),
+            noOverflow: menu ? (menu.scrollWidth <= menu.clientWidth + 1) : false
+          };
+        });
+        assert.equal(shareBannerCheck.isLastChild, true);
+        assert.equal(shareBannerCheck.hasWa, true);
+        assert.equal(shareBannerCheck.hasShare, true);
+        assert.equal(shareBannerCheck.hasCopy, true);
+        assert.equal(shareBannerCheck.noOverflow, true);
+        await ep.click('#btnDrawerCopyAppLink');
+        await ep.waitForSelector('#drawerShareAppStatus:not([hidden])', { timeout: 3000 });
+        await ep.screenshot({ path: `${shotDir}/drawer_menu_share_banner_light.png`, fullPage: false });
+
+        await ep.click('#drawerMenuView [data-drawer-open="reminders"]');
+        await ep.waitForSelector('#btnDrawerGcalQuickAdd', { timeout: 4000 });
+        const drawerGcalCheck = await ep.evaluate(() => ({
+          quickAdd: Boolean(document.getElementById('btnDrawerGcalQuickAdd')),
+          ics: Boolean(document.getElementById('btnDrawerDownloadIcs')),
+          apiSync: Boolean(document.getElementById('btnDrawerGcalSync')),
+          hintText: document.getElementById('drawerGcalVerifyHint')?.textContent || ''
+        }));
+        assert.equal(drawerGcalCheck.quickAdd, true);
+        assert.equal(drawerGcalCheck.ics, true);
+        assert.equal(drawerGcalCheck.apiSync, true);
+        assert.match(drawerGcalCheck.hintText, /Zaawansowane/);
+        await ep.screenshot({ path: `${shotDir}/drawer_reminders_gcal_mobile.png`, fullPage: false });
+
         assert.deepEqual(epErrs, []);
         await edgeCtx.close();
       }

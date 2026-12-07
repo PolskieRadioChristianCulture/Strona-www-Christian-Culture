@@ -8,7 +8,7 @@ import {
   ot,
   getOrganizerWeekdayShorts,
   getOrganizerHabitLabels
-} from './organizer-i18n.js?v=20261207_24';
+} from './organizer-i18n.js?v=20261207_27';
 
 const LOCAL_EVENTS_KEY = 'cc-organizer-2027:events:v1';
 const LOCAL_REMINDERS_KEY = 'cc-organizer-2027:reminders:v1';
@@ -465,10 +465,28 @@ export function initOrganizerExtensions(ctx) {
     }, 800);
   }
 
-  // ---- Google Calendar Two-Way Sync ----
+  // ---- Google Calendar Two-Way Sync + Warning-Free 1-Click Flow ----
+  const GCAL_REDIRECT_FLAG = 'cc-organizer-gcal-redirect-pending';
+  const APP_SHARE_URL = 'https://polskieradio.cc/aplikacje/organizer/';
+
+  function setGcalStatusMessage(msg) {
+    ['gcalSyncStatusText', 'drawerGcalStatusText'].forEach((id) => {
+      const node = document.getElementById(id);
+      if (node) node.textContent = msg;
+    });
+  }
+
   async function ensureGcalEngine() {
+    if (!window.luminaAuth && !window.firebaseAuth) {
+      try {
+        const dbMod = await import('/lumina-db.js?v=20261013_notifsafe1');
+        if (typeof dbMod?.ensureDbReady === 'function') {
+          await Promise.race([dbMod.ensureDbReady(), new Promise((r) => setTimeout(r, 2500))]);
+        }
+      } catch {}
+    }
     if (gcalEngine) return gcalEngine;
-    const mod = await import('/js/holos-calendar-sync.js');
+    const mod = await import('/js/holos-calendar-sync.js?v=20261207_27');
     gcalEngine = mod.holosCalendar || mod.default;
     if (gcalEngine && typeof gcalEngine.init === 'function') {
       await gcalEngine.init();
@@ -504,25 +522,109 @@ export function initOrganizerExtensions(ctx) {
   const cachedGcal = readJson(LOCAL_GCAL_CACHE_KEY, []);
   if (Array.isArray(cachedGcal)) gcalEvents = cachedGcal;
 
+  function openQuickAddGoogleCalendar() {
+    const dateStr = currentDateStr();
+    const dayEvs = eventsForDate(dateStr).filter((e) => e.source !== 'google');
+    const first = dayEvs[0];
+    const parsed = parseOrganizerDate(dateStr);
+    const slice = parsed ? getDailyBiblePlanSlice(Math.min(365, Math.max(1, parsed.dayIndex || 1))) : null;
+    const isFriday = parsed?.weekday === 5;
+    const templateEv = first || {
+      eventDate: dateStr,
+      startTime: isFriday ? (reminderPrefs.sabbathTime || '15:00') : (reminderPrefs.morningTime || '07:00'),
+      endTime: isFriday ? '16:00' : defaultEndTime(reminderPrefs.morningTime || '07:00'),
+      allDay: false,
+      title: isFriday
+        ? 'Przygotowanie do Szabatu — Bliżej Boga'
+        : `Bliżej Boga: ${slice?.text || 'Plan dnia i czytanie Biblii'}`,
+      notes: 'Dodano z Organizera Bliżej Boga (https://polskieradio.cc/organizer/)'
+    };
+    const url = buildGoogleCalendarTemplateUrl(templateEv);
+    try {
+      window.open(url, '_blank', 'noopener,noreferrer');
+    } catch {
+      window.location.href = url;
+    }
+    trackOrganizerEvent?.('organizer_gcal_quick_add', { date: dateStr });
+  }
+
+  function downloadWeekAndSabbathIcs() {
+    const dateStr = currentDateStr();
+    const parsed = parseOrganizerDate(dateStr);
+    const sundayStr = parsed ? addDaysYmd(dateStr, -parsed.weekday) : dateStr;
+    const batch = [];
+    for (let i = 0; i < 7; i++) {
+      const dStr = addDaysYmd(sundayStr, i);
+      for (const ev of eventsForDate(dStr)) batch.push(ev);
+      const slice = getDailyBiblePlanSlice(parsed ? Math.min(365, Math.max(1, (parseOrganizerDate(dStr)?.dayIndex || 1))) : 1);
+      if (slice) {
+        batch.push({
+          id: `bible-${dStr}`,
+          eventDate: dStr,
+          title: `Czytanie Biblii: ${slice.text}`,
+          startTime: reminderPrefs.morningTime || '07:00',
+          endTime: defaultEndTime(reminderPrefs.morningTime || '07:00'),
+          allDay: false,
+          category: 'modlitwa',
+          reminderMinutes: 0
+        });
+      }
+      if (i === 5) {
+        batch.push({
+          id: `sabbath-prep-${dStr}`,
+          eventDate: dStr,
+          title: 'Przygotowanie do Szabatu (Christian Culture)',
+          startTime: reminderPrefs.sabbathTime || '15:00',
+          endTime: '16:00',
+          allDay: false,
+          category: 'szabat',
+          reminderMinutes: 15
+        });
+      }
+    }
+    downloadFile(`blizej-boga-tydzien-${sundayStr}.ics`, buildIcsContent(batch));
+    trackOrganizerEvent?.('organizer_ics_download', { weekStart: sundayStr });
+  }
+
   async function syncWithGoogleCalendar() {
-    const statusEl = document.getElementById('gcalSyncStatusText');
-    if (statusEl) statusEl.textContent = 'Łączenie z Kalendarzem Google…';
+    setGcalStatusMessage(ot('gcalConnecting'));
     try {
       const engine = await ensureGcalEngine();
       if (engine.status !== 'CONNECTED' && typeof engine.connect === 'function') {
-        await engine.connect();
+        try { sessionStorage.setItem(GCAL_REDIRECT_FLAG, '1'); } catch {}
+        const connRes = await engine.connect();
+        if (connRes?.isRedirecting) return;
       }
-      if (typeof engine.fullSync === 'function') {
-        await engine.fullSync();
+      try { sessionStorage.removeItem(GCAL_REDIRECT_FLAG); } catch {}
+      if (typeof engine.syncEvents === 'function') {
+        await engine.syncEvents(true);
       }
       mapGcalExternalEvents(engine.events || []);
       renderCalendarExtras();
       renderMonthSelectorAndCalendar();
-      if (statusEl) statusEl.textContent = `Połączono z Kalendarzem Google • zdarzeń: ${gcalEvents.length}`;
+      setGcalStatusMessage(ot('gcalSyncedCount', { count: gcalEvents.length }));
       trackOrganizerEvent?.('organizer_gcal_sync', { count: gcalEvents.length });
     } catch (err) {
-      if (statusEl) statusEl.textContent = err?.message || 'Połączenie z Kalendarzem Google zostało przerwane lub wymaga zgody.';
+      try { sessionStorage.removeItem(GCAL_REDIRECT_FLAG); } catch {}
+      setGcalStatusMessage(err?.message || ot('gcalPrivacyNote'));
     }
+  }
+
+  async function recoverPendingGcalRedirectSync() {
+    let pending = false;
+    try { pending = sessionStorage.getItem(GCAL_REDIRECT_FLAG) === '1'; } catch {}
+    if (!pending) return;
+    try { sessionStorage.removeItem(GCAL_REDIRECT_FLAG); } catch {}
+    try {
+      const engine = await ensureGcalEngine();
+      if (engine?.status === 'CONNECTED') {
+        if (typeof engine.syncEvents === 'function') await engine.syncEvents(true);
+        mapGcalExternalEvents(engine.events || []);
+        renderCalendarExtras();
+        renderMonthSelectorAndCalendar();
+        setGcalStatusMessage(ot('gcalSyncedCount', { count: gcalEvents.length }));
+      }
+    } catch {}
   }
 
   // ---- Strona 9 Extensions: View Mode Switcher, Week Grid, Day Events & Google/ICS Bar ----
@@ -742,10 +844,12 @@ export function initOrganizerExtensions(ctx) {
       </div>
       <div id="gcalSyncBar" class="org-gcal-bar no-print">
         <div class="org-gcal-actions">
-          <button type="button" id="btnGcalSyncNow">Połącz / Synchronizuj z Kalendarzem Google</button>
-          <button type="button" id="btnDownloadWeekIcs">Pobierz tydzień &amp; szabat (.ics)</button>
+          <button type="button" class="primary" id="btnGcalQuickAddToday">+ Dodaj do Kalendarza Google (bez ostrzeżeń)</button>
+          <button type="button" id="btnDownloadWeekIcs">Pobierz tydzień &amp; Szabat (.ics)</button>
+          <button type="button" id="btnGcalSyncNow">Synchronizacja dwukierunkowa API (Beta)</button>
         </div>
         <small id="gcalSyncStatusText" class="org-gcal-status" aria-live="polite">Synchronizacja dotyczy wyłącznie wydarzeń kalendarza (prywatne modlitwy pozostają ukryte).</small>
+        <small id="gcalVerifyHint" class="org-gcal-status">Uwaga: pełna synchronizacja API oczekuje na weryfikację Google (ekran „Zaawansowane → Przejdź dalej”). Powyższe 2 przyciski działają od razu bez ostrzeżeń.</small>
       </div>
     `;
     yearCalZone.insertBefore(host, shortcuts || yearCalZone.lastElementChild);
@@ -802,43 +906,9 @@ export function initOrganizerExtensions(ctx) {
       }
     });
 
+    document.getElementById('btnGcalQuickAddToday')?.addEventListener('click', openQuickAddGoogleCalendar);
     document.getElementById('btnGcalSyncNow')?.addEventListener('click', syncWithGoogleCalendar);
-    document.getElementById('btnDownloadWeekIcs')?.addEventListener('click', () => {
-      const dateStr = currentDateStr();
-      const parsed = parseOrganizerDate(dateStr);
-      const sundayStr = parsed ? addDaysYmd(dateStr, -parsed.weekday) : dateStr;
-      const batch = [];
-      for (let i = 0; i < 7; i++) {
-        const dStr = addDaysYmd(sundayStr, i);
-        for (const ev of eventsForDate(dStr)) batch.push(ev);
-        const slice = getDailyBiblePlanSlice(parsed ? Math.min(365, Math.max(1, (parseOrganizerDate(dStr)?.dayIndex || 1))) : 1);
-        if (slice) {
-          batch.push({
-            id: `bible-${dStr}`,
-            eventDate: dStr,
-            title: `Czytanie Biblii: ${slice.text}`,
-            startTime: reminderPrefs.morningTime || '07:00',
-            endTime: defaultEndTime(reminderPrefs.morningTime || '07:00'),
-            allDay: false,
-            category: 'modlitwa',
-            reminderMinutes: 0
-          });
-        }
-        if (i === 5) {
-          batch.push({
-            id: `sabbath-prep-${dStr}`,
-            eventDate: dStr,
-            title: 'Przygotowanie do Szabatu (Christian Culture)',
-            startTime: reminderPrefs.sabbathTime || '15:00',
-            endTime: '16:00',
-            allDay: false,
-            category: 'szabat',
-            reminderMinutes: 15
-          });
-        }
-      }
-      downloadFile(`blizej-boga-tydzien-${sundayStr}.ics`, buildIcsContent(batch));
-    });
+    document.getElementById('btnDownloadWeekIcs')?.addEventListener('click', downloadWeekAndSabbathIcs);
   }
 
   // ---- Safe Sharing (Bible Progress PNG Card, Prayer Request, Answered Prayers, Event) ----
@@ -1384,7 +1454,28 @@ export function initOrganizerExtensions(ctx) {
       <span class="drawer-menu-arrow" aria-hidden="true">›</span>
     `;
 
-    menu.append(btnRem, btnTools);
+    const shareBanner = document.createElement('div');
+    shareBanner.id = 'drawerShareAppBanner';
+    shareBanner.className = 'drawer-share-app-banner';
+    const waShareHref = () => `https://wa.me/?text=${encodeURIComponent(`${ot('shareAppText')} ${APP_SHARE_URL}`)}`;
+    shareBanner.innerHTML = `
+      <div class="drawer-share-top">
+        <img src="/aplikacje/organizer/organizer-ikona-192.png?v=20261207_26" alt="" width="48" height="48" class="drawer-share-ico" />
+        <div class="drawer-share-copy">
+          <span id="shareAppEyebrow" class="drawer-share-eyebrow">${ot('shareAppEyebrow')}</span>
+          <strong id="shareAppHeading">${ot('shareAppHeading')}</strong>
+          <small id="shareAppSub">${ot('shareAppSub')}</small>
+        </div>
+      </div>
+      <div class="drawer-share-actions">
+        <button type="button" class="primary" id="btnDrawerShareApp">${ot('shareAppBtn')}</button>
+        <a class="org-btn-link" id="btnDrawerShareAppWa" href="${waShareHref()}" target="_blank" rel="noopener noreferrer">${ot('shareAppWaBtn')}</a>
+        <button type="button" id="btnDrawerCopyAppLink">${ot('shareAppCopyBtn')}</button>
+      </div>
+      <small id="drawerShareAppStatus" class="org-muted-note" aria-live="polite" hidden></small>
+    `;
+
+    menu.append(btnRem, btnTools, shareBanner);
 
     const secRem = document.createElement('section');
     secRem.className = 'drawer-subpanel';
@@ -1406,7 +1497,13 @@ export function initOrganizerExtensions(ctx) {
       </div>
       <small id="reminderTestStatus" class="org-muted-note" aria-live="polite" style="display:block;margin-top:6px"></small>
       <hr style="border:0;border-top:1px solid var(--line);margin:14px 0" />
-      <button type="button" id="btnDrawerGcalSync" style="width:100%">Połącz / Synchronizuj z Kalendarzem Google</button>
+      <div class="drawer-gcal-box">
+        <button type="button" class="primary" id="btnDrawerGcalQuickAdd" style="width:100%">+ Dodaj do Kalendarza Google (bez ostrzeżeń)</button>
+        <button type="button" id="btnDrawerDownloadIcs" style="width:100%">Pobierz tydzień &amp; Szabat (.ics)</button>
+        <button type="button" id="btnDrawerGcalSync" style="width:100%">Synchronizacja dwukierunkowa API (Beta)</button>
+        <small id="drawerGcalStatusText" class="org-gcal-status" aria-live="polite">Synchronizacja dotyczy wyłącznie wydarzeń kalendarza (prywatne modlitwy pozostają ukryte).</small>
+        <small id="drawerGcalVerifyHint" class="org-gcal-status">Uwaga: pełna synchronizacja API oczekuje na weryfikację Google (ekran „Zaawansowane → Przejdź dalej”). Powyższe 2 przyciski działają od razu bez ostrzeżeń.</small>
+      </div>
     `;
 
     const secTools = document.createElement('section');
@@ -1489,9 +1586,48 @@ export function initOrganizerExtensions(ctx) {
       );
     });
 
+    document.getElementById('btnDrawerGcalQuickAdd')?.addEventListener('click', openQuickAddGoogleCalendar);
+    document.getElementById('btnDrawerDownloadIcs')?.addEventListener('click', downloadWeekAndSabbathIcs);
     document.getElementById('btnDrawerGcalSync')?.addEventListener('click', syncWithGoogleCalendar);
     document.getElementById('orgPrivateSearchInput')?.addEventListener('input', (ev) => runPrivateSearch(ev.target.value));
     document.getElementById('drawerInstallWindowsBtn')?.addEventListener('click', triggerWindowsInstall);
+
+    const setShareStatus = (msg) => {
+      const st = document.getElementById('drawerShareAppStatus');
+      if (!st) return;
+      st.textContent = msg;
+      st.hidden = !msg;
+    };
+    document.getElementById('btnDrawerShareApp')?.addEventListener('click', async () => {
+      const shareText = ot('shareAppText');
+      const shareTitle = ot('shareAppTitle');
+      try {
+        if (navigator.share) {
+          await navigator.share({ title: shareTitle, text: shareText, url: APP_SHARE_URL });
+          setShareStatus(ot('shareAppShared'));
+          trackOrganizerEvent?.('organizer_share_app', { method: 'web_share' });
+          return;
+        }
+      } catch (err) {
+        if (err && err.name === 'AbortError') return;
+      }
+      try {
+        await navigator.clipboard?.writeText(`${shareText} ${APP_SHARE_URL}`);
+        setShareStatus(ot('shareAppCopied'));
+        trackOrganizerEvent?.('organizer_share_app', { method: 'copy_fallback' });
+      } catch {
+        setShareStatus(APP_SHARE_URL);
+      }
+    });
+    document.getElementById('btnDrawerCopyAppLink')?.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard?.writeText(APP_SHARE_URL);
+        setShareStatus(ot('shareAppCopied'));
+      } catch {
+        setShareStatus(APP_SHARE_URL);
+      }
+      trackOrganizerEvent?.('organizer_share_app', { method: 'copy_link' });
+    });
   }
 
   // ---- Init Execution ----
@@ -1503,6 +1639,7 @@ export function initOrganizerExtensions(ctx) {
   updateInstallUiState();
   updateOfflineBadge();
   renderCalendarExtras();
+  void recoverPendingGcalRedirectSync();
 
   // Deep-link support (?tile=..., ?date=..., ?install=windows)
   const qs = new URLSearchParams(window.location.search);
@@ -1555,9 +1692,13 @@ export function initOrganizerExtensions(ctx) {
       const lbl = document.getElementById('prayerSharePromptLbl');
       if (lbl) lbl.textContent = ot('prayerShareLabel');
       const gcalNote = document.getElementById('gcalSyncStatusText');
-      if (gcalNote && (!gcalEngine || gcalEngine.status !== 'CONNECTED')) {
-        gcalNote.textContent = ot('gcalPrivacyNote');
+      const dGcalNote = document.getElementById('drawerGcalStatusText');
+      if (!gcalEngine || gcalEngine.status !== 'CONNECTED') {
+        if (gcalNote) gcalNote.textContent = ot('gcalPrivacyNote');
+        if (dGcalNote) dGcalNote.textContent = ot('gcalPrivacyNote');
       }
+      const waBtn = document.getElementById('btnDrawerShareAppWa');
+      if (waBtn) waBtn.href = `https://wa.me/?text=${encodeURIComponent(`${ot('shareAppText')} ${APP_SHARE_URL}`)}`;
       applyCustomHabitLabels();
     }
   };

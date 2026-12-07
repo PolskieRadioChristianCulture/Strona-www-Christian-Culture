@@ -3422,6 +3422,104 @@ html.dark .org-event-card {
   margin: 4px 0 0;
 }
 
+.drawer-gcal-box {
+  display: grid;
+  gap: 8px;
+}
+
+.drawer-gcal-box button {
+  min-height: 44px;
+}
+
+.drawer-share-app-banner {
+  margin-top: 6px;
+  padding: 14px;
+  border-radius: 16px;
+  border: 1.5px solid var(--accent);
+  background: linear-gradient(135deg, rgba(255, 122, 0, 0.1) 0%, rgba(255, 255, 255, 0.88) 100%);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+  display: grid;
+  gap: 10px;
+}
+
+html.dark .drawer-share-app-banner {
+  background: linear-gradient(135deg, rgba(255, 122, 0, 0.16) 0%, rgba(28, 22, 26, 0.92) 100%);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+}
+
+.drawer-share-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.drawer-share-ico {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  flex-shrink: 0;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+.drawer-share-copy {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.drawer-share-eyebrow {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #c2410c;
+}
+
+html.dark .drawer-share-eyebrow,
+html.edition-kobieta .drawer-share-eyebrow {
+  color: var(--accent);
+}
+
+.drawer-share-copy strong {
+  font-size: 0.95rem;
+  line-height: 1.25;
+}
+
+.drawer-share-copy small {
+  font-size: 0.8rem;
+  line-height: 1.35;
+  color: var(--muted);
+}
+
+.drawer-share-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.drawer-share-actions button,
+.drawer-share-actions a.org-btn-link {
+  min-height: 44px;
+  flex: 1 1 auto;
+}
+
+#btnDrawerShareApp {
+  background: #FF7A00;
+  border-color: #FF8C33;
+  color: #FFFFFF;
+  font-weight: 700;
+}
+
+#btnDrawerShareApp:hover,
+#btnDrawerShareApp:focus-visible {
+  background: #FF8C33;
+}
+
+#btnDrawerShareApp:active {
+  background: #E66A00;
+}
+
 @media (max-width: 859px) {
   .org-week-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));

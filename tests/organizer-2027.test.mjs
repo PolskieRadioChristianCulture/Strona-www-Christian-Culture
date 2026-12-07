@@ -920,4 +920,10 @@ test('Organizer PL/EN/DE dictionaries, info-registry /organizer route & LUMI pra
   const orgInfo = infoReg.routes['/organizer'];
   assert.ok(orgInfo && orgInfo.pl && orgInfo.en && orgInfo.de, 'info-registry must include /organizer in pl, en, de');
   assert.doesNotMatch(JSON.stringify(orgInfo), /[✝†✟✠✚➕]/u, 'Zero cross symbols in /organizer info card');
+
+  const extSrc = fs.readFileSync(path.join(ROOT, 'organizer/organizer-extensions.js'), 'utf8');
+  assert.ok(extSrc.includes('engine.syncEvents(true)'), 'Must call holosCalendar.syncEvents(true)');
+  assert.doesNotMatch(extSrc, /engine\.fullSync/, 'Must not call nonexistent engine.fullSync');
+  assert.ok(extSrc.includes('ensureDbReady'), 'Must bootstrap Firebase Auth before holosCalendar.init');
+  assert.ok(extSrc.includes('drawerShareAppBanner') && extSrc.includes('btnGcalQuickAddToday'));
 });
