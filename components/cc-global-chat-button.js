@@ -851,10 +851,11 @@
       .cc-chat-edge-restore {
         position: fixed !important;
         right: 0 !important;
-        bottom: 138px !important;
+        top: 108px !important;
+        bottom: auto !important;
         z-index: 9998 !important;
         width: 44px !important;
-        height: 48px !important;
+        height: 56px !important;
         padding: 0 !important;
         margin: 0 !important;
         border: 0 !important;
@@ -873,38 +874,49 @@
       }
 
       .cc-chat-edge-restore-pill {
-        width: 24px;
-        height: 44px;
-        border-radius: 14px 0 0 14px;
+        position: relative;
+        width: 34px;
+        height: 52px;
+        border-radius: 18px 0 0 18px;
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        gap: 1px;
-        background: rgba(17, 20, 32, 0.80);
-        backdrop-filter: blur(8px);
-        -webkit-backdrop-filter: blur(8px);
-        border: 1px solid rgba(212, 169, 74, 0.58);
+        gap: 2px;
+        padding-left: 3px;
+        background: linear-gradient(155deg, #7C3AED 0%, #9333EA 48%, #FF7A00 100%);
+        border: 1.5px solid rgba(255, 255, 255, 0.62);
         border-right: 0;
-        color: #E8C97A;
-        box-shadow: -4px 4px 16px rgba(0, 0, 0, 0.28);
-        opacity: 0.84;
-        transition: width 0.2s ease, opacity 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+        color: #FFFFFF;
+        box-shadow: -4px 6px 20px rgba(124, 58, 237, 0.42), -2px 0 14px rgba(255, 122, 0, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.38);
+        opacity: 0.96;
+        transition: width 0.2s ease, opacity 0.2s ease, background 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      .cc-chat-edge-restore-dot {
+        position: absolute;
+        top: 6px;
+        left: 6px;
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: #22C55E;
+        border: 1.5px solid #FFFFFF;
+        box-shadow: 0 0 6px rgba(34, 197, 94, 0.85);
       }
 
       #ccChatEdgeRestoreBtn:hover .cc-chat-edge-restore-pill,
       #ccChatEdgeRestoreBtn:focus-visible .cc-chat-edge-restore-pill {
-        width: 30px;
+        width: 42px;
         opacity: 1;
-        background: rgba(17, 20, 32, 0.94);
-        border-color: #F97316;
+        border-color: #FFFFFF;
         color: #FFFFFF;
-        box-shadow: -6px 6px 20px rgba(249, 115, 22, 0.36);
+        box-shadow: -6px 8px 24px rgba(255, 122, 0, 0.52), -2px 0 18px rgba(124, 58, 237, 0.48);
       }
 
       #ccChatEdgeRestoreBtn:focus-visible {
         outline: 3px solid #F97316 !important;
         outline-offset: -3px !important;
-        border-radius: 14px 0 0 14px !important;
+        border-radius: 18px 0 0 18px !important;
       }
 
       #ccChatEdgeRestoreBtn.is-just-docked .cc-chat-edge-restore-pill {
@@ -914,7 +926,8 @@
       @media (max-width: 859px) {
         #ccChatEdgeRestoreBtn,
         .cc-chat-edge-restore {
-          bottom: calc(env(safe-area-inset-bottom, 0px) + 128px) !important;
+          top: calc(env(safe-area-inset-top, 0px) + 126px) !important;
+          bottom: auto !important;
         }
       }
 
@@ -6000,9 +6013,13 @@
           el.setAttribute('aria-hidden', 'true');
           el.innerHTML =
             '<span class="cc-chat-edge-restore-pill" aria-hidden="true">' +
-            '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">' +
-            '<path d="m13 17-5-5 5-5"/>' +
-            '<path d="M19 6.5a5.5 5.5 0 0 1 0 11h-2.5L15 19.5l-.4-2A5.5 5.5 0 0 1 19 6.5Z"/>' +
+            '<span class="cc-chat-edge-restore-dot"></span>' +
+            '<svg width="24" height="24" viewBox="0 0 26 24" fill="none">' +
+            '<path d="M6.2 16 2.8 12l3.4-4" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>' +
+            '<path d="M16.2 4.5a6.5 6.5 0 0 1 0 13h-3.1L10.3 20l.6-2.8a6.5 6.5 0 0 1 5.3-12.7Z" fill="#FFFFFF"/>' +
+            '<circle cx="13.8" cy="11" r="1.15" fill="#7C3AED"/>' +
+            '<circle cx="16.8" cy="11" r="1.15" fill="#7C3AED"/>' +
+            '<circle cx="19.8" cy="11" r="1.15" fill="#7C3AED"/>' +
             '</svg>' +
             '</span>';
           document.body.appendChild(el);
