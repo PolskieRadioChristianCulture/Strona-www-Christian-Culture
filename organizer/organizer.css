@@ -1,128 +1,153 @@
 :root {
   color-scheme: light;
-  --bg: #ffffff;
-  --fg: #151515;
-  --muted: #525252;
-  --panel: #f6f6f6;
+  --bg: #f6f4f7;
+  --fg: #18141f;
+  --muted: #5a5266;
+  --panel: #f4f1f6;
   --surface: #ffffff;
-  --paper: #fffefb;
-  --line: #dedede;
-  --accent: #d95d16;
-  --accent-soft: #fff4ec;
-  --accent-action: #ff7a00;
-  --accent-action-fg: #151515;
-  --accent-action-hover: #ff8c33;
-  --accent-action-active: #e66a00;
+  --paper: #ffffff;
+  --line: #e4dce9;
+  --hdr-bg: #1e1226;
+  --hdr-fg: #ffffff;
+  --hdr-border: rgba(255, 255, 255, 0.14);
+  --accent: #d92d7c;
+  --accent-soft: #fdf2f8;
+  --accent-action: #d92d7c;
+  --accent-action-fg: #ffffff;
+  --accent-action-hover: #be185d;
+  --accent-action-active: #9d174d;
+  --hero-accent-year: #f472b6;
+  --badge-grad: linear-gradient(135deg, #ec4899 0%, #be185d 100%);
+  --ring-stroke: #f472b6;
   --gold: #c4a35a;
   --steel: #1e3a5f;
   --danger: #b91c1c;
   --success: #15803d;
   --focus: #1d4ed8;
-  --radius-tile: 16px;
-  --radius-btn: 11px;
+  --radius-tile: 22px;
+  --radius-btn: 12px;
   --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
-  --shadow: 0 8px 26px rgba(0, 0, 0, 0.06);
+  --shadow: 0 12px 32px rgba(24, 14, 34, 0.12);
 }
 
-/* Edycja KOBIECA — cieplejsza, delikatniejsza estetyka różu herbacianego i złota */
+/* Edycja KOBIECA — ciemna śliwka w górnym banerze + czysta biel z różowym akcentem */
 html.edition-kobieta {
-  --bg: #fffcfd;
-  --fg: #26181d;
-  --muted: #664954;
-  --panel: #fff4f7;
+  --bg: #faf6f8;
+  --fg: #21151d;
+  --muted: #6b4e5c;
+  --panel: #fdf5f8;
   --surface: #ffffff;
-  --paper: #fffdf9;
-  --line: #ebd1da;
-  --accent: #b83358;
-  --accent-soft: #fdebf0;
-  --accent-action: #c0395f;
+  --paper: #ffffff;
+  --line: #eddce4;
+  --hdr-bg: #26142e;
+  --hdr-bg-2: #170c1d;
+  --hdr-fg: #ffffff;
+  --hdr-border: rgba(244, 114, 182, 0.25);
+  --accent: #d92d7c;
+  --accent-soft: #fdf2f8;
+  --accent-action: #d92d7c;
   --accent-action-fg: #ffffff;
-  --accent-action-hover: #a62c4e;
-  --accent-action-active: #8d2240;
+  --accent-action-hover: #be185d;
+  --accent-action-active: #9d174d;
+  --hero-accent-year: #f9a8d4;
+  --badge-grad: linear-gradient(135deg, #ec4899 0%, #c0267d 100%);
+  --ring-stroke: #f472b6;
   --gold: #c4a35a;
-  --radius-tile: 20px;
-  --radius-btn: 999px;
-  --font-display: 'Cormorant Garamond', Georgia, serif;
-  --shadow: 0 10px 30px rgba(184, 51, 88, 0.09);
-}
-
-/* Edycja MĘSKA — wyraźna stalowa konstrukcja, granat i bursztynowy pomarańcz */
-html.edition-mezczyzna {
-  --bg: #f8fafc;
-  --fg: #101620;
-  --muted: #455264;
-  --panel: #edf2f7;
-  --surface: #ffffff;
-  --paper: #fcfdff;
-  --line: #cbd5e1;
-  --accent: #c2410c;
-  --accent-soft: #eaf0f7;
-  --accent-action: #ff7a00;
-  --accent-action-fg: #11161e;
-  --accent-action-hover: #ff8c33;
-  --accent-action-active: #e66a00;
-  --steel: #1e3a5f;
-  --radius-tile: 10px;
-  --radius-btn: 8px;
+  --radius-tile: 22px;
+  --radius-btn: 12px;
   --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
-  --shadow: 0 10px 28px rgba(16, 22, 32, 0.1);
+  --shadow: 0 12px 34px rgba(38, 20, 46, 0.12);
 }
 
-/* Tryb ciemny z zachowaniem charakteru wybranej edycji */
+/* Edycja MĘSKA — głęboki grafitowy granat + czysta biel z pomarańczowym akcentem #FF7A00 */
+html.edition-mezczyzna {
+  --bg: #f3f5f8;
+  --fg: #111827;
+  --muted: #4b5563;
+  --panel: #f1f4f8;
+  --surface: #ffffff;
+  --paper: #ffffff;
+  --line: #d4dce6;
+  --hdr-bg: #141923;
+  --hdr-bg-2: #0b0f17;
+  --hdr-fg: #ffffff;
+  --hdr-border: rgba(255, 140, 51, 0.28);
+  --accent: #ea580c;
+  --accent-soft: #fff7ed;
+  --accent-action: #f97316;
+  --accent-action-fg: #ffffff;
+  --accent-action-hover: #ea580c;
+  --accent-action-active: #c2410c;
+  --hero-accent-year: #ff8c33;
+  --badge-grad: linear-gradient(135deg, #fb923c 0%, #ea580c 100%);
+  --ring-stroke: #ff8c33;
+  --steel: #1e3a5f;
+  --radius-tile: 16px;
+  --radius-btn: 10px;
+  --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --shadow: 0 12px 34px rgba(11, 15, 23, 0.14);
+}
+
+/* Tryb ciemny z zachowaniem barw wybranej edycji */
 html.dark {
   color-scheme: dark;
-  --bg: #101012;
-  --fg: #f5f5f5;
-  --muted: #b8bcc4;
-  --panel: #1a1b1f;
-  --surface: #141518;
-  --paper: #16171b;
-  --line: #32343c;
-  --accent-soft: #231e1b;
+  --bg: #0f0e13;
+  --fg: #f8fafc;
+  --muted: #b6becb;
+  --panel: #191822;
+  --surface: #14131c;
+  --paper: #16151f;
+  --line: #312d3d;
+  --accent-soft: #261a24;
   --focus: #93c5fd;
-  --shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --shadow: 0 14px 36px rgba(0, 0, 0, 0.5);
 }
 
 html.dark.edition-kobieta {
-  --bg: #140f12;
-  --fg: #fbf4f6;
-  --muted: #d1b5bf;
-  --panel: #21171c;
-  --surface: #191216;
-  --paper: #1b1318;
-  --line: #442b35;
+  --bg: #120c16;
+  --fg: #fdf4f8;
+  --muted: #d1b5c3;
+  --panel: #201425;
+  --surface: #180f1c;
+  --paper: #1a101f;
+  --line: #41273b;
   --accent: #f472b6;
-  --accent-soft: #2e1923;
-  --accent-action: #db4b74;
+  --accent-soft: #31172a;
+  --accent-action: #db2777;
   --accent-action-fg: #ffffff;
-  --accent-action-hover: #e46387;
+  --accent-action-hover: #ec4899;
 }
 
 html.dark.edition-mezczyzna {
-  --bg: #0c1016;
-  --fg: #f2f5f9;
-  --muted: #a6b4c6;
-  --panel: #141b25;
-  --surface: #10151d;
+  --bg: #0b0e14;
+  --fg: #f3f6fb;
+  --muted: #a4b2c4;
+  --panel: #141a24;
+  --surface: #10151e;
   --paper: #111722;
-  --line: #293649;
+  --line: #283446;
   --accent: #fb923c;
-  --accent-soft: #182334;
+  --accent-soft: #241910;
   --accent-action: #ff7a00;
-  --accent-action-fg: #11161e;
+  --accent-action-fg: #ffffff;
 }
 
 * {
   box-sizing: border-box;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 body {
   margin: 0;
   background: var(--bg);
   color: var(--fg);
-  font: 16px/1.5 var(--font-sans);
+  font: 16px/1.48 var(--font-sans);
   text-rendering: optimizeLegibility;
+  padding-bottom: 70px;
 }
 
 .sr-only {
@@ -162,13 +187,16 @@ select:focus-visible {
   outline-offset: 2px;
 }
 
-/* Header & Top App Bar */
+/* ============================================================
+   GÓRNY PASEK APLIKACJI (CIEMNA OPRAWA JAK NA MOCKUPACH)
+   ============================================================ */
 .org-header {
   position: sticky;
   top: 0;
   z-index: 120;
-  background: var(--bg);
-  border-bottom: 1px solid var(--line);
+  background: linear-gradient(90deg, var(--hdr-bg) 0%, var(--hdr-bg-2, #110d16) 100%);
+  color: var(--hdr-fg);
+  border-bottom: 1px solid var(--hdr-border);
   padding: 6px clamp(8px, 2.5vw, 24px);
   display: flex;
   align-items: center;
@@ -192,7 +220,7 @@ button.edge-plus-btn {
   border: 0;
   border-radius: 10px;
   background: transparent;
-  color: var(--fg);
+  color: var(--hdr-fg);
   padding: 0;
   display: inline-flex;
   align-items: center;
@@ -203,8 +231,8 @@ button.edge-plus-btn {
 }
 
 button.edge-plus-btn:hover {
-  color: var(--accent);
-  background: var(--accent-soft);
+  color: var(--hero-accent-year);
+  background: rgba(255, 255, 255, 0.1);
 }
 
 /* Zabezpieczenie przed zdublowanym przyciskiem wstrzykiwanym przez cc-mobile-edge / cc-edge-plus */
@@ -218,39 +246,44 @@ button.edge-plus-btn:hover {
   align-items: center;
   gap: 8px;
   text-decoration: none;
-  color: inherit;
+  color: var(--hdr-fg);
   min-height: 44px;
   min-width: 0;
 }
 
-.org-brand img {
-  width: 32px;
-  height: 32px;
-  border-radius: 8px;
-  object-fit: cover;
+.org-brand img.brand-app-icon {
+  display: none;
+}
+
+.brand-wave-emblem {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #ff7a00;
   flex-shrink: 0;
+}
+
+html.edition-kobieta .brand-wave-emblem {
+  color: #f472b6;
 }
 
 .org-brand-title {
   display: flex;
   flex-direction: column;
-  line-height: 1.1;
+  line-height: 1.12;
   min-width: 0;
 }
 
 .org-brand-title strong {
-  letter-spacing: 0.8px;
-  font-size: 0.92rem;
+  letter-spacing: 0.75px;
+  font-size: 0.9rem;
+  color: #ffffff;
   white-space: nowrap;
 }
 
-.org-brand-title strong .accent {
-  color: var(--accent);
-}
-
 .org-brand-title small {
-  font-size: 0.7rem;
-  color: var(--muted);
+  font-size: 0.69rem;
+  color: rgba(255, 255, 255, 0.74);
   font-weight: 600;
   white-space: nowrap;
   overflow: hidden;
@@ -271,6 +304,17 @@ button.edge-plus-btn:hover {
   min-width: 44px !important;
 }
 
+.header-desktop-ctrl {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+.header-desktop-ctrl:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: var(--hero-accent-year);
+}
+
 .org-header .cc-auth-widget-container {
   display: none !important;
 }
@@ -280,7 +324,7 @@ button.burger-right-btn {
   border: 0;
   border-radius: 10px;
   background: transparent;
-  color: var(--fg);
+  color: var(--hdr-fg);
   padding: 0 10px;
   min-width: 44px;
   min-height: 44px;
@@ -292,8 +336,8 @@ button.burger-right-btn {
 }
 
 button.burger-right-btn:hover {
-  color: var(--accent);
-  background: var(--accent-soft);
+  color: var(--hero-accent-year);
+  background: rgba(255, 255, 255, 0.12);
 }
 
 @media (max-width: 759px) {
@@ -381,8 +425,8 @@ a {
   display: inline-flex;
   padding: 3px;
   border-radius: var(--radius-btn);
-  border: 1px solid var(--line);
-  background: var(--panel);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.08);
   gap: 3px;
 }
 
@@ -391,7 +435,8 @@ a {
   padding: 8px 12px !important;
   border: 0;
   background: transparent;
-  font-size: 0.86rem;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.85rem;
   border-radius: calc(var(--radius-btn) - 3px);
 }
 
@@ -401,7 +446,7 @@ a {
   font-weight: 800;
 }
 
-/* Sticky Right Edge Tab Trigger (Windows & Tablet) */
+/* Drawer z prawej krawędzi */
 .right-edge-tab {
   position: fixed;
   right: 0;
@@ -434,11 +479,10 @@ a {
   }
 }
 
-/* Right Edge Organizer Drawer */
 .drawer-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.48);
+  background: rgba(0, 0, 0, 0.52);
   backdrop-filter: blur(2px);
   z-index: 2147483000;
 }
@@ -449,10 +493,10 @@ a {
   right: 0;
   bottom: 0;
   width: min(390px, 92vw);
-  background: var(--bg);
+  background: var(--surface);
   color: var(--fg);
   border-left: 2px solid var(--accent);
-  box-shadow: -12px 0 40px rgba(0, 0, 0, 0.25);
+  box-shadow: -12px 0 40px rgba(0, 0, 0, 0.28);
   z-index: 2147483001;
   display: flex;
   flex-direction: column;
@@ -513,71 +557,53 @@ a {
   font-weight: 800;
 }
 
-/* Main Book Stage */
+/* ============================================================
+   GŁÓWNA SCENA KSIĄŻKI ORGANIZERA (1 KAFEL / 1 STRONA)
+   ============================================================ */
 main.org-main {
-  max-width: 1240px;
+  max-width: 1260px;
   margin: 0 auto;
-  padding: 10px clamp(8px, 2.2vw, 24px) 26px;
+  padding: 8px clamp(6px, 2vw, 22px) 16px;
 }
 
-/* Compact Top Status & Greeting Ribbon */
 .app-top-strip {
-  background: var(--panel);
+  background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: var(--radius-tile);
-  padding: 10px 14px;
+  border-radius: 14px;
+  padding: 8px 14px;
   box-shadow: var(--shadow);
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 8px 14px;
-}
-
-html.edition-kobieta .app-top-strip {
-  border-top: 3px solid var(--accent);
-  background: linear-gradient(135deg, var(--panel) 0%, var(--surface) 100%);
-}
-
-html.edition-mezczyzna .app-top-strip {
-  border-left: 5px solid var(--steel);
-  border-top: 2px solid var(--accent);
+  gap: 6px 14px;
 }
 
 .eyebrow {
   font-size: 0.7rem;
   font-weight: 800;
-  letter-spacing: 1.3px;
+  letter-spacing: 1.25px;
   text-transform: uppercase;
   color: var(--accent);
 }
 
-.app-top-strip h1 {
-  margin: 2px 0;
-  font-family: var(--font-display);
-  font-size: clamp(1.08rem, 2.2vw, 1.5rem);
-  line-height: 1.15;
-  font-weight: 800;
-}
-
 .top-strip-sub {
-  margin: 0;
+  margin: 2px 0 0;
   color: var(--muted);
-  font-size: 0.84rem;
+  font-size: 0.82rem;
 }
 
 .top-strip-meta {
   display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 5px;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
 }
 
 .badges-row {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  justify-content: flex-end;
 }
 
 .progress-inline {
@@ -589,32 +615,19 @@ html.edition-mezczyzna .app-top-strip {
 
 @media (max-width: 759px) {
   .app-top-strip {
-    padding: 7px 10px;
-    gap: 4px;
+    padding: 6px 10px;
+    border-radius: 12px;
   }
-  .app-top-strip .eyebrow,
-  .top-strip-sub {
-    display: none;
-  }
-  .app-top-strip h1 {
-    font-size: 1rem;
-    margin: 0;
-  }
-  .top-strip-meta {
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    width: 100%;
-    gap: 6px;
-  }
-  .badges-row {
-    justify-content: flex-start;
-  }
+  .top-strip-greeting,
   #accountBadge {
     display: none;
   }
+  .top-strip-meta {
+    width: 100%;
+    justify-content: space-between;
+  }
   .progress-track {
-    width: 72px;
+    width: 78px;
   }
 }
 
@@ -624,15 +637,15 @@ html.edition-mezczyzna .app-top-strip {
   gap: 5px;
   padding: 4px 10px;
   border-radius: 999px;
-  background: var(--surface);
+  background: var(--panel);
   border: 1px solid var(--line);
   font-size: 0.76rem;
-  font-weight: 800;
+  font-weight: 700;
 }
 
 .import-banner {
-  margin-top: 10px;
-  padding: 12px 14px;
+  margin-top: 8px;
+  padding: 10px 14px;
   border-radius: var(--radius-tile);
   border: 1.5px solid var(--accent);
   background: var(--accent-soft);
@@ -646,10 +659,10 @@ html.edition-mezczyzna .app-top-strip {
 .progress-track {
   height: 8px;
   border-radius: 999px;
-  background: var(--surface);
+  background: var(--panel);
   border: 1px solid var(--line);
   overflow: hidden;
-  width: 150px;
+  width: 140px;
   max-width: 100%;
 }
 
@@ -661,21 +674,21 @@ html.edition-mezczyzna .app-top-strip {
 }
 
 /* ============================================================
-   POZIOMY FIZYCZNY ORGANIZER (1 KAFEL = 1 STRONA, 16:9 & 9:16)
+   POZIOMA KSIĄŻKA ORGANIZERA (16:9 DESKTOP & 9:16 MOBILE)
    ============================================================ */
 .book-stage {
-  margin-top: 10px;
+  margin-top: 8px;
 }
 
 .book-nav-bar {
   display: flex;
   align-items: center;
   gap: 6px;
-  padding: 6px 8px;
-  margin-bottom: 10px;
-  background: var(--panel);
+  padding: 5px 8px;
+  margin-bottom: 8px;
+  background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: var(--radius-tile);
+  border-radius: 16px;
 }
 
 .page-arrow-btn {
@@ -710,7 +723,7 @@ button.book-tab-btn {
   white-space: nowrap;
   font-size: 0.78rem;
   font-weight: 700;
-  background: var(--surface);
+  background: var(--panel);
   border: 1px solid var(--line);
   border-radius: var(--radius-btn);
   flex-shrink: 0;
@@ -738,43 +751,23 @@ button.book-tab-btn.is-active {
   }
 }
 
-/* Oprawa zewnętrzna fizycznego organizera */
 .book-shell {
   position: relative;
   display: flex;
   align-items: stretch;
-  border-radius: calc(var(--radius-tile) + 4px);
-  border: 2px solid var(--line);
-  background: var(--panel);
-  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.14);
+  border-radius: calc(var(--radius-tile) + 2px);
+  border: 1.5px solid var(--line);
+  background: var(--hdr-bg);
+  box-shadow: var(--shadow);
   overflow: hidden;
 }
 
-html.edition-kobieta .book-shell {
-  border-color: rgba(196, 163, 90, 0.65);
-  background: linear-gradient(145deg, #f8e9ee, #f3e4e8);
-}
-
-html.dark.edition-kobieta .book-shell {
-  background: linear-gradient(145deg, #271a21, #1e1419);
-}
-
-html.edition-mezczyzna .book-shell {
-  border-color: var(--steel);
-  background: linear-gradient(145deg, #dce4ee, #e5ecf4);
-}
-
-html.dark.edition-mezczyzna .book-shell {
-  background: linear-gradient(145deg, #131c28, #0f1620);
-}
-
-/* Grzbiet z pierścieniami drukowanego kołozeszytu (na ekranach >= 860px) */
 .book-spine {
-  width: 24px;
-  flex: 0 0 24px;
-  border-right: 1px dashed var(--line);
+  width: 22px;
+  flex: 0 0 22px;
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
   background:
-    radial-gradient(circle at 50% 50%, var(--bg) 3.5px, var(--gold) 4px, var(--gold) 5.5px, transparent 6px) center / 18px 46px repeat-y;
+    radial-gradient(circle at 50% 50%, var(--bg) 3px, var(--gold) 3.5px, var(--gold) 5px, transparent 5.5px) center / 18px 46px repeat-y;
 }
 
 @media (max-width: 859px) {
@@ -783,7 +776,6 @@ html.dark.edition-mezczyzna .book-shell {
   }
 }
 
-/* Poziomy tor przewijania stron — 1 slajd = 100% szerokości (1 kafel na 1 stronę!) */
 .book-track {
   display: flex;
   flex-direction: row;
@@ -805,44 +797,497 @@ html.dark.edition-mezczyzna .book-shell {
   min-width: 100%;
   scroll-snap-align: start;
   scroll-snap-stop: always;
-  padding: clamp(6px, 1.5vw, 16px);
+  padding: 0;
   display: flex;
 }
 
-/* Drukowana strona fizycznego organizera */
+/* KARTA STRONY ORGANIZERA */
 .single-tile-card.paper-sheet {
   width: 100%;
   background: var(--paper);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-tile);
-  padding: clamp(14px, 2.2vw, 24px) clamp(14px, 2.2vw, 24px) 58px;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  color: var(--fg);
+  border: 0;
+  border-radius: 0;
+  padding: clamp(16px, 2.2vw, 24px) clamp(16px, 2.4vw, 28px) 32px;
   display: flex;
   flex-direction: column;
-  height: clamp(430px, 68dvh, 660px);
+  height: clamp(470px, 68dvh, 660px);
   overflow-y: auto;
   overscroll-behavior-y: contain;
 }
 
-@media (max-width: 759px) {
-  .organizer-page-slide {
-    padding: 4px;
+/* UKŁAD ZDJĘCIE/RING + CZYSTA BIAŁA KARTA (WZORZEC MOCKUPÓW!) */
+.single-tile-card.paper-sheet.mock-sheet {
+  padding: 0;
+  overflow: hidden;
+}
+
+.single-tile-card.paper-sheet.mock-split-layout {
+  display: grid;
+  grid-template-columns: 42% 58%;
+  height: clamp(470px, 68dvh, 660px);
+}
+
+.mock-hero-zone {
+  position: relative;
+  min-height: 210px;
+  background: linear-gradient(170deg, var(--hdr-bg) 0%, var(--hdr-bg-2, #110c15) 100%);
+  color: #ffffff;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.mock-hero-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+.mock-hero-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(16, 10, 22, 0.08) 0%, rgba(16, 10, 22, 0.28) 52%, rgba(16, 10, 22, 0.78) 100%);
+}
+
+html.edition-mezczyzna .mock-hero-scrim {
+  background: linear-gradient(180deg, rgba(11, 15, 23, 0.08) 0%, rgba(11, 15, 23, 0.34) 52%, rgba(11, 15, 23, 0.82) 100%);
+}
+
+.mock-hero-scrim-strong {
+  background: linear-gradient(180deg, rgba(11, 10, 18, 0.56) 0%, rgba(11, 10, 18, 0.84) 100%) !important;
+}
+
+.mock-hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 20px 22px;
+}
+
+.mock-folio-chip {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(6px);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.9px;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.mock-hero-title {
+  display: flex;
+  flex-direction: column;
+  line-height: 0.96;
+}
+
+.mock-title-main {
+  font-size: clamp(1.55rem, 2.7vw, 2.2rem);
+  font-weight: 900;
+  letter-spacing: 0.4px;
+  color: #ffffff;
+  text-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+}
+
+.mock-title-year {
+  font-size: clamp(2.1rem, 3.6vw, 3rem);
+  font-weight: 900;
+  color: var(--hero-accent-year);
+  text-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+}
+
+.mock-hero-h2 {
+  margin: 0 0 6px;
+  font-size: clamp(1.35rem, 2.3vw, 1.85rem);
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.15;
+}
+
+.mock-hero-sub {
+  margin: 6px 0 0;
+  font-size: 0.86rem;
+  color: rgba(255, 255, 255, 0.88);
+  font-weight: 500;
+}
+
+/* Czysta biała strefa na desktopie i w telefonie */
+.mock-card-zone {
+  background: var(--paper);
+  color: var(--fg);
+  padding: clamp(16px, 2.2vw, 24px);
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+}
+
+.mock-greeting-block {
+  margin-bottom: 14px;
+}
+
+.mock-welcome-heading {
+  margin: 0;
+  font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--fg);
+}
+
+.mock-date-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.mock-date-text {
+  background: var(--panel);
+  border-color: var(--line);
+  color: var(--fg);
+  font-size: 0.84rem;
+}
+
+/* Wyróżniona karta: Dzisiejsze Słowo (Psalm 37:5 UBG) */
+button.mock-featured-word {
+  width: 100%;
+  min-height: 68px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: left;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+
+button.mock-featured-word:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.mock-app-badge {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--badge-grad);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.16);
+}
+
+.mock-word-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+
+.mock-word-kicker {
+  color: var(--accent);
+  font-size: 0.92rem;
+  font-weight: 800;
+}
+
+.mock-word-verse {
+  color: var(--fg);
+  font-size: 0.9rem;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.mock-word-ref {
+  color: var(--muted);
+  font-weight: 800;
+  font-size: 0.8rem;
+  margin-top: 2px;
+}
+
+/* Lista kafli szybkiego przejścia (Plan czytania / Modlitwa / Priorytety / Kalendarz) */
+.mock-action-list {
+  display: grid;
+  gap: 8px;
+}
+
+button.mock-list-row,
+a.mock-list-row.mock-link-row {
+  width: 100%;
+  min-height: 54px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--fg);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: left;
+  gap: 12px;
+  text-decoration: none;
+}
+
+button.mock-list-row:hover,
+a.mock-list-row.mock-link-row:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.mock-row-ico {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.05rem;
+  flex-shrink: 0;
+}
+
+.mock-row-text {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  line-height: 1.25;
+}
+
+.mock-row-text strong {
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.mock-row-text small {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.mock-row-chevron {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--muted);
+  flex-shrink: 0;
+}
+
+/* Rozwijane Zasady Ogólne na Stronie 1 */
+.rules-collapse-wrap {
+  margin-top: 12px;
+}
+
+button.rules-collapse-toggle {
+  width: 100%;
+  min-height: 44px;
+  justify-content: space-between;
+  background: var(--panel);
+  font-size: 0.85rem;
+}
+
+/* Pierścień postępu rocznego (Strona 3 Biblia) */
+.mock-ring-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  height: 100%;
+}
+
+.bible-progress-ring-box {
+  position: relative;
+  width: 124px;
+  height: 124px;
+  margin: 6px 0;
+}
+
+.bible-ring-svg {
+  transform: rotate(-90deg);
+}
+
+.ring-track {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.18);
+  stroke-width: 10;
+}
+
+.ring-fill {
+  fill: none;
+  stroke: var(--ring-stroke);
+  stroke-width: 10;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.35s ease;
+}
+
+.ring-label-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+}
+
+.ring-label-overlay strong {
+  font-size: 1.65rem;
+  font-weight: 900;
+  line-height: 1.05;
+}
+
+.ring-label-overlay small {
+  font-size: 0.68rem;
+  opacity: 0.85;
+  font-weight: 600;
+}
+
+.mock-bible-today-box {
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+}
+
+.mock-check-card {
+  width: 100%;
+  min-height: 52px !important;
+  padding: 10px 14px !important;
+  border-radius: 14px !important;
+  background: var(--accent-soft) !important;
+  border-color: var(--accent) !important;
+}
+
+/* Strona 9 Kalendarz ciemny panel skrótów */
+.mock-hero-dark-panel {
+  justify-content: center;
+}
+
+.mock-dark-shortcuts {
+  display: grid;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+button.mock-dark-row {
+  width: 100%;
+  min-height: 46px;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  font-size: 0.86rem;
+}
+
+button.mock-dark-row:hover {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: var(--hero-accent-year);
+}
+
+.annual-details-wrap {
+  margin-top: 14px;
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+}
+
+.annual-details-summary {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+/* Ciemne strony Christian Culture (Strona 11 Radio & Strona 12 Ekosystem) */
+.single-tile-card.paper-sheet.mock-dark-showcase {
+  background: linear-gradient(160deg, var(--hdr-bg) 0%, var(--hdr-bg-2, #0d0a13) 100%);
+  color: #ffffff;
+}
+
+.single-tile-card.paper-sheet.mock-dark-showcase .sheet-folio {
+  color: var(--hero-accent-year);
+  border-bottom-color: rgba(255, 255, 255, 0.14);
+}
+
+.single-tile-card.paper-sheet.mock-dark-showcase .swipe-hint {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.modules.dark-modules a {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+}
+
+.modules.dark-modules a:hover {
+  border-color: var(--hero-accent-year);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.modules.dark-modules a.eco-featured-card {
+  border-color: var(--hero-accent-year);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.11), rgba(255, 255, 255, 0.04));
+}
+
+.modules.dark-modules small {
+  color: rgba(255, 255, 255, 0.74);
+}
+
+/* Mobilny i pionowy (9:16) układ: Hero u góry, biała karta zaokrąglona pod spodem */
+@media (max-width: 859px) {
+  .book-nav-bar {
+    padding: 3px 6px;
+    margin-bottom: 6px;
   }
   .single-tile-card.paper-sheet {
-    height: calc(100dvh - 185px);
-    min-height: 360px;
-    max-height: 660px;
-    padding: 12px 12px 64px;
+    height: auto;
+    min-height: calc(100dvh - 180px);
+    max-height: none;
+    overflow-y: visible;
+    padding: 14px 12px 26px;
   }
-}
-
-html.edition-kobieta .single-tile-card.paper-sheet {
-  border-top: 4px solid var(--accent);
-}
-
-html.edition-mezczyzna .single-tile-card.paper-sheet {
-  border-left: 5px solid var(--steel);
-  border-top: 2px solid var(--accent);
+  .single-tile-card.paper-sheet.mock-sheet {
+    padding: 0;
+    overflow: visible;
+  }
+  .single-tile-card.paper-sheet.mock-split-layout {
+    display: grid;
+    height: auto;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+  }
+  .mock-hero-zone {
+    min-height: 178px;
+  }
+  .mock-hero-compact {
+    min-height: 158px;
+  }
+  .mock-hero-bible-ring {
+    min-height: 205px;
+  }
+  .mock-hero-content {
+    padding: 16px 16px 26px;
+  }
+  .mock-card-zone {
+    border-radius: 22px 22px 0 0;
+    margin-top: -16px;
+    position: relative;
+    z-index: 3;
+    overflow-y: visible;
+    padding: 16px 14px 24px;
+  }
 }
 
 /* Pagina drukarska u góry kartki */
@@ -872,7 +1317,7 @@ html.edition-mezczyzna .single-tile-card.paper-sheet {
 .single-tile-card h2 {
   margin: 0 0 8px;
   font-family: var(--font-display);
-  font-size: clamp(1.22rem, 2.4vw, 1.7rem);
+  font-size: clamp(1.18rem, 2.2vw, 1.58rem);
   line-height: 1.18;
 }
 
@@ -881,7 +1326,7 @@ html.edition-mezczyzna .single-tile-card.paper-sheet {
   display: none !important;
 }
 
-/* Form Elements inside Organizer Sheet */
+/* Pola formularzy */
 select,
 input[type="text"],
 input[type="number"],
@@ -929,7 +1374,7 @@ label.field-label span.lbl-title {
 
 .rules-list {
   display: grid;
-  gap: 10px;
+  gap: 8px;
   margin-top: 8px;
 }
 
@@ -938,7 +1383,7 @@ label.field-label span.lbl-title {
   border-radius: 12px;
   background: var(--panel);
   border-left: 4px solid var(--accent);
-  font-size: 0.9rem;
+  font-size: 0.88rem;
 }
 
 .task-row {
@@ -1010,18 +1455,22 @@ label.field-label span.lbl-title {
 }
 
 .save-status-text {
-  font-size: 0.86rem;
+  font-size: 0.85rem;
   font-weight: 600;
   color: var(--muted);
 }
 
-/* Calendar Grid (w prawym panelu i na Stronie 9) */
+/* Kalendarz (Strona 9 & Prawy panel) */
+.cal-box {
+  background: var(--surface);
+}
+
 .cal-nav {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  margin: 10px 0;
+  margin: 6px 0 10px;
 }
 
 .calendar {
@@ -1046,7 +1495,7 @@ label.field-label span.lbl-title {
   min-height: 44px;
   min-width: 0;
   padding: 4px 2px;
-  border-radius: 9px;
+  border-radius: 10px;
   font-size: 0.88rem;
   position: relative;
 }
@@ -1059,7 +1508,7 @@ label.field-label span.lbl-title {
 }
 
 .calendar button.cal-day.locked {
-  opacity: 0.52;
+  opacity: 0.48;
 }
 
 .calendar button.cal-day.sabbath-day {
@@ -1105,7 +1554,7 @@ label.field-label span.lbl-title {
   font-weight: 800;
 }
 
-/* Modules, Radio & QR */
+/* Moduły, Radio & QR */
 .modules {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -1133,7 +1582,7 @@ label.field-label span.lbl-title {
   margin-top: 10px;
   border-radius: 14px;
   overflow: hidden;
-  border: 1px solid var(--line);
+  border: 1px solid rgba(255, 255, 255, 0.2);
   background: #06080b;
 }
 
@@ -1179,11 +1628,53 @@ label.field-label span.lbl-title {
   display: block;
 }
 
+/* DOLNY PASEK APLIKACJI (Start · Kalendarz · Biblia · Zadania · Więcej) */
+.bottom-dock-nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 120;
+  height: 60px;
+  background: linear-gradient(90deg, var(--hdr-bg) 0%, var(--hdr-bg-2, #110d16) 100%);
+  border-top: 1px solid var(--hdr-border);
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: center;
+  padding: 0 max(4px, env(safe-area-inset-left));
+}
+
+button.dock-btn {
+  height: 54px;
+  min-height: 44px;
+  min-width: 0;
+  padding: 4px 2px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.72);
+  flex-direction: column;
+  gap: 2px;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+button.dock-btn .dock-ico {
+  font-size: 1.08rem;
+  line-height: 1;
+}
+
+button.dock-btn.is-dock-active,
+button.dock-btn:hover {
+  color: var(--hero-accent-year);
+  background: rgba(255, 255, 255, 0.08);
+}
+
 /* Modal */
 dialog {
   border: 1px solid var(--line);
   border-radius: var(--radius-tile);
-  background: var(--bg);
+  background: var(--surface);
   color: var(--fg);
   max-width: 530px;
   width: calc(100% - 24px);
@@ -1231,13 +1722,13 @@ legend {
 /* Footer */
 .org-footer {
   border-top: 1px solid var(--line);
-  padding: 14px clamp(12px, 4vw, 48px);
+  padding: 12px clamp(12px, 4vw, 48px);
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  background: var(--panel);
+  background: var(--surface);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1263,10 +1754,13 @@ html.reduce-motion .book-track {
 }
 
 @media print {
-  .no-print, header, footer, .right-edge-tab, .right-edge-drawer, .drawer-backdrop, dialog, .book-spine {
+  .no-print, header, footer, .right-edge-tab, .right-edge-drawer, .drawer-backdrop, dialog, .book-spine, .bottom-dock-nav {
     display: none !important;
   }
-  body { background: #fff !important; color: #000 !important; font-size: 9.5pt; }
+  body { background: #fff !important; color: #000 !important; font-size: 9.5pt; padding-bottom: 0; }
   .book-shell, .book-track { overflow: visible !important; display: block !important; border: 0 !important; box-shadow: none !important; }
   .single-tile-card.paper-sheet { height: auto !important; max-height: none !important; overflow: visible !important; box-shadow: none !important; border: 1px solid #ccc !important; }
+  .mock-split-layout { display: block !important; }
+  .mock-hero-zone { min-height: 0 !important; background: #fff !important; color: #000 !important; }
+  .mock-hero-img, .mock-hero-scrim { display: none !important; }
 }

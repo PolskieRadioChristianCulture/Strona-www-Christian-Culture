@@ -15,6 +15,7 @@ const MIME = {
   '.png': 'image/png',
   '.jpg': 'image/jpeg',
   '.svg': 'image/svg+xml',
+  '.webp': 'image/webp',
   '.pdf': 'application/pdf'
 };
 
@@ -161,8 +162,16 @@ async function run() {
     assert.equal(layoutMetricsDesktop.plusBorderWidth, 0, 'Top-left + should have no circular border');
     assert.notEqual(layoutMetricsDesktop.plusBorderRadius, '50%', 'Top-left + should not be a circle');
     assert.ok(layoutMetricsDesktop.maxSlideDelta <= 2, `Each slide must match track width (1 tile/page), delta=${layoutMetricsDesktop.maxSlideDelta}`);
+    assert.match(await page.getAttribute('#heroImgStart', 'src'), /hero-kobieta-start\.webp/);
 
-    await page.screenshot({ path: `${shotDir}/desktop_kobieta_book_16x9.png`, fullPage: false });
+    await page.screenshot({ path: `${shotDir}/desktop_kobieta_16x9.png`, fullPage: false });
+
+    // Check Bottom Dock jump -> Biblia ring & live progress ring calculation
+    await page.click('#bottomDockNav [data-open-tile="biblePlan"]');
+    await page.waitForTimeout(450);
+    assert.match(await page.textContent('#focusedTileIndicator'), /Strona 3 \/ 12/);
+    assert.equal(await page.textContent('#bibleProgressPct'), '0%');
+    await page.screenshot({ path: `${shotDir}/desktop_bible_ring_16x9.png`, fullPage: false });
 
     // Open single page: Prayer (via tab strip)
     await page.click('.book-tab-btn[data-tile-id="prayer"]');
@@ -183,11 +192,20 @@ async function run() {
     await page.waitForTimeout(180);
     assert.match(await page.textContent('#progressText'), /3 z 6/);
 
-    // Switch to Masculine edition (distinct CSS class & copy!)
+    // Switch to Masculine edition (distinct CSS class, hero art & copy!)
     await page.click('#btnEditionMezczyzna');
-    await page.waitForTimeout(120);
+    await page.waitForTimeout(150);
     assert.equal(await page.evaluate(() => document.documentElement.classList.contains('edition-mezczyzna')), true);
     assert.match(await page.textContent('#welcomeHeading'), /Uczniu Jezusa/);
+    assert.match(await page.getAttribute('#heroImgStart', 'src'), /hero-mezczyzna-start\.webp/);
+    await page.click('#bottomDockNav [data-open-tile="rules"]');
+    await page.waitForTimeout(450);
+    await page.screenshot({ path: `${shotDir}/desktop_mezczyzna_16x9.png`, fullPage: false });
+
+    // Verify Strona 9 interactive page calendar
+    await page.click('#bottomDockNav [data-open-tile="yearCal"]');
+    await page.waitForTimeout(450);
+    assert.equal(await page.locator('#pageCalendarGrid .cal-day').count(), 31);
 
     // Open Left standard + drawer trigger
     await page.waitForSelector('#cc-mobile-edge-dialog', { state: 'attached', timeout: 4000 });
@@ -291,15 +309,22 @@ async function run() {
       assert.equal(metrics.rightVisible, true, `Mobile/desktop 3-bar right drawer trigger must be visible at ${vp.w}px`);
 
       if (vp.w === 360) {
-        await p.screenshot({ path: `${shotDir}/mobile_360_9x16_book.png`, fullPage: false });
-        // Horizontal scroll / next page check on 9:16 phone
-        await p.click('#btnNextTile');
+        await p.screenshot({ path: `${shotDir}/mobile_360_kobieta_9x16.png`, fullPage: false });
+        // Biblia ring page on 9:16 phone
+        await p.click('#bottomDockNav [data-open-tile="biblePlan"]');
         await p.waitForTimeout(450);
-        assert.match(await p.textContent('#focusedTileIndicator'), /Strona 2 \/ 12/);
+        assert.match(await p.textContent('#focusedTileIndicator'), /Strona 3 \/ 12/);
+        await p.screenshot({ path: `${shotDir}/mobile_360_bible_ring_9x16.png`, fullPage: false });
+        // Switch back to Start & test Męska edition in 9:16 mobile
+        await p.click('#bottomDockNav [data-open-tile="rules"]');
+        await p.waitForTimeout(350);
         await p.click('#openRightOrganizerBtn');
         await p.waitForTimeout(180);
         assert.equal(await p.isVisible('#rightOrganizerDrawer'), true);
-        await p.screenshot({ path: `${shotDir}/mobile_360_drawer_menu.png`, fullPage: false });
+        await p.click('#drawerEdMezczyzna');
+        await p.click('#closeRightOrganizerBtn');
+        await p.waitForTimeout(200);
+        await p.screenshot({ path: `${shotDir}/mobile_360_mezczyzna_9x16.png`, fullPage: false });
       }
       if (vp.w === 768) {
         await p.click('#rightEdgeTabBtn');

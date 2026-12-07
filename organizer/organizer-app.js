@@ -120,7 +120,7 @@ const TILE_CATALOG = Object.freeze([
 ]);
 
 const BOOK_SHORT_TABS = Object.freeze({
-  rules: 'Zasady',
+  rules: 'Start',
   devotion: 'Słowo',
   biblePlan: 'Biblia 66',
   prayer: 'Modlitwa',
@@ -286,25 +286,37 @@ function applyAppearanceAndEdition() {
   el('drawerEdKobieta').classList.toggle('primary', isFemale);
   el('drawerEdMezczyzna').classList.toggle('primary', !isFemale);
   el('brandEditionTag').textContent = isFemale
-    ? 'Edycja Kobieca • Christian Culture'
-    : 'Edycja Męska • Christian Culture';
+    ? 'Bliżej Boga 2027 • Edycja Kobieca'
+    : 'Bliżej Boga 2027 • Edycja Męska';
+
+  const setImg = (id, src) => {
+    const img = el(id);
+    if (img && img.getAttribute('src') !== src) img.setAttribute('src', src);
+  };
+  setImg('heroImgStart', isFemale ? '/organizer/assets/hero-kobieta-start.webp' : '/organizer/assets/hero-mezczyzna-start.webp');
+  setImg('heroImgPrayer', isFemale ? '/organizer/assets/hero-kobieta-modlitwa.webp' : '/organizer/assets/hero-mezczyzna-modlitwa.webp');
+  setImg('heroImgGoals', isFemale ? '/organizer/assets/hero-kobieta-cele.webp' : '/organizer/assets/hero-mezczyzna-cele.webp');
+
+  const firstName = state.auth.authenticated && state.auth.name
+    ? String(state.auth.name).trim().split(/\s+/)[0]
+    : '';
+  const defaultCaller = isFemale ? 'Uczennico Jezusa' : 'Uczniu Jezusa';
+  el('welcomeHeading').textContent = `Dzień dobry, ${firstName || defaultCaller}!`;
 
   if (isFemale) {
-    el('welcomeHeading').textContent = 'Dobrze, że jesteś, Uczennico Jezusa!';
     el('editionIntro').textContent = 'Wzrastaj w pokoju serca, czułości, modlitwie i codziennej obecności Boga.';
     el('reflectionPromptLabel').textContent = 'Co Bóg mówi dzisiaj do mojego serca? (Z Biblią za pan brat)';
-    el('prayerHeading').textContent = 'Serce modlitwy i wdzięczności';
-    el('prayerPromptLabel').textContent = 'Moja modlitwa i osoby powierzone Bogu';
-    el('gratitudePromptLabel').textContent = 'Za co dziś dziękuję z całego serca?';
+    el('prayerHeading').textContent = 'Modlitwa i wdzięczność';
+    el('prayerPromptLabel').textContent = 'Moje modlitwy i intencje';
+    el('gratitudePromptLabel').textContent = 'Lista wdzięczności i odpowiedzi Boga';
     el('lifeHeading').textContent = 'Dom, relacje, troska, finanse i wieczór';
     el('servicePromptLabel').textContent = 'Jak mogę dziś wnieść pokój, troskę i miłość Jezusa?';
   } else {
-    el('welcomeHeading').textContent = 'Dobrze, że jesteś, Uczniu Jezusa!';
     el('editionIntro').textContent = 'Bądź mężny, mocny w Panu i wierny w powierzonych zadaniach oraz służbie.';
     el('reflectionPromptLabel').textContent = 'Co Słowo Boże dziś prostuje, umacnia i zleca mi do wykonania?';
-    el('prayerHeading').textContent = 'Modlitwa wartownika i wdzięczność';
-    el('prayerPromptLabel').textContent = 'O co walczę dzisiaj w modlitwie i kogo niosę przed Boga?';
-    el('gratitudePromptLabel').textContent = 'Za co jako uczeń Chrystusa dziś dziękuję?';
+    el('prayerHeading').textContent = 'Modlitwa i wdzięczność';
+    el('prayerPromptLabel').textContent = 'Moje modlitwy i intencje';
+    el('gratitudePromptLabel').textContent = 'Lista wdzięczności i odpowiedzi Boga';
     el('lifeHeading').textContent = 'Odpowiedzialność, dom, służba, praca i bilans dnia';
     el('servicePromptLabel').textContent = 'Jak mogę dziś stanąć wiernie w służbie, odpowiedzialności i miłości?';
   }
@@ -330,6 +342,44 @@ function updateHabitProgressUi(habitsArr) {
   el('progressText').textContent = `Postęp nawyków dnia: ${doneCount} z ${HABIT_LABELS.length}`;
   el('progressTrack').setAttribute('aria-valuenow', String(doneCount));
   el('progressFill').style.width = `${Math.round((doneCount / HABIT_LABELS.length) * 100)}%`;
+}
+
+function updateBibleProgressRing() {
+  const pctEl = el('bibleProgressPct');
+  const ringEl = el('bibleProgressRingCircle');
+  if (!pctEl || !ringEl) return;
+
+  const completedDates = new Set();
+  const curDate = currentDateStr();
+
+  try {
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k && k.startsWith(LOCAL_DAY_PREFIX)) {
+        const parsed = readStorageJson(k, null);
+        if (parsed && parsed.bibleDone) {
+          completedDates.add(k.slice(LOCAL_DAY_PREFIX.length));
+        }
+      }
+    }
+  } catch {}
+
+  for (const [dStr, entry] of state.monthEntriesMap.entries()) {
+    if (entry && entry.bibleDone) completedDates.add(dStr);
+    else if (entry && entry.bibleDone === false) completedDates.delete(dStr);
+  }
+
+  const domBibleCb = el('fieldBibleDone');
+  if (domBibleCb) {
+    if (domBibleCb.checked) completedDates.add(curDate);
+    else completedDates.delete(curDate);
+  }
+
+  const count = Math.min(365, completedDates.size);
+  const pct = count === 0 ? 0 : Math.min(100, Math.round((count / 365) * 100));
+  pctEl.textContent = `${pct}%`;
+  const circumference = 314.159;
+  ringEl.style.strokeDashoffset = (circumference * (1 - count / 365)).toFixed(2);
 }
 
 function buildHabitsCheckboxes() {
@@ -410,6 +460,7 @@ function applyDayEntryToDom(entry, editable) {
   document.querySelectorAll('[data-save-day-btn]').forEach((btn) => { btn.disabled = !editable; });
   el('btnDeleteDay').disabled = !editable;
   updateHabitProgressUi(habits);
+  updateBibleProgressRing();
 }
 
 function applyMonthFormToDom(monthly, editable) {
@@ -525,6 +576,24 @@ function renderActiveSingleTileVisibility() {
 
   if (tileMeta.id === 'yearCal') renderAnnualCalendar();
   if (tileMeta.id === 'printQr') renderQrGrid();
+  if (tileMeta.id === 'biblePlan') updateBibleProgressRing();
+
+  const dockTargetMap = {
+    rules: 'rules',
+    yearCal: 'yearCal',
+    monthPlan: 'yearCal',
+    goals: 'yearCal',
+    biblePlan: 'biblePlan',
+    devotion: 'biblePlan',
+    tasksHabits: 'tasksHabits',
+    lifeEvening: 'tasksHabits'
+  };
+  const activeDockId = dockTargetMap[tileMeta.id] || '';
+  document.querySelectorAll('#bottomDockNav .dock-btn').forEach((btn) => {
+    const isMatch = Boolean(activeDockId && btn.dataset.openTile === activeDockId);
+    btn.classList.toggle('is-dock-active', isMatch);
+    btn.setAttribute('aria-current', isMatch ? 'page' : 'false');
+  });
 }
 
 function alignBookTrackToActiveSlide(instant = false) {
@@ -593,23 +662,8 @@ function openLeftEcosystemEdgePanel() {
 /* ============================================================
    KALENDARZ & DANE DNIA
    ============================================================ */
-function renderMonthSelectorAndCalendar() {
-  const select = el('monthJump');
-  if (select.options.length === 0) {
-    MONTH_NAMES_PL.forEach((name, idx) => {
-      const opt = document.createElement('option');
-      opt.value = String(idx);
-      opt.textContent = `${name} 2027`;
-      select.append(opt);
-    });
-  }
-  select.value = String(state.monthIndex);
-  el('monthHeading').textContent = `${MONTH_NAMES_PL[state.monthIndex]} 2027`;
-  el('monthlyFormHeading').textContent = `${MONTH_NAMES_PL[state.monthIndex]} 2027 — Plan i podsumowanie`;
-  el('prevMonthBtn').disabled = state.monthIndex === 0;
-  el('nextMonthBtn').disabled = state.monthIndex === 11;
-
-  const grid = el('calendarGrid');
+function renderMonthGridInto(grid, closeDrawerOnSelect) {
+  if (!grid) return;
   grid.replaceChildren();
 
   WEEKDAY_SHORT_SUN_FIRST.forEach((wd, i) => {
@@ -647,12 +701,39 @@ function renderMonthSelectorAndCalendar() {
     );
     btn.addEventListener('click', () => {
       state.day = d;
-      if (!state.activeTileId) state.activeTileId = 'devotion';
+      if (!state.activeTileId || !closeDrawerOnSelect) {
+        if (!closeDrawerOnSelect) openSingleTile('tasksHabits');
+        else state.activeTileId = 'devotion';
+      }
       loadCurrentMonthAndDay();
-      closeRightDrawer();
+      if (closeDrawerOnSelect) closeRightDrawer();
     });
     grid.append(btn);
   }
+}
+
+function renderMonthSelectorAndCalendar() {
+  const select = el('monthJump');
+  if (select.options.length === 0) {
+    MONTH_NAMES_PL.forEach((name, idx) => {
+      const opt = document.createElement('option');
+      opt.value = String(idx);
+      opt.textContent = `${name} 2027`;
+      select.append(opt);
+    });
+  }
+  select.value = String(state.monthIndex);
+  const monthLabel = `${MONTH_NAMES_PL[state.monthIndex]} 2027`;
+  el('monthHeading').textContent = monthLabel;
+  if (el('pageMonthHeading')) el('pageMonthHeading').textContent = monthLabel;
+  el('monthlyFormHeading').textContent = `${monthLabel} — Plan i podsumowanie`;
+  el('prevMonthBtn').disabled = state.monthIndex === 0;
+  el('nextMonthBtn').disabled = state.monthIndex === 11;
+  if (el('pagePrevMonthBtn')) el('pagePrevMonthBtn').disabled = state.monthIndex === 0;
+  if (el('pageNextMonthBtn')) el('pageNextMonthBtn').disabled = state.monthIndex === 11;
+
+  renderMonthGridInto(el('calendarGrid'), true);
+  renderMonthGridInto(el('pageCalendarGrid'), false);
 }
 
 function renderAnnualCalendar() {
@@ -878,6 +959,9 @@ function updateStaticDayMeta() {
   if (slice) {
     el('biblePlanText').textContent = slice.text;
     el('btnReadMojaBiblia').href = slice.mojaBibliaUrl;
+    if (el('startBibleSlicePreview')) {
+      el('startBibleSlicePreview').textContent = `Dzisiaj: ${slice.text}`;
+    }
   }
 }
 
@@ -1404,21 +1488,37 @@ function wireEvents() {
     });
   });
 
-  // Calendar controls in Right Drawer
-  el('prevMonthBtn').addEventListener('click', () => {
+  // Calendar controls in Right Drawer & Strona 9
+  const goPrevMonth = () => {
     if (state.monthIndex > 0) {
       state.monthIndex -= 1;
       state.day = 1;
       loadCurrentMonthAndDay();
     }
-  });
-  el('nextMonthBtn').addEventListener('click', () => {
+  };
+  const goNextMonth = () => {
     if (state.monthIndex < 11) {
       state.monthIndex += 1;
       state.day = 1;
       loadCurrentMonthAndDay();
     }
-  });
+  };
+  el('prevMonthBtn').addEventListener('click', goPrevMonth);
+  el('nextMonthBtn').addEventListener('click', goNextMonth);
+  if (el('pagePrevMonthBtn')) el('pagePrevMonthBtn').addEventListener('click', goPrevMonth);
+  if (el('pageNextMonthBtn')) el('pageNextMonthBtn').addEventListener('click', goNextMonth);
+
+  if (el('dockMoreBtn')) {
+    el('dockMoreBtn').addEventListener('click', openRightDrawer);
+  }
+  if (el('btnToggleRulesDetails') && el('rulesCollapseBox')) {
+    el('btnToggleRulesDetails').addEventListener('click', () => {
+      const box = el('rulesCollapseBox');
+      const nextHidden = !box.hidden;
+      box.hidden = nextHidden;
+      el('btnToggleRulesDetails').setAttribute('aria-expanded', String(!nextHidden));
+    });
+  }
   el('monthJump').addEventListener('change', (ev) => {
     state.monthIndex = Number(ev.target.value) || 0;
     state.day = 1;
@@ -1468,7 +1568,12 @@ function wireEvents() {
 
   document.querySelectorAll('#organizerBookTrack [data-field]').forEach((node) => {
     node.addEventListener('input', scheduleSaveDay);
-    if (node.type === 'checkbox') node.addEventListener('change', scheduleSaveDay);
+    if (node.type === 'checkbox') {
+      node.addEventListener('change', () => {
+        if (node.id === 'fieldBibleDone') updateBibleProgressRing();
+        scheduleSaveDay();
+      });
+    }
   });
   document.querySelectorAll('[data-month-field]').forEach((node) => node.addEventListener('input', scheduleSaveMonth));
   document.querySelectorAll('[data-goal-field]').forEach((node) => node.addEventListener('input', scheduleSaveGoals));

@@ -145,7 +145,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
   <link rel="stylesheet" href="/css/cc-mobile-edge.css?v=20261113_edge13" />
-  <link rel="stylesheet" href="/organizer/organizer.css?v=20261207_4" />
+  <link rel="stylesheet" href="/organizer/organizer.css?v=20261207_6" />
 
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
@@ -156,7 +156,7 @@
   <script src="/components/cc-omni-search.js?v=20261128_1" defer></script>
   <script src="/js/cc-back-to-top.js?v=20261116_btt5" defer></script>
   <script src="/js/vendor-qrcode.min.js" defer></script>
-  <script type="module" src="/organizer/organizer-app.js?v=20261207_4"></script>
+  <script type="module" src="/organizer/organizer-app.js?v=20261207_5"></script>
 </head>
 <body>
   <a class="skip-link no-print" href="#mainContent">Przejdź do organizera</a>
@@ -215,11 +215,20 @@
           <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/>
         </svg>
       </button>
-      <a class="org-brand" href="/organizer" aria-label="Bliżej Boga 2027 — strona startowa organizera">
-        <img src="/app-christian-culture.png" width="34" height="34" alt="Logo Polskie Radio Christian Culture" />
+      <a class="org-brand" href="/organizer" aria-label="Christian Culture — Bliżej Boga 2027, strona startowa organizera">
+        <img class="brand-app-icon" src="/app-christian-culture.png" width="28" height="28" alt="Logo Polskie Radio Christian Culture" />
+        <span class="brand-wave-emblem" aria-hidden="true">
+          <svg viewBox="0 0 36 22" width="32" height="20" fill="none">
+            <rect x="2" y="8" width="3.5" height="6" rx="1.75" fill="currentColor" opacity=".82"/>
+            <rect x="8" y="4" width="3.5" height="14" rx="1.75" fill="currentColor" opacity=".92"/>
+            <rect x="14" y="1" width="3.5" height="20" rx="1.75" fill="currentColor"/>
+            <rect x="20" y="4" width="3.5" height="14" rx="1.75" fill="currentColor" opacity=".92"/>
+            <rect x="26" y="7" width="3.5" height="8" rx="1.75" fill="currentColor" opacity=".82"/>
+          </svg>
+        </span>
         <span class="org-brand-title">
-          <strong>BLIŻEJ <span class="accent">BOGA</span> 2027</strong>
-          <small id="brandEditionTag">Edycja Kobieca • Christian Culture</small>
+          <strong>CHRISTIAN CULTURE</strong>
+          <small id="brandEditionTag">Bliżej Boga 2027 • Edycja Kobieca</small>
         </span>
       </a>
     </div>
@@ -311,13 +320,11 @@
     <!-- KOMPAKTOWA BELKA DNIA I POSTĘPU -->
     <section class="app-top-strip no-print" aria-label="Bieżący dzień i rytm organizera">
       <div class="top-strip-greeting">
-        <div class="eyebrow" id="topGreetingLine">ŁADOWANIE CZASU POLSKIEGO...</div>
-        <h1 id="welcomeHeading">Z Bogiem każdego dnia.</h1>
+        <div class="eyebrow" id="topGreetingLine">TWÓJ CAŁOROCZNY PRZEWODNIK Z JEZUSEM</div>
         <p class="top-strip-sub" id="editionIntro">Z Bogiem planuj. Z Bogiem działaj. Z Bogiem wzrastaj.</p>
       </div>
       <div class="top-strip-meta">
         <div class="badges-row">
-          <span class="day-badge" id="activeDatePill">1 stycznia 2027 • Dzień 001 / 365</span>
           <span class="day-badge" id="accountBadge">Gość • Styczeń otwarty</span>
         </div>
         <div class="progress-inline">
@@ -357,57 +364,178 @@
         <div class="book-spine no-print" aria-hidden="true"></div>
         <div class="book-track" id="organizerBookTrack" tabindex="0" role="region" aria-label="Strony wydrukowanego organizera — przewijaj w lewo lub w prawo">
 
-          <!-- STRONA 1: ZASADY OGÓLNE -->
+          <!-- STRONA 1: START • BLIŻEJ BOGA 2027 -->
           <article class="organizer-page-slide tile-panel" data-tile-panel="rules" data-page-num="1">
-            <div class="single-tile-card paper-sheet">
-              <div class="sheet-folio">
-                <span>STRONA 01 / 12 • ZASADY OGÓLNE</span>
-                <span class="swipe-hint no-print">Przesuń w bok ↔</span>
+            <div class="single-tile-card paper-sheet mock-sheet mock-split-layout">
+              <div class="mock-hero-zone">
+                <img id="heroImgStart" class="mock-hero-img" src="/organizer/assets/hero-kobieta-start.webp" alt="Bliżej Boga 2027 — Biblijny Organizer Christian Culture" />
+                <div class="mock-hero-scrim" aria-hidden="true"></div>
+                <div class="mock-hero-content">
+                  <span class="mock-folio-chip">STRONA 01 / 12 • START</span>
+                  <div class="mock-hero-title">
+                    <span class="mock-title-main">BLIŻEJ BOGA</span>
+                    <span class="mock-title-year">2027</span>
+                  </div>
+                  <p class="mock-hero-sub">Biblijny Organizer · Przewodnik na każdy dzień</p>
+                </div>
               </div>
-              <h2>Jak korzystać z organizera „Bliżej Boga 2027”</h2>
-              <div class="rules-list sheet-two-col">
-                <div class="rule-item"><strong>Rano:</strong> Przeczytaj wyznaczone rozdziały z rocznego planu 66 ksiąg oraz rozważanie „Z Biblią za pan brat”, zapisz wnioski i modlitwę.</div>
-                <div class="rule-item"><strong>W ciągu dnia:</strong> Wybierz trzy najważniejsze priorytety dnia i wzrastaj w sześciu codziennych nawykach.</div>
-                <div class="rule-item"><strong>Wieczorem:</strong> Odznacz ukończone nawyki, zapisz wdzięczność Bogu i krótkie podsumowanie wieczorne.</div>
-                <div class="rule-item"><strong>Panele i nawigacja:</strong> Przewijaj strony poziomo palcem lub strzałkami ‹ ›. Po lewej pod <strong>+</strong> menu ekosystemu, po prawej z ikony <strong>☰</strong> wszystkie opcje organizera.</div>
-                <div class="rule-item"><strong>Szabat (Sobota):</strong> Piątek przypomina o przygotowaniu do szabatu, a sobota o odpoczynku i spotkaniu z Bogiem do zachodu słońca.</div>
-                <div class="rule-item"><strong>Styczeń i cały rok:</strong> Styczeń 2027 jest otwarty bez logowania; luty–grudzień oraz 396-stronicowy PDF A5 do druku są dla zweryfikowanych patronów i mecenasów Fundacji CC.</div>
-              </div>
-              <div class="quick">
-                <button type="button" class="primary" data-open-tile="devotion">Przejdź do dzisiejszego Słowa →</button>
-                <button type="button" data-open-tile="biblePlan">Roczny plan 66 ksiąg →</button>
+
+              <div class="mock-card-zone">
+                <div class="mock-greeting-block">
+                  <h1 id="welcomeHeading" class="mock-welcome-heading">Dzień dobry, Uczennico Jezusa!</h1>
+                  <div class="mock-date-row">
+                    <span class="mock-date-icon" aria-hidden="true">📅</span>
+                    <span class="day-badge mock-date-text" id="activeDatePill">1 stycznia 2027 • Dzień 001 / 365</span>
+                  </div>
+                </div>
+
+                <button type="button" class="mock-featured-word" data-open-tile="devotion">
+                  <span class="mock-app-badge" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v18H6.5A2.5 2.5 0 0 0 4 21V5.5ZM20 5.5A2.5 2.5 0 0 0 17.5 3H12v18h5.5A2.5 2.5 0 0 1 20 21V5.5Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg>
+                  </span>
+                  <span class="mock-word-body">
+                    <strong class="mock-word-kicker">Dzisiejsze Słowo</strong>
+                    <span class="mock-word-verse">„Powierz PANU swoją drogę i zaufaj mu, a on wszystko wykona;”</span>
+                    <small class="mock-word-ref">Psalm 37:5 (UBG)</small>
+                  </span>
+                  <span class="mock-row-chevron" aria-hidden="true">›</span>
+                </button>
+
+                <div class="mock-action-list">
+                  <button type="button" class="mock-list-row" data-open-tile="biblePlan">
+                    <span class="mock-row-ico" aria-hidden="true">📖</span>
+                    <span class="mock-row-text"><strong>Plan czytania Biblii</strong><small id="startBibleSlicePreview">Dzisiaj: Księga Rodzaju 1–3</small></span>
+                    <span class="mock-row-chevron" aria-hidden="true">›</span>
+                  </button>
+                  <button type="button" class="mock-list-row" data-open-tile="prayer">
+                    <span class="mock-row-ico" aria-hidden="true">🙏</span>
+                    <span class="mock-row-text"><strong>Modlitwa i wdzięczność</strong><small>Moje modlitwy, intencje i odpowiedzi Boga</small></span>
+                    <span class="mock-row-chevron" aria-hidden="true">›</span>
+                  </button>
+                  <button type="button" class="mock-list-row" data-open-tile="tasksHabits">
+                    <span class="mock-row-ico" aria-hidden="true">✓</span>
+                    <span class="mock-row-text"><strong>Priorytety i 6 nawyków dnia</strong><small>Plan dnia i nawyki ucznia Jezusa</small></span>
+                    <span class="mock-row-chevron" aria-hidden="true">›</span>
+                  </button>
+                  <button type="button" class="mock-list-row" data-open-tile="yearCal">
+                    <span class="mock-row-ico" aria-hidden="true">🗓</span>
+                    <span class="mock-row-text"><strong>Kalendarz 365 dni (Nd–So)</strong><small>Tydzień od niedzieli + przygotowanie do szabatu</small></span>
+                    <span class="mock-row-chevron" aria-hidden="true">›</span>
+                  </button>
+                </div>
+
+                <div class="rules-collapse-wrap">
+                  <button type="button" class="rules-collapse-toggle" id="btnToggleRulesDetails" aria-expanded="false">
+                    <span>Zasady ogólne organizera „Bliżej Boga 2027”</span>
+                    <span aria-hidden="true">▾</span>
+                  </button>
+                  <div class="rules-list" id="rulesCollapseBox" hidden>
+                    <div class="rule-item"><strong>Rano:</strong> Przeczytaj wyznaczone rozdziały z planu 66 ksiąg oraz rozważanie „Z Biblią za pan brat”, zapisz wnioski i modlitwę.</div>
+                    <div class="rule-item"><strong>W ciągu dnia:</strong> Wybierz trzy najważniejsze priorytety dnia i wzrastaj w sześciu codziennych nawykach.</div>
+                    <div class="rule-item"><strong>Wieczorem:</strong> Odznacz ukończone nawyki, zapisz wdzięczność Bogu i krótkie podsumowanie wieczorne.</div>
+                    <div class="rule-item"><strong>Panele i nawigacja:</strong> Przewijaj strony poziomo (jak wydrukowany organizer). Po lewej pod <strong>+</strong> menu ekosystemu, po prawej z ikony <strong>☰</strong> wszystkie opcje organizera.</div>
+                    <div class="rule-item"><strong>Szabat (Sobota):</strong> Piątek przypomina o przygotowaniu do szabatu, a sobota o odpoczynku i spotkaniu z Bogiem do zachodu słońca.</div>
+                    <div class="rule-item"><strong>Styczeń i cały rok:</strong> Styczeń 2027 jest otwarty bez logowania; luty–grudzień oraz 396-stronicowy PDF A5 do druku są dla zweryfikowanych patronów i mecenasów Fundacji CC.</div>
+                  </div>
+                </div>
               </div>
             </div>
           </article>
 
           <!-- STRONA 2: Z BIBLIĄ ZA PAN BRAT & ROZWAŻANIE -->
           <article class="organizer-page-slide tile-panel" data-tile-panel="devotion" data-page-num="2" data-day-gated="1">
-            <div class="single-tile-card paper-sheet">
-              <div class="sheet-folio">
-                <span id="dayDateHeadingDevotion">STRONA 02 / 12 • PIĄTEK, 1 STYCZNIA 2027</span>
-                <span class="swipe-hint no-print">Przesuń w bok ↔</span>
-              </div>
-              <div class="tile-lock-box notice" hidden>
-                <strong>Dostęp całoroczny (luty–grudzień 2027)</strong>
-                <p style="margin:6px 0">Wybrany dzień znajduje się poza otwartym styczniem. Zaloguj się przez Google (LUMINA), aby odblokować cały rok jako patron lub mecenas.</p>
-                <div class="quick">
-                  <button type="button" class="primary" data-action="auth-login">Zaloguj z Google (LUMINA)</button>
-                  <a class="btn-link" href="https://patronite.pl/z/fundacja-christian-culture" target="_blank" rel="noopener noreferrer">Patronite ↗</a>
-                  <a class="btn-link" href="https://zrzutka.pl/ChristianCulture" target="_blank" rel="noopener noreferrer">Zrzutka.pl ↗</a>
-                  <button type="button" data-action="back-to-january">Wróć do stycznia</button>
+            <div class="single-tile-card paper-sheet mock-sheet mock-split-layout">
+              <div class="mock-hero-zone mock-hero-compact">
+                <img class="mock-hero-img" src="/organizer/assets/hero-bible-glow.webp" alt="Otwarta Biblia w świetle poranka" loading="lazy" />
+                <div class="mock-hero-scrim" aria-hidden="true"></div>
+                <div class="mock-hero-content">
+                  <span class="mock-folio-chip" id="dayDateHeadingDevotion">STRONA 02 / 12 • PIĄTEK, 1 STYCZNIA 2027</span>
+                  <h2 class="mock-hero-h2">Z Biblią za pan brat</h2>
+                  <p class="mock-hero-sub">Codzienne rozważanie i osobiste wnioski przed Bogiem</p>
                 </div>
               </div>
-              <div class="tile-protected-body">
-                <h2>Z Biblią za pan brat &amp; osobiste wnioski</h2>
-                <div id="sabbathNoticeDevotion" class="notice" hidden></div>
-                <p id="devotionStatusText" aria-live="polite">Ładowanie powiązania z Akademią Biblijną...</p>
-                <p id="devotionLinksWrap" style="margin:6px 0 10px"></p>
+              <div class="mock-card-zone">
+                <div class="tile-lock-box notice" hidden>
+                  <strong>Dostęp całoroczny (luty–grudzień 2027)</strong>
+                  <p style="margin:6px 0">Wybrany dzień znajduje się poza otwartym styczniem. Zaloguj się przez Google (LUMINA), aby odblokować cały rok jako patron lub mecenas.</p>
+                  <div class="quick">
+                    <button type="button" class="primary" data-action="auth-login">Zaloguj z Google (LUMINA)</button>
+                    <a class="btn-link" href="https://patronite.pl/z/fundacja-christian-culture" target="_blank" rel="noopener noreferrer">Patronite ↗</a>
+                    <a class="btn-link" href="https://zrzutka.pl/ChristianCulture" target="_blank" rel="noopener noreferrer">Zrzutka.pl ↗</a>
+                    <button type="button" data-action="back-to-january">Wróć do stycznia</button>
+                  </div>
+                </div>
+                <div class="tile-protected-body">
+                  <div id="sabbathNoticeDevotion" class="notice" hidden></div>
+                  <p id="devotionStatusText" aria-live="polite">Ładowanie powiązania z Akademią Biblijną...</p>
+                  <p id="devotionLinksWrap" style="margin:6px 0 10px"></p>
 
-                <label class="field-label">
-                  <span class="lbl-title" id="reflectionPromptLabel">Z Biblią za pan brat • osobiste wnioski</span>
-                  <textarea id="fieldReflection" data-field="reflection" maxlength="3000" placeholder="Zapisz to, co Bóg mówi dzisiaj do Twojego serca..."></textarea>
-                </label>
+                  <label class="field-label">
+                    <span class="lbl-title" id="reflectionPromptLabel">Z Biblią za pan brat • osobiste wnioski</span>
+                    <textarea id="fieldReflection" data-field="reflection" maxlength="3000" placeholder="Zapisz to, co Bóg mówi dzisiaj do Twojego serca..."></textarea>
+                  </label>
 
+                  <div class="status-bar no-print">
+                    <span class="save-status-text" data-save-status aria-live="polite">Gotowy do zapisu.</span>
+                    <div class="quick" style="margin:0">
+                      <button type="button" data-day-nav="prev">← Poprzedni dzień</button>
+                      <button type="button" data-day-nav="next">Następny dzień →</button>
+                      <button type="button" class="primary" data-save-day-btn>Zapisz</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- STRONA 3: ROCZNY PLAN CZYTANIA 66 KSIĄG -->
+          <article class="organizer-page-slide tile-panel" data-tile-panel="biblePlan" data-page-num="3">
+            <div class="single-tile-card paper-sheet mock-sheet mock-split-layout">
+              <div class="mock-hero-zone mock-hero-bible-ring">
+                <img class="mock-hero-img" src="/organizer/assets/hero-bible-glow.webp" alt="Otwarta Biblia — Plan czytania 66 ksiąg" loading="lazy" />
+                <div class="mock-hero-scrim mock-hero-scrim-strong" aria-hidden="true"></div>
+                <div class="mock-hero-content mock-ring-center">
+                  <span class="mock-folio-chip">STRONA 03 / 12 • PLAN CZYTANIA BIBLII</span>
+                  <div class="bible-progress-ring-box" aria-label="Roczny postęp czytania Biblii">
+                    <svg class="bible-ring-svg" viewBox="0 0 120 120" width="124" height="124" aria-hidden="true">
+                      <circle class="ring-track" cx="60" cy="60" r="50" />
+                      <circle class="ring-fill" id="bibleProgressRingCircle" cx="60" cy="60" r="50" stroke-dasharray="314.159" stroke-dashoffset="314.159" />
+                    </svg>
+                    <div class="ring-label-overlay">
+                      <strong id="bibleProgressPct">0%</strong>
+                      <small>Postęp roczny</small>
+                    </div>
+                  </div>
+                  <p class="mock-hero-sub">66 ksiąg • 1189 rozdziałów w 365 dni</p>
+                </div>
+              </div>
+              <div class="mock-card-zone">
+                <div class="mock-bible-today-box">
+                  <small class="mock-word-kicker">Dzisiaj czytaj:</small>
+                  <strong id="biblePlanText" style="font-size:1.2rem;display:block;margin-top:2px">Księga Rodzaju 1–3</strong>
+                  <p style="margin:6px 0 0;color:var(--muted)" id="biblePlanDayLabel">Wybrany dzień roku: 001 / 365</p>
+                </div>
+                <div class="mock-action-list" style="margin-top:12px">
+                  <label class="check-wrap mock-check-card">
+                    <input type="checkbox" id="fieldBibleDone" data-field="bibleDone" />
+                    <span><strong>Przeczytane dzisiaj</strong> — odznacz po lekturze rozdziałów</span>
+                  </label>
+                  <a class="mock-list-row mock-link-row" id="btnReadMojaBiblia" href="https://polskieradio.cc/mojabiblia?book=GEN&chapter=1" target="_blank" rel="noopener noreferrer">
+                    <span class="mock-row-ico" aria-hidden="true">📖</span>
+                    <span class="mock-row-text"><strong>Czytaj w MojaBiblia (UBG / interlinia)</strong><small>Otwórz dzisiejsze rozdziały bezpośrednio w Biblii</small></span>
+                    <span class="mock-row-chevron" aria-hidden="true">↗</span>
+                  </a>
+                  <a class="mock-list-row mock-link-row" href="https://polskieradio.cc/biblia-audio" target="_blank" rel="noopener noreferrer">
+                    <span class="mock-row-ico" aria-hidden="true">🎧</span>
+                    <span class="mock-row-text"><strong>Biblia Audio PL</strong><small>Słuchaj czytanej Biblii po polsku</small></span>
+                    <span class="mock-row-chevron" aria-hidden="true">↗</span>
+                  </a>
+                  <a class="mock-list-row mock-link-row" href="https://polskieradio.cc/audiobible/" target="_blank" rel="noopener noreferrer">
+                    <span class="mock-row-ico" aria-hidden="true">🌍</span>
+                    <span class="mock-row-text"><strong>Global Audio Bible</strong><small>Słuchaj w języku angielskim</small></span>
+                    <span class="mock-row-chevron" aria-hidden="true">↗</span>
+                  </a>
+                </div>
                 <div class="status-bar no-print">
                   <span class="save-status-text" data-save-status aria-live="polite">Gotowy do zapisu.</span>
                   <div class="quick" style="margin:0">
@@ -420,68 +548,42 @@
             </div>
           </article>
 
-          <!-- STRONA 3: ROCZNY PLAN CZYTANIA 66 KSIĄG -->
-          <article class="organizer-page-slide tile-panel" data-tile-panel="biblePlan" data-page-num="3">
-            <div class="single-tile-card paper-sheet">
-              <div class="sheet-folio">
-                <span>STRONA 03 / 12 • ROCZNY PLAN BIBLII</span>
-                <span class="swipe-hint no-print">Przesuń w bok ↔</span>
-              </div>
-              <h2>66 ksiąg • 1189 rozdziałów w 365 dni</h2>
-              <div class="notice">
-                <strong id="biblePlanText" style="font-size:1.15rem">Księga Rodzaju 1–3</strong>
-                <p style="margin:6px 0 0;color:var(--muted)" id="biblePlanDayLabel">Wybrany dzień roku: 001 / 365</p>
-              </div>
-              <div class="quick">
-                <label class="check-wrap">
-                  <input type="checkbox" id="fieldBibleDone" data-field="bibleDone" />
-                  <span>Przeczytane dzisiaj</span>
-                </label>
-                <a class="btn-link btn-primary" id="btnReadMojaBiblia" href="https://polskieradio.cc/mojabiblia?book=GEN&chapter=1" target="_blank" rel="noopener noreferrer">Czytaj w MojaBiblia ↗</a>
-                <a class="btn-link" href="https://polskieradio.cc/audiobible/" target="_blank" rel="noopener noreferrer">Global Audio Bible ↗</a>
-                <a class="btn-link" href="https://polskieradio.cc/biblia-audio" target="_blank" rel="noopener noreferrer">Biblia Audio PL ↗</a>
-              </div>
-              <div class="status-bar no-print">
-                <span class="save-status-text" data-save-status aria-live="polite">Gotowy do zapisu.</span>
-                <div class="quick" style="margin:0">
-                  <button type="button" data-day-nav="prev">← Poprzedni dzień</button>
-                  <button type="button" data-day-nav="next">Następny dzień →</button>
-                  <button type="button" class="primary" data-save-day-btn>Zapisz</button>
-                </div>
-              </div>
-            </div>
-          </article>
-
           <!-- STRONA 4: MODLITWA I WDZIĘCZNOŚĆ -->
           <article class="organizer-page-slide tile-panel" data-tile-panel="prayer" data-page-num="4" data-day-gated="1">
-            <div class="single-tile-card paper-sheet">
-              <div class="sheet-folio">
-                <span>STRONA 04 / 12 • MODLITWA I WDZIĘCZNOŚĆ</span>
-                <span class="swipe-hint no-print">Przesuń w bok ↔</span>
-              </div>
-              <div class="tile-lock-box notice" hidden>
-                <strong>Dostęp całoroczny (luty–grudzień 2027)</strong>
-                <p style="margin:6px 0">Ten dzień znajduje się w miesiącach dostępnych dla patronów i mecenasów Fundacji Christian Culture.</p>
-                <div class="quick">
-                  <button type="button" class="primary" data-action="auth-login">Zaloguj z Google (LUMINA)</button>
-                  <button type="button" data-action="back-to-january">Wróć do stycznia</button>
+            <div class="single-tile-card paper-sheet mock-sheet mock-split-layout">
+              <div class="mock-hero-zone mock-hero-compact">
+                <img id="heroImgPrayer" class="mock-hero-img" src="/organizer/assets/hero-kobieta-modlitwa.webp" alt="Modlitwa i wdzięczność" loading="lazy" />
+                <div class="mock-hero-scrim" aria-hidden="true"></div>
+                <div class="mock-hero-content">
+                  <span class="mock-folio-chip">STRONA 04 / 12 • MODLITWA I WDZIĘCZNOŚĆ</span>
+                  <h2 id="prayerHeading" class="mock-hero-h2">Modlitwa i wdzięczność</h2>
+                  <p class="mock-hero-sub">Moje modlitwy · Lista wdzięczności · Intencje · Odpowiedzi Boga</p>
                 </div>
               </div>
-              <div class="tile-protected-body">
-                <h2 id="prayerHeading">Modlitwa i wdzięczność</h2>
-                <div class="two-col">
-                  <label class="field-label">
-                    <span class="lbl-title" id="prayerPromptLabel">Modlitwa</span>
-                    <textarea id="fieldPrayer" data-field="prayer" maxlength="2000" placeholder="Sprawy, osoby i prośby powierzane Bogu..."></textarea>
-                  </label>
-                  <label class="field-label">
-                    <span class="lbl-title" id="gratitudePromptLabel">Za co dziękuję Bogu?</span>
-                    <textarea id="fieldGratitude" data-field="gratitude" maxlength="1500" placeholder="Drobne i wielkie dary dzisiejszego dnia..."></textarea>
-                  </label>
+              <div class="mock-card-zone">
+                <div class="tile-lock-box notice" hidden>
+                  <strong>Dostęp całoroczny (luty–grudzień 2027)</strong>
+                  <p style="margin:6px 0">Ten dzień znajduje się w miesiącach dostępnych dla patronów i mecenasów Fundacji Christian Culture.</p>
+                  <div class="quick">
+                    <button type="button" class="primary" data-action="auth-login">Zaloguj z Google (LUMINA)</button>
+                    <button type="button" data-action="back-to-january">Wróć do stycznia</button>
+                  </div>
                 </div>
-                <div class="status-bar no-print">
-                  <span class="save-status-text" data-save-status aria-live="polite">Gotowy do zapisu.</span>
-                  <button type="button" class="primary" data-save-day-btn>Zapisz modlitwę</button>
+                <div class="tile-protected-body">
+                  <div class="two-col">
+                    <label class="field-label">
+                      <span class="lbl-title" id="prayerPromptLabel">Moje modlitwy i intencje</span>
+                      <textarea id="fieldPrayer" data-field="prayer" maxlength="2000" placeholder="Sprawy, osoby i prośby powierzane Bogu..."></textarea>
+                    </label>
+                    <label class="field-label">
+                      <span class="lbl-title" id="gratitudePromptLabel">Lista wdzięczności i odpowiedzi Boga</span>
+                      <textarea id="fieldGratitude" data-field="gratitude" maxlength="1500" placeholder="Drobne i wielkie dary dzisiejszego dnia..."></textarea>
+                    </label>
+                  </div>
+                  <div class="status-bar no-print">
+                    <span class="save-status-text" data-save-status aria-live="polite">Gotowy do zapisu.</span>
+                    <button type="button" class="primary" data-save-day-btn>Zapisz modlitwę</button>
+                  </div>
                 </div>
               </div>
             </div>
@@ -651,55 +753,80 @@
 
           <!-- STRONA 8: CELE ROCZNE 2027 -->
           <article class="organizer-page-slide tile-panel" data-tile-panel="goals" data-page-num="8">
-            <div class="single-tile-card paper-sheet">
-              <div class="sheet-folio">
-                <span>STRONA 08 / 12 • CELE ROCZNE 2027</span>
-                <span class="swipe-hint no-print">Przesuń w bok ↔</span>
+            <div class="single-tile-card paper-sheet mock-sheet mock-split-layout">
+              <div class="mock-hero-zone mock-hero-compact">
+                <img id="heroImgGoals" class="mock-hero-img" src="/organizer/assets/hero-kobieta-cele.webp" alt="Cele roczne 2027 i rozwój" loading="lazy" />
+                <div class="mock-hero-scrim" aria-hidden="true"></div>
+                <div class="mock-hero-content">
+                  <span class="mock-folio-chip">STRONA 08 / 12 • CELE I ROZWÓJ</span>
+                  <h2 class="mock-hero-h2">Moje cele na 2027 rok</h2>
+                  <p class="mock-hero-sub">Cele roczne · Dobre nawyki · Rozwój duchowy · Rodzina · Finanse i służba</p>
+                </div>
               </div>
-              <h2>Moje cele na 2027 rok</h2>
-              <div class="two-col">
-                <label class="field-label">
-                  <span class="lbl-title">Wiara i relacja z Bogiem</span>
-                  <textarea data-goal-field="faith_god" maxlength="1500"></textarea>
-                </label>
-                <label class="field-label">
-                  <span class="lbl-title">Rodzina i relacje</span>
-                  <textarea data-goal-field="family_relations" maxlength="1500"></textarea>
-                </label>
-                <label class="field-label">
-                  <span class="lbl-title">Charakter i zdrowie</span>
-                  <textarea data-goal-field="character_health" maxlength="1500"></textarea>
-                </label>
-                <label class="field-label">
-                  <span class="lbl-title">Praca i finanse</span>
-                  <textarea data-goal-field="work_finance" maxlength="1500"></textarea>
-                </label>
-                <label class="field-label">
-                  <span class="lbl-title">Misja i służba</span>
-                  <textarea data-goal-field="mission_service" maxlength="1500"></textarea>
-                </label>
-                <label class="field-label">
-                  <span class="lbl-title">Za co chcę dziękować Bogu?</span>
-                  <textarea data-goal-field="thanksgiving" maxlength="1500"></textarea>
-                </label>
-              </div>
-              <div class="status-bar no-print">
-                <span class="save-status-text" id="goalsSaveStatus" aria-live="polite">Gotowe.</span>
-                <button type="button" class="primary" id="btnSaveGoalsNow">Zapisz cele roczne</button>
+              <div class="mock-card-zone">
+                <div class="two-col">
+                  <label class="field-label">
+                    <span class="lbl-title">Wiara i relacja z Bogiem</span>
+                    <textarea data-goal-field="faith_god" maxlength="1500"></textarea>
+                  </label>
+                  <label class="field-label">
+                    <span class="lbl-title">Rodzina i relacje</span>
+                    <textarea data-goal-field="family_relations" maxlength="1500"></textarea>
+                  </label>
+                  <label class="field-label">
+                    <span class="lbl-title">Charakter i zdrowie</span>
+                    <textarea data-goal-field="character_health" maxlength="1500"></textarea>
+                  </label>
+                  <label class="field-label">
+                    <span class="lbl-title">Praca i finanse</span>
+                    <textarea data-goal-field="work_finance" maxlength="1500"></textarea>
+                  </label>
+                  <label class="field-label">
+                    <span class="lbl-title">Misja i służba</span>
+                    <textarea data-goal-field="mission_service" maxlength="1500"></textarea>
+                  </label>
+                  <label class="field-label">
+                    <span class="lbl-title">Za co chcę dziękować Bogu?</span>
+                    <textarea data-goal-field="thanksgiving" maxlength="1500"></textarea>
+                  </label>
+                </div>
+                <div class="status-bar no-print">
+                  <span class="save-status-text" id="goalsSaveStatus" aria-live="polite">Gotowe.</span>
+                  <button type="button" class="primary" id="btnSaveGoalsNow">Zapisz cele roczne</button>
+                </div>
               </div>
             </div>
           </article>
 
           <!-- STRONA 9: KALENDARZ ROCZNY 2027 (365 DNI) -->
           <article class="organizer-page-slide tile-panel" data-tile-panel="yearCal" data-page-num="9">
-            <div class="single-tile-card paper-sheet">
-              <div class="sheet-folio">
-                <span>STRONA 09 / 12 • KALENDARZ ROCZNY 2027</span>
-                <span class="swipe-hint no-print">Przesuń w bok ↔</span>
+            <div class="single-tile-card paper-sheet mock-sheet mock-split-layout">
+              <div class="mock-hero-zone mock-hero-dark-panel">
+                <div class="mock-hero-content">
+                  <span class="mock-folio-chip">STRONA 09 / 12 • KALENDARZ</span>
+                  <h2 class="mock-hero-h2" style="margin-bottom:8px">Kalendarz 365 dni</h2>
+                  <p class="mock-hero-sub">Tydzień zawsze zaczyna się w niedzielę (Nd) i prowadzi ku sobocie (Szabat).</p>
+                  <div class="mock-dark-shortcuts">
+                    <button type="button" class="mock-dark-row" data-open-tile="tasksHabits"><span>📋 Plan dnia i priorytety</span><span>›</span></button>
+                    <button type="button" class="mock-dark-row" data-open-tile="lifeEvening"><span>📌 Wydarzenia, rodzina i służba</span><span>›</span></button>
+                    <button type="button" class="mock-dark-row" data-open-tile="devotion"><span>🕯 Przygotowanie do szabatu</span><span>›</span></button>
+                  </div>
+                </div>
               </div>
-              <h2>365 dni • tydzień od niedzieli do soboty</h2>
-              <p>Kliknij dowolny miesiąc, aby przejść bezpośrednio do wybranego miesiąca organizera.</p>
-              <div class="annual-grid" id="annualCalendarGrid"></div>
+              <div class="mock-card-zone">
+                <div class="cal-box" aria-label="Interaktywny kalendarz bieżącego miesiąca">
+                  <div class="cal-nav">
+                    <button type="button" id="pagePrevMonthBtn" aria-label="Poprzedni miesiąc">‹</button>
+                    <strong id="pageMonthHeading" style="font-size:1.05rem">Styczeń 2027</strong>
+                    <button type="button" id="pageNextMonthBtn" aria-label="Następny miesiąc">›</button>
+                  </div>
+                  <div class="calendar" id="pageCalendarGrid"></div>
+                </div>
+                <details class="annual-details-wrap">
+                  <summary class="annual-details-summary">Pokaż wszystkie 12 miesięcy roku 2027 (365 dni)</summary>
+                  <div class="annual-grid" id="annualCalendarGrid"></div>
+                </details>
+              </div>
             </div>
           </article>
 
@@ -723,21 +850,21 @@
 
           <!-- STRONA 11: RADIO CHRISTIAN CULTURE 24/7 -->
           <article class="organizer-page-slide tile-panel" data-tile-panel="radio" data-page-num="11">
-            <div class="single-tile-card paper-sheet">
+            <div class="single-tile-card paper-sheet mock-dark-showcase">
               <div class="sheet-folio">
                 <span>STRONA 11 / 12 • RADIO CHRISTIAN CULTURE 24/7</span>
                 <span class="swipe-hint no-print">Przesuń w bok ↔</span>
               </div>
-              <h2>Słuchaj Słowa Bożego i muzyki w tle</h2>
+              <h2>Radio na żywo Christian Culture</h2>
               <p>Oficjalny odtwarzacz uruchamiany po kliknięciu, bez wysyłania żadnych prywatnych danych organizera.</p>
               <div class="quick">
-                <button type="button" class="primary" id="btnLoadRadioBar">Uruchom odtwarzacz radia CC (/embed/bar)</button>
+                <button type="button" class="primary" id="btnLoadRadioBar">▶ Uruchom odtwarzacz radia CC (/embed/bar)</button>
                 <button type="button" id="btnToggleRadioBar" hidden>Zwiń odtwarzacz</button>
               </div>
               <div class="radio-frame-wrap" id="radioFrameWrap" hidden>
                 <iframe id="radioIframe" class="radio-frame" title="Oficjalny odtwarzacz Polskie Radio Christian Culture" allow="autoplay"></iframe>
               </div>
-              <div class="modules">
+              <div class="modules dark-modules">
                 <a href="https://cclite.pl/" target="_blank" rel="noopener noreferrer"><strong>Polskie Radio CC</strong><br /><small>Polskie audycje · CC Lite ↗</small></a>
                 <a href="https://cclite.pl/" target="_blank" rel="noopener noreferrer"><strong>Christian Culture Global</strong><br /><small>Radio międzynarodowe · CC Lite ↗</small></a>
                 <a href="https://cclite.pl/" target="_blank" rel="noopener noreferrer"><strong>Biblia Audio PL</strong><br /><small>Biblia czytana · CC Lite ↗</small></a>
@@ -750,22 +877,23 @@
 
           <!-- STRONA 12: EKOSYSTEM CC, PRYWATNOŚĆ I MECENAT -->
           <article class="organizer-page-slide tile-panel" data-tile-panel="ecosystem" data-page-num="12">
-            <div class="single-tile-card paper-sheet">
+            <div class="single-tile-card paper-sheet mock-dark-showcase">
               <div class="sheet-folio">
-                <span>STRONA 12 / 12 • EKOSYSTEM, PRYWATNOŚĆ I MECENAT</span>
+                <span>STRONA 12 / 12 • CHRISTIAN CULTURE • EKOSYSTEM</span>
                 <span class="swipe-hint no-print">Koniec zeszytu ↩</span>
               </div>
-              <h2>Twoje narzędzia, dane i wsparcie misji</h2>
-              <div class="modules">
-                <a href="https://polskieradio.cc/mess" target="_blank" rel="noopener noreferrer"><strong>LUMI MESS</strong><br /><small>Rozmawiaj i módl się z innymi</small></a>
-                <a href="https://polskieradio.cc/sba/" target="_blank" rel="noopener noreferrer"><strong>Scrolluj Biblię</strong><br /><small>Odkrywaj Słowo Boże</small></a>
-                <a href="https://polskieradio.cc/ai/aplikacja" target="_blank" rel="noopener noreferrer"><strong>AI dla Jezusa</strong><br /><small>Studiuj, planuj i rozwijaj się</small></a>
-                <a href="https://polskieradio.cc/wyszukiwarka" target="_blank" rel="noopener noreferrer"><strong>Wyszukiwarka CC</strong><br /><small>Odkrywaj wartościowe treści</small></a>
-                <a href="https://polskieradio.cc/fundacja" target="_blank" rel="noopener noreferrer"><strong>Fundacja Christian Culture</strong><br /><small>Poznaj naszą misję</small></a>
-                <a href="https://patronite.pl/z/fundacja-christian-culture" target="_blank" rel="noopener noreferrer"><strong>Patronite</strong><br /><small>Zostań patronem</small></a>
-                <a href="https://zrzutka.pl/ChristianCulture" target="_blank" rel="noopener noreferrer"><strong>Zrzutka.pl</strong><br /><small>Wesprzyj jako mecenas</small></a>
+              <h2>Aplikacje CC-ONE, rozważania i wsparcie misji</h2>
+              <div class="modules dark-modules">
+                <a class="eco-featured-card" href="https://polskieradio.cc/akademia#kurscodzienny" target="_blank" rel="noopener noreferrer"><strong>Rozważania Z Biblią za pan brat</strong><br /><small>Codzienna lekcja Akademii Biblijnej CC ↗</small></a>
+                <a href="https://polskieradio.cc/ai/aplikacja" target="_blank" rel="noopener noreferrer"><strong>AI dla Jezusa</strong><br /><small>Studiuj, planuj i rozwijaj się ↗</small></a>
+                <a href="https://polskieradio.cc/sba/" target="_blank" rel="noopener noreferrer"><strong>SBA — Scrolluj Biblię</strong><br /><small>Odkrywaj Słowo Boże ↗</small></a>
+                <a href="https://polskieradio.cc/mess" target="_blank" rel="noopener noreferrer"><strong>LUMI MESS</strong><br /><small>Rozmawiaj i módl się z innymi ↗</small></a>
+                <a href="https://polskieradio.cc/wyszukiwarka" target="_blank" rel="noopener noreferrer"><strong>Wyszukiwarka CC</strong><br /><small>Odkrywaj wartościowe treści ↗</small></a>
+                <a href="https://polskieradio.cc/fundacja" target="_blank" rel="noopener noreferrer"><strong>Fundacja Christian Culture</strong><br /><small>Poznaj naszą misję ↗</small></a>
+                <a href="https://patronite.pl/z/fundacja-christian-culture" target="_blank" rel="noopener noreferrer"><strong>Patronite</strong><br /><small>Zostań patronem ↗</small></a>
+                <a href="https://zrzutka.pl/ChristianCulture" target="_blank" rel="noopener noreferrer"><strong>Zrzutka.pl</strong><br /><small>Wesprzyj jako mecenas ↗</small></a>
               </div>
-              <hr style="border:0;border-top:1px solid var(--line);margin:14px 0" />
+              <hr style="border:0;border-top:1px solid rgba(255,255,255,.14);margin:14px 0" />
               <h3>Prywatność i Twoje dane</h3>
               <p><small>Twoje modlitwy i notatki są przypisane wyłącznie do Twojego konta i nigdy nie trafiają do analityki ani zewnętrznych modeli AI.</small></p>
               <div class="quick">
@@ -778,6 +906,30 @@
         </div>
       </div>
     </section>
+
+    <!-- DOLNY PASEK APLIKACJI (Start · Kalendarz · Biblia · Zadania · Więcej) -->
+    <nav id="bottomDockNav" class="bottom-dock-nav no-print" aria-label="Szybka nawigacja po sekcjach organizera">
+      <button type="button" class="dock-btn is-dock-active" data-open-tile="rules">
+        <span class="dock-ico" aria-hidden="true">⌂</span>
+        <span>Start</span>
+      </button>
+      <button type="button" class="dock-btn" data-open-tile="yearCal">
+        <span class="dock-ico" aria-hidden="true">📅</span>
+        <span>Kalendarz</span>
+      </button>
+      <button type="button" class="dock-btn" data-open-tile="biblePlan">
+        <span class="dock-ico" aria-hidden="true">📖</span>
+        <span>Biblia</span>
+      </button>
+      <button type="button" class="dock-btn" data-open-tile="tasksHabits">
+        <span class="dock-ico" aria-hidden="true">☑</span>
+        <span>Zadania</span>
+      </button>
+      <button type="button" class="dock-btn" id="dockMoreBtn" aria-label="Więcej opcji organizera">
+        <span class="dock-ico" aria-hidden="true">👤</span>
+        <span>Więcej</span>
+      </button>
+    </nav>
 
     <!-- ZAREZERWOWANE MIEJSCE NA OFICJALNY BANER REKLAMOWY / INFORMACYJNY CC -->
     <section id="organizerPromoBannerSlot" class="promo-banner-slot no-print" hidden aria-label="Polecana inicjatywa Christian Culture"></section>
