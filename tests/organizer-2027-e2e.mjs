@@ -207,11 +207,42 @@ async function run() {
     await page.waitForTimeout(450);
     assert.equal(await page.locator('#pageCalendarGrid .cal-day').count(), 31);
 
-    // Open Left standard + drawer trigger
+    // Open Left standard + drawer trigger (Kobieca = różowy) -> verify pink theme & capture screenshot
+    await page.click('#btnEditionKobieta');
+    await page.waitForTimeout(120);
     await page.waitForSelector('#cc-mobile-edge-dialog', { state: 'attached', timeout: 4000 });
     await page.click('#leftEdgeTriggerBtn');
-    await page.waitForTimeout(150);
-    assert.equal(await page.evaluate(() => document.getElementById('cc-mobile-edge-dialog')?.open === true), true);
+    await page.waitForTimeout(180);
+    const leftEdgePink = await page.evaluate(() => {
+      const dlg = document.getElementById('cc-mobile-edge-dialog');
+      const rightDrawer = document.getElementById('rightOrganizerDrawer');
+      return {
+        open: dlg?.open === true,
+        edgeBgCss: getComputedStyle(dlg).getPropertyValue('--edge-bg').trim(),
+        rightBg: getComputedStyle(rightDrawer).backgroundImage + ' ' + getComputedStyle(rightDrawer).backgroundColor
+      };
+    });
+    assert.equal(leftEdgePink.open, true);
+    assert.equal(leftEdgePink.edgeBgCss.toLowerCase(), '#be185d');
+    await page.screenshot({ path: `${shotDir}/desktop_kobieta_left_edge.png`, fullPage: false });
+    await page.keyboard.press('Escape');
+    await page.waitForTimeout(100);
+
+    // Switch back to Męska -> Open Left standard + drawer trigger (pomarańczowy) & capture screenshot
+    await page.click('#btnEditionMezczyzna');
+    await page.waitForTimeout(120);
+    await page.click('#leftEdgeTriggerBtn');
+    await page.waitForTimeout(180);
+    const leftEdgeOrange = await page.evaluate(() => {
+      const dlg = document.getElementById('cc-mobile-edge-dialog');
+      return {
+        open: dlg?.open === true,
+        edgeBgCss: getComputedStyle(dlg).getPropertyValue('--edge-bg').trim()
+      };
+    });
+    assert.equal(leftEdgeOrange.open, true);
+    assert.equal(leftEdgeOrange.edgeBgCss.toLowerCase(), '#ea580c');
+    await page.screenshot({ path: `${shotDir}/desktop_mezczyzna_left_edge.png`, fullPage: false });
     await page.keyboard.press('Escape');
     await page.waitForTimeout(100);
 

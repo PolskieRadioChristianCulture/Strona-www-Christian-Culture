@@ -31,62 +31,66 @@
   --shadow: 0 12px 32px rgba(24, 14, 34, 0.12);
 }
 
-/* Edycja KOBIECA — ciemna śliwka w górnym banerze + czysta biel z różowym akcentem */
+/* Edycja KOBIECA — dedykowane różowe tło okien, panelu lewego (+) i malinowej oprawy */
 html.edition-kobieta {
-  --bg: #faf6f8;
-  --fg: #21151d;
-  --muted: #6b4e5c;
-  --panel: #fdf5f8;
-  --surface: #ffffff;
-  --paper: #ffffff;
-  --line: #eddce4;
-  --hdr-bg: #26142e;
-  --hdr-bg-2: #170c1d;
+  --bg: #fce7f3;
+  --fg: #3b0724;
+  --muted: #831843;
+  --panel: #fce7f3;
+  --surface: #fdf2f8;
+  --paper: #fdf2f8;
+  --window-bg: linear-gradient(180deg, #fdf2f8 0%, #fce7f3 100%);
+  --card-item-bg: #ffffff;
+  --line: #f5b3d2;
+  --hdr-bg: #9d174d;
+  --hdr-bg-2: #701a45;
   --hdr-fg: #ffffff;
-  --hdr-border: rgba(244, 114, 182, 0.25);
-  --accent: #d92d7c;
-  --accent-soft: #fdf2f8;
-  --accent-action: #d92d7c;
+  --hdr-border: rgba(251, 207, 232, 0.35);
+  --accent: #db2777;
+  --accent-soft: #fce7f3;
+  --accent-action: #db2777;
   --accent-action-fg: #ffffff;
   --accent-action-hover: #be185d;
   --accent-action-active: #9d174d;
-  --hero-accent-year: #f9a8d4;
-  --badge-grad: linear-gradient(135deg, #ec4899 0%, #c0267d 100%);
+  --hero-accent-year: #fbcfe8;
+  --badge-grad: linear-gradient(135deg, #ec4899 0%, #be185d 100%);
   --ring-stroke: #f472b6;
   --gold: #c4a35a;
   --radius-tile: 22px;
   --radius-btn: 12px;
   --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
-  --shadow: 0 12px 34px rgba(38, 20, 46, 0.12);
+  --shadow: 0 12px 34px rgba(157, 23, 77, 0.16);
 }
 
-/* Edycja MĘSKA — głęboki grafitowy granat + czysta biel z pomarańczowym akcentem #FF7A00 */
+/* Edycja MĘSKA — dedykowane pomarańczowe tło okien, panelu lewego (+) i palonej oprawy */
 html.edition-mezczyzna {
-  --bg: #f3f5f8;
-  --fg: #111827;
-  --muted: #4b5563;
-  --panel: #f1f4f8;
-  --surface: #ffffff;
-  --paper: #ffffff;
-  --line: #d4dce6;
-  --hdr-bg: #141923;
-  --hdr-bg-2: #0b0f17;
+  --bg: #ffedd5;
+  --fg: #271204;
+  --muted: #7c2d12;
+  --panel: #ffedd5;
+  --surface: #fff4e6;
+  --paper: #fff5eb;
+  --window-bg: linear-gradient(180deg, #fff4e6 0%, #ffedd5 100%);
+  --card-item-bg: #ffffff;
+  --line: #fdba74;
+  --hdr-bg: #9a3412;
+  --hdr-bg-2: #7c2d12;
   --hdr-fg: #ffffff;
-  --hdr-border: rgba(255, 140, 51, 0.28);
+  --hdr-border: rgba(254, 215, 170, 0.35);
   --accent: #ea580c;
-  --accent-soft: #fff7ed;
+  --accent-soft: #ffedd5;
   --accent-action: #f97316;
   --accent-action-fg: #ffffff;
   --accent-action-hover: #ea580c;
   --accent-action-active: #c2410c;
-  --hero-accent-year: #ff8c33;
+  --hero-accent-year: #fed7aa;
   --badge-grad: linear-gradient(135deg, #fb923c 0%, #ea580c 100%);
   --ring-stroke: #ff8c33;
   --steel: #1e3a5f;
   --radius-tile: 16px;
   --radius-btn: 10px;
   --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
-  --shadow: 0 12px 34px rgba(11, 15, 23, 0.14);
+  --shadow: 0 12px 34px rgba(154, 52, 18, 0.18);
 }
 
 /* Tryb ciemny z zachowaniem barw wybranej edycji */
@@ -98,6 +102,8 @@ html.dark {
   --panel: #191822;
   --surface: #14131c;
   --paper: #16151f;
+  --window-bg: #14131c;
+  --card-item-bg: rgba(255, 255, 255, 0.06);
   --line: #312d3d;
   --accent-soft: #261a24;
   --focus: #93c5fd;
@@ -105,32 +111,80 @@ html.dark {
 }
 
 html.dark.edition-kobieta {
-  --bg: #120c16;
-  --fg: #fdf4f8;
-  --muted: #d1b5c3;
-  --panel: #201425;
-  --surface: #180f1c;
-  --paper: #1a101f;
-  --line: #41273b;
+  --bg: #1d0915;
+  --fg: #fdf2f8;
+  --muted: #f9a8d4;
+  --panel: #361026;
+  --surface: #2b0c1f;
+  --paper: #2b0c1f;
+  --window-bg: linear-gradient(180deg, #361026 0%, #240919 100%);
+  --card-item-bg: rgba(255, 255, 255, 0.07);
+  --line: #701a45;
   --accent: #f472b6;
-  --accent-soft: #31172a;
+  --accent-soft: #4a1233;
   --accent-action: #db2777;
   --accent-action-fg: #ffffff;
   --accent-action-hover: #ec4899;
 }
 
 html.dark.edition-mezczyzna {
-  --bg: #0b0e14;
-  --fg: #f3f6fb;
-  --muted: #a4b2c4;
-  --panel: #141a24;
-  --surface: #10151e;
-  --paper: #111722;
-  --line: #283446;
+  --bg: #1c0c04;
+  --fg: #fff7ed;
+  --muted: #fdba74;
+  --panel: #331607;
+  --surface: #281105;
+  --paper: #281105;
+  --window-bg: linear-gradient(180deg, #361807 0%, #220e04 100%);
+  --card-item-bg: rgba(255, 255, 255, 0.07);
+  --line: #7c2d12;
   --accent: #fb923c;
-  --accent-soft: #241910;
+  --accent-soft: #431b08;
   --accent-action: #ff7a00;
   --accent-action-fg: #ffffff;
+}
+
+/* ============================================================
+   LEWY PANEL KRAWĘDZIOWY (+) — RÓŻOWY (K) / POMARAŃCZOWY (M)
+   ============================================================ */
+html.edition-kobieta dialog.cc-mobile-edge,
+html.edition-kobieta .cc-mobile-edge {
+  --edge-bg: #be185d;
+  --edge-text: #ffffff;
+  --edge-accent: #fbcfe8;
+  background: linear-gradient(180deg, #db2777 0%, #be185d 54%, #9d174d 100%) !important;
+  color: #ffffff !important;
+  border-right: 2px solid #fbcfe8 !important;
+  box-shadow: 8px 0 32px rgba(157, 23, 77, 0.48) !important;
+}
+
+html.edition-mezczyzna dialog.cc-mobile-edge,
+html.edition-mezczyzna .cc-mobile-edge {
+  --edge-bg: #ea580c;
+  --edge-text: #ffffff;
+  --edge-accent: #ffedd5;
+  background: linear-gradient(180deg, #f97316 0%, #ea580c 54%, #c2410c 100%) !important;
+  color: #ffffff !important;
+  border-right: 2px solid #ffedd5 !important;
+  box-shadow: 8px 0 32px rgba(194, 65, 12, 0.5) !important;
+}
+
+:is(html.edition-kobieta, html.edition-mezczyzna) .cc-mobile-edge nav [aria-current="page"] {
+  color: #ffffff !important;
+  background: rgba(255, 255, 255, 0.24) !important;
+  border: 1.5px solid #ffffff !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18) !important;
+}
+
+:is(html.edition-kobieta, html.edition-mezczyzna) .cc-mobile-edge nav :is(a, button):hover,
+:is(html.edition-kobieta, html.edition-mezczyzna) .cc-mobile-edge nav :is(a, button):focus-visible {
+  background: rgba(255, 255, 255, 0.2) !important;
+  color: #ffffff !important;
+}
+
+:is(html.edition-kobieta, html.edition-mezczyzna) .cc-mobile-edge nav :is(a, button)[data-edge-key="heart"] {
+  color: #ffffff !important;
+  background: rgba(0, 0, 0, 0.2) !important;
+  border-color: rgba(255, 255, 255, 0.45) !important;
 }
 
 * {
@@ -493,7 +547,7 @@ a {
   right: 0;
   bottom: 0;
   width: min(390px, 92vw);
-  background: var(--surface);
+  background: var(--window-bg, var(--surface));
   color: var(--fg);
   border-left: 2px solid var(--accent);
   box-shadow: -12px 0 40px rgba(0, 0, 0, 0.28);
@@ -960,7 +1014,7 @@ button.mock-featured-word {
   padding: 14px 16px;
   border-radius: 16px;
   border: 1px solid var(--line);
-  background: var(--surface);
+  background: var(--card-item-bg, var(--surface));
   box-shadow: 0 6px 22px rgba(0, 0, 0, 0.06);
   display: flex;
   align-items: center;
@@ -1029,7 +1083,7 @@ a.mock-list-row.mock-link-row {
   padding: 10px 14px;
   border-radius: 14px;
   border: 1px solid var(--line);
-  background: var(--surface);
+  background: var(--card-item-bg, var(--surface));
   color: var(--fg);
   display: flex;
   align-items: center;
@@ -1671,10 +1725,10 @@ button.dock-btn:hover {
 }
 
 /* Modal */
-dialog {
-  border: 1px solid var(--line);
+dialog:not(.cc-mobile-edge) {
+  border: 2px solid var(--accent);
   border-radius: var(--radius-tile);
-  background: var(--surface);
+  background: var(--window-bg, var(--surface));
   color: var(--fg);
   max-width: 530px;
   width: calc(100% - 24px);
