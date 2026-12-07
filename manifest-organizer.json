@@ -1,0 +1,61 @@
+{
+  "id": "/organizer",
+  "name": "Bliżej Boga 2027 — Biblijny Organizer",
+  "short_name": "Bliżej Boga",
+  "description": "Chrześcijański organizer z rocznym planem 66 ksiąg Biblii, rozważaniami, modlitwą, wydarzeniami, synchronizacją Kalendarza Google i przypomnieniami.",
+  "start_url": "/organizer/?source=pwa",
+  "scope": "/organizer/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FDF7F0",
+  "theme_color": "#8B2635",
+  "lang": "pl-PL",
+  "categories": ["lifestyle", "productivity", "books"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/aplikacje/organizer/organizer-ikona-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/aplikacje/organizer/organizer-ikona-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/aplikacje/organizer/organizer-ikona-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Dzisiejszy plan i zadania",
+      "short_name": "Zadania",
+      "url": "/organizer/?tile=tasksHabits&source=pwa_shortcut",
+      "icons": [{ "src": "/aplikacje/organizer/organizer-ikona-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Plan czytania Biblii (66 ksiąg)",
+      "short_name": "Biblia",
+      "url": "/organizer/?tile=biblePlan&source=pwa_shortcut",
+      "icons": [{ "src": "/aplikacje/organizer/organizer-ikona-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Modlitwa i wdzięczność",
+      "short_name": "Modlitwa",
+      "url": "/organizer/?tile=prayer&source=pwa_shortcut",
+      "icons": [{ "src": "/aplikacje/organizer/organizer-ikona-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Kalendarz 365 dni i wydarzenia",
+      "short_name": "Kalendarz",
+      "url": "/organizer/?tile=yearCal&source=pwa_shortcut",
+      "icons": [{ "src": "/aplikacje/organizer/organizer-ikona-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

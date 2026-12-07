@@ -108,6 +108,114 @@ function sanitizePromoTimestamp(value, nowMs) {
   return Math.min(Math.trunc(n), nowMs + 60_000);
 }
 
+const VALID_EVENT_CATEGORIES = new Set(['modlitwa', 'rodzina', 'sluzba', 'praca', 'zdrowie', 'szabat']);
+const VALID_EVENT_RECURRENCES = new Set(['none', 'daily', 'weekly', 'monthly']);
+const DEFAULT_REMINDER_PREFS = Object.freeze({
+  enabled: false,
+  morningTime: '07:00',
+  eveningTime: '20:30',
+  sabbathReminder: true,
+  sabbathTime: '15:00',
+  quietStart: '22:00',
+  quietEnd: '06:30',
+  customHabits: null
+});
+
+async function ensureEventsAndRemindersTables(db) {
+  if (!db) return;
+  try {
+    await db.prepare(`
+      CREATE TABLE IF NOT EXISTS organizer_events (
+        uid TEXT NOT NULL,
+        id TEXT NOT NULL,
+        event_date TEXT NOT NULL,
+        title TEXT NOT NULL DEFAULT '',
+        start_time TEXT NOT NULL DEFAULT '',
+        end_time TEXT NOT NULL DEFAULT '',
+        all_day INTEGER NOT NULL DEFAULT 0,
+        category TEXT NOT NULL DEFAULT 'modlitwa',
+        reminder_minutes INTEGER NOT NULL DEFAULT 15,
+        recurrence TEXT NOT NULL DEFAULT 'none',
+        notes TEXT NOT NULL DEFAULT '',
+        gcal_event_id TEXT NOT NULL DEFAULT '',
+        updated_at TEXT NOT NULL,
+        deleted INTEGER NOT NULL DEFAULT 0,
+        PRIMARY KEY (uid, id)
+      )
+    `).run();
+    await db.prepare(`
+      CREATE INDEX IF NOT EXISTS idx_organizer_events_uid_date ON organizer_events(uid, event_date, deleted)
+    `).run();
+    await db.prepare(`
+      CREATE TABLE IF NOT EXISTS organizer_reminder_prefs (
+        uid TEXT PRIMARY KEY,
+        enabled INTEGER NOT NULL DEFAULT 0,
+        morning_time TEXT NOT NULL DEFAULT '07:00',
+        evening_time TEXT NOT NULL DEFAULT '20:30',
+        sabbath_reminder INTEGER NOT NULL DEFAULT 1,
+        sabbath_time TEXT NOT NULL DEFAULT '15:00',
+        quiet_start TEXT NOT NULL DEFAULT '22:00',
+        quiet_end TEXT NOT NULL DEFAULT '06:30',
+        custom_habits_json TEXT NOT NULL DEFAULT 'null',
+        updated_at TEXT NOT NULL
+      )
+    `).run();
+  } catch {}
+}
+
+function sanitizeTimeHhMm(value, fallback = '07:00') {
+  const s = typeof value === 'string' ? value.trim() : '';
+  return /^([01]\d|2[0-3]):[0-5]\d$/.test(s) ? s : fallback;
+}
+
+function sanitizeEventId(value) {
+  const s = typeof value === 'string' ? value.trim() : '';
+  if (!/^[A-Za-z0-9_-]{3,80}$/.test(s)) return '';
+  return s;
+}
+
+function sanitizeCustomHabits(raw) {
+  let list = raw;
+  if (typeof raw === 'string') {
+    try { list = JSON.parse(raw); } catch { return null; }
+  }
+  if (!Array.isArray(list)) return null;
+  const cleaned = Array.from({ length: 6 }, (_, i) => sanitizeText(typeof list[i] === 'string' ? list[i] : '', 60));
+  return cleaned.some(Boolean) ? cleaned : null;
+}
+
+function mapReminderPrefsRow(row) {
+  if (!row) return { ...DEFAULT_REMINDER_PREFS };
+  return {
+    enabled: Number(row.enabled) === 1,
+    morningTime: sanitizeTimeHhMm(row.morning_time, '07:00'),
+    eveningTime: sanitizeTimeHhMm(row.evening_time, '20:30'),
+    sabbathReminder: Number(row.sabbath_reminder) === 1,
+    sabbathTime: sanitizeTimeHhMm(row.sabbath_time, '15:00'),
+    quietStart: sanitizeTimeHhMm(row.quiet_start, '22:00'),
+    quietEnd: sanitizeTimeHhMm(row.quiet_end, '06:30'),
+    customHabits: sanitizeCustomHabits(row.custom_habits_json)
+  };
+}
+
+function mapEventRow(row) {
+  if (!row) return null;
+  return {
+    id: String(row.id || ''),
+    eventDate: String(row.event_date || ''),
+    title: row.title || '',
+    startTime: row.start_time || '',
+    endTime: row.end_time || '',
+    allDay: Number(row.all_day) === 1,
+    category: VALID_EVENT_CATEGORIES.has(row.category) ? row.category : 'modlitwa',
+    reminderMinutes: Number.isFinite(Number(row.reminder_minutes)) ? Number(row.reminder_minutes) : 15,
+    recurrence: VALID_EVENT_RECURRENCES.has(row.recurrence) ? row.recurrence : 'none',
+    notes: row.notes || '',
+    gcalEventId: row.gcal_event_id || '',
+    updatedAt: row.updated_at || ''
+  };
+}
+
 function isOriginAllowed(request) {
   const origin = request.headers.get('Origin');
   if (!origin || origin === 'null') return false;
@@ -612,6 +720,8 @@ export async function handleOrganizerApi(request, env, deps = {}) {
       supportPromoLastDismissedAt: 0
     };
     let supportPromo = { lastShownAt: 0, lastDismissedAt: 0 };
+    let reminderPrefs = { ...DEFAULT_REMINDER_PREFS };
+    let eventsSummary = {};
     let csrfToken = '';
     if (identity.authenticated && identity.user?.uid) {
       csrfToken = await createOrganizerCsrfToken(identity.user.uid, env, nowMs);
@@ -652,6 +762,25 @@ export async function handleOrganizerApi(request, env, deps = {}) {
             preferences.supportPromoLastDismissedAt = supportPromo.lastDismissedAt;
           }
         } catch {}
+        try {
+          await ensureEventsAndRemindersTables(db);
+          const remRow = await db.prepare(`
+            SELECT enabled, morning_time, evening_time, sabbath_reminder, sabbath_time, quiet_start, quiet_end, custom_habits_json
+            FROM organizer_reminder_prefs
+            WHERE uid = ?
+            LIMIT 1
+          `).bind(identity.user.uid).first();
+          if (remRow) reminderPrefs = mapReminderPrefsRow(remRow);
+          const evCounts = await db.prepare(`
+            SELECT event_date, COUNT(*) AS cnt
+            FROM organizer_events
+            WHERE uid = ? AND deleted = 0
+            GROUP BY event_date
+          `).bind(identity.user.uid).all();
+          for (const r of evCounts?.results || []) {
+            if (r?.event_date) eventsSummary[String(r.event_date)] = Number(r.cnt) || 0;
+          }
+        } catch {}
       }
     }
 
@@ -677,6 +806,8 @@ export async function handleOrganizerApi(request, env, deps = {}) {
       csrfToken,
       preferences,
       supportPromo,
+      reminderPrefs,
+      eventsSummary,
       warsawNow: getWarsawClockInfo(nowMs)
     }, 200);
   }
@@ -852,6 +983,15 @@ export async function handleOrganizerApi(request, env, deps = {}) {
       const goals = await db.prepare('SELECT faith_god, family_relations, character_health, work_finance, mission_service, thanksgiving, updated_at FROM organizer_goals WHERE uid = ? LIMIT 1').bind(uid).first();
       const monthly = await db.prepare('SELECT month_key, plan_goals, plan_prayer_service, plan_important_dates, summary_thanks, summary_word, summary_relations, summary_service, summary_next_month, updated_at FROM organizer_monthly WHERE uid = ? ORDER BY month_key ASC').bind(uid).all();
       const entries = await db.prepare('SELECT entry_date, bible_done, reflection, prayer, gratitude, task1, task1_done, task2, task2_done, task3, task3_done, habits_json, service_note, family_note, finance_note, growth_note, evening_note, updated_at FROM organizer_entries WHERE uid = ? ORDER BY entry_date ASC').bind(uid).all();
+      let events = [];
+      let reminderPrefs = { ...DEFAULT_REMINDER_PREFS };
+      try {
+        await ensureEventsAndRemindersTables(db);
+        const evRes = await db.prepare('SELECT id, event_date, title, start_time, end_time, all_day, category, reminder_minutes, recurrence, notes, gcal_event_id, updated_at FROM organizer_events WHERE uid = ? AND deleted = 0 ORDER BY event_date ASC, start_time ASC').bind(uid).all();
+        events = (evRes?.results || []).map(mapEventRow);
+        const remRow = await db.prepare('SELECT enabled, morning_time, evening_time, sabbath_reminder, sabbath_time, quiet_start, quiet_end, custom_habits_json FROM organizer_reminder_prefs WHERE uid = ? LIMIT 1').bind(uid).first();
+        if (remRow) reminderPrefs = mapReminderPrefsRow(remRow);
+      } catch {}
 
       const payload = {
         exportedAt: new Date(nowMs).toISOString(),
@@ -864,9 +1004,11 @@ export async function handleOrganizerApi(request, env, deps = {}) {
           onboardingDone: Number(prefs.onboarding_done) === 1,
           updatedAt: prefs.updated_at
         } : null,
+        reminderPrefs,
         annualGoals: goals || null,
         monthly: (monthly?.results || []).map(mapMonthlyRow),
-        entries: (entries?.results || []).map(mapEntryRow)
+        entries: (entries?.results || []).map(mapEntryRow),
+        events
       };
 
       return new Response(JSON.stringify(payload, null, 2), {
@@ -898,6 +1040,10 @@ export async function handleOrganizerApi(request, env, deps = {}) {
       await db.prepare('DELETE FROM organizer_user_prefs WHERE uid = ?').bind(uid).run();
       try {
         await db.prepare('DELETE FROM organizer_support_promo_state WHERE uid = ?').bind(uid).run();
+      } catch {}
+      try {
+        await db.prepare('DELETE FROM organizer_events WHERE uid = ?').bind(uid).run();
+        await db.prepare('DELETE FROM organizer_reminder_prefs WHERE uid = ?').bind(uid).run();
       } catch {}
       try {
         await db.prepare(
@@ -1236,6 +1382,205 @@ export async function handleOrganizerApi(request, env, deps = {}) {
       return jsonResp({ importedCount }, 200);
     } catch {
       return jsonResp({ error: 'Import danych lokalnych nie powiódł się.' }, 503);
+    }
+  }
+
+  // 12b. Wydarzenia kalendarza GET / PUT / DELETE (zsynchronizowane z D1 + Google Calendar ID)
+  if (url.pathname === '/api/organizer/events' && request.method === 'GET') {
+    if (!db) return jsonResp({ error: 'Baza organizera jest niedostępna.' }, 503);
+    const monthParam = url.searchParams.get('month');
+    const dateParam = url.searchParams.get('date');
+    if (dateParam && !isValidOrganizerDate(dateParam)) {
+      return jsonResp({ error: 'Nieprawidłowa data organizera.' }, 400);
+    }
+    if (monthParam && !isValidOrganizerMonth(monthParam)) {
+      return jsonResp({ error: 'Nieprawidłowy miesiąc organizera.' }, 400);
+    }
+    const checkFree = dateParam ? isOpenFreeOrganizerDate(dateParam) : (monthParam ? isOpenFreeOrganizerMonth(monthParam) : access.hasYearAccess);
+    await ensureEventsAndRemindersTables(db);
+    try {
+      let res;
+      if (dateParam) {
+        res = await db.prepare(`
+          SELECT id, event_date, title, start_time, end_time, all_day, category, reminder_minutes, recurrence, notes, gcal_event_id, updated_at
+          FROM organizer_events
+          WHERE uid = ? AND deleted = 0 AND event_date = ?
+          ORDER BY all_day DESC, start_time ASC, updated_at ASC
+        `).bind(uid, dateParam).all();
+      } else if (monthParam) {
+        res = await db.prepare(`
+          SELECT id, event_date, title, start_time, end_time, all_day, category, reminder_minutes, recurrence, notes, gcal_event_id, updated_at
+          FROM organizer_events
+          WHERE uid = ? AND deleted = 0 AND event_date LIKE ?
+          ORDER BY event_date ASC, all_day DESC, start_time ASC
+        `).bind(uid, `${monthParam}-%`).all();
+      } else {
+        res = await db.prepare(`
+          SELECT id, event_date, title, start_time, end_time, all_day, category, reminder_minutes, recurrence, notes, gcal_event_id, updated_at
+          FROM organizer_events
+          WHERE uid = ? AND deleted = 0
+          ORDER BY event_date ASC, all_day DESC, start_time ASC
+          LIMIT 500
+        `).bind(uid).all();
+      }
+      const events = (res?.results || []).map(mapEventRow);
+      if (!checkFree && !access.hasYearAccess) {
+        if (events.length === 0) {
+          return jsonResp({ error: 'Wydarzenia dla miesięcy luty–grudzień są dostępne dla patronów Christian Culture.', code: 'PATRON_REQUIRED' }, 403);
+        }
+        return jsonResp({ events, editable: false, readOnlyHistory: true }, 200);
+      }
+      return jsonResp({ events, editable: true, readOnlyHistory: false }, 200);
+    } catch {
+      return jsonResp({ error: 'Nie udało się odczytać wydarzeń kalendarza.' }, 503);
+    }
+  }
+
+  if (url.pathname === '/api/organizer/events' && request.method === 'PUT') {
+    if (!db) return jsonResp({ error: 'Baza organizera jest niedostępna.' }, 503);
+    const bodyRes = await readJsonBody(request, 8192);
+    if (!bodyRes.ok) return jsonResp({ error: bodyRes.error }, bodyRes.status);
+    const data = bodyRes.data || {};
+    const eventDate = sanitizeText(data.eventDate, 16);
+    if (!isValidOrganizerDate(eventDate)) {
+      return jsonResp({ error: 'Nieprawidłowa data wydarzenia.' }, 400);
+    }
+    if (!isOpenFreeOrganizerDate(eventDate) && !access.hasYearAccess) {
+      return jsonResp({ error: 'Zapis wydarzeń poza styczniem wymaga statusu patrona lub mecenasa.', code: 'PATRON_REQUIRED' }, 403);
+    }
+    const id = sanitizeEventId(data.id) || `ev_${nowMs}_${Math.random().toString(36).slice(2, 8)}`;
+    const title = sanitizeText(data.title, 160);
+    if (!title) {
+      return jsonResp({ error: 'Podaj tytuł wydarzenia.' }, 400);
+    }
+    const allDay = data.allDay ? 1 : 0;
+    const startTime = allDay ? '' : sanitizeTimeHhMm(data.startTime, '09:00');
+    const endTime = allDay ? '' : sanitizeTimeHhMm(data.endTime, '');
+    const category = VALID_EVENT_CATEGORIES.has(data.category) ? data.category : 'modlitwa';
+    const rawRem = Number(data.reminderMinutes);
+    const reminderMinutes = [-1, 0, 15, 30, 60, 1440].includes(rawRem) ? rawRem : 15;
+    const recurrence = VALID_EVENT_RECURRENCES.has(data.recurrence) ? data.recurrence : 'none';
+    const notes = sanitizeMultiline(data.notes, 800);
+    const gcalEventId = sanitizeText(data.gcalEventId, 160);
+    const nowIso = new Date(nowMs).toISOString();
+
+    await ensureEventsAndRemindersTables(db);
+    try {
+      await db.prepare(`
+        INSERT INTO organizer_events (uid, id, event_date, title, start_time, end_time, all_day, category, reminder_minutes, recurrence, notes, gcal_event_id, updated_at, deleted)
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0)
+        ON CONFLICT(uid, id) DO UPDATE SET
+          event_date = excluded.event_date,
+          title = excluded.title,
+          start_time = excluded.start_time,
+          end_time = excluded.end_time,
+          all_day = excluded.all_day,
+          category = excluded.category,
+          reminder_minutes = excluded.reminder_minutes,
+          recurrence = excluded.recurrence,
+          notes = excluded.notes,
+          gcal_event_id = excluded.gcal_event_id,
+          updated_at = excluded.updated_at,
+          deleted = 0
+      `).bind(uid, id, eventDate, title, startTime, endTime, allDay, category, reminderMinutes, recurrence, notes, gcalEventId, nowIso).run();
+      return jsonResp({
+        saved: true,
+        event: {
+          id,
+          eventDate,
+          title,
+          startTime,
+          endTime,
+          allDay: allDay === 1,
+          category,
+          reminderMinutes,
+          recurrence,
+          notes,
+          gcalEventId,
+          updatedAt: nowIso
+        }
+      }, 200);
+    } catch {
+      return jsonResp({ error: 'Nie udało się zapisać wydarzenia.' }, 503);
+    }
+  }
+
+  if (url.pathname === '/api/organizer/events' && request.method === 'DELETE') {
+    if (!db) return jsonResp({ error: 'Baza organizera jest niedostępna.' }, 503);
+    const id = sanitizeEventId(url.searchParams.get('id') || '');
+    if (!id) return jsonResp({ error: 'Brak identyfikatora wydarzenia.' }, 400);
+    await ensureEventsAndRemindersTables(db);
+    try {
+      await db.prepare(`
+        UPDATE organizer_events
+        SET deleted = 1, updated_at = ?
+        WHERE uid = ? AND id = ?
+      `).bind(new Date(nowMs).toISOString(), uid, id).run();
+      return jsonResp({ deleted: true, id }, 200);
+    } catch {
+      return jsonResp({ error: 'Nie udało się usunąć wydarzenia.' }, 503);
+    }
+  }
+
+  // 12c. Ustawienia przypomnień Push & własne nazwy 6 nawyków
+  if (url.pathname === '/api/organizer/reminders' && request.method === 'PUT') {
+    if (!db) return jsonResp({ error: 'Baza organizera jest niedostępna.' }, 503);
+    const bodyRes = await readJsonBody(request, 4096);
+    if (!bodyRes.ok) return jsonResp({ error: bodyRes.error }, bodyRes.status);
+    const d = bodyRes.data || {};
+    const enabled = d.enabled ? 1 : 0;
+    const morningTime = sanitizeTimeHhMm(d.morningTime, '07:00');
+    const eveningTime = sanitizeTimeHhMm(d.eveningTime, '20:30');
+    const sabbathReminder = d.sabbathReminder !== false ? 1 : 0;
+    const sabbathTime = sanitizeTimeHhMm(d.sabbathTime, '15:00');
+    const quietStart = sanitizeTimeHhMm(d.quietStart, '22:00');
+    const quietEnd = sanitizeTimeHhMm(d.quietEnd, '06:30');
+    const customHabits = sanitizeCustomHabits(d.customHabits);
+    const nowIso = new Date(nowMs).toISOString();
+
+    await ensureEventsAndRemindersTables(db);
+    try {
+      await db.prepare(`
+        INSERT INTO organizer_reminder_prefs (uid, enabled, morning_time, evening_time, sabbath_reminder, sabbath_time, quiet_start, quiet_end, custom_habits_json, updated_at)
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        ON CONFLICT(uid) DO UPDATE SET
+          enabled = excluded.enabled,
+          morning_time = excluded.morning_time,
+          evening_time = excluded.evening_time,
+          sabbath_reminder = excluded.sabbath_reminder,
+          sabbath_time = excluded.sabbath_time,
+          quiet_start = excluded.quiet_start,
+          quiet_end = excluded.quiet_end,
+          custom_habits_json = excluded.custom_habits_json,
+          updated_at = excluded.updated_at
+      `).bind(
+        uid,
+        enabled,
+        morningTime,
+        eveningTime,
+        sabbathReminder,
+        sabbathTime,
+        quietStart,
+        quietEnd,
+        JSON.stringify(customHabits),
+        nowIso
+      ).run();
+
+      return jsonResp({
+        saved: true,
+        reminderPrefs: {
+          enabled: enabled === 1,
+          morningTime,
+          eveningTime,
+          sabbathReminder: sabbathReminder === 1,
+          sabbathTime,
+          quietStart,
+          quietEnd,
+          customHabits
+        }
+      }, 200);
+    } catch {
+      return jsonResp({ error: 'Nie udało się zapisać ustawień przypomnień.' }, 503);
     }
   }
 

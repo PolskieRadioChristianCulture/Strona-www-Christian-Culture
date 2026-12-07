@@ -1,0 +1,113 @@
+/* Service Worker — Bliżej Boga 2027 (PWA Offline Shell & Plan Reminders) */
+const CACHE_NAME = 'cc-organizer-2027-v20261207_23';
+const SHELL_ASSETS = [
+  '/organizer/',
+  '/organizer/index.html',
+  '/organizer/organizer.css?v=20261207_23',
+  '/organizer/organizer-app.js?v=20261207_23',
+  '/organizer/organizer-plan.js?v=20261207_23',
+  '/organizer/organizer-qr.js?v=20261207_23',
+  '/organizer/organizer-extensions.js?v=20261207_23',
+  '/manifest-organizer.json',
+  '/aplikacje/organizer/organizer-ikona-192.png',
+  '/aplikacje/organizer/organizer-ikona-512.png'
+];
+
+self.addEventListener('install', (event) => {
+  event.waitUntil(
+    caches.open(CACHE_NAME)
+      .then((cache) => cache.addAll(SHELL_ASSETS).catch(() => {}))
+      .then(() => self.skipWaiting())
+  );
+});
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    caches.keys()
+      .then((keys) => Promise.all(
+        keys
+          .filter((k) => k.startsWith('cc-organizer-2027-') && k !== CACHE_NAME)
+          .map((k) => caches.delete(k))
+      ))
+      .then(() => self.clients.claim())
+  );
+});
+
+self.addEventListener('fetch', (event) => {
+  const req = event.request;
+  if (!req || req.method !== 'GET') return;
+  let url;
+  try { url = new URL(req.url); } catch { return; }
+  if (url.origin !== self.location.origin) return;
+  if (url.pathname.startsWith('/api/')) return;
+
+  const isOrganizerAsset =
+    url.pathname.startsWith('/organizer/') ||
+    url.pathname === '/manifest-organizer.json' ||
+    url.pathname.startsWith('/aplikacje/organizer/');
+  if (!isOrganizerAsset) return;
+
+  if (req.mode === 'navigate') {
+    event.respondWith(
+      fetch(req)
+        .then((res) => {
+          if (res && res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE_NAME).then((c) => c.put('/organizer/', copy)).catch(() => {});
+          }
+          return res;
+        })
+        .catch(() => caches.match('/organizer/').then((r) => r || caches.match('/organizer/index.html')))
+    );
+    return;
+  }
+
+  event.respondWith(
+    caches.match(req).then((cached) => {
+      const netFetch = fetch(req).then((res) => {
+        if (res && res.ok) {
+          const copy = res.clone();
+          caches.open(CACHE_NAME).then((c) => c.put(req, copy)).catch(() => {});
+        }
+        return res;
+      }).catch(() => cached);
+      return cached || netFetch;
+    })
+  );
+});
+
+self.addEventListener('message', (event) => {
+  const data = event?.data;
+  if (!data || data.type !== 'SHOW_REMINDER') return;
+  const title = String(data.title || 'Bliżej Boga 2027').slice(0, 120);
+  const body = String(data.body || '').slice(0, 240);
+  const tag = String(data.tag || 'cc-organizer-reminder').slice(0, 80);
+  const url = String(data.url || '/organizer/').startsWith('/') ? String(data.url || '/organizer/') : '/organizer/';
+  event.waitUntil(
+    self.registration.showNotification(title, {
+      body,
+      tag,
+      icon: '/aplikacje/organizer/organizer-ikona-192.png',
+      badge: '/aplikacje/organizer/organizer-ikona-192.png',
+      data: { url }
+    })
+  );
+});
+
+self.addEventListener('notificationclick', (event) => {
+  event.notification?.close();
+  const targetUrl = String(event.notification?.data?.url || '/organizer/');
+  const fullTarget = new URL(targetUrl, self.location.origin).href;
+  event.waitUntil(
+    self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((clients) => {
+      for (const client of clients) {
+        if (client.url && client.url.includes('/organizer') && typeof client.focus === 'function') {
+          if (typeof client.navigate === 'function') client.navigate(fullTarget).catch(() => {});
+          return client.focus();
+        }
+      }
+      if (self.clients.openWindow) return self.clients.openWindow(fullTarget);
+      return undefined;
+    })
+  );
+});

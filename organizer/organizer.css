@@ -3144,3 +3144,296 @@ html.dark button.support-promo-more-link {
   .mock-hero-zone { min-height: 0 !important; background: #fff !important; color: #000 !important; }
   .mock-hero-img, .mock-hero-scrim { display: none !important; }
 }
+
+/* ============================================================
+   ROZSZERZENIA ORGANIZERA 2027: WYDARZENIA, GOOGLE SYNC, PUSH, SHARE & PWA
+   ============================================================ */
+.cal-day.has-event {
+  position: relative;
+}
+
+.cal-day.has-event::after {
+  content: '';
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.org-cal-ext {
+  display: grid;
+  gap: 12px;
+  margin: 12px 0 14px;
+}
+
+.org-cal-mode-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.org-cal-mode-bar button {
+  flex: 1 1 100px;
+  min-height: 44px;
+  transition: none;
+}
+
+.org-week-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.cal-week-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-height: 64px;
+  padding: 6px 4px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--card-bg, #fff);
+  cursor: pointer;
+}
+
+.cal-week-cell.selected {
+  border-color: var(--accent);
+  background: var(--accent-soft, rgba(196, 163, 90, 0.14));
+}
+
+.cal-week-cell.sabbath-day {
+  border-style: dashed;
+}
+
+.cal-week-meta {
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.org-day-events-box,
+.org-gcal-bar,
+.org-prayer-ext,
+.org-install-card {
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--surface-soft, rgba(255, 255, 255, 0.72));
+}
+
+html.dark .org-day-events-box,
+html.dark .org-gcal-bar,
+html.dark .org-prayer-ext,
+html.dark .org-install-card,
+html.dark .cal-week-cell,
+html.dark .org-event-card {
+  background: rgba(24, 24, 34, 0.78);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.org-day-events-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.org-event-form {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+
+.org-event-form input,
+.org-event-form select {
+  min-height: 44px;
+}
+
+.org-event-form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 8px;
+  align-items: center;
+}
+
+.org-event-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.org-events-list {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.org-event-card {
+  display: grid;
+  gap: 6px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+
+.org-event-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.org-event-time,
+.org-event-cat {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--accent-soft, rgba(196, 163, 90, 0.16));
+}
+
+.org-event-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: flex-end;
+}
+
+.org-mini-btn,
+.org-btn-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.org-mini-btn.danger {
+  color: #dc2626;
+  border-color: rgba(220, 38, 38, 0.35);
+}
+
+.org-gcal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.org-gcal-actions button,
+.org-share-row button,
+.org-prayer-ext-actions button {
+  min-height: 44px;
+}
+
+.org-share-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.org-prayer-ext {
+  margin-top: 14px;
+}
+
+.org-prayer-ext-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.org-habits-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.org-custom-habits {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.org-rem-grid {
+  display: grid;
+  gap: 10px;
+}
+
+.org-rem-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.88rem;
+}
+
+.org-rem-row input,
+.org-custom-habits button {
+  min-height: 44px;
+}
+
+.org-search-results {
+  display: grid;
+  gap: 6px;
+  margin-top: 8px;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.org-search-hit {
+  display: grid;
+  gap: 2px;
+  text-align: left;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: transparent;
+  min-height: 44px;
+}
+
+.org-muted-note,
+.org-ext-empty,
+.org-gcal-status {
+  color: var(--muted);
+  font-size: 0.82rem;
+  margin: 4px 0 0;
+}
+
+@media (max-width: 859px) {
+  .org-week-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .org-event-actions,
+  .org-share-row,
+  .org-prayer-ext-actions,
+  .org-event-form-actions {
+    justify-content: flex-end;
+  }
+  .org-mini-btn,
+  .org-btn-link {
+    min-height: 44px;
+  }
+}

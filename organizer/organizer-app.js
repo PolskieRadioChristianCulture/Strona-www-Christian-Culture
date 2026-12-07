@@ -15,8 +15,9 @@ import {
   getDailyBiblePlanSlice,
   getSabbathNotice,
   getWarsawClockInfo
-} from './organizer-plan.js?v=20261207_22';
-import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_22';
+} from './organizer-plan.js?v=20261207_23';
+import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_23';
+import { initOrganizerExtensions } from './organizer-extensions.js?v=20261207_23';
 
 const LOCAL_DAY_PREFIX = 'cc-organizer-2027:day:';
 const LOCAL_MONTH_PREFIX = 'cc-organizer-2027:month:';
@@ -203,6 +204,8 @@ const state = {
     returnFocusEl: null
   }
 };
+
+let extApi = null;
 
 const el = (id) => document.getElementById(id);
 
@@ -688,6 +691,7 @@ function buildHabitsCheckboxes() {
     label.append(cb, span);
     container.append(label);
   });
+  extApi?.onHabitsRebuilt?.();
 }
 
 function readHabitsFromDom() {
@@ -977,7 +981,9 @@ const DRAWER_SUBPANEL_TITLES = Object.freeze({
   habits: 'Postęp nawyków',
   pages: 'Nawigacja po stronach',
   account: 'Edycja, wygląd i konto',
-  data: 'Twoje dane, PDF i konto'
+  data: 'Twoje dane, PDF i konto',
+  reminders: 'Przypomnienia i Kalendarz Google',
+  tools: 'Szukaj i Zainstaluj'
 });
 
 function showDrawerMenuView() {
@@ -1114,6 +1120,8 @@ function renderMonthSelectorAndCalendar() {
 
   renderMonthGridInto(el('calendarGrid'), true);
   renderMonthGridInto(el('pageCalendarGrid'), false);
+  extApi?.onCalendarRendered?.(el('calendarGrid'));
+  extApi?.onCalendarRendered?.(el('pageCalendarGrid'));
 }
 
 function renderAnnualCalendar() {
@@ -1430,6 +1438,7 @@ async function loadCurrentMonthAndDay() {
   renderMonthSelectorAndCalendar();
   renderActiveSingleTileVisibility();
   fetchDevotionForDate(dateStr);
+  extApi?.onDateOrMonthChanged?.();
 }
 
 async function saveCurrentDay() {
@@ -1616,6 +1625,7 @@ async function refreshBootstrapAndData() {
           ]);
         } catch {}
       }
+      extApi?.onBootstrapData?.(data);
     }
   } catch {
     state.auth.authenticated = false;
@@ -2685,6 +2695,36 @@ document.addEventListener('DOMContentLoaded', () => {
   applyGoalsFormToDom(readStorageJson(LOCAL_GOALS_KEY, null));
   renderMonthSelectorAndCalendar();
   openSingleTile('rules', { instant: true });
+  extApi = initOrganizerExtensions({
+    state,
+    currentDateStr,
+    currentMonthKey,
+    currentMonthMeta,
+    isOpenFreeOrganizerDate,
+    getDailyBiblePlanSlice,
+    getDaysInMonthForYear,
+    formatOrganizerDateForYear,
+    parseOrganizerDate,
+    WEEKDAY_SHORT_SUN_FIRST,
+    HABIT_LABELS,
+    apiFetch,
+    openSingleTile,
+    closeRightDrawer,
+    renderMonthSelectorAndCalendar,
+    buildHabitsCheckboxes,
+    updateHabitProgressUi,
+    jumpToDate(dateStr) {
+      const parsed = parseOrganizerDate(dateStr);
+      if (!parsed) return;
+      const idx = ORGANIZER_MONTHS_LIST.findIndex((m) => m.key === parsed.monthKey);
+      if (idx >= 0) {
+        state.monthListIdx = idx;
+        state.day = parsed.day;
+        loadCurrentMonthAndDay();
+      }
+    },
+    trackOrganizerEvent
+  });
   trackOrganizerEvent('organizer_open', { content_type: 'organizer_hub' });
   refreshBootstrapAndData();
 });

@@ -32,7 +32,16 @@
     try { if (typeof window.ccTrack === 'function') window.ccTrack(name, params || {}); } catch (e) {}
   }
 
+  function isRunningInstalled() {
+    return (
+      (typeof window.matchMedia === 'function' && window.matchMedia('(display-mode: standalone)').matches) ||
+      window.navigator.standalone === true ||
+      /[?&]source=(pwa|android_app)/.test(location.search)
+    );
+  }
+
   function excludedPage() {
+    if (isRunningInstalled()) return true;
     var p = (location.pathname || '/').toLowerCase();
     if (/^\/organizer/.test(p) || /^\/kalendarz-2027/.test(p)) return true;
     if (/(live|stream|scene|obs|cctv|ccmc|-tv|vertical|player-embed|embed)/.test(p)) return true;
@@ -73,7 +82,7 @@
     var css = document.createElement('style');
     css.id = 'ccGiftOrgCss';
     css.textContent =
-      '#ccGiftOrg{position:fixed;left:24px;bottom:24px;z-index:1000000;width:min(420px,calc(100vw - 48px));box-sizing:border-box;' +
+      '#ccGiftOrg{position:fixed;left:24px;bottom:24px;z-index:1000000;isolation:isolate;width:min(420px,calc(100vw - 48px));box-sizing:border-box;' +
       'border-radius:18px;overflow:hidden;background:#fff;border:1px solid rgba(249,115,22,.35);' +
       'box-shadow:0 18px 50px rgba(0,0,0,.28),0 0 22px rgba(249,115,22,.18);font-family:"Segoe UI",system-ui,sans-serif;' +
       'opacity:0;transform:translateY(14px);transition:opacity .3s ease,transform .35s ease}' +
@@ -87,12 +96,20 @@
       '#ccGiftOrg a.cc-gift-go:hover{background:#FB8A3C}#ccGiftOrg a.cc-gift-go:active{background:#EA580C}' +
       '#ccGiftOrg button.cc-gift-later{min-height:44px;padding:0 12px;border:0;border-radius:22px;background:transparent;color:#475569;font-size:13.5px;cursor:pointer}' +
       '#ccGiftOrg button.cc-gift-later:hover{background:rgba(15,23,42,.06);color:#0f172a}' +
+      '#ccGiftOrg .cc-gift-inst-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 12px 12px;background:#fff}' +
+      '#ccGiftOrg .cc-gift-inst{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:6px 10px;' +
+      'border-radius:14px;font-size:12.5px;font-weight:700;text-align:center;text-decoration:none;cursor:pointer;line-height:1.2;' +
+      'border:1px solid rgba(15,23,42,.14);background:#f8fafc;color:#0f172a;font-family:inherit;transition:background .15s ease,border-color .15s ease}' +
+      '#ccGiftOrg .cc-gift-inst:hover{background:#fff7ed;border-color:rgba(249,115,22,.55);color:#c2410c}' +
       '#ccGiftOrg button.cc-gift-x{position:absolute;top:6px;right:6px;width:44px;height:44px;border:0;border-radius:50%;' +
       'background:rgba(15,23,42,.55);color:#fff;font-size:18px;line-height:44px;cursor:pointer}' +
       '#ccGiftOrg button.cc-gift-x:hover{background:rgba(15,23,42,.78)}' +
       '#ccGiftOrg a:focus-visible,#ccGiftOrg button:focus-visible{outline:3px solid #F97316;outline-offset:2px}' +
-      'html.dark #ccGiftOrg .cc-gift-act,html[data-cc-omni-theme="dark"] #ccGiftOrg .cc-gift-act{background:#111827}' +
+      'html.dark #ccGiftOrg .cc-gift-act,html[data-cc-omni-theme="dark"] #ccGiftOrg .cc-gift-act,' +
+      'html.dark #ccGiftOrg .cc-gift-inst-row,html[data-cc-omni-theme="dark"] #ccGiftOrg .cc-gift-inst-row{background:#111827}' +
       'html.dark #ccGiftOrg,html[data-cc-omni-theme="dark"] #ccGiftOrg{background:#111827;border-color:rgba(249,115,22,.45)}' +
+      'html.dark #ccGiftOrg .cc-gift-inst,html[data-cc-omni-theme="dark"] #ccGiftOrg .cc-gift-inst{background:#1e293b;border-color:rgba(255,255,255,.16);color:#f8fafc}' +
+      'html.dark #ccGiftOrg .cc-gift-inst:hover,html[data-cc-omni-theme="dark"] #ccGiftOrg .cc-gift-inst:hover{background:#293548;border-color:rgba(249,115,22,.6);color:#fdba74}' +
       'html.dark #ccGiftOrg button.cc-gift-later,html[data-cc-omni-theme="dark"] #ccGiftOrg button.cc-gift-later{color:#cbd5e1}' +
       '@media (max-width:859px){#ccGiftOrg{left:12px;right:12px;width:auto;max-width:520px;margin:0 auto;' +
       'bottom:calc(env(safe-area-inset-bottom,0px) + 92px)}}' +
@@ -113,6 +130,10 @@
       '<span>Odbierz prezent</span></a>' +
       '<button type="button" class="cc-gift-later">Może później</button>' +
       '</div>' +
+      '<div class="cc-gift-inst-row">' +
+      '<button type="button" class="cc-gift-inst cc-gift-win">Zainstaluj na Windows</button>' +
+      '<a class="cc-gift-inst cc-gift-and" href="/aplikacje/organizer/#android">Zainstaluj na Androida</a>' +
+      '</div>' +
       '<button type="button" class="cc-gift-x" aria-label="Zamknij baner — przypomnij za 3 dni" title="Zamknij">✕</button>';
     box.querySelector('img').setAttribute('alt', ALT);
 
@@ -130,6 +151,20 @@
 
     box.querySelector('a.cc-gift-img').addEventListener('click', claim);
     box.querySelector('a.cc-gift-go').addEventListener('click', claim);
+    box.querySelector('button.cc-gift-win').addEventListener('click', function () {
+      write({ claimed: now() });
+      track('cc_gift_banner_install_click', { campaign: 'prezent_organizer_2027', platform: 'windows' });
+      var promptEv = window.__ccOrganizerInstallPrompt;
+      if (promptEv && typeof promptEv.prompt === 'function') {
+        promptEv.prompt();
+        return;
+      }
+      window.location.assign('/organizer/?install=windows&utm_source=cc_ecosystem&utm_medium=banner_install&utm_campaign=prezent_organizer_2027');
+    });
+    box.querySelector('a.cc-gift-and').addEventListener('click', function () {
+      write({ claimed: now() });
+      track('cc_gift_banner_install_click', { campaign: 'prezent_organizer_2027', platform: 'android' });
+    });
     box.querySelector('button.cc-gift-x').addEventListener('click', function () { hide('close', { snoozeUntil: now() + 3 * DAY }); });
     box.querySelector('button.cc-gift-later').addEventListener('click', function () { hide('later', { snoozeUntil: now() + DAY }); });
     document.addEventListener('keydown', function (ev) {
@@ -147,8 +182,9 @@
   function tryShow() {
     if (blockedNow() || document.getElementById('ccGiftOrg')) return;
     attempts++;
-    // Nie wchodzimy w drogę innym oknom ani mobilnemu banerowi aplikacji LUMI.
-    if (overlayOpen() || (window.innerWidth <= 859 && document.querySelector('.lumi-app-promo'))) {
+    // Nie wchodzimy w drogę innym oknom, mobilnej chmurce czatu ani mobilnemu banerowi aplikacji LUMI.
+    var mobTeaser = window.innerWidth <= 859 ? document.querySelector('#ccGlobalChatFab .cc-chat-teaser-bubble') : null;
+    if (overlayOpen() || isReallyVisible(mobTeaser) || (window.innerWidth <= 859 && document.querySelector('.lumi-app-promo'))) {
       if (attempts < 6) setTimeout(tryShow, 15000);
       return;
     }

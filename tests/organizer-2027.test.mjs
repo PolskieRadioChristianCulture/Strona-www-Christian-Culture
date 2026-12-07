@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
+import crypto from 'node:crypto';
 import { PDFDocument } from 'pdf-lib';
 
 import {
@@ -21,6 +22,7 @@ import {
   verifyBiblePlanIntegrity
 } from '../organizer/organizer-plan.js';
 import { ECOSYSTEM_QR_ITEMS, buildQrSvgString } from '../organizer/organizer-qr.js';
+import { buildIcsContent, buildGoogleCalendarTemplateUrl, isTimeInQuietHours } from '../organizer/organizer-extensions.js';
 import { handleOrganizerApi } from '../services/organizer/organizer-service.js';
 import worker from '../_worker.js';
 
@@ -46,6 +48,8 @@ function createMemoryOrganizerD1() {
   const goals = new Map();
   const monthly = new Map(); // `${uid}|${month}`
   const supportPromo = new Map(); // uid -> { uid, last_shown_at, last_dismissed_at, updated_at }
+  const events = new Map(); // `${uid}|${id}`
+  const reminders = new Map(); // uid
   const auditLogs = [];
 
   return {
@@ -57,6 +61,8 @@ function createMemoryOrganizerD1() {
     goals,
     monthly,
     supportPromo,
+    events,
+    reminders,
     auditLogs,
     prepare(sql) {
       return {
@@ -71,6 +77,9 @@ function createMemoryOrganizerD1() {
               }
               if (sql.includes('FROM organizer_support_promo_state')) {
                 return supportPromo.get(args[0]) || null;
+              }
+              if (sql.includes('FROM organizer_reminder_prefs')) {
+                return reminders.get(args[0]) || null;
               }
               if (sql.includes('FROM organizer_goals')) {
                 return goals.get(args[0]) || null;
@@ -113,6 +122,23 @@ function createMemoryOrganizerD1() {
                 const res = [...monthly.values()]
                   .filter((r) => r.uid === uid)
                   .sort((a, b) => a.month_key.localeCompare(b.month_key));
+                return { results: res };
+              }
+              if (sql.includes('FROM organizer_events')) {
+                const uid = args[0];
+                let res = [...events.values()].filter((r) => r.uid === uid && !r.deleted);
+                if (sql.includes('GROUP BY event_date')) {
+                  const counts = new Map();
+                  for (const r of res) counts.set(r.event_date, (counts.get(r.event_date) || 0) + 1);
+                  return { results: [...counts.entries()].map(([event_date, cnt]) => ({ event_date, cnt })) };
+                }
+                if (sql.includes('event_date = ?')) {
+                  res = res.filter((r) => r.event_date === args[1]);
+                } else if (sql.includes('LIKE ?')) {
+                  const prefix = String(args[1]).replace(/%$/, '');
+                  res = res.filter((r) => r.event_date.startsWith(prefix));
+                }
+                res.sort((a, b) => `${a.event_date}|${a.start_time}`.localeCompare(`${b.event_date}|${b.start_time}`));
                 return { results: res };
               }
               return { results: [] };
@@ -188,6 +214,30 @@ function createMemoryOrganizerD1() {
               }
               if (sql.includes('DELETE FROM organizer_support_promo_state')) {
                 supportPromo.delete(args[0]);
+                return { success: true };
+              }
+              if (sql.includes('INSERT INTO organizer_events')) {
+                const [uid, id, event_date, title, start_time, end_time, all_day, category, reminder_minutes, recurrence, notes, gcal_event_id, updated_at] = args;
+                events.set(`${uid}|${id}`, { uid, id, event_date, title, start_time, end_time, all_day, category, reminder_minutes, recurrence, notes, gcal_event_id, updated_at, deleted: 0 });
+                return { success: true };
+              }
+              if (sql.includes('UPDATE organizer_events')) {
+                const [updated_at, uid, id] = args;
+                const prev = events.get(`${uid}|${id}`);
+                if (prev) events.set(`${uid}|${id}`, { ...prev, deleted: 1, updated_at });
+                return { success: true };
+              }
+              if (sql.includes('DELETE FROM organizer_events')) {
+                for (const k of [...events.keys()]) if (k.startsWith(args[0] + '|')) events.delete(k);
+                return { success: true };
+              }
+              if (sql.includes('INSERT INTO organizer_reminder_prefs')) {
+                const [uid, enabled, morning_time, evening_time, sabbath_reminder, sabbath_time, quiet_start, quiet_end, custom_habits_json, updated_at] = args;
+                reminders.set(uid, { uid, enabled, morning_time, evening_time, sabbath_reminder, sabbath_time, quiet_start, quiet_end, custom_habits_json, updated_at });
+                return { success: true };
+              }
+              if (sql.includes('DELETE FROM organizer_reminder_prefs')) {
+                reminders.delete(args[0]);
                 return { success: true };
               }
               if (sql.includes('INSERT INTO cc_pro_audit_log')) {
@@ -731,4 +781,122 @@ test('Organizer wspieramTO support promo syncs per UID in D1, resets on erase, a
   assert.match(promoSection, /https:\/\/patronite\.pl\/z\/fundacja-christian-culture/);
   assert.match(promoSection, /https:\/\/zrzutka\.pl\/ChristianCulture/);
   assert.doesNotMatch(promoSection, /[✝†✟✠✚➕]/u);
+});
+
+test('Organizer events & reminders API enforces Dec/Jan free access, Feb+ patron gate, UID isolation, export & delete', async () => {
+  const db = createMemoryOrganizerD1();
+  const env = { AI_OWNER_UID: 'uid_owner_001', CC_PRO_SIGNING_SECRET: 'test-events-secret-2027' };
+  const verifyToken = async (tok) => {
+    if (tok === 'tok_ev_1') return { sub: 'uid_ev_1', email: 'ev1@example.com', email_verified: true, aud: 'lumina-cc', iss: 'https://securetoken.google.com/lumina-cc', name: 'Jan' };
+    if (tok === 'tok_ev_2') return { sub: 'uid_ev_2', email: 'ev2@example.com', email_verified: true, aud: 'lumina-cc', iss: 'https://securetoken.google.com/lumina-cc', name: 'Maria' };
+    return null;
+  };
+  const nowMs = Date.parse('2026-12-07T16:00:00Z');
+  const call = (req) => handleOrganizerApi(req, env, { db, verifyToken, fetchAsset: async () => new Response('ok', { status: 200 }), nowMs });
+
+  const boot1 = await (await call(new Request('https://polskieradio.cc/api/organizer/bootstrap', { headers: { Authorization: 'Bearer tok_ev_1' } }))).json();
+  const h1 = { Authorization: 'Bearer tok_ev_1', Origin: 'https://polskieradio.cc', 'X-CC-CSRF': boot1.csrfToken, 'Content-Type': 'application/json' };
+
+  // Save reminder prefs & custom habits
+  const remRes = await call(new Request('https://polskieradio.cc/api/organizer/reminders', {
+    method: 'PUT',
+    headers: h1,
+    body: JSON.stringify({ enabled: true, morningTime: '06:45', eveningTime: '21:00', sabbathReminder: true, sabbathTime: '15:30', quietStart: '22:00', quietEnd: '06:00', customHabits: ['Słowo Boże', 'Modlitwa 15m', 'Woda', 'Spacer', 'Post', 'Wspólnota'] })
+  }));
+  assert.equal(remRes.status, 200);
+  const remJson = await remRes.json();
+  assert.equal(remJson.reminderPrefs.enabled, true);
+  assert.equal(remJson.reminderPrefs.morningTime, '06:45');
+  assert.equal(remJson.reminderPrefs.customHabits[1], 'Modlitwa 15m');
+
+  // Create Dec 2026 event free (without Patron)
+  const evDec = await call(new Request('https://polskieradio.cc/api/organizer/events', {
+    method: 'PUT',
+    headers: h1,
+    body: JSON.stringify({ id: 'ev_dec_1', eventDate: '2026-12-12', title: 'Spotkanie modlitewne', startTime: '18:00', endTime: '19:30', category: 'modlitwa', recurrence: 'weekly', reminderMinutes: 30, notes: 'Psalm 23' })
+  }));
+  assert.equal(evDec.status, 200);
+  const evDecJson = await evDec.json();
+  assert.equal(evDecJson.event.title, 'Spotkanie modlitewne');
+
+  // Feb 2027 event requires Patron for free user
+  const evFebForbidden = await call(new Request('https://polskieradio.cc/api/organizer/events', {
+    method: 'PUT',
+    headers: h1,
+    body: JSON.stringify({ eventDate: '2027-02-05', title: 'Wyjazd' })
+  }));
+  assert.equal(evFebForbidden.status, 403);
+
+  // User 2 cannot see User 1 events
+  const listU2 = await (await call(new Request('https://polskieradio.cc/api/organizer/events?month=2026-12', {
+    headers: { Authorization: 'Bearer tok_ev_2' }
+  }))).json();
+  assert.equal(listU2.events.length, 0);
+
+  // Bootstrap summarizes events per date + reminderPrefs
+  const boot1After = await (await call(new Request('https://polskieradio.cc/api/organizer/bootstrap', { headers: { Authorization: 'Bearer tok_ev_1' } }))).json();
+  assert.equal(boot1After.reminderPrefs.morningTime, '06:45');
+  assert.equal(boot1After.eventsSummary['2026-12-12'], 1);
+
+  // Soft-delete works and delete-all erases everything
+  const delEv = await call(new Request('https://polskieradio.cc/api/organizer/events?id=ev_dec_1', { method: 'DELETE', headers: h1 }));
+  assert.equal(delEv.status, 200);
+  const listAfterDel = await (await call(new Request('https://polskieradio.cc/api/organizer/events?month=2026-12', { headers: { Authorization: 'Bearer tok_ev_1' } }))).json();
+  assert.equal(listAfterDel.events.length, 0);
+
+  const eraseAll = await call(new Request('https://polskieradio.cc/api/organizer/data', { method: 'DELETE', headers: h1, body: JSON.stringify({ confirm: 'DELETE_MY_ORGANIZER_DATA' }) }));
+  assert.equal(eraseAll.status, 200);
+  const bootErased = await (await call(new Request('https://polskieradio.cc/api/organizer/bootstrap', { headers: { Authorization: 'Bearer tok_ev_1' } }))).json();
+  assert.equal(bootErased.reminderPrefs.enabled, false);
+});
+
+test('Organizer calendar helpers (ICS export, Google Calendar template URL, quiet hours)', () => {
+  const ics = buildIcsContent([
+    { id: 'ev1', eventDate: '2027-01-10', startTime: '08:30', endTime: '09:30', title: 'Nabożeństwo, Rodzina', category: 'sluzba', recurrence: 'weekly', reminderMinutes: 15, notes: 'Plan A' }
+  ]);
+  assert.match(ics, /BEGIN:VCALENDAR/);
+  assert.match(ics, /SUMMARY:Nabożeństwo\\, Rodzina/);
+  assert.match(ics, /DTSTART;TZID=Europe\/Warsaw:20270110T083000/);
+  assert.match(ics, /RRULE:FREQ=WEEKLY/);
+  assert.match(ics, /TRIGGER:-PT15M/);
+
+  const gcalUrl = buildGoogleCalendarTemplateUrl({ eventDate: '2027-01-10', startTime: '08:30', title: 'Modlitwa' });
+  assert.match(gcalUrl, /^https:\/\/calendar\.google\.com\/calendar\/render\?/);
+  assert.match(gcalUrl, /ctz=Europe%2FWarsaw/);
+
+  assert.equal(isTimeInQuietHours('23:15', '22:00', '06:30'), true);
+  assert.equal(isTimeInQuietHours('05:50', '22:00', '06:30'), true);
+  assert.equal(isTimeInQuietHours('12:00', '22:00', '06:30'), false);
+});
+
+test('Organizer PWA manifest, Service Worker, Android APK SHA-256 & zero cross symbols contract', () => {
+  const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'manifest-organizer.json'), 'utf8'));
+  assert.equal(manifest.start_url, '/organizer/?source=pwa');
+  assert.equal(manifest.scope, '/organizer/');
+  assert.equal(manifest.display, 'standalone');
+  assert.ok(Array.isArray(manifest.icons) && manifest.icons.length >= 3);
+
+  const swSrc = fs.readFileSync(path.join(ROOT, 'organizer/sw.js'), 'utf8');
+  assert.match(swSrc, /SHOW_REMINDER/);
+  assert.match(swSrc, /notificationclick/);
+
+  const ver = JSON.parse(fs.readFileSync(path.join(ROOT, 'aplikacje/organizer/version.json'), 'utf8'));
+  const apkBuf = fs.readFileSync(path.join(ROOT, 'aplikacje/organizer', ver.apkFile));
+  const actualSha = crypto.createHash('sha256').update(apkBuf).digest('hex');
+  assert.equal(ver.package, 'cc.polskieradio.organizer');
+  assert.equal(apkBuf.length, ver.sizeBytes);
+  assert.equal(actualSha, ver.sha256);
+
+  for (const rel of [
+    'manifest-organizer.json',
+    'organizer/index.html',
+    'organizer/organizer-app.js',
+    'organizer/organizer-extensions.js',
+    'organizer/sw.js',
+    'aplikacje/organizer/index.html',
+    'components/cc-gift-organizer-banner.js'
+  ]) {
+    const txt = fs.readFileSync(path.join(ROOT, rel), 'utf8');
+    assert.doesNotMatch(txt, /[✝†✟✠✚➕]/u, `Zakazany symbol krzyża w ${rel}`);
+  }
 });

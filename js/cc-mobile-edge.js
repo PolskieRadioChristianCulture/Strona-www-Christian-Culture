@@ -766,7 +766,7 @@
     if (Date.now() > Date.parse('2027-01-31T23:59:59+01:00')) return;
     if (document.querySelector('script[data-cc-gift-organizer]')) return;
     var s = document.createElement('script');
-    s.src = '/components/cc-gift-organizer-banner.js?v=20261207_1';
+    s.src = '/components/cc-gift-organizer-banner.js?v=20261207_2';
     s.defer = true;
     s.setAttribute('data-cc-gift-organizer', '1');
     (document.head || document.documentElement).appendChild(s);

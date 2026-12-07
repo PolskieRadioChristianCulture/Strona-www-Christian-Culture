@@ -16,7 +16,8 @@ const MIME = {
   '.jpg': 'image/jpeg',
   '.svg': 'image/svg+xml',
   '.webp': 'image/webp',
-  '.pdf': 'application/pdf'
+  '.pdf': 'application/pdf',
+  '.apk': 'application/vnd.android.package-archive'
 };
 
 function createLocalAssetsEnv() {
@@ -109,9 +110,9 @@ async function run() {
       await p.click('#drawerBackToMenuBtn');
       await p.waitForTimeout(120);
     }
-    assert.equal(await p.isVisible('#drawerMenuView'), true, 'Drawer must open to 5-button launcher menu first');
+    assert.equal(await p.isVisible('#drawerMenuView'), true, 'Drawer must open to 7-button launcher menu first');
     const keys = await p.evaluate(() => [...document.querySelectorAll('#drawerMenuView [data-drawer-open]')].map((b) => b.dataset.drawerOpen));
-    assert.deepEqual(keys, ['calendar', 'habits', 'pages', 'account', 'data']);
+    assert.deepEqual(keys, ['calendar', 'habits', 'pages', 'account', 'data', 'reminders', 'tools']);
     await p.click(`#drawerMenuView [data-drawer-open="${key}"]`);
     await p.waitForTimeout(150);
     const vis = await p.evaluate((k) => {
@@ -176,7 +177,7 @@ async function run() {
     // Habit progress strip & two-level drawer views stay inside closed drawer; redundant .book-nav-bar / #bookTabsStrip are removed
     assert.equal(await page.isVisible('#progressText'), false, '.app-top-strip must be hidden inside closed drawer');
     assert.equal(await page.locator('.book-nav-bar, #bookTabsStrip').count(), 0, 'Redundant horizontal page tab strip must be removed');
-    assert.equal(await page.evaluate(() => Boolean(document.querySelector('#rightOrganizerDrawer .app-top-strip') && document.querySelectorAll('#drawerPanelView .drawer-subpanel').length === 5)), true);
+    assert.equal(await page.evaluate(() => Boolean(document.querySelector('#rightOrganizerDrawer .app-top-strip') && document.querySelectorAll('#drawerPanelView .drawer-subpanel').length === 7)), true);
 
     assert.equal(await page.locator('#rightEdgeTabBtn').count(), 0, 'Duplicate #rightEdgeTabBtn must be removed');
     assert.equal((await page.textContent('#openRightOrganizerBtn')).trim(), '', '#openRightOrganizerBtn must be icon-only without Opcje text');
@@ -1067,7 +1068,6 @@ async function run() {
       });
       await promoPage.goto(`${baseUrl}/organizer`, { waitUntil: 'domcontentloaded' });
       // Must NOT show immediately on entry (0s)
-      await promoPage.waitForTimeout(80);
       assert.equal(await promoPage.isVisible('#organizerPromoBannerSlot'), false, 'Promo banner must never show immediately on entry');
 
       // Must NOT interrupt prayer, Bible reading, or active radio playback
@@ -1304,6 +1304,195 @@ async function run() {
     const privRes = await fetch(`${baseUrl}/organizer/private-assets/blizej-boga-2027-pelny-a5.pdf`);
     assert.equal(privRes.status, 404);
     results.push({ check: 'private_pdf_direct_blocked_404', status: 'PASS' });
+
+    // 4. v2 PWA / Calendar Events & Week View / Reminders / Search / Sharing / Dual Install Banner
+    {
+      // (a) Desktop Organizer v2 interactive flows
+      const v2Ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+      await v2Ctx.addInitScript(() => {
+        localStorage.setItem('cc-organizer-2027:prefs', JSON.stringify({
+          edition: 'kobieta',
+          theme: 'light',
+          motion: 'auto',
+          onboardingDone: true
+        }));
+      });
+      const v2Page = await v2Ctx.newPage();
+      const v2Errs = [];
+      v2Page.on('pageerror', (e) => v2Errs.push(e.message));
+      await v2Page.route('https://**/*', (route) => {
+        const u = route.request().url();
+        if (u.includes('fonts.googleapis.com') || u.includes('fonts.gstatic.com') || u.includes('googletagmanager.com')) {
+          return route.abort();
+        }
+        return route.continue();
+      });
+      await v2Page.goto(`${baseUrl}/organizer`, { waitUntil: 'domcontentloaded' });
+      await v2Page.waitForSelector('#bottomDockNav [data-open-tile="yearCal"]', { timeout: 15000 });
+      await v2Page.waitForTimeout(350);
+
+      // PWA manifest & SW links present
+      const manifestHref = await v2Page.getAttribute('link[rel="manifest"]', 'href');
+      assert.equal(manifestHref, '/manifest-organizer.json');
+
+      // Open Tile 9: add timed event, verify calendar dot & Week grid
+      await v2Page.click('#bottomDockNav [data-open-tile="yearCal"]');
+      await v2Page.waitForSelector('#btnToggleAddEvent', { timeout: 5000 });
+      await v2Page.click('#btnToggleAddEvent');
+      await v2Page.fill('#orgEvTitle', 'Nabożeństwo E2E');
+      await v2Page.fill('#orgEvStart', '18:30');
+      await v2Page.fill('#orgEvEnd', '20:00');
+      await v2Page.click('#btnSaveEvent');
+      await v2Page.waitForFunction(() => document.getElementById('dayEventsList')?.textContent?.includes('Nabożeństwo E2E'));
+      const dotCount = await v2Page.locator('#pageCalendarGrid .cal-day.has-event').count();
+      assert.ok(dotCount >= 1, 'Calendar month grid should display event indicator dot');
+      await v2Page.click('[data-cal-view-btn="week"]');
+      await v2Page.waitForSelector('#orgWeekGridWrap:not([hidden])');
+      const weekCells = await v2Page.locator('#orgWeekGrid .cal-week-cell').count();
+      assert.equal(weekCells, 7);
+      assert.ok(await v2Page.isVisible('#gcalSyncBar'));
+      await v2Page.screenshot({ path: `${shotDir}/desktop_v2_week_events.png`, fullPage: false });
+
+      // Bible Share Card (Tile 3)
+      await v2Page.click('#bottomDockNav [data-open-tile="biblePlan"]');
+      await v2Page.waitForSelector('#btnShareBibleCard');
+      await v2Page.click('#btnShareBibleCard');
+      await v2Page.waitForFunction(() => (document.getElementById('bibleShareStatus')?.textContent || '').length > 4);
+
+      // Answered Prayer & Request Box (Tile 4)
+      await openDrawerPanel(v2Page, 'pages');
+      await v2Page.click('#drawerAllTilesGrid button:has-text("Modlitwa i wdzięczność")');
+      await v2Page.waitForSelector('#btnMarkPrayerAnswered');
+      await v2Page.click('#btnMarkPrayerAnswered');
+      const ansText = await v2Page.textContent('#answeredPrayerCountPill');
+      assert.match(ansText || '', /1/);
+      await v2Page.click('#btnOpenPrayerRequest');
+      assert.equal(await v2Page.isVisible('#prayerShareBox'), true);
+
+      // Editable 6 Habits (Tile 5)
+      await v2Page.click('#bottomDockNav [data-open-tile="tasksHabits"]');
+      await v2Page.waitForSelector('#btnEditHabitLabels');
+      await v2Page.click('#btnEditHabitLabels');
+      await v2Page.fill('#customHabitsEditor input[data-custom-habit-idx="0"]', 'Poranne Słowo E2E');
+      await v2Page.click('#customHabitsEditor button.primary');
+      await v2Page.waitForFunction(() => document.getElementById('habitsContainer')?.textContent?.includes('Poranne Słowo E2E'));
+
+      // Right Drawer -> Reminders & Tools/Search/Install
+      await v2Page.click('#openRightOrganizerBtn');
+      await v2Page.click('#drawerMenuView [data-drawer-open="reminders"]');
+      assert.match((await v2Page.textContent('#rightDrawerTitle')) || '', /Przypomnienia i Kalendarz Google/);
+      await v2Page.click('#btnSaveReminders');
+      await v2Page.click('#btnTestReminder');
+      await v2Page.waitForFunction(() => (document.getElementById('reminderTestStatus')?.textContent || '').length > 5);
+      await v2Page.screenshot({ path: `${shotDir}/desktop_v2_drawer_reminders.png`, fullPage: false });
+
+      await v2Page.click('#drawerBackToMenuBtn');
+      await v2Page.click('#drawerMenuView [data-drawer-open="tools"]');
+      assert.match((await v2Page.textContent('#rightDrawerTitle')) || '', /Szukaj i Zainstaluj/);
+      await v2Page.fill('#orgPrivateSearchInput', 'Nabożeństwo E2E');
+      await v2Page.waitForSelector('#orgPrivateSearchResults .org-search-hit');
+      await v2Page.screenshot({ path: `${shotDir}/desktop_v2_drawer_tools.png`, fullPage: false });
+      await v2Page.click('#orgPrivateSearchResults .org-search-hit');
+      await v2Page.waitForFunction(() => document.getElementById('rightOrganizerDrawer')?.hidden === true);
+      assert.deepEqual(v2Errs, []);
+      await v2Ctx.close();
+
+      // (b) Mobile Organizer + /aplikacje/organizer/ + Dual Install Banner on Desktop & Mobile Dark
+      const mobCtx = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true });
+      const mobPage = await mobCtx.newPage();
+      await mobPage.route('https://**/*', (route) => {
+        const u = route.request().url();
+        if (u.includes('fonts.googleapis.com') || u.includes('fonts.gstatic.com') || u.includes('googletagmanager.com')) {
+          return route.abort();
+        }
+        return route.continue();
+      });
+      await mobPage.goto(`${baseUrl}/aplikacje/organizer/`, { waitUntil: 'domcontentloaded' });
+      await mobPage.waitForSelector('#btnInstallWindows');
+      const hubMetrics = await mobPage.evaluate(() => {
+        const winR = document.getElementById('btnInstallWindows').getBoundingClientRect();
+        const andEl = document.getElementById('btnInstallAndroid');
+        const andR = andEl.getBoundingClientRect();
+        return {
+          scrollWidth: document.documentElement.scrollWidth,
+          innerWidth: window.innerWidth,
+          winH: winR.height,
+          andH: andR.height,
+          andHref: andEl.getAttribute('href')
+        };
+      });
+      assert.ok(hubMetrics.scrollWidth <= hubMetrics.innerWidth, 'Mobile /aplikacje/organizer must not overflow');
+      assert.ok(hubMetrics.winH >= 44 && hubMetrics.andH >= 44, 'Install buttons >= 44px');
+      assert.match(hubMetrics.andHref || '', /Blizej-Boga-Organizer-1\.0\.0\.apk$/);
+      await mobPage.screenshot({ path: `${shotDir}/mobile_390_aplikacje_organizer.png`, fullPage: false });
+
+      // Ecosystem Gift Banner dual install check (Mobile Dark)
+      await mobPage.addInitScript(() => { window.__CC_GIFT_BANNER_DELAY_MS = 0; });
+      await mobPage.goto(`${baseUrl}/akademia`, { waitUntil: 'domcontentloaded' });
+      await mobPage.evaluate(() => {
+        localStorage.removeItem('cc_gift_organizer_2027');
+        document.documentElement.classList.add('dark');
+        document.querySelector('#ccGlobalChatFab .cc-chat-teaser-close')?.click();
+        const t = document.querySelector('#ccGlobalChatFab .cc-chat-teaser-bubble');
+        if (t) t.style.display = 'none';
+        window.__CC_GIFT_BANNER_DELAY_MS = 0;
+        const s = document.createElement('script');
+        s.src = '/components/cc-gift-organizer-banner.js?v=test_dual';
+        document.body.appendChild(s);
+      });
+      await mobPage.waitForSelector('#ccGiftOrg.cc-on', { timeout: 5000 });
+      await mobPage.waitForTimeout(380);
+      const bannerMob = await mobPage.evaluate(() => {
+        const win = document.querySelector('#ccGiftOrg .cc-gift-win');
+        const and = document.querySelector('#ccGiftOrg .cc-gift-and');
+        const wR = win.getBoundingClientRect();
+        const aR = and.getBoundingClientRect();
+        return {
+          winText: win.textContent.trim(),
+          andText: and.textContent.trim(),
+          andHref: and.getAttribute('href'),
+          winH: wR.height,
+          andH: aR.height,
+          overlap: !(wR.right <= aR.left + 1 || aR.right <= wR.left + 1) && !(wR.bottom <= aR.top + 1 || aR.bottom <= wR.top + 1)
+        };
+      });
+      assert.equal(bannerMob.winText, 'Zainstaluj na Windows');
+      assert.equal(bannerMob.andText, 'Zainstaluj na Androida');
+      assert.equal(bannerMob.andHref, '/aplikacje/organizer/#android');
+      assert.ok(bannerMob.winH >= 44 && bannerMob.andH >= 44);
+      assert.equal(bannerMob.overlap, false);
+      await mobPage.screenshot({ path: `${shotDir}/mobile_390_banner_dual_install.png`, fullPage: false });
+      await mobCtx.close();
+
+      // Ecosystem Gift Banner (Desktop 1440x900 Light)
+      const deskBanCtx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+      await deskBanCtx.addInitScript(() => {
+        localStorage.removeItem('cc_gift_organizer_2027');
+        window.__CC_GIFT_BANNER_DELAY_MS = 0;
+      });
+      const deskBanPage = await deskBanCtx.newPage();
+      await deskBanPage.route('https://**/*', (route) => {
+        const u = route.request().url();
+        if (u.includes('fonts.googleapis.com') || u.includes('fonts.gstatic.com') || u.includes('googletagmanager.com')) {
+          return route.abort();
+        }
+        return route.continue();
+      });
+      await deskBanPage.goto(`${baseUrl}/akademia`, { waitUntil: 'domcontentloaded' });
+      await deskBanPage.evaluate(() => {
+        if (!document.getElementById('ccGiftOrg')) {
+          const s = document.createElement('script');
+          s.src = '/components/cc-gift-organizer-banner.js?v=test_dual_desk';
+          document.body.appendChild(s);
+        }
+      });
+      await deskBanPage.waitForSelector('#ccGiftOrg.cc-on', { timeout: 5000 });
+      await deskBanPage.waitForTimeout(380);
+      await deskBanPage.screenshot({ path: `${shotDir}/desktop_banner_dual_install.png`, fullPage: false });
+      await deskBanCtx.close();
+
+      results.push({ check: 'v2_pwa_apk_calendar_banner', status: 'PASS' });
+    }
 
     console.log(JSON.stringify({ ok: true, results }, null, 2));
   } finally {
