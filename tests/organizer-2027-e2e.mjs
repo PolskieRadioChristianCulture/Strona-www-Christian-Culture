@@ -149,10 +149,17 @@ async function run() {
     assert.equal(await page.locator('#rightEdgeTabBtn').count(), 0, 'Duplicate #rightEdgeTabBtn must be removed');
     assert.equal((await page.textContent('#openRightOrganizerBtn')).trim(), '', '#openRightOrganizerBtn must be icon-only without Opcje text');
 
-    // Verify circle-free + button, full-screen book shell, inward footer clearance & 1-tile-per-page width in 16:9 desktop
+    // Verify circle-free + button, ring-free fav star, header radio toggle, rounded floating dock with outline SVGs, full-screen book shell, inward footer clearance
     const layoutMetricsDesktop = await page.evaluate(() => {
       const plus = document.getElementById('leftEdgeTriggerBtn');
       const plusStyle = getComputedStyle(plus);
+      const fav = document.getElementById('ccTopBarFavBtn');
+      const favStyle = fav ? getComputedStyle(fav) : null;
+      const radioBtn = document.getElementById('headerRadioToggleBtn');
+      const radioRect = radioBtn ? radioBtn.getBoundingClientRect() : null;
+      const dock = document.getElementById('bottomDockNav');
+      const dockStyle = getComputedStyle(dock);
+      const dockSvgCount = dock.querySelectorAll('svg').length;
       const track = document.getElementById('organizerBookTrack');
       const shell = document.getElementById('bookShell');
       const footerSpans = [...document.querySelectorAll('.org-footer > span')];
@@ -163,6 +170,11 @@ async function run() {
       return {
         plusBorderWidth: parseFloat(plusStyle.borderTopWidth || '0'),
         plusBorderRadius: plusStyle.borderRadius,
+        favBorderWidth: favStyle ? parseFloat(favStyle.borderTopWidth || '0') : 0,
+        favBg: favStyle ? favStyle.backgroundColor : 'rgba(0, 0, 0, 0)',
+        radioVisible: Boolean(radioRect && radioRect.width >= 42 && radioRect.height >= 42),
+        dockRadius: parseFloat(dockStyle.borderTopLeftRadius || '0'),
+        dockSvgCount,
         maxSlideDelta,
         bookShellWidthDelta: Math.abs(shell.getBoundingClientRect().width - window.innerWidth),
         footerLeft: firstFooterRect ? Math.round(firstFooterRect.left) : 0,
@@ -171,11 +183,26 @@ async function run() {
     });
     assert.equal(layoutMetricsDesktop.plusBorderWidth, 0, 'Top-left + should have no circular border');
     assert.notEqual(layoutMetricsDesktop.plusBorderRadius, '50%', 'Top-left + should not be a circle');
+    assert.equal(layoutMetricsDesktop.favBorderWidth, 0, 'Top-bar star should have no circular border');
+    assert.equal(layoutMetricsDesktop.favBg, 'rgba(0, 0, 0, 0)', 'Top-bar star should have transparent background');
+    assert.equal(layoutMetricsDesktop.radioVisible, true, 'Header radio Play/Stop button must be visible on desktop');
+    assert.ok(layoutMetricsDesktop.dockRadius >= 24, `Bottom dock should have premium rounded corners, got ${layoutMetricsDesktop.dockRadius}`);
+    assert.equal(layoutMetricsDesktop.dockSvgCount, 5, 'Bottom dock should render 5 outline SVG icons');
     assert.ok(layoutMetricsDesktop.maxSlideDelta <= 2, `Each slide must match track width (1 tile/page), delta=${layoutMetricsDesktop.maxSlideDelta}`);
     assert.ok(layoutMetricsDesktop.bookShellWidthDelta <= 2, `Full-screen book shell width delta=${layoutMetricsDesktop.bookShellWidthDelta}`);
     assert.ok(layoutMetricsDesktop.footerLeft >= 90, `Footer left span should clear floating + button (left=${layoutMetricsDesktop.footerLeft})`);
     assert.ok(layoutMetricsDesktop.footerRightGap >= 90, `Footer right span should clear floating right button (rightGap=${layoutMetricsDesktop.footerRightGap})`);
     assert.match(await page.getAttribute('#heroImgStart', 'src'), /hero-kobieta-start\.webp/);
+
+    // Verify header Radio Play/Stop button toggles cleanly
+    await page.evaluate(() => {
+      HTMLMediaElement.prototype.play = () => Promise.resolve();
+      HTMLMediaElement.prototype.pause = () => {};
+    });
+    await page.click('#headerRadioToggleBtn');
+    assert.equal(await page.getAttribute('#headerRadioToggleBtn', 'aria-pressed'), 'true');
+    await page.click('#headerRadioToggleBtn');
+    assert.equal(await page.getAttribute('#headerRadioToggleBtn', 'aria-pressed'), 'false');
 
     await page.screenshot({ path: `${shotDir}/desktop_kobieta_16x9.png`, fullPage: false });
     await page.evaluate(() => document.querySelector('.org-footer')?.scrollIntoView({ block: 'center' }));
@@ -345,6 +372,8 @@ async function run() {
         const bookShellWidthDelta = Math.abs(shell.getBoundingClientRect().width - window.innerWidth);
         const rightBtn = document.getElementById('openRightOrganizerBtn');
         const rightVisible = getComputedStyle(rightBtn).display !== 'none' && rightBtn.getBoundingClientRect().width >= 42;
+        const radioBtn = document.getElementById('headerRadioToggleBtn');
+        const radioVisible = getComputedStyle(radioBtn).display !== 'none' && radioBtn.getBoundingClientRect().width >= 42;
         return {
           scrollWidth: doc.scrollWidth,
           innerWidth: window.innerWidth,
@@ -352,7 +381,8 @@ async function run() {
           smallBtns,
           slideWidthDelta,
           bookShellWidthDelta,
-          rightVisible
+          rightVisible,
+          radioVisible
         };
       });
       assert.equal(metrics.overflowX, false, `Horizontal overflow at ${vp.w}x${vp.h}: scroll=${metrics.scrollWidth} > inner=${metrics.innerWidth}`);
@@ -360,6 +390,7 @@ async function run() {
       assert.ok(metrics.slideWidthDelta <= 2, `One tile per page at ${vp.w}px failed: delta=${metrics.slideWidthDelta}`);
       assert.ok(metrics.bookShellWidthDelta <= 2, `Full-screen book shell at ${vp.w}px failed: delta=${metrics.bookShellWidthDelta}`);
       assert.equal(metrics.rightVisible, true, `Mobile/desktop 3-bar right drawer trigger must be visible at ${vp.w}px`);
+      assert.equal(metrics.radioVisible, true, `Header Radio Play/Stop button must be visible at ${vp.w}px`);
 
       if (vp.w === 360) {
         await p.screenshot({ path: `${shotDir}/mobile_360_kobieta_9x16.png`, fullPage: false });

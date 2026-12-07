@@ -19,6 +19,7 @@ const LOCAL_DAY_PREFIX = 'cc-organizer-2027:day:';
 const LOCAL_MONTH_PREFIX = 'cc-organizer-2027:month:';
 const LOCAL_GOALS_KEY = 'cc-organizer-2027:goals';
 const LOCAL_PREF_KEY = 'cc-organizer-2027:prefs';
+const RADIO_LIVE_STREAM_URL = 'https://stream.zeno.fm/vz96pvl3pnktv';
 
 const TILE_CATALOG = Object.freeze([
   {
@@ -1595,7 +1596,66 @@ function wireEvents() {
     el('btnToggleRadioBar').textContent = wrap.hidden ? 'Rozwiń odtwarzacz' : 'Zwiń odtwarzacz';
   });
 
+  initHeaderRadioControl();
   window.addEventListener('lumina-auth-state', refreshBootstrapAndData);
+}
+
+function initHeaderRadioControl() {
+  const btn = el('headerRadioToggleBtn');
+  if (!btn) return;
+  const playIco = btn.querySelector('.radio-ico-play');
+  const stopIco = btn.querySelector('.radio-ico-stop');
+  let audio = null;
+  let playing = false;
+
+  const setHeaderRadioUi = (isPlaying) => {
+    playing = Boolean(isPlaying);
+    btn.classList.toggle('is-playing', playing);
+    btn.setAttribute('aria-pressed', String(playing));
+    btn.setAttribute(
+      'aria-label',
+      playing ? 'Zatrzymaj Polskie Radio Christian Culture' : 'Włącz Polskie Radio Christian Culture'
+    );
+    if (playIco) playIco.hidden = playing;
+    if (stopIco) stopIco.hidden = !playing;
+  };
+
+  const stopRadio = () => {
+    if (audio) {
+      try {
+        audio.pause();
+        audio.removeAttribute('src');
+        audio.load();
+      } catch {}
+    }
+    setHeaderRadioUi(false);
+  };
+
+  btn.addEventListener('click', () => {
+    if (playing) {
+      stopRadio();
+      trackOrganizerEvent('organizer_radio_toggle', { content_type: 'radio_live', radio_state: 'stop' });
+      return;
+    }
+    if (!audio) {
+      audio = new Audio();
+      audio.preload = 'none';
+      audio.addEventListener('pause', () => {
+        if (playing) setHeaderRadioUi(false);
+      });
+      audio.addEventListener('ended', stopRadio);
+      audio.addEventListener('error', stopRadio);
+    }
+    try {
+      audio.src = RADIO_LIVE_STREAM_URL;
+      setHeaderRadioUi(true);
+      const p = audio.play();
+      if (p && typeof p.catch === 'function') p.catch(stopRadio);
+      trackOrganizerEvent('organizer_radio_toggle', { content_type: 'radio_live', radio_state: 'play' });
+    } catch {
+      stopRadio();
+    }
+  });
 }
 
 document.addEventListener('DOMContentLoaded', () => {
