@@ -169,11 +169,20 @@ async function run() {
       const dockSvgCount = dock.querySelectorAll('svg').length;
       const track = document.getElementById('organizerBookTrack');
       const shell = document.getElementById('bookShell');
-      const footerSpans = [...document.querySelectorAll('.org-footer > span')];
-      const firstFooterRect = footerSpans[0]?.getBoundingClientRect();
-      const lastFooterRect = footerSpans[footerSpans.length - 1]?.getBoundingClientRect();
+      const footerChildren = [...document.querySelectorAll('.org-footer > *')];
+      const firstFooterRect = footerChildren[0]?.getBoundingClientRect();
+      const lastFooterRect = footerChildren[footerChildren.length - 1]?.getBoundingClientRect();
       const slides = [...track.querySelectorAll('.organizer-page-slide')];
       const maxSlideDelta = Math.max(...slides.map((s) => Math.abs(s.getBoundingClientRect().width - track.getBoundingClientRect().width)));
+      const headerControlIds = ['btnEditionKobieta', 'btnEditionMezczyzna', 'openPreferences', 'themeToggle'];
+      const leftoverHeaderControls = headerControlIds.filter((id) => document.getElementById(id) !== null);
+      const bookSpineCount = document.querySelectorAll('.book-spine').length;
+      const singleCardOverflow = getComputedStyle(document.querySelector('[data-tile-panel="rules"] .single-tile-card')).overflowY;
+      const cardZoneOverflow = getComputedStyle(document.querySelector('[data-tile-panel="rules"] .mock-card-zone')).overflowY;
+      const htmlScrollbar = getComputedStyle(document.documentElement).scrollbarWidth;
+      const trackScrollbar = getComputedStyle(track).scrollbarWidth;
+      const footerText = document.querySelector('.org-footer')?.textContent || '';
+      const outlineSvgCount = document.querySelectorAll('[data-tile-panel="rules"] .mock-date-icon svg, [data-tile-panel="rules"] .mock-app-badge svg, [data-tile-panel="rules"] .mock-row-ico svg, [data-tile-panel="biblePlan"] .mock-row-ico svg, [data-tile-panel="yearCal"] .mock-dark-row svg').length;
       return {
         plusBorderWidth: parseFloat(plusStyle.borderTopWidth || '0'),
         plusBorderRadius: plusStyle.borderRadius,
@@ -185,7 +194,15 @@ async function run() {
         maxSlideDelta,
         bookShellWidthDelta: Math.abs(shell.getBoundingClientRect().width - window.innerWidth),
         footerLeft: firstFooterRect ? Math.round(firstFooterRect.left) : 0,
-        footerRightGap: lastFooterRect ? Math.round(window.innerWidth - lastFooterRect.right) : 0
+        footerRightGap: lastFooterRect ? Math.round(window.innerWidth - lastFooterRect.right) : 0,
+        leftoverHeaderControls,
+        bookSpineCount,
+        singleCardOverflow,
+        cardZoneOverflow,
+        htmlScrollbar,
+        trackScrollbar,
+        footerText,
+        outlineSvgCount
       };
     });
     assert.equal(layoutMetricsDesktop.plusBorderWidth, 0, 'Top-left + should have no circular border');
@@ -197,19 +214,49 @@ async function run() {
     assert.equal(layoutMetricsDesktop.dockSvgCount, 5, 'Bottom dock should render 5 outline SVG icons');
     assert.ok(layoutMetricsDesktop.maxSlideDelta <= 2, `Each slide must match track width (1 tile/page), delta=${layoutMetricsDesktop.maxSlideDelta}`);
     assert.ok(layoutMetricsDesktop.bookShellWidthDelta <= 2, `Full-screen book shell width delta=${layoutMetricsDesktop.bookShellWidthDelta}`);
-    assert.ok(layoutMetricsDesktop.footerLeft >= 90, `Footer left span should clear floating + button (left=${layoutMetricsDesktop.footerLeft})`);
-    assert.ok(layoutMetricsDesktop.footerRightGap >= 90, `Footer right span should clear floating right button (rightGap=${layoutMetricsDesktop.footerRightGap})`);
+    assert.ok(layoutMetricsDesktop.footerLeft >= 90, `Footer left item should clear floating + button (left=${layoutMetricsDesktop.footerLeft})`);
+    assert.ok(layoutMetricsDesktop.footerRightGap >= 90, `Footer right item should clear floating right button (rightGap=${layoutMetricsDesktop.footerRightGap})`);
+    assert.deepEqual(layoutMetricsDesktop.leftoverHeaderControls, [], 'Edition/settings/theme must be moved out of header into drawer');
+    assert.equal(layoutMetricsDesktop.bookSpineCount, 0, 'Left dotted binder strip (.book-spine) must be removed');
+    assert.equal(layoutMetricsDesktop.singleCardOverflow, 'visible', 'Card must allow natural page vertical scroll');
+    assert.equal(layoutMetricsDesktop.cardZoneOverflow, 'visible', 'Card zone must allow natural page vertical scroll');
+    assert.equal(layoutMetricsDesktop.htmlScrollbar, 'none', 'HTML scrollbar must be hidden');
+    assert.equal(layoutMetricsDesktop.trackScrollbar, 'none', 'Book track scrollbar must be hidden');
+    assert.doesNotMatch(layoutMetricsDesktop.footerText, /llms\.txt|Organizer2027/i, 'Footer must omit AI llms.txt & alias links');
+    assert.ok(layoutMetricsDesktop.outlineSvgCount >= 12, `Expected >= 12 outline SVG icons across Strona 1/3/9, got ${layoutMetricsDesktop.outlineSvgCount}`);
     assert.match(await page.getAttribute('#heroImgStart', 'src'), /hero-kobieta-start\.webp/);
 
-    // Verify header Radio Play/Stop button toggles cleanly
+    // Verify Mission button toggles bottom mission support panel cleanly
+    assert.equal(await page.getAttribute('#btnToggleMissionSupport', 'aria-expanded'), 'false');
+    assert.equal(await page.evaluate(() => document.documentElement.classList.contains('show-mission-support')), false);
+    await page.click('#btnToggleMissionSupport');
+    assert.equal(await page.getAttribute('#btnToggleMissionSupport', 'aria-expanded'), 'true');
+    assert.equal(await page.evaluate(() => document.documentElement.classList.contains('show-mission-support')), true);
+    await page.click('#btnToggleMissionSupport');
+    assert.equal(await page.getAttribute('#btnToggleMissionSupport', 'aria-expanded'), 'false');
+    assert.equal(await page.evaluate(() => document.documentElement.classList.contains('show-mission-support')), false);
+
+    // Verify header Radio Play/Stop button toggles computed display from Play SVG to Stop SVG cleanly
     await page.evaluate(() => {
       HTMLMediaElement.prototype.play = () => Promise.resolve();
       HTMLMediaElement.prototype.pause = () => {};
     });
     await page.click('#headerRadioToggleBtn');
     assert.equal(await page.getAttribute('#headerRadioToggleBtn', 'aria-pressed'), 'true');
+    const radioPlayingIcons = await page.evaluate(() => ({
+      playDisplay: getComputedStyle(document.querySelector('#headerRadioToggleBtn .radio-ico-play')).display,
+      stopDisplay: getComputedStyle(document.querySelector('#headerRadioToggleBtn .radio-ico-stop')).display
+    }));
+    assert.equal(radioPlayingIcons.playDisplay, 'none');
+    assert.equal(radioPlayingIcons.stopDisplay, 'block');
     await page.click('#headerRadioToggleBtn');
     assert.equal(await page.getAttribute('#headerRadioToggleBtn', 'aria-pressed'), 'false');
+    const radioStoppedIcons = await page.evaluate(() => ({
+      playDisplay: getComputedStyle(document.querySelector('#headerRadioToggleBtn .radio-ico-play')).display,
+      stopDisplay: getComputedStyle(document.querySelector('#headerRadioToggleBtn .radio-ico-stop')).display
+    }));
+    assert.equal(radioStoppedIcons.playDisplay, 'block');
+    assert.equal(radioStoppedIcons.stopDisplay, 'none');
 
     await page.screenshot({ path: `${shotDir}/desktop_kobieta_16x9.png`, fullPage: false });
     await page.evaluate(() => document.querySelector('.org-footer')?.scrollIntoView({ block: 'center' }));
@@ -270,7 +317,9 @@ async function run() {
     await page.waitForTimeout(100);
     assert.equal((await page.textContent('#welcomeHeading')).trim(), 'Dzień dobry, Ewo!');
 
-    await page.click('#btnEditionMezczyzna');
+    await page.click('#openRightOrganizerBtn');
+    await page.click('#drawerEdMezczyzna');
+    await page.click('#closeRightOrganizerBtn');
     await page.evaluate(() => {
       window.dispatchEvent(new CustomEvent('lumina-auth-state', {
         detail: { user: { uid: 'u_czarek', displayName: 'Cezary Rogowski' }, profile: { displayName: 'Cezary Rogowski' } }
@@ -298,7 +347,9 @@ async function run() {
     assert.equal(await page.locator('#pageCalendarGrid .cal-day').count(), 31);
 
     // Open Left standard + drawer trigger (Kobieca = różowy) -> verify pink theme & capture screenshot
-    await page.click('#btnEditionKobieta');
+    await page.click('#openRightOrganizerBtn');
+    await page.click('#drawerEdKobieta');
+    await page.click('#closeRightOrganizerBtn');
     await page.waitForTimeout(120);
     await page.waitForSelector('#cc-mobile-edge-dialog', { state: 'attached', timeout: 4000 });
     await page.click('#leftEdgeTriggerBtn');
@@ -319,7 +370,9 @@ async function run() {
     await page.waitForTimeout(100);
 
     // Switch back to Męska -> Open Left standard + drawer trigger (pomarańczowy) & capture screenshot
-    await page.click('#btnEditionMezczyzna');
+    await page.click('#openRightOrganizerBtn');
+    await page.click('#drawerEdMezczyzna');
+    await page.click('#closeRightOrganizerBtn');
     await page.waitForTimeout(120);
     await page.click('#leftEdgeTriggerBtn');
     await page.waitForTimeout(180);
@@ -336,11 +389,12 @@ async function run() {
     await page.keyboard.press('Escape');
     await page.waitForTimeout(100);
 
-    // Open Right Organizer Drawer (all 12 organizer options + calendar + auth)
+    // Open Right Organizer Drawer (all 12 organizer options with outline SVG icons + calendar + auth)
     await page.click('#openRightOrganizerBtn');
     await page.waitForTimeout(180);
     assert.equal(await page.isVisible('#rightOrganizerDrawer'), true);
     assert.equal(await page.locator('#drawerAllTilesGrid button').count(), 12);
+    assert.equal(await page.locator('#drawerAllTilesGrid button svg').count(), 12);
     assert.equal(await page.isVisible('#drawerAuthBtn'), true);
     await page.screenshot({ path: `${shotDir}/desktop_mezczyzna_drawer.png`, fullPage: false });
 
@@ -482,21 +536,39 @@ async function run() {
       assert.equal(metrics.radioVisible, true, `Header Radio Play/Stop button must be visible at ${vp.w}px`);
 
       if (vp.w === 360) {
+        const mobScrollHeight = await p.evaluate(() => document.documentElement.scrollHeight);
+        assert.ok(mobScrollHeight <= 1300, `Mobile Strona 1 should have no large blank gap, scrollHeight=${mobScrollHeight}`);
         await p.screenshot({ path: `${shotDir}/mobile_360_kobieta_9x16.png`, fullPage: false });
         // Biblia ring page on 9:16 phone
         await p.click('#bottomDockNav [data-open-tile="biblePlan"]');
         await p.waitForTimeout(450);
         assert.match(await p.textContent('#focusedTileIndicator'), /Strona 3 \/ 12/);
         await p.screenshot({ path: `${shotDir}/mobile_360_bible_ring_9x16.png`, fullPage: false });
-        // Switch back to Start & test Męska edition in 9:16 mobile
+        // Switch back to Start & verify fullscreen Right Drawer + fullscreen Left Drawer + Męska edition in 9:16 mobile
         await p.click('#bottomDockNav [data-open-tile="rules"]');
         await p.waitForTimeout(350);
         await p.click('#openRightOrganizerBtn');
         await p.waitForTimeout(180);
         assert.equal(await p.isVisible('#rightOrganizerDrawer'), true);
+        const rightFullscreen = await p.evaluate(() => {
+          const r = document.getElementById('rightOrganizerDrawer').getBoundingClientRect();
+          return { w: Math.round(r.width), h: Math.round(r.height) };
+        });
+        assert.ok(rightFullscreen.w >= 358 && rightFullscreen.h >= 798, `Mobile right drawer must be fullscreen, got ${JSON.stringify(rightFullscreen)}`);
+        await p.screenshot({ path: `${shotDir}/mobile_360_drawer_fullscreen.png`, fullPage: false });
         await p.click('#drawerEdMezczyzna');
         await p.click('#closeRightOrganizerBtn');
         await p.waitForTimeout(200);
+        await p.waitForSelector('#cc-mobile-edge-dialog', { state: 'attached', timeout: 4000 });
+        await p.click('#leftEdgeTriggerBtn');
+        await p.waitForTimeout(180);
+        const leftFullscreen = await p.evaluate(() => {
+          const r = document.getElementById('cc-mobile-edge-dialog').getBoundingClientRect();
+          return { w: Math.round(r.width), h: Math.round(r.height) };
+        });
+        assert.ok(leftFullscreen.w >= 358 && leftFullscreen.h >= 798, `Mobile left edge drawer must be fullscreen, got ${JSON.stringify(leftFullscreen)}`);
+        await p.keyboard.press('Escape');
+        await p.waitForTimeout(150);
         await p.screenshot({ path: `${shotDir}/mobile_360_mezczyzna_9x16.png`, fullPage: false });
       }
       if (vp.w === 768) {

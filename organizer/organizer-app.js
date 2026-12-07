@@ -445,10 +445,16 @@ function applyAppearanceAndEdition() {
   docEl.classList.toggle('edition-mezczyzna', ed === 'mezczyzna');
 
   const isFemale = ed === 'kobieta';
-  el('btnEditionKobieta').setAttribute('aria-pressed', String(isFemale));
-  el('btnEditionMezczyzna').setAttribute('aria-pressed', String(!isFemale));
-  el('drawerEdKobieta').classList.toggle('primary', isFemale);
-  el('drawerEdMezczyzna').classList.toggle('primary', !isFemale);
+  if (el('btnEditionKobieta')) el('btnEditionKobieta').setAttribute('aria-pressed', String(isFemale));
+  if (el('btnEditionMezczyzna')) el('btnEditionMezczyzna').setAttribute('aria-pressed', String(!isFemale));
+  if (el('drawerEdKobieta')) {
+    el('drawerEdKobieta').classList.toggle('primary', isFemale);
+    el('drawerEdKobieta').setAttribute('aria-pressed', String(isFemale));
+  }
+  if (el('drawerEdMezczyzna')) {
+    el('drawerEdMezczyzna').classList.toggle('primary', !isFemale);
+    el('drawerEdMezczyzna').setAttribute('aria-pressed', String(!isFemale));
+  }
   const activeYear = currentMonthMeta().year;
   if (el('heroYearLabel')) el('heroYearLabel').textContent = String(activeYear);
   el('brandEditionTag').textContent = isFemale
@@ -696,6 +702,55 @@ function renderBookTabsStrip() {
   });
 }
 
+const TILE_SVG_ICON_PATHS = Object.freeze({
+  rules: ['M3 10.5 12 3l9 7.5', 'M5 9.5V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1V9.5'],
+  devotion: ['M12 5.5c-2.2-1.4-5.2-1.8-8-1.2a1 1 0 0 0-.8 1v12.8a1 1 0 0 0 1.2 1c2.5-.5 5.4-.1 7.6 1.2m0-14.8c2.2-1.4 5.2-1.8 8-1.2a1 1 0 0 1 .8 1v12.8a1 1 0 0 1-1.2 1c-2.5-.5-5.4-.1-7.6 1.2m0-14.8v14.8'],
+  biblePlan: ['M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19v18H6.5a2.5 2.5 0 0 0-2.5 2.5Z', 'M8 7h7', 'M8 11h7'],
+  prayer: ['M12 20.5s-7-4.5-8.5-9A5 5 0 0 1 12 6.8a5 5 0 0 1 8.5 4.7c-1.5 4.5-8.5 9-8.5 9Z'],
+  tasksHabits: ['M4 4h16v16H4z', 'm8.5 12.2 2.4 2.4 4.8-5.1'],
+  lifeEvening: ['M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z'],
+  monthPlan: ['M3 5h18v16H3z', 'M8 3v4', 'M16 3v4', 'M3 10h18'],
+  goals: ['M12 3v3', 'M12 18v3', 'M4.9 4.9l2.1 2.1', 'M17 17l2.1 2.1', 'M3 12h3', 'M18 12h3', 'M12 12a3 3 0 1 0 0-.01'],
+  yearCal: ['M3 5h18v16H3z', 'M3 10h18', 'M8 14h2', 'M14 14h2', 'M8 18h2'],
+  printQr: ['M6 9V3h12v6', 'M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2', 'M6 14h12v7H6z'],
+  radio: ['M4.9 19.1a10 10 0 0 1 0-14.2', 'M7.8 16.2a6 6 0 0 1 0-8.4', 'M16.2 7.8a6 6 0 0 1 0 8.4', 'M19.1 4.9a10 10 0 0 1 0 14.2', 'M12 12h.01'],
+  ecosystem: ['M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z', 'M3.6 9h16.8', 'M3.6 15h16.8', 'M12 3a14 14 0 0 1 0 18', 'M12 3a14 14 0 0 0 0 18']
+});
+
+function createOutlineSvg(pathsArr, size = 18) {
+  const ns = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(ns, 'svg');
+  svg.setAttribute('width', String(size));
+  svg.setAttribute('height', String(size));
+  svg.setAttribute('viewBox', '0 0 24 24');
+  svg.setAttribute('fill', 'none');
+  svg.setAttribute('stroke', 'currentColor');
+  svg.setAttribute('stroke-width', '1.9');
+  svg.setAttribute('stroke-linecap', 'round');
+  svg.setAttribute('stroke-linejoin', 'round');
+  svg.setAttribute('aria-hidden', 'true');
+  for (const d of (pathsArr || [])) {
+    const p = document.createElementNS(ns, 'path');
+    p.setAttribute('d', d);
+    svg.appendChild(p);
+  }
+  return svg;
+}
+
+function syncBookTrackActiveHeight() {
+  const track = el('organizerBookTrack');
+  if (!track) return;
+  const run = () => {
+    const activeCard = track.querySelector(`[data-tile-panel="${state.activeTileId}"] .single-tile-card`);
+    if (activeCard) {
+      const h = Math.max(360, activeCard.offsetHeight || 0);
+      track.style.setProperty('--active-slide-h', `${h}px`);
+    }
+  };
+  if (typeof requestAnimationFrame === 'function') requestAnimationFrame(run);
+  else run();
+}
+
 function renderDrawerOrganizerShortcuts() {
   const host = el('drawerAllTilesGrid');
   if (!host) return;
@@ -703,7 +758,13 @@ function renderDrawerOrganizerShortcuts() {
   TILE_CATALOG.forEach((tile, idx) => {
     const b = document.createElement('button');
     b.type = 'button';
-    b.textContent = `${idx + 1}. ${tile.icon} ${tile.title}`;
+    const icoWrap = document.createElement('span');
+    icoWrap.className = 'drawer-tile-ico';
+    icoWrap.setAttribute('aria-hidden', 'true');
+    icoWrap.appendChild(createOutlineSvg(TILE_SVG_ICON_PATHS[tile.id] || TILE_SVG_ICON_PATHS.rules, 17));
+    const txt = document.createElement('span');
+    txt.textContent = `${idx + 1}. ${tile.title}`;
+    b.append(icoWrap, txt);
     if (state.activeTileId === tile.id) b.classList.add('is-active-tile');
     b.addEventListener('click', () => {
       openSingleTile(tile.id);
@@ -761,6 +822,8 @@ function renderActiveSingleTileVisibility() {
     btn.classList.toggle('is-dock-active', isMatch);
     btn.setAttribute('aria-current', isMatch ? 'page' : 'false');
   });
+
+  syncBookTrackActiveHeight();
 }
 
 function alignBookTrackToActiveSlide(instant = false) {
@@ -1593,12 +1656,25 @@ function wireEvents() {
       closeRightDrawer();
     }
   });
+  // Preferences Modal helper (dostępny z szuflady „Więcej”)
+  const modal = el('preferencesModal');
+  const openPreferencesModal = () => {
+    if (!modal) return;
+    const form = el('prefForm');
+    const r = form.querySelector(`input[name="edition"][value="${state.prefs.edition}"]`);
+    if (r) r.checked = true;
+    const th = form.querySelector(`input[name="appearance"][value="${state.prefs.theme === 'dark' ? 'dark' : 'light'}"]`);
+    if (th) th.checked = true;
+    el('motionPref').checked = state.prefs.motion === 'reduced';
+    modal.showModal();
+  };
+
   el('drawerThemeBtn').addEventListener('click', () => {
     savePreferences({ theme: state.prefs.theme === 'dark' ? 'light' : 'dark' });
   });
   el('drawerPrefsBtn').addEventListener('click', () => {
     closeRightDrawer();
-    el('openPreferences').click();
+    openPreferencesModal();
   });
   el('drawerJanPdfBtn').addEventListener('click', () => {
     trackOrganizerEvent('organizer_pdf_download', { content_type: 'pdf_a5', scope: 'january' });
@@ -1610,23 +1686,19 @@ function wireEvents() {
     });
   });
 
-  // Quick edition toggles
-  el('btnEditionKobieta').addEventListener('click', () => savePreferences({ edition: 'kobieta', onboardingDone: true }));
-  el('btnEditionMezczyzna').addEventListener('click', () => savePreferences({ edition: 'mezczyzna', onboardingDone: true }));
+  // Quick edition toggles (wyłącznie w szufladzie „Więcej”, plus ewentualne stare przyciski)
+  if (el('btnEditionKobieta')) {
+    el('btnEditionKobieta').addEventListener('click', () => savePreferences({ edition: 'kobieta', onboardingDone: true }));
+  }
+  if (el('btnEditionMezczyzna')) {
+    el('btnEditionMezczyzna').addEventListener('click', () => savePreferences({ edition: 'mezczyzna', onboardingDone: true }));
+  }
   el('drawerEdKobieta').addEventListener('click', () => savePreferences({ edition: 'kobieta', onboardingDone: true }));
   el('drawerEdMezczyzna').addEventListener('click', () => savePreferences({ edition: 'mezczyzna', onboardingDone: true }));
 
-  // Preferences Modal
-  const modal = el('preferencesModal');
-  el('openPreferences').addEventListener('click', () => {
-    const form = el('prefForm');
-    const r = form.querySelector(`input[name="edition"][value="${state.prefs.edition}"]`);
-    if (r) r.checked = true;
-    const th = form.querySelector(`input[name="appearance"][value="${state.prefs.theme === 'dark' ? 'dark' : 'light'}"]`);
-    if (th) th.checked = true;
-    el('motionPref').checked = state.prefs.motion === 'reduced';
-    modal.showModal();
-  });
+  if (el('openPreferences')) {
+    el('openPreferences').addEventListener('click', openPreferencesModal);
+  }
   el('closePrefsBtn').addEventListener('click', async () => {
     await savePreferences({ onboardingDone: true });
     modal.close();
@@ -1641,9 +1713,11 @@ function wireEvents() {
     modal.close();
   });
 
-  el('themeToggle').addEventListener('click', () => {
-    savePreferences({ theme: state.prefs.theme === 'dark' ? 'light' : 'dark' });
-  });
+  if (el('themeToggle')) {
+    el('themeToggle').addEventListener('click', () => {
+      savePreferences({ theme: state.prefs.theme === 'dark' ? 'light' : 'dark' });
+    });
+  }
   el('authBtn').addEventListener('click', handleLoginLogout);
   if (el('drawerAuthBtn')) el('drawerAuthBtn').addEventListener('click', handleLoginLogout);
   document.querySelectorAll('[data-action="auth-login"]').forEach((b) => b.addEventListener('click', handleLoginLogout));
@@ -1696,7 +1770,10 @@ function wireEvents() {
       }
     });
   }
-  window.addEventListener('resize', () => alignBookTrackToActiveSlide(true));
+  window.addEventListener('resize', () => {
+    alignBookTrackToActiveSlide(true);
+    syncBookTrackActiveHeight();
+  });
 
   document.querySelectorAll('[data-open-tile]').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -1734,6 +1811,28 @@ function wireEvents() {
       const nextHidden = !box.hidden;
       box.hidden = nextHidden;
       el('btnToggleRulesDetails').setAttribute('aria-expanded', String(!nextHidden));
+      syncBookTrackActiveHeight();
+    });
+  }
+  const annualDetails = document.querySelector('details.annual-details-wrap');
+  if (annualDetails) {
+    annualDetails.addEventListener('toggle', syncBookTrackActiveHeight);
+  }
+  const missionBtn = el('btnToggleMissionSupport');
+  if (missionBtn) {
+    missionBtn.addEventListener('click', () => {
+      const nextVisible = document.documentElement.classList.toggle('show-mission-support');
+      missionBtn.setAttribute('aria-expanded', String(nextVisible));
+      const lbl = el('btnToggleMissionLabel');
+      if (lbl) lbl.textContent = nextVisible ? 'Ukryj Misję' : 'Misja';
+      if (nextVisible) {
+        const panel = document.querySelector('.cc-support-footer');
+        if (panel && typeof panel.scrollIntoView === 'function') {
+          try {
+            panel.scrollIntoView({ behavior: state.prefs.motion === 'reduced' ? 'auto' : 'smooth', block: 'start' });
+          } catch {}
+        }
+      }
     });
   }
   el('monthJump').addEventListener('change', (ev) => {
@@ -1867,19 +1966,26 @@ function initHeaderRadioControl() {
       'aria-label',
       playing ? 'Zatrzymaj Polskie Radio Christian Culture' : 'Włącz Polskie Radio Christian Culture'
     );
-    if (playIco) playIco.hidden = playing;
-    if (stopIco) stopIco.hidden = !playing;
+    if (playIco) {
+      if (playing) playIco.setAttribute('hidden', '');
+      else playIco.removeAttribute('hidden');
+    }
+    if (stopIco) {
+      if (playing) stopIco.removeAttribute('hidden');
+      else stopIco.setAttribute('hidden', '');
+    }
   };
 
   const stopRadio = () => {
-    if (audio) {
+    const wasPlaying = playing;
+    setHeaderRadioUi(false);
+    if (audio && (wasPlaying || audio.getAttribute('src'))) {
       try {
         audio.pause();
         audio.removeAttribute('src');
         audio.load();
       } catch {}
     }
-    setHeaderRadioUi(false);
   };
 
   btn.addEventListener('click', () => {
@@ -1894,14 +2000,22 @@ function initHeaderRadioControl() {
       audio.addEventListener('pause', () => {
         if (playing) setHeaderRadioUi(false);
       });
-      audio.addEventListener('ended', stopRadio);
-      audio.addEventListener('error', stopRadio);
+      audio.addEventListener('ended', () => {
+        if (playing) stopRadio();
+      });
+      audio.addEventListener('error', () => {
+        if (playing && audio?.getAttribute('src')) stopRadio();
+      });
     }
     try {
       audio.src = RADIO_LIVE_STREAM_URL;
       setHeaderRadioUi(true);
       const p = audio.play();
-      if (p && typeof p.catch === 'function') p.catch(stopRadio);
+      if (p && typeof p.catch === 'function') {
+        p.catch(() => {
+          if (playing) stopRadio();
+        });
+      }
       trackOrganizerEvent('organizer_radio_toggle', { content_type: 'radio_live', radio_state: 'play' });
     } catch {
       stopRadio();
