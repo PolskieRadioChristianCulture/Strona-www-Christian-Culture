@@ -134,6 +134,13 @@ export async function updateSearchRecommendations() {
         desc: 'Klucz do zrozumienia czasów ostatecznych i nadziei Zbawienia w Chrystusie.',
         url: '/akademia',
         icon: 'compass'
+      },
+      {
+        tag: 'Planer 2027 • Nowość',
+        title: 'Bliżej Boga 2027 — Biblijny Organizer',
+        desc: 'Roczny plan 66 ksiąg (1189 rozdziałów), edycja kobieca i męska, nawyki, szabat i PDF A5.',
+        url: '/organizer',
+        icon: 'calendar'
       }
     ],
     // Slot 2: Aktualności CCN & Podcasty SDS & VOD

@@ -1,6 +1,6 @@
 {
   "standardVersion": "CCN Global SEO & AI Search 2026 v1.0",
-  "generatedAt": "2026-12-07T07:35:22.532Z",
+  "generatedAt": "2026-12-07T09:54:45.976Z",
   "zeroFakeDataPolicy": true,
   "counts": {
     "totalValidatedUrls": 116,
@@ -12,14 +12,14 @@
     "bibliaUrlsCount": 7,
     "muzykaUrlsCount": 9,
     "videoUrlsCount": 12,
-    "pagesUrlsCount": 57,
+    "pagesUrlsCount": 58,
     "enUrlsCount": 132
   },
   "discoveryFiles": [
     {
       "path": "/robots.txt",
       "exists": true,
-      "sizeBytes": 2584,
+      "sizeBytes": 3151,
       "status": "OK"
     },
     {
@@ -79,7 +79,7 @@
     {
       "path": "/sitemaps/pages.xml",
       "exists": true,
-      "sizeBytes": 10218,
+      "sizeBytes": 10384,
       "status": "OK"
     },
     {
@@ -92,8 +92,8 @@
   "indexNow": {
     "keyConfigured": true,
     "keyNote": "Skonfigurowany (cc77...8e)",
-    "totalQueued": 70,
-    "pendingCount": 0,
+    "totalQueued": 71,
+    "pendingCount": 1,
     "submittedCount": 70,
     "failedCount": 0,
     "recentItems": [
@@ -291,7 +291,7 @@
         "url": "https://polskieradio.cc/edukacja/tragedia-szkola-wyszkow-przemoc-biblia",
         "section": "edukacja",
         "publishedAt": "2026-10-17T08:15:00Z",
-        "queuedAt": "2026-12-07T07:35:22.519Z",
+        "queuedAt": "2026-12-07T09:54:45.968Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -310,7 +310,7 @@
         "url": "https://polskieradio.cc/rodzina/tragedia-szkola-wyszkow-przemoc-biblia",
         "section": "rodzina",
         "publishedAt": "2026-10-17T08:15:00Z",
-        "queuedAt": "2026-12-07T07:35:22.519Z",
+        "queuedAt": "2026-12-07T09:54:45.968Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -329,7 +329,7 @@
         "url": "https://polskieradio.cc/misje/wojna-ukraina-jezus-pokoj-znaki-czasow",
         "section": "misje",
         "publishedAt": "2026-10-17T08:00:00Z",
-        "queuedAt": "2026-12-07T07:35:22.519Z",
+        "queuedAt": "2026-12-07T09:54:45.968Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -348,7 +348,7 @@
         "url": "https://polskieradio.cc/spoleczenstwo/wojna-ukraina-jezus-pokoj-znaki-czasow",
         "section": "spoleczenstwo",
         "publishedAt": "2026-10-17T08:00:00Z",
-        "queuedAt": "2026-12-07T07:35:22.520Z",
+        "queuedAt": "2026-12-07T09:54:45.968Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -367,7 +367,7 @@
         "url": "https://polskieradio.cc/akademia/dzien-17",
         "section": "akademia",
         "publishedAt": "2026-10-17T04:00:00Z",
-        "queuedAt": "2026-12-07T07:35:22.520Z",
+        "queuedAt": "2026-12-07T09:54:45.968Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -382,11 +382,7 @@
         },
         "status": "SUBMITTED"
       }
-    ],
-    "keyMasked": "cc777b...c28e",
-    "totalIndexedUrls": 532,
-    "lastSubmittedCount": 532,
-    "lastSubmittedAt": "2026-12-07T07:35:24.612Z"
+    ]
   },
   "externalWebmasterTools": {
     "googleSearchConsole": {
@@ -602,6 +598,5 @@
       "errors": [],
       "warnings": []
     }
-  ],
-  "lastInstantIndexingAt": "2026-12-07T07:35:24.612Z"
+  ]
 }

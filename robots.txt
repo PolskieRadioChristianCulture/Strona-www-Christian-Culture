@@ -11,6 +11,8 @@ Disallow: /scripts/
 Disallow: /windows_tools/
 Disallow: /mockups/
 Disallow: /api/mc/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
 Disallow: /lumina-login
 Disallow: /lumina-profile
 Disallow: /mess
@@ -26,6 +28,8 @@ User-agent: OAI-SearchBot
 Allow: /
 Disallow: /admin/
 Disallow: /mission-control/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
 Disallow: /lumina-login
 Disallow: /lumina-profile
 Disallow: /mess
@@ -34,19 +38,27 @@ User-agent: ChatGPT-User
 Allow: /
 Disallow: /admin/
 Disallow: /mission-control/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
 
 User-agent: PerplexityBot
 Allow: /
 Disallow: /admin/
 Disallow: /mission-control/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
 
 User-agent: Applebot
 Allow: /
 Disallow: /admin/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
 
 User-agent: Googlebot
 Allow: /
 Disallow: /admin/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
 
 User-agent: Googlebot-News
 Allow: /news/
@@ -55,12 +67,16 @@ Allow: /sitemaps/news-google.xml
 User-agent: Bingbot
 Allow: /
 Disallow: /admin/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
 
 # ── 2. AI Model Training Crawlers (Controlled Public Access, Zero Private Data) ──
 User-agent: GPTBot
 Allow: /
 Disallow: /admin/
 Disallow: /mission-control/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
 Disallow: /lumina-login
 Disallow: /lumina-profile
 Disallow: /mess
@@ -69,6 +85,8 @@ User-agent: ClaudeBot
 Allow: /
 Disallow: /admin/
 Disallow: /mission-control/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
 Disallow: /lumina-login
 Disallow: /lumina-profile
 Disallow: /mess

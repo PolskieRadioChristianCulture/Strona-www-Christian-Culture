@@ -693,6 +693,37 @@ const CORE_PROJECTS = [
     featured: true
   },
   {
+    title: "Bliżej Boga 2027 — Biblijny Organizer (Planer 2027 · Edycja Kobieca i Męska)",
+    category: "Moduły & Platformy",
+    url: "https://polskieradio.cc/organizer",
+    description: "Chrześcijański organizer i planer na 2027 rok (polskieradio.cc/Organizer2027) z osobną edycją dla kobiet i mężczyzn: plan czytania 66 ksiąg (1189 rozdziałów w 365 dni), rozważania Z Biblią za pan brat, priorytety, 6 nawyków, szabat oraz wydania PDF A5 do druku (styczeń 40 str. otwarte dla każdego; cały rok 396 str. dla patronów).",
+    tags: [
+      "organizer",
+      "organizer 2027",
+      "Organizer2027",
+      "blizej boga 2027",
+      "bliżej boga 2027",
+      "blizejboga",
+      "planer 2027",
+      "moj planer 2027",
+      "365 z bogiem",
+      "rok z bogiem",
+      "rok z jezusem",
+      "kalendarz chrzescijanski",
+      "plan czytania biblii",
+      "66 ksiag",
+      "1189 rozdzialow",
+      "z biblia za pan brat",
+      "edycja kobieca",
+      "edycja meska",
+      "szabat",
+      "nawyki",
+      "cele 2027",
+      "pdf a5"
+    ],
+    featured: true
+  },
+  {
     title: "Muzyczne E-Kartki Christian Culture — Urodziny, Dobrze że jesteś, Nowy Rok 2027",
     category: "Moduły & Platformy",
     url: "https://polskieradio.cc/kartki/",

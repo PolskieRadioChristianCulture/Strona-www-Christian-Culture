@@ -129,6 +129,7 @@
     if (/^\/aplikacje(\/|$|\.html)/.test(p)) return 'aplikacje';
     if (/^\/(polonia|pl-us|pl-uk|pl-de|pl-fr|pl-ca|pl-au)(\/|$|\.html)/.test(p)) return 'polonia';
     if (/^\/(news|nauka|historia|biologia|prawo|seks|finanse|zdrowie)(\/|$|\.html)/.test(p)) return 'ccn_news';
+    if (/^\/(organizer|organizer2027|blizej-boga|blizejboga|planer-2027|moj-planer-2027|mój-planer-2027|moj-2027|mój-2027|365-z-bogiem|rok-z-bogiem|rok-z-jezusem|bóg-2027|bog-2027|bliżej-boga-2027|blizej-boga-2027|closer-to-god|bible-organizer)(\/|$|\.html)/i.test(p)) return 'organizer';
     return 'inne';
   }
 

@@ -156,6 +156,18 @@ const state = {
 
 const el = (id) => document.getElementById(id);
 
+function trackOrganizerEvent(eventName, params = {}) {
+  try {
+    if (typeof window.ccTrack === 'function') {
+      window.ccTrack(eventName, {
+        content_type: 'organizer',
+        organizer_edition: state?.prefs?.edition === 'mezczyzna' ? 'mezczyzna' : 'kobieta',
+        ...params
+      });
+    }
+  } catch {}
+}
+
 function readStorageJson(key, fallback = null) {
   try {
     const raw = localStorage.getItem(key);
@@ -541,6 +553,10 @@ function renderActiveSingleTileVisibility() {
 function openSingleTile(tileId) {
   state.activeTileId = tileId;
   renderActiveSingleTileVisibility();
+  trackOrganizerEvent('organizer_tile_open', {
+    content_type: 'organizer_tile',
+    tile_id: String(tileId || '').slice(0, 40)
+  });
   el('mainContent').scrollIntoView({ behavior: state.prefs.motion === 'reduced' ? 'auto' : 'smooth', block: 'start' });
 }
 
@@ -1045,9 +1061,16 @@ function scheduleSaveGoals() {
 }
 
 async function savePreferences(prefsPatch) {
+  const prevEdition = state.prefs.edition;
   state.prefs = { ...state.prefs, ...prefsPatch };
   writeStorageJson(LOCAL_PREF_KEY, state.prefs);
   applyAppearanceAndEdition();
+  if (prefsPatch && typeof prefsPatch.edition === 'string' && state.prefs.edition !== prevEdition) {
+    trackOrganizerEvent('organizer_edition_select', {
+      content_type: 'organizer_preference',
+      organizer_edition: state.prefs.edition
+    });
+  }
   if (state.auth.authenticated) {
     try {
       await apiFetch('/api/organizer/preferences', { method: 'PUT', body: JSON.stringify(state.prefs) });
@@ -1121,6 +1144,7 @@ async function handleDownloadFullPdf() {
     return;
   }
   try {
+    trackOrganizerEvent('organizer_pdf_download', { content_type: 'pdf_a5', scope: 'year' });
     const resp = await apiFetch('/api/organizer/print-pdf?scope=year');
     if (!resp.ok) {
       const err = await resp.json().catch(() => ({}));
@@ -1281,7 +1305,13 @@ function wireEvents() {
     el('openPreferences').click();
   });
   el('drawerJanPdfBtn').addEventListener('click', () => {
+    trackOrganizerEvent('organizer_pdf_download', { content_type: 'pdf_a5', scope: 'january' });
     window.open('/api/organizer/print-pdf?scope=january', '_blank', 'noopener,noreferrer');
+  });
+  document.querySelectorAll('a[href*="/api/organizer/print-pdf?scope=january"]').forEach((linkEl) => {
+    linkEl.addEventListener('click', () => {
+      trackOrganizerEvent('organizer_pdf_download', { content_type: 'pdf_a5', scope: 'january' });
+    });
   });
 
   // Quick edition toggles
@@ -1445,5 +1475,6 @@ document.addEventListener('DOMContentLoaded', () => {
   applyGoalsFormToDom(readStorageJson(LOCAL_GOALS_KEY, null));
   renderMonthSelectorAndCalendar();
   renderTilesGrid();
+  trackOrganizerEvent('organizer_open', { content_type: 'organizer_hub' });
   refreshBootstrapAndData();
 });

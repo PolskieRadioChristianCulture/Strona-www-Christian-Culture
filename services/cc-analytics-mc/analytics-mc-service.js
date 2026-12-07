@@ -60,7 +60,7 @@ export const ANALYTICS_MC_SNAPSHOT = {
         averageSessionDurationSec: 484.25,
         eventCount: 27079
       },
-      purpose: 'Główna kanoniczna usługa pomiarowa całego portalu polskieradio.cc (Radio, TV LIVE, MojaBiblia, Akademia, Kurs Codzienny, CCN News, Wspieraj).',
+      purpose: 'Główna kanoniczna usługa pomiarowa całego portalu polskieradio.cc (Radio, TV LIVE, MojaBiblia, Akademia, Kurs Codzienny, CCN News, Wspieraj, Biblijny Organizer „Bliżej Boga 2027” /organizer).',
       recommendation: 'ZACHOWAĆ JAKO GŁÓWNĄ USŁUGĘ KANONICZNĄ'
     },
     {

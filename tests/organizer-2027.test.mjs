@@ -557,3 +557,50 @@ test('Attractive organizer aliases (including /Organizer2027) 301-redirect clean
   assert.ok([301, 302].includes(calRes.status), '/kalendarz-2027 should use existing calendar redirect');
   assert.equal(calRes.headers.get('location'), 'https://polskieradio.cc/kalendarz');
 });
+
+test('Organizer 2027 is registered in CC Analytics, Google Analytics, Ecosystem Search, Knowledge Graph, Sitemaps, Robots, and AI SEO/llms.txt', async () => {
+  const html = fs.readFileSync(path.join(ROOT, 'organizer/index.html'), 'utf8');
+  assert.match(html, /G-Y4EFTVBPE3/);
+  assert.match(html, /\/js\/cc-analytics\.js\?v=20261026_1/);
+  assert.match(html, /application\/ld\+json/);
+  assert.match(html, /"@type":\s*"WebApplication"/);
+  assert.match(html, /"@type":\s*"FAQPage"/);
+  assert.match(html, /"@type":\s*"BreadcrumbList"/);
+  assert.match(html, /https:\/\/polskieradio\.cc\/organizer\/llms\.txt/);
+  assert.match(html, /id="organizerPromoBannerSlot"[^>]*hidden/);
+
+  // cc-analytics detectServiceGroup classifies /organizer and aliases as 'organizer'
+  const analyticsSrc = fs.readFileSync(path.join(ROOT, 'js/cc-analytics.js'), 'utf8');
+  const ctx = {
+    window: { gtag: () => {} },
+    document: { addEventListener: () => {}, getElementById: () => null },
+    location: { pathname: '/organizer', origin: 'https://polskieradio.cc', href: 'https://polskieradio.cc/organizer' },
+    navigator: {},
+    URL,
+    Date
+  };
+  vm.runInNewContext(analyticsSrc, ctx);
+  assert.equal(ctx.window.CCAnalyticsMC.detectServiceGroup('/organizer'), 'organizer');
+  assert.equal(ctx.window.CCAnalyticsMC.detectServiceGroup('/Organizer2027'), 'organizer');
+
+  // organizer/llms.txt and root llms files include /organizer & /Organizer2027
+  const orgLlms = fs.readFileSync(path.join(ROOT, 'organizer/llms.txt'), 'utf8');
+  assert.match(orgLlms, /https:\/\/polskieradio\.cc\/organizer/);
+  assert.match(orgLlms, /https:\/\/polskieradio\.cc\/Organizer2027/);
+  const rootLlms = fs.readFileSync(path.join(ROOT, 'llms.txt'), 'utf8');
+  assert.match(rootLlms, /https:\/\/polskieradio\.cc\/organizer/);
+  const fullLlms = fs.readFileSync(path.join(ROOT, 'llms-full.txt'), 'utf8');
+  assert.match(fullLlms, /https:\/\/polskieradio\.cc\/organizer\/llms\.txt/);
+
+  // Sitemaps, Robots & Search Catalog
+  const pagesSitemap = fs.readFileSync(path.join(ROOT, 'sitemaps/pages.xml'), 'utf8');
+  assert.match(pagesSitemap, /<loc>https:\/\/polskieradio\.cc\/organizer<\/loc>/);
+  const robots = fs.readFileSync(path.join(ROOT, 'robots.txt'), 'utf8');
+  assert.match(robots, /Disallow:\s*\/api\/organizer\//);
+  assert.match(robots, /Disallow:\s*\/organizer\/private-assets\//);
+
+  const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'szukaj/catalog.json'), 'utf8'));
+  const searchIdx = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/cc-search-index.json'), 'utf8'));
+  assert.ok(catalog.items.some((x) => x.url === 'https://polskieradio.cc/organizer'));
+  assert.ok(searchIdx.items.some((x) => x.url === 'https://polskieradio.cc/organizer'));
+});

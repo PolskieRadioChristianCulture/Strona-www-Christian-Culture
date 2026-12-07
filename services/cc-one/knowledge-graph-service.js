@@ -239,6 +239,21 @@ export const BASE_KNOWLEDGE_RECORDS = [
     topics: ['nadzieja', 'wspieramto'],
     visibility: 'public',
     source: 'wspieramto'
+  },
+  {
+    id: 'organizer:blizej-boga-2027',
+    canonicalUrl: '/organizer',
+    type: 'tool',
+    title: 'Bliżej Boga 2027 — Biblijny Organizer (66 ksiąg, edycja kobieca i męska)',
+    language: 'pl',
+    topics: ['organizer', 'biblia', 'plan-czytania', 'modlitwa', 'szabat'],
+    bibleRefs: ['Ps 119:105', 'Joz 1:8'],
+    relations: [
+      { type: 'relatedTo', targetId: 'course:kurs-codzienny' },
+      { type: 'relatedTo', targetId: 'support:wspieramto' }
+    ],
+    visibility: 'public',
+    source: 'organizer'
   }
 ];
 

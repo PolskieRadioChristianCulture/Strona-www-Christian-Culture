@@ -300,6 +300,8 @@ Disallow: /scripts/
 Disallow: /windows_tools/
 Disallow: /mockups/
 Disallow: /api/mc/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
 Disallow: /lumina-login
 Disallow: /lumina-profile
 Disallow: /mess
@@ -315,6 +317,8 @@ User-agent: OAI-SearchBot
 Allow: /
 Disallow: /admin/
 Disallow: /mission-control/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
 Disallow: /lumina-login
 Disallow: /lumina-profile
 Disallow: /mess
@@ -323,19 +327,27 @@ User-agent: ChatGPT-User
 Allow: /
 Disallow: /admin/
 Disallow: /mission-control/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
 
 User-agent: PerplexityBot
 Allow: /
 Disallow: /admin/
 Disallow: /mission-control/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
 
 User-agent: Applebot
 Allow: /
 Disallow: /admin/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
 
 User-agent: Googlebot
 Allow: /
 Disallow: /admin/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
 
 User-agent: Googlebot-News
 Allow: /news/
@@ -344,12 +356,16 @@ Allow: /sitemaps/news-google.xml
 User-agent: Bingbot
 Allow: /
 Disallow: /admin/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
 
 # ── 2. AI Model Training Crawlers (Controlled Public Access, Zero Private Data) ──
 User-agent: GPTBot
 Allow: /
 Disallow: /admin/
 Disallow: /mission-control/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
 Disallow: /lumina-login
 Disallow: /lumina-profile
 Disallow: /mess
@@ -358,6 +374,8 @@ User-agent: ClaudeBot
 Allow: /
 Disallow: /admin/
 Disallow: /mission-control/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
 Disallow: /lumina-login
 Disallow: /lumina-profile
 Disallow: /mess
@@ -496,6 +514,7 @@ export async function buildAllDiscoverySignals() {
 
   // 7. /sitemaps/pages.xml
   const corePaths = [
+    { path: '/organizer', lastmod: '2026-12-07', priority: '0.92', changefreq: 'weekly' },
     { path: '/infolinia-nadzieja/', lastmod: '2026-11-25', priority: '0.90', changefreq: 'monthly' },
     { path: '/kartki/', lastmod: '2026-11-25', priority: '0.90', changefreq: 'weekly' },
     { path: '/the-journal', lastmod: '2026-11-04', priority: '0.80', changefreq: 'monthly' },
@@ -783,6 +802,7 @@ export async function buildAllDiscoverySignals() {
     { url: `${PRIMARY_ORIGIN}/infolinia-nadzieja/`, section: 'pages', publishedAt: '2026-11-25T15:00:00Z' },
     { url: `${PRIMARY_ORIGIN}/kartki/`, section: 'pages', publishedAt: '2026-11-25T06:00:00Z' },
     { url: `${PRIMARY_ORIGIN}/holos`, section: 'pages', publishedAt: '2026-11-25T04:00:00Z' },
+    { url: `${PRIMARY_ORIGIN}/organizer`, section: 'pages', publishedAt: '2026-12-07T08:00:00Z' },
     { url: `${PRIMARY_ORIGIN}/vod`, section: 'pages', publishedAt: '2026-11-26T00:00:00Z' },
     { url: `${PRIMARY_ORIGIN}/akademia/kurscodzienny/dzien-57`, section: 'akademia', publishedAt: '2026-11-26T05:00:00Z' },
     { url: `${PRIMARY_ORIGIN}/akademia/kurscodzienny/dzien-58`, section: 'akademia', publishedAt: '2026-11-27T00:00:00Z' },
