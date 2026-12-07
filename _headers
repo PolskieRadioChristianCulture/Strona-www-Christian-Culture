@@ -512,10 +512,10 @@
   Cache-Control: no-cache, no-store, must-revalidate
 
 /organizer/*.js
-  Cache-Control: public, max-age=3600, must-revalidate
+  Cache-Control: no-cache, must-revalidate
 
 /organizer/*.css
-  Cache-Control: public, max-age=3600, must-revalidate
+  Cache-Control: no-cache, must-revalidate
 
 /organizer/private-assets/*
   Cache-Control: no-store
