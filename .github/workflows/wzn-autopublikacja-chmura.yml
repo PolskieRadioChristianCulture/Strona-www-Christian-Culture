@@ -1,0 +1,159 @@
+name: WZN Autopublikacja w chmurze (bez PC Dowódcy)
+
+# Wiadomość z Nieba (@wiadomosci_z_nieba) — w pełni autonomiczna publikacja w chmurze (07:00 i 19:00 Europe/Warsaw).
+# - 07:00 PL (morning): Tablica LUMINA (lumina_posts), czat poranny Lumi Mess, aktualizacja wiadomosc-z-nieba/data.json, push origin/lumina-repo, wdrożenie Cloudflare Pages i weryfikacja produkcji.
+# - 19:00 PL (evening): Czat wieczorny Lumi Mess z tym samym zweryfikowanym wersetem UBG-2025 (idempotentnie).
+# ZERO COST: ubuntu-latest w publicznym repo, bez komputera Dowódcy. Sekrety wyłącznie w GitHub Secrets.
+
+on:
+  schedule:
+    # Rano (07:05, 07:35 oraz zapas 08:15 czasu polskiego w CET UTC+1 i CEST UTC+2)
+    - cron: '5,35 5,6 * * *'
+    - cron: '15 7 * * *'
+    # Wieczór (19:05 i zapas 19:35 czasu polskiego w CET UTC+1 i CEST UTC+2)
+    - cron: '5,35 17,18 * * *'
+  workflow_dispatch:
+    inputs:
+      tryb:
+        description: 'proba = bez zapisów/push/wdrożenia; produkcja = pełna publikacja'
+        required: true
+        default: proba
+        type: choice
+        options: [proba, produkcja]
+      pora:
+        description: 'Slot publikacji (auto = wg godziny w Warszawie)'
+        required: true
+        default: auto
+        type: choice
+        options: [auto, morning, evening]
+      data:
+        description: 'Opcjonalnie RRRR-MM-DD (domyślnie dzisiejsza data polska)'
+        required: false
+        default: ''
+
+concurrency:
+  group: wzn-autopublikacja
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publikacja:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Bramka czasu i slotu (Europe/Warsaw — 07:00–09:59 rano, 19:00–20:59 wieczór)
+        id: czas
+        run: |
+          H=$(TZ=Europe/Warsaw date +%-H)
+          echo "Godzina w Warszawie: $H"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            REQ_SLOT="${{ inputs.pora }}"
+            if [ "$REQ_SLOT" = "auto" ]; then
+              if [ "$H" -ge 19 ]; then SLOT="evening"; else SLOT="morning"; fi
+            else
+              SLOT="$REQ_SLOT"
+            fi
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+            echo "slot=$SLOT" >> "$GITHUB_OUTPUT"
+          elif [ "$H" -ge 7 ] && [ "$H" -le 9 ]; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+            echo "slot=morning" >> "$GITHUB_OUTPUT"
+          elif [ "$H" -ge 19 ] && [ "$H" -le 20 ]; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+            echo "slot=evening" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+            echo "slot=none" >> "$GITHUB_OUTPUT"
+            echo "Poza oknem emisji WZN (07–09 lub 19–20 PL, aktualnie $H) — pomijam."
+          fi
+
+      - name: Pobierz repozytorium
+        if: steps.czas.outputs.ok == 'true'
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Node.js
+        if: steps.czas.outputs.ok == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - name: Zależności bazowe (npm ci, firebase-admin)
+        if: steps.czas.outputs.ok == 'true'
+        run: |
+          npm ci --ignore-scripts
+          npm install --no-save --ignore-scripts firebase-admin@13
+
+      - name: Narzędzia WWW (wrangler + Chromium — tylko dla slotu porannego)
+        if: steps.czas.outputs.ok == 'true' && steps.czas.outputs.slot == 'morning'
+        run: |
+          npm install -g wrangler@4
+          npx playwright install --with-deps chromium
+
+      - name: Git i klucz lumina-repo (tylko dla slotu porannego w trybie produkcja)
+        if: steps.czas.outputs.ok == 'true' && steps.czas.outputs.slot == 'morning'
+        env:
+          LUMINA_DEPLOY_KEY: ${{ secrets.LUMINA_DEPLOY_KEY }}
+        run: |
+          git config user.name "CC WZN Autopublikacja (GitHub Actions)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --quiet --detach origin/main
+          if [ -n "$LUMINA_DEPLOY_KEY" ]; then
+            install -m 700 -d ~/.ssh
+            printf '%s\n' "$LUMINA_DEPLOY_KEY" > ~/.ssh/lumina_deploy && chmod 600 ~/.ssh/lumina_deploy
+            ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2>/dev/null
+            git remote add lumina-repo git@github.com:PolskieRadioChristianCulture/Lumina-Web-App.git
+            git config core.sshCommand "ssh -i ~/.ssh/lumina_deploy -o IdentitiesOnly=yes"
+            if git ls-remote --heads lumina-repo main > /dev/null; then
+              echo "lumina-repo: dostęp OK"
+            else
+              echo "::error::Klucz LUMINA_DEPLOY_KEY nie daje dostępu do Lumina-Web-App"
+              exit 1
+            fi
+          fi
+
+      - name: Cloudflare — przygotowanie tokenu (tylko dla slotu porannego)
+        if: steps.czas.outputs.ok == 'true' && steps.czas.outputs.slot == 'morning'
+        env:
+          CF_TOKEN_RAW: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT_RAW: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          CLOUDFLARE_API_TOKEN=$(printf '%s' "$CF_TOKEN_RAW" | tr -d '[:space:]')
+          CLOUDFLARE_ACCOUNT_ID=$(printf '%s' "$CF_ACCOUNT_RAW" | tr -d '[:space:]')
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "::error::Brak sekretu CLOUDFLARE_API_TOKEN"; exit 1; fi
+          echo "::add-mask::$CLOUDFLARE_API_TOKEN"
+          { echo "CLOUDFLARE_API_TOKEN=$CLOUDFLARE_API_TOKEN"; echo "CLOUDFLARE_ACCOUNT_ID=$CLOUDFLARE_ACCOUNT_ID"; } >> "$GITHUB_ENV"
+
+      - name: Klucz LUMINA Firestore (tymczasowy poza repo)
+        if: steps.czas.outputs.ok == 'true'
+        env:
+          FIREBASE_SA_LUMINA: ${{ secrets.FIREBASE_SA_LUMINA }}
+          TRYB: ${{ github.event_name == 'schedule' && 'produkcja' || inputs.tryb }}
+        run: |
+          if [ -n "$FIREBASE_SA_LUMINA" ]; then
+            SA_PATH="${{ runner.temp }}/luminaServiceAccountKey.json"
+            printf '%s' "$FIREBASE_SA_LUMINA" > "$SA_PATH"
+            chmod 600 "$SA_PATH"
+            echo "LUMINA_SERVICE_ACCOUNT_PATH=$SA_PATH" >> "$GITHUB_ENV"
+          elif [ "$TRYB" = "produkcja" ]; then
+            echo "::error::Brak sekretu FIREBASE_SA_LUMINA wymaganego do publikacji produkcyjnej."
+            exit 1
+          fi
+
+      - name: Autopublikacja Wiadomości z Nieba
+        if: steps.czas.outputs.ok == 'true'
+        env:
+          CC_PRODUKCJA_URL: https://polskieradio.pages.dev
+          CC_LUSTRO_DIR: ''
+          TRYB: ${{ github.event_name == 'schedule' && 'produkcja' || inputs.tryb }}
+          SLOT: ${{ steps.czas.outputs.slot }}
+          DATA_WEJSCIE: ${{ inputs.data }}
+        run: |
+          ARGS=(--slot "$SLOT")
+          [ "$TRYB" = "produkcja" ] && ARGS+=(--produkcja)
+          [ -n "$DATA_WEJSCIE" ] && ARGS+=(--data "$DATA_WEJSCIE")
+          node scripts/wiadomosci-z-nieba/autopublikacja-chmura.mjs "${ARGS[@]}"

@@ -34,6 +34,38 @@ function addDaysToIsoDate(dateStr, deltaDays) {
   return new Date(Date.UTC(y, m - 1, d + deltaDays, 12, 0, 0));
 }
 
+function resolveRecentThemesFromDates({
+  runDate,
+  lookbackDays = 3,
+  rootDir,
+  cfg,
+  verseSourcePath,
+  bibleChaptersDir,
+} = {}) {
+  const recent = [];
+  for (let offset = lookbackDays; offset >= 1; offset--) {
+    const prevDate = addDaysToIsoDate(runDate, -offset);
+    const prevStr = getWarsawDateParts(prevDate).dateStr;
+    const prevVerse = fetchVerifiedDailyVerse({
+      date: prevDate,
+      rootDir,
+      verseSourcePath,
+      bibleChaptersDir,
+      config: cfg,
+    });
+    if (!prevVerse?.ok) continue;
+    const prevComposed = composeDailyMessage({
+      verse: prevVerse.verse,
+      runDate: prevStr,
+      recentThemes: recent,
+      config: cfg,
+      rootDir,
+    });
+    recent.push(prevComposed.themeId);
+  }
+  return recent;
+}
+
 export async function runDailyCycle({
   date = new Date(),
   dayOverride = null,
@@ -137,10 +169,21 @@ export async function runDailyCycle({
     const verse = verseRes.verse;
 
     // 2. Złóż 5-elementową publikację
+    const effectiveRecentThemes =
+      recentThemes.length > 0 || mode !== 'PRODUCTION_LIVE'
+        ? recentThemes
+        : resolveRecentThemesFromDates({
+            runDate,
+            lookbackDays: 3,
+            rootDir,
+            cfg,
+            verseSourcePath,
+            bibleChaptersDir,
+          });
     const composed = composeDailyMessage({
       verse,
       runDate,
-      recentThemes,
+      recentThemes: effectiveRecentThemes,
       config: cfg,
       rootDir,
     });
@@ -210,7 +253,7 @@ export async function runDailyCycle({
       };
     }
 
-    // 5. Kontrolowana publikacja z idempotentnym odzyskiwaniem
+    // 5. Kontrolowana publikacja z idempotentnym odzyskiwaniem (także bez lokalnego SQLite w chmurze)
     try {
       if (!publishAdapter) {
         publishAdapter =
@@ -218,6 +261,61 @@ export async function runDailyCycle({
             ? new LuminaTablicaFirestorePublisher({ firestoreClient: createLuminaAdminFirestoreClient(rootDir) })
             : new TestSimulationPublisher({ repoRoot: rootDir, draftsDir: resolvedDraftsDir });
       }
+
+      if (mode === 'PRODUCTION_LIVE' && typeof publishAdapter?.firestoreClient?.getPost === 'function') {
+        const remoteExisting = await publishAdapter.firestoreClient.getPost(composed.postId);
+        if (remoteExisting?.exists) {
+          const existingPublishedAt = remoteExisting.data?.publishedAt || new Date().toISOString();
+          db.recordDailyRun({
+            runDate,
+            jobId,
+            mode,
+            status: 'PUBLISHED_LIVE',
+            verseDay: verse.day,
+            verseReference: verse.referencePl,
+            verseHash: verse.sha256,
+            themeId: composed.themeId,
+            postId: composed.postId,
+            idempotencyKey: composed.idempotencyKey,
+            attempts: 0,
+            publishedAt: existingPublishedAt,
+          });
+          db.incrementAnalyticsCounter(runDate, 'duplicates_blocked_count', 1, 'PUBLISHED_LIVE');
+          const latestStatusPath = path.resolve(rootDir, cfg.paths.latestStatusPath);
+          fs.mkdirSync(path.dirname(latestStatusPath), { recursive: true });
+          fs.writeFileSync(
+            latestStatusPath,
+            JSON.stringify(
+              {
+                runDate,
+                status: 'PUBLISHED_LIVE',
+                postId: composed.postId,
+                verseReference: verse.referencePl,
+                themeId: composed.themeId,
+                mode,
+                updatedAt: existingPublishedAt,
+              },
+              null,
+              2
+            ),
+            'utf8'
+          );
+          return {
+            ok: true,
+            skipped: true,
+            status: 'SKIPPED_DUPLICATE',
+            reason: 'Wiadomość na ten dzień została już opublikowana w Firestore.',
+            runDate,
+            existingPostId: composed.postId,
+            postId: composed.postId,
+            idempotencyKey: composed.idempotencyKey,
+            verse,
+            composed,
+            theology,
+          };
+        }
+      }
+
       const pubResult = await publishWithControlledRetry({
         adapter: publishAdapter,
         payload: composed.luminaPostPayload,
@@ -605,7 +703,7 @@ async function main() {
 
   if (cmd === 'run-daily') {
     const dateIdx = args.indexOf('--date');
-    const dateArg = dateIdx !== -1 ? new Date(`${args[dateIdx + 1]}T07:00:00+01:00`) : new Date();
+    const dateArg = dateIdx !== -1 ? new Date(`${args[dateIdx + 1]}T12:00:00Z`) : new Date();
     const actorContext =
       cfg.mode === 'PRODUCTION_LIVE'
         ? { authenticated: true, role: 'server_admin', provider: 'admin_sdk' }
@@ -645,7 +743,7 @@ async function main() {
     const dateIdx = args.indexOf('--date');
     const slotIdx = args.indexOf('--slot');
     const slot = cmd === 'run-evening' ? 'evening' : (slotIdx !== -1 ? args[slotIdx + 1] : 'morning');
-    const dateArg = dateIdx !== -1 ? new Date(`${args[dateIdx + 1]}T12:00:00+01:00`) : new Date();
+    const dateArg = dateIdx !== -1 ? new Date(`${args[dateIdx + 1]}T12:00:00Z`) : new Date();
     const res = await broadcastDailyToPublicChat({ slot, date: dateArg, rootDir: DEFAULT_REPO_ROOT, firestoreClient: createLuminaAdminFirestoreClient(DEFAULT_REPO_ROOT), config: cfg });
     console.log(JSON.stringify(res, null, 2));
     if (!res.ok) process.exit(1);
