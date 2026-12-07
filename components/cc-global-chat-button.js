@@ -842,6 +842,102 @@
         animation: ccFabPopIn 0.44s cubic-bezier(0.22, 1, 0.36, 1) forwards !important;
       }
 
+      @keyframes ccEdgeRestorePulse {
+        0%, 100% { box-shadow: -4px 4px 16px rgba(0, 0, 0, 0.28); }
+        45% { box-shadow: -6px 4px 22px rgba(249, 115, 22, 0.55); border-color: #F97316; }
+      }
+
+      #ccChatEdgeRestoreBtn,
+      .cc-chat-edge-restore {
+        position: fixed !important;
+        right: 0 !important;
+        bottom: 138px !important;
+        z-index: 9998 !important;
+        width: 44px !important;
+        height: 48px !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        border: 0 !important;
+        background: transparent !important;
+        display: none !important;
+        align-items: center !important;
+        justify-content: flex-end !important;
+        cursor: pointer !important;
+        touch-action: pan-y !important;
+        -webkit-tap-highlight-color: transparent !important;
+      }
+
+      #ccChatEdgeRestoreBtn.is-visible,
+      .cc-chat-edge-restore.is-visible {
+        display: flex !important;
+      }
+
+      .cc-chat-edge-restore-pill {
+        width: 24px;
+        height: 44px;
+        border-radius: 14px 0 0 14px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1px;
+        background: rgba(17, 20, 32, 0.80);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        border: 1px solid rgba(212, 169, 74, 0.58);
+        border-right: 0;
+        color: #E8C97A;
+        box-shadow: -4px 4px 16px rgba(0, 0, 0, 0.28);
+        opacity: 0.84;
+        transition: width 0.2s ease, opacity 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      #ccChatEdgeRestoreBtn:hover .cc-chat-edge-restore-pill,
+      #ccChatEdgeRestoreBtn:focus-visible .cc-chat-edge-restore-pill {
+        width: 30px;
+        opacity: 1;
+        background: rgba(17, 20, 32, 0.94);
+        border-color: #F97316;
+        color: #FFFFFF;
+        box-shadow: -6px 6px 20px rgba(249, 115, 22, 0.36);
+      }
+
+      #ccChatEdgeRestoreBtn:focus-visible {
+        outline: 3px solid #F97316 !important;
+        outline-offset: -3px !important;
+        border-radius: 14px 0 0 14px !important;
+      }
+
+      #ccChatEdgeRestoreBtn.is-just-docked .cc-chat-edge-restore-pill {
+        animation: ccEdgeRestorePulse 1.1s ease 1;
+      }
+
+      @media (max-width: 859px) {
+        #ccChatEdgeRestoreBtn,
+        .cc-chat-edge-restore {
+          bottom: calc(env(safe-area-inset-bottom, 0px) + 128px) !important;
+        }
+      }
+
+      @media print {
+        #ccChatEdgeRestoreBtn {
+          display: none !important;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .cc-chat-edge-restore-pill,
+        #ccChatEdgeRestoreBtn.is-just-docked .cc-chat-edge-restore-pill {
+          transition: none !important;
+          animation: none !important;
+        }
+      }
+
+      html.reduce-motion .cc-chat-edge-restore-pill,
+      html.reduce-motion #ccChatEdgeRestoreBtn.is-just-docked .cc-chat-edge-restore-pill {
+        transition: none !important;
+        animation: none !important;
+      }
+
       .cc-chat-fab-btn {
         width: 48px !important;
         height: 48px !important;
@@ -1228,6 +1324,7 @@
       html.cc-lumi-mess-open body #luminaThemeSwitchBtn,
       html.cc-lumi-mess-open body:has(#luminaThemeSwitchBtn) #luminaThemeSwitchBtn,
       html.cc-lumi-mess-open #ccEdgePlusBtn,
+      html.cc-lumi-mess-open #ccChatEdgeRestoreBtn,
       html.cc-lumi-mess-open .lumina-scroll-top-btn,
       html.cc-lumi-mess-open .ekocc-info-trigger,
       html.cc-lumi-mess-open #luminaMiniPlayerContainer,
@@ -5886,13 +5983,109 @@
         dropZoneEl.classList.remove('is-visible', 'is-armed');
       }
 
-      function finalizeHiddenDomState() {
+      let edgeRestoreBtnEl = null;
+      let edgeRestorePulseTimer = null;
+
+      function ensureEdgeRestoreBtn() {
+        if (edgeRestoreBtnEl && document.contains(edgeRestoreBtnEl)) return edgeRestoreBtnEl;
+        let el = document.getElementById('ccChatEdgeRestoreBtn');
+        if (!el) {
+          el = document.createElement('button');
+          el.type = 'button';
+          el.id = 'ccChatEdgeRestoreBtn';
+          el.className = 'cc-chat-edge-restore';
+          el.setAttribute('aria-label', 'Pokaż ikonę czatu LUMI MESS');
+          el.title = 'Pokaż ikonę czatu LUMI MESS';
+          el.hidden = true;
+          el.setAttribute('aria-hidden', 'true');
+          el.innerHTML =
+            '<span class="cc-chat-edge-restore-pill" aria-hidden="true">' +
+            '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">' +
+            '<path d="m13 17-5-5 5-5"/>' +
+            '<path d="M19 6.5a5.5 5.5 0 0 1 0 11h-2.5L15 19.5l-.4-2A5.5 5.5 0 0 1 19 6.5Z"/>' +
+            '</svg>' +
+            '</span>';
+          document.body.appendChild(el);
+        }
+        if (!el.__ccBound) {
+          el.__ccBound = true;
+          let touchStartX = null;
+          let touchStartY = null;
+          let swiped = false;
+          el.addEventListener('pointerdown', (ev) => {
+            touchStartX = Number(ev.clientX);
+            touchStartY = Number(ev.clientY);
+            swiped = false;
+          });
+          el.addEventListener('pointermove', (ev) => {
+            if (touchStartX === null || touchStartY === null || swiped) return;
+            const dx = Number(ev.clientX) - touchStartX;
+            const dy = Number(ev.clientY) - touchStartY;
+            if (dx <= -14 && Math.abs(dy) < 36) {
+              swiped = true;
+              touchStartX = null;
+              touchStartY = null;
+              revealFabOnIncomingMessage({ source: 'edge_restore_swipe', force: true, quiet: true });
+              const fabTarget = document.getElementById('ccGlobalChatBtn');
+              if (fabTarget && typeof fabTarget.focus === 'function') {
+                setTimeout(() => fabTarget.focus({ preventScroll: true }), 40);
+              }
+            }
+          });
+          const clearSwipe = () => {
+            touchStartX = null;
+            touchStartY = null;
+          };
+          el.addEventListener('pointerup', clearSwipe);
+          el.addEventListener('pointercancel', clearSwipe);
+          el.addEventListener('click', () => {
+            if (swiped) {
+              swiped = false;
+              return;
+            }
+            revealFabOnIncomingMessage({ source: 'edge_restore_btn', force: true, quiet: true });
+            const fabTarget = document.getElementById('ccGlobalChatBtn');
+            if (fabTarget && typeof fabTarget.focus === 'function') {
+              setTimeout(() => fabTarget.focus({ preventScroll: true }), 40);
+            }
+          });
+        }
+        edgeRestoreBtnEl = el;
+        return el;
+      }
+
+      function syncEdgeRestoreVisibility(show, options) {
+        const opts = (options && typeof options === 'object') ? options : {};
+        const el = show ? ensureEdgeRestoreBtn() : (edgeRestoreBtnEl || document.getElementById('ccChatEdgeRestoreBtn'));
+        if (!el) return;
+        clearTimeout(edgeRestorePulseTimer);
+        if (show) {
+          el.hidden = false;
+          el.setAttribute('aria-hidden', 'false');
+          el.classList.add('is-visible');
+          if (opts.justDocked) {
+            el.classList.add('is-just-docked');
+            edgeRestorePulseTimer = setTimeout(() => {
+              el.classList.remove('is-just-docked');
+            }, 1200);
+          } else {
+            el.classList.remove('is-just-docked');
+          }
+        } else {
+          el.classList.remove('is-visible', 'is-just-docked');
+          el.setAttribute('aria-hidden', 'true');
+          el.hidden = true;
+        }
+      }
+
+      function finalizeHiddenDomState(options) {
         if (!isFabHidden()) return;
         fabWrap.classList.remove('is-fab-hiding', 'is-fab-will-hide', 'is-fab-dragging', 'is-fab-popping-in');
         fabWrap.classList.add('is-fab-hidden');
         fabWrap.setAttribute('aria-hidden', 'true');
         fabWrap.style.setProperty('display', 'none', 'important');
         if (typeof hideTeaserImmediately === 'function') hideTeaserImmediately();
+        syncEdgeRestoreVisibility(true, { justDocked: Boolean(options && options.justDocked) });
       }
 
       function showFabHiddenToast() {
@@ -5902,7 +6095,7 @@
             toast = document.createElement('div');
             toast.id = 'ccFabHiddenToast';
             toast.style.cssText = 'position:fixed;right:18px;bottom:84px;z-index:2147483645;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;background:rgba(15,15,15,0.96);border:1px solid rgba(212,169,74,0.45);color:#F5F2EA;font:600 13px/1.35 system-ui,-apple-system,sans-serif;box-shadow:0 12px 32px rgba(0,0,0,0.65);max-width:calc(100vw - 32px);';
-            toast.innerHTML = '<span>Czat ukryty. Przywołasz go w <strong>Menu</strong> lub skrótem <strong>Alt+C</strong>.</span><button type="button" id="ccFabRestoreNowBtn" style="min-height:44px;padding:0 14px;border-radius:999px;border:1px solid #D4A94A;background:rgba(212,169,74,0.18);color:#E8C97A;font-weight:700;cursor:pointer;white-space:nowrap;">Przywróć</button>';
+            toast.innerHTML = '<span>Czat schowany przy prawej krawędzi. Kliknij uchwyt lub <strong>Alt+C</strong>, aby przywrócić.</span><button type="button" id="ccFabRestoreNowBtn" style="min-height:44px;padding:0 14px;border-radius:999px;border:1px solid #D4A94A;background:rgba(212,169,74,0.18);color:#E8C97A;font-weight:700;cursor:pointer;white-space:nowrap;">Przywróć</button>';
             document.body.appendChild(toast);
             toast.querySelector('#ccFabRestoreNowBtn')?.addEventListener('click', () => {
               revealFabOnIncomingMessage({ source: 'toast_restore', force: true, quiet: true });
@@ -5938,7 +6131,7 @@
         );
 
         if (opts.immediate || reduceMotion) {
-          finalizeHiddenDomState();
+          finalizeHiddenDomState({ justDocked: true });
           if (!opts.immediate) showFabHiddenToast();
           return getFabStateSnapshot();
         }
@@ -5947,7 +6140,7 @@
         fabWrap.classList.add('is-fab-hiding');
         fabWrap.setAttribute('aria-hidden', 'true');
         hideAnimTimer = setTimeout(() => {
-          finalizeHiddenDomState();
+          finalizeHiddenDomState({ justDocked: true });
         }, 210);
         showFabHiddenToast();
         return getFabStateSnapshot();
@@ -5969,6 +6162,7 @@
         const wasHidden = isFabHidden() || fabWrap.classList.contains('is-fab-hidden') || fabWrap.classList.contains('is-fab-hiding');
         clearTimeout(hideAnimTimer);
         clearTimeout(popInTimer);
+        syncEdgeRestoreVisibility(false);
 
         safeLsRemove(CC_FAB_HIDDEN_KEY);
         safeLsRemove(CC_FAB_HIDDEN_AT_KEY);
