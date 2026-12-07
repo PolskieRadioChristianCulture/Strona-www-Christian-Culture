@@ -3,7 +3,7 @@
   "series": "What's Up Prof? — Walter Veith & Martin Smith (Clash of Minds)",
   "scheduleOffsetHours": 48,
   "dailyCron": "CRON_TZ=Europe/Warsaw 0 15 * * *",
-  "lastRunAt": "2026-12-06T14:32:41.652Z",
+  "lastRunAt": "2026-12-07T14:20:12.992Z",
   "episodes": {
     "1": {
       "seq": 1,
@@ -1244,6 +1244,79 @@
         }
       },
       "scheduledYmd": "2026-12-08",
+      "scheduledTime": "15:00"
+    },
+    "18": {
+      "seq": 18,
+      "epCode": "018",
+      "completed": true,
+      "channels": {
+        "Personality Plus": {
+          "status": "ok",
+          "channelId": "UCSwb927uMg2PxIl_Aakht0Q",
+          "videoUrl": "https://youtu.be/w_Bb7B6TyZA",
+          "title": "018. Ye Shall Be As Gods - The Doctrine Of The Serpent 2 | Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-07T14:05:30.770Z"
+        },
+        "Biblia Audio Christian Culture": {
+          "status": "ok",
+          "channelId": "UCCqHRCEuSDhlRcvcQ6qM1Kw",
+          "videoUrl": "https://youtu.be/F--1v6q_Q6Y",
+          "title": "018. Będziecie jako bogowie — Doktryna Węża cz. 2 | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-07T14:07:28.670Z"
+        },
+        "Werset Dnia - Chrześcijański Serwis Biblijny": {
+          "status": "ok",
+          "channelId": "UCyOvW5DuDLVq5XWFyijgtbw",
+          "videoUrl": "https://youtu.be/AdaizLSLyEE",
+          "title": "018. Będziecie jako bogowie — Doktryna Węża cz. 2 | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-07T14:09:29.429Z"
+        },
+        "Polskie Radio CHRISTIAN CULTURE": {
+          "status": "ok",
+          "channelId": "UCNnCdsJ-K6FXulZzXZHWkjQ",
+          "videoUrl": "https://youtu.be/L-HIWiuSK9Y",
+          "title": "018. Będziecie jako bogowie — Doktryna Węża cz. 2 | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-07T14:11:36.725Z"
+        },
+        "Christian Culture TV": {
+          "status": "ok",
+          "channelId": "UCG5Y4dwJi5436Gu6QH3nNUQ",
+          "videoUrl": "https://youtu.be/1_VBJ3At_DI",
+          "title": "018. Będziecie jako bogowie — Doktryna Węża cz. 2 | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-07T14:13:49.225Z"
+        },
+        "Osobowość +": {
+          "status": "ok",
+          "channelId": "UCHmPxDM2zzlUAf5ZvlotPLw",
+          "videoUrl": "https://youtu.be/weK8dgB5uW0",
+          "title": "018. Będziecie jako bogowie — Doktryna Węża cz. 2 | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-07T14:15:51.921Z"
+        },
+        "CC Women": {
+          "status": "ok",
+          "channelId": "UC-LPFt-vmJCeap746DOWMgw",
+          "videoUrl": "https://youtu.be/sJg-k7oYhd8",
+          "title": "018. Będziecie jako bogowie — Doktryna Węża cz. 2 | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-07T14:17:59.153Z"
+        },
+        "CC Men": {
+          "status": "ok",
+          "channelId": "UCUpuq9JS7jitIcm9iBn0jnA",
+          "videoUrl": "https://youtu.be/K-8ATxVXk9s",
+          "title": "018. Będziecie jako bogowie — Doktryna Węża cz. 2 | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-07T14:20:12.992Z"
+        }
+      },
+      "scheduledYmd": "2026-12-09",
       "scheduledTime": "15:00"
     }
   }

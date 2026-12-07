@@ -515,6 +515,54 @@
           "failedAt": "2026-12-06T11:05:39.465Z"
         }
       }
+    },
+    "2026-12-07": {
+      "type": "quiz",
+      "id": "quiz_kc_68",
+      "channels": {
+        "Osobowość +": {
+          "status": "error",
+          "channelId": "UCHmPxDM2zzlUAf5ZvlotPLw",
+          "error": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('ytd-backstage-post-dialog-renderer').filter({ has: locator('button[aria-label=\"Opublikuj\"]:visible, button[aria-label=\"Post\"]:visible') }).first().locator('ytd-quiz-choice-input-renderer input, input[placeholder*=\"Odpowiedź\"], input[placeholder*=\"Answer\"]').first() to be visible\u001b[22m\n",
+          "failedAt": "2026-12-07T11:00:57.753Z"
+        },
+        "Christian Culture TV": {
+          "status": "error",
+          "channelId": "UCG5Y4dwJi5436Gu6QH3nNUQ",
+          "error": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('ytd-backstage-post-dialog-renderer').filter({ has: locator('button[aria-label=\"Opublikuj\"]:visible, button[aria-label=\"Post\"]:visible') }).first().locator('ytd-quiz-choice-input-renderer input, input[placeholder*=\"Odpowiedź\"], input[placeholder*=\"Answer\"]').first() to be visible\u001b[22m\n",
+          "failedAt": "2026-12-07T11:01:33.168Z"
+        },
+        "Polskie Radio CHRISTIAN CULTURE": {
+          "status": "error",
+          "channelId": "UCNnCdsJ-K6FXulZzXZHWkjQ",
+          "error": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('ytd-backstage-post-dialog-renderer').filter({ has: locator('button[aria-label=\"Opublikuj\"]:visible, button[aria-label=\"Post\"]:visible') }).first().locator('ytd-quiz-choice-input-renderer input, input[placeholder*=\"Odpowiedź\"], input[placeholder*=\"Answer\"]').first() to be visible\u001b[22m\n",
+          "failedAt": "2026-12-07T11:02:05.079Z"
+        },
+        "CC Women": {
+          "status": "error",
+          "channelId": "UC-LPFt-vmJCeap746DOWMgw",
+          "error": "locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('ytd-account-item-renderer').filter({ hasText: 'CC Women' }).first()\u001b[22m\n",
+          "failedAt": "2026-12-07T11:02:23.457Z"
+        },
+        "CC Men": {
+          "status": "error",
+          "channelId": "UCUpuq9JS7jitIcm9iBn0jnA",
+          "error": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('ytd-backstage-post-dialog-renderer').filter({ has: locator('button[aria-label=\"Opublikuj\"]:visible, button[aria-label=\"Post\"]:visible') }).first().locator('ytd-quiz-choice-input-renderer input, input[placeholder*=\"Odpowiedź\"], input[placeholder*=\"Answer\"]').first() to be visible\u001b[22m\n",
+          "failedAt": "2026-12-07T11:02:54.750Z"
+        },
+        "Werset Dnia - Chrześcijański Serwis Biblijny": {
+          "status": "error",
+          "channelId": "UCyOvW5DuDLVq5XWFyijgtbw",
+          "error": "Brak formularza tworzenia posta na karcie /posts (kanał może wymagać włączenia zakładki Posty lub nie przełączył konta).",
+          "failedAt": "2026-12-07T11:03:14.167Z"
+        },
+        "Biblia Audio Christian Culture": {
+          "status": "error",
+          "channelId": "UCCqHRCEuSDhlRcvcQ6qM1Kw",
+          "error": "Brak formularza tworzenia posta na karcie /posts (kanał może wymagać włączenia zakładki Posty lub nie przełączył konta).",
+          "failedAt": "2026-12-07T11:03:33.840Z"
+        }
+      }
     }
   },
   "promoIndex": 3,

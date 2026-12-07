@@ -1,9 +1,9 @@
 {
-  "lastRadarRun": "2026-11-30T18:21:57.856Z",
-  "lastHourlyRun": "2026-11-30T18:21:57.856Z",
-  "lastDailyRun": "2026-11-30T18:21:57.856Z",
-  "lastWeeklyRun": "2026-11-25T21:33:21.583Z",
-  "lastQaRun": "2026-11-30T18:21:57.856Z",
+  "lastRadarRun": "2026-12-07T07:40:14.364Z",
+  "lastHourlyRun": "2026-12-07T07:40:14.364Z",
+  "lastDailyRun": "2026-12-07T07:40:14.364Z",
+  "lastWeeklyRun": "2026-12-07T07:40:14.364Z",
+  "lastQaRun": "2026-12-07T07:40:14.364Z",
   "lastPublishRun": null,
   "history": [
     {
@@ -157,6 +157,18 @@
         "topics_desk_hourly:OK",
         "cc_inside_hourly:OK",
         "daily_edition:OK",
+        "editorial_qa:PASS"
+      ]
+    },
+    {
+      "timestamp": "2026-12-07T07:40:14.364Z",
+      "cyclesCount": 6,
+      "cycles": [
+        "trend_radar_15m:OK",
+        "topics_desk_hourly:OK",
+        "cc_inside_hourly:OK",
+        "daily_edition:OK",
+        "weekly_review:OK",
         "editorial_qa:PASS"
       ]
     }
