@@ -3,7 +3,7 @@
   "series": "What's Up Prof? — Walter Veith & Martin Smith (Clash of Minds)",
   "scheduleOffsetHours": 48,
   "dailyCron": "CRON_TZ=Europe/Warsaw 0 15 * * *",
-  "lastRunAt": "2026-12-05T17:02:34.824Z",
+  "lastRunAt": "2026-12-06T14:32:41.652Z",
   "episodes": {
     "1": {
       "seq": 1,
@@ -1171,6 +1171,79 @@
         }
       },
       "scheduledYmd": "2026-12-07",
+      "scheduledTime": "15:00"
+    },
+    "17": {
+      "seq": 17,
+      "epCode": "017",
+      "completed": true,
+      "channels": {
+        "Personality Plus": {
+          "status": "ok",
+          "channelId": "UCSwb927uMg2PxIl_Aakht0Q",
+          "videoUrl": "https://youtu.be/ySAhiuZK_50",
+          "title": "017. The Doctrine Of The Serpent (Part 1) | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-06T14:11:07.176Z"
+        },
+        "Biblia Audio Christian Culture": {
+          "status": "ok",
+          "channelId": "UCCqHRCEuSDhlRcvcQ6qM1Kw",
+          "videoUrl": "https://youtu.be/o3kQuFEgidI",
+          "title": "017. Doktryna Węża — Część 1 | Prof. Walter Veith (What's Up Prof?)",
+          "skipped": false,
+          "publishedAt": "2026-12-06T14:13:40.089Z"
+        },
+        "Werset Dnia - Chrześcijański Serwis Biblijny": {
+          "status": "ok",
+          "channelId": "UCyOvW5DuDLVq5XWFyijgtbw",
+          "videoUrl": "https://youtu.be/OdRIZWq6WtE",
+          "title": "017. Doktryna Węża — Część 1 | Prof. Walter Veith (What's Up Prof?)",
+          "skipped": false,
+          "publishedAt": "2026-12-06T14:17:25.606Z"
+        },
+        "Polskie Radio CHRISTIAN CULTURE": {
+          "status": "ok",
+          "channelId": "UCNnCdsJ-K6FXulZzXZHWkjQ",
+          "videoUrl": "https://youtu.be/u2aoO2zLUeE",
+          "title": "017. Doktryna Węża — Część 1 | Prof. Walter Veith (What's Up Prof?)",
+          "skipped": false,
+          "publishedAt": "2026-12-06T14:21:23.182Z"
+        },
+        "Christian Culture TV": {
+          "status": "ok",
+          "channelId": "UCG5Y4dwJi5436Gu6QH3nNUQ",
+          "videoUrl": "https://youtu.be/mtLjBVzRvPs",
+          "title": "017. Doktryna Węża — Część 1 | Prof. Walter Veith (What's Up Prof?)",
+          "skipped": false,
+          "publishedAt": "2026-12-06T14:24:42.476Z"
+        },
+        "Osobowość +": {
+          "status": "ok",
+          "channelId": "UCHmPxDM2zzlUAf5ZvlotPLw",
+          "videoUrl": "https://youtu.be/1vCXE-Ww6GI",
+          "title": "017. Doktryna Węża — Część 1 | Prof. Walter Veith (What's Up Prof?)",
+          "skipped": false,
+          "publishedAt": "2026-12-06T14:27:24.905Z"
+        },
+        "CC Women": {
+          "status": "ok",
+          "channelId": "UC-LPFt-vmJCeap746DOWMgw",
+          "videoUrl": "https://youtu.be/CtOB1i_n_gI",
+          "title": "017. Doktryna Węża — Część 1 | Prof. Walter Veith (What's Up Prof?)",
+          "skipped": false,
+          "publishedAt": "2026-12-06T14:30:01.382Z"
+        },
+        "CC Men": {
+          "status": "ok",
+          "channelId": "UCUpuq9JS7jitIcm9iBn0jnA",
+          "videoUrl": "https://youtu.be/wzPxkpnCZCM",
+          "title": "017. Doktryna Węża — Część 1 | Prof. Walter Veith (What's Up Prof?)",
+          "skipped": false,
+          "publishedAt": "2026-12-06T14:32:41.652Z"
+        }
+      },
+      "scheduledYmd": "2026-12-08",
       "scheduledTime": "15:00"
     }
   }

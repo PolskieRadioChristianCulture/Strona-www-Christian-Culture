@@ -1,7 +1,31 @@
 {
-  "lastPromotedIndex": 14,
-  "lastPromotedDate": "2026-12-05",
+  "lastPromotedIndex": 15,
+  "lastPromotedDate": "2026-12-06",
   "history": [
+    {
+      "date": "2026-12-06",
+      "channelName": "CC Instrumental",
+      "handle": "@ChristianCultureInstrumental",
+      "url": "https://www.youtube.com/@ChristianCultureInstrumental/live",
+      "results": {
+        "lumina": {
+          "status": "published",
+          "docId": "VBHzfiMfKuRSHPtPrLKj"
+        },
+        "x": {
+          "status": "error",
+          "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-testid=\"tweetTextarea_0\"], div[role=\"textbox\"][contenteditable=\"true\"]') to be visible\u001b[22m\n"
+        },
+        "fb": {
+          "status": "skipped_disabled",
+          "reason": "fb_disabled_by_owner_20261124"
+        },
+        "wa": {
+          "status": "queued",
+          "targets": 3
+        }
+      }
+    },
     {
       "date": "2026-12-05",
       "channelName": "Worship LIVE CC",

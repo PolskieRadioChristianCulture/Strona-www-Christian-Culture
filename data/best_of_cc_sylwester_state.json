@@ -192,10 +192,102 @@
       "lastSentIso": "2026-12-05T16:15:02.967Z",
       "waveId": "wave-2-wojownik-tuwim",
       "groupName": "Teologia Biblijna - Pokój Dyskusji"
+    },
+    "120363218723223596@g.us": {
+      "lastSentIso": "2026-12-06T10:15:06.204Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "groupName": "Ambasador Ewangelii"
+    },
+    "120363219184898413@g.us": {
+      "lastSentIso": "2026-12-06T10:15:06.204Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "groupName": "Spotkania z Biblią"
+    },
+    "120363426933029346@g.us": {
+      "lastSentIso": "2026-12-06T16:15:03.178Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "groupName": "Your Imagination Studio"
+    },
+    "120363382583582803@g.us": {
+      "lastSentIso": "2026-12-06T16:15:03.178Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "groupName": "Chwała Panu"
     }
   },
   "waNazirLastSentAt": "2026-11-24T15:11:04.555Z",
   "history": [
+    {
+      "timestamp": "2026-12-06T16:15:03.178Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "ymd": "2026-12-06",
+      "x": {
+        "ok": false,
+        "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('main').locator('[data-testid=\"tweetButton\"], [data-testid=\"tweetButtonInline\"]').or(locator('main').getByRole('button', { name: /^(Post|Opublikuj)$/i })).last()\u001b[22m\n\u001b[2m    - locator resolved to <button disabled type=\"button\" data-slot=\"xds-button\" class=\"group x-button transition-colors h-9 text-body [&_svg:not([class*='size-'])]:size-[18px] bg-btn-primary text-inverted hover:bg-btn-primary-hover aria-expanded:bg-btn-primary-hover active:bg-btn-primary-pressed px-4 max-w-full overflow-clip\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    58 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+      },
+      "tablica": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_96h"
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363426933029346@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796573755697_2sw11",
+            "status": "pending"
+          },
+          "name": "Your Imagination Studio"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363382583582803@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796573755915_u2nkp",
+            "status": "pending"
+          },
+          "name": "Chwała Panu"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-06T10:15:06.204Z",
+      "waveId": "wave-2-wojownik-tuwim",
+      "ymd": "2026-12-06",
+      "x": {
+        "ok": false,
+        "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('main').locator('[data-testid=\"tweetButton\"], [data-testid=\"tweetButtonInline\"]').or(locator('main').getByRole('button', { name: /^(Post|Opublikuj)$/i })).last()\u001b[22m\n\u001b[2m    - locator resolved to <button disabled type=\"button\" data-slot=\"xds-button\" class=\"group x-button transition-colors h-9 text-body [&_svg:not([class*='size-'])]:size-[18px] bg-btn-primary text-inverted hover:bg-btn-primary-hover aria-expanded:bg-btn-primary-hover active:bg-btn-primary-pressed px-4 max-w-full overflow-clip\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    58 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+      },
+      "tablica": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_96h"
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363218723223596@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796552165128_xzcny",
+            "status": "pending"
+          },
+          "name": "Ambasador Ewangelii"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363219184898413@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796552165439_zjpdl",
+            "status": "pending"
+          },
+          "name": "Spotkania z Biblią"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-05T16:15:02.967Z",
       "waveId": "wave-2-wojownik-tuwim",
