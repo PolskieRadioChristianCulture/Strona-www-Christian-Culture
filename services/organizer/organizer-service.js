@@ -87,6 +87,27 @@ function parseHabits(raw) {
   return [false, false, false, false, false, false];
 }
 
+async function ensureSupportPromoTable(db) {
+  if (!db) return;
+  try {
+    await db.prepare(`
+      CREATE TABLE IF NOT EXISTS organizer_support_promo_state (
+        uid TEXT PRIMARY KEY,
+        last_shown_at INTEGER NOT NULL DEFAULT 0,
+        last_dismissed_at INTEGER NOT NULL DEFAULT 0,
+        updated_at TEXT NOT NULL
+      )
+    `).run();
+  } catch {}
+}
+
+function sanitizePromoTimestamp(value, nowMs) {
+  if (value === undefined || value === null || value === '') return null;
+  const n = Number(value);
+  if (!Number.isFinite(n) || n < 0) return null;
+  return Math.min(Math.trunc(n), nowMs + 60_000);
+}
+
 function isOriginAllowed(request) {
   const origin = request.headers.get('Origin');
   if (!origin || origin === 'null') return false;
@@ -582,7 +603,15 @@ export async function handleOrganizerApi(request, env, deps = {}) {
 
   // 3. Bootstrap (działa także anonimowo dla Stycznia 2027)
   if (url.pathname === '/api/organizer/bootstrap' && request.method === 'GET') {
-    let preferences = { edition: null, theme: 'light', motion: 'auto', onboardingDone: false };
+    let preferences = {
+      edition: null,
+      theme: 'light',
+      motion: 'auto',
+      onboardingDone: false,
+      supportPromoLastShownAt: 0,
+      supportPromoLastDismissedAt: 0
+    };
+    let supportPromo = { lastShownAt: 0, lastDismissedAt: 0 };
     let csrfToken = '';
     if (identity.authenticated && identity.user?.uid) {
       csrfToken = await createOrganizerCsrfToken(identity.user.uid, env, nowMs);
@@ -596,6 +625,7 @@ export async function handleOrganizerApi(request, env, deps = {}) {
           `).bind(identity.user.uid).first();
           if (prefRow) {
             preferences = {
+              ...preferences,
               edition: prefRow.edition === 'kobieta' || prefRow.edition === 'mezczyzna' ? prefRow.edition : null,
               theme: prefRow.theme === 'dark' ? 'dark' : 'light',
               motion: prefRow.motion === 'reduced' ? 'reduced' : 'auto',
@@ -605,6 +635,23 @@ export async function handleOrganizerApi(request, env, deps = {}) {
         } catch {
           // Zachowaj bezpieczne wartości domyślne przed uruchomieniem migracji
         }
+        try {
+          await ensureSupportPromoTable(db);
+          const promoRow = await db.prepare(`
+            SELECT last_shown_at, last_dismissed_at
+            FROM organizer_support_promo_state
+            WHERE uid = ?
+            LIMIT 1
+          `).bind(identity.user.uid).first();
+          if (promoRow) {
+            supportPromo = {
+              lastShownAt: Math.max(0, Number(promoRow.last_shown_at) || 0),
+              lastDismissedAt: Math.max(0, Number(promoRow.last_dismissed_at) || 0)
+            };
+            preferences.supportPromoLastShownAt = supportPromo.lastShownAt;
+            preferences.supportPromoLastDismissedAt = supportPromo.lastDismissedAt;
+          }
+        } catch {}
       }
     }
 
@@ -629,6 +676,7 @@ export async function handleOrganizerApi(request, env, deps = {}) {
       },
       csrfToken,
       preferences,
+      supportPromo,
       warsawNow: getWarsawClockInfo(nowMs)
     }, 200);
   }
@@ -849,6 +897,9 @@ export async function handleOrganizerApi(request, env, deps = {}) {
       await db.prepare('DELETE FROM organizer_goals WHERE uid = ?').bind(uid).run();
       await db.prepare('DELETE FROM organizer_user_prefs WHERE uid = ?').bind(uid).run();
       try {
+        await db.prepare('DELETE FROM organizer_support_promo_state WHERE uid = ?').bind(uid).run();
+      } catch {}
+      try {
         await db.prepare(
           'INSERT INTO cc_pro_audit_log (uid, action, tier, source, created_at) VALUES (?, ?, ?, ?, ?)'
         ).bind(uid, 'organizer_data_erased', access.tier, 'self_service', new Date(nowMs).toISOString()).run();
@@ -868,6 +919,8 @@ export async function handleOrganizerApi(request, env, deps = {}) {
     const theme = bodyRes.data.theme === 'dark' ? 'dark' : 'light';
     const motion = bodyRes.data.motion === 'reduced' ? 'reduced' : 'auto';
     const onboardingDone = bodyRes.data.onboardingDone ? 1 : 0;
+    const shownTs = sanitizePromoTimestamp(bodyRes.data.supportPromoLastShownAt, nowMs);
+    const dismissedTs = sanitizePromoTimestamp(bodyRes.data.supportPromoLastDismissedAt, nowMs);
     const nowIso = new Date(nowMs).toISOString();
     try {
       await db.prepare(`
@@ -880,7 +933,46 @@ export async function handleOrganizerApi(request, env, deps = {}) {
           onboarding_done = excluded.onboarding_done,
           updated_at = excluded.updated_at
       `).bind(uid, edition, theme, motion, onboardingDone, nowIso).run();
-      return jsonResp({ saved: true, preferences: { edition, theme, motion, onboardingDone: onboardingDone === 1 } }, 200);
+
+      let supportPromo = { lastShownAt: 0, lastDismissedAt: 0 };
+      try {
+        await ensureSupportPromoTable(db);
+        if (shownTs !== null || dismissedTs !== null) {
+          await db.prepare(`
+            INSERT INTO organizer_support_promo_state (uid, last_shown_at, last_dismissed_at, updated_at)
+            VALUES (?, ?, ?, ?)
+            ON CONFLICT(uid) DO UPDATE SET
+              last_shown_at = MAX(organizer_support_promo_state.last_shown_at, excluded.last_shown_at),
+              last_dismissed_at = MAX(organizer_support_promo_state.last_dismissed_at, excluded.last_dismissed_at),
+              updated_at = excluded.updated_at
+          `).bind(uid, shownTs ?? 0, dismissedTs ?? 0, nowIso).run();
+        }
+        const promoRow = await db.prepare(`
+          SELECT last_shown_at, last_dismissed_at
+          FROM organizer_support_promo_state
+          WHERE uid = ?
+          LIMIT 1
+        `).bind(uid).first();
+        if (promoRow) {
+          supportPromo = {
+            lastShownAt: Math.max(0, Number(promoRow.last_shown_at) || 0),
+            lastDismissedAt: Math.max(0, Number(promoRow.last_dismissed_at) || 0)
+          };
+        }
+      } catch {}
+
+      return jsonResp({
+        saved: true,
+        preferences: {
+          edition,
+          theme,
+          motion,
+          onboardingDone: onboardingDone === 1,
+          supportPromoLastShownAt: supportPromo.lastShownAt,
+          supportPromoLastDismissedAt: supportPromo.lastDismissedAt
+        },
+        supportPromo
+      }, 200);
     } catch {
       return jsonResp({ error: 'Nie udało się zapisać preferencji.' }, 503);
     }

@@ -45,6 +45,7 @@ function createMemoryOrganizerD1() {
   const entries = new Map(); // `${uid}|${date}`
   const goals = new Map();
   const monthly = new Map(); // `${uid}|${month}`
+  const supportPromo = new Map(); // uid -> { uid, last_shown_at, last_dismissed_at, updated_at }
   const auditLogs = [];
 
   return {
@@ -55,6 +56,7 @@ function createMemoryOrganizerD1() {
     entries,
     goals,
     monthly,
+    supportPromo,
     auditLogs,
     prepare(sql) {
       return {
@@ -66,6 +68,9 @@ function createMemoryOrganizerD1() {
               }
               if (sql.includes('FROM organizer_user_prefs')) {
                 return prefs.get(args[0]) || null;
+              }
+              if (sql.includes('FROM organizer_support_promo_state')) {
+                return supportPromo.get(args[0]) || null;
               }
               if (sql.includes('FROM organizer_goals')) {
                 return goals.get(args[0]) || null;
@@ -118,6 +123,17 @@ function createMemoryOrganizerD1() {
                 prefs.set(uid, { uid, edition, theme, motion, onboarding_done, updated_at });
                 return { success: true };
               }
+              if (sql.includes('INSERT INTO organizer_support_promo_state')) {
+                const [uid, last_shown_at, last_dismissed_at, updated_at] = args;
+                const prev = supportPromo.get(uid) || { last_shown_at: 0, last_dismissed_at: 0 };
+                supportPromo.set(uid, {
+                  uid,
+                  last_shown_at: Math.max(prev.last_shown_at || 0, Number(last_shown_at) || 0),
+                  last_dismissed_at: Math.max(prev.last_dismissed_at || 0, Number(last_dismissed_at) || 0),
+                  updated_at
+                });
+                return { success: true };
+              }
               if (sql.includes('INSERT INTO organizer_goals')) {
                 const [uid, faith_god, family_relations, character_health, work_finance, mission_service, thanksgiving, updated_at] = args;
                 goals.set(uid, { uid, faith_god, family_relations, character_health, work_finance, mission_service, thanksgiving, updated_at });
@@ -168,6 +184,10 @@ function createMemoryOrganizerD1() {
               }
               if (sql.includes('DELETE FROM organizer_user_prefs')) {
                 prefs.delete(args[0]);
+                return { success: true };
+              }
+              if (sql.includes('DELETE FROM organizer_support_promo_state')) {
+                supportPromo.delete(args[0]);
                 return { success: true };
               }
               if (sql.includes('INSERT INTO cc_pro_audit_log')) {
@@ -630,4 +650,85 @@ test('Organizer 2027 is registered in CC Analytics, Google Analytics, Ecosystem 
   const searchIdx = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/cc-search-index.json'), 'utf8'));
   assert.ok(catalog.items.some((x) => x.url === 'https://polskieradio.cc/organizer'));
   assert.ok(searchIdx.items.some((x) => x.url === 'https://polskieradio.cc/organizer'));
+});
+
+test('Organizer wspieramTO support promo syncs per UID in D1, resets on erase, and includes CC-ONE integration without cross symbols', async () => {
+  const db = createMemoryOrganizerD1();
+  const env = { AI_OWNER_UID: 'uid_owner_001', CC_PRO_SIGNING_SECRET: 'test-promo-secret-2027' };
+  const verifyToken = async (tok) => {
+    if (tok === 'tok_u1') return { sub: 'uid_promo_1', email: 'u1@example.com', email_verified: true, aud: 'lumina-cc', iss: 'https://securetoken.google.com/lumina-cc', name: 'Ewa' };
+    if (tok === 'tok_u2') return { sub: 'uid_promo_2', email: 'u2@example.com', email_verified: true, aud: 'lumina-cc', iss: 'https://securetoken.google.com/lumina-cc', name: 'Adam' };
+    return null;
+  };
+  const nowMs = Date.parse('2026-12-07T15:00:00Z');
+  const call = (req) => handleOrganizerApi(req, env, { db, verifyToken, fetchAsset: async () => new Response('ok', { status: 200 }), nowMs });
+
+  const boot1 = await (await call(new Request('https://polskieradio.cc/api/organizer/bootstrap', {
+    headers: { Authorization: 'Bearer tok_u1' }
+  }))).json();
+  assert.deepEqual(boot1.supportPromo, { lastShownAt: 0, lastDismissedAt: 0 });
+
+  const shownTs = nowMs - 60_000;
+  const dismissedTs = nowMs - 30_000;
+  const putRes = await call(new Request('https://polskieradio.cc/api/organizer/preferences', {
+    method: 'PUT',
+    headers: {
+      Authorization: 'Bearer tok_u1',
+      Origin: 'https://polskieradio.cc',
+      'X-CC-CSRF': boot1.csrfToken,
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify({
+      edition: 'kobieta',
+      theme: 'light',
+      motion: 'auto',
+      onboardingDone: true,
+      supportPromoLastShownAt: shownTs,
+      supportPromoLastDismissedAt: dismissedTs
+    })
+  }));
+  assert.equal(putRes.status, 200);
+  const putJson = await putRes.json();
+  assert.equal(putJson.supportPromo.lastShownAt, shownTs);
+  assert.equal(putJson.supportPromo.lastDismissedAt, dismissedTs);
+
+  // Isolated per UID
+  const boot1After = await (await call(new Request('https://polskieradio.cc/api/organizer/bootstrap', {
+    headers: { Authorization: 'Bearer tok_u1' }
+  }))).json();
+  const boot2After = await (await call(new Request('https://polskieradio.cc/api/organizer/bootstrap', {
+    headers: { Authorization: 'Bearer tok_u2' }
+  }))).json();
+  assert.deepEqual(boot1After.supportPromo, { lastShownAt: shownTs, lastDismissedAt: dismissedTs });
+  assert.deepEqual(boot2After.supportPromo, { lastShownAt: 0, lastDismissedAt: 0 });
+
+  // Erasing user data also wipes promo timestamps
+  const delRes = await call(new Request('https://polskieradio.cc/api/organizer/data', {
+    method: 'DELETE',
+    headers: {
+      Authorization: 'Bearer tok_u1',
+      Origin: 'https://polskieradio.cc',
+      'X-CC-CSRF': boot1.csrfToken,
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify({ confirm: 'DELETE_MY_ORGANIZER_DATA' })
+  }));
+  assert.equal(delRes.status, 200);
+  const boot1Erased = await (await call(new Request('https://polskieradio.cc/api/organizer/bootstrap', {
+    headers: { Authorization: 'Bearer tok_u1' }
+  }))).json();
+  assert.deepEqual(boot1Erased.supportPromo, { lastShownAt: 0, lastDismissedAt: 0 });
+
+  // HTML contract: CC-ONE scripts, required Polish copy, links, zero cross symbols
+  const html = fs.readFileSync(path.join(ROOT, 'organizer/index.html'), 'utf8');
+  assert.match(html, /\/js\/cc-pro-manager\.js\?v=20261128_ccone5/);
+  assert.match(html, /\/components\/cc-wspieramto-modal\.js\?v=20261127_wt4/);
+  const promoSection = /<section id="organizerPromoBannerSlot"[\s\S]*?<\/section>/.exec(html)?.[0] || '';
+  assert.ok(promoSection.length > 400);
+  assert.match(promoSection, /RAZEM TWORZYMY DOBRE DZIEŁO/);
+  assert.match(promoSection, /Wzrastaj z Bogiem przez cały rok!/);
+  assert.match(promoSection, /Pomóż nam pomagać innym\./);
+  assert.match(promoSection, /https:\/\/patronite\.pl\/z\/fundacja-christian-culture/);
+  assert.match(promoSection, /https:\/\/zrzutka\.pl\/ChristianCulture/);
+  assert.doesNotMatch(promoSection, /[✝†✟✠✚➕]/u);
 });

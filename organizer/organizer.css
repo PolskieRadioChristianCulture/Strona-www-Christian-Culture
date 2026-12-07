@@ -2591,8 +2591,550 @@ html.reduce-motion .book-track {
   margin: 10mm;
 }
 
+/* ============================================================
+   CC-ONE ORGANIZER — MODUŁ PROMOCYJNY wspieramTO (MODAL / SHEET)
+   Domyślna biel + tryb ciemny + akcenty #F97316 + kobieca / męska
+   ============================================================ */
+.promo-banner-slot[hidden] {
+  display: none !important;
+}
+
+.promo-banner-slot {
+  position: fixed;
+  inset: 0;
+  z-index: 2147482900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.support-promo-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(12, 8, 18, 0.62);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  animation: supportFadeIn 0.28s ease;
+}
+
+.support-promo-dialog {
+  position: relative;
+  z-index: 1;
+  width: min(560px, 100%);
+  max-height: min(90dvh, 720px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  border-radius: 26px;
+  background: #ffffff;
+  color: #18141f;
+  border: 1.5px solid rgba(249, 115, 22, 0.26);
+  box-shadow: 0 28px 72px rgba(15, 10, 24, 0.34), 0 0 0 1px rgba(255, 255, 255, 0.65) inset;
+  animation: supportModalIn 0.34s cubic-bezier(0.16, 1, 0.3, 1);
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.support-promo-dialog::-webkit-scrollbar {
+  display: none;
+}
+
+html.edition-kobieta .support-promo-dialog {
+  border-color: rgba(219, 39, 119, 0.24);
+}
+
+html.edition-mezczyzna .support-promo-dialog {
+  border-color: rgba(249, 115, 22, 0.3);
+}
+
+html.dark .support-promo-dialog {
+  background: #17121b;
+  color: #f8fafc;
+  border-color: rgba(249, 115, 22, 0.38);
+  box-shadow: 0 28px 72px rgba(0, 0, 0, 0.72), 0 0 36px rgba(249, 115, 22, 0.14);
+}
+
+html.dark.edition-kobieta .support-promo-dialog {
+  background: #1d0c17;
+  border-color: rgba(244, 114, 182, 0.34);
+}
+
+html.dark.edition-mezczyzna .support-promo-dialog {
+  background: #1c1008;
+  border-color: rgba(249, 115, 22, 0.42);
+}
+
+.support-promo-ambient {
+  position: absolute;
+  inset: -40%;
+  background:
+    radial-gradient(circle at 22% 18%, rgba(249, 115, 22, 0.13) 0%, transparent 45%),
+    radial-gradient(circle at 82% 76%, rgba(196, 163, 90, 0.12) 0%, transparent 48%);
+  pointer-events: none;
+  animation: supportAmbientFloat 14s ease-in-out infinite alternate;
+  z-index: 0;
+}
+
+html.edition-kobieta .support-promo-ambient {
+  background:
+    radial-gradient(circle at 22% 18%, rgba(249, 115, 22, 0.12) 0%, transparent 44%),
+    radial-gradient(circle at 82% 76%, rgba(219, 39, 119, 0.12) 0%, transparent 48%);
+}
+
+html.dark .support-promo-ambient {
+  background:
+    radial-gradient(circle at 22% 18%, rgba(249, 115, 22, 0.2) 0%, transparent 45%),
+    radial-gradient(circle at 82% 76%, rgba(196, 163, 90, 0.16) 0%, transparent 48%);
+}
+
+.support-promo-handle {
+  display: none;
+}
+
+button.support-promo-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 4;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(16, 10, 22, 0.56);
+  color: #ffffff;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+button.support-promo-close:hover {
+  background: rgba(249, 115, 22, 0.9);
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.support-promo-hero {
+  position: relative;
+  height: 172px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  padding: 16px 22px;
+  background: #1a101d;
+}
+
+.support-promo-hero-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 78% 30%;
+}
+
+html.edition-mezczyzna .support-promo-hero-img {
+  object-position: 92% 32%;
+}
+
+.support-promo-hero-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(16, 10, 22, 0.16) 0%, rgba(16, 10, 22, 0.42) 56%, rgba(16, 10, 22, 0.84) 100%);
+}
+
+.support-promo-brand {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #ffffff;
+}
+
+.support-promo-logo {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  object-fit: cover;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.support-promo-wave {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #f97316;
+}
+
+.support-promo-brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.support-promo-brand-text strong {
+  font-size: 0.84rem;
+  letter-spacing: 0.75px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.support-promo-brand-text small {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.84);
+}
+
+.support-promo-body {
+  position: relative;
+  z-index: 2;
+  padding: 20px 24px 24px;
+}
+
+.support-promo-kicker {
+  margin: 0 0 6px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+  color: #ea580c;
+}
+
+html.dark .support-promo-kicker {
+  color: #fb923c;
+}
+
+.support-promo-title {
+  margin: 0 0 12px;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(1.65rem, 3.6vw, 2.05rem);
+  font-weight: 700;
+  line-height: 1.14;
+  color: #18141f;
+}
+
+.support-promo-title:focus {
+  outline: none;
+}
+
+.support-promo-title-sm {
+  font-size: clamp(1.45rem, 3vw, 1.75rem);
+}
+
+html.dark .support-promo-title {
+  color: #ffffff;
+}
+
+.support-promo-copy {
+  display: grid;
+  gap: 8px;
+  font-size: 0.96rem;
+  line-height: 1.5;
+  color: #3f384d;
+}
+
+.support-promo-copy p {
+  margin: 0;
+}
+
+.support-promo-lead-bold {
+  color: #18141f;
+  font-size: 1rem;
+  margin-top: 2px;
+}
+
+html.dark .support-promo-copy {
+  color: #cbd5e1;
+}
+
+html.dark .support-promo-lead-bold {
+  color: #ffffff;
+}
+
+.support-promo-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+button.support-promo-cta {
+  position: relative;
+  overflow: hidden;
+  flex: 1 1 200px;
+  min-height: 50px;
+  padding: 12px 24px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: linear-gradient(135deg, #fb923c 0%, #f97316 55%, #ea580c 100%);
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 1rem;
+  letter-spacing: 0.2px;
+  box-shadow: 0 10px 26px rgba(249, 115, 22, 0.36), 0 0 22px rgba(249, 115, 22, 0.24);
+}
+
+button.support-promo-cta::after {
+  content: "";
+  position: absolute;
+  top: -20%;
+  left: -65%;
+  width: 45%;
+  height: 140%;
+  background: linear-gradient(100deg, transparent 0%, rgba(255, 255, 255, 0.34) 50%, transparent 100%);
+  transform: skewX(-20deg);
+  animation: supportBtnSheen 5.2s ease-in-out infinite;
+  pointer-events: none;
+}
+
+button.support-promo-cta:hover {
+  background: linear-gradient(135deg, #fdba74 0%, #f97316 50%, #c2410c 100%);
+  border-color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 12px 30px rgba(249, 115, 22, 0.48), 0 0 28px rgba(249, 115, 22, 0.3);
+}
+
+button.support-promo-dismiss {
+  flex: 0 1 auto;
+  min-height: 50px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid #d9d1e0;
+  background: #f8f6fa;
+  color: #3f384d;
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+button.support-promo-dismiss:hover {
+  border-color: #f97316;
+  background: #fff7ed;
+  color: #9a3412;
+}
+
+html.dark button.support-promo-dismiss {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.18);
+  color: #e2e8f0;
+}
+
+html.dark button.support-promo-dismiss:hover {
+  background: rgba(249, 115, 22, 0.18);
+  border-color: #fb923c;
+  color: #ffffff;
+}
+
+.support-choices-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.support-choice-card {
+  width: 100%;
+  min-height: 68px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  border: 1.5px solid #e7dfee;
+  background: #faf8fc;
+  color: #18141f;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: left;
+  gap: 12px;
+  text-decoration: none;
+  transition: border-color 0.18s ease, background-color 0.18s ease, transform 0.16s ease, box-shadow 0.18s ease;
+}
+
+.support-choice-card:hover {
+  border-color: #f97316;
+  background: #fff7ed;
+  color: #18141f;
+  box-shadow: 0 8px 20px rgba(249, 115, 22, 0.14);
+  transform: translateY(-1px);
+}
+
+html.dark .support-choice-card {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.14);
+  color: #f8fafc;
+}
+
+html.dark .support-choice-card:hover {
+  background: rgba(249, 115, 22, 0.16);
+  border-color: #fb923c;
+  color: #ffffff;
+}
+
+.support-choice-ico {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(249, 115, 22, 0.12);
+  color: #ea580c;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+html.dark .support-choice-ico {
+  background: rgba(249, 115, 22, 0.22);
+  color: #fb923c;
+}
+
+.support-choice-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  line-height: 1.28;
+}
+
+.support-choice-text strong {
+  font-size: 0.98rem;
+  font-weight: 800;
+}
+
+.support-choice-text small {
+  font-size: 0.82rem;
+  color: #554c66;
+}
+
+html.dark .support-choice-text small {
+  color: #cbd5e1;
+}
+
+.support-choice-arrow {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #ea580c;
+  flex-shrink: 0;
+}
+
+html.dark .support-choice-arrow {
+  color: #fb923c;
+}
+
+.support-choices-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(120, 100, 140, 0.18);
+}
+
+button.support-promo-back,
+button.support-promo-more-link {
+  min-height: 44px;
+  padding: 6px 12px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #554c66;
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+button.support-promo-more-link {
+  color: #ea580c;
+}
+
+button.support-promo-back:hover,
+button.support-promo-more-link:hover {
+  background: rgba(249, 115, 22, 0.1);
+  border-color: rgba(249, 115, 22, 0.35);
+  color: #ea580c;
+}
+
+html.dark button.support-promo-back {
+  color: #cbd5e1;
+}
+
+html.dark button.support-promo-more-link {
+  color: #fb923c;
+}
+
+@keyframes supportFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes supportModalIn {
+  from { opacity: 0; transform: translateY(14px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes supportSheetIn {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes supportAmbientFloat {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(4%, 3%) scale(1.06); }
+}
+
+@keyframes supportBtnSheen {
+  0%, 62% { left: -65%; }
+  88%, 100% { left: 130%; }
+}
+
+@media (max-width: 859px) {
+  .promo-banner-slot {
+    align-items: flex-end;
+    padding: 0;
+  }
+  .support-promo-dialog {
+    width: 100%;
+    max-width: 100%;
+    max-height: calc(100dvh - 18px);
+    border-radius: 26px 26px 0 0;
+    border-bottom: 0;
+    padding-bottom: max(18px, env(safe-area-inset-bottom));
+    animation: supportSheetIn 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .support-promo-handle {
+    display: block;
+    position: absolute;
+    top: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 44px;
+    height: 4px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.56);
+    z-index: 4;
+  }
+  .support-promo-hero {
+    height: 124px;
+    padding: 14px 16px;
+  }
+  .support-promo-body {
+    padding: 14px 16px 16px;
+  }
+  .support-promo-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  button.support-promo-cta,
+  button.support-promo-dismiss {
+    width: 100%;
+    flex: none;
+  }
+}
+
 @media print {
-  .no-print, header, footer, .right-edge-drawer, .drawer-backdrop, dialog, .book-spine, .bottom-dock-cluster, .bottom-dock-nav {
+  .no-print, header, footer, .right-edge-drawer, .drawer-backdrop, dialog, .book-spine, .bottom-dock-cluster, .bottom-dock-nav, .promo-banner-slot {
     display: none !important;
   }
   body { background: #fff !important; color: #000 !important; font-size: 9.5pt; padding-bottom: 0; }

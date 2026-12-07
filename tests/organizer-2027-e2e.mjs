@@ -1042,6 +1042,264 @@ async function run() {
       results.push({ check: 'local_import_banner_persistence', status: 'PASS' });
     }
 
+    // 2c. CC-ONE Organizer Support Promo Module (wspieramTO): non-interruption, 24h cap, modal/sheet, dual editions & themes, Lumina sync, 6 analytics events
+    {
+      // (a) Immediate check + quiet guards (prayer / biblePlan / radio) + desktop modal + ESC dismiss + reload 24h cap
+      const promoCtx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+      await promoCtx.addInitScript(() => {
+        window.__CC_ORGANIZER_TEST_PROMO_DELAY_MS = 260;
+        HTMLMediaElement.prototype.play = () => Promise.resolve();
+        HTMLMediaElement.prototype.pause = () => {};
+        localStorage.setItem('cc-organizer-2027:prefs', JSON.stringify({
+          edition: 'kobieta',
+          theme: 'light',
+          motion: 'auto',
+          onboardingDone: true
+        }));
+      });
+      const promoPage = await promoCtx.newPage();
+      await promoPage.route('https://**/*', (route) => {
+        const u = route.request().url();
+        if (u.includes('fonts.googleapis.com') || u.includes('fonts.gstatic.com') || u.includes('googletagmanager.com')) {
+          return route.abort();
+        }
+        return route.continue();
+      });
+      await promoPage.goto(`${baseUrl}/organizer`, { waitUntil: 'domcontentloaded' });
+      // Must NOT show immediately on entry (0s)
+      await promoPage.waitForTimeout(80);
+      assert.equal(await promoPage.isVisible('#organizerPromoBannerSlot'), false, 'Promo banner must never show immediately on entry');
+
+      // Must NOT interrupt prayer, Bible reading, or active radio playback
+      await openDrawerPanel(promoPage, 'pages');
+      await promoPage.click('#drawerAllTilesGrid button:has-text("Modlitwa i wdzięczność")');
+      await promoPage.waitForTimeout(420);
+      assert.equal(await promoPage.isVisible('#organizerPromoBannerSlot'), false, 'Promo must not interrupt prayer');
+
+      await promoPage.click('#bottomDockNav [data-open-tile="biblePlan"]');
+      await promoPage.waitForTimeout(420);
+      assert.equal(await promoPage.isVisible('#organizerPromoBannerSlot'), false, 'Promo must not interrupt Bible reading');
+
+      await promoPage.click('#bottomDockNav [data-open-tile="rules"]');
+      await promoPage.click('#headerRadioToggleBtn');
+      await promoPage.waitForTimeout(420);
+      assert.equal(await promoPage.isVisible('#organizerPromoBannerSlot'), false, 'Promo must not interrupt live radio playback');
+
+      // Stop radio on calm Start tile -> appears after delay
+      await promoPage.click('#headerRadioToggleBtn');
+      await promoPage.waitForSelector('#organizerPromoBannerSlot:not([hidden])', { timeout: 4000 });
+      const desktopPromoCheck = await promoPage.evaluate(() => {
+        const slot = document.getElementById('organizerPromoBannerSlot');
+        const dlg = slot.querySelector('.support-promo-dialog');
+        const cta = document.getElementById('supportPromoCtaBtn');
+        const txt = slot.textContent || '';
+        return {
+          role: dlg.getAttribute('role'),
+          ariaModal: dlg.getAttribute('aria-modal'),
+          hasCopy: txt.includes('RAZEM TWORZYMY DOBRE DZIEŁO') && txt.includes('Wzrastaj z Bogiem przez cały rok!') && txt.includes('Pomóż nam pomagać innym.'),
+          ctaOrange: getComputedStyle(cta).backgroundImage.includes('249, 115, 22') || getComputedStyle(cta).backgroundColor.includes('249, 115, 22'),
+          noCrossSymbol: !/[✝†✟✠✚➕]/u.test(slot.innerHTML),
+          dialogWidth: Math.round(dlg.getBoundingClientRect().width)
+        };
+      });
+      assert.equal(desktopPromoCheck.role, 'dialog');
+      assert.equal(desktopPromoCheck.ariaModal, 'true');
+      assert.equal(desktopPromoCheck.hasCopy, true);
+      assert.equal(desktopPromoCheck.ctaOrange, true);
+      assert.equal(desktopPromoCheck.noCrossSymbol, true);
+      assert.ok(desktopPromoCheck.dialogWidth <= 580, 'Desktop promo should render as centered modal');
+
+      // Keyboard focus trap (Tab wraps within modal) & Escape dismiss + 24h persistence across reload
+      await promoPage.waitForTimeout(380);
+      await promoPage.keyboard.press('Tab');
+      const focusInsideAfterTab = await promoPage.evaluate(() => document.querySelector('#organizerPromoBannerSlot .support-promo-dialog').contains(document.activeElement));
+      assert.equal(focusInsideAfterTab, true, 'Tab focus must remain inside promo dialog');
+      const desktopTopVisible = await promoPage.evaluate(() => {
+        const dlg = document.querySelector('#organizerPromoBannerSlot .support-promo-dialog');
+        const closeBtn = document.getElementById('supportPromoCloseBtn');
+        return dlg.scrollTop === 0 && closeBtn.getBoundingClientRect().top >= 0;
+      });
+      assert.equal(desktopTopVisible, true, 'Desktop promo close button must stay visible without downward scroll');
+      await promoPage.screenshot({ path: `${shotDir}/desktop_promo_kobieta_light.png`, fullPage: false });
+      await promoPage.keyboard.press('Escape');
+      await promoPage.waitForTimeout(150);
+      assert.equal(await promoPage.isVisible('#organizerPromoBannerSlot'), false, 'Escape must close promo immediately');
+      const desktopEvNames = await promoPage.evaluate(() =>
+        (window.dataLayer || []).filter((item) => item && item[0] === 'event').map((item) => item[1])
+      );
+      assert.ok(desktopEvNames.includes('organizer_support_banner_view'), `Expected view event in ${JSON.stringify(desktopEvNames)}`);
+      assert.ok(desktopEvNames.includes('organizer_support_banner_dismiss'), `Expected dismiss event in ${JSON.stringify(desktopEvNames)}`);
+
+      // Reload must NOT re-show banner within 24h
+      await promoPage.reload({ waitUntil: 'domcontentloaded' });
+      await promoPage.waitForTimeout(550);
+      assert.equal(await promoPage.isVisible('#organizerPromoBannerSlot'), false, 'Reload within 24h must keep promo hidden');
+
+      // (b) Mobile bottom sheet (390x844), CTA click -> 3 choices, links + analytics + dark masculine theme
+      await promoCtx.close();
+      const mobPromoCtx = await browser.newContext({ viewport: { width: 390, height: 844 } });
+      await mobPromoCtx.addInitScript(() => {
+        window.__CC_ORGANIZER_TEST_PROMO_DELAY_MS = 220;
+        localStorage.setItem('cc-organizer-2027:prefs', JSON.stringify({
+          edition: 'kobieta',
+          theme: 'light',
+          motion: 'auto',
+          onboardingDone: true
+        }));
+      });
+      const mobPromoPage = await mobPromoCtx.newPage();
+      await mobPromoPage.route('https://**/*', (route) => {
+        const u = route.request().url();
+        if (u.includes('fonts.googleapis.com') || u.includes('fonts.gstatic.com') || u.includes('googletagmanager.com')) {
+          return route.abort();
+        }
+        return route.continue();
+      });
+      await mobPromoPage.goto(`${baseUrl}/organizer`, { waitUntil: 'domcontentloaded' });
+      await mobPromoPage.waitForSelector('#organizerPromoBannerSlot:not([hidden])', { timeout: 4000 });
+      await mobPromoPage.waitForTimeout(380);
+      const sheetRect = await mobPromoPage.evaluate(() => {
+        const dlg = document.querySelector('#organizerPromoBannerSlot .support-promo-dialog');
+        const hero = document.querySelector('#organizerPromoBannerSlot .support-promo-hero');
+        const closeBtn = document.getElementById('supportPromoCloseBtn');
+        const r = dlg.getBoundingClientRect();
+        const hr = hero.getBoundingClientRect();
+        const cr = closeBtn.getBoundingClientRect();
+        return {
+          bottom: Math.round(r.bottom),
+          vh: window.innerHeight,
+          width: Math.round(r.width),
+          heroTop: Math.round(hr.top),
+          closeTop: Math.round(cr.top),
+          scrollTop: Math.round(dlg.scrollTop)
+        };
+      });
+      assert.ok(sheetRect.bottom >= sheetRect.vh - 4 && sheetRect.width >= 386, `Mobile promo must be bottom sheet, got ${JSON.stringify(sheetRect)}`);
+      assert.ok(sheetRect.heroTop >= 0 && sheetRect.closeTop >= 0 && sheetRect.scrollTop === 0, `Mobile promo header/close must remain visible at top, got ${JSON.stringify(sheetRect)}`);
+      await mobPromoPage.screenshot({ path: `${shotDir}/mobile_360_promo_invite_light.png`, fullPage: false });
+
+      // Click wspieramTO CTA -> choices view -> switch theme/edition to Mezczyzna Dark for screenshot & check all links + events
+      await mobPromoPage.click('#supportPromoCtaBtn');
+      await mobPromoPage.waitForSelector('#supportPromoStepChoices:not([hidden])', { timeout: 2000 });
+      await mobPromoPage.evaluate(() => {
+        document.documentElement.classList.remove('edition-kobieta');
+        document.documentElement.classList.add('edition-mezczyzna', 'dark');
+        const img = document.getElementById('supportPromoHeroImg');
+        if (img) img.setAttribute('src', '/organizer/assets/hero-mezczyzna-start.webp');
+      });
+      await mobPromoPage.waitForTimeout(380);
+      const choicesScrollState = await mobPromoPage.evaluate(() => {
+        const dlg = document.querySelector('#organizerPromoBannerSlot .support-promo-dialog');
+        const hero = document.querySelector('#organizerPromoBannerSlot .support-promo-hero');
+        const closeBtn = document.getElementById('supportPromoCloseBtn');
+        return {
+          scrollTop: Math.round(dlg.scrollTop),
+          heroTop: Math.round(hero.getBoundingClientRect().top),
+          closeTop: Math.round(closeBtn.getBoundingClientRect().top)
+        };
+      });
+      assert.ok(choicesScrollState.scrollTop === 0 && choicesScrollState.heroTop >= 0 && choicesScrollState.closeTop >= 0, `Choices view must keep hero & close visible, got ${JSON.stringify(choicesScrollState)}`);
+      await mobPromoPage.screenshot({ path: `${shotDir}/mobile_360_promo_choices_dark.png`, fullPage: false });
+
+      assert.equal(await mobPromoPage.getAttribute('#supportChoicePatronite', 'href'), 'https://patronite.pl/z/fundacja-christian-culture');
+      assert.equal(await mobPromoPage.getAttribute('#supportChoiceZrzutka', 'href'), 'https://zrzutka.pl/ChristianCulture');
+
+      // Prevent external tab opening / OAuth redirect during click telemetry test
+      await mobPromoPage.evaluate(() => {
+        window.ccLoginWithGoogle = async (redirectPath) => {
+          window.__mockGoogleRedirect = redirectPath;
+        };
+        document.getElementById('supportChoicePatronite').addEventListener('click', (e) => e.preventDefault());
+        document.getElementById('supportChoiceZrzutka').addEventListener('click', (e) => e.preventDefault());
+      });
+      await mobPromoPage.click('#supportChoicePatronite');
+      await mobPromoPage.click('#supportChoiceZrzutka');
+      await mobPromoPage.click('#supportChoiceAlreadyBtn');
+      await mobPromoPage.waitForTimeout(100);
+
+      const trackedSummary = await mobPromoPage.evaluate(() => {
+        const promoEvs = (window.dataLayer || [])
+          .filter((item) => item && item[0] === 'event' && String(item[1] || '').startsWith('organizer_'))
+          .map((item) => ({ name: item[1], params: item[2] }));
+        return {
+          events: promoEvs.map((e) => e.name),
+          json: JSON.stringify(promoEvs),
+          redirect: window.__mockGoogleRedirect
+        };
+      });
+      for (const expectedEv of [
+        'organizer_support_banner_view',
+        'organizer_support_cta_click',
+        'organizer_patronite_click',
+        'organizer_zrzutka_click',
+        'organizer_support_activation'
+      ]) {
+        assert.ok(trackedSummary.events.includes(expectedEv), `Missing analytics event ${expectedEv}`);
+      }
+      assert.doesNotMatch(trackedSummary.json, /prayer|reflection|amount|kwota|email/i, 'Analytics must never carry private/financial fields');
+      assert.equal(trackedSummary.redirect, '/wspieramto/panel#zarzadzanie-mecenatem');
+      await mobPromoCtx.close();
+
+      // (c) Patron with active full-year access never sees banner; free Lumina user syncs timestamps via server preferences
+      for (const mode of ['patron', 'free_synced', 'free_triggers_put']) {
+        const srvCtx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
+        let putCalledWithPromo = false;
+        await srvCtx.addInitScript(() => {
+          window.__CC_ORGANIZER_TEST_TOKEN = 'test-token';
+          window.__CC_ORGANIZER_TEST_PROMO_DELAY_MS = 220;
+        });
+        const srvPage = await srvCtx.newPage();
+        await srvPage.route('https://**/*', (route) => {
+          const u = route.request().url();
+          if (u.includes('fonts.googleapis.com') || u.includes('fonts.gstatic.com') || u.includes('googletagmanager.com')) {
+            return route.abort();
+          }
+          return route.continue();
+        });
+        await srvPage.route('**/api/organizer/**', async (route) => {
+          const u = new URL(route.request().url());
+          const json = (obj, status = 200) => route.fulfill({ status, contentType: 'application/json; charset=utf-8', body: JSON.stringify(obj) });
+          if (u.pathname === '/api/organizer/bootstrap') {
+            return json({
+              authenticated: true,
+              user: { uid: `u_${mode}`, name: 'Cezary Rogowski', email: 'czarek@example.com' },
+              access: { hasYearAccess: mode === 'patron', tier: mode === 'patron' ? 'patron' : 'free', revoked: false, expired: false },
+              csrfToken: 'csrf_srv',
+              preferences: { edition: 'mezczyzna', theme: 'dark', onboardingDone: true },
+              supportPromo: mode === 'free_synced' ? { lastShownAt: Date.now() - 1000, lastDismissedAt: 0 } : { lastShownAt: 0, lastDismissedAt: 0 }
+            });
+          }
+          if (u.pathname === '/api/organizer/preferences' && route.request().method() === 'PUT') {
+            const body = route.request().postDataJSON();
+            if (body && body.supportPromoLastShownAt > 0) putCalledWithPromo = true;
+            return json({ saved: true, supportPromo: { lastShownAt: body?.supportPromoLastShownAt || 0, lastDismissedAt: 0 } });
+          }
+          return json({ ok: true, entries: [], published: false });
+        });
+        await srvPage.goto(`${baseUrl}/organizer`, { waitUntil: 'domcontentloaded' });
+        if (mode === 'free_triggers_put') {
+          await srvPage.waitForSelector('#organizerPromoBannerSlot:not([hidden])', { timeout: 4000 });
+          await srvPage.waitForTimeout(380);
+          await srvPage.click('#supportPromoCtaBtn');
+          await srvPage.waitForTimeout(380);
+          const desktopChoicesTopVisible = await srvPage.evaluate(() => {
+            const dlg = document.querySelector('#organizerPromoBannerSlot .support-promo-dialog');
+            const closeBtn = document.getElementById('supportPromoCloseBtn');
+            return dlg.scrollTop === 0 && closeBtn.getBoundingClientRect().top >= 0;
+          });
+          assert.equal(desktopChoicesTopVisible, true, 'Desktop choices view must keep hero & close button visible at top');
+          await srvPage.screenshot({ path: `${shotDir}/desktop_promo_choices_mezczyzna_dark.png`, fullPage: false });
+          assert.equal(putCalledWithPromo, true, 'Free authenticated user must sync supportPromoLastShownAt to server');
+        } else {
+          await srvPage.waitForTimeout(550);
+          assert.equal(await srvPage.isVisible('#organizerPromoBannerSlot'), false, `Promo must remain hidden for ${mode}`);
+        }
+        await srvCtx.close();
+      }
+
+      results.push({ check: 'support_promo_wspieramto', status: 'PASS' });
+    }
+
     // 3. Direct asset block check
     const privRes = await fetch(`${baseUrl}/organizer/private-assets/blizej-boga-2027-pelny-a5.pdf`);
     assert.equal(privRes.status, 404);

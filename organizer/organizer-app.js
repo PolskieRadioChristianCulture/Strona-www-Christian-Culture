@@ -15,14 +15,18 @@ import {
   getDailyBiblePlanSlice,
   getSabbathNotice,
   getWarsawClockInfo
-} from './organizer-plan.js?v=20261207_21';
-import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_21';
+} from './organizer-plan.js?v=20261207_22';
+import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_22';
 
 const LOCAL_DAY_PREFIX = 'cc-organizer-2027:day:';
 const LOCAL_MONTH_PREFIX = 'cc-organizer-2027:month:';
 const LOCAL_GOALS_KEY = 'cc-organizer-2027:goals';
 const LOCAL_PREF_KEY = 'cc-organizer-2027:prefs';
 const LOCAL_IMPORT_DISMISSED_KEY = 'cc-organizer-2027:import-dismissed';
+const LOCAL_SUPPORT_PROMO_KEY = 'cc-organizer-2027:support-promo-v1';
+const LOCAL_SUPPORT_PROMO_UID_PREFIX = 'cc-organizer-2027:support-promo:uid:';
+const SUPPORT_PROMO_COOLDOWN_MS = 24 * 60 * 60 * 1000;
+const SUPPORT_PROMO_DEFAULT_DELAY_MS = 30_000;
 const RADIO_LIVE_STREAM_URL = 'https://stream.zeno.fm/vz96pvl3pnktv';
 
 const TILE_CATALOG = Object.freeze([
@@ -186,7 +190,18 @@ const state = {
   lastBiblePct: null,
   lastBibleCount: null,
   bibleAnimFrame: 0,
-  bibleBurstTimer: null
+  bibleBurstTimer: null,
+  radioPlaying: false,
+  lastUserTypingAt: 0,
+  pageEnteredAt: Date.now(),
+  supportPromo: {
+    lastShownAt: 0,
+    lastDismissedAt: 0,
+    open: false,
+    step: 'invite',
+    timerId: null,
+    returnFocusEl: null
+  }
 };
 
 const el = (id) => document.getElementById(id);
@@ -521,6 +536,10 @@ function applyAppearanceAndEdition() {
     const src = editionImgs[img.dataset.heroKind];
     if (src && img.getAttribute('src') !== src) img.setAttribute('src', src);
   });
+  const promoHeroImg = el('supportPromoHeroImg');
+  if (promoHeroImg && promoHeroImg.getAttribute('src') !== editionImgs.start) {
+    promoHeroImg.setAttribute('src', editionImgs.start);
+  }
 
   const rawDisplayName = (state.auth.authenticated && state.auth.name)
     ? state.auth.name
@@ -1579,6 +1598,24 @@ async function refreshBootstrapAndData() {
       if (state.auth.authenticated && data.preferences) {
         state.prefs = { ...state.prefs, ...data.preferences };
       }
+      if (data.supportPromo && typeof data.supportPromo === 'object') {
+        state.supportPromo.lastShownAt = Math.max(
+          state.supportPromo.lastShownAt || 0,
+          Number(data.supportPromo.lastShownAt) || 0
+        );
+        state.supportPromo.lastDismissedAt = Math.max(
+          state.supportPromo.lastDismissedAt || 0,
+          Number(data.supportPromo.lastDismissedAt) || 0
+        );
+      }
+      if (state.auth.authenticated && state.auth.idToken && window.CCProManager && typeof window.CCProManager.syncFromServer === 'function') {
+        try {
+          await Promise.race([
+            window.CCProManager.syncFromServer(state.auth.idToken),
+            new Promise((r) => setTimeout(r, 1500))
+          ]);
+        } catch {}
+      }
     }
   } catch {
     state.auth.authenticated = false;
@@ -1596,6 +1633,11 @@ async function refreshBootstrapAndData() {
   const modal = el('preferencesModal');
   if (!state.prefs.onboardingDone && modal && typeof modal.showModal === 'function' && !modal.open) {
     modal.showModal();
+  }
+  if (hasActivePatronAccess() && state.supportPromo.open) {
+    closeSupportPromoBanner('patron_active', { skipPersist: true });
+  } else {
+    scheduleSupportPromoCheck();
   }
 }
 
@@ -1859,6 +1901,7 @@ function wireEvents() {
   el('closePrefsBtn').addEventListener('click', async () => {
     await savePreferences({ onboardingDone: true });
     modal.close();
+    scheduleSupportPromoCheck();
   });
   el('prefForm').addEventListener('submit', async (ev) => {
     ev.preventDefault();
@@ -1868,6 +1911,7 @@ function wireEvents() {
     const mot = el('motionPref').checked ? 'reduced' : 'auto';
     await savePreferences({ edition: ed, theme: app, motion: mot, onboardingDone: true });
     modal.close();
+    scheduleSupportPromoCheck();
   });
 
   if (el('themeToggle')) {
@@ -2063,7 +2107,10 @@ function wireEvents() {
   });
 
   document.querySelectorAll('#organizerBookTrack [data-field]').forEach((node) => {
-    node.addEventListener('input', scheduleSaveDay);
+    node.addEventListener('input', () => {
+      state.lastUserTypingAt = Date.now();
+      scheduleSaveDay();
+    });
     if (node.type === 'checkbox') {
       node.addEventListener('change', () => {
         if (node.id === 'fieldBibleDone') updateBibleProgressRing();
@@ -2071,9 +2118,16 @@ function wireEvents() {
       });
     }
   });
-  document.querySelectorAll('[data-month-field]').forEach((node) => node.addEventListener('input', scheduleSaveMonth));
-  document.querySelectorAll('[data-goal-field]').forEach((node) => node.addEventListener('input', scheduleSaveGoals));
+  document.querySelectorAll('[data-month-field]').forEach((node) => node.addEventListener('input', () => {
+    state.lastUserTypingAt = Date.now();
+    scheduleSaveMonth();
+  }));
+  document.querySelectorAll('[data-goal-field]').forEach((node) => node.addEventListener('input', () => {
+    state.lastUserTypingAt = Date.now();
+    scheduleSaveGoals();
+  }));
 
+  initSupportPromoModule();
   initHeaderRadioControl();
   window.addEventListener('lumina-auth-state', (ev) => {
     const det = ev?.detail || null;
@@ -2149,6 +2203,7 @@ function initHeaderRadioControl() {
   };
 
   const syncAllRadioUi = () => {
+    state.radioPlaying = Boolean(playing);
     const station = RADIO_STATIONS[stationIdx] || RADIO_STATIONS[0];
     const effectiveVol = muted ? 0 : volume;
     const isMutedUi = muted || effectiveVol === 0;
@@ -2296,6 +2351,324 @@ function initHeaderRadioControl() {
   });
 
   syncAllRadioUi();
+}
+
+/* ============================================================
+   CC-ONE — MODUŁ PROMOCYJNY wspieramTO (30s / 24h / Lumina sync)
+   ============================================================ */
+function getSupportPromoDelayMs() {
+  try {
+    const h = window.location.hostname;
+    if ((h === '127.0.0.1' || h === 'localhost') && Number.isFinite(Number(window.__CC_ORGANIZER_TEST_PROMO_DELAY_MS))) {
+      return Math.max(50, Number(window.__CC_ORGANIZER_TEST_PROMO_DELAY_MS));
+    }
+  } catch {}
+  return SUPPORT_PROMO_DEFAULT_DELAY_MS;
+}
+
+function hasActivePatronAccess() {
+  if (state.auth.hasYearAccess) return true;
+  if (['patron', 'mecenas', 'owner'].includes(String(state.auth.tier || '').toLowerCase())) return true;
+  try {
+    const proSt = window.CCProManager?.getVerifiedStatus?.('organizer');
+    if (proSt && proSt.serviceAccess === true) return true;
+  } catch {}
+  return false;
+}
+
+function readSupportPromoTimestamps() {
+  const globalRec = readStorageJson(LOCAL_SUPPORT_PROMO_KEY, null) || {};
+  const uidRec = state.auth.uid ? (readStorageJson(LOCAL_SUPPORT_PROMO_UID_PREFIX + state.auth.uid, null) || {}) : {};
+  const lastShownAt = Math.max(
+    Number(state.supportPromo.lastShownAt) || 0,
+    Number(globalRec.lastShownAt) || 0,
+    Number(uidRec.lastShownAt) || 0
+  );
+  const lastDismissedAt = Math.max(
+    Number(state.supportPromo.lastDismissedAt) || 0,
+    Number(globalRec.lastDismissedAt) || 0,
+    Number(uidRec.lastDismissedAt) || 0
+  );
+  return { lastShownAt, lastDismissedAt };
+}
+
+async function persistSupportPromoTimestamps(patch = {}) {
+  const current = readSupportPromoTimestamps();
+  const next = {
+    lastShownAt: Math.max(current.lastShownAt, Number(patch.lastShownAt) || 0),
+    lastDismissedAt: Math.max(current.lastDismissedAt, Number(patch.lastDismissedAt) || 0)
+  };
+  state.supportPromo.lastShownAt = next.lastShownAt;
+  state.supportPromo.lastDismissedAt = next.lastDismissedAt;
+  writeStorageJson(LOCAL_SUPPORT_PROMO_KEY, next);
+  if (state.auth.uid) {
+    writeStorageJson(LOCAL_SUPPORT_PROMO_UID_PREFIX + state.auth.uid, next);
+  }
+  try {
+    if (window.CCCore && typeof window.CCCore.emit === 'function') {
+      window.CCCore.emit('cc:organizer:support_promo_updated', next, { crossTab: true });
+    }
+  } catch {}
+  if (state.auth.authenticated) {
+    try {
+      await apiFetch('/api/organizer/preferences', {
+        method: 'PUT',
+        body: JSON.stringify({
+          ...state.prefs,
+          supportPromoLastShownAt: next.lastShownAt,
+          supportPromoLastDismissedAt: next.lastDismissedAt
+        })
+      });
+    } catch {}
+  }
+}
+
+function isMediaCurrentlyPlaying() {
+  if (state.radioPlaying) return true;
+  try {
+    const mediaEls = document.querySelectorAll('audio, video');
+    for (const m of mediaEls) {
+      if (m && !m.paused && !m.ended && m.readyState >= 2) return true;
+    }
+  } catch {}
+  return false;
+}
+
+function isUserCurrentlyInQuietActivity() {
+  if (['prayer', 'biblePlan', 'devotion'].includes(state.activeTileId)) return true;
+  const active = document.activeElement;
+  if (active) {
+    const tag = (active.tagName || '').toUpperCase();
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || active.isContentEditable) return true;
+  }
+  if (Date.now() - (state.lastUserTypingAt || 0) < 12_000) return true;
+  return false;
+}
+
+function hasAnyOverlayOpen() {
+  if (el('preferencesModal')?.open) return true;
+  const drawer = el('rightOrganizerDrawer');
+  if (drawer && !drawer.hidden) return true;
+  if (document.querySelector('dialog.cc-mobile-edge[open]')) return true;
+  if (el('ccWspieramToModal')?.classList.contains('cc-wt-open')) return true;
+  return false;
+}
+
+function canShowSupportPromoNow(nowMs = Date.now()) {
+  if (state.supportPromo.open) return false;
+  if (hasActivePatronAccess()) return false;
+  if (!state.initialBootstrapDone || !state.prefs.onboardingDone) return false;
+  if (typeof document !== 'undefined' && document.hidden) return false;
+  const { lastShownAt, lastDismissedAt } = readSupportPromoTimestamps();
+  const lastActivityAt = Math.max(lastShownAt, lastDismissedAt);
+  if (lastActivityAt > 0 && (nowMs - lastActivityAt) < SUPPORT_PROMO_COOLDOWN_MS) return false;
+  if (hasAnyOverlayOpen()) return false;
+  if (isMediaCurrentlyPlaying()) return false;
+  if (isUserCurrentlyInQuietActivity()) return false;
+  return true;
+}
+
+function setSupportPromoStep(step) {
+  const invite = el('supportPromoStepInvite');
+  const choices = el('supportPromoStepChoices');
+  const live = el('supportPromoLiveRegion');
+  const dialog = el('organizerPromoBannerSlot')?.querySelector('.support-promo-dialog');
+  const isChoices = step === 'choices';
+  state.supportPromo.step = isChoices ? 'choices' : 'invite';
+  if (invite) invite.hidden = isChoices;
+  if (choices) choices.hidden = !isChoices;
+  if (dialog) dialog.scrollTop = 0;
+  if (isChoices) {
+    const h = el('supportChoicesHeading');
+    if (h && typeof h.focus === 'function') h.focus({ preventScroll: true });
+    if (live) live.textContent = 'Otwarto wybór formy wsparcia Christian Culture.';
+  } else {
+    const cta = el('supportPromoCtaBtn');
+    if (cta && typeof cta.focus === 'function') cta.focus({ preventScroll: true });
+  }
+}
+
+function openSupportPromoBanner() {
+  const slot = el('organizerPromoBannerSlot');
+  if (!slot || state.supportPromo.open) return;
+  const nowMs = Date.now();
+  state.supportPromo.returnFocusEl = document.activeElement;
+  state.supportPromo.open = true;
+  slot.hidden = false;
+  setSupportPromoStep('invite');
+  document.documentElement.classList.add('promo-banner-open');
+  persistSupportPromoTimestamps({ lastShownAt: nowMs });
+  trackOrganizerEvent('organizer_support_banner_view', {
+    surface: window.innerWidth <= 859 ? 'mobile_sheet' : 'desktop_modal'
+  });
+  const dialog = slot.querySelector('.support-promo-dialog');
+  const focusTarget = el('supportPromoCtaBtn') || dialog;
+  if (focusTarget && typeof focusTarget.focus === 'function') {
+    focusTarget.focus({ preventScroll: true });
+    if (dialog) dialog.scrollTop = 0;
+  }
+}
+
+function closeSupportPromoBanner(reason = 'dismiss', options = {}) {
+  const slot = el('organizerPromoBannerSlot');
+  if (!slot || !state.supportPromo.open) return;
+  state.supportPromo.open = false;
+  slot.hidden = true;
+  document.documentElement.classList.remove('promo-banner-open');
+  if (!options.skipPersist) {
+    persistSupportPromoTimestamps({ lastDismissedAt: Date.now() });
+    trackOrganizerEvent('organizer_support_banner_dismiss', {
+      dismiss_reason: String(reason || 'dismiss').slice(0, 32)
+    });
+  }
+  const ret = state.supportPromo.returnFocusEl;
+  state.supportPromo.returnFocusEl = null;
+  if (ret && typeof ret.focus === 'function' && document.contains(ret)) {
+    ret.focus();
+  }
+}
+
+function scheduleSupportPromoCheck(overrideDelayMs = null) {
+  if (state.supportPromo.timerId) {
+    clearTimeout(state.supportPromo.timerId);
+    state.supportPromo.timerId = null;
+  }
+  if (hasActivePatronAccess()) return;
+  const { lastShownAt, lastDismissedAt } = readSupportPromoTimestamps();
+  const lastActivityAt = Math.max(lastShownAt, lastDismissedAt);
+  if (lastActivityAt > 0 && (Date.now() - lastActivityAt) < SUPPORT_PROMO_COOLDOWN_MS) return;
+
+  const baseDelay = getSupportPromoDelayMs();
+  const isProdDelay = baseDelay >= 5000;
+  const sinceEntryWait = Math.max(0, (state.pageEnteredAt + baseDelay) - Date.now());
+  const minFloor = isProdDelay ? Math.max(4000, sinceEntryWait) : Math.max(baseDelay, sinceEntryWait);
+  const waitMs = overrideDelayMs !== null ? overrideDelayMs : minFloor;
+
+  state.supportPromo.timerId = setTimeout(() => {
+    state.supportPromo.timerId = null;
+    if (canShowSupportPromoNow()) {
+      openSupportPromoBanner();
+      return;
+    }
+    if (!hasActivePatronAccess()) {
+      const retryDelay = baseDelay < 5000 ? Math.max(300, baseDelay) : 8000;
+      const latest = readSupportPromoTimestamps();
+      const recent = Math.max(latest.lastShownAt, latest.lastDismissedAt);
+      if (recent === 0 || (Date.now() - recent) >= SUPPORT_PROMO_COOLDOWN_MS) {
+        scheduleSupportPromoCheck(retryDelay);
+      }
+    }
+  }, waitMs);
+}
+
+function initSupportPromoModule() {
+  const slot = el('organizerPromoBannerSlot');
+  if (!slot) return;
+  const dialog = slot.querySelector('.support-promo-dialog');
+  const backdrop = slot.querySelector('[data-promo-backdrop]');
+  const closeBtn = el('supportPromoCloseBtn');
+  const dismissBtn = el('supportPromoDismissBtn');
+  const ctaBtn = el('supportPromoCtaBtn');
+  const backBtn = el('supportPromoBackBtn');
+  const patroniteLink = el('supportChoicePatronite');
+  const zrzutkaLink = el('supportChoiceZrzutka');
+  const alreadyBtn = el('supportChoiceAlreadyBtn');
+  const globalModalBtn = el('supportChoiceOpenGlobalModalBtn');
+  const live = el('supportPromoLiveRegion');
+
+  closeBtn?.addEventListener('click', () => closeSupportPromoBanner('close_button'));
+  dismissBtn?.addEventListener('click', () => closeSupportPromoBanner('maybe_later'));
+  backdrop?.addEventListener('click', () => closeSupportPromoBanner('backdrop'));
+  backBtn?.addEventListener('click', () => setSupportPromoStep('invite'));
+
+  ctaBtn?.addEventListener('click', () => {
+    trackOrganizerEvent('organizer_support_cta_click', { cta: 'wspieramTO' });
+    setSupportPromoStep('choices');
+  });
+
+  patroniteLink?.addEventListener('click', () => {
+    trackOrganizerEvent('organizer_patronite_click', { destination: 'patronite' });
+  });
+
+  zrzutkaLink?.addEventListener('click', () => {
+    trackOrganizerEvent('organizer_zrzutka_click', { destination: 'zrzutka' });
+  });
+
+  alreadyBtn?.addEventListener('click', async () => {
+    trackOrganizerEvent('organizer_support_activation', {
+      auth_state: state.auth.authenticated ? 'signed_in' : 'guest'
+    });
+    if (!state.auth.authenticated) {
+      if (live) live.textContent = 'Przekierowanie do logowania Google (LUMINA) w panelu wspieramTO.';
+      if (typeof window.ccLoginWithGoogle === 'function') {
+        try {
+          await window.ccLoginWithGoogle('/wspieramto/panel#zarzadzanie-mecenatem');
+          return;
+        } catch {}
+      }
+      window.location.assign('/wspieramto/panel#zarzadzanie-mecenatem');
+      return;
+    }
+
+    alreadyBtn.disabled = true;
+    try {
+      if (window.CCProManager && typeof window.CCProManager.syncFromServer === 'function') {
+        await window.CCProManager.syncFromServer(state.auth.idToken);
+      }
+      await refreshBootstrapAndData();
+      if (hasActivePatronAccess()) {
+        if (live) live.textContent = 'Twój całoroczny dostęp patrona Christian Culture jest już aktywny.';
+        closeSupportPromoBanner('activated', { skipPersist: true });
+        return;
+      }
+      window.location.assign('/wspieramto/panel#zarzadzanie-mecenatem');
+    } finally {
+      alreadyBtn.disabled = false;
+    }
+  });
+
+  globalModalBtn?.addEventListener('click', () => {
+    closeSupportPromoBanner('more_methods');
+    if (window.CCWspieramTo && typeof window.CCWspieramTo.open === 'function') {
+      window.CCWspieramTo.open();
+    } else if (window.CCProManager && typeof window.CCProManager.openUpgradeModal === 'function') {
+      window.CCProManager.openUpgradeModal();
+    } else {
+      window.location.assign('/wspieramto/panel');
+    }
+  });
+
+  document.addEventListener('keydown', (ev) => {
+    if (!state.supportPromo.open || slot.hidden) return;
+    if (ev.key === 'Escape') {
+      ev.preventDefault();
+      closeSupportPromoBanner('escape');
+      return;
+    }
+    if (ev.key === 'Tab' && dialog) {
+      const focusable = [...dialog.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])')]
+        .filter((node) => !node.closest('[hidden]') && node.offsetParent !== null);
+      if (focusable.length === 0) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (ev.shiftKey && (document.activeElement === first || !dialog.contains(document.activeElement))) {
+        ev.preventDefault();
+        last.focus({ preventScroll: true });
+      } else if (!ev.shiftKey && (document.activeElement === last || !dialog.contains(document.activeElement))) {
+        ev.preventDefault();
+        first.focus({ preventScroll: true });
+      }
+    }
+  });
+
+  if (window.CCCore && typeof window.CCCore.on === 'function') {
+    window.CCCore.on('cc:organizer:support_promo_updated', (payload, meta) => {
+      if (!payload || !meta || meta.remote !== true) return;
+      state.supportPromo.lastShownAt = Math.max(state.supportPromo.lastShownAt, Number(payload.lastShownAt) || 0);
+      state.supportPromo.lastDismissedAt = Math.max(state.supportPromo.lastDismissedAt, Number(payload.lastDismissedAt) || 0);
+      if (state.supportPromo.open) closeSupportPromoBanner('cross_tab_sync', { skipPersist: true });
+    });
+  }
 }
 
 document.addEventListener('DOMContentLoaded', () => {
