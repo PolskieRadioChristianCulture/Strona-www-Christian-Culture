@@ -543,8 +543,11 @@
         return;
       }
       window.__ekoccInfoSuppressFloatingTrigger = true;
-      const openWhenReady = () => {
+      const openWhenReady = async () => {
         if (window.ekoccInfo && typeof window.ekoccInfo.open === 'function') {
+          if (window.ekoccInfo.registryReady) {
+            await Promise.race([window.ekoccInfo.registryReady, new Promise((r) => setTimeout(r, 1500))]).catch(() => {});
+          }
           if (typeof window.ekoccInfo.setLang === 'function') window.ekoccInfo.setLang(getLocale());
           window.ekoccInfo.open();
           return true;
@@ -553,7 +556,7 @@
       };
       if (!document.querySelector('script[data-ekocc-info-lazy]')) {
         const s = document.createElement('script');
-        s.src = '/components/ekocc-info.js?v=20261207_2';
+        s.src = '/components/ekocc-info.js?v=20261207_25';
         s.defer = true;
         s.setAttribute('data-ekocc-info-lazy', '1');
         s.addEventListener('load', () => { setTimeout(openWhenReady, 20); }, { once: true });

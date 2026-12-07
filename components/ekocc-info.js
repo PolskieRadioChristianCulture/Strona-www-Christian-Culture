@@ -124,7 +124,8 @@
       this.injectStyles();
       this.createTriggerButton();
       this.createModalDialog();
-      await this.loadRegistry();
+      this.registryReady = this.loadRegistry();
+      await this.registryReady;
       this.bindEvents();
     }
 
@@ -146,7 +147,8 @@
 
     async loadRegistry() {
       try {
-        const res = await fetch('/data/info-registry.json', { cache: 'no-cache' });
+        let res = await fetch('/data/info-registry.json?v=20261207_25', { cache: 'no-cache' });
+        if (!res.ok) res = await fetch('/data/info-registry.json', { cache: 'no-cache' });
         if (res.ok) {
           this.registryData = await res.json();
         }
@@ -154,6 +156,9 @@
         // Cichy fallback na wbudowany rejestr uniwersalny
       }
       this.resolveCurrentCard();
+      if (this.isOpen) {
+        this.renderContent();
+      }
     }
 
     resolveCurrentCard() {
