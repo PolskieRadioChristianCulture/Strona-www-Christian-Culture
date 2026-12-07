@@ -1173,7 +1173,7 @@ export function initOrganizerExtensions(ctx) {
           await reg.showNotification(title, {
             body,
             tag,
-            icon: '/aplikacje/organizer/organizer-ikona-192.png',
+            icon: '/aplikacje/organizer/organizer-ikona-192.png?v=20261207_26',
             data: { url }
           });
           return 'sw_reg';
@@ -1181,7 +1181,7 @@ export function initOrganizerExtensions(ctx) {
       } catch {}
     }
     if (typeof window.Notification === 'function' && Notification.permission === 'granted') {
-      new Notification(title, { body, tag, icon: '/aplikacje/organizer/organizer-ikona-192.png' });
+      new Notification(title, { body, tag, icon: '/aplikacje/organizer/organizer-ikona-192.png?v=20261207_26' });
       return 'web_notif';
     }
     return 'toast_only';
