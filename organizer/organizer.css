@@ -29,6 +29,8 @@
   --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
   --shadow: 0 12px 32px rgba(24, 14, 34, 0.12);
+  --hero-desktop-h: clamp(540px, calc(100dvh - 152px), 660px);
+  --hero-mobile-h: 236px;
 }
 
 /* Edycja KOBIECA — dedykowane różowe tło okien, panelu lewego (+) i malinowej oprawy */
@@ -989,19 +991,24 @@ button.drawer-back-btn {
 .single-tile-card.paper-sheet.mock-split-layout {
   display: grid;
   grid-template-columns: 42% 58%;
+  align-items: start;
   height: auto;
-  min-height: min(640px, calc(100dvh - 150px));
+  min-height: var(--hero-desktop-h);
 }
 
 .mock-hero-zone {
   position: relative;
-  min-height: 210px;
+  width: 100%;
+  height: var(--hero-desktop-h);
+  min-height: var(--hero-desktop-h);
+  max-height: var(--hero-desktop-h);
+  align-self: start;
   background: linear-gradient(170deg, var(--hdr-bg) 0%, var(--hdr-bg-2, #110c15) 100%);
   color: #ffffff;
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
+  justify-content: flex-start;
 }
 
 .mock-hero-img {
@@ -1010,66 +1017,59 @@ button.drawer-back-btn {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 22%;
+  object-position: 50% 40%;
+}
+
+html.edition-kobieta .mock-hero-img.hero-focus-start {
+  object-position: 78% 36%;
+}
+
+html.edition-mezczyzna .mock-hero-img.hero-focus-start {
+  object-position: 94% 38%;
+}
+
+.mock-hero-img.hero-focus-bible {
+  object-position: 50% 62%;
+}
+
+html.edition-kobieta .mock-hero-img.hero-focus-prayer {
+  object-position: 50% 45%;
+}
+
+html.edition-mezczyzna .mock-hero-img.hero-focus-prayer {
+  object-position: 64% 46%;
+}
+
+html.edition-kobieta .mock-hero-img.hero-focus-goals {
+  object-position: 50% 42%;
+}
+
+html.edition-mezczyzna .mock-hero-img.hero-focus-goals {
+  object-position: 50% 38%;
 }
 
 .mock-hero-scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(16, 10, 22, 0.08) 0%, rgba(16, 10, 22, 0.28) 52%, rgba(16, 10, 22, 0.78) 100%);
+  background: linear-gradient(180deg, rgba(16, 10, 22, 0.56) 0%, rgba(16, 10, 22, 0.08) 48%, rgba(16, 10, 22, 0.72) 100%);
 }
 
 html.edition-mezczyzna .mock-hero-scrim {
-  background: linear-gradient(180deg, rgba(11, 15, 23, 0.08) 0%, rgba(11, 15, 23, 0.34) 52%, rgba(11, 15, 23, 0.82) 100%);
+  background: linear-gradient(180deg, rgba(11, 15, 23, 0.58) 0%, rgba(11, 15, 23, 0.08) 48%, rgba(11, 15, 23, 0.74) 100%);
 }
 
 .mock-hero-scrim-strong {
-  background: linear-gradient(180deg, rgba(11, 10, 18, 0.56) 0%, rgba(11, 10, 18, 0.84) 100%) !important;
+  background: linear-gradient(180deg, rgba(11, 10, 18, 0.62) 0%, rgba(11, 10, 18, 0.42) 48%, rgba(11, 10, 18, 0.82) 100%) !important;
 }
 
 .mock-hero-content {
   position: relative;
   z-index: 2;
-  padding: 20px 22px;
-}
-
-.mock-hero-zone.mock-hero-start {
-  justify-content: flex-start;
-}
-
-.mock-hero-zone.mock-hero-start .mock-hero-scrim {
-  background: linear-gradient(180deg, rgba(16, 10, 22, 0.54) 0%, rgba(16, 10, 22, 0.08) 48%, rgba(16, 10, 22, 0.68) 100%);
-}
-
-html.edition-mezczyzna .mock-hero-zone.mock-hero-start .mock-hero-scrim {
-  background: linear-gradient(180deg, rgba(11, 15, 23, 0.58) 0%, rgba(11, 15, 23, 0.08) 48%, rgba(11, 15, 23, 0.72) 100%);
-}
-
-.mock-hero-zone.mock-hero-start .mock-hero-content {
   flex: 1;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   padding: clamp(28px, 4.5vw, 52px) 26px 24px;
-}
-
-.mock-hero-zone.mock-hero-start .mock-hero-sub {
-  margin: 0;
-  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65);
-}
-
-.mock-folio-chip {
-  display: inline-block;
-  padding: 4px 10px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.16);
-  backdrop-filter: blur(6px);
-  font-size: 0.68rem;
-  font-weight: 800;
-  letter-spacing: 0.9px;
-  text-transform: uppercase;
-  color: #ffffff;
-  margin-bottom: 10px;
 }
 
 .mock-hero-title {
@@ -1094,18 +1094,20 @@ html.edition-mezczyzna .mock-hero-zone.mock-hero-start .mock-hero-scrim {
 }
 
 .mock-hero-h2 {
-  margin: 0 0 6px;
-  font-size: clamp(1.35rem, 2.3vw, 1.85rem);
-  font-weight: 800;
+  margin: 0;
+  font-size: clamp(1.45rem, 2.4vw, 2rem);
+  font-weight: 900;
   color: #ffffff;
-  line-height: 1.15;
+  line-height: 1.12;
+  text-shadow: 0 4px 14px rgba(0, 0, 0, 0.48);
 }
 
 .mock-hero-sub {
-  margin: 6px 0 0;
+  margin: 0;
   font-size: 0.86rem;
-  color: rgba(255, 255, 255, 0.88);
+  color: rgba(255, 255, 255, 0.92);
   font-weight: 500;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65);
 }
 
 /* Czysta biała strefa na desktopie i w telefonie */
@@ -1296,20 +1298,16 @@ button.rules-collapse-toggle {
 }
 
 /* Pierścień postępu rocznego (Strona 3 Biblia) */
-.mock-ring-center {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  height: 100%;
+.mock-hero-ring-layout {
+  align-items: flex-start;
+  text-align: left;
 }
 
 .bible-progress-ring-box {
   position: relative;
   width: 124px;
   height: 124px;
-  margin: 6px 0;
+  margin: auto;
 }
 
 .bible-ring-svg {
@@ -1368,11 +1366,7 @@ button.rules-collapse-toggle {
   border-color: var(--accent) !important;
 }
 
-/* Strona 9 Kalendarz ciemny panel skrótów */
-.mock-hero-dark-panel {
-  justify-content: center;
-}
-
+/* Strona 9 Kalendarz — skróty na karcie */
 .mock-dark-shortcuts {
   display: grid;
   gap: 8px;
@@ -1383,9 +1377,9 @@ button.mock-dark-row {
   width: 100%;
   min-height: 46px;
   justify-content: space-between;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  color: #ffffff;
+  background: var(--card-item-bg, var(--surface));
+  border: 1px solid var(--line);
+  color: var(--fg);
   font-size: 0.86rem;
 }
 
@@ -1396,13 +1390,13 @@ button.mock-dark-row {
 }
 
 .mock-dark-row-label svg {
-  color: var(--hero-accent-year);
+  color: var(--accent);
   flex-shrink: 0;
 }
 
 button.mock-dark-row:hover {
-  background: rgba(255, 255, 255, 0.16);
-  border-color: var(--hero-accent-year);
+  background: var(--accent-soft);
+  border-color: var(--accent);
 }
 
 .annual-details-wrap {
@@ -1420,49 +1414,25 @@ button.mock-dark-row:hover {
   color: var(--accent);
 }
 
-/* Ciemne strony Christian Culture (Strona 11 Radio & Strona 12 Ekosystem) */
-.single-tile-card.paper-sheet.mock-dark-showcase {
-  background: linear-gradient(160deg, var(--hdr-bg) 0%, var(--hdr-bg-2, #0d0a13) 100%);
-  color: #ffffff;
+.modules a.eco-featured-card {
+  border-color: var(--accent);
+  background: var(--accent-soft);
 }
 
-.single-tile-card.paper-sheet.mock-dark-showcase .sheet-folio {
-  color: var(--hero-accent-year);
-  border-bottom-color: rgba(255, 255, 255, 0.14);
+@media (min-width: 600px) and (max-width: 859px) {
+  :root {
+    --hero-mobile-h: 268px;
+  }
 }
 
-.single-tile-card.paper-sheet.mock-dark-showcase .swipe-hint {
-  color: rgba(255, 255, 255, 0.72);
-}
-
-.modules.dark-modules a {
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  color: #ffffff;
-}
-
-.modules.dark-modules a:hover {
-  border-color: var(--hero-accent-year);
-  background: rgba(255, 255, 255, 0.12);
-}
-
-.modules.dark-modules a.eco-featured-card {
-  border-color: var(--hero-accent-year);
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.11), rgba(255, 255, 255, 0.04));
-}
-
-.modules.dark-modules small {
-  color: rgba(255, 255, 255, 0.74);
-}
-
-/* Mobilny i pionowy (9:16) układ: Hero u góry, biała karta pod spodem bez pustej przestrzeni + pełnoekranowe panele boczne */
+/* Mobilny i pionowy (9:16) układ: jednakowy rozmiar grafiki hero na wszystkich 12 stronach + karta pod spodem */
 @media (max-width: 859px) {
   .single-tile-card.paper-sheet {
     height: auto;
     min-height: 0;
     max-height: none;
     overflow-y: visible;
-    padding: 14px 12px 24px;
+    padding: 0;
   }
   .single-tile-card.paper-sheet.mock-sheet {
     padding: 0;
@@ -1473,25 +1443,32 @@ button.mock-dark-row:hover {
     height: auto;
     min-height: 0;
     grid-template-columns: 1fr;
-    grid-template-rows: auto auto;
+    grid-template-rows: var(--hero-mobile-h) auto;
+    align-items: stretch;
   }
   .mock-hero-zone {
-    min-height: 178px;
-  }
-  .mock-hero-compact {
-    min-height: 158px;
-  }
-  .mock-hero-bible-ring {
-    min-height: 205px;
+    width: 100%;
+    height: var(--hero-mobile-h);
+    min-height: var(--hero-mobile-h);
+    max-height: var(--hero-mobile-h);
   }
   .mock-hero-content {
-    padding: 16px 16px 26px;
-  }
-  .mock-hero-zone.mock-hero-start {
-    min-height: 224px;
-  }
-  .mock-hero-zone.mock-hero-start .mock-hero-content {
     padding: 14px 16px 26px;
+  }
+  .bible-progress-ring-box {
+    width: 92px;
+    height: 92px;
+    margin: 4px auto;
+  }
+  .bible-ring-svg {
+    width: 92px;
+    height: 92px;
+  }
+  .ring-label-overlay strong {
+    font-size: 1.25rem;
+  }
+  .ring-label-overlay small {
+    font-size: 0.62rem;
   }
   .mock-card-zone {
     border-radius: 22px 22px 0 0;

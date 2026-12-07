@@ -15,8 +15,8 @@ import {
   getDailyBiblePlanSlice,
   getSabbathNotice,
   getWarsawClockInfo
-} from './organizer-plan.js?v=20261207_14';
-import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_14';
+} from './organizer-plan.js?v=20261207_15';
+import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_15';
 
 const LOCAL_DAY_PREFIX = 'cc-organizer-2027:day:';
 const LOCAL_MONTH_PREFIX = 'cc-organizer-2027:month:';
@@ -461,13 +461,15 @@ function applyAppearanceAndEdition() {
     ? `Bliżej Boga ${activeYear} • Edycja Kobieca`
     : `Bliżej Boga ${activeYear} • Edycja Męska`;
 
-  const setImg = (id, src) => {
-    const img = el(id);
-    if (img && img.getAttribute('src') !== src) img.setAttribute('src', src);
+  const editionImgs = {
+    start: isFemale ? '/organizer/assets/hero-kobieta-start.webp' : '/organizer/assets/hero-mezczyzna-start.webp',
+    prayer: isFemale ? '/organizer/assets/hero-kobieta-modlitwa.webp' : '/organizer/assets/hero-mezczyzna-modlitwa.webp',
+    goals: isFemale ? '/organizer/assets/hero-kobieta-cele.webp' : '/organizer/assets/hero-mezczyzna-cele.webp'
   };
-  setImg('heroImgStart', isFemale ? '/organizer/assets/hero-kobieta-start.webp' : '/organizer/assets/hero-mezczyzna-start.webp');
-  setImg('heroImgPrayer', isFemale ? '/organizer/assets/hero-kobieta-modlitwa.webp' : '/organizer/assets/hero-mezczyzna-modlitwa.webp');
-  setImg('heroImgGoals', isFemale ? '/organizer/assets/hero-kobieta-cele.webp' : '/organizer/assets/hero-mezczyzna-cele.webp');
+  document.querySelectorAll('img.mock-hero-img[data-hero-kind]').forEach((img) => {
+    const src = editionImgs[img.dataset.heroKind];
+    if (src && img.getAttribute('src') !== src) img.setAttribute('src', src);
+  });
 
   const rawDisplayName = (state.auth.authenticated && state.auth.name)
     ? state.auth.name

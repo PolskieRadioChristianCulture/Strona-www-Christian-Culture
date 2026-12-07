@@ -208,7 +208,16 @@ async function run() {
       const trackScrollbar = getComputedStyle(track).scrollbarWidth;
       const footerText = document.querySelector('.org-footer')?.textContent || '';
       const outlineSvgCount = document.querySelectorAll('[data-tile-panel="rules"] .mock-date-icon svg, [data-tile-panel="rules"] .mock-app-badge svg, [data-tile-panel="rules"] .mock-row-ico svg, [data-tile-panel="biblePlan"] .mock-row-ico svg, [data-tile-panel="yearCal"] .mock-dark-row svg').length;
-      const startFolioCount = document.querySelectorAll('[data-tile-panel="rules"] .mock-folio-chip').length;
+      const startFolioCount = document.querySelectorAll('.mock-hero-zone .mock-folio-chip').length;
+      const heroZones = [...document.querySelectorAll('.organizer-page-slide .mock-hero-zone')];
+      const heroImgsCount = document.querySelectorAll('.organizer-page-slide .mock-hero-img').length;
+      const heroZoneRects = heroZones.map((z) => {
+        const r = z.getBoundingClientRect();
+        return { w: r.width, h: r.height };
+      });
+      const baseHero = heroZoneRects[0] || { w: 0, h: 0 };
+      const maxHeroWidthDelta = heroZoneRects.length ? Math.max(...heroZoneRects.map((r) => Math.abs(r.w - baseHero.w))) : 999;
+      const maxHeroHeightDelta = heroZoneRects.length ? Math.max(...heroZoneRects.map((r) => Math.abs(r.h - baseHero.h))) : 999;
       const startHeroZoneRect = document.querySelector('[data-tile-panel="rules"] .mock-hero-zone')?.getBoundingClientRect();
       const startHeroTitleRect = document.querySelector('[data-tile-panel="rules"] .mock-hero-title')?.getBoundingClientRect();
       const startHeroSubRect = document.querySelector('[data-tile-panel="rules"] .mock-hero-sub')?.getBoundingClientRect();
@@ -239,10 +248,18 @@ async function run() {
         footerText,
         outlineSvgCount,
         startFolioCount,
+        heroZonesCount: heroZones.length,
+        heroImgsCount,
+        maxHeroWidthDelta,
+        maxHeroHeightDelta,
         startHeroOffsetRatio,
         startHeroSubRatio
       };
     });
+    assert.equal(layoutMetricsDesktop.heroZonesCount, 12, 'All 12 organizer pages must have .mock-hero-zone');
+    assert.equal(layoutMetricsDesktop.heroImgsCount, 12, 'All 12 organizer pages must have .mock-hero-img');
+    assert.ok(layoutMetricsDesktop.maxHeroWidthDelta <= 1, `All 12 hero zones must share equal desktop width, delta=${layoutMetricsDesktop.maxHeroWidthDelta}`);
+    assert.ok(layoutMetricsDesktop.maxHeroHeightDelta <= 1, `All 12 hero zones must share equal desktop height, delta=${layoutMetricsDesktop.maxHeroHeightDelta}`);
     assert.equal(layoutMetricsDesktop.plusBorderWidth, 0, 'Top-left + should have no circular border');
     assert.notEqual(layoutMetricsDesktop.plusBorderRadius, '50%', 'Top-left + should not be a circle');
     assert.equal(layoutMetricsDesktop.favBorderWidth, 0, 'Top-bar star should have no circular border');
@@ -332,6 +349,7 @@ async function run() {
     await page.waitForTimeout(450);
     assert.match(await page.textContent('#focusedTileIndicator'), /Strona 2 \/ 12/);
     await page.waitForFunction(() => /Dzień\s*68/i.test(document.getElementById('devotionStatusText')?.textContent || ''), { timeout: 5000 });
+    await page.screenshot({ path: `${shotDir}/desktop_devotion_16x9.png`, fullPage: false });
 
     // Open single page: Prayer (via Więcej -> Nawigacja po stronach)
     await openDrawerPanel(page, 'pages');
@@ -348,6 +366,7 @@ async function run() {
     await page.click('#closeRightOrganizerBtn');
     await page.waitForTimeout(450);
     assert.match(await page.textContent('#focusedTileIndicator'), /Strona 5 \/ 12/);
+    await page.screenshot({ path: `${shotDir}/desktop_tasks_16x9.png`, fullPage: false });
     await page.click('input[data-habit-index="0"]');
     await page.click('input[data-habit-index="1"]');
     await page.click('input[data-habit-index="2"]');
@@ -385,6 +404,17 @@ async function run() {
 
     // Switch to Masculine edition hero check
     assert.equal(await page.evaluate(() => document.documentElement.classList.contains('edition-mezczyzna')), true);
+    const maleHeroCheck = await page.evaluate(() => {
+      const startImg = document.getElementById('heroImgStart');
+      const objPos = getComputedStyle(startImg).objectPosition;
+      const horizPct = parseFloat(objPos.split(/\s+/)[0] || '0');
+      const allStartSrcMatch = [...document.querySelectorAll('img[data-hero-kind="start"]')].every((img) =>
+        (img.getAttribute('src') || '').includes('hero-mezczyzna-start.webp')
+      );
+      return { objPos, horizPct, allStartSrcMatch };
+    });
+    assert.ok(maleHeroCheck.horizPct >= 90, `Masculine hero framing must shift >=90% right so backpack is not clipped, got ${maleHeroCheck.objPos}`);
+    assert.equal(maleHeroCheck.allStartSrcMatch, true, 'All start hero images across slides must switch to hero-mezczyzna-start.webp');
     assert.match(await page.getAttribute('#heroImgStart', 'src'), /hero-mezczyzna-start\.webp/);
     await page.click('#bottomDockNav [data-open-tile="rules"]');
     await page.waitForTimeout(450);
@@ -586,19 +616,42 @@ async function run() {
 
       if (vp.w === 360) {
         const mobHeroMetrics = await p.evaluate(() => {
+          const heroZones = [...document.querySelectorAll('.organizer-page-slide .mock-hero-zone')];
+          const heroImgsCount = document.querySelectorAll('.organizer-page-slide .mock-hero-img').length;
+          const folioInHeroCount = document.querySelectorAll('.mock-hero-zone .mock-folio-chip').length;
+          const rects = heroZones.map((el) => el.getBoundingClientRect());
+          const base = rects[0] || { width: 0, height: 0 };
+          const maxWDelta = rects.length ? Math.max(...rects.map((r) => Math.abs(r.width - base.width))) : 999;
+          const maxHDelta = rects.length ? Math.max(...rects.map((r) => Math.abs(r.height - base.height))) : 999;
           const z = document.querySelector('[data-tile-panel="rules"] .mock-hero-zone').getBoundingClientRect();
           const t = document.querySelector('[data-tile-panel="rules"] .mock-hero-title').getBoundingClientRect();
           const s = document.querySelector('[data-tile-panel="rules"] .mock-hero-sub').getBoundingClientRect();
           return {
+            heroZonesCount: heroZones.length,
+            heroImgsCount,
+            folioInHeroCount,
+            maxWDelta,
+            maxHDelta,
             scrollHeight: document.documentElement.scrollHeight,
             titleRatio: (t.top - z.top) / z.height,
             subRatio: (s.top - z.top) / z.height
           };
         });
+        assert.equal(mobHeroMetrics.heroZonesCount, 12, 'All 12 mobile pages must have .mock-hero-zone');
+        assert.equal(mobHeroMetrics.heroImgsCount, 12, 'All 12 mobile pages must have .mock-hero-img');
+        assert.equal(mobHeroMetrics.folioInHeroCount, 0, 'No .mock-folio-chip allowed inside any hero zone on mobile');
+        assert.ok(mobHeroMetrics.maxWDelta <= 1, `All 12 mobile hero zones must have identical width, delta=${mobHeroMetrics.maxWDelta}`);
+        assert.ok(mobHeroMetrics.maxHDelta <= 1, `All 12 mobile hero zones must have identical height, delta=${mobHeroMetrics.maxHDelta}`);
         assert.ok(mobHeroMetrics.scrollHeight <= 1300, `Mobile Strona 1 should have no large blank gap, scrollHeight=${mobHeroMetrics.scrollHeight}`);
         assert.ok(mobHeroMetrics.titleRatio < 0.2, `Mobile title must sit at top, ratio=${mobHeroMetrics.titleRatio}`);
         assert.ok(mobHeroMetrics.subRatio > 0.58, `Mobile subtitle must sit below face at bottom, ratio=${mobHeroMetrics.subRatio}`);
         await p.screenshot({ path: `${shotDir}/mobile_360_kobieta_9x16.png`, fullPage: false });
+        // Z Biblią za pan brat (Strona 2) on 9:16 phone
+        await openDrawerPanel(p, 'pages');
+        await p.click('#drawerAllTilesGrid button:has-text("Z Biblią za pan brat")');
+        await p.waitForTimeout(450);
+        assert.match(await p.textContent('#focusedTileIndicator'), /Strona 2 \/ 12/);
+        await p.screenshot({ path: `${shotDir}/mobile_360_devotion_9x16.png`, fullPage: false });
         // Biblia ring page on 9:16 phone
         await p.click('#bottomDockNav [data-open-tile="biblePlan"]');
         await p.waitForTimeout(450);
