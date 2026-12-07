@@ -130,7 +130,7 @@ async function run() {
 
     const mainResp = await page.goto(`${baseUrl}/organizer`, { waitUntil: 'domcontentloaded' });
     assert.equal(mainResp.status(), 200);
-    assert.match(mainResp.headers()['x-robots-tag'] || '', /noindex/);
+    assert.doesNotMatch(mainResp.headers()['x-robots-tag'] || '', /noindex/i);
     assert.match(mainResp.headers()['content-security-policy'] || '', /default-src 'self'/);
 
     // Onboarding modal should open on first visit

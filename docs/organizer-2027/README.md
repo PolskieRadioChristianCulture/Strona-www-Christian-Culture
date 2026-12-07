@@ -1,7 +1,7 @@
 # Bliżej Boga 2027 — Dokumentacja wdrożeniowa (`/organizer`)
 
-Gałąź: `feat/organizer-2027`  
-Status: **Gotowe na przegląd / staging — NIE wdrożone na produkcję (`main`) bez akceptacji Dowódcy.**
+Gałąź: `feat/organizer-2027` -> `main`  
+Status: **Zatwierdzone do publikacji produkcyjnej na `https://polskieradio.cc/organizer` i `/Organizer2027`.**
 
 ---
 

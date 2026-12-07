@@ -504,15 +504,12 @@
 # Biblijny Organizer „Bliżej Boga 2027” (/organizer)
 /organizer
   Cache-Control: no-cache, no-store, must-revalidate
-  X-Robots-Tag: noindex, nofollow
 
 /organizer/
   Cache-Control: no-cache, no-store, must-revalidate
-  X-Robots-Tag: noindex, nofollow
 
 /organizer/index.html
   Cache-Control: no-cache, no-store, must-revalidate
-  X-Robots-Tag: noindex, nofollow
 
 /organizer/*.js
   Cache-Control: public, max-age=3600, must-revalidate
