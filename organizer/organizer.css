@@ -1032,6 +1032,10 @@ html.edition-mezczyzna .mock-hero-img.hero-focus-start {
   object-position: 50% 62%;
 }
 
+.mock-hero-img.hero-focus-center {
+  object-position: 50% 50%;
+}
+
 html.edition-kobieta .mock-hero-img.hero-focus-prayer {
   object-position: 50% 45%;
 }

@@ -210,7 +210,9 @@ async function run() {
       const outlineSvgCount = document.querySelectorAll('[data-tile-panel="rules"] .mock-date-icon svg, [data-tile-panel="rules"] .mock-app-badge svg, [data-tile-panel="rules"] .mock-row-ico svg, [data-tile-panel="biblePlan"] .mock-row-ico svg, [data-tile-panel="yearCal"] .mock-dark-row svg').length;
       const startFolioCount = document.querySelectorAll('.mock-hero-zone .mock-folio-chip').length;
       const heroZones = [...document.querySelectorAll('.organizer-page-slide .mock-hero-zone')];
-      const heroImgsCount = document.querySelectorAll('.organizer-page-slide .mock-hero-img').length;
+      const heroImgs = [...document.querySelectorAll('.organizer-page-slide .mock-hero-img')];
+      const heroImgsCount = heroImgs.length;
+      const uniqueHeroCount = new Set(heroImgs.map((i) => i.getAttribute('src'))).size;
       const heroZoneRects = heroZones.map((z) => {
         const r = z.getBoundingClientRect();
         return { w: r.width, h: r.height };
@@ -250,6 +252,7 @@ async function run() {
         startFolioCount,
         heroZonesCount: heroZones.length,
         heroImgsCount,
+        uniqueHeroCount,
         maxHeroWidthDelta,
         maxHeroHeightDelta,
         startHeroOffsetRatio,
@@ -258,6 +261,7 @@ async function run() {
     });
     assert.equal(layoutMetricsDesktop.heroZonesCount, 12, 'All 12 organizer pages must have .mock-hero-zone');
     assert.equal(layoutMetricsDesktop.heroImgsCount, 12, 'All 12 organizer pages must have .mock-hero-img');
+    assert.equal(layoutMetricsDesktop.uniqueHeroCount, 12, 'Kobieca edition must use 12 unique hero graphics (zero duplicates)');
     assert.ok(layoutMetricsDesktop.maxHeroWidthDelta <= 1, `All 12 hero zones must share equal desktop width, delta=${layoutMetricsDesktop.maxHeroWidthDelta}`);
     assert.ok(layoutMetricsDesktop.maxHeroHeightDelta <= 1, `All 12 hero zones must share equal desktop height, delta=${layoutMetricsDesktop.maxHeroHeightDelta}`);
     assert.equal(layoutMetricsDesktop.plusBorderWidth, 0, 'Top-left + should have no circular border');
@@ -411,10 +415,16 @@ async function run() {
       const allStartSrcMatch = [...document.querySelectorAll('img[data-hero-kind="start"]')].every((img) =>
         (img.getAttribute('src') || '').includes('hero-mezczyzna-start.webp')
       );
-      return { objPos, horizPct, allStartSrcMatch };
+      const tasksSrc = document.querySelector('img[data-hero-kind="tasks"]')?.getAttribute('src') || '';
+      const lifeSrc = document.querySelector('img[data-hero-kind="life"]')?.getAttribute('src') || '';
+      const uniqueHeroCount = new Set([...document.querySelectorAll('.organizer-page-slide .mock-hero-img')].map((i) => i.getAttribute('src'))).size;
+      return { objPos, horizPct, allStartSrcMatch, tasksSrc, lifeSrc, uniqueHeroCount };
     });
     assert.ok(maleHeroCheck.horizPct >= 90, `Masculine hero framing must shift >=90% right so backpack is not clipped, got ${maleHeroCheck.objPos}`);
     assert.equal(maleHeroCheck.allStartSrcMatch, true, 'All start hero images across slides must switch to hero-mezczyzna-start.webp');
+    assert.match(maleHeroCheck.tasksSrc, /hero-mezczyzna-nawyki\.webp/);
+    assert.match(maleHeroCheck.lifeSrc, /hero-mezczyzna-wieczor\.webp/);
+    assert.equal(maleHeroCheck.uniqueHeroCount, 12, 'Mezczyzna edition must use 12 unique hero graphics (zero duplicates)');
     assert.match(await page.getAttribute('#heroImgStart', 'src'), /hero-mezczyzna-start\.webp/);
     await page.click('#bottomDockNav [data-open-tile="rules"]');
     await page.waitForTimeout(450);

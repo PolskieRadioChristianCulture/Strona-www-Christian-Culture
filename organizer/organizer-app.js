@@ -15,8 +15,8 @@ import {
   getDailyBiblePlanSlice,
   getSabbathNotice,
   getWarsawClockInfo
-} from './organizer-plan.js?v=20261207_15';
-import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_15';
+} from './organizer-plan.js?v=20261207_16';
+import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_16';
 
 const LOCAL_DAY_PREFIX = 'cc-organizer-2027:day:';
 const LOCAL_MONTH_PREFIX = 'cc-organizer-2027:month:';
@@ -464,6 +464,8 @@ function applyAppearanceAndEdition() {
   const editionImgs = {
     start: isFemale ? '/organizer/assets/hero-kobieta-start.webp' : '/organizer/assets/hero-mezczyzna-start.webp',
     prayer: isFemale ? '/organizer/assets/hero-kobieta-modlitwa.webp' : '/organizer/assets/hero-mezczyzna-modlitwa.webp',
+    tasks: isFemale ? '/organizer/assets/hero-kobieta-nawyki.webp' : '/organizer/assets/hero-mezczyzna-nawyki.webp',
+    life: isFemale ? '/organizer/assets/hero-kobieta-wieczor.webp' : '/organizer/assets/hero-mezczyzna-wieczor.webp',
     goals: isFemale ? '/organizer/assets/hero-kobieta-cele.webp' : '/organizer/assets/hero-mezczyzna-cele.webp'
   };
   document.querySelectorAll('img.mock-hero-img[data-hero-kind]').forEach((img) => {
