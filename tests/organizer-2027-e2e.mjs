@@ -458,6 +458,30 @@ async function run() {
     await page.waitForTimeout(450);
     assert.equal(await page.locator('#pageCalendarGrid .cal-day').count(), 31);
 
+    // Verify Strona 11 (Radio CC): /embed/bar open by default without click-to-load prompt or toggle buttons
+    await openDrawerPanel(page, 'pages');
+    await page.click('#drawerAllTilesGrid button:has-text("Radio Christian Culture 24/7")');
+    await page.waitForTimeout(450);
+    assert.match(await page.textContent('#focusedTileIndicator'), /Strona 11 \/ 12/);
+    const radioSlideState = await page.evaluate(() => {
+      const panel = document.querySelector('[data-tile-panel="radio"]');
+      const wrap = document.getElementById('radioFrameWrap');
+      const iframe = document.getElementById('radioIframe');
+      const text = panel ? panel.textContent : '';
+      return {
+        loadBtnCount: document.querySelectorAll('#btnLoadRadioBar').length,
+        toggleBtnCount: document.querySelectorAll('#btnToggleRadioBar').length,
+        hasForbiddenCopy: /uruchamiany po kliknięciu|Odtwarzacz uruchomiony poniżej|Zwiń odtwarzacz/i.test(text),
+        wrapHidden: wrap ? wrap.hidden : true,
+        iframeSrc: iframe ? iframe.getAttribute('src') || '' : ''
+      };
+    });
+    assert.equal(radioSlideState.loadBtnCount, 0);
+    assert.equal(radioSlideState.toggleBtnCount, 0);
+    assert.equal(radioSlideState.hasForbiddenCopy, false);
+    assert.equal(radioSlideState.wrapHidden, false);
+    assert.match(radioSlideState.iframeSrc, /\/embed\/bar/);
+
     // Open Left standard + drawer trigger (Kobieca = różowy) -> verify pink theme & capture screenshot
     await openDrawerPanel(page, 'account');
     await page.click('#drawerEdKobieta');

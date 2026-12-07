@@ -15,8 +15,8 @@ import {
   getDailyBiblePlanSlice,
   getSabbathNotice,
   getWarsawClockInfo
-} from './organizer-plan.js?v=20261207_17';
-import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_17';
+} from './organizer-plan.js?v=20261207_18';
+import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_18';
 
 const LOCAL_DAY_PREFIX = 'cc-organizer-2027:day:';
 const LOCAL_MONTH_PREFIX = 'cc-organizer-2027:month:';
@@ -2034,20 +2034,6 @@ function wireEvents() {
   });
   document.querySelectorAll('[data-month-field]').forEach((node) => node.addEventListener('input', scheduleSaveMonth));
   document.querySelectorAll('[data-goal-field]').forEach((node) => node.addEventListener('input', scheduleSaveGoals));
-
-  el('btnLoadRadioBar').addEventListener('click', () => {
-    const wrap = el('radioFrameWrap');
-    const iframe = el('radioIframe');
-    if (!iframe.src) iframe.src = '/embed/bar';
-    wrap.hidden = false;
-    el('btnToggleRadioBar').hidden = false;
-    el('btnLoadRadioBar').textContent = 'Odtwarzacz uruchomiony poniżej';
-  });
-  el('btnToggleRadioBar').addEventListener('click', () => {
-    const wrap = el('radioFrameWrap');
-    wrap.hidden = !wrap.hidden;
-    el('btnToggleRadioBar').textContent = wrap.hidden ? 'Rozwiń odtwarzacz' : 'Zwiń odtwarzacz';
-  });
 
   initHeaderRadioControl();
   window.addEventListener('lumina-auth-state', (ev) => {
