@@ -104,13 +104,17 @@ export async function publikujDzien({ root = process.cwd(), data, zapisz = false
     if (fs.existsSync(abs(p)) && md5(fs.readFileSync(abs(p))) !== md5(bufor)) throw new Error(`${p} istnieje z inną treścią — zmieniony obraz dostaje nową nazwę`);
   }
 
-  // ── 4. Czy już opublikowane? ──
+  // ── 4. Czy już opublikowane (albo wcześniej wygenerowane przed północą)? ──
   const sciezki = SCIEZKI_LEKCJI(n);
   if (fs.existsSync(abs(sciezki[0]))) {
-    const obecna = czytaj(root, sciezki[0]).tekst;
-    const wSpisie = SPIS.every((p) => czytaj(root, p).tekst.includes(`<!-- KARTA DZIEŃ ${n} -->`));
-    if (obecna === lekcja && wSpisie) return { status: 'juz-opublikowane', dzien: n, data, pliki: [], ostrzezenia };
-    throw new Error(`Dzień ${n} jest już w repo, ale ${obecna === lekcja ? 'nie we wszystkich 8 plikach spisu' : 'z inną treścią niż paczka'} — sprawdź ręcznie, kto go publikował`);
+    const wszystkieKopieIdentyczne = sciezki.every((p) => fs.existsSync(abs(p)) && czytaj(root, p).tekst === lekcja);
+    const wSpisieWszystkich = SPIS.every((p) => czytaj(root, p).tekst.includes(`<!-- KARTA DZIEŃ ${n} -->`));
+    const wZadnymSpisie = SPIS.every((p) => !czytaj(root, p).tekst.includes(`<!-- KARTA DZIEŃ ${n} -->`));
+    if (wszystkieKopieIdentyczne && wSpisieWszystkich) return { status: 'juz-opublikowane', dzien: n, data, pliki: [], ostrzezenia };
+    if (!(wszystkieKopieIdentyczne && wZadnymSpisie)) {
+      const obecna = czytaj(root, sciezki[0]).tekst;
+      throw new Error(`Dzień ${n} jest już w repo, ale ${obecna === lekcja ? 'częściowo lub niekompletnie w spisie / 4 ścieżkach' : 'z inną treścią niż paczka'} — sprawdź ręcznie, kto go publikował`);
+    }
   }
 
   // ── 5. Nowa treść plików (najpierw w pamięci) ──

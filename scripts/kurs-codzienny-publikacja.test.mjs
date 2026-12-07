@@ -148,3 +148,16 @@ test(`publikacja Dnia ${N}: lekcja ×4, Dzień ${OSTATNI}, 8 plików spisu, wysz
   assert.equal(drugi.status, 'juz-opublikowane');
   assert.deepEqual(migawka(root), po);
 });
+
+test(`publikacja Dnia ${N} z wcześniej wygenerowanymi 4 ścieżkami Clean URL (przed aktywacją w 8 plikach spisu)`, async () => {
+  const { root, lekcjaOst, obrazOst } = kopiaRepo();
+  const dir = paczka(root, lekcjaOst, obrazOst);
+  const htmlPaczki = fs.readFileSync(path.join(dir, 'lekcja.html'), 'utf8');
+  for (const p of SCIEZKI_LEKCJI(N)) {
+    fs.mkdirSync(path.dirname(path.join(root, p)), { recursive: true });
+    fs.writeFileSync(path.join(root, p), htmlPaczki);
+  }
+  const w = await publikujDzien({ root, data: DATA, zapisz: true, teraz: PO_POLNOCY });
+  assert.equal(w.status, 'opublikowano');
+  assert.ok(SPIS.every((p) => fs.readFileSync(path.join(root, p), 'utf8').includes(`<!-- KARTA DZIEŃ ${N} -->`)));
+});
