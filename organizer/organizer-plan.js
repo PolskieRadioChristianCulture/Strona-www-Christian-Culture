@@ -1,0 +1,343 @@
+/**
+ * Bliżej Boga 2027 — Wspólny moduł kalendarza 2027 i rocznego planu czytania Biblii (66 ksiąg / 1189 rozdziałów / 365 dni)
+ * Używany współdzielenie przez: Worker API, Frontend /organizer/ oraz Generator A5 PDF.
+ * Zero sekretów, deterministyczny UTC / Europe/Warsaw.
+ */
+
+export const ORGANIZER_YEAR = 2027;
+export const ORGANIZER_TOTAL_DAYS = 365;
+export const ORGANIZER_TOTAL_CHAPTERS = 1189;
+
+export const MONTH_NAMES_PL = Object.freeze([
+  'Styczeń', 'Luty', 'Marzec', 'Kwiecień', 'Maj', 'Czerwiec',
+  'Lipiec', 'Sierpień', 'Wrzesień', 'Październik', 'Listopad', 'Grudzień'
+]);
+
+export const MONTH_NAMES_GENITIVE_PL = Object.freeze([
+  'stycznia', 'lutego', 'marca', 'kwietnia', 'maja', 'czerwca',
+  'lipca', 'sierpnia', 'września', 'października', 'listopada', 'grudnia'
+]);
+
+export const WEEKDAY_NAMES_PL = Object.freeze([
+  'Niedziela', 'Poniedziałek', 'Wtorek', 'Środa', 'Czwartek', 'Piątek', 'Sobota'
+]);
+
+export const WEEKDAY_SHORT_SUN_FIRST = Object.freeze(['Nd', 'Pn', 'Wt', 'Śr', 'Cz', 'Pt', 'So']);
+
+export const HABIT_LABELS = Object.freeze([
+  'Modlitwa',
+  'Czytanie Biblii',
+  'Czas dla rodziny',
+  'Pomoc bliźniemu',
+  'Aktywność fizyczna',
+  'Dziękczynienie'
+]);
+
+export const ANNUAL_GOAL_FIELDS = Object.freeze([
+  { key: 'faith_god', label: 'Wiara i relacja z Bogiem' },
+  { key: 'family_relations', label: 'Rodzina i relacje' },
+  { key: 'character_health', label: 'Charakter i zdrowie' },
+  { key: 'work_finance', label: 'Praca i finanse' },
+  { key: 'mission_service', label: 'Misja i służba' },
+  { key: 'thanksgiving', label: 'Za co chcę dziękować Bogu?' }
+]);
+
+export const MONTHLY_PLAN_FIELDS = Object.freeze([
+  { key: 'plan_goals', label: 'Najważniejsze cele miesiąca' },
+  { key: 'plan_prayer_service', label: 'Modlitwa i służba' },
+  { key: 'plan_important_dates', label: 'Ważne daty i zobowiązania' }
+]);
+
+export function getMonthlyReflectionQuestions(edition = 'neutral') {
+  const serviceQuestion = edition === 'kobieta'
+    ? 'Jak służyłam innym?'
+    : edition === 'mezczyzna'
+      ? 'Jak służyłem innym?'
+      : 'Jak służyłem / służyłam innym?';
+  return [
+    { key: 'summary_thanks', label: 'Za co dziękuję Bogu?' },
+    { key: 'summary_word', label: 'Czego nauczyło mnie Słowo Boże?' },
+    { key: 'summary_relations', label: 'Jak rozwijały się moje relacje?' },
+    { key: 'summary_service', label: serviceQuestion },
+    { key: 'summary_next_month', label: 'Co chcę zmienić w kolejnym miesiącu?' }
+  ];
+}
+
+// 66 ksiąg kanonu biblijnego (39 ST + 27 NT) z kodami OSIS dla /mojabiblia?book=...&chapter=...
+export const BIBLE_BOOKS_2027 = Object.freeze([
+  ['Rodzaju', 50, 'GEN'],
+  ['Wyjścia', 40, 'EXO'],
+  ['Kapłańska', 27, 'LEV'],
+  ['Liczb', 36, 'NUM'],
+  ['Powtórzonego Prawa', 34, 'DEU'],
+  ['Jozuego', 24, 'JOS'],
+  ['Sędziów', 21, 'JDG'],
+  ['Rut', 4, 'RUT'],
+  ['Pierwsza Samuela', 31, '1SA'],
+  ['Druga Samuela', 24, '2SA'],
+  ['Pierwsza Królewska', 22, '1KI'],
+  ['Druga Królewska', 25, '2KI'],
+  ['Pierwsza Kronik', 29, '1CH'],
+  ['Druga Kronik', 36, '2CH'],
+  ['Ezdrasza', 10, 'EZR'],
+  ['Nehemiasza', 13, 'NEH'],
+  ['Estery', 10, 'EST'],
+  ['Hioba', 42, 'JOB'],
+  ['Psalmów', 150, 'PSA'],
+  ['Przysłów', 31, 'PRO'],
+  ['Koheleta', 12, 'ECC'],
+  ['Pieśń nad Pieśniami', 8, 'SNG'],
+  ['Izajasza', 66, 'ISA'],
+  ['Jeremiasza', 52, 'JER'],
+  ['Lamentacje', 5, 'LAM'],
+  ['Ezechiela', 48, 'EZK'],
+  ['Daniela', 12, 'DAN'],
+  ['Ozeasza', 14, 'HOS'],
+  ['Joela', 3, 'JOL'],
+  ['Amosa', 9, 'AMO'],
+  ['Abdiasza', 1, 'OBA'],
+  ['Jonasza', 4, 'JON'],
+  ['Micheasza', 7, 'MIC'],
+  ['Nahuma', 3, 'NAM'],
+  ['Habakuka', 3, 'HAB'],
+  ['Sofoniasza', 3, 'ZEP'],
+  ['Aggeusza', 2, 'HAG'],
+  ['Zachariasza', 14, 'ZEC'],
+  ['Malachiasza', 4, 'MAL'],
+  ['Ewangelia Mateusza', 28, 'MAT'],
+  ['Ewangelia Marka', 16, 'MRK'],
+  ['Ewangelia Łukasza', 24, 'LUK'],
+  ['Ewangelia Jana', 21, 'JHN'],
+  ['Dzieje Apostolskie', 28, 'ACT'],
+  ['List do Rzymian', 16, 'ROM'],
+  ['Pierwszy List do Koryntian', 16, '1CO'],
+  ['Drugi List do Koryntian', 13, '2CO'],
+  ['List do Galatów', 6, 'GAL'],
+  ['List do Efezjan', 6, 'EPH'],
+  ['List do Filipian', 4, 'PHP'],
+  ['List do Kolosan', 4, 'COL'],
+  ['Pierwszy List do Tesaloniczan', 5, '1TH'],
+  ['Drugi List do Tesaloniczan', 3, '2TH'],
+  ['Pierwszy List do Tymoteusza', 6, '1TI'],
+  ['Drugi List do Tymoteusza', 4, '2TI'],
+  ['List do Tytusa', 3, 'TIT'],
+  ['List do Filemona', 1, 'PHM'],
+  ['List do Hebrajczyków', 13, 'HEB'],
+  ['List Jakuba', 5, 'JAS'],
+  ['Pierwszy List Piotra', 5, '1PE'],
+  ['Drugi List Piotra', 3, '2PE'],
+  ['Pierwszy List Jana', 5, '1JN'],
+  ['Drugi List Jana', 1, '2JN'],
+  ['Trzeci List Jana', 1, '3JN'],
+  ['List Judy', 1, 'JUD'],
+  ['Apokalipsa Jana', 22, 'REV']
+]);
+
+function formatBookDisplayName(rawName, index) {
+  if (index < 39 && rawName !== 'Pieśń nad Pieśniami' && rawName !== 'Lamentacje') {
+    return `Księga ${rawName}`;
+  }
+  return rawName;
+}
+
+export const ALL_BIBLE_CHAPTERS = Object.freeze(
+  BIBLE_BOOKS_2027.flatMap(([rawName, count, osis], idx) => {
+    const displayBook = formatBookDisplayName(rawName, idx);
+    const out = [];
+    for (let ch = 1; ch <= count; ch++) {
+      out.push({ bookIndex: idx, book: displayBook, osis, chapter: ch });
+    }
+    return out;
+  })
+);
+
+export function isValidOrganizerDate(dateStr) {
+  if (typeof dateStr !== 'string') return false;
+  const m = /^(2027)-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.exec(dateStr);
+  if (!m) return false;
+  const year = Number(m[1]);
+  const month = Number(m[2]);
+  const day = Number(m[3]);
+  const d = new Date(Date.UTC(year, month - 1, day));
+  return (
+    d.getUTCFullYear() === year &&
+    d.getUTCMonth() === month - 1 &&
+    d.getUTCDate() === day
+  );
+}
+
+export function isValidOrganizerMonth(monthStr) {
+  return typeof monthStr === 'string' && /^2027-(0[1-9]|1[0-2])$/.test(monthStr);
+}
+
+export function isJanuary2027(dateStr) {
+  return isValidOrganizerDate(dateStr) && dateStr.startsWith('2027-01-');
+}
+
+export function isJanuaryMonth2027(monthStr) {
+  return monthStr === '2027-01';
+}
+
+export function getDaysInMonth2027(monthIndexZeroBased) {
+  if (!Number.isInteger(monthIndexZeroBased) || monthIndexZeroBased < 0 || monthIndexZeroBased > 11) {
+    return 0;
+  }
+  return new Date(Date.UTC(2027, monthIndexZeroBased + 1, 0)).getUTCDate();
+}
+
+export function getMonthFirstWeekdaySunFirst(monthIndexZeroBased) {
+  if (!Number.isInteger(monthIndexZeroBased) || monthIndexZeroBased < 0 || monthIndexZeroBased > 11) {
+    return 0;
+  }
+  return new Date(Date.UTC(2027, monthIndexZeroBased, 1)).getUTCDay();
+}
+
+export function formatOrganizerDate(monthOneBased, dayOfMonth) {
+  return `2027-${String(monthOneBased).padStart(2, '0')}-${String(dayOfMonth).padStart(2, '0')}`;
+}
+
+export function parseOrganizerDate(dateStr) {
+  if (!isValidOrganizerDate(dateStr)) return null;
+  const [y, m, d] = dateStr.split('-').map(Number);
+  const utc = new Date(Date.UTC(y, m - 1, d));
+  const startUtc = Date.UTC(2027, 0, 1);
+  const dayIndex = Math.round((utc.getTime() - startUtc) / 86400000);
+  const weekday = utc.getUTCDay();
+  return {
+    dateStr,
+    year: y,
+    month: m,
+    monthIndex: m - 1,
+    monthKey: `2027-${String(m).padStart(2, '0')}`,
+    day: d,
+    dayIndex,
+    dayNumber: dayIndex + 1,
+    weekday,
+    weekdayName: WEEKDAY_NAMES_PL[weekday],
+    formattedPl: `${WEEKDAY_NAMES_PL[weekday].toLowerCase()}, ${d} ${MONTH_NAMES_GENITIVE_PL[m - 1]} ${y}`,
+    formattedShortPl: `${d} ${MONTH_NAMES_GENITIVE_PL[m - 1]}`
+  };
+}
+
+export function getDayIndex2027(dateStr) {
+  const parsed = parseOrganizerDate(dateStr);
+  return parsed ? parsed.dayIndex : -1;
+}
+
+export function getDateFromDayIndex2027(index) {
+  if (!Number.isInteger(index) || index < 0 || index >= ORGANIZER_TOTAL_DAYS) return null;
+  const utc = new Date(Date.UTC(2027, 0, 1 + index));
+  return formatOrganizerDate(utc.getUTCMonth() + 1, utc.getUTCDate());
+}
+
+export function getDailyBiblePlanSlice(dayIndexOrDate) {
+  let index = typeof dayIndexOrDate === 'number' ? dayIndexOrDate : getDayIndex2027(dayIndexOrDate);
+  if (!Number.isInteger(index) || index < 0 || index >= ORGANIZER_TOTAL_DAYS) {
+    return null;
+  }
+  const total = ALL_BIBLE_CHAPTERS.length;
+  const startIdx = Math.floor((index * total) / ORGANIZER_TOTAL_DAYS);
+  const endIdx = Math.floor(((index + 1) * total) / ORGANIZER_TOTAL_DAYS);
+  const slice = ALL_BIBLE_CHAPTERS.slice(startIdx, endIdx);
+  const groups = [];
+  for (const c of slice) {
+    const last = groups[groups.length - 1];
+    if (last && last.book === c.book) {
+      last.end = c.chapter;
+    } else {
+      groups.push({ book: c.book, osis: c.osis, start: c.chapter, end: c.chapter });
+    }
+  }
+  const text = groups
+    .map((g) => `${g.book} ${g.start}${g.end === g.start ? '' : `–${g.end}`}`)
+    .join(' • ');
+  const first = groups[0] || { osis: 'GEN', start: 1 };
+  return {
+    dayIndex: index,
+    dayNumber: index + 1,
+    chaptersCount: slice.length,
+    groups,
+    text,
+    mojaBibliaUrl: `https://polskieradio.cc/mojabiblia?book=${encodeURIComponent(first.osis)}&chapter=${first.start}`,
+    audioBibleUrl: 'https://polskieradio.cc/audiobible/',
+    bibliaAudioPlUrl: 'https://polskieradio.cc/biblia-audio'
+  };
+}
+
+export function getSabbathNotice(dateStr) {
+  const parsed = parseOrganizerDate(dateStr);
+  if (!parsed) return '';
+  if (parsed.weekday === 5) {
+    return 'Piątek – przygotowanie do szabatu, rozpoczynającego się o zachodzie słońca.';
+  }
+  if (parsed.weekday === 6) {
+    return 'Sobota – szabat do zachodu słońca.';
+  }
+  return '';
+}
+
+export function getWarsawClockInfo(nowMs = Date.now()) {
+  const dt = new Date(nowMs);
+  const datePart = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Europe/Warsaw',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit'
+  }).format(dt);
+  const parts = new Intl.DateTimeFormat('pl-PL', {
+    timeZone: 'Europe/Warsaw',
+    hour: '2-digit',
+    minute: '2-digit',
+    hour12: false
+  }).formatToParts(dt);
+  const hour = Number(parts.find((p) => p.type === 'hour')?.value ?? '12');
+  const minute = Number(parts.find((p) => p.type === 'minute')?.value ?? '0');
+  const timeText = `${String(hour).padStart(2, '0')}:${String(minute).padStart(2, '0')}`;
+  const greeting =
+    hour < 5 ? 'Spokojnej nocy.' :
+      hour < 12 ? 'Dzień dobry.' :
+        hour < 18 ? 'Dobrego popołudnia.' : 'Dobry wieczór.';
+  const dateLabel = new Intl.DateTimeFormat('pl-PL', {
+    timeZone: 'Europe/Warsaw',
+    weekday: 'long',
+    day: 'numeric',
+    month: 'long',
+    year: 'numeric'
+  }).format(dt);
+  return {
+    dateStr: datePart,
+    hour,
+    minute,
+    timeText,
+    greeting,
+    dateLabel
+  };
+}
+
+export function verifyBiblePlanIntegrity() {
+  const booksCount = BIBLE_BOOKS_2027.length;
+  const chaptersTotal = ALL_BIBLE_CHAPTERS.length;
+  const covered = [];
+  for (let i = 0; i < ORGANIZER_TOTAL_DAYS; i++) {
+    const startIdx = Math.floor((i * chaptersTotal) / ORGANIZER_TOTAL_DAYS);
+    const endIdx = Math.floor(((i + 1) * chaptersTotal) / ORGANIZER_TOTAL_DAYS);
+    for (let k = startIdx; k < endIdx; k++) {
+      covered.push(k);
+    }
+  }
+  const uniqueCovered = new Set(covered);
+  const sequential = covered.length === chaptersTotal && uniqueCovered.size === chaptersTotal &&
+    covered.every((v, idx) => v === idx);
+
+  let calendarCount = 0;
+  for (let m = 0; m < 12; m++) {
+    calendarCount += getDaysInMonth2027(m);
+  }
+  return {
+    booksCount,
+    chaptersTotal,
+    daysTotal: calendarCount,
+    is2027NonLeap: calendarCount === 365 && getDaysInMonth2027(1) === 28,
+    sequential1189Coverage: sequential
+  };
+}

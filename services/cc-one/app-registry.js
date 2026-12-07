@@ -60,13 +60,27 @@ export const CC_ONE_SERVICES = Object.freeze([
   { code: '30', id: 'cc-app-registry', name: 'CC App Registry', priority: 'P0', canonicalUrl: '/test/cc-one/', capabilities: ['registry', 'lazy_load', 'event_bus', 'health'] }
 ]);
 
+export const CC_ONE_MODULES = Object.freeze([
+  {
+    id: 'organizer',
+    name: 'Bliżej Boga 2027 — Biblijny Organizer',
+    canonicalUrl: '/organizer',
+    apiBase: '/api/organizer',
+    category: 'formation',
+    januaryOpen: true,
+    yearRequiresPatron: true,
+    capabilities: ['daily_bible_plan_365', 'daily_devotion_link', 'patron_entitlement', 'a5_print_pdf', 'privacy_export_delete']
+  }
+]);
+
 export function getAppRegistryPayload() {
   return {
     schemaVersion: '1.0.0',
     coreVersion: CC_ONE_VERSION,
     assetVersions: CC_ONE_CANONICAL_ASSETS,
     servicesCount: CC_ONE_SERVICES.length,
-    services: CC_ONE_SERVICES
+    services: CC_ONE_SERVICES,
+    modules: CC_ONE_MODULES
   };
 }
 

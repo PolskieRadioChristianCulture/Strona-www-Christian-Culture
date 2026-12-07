@@ -19,6 +19,7 @@ import { handleAppRegistryRequest } from './services/cc-one/app-registry.js';
 import { handleKnowledgeGraphApi } from './services/cc-one/knowledge-graph-service.js';
 import { handleIdentityMe, handleProEntitlementApi } from './services/cc-one/identity-pro-service.js';
 import { handleLuminaFeedApi } from './services/lumina-feed/lumina-feed-d1-service.js';
+import { handleOrganizerApi } from './services/organizer/organizer-service.js';
 
 const BLOCKED_PREFIXES = [
   '/.git/', '/.codex/', '/.cursor/', '/.claude/', '/repozytoria-cc/', '/joma_shared_memory/',
@@ -27,6 +28,7 @@ const BLOCKED_PREFIXES = [
   '/services/', '/migrations/',
   '/scripts/agent-matrix/.matrix_sessions/',
   '/tresci-18plus/',
+  '/organizer/private-assets/',
 ];
 
 const BLOCKED_FILES = new Set([
@@ -1965,6 +1967,46 @@ export default {
     }
     if (url.pathname === '/api/cc-support/entitlement' || url.pathname === '/api/cc-support/entitlement/start-trial') {
       return handleProEntitlementApi(request, env, { verifyToken: (tok) => verifyFirebaseIdToken(tok) });
+    }
+    if (url.pathname.startsWith('/api/organizer/')) {
+      return handleOrganizerApi(request, env, { verifyToken: (tok) => verifyFirebaseIdToken(tok) });
+    }
+    const orgPathLower = url.pathname.toLowerCase().replace(/\/$/, '');
+    if (orgPathLower === '/blizej-boga' || orgPathLower === '/blizej-boga-2027') {
+      const targetUrl = new URL(request.url);
+      targetUrl.pathname = '/organizer';
+      return Response.redirect(targetUrl.toString(), 301);
+    }
+    if (orgPathLower === '/organizer' || orgPathLower === '/organizer/index.html') {
+      if (!['GET', 'HEAD'].includes(request.method)) {
+        return new Response('Method Not Allowed', { status: 405, headers: { Allow: 'GET, HEAD' } });
+      }
+      const assetUrl = new URL(request.url);
+      assetUrl.pathname = '/organizer/index.html';
+      assetUrl.search = '';
+      const assetResp = await env.ASSETS.fetch(new Request(assetUrl.toString(), { method: request.method, headers: { Accept: 'text/html' } }));
+      if (!assetResp || assetResp.status === 404) {
+        return new Response('Not Found', { status: 404, headers: { 'Cache-Control': 'no-store' } });
+      }
+      const orgNonce = crypto.randomUUID().replaceAll('-', '');
+      const rawHtml = request.method === 'HEAD' ? null : await assetResp.text();
+      const orgBody = rawHtml === null
+        ? null
+        : rawHtml
+            .replace('<head>', `<head>\n<meta name="cc-csp-nonce" content="${orgNonce}">`)
+            .replace(/<script>(\s*window\.dataLayer)/, `<script nonce="${orgNonce}">$1`);
+      return new Response(orgBody, {
+        status: 200,
+        headers: {
+          'Content-Type': 'text/html; charset=utf-8',
+          'Cache-Control': 'no-cache, no-store, must-revalidate',
+          'X-Content-Type-Options': 'nosniff',
+          'X-Frame-Options': 'SAMEORIGIN',
+          'Referrer-Policy': 'strict-origin-when-cross-origin',
+          'X-Robots-Tag': 'noindex, nofollow',
+          'Content-Security-Policy': `default-src 'self'; script-src 'self' 'nonce-${orgNonce}' https://www.googletagmanager.com https://www.gstatic.com https://apis.google.com https://accounts.google.com https://*.firebaseapp.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; frame-src 'self' https://accounts.google.com https://*.firebaseapp.com; connect-src 'self' https: wss:; media-src 'self' blob: data: https:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'`
+        }
+      });
     }
     if (url.pathname === '/api/lumina/feed') {
       return handleLuminaFeedApi(request, env, ctx, { verifyToken: (tok) => verifyFirebaseIdToken(tok) });

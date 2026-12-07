@@ -163,6 +163,20 @@
         'Synchronizacja planu nabożeństwa na żywo z rolami RBAC i eksportem wydarzeń .ics',
         'Prywatne intencje modlitewne (aiAllowed: false) i dwustopniowo zatwierdzane cele darów'
       ]
+    },
+    {
+      id: 'organizer',
+      name: 'Bliżej Boga 2027 — Biblijny Organizer PRO',
+      category: 'ai-biblia',
+      tagline: 'Całoroczny biblijny organizer 2027 (luty–grudzień), plan 66 ksiąg i pełne wydanie 396 stron A5 do druku',
+      url: '/organizer',
+      icon: 'fa-solid fa-calendar-check',
+      badge: 'PRO · ORGANIZER',
+      benefits: [
+        'Styczeń 2027 otwarty dla każdego; luty–grudzień dla zweryfikowanych patronów i mecenasów Fundacji CC',
+        'Roczny plan czytania 66 ksiąg (1189 rozdziałów w 365 dni) + powiązanie z Kursem Codziennym i MojaBiblia',
+        'Synchronizacja notatek w chmurze, pełny eksport danych i wydanie 396 stron A5 do druku'
+      ]
     }
   ];
 

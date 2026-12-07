@@ -500,3 +500,26 @@
 
 /data/cc-search-media-index.json*
   Cache-Control: no-cache, must-revalidate
+
+# Biblijny Organizer „Bliżej Boga 2027” (/organizer)
+/organizer
+  Cache-Control: no-cache, no-store, must-revalidate
+  X-Robots-Tag: noindex, nofollow
+
+/organizer/
+  Cache-Control: no-cache, no-store, must-revalidate
+  X-Robots-Tag: noindex, nofollow
+
+/organizer/index.html
+  Cache-Control: no-cache, no-store, must-revalidate
+  X-Robots-Tag: noindex, nofollow
+
+/organizer/*.js
+  Cache-Control: public, max-age=3600, must-revalidate
+
+/organizer/*.css
+  Cache-Control: public, max-age=3600, must-revalidate
+
+/organizer/private-assets/*
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, nofollow, noarchive

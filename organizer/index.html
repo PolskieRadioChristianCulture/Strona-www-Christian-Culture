@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y4EFTVBPE3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config','G-Y4EFTVBPE3',(function(){try{var s=location.search,k='cc_team';if(/[?&]cc_team=1/.test(s))localStorage.setItem(k,'1');if(/[?&]cc_team=0/.test(s))localStorage.removeItem(k);if(localStorage.getItem(k)==='1'||/[?&]in_mcr=1/.test(s)||window.obsstudio)return{traffic_type:'internal'}}catch(e){}return{}})());
+</script><script src="/js/cc-analytics.js?v=20261026_1" defer></script>
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Bliżej Boga 2027 — Biblijny Organizer | Polskie Radio Christian Culture</title>
+  <meta name="description" content="Biblijny organizer Bliżej Boga 2027: plan czytania 66 ksiąg (1189 rozdziałów w 365 dni), rozważania Z Biblią za pan brat, priorytety, nawyki, modlitwa i edycja A5 do druku." />
+  <link rel="canonical" href="https://polskieradio.cc/organizer" />
+  <link rel="icon" type="image/png" href="/app-christian-culture.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pl_PL" />
+  <meta property="og:site_name" content="Christian Culture" />
+  <meta property="og:title" content="Bliżej Boga 2027 — Biblijny Organizer" />
+  <meta property="og:description" content="Z Bogiem planuj. Z Bogiem działaj. Z Bogiem wzrastaj. Styczeń 2027 otwarty dla każdego; pełny rok i wydanie 396 stron A5 dla patronów i mecenasów." />
+  <meta property="og:url" content="https://polskieradio.cc/organizer" />
+  <meta property="og:image" content="https://polskieradio.cc/app-christian-culture.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
+  <link rel="stylesheet" href="/css/cc-mobile-edge.css?v=20261113_edge13" />
+  <link rel="stylesheet" href="/organizer/organizer.css" />
+
+  <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
+  <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
+  <script src="/js/cc-global-auth.js?v=20261116_a007_auth" defer></script>
+  <script src="/js/cc-favorites.js?v=20261120_fav4" defer></script>
+  <script src="/js/cc-mobile-edge.js?v=20261119_gold3" defer></script>
+  <script src="/js/cc-edge-plus.js?v=20261110_edgep2" defer></script>
+  <script src="/components/cc-omni-search.js?v=20261128_1" defer></script>
+  <script src="/js/cc-back-to-top.js?v=20261116_btt5" defer></script>
+  <script src="/js/vendor-qrcode.min.js" defer></script>
+  <script type="module" src="/organizer/organizer-app.js"></script>
+</head>
+<body>
+  <a class="skip-link no-print" href="#mainContent">Przejdź do organizera</a>
+
+  <dialog id="preferencesModal" aria-labelledby="prefTitle">
+    <form id="prefForm" method="dialog">
+      <div class="eyebrow">BIBLIJNY ORGANIZER 2027</div>
+      <h2 id="prefTitle">Dostosuj organizer do siebie</h2>
+      <p>Wybierz edycję oraz motyw kolorystyczny. W każdej chwili możesz zmienić te ustawienia.</p>
+      <fieldset>
+        <legend>Edycja organizera</legend>
+        <div class="choices">
+          <label class="choice-card">
+            <input type="radio" name="edition" value="kobieta" required />
+            <strong>Kobieca</strong><br />
+            <small>Wzrastaj jako uczennica Jezusa.</small>
+          </label>
+          <label class="choice-card">
+            <input type="radio" name="edition" value="mezczyzna" required />
+            <strong>Męska</strong><br />
+            <small>Wzrastaj jako uczeń Jezusa.</small>
+          </label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Wygląd i animacje</legend>
+        <div class="choices">
+          <label class="choice-card">
+            <input type="radio" name="appearance" value="light" checked />
+            <strong>Biały</strong><br /><small>Domyślny wysoki kontrast</small>
+          </label>
+          <label class="choice-card">
+            <input type="radio" name="appearance" value="dark" />
+            <strong>Czarny</strong><br /><small>Tryb nocny</small>
+          </label>
+        </div>
+        <label class="check-wrap" style="margin-top:10px">
+          <input type="checkbox" id="motionPref" />
+          <span>Ogranicz animacje</span>
+        </label>
+      </fieldset>
+      <p><small>Tydzień zawsze rozpoczyna się w niedzielę (Nd) i kończy w sobotę (So). Obie edycje posiadają te same funkcje.</small></p>
+      <div class="quick">
+        <button type="submit" class="primary">Rozpocznij z Bogiem</button>
+        <button type="button" id="closePrefsBtn">Zamknij</button>
+      </div>
+    </form>
+  </dialog>
+
+  <header class="org-header no-print">
+    <a class="org-brand" href="/organizer" aria-label="Bliżej Boga 2027 — strona główna organizera">
+      <img src="/app-christian-culture.png" width="36" height="36" alt="Logo Polskie Radio Christian Culture" />
+      <span class="org-brand-title">
+        <strong>BLIŻEJ <span class="accent">BOGA</span> 2027</strong>
+        <small>Polskie Radio Christian Culture</small>
+      </span>
+    </a>
+    <span class="spacer"></span>
+    <div class="header-right">
+      <button type="button" id="openPreferences">Preferencje</button>
+      <button type="button" id="themeToggle" aria-label="Przełącz motyw biały / czarny">◐ Motyw</button>
+      <button type="button" class="primary" id="authBtn">Zaloguj z Google (LUMINA)</button>
+    </div>
+  </header>
+
+  <nav class="cc-tools no-print" aria-label="Połączone aplikacje Christian Culture">
+    <a href="https://polskieradio.cc/mess" target="_blank" rel="noopener noreferrer">
+      <span class="tool-icon" aria-hidden="true">M</span>
+      <span><strong>LUMI MESS</strong><small>Rozmawiaj i módl się z innymi</small></span>
+    </a>
+    <a href="https://polskieradio.cc/sba/" target="_blank" rel="noopener noreferrer">
+      <span class="tool-icon" aria-hidden="true">B</span>
+      <span><strong>Scrolluj Biblię</strong><small>Odkrywaj Słowo Boże</small></span>
+    </a>
+    <a href="https://polskieradio.cc/ai/aplikacja" target="_blank" rel="noopener noreferrer">
+      <span class="tool-icon" aria-hidden="true">AI</span>
+      <span><strong>AI dla Jezusa</strong><small>Studiuj, planuj i rozwijaj się</small></span>
+    </a>
+    <a href="https://polskieradio.cc/wyszukiwarka" target="_blank" rel="noopener noreferrer">
+      <span class="tool-icon" aria-hidden="true">⌕</span>
+      <span><strong>Wyszukiwarka CC</strong><small>Odkrywaj wartościowe treści</small></span>
+    </a>
+  </nav>
+
+  <main id="mainContent">
+    <section class="hero">
+      <div class="eyebrow">BIBLIJNY ORGANIZER CHRISTIAN CULTURE</div>
+      <h1 id="welcomeHeading">Z Bogiem każdego dnia.</h1>
+      <p id="editionIntro" class="hero-lead">Z Bogiem planuj. Z Bogiem działaj. Z Bogiem wzrastaj.</p>
+      <div class="notice" id="accessNotice" aria-live="polite">
+        Styczeń 2027 jest otwarty dla każdego bez logowania. Dostęp od lutego do grudnia oraz pełne wydanie 396 stron A5 do druku przysługują zweryfikowanym patronom i mecenasom Fundacji Christian Culture.
+      </div>
+      <div class="quick no-print">
+        <button type="button" class="primary" id="startJanuaryBtn">Otwórz styczeń 2027</button>
+        <a class="btn-link" href="#daySection">Moje zadania i modlitwa</a>
+        <a class="btn-link" href="#radioDirectory">Radio CC 24/7</a>
+        <button type="button" id="btnQuickPrintJan">Pobierz PDF A5 — Styczeń</button>
+      </div>
+    </section>
+
+    <section class="import-banner no-print" id="localImportBanner" hidden>
+      <div>
+        <strong>Wykryto lokalne notatki ze stycznia w tej przeglądarce</strong>
+        <p style="margin:4px 0 0"><small>Na urządzeniu wspólnym nie przenosimy ich automatycznie. Czy chcesz skopiować swoje lokalne wpisy ze stycznia na zalogowane konto?</small></p>
+      </div>
+      <div class="quick" style="margin:0">
+        <button type="button" class="primary" id="btnConfirmImportLocal">Przenieś na moje konto</button>
+        <button type="button" id="btnDismissImportLocal">Pomiń</button>
+      </div>
+    </section>
+
+    <section class="card dashboard-card no-print" id="dashboard">
+      <div class="dash-row">
+        <div>
+          <div class="eyebrow">TWÓJ RYTM DNIA (CZAS POLSKI)</div>
+          <h2 id="liveDateHeading">Ładowanie daty i czasu...</h2>
+        </div>
+        <div id="accountBadge" class="day-badge">Gość • Styczeń otwarty</div>
+      </div>
+      <p id="progressText" aria-live="polite" style="margin:10px 0 4px">Postęp nawyków dnia: 0 z 6</p>
+      <div class="progress-track" id="progressTrack" role="progressbar" aria-label="Ukończone nawyki dnia" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </section>
+
+    <div class="view-tabs no-print" role="tablist" aria-label="Widoki organizera">
+      <button type="button" class="view-tab" role="tab" id="tabDay" aria-selected="true" aria-controls="panelDay">Dzień</button>
+      <button type="button" class="view-tab" role="tab" id="tabMonth" aria-selected="false" aria-controls="panelMonth">Plan i refleksja miesiąca</button>
+      <button type="button" class="view-tab" role="tab" id="tabGoals" aria-selected="false" aria-controls="panelGoals">Cele roczne 2027</button>
+      <button type="button" class="view-tab" role="tab" id="tabYearCal" aria-selected="false" aria-controls="panelYearCal">Kalendarz 2027</button>
+      <button type="button" class="view-tab" role="tab" id="tabPrintQr" aria-selected="false" aria-controls="panelPrintQr">Wydanie A5 do druku &amp; QR</button>
+    </div>
+
+    <div class="layout">
+      <aside class="sidebar-stack no-print">
+        <section class="card" aria-label="Kalendarz miesiąca 2027">
+          <div class="cal-nav">
+            <button type="button" id="prevMonthBtn" aria-label="Poprzedni miesiąc">‹</button>
+            <strong id="monthHeading">Styczeń 2027</strong>
+            <button type="button" id="nextMonthBtn" aria-label="Następny miesiąc">›</button>
+          </div>
+          <div class="calendar" id="calendarGrid" role="grid" aria-label="Dni miesiąca"></div>
+          <div class="month-jump-wrap">
+            <label for="monthJump" class="sr-only">Przejdź do miesiąca</label>
+            <select id="monthJump" aria-label="Wybierz miesiąc 2027"></select>
+          </div>
+        </section>
+
+        <section class="card" aria-label="Mecenat Fundacji Christian Culture">
+          <h2>Wspieraj misję</h2>
+          <p>Patroni i mecenasi Fundacji Christian Culture korzystają z całego roku 2027 online i pełnej edycji 396 stron A5 do druku.</p>
+          <div class="quick">
+            <a class="btn-link" href="https://patronite.pl/z/fundacja-christian-culture" target="_blank" rel="noopener noreferrer">Patronite ↗</a>
+            <a class="btn-link" href="https://zrzutka.pl/ChristianCulture" target="_blank" rel="noopener noreferrer">Zrzutka.pl ↗</a>
+            <a class="btn-link" href="https://polskieradio.cc/fundacja" target="_blank" rel="noopener noreferrer">Fundacja CC ↗</a>
+          </div>
+        </section>
+
+        <section class="card" aria-label="Twoje dane i prywatność">
+          <h2>Prywatność i dane</h2>
+          <p><small>Twoje modlitwy i wnioski są prywatne. Nie trafiają do reklam ani analityki i są zapisywane wyłącznie pod Twoim kontem.</small></p>
+          <div class="quick">
+            <button type="button" id="btnExportData">Eksportuj moje dane (JSON)</button>
+            <button type="button" id="btnDeleteDay">Wyczyść dzień</button>
+            <button type="button" class="danger-btn" id="btnDeleteAccountData" hidden>Usuń moje dane z chmury</button>
+          </div>
+        </section>
+      </aside>
+
+      <div class="content-stack" id="daySection">
+        <section class="card" id="lockedCard" hidden>
+          <div class="eyebrow">DOSTĘP CAŁOROCZNY (LUTY–GRUDZIEŃ)</div>
+          <h2>Pełny dostęp dla zweryfikowanych patronów i mecenasów</h2>
+          <p id="lockedReasonText">
+            Wybrany miesiąc znajduje się poza otwartym styczniem. Zaloguj się przez Google (LUMINA), aby serwer zweryfikował Twój status patrona lub mecenasa Fundacji Christian Culture.
+          </p>
+          <div class="quick">
+            <button type="button" class="primary" id="authBtnLocked">Zaloguj z Google (LUMINA)</button>
+            <a class="btn-link" href="https://patronite.pl/z/fundacja-christian-culture" target="_blank" rel="noopener noreferrer">Zostań patronem (Patronite) ↗</a>
+            <a class="btn-link" href="https://zrzutka.pl/ChristianCulture" target="_blank" rel="noopener noreferrer">Zrzutka.pl ↗</a>
+            <button type="button" id="btnBackToJanFromLock">Wróć do otwartego stycznia</button>
+          </div>
+        </section>
+
+        <div id="readOnlyHistoryBanner" class="notice warn" hidden>
+          Tryb wyłącznie do odczytu: przeglądasz własne wcześniej zapisane notatki z tego okresu. Aby znów zapisywać od lutego do grudnia, odnów status patrona/mecenasa.
+        </div>
+
+        <!-- TAB 1: DAY VIEW -->
+        <section id="panelDay" role="tabpanel" aria-labelledby="tabDay">
+          <div class="content-stack">
+            <article class="card">
+              <div class="day-header-bar">
+                <div>
+                  <div class="eyebrow" id="dayDateHeading">Piątek, 1 stycznia 2027</div>
+                  <h2 style="margin:4px 0 0">Moje spotkanie z Bogiem</h2>
+                </div>
+                <span class="day-badge" id="dayCounterBadge">DZIEŃ 001 / 365</span>
+              </div>
+
+              <div id="sabbathNotice" class="notice" hidden></div>
+
+              <h3>Z Biblią za pan brat</h3>
+              <p id="devotionStatusText" aria-live="polite">Ładowanie powiązania z Kursem Codziennym...</p>
+              <p id="devotionLinksWrap" style="margin:6px 0 12px"></p>
+
+              <h3>Roczny plan czytania Biblii (66 ksiąg • 1189 rozdziałów)</h3>
+              <div class="notice">
+                <strong id="biblePlanText">Księga Rodzaju 1–3</strong>
+                <div class="quick" style="margin-top:8px">
+                  <label class="check-wrap">
+                    <input type="checkbox" id="fieldBibleDone" data-field="bibleDone" />
+                    <span>Przeczytane dzisiaj</span>
+                  </label>
+                  <a class="btn-link" id="btnReadMojaBiblia" href="https://polskieradio.cc/mojabiblia?book=GEN&chapter=1" target="_blank" rel="noopener noreferrer">Czytaj w MojaBiblia ↗</a>
+                  <a class="btn-link" href="https://polskieradio.cc/audiobible/" target="_blank" rel="noopener noreferrer">Biblia Audio ↗</a>
+                </div>
+              </div>
+
+              <label class="field-label">
+                <span class="lbl-title">Z Biblią za pan brat • osobiste wnioski</span>
+                <textarea id="fieldReflection" data-field="reflection" maxlength="3000" placeholder="Co Słowo Boże mówi dzisiaj do mojego serca i decyzji?"></textarea>
+              </label>
+
+              <div class="two-col">
+                <label class="field-label">
+                  <span class="lbl-title">Modlitwa</span>
+                  <textarea id="fieldPrayer" data-field="prayer" maxlength="2000" placeholder="Sprawy, osoby i prośby powierzane Bogu..."></textarea>
+                </label>
+                <label class="field-label">
+                  <span class="lbl-title">Za co dziękuję Bogu?</span>
+                  <textarea id="fieldGratitude" data-field="gratitude" maxlength="1500" placeholder="Drobne i wielkie dary dzisiejszego dnia..."></textarea>
+                </label>
+              </div>
+
+              <div class="day-nav no-print">
+                <button type="button" id="previousDayBtn">← Poprzedni dzień</button>
+                <button type="button" id="nextDayBtn">Następny dzień →</button>
+                <button type="button" id="printDayBtn">Drukuj ten dzień (A5)</button>
+              </div>
+            </article>
+
+            <article class="card">
+              <h2>Trzy priorytety dnia</h2>
+              <div id="tasksContainer">
+                <div class="task-row">
+                  <label class="check-wrap" title="Ukończony priorytet 1"><input type="checkbox" data-field="task1Done" aria-label="Priorytet 1 ukończony" /></label>
+                  <input type="text" data-field="task1" maxlength="240" aria-label="Priorytet 1" placeholder="Priorytet 1..." />
+                </div>
+                <div class="task-row">
+                  <label class="check-wrap" title="Ukończony priorytet 2"><input type="checkbox" data-field="task2Done" aria-label="Priorytet 2 ukończony" /></label>
+                  <input type="text" data-field="task2" maxlength="240" aria-label="Priorytet 2" placeholder="Priorytet 2..." />
+                </div>
+                <div class="task-row">
+                  <label class="check-wrap" title="Ukończony priorytet 3"><input type="checkbox" data-field="task3Done" aria-label="Priorytet 3 ukończony" /></label>
+                  <input type="text" data-field="task3" maxlength="240" aria-label="Priorytet 3" placeholder="Priorytet 3..." />
+                </div>
+              </div>
+
+              <h2 style="margin-top:18px">Codzienne nawyki (0–6)</h2>
+              <div class="habits-grid" id="habitsContainer"></div>
+            </article>
+
+            <article class="card">
+              <h2>Rodzina, służba, finanse i rozwój</h2>
+              <label class="field-label">
+                <span class="lbl-title" id="servicePromptLabel">Co dobrego mogę dzisiaj zrobić?</span>
+                <textarea data-field="service" maxlength="1500"></textarea>
+              </label>
+              <div class="two-col">
+                <label class="field-label">
+                  <span class="lbl-title">Rodzina i relacje</span>
+                  <textarea data-field="family" maxlength="1200"></textarea>
+                </label>
+                <label class="field-label">
+                  <span class="lbl-title">Praca i finanse</span>
+                  <textarea data-field="finance" maxlength="1200"></textarea>
+                </label>
+              </div>
+              <div class="two-col">
+                <label class="field-label">
+                  <span class="lbl-title">Rozwój i zdrowie</span>
+                  <textarea data-field="growth" maxlength="1200"></textarea>
+                </label>
+                <label class="field-label">
+                  <span class="lbl-title">Wieczorne podsumowanie</span>
+                  <textarea data-field="evening" maxlength="1500"></textarea>
+                </label>
+              </div>
+            </article>
+
+            <div class="status-bar no-print">
+              <span class="save-status-text" id="saveStatus" aria-live="polite">Gotowy do zapisu lokalnego (styczeń 2027).</span>
+              <button type="button" class="primary" id="btnSaveDayNow">Zapisz dzień teraz</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 2: MONTHLY PLAN & REFLECTION -->
+        <section id="panelMonth" role="tabpanel" aria-labelledby="tabMonth" hidden>
+          <article class="card">
+            <div class="eyebrow">PLAN I REFLEKSJA MIESIĄCA</div>
+            <h2 id="monthlyFormHeading">Styczeń 2027 — Plan i podsumowanie</h2>
+            <p>Zgodne z układami „Plan miesiąca” i „Podsumowanie miesiąca” w wydaniu do druku A5.</p>
+            <label class="field-label">
+              <span class="lbl-title">Najważniejsze cele miesiąca</span>
+              <textarea data-month-field="planGoals" maxlength="1500"></textarea>
+            </label>
+            <label class="field-label">
+              <span class="lbl-title">Modlitwa i służba</span>
+              <textarea data-month-field="planPrayerService" maxlength="1500"></textarea>
+            </label>
+            <label class="field-label">
+              <span class="lbl-title">Ważne daty i zobowiązania</span>
+              <textarea data-month-field="planImportantDates" maxlength="1500"></textarea>
+            </label>
+            <hr style="border:0;border-top:1px solid var(--line);margin:18px 0" />
+            <h3>Podsumowanie miesiąca • refleksja</h3>
+            <label class="field-label">
+              <span class="lbl-title">Za co dziękuję Bogu?</span>
+              <textarea data-month-field="summaryThanks" maxlength="1500"></textarea>
+            </label>
+            <label class="field-label">
+              <span class="lbl-title">Czego nauczyło mnie Słowo Boże?</span>
+              <textarea data-month-field="summaryWord" maxlength="1500"></textarea>
+            </label>
+            <label class="field-label">
+              <span class="lbl-title">Jak rozwijały się moje relacje?</span>
+              <textarea data-month-field="summaryRelations" maxlength="1500"></textarea>
+            </label>
+            <label class="field-label">
+              <span class="lbl-title" id="monthlyServiceQuestionLabel">Jak służyłem / służyłam innym?</span>
+              <textarea data-month-field="summaryService" maxlength="1500"></textarea>
+            </label>
+            <label class="field-label">
+              <span class="lbl-title">Co chcę zmienić w kolejnym miesiącu?</span>
+              <textarea data-month-field="summaryNextMonth" maxlength="1500"></textarea>
+            </label>
+            <div class="status-bar no-print" style="margin-top:14px">
+              <span class="save-status-text" id="monthSaveStatus" aria-live="polite">Zmiany zapisują się automatycznie.</span>
+              <button type="button" class="primary" id="btnSaveMonthNow">Zapisz miesiąc</button>
+            </div>
+          </article>
+        </section>
+
+        <!-- TAB 3: ANNUAL GOALS 2027 -->
+        <section id="panelGoals" role="tabpanel" aria-labelledby="tabGoals" hidden>
+          <article class="card">
+            <div class="eyebrow">CELE ROCZNE 2027</div>
+            <h2>Moje cele na 2027 rok</h2>
+            <p>Sześć filarów wzrostu z początku wydania drukowanego.</p>
+            <div class="two-col">
+              <label class="field-label">
+                <span class="lbl-title">Wiara i relacja z Bogiem</span>
+                <textarea data-goal-field="faith_god" maxlength="1500"></textarea>
+              </label>
+              <label class="field-label">
+                <span class="lbl-title">Rodzina i relacje</span>
+                <textarea data-goal-field="family_relations" maxlength="1500"></textarea>
+              </label>
+              <label class="field-label">
+                <span class="lbl-title">Charakter i zdrowie</span>
+                <textarea data-goal-field="character_health" maxlength="1500"></textarea>
+              </label>
+              <label class="field-label">
+                <span class="lbl-title">Praca i finanse</span>
+                <textarea data-goal-field="work_finance" maxlength="1500"></textarea>
+              </label>
+              <label class="field-label">
+                <span class="lbl-title">Misja i służba</span>
+                <textarea data-goal-field="mission_service" maxlength="1500"></textarea>
+              </label>
+              <label class="field-label">
+                <span class="lbl-title">Za co chcę dziękować Bogu?</span>
+                <textarea data-goal-field="thanksgiving" maxlength="1500"></textarea>
+              </label>
+            </div>
+            <div class="status-bar no-print" style="margin-top:14px">
+              <span class="save-status-text" id="goalsSaveStatus" aria-live="polite">Gotowe.</span>
+              <button type="button" class="primary" id="btnSaveGoalsNow">Zapisz cele roczne</button>
+            </div>
+          </article>
+        </section>
+
+        <!-- TAB 4: ANNUAL CALENDAR 2027 -->
+        <section id="panelYearCal" role="tabpanel" aria-labelledby="tabYearCal" hidden>
+          <article class="card">
+            <div class="eyebrow">KALENDARZ ROCZNY</div>
+            <h2>2027 (365 dni • tydzień Nd–So)</h2>
+            <p>Kliknij dowolny miesiąc, aby otworzyć go w kalendarzu po lewej stronie.</p>
+            <div class="annual-grid" id="annualCalendarGrid"></div>
+          </article>
+        </section>
+
+        <!-- TAB 5: PRINT PDF A5 & QR CATALOG -->
+        <section id="panelPrintQr" role="tabpanel" aria-labelledby="tabPrintQr" hidden>
+          <article class="card">
+            <div class="eyebrow">EDYCJA DO DRUKU A5</div>
+            <h2>Wersja A5 (148 × 210 mm) do druku dwustronnego</h2>
+            <p>Druk dwustronny z obrotem po długiej krawędzi. Zaprojektowany spójnie z układem papierowym organizera „Bliżej Boga 2027”.</p>
+            <div class="quick">
+              <a class="btn-link btn-primary" href="/api/organizer/print-pdf?scope=january" target="_blank" rel="noopener noreferrer">Pobierz Styczeń 2027 PDF (A5, otwarte) ↗</a>
+              <button type="button" id="btnDownloadFullPdf">Pobierz pełne wydanie 396 stron PDF (A5, patroni) ↗</button>
+            </div>
+            <p id="pdfAccessStatus" style="margin-top:10px;color:var(--muted)"><small>Pełne wydanie 396 stron zawiera cały rok 2027 (12 miesięcy, 365 stron dziennych oraz kody QR) i wymaga zalogowania jako zweryfikowany patron lub mecenas.</small></p>
+          </article>
+
+          <article class="card" style="margin-top:16px" id="qrSection">
+            <div class="eyebrow">EKOSYSTEM CHRISTIAN CULTURE</div>
+            <h2>Zeskanuj i korzystaj — kody QR</h2>
+            <div class="qr-grid" id="qrGrid"></div>
+          </article>
+        </section>
+      </div>
+    </div>
+
+    <section class="card no-print" id="radioDirectory" style="margin-top:20px">
+      <h2>Radio Christian Culture • 24/7</h2>
+      <p>Trzy stacje w oficjalnym odtwarzaczu CC uruchamianym po kliknięciu. Pełny katalog sześciu kanałów znajdziesz w CC Lite oraz odtwarzaczu Player.</p>
+      <div class="quick" style="margin-bottom:10px">
+        <button type="button" class="primary" id="btnLoadRadioBar">Uruchom odtwarzacz radia CC (/embed/bar)</button>
+        <button type="button" id="btnToggleRadioBar" hidden>Zwiń odtwarzacz</button>
+      </div>
+      <div class="radio-frame-wrap" id="radioFrameWrap" hidden>
+        <iframe id="radioIframe" class="radio-frame" title="Oficjalny odtwarzacz Polskie Radio Christian Culture" allow="autoplay"></iframe>
+      </div>
+      <div class="modules">
+        <a href="https://cclite.pl/" target="_blank" rel="noopener noreferrer"><strong>Polskie Radio CC</strong><br /><small>Polskie audycje · CC Lite ↗</small></a>
+        <a href="https://cclite.pl/" target="_blank" rel="noopener noreferrer"><strong>Christian Culture Global</strong><br /><small>Radio międzynarodowe · CC Lite ↗</small></a>
+        <a href="https://cclite.pl/" target="_blank" rel="noopener noreferrer"><strong>Biblia Audio PL</strong><br /><small>Biblia czytana · CC Lite ↗</small></a>
+        <a href="https://cclite.pl/" target="_blank" rel="noopener noreferrer"><strong>Global Audio Bible</strong><br /><small>Biblia po angielsku · CC Lite ↗</small></a>
+        <a href="https://cclite.pl/" target="_blank" rel="noopener noreferrer"><strong>Instrumental Worship</strong><br /><small>Muzyka instrumentalna · CC Lite ↗</small></a>
+        <a href="https://cclite.pl/" target="_blank" rel="noopener noreferrer"><strong>Biblia Śpiewana</strong><br /><small>Słowo w muzyce · CC Lite ↗</small></a>
+      </div>
+      <p style="margin-top:12px"><a href="https://polskieradio.cc/player" target="_blank" rel="noopener noreferrer">Rozszerzony odtwarzacz i wszystkie kanały ↗</a></p>
+    </section>
+
+    <section class="card no-print" id="ecosystem" style="margin-top:20px">
+      <h2>Twój ekosystem Christian Culture</h2>
+      <div class="modules">
+        <a href="https://polskieradio.cc" target="_blank" rel="noopener noreferrer"><strong>Polskie Radio CC</strong><br /><small>Słuchaj i wzrastaj</small></a>
+        <a href="https://polskieradio.cc/audiobible/" target="_blank" rel="noopener noreferrer"><strong>Biblia Audio</strong><br /><small>Słuchaj Słowa Bożego</small></a>
+        <a href="https://polskieradio.cc/sba/" target="_blank" rel="noopener noreferrer"><strong>Scrolluj Biblię</strong><br /><small>Odkrywaj Pismo Święte</small></a>
+        <a href="https://polskieradio.cc/ai/aplikacja" target="_blank" rel="noopener noreferrer"><strong>AI dla Jezusa</strong><br /><small>Narzędzia wspierające misję</small></a>
+        <a href="https://polskieradio.cc/fundacja" target="_blank" rel="noopener noreferrer"><strong>Fundacja CC</strong><br /><small>Przyłóż rękę do dobrego dzieła</small></a>
+        <a href="https://polskieradio.cc/mess" target="_blank" rel="noopener noreferrer"><strong>LUMI MESS</strong><br /><small>Rozmawiaj i módl się z innymi</small></a>
+        <a href="https://polskieradio.cc/wyszukiwarka" target="_blank" rel="noopener noreferrer"><strong>Wyszukiwarka CC</strong><br /><small>Odkrywaj wartościowe treści</small></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="org-footer no-print">
+    <span><strong>Polskie Radio Christian Culture</strong> | <a href="https://polskieradio.cc">polskieradio.cc</a></span>
+    <span style="color:var(--muted)"><small>Biblijny Organizer „Bliżej Boga 2027”</small></span>
+  </footer>
+</body>
+</html>

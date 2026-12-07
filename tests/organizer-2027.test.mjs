@@ -1,0 +1,520 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import vm from 'node:vm';
+import { PDFDocument } from 'pdf-lib';
+
+import {
+  BIBLE_BOOKS_2027,
+  ALL_BIBLE_CHAPTERS,
+  getDaysInMonth2027,
+  getMonthFirstWeekdaySunFirst,
+  formatOrganizerDate,
+  isValidOrganizerDate,
+  isValidOrganizerMonth,
+  parseOrganizerDate,
+  getDateFromDayIndex2027,
+  getDailyBiblePlanSlice,
+  getSabbathNotice,
+  getWarsawClockInfo,
+  verifyBiblePlanIntegrity
+} from '../organizer/organizer-plan.js';
+import { ECOSYSTEM_QR_ITEMS, buildQrSvgString } from '../organizer/organizer-qr.js';
+import { handleOrganizerApi } from '../services/organizer/organizer-service.js';
+import worker from '../_worker.js';
+
+const ROOT = process.cwd();
+
+function loadQrCtor() {
+  const src = fs.readFileSync(path.join(ROOT, 'js', 'vendor-qrcode.min.js'), 'utf8');
+  const ctx = {
+    window: {},
+    navigator: { userAgent: 'node' },
+    document: { documentElement: { tagName: 'HTML' }, createElement: () => ({ style: {} }) }
+  };
+  vm.runInNewContext(src + '; globalThis.__QR = QRCode;', ctx);
+  return ctx.__QR;
+}
+
+function createMemoryOrganizerD1() {
+  const support = []; // { id, source, source_event_id, supporter_uid, evidence_ref, confirmed_by, confirmed_at, revoked }
+  const grants = new Map();
+  const trials = new Map();
+  const prefs = new Map();
+  const entries = new Map(); // `${uid}|${date}`
+  const goals = new Map();
+  const monthly = new Map(); // `${uid}|${month}`
+  const auditLogs = [];
+
+  return {
+    support,
+    grants,
+    trials,
+    prefs,
+    entries,
+    goals,
+    monthly,
+    auditLogs,
+    prepare(sql) {
+      return {
+        bind(...args) {
+          return {
+            async first() {
+              if (sql.includes('FROM organizer_patron_grants')) {
+                return grants.get(args[0]) || null;
+              }
+              if (sql.includes('FROM organizer_user_prefs')) {
+                return prefs.get(args[0]) || null;
+              }
+              if (sql.includes('FROM organizer_goals')) {
+                return goals.get(args[0]) || null;
+              }
+              if (sql.includes('FROM organizer_monthly')) {
+                return monthly.get(`${args[0]}|${args[1]}`) || null;
+              }
+              if (sql.includes('FROM organizer_entries') && sql.includes('entry_date = ?')) {
+                return entries.get(`${args[0]}|${args[1]}`) || null;
+              }
+              if (sql.includes('FROM cc_pro_trials')) {
+                return trials.get(args[0]) || null;
+              }
+              return null;
+            },
+            async all() {
+              if (sql.includes('FROM cc_verified_support')) {
+                const uid = args[0];
+                return {
+                  results: support.filter((r) => r.supporter_uid === uid).reverse()
+                };
+              }
+              if (sql.includes('FROM organizer_entries') && sql.includes('LIKE ?')) {
+                const uid = args[0];
+                const prefix = String(args[1]).replace(/%$/, '');
+                const res = [...entries.values()]
+                  .filter((r) => r.uid === uid && r.entry_date.startsWith(prefix))
+                  .sort((a, b) => a.entry_date.localeCompare(b.entry_date));
+                return { results: res };
+              }
+              if (sql.includes('FROM organizer_entries')) {
+                const uid = args[0];
+                const res = [...entries.values()]
+                  .filter((r) => r.uid === uid)
+                  .sort((a, b) => a.entry_date.localeCompare(b.entry_date));
+                return { results: res };
+              }
+              if (sql.includes('FROM organizer_monthly')) {
+                const uid = args[0];
+                const res = [...monthly.values()]
+                  .filter((r) => r.uid === uid)
+                  .sort((a, b) => a.month_key.localeCompare(b.month_key));
+                return { results: res };
+              }
+              return { results: [] };
+            },
+            async run() {
+              if (sql.includes('INSERT INTO organizer_user_prefs')) {
+                const [uid, edition, theme, motion, onboarding_done, updated_at] = args;
+                prefs.set(uid, { uid, edition, theme, motion, onboarding_done, updated_at });
+                return { success: true };
+              }
+              if (sql.includes('INSERT INTO organizer_goals')) {
+                const [uid, faith_god, family_relations, character_health, work_finance, mission_service, thanksgiving, updated_at] = args;
+                goals.set(uid, { uid, faith_god, family_relations, character_health, work_finance, mission_service, thanksgiving, updated_at });
+                return { success: true };
+              }
+              if (sql.includes('INSERT INTO organizer_monthly')) {
+                const [uid, month_key, plan_goals, plan_prayer_service, plan_important_dates, summary_thanks, summary_word, summary_relations, summary_service, summary_next_month, updated_at] = args;
+                monthly.set(`${uid}|${month_key}`, { uid, month_key, plan_goals, plan_prayer_service, plan_important_dates, summary_thanks, summary_word, summary_relations, summary_service, summary_next_month, updated_at });
+                return { success: true };
+              }
+              if (sql.includes('INSERT INTO organizer_entries')) {
+                const [uid, entry_date, bible_done, reflection, prayer, gratitude, task1, task1_done, task2, task2_done, task3, task3_done, habits_json, service_note, family_note, finance_note, growth_note, evening_note, updated_at] = args;
+                entries.set(`${uid}|${entry_date}`, {
+                  uid, entry_date, bible_done, reflection, prayer, gratitude,
+                  task1, task1_done, task2, task2_done, task3, task3_done,
+                  habits_json, service_note, family_note, finance_note, growth_note, evening_note, updated_at
+                });
+                return { success: true };
+              }
+              if (sql.includes('INSERT INTO cc_verified_support')) {
+                const [source, source_event_id, supporter_uid, evidence_ref, confirmed_by, confirmed_at] = args;
+                support.push({ id: support.length + 1, source, source_event_id, supporter_uid, evidence_ref, confirmed_by, confirmed_at, revoked: 0 });
+                return { success: true };
+              }
+              if (sql.includes('UPDATE cc_verified_support SET revoked = 1')) {
+                for (const row of support) {
+                  if (row.supporter_uid === args[0]) row.revoked = 1;
+                }
+                return { success: true };
+              }
+              if (sql.includes('INSERT INTO organizer_patron_grants')) {
+                const isRevoke = sql.includes('1, ?, ?, ?') || sql.includes('SET revoked = 1');
+                const [uid, tier, source, expires_at, notes, granted_by, updated_at] = args;
+                grants.set(uid, { uid, tier, source, expires_at, revoked: isRevoke ? 1 : 0, notes, granted_by, updated_at });
+                return { success: true };
+              }
+              if (sql.includes('DELETE FROM organizer_entries')) {
+                for (const k of [...entries.keys()]) if (k.startsWith(args[0] + '|')) entries.delete(k);
+                return { success: true };
+              }
+              if (sql.includes('DELETE FROM organizer_monthly')) {
+                for (const k of [...monthly.keys()]) if (k.startsWith(args[0] + '|')) monthly.delete(k);
+                return { success: true };
+              }
+              if (sql.includes('DELETE FROM organizer_goals')) {
+                goals.delete(args[0]);
+                return { success: true };
+              }
+              if (sql.includes('DELETE FROM organizer_user_prefs')) {
+                prefs.delete(args[0]);
+                return { success: true };
+              }
+              if (sql.includes('INSERT INTO cc_pro_audit_log')) {
+                auditLogs.push(args);
+                return { success: true };
+              }
+              return { success: true };
+            }
+          };
+        }
+      };
+    }
+  };
+}
+
+test('Calendar 2027 & 66-book / 1189-chapter Bible plan integrity (365 non-leap days, Nd–So)', () => {
+  const integrity = verifyBiblePlanIntegrity();
+  assert.equal(integrity.booksCount, 66);
+  assert.equal(integrity.chaptersTotal, 1189);
+  assert.equal(integrity.daysTotal, 365);
+  assert.equal(integrity.is2027NonLeap, true);
+  assert.equal(integrity.sequential1189Coverage, true);
+
+  assert.equal(BIBLE_BOOKS_2027.length, 66);
+  assert.equal(ALL_BIBLE_CHAPTERS.length, 1189);
+
+  // Month lengths & day boundaries (Jan 31 -> Feb 1 -> Feb 28 -> Mar 1 -> Dec 31)
+  assert.equal(getDaysInMonth2027(0), 31);
+  assert.equal(getDaysInMonth2027(1), 28);
+  assert.equal(getDaysInMonth2027(11), 31);
+  assert.equal(isValidOrganizerDate('2027-02-28'), true);
+  assert.equal(isValidOrganizerDate('2027-02-29'), false);
+  assert.equal(isValidOrganizerDate('2027-04-31'), false);
+  assert.equal(isValidOrganizerDate('2026-12-31'), false);
+  assert.equal(isValidOrganizerDate('2028-01-01'), false);
+  assert.equal(isValidOrganizerMonth('2027-01'), true);
+  assert.equal(isValidOrganizerMonth('2027-13'), false);
+
+  // Jan 1, 2027 is Friday (5) in Nd(0)..So(6)
+  assert.equal(getMonthFirstWeekdaySunFirst(0), 5);
+  assert.equal(parseOrganizerDate('2027-01-01').dayNumber, 1);
+  assert.equal(parseOrganizerDate('2027-01-31').dayIndex + 1, 31);
+  assert.equal(parseOrganizerDate('2027-02-01').dayNumber, 32);
+  assert.equal(parseOrganizerDate('2027-12-31').dayNumber, 365);
+
+  // Check all 365 days sequentially + Sabbath messages
+  for (let i = 0; i < 365; i++) {
+    const dStr = getDateFromDayIndex2027(i);
+    assert.ok(isValidOrganizerDate(dStr), `Missing day ${i}`);
+    const slice = getDailyBiblePlanSlice(i);
+    assert.ok(slice && slice.chaptersCount >= 1 && slice.text.length > 0, `Empty slice on day ${i}`);
+    const wd = parseOrganizerDate(dStr).weekday;
+    const sab = getSabbathNotice(dStr);
+    if (wd === 5) assert.match(sab, /przygotowanie do szabatu/i);
+    else if (wd === 6) assert.match(sab, /szabat do zachodu/i);
+    else assert.equal(sab, '');
+  }
+
+  assert.equal(getDailyBiblePlanSlice(0).text, 'Księga Rodzaju 1–3');
+  assert.ok(getDailyBiblePlanSlice(364).text.includes('Apokalipsa Jana'));
+  assert.ok(getDailyBiblePlanSlice(364).text.endsWith('22'));
+
+  // Europe/Warsaw greeting windows
+  assert.equal(getWarsawClockInfo(Date.parse('2027-01-15T01:00:00Z')).greeting, 'Spokojnej nocy.');
+  assert.equal(getWarsawClockInfo(Date.parse('2027-01-15T07:00:00Z')).greeting, 'Dzień dobry.');
+  assert.equal(getWarsawClockInfo(Date.parse('2027-01-15T13:00:00Z')).greeting, 'Dobrego popołudnia.');
+  assert.equal(getWarsawClockInfo(Date.parse('2027-01-15T19:00:00Z')).greeting, 'Dobry wieczór.');
+});
+
+test('QR SVGs keep exact 4-module quiet zone and all 10 ecosystem URLs', () => {
+  const QRCodeCtor = loadQrCtor();
+  assert.equal(ECOSYSTEM_QR_ITEMS.length, 10);
+  for (const item of ECOSYSTEM_QR_ITEMS) {
+    const svg = buildQrSvgString(item.url, { QRCodeCtor, quietZone: 4 });
+    const vb = /viewBox="0 0 (\d+) (\d+)"/.exec(svg);
+    assert.ok(vb, `Missing viewBox on QR ${item.id}`);
+    const total = Number(vb[1]);
+    assert.equal(total, Number(vb[2]));
+    const rects = [...svg.matchAll(/<rect x="(\d+)" y="(\d+)" width="(\d+)" height="1"\/>/g)];
+    assert.ok(rects.length > 20, `Empty QR rects for ${item.id}`);
+    for (const [, xStr, yStr, wStr] of rects) {
+      const x = Number(xStr), y = Number(yStr), w = Number(wStr);
+      assert.ok(x >= 4 && x + w <= total - 4, `Quiet zone violated horizontally for ${item.id}`);
+      assert.ok(y >= 4 && y + 1 <= total - 4, `Quiet zone violated vertically for ${item.id}`);
+    }
+  }
+});
+
+test('Security, auth, paywall, IDOR, CSRF, export, delete & expiry/revocation enforcement', async () => {
+  const db = createMemoryOrganizerD1();
+  const env = {
+    AI_OWNER_UID: 'uid_owner_001',
+    CC_PRO_SIGNING_SECRET: 'test-organizer-secret-2027'
+  };
+
+  // Seed a non-patron with a 7-day trial in cc_pro_trials to prove trial NEVER unlocks Feb–Dec
+  db.trials.set('uid_free_trial', {
+    uid: 'uid_free_trial',
+    started_at: '2027-01-10T00:00:00Z',
+    expires_at: '2027-01-17T00:00:00Z',
+    source_app: 'wspieramto'
+  });
+
+  const verifyToken = async (tok) => {
+    if (tok === 'tok_owner') return { sub: 'uid_owner_001', email: 'nazirczarkes@gmail.com', email_verified: true, aud: 'lumina-cc', iss: 'https://securetoken.google.com/lumina-cc', name: 'Cezary' };
+    if (tok === 'tok_free') return { sub: 'uid_free_trial', email: 'free@example.com', email_verified: true, aud: 'lumina-cc', iss: 'https://securetoken.google.com/lumina-cc', name: 'Jan' };
+    if (tok === 'tok_patron') return { sub: 'uid_patron_1', email: 'patron@example.com', email_verified: true, aud: 'lumina-cc', iss: 'https://securetoken.google.com/lumina-cc', name: 'Anna' };
+    if (tok === 'tok_other_patron') return { sub: 'uid_patron_2', email: 'other@example.com', email_verified: true, aud: 'lumina-cc', iss: 'https://securetoken.google.com/lumina-cc', name: 'Piotr' };
+    return null;
+  };
+
+  const fetchAsset = async (assetUrl) => {
+    const pathname = new URL(assetUrl).pathname;
+    if (pathname === '/data/daily-course-push.json') {
+      return new Response(JSON.stringify({ lessons: [] }), { status: 200, headers: { 'Content-Type': 'application/json' } });
+    }
+    if (pathname === '/organizer/blizej-boga-2027-styczen-a5.pdf' || pathname === '/organizer/private-assets/blizej-boga-2027-pelny-a5.pdf') {
+      return new Response('%PDF-1.4\n%test', { status: 200, headers: { 'Content-Type': 'application/pdf' } });
+    }
+    return new Response('Not Found', { status: 404 });
+  };
+
+  let nowMs = Date.parse('2027-01-12T10:00:00Z');
+  const call = (req) => handleOrganizerApi(req, env, { db, verifyToken, fetchAsset, nowMs });
+
+  // 1. Anonymous rules
+  const anonBoot = await (await call(new Request('https://polskieradio.cc/api/organizer/bootstrap'))).json();
+  assert.equal(anonBoot.authenticated, false);
+  assert.equal(anonBoot.access.hasYearAccess, false);
+  assert.equal(anonBoot.csrfToken, '');
+
+  assert.equal((await call(new Request('https://polskieradio.cc/api/organizer/entries?month=2027-01'))).status, 200);
+  assert.equal((await call(new Request('https://polskieradio.cc/api/organizer/entries?month=2027-02'))).status, 403);
+  assert.equal((await call(new Request('https://polskieradio.cc/api/organizer/day?date=2027-12-31'))).status, 403);
+  assert.equal((await call(new Request('https://polskieradio.cc/api/organizer/print-pdf?scope=january'))).status, 200);
+  assert.equal((await call(new Request('https://polskieradio.cc/api/organizer/print-pdf?scope=year'))).status, 401);
+  assert.equal((await call(new Request('https://polskieradio.cc/api/organizer/day?date=2027-01-01', {
+    method: 'PUT',
+    headers: { Origin: 'https://polskieradio.cc', 'Content-Type': 'application/json' },
+    body: JSON.stringify({ reflection: 'x' })
+  }))).status, 401);
+
+  // 2. Direct worker protection against /organizer/private-assets/
+  let assetReads = 0;
+  const blockedRes = await worker.fetch(
+    new Request('https://polskieradio.cc/organizer/private-assets/blizej-boga-2027-pelny-a5.pdf'),
+    { ASSETS: { fetch() { assetReads++; return new Response('nope'); } } },
+    {}
+  );
+  assert.equal(blockedRes.status, 404);
+  assert.equal(assetReads, 0);
+
+  // 3. Regular user with trial: January allowed, Feb–Dec & year PDF strictly 403
+  const freeBoot = await (await call(new Request('https://polskieradio.cc/api/organizer/bootstrap', {
+    headers: { Authorization: 'Bearer tok_free' }
+  }))).json();
+  assert.equal(freeBoot.authenticated, true);
+  assert.equal(freeBoot.access.hasYearAccess, false);
+  assert.equal(freeBoot.access.tier, 'free');
+
+  assert.equal((await call(new Request('https://polskieradio.cc/api/organizer/day?date=2027-01-05', {
+    method: 'PUT',
+    headers: {
+      Authorization: 'Bearer tok_free',
+      Origin: 'https://polskieradio.cc',
+      'X-CC-CSRF': freeBoot.csrfToken,
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify({ reflection: 'Moja notatka ze stycznia' })
+  }))).status, 200);
+
+  // Cross-origin & invalid CSRF rejected
+  assert.equal((await call(new Request('https://polskieradio.cc/api/organizer/day?date=2027-01-05', {
+    method: 'PUT',
+    headers: {
+      Authorization: 'Bearer tok_free',
+      Origin: 'https://evil.example',
+      'X-CC-CSRF': freeBoot.csrfToken,
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify({ reflection: 'evil' })
+  }))).status, 403);
+
+  assert.equal((await call(new Request('https://polskieradio.cc/api/organizer/day?date=2027-01-05', {
+    method: 'PUT',
+    headers: {
+      Authorization: 'Bearer tok_free',
+      Origin: 'https://polskieradio.cc',
+      'X-CC-CSRF': 'forged_csrf_token_0000000000',
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify({ reflection: 'evil' })
+  }))).status, 403);
+
+  // Non-patron cannot write or read Feb–Dec or download full year PDF
+  assert.equal((await call(new Request('https://polskieradio.cc/api/organizer/day?date=2027-02-01', {
+    method: 'PUT',
+    headers: {
+      Authorization: 'Bearer tok_free',
+      Origin: 'https://polskieradio.cc',
+      'X-CC-CSRF': freeBoot.csrfToken,
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify({ reflection: 'bypass', tier: 'patron' })
+  }))).status, 403);
+
+  assert.equal((await call(new Request('https://polskieradio.cc/api/organizer/print-pdf?scope=year', {
+    headers: { Authorization: 'Bearer tok_free' }
+  }))).status, 403);
+
+  // Non-owner cannot use admin patron grant endpoint
+  assert.equal((await call(new Request('https://polskieradio.cc/api/organizer/admin/patron', {
+    method: 'POST',
+    headers: {
+      Authorization: 'Bearer tok_free',
+      Origin: 'https://polskieradio.cc',
+      'X-CC-CSRF': freeBoot.csrfToken,
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify({ targetUid: 'uid_free_trial', action: 'grant' })
+  }))).status, 403);
+
+  // 4. Owner grants mecenas to uid_patron_1 with future expiration
+  const ownerBoot = await (await call(new Request('https://polskieradio.cc/api/organizer/bootstrap', {
+    headers: { Authorization: 'Bearer tok_owner' }
+  }))).json();
+  assert.equal(ownerBoot.isOwner, true);
+  assert.equal(ownerBoot.access.hasYearAccess, true);
+
+  assert.equal((await call(new Request('https://polskieradio.cc/api/organizer/admin/patron', {
+    method: 'POST',
+    headers: {
+      Authorization: 'Bearer tok_owner',
+      Origin: 'https://polskieradio.cc',
+      'X-CC-CSRF': ownerBoot.csrfToken,
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify({
+      targetUid: 'uid_patron_1',
+      action: 'grant',
+      tier: 'mecenas',
+      source: 'zrzutka',
+      expiresAt: '2027-06-01T00:00:00Z'
+    })
+  }))).status, 200);
+
+  const patronBoot = await (await call(new Request('https://polskieradio.cc/api/organizer/bootstrap', {
+    headers: { Authorization: 'Bearer tok_patron' }
+  }))).json();
+  assert.equal(patronBoot.access.hasYearAccess, true);
+  assert.equal(patronBoot.access.tier, 'mecenas');
+
+  // Patron saves Feb 14 note + downloads full year PDF
+  assert.equal((await call(new Request('https://polskieradio.cc/api/organizer/day?date=2027-02-14', {
+    method: 'PUT',
+    headers: {
+      Authorization: 'Bearer tok_patron',
+      Origin: 'https://polskieradio.cc',
+      'X-CC-CSRF': patronBoot.csrfToken,
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify({ prayer: 'Prywatna modlitwa z lutego', habits: [true, true, false, false, false, false] })
+  }))).status, 200);
+  assert.equal((await call(new Request('https://polskieradio.cc/api/organizer/print-pdf?scope=year', {
+    headers: { Authorization: 'Bearer tok_patron' }
+  }))).status, 200);
+
+  // IDOR check: another patron gets 403/empty on uid_patron_1's Feb 14 without own access or sees only own records
+  db.support.push({ id: 99, source: 'patronite', source_event_id: 'e99', supporter_uid: 'uid_patron_2', evidence_ref: 'ref', confirmed_by: 'uid_owner_001', confirmed_at: '2027-01-01T00:00:00Z', revoked: 0 });
+  const otherDay = await (await call(new Request('https://polskieradio.cc/api/organizer/day?date=2027-02-14', {
+    headers: { Authorization: 'Bearer tok_other_patron' }
+  }))).json();
+  assert.equal(otherDay.entry, null);
+
+  // 5. After expiration: cannot write or open blank Feb days, CAN read/export previously saved note & delete own data
+  nowMs = Date.parse('2027-07-01T00:00:00Z');
+  const expiredBoot = await (await call(new Request('https://polskieradio.cc/api/organizer/bootstrap', {
+    headers: { Authorization: 'Bearer tok_patron' }
+  }))).json();
+  assert.equal(expiredBoot.access.hasYearAccess, false);
+  assert.equal(expiredBoot.access.expired, true);
+
+  assert.equal((await call(new Request('https://polskieradio.cc/api/organizer/day?date=2027-02-15', {
+    headers: { Authorization: 'Bearer tok_patron' }
+  }))).status, 403);
+  assert.equal((await call(new Request('https://polskieradio.cc/api/organizer/day?date=2027-02-14', {
+    method: 'PUT',
+    headers: {
+      Authorization: 'Bearer tok_patron',
+      Origin: 'https://polskieradio.cc',
+      'X-CC-CSRF': expiredBoot.csrfToken,
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify({ prayer: 'edytowane po wygasnieciu' })
+  }))).status, 403);
+
+  // Previously saved row IS readable read-only & exportable
+  const savedReadResp = await call(new Request('https://polskieradio.cc/api/organizer/day?date=2027-02-14', {
+    headers: { Authorization: 'Bearer tok_patron' }
+  }));
+  assert.equal(savedReadResp.status, 200);
+  const savedRead = await savedReadResp.json();
+  assert.equal(savedRead.readOnlyHistory, true);
+  assert.equal(savedRead.editable, false);
+  assert.equal(savedRead.entry.prayer, 'Prywatna modlitwa z lutego');
+
+  const expResp = await call(new Request('https://polskieradio.cc/api/organizer/export', {
+    headers: { Authorization: 'Bearer tok_patron' }
+  }));
+  assert.equal(expResp.status, 200);
+  const expJson = await expResp.json();
+  assert.equal(expJson.entries.length, 1);
+  assert.equal(expJson.entries[0].prayer, 'Prywatna modlitwa z lutego');
+
+  // Explicit delete removes user's own data cleanly
+  const delResp = await call(new Request('https://polskieradio.cc/api/organizer/data', {
+    method: 'DELETE',
+    headers: {
+      Authorization: 'Bearer tok_patron',
+      Origin: 'https://polskieradio.cc',
+      'X-CC-CSRF': expiredBoot.csrfToken,
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify({ confirm: 'DELETE_MY_ORGANIZER_DATA' })
+  }));
+  assert.equal(delResp.status, 200);
+  assert.equal((await call(new Request('https://polskieradio.cc/api/organizer/day?date=2027-02-14', {
+    headers: { Authorization: 'Bearer tok_patron' }
+  }))).status, 403);
+
+  // 6. Devotion fallback honest state when missing/unavailable
+  const devMissing = await (await call(new Request('https://polskieradio.cc/api/organizer/devotion?date=2027-05-10'))).json();
+  assert.equal(devMissing.published, false);
+  assert.equal(devMissing.status, 'not_published_yet');
+});
+
+test('Generated A5 PDF files exist with exact page counts (40 & 396) and zero prototype leaks in organizer HTML', async () => {
+  const janPdf = await PDFDocument.load(fs.readFileSync(path.join(ROOT, 'organizer/blizej-boga-2027-styczen-a5.pdf')));
+  const fullPdf = await PDFDocument.load(fs.readFileSync(path.join(ROOT, 'organizer/private-assets/blizej-boga-2027-pelny-a5.pdf')));
+  assert.equal(janPdf.getPageCount(), 40);
+  assert.equal(fullPdf.getPageCount(), 396);
+  assert.ok(Math.abs(fullPdf.getPage(0).getWidth() - 420) < 2);
+  assert.ok(Math.abs(fullPdf.getPage(0).getHeight() - 595) < 2);
+
+  const html = fs.readFileSync(path.join(ROOT, 'organizer/index.html'), 'utf8');
+  assert.doesNotMatch(html, /demoBox|agentGuide|previewYear|Mission\s*Control/i);
+  assert.ok(html.includes('Polskie Radio Christian Culture'));
+  assert.ok(html.includes('polskieradio.cc'));
+  assert.ok(html.includes('/app-christian-culture.png'));
+});
