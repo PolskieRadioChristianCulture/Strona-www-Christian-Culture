@@ -1,16 +1,17 @@
-/* Service Worker — Bliżej Boga 2027 (PWA Offline Shell & Plan Reminders) */
-const CACHE_NAME = 'cc-organizer-2027-v20261207_23';
+/* Service Worker — Bliżej Boga (PWA Offline Shell & Plan Reminders) */
+const CACHE_NAME = 'cc-organizer-2027-v20261207_25';
 const SHELL_ASSETS = [
   '/organizer/',
   '/organizer/index.html',
-  '/organizer/organizer.css?v=20261207_23',
-  '/organizer/organizer-app.js?v=20261207_23',
-  '/organizer/organizer-plan.js?v=20261207_23',
-  '/organizer/organizer-qr.js?v=20261207_23',
-  '/organizer/organizer-extensions.js?v=20261207_23',
+  '/organizer/organizer.css?v=20261207_24',
+  '/organizer/organizer-app.js?v=20261207_24',
+  '/organizer/organizer-plan.js?v=20261207_24',
+  '/organizer/organizer-qr.js?v=20261207_24',
+  '/organizer/organizer-extensions.js?v=20261207_24',
+  '/organizer/organizer-i18n.js?v=20261207_24',
   '/manifest-organizer.json',
-  '/aplikacje/organizer/organizer-ikona-192.png',
-  '/aplikacje/organizer/organizer-ikona-512.png'
+  '/aplikacje/organizer/organizer-ikona-192.png?v=20261207_25',
+  '/aplikacje/organizer/organizer-ikona-512.png?v=20261207_25'
 ];
 
 self.addEventListener('install', (event) => {

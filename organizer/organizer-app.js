@@ -15,9 +15,17 @@ import {
   getDailyBiblePlanSlice,
   getSabbathNotice,
   getWarsawClockInfo
-} from './organizer-plan.js?v=20261207_23';
-import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_23';
-import { initOrganizerExtensions } from './organizer-extensions.js?v=20261207_23';
+} from './organizer-plan.js?v=20261207_24';
+import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_24';
+import { initOrganizerExtensions } from './organizer-extensions.js?v=20261207_24';
+import {
+  getOrganizerLocale,
+  ot,
+  getOrganizerMonthName,
+  getOrganizerWeekdayShorts,
+  getOrganizerHabitLabels,
+  applyOrganizerDomTranslations
+} from './organizer-i18n.js?v=20261207_24';
 
 const LOCAL_DAY_PREFIX = 'cc-organizer-2027:day:';
 const LOCAL_MONTH_PREFIX = 'cc-organizer-2027:month:';
@@ -525,8 +533,8 @@ function applyAppearanceAndEdition() {
   const activeYear = currentMonthMeta().year;
   if (el('heroYearLabel')) el('heroYearLabel').textContent = String(activeYear);
   el('brandEditionTag').textContent = isFemale
-    ? `Bliżej Boga ${activeYear} • Edycja Kobieca`
-    : `Bliżej Boga ${activeYear} • Edycja Męska`;
+    ? ot('brandKobieta', { year: activeYear })
+    : ot('brandMezczyzna', { year: activeYear });
 
   const editionImgs = {
     start: isFemale ? '/organizer/assets/hero-kobieta-start.webp' : '/organizer/assets/hero-mezczyzna-start.webp',
@@ -547,26 +555,26 @@ function applyAppearanceAndEdition() {
   const rawDisplayName = (state.auth.authenticated && state.auth.name)
     ? state.auth.name
     : state.auth.localDisplayName || '';
-  const vocativeName = toPolishVocativeFirstName(rawDisplayName);
-  const defaultCaller = isFemale ? 'Uczennico Jezusa' : 'Uczniu Jezusa';
-  el('welcomeHeading').textContent = `Dzień dobry, ${vocativeName || defaultCaller}!`;
+  const vocativeName = getOrganizerLocale() === 'pl' ? toPolishVocativeFirstName(rawDisplayName) : rawDisplayName.split(/\s+/)[0];
+  const defaultCaller = isFemale ? ot('callerKobieta') : ot('callerMezczyzna');
+  el('welcomeHeading').textContent = ot('welcomeGoodMorning', { name: vocativeName || defaultCaller });
 
   if (isFemale) {
-    el('editionIntro').textContent = 'Wzrastaj w pokoju serca, czułości, modlitwie i codziennej obecności Boga.';
-    el('reflectionPromptLabel').textContent = 'Co Bóg mówi dzisiaj do mojego serca? (Z Biblią za pan brat)';
-    el('prayerHeading').textContent = 'Modlitwa i wdzięczność';
-    el('prayerPromptLabel').textContent = 'Moje modlitwy i intencje';
-    el('gratitudePromptLabel').textContent = 'Lista wdzięczności i odpowiedzi Boga';
-    el('lifeHeading').textContent = 'Dom, relacje, troska, finanse i wieczór';
-    el('servicePromptLabel').textContent = 'Jak mogę dziś wnieść pokój, troskę i miłość Jezusa?';
+    el('editionIntro').textContent = ot('editionIntroKobieta');
+    el('reflectionPromptLabel').textContent = ot('reflectionPromptKobieta');
+    el('prayerHeading').textContent = ot('prayerHeading');
+    el('prayerPromptLabel').textContent = ot('prayerPrompt');
+    el('gratitudePromptLabel').textContent = ot('gratitudePrompt');
+    el('lifeHeading').textContent = ot('lifeHeadingKobieta');
+    el('servicePromptLabel').textContent = ot('servicePromptKobieta');
   } else {
-    el('editionIntro').textContent = 'Bądź mężny, mocny w Panu i wierny w powierzonych zadaniach oraz służbie.';
-    el('reflectionPromptLabel').textContent = 'Co Słowo Boże dziś prostuje, umacnia i zleca mi do wykonania?';
-    el('prayerHeading').textContent = 'Modlitwa i wdzięczność';
-    el('prayerPromptLabel').textContent = 'Moje modlitwy i intencje';
-    el('gratitudePromptLabel').textContent = 'Lista wdzięczności i odpowiedzi Boga';
-    el('lifeHeading').textContent = 'Odpowiedzialność, dom, służba, praca i bilans dnia';
-    el('servicePromptLabel').textContent = 'Jak mogę dziś stanąć wiernie w służbie, odpowiedzialności i miłości?';
+    el('editionIntro').textContent = ot('editionIntroMezczyzna');
+    el('reflectionPromptLabel').textContent = ot('reflectionPromptMezczyzna');
+    el('prayerHeading').textContent = ot('prayerHeading');
+    el('prayerPromptLabel').textContent = ot('prayerPrompt');
+    el('gratitudePromptLabel').textContent = ot('gratitudePrompt');
+    el('lifeHeading').textContent = ot('lifeHeadingMezczyzna');
+    el('servicePromptLabel').textContent = ot('servicePromptMezczyzna');
   }
 
   const mq = getMonthlyReflectionQuestions(ed).find((q) => q.key === 'summary_service');
@@ -587,7 +595,7 @@ function updateLiveWarsawClock() {
 function updateHabitProgressUi(habitsArr) {
   const list = Array.isArray(habitsArr) ? habitsArr : readHabitsFromDom();
   const doneCount = list.filter(Boolean).length;
-  el('progressText').textContent = `Postęp nawyków dnia: ${doneCount} z ${HABIT_LABELS.length}`;
+  el('progressText').textContent = ot('habitProgress', { done: doneCount, total: HABIT_LABELS.length });
   el('progressTrack').setAttribute('aria-valuenow', String(doneCount));
   el('progressFill').style.width = `${Math.round((doneCount / HABIT_LABELS.length) * 100)}%`;
 }
@@ -676,6 +684,7 @@ function updateBibleProgressRing() {
 function buildHabitsCheckboxes() {
   const container = el('habitsContainer');
   container.replaceChildren();
+  const localizedHabits = getOrganizerHabitLabels();
   HABIT_LABELS.forEach((labelText, idx) => {
     const label = document.createElement('label');
     label.className = 'check-wrap';
@@ -687,7 +696,7 @@ function buildHabitsCheckboxes() {
       scheduleSaveDay();
     });
     const span = document.createElement('span');
-    span.textContent = labelText;
+    span.textContent = localizedHabits[idx] || labelText;
     label.append(cb, span);
     container.append(label);
   });
@@ -902,7 +911,7 @@ function renderActiveSingleTileVisibility() {
   const tileMeta = TILE_CATALOG[safeIdx];
   state.activeTileId = tileMeta.id;
 
-  el('focusedTileIndicator').textContent = `Strona ${safeIdx + 1} / ${TILE_CATALOG.length}`;
+  el('focusedTileIndicator').textContent = ot('pageIndicator', { cur: safeIdx + 1, total: TILE_CATALOG.length });
 
   const monthUnlocked = canEditMonthIndex(state.monthListIdx) || state.currentDayReadOnlyHistory;
   const isLockedMonth = !monthUnlocked;
@@ -976,6 +985,16 @@ function openSingleTile(tileId, options = {}) {
 /* ============================================================
    PRAWY PANEL KRAWĘDZIOWY (PRZYCISKI WYWOŁUJĄCE -> 1 OKNO DEDYKOWANE)
    ============================================================ */
+const DRAWER_SUBPANEL_KEY_MAP = Object.freeze({
+  calendar: 'drawerCalendar',
+  habits: 'drawerHabits',
+  pages: 'drawerPages',
+  account: 'drawerAccount',
+  data: 'drawerData',
+  reminders: 'drawerReminders',
+  tools: 'drawerTools'
+});
+
 const DRAWER_SUBPANEL_TITLES = Object.freeze({
   calendar: 'Kalendarz i wybór dnia',
   habits: 'Postęp nawyków',
@@ -1008,7 +1027,7 @@ function openDrawerSubView(viewKey) {
     sec.hidden = sec.dataset.drawerView !== key;
   });
   const titleEl = el('rightDrawerTitle');
-  if (titleEl) titleEl.textContent = DRAWER_SUBPANEL_TITLES[key];
+  if (titleEl) titleEl.textContent = DRAWER_SUBPANEL_KEY_MAP[key] ? ot(DRAWER_SUBPANEL_KEY_MAP[key]) : DRAWER_SUBPANEL_TITLES[key];
   const backBtn = el('drawerBackToMenuBtn');
   if (backBtn && typeof backBtn.focus === 'function') backBtn.focus();
 }
@@ -1051,7 +1070,7 @@ function renderMonthGridInto(grid, closeDrawerOnSelect) {
   if (!grid) return;
   grid.replaceChildren();
 
-  WEEKDAY_SHORT_SUN_FIRST.forEach((wd, i) => {
+  getOrganizerWeekdayShorts().forEach((wd, i) => {
     const sm = document.createElement('small');
     sm.textContent = wd;
     if (i === 6) sm.className = 'sabbath-col';
@@ -1104,15 +1123,20 @@ function renderMonthSelectorAndCalendar() {
     ORGANIZER_MONTHS_LIST.forEach((m, idx) => {
       const opt = document.createElement('option');
       opt.value = String(idx);
-      opt.textContent = m.label;
+      opt.textContent = getOrganizerMonthName(idx) || m.label;
       select.append(opt);
+    });
+  } else {
+    Array.from(select.options).forEach((opt, idx) => {
+      opt.textContent = getOrganizerMonthName(idx) || ORGANIZER_MONTHS_LIST[idx]?.label || opt.textContent;
     });
   }
   select.value = String(state.monthListIdx);
-  const monthLabel = currentMonthMeta().label;
+  const monthLabel = getOrganizerMonthName(state.monthListIdx) || currentMonthMeta().label;
   el('monthHeading').textContent = monthLabel;
   if (el('pageMonthHeading')) el('pageMonthHeading').textContent = monthLabel;
-  el('monthlyFormHeading').textContent = `${monthLabel} — Plan i podsumowanie`;
+  const planSuffix = getOrganizerLocale() === 'en' ? 'Plan & Summary' : (getOrganizerLocale() === 'de' ? 'Plan & Rückblick' : 'Plan i podsumowanie');
+  el('monthlyFormHeading').textContent = `${monthLabel} — ${planSuffix}`;
   el('prevMonthBtn').disabled = state.monthListIdx === 0;
   el('nextMonthBtn').disabled = state.monthListIdx === ORGANIZER_MONTHS_LIST.length - 1;
   if (el('pagePrevMonthBtn')) el('pagePrevMonthBtn').disabled = state.monthListIdx === 0;
@@ -1137,9 +1161,10 @@ function renderAnnualCalendar() {
     titleBtn.style.justifyContent = 'space-between';
     titleBtn.style.marginBottom = '8px';
     const labelSpan = document.createElement('span');
-    labelSpan.textContent = mMeta.label;
+    labelSpan.textContent = getOrganizerMonthName(listIdx) || mMeta.label;
     const tagSpan = document.createElement('small');
-    tagSpan.textContent = mMeta.openFree || state.auth.hasYearAccess ? 'Otwarty' : 'Patroni';
+    const loc = getOrganizerLocale();
+    tagSpan.textContent = mMeta.openFree || state.auth.hasYearAccess ? (loc === 'en' ? 'Open' : (loc === 'de' ? 'Offen' : 'Otwarty')) : (loc === 'en' ? 'Patrons' : (loc === 'de' ? 'Förderer' : 'Patroni'));
     titleBtn.append(labelSpan, tagSpan);
     titleBtn.addEventListener('click', () => {
       state.monthListIdx = listIdx;
@@ -1150,7 +1175,7 @@ function renderAnnualCalendar() {
 
     const cal = document.createElement('div');
     cal.className = 'mini-cal';
-    WEEKDAY_SHORT_SUN_FIRST.forEach((wd, i) => {
+    getOrganizerWeekdayShorts().forEach((wd, i) => {
       const s = document.createElement('strong');
       s.textContent = wd;
       if (i === 6) s.className = 'sab';
@@ -1249,10 +1274,10 @@ function updateAuthUi() {
           ? 'Zweryfikowany Patron CC'
           : 'Konto (XII 2026 & I 2027)';
     badge.textContent = `${state.auth.name || state.auth.localDisplayName || state.auth.email || 'Zalogowano'} • ${roleLabel}`;
-    authBtn.textContent = 'Wyloguj';
+    authBtn.textContent = ot('logoutBtn');
     authBtn.classList.remove('primary');
     if (drawerAuthBtn) {
-      drawerAuthBtn.textContent = 'Wyloguj z Google (LUMINA)';
+      drawerAuthBtn.textContent = ot('logoutBtn');
       drawerAuthBtn.classList.remove('primary');
     }
     delAccountBtn.hidden = false;
@@ -1268,10 +1293,10 @@ function updateAuthUi() {
     }
   } else {
     badge.textContent = 'Gość • Grudzień 2026 & Styczeń 2027 otwarte';
-    authBtn.textContent = 'Zaloguj (LUMINA)';
+    authBtn.textContent = ot('loginBtn');
     authBtn.classList.add('primary');
     if (drawerAuthBtn) {
-      drawerAuthBtn.textContent = 'Zaloguj z Google (LUMINA)';
+      drawerAuthBtn.textContent = ot('loginBtn');
       drawerAuthBtn.classList.add('primary');
     }
     delAccountBtn.hidden = true;
@@ -1625,7 +1650,11 @@ async function refreshBootstrapAndData() {
           ]);
         } catch {}
       }
-      extApi?.onBootstrapData?.(data);
+      try {
+        extApi?.onBootstrapData?.(data);
+      } catch (extErr) {
+        console.warn('[Organizer] onBootstrapData non-fatal:', extErr?.message || extErr);
+      }
     }
   } catch {
     state.auth.authenticated = false;
@@ -2710,6 +2739,7 @@ document.addEventListener('DOMContentLoaded', () => {
     apiFetch,
     openSingleTile,
     closeRightDrawer,
+    triggerLogin: handleLoginLogout,
     renderMonthSelectorAndCalendar,
     buildHabitsCheckboxes,
     updateHabitProgressUi,
@@ -2725,6 +2755,21 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     trackOrganizerEvent
   });
+  const syncOrganizerLanguage = () => {
+    const loc = getOrganizerLocale();
+    if (document.documentElement) document.documentElement.lang = loc;
+    applyOrganizerDomTranslations(loc);
+    applyAppearanceAndEdition();
+    renderActiveSingleTileVisibility();
+    renderMonthSelectorAndCalendar();
+    buildHabitsCheckboxes();
+    updateHabitProgressUi();
+    updateAuthUi();
+    extApi?.onLocaleChanged?.(loc);
+  };
+  syncOrganizerLanguage();
+  window.addEventListener('ekocc:locale-changed', syncOrganizerLanguage);
+  document.addEventListener('ekocc:locale-changed', syncOrganizerLanguage);
   trackOrganizerEvent('organizer_open', { content_type: 'organizer_hub' });
   refreshBootstrapAndData();
 });

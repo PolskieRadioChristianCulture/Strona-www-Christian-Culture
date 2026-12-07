@@ -23,7 +23,7 @@
     "name": "Bliżej Boga 2027 — Biblijny Organizer",
     "operatingSystem": "Android 7.0+, Windows 10/11 (PWA)",
     "applicationCategory": "LifestyleApplication",
-    "softwareVersion": "1.0.0",
+    "softwareVersion": "1.0.1",
     "downloadUrl": "https://polskieradio.cc/aplikacje/organizer/Blizej-Boga-Organizer-1.0.0.apk",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "PLN" },
     "publisher": { "@id": "https://polskieradio.cc/#organization" }
@@ -108,13 +108,13 @@
       </section>
 
       <section id="android" class="panel">
-        <h2>Instalacja na Androida (.APK v1.0.0)</h2>
+        <h2>Instalacja na Androida (.APK v1.0.1)</h2>
         <ol>
           <li>Pobierz plik <strong>Blizej-Boga-Organizer-1.0.0.apk</strong> klikając <em>„Zainstaluj na Androida”</em>.</li>
           <li>Otwórz pobrany plik i potwierdź jednorazowo instalację z tego źródła w ustawieniach telefonu.</li>
-          <li>Uruchom <strong>Bliżej Boga 2027</strong> — ta sama pełna wersja działa na pełnym ekranie z natywnymi powiadomieniami.</li>
+          <li>Uruchom <strong>Bliżej Boga</strong> — ta sama pełna wersja działa na pełnym ekranie z natywnymi powiadomieniami.</li>
         </ol>
-        <p id="apkMetaLine" style="font-size:0.88rem;color:var(--muted)">Pakiet: <code>cc.polskieradio.organizer</code> • Wersja: <code>1.0.0</code> • Android 7.0+</p>
+        <p id="apkMetaLine" style="font-size:0.88rem;color:var(--muted)">Pakiet: <code>cc.polskieradio.organizer</code> • Wersja: <code>1.0.1</code> • Android 7.0+</p>
       </section>
     </main>
     <footer>Polskie Radio Christian Culture · <a href="/organizer/">polskieradio.cc/organizer</a> · Grudzień 2026 i Styczeń 2027 bezpłatnie.</footer>
@@ -146,6 +146,37 @@
           if (el) el.innerHTML = 'Pakiet: <code>' + v.package + '</code> • Wersja: <code>' + v.versionName + '</code> • Rozmiar: <code>' + (v.sizeBytes / 1048576).toFixed(2) + ' MB</code> • SHA-256: <code>' + v.sha256.slice(0, 16) + '…</code>';
         })
         .catch(function () {});
+
+      function applyHubLang(loc) {
+        var dict = {
+          en: {
+            title: 'Bible Organizer 2027 for Windows & Android',
+            lead: 'Two identical apps with one Google (LUMINA) account: 365-day 66-book Bible plan, prayer, habits, Google Calendar sync, Push reminders, and offline mode.',
+            win: 'Install on Windows (PWA)',
+            and: 'Install on Android (.APK)',
+            open: 'Open in browser →'
+          },
+          de: {
+            title: 'Bibel-Organizer 2027 für Windows & Android',
+            lead: 'Zwei identische Apps mit einem Google-Konto (LUMINA): 365-Tage-Bibelleseplan, Gebet, Gewohnheiten, Google-Kalender-Sync, Push-Erinnerungen und Offline-Modus.',
+            win: 'Für Windows installieren (PWA)',
+            and: 'Für Android installieren (.APK)',
+            open: 'Im Browser öffnen →'
+          }
+        }[loc];
+        if (!dict) return;
+        document.documentElement.lang = loc;
+        var h1 = document.querySelector('h1'); if (h1) h1.textContent = dict.title;
+        var p = document.querySelector('.lead'); if (p) p.textContent = dict.lead;
+        var bw = document.getElementById('btnInstallWindows'); if (bw) bw.textContent = dict.win;
+        var ba = document.getElementById('btnInstallAndroid'); if (ba) ba.textContent = dict.and;
+        var ow = document.querySelector('header.top a:last-child'); if (ow) ow.textContent = dict.open;
+      }
+      try {
+        var curLoc = (sessionStorage.getItem('ekocc_ui_lang') || localStorage.getItem('ekocc_ui_lang') || document.documentElement.lang || 'pl').slice(0, 2).toLowerCase();
+        applyHubLang(curLoc);
+      } catch (e) {}
+      window.addEventListener('ekocc:locale-changed', function (ev) { if (ev && ev.detail && ev.detail.locale) applyHubLang(ev.detail.locale); });
     })();
   </script>
 </body>

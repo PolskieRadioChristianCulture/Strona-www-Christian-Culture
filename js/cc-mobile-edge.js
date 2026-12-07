@@ -118,11 +118,39 @@
     }
   };
 
+  function readStoredLocale() {
+    try {
+      const s = sessionStorage.getItem('ekocc_ui_lang') || localStorage.getItem('ekocc_ui_lang');
+      if (s && /^(pl|en|de)$/i.test(s.trim())) return s.trim().toLowerCase();
+    } catch {}
+    try {
+      const m = document.cookie.match(/(?:^|;\s*)ekocc_lang=(pl|en|de)\b/i);
+      if (m) return m[1].toLowerCase();
+    } catch {}
+    return '';
+  }
+
+  function persistLocaleFallback(code) {
+    try { localStorage.setItem('ekocc_ui_lang', code); } catch {}
+    try { sessionStorage.setItem('ekocc_ui_lang', code); } catch {}
+    try {
+      const exp = new Date(Date.now() + 365 * 86400000).toUTCString();
+      document.cookie = `ekocc_lang=${code};expires=${exp};path=/;SameSite=Lax`;
+    } catch {}
+    try { if (document.documentElement) document.documentElement.lang = code; } catch {}
+    const detail = { locale: code, source: 'edge' };
+    try { document.dispatchEvent(new CustomEvent('ekocc:locale-changed', { detail })); } catch {}
+    try { window.dispatchEvent(new CustomEvent('ekocc:locale-changed', { detail })); } catch {}
+  }
+
   function getLocale() {
     if (window.CCPageI18n?.locale) return window.CCPageI18n.locale;
-    return (window.EkoCCI18n && typeof window.EkoCCI18n.getLocale === 'function')
-      ? window.EkoCCI18n.getLocale()
-      : ((document.documentElement && document.documentElement.lang) || 'pl').slice(0, 2).toLowerCase();
+    if (window.EkoCCI18n && typeof window.EkoCCI18n.getLocale === 'function') {
+      return window.EkoCCI18n.getLocale();
+    }
+    const stored = readStoredLocale();
+    if (stored) return stored;
+    return ((document.documentElement && document.documentElement.lang) || 'pl').slice(0, 2).toLowerCase();
   }
 
   function t(key, fallback) {
@@ -185,6 +213,55 @@
         .cc-mobile-edge nav :is(a,button)[data-edge-key="heart"] { color: #FF7A00 !important; }
         .cc-mobile-edge .cc-edge-lang-divider { grid-column: 1 / -1 !important; width: 100% !important; height: 1px !important; background: rgba(196, 163, 90, 0.25) !important; margin: 6px 0 2px 0 !important; }
         .cc-mobile-edge .cc-edge-lang-group { grid-column: 1 / -1 !important; display: flex !important; flex-direction: row !important; justify-content: center !important; flex-wrap: wrap !important; gap: 6px 8px !important; width: 100% !important; }
+        .cc-mobile-edge nav .cc-edge-lang-btn,
+        .cc-mobile-edge .cc-edge-lang-btn {
+          width: 44px !important; height: 44px !important; min-width: 44px !important; min-height: 44px !important;
+          display: flex !important; align-items: center !important; justify-content: center !important;
+          border-radius: 13px !important; font-size: 0.88rem !important; font-weight: 800 !important;
+          background: rgba(255, 255, 255, 0.14) !important; border: 1.5px solid rgba(255, 255, 255, 0.34) !important;
+          color: #FFFFFF !important; opacity: 1 !important; cursor: pointer !important;
+        }
+        .cc-mobile-edge nav .cc-edge-lang-btn.is-active,
+        .cc-mobile-edge nav .cc-edge-lang-btn.is-active:hover,
+        .cc-mobile-edge nav .cc-edge-lang-btn.is-active:focus-visible,
+        .cc-mobile-edge nav .cc-edge-lang-btn[aria-pressed="true"],
+        .cc-mobile-edge nav .cc-edge-lang-btn[aria-pressed="true"]:hover,
+        .cc-mobile-edge nav .cc-edge-lang-btn[aria-pressed="true"]:focus-visible {
+          background: #FF7A00 !important; border: 1.5px solid #FF9A3D !important; color: #FFFFFF !important;
+          box-shadow: 0 2px 10px rgba(255, 122, 0, 0.38) !important; opacity: 1 !important;
+        }
+        html.edition-mezczyzna .cc-mobile-edge nav button.cc-edge-lang-btn,
+        html.edition-kobieta .cc-mobile-edge nav button.cc-edge-lang-btn {
+          background: rgba(0, 0, 0, 0.24) !important; border: 1.5px solid rgba(255, 255, 255, 0.45) !important;
+          color: #FFFFFF !important;
+        }
+        html.edition-mezczyzna .cc-mobile-edge nav button.cc-edge-lang-btn:hover,
+        html.edition-mezczyzna .cc-mobile-edge nav button.cc-edge-lang-btn:focus-visible,
+        html.edition-kobieta .cc-mobile-edge nav button.cc-edge-lang-btn:hover,
+        html.edition-kobieta .cc-mobile-edge nav button.cc-edge-lang-btn:focus-visible {
+          background: rgba(0, 0, 0, 0.36) !important; border-color: #FFFFFF !important; color: #FFFFFF !important;
+        }
+        html.edition-mezczyzna .cc-mobile-edge nav button.cc-edge-lang-btn.is-active,
+        html.edition-mezczyzna .cc-mobile-edge nav button.cc-edge-lang-btn.is-active:hover,
+        html.edition-mezczyzna .cc-mobile-edge nav button.cc-edge-lang-btn.is-active:focus-visible {
+          background: #FFFFFF !important; border: 1.5px solid #FFEDD5 !important; color: #9A3412 !important;
+          box-shadow: 0 3px 12px rgba(0, 0, 0, 0.25) !important;
+        }
+        html.edition-kobieta .cc-mobile-edge nav button.cc-edge-lang-btn.is-active,
+        html.edition-kobieta .cc-mobile-edge nav button.cc-edge-lang-btn.is-active:hover,
+        html.edition-kobieta .cc-mobile-edge nav button.cc-edge-lang-btn.is-active:focus-visible {
+          background: #FFFFFF !important; border: 1.5px solid #FBCFE8 !important; color: #9D174D !important;
+          box-shadow: 0 3px 12px rgba(0, 0, 0, 0.25) !important;
+        }
+        html[data-theme="light"] .cc-mobile-edge nav .cc-edge-lang-btn,
+        body[data-theme="light"] .cc-mobile-edge nav .cc-edge-lang-btn {
+          background: rgba(15, 23, 42, 0.08) !important; border-color: rgba(15, 23, 42, 0.24) !important;
+          color: #111827 !important;
+        }
+        html[data-theme="light"] .cc-mobile-edge nav .cc-edge-lang-btn.is-active,
+        body[data-theme="light"] .cc-mobile-edge nav .cc-edge-lang-btn[aria-pressed="true"] {
+          background: #FF7A00 !important; border-color: #FF9A3D !important; color: #FFFFFF !important;
+        }
       `;
       document.head.appendChild(s);
     }
@@ -454,11 +531,39 @@
     favBtn.setAttribute('data-cc-favorite-toggle','true');
     const infoBtn = button('info','Informacje o projekcie',event => {
       event.stopPropagation(); close();
+      const loc = getLocale();
       if (window.ekoccInfo && typeof window.ekoccInfo.open === 'function') {
+        if (typeof window.ekoccInfo.setLang === 'function') window.ekoccInfo.setLang(loc);
         window.ekoccInfo.open();
+        return;
+      }
+      const triggerEl = document.getElementById('ekoccInfoTriggerBtn') || document.querySelector('[data-ekocc-info-trigger]:not(#cc-mobile-edge-dialog *)');
+      if (triggerEl && triggerEl !== infoBtn) {
+        triggerEl.click();
+        return;
+      }
+      window.__ekoccInfoSuppressFloatingTrigger = true;
+      const openWhenReady = () => {
+        if (window.ekoccInfo && typeof window.ekoccInfo.open === 'function') {
+          if (typeof window.ekoccInfo.setLang === 'function') window.ekoccInfo.setLang(getLocale());
+          window.ekoccInfo.open();
+          return true;
+        }
+        return false;
+      };
+      if (!document.querySelector('script[data-ekocc-info-lazy]')) {
+        const s = document.createElement('script');
+        s.src = '/components/ekocc-info.js?v=20261207_2';
+        s.defer = true;
+        s.setAttribute('data-ekocc-info-lazy', '1');
+        s.addEventListener('load', () => { setTimeout(openWhenReady, 20); }, { once: true });
+        (document.head || document.documentElement).appendChild(s);
       } else {
-        const trigger = document.getElementById('ekoccInfoTriggerBtn') || document.querySelector('.ekocc-info-trigger');
-        if (trigger) trigger.click();
+        let tries = 0;
+        const iv = setInterval(() => {
+          tries++;
+          if (openWhenReady() || tries > 30) clearInterval(iv);
+        }, 60);
       }
     });
     if (document.body?.dataset.ccEdgeDesktop === 'true') {
@@ -512,7 +617,10 @@
         if (window.CCPageI18n) { location.href = '/badz-blisko/' + (code === 'pl' ? '' : code + '/'); return; }
         if (window.EkoCCI18n && typeof window.EkoCCI18n.setLocale === 'function') {
           window.EkoCCI18n.setLocale(code, 'global');
+        } else {
+          persistLocaleFallback(code);
         }
+        applyTranslations();
       });
       langGroup.append(btn);
     });

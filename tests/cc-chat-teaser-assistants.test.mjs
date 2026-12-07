@@ -99,7 +99,12 @@ test('cc-global-chat-button & cc-assistant: strict separation of General Chat vs
   assert.match(globalChat, /\.is-custom-positioned/);
   assert.match(globalChat, /#ccChatEdgeRestoreBtn/);
   assert.match(globalChat, /\.cc-chat-edge-restore/);
-  assert.match(globalChat, /\.cc-chat-edge-restore-dot/);
+  assert.match(globalChat, /html\.edition-mezczyzna \.cc-chat-edge-restore-pill/);
+  assert.match(globalChat, /html\.edition-kobieta \.cc-chat-edge-restore-pill/);
+  assert.match(globalChat, /html\.edition-mezczyzna\.dark #ccFabHiddenToast/);
+  assert.match(globalChat, /html\.edition-kobieta\.dark #ccFabHiddenToast/);
+  assert.match(globalChat, /Przyciśnij przycisk krawędziowy, aby przywrócić czat\./);
+  assert.doesNotMatch(globalChat, /cc-chat-edge-restore-dot/);
   assert.match(globalChat, /edge_restore_btn/);
   assert.match(globalChat, /html\.cc-lumi-mess-open #ccChatEdgeRestoreBtn/);
   assert.match(globalChat, /notifyIncomingMessage/);

@@ -876,32 +876,31 @@
       .cc-chat-edge-restore-pill {
         position: relative;
         width: 34px;
-        height: 52px;
-        border-radius: 18px 0 0 18px;
+        height: 48px;
+        border-radius: 16px 0 0 16px;
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        gap: 2px;
-        padding-left: 3px;
-        background: linear-gradient(155deg, #7C3AED 0%, #9333EA 48%, #FF7A00 100%);
-        border: 1.5px solid rgba(255, 255, 255, 0.62);
+        padding-left: 2px;
+        background: linear-gradient(155deg, #FF7A00 0%, #EA580C 100%);
+        border: 1.5px solid rgba(255, 255, 255, 0.55);
         border-right: 0;
         color: #FFFFFF;
-        box-shadow: -4px 6px 20px rgba(124, 58, 237, 0.42), -2px 0 14px rgba(255, 122, 0, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.38);
+        box-shadow: -4px 6px 18px rgba(234, 88, 12, 0.36);
         opacity: 0.96;
         transition: width 0.2s ease, opacity 0.2s ease, background 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
       }
 
-      .cc-chat-edge-restore-dot {
-        position: absolute;
-        top: 6px;
-        left: 6px;
-        width: 7px;
-        height: 7px;
-        border-radius: 50%;
-        background: #22C55E;
-        border: 1.5px solid #FFFFFF;
-        box-shadow: 0 0 6px rgba(34, 197, 94, 0.85);
+      html.edition-mezczyzna .cc-chat-edge-restore-pill {
+        background: linear-gradient(155deg, #F97316 0%, #B45309 100%);
+        border-color: rgba(255, 224, 186, 0.58);
+        box-shadow: -4px 6px 18px rgba(180, 83, 9, 0.42);
+      }
+
+      html.edition-kobieta .cc-chat-edge-restore-pill {
+        background: linear-gradient(155deg, #DB2777 0%, #9D174D 100%);
+        border-color: rgba(255, 214, 232, 0.62);
+        box-shadow: -4px 6px 18px rgba(157, 23, 77, 0.42);
       }
 
       #ccChatEdgeRestoreBtn:hover .cc-chat-edge-restore-pill,
@@ -910,13 +909,25 @@
         opacity: 1;
         border-color: #FFFFFF;
         color: #FFFFFF;
-        box-shadow: -6px 8px 24px rgba(255, 122, 0, 0.52), -2px 0 18px rgba(124, 58, 237, 0.48);
+        box-shadow: -6px 8px 22px rgba(234, 88, 12, 0.48);
+      }
+
+      html.edition-mezczyzna #ccChatEdgeRestoreBtn:hover .cc-chat-edge-restore-pill,
+      html.edition-mezczyzna #ccChatEdgeRestoreBtn:focus-visible .cc-chat-edge-restore-pill {
+        background: linear-gradient(155deg, #FB923C 0%, #C2410C 100%);
+        box-shadow: -6px 8px 22px rgba(234, 88, 12, 0.50);
+      }
+
+      html.edition-kobieta #ccChatEdgeRestoreBtn:hover .cc-chat-edge-restore-pill,
+      html.edition-kobieta #ccChatEdgeRestoreBtn:focus-visible .cc-chat-edge-restore-pill {
+        background: linear-gradient(155deg, #EC4899 0%, #BE185D 100%);
+        box-shadow: -6px 8px 22px rgba(190, 24, 93, 0.50);
       }
 
       #ccChatEdgeRestoreBtn:focus-visible {
         outline: 3px solid #F97316 !important;
         outline-offset: -3px !important;
-        border-radius: 18px 0 0 18px !important;
+        border-radius: 16px 0 0 16px !important;
       }
 
       #ccChatEdgeRestoreBtn.is-just-docked .cc-chat-edge-restore-pill {
@@ -929,6 +940,75 @@
           top: calc(env(safe-area-inset-top, 0px) + 126px) !important;
           bottom: auto !important;
         }
+      }
+
+      #ccFabHiddenToast {
+        position: fixed !important;
+        right: 16px !important;
+        left: auto !important;
+        bottom: calc(env(safe-area-inset-bottom, 0px) + 92px) !important;
+        z-index: 2147483645 !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        gap: 12px !important;
+        padding: 10px 14px !important;
+        border-radius: 16px !important;
+        background: rgba(17, 20, 32, 0.96) !important;
+        border: 1px solid rgba(255, 122, 0, 0.45) !important;
+        color: #F8FAFC !important;
+        font: 600 13px/1.35 system-ui, -apple-system, sans-serif !important;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55) !important;
+        max-width: calc(100vw - 32px) !important;
+      }
+      #ccFabRestoreNowBtn {
+        min-height: 44px !important;
+        padding: 0 16px !important;
+        border-radius: 999px !important;
+        border: 0 !important;
+        background: #FF7A00 !important;
+        color: #FFFFFF !important;
+        font-weight: 700 !important;
+        cursor: pointer !important;
+        white-space: nowrap !important;
+      }
+      html.edition-mezczyzna.dark #ccFabHiddenToast {
+        background: rgba(34, 18, 10, 0.97) !important;
+        border-color: rgba(249, 115, 22, 0.52) !important;
+        color: #FFF7ED !important;
+      }
+      html.edition-mezczyzna.dark #ccFabRestoreNowBtn {
+        background: #F97316 !important;
+        color: #FFFFFF !important;
+      }
+      html.edition-mezczyzna:not(.dark) #ccFabHiddenToast {
+        background: rgba(255, 249, 242, 0.98) !important;
+        border-color: rgba(234, 88, 12, 0.36) !important;
+        color: #431407 !important;
+        box-shadow: 0 12px 28px rgba(67, 20, 7, 0.18) !important;
+      }
+      html.edition-mezczyzna:not(.dark) #ccFabRestoreNowBtn {
+        background: #EA580C !important;
+        color: #FFFFFF !important;
+      }
+      html.edition-kobieta.dark #ccFabHiddenToast {
+        background: rgba(34, 14, 24, 0.97) !important;
+        border-color: rgba(219, 39, 119, 0.52) !important;
+        color: #FDF2F8 !important;
+      }
+      html.edition-kobieta.dark #ccFabRestoreNowBtn {
+        background: #DB2777 !important;
+        color: #FFFFFF !important;
+      }
+      html.edition-kobieta:not(.dark) #ccFabHiddenToast {
+        background: rgba(255, 247, 251, 0.98) !important;
+        border-color: rgba(219, 39, 119, 0.34) !important;
+        color: #500724 !important;
+        box-shadow: 0 12px 28px rgba(80, 7, 36, 0.16) !important;
+      }
+      html.edition-kobieta:not(.dark) #ccFabRestoreNowBtn {
+        background: #DB2777 !important;
+        color: #FFFFFF !important;
       }
 
       @media print {
@@ -6013,13 +6093,11 @@
           el.setAttribute('aria-hidden', 'true');
           el.innerHTML =
             '<span class="cc-chat-edge-restore-pill" aria-hidden="true">' +
-            '<span class="cc-chat-edge-restore-dot"></span>' +
-            '<svg width="24" height="24" viewBox="0 0 26 24" fill="none">' +
-            '<path d="M6.2 16 2.8 12l3.4-4" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>' +
-            '<path d="M16.2 4.5a6.5 6.5 0 0 1 0 13h-3.1L10.3 20l.6-2.8a6.5 6.5 0 0 1 5.3-12.7Z" fill="#FFFFFF"/>' +
-            '<circle cx="13.8" cy="11" r="1.15" fill="#7C3AED"/>' +
-            '<circle cx="16.8" cy="11" r="1.15" fill="#7C3AED"/>' +
-            '<circle cx="19.8" cy="11" r="1.15" fill="#7C3AED"/>' +
+            '<svg width="20" height="20" viewBox="0 0 24 24" fill="none">' +
+            '<path d="M12 3.5c4.97 0 9 3.58 9 8s-4.03 8-9 8c-1.36 0-2.64-.27-3.8-.75L4 20.5l1.15-3.45C3.81 15.65 3 13.66 3 11.5c0-4.42 4.03-8 9-8Z" fill="#FFFFFF"/>' +
+            '<circle cx="8.7" cy="11.5" r="1.25" fill="rgba(15, 23, 42, 0.72)"/>' +
+            '<circle cx="12" cy="11.5" r="1.25" fill="rgba(15, 23, 42, 0.72)"/>' +
+            '<circle cx="15.3" cy="11.5" r="1.25" fill="rgba(15, 23, 42, 0.72)"/>' +
             '</svg>' +
             '</span>';
           document.body.appendChild(el);
@@ -6111,10 +6189,20 @@
           if (!toast) {
             toast = document.createElement('div');
             toast.id = 'ccFabHiddenToast';
-            toast.style.cssText = 'position:fixed;right:18px;bottom:84px;z-index:2147483645;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;background:rgba(15,15,15,0.96);border:1px solid rgba(212,169,74,0.45);color:#F5F2EA;font:600 13px/1.35 system-ui,-apple-system,sans-serif;box-shadow:0 12px 32px rgba(0,0,0,0.65);max-width:calc(100vw - 32px);';
-            toast.innerHTML = '<span>Czat schowany przy prawej krawędzi. Kliknij uchwyt lub <strong>Alt+C</strong>, aby przywrócić.</span><button type="button" id="ccFabRestoreNowBtn" style="min-height:44px;padding:0 14px;border-radius:999px;border:1px solid #D4A94A;background:rgba(212,169,74,0.18);color:#E8C97A;font-weight:700;cursor:pointer;white-space:nowrap;">Przywróć</button>';
+            const loc = ((window.EkoCCI18n && typeof window.EkoCCI18n.getLocale === 'function' ? window.EkoCCI18n.getLocale() : '') || (function () { try { return localStorage.getItem('ekocc_ui_lang') || ''; } catch (_) { return ''; } })() || document.documentElement?.lang || 'pl').slice(0, 2).toLowerCase();
+            const toastTxt = loc === 'en'
+              ? 'Press the edge button to restore chat.'
+              : (loc === 'de' ? 'Tippe auf die Randtaste, um den Chat wiederherzustellen.' : 'Przyciśnij przycisk krawędziowy, aby przywrócić czat.');
+            const btnTxt = loc === 'en' ? 'Restore' : (loc === 'de' ? 'Wiederherstellen' : 'Przywróć');
+            const span = document.createElement('span');
+            span.textContent = toastTxt;
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.id = 'ccFabRestoreNowBtn';
+            btn.textContent = btnTxt;
+            toast.append(span, btn);
             document.body.appendChild(toast);
-            toast.querySelector('#ccFabRestoreNowBtn')?.addEventListener('click', () => {
+            btn.addEventListener('click', () => {
               revealFabOnIncomingMessage({ source: 'toast_restore', force: true, quiet: true });
               toast.remove();
             });

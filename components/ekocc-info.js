@@ -69,12 +69,49 @@
         reportIssue: 'Report editorial issue',
         openInfo: 'Information about this page'
       }
+    },
+    de: {
+      title: 'Über dieses Projekt | Christian Culture',
+      intro: 'Willkommen bei Christian Culture — einem christlichen Netzwerk für Gottes Wort, Musik, Lernen und Gemeinschaft. Ziel dieser Plattform ist es, die Bibel zu entdecken, wertvolle Beziehungen zu bauen und täglich im Glauben zu wachsen.',
+      values: 'Unser Auftrag ist christuszentriert, biblisch fundiert und auf Menschenwürde, Gewissensfreiheit, Wahrheit und Transparenz ausgerichtet.',
+      access: 'Grundlegende Missionsinhalte stehen kostenlos bereit. Freiwillige Unterstützung hilft der Mission, ist aber keine Voraussetzung für die Nutzung.',
+      note: 'Einige Funktionen befinden sich in aktiver Entwicklung. Aktuellen Funktionsstatus siehe unten.',
+      footer: 'Christian Culture | polskieradio.cc • Aktualisiert: 2026-12-07 • Version: 1.0.0',
+      labels: {
+        about: 'Über das Projekt',
+        spiritualValue: 'Ziel & Geistlicher Wert',
+        howTo: 'Nutzungshinweise',
+        features: 'Funktionen & Status',
+        scripture: 'Bibel & Quellen',
+        rights: 'Rechte & Teilen',
+        privacy: 'Datenschutz & Sicherheit',
+        accessibility: 'Barrierefreiheit & Hilfe',
+        support: 'Mission unterstützen',
+        related: 'EkoCC entdecken',
+        close: 'Informationsbereich schließen',
+        badgeAvailable: 'Verfügbar',
+        badgeTesting: 'Im Test',
+        badgePlanned: 'Geplant',
+        reportIssue: 'Hinweis melden',
+        openInfo: 'Informationen zu dieser Seite'
+      }
     }
   };
 
+  function detectEcosystemLang() {
+    try {
+      const e = window.EkoCCI18n?.getLocale?.();
+      if (e && /^(pl|en|de)$/i.test(e)) return e.toLowerCase();
+      const s = sessionStorage.getItem('ekocc_ui_lang') || localStorage.getItem('ekocc_ui_lang');
+      if (s && /^(pl|en|de)$/i.test(s.trim())) return s.trim().toLowerCase();
+    } catch {}
+    const h = (document.documentElement?.lang || 'pl').slice(0, 2).toLowerCase();
+    return /^(pl|en|de)$/.test(h) ? h : 'pl';
+  }
+
   class EkoCCInfoComponent {
     constructor() {
-      this.currentLang = 'pl';
+      this.currentLang = detectEcosystemLang();
       this.registryData = null;
       this.currentCard = null;
       this.isOpen = false;
@@ -126,6 +163,11 @@
       if (this.registryData && this.registryData.routes) {
         if (this.registryData.routes[pathname]) {
           this.currentCard = this.registryData.routes[pathname];
+          return;
+        }
+        const low = pathname.toLowerCase();
+        if (low === '/organizer2027' || low === '/organizer' || low === '/kalendarz-2027' || low === '/aplikacje/organizer') {
+          this.currentCard = this.registryData.routes['/organizer'] || null;
           return;
         }
         // Dopasowanie po prefiksie dla /news/...
@@ -284,10 +326,10 @@
         .ekocc-info-backdrop {
           position: fixed;
           inset: 0;
-          background: rgba(4, 6, 10, 0.8);
+          background: rgba(4, 6, 10, 0.84);
           backdrop-filter: blur(8px);
           -webkit-backdrop-filter: blur(8px);
-          z-index: 10000;
+          z-index: 2147483500;
           display: flex;
           align-items: center;
           justify-content: flex-end;
@@ -304,7 +346,8 @@
           width: 100%;
           max-width: 540px;
           height: 100%;
-          background: var(--ekocc-info-bg-gradient, var(--ekocc-info-bg));
+          background: #0a0a0a;
+          background: var(--ekocc-info-bg-gradient, var(--ekocc-info-bg, #0a0a0a));
           color: var(--ekocc-info-text);
           display: flex;
           flex-direction: column;
@@ -594,6 +637,18 @@
             border-top: 1px solid var(--ekocc-info-border);
             transform: translateY(100%);
           }
+          .ekocc-info-header {
+            flex-wrap: wrap;
+            gap: 10px;
+            padding: 16px 18px;
+          }
+          .ekocc-info-brand {
+            flex: 1 1 100%;
+          }
+          .ekocc-info-actions {
+            width: 100%;
+            justify-content: space-between;
+          }
           .ekocc-info-backdrop.is-active .ekocc-info-panel {
             transform: translateY(0);
           }
@@ -614,8 +669,8 @@
     }
 
     createTriggerButton() {
-      // Jeśli na stronie istnieje już przycisk z atrybutem data-ekocc-info-trigger, nie twórz pływającego
-      if (document.querySelector('#luminaThemeSwitchBtn, body.lumina-page, [data-ekocc-info-trigger]:not(.cc-mobile-edge *)')) return;
+      // Jeśli na stronie istnieje już przycisk z atrybutem data-ekocc-info-trigger lub jawne ukrycie, nie twórz pływającego
+      if (window.__ekoccInfoSuppressFloatingTrigger || document.querySelector('#luminaThemeSwitchBtn, body.lumina-page, [data-ekocc-info-trigger]:not(.cc-mobile-edge *)')) return;
 
       const btn = document.createElement('button');
       btn.type = 'button';
@@ -821,9 +876,10 @@
               <h2 class="ekocc-info-title" id="ekoccInfoTitle">Christian Culture</h2>
             </div>
             <div class="ekocc-info-actions">
-              <div class="ekocc-info-lang-switch" role="group" aria-label="Wybór języka / Language">
-                <button type="button" class="ekocc-info-lang-btn active" data-lang="pl" aria-pressed="true">PL</button>
+              <div class="ekocc-info-lang-switch" role="group" aria-label="Wybór języka / Language / Sprache">
+                <button type="button" class="ekocc-info-lang-btn" data-lang="pl" aria-pressed="false">PL</button>
                 <button type="button" class="ekocc-info-lang-btn" data-lang="en" aria-pressed="false">EN</button>
+                <button type="button" class="ekocc-info-lang-btn" data-lang="de" aria-pressed="false">DE</button>
               </div>
               <button type="button" class="ekocc-info-close" id="ekoccInfoCloseBtn" aria-label="Zamknij panel informacyjny">✕</button>
             </div>
@@ -858,9 +914,14 @@
         const languageSwitch = document.querySelector('.ekocc-info-lang-switch'); if(languageSwitch){languageSwitch.hidden=true;languageSwitch.style.display='none';}
         return;
       }
-      const lang = this.currentLang;
+      const lang = UNIVERSAL_TEXT[this.currentLang] ? this.currentLang : 'pl';
       const u = UNIVERSAL_TEXT[lang];
-      const card = this.currentCard ? this.currentCard[lang] : null;
+      const card = this.currentCard ? (this.currentCard[lang] || this.currentCard.en || this.currentCard.pl) : null;
+      document.querySelectorAll('.ekocc-info-lang-btn').forEach(b => {
+        const active = b.getAttribute('data-lang') === lang;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
 
       // Tytuł
       titleElem.textContent = card ? card.title : u.title;
@@ -876,10 +937,11 @@
         </div>
       `;
 
+      const isOrganizerCard = window.location.pathname.toLowerCase().includes('organizer');
       // 2. CEL I WARTOŚĆ DUCHOWA
       html += `
         <div class="ekocc-info-card">
-          <h4>✝️ ${u.labels.spiritualValue}</h4>
+          <h4>${isOrganizerCard ? '✨' : '✝️'} ${u.labels.spiritualValue}</h4>
           <p>${card ? card.spiritualValue : u.values}</p>
         </div>
       `;
@@ -977,8 +1039,15 @@
 
       // Stopka
       footer.textContent = card && this.currentCard.reviewedAt
-        ? `Christian Culture | polskieradio.cc • ${lang === 'pl' ? 'Przegląd' : 'Reviewed'}: ${this.currentCard.reviewedAt} • v${this.currentCard.version || '1.0.0'}`
+        ? `Christian Culture | polskieradio.cc • ${lang === 'pl' ? 'Przegląd' : (lang === 'de' ? 'Geprüft' : 'Reviewed')}: ${this.currentCard.reviewedAt} • v${this.currentCard.version || '1.0.0'}`
         : u.footer;
+    }
+
+    setLang(lang) {
+      const normalized = String(lang || '').slice(0, 2).toLowerCase();
+      if (!UNIVERSAL_TEXT[normalized]) return;
+      this.currentLang = normalized;
+      if (this.isOpen) this.renderContent();
     }
 
     bindEvents() {
@@ -1023,22 +1092,23 @@
         }
       });
 
-      // Przełącznik języka PL / EN
+      // Przełącznik języka PL / EN / DE
       const langBtns = document.querySelectorAll('.ekocc-info-lang-btn');
       langBtns.forEach(btn => {
         btn.addEventListener('click', () => {
           const targetLang = btn.getAttribute('data-lang');
-          if (targetLang && targetLang !== this.currentLang) {
-            this.currentLang = targetLang;
-            langBtns.forEach(b => {
-              const active = b === btn;
-              b.classList.toggle('active', active);
-              b.setAttribute('aria-pressed', active ? 'true' : 'false');
-            });
-            this.renderContent();
+          if (targetLang && UNIVERSAL_TEXT[targetLang] && targetLang !== this.currentLang) {
+            this.setLang(targetLang);
+            if (!this.isOpen) this.renderContent();
           }
         });
       });
+      const syncFromEvent = (ev) => {
+        const loc = ev?.detail?.locale;
+        if (loc) this.setLang(loc);
+      };
+      window.addEventListener('ekocc:locale-changed', syncFromEvent);
+      document.addEventListener('ekocc:locale-changed', syncFromEvent);
     }
 
     open() {

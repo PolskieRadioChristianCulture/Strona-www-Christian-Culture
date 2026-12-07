@@ -1178,6 +1178,169 @@
           }
         ]
       }
+    },
+    "/organizer": {
+      "id": "organizer-2027",
+      "route": "/organizer",
+      "ownerRole": "redakcja-organizer-cc",
+      "reviewedAt": "2026-12-07",
+      "version": "1.1.0",
+      "pl": {
+        "title": "Bliżej Boga 2027 — Biblijny Organizer",
+        "summary": "Chrześcijański planer roczny na 2027 rok (Edycja Kobieca i Męska) w przeglądarce, jako aplikacja Windows (PWA), Android (.APK) oraz wydania PDF A5 do druku.",
+        "about": "Biblijny Organizer 2027 pomaga prowadzić uporządkowane życie duchowe i codzienne: łączy plan czytania 66 ksiąg Biblii w 365 dni, dziennik modlitwy i wdzięczności, 3 priorytety, 6 nawyków, harmonogram godzinowy z synchronizacją Kalendarza Google oraz przypomnienia Push i szabatowe.",
+        "spiritualValue": "Codzienna wierność w Słowie i modlitwie: «Powierz PANU swoją drogę i zaufaj mu, a on wszystko wykona» (Psalm 37:5, UBG).",
+        "howTo": [
+          "Wybierz Edycję Kobiecą lub Męską oraz jasny lub ciemny motyw w prawym panelu (≡).",
+          "Korzystaj z planu dnia, dziennika modlitwy, widoku tygodnia (Nd–So) oraz przycisków wysyłki prośby modlitewnej na Czat Ogólny LUMI.",
+          "Zainstaluj identyczną wersję na Windows (PWA) lub telefon z Androidem (.APK) w zakładce Narzędzia lub przez polskieradio.cc/aplikacje/organizer."
+        ],
+        "features": [
+          {
+            "name": "Plan czytania 66 ksiąg Biblii (365 dni, grudzień 2026 i styczeń 2027 otwarte)",
+            "status": "dostępne"
+          },
+          {
+            "name": "Wydarzenia godzinowe, widok tygodnia Nd–So, Kalendarz Google i eksport .ics",
+            "status": "dostępne"
+          },
+          {
+            "name": "Przypomnienia Push / lokalne, edytowalne 6 nawyków i wyszukiwarka prywatna",
+            "status": "dostępne"
+          },
+          {
+            "name": "Aplikacja Windows (PWA) i Android TWA (.APK)",
+            "status": "dostępne"
+          },
+          {
+            "name": "Wysłanie prośby modlitewnej 1 kliknięciem na Czat Ogólny LUMI Messenger",
+            "status": "dostępne"
+          }
+        ],
+        "scripture": "Cytaty biblijne i roczny układ rozdziałów pochodzą z zatwierdzonego tekstu Uwspółcześnionej Biblii Gdańskiej (UBG).",
+        "rights": "Materiał misyjny Christian Culture (polskieradio.cc). Grudzień 2026 i styczeń 2027 udostępniamy bezpłatnie dla każdego użytkownika; pełny rok od lutego wspiera misję poprzez patronat.",
+        "privacy": "Twoje modlitwy, notatki wdzięczności i wpisy finansowe pozostają w pełni prywatne i NIGDY nie są wysyłane do Kalendarza Google ani statystyk. Do Google trafiają wyłącznie wybrane wydarzenia kalendarza po Twoim potwierdzeniu.",
+        "accessibility": "Pełna obsługa WCAG 2.2 AA, cele dotykowe min. 44×44 px, tryb redukcji ruchu oraz obsługa PL / EN / DE.",
+        "supportUrl": "https://polskieradio.cc/wspieraj",
+        "relatedLinks": [
+          {
+            "label": "Zainstaluj Windows / Android",
+            "url": "/aplikacje/organizer/"
+          },
+          {
+            "label": "MojaBiblia CC",
+            "url": "/mojabiblia"
+          },
+          {
+            "label": "Społeczność LUMINA",
+            "url": "/lumina"
+          }
+        ]
+      },
+      "en": {
+        "title": "Closer to God 2027 — Bible Organizer",
+        "summary": "Annual Christian planner for 2027 (Women's and Men's editions) available on the web, Windows PWA, Android APK, and A5 printable PDF.",
+        "about": "The Bible Organizer 2027 integrates a 365-day plan through all 66 books of Scripture, a private prayer and gratitude journal, daily top 3 priorities, 6 custom habits, timed events with Google Calendar sync, and Push & Sabbath reminders.",
+        "spiritualValue": "Daily faithfulness in Scripture and prayer: 'Commit thy way unto the LORD; trust also in him; and he shall bring it to pass' (Psalm 37:5).",
+        "howTo": [
+          "Choose Women's or Men's Edition and Light or Dark theme inside the right drawer (≡).",
+          "Plan timed events in Week view (Sun–Sat), sync with Google Calendar, or share a one-sentence prayer request directly to LUMI Messenger Public Chat.",
+          "Install the identical app on Windows (PWA) or Android (.APK) via polskieradio.cc/aplikacje/organizer."
+        ],
+        "features": [
+          {
+            "name": "365-day 66-book Bible Plan (Dec 2026 & Jan 2027 free for everyone)",
+            "status": "available"
+          },
+          {
+            "name": "Timed events, Week view, Google Calendar sync & .ics export",
+            "status": "available"
+          },
+          {
+            "name": "Push reminders, customizable 6 habits & private local search",
+            "status": "available"
+          },
+          {
+            "name": "Windows PWA & Android TWA (.APK)",
+            "status": "available"
+          },
+          {
+            "name": "1-click Prayer Request to LUMI Messenger General Chat",
+            "status": "available"
+          }
+        ],
+        "scripture": "Scripture readings follow the full 66-book / 1,189-chapter annual schedule.",
+        "rights": "Provided by Christian Culture (polskieradio.cc). December 2026 and January 2027 are open free to everyone; full-year Feb–Dec access supports the mission.",
+        "privacy": "Private prayers, gratitude journals, and personal finances remain strictly private and are NEVER synchronized with Google Calendar or analytics.",
+        "accessibility": "WCAG 2.2 AA compliant, 44px touch targets, reduced-motion support, and PL / EN / DE interface.",
+        "supportUrl": "https://polskieradio.cc/wspieraj",
+        "relatedLinks": [
+          {
+            "label": "Install Windows / Android",
+            "url": "/aplikacje/organizer/"
+          },
+          {
+            "label": "Bible Academy",
+            "url": "/akademia"
+          },
+          {
+            "label": "LUMINA Community",
+            "url": "/lumina"
+          }
+        ]
+      },
+      "de": {
+        "title": "Näher bei Gott 2027 — Bibel-Organizer",
+        "summary": "Christlicher Jahresplaner 2027 (Frauen- & Männer-Edition) im Browser, als Windows-PWA, Android-APK und druckfertiges A5-PDF.",
+        "about": "Der Bibel-Organizer 2027 verbindet den 365-Tage-Bibelleseplan für alle 66 Bücher, Gebets- und Danktagebuch, 3 Tagesprioritäten, 6 Gewohnheiten, Kalender-Synchronisierung mit Google und Push-Erinnerungen.",
+        "spiritualValue": "Tägliche Treue im Wort und Gebet: «Befiehl dem HERRN deinen Weg und vertraue auf ihn; er wird es vollbringen» (Psalm 37,5).",
+        "howTo": [
+          "Wähle im rechten Menü (≡) die Frauen- oder Männer-Edition sowie das helle oder dunkle Design.",
+          "Plane Termine in der Wochenansicht (So–Sa), synchronisiere mit Google Kalender oder teile ein kurzes Gebetsanliegen direkt im öffentlichen LUMI-Chat.",
+          "Installiere die identische App für Windows (PWA) oder Android (.APK) unter polskieradio.cc/aplikacje/organizer."
+        ],
+        "features": [
+          {
+            "name": "365-Tage-Bibelleseplan (66 Bücher, Dez. 2026 & Jan. 2027 kostenlos)",
+            "status": "available"
+          },
+          {
+            "name": "Termine, Wochenansicht, Google-Kalender-Sync & .ics-Export",
+            "status": "available"
+          },
+          {
+            "name": "Push-Erinnerungen, anpassbare 6 Gewohnheiten & private Suche",
+            "status": "available"
+          },
+          {
+            "name": "Windows PWA & Android App (.APK)",
+            "status": "available"
+          },
+          {
+            "name": "Gebetsanliegen mit 1 Klick an den öffentlichen LUMI-Chat senden",
+            "status": "available"
+          }
+        ],
+        "scripture": "Alle 1.189 Bibelkapitel im durchgehenden Jahresleseplan.",
+        "rights": "Ein Missionsprojekt von Christian Culture (polskieradio.cc). Dezember 2026 und Januar 2027 stehen allen kostenlos offen.",
+        "privacy": "Gebete, Dankbarkeit und Finanzen bleiben streng privat und werden NIEMALS an Google Kalender oder Analysen übertragen.",
+        "accessibility": "WCAG 2.2 AA konform, mind. 44×44 px Schaltflächen, reduzierte Bewegung und Sprache PL / EN / DE.",
+        "supportUrl": "https://polskieradio.cc/wspieraj",
+        "relatedLinks": [
+          {
+            "label": "Windows / Android installieren",
+            "url": "/aplikacje/organizer/"
+          },
+          {
+            "label": "Bibel-Akademie",
+            "url": "/akademia"
+          },
+          {
+            "label": "LUMINA-Gemeinschaft",
+            "url": "/lumina"
+          }
+        ]
+      }
     }
   }
 }

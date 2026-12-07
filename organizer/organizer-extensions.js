@@ -3,6 +3,13 @@
  * Udostępniania, Wyszukiwarki Prywatnej, Trybu Offline i Instalatora PWA/Android.
  */
 
+import {
+  getOrganizerLocale,
+  ot,
+  getOrganizerWeekdayShorts,
+  getOrganizerHabitLabels
+} from './organizer-i18n.js?v=20261207_24';
+
 const LOCAL_EVENTS_KEY = 'cc-organizer-2027:events:v1';
 const LOCAL_REMINDERS_KEY = 'cc-organizer-2027:reminders:v1';
 const LOCAL_SYNC_QUEUE_KEY = 'cc-organizer-2027:sync_queue:v1';
@@ -167,6 +174,7 @@ export function initOrganizerExtensions(ctx) {
     apiFetch,
     openSingleTile,
     closeRightDrawer,
+    triggerLogin,
     renderMonthSelectorAndCalendar,
     buildHabitsCheckboxes,
     updateHabitProgressUi,
@@ -257,7 +265,7 @@ export function initOrganizerExtensions(ctx) {
     if (badge) badge.hidden = !installed;
     if (box) box.classList.toggle('is-installed', installed);
     if (winBtn) {
-      winBtn.textContent = deferredPrompt ? 'Zainstaluj teraz (1 klik — Windows)' : 'Zainstaluj na Windows (PWA)';
+      winBtn.textContent = deferredPrompt ? ot('winInstallReadyBtn') : ot('winInstallBtn');
     }
   }
 
@@ -532,8 +540,16 @@ export function initOrganizerExtensions(ctx) {
     const pageCal = document.getElementById('pageCalendarGrid')?.closest('.cal-box');
     const weekWrap = document.getElementById('orgWeekGridWrap');
     const annualDetails = document.querySelector('#organizerBookTrack [data-tile-panel="yearCal"] .annual-details-wrap');
+    const wdShorts = getOrganizerWeekdayShorts();
+    const viewLabels = {
+      month: ot('viewMonth'),
+      week: ot('viewWeek'),
+      year: ot('viewYear')
+    };
     host.querySelectorAll('[data-cal-view-btn]').forEach((b) => {
-      const active = b.dataset.calViewBtn === calViewMode;
+      const k = b.dataset.calViewBtn;
+      if (viewLabels[k]) b.textContent = viewLabels[k];
+      const active = k === calViewMode;
       b.classList.toggle('primary', active);
       b.setAttribute('aria-pressed', active ? 'true' : 'false');
     });
@@ -557,7 +573,7 @@ export function initOrganizerExtensions(ctx) {
           cell.className = 'cal-week-cell' + (dStr === dateStr ? ' selected' : '') + (i === 6 ? ' sabbath-day' : '');
           cell.setAttribute('aria-pressed', dStr === dateStr ? 'true' : 'false');
           const wd = document.createElement('small');
-          wd.textContent = WEEKDAY_SHORT_SUN_FIRST[i];
+          wd.textContent = wdShorts[i] || WEEKDAY_SHORT_SUN_FIRST[i];
           const num = document.createElement('strong');
           num.textContent = String(dayNum);
           const meta = document.createElement('span');
@@ -573,13 +589,13 @@ export function initOrganizerExtensions(ctx) {
     // Selected day events list
     const listEl = document.getElementById('dayEventsList');
     const headingEl = document.getElementById('dayEventsHeading');
-    if (headingEl) headingEl.textContent = `Harmonogram dnia (${dateStr})`;
+    if (headingEl) headingEl.textContent = ot('daySchedule', { date: dateStr });
     if (listEl) {
       listEl.replaceChildren();
       if (dayEvents.length === 0) {
         const empty = document.createElement('p');
         empty.className = 'org-ext-empty';
-        empty.textContent = 'Brak zaplanowanych wydarzeń na ten dzień. Dodaj spotkanie, służbę lub przypomnienie.';
+        empty.textContent = ot('noEventsEmpty');
         listEl.append(empty);
       } else {
         for (const ev of dayEvents) {
@@ -902,6 +918,25 @@ export function initOrganizerExtensions(ctx) {
     trackOrganizerEvent?.('organizer_share_bible_progress', { mode });
   }
 
+  async function resolveLumiChatDb() {
+    let ldb = window.LuminaDB || null;
+    if (!ldb && typeof window.ccEnsureLuminaDb === 'function') {
+      try { await window.ccEnsureLuminaDb(); } catch {}
+      ldb = window.LuminaDB || null;
+    }
+    if (!ldb) {
+      try {
+        const mod = await import('/lumina-db.js?v=20261013_notifsafe1');
+        ldb = mod || window.LuminaDB || null;
+      } catch {}
+    }
+    if (ldb && typeof ldb.waitForAuthReady === 'function') {
+      try { await Promise.race([ldb.waitForAuthReady(), new Promise((r) => setTimeout(r, 1500))]); } catch {}
+    }
+    const user = ldb?.getFirebaseAuthUser?.() || ldb?.auth?.currentUser || null;
+    return { ldb, user };
+  }
+
   function injectSharingAndCustomHabitsUi() {
     // 1. Udostępnianie na Stronie 3 (biblePlan)
     const bibleCardZone = document.querySelector('[data-tile-panel="biblePlan"] .mock-card-zone');
@@ -931,14 +966,15 @@ export function initOrganizerExtensions(ctx) {
         </div>
         <div id="prayerShareBox" class="org-prayer-share-box" hidden>
           <label class="field-label">
-            <span class="lbl-title">Krótka prośba do udostępnienia (resztę modlitwy zachowujemy prywatnie):</span>
+            <span class="lbl-title" id="prayerSharePromptLbl">${ot('prayerShareLabel')}</span>
             <input type="text" id="prayerShareInput" maxlength="200" placeholder="Np. Proszę o modlitwę o pokój i zdrowie w rodzinie..." />
           </label>
-          <div class="quick" style="margin-top:6px;justify-content:flex-end">
-            <button type="button" id="btnCancelPrayerShare">Anuluj</button>
-            <button type="button" class="primary" id="btnSendPrayerShare">Wyślij prośbę</button>
+          <div class="quick" style="margin-top:6px;justify-content:flex-end;flex-wrap:wrap">
+            <button type="button" id="btnCancelPrayerShare">${ot('cancelBtn')}</button>
+            <button type="button" id="btnSendPrayerShare">${ot('prayerCopyBtn')}</button>
+            <button type="button" class="primary" id="btnSendPrayerLumiChat">${ot('prayerLumiSendBtn')}</button>
           </div>
-          <small id="prayerShareStatus" class="org-muted-note" aria-live="polite"></small>
+          <div id="prayerShareStatus" class="org-muted-note" aria-live="polite" style="margin-top:6px"></div>
         </div>
       `;
       prayerBody.append(box);
@@ -952,9 +988,9 @@ export function initOrganizerExtensions(ctx) {
         if (btn) {
           btn.classList.toggle('primary', isAns);
           btn.setAttribute('aria-pressed', isAns ? 'true' : 'false');
-          btn.textContent = isAns ? '✓ Wysłuchana (zapisano)' : '✓ Wysłuchana modlitwa';
+          btn.textContent = isAns ? ot('markAnsweredSaved') : ot('markAnsweredBtn');
         }
-        if (pill) pill.textContent = `Wysłuchanych: ${total}`;
+        if (pill) pill.textContent = ot('answeredCountPill', { count: total });
       };
       box.__updateAnsweredUi = updateAnsweredUi;
       updateAnsweredUi();
@@ -978,9 +1014,68 @@ export function initOrganizerExtensions(ctx) {
       document.getElementById('btnSendPrayerShare')?.addEventListener('click', async () => {
         const msg = document.getElementById('prayerShareInput').value.trim();
         if (!msg) return;
-        const mode = await shareOrCopy(`🙏 Prośba o modlitwę:\n${msg}`, 'Prośba o modlitwę — Christian Culture');
+        const mode = await shareOrCopy(`${ot('prayerLumiPrefix')}\n${msg}`, 'Christian Culture');
         document.getElementById('prayerShareStatus').textContent = mode === 'shared' ? 'Prośba wysłana.' : 'Skopiowano treść prośby do schowka.';
         trackOrganizerEvent?.('organizer_share_prayer_request', { mode });
+      });
+      document.getElementById('btnSendPrayerLumiChat')?.addEventListener('click', async () => {
+        const inp = document.getElementById('prayerShareInput');
+        const statusEl = document.getElementById('prayerShareStatus');
+        const sendBtn = document.getElementById('btnSendPrayerLumiChat');
+        const msg = inp?.value.trim() || '';
+        if (!msg) {
+          inp?.focus();
+          return;
+        }
+        statusEl.replaceChildren();
+        sendBtn.disabled = true;
+        statusEl.textContent = ot('prayerLumiSending');
+        try {
+          const { ldb, user } = await resolveLumiChatDb();
+          if (!user || user.isAnonymous || !user.uid) {
+            statusEl.replaceChildren();
+            const txt = document.createElement('span');
+            txt.textContent = ot('prayerLoginNeeded') + ' ';
+            const loginBtn = document.createElement('button');
+            loginBtn.type = 'button';
+            loginBtn.id = 'btnPrayerLumiLogin';
+            loginBtn.className = 'org-mini-btn';
+            loginBtn.textContent = ot('loginBtn');
+            loginBtn.addEventListener('click', () => triggerLogin?.());
+            statusEl.append(txt, loginBtn);
+            return;
+          }
+          if (!ldb || typeof ldb.sendPublicChatMessage !== 'function') {
+            statusEl.textContent = ot('prayerLumiFailed');
+            return;
+          }
+          const sentId = await ldb.sendPublicChatMessage({
+            text: `${ot('prayerLumiPrefix')}${msg}`
+          });
+          if (sentId && !String(sentId).startsWith('local_')) {
+            inp.value = '';
+            statusEl.replaceChildren();
+            const okTxt = document.createElement('span');
+            okTxt.textContent = ot('prayerLumiSent') + ' ';
+            const openBtn = document.createElement('button');
+            openBtn.type = 'button';
+            openBtn.id = 'btnPrayerOpenPublicChat';
+            openBtn.className = 'org-mini-btn';
+            openBtn.textContent = ot('prayerOpenLumiChat');
+            openBtn.addEventListener('click', () => {
+              if (typeof window.CCGlobalChat?.open === 'function') window.CCGlobalChat.open('public');
+              else window.location.assign('/mess?room=public');
+            });
+            statusEl.append(okTxt, openBtn);
+            trackOrganizerEvent?.('organizer_share_prayer_lumi_chat', { sent: true });
+          } else {
+            statusEl.textContent = ot('prayerLumiFailed');
+          }
+        } catch {
+          statusEl.textContent = ot('prayerLumiFailed');
+        } finally {
+          sendBtn.disabled = false;
+        }
       });
     }
 
@@ -1232,7 +1327,7 @@ export function initOrganizerExtensions(ctx) {
     if (hits.length === 0) {
       const p = document.createElement('p');
       p.className = 'org-muted-note';
-      p.textContent = 'Brak pasujących wpisów w pamięci urządzenia.';
+      p.textContent = ot('searchEmpty');
       listEl.append(p);
       return;
     }
@@ -1347,7 +1442,7 @@ export function initOrganizerExtensions(ctx) {
       menu.hidden = true;
       panelView.hidden = false;
       const t = document.getElementById('rightDrawerTitle');
-      if (t) t.textContent = 'Przypomnienia i Kalendarz Google';
+      if (t) t.textContent = ot('drawerReminders');
       syncRemindersFormUi();
     });
     btnTools.addEventListener('click', () => {
@@ -1355,7 +1450,7 @@ export function initOrganizerExtensions(ctx) {
       menu.hidden = true;
       panelView.hidden = false;
       const t = document.getElementById('rightDrawerTitle');
-      if (t) t.textContent = 'Szukaj i Zainstaluj';
+      if (t) t.textContent = ot('drawerTools');
       updateOfflineBadge();
       updateInstallUiState();
     });
@@ -1450,6 +1545,19 @@ export function initOrganizerExtensions(ctx) {
       decorateCalendarEventDots(grid);
     },
     onHabitsRebuilt() {
+      applyCustomHabitLabels();
+    },
+    onLocaleChanged() {
+      renderCalendarExtras();
+      document.getElementById('orgPrayerExtBar')?.__updateAnsweredUi?.();
+      updateInstallUiState();
+      updateOfflineBadge();
+      const lbl = document.getElementById('prayerSharePromptLbl');
+      if (lbl) lbl.textContent = ot('prayerShareLabel');
+      const gcalNote = document.getElementById('gcalSyncStatusText');
+      if (gcalNote && (!gcalEngine || gcalEngine.status !== 'CONNECTED')) {
+        gcalNote.textContent = ot('gcalPrivacyNote');
+      }
       applyCustomHabitLabels();
     }
   };

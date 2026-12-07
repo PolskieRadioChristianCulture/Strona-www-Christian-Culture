@@ -1289,6 +1289,9 @@ async function run() {
           });
           assert.equal(desktopChoicesTopVisible, true, 'Desktop choices view must keep hero & close button visible at top');
           await srvPage.screenshot({ path: `${shotDir}/desktop_promo_choices_mezczyzna_dark.png`, fullPage: false });
+          for (let w = 0; w < 30 && !putCalledWithPromo; w += 1) {
+            await srvPage.waitForTimeout(100);
+          }
           assert.equal(putCalledWithPromo, true, 'Free authenticated user must sync supportPromoLastShownAt to server');
         } else {
           await srvPage.waitForTimeout(550);
@@ -1368,6 +1371,25 @@ async function run() {
       assert.match(ansText || '', /1/);
       await v2Page.click('#btnOpenPrayerRequest');
       assert.equal(await v2Page.isVisible('#prayerShareBox'), true);
+      await v2Page.fill('#prayerShareInput', 'Proszę o pokój serca dla całej rodziny.');
+      await v2Page.click('#btnSendPrayerLumiChat');
+      await v2Page.waitForSelector('#btnPrayerLumiLogin', { timeout: 5000 });
+      await v2Page.evaluate(() => {
+        window.__mockPublicChatSent = [];
+        window.LuminaDB = {
+          getFirebaseAuthUser: () => ({ uid: 'u_e2e_prayer', isAnonymous: false, displayName: 'Jan Kowalski' }),
+          sendPublicChatMessage: async (msg) => {
+            window.__mockPublicChatSent.push(msg);
+            return 'msg_e2e_1';
+          }
+        };
+      });
+      await v2Page.click('#btnSendPrayerLumiChat');
+      await v2Page.waitForSelector('#btnPrayerOpenPublicChat', { timeout: 5000 });
+      const sentPublic = await v2Page.evaluate(() => window.__mockPublicChatSent);
+      assert.equal(sentPublic.length, 1);
+      assert.match(sentPublic[0].text, /Proszę o pokój serca dla całej rodziny\./);
+      await v2Page.screenshot({ path: `${shotDir}/prayer_lumi_chat_box.png`, fullPage: false });
 
       // Editable 6 Habits (Tile 5)
       await v2Page.click('#bottomDockNav [data-open-tile="tasksHabits"]');
@@ -1490,6 +1512,112 @@ async function run() {
       await deskBanPage.waitForTimeout(380);
       await deskBanPage.screenshot({ path: `${shotDir}/desktop_banner_dual_install.png`, fullPage: false });
       await deskBanCtx.close();
+
+      // (c) Left edge (+) panel: high-contrast PL/EN/DE + lazy Info modal + edition-themed right-edge chat tab & toast
+      {
+        const edgeCtx = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true });
+        await edgeCtx.addInitScript(() => {
+          localStorage.setItem('cc-organizer-2027:prefs', JSON.stringify({
+            edition: 'mezczyzna',
+            theme: 'dark',
+            motion: 'auto',
+            onboardingDone: true
+          }));
+          localStorage.setItem('cc_lumi_fab_hidden', '1');
+        });
+        const ep = await edgeCtx.newPage();
+        const epErrs = [];
+        ep.on('pageerror', (e) => epErrs.push(e.message));
+        await ep.route('https://**/*', (route) => {
+          const u = route.request().url();
+          if (u.includes('fonts.googleapis.com') || u.includes('fonts.gstatic.com') || u.includes('googletagmanager.com')) {
+            return route.abort();
+          }
+          return route.continue();
+        });
+        await ep.goto(`${baseUrl}/organizer`, { waitUntil: 'domcontentloaded' });
+        await ep.waitForSelector('#ccChatEdgeRestoreBtn.is-visible', { timeout: 10000 });
+
+        // Trigger real hide + toast via window.CCGlobalChat API (non-immediate shows toast + docks edge tab)
+        await ep.evaluate(() => {
+          window.CCGlobalChat.revealOnMessage({ source: 'e2e_reset', force: true, quiet: true });
+          window.CCGlobalChat.hideFab({ immediate: false });
+        });
+        await ep.waitForSelector('#ccFabHiddenToast', { timeout: 5000 });
+        await ep.waitForTimeout(320);
+        const tabCheck = await ep.evaluate(() => {
+          const btn = document.getElementById('ccChatEdgeRestoreBtn');
+          const r = btn.getBoundingClientRect();
+          return {
+            top: Math.round(r.top),
+            hasDot: Boolean(btn.querySelector('.cc-chat-edge-restore-dot')),
+            pathCount: btn.querySelectorAll('svg path').length,
+            toastTxt: document.getElementById('ccFabHiddenToast')?.textContent || ''
+          };
+        });
+        assert.equal(tabCheck.top, 126);
+        assert.equal(tabCheck.hasDot, false);
+        assert.equal(tabCheck.pathCount, 1);
+        assert.match(tabCheck.toastTxt, /Przyciśnij przycisk krawędziowy/);
+        await ep.screenshot({ path: `${shotDir}/edge_tab_mezczyzna_toast_mobile.png`, fullPage: false });
+
+        // Switch to Kobieta dark to verify feminine edition styling on tab + toast
+        await ep.evaluate(() => {
+          document.documentElement.classList.remove('edition-mezczyzna');
+          document.documentElement.classList.add('edition-kobieta');
+        });
+        await ep.waitForTimeout(100);
+        await ep.screenshot({ path: `${shotDir}/edge_tab_kobieta_toast_mobile.png`, fullPage: false });
+
+        // Open Left Edge (+) Panel, verify PL button legibility, switch to EN -> DE -> PL
+        await ep.click('#leftEdgeTriggerBtn');
+        await ep.waitForSelector('#cc-mobile-edge-dialog[open]', { timeout: 5000 });
+        const plBtnStyle = await ep.evaluate(() => {
+          const b = document.querySelector('#cc-mobile-edge-dialog .cc-edge-lang-btn[data-ekocc-lang-choice="pl"]');
+          const s = getComputedStyle(b);
+          return { active: b.classList.contains('is-active'), bg: s.backgroundColor, color: s.color };
+        });
+        assert.equal(plBtnStyle.active, true);
+        assert.equal(plBtnStyle.bg, 'rgb(255, 255, 255)');
+        assert.equal(plBtnStyle.color, 'rgb(157, 23, 77)');
+
+        await ep.click('#cc-mobile-edge-dialog .cc-edge-lang-btn[data-ekocc-lang-choice="en"]');
+        await ep.waitForFunction(() => document.getElementById('brandEditionTag')?.textContent?.includes('Closer to God'));
+        await ep.waitForTimeout(240);
+        const enBtnStyle = await ep.evaluate(() => {
+          const b = document.querySelector('#cc-mobile-edge-dialog .cc-edge-lang-btn[data-ekocc-lang-choice="en"]');
+          const s = getComputedStyle(b);
+          return { active: b.classList.contains('is-active'), bg: s.backgroundColor, color: s.color };
+        });
+        assert.equal(enBtnStyle.active, true);
+        assert.equal(enBtnStyle.bg, 'rgb(255, 255, 255)');
+        assert.equal(enBtnStyle.color, 'rgb(154, 52, 18)');
+        assert.match((await ep.textContent('#bottomDockNav')) || '', /Calendar.*Bible.*Tasks.*More/s);
+        assert.match((await ep.textContent('#focusedTileIndicator')) || '', /^Page /);
+        await ep.screenshot({ path: `${shotDir}/left_panel_lang_en_mobile.png`, fullPage: false });
+
+        await ep.click('#cc-mobile-edge-dialog .cc-edge-lang-btn[data-ekocc-lang-choice="de"]');
+        await ep.waitForFunction(() => document.getElementById('brandEditionTag')?.textContent?.includes('Näher bei Gott'));
+        assert.match((await ep.textContent('#bottomDockNav')) || '', /Kalender.*Bibel.*Aufgaben.*Mehr/s);
+
+        await ep.click('#cc-mobile-edge-dialog .cc-edge-lang-btn[data-ekocc-lang-choice="pl"]');
+        await ep.waitForFunction(() => document.getElementById('brandEditionTag')?.textContent?.includes('Bliżej Boga'));
+
+        // Click Info (i) icon inside Left Edge Panel -> lazy-loads ekocc-info.js and opens Organizer card
+        await ep.click('#cc-mobile-edge-dialog [data-edge-key="info"]');
+        await ep.waitForSelector('#ekoccInfoBackdrop.is-active', { timeout: 8000 });
+        await ep.waitForTimeout(420);
+        const infoCheck = await ep.evaluate(() => ({
+          title: document.getElementById('ekoccInfoTitle')?.textContent || '',
+          floatingCount: document.querySelectorAll('#ekoccInfoTriggerBtn').length
+        }));
+        assert.match(infoCheck.title, /Bliżej Boga 2027/);
+        assert.equal(infoCheck.floatingCount, 0);
+        await ep.screenshot({ path: `${shotDir}/organizer_info_modal.png`, fullPage: false });
+        await ep.click('#ekoccInfoCloseBtn');
+        assert.deepEqual(epErrs, []);
+        await edgeCtx.close();
+      }
 
       results.push({ check: 'v2_pwa_apk_calendar_banner', status: 'PASS' });
     }

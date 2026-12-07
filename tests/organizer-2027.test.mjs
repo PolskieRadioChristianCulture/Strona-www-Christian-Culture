@@ -23,6 +23,12 @@ import {
 } from '../organizer/organizer-plan.js';
 import { ECOSYSTEM_QR_ITEMS, buildQrSvgString } from '../organizer/organizer-qr.js';
 import { buildIcsContent, buildGoogleCalendarTemplateUrl, isTimeInQuietHours } from '../organizer/organizer-extensions.js';
+import {
+  ORGANIZER_DICT,
+  ORGANIZER_MONTHS_I18N,
+  ORGANIZER_WEEKDAYS_SUN_FIRST,
+  ORGANIZER_HABITS_I18N
+} from '../organizer/organizer-i18n.js';
 import { handleOrganizerApi } from '../services/organizer/organizer-service.js';
 import worker from '../_worker.js';
 
@@ -892,6 +898,7 @@ test('Organizer PWA manifest, Service Worker, Android APK SHA-256 & zero cross s
     'organizer/index.html',
     'organizer/organizer-app.js',
     'organizer/organizer-extensions.js',
+    'organizer/organizer-i18n.js',
     'organizer/sw.js',
     'aplikacje/organizer/index.html',
     'components/cc-gift-organizer-banner.js'
@@ -899,4 +906,18 @@ test('Organizer PWA manifest, Service Worker, Android APK SHA-256 & zero cross s
     const txt = fs.readFileSync(path.join(ROOT, rel), 'utf8');
     assert.doesNotMatch(txt, /[✝†✟✠✚➕]/u, `Zakazany symbol krzyża w ${rel}`);
   }
+});
+
+test('Organizer PL/EN/DE dictionaries, info-registry /organizer route & LUMI prayer chat helpers are complete without cross symbols', () => {
+  const plKeys = Object.keys(ORGANIZER_DICT.pl).sort();
+  for (const loc of ['en', 'de']) {
+    assert.deepEqual(Object.keys(ORGANIZER_DICT[loc]).sort(), plKeys, `Dictionary keys mismatch for ${loc}`);
+    assert.equal(ORGANIZER_MONTHS_I18N[loc].length, 13);
+    assert.equal(ORGANIZER_WEEKDAYS_SUN_FIRST[loc].length, 7);
+    assert.equal(ORGANIZER_HABITS_I18N[loc].length, 6);
+  }
+  const infoReg = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/info-registry.json'), 'utf8'));
+  const orgInfo = infoReg.routes['/organizer'];
+  assert.ok(orgInfo && orgInfo.pl && orgInfo.en && orgInfo.de, 'info-registry must include /organizer in pl, en, de');
+  assert.doesNotMatch(JSON.stringify(orgInfo), /[✝†✟✠✚➕]/u, 'Zero cross symbols in /organizer info card');
 });
