@@ -508,6 +508,12 @@ async function run() {
           return r.bottom > playerRect.bottom + 1 || r.right > playerRect.right + 1 || r.top < playerRect.top - 1 || r.left < playerRect.left - 1;
         }).map((el) => el.id || el.className)
         : ['missing-player'];
+      const waveBars = player ? player.querySelectorAll('.org-radio-wave i').length : 0;
+      const playRect = document.getElementById('radioMainPlayBtn')?.getBoundingClientRect();
+      const prevRect = document.getElementById('radioPrevStationBtn')?.getBoundingClientRect();
+      const nextRect = document.getElementById('radioNextStationBtn')?.getBoundingClientRect();
+      const tabRects = [...document.querySelectorAll('#organizerRadioPlayer .org-radio-tab')].map((t) => t.getBoundingClientRect());
+      const tabTopDelta = tabRects.length === 3 ? Math.max(...tabRects.map((r) => Math.abs(r.top - tabRects[0].top))) : 999;
       return {
         loadBtnCount: document.querySelectorAll('#btnLoadRadioBar').length,
         toggleBtnCount: document.querySelectorAll('#btnToggleRadioBar').length,
@@ -515,6 +521,9 @@ async function run() {
         playerVisible: Boolean(player && playerRect.height >= 90),
         noPlayerOverflow: Boolean(player && player.scrollHeight <= player.clientHeight + 2),
         clippedControls,
+        waveBars,
+        playBigCentered: Boolean(playRect && prevRect && nextRect && playRect.width >= 74 && playRect.height >= 74 && prevRect.right < playRect.left && playRect.right < nextRect.left),
+        tabTopDelta,
         pill
       };
     });
@@ -524,15 +533,32 @@ async function run() {
     assert.equal(radioMaleState.playerVisible, true);
     assert.equal(radioMaleState.noPlayerOverflow, true, 'Desktop radio player must not clip vertically');
     assert.deepEqual(radioMaleState.clippedControls, [], 'All desktop radio controls must fit inside #organizerRadioPlayer');
+    assert.equal(radioMaleState.waveBars, 17, 'Radio player must render 17 wave equalizer bars');
+    assert.equal(radioMaleState.playBigCentered, true, 'Large Play/Stop button (>=74px) must sit between Prev and Next');
+    assert.ok(radioMaleState.tabTopDelta <= 2, `3 station tabs must sit in 1 row, delta=${radioMaleState.tabTopDelta}`);
     assert.equal(radioMaleState.pill.toLowerCase(), '#ff7a00');
 
-    // Bi-directional Play/Stop sync between #headerRadioToggleBtn and #organizerRadioPlayer
+    // Bi-directional Play/Stop sync + Mute toggle & slider --vol-pct check
     await page.click('#headerRadioToggleBtn');
     await page.waitForTimeout(100);
     assert.equal(await page.evaluate(() => document.getElementById('organizerRadioPlayer').classList.contains('is-playing')), true);
     assert.equal(await page.getAttribute('#radioMainPlayBtn', 'aria-pressed'), 'true');
     assert.equal((await page.textContent('#radioLiveStatus')).trim(), 'NA ŻYWO');
     await page.screenshot({ path: `${shotDir}/desktop_radio_mezczyzna.png`, fullPage: false });
+
+    await page.click('#radioMuteBtn');
+    await page.waitForTimeout(80);
+    const muteOn = await page.evaluate(() => ({
+      pressed: document.getElementById('radioMuteBtn').getAttribute('aria-pressed'),
+      volPct: document.getElementById('radioVolumeSlider').style.getPropertyValue('--vol-pct').trim(),
+      icoMutedVis: !document.querySelector('#radioMuteBtn .vol-ico-muted').hasAttribute('hidden')
+    }));
+    assert.equal(muteOn.pressed, 'true');
+    assert.equal(muteOn.volPct, '0%');
+    assert.equal(muteOn.icoMutedVis, true);
+    await page.click('#radioMuteBtn');
+    await page.waitForTimeout(80);
+    assert.equal(await page.getAttribute('#radioMuteBtn', 'aria-pressed'), 'false');
 
     await page.click('#radioMainPlayBtn');
     await page.waitForTimeout(100);
@@ -870,6 +896,13 @@ async function run() {
         await openDrawerPanel(p, 'pages');
         await p.click('#drawerAllTilesGrid button:has-text("Radio Christian Culture 24/7")');
         await p.waitForTimeout(450);
+        await p.evaluate(() => {
+          HTMLMediaElement.prototype.play = () => Promise.resolve();
+          HTMLMediaElement.prototype.pause = () => {};
+        });
+        await p.click('#organizerRadioPlayer [data-radio-station="1"]');
+        await p.click('#radioMainPlayBtn');
+        await p.waitForTimeout(140);
         const mobRadioCheck = await p.evaluate(() => {
           const player = document.getElementById('organizerRadioPlayer');
           const pr = player.getBoundingClientRect();
@@ -877,12 +910,39 @@ async function run() {
             const r = el.getBoundingClientRect();
             return r.bottom > pr.bottom + 1 || r.right > pr.right + 1 || r.top < pr.top - 1 || r.left < pr.left - 1;
           }).map((el) => el.id || el.className);
-          return { noOverflow: player.scrollHeight <= player.clientHeight + 2, clipped };
+          const waveBars = player.querySelectorAll('.org-radio-wave i').length;
+          const playRect = document.getElementById('radioMainPlayBtn').getBoundingClientRect();
+          const prevRect = document.getElementById('radioPrevStationBtn').getBoundingClientRect();
+          const nextRect = document.getElementById('radioNextStationBtn').getBoundingClientRect();
+          const tabRects = [...player.querySelectorAll('.org-radio-tab')].map((t) => t.getBoundingClientRect());
+          const tabTopDelta = tabRects.length === 3 ? Math.max(...tabRects.map((r) => Math.abs(r.top - tabRects[0].top))) : 999;
+          return {
+            noOverflow: player.scrollHeight <= player.clientHeight + 2,
+            clipped,
+            waveBars,
+            playBigCentered: playRect.width >= 74 && playRect.height >= 74 && prevRect.right < playRect.left && playRect.right < nextRect.left,
+            tabTopDelta
+          };
         });
         assert.equal(mobRadioCheck.noOverflow, true, 'Mobile radio player must not clip vertically');
         assert.deepEqual(mobRadioCheck.clipped, [], 'All mobile radio controls must fit inside #organizerRadioPlayer');
+        assert.equal(mobRadioCheck.waveBars, 17);
+        assert.equal(mobRadioCheck.playBigCentered, true);
+        assert.ok(mobRadioCheck.tabTopDelta <= 2, `Mobile tabs must stay in 1 row, delta=${mobRadioCheck.tabTopDelta}`);
         await p.screenshot({ path: `${shotDir}/mobile_360_radio_mezczyzna.png`, fullPage: false });
+        await p.click('#radioMuteBtn');
+        await p.waitForTimeout(80);
+        assert.equal(await p.getAttribute('#radioMuteBtn', 'aria-pressed'), 'true');
+        await p.click('#radioMuteBtn');
+        await p.waitForTimeout(80);
+        assert.equal(await p.getAttribute('#radioMuteBtn', 'aria-pressed'), 'false');
         await openDrawerPanel(p, 'account');
+        await p.click('#drawerEdKobieta');
+        await p.click('#closeRightOrganizerBtn');
+        await p.waitForTimeout(160);
+        await p.screenshot({ path: `${shotDir}/mobile_360_radio_kobieta.png`, fullPage: false });
+        await openDrawerPanel(p, 'account');
+        await p.click('#drawerEdMezczyzna');
         await p.click('#drawerThemeBtn');
         await p.click('#closeRightOrganizerBtn');
         await p.waitForTimeout(200);

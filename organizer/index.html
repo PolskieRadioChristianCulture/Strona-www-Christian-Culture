@@ -145,7 +145,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
   <link rel="stylesheet" href="/css/cc-mobile-edge.css?v=20261113_edge13" />
-  <link rel="stylesheet" href="/organizer/organizer.css?v=20261207_20" />
+  <link rel="stylesheet" href="/organizer/organizer.css?v=20261207_21" />
 
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
@@ -156,7 +156,7 @@
   <script src="/components/cc-omni-search.js?v=20261128_1" defer></script>
   <script src="/js/cc-back-to-top.js?v=20261116_btt5" defer></script>
   <script src="/js/vendor-qrcode.min.js" defer></script>
-  <script type="module" src="/organizer/organizer-app.js?v=20261207_20"></script>
+  <script type="module" src="/organizer/organizer-app.js?v=20261207_21"></script>
 </head>
 <body>
   <a class="skip-link no-print" href="#mainContent">Przejdź do organizera</a>
@@ -981,53 +981,67 @@
           <!-- STRONA 11: RADIO CHRISTIAN CULTURE 24/7 -->
           <article class="organizer-page-slide tile-panel" data-tile-panel="radio" data-page-num="11" aria-current="false">
             <div class="single-tile-card paper-sheet mock-sheet mock-split-layout">
-              <div class="mock-hero-zone">
-                <img class="mock-hero-img hero-focus-center" src="/organizer/assets/hero-radio-studio.webp" alt="Radio Christian Culture 24/7" loading="lazy" />
+              <div class="mock-hero-zone mock-hero-radio">
+                <img class="mock-hero-img hero-focus-radio" src="/organizer/assets/hero-radio-studio.webp" alt="Radio Christian Culture 24/7" loading="lazy" />
                 <div class="mock-hero-scrim" aria-hidden="true"></div>
-                <div class="mock-hero-content">
-                  <h2 class="mock-hero-h2">Radio Christian Culture</h2>
-                  <p class="mock-hero-sub">Oficjalny odtwarzacz radia i Biblia Audio 24/7 na żywo</p>
-                </div>
+                <h2 class="sr-only">Radio Christian Culture — Oficjalny odtwarzacz radia i Biblia Audio 24/7 na żywo</h2>
               </div>
               <div class="mock-card-zone">
                 <div class="org-radio-player" id="organizerRadioPlayer" role="region" aria-label="Odtwarzacz Polskie Radio Christian Culture">
-                  <div class="org-radio-top">
-                    <div class="org-radio-controls">
-                      <button type="button" class="org-radio-step-btn" id="radioPrevStationBtn" aria-label="Poprzednia stacja" title="Poprzednia stacja">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
-                      </button>
-                      <button type="button" class="org-radio-play-btn" id="radioMainPlayBtn" aria-pressed="false" aria-label="Włącz Polskie Radio Christian Culture" title="Włącz / Zatrzymaj radio">
-                        <svg class="radio-ico-play" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 5 20 12 7 19 7 5"/></svg>
-                        <svg class="radio-ico-stop" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" hidden aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2.5"/></svg>
-                      </button>
-                      <button type="button" class="org-radio-step-btn" id="radioNextStationBtn" aria-label="Następna stacja" title="Następna stacja">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
-                      </button>
-                    </div>
-                    <div class="org-radio-meta">
-                      <div class="org-radio-title-row">
-                        <span class="org-radio-live-dot" aria-hidden="true"></span>
-                        <strong id="radioActiveTitle">Polskie Radio CC</strong>
-                        <span class="org-radio-bitrate">LIVE</span>
-                      </div>
-                      <div class="org-radio-status-row">
-                        <span id="radioLiveStatus">Wstrzymano</span>
-                        <span class="org-eq-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-                      </div>
+                  <div class="org-radio-wave" aria-hidden="true">
+                    <i style="--h:12;--d:0.05s;--dur:0.95s"></i>
+                    <i style="--h:16;--d:0.12s;--dur:0.82s"></i>
+                    <i style="--h:22;--d:0.20s;--dur:0.75s"></i>
+                    <i style="--h:30;--d:0.08s;--dur:0.88s"></i>
+                    <i style="--h:42;--d:0.26s;--dur:0.72s"></i>
+                    <i style="--h:56;--d:0.14s;--dur:0.90s"></i>
+                    <i style="--h:72;--d:0.32s;--dur:0.78s"></i>
+                    <i style="--h:88;--d:0.18s;--dur:0.68s"></i>
+                    <i style="--h:100;--d:0.04s;--dur:0.84s"></i>
+                    <i style="--h:88;--d:0.24s;--dur:0.70s"></i>
+                    <i style="--h:72;--d:0.10s;--dur:0.80s"></i>
+                    <i style="--h:56;--d:0.28s;--dur:0.86s"></i>
+                    <i style="--h:42;--d:0.16s;--dur:0.74s"></i>
+                    <i style="--h:30;--d:0.34s;--dur:0.92s"></i>
+                    <i style="--h:22;--d:0.06s;--dur:0.76s"></i>
+                    <i style="--h:16;--d:0.22s;--dur:0.84s"></i>
+                    <i style="--h:12;--d:0.12s;--dur:0.96s"></i>
+                  </div>
+
+                  <div class="org-radio-head">
+                    <strong id="radioActiveTitle" class="org-radio-station-title">Polskie Radio CC</strong>
+                    <div class="org-radio-status-line">
+                      <span class="org-radio-live-dot" aria-hidden="true"></span>
+                      <span id="radioLiveStatus" class="org-radio-status-text">Wstrzymano</span>
+                      <span class="org-radio-bitrate">LIVE</span>
                     </div>
                   </div>
-                  <div class="org-radio-bottom">
-                    <div class="org-radio-tabs" role="tablist" aria-label="Kanały radiowe Christian Culture">
-                      <button type="button" class="org-radio-tab is-active" data-radio-station="0" aria-pressed="true">Radio CC</button>
-                      <button type="button" class="org-radio-tab" data-radio-station="1" aria-pressed="false">Muzyka</button>
-                      <button type="button" class="org-radio-tab" data-radio-station="2" aria-pressed="false">Biblia</button>
-                    </div>
-                    <div class="org-radio-vol">
-                      <button type="button" class="org-radio-mute-btn" id="radioMuteBtn" aria-pressed="false" aria-label="Wycisz lub przywróć dźwięk" title="Wycisz">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.8 5.5a9 9 0 0 1 0 13"/></svg>
-                      </button>
-                      <input type="range" id="radioVolumeSlider" class="org-radio-slider" min="0" max="1" step="0.05" value="0.85" aria-label="Głośność radia" />
-                    </div>
+
+                  <div class="org-radio-controls">
+                    <button type="button" class="org-radio-step-btn" id="radioPrevStationBtn" aria-label="Poprzednia stacja" title="Poprzednia stacja">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                    </button>
+                    <button type="button" class="org-radio-play-btn" id="radioMainPlayBtn" aria-pressed="false" aria-label="Włącz Polskie Radio Christian Culture" title="Włącz / Zatrzymaj radio">
+                      <svg class="radio-ico-play" width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 5 20 12 7 19 7 5"/></svg>
+                      <svg class="radio-ico-stop" width="26" height="26" viewBox="0 0 24 24" fill="currentColor" hidden aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="3.5"/></svg>
+                    </button>
+                    <button type="button" class="org-radio-step-btn" id="radioNextStationBtn" aria-label="Następna stacja" title="Następna stacja">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                    </button>
+                  </div>
+
+                  <div class="org-radio-tabs" role="tablist" aria-label="Kanały radiowe Christian Culture">
+                    <button type="button" class="org-radio-tab is-active" data-radio-station="0" aria-pressed="true">Radio CC</button>
+                    <button type="button" class="org-radio-tab" data-radio-station="1" aria-pressed="false">Muzyka</button>
+                    <button type="button" class="org-radio-tab" data-radio-station="2" aria-pressed="false">Biblia</button>
+                  </div>
+
+                  <div class="org-radio-vol">
+                    <button type="button" class="org-radio-mute-btn" id="radioMuteBtn" aria-pressed="false" aria-label="Wycisz lub przywróć dźwięk" title="Wycisz">
+                      <svg class="vol-ico-on" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.8 5.5a9 9 0 0 1 0 13"/></svg>
+                      <svg class="vol-ico-muted" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="22" y1="9" x2="16" y2="15"/><line x1="16" y1="9" x2="22" y2="15"/></svg>
+                    </button>
+                    <input type="range" id="radioVolumeSlider" class="org-radio-slider" min="0" max="1" step="0.05" value="0.85" aria-label="Głośność radia" />
                   </div>
                 </div>
                 <div class="modules">

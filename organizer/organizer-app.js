@@ -15,8 +15,8 @@ import {
   getDailyBiblePlanSlice,
   getSabbathNotice,
   getWarsawClockInfo
-} from './organizer-plan.js?v=20261207_20';
-import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_20';
+} from './organizer-plan.js?v=20261207_21';
+import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_21';
 
 const LOCAL_DAY_PREFIX = 'cc-organizer-2027:day:';
 const LOCAL_MONTH_PREFIX = 'cc-organizer-2027:month:';
@@ -2150,6 +2150,8 @@ function initHeaderRadioControl() {
 
   const syncAllRadioUi = () => {
     const station = RADIO_STATIONS[stationIdx] || RADIO_STATIONS[0];
+    const effectiveVol = muted ? 0 : volume;
+    const isMutedUi = muted || effectiveVol === 0;
     if (hdrBtn) {
       togglePlayStopIcons(hdrBtn, playing);
       hdrBtn.setAttribute(
@@ -2169,8 +2171,23 @@ function initHeaderRadioControl() {
     }
     if (titleEl) titleEl.textContent = station.name;
     if (statusEl) statusEl.textContent = playing ? 'NA ŻYWO' : 'Wstrzymano';
-    if (muteBtn) muteBtn.setAttribute('aria-pressed', String(muted));
-    if (volSlider) volSlider.value = String(muted ? 0 : volume);
+    if (muteBtn) {
+      muteBtn.setAttribute('aria-pressed', String(isMutedUi));
+      const icoOn = muteBtn.querySelector('.vol-ico-on');
+      const icoOff = muteBtn.querySelector('.vol-ico-muted');
+      if (icoOn) {
+        if (isMutedUi) icoOn.setAttribute('hidden', '');
+        else icoOn.removeAttribute('hidden');
+      }
+      if (icoOff) {
+        if (isMutedUi) icoOff.removeAttribute('hidden');
+        else icoOff.setAttribute('hidden', '');
+      }
+    }
+    if (volSlider) {
+      volSlider.value = String(effectiveVol);
+      volSlider.style.setProperty('--vol-pct', `${Math.round(effectiveVol * 100)}%`);
+    }
     tabs.forEach((tab) => {
       const match = Number(tab.dataset.radioStation) === stationIdx;
       tab.classList.toggle('is-active', match);
@@ -2260,6 +2277,7 @@ function initHeaderRadioControl() {
   });
   muteBtn?.addEventListener('click', () => {
     muted = !muted;
+    if (!muted && volume === 0) volume = 0.85;
     if (audio) {
       audio.muted = muted;
       audio.volume = muted ? 0 : volume;
