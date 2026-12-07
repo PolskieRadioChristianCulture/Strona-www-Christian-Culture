@@ -533,6 +533,17 @@ test('Generated A5 PDF files exist with exact page counts (40 & 396) and zero pr
   assert.ok(html.includes('Polskie Radio Christian Culture'));
   assert.ok(html.includes('polskieradio.cc'));
   assert.ok(html.includes('/app-christian-culture.png'));
+
+  // Prevent stale CDN/browser ES-module mismatch: index.html and organizer-app.js sub-imports must share exact ?v= tag
+  const cssVer = /\/organizer\/organizer\.css\?v=([A-Za-z0-9_]+)/.exec(html)?.[1];
+  const jsVer = /\/organizer\/organizer-app\.js\?v=([A-Za-z0-9_]+)/.exec(html)?.[1];
+  assert.ok(cssVer && jsVer, 'organizer/index.html must version organizer.css and organizer-app.js');
+  assert.equal(cssVer, jsVer, 'organizer.css and organizer-app.js ?v= versions must match');
+  const appJs = fs.readFileSync(path.join(ROOT, 'organizer/organizer-app.js'), 'utf8');
+  const planVer = /from '\.\/organizer-plan\.js\?v=([A-Za-z0-9_]+)'/.exec(appJs)?.[1];
+  const qrVer = /from '\.\/organizer-qr\.js\?v=([A-Za-z0-9_]+)'/.exec(appJs)?.[1];
+  assert.equal(planVer, jsVer, 'organizer-plan.js ES import must carry matching ?v= tag to prevent 7-day CDN cache mismatch');
+  assert.equal(qrVer, jsVer, 'organizer-qr.js ES import must carry matching ?v= tag to prevent 7-day CDN cache mismatch');
 });
 
 test('Attractive organizer aliases (including /Organizer2027) 301-redirect cleanly without colliding with /kalendarz-2027', async () => {

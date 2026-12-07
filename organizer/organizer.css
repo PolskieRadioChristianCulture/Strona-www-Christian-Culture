@@ -567,9 +567,38 @@ html.dark button.danger-btn {
 
 a {
   color: inherit;
-  text-decoration: underline;
-  text-decoration-color: var(--accent);
-  text-underline-offset: 3px;
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+/* Przycisk powrotu na górę (#backToTopBtn) dopasowany do edycji Kobiecej (róż) i Męskiej (pomarańcz) */
+html.edition-kobieta body #backToTopBtn[data-cc-back-to-top] {
+  background: linear-gradient(135deg, #db2777 0%, #9d174d 100%) !important;
+  color: #ffffff !important;
+  border: 1.5px solid #fbcfe8 !important;
+  box-shadow: 0 6px 20px rgba(157, 23, 77, 0.45) !important;
+}
+html.edition-kobieta body #backToTopBtn[data-cc-back-to-top]:hover {
+  background: #be185d !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+  box-shadow: 0 8px 24px rgba(157, 23, 77, 0.58) !important;
+}
+html.edition-mezczyzna body #backToTopBtn[data-cc-back-to-top] {
+  background: linear-gradient(135deg, #f97316 0%, #c2410c 100%) !important;
+  color: #ffffff !important;
+  border: 1.5px solid #fed7aa !important;
+  box-shadow: 0 6px 20px rgba(154, 52, 18, 0.45) !important;
+}
+html.edition-mezczyzna body #backToTopBtn[data-cc-back-to-top]:hover {
+  background: #ea580c !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+  box-shadow: 0 8px 24px rgba(154, 52, 18, 0.58) !important;
 }
 
 /* Segmented Edition Switcher (Kobieca / Męska) */
@@ -982,6 +1011,22 @@ html.edition-mezczyzna .mock-hero-scrim {
   position: relative;
   z-index: 2;
   padding: 20px 22px;
+}
+
+.mock-hero-zone.mock-hero-start {
+  justify-content: flex-start;
+}
+
+.mock-hero-zone.mock-hero-start .mock-hero-scrim {
+  background: linear-gradient(180deg, rgba(16, 10, 22, 0.58) 0%, rgba(16, 10, 22, 0.24) 46%, rgba(16, 10, 22, 0.14) 100%);
+}
+
+html.edition-mezczyzna .mock-hero-zone.mock-hero-start .mock-hero-scrim {
+  background: linear-gradient(180deg, rgba(11, 15, 23, 0.64) 0%, rgba(11, 15, 23, 0.26) 46%, rgba(11, 15, 23, 0.14) 100%);
+}
+
+.mock-hero-zone.mock-hero-start .mock-hero-content {
+  padding: clamp(28px, 4.5vw, 52px) 26px 24px;
 }
 
 .mock-folio-chip {
@@ -1412,6 +1457,9 @@ button.mock-dark-row:hover {
   }
   .mock-hero-content {
     padding: 16px 16px 26px;
+  }
+  .mock-hero-zone.mock-hero-start .mock-hero-content {
+    padding: 18px 16px 28px;
   }
   .mock-card-zone {
     border-radius: 22px 22px 0 0;

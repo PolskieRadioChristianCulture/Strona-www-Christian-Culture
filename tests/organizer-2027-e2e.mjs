@@ -183,6 +183,12 @@ async function run() {
       const trackScrollbar = getComputedStyle(track).scrollbarWidth;
       const footerText = document.querySelector('.org-footer')?.textContent || '';
       const outlineSvgCount = document.querySelectorAll('[data-tile-panel="rules"] .mock-date-icon svg, [data-tile-panel="rules"] .mock-app-badge svg, [data-tile-panel="rules"] .mock-row-ico svg, [data-tile-panel="biblePlan"] .mock-row-ico svg, [data-tile-panel="yearCal"] .mock-dark-row svg').length;
+      const startFolioCount = document.querySelectorAll('[data-tile-panel="rules"] .mock-folio-chip').length;
+      const startHeroZoneRect = document.querySelector('[data-tile-panel="rules"] .mock-hero-zone')?.getBoundingClientRect();
+      const startHeroContentRect = document.querySelector('[data-tile-panel="rules"] .mock-hero-content')?.getBoundingClientRect();
+      const startHeroOffsetRatio = (startHeroZoneRect && startHeroContentRect && startHeroZoneRect.height > 0)
+        ? (startHeroContentRect.top - startHeroZoneRect.top) / startHeroZoneRect.height
+        : 1;
       return {
         plusBorderWidth: parseFloat(plusStyle.borderTopWidth || '0'),
         plusBorderRadius: plusStyle.borderRadius,
@@ -202,7 +208,9 @@ async function run() {
         htmlScrollbar,
         trackScrollbar,
         footerText,
-        outlineSvgCount
+        outlineSvgCount,
+        startFolioCount,
+        startHeroOffsetRatio
       };
     });
     assert.equal(layoutMetricsDesktop.plusBorderWidth, 0, 'Top-left + should have no circular border');
@@ -224,6 +232,19 @@ async function run() {
     assert.equal(layoutMetricsDesktop.trackScrollbar, 'none', 'Book track scrollbar must be hidden');
     assert.doesNotMatch(layoutMetricsDesktop.footerText, /llms\.txt|Organizer2027/i, 'Footer must omit AI llms.txt & alias links');
     assert.ok(layoutMetricsDesktop.outlineSvgCount >= 12, `Expected >= 12 outline SVG icons across Strona 1/3/9, got ${layoutMetricsDesktop.outlineSvgCount}`);
+    assert.equal(layoutMetricsDesktop.startFolioCount, 0, 'STRONA 01 / 12 • START chip must be removed from hero graphic');
+    assert.ok(layoutMetricsDesktop.startHeroOffsetRatio < 0.35, `Start hero title must sit in upper area of graphic (ratio=${layoutMetricsDesktop.startHeroOffsetRatio})`);
+    const footerLinkDecoration = await page.evaluate(() => getComputedStyle(document.querySelector('.org-footer a')).textDecorationLine);
+    assert.equal(footerLinkDecoration, 'none', 'Footer polskieradio.cc link must not be underlined');
+
+    // Verify themed #backToTopBtn in Kobieca (pink) vs Męska (orange) when attached
+    await page.waitForSelector('#backToTopBtn[data-cc-back-to-top]', { state: 'attached', timeout: 4000 });
+    const bttPink = await page.evaluate(() => {
+      const b = document.getElementById('backToTopBtn');
+      const st = getComputedStyle(b);
+      return { bg: st.backgroundImage + ' ' + st.backgroundColor, border: st.borderTopColor };
+    });
+    assert.match(bttPink.border.toLowerCase(), /rgb\(251,\s*207,\s*232\)/, `Kobieca #backToTopBtn must use pink border, got ${bttPink.border}`);
     assert.match(await page.getAttribute('#heroImgStart', 'src'), /hero-kobieta-start\.webp/);
 
     // Verify Mission button toggles bottom mission support panel cleanly

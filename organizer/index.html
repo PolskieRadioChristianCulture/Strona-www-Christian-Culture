@@ -145,7 +145,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
   <link rel="stylesheet" href="/css/cc-mobile-edge.css?v=20261113_edge13" />
-  <link rel="stylesheet" href="/organizer/organizer.css?v=20261207_11" />
+  <link rel="stylesheet" href="/organizer/organizer.css?v=20261207_12" />
 
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
@@ -156,7 +156,7 @@
   <script src="/components/cc-omni-search.js?v=20261128_1" defer></script>
   <script src="/js/cc-back-to-top.js?v=20261116_btt5" defer></script>
   <script src="/js/vendor-qrcode.min.js" defer></script>
-  <script type="module" src="/organizer/organizer-app.js?v=20261207_11"></script>
+  <script type="module" src="/organizer/organizer-app.js?v=20261207_12"></script>
 </head>
 <body>
   <a class="skip-link no-print" href="#mainContent">Przejdź do organizera</a>
@@ -368,13 +368,12 @@
         <div class="book-track" id="organizerBookTrack" tabindex="0" role="region" aria-label="Strony wydrukowanego organizera — przewijaj w lewo lub w prawo">
 
           <!-- STRONA 1: START • BLIŻEJ BOGA 2027 -->
-          <article class="organizer-page-slide tile-panel" data-tile-panel="rules" data-page-num="1">
+          <article class="organizer-page-slide tile-panel" data-tile-panel="rules" data-page-num="1" aria-current="page">
             <div class="single-tile-card paper-sheet mock-sheet mock-split-layout">
-              <div class="mock-hero-zone">
+              <div class="mock-hero-zone mock-hero-start">
                 <img id="heroImgStart" class="mock-hero-img" src="/organizer/assets/hero-kobieta-start.webp" alt="Bliżej Boga 2027 — Biblijny Organizer Christian Culture" />
                 <div class="mock-hero-scrim" aria-hidden="true"></div>
                 <div class="mock-hero-content">
-                  <span class="mock-folio-chip">STRONA 01 / 12 • START</span>
                   <div class="mock-hero-title">
                     <span class="mock-title-main">BLIŻEJ BOGA</span>
                     <span class="mock-title-year" id="heroYearLabel">2026</span>
@@ -456,7 +455,7 @@
           </article>
 
           <!-- STRONA 2: Z BIBLIĄ ZA PAN BRAT & ROZWAŻANIE -->
-          <article class="organizer-page-slide tile-panel" data-tile-panel="devotion" data-page-num="2" data-day-gated="1">
+          <article class="organizer-page-slide tile-panel" data-tile-panel="devotion" data-page-num="2" data-day-gated="1" aria-current="false">
             <div class="single-tile-card paper-sheet mock-sheet mock-split-layout">
               <div class="mock-hero-zone mock-hero-compact">
                 <img class="mock-hero-img" src="/organizer/assets/hero-bible-glow.webp" alt="Otwarta Biblia w świetle poranka" loading="lazy" />
@@ -502,7 +501,7 @@
           </article>
 
           <!-- STRONA 3: ROCZNY PLAN CZYTANIA 66 KSIĄG -->
-          <article class="organizer-page-slide tile-panel" data-tile-panel="biblePlan" data-page-num="3">
+          <article class="organizer-page-slide tile-panel" data-tile-panel="biblePlan" data-page-num="3" aria-current="false">
             <div class="single-tile-card paper-sheet mock-sheet mock-split-layout">
               <div class="mock-hero-zone mock-hero-bible-ring">
                 <img class="mock-hero-img" src="/organizer/assets/hero-bible-glow.webp" alt="Otwarta Biblia — Plan czytania 66 ksiąg" loading="lazy" />
@@ -568,7 +567,7 @@
           </article>
 
           <!-- STRONA 4: MODLITWA I WDZIĘCZNOŚĆ -->
-          <article class="organizer-page-slide tile-panel" data-tile-panel="prayer" data-page-num="4" data-day-gated="1">
+          <article class="organizer-page-slide tile-panel" data-tile-panel="prayer" data-page-num="4" data-day-gated="1" aria-current="false">
             <div class="single-tile-card paper-sheet mock-sheet mock-split-layout">
               <div class="mock-hero-zone mock-hero-compact">
                 <img id="heroImgPrayer" class="mock-hero-img" src="/organizer/assets/hero-kobieta-modlitwa.webp" alt="Modlitwa i wdzięczność" loading="lazy" />
@@ -609,7 +608,7 @@
           </article>
 
           <!-- STRONA 5: TRZY PRIORYTETY & 6 NAWYKÓW DNIA -->
-          <article class="organizer-page-slide tile-panel" data-tile-panel="tasksHabits" data-page-num="5" data-day-gated="1">
+          <article class="organizer-page-slide tile-panel" data-tile-panel="tasksHabits" data-page-num="5" data-day-gated="1" aria-current="false">
             <div class="single-tile-card paper-sheet">
               <div class="sheet-folio">
                 <span>STRONA 05 / 12 • PRIORYTETY I NAWYKI</span>
@@ -657,7 +656,7 @@
           </article>
 
           <!-- STRONA 6: RODZINA, SŁUŻBA, FINANSE I WIECZÓR -->
-          <article class="organizer-page-slide tile-panel" data-tile-panel="lifeEvening" data-page-num="6" data-day-gated="1">
+          <article class="organizer-page-slide tile-panel" data-tile-panel="lifeEvening" data-page-num="6" data-day-gated="1" aria-current="false">
             <div class="single-tile-card paper-sheet">
               <div class="sheet-folio">
                 <span>STRONA 06 / 12 • ŻYCIE, SŁUŻBA I WIECZÓR</span>
@@ -708,7 +707,7 @@
           </article>
 
           <!-- STRONA 7: PLAN I REFLEKSJA MIESIĄCA -->
-          <article class="organizer-page-slide tile-panel" data-tile-panel="monthPlan" data-page-num="7" data-day-gated="1">
+          <article class="organizer-page-slide tile-panel" data-tile-panel="monthPlan" data-page-num="7" data-day-gated="1" aria-current="false">
             <div class="single-tile-card paper-sheet">
               <div class="sheet-folio">
                 <span>STRONA 07 / 12 • PLAN I REFLEKSJA MIESIĄCA</span>
@@ -771,7 +770,7 @@
           </article>
 
           <!-- STRONA 8: CELE ROCZNE 2027 -->
-          <article class="organizer-page-slide tile-panel" data-tile-panel="goals" data-page-num="8">
+          <article class="organizer-page-slide tile-panel" data-tile-panel="goals" data-page-num="8" aria-current="false">
             <div class="single-tile-card paper-sheet mock-sheet mock-split-layout">
               <div class="mock-hero-zone mock-hero-compact">
                 <img id="heroImgGoals" class="mock-hero-img" src="/organizer/assets/hero-kobieta-cele.webp" alt="Cele roczne 2027 i rozwój" loading="lazy" />
@@ -818,7 +817,7 @@
           </article>
 
           <!-- STRONA 9: KALENDARZ ROCZNY 2027 (365 DNI) -->
-          <article class="organizer-page-slide tile-panel" data-tile-panel="yearCal" data-page-num="9">
+          <article class="organizer-page-slide tile-panel" data-tile-panel="yearCal" data-page-num="9" aria-current="false">
             <div class="single-tile-card paper-sheet mock-sheet mock-split-layout">
               <div class="mock-hero-zone mock-hero-dark-panel">
                 <div class="mock-hero-content">
@@ -868,7 +867,7 @@
           </article>
 
           <!-- STRONA 10: WYDANIE A5 DO DRUKU & KODY QR -->
-          <article class="organizer-page-slide tile-panel" data-tile-panel="printQr" data-page-num="10">
+          <article class="organizer-page-slide tile-panel" data-tile-panel="printQr" data-page-num="10" aria-current="false">
             <div class="single-tile-card paper-sheet">
               <div class="sheet-folio">
                 <span>STRONA 10 / 12 • EDYCJA A5 DO DRUKU &amp; QR</span>
@@ -886,7 +885,7 @@
           </article>
 
           <!-- STRONA 11: RADIO CHRISTIAN CULTURE 24/7 -->
-          <article class="organizer-page-slide tile-panel" data-tile-panel="radio" data-page-num="11">
+          <article class="organizer-page-slide tile-panel" data-tile-panel="radio" data-page-num="11" aria-current="false">
             <div class="single-tile-card paper-sheet mock-dark-showcase">
               <div class="sheet-folio">
                 <span>STRONA 11 / 12 • RADIO CHRISTIAN CULTURE 24/7</span>
@@ -916,7 +915,7 @@
           </article>
 
           <!-- STRONA 12: EKOSYSTEM CC, PRYWATNOŚĆ I MECENAT -->
-          <article class="organizer-page-slide tile-panel" data-tile-panel="ecosystem" data-page-num="12">
+          <article class="organizer-page-slide tile-panel" data-tile-panel="ecosystem" data-page-num="12" aria-current="false">
             <div class="single-tile-card paper-sheet mock-dark-showcase">
               <div class="sheet-folio">
                 <span>STRONA 12 / 12 • CHRISTIAN CULTURE • EKOSYSTEM</span>
