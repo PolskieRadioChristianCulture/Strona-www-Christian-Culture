@@ -518,3 +518,42 @@ test('Generated A5 PDF files exist with exact page counts (40 & 396) and zero pr
   assert.ok(html.includes('polskieradio.cc'));
   assert.ok(html.includes('/app-christian-culture.png'));
 });
+
+test('Attractive organizer aliases (including /Organizer2027) 301-redirect cleanly without colliding with /kalendarz-2027', async () => {
+  const aliases = [
+    '/Organizer2027',
+    '/organizer2027',
+    '/organizer2027/',
+    '/Organizer',
+    '/organizer-2027',
+    '/organizer-biblijny',
+    '/biblijny-organizer',
+    '/biblijny-organizer-2027',
+    '/blizej-boga',
+    '/bli%C5%BCej-boga',
+    '/blizejboga',
+    '/blizej-boga-2027',
+    '/blizejboga2027',
+    '/rok-z-jezusem',
+    '/rok-z-bogiem',
+    '/365-z-bogiem',
+    '/planer-2027',
+    '/moj-planer-2027',
+    '/moj-2027',
+    '/closer-to-god',
+    '/bible-organizer'
+  ];
+
+  const env = { ASSETS: { async fetch() { return new Response('Not Found', { status: 404 }); } } };
+  for (const pathAlias of aliases) {
+    const res = await worker.fetch(new Request(`https://polskieradio.cc${pathAlias}?utm_source=alias`), env, {});
+    assert.equal(res.status, 301, `Expected 301 for ${pathAlias}`);
+    assert.equal(res.headers.get('location'), 'https://polskieradio.cc/organizer?utm_source=alias', `Unexpected target for ${pathAlias}`);
+  }
+
+  // Ensure existing /kalendarz-2027 still resolves to /kalendarz (NOT /organizer)
+  const calEnv = { ASSETS: { async fetch() { return new Response('ok', { status: 200 }); } } };
+  const calRes = await worker.fetch(new Request('https://polskieradio.cc/kalendarz-2027'), calEnv, {});
+  assert.ok([301, 302].includes(calRes.status), '/kalendarz-2027 should use existing calendar redirect');
+  assert.equal(calRes.headers.get('location'), 'https://polskieradio.cc/kalendarz');
+});

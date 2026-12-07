@@ -52,8 +52,8 @@ Status: **Gotowe na przegląd / staging — NIE wdrożone na produkcję (`main`)
 - `docs/organizer-2027/README.md`
 
 ### Zmienione pliki
-- `_worker.js` (routing `/api/organizer/*`, `/organizer`, `/blizej-boga`, CSP nonce, blokada `/organizer/private-assets/` w `BLOCKED_PREFIXES`)
-- `_redirects` (reguły `/organizer`, `/blizej-boga`, `/blizej-boga-2027`)
+- `_worker.js` (routing `/api/organizer/*`, `/organizer`, `/Organizer2027`, alternatywne adresy 301, CSP nonce, blokada `/organizer/private-assets/` w `BLOCKED_PREFIXES`)
+- `_redirects` (reguły `/organizer` oraz 21 przyjaznych aliasów 301, m.in. `/Organizer2027`, `/blizej-boga`, `/rok-z-jezusem`, `/biblijny-organizer`, `/planer-2027`, `/365-z-bogiem`, `/closer-to-god` — bez kolizji z istniejącym `/kalendarz-2027`)
 - `_headers` (reguły cache i `noindex, nofollow` na etapie staging dla `/organizer*`)
 - `services/cc-one/app-registry.js` (rejestracja modułu `organizer` w `CC_ONE_MODULES` bez naruszenia 30 bazowych usług)
 - `js/cc-pro-manager.js` (wpis `organizer` w `CCProManager.SERVICES`)

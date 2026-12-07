@@ -1971,8 +1971,34 @@ export default {
     if (url.pathname.startsWith('/api/organizer/')) {
       return handleOrganizerApi(request, env, { verifyToken: (tok) => verifyFirebaseIdToken(tok) });
     }
-    const orgPathLower = url.pathname.toLowerCase().replace(/\/$/, '');
-    if (orgPathLower === '/blizej-boga' || orgPathLower === '/blizej-boga-2027') {
+    let orgDecoded = url.pathname;
+    try { orgDecoded = decodeURIComponent(orgDecoded); } catch { /* keep raw pathname */ }
+    const orgTrimmed = orgDecoded.replace(/\/+$/, '');
+    const orgPathLower = orgTrimmed.toLowerCase();
+    const ORGANIZER_ALIAS_PATHS = new Set([
+      '/organizer2027',
+      '/organizer-2027',
+      '/organizer-biblijny',
+      '/biblijny-organizer',
+      '/biblijny-organizer-2027',
+      '/blizej-boga',
+      '/bliżej-boga',
+      '/blizejboga',
+      '/blizej-boga-2027',
+      '/bliżej-boga-2027',
+      '/blizejboga2027',
+      '/rok-z-jezusem',
+      '/rok-z-bogiem',
+      '/365-z-bogiem',
+      '/planer-2027',
+      '/moj-planer-2027',
+      '/mój-planer-2027',
+      '/moj-2027',
+      '/mój-2027',
+      '/closer-to-god',
+      '/bible-organizer'
+    ]);
+    if (ORGANIZER_ALIAS_PATHS.has(orgPathLower) || (orgPathLower === '/organizer' && orgTrimmed !== '/organizer')) {
       const targetUrl = new URL(request.url);
       targetUrl.pathname = '/organizer';
       return Response.redirect(targetUrl.toString(), 301);
