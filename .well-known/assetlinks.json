@@ -50,5 +50,83 @@
         "D6:EE:3B:0C:28:3B:5A:BE:92:1A:F3:45:7B:D0:DA:D9:F3:89:EA:38:50:33:C3:D0:49:2C:5C:2B:33:CC:DD:92"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "cc.polskieradio.dobrzezejestes",
+      "sha256_cert_fingerprints": [
+        "D6:EE:3B:0C:28:3B:5A:BE:92:1A:F3:45:7B:D0:DA:D9:F3:89:EA:38:50:33:C3:D0:49:2C:5C:2B:33:CC:DD:92"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "cc.polskieradio.lumina",
+      "sha256_cert_fingerprints": [
+        "D6:EE:3B:0C:28:3B:5A:BE:92:1A:F3:45:7B:D0:DA:D9:F3:89:EA:38:50:33:C3:D0:49:2C:5C:2B:33:CC:DD:92"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "cc.polskieradio.bibliaaudio",
+      "sha256_cert_fingerprints": [
+        "D6:EE:3B:0C:28:3B:5A:BE:92:1A:F3:45:7B:D0:DA:D9:F3:89:EA:38:50:33:C3:D0:49:2C:5C:2B:33:CC:DD:92"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "cc.polskieradio.player",
+      "sha256_cert_fingerprints": [
+        "D6:EE:3B:0C:28:3B:5A:BE:92:1A:F3:45:7B:D0:DA:D9:F3:89:EA:38:50:33:C3:D0:49:2C:5C:2B:33:CC:DD:92"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "cc.polskieradio.mojabiblia",
+      "sha256_cert_fingerprints": [
+        "D6:EE:3B:0C:28:3B:5A:BE:92:1A:F3:45:7B:D0:DA:D9:F3:89:EA:38:50:33:C3:D0:49:2C:5C:2B:33:CC:DD:92"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "cc.polskieradio.holos",
+      "sha256_cert_fingerprints": [
+        "D6:EE:3B:0C:28:3B:5A:BE:92:1A:F3:45:7B:D0:DA:D9:F3:89:EA:38:50:33:C3:D0:49:2C:5C:2B:33:CC:DD:92"
+      ]
+    }
   }
 ]

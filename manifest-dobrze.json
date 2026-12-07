@@ -1,0 +1,19 @@
+{
+  "id": "/dobrze-ze-jestes-app",
+  "name": "Dobrze, że jesteś — Christian Culture",
+  "short_name": "Dobrze, że jesteś",
+  "description": "Poranne i dzienne rozważania biblijne Christian Culture z czytaniem lektora (TTS), wersetem dnia UBG i trybem offline.",
+  "start_url": "/dobrze-ze-jestes/?source=pwa",
+  "scope": "/dobrze-ze-jestes/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090A0F",
+  "theme_color": "#090A0F",
+  "lang": "pl-PL",
+  "categories": ["books", "lifestyle", "education"],
+  "icons": [
+    { "src": "/aplikacje/dobrze-ze-jestes/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/aplikacje/dobrze-ze-jestes/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/aplikacje/dobrze-ze-jestes/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

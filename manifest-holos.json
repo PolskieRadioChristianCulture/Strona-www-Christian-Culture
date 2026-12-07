@@ -1,0 +1,19 @@
+{
+  "id": "/holos-app",
+  "name": "HOLOS — Chrześcijański Life OS",
+  "short_name": "HOLOS",
+  "description": "Cele 2027, Tarcza Szabatu, metoda 5-10-15, nawyki, modlitwa i synchronizacja z Google Calendar.",
+  "start_url": "/holos.html?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070910",
+  "theme_color": "#070910",
+  "lang": "pl-PL",
+  "categories": ["productivity", "lifestyle"],
+  "icons": [
+    { "src": "/aplikacje/holos/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/aplikacje/holos/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/aplikacje/holos/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

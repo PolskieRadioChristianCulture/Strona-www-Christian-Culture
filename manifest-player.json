@@ -1,0 +1,19 @@
+{
+  "id": "/player-app",
+  "name": "Player Radio CC — Christian Culture Audio",
+  "short_name": "Player Radio CC",
+  "description": "Odtwarzacz muzyki chrześcijańskiej, audycji, radia 24/7 i podcastów PolskieRadio.cc.",
+  "start_url": "/player?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0A0A0A",
+  "theme_color": "#0A0A0A",
+  "lang": "pl-PL",
+  "categories": ["music", "entertainment"],
+  "icons": [
+    { "src": "/aplikacje/player/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/aplikacje/player/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/aplikacje/player/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

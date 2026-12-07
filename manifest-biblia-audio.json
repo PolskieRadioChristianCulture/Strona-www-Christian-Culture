@@ -1,0 +1,19 @@
+{
+  "id": "/biblia-audio-app",
+  "name": "Biblia Audio CC — Słuchowisko Biblijne",
+  "short_name": "Biblia Audio",
+  "description": "Słuchaj Pisma Świętego rozdział po rozdziale (UBG, mastering -16 LUFS) oraz Radia Biblia Audio 24/7.",
+  "start_url": "/biblia-audio/?source=pwa",
+  "scope": "/biblia-audio/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#05070B",
+  "theme_color": "#05070B",
+  "lang": "pl-PL",
+  "categories": ["music", "books", "education"],
+  "icons": [
+    { "src": "/aplikacje/biblia-audio/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/aplikacje/biblia-audio/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/aplikacje/biblia-audio/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

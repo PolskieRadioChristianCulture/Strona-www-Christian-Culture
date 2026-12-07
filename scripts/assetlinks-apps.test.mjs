@@ -13,6 +13,13 @@ const APPS = {
   'cc.polskieradio.lumimess': 'D6:EE:3B:0C:28:3B:5A:BE:92:1A:F3:45:7B:D0:DA:D9:F3:89:EA:38:50:33:C3:D0:49:2C:5C:2B:33:CC:DD:92',
   // Bliżej Boga 2027 Organizer (TWA) — klucz lokalnie w %USERPROFILE%\.cc-keys\lumi-mess-android
   'cc.polskieradio.organizer': 'D6:EE:3B:0C:28:3B:5A:BE:92:1A:F3:45:7B:D0:DA:D9:F3:89:EA:38:50:33:C3:D0:49:2C:5C:2B:33:CC:DD:92',
+  // Fala 1 reaktywacji aplikacji Android CC (TWA v2.0.0)
+  'cc.polskieradio.dobrzezejestes': 'D6:EE:3B:0C:28:3B:5A:BE:92:1A:F3:45:7B:D0:DA:D9:F3:89:EA:38:50:33:C3:D0:49:2C:5C:2B:33:CC:DD:92',
+  'cc.polskieradio.lumina': 'D6:EE:3B:0C:28:3B:5A:BE:92:1A:F3:45:7B:D0:DA:D9:F3:89:EA:38:50:33:C3:D0:49:2C:5C:2B:33:CC:DD:92',
+  'cc.polskieradio.bibliaaudio': 'D6:EE:3B:0C:28:3B:5A:BE:92:1A:F3:45:7B:D0:DA:D9:F3:89:EA:38:50:33:C3:D0:49:2C:5C:2B:33:CC:DD:92',
+  'cc.polskieradio.player': 'D6:EE:3B:0C:28:3B:5A:BE:92:1A:F3:45:7B:D0:DA:D9:F3:89:EA:38:50:33:C3:D0:49:2C:5C:2B:33:CC:DD:92',
+  'cc.polskieradio.mojabiblia': 'D6:EE:3B:0C:28:3B:5A:BE:92:1A:F3:45:7B:D0:DA:D9:F3:89:EA:38:50:33:C3:D0:49:2C:5C:2B:33:CC:DD:92',
+  'cc.polskieradio.holos': 'D6:EE:3B:0C:28:3B:5A:BE:92:1A:F3:45:7B:D0:DA:D9:F3:89:EA:38:50:33:C3:D0:49:2C:5C:2B:33:CC:DD:92',
 };
 
 test('assetlinks.json: poprawny JSON z wpisami wszystkich aplikacji Android CC', () => {
