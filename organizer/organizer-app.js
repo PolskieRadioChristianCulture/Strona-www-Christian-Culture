@@ -633,7 +633,6 @@ function openRightDrawer() {
   el('rightDrawerBackdrop').hidden = false;
   el('rightOrganizerDrawer').hidden = false;
   el('openRightOrganizerBtn').setAttribute('aria-expanded', 'true');
-  el('rightEdgeTabBtn').setAttribute('aria-expanded', 'true');
   el('closeRightOrganizerBtn').focus();
 }
 
@@ -642,7 +641,6 @@ function closeRightDrawer() {
   el('rightOrganizerDrawer').hidden = true;
   el('rightDrawerBackdrop').hidden = true;
   el('openRightOrganizerBtn').setAttribute('aria-expanded', 'false');
-  el('rightEdgeTabBtn').setAttribute('aria-expanded', 'false');
   if (state.drawerReturnFocusEl && typeof state.drawerReturnFocusEl.focus === 'function') {
     state.drawerReturnFocusEl.focus();
   }
@@ -1162,6 +1160,8 @@ async function savePreferences(prefsPatch) {
 }
 
 async function refreshBootstrapAndData() {
+  const prevAuthKey = `${state.auth.authenticated}:${state.auth.uid || ''}:${state.auth.tier}:${state.auth.hasYearAccess}`;
+  const isInitial = !state.initialBootstrapDone;
   const localPrefs = readStorageJson(LOCAL_PREF_KEY, null);
   if (localPrefs) state.prefs = { ...state.prefs, ...localPrefs };
 
@@ -1190,9 +1190,13 @@ async function refreshBootstrapAndData() {
     state.auth.hasYearAccess = false;
   }
 
+  state.initialBootstrapDone = true;
+  const nextAuthKey = `${state.auth.authenticated}:${state.auth.uid || ''}:${state.auth.tier}:${state.auth.hasYearAccess}`;
   applyAppearanceAndEdition();
   updateAuthUi();
-  await Promise.all([loadCurrentMonthAndDay(), loadGoals()]);
+  if (isInitial || prevAuthKey !== nextAuthKey) {
+    await Promise.all([loadCurrentMonthAndDay(), loadGoals()]);
+  }
 
   const modal = el('preferencesModal');
   if (!state.prefs.onboardingDone && modal && typeof modal.showModal === 'function' && !modal.open) {
@@ -1368,7 +1372,6 @@ function wireEvents() {
   // Left + Right Edge Drawers
   el('leftEdgeTriggerBtn').addEventListener('click', openLeftEcosystemEdgePanel);
   el('openRightOrganizerBtn').addEventListener('click', openRightDrawer);
-  el('rightEdgeTabBtn').addEventListener('click', openRightDrawer);
   el('closeRightOrganizerBtn').addEventListener('click', closeRightDrawer);
   el('rightDrawerBackdrop').addEventListener('click', closeRightDrawer);
   document.addEventListener('keydown', (ev) => {

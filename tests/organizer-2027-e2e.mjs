@@ -146,25 +146,43 @@ async function run() {
     assert.equal(await page.locator('#organizerBookTrack .organizer-page-slide').count(), 12);
     assert.match(await page.textContent('#focusedTileIndicator'), /Strona 1 \/ 12/);
 
-    // Verify circle-free + button and exact 1-tile-per-page width in 16:9 desktop
+    assert.equal(await page.locator('#rightEdgeTabBtn').count(), 0, 'Duplicate #rightEdgeTabBtn must be removed');
+    assert.equal((await page.textContent('#openRightOrganizerBtn')).trim(), '', '#openRightOrganizerBtn must be icon-only without Opcje text');
+
+    // Verify circle-free + button, full-screen book shell, inward footer clearance & 1-tile-per-page width in 16:9 desktop
     const layoutMetricsDesktop = await page.evaluate(() => {
       const plus = document.getElementById('leftEdgeTriggerBtn');
       const plusStyle = getComputedStyle(plus);
       const track = document.getElementById('organizerBookTrack');
+      const shell = document.getElementById('bookShell');
+      const footerSpans = [...document.querySelectorAll('.org-footer > span')];
+      const firstFooterRect = footerSpans[0]?.getBoundingClientRect();
+      const lastFooterRect = footerSpans[footerSpans.length - 1]?.getBoundingClientRect();
       const slides = [...track.querySelectorAll('.organizer-page-slide')];
       const maxSlideDelta = Math.max(...slides.map((s) => Math.abs(s.getBoundingClientRect().width - track.getBoundingClientRect().width)));
       return {
         plusBorderWidth: parseFloat(plusStyle.borderTopWidth || '0'),
         plusBorderRadius: plusStyle.borderRadius,
-        maxSlideDelta
+        maxSlideDelta,
+        bookShellWidthDelta: Math.abs(shell.getBoundingClientRect().width - window.innerWidth),
+        footerLeft: firstFooterRect ? Math.round(firstFooterRect.left) : 0,
+        footerRightGap: lastFooterRect ? Math.round(window.innerWidth - lastFooterRect.right) : 0
       };
     });
     assert.equal(layoutMetricsDesktop.plusBorderWidth, 0, 'Top-left + should have no circular border');
     assert.notEqual(layoutMetricsDesktop.plusBorderRadius, '50%', 'Top-left + should not be a circle');
     assert.ok(layoutMetricsDesktop.maxSlideDelta <= 2, `Each slide must match track width (1 tile/page), delta=${layoutMetricsDesktop.maxSlideDelta}`);
+    assert.ok(layoutMetricsDesktop.bookShellWidthDelta <= 2, `Full-screen book shell width delta=${layoutMetricsDesktop.bookShellWidthDelta}`);
+    assert.ok(layoutMetricsDesktop.footerLeft >= 90, `Footer left span should clear floating + button (left=${layoutMetricsDesktop.footerLeft})`);
+    assert.ok(layoutMetricsDesktop.footerRightGap >= 90, `Footer right span should clear floating right button (rightGap=${layoutMetricsDesktop.footerRightGap})`);
     assert.match(await page.getAttribute('#heroImgStart', 'src'), /hero-kobieta-start\.webp/);
 
     await page.screenshot({ path: `${shotDir}/desktop_kobieta_16x9.png`, fullPage: false });
+    await page.evaluate(() => document.querySelector('.org-footer')?.scrollIntoView({ block: 'center' }));
+    await page.waitForTimeout(120);
+    await page.screenshot({ path: `${shotDir}/desktop_footer_check.png`, fullPage: false });
+    await page.evaluate(() => window.scrollTo(0, 0));
+    await page.waitForTimeout(80);
 
     // Check Bottom Dock jump -> Biblia ring & live progress ring calculation
     await page.click('#bottomDockNav [data-open-tile="biblePlan"]');
@@ -321,8 +339,10 @@ async function run() {
           .map((el) => ({ id: el.id || el.className, h: Math.round(el.getBoundingClientRect().height) }))
           .filter((b) => b.h < 42);
         const track = document.getElementById('organizerBookTrack');
+        const shell = document.getElementById('bookShell');
         const firstSlide = track.querySelector('.organizer-page-slide');
         const slideWidthDelta = Math.abs(firstSlide.getBoundingClientRect().width - track.getBoundingClientRect().width);
+        const bookShellWidthDelta = Math.abs(shell.getBoundingClientRect().width - window.innerWidth);
         const rightBtn = document.getElementById('openRightOrganizerBtn');
         const rightVisible = getComputedStyle(rightBtn).display !== 'none' && rightBtn.getBoundingClientRect().width >= 42;
         return {
@@ -331,12 +351,14 @@ async function run() {
           overflowX: doc.scrollWidth > window.innerWidth,
           smallBtns,
           slideWidthDelta,
+          bookShellWidthDelta,
           rightVisible
         };
       });
       assert.equal(metrics.overflowX, false, `Horizontal overflow at ${vp.w}x${vp.h}: scroll=${metrics.scrollWidth} > inner=${metrics.innerWidth}`);
       assert.equal(metrics.smallBtns.length, 0, `Touch target <42px at ${vp.w}px: ${JSON.stringify(metrics.smallBtns)}`);
       assert.ok(metrics.slideWidthDelta <= 2, `One tile per page at ${vp.w}px failed: delta=${metrics.slideWidthDelta}`);
+      assert.ok(metrics.bookShellWidthDelta <= 2, `Full-screen book shell at ${vp.w}px failed: delta=${metrics.bookShellWidthDelta}`);
       assert.equal(metrics.rightVisible, true, `Mobile/desktop 3-bar right drawer trigger must be visible at ${vp.w}px`);
 
       if (vp.w === 360) {
@@ -358,7 +380,7 @@ async function run() {
         await p.screenshot({ path: `${shotDir}/mobile_360_mezczyzna_9x16.png`, fullPage: false });
       }
       if (vp.w === 768) {
-        await p.click('#rightEdgeTabBtn');
+        await p.click('#openRightOrganizerBtn');
         await p.waitForTimeout(150);
         await p.screenshot({ path: `${shotDir}/tablet_768_drawer.png`, fullPage: false });
       }

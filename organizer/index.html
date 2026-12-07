@@ -145,7 +145,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
   <link rel="stylesheet" href="/css/cc-mobile-edge.css?v=20261113_edge13" />
-  <link rel="stylesheet" href="/organizer/organizer.css?v=20261207_7" />
+  <link rel="stylesheet" href="/organizer/organizer.css?v=20261207_8" />
 
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
@@ -156,7 +156,7 @@
   <script src="/components/cc-omni-search.js?v=20261128_1" defer></script>
   <script src="/js/cc-back-to-top.js?v=20261116_btt5" defer></script>
   <script src="/js/vendor-qrcode.min.js" defer></script>
-  <script type="module" src="/organizer/organizer-app.js?v=20261207_5"></script>
+  <script type="module" src="/organizer/organizer-app.js?v=20261207_8"></script>
 </head>
 <body>
   <a class="skip-link no-print" href="#mainContent">Przejdź do organizera</a>
@@ -241,17 +241,13 @@
       <button type="button" id="openPreferences" class="header-desktop-ctrl" aria-label="Ustawienia i wygląd">Ustawienia</button>
       <button type="button" id="themeToggle" class="header-desktop-ctrl" aria-label="Przełącz motyw biały / czarny">◐ Motyw</button>
       <button type="button" class="primary header-desktop-ctrl" id="authBtn">Zaloguj (LUMINA)</button>
-      <button type="button" id="openRightOrganizerBtn" class="burger-right-btn" aria-label="Otwórz prawy panel opcji organizera" title="Opcje organizera (prawy panel)" aria-expanded="false">
+      <button type="button" id="openRightOrganizerBtn" class="burger-right-btn" aria-label="Otwórz prawy panel opcji organizera" title="Opcje organizera" aria-expanded="false">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
           <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
         </svg>
-        <span class="burger-label">Opcje</span>
       </button>
     </div>
   </header>
-
-  <!-- PRZYPIĘTA PRAWOKRAWĘDZIOWA ZAKŁADKA ORGANIZERA (Windows & Tablet) -->
-  <button type="button" id="rightEdgeTabBtn" class="right-edge-tab no-print" aria-label="Otwórz prawy panel opcji organizera 2027" aria-expanded="false">☰ Opcje organizera</button>
 
   <!-- PRAWY PANEL KRAWĘDZIOWY — SZYBKI DOSTĘP DO WSZYSTKICH OPCJI ORGANIZERA -->
   <div id="rightDrawerBackdrop" class="drawer-backdrop no-print" hidden></div>
