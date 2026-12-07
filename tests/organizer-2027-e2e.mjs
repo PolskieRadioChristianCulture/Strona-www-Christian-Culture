@@ -100,6 +100,31 @@ async function run() {
   fs.mkdirSync(shotDir, { recursive: true });
 
   const results = [];
+  const openDrawerPanel = async (p, key) => {
+    if (!(await p.isVisible('#rightOrganizerDrawer'))) {
+      await p.click('#openRightOrganizerBtn');
+      await p.waitForTimeout(160);
+    }
+    if (!(await p.isVisible('#drawerMenuView'))) {
+      await p.click('#drawerBackToMenuBtn');
+      await p.waitForTimeout(120);
+    }
+    assert.equal(await p.isVisible('#drawerMenuView'), true, 'Drawer must open to 5-button launcher menu first');
+    const keys = await p.evaluate(() => [...document.querySelectorAll('#drawerMenuView [data-drawer-open]')].map((b) => b.dataset.drawerOpen));
+    assert.deepEqual(keys, ['calendar', 'habits', 'pages', 'account', 'data']);
+    await p.click(`#drawerMenuView [data-drawer-open="${key}"]`);
+    await p.waitForTimeout(150);
+    const vis = await p.evaluate((k) => {
+      const menuVis = !document.getElementById('drawerMenuView').hidden;
+      const views = [...document.querySelectorAll('#drawerPanelView .drawer-subpanel')].map((s) => ({ k: s.dataset.drawerView, hidden: s.hidden }));
+      const targetVisible = views.some((v) => v.k === k && !v.hidden);
+      const othersHidden = views.filter((v) => v.k !== k).every((v) => v.hidden);
+      return { menuVis, targetVisible, othersHidden };
+    }, key);
+    assert.equal(vis.menuVis, false);
+    assert.equal(vis.targetVisible, true, `Dedicated drawer subpanel ${key} must be visible`);
+    assert.equal(vis.othersHidden, true, `All other drawer subpanels must remain hidden when ${key} is open`);
+  };
   try {
     // 1. Desktop flow (1440x900)
     const context = await browser.newContext({ viewport: { width: 1440, height: 900 } });
@@ -148,10 +173,10 @@ async function run() {
     assert.equal(await page.locator('#organizerBookTrack .organizer-page-slide').count(), 12);
     assert.match(await page.textContent('#focusedTileIndicator'), /Strona 1 \/ 12/);
 
-    // Habit progress strip & book page navigation are moved into the Right ("Więcej") Drawer
+    // Habit progress strip & two-level drawer views stay inside closed drawer; redundant .book-nav-bar / #bookTabsStrip are removed
     assert.equal(await page.isVisible('#progressText'), false, '.app-top-strip must be hidden inside closed drawer');
-    assert.equal(await page.isVisible('.book-nav-bar'), false, '.book-nav-bar must be hidden inside closed drawer');
-    assert.equal(await page.evaluate(() => Boolean(document.querySelector('#rightOrganizerDrawer .app-top-strip') && document.querySelector('#rightOrganizerDrawer .book-nav-bar'))), true);
+    assert.equal(await page.locator('.book-nav-bar, #bookTabsStrip').count(), 0, 'Redundant horizontal page tab strip must be removed');
+    assert.equal(await page.evaluate(() => Boolean(document.querySelector('#rightOrganizerDrawer .app-top-strip') && document.querySelectorAll('#drawerPanelView .drawer-subpanel').length === 5)), true);
 
     assert.equal(await page.locator('#rightEdgeTabBtn').count(), 0, 'Duplicate #rightEdgeTabBtn must be removed');
     assert.equal((await page.textContent('#openRightOrganizerBtn')).trim(), '', '#openRightOrganizerBtn must be icon-only without Opcje text');
@@ -299,31 +324,26 @@ async function run() {
     assert.equal(await page.textContent('#bibleProgressPct'), '0%');
     await page.screenshot({ path: `${shotDir}/desktop_bible_ring_16x9.png`, fullPage: false });
 
-    // Open Right Drawer ("Więcej") -> verify progress bar + tab strip are visible there -> open Strona 2 (devotion for TODAY 2026-12-07)
-    await page.click('#openRightOrganizerBtn');
-    await page.waitForTimeout(180);
+    // Open Right Drawer ("Więcej") -> verify 5-button launcher, open Habits, then open Pages -> Strona 2 (devotion for TODAY 2026-12-07)
+    await openDrawerPanel(page, 'habits');
     assert.equal(await page.isVisible('#progressText'), true);
-    assert.equal(await page.isVisible('.book-nav-bar'), true);
-    await page.click('.book-tab-btn[data-tile-id="devotion"]');
-    await page.click('#closeRightOrganizerBtn');
+    await openDrawerPanel(page, 'pages');
+    await page.click('#drawerAllTilesGrid button:has-text("Z Biblią za pan brat")');
     await page.waitForTimeout(450);
     assert.match(await page.textContent('#focusedTileIndicator'), /Strona 2 \/ 12/);
     await page.waitForFunction(() => /Dzień\s*68/i.test(document.getElementById('devotionStatusText')?.textContent || ''), { timeout: 5000 });
 
-    // Open single page: Prayer (via Więcej drawer tab strip)
-    await page.click('#openRightOrganizerBtn');
-    await page.waitForTimeout(150);
-    await page.click('.book-tab-btn[data-tile-id="prayer"]');
-    await page.click('#closeRightOrganizerBtn');
+    // Open single page: Prayer (via Więcej -> Nawigacja po stronach)
+    await openDrawerPanel(page, 'pages');
+    await page.click('#drawerAllTilesGrid button:has-text("Modlitwa i wdzięczność")');
     await page.waitForTimeout(450);
     assert.match(await page.textContent('#focusedTileIndicator'), /Strona 4 \/ 12/);
     await page.fill('#fieldPrayer', 'Panie, prowadź każdy krok w 2027 roku.');
     await page.click('[data-tile-panel="prayer"] [data-save-day-btn]');
     await page.waitForTimeout(180);
 
-    // Swipe/next page -> Habits & Tasks slide (via drawer #btnNextTile), check 3 habits
-    await page.click('#openRightOrganizerBtn');
-    await page.waitForTimeout(150);
+    // Swipe/next page -> Habits & Tasks slide (via drawer Pages -> #btnNextTile), check 3 habits
+    await openDrawerPanel(page, 'pages');
     await page.click('#btnNextTile');
     await page.click('#closeRightOrganizerBtn');
     await page.waitForTimeout(450);
@@ -333,7 +353,9 @@ async function run() {
     await page.click('input[data-habit-index="2"]');
     await page.click('[data-tile-panel="tasksHabits"] [data-save-day-btn]');
     await page.waitForTimeout(180);
+    await openDrawerPanel(page, 'habits');
     assert.match(await page.textContent('#progressText'), /3 z 6/);
+    await page.click('#closeRightOrganizerBtn');
 
     // Verify LUMINA login personalization in Polish vocative ("Dzień dobry, Czarku!" / "Dzień dobry, Ewo!") + logout fallback
     await page.evaluate(() => {
@@ -344,7 +366,7 @@ async function run() {
     await page.waitForTimeout(100);
     assert.equal((await page.textContent('#welcomeHeading')).trim(), 'Dzień dobry, Ewo!');
 
-    await page.click('#openRightOrganizerBtn');
+    await openDrawerPanel(page, 'account');
     await page.click('#drawerEdMezczyzna');
     await page.click('#closeRightOrganizerBtn');
     await page.evaluate(() => {
@@ -374,7 +396,7 @@ async function run() {
     assert.equal(await page.locator('#pageCalendarGrid .cal-day').count(), 31);
 
     // Open Left standard + drawer trigger (Kobieca = różowy) -> verify pink theme & capture screenshot
-    await page.click('#openRightOrganizerBtn');
+    await openDrawerPanel(page, 'account');
     await page.click('#drawerEdKobieta');
     await page.click('#closeRightOrganizerBtn');
     await page.waitForTimeout(120);
@@ -397,7 +419,7 @@ async function run() {
     await page.waitForTimeout(100);
 
     // Switch back to Męska -> Open Left standard + drawer trigger (pomarańczowy) & capture screenshot
-    await page.click('#openRightOrganizerBtn');
+    await openDrawerPanel(page, 'account');
     await page.click('#drawerEdMezczyzna');
     await page.click('#closeRightOrganizerBtn');
     await page.waitForTimeout(120);
@@ -416,14 +438,15 @@ async function run() {
     await page.keyboard.press('Escape');
     await page.waitForTimeout(100);
 
-    // Open Right Organizer Drawer (all 12 organizer options with outline SVG icons + calendar + auth)
+    // Open Right Organizer Drawer -> capture 5-button launcher menu -> open Pages (12 outline SVG shortcuts) -> Print & QR page
     await page.click('#openRightOrganizerBtn');
     await page.waitForTimeout(180);
     assert.equal(await page.isVisible('#rightOrganizerDrawer'), true);
+    assert.equal(await page.isVisible('#drawerMenuView'), true);
+    await page.screenshot({ path: `${shotDir}/desktop_mezczyzna_drawer.png`, fullPage: false });
+    await openDrawerPanel(page, 'pages');
     assert.equal(await page.locator('#drawerAllTilesGrid button').count(), 12);
     assert.equal(await page.locator('#drawerAllTilesGrid button svg').count(), 12);
-    assert.equal(await page.isVisible('#drawerAuthBtn'), true);
-    await page.screenshot({ path: `${shotDir}/desktop_mezczyzna_drawer.png`, fullPage: false });
 
     // Jump to Print & QR page from Right Drawer -> closes drawer & renders 10 QRs cleanly
     await page.click('#drawerAllTilesGrid button:has-text("Edycja A5")');
@@ -434,13 +457,13 @@ async function run() {
 
     // Reload preserves saved prayer & habits
     await page.reload({ waitUntil: 'domcontentloaded' });
-    await page.click('#openRightOrganizerBtn');
-    await page.waitForSelector('.book-tab-btn[data-tile-id="prayer"]');
-    await page.click('.book-tab-btn[data-tile-id="prayer"]');
-    await page.click('#closeRightOrganizerBtn');
+    await openDrawerPanel(page, 'pages');
+    await page.click('#drawerAllTilesGrid button:has-text("Modlitwa i wdzięczność")');
     await page.waitForTimeout(450);
     assert.equal(await page.inputValue('#fieldPrayer'), 'Panie, prowadź każdy krok w 2027 roku.');
+    await openDrawerPanel(page, 'habits');
     assert.match(await page.textContent('#progressText'), /3 z 6/);
+    await page.click('#closeRightOrganizerBtn');
 
     // Real LUMINA session + localStorage survives full page reload with Polish vocative ("Dzień dobry, Czarku!")
     const luminaMockBody = `
@@ -478,13 +501,12 @@ async function run() {
       localStorage.removeItem('lumina_current_user');
     });
     await page.reload({ waitUntil: 'domcontentloaded' });
-    await page.click('#openRightOrganizerBtn');
-    await page.click('.book-tab-btn[data-tile-id="prayer"]');
-    await page.click('#closeRightOrganizerBtn');
+    await openDrawerPanel(page, 'pages');
+    await page.click('#drawerAllTilesGrid button:has-text("Modlitwa i wdzięczność")');
     await page.waitForTimeout(450);
 
-    // Check Feb 2027 gate via Right Drawer (Dec 2026 -> Jan 2027 -> Feb 2027) + selecting day 1 -> tile-lock-box visible inside prayer slide
-    await page.click('#openRightOrganizerBtn');
+    // Check Feb 2027 gate via Right Drawer -> Calendar (Dec 2026 -> Jan 2027 -> Feb 2027) + selecting day 1 -> tile-lock-box visible inside prayer slide
+    await openDrawerPanel(page, 'calendar');
     await page.click('#nextMonthBtn');
     await page.click('#nextMonthBtn');
     await page.click('#calendarGrid button.cal-day:first-of-type');
@@ -594,6 +616,13 @@ async function run() {
         });
         assert.ok(rightFullscreen.w >= 358 && rightFullscreen.h >= 798, `Mobile right drawer must be fullscreen, got ${JSON.stringify(rightFullscreen)}`);
         await p.screenshot({ path: `${shotDir}/mobile_360_drawer_fullscreen.png`, fullPage: false });
+        await p.click('#drawerMenuView [data-drawer-open="calendar"]');
+        await p.waitForTimeout(160);
+        await p.screenshot({ path: `${shotDir}/mobile_360_drawer_calendar.png`, fullPage: false });
+        await p.click('#drawerBackToMenuBtn');
+        await p.waitForTimeout(120);
+        await p.click('#drawerMenuView [data-drawer-open="account"]');
+        await p.waitForTimeout(120);
         await p.click('#drawerEdMezczyzna');
         await p.click('#closeRightOrganizerBtn');
         await p.waitForTimeout(200);

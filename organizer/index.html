@@ -145,7 +145,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
   <link rel="stylesheet" href="/css/cc-mobile-edge.css?v=20261113_edge13" />
-  <link rel="stylesheet" href="/organizer/organizer.css?v=20261207_13" />
+  <link rel="stylesheet" href="/organizer/organizer.css?v=20261207_14" />
 
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
@@ -156,7 +156,7 @@
   <script src="/components/cc-omni-search.js?v=20261128_1" defer></script>
   <script src="/js/cc-back-to-top.js?v=20261116_btt5" defer></script>
   <script src="/js/vendor-qrcode.min.js" defer></script>
-  <script type="module" src="/organizer/organizer-app.js?v=20261207_13"></script>
+  <script type="module" src="/organizer/organizer-app.js?v=20261207_14"></script>
 </head>
 <body>
   <a class="skip-link no-print" href="#mainContent">Przejdź do organizera</a>
@@ -257,91 +257,152 @@
     <div class="drawer-head">
       <div>
         <div class="eyebrow">PRAWY PANEL ORGANIZERA</div>
-        <h2 id="rightDrawerTitle">Szybki dostęp do wszystkich opcji</h2>
+        <h2 id="rightDrawerTitle">Opcje organizera</h2>
       </div>
       <button type="button" id="closeRightOrganizerBtn" aria-label="Zamknij prawy panel organizera">✕</button>
     </div>
 
-    <!-- PRZENIESIONY PASEK DNIA, STATUSU I POSTĘPU NAWYKÓW -->
-    <section class="app-top-strip drawer-status-card no-print" aria-label="Bieżący dzień i postęp nawyków">
-      <div class="top-strip-greeting">
-        <div class="eyebrow" id="topGreetingLine">ŁADOWANIE CZASU POLSKIEGO...</div>
-        <p class="top-strip-sub" id="editionIntro">Z Bogiem planuj. Z Bogiem działaj. Z Bogiem wzrastaj.</p>
-      </div>
-      <div class="top-strip-meta">
-        <div class="badges-row">
-          <span class="day-badge" id="accountBadge">Gość • Grudzień 2026 i Styczeń 2027 otwarte</span>
+    <!-- POZIOM 1: CZYSTE PRZYCISKI WYWOŁUJĄCE DEDYKOWANE OKNA (WZORZEC LEWEGO PANELA) -->
+    <nav id="drawerMenuView" class="drawer-menu-list" aria-label="Menu prawego panelu organizera">
+      <button type="button" class="drawer-menu-btn" data-drawer-open="calendar">
+        <span class="drawer-menu-ico" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+        </span>
+        <span class="drawer-menu-text">
+          <strong>Kalendarz i wybór dnia</strong>
+          <small>Miesiąc, dzień roku (1–365) i skróty dat</small>
+        </span>
+        <span class="drawer-menu-arrow" aria-hidden="true">›</span>
+      </button>
+
+      <button type="button" class="drawer-menu-btn" data-drawer-open="habits">
+        <span class="drawer-menu-ico" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><path d="m8.5 12.2 2.4 2.4 4.8-5.1"/></svg>
+        </span>
+        <span class="drawer-menu-text">
+          <strong>Postęp nawyków</strong>
+          <small>Czas PL, status konta i postęp 0–6</small>
+        </span>
+        <span class="drawer-menu-arrow" aria-hidden="true">›</span>
+      </button>
+
+      <button type="button" class="drawer-menu-btn" data-drawer-open="pages">
+        <span class="drawer-menu-ico" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"/></svg>
+        </span>
+        <span class="drawer-menu-text">
+          <strong>Nawigacja po stronach</strong>
+          <small id="focusedTileIndicator" aria-live="polite">Strona 1 / 12</small>
+        </span>
+        <span class="drawer-menu-arrow" aria-hidden="true">›</span>
+      </button>
+
+      <button type="button" class="drawer-menu-btn" data-drawer-open="account">
+        <span class="drawer-menu-ico" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="7" x2="20" y2="7"/><circle cx="9" cy="7" r="2.2"/><line x1="4" y1="17" x2="20" y2="17"/><circle cx="15" cy="17" r="2.2"/></svg>
+        </span>
+        <span class="drawer-menu-text">
+          <strong>Edycja, wygląd i konto</strong>
+          <small>Kobieca / Męska, motyw, ustawienia i LUMINA</small>
+        </span>
+        <span class="drawer-menu-arrow" aria-hidden="true">›</span>
+      </button>
+
+      <button type="button" class="drawer-menu-btn" data-drawer-open="data">
+        <span class="drawer-menu-ico" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 18v-6M9.5 14.5 12 12l2.5 2.5"/></svg>
+        </span>
+        <span class="drawer-menu-text">
+          <strong>Twoje dane, PDF i konto</strong>
+          <small>Eksport JSON, wydruk A5 i uprawnienia</small>
+        </span>
+        <span class="drawer-menu-arrow" aria-hidden="true">›</span>
+      </button>
+    </nav>
+
+    <!-- POZIOM 2: JEDNO DEDYKOWANE OKNO OTWIERANE PO WYBORZE OPCJI -->
+    <div id="drawerPanelView" hidden>
+      <button type="button" id="drawerBackToMenuBtn" class="drawer-back-btn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+        <span>Wróć do opcji</span>
+      </button>
+
+      <section class="drawer-subpanel" data-drawer-view="calendar" aria-label="Kalendarz i wybór dnia" hidden>
+        <div class="cal-nav">
+          <button type="button" id="prevMonthBtn" aria-label="Poprzedni miesiąc">‹</button>
+          <strong id="monthHeading">Grudzień 2026</strong>
+          <button type="button" id="nextMonthBtn" aria-label="Następny miesiąc">›</button>
         </div>
-        <div class="progress-inline">
-          <small id="progressText" style="font-weight:700" aria-live="polite">Postęp nawyków dnia: 0 z 6</small>
-          <div class="progress-track" id="progressTrack" role="progressbar" aria-label="Ukończone nawyki dnia" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0">
-            <div class="progress-fill" id="progressFill"></div>
+        <label for="monthJump" class="sr-only">Wybierz miesiąc</label>
+        <select id="monthJump" aria-label="Wybierz miesiąc"></select>
+        <div class="calendar" id="calendarGrid" role="grid" aria-label="Dni wybranego miesiąca" style="margin-top:10px"></div>
+        <div class="drawer-quick-grid">
+          <button type="button" id="drawerPrevDayBtn">← Poprzedni</button>
+          <button type="button" id="drawerNextDayBtn">Następny →</button>
+          <button type="button" id="drawerTodayBtn" class="primary">Dziś (teraz)</button>
+          <button type="button" id="drawerJan1Btn">1 stycznia 2027</button>
+          <button type="button" id="drawerDec31Btn">31 grudnia 2027</button>
+        </div>
+        <div class="quick" style="margin-top:10px;align-items:center">
+          <label for="jumpDayNumInput" class="sr-only">Numer dnia roku od 1 do 365</label>
+          <input type="number" id="jumpDayNumInput" min="1" max="365" value="1" style="width:92px" aria-label="Numer dnia 1..365" />
+          <button type="button" class="primary" id="btnJumpDayNum">Idź do dnia</button>
+        </div>
+      </section>
+
+      <section class="drawer-subpanel" data-drawer-view="habits" aria-label="Postęp nawyków i bieżący dzień" hidden>
+        <div class="app-top-strip drawer-status-card">
+          <div class="top-strip-greeting">
+            <div class="eyebrow" id="topGreetingLine">ŁADOWANIE CZASU POLSKIEGO...</div>
+            <p class="top-strip-sub" id="editionIntro">Z Bogiem planuj. Z Bogiem działaj. Z Bogiem wzrastaj.</p>
+          </div>
+          <div class="top-strip-meta">
+            <div class="badges-row">
+              <span class="day-badge" id="accountBadge">Gość • Grudzień 2026 i Styczeń 2027 otwarte</span>
+            </div>
+            <div class="progress-inline">
+              <small id="progressText" style="font-weight:700" aria-live="polite">Postęp nawyków dnia: 0 z 6</small>
+              <div class="progress-track" id="progressTrack" role="progressbar" aria-label="Ukończone nawyki dnia" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0">
+                <div class="progress-fill" id="progressFill"></div>
+              </div>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <div class="drawer-section">
-      <span class="eyebrow">NAWIGACJA PO STRONACH (1 KAFEL NA STRONIE)</span>
-      <div class="book-nav-bar drawer-book-nav no-print">
-        <button type="button" id="btnPrevTile" class="page-arrow-btn" aria-label="Poprzednia strona organizera">‹</button>
-        <div class="book-tabs-strip" id="bookTabsStrip" role="tablist" aria-label="Zakładki stron organizera"></div>
-        <span class="page-counter-pill" id="focusedTileIndicator" aria-live="polite">Strona 1 / 12</span>
-        <button type="button" id="btnNextTile" class="page-arrow-btn" aria-label="Następna strona organizera">›</button>
-      </div>
-      <div class="drawer-quick-grid" id="drawerAllTilesGrid"></div>
-    </div>
+      <section class="drawer-subpanel" data-drawer-view="pages" aria-label="Nawigacja po 12 stronach organizera" hidden>
+        <div class="drawer-pages-arrows">
+          <button type="button" id="btnPrevTile" aria-label="Poprzednia strona organizera">← Poprzednia</button>
+          <button type="button" id="btnNextTile" aria-label="Następna strona organizera">Następna →</button>
+        </div>
+        <div class="drawer-quick-grid" id="drawerAllTilesGrid"></div>
+      </section>
 
-    <div class="drawer-section">
-      <span class="eyebrow">EDYCJA, WYGLĄD I KONTO</span>
-      <div class="drawer-quick-grid" style="margin-top:8px">
-        <button type="button" id="drawerEdKobieta" aria-pressed="true">Kobieca</button>
-        <button type="button" id="drawerEdMezczyzna" aria-pressed="false">Męska</button>
-        <button type="button" id="drawerThemeBtn">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
-          <span>Motyw</span>
-        </button>
-        <button type="button" id="drawerPrefsBtn">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><circle cx="9" cy="7" r="2.2"/><line x1="4" y1="17" x2="20" y2="17"/><circle cx="15" cy="17" r="2.2"/></svg>
-          <span>Ustawienia</span>
-        </button>
-      </div>
-      <div class="quick" style="margin-top:8px">
-        <button type="button" class="primary" id="drawerAuthBtn" style="width:100%">Zaloguj z Google (LUMINA)</button>
-      </div>
-    </div>
+      <section class="drawer-subpanel" data-drawer-view="account" aria-label="Edycja, wygląd i konto" hidden>
+        <div class="drawer-quick-grid" style="margin-top:0">
+          <button type="button" id="drawerEdKobieta" aria-pressed="true">Kobieca</button>
+          <button type="button" id="drawerEdMezczyzna" aria-pressed="false">Męska</button>
+          <button type="button" id="drawerThemeBtn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            <span>Motyw</span>
+          </button>
+          <button type="button" id="drawerPrefsBtn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><circle cx="9" cy="7" r="2.2"/><line x1="4" y1="17" x2="20" y2="17"/><circle cx="15" cy="17" r="2.2"/></svg>
+            <span>Ustawienia</span>
+          </button>
+        </div>
+        <div class="quick" style="margin-top:10px">
+          <button type="button" class="primary" id="drawerAuthBtn" style="width:100%">Zaloguj z Google (LUMINA)</button>
+        </div>
+      </section>
 
-    <div class="drawer-section">
-      <span class="eyebrow">KALENDARZ I WYBÓR DNIA (1–365)</span>
-      <div class="cal-nav">
-        <button type="button" id="prevMonthBtn" aria-label="Poprzedni miesiąc">‹</button>
-        <strong id="monthHeading">Styczeń 2027</strong>
-        <button type="button" id="nextMonthBtn" aria-label="Następny miesiąc">›</button>
-      </div>
-      <label for="monthJump" class="sr-only">Wybierz miesiąc 2027</label>
-      <select id="monthJump" aria-label="Wybierz miesiąc 2027"></select>
-      <div class="calendar" id="calendarGrid" role="grid" aria-label="Dni wybranego miesiąca" style="margin-top:10px"></div>
-      <div class="drawer-quick-grid">
-        <button type="button" id="drawerPrevDayBtn">← Poprzedni</button>
-        <button type="button" id="drawerNextDayBtn">Następny →</button>
-        <button type="button" id="drawerTodayBtn" class="primary">Dziś (teraz)</button>
-        <button type="button" id="drawerJan1Btn">1 stycznia 2027</button>
-        <button type="button" id="drawerDec31Btn">31 grudnia 2027</button>
-      </div>
-      <div class="quick" style="margin-top:10px;align-items:center">
-        <label for="jumpDayNumInput" class="sr-only">Numer dnia roku od 1 do 365</label>
-        <input type="number" id="jumpDayNumInput" min="1" max="365" value="1" style="width:92px" aria-label="Numer dnia 1..365" />
-        <button type="button" class="primary" id="btnJumpDayNum">Idź do dnia</button>
-      </div>
-    </div>
-
-    <div class="drawer-section">
-      <span class="eyebrow">TWOJE DANE, PDF I KONTO</span>
-      <p id="drawerAccessSummary" style="margin:6px 0 8px;font-size:0.86rem;color:var(--muted)">Styczeń otwarty bez logowania.</p>
-      <div class="drawer-quick-grid">
-        <button type="button" id="drawerExportBtn">Eksport JSON</button>
-        <button type="button" id="drawerJanPdfBtn">PDF Styczeń A5</button>
-      </div>
+      <section class="drawer-subpanel" data-drawer-view="data" aria-label="Twoje dane, PDF i konto" hidden>
+        <p id="drawerAccessSummary" style="margin:0 0 10px;font-size:0.86rem;color:var(--muted)">Grudzień 2026 i styczeń 2027 otwarte bez logowania.</p>
+        <div class="drawer-quick-grid">
+          <button type="button" id="drawerExportBtn">Eksport JSON</button>
+          <button type="button" id="drawerJanPdfBtn">PDF Styczeń A5</button>
+        </div>
+      </section>
     </div>
   </aside>
 

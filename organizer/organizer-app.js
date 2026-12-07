@@ -15,8 +15,8 @@ import {
   getDailyBiblePlanSlice,
   getSabbathNotice,
   getWarsawClockInfo
-} from './organizer-plan.js?v=20261207_13';
-import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_13';
+} from './organizer-plan.js?v=20261207_14';
+import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_14';
 
 const LOCAL_DAY_PREFIX = 'cc-organizer-2027:day:';
 const LOCAL_MONTH_PREFIX = 'cc-organizer-2027:month:';
@@ -855,11 +855,47 @@ function openSingleTile(tileId, options = {}) {
 }
 
 /* ============================================================
-   PRAWY PANEL KRAWĘDZIOWY (WSZYSTKIE OPCJE KALENDARZA)
+   PRAWY PANEL KRAWĘDZIOWY (PRZYCISKI WYWOŁUJĄCE -> 1 OKNO DEDYKOWANE)
    ============================================================ */
+const DRAWER_SUBPANEL_TITLES = Object.freeze({
+  calendar: 'Kalendarz i wybór dnia',
+  habits: 'Postęp nawyków',
+  pages: 'Nawigacja po stronach',
+  account: 'Edycja, wygląd i konto',
+  data: 'Twoje dane, PDF i konto'
+});
+
+function showDrawerMenuView() {
+  const menu = el('drawerMenuView');
+  const panel = el('drawerPanelView');
+  if (menu) menu.hidden = false;
+  if (panel) panel.hidden = true;
+  document.querySelectorAll('#drawerPanelView .drawer-subpanel').forEach((sec) => {
+    sec.hidden = true;
+  });
+  const titleEl = el('rightDrawerTitle');
+  if (titleEl) titleEl.textContent = 'Opcje organizera';
+}
+
+function openDrawerSubView(viewKey) {
+  const key = DRAWER_SUBPANEL_TITLES[viewKey] ? viewKey : 'calendar';
+  const menu = el('drawerMenuView');
+  const panel = el('drawerPanelView');
+  if (menu) menu.hidden = true;
+  if (panel) panel.hidden = false;
+  document.querySelectorAll('#drawerPanelView .drawer-subpanel').forEach((sec) => {
+    sec.hidden = sec.dataset.drawerView !== key;
+  });
+  const titleEl = el('rightDrawerTitle');
+  if (titleEl) titleEl.textContent = DRAWER_SUBPANEL_TITLES[key];
+  const backBtn = el('drawerBackToMenuBtn');
+  if (backBtn && typeof backBtn.focus === 'function') backBtn.focus();
+}
+
 function openRightDrawer() {
   state.drawerReturnFocusEl = document.activeElement;
   renderDrawerOrganizerShortcuts();
+  showDrawerMenuView();
   el('rightDrawerBackdrop').hidden = false;
   el('rightOrganizerDrawer').hidden = false;
   el('openRightOrganizerBtn').setAttribute('aria-expanded', 'true');
@@ -1646,11 +1682,17 @@ function wireEvents() {
   updateLiveWarsawClock();
   setInterval(updateLiveWarsawClock, 30000);
 
-  // Left + Right Edge Drawers
+  // Left + Right Edge Drawers (dwupoziomowe menu prawej szuflady)
   el('leftEdgeTriggerBtn').addEventListener('click', openLeftEcosystemEdgePanel);
   el('openRightOrganizerBtn').addEventListener('click', openRightDrawer);
   el('closeRightOrganizerBtn').addEventListener('click', closeRightDrawer);
   el('rightDrawerBackdrop').addEventListener('click', closeRightDrawer);
+  document.querySelectorAll('#drawerMenuView [data-drawer-open]').forEach((btn) => {
+    btn.addEventListener('click', () => openDrawerSubView(btn.dataset.drawerOpen));
+  });
+  if (el('drawerBackToMenuBtn')) {
+    el('drawerBackToMenuBtn').addEventListener('click', showDrawerMenuView);
+  }
   document.addEventListener('keydown', (ev) => {
     if (ev.key === 'Escape' && !el('rightOrganizerDrawer').hidden) {
       closeRightDrawer();

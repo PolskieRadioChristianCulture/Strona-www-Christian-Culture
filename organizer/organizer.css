@@ -735,7 +735,7 @@ main.org-main {
 }
 
 .app-top-strip.drawer-status-card {
-  margin-top: 12px;
+  margin-top: 0;
   background: var(--card-item-bg, var(--surface));
   border: 1px solid var(--line);
   border-radius: 14px;
@@ -834,70 +834,90 @@ main.org-main {
   margin-top: 0;
 }
 
-.book-nav-bar.drawer-book-nav {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  padding: 6px 8px;
-  margin-top: 8px;
-  margin-bottom: 4px;
-  background: var(--card-item-bg, var(--surface));
-  border: 1px solid var(--line);
-  border-radius: 14px;
+/* Dwupoziomowe menu prawej szuflady: najpierw przyciski wywołujące, potem jedno okno dedykowane */
+.drawer-menu-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 14px;
 }
 
-.page-arrow-btn {
-  width: 44px;
-  min-width: 44px;
-  height: 44px;
-  padding: 0;
-  font-size: 1.35rem;
-  font-weight: 800;
+button.drawer-menu-btn {
+  width: 100%;
+  min-height: 60px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--card-item-bg, var(--surface));
+  color: var(--fg);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: left;
+  gap: 12px;
+}
+
+button.drawer-menu-btn:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.drawer-menu-ico {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   flex-shrink: 0;
 }
 
-.book-tabs-strip {
+.drawer-menu-text {
   display: flex;
-  align-items: center;
-  gap: 6px;
-  overflow-x: auto;
-  scrollbar-width: none;
+  flex-direction: column;
   flex: 1;
   min-width: 0;
-  padding: 2px;
+  line-height: 1.25;
 }
 
-.book-tabs-strip::-webkit-scrollbar {
-  display: none;
+.drawer-menu-text strong {
+  font-size: 0.94rem;
+  font-weight: 800;
 }
 
-button.book-tab-btn {
-  min-height: 44px;
-  min-width: auto;
-  padding: 6px 12px;
-  white-space: nowrap;
+.drawer-menu-text small {
   font-size: 0.78rem;
-  font-weight: 700;
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-btn);
-  flex-shrink: 0;
-}
-
-button.book-tab-btn.is-active {
-  background: var(--accent-action);
-  color: var(--accent-action-fg);
-  border-color: var(--accent-action);
-  font-weight: 800;
-}
-
-.page-counter-pill {
-  font-size: 0.76rem;
-  font-weight: 800;
   color: var(--muted);
-  white-space: nowrap;
-  padding: 0 4px;
+}
+
+.drawer-menu-arrow {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--muted);
   flex-shrink: 0;
+}
+
+button.drawer-back-btn {
+  width: 100%;
+  min-height: 44px;
+  margin-top: 12px;
+  margin-bottom: 12px;
+  justify-content: flex-start;
+  background: var(--panel);
+  border-radius: 12px;
+  font-weight: 700;
+}
+
+.drawer-subpanel {
+  padding-top: 4px;
+}
+
+.drawer-pages-arrows {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 10px;
 }
 
 .book-shell {
