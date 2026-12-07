@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T06:00:01.414Z",
+  "generatedAt": "2026-12-07T07:43:09.989Z",
   "environment": "PRODUCTION",
   "mode": "PRODUCTION_LIVE",
   "autoPublishEnabled": true,
@@ -44,104 +44,6 @@
   "tenDays": [
     {
       "dayIndex": 1,
-      "runDate": "2026-11-27",
-      "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-11-27",
-      "idempotencyKey": "wzn:2026-11-27:day:331",
-      "verse": {
-        "day": 331,
-        "reference": "Księga Przysłów 20:24",
-        "referencePl": "Księga Przysłów 20,24",
-        "text": "Od PANA pochodzą drogi człowieka; jakże może człowiek zrozumieć własną drogę?",
-        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
-        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
-        "canonicalVerified": true,
-        "sha256": "52a87fbb0384a101eca2b90787d155cdaf27898fc20b6eb579dca62f4b679ad6"
-      },
-      "themeId": "trudne_decyzje",
-      "themeLabel": "Trudne decyzje — Boże prowadzenie i mądrość",
-      "sections": {
-        "hook": "💬 Może właśnie tych słów potrzebujesz, gdy stoisz na rozdrożu.",
-        "verseBlock": "📖 „Od PANA pochodzą drogi człowieka; jakże może człowiek zrozumieć własną drogę?”\nKsięga Przysłów 20,24 — przekład UBG-2025.",
-        "reflection": "Często mamy gotowy plan i oczekujemy jedynie, że wszystko potoczy się dokładnie po naszej myśli. Pismo Święte pokazuje, że prawdziwa dojrzałość polega na oddaniu swoich ścieżek pod mądre prowadzenie Boga. Taka postawa chroni przed pochopnymi błędami i daje spokojniejszą pewność co do kolejnego kroku.",
-        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
-        "signature": "❤️ Wiadomości z nieba | Christian Culture"
-      },
-      "bodyText": "💬 Może właśnie tych słów potrzebujesz, gdy stoisz na rozdrożu.\n\n📖 „Od PANA pochodzą drogi człowieka; jakże może człowiek zrozumieć własną drogę?”\nKsięga Przysłów 20,24 — przekład UBG-2025.\n\nCzęsto mamy gotowy plan i oczekujemy jedynie, że wszystko potoczy się dokładnie po naszej myśli. Pismo Święte pokazuje, że prawdziwa dojrzałość polega na oddaniu swoich ścieżek pod mądre prowadzenie Boga. Taka postawa chroni przed pochopnymi błędami i daje spokojniejszą pewność co do kolejnego kroku.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/werset-dnia/generated/werset-day-331-ksiega-przyslow-20-24.jpg",
-      "actionUrl": "https://polskieradio.cc/werset-dnia",
-      "theology": {
-        "ok": true,
-        "passedCount": 10,
-        "totalCount": 10,
-        "checks": [
-          {
-            "id": "source_verified",
-            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
-            "passed": true,
-            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
-          },
-          {
-            "id": "verbatim_quote_preserved",
-            "label": "Dosłowny cytat biblijny zachowany w 100%",
-            "passed": true,
-            "detail": "Księga Przysłów 20,24"
-          },
-          {
-            "id": "five_elements_present",
-            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
-            "passed": true,
-            "detail": "zdania refleksji: 3, długość: 301 zn."
-          },
-          {
-            "id": "publisher_disclosed",
-            "label": "Jawne oznaczenie wydawcy Christian Culture",
-            "passed": true,
-            "detail": "wydawca: Christian Culture"
-          },
-          {
-            "id": "no_supernatural_impersonation",
-            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_prosperity_or_guilt_manipulation",
-            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_unbiblical_jesus_quotes",
-            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_nonbiblical_traditions",
-            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_internal_jargon",
-            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "link_integrity",
-            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
-            "passed": true,
-            "detail": "https://polskieradio.cc/werset-dnia"
-          }
-        ]
-      }
-    },
-    {
-      "dayIndex": 2,
       "runDate": "2026-11-28",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-11-28",
@@ -239,7 +141,7 @@
       }
     },
     {
-      "dayIndex": 3,
+      "dayIndex": 2,
       "runDate": "2026-11-29",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-11-29",
@@ -337,7 +239,7 @@
       }
     },
     {
-      "dayIndex": 4,
+      "dayIndex": 3,
       "runDate": "2026-11-30",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-11-30",
@@ -435,7 +337,7 @@
       }
     },
     {
-      "dayIndex": 5,
+      "dayIndex": 4,
       "runDate": "2026-12-01",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-01",
@@ -533,7 +435,7 @@
       }
     },
     {
-      "dayIndex": 6,
+      "dayIndex": 5,
       "runDate": "2026-12-02",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-02",
@@ -631,7 +533,7 @@
       }
     },
     {
-      "dayIndex": 7,
+      "dayIndex": 6,
       "runDate": "2026-12-03",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-03",
@@ -729,7 +631,7 @@
       }
     },
     {
-      "dayIndex": 8,
+      "dayIndex": 7,
       "runDate": "2026-12-04",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-04",
@@ -827,7 +729,7 @@
       }
     },
     {
-      "dayIndex": 9,
+      "dayIndex": 8,
       "runDate": "2026-12-05",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-05",
@@ -925,7 +827,7 @@
       }
     },
     {
-      "dayIndex": 10,
+      "dayIndex": 9,
       "runDate": "2026-12-06",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-06",
@@ -976,6 +878,104 @@
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
             "detail": "zdania refleksji: 3, długość: 318 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 10,
+      "runDate": "2026-12-07",
+      "status": "PUBLISHED_LIVE",
+      "postId": "wzn_post_2026-12-07",
+      "idempotencyKey": "wzn:2026-12-07:day:341",
+      "verse": {
+        "day": 341,
+        "reference": "Księga Izajasza 55:6",
+        "referencePl": "Księga Izajasza 55,6",
+        "text": "Szukajcie PANA, póki może być znaleziony; wzywajcie go, póki jest blisko.",
+        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
+        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
+        "canonicalVerified": true,
+        "sha256": "13e74a5f458d19bfef1834cd3964b0f3b71965e8905a6f8b3d574da2f8d0f106"
+      },
+      "themeId": "samotnosc",
+      "themeLabel": "Samotność — Bóg pamięta o człowieku",
+      "sections": {
+        "hook": "📩 Masz wiadomość na dzisiaj: Bóg jest bliżej, niż myślisz.",
+        "verseBlock": "📖 „Szukajcie PANA, póki może być znaleziony; wzywajcie go, póki jest blisko.”\nKsięga Izajasza 55,6 — przekład UBG-2025.",
+        "reflection": "Ludzkie relacje bywają kruche, a poczucie bycia niezauważonym potrafi odebrać radość. Pismo Święte pokazuje nam jednak Boga, który dostrzega każdego człowieka z bliska i wychodzi mu naprzeciw w Jezusie. Niech ta myśl wniesie dziś do Twojego serca spokojną pewność, że jesteś ważny.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "📩 Masz wiadomość na dzisiaj: Bóg jest bliżej, niż myślisz.\n\n📖 „Szukajcie PANA, póki może być znaleziony; wzywajcie go, póki jest blisko.”\nKsięga Izajasza 55,6 — przekład UBG-2025.\n\nLudzkie relacje bywają kruche, a poczucie bycia niezauważonym potrafi odebrać radość. Pismo Święte pokazuje nam jednak Boga, który dostrzega każdego człowieka z bliska i wychodzi mu naprzeciw w Jezusie. Niech ta myśl wniesie dziś do Twojego serca spokojną pewność, że jesteś ważny.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/werset-dnia/generated/werset-day-341-ksiega-izajasza-55-6.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "Księga Izajasza 55,6"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 281 zn."
           },
           {
             "id": "publisher_disclosed",
