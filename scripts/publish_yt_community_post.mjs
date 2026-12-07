@@ -113,6 +113,37 @@ function buildPromoBank(ymd) {
 
   return [
     {
+      id: 'promo_organizer_2027',
+      image: path.join(ROOT, 'images', 'promo', 'blizej-boga-organizer-2027-kobieta.jpg'),
+      text: [
+        '📖 BLIŻEJ BOGA — każdego dnia!',
+        '',
+        'A gdyby technologia pomagała Ci budować głębszą relację z Jezusem?',
+        '',
+        'Poznaj chrześcijański organizer Christian Culture, który łączy codzienne planowanie, Biblię, rozwój duchowy, zadania i radio chrześcijańskie w jednym miejscu.',
+        '',
+        'Nie musisz czekać do nowego roku. Zacznij już dziś!',
+        '',
+        '👉 https://polskieradio.cc/organizer/',
+        '',
+        'Zaplanuj swój dzień. Zadbaj o swoje życie duchowe. Bądź bliżej Boga.',
+        '',
+        'Podaj dalej! ❤️',
+        '',
+        '#BliżejBoga #ChristianCulture #Jezus #Biblia'
+      ].join('\n'),
+      resolveForChannel(ch) {
+        const name = String(ch?.name || '');
+        const kobieta = path.join(ROOT, 'images', 'promo', 'blizej-boga-organizer-2027-kobieta.jpg');
+        const mezczyzna = path.join(ROOT, 'images', 'promo', 'blizej-boga-organizer-2027-mezczyzna.jpg');
+        let image;
+        if (/women/i.test(name)) image = kobieta;
+        else if (/\bmen\b/i.test(name)) image = mezczyzna;
+        else image = COMMUNITY_CHANNELS.findIndex((c) => c.name === name) % 2 === 0 ? kobieta : mezczyzna;
+        return { ...this, image };
+      }
+    },
+    {
       id: `promo_wiadomosc_z_nieba_${ymd}`,
       image: wzn?.image || path.join(ROOT, 'images', 'wiadomosc-z-nieba', 'szablon-1x1.jpg'),
       text: wznText
@@ -444,7 +475,8 @@ async function main() {
       try {
         console.log(`>>> [${ch.name}] Przełączam konto i publikuję post (${payload.type})...`);
         await switchYouTubeChannel(page, ch);
-        const res = await publishPostOnCurrentChannel(page, payload);
+        const channelPayload = typeof payload.resolveForChannel === 'function' ? payload.resolveForChannel(ch) : payload;
+        const res = await publishPostOnCurrentChannel(page, channelPayload);
         state.postsByDate[ymd].channels[ch.name] = {
           status: 'ok',
           channelId: ch.id,

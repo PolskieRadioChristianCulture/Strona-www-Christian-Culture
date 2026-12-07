@@ -23,7 +23,14 @@ export const ROOT = path.resolve(__dirname, '..');
 const WEKTOR_ROOT = path.resolve(ROOT, '..', 'Wektor1_VideoFactory');
 
 export const CAMPAIGN_START = '2026-11-24';
-export const CAMPAIGN_END = '2026-12-31';
+export const CAMPAIGN_END = '2027-01-15';
+
+// Drugi prezent: Biblijny Organizer „BLIŻEJ BOGA 2027” (L0 07.12.2026) — rotacja naprzemienna z albumem.
+export const ORGANIZER_URL = 'https://polskieradio.cc/organizer/';
+export const ORGANIZER_COVER_KOBIETA_REL_PATH = 'images/promo/blizej-boga-organizer-2027-kobieta.jpg';
+export const ORGANIZER_COVER_MEZCZYZNA_REL_PATH = 'images/promo/blizej-boga-organizer-2027-mezczyzna.jpg';
+export const CROSS_GIFT_MIN_DAYS = 5;
+export const ORGANIZER_HASHTAGS = '#BliżejBoga #ChristianCulture #Jezus #Biblia';
 
 export const GOOGLE_DRIVE_ALBUM_URL = 'https://drive.google.com/drive/folders/1GIUc1GlNmByFBDCmjmJN4PSukewnzYTc';
 export const ZRZUTKA_URL = 'https://zrzutka.pl/rs4g4v';
@@ -48,6 +55,7 @@ const X_MIN_INTERVAL_MS = 48 * 3600 * 1000;
 const TABLICA_MIN_INTERVAL_MS = 96 * 3600 * 1000;
 const WA_GROUP_DEDUP_DAYS = 14;
 const WA_MAX_GROUPS_PER_RUN = 2;
+const DAY_MS = 24 * 3600 * 1000;
 
 export const SYLWESTER_WAVES = Object.freeze([
   {
@@ -121,8 +129,121 @@ export const SYLWESTER_WAVES = Object.freeze([
       '💛 Na koniec roku powtórzymy najważniejsze: dobrze, że jesteś! Odbierz nasz darmowy album (12 MP3) i wyślij życzenia bliskim.\n🎧 {DRIVE}\n💛 {ZRZUTKA} ❤️ {PATRONITE}'
     ],
     waLead: 'Zbliżamy się do końca roku z ogromną wdzięcznością Bogu i ludziom. Na finał roku zostawiamy Wam darmowy album z utworami „Szczęśliwego Nowego Roku z Jezusem” i „Dobrze, że jesteś” — odbierzcie i wyślijcie dalej w świat!'
+  },
+  {
+    id: 'wave-7-nowy-rok-organizer',
+    startYmd: '2027-01-01',
+    endYmd: '2027-01-07',
+    title: '🎁 Nowy Rok z Bogiem: darmowy album „The Best of Christian Culture” na start 2027',
+    summary: 'Zacznij nowy rok od dobrej muzyki i Słowa. Pobierz bezpłatnie 12 pieśni Christian Culture i podaj je dalej bliskim.',
+    xVariants: [
+      '🎁 Nowy Rok z Bogiem! Na start 2027 oddajemy w prezencie cały album „The Best of Christian Culture” (12 MP3). Podaj dalej!\n🎧 {DRIVE}\n💛 {ZRZUTKA} ❤️ {PATRONITE}',
+      '🎶 Pierwsze dni roku z pieśniami, które dodają otuchy — 12 utworów Christian Culture za darmo, bez logowania.\n🎧 {DRIVE}\n💛 {ZRZUTKA} ❤️ {PATRONITE}'
+    ],
+    waLead: 'Wchodzimy w nowy rok z wdzięcznością. Na dobry start zostawiamy Wam bezpłatny album „The Best of Christian Culture” — 12 pieśni do domu, do auta i na spokojne wieczory.'
+  },
+  {
+    id: 'wave-8-styczen-prezenty-final',
+    startYmd: '2027-01-08',
+    endYmd: '2027-01-15',
+    title: '💛 Ostatnie dni prezentów Christian Culture: darmowy album i Biblijny Organizer 2027',
+    summary: 'Do 15 stycznia możesz jeszcze odebrać nasze prezenty: 12 pieśni w MP3 i Biblijny Organizer „Bliżej Boga 2027”.',
+    xVariants: [
+      '💛 Ostatnie dni naszych prezentów! Darmowy album „The Best of Christian Culture” (12 MP3) wciąż czeka na Ciebie. Podaj dalej!\n🎧 {DRIVE}\n💛 {ZRZUTKA} ❤️ {PATRONITE}',
+      '🎁 Do 15 stycznia odbierz bezpłatnie 12 pieśni Christian Culture i wyślij je komuś bliskiemu.\n🎧 {DRIVE}\n💛 {ZRZUTKA} ❤️ {PATRONITE}'
+    ],
+    waLead: 'Przypominamy z serca: do 15 stycznia nasze prezenty są wciąż dostępne. Darmowy album „The Best of Christian Culture” możecie pobrać i przekazać dalej rodzinie, znajomym i we wspólnocie.'
   }
 ]);
+
+const ORGANIZER_X_VARIANTS = Object.freeze([
+  '📖 BLIŻEJ BOGA — każdego dnia!\nA gdyby technologia pomagała Ci budować głębszą relację z Jezusem? Poznaj chrześcijański organizer Christian Culture.\n👉 {ORGANIZER}\nPodaj dalej! ❤️\n{TAGS}',
+  '📖 BLIŻEJ BOGA — każdego dnia!\nPlanowanie dnia, Biblia, rozwój duchowy, zadania i radio chrześcijańskie w jednym miejscu. Zacznij już dziś!\n👉 {ORGANIZER}\nPodaj dalej! ❤️\n{TAGS}',
+  '📖 BLIŻEJ BOGA — każdego dnia!\nNie musisz czekać do nowego roku. Zaplanuj swój dzień. Zadbaj o swoje życie duchowe. Bądź bliżej Boga.\n👉 {ORGANIZER}\nPodaj dalej! ❤️\n{TAGS}'
+]);
+
+export function pickOrganizerCoverRelPath({ groupName = '', variantIndex = 0 } = {}) {
+  const name = String(groupName || '');
+  if (/kobiet|women|żon|mam/i.test(name)) return ORGANIZER_COVER_KOBIETA_REL_PATH;
+  if (/mężczyzn|\bmen\b|tat/i.test(name)) return ORGANIZER_COVER_MEZCZYZNA_REL_PATH;
+  return (Number(variantIndex) || 0) % 2 === 0 ? ORGANIZER_COVER_KOBIETA_REL_PATH : ORGANIZER_COVER_MEZCZYZNA_REL_PATH;
+}
+
+export function buildOrganizerXPost(variantIndex = 0) {
+  const idx = Math.abs(Number(variantIndex) || 0) % ORGANIZER_X_VARIANTS.length;
+  return ORGANIZER_X_VARIANTS[idx]
+    .replace(/\{ORGANIZER\}/g, ORGANIZER_URL)
+    .replace(/\{TAGS\}/g, ORGANIZER_HASHTAGS)
+    .trim();
+}
+
+export function buildOrganizerWaMessage() {
+  return [
+    '📖 *BLIŻEJ BOGA — każdego dnia!*',
+    '',
+    'A gdyby technologia pomagała Ci budować głębszą relację z Jezusem?',
+    '',
+    'Poznaj chrześcijański organizer Christian Culture, który łączy codzienne planowanie, Biblię, rozwój duchowy, zadania i radio chrześcijańskie w jednym miejscu.',
+    '',
+    'Nie musisz czekać do nowego roku. Zacznij już dziś!',
+    '',
+    `👉 ${ORGANIZER_URL}`,
+    '',
+    '🎁 Grudzień 2026 i styczeń 2027 bezpłatnie — w edycji dla kobiet i dla mężczyzn, online i do druku.',
+    '',
+    'Zaplanuj swój dzień. Zadbaj o swoje życie duchowe. Bądź bliżej Boga.',
+    '',
+    'Podaj dalej! ❤️',
+    '',
+    ORGANIZER_HASHTAGS,
+    '',
+    '— Wioletta i Cezary Rogowscy · Christian Culture'
+  ].join('\n');
+}
+
+export function selectNextGift(state, { forcedGift = '' } = {}) {
+  if (forcedGift === 'organizer' || forcedGift === 'album') return forcedGift;
+  return state?.lastGift === 'organizer' ? 'album' : 'organizer';
+}
+
+function giftSentMap(state, gift) {
+  return (gift === 'organizer' ? state?.organizerWaSentGroups : state?.waSentGroups) || {};
+}
+
+export function selectNextWaGroupsForGift(groups, state, gift, {
+  maxCount = WA_MAX_GROUPS_PER_RUN,
+  nowMs = Date.now(),
+  minSameGiftDays = WA_GROUP_DEDUP_DAYS,
+  minCrossGiftDays = CROSS_GIFT_MIN_DAYS,
+  todayYmd = null
+} = {}) {
+  const cap = Math.min(WA_MAX_GROUPS_PER_RUN, Math.max(0, Number(maxCount) || 0));
+  if (cap === 0) return [];
+  const sameMap = giftSentMap(state, gift);
+  const otherMap = giftSentMap(state, gift === 'organizer' ? 'album' : 'organizer');
+  const sameGap = minSameGiftDays * DAY_MS;
+  const crossGap = minCrossGiftDays * DAY_MS;
+  const ts = (rec) => {
+    const v = rec?.lastSentIso ? Date.parse(rec.lastSentIso) : 0;
+    return Number.isFinite(v) ? v : 0;
+  };
+
+  return groups
+    .filter((g) => g?.groupId && !EXCLUDED_WA_JIDS.has(g.groupId))
+    .map((g) => {
+      const sameMs = ts(sameMap[g.groupId]);
+      const otherMs = ts(otherMap[g.groupId]);
+      return {
+        ...g,
+        campaignSentMs: Math.max(sameMs, otherMs),
+        touchedToday: Boolean(todayYmd && g.lastGroupTouchDate === todayYmd),
+        eligible: (!sameMs || nowMs - sameMs >= sameGap) && (!otherMs || nowMs - otherMs >= crossGap)
+      };
+    })
+    .filter((g) => g.eligible)
+    .sort((a, b) => Number(a.touchedToday) - Number(b.touchedToday) || a.campaignSentMs - b.campaignSentMs || (a.lastGroupTouchMs || 0) - (b.lastGroupTouchMs || 0))
+    .slice(0, cap);
+}
 
 export function getWarsawClock(date = new Date()) {
   const parts = Object.fromEntries(
@@ -243,6 +364,12 @@ export function loadCampaignState(statePath = STATE_PATH) {
     tablicaCount: 0,
     waSentGroups: {},
     waNazirLastSentAt: null,
+    lastGift: null,
+    organizerXCount: 0,
+    organizerVariantIdx: 0,
+    organizerTablicaCount: 0,
+    organizerWaSentGroups: {},
+    organizerWaNazirLastSentAt: null,
     history: []
   };
   try {
@@ -252,6 +379,7 @@ export function loadCampaignState(statePath = STATE_PATH) {
         ...base,
         ...parsed,
         waSentGroups: { ...(parsed.waSentGroups || {}) },
+        organizerWaSentGroups: { ...(parsed.organizerWaSentGroups || {}) },
         history: Array.isArray(parsed.history) ? parsed.history : []
       };
     }
@@ -487,10 +615,11 @@ export async function publishXViaPlaywright(tweetText, imagePath, screenshotPath
   }
 }
 
-export async function pushWhatsAppD1(targetGroupId, message) {
+export async function pushWhatsAppD1(targetGroupId, message, { imageRelPath = '' } = {}) {
   const req = createRequire(import.meta.url);
   const mcClient = req(path.join(WEKTOR_ROOT, 'mc_d1_client.js'));
   const safeCommand = `wyślij celowane [${targetGroupId}]: ${message}`;
+  void imageRelPath; // Grafika organizera trafia do WhatsApp przez podgląd linku (og:image na /organizer/).
   const res = await mcClient.pushCommand(safeCommand, targetGroupId, 2, null);
   return { ok: true, targetGroupId, d1: res };
 }
@@ -519,21 +648,33 @@ export async function runSylwesterCampaign(options = {}) {
   if (spotifyUrl) state.spotifyUrl = spotifyUrl;
 
   const wave = selectWaveForDate(clock.ymd);
-  const coverFull = path.join(ROOT, COVER_REL_PATH);
-  const xText = buildXPost(wave, { variantIndex: state.xVariantIdx || 0, youtubeUrl, spotifyUrl });
-  const waText = buildWaMessage(wave, { youtubeUrl, spotifyUrl });
-
   const nowMs = now.getTime();
+  const groups = loadEligibleWaGroups(WEKTOR_ROOT);
+  const pickOpts = { maxCount: WA_MAX_GROUPS_PER_RUN, nowMs, todayYmd: clock.ymd };
+
+  // Prezent bieżącego przebiegu: naprzemiennie organizer / album (lub wymuszony flagą --gift).
+  let gift = selectNextGift(state, { forcedGift: options.gift || '' });
+  let nextWaGroups = xOnly ? [] : selectNextWaGroupsForGift(groups, state, gift, pickOpts);
+  let waGift = gift;
+  if (!xOnly && nextWaGroups.length === 0 && !options.gift) {
+    // Spokojny fallback tylko dla WhatsApp: gdy wszystkie grupy odpoczywają od tego prezentu.
+    const other = gift === 'organizer' ? 'album' : 'organizer';
+    const alt = selectNextWaGroupsForGift(groups, state, other, pickOpts);
+    if (alt.length) { nextWaGroups = alt; waGift = other; }
+  }
+
+  const isOrganizer = gift === 'organizer';
+  const organizerIdx = state.organizerVariantIdx || 0;
+  const organizerCoverRel = pickOrganizerCoverRelPath({ variantIndex: organizerIdx });
+  const coverFull = path.join(ROOT, isOrganizer ? organizerCoverRel : COVER_REL_PATH);
+  const xText = isOrganizer
+    ? buildOrganizerXPost(organizerIdx)
+    : buildXPost(wave, { variantIndex: state.xVariantIdx || 0, youtubeUrl, spotifyUrl });
+  const waTextFor = (g) => (g === 'organizer' ? buildOrganizerWaMessage() : buildWaMessage(wave, { youtubeUrl, spotifyUrl }));
+  const waText = waTextFor(waGift);
+
   const shouldRunX = xOnly || runNow || !state.lastXPostAt || nowMs - Date.parse(state.lastXPostAt) >= X_MIN_INTERVAL_MS;
   const shouldRunTablica = xOnly ? false : (runNow || !state.lastTablicaPostAt || nowMs - Date.parse(state.lastTablicaPostAt) >= TABLICA_MIN_INTERVAL_MS);
-
-  const groups = loadEligibleWaGroups(WEKTOR_ROOT);
-  const nextWaGroups = xOnly ? [] : selectNextWaGroups(groups, state, {
-    maxCount: WA_MAX_GROUPS_PER_RUN,
-    nowMs,
-    minDays: WA_GROUP_DEDUP_DAYS,
-    todayYmd: clock.ymd
-  });
 
   if (dryRun || options.statusOnly) {
     return {
@@ -542,6 +683,9 @@ export async function runSylwesterCampaign(options = {}) {
       statusOnly: Boolean(options.statusOnly),
       ymd: clock.ymd,
       waveId: wave.id,
+      gift,
+      waGift,
+      cover: isOrganizer ? organizerCoverRel : COVER_REL_PATH,
       youtubeUrl,
       spotifyUrl,
       xPlanned: shouldRunX,
@@ -554,15 +698,21 @@ export async function runSylwesterCampaign(options = {}) {
     };
   }
 
-  const results = { waveId: wave.id, ymd: clock.ymd, x: null, tablica: null, whatsapp: [] };
+  const results = { waveId: wave.id, ymd: clock.ymd, gift, waGift, x: null, tablica: null, whatsapp: [] };
+  let publishedSomething = false;
 
   if (shouldRunX) {
     try {
       const shotPath = options.xScreenshotPath || null;
       results.x = await publishXViaPlaywright(xText, coverFull, shotPath);
       state.lastXPostAt = now.toISOString();
-      state.xCount = (state.xCount || 0) + 1;
-      state.xVariantIdx = (state.xVariantIdx || 0) + 1;
+      publishedSomething = true;
+      if (isOrganizer) {
+        state.organizerXCount = (state.organizerXCount || 0) + 1;
+      } else {
+        state.xCount = (state.xCount || 0) + 1;
+        state.xVariantIdx = (state.xVariantIdx || 0) + 1;
+      }
     } catch (e) {
       results.x = { ok: false, error: e.message };
     }
@@ -572,13 +722,21 @@ export async function runSylwesterCampaign(options = {}) {
 
   if (shouldRunTablica) {
     try {
-      const tRes = await publishEcosystemItemToTablica({
+      const tablicaCount = isOrganizer ? (state.organizerTablicaCount || 0) : (state.tablicaCount || 0);
+      const tRes = await publishEcosystemItemToTablica(isOrganizer ? {
+        type: 'organizer',
+        title: '📖 BLIŻEJ BOGA — każdego dnia! Biblijny Organizer 2027 w prezencie od Christian Culture',
+        summary: 'Codzienne planowanie, Biblia, rozwój duchowy, zadania i radio chrześcijańskie w jednym miejscu. Grudzień 2026 i styczeń 2027 bezpłatnie — edycja dla kobiet i dla mężczyzn, online i do druku.',
+        url: `${ORGANIZER_URL}#${wave.id}-${clock.ymd}`,
+        date: clock.ymd,
+        author: tablicaCount % 2 === 0 ? 'Wioletta Rogowska' : 'Cezary Rogowski'
+      } : {
         type: 'music',
         title: wave.title,
         summary: wave.summary,
         url: `${RADIO_URL}/?show_video_banner=1#${wave.id}-${clock.ymd}`,
         date: clock.ymd,
-        author: state.tablicaCount % 2 === 0 ? 'Cezary Rogowski' : 'Wioletta Rogowska'
+        author: tablicaCount % 2 === 0 ? 'Cezary Rogowski' : 'Wioletta Rogowska'
       }, {
         imagePath: coverFull,
         force: true
@@ -586,7 +744,9 @@ export async function runSylwesterCampaign(options = {}) {
       results.tablica = tRes;
       if (tRes?.ok) {
         state.lastTablicaPostAt = now.toISOString();
-        state.tablicaCount = (state.tablicaCount || 0) + 1;
+        publishedSomething = true;
+        if (isOrganizer) state.organizerTablicaCount = tablicaCount + 1;
+        else state.tablicaCount = tablicaCount + 1;
       }
     } catch (e) {
       results.tablica = { ok: false, error: e.message };
@@ -605,14 +765,24 @@ export async function runSylwesterCampaign(options = {}) {
     try {
       const qRes = await pushWhatsAppD1(target.groupId, waText);
       results.whatsapp.push({ ...qRes, name: target.name });
+      publishedSomething = true;
+      const rec = { lastSentIso: now.toISOString(), waveId: wave.id, groupName: target.name };
       if (target.isNazir) {
-        state.waNazirLastSentAt = now.toISOString();
+        if (waGift === 'organizer') state.organizerWaNazirLastSentAt = now.toISOString();
+        else state.waNazirLastSentAt = now.toISOString();
+      } else if (waGift === 'organizer') {
+        state.organizerWaSentGroups[target.groupId] = rec;
       } else {
-        state.waSentGroups[target.groupId] = { lastSentIso: now.toISOString(), waveId: wave.id, groupName: target.name };
+        state.waSentGroups[target.groupId] = rec;
       }
     } catch (e) {
       results.whatsapp.push({ ok: false, targetGroupId: target.groupId, name: target.name, error: e.message });
     }
+  }
+
+  if (publishedSomething) {
+    state.lastGift = gift;
+    if (isOrganizer) state.organizerVariantIdx = organizerIdx + 1;
   }
 
   state.history.unshift({ timestamp: now.toISOString(), ...results });
@@ -629,6 +799,8 @@ function parseCliArg(flag) {
 
 if (process.argv[1] && pathToFileURL(path.resolve(process.argv[1])).href === import.meta.url) {
   const args = new Set(process.argv.slice(2));
+  const giftArg = parseCliArg('--gift');
+  const nowArg = parseCliArg('--now');
   runSylwesterCampaign({
     dryRun: args.has('--dry-run'),
     statusOnly: args.has('--status'),
@@ -636,6 +808,8 @@ if (process.argv[1] && pathToFileURL(path.resolve(process.argv[1])).href === imp
     xOnly: args.has('--x-only'),
     scheduled: args.has('--scheduled') || (!args.has('--dry-run') && !args.has('--status') && !args.has('--run-now') && !args.has('--x-only')),
     includeNazir: args.has('--include-nazir'),
+    gift: giftArg === 'organizer' || giftArg === 'album' ? giftArg : '',
+    now: nowArg && Number.isFinite(Date.parse(nowArg)) ? nowArg : undefined,
     youtubeUrl: parseCliArg('--yt-url'),
     spotifyUrl: parseCliArg('--spotify-url'),
     xScreenshotPath: parseCliArg('--x-screenshot')
