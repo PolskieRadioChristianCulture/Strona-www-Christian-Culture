@@ -8,7 +8,7 @@ import {
   ot,
   getOrganizerWeekdayShorts,
   getOrganizerHabitLabels
-} from './organizer-i18n.js?v=20261207_27';
+} from './organizer-i18n.js?v=20261207_28';
 
 const LOCAL_EVENTS_KEY = 'cc-organizer-2027:events:v1';
 const LOCAL_REMINDERS_KEY = 'cc-organizer-2027:reminders:v1';

@@ -15,9 +15,9 @@ import {
   getDailyBiblePlanSlice,
   getSabbathNotice,
   getWarsawClockInfo
-} from './organizer-plan.js?v=20261207_27';
-import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_27';
-import { initOrganizerExtensions } from './organizer-extensions.js?v=20261207_27';
+} from './organizer-plan.js?v=20261207_28';
+import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_28';
+import { initOrganizerExtensions } from './organizer-extensions.js?v=20261207_28';
 import {
   getOrganizerLocale,
   ot,
@@ -25,7 +25,7 @@ import {
   getOrganizerWeekdayShorts,
   getOrganizerHabitLabels,
   applyOrganizerDomTranslations
-} from './organizer-i18n.js?v=20261207_27';
+} from './organizer-i18n.js?v=20261207_28';
 
 const LOCAL_DAY_PREFIX = 'cc-organizer-2027:day:';
 const LOCAL_MONTH_PREFIX = 'cc-organizer-2027:month:';

@@ -785,7 +785,7 @@ test('Organizer wspieramTO support promo syncs per UID in D1, resets on erase, a
   assert.match(promoSection, /Wzrastaj z Bogiem przez cały rok!/);
   assert.match(promoSection, /Pomóż nam pomagać innym\./);
   assert.match(promoSection, /https:\/\/patronite\.pl\/z\/fundacja-christian-culture/);
-  assert.match(promoSection, /https:\/\/zrzutka\.pl\/ChristianCulture/);
+  assert.match(promoSection, /https:\/\/zrzutka\.pl\/rs4g4v/);
   assert.doesNotMatch(promoSection, /[✝†✟✠✚➕]/u);
 });
 

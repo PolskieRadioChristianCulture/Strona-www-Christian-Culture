@@ -1,14 +1,14 @@
 /* Service Worker — Bliżej Boga (PWA Offline Shell & Plan Reminders) */
-const CACHE_NAME = 'cc-organizer-2027-v20261207_27';
+const CACHE_NAME = 'cc-organizer-2027-v20261207_28';
 const SHELL_ASSETS = [
   '/organizer/',
   '/organizer/index.html',
-  '/organizer/organizer.css?v=20261207_27',
-  '/organizer/organizer-app.js?v=20261207_27',
-  '/organizer/organizer-plan.js?v=20261207_27',
-  '/organizer/organizer-qr.js?v=20261207_27',
-  '/organizer/organizer-extensions.js?v=20261207_27',
-  '/organizer/organizer-i18n.js?v=20261207_27',
+  '/organizer/organizer.css?v=20261207_28',
+  '/organizer/organizer-app.js?v=20261207_28',
+  '/organizer/organizer-plan.js?v=20261207_28',
+  '/organizer/organizer-qr.js?v=20261207_28',
+  '/organizer/organizer-extensions.js?v=20261207_28',
+  '/organizer/organizer-i18n.js?v=20261207_28',
   '/manifest-organizer.json?v=20261207_26',
   '/aplikacje/organizer/organizer-ikona-192.png?v=20261207_26',
   '/aplikacje/organizer/organizer-ikona-512.png?v=20261207_26'

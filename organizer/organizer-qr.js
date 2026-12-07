@@ -12,7 +12,7 @@ export const ECOSYSTEM_QR_ITEMS = Object.freeze([
   { id: 'qr-ai', title: 'AI dla Jezusa', subtitle: 'polskieradio.cc/ai/aplikacja', url: 'https://polskieradio.cc/ai/aplikacja' },
   { id: 'qr-search', title: 'Wyszukiwarka CC', subtitle: 'polskieradio.cc/wyszukiwarka', url: 'https://polskieradio.cc/wyszukiwarka' },
   { id: 'qr-patronite', title: 'Patronite', subtitle: 'patronite.pl/z/fundacja-christian-culture', url: 'https://patronite.pl/z/fundacja-christian-culture' },
-  { id: 'qr-zrzutka', title: 'Zrzutka.pl', subtitle: 'zrzutka.pl/ChristianCulture', url: 'https://zrzutka.pl/ChristianCulture' },
+  { id: 'qr-zrzutka', title: 'Zrzutka.pl', subtitle: 'zrzutka.pl/rs4g4v', url: 'https://zrzutka.pl/rs4g4v' },
   { id: 'qr-fundacja', title: 'Fundacja Christian Culture', subtitle: 'polskieradio.cc/fundacja', url: 'https://polskieradio.cc/fundacja' },
   { id: 'qr-mess', title: 'LUMI MESS', subtitle: 'polskieradio.cc/mess', url: 'https://polskieradio.cc/mess' }
 ]);

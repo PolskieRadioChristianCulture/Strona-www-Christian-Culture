@@ -1202,7 +1202,7 @@ async function run() {
       await mobPromoPage.screenshot({ path: `${shotDir}/mobile_360_promo_choices_dark.png`, fullPage: false });
 
       assert.equal(await mobPromoPage.getAttribute('#supportChoicePatronite', 'href'), 'https://patronite.pl/z/fundacja-christian-culture');
-      assert.equal(await mobPromoPage.getAttribute('#supportChoiceZrzutka', 'href'), 'https://zrzutka.pl/ChristianCulture');
+      assert.equal(await mobPromoPage.getAttribute('#supportChoiceZrzutka', 'href'), 'https://zrzutka.pl/rs4g4v');
 
       // Prevent external tab opening / OAuth redirect during click telemetry test
       await mobPromoPage.evaluate(() => {
