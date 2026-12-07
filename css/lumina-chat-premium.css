@@ -2597,8 +2597,8 @@ html[data-lumina-theme="light"] .lumi-public-top-hub {
   display: flex;
   align-items: center;
   gap: 6px;
-  min-height: 44px;
-  padding: 0 6px 0 12px !important;
+  min-height: 48px;
+  padding: 2px 4px 2px 12px !important;
   border-radius: 999px !important;
   background: #22252b;
   border: 1px solid rgba(255, 255, 255, 0.08);
@@ -2636,15 +2636,19 @@ html[data-lumina-theme="light"] #directMessagesModal #lumiPublicTopHub #lumiHubS
 }
 .lumi-hub-search-input::placeholder { color: #64748b; }
 .lumi-hub-ai-btn {
-  min-width: 38px;
-  min-height: 34px;
-  padding: 0 9px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 12px;
   border-radius: 999px;
   border: 0;
   background: #FF7A00;
   color: #ffffff;
   font-weight: 800;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: manipulation;
   cursor: pointer;
   flex-shrink: 0;
 }
@@ -2700,15 +2704,20 @@ html[data-lumina-theme="light"] .lumi-hub-note-editor {
   top: 4px;
   right: 2px;
   z-index: 2;
-  min-height: 24px;
-  padding: 5px 10px;
-  border-radius: 12px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 6px 12px;
+  border-radius: 14px;
   border: 1px solid #ef4444;
   background: #dc2626;
   color: #ffffff;
-  font-size: 0.72rem;
+  font-size: 0.74rem;
   font-weight: 700;
   line-height: 1.25;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: manipulation;
   cursor: pointer;
   box-shadow: 0 2px 6px rgba(220, 38, 38, 0.28);
   white-space: nowrap;
@@ -2750,9 +2759,9 @@ html[data-lumina-theme="light"] .lumi-hub-note-editor {
 .lumi-story-note-bubble {
   max-width: 164px;
   min-width: 84px;
-  min-height: 24px;
-  padding: 5px 10px;
-  border-radius: 12px;
+  min-height: 44px;
+  padding: 6px 12px;
+  border-radius: 14px;
   border: 1px solid rgba(255, 255, 255, 0.14);
   background: #2b2d33;
   color: #e2e8f0;
@@ -2760,7 +2769,10 @@ html[data-lumina-theme="light"] .lumi-hub-note-editor {
   font-weight: 600;
   line-height: 1.25;
   cursor: pointer;
-  display: block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: manipulation;
   white-space: normal;
   overflow: visible;
   word-break: break-word;
@@ -2771,7 +2783,7 @@ html[data-lumina-theme="light"] .lumi-story-note-bubble {
   border-color: #cbd5e1;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
 }
-.lumi-story-note-spacer { height: 26px; display: block; }
+.lumi-story-note-spacer { height: 44px; display: block; }
 .lumi-story-avatar-btn,
 .lumi-story-avatar-wrap {
   position: relative;
@@ -2871,14 +2883,19 @@ body #ccOmniOverlay.cc-open {
 }
 
 .lumi-hub-search-btn {
-  min-height: 34px;
-  padding: 0 10px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 12px;
   border-radius: 999px;
   border: 1px solid rgba(148, 163, 184, 0.35);
   background: rgba(148, 163, 184, 0.14);
   color: inherit;
   font-weight: 700;
-  font-size: 0.72rem;
+  font-size: 0.74rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: manipulation;
   cursor: pointer;
   flex-shrink: 0;
 }
