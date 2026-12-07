@@ -296,17 +296,21 @@ async function runMorningLive() {
   }
 
   // 3. Jeśli pliki publiczne data.json / state uległy zmianie → test → commit → push → build & deploy Pages → lumina-repo
-  const changedOutput = git('status', '--porcelain', '--', ...TRACKED_WZN_FILES);
+  const changedRaw = execFileSync('git', ['status', '--porcelain', '-z', '--', ...TRACKED_WZN_FILES], {
+    cwd: ROOT,
+    encoding: 'utf8',
+    windowsHide: true,
+  });
+  const changedPaths = changedRaw
+    .split('\0')
+    .filter(Boolean)
+    .map((entry) => entry.replace(/^..\s+/, '').trim())
+    .filter(Boolean);
   let commit = git('rev-parse', 'HEAD');
 
-  if (changedOutput) {
+  if (changedPaths.length > 0) {
     runStep('wzn:chat-broadcast.test', 'node', ['--test', 'wiadomosci-z-nieba/tests/chat-broadcast.test.mjs']);
     runStep('test:guardian', NPM, ['run', 'test:guardian']);
-
-    const changedPaths = changedOutput
-      .split(/\r?\n/)
-      .map((line) => line.slice(3).trim())
-      .filter(Boolean);
 
     git('add', '--', ...changedPaths);
     execFileSync(
