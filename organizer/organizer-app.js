@@ -15,8 +15,8 @@ import {
   getDailyBiblePlanSlice,
   getSabbathNotice,
   getWarsawClockInfo
-} from './organizer-plan.js?v=20261207_18';
-import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_18';
+} from './organizer-plan.js?v=20261207_19';
+import { ECOSYSTEM_QR_ITEMS, createQrMatrix } from './organizer-qr.js?v=20261207_19';
 
 const LOCAL_DAY_PREFIX = 'cc-organizer-2027:day:';
 const LOCAL_MONTH_PREFIX = 'cc-organizer-2027:month:';
@@ -182,7 +182,11 @@ const state = {
   drawerReturnFocusEl: null,
   saveTimerDay: null,
   saveTimerMonth: null,
-  saveTimerGoals: null
+  saveTimerGoals: null,
+  lastBiblePct: null,
+  lastBibleCount: null,
+  bibleAnimFrame: 0,
+  bibleBurstTimer: null
 };
 
 const el = (id) => document.getElementById(id);
@@ -568,6 +572,8 @@ function updateHabitProgressUi(habitsArr) {
 
 function updateBibleProgressRing() {
   const pctEl = el('bibleProgressPct');
+  const daysEl = el('bibleProgressDays');
+  const boxEl = el('bibleProgressRingBox');
   const ringEl = el('bibleProgressRingCircle');
   if (!pctEl || !ringEl) return;
 
@@ -598,10 +604,51 @@ function updateBibleProgressRing() {
   }
 
   const count = Math.min(365, completedDates.size);
-  const pct = count === 0 ? 0 : Math.min(100, Math.round((count / 365) * 100));
-  pctEl.textContent = `${pct}%`;
-  const circumference = 314.159;
+  const pct = count === 0 ? 0 : Math.max(1, Math.min(100, Math.round((count / 365) * 100)));
+  const circumference = 402.124;
   ringEl.style.strokeDashoffset = (circumference * (1 - count / 365)).toFixed(2);
+  if (daysEl) daysEl.textContent = `${count} / 365 dni`;
+
+  const prevPct = state.lastBiblePct;
+  const prevCount = state.lastBibleCount;
+  state.lastBiblePct = pct;
+  state.lastBibleCount = count;
+
+  const reduced = document.documentElement.classList.contains('reduce-motion') ||
+    (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+  if (state.bibleAnimFrame) cancelAnimationFrame(state.bibleAnimFrame);
+
+  if (prevPct === null || prevPct === pct || reduced || typeof requestAnimationFrame !== 'function') {
+    pctEl.textContent = `${pct}%`;
+  } else {
+    const startPct = prevPct;
+    const diff = pct - startPct;
+    const duration = 520;
+    const t0 = performance.now();
+    const tick = (now) => {
+      const p = Math.min(1, (now - t0) / duration);
+      const eased = 1 - Math.pow(1 - p, 3);
+      pctEl.textContent = `${Math.round(startPct + diff * eased)}%`;
+      if (p < 1) {
+        state.bibleAnimFrame = requestAnimationFrame(tick);
+      } else {
+        pctEl.textContent = `${pct}%`;
+        state.bibleAnimFrame = 0;
+      }
+    };
+    state.bibleAnimFrame = requestAnimationFrame(tick);
+  }
+
+  if (boxEl && prevCount !== null && count > prevCount && !reduced) {
+    boxEl.classList.remove('is-celebrating');
+    void boxEl.offsetWidth;
+    boxEl.classList.add('is-celebrating');
+    clearTimeout(state.bibleBurstTimer);
+    state.bibleBurstTimer = setTimeout(() => {
+      boxEl.classList.remove('is-celebrating');
+    }, 950);
+  }
 }
 
 function buildHabitsCheckboxes() {
@@ -2067,35 +2114,103 @@ function wireEvents() {
   });
 }
 
+const RADIO_STATIONS = Object.freeze([
+  { id: 'prcc', name: 'Polskie Radio CC', streamUrl: 'https://stream.zeno.fm/vz96pvl3pnktv' },
+  { id: 'cc', name: 'Christian Culture', streamUrl: 'https://stream.zeno.fm/umej2cuqncluv' },
+  { id: 'biblia', name: 'Biblia Audio', streamUrl: 'https://stream.zeno.fm/gn3uhltrrytuv' }
+]);
+
 function initHeaderRadioControl() {
-  const btn = el('headerRadioToggleBtn');
-  if (!btn) return;
-  const playIco = btn.querySelector('.radio-ico-play');
-  const stopIco = btn.querySelector('.radio-ico-stop');
+  const hdrBtn = el('headerRadioToggleBtn');
+  const card = el('organizerRadioPlayer');
+  if (!hdrBtn && !card) return;
+
+  const mainBtn = el('radioMainPlayBtn');
+  const prevBtn = el('radioPrevStationBtn');
+  const nextBtn = el('radioNextStationBtn');
+  const titleEl = el('radioActiveTitle');
+  const statusEl = el('radioLiveStatus');
+  const muteBtn = el('radioMuteBtn');
+  const volSlider = el('radioVolumeSlider');
+  const tabs = [...document.querySelectorAll('.org-radio-tab[data-radio-station]')];
+
   let audio = null;
   let playing = false;
+  let stationIdx = 0;
+  let muted = false;
+  let volume = 0.85;
 
-  const setHeaderRadioUi = (isPlaying) => {
-    playing = Boolean(isPlaying);
-    btn.classList.toggle('is-playing', playing);
-    btn.setAttribute('aria-pressed', String(playing));
-    btn.setAttribute(
-      'aria-label',
-      playing ? 'Zatrzymaj Polskie Radio Christian Culture' : 'Włącz Polskie Radio Christian Culture'
-    );
-    if (playIco) {
-      if (playing) playIco.setAttribute('hidden', '');
-      else playIco.removeAttribute('hidden');
+  const togglePlayStopIcons = (btnEl, isPlaying) => {
+    if (!btnEl) return;
+    btnEl.classList.toggle('is-playing', isPlaying);
+    btnEl.setAttribute('aria-pressed', String(isPlaying));
+    const pIco = btnEl.querySelector('.radio-ico-play');
+    const sIco = btnEl.querySelector('.radio-ico-stop');
+    if (pIco) {
+      if (isPlaying) pIco.setAttribute('hidden', '');
+      else pIco.removeAttribute('hidden');
     }
-    if (stopIco) {
-      if (playing) stopIco.removeAttribute('hidden');
-      else stopIco.setAttribute('hidden', '');
+    if (sIco) {
+      if (isPlaying) sIco.removeAttribute('hidden');
+      else sIco.setAttribute('hidden', '');
     }
+  };
+
+  const syncAllRadioUi = () => {
+    const station = RADIO_STATIONS[stationIdx] || RADIO_STATIONS[0];
+    if (hdrBtn) {
+      togglePlayStopIcons(hdrBtn, playing);
+      hdrBtn.setAttribute(
+        'aria-label',
+        playing ? `Zatrzymaj ${station.name}` : `Włącz ${station.name}`
+      );
+    }
+    if (card) {
+      card.classList.toggle('is-playing', playing);
+    }
+    if (mainBtn) {
+      togglePlayStopIcons(mainBtn, playing);
+      mainBtn.setAttribute(
+        'aria-label',
+        playing ? `Zatrzymaj ${station.name}` : `Włącz ${station.name}`
+      );
+    }
+    if (titleEl) titleEl.textContent = station.name;
+    if (statusEl) statusEl.textContent = playing ? 'NA ŻYWO' : 'Wstrzymano';
+    if (muteBtn) muteBtn.setAttribute('aria-pressed', String(muted));
+    if (volSlider) volSlider.value = String(muted ? 0 : volume);
+    tabs.forEach((tab) => {
+      const match = Number(tab.dataset.radioStation) === stationIdx;
+      tab.classList.toggle('is-active', match);
+      tab.setAttribute('aria-pressed', String(match));
+    });
+  };
+
+  const ensureAudio = () => {
+    if (audio) return audio;
+    audio = new Audio();
+    audio.preload = 'none';
+    audio.volume = muted ? 0 : volume;
+    audio.muted = muted;
+    audio.addEventListener('pause', () => {
+      if (playing) {
+        playing = false;
+        syncAllRadioUi();
+      }
+    });
+    audio.addEventListener('ended', () => {
+      if (playing) stopRadio();
+    });
+    audio.addEventListener('error', () => {
+      if (playing && audio?.getAttribute('src')) stopRadio();
+    });
+    return audio;
   };
 
   const stopRadio = () => {
     const wasPlaying = playing;
-    setHeaderRadioUi(false);
+    playing = false;
+    syncAllRadioUi();
     if (audio && (wasPlaying || audio.getAttribute('src'))) {
       try {
         audio.pause();
@@ -2105,29 +2220,16 @@ function initHeaderRadioControl() {
     }
   };
 
-  btn.addEventListener('click', () => {
-    if (playing) {
-      stopRadio();
-      trackOrganizerEvent('organizer_radio_toggle', { content_type: 'radio_live', radio_state: 'stop' });
-      return;
-    }
-    if (!audio) {
-      audio = new Audio();
-      audio.preload = 'none';
-      audio.addEventListener('pause', () => {
-        if (playing) setHeaderRadioUi(false);
-      });
-      audio.addEventListener('ended', () => {
-        if (playing) stopRadio();
-      });
-      audio.addEventListener('error', () => {
-        if (playing && audio?.getAttribute('src')) stopRadio();
-      });
-    }
+  const startRadio = () => {
+    const station = RADIO_STATIONS[stationIdx] || RADIO_STATIONS[0];
+    const engine = ensureAudio();
     try {
-      audio.src = RADIO_LIVE_STREAM_URL;
-      setHeaderRadioUi(true);
-      const p = audio.play();
+      engine.volume = muted ? 0 : volume;
+      engine.muted = muted;
+      engine.src = station.streamUrl;
+      playing = true;
+      syncAllRadioUi();
+      const p = engine.play();
       if (p && typeof p.catch === 'function') {
         p.catch(() => {
           if (playing) stopRadio();
@@ -2137,7 +2239,53 @@ function initHeaderRadioControl() {
     } catch {
       stopRadio();
     }
+  };
+
+  const toggleRadioPlayback = () => {
+    if (playing) {
+      stopRadio();
+      trackOrganizerEvent('organizer_radio_toggle', { content_type: 'radio_live', radio_state: 'stop' });
+      return;
+    }
+    startRadio();
+  };
+
+  const selectStation = (nextIdx) => {
+    const normalized = ((nextIdx % RADIO_STATIONS.length) + RADIO_STATIONS.length) % RADIO_STATIONS.length;
+    stationIdx = normalized;
+    syncAllRadioUi();
+    if (playing) {
+      startRadio();
+    }
+  };
+
+  hdrBtn?.addEventListener('click', toggleRadioPlayback);
+  mainBtn?.addEventListener('click', toggleRadioPlayback);
+  prevBtn?.addEventListener('click', () => selectStation(stationIdx - 1));
+  nextBtn?.addEventListener('click', () => selectStation(stationIdx + 1));
+  tabs.forEach((tab) => {
+    tab.addEventListener('click', () => selectStation(Number(tab.dataset.radioStation || 0)));
   });
+  muteBtn?.addEventListener('click', () => {
+    muted = !muted;
+    if (audio) {
+      audio.muted = muted;
+      audio.volume = muted ? 0 : volume;
+    }
+    syncAllRadioUi();
+  });
+  volSlider?.addEventListener('input', () => {
+    const v = Math.max(0, Math.min(1, Number(volSlider.value)));
+    volume = v;
+    muted = v === 0;
+    if (audio) {
+      audio.muted = muted;
+      audio.volume = v;
+    }
+    syncAllRadioUi();
+  });
+
+  syncAllRadioUi();
 }
 
 document.addEventListener('DOMContentLoaded', () => {

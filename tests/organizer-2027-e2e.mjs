@@ -361,12 +361,24 @@ async function run() {
     await page.waitForTimeout(450);
     assert.match(await page.textContent('#focusedTileIndicator'), /Strona 1 \/ 12/);
 
-    // Check Bottom Dock jump -> Biblia ring & live progress ring calculation
+    // Check Bottom Dock jump -> Biblia ring & enlarged animated progress ring calculation
     await page.click('#bottomDockNav [data-open-tile="biblePlan"]');
     await page.waitForTimeout(450);
     assert.match(await page.textContent('#focusedTileIndicator'), /Strona 3 \/ 12/);
     assert.equal(await page.textContent('#bibleProgressPct'), '0%');
+    assert.equal((await page.textContent('#bibleProgressDays')).trim(), '0 / 365 dni');
+    const desktopRingSize = await page.evaluate(() => {
+      const r = document.getElementById('bibleProgressRingBox')?.getBoundingClientRect();
+      return { w: Math.round(r?.width || 0), h: Math.round(r?.height || 0) };
+    });
+    assert.ok(desktopRingSize.w >= 200 && desktopRingSize.h >= 200, `Desktop Bible progress ring must be enlarged >=200px, got ${JSON.stringify(desktopRingSize)}`);
+    await page.check('#fieldBibleDone');
+    await page.waitForTimeout(650);
+    assert.equal((await page.textContent('#bibleProgressDays')).trim(), '1 / 365 dni');
+    assert.equal((await page.textContent('#bibleProgressPct')).trim(), '1%');
     await page.screenshot({ path: `${shotDir}/desktop_bible_ring_16x9.png`, fullPage: false });
+    await page.uncheck('#fieldBibleDone');
+    await page.waitForTimeout(600);
 
     // Open Right Drawer ("Więcej") -> verify 5-button launcher, open Habits, then open Pages -> Strona 2 (devotion for TODAY 2026-12-07)
     await openDrawerPanel(page, 'habits');
@@ -458,35 +470,54 @@ async function run() {
     await page.waitForTimeout(450);
     assert.equal(await page.locator('#pageCalendarGrid .cal-day').count(), 31);
 
-    // Verify Strona 11 (Radio CC): /embed/bar open by default without click-to-load prompt or toggle buttons
+    // Verify Strona 11 (Radio CC): themed native player open by default & synced with #headerRadioToggleBtn
     await openDrawerPanel(page, 'pages');
     await page.click('#drawerAllTilesGrid button:has-text("Radio Christian Culture 24/7")');
     await page.waitForTimeout(450);
     assert.match(await page.textContent('#focusedTileIndicator'), /Strona 11 \/ 12/);
-    const radioSlideState = await page.evaluate(() => {
+    const radioMaleState = await page.evaluate(() => {
       const panel = document.querySelector('[data-tile-panel="radio"]');
-      const wrap = document.getElementById('radioFrameWrap');
-      const iframe = document.getElementById('radioIframe');
+      const player = document.getElementById('organizerRadioPlayer');
+      const pill = getComputedStyle(document.documentElement).getPropertyValue('--radio-pill-active').trim();
       const text = panel ? panel.textContent : '';
       return {
         loadBtnCount: document.querySelectorAll('#btnLoadRadioBar').length,
         toggleBtnCount: document.querySelectorAll('#btnToggleRadioBar').length,
         hasForbiddenCopy: /uruchamiany po kliknięciu|Odtwarzacz uruchomiony poniżej|Zwiń odtwarzacz/i.test(text),
-        wrapHidden: wrap ? wrap.hidden : true,
-        iframeSrc: iframe ? iframe.getAttribute('src') || '' : ''
+        playerVisible: Boolean(player && player.getBoundingClientRect().height >= 90),
+        pill
       };
     });
-    assert.equal(radioSlideState.loadBtnCount, 0);
-    assert.equal(radioSlideState.toggleBtnCount, 0);
-    assert.equal(radioSlideState.hasForbiddenCopy, false);
-    assert.equal(radioSlideState.wrapHidden, false);
-    assert.match(radioSlideState.iframeSrc, /\/embed\/bar/);
+    assert.equal(radioMaleState.loadBtnCount, 0);
+    assert.equal(radioMaleState.toggleBtnCount, 0);
+    assert.equal(radioMaleState.hasForbiddenCopy, false);
+    assert.equal(radioMaleState.playerVisible, true);
+    assert.equal(radioMaleState.pill.toLowerCase(), '#ff7a00');
 
-    // Open Left standard + drawer trigger (Kobieca = różowy) -> verify pink theme & capture screenshot
+    // Bi-directional Play/Stop sync between #headerRadioToggleBtn and #organizerRadioPlayer
+    await page.click('#headerRadioToggleBtn');
+    await page.waitForTimeout(100);
+    assert.equal(await page.evaluate(() => document.getElementById('organizerRadioPlayer').classList.contains('is-playing')), true);
+    assert.equal(await page.getAttribute('#radioMainPlayBtn', 'aria-pressed'), 'true');
+    assert.equal((await page.textContent('#radioLiveStatus')).trim(), 'NA ŻYWO');
+    await page.screenshot({ path: `${shotDir}/desktop_radio_mezczyzna.png`, fullPage: false });
+
+    await page.click('#radioMainPlayBtn');
+    await page.waitForTimeout(100);
+    assert.equal(await page.getAttribute('#headerRadioToggleBtn', 'aria-pressed'), 'false');
+    assert.equal(await page.evaluate(() => document.getElementById('organizerRadioPlayer').classList.contains('is-playing')), false);
+
+    await page.click('[data-radio-station="2"]');
+    await page.waitForTimeout(80);
+    assert.equal((await page.textContent('#radioActiveTitle')).trim(), 'Biblia Audio');
+
+    // Open Left standard + drawer trigger (Kobieca = różowy) -> verify pink theme & capture radio Kobieca screenshot
     await openDrawerPanel(page, 'account');
     await page.click('#drawerEdKobieta');
     await page.click('#closeRightOrganizerBtn');
     await page.waitForTimeout(120);
+    assert.equal(await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--radio-pill-active').trim().toLowerCase()), '#db2777');
+    await page.screenshot({ path: `${shotDir}/desktop_radio_kobieta.png`, fullPage: false });
     await page.waitForSelector('#cc-mobile-edge-dialog', { state: 'attached', timeout: 4000 });
     await page.click('#leftEdgeTriggerBtn');
     await page.waitForTimeout(180);
@@ -714,6 +745,11 @@ async function run() {
         await p.click('#bottomDockNav [data-open-tile="biblePlan"]');
         await p.waitForTimeout(450);
         assert.match(await p.textContent('#focusedTileIndicator'), /Strona 3 \/ 12/);
+        const mobRingSize = await p.evaluate(() => {
+          const r = document.getElementById('bibleProgressRingBox')?.getBoundingClientRect();
+          return { w: Math.round(r?.width || 0), h: Math.round(r?.height || 0) };
+        });
+        assert.ok(mobRingSize.w >= 126 && mobRingSize.h >= 126, `Mobile Bible progress ring must be enlarged >=126px, got ${JSON.stringify(mobRingSize)}`);
         await p.screenshot({ path: `${shotDir}/mobile_360_bible_ring_9x16.png`, fullPage: false });
         // Switch back to Start & verify fullscreen Right Drawer + fullscreen Left Drawer + Męska edition in 9:16 mobile
         await p.click('#bottomDockNav [data-open-tile="rules"]');
@@ -748,6 +784,10 @@ async function run() {
         await p.keyboard.press('Escape');
         await p.waitForTimeout(150);
         await p.screenshot({ path: `${shotDir}/mobile_360_mezczyzna_9x16.png`, fullPage: false });
+        await openDrawerPanel(p, 'pages');
+        await p.click('#drawerAllTilesGrid button:has-text("Radio Christian Culture 24/7")');
+        await p.waitForTimeout(450);
+        await p.screenshot({ path: `${shotDir}/mobile_360_radio_mezczyzna.png`, fullPage: false });
       }
       if (vp.w === 768) {
         await p.click('#openRightOrganizerBtn');

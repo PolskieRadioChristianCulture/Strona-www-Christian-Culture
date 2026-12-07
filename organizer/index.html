@@ -145,7 +145,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
   <link rel="stylesheet" href="/css/cc-mobile-edge.css?v=20261113_edge13" />
-  <link rel="stylesheet" href="/organizer/organizer.css?v=20261207_18" />
+  <link rel="stylesheet" href="/organizer/organizer.css?v=20261207_19" />
 
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
@@ -156,7 +156,7 @@
   <script src="/components/cc-omni-search.js?v=20261128_1" defer></script>
   <script src="/js/cc-back-to-top.js?v=20261116_btt5" defer></script>
   <script src="/js/vendor-qrcode.min.js" defer></script>
-  <script type="module" src="/organizer/organizer-app.js?v=20261207_18"></script>
+  <script type="module" src="/organizer/organizer-app.js?v=20261207_19"></script>
 </head>
 <body>
   <a class="skip-link no-print" href="#mainContent">Przejdź do organizera</a>
@@ -581,14 +581,26 @@
                 <div class="mock-hero-scrim mock-hero-scrim-strong" aria-hidden="true"></div>
                 <div class="mock-hero-content mock-hero-ring-layout">
                   <h2 class="mock-hero-h2">Plan czytania Biblii</h2>
-                  <div class="bible-progress-ring-box" aria-label="Roczny postęp czytania Biblii">
-                    <svg class="bible-ring-svg" viewBox="0 0 120 120" width="124" height="124" aria-hidden="true">
-                      <circle class="ring-track" cx="60" cy="60" r="50" />
-                      <circle class="ring-fill" id="bibleProgressRingCircle" cx="60" cy="60" r="50" stroke-dasharray="314.159" stroke-dashoffset="314.159" />
+                  <div class="bible-progress-ring-box" id="bibleProgressRingBox" aria-label="Roczny postęp czytania Biblii">
+                    <div class="bible-ring-aura" aria-hidden="true"></div>
+                    <div class="bible-ring-orbit" aria-hidden="true"><span class="bible-orbit-spark"></span></div>
+                    <div class="bible-ring-burst" aria-hidden="true"></div>
+                    <svg class="bible-ring-svg" viewBox="0 0 160 160" width="228" height="228" aria-hidden="true">
+                      <defs>
+                        <linearGradient id="bibleRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                          <stop offset="0%" stop-color="var(--ring-grad-1)" />
+                          <stop offset="55%" stop-color="var(--ring-grad-2)" />
+                          <stop offset="100%" stop-color="var(--ring-grad-3)" />
+                        </linearGradient>
+                      </defs>
+                      <circle class="ring-track-outer" cx="80" cy="80" r="72" />
+                      <circle class="ring-track" cx="80" cy="80" r="64" />
+                      <circle class="ring-fill" id="bibleProgressRingCircle" cx="80" cy="80" r="64" stroke="url(#bibleRingGrad)" stroke-dasharray="402.124" stroke-dashoffset="402.124" />
                     </svg>
                     <div class="ring-label-overlay">
                       <strong id="bibleProgressPct">0%</strong>
                       <small>Postęp roczny</small>
+                      <span class="ring-days-pill" id="bibleProgressDays">0 / 365 dni</span>
                     </div>
                   </div>
                   <p class="mock-hero-sub">66 ksiąg • 1189 rozdziałów w 365 dni</p>
@@ -988,8 +1000,45 @@
                 </div>
               </div>
               <div class="mock-card-zone">
-                <div class="radio-frame-wrap" id="radioFrameWrap" style="margin-top:0;margin-bottom:12px">
-                  <iframe id="radioIframe" class="radio-frame" src="/embed/bar" loading="lazy" title="Oficjalny odtwarzacz Polskie Radio Christian Culture" allow="autoplay"></iframe>
+                <div class="org-radio-player" id="organizerRadioPlayer" role="region" aria-label="Odtwarzacz Polskie Radio Christian Culture">
+                  <div class="org-radio-top">
+                    <div class="org-radio-controls">
+                      <button type="button" class="org-radio-step-btn" id="radioPrevStationBtn" aria-label="Poprzednia stacja" title="Poprzednia stacja">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                      </button>
+                      <button type="button" class="org-radio-play-btn" id="radioMainPlayBtn" aria-pressed="false" aria-label="Włącz Polskie Radio Christian Culture" title="Włącz / Zatrzymaj radio">
+                        <svg class="radio-ico-play" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 5 20 12 7 19 7 5"/></svg>
+                        <svg class="radio-ico-stop" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" hidden aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2.5"/></svg>
+                      </button>
+                      <button type="button" class="org-radio-step-btn" id="radioNextStationBtn" aria-label="Następna stacja" title="Następna stacja">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                      </button>
+                    </div>
+                    <div class="org-radio-meta">
+                      <div class="org-radio-title-row">
+                        <span class="org-radio-live-dot" aria-hidden="true"></span>
+                        <strong id="radioActiveTitle">Polskie Radio CC</strong>
+                        <span class="org-radio-bitrate">LIVE</span>
+                      </div>
+                      <div class="org-radio-status-row">
+                        <span id="radioLiveStatus">Wstrzymano</span>
+                        <span class="org-eq-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="org-radio-bottom">
+                    <div class="org-radio-tabs" role="tablist" aria-label="Kanały radiowe Christian Culture">
+                      <button type="button" class="org-radio-tab is-active" data-radio-station="0" aria-pressed="true">Radio CC</button>
+                      <button type="button" class="org-radio-tab" data-radio-station="1" aria-pressed="false">Muzyka</button>
+                      <button type="button" class="org-radio-tab" data-radio-station="2" aria-pressed="false">Biblia</button>
+                    </div>
+                    <div class="org-radio-vol">
+                      <button type="button" class="org-radio-mute-btn" id="radioMuteBtn" aria-pressed="false" aria-label="Wycisz lub przywróć dźwięk" title="Wycisz">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.8 5.5a9 9 0 0 1 0 13"/></svg>
+                      </button>
+                      <input type="range" id="radioVolumeSlider" class="org-radio-slider" min="0" max="1" step="0.05" value="0.85" aria-label="Głośność radia" />
+                    </div>
+                  </div>
                 </div>
                 <div class="modules">
                   <a href="https://cclite.pl/" target="_blank" rel="noopener noreferrer"><strong>Polskie Radio CC</strong><br /><small>Polskie audycje · CC Lite ↗</small></a>
