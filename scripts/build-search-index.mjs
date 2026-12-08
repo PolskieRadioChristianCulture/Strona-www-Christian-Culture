@@ -865,9 +865,9 @@ const CORE_PROJECTS = [
     title: "Książki Autora — Biblioteka Cezarego Rogowskiego",
     category: "Media i treści",
     url: "https://polskieradio.cc/ksiazki-autora",
-    description: "Katalog wszystkich książek, e-booków i publikacji Cezarego Rogowskiego w formatach PDF, EPUB oraz z możliwością zamówienia.",
-    tags: ["książki autora", "cezary rogowski", "publikacje", "ebooki", "literatura chrześcijańska"],
-    featured: false
+    description: "Katalog wszystkich książek Cezarego Rogowskiego — w tym zapowiedź nowości „Jak się narobić i nie zarobić?” (NOWOŚĆ • DOSTĘPNA WKRÓTCE, model dobrowolnej darowizny na misję) oraz e-booki i publikacje PDF.",
+    tags: ["książki autora", "cezary rogowski", "jak się narobić i nie zarobić", "nowość", "dostępna wkrótce", "darowizna", "publikacje", "ebooki", "literatura chrześcijańska"],
+    featured: true
   },
   {
     title: "Pomoc Duchowa & Infolinia Nadziei",

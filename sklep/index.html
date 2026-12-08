@@ -745,6 +745,175 @@
             color: var(--cc-muted);
             flex: 1;
         }
+        .cc-book-donation-wrap {
+            max-width: 1340px;
+            margin: 26px auto 8px;
+            padding: 0 20px;
+        }
+        .cc-book-donation-card {
+            background: #0D0D10;
+            color: #FFFFFF;
+            border: 1px solid rgba(196, 163, 90, 0.45);
+            border-radius: 22px;
+            padding: 28px;
+            display: grid;
+            grid-template-columns: minmax(220px, 280px) minmax(0, 1fr);
+            gap: 28px;
+            align-items: center;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.22);
+        }
+        .cc-book-cover-box {
+            background: #000000;
+            border: 1px solid rgba(196, 163, 90, 0.42);
+            border-radius: 16px;
+            padding: 10px;
+            position: relative;
+            overflow: hidden;
+        }
+        .cc-book-cover-box img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: contain;
+            background: #000000;
+            border-radius: 10px;
+        }
+        .cc-book-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+        .cc-badge-new {
+            display: inline-flex;
+            align-items: center;
+            min-height: 28px;
+            padding: 4px 12px;
+            border-radius: 999px;
+            background: #DC2626;
+            color: #FFFFFF;
+            font-size: 0.74rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+        .cc-badge-soon {
+            display: inline-flex;
+            align-items: center;
+            min-height: 28px;
+            padding: 4px 12px;
+            border-radius: 999px;
+            background: #C4A35A;
+            color: #111111;
+            font-size: 0.74rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+        .cc-badge-model {
+            display: inline-flex;
+            align-items: center;
+            min-height: 28px;
+            padding: 4px 12px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(196, 163, 90, 0.45);
+            color: #E2CC9A;
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+        .cc-book-meta h2 {
+            margin: 0 0 8px;
+            font-size: clamp(1.35rem, 2.4vw, 1.95rem);
+            line-height: 1.2;
+            color: #FFFFFF;
+        }
+        .cc-book-subtitle {
+            margin: 0 0 14px;
+            font-size: 1rem;
+            line-height: 1.5;
+            color: #E2CC9A;
+            font-weight: 600;
+        }
+        .cc-book-lead {
+            margin: 0 0 18px;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #D4D4D8;
+        }
+        .cc-donation-steps {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 12px;
+            margin: 0 0 18px;
+        }
+        .cc-donation-step {
+            background: #141418;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 14px;
+            padding: 13px 14px;
+        }
+        .cc-donation-step strong {
+            display: block;
+            color: #FF8C33;
+            font-size: 0.84rem;
+            margin-bottom: 5px;
+            letter-spacing: 0.02em;
+        }
+        .cc-donation-step span {
+            display: block;
+            color: #D4D4D8;
+            font-size: 0.84rem;
+            line-height: 1.45;
+        }
+        .cc-book-cta-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+        }
+        .cc-book-ghost-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+            padding: 10px 16px;
+            border-radius: 999px;
+            border: 1px solid rgba(196, 163, 90, 0.55);
+            background: #18181E;
+            color: #FFFFFF;
+            font-size: 0.88rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: background 0.18s ease, border-color 0.18s ease;
+        }
+        .cc-book-ghost-btn:hover,
+        .cc-book-ghost-btn:focus-visible {
+            background: #24242C;
+            border-color: #E2CC9A;
+        }
+        .cc-book-legal-note {
+            margin: 14px 0 0;
+            font-size: 0.8rem;
+            line-height: 1.5;
+            color: #A1A1AA;
+        }
+        @media (max-width: 900px) {
+            .cc-book-donation-card {
+                grid-template-columns: 1fr;
+                padding: 20px 18px;
+                gap: 20px;
+            }
+            .cc-book-cover-box {
+                max-width: 270px;
+                margin: 0 auto;
+            }
+            .cc-donation-steps {
+                grid-template-columns: 1fr;
+            }
+        }
         @media (max-width: 640px) {
             .cc-hero { background-position: 78% center; }
             .cc-hero::before {
@@ -779,6 +948,7 @@
             <p>Odzież, kubki i akcesoria z przesłaniem Słowa Bożego oraz bezpłatne produkty cyfrowe misji. Każdy zakup realnie wspiera darmowe radio 24/7, Biblię Audio i Akademię.</p>
             <div class="cc-hero-actions">
                 <a class="cc-btn-orange" href="#katalog-sklepu">Zobacz produkty ↓</a>
+                <a class="cc-btn-ghost" href="#ksiazka-nowosc-darowizna">📕 Nowa książka (Darowizna)</a>
                 <a class="cc-btn-ghost" href="#produkty-cyfrowe">Darmowe zasoby cyfrowe (0 zł)</a>
                 <a class="cc-btn-ghost" href="/wspieraj">♥ Wesprzyj misję</a>
             </div>
@@ -795,6 +965,45 @@
                 </div>
             </div>
             <a class="cc-btn-orange" href="#katalog-sklepu">Odbierz w sklepie ↓</a>
+        </div>
+    </section>
+
+    <section id="ksiazka-nowosc-darowizna" class="cc-book-donation-wrap" aria-labelledby="book-donation-heading">
+        <div class="cc-book-donation-card">
+            <div class="cc-book-cover-box">
+                <img src="/sklep/assets/jak-sie-narobic-i-nie-zarobic-okladka.jpg" alt="Okładka książki Jak się narobić i nie zarobić? Czyli rzecz o tym, co odbiera ci sukces — Cezary Rogowski" width="819" height="1024" loading="lazy" decoding="async">
+            </div>
+            <div class="cc-book-meta">
+                <div class="cc-book-badges">
+                    <span class="cc-badge-new">NOWOŚĆ</span>
+                    <span class="cc-badge-soon">DOSTĘPNA WKRÓTCE</span>
+                    <span class="cc-badge-model">Wydanie za dobrowolną darowiznę</span>
+                </div>
+                <h2 id="book-donation-heading">Jak się narobić i nie zarobić?</h2>
+                <p class="cc-book-subtitle">Czyli rzecz o tym, co odbiera ci sukces. • Cezary Rogowski</p>
+                <p class="cc-book-lead">Najnowsza książka Cezarego Rogowskiego powstaje poza komercyjną ceną sklepową — w duchu biblijnej ekonomii hojności i misji Christian Culture. Możesz już teraz wesprzeć wydanie dobrowolną darowizną na misję (bez narzuconej kwoty), a po premierze otrzymać pierwszeństwo dostępu do wydania cyfrowego lub drukowanego jako wyraz wdzięczności.</p>
+                <div class="cc-donation-steps" role="list" aria-label="Jak działa udostępnienie książki w formie darowizny">
+                    <div class="cc-donation-step" role="listitem">
+                        <strong>1. Dobrowolna darowizna na misję</strong>
+                        <span>Przekaż dowolną darowiznę przez <a href="/wspieraj" style="color:#E2CC9A;">polskieradio.cc/wspieraj</a> (BLIK / przelew), <a href="https://zrzutka.pl/rs4g4v" target="_blank" rel="noopener" style="color:#E2CC9A;">Zrzutkę</a>, <a href="https://patronite.pl/osobowoscplus" target="_blank" rel="noopener" style="color:#E2CC9A;">Patronite</a> lub <a href="https://revolut.me/christianculture" target="_blank" rel="noopener" style="color:#E2CC9A;">Revolut</a> z dopiskiem „Darowizna — Jak się narobić i nie zarobić?”.</span>
+                    </div>
+                    <div class="cc-donation-step" role="listitem">
+                        <strong>2. Powiadomienie o premierze</strong>
+                        <span>Zostaw swój adres e-mail w <a href="/newsletter" style="color:#E2CC9A;">newsletterze Christian Culture</a>, aby w dniu premiery od razu dostać link do pobrania lub informację o egzemplarzach drukowanych.</span>
+                    </div>
+                    <div class="cc-donation-step" role="listitem">
+                        <strong>3. Podziękowanie po premierze</strong>
+                        <span>Książka nie ma sztywnej ceny komercyjnej — dla Darczyńców i Patronów stanowi dobrowolne podziękowanie za współtworzenie darmowego radia, Biblii Audio i Akademii.</span>
+                    </div>
+                </div>
+                <div class="cc-book-cta-row">
+                    <a class="cc-btn-orange" href="/wspieraj">♥ Przekaż dobrowolną darowiznę →</a>
+                    <a class="cc-book-ghost-btn" href="https://zrzutka.pl/rs4g4v" target="_blank" rel="noopener">Zrzutka misyjna ↗</a>
+                    <a class="cc-book-ghost-btn" href="/newsletter">Powiadom mnie o premierze</a>
+                    <a class="cc-book-ghost-btn" href="/ksiazki-autora">Półka książek autora →</a>
+                </div>
+                <p class="cc-book-legal-note">Książka jest obecnie w przygotowaniu do publikacji (status: NOWOŚĆ • DOSTĘPNA WKRÓTCE). Dobrowolna darowizna wspiera cele misyjne Christian Culture i nie stanowi ceny sprzedaży ani umowy wzajemnej.</p>
+            </div>
         </div>
     </section>
 
@@ -921,6 +1130,12 @@
             <div class="cc-subcat" data-cat="ksiazki">
                 <h3 class="cc-subcat-title">📚 Książki autorskie (Cezary &amp; Wioletta Rogowscy), Biblia i Biblioteka PDF</h3>
                 <div class="cc-digital-grid">
+                    <article class="cc-digital-card" style="border-color:rgba(196,163,90,0.65);">
+                        <span class="cc-digital-badge" style="background:#DC2626;color:#FFFFFF;">NOWOŚĆ • DOSTĘPNA WKRÓTCE</span>
+                        <h4>Jak się narobić i nie zarobić? — Cezary Rogowski</h4>
+                        <p>„Czyli rzecz o tym, co odbiera ci sukces.” Nowa książka w modelu dobrowolnej darowizny na misję Christian Culture — bez sztywnej ceny komercyjnej.</p>
+                        <a class="cc-digital-link" href="#ksiazka-nowosc-darowizna">Model darowizny &amp; zapowiedź ↑</a>
+                    </article>
                     <article class="cc-digital-card">
                         <span class="cc-digital-badge">Cezary Rogowski • PDF</span>
                         <h4>Pokonać Goliata (Nowe Wydanie 2026)</h4>
@@ -1203,6 +1418,10 @@
                 <details class="cc-faq-item">
                     <summary>Jak wygląda jakość nadruków, rozmiary i polityka zwrotów?</summary>
                     <p>Wszystkie koszulki, bluzy, kubki, torby i naklejki produkowane są na zamówienie przez Spreadshop z kontrolą jakości druku oraz 30-dniową polityką zwrotów i wymian zgodnie z regulaminem Spreadshop.</p>
+                </details>
+                <details class="cc-faq-item">
+                    <summary>Jak otrzymać nową książkę „Jak się narobić i nie zarobić?” w formie darowizny?</summary>
+                    <p>Książka ma status <strong>NOWOŚĆ — DOSTĘPNA WKRÓTCE</strong> i jest udostępniana w modelu dobrowolnej darowizny na misję Christian Culture (bez stałej ceny komercyjnej). Przekaż dowolną darowiznę przez <a href="/wspieraj">polskieradio.cc/wspieraj</a> (lub Zrzutkę/Patronite/Revolut) z opcjonalnym dopiskiem tytułu i zapisz się do <a href="/newsletter">newslettera</a>, aby otrzymać powiadomienie w dniu premiery oraz pierwszeństwo odbioru wydania cyfrowego lub drukowanego w podziękowaniu za wsparcie misji.</p>
                 </details>
                 <details class="cc-faq-item">
                     <summary>Czy sklep ma wersję angielską dla międzynarodowych odbiorców?</summary>

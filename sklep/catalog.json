@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "name": "Sklep Christian Culture — Official Store Catalog & Free Zone Manifest",
   "publisher": {
     "name": "Christian Culture",
@@ -82,5 +82,23 @@
       "title": "40 Days of Prayer / 40 Dni Modlitwy",
       "url": "https://polskieradio.cc/40DM/en/"
     }
-  ]
+  ],
+  "upcomingBookDonation": {
+    "title": "Jak się narobić i nie zarobić? Czyli rzecz o tym, co odbiera ci sukces.",
+    "author": "Cezary Rogowski",
+    "status": "NOWOŚĆ — DOSTĘPNA WKRÓTCE",
+    "badges": ["NOWOŚĆ", "DOSTĘPNA WKRÓTCE"],
+    "coverUrl": "https://polskieradio.cc/sklep/assets/jak-sie-narobic-i-nie-zarobic-okladka.jpg",
+    "distributionModel": "Dobrowolna darowizna na misję Christian Culture (bez sztywnej ceny komercyjnej; egzemplarz cyfrowy PDF/EPUB lub drukowany po premierze jako dobrowolne podziękowanie dla Darczyńców i Patronów)",
+    "pages": [
+      "https://polskieradio.cc/sklep#ksiazka-nowosc-darowizna",
+      "https://polskieradio.cc/ksiazki-autora"
+    ],
+    "donationChannels": [
+      "https://polskieradio.cc/wspieraj",
+      "https://zrzutka.pl/rs4g4v",
+      "https://patronite.pl/osobowoscplus",
+      "https://revolut.me/christianculture"
+    ]
+  }
 }

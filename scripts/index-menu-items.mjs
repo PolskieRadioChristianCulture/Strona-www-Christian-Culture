@@ -84,9 +84,9 @@ data.contextGuides.biznes = {
 };
 
 data.contextGuides.ksiazki = {
-  keywords: ["ksiazka", "ksiazki", "autor", "pokonac goliata", "kod zrodlowy", "u boku diabla", "prawda bez filtra", "bog jest miloscia", "ebook"],
-  topic: "Biblioteka Autorska — 5 Książek Cezarego i Wioletty Rogowskich",
-  summary: "Oficjalna półka z książkami autorstwa założycieli Christian Culture. Dostępne bezpłatnie do czytania online, pobrania w PDF oraz odsłuchania jako audiobooki.",
+  keywords: ["ksiazka", "ksiazki", "autor", "jak sie narobic", "darowizna", "pokonac goliata", "kod zrodlowy", "u boku diabla", "prawda bez filtra", "bog jest miloscia", "ebook"],
+  topic: "Biblioteka Autorska — Książki Cezarego i Wioletty Rogowskich",
+  summary: "Oficjalna półka z książkami autorstwa założycieli Christian Culture — w tym zapowiedź nowości „Jak się narobić i nie zarobić?” (model dobrowolnej darowizny) oraz 5 książek dostępnych za darmo online, w PDF i audio.",
   keyVerses: [
     {
       ref: "J 8:32",
@@ -95,7 +95,8 @@ data.contextGuides.ksiazki = {
     }
   ],
   shortcuts: [
-    { title: "Półka 5 Książek Autora", url: "https://polskieradio.cc/ksiazki-autora", icon: "📚" },
+    { title: "Półka Książek Autora", url: "https://polskieradio.cc/ksiazki-autora", icon: "📚" },
+    { title: "NOWOŚĆ: Jak się narobić i nie zarobić? (Wkrótce)", url: "https://polskieradio.cc/sklep#ksiazka-nowosc-darowizna", icon: "📕" },
     { title: "1. Pokonać Goliata", url: "https://polskieradio.cc/pokonac-goliata", icon: "🛡️" },
     { title: "2. Kod Źródłowy Duszy", url: "https://polskieradio.cc/kod", icon: "💻" },
     { title: "3. U Boku Diabła", url: "https://polskieradio.cc/u-boku-diabla", icon: "🔥" },
@@ -354,6 +355,38 @@ const menuItems = [
     description: "Oficjalny chrześcijański sklep z odzieżą i gadżetami misyjnymi: koszulki z wersetami, ciepłe bluzy z kapturem, kubki, torby, naklejki i strefa za darmo 0 zł. Cały dochód wspiera darmowe serwisy misji.",
     tags: ["sklep cc", "sklep", "odzież chrześcijańska", "koszulki z wersetami", "bluzy", "gadżety", "kubki", "torby", "naklejki", "spreadshop", "prezenty z misją", "merch cc", "zakupy"],
     featured: true
+  },
+  {
+    title: "Nowa Książka: Jak się narobić i nie zarobić? — Cezary Rogowski (NOWOŚĆ • DOSTĘPNA WKRÓTCE)",
+    category: "Media i treści",
+    url: "https://polskieradio.cc/sklep#ksiazka-nowosc-darowizna",
+    description: "Czyli rzecz o tym, co odbiera ci sukces. Najnowsza książka Cezarego Rogowskiego przygotowywana w modelu dobrowolnej darowizny na misję Christian Culture (/wspieraj, Zrzutka, Patronite, Revolut) — bez stałej ceny komercyjnej.",
+    tags: ["jak się narobić i nie zarobić", "nowa książka", "nowość", "dostępna wkrótce", "cezary rogowski", "darowizna", "sklep cc", "książka", "sukces"],
+    featured: true
+  },
+  {
+    title: "Christian Culture Official Shop (English) — Faith Apparel & Free Zone",
+    category: "Narzędzia i misja",
+    url: "https://polskieradio.cc/sklep/en",
+    description: "Official English Christian Culture shop: faith-inspired clothing, mugs, accessories, 86 print-on-demand products and Free Zone ($0) ministry resources.",
+    tags: ["shop", "store", "merch", "christian culture", "sklep en", "apparel", "english"],
+    featured: false
+  },
+  {
+    title: "Strefa Za Darmo (0 zł) — Darmowe Książki, Planery 2027 i Album MP3",
+    category: "Narzędzia i misja",
+    url: "https://polskieradio.cc/sklep#produkty-cyfrowe",
+    description: "Bezpłatne materiały do pobrania w Sklepie CC: książki autorskie, Biblioteka PDF, Organizer Bliżej Boga 2027, Kalendarz 2027 i darmowa muzyka.",
+    tags: ["za darmo", "strefa 0 zł", "darmowe książki", "pdf", "sklep cc"],
+    featured: false
+  },
+  {
+    title: "Prezenty z Misją — Akcja Grudniowa Sklepu Christian Culture",
+    category: "Narzędzia i misja",
+    url: "https://polskieradio.cc/sklep#akcja-grudzien",
+    description: "Do końca grudnia niespodzianka gratis dla wszystkich nowych klientów Oficjalnego Sklepu Christian Culture.",
+    tags: ["prezenty z misją", "akcja grudzień", "prezent gratis", "sklep cc"],
+    featured: false
   },
   {
     title: "Biblia do Pobrania (PDF) — Pełny Przekład Pisma Świętego (Stary i Nowy Testament)",
