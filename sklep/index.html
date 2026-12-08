@@ -3,20 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sklep Christian Culture — Odzież, Koszulki, Bluzy i Akcesoria Misyjne | polskieradio.cc</title>
-    <meta name="description" content="Oficjalny sklep Christian Culture: koszulki z wersetami biblijnymi, bluzy, kubki, torby i akcesoria ewangelizacyjne. Zamawiaj bezpośrednio na polskieradio.cc/sklep — wspierasz darmowe serwisy misji.">
+    <title>Sklep Christian Culture — Odzież, Kubki i Darmowe Zasoby Misyjne | polskieradio.cc</title>
+    <meta name="description" content="Oficjalny sklep Christian Culture: koszulki, bluzy, kubki i akcesoria z przesłaniem Słowa Bożego oraz darmowe produkty cyfrowe (Organizer 2027, Biblia PDF, Biblia Audio, aplikacje). Każdy zakup wspiera darmową misję.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://polskieradio.cc/sklep">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://polskieradio.cc/sklep">
     <meta property="og:title" content="Oficjalny Sklep Christian Culture — polskieradio.cc/sklep">
-    <meta property="og:description" content="Koszulki, bluzy, kubki i akcesoria z przesłaniem Słowa Bożego. Każdy zakup wspiera bezpłatną misję Christian Culture.">
-    <meta property="og:image" content="https://polskieradio.cc/reklama_sklepu_cc.png">
+    <meta property="og:description" content="Koszulki, kubki i akcesoria misyjne oraz darmowe produkty cyfrowe Christian Culture (0 zł).">
+    <meta property="og:image" content="https://polskieradio.cc/sklep/assets/sklep-hero-1400x400.jpg">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Oficjalny Sklep Christian Culture">
-    <meta name="twitter:description" content="Odzież i akcesoria misyjne z przesłaniem Słowa Bożego — polskieradio.cc/sklep.">
-    <meta name="twitter:image" content="https://polskieradio.cc/reklama_sklepu_cc.png">
-    <link rel="icon" type="image/png" href="/images/cc-logo-gold.png">
+    <meta name="twitter:description" content="Odzież i akcesoria misyjne + darmowe produkty cyfrowe — polskieradio.cc/sklep.">
+    <meta name="twitter:image" content="https://polskieradio.cc/sklep/assets/sklep-hero-1400x400.jpg">
+    <link rel="icon" type="image/png" href="/images/brand/polskieradio-cc-logo-black.png">
     <style>
         :root {
             --cc-gold: #C4A35A;
@@ -30,6 +30,7 @@
             --cc-bg: #FAF8F4;
         }
         * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
         html, body {
             margin: 0;
             padding: 0;
@@ -42,14 +43,14 @@
             position: sticky;
             top: 0;
             z-index: 40;
-            background: rgba(255, 255, 255, 0.96);
+            background: rgba(255, 255, 255, 0.97);
             backdrop-filter: blur(10px);
             border-bottom: 1px solid var(--cc-border);
         }
         .cc-shop-header-inner {
-            max-width: 1320px;
+            max-width: 1340px;
             margin: 0 auto;
-            padding: 10px 16px;
+            padding: 8px 16px;
             display: flex;
             align-items: center;
             justify-content: space-between;
@@ -63,27 +64,23 @@
             text-decoration: none;
             color: var(--cc-ink);
             min-height: 44px;
-            font-weight: 700;
-            font-size: 1rem;
         }
-        .cc-brand-badge {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 36px;
-            height: 36px;
-            border-radius: 10px;
-            background: linear-gradient(135deg, var(--cc-gold), var(--cc-gold-dark));
-            color: #FFFFFF;
-            font-weight: 800;
-            font-size: 0.9rem;
-            letter-spacing: 0.04em;
-        }
-        .cc-brand-sub {
+        .cc-brand img {
+            height: 44px;
+            width: auto;
             display: block;
-            font-size: 0.75rem;
-            font-weight: 500;
-            color: var(--cc-muted);
+            object-fit: contain;
+        }
+        .cc-brand-pill {
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--cc-gold-dark);
+            background: var(--cc-bg);
+            border: 1px solid var(--cc-border);
+            padding: 4px 10px;
+            border-radius: 999px;
         }
         .cc-nav {
             display: flex;
@@ -110,52 +107,106 @@
             background: var(--cc-bg);
             border-color: var(--cc-gold);
         }
-        .cc-nav-cta {
+        .cc-btn-orange {
             display: inline-flex;
             align-items: center;
             justify-content: center;
+            gap: 8px;
             min-height: 44px;
-            padding: 0 16px;
+            padding: 0 18px;
             border-radius: 999px;
             text-decoration: none;
             color: #FFFFFF;
             background: var(--cc-orange);
-            font-size: 0.9rem;
+            font-size: 0.92rem;
             font-weight: 700;
             border: none;
+            cursor: pointer;
+            transition: background 0.15s ease, transform 0.1s ease;
+        }
+        .cc-btn-orange:hover { background: var(--cc-orange-hover); }
+        .cc-btn-orange:active { background: var(--cc-orange-active); transform: scale(0.99); }
+        .cc-btn-ghost {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            min-height: 44px;
+            padding: 0 18px;
+            border-radius: 999px;
+            text-decoration: none;
+            color: #FFFFFF;
+            background: rgba(255, 255, 255, 0.14);
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            font-size: 0.92rem;
+            font-weight: 600;
+            backdrop-filter: blur(6px);
             transition: background 0.15s ease;
         }
-        .cc-nav-cta:hover { background: var(--cc-orange-hover); }
-        .cc-nav-cta:active { background: var(--cc-orange-active); }
-        .cc-shop-banner {
-            background: var(--cc-bg);
-            border-bottom: 1px solid var(--cc-border);
-            padding: 14px 16px;
+        .cc-btn-ghost:hover { background: rgba(255, 255, 255, 0.24); }
+
+        .cc-hero {
+            position: relative;
+            background: #121216 url('/sklep/assets/sklep-hero-1400x400.jpg') center right / cover no-repeat;
+            color: #FFFFFF;
+            border-bottom: 1px solid #26262C;
         }
-        .cc-shop-banner-inner {
-            max-width: 1320px;
+        .cc-hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(95deg, rgba(12, 12, 16, 0.92) 0%, rgba(12, 12, 16, 0.78) 46%, rgba(12, 12, 16, 0.25) 100%);
+        }
+        .cc-hero-inner {
+            position: relative;
+            z-index: 1;
+            max-width: 1340px;
             margin: 0 auto;
+            padding: 36px 20px;
             display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 12px;
-            flex-wrap: wrap;
-            font-size: 0.92rem;
-            color: var(--cc-muted);
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 14px;
         }
-        .cc-shop-banner strong { color: var(--cc-ink); }
+        .cc-hero-logo {
+            height: 48px;
+            width: auto;
+            display: block;
+            object-fit: contain;
+        }
+        .cc-hero h1 {
+            margin: 0;
+            font-size: clamp(1.55rem, 3vw, 2.35rem);
+            line-height: 1.18;
+            font-weight: 800;
+            max-width: 620px;
+        }
+        .cc-hero p {
+            margin: 0;
+            font-size: 1rem;
+            line-height: 1.55;
+            color: rgba(255, 255, 255, 0.88);
+            max-width: 560px;
+        }
+        .cc-hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 4px;
+        }
+
         .cc-shop-main {
             max-width: 1380px;
             margin: 0 auto;
-            padding: 12px 12px 40px;
-            min-height: 75vh;
+            padding: 16px 12px 24px;
+            min-height: 65vh;
         }
         #myShop {
-            min-height: 70vh;
+            min-height: 60vh;
         }
         .cc-shop-fallback {
             max-width: 560px;
-            margin: 48px auto;
+            margin: 36px auto;
             text-align: center;
             padding: 28px 20px;
             border: 1px solid var(--cc-border);
@@ -167,10 +218,137 @@
             color: var(--cc-muted);
             line-height: 1.5;
         }
+
+        .cc-digital-section {
+            background: var(--cc-bg);
+            border-top: 1px solid var(--cc-border);
+            border-bottom: 1px solid var(--cc-border);
+            padding: 40px 16px;
+        }
+        .cc-digital-inner {
+            max-width: 1340px;
+            margin: 0 auto;
+        }
+        .cc-section-head {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-bottom: 24px;
+        }
+        .cc-section-kicker {
+            display: inline-block;
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--cc-gold-dark);
+            margin-bottom: 6px;
+        }
+        .cc-section-head h2 {
+            margin: 0;
+            font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+            line-height: 1.2;
+        }
+        .cc-section-head p {
+            margin: 6px 0 0;
+            color: var(--cc-muted);
+            max-width: 640px;
+            line-height: 1.5;
+        }
+        .cc-digital-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 16px;
+        }
+        .cc-digital-card {
+            background: #FFFFFF;
+            border: 1px solid var(--cc-border);
+            border-radius: 16px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            transition: border-color 0.15s ease, box-shadow 0.15s ease;
+        }
+        .cc-digital-card:hover {
+            border-color: var(--cc-gold);
+            box-shadow: 0 8px 24px rgba(23, 23, 23, 0.06);
+        }
+        .cc-digital-badge {
+            align-self: flex-start;
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: #166534;
+            background: #DCFCE7;
+            padding: 3px 10px;
+            border-radius: 999px;
+        }
+        .cc-digital-card h3 {
+            margin: 0;
+            font-size: 1.05rem;
+            line-height: 1.3;
+        }
+        .cc-digital-card p {
+            margin: 0;
+            font-size: 0.9rem;
+            line-height: 1.5;
+            color: var(--cc-muted);
+            flex: 1;
+        }
+        .cc-digital-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+            padding: 0 14px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.9rem;
+            color: var(--cc-ink);
+            background: var(--cc-bg);
+            border: 1px solid var(--cc-border);
+            transition: background 0.15s ease, border-color 0.15s ease;
+        }
+        .cc-digital-link:hover {
+            border-color: var(--cc-gold);
+            background: #F4EFE4;
+        }
+
+        .cc-support-strip {
+            max-width: 1340px;
+            margin: 32px auto;
+            padding: 0 16px;
+        }
+        .cc-support-box {
+            background: linear-gradient(135deg, #1A1A20 0%, #2A2318 100%);
+            color: #FFFFFF;
+            border-radius: 20px;
+            padding: 28px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+            border: 1px solid rgba(196, 163, 90, 0.35);
+        }
+        .cc-support-box h2 {
+            margin: 0 0 6px;
+            font-size: clamp(1.25rem, 2.2vw, 1.6rem);
+        }
+        .cc-support-box p {
+            margin: 0;
+            color: rgba(255, 255, 255, 0.84);
+            max-width: 640px;
+            line-height: 1.5;
+        }
+
         .cc-shop-footer {
             border-top: 1px solid var(--cc-border);
             background: var(--cc-bg);
-            padding: 20px 16px;
+            padding: 22px 16px;
             text-align: center;
             font-size: 0.85rem;
             color: var(--cc-muted);
@@ -181,45 +359,116 @@
             text-decoration: none;
         }
         .cc-shop-footer a:hover { color: var(--cc-gold-dark); }
+
+        @media (max-width: 640px) {
+            .cc-hero { background-position: 78% center; }
+            .cc-hero::before {
+                background: linear-gradient(180deg, rgba(12, 12, 16, 0.82) 0%, rgba(12, 12, 16, 0.9) 100%);
+            }
+            .cc-hero-inner { padding: 26px 16px; }
+        }
     </style>
 </head>
 <body>
     <header class="cc-shop-header">
         <div class="cc-shop-header-inner">
-            <a class="cc-brand" href="/">
-                <span class="cc-brand-badge" aria-hidden="true">CC</span>
-                <span>
-                    Sklep Christian Culture
-                    <span class="cc-brand-sub">polskieradio.cc/sklep</span>
-                </span>
+            <a class="cc-brand" href="/" aria-label="Strona główna polskieradio.cc">
+                <img src="/images/brand/polskieradio-cc-logo-black.png" alt="polskieradio.cc — Christian Culture" width="120" height="44">
+                <span class="cc-brand-pill">Sklep</span>
             </a>
             <nav class="cc-nav" aria-label="Nawigacja główna">
-                <a class="cc-nav-link" href="/">Radio &amp; Start</a>
+                <a class="cc-nav-link" href="#produkty-cyfrowe">Za darmo (0 zł)</a>
                 <a class="cc-nav-link" href="/akademia">Akademia</a>
                 <a class="cc-nav-link" href="/lumina">LUMINA</a>
-                <a class="cc-nav-cta" href="/player">▶ Słuchaj radia</a>
+                <a class="cc-btn-orange" href="/wspieraj">♥ Wesprzyj misję</a>
             </nav>
         </div>
     </header>
 
-    <section class="cc-shop-banner" aria-label="Informacja o sklepie">
-        <div class="cc-shop-banner-inner">
-            <span><strong>Oficjalna odzież i akcesoria misyjne Christian Culture.</strong> Każdy zakup wspiera darmowe serwisy, radio 24/7 i projekty biblijne.</span>
-            <span>Bezpieczna realizacja i wysyłka: Spreadshirt</span>
+    <section class="cc-hero" aria-label="Sklep Christian Culture">
+        <div class="cc-hero-inner">
+            <img class="cc-hero-logo" src="/images/brand/polskieradio-cc-logo-white.png" alt="polskieradio.cc — Christian Culture" width="130" height="48">
+            <h1>Oficjalny Sklep Christian Culture</h1>
+            <p>Odzież, kubki i akcesoria z przesłaniem Słowa Bożego oraz bezpłatne produkty cyfrowe misji. Każdy zakup realnie wspiera darmowe radio 24/7, Biblię Audio i Akademię.</p>
+            <div class="cc-hero-actions">
+                <a class="cc-btn-orange" href="#katalog-sklepu">Zobacz produkty ↓</a>
+                <a class="cc-btn-ghost" href="#produkty-cyfrowe">Darmowe zasoby cyfrowe (0 zł)</a>
+                <a class="cc-btn-ghost" href="/wspieraj">♥ Wesprzyj misję</a>
+            </div>
         </div>
     </section>
 
-    <main class="cc-shop-main">
+    <main id="katalog-sklepu" class="cc-shop-main">
         <div id="myShop">
             <div class="cc-shop-fallback">
                 <p>Ładowanie katalogu produktów Sklepu Christian Culture…</p>
-                <a class="cc-nav-cta" href="https://christian-culture.myspreadshop.pl" rel="noopener">Otwórz sklep bezpośrednio</a>
+                <a class="cc-btn-orange" href="https://christian-culture.myspreadshop.pl" rel="noopener">Otwórz sklep bezpośrednio</a>
             </div>
         </div>
     </main>
 
+    <section id="produkty-cyfrowe" class="cc-digital-section" aria-labelledby="digital-heading">
+        <div class="cc-digital-inner">
+            <div class="cc-section-head">
+                <div>
+                    <span class="cc-section-kicker">Produkty cyfrowe Christian Culture</span>
+                    <h2 id="digital-heading">Bezpłatne zasoby do pobrania i korzystania (0 zł)</h2>
+                    <p>Wszystkie nasze narzędzia biblijne, aplikacje i materiały formacyjne udostępniamy całkowicie za darmo dla każdego.</p>
+                </div>
+                <a class="cc-btn-orange" href="/wspieraj">♥ Wesprzyj darmową misję</a>
+            </div>
+
+            <div class="cc-digital-grid">
+                <article class="cc-digital-card">
+                    <span class="cc-digital-badge">Za darmo • 0 zł</span>
+                    <h3>Biblijny Organizer „Bliżej Boga 2027”</h3>
+                    <p>Cyfrowy planer duchowy na cały rok 2027: codzienny rytm z Biblią, cele, wdzięczność i notatki modlitewne.</p>
+                    <a class="cc-digital-link" href="/organizer">Otwórz Organizer 2027 →</a>
+                </article>
+
+                <article class="cc-digital-card">
+                    <span class="cc-digital-badge">Za darmo • PDF</span>
+                    <h3>Biblia Warszawska (PDF do pobrania)</h3>
+                    <p>Kompletny przekład Starego i Nowego Testamentu w jednym pliku PDF — do czytania offline na telefonie, tablecie i do druku.</p>
+                    <a class="cc-digital-link" href="/Biblia_Warszawska_PL.pdf">Pobierz Biblię PDF →</a>
+                </article>
+
+                <article class="cc-digital-card">
+                    <span class="cc-digital-badge">Za darmo • Audio</span>
+                    <h3>Biblia Audio PL &amp; EN</h3>
+                    <p>Profesjonalne słuchowiska Pisma Świętego do słuchania w domu, w drodze i w samochodzie — bez reklam i bez opłat.</p>
+                    <a class="cc-digital-link" href="/biblia-audio">Słuchaj Biblii Audio →</a>
+                </article>
+
+                <article class="cc-digital-card">
+                    <span class="cc-digital-badge">Za darmo • Kurs</span>
+                    <h3>Akademia &amp; Kurs Codzienny</h3>
+                    <p>Codzienna lekcja „Z Biblią za Pan Brat” z wersetem, komentarzem i zadaniem na dziś — dostępna każdego ranka.</p>
+                    <a class="cc-digital-link" href="/akademia">Wejdź do Akademii →</a>
+                </article>
+
+                <article class="cc-digital-card">
+                    <span class="cc-digital-badge">Za darmo • Aplikacje</span>
+                    <h3>Aplikacja „Dobrze, że jesteś” &amp; cclite.pl</h3>
+                    <p>Codzienne rozważania, radio 24/7, społeczność LUMINA i tryb samochodowy — zawsze pod ręką w telefonie.</p>
+                    <a class="cc-digital-link" href="/aplikacje">Pobierz aplikacje →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="cc-support-strip" aria-label="Wsparcie misji Christian Culture">
+        <div class="cc-support-box">
+            <div>
+                <h2>Chcesz wesprzeć misję Christian Culture?</h2>
+                <p>Nasze radio 24/7, Biblia Audio, Akademia i aplikacje pozostają całkowicie darmowe dzięki dobrowolnemu wsparciu darczyńców i zakupom w sklepie.</p>
+            </div>
+            <a class="cc-btn-orange" href="/wspieraj">♥ Przejdź do wsparcia (/wspieraj)</a>
+        </div>
+    </section>
+
     <footer class="cc-shop-footer">
-        <p>Christian Culture © 2026 • <a href="/">polskieradio.cc</a> • <a href="https://christian-culture.myspreadshop.pl" rel="noopener">Wersja bezpośrednia Spreadshop</a></p>
+        <p>Christian Culture © 2026 • <a href="/">polskieradio.cc</a> • <a href="/wspieraj">Wspieram misję</a> • <a href="https://christian-culture.myspreadshop.pl" rel="noopener">Wersja bezpośrednia Spreadshop</a></p>
     </footer>
 
     <script>
