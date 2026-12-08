@@ -154,4 +154,12 @@ test('Sklep SEO, AI Bots (AEO/GEO), Global /sklep/en, GA4 & @w Search Optimizati
   assert.ok(catalogRaw.includes('https://polskieradio.cc/sklep/en'));
   assert.ok(catalogRaw.includes('https://polskieradio.cc/sklep#produkty-cyfrowe'));
   assert.ok(catalogRaw.includes('https://polskieradio.cc/sklep#akcja-grudzien'));
+
+  // _worker.js direct 200 routing & global 301 aliases
+  execFileSync(process.execPath, ['--check', path.join(ROOT, '_worker.js')], { stdio: 'pipe' });
+  const worker = read('_worker.js');
+  assert.ok(worker.includes('SKLEP_EN_ALIASES'), '_worker.js missing SKLEP_EN_ALIASES');
+  assert.ok(worker.includes("'/sklep/index.html'"), '_worker.js missing /sklep/index.html handler');
+  assert.ok(worker.includes("'/sklep/en/index.html'"), '_worker.js missing /sklep/en/index.html handler');
+  assert.ok(worker.includes('<https://polskieradio.cc/sklep/llms.txt>; rel="alternate"'), '_worker.js missing Link discovery header');
 });

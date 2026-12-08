@@ -2112,6 +2112,42 @@ export default {
         }
       });
     }
+    const SKLEP_PL_ALIASES = new Set(['/sklep-cc', '/sklepcc']);
+    const SKLEP_EN_ALIASES = new Set(['/shop', '/store', '/merch']);
+    if (SKLEP_PL_ALIASES.has(orgPathLower) || (orgPathLower === '/sklep' && orgTrimmed !== '/sklep')) {
+      const targetUrl = new URL(request.url);
+      targetUrl.pathname = '/sklep';
+      return Response.redirect(targetUrl.toString(), 301);
+    }
+    if (SKLEP_EN_ALIASES.has(orgPathLower) || (orgPathLower === '/sklep/en' && orgTrimmed !== '/sklep/en')) {
+      const targetUrl = new URL(request.url);
+      targetUrl.pathname = '/sklep/en';
+      return Response.redirect(targetUrl.toString(), 301);
+    }
+    if (orgPathLower === '/sklep' || orgPathLower === '/sklep/index.html' || orgPathLower === '/sklep/en' || orgPathLower === '/sklep/en/index.html') {
+      if (!['GET', 'HEAD'].includes(request.method)) {
+        return new Response('Method Not Allowed', { status: 405, headers: { Allow: 'GET, HEAD' } });
+      }
+      const isEnShop = orgPathLower.startsWith('/sklep/en');
+      const assetUrl = new URL(request.url);
+      assetUrl.pathname = isEnShop ? '/sklep/en/index.html' : '/sklep/index.html';
+      assetUrl.search = '';
+      const assetResp = await env.ASSETS.fetch(new Request(assetUrl.toString(), { method: request.method, headers: { Accept: 'text/html' } }));
+      if (!assetResp || assetResp.status === 404) {
+        return new Response('Not Found', { status: 404, headers: { 'Cache-Control': 'no-store' } });
+      }
+      return new Response(request.method === 'HEAD' ? null : assetResp.body, {
+        status: 200,
+        headers: {
+          'Content-Type': 'text/html; charset=utf-8',
+          'Cache-Control': 'public, max-age=0, must-revalidate',
+          'X-Content-Type-Options': 'nosniff',
+          'X-Frame-Options': 'SAMEORIGIN',
+          'Referrer-Policy': 'strict-origin-when-cross-origin',
+          'Link': '<https://polskieradio.cc/sklep/llms.txt>; rel="alternate"; type="text/plain", <https://polskieradio.cc/sklep/catalog.json>; rel="alternate"; type="application/json"'
+        }
+      });
+    }
     if (url.pathname === '/api/lumina/feed') {
       return handleLuminaFeedApi(request, env, ctx, { verifyToken: (tok) => verifyFirebaseIdToken(tok) });
     }
