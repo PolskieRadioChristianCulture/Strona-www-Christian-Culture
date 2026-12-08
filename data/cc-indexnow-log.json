@@ -1,6 +1,64 @@
 {
   "entries": [
     {
+      "timestamp": "2026-12-08T05:02:48.076Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "Bing Direct",
+      "httpStatus": 200,
+      "urlCount": 533
+    },
+    {
+      "timestamp": "2026-12-08T05:02:47.680Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "IndexNow Global",
+      "httpStatus": 200,
+      "urlCount": 533
+    },
+    {
+      "timestamp": "2026-12-08T05:02:46.633Z",
+      "level": "INFO",
+      "event": "INDEXNOW_ENQUEUED",
+      "count": 25,
+      "sampleUrls": [
+        "https://polskieradio.cc/finanse/cbdc-prawo-niedzielne-apokalipsa-13",
+        "https://polskieradio.cc/finanse",
+        "https://polskieradio.cc/news/dlaczego-zal-i-wdziecznosc-moga-wspolistniec-przy-swiatecznym-stole",
+        "https://polskieradio.cc/news/grudniowy-rachunek-sumienia-komu-jestem-winien-przeprosiny",
+        "https://polskieradio.cc/news/sprawozdanie-misyjne-listopad-2026"
+      ]
+    },
+    {
+      "timestamp": "2026-12-08T05:01:17.341Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "Bing Direct",
+      "httpStatus": 200,
+      "urlCount": 533
+    },
+    {
+      "timestamp": "2026-12-08T05:01:16.550Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "IndexNow Global",
+      "httpStatus": 200,
+      "urlCount": 533
+    },
+    {
+      "timestamp": "2026-12-08T05:01:13.796Z",
+      "level": "INFO",
+      "event": "INDEXNOW_ENQUEUED",
+      "count": 25,
+      "sampleUrls": [
+        "https://polskieradio.cc/finanse/cbdc-prawo-niedzielne-apokalipsa-13",
+        "https://polskieradio.cc/finanse",
+        "https://polskieradio.cc/news/dlaczego-zal-i-wdziecznosc-moga-wspolistniec-przy-swiatecznym-stole",
+        "https://polskieradio.cc/news/grudniowy-rachunek-sumienia-komu-jestem-winien-przeprosiny",
+        "https://polskieradio.cc/news/sprawozdanie-misyjne-listopad-2026"
+      ]
+    },
+    {
       "timestamp": "2026-12-07T23:07:56.554Z",
       "level": "INFO",
       "event": "INDEXNOW_SUBMIT_SUCCESS",
