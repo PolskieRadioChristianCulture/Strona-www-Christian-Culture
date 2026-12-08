@@ -520,3 +520,14 @@
 /organizer/private-assets/*
   Cache-Control: no-store
   X-Robots-Tag: noindex, nofollow, noarchive
+
+# Oficjalny Sklep Christian Culture (/sklep)
+/sklep
+  Cache-Control: public, max-age=0, must-revalidate
+
+/sklep/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/sklep/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
