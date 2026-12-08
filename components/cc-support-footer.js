@@ -23,6 +23,28 @@
     document.head.appendChild(s);
   }
 
+  // 1b. Konfiguracja promocji Sklepu CC (baner grudniowy -> evergreen od 1.01.2027)
+  const CC_DEC_CAMPAIGN_END_MS = Date.parse('2026-12-31T23:59:59+01:00');
+  const isDecPromoActive = () => Date.now() <= CC_DEC_CAMPAIGN_END_MS;
+  const isOnShopPage = () => /^\/sklep(\/|$)/.test((window.location.pathname || '').toLowerCase());
+  const SHOP_BANNER_IMG = isDecPromoActive()
+    ? '/sklep/assets/sklep-promo-grudzien-2026.jpg'
+    : '/sklep/assets/sklep-promo-banner-2026.jpg';
+  const SHOP_BANNER_ALT = isDecPromoActive()
+    ? 'Sklep polskieradio.cc — Prezenty z misją do końca grudnia: dla wszystkich nowych klientów niespodzianka, prezent gratis'
+    : 'Sklep polskieradio.cc — Zakupy z misją: koszulki, kubki, bluzy, torby i naklejki';
+  const SHOP_BANNER_EYEBROW = isDecPromoActive()
+    ? 'PREZENTY Z MISJĄ • DO KOŃCA GRUDNIA'
+    : 'OFICJALNY SKLEP CHRISTIAN CULTURE';
+  const SHOP_BANNER_TITLE = isDecPromoActive()
+    ? 'Prezent gratis dla nowych klientów + zakupy z misją'
+    : 'Koszulki, bluzy, kubki, torby i darmowe zasoby (0 zł)';
+  const SHOP_BANNER_SUB = isDecPromoActive()
+    ? 'Do końca grudnia niespodzianka dla nowych klientów. Każde zamówienie wspiera darmowe radio 24/7, Biblię Audio i Akademię.'
+    : 'Noś przesłanie nadziei na co dzień lub odbierz bezpłatne książki i planery w Strefie 0 zł.';
+  const SHOP_FOOTER_HREF = '/sklep?utm_source=cc_ecosystem&utm_medium=footer_banner&utm_campaign=sklep_grudzien_2026';
+  const SHOP_STICKER_HREF = '/sklep?utm_source=cc_ecosystem&utm_medium=gift_sticker&utm_campaign=sklep_prezent_misja';
+
   // 2. Szablon HTML modułu wsparcia
   const FOOTER_HTML = `
 <section class="cc-support-footer" aria-labelledby="cc-support-title">
@@ -108,6 +130,25 @@
         WspieramTO &bull; ${(['en','de','es','fr'].includes((document.documentElement.lang||'').slice(0,2).toLowerCase()) ? 'Support the Mission' : 'Pomogę, bo mogę')}
       </a>
     </div>
+
+    ${!isOnShopPage() ? `
+    <div class="cc-support-shop-card" data-cc-shop-promo="footer">
+      <a href="${SHOP_FOOTER_HREF}" class="cc-support-shop-card__media" aria-label="${SHOP_BANNER_ALT}" onclick="try{window.ccTrack&&window.ccTrack('shop_footer_banner_click',{campaign:'sklep_grudzien_2026'});}catch(e){}">
+        <img src="${SHOP_BANNER_IMG}" alt="${SHOP_BANNER_ALT}" width="1024" height="576" loading="lazy" decoding="async">
+      </a>
+      <div class="cc-support-shop-card__body">
+        <div class="cc-support-shop-card__top">
+          <img src="/sklep/assets/naklejka-prezent-misja.png" alt="Odbierz prezent – wspieraj Misję" width="44" height="44" loading="lazy" decoding="async">
+          <span class="cc-support-shop-card__eyebrow">${SHOP_BANNER_EYEBROW}</span>
+        </div>
+        <h4>${SHOP_BANNER_TITLE}</h4>
+        <p>${SHOP_BANNER_SUB}</p>
+        <a href="${SHOP_FOOTER_HREF}" class="cc-support-shop-card__cta" onclick="try{window.ccTrack&&window.ccTrack('shop_footer_banner_click',{campaign:'sklep_grudzien_2026'});}catch(e){}">
+          Zobacz Sklep i odbierz prezent →
+        </a>
+      </div>
+    </div>
+    ` : ''}
 
     <p class="cc-support-footer__note">
       Twoje wsparcie pomaga rozwijać studio, radio, telewizję,
@@ -420,6 +461,173 @@
     gap: 4px;
   }
 }
+
+.cc-support-shop-card {
+  margin: 18px 0 6px;
+  padding: 14px;
+  border-radius: 16px;
+  border: 1px solid rgba(196, 163, 90, 0.34);
+  background: rgba(255, 255, 255, 0.04);
+  display: grid;
+  grid-template-columns: minmax(200px, 280px) minmax(0, 1fr);
+  gap: 16px;
+  align-items: center;
+}
+.cc-support-shop-card__media {
+  display: block;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(196, 163, 90, 0.28);
+}
+.cc-support-shop-card__media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+.cc-support-shop-card__top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+.cc-support-shop-card__top img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+.cc-support-shop-card__eyebrow {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #E2CC9A;
+}
+.cc-support-shop-card h4 {
+  margin: 0 0 6px;
+  font-size: 17px;
+  line-height: 1.3;
+  color: #FFFFFF;
+}
+.cc-support-shop-card p {
+  margin: 0 0 12px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.78);
+}
+.cc-support-shop-card__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 999px;
+  background: #FF7A00;
+  color: #FFFFFF;
+  font-size: 13.5px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: background 0.15s ease;
+}
+.cc-support-shop-card__cta:hover { background: #FF8C33; }
+.cc-support-shop-card__cta:active { background: #E66A00; }
+@media (max-width: 640px) {
+  .cc-support-shop-card {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+@keyframes ccShopStickerPulse {
+  0%, 100% {
+    transform: scale(1);
+    filter: drop-shadow(0 6px 14px rgba(196, 163, 90, 0.38));
+  }
+  50% {
+    transform: scale(1.06);
+    filter: drop-shadow(0 10px 22px rgba(255, 122, 0, 0.55));
+  }
+}
+#ccShopGiftSticker {
+  position: fixed;
+  left: 18px;
+  bottom: 22px;
+  width: 112px;
+  z-index: 9990;
+  pointer-events: auto;
+  user-select: none;
+}
+#ccShopGiftSticker a {
+  display: block;
+  width: 100%;
+  text-decoration: none;
+  animation: ccShopStickerPulse 2.8s ease-in-out infinite;
+  transform-origin: center center;
+}
+#ccShopGiftSticker a img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+#ccShopGiftStickerClose {
+  position: absolute;
+  top: -12px;
+  right: -12px;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+#ccShopGiftStickerClose span {
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  color: #FFFFFF;
+  font-size: 14px;
+  line-height: 22px;
+  text-align: center;
+  font-weight: 700;
+}
+#ccShopGiftSticker a:focus-visible,
+#ccShopGiftStickerClose:focus-visible {
+  outline: 3px solid #FF7A00;
+  outline-offset: 2px;
+  border-radius: 12px;
+}
+@media (max-width: 768px) {
+  #ccShopGiftSticker {
+    left: 10px;
+    bottom: calc(env(safe-area-inset-bottom, 0px) + 86px);
+    width: 76px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #ccShopGiftSticker a {
+    animation: none !important;
+    transform: none !important;
+  }
+}
+html.reduce-motion #ccShopGiftSticker a {
+  animation: none !important;
+  transform: none !important;
+}
+@media print {
+  #ccShopGiftSticker {
+    display: none !important;
+  }
+}
   `.trim();
 
   // 4. Funkcja kopiowania numeru rachunku do schowka
@@ -655,11 +863,73 @@
     document.head.appendChild(script);
   }
 
+  // 8b. Pulsująca klikalna naklejka Sklepu CC („Odbierz prezent – wspieraj Misję”)
+  function autoMountShopSticker() {
+    const p = (window.location.pathname || '').toLowerCase();
+    const s = (window.location.search || '').toLowerCase();
+    if (
+      /^\/sklep(\/|$)/.test(p) ||
+      /^\/mess(\/|$)/.test(p) ||
+      /lumina-login/.test(p) ||
+      /(live|stream|scene|obs|cctv|ccmc|-tv|vertical|embed|player-embed|pilot|smart-tv|skin|vibe|radiostyle|mojeradio)/.test(p) ||
+      /[?&](obs|embed|kiosk)=/.test(s)
+    ) {
+      return;
+    }
+    try {
+      const hideUntil = Number(localStorage.getItem('cc_shop_gift_sticker_hide_until') || '0');
+      if (hideUntil && Date.now() < hideUntil) return;
+    } catch (e) {}
+    if (document.getElementById('ccShopGiftSticker') || !document.body) return;
+
+    injectStyles();
+    const wrap = document.createElement('div');
+    wrap.id = 'ccShopGiftSticker';
+    wrap.setAttribute('data-cc-shop-sticker', '1');
+    wrap.setAttribute('role', 'region');
+    wrap.setAttribute('aria-label', 'Prezent w Sklepie Christian Culture');
+    wrap.innerHTML = `
+      <button type="button" id="ccShopGiftStickerClose" aria-label="Schowaj naklejkę prezentu na 24 godziny" title="Schowaj na 24h">
+        <span aria-hidden="true">&times;</span>
+      </button>
+      <a href="${SHOP_STICKER_HREF}" id="ccShopGiftStickerLink" aria-label="Odbierz prezent – wspieraj Misję: przejdź do Sklepu polskieradio.cc/sklep">
+        <img src="/sklep/assets/naklejka-prezent-misja.png" alt="Odbierz prezent – wspieraj Misję — Sklep polskieradio.cc/sklep" width="112" height="112" loading="lazy" decoding="async">
+      </a>
+    `;
+    document.body.appendChild(wrap);
+
+    const linkEl = wrap.querySelector('#ccShopGiftStickerLink');
+    const closeBtn = wrap.querySelector('#ccShopGiftStickerClose');
+    if (linkEl) {
+      linkEl.addEventListener('click', function () {
+        try {
+          if (typeof window.ccTrack === 'function') {
+            window.ccTrack('shop_sticker_click', { campaign: 'sklep_prezent_misja' });
+          }
+        } catch (e) {}
+      });
+    }
+    if (closeBtn) {
+      closeBtn.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        try {
+          localStorage.setItem('cc_shop_gift_sticker_hide_until', String(Date.now() + 86400000));
+        } catch (err) {}
+        wrap.remove();
+      });
+    }
+  }
+
   // 11. Uruchomienie po załadowaniu drzewa DOM
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', autoMountSupportFooter);
-  } else {
+  function bootSupportFooterAndShopPromo() {
     autoMountSupportFooter();
+    autoMountShopSticker();
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', bootSupportFooterAndShopPromo);
+  } else {
+    bootSupportFooterAndShopPromo();
   }
 
 })();

@@ -350,9 +350,9 @@ const menuItems = [
   {
     title: "Oficjalny Sklep Christian Culture — Odzież, Koszulki, Bluzy i Akcesoria Misyjne",
     category: "Narzędzia i misja",
-    url: "https://my-store-1009741.creator-spring.com",
-    description: "Oficjalny chrześcijański sklep z odzieżą i gadżetami misyjnymi: koszulki z wersetami, ciepłe bluzy z kapturem, kubki, torby i akcesoria ewangelizacyjne. Cały dochód wspiera darmowe serwisy misji.",
-    tags: ["sklep cc", "sklep", "odzież chrześcijańska", "koszulki z wersetami", "bluzy", "gadżety", "kubki", "creator-spring", "merch cc", "zakupy"],
+    url: "https://polskieradio.cc/sklep",
+    description: "Oficjalny chrześcijański sklep z odzieżą i gadżetami misyjnymi: koszulki z wersetami, ciepłe bluzy z kapturem, kubki, torby, naklejki i strefa za darmo 0 zł. Cały dochód wspiera darmowe serwisy misji.",
+    tags: ["sklep cc", "sklep", "odzież chrześcijańska", "koszulki z wersetami", "bluzy", "gadżety", "kubki", "torby", "naklejki", "spreadshop", "prezenty z misją", "merch cc", "zakupy"],
     featured: true
   },
   {

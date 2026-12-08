@@ -1666,14 +1666,14 @@
         <div class="cc-nav-modal" id="modalCcStore" onclick="if(event.target===this) this.classList.remove('open')">
             <div style="background:#0b1838; border:1.5px solid rgba(56,189,248,0.4); border-radius:24px; padding:24px 20px; max-width:480px; width:94%; max-height:85vh; overflow-y:auto; box-shadow:0 24px 60px rgba(0,0,0,0.85); color:#fff; position:relative; text-align:center;">
                 <button type="button" onclick="document.getElementById('modalCcStore').classList.remove('open')" style="position:absolute; top:16px; right:16px; background:rgba(255,255,255,0.08); border:none; color:#cbd5e1; width:32px; height:32px; border-radius:50%; cursor:pointer; font-size:1.1rem; display:flex; align-items:center; justify-content:center;">&times;</button>
-                <div style="width:54px; height:54px; border-radius:50%; background:linear-gradient(135deg, rgba(56,189,248,0.2), rgba(168,85,247,0.2)); border:2px solid #38bdf8; display:flex; align-items:center; justify-content:center; margin:0 auto 12px; font-size:1.6rem; color:#38bdf8; box-shadow:0 0 20px rgba(56,189,248,0.35);">
-                    <i class="fa-solid fa-bag-shopping"></i>
+                <div style="width:72px; height:72px; display:flex; align-items:center; justify-content:center; margin:0 auto 10px;">
+                    <img src="/sklep/assets/naklejka-prezent-misja.png" alt="Odbierz prezent – wspieraj Misję" width="72" height="72" style="width:72px; height:72px; object-fit:contain;" loading="lazy" decoding="async">
                 </div>
                 <h3 style="font-family:'Outfit',sans-serif; font-size:1.35rem; font-weight:800; color:#fff; margin-bottom:6px;">Sklep Christian Culture</h3>
-                <p style="font-size:0.85rem; color:#cbd5e1; margin-bottom:18px; line-height:1.5;">Kupując publikacje, muzykę i odzież z symbolami wiary, wspierasz rozwój ewangelizacji i darmowych mediów CC.</p>
+                <p style="font-size:0.85rem; color:#cbd5e1; margin-bottom:18px; line-height:1.5;">Koszulki, bluzy, kubki, torby i darmowe zasoby (0 zł). Do końca grudnia prezent gratis dla nowych klientów — każdy zakup wspiera misję CC!</p>
                 
-                <a href="https://my-store-1009741.creator-spring.com/" target="_blank" rel="noopener noreferrer" style="display:block; width:100%; padding:12px 18px; border-radius:14px; background:linear-gradient(135deg, #38bdf8, #2563eb); color:#fff; text-decoration:none; font-weight:800; font-size:0.92rem; box-shadow:0 6px 20px rgba(56,189,248,0.35);">
-                    Otwórz Sklep Creator Spring (Market CC) ➔
+                <a href="https://polskieradio.cc/sklep?utm_source=lumina&utm_medium=nav&utm_campaign=sklep_cc" style="display:flex; align-items:center; justify-content:center; width:100%; min-height:44px; padding:12px 18px; border-radius:14px; background:linear-gradient(135deg, #FF7A00, #E66A00); color:#fff; text-decoration:none; font-weight:800; font-size:0.92rem; box-shadow:0 6px 20px rgba(255,122,0,0.35);">
+                    Otwórz Sklep polskieradio.cc/sklep ➔
                 </a>
             </div>
         </div>

@@ -278,29 +278,29 @@ export function getHeuristicLinkMetadata(url) {
             };
         }
 
-        // 1. Oficjalny Sklep Christian Culture (Creator Spring / Teespring)
-        if (host.includes('creator-spring.com') || host.includes('teespring.com') || pathname.includes('/listing/')) {
-            let itemName = 'Kolekcja Christian Culture';
+        // 1. Oficjalny Sklep Christian Culture (polskieradio.cc/sklep, Spreadshop lub dawny Creator Spring)
+        if ((host.includes('polskieradio.cc') && pathname.startsWith('/sklep')) || host.includes('myspreadshop.pl') || host.includes('creator-spring.com') || host.includes('teespring.com') || pathname.includes('/listing/')) {
+            let itemName = 'Zakupy z Misją';
             const listingMatch = pathname.match(/\/listing\/([^/?#]+)/i);
             if (listingMatch && listingMatch[1]) {
                 const rawName = decodeURIComponent(listingMatch[1]).replace(/[-_]+/g, ' ').trim();
                 itemName = rawName.split(' ').map(w => w.charAt(0).toUpperCase() + w.slice(1).toLowerCase()).join(' ');
             }
 
-            // High-quality mockup / product image for Christian Culture store
-            let img = 'https://mockup-api.teespring.com/v3/image/iZ-CubEFlReC1xHtnlIhCrSODTk/500/500.jpg';
-            let desc = 'Oficjalne artykuły, kubki ceramiczne, odzież i akcesoria Christian Culture. Kupując, wspierasz rozwój dzieła ewangelizacji i mediów chrześcijańskich.';
+            let img = 'https://polskieradio.cc/sklep/assets/sklep-promo-grudzien-2026.jpg';
+            let desc = 'Oficjalny Sklep Christian Culture (polskieradio.cc/sklep): koszulki, bluzy, kubki, torby, naklejki i darmowa strefa 0 zł. Do końca grudnia prezent gratis dla nowych klientów!';
+            let resolvedUrl = (host.includes('creator-spring.com') || host.includes('teespring.com')) ? 'https://polskieradio.cc/sklep' : url;
 
             return {
-                url: url,
+                url: resolvedUrl,
                 host: 'Oficjalny Sklep Christian Culture',
-                domain: host,
+                domain: 'polskieradio.cc',
                 isStore: true,
-                title: `Sklep Christian Culture • ${itemName}`,
+                title: `Sklep polskieradio.cc • ${itemName}`,
                 description: desc,
                 image: img,
                 badge: '🛍️ OFICJALNY SKLEP CHRISTIAN CULTURE',
-                ctaText: 'Kup w Sklepie 🛒',
+                ctaText: 'Otwórz Sklep 🛒',
                 icon: 'fa-solid fa-bag-shopping'
             };
         }

@@ -11,12 +11,39 @@
     <meta property="og:url" content="https://polskieradio.cc/sklep">
     <meta property="og:title" content="Oficjalny Sklep Christian Culture — polskieradio.cc/sklep">
     <meta property="og:description" content="Koszulki, kubki i akcesoria misyjne oraz darmowe produkty cyfrowe Christian Culture (0 zł).">
-    <meta property="og:image" content="https://polskieradio.cc/sklep/assets/sklep-hero-1400x400.jpg">
+    <meta property="og:image" content="https://polskieradio.cc/sklep/assets/sklep-promo-grudzien-2026.jpg">
+    <meta property="og:image:width" content="1024">
+    <meta property="og:image:height" content="576">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Oficjalny Sklep Christian Culture">
     <meta name="twitter:description" content="Odzież i akcesoria misyjne + darmowe produkty cyfrowe — polskieradio.cc/sklep.">
-    <meta name="twitter:image" content="https://polskieradio.cc/sklep/assets/sklep-hero-1400x400.jpg">
+    <meta name="twitter:image" content="https://polskieradio.cc/sklep/assets/sklep-promo-grudzien-2026.jpg">
     <link rel="icon" type="image/png" href="/images/brand/polskieradio-cc-logo-black.png">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Store",
+      "name": "Sklep Christian Culture — polskieradio.cc/sklep",
+      "url": "https://polskieradio.cc/sklep",
+      "image": "https://polskieradio.cc/sklep/assets/sklep-promo-grudzien-2026.jpg",
+      "description": "Oficjalny sklep Christian Culture: koszulki, bluzy, kubki, torby i naklejki z przesłaniem wiary oraz darmowe zasoby cyfrowe (0 zł). Zakupy wspierają darmowe radio 24/7, Biblię Audio i Akademię.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Christian Culture"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Produkty misyjne i zasoby 0 zł",
+        "itemListElement": [
+          { "@type": "OfferCatalog", "name": "Koszulki z przesłaniem" },
+          { "@type": "OfferCatalog", "name": "Bluzy Christian Culture" },
+          { "@type": "OfferCatalog", "name": "Kubki misyjne" },
+          { "@type": "OfferCatalog", "name": "Torby i naklejki" },
+          { "@type": "OfferCatalog", "name": "Strefa Za Darmo (0 zł) — Książki PDF, Planery, Muzyka i Aplikacje" }
+        ]
+      }
+    }
+    </script>
     <style>
         :root {
             --cc-gold: #C4A35A;
@@ -408,6 +435,74 @@
             margin: 32px auto;
             padding: 0 16px;
         }
+        .cc-share-strip {
+            max-width: 1340px;
+            margin: 32px auto 0;
+            padding: 0 16px;
+        }
+        .cc-share-box {
+            background: #FFFFFF;
+            border: 1px solid var(--cc-border);
+            border-radius: 20px;
+            padding: 22px;
+            display: grid;
+            grid-template-columns: minmax(260px, 380px) 1fr;
+            gap: 22px;
+            align-items: center;
+            box-shadow: 0 8px 28px rgba(23, 23, 23, 0.05);
+        }
+        .cc-share-media img {
+            width: 100%;
+            height: auto;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+            border-radius: 14px;
+            border: 1px solid var(--cc-border);
+            display: block;
+        }
+        .cc-share-body h2 {
+            margin: 4px 0 8px;
+            font-size: clamp(1.2rem, 2.2vw, 1.55rem);
+            line-height: 1.25;
+        }
+        .cc-share-body p {
+            margin: 0 0 16px;
+            color: var(--cc-muted);
+            line-height: 1.55;
+            font-size: 0.95rem;
+        }
+        .cc-share-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .cc-share-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            min-height: 44px;
+            padding: 0 16px;
+            border-radius: 999px;
+            border: 1px solid var(--cc-border);
+            background: var(--cc-bg);
+            color: var(--cc-ink);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.15s ease, border-color 0.15s ease;
+        }
+        .cc-share-btn:hover {
+            background: #F4EFE4;
+            border-color: var(--cc-gold);
+        }
+        @media (max-width: 780px) {
+            .cc-share-box {
+                grid-template-columns: 1fr;
+                padding: 18px;
+            }
+        }
         .cc-support-box {
             background: linear-gradient(135deg, #1A1A20 0%, #2A2318 100%);
             color: #FFFFFF;
@@ -481,6 +576,19 @@
                 <a class="cc-btn-ghost" href="#produkty-cyfrowe">Darmowe zasoby cyfrowe (0 zł)</a>
                 <a class="cc-btn-ghost" href="/wspieraj">♥ Wesprzyj misję</a>
             </div>
+        </div>
+    </section>
+
+    <section id="akcja-grudzien" aria-label="Prezenty z misją do końca grudnia" style="background:linear-gradient(90deg,#7F1D1D 0%,#B91C1C 52%,#7F1D1D 100%);color:#FFFFFF;border-bottom:1px solid rgba(196,163,90,0.45);padding:12px 16px;">
+        <div style="max-width:1340px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;">
+            <div style="display:flex;align-items:center;gap:12px;min-width:0;">
+                <img src="/sklep/assets/naklejka-prezent-misja.png" alt="Odbierz prezent – wspieraj Misję" width="48" height="48" style="width:48px;height:48px;object-fit:contain;flex-shrink:0;" loading="eager" decoding="async">
+                <div style="font-size:0.95rem;line-height:1.4;">
+                    <strong style="color:#FDE68A;letter-spacing:0.03em;">PREZENTY Z MISJĄ (do końca grudnia):</strong>
+                    Dla wszystkich nowych klientów sklepu — niespodzianka, prezent gratis!
+                </div>
+            </div>
+            <a class="cc-btn-orange" href="#katalog-sklepu">Odbierz w sklepie ↓</a>
         </div>
     </section>
 
@@ -742,6 +850,57 @@
                     });
                 });
             });
+        })();
+    </script>
+
+    <section id="podziel-sie-sklepem" class="cc-share-strip" aria-labelledby="share-shop-heading">
+        <div class="cc-share-box">
+            <div class="cc-share-media">
+                <img id="ccShopShareBannerImg" src="/sklep/assets/sklep-promo-grudzien-2026.jpg" alt="Sklep polskieradio.cc — Prezenty z misją do końca grudnia: koszulki, kubki, bluzy, torby i naklejki Christian Culture" width="1024" height="576" loading="lazy" decoding="async">
+            </div>
+            <div class="cc-share-body">
+                <span class="cc-section-kicker">Poleć bliskim i wspólnocie</span>
+                <h2 id="share-shop-heading">Podziel się Sklepem z misją</h2>
+                <p>Noś przesłanie nadziei na co dzień lub pokaż znajomym naszą strefę darmowych książek, planerów i muzyki (0 zł). Każde udostępnienie pomaga dotrzeć z Dobrą Nowiną dalej.</p>
+                <div class="cc-share-actions">
+                    <a class="cc-btn-orange" href="https://wa.me/?text=Zobacz%20Sklep%20Christian%20Culture%20(koszulki%2C%20bluzy%2C%20kubki%20i%20darmowe%20ksi%C4%85%C5%BCki%200%20z%C5%82)%3A%20https%3A%2F%2Fpolskieradio.cc%2Fsklep%3Futm_source%3Dshare%26utm_medium%3Dwhatsapp%26utm_campaign%3Dsklep_cc" target="_blank" rel="noopener noreferrer" data-shop-share="whatsapp">Udostępnij na WhatsApp</a>
+                    <a class="cc-share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpolskieradio.cc%2Fsklep%3Futm_source%3Dshare%26utm_medium%3Dfacebook%26utm_campaign%3Dsklep_cc" target="_blank" rel="noopener noreferrer" data-shop-share="facebook">Facebook</a>
+                    <a class="cc-share-btn" href="https://twitter.com/intent/tweet?text=Sklep%20polskieradio.cc%20%E2%80%94%20Zakupy%20z%20misj%C4%85%20%2B%20darmowe%20zasoby%20biblijne%20(0%20z%C5%82)&amp;url=https%3A%2F%2Fpolskieradio.cc%2Fsklep%3Futm_source%3Dshare%26utm_medium%3Dx%26utm_campaign%3Dsklep_cc" target="_blank" rel="noopener noreferrer" data-shop-share="x">X (Twitter)</a>
+                    <button type="button" class="cc-share-btn" id="ccCopyShopLinkBtn" data-shop-share="copy">Kopiuj link sklepu</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        (function () {
+            var decEnd = Date.parse('2026-12-31T23:59:59+01:00');
+            if (Date.now() > decEnd) {
+                var promoBanner = document.getElementById('akcja-grudzien');
+                if (promoBanner) promoBanner.hidden = true;
+                var shareImg = document.getElementById('ccShopShareBannerImg');
+                if (shareImg) shareImg.src = '/sklep/assets/sklep-promo-banner-2026.jpg';
+            }
+            var copyBtn = document.getElementById('ccCopyShopLinkBtn');
+            var shareUrl = 'https://polskieradio.cc/sklep?utm_source=share&utm_medium=user&utm_campaign=sklep_cc';
+            function trackShop(name, ch) {
+                try { if (typeof window.ccTrack === 'function') window.ccTrack(name, { channel: ch, campaign: 'sklep_cc' }); } catch (e) {}
+            }
+            document.querySelectorAll('[data-shop-share]').forEach(function (el) {
+                el.addEventListener('click', function () {
+                    trackShop('shop_share_click', el.getAttribute('data-shop-share'));
+                });
+            });
+            if (copyBtn) {
+                copyBtn.addEventListener('click', function () {
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(shareUrl).then(function () {
+                            copyBtn.textContent = 'Skopiowano link ✓';
+                            setTimeout(function () { copyBtn.textContent = 'Kopiuj link sklepu'; }, 2400);
+                        }).catch(function () {});
+                    }
+                });
+            }
         })();
     </script>
 
