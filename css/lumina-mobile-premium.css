@@ -516,13 +516,13 @@
     }
 
     .post-action-btn {
-        height: 38px !important;
-        min-height: 38px !important;
-        max-height: 38px !important;
-        min-width: 38px !important;
+        height: var(--lumina-mobile-target) !important;
+        min-height: var(--lumina-mobile-target) !important;
+        max-height: var(--lumina-mobile-target) !important;
+        min-width: var(--lumina-mobile-target) !important;
         width: auto !important;
         max-width: none !important;
-        border-radius: 20px !important;
+        border-radius: 22px !important;
         display: inline-flex !important;
         align-items: center !important;
         justify-content: center !important;
@@ -541,18 +541,18 @@
         touch-action: manipulation !important;
     }
 
-    /* Icon-only action buttons: perfect 38x38 circle */
+    /* Icon-only action buttons: perfect 44x44 circle (WCAG 2.2 AA / SMCC) */
     .post-action-btn.action-icon-only {
-        width: 38px !important;
-        min-width: 38px !important;
-        max-width: 38px !important;
-        height: 38px !important;
-        min-height: 38px !important;
-        max-height: 38px !important;
+        width: var(--lumina-mobile-target) !important;
+        min-width: var(--lumina-mobile-target) !important;
+        max-width: var(--lumina-mobile-target) !important;
+        height: var(--lumina-mobile-target) !important;
+        min-height: var(--lumina-mobile-target) !important;
+        max-height: var(--lumina-mobile-target) !important;
         padding: 0 !important;
         margin: 0 !important;
         border-radius: 50% !important;
-        flex: 0 0 38px !important;
+        flex: 0 0 var(--lumina-mobile-target) !important;
     }
 
     /* Icon centering and normalization */

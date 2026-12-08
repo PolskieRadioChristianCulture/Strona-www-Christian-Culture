@@ -928,7 +928,8 @@ html[data-lumina-theme="light"] body.lumina-profile-standard .hero-cc-badge { co
 html[data-lumina-theme="light"] body.lumina-profile-standard .mini-radio-title { color: #765414 !important; }
 html[data-lumina-theme="light"] body.lumina-profile-standard .mini-radio-sub { color: #57534e !important; }
 
-body.lumina-profile-standard :is(button, a.btn, a[role="button"]) {
+body.lumina-profile-standard :is(button, a.btn, a[role="button"], a.btn-clean, a.post-action-btn) {
     min-height: 44px !important;
     min-width: 44px !important;
+    touch-action: manipulation;
 }

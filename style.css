@@ -4523,7 +4523,9 @@ html {
         display: none; /* Hide Ctrl+K on touch devices */
     }
     .menu-cc-close-btn {
-        padding: 8px 14px !important;
+        min-height: 44px !important;
+        min-width: 44px !important;
+        padding: 10px 14px !important;
         font-size: 0.8rem !important;
     }
 

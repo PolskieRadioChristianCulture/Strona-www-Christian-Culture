@@ -763,10 +763,17 @@ html.lumi-mess-page body #lumiMoreRooms#lumiMoreRooms .lumi-more-items>button:no
 #messengerPrivateView .chat-header-bar .lumi-room-action-btn,
 #messengerPrivateView .chat-header-bar .chat-settings-btn,
 #messengerPrivateView .chat-header-bar .chat-close-btn {
+  position: relative !important;
   width: 36px !important;
   height: 36px !important;
   min-width: 36px !important;
   min-height: 36px !important;
+  touch-action: manipulation !important;
+}
+#messengerPrivateView .chat-header-bar .lumi-room-action-btn::after {
+  content: '' !important;
+  position: absolute !important;
+  inset: -4px !important;
 }
 
 .lumi-public-top-hub {
@@ -864,7 +871,7 @@ html[data-lumina-theme="light"] .lumi-hub-note-editor {
 .lumi-hub-note-editor input {
   flex: 1;
   min-width: 0;
-  min-height: 36px;
+  min-height: 44px;
   border: 0;
   outline: none;
   background: transparent;
@@ -872,24 +879,29 @@ html[data-lumina-theme="light"] .lumi-hub-note-editor {
   font: 500 0.82rem/1.2 inherit;
 }
 .lumi-hub-note-save {
-  min-height: 36px;
-  padding: 0 12px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 14px;
   border-radius: 999px;
   border: 0;
   background: #FF7A00;
   color: #ffffff;
   font-weight: 700;
-  font-size: 0.76rem;
+  font-size: 0.78rem;
+  touch-action: manipulation;
   cursor: pointer;
 }
+.lumi-hub-note-save:hover { background: #FF8C33; }
+.lumi-hub-note-save:active { background: #E66A00; }
 .lumi-hub-note-cancel {
-  min-width: 36px;
-  min-height: 36px;
+  min-width: 44px;
+  min-height: 44px;
   border-radius: 50%;
   border: 0;
   background: transparent;
   color: #94a3b8;
-  font-size: 1.1rem;
+  font-size: 1.15rem;
+  touch-action: manipulation;
   cursor: pointer;
 }
 

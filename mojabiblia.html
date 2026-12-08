@@ -1313,10 +1313,10 @@
       gap: 8px;
     }
     .mb-tts-btn {
-      width: 36px;
-      height: 36px;
-      min-width: 36px;
-      min-height: 36px;
+      width: 44px;
+      height: 44px;
+      min-width: 44px;
+      min-height: 44px;
       border-radius: 50%;
       border: 1px solid rgba(255, 255, 255, 0.15);
       background: rgba(255, 255, 255, 0.08);
@@ -1324,7 +1324,8 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-size: 0.86rem;
+      font-size: 0.9rem;
+      touch-action: manipulation;
       cursor: pointer;
       transition: all 0.2s ease;
     }
@@ -1335,19 +1336,24 @@
       transform: scale(1.08);
     }
     .mb-tts-btn.mb-tts-btn-play {
-      width: 42px;
-      height: 42px;
-      min-width: 42px;
-      min-height: 42px;
-      background: var(--gold-primary, #D4A94A);
-      color: #121212;
+      width: 44px;
+      height: 44px;
+      min-width: 44px;
+      min-height: 44px;
+      background: #FF7A00;
+      color: #FFFFFF;
       font-size: 1rem;
       border: none;
-      box-shadow: 0 0 16px rgba(212, 169, 74, 0.4);
+      box-shadow: 0 0 16px rgba(255, 122, 0, 0.45);
     }
     .mb-tts-btn.mb-tts-btn-play:hover {
-      background: var(--gold-bright, #facc15);
-      transform: scale(1.1);
+      background: #FF8C33;
+      color: #FFFFFF;
+      transform: scale(1.08);
+    }
+    .mb-tts-btn.mb-tts-btn-play:active {
+      background: #E66A00;
+      color: #FFFFFF;
     }
     .mb-tts-rate-wrap {
       display: flex;
@@ -1355,13 +1361,16 @@
       gap: 6px;
     }
     .mb-tts-rate-btn {
-      padding: 4px 8px;
-      border-radius: 6px;
+      min-width: 44px;
+      min-height: 44px;
+      padding: 6px 12px;
+      border-radius: 8px;
       border: 1px solid rgba(255, 255, 255, 0.2);
       background: rgba(255, 255, 255, 0.06);
       color: var(--gold-bright, #facc15);
-      font-size: 0.75rem;
+      font-size: 0.78rem;
       font-weight: 700;
+      touch-action: manipulation;
       cursor: pointer;
       transition: all 0.2s ease;
     }
@@ -1370,13 +1379,19 @@
       background: rgba(250, 204, 21, 0.15);
     }
     .mb-tts-close-btn {
-      width: 30px;
-      height: 30px;
+      width: 44px;
+      height: 44px;
+      min-width: 44px;
+      min-height: 44px;
       border-radius: 50%;
       border: none;
       background: transparent;
-      color: rgba(255, 255, 255, 0.6);
-      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 1rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      touch-action: manipulation;
       cursor: pointer;
       transition: all 0.2s ease;
     }
