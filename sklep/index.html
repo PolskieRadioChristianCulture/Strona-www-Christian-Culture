@@ -900,6 +900,164 @@
             line-height: 1.5;
             color: #A1A1AA;
         }
+        .cc-books-carousel-wrap {
+            max-width: 1340px;
+            margin: 18px auto 12px;
+            padding: 0 20px;
+        }
+        .cc-books-carousel-box {
+            background: #0D0D10;
+            color: #FFFFFF;
+            border: 1px solid rgba(196, 163, 90, 0.36);
+            border-radius: 22px;
+            padding: 22px 24px 20px;
+        }
+        .cc-books-carousel-head {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 14px;
+            flex-wrap: wrap;
+            margin-bottom: 16px;
+        }
+        .cc-books-carousel-head .cc-section-kicker {
+            display: block;
+            color: #E2CC9A;
+            margin-bottom: 4px;
+        }
+        .cc-books-carousel-head h2 {
+            margin: 0;
+            font-size: clamp(1.2rem, 2.2vw, 1.6rem);
+            line-height: 1.25;
+            color: #FFFFFF;
+        }
+        .cc-books-carousel-controls {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .cc-carousel-btn {
+            min-width: 44px;
+            min-height: 44px;
+            border-radius: 999px;
+            border: 1px solid rgba(196, 163, 90, 0.55);
+            background: #18181E;
+            color: #FFFFFF;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.18s ease, border-color 0.18s ease;
+        }
+        .cc-carousel-btn:hover,
+        .cc-carousel-btn:focus-visible {
+            background: #FF7A00;
+            border-color: #FF7A00;
+            color: #FFFFFF;
+        }
+        .cc-books-track {
+            display: flex;
+            gap: 16px;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            scroll-behavior: smooth;
+            padding: 4px 2px 10px;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-color: rgba(196, 163, 90, 0.55) #141418;
+            scrollbar-width: thin;
+        }
+        .cc-books-track::-webkit-scrollbar {
+            height: 7px;
+        }
+        .cc-books-track::-webkit-scrollbar-track {
+            background: #141418;
+            border-radius: 999px;
+        }
+        .cc-books-track::-webkit-scrollbar-thumb {
+            background: rgba(196, 163, 90, 0.55);
+            border-radius: 999px;
+        }
+        .cc-book-slide {
+            flex: 0 0 264px;
+            scroll-snap-align: start;
+            background: #141418;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 16px;
+            padding: 14px;
+            text-decoration: none;
+            color: #FFFFFF;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            transition: transform 0.18s ease, border-color 0.18s ease;
+        }
+        .cc-book-slide:hover,
+        .cc-book-slide:focus-visible {
+            border-color: #C4A35A;
+            transform: translateY(-2px);
+        }
+        .cc-book-slide img {
+            width: 100%;
+            height: auto;
+            aspect-ratio: 2 / 3;
+            object-fit: cover;
+            border-radius: 10px;
+            background: #000000;
+            display: block;
+        }
+        .cc-book-pill-ready,
+        .cc-book-pill-adult,
+        .cc-book-pill-soon {
+            display: inline-flex;
+            align-items: center;
+            align-self: flex-start;
+            padding: 4px 10px;
+            border-radius: 999px;
+            font-size: 0.7rem;
+            font-weight: 800;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: #FFFFFF;
+        }
+        .cc-book-pill-ready {
+            background: #16A34A;
+        }
+        .cc-book-pill-adult {
+            background: #B91C1C;
+        }
+        .cc-book-pill-soon {
+            background: #C4A35A;
+            color: #111111;
+        }
+        .cc-book-slide strong {
+            font-size: 1rem;
+            line-height: 1.3;
+            color: #FFFFFF;
+        }
+        .cc-book-slide span.cc-book-desc {
+            font-size: 0.82rem;
+            line-height: 1.45;
+            color: #D4D4D8;
+            flex: 1;
+        }
+        .cc-book-slide span.cc-book-cta {
+            font-size: 0.84rem;
+            font-weight: 700;
+            color: #FF8C33;
+            margin-top: 2px;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .cc-books-track {
+                scroll-behavior: auto;
+            }
+            .cc-book-slide:hover,
+            .cc-book-slide:focus-visible {
+                transform: none;
+            }
+        }
         @media (max-width: 900px) {
             .cc-book-donation-card {
                 grid-template-columns: 1fr;
@@ -915,6 +1073,8 @@
             }
         }
         @media (max-width: 640px) {
+            .cc-books-carousel-box { padding: 18px 14px 16px; }
+            .cc-book-slide { flex: 0 0 218px; }
             .cc-hero { background-position: 78% center; }
             .cc-hero::before {
                 background: linear-gradient(180deg, rgba(12, 12, 16, 0.82) 0%, rgba(12, 12, 16, 0.9) 100%);
@@ -1003,6 +1163,74 @@
                     <a class="cc-book-ghost-btn" href="/ksiazki-autora">Półka książek autora →</a>
                 </div>
                 <p class="cc-book-legal-note">Książka jest obecnie w przygotowaniu do publikacji (status: NOWOŚĆ • DOSTĘPNA WKRÓTCE). Dobrowolna darowizna wspiera cele misyjne Christian Culture i nie stanowi ceny sprzedaży ani umowy wzajemnej.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="karuzela-ksiazek-autora" class="cc-books-carousel-wrap" aria-labelledby="books-carousel-heading">
+        <div class="cc-books-carousel-box">
+            <div class="cc-books-carousel-head">
+                <div>
+                    <span class="cc-section-kicker">Biblioteka Autorska • Cezary &amp; Wioletta Rogowscy</span>
+                    <h2 id="books-carousel-heading">Książki Cezarego i Wioletty Rogowskich</h2>
+                </div>
+                <div class="cc-books-carousel-controls">
+                    <button type="button" id="ccBooksPrev" class="cc-carousel-btn" aria-label="Poprzednia książka">←</button>
+                    <button type="button" id="ccBooksNext" class="cc-carousel-btn" aria-label="Następna książka">→</button>
+                    <a class="cc-book-ghost-btn" href="/ksiazki-autora">Książki Cezarego →</a>
+                    <a class="cc-book-ghost-btn" href="/Wioletta">Książki Wioletty →</a>
+                </div>
+            </div>
+            <div id="ccBooksTrack" class="cc-books-track" role="list" tabindex="0" aria-label="Karuzela książek Cezarego i Wioletty Rogowskich">
+                <a class="cc-book-slide" role="listitem" href="/pokonac-goliata">
+                    <img src="/assets/pokonac-goliata-cover-flat.webp" alt="Okładka książki „Pokonać Goliata”" width="440" height="660" loading="lazy" decoding="async">
+                    <span class="cc-book-pill-ready">Cezary Rogowski • 0 zł</span>
+                    <strong>Pokonać Goliata</strong>
+                    <span class="cc-book-desc">Jak zwyciężać własne słabości • Nowe wydanie 2026 • czytaj, słuchaj, pobierz</span>
+                    <span class="cc-book-cta">Czytaj, słuchaj, pobierz →</span>
+                </a>
+                <a class="cc-book-slide" role="listitem" href="/kod">
+                    <img src="/assets/kod-zrodlowy-okladka-440.webp" alt="Okładka książki „Kod Źródłowy”" width="440" height="660" loading="lazy" decoding="async">
+                    <span class="cc-book-pill-ready">Cezary Rogowski • 0 zł</span>
+                    <strong>Kod Źródłowy</strong>
+                    <span class="cc-book-desc">Odkryj siłę wolności. Prawdziwa historia Mai. • Pierwsze wydanie 2026 • 28 rozdziałów</span>
+                    <span class="cc-book-cta">Czytaj, słuchaj, pobierz →</span>
+                </a>
+                <a class="cc-book-slide" role="listitem" href="/u-boku-diabla">
+                    <img src="/assets/u-boku-diabla-okladka-440.webp" alt="Okładka książki „U boku Diabła”" width="440" height="660" loading="lazy" decoding="async">
+                    <span class="cc-book-pill-ready">Cezary Rogowski • 0 zł</span>
+                    <strong>U boku Diabła</strong>
+                    <span class="cc-book-desc">Powieść • Wydanie internetowe 2026 • 40 rozdziałów</span>
+                    <span class="cc-book-cta">Czytaj i pobierz →</span>
+                </a>
+                <a class="cc-book-slide" role="listitem" href="/prawda-bez-filtra">
+                    <img src="/assets/prawda-bez-filtra-okladka-440.webp" alt="Okładka książki „Prawda Bez Filtra”" width="440" height="660" loading="lazy" decoding="async">
+                    <span class="cc-book-pill-adult">Cezary Rogowski • 18+</span>
+                    <strong>Prawda Bez Filtra</strong>
+                    <span class="cc-book-desc">Powieść dla dorosłych • 18+ • czytaj po zalogowaniu</span>
+                    <span class="cc-book-cta">Otwórz (18+) →</span>
+                </a>
+                <a class="cc-book-slide" role="listitem" href="/bog-jest-miloscia">
+                    <img src="/assets/bog-jest-miloscia-okladka-440.webp" alt="Okładka książki „Bóg jest MIŁOŚCIĄ?”" width="440" height="660" loading="lazy" decoding="async">
+                    <span class="cc-book-pill-ready">Cezary Rogowski • 0 zł</span>
+                    <strong>Bóg jest MIŁOŚCIĄ?</strong>
+                    <span class="cc-book-desc">Powieść dialogowa • Wydanie autorskie 2026 • 38 rozdziałów</span>
+                    <span class="cc-book-cta">Czytaj i pobierz →</span>
+                </a>
+                <a class="cc-book-slide" role="listitem" href="/Wioletta/pardon-czy-to-milosc/">
+                    <img src="/images/wioletta/pardon-czy-to-milosc-3d.webp" alt="Okładka książki „Pardon, Czy To Miłość? — Tom I” Wioletty Rogowskiej" width="1024" height="1024" loading="lazy" decoding="async" style="object-fit:contain;background:#000000;">
+                    <span class="cc-book-pill-ready">Wioletta Rogowska • 0 zł</span>
+                    <strong>Pardon, Czy To Miłość? — Tom I</strong>
+                    <span class="cc-book-desc">Cykl 7 powieści romantyczno-obyczajowych • 25 rozdziałów online z lektorem TTS</span>
+                    <span class="cc-book-cta">Czytaj powieść online →</span>
+                </a>
+                <a class="cc-book-slide" role="listitem" href="/Wioletta">
+                    <img src="/images/wioletta/wioletta-hero-mobile.webp" alt="Wioletta Rogowska — Cykl powieści „Pardon, Czy To Miłość?” (Tomy II–VII)" width="800" height="650" loading="lazy" decoding="async" style="object-fit:contain;background:#05070a;">
+                    <span class="cc-book-pill-soon">Wioletta Rogowska • Wkrótce</span>
+                    <strong>Pardon, Czy To Miłość? — Tomy II–VII</strong>
+                    <span class="cc-book-desc">Kolejne tomy siedmiotomowego cyklu w przygotowaniu • Warszawa, Kraków, Paryż</span>
+                    <span class="cc-book-cta">Strona autorki &amp; zapowiedzi →</span>
+                </a>
             </div>
         </div>
     </section>
@@ -1438,6 +1666,52 @@
                 }
             });
         });
+    </script>
+    <script>
+        (function () {
+            var track = document.getElementById('ccBooksTrack');
+            var prevBtn = document.getElementById('ccBooksPrev');
+            var nextBtn = document.getElementById('ccBooksNext');
+            if (!track || !prevBtn || !nextBtn) return;
+
+            var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            var scrollBehavior = reducedMotion ? 'auto' : 'smooth';
+
+            function getStep() {
+                var card = track.querySelector('.cc-book-slide');
+                return card ? (card.offsetWidth + 16) : 280;
+            }
+
+            function moveTrack(direction) {
+                var step = getStep();
+                var maxScroll = Math.max(0, track.scrollWidth - track.clientWidth);
+                if (direction < 0) {
+                    if (track.scrollLeft <= 8) {
+                        track.scrollTo({ left: maxScroll, behavior: scrollBehavior });
+                    } else {
+                        track.scrollBy({ left: -step, behavior: scrollBehavior });
+                    }
+                } else {
+                    if (track.scrollLeft >= maxScroll - 8) {
+                        track.scrollTo({ left: 0, behavior: scrollBehavior });
+                    } else {
+                        track.scrollBy({ left: step, behavior: scrollBehavior });
+                    }
+                }
+            }
+
+            prevBtn.addEventListener('click', function () { moveTrack(-1); });
+            nextBtn.addEventListener('click', function () { moveTrack(1); });
+            track.addEventListener('keydown', function (e) {
+                if (e.key === 'ArrowLeft') {
+                    e.preventDefault();
+                    moveTrack(-1);
+                } else if (e.key === 'ArrowRight') {
+                    e.preventDefault();
+                    moveTrack(1);
+                }
+            });
+        })();
     </script>
 
     <section class="cc-support-strip" aria-label="Wsparcie misji Christian Culture">
