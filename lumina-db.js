@@ -7746,50 +7746,39 @@ export function isLuminaCarouselMember(p) {
 }
 export function getCommunityCarouselProfiles(max = 60) {
     if (_carouselProfilesCache) return Promise.resolve(_carouselProfilesCache.slice(0, max));
-    if (_carouselProfilesPromise) return _carouselProfilesPromise.then(list => list.slice(0, max));
+    if (_carouselProfilesPromise) return _carouselProfilesPromise.then(l => l.slice(0, max));
     _carouselProfilesPromise = (async () => {
-        if (!db) { try { await ensureDbReady(); } catch(e) {} }
-        if (!db) return [];
-        const seen = new Set();
-        const out = [];
-        const take = (snap) => {
-            snap.forEach(d => {
-                const p = { id: d.id, ...d.data() };
-                const slug = String(p.slug || d.id || '').toLowerCase();
-                const uidKey = 'uid:' + String(p.uid || '');
-                if (!slug || seen.has(slug) || (p.uid && seen.has(uidKey))) return;
-                if (!isLuminaCarouselMember(p)) return;
-                seen.add(slug);
-                if (p.uid) seen.add(uidKey);
-                const hasPhoto = isLuminaRealPersonPhoto(p.avatar, slug);
-                out.push({
-                    slug,
-                    uid: p.uid || d.id,
-                    name: String(p.name || '').trim(),
-                    city: String(p.city || '').split(',')[0].trim(),
-                    avatar: hasPhoto ? String(p.avatar).trim() : LUMINA_CAROUSEL_FALLBACK_AVATAR,
-                    hasPhoto,
-                    verified: LUMINA_RESERVED_PROFILE_SLUGS.includes(slug)
-                });
-            });
+        const CK = 'lumina_carousel_profiles_cache_v1';
+        const order = (arr) => {
+            let s = 0;
+            try { s = Number(sessionStorage.getItem('lumina_carousel_seed')) || Math.floor(Math.random() * 1e9); sessionStorage.setItem('lumina_carousel_seed', String(s)); } catch { s = 12345; }
+            const sh = (a) => { const c = a.slice(); for (let i = c.length - 1; i > 0; i--) { s = (s * 1664525 + 1013904223) % 4294967296; const k = Math.floor((s / 4294967296) * (i + 1)); [c[i], c[k]] = [c[k], c[i]]; } return c; };
+            return sh(arr.filter(p => p.hasPhoto)).concat(sh(arr.filter(p => !p.hasPhoto)));
         };
-        try {
-            take(await getDocs(query(collection(db, 'lumina_profiles'), limit(300))));
-        } catch(e) {
-            console.warn('[LUMINA] Karuzela społeczności — odczyt nieudany:', e && e.message);
+        try { const c = JSON.parse(localStorage.getItem(CK) || 'null'); if (c?.items?.length && Date.now() - Number(c.ts || 0) < 9e5) return (_carouselProfilesCache = order(c.items)); } catch {}
+        const seen = new Set(), out = [];
+        const add = (p, id) => {
+            const slug = String(p.slug || id || '').toLowerCase(), uk = 'uid:' + String(p.uid || '');
+            if (!slug || seen.has(slug) || (p.uid && seen.has(uk)) || !isLuminaCarouselMember(p)) return;
+            seen.add(slug); if (p.uid) seen.add(uk);
+            const hasPhoto = isLuminaRealPersonPhoto(p.avatar, slug);
+            out.push({ slug, uid: p.uid || id, name: String(p.name || '').trim(), city: String(p.city || '').split(',')[0].trim(), avatar: hasPhoto ? String(p.avatar).trim() : LUMINA_CAROUSEL_FALLBACK_AVATAR, hasPhoto, verified: LUMINA_RESERVED_PROFILE_SLUGS.includes(slug) });
+        };
+        if (typeof fetch === 'function' && /^https?:/.test(window?.location?.protocol || '')) {
+            try {
+                const r = await fetch('/api/lumina/carousel', { credentials: 'omit' });
+                const j = r.ok ? await r.json() : null;
+                if (j?.ok && Array.isArray(j.profiles)) j.profiles.forEach(p => add(p, p.id || p.slug));
+            } catch {}
         }
-        let seed = 0;
-        try {
-            seed = Number(sessionStorage.getItem('lumina_carousel_seed')) || Math.floor(Math.random() * 1e9);
-            sessionStorage.setItem('lumina_carousel_seed', String(seed));
-        } catch(e) { seed = 12345; }
-        const rnd = () => { seed = (seed * 1664525 + 1013904223) % 4294967296; return seed / 4294967296; };
-        const shuffle = (arr) => { for (let i = arr.length - 1; i > 0; i--) { const k = Math.floor(rnd() * (i + 1)); [arr[i], arr[k]] = [arr[k], arr[i]]; } return arr; };
-        const ordered = shuffle(out.filter(p => p.hasPhoto)).concat(shuffle(out.filter(p => !p.hasPhoto)));
-        _carouselProfilesCache = ordered;
-        return ordered;
+        if (!out.length) {
+            if (!db) { try { await ensureDbReady(); } catch {} }
+            if (db) { try { (await getDocs(query(collection(db, 'lumina_profiles'), limit(150)))).forEach(d => add({ id: d.id, ...d.data() }, d.id)); } catch {} }
+        }
+        if (out.length) { try { localStorage.setItem(CK, JSON.stringify({ ts: Date.now(), items: out })); } catch {} }
+        return (_carouselProfilesCache = order(out));
     })();
-    return _carouselProfilesPromise.then(list => list.slice(0, max));
+    return _carouselProfilesPromise.then(l => l.slice(0, max));
 }
 
 /**

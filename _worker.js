@@ -1874,6 +1874,85 @@ async function handlePodcastsRoute(request, env) {
   return null;
 }
 
+async function handleLuminaCarouselApi(request, env, ctx) {
+  if (request.method !== 'GET' && request.method !== 'HEAD') {
+    return new Response(JSON.stringify({ ok: false, error: 'Method not allowed' }), {
+      status: 405,
+      headers: { 'Content-Type': 'application/json; charset=utf-8' }
+    });
+  }
+  const cache = caches.default;
+  const cacheKey = new Request('https://polskieradio.cc/api/lumina/carousel', { method: 'GET' });
+  const cached = await cache.match(cacheKey);
+  if (cached) {
+    const hitHeaders = new Headers(cached.headers);
+    hitHeaders.set('X-CC-Cache', 'HIT');
+    return new Response(request.method === 'HEAD' ? null : cached.body, {
+      status: cached.status,
+      headers: hitHeaders
+    });
+  }
+  try {
+    const projectId = (env && env.FIREBASE_PROJECT_ID) || 'lumina-cc';
+    const fieldsMask = ['slug', 'uid', 'name', 'city', 'avatar', 'visibility', 'isBlocked', 'isMissionAccount']
+      .map(f => `mask.fieldPaths=${encodeURIComponent(f)}`).join('&');
+    const fsUrl = `https://firestore.googleapis.com/v1/projects/${encodeURIComponent(projectId)}/databases/(default)/documents/lumina_profiles?pageSize=200&${fieldsMask}`;
+    const res = await fetch(fsUrl, {
+      headers: { 'User-Agent': 'ChristianCulture-Worker/1.0' },
+      cf: { cacheTtl: 900 }
+    });
+    if (!res.ok) {
+      return new Response(JSON.stringify({ ok: false, error: 'upstream_' + res.status }), {
+        status: 502,
+        headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' }
+      });
+    }
+    const data = await res.json();
+    const docs = Array.isArray(data.documents) ? data.documents : [];
+    const strVal = (f, k) => (f && f[k] && typeof f[k].stringValue === 'string') ? f[k].stringValue : '';
+    const boolVal = (f, k) => Boolean(f && f[k] && f[k].booleanValue === true);
+    const profiles = docs.map(d => {
+      const id = String(d.name || '').split('/').pop() || '';
+      const f = d.fields || {};
+      return {
+        id,
+        slug: strVal(f, 'slug') || id,
+        uid: strVal(f, 'uid') || id,
+        name: strVal(f, 'name'),
+        city: strVal(f, 'city'),
+        avatar: strVal(f, 'avatar'),
+        visibility: strVal(f, 'visibility'),
+        isBlocked: boolVal(f, 'isBlocked'),
+        isMissionAccount: boolVal(f, 'isMissionAccount')
+      };
+    }).filter(p => !p.isBlocked && !p.isMissionAccount && p.visibility !== 'private' && p.name.trim().length >= 2);
+    const payload = JSON.stringify({
+      ok: true,
+      source: 'cloudflare-edge-cache',
+      cachedAt: new Date().toISOString(),
+      count: profiles.length,
+      profiles
+    });
+    const outResp = new Response(request.method === 'HEAD' ? null : payload, {
+      status: 200,
+      headers: {
+        'Content-Type': 'application/json; charset=utf-8',
+        'Cache-Control': 'public, max-age=300, s-maxage=900, stale-while-revalidate=3600',
+        'X-CC-Cache': 'MISS'
+      }
+    });
+    if (request.method === 'GET' && ctx && typeof ctx.waitUntil === 'function') {
+      ctx.waitUntil(cache.put(cacheKey, outResp.clone()));
+    }
+    return outResp;
+  } catch (err) {
+    return new Response(JSON.stringify({ ok: false, error: 'carousel_fetch_failed' }), {
+      status: 502,
+      headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' }
+    });
+  }
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -2035,6 +2114,9 @@ export default {
     }
     if (url.pathname === '/api/lumina/feed') {
       return handleLuminaFeedApi(request, env, ctx, { verifyToken: (tok) => verifyFirebaseIdToken(tok) });
+    }
+    if (url.pathname === '/api/lumina/carousel') {
+      return handleLuminaCarouselApi(request, env, ctx);
     }
     if (url.pathname === '/test/cc-one' || url.pathname === '/test/cc-one/' || url.pathname === '/test/cc-one/index.html') {
       const targetUrl = new URL(request.url);
