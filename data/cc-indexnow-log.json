@@ -1,6 +1,88 @@
 {
   "entries": [
     {
+      "timestamp": "2026-12-08T23:03:41.211Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "Bing Direct",
+      "httpStatus": 200,
+      "urlCount": 537
+    },
+    {
+      "timestamp": "2026-12-08T23:03:40.779Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "IndexNow Global",
+      "httpStatus": 200,
+      "urlCount": 537
+    },
+    {
+      "timestamp": "2026-12-08T23:03:39.721Z",
+      "level": "INFO",
+      "event": "INDEXNOW_ENQUEUED",
+      "count": 25,
+      "sampleUrls": [
+        "https://polskieradio.cc/finanse/cbdc-prawo-niedzielne-apokalipsa-13",
+        "https://polskieradio.cc/finanse",
+        "https://polskieradio.cc/news/perfekcyjny-dom-wyczerpana-rodzina-kto-zaplaci-za-nasz-idealny-grudzien",
+        "https://polskieradio.cc/news/dlaczego-zal-i-wdziecznosc-moga-wspolistniec-przy-swiatecznym-stole",
+        "https://polskieradio.cc/news/grudniowy-rachunek-sumienia-komu-jestem-winien-przeprosiny"
+      ]
+    },
+    {
+      "timestamp": "2026-12-08T23:03:32.229Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "Bing Direct",
+      "httpStatus": 200,
+      "urlCount": 537
+    },
+    {
+      "timestamp": "2026-12-08T23:03:31.789Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "IndexNow Global",
+      "httpStatus": 200,
+      "urlCount": 537
+    },
+    {
+      "timestamp": "2026-12-08T23:03:30.481Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMITTED",
+      "httpStatus": 200,
+      "urlCount": 1,
+      "maskedKey": "cc77...8e"
+    },
+    {
+      "timestamp": "2026-12-08T23:03:29.940Z",
+      "level": "INFO",
+      "event": "INDEXNOW_ENQUEUED",
+      "count": 25,
+      "sampleUrls": [
+        "https://polskieradio.cc/finanse/cbdc-prawo-niedzielne-apokalipsa-13",
+        "https://polskieradio.cc/finanse",
+        "https://polskieradio.cc/news/perfekcyjny-dom-wyczerpana-rodzina-kto-zaplaci-za-nasz-idealny-grudzien",
+        "https://polskieradio.cc/news/dlaczego-zal-i-wdziecznosc-moga-wspolistniec-przy-swiatecznym-stole",
+        "https://polskieradio.cc/news/grudniowy-rachunek-sumienia-komu-jestem-winien-przeprosiny"
+      ]
+    },
+    {
+      "timestamp": "2026-12-08T06:46:43.282Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "Bing Direct",
+      "httpStatus": 200,
+      "urlCount": 533
+    },
+    {
+      "timestamp": "2026-12-08T06:46:42.738Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "IndexNow Global",
+      "httpStatus": 200,
+      "urlCount": 533
+    },
+    {
       "timestamp": "2026-12-08T05:02:48.076Z",
       "level": "INFO",
       "event": "INDEXNOW_SUBMIT_SUCCESS",

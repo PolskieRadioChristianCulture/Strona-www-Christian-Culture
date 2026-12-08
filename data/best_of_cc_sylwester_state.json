@@ -217,7 +217,7 @@
   "waNazirLastSentAt": "2026-11-24T15:11:04.555Z",
   "lastGift": "organizer",
   "organizerXCount": 1,
-  "organizerVariantIdx": 1,
+  "organizerVariantIdx": 2,
   "organizerTablicaCount": 1,
   "organizerWaSentGroups": {
     "120363217285508754@g.us": {
@@ -229,10 +229,108 @@
       "lastSentIso": "2026-12-07T16:15:02.395Z",
       "waveId": "wave-2-wojownik-tuwim",
       "groupName": "Osobowość+"
+    },
+    "120363238150187442@g.us": {
+      "lastSentIso": "2026-12-08T10:15:42.688Z",
+      "waveId": "wave-3-duch-odwaga",
+      "groupName": "Chrześcijanin w Biznesie"
+    },
+    "120363421947722586@g.us": {
+      "lastSentIso": "2026-12-08T10:15:42.688Z",
+      "waveId": "wave-3-duch-odwaga",
+      "groupName": "Chrześcijanie"
+    },
+    "120363416073268021@g.us": {
+      "lastSentIso": "2026-12-08T16:15:02.571Z",
+      "waveId": "wave-3-duch-odwaga",
+      "groupName": "Cuda Każdego Dnia"
+    },
+    "120363233828426051@g.us": {
+      "lastSentIso": "2026-12-08T16:15:02.571Z",
+      "waveId": "wave-3-duch-odwaga",
+      "groupName": "Pościliście więc... Ezch 8:23"
     }
   },
   "organizerWaNazirLastSentAt": null,
   "history": [
+    {
+      "timestamp": "2026-12-08T16:15:02.571Z",
+      "waveId": "wave-3-duch-odwaga",
+      "ymd": "2026-12-08",
+      "gift": "organizer",
+      "waGift": "organizer",
+      "x": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_48h"
+      },
+      "tablica": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_96h"
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363416073268021@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796746502592_6oim4",
+            "status": "pending"
+          },
+          "name": "Cuda Każdego Dnia"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363233828426051@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796746502814_i7z85",
+            "status": "pending"
+          },
+          "name": "Pościliście więc... Ezch 8:23"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-08T10:15:42.688Z",
+      "waveId": "wave-3-duch-odwaga",
+      "ymd": "2026-12-08",
+      "gift": "album",
+      "waGift": "organizer",
+      "x": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_48h"
+      },
+      "tablica": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_96h"
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363238150187442@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796725569393_unp5h",
+            "status": "pending"
+          },
+          "name": "Chrześcijanin w Biznesie"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363421947722586@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796725570556_0h74t",
+            "status": "pending"
+          },
+          "name": "Chrześcijanie"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-07T16:15:02.395Z",
       "waveId": "wave-2-wojownik-tuwim",

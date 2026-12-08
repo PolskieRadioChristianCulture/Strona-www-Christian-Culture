@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T07:43:09.989Z",
+  "generatedAt": "2026-12-08T08:10:01.658Z",
   "environment": "PRODUCTION",
   "mode": "PRODUCTION_LIVE",
   "autoPublishEnabled": true,
@@ -44,104 +44,6 @@
   "tenDays": [
     {
       "dayIndex": 1,
-      "runDate": "2026-11-28",
-      "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-11-28",
-      "idempotencyKey": "wzn:2026-11-28:day:332",
-      "verse": {
-        "day": 332,
-        "reference": "Księga Przysłów 24:16",
-        "referencePl": "Księga Przysłów 24,16",
-        "text": "Bo sprawiedliwy upada siedem razy, jednak znowu powstaje; a niegodziwi popadną w nieszczęście.",
-        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
-        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
-        "canonicalVerified": true,
-        "sha256": "65862270e734ff1d95f7b6131d8567353852e07e311edf2e72b4931dc7ba5873"
-      },
-      "themeId": "brak_nadziei",
-      "themeLabel": "Brak nadziei — nowy początek",
-      "sections": {
-        "hook": "❤️ Nawet po upadku można podnieść się z nadzieją.",
-        "verseBlock": "📖 „Bo sprawiedliwy upada siedem razy, jednak znowu powstaje; a niegodziwi popadną w nieszczęście.”\nKsięga Przysłów 24,16 — przekład UBG-2025.",
-        "reflection": "Gdy coś nie wyszło raz czy kolejny, najłatwiej uwierzyć, że nic już się nie zmieni. Słowo Boże niesie jednak inną perspektywę: historia człowieka z Bogiem nie kończy się w miejscu upadku ani łez. W Chrystusie zawsze istnieje droga ku odnowie, która zaczyna się od dzisiejszego zaufania.",
-        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Przeczytaj dzisiaj fragment Biblii.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.",
-        "signature": "❤️ Wiadomości z nieba | Christian Culture"
-      },
-      "bodyText": "❤️ Nawet po upadku można podnieść się z nadzieją.\n\n📖 „Bo sprawiedliwy upada siedem razy, jednak znowu powstaje; a niegodziwi popadną w nieszczęście.”\nKsięga Przysłów 24,16 — przekład UBG-2025.\n\nGdy coś nie wyszło raz czy kolejny, najłatwiej uwierzyć, że nic już się nie zmieni. Słowo Boże niesie jednak inną perspektywę: historia człowieka z Bogiem nie kończy się w miejscu upadku ani łez. W Chrystusie zawsze istnieje droga ku odnowie, która zaczyna się od dzisiejszego zaufania.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/werset-dnia/generated/werset-day-332-ksiega-przyslow-24-16.jpg",
-      "actionUrl": "https://polskieradio.cc/werset-dnia",
-      "theology": {
-        "ok": true,
-        "passedCount": 10,
-        "totalCount": 10,
-        "checks": [
-          {
-            "id": "source_verified",
-            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
-            "passed": true,
-            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
-          },
-          {
-            "id": "verbatim_quote_preserved",
-            "label": "Dosłowny cytat biblijny zachowany w 100%",
-            "passed": true,
-            "detail": "Księga Przysłów 24,16"
-          },
-          {
-            "id": "five_elements_present",
-            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
-            "passed": true,
-            "detail": "zdania refleksji: 3, długość: 286 zn."
-          },
-          {
-            "id": "publisher_disclosed",
-            "label": "Jawne oznaczenie wydawcy Christian Culture",
-            "passed": true,
-            "detail": "wydawca: Christian Culture"
-          },
-          {
-            "id": "no_supernatural_impersonation",
-            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_prosperity_or_guilt_manipulation",
-            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_unbiblical_jesus_quotes",
-            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_nonbiblical_traditions",
-            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_internal_jargon",
-            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "link_integrity",
-            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
-            "passed": true,
-            "detail": "https://polskieradio.cc/werset-dnia"
-          }
-        ]
-      }
-    },
-    {
-      "dayIndex": 2,
       "runDate": "2026-11-29",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-11-29",
@@ -239,7 +141,7 @@
       }
     },
     {
-      "dayIndex": 3,
+      "dayIndex": 2,
       "runDate": "2026-11-30",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-11-30",
@@ -337,7 +239,7 @@
       }
     },
     {
-      "dayIndex": 4,
+      "dayIndex": 3,
       "runDate": "2026-12-01",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-01",
@@ -435,7 +337,7 @@
       }
     },
     {
-      "dayIndex": 5,
+      "dayIndex": 4,
       "runDate": "2026-12-02",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-02",
@@ -533,7 +435,7 @@
       }
     },
     {
-      "dayIndex": 6,
+      "dayIndex": 5,
       "runDate": "2026-12-03",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-03",
@@ -631,7 +533,7 @@
       }
     },
     {
-      "dayIndex": 7,
+      "dayIndex": 6,
       "runDate": "2026-12-04",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-04",
@@ -729,7 +631,7 @@
       }
     },
     {
-      "dayIndex": 8,
+      "dayIndex": 7,
       "runDate": "2026-12-05",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-05",
@@ -827,7 +729,7 @@
       }
     },
     {
-      "dayIndex": 9,
+      "dayIndex": 8,
       "runDate": "2026-12-06",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-06",
@@ -925,7 +827,7 @@
       }
     },
     {
-      "dayIndex": 10,
+      "dayIndex": 9,
       "runDate": "2026-12-07",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-07",
@@ -976,6 +878,104 @@
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
             "detail": "zdania refleksji: 3, długość: 281 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 10,
+      "runDate": "2026-12-08",
+      "status": "PUBLISHED_LIVE",
+      "postId": "wzn_post_2026-12-08",
+      "idempotencyKey": "wzn:2026-12-08:day:342",
+      "verse": {
+        "day": 342,
+        "reference": "Księga Izajasza 58:13-14",
+        "referencePl": "Księga Izajasza 58,13-14",
+        "text": "Jeśli powstrzymasz swoją nogę od przekraczania szabatu, aby nie wykonać swojej woli w moim świętym dniu; jeśli nazwiesz szabat rozkoszą, dzień święty PANA – szanownym; jeśli go uczcisz, nie czyniąc swoich spraw ani nie wykonując swojej woli, ani nie mówiąc słowa próżnego; Wtedy będziesz rozkoszował się PANEM, a wprowadzę cię na wysokie miejsca ziemi i nakarmię cię dziedzictwem Jakuba, twego ojca. Tak bowiem powiedziały usta PANA.",
+        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
+        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
+        "canonicalVerified": true,
+        "sha256": "7c8b31f2d19067d54667105420d097f3b6a6b288e2613040d67d12f5e6373950"
+      },
+      "themeId": "trudne_decyzje",
+      "themeLabel": "Trudne decyzje — Boże prowadzenie i mądrość",
+      "sections": {
+        "hook": "🧭 Zanim podejmiesz ważną decyzję, zatrzymaj się na chwilę.",
+        "verseBlock": "📖 „Jeśli powstrzymasz swoją nogę od przekraczania szabatu, aby nie wykonać swojej woli w moim świętym dniu; jeśli nazwiesz szabat rozkoszą, dzień święty PANA – szanownym; jeśli go uczcisz, nie czyniąc swoich spraw ani nie wykonując swojej woli, ani nie mówiąc słowa próżnego; Wtedy będziesz rozkoszował się PANEM, a wprowadzę cię na wysokie miejsca ziemi i nakarmię cię dziedzictwem Jakuba, twego ojca. Tak bowiem powiedziały usta PANA.”\nKsięga Izajasza 58,13-14 — przekład UBG-2025.",
+        "reflection": "Codziennie podejmujemy dziesiątki wyborów — czasem drobnych, a czasem wpływających na całe lata życia. To biblijne przypomnienie zachęca, by nie ufać wyłącznie chwilowym emocjom czy pierwszym wrażeniom, ale pytać o Bożą mądrość. Zanim dziś podejmiesz ostateczną decyzję, zatrzymaj się na chwilę refleksji w świetle Słowa Bożego.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Zatrzymaj się na chwilę modlitwy.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "🧭 Zanim podejmiesz ważną decyzję, zatrzymaj się na chwilę.\n\n📖 „Jeśli powstrzymasz swoją nogę od przekraczania szabatu, aby nie wykonać swojej woli w moim świętym dniu; jeśli nazwiesz szabat rozkoszą, dzień święty PANA – szanownym; jeśli go uczcisz, nie czyniąc swoich spraw ani nie wykonując swojej woli, ani nie mówiąc słowa próżnego; Wtedy będziesz rozkoszował się PANEM, a wprowadzę cię na wysokie miejsca ziemi i nakarmię cię dziedzictwem Jakuba, twego ojca. Tak bowiem powiedziały usta PANA.”\nKsięga Izajasza 58,13-14 — przekład UBG-2025.\n\nCodziennie podejmujemy dziesiątki wyborów — czasem drobnych, a czasem wpływających na całe lata życia. To biblijne przypomnienie zachęca, by nie ufać wyłącznie chwilowym emocjom czy pierwszym wrażeniom, ale pytać o Bożą mądrość. Zanim dziś podejmiesz ostateczną decyzję, zatrzymaj się na chwilę refleksji w świetle Słowa Bożego.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/werset-dnia/generated/werset-day-342-ksiega-izajasza-58-13-14.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "Księga Izajasza 58,13-14"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 328 zn."
           },
           {
             "id": "publisher_disclosed",
