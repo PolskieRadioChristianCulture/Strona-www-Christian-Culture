@@ -521,7 +521,7 @@
   Cache-Control: no-store
   X-Robots-Tag: noindex, nofollow, noarchive
 
-# Oficjalny Sklep Christian Culture (/sklep)
+# Oficjalny Sklep Christian Culture (/sklep & /sklep/en)
 /sklep
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -530,4 +530,21 @@
 
 /sklep/index.html
   Cache-Control: public, max-age=0, must-revalidate
+
+/sklep/en
+  Cache-Control: public, max-age=0, must-revalidate
+
+/sklep/en/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/sklep/en/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/sklep/llms.txt
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: text/plain; charset=utf-8
+
+/sklep/catalog.json
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: application/json; charset=utf-8
 

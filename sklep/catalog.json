@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-12-08",
+  "name": "Sklep Christian Culture — Official Store Catalog & Free Zone Manifest",
+  "publisher": {
+    "name": "Christian Culture",
+    "url": "https://polskieradio.cc",
+    "supportUrlPl": "https://polskieradio.cc/wspieraj",
+    "supportUrlEn": "https://polskieradio.cc/wspieramto?lang=en"
+  },
+  "urls": {
+    "pl": "https://polskieradio.cc/sklep",
+    "en": "https://polskieradio.cc/sklep/en",
+    "aliases": ["/shop", "/store", "/merch", "/sklep-cc"],
+    "spreadshopDirect": "https://christian-culture.myspreadshop.pl",
+    "aiSummary": "https://polskieradio.cc/sklep/llms.txt",
+    "sitemap": "https://polskieradio.cc/sitemaps/sklep.xml"
+  },
+  "languages": ["pl", "en"],
+  "shippingAreas": ["PL", "EU", "UK", "US", "CA", "AU", "Worldwide"],
+  "catalogStats": {
+    "collectionsCount": 4,
+    "productsCount": 86,
+    "fulfillmentModel": "Print-on-Demand (Spreadshop)"
+  },
+  "activeCampaign": {
+    "id": "prezenty-z-misja-grudzien-2026",
+    "titlePl": "Prezenty z misją — prezent gratis dla nowych klientów",
+    "titleEn": "Mission Gifts — surprise free gift for new customers",
+    "validThrough": "2026-12-31T23:59:59+01:00",
+    "bannerImage": "https://polskieradio.cc/sklep/assets/sklep-promo-grudzien-2026.jpg",
+    "evergreenBannerImage": "https://polskieradio.cc/sklep/assets/sklep-promo-banner-2026.jpg",
+    "stickerImage": "https://polskieradio.cc/sklep/assets/naklejka-prezent-misja.png"
+  },
+  "collections": [
+    {
+      "id": "polskieradio-classic",
+      "name": "PolskieRadio.cc & Christian Culture Classic",
+      "categories": ["T-shirts", "Hoodies", "Mugs", "Tote Bags", "Stickers"]
+    },
+    {
+      "id": "your-imagination-studio",
+      "name": "Your Imagination Studio — Złoto-Srebrny Emblemat",
+      "productCount": 23,
+      "categories": ["T-shirts", "Hoodies", "Caps", "Accessories"]
+    },
+    {
+      "id": "seven-7-heven",
+      "name": "SEVEN 7 HEVEN — Skrzydlata Siódemka",
+      "productCount": 23,
+      "categories": ["Streetwear", "T-shirts", "Hoodies", "Accessories"]
+    },
+    {
+      "id": "free-zone-0zl",
+      "name": "Strefa Za Darmo (0 zł) / Free Zone ($0)",
+      "price": 0,
+      "categories": ["Printable Planners PDF", "Christian Books PDF", "Bible PDF", "Music Album MP3", "Audio Bible", "Mobile Apps"]
+    }
+  ],
+  "freeZoneHighlights": [
+    {
+      "title": "Organizer Bliżej Boga 2027 (PDF A5)",
+      "url": "https://polskieradio.cc/organizer"
+    },
+    {
+      "title": "Kalendarz Ścienny 2027 (A4/PDF)",
+      "url": "https://polskieradio.cc/kalendarz2027"
+    },
+    {
+      "title": "Pokonać Goliata — Nowe Wydanie 2026",
+      "url": "https://polskieradio.cc/pokonac-goliata"
+    },
+    {
+      "title": "Biblia Audio PL & English Audio Bible",
+      "url": "https://polskieradio.cc/audiobible/"
+    },
+    {
+      "title": "Centrum Aplikacji CC (Android & PWA)",
+      "url": "https://polskieradio.cc/aplikacje/en/"
+    },
+    {
+      "title": "40 Days of Prayer / 40 Dni Modlitwy",
+      "url": "https://polskieradio.cc/40DM/en/"
+    }
+  ]
+}

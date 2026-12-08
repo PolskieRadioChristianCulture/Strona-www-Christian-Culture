@@ -115,7 +115,9 @@ function collectAllSitemapUrls() {
     `${PRIMARY_ORIGIN}/historia`,
     `${PRIMARY_ORIGIN}/nauka`,
     `${PRIMARY_ORIGIN}/prawo`,
-    `${PRIMARY_ORIGIN}/lumina-tablica`
+    `${PRIMARY_ORIGIN}/lumina-tablica`,
+    `${PRIMARY_ORIGIN}/sklep`,
+    `${PRIMARY_ORIGIN}/sklep/en`
   ];
   for (const r of rootUrls) urls.add(r);
 

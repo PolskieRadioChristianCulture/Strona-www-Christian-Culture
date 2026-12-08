@@ -47,8 +47,10 @@
           }
         }
       }
-      // Jeśli utm_source to chatgpt.com (po oczyszczeniu), a brak utm_medium, ustawiamy ai-assistant, aby nie wpadało do Unassigned
-      if (u.searchParams.get('utm_source') === 'chatgpt.com' && !u.searchParams.get('utm_medium')) {
+      // Jeśli utm_source pochodzi z asystenta AI (po oczyszczeniu), a brak utm_medium, ustawiamy ai-assistant, aby nie wpadało do Unassigned
+      var srcLower = (u.searchParams.get('utm_source') || '').toLowerCase();
+      var AI_SOURCES = ['chatgpt.com', 'perplexity.ai', 'claude.ai', 'gemini.google.com', 'copilot.microsoft.com'];
+      if (AI_SOURCES.indexOf(srcLower) !== -1 && !u.searchParams.get('utm_medium')) {
         u.searchParams.set('utm_medium', 'ai-assistant');
         changed = true;
       }
@@ -129,6 +131,7 @@
     if (/^\/aplikacje(\/|$|\.html)/.test(p)) return 'aplikacje';
     if (/^\/(polonia|pl-us|pl-uk|pl-de|pl-fr|pl-ca|pl-au)(\/|$|\.html)/.test(p)) return 'polonia';
     if (/^\/(news|nauka|historia|biologia|prawo|seks|finanse|zdrowie)(\/|$|\.html)/.test(p)) return 'ccn_news';
+    if (/^\/(sklep|shop|store|merch)(\/|$|\.html)/.test(p)) return 'sklep';
     if (/^\/(organizer|organizer2027|blizej-boga|blizejboga|planer-2027|moj-planer-2027|mój-planer-2027|moj-2027|mój-2027|365-z-bogiem|rok-z-bogiem|rok-z-jezusem|bóg-2027|bog-2027|bliżej-boga-2027|blizej-boga-2027|closer-to-god|bible-organizer)(\/|$|\.html)/i.test(p)) return 'organizer';
     return 'inne';
   }
@@ -644,6 +647,8 @@
       ccTrack('share', { method: (href.match(/facebook|twitter|x\.com|whatsapp|wa\.me|linkedin|t\.me/i) || ['link'])[0].toLowerCase() });
     } else if (DONATE_RE.test(href)) {
       ccTrack('donate_click', { link_url: a.href, place: place, support_method: detectSupportMethod(href) });
+    } else if (/myspreadshop\.(pl|com|de|eu|net)/i.test(href)) {
+      ccTrack('shop_outbound_click', { link_url: a.href, place: place || 'shop_link' });
     } else if (/^(tel:|mailto:)|wa\.me\/\d|api\.whatsapp\.com\/send\?phone|m\.me\/|messenger\.com\/t\//i.test(href)) {
       var method = /^tel:/i.test(href) ? 'phone' : /^mailto:/i.test(href) ? 'email' : /whatsapp|wa\.me/i.test(href) ? 'whatsapp' : 'messenger';
       ccTrack('contact_click', { method: method, place: place });
