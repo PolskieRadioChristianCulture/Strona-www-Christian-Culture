@@ -1177,6 +1177,7 @@
                 <div class="cc-books-carousel-controls">
                     <button type="button" id="ccBooksPrev" class="cc-carousel-btn" aria-label="Poprzednia książka">←</button>
                     <button type="button" id="ccBooksNext" class="cc-carousel-btn" aria-label="Następna książka">→</button>
+                    <button type="button" id="ccBooksAutoToggle" class="cc-carousel-btn" aria-pressed="false" aria-label="Wstrzymaj automatyczne przewijanie" title="Wstrzymaj automatyczne przewijanie">⏸</button>
                     <a class="cc-book-ghost-btn" href="/ksiazki-autora">Książki Cezarego →</a>
                     <a class="cc-book-ghost-btn" href="/Wioletta">Książki Wioletty →</a>
                 </div>
@@ -1669,13 +1670,19 @@
     </script>
     <script>
         (function () {
+            var section = document.getElementById('karuzela-ksiazek-autora');
             var track = document.getElementById('ccBooksTrack');
             var prevBtn = document.getElementById('ccBooksPrev');
             var nextBtn = document.getElementById('ccBooksNext');
-            if (!track || !prevBtn || !nextBtn) return;
+            var autoBtn = document.getElementById('ccBooksAutoToggle');
+            if (!section || !track || !prevBtn || !nextBtn) return;
 
+            var AUTOPLAY_MS = 3800;
             var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
             var scrollBehavior = reducedMotion ? 'auto' : 'smooth';
+            var userPaused = !!reducedMotion;
+            var interactionPaused = false;
+            var timerId = null;
 
             function getStep() {
                 var card = track.querySelector('.cc-book-slide');
@@ -1685,6 +1692,7 @@
             function moveTrack(direction) {
                 var step = getStep();
                 var maxScroll = Math.max(0, track.scrollWidth - track.clientWidth);
+                if (maxScroll <= 4) return;
                 if (direction < 0) {
                     if (track.scrollLeft <= 8) {
                         track.scrollTo({ left: maxScroll, behavior: scrollBehavior });
@@ -1700,17 +1708,111 @@
                 }
             }
 
-            prevBtn.addEventListener('click', function () { moveTrack(-1); });
-            nextBtn.addEventListener('click', function () { moveTrack(1); });
+            function syncToggleUi() {
+                if (!autoBtn) return;
+                if (userPaused) {
+                    autoBtn.setAttribute('aria-pressed', 'true');
+                    autoBtn.setAttribute('aria-label', 'Wznów automatyczne przewijanie');
+                    autoBtn.setAttribute('title', 'Wznów automatyczne przewijanie');
+                    autoBtn.textContent = '▶';
+                } else {
+                    autoBtn.setAttribute('aria-pressed', 'false');
+                    autoBtn.setAttribute('aria-label', 'Wstrzymaj automatyczne przewijanie');
+                    autoBtn.setAttribute('title', 'Wstrzymaj automatyczne przewijanie');
+                    autoBtn.textContent = '⏸';
+                }
+            }
+
+            function stopTimer() {
+                if (timerId !== null) {
+                    clearInterval(timerId);
+                    timerId = null;
+                }
+            }
+
+            function startTimer() {
+                stopTimer();
+                if (userPaused || interactionPaused || document.hidden) return;
+                timerId = setInterval(function () {
+                    if (!userPaused && !interactionPaused && !document.hidden) {
+                        moveTrack(1);
+                    }
+                }, AUTOPLAY_MS);
+            }
+
+            prevBtn.addEventListener('click', function () {
+                moveTrack(-1);
+                startTimer();
+            });
+            nextBtn.addEventListener('click', function () {
+                moveTrack(1);
+                startTimer();
+            });
             track.addEventListener('keydown', function (e) {
                 if (e.key === 'ArrowLeft') {
                     e.preventDefault();
                     moveTrack(-1);
+                    startTimer();
                 } else if (e.key === 'ArrowRight') {
                     e.preventDefault();
                     moveTrack(1);
+                    startTimer();
                 }
             });
+
+            if (autoBtn) {
+                autoBtn.addEventListener('click', function () {
+                    userPaused = !userPaused;
+                    syncToggleUi();
+                    if (userPaused) {
+                        stopTimer();
+                    } else {
+                        interactionPaused = false;
+                        startTimer();
+                    }
+                });
+            }
+
+            section.addEventListener('mouseenter', function () {
+                interactionPaused = true;
+                stopTimer();
+            });
+            section.addEventListener('mouseleave', function () {
+                interactionPaused = false;
+                startTimer();
+            });
+            section.addEventListener('focusin', function () {
+                interactionPaused = true;
+                stopTimer();
+            });
+            section.addEventListener('focusout', function (e) {
+                if (!e.relatedTarget || !section.contains(e.relatedTarget)) {
+                    interactionPaused = false;
+                    startTimer();
+                }
+            });
+            section.addEventListener('touchstart', function () {
+                interactionPaused = true;
+                stopTimer();
+            }, { passive: true });
+            section.addEventListener('pointerdown', function () {
+                interactionPaused = true;
+                stopTimer();
+            }, { passive: true });
+            section.addEventListener('touchend', function () {
+                interactionPaused = false;
+                startTimer();
+            }, { passive: true });
+            document.addEventListener('visibilitychange', function () {
+                if (document.hidden) {
+                    stopTimer();
+                } else {
+                    startTimer();
+                }
+            });
+
+            syncToggleUi();
+            startTimer();
         })();
     </script>
 
