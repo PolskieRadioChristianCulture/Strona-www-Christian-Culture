@@ -100,10 +100,10 @@ export function generateStaticFeedSnippet(articles, limit = 15, portalOpts = {})
     const date = a.dateFormatted || (a.publishedAt ? a.publishedAt.slice(0, 10) : '2026-10-15');
     const isoDate = a.publishedAt || '2026-10-15';
     const targetUrl = portalOpts.useDynamicSlug && a.slug ? `/${baseSlug}/${a.slug}` : (a.slug ? `/${baseSlug}/${a.slug}` : `/news/${a.id}`);
-    return `        <article class="news-static-item" style="background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:20px;">
-          <h2 style="font-size:1.15rem;line-height:1.4;margin:0 0 8px 0;"><a href="${targetUrl}" style="color:#0f172a;text-decoration:none;font-weight:700;">${title}</a></h2>
-          <p style="font-size:0.92rem;color:#475569;line-height:1.55;margin:0 0 12px 0;">${excerpt}</p>
-          <div style="font-size:0.8rem;color:#64748b;">
+    return `        <article class="news-static-item" style="background:#fff;border:1px solid #E5E5E5;border-radius:12px;padding:20px;">
+          <h2 style="font-size:1.15rem;line-height:1.4;margin:0 0 8px 0;"><a href="${targetUrl}" style="color:#111111;text-decoration:none;font-weight:700;">${title}</a></h2>
+          <p style="font-size:0.92rem;color:#525252;line-height:1.55;margin:0 0 12px 0;">${excerpt}</p>
+          <div style="font-size:0.8rem;color:#737373;">
             <span>Autor: <strong>${author}</strong></span> &bull; 
             <time datetime="${isoDate}">${date}</time>
           </div>
@@ -111,7 +111,7 @@ export function generateStaticFeedSnippet(articles, limit = 15, portalOpts = {})
   }).join('\n');
 
   return `      <main class="news-startup-articles" aria-label="Najnowsze publikacje ${portalName}" style="max-width:1248px;margin:24px auto;padding:0 16px;">
-        <h2 style="font-size:1.35rem;font-weight:800;margin-bottom:16px;color:#0f172a;border-bottom:2px solid #bb142e;padding-bottom:8px;">${headingTitle}</h2>
+        <h2 style="font-size:1.35rem;font-weight:800;margin-bottom:16px;color:#111111;border-bottom:2px solid #bb142e;padding-bottom:8px;">${headingTitle}</h2>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;">
 ${articlesHtml}
         </div>
@@ -660,7 +660,7 @@ ${JSON.stringify(jsonLd, null, 2)}
         font-size: 0.85rem;
         color: #334155;
       }
-      .ccn-source-box strong { color: #0f172a; }
+      .ccn-source-box strong { color: #111111; }
       .ccn-source-box a { color: var(--ccn-primary); text-decoration: underline; }
 
       /* Author Box */

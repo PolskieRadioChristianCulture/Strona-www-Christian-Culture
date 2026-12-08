@@ -41,6 +41,7 @@ export const AUTHORS: Record<string, Author> = {
 };
 
 export const BREAKING_NEWS: string[] = [
+  "NOWY ARTYKUŁ CCN RODZINA: Perfekcyjny dom, wyczerpana rodzina: kto zapłaci za nasz idealny grudzień? Badania (Mikolajczak, Sorkkila, Daminger, Kasser) i egzegeza UBG (Łk 10:38–42; Ps 127:1–2; Mt 11:28) — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/perfekcyjny-dom-wyczerpana-rodzina-kto-zaplaci-za-nasz-idealny-grudzien)",
   "NOWY ARTYKUŁ CCN RODZINA: Dlaczego żal i wdzięczność mogą współistnieć przy świątecznym stole? Badania (Larsen, Stroebe, Emmons) i egzegeza UBG (Ps 23:4–5; 2 Kor 6:10; 1 Tes 5:18) — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/dlaczego-zal-i-wdziecznosc-moga-wspolistniec-przy-swiatecznym-stole)",
   "NOWY ARTYKUŁ eM (@MCC): Grudniowy rachunek sumienia: komu jestem winien przeprosiny? Badania psychologiczne (Lewicki, Schumann, Witvliet) i egzegeza UBG (Ps 139:23–24; Mt 5:23–24; Łk 19:8) — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/grudniowy-rachunek-sumienia-komu-jestem-winien-przeprosiny)",
   "NOWY ARTYKUŁ CCN BIBLIA: Czy można powiedzieć „nie” rodzinnym oczekiwaniom bez grzechu? Egzegeza Wj 20:12, Ef 6:1–4 i Ga 6:2,5 UBG — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/czy-mozna-powiedziec-nie-rodzinnym-oczekiwaniom-bez-grzechu)",
@@ -113,6 +114,101 @@ export const BREAKING_NEWS: string[] = [
 
 export const INITIAL_ARTICLES: Article[] = [
   {
+    "id": "art-perfekcyjny-dom-wyczerpana-rodzina-kto-zaplaci-za-nasz-idealny-grudzien",
+    "title": "Perfekcyjny dom, wyczerpana rodzina: kto zapłaci za nasz idealny grudzień?",
+    "slug": "perfekcyjny-dom-wyczerpana-rodzina-kto-zaplaci-za-nasz-idealny-grudzien",
+    "seoTitle": "Perfekcyjny dom, wyczerpana rodzina: cena idealnego grudnia",
+    "metaDescription": "Badania naukowe (Sorkkila 2020, Daminger 2019, Kasser 2002) i Biblia UBG (Łk 10, Ps 127) o tym, jak uniknąć wypalenia przed świętami.",
+    "excerpt": "Na początku grudnia w wielu polskich domach rusza cichy wyścig o idealne porządki, bezbłędną organizację i święta wyglądające jak z katalogu. Tymczasem im wyżej stawiamy poprzeczkę nieskazitelnej oprawy, tym łatwiej zabraknie nam cierpliwości, snu i uważności dla najbliższych przy stole. Zweryfikowane badania psychologii i socjologii rodziny (Mikolajczak i Roskam, 2018; Daminger, 2019; Sorkkila i Aunola, 2020; Kasser i Sheldon, 2002) oraz egzegeza Pisma Świętego w przekładzie UBG pokazują, kto płaci rachunek za pogoń za perfekcją — i jak odzyskać domowy pokój.",
+    "content": [
+      "Na początku grudnia w wielu polskich domach rusza cichy wyścig o idealne porządki, bezbłędną organizację i święta wyglądające jak z katalogu. Tymczasem im wyżej stawiamy poprzeczkę nieskazitelnej oprawy, tym łatwiej zabraknie nam cierpliwości, snu i uważności dla najbliższych przy stole. Zweryfikowane badania psychologii i socjologii rodziny (Mikolajczak i Roskam, 2018; Daminger, 2019; Sorkkila i Aunola, 2020; Kasser i Sheldon, 2002) oraz egzegeza Pisma Świętego w przekładzie UBG pokazują, kto płaci rachunek za pogoń za perfekcją — i jak odzyskać domowy pokój.",
+      "1. PUŁAPKA IDEALNEGO GRUDNIA: GDY TROSKA ZAMIENIA SIĘ W MARATON BEZ TCHU",
+      "Pragnienie, aby w grudniu dom był czysty, ciepły i gościnny, wypływa z dobrej intencji i z miłości do bliskich. Nikt nie zaczyna przedświątecznych przygotowań z zamiarem zmęczenia siebie czy zepsucia atmosfery rodzinnej. Problem pojawia się wtedy, gdy lista zadań — od mycia okien i wielodaniowych przygotowań po perfekcyjne pakowanie upominków — zaczyna rządzić rytmem domu i spycha na margines samą relację.",
+      "Pod presją obrazków z mediów społecznościowych i utrwalonych przyzwyczajeń łatwo wpaść w przekonanie, że wartość wspólnego czasu zależy od tego, czy każdy szczegół będzie dopięty na ostatni guzik. Żeby rzetelnie odpowiedzieć na pytanie z tytułu, rozdzielmy dwie płaszczyzny: najpierw przyjrzyjmy się ustaleniom recenzowanych badań naukowych nad wypaleniem rodzicielskim, niewidzialnym obciążeniem domowym i dobrostanem w okresie świąt, a następnie przejdźmy do wyraźnie wyodrębnionego komentarza biblijnego.",
+      "2. FAKTY NAUKOWE: PERFEKCJONIZM SPOŁECZNY, NIEWIDZIALNE OBCIĄŻENIE I STRES ŚWIĄTECZNY",
+      "Współczesna psychologia rodziny bardzo precyzyjnie opisuje mechanizm, w którym nadmiar wymagań przy niedoborze wsparcia prowadzi do wyczerpania. Moïra Mikolajczak i Isabelle Roskam sformułowały na łamach „Frontiers in Psychology” (2018; DOI: 10.3389/fpsyg.2018.00886) model równowagi między ryzykami a zasobami w wypaleniu rodzicielskim (Balance Between Risks and Resources — BR²). Badaczki wyjaśniają, że przewlekłe wyczerpanie rodziców nie bierze się z pojedynczego trudnego tygodnia, lecz z długotrwałej przewagi czynników obciążających — takich jak nierealistyczne wymagania i brak odpoczynku — nad zasobami emocjonalnymi, praktycznymi i relacyjnymi.",
+      "Kluczową rolę perfekcjonizmu w tym procesie zbadały Matilda Sorkkila oraz Kaisa Aunola w czasopiśmie „Journal of Child and Family Studies” (2020, t. 29, nr 3, s. 648–659; DOI: 10.1007/s10826-019-01607-1), analizując dane ankietowe od 1725 fińskich rodziców (91 procent stanowiły matki) za pomocą modelowania równań strukturalnych. Wyniki wykazały, że tak zwany perfekcjonizm narzucany społecznie (przekonanie, iż otoczenie i inni ludzie oczekują od nas bycia idealnym rodzicem) był silnym, bezpośrednim czynnikiem ryzyka wypalenia rodzicielskiego, a jego negatywny wpływ wyraźnie wzrastał u osób stawiających jednocześnie wygórowane wymagania samym sobie. Co ważne, różnice w poziomie wyczerpania między matkami a ojcami wynikały w tym badaniu właśnie z większej presji perfekcjonizmu odczuwanej przez kobiety.",
+      "Skąd bierze się to ciche przeciążenie w codziennej organizacji domu, wyjaśnia jakościowe badanie socjologiczne Allison Daminger opublikowane w „American Sociological Review” (2019, t. 84, nr 4, s. 609–633; DOI: 10.1177/0003122419859007). Na podstawie pogłębionych wywiadów z 35 parami autorka wyodrębniła poznawczy wymiar pracy domowej — potocznie nazywany obciążeniem mentalnym — składający się z czterech etapów: przewidywania potrzeb z wyprzedzeniem, wyszukiwania rozwiązań, podejmowania decyzji oraz monitorowania realizacji zadań. Badanie pokazało, że chociaż decyzje bywają dzielone bardziej po równo, to najmniej widoczne, ciągłe etapy przewidywania i pilnowania terminów spadają nieproporcjonalnie na jedną osobę w parze, co przed świętami wielokrotnie się nasila.",
+      "Bezpośrednio do grudniowego bilansu emocjonalnego odnieśli się z kolei Tim Kasser i Kennon M. Sheldon w badaniu „What Makes for a Merry Christmas?” w „Journal of Happiness Studies” (2002, t. 3, nr 4, s. 313–329; DOI: 10.1023/A:1021516410457), obejmującym 117 osób w wieku od 18 do 80 lat. Około 75 procent badanych uznało swoje święta za satysfakcjonujące, lecz około 44 procent zgłosiło jednocześnie odczuwalny stres świąteczny. Wyższy dobrostan i większe zadowolenie przewidywało skupienie na więziach rodzinnych oraz przeżyciach duchowych i religijnych, natomiast koncentracja na wydatkach i materialnej oprawie wiązała się z niższym dobrostanem i większym stresem; badacze odnotowali też, że ciężar gotowania, zakupów i organizacji częściej obciążał kobiety. Artykuł ma charakter informacyjno-formacyjny i nie zastępuje profesjonalnej konsultacji psychologicznej ani medycznej w przypadku długotrwałego wyczerpania czy kryzysu zdrowotnego.",
+      "3. KTO NAPRAWDĘ PŁACI RACHUNEK ZA „IDEALNY” GRUDZIEŃ?",
+      "Przekładając te ustalenia na zwykły wieczór w połowie grudnia, widać jasno, że rachunek za perfekcjonizm rzadko widać na paragonie ze sklepu — płaci go cała rodzina w walucie uwagi, cierpliwości i relacji. Po pierwsze, największą cenę ponosi osoba, która bierze na siebie niewidzialną logistykę całego domu (Daminger, 2019): układa listy zakupów, pamięta o potrzebach każdego gościa i pilnuje porządku późno w nocy, aż w Wigilię siada przy stole zbyt zmęczona, by cieszyć się rozmową.",
+      "Po drugie, rachunek płaci atmosfera w małżeństwie i relacja z dziećmi. Nie chodzi o szukanie winnych ani etykietowanie zmęczonych rodziców — przeciwnie, wielu dorosłych przemęcza się właśnie z troski o bliskich. Kiedy jednak zasoby snu i spokoju spadają poniżej zera (Mikolajczak i Roskam, 2018), zwykły rozlany sok, nieidealnie ułożona serweta czy spóźnienie o kwadrans urastają do rangi dramatu. Dzieci zapamiętują wtedy nie błysk podłogi, lecz napięty głos dorosłych i poczucie, że porządek domu okazał się pilniejszy niż spokojna chwila razem.",
+      "4. ROZDZIELENIE FAKTÓW OD TEOLOGII: MARTA, MARIA I POKÓJ DOMU WEDŁUG PISMA ŚWIĘTEGO (UBG)",
+      "Oddzielając ustalenia nauk społecznych od komentarza wiary, spójrzmy na grudniową gonitwę w świetle Pisma Świętego (Uwspółcześniona Biblia Gdańska — UBG) oraz 28 Zasad Wiary Kościoła Bożego (Sola Scriptura — Zasada 1, zbawienie z łaski przez wiarę — Zasada 10, życie chrześcijańskie w umiarze — Zasada 22, małżeństwo i rodzina — Zasada 23). Najbardziej poruszający biblijny obraz zmęczonego gospodarza przynosi Ewangelia według św. Łukasza 10:38–42. Ewangelista Łukasz, lekarz i historyk dbający o wierny opis realiów I wieku w Judei, ukazuje Betanię — dom, w którym gościnność wobec nauczyciela była sprawą honoru i głębokiej troski. Marta przyjęła Jezusa z miłością, lecz szybko „krzątała się koło rozmaitych posług” (Łk 10:40 UBG).",
+      "Grecki czasownik περισπάω (perispaō, Strong G4049) oznacza dosłownie „być ciągniętym na wszystkie strony, rozpraszanym przez nadmiar zajęć”. Z tego przeciążenia zrodziło się rozgoryczenie wobec siostry Marii, która słuchała Pana. Odpowiedź Jezusa jest pełna łagodności, a zarazem trafia w sedno naszego grudnia: „Marto, Marto, troszczysz się i martwisz o wiele spraw; Ale jedno jest potrzebne. Maria wybrała dobrą cząstkę, która nie będzie jej odebrana” (Łk 10:41–42 UBG). Chrystus używa tu słów μεριμνάω (merimnaō, Strong G3309 — zamartwiać się lękliwie) oraz τυρβάζω (turbazō, Strong G5182 — być wewnętrznie wzburzonym i roztrzęsionym). Jezus nie gardzi pracą rąk ani gościnnością — On uwalnia gospodynię od tyranii wielości potraw i perfekcyjnej obsługi, przypominając, że dla gościa i domowników ważniejsza od rozbudowanego menu jest osobista obecność.",
+      "Tę samą prawdę w języku Starego Testamentu zapisuje Psalm 127 — psalm pielgrzymi tradycji mądrościowej, który przypomina granice ludzkiej gorączkowości: „Jeśli PAN nie zbuduje domu, na próżno trudzą się ci, którzy go wznoszą... Daremne jest dla was wstawać rano, wysiadywać do późna i jeść chleb boleści, bo to on daje sen swemu umiłowanemu” (Ps 127:1–2 UBG). Hebrajski rzeczownik שָׁוְא (shav, Strong H7723) wskazuje na próżny wysiłek pozbawiony trwałego owocu, a עִצָּבוֹן (itstsabon, Strong H6093) opisuje bolesny, wyczerpujący mozół. Księga Przysłów i Księga Kaznodziei dopełniają ten obraz konkretną mądrością stołu: „Lepsza jest potrawa z jarzyn, gdzie miłość, niż tuczny wół, gdzie panuje nienawiść” (Prz 15:17 UBG), „Lepszy jest kęs suchego chleba, a przy tym spokój, niż dom pełen bydła ofiarnego z kłótnią” (Prz 17:1 UBG) oraz „Lepsza jest pełna garść z pokojem niż obie pełne garści z trudem i utrapieniem ducha” (Koh 4:6 UBG).",
+      "Wreszcie Ewangelia przypomina fundament łaski (Ef 2:8–10 UBG; gr. χάρις, charis, Strong G5485; ποίημα, poiēma, Strong G4161) oraz wezwanie do pokory wobec cudzych ocen (Flp 2:3 UBG; gr. κενοδοξία, kenodoxia, Strong G2754 — próżna chwała). Nasza godność jako rodziców, gospodarzy i chrześcijan nie jest nagrodą za nieskazitelne okna ani za dwanaście bezbłędnych dań — jest darem Bożym w Jezusie Chrystusie. Dlatego sam Zbawiciel zaprasza przeciążone rodziny do prawdziwego wytchnienia: „Przyjdźcie do mnie wszyscy, którzy jesteście spracowani i obciążeni, a ja wam dam odpoczynek” (Mt 11:28 UBG; gr. κοπιάω, kopiaō, Strong G2872; φορτίζω, phortizō, Strong G5412; ἀναπαύω, anapauō, Strong G0373), a apostoł Piotr dodaje: „Wszystkie wasze troski przerzućcie na niego, gdyż on troszczy się o was” (1 P 5:7 UBG; gr. μέριμνα, merimna, Strong G3308).",
+      "5. GRUDZIEŃ Z POKOJEM ZAMIAST WYPALENIA: SZEŚĆ KROKÓW DLA RODZINY (PRZEWODNIK EkoCC)",
+      "Jak przejść od grudniowego maratonu do spokojnego domu, w którym starcza sił na radość i modlitwę? Poniższe sześć decyzji łączy wnioski z badań naukowych oraz mądrość Pisma Świętego:",
+      "1. Zróbcie wspólny przegląd „niewidzialnej listy” (Daminger, 2019; Ga 6:2 UBG). Usiądźcie we dwoje lub całą rodziną z jedną kartką i spiszcie nie tylko sprzątanie czy gotowanie, ale też planowanie zakupów, kontakt z bliskimi i pilnowanie terminów. Przekażcie część całych etapów — od pomysłu po wykonanie — współmałżonkowi lub starszym dzieciom, zamiast trzymać wszystko w jednej głowie.",
+      "2. Wykreślcie z kalendarza przynajmniej trzy „obowiązki wizerunkowe” (Sorkkila i Aunola, 2020; Flp 2:3 UBG). Zastanówcie się uczciwie, które zadania robicie z miłości do domowników, a które wyłącznie z obawy, co pomyślą goście lub co widać na zdjęciach. Rezygnacja z perfekcyjnych dekoracji czy nadmiaru wypieków nie jest lenistwem — jest ochroną rodzinnych zasobów.",
+      "3. Zamieńcie „idealne święta” na „wystarczająco dobre i spokojne” (Prz 17:1; Koh 4:6 UBG). Jedna garść z pokojem jest lepsza niż obie garści w nerwach. Prostszy stół, na którym nikt nie płaci wyczerpaniem, pozwala usiąść przy nim z życzliwością zamiast z żalem, że nikt nie pomógł.",
+      "4. Chrońcie sen i rytm odpoczynku jak warunek troski o bliskich (Ps 127:2; Mt 11:28 UBG). W modelu Mikolajczak i Roskam (2018) wypalenie rośnie wtedy, gdy brakuje czasu na regenerację. Zaplanujcie godzinę zakończenia prac każdego wieczoru w grudniu — po niej kuchnia i lista spraw czekają do jutra.",
+      "5. Przesuńcie punkt ciężkości z zakupów na więzi i duchową treść (Kasser i Sheldon, 2002; Łk 10:42 UBG). Codzienna krótka lektura Pisma Świętego, wspólny spacer, rozmowa bez pośpiechu czy ciche wsparcie potrzebujących budują prawdziwe zadowolenie znacznie pewniej niż kolejna godzina spędzona w galerii handlowej.",
+      "6. Proście o pomoc bez poczucia winy i oddajcie troski Bogu (1 P 5:7; Ef 2:8–9 UBG). Bóg nie wymaga od nas nadludzkiej wydajności, lecz wierności w miłości; prośba o wsparcie dziadków, przyjaciół czy zboru — albo o zwykły podział obowiązków w domu — jest oznaką dojrzałości, nie porażki.",
+      "Kto płaci za nasz idealny grudzień, gdy dom błyszczy, a rodzina jest wyczerpana? Badania naukowe pokazują jasno, że cenę ponosi równowaga emocjonalna opiekunów (Mikolajczak i Roskam, 2018), zdrowie psychiczne przytłoczone presją społeczną (Sorkkila i Aunola, 2020), osoba dźwigająca niewidzialną logistykę domu (Daminger, 2019) oraz sam świąteczny dobrostan wypierany przez stres i materializm (Kasser i Sheldon, 2002). Pismo Święte w przekładzie UBG (Łk 10:38–42; Ps 127:1–2; Prz 15:17; 17:1; Koh 4:6; Mt 11:28–30; Ef 2:8–10) daje nam prawo zejść z podium perfekcjonizmu: Jezus nie szuka bezbłędnych gospodarzy, lecz otwartych serc i domów, w których miłość jest ważniejsza niż oprawa.",
+      "Zanim dziś wieczorem weźmiesz do ręki kolejną listę świątecznych porządków, zatrzymaj się na dziesięć minut, przeczytaj Łukasza 10:38–42 oraz Psalm 127 w przekładzie UBG w module MojaBiblia na PolskieRadio.cc (https://polskieradio.cc/mojabiblia) i wykreśl z grudniowego planu choć jedną rzecz, która odbiera Wam wspólny spokój. Jeśli ten tekst przyniósł Ci ulgę, udostępnij go bliskiej osobie, która właśnie biegnie ponad siły. Możesz też powierzyć swój dom Bogu w modlitwie:\n\n„Panie Boże, Dawco pokoju i odpoczynku, dziękuję Ci za mój dom i moich bliskich. Wybacz mi chwile, w których porządek, opinia ludzi i lista zadań stawały się ważniejsze niż życzliwa obecność przy tych, których kocham. Uwolnij nasze serca od gonitwy za perfekcjonizmem, naucz nas mądrze dzielić ciężary i odnajdywać siłę w Twojej łasce przez Jezusa Chrystusa. Niech w naszym domu zagości Twój pokój ważniejszy niż nieskazitelna oprawa. Amen.”"
+    ],
+    "category": "wiara",
+    "categoryLabel": "Rodzina & Relacje CC",
+    "author": AUTHORS.cezary,
+    "publishedAt": "2026-12-08T07:45:00+01:00",
+    "dateFormatted": "8 grudnia 2026",
+    "imageUrl": "/images/news/art-perfekcyjny-dom-wyczerpana-rodzina-idealny-grudzien.jpg",
+    "imageAlt": "Zmęczeni rodzice na sofie w uporządkowanym grudniowym salonie obok choinki i zapakowanych prezentów oraz dziecko z książką patrzące w ich stronę.",
+    "imageCaption": "Ilustracja AI (poglądowa, nieprzedstawiająca konkretnego wydarzenia): Uporządkowany, świątecznie udekorowany salon z zapakowanymi prezentami na stole i zmęczeni rodzice odpoczywający na sofie w obecności dziecka — symbol ceny perfekcjonizmu przed świętami.",
+    "readTimeMinutes": 8,
+    "isHero": true,
+    "isPopular": true,
+    "popularRank": 1,
+    "series": "Rodzina & Relacje CC",
+    "tags": [
+      "Rodzina i relacje",
+      "Wypalenie rodzicielskie",
+      "Perfekcjonizm",
+      "Spokojny grudzień",
+      "Biblia UBG",
+      "Cezary Rogowski",
+      "CCN News"
+    ],
+    "scriptureReference": {
+      "verse": "Łk 10:41–42; Ps 127:1–2; Mt 11:28; Koh 4:6",
+      "text": "Marto, Marto, troszczysz się i martwisz o wiele spraw; Ale jedno jest potrzebne. Maria wybrała dobrą cząstkę, która nie będzie jej odebrana."
+    },
+    "sources": [
+      {
+        "label": "Mikolajczak M., Roskam I. — „A Theoretical and Clinical Framework for Parental Burnout: The Balance Between Risks and Resources (BR²)”, Frontiers in Psychology, 2018, 9:886",
+        "url": "https://doi.org/10.3389/fpsyg.2018.00886"
+      },
+      {
+        "label": "Sorkkila M., Aunola K. — „Risk Factors for Parental Burnout among Finnish Parents: The Role of Socially Prescribed Perfectionism”, Journal of Child and Family Studies, 2020, Vol. 29, Issue 3, s. 648–659 (n=1725 rodziców)",
+        "url": "https://doi.org/10.1007/s10826-019-01607-1"
+      },
+      {
+        "label": "Daminger A. — „The Cognitive Dimension of Household Labor”, American Sociological Review, 2019, Vol. 84, Issue 4, s. 609–633 (badanie jakościowe 35 par)",
+        "url": "https://doi.org/10.1177/0003122419859007"
+      },
+      {
+        "label": "Kasser T., Sheldon K. M. — „What Makes for a Merry Christmas?”, Journal of Happiness Studies, 2002, Vol. 3, Issue 4, s. 313–329 (n=117 uczestników w wieku 18–80 lat)",
+        "url": "https://doi.org/10.1023/A:1021516410457"
+      },
+      {
+        "label": "Uwspółcześniona Biblia Gdańska (UBG-2025) — Księga Psalmów 127:1–2; Przypowieści Salomona 15:17; 17:1; Księga Kaznodziei 4:6; Ewangelia Mateusza 11:28–30; Ewangelia Łukasza 10:38–42; List do Galacjan 6:2, 5, 9; List do Efezjan 2:8–10; List do Filipian 2:3–4; 1 List Piotra 5:7",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "Strong’s Hebrew & Greek Concordance (słownik interlinearny MojaBiblia CC) — Hasła: G4049 (perispaō), G3309 (merimnaō), G5182 (turbazō), G2872 (kopiaō), G5412 (phortizō), G0373 (anapauō), G3308 (merimna), G2754 (kenodoxia), G5485 (charis), G4161 (poiēma), H7723 (shav), H6093 (itstsabon)",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "28 Zasad Wiary Kościoła Bożego — Zasady 1 (Pismo Święte jedynym autorytetem), 10 (Zbawienie z łaski przez wiarę), 22 (Życie chrześcijańskie w umiarze) oraz 23 (Małżeństwo i rodzina)",
+        "url": "https://polskieradio.cc"
+      }
+    ],
+    "primaryPortalUrl": "https://polskieradio.cc/news/perfekcyjny-dom-wyczerpana-rodzina-kto-zaplaci-za-nasz-idealny-grudzien",
+    "primaryPortalLabel": "CCN News — Rodzina"
+  },
+  {
     "id": "art-dlaczego-zal-i-wdziecznosc-moga-wspolistniec-przy-swiatecznym-stole",
     "title": "Dlaczego żal i wdzięczność mogą współistnieć przy świątecznym stole?",
     "slug": "dlaczego-zal-i-wdziecznosc-moga-wspolistniec-przy-swiatecznym-stole",
@@ -160,9 +256,9 @@ export const INITIAL_ARTICLES: Article[] = [
     "imageAlt": "Wieczorny stół rodzinny wczesną zimą z zapalonymi świecami, Biblią i pustym drewnianym krzesłem — symbol żalu i wdzięczności.",
     "imageCaption": "Ilustracja AI (poglądowa, nieprzedstawiająca konkretnego wydarzenia): Spokojny wieczorny stół rodzinny wczesną zimą — nakrycie na lnianym bieżniku, zapalone świece, zamknięta Biblia i puste drewniane krzesło w ciepłym świetle lampy, symbol współistnienia cichej pamięci i wdzięczności.",
     "readTimeMinutes": 9,
-    "isHero": true,
+    "isHero": false,
     "isPopular": true,
-    "popularRank": 1,
+    "popularRank": 2,
     "series": "Rodzina & Relacje CC",
     "tags": [
       "Rodzina i relacje",
