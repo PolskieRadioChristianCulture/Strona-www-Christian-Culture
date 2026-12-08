@@ -257,9 +257,83 @@
             max-width: 640px;
             line-height: 1.5;
         }
+        .cc-digital-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 24px;
+        }
+        .cc-tab-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+            padding: 0 16px;
+            border-radius: 999px;
+            border: 1px solid var(--cc-border);
+            background: #FFFFFF;
+            color: var(--cc-ink);
+            font-size: 0.9rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+        }
+        .cc-tab-btn:hover {
+            border-color: var(--cc-gold);
+            background: #F4EFE4;
+        }
+        .cc-tab-btn[aria-pressed="true"] {
+            background: var(--cc-ink);
+            color: #FFFFFF;
+            border-color: var(--cc-ink);
+        }
+        .cc-gift-spotlight {
+            background: linear-gradient(135deg, #FFF8EB 0%, #FDF2D8 100%);
+            border: 1px solid rgba(196, 163, 90, 0.65);
+            border-radius: 18px;
+            padding: 22px 24px;
+            margin-bottom: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+        .cc-gift-spotlight h3 {
+            margin: 4px 0 6px;
+            font-size: 1.25rem;
+            line-height: 1.25;
+        }
+        .cc-gift-spotlight p {
+            margin: 0;
+            color: var(--cc-muted);
+            max-width: 640px;
+            line-height: 1.5;
+            font-size: 0.95rem;
+        }
+        .cc-gift-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .cc-subcat {
+            margin-bottom: 32px;
+        }
+        .cc-subcat:last-child {
+            margin-bottom: 0;
+        }
+        .cc-subcat-title {
+            margin: 0 0 14px;
+            font-size: 1.15rem;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--cc-ink);
+        }
         .cc-digital-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
             gap: 16px;
         }
         .cc-digital-card {
@@ -285,17 +359,23 @@
             padding: 3px 10px;
             border-radius: 999px;
         }
-        .cc-digital-card h3 {
+        .cc-digital-card h4 {
             margin: 0;
-            font-size: 1.05rem;
+            font-size: 1.03rem;
             line-height: 1.3;
         }
         .cc-digital-card p {
             margin: 0;
-            font-size: 0.9rem;
+            font-size: 0.89rem;
             line-height: 1.5;
             color: var(--cc-muted);
             flex: 1;
+        }
+        .cc-card-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 4px;
         }
         .cc-digital-link {
             display: inline-flex;
@@ -306,15 +386,21 @@
             border-radius: 10px;
             text-decoration: none;
             font-weight: 700;
-            font-size: 0.9rem;
+            font-size: 0.88rem;
             color: var(--cc-ink);
             background: var(--cc-bg);
             border: 1px solid var(--cc-border);
+            flex: 1 1 auto;
             transition: background 0.15s ease, border-color 0.15s ease;
         }
         .cc-digital-link:hover {
             border-color: var(--cc-gold);
             background: #F4EFE4;
+        }
+        .cc-digital-link--pdf {
+            background: #FFFFFF;
+            border-color: rgba(196, 163, 90, 0.7);
+            color: var(--cc-gold-dark);
         }
 
         .cc-support-strip {
@@ -411,51 +497,253 @@
         <div class="cc-digital-inner">
             <div class="cc-section-head">
                 <div>
-                    <span class="cc-section-kicker">Produkty cyfrowe Christian Culture</span>
-                    <h2 id="digital-heading">Bezpłatne zasoby do pobrania i korzystania (0 zł)</h2>
-                    <p>Wszystkie nasze narzędzia biblijne, aplikacje i materiały formacyjne udostępniamy całkowicie za darmo dla każdego.</p>
+                    <span class="cc-section-kicker">Strefa Za Darmo (0 zł) • Christian Culture</span>
+                    <h2 id="digital-heading">Darmowe książki, pliki do druku, muzyka i aplikacje</h2>
+                    <p>Wszystkie nasze materiały biblijne, książki autorskie, kalendarze do druku oraz albumy muzyczne udostępniamy całkowicie za darmo — bez rejestracji i ukrytych opłat.</p>
                 </div>
                 <a class="cc-btn-orange" href="/wspieraj">♥ Wesprzyj darmową misję</a>
             </div>
 
-            <div class="cc-digital-grid">
-                <article class="cc-digital-card">
-                    <span class="cc-digital-badge">Za darmo • 0 zł</span>
-                    <h3>Biblijny Organizer „Bliżej Boga 2027”</h3>
-                    <p>Cyfrowy planer duchowy na cały rok 2027: codzienny rytm z Biblią, cele, wdzięczność i notatki modlitewne.</p>
-                    <a class="cc-digital-link" href="/organizer">Otwórz Organizer 2027 →</a>
-                </article>
+            <div class="cc-gift-spotlight" role="region" aria-label="Najnowszy album w prezencie">
+                <div>
+                    <span class="cc-section-kicker">🎁 Prezent od Christian Culture • Bez rejestracji</span>
+                    <h3>Darmowy album „Najlepsze Utwory CC 2026” do pobrania</h3>
+                    <p>Nasz najnowszy album muzyczny w prezencie dla Ciebie — pobierz lub odsłuchaj za darmo jednym kliknięciem i dziel się dobrą muzyką z bliskimi.</p>
+                </div>
+                <div class="cc-gift-actions">
+                    <a class="cc-btn-orange" href="https://drive.google.com/drive/folders/1GIUc1GlNmByFBDCmjmJN4PSukewnzYTc" target="_blank" rel="noopener noreferrer">🎁 Pobierz album za darmo ↗</a>
+                    <a class="cc-nav-link" href="/music">Wszystkie utwory CC Music →</a>
+                </div>
+            </div>
 
-                <article class="cc-digital-card">
-                    <span class="cc-digital-badge">Za darmo • PDF</span>
-                    <h3>Biblia Warszawska (PDF do pobrania)</h3>
-                    <p>Kompletny przekład Starego i Nowego Testamentu w jednym pliku PDF — do czytania offline na telefonie, tablecie i do druku.</p>
-                    <a class="cc-digital-link" href="/Biblia_Warszawska_PL.pdf">Pobierz Biblię PDF →</a>
-                </article>
+            <div class="cc-digital-tabs" role="group" aria-label="Filtruj dział darmowych produktów">
+                <button type="button" class="cc-tab-btn" data-filter="all" aria-pressed="true">Wszystkie działy</button>
+                <button type="button" class="cc-tab-btn" data-filter="druk" aria-pressed="false">🖨️ Do druku i planery</button>
+                <button type="button" class="cc-tab-btn" data-filter="ksiazki" aria-pressed="false">📚 Książki i PDF</button>
+                <button type="button" class="cc-tab-btn" data-filter="audio" aria-pressed="false">🎵 Muzyka i Audio</button>
+                <button type="button" class="cc-tab-btn" data-filter="aplikacje" aria-pressed="false">📱 Aplikacje i Kursy</button>
+            </div>
 
-                <article class="cc-digital-card">
-                    <span class="cc-digital-badge">Za darmo • Audio</span>
-                    <h3>Biblia Audio PL &amp; EN</h3>
-                    <p>Profesjonalne słuchowiska Pisma Świętego do słuchania w domu, w drodze i w samochodzie — bez reklam i bez opłat.</p>
-                    <a class="cc-digital-link" href="/biblia-audio">Słuchaj Biblii Audio →</a>
-                </article>
+            <div class="cc-subcat" data-cat="druk">
+                <h3 class="cc-subcat-title">🖨️ Pliki do druku, Kalendarze i Planery (PDF)</h3>
+                <div class="cc-digital-grid">
+                    <article class="cc-digital-card">
+                        <span class="cc-digital-badge">Do druku • A4 PDF</span>
+                        <h4>Kalendarz Biblijny 2027 (Generator A4)</h4>
+                        <p>Wygeneruj i wydrukuj własny kalendarz biblijny 2027 w formacie A4 PDF z wersetami i dniami świątecznymi.</p>
+                        <div class="cc-card-actions">
+                            <a class="cc-digital-link" href="/kalendarz">Otwórz generator →</a>
+                        </div>
+                    </article>
 
-                <article class="cc-digital-card">
-                    <span class="cc-digital-badge">Za darmo • Kurs</span>
-                    <h3>Akademia &amp; Kurs Codzienny</h3>
-                    <p>Codzienna lekcja „Z Biblią za Pan Brat” z wersetem, komentarzem i zadaniem na dziś — dostępna każdego ranka.</p>
-                    <a class="cc-digital-link" href="/akademia">Wejdź do Akademii →</a>
-                </article>
+                    <article class="cc-digital-card">
+                        <span class="cc-digital-badge">Do druku • A5 PDF</span>
+                        <h4>Biblijny Organizer „Bliżej Boga 2027”</h4>
+                        <p>Planer duchowy na rok 2027 (edycja kobieca i męska) z codziennym rytmem czytania Pisma, wdzięcznością i miejscem na modlitwę.</p>
+                        <div class="cc-card-actions">
+                            <a class="cc-digital-link" href="/organizer">Otwórz Organizer →</a>
+                            <a class="cc-digital-link cc-digital-link--pdf" href="/organizer/blizej-boga-2027-styczen-a5.pdf" target="_blank" rel="noopener">PDF Styczeń A5</a>
+                        </div>
+                    </article>
 
-                <article class="cc-digital-card">
-                    <span class="cc-digital-badge">Za darmo • Aplikacje</span>
-                    <h3>Aplikacja „Dobrze, że jesteś” &amp; cclite.pl</h3>
-                    <p>Codzienne rozważania, radio 24/7, społeczność LUMINA i tryb samochodowy — zawsze pod ręką w telefonie.</p>
-                    <a class="cc-digital-link" href="/aplikacje">Pobierz aplikacje →</a>
-                </article>
+                    <article class="cc-digital-card">
+                        <span class="cc-digital-badge">Do druku • PDF</span>
+                        <h4>THE JOURNAL — Karta Dzienna &amp; 90 Dni</h4>
+                        <p>Gotowe karty PDF do druku dla młodzieży i dorosłych wspierające codzienną refleksję, emocje i małe kroki.</p>
+                        <div class="cc-card-actions">
+                            <a class="cc-digital-link" href="/the-journal">Zobacz projekt →</a>
+                            <a class="cc-digital-link cc-digital-link--pdf" href="/the-journal/downloads/KARTA_DZIENNA.pdf" target="_blank" rel="noopener">Pobierz PDF</a>
+                        </div>
+                    </article>
+
+                    <article class="cc-digital-card">
+                        <span class="cc-digital-badge">Do druku • PDF</span>
+                        <h4>14-dniowy plan wyjścia z nałogu</h4>
+                        <p>Praktyczny przewodnik PDF dzień po dniu z biblijnym wsparciem, modlitwą i konkretnymi zadaniami.</p>
+                        <div class="cc-card-actions">
+                            <a class="cc-digital-link cc-digital-link--pdf" href="/rozwiaz-problem/assets/14-dniowy-plan-wyjscia-z-nalogu.pdf" target="_blank" rel="noopener">Pobierz PDF (0 zł) →</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="cc-subcat" data-cat="ksiazki">
+                <h3 class="cc-subcat-title">📚 Książki autorskie (Cezary &amp; Wioletta Rogowscy), Biblia i Biblioteka PDF</h3>
+                <div class="cc-digital-grid">
+                    <article class="cc-digital-card">
+                        <span class="cc-digital-badge">Cezary Rogowski • PDF</span>
+                        <h4>Pokonać Goliata (Nowe Wydanie 2026)</h4>
+                        <p>Książka o odwadze wiary, zaufaniu Bogu i zwycięstwie nad codziennymi olbrzymami — dostępna online i jako PDF.</p>
+                        <div class="cc-card-actions">
+                            <a class="cc-digital-link" href="/pokonac-goliata">Czytaj online →</a>
+                            <a class="cc-digital-link cc-digital-link--pdf" href="/assets/Pokonac_Goliata_Nowe_Wydanie_2026_PREMIUM.pdf" target="_blank" rel="noopener">Pobierz PDF</a>
+                        </div>
+                    </article>
+
+                    <article class="cc-digital-card">
+                        <span class="cc-digital-badge">Cezary Rogowski • PDF</span>
+                        <h4>Kod Źródłowy Duszy</h4>
+                        <p>Duchowa i praktyczna podróż w głąb ludzkiego serca i Bożego zamysłu — pełna książka do pobrania w PDF.</p>
+                        <div class="cc-card-actions">
+                            <a class="cc-digital-link" href="/kod">Czytaj online →</a>
+                            <a class="cc-digital-link cc-digital-link--pdf" href="/assets/kod-zrodlowy.pdf" target="_blank" rel="noopener">Pobierz PDF</a>
+                        </div>
+                    </article>
+
+                    <article class="cc-digital-card">
+                        <span class="cc-digital-badge">Cezary Rogowski • PDF</span>
+                        <h4>U Boku Diabła &amp; Bóg Jest Miłością</h4>
+                        <p>Dwie poruszające publikacje Cezarego Rogowskiego o walce duchowej, prawdzie i bezwarunkowej miłości Boga.</p>
+                        <div class="cc-card-actions">
+                            <a class="cc-digital-link cc-digital-link--pdf" href="/assets/u-boku-diabla.pdf" target="_blank" rel="noopener">U Boku Diabła PDF</a>
+                            <a class="cc-digital-link cc-digital-link--pdf" href="/assets/bog-jest-miloscia.pdf" target="_blank" rel="noopener">Bóg Jest Miłością PDF</a>
+                        </div>
+                    </article>
+
+                    <article class="cc-digital-card">
+                        <span class="cc-digital-badge">Wioletta Rogowska • Online</span>
+                        <h4>Pardon, Czy To Miłość?</h4>
+                        <p>Powieść Wioletty Rogowskiej dostępna bezpłatnie w wygodnym czytniku online Christian Culture.</p>
+                        <div class="cc-card-actions">
+                            <a class="cc-digital-link" href="/Wioletta/pardon-czy-to-milosc/">Czytaj powieść →</a>
+                            <a class="cc-digital-link" href="/Wioletta">Strona autorki</a>
+                        </div>
+                    </article>
+
+                    <article class="cc-digital-card">
+                        <span class="cc-digital-badge">Wioletta Rogowska • E-book</span>
+                        <h4>Prawda Bez Filtra</h4>
+                        <p>Szczera, głęboka publikacja Wioletty Rogowskiej o życiu, relacjach i prawdzie w świetle Słowa Bożego.</p>
+                        <div class="cc-card-actions">
+                            <a class="cc-digital-link" href="/prawda-bez-filtra">Otwórz książkę →</a>
+                        </div>
+                    </article>
+
+                    <article class="cc-digital-card">
+                        <span class="cc-digital-badge">Pismo Święte • PDF</span>
+                        <h4>Biblia UBG &amp; Biblia Warszawska (PDF)</h4>
+                        <p>Pełny tekst Starego i Nowego Testamentu w dwóch przekładach do czytania offline na każdym urządzeniu i do druku.</p>
+                        <div class="cc-card-actions">
+                            <a class="cc-digital-link cc-digital-link--pdf" href="/bible/Pismo_Swiete_UBG.pdf" target="_blank" rel="noopener">Biblia UBG PDF</a>
+                            <a class="cc-digital-link cc-digital-link--pdf" href="/Biblia_Warszawska_PL.pdf" target="_blank" rel="noopener">Warszawska PDF</a>
+                        </div>
+                    </article>
+
+                    <article class="cc-digital-card">
+                        <span class="cc-digital-badge">Czytelnia • 0 zł</span>
+                        <h4>Biblioteka Pionierów &amp; CCN Biblioteka</h4>
+                        <p>Klasyczne dzieła chrześcijańskie, traktaty, komentarze biblijne oraz wszystkie książki Cezarego Rogowskiego w jednym miejscu.</p>
+                        <div class="cc-card-actions">
+                            <a class="cc-digital-link" href="/biblioteka-pionierow/">Biblioteka Pionierów</a>
+                            <a class="cc-digital-link" href="/ksiazki-autora">Książki Autora</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="cc-subcat" data-cat="audio">
+                <h3 class="cc-subcat-title">🎵 Muzyka, Audio i Słuchowiska do słuchania i pobrania</h3>
+                <div class="cc-digital-grid">
+                    <article class="cc-digital-card">
+                        <span class="cc-digital-badge">Prezent • MP3 / Drive</span>
+                        <h4>Album „Najlepsze Utwory CC 2026”</h4>
+                        <p>Najnowszy album w prezencie od Christian Culture — pobierz utwory na telefon lub do samochodu bez żadnych opłat.</p>
+                        <div class="cc-card-actions">
+                            <a class="cc-digital-link" href="https://drive.google.com/drive/folders/1GIUc1GlNmByFBDCmjmJN4PSukewnzYTc" target="_blank" rel="noopener noreferrer">Pobierz album ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="cc-digital-card">
+                        <span class="cc-digital-badge">Audio • PL &amp; EN</span>
+                        <h4>Biblia Audio PL &amp; English Audio Bible</h4>
+                        <p>Profesjonalne słuchowiska Pisma Świętego z lektorami i ścieżką dźwiękową — po polsku i po angielsku.</p>
+                        <div class="cc-card-actions">
+                            <a class="cc-digital-link" href="/biblia-audio">Biblia Audio PL →</a>
+                            <a class="cc-digital-link" href="/audiobible/">Audio Bible EN</a>
+                        </div>
+                    </article>
+
+                    <article class="cc-digital-card">
+                        <span class="cc-digital-badge">Muzyka • 109 utworów</span>
+                        <h4>CC MUSIC Hub, Biblia Śpiewana &amp; Karaoke</h4>
+                        <p>Chrześcijańskie utwory uwielbienia, lista przebojów TOP TEN, Biblia w muzyce oraz tryb śpiewnika i karaoke.</p>
+                        <div class="cc-card-actions">
+                            <a class="cc-digital-link" href="/music">CC Music →</a>
+                            <a class="cc-digital-link" href="/BiblijneUwielbienie">Uwielbienie</a>
+                        </div>
+                    </article>
+
+                    <article class="cc-digital-card">
+                        <span class="cc-digital-badge">Pliki • Audio &amp; Grafiki</span>
+                        <h4>Biblioteka Plików „Pobierz” &amp; E-Kartki</h4>
+                        <p>Oficjalne pliki audio, grafiki ewangelizacyjne do udostępniania oraz muzyczne e-kartki na każdą okazję.</p>
+                        <div class="cc-card-actions">
+                            <a class="cc-digital-link" href="/pobierz">Biblioteka Pobierz →</a>
+                            <a class="cc-digital-link" href="/kartki/">E-Kartki</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="cc-subcat" data-cat="aplikacje">
+                <h3 class="cc-subcat-title">📱 Aplikacje, Kursy i Narzędzia Biblijne (0 zł)</h3>
+                <div class="cc-digital-grid">
+                    <article class="cc-digital-card">
+                        <span class="cc-digital-badge">Aplikacje • Android &amp; PWA</span>
+                        <h4>„Dobrze, że jesteś” &amp; cclite.pl</h4>
+                        <p>Codzienne rozważania, radio 24/7 z trybem samochodowym i społeczność LUMINA — za darmo na każdy telefon.</p>
+                        <div class="cc-card-actions">
+                            <a class="cc-digital-link" href="/aplikacje">Pobierz aplikacje →</a>
+                        </div>
+                    </article>
+
+                    <article class="cc-digital-card">
+                        <span class="cc-digital-badge">Kurs • Codziennie</span>
+                        <h4>Akademia &amp; Kurs „Z Biblią za Pan Brat”</h4>
+                        <p>Codzienna lekcja z wersetem, komentarzem i zadaniem na dziś — idealna na 5 minut porannego spotkania ze Słowem.</p>
+                        <div class="cc-card-actions">
+                            <a class="cc-digital-link" href="/akademia">Wejdź do Akademii →</a>
+                        </div>
+                    </article>
+
+                    <article class="cc-digital-card">
+                        <span class="cc-digital-badge">Narzędzie • Studium</span>
+                        <h4>MojaBiblia Interlinearna</h4>
+                        <p>Czytaj Pismo Święte z przekładami UBG, BW, BT, BG, kodami Stronga i tekstem oryginalnym — całkowicie bezpłatnie.</p>
+                        <div class="cc-card-actions">
+                            <a class="cc-digital-link" href="/mojabiblia">Otwórz MojaBiblia →</a>
+                        </div>
+                    </article>
+
+                    <article class="cc-digital-card">
+                        <span class="cc-digital-badge">Ewangelizacja • 0 zł</span>
+                        <h4>Bank Treści &amp; Kazania z Pasją</h4>
+                        <p>Gotowe grafiki, wersety i konspekty kazań biblijnych do bezpłatnego wykorzystania w służbie i w sieci.</p>
+                        <div class="cc-card-actions">
+                            <a class="cc-digital-link" href="/bank-tresci">Bank Treści</a>
+                            <a class="cc-digital-link" href="/kazania/">Kazania</a>
+                        </div>
+                    </article>
+                </div>
             </div>
         </div>
     </section>
+
+    <script>
+        (function () {
+            var tabs = document.querySelectorAll('.cc-tab-btn[data-filter]');
+            var groups = document.querySelectorAll('.cc-subcat[data-cat]');
+            tabs.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    var target = btn.getAttribute('data-filter');
+                    tabs.forEach(function (t) { t.setAttribute('aria-pressed', t === btn ? 'true' : 'false'); });
+                    groups.forEach(function (g) {
+                        g.hidden = (target !== 'all' && g.getAttribute('data-cat') !== target);
+                    });
+                });
+            });
+        })();
+    </script>
 
     <section class="cc-support-strip" aria-label="Wsparcie misji Christian Culture">
         <div class="cc-support-box">
