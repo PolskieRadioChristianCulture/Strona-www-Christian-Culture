@@ -422,6 +422,99 @@
             border-radius: 20px;
             padding: 28px 24px;
         }
+        .cc-en-book-featured {
+            margin: 24px auto 8px;
+            max-width: 1120px;
+            padding: 24px;
+            border-radius: 22px;
+            border: 1px solid rgba(196, 163, 90, 0.36);
+            background: linear-gradient(145deg, #0D0D12 0%, #15151E 100%);
+            color: #FFFFFF;
+            display: grid;
+            grid-template-columns: minmax(160px, 230px) minmax(0, 1fr);
+            gap: 24px;
+            align-items: center;
+        }
+        .cc-en-book-cover {
+            background: #000000;
+            border: 1px solid rgba(196, 163, 90, 0.32);
+            border-radius: 16px;
+            padding: 10px;
+        }
+        .cc-en-book-cover img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 10px;
+            object-fit: contain;
+            background: #000000;
+        }
+        .cc-en-book-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+        .cc-en-book-badge-new, .cc-en-book-badge-mode {
+            display: inline-flex;
+            align-items: center;
+            min-height: 28px;
+            padding: 4px 12px;
+            border-radius: 999px;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+        .cc-en-book-badge-new { background: #DC2626; color: #FFFFFF; }
+        .cc-en-book-badge-mode { background: rgba(196, 163, 90, 0.16); border: 1px solid rgba(196, 163, 90, 0.4); color: #E2CC9A; }
+        .cc-en-book-featured h2 {
+            font-family: "Playfair Display", Georgia, serif;
+            font-size: clamp(1.4rem, 2.8vw, 2rem);
+            line-height: 1.15;
+            margin: 0 0 8px;
+            color: #FFFFFF;
+        }
+        .cc-en-book-sub {
+            color: #E2CC9A;
+            font-weight: 600;
+            margin: 0 0 10px;
+            font-size: 0.98rem;
+        }
+        .cc-en-book-desc {
+            color: #D4D4D8;
+            font-size: 0.94rem;
+            line-height: 1.55;
+            margin: 0 0 16px;
+            max-width: 64ch;
+        }
+        .cc-en-book-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .cc-en-book-btn-gold {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+            padding: 10px 16px;
+            border-radius: 999px;
+            border: 1px solid #C4A35A;
+            background: #1C1C26;
+            color: #FFFFFF;
+            font-size: 0.88rem;
+            font-weight: 700;
+            text-decoration: none;
+        }
+        .cc-en-book-btn-gold:hover, .cc-en-book-btn-gold:focus-visible {
+            background: #282836;
+            border-color: #E2CC9A;
+        }
+        @media (max-width: 760px) {
+            .cc-en-book-featured { grid-template-columns: 1fr; padding: 18px; }
+            .cc-en-book-cover { max-width: 220px; margin: 0 auto; }
+        }
         .cc-faq-list { display: grid; gap: 10px; margin-top: 18px; }
         .cc-faq-item { border: 1px solid var(--cc-border); border-radius: 14px; background: var(--cc-bg); overflow: hidden; }
         .cc-faq-item summary {
@@ -515,6 +608,27 @@
                 </div>
             </div>
             <a class="cc-btn-orange" href="#katalog-sklepu">Claim in Shop ↓</a>
+        </div>
+    </section>
+
+    <section id="english-book-release" class="cc-en-book-featured" aria-labelledby="en-book-title">
+        <div class="cc-en-book-cover">
+            <img src="/assets/how-to-work-hard-and-still-earn-nothing-cover-3d.jpg" alt="Book cover of How to Work Hard and Still Earn Nothing? by Cezary Rogowski" width="1200" height="1500" loading="lazy" decoding="async" />
+        </div>
+        <div>
+            <div class="cc-en-book-badges">
+                <span class="cc-en-book-badge-new">NEW • ENGLISH EDITION</span>
+                <span class="cc-en-book-badge-mode">Voluntary Mission Donation</span>
+            </div>
+            <h2 id="en-book-title">How to Work Hard and Still Earn Nothing?</h2>
+            <p class="cc-en-book-sub">In other words, what’s really holding you back from success. • Cezary Rogowski</p>
+            <p class="cc-en-book-desc">Read the full English edition online or download PDF and EPUB directly. Shared with zero fixed price tag in a spirit of Christian generosity and voluntary missionary support.</p>
+            <div class="cc-en-book-actions">
+                <a class="cc-btn-orange" href="/en/how-to-work-hard-and-still-earn-nothing">📖 Read Online →</a>
+                <a class="cc-en-book-btn-gold" href="/assets/how-to-work-hard-and-still-earn-nothing.pdf" download>⬇ Download PDF</a>
+                <a class="cc-en-book-btn-gold" href="/assets/how-to-work-hard-and-still-earn-nothing.epub" download>⬇ Download EPUB</a>
+                <a class="cc-en-book-btn-gold" href="/wspieramto?lang=en">♥ Support Mission</a>
+            </div>
         </div>
     </section>
 

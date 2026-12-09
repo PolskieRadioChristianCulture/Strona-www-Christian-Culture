@@ -707,6 +707,11 @@ export async function buildAllDiscoverySignals() {
     { hreflang: 'pl', href: `${PRIMARY_ORIGIN}/sklep` },
     { hreflang: 'x-default', href: `${PRIMARY_ORIGIN}/sklep` },
   ]);
+  addEnFile('en/how-to-work-hard-and-still-earn-nothing.html', '/en/how-to-work-hard-and-still-earn-nothing', '0.92', [
+    { hreflang: 'en', href: `${PRIMARY_ORIGIN}/en/how-to-work-hard-and-still-earn-nothing` },
+    { hreflang: 'pl', href: `${PRIMARY_ORIGIN}/jak-sie-narobic-i-nie-zarobic` },
+    { hreflang: 'x-default', href: `${PRIMARY_ORIGIN}/jak-sie-narobic-i-nie-zarobic` },
+  ]);
   addEnFile('ArkOfFire/en/index.html', '/ArkOfFire/en/', '0.80', [
     { hreflang: 'en', href: `${PRIMARY_ORIGIN}/ArkOfFire/en/` },
     { hreflang: 'pl', href: `${PRIMARY_ORIGIN}/ArkOfFire/pl/` },
