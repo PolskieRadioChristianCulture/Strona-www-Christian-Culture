@@ -962,8 +962,6 @@
             display: flex;
             gap: 16px;
             overflow-x: auto;
-            scroll-snap-type: x mandatory;
-            scroll-behavior: smooth;
             padding: 4px 2px 10px;
             -webkit-overflow-scrolling: touch;
             scrollbar-color: rgba(196, 163, 90, 0.55) #141418;
@@ -982,7 +980,6 @@
         }
         .cc-book-slide {
             flex: 0 0 264px;
-            scroll-snap-align: start;
             background: #141418;
             border: 1px solid rgba(255, 255, 255, 0.12);
             border-radius: 16px;
@@ -1050,9 +1047,6 @@
             margin-top: 2px;
         }
         @media (prefers-reduced-motion: reduce) {
-            .cc-books-track {
-                scroll-behavior: auto;
-            }
             .cc-book-slide:hover,
             .cc-book-slide:focus-visible {
                 transform: none;
@@ -1670,42 +1664,53 @@
     </script>
     <script>
         (function () {
-            var section = document.getElementById('karuzela-ksiazek-autora');
             var track = document.getElementById('ccBooksTrack');
             var prevBtn = document.getElementById('ccBooksPrev');
             var nextBtn = document.getElementById('ccBooksNext');
             var autoBtn = document.getElementById('ccBooksAutoToggle');
-            if (!section || !track || !prevBtn || !nextBtn) return;
+            if (!track || !prevBtn || !nextBtn) return;
 
-            var AUTOPLAY_MS = 3800;
-            var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-            var scrollBehavior = reducedMotion ? 'auto' : 'smooth';
-            var userPaused = !!reducedMotion;
-            var interactionPaused = false;
-            var timerId = null;
+            var originals = Array.prototype.slice.call(track.querySelectorAll('.cc-book-slide'));
+            if (originals.length > 0 && !track.querySelector('[data-clone="true"]')) {
+                var frag = document.createDocumentFragment();
+                originals.forEach(function (card) {
+                    var clone = card.cloneNode(true);
+                    clone.setAttribute('aria-hidden', 'true');
+                    clone.setAttribute('tabindex', '-1');
+                    clone.setAttribute('data-clone', 'true');
+                    frag.appendChild(clone);
+                });
+                track.appendChild(frag);
+            }
+
+            var SPEED_PX_PER_SEC = 42;
+            var userPaused = false;
+            var hoverPaused = false;
+            var focusPaused = false;
+            var touchPaused = false;
+            var loopWidth = 0;
+            var pos = 0;
+            var lastTs = 0;
+            var nudgeAnimId = null;
+
+            function syncMetrics() {
+                var firstClone = track.querySelector('[data-clone="true"]');
+                if (firstClone && firstClone.offsetLeft > 0) {
+                    loopWidth = firstClone.offsetLeft;
+                } else {
+                    loopWidth = track.scrollWidth / 2;
+                }
+            }
+
+            function normalizePos(val) {
+                if (loopWidth <= 0) return Math.max(0, val);
+                var n = val % loopWidth;
+                return n < 0 ? n + loopWidth : n;
+            }
 
             function getStep() {
                 var card = track.querySelector('.cc-book-slide');
                 return card ? (card.offsetWidth + 16) : 280;
-            }
-
-            function moveTrack(direction) {
-                var step = getStep();
-                var maxScroll = Math.max(0, track.scrollWidth - track.clientWidth);
-                if (maxScroll <= 4) return;
-                if (direction < 0) {
-                    if (track.scrollLeft <= 8) {
-                        track.scrollTo({ left: maxScroll, behavior: scrollBehavior });
-                    } else {
-                        track.scrollBy({ left: -step, behavior: scrollBehavior });
-                    }
-                } else {
-                    if (track.scrollLeft >= maxScroll - 8) {
-                        track.scrollTo({ left: 0, behavior: scrollBehavior });
-                    } else {
-                        track.scrollBy({ left: step, behavior: scrollBehavior });
-                    }
-                }
             }
 
             function syncToggleUi() {
@@ -1723,40 +1728,63 @@
                 }
             }
 
-            function stopTimer() {
-                if (timerId !== null) {
-                    clearInterval(timerId);
-                    timerId = null;
+            function nudgeTrack(direction) {
+                syncMetrics();
+                if (loopWidth <= 0) return;
+                if (nudgeAnimId !== null) {
+                    cancelAnimationFrame(nudgeAnimId);
+                    nudgeAnimId = null;
                 }
-            }
+                var step = getStep();
+                var startPos = track.scrollLeft;
+                var delta = direction < 0 ? -step : step;
+                if (startPos + delta < 0) {
+                    startPos += loopWidth;
+                }
+                var duration = 320;
+                var startTs = null;
 
-            function startTimer() {
-                stopTimer();
-                if (userPaused || interactionPaused || document.hidden) return;
-                timerId = setInterval(function () {
-                    if (!userPaused && !interactionPaused && !document.hidden) {
-                        moveTrack(1);
+                function stepFrame(ts) {
+                    if (startTs === null) startTs = ts;
+                    var p = Math.min(1, (ts - startTs) / duration);
+                    var eased = 1 - Math.pow(1 - p, 3);
+                    pos = normalizePos(startPos + delta * eased);
+                    track.scrollLeft = pos;
+                    if (p < 1) {
+                        nudgeAnimId = requestAnimationFrame(stepFrame);
+                    } else {
+                        nudgeAnimId = null;
+                        lastTs = 0;
                     }
-                }, AUTOPLAY_MS);
+                }
+                nudgeAnimId = requestAnimationFrame(stepFrame);
             }
 
-            prevBtn.addEventListener('click', function () {
-                moveTrack(-1);
-                startTimer();
-            });
-            nextBtn.addEventListener('click', function () {
-                moveTrack(1);
-                startTimer();
-            });
+            function tick(ts) {
+                if (loopWidth <= 0) syncMetrics();
+                if (lastTs > 0 && !userPaused && !hoverPaused && !focusPaused && !touchPaused && !document.hidden && nudgeAnimId === null && loopWidth > 0) {
+                    var dt = Math.min(0.05, Math.max(0, (ts - lastTs) / 1000));
+                    if (Math.abs(track.scrollLeft - pos) > 4) {
+                        pos = track.scrollLeft;
+                    }
+                    pos = normalizePos(pos + SPEED_PX_PER_SEC * dt);
+                    track.scrollLeft = pos;
+                } else if (nudgeAnimId === null) {
+                    pos = track.scrollLeft;
+                }
+                lastTs = ts;
+                requestAnimationFrame(tick);
+            }
+
+            prevBtn.addEventListener('click', function () { nudgeTrack(-1); });
+            nextBtn.addEventListener('click', function () { nudgeTrack(1); });
             track.addEventListener('keydown', function (e) {
                 if (e.key === 'ArrowLeft') {
                     e.preventDefault();
-                    moveTrack(-1);
-                    startTimer();
+                    nudgeTrack(-1);
                 } else if (e.key === 'ArrowRight') {
                     e.preventDefault();
-                    moveTrack(1);
-                    startTimer();
+                    nudgeTrack(1);
                 }
             });
 
@@ -1764,55 +1792,47 @@
                 autoBtn.addEventListener('click', function () {
                     userPaused = !userPaused;
                     syncToggleUi();
-                    if (userPaused) {
-                        stopTimer();
-                    } else {
-                        interactionPaused = false;
-                        startTimer();
-                    }
+                    lastTs = 0;
                 });
             }
 
-            section.addEventListener('mouseenter', function () {
-                interactionPaused = true;
-                stopTimer();
+            track.addEventListener('mouseenter', function () { hoverPaused = true; });
+            track.addEventListener('mouseleave', function () {
+                hoverPaused = false;
+                lastTs = 0;
             });
-            section.addEventListener('mouseleave', function () {
-                interactionPaused = false;
-                startTimer();
-            });
-            section.addEventListener('focusin', function () {
-                interactionPaused = true;
-                stopTimer();
-            });
-            section.addEventListener('focusout', function (e) {
-                if (!e.relatedTarget || !section.contains(e.relatedTarget)) {
-                    interactionPaused = false;
-                    startTimer();
+            track.addEventListener('focusin', function () { focusPaused = true; });
+            track.addEventListener('focusout', function (e) {
+                if (!e.relatedTarget || !track.contains(e.relatedTarget)) {
+                    focusPaused = false;
+                    lastTs = 0;
                 }
             });
-            section.addEventListener('touchstart', function () {
-                interactionPaused = true;
-                stopTimer();
+            track.addEventListener('touchstart', function () { touchPaused = true; }, { passive: true });
+            track.addEventListener('touchend', function () {
+                touchPaused = false;
+                lastTs = 0;
             }, { passive: true });
-            section.addEventListener('pointerdown', function () {
-                interactionPaused = true;
-                stopTimer();
+            track.addEventListener('touchcancel', function () {
+                touchPaused = false;
+                lastTs = 0;
             }, { passive: true });
-            section.addEventListener('touchend', function () {
-                interactionPaused = false;
-                startTimer();
+            track.addEventListener('pointerdown', function () { touchPaused = true; }, { passive: true });
+            track.addEventListener('pointerup', function () {
+                touchPaused = false;
+                lastTs = 0;
             }, { passive: true });
-            document.addEventListener('visibilitychange', function () {
-                if (document.hidden) {
-                    stopTimer();
-                } else {
-                    startTimer();
-                }
-            });
+            track.addEventListener('pointercancel', function () {
+                touchPaused = false;
+                lastTs = 0;
+            }, { passive: true });
+            document.addEventListener('visibilitychange', function () { lastTs = 0; });
+            window.addEventListener('resize', syncMetrics);
+            window.addEventListener('load', syncMetrics);
 
+            syncMetrics();
             syncToggleUi();
-            startTimer();
+            requestAnimationFrame(tick);
         })();
     </script>
 
