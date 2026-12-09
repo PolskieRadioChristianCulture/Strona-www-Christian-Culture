@@ -44,7 +44,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - name: Bramka czasu i slotu (Europe/Warsaw — idempotentnie: 06:00–18:59 rano, 19:00–23:59 wieczór)
+      - name: Bramka czasu i slotu (Europe/Warsaw — 06:00–18:59 rano, 19:00–23:59 wieczór)
         id: czas
         run: |
           H=$(TZ=Europe/Warsaw date +%-H)
