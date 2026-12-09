@@ -337,6 +337,48 @@ Disallow: /mission-control/
 Disallow: /api/organizer/
 Disallow: /organizer/private-assets/
 
+User-agent: Perplexity-User
+Allow: /
+Disallow: /admin/
+Disallow: /mission-control/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /admin/
+Disallow: /mission-control/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /admin/
+Disallow: /mission-control/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /admin/
+Disallow: /mission-control/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
+
+User-agent: MistralAI-User
+Allow: /
+Disallow: /admin/
+Disallow: /mission-control/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /admin/
+Disallow: /mission-control/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
+
 User-agent: Applebot
 Allow: /
 Disallow: /admin/
@@ -406,6 +448,7 @@ Sitemap: https://polskieradio.cc/sitemaps/muzyka.xml
 Sitemap: https://polskieradio.cc/sitemaps/video.xml
 Sitemap: https://polskieradio.cc/sitemaps/pages.xml
 Sitemap: https://polskieradio.cc/sitemaps/en.xml
+Sitemap: https://polskieradio.cc/sitemaps/sklep.xml
 
 # ── 4. RSS Feeds & Experimental LLM Context ──
 # RSS Master: https://polskieradio.cc/feed.xml
@@ -515,6 +558,9 @@ export async function buildAllDiscoverySignals() {
   // 7. /sitemaps/pages.xml
   const corePaths = [
     { path: '/organizer', lastmod: '2026-12-07', priority: '0.92', changefreq: 'weekly' },
+    { path: '/sklep', lastmod: '2026-12-09', priority: '0.92', changefreq: 'daily' },
+    { path: '/jak-sie-narobic-i-nie-zarobic', lastmod: '2026-12-09', priority: '0.90', changefreq: 'weekly' },
+    { path: '/ksiazki-autora', lastmod: '2026-12-09', priority: '0.88', changefreq: 'weekly' },
     { path: '/infolinia-nadzieja/', lastmod: '2026-11-25', priority: '0.90', changefreq: 'monthly' },
     { path: '/kartki/', lastmod: '2026-11-25', priority: '0.90', changefreq: 'weekly' },
     { path: '/the-journal', lastmod: '2026-11-04', priority: '0.80', changefreq: 'monthly' },
@@ -655,6 +701,11 @@ export async function buildAllDiscoverySignals() {
     { hreflang: 'en', href: `${PRIMARY_ORIGIN}/aplikacje/en/` },
     { hreflang: 'pl', href: `${PRIMARY_ORIGIN}/aplikacje/` },
     { hreflang: 'x-default', href: `${PRIMARY_ORIGIN}/aplikacje/` },
+  ]);
+  addEnFile('sklep/en/index.html', '/sklep/en', '0.92', [
+    { hreflang: 'en', href: `${PRIMARY_ORIGIN}/sklep/en` },
+    { hreflang: 'pl', href: `${PRIMARY_ORIGIN}/sklep` },
+    { hreflang: 'x-default', href: `${PRIMARY_ORIGIN}/sklep` },
   ]);
   addEnFile('ArkOfFire/en/index.html', '/ArkOfFire/en/', '0.80', [
     { hreflang: 'en', href: `${PRIMARY_ORIGIN}/ArkOfFire/en/` },

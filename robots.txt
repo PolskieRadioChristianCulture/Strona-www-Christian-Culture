@@ -48,6 +48,48 @@ Disallow: /mission-control/
 Disallow: /api/organizer/
 Disallow: /organizer/private-assets/
 
+User-agent: Perplexity-User
+Allow: /
+Disallow: /admin/
+Disallow: /mission-control/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /admin/
+Disallow: /mission-control/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /admin/
+Disallow: /mission-control/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /admin/
+Disallow: /mission-control/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
+
+User-agent: MistralAI-User
+Allow: /
+Disallow: /admin/
+Disallow: /mission-control/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /admin/
+Disallow: /mission-control/
+Disallow: /api/organizer/
+Disallow: /organizer/private-assets/
+
 User-agent: Applebot
 Allow: /
 Disallow: /admin/
@@ -117,6 +159,7 @@ Sitemap: https://polskieradio.cc/sitemaps/muzyka.xml
 Sitemap: https://polskieradio.cc/sitemaps/video.xml
 Sitemap: https://polskieradio.cc/sitemaps/pages.xml
 Sitemap: https://polskieradio.cc/sitemaps/en.xml
+Sitemap: https://polskieradio.cc/sitemaps/sklep.xml
 
 # ── 4. RSS Feeds & Experimental LLM Context ──
 # RSS Master: https://polskieradio.cc/feed.xml
