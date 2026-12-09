@@ -103,11 +103,14 @@
     var st = document.createElement('style');
     st.id = 'cc-er-styles';
     st.textContent = [
-      '.cc-er-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid rgba(255,122,0,.45);background:#FF7A00;color:#fff;font-family:inherit;font-size:.88rem;font-weight:700;cursor:pointer;text-decoration:none;transition:background .15s ease,transform .1s ease;line-height:1.2}',
-      '.cc-er-btn:hover{background:#FF8C33}',
-      '.cc-er-btn:active{background:#E66A00;transform:scale(.99)}',
-      '.cc-er-btn--subtle{background:#18181B;border-color:rgba(196,163,90,.55);color:#F7E7C0}',
-      '.cc-er-btn--subtle:hover{background:#27272A}',
+      '@keyframes ccErPulse{0%,100%{box-shadow:0 0 0 0 rgba(255,122,0,.62),0 6px 20px rgba(255,122,0,.35)}55%{box-shadow:0 0 0 10px rgba(255,122,0,0),0 8px 24px rgba(255,122,0,.45)}}',
+      '@keyframes ccErBell{0%,72%,100%{transform:rotate(0deg) scale(1)}76%{transform:rotate(-16deg) scale(1.12)}80%{transform:rotate(14deg) scale(1.12)}84%{transform:rotate(-12deg) scale(1.08)}88%{transform:rotate(8deg) scale(1.04)}92%{transform:rotate(0deg) scale(1)}}',
+      '.cc-er-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #FFD08A;background:linear-gradient(135deg,#FF7A00 0%,#E65C00 100%);color:#fff;font-family:inherit;font-size:.9rem;font-weight:800;cursor:pointer;text-decoration:none;transition:background .15s ease,transform .12s ease;line-height:1.2;animation:ccErPulse 2.4s ease-in-out infinite;letter-spacing:.01em}',
+      '.cc-er-btn:hover{background:linear-gradient(135deg,#FF8C33 0%,#FF6A00 100%);transform:translateY(-1px)}',
+      '.cc-er-btn:active{background:#E66A00;transform:scale(.98)}',
+      '.cc-er-icon{display:inline-block;transform-origin:top center;animation:ccErBell 3.2s ease-in-out infinite}',
+      '.cc-er-btn--subtle{border-radius:10px;padding:0 14px;font-size:.86rem}',
+      '@media (prefers-reduced-motion:reduce){.cc-er-btn,.cc-er-icon{animation:none !important}}',
       '.cc-er-banner{max-width:980px;margin:20px auto;padding:16px 20px;border-radius:16px;background:linear-gradient(135deg,#18181D 0%,#262015 100%);border:1px solid rgba(196,163,90,.45);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;box-sizing:border-box}',
       '.cc-er-banner-copy{flex:1 1 280px}',
       '.cc-er-banner-kicker{font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#E2CC9A;margin:0 0 4px}',
@@ -236,8 +239,8 @@
     btn.type = 'button';
     btn.className = subtle ? 'cc-er-btn cc-er-btn--subtle' : 'cc-er-btn';
     btn.setAttribute('data-cc-er-bound', book.slug);
-    btn.setAttribute('aria-label', 'Słuchaj ' + book.title + ' jako audiobooka w ElevenReader');
-    btn.textContent = '🎧 Słuchaj (ElevenReader)';
+    btn.setAttribute('aria-label', 'Słuchaj ' + book.title + ' jako audiobooka w ElevenReader za darmo');
+    btn.innerHTML = '<span class="cc-er-icon" aria-hidden="true">🎧</span><span>Słuchaj (Audiobook 0 zł)</span>';
     btn.addEventListener('click', function (ev) {
       ev.preventDefault();
       launchBook(book);
@@ -248,18 +251,30 @@
   function enhancePage() {
     injectStyles();
 
-    // 1. Karty książek i sekcje pobrań (np. /sklep, /ksiazki-autora)
+    // 1. Karty książek, wyróżniona karta Hero książki, karuzela i sekcje pobrań (/sklep, /ksiazki-autora)
     var links = document.querySelectorAll('a[href]');
     links.forEach(function (a) {
       var href = a.getAttribute('href') || '';
-      if (!/\.(pdf|epub)(\?|$|#)/i.test(href)) return;
+      var isFile = /\.(pdf|epub)(\?|$|#)/i.test(href);
       var book = findBookByTextOrHref(href);
       if (!book) return;
-      var container = a.closest('.cc-card-actions, .book-actions, .actions, .cta-row, article, .book-card, .cc-digital-card');
-      if (!container) return;
-      if (container.querySelector('[data-cc-er-bound="' + book.slug + '"]')) return;
-      var actionWrap = container.querySelector('.cc-card-actions, .book-actions, .actions, .cta-row') || container;
-      actionWrap.appendChild(createButton(book, true));
+      // Nie dodawaj przycisku w śródtekstowych linkach w akapitach (np. w opisie kroków darowizny)
+      if (!isFile && a.closest('p, span, li') && !a.closest('.cc-book-cta-row, .cc-card-actions, .book-actions, .cta-row')) return;
+      if (isFile && a.closest('.cc-donation-step')) return;
+
+      var actionWrap = a.closest('.cc-book-cta-row, .cc-card-actions, .book-actions, .book-cta, .actions, .cta-row');
+      var card = a.closest('article, .book-card, .cc-digital-card, .cc-book-slide, .cc-featured-book, .book-feature') || actionWrap;
+      if (!card) return;
+      if (card.querySelector('[data-cc-er-bound="' + book.slug + '"]')) return;
+
+      var host = actionWrap || card.querySelector('.cc-book-cta-row, .cc-card-actions, .book-actions, .book-cta, .actions, .cta-row') || card;
+      var isHeroRow = Boolean(host.classList && host.classList.contains('cc-book-cta-row'));
+      var btn = createButton(book, !isHeroRow);
+      if (isHeroRow && host.children.length >= 1) {
+        host.insertBefore(btn, host.children[1]);
+      } else {
+        host.appendChild(btn);
+      }
     });
 
     // 2. Dedykowana strona pojedynczej książki (np. /jak-sie-narobic-i-nie-zarobic, /pokonac-goliata itd.)
