@@ -403,9 +403,15 @@ summary:focus-visible,
 
 .bcc-manifest p {
   color: var(--muted);
-  max-width: 560px;
+  max-width: 960px;
   margin: 18px auto 0;
   line-height: 1.75;
+}
+
+@media (min-width: 769px) {
+  .bcc-manifest p {
+    white-space: nowrap;
+  }
 }
 
 .bcc-toc-section {
