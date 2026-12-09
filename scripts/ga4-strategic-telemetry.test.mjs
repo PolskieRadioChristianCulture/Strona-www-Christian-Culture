@@ -220,3 +220,31 @@ test('Kontrakty RODO-safe w /sba/studium, /sba, /ai, /newsletter oraz LUMI Messe
   const chatJs = readFileSync('components/cc-global-chat-button.js', 'utf8');
   assert.ok(chatJs.includes("ccTrack('mess_message_sent'"), 'components/cc-global-chat-button.js: brak mess_message_sent');
 });
+
+test('Globalne śledzenie pobrań książek (PDF/EPUB), kliknięć książek, albumu prezentowego i wsparcia (/fundacja)', () => {
+  const { events, clickLink } = createTelemetrySandbox('/sklep');
+  clickLink('/assets/jak-sie-narobic-i-nie-zarobic.pdf', 'produkty-cyfrowe');
+  clickLink('/assets/jak-sie-narobic-i-nie-zarobic.epub', 'produkty-cyfrowe');
+  clickLink('/jak-sie-narobic-i-nie-zarobic', 'sklep-ksiazki');
+  clickLink('https://drive.google.com/drive/folders/1GIUc1GlNmByFBDCmjmJN4PSukewnzYTc', 'prezent');
+  clickLink('/fundacja', 'wsparcie-stopka');
+
+  const pdfDl = events.find((e) => e.name === 'file_download' && e.params.file_extension === 'pdf');
+  assert.ok(pdfDl, 'Brak zdarzenia file_download dla PDF');
+  assert.equal(pdfDl.params.file_name, 'jak-sie-narobic-i-nie-zarobic.pdf');
+  assert.equal(pdfDl.params.content_category, 'ksiazka');
+
+  const epubBookDl = events.find((e) => e.name === 'book_download' && e.params.file_format === 'epub');
+  assert.ok(epubBookDl, 'Brak zdarzenia book_download dla EPUB');
+  assert.equal(epubBookDl.params.book_slug, 'jak-sie-narobic-i-nie-zarobic');
+
+  const bookClick = events.find((e) => e.name === 'book_click');
+  assert.ok(bookClick, 'Brak zdarzenia book_click dla strony książki');
+  assert.equal(bookClick.params.book_slug, 'jak-sie-narobic-i-nie-zarobic');
+
+  const giftDl = events.find((e) => e.name === 'gift_album_download');
+  assert.ok(giftDl, 'Brak zdarzenia gift_album_download dla albumu na Google Drive');
+
+  const fundacjaClick = events.find((e) => e.name === 'donate_click' && e.params.support_method === 'fundacja');
+  assert.ok(fundacjaClick, 'Brak zdarzenia donate_click dla /fundacja');
+});

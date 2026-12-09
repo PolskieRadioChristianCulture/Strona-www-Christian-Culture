@@ -126,7 +126,8 @@
     if (/^\/($|index\.html$|player(\.html|\/|$)|radio(\.html|\/|$)|en\/?$|de\/?$|es\/?$|fr\/?$|uk\/?$|ru\/?$)/.test(p)) return 'radio';
     if (/-live(\.html|\/|$)|^\/(vod|filmy|studio-dobrego-slowa|cctv24|zeworionatv24)(\/|$|\.html)/.test(p)) return 'tv_vod';
     if (/^\/(lumina|tablica|mess|czat|pomogebomoge|ogloszenia|network)(\b|\/|$|\.html|-)/.test(p)) return 'spolecznosc_lumina';
-    if (/^\/(wspieraj|wspieramto|milion|patron|mecenas)(\b|\/|$|\.html|-)/.test(p)) return 'wsparcie';
+    if (/^\/(wspieraj|wspieramto|fundacja|milion|patron|mecenas)(\b|\/|$|\.html|-)/.test(p)) return 'wsparcie';
+    if (/^\/(ksiazki-autora|jak-sie-narobic-i-nie-zarobic|pokonac-goliata|kod|u-boku-diabla|bog-jest-miloscia|prawda-bez-filtra|wioletta|biblioteka|biblioteka-pionierow|the-journal|pobierz|kalendarz)(\/|$|\.html)/i.test(p)) return 'ksiazki';
     if (/^\/(newsletter|wiadomosc-z-nieba|kartki|werset-dnia)(\/|$|\.html)/.test(p)) return 'ewangelizacja';
     if (/^\/aplikacje(\/|$|\.html)/.test(p)) return 'aplikacje';
     if (/^\/(polonia|pl-us|pl-uk|pl-de|pl-fr|pl-ca|pl-au)(\/|$|\.html)/.test(p)) return 'polonia';
@@ -160,6 +161,7 @@
     if (/paypal\.(com|me)/.test(h)) return 'paypal';
     if (/zrzutka\.pl/.test(h)) return 'zrzutka';
     if (/buycoffee\.to|buymeacoffee\.com/.test(h)) return 'buycoffee';
+    if (/fundacja/.test(h)) return 'fundacja';
     if (/milion-gestow/.test(h)) return 'milion_gestow';
     return 'wspieraj';
   }
@@ -583,8 +585,19 @@
     ccTrack('support_view', { page_path: path });
   }
 
-  var DONATE_RE = /\/(wspieraj|wspieramto|milion-gestow)\b|patronite\.pl|paypal\.(com|me)|zrzutka\.pl|revolut\.me|buycoffee\.to|buymeacoffee\.com|tipply\.pl|suppi\.pl/i;
+  var DONATE_RE = /\/(wspieraj|wspieramto|fundacja|milion-gestow)\b|patronite\.pl|paypal\.(com|me)|zrzutka\.pl|revolut\.me|buycoffee\.to|buymeacoffee\.com|tipply\.pl|suppi\.pl/i;
   var SHARE_RE = /facebook\.com\/sharer|twitter\.com\/intent|x\.com\/intent|wa\.me\/\?text|api\.whatsapp\.com\/send\?text|linkedin\.com\/share|t\.me\/share/i;
+  var FILE_DOWNLOAD_RE = /\.(pdf|epub|mobi|mp3|wav|m4a|zip|docx)(\?|$|#)/i;
+  var BOOK_PAGE_RE = /\/(jak-sie-narobic-i-nie-zarobic|pokonac-goliata|kod|u-boku-diabla|bog-jest-miloscia|prawda-bez-filtra|wioletta\/pardon-czy-to-milosc|biblioteka-pionierow|ksiazki-autora|the-journal)(\b|\/|$|\.html)/i;
+
+  function detectDownloadCategory(fileName, ext) {
+    var fn = String(fileName || '').toLowerCase();
+    if (ext === 'epub' || ext === 'mobi' || /(jak-sie-narobic|pokonac-goliata|kod-zrodlowy|u-boku-diabla|bog-jest-miloscia|prawda-bez-filtra|the_call|swiadectwo-ewy|ccn_)/.test(fn)) return 'ksiazka';
+    if (/(biblia|pismo_swiete|ubg)/.test(fn)) return 'biblia';
+    if (/(organizer|blizej-boga|kalendarz|journal|karta_dzienna|14-dniowy)/.test(fn)) return 'do_druku_planer';
+    if (ext === 'mp3' || ext === 'wav' || ext === 'm4a') return 'audio';
+    return 'material_pdf';
+  }
 
   document.addEventListener('click', function (e) {
     recordUserGesture();
@@ -636,6 +649,10 @@
     if (!a) return;
     var href = a.getAttribute('href') || '';
     var place = a.closest('[id]') ? a.closest('[id]').id : '';
+    var linkText = String((a.textContent || '')).replace(/\s+/g, ' ').trim().slice(0, 80);
+    var hasDownloadAttr = typeof a.hasAttribute === 'function' ? a.hasAttribute('download') : false;
+    var giftAlbum = (a.dataset && a.dataset.giftAlbum) || '';
+
     if (/\.apk(\?|$)/i.test(href)) {
       ccTrack('app_apk_download', {
         app_platform: 'android',
@@ -643,10 +660,56 @@
         link_url: a.href,
         place: place || 'download_link'
       });
+    } else if (FILE_DOWNLOAD_RE.test(href) || hasDownloadAttr) {
+      var extMatch = href.match(/\.([a-z0-9]{2,5})(?:\?|#|$)/i);
+      var fileExt = extMatch ? extMatch[1].toLowerCase() : 'file';
+      var cleanPath = String(href).split(/[?#]/)[0];
+      var fileName = cleanPath.split('/').pop() || 'file';
+      var dlCategory = detectDownloadCategory(fileName, fileExt);
+      ccTrack('file_download', {
+        file_name: fileName.slice(0, 100),
+        file_extension: fileExt,
+        content_category: dlCategory,
+        link_url: a.href,
+        link_text: linkText,
+        place: place || 'download_link'
+      });
+      if (dlCategory === 'ksiazka' || dlCategory === 'biblia') {
+        ccTrack('book_download', {
+          book_slug: fileName.replace(/\.[a-z0-9]{2,5}$/i, '').toLowerCase().slice(0, 80),
+          file_format: fileExt,
+          content_category: dlCategory,
+          link_url: a.href,
+          place: place || 'book_download'
+        });
+      }
+    } else if (giftAlbum || /drive\.google\.com\/drive\/folders\//i.test(href)) {
+      var albumName = giftAlbum || 'best_of_cc_2026';
+      ccTrack('file_download', {
+        file_name: albumName,
+        file_extension: 'album',
+        content_category: 'muzyka_prezent',
+        link_url: a.href,
+        link_text: linkText,
+        place: place || 'gift_album'
+      });
+      ccTrack('gift_album_download', {
+        album_id: albumName,
+        link_url: a.href,
+        place: place || 'gift_album'
+      });
     } else if (SHARE_RE.test(href)) {
       ccTrack('share', { method: (href.match(/facebook|twitter|x\.com|whatsapp|wa\.me|linkedin|t\.me/i) || ['link'])[0].toLowerCase() });
     } else if (DONATE_RE.test(href)) {
       ccTrack('donate_click', { link_url: a.href, place: place, support_method: detectSupportMethod(href) });
+    } else if (BOOK_PAGE_RE.test(href)) {
+      var bookMatch = href.match(BOOK_PAGE_RE);
+      ccTrack('book_click', {
+        book_slug: (bookMatch && bookMatch[1] ? bookMatch[1].toLowerCase().replace(/\//g, '_') : 'book').slice(0, 80),
+        link_url: a.href,
+        link_text: linkText,
+        place: place || 'book_link'
+      });
     } else if (/myspreadshop\.(pl|com|de|eu|net)/i.test(href)) {
       ccTrack('shop_outbound_click', { link_url: a.href, place: place || 'shop_link' });
     } else if (/^(tel:|mailto:)|wa\.me\/\d|api\.whatsapp\.com\/send\?phone|m\.me\/|messenger\.com\/t\//i.test(href)) {
