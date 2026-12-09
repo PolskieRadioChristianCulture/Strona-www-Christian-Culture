@@ -237,7 +237,12 @@ export function buildV7EpisodesInventory() {
     '9_1-35': 'Zaraza na Stada, Wrzody oraz Plaga Gradu i Ognia',
     '10_1-29': 'Plaga Szarańczy, Trzy Dni Ciemności oraz Światło w Domach Izraela',
     '11_1-10': 'Zapowiedź Ostatniej Plagi i Różnica Między Egiptem a Izraelem',
-    '12_1-51': 'Pascha PANA, Krew Baranka na Odrzwiach i Wyjście Izraela z Egiptu'
+    '12_1-51': 'Pascha PANA, Krew Baranka na Odrzwiach i Wyjście Izraela z Egiptu',
+    '13_1-22': 'Poświęcenie Pierworodnych, Przaśny Chleb i Słup Obłoku oraz Ognia',
+    '14_1-31': 'Przejście przez Morze Czerwone i Zagłada Wojsk Faraona',
+    '15_1-27': 'Pieśń Mojżesza i Miriam oraz Uzdrowienie Wód Mary w Elim',
+    '16_1-36': 'Manna z Nieba, Przepiórki i Święty Szabat dla PANA',
+    '17_1-16': 'Woda ze Skały na Horebie i Walka z Amalekiem: PAN Moją Chorągwią'
   };
 
   const items = [];
