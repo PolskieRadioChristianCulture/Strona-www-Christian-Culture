@@ -1,0 +1,199 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "JHN",
+  "slug": "jana",
+  "bookName": "Ewangelia według Jana",
+  "shortRef": "J 1",
+  "chapter": 1,
+  "expectedVerseCount": 51,
+  "edition": "bcc-pl",
+  "revision": "0.1.0",
+  "status": "draft",
+  "coverage": "partial",
+  "sourceEditionId": null,
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "approval": null,
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-09",
+  "editorialNotice": "Propozycja robocza wersetów 1–5 z 51, przed niezależną recenzją filologiczną i polonistyczną oraz decyzją L0. Wersety 6–51 są w przygotowaniu.",
+  "verses": [
+    {
+      "id": "JHN.1.1",
+      "number": 1,
+      "text": "Na początku już istniało Słowo. Słowo było z Bogiem i Bogiem było Słowo.",
+      "status": "draft",
+      "sourceRefs": ["original.JHN.1.1"],
+      "variants": ["variant.JHN.1.1.a"],
+      "studyRefs": ["study.logos", "study.en", "study.pros_ton_theon"],
+      "reflectionRefs": ["refl.JHN.1.1-5"]
+    },
+    {
+      "id": "JHN.1.2",
+      "number": 2,
+      "text": "Ono od początku było z Bogiem.",
+      "status": "draft",
+      "sourceRefs": ["original.JHN.1.2"],
+      "variants": [],
+      "studyRefs": ["study.en", "study.pros_ton_theon"],
+      "reflectionRefs": ["refl.JHN.1.1-5"]
+    },
+    {
+      "id": "JHN.1.3",
+      "number": 3,
+      "text": "Wszystko zaistniało przez Nie, a bez Niego nie zaistniało nic z tego, co powstało.",
+      "status": "draft",
+      "sourceRefs": ["original.JHN.1.3"],
+      "variants": ["variant.JHN.1.3.punct"],
+      "studyRefs": ["study.ginomai"],
+      "reflectionRefs": ["refl.JHN.1.1-5"]
+    },
+    {
+      "id": "JHN.1.4",
+      "number": 4,
+      "text": "W Nim było życie, a to życie było światłością ludzi.",
+      "status": "draft",
+      "sourceRefs": ["original.JHN.1.4"],
+      "variants": ["variant.JHN.1.3.punct"],
+      "studyRefs": ["study.zoe", "study.phos"],
+      "reflectionRefs": ["refl.JHN.1.1-5"]
+    },
+    {
+      "id": "JHN.1.5",
+      "number": 5,
+      "text": "Światłość świeci w ciemności, a ciemność jej nie przezwyciężyła.",
+      "status": "draft",
+      "sourceRefs": ["original.JHN.1.5"],
+      "variants": [],
+      "studyRefs": ["study.phos", "study.katalambano"],
+      "reflectionRefs": ["refl.JHN.1.1-5"]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.JHN.1.1",
+      "verseId": "JHN.1.1",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος.",
+      "transliteration": "En archē ēn ho logos, kai ho logos ēn pros ton theon, kai theos ēn ho logos.",
+      "literalGloss": "W początku był/istniał Ten Logos (Słowo), i Ten Logos był ku Bogu / przy Bogu, i Bogiem (co do natury/istoty) był Ten Logos.",
+      "verificationStatus": "do weryfikacji"
+    },
+    {
+      "id": "original.JHN.1.2",
+      "verseId": "JHN.1.2",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "οὗτος ἦν ἐν ἀρχῇ πρὸς τὸν θεόν.",
+      "transliteration": "houtos ēn en archē pros ton theon.",
+      "literalGloss": "Ten był/istniał w początku ku Bogu / z Bogiem.",
+      "verificationStatus": "do weryfikacji"
+    },
+    {
+      "id": "original.JHN.1.3",
+      "verseId": "JHN.1.3",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "πάντα δι’ αὐτοῦ ἐγένετο, καὶ χωρὶς αὐτοῦ ἐγένετο οὐδὲ ἕν ὃ γέγονεν.",
+      "transliteration": "panta di' autou egeneto, kai chōris autou egeneto oude hen ho gegonen.",
+      "literalGloss": "Wszystko przez Niego zaistniało, a bez Niego nie zaistniało ani jedno, co powstało.",
+      "verificationStatus": "do weryfikacji"
+    },
+    {
+      "id": "original.JHN.1.4",
+      "verseId": "JHN.1.4",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐν αὐτῷ ζωὴ ἦν, καὶ ἡ ζωὴ ἦν τὸ φῶς τῶν ἀνθρώπων·",
+      "transliteration": "en autō zōē ēn, kai hē zōē ēn to phōs tōn anthrōpōn;",
+      "literalGloss": "W Nim życie było/istniało, i to życie było światłem ludzi;",
+      "verificationStatus": "do weryfikacji"
+    },
+    {
+      "id": "original.JHN.1.5",
+      "verseId": "JHN.1.5",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ τὸ φῶς ἐν τῇ σκοτίᾳ φαίνει, καὶ ἡ σκοτία αὐτὸ οὐ κατέλαβεν.",
+      "transliteration": "kai to phōs en tē skotia phainei, kai hē skotia auto ou katelaben.",
+      "literalGloss": "i światło w ciemności świeci, a ciemność go nie pochwyciła / nie opanowała / nie pojęła.",
+      "verificationStatus": "do weryfikacji"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.logos",
+      "term": "λόγος (lógos)",
+      "verseRefs": ["JHN.1.1"],
+      "status": "do weryfikacji",
+      "summary": "Słowo, wypowiedź, myśl wyrażona na zewnątrz, rozumny zamysł i objawienie. W prologu Jana oznacza odwieczne Słowo działające w stworzeniu i objawiające Boga (por. Rdz 1)."
+    },
+    {
+      "id": "study.en",
+      "term": "ἦν (ēn — od εἰμί)",
+      "verseRefs": ["JHN.1.1", "JHN.1.2", "JHN.1.4"],
+      "status": "do weryfikacji",
+      "summary": "Czas przeszły niedokonany (imperfectum) czasownika „być” — wyraża trwanie i istnienie już obecne „na początku”, w wyraźnym kontraście do czasownika powstawania w czasie (γίνομαι) w w. 3."
+    },
+    {
+      "id": "study.pros_ton_theon",
+      "term": "πρὸς τὸν θεόν (pròs tòn theón)",
+      "verseRefs": ["JHN.1.1", "JHN.1.2"],
+      "status": "do weryfikacji",
+      "summary": "Przyimek πρός z biernikiem wskazuje nie tylko na współobecność „obok” czy „z” Bogiem, lecz także na żywą relację zwróconą twarzą w twarz ku Bogu Ojcu."
+    },
+    {
+      "id": "study.ginomai",
+      "term": "γίνομαι (gínomai)",
+      "verseRefs": ["JHN.1.3"],
+      "status": "do weryfikacji",
+      "summary": "Stać się, zaistnieć, powstać. Kontrast wobec ἦν: stworzenie ma swój początek przez Słowo; samo Słowo nie „stało się”, lecz „już istniało”."
+    },
+    {
+      "id": "study.zoe",
+      "term": "ζωή (zōḗ)",
+      "verseRefs": ["JHN.1.4"],
+      "status": "do weryfikacji",
+      "summary": "Życie w pełni — zarówno źródło wszelkiego życia biologicznego, jak i życie duchowe oraz wieczne mające swoje źródło w Słowie."
+    },
+    {
+      "id": "study.phos",
+      "term": "φῶς (phō̂s)",
+      "verseRefs": ["JHN.1.4", "JHN.1.5"],
+      "status": "do weryfikacji",
+      "summary": "Światło — w kontekście Jana 1 oznacza Bożą prawdę, objawienie i obecność niosącą życie pośród duchowej ciemności."
+    },
+    {
+      "id": "study.katalambano",
+      "term": "καταλαμβάνω (katalambánō)",
+      "verseRefs": ["JHN.1.5"],
+      "status": "do weryfikacji",
+      "summary": "Czasownik niosący dwa pokrewne odcienie: „pochwycić / opanować / zgasić” albo „uchwycić umysłem / pojąć”. Kontekst decyduje o akcencie (w w. 5 w przekładzie roboczym oddano wymiar triumfu światła: „nie przezwyciężyła”)."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.JHN.1.1.a",
+      "verseId": "JHN.1.1",
+      "title": "Rozróżnienie pomiędzy „ὁ θεός” a bezrodzajnikowym orzecznikiem „θεός”",
+      "note": "Greka zachowuje rozróżnienie między Ojcem (πρὸς τὸν θεόν) a naturą Słowa (θεὸς ἦν ὁ λόγος) bez zrównywania osób i bez osłabiania boskości Słowa."
+    },
+    {
+      "id": "variant.JHN.1.3.punct",
+      "verseId": "JHN.1.3",
+      "title": "Interpunkcja granicy między w. 3 i w. 4 (ὃ γέγονεν)",
+      "note": "W najstarszych rękopisach bez interpunkcji zdanie „co powstało” (ὃ γέγονεν) można łączyć z końcem w. 3 lub z początkiem w. 4 („Co powstało w Nim, było życiem”). Propozycja robocza przyjmuje podział łączący ὃ γέγονεν z w. 3 — do decyzji recenzentów i L0."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.JHN.1.1-5",
+      "verseRange": "1–5",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "W jakiej dziedzinie mojego życia potrzebuję dziś światłości Chrystusa?",
+      "guidance": "Zatrzymaj się na minutę w ciszy. Oddaj Bogu jedną konkretną sprawę, w której dziś potrzebujesz Jego prawdy, pokoju albo jasnego kierunku.",
+      "prayerFocus": "Panie Jezu, Odwieczne Słowo, wnieś Twoje światło tam, gdzie w mojej codzienności jest zmęczenie, niepokój albo brak przejrzystości."
+    }
+  ]
+}
