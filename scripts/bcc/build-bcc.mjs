@@ -42,7 +42,7 @@ const GA4_SNIPPET = `  <script async src="https://www.googletagmanager.com/gtag/
     gtag('config','G-Y4EFTVBPE3',(function(){try{var s=location.search,k='cc_team';if(/[?&]cc_team=1/.test(s))localStorage.setItem(k,'1');if(/[?&]cc_team=0/.test(s))localStorage.removeItem(k);if(localStorage.getItem(k)==='1'||/[?&]in_mcr=1/.test(s)||window.obsstudio)return{traffic_type:'internal'}}catch(e){}return{}})());
   </script><script src="/js/cc-analytics.js?v=20261026_1" defer></script>`;
 
-const BOOK_SVG = `<picture class="bcc-bookart-wrap"><source srcset="/biblia-christian-culture/assets/images/bcc-open-bible.webp?v=20261209_3" type="image/webp" /><img class="bcc-bookart" src="/biblia-christian-culture/assets/images/bcc-open-bible.png?v=20261209_3" alt="Otwarta Biblia w ciepłym świetle" width="960" height="562" style="width:100%;height:auto" decoding="async" fetchpriority="high" /></picture>`;
+const BOOK_SVG = `<picture class="bcc-bookart-wrap"><source srcset="/biblia-christian-culture/assets/images/bcc-open-bible.webp?v=20261209_4" type="image/webp" /><img class="bcc-bookart" src="/biblia-christian-culture/assets/images/bcc-open-bible.png?v=20261209_4" alt="Otwarta Biblia w ciepłym świetle" width="930" height="513" style="width:100%;height:auto" decoding="async" fetchpriority="high" /></picture>`;
 
 function renderHead({ title, description, canonicalPath, robots, jsonLd }) {
   const canonicalUrl = `${CANON_BASE}${canonicalPath}`;
@@ -76,8 +76,8 @@ function renderHead({ title, description, canonicalPath, robots, jsonLd }) {
 ${GA4_SNIPPET}
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
-  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261209_3" />
-  <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261209_3"></script>
+  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261209_4" />
+  <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261209_4"></script>
 </head>`;
 }
 
