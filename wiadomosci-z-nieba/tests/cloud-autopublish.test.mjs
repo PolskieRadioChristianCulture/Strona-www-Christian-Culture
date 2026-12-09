@@ -69,14 +69,23 @@ test('autopublikacja-chmura.mjs: próba poranna i wieczorna działają bez zapis
   assert.match(outEvening, /Próba wieczorna OK: wzn_chat_2026-12-07_evening/);
 });
 
-test('workflow GitHub Actions wzn-autopublikacja-chmura.yml zawiera harmonogram 07:00/19:00 i sekrety', () => {
+test('workflow GitHub Actions wzn-autopublikacja-chmura.yml zawiera harmonogram 07:00/19:00, dogrywki po resecie i auto-odzyskiwanie', () => {
   const wfPath = path.join(REPO_ROOT, '.github', 'workflows', 'wzn-autopublikacja-chmura.yml');
   const yml = fs.readFileSync(wfPath, 'utf8');
   assert.match(yml, /cron:\s*'5,35 5,6 \* \* \*'/);
+  assert.match(yml, /cron:\s*'15 7,8,9,11,14 \* \* \*'/);
   assert.match(yml, /cron:\s*'5,35 17,18 \* \* \*'/);
+  assert.match(yml, /cron:\s*'15 19,20 \* \* \*'/);
+  assert.match(yml, /\$H" -ge 6 \] && \[ "\$H" -le 18/);
+  assert.match(yml, /\$H" -ge 19 \] && \[ "\$H" -le 23/);
   assert.match(yml, /secrets\.FIREBASE_SA_LUMINA/);
   assert.match(yml, /secrets\.CLOUDFLARE_API_TOKEN/);
   assert.match(yml, /secrets\.LUMINA_DEPLOY_KEY/);
   assert.match(yml, /node-version:\s*'24'/);
   assert.match(yml, /TZ=Europe\/Warsaw/);
+
+  const scriptPath = path.join(REPO_ROOT, 'scripts', 'wiadomosci-z-nieba', 'autopublikacja-chmura.mjs');
+  const scriptSrc = fs.readFileSync(scriptPath, 'utf8');
+  assert.match(scriptSrc, /async function runEveningLive[\s\S]*getPost\(`wzn_post_\$\{DATA\}`\)[\s\S]*await runMorningLive\(\)/);
+  assert.match(scriptSrc, /cc-wzn-autopublikacja\.lock/);
 });

@@ -7,11 +7,12 @@ name: WZN Autopublikacja w chmurze (bez PC Dowódcy)
 
 on:
   schedule:
-    # Rano (07:05, 07:35 oraz zapas 08:15 czasu polskiego w CET UTC+1 i CEST UTC+2)
+    # Rano (07:05, 07:35 czasu polskiego w CEST, 06:05, 06:35 w CET) oraz zapasowe dogrywki poranne/dzienne (w tym po resecie Firestore o 09:00 PL)
     - cron: '5,35 5,6 * * *'
-    - cron: '15 7 * * *'
-    # Wieczór (19:05 i zapas 19:35 czasu polskiego w CET UTC+1 i CEST UTC+2)
+    - cron: '15 7,8,9,11,14 * * *'
+    # Wieczór (19:05, 19:35 oraz dogrywka 20:15/21:15 na wypadek opóźnień kolejki GitHub Actions)
     - cron: '5,35 17,18 * * *'
+    - cron: '15 19,20 * * *'
   workflow_dispatch:
     inputs:
       tryb:
@@ -43,7 +44,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - name: Bramka czasu i slotu (Europe/Warsaw — 07:00–09:59 rano, 19:00–20:59 wieczór)
+      - name: Bramka czasu i slotu (Europe/Warsaw — idempotentnie: 06:00–18:59 rano, 19:00–23:59 wieczór)
         id: czas
         run: |
           H=$(TZ=Europe/Warsaw date +%-H)
@@ -57,16 +58,16 @@ jobs:
             fi
             echo "ok=true" >> "$GITHUB_OUTPUT"
             echo "slot=$SLOT" >> "$GITHUB_OUTPUT"
-          elif [ "$H" -ge 7 ] && [ "$H" -le 9 ]; then
+          elif [ "$H" -ge 6 ] && [ "$H" -le 18 ]; then
             echo "ok=true" >> "$GITHUB_OUTPUT"
             echo "slot=morning" >> "$GITHUB_OUTPUT"
-          elif [ "$H" -ge 19 ] && [ "$H" -le 20 ]; then
+          elif [ "$H" -ge 19 ] && [ "$H" -le 23 ]; then
             echo "ok=true" >> "$GITHUB_OUTPUT"
             echo "slot=evening" >> "$GITHUB_OUTPUT"
           else
             echo "ok=false" >> "$GITHUB_OUTPUT"
             echo "slot=none" >> "$GITHUB_OUTPUT"
-            echo "Poza oknem emisji WZN (07–09 lub 19–20 PL, aktualnie $H) — pomijam."
+            echo "Poza oknem emisji WZN (06–23 PL, aktualnie $H) — pomijam."
           fi
 
       - name: Pobierz repozytorium
@@ -88,14 +89,14 @@ jobs:
           npm ci --ignore-scripts
           npm install --no-save --ignore-scripts firebase-admin@13
 
-      - name: Narzędzia WWW (wrangler + Chromium — tylko dla slotu porannego)
-        if: steps.czas.outputs.ok == 'true' && steps.czas.outputs.slot == 'morning'
+      - name: Narzędzia WWW (wrangler + Chromium — także dla wieczornego auto-odzyskiwania poranka)
+        if: steps.czas.outputs.ok == 'true'
         run: |
           npm install -g wrangler@4
           npx playwright install --with-deps chromium
 
-      - name: Git i klucz lumina-repo (tylko dla slotu porannego w trybie produkcja)
-        if: steps.czas.outputs.ok == 'true' && steps.czas.outputs.slot == 'morning'
+      - name: Git i klucz lumina-repo (także dla wieczornego auto-odzyskiwania poranka)
+        if: steps.czas.outputs.ok == 'true'
         env:
           LUMINA_DEPLOY_KEY: ${{ secrets.LUMINA_DEPLOY_KEY }}
         run: |
@@ -116,8 +117,8 @@ jobs:
             fi
           fi
 
-      - name: Cloudflare — przygotowanie tokenu (tylko dla slotu porannego)
-        if: steps.czas.outputs.ok == 'true' && steps.czas.outputs.slot == 'morning'
+      - name: Cloudflare — przygotowanie tokenu (także dla wieczornego auto-odzyskiwania poranka)
+        if: steps.czas.outputs.ok == 'true'
         env:
           CF_TOKEN_RAW: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CF_ACCOUNT_RAW: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -157,3 +158,13 @@ jobs:
           [ "$TRYB" = "produkcja" ] && ARGS+=(--produkcja)
           [ -n "$DATA_WEJSCIE" ] && ARGS+=(--data "$DATA_WEJSCIE")
           node scripts/wiadomosci-z-nieba/autopublikacja-chmura.mjs "${ARGS[@]}"
+
+      - name: Alarm do Mission Control przy błędzie
+        if: failure() && steps.czas.outputs.ok == 'true'
+        env:
+          MISSION_CONTROL_WEBHOOK: ${{ secrets.MISSION_CONTROL_WEBHOOK_URL }}
+        run: |
+          if [ -z "$MISSION_CONTROL_WEBHOOK" ]; then echo "Brak MISSION_CONTROL_WEBHOOK_URL — alarm tylko w GitHub (e-mail o nieudanym przebiegu)."; exit 0; fi
+          payload=$(jq -n --arg ts "$(date -u +%Y-%m-%dT%H:%M:%SZ)" --arg run "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
+            '{agent_id:"CC-WZN-CLOUD", agent_name:"WZN Autopublikacja w chmurze", timestamp:$ts, event_type:"ALARM", status:"FAILED", detail:$run}')
+          curl -sS -X POST -H "Content-Type: application/json" -d "$payload" "$MISSION_CONTROL_WEBHOOK"

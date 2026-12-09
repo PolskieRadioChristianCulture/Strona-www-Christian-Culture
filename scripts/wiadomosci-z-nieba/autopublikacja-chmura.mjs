@@ -52,6 +52,46 @@ const LUSTRO = process.env.CC_LUSTRO_DIR ?? 'C:/Users/czark/Desktop/@ICC/LUMINA'
 const NPX = process.platform === 'win32' ? 'npx.cmd' : 'npx';
 const NPM = process.platform === 'win32' ? 'npm.cmd' : 'npm';
 const DATA_DATE = new Date(`${DATA}T12:00:00Z`);
+const BLOKADA = path.join(os.tmpdir(), 'cc-wzn-autopublikacja.lock');
+
+function acquireProcessLock() {
+  if (!PRODUKCJA) return false;
+  if (fs.existsSync(BLOKADA)) {
+    try {
+      const info = JSON.parse(fs.readFileSync(BLOKADA, 'utf8'));
+      const pid = Number(info?.pid);
+      if (pid && pid !== process.pid) {
+        try {
+          process.kill(pid, 0);
+          throw new Error(`Inna instancja autopublikacji WZN już działa (PID ${pid}, start ${info.startedAt || '?'}).`);
+        } catch (err) {
+          if (err.code !== 'ESRCH' && !String(err.message).includes('już działa')) {
+            throw err;
+          }
+          if (String(err.message).includes('już działa')) throw err;
+        }
+      }
+    } catch (err) {
+      if (String(err.message).includes('już działa')) throw err;
+    }
+  }
+  fs.writeFileSync(BLOKADA, JSON.stringify({ pid: process.pid, slot: SLOT, data: DATA, startedAt: new Date().toISOString() }), 'utf8');
+  return true;
+}
+
+function releaseProcessLock(locked) {
+  if (!locked) return;
+  try {
+    if (fs.existsSync(BLOKADA)) {
+      const info = JSON.parse(fs.readFileSync(BLOKADA, 'utf8'));
+      if (Number(info?.pid) === process.pid) {
+        fs.unlinkSync(BLOKADA);
+      }
+    }
+  } catch {
+    // ignoruj błąd sprzątania blokady
+  }
+}
 
 const TRACKED_WZN_FILES = [
   'wiadomosc-z-nieba/data.json',
@@ -116,40 +156,43 @@ async function fetchJsonWithBrowserFallback(url) {
   }
 }
 
-async function verifyProductionData(expectedDate) {
+async function checkProductionSnapshot(expectedDate) {
   const dataUrl = `${DOMENA}/wiadomosc-z-nieba/data.json`;
   const pageUrl = `${DOMENA}/wiadomosc-z-nieba/`;
-  let lastInfo = '';
+  const [dRes, pRes] = await Promise.all([
+    fetchJsonWithBrowserFallback(dataUrl),
+    fetchJsonWithBrowserFallback(pageUrl),
+  ]);
+  let parsed = null;
+  try {
+    parsed = JSON.parse(dRes.text);
+  } catch {
+    parsed = null;
+  }
+  const dayEntry = Array.isArray(parsed?.tenDays)
+    ? parsed.tenDays.find((d) => d.runDate === expectedDate)
+    : null;
+  const dataOk =
+    dRes.status === 200 &&
+    Array.isArray(parsed?.tenDays) &&
+    parsed.tenDays.length === 10 &&
+    dayEntry?.status === 'PUBLISHED_LIVE';
+  const pageOk = pRes.status === 200 && /Wiadomość z Nieba/i.test(pRes.text);
+  const info = `data.json HTTP ${dRes.status} (${dayEntry ? dayEntry.status : 'brak wpisu'}), strona HTTP ${pRes.status} (${pageOk ? 'OK' : 'BRAK'})`;
+  return { ok: Boolean(dataOk && pageOk), info, dataUrl, pageUrl };
+}
 
+async function verifyProductionData(expectedDate) {
+  let last = { ok: false, info: '', dataUrl: `${DOMENA}/wiadomosc-z-nieba/data.json`, pageUrl: `${DOMENA}/wiadomosc-z-nieba/` };
   for (let attempt = 1; attempt <= 6; attempt++) {
-    const [dRes, pRes] = await Promise.all([
-      fetchJsonWithBrowserFallback(dataUrl),
-      fetchJsonWithBrowserFallback(pageUrl),
-    ]);
-    let parsed = null;
-    try {
-      parsed = JSON.parse(dRes.text);
-    } catch {
-      parsed = null;
+    last = await checkProductionSnapshot(expectedDate);
+    if (last.ok) {
+      return last;
     }
-    const dayEntry = Array.isArray(parsed?.tenDays)
-      ? parsed.tenDays.find((d) => d.runDate === expectedDate)
-      : null;
-    const dataOk =
-      dRes.status === 200 &&
-      Array.isArray(parsed?.tenDays) &&
-      parsed.tenDays.length === 10 &&
-      dayEntry?.status === 'PUBLISHED_LIVE';
-    const pageOk = pRes.status === 200 && /Wiadomość z Nieba/i.test(pRes.text);
-
-    lastInfo = `data.json HTTP ${dRes.status} (${dayEntry ? dayEntry.status : 'brak wpisu'}), strona HTTP ${pRes.status} (${pageOk ? 'OK' : 'BRAK'})`;
-    if (dataOk && pageOk) {
-      return { ok: true, info: lastInfo, dataUrl, pageUrl };
-    }
-    log(`… produkcja jeszcze nieaktualna (próba ${attempt}/6): ${lastInfo}`);
+    log(`… produkcja jeszcze nieaktualna (próba ${attempt}/6): ${last.info}`);
     await wait(15_000);
   }
-  return { ok: false, info: lastInfo, dataUrl, pageUrl };
+  return last;
 }
 
 function mirrorFiles(relPaths) {
@@ -228,9 +271,61 @@ async function runProbe() {
   }
 }
 
+function getChangedWznPaths() {
+  const changedRaw = execFileSync('git', ['status', '--porcelain', '-z', '--', ...TRACKED_WZN_FILES], {
+    cwd: ROOT,
+    encoding: 'utf8',
+    windowsHide: true,
+  });
+  return changedRaw
+    .split('\0')
+    .filter(Boolean)
+    .map((entry) => entry.replace(/^..\s+/, '').trim())
+    .filter(Boolean);
+}
+
+function deployPagesFromCommit(commit) {
+  const deployListRaw = runStep(
+    'lista wdrożeń Pages',
+    NPX,
+    ['--no-install', 'wrangler', 'pages', 'deployment', 'list', '--project-name', PROJEKT, '--environment', 'production', '--json'],
+    { limitMs: 3 * 60_000 }
+  );
+  const jsonStart = deployListRaw.indexOf('[');
+  const deploys = JSON.parse(jsonStart === -1 ? deployListRaw : deployListRaw.slice(jsonStart));
+  const prodSource = deploys[0]?.Source;
+  if (prodSource) {
+    try {
+      git('merge-base', '--is-ancestor', prodSource, commit);
+    } catch {
+      throw new Error(`Produkcja (${prodSource}) nie jest przodkiem ${commit.slice(0, 8)} — wstrzymano wdrożenie.`);
+    }
+  }
+
+  runStep('build-pages-release', 'node', ['scripts/build-pages-release.mjs'], { limitMs: 10 * 60_000 });
+  runStep(
+    'wrangler pages deploy',
+    NPX,
+    ['--no-install', 'wrangler', 'pages', 'deploy', '.pages-release', '--project-name', PROJEKT, '--branch', 'main', '--commit-hash', commit, '--commit-dirty=false'],
+    { limitMs: 15 * 60_000 }
+  );
+}
+
+function pushLuminaRemoteIfPresent() {
+  const remotes = git('remote').split(/\r?\n/);
+  if (remotes.includes('lumina-repo')) {
+    runStep('git push lumina-repo', 'git', ['push', 'lumina-repo', 'HEAD:main'], { limitMs: 5 * 60_000 });
+  }
+}
+
 async function runEveningLive() {
   const cfg = loadWznConfig(ROOT);
   const firestoreClient = createLuminaAdminFirestoreClient(ROOT);
+  const existingPost = await firestoreClient.getPost(`wzn_post_${DATA}`);
+  if (!existingPost?.exists) {
+    log(`⚠️ Brak porannego wpisu wzn_post_${DATA} — uruchamiam automatyczne odzyskanie poranka przed czatem wieczornym...`);
+    await runMorningLive();
+  }
   const res = await broadcastDailyToPublicChat({
     slot: 'evening',
     date: DATA_DATE,
@@ -295,17 +390,8 @@ async function runMorningLive() {
     log(`⚠️ Ostrzeżenie czatu porannego (nie cofa publikacji dnia): ${chatRes.reason || chatRes.status}`);
   }
 
-  // 3. Jeśli pliki publiczne data.json / state uległy zmianie → test → commit → push → build & deploy Pages → lumina-repo
-  const changedRaw = execFileSync('git', ['status', '--porcelain', '-z', '--', ...TRACKED_WZN_FILES], {
-    cwd: ROOT,
-    encoding: 'utf8',
-    windowsHide: true,
-  });
-  const changedPaths = changedRaw
-    .split('\0')
-    .filter(Boolean)
-    .map((entry) => entry.replace(/^..\s+/, '').trim())
-    .filter(Boolean);
+  // 3. Jeśli pliki publiczne data.json / state uległy zmianie → test → commit → rebase w razie wyścigu → push → deploy Pages → lumina-repo
+  let changedPaths = getChangedWznPaths();
   let commit = git('rev-parse', 'HEAD');
 
   if (changedPaths.length > 0) {
@@ -322,41 +408,61 @@ async function runMorningLive() {
     log(`✔ Commit ${commit.slice(0, 8)} (${changedPaths.join(', ')})`);
 
     git('fetch', 'origin', '--quiet');
-    runStep('git push origin', 'git', ['push', 'origin', 'HEAD:main'], { limitMs: 5 * 60_000 });
-
-    const deployListRaw = runStep(
-      'lista wdrożeń Pages',
-      NPX,
-      ['--no-install', 'wrangler', 'pages', 'deployment', 'list', '--project-name', PROJEKT, '--environment', 'production', '--json'],
-      { limitMs: 3 * 60_000 }
-    );
-    const jsonStart = deployListRaw.indexOf('[');
-    const deploys = JSON.parse(jsonStart === -1 ? deployListRaw : deployListRaw.slice(jsonStart));
-    const prodSource = deploys[0]?.Source;
-    if (prodSource) {
+    let needsRebase = false;
+    try {
+      git('merge-base', '--is-ancestor', 'origin/main', 'HEAD');
+    } catch {
+      needsRebase = true;
+    }
+    if (needsRebase) {
+      log('↻ origin/main przesunęło się w trakcie testów — wykonuję bezpieczny rebase...');
       try {
-        git('merge-base', '--is-ancestor', prodSource, commit);
+        git('rebase', 'origin/main');
       } catch {
-        throw new Error(`Produkcja (${prodSource}) nie jest przodkiem ${commit.slice(0, 8)} — wstrzymano wdrożenie.`);
+        try {
+          git('rebase', '--abort');
+        } catch {
+          // ignoruj jeśli brak trwającego rebase
+        }
+        git('reset', '--hard', 'origin/main');
+        syncPublicSiteData({ rootDir: ROOT });
+        changedPaths = getChangedWznPaths();
+        if (changedPaths.length > 0) {
+          git('add', '--', ...changedPaths);
+          execFileSync(
+            'git',
+            ['commit', '--quiet', '-m', `feat(wzn): autopublikacja Wiadomości z Nieba (${DATA})\n\nAutomat chmurowy (07:00 Europe/Warsaw).`],
+            { cwd: ROOT, windowsHide: true }
+          );
+        }
       }
+      commit = git('rev-parse', 'HEAD');
+      log(`✔ Commit po rebase: ${commit.slice(0, 8)}`);
     }
 
-    runStep('build-pages-release', 'node', ['scripts/build-pages-release.mjs'], { limitMs: 10 * 60_000 });
-    runStep(
-      'wrangler pages deploy',
-      NPX,
-      ['--no-install', 'wrangler', 'pages', 'deploy', '.pages-release', '--project-name', PROJEKT, '--branch', 'main', '--commit-hash', commit, '--commit-dirty=false'],
-      { limitMs: 15 * 60_000 }
-    );
-
-    const remotes = git('remote').split(/\r?\n/);
-    if (remotes.includes('lumina-repo')) {
-      runStep('git push lumina-repo', 'git', ['push', 'lumina-repo', 'HEAD:main'], { limitMs: 5 * 60_000 });
+    let pushOk = false;
+    try {
+      git('merge-base', '--is-ancestor', commit, 'origin/main');
+      pushOk = true;
+    } catch {
+      pushOk = false;
     }
+    if (!pushOk) {
+      runStep('git push origin', 'git', ['push', 'origin', 'HEAD:main'], { limitMs: 5 * 60_000 });
+    }
+
+    deployPagesFromCommit(commit);
+    pushLuminaRemoteIfPresent();
     const mirrored = mirrorFiles(changedPaths);
     if (mirrored > 0) log(`✔ Zsynchronizowano do lustra: ${mirrored} plików`);
   } else {
-    log('ℹ️ Pliki wiadomości na WWW są już aktualne na origin/main — pomijam ponowny commit/deploy.');
+    log('ℹ️ Pliki wiadomości na WWW są już aktualne na origin/main — sprawdzam żywą produkcję...');
+    const snap = await checkProductionSnapshot(DATA);
+    if (!snap.ok) {
+      log(`⚠️ Produkcja nie ma jeszcze aktualnego wpisu (${snap.info}) — uruchamiam brakujące wdrożenie Pages...`);
+      deployPagesFromCommit(commit);
+      pushLuminaRemoteIfPresent();
+    }
   }
 
   // 4. Sprawdzenie żywej produkcji
@@ -370,15 +476,20 @@ async function runMorningLive() {
 }
 
 (async () => {
-  log(`🚀 Start WZN Autopublikacja w chmurze | data=${DATA} | slot=${SLOT} | tryb=${PRODUKCJA ? 'PRODUKCJA' : 'PRÓBA'}`);
-  if (!PRODUKCJA) {
-    await runProbe();
-  } else if (SLOT === 'evening') {
-    await runEveningLive();
-  } else {
-    await runMorningLive();
+  const locked = acquireProcessLock();
+  try {
+    log(`🚀 Start WZN Autopublikacja w chmurze | data=${DATA} | slot=${SLOT} | tryb=${PRODUKCJA ? 'PRODUKCJA' : 'PRÓBA'}`);
+    if (!PRODUKCJA) {
+      await runProbe();
+    } else if (SLOT === 'evening') {
+      await runEveningLive();
+    } else {
+      await runMorningLive();
+    }
+    log('✅ Zakończono pomyślnie.');
+  } finally {
+    releaseProcessLock(locked);
   }
-  log('✅ Zakończono pomyślnie.');
 })().catch((err) => {
   console.error('❌ Błąd autopublikacji Wiadomości z Nieba:', err.message);
   process.exit(1);
