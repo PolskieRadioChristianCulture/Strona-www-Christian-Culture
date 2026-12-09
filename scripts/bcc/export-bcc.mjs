@@ -402,6 +402,16 @@ h3 {
   margin: 14px 0 8px;
   break-after: avoid;
 }
+h3.pericope {
+  font-family: "Literata", Georgia, serif;
+  font-weight: 400;
+  font-size: 11.5pt;
+  text-transform: none;
+  letter-spacing: 0;
+  color: #84662D;
+  margin: 14px 0 6px;
+  break-after: avoid;
+}
 .meta-line, .muted-note {
   font-family: "Inter", sans-serif;
   font-size: 8.5pt;

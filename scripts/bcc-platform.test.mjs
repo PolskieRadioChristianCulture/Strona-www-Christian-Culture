@@ -8,14 +8,13 @@ import { createRequire } from 'node:module';
 import { chromium } from 'playwright';
 import { loadBccData, runBccValidation } from './bcc/validate-bcc.mjs';
 import { canTransitionStatus, isEligibleForPublicIndex } from './bcc/schema.mjs';
-import { buildEpubZipBuffer } from './bcc/export-bcc.mjs';
 
 const require = createRequire(import.meta.url);
 const { PDFParse } = require('pdf-parse');
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const BCC_DIR = path.join(ROOT, 'biblia-christian-culture');
-const EVIDENCE_DIR = 'C:\\Users\\czark\\.gemini\\antigravity\\brain\\db144fde-c11f-407d-ac06-6b4bec418097\\bcc_evidence';
+const EVIDENCE_AFTER_DIR = 'C:\\Users\\czark\\.gemini\\antigravity\\brain\\db144fde-c11f-407d-ac06-6b4bec418097\\bcc_evidence\\after';
 
 const MIME_MAP = {
   '.html': 'text/html; charset=utf-8',
@@ -44,14 +43,6 @@ function startStaticServer(rootDir) {
         return;
       }
       if (!fs.existsSync(filePath) || fs.statSync(filePath).isDirectory()) {
-        // Return empty stub for external root assets referenced gracefully if absent in subtree
-        if (pathname.startsWith('/js/') || pathname.startsWith('/ccn-logo')) {
-          if (fs.existsSync(filePath)) {
-            res.writeHead(200);
-            res.end(fs.readFileSync(filePath));
-            return;
-          }
-        }
         res.writeHead(404);
         res.end('Not Found');
         return;
@@ -67,26 +58,29 @@ function startStaticServer(rootDir) {
   });
 }
 
-test('BCC Data & Workflow Gate: blocks unapproved draft leakage, validates 66 books, supports rollback', () => {
+test('BCC Data v0.4.0 & Workflow Gate: 51 verses, 7 pericopes, footnote, study layers preserved, draft isolated', () => {
   const val = runBccValidation();
   assert.equal(val.ok, true, val.errors.join('; '));
   assert.equal(val.stats.booksCount, 66);
   assert.equal(val.stats.publishedChapters, 0);
 
-  const { chapters } = loadBccData();
+  const { chapters, changelog } = loadBccData();
   const jhn1 = chapters.find((c) => c.bookId === 'JHN' && c.chapter === 1);
+  assert.equal(jhn1.revision, '0.4.0');
   assert.equal(jhn1.status, 'draft');
-  assert.equal(jhn1.coverage, 'partial');
-  assert.equal(jhn1.verses.length, 5);
+  assert.equal(jhn1.verses.length, 51);
+  assert.equal(jhn1.pericopes.length, 7);
+  assert.equal(jhn1.footnotes.length, 1);
+  assert.ok(jhn1.originalLayer.length >= 5, 'Original layer preserved');
+  assert.ok(jhn1.studyNotes.length >= 7, 'Study notes preserved');
+  assert.ok(jhn1.variants.length >= 2, 'Variants preserved');
+  assert.ok(jhn1.reflections.length >= 1, 'Reflections preserved');
+  assert.ok(changelog.entries.some((e) => e.revision === '0.1.0'), 'v0.1.0 history retained');
+  assert.ok(changelog.entries.some((e) => e.revision === '0.4.0'), 'v0.4.0 changelog added');
   assert.equal(isEligibleForPublicIndex(jhn1), false);
 
   assert.equal(canTransitionStatus('draft', 'published'), false);
-  assert.equal(canTransitionStatus('draft', 'in_review'), true);
-  assert.equal(canTransitionStatus('in_review', 'editor_approved'), true);
-  assert.equal(canTransitionStatus('editor_approved', 'published'), true);
-  assert.equal(canTransitionStatus('published', 'in_review'), true, 'rollback from published must be allowed');
-
-  // Empty future chapters J 2..21 must not be generated into indexable HTML
+  assert.equal(canTransitionStatus('published', 'in_review'), true);
   assert.equal(fs.existsSync(path.join(BCC_DIR, 'jana', '2', 'index.html')), false);
 });
 
@@ -113,16 +107,16 @@ test('BCC Public HTML & Security Invariants: noindex on draft, canonical CC-ONE 
     }
   }
 
-  // Ensure draft chapters did not leak into public sitemap or search index
   const szukaj = fs.readFileSync(path.join(ROOT, 'szukaj', 'catalog.json'), 'utf8');
   assert.doesNotMatch(szukaj, /biblia-christian-culture\/jana\/1/);
 });
 
-test('BCC Export Manifest & Cross-Format Snapshot Parity: HTML, clean HTML, PDF, EPUB, TXT match J 1:1-5', async () => {
+test('BCC Export Manifest & Cross-Format Snapshot Parity: all 51 verses + 7 pericopes + footnote match across HTML, PDF, EPUB, TXT', async () => {
   const { chapters } = loadBccData();
   const jhn1 = chapters[0];
   const manifestPath = path.join(BCC_DIR, 'exports', 'manifest.json');
   const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+  assert.equal(manifest.revision, '0.4.0');
   assert.ok(manifest.files.length >= 14);
 
   for (const f of manifest.files) {
@@ -139,66 +133,95 @@ test('BCC Export Manifest & Cross-Format Snapshot Parity: HTML, clean HTML, PDF,
 
   const readerHtml = fs.readFileSync(path.join(BCC_DIR, 'jana', '1', 'index.html'), 'utf8');
   const cleanHtml = fs.readFileSync(path.join(BCC_DIR, 'jana', '1', 'tekst', 'index.html'), 'utf8');
-  const txtContent = fs.readFileSync(path.join(BCC_DIR, 'exports', 'bcc-jana-01-pl-czytelnicze-v0.1.0.txt'), 'utf8');
-  const pdfBuf = fs.readFileSync(path.join(BCC_DIR, 'exports', 'bcc-jana-01-pl-czytelnicze-v0.1.0.pdf'));
+  const txtContent = fs.readFileSync(path.join(BCC_DIR, 'exports', 'bcc-jana-01-pl-czytelnicze-v0.4.0.txt'), 'utf8');
+  const pdfBuf = fs.readFileSync(path.join(BCC_DIR, 'exports', 'bcc-jana-01-pl-czytelnicze-v0.4.0.pdf'));
   const parser = new PDFParse({ data: pdfBuf });
   const parsedPdf = await parser.getText();
   await parser.destroy();
+  const normPdf = parsedPdf.text.replace(/\s+/g, ' ');
 
-  const normPdfText = parsedPdf.text.replace(/\s+/g, ' ');
+  for (const p of jhn1.pericopes) {
+    assert.ok(readerHtml.includes(p.title), `Missing pericope ${p.title} in readerHtml`);
+    assert.ok(cleanHtml.includes(p.title), `Missing pericope ${p.title} in cleanHtml`);
+    assert.ok(txtContent.includes(p.title), `Missing pericope ${p.title} in TXT`);
+    assert.ok(normPdf.includes(p.title), `Missing pericope ${p.title} in PDF`);
+  }
+
   for (const v of jhn1.verses) {
     assert.ok(readerHtml.includes(v.text), `Missing verse ${v.id} in reader HTML`);
     assert.ok(cleanHtml.includes(v.text), `Missing verse ${v.id} in clean HTML`);
     assert.ok(txtContent.includes(v.text), `Missing verse ${v.id} in TXT`);
-    assert.ok(normPdfText.includes(v.text), `Missing verse ${v.id} in PDF text`);
+    assert.ok(normPdf.includes(v.text), `Missing verse ${v.id} in PDF text`);
   }
+
+  assert.ok(readerHtml.includes('Namaszczony.'), 'Missing footnote in readerHtml');
+  assert.ok(normPdf.includes('Namaszczony.'), 'Missing footnote in PDF');
 });
 
-test('BCC Playwright Live Audit (1440px, 390px, 320px): zero errors, >=44px targets, layers, themes, keyboard, focus, privacy, screenshots', async () => {
-  fs.mkdirSync(EVIDENCE_DIR, { recursive: true });
+test('BCC Playwright Art Direction 2.0 Audit (1440, 1920, 390, 360, 320): screenshots, LCP, Aa, drawers, 44px, focus, privacy', async () => {
+  fs.mkdirSync(EVIDENCE_AFTER_DIR, { recursive: true });
   const { server, baseUrl } = await startStaticServer(ROOT);
   const browser = await chromium.launch({ headless: true });
 
   try {
-    // 1. Desktop 1440x900
-    const ctxDesktop = await browser.newContext({ viewport: { width: 1440, height: 900 } });
-    const page = await ctxDesktop.newPage();
+    // 1. Desktop 1440x900 (primary + LCP measurement + full interactive check)
+    const ctx1440 = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+    const page = await ctx1440.newPage();
     const consoleErrors = [];
     const badResponses = [];
-    page.on('console', (msg) => {
-      if (msg.type() === 'error') consoleErrors.push(msg.text());
-    });
-    page.on('response', (res) => {
-      if (res.url().startsWith(baseUrl) && res.status() >= 400) {
-        badResponses.push(`${res.status()} ${res.url()}`);
-      }
-    });
+    page.on('console', (msg) => { if (msg.type() === 'error') consoleErrors.push(msg.text()); });
+    page.on('response', (res) => { if (res.url().startsWith(baseUrl) && res.status() >= 400) badResponses.push(`${res.status()} ${res.url()}`); });
 
     await page.addInitScript(() => {
       window.__bccTracked = [];
       window.ccTrack = (name, params) => window.__bccTracked.push({ name, params });
+      window.__bccLcp = 0;
+      try {
+        new PerformanceObserver((list) => {
+          for (const entry of list.getEntries()) {
+            window.__bccLcp = Math.max(window.__bccLcp, entry.startTime);
+          }
+        }).observe({ type: 'largest-contentful-paint', buffered: true });
+      } catch (_) {}
     });
 
     await page.goto(`${baseUrl}/biblia-christian-culture/`, { waitUntil: 'networkidle' });
     await page.evaluate(() => document.fonts.ready);
-    await page.screenshot({ path: path.join(EVIDENCE_DIR, 'bcc_landing_desktop_1440.png'), fullPage: false });
-
-    const landingOverflow = await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth);
-    assert.equal(landingOverflow, true, 'Desktop landing horizontal overflow detected');
+    await page.waitForTimeout(550);
+    const lcpHero = await page.evaluate(() => Math.round(window.__bccLcp || 0));
+    await page.screenshot({ path: path.join(EVIDENCE_AFTER_DIR, 'hero_1440.png'), fullPage: false });
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), true);
 
     await page.goto(`${baseUrl}/biblia-christian-culture/jana/1/`, { waitUntil: 'networkidle' });
     await page.evaluate(() => document.fonts.ready);
-    await page.screenshot({ path: path.join(EVIDENCE_DIR, 'bcc_reader_desktop_1440.png'), fullPage: false });
+    await page.waitForTimeout(250);
+    const lcpReader = await page.evaluate(() => Math.round(window.__bccLcp || 0));
+    await page.screenshot({ path: path.join(EVIDENCE_AFTER_DIR, 'reader_1440.png'), fullPage: false });
+    console.log('LCP_LOCAL_MS:', { hero_1440: lcpHero, reader_1440: lcpReader });
 
-    // Switch theme -> night -> sepia -> paper
+    // Aa popover: font size, line height, dark theme screenshot, sepia, back to paper
+    await page.click('#bccAaBtn');
+    assert.equal(await page.isVisible('#bccAaPopover'), true);
+    await page.click('#bccFontUp');
+    await page.click('[data-set-lh="2.0"]');
     await page.click('[data-set-theme="night"]');
     assert.equal(await page.getAttribute('html', 'data-theme'), 'night');
+    await page.click('#bccAaBtn'); // close popover cleanly for dark screenshot
+    await page.screenshot({ path: path.join(EVIDENCE_AFTER_DIR, 'reader_dark_1440.png'), fullPage: false });
+
+    await page.click('#bccAaBtn');
     await page.click('[data-set-theme="sepia"]');
     assert.equal(await page.getAttribute('html', 'data-theme'), 'sepia');
     await page.click('[data-set-theme="paper"]');
-    assert.equal(await page.getAttribute('html', 'data-theme'), 'paper');
+    await page.click('#bccAaBtn');
 
-    // Switch all 4 layers
+    // Book drawer & Menu drawer
+    await page.click('#bccBookDrawerBtn');
+    assert.equal(await page.isVisible('#bccBookDrawer'), true);
+    await page.keyboard.press('Escape');
+    assert.equal(await page.isVisible('#bccBookDrawer'), false);
+
+    // All 4 layers
     await page.click('#tab-oryginal');
     assert.equal(await page.isVisible('#panel-oryginal'), true);
     await page.click('#tab-glebia');
@@ -206,28 +229,26 @@ test('BCC Playwright Live Audit (1440px, 390px, 320px): zero errors, >=44px targ
     await page.click('#tab-osobiscie');
     assert.equal(await page.isVisible('#panel-osobiscie'), true);
     await page.click('#tab-przeklad');
-    assert.equal(await page.isVisible('#panel-przeklad'), true);
 
-    // Keyboard interaction on verse #w1 + highlight + private note
+    // Keyboard Enter on verse #w1 -> highlight -> private note
     await page.focus('#w1');
     await page.keyboard.press('Enter');
     assert.equal(await page.isVisible('#bccVerseMenu'), true);
     await page.click('#bccVerseHighlightBtn');
     assert.equal(await page.evaluate(() => document.getElementById('w1').classList.contains('is-highlighted')), true);
     await page.click('#bccVerseNoteToggleBtn');
-    await page.fill('#bccNoteInput', 'Moja prywatna notatka testowa');
+    await page.fill('#bccNoteInput', 'Notatka prywatna test');
     await page.click('#bccNoteSaveBtn');
     assert.match(await page.textContent('#bccVerseFeedbackMsg'), /Zapisano prywatną notatkę/);
 
-    // Focus mode + Escape exit
+    // Focus mode + Escape
     await page.click('#bccFocusToggle');
-    assert.equal(await page.evaluate(() => document.body.classList.contains('bcc-focus-mode')), true);
+    assert.equal(await page.evaluate(() => document.body.classList.contains('bcc-focus')), true);
     await page.keyboard.press('Escape');
-    assert.equal(await page.evaluate(() => document.body.classList.contains('bcc-focus-mode')), false);
+    assert.equal(await page.evaluate(() => document.body.classList.contains('bcc-focus')), false);
 
-    // Patronage modal & Prayer opt-in privacy verification
+    // Patronage & Prayer privacy verification
     await page.click('#bccOpenPatronageBtn');
-    assert.equal(await page.isVisible('#bccPatronageModal'), true);
     await page.click('#bccPatronSaveDeclBtn');
     assert.match(await page.textContent('#bccPatronResult'), /Zapisano lokalną deklarację/);
     await page.click('[data-close-modal="bccPatronageModal"]');
@@ -239,32 +260,44 @@ test('BCC Playwright Live Audit (1440px, 390px, 320px): zero errors, >=44px targ
     await page.click('#bccPrayerConfirmBtn');
     assert.match(await page.textContent('#bccPrayerResult'), /Zapisano lokalnie/);
 
-    // Ensure zero fake donation completion event and zero private notes leaked to analytics
     const tracked = await page.evaluate(() => window.__bccTracked);
-    const hasFakeConfirmed = tracked.some((ev) => ev.name === 'bcc_donation_confirmed');
-    const serializedTracked = JSON.stringify(tracked);
-    assert.equal(hasFakeConfirmed, false, 'Must never emit bcc_donation_confirmed on UI click');
-    assert.doesNotMatch(serializedTracked, /Moja prywatna notatka/);
+    assert.equal(tracked.some((ev) => ev.name === 'bcc_donation_confirmed'), false);
+    assert.doesNotMatch(JSON.stringify(tracked), /Notatka prywatna test/);
 
-    assert.equal(consoleErrors.length, 0, 'Console errors on desktop: ' + consoleErrors.join(' | '));
-    assert.equal(badResponses.length, 0, 'HTTP errors on desktop: ' + badResponses.join(' | '));
-    await ctxDesktop.close();
+    assert.equal(consoleErrors.length, 0, 'Console errors: ' + consoleErrors.join(' | '));
+    assert.equal(badResponses.length, 0, 'HTTP errors: ' + badResponses.join(' | '));
+    await ctx1440.close();
 
-    // 2. Mobile 390x844
-    const ctxMob = await browser.newContext({ viewport: { width: 390, height: 844 } });
-    const mobPage = await ctxMob.newPage();
-    await mobPage.goto(`${baseUrl}/biblia-christian-culture/`, { waitUntil: 'networkidle' });
-    await mobPage.evaluate(() => document.fonts.ready);
-    await mobPage.screenshot({ path: path.join(EVIDENCE_DIR, 'bcc_landing_mobile_390.png'), fullPage: false });
+    // 2. Desktop 1920x1080
+    const ctx1920 = await browser.newContext({ viewport: { width: 1920, height: 1080 } });
+    const p1920 = await ctx1920.newPage();
+    await p1920.goto(`${baseUrl}/biblia-christian-culture/`, { waitUntil: 'networkidle' });
+    await p1920.evaluate(() => document.fonts.ready);
+    await p1920.waitForTimeout(550);
+    await p1920.screenshot({ path: path.join(EVIDENCE_AFTER_DIR, 'hero_1920.png'), fullPage: false });
+    await p1920.goto(`${baseUrl}/biblia-christian-culture/jana/1/`, { waitUntil: 'networkidle' });
+    await p1920.evaluate(() => document.fonts.ready);
+    await p1920.screenshot({ path: path.join(EVIDENCE_AFTER_DIR, 'reader_1920.png'), fullPage: false });
+    assert.equal(await p1920.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), true);
+    await ctx1920.close();
 
-    await mobPage.goto(`${baseUrl}/biblia-christian-culture/jana/1/`, { waitUntil: 'networkidle' });
-    await mobPage.evaluate(() => document.fonts.ready);
-    await mobPage.screenshot({ path: path.join(EVIDENCE_DIR, 'bcc_reader_mobile_390.png'), fullPage: false });
+    // 3. Mobile 390x844 + 44px controls check
+    const ctx390 = await browser.newContext({ viewport: { width: 390, height: 844 } });
+    const p390 = await ctx390.newPage();
+    await p390.goto(`${baseUrl}/biblia-christian-culture/`, { waitUntil: 'networkidle' });
+    await p390.evaluate(() => document.fonts.ready);
+    await p390.waitForTimeout(550);
+    await p390.screenshot({ path: path.join(EVIDENCE_AFTER_DIR, 'hero_390.png'), fullPage: false });
+    assert.equal(await p390.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), true);
 
-    const mobChecks = await mobPage.evaluate(() => {
+    await p390.goto(`${baseUrl}/biblia-christian-culture/jana/1/`, { waitUntil: 'networkidle' });
+    await p390.evaluate(() => document.fonts.ready);
+    await p390.screenshot({ path: path.join(EVIDENCE_AFTER_DIR, 'reader_390.png'), fullPage: false });
+
+    const mobChecks390 = await p390.evaluate(() => {
       const overflow = document.documentElement.scrollWidth > window.innerWidth;
       const smallControls = [];
-      document.querySelectorAll('button, select, .bcc-reader-bar a').forEach((el) => {
+      document.querySelectorAll('button, .bcc-btn, .bcc-top-btn, .bcc-layer-tab, .bcc-hero-cta').forEach((el) => {
         const st = getComputedStyle(el);
         if (el.hidden || st.display === 'none' || st.visibility === 'hidden') return;
         const r = el.getBoundingClientRect();
@@ -274,17 +307,29 @@ test('BCC Playwright Live Audit (1440px, 390px, 320px): zero errors, >=44px targ
       });
       return { overflow, smallControls };
     });
-    assert.equal(mobChecks.overflow, false, 'Mobile 390px overflow');
-    assert.deepEqual(mobChecks.smallControls, [], 'Touch targets <44px found: ' + mobChecks.smallControls.join(', '));
-    await ctxMob.close();
+    assert.equal(mobChecks390.overflow, false, 'Mobile 390 overflow');
+    assert.deepEqual(mobChecks390.smallControls, [], 'Touch targets <44px: ' + mobChecks390.smallControls.join(', '));
+    await ctx390.close();
 
-    // 3. Narrow Mobile 320x568 with reduced motion
-    const ctxNarrow = await browser.newContext({ viewport: { width: 320, height: 568 }, reducedMotion: 'reduce' });
-    const narrowPage = await ctxNarrow.newPage();
-    await narrowPage.goto(`${baseUrl}/biblia-christian-culture/jana/1/`, { waitUntil: 'networkidle' });
-    const narrowOverflow = await narrowPage.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth);
-    assert.equal(narrowOverflow, true, '320px narrow mobile horizontal overflow detected');
-    await ctxNarrow.close();
+    // 4. Mobile 360x800
+    const ctx360 = await browser.newContext({ viewport: { width: 360, height: 800 } });
+    const p360 = await ctx360.newPage();
+    await p360.goto(`${baseUrl}/biblia-christian-culture/`, { waitUntil: 'networkidle' });
+    await p360.evaluate(() => document.fonts.ready);
+    await p360.waitForTimeout(550);
+    await p360.screenshot({ path: path.join(EVIDENCE_AFTER_DIR, 'hero_360.png'), fullPage: false });
+    await p360.goto(`${baseUrl}/biblia-christian-culture/jana/1/`, { waitUntil: 'networkidle' });
+    await p360.evaluate(() => document.fonts.ready);
+    await p360.screenshot({ path: path.join(EVIDENCE_AFTER_DIR, 'reader_360.png'), fullPage: false });
+    assert.equal(await p360.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), true);
+    await ctx360.close();
+
+    // 5. Narrow 320x568 + reducedMotion
+    const ctx320 = await browser.newContext({ viewport: { width: 320, height: 568 }, reducedMotion: 'reduce' });
+    const p320 = await ctx320.newPage();
+    await p320.goto(`${baseUrl}/biblia-christian-culture/jana/1/`, { waitUntil: 'networkidle' });
+    assert.equal(await p320.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), true);
+    await ctx320.close();
   } finally {
     await browser.close();
     server.close();

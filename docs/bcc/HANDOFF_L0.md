@@ -1,56 +1,76 @@
-# BIBLIA CHRISTIAN CULTURE (BCC) — RAPORT ODBIORCZY I HANDOFF L0
+# BIBLIA CHRISTIAN CULTURE (BCC) — RAPORT ODBIORCZY I HANDOFF L0 (`Art Direction 2.0 — Światło w ciszy`, `v0.4.0`)
 
 - **Gałąź robocza:** `feat/bcc-platform` (bazuje na `origin/main` `5deeffc5`)
 - **Worktree:** `C:\Users\czark\Christian_Culture_Projekty\polskieradio-bcc-platform`
 - **Podgląd Cloudflare Pages (nieprodukcyjny, `noindex, nofollow`):** `https://feat-bcc-platform.polskieradio.pages.dev/biblia-christian-culture/`
-- **Koszty dodatkowe:** **0 zł (ZERO COST)** — wykorzystano lokalne fonty SIL OFL 1.1 (`Literata`, `Inter`, `Noto Serif`, `Noto Serif Hebrew`), Playwright Chromium, Node/sharp, OpenJDK 21 + W3C EPUBCheck v5.4.0 oraz istniejącą infrastrukturę CC-ONE.
+- **Pull Request:** `https://github.com/PolskieRadioChristianCulture/Strona-www-Christian-Culture/pull/11`
+- **Status wydania:** `draft` (`reviewStatus: "pending"`, `X-Robots-Tag: noindex, nofollow`) — **BEZ merge do `main` i BEZ wdrożenia produkcyjnego** do czasu akceptacji wizualnej L0.
+- **Koszty dodatkowe:** **0 zł (ZERO COST)** — lokalne fonty SIL OFL 1.1 (`Literata`, `Inter`, `Noto Serif`, `Noto Serif Hebrew`), Playwright Chromium, Node/sharp, OpenJDK 21 + W3C EPUBCheck v5.4.0 oraz istniejąca infrastruktura CC-ONE.
 
 ---
 
-## 1. Macierz odbioru (Sekcja 11)
+## 1. Kierunek wizualny 2.0 (`Światło w ciszy`) — porównanie „Przed” i „Po”
+
+Zgodnie z `BCC_REDESIGN_ANTIGRAVITY.md` oraz `BCC_KINOWA_MAKIETA.html` warstwa wizualna została przeprojektowana z układu kartowo-nawigacyjnego na edytorską przestrzeń książkową o wysokiej ciszy wizualnej:
+
+| Obszar | Przed (`v0.1.0`) | Po (`v0.4.0 — Światło w ciszy`) |
+|---|---|---|
+| **Strona główna (`/biblia-christian-culture/`)** | Jasny ekran startowy z siatką kart i rozbudowaną nawigacją | Kinowa scena otwarcia (`#0F100E`) z ciepłym blaskiem (`#84662D`), otwartą księgą SVG, jednym CTA `Otwórz Biblię →`, spokojnym manifestem na papierze alabastrowym (`#F7F4ED`) i sekcją Ewangelii wg Jana `01` |
+| **Czytelnia (`/jana/1/`)** | Wielopanelowy widok ze stałym lewym panelem, banerem ostrzegawczym i kilkunastoma widocznymi naraz przyciskami | Czysta kolumna tekstu (`640px`), jedno dyskretne okno górne (`BCC · Ewangelia Jana / 1 ▾`, `Aa`, `Skupienie`, `Słuchaj`, `Menu`), brak krzykliwych banerów, zakładki `Przekład / Oryginał / Głębia / Osobiście` |
+| **Treść J 1** | Wersja `0.1.0` (wersety 1–5) | Pełny rozdział z `BCC_Ewangelia_Jana_01_v0.4.0.md`: **51 wersetów**, **7 śródtytułów perykop**, **przypis `[1]`** (*Chrystus (gr. Christos) — Namaszczony.*) bez ingerencji w brzmienie przekładu, z zachowaniem warstw studyjnych (`originalLayer`, `studyNotes`, `variants`, `reflections`) i historii `v0.1.0` |
+| **Motywy i kontrast WCAG AA** | Standardowy motyw jasny | 3 zestrojone motywy (`Jasny` `#F7F4ED`, `Sepia` `#EFE7D8`, `Ciemny` `#141513` bez migotania przy przełączeniu) o zmierzonym kontraście ≥ 4.5:1 |
+
+---
+
+## 2. Macierz odbioru i wyniki weryfikacji
 
 | Obszar | Status | Zweryfikowany dowód |
 |---|---|---|
-| **Routing i brak regresji** | **PASS** | `/biblia-christian-culture/`, `/jana/`, `/jana/1/`, `/jana/1/tekst/`, `/metodologia/`, `/postepy/`, `/historia-zmian/`, `/wspolpraca/`, `/zglos-uwage/`, reguły w `_redirects` i `_headers` (`noindex, nofollow`). Nieopublikowane rozdziały J 2–21 nie mają pustych stron HTML. |
-| **Widok (1440px, 390px, 320px, A11y)** | **PASS** | Test Playwright `scripts/bcc-platform.test.mjs`: `0` błędów konsoli, `0` błędów sieci, `scrollWidth <= innerWidth` przy `1440×900`, `390×844` i `320×568` (w tym `reduced-motion`), wszystkie kontrolki `≥ 44×44 px`, działają motywy `Jasny`/`Sepia`/`Ciemny`, wszystkie 4 warstwy (`Przekład`, `Oryginał`, `Głębia`, `Osobiście`), obsługa klawiaturą (`Enter`) i `Tryb skupienia`. |
-| **Spójność tekstu (Jedno źródło)** | **PASS** | Dane w `data/bcc/chapters/JHN/001.json` (wersety 1–5) porównane automatycznie ze stroną WWW, czystym HTML `/tekst/`, plikami TXT oraz wyodrębnionym tekstem PDF (`pdf-parse`). Brak wycieku wersetów 6–51. |
-| **Eksporty + EPUBCheck + Fixture** | **PASS** | Wszystkie 14 eksportów z `biblia-christian-culture/exports/manifest.json` mają zgodny rozmiar i SHA-256. W3C **EPUBCheck v5.4.0** zwrócił **PASS** (0 błędów) dla wszystkich 4 oficjalnych plików EPUB 3.0 oraz dla syntetycznej 2-rozdziałowej księgi testowej z polskimi znakami, greką politoniczną i hebrajskim RTL (`tests/bcc-export-fixture.test.mjs`). |
-| **Odsłuch WWW (Web Speech API)** | **PASS** | Zaimplementowany w `js/bcc-reader.js` (zero autoplay, start od wybranego wersetu, podświetlanie aktywnego wersetu, wybór głosu PL, tempo, pauza/stop, fallback do ElevenReader/TXT przy braku głosu). |
-| **Odsłuch ElevenReader (Android / iOS / WWW)** | **BLOCKED (weryfikacja ręczna na urządzeniach)** | Dokumentacja `elevenreader.io` / `elevenlabs.io/docs` potwierdza brak publicznego custom URI deep-linku; wdrożono uczciwy modal udostępniania EPUB (Web Share API) + kopiowania `/jana/1/tekst/` („Paste a link”). Osobisty test na fizycznym Androidzie i iOS pozostaje `BLOCKED` po stronie sprzętu. |
-| **Misja i prywatność** | **PASS** | Sekcja „Pomóż nieść Słowo dalej” pod rozdziałem i na stronach księgi/projektu; patronat rozdziału/księgi/projektu z wyraźnym statusem lokalnej deklaracji (zero wpływu na tekst, zero statusu fundacji tam gdzie go brak), `/wspieramto?campaign=bcc_launch&book=JHN&chapter=1&edition=bcc-pl` bez PII w URL, modlitwa dostępna bez logowania i zgody wymuszonej wyłącznie przy opcjonalnym przypomnieniu lokalnym, zero paywalla. |
-| **Integracje CC-ONE i PWA/Offline** | **PASS** | Rejestracja w `services/cc-one/app-registry.js` (`CC_ONE_MODULES`), integracja `CCIdentity` i `CCAnalyticsMC`, dyskretne menu `Więcej CC`, Service Worker `biblia-christian-culture/sw.js` (wyklucza `/api/*`, autoryzację i formularz uwag). |
-| **Analityka GA4** | **PASS** | Zdarzenia `bcc_chapter_view`, `bcc_export`, `bcc_listen_click`, `bcc_share`, `bcc_patronage_click`, `bcc_support_click` sprawdzone szpiegiem w Playwright: brak duplikatów, brak prywatnych notatek/intencji modlitewnych, brak fałszywego `bcc_donation_confirmed` po kliknięciu. |
-| **Bezpieczeństwo i testy repozytorium** | **PASS (z uwagą bazową)** | `bcc-platform` + `bcc-export-fixture`: **5/5 PASS**; `test:guardian`: **0 naruszeń**; `test:mobile-premium`: **25/25 PASS**; `ga-internal-traffic` + `cc-release-files`: **14/14 PASS**; `test:cc-regression`: **941/942 PASS, 0 FAIL (1 skipped)**. W `test:cc-one` zaliczono **50/51** (0 dryfu w plikach BCC; 1 błąd bazowy pochodzi z 5 istniejących wcześniej plików na `origin/main` poza zakresem tego PR). |
+| **Spójność danych i brzmienia (`v0.4.0`)** | **PASS** | `node scripts/bcc/validate-bcc.mjs` (`ok: true`) + test `BCC Data v0.4.0 & Workflow Gate`: dokładnie 51 wersetów, 7 perykop, przypis `[1]`, zachowane warstwy studyjne, status `draft`. |
+| **Routing, nagłówki i bezpieczeństwo** | **PASS** | 9 tras HTML (`/biblia-christian-culture/`, `/jana/`, `/jana/1/`, `/jana/1/tekst/`, `/metodologia/`, `/postepy/`, `/historia-zmian/`, `/wspolpraca/`, `/zglos-uwage/`), `_redirects`, `_headers` (`X-Robots-Tag: noindex, nofollow`), brak wycieku Mission Control. |
+| **Audyt Playwright (5 viewportów + A11y + LCP)** | **PASS** | `scripts/bcc-platform.test.mjs`: zrzuty i brak poziomego overflow (`scrollWidth <= innerWidth`), `0` błędów konsoli i sieci przy **`1440×900`**, **`1920×1080`**, **`390×844`**, **`360×800`** oraz **`320×568`** (`prefers-reduced-motion: reduce`), dotyk `≥ 44×44 px`, motyw `Ciemny` (`#141513`), panel `Aa`, `Tryb skupienia`, wszystkie 4 warstwy i `Menu`. Zmierzone lokalne **LCP**: `hero_1440 = 296 ms`, `reader_1440 = 168 ms`. |
+| **Eksporty + W3C EPUBCheck v5.4.0 + Fixture** | **PASS** | 14 plików `v0.4.0` (PDF A5/A4, EPUB 3, TXT, `manifest.json` z SHA-256) zgodne co do 51 wersetów, 7 perykop (`h3.pericope` bez wymuszonych wersalików w PDF) i przypisu `[1]`. Wszystkie 4 oficjalne pliki `.epub` oraz syntetyczna księga `tests/bcc-export-fixture.test.mjs` przeszły **W3C EPUBCheck v5.4.0** z wynikiem **`0 fatals / 0 errors / 0 warnings`**. |
+| **Odsłuch WWW (Web Speech API)** | **PASS** | Zaimplementowany w `biblia-christian-culture/js/bcc-reader.js` (zero autoplay, start od wybranego wersetu, podświetlanie aktywnego wersetu, wybór głosu PL, tempo, pauza/stop, fallback do ElevenReader/TXT). |
+| **Odsłuch ElevenReader (Android / iOS)** | **BLOCKED (weryfikacja ręczna na urządzeniach)** | Wdrożono uczciwy modal udostępniania EPUB (Web Share API) + kopiowania `/jana/1/tekst/` („Paste a link”). Osobisty test na fizycznym telefonie Android i iOS pozostaje `BLOCKED` po stronie sprzętu. |
+| **Analityka GA4, CC-ONE i prywatność** | **PASS** | Abutment `cc-analytics.js?v=20261026_1`, `cc-core.js?v=20261128_ccone1` (`data-cc-one="1"`), `cc-identity-core.js?v=20261128_ccone1`. Modlitwa i notatki bez paywalla i bez wysyłania treści prywatnych do GA4. |
+| **Testy całego repozytorium** | **PASS (z jawną uwagą bazową `origin/main`)** | `bcc-platform` + `bcc-export-fixture`: **5/5 PASS**; `test:guardian`: **0 naruszeń** (284 HTML, 146 JS); `test:mobile-premium`: **25/25 PASS**; `ga-internal-traffic` + `cc-release-files`: **14/14 PASS**; `test:cc-regression`: **941/942 PASS, 0 FAIL (1 skipped)**. W `test:cc-one`: **50/51 PASS** — **0 dryfów w plikach BCC**; 1 błąd pochodzi z 6 istniejących wcześniej dryfów `?v=` w 5 niepowiązanych plikach na `origin/main` (`dobrze-ze-jestes/index.html`, `organizer/index.html`, `sklep/en/index.html`, `jak-sie-narobic-i-nie-zarobic.html`, `en/how-to-work-hard-and-still-earn-nothing.html`), których celowo nie modyfikowano w tym PR. |
 
 ---
 
-## 2. Jak dodać kolejny rozdział lub księgę
-1. Utwórz lub zaktualizuj kanoniczny plik JSON rozdziału w `data/bcc/chapters/<BOOK_ID>/<NNN>.json` (np. `001.json` dla J 1 — uzupełniając `verses`, `originalLayer`, `studyNotes`, `variants`, `reflections` oraz zachowując `coverage: "partial"`, jeśli `verses.length < expectedVerseCount`).
-2. Dopisz wpis w `data/bcc/changelog.json` (poprzednie brzmienie, nowe brzmienie, powód, autor/recenzent).
-3. Zweryfikuj model danych i spójność:
+## 3. Lista zmienionych obszarów (`origin/main..HEAD`)
+
+- `_headers`, `_redirects` — reguły `noindex, nofollow` i czysty routing podglądu BCC.
+- `biblia-christian-culture/NOTICE`, `manifest.webmanifest`, `sw.js`, `assets/fonts/*` — lokalne fonty SIL OFL 1.1 (19 plików WOFF2 + CSS), PWA offline bez cache’owania API/auth.
+- `biblia-christian-culture/css/bcc.css`, `biblia-christian-culture/js/bcc-reader.js` — kierunek wizualny 2.0 (`Światło w ciszy`), 3 motywy, panel `Aa`, fokus, 4 warstwy, Web Speech, modal ElevenReader, notatki lokalne.
+- `biblia-christian-culture/**/index.html` (9 stron HTML) oraz `biblia-christian-culture/exports/*` (14 plików `v0.4.0` + `manifest.json`).
+- `data/bcc/books.json`, `sources.json`, `changelog.json`, `chapters/JHN/001.json`, `data/bcc/promo/*` — kanoniczne dane `v0.4.0` (51 wersetów, 7 perykop, przypis `[1]`) oraz pakiety promocyjne `v0.1.0` i `v0.4.0`.
+- `scripts/bcc/*` (`schema.mjs`, `validate-bcc.mjs`, `export-bcc.mjs`, `generate-promo-pack.mjs`, `build-bcc.mjs`), `scripts/bcc-platform.test.mjs`, `tests/bcc-export-fixture.test.mjs`.
+- `services/cc-one/app-registry.js` — rejestracja modułu BCC w `CC_ONE_MODULES`.
+- `docs/bcc/AUDIT_AND_ARCHITECTURE.md`, `docs/bcc/HANDOFF_L0.md`.
+
+---
+
+## 4. Jak dodać kolejny rozdział lub księgę
+
+1. Utwórz lub zaktualizuj kanoniczny plik JSON rozdziału w `data/bcc/chapters/<BOOK_ID>/<NNN>.json`.
+2. Dopisz wpis w `data/bcc/changelog.json`.
+3. Zweryfikuj dane i przebuduj artefakty:
    ```powershell
    node scripts/bcc/validate-bcc.mjs
-   ```
-4. Przebuduj eksporty atomowe (PDF A5/A4, EPUB 3 z EPUBCheck, TXT i `manifest.json`), pakiet promocyjny i statyczne strony WWW:
-   ```powershell
    node scripts/bcc/export-bcc.mjs
    node scripts/bcc/generate-promo-pack.mjs
    node scripts/bcc/build-bcc.mjs
-   ```
-5. Uruchom testy:
-   ```powershell
    node --test scripts/bcc-platform.test.mjs tests/bcc-export-fixture.test.mjs
    ```
 
-## 3. Publikacja kontrolowana (po decyzji L0) i Rollback
-- **Promocja `draft` → `published`:** wymaga najpierw przejścia przez `in_review` → `editor_approved` → `published` w JSON rozdziału, uzupełnienia obiektu `approval: { "approvedBy": "Cezary Rogowski (L0)", "approvedAt": "YYYY-MM-DD" }` oraz ustawienia `reviewStatus: "verified"` (lub jawnego `allowUnreviewedPublication: true`). Dopiero wtedy `build-bcc.mjs` przełączy `<meta name="robots">` na `index, follow`, a po osobnym kroku L0 można usunąć `X-Robots-Tag: noindex, nofollow` z `_headers` oraz dopisać opublikowane rozdziały do sitemap/wyszukiwarki CC.
-- **Plan wycofania (Rollback):**
-  1. Wycofanie konkretnego rozdziału w danych: przywrócenie poprzedniego `revision` z historii Git + ustawienie `status: "in_review"` i ponowne uruchomienie `build-bcc.mjs` i `export-bcc.mjs`.
-  2. Wycofanie całej gałęzi/PR: `git revert <commit_merge>` na `main`, budowa czystego `.pages-release` (`node scripts/build-pages-release.mjs`) i ponowne wdrożenie `wrangler pages deploy` na `main`.
+---
 
-## 4. Decyzje otwarte wymagające akceptacji L0 przed publikacją na `main`
-1. Wybór ostatecznej podstawy tekstualnej (`data/bcc/sources.json`: np. SBLGNT / WLC-OSHB / Textus Receptus) oraz akceptacja treści atrybucji w `biblia-christian-culture/NOTICE`.
-2. Zatwierdzenie treści pierwszego fragmentu Ewangelii Jana 1:1–5 oraz wskazanie niezależnych recenzentów.
-3. Ustalenie docelowej licencji przekładu i materiałów studyjnych BCC.
-4. Zatwierdzenie reguł patronatu (wielość vs wyłączność patronów na rozdział/księgę) oraz weryfikacja docelowych linków wsparcia.
-5. Zgoda na merge PR na `main` i zdjęcie `noindex` po zakończeniu etapu podglądu roboczego.
+## 5. Uczciwe luki / blokery oraz decyzje L0 przed merge do `main`
+
+1. **Test fizyczny ElevenReader (Android / iOS):** `BLOCKED` po stronie sprzętu (brak fizycznego urządzenia z aplikacją ElevenReader w automatyzacji — działa modal eksportu EPUB + kopiowania czystego tekstu `/jana/1/tekst/`).
+2. **Pre-existing `?v=` drift w `origin/main`:** 5 niepowiązanych plików w głównym repozytorium ma rozbieżności wersji skryptów sprzed tego PR (nie ruszane, żeby utrzymać czysty zakres zmian).
+3. **Decyzje L0 przed publikacją na `main`:**
+   - Akceptacja kierunku wizualnego 2.0 (`Światło w ciszy`) na podglądzie `feat-bcc-platform.polskieradio.pages.dev`.
+   - Zatwierdzenie lub wskazanie recenzenta dla pełnego rozdziału `Jana 1 (v0.4.0)` i przejście workflow `draft → in_review → editor_approved → published`.
+   - Wybór ostatecznej podstawy tekstualnej w `data/bcc/sources.json`, docelowej licencji oraz reguł patronatu.
+   - Świadome zdjęcie `noindex` i wykonanie osobnego merge na `main` po zielonym świetle L0.

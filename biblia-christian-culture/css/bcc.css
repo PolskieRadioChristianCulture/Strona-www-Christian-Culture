@@ -71,7 +71,6 @@ body {
   line-height: 1.65;
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
-  transition: background-color 220ms ease, color 220ms ease;
 }
 
 button,
@@ -1028,9 +1027,16 @@ body.bcc-focus .bcc-reader {
     padding: 14px 6vw;
   }
   .bcc-brand {
-    font-size: 17px;
+    font-size: 16px;
+    white-space: nowrap;
   }
   .bcc-brand-tag {
+    display: none;
+  }
+  .bcc-navlinks {
+    gap: 4px;
+  }
+  .bcc-navlinks a[href="#manifest"] {
     display: none;
   }
   .bcc-manifest {
