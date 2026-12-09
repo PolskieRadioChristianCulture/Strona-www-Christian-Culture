@@ -360,7 +360,7 @@ const menuItems = [
     title: "Książka: Jak się narobić i nie zarobić? — Cezary Rogowski (NOWOŚĆ • Czytaj online, PDF i EPUB)",
     category: "Media i treści",
     url: "https://polskieradio.cc/jak-sie-narobic-i-nie-zarobic",
-    description: "Czyli rzecz o tym, co odbiera Ci sukces (wydanie 2026: 8 części, 48 rozdziałów). Czytaj online z lektorem lub pobierz PDF i EPUB w modelu dobrowolnej darowizny na misję Christian Culture.",
+    description: "Czyli rzecz o tym, co odbiera Ci sukces (wydanie 2026). Czytaj online z lektorem lub pobierz PDF i EPUB w modelu dobrowolnej darowizny na misję Christian Culture.",
     tags: ["jak się narobić i nie zarobić", "nowa książka", "nowość", "cezary rogowski", "pdf", "epub", "czytnik", "darowizna", "sklep cc", "książka", "sukces"],
     featured: true
   },

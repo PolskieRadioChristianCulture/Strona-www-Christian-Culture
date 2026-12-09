@@ -865,7 +865,7 @@ const CORE_PROJECTS = [
     title: "Książki Autora — Biblioteka Cezarego Rogowskiego",
     category: "Media i treści",
     url: "https://polskieradio.cc/ksiazki-autora",
-    description: "Katalog wszystkich książek Cezarego Rogowskiego — w tym nowość „Jak się narobić i nie zarobić?” (8 części, 48 rozdziałów — czytaj online, PDF i EPUB) oraz e-booki i publikacje bezpłatne.",
+    description: "Katalog wszystkich książek Cezarego Rogowskiego — w tym nowość „Jak się narobić i nie zarobić?” (czytaj online, PDF i EPUB) oraz e-booki i publikacje bezpłatne.",
     tags: ["książki autora", "cezary rogowski", "jak się narobić i nie zarobić", "nowość", "dostępna wkrótce", "darowizna", "publikacje", "ebooki", "literatura chrześcijańska"],
     featured: true
   },

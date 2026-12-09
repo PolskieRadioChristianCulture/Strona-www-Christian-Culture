@@ -419,7 +419,7 @@ h1{font-family:Georgia,serif;font-size:52px;line-height:1.1;color:#FFFFFF;letter
     <h1>Jak się narobić i nie zarobić?</h1>
     <p class="sub">Czyli rzecz o tym, co odbiera Ci sukces</p>
     <div class="author">Cezary Rogowski</div>
-    <p class="stats">8 części • 48 rozdziałów • Czytaj online, PDF i EPUB<br/>Udostępniana w modelu dobrowolnej darowizny na misję</p>
+    <p class="stats">Czytaj online, pobierz PDF i EPUB<br/>Udostępniana w modelu dobrowolnej darowizny na misję</p>
     <div class="brand">polskieradio.cc/jak-sie-narobic-i-nie-zarobic</div>
   </div>
 </body></html>`;
