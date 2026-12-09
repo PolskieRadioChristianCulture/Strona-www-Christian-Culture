@@ -48,66 +48,6 @@ Disallow: /mission-control/
 Disallow: /api/organizer/
 Disallow: /organizer/private-assets/
 
-User-agent: Perplexity-User
-Allow: /
-Disallow: /admin/
-Disallow: /mission-control/
-Disallow: /api/organizer/
-Disallow: /organizer/private-assets/
-Disallow: /lumina-login
-Disallow: /lumina-profile
-Disallow: /mess
-
-User-agent: Claude-SearchBot
-Allow: /
-Disallow: /admin/
-Disallow: /mission-control/
-Disallow: /api/organizer/
-Disallow: /organizer/private-assets/
-Disallow: /lumina-login
-Disallow: /lumina-profile
-Disallow: /mess
-
-User-agent: Claude-User
-Allow: /
-Disallow: /admin/
-Disallow: /mission-control/
-Disallow: /api/organizer/
-Disallow: /organizer/private-assets/
-Disallow: /lumina-login
-Disallow: /lumina-profile
-Disallow: /mess
-
-User-agent: DuckAssistBot
-Allow: /
-Disallow: /admin/
-Disallow: /mission-control/
-Disallow: /api/organizer/
-Disallow: /organizer/private-assets/
-Disallow: /lumina-login
-Disallow: /lumina-profile
-Disallow: /mess
-
-User-agent: MistralAI-User
-Allow: /
-Disallow: /admin/
-Disallow: /mission-control/
-Disallow: /api/organizer/
-Disallow: /organizer/private-assets/
-Disallow: /lumina-login
-Disallow: /lumina-profile
-Disallow: /mess
-
-User-agent: Meta-ExternalAgent
-Allow: /
-Disallow: /admin/
-Disallow: /mission-control/
-Disallow: /api/organizer/
-Disallow: /organizer/private-assets/
-Disallow: /lumina-login
-Disallow: /lumina-profile
-Disallow: /mess
-
 User-agent: Applebot
 Allow: /
 Disallow: /admin/
@@ -177,10 +117,8 @@ Sitemap: https://polskieradio.cc/sitemaps/muzyka.xml
 Sitemap: https://polskieradio.cc/sitemaps/video.xml
 Sitemap: https://polskieradio.cc/sitemaps/pages.xml
 Sitemap: https://polskieradio.cc/sitemaps/en.xml
-Sitemap: https://polskieradio.cc/sitemaps/sklep.xml
 
 # ── 4. RSS Feeds & Experimental LLM Context ──
 # RSS Master: https://polskieradio.cc/feed.xml
 # RSS News:   https://polskieradio.cc/news/feed.xml
 # LLM Context (uzupełniający, nie zastępuje sitemap): https://polskieradio.cc/llms.txt
-# Shop LLM Context: https://polskieradio.cc/sklep/llms.txt
