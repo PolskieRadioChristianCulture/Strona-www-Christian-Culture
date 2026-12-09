@@ -70,8 +70,9 @@
       "name": "Literata (Polish Latin-Ext + Polytonic Greek)",
       "license": "SIL Open Font License 1.1",
       "localFiles": [
-        "/biblia-christian-culture/assets/fonts/literata-latin-ext.woff2",
-        "/biblia-christian-culture/assets/fonts/literata-greek.woff2"
+        "/biblia-christian-culture/assets/fonts/fonts.css",
+        "/biblia-christian-culture/assets/fonts/literata-400-700-normal-latin-ext.woff2",
+        "/biblia-christian-culture/assets/fonts/literata-400-700-normal-greek-ext.woff2"
       ],
       "redistributionWebPdfEpub": "Allowed locally in WWW, embedded PDF, and EPUB under OFL 1.1"
     },
@@ -80,16 +81,18 @@
       "name": "Inter UI",
       "license": "SIL Open Font License 1.1",
       "localFiles": [
-        "/biblia-christian-culture/assets/fonts/inter-latin-ext.woff2"
+        "/biblia-christian-culture/assets/fonts/inter-400-normal-latin-ext.woff2",
+        "/biblia-christian-culture/assets/fonts/inter-400-normal-latin.woff2"
       ],
       "redistributionWebPdfEpub": "Allowed locally in WWW, embedded PDF, and EPUB under OFL 1.1"
     },
     {
       "id": "noto-serif-hebrew",
-      "name": "Noto Serif Hebrew (RTL)",
+      "name": "Noto Serif & Noto Serif Hebrew (RTL)",
       "license": "SIL Open Font License 1.1",
       "localFiles": [
-        "/biblia-christian-culture/assets/fonts/noto-serif-hebrew.woff2"
+        "/biblia-christian-culture/assets/fonts/noto-serif-400-normal-greek-ext.woff2",
+        "/biblia-christian-culture/assets/fonts/noto-serif-hebrew-400-normal-hebrew.woff2"
       ],
       "redistributionWebPdfEpub": "Allowed locally in WWW, embedded PDF, and EPUB under OFL 1.1"
     }

@@ -1,0 +1,929 @@
+/* Biblia Christian Culture (BCC) — Design System: Kinowa cisza */
+@import url("/biblia-christian-culture/assets/fonts/fonts.css");
+
+:root,
+html[data-theme="paper"] {
+  --bg: #F7F5EF;
+  --surface: #F2EEE4;
+  --surface-strong: #EAE4D7;
+  --surface-card: #FAF8F3;
+  --ink: #20231F;
+  --ink-soft: #3B3E38;
+  --muted: #585751;
+  --accent: #7A5828;
+  --accent-border: #A77D48;
+  --accent-soft: rgba(167, 125, 72, 0.12);
+  --border: rgba(32, 35, 31, 0.14);
+  --hero-bg: #101519;
+  --hero-ink: #F7F5EF;
+  --hero-muted: #D5D2C8;
+  --hero-accent: #DFBE8A;
+  --focus-ring: #A77D48;
+  --highlight-verse: rgba(167, 125, 72, 0.16);
+  --warn-bg: #F4ECE0;
+  --warn-border: #A77D48;
+}
+
+html[data-theme="night"] {
+  --bg: #101519;
+  --surface: #171E24;
+  --surface-strong: #1F2830;
+  --surface-card: #151C22;
+  --ink: #F2EEE4;
+  --ink-soft: #DCD8CE;
+  --muted: #B6B5AC;
+  --accent: #DFBE8A;
+  --accent-border: #A77D48;
+  --accent-soft: rgba(223, 190, 138, 0.12);
+  --border: rgba(242, 238, 228, 0.15);
+  --hero-bg: #0B0F12;
+  --hero-ink: #F7F5EF;
+  --hero-muted: #D5D2C8;
+  --hero-accent: #DFBE8A;
+  --focus-ring: #DFBE8A;
+  --highlight-verse: rgba(223, 190, 138, 0.14);
+  --warn-bg: #1B2229;
+  --warn-border: #A77D48;
+}
+
+html[data-theme="sepia"] {
+  --bg: #EFE7D8;
+  --surface: #E5DAC6;
+  --surface-strong: #DBCEB6;
+  --surface-card: #F4EDE0;
+  --ink: #2B241A;
+  --ink-soft: #43392B;
+  --muted: #594E3E;
+  --accent: #704C1D;
+  --accent-border: #9E733D;
+  --accent-soft: rgba(158, 115, 61, 0.14);
+  --border: rgba(43, 36, 26, 0.16);
+  --hero-bg: #181410;
+  --hero-ink: #F7F5EF;
+  --hero-muted: #DED6C8;
+  --hero-accent: #DFBE8A;
+  --focus-ring: #704C1D;
+  --highlight-verse: rgba(158, 115, 61, 0.18);
+  --warn-bg: #E7DCC8;
+  --warn-border: #9E733D;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.65;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 900;
+  padding: 12px 18px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  background: var(--hero-bg);
+  color: var(--hero-ink);
+  border: 1px solid var(--accent-border);
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: 12px;
+  top: 12px;
+}
+
+.bcc-wrap {
+  width: min(1080px, 100%);
+  margin: 0 auto;
+  padding: 0 clamp(16px, 3vw, 32px);
+}
+
+.bcc-reading-wrap {
+  width: min(760px, 100%);
+  margin: 0 auto;
+  padding: 0 clamp(16px, 3vw, 28px);
+}
+
+/* Topbar */
+.bcc-header {
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+  position: relative;
+  z-index: 40;
+}
+
+.bcc-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 10px 0;
+}
+
+.bcc-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  color: var(--ink);
+  text-decoration: none;
+  font-family: "Literata", "Noto Serif", Georgia, serif;
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: 0.01em;
+}
+
+.bcc-brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 9px;
+  border: 1px solid var(--accent-border);
+  border-radius: 6px;
+  font-family: "Inter", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+}
+
+.bcc-nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.bcc-btn,
+.bcc-nav-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease;
+}
+
+.bcc-btn:hover,
+.bcc-nav-link:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+}
+
+.bcc-btn[aria-pressed="true"],
+.bcc-nav-link[aria-current="page"] {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.bcc-btn-accent {
+  border-color: var(--accent-border);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.bcc-hero .bcc-btn-hero {
+  border: 1px solid var(--hero-accent);
+  background: rgba(223, 190, 138, 0.08);
+  color: var(--hero-ink);
+  padding: 10px 20px;
+  font-weight: 600;
+}
+
+.bcc-hero .bcc-btn-hero:hover {
+  background: rgba(223, 190, 138, 0.2);
+}
+
+.bcc-hero .bcc-btn-ghost {
+  border: 1px solid rgba(247, 245, 239, 0.28);
+  color: var(--hero-ink);
+  background: transparent;
+}
+
+.bcc-hero .bcc-btn-ghost:hover {
+  border-color: var(--hero-accent);
+  background: rgba(247, 245, 239, 0.08);
+}
+
+.bcc-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Hero — Kinowa cisza */
+.bcc-hero {
+  position: relative;
+  background:
+    radial-gradient(62% 70% at 50% 12%, rgba(167, 125, 72, 0.16) 0%, rgba(16, 21, 25, 0) 70%),
+    linear-gradient(180deg, #101519 0%, #151C22 100%);
+  color: var(--hero-ink);
+  padding: clamp(32px, 6vw, 68px) 0 clamp(30px, 5vw, 58px);
+  border-bottom: 1px solid rgba(223, 190, 138, 0.24);
+}
+
+.bcc-hero-kicker {
+  margin: 0 0 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--hero-accent);
+}
+
+.bcc-hero h1 {
+  margin: 0 0 14px;
+  font-family: "Literata", "Noto Serif", Georgia, serif;
+  font-size: clamp(2rem, 5.2vw, 3.45rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  color: var(--hero-ink);
+}
+
+.bcc-hero-subtitle {
+  margin: 0 0 10px;
+  font-family: "Literata", "Noto Serif", Georgia, serif;
+  font-size: clamp(1.12rem, 2.3vw, 1.48rem);
+  color: var(--hero-accent);
+  line-height: 1.4;
+}
+
+.bcc-hero-caption {
+  margin: 0 0 24px;
+  color: var(--hero-muted);
+  font-size: 0.98rem;
+  max-width: 58ch;
+}
+
+.bcc-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.bcc-status-strip {
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(247, 245, 239, 0.12);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  font-size: 0.86rem;
+  color: var(--hero-muted);
+}
+
+/* Status Banner */
+.bcc-draft-banner {
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-size: 0.9rem;
+  color: var(--ink);
+  margin: 18px 0;
+}
+
+.bcc-draft-banner strong {
+  color: var(--accent);
+}
+
+/* Reader Chrome */
+.bcc-breadcrumbs {
+  padding: 14px 0 6px;
+  font-size: 0.86rem;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.bcc-breadcrumbs a {
+  color: var(--accent);
+  text-decoration: none;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.bcc-breadcrumbs a:hover {
+  text-decoration: underline;
+}
+
+.bcc-chapter-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.bcc-quick-jump {
+  font-size: 0.88rem;
+  color: var(--accent);
+  text-decoration: none;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.bcc-reader-bar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 8px 0;
+  margin-bottom: 24px;
+}
+
+.bcc-reader-bar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.bcc-bar-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.bcc-select {
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface-card);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+/* Layer Tabs */
+.bcc-layers-tabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 12px 0 22px;
+}
+
+.bcc-tab-btn {
+  min-height: 44px;
+  padding: 8px 15px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 180ms ease, border-color 180ms ease;
+}
+
+.bcc-tab-btn:hover {
+  background: var(--accent-soft);
+}
+
+.bcc-tab-btn[aria-selected="true"] {
+  background: var(--surface);
+  border-color: var(--accent-border);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* Scripture Reading Column */
+.bcc-reader-paper {
+  padding: 8px 0 28px;
+}
+
+.bcc-reader-paper h1 {
+  font-family: "Literata", "Noto Serif", Georgia, serif;
+  font-size: clamp(1.75rem, 3.6vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 8px;
+}
+
+.bcc-chapter-subtitle {
+  margin: 0 0 22px;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.bcc-scripture-flow {
+  font-family: "Literata", "Noto Serif", Georgia, serif;
+  font-size: var(--bcc-font-size, clamp(19px, 1.5vw, 22px));
+  line-height: 1.78;
+  max-width: 64ch;
+  text-align: left;
+}
+
+.bcc-verse {
+  display: block;
+  padding: 10px 12px;
+  margin: 0 -12px 6px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  scroll-margin-top: 84px;
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.bcc-verse:hover {
+  background: var(--accent-soft);
+}
+
+.bcc-verse.is-selected,
+.bcc-verse.is-speaking {
+  background: var(--highlight-verse);
+  border-color: var(--accent-border);
+}
+
+.bcc-verse.is-highlighted {
+  background: rgba(167, 125, 72, 0.22);
+}
+
+.bcc-verse-num {
+  font-family: "Inter", sans-serif;
+  font-size: 0.68em;
+  font-weight: 700;
+  color: var(--accent);
+  vertical-align: super;
+  margin-right: 0.38em;
+  user-select: none;
+}
+
+.bcc-verse-text {
+  color: var(--ink);
+}
+
+.bcc-verse-marker {
+  font-family: "Inter", sans-serif;
+  font-size: 0.72rem;
+  color: var(--accent);
+  margin-left: 8px;
+}
+
+/* Verse Action Popover / Panel */
+.bcc-verse-menu {
+  margin: 14px 0 20px;
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--accent-border);
+  background: var(--surface-card);
+}
+
+.bcc-verse-menu[hidden] {
+  display: none;
+}
+
+.bcc-verse-menu-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.bcc-verse-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.bcc-note-editor {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.bcc-note-editor textarea,
+.bcc-input,
+.bcc-textarea {
+  width: 100%;
+  min-height: 84px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 0.94rem;
+}
+
+.bcc-input {
+  min-height: 44px;
+}
+
+/* Audio Bar inside Reader */
+.bcc-audio-bar {
+  margin: 14px 0 18px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-card);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.bcc-audio-bar[hidden] {
+  display: none;
+}
+
+.bcc-status-msg {
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin: 6px 0 0;
+}
+
+/* Study / Original / Personal Cards */
+.bcc-layer-panel[hidden] {
+  display: none;
+}
+
+.bcc-card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-card);
+  padding: clamp(16px, 2.5vw, 24px);
+  margin-bottom: 16px;
+}
+
+.bcc-card h2,
+.bcc-card h3 {
+  margin-top: 0;
+  font-family: "Literata", "Noto Serif", Georgia, serif;
+}
+
+.bcc-greek {
+  font-family: "Literata", "Noto Serif", serif;
+  font-size: 1.15em;
+  color: var(--ink);
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.bcc-hebrew {
+  font-family: "Noto Serif Hebrew", serif;
+  font-size: 1.25em;
+  direction: rtl;
+  unicode-bidi: isolate;
+}
+
+.bcc-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 3px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--accent-border);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+/* Remaining verses placeholder */
+.bcc-in-prep {
+  margin-top: 24px;
+  padding: 16px 18px;
+  border-radius: 10px;
+  border: 1px dashed var(--accent-border);
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+/* Chapter Nav */
+.bcc-chapter-pager {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 20px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  margin: 24px 0;
+}
+
+/* Quiet Mission Section */
+.bcc-mission-section {
+  padding: clamp(24px, 4vw, 44px) 0;
+}
+
+.bcc-mission-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.bcc-mission-item {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-card);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.bcc-mission-item h3 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+  font-family: "Literata", "Noto Serif", Georgia, serif;
+}
+
+.bcc-mission-item p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+/* Sections & Catalog Grids */
+.bcc-section {
+  padding: clamp(28px, 4.5vw, 52px) 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.bcc-section h2 {
+  font-family: "Literata", "Noto Serif", Georgia, serif;
+  font-size: clamp(1.35rem, 2.8vw, 1.9rem);
+  margin: 0 0 10px;
+}
+
+.bcc-books-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.bcc-book-tile {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface-card);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-decoration: none;
+  color: var(--ink);
+  min-height: 44px;
+}
+
+.bcc-book-tile.is-active {
+  border-color: var(--accent-border);
+}
+
+.bcc-book-tile.is-planned {
+  opacity: 0.78;
+}
+
+.bcc-book-tile strong {
+  font-family: "Literata", "Noto Serif", Georgia, serif;
+  font-size: 0.98rem;
+}
+
+.bcc-book-tile span {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.bcc-chapters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.bcc-chapter-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 54px;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface-card);
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 0.88rem;
+}
+
+.bcc-chapter-chip.is-ready {
+  border-color: var(--accent-border);
+  font-weight: 600;
+}
+
+.bcc-chapter-chip small {
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+/* Modal Dialogs */
+.bcc-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 600;
+  background: rgba(16, 21, 25, 0.72);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.bcc-modal-backdrop[hidden] {
+  display: none;
+}
+
+.bcc-modal {
+  width: min(560px, 100%);
+  max-height: 90vh;
+  overflow-y: auto;
+  border-radius: 10px;
+  border: 1px solid var(--accent-border);
+  background: var(--bg);
+  color: var(--ink);
+  padding: 20px;
+}
+
+.bcc-modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.bcc-modal-head h2,
+.bcc-modal-head h3 {
+  margin: 0;
+  font-family: "Literata", "Noto Serif", Georgia, serif;
+}
+
+/* Focus Mode */
+.bcc-focus-exit {
+  display: none;
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  z-index: 200;
+}
+
+body.bcc-focus-mode .bcc-header,
+body.bcc-focus-mode .bcc-breadcrumbs,
+body.bcc-focus-mode .bcc-chapter-top,
+body.bcc-focus-mode .bcc-draft-banner,
+body.bcc-focus-mode .bcc-reader-bar,
+body.bcc-focus-mode .bcc-layers-tabs,
+body.bcc-focus-mode .bcc-chapter-pager,
+body.bcc-focus-mode .bcc-mission-section,
+body.bcc-focus-mode .bcc-footer {
+  display: none !important;
+}
+
+body.bcc-focus-mode .bcc-focus-exit {
+  display: inline-flex;
+}
+
+/* Footer */
+.bcc-footer {
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+  padding: 24px 0 36px;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+.bcc-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin-bottom: 12px;
+}
+
+.bcc-footer a {
+  color: var(--accent);
+  text-decoration: none;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.bcc-footer a:hover {
+  text-decoration: underline;
+}
+
+/* Tables */
+.bcc-table-wrap {
+  overflow-x: auto;
+}
+
+.bcc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.bcc-table th,
+.bcc-table td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+
+.bcc-table th {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+@media (max-width: 820px) {
+  .bcc-mission-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .bcc-reader-bar-inner {
+    gap: 6px;
+  }
+  .bcc-btn,
+  .bcc-nav-link {
+    padding: 8px 10px;
+    font-size: 0.84rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
