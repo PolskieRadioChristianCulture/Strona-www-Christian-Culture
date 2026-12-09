@@ -297,12 +297,22 @@ summary:focus-visible,
   align-items: center;
 }
 
-.bcc-bookart {
+.bcc-bookart-wrap {
+  display: block;
   width: 100%;
-  max-width: 440px;
+  max-width: 580px;
   justify-self: center;
-  filter: drop-shadow(0 35px 30px rgba(0, 0, 0, 0.6));
-  opacity: 0.88;
+  position: relative;
+}
+
+.bcc-bookart {
+  display: block;
+  width: 100%;
+  height: auto;
+  mix-blend-mode: lighten;
+  -webkit-mask-image: radial-gradient(ellipse 48% 46% at 51% 52%, #000 58%, rgba(0, 0, 0, 0.72) 76%, transparent 99%);
+  mask-image: radial-gradient(ellipse 48% 46% at 51% 52%, #000 58%, rgba(0, 0, 0, 0.72) 76%, transparent 99%);
+  filter: contrast(1.06) saturate(1.06);
 }
 
 .bcc-fade-in {
@@ -1018,10 +1028,10 @@ body.bcc-focus .bcc-reader {
     padding: 46px 7vw 32px;
     gap: 14px;
   }
-  .bcc-bookart {
-    max-width: 240px;
-    justify-self: end;
-    margin-top: -10px;
+  .bcc-bookart-wrap {
+    max-width: 340px;
+    justify-self: center;
+    margin-top: 4px;
   }
   .bcc-hero-nav {
     padding: 14px 6vw;

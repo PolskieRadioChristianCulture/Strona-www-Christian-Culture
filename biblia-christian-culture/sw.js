@@ -1,5 +1,5 @@
 /* Biblia Christian Culture — Offline PWA Service Worker (wersjonowany cache treści publicznych) */
-const BCC_CACHE_NAME = 'bcc-platform-v0.4.0';
+const BCC_CACHE_NAME = 'bcc-platform-v0.4.1';
 const CORE_ASSETS = [
   '/biblia-christian-culture/',
   '/biblia-christian-culture/jana/',
@@ -8,6 +8,7 @@ const CORE_ASSETS = [
   '/biblia-christian-culture/css/bcc.css',
   '/biblia-christian-culture/js/bcc-reader.js',
   '/biblia-christian-culture/assets/fonts/fonts.css',
+  '/biblia-christian-culture/assets/images/bcc-open-bible.webp',
   '/data/bcc/books.json',
   '/data/bcc/chapters/JHN/001.json'
 ];
