@@ -552,3 +552,15 @@
 /js/cc-elevenreader-audio.js*
   Cache-Control: no-cache, must-revalidate
 
+# Biblia Christian Culture (/biblia-christian-culture/) — podgląd roboczy (noindex do akceptacji L0)
+/biblia-christian-culture/*
+  Cache-Control: public, max-age=0, must-revalidate
+  X-Robots-Tag: noindex, nofollow
+
+/biblia-christian-culture/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/biblia-christian-culture/sw.js
+  Cache-Control: no-cache, no-store, must-revalidate
+  X-Robots-Tag: noindex, nofollow
+

@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-09",
+  "l0DecisionNote": "Final selection of textual base editions and distribution license requires explicit approval from Lead Editor (L0). No copyrighted dictionaries or modern Polish translations are bundled.",
+  "candidateBases": [
+    {
+      "id": "wlc-oshb",
+      "name": "Westminster Leningrad Codex / Open Scriptures Hebrew Bible (OSHB)",
+      "language": "he",
+      "scope": "Old Testament Hebrew & Aramaic",
+      "license": "CC BY 4.0 (OSHB morphology/tagging; base WLC public domain)",
+      "attributionRequired": true,
+      "redistributionWebPdfEpub": "Allowed with CC BY 4.0 attribution; verify before final release",
+      "commercialRestrictions": "None under CC BY 4.0 with attribution",
+      "l0SelectionStatus": "pending_l0",
+      "url": "https://hb.openscriptures.org/"
+    },
+    {
+      "id": "sblgnt",
+      "name": "The Greek New Testament: SBL Edition (SBLGNT)",
+      "language": "grc",
+      "scope": "New Testament Greek",
+      "license": "SBLGNT End User License Agreement",
+      "attributionRequired": true,
+      "redistributionWebPdfEpub": "Free distribution allowed with copyright notice and edition integrity; confirm SBLGNT EULA conditions for all export formats",
+      "commercialRestrictions": "Permitted for free non-commercial ministry resources; review EULA if physical print sales occur",
+      "l0SelectionStatus": "pending_l0",
+      "url": "https://sblgnt.com/"
+    },
+    {
+      "id": "textus-receptus",
+      "name": "Textus Receptus (1550 Stephanus / 1894 Scrivener comparison reference)",
+      "language": "grc",
+      "scope": "New Testament variant comparison only",
+      "license": "Public Domain (historical text); verify specific digital edition file license",
+      "attributionRequired": false,
+      "redistributionWebPdfEpub": "Verify specific transcription repository license before embedding full text",
+      "commercialRestrictions": "None on historical text; check digital markup license",
+      "l0SelectionStatus": "pending_l0",
+      "url": "https://www.trinitarianbiblesociety.org/"
+    },
+    {
+      "id": "lxx-qumran",
+      "name": "Septuaginta (LXX) & Qumran textual witnesses (reference comparison)",
+      "language": "grc/he",
+      "scope": "Textual criticism & OT comparison",
+      "license": "Edition-dependent — do not redistribute copyrighted critical apparatus",
+      "attributionRequired": true,
+      "redistributionWebPdfEpub": "Cite textual variants descriptively without copying protected scholarly apparatus",
+      "commercialRestrictions": "Varies by edition; strictly reference-only until verified",
+      "l0SelectionStatus": "pending_l0",
+      "url": "https://www.bibelwissenschaft.de/"
+    },
+    {
+      "id": "stepbible-data",
+      "name": "STEPBible Data (Tyndale House Cambridge)",
+      "language": "he/grc/arc",
+      "scope": "Morphology & lexical research aid",
+      "license": "CC BY 4.0 (verify individual dataset notices before export embedding)",
+      "attributionRequired": true,
+      "redistributionWebPdfEpub": "Allowed with Tyndale House / STEPBible CC BY 4.0 attribution after dataset check",
+      "commercialRestrictions": "Must preserve CC BY 4.0 attribution and license notice",
+      "l0SelectionStatus": "pending_l0",
+      "url": "https://github.com/STEPBible/STEPBible-Data"
+    }
+  ],
+  "fonts": [
+    {
+      "id": "literata",
+      "name": "Literata (Polish Latin-Ext + Polytonic Greek)",
+      "license": "SIL Open Font License 1.1",
+      "localFiles": [
+        "/biblia-christian-culture/assets/fonts/fonts.css",
+        "/biblia-christian-culture/assets/fonts/literata-400-700-normal-latin-ext.woff2",
+        "/biblia-christian-culture/assets/fonts/literata-400-700-normal-greek-ext.woff2"
+      ],
+      "redistributionWebPdfEpub": "Allowed locally in WWW, embedded PDF, and EPUB under OFL 1.1"
+    },
+    {
+      "id": "inter",
+      "name": "Inter UI",
+      "license": "SIL Open Font License 1.1",
+      "localFiles": [
+        "/biblia-christian-culture/assets/fonts/inter-400-normal-latin-ext.woff2",
+        "/biblia-christian-culture/assets/fonts/inter-400-normal-latin.woff2"
+      ],
+      "redistributionWebPdfEpub": "Allowed locally in WWW, embedded PDF, and EPUB under OFL 1.1"
+    },
+    {
+      "id": "noto-serif-hebrew",
+      "name": "Noto Serif & Noto Serif Hebrew (RTL)",
+      "license": "SIL Open Font License 1.1",
+      "localFiles": [
+        "/biblia-christian-culture/assets/fonts/noto-serif-400-normal-greek-ext.woff2",
+        "/biblia-christian-culture/assets/fonts/noto-serif-hebrew-400-normal-hebrew.woff2"
+      ],
+      "redistributionWebPdfEpub": "Allowed locally in WWW, embedded PDF, and EPUB under OFL 1.1"
+    }
+  ]
+}

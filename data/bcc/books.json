@@ -1,0 +1,672 @@
+{
+  "schemaVersion": "1.0.0",
+  "edition": "bcc-pl",
+  "canonNote": "Kanoniczny spis 66 ksiąg (1189 rozdziałów, orientacyjna baza 31 102 wersetów zależnie od przyjętej numeracji krytycznej). Postęp publiczny liczony jest wyłącznie wersetami i rozdziałami zatwierdzonymi do publikacji.",
+  "totalBooks": 66,
+  "totalChapters": 1189,
+  "totalExpectedVerses": 31102,
+  "books": [
+    {
+      "order": 1,
+      "bookId": "GEN",
+      "slug": "rodzaju",
+      "name": "Księga Rodzaju",
+      "testament": "ot",
+      "chapterCount": 50,
+      "expectedVerseCount": 1533,
+      "status": "planned"
+    },
+    {
+      "order": 2,
+      "bookId": "EXO",
+      "slug": "wyjscia",
+      "name": "Księga Wyjścia",
+      "testament": "ot",
+      "chapterCount": 40,
+      "expectedVerseCount": 1213,
+      "status": "planned"
+    },
+    {
+      "order": 3,
+      "bookId": "LEV",
+      "slug": "kaplanska",
+      "name": "Księga Kapłańska",
+      "testament": "ot",
+      "chapterCount": 27,
+      "expectedVerseCount": 859,
+      "status": "planned"
+    },
+    {
+      "order": 4,
+      "bookId": "NUM",
+      "slug": "liczb",
+      "name": "Księga Liczb",
+      "testament": "ot",
+      "chapterCount": 36,
+      "expectedVerseCount": 1288,
+      "status": "planned"
+    },
+    {
+      "order": 5,
+      "bookId": "DEU",
+      "slug": "powtorzonego-prawa",
+      "name": "Księga Powtórzonego Prawa",
+      "testament": "ot",
+      "chapterCount": 34,
+      "expectedVerseCount": 959,
+      "status": "planned"
+    },
+    {
+      "order": 6,
+      "bookId": "JOS",
+      "slug": "jozuego",
+      "name": "Księga Jozuego",
+      "testament": "ot",
+      "chapterCount": 24,
+      "expectedVerseCount": 658,
+      "status": "planned"
+    },
+    {
+      "order": 7,
+      "bookId": "JDG",
+      "slug": "sedziow",
+      "name": "Księga Sędziów",
+      "testament": "ot",
+      "chapterCount": 21,
+      "expectedVerseCount": 618,
+      "status": "planned"
+    },
+    {
+      "order": 8,
+      "bookId": "RUT",
+      "slug": "rut",
+      "name": "Księga Rut",
+      "testament": "ot",
+      "chapterCount": 4,
+      "expectedVerseCount": 85,
+      "status": "planned"
+    },
+    {
+      "order": 9,
+      "bookId": "1SA",
+      "slug": "1-samuela",
+      "name": "1 Księga Samuela",
+      "testament": "ot",
+      "chapterCount": 31,
+      "expectedVerseCount": 810,
+      "status": "planned"
+    },
+    {
+      "order": 10,
+      "bookId": "2SA",
+      "slug": "2-samuela",
+      "name": "2 Księga Samuela",
+      "testament": "ot",
+      "chapterCount": 24,
+      "expectedVerseCount": 695,
+      "status": "planned"
+    },
+    {
+      "order": 11,
+      "bookId": "1KI",
+      "slug": "1-krolewska",
+      "name": "1 Księga Królewska",
+      "testament": "ot",
+      "chapterCount": 22,
+      "expectedVerseCount": 816,
+      "status": "planned"
+    },
+    {
+      "order": 12,
+      "bookId": "2KI",
+      "slug": "2-krolewska",
+      "name": "2 Księga Królewska",
+      "testament": "ot",
+      "chapterCount": 25,
+      "expectedVerseCount": 719,
+      "status": "planned"
+    },
+    {
+      "order": 13,
+      "bookId": "1CH",
+      "slug": "1-kronik",
+      "name": "1 Księga Kronik",
+      "testament": "ot",
+      "chapterCount": 29,
+      "expectedVerseCount": 942,
+      "status": "planned"
+    },
+    {
+      "order": 14,
+      "bookId": "2CH",
+      "slug": "2-kronik",
+      "name": "2 Księga Kronik",
+      "testament": "ot",
+      "chapterCount": 36,
+      "expectedVerseCount": 822,
+      "status": "planned"
+    },
+    {
+      "order": 15,
+      "bookId": "EZR",
+      "slug": "ezdrasza",
+      "name": "Księga Ezdrasza",
+      "testament": "ot",
+      "chapterCount": 10,
+      "expectedVerseCount": 280,
+      "status": "planned"
+    },
+    {
+      "order": 16,
+      "bookId": "NEH",
+      "slug": "nehemiasza",
+      "name": "Księga Nehemiasza",
+      "testament": "ot",
+      "chapterCount": 13,
+      "expectedVerseCount": 406,
+      "status": "planned"
+    },
+    {
+      "order": 17,
+      "bookId": "EST",
+      "slug": "estery",
+      "name": "Księga Estery",
+      "testament": "ot",
+      "chapterCount": 10,
+      "expectedVerseCount": 167,
+      "status": "planned"
+    },
+    {
+      "order": 18,
+      "bookId": "JOB",
+      "slug": "hioba",
+      "name": "Księga Hioba",
+      "testament": "ot",
+      "chapterCount": 42,
+      "expectedVerseCount": 1070,
+      "status": "planned"
+    },
+    {
+      "order": 19,
+      "bookId": "PSA",
+      "slug": "psalmow",
+      "name": "Księga Psalmów",
+      "testament": "ot",
+      "chapterCount": 150,
+      "expectedVerseCount": 2461,
+      "status": "planned"
+    },
+    {
+      "order": 20,
+      "bookId": "PRO",
+      "slug": "przypowiesci",
+      "name": "Przypowieści Salomona",
+      "testament": "ot",
+      "chapterCount": 31,
+      "expectedVerseCount": 915,
+      "status": "planned"
+    },
+    {
+      "order": 21,
+      "bookId": "ECC",
+      "slug": "kaznodziei",
+      "name": "Księga Kaznodziei",
+      "testament": "ot",
+      "chapterCount": 12,
+      "expectedVerseCount": 222,
+      "status": "planned"
+    },
+    {
+      "order": 22,
+      "bookId": "SNG",
+      "slug": "piesn-nad-piesniami",
+      "name": "Pieśń nad Pieśniami",
+      "testament": "ot",
+      "chapterCount": 8,
+      "expectedVerseCount": 117,
+      "status": "planned"
+    },
+    {
+      "order": 23,
+      "bookId": "ISA",
+      "slug": "izajasza",
+      "name": "Księga Izajasza",
+      "testament": "ot",
+      "chapterCount": 66,
+      "expectedVerseCount": 1292,
+      "status": "planned"
+    },
+    {
+      "order": 24,
+      "bookId": "JER",
+      "slug": "jeremiasza",
+      "name": "Księga Jeremiasza",
+      "testament": "ot",
+      "chapterCount": 52,
+      "expectedVerseCount": 1364,
+      "status": "planned"
+    },
+    {
+      "order": 25,
+      "bookId": "LAM",
+      "slug": "lamentacje",
+      "name": "Lamentacje Jeremiasza",
+      "testament": "ot",
+      "chapterCount": 5,
+      "expectedVerseCount": 154,
+      "status": "planned"
+    },
+    {
+      "order": 26,
+      "bookId": "EZK",
+      "slug": "ezechiela",
+      "name": "Księga Ezechiela",
+      "testament": "ot",
+      "chapterCount": 48,
+      "expectedVerseCount": 1273,
+      "status": "planned"
+    },
+    {
+      "order": 27,
+      "bookId": "DAN",
+      "slug": "daniela",
+      "name": "Księga Daniela",
+      "testament": "ot",
+      "chapterCount": 12,
+      "expectedVerseCount": 357,
+      "status": "planned"
+    },
+    {
+      "order": 28,
+      "bookId": "HOS",
+      "slug": "ozeasza",
+      "name": "Księga Ozeasza",
+      "testament": "ot",
+      "chapterCount": 14,
+      "expectedVerseCount": 197,
+      "status": "planned"
+    },
+    {
+      "order": 29,
+      "bookId": "JOL",
+      "slug": "joela",
+      "name": "Księga Joela",
+      "testament": "ot",
+      "chapterCount": 3,
+      "expectedVerseCount": 73,
+      "status": "planned"
+    },
+    {
+      "order": 30,
+      "bookId": "AMO",
+      "slug": "amosa",
+      "name": "Księga Amosa",
+      "testament": "ot",
+      "chapterCount": 9,
+      "expectedVerseCount": 146,
+      "status": "planned"
+    },
+    {
+      "order": 31,
+      "bookId": "OBA",
+      "slug": "abdiasza",
+      "name": "Księga Abdiasza",
+      "testament": "ot",
+      "chapterCount": 1,
+      "expectedVerseCount": 21,
+      "status": "planned"
+    },
+    {
+      "order": 32,
+      "bookId": "JON",
+      "slug": "jonasza",
+      "name": "Księga Jonasza",
+      "testament": "ot",
+      "chapterCount": 4,
+      "expectedVerseCount": 48,
+      "status": "planned"
+    },
+    {
+      "order": 33,
+      "bookId": "MIC",
+      "slug": "micheasza",
+      "name": "Księga Micheasza",
+      "testament": "ot",
+      "chapterCount": 7,
+      "expectedVerseCount": 105,
+      "status": "planned"
+    },
+    {
+      "order": 34,
+      "bookId": "NAH",
+      "slug": "nahuma",
+      "name": "Księga Nahuma",
+      "testament": "ot",
+      "chapterCount": 3,
+      "expectedVerseCount": 47,
+      "status": "planned"
+    },
+    {
+      "order": 35,
+      "bookId": "HAB",
+      "slug": "habakuka",
+      "name": "Księga Habakuka",
+      "testament": "ot",
+      "chapterCount": 3,
+      "expectedVerseCount": 56,
+      "status": "planned"
+    },
+    {
+      "order": 36,
+      "bookId": "ZEP",
+      "slug": "sofoniasza",
+      "name": "Księga Sofoniasza",
+      "testament": "ot",
+      "chapterCount": 3,
+      "expectedVerseCount": 53,
+      "status": "planned"
+    },
+    {
+      "order": 37,
+      "bookId": "HAG",
+      "slug": "aggeusza",
+      "name": "Księga Aggeusza",
+      "testament": "ot",
+      "chapterCount": 2,
+      "expectedVerseCount": 38,
+      "status": "planned"
+    },
+    {
+      "order": 38,
+      "bookId": "ZEC",
+      "slug": "zachariasza",
+      "name": "Księga Zachariasza",
+      "testament": "ot",
+      "chapterCount": 14,
+      "expectedVerseCount": 211,
+      "status": "planned"
+    },
+    {
+      "order": 39,
+      "bookId": "MAL",
+      "slug": "malachiasza",
+      "name": "Księga Malachiasza",
+      "testament": "ot",
+      "chapterCount": 4,
+      "expectedVerseCount": 55,
+      "status": "planned"
+    },
+    {
+      "order": 40,
+      "bookId": "MAT",
+      "slug": "mateusza",
+      "name": "Ewangelia Mateusza",
+      "testament": "nt",
+      "chapterCount": 28,
+      "expectedVerseCount": 1071,
+      "status": "planned"
+    },
+    {
+      "order": 41,
+      "bookId": "MRK",
+      "slug": "marka",
+      "name": "Ewangelia Marka",
+      "testament": "nt",
+      "chapterCount": 16,
+      "expectedVerseCount": 678,
+      "status": "planned"
+    },
+    {
+      "order": 42,
+      "bookId": "LUK",
+      "slug": "lukasza",
+      "name": "Ewangelia Łukasza",
+      "testament": "nt",
+      "chapterCount": 24,
+      "expectedVerseCount": 1151,
+      "status": "planned"
+    },
+    {
+      "order": 43,
+      "bookId": "JHN",
+      "slug": "jana",
+      "name": "Ewangelia Jana",
+      "testament": "nt",
+      "chapterCount": 21,
+      "expectedVerseCount": 879,
+      "status": "in_progress",
+      "availableChapters": 1,
+      "availableVerses": 51
+    },
+    {
+      "order": 44,
+      "bookId": "ACT",
+      "slug": "dzieje",
+      "name": "Dzieje Apostolskie",
+      "testament": "nt",
+      "chapterCount": 28,
+      "expectedVerseCount": 1007,
+      "status": "planned"
+    },
+    {
+      "order": 45,
+      "bookId": "ROM",
+      "slug": "rzymian",
+      "name": "List do Rzymian",
+      "testament": "nt",
+      "chapterCount": 16,
+      "expectedVerseCount": 433,
+      "status": "planned"
+    },
+    {
+      "order": 46,
+      "bookId": "1CO",
+      "slug": "1-koryntian",
+      "name": "1 List do Koryntian",
+      "testament": "nt",
+      "chapterCount": 16,
+      "expectedVerseCount": 437,
+      "status": "planned"
+    },
+    {
+      "order": 47,
+      "bookId": "2CO",
+      "slug": "2-koryntian",
+      "name": "2 List do Koryntian",
+      "testament": "nt",
+      "chapterCount": 13,
+      "expectedVerseCount": 257,
+      "status": "planned"
+    },
+    {
+      "order": 48,
+      "bookId": "GAL",
+      "slug": "galacjan",
+      "name": "List do Galacjan",
+      "testament": "nt",
+      "chapterCount": 6,
+      "expectedVerseCount": 149,
+      "status": "planned"
+    },
+    {
+      "order": 49,
+      "bookId": "EPH",
+      "slug": "efezjan",
+      "name": "List do Efezjan",
+      "testament": "nt",
+      "chapterCount": 6,
+      "expectedVerseCount": 155,
+      "status": "planned"
+    },
+    {
+      "order": 50,
+      "bookId": "PHP",
+      "slug": "filipian",
+      "name": "List do Filipian",
+      "testament": "nt",
+      "chapterCount": 4,
+      "expectedVerseCount": 104,
+      "status": "planned"
+    },
+    {
+      "order": 51,
+      "bookId": "COL",
+      "slug": "kolosan",
+      "name": "List do Kolosan",
+      "testament": "nt",
+      "chapterCount": 4,
+      "expectedVerseCount": 95,
+      "status": "planned"
+    },
+    {
+      "order": 52,
+      "bookId": "1TH",
+      "slug": "1-tesaloniczan",
+      "name": "1 List do Tesaloniczan",
+      "testament": "nt",
+      "chapterCount": 5,
+      "expectedVerseCount": 89,
+      "status": "planned"
+    },
+    {
+      "order": 53,
+      "bookId": "2TH",
+      "slug": "2-tesaloniczan",
+      "name": "2 List do Tesaloniczan",
+      "testament": "nt",
+      "chapterCount": 3,
+      "expectedVerseCount": 47,
+      "status": "planned"
+    },
+    {
+      "order": 54,
+      "bookId": "1TI",
+      "slug": "1-tymoteusza",
+      "name": "1 List do Tymoteusza",
+      "testament": "nt",
+      "chapterCount": 6,
+      "expectedVerseCount": 113,
+      "status": "planned"
+    },
+    {
+      "order": 55,
+      "bookId": "2TI",
+      "slug": "2-tymoteusza",
+      "name": "2 List do Tymoteusza",
+      "testament": "nt",
+      "chapterCount": 4,
+      "expectedVerseCount": 83,
+      "status": "planned"
+    },
+    {
+      "order": 56,
+      "bookId": "TIT",
+      "slug": "tytusa",
+      "name": "List do Tytusa",
+      "testament": "nt",
+      "chapterCount": 3,
+      "expectedVerseCount": 46,
+      "status": "planned"
+    },
+    {
+      "order": 57,
+      "bookId": "PHM",
+      "slug": "filemona",
+      "name": "List do Filemona",
+      "testament": "nt",
+      "chapterCount": 1,
+      "expectedVerseCount": 25,
+      "status": "planned"
+    },
+    {
+      "order": 58,
+      "bookId": "HEB",
+      "slug": "hebrajczykow",
+      "name": "List do Hebrajczyków",
+      "testament": "nt",
+      "chapterCount": 13,
+      "expectedVerseCount": 303,
+      "status": "planned"
+    },
+    {
+      "order": 59,
+      "bookId": "JAS",
+      "slug": "jakuba",
+      "name": "List Jakuba",
+      "testament": "nt",
+      "chapterCount": 5,
+      "expectedVerseCount": 108,
+      "status": "planned"
+    },
+    {
+      "order": 60,
+      "bookId": "1PE",
+      "slug": "1-piotra",
+      "name": "1 List Piotra",
+      "testament": "nt",
+      "chapterCount": 5,
+      "expectedVerseCount": 105,
+      "status": "planned"
+    },
+    {
+      "order": 61,
+      "bookId": "2PE",
+      "slug": "2-piotra",
+      "name": "2 List Piotra",
+      "testament": "nt",
+      "chapterCount": 3,
+      "expectedVerseCount": 61,
+      "status": "planned"
+    },
+    {
+      "order": 62,
+      "bookId": "1JN",
+      "slug": "1-jana",
+      "name": "1 List Jana",
+      "testament": "nt",
+      "chapterCount": 5,
+      "expectedVerseCount": 105,
+      "status": "planned"
+    },
+    {
+      "order": 63,
+      "bookId": "2JN",
+      "slug": "2-jana",
+      "name": "2 List Jana",
+      "testament": "nt",
+      "chapterCount": 1,
+      "expectedVerseCount": 13,
+      "status": "planned"
+    },
+    {
+      "order": 64,
+      "bookId": "3JN",
+      "slug": "3-jana",
+      "name": "3 List Jana",
+      "testament": "nt",
+      "chapterCount": 1,
+      "expectedVerseCount": 14,
+      "status": "planned"
+    },
+    {
+      "order": 65,
+      "bookId": "JUD",
+      "slug": "judy",
+      "name": "List Judy",
+      "testament": "nt",
+      "chapterCount": 1,
+      "expectedVerseCount": 25,
+      "status": "planned"
+    },
+    {
+      "order": 66,
+      "bookId": "REV",
+      "slug": "apokalipsa",
+      "name": "Apokalipsa św. Jana",
+      "testament": "nt",
+      "chapterCount": 22,
+      "expectedVerseCount": 404,
+      "status": "planned"
+    }
+  ]
+}
