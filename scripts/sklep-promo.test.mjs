@@ -116,9 +116,9 @@ test('Sklep SEO, AI Bots (AEO/GEO), Global /sklep/en, GA4 & @w Search Optimizati
 
   // AI Bot Discovery files
   const sklepLlms = read('sklep/llms.txt');
-  assert.ok(sklepLlms.includes('https://polskieradio.cc/sklep/en') && sklepLlms.includes('515 Products'));
+  assert.ok(sklepLlms.includes('https://polskieradio.cc/sklep/en') && sklepLlms.includes('757 Products'));
   const shopCatalog = JSON.parse(read('sklep/catalog.json'));
-  assert.equal(shopCatalog.catalogStats.productsCount, 515);
+  assert.equal(shopCatalog.catalogStats.productsCount, 757);
   assert.ok(read('llms.txt').includes('https://polskieradio.cc/sklep/llms.txt'));
   assert.ok(read('llms-full.txt').includes('https://polskieradio.cc/sklep/en'));
 
