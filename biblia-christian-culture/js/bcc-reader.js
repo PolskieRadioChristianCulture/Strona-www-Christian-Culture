@@ -1,19 +1,18 @@
-/* Biblia Christian Culture (BCC) — Czytnik, warstwy, odsłuch, ElevenReader, integracja misyjna i CC-ONE */
+/* Biblia Christian Culture (BCC) — Art Direction 2.0: Reader, Aa Typography, Drawers, Audio & Mission */
 (function () {
   'use strict';
 
   var THEME_KEY = 'bcc_theme_v1';
   var FONT_KEY = 'bcc_font_px_v1';
+  var LINE_HEIGHT_KEY = 'bcc_line_height_v1';
   var LAST_READ_KEY = 'bcc_last_read_v1';
   var ANNOT_KEY = 'bcc_user_annotations_v1';
   var PATRON_DECL_KEY = 'bcc_patron_declarations_v1';
   var PRAYER_REMINDER_KEY = 'bcc_prayer_reminder_v1';
-
   var THEMES = ['paper', 'sepia', 'night'];
 
   function trackBcc(eventName, params) {
     try {
-      // Nigdy nie wysyłamy prywatnych notatek, intencji modlitewnych ani danych osobowych.
       var safe = Object.assign({}, params || {});
       delete safe.note;
       delete safe.prayerText;
@@ -49,8 +48,8 @@
     var backdrop = document.getElementById(id);
     if (!backdrop) return;
     backdrop.hidden = false;
-    var firstBtn = backdrop.querySelector('button, a, select, input, textarea');
-    if (firstBtn) firstBtn.focus();
+    var first = backdrop.querySelector('button, a, select, input, textarea');
+    if (first) first.focus();
   }
 
   function closeModal(id) {
@@ -58,37 +57,68 @@
     if (backdrop) backdrop.hidden = true;
   }
 
-  function wireGlobalModals() {
+  function wireGlobalOverlays() {
     document.querySelectorAll('[data-close-modal]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         closeModal(btn.getAttribute('data-close-modal'));
       });
     });
 
-    document.querySelectorAll('.bcc-modal-backdrop').forEach(function (bd) {
+    document.querySelectorAll('.bcc-modal-backdrop, .bcc-drawer-backdrop').forEach(function (bd) {
       bd.addEventListener('click', function (e) {
         if (e.target === bd) bd.hidden = true;
       });
     });
 
-    var moreBtn = document.getElementById('bccMoreEcosystemBtn');
-    if (moreBtn) {
-      moreBtn.addEventListener('click', function () {
-        openModal('bccEcosystemModal');
-        moreBtn.setAttribute('aria-expanded', 'true');
+    var menuBtn = document.getElementById('bccMenuDrawerBtn');
+    if (menuBtn) {
+      menuBtn.addEventListener('click', function () {
+        openModal('bccMenuDrawer');
+        menuBtn.setAttribute('aria-expanded', 'true');
+      });
+    }
+
+    var bookDrawerBtn = document.getElementById('bccBookDrawerBtn');
+    if (bookDrawerBtn) {
+      bookDrawerBtn.addEventListener('click', function () {
+        openModal('bccBookDrawer');
+        bookDrawerBtn.setAttribute('aria-expanded', 'true');
+      });
+    }
+
+    var aaBtn = document.getElementById('bccAaBtn');
+    var aaPop = document.getElementById('bccAaPopover');
+    if (aaBtn && aaPop) {
+      aaBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var next = !aaPop.hidden;
+        aaPop.hidden = next;
+        aaBtn.setAttribute('aria-expanded', next ? 'false' : 'true');
+      });
+      document.addEventListener('click', function (e) {
+        if (!aaPop.hidden && !aaPop.contains(e.target) && e.target !== aaBtn) {
+          aaPop.hidden = true;
+          aaBtn.setAttribute('aria-expanded', 'false');
+        }
       });
     }
 
     window.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') {
-        document.querySelectorAll('.bcc-modal-backdrop:not([hidden])').forEach(function (bd) {
+        document.querySelectorAll('.bcc-modal-backdrop:not([hidden]), .bcc-drawer-backdrop:not([hidden])').forEach(function (bd) {
           bd.hidden = true;
         });
-        if (moreBtn) moreBtn.setAttribute('aria-expanded', 'false');
-        if (document.body.classList.contains('bcc-focus-mode')) {
-          document.body.classList.remove('bcc-focus-mode');
+        if (aaPop && !aaPop.hidden) {
+          aaPop.hidden = true;
+          if (aaBtn) aaBtn.setAttribute('aria-expanded', 'false');
+        }
+        if (document.body.classList.contains('bcc-focus')) {
+          document.body.classList.remove('bcc-focus');
           var ft = document.getElementById('bccFocusToggle');
-          if (ft) ft.setAttribute('aria-pressed', 'false');
+          if (ft) {
+            ft.setAttribute('aria-pressed', 'false');
+            ft.textContent = 'Skupienie';
+          }
         }
       }
     });
@@ -104,9 +134,7 @@
   function applyTheme(theme) {
     var chosen = THEMES.indexOf(theme) >= 0 ? theme : 'paper';
     document.documentElement.setAttribute('data-theme', chosen);
-    try {
-      localStorage.setItem(THEME_KEY, chosen);
-    } catch (_) {}
+    try { localStorage.setItem(THEME_KEY, chosen); } catch (_) {}
     syncThemeButtons(chosen);
   }
 
@@ -143,7 +171,7 @@
           return;
         }
       }
-      statusEl.innerHTML = 'Czytasz bez logowania (notatki i zakładki pozostają lokalnie w tej przeglądarce). <a href="/lumina-login" style="color:var(--accent);">Zaloguj przez Lumina</a>';
+      statusEl.innerHTML = 'Czytasz bez logowania (zakładki i notatki pozostają lokalnie w urządzeniu). <a href="/lumina-login" style="color:var(--gold);">Zaloguj przez Lumina</a>';
     }
     updateIdentityUi();
     if (window.CCIdentity && typeof window.CCIdentity.onChange === 'function') {
@@ -181,14 +209,14 @@
   }
 
   function initExportsManifest() {
-    var quick = document.getElementById('bccExportsQuickList');
-    if (!quick) return;
+    var listEl = document.getElementById('bccExportsModalList');
     fetch('/biblia-christian-culture/exports/manifest.json', { cache: 'no-store' })
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (manifest) {
         if (!manifest || !Array.isArray(manifest.files) || !manifest.files.length) return;
-        quick.innerHTML = manifest.files
-          .map(function (f) {
+        if (listEl) {
+          listEl.innerHTML = '';
+          manifest.files.forEach(function (f) {
             var kb = f.bytes ? ' (' + Math.max(1, Math.round(f.bytes / 1024)) + ' KB)' : '';
             var a = document.createElement('a');
             a.className = 'bcc-btn';
@@ -199,28 +227,22 @@
             a.addEventListener('click', function () {
               trackBcc('bcc_export', { format: f.format, profile: f.profile, scope: f.scope, revision: f.revision });
             });
-            return a;
-          })
-          .reduce(function (frag, node) {
-            frag.appendChild(node);
-            return frag;
-          }, document.createDocumentFragment());
+            listEl.appendChild(a);
+          });
+        }
       })
       .catch(function () {});
-
-    quick.querySelectorAll('[data-bcc-export-format]').forEach(function (a) {
-      a.addEventListener('click', function () {
-        trackBcc('bcc_export', { format: a.getAttribute('data-bcc-export-format') || 'unknown' });
-      });
-    });
   }
 
   function initMissionActions(readerContext) {
     var openPatron = document.getElementById('bccOpenPatronageBtn');
     if (openPatron) {
-      openPatron.addEventListener('click', function () {
-        openModal('bccPatronageModal');
-      });
+      openPatron.addEventListener('click', function () { openModal('bccPatronageModal'); });
+    }
+
+    var openExports = document.getElementById('bccOpenExportsModalBtn');
+    if (openExports) {
+      openExports.addEventListener('click', function () { openModal('bccExportsModal'); });
     }
 
     var saveDecl = document.getElementById('bccPatronSaveDeclBtn');
@@ -243,7 +265,7 @@
         });
         saveJson(PATRON_DECL_KEY, list);
         if (patronRes) {
-          patronRes.textContent = 'Zapisano lokalną deklarację („deklaracja”). Ewentualna wpłata finansowa weryfikowana jest osobno w zewnętrznym systemie wsparcia i nigdy nie wpływa na tekst przekładu.';
+          patronRes.textContent = 'Zapisano lokalną deklarację („deklaracja”). Ewentualna wpłata finansowa weryfikowana jest osobno w systemie wsparcia i nigdy nie wpływa na tekst przekładu.';
         }
         trackBcc('bcc_patronage_click', { scope: scope, kind: kind, anonymous: anon });
       });
@@ -270,7 +292,6 @@
       });
     }
 
-    // Nigdy nie emitujemy fałszywej konwersji bcc_donation_confirmed po kliknięciu
     document.querySelectorAll('[data-bcc-external]').forEach(function (lnk) {
       lnk.addEventListener('click', function () {
         trackBcc('bcc_patronage_click', { channel: lnk.getAttribute('data-bcc-external') });
@@ -295,7 +316,7 @@
         var consentCb = document.getElementById('bccPrayerConsent');
         var resEl = document.getElementById('bccPrayerResult');
         if (!consentCb || !consentCb.checked) {
-          if (resEl) resEl.textContent = 'Zaznacz świadomą zgodę powyżej, aby zapisać lokalne przypomnienie, albo módl się po prostu bez żadnego zapisu.';
+          if (resEl) resEl.textContent = 'Zaznacz świadomą zgodę powyżej, aby zapisać lokalne przypomnienie, albo módl się bez żadnego zapisu.';
           return;
         }
         saveJson(PRAYER_REMINDER_KEY, { enabled: true, updatedAt: new Date().toISOString() });
@@ -304,9 +325,10 @@
     }
 
     var shareOpen = document.getElementById('bccShareOpenBtn');
+    var rev = readerContext.revision || '0.4.0';
     function prepareShareLinks(customQuote, customUrl) {
       var baseUrl = customUrl || (shareOpen && shareOpen.getAttribute('data-share-url')) || window.location.href.split('#')[0];
-      var quote = customQuote || '„Na początku już istniało Słowo. Słowo było z Bogiem i Bogiem było Słowo.” — J 1,1 (BCC v0.1.0, wersja robocza)';
+      var quote = customQuote || '„Na początku już istniało Słowo. I Słowo było z Bogiem. I Bogiem było Słowo.” — J 1,1 (BCC v' + rev + ', wersja robocza)';
       var utmTail = 'utm_medium=social&utm_campaign=bcc_launch&utm_content=jhn_01';
       var sep = baseUrl.indexOf('?') >= 0 ? '&' : '?';
 
@@ -352,9 +374,8 @@
     var copyShareBtn = document.getElementById('bccCopyShareLinkBtn');
     if (copyShareBtn) {
       copyShareBtn.addEventListener('click', function () {
-        var payload = activeShare.quote + ' — ' + activeShare.baseUrl;
         if (navigator.clipboard) {
-          navigator.clipboard.writeText(payload).then(function () {
+          navigator.clipboard.writeText(activeShare.quote + ' — ' + activeShare.baseUrl).then(function () {
             if (shareStatus) shareStatus.textContent = 'Skopiowano do schowka.';
             trackBcc('bcc_share', { method: 'clipboard' });
           });
@@ -370,16 +391,16 @@
           canvas.width = 1080;
           canvas.height = 1080;
           var ctx = canvas.getContext('2d');
-          ctx.fillStyle = '#101519';
+          ctx.fillStyle = '#141513';
           ctx.fillRect(0, 0, 1080, 1080);
-          ctx.strokeStyle = '#A77D48';
-          ctx.lineWidth = 3;
+          ctx.strokeStyle = '#84662D';
+          ctx.lineWidth = 2;
           ctx.strokeRect(48, 48, 984, 984);
-          ctx.fillStyle = '#DFBE8A';
-          ctx.font = '600 24px sans-serif';
+          ctx.fillStyle = '#D3B77C';
+          ctx.font = '600 22px sans-serif';
           ctx.textAlign = 'center';
           ctx.fillText('BIBLIA CHRISTIAN CULTURE', 540, 130);
-          ctx.fillStyle = '#F7F5EF';
+          ctx.fillStyle = '#EEE9DF';
           ctx.font = '40px Georgia, serif';
           var words = activeShare.quote.split(' ');
           var line = '';
@@ -395,18 +416,18 @@
             }
           }
           if (line) ctx.fillText(line, 540, y);
-          ctx.fillStyle = '#B6B5AC';
-          ctx.font = '22px sans-serif';
+          ctx.fillStyle = '#BCB3A4';
+          ctx.font = '20px sans-serif';
           ctx.fillText('polskieradio.cc/biblia-christian-culture', 540, 960);
 
           var a = document.createElement('a');
           a.href = canvas.toDataURL('image/png');
-          a.download = 'bcc-karta-cytatu-v0.1.0.png';
+          a.download = 'bcc-karta-cytatu-v' + rev + '.png';
           a.click();
           if (shareStatus) shareStatus.textContent = 'Wygenerowano i pobrano kartę cytatu PNG.';
           trackBcc('bcc_share', { method: 'quote_card_png' });
         } catch (_) {
-          if (shareStatus) shareStatus.textContent = 'Nie udało się wygenerować karty PNG w tej przeglądarce.';
+          if (shareStatus) shareStatus.textContent = 'Nie udało się wygenerować karty PNG.';
         }
       });
     }
@@ -418,25 +439,15 @@
     });
 
     var elevenOpen = document.getElementById('bccElevenOpen');
-    var missionListen = document.getElementById('bccMissionListenBtn');
-    if (elevenOpen) {
-      elevenOpen.addEventListener('click', function () {
-        openModal('bccElevenModal');
-        trackBcc('bcc_listen_click', { method: 'elevenreader_modal' });
-      });
-    }
-    if (missionListen) {
-      missionListen.addEventListener('click', function () {
-        var bar = document.getElementById('bccAudioBar');
-        if (bar) {
-          bar.hidden = false;
+    var elevenMission = document.getElementById('bccMissionElevenBtn');
+    [elevenOpen, elevenMission].forEach(function (btn) {
+      if (btn) {
+        btn.addEventListener('click', function () {
           openModal('bccElevenModal');
-        } else {
-          openModal('bccElevenModal');
-        }
-        trackBcc('bcc_listen_click', { method: 'mission_listen' });
-      });
-    }
+          trackBcc('bcc_listen_click', { method: 'elevenreader_modal' });
+        });
+      }
+    });
 
     var elevenCopy = document.getElementById('bccElevenCopyTextUrlBtn');
     var elevenSt = document.getElementById('bccElevenStatus');
@@ -454,14 +465,14 @@
     var elevenShare = document.getElementById('bccElevenShareEpubBtn');
     if (elevenShare) {
       elevenShare.addEventListener('click', function () {
-        var epubUrl = '/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.1.0.epub';
+        var epubUrl = '/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v' + rev + '.epub';
         fetch(epubUrl)
           .then(function (r) { return r.blob(); })
           .then(function (blob) {
-            var file = new File([blob], 'bcc-jana-01-pl-czytelnicze-v0.1.0.epub', { type: 'application/epub+zip' });
+            var file = new File([blob], 'bcc-jana-01-pl-czytelnicze-v' + rev + '.epub', { type: 'application/epub+zip' });
             if (navigator.canShare && navigator.canShare({ files: [file] }) && navigator.share) {
               return navigator.share({ title: 'Biblia Christian Culture — Jana 1', files: [file] }).then(function () {
-                if (elevenSt) elevenSt.textContent = 'Przekazano plik EPUB do systemowego menu udostępniania.';
+                if (elevenSt) elevenSt.textContent = 'Przekazano plik EPUB do systemowego udostępniania.';
               });
             }
             if (navigator.share) {
@@ -471,12 +482,12 @@
             }
             if (navigator.clipboard) {
               return navigator.clipboard.writeText(cleanTextUrl).then(function () {
-                if (elevenSt) elevenSt.textContent = 'Przeglądarka nie obsługuje bezpośredniego udostępniania pliku — skopiowano adres czystego tekstu do wklejenia w ElevenReader.';
+                if (elevenSt) elevenSt.textContent = 'Skopiowano adres czystego tekstu do wklejenia w ElevenReader.';
               });
             }
           })
           .catch(function () {
-            if (elevenSt) elevenSt.textContent = 'Użyj przycisku „Pobierz EPUB” lub skopiuj adres czystego tekstu powyżej.';
+            if (elevenSt) elevenSt.textContent = 'Użyj przycisku „Pobierz EPUB” lub skopiuj adres czystego tekstu.';
           });
       });
     }
@@ -488,7 +499,7 @@
     var root = document.getElementById('bccReaderRoot');
     if (!root) return {};
 
-    var revision = root.getAttribute('data-revision') || '0.1.0';
+    var revision = root.getAttribute('data-revision') || '0.4.0';
     var status = root.getAttribute('data-status') || 'draft';
     var ctx = {
       bookId: root.getAttribute('data-book-id') || 'JHN',
@@ -510,35 +521,52 @@
       status: status
     });
 
-    var jump = document.getElementById('bccChapterJump');
-    if (jump) {
-      jump.addEventListener('change', function () {
-        if (jump.value) window.location.href = jump.value;
-      });
+    // Rozmiar czcionki i interlinia (Aa)
+    var flow = document.querySelector('.bcc-verses');
+    var fontPx = Number(localStorage.getItem(FONT_KEY) || 0);
+    if (fontPx >= 16 && fontPx <= 36 && flow) {
+      flow.style.setProperty('--bcc-font-px', fontPx + 'px');
+    } else {
+      fontPx = window.innerWidth <= 720 ? 20 : 22;
     }
 
-    // Rozmiar czcionki (16px – 36px)
-    var flow = document.querySelector('.bcc-scripture-flow');
-    var fontPx = Number(localStorage.getItem(FONT_KEY) || 21);
-    fontPx = Math.max(16, Math.min(36, fontPx || 21));
-    function applyFont() {
-      if (flow) flow.style.setProperty('--bcc-font-size', fontPx + 'px');
+    function setFontPx(px) {
+      fontPx = Math.max(16, Math.min(36, px));
+      if (flow) flow.style.setProperty('--bcc-font-px', fontPx + 'px');
       try { localStorage.setItem(FONT_KEY, String(fontPx)); } catch (_) {}
     }
-    applyFont();
+
     var downBtn = document.getElementById('bccFontDown');
     var upBtn = document.getElementById('bccFontUp');
-    if (downBtn) downBtn.addEventListener('click', function () { fontPx = Math.max(16, fontPx - 2); applyFont(); });
-    if (upBtn) upBtn.addEventListener('click', function () { fontPx = Math.min(36, fontPx + 2); applyFont(); });
+    if (downBtn) downBtn.addEventListener('click', function () { setFontPx(fontPx - 2); });
+    if (upBtn) upBtn.addEventListener('click', function () { setFontPx(fontPx + 2); });
+
+    var savedLh = localStorage.getItem(LINE_HEIGHT_KEY);
+    function applyLineHeight(val) {
+      if (!val || !flow) return;
+      flow.style.setProperty('--bcc-line-height', val);
+      try { localStorage.setItem(LINE_HEIGHT_KEY, val); } catch (_) {}
+      document.querySelectorAll('[data-set-lh]').forEach(function (b) {
+        b.setAttribute('aria-pressed', b.getAttribute('data-set-lh') === val ? 'true' : 'false');
+      });
+    }
+    if (savedLh) applyLineHeight(savedLh);
+    document.querySelectorAll('[data-set-lh]').forEach(function (btn) {
+      btn.addEventListener('click', function () { applyLineHeight(btn.getAttribute('data-set-lh')); });
+    });
 
     // Tryb skupienia
     var focusToggle = document.getElementById('bccFocusToggle');
     var focusExit = document.getElementById('bccFocusExitBtn');
     function setFocusMode(on) {
-      document.body.classList.toggle('bcc-focus-mode', on);
-      if (focusToggle) focusToggle.setAttribute('aria-pressed', on ? 'true' : 'false');
+      document.body.classList.toggle('bcc-focus', on);
+      if (focusToggle) {
+        focusToggle.setAttribute('aria-pressed', on ? 'true' : 'false');
+        focusToggle.textContent = on ? 'Wyjdź ze skupienia' : 'Skupienie';
+      }
+      if (on && root) root.scrollIntoView({ block: 'start' });
     }
-    if (focusToggle) focusToggle.addEventListener('click', function () { setFocusMode(!document.body.classList.contains('bcc-focus-mode')); });
+    if (focusToggle) focusToggle.addEventListener('click', function () { setFocusMode(!document.body.classList.contains('bcc-focus')); });
     if (focusExit) focusExit.addEventListener('click', function () { setFocusMode(false); });
 
     // 4 warstwy: Przekład, Oryginał, Głębia, Osobiście
@@ -566,8 +594,8 @@
       });
     });
 
-    // Adnotacje wersetów (podkreślenia, zakładki, prywatne notatki)
-    var verseEls = Array.from(document.querySelectorAll('.bcc-verse[data-verse-id]'));
+    // Interakcja na wersecie
+    var verseEls = Array.from(document.querySelectorAll('.bcc-v[data-verse-id]'));
     var menuEl = document.getElementById('bccVerseMenu');
     var menuTitle = document.getElementById('bccVerseMenuTitle');
     var fbMsg = document.getElementById('bccVerseFeedbackMsg');
@@ -575,9 +603,7 @@
     var noteInput = document.getElementById('bccNoteInput');
     var activeVerseEl = null;
 
-    function getAnnotations() {
-      return loadJson(ANNOT_KEY, {});
-    }
+    function getAnnotations() { return loadJson(ANNOT_KEY, {}); }
 
     function refreshVerseBadges() {
       var data = getAnnotations();
@@ -588,9 +614,9 @@
         var badge = el.querySelector('[data-verse-badge]');
         if (badge) {
           var tags = [];
-          if (rec.bookmark) tags.push('Zakładka');
-          if (rec.note) tags.push('Notatka');
-          badge.textContent = tags.length ? '[' + tags.join(' · ') + ']' : '';
+          if (rec.bookmark) tags.push('zakładka');
+          if (rec.note) tags.push('notatka');
+          badge.textContent = tags.length ? '(' + tags.join(', ') + ')' : '';
         }
       });
     }
@@ -604,7 +630,7 @@
       var id = el.getAttribute('data-verse-id');
       var num = el.getAttribute('data-verse-num');
       var rec = getAnnotations()[id] || {};
-      if (menuTitle) menuTitle.textContent = 'J 1,' + num + ' · BCC v' + revision + ' (' + (status === 'published' ? 'zatwierdzona' : 'wersja robocza') + ')';
+      if (menuTitle) menuTitle.textContent = 'J 1,' + num + ' · BCC v' + revision + ' (wersja robocza)';
       var fbLink = document.getElementById('bccVerseFeedbackLink');
       if (fbLink) fbLink.href = '/biblia-christian-culture/zglos-uwage/?verse=' + encodeURIComponent(id) + '&rev=' + encodeURIComponent(revision);
       if (noteInput) noteInput.value = rec.note || '';
@@ -644,7 +670,7 @@
         if (!activeVerseEl) return;
         var num = activeVerseEl.getAttribute('data-verse-num');
         var txt = activeVerseEl.getAttribute('data-verse-text');
-        var citation = '„' + txt + '” — J 1,' + num + ' (Biblia Christian Culture v' + revision + ', ' + (status === 'published' ? 'wydanie zatwierdzone' : 'wersja robocza') + ') https://polskieradio.cc/biblia-christian-culture/jana/1/#w' + num;
+        var citation = '„' + txt + '” — J 1,' + num + ' (Biblia Christian Culture v' + revision + ', wersja robocza) https://polskieradio.cc/biblia-christian-culture/jana/1/#w' + num;
         if (navigator.clipboard) {
           navigator.clipboard.writeText(citation).then(function () {
             if (fbMsg) fbMsg.textContent = 'Skopiowano werset z odniesieniem i wersją.';
@@ -727,7 +753,7 @@
       });
     }
 
-    // Wbudowany odsłuch (Web Speech API) — wyłącznie po akcji użytkownika
+    // Wbudowany odsłuch (Web Speech API)
     var audioToggle = document.getElementById('bccAudioToggle');
     var audioBar = document.getElementById('bccAudioBar');
     var playBtn = document.getElementById('bccAudioPlayBtn');
@@ -736,7 +762,6 @@
     var rateSel = document.getElementById('bccAudioRate');
     var voiceSel = document.getElementById('bccAudioVoice');
     var audioStatus = document.getElementById('bccAudioStatus');
-    var speakingIndex = -1;
     var stopRequested = false;
 
     function clearSpeakingHighlight() {
@@ -772,37 +797,28 @@
 
     function stopSpeech() {
       stopRequested = true;
-      speakingIndex = -1;
       clearSpeakingHighlight();
-      if ('speechSynthesis' in window) {
-        window.speechSynthesis.cancel();
-      }
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
       if (audioStatus) audioStatus.textContent = 'Odsłuch zatrzymany.';
     }
 
     function speakFromIndex(idx) {
       if (!('speechSynthesis' in window)) {
         if (audioStatus) {
-          audioStatus.innerHTML = 'Ta przeglądarka nie obsługuje wbudowanego lektora. Skorzystaj z <a href="/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.1.0.txt" download>pliku TXT</a> lub ElevenReader.';
+          audioStatus.innerHTML = 'Ta przeglądarka nie obsługuje lektora. Skorzystaj z <a href="/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v' + revision + '.txt" download>pliku TXT</a> lub ElevenReader.';
         }
         return;
       }
       var voices = window.speechSynthesis.getVoices() || [];
-      var hasPl = voices.some(function (v) { return /^pl/i.test(v.lang || ''); });
-      if (!hasPl && audioStatus) {
-        audioStatus.textContent = 'Uwaga: brak polskiego głosu systemowego w urządzeniu — przeglądarka użyje głosu domyślnego lub pobierz plik TXT / ElevenReader.';
-      }
       window.speechSynthesis.cancel();
       stopRequested = false;
 
       function nextVerse(i) {
         if (stopRequested || i >= verseEls.length) {
           clearSpeakingHighlight();
-          if (!stopRequested && audioStatus) audioStatus.textContent = 'Zakończono odsłuch dostępnego zakresu.';
-          speakingIndex = -1;
+          if (!stopRequested && audioStatus) audioStatus.textContent = 'Zakończono odsłuch rozdziału.';
           return;
         }
-        speakingIndex = i;
         var el = verseEls[i];
         clearSpeakingHighlight();
         el.classList.add('is-speaking');
@@ -813,17 +829,14 @@
           var chosenVoice = voices.find(function (v) { return v.name === voiceSel.value; });
           if (chosenVoice) utter.voice = chosenVoice;
         }
-        if (audioStatus) audioStatus.textContent = 'Odtwarzanie: J 1,' + el.getAttribute('data-verse-num');
-        utter.onend = function () {
-          if (!stopRequested) nextVerse(i + 1);
-        };
+        if (audioStatus) audioStatus.textContent = 'Czytanie: J 1,' + el.getAttribute('data-verse-num');
+        utter.onend = function () { if (!stopRequested) nextVerse(i + 1); };
         utter.onerror = function () {
           clearSpeakingHighlight();
-          if (audioStatus) audioStatus.textContent = 'Nie udało się odtworzyć głosu systemowego — skorzystaj z pliku TXT lub ElevenReader.';
+          if (audioStatus) audioStatus.textContent = 'Nie udało się odtworzyć głosu — skorzystaj z TXT lub ElevenReader.';
         };
         window.speechSynthesis.speak(utter);
       }
-
       nextVerse(Math.max(0, idx));
     }
 
@@ -832,9 +845,6 @@
         var nextHidden = !audioBar.hidden;
         audioBar.hidden = nextHidden;
         audioToggle.setAttribute('aria-expanded', nextHidden ? 'false' : 'true');
-        if (!nextHidden && !('speechSynthesis' in window) && audioStatus) {
-          audioStatus.innerHTML = 'Wbudowany lektor niedostępny w tej przeglądarce — użyj ElevenReader lub <a href="/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.1.0.txt" download>TXT</a>.';
-        }
       });
     }
     if (playBtn) {
@@ -905,20 +915,16 @@
         if (st) st.textContent = 'Opisz proszę treść uwagi (minimum 6 znaków).';
         return;
       }
-      var ref = (vInput ? vInput.value.trim() : 'JHN.1.1');
-      var rev = (rInput ? rInput.value.trim() : '0.1.0');
+      var ref = vInput ? vInput.value.trim() : 'JHN.1.1';
+      var rev = rInput ? rInput.value.trim() : '0.4.0';
       var cat = (document.getElementById('bccFbCategory') && document.getElementById('bccFbCategory').value) || 'filologia';
       var summary = '[BCC Uwaga] ' + ref + ' (v' + rev + ', ' + cat + '): ' + body;
-      if (navigator.clipboard) {
-        navigator.clipboard.writeText(summary).catch(function () {});
-      }
-      if (st) {
-        st.textContent = 'Przygotowano treść zgłoszenia redakcyjnego (skopiowano do schowka). Uwaga nie modyfikuje automatycznie tekstu przekładu bez przeglądu redakcyjnego.';
-      }
+      if (navigator.clipboard) navigator.clipboard.writeText(summary).catch(function () {});
+      if (st) st.textContent = 'Przygotowano treść zgłoszenia redakcyjnego (skopiowano do schowka). Uwaga nie zmienia tekstu automatycznie bez przeglądu redakcyjnego.';
     });
   }
 
-  wireGlobalModals();
+  wireGlobalOverlays();
   initThemeAndContinue();
   initIdentityAndOffline();
   initExportsManifest();

@@ -34,17 +34,6 @@ function loadExportManifest() {
   }
 }
 
-const ICONS = {
-  book: '<svg class="bcc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>',
-  sound: '<svg class="bcc-icon" viewBox="0 0 24 24" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>',
-  download: '<svg class="bcc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>',
-  share: '<svg class="bcc-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>',
-  heart: '<svg class="bcc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>',
-  eye: '<svg class="bcc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>',
-  note: '<svg class="bcc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg>',
-  menu: '<svg class="bcc-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>'
-};
-
 const GA4_SNIPPET = `  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y4EFTVBPE3"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -53,6 +42,8 @@ const GA4_SNIPPET = `  <script async src="https://www.googletagmanager.com/gtag/
     gtag('config','G-Y4EFTVBPE3',(function(){try{var s=location.search,k='cc_team';if(/[?&]cc_team=1/.test(s))localStorage.setItem(k,'1');if(/[?&]cc_team=0/.test(s))localStorage.removeItem(k);if(localStorage.getItem(k)==='1'||/[?&]in_mcr=1/.test(s)||window.obsstudio)return{traffic_type:'internal'}}catch(e){}return{}})());
   </script><script src="/js/cc-analytics.js?v=20261026_1" defer></script>`;
 
+const BOOK_SVG = `<svg class="bcc-bookart" viewBox="0 0 440 300" role="img" aria-label="Abstrakcyjna otwarta księga w świetle"><defs><linearGradient id="bccPageL" x1="0" x2="1"><stop stop-color="#746044"/><stop offset=".8" stop-color="#e4cf9e"/><stop offset="1" stop-color="#99815c"/></linearGradient><linearGradient id="bccPageR"><stop stop-color="#8d7450"/><stop offset=".25" stop-color="#e7d4a9"/><stop offset="1" stop-color="#a78b60"/></linearGradient></defs><path d="M20 88 Q120 60 220 124 Q320 60 420 88 L430 246 Q320 210 220 278 Q120 210 10 246Z" fill="#3a2c20" stroke="#a88b58"/><path d="M22 72 Q116 42 220 111 L220 263 Q112 197 16 226Z" fill="url(#bccPageL)"/><path d="M220 111 Q324 42 418 72 L424 226 Q328 197 220 263Z" fill="url(#bccPageR)"/><g fill="none" stroke="#6c5739" opacity=".26" stroke-width="1.3"><path d="M45 100 Q126 83 199 130 M43 119 Q125 101 199 148 M42 138 Q124 120 199 166 M41 157 Q123 139 199 184 M40 176 Q122 158 199 202 M39 195 Q121 177 199 220 M241 130 Q314 83 395 100 M241 148 Q315 101 397 119 M241 166 Q316 120 398 138 M241 184 Q317 139 399 157 M241 202 Q318 158 400 176 M241 220 Q319 177 401 195"/></g></svg>`;
+
 function renderHead({ title, description, canonicalPath, robots, jsonLd }) {
   const canonicalUrl = `${CANON_BASE}${canonicalPath}`;
   return `<!DOCTYPE html>
@@ -60,7 +51,7 @@ function renderHead({ title, description, canonicalPath, robots, jsonLd }) {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#101519" />
+  <meta name="theme-color" content="#141513" />
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}" />
   <meta name="robots" content="${esc(robots)}" />
@@ -73,7 +64,7 @@ function renderHead({ title, description, canonicalPath, robots, jsonLd }) {
   <meta property="og:description" content="${esc(description)}" />
   <meta property="og:url" content="${esc(canonicalUrl)}" />
   <meta property="og:locale" content="pl_PL" />
-  <meta property="og:site_name" content="Biblia Christian Culture · PolskieRadio.cc" />
+  <meta property="og:site_name" content="Biblia Christian Culture" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="${esc(title)}" />
   <meta name="twitter:description" content="${esc(description)}" />
@@ -90,215 +81,189 @@ ${GA4_SNIPPET}
 </head>`;
 }
 
-function renderHeader(activePath) {
-  const nav = [
-    { href: '/biblia-christian-culture/', label: 'Start' },
-    { href: '/biblia-christian-culture/jana/', label: 'Ewangelia Jana' },
-    { href: '/biblia-christian-culture/metodologia/', label: 'Metodologia' },
-    { href: '/biblia-christian-culture/postepy/', label: 'Postępy' }
-  ];
+function renderQuietTopbar({ bookLabel, isReader, revision }) {
   return `  <a class="skip-link" href="#main-content">Przejdź do treści</a>
-  <header class="bcc-header">
-    <div class="bcc-wrap bcc-header-inner">
-      <a class="bcc-brand" href="/biblia-christian-culture/">
-        <span class="bcc-brand-mark">BCC</span>
-        <span>Biblia Christian Culture</span>
-      </a>
-      <nav class="bcc-nav" aria-label="Nawigacja Biblia Christian Culture">
-        ${nav
-          .map((item) => {
-            const current = activePath === item.href ? ' aria-current="page"' : '';
-            return `<a class="bcc-nav-link" href="${item.href}"${current}>${esc(item.label)}</a>`;
-          })
-          .join('\n        ')}
-        <button type="button" class="bcc-btn" id="bccMoreEcosystemBtn" aria-expanded="false" aria-controls="bccEcosystemModal">
-          ${ICONS.menu}<span>Więcej CC</span>
-        </button>
-      </nav>
-    </div>
-  </header>`;
-}
-
-function renderFooter() {
-  return `  <footer class="bcc-footer">
-    <div class="bcc-wrap">
-      <div class="bcc-footer-links">
-        <a href="/biblia-christian-culture/">Start BCC</a>
-        <a href="/biblia-christian-culture/jana/">Ewangelia Jana</a>
-        <a href="/biblia-christian-culture/metodologia/">Metodologia</a>
-        <a href="/biblia-christian-culture/postepy/">Postępy</a>
-        <a href="/biblia-christian-culture/historia-zmian/">Historia zmian</a>
-        <a href="/biblia-christian-culture/wspolpraca/">Współpraca</a>
-        <a href="/biblia-christian-culture/zglos-uwage/">Zgłoś uwagę</a>
-        <a href="/biblia-christian-culture/NOTICE">Licencje i atrybucja (NOTICE)</a>
+  <div class="bcc-topbar">
+    <div class="bcc-topbar-inner">
+      <div class="bcc-topbar-left">
+        <a class="bcc-top-btn bcc-topbar-brand" href="/biblia-christian-culture/">BCC</a>
+        <button type="button" class="bcc-top-btn" id="bccBookDrawerBtn" aria-expanded="false" aria-controls="bccBookDrawer">${esc(bookLabel || 'Ewangelia Jana / 1')} ▾</button>
       </div>
-      <p style="margin:0 0 6px;">Biblia Christian Culture (BCC) — projekt osobistego przekładu Pisma Świętego z języków oryginalnych. Część ekosystemu <a href="/">Christian Culture / CC-ONE</a>.</p>
-      <p style="margin:0;">Status podglądu: wersja robocza (bez niezależnej recenzji). Treść Pisma Świętego pozostaje wyraźnie oddzielona od przypisów, wariantów i rozważań.</p>
-    </div>
-  </footer>
-
-  <div class="bcc-modal-backdrop" id="bccEcosystemModal" hidden>
-    <div class="bcc-modal" role="dialog" aria-modal="true" aria-labelledby="bccEcoTitle">
-      <div class="bcc-modal-head">
-        <h2 id="bccEcoTitle">Ekosystem CC-ONE i konto czytelnika</h2>
-        <button type="button" class="bcc-btn" data-close-modal="bccEcosystemModal" aria-label="Zamknij menu">Zamknij</button>
+      <div class="bcc-topbar-right">
+        ${isReader ? `<div class="bcc-aa-wrap">
+          <button type="button" class="bcc-top-btn" id="bccAaBtn" aria-expanded="false" aria-controls="bccAaPopover" aria-label="Ustawienia tekstu i motywu">Aa</button>
+          <div class="bcc-aa-popover" id="bccAaPopover" hidden>
+            <div class="bcc-aa-row">
+              <span class="bcc-aa-label">Rozmiar tekstu</span>
+              <div class="bcc-aa-btns">
+                <button type="button" id="bccFontDown" aria-label="Zmniejsz rozmiar tekstu">A−</button>
+                <button type="button" id="bccFontUp" aria-label="Zwiększ rozmiar tekstu">A+</button>
+              </div>
+            </div>
+            <div class="bcc-aa-row">
+              <span class="bcc-aa-label">Interlinia</span>
+              <div class="bcc-aa-btns">
+                <button type="button" data-set-lh="1.68" aria-pressed="false">Zwarta</button>
+                <button type="button" data-set-lh="1.82" aria-pressed="true">Książkowa</button>
+                <button type="button" data-set-lh="2.0" aria-pressed="false">Szeroka</button>
+              </div>
+            </div>
+            <div class="bcc-aa-row">
+              <span class="bcc-aa-label">Papier</span>
+              <div class="bcc-aa-btns">
+                <button type="button" data-set-theme="paper" aria-pressed="true">Jasny</button>
+                <button type="button" data-set-theme="sepia" aria-pressed="false">Sepia</button>
+                <button type="button" data-set-theme="night" aria-pressed="false">Ciemny</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button type="button" class="bcc-top-btn" id="bccFocusToggle" aria-pressed="false">Skupienie</button>
+        <button type="button" class="bcc-top-btn" id="bccAudioToggle" aria-expanded="false" aria-controls="bccAudioBar">Słuchaj</button>` : ''}
+        <button type="button" class="bcc-top-btn" id="bccMenuDrawerBtn" aria-expanded="false" aria-controls="bccMenuDrawer" data-rev="${esc(revision || '0.4.0')}">Menu</button>
       </div>
-      <p style="margin-top:0;color:var(--muted);font-size:0.9rem;">Czytanie i pobieranie BCC nie wymaga logowania. Zalogowanie przez wspólne konto Lumina pozwala wyłącznie opcjonalnie przenosić własne notatki i zakładki.</p>
-      <div id="bccIdentityStatus" class="bcc-card" style="padding:12px 14px;font-size:0.88rem;">
-        Stan sesji Lumina: sprawdzanie...
-      </div>
-      <div style="display:grid;gap:8px;margin-top:12px;">
-        <a class="bcc-nav-link" href="/wyszukiwarka">Wyszukiwarka Christian Culture</a>
-        <a class="bcc-nav-link" href="/sba">Scrolluj Biblię (Studium kontekstowe)</a>
-        <a class="bcc-nav-link" href="/organizer">Bliżej Boga — Biblijny Organizer</a>
-        <a class="bcc-nav-link" href="/ai/aplikacja">AI dla Jezusa</a>
-        <a class="bcc-nav-link" href="/mess">Lumi Messenger</a>
-        <a class="bcc-nav-link" href="/biblia-audio">Biblia Audio CC (klasyczne nagrania UBG — odrębny przekład)</a>
-        <a class="bcc-nav-link" href="/audiobible/">English Audio Bible</a>
-        <a class="bcc-nav-link" href="/player">Radio Christian Culture (Player)</a>
-        <a class="bcc-nav-link" href="/wspieramto">Wspieram TO</a>
-      </div>
-      <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--border);display:flex;gap:8px;flex-wrap:wrap;">
-        <button type="button" class="bcc-btn" id="bccClearOfflineBtn">Wyczyść pamięć offline BCC</button>
-      </div>
-      <p id="bccOfflineStatus" class="bcc-status-msg" role="status" aria-live="polite"></p>
     </div>
   </div>`;
 }
 
-function renderMissionSection({ bookName, bookId, slug, chapterNum, verseRange, manifestFiles }) {
-  const scopeFiles = manifestFiles.length
-    ? manifestFiles
-    : [
-        {
-          label: 'Jana 1 (PDF A5 czytelniczy)',
-          url: '/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.1.0.pdf',
-          format: 'PDF',
-          profile: 'czytelnicze',
-          bytes: 0
-        },
-        {
-          label: 'Jana 1 (PDF A4 do druku)',
-          url: '/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-a4-v0.1.0.pdf',
-          format: 'PDF A4',
-          profile: 'czytelnicze',
-          bytes: 0
-        },
-        {
-          label: 'Jana 1 (EPUB 3)',
-          url: '/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.1.0.epub',
-          format: 'EPUB',
-          profile: 'czytelnicze',
-          bytes: 0
-        },
-        {
-          label: 'Jana 1 (TXT do odsłuchu)',
-          url: '/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.1.0.txt',
-          format: 'TXT',
-          profile: 'czytelnicze',
-          bytes: 0
-        }
-      ];
-  const wspieramUrl = `/wspieramto?campaign=bcc_launch&book=${encodeURIComponent(bookId)}&chapter=${encodeURIComponent(String(chapterNum || 0))}&edition=bcc-pl`;
-  const canonicalShareUrl = `${CANON_BASE}/${slug === 'projekt' ? '' : chapterNum ? `${slug}/${chapterNum}/` : `${slug}/`}`;
+function renderBookDrawer({ booksCatalog }) {
+  const planned = booksCatalog.books.filter((b) => b.bookId !== 'JHN');
+  const chLinks = ['<a class="bcc-ch-cell is-ready" href="/biblia-christian-culture/jana/1/"><span>Rozdział 1</span><small>1–51 · robocza</small></a>'];
+  for (let i = 2; i <= 21; i++) {
+    chLinks.push(`<div class="bcc-ch-cell" aria-disabled="true" style="opacity:0.6;"><span>${i}</span><small>w przyg.</small></div>`);
+  }
+  return `  <div class="bcc-drawer-backdrop" id="bccBookDrawer" hidden>
+    <div class="bcc-drawer" role="dialog" aria-modal="true" aria-labelledby="bccBookDrawerTitle">
+      <div class="bcc-modal-head">
+        <h2 id="bccBookDrawerTitle">Spis ksiąg i rozdziałów</h2>
+        <button type="button" class="bcc-btn" data-close-modal="bccBookDrawer">Zamknij</button>
+      </div>
+      <p class="bcc-status-note" style="margin-bottom:16px;">Pierwszą publikowaną księgą jest Ewangelia według Jana.</p>
+      <a class="bcc-toc-row" href="/biblia-christian-culture/jana/">
+        <strong>Ewangelia według Jana</strong>
+        <span class="bcc-toc-meta">Rozdział 1 (v0.4) →</span>
+      </a>
+      <div class="bcc-chapters-list">
+        ${chLinks.join('\n        ')}
+      </div>
+      <details class="bcc-toc-disclosure">
+        <summary>Pozostałe 65 ksiąg kanonu (w przygotowaniu)</summary>
+        <div class="bcc-toc-planned-list">
+          ${planned.map((b) => `<span>${esc(b.name)}</span>`).join('\n          ')}
+        </div>
+      </details>
+    </div>
+  </div>`;
+}
 
-  return `  <section id="misja" class="bcc-mission-section" aria-labelledby="misja-heading">
-    <div class="bcc-wrap">
-      <div class="bcc-card" style="padding:clamp(18px,3vw,30px);">
-        <p class="bcc-badge" style="margin:0 0 10px;">Współuczestnictwo · Dobrowolna misja</p>
-        <h2 id="misja-heading" style="margin:0 0 8px;">Pomóż nieść Słowo dalej</h2>
-        <p style="margin:0;color:var(--muted);max-width:68ch;">Pomóż tworzyć kolejne rozdziały i udostępniać Słowo bezpłatnie. Wszystkie formy wsparcia i modlitwy są całkowicie dobrowolne — tekst Pisma Świętego, odsłuch lokalny i pliki do pobrania zawsze pozostają otwarte bez opłat.</p>
-
-        <div class="bcc-mission-grid">
-          <article class="bcc-mission-item">
-            <div>
-              <h3>1. Obejmuję patronat</h3>
-              <p>Obejmij opieką modlitewną lub dobrowolnym wsparciem konkretny rozdział, księgę albo cały projekt BCC. Patronat nie daje wpływu na treść przekładu.</p>
-            </div>
-            <button type="button" class="bcc-btn bcc-btn-accent" id="bccOpenPatronageBtn" data-scope="${esc(bookName)}${chapterNum ? ` ${chapterNum}` : ''}">${ICONS.heart}<span>Wybierz zakres patronatu</span></button>
-          </article>
-
-          <article class="bcc-mission-item">
-            <div>
-              <h3>2. Wspieram TO</h3>
-              <p>Przejdź bezpośrednio do systemu wsparcia CC-ONE (Patronite, Zrzutka, przelew, BLIK) z zachowaniem kontekstu księgi bez Twoich danych w adresie.</p>
-            </div>
-            <a class="bcc-btn bcc-btn-accent" id="bccWspieramToLink" href="${wspieramUrl}">${ICONS.heart}<span>Przejdź do Wspieram TO ↗</span></a>
-          </article>
-
-          <article class="bcc-mission-item">
-            <div>
-              <h3>3. Modlę się</h3>
-              <p>Intencja na dziś: o wierność oryginałowi, pokorę tłumaczy i recenzentów oraz otwarte serca czytelników Słowa.</p>
-            </div>
-            <button type="button" class="bcc-btn" id="bccPrayerBtn">Podejmij intencję modlitwy</button>
-          </article>
-
-          <article class="bcc-mission-item">
-            <div>
-              <h3>4. Podaję dalej / publikuj</h3>
-              <p>Udostępnij czysty odnośnik, cytat z numerem wersji albo wygeneruj spokojną kartę cytatu do przekazania bliskim.</p>
-            </div>
-            <button type="button" class="bcc-btn" id="bccShareOpenBtn" data-share-url="${esc(canonicalShareUrl)}">${ICONS.share}<span>Udostępnij lub pobierz kartę</span></button>
-          </article>
-
-          <article class="bcc-mission-item" id="misja-pobieram">
-            <div>
-              <h3>5. Pobieram (PDF, EPUB, TXT)</h3>
-              <p>Wydanie czytelnicze i studyjne z jednego zatwierdzonego źródła danych, bez blokad. Zakres ${esc(verseRange || 'dostępny')}.</p>
-            </div>
-            <div style="display:flex;flex-wrap:wrap;gap:6px;" id="bccExportsQuickList">
-              ${scopeFiles
-                .slice(0, 4)
-                .map((f) => `<a class="bcc-btn" href="${esc(f.url)}" download data-bcc-export-format="${esc(f.format)}">${ICONS.download}<span>${esc(f.label || f.format)}</span></a>`)
-                .join('')}
-            </div>
-          </article>
-
-          <article class="bcc-mission-item">
-            <div>
-              <h3>6. Słucham</h3>
-              <p>Wbudowany lektor w przeglądarce (bez automatycznego startu) oraz przygotowany eksport do aplikacji ElevenReader.</p>
-            </div>
-            <div style="display:flex;flex-wrap:wrap;gap:6px;">
-              <button type="button" class="bcc-btn" id="bccMissionListenBtn">${ICONS.sound}<span>Odsłuch i ElevenReader</span></button>
-            </div>
-          </article>
+function renderMenuDrawer() {
+  return `  <div class="bcc-drawer-backdrop" id="bccMenuDrawer" hidden>
+    <div class="bcc-drawer" role="dialog" aria-modal="true" aria-labelledby="bccMenuDrawerTitle">
+      <div class="bcc-modal-head">
+        <h2 id="bccMenuDrawerTitle">Biblia Christian Culture</h2>
+        <button type="button" class="bcc-btn" data-close-modal="bccMenuDrawer">Zamknij</button>
+      </div>
+      <nav aria-label="Nawigacja projektu" style="display:grid;gap:8px;margin-bottom:20px;">
+        <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/">Strona główna BCC</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/jana/1/">Ewangelia Jana — Rozdział 1</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/jana/1/tekst/">Czysty HTML do czytników</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/metodologia/">Metodologia i źródła</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/postepy/">Postępy prac</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/historia-zmian/">Historia zmian</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/wspolpraca/">Współpraca i recenzja</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/zglos-uwage/">Zgłoś uwagę</a>
+      </nav>
+      <div style="border-top:1px solid var(--line);padding-top:16px;margin-bottom:18px;">
+        <p class="bcc-eyebrow" style="margin:0 0 8px;">Konto i tryb offline</p>
+        <p id="bccIdentityStatus" class="bcc-status-note" style="margin-bottom:10px;">Czytasz bez logowania.</p>
+        <button type="button" class="bcc-btn" id="bccClearOfflineBtn" style="width:100%;">Wyczyść pamięć offline BCC</button>
+        <p id="bccOfflineStatus" class="bcc-status-msg" role="status" aria-live="polite"></p>
+      </div>
+      <div style="border-top:1px solid var(--line);padding-top:16px;">
+        <p class="bcc-eyebrow" style="margin:0 0 8px;">Ekosystem Christian Culture</p>
+        <div style="display:grid;gap:6px;">
+          <a class="bcc-btn" style="justify-content:flex-start;" href="/wyszukiwarka">Wyszukiwarka CC</a>
+          <a class="bcc-btn" style="justify-content:flex-start;" href="/sba">Scrolluj Biblię (Studium)</a>
+          <a class="bcc-btn" style="justify-content:flex-start;" href="/organizer">Bliżej Boga — Organizer</a>
+          <a class="bcc-btn" style="justify-content:flex-start;" href="/ai/aplikacja">AI dla Jezusa</a>
+          <a class="bcc-btn" style="justify-content:flex-start;" href="/mess">Lumi Messenger</a>
+          <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-audio">Biblia Audio CC (UBG)</a>
+          <a class="bcc-btn" style="justify-content:flex-start;" href="/wspieramto">Wspieram TO</a>
         </div>
       </div>
     </div>
+  </div>`;
+}
+
+function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFiles }) {
+  const wspieramUrl = `/wspieramto?campaign=bcc_launch&book=${encodeURIComponent(bookId)}&chapter=${encodeURIComponent(String(chapterNum || 1))}&edition=bcc-pl`;
+  const canonicalShareUrl = `${CANON_BASE}/${slug === 'projekt' ? '' : chapterNum ? `${slug}/${chapterNum}/` : `${slug}/`}`;
+  const fallbackExports = manifestFiles.length
+    ? manifestFiles
+    : [
+        { label: `Rozdział 1 (czytelnicze) · PDF A5`, format: 'PDF A5', url: `/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v${revision}.pdf`, bytes: 0 },
+        { label: `Rozdział 1 (czytelnicze) · PDF A4`, format: 'PDF A4', url: `/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-a4-v${revision}.pdf`, bytes: 0 },
+        { label: `Rozdział 1 (czytelnicze) · EPUB 3`, format: 'EPUB', url: `/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v${revision}.epub`, bytes: 0 },
+        { label: `Rozdział 1 (czytelnicze) · TXT`, format: 'TXT', url: `/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v${revision}.txt`, bytes: 0 }
+      ];
+
+  return `  <section id="misja" class="bcc-mission" aria-labelledby="misja-heading">
+    <h2 id="misja-heading">Pomóż nieść Słowo dalej.</h2>
+    <p class="bcc-status-note">Słowo dostępne dla każdego, niezależnie od wsparcia.</p>
+    <div class="bcc-actions">
+      <button type="button" class="bcc-btn" id="bccOpenPatronageBtn">Obejmuję patronat</button>
+      <a class="bcc-btn" id="bccWspieramToLink" href="${wspieramUrl}">Wspieram TO</a>
+      <button type="button" class="bcc-btn" id="bccPrayerBtn">Modlę się</button>
+      <button type="button" class="bcc-btn" id="bccShareOpenBtn" data-share-url="${esc(canonicalShareUrl)}">Podaję dalej</button>
+      <button type="button" class="bcc-btn" id="bccOpenExportsModalBtn">PDF / EPUB / TXT</button>
+      <button type="button" class="bcc-btn" id="bccMissionElevenBtn">ElevenReader</button>
+    </div>
   </section>
 
-  <!-- Modale misyjne: Patronat, Modlitwa, Udostępnianie, ElevenReader -->
+  <footer class="bcc-footer">
+    <div class="bcc-footer-links">
+      <a href="/biblia-christian-culture/">Start</a>
+      <a href="/biblia-christian-culture/jana/1/">Ewangelia Jana 1</a>
+      <a href="/biblia-christian-culture/metodologia/">Metodologia</a>
+      <a href="/biblia-christian-culture/postepy/">Postępy</a>
+      <a href="/biblia-christian-culture/historia-zmian/">Historia zmian</a>
+      <a href="/biblia-christian-culture/wspolpraca/">Współpraca</a>
+      <a href="/biblia-christian-culture/zglos-uwage/">Zgłoś uwagę</a>
+      <a href="/biblia-christian-culture/NOTICE">Licencje (NOTICE)</a>
+    </div>
+    <div>BIBLIA CHRISTIAN CULTURE &nbsp;·&nbsp; Wersja robocza v${esc(revision)}</div>
+  </footer>
+
+  <!-- Modale: Patronat, Modlitwa, Udostępnianie, Eksporty, ElevenReader -->
   <div class="bcc-modal-backdrop" id="bccPatronageModal" hidden>
     <div class="bcc-modal" role="dialog" aria-modal="true" aria-labelledby="bccPatronTitle">
       <div class="bcc-modal-head">
-        <h3 id="bccPatronTitle">Obejmuję patronat BCC</h3>
+        <h3 id="bccPatronTitle">Obejmuję patronat</h3>
         <button type="button" class="bcc-btn" data-close-modal="bccPatronageModal">Zamknij</button>
       </div>
-      <p style="font-size:0.88rem;color:var(--muted);margin-top:0;">Patronat modlitewny i dobrowolne wsparcie materialne wyraźnie odróżniamy. Zadeklarowanie patronatu nie wpływa na brzmienie przekładu i nie stanowi jeszcze zaksięgowanej wpłaty (stany: <em>deklaracja → oczekuje na potwierdzenie → zweryfikowany → zakończony</em>). Christian Culture jest niezależną inicjatywą chrześcijańską (nie przypisuje sobie formalnego statusu fundacji tam, gdzie nie istnieje wpis KRS).</p>
-      <div style="display:grid;gap:10px;margin-top:12px;">
-        <label style="font-size:0.88rem;">Zakres patronatu
-          <select id="bccPatronScope" class="bcc-select" style="width:100%;margin-top:4px;">
-            <option value="chapter">Wybrany rozdział (Ewangelia Jana 1)</option>
-            <option value="book">Księga (Ewangelia według Jana)</option>
+      <p class="bcc-status-note" style="margin-bottom:14px;">Patronat modlitewny i wsparcie materialne wyraźnie rozróżniamy. Patronat nie daje wpływu na brzmienie przekładu (stany: <em>deklaracja → oczekuje na potwierdzenie → zweryfikowany → zakończony</em>).</p>
+      <div style="display:grid;gap:12px;">
+        <label style="font-size:13px;">Zakres
+          <select id="bccPatronScope" class="bcc-select" style="margin-top:4px;">
+            <option value="chapter">Ewangelia Jana — Rozdział 1</option>
+            <option value="book">Ewangelia według Jana</option>
             <option value="project">Cały projekt Biblia Christian Culture</option>
           </select>
         </label>
-        <label style="font-size:0.88rem;">Forma zaangażowania
-          <select id="bccPatronKind" class="bcc-select" style="width:100%;margin-top:4px;">
+        <label style="font-size:13px;">Forma zaangażowania
+          <select id="bccPatronKind" class="bcc-select" style="margin-top:4px;">
             <option value="prayer">Patronat modlitewny (bezpłatny)</option>
             <option value="financial_once">Wsparcie jednorazowe (Wspieram TO / Zrzutka)</option>
             <option value="financial_recurring">Wsparcie cykliczne (Patronite)</option>
           </select>
         </label>
-        <label style="display:flex;gap:8px;align-items:center;font-size:0.88rem;min-height:44px;">
+        <label style="display:flex;gap:8px;align-items:center;font-size:13px;min-height:44px;">
           <input type="checkbox" id="bccPatronAnon" checked />
-          <span>Pozostaję anonimowy / bez publikacji nazwiska</span>
+          <span>Pozostaję anonimowy</span>
         </label>
       </div>
       <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;">
-        <button type="button" class="bcc-btn bcc-btn-accent" id="bccPatronSaveDeclBtn">Zapisz deklarację lokalnie</button>
+        <button type="button" class="bcc-btn bcc-btn-primary" id="bccPatronSaveDeclBtn">Zapisz deklarację lokalnie</button>
         <a class="bcc-btn" href="${wspieramUrl}" id="bccPatronGoSupport">Wspieram TO ↗</a>
         <a class="bcc-btn" href="https://patronite.pl/CRISTIANCULTURE" target="_blank" rel="noopener noreferrer" data-bcc-external="patronite">Patronite ↗</a>
         <a class="bcc-btn" href="https://zrzutka.pl/z/ChristianCulture" target="_blank" rel="noopener noreferrer" data-bcc-external="zrzutka">Zrzutka.pl ↗</a>
@@ -310,17 +275,15 @@ function renderMissionSection({ bookName, bookId, slug, chapterNum, verseRange, 
   <div class="bcc-modal-backdrop" id="bccPrayerModal" hidden>
     <div class="bcc-modal" role="dialog" aria-modal="true" aria-labelledby="bccPrayerTitle">
       <div class="bcc-modal-head">
-        <h3 id="bccPrayerTitle">Intencja modlitewna BCC</h3>
+        <h3 id="bccPrayerTitle">Modlę się za przekład</h3>
         <button type="button" class="bcc-btn" data-close-modal="bccPrayerModal">Zamknij</button>
       </div>
-      <p style="margin-top:0;">Nie trzeba zakładać konta ani zostawiać danych, aby modlić się z nami o przekład Słowa, recenzentów i czytelników Ewangelii Jana.</p>
-      <label style="display:flex;gap:8px;align-items:flex-start;font-size:0.88rem;margin:10px 0;">
+      <p class="bcc-status-note" style="margin-bottom:12px;">Intencja: o wierność oryginałowi, światło Ducha Świętego, mądrość recenzentów i otwarte serca czytelników. Nie trzeba zakładać konta ani zostawiać danych.</p>
+      <label style="display:flex;gap:8px;align-items:flex-start;font-size:13px;margin-bottom:12px;">
         <input type="checkbox" id="bccPrayerConsent" />
-        <span>Chcę dobrowolnie zapisać lokalne przypomnienie modlitwy wyłącznie w tej przeglądarce (żadne prywatne prośby ani deklaracje religijne nie są wysyłane publicznie ani do analityki reklamowej).</span>
+        <span>Zgadzam się na zapisanie lokalnego przypomnienia w tej przeglądarce (żadne intencje ani dane osobowe nie są wysyłane na zewnątrz).</span>
       </label>
-      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;">
-        <button type="button" class="bcc-btn bcc-btn-accent" id="bccPrayerConfirmBtn">Zapisz lokalną pamięć modlitwy</button>
-      </div>
+      <button type="button" class="bcc-btn bcc-btn-primary" id="bccPrayerConfirmBtn">Zapisz lokalną pamięć modlitwy</button>
       <p id="bccPrayerResult" class="bcc-status-msg" role="status" aria-live="polite"></p>
     </div>
   </div>
@@ -331,11 +294,10 @@ function renderMissionSection({ bookName, bookId, slug, chapterNum, verseRange, 
         <h3 id="bccShareTitle">Podaj Słowo dalej</h3>
         <button type="button" class="bcc-btn" data-close-modal="bccShareModal">Zamknij</button>
       </div>
-      <p style="margin-top:0;font-size:0.9rem;color:var(--muted);">Udostępnienie zewnętrzne zawiera wersję oraz oznaczenie statusu przekładu. Publikacje na prywatnych profilach wymagają Twojej świadomej akcji.</p>
       <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
-        <button type="button" class="bcc-btn bcc-btn-accent" id="bccNativeShareBtn">Udostępnij przez system</button>
-        <button type="button" class="bcc-btn" id="bccCopyShareLinkBtn">Kopiuj link + cytat</button>
-        <button type="button" class="bcc-btn" id="bccGenQuoteCardBtn">Wygeneruj kartę cytatu PNG</button>
+        <button type="button" class="bcc-btn bcc-btn-primary" id="bccNativeShareBtn">Udostępnij</button>
+        <button type="button" class="bcc-btn" id="bccCopyShareLinkBtn">Kopiuj link i cytat</button>
+        <button type="button" class="bcc-btn" id="bccGenQuoteCardBtn">Karta cytatu PNG</button>
       </div>
       <div style="display:flex;flex-wrap:wrap;gap:8px;">
         <a class="bcc-btn" href="/mess" data-bcc-share-chan="lumi_messenger">Lumi Messenger</a>
@@ -347,22 +309,32 @@ function renderMissionSection({ bookName, bookId, slug, chapterNum, verseRange, 
     </div>
   </div>
 
+  <div class="bcc-modal-backdrop" id="bccExportsModal" hidden>
+    <div class="bcc-modal" role="dialog" aria-modal="true" aria-labelledby="bccExportsTitle">
+      <div class="bcc-modal-head">
+        <h3 id="bccExportsTitle">Wydania do pobrania (PDF, EPUB 3, TXT)</h3>
+        <button type="button" class="bcc-btn" data-close-modal="bccExportsModal">Zamknij</button>
+      </div>
+      <p class="bcc-status-note" style="margin-bottom:14px;">Wszystkie pliki generowane z jednego źródła wersji roboczej v${esc(revision)}. Wydania studyjne zawierają tekst grecki, glosy i przypisy.</p>
+      <div id="bccExportsModalList" style="display:grid;gap:8px;">
+        ${fallbackExports
+          .map((f) => `<a class="bcc-btn" style="justify-content:flex-start;" href="${esc(f.url)}" download>${esc(f.label)}</a>`)
+          .join('\n        ')}
+      </div>
+    </div>
+  </div>
+
   <div class="bcc-modal-backdrop" id="bccElevenModal" hidden>
     <div class="bcc-modal" role="dialog" aria-modal="true" aria-labelledby="bccElevenTitle">
       <div class="bcc-modal-head">
         <h3 id="bccElevenTitle">Słuchaj w ElevenReader</h3>
         <button type="button" class="bcc-btn" data-close-modal="bccElevenModal">Zamknij</button>
       </div>
-      <p style="margin-top:0;font-size:0.9rem;color:var(--muted);">ElevenReader (Android, iOS, WWW) nie udostępnia publicznego deep-linku automatycznie importującego plik z zewnątrz. Najpewniejsza ścieżka zależy od urządzenia:</p>
-      <ol style="font-size:0.88rem;line-height:1.6;padding-left:1.3em;">
-        <li><strong>Android / iOS:</strong> użyj „Udostępnij plik EPUB / tekst” i wybierz aplikację ElevenReader albo pobierz plik EPUB i otwórz go w ElevenReader.</li>
-        <li><strong>WWW (elevenreader.io):</strong> skopiuj czysty adres rozdziału lub pobierz plik EPUB/TXT i użyj w ElevenReader opcji „Paste a link” / importu pliku.</li>
-      </ol>
-      <p style="font-size:0.82rem;color:var(--muted);">Dostępność bezpłatnych godzin w aplikacji ElevenReader podlega limitom jej dostawcy; niezależny odsłuch TXT oraz lektor systemowy pozostają zawsze bezpłatne.</p>
-      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;">
-        <button type="button" class="bcc-btn bcc-btn-accent" id="bccElevenShareEpubBtn">Udostępnij EPUB / link</button>
+      <p class="bcc-status-note" style="margin-bottom:12px;">Aplikacja ElevenReader (Android, iOS, WWW) przyjmuje import pliku EPUB z urządzenia lub wklejenie adresu URL czystego tekstu („Paste a link”).</p>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        <button type="button" class="bcc-btn bcc-btn-primary" id="bccElevenShareEpubBtn">Udostępnij EPUB / link</button>
         <button type="button" class="bcc-btn" id="bccElevenCopyTextUrlBtn">Kopiuj adres czystego tekstu</button>
-        <a class="bcc-btn" href="/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.1.0.epub" download>Pobierz EPUB</a>
+        <a class="bcc-btn" href="/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v${esc(revision)}.epub" download>Pobierz EPUB</a>
         <a class="bcc-btn" href="https://elevenreader.io/" target="_blank" rel="noopener noreferrer">Otwórz ElevenReader ↗</a>
       </div>
       <p id="bccElevenStatus" class="bcc-status-msg" role="status" aria-live="polite"></p>
@@ -370,13 +342,32 @@ function renderMissionSection({ bookName, bookId, slug, chapterNum, verseRange, 
   </div>`;
 }
 
-function buildLandingPage({ booksCatalog, chapters, manifestFiles, robots }) {
-  const otBooks = booksCatalog.books.filter((b) => b.testament === 'ot');
-  const ntBooks = booksCatalog.books.filter((b) => b.testament === 'nt');
-  const publishedChapters = chapters.filter(isEligibleForPublicIndex);
-  const draftVerses = chapters.reduce((s, c) => s + (c.status === 'draft' ? c.verses.length : 0), 0);
-  const publishedVerses = publishedChapters.reduce((s, c) => s + c.verses.length, 0);
+function groupVersesIntoParagraphs(verses) {
+  const blocks = [];
+  let curPara = [];
 
+  function flushPara() {
+    if (curPara.length) {
+      blocks.push({ type: 'para', verses: curPara });
+      curPara = [];
+    }
+  }
+
+  for (const v of verses) {
+    if (v.pericope) {
+      flushPara();
+      blocks.push({ type: 'pericope', title: v.pericope });
+    } else if (v.paragraphStart) {
+      flushPara();
+    }
+    curPara.push(v);
+  }
+  flushPara();
+  return blocks;
+}
+
+function buildLandingPage({ booksCatalog, jhn1, manifestFiles, robots }) {
+  const planned = booksCatalog.books.filter((b) => b.bookId !== 'JHN');
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'CreativeWork',
@@ -384,92 +375,89 @@ function buildLandingPage({ booksCatalog, chapters, manifestFiles, robots }) {
     alternateName: 'List miłości. Słowo prawdy. Wezwanie do życia.',
     inLanguage: 'pl',
     url: `${CANON_BASE}/`,
-    publisher: { '@type': 'Organization', name: 'Christian Culture', url: ORIGIN },
-    description: 'Osobisty przekład Pisma Świętego z języków oryginalnych.'
+    publisher: { '@type': 'Organization', name: 'Christian Culture', url: ORIGIN }
   };
 
   return `${renderHead({
     title: 'Biblia Christian Culture (BCC) — Osobisty przekład Pisma Świętego',
-    description: 'List miłości. Słowo prawdy. Wezwanie do życia. Osobisty przekład Pisma Świętego z hebrajskiego, aramejskiego i greki.',
+    description: 'Na początku istniało Słowo. Osobisty przekład Pisma Świętego z języków oryginalnych — Ewangelia według Jana.',
     canonicalPath: '/',
     robots,
     jsonLd
   })}
 <body>
-${renderHeader('/biblia-christian-culture/')}
-  <main id="main-content">
-    <section class="bcc-hero" aria-labelledby="bcc-hero-title">
-      <div class="bcc-wrap">
-        <p class="bcc-hero-kicker">Christian Culture · Nowy polski przekład</p>
-        <h1 id="bcc-hero-title">Biblia Christian Culture</h1>
-        <p class="bcc-hero-subtitle">List miłości. Słowo prawdy. Wezwanie do życia.</p>
-        <p class="bcc-hero-caption">Osobisty przekład Pisma Świętego z języków oryginalnych. Czułość Ojcowskiego serca. Ostrość obosiecznego miecza. Wierność oryginałowi.</p>
+  <a class="skip-link" href="#main-content">Przejdź do treści</a>
+  <header class="bcc-hero">
+    <nav class="bcc-hero-nav" aria-label="Nawigacja główna">
+      <a class="bcc-brand" href="/biblia-christian-culture/">
+        <span>Biblia Christian Culture</span>
+        <span class="bcc-brand-tag">Robocza v${esc(jhn1.revision)}</span>
+      </a>
+      <div class="bcc-navlinks">
+        <a href="/biblia-christian-culture/jana/1/">Czytaj</a>
+        <a href="#manifest">O przekładzie</a>
+        <button type="button" id="bccMenuDrawerBtn" aria-expanded="false" aria-controls="bccMenuDrawer">Menu</button>
+      </div>
+    </nav>
+    <div class="bcc-scene">
+      <div class="bcc-fade-in">
+        <div class="bcc-eyebrow">Przekład z języków oryginalnych</div>
+        <h1>Na początku<br />istniało Słowo.</h1>
+        <p class="bcc-hero-sub">Ewangelia według Jana 1:1 · BCC<br />Wersja robocza v${esc(jhn1.revision)} (przed niezależną recenzją)</p>
         <div class="bcc-hero-actions">
-          <a class="bcc-btn bcc-btn-hero" href="/biblia-christian-culture/jana/1/">${ICONS.book}<span>Otwórz Ewangelię Jana</span></a>
-          <a class="bcc-btn bcc-btn-ghost" href="/biblia-christian-culture/jana/1/" id="bccContinueLink" hidden>Kontynuuj ostatni rozdział</a>
-          <a class="bcc-btn bcc-btn-ghost" href="/biblia-christian-culture/metodologia/">Metodologia przekładu</a>
-        </div>
-        <div class="bcc-status-strip">
-          <span>Publikacja zatwierdzona: <strong>${publishedVerses}</strong> / 31 102 wersetów · <strong>${publishedChapters.length}</strong> / 1 189 rozdziałów</span>
-          <span>Podgląd roboczy (bez recenzji): <strong>${draftVerses}</strong> wersetów (J 1:1–5)</span>
-          <span>Księgi w kanonie: <strong>66</strong></span>
+          <a class="bcc-hero-cta" href="/biblia-christian-culture/jana/1/">Otwórz Biblię &nbsp;→</a>
+          <a class="bcc-hero-continue" href="/biblia-christian-culture/jana/1/" id="bccContinueLink" hidden>Kontynuuj lekturę</a>
         </div>
       </div>
+      ${BOOK_SVG}
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="bcc-manifest" id="manifest">
+      <div class="bcc-eyebrow">Biblia Christian Culture</div>
+      <h2>List miłości. Słowo prawdy.<br />Wezwanie do życia.</h2>
+      <p>Czułość Ojcowskiego serca. Ostrość obosiecznego miecza. Wierność oryginałowi.</p>
     </section>
 
-    <section class="bcc-section" aria-labelledby="manifest-title">
-      <div class="bcc-wrap">
-        <div class="bcc-draft-banner">
-          <strong>Status etapu roboczego:</strong> Publikujemy wyłącznie sprawdzone fragmenty krok po kroku. Pierwszym przygotowywanym tekstem jest <em>Ewangelia według Jana 1:1–5</em> — wyraźnie oznaczona jako propozycja robocza do weryfikacji recenzentów i akceptacji L0.
+    <section class="bcc-toc-section" id="spis" aria-labelledby="spis-title">
+      <div class="bcc-eyebrow">Spis ksiąg</div>
+      <h2 id="spis-title">Dostępny zakres</h2>
+      <a class="bcc-toc-row" href="/biblia-christian-culture/jana/1/">
+        <strong>Ewangelia według Jana — Rozdział pierwszy</strong>
+        <span class="bcc-toc-meta">Wersety 1–51 · wersja robocza v${esc(jhn1.revision)} →</span>
+      </a>
+      <a class="bcc-toc-row" href="/biblia-christian-culture/jana/">
+        <strong>Spis rozdziałów Ewangelii Jana</strong>
+        <span class="bcc-toc-meta">Rozdział 1 z 21 · pozostałe w przygotowaniu →</span>
+      </a>
+      <a class="bcc-toc-row" href="/biblia-christian-culture/metodologia/">
+        <strong>Metodologia i podstawa tekstualna</strong>
+        <span class="bcc-toc-meta">Konstytucja translatorska i źródła →</span>
+      </a>
+      <details class="bcc-toc-disclosure">
+        <summary>Pozostałe 65 ksiąg kanonu (w przygotowaniu redakcyjnym)</summary>
+        <div class="bcc-toc-planned-list">
+          ${planned.map((b) => `<span>${esc(b.name)}</span>`).join('\n          ')}
         </div>
-        <h2 id="manifest-title">Po co powstaje ten przekład</h2>
-        <p style="max-width:66ch;">Chcemy umożliwić czytelnikowi spotkanie ze Słowem jako listem miłości Ojca do córki i syna: miłości czułej, ale nie pobłażliwej; bliskiej, lecz świętej; pocieszającej, lecz również ostrzegającej, korygującej i wzywającej do decyzji.</p>
-        <p style="max-width:66ch;color:var(--muted);">Kiedy Słowo przytula — niech przytula. Kiedy ostrzega — niech ostrzega. Kiedy tnie — niech tnie. Kiedy uzdrawia — niech uzdrawia. Narracja, poezja, proroctwo, prawo i argumentacja zachowują własny charakter bez wygładzania ponad oryginał.</p>
-      </div>
+      </details>
     </section>
 
-    <section class="bcc-section" aria-labelledby="canon-title">
-      <div class="bcc-wrap">
-        <h2 id="canon-title">Spis 66 ksiąg</h2>
-        <p style="color:var(--muted);margin-top:0;">Pierwszą otwieraną księgą jest Ewangelia według Jana. Pozostałe 65 ksiąg znajduje się na ścieżce przygotowań redakcyjnych.</p>
-
-        <h3 style="margin-top:24px;">Nowy Testament (27 ksiąg)</h3>
-        <div class="bcc-books-grid">
-          ${ntBooks
-            .map((b) => {
-              const ready = b.bookId === 'JHN';
-              if (ready) {
-                return `<a class="bcc-book-tile is-active" href="/biblia-christian-culture/jana/"><strong>${esc(b.name)}</strong><span>W przygotowaniu · podgląd J 1:1–5 (${b.chapterCount} rozdz.)</span></a>`;
-              }
-              return `<div class="bcc-book-tile is-planned"><strong>${esc(b.name)}</strong><span>Planowana (${b.chapterCount} rozdz.)</span></div>`;
-            })
-            .join('\n          ')}
-        </div>
-
-        <h3 style="margin-top:28px;">Stary Testament (39 ksiąg)</h3>
-        <div class="bcc-books-grid">
-          ${otBooks
-            .map((b) => `<div class="bcc-book-tile is-planned"><strong>${esc(b.name)}</strong><span>Planowana (${b.chapterCount} rozdz.)</span></div>`)
-            .join('\n          ')}
-        </div>
-      </div>
-    </section>
-
-${renderMissionSection({
-  bookName: 'Biblia Christian Culture',
+${renderMissionAndModals({
   bookId: 'JHN',
-  slug: 'jana',
   chapterNum: 1,
-  verseRange: 'J 1:1–5 (podgląd roboczy)',
+  slug: 'jana',
+  revision: jhn1.revision,
   manifestFiles
 })}
   </main>
-${renderFooter()}
+${renderBookDrawer({ booksCatalog })}
+${renderMenuDrawer()}
 </body>
 </html>\n`;
 }
 
-function buildJohnBookPage({ jhnBook, jhn1, manifestFiles, robots }) {
+function buildJohnBookPage({ booksCatalog, jhnBook, jhn1, manifestFiles, robots }) {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Book',
@@ -480,654 +468,474 @@ function buildJohnBookPage({ jhnBook, jhn1, manifestFiles, robots }) {
     isAccessibleForFree: true
   };
 
-  const chapterChips = [];
+  const chapterCells = [];
   for (let i = 1; i <= jhnBook.chapterCount; i++) {
     if (i === 1) {
-      chapterChips.push(
-        `<a class="bcc-chapter-chip is-ready" href="/biblia-christian-culture/jana/1/"><span>Rozdział 1</span><small>Roboczy 1:1–5</small></a>`
+      chapterCells.push(
+        `<a class="bcc-ch-cell is-ready" href="/biblia-christian-culture/jana/1/"><span>Rozdział 1</span><small>1–51 · robocza</small></a>`
       );
     } else {
-      chapterChips.push(
-        `<div class="bcc-chapter-chip" aria-disabled="true"><span>Rozdział ${i}</span><small>W przygotowaniu</small></div>`
+      chapterCells.push(
+        `<div class="bcc-ch-cell" aria-disabled="true" style="opacity:0.55;"><span>Rozdział ${i}</span><small>W przygotowaniu</small></div>`
       );
     }
   }
 
   return `${renderHead({
     title: 'Ewangelia według Jana — Biblia Christian Culture (BCC)',
-    description: 'Opis księgi, status przekładu, spis rozdziałów oraz eksport dostępnego zakresu Ewangelii według Jana w Biblii Christian Culture.',
+    description: 'Spis rozdziałów, status przekładu i eksporty Ewangelii według Jana w Biblii Christian Culture.',
     canonicalPath: '/jana/',
     robots,
     jsonLd
   })}
 <body>
-${renderHeader('/biblia-christian-culture/jana/')}
-  <main id="main-content">
-    <div class="bcc-wrap">
-      <nav class="bcc-breadcrumbs" aria-label="Ścieżka nawigacji">
-        <a href="/biblia-christian-culture/">Biblia Christian Culture</a>
-        <span aria-hidden="true">/</span>
-        <span aria-current="page">Ewangelia według Jana</span>
-      </nav>
+${renderQuietTopbar({ bookLabel: 'Ewangelia Jana', isReader: false, revision: jhn1.revision })}
+  <main id="main-content" class="bcc-editorial">
+    <div class="bcc-eyebrow">Nowy Testament</div>
+    <h1>Ewangelia według Jana</h1>
+    <p class="bcc-status-note">Dostępny zakres w podglądzie roboczym: <strong>Rozdział 1 (wersety 1–51)</strong> z 21 rozdziałów księgi. Wersja robocza v${esc(jhn1.revision)} przed niezależną recenzją. Rozdziały 2–21 znajdują się w przygotowaniu.</p>
+    <div style="margin:24px 0 32px;display:flex;flex-wrap:wrap;gap:10px;">
+      <a class="bcc-btn bcc-btn-primary" href="/biblia-christian-culture/jana/1/">Czytaj Rozdział pierwszy →</a>
+      <a class="bcc-btn" href="/biblia-christian-culture/jana/1/tekst/">Czysty HTML</a>
     </div>
-
-    <section class="bcc-hero" aria-labelledby="jhn-hero-title">
-      <div class="bcc-wrap">
-        <p class="bcc-hero-kicker">Nowy Testament · Pierwsza księga projektu</p>
-        <h1 id="jhn-hero-title">Ewangelia według Jana</h1>
-        <p class="bcc-hero-subtitle">Zakres dostępny w podglądzie roboczym: rozdział 1, wersety 1–5 z 21 rozdziałów.</p>
-        <p class="bcc-hero-caption">Dalsze wersety rozdziału 1 oraz rozdziały 2–21 znajdują się w przygotowaniu i nie są generowane automatycznie ani indeksowane przed zatwierdzeniem.</p>
-        <div class="bcc-hero-actions">
-          <a class="bcc-btn bcc-btn-hero" href="/biblia-christian-culture/jana/1/">${ICONS.book}<span>Czytaj Jana 1 (wersety 1–5)</span></a>
-          <a class="bcc-btn bcc-btn-ghost" href="/biblia-christian-culture/jana/1/tekst/">Czysty HTML do czytników</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="bcc-section" aria-labelledby="jhn-chapters-title">
-      <div class="bcc-wrap">
-        <div class="bcc-draft-banner">
-          <strong>Status księgi:</strong> Zakres dostępny w podglądzie to <strong>1:1–5 z 21 rozdziałów</strong> (wersja robocza <code>v${esc(jhn1.revision)}</code>, bez niezależnej recenzji). Nie stanowi pełnej księgi.
-        </div>
-        <h2 id="jhn-chapters-title">Rozdziały Ewangelii Jana (21)</h2>
-        <div class="bcc-chapters-grid">
-          ${chapterChips.join('\n          ')}
-        </div>
-      </div>
-    </section>
-
-${renderMissionSection({
-  bookName: 'Ewangelia według Jana',
+    <h2>Rozdziały księgi</h2>
+    <div class="bcc-chapters-list">
+      ${chapterCells.join('\n      ')}
+    </div>
+  </main>
+${renderMissionAndModals({
   bookId: 'JHN',
-  slug: 'jana',
   chapterNum: 1,
-  verseRange: 'Jana 1:1–5 (zakres 1 z 21 rozdziałów)',
+  slug: 'jana',
+  revision: jhn1.revision,
   manifestFiles
 })}
-  </main>
-${renderFooter()}
+${renderBookDrawer({ booksCatalog })}
+${renderMenuDrawer()}
 </body>
 </html>\n`;
 }
 
-function buildJohnChapter1Page({ jhn1, manifestFiles, robots }) {
+function buildJohnChapter1Page({ booksCatalog, jhn1, manifestFiles, robots }) {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'CreativeWork',
-    name: 'Ewangelia według Jana 1 (wersety 1–5) — Biblia Christian Culture',
+    name: 'Ewangelia według Jana — Rozdział pierwszy | Biblia Christian Culture',
     inLanguage: 'pl',
     version: jhn1.revision,
     url: `${CANON_BASE}/jana/1/`,
     isAccessibleForFree: true
   };
 
-  const origById = new Map(jhn1.originalLayer.map((o) => [o.id, o]));
-  const studyById = new Map(jhn1.studyNotes.map((s) => [s.id, s]));
-  const varById = new Map(jhn1.variants.map((v) => [v.id, v]));
-
-  const versesHtml = jhn1.verses
-    .map((v) => {
-      return `<div class="bcc-verse" id="w${v.number}" tabindex="0" role="button" aria-label="Werset ${v.number}: otwórz opcje wersetu" data-verse-id="${esc(v.id)}" data-verse-num="${v.number}" data-verse-text="${esc(v.text)}"><span class="bcc-verse-num">${v.number}</span><span class="bcc-verse-text">${esc(v.text)}</span><span class="bcc-verse-marker" data-verse-badge="${esc(v.id)}"></span></div>`;
+  const blocks = groupVersesIntoParagraphs(jhn1.verses);
+  const proseHtml = blocks
+    .map((blk) => {
+      if (blk.type === 'pericope') {
+        return `<h3 class="bcc-pericope">${esc(blk.title)}</h3>`;
+      }
+      const spans = blk.verses
+        .map((v) => {
+          const fn = v.footnoteRef ? `<sup class="bcc-fn-ref"><a href="#fn${v.footnoteRef}" aria-label="Przypis ${v.footnoteRef}">[${v.footnoteRef}]</a></sup>` : '';
+          return `<span class="bcc-v" id="w${v.number}" tabindex="0" role="button" aria-label="Werset ${v.number}: opcje wersetu" data-verse-id="${esc(v.id)}" data-verse-num="${v.number}" data-verse-text="${esc(v.text)}"><sup class="bcc-vnum">${v.number}</sup>${esc(v.text)}${fn}<span class="bcc-verse-mark" data-verse-badge="${esc(v.id)}"></span></span>`;
+        })
+        .join(' ');
+      return `<p class="bcc-para">${spans}</p>`;
     })
     .join('\n          ');
 
-  const originalHtml = jhn1.verses
-    .map((v) => {
-      const o = origById.get(v.sourceRefs[0]);
-      if (!o) return '';
-      return `<article class="bcc-card">
-        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
-          <strong>J 1,${v.number}</strong>
-          <span class="bcc-badge">${esc(o.verificationStatus)}</span>
-        </div>
-        <p class="bcc-greek" lang="grc" dir="ltr" style="margin:0 0 8px;">${esc(o.greekFocus)}</p>
-        <p style="margin:0 0 6px;color:var(--accent);font-size:0.92rem;"><em>${esc(o.transliteration)}</em></p>
-        <p style="margin:0;color:var(--ink-soft);font-size:0.94rem;"><strong>Glos dosłowny:</strong> ${esc(o.literalGloss)}</p>
-      </article>`;
-    })
+  const footnotesHtml = (jhn1.footnotes || [])
+    .map((f) => `<p id="fn${f.number}" style="margin:0 0 6px;"><strong>[${f.number}]</strong> ${esc(f.text)}</p>`)
+    .join('\n          ');
+
+  const origHtml = jhn1.originalLayer
+    .map(
+      (o) => `<article class="bcc-entry-block">
+      <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+        <strong>${esc(o.verseId)}</strong>
+        <span class="bcc-tag">${esc(o.verificationStatus)}</span>
+      </div>
+      <p class="bcc-greek" lang="grc" dir="ltr" style="margin:0 0 8px;">${esc(o.greekFocus)}</p>
+      <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>${esc(o.transliteration)}</em></p>
+      <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> ${esc(o.literalGloss)}</p>
+    </article>`
+    )
     .join('\n          ');
 
   const studyHtml = `
-    <p class="bcc-status-msg" style="margin-bottom:14px;">Warstwa badawcza i warianty są wyraźnie oddzielone od tekstu przekładu. Każde hasło wymaga końcowej weryfikacji filologicznej i polonistycznej.</p>
+    <p class="bcc-status-note" style="margin-bottom:18px;">Warstwa badawcza i warianty dla kluczowych pojęć (wyraźnie oddzielone od tekstu przekładu; stan: do weryfikacji filologicznej).</p>
     ${jhn1.studyNotes
       .map(
-        (s) => `<article class="bcc-card">
-        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
-          <h3 style="margin:0;" lang="grc">${esc(s.term)}</h3>
-          <span class="bcc-badge">${esc(s.status)}</span>
-        </div>
-        <p style="margin:0 0 6px;">${esc(s.summary)}</p>
-        <p style="margin:0;font-size:0.84rem;color:var(--muted);">Odniesienia: ${esc(s.verseRefs.join(', '))}</p>
-      </article>`
+        (s) => `<article class="bcc-entry-block">
+      <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+        <strong lang="grc" style="font-family:var(--serif);font-size:18px;">${esc(s.term)}</strong>
+        <span class="bcc-tag">${esc(s.status)}</span>
+      </div>
+      <p style="margin:0 0 6px;">${esc(s.summary)}</p>
+      <p style="margin:0;font-size:13px;color:var(--muted);">Odniesienia: ${esc(s.verseRefs.join(', '))}</p>
+    </article>`
       )
       .join('\n    ')}
-    <h3>Warianty i uwagi tekstualne</h3>
+    <h3 style="font-family:var(--serif);font-weight:400;color:var(--gold);margin-top:32px;">Warianty i uwagi tekstualne</h3>
     ${jhn1.variants
       .map(
-        (va) => `<article class="bcc-card">
-        <h4 style="margin:0 0 6px;">${esc(va.title)}</h4>
-        <p style="margin:0;">${esc(va.note)}</p>
-      </article>`
+        (va) => `<article class="bcc-entry-block">
+      <strong>${esc(va.title)}</strong>
+      <p style="margin:6px 0 0;color:var(--muted);">${esc(va.note)}</p>
+    </article>`
       )
       .join('\n    ')}`;
 
   const personalHtml = `
-    <p class="bcc-status-msg" style="margin-bottom:14px;">Komentarz osobisty, pytanie do refleksji i modlitwa nigdy nie udają natchnionego tekstu biblijnego.</p>
+    <p class="bcc-status-note" style="margin-bottom:18px;">Rozważanie osobiste i modlitwa są odrębne od tekstu biblijnego i nie mają statusu natchnionego Pisma.</p>
     ${jhn1.reflections
       .map(
-        (r) => `<article class="bcc-card">
-        <span class="bcc-badge" style="margin-bottom:10px;">${esc(r.label)}</span>
-        <h3 style="margin:0 0 10px;">${esc(r.question)}</h3>
-        <p style="margin:0 0 10px;">${esc(r.guidance)}</p>
-        <blockquote style="margin:12px 0 0;padding-left:14px;border-left:2px solid var(--accent-border);color:var(--muted);"><em>Modlitwa:</em> ${esc(r.prayerFocus)}</blockquote>
-      </article>`
+        (r) => `<article class="bcc-entry-block">
+      <div class="bcc-tag" style="margin-bottom:8px;">${esc(r.label)}</div>
+      <h3 style="font-family:var(--serif);font-weight:400;font-size:23px;margin:0 0 10px;">${esc(r.question)}</h3>
+      <p style="margin:0 0 12px;">${esc(r.guidance)}</p>
+      <blockquote style="margin:14px 0 0;padding-left:16px;border-left:2px solid var(--gold);color:var(--muted);"><em>Modlitwa:</em> ${esc(r.prayerFocus)}</blockquote>
+    </article>`
       )
       .join('\n    ')}`;
 
   return `${renderHead({
-    title: 'Ewangelia według Jana 1 (wersety 1–5) — Biblia Christian Culture',
-    description: 'Czytnik Ewangelii według Jana 1:1–5 w przekładzie Biblia Christian Culture: warstwy Oryginał, Głębia i Osobiście, odsłuch oraz eksport PDF/EPUB/TXT.',
+    title: 'Ewangelia według Jana — Rozdział pierwszy | Biblia Christian Culture',
+    description: 'Ewangelia według Jana, rozdział 1 (wersety 1–51) w przekładzie Biblia Christian Culture. Czytnik książkowy, warstwy studium, odsłuch oraz PDF/EPUB/TXT.',
     canonicalPath: '/jana/1/',
     robots,
     jsonLd
   })}
 <body>
-${renderHeader('/biblia-christian-culture/jana/')}
-  <button type="button" class="bcc-btn bcc-btn-accent bcc-focus-exit" id="bccFocusExitBtn">Wyjdź z trybu skupienia</button>
+${renderQuietTopbar({ bookLabel: 'Ewangelia Jana / 1', isReader: true, revision: jhn1.revision })}
+  <button type="button" class="bcc-btn bcc-focus-exit" id="bccFocusExitBtn">Wyjdź ze skupienia</button>
 
-  <main id="main-content">
+  <main id="main-content" class="bcc-reader">
     <div id="bccReaderRoot"
       data-book-id="JHN"
       data-slug="jana"
       data-chapter="1"
       data-revision="${esc(jhn1.revision)}"
-      data-status="${esc(jhn1.status)}"
-      data-coverage="${esc(jhn1.coverage)}"
-      data-verse-range="1–5 z ${jhn1.expectedVerseCount}">
+      data-status="${esc(jhn1.status)}">
 
-      <div class="bcc-wrap">
-        <nav class="bcc-breadcrumbs" aria-label="Ścieżka nawigacji">
-          <a href="/biblia-christian-culture/">Biblia Christian Culture</a>
-          <span aria-hidden="true">/</span>
-          <a href="/biblia-christian-culture/jana/">Ewangelia według Jana</a>
-          <span aria-hidden="true">/</span>
-          <span aria-current="page">Rozdział 1</span>
-        </nav>
+      <header class="bcc-chapter-head">
+        <div class="bcc-eyebrow">Ewangelia według Jana</div>
+        <h1>Rozdział pierwszy</h1>
+        <p class="bcc-status-note">Wersja robocza BCC v${esc(jhn1.revision)} · przed niezależną recenzją · <a href="/biblia-christian-culture/jana/1/tekst/">czysty tekst</a></p>
+      </header>
 
-        <div class="bcc-chapter-top">
-          <span class="bcc-badge">Propozycja robocza v${esc(jhn1.revision)} · wersety 1–5 z ${jhn1.expectedVerseCount} · bez niezależnej recenzji</span>
-          <a class="bcc-quick-jump" href="#misja">Pomóż nieść Słowo dalej ↓</a>
-        </div>
+      <div class="bcc-audio-bar" id="bccAudioBar" hidden>
+        <button type="button" class="bcc-btn bcc-btn-primary" id="bccAudioPlayBtn">Odtwórz</button>
+        <button type="button" class="bcc-btn" id="bccAudioPauseBtn">Pauza</button>
+        <button type="button" class="bcc-btn" id="bccAudioStopBtn">Stop</button>
+        <label style="font-size:13px;display:inline-flex;align-items:center;gap:6px;">Tempo
+          <select id="bccAudioRate" class="bcc-select" style="width:auto;">
+            <option value="0.85">0.85×</option>
+            <option value="0.98" selected>1.0×</option>
+            <option value="1.15">1.15×</option>
+            <option value="1.3">1.3×</option>
+          </select>
+        </label>
+        <label style="font-size:13px;display:inline-flex;align-items:center;gap:6px;">Głos
+          <select id="bccAudioVoice" class="bcc-select" style="width:auto;max-width:210px;"></select>
+        </label>
+        <button type="button" class="bcc-btn" id="bccElevenOpen">ElevenReader</button>
+        <p id="bccAudioStatus" class="bcc-status-msg" style="flex:1 1 100%;" role="status" aria-live="polite">Odsłuch uruchamiany wyłącznie na życzenie (bez automatycznego odtwarzania).</p>
       </div>
 
-      <div class="bcc-reader-bar" id="bccReaderBar" role="region" aria-label="Narzędzia czytelnika">
-        <div class="bcc-wrap bcc-reader-bar-inner">
-          <div class="bcc-bar-group">
-            <label for="bccChapterJump" class="skip-link">Wybierz rozdział</label>
-            <select id="bccChapterJump" class="bcc-select" aria-label="Wybierz księgę i rozdział">
-              <option value="/biblia-christian-culture/jana/1/" selected>Ewangelia Jana 1 (1–5)</option>
-              <option value="/biblia-christian-culture/jana/">Ewangelia Jana — spis 21 rozdziałów</option>
-              <option value="/biblia-christian-culture/">Wszystkie 66 ksiąg</option>
-            </select>
-            <button type="button" class="bcc-btn" id="bccFontDown" aria-label="Zmniejsz rozmiar tekstu">A-</button>
-            <button type="button" class="bcc-btn" id="bccFontUp" aria-label="Zwiększ rozmiar tekstu">A+</button>
-          </div>
-
-          <div class="bcc-bar-group" role="group" aria-label="Motyw czytnika">
-            <button type="button" class="bcc-btn" data-set-theme="paper" aria-pressed="true">Jasny</button>
-            <button type="button" class="bcc-btn" data-set-theme="sepia" aria-pressed="false">Sepia</button>
-            <button type="button" class="bcc-btn" data-set-theme="night" aria-pressed="false">Ciemny</button>
-          </div>
-
-          <div class="bcc-bar-group">
-            <button type="button" class="bcc-btn" id="bccAudioToggle" aria-expanded="false" aria-controls="bccAudioBar">${ICONS.sound}<span>Słuchaj</span></button>
-            <button type="button" class="bcc-btn" id="bccElevenOpen">ElevenReader</button>
-            <a class="bcc-btn" href="#misja-pobieram">${ICONS.download}<span>Pobierz</span></a>
-            <button type="button" class="bcc-btn" id="bccFocusToggle" aria-pressed="false">${ICONS.eye}<span>Skupienie</span></button>
-          </div>
-        </div>
+      <div class="bcc-layers" role="tablist" aria-label="Warstwy czytania">
+        <button type="button" class="bcc-layer-tab" role="tab" id="tab-przeklad" aria-selected="true" aria-controls="panel-przeklad" data-layer="przeklad">Przekład</button>
+        <button type="button" class="bcc-layer-tab" role="tab" id="tab-oryginal" aria-selected="false" aria-controls="panel-oryginal" data-layer="oryginal">Oryginał</button>
+        <button type="button" class="bcc-layer-tab" role="tab" id="tab-glebia" aria-selected="false" aria-controls="panel-glebia" data-layer="glebia">Głębia</button>
+        <button type="button" class="bcc-layer-tab" role="tab" id="tab-osobiscie" aria-selected="false" aria-controls="panel-osobiscie" data-layer="osobiscie">Osobiście</button>
       </div>
 
-      <div class="bcc-reading-wrap">
-        <div class="bcc-audio-bar" id="bccAudioBar" hidden>
-          <button type="button" class="bcc-btn bcc-btn-accent" id="bccAudioPlayBtn">Odtwórz</button>
-          <button type="button" class="bcc-btn" id="bccAudioPauseBtn">Pauza</button>
-          <button type="button" class="bcc-btn" id="bccAudioStopBtn">Stop</button>
-          <label style="font-size:0.84rem;display:inline-flex;align-items:center;gap:6px;">Tempo
-            <select id="bccAudioRate" class="bcc-select">
-              <option value="0.85">0.85×</option>
-              <option value="0.98" selected>1.0×</option>
-              <option value="1.15">1.15×</option>
-              <option value="1.3">1.3×</option>
-            </select>
-          </label>
-          <label style="font-size:0.84rem;display:inline-flex;align-items:center;gap:6px;">Głos
-            <select id="bccAudioVoice" class="bcc-select" style="max-width:200px;"></select>
-          </label>
-          <p id="bccAudioStatus" class="bcc-status-msg" style="flex:1 1 100%;" role="status" aria-live="polite">Wybierz „Odtwórz”, aby odsłuchać bieżący zakres od wybranego wersetu. Nigdy nie odtwarzamy automatycznie.</p>
+      <section id="panel-przeklad" role="tabpanel" aria-labelledby="tab-przeklad">
+        <div class="bcc-verses">
+          ${proseHtml}
         </div>
 
-        <article class="bcc-reader-paper" aria-labelledby="bcc-ch-title">
-          <h1 id="bcc-ch-title">Ewangelia według Jana — Rozdział 1</h1>
-          <p class="bcc-chapter-subtitle">Podgląd roboczy wersetów 1–5 (z ${jhn1.expectedVerseCount}) · wydanie ${esc(jhn1.revision)} · <a href="/biblia-christian-culture/jana/1/tekst/" style="color:var(--accent);">czysty HTML</a></p>
-
-          <div class="bcc-layers-tabs" role="tablist" aria-label="Warstwy czytania">
-            <button type="button" class="bcc-tab-btn" role="tab" id="tab-przeklad" aria-selected="true" aria-controls="panel-przeklad" data-layer="przeklad">Przekład</button>
-            <button type="button" class="bcc-tab-btn" role="tab" id="tab-oryginal" aria-selected="false" aria-controls="panel-oryginal" data-layer="oryginal">Oryginał</button>
-            <button type="button" class="bcc-tab-btn" role="tab" id="tab-glebia" aria-selected="false" aria-controls="panel-glebia" data-layer="glebia">Głębia</button>
-            <button type="button" class="bcc-tab-btn" role="tab" id="tab-osobiscie" aria-selected="false" aria-controls="panel-osobiscie" data-layer="osobiscie">Osobiście</button>
+        <div class="bcc-verse-menu" id="bccVerseMenu" hidden>
+          <div class="bcc-verse-menu-head">
+            <strong id="bccVerseMenuTitle">J 1,1</strong>
+            <button type="button" class="bcc-btn" id="bccVerseMenuClose">Zamknij</button>
           </div>
-
-          <section id="panel-przeklad" class="bcc-layer-panel" role="tabpanel" aria-labelledby="tab-przeklad">
-            <div class="bcc-scripture-flow">
-              ${versesHtml}
+          <div class="bcc-verse-actions">
+            <button type="button" class="bcc-btn bcc-btn-primary" id="bccVerseCopyBtn">Kopiuj</button>
+            <button type="button" class="bcc-btn" id="bccVerseShareBtn">Udostępnij</button>
+            <button type="button" class="bcc-btn" id="bccVerseHighlightBtn">Podkreśl</button>
+            <button type="button" class="bcc-btn" id="bccVerseBookmarkBtn">Zakładka</button>
+            <button type="button" class="bcc-btn" id="bccVerseNoteToggleBtn">Notatka</button>
+            <button type="button" class="bcc-btn" id="bccVerseListenFromBtn">Słuchaj stąd</button>
+            <button type="button" class="bcc-btn" id="bccVerseStudyBtn">Studium</button>
+            <a class="bcc-btn" id="bccVerseFeedbackLink" href="/biblia-christian-culture/zglos-uwage/?verse=JHN.1.1&amp;rev=${esc(jhn1.revision)}">Zgłoś uwagę</a>
+          </div>
+          <div class="bcc-note-editor" id="bccNoteEditor" hidden>
+            <label for="bccNoteInput" style="font-size:13px;display:block;margin-bottom:6px;">Prywatna notatka (zapisywana lokalnie na urządzeniu)</label>
+            <textarea id="bccNoteInput" class="bcc-textarea" placeholder="Twoja notatka do tego wersetu..."></textarea>
+            <div style="display:flex;gap:8px;margin-top:8px;">
+              <button type="button" class="bcc-btn bcc-btn-primary" id="bccNoteSaveBtn">Zapisz notatkę</button>
+              <button type="button" class="bcc-btn" id="bccNoteDeleteBtn">Usuń</button>
             </div>
+          </div>
+          <p id="bccVerseFeedbackMsg" class="bcc-status-msg" role="status" aria-live="polite"></p>
+        </div>
 
-            <div class="bcc-verse-menu" id="bccVerseMenu" hidden>
-              <div class="bcc-verse-menu-head">
-                <strong id="bccVerseMenuTitle">J 1,1</strong>
-                <button type="button" class="bcc-btn" id="bccVerseMenuClose">Zamknij</button>
-              </div>
-              <div class="bcc-verse-actions">
-                <button type="button" class="bcc-btn bcc-btn-accent" id="bccVerseCopyBtn">Kopiuj z odniesieniem</button>
-                <button type="button" class="bcc-btn" id="bccVerseShareBtn">${ICONS.share}<span>Udostępnij</span></button>
-                <button type="button" class="bcc-btn" id="bccVerseHighlightBtn">Podkreśl</button>
-                <button type="button" class="bcc-btn" id="bccVerseBookmarkBtn">Zakładka</button>
-                <button type="button" class="bcc-btn" id="bccVerseNoteToggleBtn">${ICONS.note}<span>Notatka</span></button>
-                <button type="button" class="bcc-btn" id="bccVerseListenFromBtn">${ICONS.sound}<span>Czytaj od tego wersetu</span></button>
-                <button type="button" class="bcc-btn" id="bccVerseStudyBtn">Przejdź do Głębi</button>
-                <a class="bcc-btn" id="bccVerseFeedbackLink" href="/biblia-christian-culture/zglos-uwage/?verse=JHN.1.1&amp;rev=${esc(jhn1.revision)}">Zgłoś uwagę</a>
-              </div>
-              <div class="bcc-note-editor" id="bccNoteEditor" hidden>
-                <label for="bccNoteInput" style="font-size:0.86rem;font-weight:600;display:block;margin-bottom:6px;">Prywatna notatka (zapisywana lokalnie na urządzeniu)</label>
-                <textarea id="bccNoteInput" class="bcc-textarea" placeholder="Twoja własna notatka do tego wersetu..."></textarea>
-                <div style="display:flex;gap:8px;margin-top:8px;">
-                  <button type="button" class="bcc-btn bcc-btn-accent" id="bccNoteSaveBtn">Zapisz notatkę</button>
-                  <button type="button" class="bcc-btn" id="bccNoteDeleteBtn">Usuń</button>
-                </div>
-              </div>
-              <p id="bccVerseFeedbackMsg" class="bcc-status-msg" role="status" aria-live="polite"></p>
-            </div>
+        <div class="bcc-footnotes">
+          ${footnotesHtml}
+        </div>
+        <p class="bcc-colophon">${esc(jhn1.editorialNotice)}</p>
+      </section>
 
-            <div class="bcc-in-prep">
-              <strong>Wersety 6–51 rozdziału 1 są w przygotowaniu redakcyjnym.</strong><br />
-              Nie uzupełniamy ich automatycznie ani bez weryfikacji redaktora prowadzącego. Możesz <a href="/biblia-christian-culture/wspolpraca/">dołączyć do grona recenzentów i modlących się</a> lub <a href="#misja">wesprzeć dalsze prace</a>.
-            </div>
-          </section>
+      <section id="panel-oryginal" class="bcc-layer-flow" role="tabpanel" aria-labelledby="tab-oryginal" hidden>
+        <p class="bcc-status-note" style="margin-bottom:16px;">Tekst grecki (LTR), transliteracja i glos dosłowny dla początku rozdziału (wymagają końcowej weryfikacji L0).</p>
+        ${origHtml}
+      </section>
 
-          <section id="panel-oryginal" class="bcc-layer-panel" role="tabpanel" aria-labelledby="tab-oryginal" hidden>
-            <p class="bcc-status-msg" style="margin-bottom:14px;">Tekst grecki (LTR), transliteracja i glos dosłowny wymagają końcowej weryfikacji wybranej podstawy tekstualnej przez L0.</p>
-            ${originalHtml}
-          </section>
+      <section id="panel-glebia" class="bcc-layer-flow" role="tabpanel" aria-labelledby="tab-glebia" hidden>
+        ${studyHtml}
+      </section>
 
-          <section id="panel-glebia" class="bcc-layer-panel" role="tabpanel" aria-labelledby="tab-glebia" hidden>
-            ${studyHtml}
-          </section>
+      <section id="panel-osobiscie" class="bcc-layer-flow" role="tabpanel" aria-labelledby="tab-osobiscie" hidden>
+        ${personalHtml}
+      </section>
 
-          <section id="panel-osobiscie" class="bcc-layer-panel" role="tabpanel" aria-labelledby="tab-osobiscie" hidden>
-            ${personalHtml}
-          </section>
-
-          <nav class="bcc-chapter-pager" aria-label="Nawigacja rozdziału">
-            <a class="bcc-btn" href="/biblia-christian-culture/jana/">← Spis rozdziałów Jana</a>
-            <span style="font-size:0.86rem;color:var(--muted);">Rozdział 1 · propozycja robocza 1:1–5</span>
-            <span class="bcc-btn" aria-disabled="true" style="opacity:0.55;cursor:default;">Rozdział 2: w przygotowaniu</span>
-          </nav>
-        </article>
-      </div>
-
-${renderMissionSection({
-  bookName: 'Ewangelia według Jana',
-  bookId: 'JHN',
-  slug: 'jana',
-  chapterNum: 1,
-  verseRange: 'Jana 1:1–5 (zakres 1–5 z 51 wersetów)',
-  manifestFiles
-})}
+      <nav class="bcc-pager" aria-label="Nawigacja między rozdziałami">
+        <a class="bcc-btn" href="/biblia-christian-culture/jana/">← Spis rozdziałów</a>
+        <span>Ewangelia według Jana 1 · 1–51</span>
+        <span>Rozdział 2: w przygotowaniu</span>
+      </nav>
     </div>
   </main>
-${renderFooter()}
+${renderMissionAndModals({
+  bookId: 'JHN',
+  chapterNum: 1,
+  slug: 'jana',
+  revision: jhn1.revision,
+  manifestFiles
+})}
+${renderBookDrawer({ booksCatalog })}
+${renderMenuDrawer()}
 </body>
 </html>\n`;
 }
 
 function buildJohnChapter1CleanTextPage({ jhn1, robots }) {
-  const versesList = jhn1.verses
-    .map((v) => `      <li id="w${v.number}" value="${v.number}">${esc(v.text)}</li>`)
-    .join('\n');
+  const blocks = groupVersesIntoParagraphs(jhn1.verses);
+  const body = blocks
+    .map((b) => {
+      if (b.type === 'pericope') return `<h2>${esc(b.title)}</h2>`;
+      return `<p>${b.verses
+        .map((v) => `<span id="w${v.number}"><sup>${v.number}</sup> ${esc(v.text)}${v.footnoteRef ? `<sup>[${v.footnoteRef}]</sup>` : ''}</span>`)
+        .join(' ')}</p>`;
+    })
+    .join('\n    ');
 
   return `<!DOCTYPE html>
 <html lang="pl">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ewangelia według Jana 1:1–5 — czysty tekst | Biblia Christian Culture v${esc(jhn1.revision)}</title>
-  <meta name="description" content="Czysty dokument HTML z roboczym zakresem Ewangelii według Jana 1:1–5 w przekładzie Biblia Christian Culture, bez szumu nawigacyjnego." />
+  <title>Ewangelia według Jana — Rozdział pierwszy | czysty tekst BCC v${esc(jhn1.revision)}</title>
+  <meta name="description" content="Czysty dokument HTML Ewangelii według Jana 1:1–51 w przekładzie Biblia Christian Culture." />
   <meta name="robots" content="${esc(robots)}" />
   <link rel="canonical" href="${CANON_BASE}/jana/1/tekst/" />
   <link rel="stylesheet" href="/biblia-christian-culture/assets/fonts/fonts.css" />
   <style>
-    body{margin:0 auto;max-width:66ch;padding:28px 20px;background:#F7F5EF;color:#20231F;font-family:"Literata",Georgia,serif;line-height:1.75;font-size:19px;}
-    header{border-bottom:1px solid rgba(32,35,31,0.18);padding-bottom:14px;margin-bottom:22px;}
-    h1{margin:0 0 8px;font-size:1.75rem;}
-    .meta{font-family:"Inter",sans-serif;font-size:0.86rem;color:#585751;margin:0;}
-    ol.verses{padding-left:1.4em;margin:0 0 28px;}
-    ol.verses li{margin-bottom:0.8em;}
-    footer{border-top:1px solid rgba(32,35,31,0.18);padding-top:14px;font-family:"Inter",sans-serif;font-size:0.84rem;color:#585751;}
-    a{color:#7A5828;}
+    body{margin:0 auto;max-width:66ch;padding:34px 20px;background:#F7F4ED;color:#24231F;font-family:"Literata",Georgia,serif;line-height:1.82;font-size:20px;}
+    header{border-bottom:1px solid #D8D0C2;padding-bottom:16px;margin-bottom:26px;}
+    h1{font-weight:400;font-size:2rem;margin:0 0 8px;}
+    h2{font-weight:400;font-size:1.35rem;color:#84662D;margin:32px 0 12px;}
+    .meta{font-family:"Inter",system-ui,sans-serif;font-size:13px;color:#686158;margin:4px 0;}
+    sup{font-family:"Inter",system-ui,sans-serif;font-size:11px;color:#84662D;padding-right:4px;}
+    footer{border-top:1px solid #D8D0C2;margin-top:34px;padding-top:16px;font-family:"Inter",system-ui,sans-serif;font-size:13px;color:#686158;}
+    a{color:#84662D;}
   </style>
 </head>
 <body>
   <header>
-    <h1>Ewangelia według Jana — Rozdział 1 (wersety 1–5 z ${jhn1.expectedVerseCount})</h1>
-    <p class="meta">Wydanie: <strong>Biblia Christian Culture (BCC)</strong> · Wersja: <code>${esc(jhn1.revision)}</code> · Status: <strong>propozycja robocza (bez niezależnej recenzji)</strong> · Data: ${esc(jhn1.updatedAt)}</p>
-    <p class="meta">Czytnik interaktywny: <a href="/biblia-christian-culture/jana/1/">https://polskieradio.cc/biblia-christian-culture/jana/1/</a></p>
+    <h1>Ewangelia według Jana — Rozdział pierwszy</h1>
+    <p class="meta">Biblia Christian Culture (BCC) · Wersja robocza v${esc(jhn1.revision)} · ${esc(jhn1.updatedAt)} (przed niezależną recenzją)</p>
+    <p class="meta"><a href="/biblia-christian-culture/jana/1/">Otwórz czytnik interaktywny</a></p>
   </header>
   <main>
-    <ol class="verses">
-${versesList}
-    </ol>
-    <p class="meta">Wersety 6–51 znajdują się w przygotowaniu redakcyjnym.</p>
+    ${body}
+    <hr style="border:0;border-top:1px solid #D8D0C2;margin:28px 0;" />
+    ${(jhn1.footnotes || []).map((f) => `<p class="meta">[${f.number}] ${esc(f.text)}</p>`).join('\n    ')}
   </main>
   <footer>
-    <p>Źródło kanoniczne: https://polskieradio.cc/biblia-christian-culture/jana/1/ · Status podstawy tekstualnej i atrybucji: <a href="/biblia-christian-culture/NOTICE">NOTICE</a>.</p>
+    <p>${esc(jhn1.editorialNotice)}</p>
+    <p>Źródło: https://polskieradio.cc/biblia-christian-culture/ · <a href="/biblia-christian-culture/NOTICE">Licencje (NOTICE)</a></p>
   </footer>
 </body>
 </html>\n`;
 }
 
-function buildMethodologyPage({ sources, robots }) {
+function buildEditorialPage({ pathRel, activeLabel, heading, bodyHtml, booksCatalog, revision, robots, desc }) {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
-    name: 'Metodologia i konstytucja translatorska — Biblia Christian Culture',
-    url: `${CANON_BASE}/metodologia/`
+    name: `${heading} — Biblia Christian Culture`,
+    url: `${CANON_BASE}${pathRel}`
   };
-
   return `${renderHead({
-    title: 'Metodologia przekładu — Biblia Christian Culture (BCC)',
-    description: 'Zasady translatorskie, proces redakcyjny, przykład metodologiczny Ap 3:15–16 oraz kandydaci podstaw tekstualnych i licencje.',
-    canonicalPath: '/metodologia/',
+    title: `${heading} — Biblia Christian Culture (BCC)`,
+    description: desc,
+    canonicalPath: pathRel,
     robots,
     jsonLd
   })}
 <body>
-${renderHeader('/biblia-christian-culture/metodologia/')}
-  <main id="main-content" class="bcc-wrap" style="padding-bottom:44px;">
-    <nav class="bcc-breadcrumbs" aria-label="Ścieżka nawigacji">
-      <a href="/biblia-christian-culture/">Biblia Christian Culture</a>
-      <span aria-hidden="true">/</span>
-      <span aria-current="page">Metodologia</span>
-    </nav>
-    <h1>Konstytucja translatorska i warsztat BCC</h1>
-    <p style="max-width:68ch;">Przekład powstaje z języków oryginalnych (hebrajski, aramejski, grecki) bez przerabiania cudzych polskich tłumaczeń i bez dopisywania własnych interpretacji w tekst natchniony.</p>
-
-    <section class="bcc-card">
-      <h2>Kolejność pracy nad każdym fragmentem</h2>
-      <p>Tekst źródłowy → analiza morfologiczna i składniowa → znaczenie w kontekście i etymologia → warianty rękopiśmienne → przekład dosłowny → propozycja BCC → kontrola semantyczna i emocjonalna → niezależna recenzja → zatwierdzenie L0 → publikacja z wersją i dziennikiem zmian.</p>
-    </section>
-
-    <section class="bcc-card">
-      <span class="bcc-badge" style="margin-bottom:8px;">Przykład metodologiczny · wymaga recenzji · nie jest opublikowanym rozdziałem</span>
-      <h2>Apokalipsa Jana 3:15–16 (zachowanie rejestru oryginału)</h2>
-      <p>Greckie <span class="bcc-greek" lang="grc">μέλλω σε ἐμέσαι</span> (czasownik <em>ἐμέω</em>) oznacza bliskość zwymiotowania — nie jest to łagodne „splunięcie”.</p>
-      <blockquote style="margin:12px 0;padding-left:14px;border-left:2px solid var(--accent-border);">„Znam twoje czyny. Nie jesteś ani zimny, ani gorący. Obyś był zimny albo gorący! Lecz ponieważ jesteś letni, ani gorący, ani zimny, jestem bliski tego, by zwymiotować cię z moich ust.”</blockquote>
-      <p style="margin-bottom:0;font-size:0.9rem;color:var(--muted);">Zestawiane w studium z Ap 3:19: miłość, napomnienie i wezwanie do nawrócenia, bez dopisywania komentarza do samego tekstu wersetu.</p>
-    </section>
-
-    <section class="bcc-card">
-      <h2>Kandydaci podstaw tekstualnych i licencje (do wyboru L0)</h2>
-      <div class="bcc-table-wrap">
-        <table class="bcc-table">
-          <thead>
-            <tr><th>Źródło</th><th>Zakres</th><th>Licencja i warunki</th><th>Status L0</th></tr>
-          </thead>
-          <tbody>
-            ${sources.candidateBases
-              .map(
-                (s) =>
-                  `<tr><td><strong>${esc(s.name)}</strong></td><td>${esc(s.scope)}</td><td>${esc(s.license)} — ${esc(s.redistributionWebPdfEpub)}</td><td>${esc(s.l0SelectionStatus)}</td></tr>`
-              )
-              .join('\n            ')}
-          </tbody>
-        </table>
-      </div>
-    </section>
+${renderQuietTopbar({ bookLabel: activeLabel, isReader: false, revision })}
+  <main id="main-content" class="bcc-editorial">
+    <div class="bcc-eyebrow">Biblia Christian Culture</div>
+    <h1>${esc(heading)}</h1>
+    ${bodyHtml}
   </main>
-${renderFooter()}
-</body>
-</html>\n`;
-}
-
-function buildProgressPage({ booksCatalog, chapters, robots }) {
-  const publishedChapters = chapters.filter(isEligibleForPublicIndex);
-  const draftVerses = chapters.reduce((s, c) => s + (c.status !== 'published' ? c.verses.length : 0), 0);
-  const pubVerses = publishedChapters.reduce((s, c) => s + c.verses.length, 0);
-
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'WebPage',
-    name: 'Postępy prac — Biblia Christian Culture',
-    url: `${CANON_BASE}/postepy/`
-  };
-
-  return `${renderHead({
-    title: 'Postępy projektu — Biblia Christian Culture (BCC)',
-    description: 'Rzeczywisty postęp przekładu Biblia Christian Culture: osobno wersety zatwierdzone, podgląd roboczy oraz księgi kanonu.',
-    canonicalPath: '/postepy/',
-    robots,
-    jsonLd
-  })}
-<body>
-${renderHeader('/biblia-christian-culture/postepy/')}
-  <main id="main-content" class="bcc-wrap" style="padding-bottom:44px;">
-    <nav class="bcc-breadcrumbs" aria-label="Ścieżka nawigacji">
-      <a href="/biblia-christian-culture/">Biblia Christian Culture</a>
-      <span aria-hidden="true">/</span>
-      <span aria-current="page">Postępy</span>
-    </nav>
-    <h1>Postępy przekładu</h1>
-    <p style="max-width:66ch;">Liczby podajemy uczciwie i rozdzielamy stan zatwierdzony od podglądu roboczego. Fragment J 1:1–5 nie jest liczony jako ukończony rozdział.</p>
-
-    <div class="bcc-mission-grid">
-      <div class="bcc-card">
-        <h3>Opublikowane wersety (L0)</h3>
-        <p style="font-size:2rem;margin:0;font-family:'Literata',serif;color:var(--accent);">${pubVerses} / ${booksCatalog.totalExpectedVerses}</p>
-        <p style="margin:6px 0 0;font-size:0.86rem;color:var(--muted);">Zatwierdzone rozdziały: ${publishedChapters.length} / ${booksCatalog.totalChapters}</p>
-      </div>
-      <div class="bcc-card">
-        <h3>Podgląd roboczy (bez recenzji)</h3>
-        <p style="font-size:2rem;margin:0;font-family:'Literata',serif;">${draftVerses}</p>
-        <p style="margin:6px 0 0;font-size:0.86rem;color:var(--muted);">Ewangelia Jana 1:1–5 (5 z 51 wersetów rozdziału)</p>
-      </div>
-      <div class="bcc-card">
-        <h3>Księgi w kanonie</h3>
-        <p style="font-size:2rem;margin:0;font-family:'Literata',serif;">66</p>
-        <p style="margin:6px 0 0;font-size:0.86rem;color:var(--muted);">27 NT (1 w pracach) · 39 ST (planowane)</p>
-      </div>
+  <footer class="bcc-footer">
+    <div class="bcc-footer-links">
+      <a href="/biblia-christian-culture/">Start</a>
+      <a href="/biblia-christian-culture/jana/1/">Ewangelia Jana 1</a>
+      <a href="/biblia-christian-culture/metodologia/">Metodologia</a>
+      <a href="/biblia-christian-culture/postepy/">Postępy</a>
+      <a href="/biblia-christian-culture/historia-zmian/">Historia zmian</a>
+      <a href="/biblia-christian-culture/wspolpraca/">Współpraca</a>
+      <a href="/biblia-christian-culture/zglos-uwage/">Zgłoś uwagę</a>
+      <a href="/biblia-christian-culture/NOTICE">Licencje (NOTICE)</a>
     </div>
-  </main>
-${renderFooter()}
-</body>
-</html>\n`;
-}
-
-function buildChangelogPage({ changelog, robots }) {
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'WebPage',
-    name: 'Historia zmian — Biblia Christian Culture',
-    url: `${CANON_BASE}/historia-zmian/`
-  };
-
-  return `${renderHead({
-    title: 'Historia zmian i decyzji — Biblia Christian Culture (BCC)',
-    description: 'Rejestr wersji, korekt redakcyjnych, statusów recenzji i decyzji w Biblii Christian Culture.',
-    canonicalPath: '/historia-zmian/',
-    robots,
-    jsonLd
-  })}
-<body>
-${renderHeader('/biblia-christian-culture/historia-zmian/')}
-  <main id="main-content" class="bcc-wrap" style="padding-bottom:44px;">
-    <nav class="bcc-breadcrumbs" aria-label="Ścieżka nawigacji">
-      <a href="/biblia-christian-culture/">Biblia Christian Culture</a>
-      <span aria-hidden="true">/</span>
-      <span aria-current="page">Historia zmian</span>
-    </nav>
-    <h1>Historia zmian i decyzji redakcyjnych</h1>
-    <p style="max-width:66ch;color:var(--muted);">Każda zmiana brzmienia zachowuje poprzednią wersję, uzasadnienie, datę i niezależny status recenzji. Dostępne jest wycofanie wersji (rollback).</p>
-    ${changelog.entries
-      .map(
-        (e) => `<article class="bcc-card">
-        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
-          <strong>${esc(e.revision)} · ${esc(e.date)}</strong>
-          <span class="bcc-badge">${esc(e.status)} / recenzja: ${esc(e.reviewStatus)}</span>
-        </div>
-        <p style="margin:0 0 6px;"><strong>Zakres:</strong> ${esc(e.scope)}</p>
-        <p style="margin:0 0 6px;"><strong>Zapis:</strong> ${esc(e.newReading)}</p>
-        <p style="margin:0;color:var(--muted);font-size:0.9rem;">${esc(e.reason)}</p>
-      </article>`
-      )
-      .join('\n    ')}
-  </main>
-${renderFooter()}
-</body>
-</html>\n`;
-}
-
-function buildCollaborationPage({ robots }) {
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'WebPage',
-    name: 'Współpraca — Biblia Christian Culture',
-    url: `${CANON_BASE}/wspolpraca/`
-  };
-
-  return `${renderHead({
-    title: 'Współpraca i recenzenci — Biblia Christian Culture (BCC)',
-    description: 'Zaproszenie do niezależnej recenzji greki, hebrajskiego, aramejskiego, polszczyzny oraz wsparcia modlitewnego i patronackiego BCC.',
-    canonicalPath: '/wspolpraca/',
-    robots,
-    jsonLd
-  })}
-<body>
-${renderHeader('/biblia-christian-culture/wspolpraca/')}
-  <main id="main-content" class="bcc-wrap" style="padding-bottom:44px;">
-    <nav class="bcc-breadcrumbs" aria-label="Ścieżka nawigacji">
-      <a href="/biblia-christian-culture/">Biblia Christian Culture</a>
-      <span aria-hidden="true">/</span>
-      <span aria-current="page">Współpraca</span>
-    </nav>
-    <h1>Współpraca merytoryczna i recenzja</h1>
-    <p style="max-width:66ch;">Projekt szuka niezależnych recenzentów języków biblijnych (greka koine, hebrajski, aramejski) oraz redaktorów polszczyzny. AI służy wyłącznie jako narzędzie pomocnicze warsztatu i nie zastępuje recenzentów ani decyzji redaktora prowadzącego.</p>
-    <div class="bcc-card">
-      <h2>Jak dołączyć</h2>
-      <p>Prześlij zgłoszenie przez formularz uwag i propozycji współpracy (z podaniem zakresu: filologia klasyczna/biblijna, korekta polszczyzny lub weryfikacja źródeł) albo skontaktuj się przez oficjalne kanały Christian Culture.</p>
-      <div style="display:flex;gap:8px;flex-wrap:wrap;">
-        <a class="bcc-btn bcc-btn-accent" href="/biblia-christian-culture/zglos-uwage/">Zgłoś gotowość recenzji / uwagę</a>
-        <a class="bcc-btn" href="/wspieramto?campaign=bcc_launch&amp;edition=bcc-pl">Wspieram TO</a>
-      </div>
-    </div>
-  </main>
-${renderFooter()}
-</body>
-</html>\n`;
-}
-
-function buildFeedbackPage({ robots }) {
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'WebPage',
-    name: 'Zgłoś uwagę — Biblia Christian Culture',
-    url: `${CANON_BASE}/zglos-uwage/`
-  };
-
-  return `${renderHead({
-    title: 'Zgłoś uwagę do przekładu — Biblia Christian Culture (BCC)',
-    description: 'Formularz merytorycznego zgłaszania uwag filologicznych, językowych i technicznych do przekładu BCC.',
-    canonicalPath: '/zglos-uwage/',
-    robots,
-    jsonLd
-  })}
-<body>
-${renderHeader('/biblia-christian-culture/zglos-uwage/')}
-  <main id="main-content" class="bcc-wrap" style="padding-bottom:44px;">
-    <nav class="bcc-breadcrumbs" aria-label="Ścieżka nawigacji">
-      <a href="/biblia-christian-culture/">Biblia Christian Culture</a>
-      <span aria-hidden="true">/</span>
-      <span aria-current="page">Zgłoś uwagę</span>
-    </nav>
-    <h1>Zgłoś uwagę lub korektę</h1>
-    <p style="max-width:66ch;color:var(--muted);">Publiczne uwagi podlegają moderacji redakcyjnej i nigdy nie zmieniają tekstu przekładu bezpośrednio bez przeglądu oraz wpisu w historii zmian.</p>
-    <form class="bcc-card" id="bccFeedbackForm" novalidate style="max-width:640px;">
-      <div style="display:grid;gap:12px;">
-        <label style="font-size:0.9rem;">Odniesienie (księga, rozdział, werset)
-          <input type="text" id="bccFbVerse" class="bcc-input" value="JHN.1.1" maxlength="40" required style="margin-top:4px;" />
-        </label>
-        <label style="font-size:0.9rem;">Wersja dokumentu
-          <input type="text" id="bccFbRev" class="bcc-input" value="0.1.0" maxlength="20" required style="margin-top:4px;" />
-        </label>
-        <label style="font-size:0.9rem;">Kategoria uwagi
-          <select id="bccFbCategory" class="bcc-select" style="width:100%;margin-top:4px;">
-            <option value="filologia">Znaczenie oryginału / wariant rękopiśmienny</option>
-            <option value="polszczyzna">Polszczyzna, rytm, czytelność</option>
-            <option value="techniczna">Błąd dostępności / czytnika / eksportu</option>
-            <option value="recenzja">Zgłoszenie do zespołu recenzentów</option>
-          </select>
-        </label>
-        <label style="font-size:0.9rem;">Treść uwagi i uzasadnienie
-          <textarea id="bccFbBody" class="bcc-textarea" required maxlength="2000" placeholder="Opisz proponowaną uwagę i podstawę..." style="margin-top:4px;"></textarea>
-        </label>
-        <div style="display:flex;flex-wrap:wrap;gap:8px;">
-          <button type="submit" class="bcc-btn bcc-btn-accent">Przygotuj zgłoszenie redakcyjne</button>
-        </div>
-        <p id="bccFbStatus" class="bcc-status-msg" role="status" aria-live="polite"></p>
-      </div>
-    </form>
-  </main>
-${renderFooter()}
+    <div>BIBLIA CHRISTIAN CULTURE &nbsp;·&nbsp; Wersja robocza v${esc(revision)}</div>
+  </footer>
+${renderBookDrawer({ booksCatalog })}
+${renderMenuDrawer()}
 </body>
 </html>\n`;
 }
 
 export function buildBccSite() {
   const val = runBccValidation();
-  if (!val.ok) {
-    throw new Error('BCC data validation failed:\n' + val.errors.join('\n'));
-  }
+  if (!val.ok) throw new Error('BCC validation failed:\n' + val.errors.join('\n'));
   const { booksCatalog, sources, changelog, chapters } = loadBccData();
   const manifest = loadExportManifest();
   const manifestFiles = Array.isArray(manifest.files) ? manifest.files : [];
+  const jhnBook = booksCatalog.books.find((b) => b.bookId === 'JHN');
+  const jhn1 = chapters.find((c) => c.bookId === 'JHN' && c.chapter === 1);
+  if (!jhnBook || !jhn1) throw new Error('Missing JHN book or JHN 1 chapter');
 
   const anyPublished = chapters.some(isEligibleForPublicIndex);
   const robots = anyPublished ? 'index, follow' : 'noindex, nofollow';
 
-  const jhnBook = booksCatalog.books.find((b) => b.bookId === 'JHN');
-  const jhn1 = chapters.find((c) => c.bookId === 'JHN' && c.chapter === 1);
-  if (!jhnBook || !jhn1) {
-    throw new Error('Missing canonical JHN book or JHN chapter 1 data');
-  }
-
-  writeOut('index.html', buildLandingPage({ booksCatalog, chapters, manifestFiles, robots }));
-  writeOut('jana/index.html', buildJohnBookPage({ jhnBook, jhn1, manifestFiles, robots }));
-  writeOut('jana/1/index.html', buildJohnChapter1Page({ jhn1, manifestFiles, robots }));
+  writeOut('index.html', buildLandingPage({ booksCatalog, jhn1, manifestFiles, robots }));
+  writeOut('jana/index.html', buildJohnBookPage({ booksCatalog, jhnBook, jhn1, manifestFiles, robots }));
+  writeOut('jana/1/index.html', buildJohnChapter1Page({ booksCatalog, jhn1, manifestFiles, robots }));
   writeOut('jana/1/tekst/index.html', buildJohnChapter1CleanTextPage({ jhn1, robots }));
-  writeOut('metodologia/index.html', buildMethodologyPage({ sources, robots }));
-  writeOut('postepy/index.html', buildProgressPage({ booksCatalog, chapters, robots }));
-  writeOut('historia-zmian/index.html', buildChangelogPage({ changelog, robots }));
-  writeOut('wspolpraca/index.html', buildCollaborationPage({ robots }));
-  writeOut('zglos-uwage/index.html', buildFeedbackPage({ robots }));
 
-  return {
-    ok: true,
+  const methBody = `
+    <p>Przekład powstaje z hebrajskiego, aramejskiego i greki bez przerabiania istniejących polskich tłumaczeń i bez dopisywania własnych komentarzy w tekst wersetu.</p>
+    <h2>Kolejność pracy</h2>
+    <p>Tekst źródłowy → analiza morfologiczna i składniowa → znaczenie w kontekście i etymologia → warianty → przekład dosłowny → propozycja BCC → kontrola semantyczna i emocjonalna → niezależna recenzja → zatwierdzenie L0 → publikacja z wersją i dziennikiem zmian.</p>
+    <h2>Przykład metodologiczny — Apokalipsa Jana 3:15–16</h2>
+    <p class="bcc-status-note">Przykład wymaga recenzji i nie jest zatwierdzonym rozdziałem.</p>
+    <p>Greckie <span class="bcc-greek" lang="grc">μέλλω σε ἐμέσαι</span> (czasownik <em>ἐμέω</em>) oznacza zamiar/bliskość zwymiotowania:</p>
+    <blockquote style="margin:14px 0;padding-left:16px;border-left:2px solid var(--gold);">„Znam twoje czyny. Nie jesteś ani zimny, ani gorący. Obyś był zimny albo gorący! Lecz ponieważ jesteś letni, ani gorący, ani zimny, jestem bliski tego, by zwymiotować cię z moich ust.”</blockquote>
+    <h2>Kandydaci podstaw tekstualnych (do decyzji L0)</h2>
+    <div class="bcc-table-wrap"><table class="bcc-table"><thead><tr><th>Źródło</th><th>Zakres</th><th>Licencja</th><th>Status L0</th></tr></thead><tbody>
+    ${sources.candidateBases.map((s) => `<tr><td><strong>${esc(s.name)}</strong></td><td>${esc(s.scope)}</td><td>${esc(s.license)}</td><td>${esc(s.l0SelectionStatus)}</td></tr>`).join('')}
+    </tbody></table></div>`;
+  writeOut('metodologia/index.html', buildEditorialPage({
+    pathRel: '/metodologia/',
+    activeLabel: 'Metodologia',
+    heading: 'Metodologia i źródła',
+    bodyHtml: methBody,
+    booksCatalog,
+    revision: jhn1.revision,
     robots,
-    pagesBuilt: 9,
-    revision: jhn1.revision
-  };
+    desc: 'Konstytucja translatorska, kolejność warsztatowa i kandydaci podstaw tekstualnych BCC.'
+  }));
+
+  const pubChapters = chapters.filter(isEligibleForPublicIndex);
+  const pubVerses = pubChapters.reduce((s, c) => s + c.verses.length, 0);
+  const draftVerses = chapters.reduce((s, c) => s + (c.status !== 'published' ? c.verses.length : 0), 0);
+  const postBody = `
+    <p class="bcc-status-note">Postęp publikacji podajemy uczciwie, osobno dla tekstów zatwierdzonych przez L0 oraz podglądu roboczego.</p>
+    <div class="bcc-entry-block"><strong>Zatwierdzone do publikacji (L0):</strong> ${pubVerses} / ${booksCatalog.totalExpectedVerses} wersetów · ${pubChapters.length} / ${booksCatalog.totalChapters} rozdziałów.</div>
+    <div class="bcc-entry-block"><strong>Podgląd roboczy (przed niezależną recenzją):</strong> ${draftVerses} wersetów (Ewangelia Jana, rozdział 1, wersja v${esc(jhn1.revision)}).</div>
+    <div class="bcc-entry-block"><strong>Księgi w kanonie:</strong> 66 (Ewangelia Jana w pracach redakcyjnych; pozostałe 65 planowane).</div>`;
+  writeOut('postepy/index.html', buildEditorialPage({
+    pathRel: '/postepy/',
+    activeLabel: 'Postępy',
+    heading: 'Postępy przekładu',
+    bodyHtml: postBody,
+    booksCatalog,
+    revision: jhn1.revision,
+    robots,
+    desc: 'Rzeczywisty stan prac nad Biblią Christian Culture.'
+  }));
+
+  const chgBody = changelog.entries.map((e) => `
+    <article class="bcc-entry-block">
+      <div class="bcc-tag">${esc(e.revision)} · ${esc(e.date)} · ${esc(e.status)} / recenzja: ${esc(e.reviewStatus)}</div>
+      <p style="margin:6px 0;"><strong>${esc(e.scope)}</strong></p>
+      <p style="margin:0 0 6px;">${esc(e.newReading)}</p>
+      <p class="bcc-status-note">${esc(e.reason)}</p>
+    </article>`).join('');
+  writeOut('historia-zmian/index.html', buildEditorialPage({
+    pathRel: '/historia-zmian/',
+    activeLabel: 'Historia zmian',
+    heading: 'Historia zmian i decyzji',
+    bodyHtml: chgBody,
+    booksCatalog,
+    revision: jhn1.revision,
+    robots,
+    desc: 'Rejestr wersji roboczych, korekt oraz statusów recenzji BCC.'
+  }));
+
+  const wspBody = `
+    <p>Projekt zaprasza niezależnych specjalistów od języków biblijnych (greka, hebrajski, aramejski) oraz redaktorów języka polskiego, a także osoby wspierające modlitwą.</p>
+    <div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap;">
+      <a class="bcc-btn bcc-btn-primary" href="/biblia-christian-culture/zglos-uwage/">Zgłoś gotowość recenzji / uwagę</a>
+      <a class="bcc-btn" href="/wspieramto?campaign=bcc_launch&amp;edition=bcc-pl">Wspieram TO</a>
+    </div>`;
+  writeOut('wspolpraca/index.html', buildEditorialPage({
+    pathRel: '/wspolpraca/',
+    activeLabel: 'Współpraca',
+    heading: 'Współpraca i recenzenci',
+    bodyHtml: wspBody,
+    booksCatalog,
+    revision: jhn1.revision,
+    robots,
+    desc: 'Zaproszenie do niezależnej recenzji przekładu Biblia Christian Culture.'
+  }));
+
+  const fbBody = `
+    <p class="bcc-status-note">Publiczne uwagi podlegają moderacji i nigdy nie zmieniają tekstu przekładu bez przeglądu redaktora oraz wpisu w historii zmian.</p>
+    <form id="bccFeedbackForm" novalidate style="max-width:580px;margin-top:20px;display:grid;gap:14px;">
+      <label style="font-size:13px;">Odniesienie (księga, rozdział, werset)<input type="text" id="bccFbVerse" class="bcc-input" value="JHN.1.1" maxlength="40" required style="margin-top:4px;" /></label>
+      <label style="font-size:13px;">Wersja<input type="text" id="bccFbRev" class="bcc-input" value="${esc(jhn1.revision)}" maxlength="20" required style="margin-top:4px;" /></label>
+      <label style="font-size:13px;">Kategoria
+        <select id="bccFbCategory" class="bcc-select" style="margin-top:4px;">
+          <option value="filologia">Znaczenie oryginału / wariant</option>
+          <option value="polszczyzna">Polszczyzna i rytm</option>
+          <option value="techniczna">Czytnik / dostępność</option>
+          <option value="recenzja">Zgłoszenie recenzenta</option>
+        </select>
+      </label>
+      <label style="font-size:13px;">Uwaga i uzasadnienie<textarea id="bccFbBody" class="bcc-textarea" required maxlength="2000" style="margin-top:4px;"></textarea></label>
+      <button type="submit" class="bcc-btn bcc-btn-primary" style="justify-self:start;">Przygotuj zgłoszenie redakcyjne</button>
+      <p id="bccFbStatus" class="bcc-status-msg" role="status" aria-live="polite"></p>
+    </form>`;
+  writeOut('zglos-uwage/index.html', buildEditorialPage({
+    pathRel: '/zglos-uwage/',
+    activeLabel: 'Zgłoś uwagę',
+    heading: 'Zgłoś uwagę lub korektę',
+    bodyHtml: fbBody,
+    booksCatalog,
+    revision: jhn1.revision,
+    robots,
+    desc: 'Formularz zgłaszania uwag filologicznych, językowych i dostępnościowych BCC.'
+  }));
+
+  return { ok: true, robots, pagesBuilt: 9, revision: jhn1.revision };
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const res = buildBccSite();
-  console.log(JSON.stringify(res, null, 2));
+  console.log(JSON.stringify(buildBccSite(), null, 2));
 }

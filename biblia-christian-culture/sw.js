@@ -1,5 +1,5 @@
 /* Biblia Christian Culture — Offline PWA Service Worker (wersjonowany cache treści publicznych) */
-const BCC_CACHE_NAME = 'bcc-platform-v0.1.0';
+const BCC_CACHE_NAME = 'bcc-platform-v0.4.0';
 const CORE_ASSETS = [
   '/biblia-christian-culture/',
   '/biblia-christian-culture/jana/',
@@ -50,7 +50,6 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
-  // Nigdy nie cache'uj prywatnych API, sesji, formularzy zgłoszeń ani zapytań autoryzowanych
   if (
     url.pathname.startsWith('/api/') ||
     url.pathname.includes('/zglos-uwage') ||

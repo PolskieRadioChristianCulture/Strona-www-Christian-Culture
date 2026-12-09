@@ -157,7 +157,7 @@ export function buildTxtContent({ book, chapters, profile, scopeLabel, canonical
   const rev = chapters[0].revision;
   const statusLabel = chapters.every((c) => c.status === 'published')
     ? 'wydanie zatwierdzone'
-    : 'propozycja robocza (bez niezależnej recenzji)';
+    : 'propozycja robocza (przed niezależną recenzją)';
   const lines = [
     'BIBLIA CHRISTIAN CULTURE (BCC)',
     `${book.name} — ${scopeLabel}`,
@@ -172,7 +172,17 @@ export function buildTxtContent({ book, chapters, profile, scopeLabel, canonical
     lines.push(`${book.name}, Rozdział ${ch.chapter} (wersety ${ch.verses[0].number}–${ch.verses[ch.verses.length - 1].number} z ${ch.expectedVerseCount})`);
     lines.push('');
     for (const v of ch.verses) {
-      lines.push(`${v.number}. ${v.text}`);
+      if (v.pericope) {
+        lines.push(`--- ${v.pericope} ---`);
+      }
+      const fn = v.footnoteRef ? ` [${v.footnoteRef}]` : '';
+      lines.push(`${v.number}. ${v.text}${fn}`);
+    }
+    if (Array.isArray(ch.footnotes) && ch.footnotes.length) {
+      lines.push('');
+      for (const f of ch.footnotes) {
+        lines.push(`[${f.number}] ${f.text}`);
+      }
     }
     if (ch.verses.length < ch.expectedVerseCount) {
       lines.push('');
@@ -222,12 +232,29 @@ export function buildTxtContent({ book, chapters, profile, scopeLabel, canonical
 
 function renderChapterBodyHtml(book, ch, profile) {
   const origById = new Map((ch.originalLayer || []).map((o) => [o.id, o]));
-  const versesHtml = ch.verses
-    .map(
-      (v) =>
-        `<p class="verse-line"><span class="v-num">${v.number}</span> ${esc(v.text)}</p>`
-    )
-    .join('\n');
+  const chunks = [];
+  let curPara = [];
+  const flushPara = () => {
+    if (curPara.length) {
+      chunks.push(`<p class="verse-line">${curPara.join(' ')}</p>`);
+      curPara = [];
+    }
+  };
+  for (const v of ch.verses) {
+    if (v.pericope) {
+      flushPara();
+      chunks.push(`<h3 class="pericope">${esc(v.pericope)}</h3>`);
+    } else if (v.paragraphStart) {
+      flushPara();
+    }
+    const fn = v.footnoteRef ? `<sup>[${v.footnoteRef}]</sup>` : '';
+    curPara.push(`<span class="v-num">${v.number}</span>${esc(v.text)}${fn}`);
+  }
+  flushPara();
+  const versesHtml = chunks.join('\n');
+  const footnotesHtml = (ch.footnotes || []).length
+    ? `<div class="muted-note" style="margin-top:10px;border-top:1px solid #DDD6C8;padding-top:6px;">${ch.footnotes.map((f) => `[${f.number}] ${esc(f.text)}`).join(' · ')}</div>`
+    : '';
 
   const partialNote =
     ch.verses.length < ch.expectedVerseCount
@@ -239,6 +266,7 @@ function renderChapterBodyHtml(book, ch, profile) {
       <h2>${esc(book.name)} — Rozdział ${ch.chapter}</h2>
       <p class="meta-line">Zakres: wersety ${ch.verses[0].number}–${ch.verses[ch.verses.length - 1].number} z ${ch.expectedVerseCount}</p>
       ${versesHtml}
+      ${footnotesHtml}
       ${partialNote}
     </section>`;
   }
@@ -292,6 +320,7 @@ function renderChapterBodyHtml(book, ch, profile) {
     <h2>${esc(book.name)} — Rozdział ${ch.chapter}</h2>
     <p class="meta-line">Zakres: wersety ${ch.verses[0].number}–${ch.verses[ch.verses.length - 1].number} z ${ch.expectedVerseCount}</p>
     ${versesHtml}
+    ${footnotesHtml}
     ${partialNote}
     ${origHtml ? `<h3>Warstwa oryginału (do weryfikacji)</h3>${origHtml}` : ''}
     ${studyHtml ? `<h3>Studium, etymologia i gramatyka</h3>${studyHtml}` : ''}
@@ -693,6 +722,12 @@ export async function buildAllOfficialExports() {
   const jhnBook = booksCatalog.books.find((b) => b.bookId === 'JHN');
   const jhnChapters = chapters.filter((c) => c.bookId === 'JHN').sort((a, b) => a.chapter - b.chapter);
   const jhn1 = jhnChapters[0];
+
+  if (fs.existsSync(OUT_EXPORTS_DIR)) {
+    for (const f of fs.readdirSync(OUT_EXPORTS_DIR)) {
+      if (/\.(pdf|epub|txt)$/i.test(f)) fs.unlinkSync(path.join(OUT_EXPORTS_DIR, f));
+    }
+  }
 
   const allFiles = [];
   allFiles.push(

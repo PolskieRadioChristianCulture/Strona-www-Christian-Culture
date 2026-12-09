@@ -68,9 +68,9 @@ export async function generatePromoPack() {
   const utmBase = `${canonicalUrl}?utm_medium=social&utm_campaign=bcc_launch&utm_content=jhn_01`;
 
   fs.mkdirSync(PROMO_DIR, { recursive: true });
-  const card11 = path.join(PROMO_DIR, 'jhn-01-v0.1.0-1x1.png');
-  const card916 = path.join(PROMO_DIR, 'jhn-01-v0.1.0-9x16.png');
-  const card169 = path.join(PROMO_DIR, 'jhn-01-v0.1.0-16x9.png');
+  const card11 = path.join(PROMO_DIR, `jhn-01-v${jhn1.revision}-1x1.png`);
+  const card916 = path.join(PROMO_DIR, `jhn-01-v${jhn1.revision}-9x16.png`);
+  const card169 = path.join(PROMO_DIR, `jhn-01-v${jhn1.revision}-16x9.png`);
 
   const quote = jhn1.verses[0].text;
   await renderQuoteCard({ width: 1080, height: 1080, verseRef: 'J 1,1', quoteText: quote, revision: jhn1.revision, statusLabel, outPath: card11 });
@@ -99,9 +99,9 @@ export async function generatePromoPack() {
       manifest: `${CANON_BASE}/exports/manifest.json`
     },
     cards: [
-      'data/bcc/promo/jhn-01-v0.1.0-1x1.png',
-      'data/bcc/promo/jhn-01-v0.1.0-9x16.png',
-      'data/bcc/promo/jhn-01-v0.1.0-16x9.png'
+      `data/bcc/promo/jhn-01-v${jhn1.revision}-1x1.png`,
+      `data/bcc/promo/jhn-01-v${jhn1.revision}-9x16.png`,
+      `data/bcc/promo/jhn-01-v${jhn1.revision}-16x9.png`
     ]
   };
 
