@@ -1,5 +1,5 @@
-/* Biblia Christian Culture (BCC) — Art Direction 2.0: Światło w ciszy */
-@import url("/biblia-christian-culture/assets/fonts/fonts.css");
+/* Biblia Christian Culture (BCC) — Etap 3: Artistic Mastering („Światło w ciszy”) */
+@import url("/biblia-christian-culture/assets/fonts/fonts.css?v=20261209_5");
 
 :root,
 html[data-theme="paper"] {
@@ -14,6 +14,7 @@ html[data-theme="paper"] {
   --verse-active: rgba(132, 102, 45, 0.14);
   --verse-hl: rgba(132, 102, 45, 0.2);
   --focus-outline: #84662D;
+  --display: "Cormorant Garamond", "Literata", Georgia, "Times New Roman", serif;
   --serif: "Literata", "Noto Serif", Georgia, "Times New Roman", serif;
   --sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --hebrew: "Noto Serif Hebrew", serif;
@@ -55,7 +56,31 @@ html[data-theme="sepia"] {
 
 [hidden],
 #ccFundacjaRibbon,
-.cc-fr-bar {
+.cc-fr-bar,
+#ccFloatingTopBarWrap,
+.cc-floating-topbar-wrap,
+#ccEdgePlusTooltip,
+.cc-edge-plus-tooltip {
+  display: none !important;
+}
+
+/* Automatyczne ukrywanie globalnego panelu CC podczas czytania, skupienia i pełnego ekranu */
+body.bcc-is-reader #ccEdgePlusBtn,
+body.bcc-is-reader #backToTopBtn,
+body.bcc-is-reader #ccGlobalChatBtn,
+body.bcc-is-reader .cc-global-chat-btn,
+body.bcc-focus #ccEdgePlusBtn,
+body.bcc-focus #backToTopBtn,
+body.bcc-focus #ccGlobalChatBtn,
+body.bcc-focus .cc-global-chat-btn,
+body.bcc-focus #cc-mobile-edge-dialog,
+body.bcc-fullscreen #ccEdgePlusBtn,
+body.bcc-fullscreen #backToTopBtn,
+body.bcc-fullscreen #ccGlobalChatBtn,
+body.bcc-fullscreen .cc-global-chat-btn,
+body.bcc-fullscreen #cc-mobile-edge-dialog,
+:fullscreen #ccEdgePlusBtn,
+:fullscreen #backToTopBtn {
   display: none !important;
 }
 
@@ -162,43 +187,63 @@ summary:focus-visible,
 
 /* ── Cinematic Hero Landing ── */
 .bcc-hero {
-  background: radial-gradient(ellipse at 82% 25%, #675235 0%, #30291E 23%, #141513 64%);
+  background:
+    radial-gradient(ellipse 64% 58% at 78% 36%, rgba(154, 121, 70, 0.42) 0%, rgba(62, 51, 34, 0.32) 34%, transparent 72%),
+    radial-gradient(ellipse at 82% 24%, #5A472D 0%, #2B241A 26%, #141513 66%);
   color: #EEE9DF;
   min-height: 82svh;
   position: relative;
   overflow: hidden;
 }
 
+.bcc-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse 52% 48% at 76% 42%, rgba(211, 183, 124, 0.16) 0%, rgba(132, 102, 45, 0.05) 45%, transparent 78%);
+  animation: bccLightBreath 14s ease-in-out infinite alternate;
+}
+
+@keyframes bccLightBreath {
+  from {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
+
 .bcc-hero-nav {
+  position: relative;
+  z-index: 2;
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 16px;
   padding: 18px 6vw;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.13);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .bcc-brand {
-  font-family: var(--serif);
-  font-size: 20px;
-  font-weight: 400;
+  font-family: var(--display);
+  font-size: 24px;
+  font-weight: 500;
   text-decoration: none;
   min-height: 44px;
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  letter-spacing: -0.01em;
+  letter-spacing: 0.01em;
 }
 
-.bcc-brand-tag {
+.bcc-version-meta {
   font-family: var(--sans);
-  font-size: 10px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: #D3B77C;
-  border: 1px solid rgba(211, 183, 124, 0.42);
-  padding: 2px 7px;
-  border-radius: 4px;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: #B7AC9A;
 }
 
 .bcc-navlinks {
@@ -246,13 +291,14 @@ summary:focus-visible,
 }
 
 .bcc-hero h1 {
-  font-family: var(--serif);
+  font-family: var(--display);
   font-weight: 400;
-  font-size: clamp(44px, 5.3vw, 86px);
-  line-height: 1.04;
-  letter-spacing: -0.04em;
-  margin: 22px 0;
+  font-size: clamp(50px, 6.2vw, 96px);
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+  margin: 20px 0 22px;
   color: #EEE9DF;
+  font-feature-settings: "kern" 1, "liga" 1;
 }
 
 .bcc-hero-sub {
@@ -305,6 +351,8 @@ summary:focus-visible,
   max-width: 780px;
   justify-self: center;
   position: relative;
+  z-index: 2;
+  animation: bccFadeIn 680ms cubic-bezier(0.22, 0.68, 0.36, 1) 120ms both;
 }
 
 .bcc-bookart {
@@ -337,12 +385,13 @@ summary:focus-visible,
 }
 
 .bcc-manifest h2 {
-  font-family: var(--serif);
+  font-family: var(--display);
   font-weight: 400;
-  font-size: clamp(28px, 4vw, 46px);
-  line-height: 1.28;
+  font-size: clamp(32px, 4.5vw, 54px);
+  line-height: 1.18;
   margin: 14px auto;
-  max-width: 740px;
+  max-width: 760px;
+  font-feature-settings: "kern" 1, "liga" 1;
 }
 
 .bcc-manifest p {
@@ -360,9 +409,9 @@ summary:focus-visible,
 }
 
 .bcc-toc-section h2 {
-  font-family: var(--serif);
+  font-family: var(--display);
   font-weight: 400;
-  font-size: clamp(26px, 3.6vw, 38px);
+  font-size: clamp(30px, 4vw, 44px);
   margin: 10px 0 20px;
 }
 
@@ -382,9 +431,10 @@ summary:focus-visible,
 }
 
 .bcc-toc-row strong {
-  font-family: var(--serif);
-  font-weight: 400;
-  font-size: 20px;
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 1.25;
   transition: color 180ms ease;
 }
 
@@ -405,8 +455,22 @@ summary:focus-visible,
   min-height: 44px;
   display: inline-flex;
   align-items: center;
+  gap: 8px;
   font-size: 14px;
   color: var(--muted);
+}
+
+.bcc-toc-disclosure summary:hover {
+  color: var(--gold);
+}
+
+.bcc-toc-group-label {
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin: 16px 0 6px;
 }
 
 .bcc-toc-planned-list {
@@ -543,12 +607,13 @@ summary:focus-visible,
 }
 
 .bcc-chapter-head h1 {
-  font-family: var(--serif);
+  font-family: var(--display);
   font-weight: 400;
-  font-size: clamp(34px, 5vw, 56px);
-  line-height: 1.14;
+  font-size: clamp(40px, 5.8vw, 66px);
+  line-height: 1.08;
   letter-spacing: -0.02em;
-  margin: 12px 0;
+  margin: 10px 0 12px;
+  font-feature-settings: "kern" 1, "liga" 1;
 }
 
 .bcc-status-note {
@@ -610,12 +675,12 @@ summary:focus-visible,
 
 .bcc-verses h2,
 .bcc-verses h3.bcc-pericope {
-  font-family: var(--serif);
-  font-weight: 400;
-  font-size: clamp(22px, 2.5vw, 27px);
-  line-height: 1.3;
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: clamp(26px, 2.9vw, 33px);
+  line-height: 1.24;
   color: var(--gold);
-  margin: 44px 0 18px;
+  margin: 46px 0 18px;
 }
 
 .bcc-verses h3.bcc-pericope:first-child {
@@ -806,20 +871,31 @@ summary:focus-visible,
   color: var(--muted);
 }
 
-/* Quiet End-of-Page Mission Section */
+/* Quiet End-of-Page Mission Section (na stronach lektury eksponowane dopiero po zakończeniu rozdziału) */
 .bcc-mission {
   max-width: 820px;
   margin: 0 auto;
   border-top: 1px solid var(--line);
   padding: 46px 24px 64px;
   text-align: center;
+  transition: opacity 420ms ease, transform 420ms ease;
+}
+
+.bcc-mission.bcc-mission-postread:not(.is-revealed) {
+  opacity: 0.42;
+  transform: translateY(10px);
+}
+
+.bcc-mission.bcc-mission-postread.is-revealed {
+  opacity: 1;
+  transform: none;
 }
 
 .bcc-mission h2,
 .bcc-mission h3 {
-  font-family: var(--serif);
+  font-family: var(--display);
   font-weight: 400;
-  font-size: clamp(26px, 3.6vw, 34px);
+  font-size: clamp(30px, 4vw, 42px);
   margin: 8px 0;
 }
 
@@ -839,17 +915,17 @@ summary:focus-visible,
 }
 
 .bcc-editorial h1 {
-  font-family: var(--serif);
+  font-family: var(--display);
   font-weight: 400;
-  font-size: clamp(32px, 4.8vw, 52px);
-  line-height: 1.14;
+  font-size: clamp(38px, 5.4vw, 60px);
+  line-height: 1.1;
   margin: 12px 0 16px;
 }
 
 .bcc-editorial h2 {
-  font-family: var(--serif);
-  font-weight: 400;
-  font-size: 24px;
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: 30px;
   margin: 34px 0 10px;
   color: var(--gold);
 }
@@ -961,12 +1037,12 @@ summary:focus-visible,
 .bcc-modal-head h2,
 .bcc-modal-head h3 {
   margin: 0;
-  font-family: var(--serif);
-  font-weight: 400;
-  font-size: 22px;
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: 26px;
 }
 
-/* Focus Mode */
+/* Focus & Fullscreen Reading Mode */
 .bcc-focus-exit {
   display: none;
   position: fixed;
@@ -980,16 +1056,39 @@ body.bcc-focus .bcc-topbar,
 body.bcc-focus .bcc-layers,
 body.bcc-focus .bcc-pager,
 body.bcc-focus .bcc-mission,
-body.bcc-focus .bcc-footer {
+body.bcc-focus .bcc-footer,
+body.bcc-fullscreen .bcc-topbar,
+body.bcc-fullscreen .bcc-layers,
+body.bcc-fullscreen .bcc-pager,
+body.bcc-fullscreen .bcc-mission,
+body.bcc-fullscreen .bcc-footer {
   display: none !important;
 }
 
-body.bcc-focus .bcc-focus-exit {
+body.bcc-focus .bcc-focus-exit,
+body.bcc-fullscreen .bcc-focus-exit {
   display: inline-flex;
 }
 
-body.bcc-focus .bcc-reader {
-  padding-top: 28px;
+body.bcc-focus .bcc-reader,
+body.bcc-fullscreen .bcc-reader {
+  padding-top: 36px;
+  padding-bottom: 96px;
+}
+
+/* Tablet layout refinement */
+@media (max-width: 1080px) and (min-width: 721px) {
+  .bcc-scene {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+    padding: 44px 5vw;
+    gap: 28px;
+  }
+  .bcc-hero h1 {
+    font-size: clamp(46px, 5.6vw, 68px);
+  }
+  .bcc-bookart-wrap {
+    max-width: 520px;
+  }
 }
 
 /* Footer */
@@ -1036,11 +1135,8 @@ body.bcc-focus .bcc-reader {
     padding: 14px 6vw;
   }
   .bcc-brand {
-    font-size: 16px;
+    font-size: 19px;
     white-space: nowrap;
-  }
-  .bcc-brand-tag {
-    display: none;
   }
   .bcc-navlinks {
     gap: 4px;
@@ -1052,7 +1148,20 @@ body.bcc-focus .bcc-reader {
     padding: 52px 20px;
   }
   .bcc-reader {
-    padding-top: 26px;
+    padding-top: 22px;
+  }
+  .bcc-topbar-inner {
+    padding: 8px 12px;
+    gap: 4px;
+  }
+  .bcc-topbar-right {
+    width: 100%;
+    justify-content: space-between;
+    gap: 2px;
+  }
+  .bcc-top-btn {
+    padding: 6px 8px;
+    font-size: 12.5px;
   }
   .bcc-chapter-head {
     margin-top: 8px;
@@ -1070,8 +1179,14 @@ body.bcc-focus .bcc-reader {
   html {
     scroll-behavior: auto;
   }
-  .bcc-fade-in {
-    animation: none;
+  .bcc-hero::before,
+  .bcc-fade-in,
+  .bcc-bookart-wrap {
+    animation: none !important;
+  }
+  .bcc-mission.bcc-mission-postread:not(.is-revealed) {
+    opacity: 1;
+    transform: none;
   }
   *,
   *::before,

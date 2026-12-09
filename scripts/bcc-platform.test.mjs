@@ -156,9 +156,18 @@ test('BCC Export Manifest & Cross-Format Snapshot Parity: all 51 verses + 7 peri
 
   assert.ok(readerHtml.includes('Namaszczony.'), 'Missing footnote in readerHtml');
   assert.ok(normPdf.includes('Namaszczony.'), 'Missing footnote in PDF');
+
+  // Single source of truth for John 1:1 across landing hero, reader, clean HTML, PDF, TXT, and promo pack
+  const landingHtml = fs.readFileSync(path.join(BCC_DIR, 'index.html'), 'utf8');
+  const firstSentence = jhn1.verses[0].text.split('.')[0].trim() + '.';
+  const normLanding = landingHtml.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+  assert.ok(normLanding.includes(firstSentence), `Landing hero missing canonical John 1:1 opening: ${firstSentence}`);
+  const promoPath = path.join(ROOT, 'data', 'bcc', 'promo', `jhn-01-v${jhn1.revision}.json`);
+  const promoJson = JSON.parse(fs.readFileSync(promoPath, 'utf8'));
+  assert.ok(JSON.stringify(promoJson).includes(firstSentence), `Promo JSON missing canonical John 1:1 opening: ${firstSentence}`);
 });
 
-test('BCC Playwright Art Direction 2.0 Audit (1440, 1920, 390, 360, 320): screenshots, LCP, Aa, drawers, 44px, focus, privacy', async () => {
+test('BCC Playwright Etap 3 Artistic Mastering Audit (1440, 1920, 1024, 768, 390, 360, 320): fonts, single CTA, catalog, fullscreen, CC hide, post-read, modals', async () => {
   fs.mkdirSync(EVIDENCE_AFTER_DIR, { recursive: true });
   const { server, baseUrl } = await startStaticServer(ROOT);
   const browser = await chromium.launch({ headless: true });
@@ -192,12 +201,58 @@ test('BCC Playwright Art Direction 2.0 Audit (1440, 1920, 390, 360, 320): screen
     await page.screenshot({ path: path.join(EVIDENCE_AFTER_DIR, 'hero_1440.png'), fullPage: false });
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), true);
 
+    // Verify Cormorant Garamond loaded for hero H1, single CTA button, and 65 books collapsed in <details>
+    const landingChecks = await page.evaluate(() => ({
+      h1Font: getComputedStyle(document.querySelector('.bcc-hero h1')).fontFamily,
+      cormorantLoaded: document.fonts.check('400 48px "Cormorant Garamond"'),
+      primaryCtaText: document.getElementById('bccPrimaryCta')?.textContent?.trim(),
+      hasDuplicateContinue: !!document.getElementById('bccContinueLink'),
+      disclosureOpenByDefault: document.querySelector('#spis details.bcc-toc-disclosure')?.open,
+      plannedBooksCount: document.querySelectorAll('#spis .bcc-toc-planned-list span').length,
+    }));
+    assert.match(landingChecks.h1Font, /Cormorant Garamond/i);
+    assert.equal(landingChecks.cormorantLoaded, true, 'Cormorant Garamond failed to load');
+    assert.match(landingChecks.primaryCtaText, /Otwórz Biblię/);
+    assert.equal(landingChecks.hasDuplicateContinue, false, 'Duplicate continue button must not exist');
+    assert.equal(landingChecks.disclosureOpenByDefault, false, '65 untranslated books must be collapsed by default');
+    assert.equal(landingChecks.plannedBooksCount, 65, 'Must list all 65 planned books inside disclosure');
+
     await page.goto(`${baseUrl}/biblia-christian-culture/jana/1/`, { waitUntil: 'networkidle' });
     await page.evaluate(() => document.fonts.ready);
     await page.waitForTimeout(250);
     const lcpReader = await page.evaluate(() => Math.round(window.__bccLcp || 0));
     await page.screenshot({ path: path.join(EVIDENCE_AFTER_DIR, 'reader_1440.png'), fullPage: false });
     console.log('LCP_LOCAL_MS:', { hero_1440: lcpHero, reader_1440: lcpReader });
+
+    // Verify Literata in verses, Cormorant in chapter H1, auto-hidden global CC elements, and post-read patronage
+    const readerChecks = await page.evaluate(() => {
+      const dummyEdge = document.createElement('button');
+      dummyEdge.id = 'ccEdgePlusBtn';
+      document.body.appendChild(dummyEdge);
+      const dummyTop = document.createElement('div');
+      dummyTop.id = 'ccFloatingTopBarWrap';
+      document.body.appendChild(dummyTop);
+      const edgeHidden = getComputedStyle(dummyEdge).display === 'none';
+      const topHidden = getComputedStyle(dummyTop).display === 'none';
+      dummyEdge.remove();
+      dummyTop.remove();
+      return {
+        bodyIsReader: document.body.classList.contains('bcc-is-reader'),
+        h1Font: getComputedStyle(document.querySelector('.bcc-chapter-head h1')).fontFamily,
+        versesFont: getComputedStyle(document.querySelector('.bcc-verses')).fontFamily,
+        literataLoaded: document.fonts.check('400 22px "Literata"'),
+        edgeHidden,
+        topHidden,
+        postReadInitial: document.querySelector('#misja.bcc-mission-postread')?.classList.contains('is-revealed'),
+      };
+    });
+    assert.equal(readerChecks.bodyIsReader, true);
+    assert.match(readerChecks.h1Font, /Cormorant Garamond/i);
+    assert.match(readerChecks.versesFont, /Literata/i);
+    assert.equal(readerChecks.literataLoaded, true, 'Literata failed to load');
+    assert.equal(readerChecks.edgeHidden, true, 'Global CC edge button must auto-hide during reading');
+    assert.equal(readerChecks.topHidden, true, 'Global CC topbar must auto-hide');
+    assert.equal(readerChecks.postReadInitial, false, 'Patronage should wait until end of reading');
 
     // Aa popover: font size, line height, dark theme screenshot, sepia, back to paper
     await page.click('#bccAaBtn');
@@ -247,6 +302,33 @@ test('BCC Playwright Art Direction 2.0 Audit (1440, 1920, 390, 360, 320): screen
     await page.keyboard.press('Escape');
     assert.equal(await page.evaluate(() => document.body.classList.contains('bcc-focus')), false);
 
+    // Fullscreen reading mode + exit button
+    await page.click('#bccFullscreenToggle');
+    assert.equal(await page.evaluate(() => document.body.classList.contains('bcc-fullscreen')), true);
+    assert.equal(await page.isVisible('#bccFocusExitBtn'), true);
+    await page.click('#bccFocusExitBtn');
+    assert.equal(await page.evaluate(() => document.body.classList.contains('bcc-fullscreen')), false);
+
+    // Scroll to end of chapter -> reveals post-read patronage
+    await page.locator('#bccChapterEndSentinel').scrollIntoViewIfNeeded();
+    await page.waitForTimeout(200);
+    assert.equal(await page.evaluate(() => document.querySelector('#misja.bcc-mission-postread')?.classList.contains('is-revealed')), true, 'Patronage must reveal after reaching end of chapter');
+
+    // Exports modal, ElevenReader modal, Share modal
+    await page.click('#bccOpenExportsModalBtn');
+    assert.equal(await page.isVisible('#bccExportsModal'), true);
+    assert.ok((await page.locator('#bccExportsModalList a').count()) >= 4, 'Exports modal must list PDF/EPUB/TXT downloads');
+    await page.click('[data-close-modal="bccExportsModal"]');
+
+    await page.click('#bccMissionElevenBtn');
+    assert.equal(await page.isVisible('#bccElevenModal'), true);
+    await page.click('[data-close-modal="bccElevenModal"]');
+
+    await page.click('#bccShareOpenBtn');
+    assert.equal(await page.isVisible('#bccShareModal'), true);
+    assert.ok((await page.getAttribute('#bccShareWaLink', 'href')).includes('Na%20pocz'), 'WhatsApp share link must carry canonical verse');
+    await page.click('[data-close-modal="bccShareModal"]');
+
     // Patronage & Prayer privacy verification
     await page.click('#bccOpenPatronageBtn');
     await page.click('#bccPatronSaveDeclBtn');
@@ -259,6 +341,11 @@ test('BCC Playwright Art Direction 2.0 Audit (1440, 1920, 390, 360, 320): screen
     await page.check('#bccPrayerConsent');
     await page.click('#bccPrayerConfirmBtn');
     assert.match(await page.textContent('#bccPrayerResult'), /Zapisano lokalnie/);
+    await page.click('[data-close-modal="bccPrayerModal"]');
+
+    // Returning user on landing page sees adapted single primary CTA ("Kontynuuj: Ewangelia Jana 1")
+    await page.goto(`${baseUrl}/biblia-christian-culture/`, { waitUntil: 'networkidle' });
+    assert.match(await page.textContent('#bccPrimaryCta'), /Kontynuuj: Ewangelia Jana 1/);
 
     const tracked = await page.evaluate(() => window.__bccTracked);
     assert.equal(tracked.some((ev) => ev.name === 'bcc_donation_confirmed'), false);
@@ -267,6 +354,25 @@ test('BCC Playwright Art Direction 2.0 Audit (1440, 1920, 390, 360, 320): screen
     assert.equal(consoleErrors.length, 0, 'Console errors: ' + consoleErrors.join(' | '));
     assert.equal(badResponses.length, 0, 'HTTP errors: ' + badResponses.join(' | '));
     await ctx1440.close();
+
+    // 1b. Tablet 768x1024 (portrait) & 1024x768 (landscape)
+    for (const tvp of [
+      { name: 'tablet_768', width: 768, height: 1024 },
+      { name: 'tablet_1024', width: 1024, height: 768 }
+    ]) {
+      const ctxTab = await browser.newContext({ viewport: { width: tvp.width, height: tvp.height } });
+      const pTab = await ctxTab.newPage();
+      await pTab.goto(`${baseUrl}/biblia-christian-culture/`, { waitUntil: 'networkidle' });
+      await pTab.evaluate(() => document.fonts.ready);
+      await pTab.waitForTimeout(550);
+      await pTab.screenshot({ path: path.join(EVIDENCE_AFTER_DIR, `hero_${tvp.name}.png`), fullPage: false });
+      assert.equal(await pTab.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), true, `${tvp.name} hero overflow`);
+      await pTab.goto(`${baseUrl}/biblia-christian-culture/jana/1/`, { waitUntil: 'networkidle' });
+      await pTab.evaluate(() => document.fonts.ready);
+      await pTab.screenshot({ path: path.join(EVIDENCE_AFTER_DIR, `reader_${tvp.name}.png`), fullPage: false });
+      assert.equal(await pTab.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), true, `${tvp.name} reader overflow`);
+      await ctxTab.close();
+    }
 
     // 2. Desktop 1920x1080
     const ctx1920 = await browser.newContext({ viewport: { width: 1920, height: 1080 } });

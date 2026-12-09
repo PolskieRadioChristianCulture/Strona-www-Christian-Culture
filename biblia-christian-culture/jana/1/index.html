@@ -34,10 +34,10 @@
   </script><script src="/js/cc-analytics.js?v=20261026_1" defer></script>
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
-  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261209_4" />
-  <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261209_4"></script>
+  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261209_5" />
+  <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261209_5"></script>
 </head>
-<body>
+<body class="bcc-is-reader">
   <a class="skip-link" href="#main-content">Przejdź do treści</a>
   <div class="bcc-topbar">
     <div class="bcc-topbar-inner">
@@ -75,6 +75,7 @@
           </div>
         </div>
         <button type="button" class="bcc-top-btn" id="bccFocusToggle" aria-pressed="false">Skupienie</button>
+        <button type="button" class="bcc-top-btn" id="bccFullscreenToggle" aria-pressed="false">Pełny ekran</button>
         <button type="button" class="bcc-top-btn" id="bccAudioToggle" aria-expanded="false" aria-controls="bccAudioBar">Słuchaj</button>
         <button type="button" class="bcc-top-btn" id="bccMenuDrawerBtn" aria-expanded="false" aria-controls="bccMenuDrawer" data-rev="0.4.0">Menu</button>
       </div>
@@ -93,7 +94,7 @@
       <header class="bcc-chapter-head">
         <div class="bcc-eyebrow">Ewangelia według Jana</div>
         <h1>Rozdział pierwszy</h1>
-        <p class="bcc-status-note">Wersja robocza BCC v0.4.0 · przed niezależną recenzją · <a href="/biblia-christian-culture/jana/1/tekst/">czysty tekst</a></p>
+        <p class="bcc-status-note">Wydanie robocze v0.4.0 · przed niezależną recenzją · <a href="/biblia-christian-culture/jana/1/tekst/">czysty tekst</a></p>
       </header>
 
       <div class="bcc-audio-bar" id="bccAudioBar" hidden>
@@ -321,16 +322,17 @@
         <span>Ewangelia według Jana 1 · 1–51</span>
         <span>Rozdział 2: w przygotowaniu</span>
       </nav>
+      <div id="bccChapterEndSentinel" aria-hidden="true"></div>
     </div>
   </main>
-  <section id="misja" class="bcc-mission" aria-labelledby="misja-heading">
+  <section id="misja" class="bcc-mission bcc-mission-postread" aria-labelledby="misja-heading">
     <h2 id="misja-heading">Pomóż nieść Słowo dalej.</h2>
     <p class="bcc-status-note">Słowo dostępne dla każdego, niezależnie od wsparcia.</p>
     <div class="bcc-actions">
       <button type="button" class="bcc-btn" id="bccOpenPatronageBtn">Obejmuję patronat</button>
       <a class="bcc-btn" id="bccWspieramToLink" href="/wspieramto?campaign=bcc_launch&book=JHN&chapter=1&edition=bcc-pl">Wspieram TO</a>
       <button type="button" class="bcc-btn" id="bccPrayerBtn">Modlę się</button>
-      <button type="button" class="bcc-btn" id="bccShareOpenBtn" data-share-url="https://polskieradio.cc/biblia-christian-culture/jana/1/">Podaję dalej</button>
+      <button type="button" class="bcc-btn" id="bccShareOpenBtn" data-share-url="https://polskieradio.cc/biblia-christian-culture/jana/1/" data-share-quote="„Na początku już istniało Słowo. I Słowo było z Bogiem. I Bogiem było Słowo.” — J 1,1 (BCC v0.4.0, wydanie robocze)">Podaję dalej</button>
       <button type="button" class="bcc-btn" id="bccOpenExportsModalBtn">PDF / EPUB / TXT</button>
       <button type="button" class="bcc-btn" id="bccMissionElevenBtn">ElevenReader</button>
     </div>
@@ -474,35 +476,38 @@
         <button type="button" class="bcc-btn" data-close-modal="bccBookDrawer">Zamknij</button>
       </div>
       <p class="bcc-status-note" style="margin-bottom:16px;">Pierwszą publikowaną księgą jest Ewangelia według Jana.</p>
-      <a class="bcc-toc-row" href="/biblia-christian-culture/jana/">
-        <strong>Ewangelia według Jana</strong>
-        <span class="bcc-toc-meta">Rozdział 1 (v0.4) →</span>
+      <a class="bcc-toc-row" href="/biblia-christian-culture/jana/1/">
+        <strong>Ewangelia według Jana — Rozdział 1</strong>
+        <span class="bcc-toc-meta">1–51 →</span>
       </a>
-      <div class="bcc-chapters-list">
-        <a class="bcc-ch-cell is-ready" href="/biblia-christian-culture/jana/1/"><span>Rozdział 1</span><small>1–51 · robocza</small></a>
-        <div class="bcc-ch-cell" aria-disabled="true" style="opacity:0.6;"><span>2</span><small>w przyg.</small></div>
-        <div class="bcc-ch-cell" aria-disabled="true" style="opacity:0.6;"><span>3</span><small>w przyg.</small></div>
-        <div class="bcc-ch-cell" aria-disabled="true" style="opacity:0.6;"><span>4</span><small>w przyg.</small></div>
-        <div class="bcc-ch-cell" aria-disabled="true" style="opacity:0.6;"><span>5</span><small>w przyg.</small></div>
-        <div class="bcc-ch-cell" aria-disabled="true" style="opacity:0.6;"><span>6</span><small>w przyg.</small></div>
-        <div class="bcc-ch-cell" aria-disabled="true" style="opacity:0.6;"><span>7</span><small>w przyg.</small></div>
-        <div class="bcc-ch-cell" aria-disabled="true" style="opacity:0.6;"><span>8</span><small>w przyg.</small></div>
-        <div class="bcc-ch-cell" aria-disabled="true" style="opacity:0.6;"><span>9</span><small>w przyg.</small></div>
-        <div class="bcc-ch-cell" aria-disabled="true" style="opacity:0.6;"><span>10</span><small>w przyg.</small></div>
-        <div class="bcc-ch-cell" aria-disabled="true" style="opacity:0.6;"><span>11</span><small>w przyg.</small></div>
-        <div class="bcc-ch-cell" aria-disabled="true" style="opacity:0.6;"><span>12</span><small>w przyg.</small></div>
-        <div class="bcc-ch-cell" aria-disabled="true" style="opacity:0.6;"><span>13</span><small>w przyg.</small></div>
-        <div class="bcc-ch-cell" aria-disabled="true" style="opacity:0.6;"><span>14</span><small>w przyg.</small></div>
-        <div class="bcc-ch-cell" aria-disabled="true" style="opacity:0.6;"><span>15</span><small>w przyg.</small></div>
-        <div class="bcc-ch-cell" aria-disabled="true" style="opacity:0.6;"><span>16</span><small>w przyg.</small></div>
-        <div class="bcc-ch-cell" aria-disabled="true" style="opacity:0.6;"><span>17</span><small>w przyg.</small></div>
-        <div class="bcc-ch-cell" aria-disabled="true" style="opacity:0.6;"><span>18</span><small>w przyg.</small></div>
-        <div class="bcc-ch-cell" aria-disabled="true" style="opacity:0.6;"><span>19</span><small>w przyg.</small></div>
-        <div class="bcc-ch-cell" aria-disabled="true" style="opacity:0.6;"><span>20</span><small>w przyg.</small></div>
-        <div class="bcc-ch-cell" aria-disabled="true" style="opacity:0.6;"><span>21</span><small>w przyg.</small></div>
-      </div>
       <details class="bcc-toc-disclosure">
-        <summary>Pozostałe 65 ksiąg kanonu (w przygotowaniu)</summary>
+        <summary>Rozdziały 2–21 Ewangelii Jana (w przygotowaniu)</summary>
+        <div class="bcc-toc-planned-list">
+          <span>Rozdział 2</span>
+          <span>Rozdział 3</span>
+          <span>Rozdział 4</span>
+          <span>Rozdział 5</span>
+          <span>Rozdział 6</span>
+          <span>Rozdział 7</span>
+          <span>Rozdział 8</span>
+          <span>Rozdział 9</span>
+          <span>Rozdział 10</span>
+          <span>Rozdział 11</span>
+          <span>Rozdział 12</span>
+          <span>Rozdział 13</span>
+          <span>Rozdział 14</span>
+          <span>Rozdział 15</span>
+          <span>Rozdział 16</span>
+          <span>Rozdział 17</span>
+          <span>Rozdział 18</span>
+          <span>Rozdział 19</span>
+          <span>Rozdział 20</span>
+          <span>Rozdział 21</span>
+        </div>
+      </details>
+      <details class="bcc-toc-disclosure">
+        <summary>Katalog pozostałych 65 ksiąg kanonu (w przygotowaniu)</summary>
+        <p class="bcc-toc-group-label">Stary Testament (39)</p>
         <div class="bcc-toc-planned-list">
           <span>Księga Rodzaju</span>
           <span>Księga Wyjścia</span>
@@ -543,6 +548,9 @@
           <span>Księga Aggeusza</span>
           <span>Księga Zachariasza</span>
           <span>Księga Malachiasza</span>
+        </div>
+        <p class="bcc-toc-group-label">Nowy Testament (26 w przygotowaniu)</p>
+        <div class="bcc-toc-planned-list">
           <span>Ewangelia Mateusza</span>
           <span>Ewangelia Marka</span>
           <span>Ewangelia Łukasza</span>

@@ -120,6 +120,17 @@
             ft.textContent = 'Skupienie';
           }
         }
+        if (document.body.classList.contains('bcc-fullscreen')) {
+          document.body.classList.remove('bcc-fullscreen');
+          var fst = document.getElementById('bccFullscreenToggle');
+          if (fst) {
+            fst.setAttribute('aria-pressed', 'false');
+            fst.textContent = 'Pełny ekran';
+          }
+          if (document.fullscreenElement && document.exitFullscreen) {
+            document.exitFullscreen().catch(function () {});
+          }
+        }
       }
     });
   }
@@ -148,13 +159,13 @@
       });
     });
 
-    var cont = document.getElementById('bccContinueLink');
-    if (cont) {
+    var primaryCta = document.getElementById('bccPrimaryCta');
+    if (primaryCta) {
       var saved = loadJson(LAST_READ_KEY, null);
       if (saved && saved.url && saved.label) {
-        cont.href = saved.url;
-        cont.textContent = 'Kontynuuj: ' + saved.label;
-        cont.hidden = false;
+        primaryCta.href = saved.url;
+        primaryCta.textContent = 'Kontynuuj: ' + saved.label + ' \u2192';
+        primaryCta.setAttribute('data-returning', '1');
       }
     }
   }
@@ -328,7 +339,8 @@
     var rev = readerContext.revision || '0.4.0';
     function prepareShareLinks(customQuote, customUrl) {
       var baseUrl = customUrl || (shareOpen && shareOpen.getAttribute('data-share-url')) || window.location.href.split('#')[0];
-      var quote = customQuote || '„Na początku już istniało Słowo. I Słowo było z Bogiem. I Bogiem było Słowo.” — J 1,1 (BCC v' + rev + ', wersja robocza)';
+      var defaultQuote = (shareOpen && shareOpen.getAttribute('data-share-quote')) || '„Na początku już istniało Słowo. I Słowo było z Bogiem. I Bogiem było Słowo.” — J 1,1 (BCC v' + rev + ', wydanie robocze)';
+      var quote = customQuote || defaultQuote;
       var utmTail = 'utm_medium=social&utm_campaign=bcc_launch&utm_content=jhn_01';
       var sep = baseUrl.indexOf('?') >= 0 ? '&' : '?';
 
@@ -555,19 +567,77 @@
       btn.addEventListener('click', function () { applyLineHeight(btn.getAttribute('data-set-lh')); });
     });
 
-    // Tryb skupienia
+    // Tryb skupienia i pełnoekranowa lektura
     var focusToggle = document.getElementById('bccFocusToggle');
+    var fullscreenToggle = document.getElementById('bccFullscreenToggle');
     var focusExit = document.getElementById('bccFocusExitBtn');
+
+    function syncExitLabel() {
+      if (!focusExit) return;
+      focusExit.textContent = document.body.classList.contains('bcc-fullscreen')
+        ? 'Wyjdź z pełnego ekranu'
+        : 'Wyjdź ze skupienia';
+    }
+
     function setFocusMode(on) {
       document.body.classList.toggle('bcc-focus', on);
       if (focusToggle) {
         focusToggle.setAttribute('aria-pressed', on ? 'true' : 'false');
         focusToggle.textContent = on ? 'Wyjdź ze skupienia' : 'Skupienie';
       }
+      syncExitLabel();
       if (on && root) root.scrollIntoView({ block: 'start' });
     }
+
+    function setFullscreenMode(on) {
+      document.body.classList.toggle('bcc-fullscreen', on);
+      if (fullscreenToggle) {
+        fullscreenToggle.setAttribute('aria-pressed', on ? 'true' : 'false');
+        fullscreenToggle.textContent = on ? 'Zamknij pełny ekran' : 'Pełny ekran';
+      }
+      syncExitLabel();
+      if (on) {
+        if (document.documentElement.requestFullscreen && !document.fullscreenElement) {
+          document.documentElement.requestFullscreen().catch(function () {});
+        }
+        if (root) root.scrollIntoView({ block: 'start' });
+      } else if (document.fullscreenElement && document.exitFullscreen) {
+        document.exitFullscreen().catch(function () {});
+      }
+    }
+
     if (focusToggle) focusToggle.addEventListener('click', function () { setFocusMode(!document.body.classList.contains('bcc-focus')); });
-    if (focusExit) focusExit.addEventListener('click', function () { setFocusMode(false); });
+    if (fullscreenToggle) fullscreenToggle.addEventListener('click', function () { setFullscreenMode(!document.body.classList.contains('bcc-fullscreen')); });
+    if (focusExit) {
+      focusExit.addEventListener('click', function () {
+        setFocusMode(false);
+        setFullscreenMode(false);
+      });
+    }
+    document.addEventListener('fullscreenchange', function () {
+      if (!document.fullscreenElement && document.body.classList.contains('bcc-fullscreen')) {
+        setFullscreenMode(false);
+      }
+    });
+
+    // Eksponowanie patronatu dopiero po zakończeniu lektury rozdziału
+    var missionPostRead = document.querySelector('.bcc-mission-postread');
+    var endSentinel = document.getElementById('bccChapterEndSentinel');
+    if (missionPostRead) {
+      if (endSentinel && 'IntersectionObserver' in window) {
+        var obs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              missionPostRead.classList.add('is-revealed');
+              obs.disconnect();
+            }
+          });
+        }, { rootMargin: '0px 0px -40px 0px', threshold: 0.05 });
+        obs.observe(endSentinel);
+      } else {
+        missionPostRead.classList.add('is-revealed');
+      }
+    }
 
     // 4 warstwy: Przekład, Oryginał, Głębia, Osobiście
     var tabs = Array.from(document.querySelectorAll('[role="tab"][data-layer]'));
