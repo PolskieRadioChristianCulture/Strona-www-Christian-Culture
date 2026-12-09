@@ -96,7 +96,7 @@ data.contextGuides.ksiazki = {
   ],
   shortcuts: [
     { title: "Półka Książek Autora", url: "https://polskieradio.cc/ksiazki-autora", icon: "📚" },
-    { title: "NOWOŚĆ: Jak się narobić i nie zarobić? (Wkrótce)", url: "https://polskieradio.cc/sklep#ksiazka-nowosc-darowizna", icon: "📕" },
+    { title: "NOWOŚĆ: Jak się narobić i nie zarobić? (Czytaj / PDF / EPUB)", url: "https://polskieradio.cc/jak-sie-narobic-i-nie-zarobic", icon: "📕" },
     { title: "1. Pokonać Goliata", url: "https://polskieradio.cc/pokonac-goliata", icon: "🛡️" },
     { title: "2. Kod Źródłowy Duszy", url: "https://polskieradio.cc/kod", icon: "💻" },
     { title: "3. U Boku Diabła", url: "https://polskieradio.cc/u-boku-diabla", icon: "🔥" },
@@ -357,11 +357,11 @@ const menuItems = [
     featured: true
   },
   {
-    title: "Nowa Książka: Jak się narobić i nie zarobić? — Cezary Rogowski (NOWOŚĆ • DOSTĘPNA WKRÓTCE)",
+    title: "Książka: Jak się narobić i nie zarobić? — Cezary Rogowski (NOWOŚĆ • Czytaj online, PDF i EPUB)",
     category: "Media i treści",
-    url: "https://polskieradio.cc/sklep#ksiazka-nowosc-darowizna",
-    description: "Czyli rzecz o tym, co odbiera ci sukces. Najnowsza książka Cezarego Rogowskiego przygotowywana w modelu dobrowolnej darowizny na misję Christian Culture (/wspieraj, Zrzutka, Patronite, Revolut) — bez stałej ceny komercyjnej.",
-    tags: ["jak się narobić i nie zarobić", "nowa książka", "nowość", "dostępna wkrótce", "cezary rogowski", "darowizna", "sklep cc", "książka", "sukces"],
+    url: "https://polskieradio.cc/jak-sie-narobic-i-nie-zarobic",
+    description: "Czyli rzecz o tym, co odbiera Ci sukces (wydanie 2026: 8 części, 48 rozdziałów). Czytaj online z lektorem lub pobierz PDF i EPUB w modelu dobrowolnej darowizny na misję Christian Culture.",
+    tags: ["jak się narobić i nie zarobić", "nowa książka", "nowość", "cezary rogowski", "pdf", "epub", "czytnik", "darowizna", "sklep cc", "książka", "sukces"],
     featured: true
   },
   {

@@ -84,20 +84,23 @@
     }
   ],
   "upcomingBookDonation": {
-    "title": "Jak się narobić i nie zarobić? Czyli rzecz o tym, co odbiera ci sukces.",
+    "title": "Jak się narobić i nie zarobić? Czyli rzecz o tym, co odbiera Ci sukces",
     "author": "Cezary Rogowski",
-    "status": "NOWOŚĆ — DOSTĘPNA WKRÓTCE",
-    "badges": ["NOWOŚĆ", "DOSTĘPNA WKRÓTCE"],
+    "status": "NOWOŚĆ — DOSTĘPNA TERAZ (Wydanie 2026)",
+    "badges": ["NOWOŚĆ", "DOSTĘPNA TERAZ"],
     "coverUrl": "https://polskieradio.cc/sklep/assets/jak-sie-narobic-i-nie-zarobic-okladka.jpg",
-    "distributionModel": "Dobrowolna darowizna na misję Christian Culture (bez sztywnej ceny komercyjnej; egzemplarz cyfrowy PDF/EPUB lub drukowany po premierze jako dobrowolne podziękowanie dla Darczyńców i Patronów)",
+    "pdfUrl": "https://polskieradio.cc/assets/jak-sie-narobic-i-nie-zarobic.pdf",
+    "epubUrl": "https://polskieradio.cc/assets/jak-sie-narobic-i-nie-zarobic.epub",
+    "distributionModel": "Dobrowolna darowizna na misję Christian Culture (bez sztywnej ceny komercyjnej; pełne wydanie cyfrowe PDF/EPUB i czytnik online udostępniane w duchu hojności dla Darczyńców i Patronów)",
     "pages": [
+      "https://polskieradio.cc/jak-sie-narobic-i-nie-zarobic",
       "https://polskieradio.cc/sklep#ksiazka-nowosc-darowizna",
       "https://polskieradio.cc/ksiazki-autora"
     ],
     "donationChannels": [
       "https://polskieradio.cc/wspieraj",
-      "https://zrzutka.pl/rs4g4v",
-      "https://patronite.pl/osobowoscplus",
+      "https://zrzutka.pl/z/ChristianCulture",
+      "https://patronite.pl/CRISTIANCULTURE",
       "https://revolut.me/christianculture"
     ]
   }
