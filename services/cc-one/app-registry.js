@@ -70,6 +70,14 @@ export const CC_ONE_MODULES = Object.freeze([
     januaryOpen: true,
     yearRequiresPatron: true,
     capabilities: ['daily_bible_plan_365', 'daily_devotion_link', 'patron_entitlement', 'a5_print_pdf', 'privacy_export_delete']
+  },
+  {
+    id: 'biblia-christian-culture',
+    name: 'Biblia Christian Culture (BCC)',
+    canonicalUrl: '/biblia-christian-culture/',
+    category: 'scripture_translation',
+    status: 'draft_preview',
+    capabilities: ['four_layer_reader', 'pdf_epub_txt_export', 'webspeech_tts', 'elevenreader_export', 'voluntary_mission']
   }
 ]);
 
