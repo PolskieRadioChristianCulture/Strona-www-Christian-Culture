@@ -74,6 +74,10 @@ html[data-theme="sepia"] {
   box-sizing: border-box;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 html {
   scroll-behavior: smooth;
   overflow-x: clip;
@@ -403,14 +407,22 @@ body {
 
 .bcc-select {
   min-height: 44px;
-  padding: 8px 12px;
+  max-width: 240px;
+  padding: 8px 10px;
   border-radius: 8px;
   border: 1px solid var(--border);
   background: var(--surface-card);
   color: var(--ink);
   font-family: inherit;
-  font-size: 0.88rem;
+  font-size: 0.86rem;
   font-weight: 500;
+}
+
+@media (max-width: 640px) {
+  .bcc-reader-bar .bcc-select {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
 }
 
 /* Layer Tabs */
