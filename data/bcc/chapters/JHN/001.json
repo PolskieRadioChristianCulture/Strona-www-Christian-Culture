@@ -7,66 +7,596 @@
   "chapter": 1,
   "expectedVerseCount": 51,
   "edition": "bcc-pl",
-  "revision": "0.1.0",
+  "revision": "0.4.0",
   "status": "draft",
-  "coverage": "partial",
+  "coverage": "complete",
   "sourceEditionId": null,
   "previewAllowed": true,
   "allowUnreviewedPreview": true,
   "approval": null,
   "reviewStatus": "pending",
   "updatedAt": "2026-12-09",
-  "editorialNotice": "Propozycja robocza wersetów 1–5 z 51, przed niezależną recenzją filologiczną i polonistyczną oraz decyzją L0. Wersety 6–51 są w przygotowaniu.",
+  "editorialNotice": "Wersja robocza 0.4 — 9 grudnia 2026 r. Propozycja redakcyjna na podstawie wersji 0.3 i omówionych korekt. Tekst przed niezależną recenzją i ostatecznym zatwierdzeniem. Podstawa tekstualna i licencja końcowa do ustalenia przez redaktora prowadzącego.",
   "verses": [
     {
       "id": "JHN.1.1",
       "number": 1,
-      "text": "Na początku już istniało Słowo. Słowo było z Bogiem i Bogiem było Słowo.",
+      "text": "Na początku już istniało Słowo. I Słowo było z Bogiem. I Bogiem było Słowo.",
       "status": "draft",
-      "sourceRefs": ["original.JHN.1.1"],
-      "variants": ["variant.JHN.1.1.a"],
-      "studyRefs": ["study.logos", "study.en", "study.pros_ton_theon"],
-      "reflectionRefs": ["refl.JHN.1.1-5"]
+      "sourceRefs": [
+        "original.JHN.1.1"
+      ],
+      "variants": [
+        "variant.JHN.1.1.a"
+      ],
+      "studyRefs": [
+        "study.logos",
+        "study.en",
+        "study.pros_ton_theon"
+      ],
+      "reflectionRefs": [
+        "refl.JHN.1.1-5"
+      ],
+      "pericope": "Odwieczne Słowo",
+      "paragraphStart": true
     },
     {
       "id": "JHN.1.2",
       "number": 2,
-      "text": "Ono od początku było z Bogiem.",
+      "text": "On był na początku z Bogiem.",
       "status": "draft",
-      "sourceRefs": ["original.JHN.1.2"],
+      "sourceRefs": [
+        "original.JHN.1.2"
+      ],
       "variants": [],
-      "studyRefs": ["study.en", "study.pros_ton_theon"],
-      "reflectionRefs": ["refl.JHN.1.1-5"]
+      "studyRefs": [
+        "study.en",
+        "study.pros_ton_theon"
+      ],
+      "reflectionRefs": [
+        "refl.JHN.1.1-5"
+      ],
+      "paragraphStart": true
     },
     {
       "id": "JHN.1.3",
       "number": 3,
-      "text": "Wszystko zaistniało przez Nie, a bez Niego nie zaistniało nic z tego, co powstało.",
+      "text": "Wszystko przez Niego zaistniało. Bez Niego nie zaistniało nic z tego, co zaistniało.",
       "status": "draft",
-      "sourceRefs": ["original.JHN.1.3"],
-      "variants": ["variant.JHN.1.3.punct"],
-      "studyRefs": ["study.ginomai"],
-      "reflectionRefs": ["refl.JHN.1.1-5"]
+      "sourceRefs": [
+        "original.JHN.1.3"
+      ],
+      "variants": [
+        "variant.JHN.1.3.punct"
+      ],
+      "studyRefs": [
+        "study.ginomai"
+      ],
+      "reflectionRefs": [
+        "refl.JHN.1.1-5"
+      ]
     },
     {
       "id": "JHN.1.4",
       "number": 4,
-      "text": "W Nim było życie, a to życie było światłością ludzi.",
+      "text": "W Nim było życie. I to życie było światłością ludzi.",
       "status": "draft",
-      "sourceRefs": ["original.JHN.1.4"],
-      "variants": ["variant.JHN.1.3.punct"],
-      "studyRefs": ["study.zoe", "study.phos"],
-      "reflectionRefs": ["refl.JHN.1.1-5"]
+      "sourceRefs": [
+        "original.JHN.1.4"
+      ],
+      "variants": [
+        "variant.JHN.1.3.punct"
+      ],
+      "studyRefs": [
+        "study.zoe",
+        "study.phos"
+      ],
+      "reflectionRefs": [
+        "refl.JHN.1.1-5"
+      ],
+      "paragraphStart": true
     },
     {
       "id": "JHN.1.5",
       "number": 5,
-      "text": "Światłość świeci w ciemności, a ciemność jej nie przezwyciężyła.",
+      "text": "I światłość świeci w ciemności, a ciemność jej nie przemogła.",
       "status": "draft",
-      "sourceRefs": ["original.JHN.1.5"],
+      "sourceRefs": [
+        "original.JHN.1.5"
+      ],
       "variants": [],
-      "studyRefs": ["study.phos", "study.katalambano"],
-      "reflectionRefs": ["refl.JHN.1.1-5"]
+      "studyRefs": [
+        "study.phos",
+        "study.katalambano"
+      ],
+      "reflectionRefs": [
+        "refl.JHN.1.1-5"
+      ]
+    },
+    {
+      "id": "JHN.1.6",
+      "number": 6,
+      "text": "Pojawił się człowiek posłany od Boga. Miał na imię Jan.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "pericope": "Świadectwo o światłości",
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.1.7",
+      "number": 7,
+      "text": "Ten przyszedł, aby złożyć świadectwo — aby zaświadczyć o światłości, by wszyscy przez niego uwierzyli.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.8",
+      "number": 8,
+      "text": "Nie był on światłością, lecz przyszedł po to, aby zaświadczyć o światłości.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.9",
+      "number": 9,
+      "text": "Prawdziwa światłość, która oświeca każdego człowieka, przychodziła na świat.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.1.10",
+      "number": 10,
+      "text": "Był na świecie. I świat przez Niego zaistniał, a świat Go nie rozpoznał.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.11",
+      "number": 11,
+      "text": "Przyszedł do tego, co było Jego, lecz swoi Go nie przyjęli.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.12",
+      "number": 12,
+      "text": "Lecz wszystkim, którzy Go przyjęli, dał prawo, by stali się dziećmi Boga — tym, którzy pokładają ufność w Jego imieniu.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.1.13",
+      "number": 13,
+      "text": "Nie z krwi, nie z woli ciała ani z woli mężczyzny, lecz z Boga zostali zrodzeni.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.14",
+      "number": 14,
+      "text": "I Słowo stało się ciałem. I zamieszkało pośród nas. Oglądaliśmy Jego chwałę — chwałę Jedynego od Ojca, pełnego łaski i prawdy.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "pericope": "Słowo zamieszkało pośród nas",
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.1.15",
+      "number": 15,
+      "text": "Jan świadczy o Nim i woła donośnie: „To Ten, o którym mówiłem: Ten, który przychodzi po mnie, ma pierwszeństwo przede mną, ponieważ istniał wcześniej ode mnie”.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.16",
+      "number": 16,
+      "text": "Z Jego pełni bowiem wszyscy otrzymaliśmy — łaskę za łaską.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.1.17",
+      "number": 17,
+      "text": "Prawo zostało dane przez Mojżesza. Łaska i prawda zaistniały przez Jezusa Chrystusa.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.18",
+      "number": 18,
+      "text": "Boga nikt nigdy nie widział. Jedyny Bóg, który jest przy sercu Ojca — On właśnie dał Go poznać.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.1.19",
+      "number": 19,
+      "text": "A takie jest świadectwo Jana, gdy Judejczycy z Jerozolimy wysłali do niego kapłanów i lewitów, aby go zapytali: „Kim jesteś?”.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "pericope": "Głos krzyczącego na pustyni",
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.1.20",
+      "number": 20,
+      "text": "I wyznał, nie zaprzeczył, lecz wyznał: „Ja nie jestem Mesjaszem”.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.21",
+      "number": 21,
+      "text": "Zapytali go więc: „Kim zatem jesteś? Czy jesteś Eliaszem?”. Odpowiedział: „Nie jestem”. „Czy jesteś tym Prorokiem?”. Odpowiedział: „Nie”.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.1.22",
+      "number": 22,
+      "text": "Powiedzieli mu więc: „Kim jesteś? Musimy dać odpowiedź tym, którzy nas posłali. Co mówisz o sobie samym?”.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.23",
+      "number": 23,
+      "text": "Powiedział: „Ja jestem głosem krzyczącego na pustyni: Wyprostujcie drogę Pana! — jak powiedział prorok Izajasz”.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.24",
+      "number": 24,
+      "text": "Posłani zaś byli spośród faryzeuszy.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.1.25",
+      "number": 25,
+      "text": "Zapytali go: „Dlaczego więc zanurzasz, skoro nie jesteś ani Mesjaszem, ani Eliaszem, ani tym Prorokiem?”.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.26",
+      "number": 26,
+      "text": "Jan odpowiedział im: „Ja zanurzam w wodzie. Pośród was stoi Ten, którego nie znacie.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.27",
+      "number": 27,
+      "text": "To Ten, który przychodzi za mną, któremu nie jestem godzien rozwiązać nawet rzemyka sandała”.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.28",
+      "number": 28,
+      "text": "Działo się to w Betanii za Jordanem, gdzie Jan zanurzał.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.29",
+      "number": 29,
+      "text": "Następnego dnia Jan widzi Jezusa przychodzącego do niego i mówi: „Oto Baranek Boga, Ten, który usuwa grzech świata!",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "pericope": "Baranek Boga",
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.1.30",
+      "number": 30,
+      "text": "To Ten, o którym powiedziałem: Po mnie przychodzi człowiek, który ma pierwszeństwo przede mną, ponieważ istniał wcześniej ode mnie.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.31",
+      "number": 31,
+      "text": "Ja również Go nie znałem, lecz aby został objawiony Izraelowi, przyszedłem zanurzać w wodzie”.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.32",
+      "number": 32,
+      "text": "Jan zaświadczył, mówiąc: „Ujrzałem Ducha zstępującego z nieba jak gołębica. I pozostał na Nim.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.1.33",
+      "number": 33,
+      "text": "I ja Go nie znałem, lecz Ten, który mnie posłał, abym zanurzał w wodzie, powiedział mi: Na kim zobaczysz Ducha zstępującego i pozostającego na Nim, Ten jest Tym, który zanurza w Duchu Świętym.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.34",
+      "number": 34,
+      "text": "Ujrzałem i zaświadczyłem, że On jest Synem Boga”.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.35",
+      "number": 35,
+      "text": "Następnego dnia Jan znów tam stał, a z nim dwóch jego uczniów.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "pericope": "Czego szukacie?",
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.1.36",
+      "number": 36,
+      "text": "Wpatrując się w przechodzącego Jezusa, mówi: „Oto Baranek Boga!”.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.37",
+      "number": 37,
+      "text": "Dwaj jego uczniowie usłyszeli te słowa i poszli za Jezusem.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.38",
+      "number": 38,
+      "text": "Jezus odwrócił się, zobaczył, że idą za Nim, i zapytał ich: „Czego szukacie?”. Odpowiedzieli Mu: „Rabbi — co znaczy: Nauczycielu — gdzie mieszkasz?”.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.1.39",
+      "number": 39,
+      "text": "Mówi im: „Przyjdźcie, a zobaczycie”. Przyszli więc i zobaczyli, gdzie mieszka. I pozostali z Nim tego dnia. Była około godziny dziesiątej.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.40",
+      "number": 40,
+      "text": "Andrzej, brat Szymona Piotra, był jednym z dwóch, którzy usłyszeli Jana i poszli za Jezusem.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.1.41",
+      "number": 41,
+      "text": "Najpierw odnajduje swojego brata Szymona i mówi mu: „Znaleźliśmy Mesjasza!” — co w tłumaczeniu znaczy: Chrystus.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "footnoteRef": 1
+    },
+    {
+      "id": "JHN.1.42",
+      "number": 42,
+      "text": "Przyprowadził go do Jezusa. Jezus utkwił w nim wzrok i powiedział: „Ty jesteś Szymon, syn Jana. Będziesz nazwany Kefasem” — co w tłumaczeniu znaczy: Piotr.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.43",
+      "number": 43,
+      "text": "Następnego dnia Jezus postanowił wyruszyć do Galilei. Odnajduje Filipa i mówi mu: „Podążaj za Mną”.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "pericope": "Podążaj za Mną",
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.1.44",
+      "number": 44,
+      "text": "Filip pochodził z Betsaidy, miasta Andrzeja i Piotra.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.45",
+      "number": 45,
+      "text": "Filip odnajduje Natanaela i mówi mu: „Znaleźliśmy Tego, o którym pisał Mojżesz w Prawie, a także prorocy — Jezusa, syna Józefa, z Nazaretu”.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.1.46",
+      "number": 46,
+      "text": "Natanael zapytał go: „Czy z Nazaretu może pochodzić coś dobrego?”. Filip mówi mu: „Przyjdź i zobacz”.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.47",
+      "number": 47,
+      "text": "Jezus zobaczył Natanaela idącego ku Niemu i powiedział o nim: „Oto prawdziwy Izraelita, w którym nie ma podstępu”.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.1.48",
+      "number": 48,
+      "text": "Natanael pyta Go: „Skąd mnie znasz?”. Jezus odpowiedział mu: „Zanim Filip cię zawołał, widziałem cię pod figowcem”.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.49",
+      "number": 49,
+      "text": "Natanael odpowiedział Mu: „Rabbi! Ty jesteś Synem Boga! Ty jesteś Królem Izraela!”.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.1.50",
+      "number": 50,
+      "text": "Jezus odpowiedział mu: „Wierzysz, ponieważ powiedziałem ci, że widziałem cię pod figowcem? Zobaczysz jeszcze większe rzeczy”.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.1.51",
+      "number": 51,
+      "text": "I mówi mu: „Zaprawdę, zaprawdę, mówię wam: Zobaczycie niebo otwarte i aniołów Boga wstępujących i zstępujących na Syna Człowieczego”.",
+      "status": "draft",
+      "sourceRefs": [],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
     }
   ],
   "originalLayer": [
@@ -125,49 +655,67 @@
     {
       "id": "study.logos",
       "term": "λόγος (lógos)",
-      "verseRefs": ["JHN.1.1"],
+      "verseRefs": [
+        "JHN.1.1"
+      ],
       "status": "do weryfikacji",
       "summary": "Słowo, wypowiedź, myśl wyrażona na zewnątrz, rozumny zamysł i objawienie. W prologu Jana oznacza odwieczne Słowo działające w stworzeniu i objawiające Boga (por. Rdz 1)."
     },
     {
       "id": "study.en",
       "term": "ἦν (ēn — od εἰμί)",
-      "verseRefs": ["JHN.1.1", "JHN.1.2", "JHN.1.4"],
+      "verseRefs": [
+        "JHN.1.1",
+        "JHN.1.2",
+        "JHN.1.4"
+      ],
       "status": "do weryfikacji",
       "summary": "Czas przeszły niedokonany (imperfectum) czasownika „być” — wyraża trwanie i istnienie już obecne „na początku”, w wyraźnym kontraście do czasownika powstawania w czasie (γίνομαι) w w. 3."
     },
     {
       "id": "study.pros_ton_theon",
       "term": "πρὸς τὸν θεόν (pròs tòn theón)",
-      "verseRefs": ["JHN.1.1", "JHN.1.2"],
+      "verseRefs": [
+        "JHN.1.1",
+        "JHN.1.2"
+      ],
       "status": "do weryfikacji",
       "summary": "Przyimek πρός z biernikiem wskazuje nie tylko na współobecność „obok” czy „z” Bogiem, lecz także na żywą relację zwróconą twarzą w twarz ku Bogu Ojcu."
     },
     {
       "id": "study.ginomai",
       "term": "γίνομαι (gínomai)",
-      "verseRefs": ["JHN.1.3"],
+      "verseRefs": [
+        "JHN.1.3"
+      ],
       "status": "do weryfikacji",
       "summary": "Stać się, zaistnieć, powstać. Kontrast wobec ἦν: stworzenie ma swój początek przez Słowo; samo Słowo nie „stało się”, lecz „już istniało”."
     },
     {
       "id": "study.zoe",
       "term": "ζωή (zōḗ)",
-      "verseRefs": ["JHN.1.4"],
+      "verseRefs": [
+        "JHN.1.4"
+      ],
       "status": "do weryfikacji",
       "summary": "Życie w pełni — zarówno źródło wszelkiego życia biologicznego, jak i życie duchowe oraz wieczne mające swoje źródło w Słowie."
     },
     {
       "id": "study.phos",
       "term": "φῶς (phō̂s)",
-      "verseRefs": ["JHN.1.4", "JHN.1.5"],
+      "verseRefs": [
+        "JHN.1.4",
+        "JHN.1.5"
+      ],
       "status": "do weryfikacji",
       "summary": "Światło — w kontekście Jana 1 oznacza Bożą prawdę, objawienie i obecność niosącą życie pośród duchowej ciemności."
     },
     {
       "id": "study.katalambano",
       "term": "καταλαμβάνω (katalambánō)",
-      "verseRefs": ["JHN.1.5"],
+      "verseRefs": [
+        "JHN.1.5"
+      ],
       "status": "do weryfikacji",
       "summary": "Czasownik niosący dwa pokrewne odcienie: „pochwycić / opanować / zgasić” albo „uchwycić umysłem / pojąć”. Kontekst decyduje o akcencie (w w. 5 w przekładzie roboczym oddano wymiar triumfu światła: „nie przezwyciężyła”)."
     }
@@ -194,6 +742,45 @@
       "question": "W jakiej dziedzinie mojego życia potrzebuję dziś światłości Chrystusa?",
       "guidance": "Zatrzymaj się na minutę w ciszy. Oddaj Bogu jedną konkretną sprawę, w której dziś potrzebujesz Jego prawdy, pokoju albo jasnego kierunku.",
       "prayerFocus": "Panie Jezu, Odwieczne Słowo, wnieś Twoje światło tam, gdzie w mojej codzienności jest zmęczenie, niepokój albo brak przejrzystości."
+    }
+  ],
+  "chapterTitle": "Rozdział pierwszy",
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "Odwieczne Słowo"
+    },
+    {
+      "verseNumber": 6,
+      "title": "Świadectwo o światłości"
+    },
+    {
+      "verseNumber": 14,
+      "title": "Słowo zamieszkało pośród nas"
+    },
+    {
+      "verseNumber": 19,
+      "title": "Głos krzyczącego na pustyni"
+    },
+    {
+      "verseNumber": 29,
+      "title": "Baranek Boga"
+    },
+    {
+      "verseNumber": 35,
+      "title": "Czego szukacie?"
+    },
+    {
+      "verseNumber": 43,
+      "title": "Podążaj za Mną"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "JHN.1.41",
+      "text": "Chrystus (gr. Christos) — Namaszczony."
     }
   ]
 }

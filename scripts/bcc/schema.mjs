@@ -122,6 +122,7 @@ export function validateChapterSnapshot(ch, booksCatalog) {
     const origIds = new Set((ch.originalLayer || []).map((o) => o.id));
     const varIds = new Set((ch.variants || []).map((v) => v.id));
     const reflIds = new Set((ch.reflections || []).map((r) => r.id));
+    const footnoteNums = new Set((ch.footnotes || []).map((f) => f.number));
 
     for (const v of ch.verses) {
       const expectedId = `${ch.bookId}.${ch.chapter}.${v.number}`;
@@ -130,6 +131,9 @@ export function validateChapterSnapshot(ch, booksCatalog) {
       }
       if (!v.text || typeof v.text !== 'string' || !v.text.trim()) {
         errors.push(`Empty verse text at ${v.id}`);
+      }
+      if (v.footnoteRef != null && !footnoteNums.has(v.footnoteRef)) {
+        errors.push(`Missing footnote ${v.footnoteRef} referenced by ${v.id}`);
       }
       for (const ref of v.sourceRefs || []) {
         if (!origIds.has(ref)) errors.push(`Missing originalLayer ref ${ref} in ${v.id}`);
