@@ -53,7 +53,9 @@ html[data-theme="sepia"] {
   box-sizing: border-box;
 }
 
-[hidden] {
+[hidden],
+#ccFundacjaRibbon,
+.cc-fr-bar {
   display: none !important;
 }
 
@@ -300,7 +302,7 @@ summary:focus-visible,
 .bcc-bookart-wrap {
   display: block;
   width: 100%;
-  max-width: 580px;
+  max-width: 560px;
   justify-self: center;
   position: relative;
 }
@@ -309,10 +311,7 @@ summary:focus-visible,
   display: block;
   width: 100%;
   height: auto;
-  mix-blend-mode: lighten;
-  -webkit-mask-image: radial-gradient(ellipse 48% 46% at 51% 52%, #000 58%, rgba(0, 0, 0, 0.72) 76%, transparent 99%);
-  mask-image: radial-gradient(ellipse 48% 46% at 51% 52%, #000 58%, rgba(0, 0, 0, 0.72) 76%, transparent 99%);
-  filter: contrast(1.06) saturate(1.06);
+  filter: drop-shadow(0 30px 42px rgba(0, 0, 0, 0.72));
 }
 
 .bcc-fade-in {
