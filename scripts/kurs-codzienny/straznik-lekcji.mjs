@@ -41,9 +41,10 @@ export function sprawdzLekcje(html, n) {
   if (werset && !wCzytaniu(werset[1])) bledy.push(`podpis wersetu do zapamiętania: rozdział ${werset[1]} poza czytaniem dnia (${zakres})`);
   const wersetTekst = html.match(/Werset do zapamiętania[\s\S]{0,700}?(?:<blockquote[^>]*>|<p class="font-serif[^>]*text-zinc-100[^>]*>|<p class="font-serif[^>]*italic[^>]*text-white[^>]*>)([\s\S]*?)<\/(?:blockquote|p)>/)?.[1]
     || html.match(/<blockquote class="font-serif[^>]*>([\s\S]*?)<\/blockquote>/)?.[1] || '';
-  if (n >= 39 && werset && wCzytaniu(werset[1]) && ksiega === 'Wj') {
+  const ubgCode = ksiega === 'Wj' ? 'EXO' : ksiega === 'Kpł' ? 'LEV' : null;
+  if (n >= 39 && werset && wCzytaniu(werset[1]) && ubgCode) {
     const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-    const bibleFile = path.join(repoRoot, `data/bible/ubg-2025/EXO-${String(+werset[1]).padStart(3, '0')}.json`);
+    const bibleFile = path.join(repoRoot, `data/bible/ubg-2025/${ubgCode}-${String(+werset[1]).padStart(3, '0')}.json`);
     if (fs.existsSync(bibleFile)) {
       const chData = JSON.parse(fs.readFileSync(bibleFile, 'utf8'));
       const targetVerse = (chData.verses || []).find((v) => v.number === +werset[2]);

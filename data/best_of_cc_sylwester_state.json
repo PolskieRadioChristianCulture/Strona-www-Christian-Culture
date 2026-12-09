@@ -2,7 +2,7 @@
   "campaignId": "best-of-cc-sylwester-2026",
   "youtubeUrl": "https://youtu.be/vuLnz8S8ABU",
   "spotifyUrl": "https://distrokid.com/hyperfollow/christianculture/the-best-of-christian-culture",
-  "lastXPostAt": "2026-12-07T16:15:02.395Z",
+  "lastXPostAt": "2026-12-09T16:15:02.852Z",
   "xCount": 2,
   "xVariantIdx": 2,
   "lastTablicaPostAt": "2026-12-07T16:15:02.395Z",
@@ -216,8 +216,8 @@
   },
   "waNazirLastSentAt": "2026-11-24T15:11:04.555Z",
   "lastGift": "organizer",
-  "organizerXCount": 1,
-  "organizerVariantIdx": 2,
+  "organizerXCount": 2,
+  "organizerVariantIdx": 3,
   "organizerTablicaCount": 1,
   "organizerWaSentGroups": {
     "120363217285508754@g.us": {
@@ -249,10 +249,107 @@
       "lastSentIso": "2026-12-08T16:15:02.571Z",
       "waveId": "wave-3-duch-odwaga",
       "groupName": "Pościliście więc... Ezch 8:23"
+    },
+    "120363342346951058@g.us": {
+      "lastSentIso": "2026-12-09T10:15:02.785Z",
+      "waveId": "wave-3-duch-odwaga",
+      "groupName": "W poszukiwaniu Jezusa"
+    },
+    "120363333834952828@g.us": {
+      "lastSentIso": "2026-12-09T10:15:02.785Z",
+      "waveId": "wave-3-duch-odwaga",
+      "groupName": "Radio CC Christian Culture TV"
+    },
+    "120363398783435848@g.us": {
+      "lastSentIso": "2026-12-09T16:15:02.852Z",
+      "waveId": "wave-3-duch-odwaga",
+      "groupName": "Śniadanie z Mistrzem"
+    },
+    "120363213998808959@g.us": {
+      "lastSentIso": "2026-12-09T16:15:02.852Z",
+      "waveId": "wave-3-duch-odwaga",
+      "groupName": "Inspiruj*Motywuj*Wspieraj*Pocieszaj"
     }
   },
   "organizerWaNazirLastSentAt": null,
   "history": [
+    {
+      "timestamp": "2026-12-09T16:15:02.852Z",
+      "waveId": "wave-3-duch-odwaga",
+      "ymd": "2026-12-09",
+      "gift": "organizer",
+      "waGift": "organizer",
+      "x": {
+        "ok": true,
+        "screenshotPath": null
+      },
+      "tablica": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_96h"
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363398783435848@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796832915052_cgyjy",
+            "status": "pending"
+          },
+          "name": "Śniadanie z Mistrzem"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363213998808959@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796832915427_c2xff",
+            "status": "pending"
+          },
+          "name": "Inspiruj*Motywuj*Wspieraj*Pocieszaj"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-09T10:15:02.785Z",
+      "waveId": "wave-3-duch-odwaga",
+      "ymd": "2026-12-09",
+      "gift": "album",
+      "waGift": "organizer",
+      "x": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_48h"
+      },
+      "tablica": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_96h"
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363342346951058@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796811302805_yutf2",
+            "status": "pending"
+          },
+          "name": "W poszukiwaniu Jezusa"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363333834952828@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1796811303061_fmld9",
+            "status": "pending"
+          },
+          "name": "Radio CC Christian Culture TV"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-08T16:15:02.571Z",
       "waveId": "wave-3-duch-odwaga",

@@ -3,7 +3,7 @@
   "series": "What's Up Prof? — Walter Veith & Martin Smith (Clash of Minds)",
   "scheduleOffsetHours": 48,
   "dailyCron": "CRON_TZ=Europe/Warsaw 0 15 * * *",
-  "lastRunAt": "2026-12-08T14:19:11.597Z",
+  "lastRunAt": "2026-12-09T14:34:16.330Z",
   "episodes": {
     "1": {
       "seq": 1,
@@ -1391,6 +1391,79 @@
       },
       "scheduledYmd": "2026-12-10",
       "scheduledTime": "15:00"
+    },
+    "20": {
+      "seq": 20,
+      "epCode": "020",
+      "completed": true,
+      "channels": {
+        "Personality Plus": {
+          "status": "ok",
+          "channelId": "UCSwb927uMg2PxIl_Aakht0Q",
+          "videoUrl": "https://youtu.be/YwOUmWtW-Lo",
+          "title": "020. World War 3, North vs South | Prof. Walter Veith & Martin Smith",
+          "skipped": false,
+          "publishedAt": "2026-12-09T14:15:05.268Z"
+        },
+        "Biblia Audio Christian Culture": {
+          "status": "ok",
+          "channelId": "UCCqHRCEuSDhlRcvcQ6qM1Kw",
+          "videoUrl": "https://youtu.be/urr8vcQ0KLQ",
+          "title": "020. III wojna światowa: Północ kontra Południe | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-09T14:17:50.235Z"
+        },
+        "Werset Dnia - Chrześcijański Serwis Biblijny": {
+          "status": "ok",
+          "channelId": "UCyOvW5DuDLVq5XWFyijgtbw",
+          "videoUrl": "https://youtu.be/wBtpzQ09vTc",
+          "title": "020. III wojna światowa: Północ kontra Południe | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-09T14:20:43.122Z"
+        },
+        "Polskie Radio CHRISTIAN CULTURE": {
+          "status": "ok",
+          "channelId": "UCNnCdsJ-K6FXulZzXZHWkjQ",
+          "videoUrl": "https://youtu.be/b1lPW-fkhv0",
+          "title": "020. III wojna światowa: Północ kontra Południe | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-09T14:23:26.409Z"
+        },
+        "Christian Culture TV": {
+          "status": "ok",
+          "channelId": "UCG5Y4dwJi5436Gu6QH3nNUQ",
+          "videoUrl": "https://youtu.be/qPn6vkfSRTY",
+          "title": "020. III wojna światowa: Północ kontra Południe | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-09T14:26:13.812Z"
+        },
+        "Osobowość +": {
+          "status": "ok",
+          "channelId": "UCHmPxDM2zzlUAf5ZvlotPLw",
+          "videoUrl": "https://youtu.be/z61N7QDJzVc",
+          "title": "020. III wojna światowa: Północ kontra Południe | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-09T14:28:56.152Z"
+        },
+        "CC Women": {
+          "status": "ok",
+          "channelId": "UC-LPFt-vmJCeap746DOWMgw",
+          "videoUrl": "https://youtu.be/5IC7ClIr8sw",
+          "title": "020. III wojna światowa: Północ kontra Południe | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-09T14:31:36.554Z"
+        },
+        "CC Men": {
+          "status": "ok",
+          "channelId": "UCUpuq9JS7jitIcm9iBn0jnA",
+          "videoUrl": "https://youtu.be/mEModrUg3_8",
+          "title": "020. III wojna światowa: Północ kontra Południe | Prof. Walter Veith",
+          "skipped": false,
+          "publishedAt": "2026-12-09T14:34:16.330Z"
+        }
+      },
+      "scheduledYmd": "2026-12-11",
+      "scheduledTime": "15:15"
     }
   }
 }

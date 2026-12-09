@@ -11,8 +11,16 @@ const DIR = 'akademia/kurscodzienny';
 const COPIES = (p) => [`akademia/kurscodzienny/${p}`, `kursy/kurscodzienny/${p}`];
 const pad = (n) => String(n).padStart(2, '0');
 const MONTHS = ['STYCZNIA', 'LUTEGO', 'MARCA', 'KWIETNIA', 'MAJA', 'CZERWCA', 'LIPCA', 'SIERPNIA', 'WRZEŚNIA', 'PAŹDZIERNIKA', 'LISTOPADA', 'GRUDNIA'];
-const BOOKS = { Rdz: ['GEN', 'Księga Rodzaju', 'Księgi Rodzaju'], Wj: ['EXO', 'Księga Wyjścia', 'Księgi Wyjścia'] };
-const FULL_TO_ABBR = { 'Księga Rodzaju': 'Rdz', 'Księga Wyjścia': 'Wj' };
+const BOOKS = {
+  Rdz: ['GEN', 'Księga Rodzaju', 'Księgi Rodzaju'],
+  Wj: ['EXO', 'Księga Wyjścia', 'Księgi Wyjścia'],
+  Kpł: ['LEV', 'Księga Kapłańska', 'Księgi Kapłańskiej'],
+};
+const FULL_TO_ABBR = {
+  'Księga Rodzaju': 'Rdz',
+  'Księga Wyjścia': 'Wj',
+  'Księga Kapłańska': 'Kpł',
+};
 
 // Dzień 1 = 1 października 2026
 const dateOf = (d) => new Date(Date.UTC(2026, 9, d));
