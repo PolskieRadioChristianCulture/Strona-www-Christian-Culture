@@ -127,7 +127,7 @@
     if (/-live(\.html|\/|$)|^\/(vod|filmy|studio-dobrego-slowa|cctv24|zeworionatv24)(\/|$|\.html)/.test(p)) return 'tv_vod';
     if (/^\/(lumina|tablica|mess|czat|pomogebomoge|ogloszenia|network)(\b|\/|$|\.html|-)/.test(p)) return 'spolecznosc_lumina';
     if (/^\/(wspieraj|wspieramto|fundacja|milion|patron|mecenas)(\b|\/|$|\.html|-)/.test(p)) return 'wsparcie';
-    if (/^\/(ksiazki-autora|jak-sie-narobic-i-nie-zarobic|pokonac-goliata|kod|u-boku-diabla|bog-jest-miloscia|prawda-bez-filtra|wioletta|biblioteka|biblioteka-pionierow|the-journal|pobierz|kalendarz)(\/|$|\.html)/i.test(p)) return 'ksiazki';
+    if (/^\/(ksiazki-autora|jak-sie-narobic-i-nie-zarobic|jak-znalezc-czas-na-wszystko|pokonac-goliata|kod|u-boku-diabla|bog-jest-miloscia|prawda-bez-filtra|wioletta|biblioteka|biblioteka-pionierow|the-journal|pobierz|kalendarz)(\/|$|\.html)/i.test(p)) return 'ksiazki';
     if (/^\/(newsletter|wiadomosc-z-nieba|kartki|werset-dnia)(\/|$|\.html)/.test(p)) return 'ewangelizacja';
     if (/^\/aplikacje(\/|$|\.html)/.test(p)) return 'aplikacje';
     if (/^\/(polonia|pl-us|pl-uk|pl-de|pl-fr|pl-ca|pl-au)(\/|$|\.html)/.test(p)) return 'polonia';
@@ -588,11 +588,11 @@
   var DONATE_RE = /\/(wspieraj|wspieramto|fundacja|milion-gestow)\b|patronite\.pl|paypal\.(com|me)|zrzutka\.pl|revolut\.me|buycoffee\.to|buymeacoffee\.com|tipply\.pl|suppi\.pl/i;
   var SHARE_RE = /facebook\.com\/sharer|twitter\.com\/intent|x\.com\/intent|wa\.me\/\?text|api\.whatsapp\.com\/send\?text|linkedin\.com\/share|t\.me\/share/i;
   var FILE_DOWNLOAD_RE = /\.(pdf|epub|mobi|mp3|wav|m4a|zip|docx)(\?|$|#)/i;
-  var BOOK_PAGE_RE = /\/(jak-sie-narobic-i-nie-zarobic|pokonac-goliata|kod|u-boku-diabla|bog-jest-miloscia|prawda-bez-filtra|wioletta\/pardon-czy-to-milosc|biblioteka-pionierow|ksiazki-autora|the-journal)(\b|\/|$|\.html)/i;
+  var BOOK_PAGE_RE = /\/(jak-sie-narobic-i-nie-zarobic|jak-znalezc-czas-na-wszystko|pokonac-goliata|kod|u-boku-diabla|bog-jest-miloscia|prawda-bez-filtra|wioletta\/pardon-czy-to-milosc|biblioteka-pionierow|ksiazki-autora|the-journal)(\b|\/|$|\.html)/i;
 
   function detectDownloadCategory(fileName, ext) {
     var fn = String(fileName || '').toLowerCase();
-    if (ext === 'epub' || ext === 'mobi' || /(jak-sie-narobic|pokonac-goliata|kod-zrodlowy|u-boku-diabla|bog-jest-miloscia|prawda-bez-filtra|the_call|swiadectwo-ewy|ccn_)/.test(fn)) return 'ksiazka';
+    if (ext === 'epub' || ext === 'mobi' || /(jak-sie-narobic|jak-znalezc-czas|pokonac-goliata|kod-zrodlowy|u-boku-diabla|bog-jest-miloscia|prawda-bez-filtra|the_call|swiadectwo-ewy|ccn_)/.test(fn)) return 'ksiazka';
     if (/(biblia|pismo_swiete|ubg)/.test(fn)) return 'biblia';
     if (/(organizer|blizej-boga|kalendarz|journal|karta_dzienna|14-dniowy)/.test(fn)) return 'do_druku_planer';
     if (ext === 'mp3' || ext === 'wav' || ext === 'm4a') return 'audio';

@@ -23,6 +23,14 @@
       match: /jak-sie-narobic-i-nie-zarobic/i
     },
     {
+      slug: 'jak-znalezc-czas-na-wszystko',
+      title: 'Jak znaleźć czas na wszystko?',
+      author: 'Cezary Rogowski',
+      epub: '/assets/jak-znalezc-czas-na-wszystko.epub',
+      pdf: '/assets/jak-znalezc-czas-na-wszystko.pdf',
+      match: /jak-znalezc-czas-na-wszystko/i
+    },
+    {
       slug: 'pokonac-goliata',
       title: 'Pokonać Goliata',
       author: 'Cezary Rogowski',
