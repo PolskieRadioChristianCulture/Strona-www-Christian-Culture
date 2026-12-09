@@ -42,7 +42,7 @@ const GA4_SNIPPET = `  <script async src="https://www.googletagmanager.com/gtag/
     gtag('config','G-Y4EFTVBPE3',(function(){try{var s=location.search,k='cc_team';if(/[?&]cc_team=1/.test(s))localStorage.setItem(k,'1');if(/[?&]cc_team=0/.test(s))localStorage.removeItem(k);if(localStorage.getItem(k)==='1'||/[?&]in_mcr=1/.test(s)||window.obsstudio)return{traffic_type:'internal'}}catch(e){}return{}})());
   </script><script src="/js/cc-analytics.js?v=20261026_1" defer></script>`;
 
-const BOOK_SVG = `<picture class="bcc-bookart-wrap"><source srcset="/biblia-christian-culture/assets/images/bcc-open-bible.webp?v=20261209_5" type="image/webp" /><img class="bcc-bookart" src="/biblia-christian-culture/assets/images/bcc-open-bible.png?v=20261209_5" alt="Otwarta Biblia w ciepłym świetle" width="930" height="513" style="width:100%;height:auto" decoding="async" fetchpriority="high" /></picture>`;
+const BOOK_SVG = `<picture class="bcc-bookart-wrap"><source srcset="/biblia-christian-culture/assets/images/bcc-open-bible.webp?v=20261209_6" type="image/webp" /><img class="bcc-bookart" src="/biblia-christian-culture/assets/images/bcc-open-bible.png?v=20261209_6" alt="Otwarta Biblia w ciepłym świetle" width="930" height="513" style="width:100%;height:auto" decoding="async" fetchpriority="high" /></picture>`;
 
 function renderHead({ title, description, canonicalPath, robots, jsonLd }) {
   const canonicalUrl = `${CANON_BASE}${canonicalPath}`;
@@ -76,8 +76,8 @@ function renderHead({ title, description, canonicalPath, robots, jsonLd }) {
 ${GA4_SNIPPET}
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
-  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261209_5" />
-  <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261209_5"></script>
+  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261209_6" />
+  <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261209_6"></script>
 </head>`;
 }
 
@@ -213,7 +213,7 @@ function renderMenuDrawer() {
 function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFiles, firstVerseText, postRead }) {
   const wspieramUrl = `/wspieramto?campaign=bcc_launch&book=${encodeURIComponent(bookId)}&chapter=${encodeURIComponent(String(chapterNum || 1))}&edition=bcc-pl`;
   const canonicalShareUrl = `${CANON_BASE}/${slug === 'projekt' ? '' : chapterNum ? `${slug}/${chapterNum}/` : `${slug}/`}`;
-  const shareQuote = `„${firstVerseText || ''}” — J 1,1 (BCC v${revision}, wydanie robocze)`;
+  const shareQuote = `„${firstVerseText || ''}” — J 1,1 (Biblia Christian Culture)`;
   const fallbackExports = manifestFiles.length
     ? manifestFiles
     : [
@@ -247,7 +247,7 @@ function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFi
       <a href="/biblia-christian-culture/zglos-uwage/">Zgłoś uwagę</a>
       <a href="/biblia-christian-culture/NOTICE">Licencje (NOTICE)</a>
     </div>
-    <div>BIBLIA CHRISTIAN CULTURE &nbsp;·&nbsp; Wersja robocza v${esc(revision)}</div>
+    <div>BIBLIA CHRISTIAN CULTURE</div>
   </footer>
 
   <!-- Modale: Patronat, Modlitwa, Udostępnianie, Eksporty, ElevenReader -->
@@ -331,7 +331,7 @@ function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFi
         <h3 id="bccExportsTitle">Wydania do pobrania (PDF, EPUB 3, TXT)</h3>
         <button type="button" class="bcc-btn" data-close-modal="bccExportsModal">Zamknij</button>
       </div>
-      <p class="bcc-status-note" style="margin-bottom:14px;">Wszystkie pliki generowane z jednego źródła wersji roboczej v${esc(revision)}. Wydania studyjne zawierają tekst grecki, glosy i przypisy.</p>
+      <p class="bcc-status-note" style="margin-bottom:14px;">Wszystkie pliki generowane z jednego źródła. Wydania studyjne zawierają tekst grecki, glosy i przypisy.</p>
       <div id="bccExportsModalList" style="display:grid;gap:8px;">
         ${fallbackExports
           .map((f) => `<a class="bcc-btn" style="justify-content:flex-start;" href="${esc(f.url)}" download>${esc(f.label)}</a>`)
@@ -420,7 +420,7 @@ function buildLandingPage({ booksCatalog, jhn1, manifestFiles, robots }) {
       <div class="bcc-fade-in">
         <div class="bcc-eyebrow">Przekład z języków oryginalnych</div>
         <h1>${heroHeadingHtml}</h1>
-        <p class="bcc-hero-sub">Ewangelia według Jana 1:1<br /><span class="bcc-version-meta">Wydanie robocze BCC v${esc(jhn1.revision)} · przed niezależną recenzją</span></p>
+        <p class="bcc-hero-sub">Ewangelia według Jana 1:1</p>
         <div class="bcc-hero-actions">
           <a class="bcc-hero-cta" id="bccPrimaryCta" href="/biblia-christian-culture/jana/1/">Otwórz Biblię &nbsp;→</a>
         </div>
@@ -495,7 +495,7 @@ ${renderQuietTopbar({ bookLabel: 'Ewangelia Jana', isReader: false, revision: jh
   <main id="main-content" class="bcc-editorial">
     <div class="bcc-eyebrow">Nowy Testament</div>
     <h1>Ewangelia według Jana</h1>
-    <p class="bcc-status-note">Dostępny zakres: <strong>Rozdział 1 (wersety 1–51)</strong> · wydanie robocze v${esc(jhn1.revision)} (przed niezależną recenzją).</p>
+    <p class="bcc-status-note">Dostępny zakres: <strong>Rozdział pierwszy (wersety 1–51)</strong>.</p>
     <div style="margin:24px 0 32px;display:flex;flex-wrap:wrap;gap:10px;">
       <a class="bcc-btn bcc-btn-primary" href="/biblia-christian-culture/jana/1/">Czytaj Rozdział pierwszy →</a>
       <a class="bcc-btn" href="/biblia-christian-culture/jana/1/tekst/">Czysty tekst</a>
@@ -631,7 +631,7 @@ ${renderQuietTopbar({ bookLabel: 'Ewangelia Jana / 1', isReader: true, revision:
       <header class="bcc-chapter-head">
         <div class="bcc-eyebrow">Ewangelia według Jana</div>
         <h1>Rozdział pierwszy</h1>
-        <p class="bcc-status-note">Wydanie robocze v${esc(jhn1.revision)} · przed niezależną recenzją · <a href="/biblia-christian-culture/jana/1/tekst/">czysty tekst</a></p>
+        <p class="bcc-status-note"><a href="/biblia-christian-culture/jana/1/tekst/">Czysty tekst do czytników</a></p>
       </header>
 
       <div class="bcc-audio-bar" id="bccAudioBar" hidden>
@@ -694,7 +694,6 @@ ${renderQuietTopbar({ bookLabel: 'Ewangelia Jana / 1', isReader: true, revision:
         <div class="bcc-footnotes">
           ${footnotesHtml}
         </div>
-        <p class="bcc-colophon">${esc(jhn1.editorialNotice)}</p>
       </section>
 
       <section id="panel-oryginal" class="bcc-layer-flow" role="tabpanel" aria-labelledby="tab-oryginal" hidden>
@@ -749,7 +748,7 @@ function buildJohnChapter1CleanTextPage({ jhn1, robots }) {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ewangelia według Jana — Rozdział pierwszy | czysty tekst BCC v${esc(jhn1.revision)}</title>
+  <title>Ewangelia według Jana — Rozdział pierwszy | Biblia Christian Culture</title>
   <meta name="description" content="Czysty dokument HTML Ewangelii według Jana 1:1–51 w przekładzie Biblia Christian Culture." />
   <meta name="robots" content="${esc(robots)}" />
   <link rel="canonical" href="${CANON_BASE}/jana/1/tekst/" />
@@ -768,7 +767,7 @@ function buildJohnChapter1CleanTextPage({ jhn1, robots }) {
 <body>
   <header>
     <h1>Ewangelia według Jana — Rozdział pierwszy</h1>
-    <p class="meta">Biblia Christian Culture (BCC) · Wersja robocza v${esc(jhn1.revision)} · ${esc(jhn1.updatedAt)} (przed niezależną recenzją)</p>
+    <p class="meta">Biblia Christian Culture (BCC)</p>
     <p class="meta"><a href="/biblia-christian-culture/jana/1/">Otwórz czytnik interaktywny</a></p>
   </header>
   <main>
@@ -777,8 +776,7 @@ function buildJohnChapter1CleanTextPage({ jhn1, robots }) {
     ${(jhn1.footnotes || []).map((f) => `<p class="meta">[${f.number}] ${esc(f.text)}</p>`).join('\n    ')}
   </main>
   <footer>
-    <p>${esc(jhn1.editorialNotice)}</p>
-    <p>Źródło: https://polskieradio.cc/biblia-christian-culture/ · <a href="/biblia-christian-culture/NOTICE">Licencje (NOTICE)</a></p>
+    <p>Biblia Christian Culture · https://polskieradio.cc/biblia-christian-culture/ · <a href="/biblia-christian-culture/NOTICE">Licencje (NOTICE)</a></p>
   </footer>
 </body>
 </html>\n`;
@@ -816,7 +814,7 @@ ${renderQuietTopbar({ bookLabel: activeLabel, isReader: false, revision })}
       <a href="/biblia-christian-culture/zglos-uwage/">Zgłoś uwagę</a>
       <a href="/biblia-christian-culture/NOTICE">Licencje (NOTICE)</a>
     </div>
-    <div>BIBLIA CHRISTIAN CULTURE &nbsp;·&nbsp; Wersja robocza v${esc(revision)}</div>
+    <div>BIBLIA CHRISTIAN CULTURE</div>
   </footer>
 ${renderBookDrawer({ booksCatalog })}
 ${renderMenuDrawer()}

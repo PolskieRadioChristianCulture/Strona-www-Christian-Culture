@@ -339,7 +339,7 @@
     var rev = readerContext.revision || '0.4.0';
     function prepareShareLinks(customQuote, customUrl) {
       var baseUrl = customUrl || (shareOpen && shareOpen.getAttribute('data-share-url')) || window.location.href.split('#')[0];
-      var defaultQuote = (shareOpen && shareOpen.getAttribute('data-share-quote')) || '„Na początku już istniało Słowo. I Słowo było z Bogiem. I Bogiem było Słowo.” — J 1,1 (BCC v' + rev + ', wydanie robocze)';
+      var defaultQuote = (shareOpen && shareOpen.getAttribute('data-share-quote')) || '„Na początku już istniało Słowo. I Słowo było z Bogiem. I Bogiem było Słowo.” — J 1,1 (Biblia Christian Culture)';
       var quote = customQuote || defaultQuote;
       var utmTail = 'utm_medium=social&utm_campaign=bcc_launch&utm_content=jhn_01';
       var sep = baseUrl.indexOf('?') >= 0 ? '&' : '?';
