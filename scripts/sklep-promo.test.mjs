@@ -116,9 +116,10 @@ test('Sklep SEO, AI Bots (AEO/GEO), Global /sklep/en, GA4 & @w Search Optimizati
 
   // AI Bot Discovery files
   const sklepLlms = read('sklep/llms.txt');
-  assert.ok(sklepLlms.includes('https://polskieradio.cc/sklep/en') && sklepLlms.includes('757 Products'));
+  assert.ok(sklepLlms.includes('https://polskieradio.cc/sklep/en') && sklepLlms.includes('1,328 Products'));
   const shopCatalog = JSON.parse(read('sklep/catalog.json'));
-  assert.equal(shopCatalog.catalogStats.productsCount, 757);
+  assert.equal(shopCatalog.catalogStats.productsCount, 1328);
+  assert.equal(shopCatalog.catalogStats.collectionsCount, 30);
   assert.ok(read('llms.txt').includes('https://polskieradio.cc/sklep/llms.txt'));
   assert.ok(read('llms-full.txt').includes('https://polskieradio.cc/sklep/en'));
 
@@ -159,6 +160,7 @@ test('Sklep SEO, AI Bots (AEO/GEO), Global /sklep/en, GA4 & @w Search Optimizati
   execFileSync(process.execPath, ['--check', path.join(ROOT, '_worker.js')], { stdio: 'pipe' });
   const worker = read('_worker.js');
   assert.ok(worker.includes('SKLEP_EN_ALIASES'), '_worker.js missing SKLEP_EN_ALIASES');
+  assert.ok(worker.includes("'/sklepa'"), '_worker.js missing /sklepa typo redirect');
   assert.ok(worker.includes("'/sklep/index.html'"), '_worker.js missing /sklep/index.html handler');
   assert.ok(worker.includes("'/sklep/en/index.html'"), '_worker.js missing /sklep/en/index.html handler');
   assert.ok(worker.includes('<https://polskieradio.cc/sklep/llms.txt>; rel="alternate"'), '_worker.js missing Link discovery header');

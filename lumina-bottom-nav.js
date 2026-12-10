@@ -1672,7 +1672,7 @@
                 <h3 style="font-family:'Outfit',sans-serif; font-size:1.35rem; font-weight:800; color:#fff; margin-bottom:6px;">Sklep Christian Culture</h3>
                 <p style="font-size:0.85rem; color:#cbd5e1; margin-bottom:18px; line-height:1.5;">Koszulki, bluzy, kubki, torby i darmowe zasoby (0 zł). Do końca grudnia prezent gratis dla nowych klientów — każdy zakup wspiera misję CC!</p>
                 
-                <a href="https://polskieradio.cc/sklep?utm_source=lumina&utm_medium=nav&utm_campaign=sklep_cc" style="display:flex; align-items:center; justify-content:center; width:100%; min-height:44px; padding:12px 18px; border-radius:14px; background:linear-gradient(135deg, #FF7A00, #E66A00); color:#fff; text-decoration:none; font-weight:800; font-size:0.92rem; box-shadow:0 6px 20px rgba(255,122,0,0.35);">
+                <a href="https://polskieradio.cc/sklep" data-cta-placement="lumina_bottom_nav_modal" style="display:flex; align-items:center; justify-content:center; width:100%; min-height:44px; padding:12px 18px; border-radius:14px; background:linear-gradient(135deg, #FF7A00, #E66A00); color:#fff; text-decoration:none; font-weight:800; font-size:0.92rem; box-shadow:0 6px 20px rgba(255,122,0,0.35);">
                     Otwórz Sklep polskieradio.cc/sklep ➔
                 </a>
             </div>

@@ -16,7 +16,7 @@
   var KEY = 'cc_gift_organizer_2027';
   var DAY = 86400000;
   var IMG = '/images/promo/prezent-organizer-2027-baner.jpg';
-  var URL_TARGET = '/organizer?utm_source=cc_ecosystem&utm_medium=banner&utm_campaign=prezent_organizer_2027';
+  var URL_TARGET = '/organizer';
   var ALT = 'Prezent dla Ciebie od Christian Culture: Biblijny organizer 2027 online i do druku. Odbierz na PolskieRadio.cc/Organizer2027.';
 
   function now() { return Date.now(); }
@@ -43,7 +43,7 @@
   function excludedPage() {
     if (isRunningInstalled()) return true;
     var p = (location.pathname || '/').toLowerCase();
-    if (/^\/organizer/.test(p) || /^\/kalendarz-2027/.test(p)) return true;
+    if (/^\/organizer/.test(p) || /^\/kalendarz-2027/.test(p) || /^\/sklep/.test(p)) return true;
     if (/(live|stream|scene|obs|cctv|ccmc|-tv|vertical|player-embed|embed)/.test(p)) return true;
     if (/[?&](obs|embed|kiosk)=/.test(location.search)) return true;
     return false;
@@ -123,9 +123,9 @@
     box.setAttribute('role', 'region');
     box.setAttribute('aria-label', 'Prezent od Christian Culture — Biblijny organizer 2027');
     box.innerHTML =
-      '<a class="cc-gift-img" href="' + URL_TARGET + '"><img src="' + IMG + '" width="1024" height="438" alt="" decoding="async"></a>' +
+      '<a class="cc-gift-img" href="' + URL_TARGET + '" data-cta-placement="gift_organizer_banner_img"><img src="' + IMG + '" width="1024" height="438" alt="" decoding="async"></a>' +
       '<div class="cc-gift-act">' +
-      '<a class="cc-gift-go" href="' + URL_TARGET + '">' +
+      '<a class="cc-gift-go" href="' + URL_TARGET + '" data-cta-placement="gift_organizer_banner_cta">' +
       '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg>' +
       '<span>Odbierz prezent</span></a>' +
       '<button type="button" class="cc-gift-later">Może później</button>' +
@@ -159,7 +159,7 @@
         promptEv.prompt();
         return;
       }
-      window.location.assign('/organizer/?install=windows&utm_source=cc_ecosystem&utm_medium=banner_install&utm_campaign=prezent_organizer_2027');
+      window.location.assign('/organizer?install=windows');
     });
     box.querySelector('a.cc-gift-and').addEventListener('click', function () {
       write({ claimed: now() });

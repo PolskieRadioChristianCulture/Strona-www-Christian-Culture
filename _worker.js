@@ -2077,7 +2077,7 @@ export default {
       '/closer-to-god',
       '/bible-organizer'
     ]);
-    if (ORGANIZER_ALIAS_PATHS.has(orgPathLower) || (orgPathLower === '/organizer' && orgTrimmed !== '/organizer')) {
+    if (ORGANIZER_ALIAS_PATHS.has(orgPathLower) || (orgPathLower === '/organizer' && orgDecoded !== '/organizer')) {
       const targetUrl = new URL(request.url);
       targetUrl.pathname = '/organizer';
       return Response.redirect(targetUrl.toString(), 301);
@@ -2112,14 +2112,14 @@ export default {
         }
       });
     }
-    const SKLEP_PL_ALIASES = new Set(['/sklep-cc', '/sklepcc']);
+    const SKLEP_PL_ALIASES = new Set(['/sklep-cc', '/sklepcc', '/sklepa']);
     const SKLEP_EN_ALIASES = new Set(['/shop', '/store', '/merch']);
-    if (SKLEP_PL_ALIASES.has(orgPathLower) || (orgPathLower === '/sklep' && orgTrimmed !== '/sklep')) {
+    if (SKLEP_PL_ALIASES.has(orgPathLower) || (orgPathLower === '/sklep' && orgDecoded !== '/sklep')) {
       const targetUrl = new URL(request.url);
       targetUrl.pathname = '/sklep';
       return Response.redirect(targetUrl.toString(), 301);
     }
-    if (SKLEP_EN_ALIASES.has(orgPathLower) || (orgPathLower === '/sklep/en' && orgTrimmed !== '/sklep/en')) {
+    if (SKLEP_EN_ALIASES.has(orgPathLower) || (orgPathLower === '/sklep/en' && orgDecoded !== '/sklep/en')) {
       const targetUrl = new URL(request.url);
       targetUrl.pathname = '/sklep/en';
       return Response.redirect(targetUrl.toString(), 301);

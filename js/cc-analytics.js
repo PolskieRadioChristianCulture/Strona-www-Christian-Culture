@@ -343,6 +343,7 @@
   var BIBLE_AUDIO_RE = /biblia-audio|\/audio\/(?:gen|exo|lev|num|deu|jos|jdg|rut|1sa|2sa|1ki|2ki|1ch|2ch|ezr|neh|est|job|psa|pro|ecc|sng|isa|jer|lam|ezk|dan|hos|jol|amo|oba|jon|mic|nam|hab|zep|hag|zec|mal|mat|mrk|luk|jhn|act|rom|1co|2co|gal|eph|php|col|1th|2th|1ti|2ti|tit|phm|heb|jas|1pe|2pe|1jn|2jn|3jn|jud|rev|rdz|wj|kpl|lb|pwt|joz|sdz|1sm|2sm|1krl|2krl|1krn|2krn|ezd|ne|hi|ps|prz|kzn|pnp|iz|jr|lm|ez|dn|oz|jl|am|ab|jon|mi|na|ha|so|ag|za|ml|mt|mk|lk|j|dz|rz|1kor|2kor|ga|ef|flp|kol|1tes|2tes|1tm|2tm|tt|flm|hbr|jk|1p|2p|1j|2j|3j|jud|ap)[-_]?\d+/i;
 
   var seenPlay = {};
+  var seenAudioError = {};
   var mediaWatchers = typeof WeakMap !== 'undefined' ? new WeakMap() : null;
   var lastUserGestureTs = 0;
 
@@ -520,10 +521,18 @@
       if (!hasSrcAttr) return;
       if (el.currentSrc && typeof location !== 'undefined' && el.currentSrc === location.href) return;
       var info = state.info || classifyMedia(el);
+      var errKey = String(info.stream || 'unknown') + ':' + errCode;
+      var nowErr = Date.now();
+      if (seenAudioError[errKey] && seenAudioError[errKey] > nowErr - 30 * 1000) return;
+      seenAudioError[errKey] = nowErr;
+      var playerId = (el.id || (el.dataset && el.dataset.playerId) || 'audio_default').slice(0, 50);
+      var errReason = errCode === 2 ? 'network' : (errCode === 3 ? 'decode' : (errCode === 4 ? 'src_not_supported' : 'unknown'));
       ccTrack(info.isVideo ? 'video_error' : 'audio_error', {
         stream_host: info.host,
         stream: info.stream,
-        error_code: errCode
+        error_code: errCode,
+        player_id: playerId,
+        error_reason: errReason
       });
     });
   }
@@ -702,7 +711,21 @@
     } else if (SHARE_RE.test(href)) {
       ccTrack('share', { method: (href.match(/facebook|twitter|x\.com|whatsapp|wa\.me|linkedin|t\.me/i) || ['link'])[0].toLowerCase() });
     } else if (DONATE_RE.test(href)) {
-      ccTrack('donate_click', { link_url: a.href, place: place, support_method: detectSupportMethod(href) });
+      var isExternalPay = /patronite\.pl|paypal\.(com|me)|zrzutka\.pl|revolut\.me|buycoffee\.to|buymeacoffee\.com|tipply\.pl|suppi\.pl/i.test(href);
+      var ctaPlace = (a.dataset && a.dataset.ctaPlacement) || place || 'page';
+      ccTrack('donate_click', {
+        link_url: a.href,
+        place: ctaPlace,
+        placement: ctaPlace,
+        destination: sanitizeUrl(a.href),
+        click_scope: isExternalPay ? 'external_payment' : 'internal_support_nav',
+        support_method: detectSupportMethod(href)
+      });
+    } else if (a.dataset && a.dataset.ctaPlacement && /\/sklep(\/|$|#)/i.test(href)) {
+      ccTrack('shop_cta_click', {
+        placement: String(a.dataset.ctaPlacement).slice(0, 60),
+        destination: sanitizeUrl(a.href)
+      });
     } else if (BOOK_PAGE_RE.test(href)) {
       var bookMatch = href.match(BOOK_PAGE_RE);
       ccTrack('book_click', {
@@ -729,6 +752,17 @@
     if (q.length < 2 || q === lastQuery || /@|\d[\d\s-]{6,}\d/.test(q)) return;
     lastQuery = q;
     ccTrack('search', { query_length: queryLengthBucket(q) });
+    var resultCount = 0;
+    try {
+      if (typeof document !== 'undefined' && typeof document.querySelectorAll === 'function') {
+        resultCount = document.querySelectorAll('#ccOmniBody a').length;
+      }
+    } catch (_) {}
+    var resultsBucket = resultCount === 0 ? '0' : (resultCount <= 5 ? '1-5' : (resultCount <= 20 ? '6-20' : '21+'));
+    ccTrack('view_search_results', {
+      query_length: queryLengthBucket(q),
+      results_bucket: resultsBucket
+    });
   }
   document.addEventListener('input', function (e) {
     if (e.target && e.target.id === 'ccOmniInput') {

@@ -980,10 +980,12 @@ function openSingleTile(tileId, options = {}) {
   state.activeTileId = tileId;
   renderActiveSingleTileVisibility();
   alignBookTrackToActiveSlide(Boolean(options.instant));
-  trackOrganizerEvent('organizer_tile_open', {
-    content_type: 'organizer_tile',
-    tile_id: String(tileId || '').slice(0, 40)
-  });
+  if (!options || !options.silent) {
+    trackOrganizerEvent('organizer_tile_open', {
+      content_type: 'organizer_tile',
+      tile_id: String(tileId || '').slice(0, 40)
+    });
+  }
 }
 
 /* ============================================================
@@ -2817,7 +2819,7 @@ document.addEventListener('DOMContentLoaded', () => {
   applyMonthFormToDom(readStorageJson(LOCAL_MONTH_PREFIX + currentMonthKey(), null), true);
   applyGoalsFormToDom(readStorageJson(LOCAL_GOALS_KEY, null));
   renderMonthSelectorAndCalendar();
-  openSingleTile('rules', { instant: true });
+  openSingleTile('rules', { instant: true, silent: true });
   extApi = initOrganizerExtensions({
     state,
     currentDateStr,

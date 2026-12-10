@@ -42,8 +42,8 @@
   const SHOP_BANNER_SUB = isDecPromoActive()
     ? 'Do końca grudnia niespodzianka dla nowych klientów. Każde zamówienie wspiera darmowe radio 24/7, Biblię Audio i Akademię.'
     : 'Noś przesłanie nadziei na co dzień lub odbierz bezpłatne książki i planery w Strefie 0 zł.';
-  const SHOP_FOOTER_HREF = '/sklep?utm_source=cc_ecosystem&utm_medium=footer_banner&utm_campaign=sklep_grudzien_2026';
-  const SHOP_STICKER_HREF = '/sklep?utm_source=cc_ecosystem&utm_medium=gift_sticker&utm_campaign=sklep_prezent_misja';
+  const SHOP_FOOTER_HREF = '/sklep';
+  const SHOP_STICKER_HREF = '/sklep';
 
   // 2. Szablon HTML modułu wsparcia
   const FOOTER_HTML = `
@@ -133,7 +133,7 @@
 
     ${!isOnShopPage() ? `
     <div class="cc-support-shop-card" data-cc-shop-promo="footer">
-      <a href="${SHOP_FOOTER_HREF}" class="cc-support-shop-card__media" aria-label="${SHOP_BANNER_ALT}" onclick="try{window.ccTrack&&window.ccTrack('shop_footer_banner_click',{campaign:'sklep_grudzien_2026'});}catch(e){}">
+      <a href="${SHOP_FOOTER_HREF}" data-cta-placement="footer_shop_card_img" class="cc-support-shop-card__media" aria-label="${SHOP_BANNER_ALT}" onclick="try{window.ccTrack&&window.ccTrack('shop_footer_banner_click',{campaign:'sklep_grudzien_2026'});}catch(e){}">
         <img src="${SHOP_BANNER_IMG}" alt="${SHOP_BANNER_ALT}" width="1024" height="576" loading="lazy" decoding="async">
       </a>
       <div class="cc-support-shop-card__body">
@@ -143,7 +143,7 @@
         </div>
         <h4>${SHOP_BANNER_TITLE}</h4>
         <p>${SHOP_BANNER_SUB}</p>
-        <a href="${SHOP_FOOTER_HREF}" class="cc-support-shop-card__cta" onclick="try{window.ccTrack&&window.ccTrack('shop_footer_banner_click',{campaign:'sklep_grudzien_2026'});}catch(e){}">
+        <a href="${SHOP_FOOTER_HREF}" data-cta-placement="footer_shop_card_cta" class="cc-support-shop-card__cta" onclick="try{window.ccTrack&&window.ccTrack('shop_footer_banner_click',{campaign:'sklep_grudzien_2026'});}catch(e){}">
           Zobacz Sklep i odbierz prezent →
         </a>
       </div>
@@ -892,7 +892,7 @@ html.reduce-motion #ccShopGiftSticker a {
       <button type="button" id="ccShopGiftStickerClose" aria-label="Schowaj naklejkę prezentu na 24 godziny" title="Schowaj na 24h">
         <span aria-hidden="true">&times;</span>
       </button>
-      <a href="${SHOP_STICKER_HREF}" id="ccShopGiftStickerLink" aria-label="Odbierz prezent – wspieraj Misję: przejdź do Sklepu polskieradio.cc/sklep">
+      <a href="${SHOP_STICKER_HREF}" data-cta-placement="floating_gift_sticker" id="ccShopGiftStickerLink" aria-label="Odbierz prezent – wspieraj Misję: przejdź do Sklepu polskieradio.cc/sklep">
         <img src="/sklep/assets/naklejka-prezent-misja.png" alt="Odbierz prezent – wspieraj Misję — Sklep polskieradio.cc/sklep" width="112" height="112" loading="lazy" decoding="async">
       </a>
     `;
