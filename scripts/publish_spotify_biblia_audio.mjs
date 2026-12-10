@@ -242,7 +242,9 @@ export function buildV7EpisodesInventory() {
     '14_1-31': 'Przejście przez Morze Czerwone i Zagłada Wojsk Faraona',
     '15_1-27': 'Pieśń Mojżesza i Miriam oraz Uzdrowienie Wód Mary w Elim',
     '16_1-36': 'Manna z Nieba, Przepiórki i Święty Szabat dla PANA',
-    '17_1-16': 'Woda ze Skały na Horebie i Walka z Amalekiem: PAN Moją Chorągwią'
+    '17_1-16': 'Woda ze Skały na Horebie i Walka z Amalekiem: PAN Moją Chorągwią',
+    '18_1-27': 'Spotkanie z Teściem Jetrem, Świadectwo Wybawienia i Ustanowienie Sędziów',
+    '19_1-25': 'Przybycie pod Górę Synaj, Królestwo Kapłanów i Zstąpienie PANA w Ogniu'
   };
 
   const items = [];
