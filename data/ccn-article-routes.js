@@ -3,6 +3,12 @@ export default {
   "news": {
     "art-wolnosc-sumienia-nie-jest-przywilejem-wiekszosci-biblia-a-prawa-czlowieka": "/news/wolnosc-sumienia-nie-jest-przywilejem-wiekszosci-biblia-a-prawa-czlowieka",
     "wolnosc-sumienia-nie-jest-przywilejem-wiekszosci-biblia-a-prawa-czlowieka": "/news/wolnosc-sumienia-nie-jest-przywilejem-wiekszosci-biblia-a-prawa-czlowieka",
+    "art-swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami": "/finanse/swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami",
+    "swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami": "/finanse/swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami",
+    "art-swiety-mikolaj-kontra-reklama-skad-wziela-sie-tradycja-prezentow": "/historia/swiety-mikolaj-kontra-reklama-skad-wziela-sie-tradycja-prezentow",
+    "swiety-mikolaj-kontra-reklama-skad-wziela-sie-tradycja-prezentow": "/historia/swiety-mikolaj-kontra-reklama-skad-wziela-sie-tradycja-prezentow",
+    "art-nie-jestes-mniej-wartosciowy-godnosc-czlowieka-wedlug-jezusa": "/news/nie-jestes-mniej-wartosciowy-godnosc-czlowieka-wedlug-jezusa",
+    "nie-jestes-mniej-wartosciowy-godnosc-czlowieka-wedlug-jezusa": "/news/nie-jestes-mniej-wartosciowy-godnosc-czlowieka-wedlug-jezusa",
     "art-perfekcyjny-dom-wyczerpana-rodzina-kto-zaplaci-za-nasz-idealny-grudzien": "/news/perfekcyjny-dom-wyczerpana-rodzina-kto-zaplaci-za-nasz-idealny-grudzien",
     "perfekcyjny-dom-wyczerpana-rodzina-kto-zaplaci-za-nasz-idealny-grudzien": "/news/perfekcyjny-dom-wyczerpana-rodzina-kto-zaplaci-za-nasz-idealny-grudzien",
     "art-dlaczego-zal-i-wdziecznosc-moga-wspolistniec-przy-swiatecznym-stole": "/news/dlaczego-zal-i-wdziecznosc-moga-wspolistniec-przy-swiatecznym-stole",
@@ -262,6 +268,8 @@ export default {
     "rzymian-13-a-dzieje-5-29-granice-posluszenstwa-wladzy": "/prawo/rzymian-13-a-dzieje-5-29-granice-posluszenstwa-wladzy"
   },
   "finanse": {
+    "art-swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami": "/finanse/swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami",
+    "swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami": "/finanse/swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami",
     "art-fundusz-sprawiedliwosci-ktorego-nie-znasz": "/finanse/fundusz-sprawiedliwosci-ktorego-nie-znasz",
     "fundusz-sprawiedliwosci-ktorego-nie-znasz": "/finanse/fundusz-sprawiedliwosci-ktorego-nie-znasz",
     "art-jak-przygotowac-domowy-budzet-na-grudzien-bez-kredytu": "/finanse/jak-przygotowac-domowy-budzet-na-grudzien-bez-kredytu",
@@ -296,6 +304,8 @@ export default {
     "kryzys-ojcostwa-w-badaniach-socjologicznych": "/nauka/kryzys-ojcostwa-w-badaniach-socjologicznych"
   },
   "historia": {
+    "art-swiety-mikolaj-kontra-reklama-skad-wziela-sie-tradycja-prezentow": "/historia/swiety-mikolaj-kontra-reklama-skad-wziela-sie-tradycja-prezentow",
+    "swiety-mikolaj-kontra-reklama-skad-wziela-sie-tradycja-prezentow": "/historia/swiety-mikolaj-kontra-reklama-skad-wziela-sie-tradycja-prezentow",
     "art-dzien-reformacji-2026-wrocmy-do-pisma-i-ewangelii-laski": "/historia/dzien-reformacji-2026-wrocmy-do-pisma-i-ewangelii-laski",
     "dzien-reformacji-2026-wrocmy-do-pisma-i-ewangelii-laski": "/historia/dzien-reformacji-2026-wrocmy-do-pisma-i-ewangelii-laski",
     "art-co-dalej-z-ta-niedziela-szabat-bacchiocchi": "/historia/co-dalej-z-ta-niedziela-szabat-bacchiocchi",

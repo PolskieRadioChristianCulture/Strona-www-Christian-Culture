@@ -35,6 +35,7 @@ export const AUTHORS: Record<string, Author> = {
 
 
 export const BREAKING_NEWS: string[] = [
+  "NOWY ARTYKUŁ CCN FINANSE: Święta bez zadłużenia: siedem decyzji przed zakupami — dane BIK/KRD/UOKiK i egzegeza UBG (Łk 14:28, Prz 22:7, Rz 13:8) Cezarego Rogowskiego (https://polskieradio.cc/finanse/swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami)",
   "NOWY ARTYKUŁ CCN FINANSE: Fundusz Sprawiedliwości, którego nie znasz. Kto zapłacił za Twój dług wobec Boga? — felieton Cezarego Rogowskiego (https://polskieradio.cc/finanse/fundusz-sprawiedliwosci-ktorego-nie-znasz)",
   "NOWY ARTYKUŁ CCN FINANSE: Jak przygotować domowy budżet na grudzień bez kredytu? Praktyczny przewodnik Cezarego Rogowskiego (https://polskieradio.cc/finanse/jak-przygotowac-domowy-budzet-na-grudzien-bez-kredytu)",
   "CCN FINANSE + AUDIO (17:51): Cyfrowy pieniądz, prawo niedzielne i Apokalipsa 13 — analiza Cezarego Rogowskiego o CBDC i wolności sumienia",
@@ -45,6 +46,109 @@ export const BREAKING_NEWS: string[] = [
 ];
 
 export const INITIAL_ARTICLES: Article[] = [
+  {
+    "id": "art-swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami",
+    "title": "Święta bez zadłużenia: siedem decyzji przed zakupami",
+    "slug": "swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami",
+    "seoTitle": "Święta bez zadłużenia: siedem decyzji przed zakupami",
+    "metaDescription": "Dane BIK z 30.11.2026 r., raport KRD, prawa konsumenta UOKiK i siedem biblijnych (UBG) oraz praktycznych decyzji na spokojny grudzień bez długu.",
+    "excerpt": "Na początku grudnia presja na szybkie i wystawne zakupy zderza się z twardymi realiami rynku kredytowego w Polsce. Opublikowane 30 listopada 2026 r. dane Biura Informacji Kredytowej pokazują blisko pięćdziesięcioprocentowy skok liczby kredytów ratalnych rok do roku, a wcześniejsze badanie Krajowego Rejestru Długów przypomina, że co czwarty Polak sięga po zewnętrzne finansowanie na organizację świąt. Zanim w sklepie lub aplikacji padnie decyzja o kliknięciu rat lub odroczonej płatności, warto zestawić aktualne fakty prawno-finansowe (stan na 1 grudnia 2026 r.) z biblijną mądrością o liczeniu kosztów (Łk 14:28; Prz 21:5 UBG) i podjąć siedem konkretnych decyzji chroniących domowy budżet.",
+    "content": [
+      "Na początku grudnia presja na szybkie i wystawne zakupy zderza się z twardymi realiami rynku kredytowego w Polsce. Opublikowane 30 listopada 2026 r. dane Biura Informacji Kredytowej pokazują blisko pięćdziesięcioprocentowy skok liczby kredytów ratalnych rok do roku, a wcześniejsze badanie Krajowego Rejestru Długów przypomina, że co czwarty Polak sięga po zewnętrzne finansowanie na organizację świąt. Zanim w sklepie lub aplikacji padnie decyzja o kliknięciu rat lub odroczonej płatności, warto zestawić aktualne fakty prawno-finansowe (stan na 1 grudnia 2026 r.) z biblijną mądrością o liczeniu kosztów (Łk 14:28; Prz 21:5 UBG) i podjąć siedem konkretnych decyzji chroniących domowy budżet.",
+      "1. GRUDNIOWY BILANS BEZ ZŁUDZEŃ: FAKTY Z DANYCH BIK I BADANIA KRD",
+      "Zamiast opierać grudniowe decyzje na reklamowych hasłach o łatwych ratach, spójrzmy najpierw na twarde liczby z najnowszej publikacji Biura Informacji Kredytowej z 30 listopada 2026 r. („Dane o rynku kredytowym w październiku 2026 r.”). W październiku 2026 r. banki i SKOK-i udzieliły o 48,6 procent więcej kredytów ratalnych niż w październiku 2025 r., przy wzroście ich łącznej wartości o 16,2 procent i średniej kwocie pojedynczego kredytu na poziomie 1 693 zł (spadek o 21,8 procent rok do roku). W ujęciu pierwszych dziesięciu miesięcy 2026 r. liczba kredytów ratalnych wzrosła o 36,2 procent rok do roku, co czyni je najszybciej rosnącym segmentem finansowania konsumpcji.",
+      "Ten sam komunikat BIK z 30 listopada 2026 r. odsłania dwa ważne mechanizmy, o których rzadko wspominają sklepowe banery. Po pierwsze, główny analityk Grupy BIK dr hab. Waldemar Rogowski wskazuje, że około 25 procent transakcji zawartych w formule odroczonych płatności („kup teraz, zapłać później”, BNPL) nie jest spłacanych w darmowym okresie bezodsetkowym i zostaje rozłożonych na klasyczne raty. Po drugie, w segmencie kredytów gotówkowych — gdzie średnia kwota w październiku 2026 r. osiągnęła 28 951 zł (+8,0 procent rok do roku) — niemal 60 procent wartości nowej sprzedaży stanowi konsolidacja wcześniejszych zobowiązań, a karty kredytowe zanotowały najwyższy poziom ryzyka spośród głównych produktów kredytowych.",
+      "Skąd bierze się przedświąteczne parcie na pożyczanie, pokazuje dobrze badanie „Święta na bogato” opublikowane przez Krajowy Rejestr Długów BIG S.A. 17 grudnia 2024 r. (warto uczciwie zaznaczyć rok tamtego sondażu). Według przywołanego raportu KRD 25 procent respondentów w Polsce zadłuża się, aby zorganizować wystawne Boże Narodzenie, w tym 6 procent przyznało, że robiło to wielokrotnie; 11 procent badanych prosiło o wsparcie finansowe rodzinę lub znajomych, 9 procent zaciągało pożyczki bankowe, a 5 procent opóźniało regulowanie bieżących rachunków. Z drugiej strony większość uczestników rynku zachowuje trzeźwość: 45 procent badanych deklarowało racjonalną kontrolę zakupów i cen, a 39 procent rygorystyczne pilnowanie budżetu.",
+      "Prezes Zarządu KRD Adam Łącki w komentarzu do tamtego badania podkreślił prostą zależność, która w grudniu 2026 r. pozostaje w pełni aktualna: problemem nie jest sama chęć uroczystego przeżycia świąt, lecz podejście „raz się żyje”, gdy wydatki odbywają się kosztem wielomiesięcznego zaciskania pasa w nowym roku. W pierwszych tygodniach po świętach na domowe finanse nakładają się przecież zwykłe rachunki za energię, ogrzewanie, żywność i dojazdy. Zanim więc wejdziemy w przedświąteczny ruch handlowy, warto znać także aktualne zasady prawa chroniące kupującego.",
+      "2. PRAWO PO STRONIE ROZSĄDKU: STAN PRAWNY W GRUDNIU 2026 ROKU (CCD2, UC171 I OMNIBUS)",
+      "W debacie publicznej pojawia się dziś wiele uproszczeń na temat nowych przepisów unijnych, dlatego należy precyzyjnie rozdzielić kalendarz europejski od obowiązującego prawa polskiego na początek grudnia 2026 r. Unijna dyrektywa Parlamentu Europejskiego i Rady (UE) 2023/2225 z 18 października 2023 r. w sprawie umów o kredyt konsumencki (tzw. dyrektywa CCD2) wyznaczyła państwom członkowskim termin transpozycji do 20 listopada 2025 r. i termin rozpoczęcia stosowania od 20 listopada 2026 r. Jej celem jest objęcie jednolitymi regułami także drobnych pożyczek oraz krótkoterminowych płatności odroczonych BNPL.",
+      "Jednak w Polsce prace legislacyjne nad nową ustawą o kredycie konsumenckim (rządowy projekt nr UC171 prowadzony przez Ministerstwo Sprawiedliwości w wykazie prac Rady Ministrów, z planowanym przyjęciem przez rząd w II kwartale 2027 r.) nie zostały jeszcze zakończone. W praktyce oznacza to, że w grudniu 2026 r. umowy kredytowe i pożyczkowe nadal podlegają obowiązującej Ustawie z dnia 12 maja 2011 r. o kredycie konsumenckim. Konsument nie może więc zakładać, że każda odroczona płatność w koszyku sklepowym podlega już docelowym rygorom CCD2.",
+      "Mimo trwających prac nad UC171 polskie prawo daje kupującemu konkretne narzędzia ochrony, o których przypomina Urząd Ochrony Konkurencji i Konsumentów (UOKiK). Przy każdej obniżce ceny — w sklepie stacjonarnym, internetowym i w reklamie — sprzedawca ma obowiązek podać obok ceny promocyjnej najniższą cenę tego towaru z ostatnich 30 dni przed wprowadzeniem obniżki (zasada dyrektywy Omnibus). Z kolei przy zawarciu umowy o kredyt konsumencki pożyczkodawca musi przekazać formularz informacyjny z Rzeczywistą Roczną Stopą Oprocentowania (RRSO), a konsument ma 14 dni kalendarzowych na odstąpienie od umowy bez podawania przyczyny oraz pełne prawo do wcześniejszej spłaty z proporcjonalnym rozliczeniem kosztów.",
+      "Niniejszy artykuł ma charakter informacyjno-edukacyjny i nie stanowi indywidualnej porady prawnej ani finansowej. Jeśli ktoś już zmaga się z nadmiernymi ratami lub sporem ze sprzedawcą albo instytucją pożyczkową, pierwszym krokiem nie powinno być zaciąganie kolejnej pożyczki na spłatę poprzedniej, lecz skorzystanie z bezpłatnego wsparcia. Konsumenci mogą dzwonić na infolinię konsumencką UOKiK (801 440 220 lub 222 66 76 76), zgłosić się do powiatowego lub miejskiego rzecznika konsumentów, a w sprawach bankowych i pożyczkowych skontaktować się z Rzecznikiem Finansowym (22 333 73 26).",
+      "3. ROZDZIELENIE FAKTÓW OD TEOLOGII: CO PISMO ŚWIĘTE MÓWI O LICZENIU KOSZTÓW I WOLNOŚCI OD DŁUGU (UBG)",
+      "Oddzielając ściśle opis danych rynkowych i prawa od refleksji wiary, przyjrzyjmy się temu, czego o gospodarowaniu dobrami naucza Pismo Święte w przekładzie Uwspółcześnionej Biblii Gdańskiej (UBG), w zgodzie z 28 Zasadami Wiary Kościoła Bożego (Sola Scriptura — Zasada 1; szafarstwo — Zasada 21; chrześcijańskie życie — Zasada 22; zbawienie z łaski — Zasada 10). Biblia nie nakazuje ascezy dla samej biedy ani nie potępia sprawiania radości bliskim. Z niezwykłym realizmem uczy jednak trzeźwego planowania, odpowiedzialności za zobowiązania oraz wolności serca od porównań.",
+      "Sam Pan Jezus w Ewangelii według św. Łukasza używa przykładu budżetowania jako obrazu roztropności: „Bo któż z was, chcąc zbudować wieżę, najpierw nie usiądzie i nie obliczy wydatków, czy mu wystarczy na ukończenie? Aby czasem, gdyby położył fundament, a nie mógłby ukończyć, wszyscy, którzy by to widzieli, nie zaczęli się z niego naśmiewać; Mówiąc: Ten człowiek zaczął budować, a nie zdołał ukończyć” (Łk 14:28–30 UBG). Grecki czasownik ψηφίζω (psēphizō, Strong G5585) oznaczał pierwotnie dokładne liczenie za pomocą kamyków rachunkowych, a rzeczownik δαπάνη (dapanē, Strong G1160) — realny koszt całego przedsięwzięcia. Chociaż głównym tematem tego fragmentu jest koszt uczniostwa, Chrystus odwołuje się do oczywistej zasady zdrowego rozsądku: zanim zaczniesz wydawać, usiądź i sprawdź, czy wystarczy ci na dokończenie bez wstydu i kłopotów.",
+      "Tę samą linię wyznaczają księgi mądrościowe Starego Testamentu. Król Salomon zestawia spokojną systematyczność z zakupowym pośpiechem: „Myśli pracowitego przynoszą pewny dostatek, a myśli każdego spieszącego się – niedostatek” (Prz 21:5 UBG; hebr. machszawah, Strong H4284 — przemyślany plan). Księga Przysłów dodaje jeszcze dwa trzeźwe zdania: „Bogaty panuje nad ubogimi, a ten, co pożycza, jest sługą tego, który mu pożycza” (Prz 22:7 UBG; hebr. eved, Strong H5650 — sługa, osoba zależna) oraz „Doglądaj pilnie swego dobytku i troszcz się o swe stada. Bo bogactwo nie trwa na wieki ani korona przez wszystkie pokolenia” (Prz 27:23–24 UBG; hebr. jada, Strong H3045 — znać dokładnie stan swoich zasobów).",
+      "W Nowym Testamencie apostoł Paweł podnosi poprzeczkę sumienia jeszcze wyraźniej: „Nikomu nie bądźcie nic winni oprócz wzajemnej miłości. Kto bowiem miłuje bliźniego, wypełnił prawo” (Rz 13:8 UBG; gr. opheilō, Strong G3784 — być dłużnym). Z kolei w Drugim Liście do Koryntian apostoł uwalnia wierzących od dawania pod presją otoczenia: „Każdy jak postanowił w swym sercu, tak niech zrobi, nie z żalem ani z przymusu, gdyż radosnego dawcę Bóg miłuje” (2 Kor 9:7 UBG; gr. proaireō, Strong G4255 — z góry postanowić, oraz hilaros, Strong G2431 — pogodny, wolny od napięcia). W Psalmie 37:21 (UBG) czytamy także o uczciwości wobec pożyczonego grosza: „Niegodziwy pożycza i nie zwraca, a sprawiedliwy lituje się i rozdaje” — prawdziwa hojność jest możliwa właśnie wtedy, gdy człowiek nie żyje na cudzy koszt.",
+      "Na koniec warto jasno odrzucić fałszywą „teologię sukcesu”: Pismo Święte nie obiecuje, że wiara automatycznie pomnoży stan konta przed świętami ani że pobożny człowiek nigdy nie doświadczy skromniejszego budżetu. Apostoł Paweł wyznaje realistycznie w Liście do Filipian: „Nie mówię tego z powodu niedostatku, bo nauczyłem się poprzestawać na tym, co mam... Wszystko mogę w Chrystusie, który mnie umacnia” (Flp 4:11, 13 UBG; gr. autarkēs, Strong G0842 — wewnętrzna niezależność serca zakotwiczona w Chrystusie), a w 1 Tm 6:6 (UBG) przypomina: „Wielkim zaś zyskiem jest pobożność wraz z poprzestawaniem na tym, co się ma”. Nasza wartość w oczach Boga opiera się wyłącznie na łasce Zbawiciela (Ef 2:8–10 UBG; gr. charis, Strong G5485 i dōron, Strong G1435), a nie na cenie wigilijnego stołu.",
+      "4. SIEDEM DECYZJI PRZED ZAKUPAMI: PRAKTYCZNY PLAN OCHRONY DOMOWEGO BUDŻETU",
+      "Świąteczne kłopoty finansowe rzadko wynikają z jednego dużego zakupu, a znacznie częściej z serii drobnych, nieprzemyślanych decyzji podjętych w pośpiechu. Aby grudzień pozostał czasem wdzięczności i rodzinnego spokoju zamiast początkiem spłacania zaległości w pierwszym kwartale nowego roku, przedstawiamy siedem konkretnych decyzji do podjęcia jeszcze przed pierwszym wyjściem do sklepu lub otwarciem koszyka w sieci:",
+      "Decyzja 1: Usiądź z kartką i policz pełny budżet przed pierwszym wydatkiem (Łk 14:28; Prz 27:23 UBG). Zapisz jedną łączną kwotę na cały grudzień — obejmującą osobno prezenty, stół, wyjazdy oraz paliwo lub bilety — z zastrzeżeniem, że w przykładach planowania należy dopasować sumę wyłącznie do realnej nadwyżki po opłaceniu czynszu, mediów i żywności.",
+      "Decyzja 2: Najpierw zabezpiecz styczeń, dopiero potem planuj święta. Zanim wydasz choćby złotówkę na dekoracje lub upominki, sprawdź terminy styczniowych opłat za ogrzewanie, prąd, ubezpieczenia czy szkołę dzieci; pieniądze przeznaczone na zimowe rachunki muszą pozostać nietykalne.",
+      "Decyzja 3: Wprowadź zasadę zero kredytu, zero karty kredytowej na raty i zero BNPL na konsumpcję świąteczną (Prz 22:7; Rz 13:8 UBG). Dane BIK z 30 listopada 2026 r. potwierdzają, że około jedna czwarta płatności odroczonych zamienia się w regularne raty, a karty kredytowe niosą dziś najwyższy wskaźnik ryzyka spłat; jeśli nie masz pełnej gotówki na koncie dzisiaj, odłóż zakup albo wybierz skromniejszy odpowiednik.",
+      "Decyzja 4: Sprawdzaj najniższą cenę z 30 dni (zasada Omnibus) i patrz na całkowity koszt, a nie na hasło „mała rata”. Przed kliknięciem „kup” zweryfikuj historię ceny u dwóch niezależnych sprzedawców oraz pamiętaj o 24-godzinnym lub 48-godzinnym ostudzeniu emocji przy każdym nieplanowanym produkcie z reklamy.",
+      "Decyzja 5: Zaproponuj rodzinie jawny limit prezentowy albo losowanie jednej osoby zamiast kupowania wszystkim po trochu (2 Kor 9:7 UBG). Krótka, życzliwa rozmowa z bliskimi na początku grudnia zdejmuje z każdego ciężar zgadywania i licytowania się na coraz droższe paczki.",
+      "Decyzja 6: Rozdziel dary serca od presji komercyjnego wizerunku (1 Tm 6:6–8 UBG). Pamiętaj, że skromny, przemyślany upominek, list z wdzięcznością lub wspólny czas przy stole mają znacznie większą trwałość niż gadżet kupiony pod wpływem świątecznego pośpiechu.",
+      "Decyzja 7: Jeżeli pod wpływem emocji już zawarłeś nieprzemyślaną umowę pożyczki lub kredytu ratalnego na zakupy, skorzystaj świadomie ze swojego prawa. Ustawa o kredycie konsumenckim daje 14 dni na odstąpienie od umowy (za zwrotem kapitału i odsetek wyłącznie za faktyczne dni korzystania z pieniędzy), a przy wątpliwościach skorzystaj z bezpłatnej pomocy rzecznika konsumentów zamiast brać kolejną pożyczkę.",
+      "5. GDY PRESJA OTOCZENIA MÓWI „WYDAJ WIĘCEJ”: JAK OBRONIĆ POKÓJ SUMIENIA",
+      "Najtrudniejszą barierą przed zakupami nie jest zwykle brak kalkulatora, lecz obawa przed oceną innych ludzi: co powiedzą dzieci, rodzice, teściowie czy znajomi, jeśli na stole będzie skromniej niż przed rokiem? To właśnie lęk przed opinią sprawia, że część rodzin sięga po pożyczki albo opóźnia bieżące rachunki, choć w głębi serca wie, że przekracza swoje możliwości. Tymczasem uczciwość wobec własnego domu wymaga odwagi, by nie udawać zasobności, której w danym sezonie nie ma.",
+      "Z perspektywy chrześcijańskiej skromniejsze, dobrze zaplanowane święta nie są porażką ani powodem do wstydu, lecz wyrazem wierności w małych rzeczach i troski o spokój najbliższych. Gdy w styczniu nie trzeba uciekać przed powiadomieniami z banku ani brać nadgodzin kosztem zdrowia i obecności w domu, cała rodzina zbiera cichy owoc mądrych decyzji podjętych na początku grudnia. Prawdziwe światło świąt nie płynie z wysokości paragonu, lecz z wdzięczności za dar Chrystusa, która uczy kochać ludzi zamiast używać rzeczy na pokaz.",
+      "Czy można przeżyć grudzień i Boże Narodzenie bez zadłużenia? Tak — pod warunkiem że decyzje zapadają przed wyjściem na zakupy, a nie po pojawieniu się wyprzedażowej reklamy w telefonie. Zestawienie twardych danych rynkowych BIK z 30 listopada 2026 r. (+48,6 procent r/r kredytów ratalnych oraz ok. 25 procent transakcji BNPL konwertowanych na raty), ostrzeżeń KRD i znajomości praw konsumenta (zasada 30 dni Omnibus, 14 dni na odstąpienie od kredytu oraz świadomość, że projekt UC171 ma wejść dopiero w 2027 r.) z biblijnym wezwaniem do liczenia kosztów (Łk 14:28; Prz 21:5; Prz 22:7; Rz 13:8; 2 Kor 9:7 UBG) daje siedem prostych barier ochronnych. Najcenniejszym prezentem, jaki możesz podarować swoim bliskim w tym roku, jest dom wolny od styczniowego lęku przed ratami.",
+      "Jeszcze dziś wieczorem usiądź z kalendarzem i kartką, zapisz siedem decyzji przed grudniowymi zakupami i porozmawiaj spokojnie z domownikami o wspólnym, bezpiecznym limicie wydatków. Jeśli chcesz zgłębić wszystkie zacytowane fragmenty Pisma Świętego w pełnym kontekście przekładu UBG wraz ze słownikiem Stronga, otwórz MojaBiblia CC na PolskieRadio.cc (https://polskieradio.cc/mojabiblia) i prześlij ten artykuł osobie, której pomoże on uchronić budżet przed świątecznym długiem. Możesz też powierzyć swoje finanse Bogu w krótkiej modlitwie:\n\n„Panie Boże, Dawco wszelkiego dobrego daru, dziękuję Ci za wszystko, co powierzyłeś naszemu domowi w mijającym roku. Naucz mnie przed grudniowymi zakupami spokojnie policzyć koszty, oprzeć się pośpiechowi reklam i powiedzieć uczciwe „nie” zadłużeniu na pokaz. Daj naszemu domowi pokój płynący z wdzięczności za łaskę w Jezusie Chrystusie oraz hojność wolną od przymusu i lęku o jutro. Amen.”"
+    ],
+    "category": "dlugi",
+    "categoryLabel": "CCN Finanse & Wiara",
+    "author": AUTHORS.cezary,
+    "publishedAt": "2026-12-07T08:00:00+01:00",
+    "dateFormatted": "7 grudnia 2026",
+    "imageUrl": "/images/finanse/art-swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami.jpg",
+    "imageAlt": "Drewniany stół z otwartym notatnikiem budżetowym, piórem, zamkniętym portfelem, herbatą, skromnym prezentem i Pismem Świętym.",
+    "imageCaption": "Ilustracja AI (poglądowa, nieprzedstawiająca konkretnego wydarzenia): Spokojny grudniowy wieczór przy drewnianym stole — otwarty notatnik do planowania budżetu z piórem, zamknięty skórzany portfel, kubek ciepłej herbaty, skromny upominek w szarym papierze ze sznurkiem oraz Pismo Święte jako symbol świąt wolnych od presji zadłużenia.",
+    "readTimeMinutes": 8,
+    "isHero": true,
+    "isPopular": true,
+    "popularRank": 1,
+    "series": "CCN Finanse & Wiara",
+    "tags": [
+      "Święta bez zadłużenia",
+      "Budżet domowy",
+      "BIK",
+      "Szafarstwo",
+      "Biblia UBG",
+      "Cezary Rogowski",
+      "CCN Finanse"
+    ],
+    "scriptureReference": {
+      "verse": "Łk 14:28–30; Prz 22:7; Rz 13:8; Flp 4:11–13",
+      "text": "Któż z was, chcąc zbudować wieżę, najpierw nie usiądzie i nie obliczy wydatków, czy mu wystarczy na ukończenie?"
+    },
+    "sources": [
+      {
+        "label": "Biuro Informacji Kredytowej (BIK) — „Dane o rynku kredytowym w październiku 2026 r.” (komunikat z 30 listopada 2026 r.: +48,6% r/r liczby kredytów ratalnych przy średniej 1 693 zł; +0,6% liczby i +8,7% wartości kredytów gotówkowych przy średniej 28 951 zł i ~60% konsolidacji; ok. 25% konwersji BNPL na raty; karty kredytowe z najwyższym ryzykiem)",
+        "url": "https://media.bik.pl/informacje-prasowe/880739/ip_bik_dane-o-rynku-kredytowym-w-pazdzierniku-2026-r-_30-11-20269558774"
+      },
+      {
+        "label": "Krajowy Rejestr Długów BIG S.A. (KRD) — badanie „Święta na bogato” w komunikacie „Święta jakby luksusowe – co 4. Polak zadłuża się na Boże Narodzenie” (17 grudnia 2024 r.: 25% zadłużających się na święta, 11% wsparcie rodziny, 9% pożyczki bankowe, 5% opóźnianie rachunków, 45% racjonalna kontrola wydatków, 39% ścisły budżet, wypowiedź prezesa Adama Łąckiego)",
+        "url": "https://krd.pl/centrum-prasowe/informacje-prasowe/2024/swieta-jakby-luksusowe-co-4-polak-zadluza-sie-na-boze-narodzenie"
+      },
+      {
+        "label": "Urząd Ochrony Konkurencji i Konsumentów (UOKiK) — „Informacje o obniżkach cen” (obowiązek podania najniższej ceny z 30 dni przed obniżką — dyrektywa Omnibus) oraz „Pomoc dla konsumentów” (infolinia 801 440 220 / 222 66 76 76, rzecznicy konsumentów, Rzecznik Finansowy 22 333 73 26)",
+        "url": "https://prawakonsumenta.uokik.gov.pl/prawo-do-informacji/informacje-o-obnizkach-cen/"
+      },
+      {
+        "label": "Urząd Ochrony Konkurencji i Konsumentów (UOKiK) — Portal Pomocy dla Konsumentów i dane bezpłatnego wsparcia prawnego",
+        "url": "https://prawakonsumenta.uokik.gov.pl/pomoc-dla-konsumentow/"
+      },
+      {
+        "label": "Kancelaria Prezesa Rady Ministrów / Ministerstwo Sprawiedliwości — Wykaz prac legislacyjnych i programowych Rady Ministrów: Projekt ustawy o kredycie konsumenckim oraz o zmianie niektórych innych ustaw (nr UC171, planowane przyjęcie przez RM: II kwartał 2027 r.) oraz status wdrożenia Dyrektywy UE 2023/2225 (CCD2) obok obowiązującej Ustawy z dnia 12 maja 2011 r. o kredycie konsumenckim",
+        "url": "https://www.gov.pl/web/premier/projekt-ustawy-o-kredycie-konsumenckim-oraz-o-zmianie-niektorych-innych-ustaw2"
+      },
+      {
+        "label": "Uwspółcześniona Biblia Gdańska (UBG) — Ewangelia według św. Łukasza 14:28–30; Księga Przypowieści Salomona 21:5; 22:7; 27:23–24; Księga Psalmów 37:21; List do Rzymian 13:8; 2 List do Koryntian 9:7; List do Filipian 4:11–13; 1 List do Tymoteusza 6:6–10; List do Efezjan 2:8–10",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "Strong’s Hebrew & Greek Concordance (słownik interlinearny MojaBiblia CC na PolskieRadio.cc) — G5585 (psēphizō), G1160 (dapanē), G3784 (opheilō), G4255 (proaireō), G2431 (hilaros), G0842 (autarkēs), G5485 (charis), G1435 (dōron), H4284 (machszawah), H5650 (eved), H3045 (jada)",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "28 Zasad Wiary Kościoła Bożego — Zasady 1 (Pismo Święte jedynym autorytetem), 10 (Zbawienie z łaski przez wiarę), 21 (Szafarstwo) oraz 22 (Chrześcijańskie życie)",
+        "url": "https://polskieradio.cc"
+      }
+    ],
+    "primaryPortalUrl": "https://polskieradio.cc/finanse/swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami",
+    "primaryPortalLabel": "CCN Finanse"
+  },
   {
     "id": "art-fundusz-sprawiedliwosci-ktorego-nie-znasz",
     "title": "Fundusz Sprawiedliwości, którego nie znasz. Kto zapłacił za Twój dług wobec Boga?",
@@ -153,7 +257,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "imageUrl": "/images/finanse/art-jak-przygotowac-domowy-budzet-na-grudzien-bez-kredytu.jpg",
     "imageCaption": "Ilustracja redakcyjna: Spokojne planowanie domowego budżetu przy filiżance herbaty, kalkulatorze i otwartym Piśmie Świętym — wolność od grudniowego pośpiechu i długów (ilustracja poglądowa wygenerowana na potrzeby publikacji edukacyjnej).",
     "readTimeMinutes": 11,
-    "isHero": true,
+    "isHero": false,
     "isPopular": true,
     "popularRank": 1,
     "tags": [
@@ -297,7 +401,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "imageUrl": "/images/news/mlody-inwestor-chrzescijanski-zloto-nieruchomosci-nawyki.png",
     "imageCaption": "Ilustracja redakcyjna: Młody człowiek planuje finanse przy Biblii, złocie i modelu domu (ilustracja poglądowa wygenerowana na potrzeby publikacji edukacyjnej).",
     "readTimeMinutes": 18,
-    "isHero": true,
+    "isHero": false,
     "isPopular": true,
     "popularRank": 1,
     "tags": ["Inwestycje","Złoto","Nieruchomości","Budżet Domowy","Szafarstwo","Wolność Finansowa","Model Dwóch Nóg","Przysłowia Salomona","Cezary Rogowski","CCN Finanse"],
@@ -323,7 +427,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "imageUrl": "/images/news/art-cbdc-prawo-niedzielne-apokalipsa-13.jpg",
     "imageCaption": "Ilustracja redakcyjna: Otwarta Biblia obok tradycyjnego pieniądza i cyfrowego systemu transakcyjnego — pytanie o granice kontroli finansowej i wolność sumienia (ilustracja poglądowa wygenerowana z pomocą AI).",
     "readTimeMinutes": 9,
-    "isHero": true,
+    "isHero": false,
     "isPopular": true,
     "popularRank": 1,
     "tags": [

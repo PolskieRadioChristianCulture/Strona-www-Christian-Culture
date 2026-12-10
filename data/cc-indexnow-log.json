@@ -1,6 +1,27 @@
 {
   "entries": [
     {
+      "timestamp": "2026-12-10T10:46:08.459Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMITTED",
+      "httpStatus": 200,
+      "urlCount": 4,
+      "maskedKey": "cc77...8e"
+    },
+    {
+      "timestamp": "2026-12-10T10:46:07.879Z",
+      "level": "INFO",
+      "event": "INDEXNOW_ENQUEUED",
+      "count": 25,
+      "sampleUrls": [
+        "https://polskieradio.cc/finanse/cbdc-prawo-niedzielne-apokalipsa-13",
+        "https://polskieradio.cc/finanse",
+        "https://polskieradio.cc/news/wolnosc-sumienia-nie-jest-przywilejem-wiekszosci-biblia-a-prawa-czlowieka",
+        "https://polskieradio.cc/finanse/swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami",
+        "https://polskieradio.cc/historia/swiety-mikolaj-kontra-reklama-skad-wziela-sie-tradycja-prezentow"
+      ]
+    },
+    {
       "timestamp": "2026-12-10T08:27:35.882Z",
       "level": "INFO",
       "event": "INDEXNOW_SUBMIT_SUCCESS",

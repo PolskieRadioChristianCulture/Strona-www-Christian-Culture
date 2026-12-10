@@ -1,13 +1,13 @@
 {
   "standardVersion": "CCN Global SEO & AI Search 2026 v1.0",
-  "generatedAt": "2026-12-10T08:27:33.863Z",
+  "generatedAt": "2026-12-10T10:46:08.463Z",
   "zeroFakeDataPolicy": true,
   "counts": {
-    "totalValidatedUrls": 117,
-    "validUrls": 117,
+    "totalValidatedUrls": 121,
+    "validUrls": 121,
     "invalidUrls": 0,
-    "newsArticlesCount": 111,
-    "googleNews48hCount": 65,
+    "newsArticlesCount": 115,
+    "googleNews48hCount": 69,
     "akademiaUrlsCount": 102,
     "bibliaUrlsCount": 7,
     "muzykaUrlsCount": 9,
@@ -31,25 +31,25 @@
     {
       "path": "/feed.xml",
       "exists": true,
-      "sizeBytes": 25922,
+      "sizeBytes": 26078,
       "status": "OK"
     },
     {
       "path": "/news/feed.xml",
       "exists": true,
-      "sizeBytes": 34632,
+      "sizeBytes": 35823,
       "status": "OK"
     },
     {
       "path": "/sitemaps/news.xml",
       "exists": true,
-      "sizeBytes": 52340,
+      "sizeBytes": 54307,
       "status": "OK"
     },
     {
       "path": "/sitemaps/news-google.xml",
       "exists": true,
-      "sizeBytes": 51679,
+      "sizeBytes": 54716,
       "status": "OK"
     },
     {
@@ -92,9 +92,9 @@
   "indexNow": {
     "keyConfigured": true,
     "keyNote": "Skonfigurowany (cc77...8e)",
-    "totalQueued": 72,
+    "totalQueued": 76,
     "pendingCount": 0,
-    "submittedCount": 72,
+    "submittedCount": 76,
     "failedCount": 0,
     "recentItems": [
       {
@@ -291,7 +291,7 @@
         "url": "https://polskieradio.cc/edukacja/tragedia-szkola-wyszkow-przemoc-biblia",
         "section": "edukacja",
         "publishedAt": "2026-10-17T08:15:00Z",
-        "queuedAt": "2026-12-10T08:27:33.853Z",
+        "queuedAt": "2026-12-10T10:46:07.876Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -310,7 +310,7 @@
         "url": "https://polskieradio.cc/rodzina/tragedia-szkola-wyszkow-przemoc-biblia",
         "section": "rodzina",
         "publishedAt": "2026-10-17T08:15:00Z",
-        "queuedAt": "2026-12-10T08:27:33.853Z",
+        "queuedAt": "2026-12-10T10:46:07.876Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -329,7 +329,7 @@
         "url": "https://polskieradio.cc/misje/wojna-ukraina-jezus-pokoj-znaki-czasow",
         "section": "misje",
         "publishedAt": "2026-10-17T08:00:00Z",
-        "queuedAt": "2026-12-10T08:27:33.853Z",
+        "queuedAt": "2026-12-10T10:46:07.876Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -348,7 +348,7 @@
         "url": "https://polskieradio.cc/spoleczenstwo/wojna-ukraina-jezus-pokoj-znaki-czasow",
         "section": "spoleczenstwo",
         "publishedAt": "2026-10-17T08:00:00Z",
-        "queuedAt": "2026-12-10T08:27:33.853Z",
+        "queuedAt": "2026-12-10T10:46:07.876Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -367,7 +367,7 @@
         "url": "https://polskieradio.cc/akademia/dzien-17",
         "section": "akademia",
         "publishedAt": "2026-10-17T04:00:00Z",
-        "queuedAt": "2026-12-10T08:27:33.853Z",
+        "queuedAt": "2026-12-10T10:46:07.876Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -382,11 +382,7 @@
         },
         "status": "SUBMITTED"
       }
-    ],
-    "keyMasked": "cc777b...c28e",
-    "totalIndexedUrls": 541,
-    "lastSubmittedCount": 541,
-    "lastSubmittedAt": "2026-12-10T08:27:35.884Z"
+    ]
   },
   "externalWebmasterTools": {
     "googleSearchConsole": {
@@ -402,6 +398,38 @@
   },
   "alerts": [],
   "sampleValidatedPages": [
+    {
+      "file": "news/wolnosc-sumienia-nie-jest-przywilejem-wiekszosci-biblia-a-prawa-czlowieka.html",
+      "canonicalUrl": "https://polskieradio.cc/news/wolnosc-sumienia-nie-jest-przywilejem-wiekszosci-biblia-a-prawa-czlowieka",
+      "section": "news",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "news/swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami.html",
+      "canonicalUrl": "https://polskieradio.cc/finanse/swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami",
+      "section": "news",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "news/swiety-mikolaj-kontra-reklama-skad-wziela-sie-tradycja-prezentow.html",
+      "canonicalUrl": "https://polskieradio.cc/historia/swiety-mikolaj-kontra-reklama-skad-wziela-sie-tradycja-prezentow",
+      "section": "news",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "news/nie-jestes-mniej-wartosciowy-godnosc-czlowieka-wedlug-jezusa.html",
+      "canonicalUrl": "https://polskieradio.cc/news/nie-jestes-mniej-wartosciowy-godnosc-czlowieka-wedlug-jezusa",
+      "section": "news",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
     {
       "file": "news/perfekcyjny-dom-wyczerpana-rodzina-kto-zaplaci-za-nasz-idealny-grudzien.html",
       "canonicalUrl": "https://polskieradio.cc/news/perfekcyjny-dom-wyczerpana-rodzina-kto-zaplaci-za-nasz-idealny-grudzien",
@@ -569,39 +597,6 @@
       "valid": true,
       "errors": [],
       "warnings": []
-    },
-    {
-      "file": "news/czy-jezus-naprawde-byl-bogiem-biblijne-dowody.html",
-      "canonicalUrl": "https://polskieradio.cc/biblia/czy-jezus-naprawde-byl-bogiem-biblijne-dowody",
-      "section": "news",
-      "valid": true,
-      "errors": [],
-      "warnings": []
-    },
-    {
-      "file": "news/co-z-tym-michalem-czy-archaniol-michal-to-jezus-chrystus.html",
-      "canonicalUrl": "https://polskieradio.cc/biblia/co-z-tym-michalem-czy-archaniol-michal-to-jezus-chrystus",
-      "section": "news",
-      "valid": true,
-      "errors": [],
-      "warnings": []
-    },
-    {
-      "file": "news/dobroc-nie-jest-slaboscia-7-decyzji-ktore-zmieniaja-relacje.html",
-      "canonicalUrl": "https://polskieradio.cc/news/dobroc-nie-jest-slaboscia-7-decyzji-ktore-zmieniaja-relacje",
-      "section": "news",
-      "valid": true,
-      "errors": [],
-      "warnings": []
-    },
-    {
-      "file": "news/11-listopada-2026-polska-wolna-biblijny-patriotyzm.html",
-      "canonicalUrl": "https://polskieradio.cc/news",
-      "section": "news",
-      "valid": true,
-      "errors": [],
-      "warnings": []
     }
-  ],
-  "lastInstantIndexingAt": "2026-12-10T08:27:35.884Z"
+  ]
 }
