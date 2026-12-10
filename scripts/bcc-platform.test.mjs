@@ -113,7 +113,8 @@ test('BCC Public HTML & Security Invariants: indexable + unreviewed label per pk
 
   for (const rel of ['index.html', 'jana/index.html', 'jana/1/index.html', 'jana/5/index.html', 'jana/1/tekst/index.html']) {
     const html = fs.readFileSync(path.join(BCC_DIR, rel), 'utf8');
-    assert.match(html, /Wersja robocza, bez niezależnej recenzji/, `Expected Constitution pkt 25 status label in ${rel}`);
+    assert.doesNotMatch(html, /Wersja robocza, bez niezależnej recenzji/, `Unexpected technical draft banner in ${rel}`);
+    assert.doesNotMatch(html, /Wersja v\d+\.\d+\.\d+/, `Unexpected technical version badge in ${rel}`);
   }
 
   const szukaj = fs.readFileSync(path.join(ROOT, 'szukaj', 'catalog.json'), 'utf8');
@@ -319,10 +320,16 @@ test('BCC Playwright Etap 3 Artistic Mastering Audit (1440, 1920, 1024, 768, 390
     await page.click('#bccFocusExitBtn');
     assert.equal(await page.evaluate(() => document.body.classList.contains('bcc-fullscreen')), false);
 
-    // Scroll to end of chapter -> reveals post-read patronage
+    // Scroll to end of chapter -> reveals post-read patronage & verify all 6 action buttons sit on a single row on desktop
     await page.locator('#bccChapterEndSentinel').scrollIntoViewIfNeeded();
     await page.waitForTimeout(200);
     assert.equal(await page.evaluate(() => document.querySelector('#misja.bcc-mission-postread')?.classList.contains('is-revealed')), true, 'Patronage must reveal after reaching end of chapter');
+    const actionRowsDesktop = await page.evaluate(() => {
+      const tops = [...document.querySelectorAll('#misja .bcc-actions > *')].map((el) => Math.round(el.getBoundingClientRect().top));
+      return { count: tops.length, uniqueTops: [...new Set(tops)] };
+    });
+    assert.equal(actionRowsDesktop.count, 6);
+    assert.equal(actionRowsDesktop.uniqueTops.length, 1, `Expected all 6 desktop buttons on 1 row, got tops: ${actionRowsDesktop.uniqueTops.join(', ')}`);
 
     // Exports modal, ElevenReader modal, Share modal
     await page.click('#bccOpenExportsModalBtn');

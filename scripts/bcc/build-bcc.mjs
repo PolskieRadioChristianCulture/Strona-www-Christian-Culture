@@ -49,7 +49,7 @@ const GA4_SNIPPET = `  <script async src="https://www.googletagmanager.com/gtag/
     gtag('config','G-Y4EFTVBPE3',(function(){try{var s=location.search,k='cc_team';if(/[?&]cc_team=1/.test(s))localStorage.setItem(k,'1');if(/[?&]cc_team=0/.test(s))localStorage.removeItem(k);if(localStorage.getItem(k)==='1'||/[?&]in_mcr=1/.test(s)||window.obsstudio)return{traffic_type:'internal'}}catch(e){}return{}})());
   </script><script src="/js/cc-analytics.js?v=20261026_1" defer></script>`;
 
-const BOOK_SVG = `<picture class="bcc-bookart-wrap"><source srcset="/biblia-christian-culture/assets/images/bcc-makieta-3d.webp?v=20261210_5" type="image/webp" /><img class="bcc-bookart" src="/biblia-christian-culture/assets/images/bcc-makieta-3d.jpg?v=20261210_5" alt="Biblia Christian Culture — oficjalna makieta 3D w skórzanej oprawie" width="1024" height="1024" style="width:100%;height:auto" decoding="async" fetchpriority="high" /></picture>`;
+const BOOK_SVG = `<picture class="bcc-bookart-wrap"><source srcset="/biblia-christian-culture/assets/images/bcc-makieta-3d.webp?v=20261210_6" type="image/webp" /><img class="bcc-bookart" src="/biblia-christian-culture/assets/images/bcc-makieta-3d.png?v=20261210_6" alt="Biblia Christian Culture — oficjalna makieta 3D w skórzanej oprawie" width="1200" height="1200" style="width:100%;height:auto" decoding="async" fetchpriority="high" /></picture>`;
 
 function renderHead({ title, description, canonicalPath, robots, jsonLd }) {
   const canonicalUrl = `${CANON_BASE}${canonicalPath}`;
@@ -89,7 +89,7 @@ function renderHead({ title, description, canonicalPath, robots, jsonLd }) {
 ${GA4_SNIPPET}
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
-  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261210_5" />
+  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261210_6" />
   <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261210_1"></script>
 </head>`;
 }
@@ -253,10 +253,10 @@ function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFi
       <button type="button" class="bcc-btn" id="bccMissionElevenBtn">ElevenReader</button>
     </div>
     <div class="bcc-qr-strip">
-      <a href="/biblia-christian-culture/assets/images/bcc-qr.png?v=20261210_3" download="biblia-christian-culture-qr.png" aria-label="Pobierz oficjalny kod QR do Biblii Christian Culture">
+      <a href="/biblia-christian-culture/assets/images/bcc-qr.png?v=20261210_6" download="biblia-christian-culture-qr.png" aria-label="Pobierz oficjalny kod QR do Biblii Christian Culture">
         <picture>
-          <source srcset="/biblia-christian-culture/assets/images/bcc-qr.webp?v=20261210_3" type="image/webp" />
-          <img class="bcc-qr-img" src="/biblia-christian-culture/assets/images/bcc-qr.jpg?v=20261210_3" alt="Kod QR do strony Biblia Christian Culture" width="84" height="84" loading="lazy" />
+          <source srcset="/biblia-christian-culture/assets/images/bcc-qr.webp?v=20261210_6" type="image/webp" />
+          <img class="bcc-qr-img" src="/biblia-christian-culture/assets/images/bcc-qr.png?v=20261210_6" alt="Kod QR do strony Biblia Christian Culture" width="84" height="84" loading="lazy" />
         </picture>
       </a>
       <div style="font-size:13px;line-height:1.45;">
@@ -461,7 +461,7 @@ function buildLandingPage({ booksCatalog, jhnChapters, jhn1, manifestFiles, robo
       <div class="bcc-fade-in">
         <div class="bcc-eyebrow">Przekład z języków oryginalnych</div>
         <h1>${heroHeadingHtml}</h1>
-        <p class="bcc-hero-sub">Ewangelia według Jana 1:1 · ${esc(getChapterStatusLabel(jhn1))}</p>
+        <p class="bcc-hero-sub">Ewangelia według Jana 1:1</p>
         <div class="bcc-hero-actions">
           <a class="bcc-hero-cta" id="bccPrimaryCta" href="/biblia-christian-culture/jana/1/">Otwórz Biblię &nbsp;→</a>
         </div>
@@ -544,7 +544,7 @@ ${renderQuietTopbar({ bookLabel: 'Ewangelia Jana', isReader: false, revision: jh
       <div style="flex:1 1 280px;">
         <div class="bcc-eyebrow">Nowy Testament</div>
         <h1>Ewangelia według Jana</h1>
-        <p class="bcc-status-note">Dostępny zakres: <strong>Rozdziały 1–${maxReady} (${totalReadyVerses} wersetów)</strong> · ${esc(getChapterStatusLabel(jhn1))}.</p>
+        <p class="bcc-status-note">Dostępny zakres: <strong>Rozdziały 1–${maxReady} (${totalReadyVerses} wersetów)</strong>.</p>
         <div style="margin:20px 0 0;display:flex;flex-wrap:wrap;gap:10px;">
           <a class="bcc-btn bcc-btn-primary" href="/biblia-christian-culture/jana/1/">Czytaj Rozdział pierwszy →</a>
           <a class="bcc-btn" href="/biblia-christian-culture/jana/${maxReady}/">Najnowszy: Rozdział ${maxReady} →</a>
@@ -625,7 +625,7 @@ function buildChapterPage({ booksCatalog, jhnChapters, ch, prevCh, nextCh, manif
     .join('\n          ');
 
   const studyHtml = `
-    <p class="bcc-status-note" style="margin-bottom:18px;">Warstwa badawcza i warianty dla kluczowych pojęć (wyraźnie oddzielone od tekstu przekładu; stan: zweryfikowane z oryginału, oczekują na decyzję L0).</p>
+    <p class="bcc-status-note" style="margin-bottom:18px;">Warstwa badawcza i warianty dla kluczowych pojęć (wyraźnie oddzielone od tekstu przekładu).</p>
     ${ch.studyNotes
       .map(
         (s) => `<article class="bcc-entry-block">
@@ -691,7 +691,7 @@ ${renderQuietTopbar({ bookLabel: `Ewangelia Jana / ${ch.chapter}`, isReader: tru
       <header class="bcc-chapter-head">
         <div class="bcc-eyebrow">Ewangelia według Jana</div>
         <h1>${esc(chTitle)}</h1>
-        <p class="bcc-status-note">Wersja v${esc(ch.revision)} · ${esc(getChapterStatusLabel(ch))} · <a href="/biblia-christian-culture/jana/${ch.chapter}/tekst/">Czysty tekst do czytników</a></p>
+        <p class="bcc-status-note"><a href="/biblia-christian-culture/jana/${ch.chapter}/tekst/">Czysty tekst do czytników</a></p>
       </header>
 
       <div class="bcc-audio-bar" id="bccAudioBar" hidden>
@@ -750,10 +750,10 @@ ${renderQuietTopbar({ bookLabel: `Ewangelia Jana / ${ch.chapter}`, isReader: tru
             </div>
           </div>
           <div class="bcc-proposal-panel" id="bccProposalPanel" hidden>
-            <p class="bcc-status-note" style="margin:0 0 10px;">Alternatywy społeczności są oddzielone od tekstu BCC i nie stanowią natchnionego Pisma. Publicznie pojawiają się po zatwierdzeniu przez redakcję L0.</p>
+            <p class="bcc-status-note" style="margin:0 0 10px;">Alternatywy społeczności są oddzielone od tekstu BCC i nie stanowią natchnionego Pisma. Publicznie pojawiają się po zatwierdzeniu przez redakcję.</p>
             <div id="bccVerseAlternativesList" class="bcc-alt-list"></div>
             <div id="bccProposalAuthGate" class="bcc-alt-card">
-              <p class="bcc-status-note" style="margin:0 0 10px;">Zaloguj się w Lumina, aby zaproponować własną wersję wersetu do przeglądu L0.</p>
+              <p class="bcc-status-note" style="margin:0 0 10px;">Zaloguj się w Lumina, aby zaproponować własną wersję wersetu do przeglądu redakcyjnego.</p>
               <a class="bcc-btn bcc-btn-primary" id="bccProposalLoginLink" href="/lumina-login">Zaloguj się w Lumina →</a>
             </div>
             <form id="bccProposalForm" hidden style="display:grid;gap:10px;">
@@ -766,9 +766,9 @@ ${renderQuietTopbar({ bookLabel: `Ewangelia Jana / ${ch.chapter}`, isReader: tru
               </label>
               <label style="display:flex;gap:8px;align-items:center;font-size:13px;min-height:44px;">
                 <input type="checkbox" id="bccProposalConfirm" />
-                <span>Rozumiem, że propozycja czytelnika jest wyłącznie głosem społeczności do moderacji L0, a nie tekstem Biblii BCC.</span>
+                <span>Rozumiem, że propozycja czytelnika jest wyłącznie głosem społeczności do moderacji redakcyjnej, a nie tekstem Biblii BCC.</span>
               </label>
-              <button type="submit" class="bcc-btn bcc-btn-primary" id="bccProposalSubmitBtn" style="justify-self:start;">Wyślij propozycję do moderacji L0</button>
+              <button type="submit" class="bcc-btn bcc-btn-primary" id="bccProposalSubmitBtn" style="justify-self:start;">Wyślij propozycję do moderacji</button>
             </form>
             <p id="bccProposalStatus" class="bcc-status-msg" role="status" aria-live="polite"></p>
           </div>
@@ -781,7 +781,7 @@ ${renderQuietTopbar({ bookLabel: `Ewangelia Jana / ${ch.chapter}`, isReader: tru
       </section>
 
       <section id="panel-oryginal" class="bcc-layer-flow" role="tabpanel" aria-labelledby="tab-oryginal" hidden>
-        <p class="bcc-status-note" style="margin-bottom:16px;">Tekst grecki (LTR), transliteracja i glos dosłowny ze zweryfikowanego korpusu SBLGNT / STEPBible (oczekuje na końcowe zatwierdzenie L0).</p>
+        <p class="bcc-status-note" style="margin-bottom:16px;">Tekst grecki (LTR), transliteracja i glos dosłowny ze zweryfikowanego korpusu SBLGNT / STEPBible.</p>
         ${origHtml}
       </section>
 
@@ -852,7 +852,7 @@ function buildChapterCleanTextPage({ ch, robots }) {
 <body>
   <header>
     <h1>Ewangelia według Jana — ${esc(chTitle)}</h1>
-    <p class="meta">Biblia Christian Culture (BCC) · Wersja v${esc(ch.revision)} · ${esc(getChapterStatusLabel(ch))}</p>
+    <p class="meta">Biblia Christian Culture (BCC)</p>
     <p class="meta"><a href="/biblia-christian-culture/jana/${ch.chapter}/">Otwórz czytnik interaktywny</a></p>
   </header>
   <main>

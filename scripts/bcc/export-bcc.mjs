@@ -361,7 +361,12 @@ function renderFrontPagesHtml({ format, book, profile, scopeLabel, rev, statusLa
       ? fs.readFileSync(OFFICIAL_LOGO_JPG).toString('base64')
       : '';
   const logoMime = fs.existsSync(OFFICIAL_LOGO_PNG) ? 'image/png' : 'image/jpeg';
-  const qrB64 = fs.existsSync(OFFICIAL_QR_JPG) ? fs.readFileSync(OFFICIAL_QR_JPG).toString('base64') : '';
+  const qrB64 = fs.existsSync(OFFICIAL_QR_PNG)
+    ? fs.readFileSync(OFFICIAL_QR_PNG).toString('base64')
+    : fs.existsSync(OFFICIAL_QR_JPG)
+      ? fs.readFileSync(OFFICIAL_QR_JPG).toString('base64')
+      : '';
+  const qrMime = fs.existsSync(OFFICIAL_QR_PNG) ? 'image/png' : 'image/jpeg';
 
   return `<!DOCTYPE html>
 <html lang="pl">
@@ -594,7 +599,7 @@ html, body {
             <div>Strona główna i aktualizacje: <strong style="color:#E7C983;">${esc(canonicalUrl)}</strong></div>
             <div>Podstawa tekstualna: WLC / OSHB (ST) oraz SBLGNT / STEPBible (NT). Wybór licencji końcowej w trakcie decyzji L0 (NOTICE).</div>
           </div>
-          ${qrB64 ? `<div class="qr-box"><img src="data:image/jpeg;base64,${qrB64}" alt="Kod QR do strony Biblia Christian Culture" /><span>Zeskanuj QR</span></div>` : ''}
+          ${qrB64 ? `<div class="qr-box"><img src="data:${qrMime};base64,${qrB64}" alt="Kod QR do strony Biblia Christian Culture" /><span>Zeskanuj QR</span></div>` : ''}
         </div>
       </div>
     </div>
