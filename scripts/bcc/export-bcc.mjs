@@ -8,12 +8,12 @@ import { fileURLToPath } from 'node:url';
 import { loadBccData, runBccValidation } from './validate-bcc.mjs';
 
 const require = createRequire(import.meta.url);
-const sharp = require('sharp');
 const { chromium } = require('playwright');
 const { PDFDocument } = require('pdf-lib');
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const OUT_EXPORTS_DIR = path.join(ROOT, 'biblia-christian-culture', 'exports');
+const OFFICIAL_COVER_PNG = path.join(ROOT, 'biblia-christian-culture', 'assets', 'images', 'bcc-okladka.png');
 const FONTS_DIR = path.join(ROOT, 'biblia-christian-culture', 'assets', 'fonts');
 const CANON_BASE = 'https://polskieradio.cc/biblia-christian-culture';
 const SCRATCH_EPUBCHECK_ROOT = 'C:\\Users\\czark\\.gemini\\antigravity\\brain\\db144fde-c11f-407d-ac06-6b4bec418097\\scratch\\tools\\epubcheck';
@@ -139,6 +139,10 @@ function inlineFontsCss() {
 }
 
 async function generateCoverPngBuffer({ title, subtitle, scopeLabel, revision, statusLabel }) {
+  if (fs.existsSync(OFFICIAL_COVER_PNG)) {
+    return fs.readFileSync(OFFICIAL_COVER_PNG);
+  }
+  const sharp = require('sharp');
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200">
     <rect width="800" height="1200" fill="#101519"/>
     <rect x="44" y="44" width="712" height="1112" fill="none" stroke="#A77D48" stroke-width="2"/>

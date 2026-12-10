@@ -355,7 +355,7 @@ summary:focus-visible,
 .bcc-bookart-wrap {
   display: block;
   width: 100%;
-  max-width: 780px;
+  max-width: clamp(270px, 34vw, 440px);
   justify-self: center;
   position: relative;
   z-index: 2;
@@ -366,7 +366,19 @@ summary:focus-visible,
   display: block;
   width: 100%;
   height: auto;
-  filter: drop-shadow(0 30px 42px rgba(0, 0, 0, 0.72));
+  border-radius: 6px;
+  mix-blend-mode: lighten;
+  filter: drop-shadow(0 24px 36px rgba(0, 0, 0, 0.72));
+}
+
+.bcc-cover-thumb {
+  display: block;
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+  border-radius: 4px;
+  border: 1px solid var(--gold);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
 }
 
 .bcc-fade-in {

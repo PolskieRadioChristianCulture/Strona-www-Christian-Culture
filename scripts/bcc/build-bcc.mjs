@@ -42,10 +42,11 @@ const GA4_SNIPPET = `  <script async src="https://www.googletagmanager.com/gtag/
     gtag('config','G-Y4EFTVBPE3',(function(){try{var s=location.search,k='cc_team';if(/[?&]cc_team=1/.test(s))localStorage.setItem(k,'1');if(/[?&]cc_team=0/.test(s))localStorage.removeItem(k);if(localStorage.getItem(k)==='1'||/[?&]in_mcr=1/.test(s)||window.obsstudio)return{traffic_type:'internal'}}catch(e){}return{}})());
   </script><script src="/js/cc-analytics.js?v=20261026_1" defer></script>`;
 
-const BOOK_SVG = `<picture class="bcc-bookart-wrap"><source srcset="/biblia-christian-culture/assets/images/bcc-open-bible.webp?v=20261209_6" type="image/webp" /><img class="bcc-bookart" src="/biblia-christian-culture/assets/images/bcc-open-bible.png?v=20261209_6" alt="Otwarta Biblia w ciepłym świetle" width="930" height="513" style="width:100%;height:auto" decoding="async" fetchpriority="high" /></picture>`;
+const BOOK_SVG = `<picture class="bcc-bookart-wrap"><source srcset="/biblia-christian-culture/assets/images/bcc-makieta-3d.webp?v=20261210_2" type="image/webp" /><img class="bcc-bookart" src="/biblia-christian-culture/assets/images/bcc-makieta-3d.jpg?v=20261210_2" alt="Biblia Christian Culture — oficjalna makieta 3D w skórzanej oprawie" width="768" height="1024" style="width:100%;height:auto" decoding="async" fetchpriority="high" /></picture>`;
 
 function renderHead({ title, description, canonicalPath, robots, jsonLd }) {
   const canonicalUrl = `${CANON_BASE}${canonicalPath}`;
+  const ogCoverUrl = `${CANON_BASE}/assets/images/bcc-okladka.jpg?v=20261210_2`;
   return `<!DOCTYPE html>
 <html lang="pl" data-theme="paper">
 <head>
@@ -63,11 +64,15 @@ function renderHead({ title, description, canonicalPath, robots, jsonLd }) {
   <meta property="og:title" content="${esc(title)}" />
   <meta property="og:description" content="${esc(description)}" />
   <meta property="og:url" content="${esc(canonicalUrl)}" />
+  <meta property="og:image" content="${esc(ogCoverUrl)}" />
+  <meta property="og:image:width" content="768" />
+  <meta property="og:image:height" content="1024" />
   <meta property="og:locale" content="pl_PL" />
   <meta property="og:site_name" content="Biblia Christian Culture" />
-  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${esc(title)}" />
   <meta name="twitter:description" content="${esc(description)}" />
+  <meta name="twitter:image" content="${esc(ogCoverUrl)}" />
 
   <script>
     window._ccFundacjaRibbonInit=true;(function(){try{var t=localStorage.getItem('bcc_theme_v1');if(t==='paper'||t==='night'||t==='sepia')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
@@ -76,7 +81,7 @@ function renderHead({ title, description, canonicalPath, robots, jsonLd }) {
 ${GA4_SNIPPET}
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
-  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261210_1" />
+  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261210_2" />
   <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261210_1"></script>
 </head>`;
 }
@@ -497,12 +502,20 @@ function buildJohnBookPage({ booksCatalog, jhnBook, jhnChapters, jhn1, manifestF
 <body>
 ${renderQuietTopbar({ bookLabel: 'Ewangelia Jana', isReader: false, revision: jhn1.revision })}
   <main id="main-content" class="bcc-editorial">
-    <div class="bcc-eyebrow">Nowy Testament</div>
-    <h1>Ewangelia według Jana</h1>
-    <p class="bcc-status-note">Dostępny zakres: <strong>Rozdziały 1–${maxReady} (${totalReadyVerses} wersetów)</strong>.</p>
-    <div style="margin:24px 0 32px;display:flex;flex-wrap:wrap;gap:10px;">
-      <a class="bcc-btn bcc-btn-primary" href="/biblia-christian-culture/jana/1/">Czytaj Rozdział pierwszy →</a>
-      <a class="bcc-btn" href="/biblia-christian-culture/jana/${maxReady}/">Najnowszy: Rozdział ${maxReady} →</a>
+    <div style="display:flex;flex-wrap:wrap;gap:28px;align-items:center;margin-bottom:24px;">
+      <picture style="flex:0 0 auto;">
+        <source srcset="/biblia-christian-culture/assets/images/bcc-okladka.webp?v=20261210_2" type="image/webp" />
+        <img class="bcc-cover-thumb" src="/biblia-christian-culture/assets/images/bcc-okladka.jpg?v=20261210_2" alt="Oficjalna okładka Biblia Christian Culture" width="768" height="1024" decoding="async" />
+      </picture>
+      <div style="flex:1 1 280px;">
+        <div class="bcc-eyebrow">Nowy Testament</div>
+        <h1>Ewangelia według Jana</h1>
+        <p class="bcc-status-note">Dostępny zakres: <strong>Rozdziały 1–${maxReady} (${totalReadyVerses} wersetów)</strong>.</p>
+        <div style="margin:20px 0 0;display:flex;flex-wrap:wrap;gap:10px;">
+          <a class="bcc-btn bcc-btn-primary" href="/biblia-christian-culture/jana/1/">Czytaj Rozdział pierwszy →</a>
+          <a class="bcc-btn" href="/biblia-christian-culture/jana/${maxReady}/">Najnowszy: Rozdział ${maxReady} →</a>
+        </div>
+      </div>
     </div>
     <h2>Rozdziały księgi</h2>
     ${jhnChapters.map((c) => `<a class="bcc-toc-row" href="/biblia-christian-culture/jana/${c.chapter}/">
