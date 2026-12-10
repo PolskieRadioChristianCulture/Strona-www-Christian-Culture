@@ -1,0 +1,975 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "JHN",
+  "slug": "jana",
+  "bookName": "Ewangelia według Jana",
+  "shortRef": "J 13",
+  "chapter": 13,
+  "expectedVerseCount": 38,
+  "edition": "bcc-pl",
+  "revision": "0.4.3",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "sblgnt",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Czarek (L0)",
+    "approvedAt": "2026-12-10",
+    "decisionId": "BCC-DEC-006"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-10",
+  "editorialNotice": "Przekład bezpośredni z greckiego tekstu SBLGNT / STEPBible (v0.4.3, 10 grudnia 2026 r.), opublikowany seryjnie decyzją L0 (BCC-DEC-006). Oczekuje na niezależną recenzję ludzką.",
+  "chapterTitle": "Rozdział trzynasty",
+  "verses": [
+    {
+      "id": "JHN.13.1",
+      "number": 1,
+      "text": "Przed świętem Paschy zaś Jezus, wiedząc, że nadeszła Jego godzina, aby odejść z tego świata do Ojca — umiłowawszy swoich, którzy byli na świecie, umiłował ich aż do końca.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn13.telos"
+      ],
+      "reflectionRefs": [
+        "refl.JHN.13.14-15"
+      ],
+      "pericope": "Umycie stóp uczniom"
+    },
+    {
+      "id": "JHN.13.2",
+      "number": 2,
+      "text": "A podczas gdy trwała wieczerza — gdy diabeł już włożył w serce Judasza, syna Szymona Iskarioty, aby Go wydał —",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.2"
+      ],
+      "variants": [
+        "variant.JHN.13.2.supper"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "footnoteRef": 1
+    },
+    {
+      "id": "JHN.13.3",
+      "number": 3,
+      "text": "Jezus, wiedząc, że Ojciec wszystko oddał w Jego ręce oraz że od Boga wyszedł i do Boga odchodzi,",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.4",
+      "number": 4,
+      "text": "wstaje od wieczerzy, zdejmuje szaty wierzchnie, a wziąwszy prześcieradło, przepasał samego siebie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.5",
+      "number": 5,
+      "text": "Następnie wlewa wodę do misy i zaczął myć stopy uczniom oraz wycierać prześcieradłem, którym był przepasany.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.6",
+      "number": 6,
+      "text": "Podchodzi więc do Szymona Piotra, a ten mówi do Niego: „Panie, Ty miałbyś myć moje stopy?”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.6"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.13.7",
+      "number": 7,
+      "text": "Odpowiedział Jezus i rzekł mu: „Tego, co Ja czynię, ty teraz nie rozumiesz, ale poznasz potem”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.7"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.8",
+      "number": 8,
+      "text": "Mówi Mu Piotr: „Przenigdy nie będziesz mył moich stóp na wieki!”. Odpowiedział mu Jezus: „Jeśli cię nie umyję, nie masz działu ze Mną”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.8"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.9",
+      "number": 9,
+      "text": "Mówi Mu Szymon Piotr: „Panie, nie tylko moje stopy, lecz także ręce i głowę!”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.9"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.10",
+      "number": 10,
+      "text": "Mówi do niego Jezus: „Ten, kto się wykąpał, nie ma potrzeby niczego więcej, jak tylko umyć stopy, bo cały jest czysty. I wy jesteście czyści — ale nie wszyscy”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.10"
+      ],
+      "variants": [
+        "variant.JHN.13.10.feet"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "footnoteRef": 2
+    },
+    {
+      "id": "JHN.13.11",
+      "number": 11,
+      "text": "Wiedział bowiem, kto Go wyda; dlatego powiedział: „Nie wszyscy jesteście czyści”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.11"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.12",
+      "number": 12,
+      "text": "Kiedy więc umył im stopy, wziął swoje szaty i znów zajął miejsce przy stole, rzekł im: „Czy rozumiecie, co wam uczyniłem?",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.12"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "pericope": "Wzór służby i miłości"
+    },
+    {
+      "id": "JHN.13.13",
+      "number": 13,
+      "text": "Wy nazywacie Mnie Nauczycielem i Panem — i słusznie mówicie, bo Nim jestem.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.13"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.14",
+      "number": 14,
+      "text": "Skoro więc Ja, Pan i Nauczyciel, umyłem wam stopy, to i wy powinniście sobie nawzajem myć stopy.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.14"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.15",
+      "number": 15,
+      "text": "Dałem wam bowiem przykład, abyście i wy czynili tak, jak Ja wam uczyniłem.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.15"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.16",
+      "number": 16,
+      "text": "Zaprawdę, zaprawdę, mówię wam: Sługa nie jest większy od swojego pana ani posłaniec większy od tego, kto go posłał.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.16"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.17",
+      "number": 17,
+      "text": "Jeśli to wiecie, błogosławieni jesteście, gdy będziecie to czynić.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.17"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.18",
+      "number": 18,
+      "text": "Nie o wszystkich was mówię; Ja wiem, kogo wybrałem — ale żeby wypełniło się Pismo: Ten, kto spożywa ze Mną chleb, podniósł przeciw Mnie swoją piętę.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.18"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.13.19",
+      "number": 19,
+      "text": "Mówię wam o tym już teraz, zanim to nastąpi, abyście — kiedy się stanie — zaufali, że Ja jestem.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.19"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.20",
+      "number": 20,
+      "text": "Zaprawdę, zaprawdę, mówię wam: Kto przyjmuje kogokolwiek, kogo poślę, Mnie przyjmuje; a kto Mnie przyjmuje, przyjmuje Tego, który Mnie posłał”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.20"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.21",
+      "number": 21,
+      "text": "Gdy Jezus to powiedział, został poruszony głęboko w duchu i oświadczył, mówiąc: „Zaprawdę, zaprawdę, mówię wam, że jeden z was Mnie wyda”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.21"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "pericope": "Zapowiedź zdrady i odejście Judasza"
+    },
+    {
+      "id": "JHN.13.22",
+      "number": 22,
+      "text": "Uczniowie patrzyli więc jeden na drugiego, niepewni, o kim mówi.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.22"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.23",
+      "number": 23,
+      "text": "Jeden zaś z Jego uczniów, ten, którego Jezus kochał, spoczywał przy sercu Jezusa.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.23"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn13.kolpos"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.24",
+      "number": 24,
+      "text": "Skinął więc na niego Szymon Piotr i mówi mu: „Zapytaj, kim jest ten, o którym mówi”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.24"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.25",
+      "number": 25,
+      "text": "Tamten zatem, oparłszy się w taki sposób o pierś Jezusa, mówi Mu: „Panie, kto to jest?”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.25"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn13.kolpos"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.26",
+      "number": 26,
+      "text": "Odpowiada Jezus: „To ten, któremu Ja umoczę kawałek chleba i mu go podam”. I umoczywszy kawałek chleba, bierze go i podaje Judaszowi, synowi Szymona Iskarioty.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.26"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.13.27",
+      "number": 27,
+      "text": "A za tym kawałkiem chleba wszedł wtedy w niego szatan. Mówi mu więc Jezus: „Co czynisz, czyń prędzej”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.27"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.28",
+      "number": 28,
+      "text": "Nikt zaś spośród spoczywających przy stole nie zrozumiał, w jakim celu mu to powiedział.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.28"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.29",
+      "number": 29,
+      "text": "Niektórzy bowiem sądzili — skoro Judasz miał trzos — że Jezus mówi mu: „Kup to, czego potrzebujemy na święto”, albo żeby dał coś ubogim.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.29"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.30",
+      "number": 30,
+      "text": "Tamten więc, wziąwszy kawałek chleba, zaraz wyszedł. A była noc.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.30"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.31",
+      "number": 31,
+      "text": "Kiedy więc wyszedł, mówi Jezus: „Teraz Syn Człowieczy został otoczony chwałą, a Bóg został otoczony chwałą w Nim.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.31"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "pericope": "Nowe przykazanie i zapowiedź zaparcia się Piotra"
+    },
+    {
+      "id": "JHN.13.32",
+      "number": 32,
+      "text": "Jeśli Bóg został otoczony chwałą w Nim, to i Bóg otoczy Go chwałą w samym sobie — i zaraz otoczy Go chwałą.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.32"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.33",
+      "number": 33,
+      "text": "Dzieci drogie, jeszcze krótką chwilę jestem z wami. Będziecie Mnie szukać — i tak jak powiedziałem Judejczykom: Dokąd Ja idę, wy nie możecie przyjść, tak i wam mówię teraz.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.33"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn13.teknia"
+      ],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.13.34",
+      "number": 34,
+      "text": "Nowe przykazanie daję wam: abyście się wzajemnie miłowali — tak jak Ja was umiłowałem, abyście i wy tak samo się wzajemnie miłowali.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.34"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.35",
+      "number": 35,
+      "text": "Po tym wszyscy poznają, że jesteście Moimi uczniami: jeśli będziecie mieć miłość jedni ku drugim”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.35"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.36",
+      "number": 36,
+      "text": "Mówi do Niego Szymon Piotr: „Panie, dokąd idziesz?”. Odpowiedział mu Jezus: „Dokąd Ja idę, nie możesz teraz pójść za Mną, ale pójdziesz za Mną później”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.36"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.13.37",
+      "number": 37,
+      "text": "Mówi Mu Piotr: „Panie, dlaczego nie mogę iść za Tobą teraz? Swoje życie położę za Ciebie!”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.37"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.13.38",
+      "number": 38,
+      "text": "Odpowiada mu Jezus: „Swoje życie położysz za Mnie? Zaprawdę, zaprawdę, mówię ci: Na pewno kogut nie zapieje, dopóki trzy razy się Mnie nie wyprzesz”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.13.38"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.JHN.13.1",
+      "verseId": "JHN.13.1",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Πρὸ δὲ τῆς ἑορτῆς τοῦ πάσχα εἰδὼς ὁ Ἰησοῦς ὅτι ἦλθεν αὐτοῦ ἡ ὥρα ἵνα μεταβῇ ἐκ τοῦ κόσμου τούτου πρὸς τὸν πατέρα, ἀγαπήσας τοὺς ἰδίους τοὺς ἐν τῷ κόσμῳ εἰς τέλος ἠγάπησεν αὐτούς.",
+      "transliteration": "Pro de tēs he'ortēs tou pascha eidōs ho Iēsous hoti ēlthen autou hē hōra ina metabēa ek tou kosmou toutou pros ton patera agapēsas tous idious tous en tō kosmō eis telos ēgapēsen autous",
+      "literalGloss": "before but [ten/ta/to] festival [ten/ta/to] Passover to perceive [ten/ta/to] Jesus that to come he [ten/ta/to] hour in order that to depart out from [ten/ta/to] świat this to [ten/ta/to] ojciec to love [ten/ta/to] ones own [ten/ta/to] w [ten/ta/to] świat toward goal to love he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.2",
+      "verseId": "JHN.13.2",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ δείπνου γινομένου, τοῦ διαβόλου ἤδη βεβληκότος εἰς τὴν καρδίαν ἵνα παραδοῖ αὐτὸν Ἰούδας Σίμωνος Ἰσκαριώτου,",
+      "transliteration": "kai deipnou ginomenou tou diabolou ēdē beblēkotos eis tēn kardian ina paradoi auton Ioudas Simōnos Iskariōtou",
+      "literalGloss": "i/a dinner to be [ten/ta/to] devilish already to throw toward [ten/ta/to] serce in order that to deliver he Judah Simon Iscariot",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.3",
+      "verseId": "JHN.13.3",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "εἰδὼς ὁ Ἰησοῦς ὅτι πάντα ἔδωκεν αὐτῷ ὁ πατὴρ εἰς τὰς χεῖρας, καὶ ὅτι ἀπὸ θεοῦ ἐξῆλθεν καὶ πρὸς τὸν θεὸν ὑπάγει,",
+      "transliteration": "eidōs ho Iēsous hoti panta edōken autō ho patēr eis tas cheiras kai hoti apo theou exēlthen kai pros ton theon hupagei",
+      "literalGloss": "to perceive [ten/ta/to] Jesus that all to give he [ten/ta/to] ojciec toward [ten/ta/to] ręka i/a that away from God to go out i/a to [ten/ta/to] God to go",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.4",
+      "verseId": "JHN.13.4",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐγείρεται ἐκ τοῦ δείπνου καὶ τίθησιν τὰ ἱμάτια, καὶ λαβὼν λέντιον διέζωσεν ἑαυτόν.",
+      "transliteration": "egeiretai ek tou deipnou kai tithēsin ta himatia kai labōn lention diezōsen he'auton",
+      "literalGloss": "to arise out from [ten/ta/to] dinner i/a to place [ten/ta/to] clothing i/a to take towel to tie around my",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.5",
+      "verseId": "JHN.13.5",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "εἶτα βάλλει ὕδωρ εἰς τὸν νιπτῆρα καὶ ἤρξατο νίπτειν τοὺς πόδας τῶν μαθητῶν καὶ ἐκμάσσειν τῷ λεντίῳ ᾧ ἦν διεζωσμένος.¶",
+      "transliteration": "eita ballei hudōr eis ton niptēra kai ērxato niptein tous podas tōn mathētōn kai ekmassein tō lentiō hō ēn diezōsmenos",
+      "literalGloss": "then to throw woda toward [ten/ta/to] wash basin i/a be first to wash [ten/ta/to] noga [ten/ta/to] disciple i/a to wipe off [ten/ta/to] towel which to be to tie around",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.6",
+      "verseId": "JHN.13.6",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἔρχεται οὖν πρὸς Σίμωνα Πέτρον· καὶ λέγει αὐτῷ ἐκεῖνος· κύριε, σύ μου νίπτεις τοὺς πόδας;",
+      "transliteration": "Erchetai oun pros Simōna Petron kai legei autō ekeinos kurie su mou nipteis tous podas",
+      "literalGloss": "to come therefore to Simon Peter i/a to speak he that lord you I to wash [ten/ta/to] noga",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.7",
+      "verseId": "JHN.13.7",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἀπεκρίθη Ἰησοῦς καὶ εἶπεν αὐτῷ· ὃ ἐγὼ ποιῶ, σὺ οὐκ οἶδας ἄρτι, γνώσῃ δὲ μετὰ ταῦτα.",
+      "transliteration": "apekrithē Iēsous kai eipen autō ho egō poiō su ouk oidas arti gnōsē de meta tauta",
+      "literalGloss": "to answer Jesus i/a to say he which I to do you no to perceive now to know but u/z this",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.8",
+      "verseId": "JHN.13.8",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "λέγει αὐτῷ Πέτρος· οὐ μὴ νίψῃς μου τοὺς πόδας εἰς τὸν αἰῶνα.¶ Ἀπεκρίθη ὁ Ἰησοῦς αὐτῷ· ἐὰν μὴ νίψω σε, οὐκ ἔχεις μέρος μετ᾽ ἐμοῦ.",
+      "transliteration": "legei autō Petros ou mē nipsēs mou tous podas eis ton aiōna Apekrithē ho Iēsous autō ean mē nipsō se ouk echeis meros met᾽ emou",
+      "literalGloss": "to speak he Peter no not to wash I [ten/ta/to] noga toward [ten/ta/to] an age to answer [ten/ta/to] Jesus he if not to wash you no to have part u/z I",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.9",
+      "verseId": "JHN.13.9",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "λέγει αὐτῷ Σίμων Πέτρος· κύριε, μὴ τοὺς πόδας μου μόνον ἀλλὰ καὶ τὰς χεῖρας καὶ τὴν κεφαλήν.¶",
+      "transliteration": "legei autō Simōn Petros kurie mē tous podas mou monon alla kai tas cheiras kai tēn kephalēn",
+      "literalGloss": "to speak he Simon Peter lord not [ten/ta/to] noga I alone but i/a [ten/ta/to] ręka i/a [ten/ta/to] głowa",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.10",
+      "verseId": "JHN.13.10",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Λέγει αὐτῷ ὁ Ἰησοῦς· ὁ λελουμένος οὐκ ἔχει χρείαν εἰ μὴ τοὺς πόδας νίψασθαι, ἀλλ᾽ ἔστιν καθαρὸς ὅλος· καὶ ὑμεῖς καθαροί ἐστε ἀλλ᾽ οὐχὶ πάντες.",
+      "transliteration": "Legei autō ho Iēsous ho leloumenos ouk echei chreian ei mē tous podas nipsasthai all᾽ estin katharos holos kai humeis katharoi este all᾽ ouchi pantes",
+      "literalGloss": "to speak he [ten/ta/to] Jesus [ten/ta/to] to wash no to have need if not [ten/ta/to] noga to wash but to be clean all i/a you clean to be but not all",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.11",
+      "verseId": "JHN.13.11",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ᾔδει γὰρ τὸν παραδιδόντα αὐτόν· διὰ τοῦτο εἶπεν ὅτι οὐχὶ πάντες καθαροί ἐστε.¶",
+      "transliteration": "ēdei gar ton paradidonta auton dia touto eipen hoti ouchi pantes katharoi este",
+      "literalGloss": "to perceive for [ten/ta/to] to deliver he through this to say that not all clean to be",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.12",
+      "verseId": "JHN.13.12",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ὅτε οὖν ἔνιψεν τοὺς πόδας αὐτῶν καὶ ἔλαβεν τὰ ἱμάτια αὐτοῦ καὶ ἀνέπεσεν πάλιν, εἶπεν αὐτοῖς· γινώσκετε τί πεποίηκα ὑμῖν;",
+      "transliteration": "Hote oun enipsen tous podas autōn kai elaben ta himatia autou kai anepesen palin eipen autois ginōskete ti pepoiēka humin",
+      "literalGloss": "when therefore to wash [ten/ta/to] noga he i/a to take [ten/ta/to] clothing he i/a to recline again to say he to know which? to do you",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.13",
+      "verseId": "JHN.13.13",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὑμεῖς φωνεῖτέ με· ὁ διδάσκαλος καὶ ὁ κύριος, καὶ καλῶς λέγετε· εἰμὶ γάρ.",
+      "transliteration": "humeis phōneite me ho didaskalos kai ho kurios kai kalōs legete eimi gar",
+      "literalGloss": "you to call I [ten/ta/to] teacher i/a [ten/ta/to] lord i/a well to speak to be for",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.14",
+      "verseId": "JHN.13.14",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "εἰ οὖν ἐγὼ ἔνιψα ὑμῶν τοὺς πόδας ὁ κύριος καὶ ὁ διδάσκαλος, καὶ ὑμεῖς ὀφείλετε ἀλλήλων νίπτειν τοὺς πόδας·",
+      "transliteration": "ei oun egō enipsa humōn tous podas ho kurios kai ho didaskalos kai humeis opheilete allēlōn niptein tous podas",
+      "literalGloss": "if therefore I to wash you [ten/ta/to] noga [ten/ta/to] lord i/a [ten/ta/to] teacher i/a you to owe one another to wash [ten/ta/to] noga",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.15",
+      "verseId": "JHN.13.15",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὑπόδειγμα γὰρ ἔδωκα ὑμῖν, ἵνα καθὼς ἐγὼ ἐποίησα ὑμῖν καὶ ὑμεῖς ποιῆτε.",
+      "transliteration": "hupodeigma gar edōka humin ina kathōs egō epoiēsa humin kai humeis poiēte",
+      "literalGloss": "example for to give you in order that as I to do you i/a you to do",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.16",
+      "verseId": "JHN.13.16",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἀμὴν ἀμὴν λέγω ὑμῖν· οὐκ ἔστιν δοῦλος μείζων τοῦ κυρίου αὐτοῦ οὐδὲ ἀπόστολος μείζων τοῦ πέμψαντος αὐτόν.",
+      "transliteration": "amēn amēn legō humin ouk estin doulos meizōn tou kuriou autou oude apostolos meizōn tou pempsantos auton",
+      "literalGloss": "amen amen to speak you no to be slave wielki [ten/ta/to] lord he and not apostle wielki [ten/ta/to] to send he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.17",
+      "verseId": "JHN.13.17",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "εἰ ταῦτα οἴδατε, μακάριοί ἐστε ἐὰν ποιῆτε αὐτά.",
+      "transliteration": "ei tauta oidate makarioi este ean poiēte auta",
+      "literalGloss": "if this to perceive blessed to be if to do he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.18",
+      "verseId": "JHN.13.18",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "οὐ περὶ πάντων ὑμῶν λέγω· ἐγὼ οἶδα τίνας ἐξελεξάμην· ἀλλ᾽ ἵνα ἡ γραφὴ πληρωθῇ· ὁ τρώγων μετ᾽ μου τὸν ἄρτον ἐπῆρεν ἐπ᾽ ἐμὲ τὴν πτέρναν αὐτοῦ.¶",
+      "transliteration": "ou peri pantōn humōn legō egō oida tinas exelexamēn all᾽ ina hē graphē plērōthēa ho trōgōn met᾽ mou ton arton epēren ep᾽ eme tēn pternan autou",
+      "literalGloss": "no about all you to speak I to perceive which? to select but in order that [ten/ta/to] a writing to fulfill [ten/ta/to] to eat u/z I [ten/ta/to] chleb to lift up upon I [ten/ta/to] heel he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.19",
+      "verseId": "JHN.13.19",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἀπ᾽ ἄρτι λέγω ὑμῖν πρὸ τοῦ γενέσθαι, ἵνα πιστεύσητε ὅταν γένηται ὅτι ἐγώ εἰμι.",
+      "transliteration": "Ap᾽ arti legō humin pro tou genesthai ina pisteusēte hotan genētai hoti egō eimi",
+      "literalGloss": "away from now to speak you before [ten/ta/to] to be in order that to trust (in) when(-ever) to be that I to be",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.20",
+      "verseId": "JHN.13.20",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἀμὴν ἀμὴν λέγω ὑμῖν· ὁ λαμβάνων ἄν τινα πέμψω, ἐμὲ λαμβάνει· ὁ δὲ ἐμὲ λαμβάνων, λαμβάνει τὸν πέμψαντά με.¶",
+      "transliteration": "amēn amēn legō humin ho lambanōn an tina pempsō eme lambanei ho de eme lambanōn lambanei ton pempsanta me",
+      "literalGloss": "amen amen to speak you [ten/ta/to] to take if one to send I to take [ten/ta/to] but I to take to take [ten/ta/to] to send I",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.21",
+      "verseId": "JHN.13.21",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ταῦτα εἰπὼν ὁ Ἰησοῦς ἐταράχθη τῷ πνεύματι καὶ ἐμαρτύρησεν καὶ εἶπεν· ἀμὴν ἀμὴν λέγω ὑμῖν ὅτι εἷς ἐξ ὑμῶν παραδώσει με.",
+      "transliteration": "Tauta eipōn ho Iēsous etarachthē tō pneumati kai emarturēsen kai eipen amēn amēn legō humin hoti heis ex humōn paradōsei me",
+      "literalGloss": "this to say [ten/ta/to] Jesus to trouble [ten/ta/to] duch i/a to testify i/a to say amen amen to speak you that one out from you to deliver I",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.22",
+      "verseId": "JHN.13.22",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἔβλεπον οὖν εἰς ἀλλήλους οἱ μαθηταί, ἀπορούμενοι περὶ τίνος λέγει.¶",
+      "transliteration": "eblepon oun eis allēlous hoi mathētai aporoumenoi peri tinos legei",
+      "literalGloss": "to see therefore toward one another [ten/ta/to] disciple be perplexed about which? to speak",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.23",
+      "verseId": "JHN.13.23",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἦν δὲ ἀνακείμενος εἷς ἐκ τῶν μαθητῶν αὐτοῦ ἐν τῷ κόλπῳ τοῦ Ἰησοῦ ὃν ἠγάπα ὁ Ἰησοῦς·",
+      "transliteration": "Ēn de anakeimenos heis ek tōn mathētōn autou en tō kolpō tou Iēsou hon ēgapa ho Iēsous",
+      "literalGloss": "to be but to recline one out from [ten/ta/to] disciple he w [ten/ta/to] bosom [ten/ta/to] Jesus which to love [ten/ta/to] Jesus",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.24",
+      "verseId": "JHN.13.24",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "νεύει οὖν τούτῳ Σίμων Πέτρος καὶ λέγει αὐτῷ πυθέσθαι τίς ἂν εἴη περὶ οὗ λέγει.",
+      "transliteration": "neuei oun toutō Simōn Petros kai legei autō puthesthai tis an eiē peri hou legei",
+      "literalGloss": "to motion therefore this Simon Peter i/a to speak he to inquire which? if to be about which to speak",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.25",
+      "verseId": "JHN.13.25",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἀναπεσὼν οὖν ἐκεῖνος οὕτως ἐπὶ τὸ στῆθος τοῦ Ἰησοῦ λέγει αὐτῷ· κύριε, τίς ἐστιν;",
+      "transliteration": "anapesōn oun ekeinos houtōs epi to stēthos tou Iēsou legei autō kurie tis estin",
+      "literalGloss": "to recline therefore that thus(-ly) upon [ten/ta/to] chest [ten/ta/to] Jesus to speak he lord which? to be",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.26",
+      "verseId": "JHN.13.26",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἀποκρίνεται ὁ Ἰησοῦς· ἐκεῖνός ἐστιν ᾧ ἐγὼ βάψω τὸ ψωμίον καὶ δώσω αὐτῷ. καὶ βάψας οὖν τὸ ψωμίον λαμβάνει καὶ δίδωσιν Ἰούδᾳ Σίμωνος Ἰσκαριώτου.",
+      "transliteration": "apokrinetai ho Iēsous ekeinos estin hō egō bapsō to psōmion kai dōsō autō kai bapsas oun to psōmion lambanei kai didōsin Iouda Simōnos Iskariōtou",
+      "literalGloss": "to answer [ten/ta/to] Jesus that to be which I to dip [ten/ta/to] piece i/a to give he i/a to dip therefore [ten/ta/to] piece to take i/a to give Judah Simon Iscariot",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.27",
+      "verseId": "JHN.13.27",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ μετὰ τὸ ψωμίον, τότε εἰσῆλθεν εἰς ἐκεῖνον ὁ σατανᾶς.¶ Λέγει οὖν αὐτῷ ὁ Ἰησοῦς· ὃ ποιεῖς, ποίησον τάχιον.",
+      "transliteration": "kai meta to psōmion tote eisēlthen eis ekeinon ho satanas Legei oun autō ho Iēsous ho poieis poiēson tachion",
+      "literalGloss": "i/a u/z [ten/ta/to] piece then to enter toward that [ten/ta/to] Satan to speak therefore he [ten/ta/to] Jesus which to do to do more quickly",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.28",
+      "verseId": "JHN.13.28",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "τοῦτο δὲ οὐδεὶς ἔγνω τῶν ἀνακειμένων πρὸς τί εἶπεν αὐτῷ.",
+      "transliteration": "touto de oudeis egnō tōn anakeimenōn pros ti eipen autō",
+      "literalGloss": "this but none to know [ten/ta/to] to recline to which? to say he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.29",
+      "verseId": "JHN.13.29",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "τινὲς γὰρ ἐδόκουν, ἐπεὶ τὸ γλωσσόκομον εἶχεν ὁ Ἰούδας, ὅτι λέγει αὐτῷ ὁ Ἰησοῦς· ἀγόρασον ὧν χρείαν ἔχομεν εἰς τὴν ἑορτήν, ἢ τοῖς πτωχοῖς ἵνα τι δῷ.",
+      "transliteration": "tines gar edokoun epei to glōssokomon eichen ho Ioudas hoti legei autō ho Iēsous agorason hōn chreian echomen eis tēn he'ortēn ē tois ptōchois ina ti dō",
+      "literalGloss": "one for to think since [ten/ta/to] moneybag to have [ten/ta/to] Judah that to speak he [ten/ta/to] Jesus to buy which need to have toward [ten/ta/to] festival or [ten/ta/to] poor in order that one to give",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.30",
+      "verseId": "JHN.13.30",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "λαβὼν οὖν τὸ ψωμίον ἐκεῖνος ἐξῆλθεν εὐθύς· ἦν δὲ νύξ.¶",
+      "transliteration": "labōn oun to psōmion ekeinos exēlthen euthus ēn de nux",
+      "literalGloss": "to take therefore [ten/ta/to] piece that to go out immediately to be but noc",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.31",
+      "verseId": "JHN.13.31",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ὅτε οὖν ἐξῆλθεν, λέγει ὁ Ἰησοῦς· νῦν ἐδοξάσθη ὁ υἱὸς τοῦ ἀνθρώπου, καὶ ὁ θεὸς ἐδοξάσθη ἐν αὐτῷ,",
+      "transliteration": "Hote oun exēlthen legei ho Iēsous nun edoxasthē ho huios tou anthrōpou kai ho theos edoxasthē en autō",
+      "literalGloss": "when therefore to go out to speak [ten/ta/to] Jesus now to glorify [ten/ta/to] syn [ten/ta/to] a human i/a [ten/ta/to] God to glorify w he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.32",
+      "verseId": "JHN.13.32",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "εἰ ὁ θεὸς ἐδοξάσθη ἐν αὐτῷ καὶ ὁ θεὸς δοξάσει αὐτὸν ἐν αὐτῷ καὶ εὐθὺς δοξάσει αὐτόν.",
+      "transliteration": "ei ho theos edoxasthē en autō kai ho theos doxasei auton en autō kai euthus doxasei auton",
+      "literalGloss": "if [ten/ta/to] God to glorify w he i/a [ten/ta/to] God to glorify he w he i/a immediately to glorify he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.33",
+      "verseId": "JHN.13.33",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "τεκνία, ἔτι μικρὸν μεθ᾽ ὑμῶν εἰμι. ζητήσετέ με, καὶ καθὼς εἶπον τοῖς Ἰουδαίοις ὅτι ὅπου ἐγὼ ὑπάγω, ὑμεῖς οὐ δύνασθε ἐλθεῖν, καὶ ὑμῖν λέγω ἄρτι.¶",
+      "transliteration": "teknia eti mikron meth᾽ humōn eimi zētēsete me kai kathōs eipon tois Ioudaiois hoti hopou egō hupagō humeis ou dunasthe elthein kai humin legō arti",
+      "literalGloss": "children still small u/z you to be to seek I i/a as to say [ten/ta/to] Jewish that where(-ever) I to go you no be able to come i/a you to speak now",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.34",
+      "verseId": "JHN.13.34",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἐντολὴν καινὴν δίδωμι ὑμῖν ἵνα ἀγαπᾶτε ἀλλήλους, καθὼς ἠγάπησα ὑμᾶς ἵνα καὶ ὑμεῖς ἀγαπᾶτε ἀλλήλους.",
+      "transliteration": "Entolēn kainēn didōmi humin ina agapate allēlous kathōs ēgapēsa humas ina kai humeis agapate allēlous",
+      "literalGloss": "przykazanie nowy to give you in order that to love one another as to love you in order that i/a you to love one another",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.35",
+      "verseId": "JHN.13.35",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐν τούτῳ γνώσονται πάντες ὅτι ἐμοὶ μαθηταί ἐστε, ἐὰν ἀγάπην ἔχητε ἐν ἀλλήλοις.",
+      "transliteration": "en toutō gnōsontai pantes hoti emoi mathētai este ean agapēn echēte en allēlois",
+      "literalGloss": "w this to know all that my disciple to be if miłość to have w one another",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.36",
+      "verseId": "JHN.13.36",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "λέγει αὐτῷ Σίμων Πέτρος· κύριε, ποῦ ὑπάγεις; ἀπεκρίθη αὐτῷ ὁ Ἰησοῦς· ὅπου ὑπάγω οὐ δύνασαί μοι νῦν ἀκολουθῆσαι· ἀκολουθήσεις δὲ ὕστερον μοι.",
+      "transliteration": "legei autō Simōn Petros kurie pou hupageis apekrithē autō ho Iēsous hopou hupagō ou dunasai moi nun akolouthēsai akolouthēseis de husteron moi",
+      "literalGloss": "to speak he Simon Peter lord where? to go to answer he [ten/ta/to] Jesus where(-ever) to go no be able I now to follow to follow but later I",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.37",
+      "verseId": "JHN.13.37",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "λέγει αὐτῷ ὁ Πέτρος· κύριε, διὰ τί οὐ δύναμαί σοι ἀκολουθῆσαι ἄρτι; τὴν ψυχήν μου ὑπὲρ σοῦ θήσω.",
+      "transliteration": "legei autō ho Petros kurie dia ti ou dunamai soi akolouthēsai arti tēn psuchēn mou huper sou thēsō",
+      "literalGloss": "to speak he [ten/ta/to] Peter lord through which? no be able you to follow now [ten/ta/to] dusza I above you to place",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.13.38",
+      "verseId": "JHN.13.38",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἀποκρίνεται αὐτῷ ὁ Ἰησοῦς· τὴν ψυχήν σου ὑπὲρ ἐμοῦ θήσεις; ἀμὴν ἀμὴν λέγω σοι· οὐ μὴ ἀλέκτωρ φωνήσῃ ἕως οὗ ἀρνήσῃ με τρίς.¶",
+      "transliteration": "apokrinetai autō ho Iēsous tēn psuchēn sou huper emou thēseis amēn amēn legō soi ou mē alektōr phōnēsē he'ōs hou arnēsē me tris",
+      "literalGloss": "to answer he [ten/ta/to] Jesus [ten/ta/to] dusza you above I to place amen amen to speak you no not rooster to call until which to deny I three times",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.jhn13.telos",
+      "term": "εἰς τέλος ἠγάπησεν αὐτούς (w. 1)",
+      "verseRefs": [
+        "JHN.13.1"
+      ],
+      "status": "zweryfikowane (oczekuje na L0)",
+      "summary": "Wyrażenie εἰς τέλος oznacza zarówno „do samego końca” (czasowo — aż po krzyż), jak i „w pełni, do doskonałości” (głębia miłości)."
+    },
+    {
+      "id": "study.jhn13.kolpos",
+      "term": "ἐν τῷ κόλπῳ τοῦ Ἰησοῦ (w. 23.25)",
+      "verseRefs": [
+        "JHN.13.23",
+        "JHN.13.25"
+      ],
+      "status": "zweryfikowane (oczekuje na L0)",
+      "summary": "Umiłowany uczeń spoczywa „przy sercu Jezusa” (κόλπος — por. J 1,18 „przy sercu Ojca”), a w w. 25 opiera się o Jego pierś (στῆθος), co podkreśla osobistą więź zaufania."
+    },
+    {
+      "id": "study.jhn13.teknia",
+      "term": "τεκνία (w. 33)",
+      "verseRefs": [
+        "JHN.13.33"
+      ],
+      "status": "zweryfikowane (oczekuje na L0)",
+      "summary": "Czułe zdrobnienie użyte przez Jezusa w Ewangeliach tylko tutaj („Dzieci drogie” / „Dziatki”) tuż po wyjściu Judasza w noc i bezpośrednio przed ogłoszeniem nowego przykazania miłości."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.JHN.13.2.supper",
+      "verseId": "JHN.13.2",
+      "title": "Imiesłów γινομένου vs γενομένου w w. 2",
+      "note": "SBLGNT (א*, B) czyta γινομένου („gdy trwała wieczerza”); P66, A, D i TR mają γενομένου („gdy nastąpiła/zakończyła się wieczerza”)."
+    },
+    {
+      "id": "variant.JHN.13.10.feet",
+      "verseId": "JHN.13.10",
+      "title": "Obecność słów „oprócz stóp” w w. 10",
+      "note": "P66, B, C*, W i SBLGNT zawierają εἰ μὴ τοὺς πόδας; Codex Sinaiticus (א) opuszcza tę frazę."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.JHN.13.14-15",
+      "verseRange": "13–17",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy pozwalam Jezusowi najpierw obmyć siebie z dumy, zanim sam spróbuję służyć innym?",
+      "guidance": "Jezus nie umył stóp uczniom z bezsilności — uczynił to „wiedząc, że Ojciec wszystko oddał w Jego ręce”. Prawdziwa służba płynie z głębokiego bezpieczeństwa w miłości Ojca, nie z przymusu.",
+      "prayerFocus": "Panie i Nauczycielu, obmyj moje stopy z pychy i lęku. Naucz mnie kochać tych, z którymi żyję, Twoją cichą, wierną i służebną miłością."
+    }
+  ],
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "Umycie stóp uczniom"
+    },
+    {
+      "verseNumber": 12,
+      "title": "Wzór służby i miłości"
+    },
+    {
+      "verseNumber": 21,
+      "title": "Zapowiedź zdrady i odejście Judasza"
+    },
+    {
+      "verseNumber": 31,
+      "title": "Nowe przykazanie i zapowiedź zaparcia się Piotra"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "text": "Imiesłów czasu teraźniejszego „γινομένου” („podczas gdy trwała wieczerza”, א*, B, SBLGNT) stanowi tekst podstawowy; późniejsze rękopisy (P66, A, D, TR) przekazują formę aorystu „γενομένου” („po zakończeniu wieczerzy”)."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "text": "Słowa „εἰ μὴ τοὺς πόδας” („oprócz stóp”) poświadczają m.in. P66, B, C*, W i SBLGNT; Kodeks Synajski (א) wraz z kilkoma świadectwami łacińskimi przekazuje krótszą formę bez tej frazy."
+    }
+  ]
+}

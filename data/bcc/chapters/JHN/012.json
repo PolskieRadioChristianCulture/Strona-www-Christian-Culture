@@ -1,0 +1,1253 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "JHN",
+  "slug": "jana",
+  "bookName": "Ewangelia według Jana",
+  "shortRef": "J 12",
+  "chapter": 12,
+  "expectedVerseCount": 50,
+  "edition": "bcc-pl",
+  "revision": "0.4.3",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "sblgnt",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Czarek (L0)",
+    "approvedAt": "2026-12-10",
+    "decisionId": "BCC-DEC-006"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-10",
+  "editorialNotice": "Przekład bezpośredni z greckiego tekstu SBLGNT / STEPBible (v0.4.3, 10 grudnia 2026 r.), opublikowany seryjnie decyzją L0 (BCC-DEC-006). Oczekuje na niezależną recenzję ludzką.",
+  "chapterTitle": "Rozdział dwunasty",
+  "verses": [
+    {
+      "id": "JHN.12.1",
+      "number": 1,
+      "text": "Jezus więc na sześć dni przed Paschą przyszedł do Betanii, gdzie był Łazarz, ten zmarły, którego Jezus wzbudził z martwych.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.1"
+      ],
+      "variants": [
+        "variant.JHN.12.1.dead"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.JHN.12.24-26"
+      ],
+      "pericope": "Namaszczenie Jezusa w Betanii",
+      "footnoteRef": 1
+    },
+    {
+      "id": "JHN.12.2",
+      "number": 2,
+      "text": "Urządzili Mu tam więc ucztę i Marta usługiwała, a Łazarz był jednym ze współbiesiadników spoczywających z Nim przy stole.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.2"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.3",
+      "number": 3,
+      "text": "Maria zaś wzięła funt olejku z czystego, bardzo drogiego nardu, namaściła stopy Jezusa i wytarła Jego stopy swoimi włosami; a dom napełnił się wonią olejku.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.4",
+      "number": 4,
+      "text": "Mówi wtedy Judasz, syn Szymona, Iskariota, jeden z Jego uczniów — ten, który miał Go wydać:",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.12.5",
+      "number": 5,
+      "text": "„Dlaczego nie sprzedano tego olejku za trzysta denarów i nie dano ubogim?”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.6",
+      "number": 6,
+      "text": "Powiedział to zaś nie dlatego, że troszczył się o ubogich, lecz dlatego, że był złodziejem i mając trzos, zabierał to, co do niego wrzucano.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.6"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.7",
+      "number": 7,
+      "text": "Powiedział więc Jezus: „Zostaw ją, aby zachowała ten olejek na dzień mojego pogrzebu;",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.7"
+      ],
+      "variants": [
+        "variant.JHN.12.7.keep"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "footnoteRef": 2
+    },
+    {
+      "id": "JHN.12.8",
+      "number": 8,
+      "text": "ubogich bowiem zawsze macie przy sobie, Mnie zaś nie zawsze macie”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.8"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.9",
+      "number": 9,
+      "text": "Dowiedział się więc liczny tłum spośród Judejczyków, że On tam jest, i przyszli nie tylko ze względu na Jezusa, lecz także po to, by zobaczyć Łazarza, którego wzbudził z martwych.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.9"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.12.10",
+      "number": 10,
+      "text": "Arcykapłani zaś postanowili zabić także Łazarza,",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.10"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.11",
+      "number": 11,
+      "text": "ponieważ z jego powodu wielu Judejczyków odchodziło i pokładało ufność w Jezusie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.11"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.12",
+      "number": 12,
+      "text": "Nazajutrz liczny tłum, który przybył na święto, usłyszawszy, że Jezus nadchodzi do Jerozolimy,",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.12"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "pericope": "Wjazd Jezusa do Jerozolimy"
+    },
+    {
+      "id": "JHN.12.13",
+      "number": 13,
+      "text": "wziął gałązki palmowe i wyszedł Mu naprzeciw, i krzyczał: „Hosanna! Błogosławiony, który przychodzi w imię Pana, oraz Król Izraela!”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.13"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.14",
+      "number": 14,
+      "text": "Jezus zaś, znalazłszy oślątko, wsiadł na nie, jak jest napisane:",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.14"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.12.15",
+      "number": 15,
+      "text": "„Nie bój się, Córko Syjonu! Oto twój Król przychodzi, siedząc na oślęciu, źrebięciu oślicy”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.15"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.16",
+      "number": 16,
+      "text": "Uczniowie Jego nie zrozumieli tego z początku, lecz gdy Jezus został otoczony chwałą, wtedy przypomnieli sobie, że było to o Nim napisane i że właśnie tak Mu uczynili.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.16"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.17",
+      "number": 17,
+      "text": "Świadczył zaś o Nim tłum, który był z Nim, kiedy zawołał Łazarza z grobu i wzbudził go z martwych.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.17"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.18",
+      "number": 18,
+      "text": "Dlatego też tłum wyszedł Mu naprzeciw, bo usłyszał, że dokonał tego znaku.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.18"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.19",
+      "number": 19,
+      "text": "Faryzeusze mówili więc między sobą: „Widzicie, że nic nie możecie wskórać? Oto cały świat poszedł za Nim!”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.19"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.20",
+      "number": 20,
+      "text": "A byli tam pewni Grecy spośród tych, którzy wstępowali do Jerozolimy, aby oddać pokłon w czasie święta.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.20"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "pericope": "Grecy szukają Jezusa i ziarno pszenicy"
+    },
+    {
+      "id": "JHN.12.21",
+      "number": 21,
+      "text": "Oni więc podeszli do Filipa, który pochodził z Betsaidy w Galilei, i prosili go, mówiąc: „Panie, chcemy zobaczyć Jezusa”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.21"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.22",
+      "number": 22,
+      "text": "Przychodzi Filip i mówi Andrzejowi; Andrzej i Filip idą i mówią Jezusowi.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.22"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.23",
+      "number": 23,
+      "text": "Jezus zaś odpowiada im, mówiąc: „Nadeszła godzina, aby Syn Człowieczy został otoczony chwałą.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.23"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.12.24",
+      "number": 24,
+      "text": "Zaprawdę, zaprawdę, mówię wam: Jeśli ziarno pszenicy, wpadłszy w ziemię, nie obumrze, pozostaje samo jedno; jeśli zaś obumrze, przynosi obfity owoc.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.24"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.25",
+      "number": 25,
+      "text": "Kto kocha swoje życie, gubi je, a kto nienawidzi swego życia na tym świecie, zachowa je na życie wieczne.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.25"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn12.psyche"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.26",
+      "number": 26,
+      "text": "Jeśli ktoś Mi służy, niech idzie za Mną, a gdzie Ja jestem, tam będzie i mój sługa. Jeśli ktoś Mi służy, Ojciec go uhonoruje.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.26"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.27",
+      "number": 27,
+      "text": "Teraz moja dusza jest zatrwożona. I cóż mam powiedzieć? Ojcze, wybaw Mnie od tej godziny? Ale przecież właśnie dlatego przyszedłem na tę godzinę!",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.27"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "pericope": "Głos z nieba i wywyższenie Syna Człowieczego"
+    },
+    {
+      "id": "JHN.12.28",
+      "number": 28,
+      "text": "Ojcze, otocz chwałą Twoje imię!”. Rozległ się więc głos z nieba: „I otoczyłem chwałą, i znów otoczę chwałą!”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.28"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.29",
+      "number": 29,
+      "text": "Tłum więc, który tam stał i to słyszał, mówił, że zagrzmiało. Inni mówili: „Anioł przemówił do Niego”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.29"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.12.30",
+      "number": 30,
+      "text": "Odpowiedział Jezus i rzekł: „Nie ze względu na Mnie rozległ się ten głos, lecz ze względu na was.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.30"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.31",
+      "number": 31,
+      "text": "Teraz odbywa się sąd nad tym światem; teraz władca tego świata zostanie wyrzucony precz.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.31"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.32",
+      "number": 32,
+      "text": "A Ja, gdy zostanę wywyższony ponad ziemię, wszystkich przyciągnę do samego siebie”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.32"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn12.hypsoo"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.33",
+      "number": 33,
+      "text": "Mówił to zaś, wskazując, jaką śmiercią miał umrzeć.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.33"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn12.hypsoo"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.34",
+      "number": 34,
+      "text": "Odpowiedział Mu więc tłum: „My słyszeliśmy z Prawa, że Chrystus trwa na wieki — jakże więc Ty mówisz, że Syn Człowieczy musi zostać wywyższony? Kim jest ten Syn Człowieczy?”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.34"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn12.hypsoo"
+      ],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.12.35",
+      "number": 35,
+      "text": "Rzekł im więc Jezus: „Jeszcze przez krótką chwilę światło jest pośród was. Chodźcie, dopóki macie światło, aby nie ogarnęła was ciemność; a kto chodzi w ciemności, nie wie, dokąd idzie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.35"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.36",
+      "number": 36,
+      "text": "Dopóki macie światło, pokładajcie ufność w świetle, abyście stali się dziećmi światłości”. To powiedział Jezus, a odszedłszy, ukrył się przed nimi.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.36"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.37",
+      "number": 37,
+      "text": "Chociaż zaś dokonał wobec nich tylu znaków, nie pokładali w Nim ufności —",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.37"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "pericope": "Niewiara tłumu i ostatnie wezwanie Światłości"
+    },
+    {
+      "id": "JHN.12.38",
+      "number": 38,
+      "text": "aby wypełniło się słowo proroka Izajasza, który powiedział: „Panie, kto uwierzył naszemu przesłaniu? I komu objawiło się ramię Pana?”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.38"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.39",
+      "number": 39,
+      "text": "Dlatego nie mogli zaufać, bo znów powiedział Izajasz:",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.39"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.40",
+      "number": 40,
+      "text": "„Zaślepił ich oczy i uczynił twardym ich serce, aby nie widzieli oczami i nie zrozumieli sercem, i nie zawrócili — a Ja bym ich uzdrowił”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.40"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn12.isaiah"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.41",
+      "number": 41,
+      "text": "To powiedział Izajasz, ponieważ ujrzał Jego chwałę i mówił o Nim.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.41"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn12.isaiah"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.42",
+      "number": 42,
+      "text": "Mimo to jednak także spośród przywódców wielu Mu zaufało, lecz z powodu faryzeuszy nie wyznawali tego otwarcie, aby nie zostać wyłączonymi z synagogi;",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.42"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.12.43",
+      "number": 43,
+      "text": "pokochali bowiem chwałę ludzką bardziej niż chwałę Boga.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.43"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.44",
+      "number": 44,
+      "text": "Jezus zaś zawołał donośnie i rzekł: „Kto pokłada ufność we Mnie, nie we Mnie pokłada ufność, lecz w Tym, który Mnie posłał;",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.44"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.12.45",
+      "number": 45,
+      "text": "a kto patrzy na Mnie, patrzy na Tego, który Mnie posłał.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.45"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.46",
+      "number": 46,
+      "text": "Ja jako światło przyszedłem na świat, aby każdy, kto pokłada we Mnie ufność, nie pozostał w ciemności.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.46"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.47",
+      "number": 47,
+      "text": "A jeśli ktoś usłyszy Moje słowa i ich nie zachowa, Ja go nie sądzę; nie przyszedłem bowiem po to, aby sądzić świat, lecz aby świat zbawić.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.47"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.48",
+      "number": 48,
+      "text": "Kto Mnie odrzuca i nie przyjmuje Moich słów, ma swojego sędziego — słowo, które wypowiedziałem, ono właśnie osądzi go w dniu ostatecznym.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.48"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.49",
+      "number": 49,
+      "text": "Ponieważ Ja nie mówiłem sam z siebie, lecz Ojciec, który Mnie posłał, On sam dał Mi nakaz, co mam powiedzieć i co głosić.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.49"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.12.50",
+      "number": 50,
+      "text": "I wiem, że Jego nakaz jest życiem wiecznym. Co więc Ja mówię, mówię tak, jak powiedział Mi Ojciec”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.12.50"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.JHN.12.1",
+      "verseId": "JHN.12.1",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ὁ οὖν Ἰησοῦς πρὸ ἓξ ἡμερῶν τοῦ πάσχα ἦλθεν εἰς Βηθανίαν, ὅπου ἦν Λάζαρος ὁ τεθνηκώς ὃν ἤγειρεν ἐκ νεκρῶν ὁ Ἰησοῦς.",
+      "transliteration": "Ho oun Iēsous pro hex hēmerōn tou pascha ēlthen eis Bēthanian hopou ēn Lazaros ho tethnēkōs hon ēgeiren ek nekrōn ho Iēsous",
+      "literalGloss": "[ten/ta/to] therefore Jesus before six dzień [ten/ta/to] Passover to come toward Bethany where(-ever) było/był/była Lazarus [ten/ta/to] to die which to arise out from dead [ten/ta/to] Jesus",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.2",
+      "verseId": "JHN.12.2",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐποίησαν οὖν αὐτῷ δεῖπνον ἐκεῖ, καὶ ἡ Μάρθα διηκόνει· ὁ δὲ Λάζαρος εἷς ἦν ἐκ τῶν ἀνακειμένων σὺν αὐτῷ.",
+      "transliteration": "epoiēsan oun autō deipnon ekei kai hē Martha diēkonei ho de Lazaros heis ēn ek tōn anakeimenōn sun autō",
+      "literalGloss": "to do therefore he dinner there i/a [ten/ta/to] Martha to serve [ten/ta/to] i/a Lazarus one było/był/była out from [ten/ta/to] to recline u/z he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.3",
+      "verseId": "JHN.12.3",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἡ οὖν Μαριὰμ λαβοῦσα λίτραν μύρου νάρδου πιστικῆς πολυτίμου ἤλειψεν τοὺς πόδας τοῦ Ἰησοῦ καὶ ἐξέμαξεν ταῖς θριξὶν αὐτῆς τοὺς πόδας αὐτοῦ· ἡ δὲ οἰκία ἐπληρώθη ἐκ τῆς ὀσμῆς τοῦ μύρου.",
+      "transliteration": "hē oun Mariam labousa litran murou nardou pistikēs polutimou ēleipsen tous podas tou Iēsou kai exemaxen tais thrixin autēs tous podas autou hē de oikia eplērōthē ek tēs osmēs tou murou",
+      "literalGloss": "[ten/ta/to] therefore Mary to take pound ointment nard pure valuable to anoint [ten/ta/to] noga [ten/ta/to] Jesus i/a to wipe off [ten/ta/to] hair he [ten/ta/to] noga he [ten/ta/to] but home to fulfill u/z [ten/ta/to] aroma [ten/ta/to] ointment",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.4",
+      "verseId": "JHN.12.4",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "λέγει δὲ Ἰούδας Σίμωνος ὁ Ἰσκαριώτης εἷς ἐκ τῶν μαθητῶν αὐτοῦ, ὁ μέλλων αὐτὸν παραδιδόναι·",
+      "transliteration": "legei de Ioudas Simōnos ho Iskariōtēs heis ek tōn mathētōn autou ho mellōn auton paradidonai",
+      "literalGloss": "to speak but Judah Simon [ten/ta/to] Iscariot one out from [ten/ta/to] disciple he [ten/ta/to] to ensue he to deliver",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.5",
+      "verseId": "JHN.12.5",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "διὰ τί τοῦτο τὸ μύρον οὐκ ἐπράθη τριακοσίων δηναρίων καὶ ἐδόθη πτωχοῖς;",
+      "transliteration": "dia ti touto to muron ouk eprathē triakosiōn dēnariōn kai edothē ptōchois",
+      "literalGloss": "through which? this [ten/ta/to] ointment no to sell three hundred denarius i/a to give poor",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.6",
+      "verseId": "JHN.12.6",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "εἶπεν δὲ τοῦτο οὐχ ὅτι περὶ τῶν πτωχῶν ἔμελεν αὐτῷ, ἀλλ᾽ ὅτι κλέπτης ἦν καὶ τὸ γλωσσόκομον ἔχων καὶ τὰ βαλλόμενα ἐβάσταζεν.¶",
+      "transliteration": "eipen de touto ouch hoti peri tōn ptōchōn emelen autō all᾽ hoti kleptēs ēn kai to glōssokomon echōn kai ta ballomena ebastazen",
+      "literalGloss": "to say but this no that about [ten/ta/to] poor to concern he but that thief to be i/a [ten/ta/to] moneybag to have i/a [ten/ta/to] to throw to carry",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.7",
+      "verseId": "JHN.12.7",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Εἶπεν οὖν ὁ Ἰησοῦς· ἄφες αὐτήν, ἵνα εἰς τὴν ἡμέραν τοῦ ἐνταφιασμοῦ μου τηρήσῃ αὐτό·",
+      "transliteration": "Eipen oun ho Iēsous aphes autēn ina eis tēn hēmeran tou entaphiasmou mou tērēsē auto",
+      "literalGloss": "to say therefore [ten/ta/to] Jesus to release he in order that toward [ten/ta/to] dzień [ten/ta/to] burial I to keep he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.8",
+      "verseId": "JHN.12.8",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "τοὺς πτωχοὺς γὰρ πάντοτε ἔχετε μεθ᾽ ἑαυτῶν, ἐμὲ δὲ οὐ πάντοτε ἔχετε.¶",
+      "transliteration": "tous ptōchous gar pantote echete meth᾽ he'autōn eme de ou pantote echete",
+      "literalGloss": "[ten/ta/to] poor for always to have u/z my I but no always to have",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.9",
+      "verseId": "JHN.12.9",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἔγνω οὖν ὁ ὄχλος πολὺς ἐκ τῶν Ἰουδαίων ὅτι ἐκεῖ ἐστιν, καὶ ἦλθον οὐ διὰ τὸν Ἰησοῦν μόνον ἀλλ᾽ ἵνα καὶ τὸν Λάζαρον ἴδωσιν ὃν ἤγειρεν ἐκ νεκρῶν.",
+      "transliteration": "Egnō oun ho ochlos polus ek tōn Ioudaiōn hoti ekei estin kai ēlthon ou dia ton Iēsoun monon all᾽ ina kai ton Lazaron idōsin hon ēgeiren ek nekrōn",
+      "literalGloss": "to know therefore [ten/ta/to] crowd wielki out from [ten/ta/to] Jewish that there to be i/a to come no through [ten/ta/to] Jesus alone but in order that i/a [ten/ta/to] Lazarus to perceive which to arise out from dead",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.10",
+      "verseId": "JHN.12.10",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐβουλεύσαντο δὲ οἱ ἀρχιερεῖς ἵνα καὶ τὸν Λάζαρον ἀποκτείνωσιν,",
+      "transliteration": "ebouleusanto de hoi archiereis ina kai ton Lazaron apokteinōsin",
+      "literalGloss": "to plan but [ten/ta/to] high-priest in order that i/a [ten/ta/to] Lazarus to kill",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.11",
+      "verseId": "JHN.12.11",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὅτι πολλοὶ δι᾽ αὐτὸν ὑπῆγον τῶν Ἰουδαίων καὶ ἐπίστευον εἰς τὸν Ἰησοῦν.¶",
+      "transliteration": "hoti polloi di᾽ auton hupēgon tōn Ioudaiōn kai episteuon eis ton Iēsoun",
+      "literalGloss": "that much through he to go [ten/ta/to] Jewish i/a to trust (in) w [ten/ta/to] Jesus",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.12",
+      "verseId": "JHN.12.12",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Τῇ ἐπαύριον ὁ ὄχλος πολὺς ὁ ἐλθὼν εἰς τὴν ἑορτήν, ἀκούσαντες ὅτι ἔρχεται ὁ Ἰησοῦς εἰς Ἱεροσόλυμα,",
+      "transliteration": "Tēa epaurion ho ochlos polus ho elthōn eis tēn he'ortēn akousantes hoti erchetai ho Iēsous eis Hi'erosoluma",
+      "literalGloss": "[ten/ta/to] the next day [ten/ta/to] crowd wielki [ten/ta/to] to come toward [ten/ta/to] festival to hear that to come [ten/ta/to] Jesus toward Jerusalem",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.13",
+      "verseId": "JHN.12.13",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἔλαβον τὰ βαΐα τῶν φοινίκων καὶ ἐξῆλθον εἰς ὑπάντησιν αὐτῷ καὶ ἐκραύγαζον· ὡσαννά, εὐλογημένος ὁ ἐρχόμενος ἐν ὀνόματι κυρίου καὶ ὁ βασιλεὺς τοῦ Ἰσραήλ.¶",
+      "transliteration": "elabon ta baia tōn phoinikōn kai exēlthon eis hupantēsin autō kai ekraugazon hōsanna eulogēmenos ho erchomenos en onomati kuriou kai ho basileus tou Israēl",
+      "literalGloss": "to take [ten/ta/to] palm branch [ten/ta/to] palm i/a to go out toward meeting he i/a to shout Hosanna! to praise [ten/ta/to] to come w imię lord i/a [ten/ta/to] król [ten/ta/to] Israel",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.14",
+      "verseId": "JHN.12.14",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Εὑρὼν δὲ ὁ Ἰησοῦς ὀνάριον ἐκάθισεν ἐπ᾽ αὐτό, καθώς ἐστιν γεγραμμένον·",
+      "transliteration": "Heurōn de ho Iēsous onarion ekathisen ep᾽ auto kathōs estin gegrammenon",
+      "literalGloss": "to find but [ten/ta/to] Jesus young donkey to seat upon he as to be to write",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.15",
+      "verseId": "JHN.12.15",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "μὴ φοβοῦ θυγάτηρ Σιών· ἰδοὺ ὁ βασιλεύς σου ἔρχεται καθήμενος ἐπὶ πῶλον ὄνου.",
+      "transliteration": "mē phobou thugatēr Siōn idou ho basileus sou erchetai kathēmenos epi pōlon onou",
+      "literalGloss": "not to fear daughter Zion look! [ten/ta/to] król you to come to sit upon colt donkey",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.16",
+      "verseId": "JHN.12.16",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ταῦτα δὲ οὐκ ἔγνωσαν αὐτοῦ οἱ μαθηταὶ τὸ πρῶτον, ἀλλ᾽ ὅτε ἐδοξάσθη ὁ Ἰησοῦς, τότε ἐμνήσθησαν ὅτι ταῦτα ἦν ἐπ᾽ αὐτῷ γεγραμμένα καὶ ταῦτα ἐποίησαν αὐτῷ.¶",
+      "transliteration": "tauta de ouk egnōsan autou hoi mathētai to prōton all᾽ hote edoxasthē ho Iēsous tote emnēsthēsan hoti tauta ēn ep᾽ autō gegrammena kai tauta epoiēsan autō",
+      "literalGloss": "this but no to know he [ten/ta/to] disciple [ten/ta/to] pierwszy but when to glorify [ten/ta/to] Jesus then to remember that this to be upon he to write i/a this to do he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.17",
+      "verseId": "JHN.12.17",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἐμαρτύρει οὖν ὁ ὄχλος ὁ ὢν μετ᾽ αὐτοῦ, ὅτε τὸν Λάζαρον ἐφώνησεν ἐκ τοῦ μνημείου καὶ ἤγειρεν αὐτὸν ἐκ νεκρῶν.",
+      "transliteration": "Emarturei oun ho ochlos ho ōn met᾽ autou hote ton Lazaron ephōnēsen ek tou mnēmeiou kai ēgeiren auton ek nekrōn",
+      "literalGloss": "to testify therefore [ten/ta/to] crowd [ten/ta/to] to be u/z he when [ten/ta/to] Lazarus to call out from [ten/ta/to] grave i/a to arise he out from dead",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.18",
+      "verseId": "JHN.12.18",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "διὰ τοῦτο καὶ ὑπήντησεν αὐτῷ ὁ ὄχλος, ὅτι ἤκουσαν τοῦτο αὐτὸν πεποιηκέναι τὸ σημεῖον.¶",
+      "transliteration": "dia touto kai hupēntēsen autō ho ochlos hoti ēkousan touto auton pepoiēkenai to sēmeion",
+      "literalGloss": "through this i/a to go meet he [ten/ta/to] crowd that to hear this he to do [ten/ta/to] sign",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.19",
+      "verseId": "JHN.12.19",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Οἱ οὖν Φαρισαῖοι εἶπαν πρὸς ἑαυτούς· θεωρεῖτε ὅτι οὐκ ὠφελεῖτε οὐδέν; ἴδε ὁ κόσμος ὀπίσω αὐτοῦ ἀπῆλθεν.¶",
+      "transliteration": "Hoi oun Pharisaioi eipan pros he'autous theōreite hoti ouk ōpheleite ouden ide ho kosmos opisō autou apēlthen",
+      "literalGloss": "[ten/ta/to] therefore Pharisee to say to my to see that no to help none look! [ten/ta/to] świat after he to go away",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.20",
+      "verseId": "JHN.12.20",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἦσαν δὲ Ἕλληνές τινες ἐκ τῶν ἀναβαινόντων ἵνα προσκυνήσωσιν ἐν τῇ ἑορτῇ.",
+      "transliteration": "Ēsan de Hellēnes tines ek tōn anabainontōn ina proskunēsōsin en tēa he'ortēa",
+      "literalGloss": "to be but a Greek one out from [ten/ta/to] to ascend in order that to worship w [ten/ta/to] festival",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.21",
+      "verseId": "JHN.12.21",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "οὗτοι οὖν προσῆλθον Φιλίππῳ τῷ ἀπὸ Βηθσαϊδὰ τῆς Γαλιλαίας καὶ ἠρώτων αὐτὸν λέγοντες· κύριε, θέλομεν τὸν Ἰησοῦν ἰδεῖν.",
+      "transliteration": "houtoi oun prosēlthon Philippō tō apo Bēthsaida tēs Galilaias kai ērōtōn auton legontes kurie thelomen ton Iēsoun idein",
+      "literalGloss": "this therefore to come near Philip [ten/ta/to] away from Bethsaida [ten/ta/to] Galilee i/a to ask he to speak lord to will [ten/ta/to] Jesus to perceive",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.22",
+      "verseId": "JHN.12.22",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἔρχεται ὁ Φίλιππος καὶ λέγει τῷ Ἀνδρέᾳ, καὶ πάλιν ἔρχεται Ἀνδρέας καὶ Φίλιππος καὶ λέγουσιν τῷ Ἰησοῦ.",
+      "transliteration": "erchetai ho Philippos kai legei tō Andrea kai palin erchetai Andreas kai Philippos kai legousin tō Iēsou",
+      "literalGloss": "to come [ten/ta/to] Philip i/a to speak [ten/ta/to] Andrew i/a again to come Andrew i/a Philip i/a to speak [ten/ta/to] Jesus",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.23",
+      "verseId": "JHN.12.23",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὁ δὲ Ἰησοῦς ἀποκρίνεται αὐτοῖς λέγων· ἐλήλυθεν ἡ ὥρα ἵνα δοξασθῇ ὁ υἱὸς τοῦ ἀνθρώπου.",
+      "transliteration": "ho de Iēsous apokrinetai autois legōn elēluthen hē hōra ina doxasthēa ho huios tou anthrōpou",
+      "literalGloss": "[ten/ta/to] i/a Jesus to answer he to speak to come [ten/ta/to] hour in order that to glorify [ten/ta/to] syn [ten/ta/to] a human",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.24",
+      "verseId": "JHN.12.24",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἀμὴν ἀμὴν λέγω ὑμῖν· ἐὰν μὴ ὁ κόκκος τοῦ σίτου πεσὼν εἰς τὴν γῆν ἀποθάνῃ, αὐτὸς μόνος μένει· ἐὰν δὲ ἀποθάνῃ, πολὺν καρπὸν φέρει.",
+      "transliteration": "amēn amēn legō humin ean mē ho kokkos tou sitou pesōn eis tēn gēn apothanē autos monos menei ean de apothanē polun karpon pherei",
+      "literalGloss": "amen amen to speak you if not [ten/ta/to] seed [ten/ta/to] grain to collapse toward [ten/ta/to] ziemia to die he alone to stay if but to die much fruit to bear",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.25",
+      "verseId": "JHN.12.25",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὁ φιλῶν τὴν ψυχὴν αὐτοῦ ἀπολλύει αὐτήν, καὶ ὁ μισῶν τὴν ψυχὴν αὐτοῦ ἐν τῷ κόσμῳ τούτῳ εἰς ζωὴν αἰώνιον φυλάξει αὐτήν.¶",
+      "transliteration": "ho philōn tēn psuchēn autou apolluei autēn kai ho misōn tēn psuchēn autou en tō kosmō toutō eis zōēn aiōnion phulaxei autēn",
+      "literalGloss": "[ten/ta/to] to love [ten/ta/to] dusza he to destroy he i/a [ten/ta/to] to hate [ten/ta/to] dusza he w [ten/ta/to] świat this toward życie eternal to keep he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.26",
+      "verseId": "JHN.12.26",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἐὰν ἐμοί τις διακονῇ, ἐμοὶ ἀκολουθείτω· καὶ ὅπου εἰμὶ ἐγώ, ἐκεῖ καὶ ὁ διάκονος ὁ ἐμὸς ἔσται. καὶ ἐάν τις ἐμοὶ διακονῇ, τιμήσει αὐτὸν ὁ πατήρ.¶",
+      "transliteration": "Ean emoi tis diakonēa emoi akoloutheitō kai hopou eimi egō ekei kai ho diakonos ho emos estai kai ean tis emoi diakonēa timēsei auton ho patēr",
+      "literalGloss": "if I one to serve I to follow i/a where(-ever) to be I there i/a [ten/ta/to] sługa [ten/ta/to] my to be i/a if one I to serve to honor he [ten/ta/to] ojciec",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.27",
+      "verseId": "JHN.12.27",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Νῦν ἡ ψυχή μου τετάρακται, καὶ τί εἴπω; πάτερ, σῶσόν με ἐκ τῆς ὥρας ταύτης; ἀλλὰ διὰ τοῦτο ἦλθον εἰς τὴν ὥραν ταύτην.",
+      "transliteration": "Nun hē psuchē mou tetaraktai kai ti eipō pater sōson me ek tēs hōras tautēs alla dia touto ēlthon eis tēn hōran tautēn",
+      "literalGloss": "now [ten/ta/to] dusza I to trouble i/a which? to say ojciec to save I out from [ten/ta/to] hour this but through this to come toward [ten/ta/to] hour this",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.28",
+      "verseId": "JHN.12.28",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "πάτερ, δόξασόν σου τὸ ὄνομα. ἦλθεν οὖν φωνὴ ἐκ τοῦ οὐρανοῦ· καὶ ἐδόξασα καὶ πάλιν δοξάσω.",
+      "transliteration": "pater doxason sou to onoma ēlthen oun phōnē ek tou ouranou kai edoxasa kai palin doxasō",
+      "literalGloss": "ojciec to glorify you [ten/ta/to] imię to come therefore voice out from [ten/ta/to] niebo i/a to glorify i/a again to glorify",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.29",
+      "verseId": "JHN.12.29",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὁ οὖν ὄχλος ὁ ἑστὼς καὶ ἀκούσας ἔλεγεν βροντὴν γεγονέναι. ἄλλοι ἔλεγον· ἄγγελος αὐτῷ λελάληκεν.¶",
+      "transliteration": "ho oun ochlos ho hestōs kai akousas elegen brontēn gegonenai alloi elegon angelos autō lelalēken",
+      "literalGloss": "[ten/ta/to] therefore crowd [ten/ta/to] to stand i/a to hear to speak thunder to be another to speak anioł he to speak",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.30",
+      "verseId": "JHN.12.30",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἀπεκρίθη ὁ Ἰησοῦς καὶ εἶπεν· οὐ δι᾽ ἐμὲ ἡ φωνὴ αὕτη γέγονεν ἀλλὰ δι᾽ ὑμᾶς.",
+      "transliteration": "Apekrithē ho Iēsous kai eipen ou di᾽ eme hē phōnē hautē gegonen alla di᾽ humas",
+      "literalGloss": "to answer [ten/ta/to] Jesus i/a to say no through I [ten/ta/to] voice this to be but through you",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.31",
+      "verseId": "JHN.12.31",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "νῦν κρίσις ἐστὶν τοῦ κόσμου τούτου· νῦν ὁ ἄρχων τοῦ κόσμου τούτου ἐκβληθήσεται ἔξω,",
+      "transliteration": "nun krisis estin tou kosmou toutou nun ho archōn tou kosmou toutou ekblēthēsetai exō",
+      "literalGloss": "now judgment to be [ten/ta/to] świat this now [ten/ta/to] ruler [ten/ta/to] świat this to expel out",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.32",
+      "verseId": "JHN.12.32",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "κἀγὼ ἐὰν ὑψωθῶ ἐκ τῆς γῆς, πάντας ἑλκύσω πρὸς ἐμαυτόν.",
+      "transliteration": "kagō ean hupsōthō ek tēs gēs pantas helkusō pros emauton",
+      "literalGloss": "and I if to lift up out from [ten/ta/to] ziemia all to draw to myself",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.33",
+      "verseId": "JHN.12.33",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "τοῦτο δὲ ἔλεγεν σημαίνων ποίῳ θανάτῳ ἤμελλεν ἀποθνῄσκειν.¶",
+      "transliteration": "touto de elegen sēmainōn poiō thanatō ēmellen apothnēskein",
+      "literalGloss": "this but to speak to signify what? śmierć to ensue to die",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.34",
+      "verseId": "JHN.12.34",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἀπεκρίθη οὖν αὐτῷ ὁ ὄχλος· ἡμεῖς ἠκούσαμεν ἐκ τοῦ νόμου ὅτι ὁ χριστὸς μένει εἰς τὸν αἰῶνα, καὶ πῶς λέγεις σὺ ὅτι δεῖ ὑψωθῆναι τὸν υἱὸν τοῦ ἀνθρώπου; τίς ἐστιν οὗτος ὁ υἱὸς τοῦ ἀνθρώπου;¶",
+      "transliteration": "Apekrithē oun autō ho ochlos hēmeis ēkousamen ek tou nomou hoti ho christos menei eis ton aiōna kai pōs legeis su hoti dei hupsōthēnai ton huion tou anthrōpou tis estin houtos ho huios tou anthrōpou",
+      "literalGloss": "to answer therefore he [ten/ta/to] crowd I to hear out from [ten/ta/to] prawo that [ten/ta/to] Christ to stay toward [ten/ta/to] an age i/a how?! to speak you that be necessary to lift up [ten/ta/to] syn [ten/ta/to] a human which? to be this [ten/ta/to] syn [ten/ta/to] a human",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.35",
+      "verseId": "JHN.12.35",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Εἶπεν οὖν αὐτοῖς ὁ Ἰησοῦς· ἔτι μικρὸν χρόνον τὸ φῶς ἐν ὑμῖν ἐστιν. περιπατεῖτε ὡς τὸ φῶς ἔχετε, ἵνα μὴ σκοτία ὑμᾶς καταλάβῃ· καὶ ὁ περιπατῶν ἐν τῇ σκοτίᾳ οὐκ οἶδεν ποῦ ὑπάγει.",
+      "transliteration": "Eipen oun autois ho Iēsous eti mikron chronon to phōs en humin estin peripateite hōs to phōs echete ina mē skotia humas katalabē kai ho peripatōn en tēa skotia ouk oiden pou hupagei",
+      "literalGloss": "to say therefore he [ten/ta/to] Jesus still small czas [ten/ta/to] światło w you to be to walk which [ten/ta/to] światło to have in order that not ciemność you to grasp i/a [ten/ta/to] to walk w [ten/ta/to] ciemność no to perceive where? to go",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.36",
+      "verseId": "JHN.12.36",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὡς τὸ φῶς ἔχετε, πιστεύετε εἰς τὸ φῶς, ἵνα υἱοὶ φωτὸς γένησθε. ταῦτα ἐλάλησεν ὁ Ἰησοῦς, καὶ ἀπελθὼν ἐκρύβη ἀπ᾽ αὐτῶν.¶",
+      "transliteration": "hōs to phōs echete pisteuete eis to phōs ina huioi phōtos genēsthe tauta elalēsen ho Iēsous kai apelthōn ekrubē ap᾽ autōn",
+      "literalGloss": "which [ten/ta/to] światło to have to trust (in) w [ten/ta/to] światło in order that syn światło to be this to speak [ten/ta/to] Jesus i/a to go away to hide away from he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.37",
+      "verseId": "JHN.12.37",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Τοσαῦτα δὲ αὐτοῦ σημεῖα πεποιηκότος ἔμπροσθεν αὐτῶν οὐκ ἐπίστευον εἰς αὐτόν,",
+      "transliteration": "Tosauta de autou sēmeia pepoiēkotos emprosthen autōn ouk episteuon eis auton",
+      "literalGloss": "so great but he sign to do before he no to trust (in) w he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.38",
+      "verseId": "JHN.12.38",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἵνα ὁ λόγος Ἠσαΐου τοῦ προφήτου πληρωθῇ ὃν εἶπεν· κύριε, τίς ἐπίστευσεν τῇ ἀκοῇ ἡμῶν; καὶ ὁ βραχίων κυρίου τίνι ἀπεκαλύφθη;",
+      "transliteration": "ina ho logos Ēsaiou tou prophētou plērōthēa hon eipen kurie tis episteusen tēa akoēa hēmōn kai ho brachiōn kuriou tini apekaluphthē",
+      "literalGloss": "in order that [ten/ta/to] Słowo Isaiah [ten/ta/to] prorok to fulfill which to say lord which? to trust (in) [ten/ta/to] hearing I i/a [ten/ta/to] arm lord which? to reveal",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.39",
+      "verseId": "JHN.12.39",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "διὰ τοῦτο οὐκ ἠδύναντο πιστεύειν, ὅτι πάλιν εἶπεν Ἠσαΐας·",
+      "transliteration": "dia touto ouk ēdunanto pisteuein hoti palin eipen Ēsaias",
+      "literalGloss": "through this no be able to trust (in) that again to say Isaiah",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.40",
+      "verseId": "JHN.12.40",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "τετύφλωκεν αὐτῶν τοὺς ὀφθαλμοὺς καὶ ἐπώρωσεν αὐτῶν τὴν καρδίαν, ἵνα μὴ ἴδωσιν τοῖς ὀφθαλμοῖς καὶ νοήσωσιν τῇ καρδίᾳ καὶ στραφῶσιν καὶ ἰάσομαι αὐτούς.¶",
+      "transliteration": "tetuphlōken autōn tous ophthalmous kai epōrōsen autōn tēn kardian ina mē idōsin tois ophthalmois kai noēsōsin tēa kardia kai straphōsin kai iasomai autous",
+      "literalGloss": "to blind he [ten/ta/to] oko i/a to harden he [ten/ta/to] serce in order that not to perceive [ten/ta/to] oko i/a to understand [ten/ta/to] serce i/a to turn i/a to heal he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.41",
+      "verseId": "JHN.12.41",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ταῦτα εἶπεν Ἠσαΐας ὅτι εἶδεν τὴν δόξαν αὐτοῦ καὶ ἐλάλησεν περὶ αὐτοῦ.",
+      "transliteration": "Tauta eipen Ēsaias hoti eiden tēn doxan autou kai elalēsen peri autou",
+      "literalGloss": "this to say Isaiah that to perceive [ten/ta/to] chwała he i/a to speak about he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.42",
+      "verseId": "JHN.12.42",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὅμως μέντοι καὶ ἐκ τῶν ἀρχόντων πολλοὶ ἐπίστευσαν εἰς αὐτόν, ἀλλὰ διὰ τοὺς Φαρισαίους οὐχ ὡμολόγουν, ἵνα μὴ ἀποσυνάγωγοι γένωνται.",
+      "transliteration": "homōs mentoi kai ek tōn archontōn polloi episteusan eis auton alla dia tous Pharisaious ouch hōmologoun ina mē aposunagōgoi genōntai",
+      "literalGloss": "just as yet i/a out from [ten/ta/to] ruler much to trust (in) w he but through [ten/ta/to] Pharisee no to confess in order that not excommunicated to be",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.43",
+      "verseId": "JHN.12.43",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἠγάπησαν γὰρ τὴν δόξαν τῶν ἀνθρώπων μᾶλλον ἤπερ τὴν δόξαν τοῦ θεοῦ.¶",
+      "transliteration": "ēgapēsan gar tēn doxan tōn anthrōpōn mallon ēper tēn doxan tou theou",
+      "literalGloss": "to love for [ten/ta/to] chwała [ten/ta/to] a human more than [ten/ta/to] chwała [ten/ta/to] God",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.44",
+      "verseId": "JHN.12.44",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἰησοῦς δὲ ἔκραξεν καὶ εἶπεν· ὁ πιστεύων εἰς ἐμὲ οὐ πιστεύει εἰς ἐμὲ ἀλλ᾽ εἰς τὸν πέμψαντά με·",
+      "transliteration": "Iēsous de ekraxen kai eipen ho pisteuōn eis eme ou pisteuei eis eme all᾽ eis ton pempsanta me",
+      "literalGloss": "Jesus but to cry i/a to say [ten/ta/to] to trust (in) w I no to trust (in) w I but w [ten/ta/to] to send I",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.45",
+      "verseId": "JHN.12.45",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ ὁ θεωρῶν ἐμὲ θεωρεῖ τὸν πέμψαντά με.",
+      "transliteration": "kai ho theōrōn eme theōrei ton pempsanta me",
+      "literalGloss": "i/a [ten/ta/to] to see I to see [ten/ta/to] to send I",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.46",
+      "verseId": "JHN.12.46",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐγὼ φῶς εἰς τὸν κόσμον ἐλήλυθα, ἵνα πᾶς ὁ πιστεύων εἰς ἐμὲ ἐν τῇ σκοτίᾳ μὴ μείνῃ.",
+      "transliteration": "egō phōs eis ton kosmon elēlutha ina pas ho pisteuōn eis eme en tēa skotia mē meinē",
+      "literalGloss": "I światło toward [ten/ta/to] świat to come in order that all [ten/ta/to] to trust (in) w I w [ten/ta/to] ciemność not to stay",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.47",
+      "verseId": "JHN.12.47",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ ἐάν τίς μου ἀκούσῃ τῶν ῥημάτων καὶ μὴ φυλάξῃ, ἐγὼ οὐ κρίνω αὐτόν· οὐ γὰρ ἦλθον ἵνα κρίνω τὸν κόσμον ἀλλ᾽ ἵνα σώσω τὸν κόσμον.",
+      "transliteration": "kai ean tis mou akousē tōn rhēmatōn kai mē phulaxē egō ou krinō auton ou gar ēlthon ina krinō ton kosmon all᾽ ina sōsō ton kosmon",
+      "literalGloss": "i/a if one I to hear [ten/ta/to] declaration i/a not to keep I no to judge he no for to come in order that to judge [ten/ta/to] świat but in order that to save [ten/ta/to] świat",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.48",
+      "verseId": "JHN.12.48",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὁ ἀθετῶν ἐμὲ καὶ μὴ λαμβάνων τὰ ῥήματά μου ἔχει τὸν κρίνοντα αὐτόν· ὁ λόγος ὃν ἐλάλησα, ἐκεῖνος κρινεῖ αὐτὸν ἐν τῇ ἐσχάτῃ ἡμέρᾳ.",
+      "transliteration": "ho athetōn eme kai mē lambanōn ta rhēmata mou echei ton krinonta auton ho logos hon elalēsa ekeinos krinei auton en tēa eschatē hēmera",
+      "literalGloss": "[ten/ta/to] to reject I i/a not to take [ten/ta/to] declaration I to have [ten/ta/to] to judge he [ten/ta/to] Słowo which to speak that to judge he w [ten/ta/to] ostatni dzień",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.49",
+      "verseId": "JHN.12.49",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὅτι ἐγὼ ἐξ ἐμαυτοῦ οὐκ ἐλάλησα, ἀλλ᾽ ὁ πέμψας με πατήρ, αὐτός μοι ἐντολὴν δέδωκεν τί εἴπω καὶ τί λαλήσω.",
+      "transliteration": "hoti egō ex emautou ouk elalēsa all᾽ ho pempsas me patēr autos moi entolēn dedōken ti eipō kai ti lalēsō",
+      "literalGloss": "that I out from myself no to speak but [ten/ta/to] to send I ojciec he I przykazanie to give which? to say i/a which? to speak",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.12.50",
+      "verseId": "JHN.12.50",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ οἶδα ὅτι ἡ ἐντολὴ αὐτοῦ ζωὴ αἰώνιός ἐστιν. ἃ οὖν ἐγὼ λαλῶ, καθὼς εἴρηκέν μοι ὁ πατήρ, οὕτως λαλῶ.¶",
+      "transliteration": "kai oida hoti hē entolē autou zōē aiōnios estin ha oun egō lalō kathōs eirēken moi ho patēr houtōs lalō",
+      "literalGloss": "i/a to perceive that [ten/ta/to] przykazanie he życie eternal to be which therefore I to speak as to say I [ten/ta/to] ojciec thus(-ly) to speak",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.jhn12.psyche",
+      "term": "ψυχή (psychḗ) w w. 25",
+      "verseRefs": [
+        "JHN.12.25"
+      ],
+      "status": "zweryfikowane (oczekuje na L0)",
+      "summary": "Podobnie jak w J 10,11–17 słowo ψυχή oznacza tu ludzkie życie doczesne i własne „ja”. Przeciwstawienie „kocha swoje życie” i „życie wieczne” (ζωὴν αἰώνιον) uwidacznia wezwanie do oddania siebie na wzór ziarna."
+    },
+    {
+      "id": "study.jhn12.hypsoo",
+      "term": "ὑψωθῶ ἐκ τῆς γῆς (w. 32–34)",
+      "verseRefs": [
+        "JHN.12.32",
+        "JHN.12.33",
+        "JHN.12.34"
+      ],
+      "status": "zweryfikowane (oczekuje na L0)",
+      "summary": "Janowe słowo-klucz o podwójnym znaczeniu: fizyczne podniesienie na krzyżu (w. 33) i królewskie wywyższenie ku chwale, przez które Chrystus „wszystkich przyciąga do samego siebie” (w. 32)."
+    },
+    {
+      "id": "study.jhn12.isaiah",
+      "term": "Widzenie Izajasza (Iz 6,10; J 12,41)",
+      "verseRefs": [
+        "JHN.12.40",
+        "JHN.12.41"
+      ],
+      "status": "zweryfikowane (oczekuje na L0)",
+      "summary": "Ewangelista stwierdza, że prorok Izajasz (Iz 6,1–10) „ujrzał Jego chwałę” (Chrystusa) — bezpośrednio łącząc chwałę JHWH w świątyni z objawieniem Syna."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.JHN.12.1.dead",
+      "verseId": "JHN.12.1",
+      "title": "Imiesłów ὁ τεθνηκώς w w. 1",
+      "note": "Obecny w A, D, TR i źródle STEPBible, pomijany przez P66, א, B, W i SBLGNT."
+    },
+    {
+      "id": "variant.JHN.12.7.keep",
+      "verseId": "JHN.12.7",
+      "title": "Czasownik τηρήσῃ vs τετήρηκεν w w. 7",
+      "note": "Większość najstarszych świadectw (P66, P75, א, B, SBLGNT) czyta ἵνα ... τηρήσῃ („aby zachowała”); wariant bizantyjski ma τετήρηκεν („zachowała”)."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.JHN.12.24-26",
+      "verseRange": "24–26",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czego trzymam się tak kurczowo jak ziarno, które boi się wpaść w ziemię i pozostać samotne?",
+      "guidance": "Kiedy Grecy przyszli, by zobaczyć Jezusa, On nie zapowiedział błyskotliwej kariery, lecz drogę ziarna pszenicy. Tam, gdzie kończy się samolubne chronienie siebie, zaczyna się owoc na wieczność — i obecność samego Ojca.",
+      "prayerFocus": "Ojcze, naucz mnie oddawać moje życie w Twoje ręce tak, jak zaufał Ci Twój Syn. Niech nie boję się obumierać dla siebie, abym przynosił owoc, który trwa."
+    }
+  ],
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "Namaszczenie Jezusa w Betanii"
+    },
+    {
+      "verseNumber": 12,
+      "title": "Wjazd Jezusa do Jerozolimy"
+    },
+    {
+      "verseNumber": 20,
+      "title": "Grecy szukają Jezusa i ziarno pszenicy"
+    },
+    {
+      "verseNumber": 27,
+      "title": "Głos z nieba i wywyższenie Syna Człowieczego"
+    },
+    {
+      "verseNumber": 37,
+      "title": "Niewiara tłumu i ostatnie wezwanie Światłości"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "text": "Określenie „ten zmarły” (ὁ τεθνηκώς) występuje w tradycji bizantyjskiej/TR i w tekście źródłowym niniejszego wydania; najstarsze kodeksy (P66, א, B, W oraz SBLGNT) go nie zawierają."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "text": "W rękopisach występują dwa główne warianty czasownika w w. 7: tryb łączący aorystu „ἵνα ... τηρήσῃ” („aby zachowała go”, P66, P75, א, B, SBLGNT — przyjęty w tekście głównym) oraz tryb oznajmujący perfectum „τετήρηκεν” („zachowała go na dzień mojego pogrzebu”, A, D, TR)."
+    }
+  ]
+}

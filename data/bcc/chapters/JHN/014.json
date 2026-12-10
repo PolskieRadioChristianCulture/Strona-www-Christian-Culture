@@ -1,0 +1,834 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "JHN",
+  "slug": "jana",
+  "bookName": "Ewangelia według Jana",
+  "shortRef": "J 14",
+  "chapter": 14,
+  "expectedVerseCount": 31,
+  "edition": "bcc-pl",
+  "revision": "0.4.3",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "sblgnt",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Czarek (L0)",
+    "approvedAt": "2026-12-10",
+    "decisionId": "BCC-DEC-006"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-10",
+  "editorialNotice": "Przekład bezpośredni z greckiego tekstu SBLGNT / STEPBible (v0.4.3, 10 grudnia 2026 r.), opublikowany seryjnie decyzją L0 (BCC-DEC-006). Oczekuje na niezależną recenzję ludzką.",
+  "chapterTitle": "Rozdział czternasty",
+  "verses": [
+    {
+      "id": "JHN.14.1",
+      "number": 1,
+      "text": "„Niech nie trwoży się wasze serce. Ufajcie Bogu i Mnie ufajcie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.1"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.JHN.14.18-23"
+      ],
+      "pericope": "Droga, Prawda i Życie"
+    },
+    {
+      "id": "JHN.14.2",
+      "number": 2,
+      "text": "W domu mojego Ojca jest wiele mieszkań; gdyby tak nie było, powiedziałbym wam — idę bowiem przygotować wam miejsce.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.2"
+      ],
+      "variants": [
+        "variant.JHN.14.2.punctuation"
+      ],
+      "studyRefs": [
+        "study.jhn14.monai"
+      ],
+      "reflectionRefs": [],
+      "footnoteRef": 1
+    },
+    {
+      "id": "JHN.14.3",
+      "number": 3,
+      "text": "A jeśli pójdę i przygotuję wam miejsce, przyjdę znów i zabiorę was do samego siebie, abyście tam, gdzie Ja jestem, i wy byli.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.14.4",
+      "number": 4,
+      "text": "A dokąd Ja idę, wiecie — i drogę znacie”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.14.5",
+      "number": 5,
+      "text": "Mówi Mu Tomasz: „Panie, nie wiemy, dokąd idziesz — jakże więc możemy znać drogę?”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.14.6",
+      "number": 6,
+      "text": "Mówi mu Jezus: „Ja jestem drogą i prawdą, i życiem. Nikt nie przychodzi do Ojca inaczej, jak tylko przeze Mnie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.6"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.14.7",
+      "number": 7,
+      "text": "Gdybyście Mnie poznali, znalibyście także mojego Ojca; a już od teraz Go znacie i zobaczyliście Go”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.7"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.14.8",
+      "number": 8,
+      "text": "Mówi Mu Filip: „Panie, pokaż nam Ojca, a to nam wystarczy”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.8"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.14.9",
+      "number": 9,
+      "text": "Mówi mu Jezus: „Tak długo jestem z wami, a nie poznałeś Mnie, Filipie? Kto zobaczył Mnie, zobaczył Ojca! Jakże więc ty mówisz: Pokaż nam Ojca?",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.9"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.14.10",
+      "number": 10,
+      "text": "Czy nie ufasz, że Ja jestem w Ojcu, a Ojciec jest we Mnie? Słów, które Ja wam mówię, nie głoszę sam z siebie; to Ojciec, który trwa we Mnie, dokonuje swoich dzieł.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.10"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.14.11",
+      "number": 11,
+      "text": "Wierzcie Mi, że Ja jestem w Ojcu, a Ojciec we Mnie; jeśli zaś nie — wierzcie Mi ze względu na same dzieła.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.11"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.14.12",
+      "number": 12,
+      "text": "Zaprawdę, zaprawdę, mówię wam: Kto pokłada we Mnie ufność, dzieła, które Ja czynię, również i on będzie czynił — a nawet większe od nich uczyni, ponieważ Ja idę do mojego Ojca.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.12"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.14.13",
+      "number": 13,
+      "text": "I o cokolwiek poprosicie w Moim imieniu, to uczynię, aby Ojciec został otoczony chwałą w Synu.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.13"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.14.14",
+      "number": 14,
+      "text": "Jeśli o cokolwiek poprosicie Mnie w Moim imieniu, Ja to uczynię.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.14"
+      ],
+      "variants": [
+        "variant.JHN.14.14.me"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "footnoteRef": 2
+    },
+    {
+      "id": "JHN.14.15",
+      "number": 15,
+      "text": "Jeśli Mnie kochacie, będziecie strzec Moich przykazań.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.15"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "pericope": "Obietnica Orędownika — Ducha Prawdy"
+    },
+    {
+      "id": "JHN.14.16",
+      "number": 16,
+      "text": "A Ja poproszę Ojca i da wam innego Orędownika, aby był z wami na wieki —",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.16"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn14.parakletos"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.14.17",
+      "number": 17,
+      "text": "Ducha Prawdy, którego świat nie może przyjąć, ponieważ Go nie widzi ani Go nie zna. Wy Go znacie, ponieważ pozostaje u was i w was będzie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.17"
+      ],
+      "variants": [
+        "variant.JHN.14.17.estai"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "footnoteRef": 3
+    },
+    {
+      "id": "JHN.14.18",
+      "number": 18,
+      "text": "Nie zostawię was sierotami — przychodzę do was.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.18"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn14.orphanos"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.14.19",
+      "number": 19,
+      "text": "Jeszcze krótką chwilę, a świat nie będzie Mnie już oglądał; wy jednak Mnie oglądacie — ponieważ Ja żyję, również wy będziecie żyć.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.19"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.14.20",
+      "number": 20,
+      "text": "W owym dniu poznacie wy sami, że Ja jestem w moim Ojcu, a wy we Mnie i Ja w was.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.20"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.14.21",
+      "number": 21,
+      "text": "Kto ma Moje przykazania i ich strzeże, ten właśnie jest tym, który Mnie kocha; a kto Mnie kocha, będzie umiłowany przez mojego Ojca — i Ja go pokocham, i ukażę mu samego siebie”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.21"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.14.22",
+      "number": 22,
+      "text": "Mówi Mu Judasz — nie Iskariota: „Panie, cóż takiego się stało, że masz okazać samego siebie nam, a nie światu?”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.22"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.14.23",
+      "number": 23,
+      "text": "Odpowiedział Jezus i rzekł mu: „Jeśli ktoś Mnie kocha, będzie strzegł Mojego słowa, a mój Ojciec go pokocha — i przyjdziemy do niego, i uczynimy u niego mieszkanie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.23"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn14.monai"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.14.24",
+      "number": 24,
+      "text": "Kto Mnie nie kocha, nie strzeże Moich słów; a słowo, które słyszycie, nie jest Moje, lecz Ojca, który Mnie posłał.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.24"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.14.25",
+      "number": 25,
+      "text": "To wam powiedziałem, przebywając pośród was;",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.25"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "pericope": "Pokój Jezusa"
+    },
+    {
+      "id": "JHN.14.26",
+      "number": 26,
+      "text": "Orędownik zaś, Duch Święty, którego Ojciec pośle w Moim imieniu, On nauczy was wszystkiego i przypomni wam wszystko, co Ja wam powiedziałem.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.26"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn14.parakletos"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.14.27",
+      "number": 27,
+      "text": "Pokój zostawiam wam, mój pokój daję wam — nie tak, jak daje świat, Ja wam daję. Niech nie trwoży się wasze serce ani niech się nie lęka.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.27"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.14.28",
+      "number": 28,
+      "text": "Słyszeliście, że Ja wam powiedziałem: Odchodzę i przychodzę do was. Gdybyście Mnie kochali, ucieszylibyście się, że idę do Ojca — bo Ojciec jest większy ode Mnie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.28"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.14.29",
+      "number": 29,
+      "text": "I teraz powiedziałem wam przed tym, zanim to nastąpi, abyście — kiedy się stanie — uwierzyli.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.29"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.14.30",
+      "number": 30,
+      "text": "Nie będę już z wami wiele rozmawiał, nadchodzi bowiem władca tego świata — i we Mnie nie ma niczego,",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.30"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.14.31",
+      "number": 31,
+      "text": "lecz aby świat poznał, że kocham Ojca i jak nakazał Mi Ojciec, tak czynię. Wstańcie, chodźmy stąd”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.14.31"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.JHN.14.1",
+      "verseId": "JHN.14.1",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Μὴ ταρασσέσθω ὑμῶν ἡ καρδία· πιστεύετε εἰς τὸν θεὸν καὶ εἰς ἐμὲ πιστεύετε.",
+      "transliteration": "Mē tarassesthō humōn hē kardia pisteuete eis ton theon kai eis eme pisteuete",
+      "literalGloss": "not to trouble you [ten/ta/to] serce to trust (in) w [ten/ta/to] God i/a w I to trust (in)",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.2",
+      "verseId": "JHN.14.2",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐν τῇ οἰκίᾳ τοῦ πατρός μου μοναὶ πολλαί εἰσιν· εἰ δὲ μή, εἶπον ἂν ὑμῖν· ὅτι πορεύομαι ἑτοιμάσαι τόπον ὑμῖν.",
+      "transliteration": "en tēa oikia tou patros mou monai pollai eisin ei de mē eipon an humin hoti poreuomai hetoimasai topon humin",
+      "literalGloss": "w [ten/ta/to] home [ten/ta/to] ojciec I abode much to be if but not to say if you that to travel to make ready place you",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.3",
+      "verseId": "JHN.14.3",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ ἐὰν πορευθῶ καὶ ἑτοιμάσω τόπον ὑμῖν, πάλιν ἔρχομαι καὶ παραλήμψομαι ὑμᾶς πρὸς ἐμαυτόν, ἵνα ὅπου εἰμὶ ἐγὼ καὶ ὑμεῖς ἦτε.",
+      "transliteration": "kai ean poreuthō kai hetoimasō topon humin palin erchomai kai paralēmpsomai humas pros emauton ina hopou eimi egō kai humeis ēte",
+      "literalGloss": "i/a if to travel i/a to make ready place you again to come i/a to take you to myself in order that where(-ever) to be I i/a you to be",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.4",
+      "verseId": "JHN.14.4",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ ὅπου ἐγὼ ὑπάγω οἴδατε καὶ τὴν ὁδόν οἴδατε.¶",
+      "transliteration": "kai hopou egō hupagō oidate kai tēn hodon oidate",
+      "literalGloss": "i/a where(-ever) I to go to perceive i/a [ten/ta/to] droga to perceive",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.5",
+      "verseId": "JHN.14.5",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Λέγει αὐτῷ Θωμᾶς· κύριε, οὐκ οἴδαμεν ποῦ ὑπάγεις· καὶ πῶς δυνάμεθα τὴν ὁδὸν εἰδέναι;",
+      "transliteration": "Legei autō Thōmas kurie ouk oidamen pou hupageis kai pōs dunametha tēn hodon eidenai",
+      "literalGloss": "to speak he Thomas lord no to perceive where? to go i/a how?! be able [ten/ta/to] droga to perceive",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.6",
+      "verseId": "JHN.14.6",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "λέγει αὐτῷ ὁ Ἰησοῦς· ἐγώ εἰμι ἡ ὁδὸς καὶ ἡ ἀλήθεια καὶ ἡ ζωή. οὐδεὶς ἔρχεται πρὸς τὸν πατέρα εἰ μὴ δι᾽ ἐμοῦ.",
+      "transliteration": "legei autō ho Iēsous egō eimi hē hodos kai hē alētheia kai hē zōē oudeis erchetai pros ton patera ei mē di᾽ emou",
+      "literalGloss": "to speak he [ten/ta/to] Jesus I to be [ten/ta/to] droga i/a [ten/ta/to] prawda i/a [ten/ta/to] życie none to come to [ten/ta/to] ojciec if not through I",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.7",
+      "verseId": "JHN.14.7",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "εἰ ἐγνώκατέ με, καὶ τὸν πατέρα μου ἂν γνώσεσθε· καὶ ἀπ᾽ ἄρτι γινώσκετε αὐτὸν καὶ ἑωράκατε αὐτόν.",
+      "transliteration": "ei egnōkate me kai ton patera mou an gnōsesthe kai ap᾽ arti ginōskete auton kai he'ōrakate auton",
+      "literalGloss": "if to know I i/a [ten/ta/to] ojciec I if to know i/a away from now to know he i/a to see he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.8",
+      "verseId": "JHN.14.8",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "λέγει αὐτῷ Φίλιππος· κύριε, δεῖξον ἡμῖν τὸν πατέρα, καὶ ἀρκεῖ ἡμῖν.",
+      "transliteration": "legei autō Philippos kurie deixon hēmin ton patera kai arkei hēmin",
+      "literalGloss": "to speak he Philip lord to show I [ten/ta/to] ojciec i/a be sufficient I",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.9",
+      "verseId": "JHN.14.9",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "λέγει αὐτῷ ὁ Ἰησοῦς· τοσούτῳ χρόνῳ μεθ᾽ ὑμῶν εἰμι, καὶ οὐκ ἔγνωκάς με, Φίλιππε; ὁ ἑωρακὼς ἐμὲ ἑώρακεν τὸν πατέρα· καὶ πῶς σὺ λέγεις· δεῖξον ἡμῖν τὸν πατέρα;",
+      "transliteration": "legei autō ho Iēsous tosoutō chronō meth᾽ humōn eimi kai ouk egnōkas me Philippe ho he'ōrakōs eme he'ōraken ton patera kai pōs su legeis deixon hēmin ton patera",
+      "literalGloss": "to speak he [ten/ta/to] Jesus so great czas u/z you to be i/a no to know I Philip [ten/ta/to] to see I to see [ten/ta/to] ojciec i/a how?! you to speak to show I [ten/ta/to] ojciec",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.10",
+      "verseId": "JHN.14.10",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "οὐ πιστεύεις ὅτι ἐγὼ ἐν τῷ πατρὶ καὶ ὁ πατὴρ ἐν ἐμοί ἐστιν; τὰ ῥήματα ἃ ἐγὼ λέγω ὑμῖν ἀπ᾽ ἐμαυτοῦ οὐ λαλῶ· ὁ δὲ πατὴρ ὁ ἐν ἐμοὶ μένων αὐτὸς ποιεῖ τὰ ἔργα αὐτοῦ.",
+      "transliteration": "ou pisteueis hoti egō en tō patri kai ho patēr en emoi estin ta rhēmata ha egō legō humin ap᾽ emautou ou lalō ho de patēr ho en emoi menōn autos poiei ta erga autou",
+      "literalGloss": "no to trust (in) that I w [ten/ta/to] ojciec i/a [ten/ta/to] ojciec w I to be [ten/ta/to] declaration which I to speak you away from myself no to speak [ten/ta/to] but ojciec [ten/ta/to] w I to stay he to do [ten/ta/to] work he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.11",
+      "verseId": "JHN.14.11",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "πιστεύετέ μοι ὅτι ἐγὼ ἐν τῷ πατρὶ καὶ ὁ πατὴρ ἐν ἐμοί· εἰ δὲ μή, διὰ τὰ ἔργα αὐτὰ πιστεύετε μοι.¶",
+      "transliteration": "pisteuete moi hoti egō en tō patri kai ho patēr en emoi ei de mē dia ta erga auta pisteuete moi",
+      "literalGloss": "to trust (in) I that I w [ten/ta/to] ojciec i/a [ten/ta/to] ojciec w I if but not through [ten/ta/to] work he to trust (in) I",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.12",
+      "verseId": "JHN.14.12",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἀμὴν ἀμὴν λέγω ὑμῖν· ὁ πιστεύων εἰς ἐμέ, τὰ ἔργα ἃ ἐγὼ ποιῶ κἀκεῖνος ποιήσει καὶ μείζονα τούτων ποιήσει, ὅτι ἐγὼ πρὸς τὸν πατέρα μου πορεύομαι.",
+      "transliteration": "Amēn amēn legō humin ho pisteuōn eis eme ta erga ha egō poiō kakeinos poiēsei kai meizona toutōn poiēsei hoti egō pros ton patera mou poreuomai",
+      "literalGloss": "amen amen to speak you [ten/ta/to] to trust (in) w I [ten/ta/to] work which I to do and that one to do i/a wielki this to do that I to [ten/ta/to] ojciec I to travel",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.13",
+      "verseId": "JHN.14.13",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ ὅ τι ἂν αἰτήσητε ἐν τῷ ὀνόματί μου, τοῦτο ποιήσω, ἵνα δοξασθῇ ὁ πατὴρ ἐν τῷ υἱῷ.",
+      "transliteration": "kai ho ti an aitēsēte en tō onomati mou touto poiēsō ina doxasthēa ho patēr en tō huiō",
+      "literalGloss": "i/a which one if to ask w [ten/ta/to] imię I this to do in order that to glorify [ten/ta/to] ojciec w [ten/ta/to] syn",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.14",
+      "verseId": "JHN.14.14",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐάν τι αἰτήσητέ με ἐν τῷ ὀνόματί μου, ἐγὼ ποιήσω.¶",
+      "transliteration": "ean ti aitēsēte me en tō onomati mou egō poiēsō",
+      "literalGloss": "if one to ask I w [ten/ta/to] imię I I to do",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.15",
+      "verseId": "JHN.14.15",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἐὰν ἀγαπᾶτέ με, τὰς ἐντολὰς τὰς ἐμὰς τηρήσετε.",
+      "transliteration": "Ean agapate me tas entolas tas emas tērēsete",
+      "literalGloss": "if to love I [ten/ta/to] przykazanie [ten/ta/to] my to keep",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.16",
+      "verseId": "JHN.14.16",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "κἀγὼ ἐρωτήσω τὸν πατέρα, καὶ ἄλλον παράκλητον δώσει ὑμῖν, ἵνα μεθ᾽ ὑμῶν εἰς τὸν αἰῶνα ᾖ,",
+      "transliteration": "kagō erōtēsō ton patera kai allon paraklēton dōsei humin ina meth᾽ humōn eis ton aiōna ē",
+      "literalGloss": "and I to ask [ten/ta/to] ojciec i/a another counsellor to give you in order that u/z you toward [ten/ta/to] an age to be",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.17",
+      "verseId": "JHN.14.17",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "τὸ πνεῦμα τῆς ἀληθείας, ὃ ὁ κόσμος οὐ δύναται λαβεῖν, ὅτι οὐ θεωρεῖ αὐτὸ οὐδὲ γινώσκει αὐτό· ὑμεῖς δὲ γινώσκετε αὐτό, ὅτι παρ᾽ ὑμῖν μένει καὶ ἐν ὑμῖν ἔσται.",
+      "transliteration": "to pneuma tēs alētheias ho ho kosmos ou dunatai labein hoti ou theōrei auto oude ginōskei auto humeis de ginōskete auto hoti par᾽ humin menei kai en humin estai",
+      "literalGloss": "[ten/ta/to] duch [ten/ta/to] prawda which [ten/ta/to] świat no be able to take that no to see he and not to know he you but to know he that u/z you to stay i/a w you to be",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.18",
+      "verseId": "JHN.14.18",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "οὐκ ἀφήσω ὑμᾶς ὀρφανούς, ἔρχομαι πρὸς ὑμᾶς.¶",
+      "transliteration": "ouk aphēsō humas orphanous erchomai pros humas",
+      "literalGloss": "no to release you orphan to come to you",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.19",
+      "verseId": "JHN.14.19",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἔτι μικρὸν καὶ ὁ κόσμος με οὐκέτι θεωρεῖ, ὑμεῖς δὲ θεωρεῖτέ με· ὅτι ἐγὼ ζῶ, καὶ ὑμεῖς ζήσετε.",
+      "transliteration": "Eti mikron kai ho kosmos me ouketi theōrei humeis de theōreite me hoti egō zō kai humeis zēsete",
+      "literalGloss": "still small i/a [ten/ta/to] świat I no + ἔτι to see you but to see I that I to live i/a you to live",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.20",
+      "verseId": "JHN.14.20",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐν ἐκείνῃ τῇ ἡμέρᾳ γνώσεσθε ὑμεῖς ὅτι ἐγὼ ἐν τῷ πατρί μου καὶ ὑμεῖς ἐν ἐμοὶ κἀγὼ ἐν ὑμῖν.¶",
+      "transliteration": "en ekeinē tēa hēmera gnōsesthe humeis hoti egō en tō patri mou kai humeis en emoi kagō en humin",
+      "literalGloss": "w that [ten/ta/to] dzień to know you that I w [ten/ta/to] ojciec I i/a you w I and I w you",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.21",
+      "verseId": "JHN.14.21",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ὁ ἔχων τὰς ἐντολάς μου καὶ τηρῶν αὐτάς, ἐκεῖνός ἐστιν ὁ ἀγαπῶν με· ὁ δὲ ἀγαπῶν με ἀγαπηθήσεται ὑπὸ τοῦ πατρός μου· κἀγὼ ἀγαπήσω αὐτὸν καὶ ἐμφανίσω αὐτῷ ἐμαυτόν.¶",
+      "transliteration": "Ho echōn tas entolas mou kai tērōn autas ekeinos estin ho agapōn me ho de agapōn me agapēthēsetai hupo tou patros mou kagō agapēsō auton kai emphanisō autō emauton",
+      "literalGloss": "[ten/ta/to] to have [ten/ta/to] przykazanie I i/a to keep he that to be [ten/ta/to] to love I [ten/ta/to] but to love I to love by [ten/ta/to] ojciec I and I to love he i/a to show he myself",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.22",
+      "verseId": "JHN.14.22",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Λέγει αὐτῷ Ἰούδας οὐχ ὁ Ἰσκαριώτης· κύριε, καὶ τί γέγονεν ὅτι ἡμῖν μέλλεις ἐμφανίζειν σεαυτὸν καὶ οὐχὶ τῷ κόσμῳ;¶",
+      "transliteration": "Legei autō Ioudas ouch ho Iskariōtēs kurie kai ti gegonen hoti hēmin melleis emphanizein seauton kai ouchi tō kosmō",
+      "literalGloss": "to speak he Judah no [ten/ta/to] Iscariot lord i/a which? to be that I to ensue to show yourself i/a not [ten/ta/to] świat",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.23",
+      "verseId": "JHN.14.23",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἀπεκρίθη ὁ Ἰησοῦς καὶ εἶπεν αὐτῷ· ἐάν τις ἀγαπᾷ με, τὸν λόγον μου τηρήσει, καὶ ὁ πατήρ μου ἀγαπήσει αὐτόν, καὶ πρὸς αὐτὸν ἐλευσόμεθα καὶ μονὴν παρ᾽ αὐτῷ ποιησόμεθα.",
+      "transliteration": "Apekrithē ho Iēsous kai eipen autō ean tis agapa me ton logon mou tērēsei kai ho patēr mou agapēsei auton kai pros auton eleusometha kai monēn par᾽ autō poiēsometha",
+      "literalGloss": "to answer [ten/ta/to] Jesus i/a to say he if one to love I [ten/ta/to] Słowo I to keep i/a [ten/ta/to] ojciec I to love he i/a to he to come i/a abode u/z he to do",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.24",
+      "verseId": "JHN.14.24",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὁ μὴ ἀγαπῶν με τοὺς λόγους μου οὐ τηρεῖ· καὶ ὁ λόγος ὃν ἀκούετε οὐκ ἔστιν ἐμὸς ἀλλὰ τοῦ πέμψαντός με πατρός.¶",
+      "transliteration": "ho mē agapōn me tous logous mou ou tērei kai ho logos hon akouete ouk estin emos alla tou pempsantos me patros",
+      "literalGloss": "[ten/ta/to] not to love I [ten/ta/to] Słowo I no to keep i/a [ten/ta/to] Słowo which to hear no to be my but [ten/ta/to] to send I ojciec",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.25",
+      "verseId": "JHN.14.25",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ταῦτα λελάληκα ὑμῖν παρ᾽ ὑμῖν μένων·",
+      "transliteration": "Tauta lelalēka humin par᾽ humin menōn",
+      "literalGloss": "this to speak you u/z you to stay",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.26",
+      "verseId": "JHN.14.26",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὁ δὲ παράκλητος, τὸ πνεῦμα τὸ ἅγιον ὃ πέμψει ὁ πατὴρ ἐν τῷ ὀνόματί μου, ἐκεῖνος ὑμᾶς διδάξει πάντα καὶ ὑπομνήσει ὑμᾶς πάντα ἃ εἶπον ὑμῖν ἐγώ.¶",
+      "transliteration": "ho de paraklētos to pneuma to hagion ho pempsei ho patēr en tō onomati mou ekeinos humas didaxei panta kai hupomnēsei humas panta ha eipon humin egō",
+      "literalGloss": "[ten/ta/to] but counsellor [ten/ta/to] duch [ten/ta/to] święty which to send [ten/ta/to] ojciec w [ten/ta/to] imię I that you to teach all i/a to remind you all which to say you I",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.27",
+      "verseId": "JHN.14.27",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Εἰρήνην ἀφίημι ὑμῖν, εἰρήνην τὴν ἐμὴν δίδωμι ὑμῖν· οὐ καθὼς ὁ κόσμος δίδωσιν, ἐγὼ δίδωμι ὑμῖν. μὴ ταρασσέσθω ὑμῶν ἡ καρδία μηδὲ δειλιάτω.",
+      "transliteration": "Eirēnēn aphiēmi humin eirēnēn tēn emēn didōmi humin ou kathōs ho kosmos didōsin egō didōmi humin mē tarassesthō humōn hē kardia mēde deiliatō",
+      "literalGloss": "pokój to release you pokój [ten/ta/to] my to give you no as [ten/ta/to] świat to give I to give you not to trouble you [ten/ta/to] serce nor be timid",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.28",
+      "verseId": "JHN.14.28",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἠκούσατε ὅτι ἐγὼ εἶπον ὑμῖν· ὑπάγω καὶ ἔρχομαι πρὸς ὑμᾶς. εἰ ἠγαπᾶτέ με, ἐχάρητε ἂν ὅτι εἶπον πορεύομαι πρὸς τὸν πατέρα, ὅτι ὁ πατὴρ μου μείζων μού ἐστιν.",
+      "transliteration": "ēkousate hoti egō eipon humin hupagō kai erchomai pros humas ei ēgapate me echarēte an hoti eipon poreuomai pros ton patera hoti ho patēr mou meizōn mou estin",
+      "literalGloss": "to hear that I to say you to go i/a to come to you if to love I to rejoice if that to say to travel to [ten/ta/to] ojciec that [ten/ta/to] ojciec I wielki I to be",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.29",
+      "verseId": "JHN.14.29",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ νῦν εἴρηκα ὑμῖν πρὶν γενέσθαι, ἵνα ὅταν γένηται, πιστεύσητε.¶",
+      "transliteration": "kai nun eirēka humin prin genesthai ina hotan genētai pisteusēte",
+      "literalGloss": "i/a now to say you before to be in order that when(-ever) to be to trust (in)",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.30",
+      "verseId": "JHN.14.30",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Οὐκέτι πολλὰ λαλήσω μεθ᾽ ὑμῶν· ἔρχεται γὰρ ὁ τοῦ κόσμου τούτου ἄρχων, καὶ ἐν ἐμοὶ οὐκ ἔχει οὐδέν,",
+      "transliteration": "Ouketi polla lalēsō meth᾽ humōn erchetai gar ho tou kosmou toutou archōn kai en emoi ouk echei ouden",
+      "literalGloss": "no + ἔτι much to speak u/z you to come for [ten/ta/to] [ten/ta/to] świat this ruler i/a w I no to have none",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.14.31",
+      "verseId": "JHN.14.31",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἀλλ᾽ ἵνα γνῷ ὁ κόσμος ὅτι ἀγαπῶ τὸν πατέρα, καὶ καθὼς ἐνετείλατό μοι ὁ πατήρ, οὕτως ποιῶ.¶ ἐγείρεσθε, ἄγωμεν ἐντεῦθεν.¶",
+      "transliteration": "all᾽ ina gnō ho kosmos hoti agapō ton patera kai kathōs eneteilato moi ho patēr houtōs poiō egeiresthe agōmen enteuthen",
+      "literalGloss": "but in order that to know [ten/ta/to] świat that to love [ten/ta/to] ojciec i/a as to order I [ten/ta/to] ojciec thus(-ly) to do to arise to bring from here",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.jhn14.parakletos",
+      "term": "παράκλητος (Orędownik)",
+      "verseRefs": [
+        "JHN.14.16",
+        "JHN.14.26"
+      ],
+      "status": "zweryfikowane (oczekuje na L0)",
+      "summary": "Słowo παράκλητος oznacza dosłownie kogoś „przywołanego obok” — Rzecznika, Obrońcę, Wspomożyciela i Pocieszyciela. W 1 J 2,1 tym samym słowem nazwany jest sam Jezus Chrystus (stąd w J 14,16: „innego Orędownika”)."
+    },
+    {
+      "id": "study.jhn14.monai",
+      "term": "μοναὶ πολλαί / μονὴν ποιησόμεθα (w. 2 i 23)",
+      "verseRefs": [
+        "JHN.14.2",
+        "JHN.14.23"
+      ],
+      "status": "zweryfikowane (oczekuje na L0)",
+      "summary": "Rzeczownik μονή (mieszkanie, miejsce trwałego pobytu — z tego samego rdzenia co μένω, „trwać”) spina początek rozdziału (mieszkania w domu Ojca) i jego serce w w. 23: Ojciec i Syn zamieszkują w tym, kto strzeże Słowa."
+    },
+    {
+      "id": "study.jhn14.orphanos",
+      "term": "ὀρφανούς (sieroty, w. 18)",
+      "verseRefs": [
+        "JHN.14.18"
+      ],
+      "status": "zweryfikowane (oczekuje na L0)",
+      "summary": "Jedyny w Ewangeliach obraz ojcowskiej czułości wprost wobec osierocenia uczniów: Jezus obiecuje, że rozstanie nie uczyni z nich opuszczonych sierot."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.JHN.14.2.punctuation",
+      "verseId": "JHN.14.2",
+      "title": "Składnia i interpunkcja w. 2",
+      "note": "Część wydań krytycznych dzieli zdanie pytająco („czy powiedziałbym wam, że idę...”); układ z twierdzeniem głównym i uzasadnieniem („powiedziałbym wam — idę bowiem...”) zachowuje spójność z w. 3."
+    },
+    {
+      "id": "variant.JHN.14.14.me",
+      "verseId": "JHN.14.14",
+      "title": "Zaimek με („poprosicie Mnie”) w w. 14",
+      "note": "Poświadczony przez P66, א, B, W i SBLGNT; opuszczony przez A, D, TR."
+    },
+    {
+      "id": "variant.JHN.14.17.estai",
+      "verseId": "JHN.14.17",
+      "title": "Czasownik ἔσται („będzie”) vs ἐστίν („jest”) w w. 17",
+      "note": "א, A i SBLGNT przekazują czas przyszły ἔσται; P66, B i D* mają czas teraźniejszy ἐστίν."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.JHN.14.18-23",
+      "verseRange": "18–23",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy szukam Boga jak odległej teorii, czy przyjmuję Go jak Tego, kto pragnie we mnie zamieszkać?",
+      "guidance": "Kiedy uczniowie bali się osamotnienia, Jezus nie dał im samej mapy do nieba — powiedział: „Ja jestem drogą”. A na drogę dał drugiego Orędownika i obietnicę, że On wraz z Ojcem uczynią w człowieku swój dom.",
+      "prayerFocus": "Ojcze i Panie Jezu, przyjdź przez Ducha Prawdy i uczyń we mnie swoje mieszkanie. Uspokój moje zatrwożone serce Twoim pokojem."
+    }
+  ],
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "Droga, Prawda i Życie"
+    },
+    {
+      "verseNumber": 15,
+      "title": "Obietnica Orędownika — Ducha Prawdy"
+    },
+    {
+      "verseNumber": 25,
+      "title": "Pokój Jezusa"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "text": "Grecka składnia ze spójnikiem „ὅτι” w w. 2 dopuszcza też podział zdania w formie pytania retorycznego: „W domu mojego Ojca jest wiele mieszkań. Gdyby tak nie było, czy powiedziałbym wam: Idę przygotować wam miejsce?”."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "text": "Zaimek „Mnie” („αἰτήσητέ με”) występuje w najstarszych świadectwach aleksandryjskich (P66, א, B, W oraz SBLGNT); część późniejszych rękopisów (A, D, tradycja bizantyjska/TR) pomija ten zaimek."
+    },
+    {
+      "id": "fn.3",
+      "number": 3,
+      "text": "Czas przyszły „w was będzie” („ἐν ὑμῖν ἔσται” — א, A, SBLGNT) ma ważny wariant w czasie teraźniejszym „jest w was” („ἐστίν” — P66, B, D*)."
+    }
+  ]
+}

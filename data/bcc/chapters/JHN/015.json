@@ -1,0 +1,729 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "JHN",
+  "slug": "jana",
+  "bookName": "Ewangelia według Jana",
+  "shortRef": "J 15",
+  "chapter": 15,
+  "expectedVerseCount": 27,
+  "edition": "bcc-pl",
+  "revision": "0.4.3",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "sblgnt",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Czarek (L0)",
+    "approvedAt": "2026-12-10",
+    "decisionId": "BCC-DEC-006"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-10",
+  "editorialNotice": "Przekład bezpośredni z greckiego tekstu SBLGNT / STEPBible (v0.4.3, 10 grudnia 2026 r.), opublikowany seryjnie decyzją L0 (BCC-DEC-006). Oczekuje na niezależną recenzję ludzką.",
+  "chapterTitle": "Rozdział piętnasty",
+  "verses": [
+    {
+      "id": "JHN.15.1",
+      "number": 1,
+      "text": "„Ja jestem prawdziwym krzewem winnym, a mój Ojciec jest winogrodnikiem.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.1"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.JHN.15.4-11"
+      ],
+      "pericope": "Prawdziwy krzew winny i trwanie w Jezusie"
+    },
+    {
+      "id": "JHN.15.2",
+      "number": 2,
+      "text": "Każdą latorośl we Mnie, która nie przynosi owocu, On odcina, a każdą, która przynosi owoc, oczyszcza, aby przynosiła obfitszy owoc.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn15.kathairo"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.15.3",
+      "number": 3,
+      "text": "Wy już jesteście oczyszczeni dzięki słowu, które wam powiedziałem.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn15.kathairo"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.15.4",
+      "number": 4,
+      "text": "Trwajcie we Mnie, a Ja w was. Tak jak latorośl nie może przynosić owocu sama z siebie, jeśli nie trwa w krzewie winnym, tak samo i wy, jeśli nie trwacie we Mnie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn15.meno"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.15.5",
+      "number": 5,
+      "text": "Ja jestem krzewem winnym, wy jesteście latoroślami. Kto trwa we Mnie, a Ja w nim, ten przynosi obfity owoc — beze Mnie bowiem nic nie możecie uczynić.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn15.meno"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.15.6",
+      "number": 6,
+      "text": "Jeśli ktoś nie trwa we Mnie, zostaje wyrzucony na zewnątrz jak latorośl i usycha; a zbierają je, wrzucają w ogień i płoną.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.6"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.15.7",
+      "number": 7,
+      "text": "Jeśli trwacie we Mnie i Moje słowa w was trwają, proście, o cokolwiek chcecie, a stanie się wam.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.7"
+      ],
+      "variants": [
+        "variant.JHN.15.7.ask"
+      ],
+      "studyRefs": [
+        "study.jhn15.meno"
+      ],
+      "reflectionRefs": [],
+      "footnoteRef": 1
+    },
+    {
+      "id": "JHN.15.8",
+      "number": 8,
+      "text": "W tym mój Ojciec został otoczony chwałą: abyście przynosili obfity owoc i stali się Moimi uczniami.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.8"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.15.9",
+      "number": 9,
+      "text": "Tak jak Ojciec pokochał Mnie, tak i Ja was pokochałem — trwajcie w Mojej miłości.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn15.meno"
+      ],
+      "reflectionRefs": [],
+      "pericope": "Trwajcie w Mojej miłości — przyjaciele, a nie słudzy"
+    },
+    {
+      "id": "JHN.15.10",
+      "number": 10,
+      "text": "Jeśli będziecie strzec Moich przykazań, będziecie trwać w Mojej miłości, tak jak i Ja strzegłem przykazań mojego Ojca i trwam w Jego miłości.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.10"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn15.meno"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.15.11",
+      "number": 11,
+      "text": "Powiedziałem wam to, aby Moja radość była w was i aby wasza radość stała się pełna.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.11"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.15.12",
+      "number": 12,
+      "text": "To jest Moje przykazanie: abyście kochali się wzajemnie, tak jak Ja was pokochałem.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.12"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.15.13",
+      "number": 13,
+      "text": "Nikt nie ma większej miłości od tej, gdy ktoś oddaje swoje życie za swoich przyjaciół.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.13"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn15.philoi"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.15.14",
+      "number": 14,
+      "text": "Wy jesteście Moimi przyjaciółmi, jeśli czynicie to wszystko, co Ja wam przykazuję.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.14"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn15.philoi"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.15.15",
+      "number": 15,
+      "text": "Już nie nazywam was sługami, bo sługa nie wie, co czyni jego pan; nazwałem was zaś przyjaciółmi, ponieważ oznajmiłem wam wszystko, co usłyszałem od mojego Ojca.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.15"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn15.philoi"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.15.16",
+      "number": 16,
+      "text": "Nie wy Mnie wybraliście, lecz Ja wybrałem was i przeznaczyłem was, abyście poszli i przynosili owoc — i aby wasz owoc trwał — żeby Ojciec dał wam to, o cokolwiek Go poprosicie w Moim imieniu.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.16"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.15.17",
+      "number": 17,
+      "text": "To wam przykazuję: abyście się wzajemnie kochali.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.17"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.15.18",
+      "number": 18,
+      "text": "Jeśli świat was nienawidzi, wiedzcie, że Mnie znienawidził wcześniej niż was.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.18"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "pericope": "Nienawiść świata i świadectwo Orędownika"
+    },
+    {
+      "id": "JHN.15.19",
+      "number": 19,
+      "text": "Gdybyście byli ze świata, świat kochałby to, co swoje; ponieważ jednak nie jesteście ze świata, lecz Ja wybrałem was ze świata, dlatego świat was nienawidzi.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.19"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.15.20",
+      "number": 20,
+      "text": "Pamiętajcie słowo, które Ja wam powiedziałem: Sługa nie jest większy od swojego pana. Jeśli Mnie prześladowali, i was będą prześladować; jeśli Mojego słowa strzegli, i waszego będą strzec.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.20"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.15.21",
+      "number": 21,
+      "text": "Ale to wszystko będą wam czynić z powodu Mojego imienia, ponieważ nie znają Tego, który Mnie posłał.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.21"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.15.22",
+      "number": 22,
+      "text": "Gdybym nie przyszedł i nie mówił do nich, nie mieliby grzechu; teraz jednak nie mają żadnej wymówki dla swojego grzechu.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.22"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.15.23",
+      "number": 23,
+      "text": "Kto nienawidzi Mnie, nienawidzi także mojego Ojca.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.23"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.15.24",
+      "number": 24,
+      "text": "Gdybym nie dokonał wśród nich dzieł, których nie uczynił nikt inny, nie mieliby grzechu; teraz jednak i zobaczyli, i znienawidzili zarówno Mnie, jak i mojego Ojca —",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.24"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.15.25",
+      "number": 25,
+      "text": "ale stało się tak, aby wypełniło się słowo napisane w ich Prawie: Znienawidzili Mnie bez powodu.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.25"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.15.26",
+      "number": 26,
+      "text": "Kiedy zaś przyjdzie Orędownik, którego Ja wam poślę od Ojca — Duch Prawdy, który wychodzi od Ojca — On będzie świadczył o Mnie;",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.26"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.15.27",
+      "number": 27,
+      "text": "ale i wy świadczycie, ponieważ od początku jesteście ze Mną”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.15.27"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.JHN.15.1",
+      "verseId": "JHN.15.1",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἐγώ εἰμι ἡ ἄμπελος ἡ ἀληθινή, καὶ ὁ πατήρ μου ὁ γεωργός ἐστιν.",
+      "transliteration": "Egō eimi hē ampelos hē alēthinē kai ho patēr mou ho geōrgos estin",
+      "literalGloss": "I to be [ten/ta/to] vine [ten/ta/to] true i/a [ten/ta/to] ojciec I [ten/ta/to] farmer to be",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.2",
+      "verseId": "JHN.15.2",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "πᾶν κλῆμα ἐν ἐμοὶ μὴ φέρον καρπὸν αἴρει αὐτό, καὶ πᾶν τὸ καρπὸν φέρον καθαίρει αὐτὸ ἵνα καρπὸν πλείονα φέρῃ.",
+      "transliteration": "pan klēma en emoi mē pheron karpon airei auto kai pan to karpon pheron kathairei auto ina karpon pleiona pherē",
+      "literalGloss": "all branch w I not to bear fruit to take up he i/a all [ten/ta/to] fruit to bear to prune he in order that fruit greater to bear",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.3",
+      "verseId": "JHN.15.3",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἤδη ὑμεῖς καθαροί ἐστε διὰ τὸν λόγον ὃν λελάληκα ὑμῖν.¶",
+      "transliteration": "ēdē humeis katharoi este dia ton logon hon lelalēka humin",
+      "literalGloss": "already you clean to be through [ten/ta/to] Słowo which to speak you",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.4",
+      "verseId": "JHN.15.4",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "μείνατε ἐν ἐμοὶ κἀγὼ ἐν ὑμῖν. καθὼς τὸ κλῆμα οὐ δύναται καρπὸν φέρειν ἀφ᾽ ἑαυτοῦ ἐὰν μὴ μένῃ ἐν τῇ ἀμπέλῳ, οὕτως οὐδὲ ὑμεῖς ἐὰν μὴ ἐν ἐμοὶ μένητε.",
+      "transliteration": "meinate en emoi kagō en humin kathōs to klēma ou dunatai karpon pherein aph᾽ he'autou ean mē menē en tēa ampelō houtōs oude humeis ean mē en emoi menēte",
+      "literalGloss": "to stay w I and I w you as [ten/ta/to] branch no be able fruit to bear away from my if not to stay w [ten/ta/to] vine thus(-ly) and not you if not w I to stay",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.5",
+      "verseId": "JHN.15.5",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐγώ εἰμι ἡ ἄμπελος, ὑμεῖς τὰ κλήματα. ὁ μένων ἐν ἐμοὶ κἀγὼ ἐν αὐτῷ, οὗτος φέρει καρπὸν πολύν· ὅτι χωρὶς ἐμοῦ οὐ δύνασθε ποιεῖν οὐδέν.",
+      "transliteration": "egō eimi hē ampelos humeis ta klēmata ho menōn en emoi kagō en autō houtos pherei karpon polun hoti chōris emou ou dunasthe poiein ouden",
+      "literalGloss": "I to be [ten/ta/to] vine you [ten/ta/to] branch [ten/ta/to] to stay w I and I w he this to bear fruit much that without I no be able to do none",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.6",
+      "verseId": "JHN.15.6",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐὰν μή τις μένῃ ἐν ἐμοί, ἐβλήθη ἔξω ὡς τὸ κλῆμα καὶ ἐξηράνθη, καὶ συνάγουσιν αὐτὰ καὶ εἰς τὸ πῦρ βάλλουσιν, καὶ καίεται.",
+      "transliteration": "ean mē tis menē en emoi eblēthē exō hōs to klēma kai exēranthē kai sunagousin auta kai eis to pur ballousin kai kaietai",
+      "literalGloss": "if not one to stay w I to throw out which [ten/ta/to] branch i/a to dry i/a to assemble he i/a toward [ten/ta/to] fire to throw i/a to kindle",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.7",
+      "verseId": "JHN.15.7",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐὰν μείνητε ἐν ἐμοὶ καὶ τὰ ῥήματά μου ἐν ὑμῖν μείνῃ, ὃ ἐὰν θέλητε αἰτήσασθε, καὶ γενήσεται ὑμῖν.",
+      "transliteration": "ean meinēte en emoi kai ta rhēmata mou en humin meinē ho ean thelēte aitēsasthe kai genēsetai humin",
+      "literalGloss": "if to stay w I i/a [ten/ta/to] declaration I w you to stay which if to will to ask i/a to be you",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.8",
+      "verseId": "JHN.15.8",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐν τούτῳ ἐδοξάσθη ὁ πατήρ μου, ἵνα καρπὸν πολὺν φέρητε καὶ γένησθε ἐμοὶ μαθηταί.",
+      "transliteration": "en toutō edoxasthē ho patēr mou ina karpon polun pherēte kai genēsthe emoi mathētai",
+      "literalGloss": "w this to glorify [ten/ta/to] ojciec I in order that fruit much to bear i/a to be my disciple",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.9",
+      "verseId": "JHN.15.9",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καθὼς ἠγάπησέν με ὁ πατήρ, κἀγὼ ὑμᾶς ἠγάπησα· μείνατε ἐν τῇ ἀγάπῃ τῇ ἐμῇ.",
+      "transliteration": "kathōs ēgapēsen me ho patēr kagō humas ēgapēsa meinate en tēa agapē tēa emēa",
+      "literalGloss": "as to love I [ten/ta/to] ojciec and I you to love to stay w [ten/ta/to] miłość [ten/ta/to] my",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.10",
+      "verseId": "JHN.15.10",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐὰν τὰς ἐντολάς μου τηρήσητε, μενεῖτε ἐν τῇ ἀγάπῃ μου· καθὼς ἐγὼ τὰς ἐντολὰς τοῦ πατρός μου τετήρηκα, καὶ μένω αὐτοῦ ἐν τῇ ἀγάπῃ.¶",
+      "transliteration": "ean tas entolas mou tērēsēte meneite en tēa agapē mou kathōs egō tas entolas tou patros mou tetērēka kai menō autou en tēa agapē",
+      "literalGloss": "if [ten/ta/to] przykazanie I to keep to stay w [ten/ta/to] miłość I as I [ten/ta/to] przykazanie [ten/ta/to] ojciec I to keep i/a to stay he w [ten/ta/to] miłość",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.11",
+      "verseId": "JHN.15.11",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ταῦτα λελάληκα ὑμῖν ἵνα ἡ χαρὰ ἡ ἐμὴ ἐν ὑμῖν ᾖ καὶ ἡ χαρὰ ὑμῶν πληρωθῇ.",
+      "transliteration": "Tauta lelalēka humin ina hē chara hē emē en humin ē kai hē chara humōn plērōthēa",
+      "literalGloss": "this to speak you in order that [ten/ta/to] radość [ten/ta/to] my w you to be i/a [ten/ta/to] radość you to fulfill",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.12",
+      "verseId": "JHN.15.12",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "αὕτη ἐστὶν ἡ ἐντολὴ ἡ ἐμὴ ἵνα ἀγαπᾶτε ἀλλήλους καθὼς ἠγάπησα ὑμᾶς.",
+      "transliteration": "hautē estin hē entolē hē emē ina agapate allēlous kathōs ēgapēsa humas",
+      "literalGloss": "this to be [ten/ta/to] przykazanie [ten/ta/to] my in order that to love one another as to love you",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.13",
+      "verseId": "JHN.15.13",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "μείζονα ταύτης ἀγάπην οὐδεὶς ἔχει ἵνα τις τὴν ψυχὴν αὐτοῦ θῇ ὑπὲρ τῶν φίλων αὐτοῦ.",
+      "transliteration": "meizona tautēs agapēn oudeis echei ina tis tēn psuchēn autou thēa huper tōn philōn autou",
+      "literalGloss": "wielki this miłość none to have in order that one [ten/ta/to] dusza he to place above [ten/ta/to] friendly he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.14",
+      "verseId": "JHN.15.14",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὑμεῖς φίλοι μού ἐστε ἐὰν ποιῆτε ἃ ὅσα ἐγὼ ἐντέλλομαι ὑμῖν.",
+      "transliteration": "humeis philoi mou este ean poiēte ha hosa egō entellomai humin",
+      "literalGloss": "you friendly I to be if to do which just as I to order you",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.15",
+      "verseId": "JHN.15.15",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "οὐκέτι λέγω ὑμᾶς δούλους, ὅτι ὁ δοῦλος οὐκ οἶδεν τί ποιεῖ αὐτοῦ ὁ κύριος· ὑμᾶς δὲ εἴρηκα φίλους, ὅτι πάντα ἃ ἤκουσα παρὰ τοῦ πατρός μου ἐγνώρισα ὑμῖν.¶",
+      "transliteration": "ouketi legō humas doulous hoti ho doulos ouk oiden ti poiei autou ho kurios humas de eirēka philous hoti panta ha ēkousa para tou patros mou egnōrisa humin",
+      "literalGloss": "no + ἔτι to speak you slave that [ten/ta/to] sługa no to perceive which? to do he [ten/ta/to] lord you but to say friendly that all which to hear from with [ten/ta/to] ojciec I to make known you",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.16",
+      "verseId": "JHN.15.16",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Οὐχ ὑμεῖς με ἐξελέξασθε, ἀλλ᾽ ἐγὼ ἐξελεξάμην ὑμᾶς καὶ ἔθηκα ὑμᾶς ἵνα ὑμεῖς ὑπάγητε καὶ καρπὸν φέρητε, καὶ ὁ καρπὸς ὑμῶν μένῃ· ἵνα ὅ τι ἂν αἰτήσητε τὸν πατέρα ἐν τῷ ὀνόματί μου, δῷ ὑμῖν.¶",
+      "transliteration": "Ouch humeis me exelexasthe all᾽ egō exelexamēn humas kai ethēka humas ina humeis hupagēte kai karpon pherēte kai ho karpos humōn menē ina ho ti an aitēsēte ton patera en tō onomati mou dō humin",
+      "literalGloss": "no you I to select but I to select you i/a to place you in order that you to go i/a fruit to bear i/a [ten/ta/to] fruit you to stay in order that which one if to ask [ten/ta/to] ojciec w [ten/ta/to] imię I to give you",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.17",
+      "verseId": "JHN.15.17",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ταῦτα ἐντέλλομαι ὑμῖν ἵνα ἀγαπᾶτε ἀλλήλους.",
+      "transliteration": "Tauta entellomai humin ina agapate allēlous",
+      "literalGloss": "this to order you in order that to love one another",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.18",
+      "verseId": "JHN.15.18",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "εἰ ὁ κόσμος ὑμᾶς μισεῖ, γινώσκετε ὅτι ἐμὲ πρῶτον ὑμῶν μεμίσηκεν.",
+      "transliteration": "ei ho kosmos humas misei ginōskete hoti eme prōton humōn memisēken",
+      "literalGloss": "if [ten/ta/to] świat you to hate to know that I pierwszy you to hate",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.19",
+      "verseId": "JHN.15.19",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "εἰ ἐκ τοῦ κόσμου ἦτε, ὁ κόσμος ἂν τὸ ἴδιον ἐφίλει· ὅτι δὲ ἐκ τοῦ κόσμου οὐκ ἐστέ, ἀλλ᾽ ἐγὼ ἐξελεξάμην ὑμᾶς ἐκ τοῦ κόσμου, διὰ τοῦτο μισεῖ ὑμᾶς ὁ κόσμος.¶",
+      "transliteration": "ei ek tou kosmou ēte ho kosmos an to idion ephilei hoti de ek tou kosmou ouk este all᾽ egō exelexamēn humas ek tou kosmou dia touto misei humas ho kosmos",
+      "literalGloss": "if out from [ten/ta/to] świat to be [ten/ta/to] świat if [ten/ta/to] ones own to love that but out from [ten/ta/to] świat no to be but I to select you out from [ten/ta/to] świat through this to hate you [ten/ta/to] świat",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.20",
+      "verseId": "JHN.15.20",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "μνημονεύετε τοῦ λόγου οὗ ἐγὼ εἶπον ὑμῖν· οὐκ ἔστιν δοῦλος μείζων τοῦ κυρίου αὐτοῦ. εἰ ἐμὲ ἐδίωξαν καὶ ὑμᾶς διώξουσιν· εἰ τὸν λόγον μου ἐτήρησαν καὶ τὸν ὑμέτερον τηρήσουσιν.",
+      "transliteration": "mnēmoneuete tou logou hou egō eipon humin ouk estin doulos meizōn tou kuriou autou ei eme ediōxan kai humas diōxousin ei ton logon mou etērēsan kai ton humeteron tērēsousin",
+      "literalGloss": "to remember [ten/ta/to] Słowo which I to say you no to be slave wielki [ten/ta/to] lord he if I to pursue i/a you to pursue if [ten/ta/to] Słowo I to keep i/a [ten/ta/to] your to keep",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.21",
+      "verseId": "JHN.15.21",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἀλλὰ ταῦτα πάντα ποιήσουσιν εἰς ὑμᾶς διὰ τὸ ὄνομά μου, ὅτι οὐκ οἴδασιν τὸν πέμψαντά με.¶",
+      "transliteration": "alla tauta panta poiēsousin eis humas dia to onoma mou hoti ouk oidasin ton pempsanta me",
+      "literalGloss": "but this all to do toward you through [ten/ta/to] imię I that no to perceive [ten/ta/to] to send I",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.22",
+      "verseId": "JHN.15.22",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Εἰ μὴ ἦλθον καὶ ἐλάλησα αὐτοῖς, ἁμαρτίαν οὐκ εἴχοσαν· νῦν δὲ πρόφασιν οὐκ ἔχουσιν περὶ τῆς ἁμαρτίας αὐτῶν.",
+      "transliteration": "Ei mē ēlthon kai elalēsa autois hamartian ouk eichosan nun de prophasin ouk echousin peri tēs hamartias autōn",
+      "literalGloss": "if not to come i/a to speak he grzech no to have now but pretense no to have about [ten/ta/to] grzech he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.23",
+      "verseId": "JHN.15.23",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὁ ἐμὲ μισῶν καὶ τὸν πατέρα μου μισεῖ.",
+      "transliteration": "ho eme misōn kai ton patera mou misei",
+      "literalGloss": "[ten/ta/to] I to hate i/a [ten/ta/to] ojciec I to hate",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.24",
+      "verseId": "JHN.15.24",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "εἰ τὰ ἔργα μὴ ἐποίησα ἐν αὐτοῖς ἃ οὐδεὶς ἄλλος ἐποίησεν, ἁμαρτίαν οὐκ εἴχοσαν· νῦν δὲ καὶ ἑωράκασιν καὶ μεμισήκασιν καὶ ἐμὲ καὶ τὸν πατέρα μου·",
+      "transliteration": "ei ta erga mē epoiēsa en autois ha oudeis allos epoiēsen hamartian ouk eichosan nun de kai he'ōrakasin kai memisēkasin kai eme kai ton patera mou",
+      "literalGloss": "if [ten/ta/to] work not to do w he which none another to do grzech no to have now but i/a to see i/a to hate i/a I i/a [ten/ta/to] ojciec I",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.25",
+      "verseId": "JHN.15.25",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἀλλ᾽ ἵνα πληρωθῇ ὁ λόγος ὁ ἐν τῷ νόμῳ αὐτῶν γεγραμμένος ὅτι ἐμίσησάν με δωρεάν.¶",
+      "transliteration": "all᾽ ina plērōthēa ho logos ho en tō nomō autōn gegrammenos hoti emisēsan me dōrean",
+      "literalGloss": "but in order that to fulfill [ten/ta/to] Słowo [ten/ta/to] w [ten/ta/to] prawo he to write that to hate I freely",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.26",
+      "verseId": "JHN.15.26",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ὅταν δὲ ἔλθῃ ὁ παράκλητος ὃν ἐγὼ πέμψω ὑμῖν παρὰ τοῦ πατρός, τὸ πνεῦμα τῆς ἀληθείας ὃ παρὰ τοῦ πατρὸς ἐκπορεύεται, ἐκεῖνος μαρτυρήσει περὶ ἐμοῦ·",
+      "transliteration": "Hotan de elthē ho paraklētos hon egō pempsō humin para tou patros to pneuma tēs alētheias ho para tou patros ekporeuetai ekeinos marturēsei peri emou",
+      "literalGloss": "when(-ever) but to come [ten/ta/to] counsellor which I to send you from with [ten/ta/to] ojciec [ten/ta/to] duch [ten/ta/to] prawda which from with [ten/ta/to] ojciec to depart that to testify about I",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.15.27",
+      "verseId": "JHN.15.27",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ ὑμεῖς δὲ μαρτυρεῖτε, ὅτι ἀπ᾽ ἀρχῆς μετ᾽ ἐμοῦ ἐστε.¶",
+      "transliteration": "kai humeis de martureite hoti ap᾽ archēs met᾽ emou este",
+      "literalGloss": "i/a you but to testify that away from początku u/z I to be",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.jhn15.meno",
+      "term": "μείνατε ἐν ἐμοί (w. 4–10)",
+      "verseRefs": [
+        "JHN.15.4",
+        "JHN.15.5",
+        "JHN.15.7",
+        "JHN.15.9",
+        "JHN.15.10"
+      ],
+      "status": "zweryfikowane (oczekuje na L0)",
+      "summary": "Czasownik μένω („trwać, pozostawać”) powraca w tym krótkim rozdziale dziesięć razy: owoc nie powstaje przez ludzkie wysilanie się w samotności, lecz z żywego wszczepienia w Krzew Winny i trwania w miłości."
+    },
+    {
+      "id": "study.jhn15.kathairo",
+      "term": "καθαίρει (oczyszcza / przycina, w. 2)",
+      "verseRefs": [
+        "JHN.15.2",
+        "JHN.15.3"
+      ],
+      "status": "zweryfikowane (oczekuje na L0)",
+      "summary": "Gra słów między ogrodniczym „przycinaniem/oczyszczaniem” latorośli (καθαίρει, w. 2) a stanem uczniów, którzy „już są oczyszczeni” (καθαροί, w. 3) przez słowo Jezusa."
+    },
+    {
+      "id": "study.jhn15.philoi",
+      "term": "φίλους vs δούλους (przyjaciele a słudzy, w. 13–15)",
+      "verseRefs": [
+        "JHN.15.13",
+        "JHN.15.14",
+        "JHN.15.15"
+      ],
+      "status": "zweryfikowane (oczekuje na L0)",
+      "summary": "Wyróżnik relacyjnej wierności BCC: sługa (δοῦλος) tylko wykonuje polecenia bez znajomości serca pana; przyjaciel (φίλος) zostaje dopuszczony do intymnej tajemnicy Ojca i ukochany aż po oddanie życia (ψυχή)."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.JHN.15.7.ask",
+      "verseId": "JHN.15.7",
+      "title": "Tryb czasownika w w. 7 (αἰτήσασθε vs αἰτήσεσθε)",
+      "note": "P66, א, B i SBLGNT poświadczają rozkaźnik αἰτήσασθε („proście”); A, D i tradycja bizantyjska przekazują czas przyszły αἰτήσεσθε („będziecie prosić”)."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.JHN.15.4-11",
+      "verseRange": "4–11",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy moja relacja z Bogiem polega dziś na nerwowym produkowaniu owoców, czy na cichym trwaniu w Jezusie?",
+      "guidance": "Latorośl nie napina mięśni, by wypchnąć winogrono — po prostu pozostaje połączona z pniem. Tam, gdzie pojawia się posłuszeństwo z miłości, pojawia się też radość samego Chrystusa i owoc, który zostaje.",
+      "prayerFocus": "Panie Jezu, mój prawdziwy Krzewie Winny, ucz mnie trwać przy Tobie każdego dnia. Niech Twoja miłość i Twoja radość wypełnią moje serce i wydadzą czysty owoc."
+    }
+  ],
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "Prawdziwy krzew winny i trwanie w Jezusie"
+    },
+    {
+      "verseNumber": 9,
+      "title": "Trwajcie w Mojej miłości — przyjaciele, a nie słudzy"
+    },
+    {
+      "verseNumber": 18,
+      "title": "Nienawiść świata i świadectwo Orędownika"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "text": "Źródło SBLGNT/NA28 (P66, א, B) zawiera tryb rozkazujący aorystu „αἰτήσασθε” („proście”); część rękopisów (A, D, TR) ma czas przyszły „αἰτήσεσθε” („będziecie prosić”)."
+    }
+  ]
+}
