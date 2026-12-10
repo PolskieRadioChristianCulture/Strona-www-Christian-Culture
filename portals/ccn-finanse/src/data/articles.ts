@@ -35,6 +35,7 @@ export const AUTHORS: Record<string, Author> = {
 
 
 export const BREAKING_NEWS: string[] = [
+  "NOWY ARTYKUŁ CCN FINANSE: Jak odmawiać drogich prezentów bez wstydu? Raport ZBP 2026, art. 888 KC i egzegeza UBG (2 Krl 5, 2 Kor 9:7) Cezarego Rogowskiego (https://polskieradio.cc/finanse/jak-odmawiac-drogich-prezentow-bez-wstydu)",
   "NOWY ARTYKUŁ CCN FINANSE: Święta bez zadłużenia: siedem decyzji przed zakupami — dane BIK/KRD/UOKiK i egzegeza UBG (Łk 14:28, Prz 22:7, Rz 13:8) Cezarego Rogowskiego (https://polskieradio.cc/finanse/swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami)",
   "NOWY ARTYKUŁ CCN FINANSE: Fundusz Sprawiedliwości, którego nie znasz. Kto zapłacił za Twój dług wobec Boga? — felieton Cezarego Rogowskiego (https://polskieradio.cc/finanse/fundusz-sprawiedliwosci-ktorego-nie-znasz)",
   "NOWY ARTYKUŁ CCN FINANSE: Jak przygotować domowy budżet na grudzień bez kredytu? Praktyczny przewodnik Cezarego Rogowskiego (https://polskieradio.cc/finanse/jak-przygotowac-domowy-budzet-na-grudzien-bez-kredytu)",
@@ -46,6 +47,110 @@ export const BREAKING_NEWS: string[] = [
 ];
 
 export const INITIAL_ARTICLES: Article[] = [
+  {
+    "id": "art-jak-odmawiac-drogich-prezentow-bez-wstydu",
+    "title": "Jak odmawiać drogich prezentów bez wstydu?",
+    "slug": "jak-odmawiac-drogich-prezentow-bez-wstydu",
+    "seoTitle": "Jak odmawiać drogich prezentów bez wstydu? | CCN Finanse",
+    "metaDescription": "Raport ZBP z 2.12.2026 r., badania Flynn i Adams oraz egzegeza UBG (2 Krl 5; 2 Kor 9:7): jak spokojnie odmówić drogich prezentów i obronić domowy budżet.",
+    "excerpt": "W grudniu wiele osób odczuwa ciche napięcie nie wtedy, gdy samo kupuje upominki, lecz wtedy, gdy otrzymuje propozycję albo paczkę wyraźnie przekraczającą ich własne możliwości finansowe. Z opublikowanego 2 grudnia 2026 r. raportu Związku Banków Polskich „Świąteczny Portfel Polaków 2026” wynika, że już 51 procent badanych zamierza ograniczyć tegoroczne wydatki świąteczne, a średni planowany budżet na prezenty spadł do 620 zł na osobę. Zestawienie twardych danych rynkowych i badań psychologii ekonomicznej z kodeksową zasadą dobrowolności darowizny oraz egzegezą Pisma Świętego w przekładzie UBG pokazuje, dlaczego uczciwa odmowa drogiego prezentu nie jest skąpstwem ani brakiem klasy, lecz aktem wolności sumienia i troski o relacje.",
+    "content": [
+      "W grudniu wiele osób odczuwa ciche napięcie nie wtedy, gdy samo kupuje upominki, lecz wtedy, gdy otrzymuje propozycję albo paczkę wyraźnie przekraczającą ich własne możliwości finansowe. Z opublikowanego 2 grudnia 2026 r. raportu Związku Banków Polskich „Świąteczny Portfel Polaków 2026” wynika, że już 51 procent badanych zamierza ograniczyć tegoroczne wydatki świąteczne, a średni planowany budżet na prezenty spadł do 620 zł na osobę. Zestawienie twardych danych rynkowych i badań psychologii ekonomicznej z kodeksową zasadą dobrowolności darowizny oraz egzegezą Pisma Świętego w przekładzie UBG pokazuje, dlaczego uczciwa odmowa drogiego prezentu nie jest skąpstwem ani brakiem klasy, lecz aktem wolności sumienia i troski o relacje.",
+      "1. DLACZEGO DROGI PREZENT BUDZI ZAKŁOPOTANIE ZAMIAST RADOŚCI?",
+      "W powszechnej kulturze przyjęło się sądzić, że wysoka cena podarunku zawsze wzmacnia więź i świadczy o wyjątkowej trosce. W praktyce jednak kosztowny upominek wręczony bez wcześniejszego uzgodnienia potrafi wywołać u obdarowanego nie wdzięczność, lecz poczucie zażenowania, skrępowania i cichej presji na równie kosztowny rewanż. Gdy jedna strona swobodnie wydaje kilkaset lub kilka tysięcy złotych, a druga liczy każdy rachunek przed zimą, szczera radość szybko ustępuje miejsca wstydowi.",
+      "Ten wstyd wynika zazwyczaj z pomylenia dwóch zupełnie różnych porządków: wartości człowieka z wartością jego portfela. Wiele osób boi się, że jeśli poprosi o skromniejszy limit albo grzecznie odmówi przyjęcia drogiej rzeczy, zostanie odebrana jako niewdzięczna, zawistna albo niezaradna życiowo. Żeby uwolnić się od tego fałszywego dylematu, oddzielmy najpierw twarde fakty rynkowe, naukowe i prawne (stan na 2 grudnia 2026 r.) od komentarza teologicznego.",
+      "2. CO MÓWIĄ DANE RYNKOWE I BADANIA NAUKOWE: RAPORT ZBP Z 2 GRUDNIA 2026 R., KRD ORAZ EKONOMIA BEHAWIORALNA",
+      "Najnowszy obraz sytuacji w Polsce przynosi raport Związku Banków Polskich „Świąteczny Portfel Polaków 2026”, opublikowany 2 grudnia 2026 r. (w tym na łamach portalu bank.pl i w serwisie ZBP). Według badania średni deklarowany wydatek statystycznego Polaka na przygotowanie świąt spadł do 1 655 zł, czyli o 132 zł i około 7 procent mniej niż w 2025 r., kiedy wynosił 1 787 zł. Na same upominki dla rodziny i przyjaciół badani planują przeznaczyć średnio 620 zł wobec 677 zł przed rokiem, przy 637 zł na żywność i organizację oraz 398 zł na podróże.",
+      "Jednocześnie szacunkowa wartość pełnego koszyka świątecznego dla czteroosobowej rodziny wzrosła rok do roku z 3 655,30 zł do 3 881,70 zł, co przy wstępnych szacunkach GUS dla inflacji CPI w listopadzie 2026 r. na poziomie 3,1 procent rok do roku zmusza gospodarstwa domowe do większej ostrożności. Jak podaje ZBP, 51 procent ankietowanych zamierza ograniczyć tegoroczny budżet, a wśród oszczędzających aż 43 procent chce ciąć wydatki właśnie na prezenty. Dr Przemysław Barbrich z ZBP podkreśla, że 84 procent badanych planuje finansować święta z bieżących dochodów, 28 procent sięgnie po oszczędności, a tylko 4 procent po kredyt konsumencki — społeczeństwo wyraźnie broni się przed nadmiernym obciążeniem budżetu.",
+      "Skalę dawnej i wciąż obecnej presji pokazują też dane z badania „Święta na bogato” Krajowego Rejestru Długów BIG S.A. z 17 grudnia 2024 r. (warto precyzyjnie odróżnić datę tamtego sondażu od grudniowych danych ZBP z 2026 r.). W badaniu KRD trzy czwarte Polaków (75 procent) uznało prezenty o wartości powyżej 500 zł za ekskluzywne, a jednocześnie co czwarty badany przyznawał się do zadłużania na organizację wystawnych świąt — 11 procent pożyczało od rodziny, 9 procent w banku, a 5 procent opóźniało bieżące rachunki. Prezes Zarządu KRD Adam Łącki zwracał uwagę, że właśnie pogoń za wystawnością ponad stan prowadzi do wielomiesięcznego zaciskania pasa i stresu psychicznego.",
+      "Dlaczego ludzie w ogóle wpadają w wyścig na drogie podarunki, wyjaśniają recenzowane badania behawioralne. Francis J. Flynn i Gabrielle S. Adams w klasycznym studium „Money can’t buy love: Asymmetric beliefs about gift price and feelings of appreciation” opublikowanym w „Journal of Experimental Social Psychology” (2009, t. 45, nr 2, s. 404–409; DOI: 10.1016/j.jesp.2008.11.003) wykazali wyraźną asymetrię między dającym a obdarowanym. Dający prezent spodziewali się, że wyższa cena przyniesie znacznie większą wdzięczność odbiorcy, natomiast sami obdarowani nie zgłaszali zależności między metką cenową upominku a rzeczywistym poczuciem docenienia.",
+      "Podobny mechanizm w okresie przedświątecznym potwierdzili Simon McNair, Ellen K. Nyhus oraz Rob Ranyard w badaniu „Propensity to spend and borrow at a time of high pressure: the role of the meaning of Christmas and other psychological factors” na łamach „Frontiers in Behavioral Economics” (9 maja 2024 r.; DOI: 10.3389/frbhe.2024.1385609), obejmującym próby z Wielkiej Brytanii (N = 190) i Norwegii (N = 234). W obu krajach wartości materialistyczne nasilały zarówno skłonność do wydawania, jak i do pożyczania, a proaktywne nawyki zarządzania pieniędzmi obniżały skłonność do zaciągania długu; ponadto w próbie norweskiej motywacja prezentowa wynikająca z poczucia obowiązku bezpośrednio zwiększała skłonność do wydatków. Krótko mówiąc: presja na drogi prezent częściej wynika z lęku przed społeczną oceną niż z realnej potrzeby serca drugiej osoby.",
+      "3. PRAWO CYWILNE I GRANICE MORALNEGO DŁUGU: KIEDY ODMOWA CHRONI OBIE STRONY",
+      "Warto pamiętać także o podstawowej regule polskiego porządku prawnego, choć niniejszy tekst ma charakter wyłącznie informacyjno-edukacyjny i nie stanowi indywidualnej porady prawnej ani podatkowej. Zgodnie z art. 888 § 1 Ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz.U. 1964 nr 16 poz. 93 z późn. zm.) przez umowę darowizny darczyńca zobowiązuje się do bezpłatnego świadczenia na rzecz obdarowanego kosztem swego majątku. Darowizna jest w prawie cywilnym umową dwustronną: do jej zawarcia potrzebne jest nie tylko oświadczenie darczyńcy, lecz także zgoda obdarowanego na przyjęcie świadczenia.",
+      "Oznacza to, że żaden człowiek nie ma ani moralnego, ani prawnego obowiązku przyjmować kosztownego podarunku, jeśli czuje się nim skrępowany, nie chce zaciągać nieformalnego zobowiązania albo nie zgadza się na warunki towarzyszące prezentowi. W relacjach zawodowych, samorządowych czy sąsiedzkich przyjęcie nadmiernie drogiego upominku bywa dodatkowo ryzykowne wizerunkowo lub wprost zabronione regulaminami antykorupcyjnymi firmy i instytucji publicznych. W takich sytuacjach spokojne „dziękuję, nie mogę tego przyjąć” jest nie tylko dopuszczalne, lecz świadczy o dojrzałości i przejrzystości zasad.",
+      "4. ROZDZIELENIE FAKTÓW OD TEOLOGII: WOLNOŚĆ OD KOSZTOWNEGO REWANŻU W PIŚMIE ŚWIĘTYM (UBG)",
+      "Oddzielając ściśle analizę ekonomiczną i prawną od refleksji wiary, spójrzmy na sztukę odmawiania darów w świetle Pisma Świętego w przekładzie Uwspółcześnionej Biblii Gdańskiej (UBG), w zgodzie z 28 Zasadami Wiary Kościoła Bożego (Sola Scriptura — Zasada 1; zbawienie z łaski — Zasada 10; szafarstwo — Zasada 21; życie chrześcijańskie — Zasada 22). Biblia nie uważa hojności za grzech i wyraźnie naucza, że „bardziej błogosławioną rzeczą jest dawać niż brać” (Dz 20:35 UBG). Jednocześnie w Piśmie Świętym znajdujemy uderzająco trzeźwe przykłady ludzi wiary, którzy stanowczo i bez wstydu odmawiali kosztownych prezentów, gdy dar mógłby naruszyć wolność sumienia albo zamienić łaskę w układ zależności.",
+      "Najbardziej wyrazisty przykład przynosi Druga Księga Królewska 5:15–16 (UBG). Gdy syryjski dowódca Naaman został uzdrowiony z trądu mocą Boga Izraela, stanął przed prorokiem Elizeuszem z bogatymi darami ze srebra, złota i szat, prosząc: „Przyjmij więc, proszę, dar od swego sługi”. Prorok nie uległ jednak presji wysokiego urzędnika i odpowiedział jasno: „Jak żyje PAN, przed którego obliczem stoję, nic nie wezmę. Tamten nalegał na niego, aby wziął, ale odmówił” (2 Krl 5:16 UBG; hebr. מָאֵן mā’ēn, Strong H3985 — stanowczo odmówić). Elizeusz wiedział, że przyjęcie królewskiego majątku mogłoby zasugerować, iż Boże działanie da się kupić albo odwzajemnić, a chciwy krok jego sługi Gechaziego pokazał chwilę później, jak szybko nieuczciwa pogoń za darami niszczy zaufanie.",
+      "Podobną postawę przyjął wcześniej patriarcha Abram po zwycięstwie odniesionym nad koalicją królów w Księdze Rodzaju 14:22–23 (UBG). Na propozycję króla Sodomy, aby zatrzymał łupy wojenne, Abram odpowiedział z niezachwianą godnością: „Podniosłem swą rękę do PANA Boga Najwyższego, właściciela nieba i ziemi; Że nie wezmę najmniejszej nitki ani rzemyka od obuwia, ani niczego, co należy do ciebie, abyś nie powiedział: Ja wzbogaciłem Abrama”. Abram nie gardził ludźmi, lecz chronił swoją niezależność przed długiem wdzięczności wobec człowieka, który mógłby później rościć sobie prawo do jego decyzji.",
+      "W Nowym Testamencie sam Pan Jezus rozbija logikę kosztownego rewanżu w Ewangelii według św. Łukasza 14:12–14 (UBG), napominając gospodarzy, aby nie zapraszali wyłącznie zamożnych przyjaciół i sąsiadów „żeby cię czasem i oni w zamian nie zaprosili, i miałbyś odpłatę”. Z kolei apostoł Paweł formułuje wprost zasadę wolności od przymusu w Drugim Liście do Koryntian 9:7 (UBG): „Każdy jak postanowił w swym sercu, tak niech zrobi, nie z żalem ani z przymusu, gdyż radosnego dawcę Bóg miłuje” (gr. προαιρέω proaireō, Strong G4255 — z góry postanowić, oraz ἱλαρός hilaros, Strong G2431 — pogodny, wolny od ciężaru). Jeśli prezent rodzi przymus po stronie dającego albo lęk przed rewanżem po stronie obdarowanego, znika ewangeliczna radość.",
+      "Dlatego biblijne księgi mądrościowe wyżej od kosztownych darów cenią pokój serca i prawdę relacji: „Lepsza jest potrawa z jarzyn, gdzie miłość, niż tuczny wół, gdzie panuje nienawiść” (Prz 15:17 UBG), „Lepszy jest kęs suchego chleba, a przy tym spokój, niż dom pełen bydła ofiarnego z kłótnią” (Prz 17:1 UBG; hebr. שָׁלוֹם šālôm, Strong H7965) oraz „Lepsza jest pełna garść z pokojem niż obie pełne garści z trudem i utrapieniem ducha” (Koh 4:6 UBG). Apostoł Paweł dodaje do tego wolność wewnętrzną zakotwiczoną w Chrystusie: „Nauczyłem się poprzestawać na tym, co mam” (Flp 4:11 UBG; gr. αὐτάρκης autarkēs, Strong G0842) oraz przestrogę: „Nikomu nie bądźcie nic winni oprócz wzajemnej miłości” (Rz 13:8 UBG; gr. ὀφείλω opheilō, Strong G3784). Chrześcijanin nie buduje swojej wartości ceną pudełka pod choinką — jego godność opiera się wyłącznie na darze Bożej łaski w Jezusie Chrystusie (Ef 2:8–10 UBG; gr. χάρις charis, Strong G5485; δῶρον dōron, Strong G1435), dlatego może mówić proste „tak” lub „nie” (Mt 5:37 UBG) bez lęku i wstydu.",
+      "5. JAK ODMÓWIĆ TAKTOWNIE I BEZ WSTYDU? PIĘĆ GOTOWYCH ZDAŃ I SZEŚĆ ZASAD NA GRUDZIEŃ",
+      "Wiedza z raportów i egzegezy staje się ulgą dopiero wtedy, gdy zamienia się w spokojne, uprzejme słowa wypowiedziane w codziennej rozmowie. Najlepsza odmowa nie atakuje hojności drugiej osoby i nie polega na tłumaczeniu się z wysokości własnych zarobków, lecz jasno wyznacza granicę w duchu szacunku. Poniżej przedstawiamy pięć gotowych formuł oraz sześć zasad na różne grudniowe sytuacje:",
+      "Scenariusz 1 — przed świętami w gronie rodziny: „Bardzo zależy nam na spokojnych świętach bez biegania po sklepach i nadwyrężania budżetów, dlatego w tym roku umówmy się na symboliczne upominki do [przykładowa kwota, np. 50 lub 80 zł — uwaga: wartość czysto przykładowa do dopasowania do możliwości domu] albo na losowanie jednej osoby”. Rozmowa przeprowadzona przed zakupami oszczędza niezręczności przy samym stole.",
+      "Scenariusz 2 — gdy zamożniejszy krewny wręcza lub proponuje kosztowny prezent: „Bardzo dziękuję za Twoją życzliwość i pamięć, to naprawdę wzruszające, ale nie mogę przyjąć tak drogiego prezentu. Największą radością będzie dla nas zwykłe spotkanie i wspólna kawa — niech nasze święta pozostaną proste i bez zobowiązań”. Jeśli ktoś nalega, spokojne powtórzenie tego samego zdania bez gniewu wystarcza (Mt 5:37 UBG).",
+      "Scenariusz 3 — w miejscu pracy, od kontrahenta lub klienta: „Dziękuję za pamięć o naszej współpracy, jednak zasady naszej firmy oraz moje osobiste standardy nie pozwalają na przyjmowanie kosztownych podarunków. Życzliwy list lub drobny upominek symboliczny w zupełności wystarczy”. Taka postawa buduje szacunek i chroni przejrzystość zawodową.",
+      "Scenariusz 4 — gdy druga osoba chce wręczyć prezent w zamian za przyszłą przysługę lub z intencją wywarcia wpływu: „Doceniam ten gest, ale wolę, żeby nasza relacja była oparta na jasnych zasadach, bez długu wdzięczności i niezręcznych oczekiwań”. Takie postawienie sprawy chroni wolność sumienia na wzór postawy Abrama i Elizeusza.",
+      "Scenariusz 5 — w rozmowie z nastolatkiem lub bliskim o różnicach materialnych: „Nie musimy udowadniać naszej miłości ceną pudełka ani dorównywać reklamom, bo to nie metka buduje wartość człowieka”. Sześć praktycznych reguł na cały grudzień jest prostych: ustalaj limity z wyprzedzeniem, nie kupuj na kredyt ani na raty z poczucia wstydu (Prz 22:7 UBG), oddzielaj intencję dawcy od samej rzeczy, pamiętaj o wynikach Flynn i Adams (2009), że bliskość nie rośnie z ceną, szanuj prawo do dobrowolności (art. 888 § 1 KC) i nie przepraszaj za to, że chronisz pokój własnego domu.",
+      "Jak odmawiać drogich prezentów bez wstydu? Zaczynając od uświadomienia sobie, że wstyd przy odmowie jest najczęściej skutkiem fałszywej presji społecznej, a nie brakiem kultury czy wdzięczności. Najnowsze dane Związku Banków Polskich z 2 grudnia 2026 r. pokazują wyraźnie, że ponad połowa Polaków świadomie ogranicza świąteczne wydatki i nie chce zadłużać się ponad miarę, a badania ekonomii behawioralnej (Flynn i Adams, 2009; McNair, Nyhus i Ranyard, 2024) potwierdzają, że cena upominku nie przekłada się na większą wdzięczność, lecz przymus obdarowywania nakręca niepotrzebne koszty. Polskie prawo cywilne (art. 888 § 1 KC) gwarantuje dobrowolność przyjęcia darowizny, a Pismo Święte w przekładzie UBG (2 Krl 5:15–16; Rdz 14:22–23; 2 Kor 9:7; Flp 4:11; Ef 2:8–10) daje wolność, by spokojnie powiedzieć „dziękuję, nie wezmę” zawsze wtedy, gdy drogi dar odbiera pokój lub wiąże sumienie.",
+      "Zanim rozpoczniesz grudniowe zakupy lub przyjmiesz kolejne zaproszenie na wymianę prezentów, wyślij jeszcze dziś krótką, życzliwą wiadomość do bliskich z propozycją jasnego, skromnego limitu albo losowania upominków. Jeśli chcesz przeczytać w pełnym kontekście zacytowane fragmenty z Drugiej Księgi Królewskiej 5, Księgi Przysłów 15 i 17 oraz Drugiego Listu do Koryntian 9 w przekładzie UBG ze słownikiem Stronga, otwórz MojaBiblia CC na PolskieRadio.cc (https://polskieradio.cc/mojabiblia) i podziel się tym tekstem z osobą, której odejmie on przedświątecznego lęku. Możesz też powierzyć ten czas Bogu w prostej modlitwie:\n\n„Panie Jezu Chryste, Ty nauczyłeś nas, że życie człowieka nie zależy od obfitości dóbr i że najcenniejszy dar — Twoje zbawienie z łaski — otrzymujemy darmo, bez rewanżu i bez zasług. Uwolnij nasze serca od wstydu przed skromnością, od lęku przed oceną ludzi oraz od presji kosztownych prezentów ponad siły. Naucz nas mówić spokojne i uprzejme „tak” oraz „nie”, aby w naszych domach panował Twój pokój, prawda i życzliwa miłość. Amen.”"
+    ],
+    "category": "budzet",
+    "categoryLabel": "CCN Finanse & Wiara",
+    "author": AUTHORS.cezary,
+    "publishedAt": "2026-12-09T08:00:00+01:00",
+    "dateFormatted": "9 grudnia 2026",
+    "imageUrl": "/images/finanse/art-jak-odmawiac-drogich-prezentow-bez-wstydu.jpg",
+    "imageAlt": "Dłoń spokojnie odkładająca wystawny prezent na bok obok skromnego upominku w szarym papierze, otwartego notesu, herbaty i Biblii.",
+    "imageCaption": "Ilustracja AI (poglądowa, wygenerowana w Canva AI — nie przedstawia konkretnego wydarzenia dokumentalnego): Spokojny wieczór przy dębowym stole w grudniu — otwarta dłoń delikatnie odsuwająca wystawne pudełko ze złotą wstążką na rzecz skromnego podarunku w szarym papierze, otwartego notatnika budżetowego, kubka herbaty i Biblii.",
+    "readTimeMinutes": 8,
+    "isHero": true,
+    "isPopular": true,
+    "popularRank": 1,
+    "series": "CCN Finanse & Wiara",
+    "tags": [
+      "Odmowa prezentu",
+      "Budżet domowy",
+      "ZBP",
+      "Szafarstwo",
+      "Biblia UBG",
+      "Cezary Rogowski",
+      "CCN Finanse"
+    ],
+    "scriptureReference": {
+      "verse": "2 Krl 5:15–16; 2 Kor 9:7; Prz 15:16; Prz 22:7",
+      "text": "Każdy niech czyni tak, jak postanowił w swoim sercu, nie z żalem ani z przymusu; radosnego bowiem dawcę Bóg miłuje."
+    },
+    "sources": [
+      {
+        "label": "Związek Banków Polskich (ZBP) — Raport „Świąteczny Portfel Polaków 2026: ograniczamy wydatki, ale koszyk będzie droższy” (opublikowany 2 grudnia 2026 r., wypowiedź dr. Przemysława Barbricha, dane GUS CPI XI 2026: +3,1% r/r, budżet na osobę 1 655 zł, na prezenty 620 zł, 51% ograniczających wydatki, 43% mniej na prezenty, 84% z dochodów bieżących, 4% kredyt)",
+        "url": "https://bank.pl/swiateczny-portfel-polakow-2026-ograniczamy-wydatki-ale-koszyk-bedzie-drozszy/"
+      },
+      {
+        "label": "Związek Banków Polskich (ZBP) — Portal Aktualności ZBP („Świąteczny Portfel Polaków 2026: Polacy ograniczają świąteczne wydatki, ale koszyk będzie droższy”, 02.12.2026)",
+        "url": "https://zbp.pl/Aktualnosci/Wydarzenia"
+      },
+      {
+        "label": "Krajowy Rejestr Długów BIG S.A. (KRD) — badanie „Święta na bogato” w komunikacie „Święta jakby luksusowe – co 4. Polak zadłuża się na Boże Narodzenie” (17 grudnia 2024 r.: 75% uznaje prezent >500 zł za ekskluzywny, 25% zadłużających się na święta, komentarz prezesa Adama Łąckiego)",
+        "url": "https://krd.pl/centrum-prasowe/informacje-prasowe/2024/swieta-jakby-luksusowe-co-4-polak-zadluza-sie-na-boze-narodzenie"
+      },
+      {
+        "label": "Flynn F. J., Adams G. S. — „Money can’t buy love: Asymmetric beliefs about gift price and feelings of appreciation”, Journal of Experimental Social Psychology, 2009, Vol. 45, Issue 2, s. 404–409",
+        "url": "https://doi.org/10.1016/j.jesp.2008.11.003"
+      },
+      {
+        "label": "McNair S., Nyhus E. K., Ranyard R. — „Propensity to spend and borrow at a time of high pressure: the role of the meaning of Christmas and other psychological factors”, Frontiers in Behavioral Economics, 9 maja 2024 r., Vol. 3 (UK N=190, Norwegia N=234)",
+        "url": "https://doi.org/10.3389/frbhe.2024.1385609"
+      },
+      {
+        "label": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz.U. 1964 nr 16 poz. 93 z późn. zm.), art. 888 § 1 KC (definicja darowizny jako umowy dwustronnej wymagającej zgodnych oświadczeń)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1964/93"
+      },
+      {
+        "label": "Uwspółcześniona Biblia Gdańska (UBG-2025) — 2 Księga Królewska 5:15–16; Księga Rodzaju 14:22–23; Przypowieści Salomona 15:17; 17:1; 22:7; Księga Kaznodziei 4:6; Ewangelia Mateusza 5:37; Ewangelia Łukasza 14:12–14; Dzieje Apostolskie 20:35; List do Rzymian 13:8; 2 List do Koryntian 9:7; List do Efezjan 2:8–10; List do Filipian 4:11–13; 1 List do Tymoteusza 6:6–8",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "Strong’s Hebrew & Greek Concordance (MojaBiblia CC) — H3985 (mā’ēn — odmówić), H7965 (šālôm — pokój), G4255 (proaireō — postanowić z góry), G2431 (hilaros — radosny), G0842 (autarkēs — samowystarczalny wewnętrznie), G3784 (opheilō — być dłużnym), G5485 (charis — łaska), G1435 (dōron — dar)",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "28 Zasad Wiary Kościoła Bożego — Zasady 1 (Sola Scriptura), 10 (Zbawienie z łaski przez wiarę), 21 (Szafarstwo) oraz 22 (Chrześcijańskie życie)",
+        "url": "https://polskieradio.cc"
+      }
+    ],
+    "primaryPortalUrl": "https://polskieradio.cc/finanse/jak-odmawiac-drogich-prezentow-bez-wstydu",
+    "primaryPortalLabel": "CCN Finanse"
+  },
   {
     "id": "art-swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami",
     "title": "Święta bez zadłużenia: siedem decyzji przed zakupami",
@@ -95,7 +200,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "imageAlt": "Drewniany stół z otwartym notatnikiem budżetowym, piórem, zamkniętym portfelem, herbatą, skromnym prezentem i Pismem Świętym.",
     "imageCaption": "Ilustracja AI (poglądowa, nieprzedstawiająca konkretnego wydarzenia): Spokojny grudniowy wieczór przy drewnianym stole — otwarty notatnik do planowania budżetu z piórem, zamknięty skórzany portfel, kubek ciepłej herbaty, skromny upominek w szarym papierze ze sznurkiem oraz Pismo Święte jako symbol świąt wolnych od presji zadłużenia.",
     "readTimeMinutes": 8,
-    "isHero": true,
+    "isHero": false,
     "isPopular": true,
     "popularRank": 1,
     "series": "CCN Finanse & Wiara",

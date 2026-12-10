@@ -3,6 +3,14 @@ export default {
   "news": {
     "art-wolnosc-sumienia-nie-jest-przywilejem-wiekszosci-biblia-a-prawa-czlowieka": "/news/wolnosc-sumienia-nie-jest-przywilejem-wiekszosci-biblia-a-prawa-czlowieka",
     "wolnosc-sumienia-nie-jest-przywilejem-wiekszosci-biblia-a-prawa-czlowieka": "/news/wolnosc-sumienia-nie-jest-przywilejem-wiekszosci-biblia-a-prawa-czlowieka",
+    "art-boze-narodzenie-a-ubostwo-kto-zostaje-poza-swiateczna-reklama": "/news/boze-narodzenie-a-ubostwo-kto-zostaje-poza-swiateczna-reklama",
+    "boze-narodzenie-a-ubostwo-kto-zostaje-poza-swiateczna-reklama": "/news/boze-narodzenie-a-ubostwo-kto-zostaje-poza-swiateczna-reklama",
+    "art-jak-odmawiac-drogich-prezentow-bez-wstydu": "/finanse/jak-odmawiac-drogich-prezentow-bez-wstydu",
+    "jak-odmawiac-drogich-prezentow-bez-wstydu": "/finanse/jak-odmawiac-drogich-prezentow-bez-wstydu",
+    "art-swiety-mikolaj-bez-reklamy-ile-naprawde-kosztuje-dziecko-nasza-potrzeba-imponowania": "/news/swiety-mikolaj-bez-reklamy-ile-naprawde-kosztuje-dziecko-nasza-potrzeba-imponowania",
+    "swiety-mikolaj-bez-reklamy-ile-naprawde-kosztuje-dziecko-nasza-potrzeba-imponowania": "/news/swiety-mikolaj-bez-reklamy-ile-naprawde-kosztuje-dziecko-nasza-potrzeba-imponowania",
+    "art-czy-biblijna-milosc-wymaga-zgody-na-przemoc-w-rodzinie": "/news/czy-biblijna-milosc-wymaga-zgody-na-przemoc-w-rodzinie",
+    "czy-biblijna-milosc-wymaga-zgody-na-przemoc-w-rodzinie": "/news/czy-biblijna-milosc-wymaga-zgody-na-przemoc-w-rodzinie",
     "art-swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami": "/finanse/swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami",
     "swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami": "/finanse/swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami",
     "art-swiety-mikolaj-kontra-reklama-skad-wziela-sie-tradycja-prezentow": "/historia/swiety-mikolaj-kontra-reklama-skad-wziela-sie-tradycja-prezentow",
@@ -268,6 +276,8 @@ export default {
     "rzymian-13-a-dzieje-5-29-granice-posluszenstwa-wladzy": "/prawo/rzymian-13-a-dzieje-5-29-granice-posluszenstwa-wladzy"
   },
   "finanse": {
+    "art-jak-odmawiac-drogich-prezentow-bez-wstydu": "/finanse/jak-odmawiac-drogich-prezentow-bez-wstydu",
+    "jak-odmawiac-drogich-prezentow-bez-wstydu": "/finanse/jak-odmawiac-drogich-prezentow-bez-wstydu",
     "art-swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami": "/finanse/swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami",
     "swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami": "/finanse/swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami",
     "art-fundusz-sprawiedliwosci-ktorego-nie-znasz": "/finanse/fundusz-sprawiedliwosci-ktorego-nie-znasz",

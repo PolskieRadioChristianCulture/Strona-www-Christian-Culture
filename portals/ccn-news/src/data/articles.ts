@@ -42,6 +42,10 @@ export const AUTHORS: Record<string, Author> = {
 
 export const BREAKING_NEWS: string[] = [
   "DZIEŃ PRAW CZŁOWIEKA (10 GRUDNIA) | NOWY ARTYKUŁ CCN NEWS: Wolność sumienia nie jest przywilejem większości. Biblia a prawa człowieka — art. 18 PDPCz, art. 53 Konstytucji RP, raporty Pew i Open Doors 2026 oraz egzegeza UBG Cezarego Rogowskiego (https://polskieradio.cc/news/wolnosc-sumienia-nie-jest-przywilejem-wiekszosci-biblia-a-prawa-czlowieka)",
+  "NOWY ARTYKUŁ CCN NEWS: Boże Narodzenie a ubóstwo: kto zostaje poza świąteczną reklamą? Dane GUS/Eurostat/EAPN/ZBP 2026 i egzegeza UBG (2 Kor 8:9, Mt 25:40, 1 J 3:18) Cezarego Rogowskiego (https://polskieradio.cc/news/boze-narodzenie-a-ubostwo-kto-zostaje-poza-swiateczna-reklama)",
+  "NOWY ARTYKUŁ CCN FINANSE: Jak odmawiać drogich prezentów bez wstydu? Raport ZBP 2026, art. 888 KC i egzegeza UBG (2 Krl 5, 2 Kor 9:7) Cezarego Rogowskiego (https://polskieradio.cc/finanse/jak-odmawiac-drogich-prezentow-bez-wstydu)",
+  "NOWY ARTYKUŁ RODZINA & WIARA: Święty Mikołaj bez reklamy: ile naprawdę kosztuje dziecko nasza potrzeba imponowania? Badania i egzegeza Łk 12:15, Mk 10:14 UBG Cezarego Rogowskiego (https://polskieradio.cc/news/swiety-mikolaj-bez-reklamy-ile-naprawde-kosztuje-dziecko-nasza-potrzeba-imponowania)",
+  "NOWY ARTYKUŁ CCN BIBLIA & RODZINA: Czy biblijna miłość wymaga zgody na przemoc w rodzinie? Dane WHO/KGP, prawo (art. 15aa/11a) i egzegeza Ef 5, Ml 2:16 UBG — Cezary Rogowski (https://polskieradio.cc/news/czy-biblijna-milosc-wymaga-zgody-na-przemoc-w-rodzinie)",
   "NOWY ARTYKUŁ CCN FINANSE: Święta bez zadłużenia: siedem decyzji przed zakupami — dane BIK/KRD/UOKiK i egzegeza UBG (Łk 14:28, Prz 22:7, Rz 13:8) Cezarego Rogowskiego (https://polskieradio.cc/finanse/swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami)",
   "NOWY ARTYKUŁ CCN HISTORIA: Święty Mikołaj kontra reklama: skąd naprawdę wzięła się tradycja prezentów? Biskup z Miry, Coca-Cola 1931 i Mt 6:1–4 UBG — Cezary Rogowski (https://polskieradio.cc/historia/swiety-mikolaj-kontra-reklama-skad-wziela-sie-tradycja-prezentow)",
   "NOWY ARTYKUŁ RODZINA & WIARA: Nie jesteś mniej wartościowy. Godność człowieka według Jezusa — dane WHO/GUS i egzegeza 1 Kor 12, J 9, Rdz 1 UBG Cezarego Rogowskiego (https://polskieradio.cc/news/nie-jestes-mniej-wartosciowy-godnosc-czlowieka-wedlug-jezusa)",
@@ -223,6 +227,411 @@ export const INITIAL_ARTICLES: Article[] = [
     ],
     "primaryPortalUrl": "https://polskieradio.cc/news/wolnosc-sumienia-nie-jest-przywilejem-wiekszosci-biblia-a-prawa-czlowieka",
     "primaryPortalLabel": "CCN News — Prawa Człowieka"
+  },
+  {
+    "id": "art-boze-narodzenie-a-ubostwo-kto-zostaje-poza-swiateczna-reklama",
+    "title": "Boże Narodzenie a ubóstwo: kto zostaje poza świąteczną reklamą?",
+    "slug": "boze-narodzenie-a-ubostwo-kto-zostaje-poza-swiateczna-reklama",
+    "seoTitle": "Boże Narodzenie a ubóstwo: dane 2026 i Biblia | CCN News",
+    "metaDescription": "Dane GUS, Eurostat, EAPN i ZBP 2026 kontra świąteczna reklama. Kogo pomija konsumpcyjny grudzień i co mówi Biblia UBG o ubóstwie oraz godności?",
+    "excerpt": "Grudniowy krajobraz medialny wypełniają obrazy suto zastawionych stołów, kosztownych prezentów i bezbłędnych rodzinnych spotkań. Zestawienie oficjalnych danych GUS, Związku Banków Polskich, Eurostatu oraz raportów EAPN Polska i Szlachetnej Paczki za lata 2025–2026 pokazuje jednak inny obraz: podczas gdy świąteczny koszyk czteroosobowej rodziny wycenia się na 3 881,70 zł, w sferze poniżej minimum egzystencji żyje w Polsce około 2 milionów ludzi. W cieniu reklamowego blasku pozostają przede wszystkim najuboższe dzieci, samotni seniorzy oraz osoby pozbawione sieci wsparcia — ci sami ludzie, których godność Pismo Święte w przekładzie UBG stawia w centrum przesłania o przyjściu Chrystusa.",
+    "content": [
+      "Grudniowy krajobraz medialny wypełniają obrazy suto zastawionych stołów, kosztownych prezentów i bezbłędnych rodzinnych spotkań. Zestawienie oficjalnych danych GUS, Związku Banków Polskich, Eurostatu oraz raportów EAPN Polska i Szlachetnej Paczki za lata 2025–2026 pokazuje jednak inny obraz: podczas gdy świąteczny koszyk czteroosobowej rodziny wycenia się na 3 881,70 zł, w sferze poniżej minimum egzystencji żyje w Polsce około 2 milionów ludzi. W cieniu reklamowego blasku pozostają przede wszystkim najuboższe dzieci, samotni seniorzy oraz osoby pozbawione sieci wsparcia — ci sami ludzie, których godność Pismo Święte w przekładzie UBG stawia w centrum przesłania o przyjściu Chrystusa.",
+      "1. ŚWIĘTA Z KATALOGU KONTRA ŻYCIE POZA KADREM",
+      "W przekazie komercyjnym Boże Narodzenie bywa redukowane do sezonu wzmożonej konsumpcji, w którym miarą miłości staje się wysokość wydanej kwoty. Reklama pokazuje niemal wyłącznie ludzi zamożnych i otoczonych szerokim kręgiem bliskich, jakby brak pieniędzy lub samotność były wstydliwym wyjątkiem. Taka narracja sprawia, że osoby żyjące skromnie odczuwają w grudniu podwójny ciężar: do realnych braków materialnych dochodzi presja wykluczenia.",
+      "Aby odpowiedzieć uczciwie na pytanie, kto naprawdę zostaje poza świąteczną reklamą i jak wygląda rzeczywista skala ubóstwa w Polsce na tle Europy, nie można opierać się na wrażeniach. W niniejszej analizie oddzielamy twarde dane statystyczne z oficjalnych dokumentów pierwotnych i raportów społecznych od biblijnego komentarza teologicznego oraz wniosków etycznych.",
+      "2. FAKTY I LICZBY PIERWOTNE: KOSZYK ŚWIĄTECZNY 2026 KONTRA PROGI UBÓSTWA",
+      "Najnowszy raport Związku Banków Polskich „Świąteczny Portfel Polaków 2026” z 2 grudnia 2026 roku dobrze ilustruje skalę presji budżetowej w polskich domach. Statystyczny badany zadeklarował przeznaczenie na przygotowanie świąt średnio 1 655 zł na osobę, czyli o 132 zł (7 proc.) mniej niż rok wcześniej, a 51 proc. ankietowanych zapowiedziało ograniczenie wydatków — najczęściej na prezenty (43 proc.), żywność (33 proc.) i podróże (18 proc.). Jednocześnie szacunkowa wartość świątecznego koszyka dla czteroosobowej rodziny wzrosła z 3 655,30 zł do 3 881,70 zł, przy czym 84 proc. badanych chce sfinansować święta z bieżących dochodów, a 4 proc. planuje kredyt konsumencki.",
+      "Dla setek tysięcy gospodarstw domowych kwota 3 881,70 zł pozostaje jednak sumą nieosiągalną w jednym grudniowym budżecie. Według Informacji Sygnalnej GUS „Zasięg zagrożenia ubóstwem ekonomicznym w Polsce w 2025 r.” (30 czerwca 2026 r.) zasięg ubóstwa skrajnego — poniżej minimum egzystencji — wyniósł 5,3 proc. osób w gospodarstwach domowych wobec 5,2 proc. w 2024 r. Zasięg ubóstwa relatywnego wzrósł z 13,3 proc. do 13,5 proc., a wskaźnik ubóstwa ustawowego wyniósł 8,1 proc. wobec 2,6 proc. w 2024 r., co GUS tłumaczy waloryzacją progów pomocy społecznej od stycznia 2025 r. (do 1 010 zł dla osoby samotnej i 823 zł na osobę w rodzinie).",
+      "Ludzki wymiar tych procentów pokazują dwa niezależne raporty z jesieni 2026 roku. Raport Polskiego Komitetu EAPN Polska „Poverty Watch 2026” (autorstwa dr. hab. Ryszarda Szarfenberga, 17 października 2026 r.) wskazuje, że 5,3 proc. ubóstwa skrajnego oznacza około 2 milionów ludzi na granicy biologicznego przetrwania, a w szerszej sferze niedostatku — poniżej minimum socjalnego — żyło w 2025 r. aż 40,3 proc. mieszkańców Polski (ok. 15 mln osób). Z kolei „Raport o Biedzie 2026: Granice Biedańska” Stowarzyszenia WIOSNA (listopad 2026 r., oparty na danych GUS, IPiSS, MRPiPS i badaniu Ariadna N=1095 z 28–31 sierpnia 2026 r.) precyzuje, że próg skrajnej biedy wynosił poniżej 1 037 zł miesięcznie dla gospodarstwa jednoosobowego, a za tym progiem żyło 436 tysięcy dzieci (wzrost o ponad 70 tys. rok do roku) oraz 324 tysiące seniorów.",
+      "3. KONTEKST EUROPEJSKI I GRANICE STATYSTYKI: POSTĘP MAKRO A CODZIENNA KRUCHOŚĆ",
+      "Rzetelna analiza wymaga unikania jednostronnego katastrofizmu i uwzględnienia danych porównawczych dla całej Europy. Według komunikatu Eurostatu z 30 kwietnia 2026 r. (zbiór ilc_peps01n za 2025 r.) w całej Unii Europejskiej zagrożonych ubóstwem lub wykluczeniem społecznym (wskaźnik AROPE) było 20,9 proc. populacji, czyli 92,7 miliona osób wobec 21,0 proc. (93,3 mln) w 2024 r. Polska ze wskaźnikiem 15,0 proc. w 2025 r. (spadek z 16,0 proc. w 2024 r.) zajęła drugie najniższe miejsce w Unii Europejskiej — za Czechami (11,5 proc.), przed Słowenią (15,5 proc.), przy najwyższych poziomach w Bułgarii (29,0 proc.), Grecji (27,5 proc.) i Rumunii (27,4 proc.).",
+      "Dlaczego więc, mimo korzystnej dynamiki makroekonomicznej Polski na tle średniej unijnej, grudniowy problem biedy pozostaje tak bolesny? Ponieważ wskaźniki średnie nie oddają kruchości domowych rezerw ani izolacji konkretnych ludzi: według „Raportu o Biedzie 2026” ponad 40 proc. Polaków żyje od pierwszego do pierwszego, a 56 proc. nie przetrwałoby dłużej niż trzy miesiące bez stałego dochodu. Co więcej, około co piąty Polak (ok. 19 proc.) nie ma nikogo, kto pomógłby mu w sytuacji kryzysowej — dlatego uboższe rodziny wielodzietne, samotni emeryci i osoby chore znikają z pola widzenia świątecznego marketingu.",
+      "4. ROZDZIELENIE FAKTÓW OD TEOLOGII: ŻŁÓB BETLEJEMSKI I UBÓSTWO CHRYSTUSA (UBG)",
+      "Oddzielając przytoczone dane GUS, Eurostatu, ZBP, EAPN Polska i Szlachetnej Paczki od komentarza wiary, spójrzmy na ten kontrast w świetle Pisma Świętego w przekładzie Uwspółcześnionej Biblii Gdańskiej (UBG), w pełnej zgodności z 28 Zasadami Wiary Kościoła Bożego (Zasady 1, 4, 7, 10, 14, 21 i 22). Już historyczny zapis narodzenia Jezusa przełamuje logikę wystawnej reklamy: „I urodziła swego pierworodnego syna, owinęła go w pieluszki i położyła w żłobie, gdyż nie było dla nich miejsca w gospodzie” (Łk 2:7 UBG). Bóg nie wszedł w ludzką historię przez pałac czy bankiet, lecz przyjął położenie człowieka bez własnego dachu i wygód.",
+      "Apostoł Paweł nadał temu wydarzeniu głęboki sens zbawczy: „Znacie bowiem łaskę naszego Pana Jezusa Chrystusa, że będąc bogatym, dla was stał się ubogim, abyście wy zostali ubogaceni jego ubóstwem” (2 Kor 8:9 UBG; gr. χάρις charis, Strong G5485 — łaska; πτωχεία ptōcheia, Strong G4432 — skrajne ubóstwo). Chrześcijaństwo nie romantyzuje samej nędzy ekonomicznej, lecz odbiera zamożności prawo do wyznaczania ludzkiej godności. Dlatego apostoł Jakub pyta: „Czyż Bóg nie wybrał ubogich tego świata, aby byli bogatymi w wierze i dziedzicami królestwa, które obiecał tym, którzy go miłują?” (Jk 2:5 UBG).",
+      "Jednocześnie Pismo Święte surowo ocenia pobożność, która świętuje przy stole, lecz odwraca wzrok od potrzebującego bliźniego. W Księdze Przysłów czytamy: „Kto gnębi ubogiego, uwłacza jego Stwórcy, a czci go ten, kto lituje się nad ubogim” (Prz 14:31 UBG) oraz „Kto lituje się nad ubogim, pożycza PANU, a on mu odpłaci za jego dobrodziejstwo” (Prz 19:17 UBG; hebr. דַּל dal, Strong H1800 — ubogi, słaby; por. אֶבְיוֹן evyon, Strong H0034 w Pwt 15:7–8, 11). Również prorok Izajasz przypomina, że prawdziwy post oznacza „dzielić swój chleb z głodnym i ubogich wygnańców wprowadzić do swego domu” (Iz 58:7 UBG; por. Iz 58:6).",
+      "Sam Jezus w Ewangelii Łukasza 14:12–14 (UBG) wezwał, by na ucztę zapraszać „ubogich, ułomnych, chromych i ślepych” (gr. πτωχός ptōchos, Strong G4434), a w Ewangelii Mateusza 25:35–40 (UBG) utożsamił się osobiście z głodnym, obcym, nagim i chorym. Jakub ostrzega przed „względem na osobę” (gr. προσωποληψία prosōpolēpsia, Strong G4382 — Jk 2:1) i wiarą bez uczynków (Jk 2:14–17 UBG), a apostoł Jan wzywa: „Moje dzieci, nie miłujmy słowem ani językiem, ale uczynkiem i prawdą” (1 J 3:18 UBG; por. 1 J 3:17; gr. ἀγάπη agapē, Strong G0026). Zbawienie pozostaje wyłącznie darem łaski, a nie zapłatą za jałmużnę, lecz ta sama łaska stwarza nas „w Chrystusie Jezusie do dobrych uczynków” (Ef 2:8–10 UBG).",
+      "5. KTO NAPRAWDĘ ZOSTAJE POZA REKLAMĄ I CO Z TYM ZROBIĆ W GRUDNIU?",
+      "Wracając wprost do pytania z tytułu: poza świąteczną reklamą zostaje w Polsce około 2 milionów osób żyjących poniżej minimum egzystencji (w tym 436 tys. dzieci i 324 tys. seniorów), duża część spośród 15 milionów obywateli w sferze niedostatku oraz tysiące ludzi samotnych i chorych, dla których grudzień to trudny wybór między ogrzewaniem, lekami i żywnością. Poza kadrem zostaje również pierwotny sens przyjścia Chrystusa, który wybrał ubogi żłób zamiast komercyjnego przepychu. Chrześcijańska odpowiedź na ten obraz nie powinna polegać na moralizowaniu, lecz na mądrych, konkretnych decyzjach podejmowanych bez upokarzania potrzebujących:",
+      "1. Zauważ cichego sąsiada i samotnego seniora obok siebie (1 J 3:17–18; Jk 2:15–16 UBG). Skoro niemal co piąty Polak nie ma wsparcia w kryzysie, proste zapytanie o zakupy, wykupienie leków, ciepły posiłek czy uważna rozmowa mają większą wartość niż najdroższy katalogowy gest.",
+      "2. Wybieraj pomoc roztropną i godną, nie z łaski zbywających resztek (Prz 14:31; Łk 14:13–14 UBG). Wspierając banki żywności, zbiórki lokalne lub rodziny w potrzebie, pytaj o rzeczywiste braki zamiast oddawać rzeczy zniszczone.",
+      "3. Nie zadłużaj własnej rodziny, aby sprostać reklamowemu wzorcowi świąt (ZBP 2026; Prz 22:7). Spokojny, skromny stół bez kredytu na pokaz chroni domowy budżet przed styczniowymi długami i przywraca świętom ludzką miarę.",
+      "4. Oddziel pomoc doraźną od profesjonalnego wsparcia systemowego oraz pamiętaj o sprawiedliwości także po grudniu (Iz 58:6–7; Ef 2:10 UBG). Gdy dostrzegasz trwałe ubóstwo, chorobę lub kryzys bezdomności, pomagaj potrzebującym dotrzeć do ośrodków pomocy społecznej i doradztwa, a wrażliwość na słabszych zachowuj przez cały rok.",
+      "Zestawienie danych GUS (5,3 proc. skrajnego ubóstwa w Polsce w 2025 r.), Eurostatu (15,0 proc. AROPE w Polsce wobec 20,9 proc. w UE), EAPN Polska (40,3 proc. poniżej minimum socjalnego), Raportu o Biedzie 2026 (436 tys. dzieci i 324 tys. seniorów w skrajnej biedzie) oraz raportu ZBP 2026 (koszyk rodziny 3 881,70 zł) obnaża wyraźny rozziew między świąteczną reklamą a codziennością milionów ludzi. Mimo makroekonomicznego postępu Polski na tle Unii Europejskiej, za progiem skrajnego niedostatku i samotności wciąż zostają konkretne dzieci, osoby starsze i rodziny bez rezerw bezpieczeństwa. Biblia w przekładzie UBG przypomina, że Sam Chrystus wszedł na świat w ubóstwie betlejemskiego żłobu (Łk 2:7; 2 Kor 8:9), a sprawdzianem żywej wiary jest miłość czynem i prawdą wobec najmniejszych (Mt 25:40; 1 J 3:18).",
+      "Zanim zaplanujesz kolejne przedświąteczne zakupy, przeczytaj w MojaBiblia CC (https://polskieradio.cc/mojabiblia) w przekładzie UBG 2 List do Koryntian 8:9, Księgę Izajasza 58:6–7 oraz Ewangelię Mateusza 25:35–40. Rozejrzyj się w tym tygodniu wokół własnej klatki schodowej, ulicy lub wspólnoty i wybierz jeden dyskretny, konkretny gest wsparcia dla osoby samotnej albo rodziny w trudniejszym położeniu — bez rozgłosu i z pełnym poszanowaniem jej godności. Możesz też włączyć się w lokalną zbiórkę żywności, pomoc parafialną lub wesprzeć darmowe media chrześcijańskie niosące Słowo Boże do potrzebujących. Powierzmy ten czas Bogu w modlitwie:\n\n„Panie Jezu Chryste, Ty będąc bogaty, dla nas stałeś się ubogi i wybrałeś prosty żłób zamiast ludzkiego przepychu. Otwórz nasze oczy na tych, którzy znikają w cieniu świątecznych reklam — na dzieci, samotnych seniorów, chorych i wszystkich żyjących w lęku o jutro. Naucz nas dzielić chleb, czas i uwagę bez pychy i bez pogardy, a przez nasze codzienne uczynki ukazuj Twoją prawdziwą łaskę i pokój. Amen.”"
+    ],
+    "category": "kraj",
+    "categoryLabel": "CCN News & Społeczeństwo",
+    "author": AUTHORS.cezary,
+    "publishedAt": "2026-12-10T15:15:00+01:00",
+    "dateFormatted": "10 grudnia 2026",
+    "imageUrl": "/images/news/art-boze-narodzenie-a-ubostwo-kto-zostaje-poza-swiateczna-reklama.jpg",
+    "imageAlt": "Spokojny pokój z herbatą, otwartym notesem, kilkoma monetami i Biblią przy oknie z widokiem na oświetloną zimową ulicę.",
+    "imageCaption": "Ilustracja AI (poglądowa — nie przedstawia konkretnego wydarzenia dokumentalnego): Skromny stolik przy oszronionym oknie z prostym ceramicznym kubkiem herbaty, wełnianym szalikiem, otwartym zeszytem budżetowym, kilkoma monetami i skórzaną Biblią — w tle rozmyte złote światła grudniowej witryny sklepowej jako kontrast między świąteczną reklamą a cichą codziennością.",
+    "readTimeMinutes": 8,
+    "isHero": false,
+    "isPopular": true,
+    "popularRank": 2,
+    "series": "CCN News & Społeczeństwo",
+    "tags": [
+      "Ubóstwo w Polsce",
+      "Godność człowieka",
+      "Boże Narodzenie",
+      "GUS",
+      "Eurostat",
+      "Biblia UBG",
+      "Cezary Rogowski",
+      "CCN News"
+    ],
+    "scriptureReference": {
+      "verse": "2 Kor 8:9; Mt 25:40; 1 J 3:18; Prz 14:31",
+      "text": "Wszystko, co uczyniliście jednemu z tych moich braci najmniejszych, mnie uczyniliście."
+    },
+    "sources": [
+      {
+        "label": "Główny Urząd Statystyczny (GUS) — Informacja Sygnalna „Zasięg zagrożenia ubóstwem ekonomicznym w Polsce w 2025 r.” (opublikowana 30.06.2026 r.: ubóstwo skrajne 5,3% wobec 5,2% w 2024 r., relatywne 13,5% wobec 13,3%, ustawowe 8,1% wobec 2,6% po waloryzacji progów do 1 010 zł / 823 zł)",
+        "url": "https://publikacje.new.stat.gov.pl/portal-publikacje/zasieg-zagrozenia-ubostwem-ekonomicznym-w-polsce-w-2025-r"
+      },
+      {
+        "label": "Eurostat — „20.9% of people at risk of poverty or social exclusion” (opublikowany 30.04.2026 r., zbiór ilc_peps01n za 2025 r.: średnia UE 20,9% / 92,7 mln osób; Polska 15,0% wobec 16,0% w 2024 r. — drugi najniższy wynik w UE za Czechami 11,5%)",
+        "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260430-1"
+      },
+      {
+        "label": "EAPN Polska — Polski Komitet Europejskiej Sieci Przeciwdziałania Ubóstwu, raport „Poverty Watch 2026: Ubóstwo, warunki życia i polityka społeczna” (autor dr hab. Ryszard Szarfenberg, opublikowany 17.10.2026 r.: ok. 2 mln osób w ubóstwie skrajnym, 40,3% / ok. 15 mln osób poniżej minimum socjalnego)",
+        "url": "https://www.eapn.org.pl/poverty-watch-2026/"
+      },
+      {
+        "label": "Szlachetna Paczka / Stowarzyszenie WIOSNA — „Raport o Biedzie 2026: Granice Biedańska” (listopad 2026 r., dane GUS/IPiSS/MRPiPS oraz badanie panel Ariadna N=1095 z 28–31.08.2026 r.: próg skrajnej biedy poniżej 1 037 zł/os., 436 tys. dzieci i 324 tys. seniorów w skrajnym ubóstwie, >40% od pierwszego do pierwszego, 56% bez poduszki na 3 mies., ok. 19% bez wsparcia w kryzysie)",
+        "url": "https://www.szlachetnapaczka.pl/raport-o-biedzie/"
+      },
+      {
+        "label": "Związek Banków Polskich (ZBP) — Raport „Świąteczny Portfel Polaków 2026” (opublikowany 02.12.2026 r.: średnie deklarowane wydatki 1 655 zł/os. wobec 1 787 zł w 2025 r., 51% ogranicza wydatki, koszyk 4-osobowej rodziny 3 881,70 zł wobec 3 655,30 zł w 2025 r., 84% z bieżących dochodów, 4% z kredytu)",
+        "url": "https://www.zbp.pl/aktualnosci/wydarzenia/swiateczny-portfel-polakow-2026"
+      },
+      {
+        "label": "Uwspółcześniona Biblia Gdańska (UBG-2025) — Księga Powtórzonego Prawa 15:7–8, 11; Księga Przysłów 14:31; 19:17; Księga Izajasza 58:6–7; Ewangelia Mateusza 25:35–40; Ewangelia Łukasza 2:7; 14:12–14; 2 List do Koryntian 8:9; List do Efezjan 2:8–10; List Jakuba 2:1, 5, 14–17; 1 List Jana 3:17–18",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "Strong’s Hebrew & Greek Concordance (MojaBiblia CC) — H1800 (dal — ubogi, słaby), H0034 (evyon — potrzebujący), G4432 (ptōcheia — skrajne ubóstwo), G4434 (ptōchos — ubogi), G5485 (charis — łaska), G4382 (prosōpolēpsia — wzgląd na osobę), G0026 (agapē — miłość Boża)",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "28 Zasad Wiary Kościoła Bożego — Zasady 1 (Pismo Święte), 4 (Syn Boży), 7 (Natura człowieka), 10 (Zbawienie z łaski przez wiarę), 14 (Jedność w Chrystusie), 21 (Szafarstwo), 22 (Chrześcijańskie życie)",
+        "url": "https://polskieradio.cc"
+      }
+    ],
+    "primaryPortalUrl": "https://polskieradio.cc/news/boze-narodzenie-a-ubostwo-kto-zostaje-poza-swiateczna-reklama",
+    "primaryPortalLabel": "CCN News — Polska & Społeczeństwo"
+  },
+  {
+    "id": "art-jak-odmawiac-drogich-prezentow-bez-wstydu",
+    "title": "Jak odmawiać drogich prezentów bez wstydu?",
+    "slug": "jak-odmawiac-drogich-prezentow-bez-wstydu",
+    "seoTitle": "Jak odmawiać drogich prezentów bez wstydu? | CCN Finanse",
+    "metaDescription": "Raport ZBP z 2.12.2026 r., badania Flynn i Adams oraz egzegeza UBG (2 Krl 5; 2 Kor 9:7): jak spokojnie odmówić drogich prezentów i obronić domowy budżet.",
+    "excerpt": "W grudniu wiele osób odczuwa ciche napięcie nie wtedy, gdy samo kupuje upominki, lecz wtedy, gdy otrzymuje propozycję albo paczkę wyraźnie przekraczającą ich własne możliwości finansowe. Z opublikowanego 2 grudnia 2026 r. raportu Związku Banków Polskich „Świąteczny Portfel Polaków 2026” wynika, że już 51 procent badanych zamierza ograniczyć tegoroczne wydatki świąteczne, a średni planowany budżet na prezenty spadł do 620 zł na osobę. Zestawienie twardych danych rynkowych i badań psychologii ekonomicznej z kodeksową zasadą dobrowolności darowizny oraz egzegezą Pisma Świętego w przekładzie UBG pokazuje, dlaczego uczciwa odmowa drogiego prezentu nie jest skąpstwem ani brakiem klasy, lecz aktem wolności sumienia i troski o relacje.",
+    "content": [
+      "W grudniu wiele osób odczuwa ciche napięcie nie wtedy, gdy samo kupuje upominki, lecz wtedy, gdy otrzymuje propozycję albo paczkę wyraźnie przekraczającą ich własne możliwości finansowe. Z opublikowanego 2 grudnia 2026 r. raportu Związku Banków Polskich „Świąteczny Portfel Polaków 2026” wynika, że już 51 procent badanych zamierza ograniczyć tegoroczne wydatki świąteczne, a średni planowany budżet na prezenty spadł do 620 zł na osobę. Zestawienie twardych danych rynkowych i badań psychologii ekonomicznej z kodeksową zasadą dobrowolności darowizny oraz egzegezą Pisma Świętego w przekładzie UBG pokazuje, dlaczego uczciwa odmowa drogiego prezentu nie jest skąpstwem ani brakiem klasy, lecz aktem wolności sumienia i troski o relacje.",
+      "1. DLACZEGO DROGI PREZENT BUDZI ZAKŁOPOTANIE ZAMIAST RADOŚCI?",
+      "W powszechnej kulturze przyjęło się sądzić, że wysoka cena podarunku zawsze wzmacnia więź i świadczy o wyjątkowej trosce. W praktyce jednak kosztowny upominek wręczony bez wcześniejszego uzgodnienia potrafi wywołać u obdarowanego nie wdzięczność, lecz poczucie zażenowania, skrępowania i cichej presji na równie kosztowny rewanż. Gdy jedna strona swobodnie wydaje kilkaset lub kilka tysięcy złotych, a druga liczy każdy rachunek przed zimą, szczera radość szybko ustępuje miejsca wstydowi.",
+      "Ten wstyd wynika zazwyczaj z pomylenia dwóch zupełnie różnych porządków: wartości człowieka z wartością jego portfela. Wiele osób boi się, że jeśli poprosi o skromniejszy limit albo grzecznie odmówi przyjęcia drogiej rzeczy, zostanie odebrana jako niewdzięczna, zawistna albo niezaradna życiowo. Żeby uwolnić się od tego fałszywego dylematu, oddzielmy najpierw twarde fakty rynkowe, naukowe i prawne (stan na 2 grudnia 2026 r.) od komentarza teologicznego.",
+      "2. CO MÓWIĄ DANE RYNKOWE I BADANIA NAUKOWE: RAPORT ZBP Z 2 GRUDNIA 2026 R., KRD ORAZ EKONOMIA BEHAWIORALNA",
+      "Najnowszy obraz sytuacji w Polsce przynosi raport Związku Banków Polskich „Świąteczny Portfel Polaków 2026”, opublikowany 2 grudnia 2026 r. (w tym na łamach portalu bank.pl i w serwisie ZBP). Według badania średni deklarowany wydatek statystycznego Polaka na przygotowanie świąt spadł do 1 655 zł, czyli o 132 zł i około 7 procent mniej niż w 2025 r., kiedy wynosił 1 787 zł. Na same upominki dla rodziny i przyjaciół badani planują przeznaczyć średnio 620 zł wobec 677 zł przed rokiem, przy 637 zł na żywność i organizację oraz 398 zł na podróże.",
+      "Jednocześnie szacunkowa wartość pełnego koszyka świątecznego dla czteroosobowej rodziny wzrosła rok do roku z 3 655,30 zł do 3 881,70 zł, co przy wstępnych szacunkach GUS dla inflacji CPI w listopadzie 2026 r. na poziomie 3,1 procent rok do roku zmusza gospodarstwa domowe do większej ostrożności. Jak podaje ZBP, 51 procent ankietowanych zamierza ograniczyć tegoroczny budżet, a wśród oszczędzających aż 43 procent chce ciąć wydatki właśnie na prezenty. Dr Przemysław Barbrich z ZBP podkreśla, że 84 procent badanych planuje finansować święta z bieżących dochodów, 28 procent sięgnie po oszczędności, a tylko 4 procent po kredyt konsumencki — społeczeństwo wyraźnie broni się przed nadmiernym obciążeniem budżetu.",
+      "Skalę dawnej i wciąż obecnej presji pokazują też dane z badania „Święta na bogato” Krajowego Rejestru Długów BIG S.A. z 17 grudnia 2024 r. (warto precyzyjnie odróżnić datę tamtego sondażu od grudniowych danych ZBP z 2026 r.). W badaniu KRD trzy czwarte Polaków (75 procent) uznało prezenty o wartości powyżej 500 zł za ekskluzywne, a jednocześnie co czwarty badany przyznawał się do zadłużania na organizację wystawnych świąt — 11 procent pożyczało od rodziny, 9 procent w banku, a 5 procent opóźniało bieżące rachunki. Prezes Zarządu KRD Adam Łącki zwracał uwagę, że właśnie pogoń za wystawnością ponad stan prowadzi do wielomiesięcznego zaciskania pasa i stresu psychicznego.",
+      "Dlaczego ludzie w ogóle wpadają w wyścig na drogie podarunki, wyjaśniają recenzowane badania behawioralne. Francis J. Flynn i Gabrielle S. Adams w klasycznym studium „Money can’t buy love: Asymmetric beliefs about gift price and feelings of appreciation” opublikowanym w „Journal of Experimental Social Psychology” (2009, t. 45, nr 2, s. 404–409; DOI: 10.1016/j.jesp.2008.11.003) wykazali wyraźną asymetrię między dającym a obdarowanym. Dający prezent spodziewali się, że wyższa cena przyniesie znacznie większą wdzięczność odbiorcy, natomiast sami obdarowani nie zgłaszali zależności między metką cenową upominku a rzeczywistym poczuciem docenienia.",
+      "Podobny mechanizm w okresie przedświątecznym potwierdzili Simon McNair, Ellen K. Nyhus oraz Rob Ranyard w badaniu „Propensity to spend and borrow at a time of high pressure: the role of the meaning of Christmas and other psychological factors” na łamach „Frontiers in Behavioral Economics” (9 maja 2024 r.; DOI: 10.3389/frbhe.2024.1385609), obejmującym próby z Wielkiej Brytanii (N = 190) i Norwegii (N = 234). W obu krajach wartości materialistyczne nasilały zarówno skłonność do wydawania, jak i do pożyczania, a proaktywne nawyki zarządzania pieniędzmi obniżały skłonność do zaciągania długu; ponadto w próbie norweskiej motywacja prezentowa wynikająca z poczucia obowiązku bezpośrednio zwiększała skłonność do wydatków. Krótko mówiąc: presja na drogi prezent częściej wynika z lęku przed społeczną oceną niż z realnej potrzeby serca drugiej osoby.",
+      "3. PRAWO CYWILNE I GRANICE MORALNEGO DŁUGU: KIEDY ODMOWA CHRONI OBIE STRONY",
+      "Warto pamiętać także o podstawowej regule polskiego porządku prawnego, choć niniejszy tekst ma charakter wyłącznie informacyjno-edukacyjny i nie stanowi indywidualnej porady prawnej ani podatkowej. Zgodnie z art. 888 § 1 Ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz.U. 1964 nr 16 poz. 93 z późn. zm.) przez umowę darowizny darczyńca zobowiązuje się do bezpłatnego świadczenia na rzecz obdarowanego kosztem swego majątku. Darowizna jest w prawie cywilnym umową dwustronną: do jej zawarcia potrzebne jest nie tylko oświadczenie darczyńcy, lecz także zgoda obdarowanego na przyjęcie świadczenia.",
+      "Oznacza to, że żaden człowiek nie ma ani moralnego, ani prawnego obowiązku przyjmować kosztownego podarunku, jeśli czuje się nim skrępowany, nie chce zaciągać nieformalnego zobowiązania albo nie zgadza się na warunki towarzyszące prezentowi. W relacjach zawodowych, samorządowych czy sąsiedzkich przyjęcie nadmiernie drogiego upominku bywa dodatkowo ryzykowne wizerunkowo lub wprost zabronione regulaminami antykorupcyjnymi firmy i instytucji publicznych. W takich sytuacjach spokojne „dziękuję, nie mogę tego przyjąć” jest nie tylko dopuszczalne, lecz świadczy o dojrzałości i przejrzystości zasad.",
+      "4. ROZDZIELENIE FAKTÓW OD TEOLOGII: WOLNOŚĆ OD KOSZTOWNEGO REWANŻU W PIŚMIE ŚWIĘTYM (UBG)",
+      "Oddzielając ściśle analizę ekonomiczną i prawną od refleksji wiary, spójrzmy na sztukę odmawiania darów w świetle Pisma Świętego w przekładzie Uwspółcześnionej Biblii Gdańskiej (UBG), w zgodzie z 28 Zasadami Wiary Kościoła Bożego (Sola Scriptura — Zasada 1; zbawienie z łaski — Zasada 10; szafarstwo — Zasada 21; życie chrześcijańskie — Zasada 22). Biblia nie uważa hojności za grzech i wyraźnie naucza, że „bardziej błogosławioną rzeczą jest dawać niż brać” (Dz 20:35 UBG). Jednocześnie w Piśmie Świętym znajdujemy uderzająco trzeźwe przykłady ludzi wiary, którzy stanowczo i bez wstydu odmawiali kosztownych prezentów, gdy dar mógłby naruszyć wolność sumienia albo zamienić łaskę w układ zależności.",
+      "Najbardziej wyrazisty przykład przynosi Druga Księga Królewska 5:15–16 (UBG). Gdy syryjski dowódca Naaman został uzdrowiony z trądu mocą Boga Izraela, stanął przed prorokiem Elizeuszem z bogatymi darami ze srebra, złota i szat, prosząc: „Przyjmij więc, proszę, dar od swego sługi”. Prorok nie uległ jednak presji wysokiego urzędnika i odpowiedział jasno: „Jak żyje PAN, przed którego obliczem stoję, nic nie wezmę. Tamten nalegał na niego, aby wziął, ale odmówił” (2 Krl 5:16 UBG; hebr. מָאֵן mā’ēn, Strong H3985 — stanowczo odmówić). Elizeusz wiedział, że przyjęcie królewskiego majątku mogłoby zasugerować, iż Boże działanie da się kupić albo odwzajemnić, a chciwy krok jego sługi Gechaziego pokazał chwilę później, jak szybko nieuczciwa pogoń za darami niszczy zaufanie.",
+      "Podobną postawę przyjął wcześniej patriarcha Abram po zwycięstwie odniesionym nad koalicją królów w Księdze Rodzaju 14:22–23 (UBG). Na propozycję króla Sodomy, aby zatrzymał łupy wojenne, Abram odpowiedział z niezachwianą godnością: „Podniosłem swą rękę do PANA Boga Najwyższego, właściciela nieba i ziemi; Że nie wezmę najmniejszej nitki ani rzemyka od obuwia, ani niczego, co należy do ciebie, abyś nie powiedział: Ja wzbogaciłem Abrama”. Abram nie gardził ludźmi, lecz chronił swoją niezależność przed długiem wdzięczności wobec człowieka, który mógłby później rościć sobie prawo do jego decyzji.",
+      "W Nowym Testamencie sam Pan Jezus rozbija logikę kosztownego rewanżu w Ewangelii według św. Łukasza 14:12–14 (UBG), napominając gospodarzy, aby nie zapraszali wyłącznie zamożnych przyjaciół i sąsiadów „żeby cię czasem i oni w zamian nie zaprosili, i miałbyś odpłatę”. Z kolei apostoł Paweł formułuje wprost zasadę wolności od przymusu w Drugim Liście do Koryntian 9:7 (UBG): „Każdy jak postanowił w swym sercu, tak niech zrobi, nie z żalem ani z przymusu, gdyż radosnego dawcę Bóg miłuje” (gr. προαιρέω proaireō, Strong G4255 — z góry postanowić, oraz ἱλαρός hilaros, Strong G2431 — pogodny, wolny od ciężaru). Jeśli prezent rodzi przymus po stronie dającego albo lęk przed rewanżem po stronie obdarowanego, znika ewangeliczna radość.",
+      "Dlatego biblijne księgi mądrościowe wyżej od kosztownych darów cenią pokój serca i prawdę relacji: „Lepsza jest potrawa z jarzyn, gdzie miłość, niż tuczny wół, gdzie panuje nienawiść” (Prz 15:17 UBG), „Lepszy jest kęs suchego chleba, a przy tym spokój, niż dom pełen bydła ofiarnego z kłótnią” (Prz 17:1 UBG; hebr. שָׁלוֹם šālôm, Strong H7965) oraz „Lepsza jest pełna garść z pokojem niż obie pełne garści z trudem i utrapieniem ducha” (Koh 4:6 UBG). Apostoł Paweł dodaje do tego wolność wewnętrzną zakotwiczoną w Chrystusie: „Nauczyłem się poprzestawać na tym, co mam” (Flp 4:11 UBG; gr. αὐτάρκης autarkēs, Strong G0842) oraz przestrogę: „Nikomu nie bądźcie nic winni oprócz wzajemnej miłości” (Rz 13:8 UBG; gr. ὀφείλω opheilō, Strong G3784). Chrześcijanin nie buduje swojej wartości ceną pudełka pod choinką — jego godność opiera się wyłącznie na darze Bożej łaski w Jezusie Chrystusie (Ef 2:8–10 UBG; gr. χάρις charis, Strong G5485; δῶρον dōron, Strong G1435), dlatego może mówić proste „tak” lub „nie” (Mt 5:37 UBG) bez lęku i wstydu.",
+      "5. JAK ODMÓWIĆ TAKTOWNIE I BEZ WSTYDU? PIĘĆ GOTOWYCH ZDAŃ I SZEŚĆ ZASAD NA GRUDZIEŃ",
+      "Wiedza z raportów i egzegezy staje się ulgą dopiero wtedy, gdy zamienia się w spokojne, uprzejme słowa wypowiedziane w codziennej rozmowie. Najlepsza odmowa nie atakuje hojności drugiej osoby i nie polega na tłumaczeniu się z wysokości własnych zarobków, lecz jasno wyznacza granicę w duchu szacunku. Poniżej przedstawiamy pięć gotowych formuł oraz sześć zasad na różne grudniowe sytuacje:",
+      "Scenariusz 1 — przed świętami w gronie rodziny: „Bardzo zależy nam na spokojnych świętach bez biegania po sklepach i nadwyrężania budżetów, dlatego w tym roku umówmy się na symboliczne upominki do [przykładowa kwota, np. 50 lub 80 zł — uwaga: wartość czysto przykładowa do dopasowania do możliwości domu] albo na losowanie jednej osoby”. Rozmowa przeprowadzona przed zakupami oszczędza niezręczności przy samym stole.",
+      "Scenariusz 2 — gdy zamożniejszy krewny wręcza lub proponuje kosztowny prezent: „Bardzo dziękuję za Twoją życzliwość i pamięć, to naprawdę wzruszające, ale nie mogę przyjąć tak drogiego prezentu. Największą radością będzie dla nas zwykłe spotkanie i wspólna kawa — niech nasze święta pozostaną proste i bez zobowiązań”. Jeśli ktoś nalega, spokojne powtórzenie tego samego zdania bez gniewu wystarcza (Mt 5:37 UBG).",
+      "Scenariusz 3 — w miejscu pracy, od kontrahenta lub klienta: „Dziękuję za pamięć o naszej współpracy, jednak zasady naszej firmy oraz moje osobiste standardy nie pozwalają na przyjmowanie kosztownych podarunków. Życzliwy list lub drobny upominek symboliczny w zupełności wystarczy”. Taka postawa buduje szacunek i chroni przejrzystość zawodową.",
+      "Scenariusz 4 — gdy druga osoba chce wręczyć prezent w zamian za przyszłą przysługę lub z intencją wywarcia wpływu: „Doceniam ten gest, ale wolę, żeby nasza relacja była oparta na jasnych zasadach, bez długu wdzięczności i niezręcznych oczekiwań”. Takie postawienie sprawy chroni wolność sumienia na wzór postawy Abrama i Elizeusza.",
+      "Scenariusz 5 — w rozmowie z nastolatkiem lub bliskim o różnicach materialnych: „Nie musimy udowadniać naszej miłości ceną pudełka ani dorównywać reklamom, bo to nie metka buduje wartość człowieka”. Sześć praktycznych reguł na cały grudzień jest prostych: ustalaj limity z wyprzedzeniem, nie kupuj na kredyt ani na raty z poczucia wstydu (Prz 22:7 UBG), oddzielaj intencję dawcy od samej rzeczy, pamiętaj o wynikach Flynn i Adams (2009), że bliskość nie rośnie z ceną, szanuj prawo do dobrowolności (art. 888 § 1 KC) i nie przepraszaj za to, że chronisz pokój własnego domu.",
+      "Jak odmawiać drogich prezentów bez wstydu? Zaczynając od uświadomienia sobie, że wstyd przy odmowie jest najczęściej skutkiem fałszywej presji społecznej, a nie brakiem kultury czy wdzięczności. Najnowsze dane Związku Banków Polskich z 2 grudnia 2026 r. pokazują wyraźnie, że ponad połowa Polaków świadomie ogranicza świąteczne wydatki i nie chce zadłużać się ponad miarę, a badania ekonomii behawioralnej (Flynn i Adams, 2009; McNair, Nyhus i Ranyard, 2024) potwierdzają, że cena upominku nie przekłada się na większą wdzięczność, lecz przymus obdarowywania nakręca niepotrzebne koszty. Polskie prawo cywilne (art. 888 § 1 KC) gwarantuje dobrowolność przyjęcia darowizny, a Pismo Święte w przekładzie UBG (2 Krl 5:15–16; Rdz 14:22–23; 2 Kor 9:7; Flp 4:11; Ef 2:8–10) daje wolność, by spokojnie powiedzieć „dziękuję, nie wezmę” zawsze wtedy, gdy drogi dar odbiera pokój lub wiąże sumienie.",
+      "Zanim rozpoczniesz grudniowe zakupy lub przyjmiesz kolejne zaproszenie na wymianę prezentów, wyślij jeszcze dziś krótką, życzliwą wiadomość do bliskich z propozycją jasnego, skromnego limitu albo losowania upominków. Jeśli chcesz przeczytać w pełnym kontekście zacytowane fragmenty z Drugiej Księgi Królewskiej 5, Księgi Przysłów 15 i 17 oraz Drugiego Listu do Koryntian 9 w przekładzie UBG ze słownikiem Stronga, otwórz MojaBiblia CC na PolskieRadio.cc (https://polskieradio.cc/mojabiblia) i podziel się tym tekstem z osobą, której odejmie on przedświątecznego lęku. Możesz też powierzyć ten czas Bogu w prostej modlitwie:\n\n„Panie Jezu Chryste, Ty nauczyłeś nas, że życie człowieka nie zależy od obfitości dóbr i że najcenniejszy dar — Twoje zbawienie z łaski — otrzymujemy darmo, bez rewanżu i bez zasług. Uwolnij nasze serca od wstydu przed skromnością, od lęku przed oceną ludzi oraz od presji kosztownych prezentów ponad siły. Naucz nas mówić spokojne i uprzejme „tak” oraz „nie”, aby w naszych domach panował Twój pokój, prawda i życzliwa miłość. Amen.”"
+    ],
+    "category": "finanse",
+    "categoryLabel": "CCN Finanse & Wiara",
+    "author": AUTHORS.cezary,
+    "publishedAt": "2026-12-09T08:00:00+01:00",
+    "dateFormatted": "9 grudnia 2026",
+    "imageUrl": "/images/finanse/art-jak-odmawiac-drogich-prezentow-bez-wstydu.jpg",
+    "imageAlt": "Dłoń spokojnie odkładająca wystawny prezent na bok obok skromnego upominku w szarym papierze, otwartego notesu, herbaty i Biblii.",
+    "imageCaption": "Ilustracja AI (poglądowa, wygenerowana w Canva AI — nie przedstawia konkretnego wydarzenia dokumentalnego): Spokojny wieczór przy dębowym stole w grudniu — otwarta dłoń delikatnie odsuwająca wystawne pudełko ze złotą wstążką na rzecz skromnego podarunku w szarym papierze, otwartego notatnika budżetowego, kubka herbaty i Biblii.",
+    "readTimeMinutes": 8,
+    "isHero": false,
+    "isPopular": true,
+    "popularRank": 6,
+    "series": "CCN Finanse & Wiara",
+    "tags": [
+      "Odmowa prezentu",
+      "Budżet domowy",
+      "ZBP",
+      "Szafarstwo",
+      "Biblia UBG",
+      "Cezary Rogowski",
+      "CCN Finanse"
+    ],
+    "scriptureReference": {
+      "verse": "2 Krl 5:15–16; 2 Kor 9:7; Prz 15:16; Prz 22:7",
+      "text": "Każdy niech czyni tak, jak postanowił w swoim sercu, nie z żalem ani z przymusu; radosnego bowiem dawcę Bóg miłuje."
+    },
+    "sources": [
+      {
+        "label": "Związek Banków Polskich (ZBP) — Raport „Świąteczny Portfel Polaków 2026: ograniczamy wydatki, ale koszyk będzie droższy” (opublikowany 2 grudnia 2026 r., wypowiedź dr. Przemysława Barbricha, dane GUS CPI XI 2026: +3,1% r/r, budżet na osobę 1 655 zł, na prezenty 620 zł, 51% ograniczających wydatki, 43% mniej na prezenty, 84% z dochodów bieżących, 4% kredyt)",
+        "url": "https://bank.pl/swiateczny-portfel-polakow-2026-ograniczamy-wydatki-ale-koszyk-bedzie-drozszy/"
+      },
+      {
+        "label": "Związek Banków Polskich (ZBP) — Portal Aktualności ZBP („Świąteczny Portfel Polaków 2026: Polacy ograniczają świąteczne wydatki, ale koszyk będzie droższy”, 02.12.2026)",
+        "url": "https://zbp.pl/Aktualnosci/Wydarzenia"
+      },
+      {
+        "label": "Krajowy Rejestr Długów BIG S.A. (KRD) — badanie „Święta na bogato” w komunikacie „Święta jakby luksusowe – co 4. Polak zadłuża się na Boże Narodzenie” (17 grudnia 2024 r.: 75% uznaje prezent >500 zł za ekskluzywny, 25% zadłużających się na święta, komentarz prezesa Adama Łąckiego)",
+        "url": "https://krd.pl/centrum-prasowe/informacje-prasowe/2024/swieta-jakby-luksusowe-co-4-polak-zadluza-sie-na-boze-narodzenie"
+      },
+      {
+        "label": "Flynn F. J., Adams G. S. — „Money can’t buy love: Asymmetric beliefs about gift price and feelings of appreciation”, Journal of Experimental Social Psychology, 2009, Vol. 45, Issue 2, s. 404–409",
+        "url": "https://doi.org/10.1016/j.jesp.2008.11.003"
+      },
+      {
+        "label": "McNair S., Nyhus E. K., Ranyard R. — „Propensity to spend and borrow at a time of high pressure: the role of the meaning of Christmas and other psychological factors”, Frontiers in Behavioral Economics, 9 maja 2024 r., Vol. 3 (UK N=190, Norwegia N=234)",
+        "url": "https://doi.org/10.3389/frbhe.2024.1385609"
+      },
+      {
+        "label": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz.U. 1964 nr 16 poz. 93 z późn. zm.), art. 888 § 1 KC (definicja darowizny jako umowy dwustronnej wymagającej zgodnych oświadczeń)",
+        "url": "https://api.sejm.gov.pl/eli/acts/DU/1964/93"
+      },
+      {
+        "label": "Uwspółcześniona Biblia Gdańska (UBG-2025) — 2 Księga Królewska 5:15–16; Księga Rodzaju 14:22–23; Przypowieści Salomona 15:17; 17:1; 22:7; Księga Kaznodziei 4:6; Ewangelia Mateusza 5:37; Ewangelia Łukasza 14:12–14; Dzieje Apostolskie 20:35; List do Rzymian 13:8; 2 List do Koryntian 9:7; List do Efezjan 2:8–10; List do Filipian 4:11–13; 1 List do Tymoteusza 6:6–8",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "Strong’s Hebrew & Greek Concordance (MojaBiblia CC) — H3985 (mā’ēn — odmówić), H7965 (šālôm — pokój), G4255 (proaireō — postanowić z góry), G2431 (hilaros — radosny), G0842 (autarkēs — samowystarczalny wewnętrznie), G3784 (opheilō — być dłużnym), G5485 (charis — łaska), G1435 (dōron — dar)",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "28 Zasad Wiary Kościoła Bożego — Zasady 1 (Sola Scriptura), 10 (Zbawienie z łaski przez wiarę), 21 (Szafarstwo) oraz 22 (Chrześcijańskie życie)",
+        "url": "https://polskieradio.cc"
+      }
+    ],
+    "primaryPortalUrl": "https://polskieradio.cc/finanse/jak-odmawiac-drogich-prezentow-bez-wstydu",
+    "primaryPortalLabel": "CCN Finanse"
+  },
+  {
+    "id": "art-swiety-mikolaj-bez-reklamy-ile-naprawde-kosztuje-dziecko-nasza-potrzeba-imponowania",
+    "title": "Święty Mikołaj bez reklamy: ile naprawdę kosztuje dziecko nasza potrzeba imponowania?",
+    "slug": "swiety-mikolaj-bez-reklamy-ile-naprawde-kosztuje-dziecko-nasza-potrzeba-imponowania",
+    "seoTitle": "Mikołaj bez reklamy: cena naszej potrzeby imponowania",
+    "metaDescription": "Co mówią badania (Chaplin 2007, Opree 2014, Dittmar 2014, Richins 2015) i Biblia UBG o wychowaniu dzieci bez presji drogich prezentów i pokazu.",
+    "excerpt": "W pierwszych dniach grudnia wiele rodzin odczuwa cichą presję, aby prezent na Mikołajki wyglądał okazalej niż przed rokiem i robił wrażenie nie tylko na dziecku, ale też na dziadkach, sąsiadach czy odbiorcach zdjęć w sieci. Zza kolorowych katalogów i reklam znika wtedy prosty cel obdarowywania: radość spotkania z drugim człowiekiem. Rzetelne badania psychologii rozwojowej i zachowań konsumenckich (Chaplin i Roedder John, 2007; Opree i in., 2012, 2014; Dittmar i in., 2014; Richins i Chaplin, 2015) oraz egzegeza Pisma Świętego w przekładzie UBG pokazują, jaką cenę płaci młode serce, gdy miłość mierzy się ceną pudełka.",
+    "content": [
+      "W pierwszych dniach grudnia wiele rodzin odczuwa cichą presję, aby prezent na Mikołajki wyglądał okazalej niż przed rokiem i robił wrażenie nie tylko na dziecku, ale też na dziadkach, sąsiadach czy odbiorcach zdjęć w sieci. Zza kolorowych katalogów i reklam znika wtedy prosty cel obdarowywania: radość spotkania z drugim człowiekiem. Rzetelne badania psychologii rozwojowej i zachowań konsumenckich (Chaplin i Roedder John, 2007; Opree i in., 2012, 2014; Dittmar i in., 2014; Richins i Chaplin, 2015) oraz egzegeza Pisma Świętego w przekładzie UBG pokazują, jaką cenę płaci młode serce, gdy miłość mierzy się ceną pudełka.",
+      "1. MIKOŁAJKI POD PRESJĄ POKAZU: KIEDY PREZENT PRZESTAJE BYĆ DLA DZIECKA",
+      "W przedświątecznym zgiełku dorośli bardzo często działają z najczystszej troski: chcą, aby ich dziecko nie czuło się gorsze od rówieśników i pamiętało grudzień jako czas ciepła. Problem pojawia się nie w samej chęci sprawienia radości, lecz w momencie, gdy za wyborem prezentu zaczyna stać niewypowiedziany lęk o własną ocenę jako rodzica, dziadka czy chrzestnego. Półki sklepowe i algorytmy reklamowe podsuwają gotowy scenariusz, w którym skala uczuć ma odpowiadać gabarytom opakowania i aktualności reklamowanego gadżetu.",
+      "Gdy góra pudełek staje się narzędziem imponowania otoczeniu albo sposobem na szybkie zagłuszenie wyrzutów sumienia z powodu ciągłego braku czasu, ciężar tej transakcji spada na najmłodszych. Dziecko uczy się wówczas nie tyle wdzięczności, ile porównywania swojej wartości z tym, co leży pod poduszką lub pod choinką. Aby odpowiedzieć uczciwie na pytanie z tytułu, oddzielmy w tym artykule dwie płaszczyzny: najpierw przyjrzyjmy się zweryfikowanym badaniom naukowym nad materializmem i rozwojem dzieci, a następnie przejdźmy do wyraźnie wyodrębnionego komentarza biblijnego.",
+      "2. FAKTY NAUKOWE: CO MÓWIĄ BADANIA O REKLAMIE, „MATERIALNYM RODZICIELSTWIE” I DOBROSTANIE DZIECI",
+      "Wpływ przekazów komercyjnych na najmłodszych został dobrze udokumentowany w badaniach podłużnych. Zespół Suzanny J. Opree, Moniek Buijzen, Evy A. van Reijmersdal i Patti M. Valkenburg przeanalizował w czasopiśmie „Communication Research” (2014, t. 41, nr 5, s. 717–735; DOI: 10.1177/0093650213479129) losy 466 dzieci w wieku od 8 do 11 lat. Badaczki wykazały, że częstsza ekspozycja na reklamy zwiększała w kolejnych miesiącach poziom materializmu u dzieci, a mechanizmem napędzającym ten proces było rozbudzane pragnienie reklamowanych produktów. Wcześniejsza praca tych autorek w prestiżowym piśmie pediatrycznym „Pediatrics” (Opree, Buijzen i Valkenburg, 2012, t. 130, nr 3, s. e486–e491; DOI: 10.1542/peds.2011-3148) na tej samej grupie dzieci pokazała ponadto, że w warunkach częstego kontaktu z reklamą nasilony materializm splatał się z niższą satysfakcją z życia.",
+      "Jeszcze głębiej w psychologię młodego człowieka weszły Lan Nguyen Chaplin i Deborah Roedder John na łamach „Journal of Consumer Research” (2007, t. 34, nr 4, s. 480–493; DOI: 10.1086/518546), badając dzieci i młodzież w wieku od 8 do 18 lat. W pierwszym badaniu okazało się, że materializm wyraźnie rośnie między późnym dzieciństwem (8–9 lat) a wczesną adolescencją (12–13 lat), gdy spada samoocena młodych ludzi, po czym słabnie u starszej młodzieży (16–18 lat), gdy poczucie własnej wartości się stabilizuje. W drugim badaniu eksperymentalnym autorki wzmocniły samoocenę uczestników poprzez życzliwą informację zwrotną od rówieśników — i różnice wiekowe w nasileniu materializmu praktycznie zniknęły. Rzeczy stają się dla dziecka tarczą przede wszystkim wtedy, gdy brakuje mu stabilnego poczucia własnej wartości w relacjach.",
+      "Równie ważnego ostrzeżenia dostarcza badanie Marshy L. Richins i Lan Nguyen Chaplin opublikowane w „Journal of Consumer Research” (2015, t. 41, nr 6, s. 1333–1357; DOI: 10.1086/680087), które wprowadziło pojęcie „materialnego rodzicielstwa” (material parenting). Oznacza ono używanie dóbr materialnych do okazywania czułości, nagradzania osiągnięć lub kształtowania posłuszeństwa poprzez odbieranie przywilejów i rzeczy. Autorki podkreślają, że rodzice stosujący takie metody zwykle kierują się troską i dobrymi intencjami, lecz długofalowym skutkiem bywa wyższy poziom materializmu u dorosłych już dzieci, które zaczynają traktować przedmioty jako główny miernik sukcesu i emocjonalnego bezpieczeństwa.",
+      "Długoterminową cenę takich przekonań podsumowała szeroka metaanaliza Helgi Dittmar, Roda Bonda, Megan Hurst i Tima Kassera w „Journal of Personality and Social Psychology” (2014, t. 107, nr 5, s. 879–924; DOI: 10.1037/a0037409), obejmująca 259 niezależnych prób badawczych i 753 wielkości efektu. Badacze potwierdzili spójną, negatywną zależność między orientacją materialistyczną a dobrostanem osobistym (korelacja r = -0,19; po korekcie ρ = -0,24 dla wartości i przekonań materialistycznych), przy czym najsilniejsze negatywne skutki dotyczyły negatywnej samooceny oraz ryzykownych zachowań zdrowotnych i konsumenckich (r od -0,28 do -0,44). Artykuł ma charakter informacyjno-formacyjny i nie zastępuje indywidualnej konsultacji psychologicznej, pedagogicznej ani medycznej tam, gdzie dziecko lub rodzina przeżywają poważny kryzys.",
+      "3. UKRYTA CENA DLA DZIECKA I RODZINY: GDY MIŁOŚĆ ZAMIENIA SIĘ W KONKURS",
+      "Przekładając język psychologii na codzienność grudniowego wieczoru, warto zapytać spokojnie i bez oskarżania kogokolwiek o złą wolę: czego właściwie uczy się dziecko, gdy wokół 6 grudnia dorośli rywalizują o efekt „wow”? Po pierwsze, młody człowiek szybko wyczuwa różnicę między uwagą podarowaną jemu samemu a prezentem kupionym na pokaz. Nadmiar bodźców i zabawek sprawia, że radość trwa coraz krócej, ustępując znużeniu i pytaniu: „co jeszcze?”, bo żadna rzecz nie potrafi zaspokoić głodu bliskości.",
+      "Po drugie, potrzeba imponowania u dorosłych przeradza się nieraz w subtelny ciężar zobowiązania. Kiedy dorosły wybiera drogi upominek ponad domowy budżet, łatwo pojawia się napięcie przed styczniowymi rachunkami albo ciche oczekiwanie, by dziecko natychmiast okazało zachwyt przed całą rodziną czy przed obiektywem telefonu. Tymczasem dziecko ma prawo nie być aktorem naszego świątecznego wizerunku — potrzebuje domu, w którym prezent jest drobnym znakiem życzliwości, a nie egzaminem z wdzięczności.",
+      "4. ROZDZIELENIE FAKTÓW OD TEOLOGII: OBECNOŚĆ, POKORA I DAR ŁASKI WEDŁUG PISMA ŚWIĘTEGO (UBG)",
+      "Wyraźnie oddzielając ustalenia nauk społecznych od refleksji wiary, spójrzmy na ten temat w świetle Pisma Świętego (Uwspółcześniona Biblia Gdańska — UBG) oraz 28 Zasad Wiary Kościoła Bożego (Sola Scriptura — Zasada 1, zbawienie z łaski przez wiarę — Zasada 10, życie chrześcijańskie — Zasada 22, małżeństwo i rodzina — Zasada 23). Pan Jezus rozbraja logikę konsumpcyjnego imponowania jednym zdaniem z Ewangelii według św. Łukasza: „Uważajcie i strzeżcie się chciwości, gdyż nie od tego, że ktoś ma obfitość dóbr, zależy jego życie” (Łk 12:15 UBG). Grecki rzeczownik πλεονεξία (pleonexia, Strong G4124) oznacza chciwe pragnienie posiadania wciąż więcej i przewyższania innych, przed czym Chrystus stawia jasną diagnozę serca: „Bo gdzie jest wasz skarb, tam będzie też wasze serce” (Łk 12:34 UBG).",
+      "Jeszcze mocniej w pokusę robienia wrażenia uderzają dwa teksty apostolskie. Apostoł Paweł w Liście do Filipian wzywa wspólnotę: „Nie czyńcie nic z kłótliwości ani z próżnej chwały, lecz w pokorze uważajcie jedni drugich za wyższych od siebie” (Flp 2:3 UBG). Użyte tu słowo κενοδοξία (kenodoxia, Strong G2754) to dosłownie „pusta chwała” — pogoń za poklaskiem i opinią ludzi, której przeciwieństwem jest ταπεινοφροσύνη (tapeinophrosunē, Strong G5012 — pokora i trzeźwa ocena własnego serca). W podobnym duchu apostoł Jan nazywa jedną z trzech głównych pułapek świata terminem „pycha życia” (1 J 2:16 UBG; gr. ἀλαζονεία, alazoneia, Strong G0212 — chełpliwa pokazowość i wystawianie statusu na widok publiczny). Gdy rodzic lub krewny ulega tej pokazowości, staje się niewolnikiem cudzych spojrzeń zamiast sługą własnego dziecka.",
+      "Jezus pokazał zupełnie inny wzór relacji z najmłodszymi. Kiedy uczniowie chcieli odsunąć dzieci jako mało ważne, Chrystus oburzył się i powiedział: „Pozwólcie dzieciom przychodzić do mnie i nie zabraniajcie im. Do takich bowiem należy królestwo Boże... I brał je na ręce, a kładąc na nie ręce, błogosławił je” (Mk 10:14, 16 UBG). Największym darem Zbawiciela nie była imponująca oprawa, lecz osobista obecność, czuły dotyk, uwaga i błogosławieństwo. W tym samym kluczu Stary Testament powierza rodzicom nie organizację pokazowych atrakcji, lecz codzienną bliskość słowa i przykładu: „A te słowa, które ja dziś nakazuję tobie, będą w twoim sercu; I będziesz je często przypominał swoim synom i rozmawiał o nich, przebywając w swoim domu, idąc drogą, kładąc się i wstając” (Pwt 6:6–7 UBG; hebr. שָׁנַן, shanan, Strong H8150 — cierpliwie i wyraźnie utrwalać).",
+      "Równie trzeźwo apostoł Paweł przestrzega ojców i matki przed duchowym zniechęcaniem dzieci przez nierealną presję lub warunkowość: „A wy, ojcowie, nie pobudzajcie do gniewu waszych dzieci, lecz wychowujcie je w karności i w napominaniu Pana” (Ef 6:4 UBG; gr. παιδεία, paideia, Strong G3809 — mądre wychowanie oraz νουθεσία, nouthesia, Strong G3559 — pełne miłości kierowanie serca) oraz „Ojcowie, nie pobudzajcie do gniewu waszych dzieci, aby nie upadały na duchu” (Kol 3:21 UBG; gr. ἀθυμέω, athumeō, Strong G0120 — tracić odwagę i serce). Księga Przysłów dodaje do tego ponadczasową równowagę domowego stołu: „Lepsza jest potrawa z jarzyn, gdzie miłość, niż tuczny wół, gdzie panuje nienawiść” (Prz 15:17 UBG). A fundament wolności dla zmęczonego presją rodzica spoczywa na Ewangelii łaski (Ef 2:8–10 UBG; gr. χάρις, charis, Strong G5485 i ποίημα, poiēma, Strong G4161): nasza wartość w oczach Boga nie wynika z tego, jak drogie święta urządzimy, lecz z daru Chrystusa — i właśnie z tej wdzięczności rodzą się mądre, spokojne czyny miłości.",
+      "5. MIKOŁAJKI BEZ PRZESADY: PIĘĆ DECYZJI CHRONIĄCYCH SERCE DZIECKA (PRZEWODNIK EkoCC)",
+      "Aby 6 grudnia przestał być egzaminem z zasobności portfela, a stał się spokojnym świętem bliskości i życzliwości, nie trzeba rewolucji — wystarczy pięć konkretnych, realnych decyzji w domu:",
+      "1. Nazwij przed samym sobą motyw zakupu, zanim pójdziesz do kasy (Flp 2:3 UBG). Zapytaj uczciwie: czy ta rzecz naprawdę odpowiada potrzebom i wiekowi mojego dziecka, czy raczej ma zrobić wrażenie na kimś dorosłym albo zrekompensować mi brak czasu w listopadzie?",
+      "2. Ogranicz ekspozycję dziecka na przedświąteczne reklamy i porównania (Opree i in., 2014). Mniej czasu przed blokami reklamowymi i kolorowymi gazetkami promocyjnymi oznacza mniej sztucznie wykreowanych pragnień, a więcej przestrzeni na własną wyobraźnię i zabawę dziecka.",
+      "3. Oddziel miłość od systemu nagród materialnych i kar (Richins i Chaplin, 2015; Ef 6:4 UBG). Nie mów: „Jak będziesz grzeczny, Mikołaj przyniesie drogi prezent”, ani nie używaj zabawek jako waluty za oceny czy posłuszeństwo. Dziecko powinno wiedzieć, że miłość rodziców nie jest na sprzedaż i nie znika po gorszym dniu.",
+      "4. Postaw na jeden skromny, przemyślany prezent zamiast stosu przypadkowych rzeczy — i dołącz prezent czasu (Pwt 6:7; Mk 10:16 UBG). Wspólne pieczenie pierników, gra planszowa bez telefonu w ręku, wyprawa do lasu z termosem czy czytanie na głos zostają w pamięci na lata dłużej niż plastikowy hit jednego sezonu.",
+      "5. Wzmacniaj zdrowe poczucie własnej wartości dziecka w relacjach i służbie (Chaplin i John, 2007; Ef 2:10 UBG). Chwal dziecko za wysiłek, życzliwość i uczciwość oraz zachęć je, by samo przygotowało drobny, cichy dar lub kartkę dla samotnego sąsiada czy rówieśnika — wtedy serce dziecka rośnie ponad logikę porównań.",
+      "Ile naprawdę kosztuje dziecko nasza potrzeba imponowania? Choć rzadko myślimy o tym przy sklepowej półce, badania naukowe (Chaplin i Roedder John, 2007; Opree i in., 2012, 2014; Dittmar i in., 2014; Richins i Chaplin, 2015) pokazują wymierną cenę: rozbudzenie głodu kolejnych rzeczy zamiast wdzięczności, uczenie uzależniania poczucia własnej wartości od stanu posiadania oraz osłabienie długofalowego dobrostanu. Z kolei Pismo Święte w przekładzie UBG (Łk 12:15, 34; Flp 2:3; Mk 10:14–16; Pwt 6:6–7; Ef 2:8–10; Ef 6:4) uwalnia rodziców i dziadków od pustej rywalizacji przed światem. Dziecko nie potrzebuje bezbłędnej reklamy ani najdroższego pudełka w klasie — potrzebuje Twojej spokojnej obecności, mądrej granicy i miłości, która nie robi z niego sceny dla cudzego podziwu.",
+      "Zanim wieczorem wręczysz drobny upominek z okazji 6 grudnia, zatrzymaj się na pięć minut w ciszy, otwórz Ewangelię Łukasza 12:15 oraz Ewangelię Marka 10:13–16 w przekładzie UBG na PolskieRadio.cc w module MojaBiblia (https://polskieradio.cc/mojabiblia) i zapytaj siebie, jaki prezent czasu możesz podarować swojemu dziecku lub wnukowi już w ten weekend bez pośpiechu i bez telefonu. Jeśli ten tekst przyniósł Ci ulgę i trzeźwą myśl, prześlij go innemu rodzicowi lub dziadkowi, którzy czują grudniową presję zakupów. Możesz też powierzyć swoją rodzinę Bogu w krótkiej modlitwie:\n\n„Panie Boże, Dawco wszelkiego dobrego daru, dziękuję Ci za moje dzieci i bliskich, których powierzyłeś mojej trosce. Uwolnij moje serce od potrzeby imponowania ludziom, od pośpiechu i lęku, że muszę udowadniać swoją miłość ceną prezentów. Naucz nas cieszyć się prostotą, Twoją łaską w Jezusie Chrystusie oraz uważną obecnością przy wspólnym stole. Niech nasze dzieci dorastają w pokoju, mądrej miłości i pewności, że są kochane niezależnie od rzeczy. Amen.”\n\n[Status redakcyjny: DO AUTORYZACJI CZŁOWIEKA (L0) — Bramka bezpieczeństwa T4. Slot kalendarza 365 EkoCC: lp. 33 (2026-12-06, Niedziela, Mikołajki, Dział RODZINA, Priorytet A). Proponowany kanoniczny URL do potwierdzenia L0: https://polskieradio.cc/news/swiety-mikolaj-bez-reklamy-ile-naprawde-kosztuje-dziecko-nasza-potrzeba-imponowania]"
+    ],
+    "category": "wiara",
+    "categoryLabel": "Rodzina & Relacje CC",
+    "author": AUTHORS.cezary,
+    "publishedAt": "2026-12-06T08:00:00+01:00",
+    "dateFormatted": "6 grudnia 2026",
+    "imageUrl": "/images/news/art-swiety-mikolaj-bez-reklamy-potrzeba-imponowania.jpg",
+    "imageAlt": "Mama i tata siedzą z synkiem na dywanie i wspólnie czytają książkę, obok skromny prezent w szarym papierze.",
+    "imageCaption": "Ilustracja AI (poglądowa, nieprzedstawiająca konkretnego wydarzenia): Spokojny grudniowy wieczór w rodzinnym salonie — rodzice wspólnie z dzieckiem czytają ilustrowaną książkę przy ciepłym świetle lampy, a obok leży jeden skromny upominek w szarym papierze ze sznurkiem jako symbol obecności ważniejszej niż pokaz konsumpcji.",
+    "readTimeMinutes": 8,
+    "isHero": false,
+    "isPopular": true,
+    "popularRank": 7,
+    "series": "Rodzina & Relacje CC",
+    "tags": [
+      "Wychowanie dzieci",
+      "Rodzina",
+      "Materializm",
+      "Mikołajki",
+      "Biblia UBG",
+      "Cezary Rogowski",
+      "CCN News"
+    ],
+    "scriptureReference": {
+      "verse": "Łk 12:15; Mk 10:14–16; Ef 6:4; Prz 22:6",
+      "text": "Uważajcie i strzeżcie się chciwości, bo nie od obfitości dóbr zależy życie człowieka."
+    },
+    "sources": [
+      {
+        "label": "Richins M. L., Chaplin L. N. — „Material Parenting: How the Use of Goods in Parenting Fosters Materialism in the Next Generation”, Journal of Consumer Research, 2015, Vol. 41, Issue 6, s. 1333–1357",
+        "url": "https://doi.org/10.1086/680087"
+      },
+      {
+        "label": "Chaplin L. N., Roedder John D. — „Growing Up in a Material World: Age Differences in Materialism in Children and Adolescents”, Journal of Consumer Research, 2007, Vol. 34, Issue 4, s. 480–493",
+        "url": "https://doi.org/10.1086/518546"
+      },
+      {
+        "label": "Opree S. J., Buijzen M., van Reijmersdal E. A., Valkenburg P. M. — „Children’s Advertising Exposure, Advertised Product Desire, and Materialism: A Longitudinal Study”, Communication Research, 2014, Vol. 41, Issue 5, s. 717–735 (n=466 dzieci w wieku 8–11 lat)",
+        "url": "https://doi.org/10.1177/0093650213479129"
+      },
+      {
+        "label": "Opree S. J., Buijzen M., Valkenburg P. M. — „Lower life satisfaction related to materialism in children frequently exposed to advertising”, Pediatrics, 2012, Vol. 130, No. 3, s. e486–e491",
+        "url": "https://doi.org/10.1542/peds.2011-3148"
+      },
+      {
+        "label": "Dittmar H., Bond R., Hurst M., Kasser T. — „The relationship between materialism and personal well-being: A meta-analysis”, Journal of Personality and Social Psychology, 2014, Vol. 107, No. 5, s. 879–924 (259 niezależnych prób, 753 wielkości efektu)",
+        "url": "https://doi.org/10.1037/a0037409"
+      },
+      {
+        "label": "Uwspółcześniona Biblia Gdańska (UBG-2025) — Księga Powtórzonego Prawa 6:6–7; Przypowieści Salomona 15:17; 22:1, 6; Ewangelia Marka 10:13–16; Ewangelia Łukasza 12:15, 22–23, 34; List do Efezjan 2:8–10; 6:4; List do Filipian 2:3–4; List do Kolosan 3:21; 1 List Jana 2:15–17",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "Strong’s Hebrew & Greek Concordance (słownik interlinearny MojaBiblia CC na PolskieRadio.cc) — H8150 (shanan — wpajać, utrwalać), G0120 (athumeō — upadać na duchu), G0212 (alazoneia — pycha życia, pokazowość), G2754 (kenodoxia — próżna chwała), G3559 (nouthesia — napominanie), G3809 (paideia — wychowanie), G4124 (pleonexia — chciwość), G4161 (poiēma — dzieło Boże), G5012 (tapeinophrosunē — pokora), G5485 (charis — łaska)",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "28 Zasad Wiary Kościoła Bożego — Zasady 1 (Pismo Święte jedynym autorytetem), 10 (Zbawienie z łaski przez wiarę), 22 (Życie chrześcijańskie) oraz 23 (Małżeństwo i rodzina)",
+        "url": "https://polskieradio.cc"
+      }
+    ],
+    "primaryPortalUrl": "https://polskieradio.cc/news/swiety-mikolaj-bez-reklamy-ile-naprawde-kosztuje-dziecko-nasza-potrzeba-imponowania",
+    "primaryPortalLabel": "CCN News — Rodzina & Relacje CC"
+  },
+  {
+    "id": "art-czy-biblijna-milosc-wymaga-zgody-na-przemoc-w-rodzinie",
+    "title": "Czy biblijna miłość wymaga zgody na przemoc w rodzinie?",
+    "slug": "czy-biblijna-milosc-wymaga-zgody-na-przemoc-w-rodzinie",
+    "seoTitle": "Czy biblijna miłość wymaga zgody na przemoc w rodzinie?",
+    "metaDescription": "Fakty WHO i KGP, prawo (art. 15aa i 11a) oraz egzegeza UBG (Ef 5, Ml 2:16, 1 Kor 7): dlaczego Biblia nigdy nie wymaga zgody na przemoc domową.",
+    "excerpt": "W wielu domach słowo o cierpliwości, przebaczeniu i poddaniu bywa używane jak tarcza mająca wymusić milczenie wobec krzywdy. Zarówno światowe i polskie statystyki pokazują ogromną skalę przemocy domowej, jak i realne bariery, z jakimi mierzą się osoby szukające wsparcia we wspólnotach religijnych. Rzetelna egzegeza Pisma Świętego w przekładzie Uwspółcześnionej Biblii Gdańskiej (UBG) odpowiada na tytułowe pytanie jasno i bez niedomówień: biblijna miłość nigdy nie wymaga zgody na przemoc, ponieważ Bóg nienawidzi okrucieństwa i powołuje swoich uczniów do prawdy, pokoju oraz ochrony życia.",
+    "content": [
+      "W wielu domach słowo o cierpliwości, przebaczeniu i poddaniu bywa używane jak tarcza mająca wymusić milczenie wobec krzywdy. Zarówno światowe i polskie statystyki pokazują ogromną skalę przemocy domowej, jak i realne bariery, z jakimi mierzą się osoby szukające wsparcia we wspólnotach religijnych. Rzetelna egzegeza Pisma Świętego w przekładzie Uwspółcześnionej Biblii Gdańskiej (UBG) odpowiada na tytułowe pytanie jasno i bez niedomówień: biblijna miłość nigdy nie wymaga zgody na przemoc, ponieważ Bóg nienawidzi okrucieństwa i powołuje swoich uczniów do prawdy, pokoju oraz ochrony życia.",
+      "1. FAKTY I PRAWO: SKALA PRZEMOCY DOMOWEJ ORAZ OCHRONA W POLSKICH PRZEPISACH",
+      "Rozmowę o relacji między wiarą a bezpieczeństwem w domu należy rozpocząć od zweryfikowanych danych instytucjonalnych oraz obowiązującego prawa, oddzielając twarde fakty od obiegowych mitów. Według szacunków Światowej Organizacji Zdrowia (WHO) opublikowanych w oficjalnym arkuszu faktów o przemocy wobec kobiet, około jedna trzecia kobiet na świecie (31,6 procent — szacunkowo około 840 milionów kobiet i dziewcząt w wieku od 15 lat) doświadczyła w ciągu życia przemocy fizycznej lub seksualnej ze strony partnera albo przemocy seksualnej poza związkiem. Większość tych zdarzeń ma miejsce właśnie w relacji partnerskiej, czyli w przestrzeni, która powinna być bezpiecznym schronieniem.",
+      "Skalę problemu w Polsce ilustrują zestawienia Komendy Głównej Policji (KGP) za 2025 rok oparte na procedurze „Niebieskie Karty”. W 2025 roku funkcjonariusze przeprowadzili w Polsce ponad 253 tysiące interwencji domowych, z których blisko 29,7 tysiąca zakończyło się formalnym wszczęciem procedury „Niebieskiej Karty”. W zestawieniach za ten okres odnotowano ponad 91,3 tysiąca zidentyfikowanych osób doznających przemocy domowej, a Policja i Żandarmeria Wojskowa wydały około 66 300 natychmiastowych nakazów opuszczenia mieszkania oraz zakazów zbliżania się lub kontaktowania.",
+      "Równie jednoznaczny jest polski porządek prawny po nowelizacji z 9 marca 2023 roku (Dz.U. z 2023 r. poz. 535, weszła w życie 22 czerwca 2023 r.), która zmieniła nazwę aktu na Ustawę o przeciwdziałaniu przemocy domowej. Przepisy objęły ochroną nie tylko małżonków, lecz także byłych partnerów i osoby wspólnie zamieszkujące, wprowadziły wprost pojęcie przemocy ekonomicznej i cyberprzemocy oraz uznały dziecko będące świadkiem przemocy za osobę doznającą przemocy. Co więcej, na mocy art. 15aa Ustawy o Policji funkcjonariusz może na miejscu wydać natychmiastowy, 14-dniowy nakaz opuszczenia wspólnie zajmowanego mieszkania i zakaz zbliżania się, który sąd rejonowy może przedłużyć i utrzymać w trybie art. 11a Ustawy o przeciwdziałaniu przemocy domowej — niezależnie od tego, kto jest właścicielem lokalu.",
+      "2. GDY POBOŻNY JĘZYK ZAMYKA USTA: CO POKAZUJĄ BADANIA NAD REAKCJĄ WSPÓLNOT",
+      "Wiedza naukowa pokazuje niestety, że źle rozumiana teologia może stawać się dla osób krzywdzonych dodatkowym ciężarem zamiast schronieniem. W 2023 roku na łamach czasopisma „Religions” opublikowano recenzowane badanie Miriam Pepper, Ruth Powell i Tracy McEwan (DOI: 10.3390/rel14060730) dotyczące reakcji duchownych anglikańskich w Australii na przypadki przemocy domowej. Autorki wykazały, że silniejsze przywiązanie do normy jednostronnego męskiego zwierzchnictwa („headship”) statystycznie wiązało się z rzadszym podejmowaniem przez liderów działań skupionych na bezpieczeństwie ofiary oraz rzadszą współpracą z wyspecjalizowanymi służbami pomocowymi.",
+      "Badaczki zwróciły również uwagę na poważne zagrożenie duszpasterskie: skłonność części liderów do kierowania par uwikłanych w przemoc na wspólną terapię małżeńską. W sytuacji przemocy wspólne sesje nie prowadzą do równego dialogu, lecz narażają osobę słabszą na odwet za powiedzenie prawdy. Z kolei dziesięcioletnie badanie porównawcze (2005–2015) zespołu Barbary L. Zust i współpracowników, opublikowane w „Journal of Interpersonal Violence” (2021, DOI: 10.1177/0886260521991271), ujawniło, że błędnie rozumiane przekonania religijne — zwłaszcza lęk przed stygmatyzacją i przekonanie, że utrzymanie rodziny jest ważniejsze niż bezpieczeństwo fizyczne — wciąż wiążą ofiary z krzywdzącym środowiskiem.",
+      "To samo badanie przyniosło jednak ważny sygnał nadziei: zdecydowana większość członków zborów deklarowała potrzebę przełamania milczenia o przemocy domowej, kształcenia duszpasterzy oraz jasnego głosu przeciw krzywdzie z kazalnicy. W tym miejscu należy wyraźnie zastrzec, że artykuł ma charakter informacyjno-egzegetyczny i nie zastępuje interwencji Policji, pomocy medycznej, psychoterapii ani doradztwa prawnego.",
+      "3. ROZDZIELENIE FAKTÓW OD TEOLOGII: CO NAPRAWDĘ MÓWIĄ LISTY APOSTOLSKIE (EF 5:21–33; KOL 3:18–19; 1 P 3:1–7 UBG)",
+      "Oddzielając sprawozdanie socjologiczno-prawne od komentarza wiary, przechodzimy do egzegezy Pisma Świętego w przekładzie Uwspółcześnionej Biblii Gdańskiej (UBG), w pełnej zgodności z 28 Zasadami Wiary Kościoła Bożego (Sola Scriptura — Zasada 1, godność człowieka na obraz Boga — Zasada 7, zbawienie z łaski — Zasada 10, prawo Boże wyrażające miłość — Zasada 19, małżeństwo oparte na wzajemnym szacunku — Zasada 23). Pierwszym krokiem uczciwego czytania tekstu jest poszanowanie kontekstu literackiego tak zwanych tablic domowych w Nowym Testamencie. W Liście do Efezjan pouczenie dla małżonków nie zaczyna się od żądania ślepego posłuszeństwa, lecz od zdania programowego dla całej wspólnoty: „Będąc poddani sobie nawzajem w bojaźni Boga” (Ef 5:21 UBG).",
+      "Grecki czasownik hupotassō (Strong G5293 — podporządkować się, ustawić się w szyku w duchu dobrowolnej służby) nie oznacza bezwolnego niewolnictwa wobec tyranii, lecz wzajemną odpowiedzialność w bojaźni przed Chrystusem. Natychmiast po słowach skierowanych do żon apostoł Paweł nakłada na mężów standard nieskończenie wyższy niż egoistyczne panowanie: „Mężowie, miłujcie swoje żony, jak i Chrystus umiłował kościół i wydał za niego samego siebie” (Ef 5:25 UBG). Chodzi tu o miłość agapē (Strong G0026) — ofiarną troskę o dobro drugiej osoby, którą apostoł opisuje kilka wersetów dalej jednoznacznym porównaniem: „Nikt bowiem nigdy nie miał w nienawiści swego ciała, ale je żywi i pielęgnuje, jak i Pan kościół” (Ef 5:29 UBG). Kto zadaje ból, poniża lub zastrasza współmałżonka, ten wprost sprzeniewierza się obrazowi Chrystusa i krzywdzi własne ciało.",
+      "Podobny hamulec wobec przemocy stawia apostoł Paweł w Liście do Kolosan: „Żony, bądźcie poddane swym mężom, jak przystoi w Panu. Mężowie, miłujcie wasze żony i nie bądźcie surowi wobec nich” (Kol 3:18–19 UBG). Greckie słowo pikrainō (Strong G4087) znaczy „czynić gorzkim, rozgoryczać, traktować szorstko i wrogo”, a sformułowanie „jak przystoi w Panu” wyznacza moralną granicę każdego posłuszeństwa: w Panu nie przystoi współuczestniczyć w grzechu ani w niszczeniu życia stworzonego na Boży obraz (Rdz 1:27 UBG). Również apostoł Piotr, pisząc w 1 Liście Piotra 3:1–7 o żonach trwających przy niewierzących mężach, dodaje warunek pomijany przez nadużywających tego tekstu: „Jej córkami jesteście wy, jeśli tylko dobrze czynicie i nie dajecie się niczym zastraszyć” (1 P 3:6 UBG). Do mężów zaś kieruje surowe ostrzeżenie duchowe: „Podobnie wy, mężowie, żyjcie z nimi umiejętnie, okazując im szacunek jako słabszemu naczyniu kobiecemu i jako tym, które współdziedziczą łaskę życia, aby wasze modlitwy nie doznały przeszkód” (1 P 3:7 UBG) — grecki rzeczownik timē (Strong G5092) oznacza cześć i wysoką wartość, a jej brak zamyka modlitwę przed Bogiem.",
+      "4. ROZWÓD, SEPARACJA I NADSTAWIANIE POLICZKA: UCZCIWE RÓŻNICE INTERPRETACYJNE (ML 2:16; MT 5:39; 1 KOR 7:10–15 UBG)",
+      "Wokół cierpienia w małżeństwie narosło kilka nadużyć cytatów biblijnych, które wymagają rzetelnego wyjaśnienia oraz uczciwego wskazania różnic interpretacyjnych obecnych wśród chrześcijan. Pierwszym jest fragment Księgi Malachiasza 2:16, często przytaczany w oderwaniu od drugiej połowy zdania: „Mówi bowiem PAN, Bóg Izraela, że nienawidzi oddalania, gdyż ten, kto to robi, okrywa swoim płaszczem okrucieństwo, mówi PAN zastępów. Tak więc strzeżcie swego ducha i nie postępujcie zdradliwie” (Ml 2:16 UBG). Hebrajski rzeczownik chamas (Strong H2555) oznacza przemoc, gwałt, krzywdę i bezprawie — to samo pojęcie pojawia się w Psalmie 11:5 UBG, który mówi, że dusza Pana nienawidzi niegodziwego i tego, kto kocha bezprawie. Prorok Malachiasz nie nakazuje ofierze znosić bicia, lecz potępia mężów odrzucających wierne żony i przykrywających swoją przemoc pobożnym gestem ofiary w świątyni.",
+      "Drugim często zniekształcanym zdaniem jest nakaz Jezusa z Kazania na Górze: „Nie sprzeciwiajcie się złemu, ale jeśli ktoś uderzy cię w prawy policzek, nadstaw mu i drugi” (Mt 5:39 UBG). W realiach starożytnego Wschodu uderzenie w prawy policzek (wierzchem prawej dłoni) było przede wszystkim publiczną zniewagą honorową, a Chrystus w tym miejscu znosi prywatną zemstę spod znaku „oko za oko” (Mt 5:38 UBG). Ten sam Pan nie unieważnia jednak roztropnej ochrony życia, przed którą uczy Księga Przypowieści: „Roztropny dostrzega zło i ukrywa się, ale prości idą dalej i ponoszą karę” (Prz 22:3; por. Prz 27:12 UBG), a List do Rzymian potwierdza mandat władzy świeckiej do powstrzymywania przestępców: „Jest bowiem sługą Boga dla twojego dobra. Ale jeśli czynisz zło, bój się, bo nie na próżno nosi miecz” (Rz 13:4 UBG). Zgłoszenie przemocy Policji nie jest więc brakiem miłości ani zemstą — jest skorzystaniem z Bożego porządku ochrony niewinnych.",
+      "Uczciwość redakcyjna nakazuje również jasno przedstawić chrześcijańskie różnice w rozumieniu trwałości węzła małżeńskiego w kontekście Mt 19:6–9 oraz 1 Kor 7:10–15 UBG. Prawie wszystkie nurty biblijnego chrześcijaństwa zgadzają się co do tego, że w sytuacji realnego zagrożenia życia, zdrowia lub dobra dzieci fizyczna separacja (odejście w bezpieczne miejsce lub izolacja sprawcy) jest moralnie dopuszczalna, a często konieczna, gdyż „Bóg zaś powołał nas do pokoju” (1 Kor 7:15; por. 1 Kor 7:11 UBG). Chrześcijanie różnią się natomiast w ocenie prawno-duchowej kwestii rozwodu i powtórnego małżeństwa: część komentatorów uznaje za jedyną podstawę rozwiązania małżeństwa cudzołóstwo (Mt 19:9 UBG) lub odejście niewierzącego współmałżonka (1 Kor 7:15), dopuszczając w przemocy wyłącznie separację bez ponownego ożenku, podczas gdy inni teologowie wskazują, że systematyczna przemoc i łamanie przysięgi troski o życie są faktycznym porzuceniem i złamaniem przymierza małżeńskiego. Niezależnie od tego sporu egzegetycznego, żadna rzetelna interpretacja Ewangelii nie wymaga od ofiary mieszkania pod jednym dachem z agresorem.",
+      "5. MIŁOŚĆ, KTÓRA NIE RADUJE SIĘ Z BEZPRAWIA: GRANICE PRZEBACZENIA I ROLA ZBORU (1 KOR 13:4–7; MT 18:15–17 UBG)",
+      "W codziennym życiu zboru kluczowe jest rozróżnienie między chrześcijańskim przebaczeniem a naiwnym zaufaniem. Hymn o miłości przypomina, że miłość agapē „nie postępuje nieprzyzwoicie... nie jest porywcza... Nie raduje się z niesprawiedliwości, ale raduje się z prawdy” (1 Kor 13:4–6 UBG). Miłość bez prawdy staje się współuzależnieniem, a przebaczenie oznacza oddanie sądzenia i chęci odwetu w ręce sprawiedliwego Boga — nigdy natomiast nie oznacza powrotu do sytuacji zagrożenia ani zatajania przestępstwa przed wymiarem sprawiedliwości.",
+      "Gdy sprawca przemocy twierdzi, że jest człowiekiem wierzącym, Pismo Święte wyznacza wspólnotom bardzo trzeźwą drogę odpowiedzialności. Zanim ktokolwiek powierzy mu zaufanie, musi pojawić się realny owoc pokuty i przemiany serca (Ga 5:22–23 UBG), a nie same łzy wymuszane po wybuchu gniewu. Co więcej, procedura z Ewangelii Mateusza 18:15–17 nie służy zamykaniu ust ofierze w imię „braterskiego załatwienia sprawy po cichu” — wręcz przeciwnie, nakazuje włączenie świadków i całego kościoła, a wobec trwającego w krzywdzie sprawcy wymaga stanowczego postawienia granicy i ochrony słabszych (Iz 1:17 UBG). Apostoł Jan zapisuje fundament wolności od tyranii emocjonalnej: „W miłości nie ma lęku, ale doskonała miłość usuwa lęk, bo lęk przynosi udrękę” (1 J 4:18 UBG).",
+      "Warto pamiętać także o równowadze Ewangelii łaski (Ef 2:8–10 UBG): zbawienie jest darem Bożym z łaski przez wiarę w Jezusa Chrystusa, a nie nagrodą za bezbłędne znoszenie ludzkiego okrucieństwa. Kobieta, mężczyzna czy dziecko szukające ratunku przed przemocą nie odwracają się od Boga — przeciwnie, chronią życie i godność, które Chrystus odkupił na krzyżu. A sprawca przemocy również potrzebuje nie taniego rozgrzeszenia bez konsekwencji, lecz spotkania z prawdą prawa i z łaską prowadzącą do głębokiego nawrócenia.",
+      "6. PIĘĆ KROKÓW MĄDROŚCI I BEZPIECZEŃSTWA DLA RODZIN ORAZ ZBORÓW: PRZEWODNIK EkoCC",
+      "Słowo Boże prowadzi nas od właściwego zrozumienia tekstu do odpowiedzialnego działania w codzienności. Redakcja Christian Culture zestawiła pięć konkretnych zasad, które pomagają chronić życie i zachować wierność Ewangelii:",
+      "1. Postaw bezpieczeństwo osób krzywdzonych zawsze przed pozorami spokoju i formalnym wizerunkiem rodziny (Prz 22:3; 1 J 4:18 UBG). Jeśli w domu dochodzi do przemocy fizycznej, psychicznej, ekonomicznej lub zagrożenia dzieci, pierwszą reakcją jest fizyczne oddzielenie i zapewnienie ochrony, a nie zmuszanie ofiary do natychmiastowego pojednania.",
+      "2. Korzystaj bez wstydu z pomocy służb państwowych i specjalistów (Rz 13:1–4 UBG). W sytuacji bezpośredniego zagrożenia dzwoń pod numer alarmowy 112; możesz także zadzwonić na całodobową, bezpłatną linię Ogólnopolskiego Pogotowia dla Ofiar Przemocy w Rodzinie „Niebieska Linia” (800 120 002) lub Kryzysowy Telefon Zaufania (116 123) oraz skorzystać z ochrony art. 15aa Ustawy o Policji i art. 11a Ustawy o przeciwdziałaniu przemocy domowej.",
+      "3. Nie kieruj par w kryzysie przemocy na wspólną terapię małżeńską ani na „poufne godzenie się” bez gwarancji bezpieczeństwa (Pepper i in. 2023). Pomoc psychologiczna i duszpasterska musi najpierw objąć indywidualnie osobę krzywdzoną i dzieci, a sprawca potrzebuje osobnej pracy nad odpowiedzialnością za własne czyny.",
+      "4. Czytaj tablicę domową Nowego Testamentu w całości, nigdy wyrywkowo (Ef 5:21–33; Kol 3:18–19; 1 P 3:6–7 UBG). Każdy apel o szacunek i harmonię w małżeństwie stoi pod rządem miłości Chrystusa, który oddał życie za swój lud, i zakazu surowości oraz zastraszania.",
+      "5. Jeśli jesteś świadkiem przemocy w rodzinie obok siebie, nie udawaj, że to „prywatna sprawa za zamkniętymi drzwiami” (Iz 1:17; 1 Kor 13:6 UBG). Życzliwe wsparcie, zaoferowanie bezpiecznego miejsca na rozmowę i pomoc w kontakcie ze specjalistami mogą ocalić czyjeś zdrowie lub życie.",
+      "Odpowiedź na pytanie z tytułu brzmi jednoznacznie: nie — biblijna miłość nigdy nie wymaga zgody na przemoc w rodzinie. Przeciwnie, Pismo Święte w przekładzie UBG objawia Boga, który nienawidzi okrucieństwa (Ps 11:5; Ml 2:16), nakazuje bronić uciśnionych (Iz 1:17), ostrzega mężów przed surowością i zastraszaniem (Kol 3:19; 1 P 3:6–7) oraz stawia miłość agapē po stronie prawdy, nie zaś niesprawiedliwości (1 Kor 13:6). Wierność Jezusowi Chrystusowi nie polega na znoszeniu tyranii w milczeniu, lecz na chronieniu powierzonego nam życia w pokoju, mądrości i odwadze Ewangelii.",
+      "Jeśli ten artykuł dotyczy Twojej sytuacji lub historii kogoś z Twoich bliskich, nie zostawaj z tym ciężarem w samotności. W razie zagrożenia życia lub zdrowia skontaktuj się natychmiast z Policją pod numerem 112 albo zadzwoń do Ogólnopolskiego Pogotowia dla Ofiar Przemocy w Rodzinie „Niebieska Linia” (800 120 002) i zaufanej osoby spoza kręgu sprawcy. Jeśli służysz w zborze lub rodzinie, sprawdź dziś, czy Twoje słowa o małżeństwie niosą światło Ewangelii, czy ciężar milczenia — i powierz tę sprawę Bogu w modlitwie:\n\n„Panie Boże, Ojcze sprawiedliwy i miłosierny, Ty znasz każdą łzę i każdą ranę ukrytą za zamkniętymi drzwiami domów. Prosimy Cię o odwagę, ochronę i mądre wsparcie dla wszystkich osób doznających przemocy, aby nie bały się sięgnąć po ratunek i poznały Twoją miłość wolną od lęku. Powstrzymaj zło, skrusz zatwardziałe serca sprawców ku prawdziwej pokucie i naucz nas jako wspólnotę wiary bronić słabszych w prawdzie i łasce Jezusa Chrystusa. Amen.”\n\n[Status redakcyjny: Do autoryzacji autora i akceptacji wydawcy (Bramka bezpieczeństwa T4 / L0). Proponowany portal kanoniczny po zatwierdzeniu: CCN News / Biblia — https://polskieradio.cc/news/czy-biblijna-milosc-wymaga-zgody-na-przemoc-w-rodzinie]"
+    ],
+    "category": "wiara",
+    "categoryLabel": "CCN Biblia & Rodzina",
+    "author": AUTHORS.cezary,
+    "publishedAt": "2026-12-04T08:00:00+01:00",
+    "dateFormatted": "4 grudnia 2026",
+    "imageUrl": "/images/news/art-czy-biblijna-milosc-wymaga-zgody-na-przemoc-w-rodzinie.jpg",
+    "imageAlt": "Jasne wnętrze z otwartymi drzwiami do ogrodu, drewnianym stołem, otwartą Biblią, herbatą i notesem — symbol bezpieczeństwa i wolności od przemocy.",
+    "imageCaption": "Ilustracja AI (poglądowa, nieprzedstawiająca konkretnego wydarzenia): Otwarta Biblia na drewnianym stole w spokojnym, jasnym pokoju z widokiem przez uchylone drzwi na słoneczny ogród — symbol prawdy Słowa Bożego, bezpiecznego schronienia i wolności od lęku.",
+    "readTimeMinutes": 9,
+    "isHero": false,
+    "isPopular": true,
+    "popularRank": 8,
+    "series": "CCN Biblia & Rodzina",
+    "tags": [
+      "Przemoc domowa",
+      "Godność małżeńska",
+      "Bezpieczeństwo rodziny",
+      "Niebieska Linia",
+      "Biblia UBG",
+      "Cezary Rogowski",
+      "CCN News"
+    ],
+    "scriptureReference": {
+      "verse": "Ef 5:25–29; Ml 2:16; 1 Kor 7:15; Ps 11:5",
+      "text": "Mężowie, miłujcie swoje żony, jak i Chrystus umiłował kościół i wydał za niego samego siebie."
+    },
+    "sources": [
+      {
+        "label": "World Health Organization (WHO) — „Violence against women” Fact Sheet (szacunki globalne: ok. 31,6% / ok. 840 mln kobiet w wieku 15+)",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/violence-against-women"
+      },
+      {
+        "label": "Komenda Główna Policji (KGP) — Statystyki procedury „Niebieskie Karty” i interwencji domowych w Polsce za 2025 rok (ponad 253 tys. interwencji domowych, ok. 29,7 tys. wszczętych procedur NK, ponad 91,3 tys. osób doznających przemocy, ok. 66 300 nakazów i zakazów)",
+        "url": "https://statystyka.policja.pl"
+      },
+      {
+        "label": "Ustawa z dnia 29 lipca 2005 r. o przeciwdziałaniu przemocy domowej wraz z nowelizacją z dnia 9 marca 2023 r. (Dz.U. z 2023 r. poz. 535, weszła w życie 22.06.2023 r.) — art. 2 oraz art. 11a; Ustawa z dnia 6 kwietnia 1990 r. o Policji — art. 15aa (natychmiastowy 14-dniowy nakaz/zakaz)",
+        "url": "https://isap.sejm.gov.pl"
+      },
+      {
+        "label": "Ogólnopolskie Pogotowie dla Ofiar Przemocy w Rodzinie „Niebieska Linia” (800 120 002) oraz Kryzysowy Telefon Zaufania (116 123)",
+        "url": "https://www.niebieskalinia.pl"
+      },
+      {
+        "label": "Pepper M., Powell R., McEwan T. — „The Impact of Marriage Norms and Gender on Anglican Clergy Actions in Response to Domestic Violence”, Religions, 2023, 14(6), 730",
+        "url": "https://doi.org/10.3390/rel14060730"
+      },
+      {
+        "label": "Zust B. L., Flicek Opdahl B., Moses K. S., Schubert C. N., Timmerman J. — „10-Year Study of Christian Church Support for Domestic Violence Victims: 2005–2015”, Journal of Interpersonal Violence, 2021",
+        "url": "https://doi.org/10.1177/0886260521991271"
+      },
+      {
+        "label": "Uwspółcześniona Biblia Gdańska (UBG) — Rdz 1:27; Rdz 2:24; Ps 11:5; Prz 22:3; 27:12; Iz 1:17; Ml 2:16; Mt 5:38–39; 18:15–17; 19:6–9; Rz 13:1–4; 1 Kor 7:10–15; 13:4–7; Ga 5:22–23; Ef 2:8–10; 5:21–33; Kol 3:18–19; 1 P 3:1–7; 1 J 4:18",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "Strong’s Hebrew & Greek Concordance (słownik interlinearny MojaBiblia CC) — H2555 (chamas — przemoc, okrucieństwo, bezprawie), G5293 (hupotassō — wzajemne podporządkowanie), G0026 (agapē — ofiarna miłość), G4087 (pikrainō — rozgoryczać, być surowym), G5092 (timē — szacunek, cześć)",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "28 Zasad Wiary Kościoła Bożego — Zasady 1 (Pismo Święte), 7 (Natura człowieka), 10 (Zbawienie z łaski przez wiarę), 19 (Prawo Boże) oraz 23 (Małżeństwo i rodzina oparte na wzajemnym szacunku)",
+        "url": "https://polskieradio.cc"
+      }
+    ],
+    "primaryPortalUrl": "https://polskieradio.cc/news/czy-biblijna-milosc-wymaga-zgody-na-przemoc-w-rodzinie",
+    "primaryPortalLabel": "CCN News — Biblia & Rodzina"
   },
   {
     "id": "art-swieta-bez-zadluzenia-siedem-decyzji-przed-zakupami",
