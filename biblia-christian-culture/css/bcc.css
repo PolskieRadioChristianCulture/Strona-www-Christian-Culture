@@ -389,7 +389,7 @@ summary:focus-visible,
 .bcc-bookart-wrap {
   display: block;
   width: 100%;
-  max-width: clamp(270px, 34vw, 440px);
+  max-width: clamp(310px, 38vw, 520px);
   justify-self: center;
   position: relative;
   z-index: 2;
