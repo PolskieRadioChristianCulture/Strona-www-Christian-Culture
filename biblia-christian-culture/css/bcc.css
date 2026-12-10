@@ -243,6 +243,40 @@ summary:focus-visible,
   letter-spacing: 0.01em;
 }
 
+.bcc-brand-logo {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.bcc-topbar-logo {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.bcc-qr-strip {
+  margin-top: 22px;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--paper);
+  text-align: left;
+}
+
+.bcc-qr-img {
+  width: 84px;
+  height: 84px;
+  border-radius: 4px;
+  display: block;
+  flex-shrink: 0;
+}
+
 .bcc-version-meta {
   font-family: var(--sans);
   font-size: 12px;

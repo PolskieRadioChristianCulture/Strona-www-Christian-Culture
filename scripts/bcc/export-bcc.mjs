@@ -15,6 +15,10 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const OUT_EXPORTS_DIR = path.join(ROOT, 'biblia-christian-culture', 'exports');
 const OFFICIAL_COVER_PNG = path.join(ROOT, 'biblia-christian-culture', 'assets', 'images', 'bcc-okladka.png');
 const OFFICIAL_COVER_JPG = path.join(ROOT, 'biblia-christian-culture', 'assets', 'images', 'bcc-okladka.jpg');
+const OFFICIAL_LOGO_PNG = path.join(ROOT, 'biblia-christian-culture', 'assets', 'images', 'bcc-logo.png');
+const OFFICIAL_LOGO_JPG = path.join(ROOT, 'biblia-christian-culture', 'assets', 'images', 'bcc-logo.jpg');
+const OFFICIAL_QR_PNG = path.join(ROOT, 'biblia-christian-culture', 'assets', 'images', 'bcc-qr.png');
+const OFFICIAL_QR_JPG = path.join(ROOT, 'biblia-christian-culture', 'assets', 'images', 'bcc-qr.jpg');
 const FONTS_DIR = path.join(ROOT, 'biblia-christian-culture', 'assets', 'fonts');
 const CANON_BASE = 'https://polskieradio.cc/biblia-christian-culture';
 const SCRATCH_EPUBCHECK_ROOT = 'C:\\Users\\czark\\.gemini\\antigravity\\brain\\db144fde-c11f-407d-ac06-6b4bec418097\\scratch\\tools\\epubcheck';
@@ -346,9 +350,13 @@ function renderFrontPagesHtml({ format, book, profile, scopeLabel, rev, statusLa
       ? fs.readFileSync(OFFICIAL_COVER_PNG).toString('base64')
       : '';
   const coverMime = fs.existsSync(OFFICIAL_COVER_JPG) ? 'image/jpeg' : 'image/png';
-  const crossSvg = `<svg width="${isA5 ? 24 : 32}" height="${isA5 ? 32 : 42}" viewBox="0 0 64 84" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="M32 4V80M29 10V72M35 10V72M12 24H52M18 21H46M18 27H46" stroke="#D3B16B" stroke-width="1.8" stroke-linecap="round"/>
-  </svg>`;
+  const logoB64 = fs.existsSync(OFFICIAL_LOGO_PNG)
+    ? fs.readFileSync(OFFICIAL_LOGO_PNG).toString('base64')
+    : fs.existsSync(OFFICIAL_LOGO_JPG)
+      ? fs.readFileSync(OFFICIAL_LOGO_JPG).toString('base64')
+      : '';
+  const logoMime = fs.existsSync(OFFICIAL_LOGO_PNG) ? 'image/png' : 'image/jpeg';
+  const qrB64 = fs.existsSync(OFFICIAL_QR_JPG) ? fs.readFileSync(OFFICIAL_QR_JPG).toString('base64') : '';
 
   return `<!DOCTYPE html>
 <html lang="pl">
@@ -401,7 +409,7 @@ html, body {
 .gold-frame-inner {
   flex: 1;
   border: 0.7pt solid rgba(201, 164, 92, 0.55);
-  padding: ${isA5 ? '6.5mm 7mm' : '10mm 12mm'};
+  padding: ${isA5 ? '4.5mm 6mm' : '8mm 11mm'};
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -411,7 +419,13 @@ html, body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: ${isA5 ? '2.5mm' : '4mm'};
+  gap: ${isA5 ? '1.5mm' : '2.8mm'};
+}
+.top-logo {
+  width: ${isA5 ? '21mm' : '30mm'};
+  height: ${isA5 ? '21mm' : '30mm'};
+  object-fit: contain;
+  display: block;
 }
 .brand-kicker {
   font-family: "Inter", sans-serif;
@@ -508,9 +522,34 @@ html, body {
 }
 .bottom-note {
   font-family: "Inter", sans-serif;
-  font-size: ${isA5 ? '6.6pt' : '7.8pt'};
-  line-height: 1.42;
+  font-size: ${isA5 ? '6.4pt' : '7.6pt'};
+  line-height: 1.4;
   color: #9E9583;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: ${isA5 ? '3mm' : '5mm'};
+  text-align: left;
+  border-top: 0.6pt solid rgba(201, 164, 92, 0.35);
+  padding-top: ${isA5 ? '2.8mm' : '4mm'};
+}
+.qr-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+}
+.qr-box img {
+  width: ${isA5 ? '18mm' : '25mm'};
+  height: ${isA5 ? '18mm' : '25mm'};
+  display: block;
+  border: 0.6pt solid rgba(201, 164, 92, 0.5);
+  border-radius: 2pt;
+}
+.qr-box span {
+  font-size: ${isA5 ? '5.4pt' : '6.6pt'};
+  color: #D3B16B;
+  margin-top: 1mm;
 }
 </style>
 </head>
@@ -522,8 +561,7 @@ html, body {
     <div class="gold-frame">
       <div class="gold-frame-inner">
         <div class="top-emblem">
-          ${crossSvg}
-          <p class="brand-kicker">Biblia Christian Culture</p>
+          ${logoB64 ? `<img class="top-logo" src="data:${logoMime};base64,${logoB64}" alt="Logo Biblia Christian Culture" />` : '<p class="brand-kicker">Biblia Christian Culture</p>'}
           <h1 class="doc-title">${esc(book.name)}</h1>
           <p class="doc-sub">${esc(scopeLabel)}</p>
           <div class="meta-pill">Wydanie ${esc(profile)} · Wersja ${esc(rev)} (${esc(statusLabel)}) · ${esc(updatedAt)}</div>
@@ -547,8 +585,11 @@ html, body {
         </div>
 
         <div class="bottom-note">
-          <div>Adres kanoniczny: <strong>${esc(canonicalUrl)}</strong></div>
-          <div>Podstawa tekstualna: WLC / OSHB (ST) oraz SBLGNT / STEPBible (NT). Wybór licencji końcowej w trakcie decyzji L0 (NOTICE).</div>
+          <div>
+            <div>Strona główna i aktualizacje: <strong style="color:#E7C983;">${esc(canonicalUrl)}</strong></div>
+            <div>Podstawa tekstualna: WLC / OSHB (ST) oraz SBLGNT / STEPBible (NT). Wybór licencji końcowej w trakcie decyzji L0 (NOTICE).</div>
+          </div>
+          ${qrB64 ? `<div class="qr-box"><img src="data:image/jpeg;base64,${qrB64}" alt="Kod QR do strony Biblia Christian Culture" /><span>Zeskanuj QR</span></div>` : ''}
         </div>
       </div>
     </div>
@@ -765,10 +806,14 @@ h1,h2,h3{font-family:Georgia,serif;color:#111;}
 .bcc-front-support h3{color:#D3B16B;font-family:sans-serif;font-size:0.88em;letter-spacing:0.1em;text-transform:uppercase;margin:0 0 0.5em;text-align:center;}
 .bcc-front-support a{color:#E7C983;}`;
 
+  const hasLogoPng = fs.existsSync(OFFICIAL_LOGO_PNG);
+  const hasQrPng = fs.existsSync(OFFICIAL_QR_PNG);
   const manifestItems = [
     '<item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>',
     '<item id="css" href="style.css" media-type="text/css"/>',
     '<item id="cover-image" href="cover.png" media-type="image/png" properties="cover-image"/>',
+    ...(hasLogoPng ? ['<item id="bcc-logo-img" href="logo.png" media-type="image/png"/>'] : []),
+    ...(hasQrPng ? ['<item id="bcc-qr-img" href="qr.png" media-type="image/png"/>'] : []),
     '<item id="coverpage" href="cover.xhtml" media-type="application/xhtml+xml"/>',
     '<item id="titlepage" href="title.xhtml" media-type="application/xhtml+xml"/>'
   ];
@@ -787,13 +832,15 @@ h1,h2,h3{font-family:Georgia,serif;color:#111;}
     },
     { name: 'OEBPS/style.css', data: epubCss },
     { name: 'OEBPS/cover.png', data: coverPng },
+    ...(hasLogoPng ? [{ name: 'OEBPS/logo.png', data: fs.readFileSync(OFFICIAL_LOGO_PNG) }] : []),
+    ...(hasQrPng ? [{ name: 'OEBPS/qr.png', data: fs.readFileSync(OFFICIAL_QR_PNG) }] : []),
     {
       name: 'OEBPS/cover.xhtml',
       data: `<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pl" lang="pl"><head><meta charset="utf-8"/><title>Okładka</title></head><body style="margin:0;padding:0;background-color:#0B0B0A;text-align:center;"><p style="margin:0;"><img src="cover.png" alt="Okładka: ${esc(fullTitle)}" style="max-width:100%;height:auto;"/></p></body></html>\n`
     },
     {
       name: 'OEBPS/title.xhtml',
-      data: `<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pl" lang="pl"><head><meta charset="utf-8"/><title>${esc(fullTitle)}</title><link rel="stylesheet" type="text/css" href="style.css"/></head><body style="margin:3%;background-color:#0B0B0A;color:#EFE8D8;"><div class="bcc-front-wrap"><div class="bcc-front-inner"><p class="bcc-front-kicker">Biblia Christian Culture</p><h1 class="bcc-front-title">${esc(book.name)}</h1><p class="bcc-front-sub">${esc(scopeLabel)}</p><p class="meta-line" style="color:#B9AF9B;">Wydanie ${esc(profile)} · Wersja ${esc(rev)} (${esc(statusLabel)}) · ${esc(chapters[0].updatedAt)}</p><div class="bcc-front-free"><h2>Słowo Boże całkowicie za darmo</h2><p>„Darmo otrzymaliście, darmo dawajcie” (Mt 10,8). Ten przekład Pisma Świętego — podobnie jak Radio Christian Culture 24/7, Biblia Audio i Akademia Biblijna — jest i pozostanie całkowicie bezpłatny dla każdego człowieka.</p></div><div class="bcc-front-support"><h3>Fundacja Christian Culture i Dobrowolne Wsparcie</h3><p style="margin:0 0 0.5em;">Możesz dobrowolnie wesprzeć rozwój przekładu, serwery oraz inicjatywę <a href="https://polskieradio.cc/fundacja/">Fundacji Christian Culture</a>:</p><p style="margin:0 0 0.35em;"><strong>BLIK na telefon:</strong> 537 137 043</p><p style="margin:0 0 0.35em;"><strong>Strona wsparcia:</strong> <a href="https://polskieradio.cc/wspieraj">https://polskieradio.cc/wspieraj</a></p><p style="margin:0 0 0.35em;"><strong>Zrzutka.pl:</strong> <a href="https://zrzutka.pl/z/ChristianCulture">https://zrzutka.pl/z/ChristianCulture</a></p><p style="margin:0 0 0.35em;"><strong>Patronite:</strong> <a href="https://patronite.pl/CRISTIANCULTURE">https://patronite.pl/CRISTIANCULTURE</a></p><p style="margin:0 0 0.35em;"><strong>Revolut:</strong> <a href="https://revolut.me/christianculture">https://revolut.me/christianculture</a></p><p style="margin:0;"><strong>Przelew misyjny (treści biblijne i aplikacje · Cezary Rogowski):</strong><br/>PLN: 48 2910 0006 0000 0000 0527 2629<br/>EUR / GBP / USD IBAN: LT23 3250 0920 7156 6231</p></div><p class="meta-line" style="color:#9E9583;">Kanoniczny adres: <a href="${esc(canonicalUrl)}" style="color:#E7C983;">${esc(canonicalUrl)}</a><br/>Podstawa tekstualna: WLC / OSHB (ST) oraz SBLGNT / STEPBible (NT). Licencja końcowa w decyzji L0 (NOTICE).</p></div></div></body></html>\n`
+      data: `<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pl" lang="pl"><head><meta charset="utf-8"/><title>${esc(fullTitle)}</title><link rel="stylesheet" type="text/css" href="style.css"/></head><body style="margin:3%;background-color:#0B0B0A;color:#EFE8D8;"><div class="bcc-front-wrap"><div class="bcc-front-inner">${hasLogoPng ? '<p style="margin:0 0 0.4em;"><img src="logo.png" alt="Logo Biblia Christian Culture" style="width:120px;height:120px;"/></p>' : '<p class="bcc-front-kicker">Biblia Christian Culture</p>'}<h1 class="bcc-front-title">${esc(book.name)}</h1><p class="bcc-front-sub">${esc(scopeLabel)}</p><p class="meta-line" style="color:#B9AF9B;">Wydanie ${esc(profile)} · Wersja ${esc(rev)} (${esc(statusLabel)}) · ${esc(chapters[0].updatedAt)}</p><div class="bcc-front-free"><h2>Słowo Boże całkowicie za darmo</h2><p>„Darmo otrzymaliście, darmo dawajcie” (Mt 10,8). Ten przekład Pisma Świętego — podobnie jak Radio Christian Culture 24/7, Biblia Audio i Akademia Biblijna — jest i pozostanie całkowicie bezpłatny dla każdego człowieka.</p></div><div class="bcc-front-support"><h3>Fundacja Christian Culture i Dobrowolne Wsparcie</h3><p style="margin:0 0 0.5em;">Możesz dobrowolnie wesprzeć rozwój przekładu, serwery oraz inicjatywę <a href="https://polskieradio.cc/fundacja/">Fundacji Christian Culture</a>:</p><p style="margin:0 0 0.35em;"><strong>BLIK na telefon:</strong> 537 137 043</p><p style="margin:0 0 0.35em;"><strong>Strona wsparcia:</strong> <a href="https://polskieradio.cc/wspieraj">https://polskieradio.cc/wspieraj</a></p><p style="margin:0 0 0.35em;"><strong>Zrzutka.pl:</strong> <a href="https://zrzutka.pl/z/ChristianCulture">https://zrzutka.pl/z/ChristianCulture</a></p><p style="margin:0 0 0.35em;"><strong>Patronite:</strong> <a href="https://patronite.pl/CRISTIANCULTURE">https://patronite.pl/CRISTIANCULTURE</a></p><p style="margin:0 0 0.35em;"><strong>Revolut:</strong> <a href="https://revolut.me/christianculture">https://revolut.me/christianculture</a></p><p style="margin:0;"><strong>Przelew misyjny (treści biblijne i aplikacje · Cezary Rogowski):</strong><br/>PLN: 48 2910 0006 0000 0000 0527 2629<br/>EUR / GBP / USD IBAN: LT23 3250 0920 7156 6231</p></div>${hasQrPng ? '<p style="margin:0.8em 0 0.3em;"><img src="qr.png" alt="Kod QR do strony Biblia Christian Culture" style="width:128px;height:128px;"/></p>' : ''}<p class="meta-line" style="color:#9E9583;">Kanoniczny adres: <a href="${esc(canonicalUrl)}" style="color:#E7C983;">${esc(canonicalUrl)}</a><br/>Podstawa tekstualna: WLC / OSHB (ST) oraz SBLGNT / STEPBible (NT). Licencja końcowa w decyzji L0 (NOTICE).</p></div></div></body></html>\n`
     }
   ];
 

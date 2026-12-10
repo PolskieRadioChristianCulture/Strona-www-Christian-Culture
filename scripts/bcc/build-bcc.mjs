@@ -58,7 +58,8 @@ function renderHead({ title, description, canonicalPath, robots, jsonLd }) {
   <meta name="robots" content="${esc(robots)}" />
   <link rel="canonical" href="${esc(canonicalUrl)}" />
   <link rel="manifest" href="/biblia-christian-culture/manifest.webmanifest" />
-  <link rel="icon" type="image/png" href="/ccn-logo-square.png" />
+  <link rel="icon" type="image/png" href="/biblia-christian-culture/assets/images/bcc-logo.png?v=20261210_4" />
+  <link rel="apple-touch-icon" href="/biblia-christian-culture/assets/images/bcc-logo.png?v=20261210_4" />
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="${esc(title)}" />
@@ -81,7 +82,7 @@ function renderHead({ title, description, canonicalPath, robots, jsonLd }) {
 ${GA4_SNIPPET}
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
-  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261210_2" />
+  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261210_4" />
   <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261210_1"></script>
 </head>`;
 }
@@ -91,7 +92,10 @@ function renderQuietTopbar({ bookLabel, isReader, revision }) {
   <div class="bcc-topbar">
     <div class="bcc-topbar-inner">
       <div class="bcc-topbar-left">
-        <a class="bcc-top-btn bcc-topbar-brand" href="/biblia-christian-culture/">BCC</a>
+        <a class="bcc-top-btn bcc-topbar-brand" href="/biblia-christian-culture/">
+          <img class="bcc-topbar-logo" src="/biblia-christian-culture/assets/images/bcc-logo.webp?v=20261210_4" alt="" width="26" height="26" />
+          <span>BCC</span>
+        </a>
         <button type="button" class="bcc-top-btn" id="bccBookDrawerBtn" aria-expanded="false" aria-controls="bccBookDrawer">${esc(bookLabel || 'Ewangelia Jana / 1')} ▾</button>
       </div>
       <div class="bcc-topbar-right">
@@ -241,6 +245,18 @@ function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFi
       <button type="button" class="bcc-btn" id="bccOpenExportsModalBtn">PDF / EPUB / TXT</button>
       <button type="button" class="bcc-btn" id="bccMissionElevenBtn">ElevenReader</button>
     </div>
+    <div class="bcc-qr-strip">
+      <a href="/biblia-christian-culture/assets/images/bcc-qr.png?v=20261210_3" download="biblia-christian-culture-qr.png" aria-label="Pobierz oficjalny kod QR do Biblii Christian Culture">
+        <picture>
+          <source srcset="/biblia-christian-culture/assets/images/bcc-qr.webp?v=20261210_3" type="image/webp" />
+          <img class="bcc-qr-img" src="/biblia-christian-culture/assets/images/bcc-qr.jpg?v=20261210_3" alt="Kod QR do strony Biblia Christian Culture" width="84" height="84" loading="lazy" />
+        </picture>
+      </a>
+      <div style="font-size:13px;line-height:1.45;">
+        <strong style="display:block;color:var(--ink);">Kod QR do naszej Biblii</strong>
+        <span style="color:var(--muted);">Zeskanuj lub pobierz, aby otworzyć <code>polskieradio.cc/biblia-christian-culture</code></span>
+      </div>
+    </div>
   </section>
 
   <footer class="bcc-footer">
@@ -322,11 +338,21 @@ function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFi
         <button type="button" class="bcc-btn" id="bccCopyShareLinkBtn">Kopiuj link i cytat</button>
         <button type="button" class="bcc-btn" id="bccGenQuoteCardBtn">Karta cytatu PNG</button>
       </div>
-      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;">
         <a class="bcc-btn" href="/mess" data-bcc-share-chan="lumi_messenger">Lumi Messenger</a>
         <a class="bcc-btn" id="bccShareWaLink" href="https://wa.me/?text=" target="_blank" rel="noopener noreferrer" data-bcc-share-chan="whatsapp">WhatsApp ↗</a>
         <a class="bcc-btn" id="bccShareFbLink" href="https://www.facebook.com/sharer/sharer.php?u=" target="_blank" rel="noopener noreferrer" data-bcc-share-chan="facebook">Facebook ↗</a>
         <a class="bcc-btn" id="bccShareXLink" href="https://x.com/intent/tweet?text=" target="_blank" rel="noopener noreferrer" data-bcc-share-chan="x">X ↗</a>
+      </div>
+      <div style="display:flex;align-items:center;gap:12px;padding-top:12px;border-top:1px solid var(--line);">
+        <picture>
+          <source srcset="/biblia-christian-culture/assets/images/bcc-qr.webp?v=20261210_3" type="image/webp" />
+          <img class="bcc-qr-img" src="/biblia-christian-culture/assets/images/bcc-qr.jpg?v=20261210_3" alt="Kod QR do Biblii Christian Culture" width="84" height="84" loading="lazy" />
+        </picture>
+        <div style="font-size:13px;line-height:1.45;">
+          <strong style="display:block;">Udostępnij kodem QR</strong>
+          <a href="/biblia-christian-culture/assets/images/bcc-qr.png?v=20261210_3" download="biblia-christian-culture-qr.png" style="color:var(--gold);">Pobierz kod QR (PNG) ↓</a>
+        </div>
       </div>
       <p id="bccShareStatus" class="bcc-status-msg" role="status" aria-live="polite"></p>
     </div>
@@ -415,6 +441,7 @@ function buildLandingPage({ booksCatalog, jhnChapters, jhn1, manifestFiles, robo
   <header class="bcc-hero">
     <nav class="bcc-hero-nav" aria-label="Nawigacja główna">
       <a class="bcc-brand" href="/biblia-christian-culture/">
+        <img class="bcc-brand-logo" src="/biblia-christian-culture/assets/images/bcc-logo.webp?v=20261210_4" alt="" width="38" height="38" />
         <span>Biblia Christian Culture</span>
       </a>
       <div class="bcc-navlinks">
