@@ -14,6 +14,7 @@ const { PDFDocument } = require('pdf-lib');
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const OUT_EXPORTS_DIR = path.join(ROOT, 'biblia-christian-culture', 'exports');
 const OFFICIAL_COVER_PNG = path.join(ROOT, 'biblia-christian-culture', 'assets', 'images', 'bcc-okladka.png');
+const OFFICIAL_COVER_JPG = path.join(ROOT, 'biblia-christian-culture', 'assets', 'images', 'bcc-okladka.jpg');
 const FONTS_DIR = path.join(ROOT, 'biblia-christian-culture', 'assets', 'fonts');
 const CANON_BASE = 'https://polskieradio.cc/biblia-christian-culture';
 const SCRATCH_EPUBCHECK_ROOT = 'C:\\Users\\czark\\.gemini\\antigravity\\brain\\db144fde-c11f-407d-ac06-6b4bec418097\\scratch\\tools\\epubcheck';
@@ -167,7 +168,9 @@ export function buildTxtContent({ book, chapters, profile, scopeLabel, canonical
     `${book.name} — ${scopeLabel}`,
     `Profil: ${profile} | Wersja: ${rev} | Status: ${statusLabel} | Data: ${chapters[0].updatedAt}`,
     `Adres kanoniczny: ${canonicalUrl}`,
-    `Uwaga do źródeł: wybór podstawy tekstualnej i licencja końcowa oczekują na decyzję L0 (zob. NOTICE).`,
+    'Wydanie bezpłatne: Biblia Christian Culture jest całkowicie za darmo (Mt 10,8).',
+    'Fundacja i dobrowolne wsparcie misji: https://polskieradio.cc/fundacja/ | https://polskieradio.cc/wspieraj | BLIK: 537 137 043 | Zrzutka: https://zrzutka.pl/z/ChristianCulture | Patronite: https://patronite.pl/CRISTIANCULTURE | Revolut: https://revolut.me/christianculture',
+    `Podstawa tekstualna: WLC/OSHB (ST) i SBLGNT/STEPBible (NT) | Licencja końcowa: do decyzji L0 (zob. NOTICE).`,
     '====================================================================',
     ''
   ];
@@ -333,6 +336,227 @@ function renderChapterBodyHtml(book, ch, profile) {
   </section>`;
 }
 
+function renderFrontPagesHtml({ format, book, profile, scopeLabel, rev, statusLabel, updatedAt, canonicalUrl, fontCss }) {
+  const isA5 = format === 'A5';
+  const wMm = isA5 ? 148 : 210;
+  const hMm = isA5 ? 210 : 297;
+  const coverB64 = fs.existsSync(OFFICIAL_COVER_JPG)
+    ? fs.readFileSync(OFFICIAL_COVER_JPG).toString('base64')
+    : fs.existsSync(OFFICIAL_COVER_PNG)
+      ? fs.readFileSync(OFFICIAL_COVER_PNG).toString('base64')
+      : '';
+  const coverMime = fs.existsSync(OFFICIAL_COVER_JPG) ? 'image/jpeg' : 'image/png';
+  const crossSvg = `<svg width="${isA5 ? 24 : 32}" height="${isA5 ? 32 : 42}" viewBox="0 0 64 84" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M32 4V80M29 10V72M35 10V72M12 24H52M18 21H46M18 27H46" stroke="#D3B16B" stroke-width="1.8" stroke-linecap="round"/>
+  </svg>`;
+
+  return `<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8" />
+<style>
+${fontCss}
+@page {
+  size: ${format};
+  margin: 0;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0B0B0A;
+  color: #EFE8D8;
+  font-family: "Literata", Georgia, serif;
+}
+.cover-sheet {
+  width: ${wMm}mm;
+  height: ${hMm}mm;
+  background: #0B0B0A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  page-break-after: always;
+}
+.cover-sheet img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+.info-sheet {
+  width: ${wMm}mm;
+  height: ${hMm}mm;
+  background: #0B0B0A;
+  padding: ${isA5 ? '9mm' : '13mm'};
+  display: flex;
+  overflow: hidden;
+}
+.gold-frame {
+  flex: 1;
+  border: 1.4pt solid #C9A45C;
+  padding: ${isA5 ? '2.4mm' : '3.2mm'};
+  display: flex;
+}
+.gold-frame-inner {
+  flex: 1;
+  border: 0.7pt solid rgba(201, 164, 92, 0.55);
+  padding: ${isA5 ? '6.5mm 7mm' : '10mm 12mm'};
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+}
+.top-emblem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: ${isA5 ? '2.5mm' : '4mm'};
+}
+.brand-kicker {
+  font-family: "Inter", sans-serif;
+  font-size: ${isA5 ? '7pt' : '8.5pt'};
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: #D3B16B;
+  margin: 0;
+}
+.doc-title {
+  font-family: "Cormorant Garamond", "Literata", Georgia, serif;
+  font-weight: 500;
+  font-size: ${isA5 ? '18pt' : '25pt'};
+  line-height: 1.12;
+  color: #E7C983;
+  margin: 0;
+}
+.doc-sub {
+  font-family: "Literata", Georgia, serif;
+  font-style: italic;
+  font-size: ${isA5 ? '9.2pt' : '11.5pt'};
+  color: #D9D0BE;
+  margin: ${isA5 ? '1.5mm' : '2.5mm'} 0 0;
+}
+.meta-pill {
+  font-family: "Inter", sans-serif;
+  font-size: ${isA5 ? '7.2pt' : '8.6pt'};
+  color: #B9AF9B;
+  margin-top: ${isA5 ? '1.5mm' : '2.5mm'};
+}
+.free-box {
+  padding: ${isA5 ? '3.5mm 4.5mm' : '5.5mm 8mm'};
+  border-top: 0.7pt solid rgba(201, 164, 92, 0.4);
+  border-bottom: 0.7pt solid rgba(201, 164, 92, 0.4);
+}
+.free-box h2 {
+  font-family: "Inter", sans-serif;
+  font-size: ${isA5 ? '7.8pt' : '9.5pt'};
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #E7C983;
+  margin: 0 0 ${isA5 ? '1.8mm' : '2.5mm'};
+}
+.free-box p {
+  font-size: ${isA5 ? '8.4pt' : '10.2pt'};
+  line-height: 1.5;
+  color: #ECE5D6;
+  margin: 0;
+}
+.support-card {
+  background: #141310;
+  border: 0.8pt solid rgba(201, 164, 92, 0.55);
+  border-radius: 3pt;
+  padding: ${isA5 ? '4mm 4.5mm' : '6.5mm 8mm'};
+  text-align: left;
+}
+.support-card h3 {
+  font-family: "Inter", sans-serif;
+  font-size: ${isA5 ? '7.6pt' : '9.2pt'};
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #D3B16B;
+  margin: 0 0 ${isA5 ? '2mm' : '3mm'};
+  text-align: center;
+}
+.support-intro {
+  font-size: ${isA5 ? '7.8pt' : '9.4pt'};
+  line-height: 1.45;
+  color: #D8D0C0;
+  margin: 0 0 ${isA5 ? '2.5mm' : '4mm'};
+  text-align: center;
+}
+.support-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: ${isA5 ? '2mm 3.5mm' : '3mm 5mm'};
+  font-family: "Inter", sans-serif;
+  font-size: ${isA5 ? '7pt' : '8.4pt'};
+  line-height: 1.4;
+}
+.support-item {
+  border-left: 1.5pt solid #C9A45C;
+  padding-left: ${isA5 ? '2.2mm' : '3mm'};
+  color: #EFE8D8;
+}
+.support-item strong {
+  display: block;
+  color: #E7C983;
+  font-size: ${isA5 ? '6.8pt' : '8pt'};
+  letter-spacing: 0.04em;
+}
+.support-full {
+  grid-column: 1 / -1;
+}
+.bottom-note {
+  font-family: "Inter", sans-serif;
+  font-size: ${isA5 ? '6.6pt' : '7.8pt'};
+  line-height: 1.42;
+  color: #9E9583;
+}
+</style>
+</head>
+<body>
+  <section class="cover-sheet">
+    ${coverB64 ? `<img src="data:${coverMime};base64,${coverB64}" alt="Okładka Biblia Christian Culture" />` : ''}
+  </section>
+  <section class="info-sheet">
+    <div class="gold-frame">
+      <div class="gold-frame-inner">
+        <div class="top-emblem">
+          ${crossSvg}
+          <p class="brand-kicker">Biblia Christian Culture</p>
+          <h1 class="doc-title">${esc(book.name)}</h1>
+          <p class="doc-sub">${esc(scopeLabel)}</p>
+          <div class="meta-pill">Wydanie ${esc(profile)} · Wersja ${esc(rev)} (${esc(statusLabel)}) · ${esc(updatedAt)}</div>
+        </div>
+
+        <div class="free-box">
+          <h2>Słowo Boże całkowicie za darmo</h2>
+          <p>„Darmo otrzymaliście, darmo dawajcie” (Mt 10,8). Ten przekład Pisma Świętego — tak jak Radio Christian Culture 24/7, Biblia Audio i Akademia Biblijna — jest udostępniany bezpłatnie dla każdego człowieka, dla wzrostu wiary i bliskiej relacji z Bogiem.</p>
+        </div>
+
+        <div class="support-card">
+          <h3>Fundacja Christian Culture i Dobrowolne Wsparcie</h3>
+          <p class="support-intro">Jeśli to Słowo buduje Twoje życie, możesz dobrowolnie wesprzeć rozwój przekładu oraz inicjatywę <strong>Fundacji Christian Culture</strong> (polskieradio.cc/fundacja):</p>
+          <div class="support-grid">
+            <div class="support-item"><strong>BLIK na telefon</strong>537 137 043</div>
+            <div class="support-item"><strong>Strona wsparcia</strong>polskieradio.cc/wspieraj</div>
+            <div class="support-item"><strong>Zrzutka.pl</strong>zrzutka.pl/z/ChristianCulture</div>
+            <div class="support-item"><strong>Patronite / Revolut</strong>patronite.pl/CRISTIANCULTURE<br/>revolut.me/christianculture</div>
+            <div class="support-item support-full"><strong>Przelew misyjny (treści biblijne i aplikacje · odbiorca: Cezary Rogowski)</strong>PLN: 48 2910 0006 0000 0000 0527 2629 &nbsp;|&nbsp; EUR / GBP / USD IBAN: LT23 3250 0920 7156 6231</div>
+          </div>
+        </div>
+
+        <div class="bottom-note">
+          <div>Adres kanoniczny: <strong>${esc(canonicalUrl)}</strong></div>
+          <div>Podstawa tekstualna: WLC / OSHB (ST) oraz SBLGNT / STEPBible (NT). Wybór licencji końcowej w trakcie decyzji L0 (NOTICE).</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>`;
+}
+
 async function generatePdfBuffer({ browser, book, chapters, profile, format, scopeLabel, canonicalUrl, fontCss }) {
   const rev = chapters[0].revision;
   const statusLabel = chapters.every((c) => c.status === 'published')
@@ -340,7 +564,19 @@ async function generatePdfBuffer({ browser, book, chapters, profile, format, sco
     : 'propozycja robocza (bez niezależnej recenzji)';
   const bodyHtml = chapters.map((ch) => renderChapterBodyHtml(book, ch, profile)).join('\n');
 
-  const html = `<!DOCTYPE html>
+  const frontHtml = renderFrontPagesHtml({
+    format,
+    book,
+    profile,
+    scopeLabel,
+    rev,
+    statusLabel,
+    updatedAt: chapters[0].updatedAt,
+    canonicalUrl,
+    fontCss
+  });
+
+  const bodyDocHtml = `<!DOCTYPE html>
 <html lang="pl">
 <head>
 <meta charset="utf-8" />
@@ -457,28 +693,28 @@ h3.pericope {
 </style>
 </head>
 <body>
-  <section class="title-page">
-    <p class="kicker">Biblia Christian Culture (BCC) · Wydanie ${esc(profile)}</p>
-    <h1>${esc(book.name)}</h1>
-    <p class="sub">${esc(scopeLabel)} · Format ${esc(format)}</p>
-    <div class="meta-box">
-      <p style="margin:0 0 4px;"><strong>Wersja:</strong> ${esc(rev)} · <strong>Status:</strong> ${esc(statusLabel)} · <strong>Data:</strong> ${esc(chapters[0].updatedAt)}</p>
-      <p style="margin:0 0 4px;"><strong>Adres kanoniczny:</strong> ${esc(canonicalUrl)}</p>
-      <p style="margin:0;"><strong>Źródła i licencje:</strong> wybór podstawy tekstualnej oraz licencja końcowa przekładu oczekują na decyzję L0 (szczegóły w pliku NOTICE).</p>
-    </div>
-  </section>
   ${bodyHtml}
   <footer class="colophon">
-    <p style="margin:0;">Biblia Christian Culture (BCC) · v${esc(rev)} · ${esc(statusLabel)} · Bezpłatnie do czytania i pobrania: ${esc(canonicalUrl)}</p>
+    <p style="margin:0;">Biblia Christian Culture (BCC) · v${esc(rev)} · ${esc(statusLabel)} · Bezpłatnie do czytania i pobrania: ${esc(canonicalUrl)} · Wsparcie misji i Fundacji: https://polskieradio.cc/wspieraj (BLIK 537 137 043)</p>
   </footer>
 </body>
 </html>`;
 
-  const page = await browser.newPage();
+  const frontPage = await browser.newPage();
+  const bodyPage = await browser.newPage();
   try {
-    await page.setContent(html, { waitUntil: 'load' });
-    await page.evaluate(() => document.fonts.ready);
-    const rawPdf = await page.pdf({
+    await frontPage.setContent(frontHtml, { waitUntil: 'load' });
+    await frontPage.evaluate(() => document.fonts.ready);
+    const frontPdf = await frontPage.pdf({
+      format,
+      printBackground: true,
+      displayHeaderFooter: false,
+      margin: { top: '0mm', right: '0mm', bottom: '0mm', left: '0mm' }
+    });
+
+    await bodyPage.setContent(bodyDocHtml, { waitUntil: 'load' });
+    await bodyPage.evaluate(() => document.fonts.ready);
+    const bodyPdf = await bodyPage.pdf({
       format,
       printBackground: true,
       outline: true,
@@ -486,10 +722,21 @@ h3.pericope {
       headerTemplate: `<div style="width:100%;font-family:sans-serif;font-size:7pt;color:#666;padding:0 14mm;display:flex;justify-content:space-between;"><span>Biblia Christian Culture · ${esc(book.name)}</span><span>v${esc(rev)}</span></div>`,
       footerTemplate: `<div style="width:100%;font-family:sans-serif;font-size:7.5pt;color:#555;padding:0 14mm;display:flex;justify-content:space-between;"><span>${esc(canonicalUrl)}</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`
     });
-    const doc = await PDFDocument.load(rawPdf);
-    return { buffer: Buffer.from(rawPdf), pageCount: doc.getPageCount() };
+
+    const outDoc = await PDFDocument.create();
+    const frontDoc = await PDFDocument.load(frontPdf);
+    const bodyDoc = await PDFDocument.load(bodyPdf);
+    for (const pg of await outDoc.copyPages(frontDoc, frontDoc.getPageIndices())) {
+      outDoc.addPage(pg);
+    }
+    for (const pg of await outDoc.copyPages(bodyDoc, bodyDoc.getPageIndices())) {
+      outDoc.addPage(pg);
+    }
+    const mergedBytes = Buffer.from(await outDoc.save());
+    return { buffer: mergedBytes, pageCount: outDoc.getPageCount(), frontPageCount: frontDoc.getPageCount() };
   } finally {
-    await page.close();
+    await frontPage.close();
+    await bodyPage.close();
   }
 }
 
@@ -506,7 +753,17 @@ h1,h2,h3{font-family:Georgia,serif;color:#111;}
 .v-num{font-family:sans-serif;font-size:0.72em;font-weight:bold;color:#7A5828;vertical-align:super;margin-right:0.25em;}
 .verse-line{margin:0 0 0.65em;text-align:left;}
 .study-card{border:1px solid #d5cebf;padding:0.65em 0.8em;margin:0 0 0.7em;border-radius:4px;}
-.hebrew-text{text-align:right;}`;
+.hebrew-text{text-align:right;}
+.bcc-front-wrap{background-color:#0B0B0A;color:#EFE8D8;border:2px solid #C9A45C;padding:1.2em;text-align:center;}
+.bcc-front-inner{border:1px solid #8A6D3B;padding:1.2em 1em;}
+.bcc-front-kicker{font-family:sans-serif;font-size:0.78em;letter-spacing:0.2em;text-transform:uppercase;color:#D3B16B;margin:0 0 0.5em;}
+.bcc-front-title{font-family:Georgia,serif;color:#E7C983;margin:0.2em 0;font-size:1.7em;}
+.bcc-front-sub{font-style:italic;color:#D9D0BE;margin:0 0 0.6em;}
+.bcc-front-free{border-top:1px solid #8A6D3B;border-bottom:1px solid #8A6D3B;padding:0.9em 0.4em;margin:1em 0;color:#EFE8D8;}
+.bcc-front-free h2{color:#E7C983;font-family:sans-serif;font-size:0.9em;letter-spacing:0.12em;text-transform:uppercase;margin:0 0 0.4em;}
+.bcc-front-support{background-color:#141310;border:1px solid #8A6D3B;padding:0.9em;margin:1em 0;text-align:left;color:#EFE8D8;}
+.bcc-front-support h3{color:#D3B16B;font-family:sans-serif;font-size:0.88em;letter-spacing:0.1em;text-transform:uppercase;margin:0 0 0.5em;text-align:center;}
+.bcc-front-support a{color:#E7C983;}`;
 
   const manifestItems = [
     '<item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>',
@@ -532,11 +789,11 @@ h1,h2,h3{font-family:Georgia,serif;color:#111;}
     { name: 'OEBPS/cover.png', data: coverPng },
     {
       name: 'OEBPS/cover.xhtml',
-      data: `<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pl" lang="pl"><head><meta charset="utf-8"/><title>Okładka</title></head><body style="margin:0;text-align:center;"><p><img src="cover.png" alt="Okładka: ${esc(fullTitle)}"/></p></body></html>\n`
+      data: `<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pl" lang="pl"><head><meta charset="utf-8"/><title>Okładka</title></head><body style="margin:0;padding:0;background-color:#0B0B0A;text-align:center;"><p style="margin:0;"><img src="cover.png" alt="Okładka: ${esc(fullTitle)}" style="max-width:100%;height:auto;"/></p></body></html>\n`
     },
     {
       name: 'OEBPS/title.xhtml',
-      data: `<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pl" lang="pl"><head><meta charset="utf-8"/><title>${esc(fullTitle)}</title><link rel="stylesheet" type="text/css" href="style.css"/></head><body><p class="kicker">Biblia Christian Culture (BCC)</p><h1>${esc(book.name)}</h1><p class="meta-line">${esc(scopeLabel)} · Profil: ${esc(profile)} · Wersja: ${esc(rev)} (${esc(statusLabel)})</p><p class="meta-line">Data: ${esc(chapters[0].updatedAt)} · Kanoniczny adres: <a href="${esc(canonicalUrl)}">${esc(canonicalUrl)}</a></p><p class="muted-note">Wybór podstawy tekstualnej oraz licencja końcowa przekładu oczekują na decyzję L0.</p></body></html>\n`
+      data: `<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pl" lang="pl"><head><meta charset="utf-8"/><title>${esc(fullTitle)}</title><link rel="stylesheet" type="text/css" href="style.css"/></head><body style="margin:3%;background-color:#0B0B0A;color:#EFE8D8;"><div class="bcc-front-wrap"><div class="bcc-front-inner"><p class="bcc-front-kicker">Biblia Christian Culture</p><h1 class="bcc-front-title">${esc(book.name)}</h1><p class="bcc-front-sub">${esc(scopeLabel)}</p><p class="meta-line" style="color:#B9AF9B;">Wydanie ${esc(profile)} · Wersja ${esc(rev)} (${esc(statusLabel)}) · ${esc(chapters[0].updatedAt)}</p><div class="bcc-front-free"><h2>Słowo Boże całkowicie za darmo</h2><p>„Darmo otrzymaliście, darmo dawajcie” (Mt 10,8). Ten przekład Pisma Świętego — podobnie jak Radio Christian Culture 24/7, Biblia Audio i Akademia Biblijna — jest i pozostanie całkowicie bezpłatny dla każdego człowieka.</p></div><div class="bcc-front-support"><h3>Fundacja Christian Culture i Dobrowolne Wsparcie</h3><p style="margin:0 0 0.5em;">Możesz dobrowolnie wesprzeć rozwój przekładu, serwery oraz inicjatywę <a href="https://polskieradio.cc/fundacja/">Fundacji Christian Culture</a>:</p><p style="margin:0 0 0.35em;"><strong>BLIK na telefon:</strong> 537 137 043</p><p style="margin:0 0 0.35em;"><strong>Strona wsparcia:</strong> <a href="https://polskieradio.cc/wspieraj">https://polskieradio.cc/wspieraj</a></p><p style="margin:0 0 0.35em;"><strong>Zrzutka.pl:</strong> <a href="https://zrzutka.pl/z/ChristianCulture">https://zrzutka.pl/z/ChristianCulture</a></p><p style="margin:0 0 0.35em;"><strong>Patronite:</strong> <a href="https://patronite.pl/CRISTIANCULTURE">https://patronite.pl/CRISTIANCULTURE</a></p><p style="margin:0 0 0.35em;"><strong>Revolut:</strong> <a href="https://revolut.me/christianculture">https://revolut.me/christianculture</a></p><p style="margin:0;"><strong>Przelew misyjny (treści biblijne i aplikacje · Cezary Rogowski):</strong><br/>PLN: 48 2910 0006 0000 0000 0527 2629<br/>EUR / GBP / USD IBAN: LT23 3250 0920 7156 6231</p></div><p class="meta-line" style="color:#9E9583;">Kanoniczny adres: <a href="${esc(canonicalUrl)}" style="color:#E7C983;">${esc(canonicalUrl)}</a><br/>Podstawa tekstualna: WLC / OSHB (ST) oraz SBLGNT / STEPBible (NT). Licencja końcowa w decyzji L0 (NOTICE).</p></div></div></body></html>\n`
     }
   ];
 
@@ -754,14 +1011,23 @@ export async function buildAllOfficialExports() {
     }))
   );
 
+  const maxCh = jhnChapters[jhnChapters.length - 1];
+  const totalJhnVerses = jhnChapters.reduce((acc, c) => acc + c.verses.length, 0);
+  const scopeSlug = maxCh.chapter > 1
+    ? `jana-zakres-01-${String(maxCh.chapter).padStart(2, '0')}-z-${jhnBook.chapterCount}`
+    : `jana-zakres-01-z-${jhnBook.chapterCount}`;
+  const scopeLabel = maxCh.chapter > 1
+    ? `Zakres 1–${maxCh.chapter} z ${jhnBook.chapterCount} rozdziałów (J 1–${maxCh.chapter} · ${totalJhnVerses} wersetów)`
+    : `Zakres 1 z ${jhnBook.chapterCount} rozdziałów (J 1:1–${jhn1.verses.length})`;
+
   allFiles.push(
     ...(await exportChaptersSet({
       book: jhnBook,
       chapters: jhnChapters,
-      scopeSlug: 'jana-zakres-01-z-21',
-      scopeLabel: `Zakres 1 z ${jhnBook.chapterCount} rozdziałów (J 1:1–${jhn1.verses.length})`,
+      scopeSlug,
+      scopeLabel,
       canonicalUrl: `${CANON_BASE}/jana/`,
-      formats: ['pdf-a5', 'epub', 'txt']
+      formats: ['pdf-a5', 'pdf-a4', 'epub', 'txt']
     }))
   );
 
