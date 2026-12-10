@@ -1188,6 +1188,55 @@ body.bcc-fullscreen .bcc-reader {
   }
 }
 
+/* Community Verse Alternatives (separated strictly from Scripture text) */
+.bcc-proposal-panel {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+.bcc-alt-list {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.bcc-alt-card {
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--paper);
+}
+
+.bcc-alt-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px;
+  font-family: var(--sans);
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.bcc-alt-badge {
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.bcc-alt-text {
+  margin: 0 0 4px;
+  font-family: var(--serif);
+  font-size: 16.5px;
+  line-height: 1.5;
+}
+
+.bcc-alt-rationale {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

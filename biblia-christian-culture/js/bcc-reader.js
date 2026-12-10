@@ -7,6 +7,7 @@
   var LINE_HEIGHT_KEY = 'bcc_line_height_v1';
   var LAST_READ_KEY = 'bcc_last_read_v1';
   var ANNOT_KEY = 'bcc_user_annotations_v1';
+  var PROPOSALS_KEY = 'bcc_community_proposals_v1';
   var PATRON_DECL_KEY = 'bcc_patron_declarations_v1';
   var PRAYER_REMINDER_KEY = 'bcc_prayer_reminder_v1';
   var THEMES = ['paper', 'sepia', 'night'];
@@ -511,12 +512,13 @@
     var root = document.getElementById('bccReaderRoot');
     if (!root) return {};
 
-    var revision = root.getAttribute('data-revision') || '0.4.0';
+    var revision = root.getAttribute('data-revision') || '0.4.1';
     var status = root.getAttribute('data-status') || 'draft';
     var ctx = {
       bookId: root.getAttribute('data-book-id') || 'JHN',
       slug: root.getAttribute('data-slug') || 'jana',
       chapter: Number(root.getAttribute('data-chapter') || 1),
+      shortRef: root.getAttribute('data-short-ref') || ('J ' + (root.getAttribute('data-chapter') || 1)),
       revision: revision
     };
 
@@ -671,9 +673,28 @@
     var fbMsg = document.getElementById('bccVerseFeedbackMsg');
     var noteEditor = document.getElementById('bccNoteEditor');
     var noteInput = document.getElementById('bccNoteInput');
+    var propPanel = document.getElementById('bccProposalPanel');
+    var propToggleBtn = document.getElementById('bccVerseProposeBtn');
+    var propAltList = document.getElementById('bccVerseAlternativesList');
+    var propAuthGate = document.getElementById('bccProposalAuthGate');
+    var propLoginLink = document.getElementById('bccProposalLoginLink');
+    var propForm = document.getElementById('bccProposalForm');
+    var propAuthorEl = document.getElementById('bccProposalAuthor');
+    var propText = document.getElementById('bccProposalText');
+    var propRationale = document.getElementById('bccProposalRationale');
+    var propConfirm = document.getElementById('bccProposalConfirm');
+    var propStatus = document.getElementById('bccProposalStatus');
     var activeVerseEl = null;
+    var approvedProposalsMap = {};
 
     function getAnnotations() { return loadJson(ANNOT_KEY, {}); }
+    function getLocalProposals() { return loadJson(PROPOSALS_KEY, {}); }
+
+    function getCombinedProposalsCount(verseId) {
+      var pub = Array.isArray(approvedProposalsMap[verseId]) ? approvedProposalsMap[verseId].length : 0;
+      var loc = Array.isArray(getLocalProposals()[verseId]) ? getLocalProposals()[verseId].length : 0;
+      return pub + loc;
+    }
 
     function refreshVerseBadges() {
       var data = getAnnotations();
@@ -686,11 +707,140 @@
           var tags = [];
           if (rec.bookmark) tags.push('zakładka');
           if (rec.note) tags.push('notatka');
+          var altCount = getCombinedProposalsCount(id);
+          if (altCount > 0) tags.push(altCount + ' alt.');
           badge.textContent = tags.length ? '(' + tags.join(', ') + ')' : '';
         }
       });
     }
     refreshVerseBadges();
+
+    function getCurrentIdentitySession() {
+      var ci = window.CCIdentity;
+      if (ci && typeof ci.getSession === 'function') {
+        var s = ci.getSession();
+        if (s && s.authenticated) return s;
+      }
+      return null;
+    }
+
+    function syncProposalAuthUi() {
+      var sess = getCurrentIdentitySession();
+      if (propLoginLink) {
+        propLoginLink.href = '/lumina-login?next=' + encodeURIComponent(window.location.pathname + (window.location.hash || ''));
+      }
+      if (sess) {
+        if (propAuthGate) propAuthGate.hidden = true;
+        if (propForm) propForm.hidden = false;
+        if (propAuthorEl) propAuthorEl.textContent = sess.name || sess.displayName || 'Zalogowany czytelnik Lumina';
+      } else {
+        if (propAuthGate) propAuthGate.hidden = false;
+        if (propForm) propForm.hidden = true;
+      }
+    }
+    syncProposalAuthUi();
+    if (window.CCIdentity && typeof window.CCIdentity.onChange === 'function') {
+      window.CCIdentity.onChange(syncProposalAuthUi);
+    }
+
+    function renderVerseProposals(verseId) {
+      if (!propAltList) return;
+      propAltList.innerHTML = '';
+      var pubList = Array.isArray(approvedProposalsMap[verseId]) ? approvedProposalsMap[verseId] : [];
+      var locList = Array.isArray(getLocalProposals()[verseId]) ? getLocalProposals()[verseId] : [];
+
+      if (!pubList.length && !locList.length) {
+        var empty = document.createElement('p');
+        empty.className = 'bcc-status-note';
+        empty.textContent = 'Brak zatwierdzonych propozycji społeczności dla tego wersetu. Zaloguj się w Lumina, aby zaproponować własne brzmienie.';
+        propAltList.appendChild(empty);
+        return;
+      }
+
+      pubList.forEach(function (item) {
+        var card = document.createElement('article');
+        card.className = 'bcc-alt-card';
+        var meta = document.createElement('div');
+        meta.className = 'bcc-alt-meta';
+        var badge = document.createElement('span');
+        badge.className = 'bcc-alt-badge';
+        badge.textContent = 'Alternatywa społeczności (zatwierdzona L0)';
+        var who = document.createElement('span');
+        who.textContent = item.authorName || 'Czytelnik BCC';
+        meta.appendChild(badge);
+        meta.appendChild(who);
+        var txt = document.createElement('p');
+        txt.className = 'bcc-alt-text';
+        txt.textContent = item.text || '';
+        card.appendChild(meta);
+        card.appendChild(txt);
+        if (item.rationale) {
+          var rat = document.createElement('p');
+          rat.className = 'bcc-alt-rationale';
+          rat.textContent = item.rationale;
+          card.appendChild(rat);
+        }
+        propAltList.appendChild(card);
+      });
+
+      locList.forEach(function (item, idx) {
+        var card = document.createElement('article');
+        card.className = 'bcc-alt-card';
+        var meta = document.createElement('div');
+        meta.className = 'bcc-alt-meta';
+        var badge = document.createElement('span');
+        badge.className = 'bcc-alt-badge';
+        badge.textContent = 'Twoja propozycja robocza (oczekuje na moderację L0)';
+        var who = document.createElement('span');
+        who.textContent = item.authorName || 'Ty';
+        meta.appendChild(badge);
+        meta.appendChild(who);
+        var txt = document.createElement('p');
+        txt.className = 'bcc-alt-text';
+        txt.textContent = item.text || '';
+        card.appendChild(meta);
+        card.appendChild(txt);
+        if (item.rationale) {
+          var rat = document.createElement('p');
+          rat.className = 'bcc-alt-rationale';
+          rat.textContent = item.rationale;
+          card.appendChild(rat);
+        }
+        var delBtn = document.createElement('button');
+        delBtn.type = 'button';
+        delBtn.className = 'bcc-btn';
+        delBtn.style.marginTop = '8px';
+        delBtn.textContent = 'Usuń szkic propozycji';
+        delBtn.addEventListener('click', function () {
+          var store = getLocalProposals();
+          var arr = Array.isArray(store[verseId]) ? store[verseId] : [];
+          arr.splice(idx, 1);
+          if (arr.length) store[verseId] = arr;
+          else delete store[verseId];
+          saveJson(PROPOSALS_KEY, store);
+          refreshVerseBadges();
+          renderVerseProposals(verseId);
+        });
+        card.appendChild(delBtn);
+        propAltList.appendChild(card);
+      });
+    }
+
+    fetch('/biblia-christian-culture/data/community-proposals.json', { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (payload) {
+        if (!payload || !Array.isArray(payload.proposals)) return;
+        var map = {};
+        payload.proposals.forEach(function (p) {
+          if (!p || !p.verseId) return;
+          if (!map[p.verseId]) map[p.verseId] = [];
+          map[p.verseId].push(p);
+        });
+        approvedProposalsMap = map;
+        refreshVerseBadges();
+        if (activeVerseEl) renderVerseProposals(activeVerseEl.getAttribute('data-verse-id'));
+      })
+      .catch(function () {});
 
     function selectVerse(el) {
       verseEls.forEach(function (v) { v.classList.remove('is-selected'); });
@@ -700,11 +850,18 @@
       var id = el.getAttribute('data-verse-id');
       var num = el.getAttribute('data-verse-num');
       var rec = getAnnotations()[id] || {};
-      if (menuTitle) menuTitle.textContent = 'J 1,' + num + ' · BCC v' + revision + ' (wersja robocza)';
+      if (menuTitle) menuTitle.textContent = ctx.shortRef + ',' + num + ' · BCC v' + revision + ' (wersja robocza)';
       var fbLink = document.getElementById('bccVerseFeedbackLink');
       if (fbLink) fbLink.href = '/biblia-christian-culture/zglos-uwage/?verse=' + encodeURIComponent(id) + '&rev=' + encodeURIComponent(revision);
       if (noteInput) noteInput.value = rec.note || '';
       if (noteEditor) noteEditor.hidden = !rec.note;
+      if (propPanel) {
+        var hasAlt = getCombinedProposalsCount(id) > 0;
+        propPanel.hidden = !hasAlt;
+      }
+      if (propStatus) propStatus.textContent = '';
+      syncProposalAuthUi();
+      renderVerseProposals(id);
       if (fbMsg) fbMsg.textContent = '';
       menuEl.hidden = false;
     }
@@ -740,7 +897,7 @@
         if (!activeVerseEl) return;
         var num = activeVerseEl.getAttribute('data-verse-num');
         var txt = activeVerseEl.getAttribute('data-verse-text');
-        var citation = '„' + txt + '” — J 1,' + num + ' (Biblia Christian Culture v' + revision + ', wersja robocza) https://polskieradio.cc/biblia-christian-culture/jana/1/#w' + num;
+        var citation = '„' + txt + '” — ' + ctx.shortRef + ',' + num + ' (Biblia Christian Culture v' + revision + ', wersja robocza) https://polskieradio.cc/biblia-christian-culture/' + ctx.slug + '/' + ctx.chapter + '/#w' + num;
         if (navigator.clipboard) {
           navigator.clipboard.writeText(citation).then(function () {
             if (fbMsg) fbMsg.textContent = 'Skopiowano werset z odniesieniem i wersją.';
@@ -785,6 +942,63 @@
       noteToggle.addEventListener('click', function () {
         noteEditor.hidden = !noteEditor.hidden;
         if (!noteEditor.hidden && noteInput) noteInput.focus();
+      });
+    }
+    if (propToggleBtn && propPanel) {
+      propToggleBtn.addEventListener('click', function () {
+        propPanel.hidden = !propPanel.hidden;
+        if (!propPanel.hidden && activeVerseEl) {
+          syncProposalAuthUi();
+          renderVerseProposals(activeVerseEl.getAttribute('data-verse-id'));
+          if (propText && propForm && !propForm.hidden) propText.focus();
+        }
+      });
+    }
+    if (propForm) {
+      propForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (!activeVerseEl) return;
+        var sess = getCurrentIdentitySession();
+        if (!sess) {
+          syncProposalAuthUi();
+          return;
+        }
+        var wording = (propText && propText.value || '').trim();
+        var rationale = (propRationale && propRationale.value || '').trim();
+        if (wording.length < 4) {
+          if (propStatus) propStatus.textContent = 'Wpisz proponowane brzmienie wersetu (minimum 4 znaki).';
+          return;
+        }
+        if (propConfirm && !propConfirm.checked) {
+          if (propStatus) propStatus.textContent = 'Zaznacz potwierdzenie, że propozycja ma charakter sugestii społecznościowej.';
+          return;
+        }
+        var id = activeVerseEl.getAttribute('data-verse-id');
+        var num = activeVerseEl.getAttribute('data-verse-num');
+        var store = getLocalProposals();
+        if (!Array.isArray(store[id])) store[id] = [];
+        store[id].push({
+          verseId: id,
+          verseRef: ctx.shortRef + ',' + num,
+          authorName: sess.name || sess.displayName || 'Czytelnik Lumina',
+          authorUid: sess.uid || null,
+          text: wording,
+          rationale: rationale,
+          status: 'pending_l0',
+          createdAt: new Date().toISOString()
+        });
+        saveJson(PROPOSALS_KEY, store);
+        if (propText) propText.value = '';
+        if (propRationale) propRationale.value = '';
+        if (propConfirm) propConfirm.checked = false;
+        var payloadText = '[BCC Propozycja] ' + ctx.shortRef + ',' + num + ' (' + id + ', v' + revision + ') | Autor: ' + (sess.name || sess.displayName || 'Czytelnik') + ' | Brzmienie: „' + wording + '”' + (rationale ? ' | Uzasadnienie: ' + rationale : '');
+        if (navigator.clipboard) navigator.clipboard.writeText(payloadText).catch(function () {});
+        refreshVerseBadges();
+        renderVerseProposals(id);
+        if (propStatus) {
+          propStatus.textContent = 'Zapisano propozycję do kolejki moderacji L0 (i skopiowano do schowka). Publicznie pojawi się po zatwierdzeniu przez redakcję.';
+        }
+        trackBcc('bcc_proposal_draft', { book: ctx.bookId, chapter: ctx.chapter, verse: id });
       });
     }
     if (noteSave) {
@@ -925,7 +1139,7 @@
         }
         var startIdx = activeVerseEl ? verseEls.indexOf(activeVerseEl) : 0;
         speakFromIndex(startIdx >= 0 ? startIdx : 0);
-        trackBcc('bcc_listen_click', { method: 'webspeech', verse: activeVerseEl ? activeVerseEl.getAttribute('data-verse-id') : 'JHN.1.1' });
+        trackBcc('bcc_listen_click', { method: 'webspeech', verse: activeVerseEl ? activeVerseEl.getAttribute('data-verse-id') : (ctx.bookId + '.' + ctx.chapter + '.1') });
       });
     }
     if (pauseBtn) {
@@ -944,7 +1158,7 @@
         if (audioBar) audioBar.hidden = false;
         var idx = activeVerseEl ? verseEls.indexOf(activeVerseEl) : 0;
         speakFromIndex(idx >= 0 ? idx : 0);
-        trackBcc('bcc_listen_click', { method: 'webspeech_from_verse', verse: activeVerseEl ? activeVerseEl.getAttribute('data-verse-id') : 'JHN.1.1' });
+        trackBcc('bcc_listen_click', { method: 'webspeech_from_verse', verse: activeVerseEl ? activeVerseEl.getAttribute('data-verse-id') : (ctx.bookId + '.' + ctx.chapter + '.1') });
       });
     }
 
@@ -958,8 +1172,8 @@
             var num = activeVerseEl.getAttribute('data-verse-num');
             var txt = activeVerseEl.getAttribute('data-verse-text');
             missionTools.prepareShareLinks(
-              '„' + txt + '” — J 1,' + num + ' (BCC v' + revision + ', wersja robocza)',
-              'https://polskieradio.cc/biblia-christian-culture/jana/1/#w' + num
+              '„' + txt + '” — ' + ctx.shortRef + ',' + num + ' (BCC v' + revision + ', wersja robocza)',
+              'https://polskieradio.cc/biblia-christian-culture/' + ctx.slug + '/' + ctx.chapter + '/#w' + num
             );
             openModal('bccShareModal');
           });

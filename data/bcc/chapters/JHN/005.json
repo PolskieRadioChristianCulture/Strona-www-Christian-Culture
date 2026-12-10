@@ -1,0 +1,1179 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "JHN",
+  "slug": "jana",
+  "bookName": "Ewangelia według Jana",
+  "shortRef": "J 5",
+  "chapter": 5,
+  "expectedVerseCount": 47,
+  "edition": "bcc-pl",
+  "revision": "0.4.1",
+  "status": "draft",
+  "coverage": "complete",
+  "sourceEditionId": "sblgnt",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "approval": null,
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-10",
+  "editorialNotice": "Wersja robocza 0.4.1 — 10 grudnia 2026 r. Przekład bezpośredni z greckiego tekstu SBLGNT / STEPBible zgodnie z Konstytucją BCC v1.0. Oczekuje na decyzję i recenzję L0.",
+  "chapterTitle": "Rozdział piąty",
+  "verses": [
+    {
+      "id": "JHN.5.1",
+      "number": 1,
+      "text": "Po tych wydarzeniach odbywało się święto Judejczyków i Jezus udał się do Jerozolimy.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.1"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "pericope": "Uzdrowienie przy sadzawce Betesda",
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.5.2",
+      "number": 2,
+      "text": "W Jerozolimie przy Bramie Owczej znajduje się sadzawka, nazywana po hebrajsku Betzatha, mająca pięć krużganków.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.2"
+      ],
+      "variants": [
+        "variant.JHN.5.2.bethesda"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.3",
+      "number": 3,
+      "text": "Leżało w nich wielkie mnóstwo chorych: ślepych, chromych i sparaliżowanych, oczekujących na poruszenie wody.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.4",
+      "number": 4,
+      "text": "Anioł bowiem w pewnych odstępach czasu zstępował do sadzawki i poruszał wodę; kto więc pierwszy wszedł po poruszeniu wody, stawał się zdrowy, na jakąkolwiek cierpiałby chorobę.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.4"
+      ],
+      "variants": [
+        "variant.JHN.5.3b-4"
+      ],
+      "studyRefs": [
+        "study.jhn5.hueres_hugies"
+      ],
+      "reflectionRefs": [],
+      "footnoteRef": 1
+    },
+    {
+      "id": "JHN.5.5",
+      "number": 5,
+      "text": "Był tam pewien człowiek, który od trzydziestu ośmiu lat trwał w swojej słabości.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.6",
+      "number": 6,
+      "text": "Gdy Jezus zobaczył go leżącego i rozpoznał, że jest już w takim stanie od długiego czasu, pyta go: „Czy chcesz stać się zdrowy?”.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn5.hueres_hugies"
+      ],
+      "reflectionRefs": [
+        "refl.JHN.5.6-24"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.5.7",
+      "number": 7,
+      "text": "Chory odpowiedział Mu: „Panie, nie mam człowieka, który by wrzucił mnie do sadzawki, gdy woda zostanie poruszona; zanim sam dojdę, inny schodzi przede mną”.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.7"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.8",
+      "number": 8,
+      "text": "Jezus mówi do niego: „Wstań, weź swoje nosze i chodź!”.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.8"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.9",
+      "number": 9,
+      "text": "I natychmiast człowiek ten stał się zdrowy, wziął swoje nosze i chodził. A tego dnia był szabat.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn5.hueres_hugies"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.10",
+      "number": 10,
+      "text": "Mówili więc Judejczycy do uzdrowionego: „Jest szabat i nie wolno ci nosić swoich noszy”.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.10"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.11",
+      "number": 11,
+      "text": "Ten jednak odpowiedział im: „Ten, kto uczynił mnie zdrowym, powiedział do mnie: Weź swoje nosze i chodź”.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.11"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn5.hueres_hugies"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.12",
+      "number": 12,
+      "text": "Zapytali go więc: „Kim jest ten człowiek, który powiedział ci: Weź i chodź?”.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.12"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.13",
+      "number": 13,
+      "text": "Uzdrowiony zaś nie wiedział, kim On jest, ponieważ Jezus oddalił się w tłumie zgromadzonym w tym miejscu.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.13"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.14",
+      "number": 14,
+      "text": "Później Jezus spotyka go w świątyni i mówi do niego: „Oto stałeś się zdrowy. Już więcej nie grzesz, aby nie spotkało cię coś gorszego”.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.14"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn5.hueres_hugies"
+      ],
+      "reflectionRefs": [
+        "refl.JHN.5.6-24"
+      ]
+    },
+    {
+      "id": "JHN.5.15",
+      "number": 15,
+      "text": "Człowiek ten odszedł i oznajmił Judejczykom, że to Jezus uczynił go zdrowym.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.15"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn5.hueres_hugies"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.16",
+      "number": 16,
+      "text": "I dlatego Judejczycy zaczęli prześladować Jezusa i dążyli do tego, by Go zabić, ponieważ czynił te rzeczy w szabat.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.16"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "pericope": "Jedność działania Ojca i Syna",
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.5.17",
+      "number": 17,
+      "text": "Jezus zaś odpowiedział im: „Mój Ojciec aż dotąd działa i Ja działam”.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.17"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn5.ergazomai"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.18",
+      "number": 18,
+      "text": "Z tego powodu Judejczycy jeszcze usilniej dążyli do tego, by Go zabić — że nie tylko naruszał szabat, lecz także nazywał Boga swoim własnym Ojcem, czyniąc siebie równym Bogu.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.18"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.19",
+      "number": 19,
+      "text": "Wtedy Jezus odezwał się i mówił do nich: „Zaprawdę, zaprawdę, mówię wam: Syn niczego nie może czynić sam z siebie, jeśli nie widzi, że Ojciec to czyni. Cokolwiek bowiem On czyni, to samo podobnie czyni i Syn.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.19"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.20",
+      "number": 20,
+      "text": "Ojciec bowiem kocha Syna i pokazuje Mu wszystko, co sam czyni — i jeszcze większe dzieła od tych Mu pokaże, abyście wy się zadziwili.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.20"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.21",
+      "number": 21,
+      "text": "Jak bowiem Ojciec wskrzesza umarłych i przywraca im życie, tak i Syn przywraca życie tym, którym zechce.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.21"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.22",
+      "number": 22,
+      "text": "Ojciec bowiem nikogo nie sądzi, lecz cały sąd przekazał Synowi,",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.22"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.23",
+      "number": 23,
+      "text": "aby wszyscy czcili Syna tak, jak czczą Ojca. Kto nie czci Syna, nie czci Ojca, który Go posłał.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.23"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.24",
+      "number": 24,
+      "text": "Zaprawdę, zaprawdę, mówię wam: Kto słucha Mojego słowa i wierzy Temu, który Mnie posłał, ma życie wieczne i nie przychodzi na sąd, lecz przeszedł ze śmierci do życia.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.24"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.JHN.5.6-24"
+      ],
+      "pericope": "Słowo dające życie i zapowiedź sądu",
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.5.25",
+      "number": 25,
+      "text": "Zaprawdę, zaprawdę, mówię wam, że nadchodzi godzina — i już teraz jest — gdy umarli usłyszą głos Syna Boga, a ci, którzy usłyszą, będą żyli.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.25"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.26",
+      "number": 26,
+      "text": "Jak bowiem Ojciec ma życie w samym sobie, tak też dał Synowi mieć życie w samym sobie.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.26"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.27",
+      "number": 27,
+      "text": "I dał Mu władzę wykonywania sądu, ponieważ jest Synem Człowieczym.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.27"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.28",
+      "number": 28,
+      "text": "Nie dziwcie się temu, bo nadchodzi godzina, w której wszyscy będący w grobach usłyszą Jego głos",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.28"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.29",
+      "number": 29,
+      "text": "i wyjdą: ci, którzy czynili dobro — ku zmartwychwstaniu życia; ci zaś, którzy popełniali zło — ku zmartwychwstaniu sądu.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.29"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.30",
+      "number": 30,
+      "text": "Ja sam z siebie nie mogę nic czynić. Jak słyszę, tak sądzę, a Mój sąd jest sprawiedliwy, ponieważ nie szukam własnej woli, lecz woli Ojca, który Mnie posłał.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.30"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.31",
+      "number": 31,
+      "text": "Gdybym Ja sam świadczył o sobie, Moje świadectwo nie byłoby wiarygodne.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.31"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "pericope": "Cztery świadectwa o Synu",
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.5.32",
+      "number": 32,
+      "text": "Jest Ktoś inny, kto świadczy o Mnie, i wiem, że prawdziwe jest świadectwo, jakie o Mnie składa.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.32"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.33",
+      "number": 33,
+      "text": "Wy posłaliście do Jana, a on dał świadectwo prawdzie.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.33"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.34",
+      "number": 34,
+      "text": "Ja wprawdzie nie przyjmuję świadectwa od człowieka, lecz mówię to, abyście zostali zbawieni.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.34"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.35",
+      "number": 35,
+      "text": "On był lampą płonącą i świecącą, wy zaś chcieliście przez chwilę radować się w jego świetle.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.35"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.36",
+      "number": 36,
+      "text": "Ja jednak mam świadectwo większe niż Janowe: dzieła bowiem, które Ojciec dał Mi do wykonania, właśnie te dzieła, które czynię, świadczą o Mnie, że Ojciec Mnie posłał.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.36"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.37",
+      "number": 37,
+      "text": "Także Ojciec, który Mnie posłał — On sam zaświadczył o Mnie. Ani Jego głosu nigdy nie słyszeliście, ani Jego postaci nie widzieliście,",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.37"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.38",
+      "number": 38,
+      "text": "i nie macie Jego słowa trwającego w was, ponieważ Temu, kogo On posłał, wy nie wierzycie.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.38"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.39",
+      "number": 39,
+      "text": "Badacie Pisma, ponieważ sądzicie, że w nich macie życie wieczne — a to właśnie one świadczą o Mnie;",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.39"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn5.eraunate"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.40",
+      "number": 40,
+      "text": "i nie chcecie przyjść do Mnie, aby mieć życie.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.40"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.41",
+      "number": 41,
+      "text": "Nie przyjmuję chwały od ludzi,",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.41"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.42",
+      "number": 42,
+      "text": "lecz znam was dobrze i wiem, że nie macie w sobie miłości Boga.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.42"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.43",
+      "number": 43,
+      "text": "Ja przyszedłem w imieniu Mojego Ojca, a nie przyjmujecie Mnie; jeśli ktoś inny przyjdzie we własnym imieniu, tamtego przyjmiecie.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.43"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.44",
+      "number": 44,
+      "text": "Jakże możecie uwierzyć, skoro odbieracie chwałę jedni od drugich, a nie szukacie chwały pochodzącej od jedynego Boga?",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.44"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.45",
+      "number": 45,
+      "text": "Nie myślcie, że to Ja będę was oskarżał przed Ojcem; tym, który was oskarża, jest Mojżesz, w którym wy złożyliście nadzieję.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.45"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.46",
+      "number": 46,
+      "text": "Gdybyście bowiem wierzyli Mojżeszowi, wierzylibyście i Mnie — o Mnie bowiem on napisał.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.46"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.5.47",
+      "number": 47,
+      "text": "Jeśli jednak jego pismom nie wierzycie, to jakże uwierzycie Moim słowom?”.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.JHN.5.47"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.JHN.5.1",
+      "verseId": "JHN.5.1",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Μετὰ ταῦτα ἦν ἡ ἑορτὴ τῶν Ἰουδαίων, καὶ ἀνέβη ὁ Ἰησοῦς εἰς Ἱεροσόλυμα.",
+      "transliteration": "Meta tauta ēn hē he'ortē tōn Ioudaiōn kai anebē ho Iēsous eis Hi'erosoluma",
+      "literalGloss": "z/po ten być (rodzajnik) festival (rodzajnik) Żyd i/a wstępować (rodzajnik) Jezus do/ku Jerozolima",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.2",
+      "verseId": "JHN.5.2",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἔστιν δὲ ἐν τοῖς Ἱεροσολύμοις ἐπὶ τῇ προβατικῇ κολυμβήθρα, ἡ ἐπιλεγομένη Ἑβραϊστὶ Βηθζαθά, πέντε στοὰς ἔχουσα.",
+      "transliteration": "estin de en tois Hi'erosolumois epi tēa probatikēa kolumbēthra hē epilegomenē Hebraisti Bēthzatha pente stoas echousa",
+      "literalGloss": "być zaś/a w (rodzajnik) Jerozolima na/nad (rodzajnik) Sheep Gate pool (rodzajnik) to call in Aramaic Bethesda five portico mieć",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.3",
+      "verseId": "JHN.5.3",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐν ταύταις κατέκειτο πλῆθος πολὺ τῶν ἀσθενούντων, τυφλῶν, χωλῶν, ξηρῶν ἐκδεχομένων τὴν τοῦ ὕδατος κίνησιν.",
+      "transliteration": "en tautais katekeito plēthos polu tōn asthenountōn tuphlōn chōlōn xērōn ekdechomenōn tēn tou hudatos kinēsin",
+      "literalGloss": "w ten to recline multitude wiele/wielki (rodzajnik) chorować/słabnąć blind lame dried up to wait for (rodzajnik) (rodzajnik) woda motion",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.4",
+      "verseId": "JHN.5.4",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἄγγελος γὰρ κατὰ καιρὸν κατέβαινεν ἐν τῇ κολυμβήθρᾳ, καὶ ἐτάρασσε τὸ ὕδωρ· ὁ οὖν πρῶτος ἐμβὰς μετὰ τὴν ταραχὴν τοῦ ὕδατος, ὑγιὴς ἐγίνετο, ᾧ δήποτε κατειχετο νοσήματι.¶",
+      "transliteration": "angelos gar kata kairon katebainen en tēa kolumbēthra kai etarasse to hudōr ho oun prōtos embas meta tēn tarachēn tou hudatos hugiēs egineto hō dēpote kateicheto nosēmati",
+      "literalGloss": "anioł/posłaniec bowiem według/przeciw czas (właściwy) zstępować w (rodzajnik) pool i/a to trouble (rodzajnik) woda (rodzajnik) więc pierwszy to get into z/po (rodzajnik) disturbance (rodzajnik) woda healthy stać się który whatever to hold back disease",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.5",
+      "verseId": "JHN.5.5",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἦν δέ τις ἄνθρωπος ἐκεῖ τριάκοντα καὶ ὀκτὼ ἔτη ἔχων ἐν τῇ ἀσθενείᾳ αὐτοῦ.",
+      "transliteration": "Ēn de tis anthrōpos ekei triakonta kai oktō etē echōn en tēa astheneia autou",
+      "literalGloss": "być zaś/a ktoś/pewien człowiek tam thirty i/a eight rok mieć w (rodzajnik) weakness on/ona/to",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.6",
+      "verseId": "JHN.5.6",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "τοῦτον ἰδὼν ὁ Ἰησοῦς κατακείμενον, καὶ γνοὺς ὅτι πολὺν ἤδη χρόνον ἔχει, λέγει αὐτῷ· θέλεις ὑγιὴς γενέσθαι;",
+      "transliteration": "touton idōn ho Iēsous katakeimenon kai gnous hoti polun ēdē chronon echei legei autō theleis hugiēs genesthai",
+      "literalGloss": "ten wiedzieć/ujrzeć (rodzajnik) Jezus to recline i/a poznać/wiedzieć że/bo wiele/wielki już czas mieć mówić on/ona/to chcieć healthy stać się",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.7",
+      "verseId": "JHN.5.7",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἀπεκρίθη αὐτῷ ὁ ἀσθενῶν· κύριε, ἄνθρωπον οὐκ ἔχω ἵνα ὅταν ταραχθῇ τὸ ὕδωρ βάλῃ με εἰς τὴν κολυμβήθραν· ἐν ᾧ δὲ ἔρχομαι ἐγώ, ἄλλος πρὸ ἐμοῦ καταβαίνει.",
+      "transliteration": "apekrithē autō ho asthenōn kurie anthrōpon ouk echō ina hotan tarachthēa to hudōr balē me eis tēn kolumbēthran en hō de erchomai egō allos pro emou katabainei",
+      "literalGloss": "odpowiadać on/ona/to (rodzajnik) chorować/słabnąć Pan człowiek nie mieć aby gdy to trouble (rodzajnik) woda rzucać mnie do/ku (rodzajnik) pool w który zaś/a przychodzić ja another przed ja zstępować",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.8",
+      "verseId": "JHN.5.8",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "λέγει αὐτῷ ὁ Ἰησοῦς· ἔγειρε, ἆρον τὸν κράβαττόν σου καὶ περιπάτει.",
+      "transliteration": "legei autō ho Iēsous egeire aron ton krabatton sou kai peripatei",
+      "literalGloss": "mówić on/ona/to (rodzajnik) Jezus wzbudzić/powstać podnieść/zabrać (rodzajnik) bed ty i/a chodzić",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.9",
+      "verseId": "JHN.5.9",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ εὐθέως ἐγένετο ὑγιὴς ὁ ἄνθρωπος καὶ ἦρεν τὸν κράβαττον αὐτοῦ καὶ περιεπάτει· ἦν δὲ σάββατον ἐν ἐκείνῃ τῇ ἡμέρᾳ.",
+      "transliteration": "kai eutheōs egeneto hugiēs ho anthrōpos kai ēren ton krabatton autou kai periepatei ēn de sabbaton en ekeinē tēa hēmera",
+      "literalGloss": "i/a natychmiast stać się healthy (rodzajnik) człowiek i/a podnieść/zabrać (rodzajnik) bed on/ona/to i/a chodzić być zaś/a szabat w tamten (rodzajnik) dzień",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.10",
+      "verseId": "JHN.5.10",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἔλεγον οὖν οἱ Ἰουδαῖοι τῷ τεθεραπευμένῳ· σάββατόν ἐστιν, καὶ οὐκ ἔξεστίν σοι ἆραι τὸν κράβαττόν σου.¶",
+      "transliteration": "elegon oun hoi Ioudaioi tō tetherapeumenō sabbaton estin kai ouk exestin soi arai ton krabatton sou",
+      "literalGloss": "mówić więc (rodzajnik) Żyd (rodzajnik) uzdrawiać szabat być i/a nie it is permitted ty podnieść/zabrać (rodzajnik) bed ty",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.11",
+      "verseId": "JHN.5.11",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ὁ δὲ ἀπεκρίθη αὐτοῖς· ὁ ποιήσας με ὑγιῆ, ἐκεῖνός μοι εἶπεν· ἆρον τὸν κράβαττόν σου καὶ περιπάτει.",
+      "transliteration": "Ho de apekrithē autois ho poiēsas me hugiē ekeinos moi eipen aron ton krabatton sou kai peripatei",
+      "literalGloss": "(rodzajnik) zaś/a odpowiadać on/ona/to (rodzajnik) czynić mnie healthy tamten mnie rzec podnieść/zabrać (rodzajnik) bed ty i/a chodzić",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.12",
+      "verseId": "JHN.5.12",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἠρώτησαν οὖν αὐτόν· τίς ἐστιν ὁ ἄνθρωπος ὁ εἰπών σοι· ἆρον τὸν κράββατον σου καὶ περιπάτει;",
+      "transliteration": "ērōtēsan oun auton tis estin ho anthrōpos ho eipōn soi aron ton krabbaton sou kai peripatei",
+      "literalGloss": "pytać/prosić więc on/ona/to kto?/co? być (rodzajnik) człowiek (rodzajnik) rzec ty podnieść/zabrać (rodzajnik) bed ty i/a chodzić",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.13",
+      "verseId": "JHN.5.13",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὁ δὲ ἰαθεὶς οὐκ ᾔδει τίς ἐστιν· ὁ γὰρ Ἰησοῦς ἐξένευσεν ὄχλου ὄντος ἐν τῷ τόπῳ.¶",
+      "transliteration": "ho de iatheis ouk ēdei tis estin ho gar Iēsous exeneusen ochlou ontos en tō topō",
+      "literalGloss": "(rodzajnik) zaś/a to heal nie wiedzieć/ujrzeć kto?/co? być (rodzajnik) bowiem Jezus to withdraw tłum być w (rodzajnik) miejsce",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.14",
+      "verseId": "JHN.5.14",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "μετὰ ταῦτα εὑρίσκει αὐτὸν ὁ Ἰησοῦς ἐν τῷ ἱερῷ καὶ εἶπεν αὐτῷ· ἴδε ὑγιὴς γέγονας· μηκέτι ἁμάρτανε ἵνα μὴ χεῖρόν σοί τι γένηται.",
+      "transliteration": "meta tauta heuriskei auton ho Iēsous en tō hi'erō kai eipen autō ide hugiēs gegonas mēketi hamartane ina mē cheiron soi ti genētai",
+      "literalGloss": "z/po ten znaleźć on/ona/to (rodzajnik) Jezus w (rodzajnik) świątynia i/a rzec on/ona/to oto healthy stać się never again to sin aby nie worse than ty ktoś/pewien stać się",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.15",
+      "verseId": "JHN.5.15",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἀπῆλθεν ὁ ἄνθρωπος καὶ ἀνήγγειλεν τοῖς Ἰουδαίοις ὅτι Ἰησοῦς ἐστιν ὁ ποιήσας αὐτὸν ὑγιῆ.",
+      "transliteration": "apēlthen ho anthrōpos kai anēngeilen tois Ioudaiois hoti Iēsous estin ho poiēsas auton hugiē",
+      "literalGloss": "odejść (rodzajnik) człowiek i/a to report (rodzajnik) Żyd że/bo Jezus być (rodzajnik) czynić on/ona/to healthy",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.16",
+      "verseId": "JHN.5.16",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ διὰ τοῦτο ἐδίωκον οἱ Ἰουδαῖοι τὸν Ἰησοῦν καὶ ἐζήτουν αὐτὸν ἀποκτεῖναι, ὅτι ταῦτα ἐποίει ἐν σαββάτῳ.¶",
+      "transliteration": "kai dia touto ediōkon hoi Ioudaioi ton Iēsoun kai ezētoun auton apokteinai hoti tauta epoiei en sabbatō",
+      "literalGloss": "i/a przez ten ścigać/dążyć (rodzajnik) Żyd (rodzajnik) Jezus i/a szukać on/ona/to to kill że/bo ten czynić w szabat",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.17",
+      "verseId": "JHN.5.17",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ὁ δὲ Ἰησοῦς ἀπεκρίνατο αὐτοῖς· ὁ πατήρ μου ἕως ἄρτι ἐργάζεται, κἀγὼ ἐργάζομαι.",
+      "transliteration": "Ho de Iēsous apekrinato autois ho patēr mou he'ōs arti ergazetai kagō ergazomai",
+      "literalGloss": "(rodzajnik) zaś/a Jezus odpowiadać on/ona/to (rodzajnik) ojciec mnie aż do teraz to work ja to work",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.18",
+      "verseId": "JHN.5.18",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "διὰ τοῦτο οὖν μᾶλλον ἐζήτουν αὐτὸν οἱ Ἰουδαῖοι ἀποκτεῖναι, ὅτι οὐ μόνον ἔλυεν τὸ σάββατον, ἀλλὰ καὶ πατέρα ἴδιον ἔλεγεν τὸν θεὸν ἴσον ἑαυτὸν ποιῶν τῷ θεῷ.",
+      "transliteration": "dia touto oun mallon ezētoun auton hoi Ioudaioi apokteinai hoti ou monon eluen to sabbaton alla kai patera idion elegen ton theon ison he'auton poiōn tō theō",
+      "literalGloss": "przez ten więc bardziej szukać on/ona/to (rodzajnik) Żyd to kill że/bo nie sam rozwiązać (rodzajnik) szabat lecz/ale i/a ojciec własny mówić (rodzajnik) Bóg equal siebie czynić (rodzajnik) Bóg",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.19",
+      "verseId": "JHN.5.19",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἀπεκρίνατο οὖν ὁ Ἰησοῦς καὶ ἔλεγεν αὐτοῖς· ἀμὴν ἀμὴν λέγω ὑμῖν· οὐ δύναται ὁ υἱὸς ποιεῖν ἀφ᾽ ἑαυτοῦ οὐδέν, ἐὰν μή τι βλέπῃ τὸν πατέρα ποιοῦντα. ἃ γὰρ ἂν ἐκεῖνος ποιῇ, ταῦτα καὶ ὁ υἱὸς ὁμοίως ποιεῖ.",
+      "transliteration": "apekrinato oun ho Iēsous kai elegen autois amēn amēn legō humin ou dunatai ho huios poiein aph᾽ he'autou ouden ean mē ti blepē ton patera poiounta ha gar an ekeinos poiēa tauta kai ho huios homoiōs poiei",
+      "literalGloss": "odpowiadać więc (rodzajnik) Jezus i/a mówić on/ona/to amen amen mówić ty nie móc (rodzajnik) syn czynić od/z siebie nikt jeśli nie ktoś/pewien widzieć/patrzeć (rodzajnik) ojciec czynić który bowiem -by (partykuła) tamten czynić ten i/a (rodzajnik) syn similarly czynić",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.20",
+      "verseId": "JHN.5.20",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὁ γὰρ πατὴρ φιλεῖ τὸν υἱὸν καὶ πάντα δείκνυσιν αὐτῷ ἃ αὐτὸς ποιεῖ, καὶ μείζονα τούτων δείξει αὐτῷ ἔργα ἵνα ὑμεῖς θαυμάζητε.",
+      "transliteration": "ho gar patēr philei ton huion kai panta deiknusin autō ha autos poiei kai meizona toutōn deixei autō erga ina humeis thaumazēte",
+      "literalGloss": "(rodzajnik) bowiem ojciec kochać (rodzajnik) syn i/a każdy/wszystek pokazać on/ona/to który on/ona/to czynić i/a wielki ten pokazać on/ona/to dzieło/uczynek aby ty to marvel",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.21",
+      "verseId": "JHN.5.21",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὥσπερ γὰρ ὁ πατὴρ ἐγείρει τοὺς νεκροὺς καὶ ζῳοποιεῖ, οὕτως καὶ ὁ υἱὸς οὓς θέλει ζῳοποιεῖ.",
+      "transliteration": "hōsper gar ho patēr egeirei tous nekrous kai zōopoiei houtōs kai ho huios hous thelei zōopoiei",
+      "literalGloss": "jak właśnie bowiem (rodzajnik) ojciec wzbudzić/powstać (rodzajnik) umarły i/a to make alive tak i/a (rodzajnik) syn który chcieć to make alive",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.22",
+      "verseId": "JHN.5.22",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "οὐδὲ γὰρ ὁ πατὴρ κρίνει οὐδένα, ἀλλὰ τὴν κρίσιν πᾶσαν δέδωκεν τῷ υἱῷ,",
+      "transliteration": "oude gar ho patēr krinei oudena alla tēn krisin pasan dedōken tō huiō",
+      "literalGloss": "ani bowiem (rodzajnik) ojciec sądzić nikt lecz/ale (rodzajnik) sąd każdy/wszystek dawać (rodzajnik) syn",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.23",
+      "verseId": "JHN.5.23",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἵνα πάντες τιμῶσιν τὸν υἱὸν καθὼς τιμῶσιν τὸν πατέρα. ὁ μὴ τιμῶν τὸν υἱὸν οὐ τιμᾷ τὸν πατέρα τὸν πέμψαντα αὐτόν.¶",
+      "transliteration": "ina pantes timōsin ton huion kathōs timōsin ton patera ho mē timōn ton huion ou tima ton patera ton pempsanta auton",
+      "literalGloss": "aby każdy/wszystek to honor (rodzajnik) syn jak to honor (rodzajnik) ojciec (rodzajnik) nie to honor (rodzajnik) syn nie to honor (rodzajnik) ojciec (rodzajnik) posłać on/ona/to",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.24",
+      "verseId": "JHN.5.24",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἀμὴν ἀμὴν λέγω ὑμῖν ὅτι ὁ τὸν λόγον μου ἀκούων καὶ πιστεύων τῷ πέμψαντί με ἔχει ζωὴν αἰώνιον καὶ εἰς κρίσιν οὐκ ἔρχεται, ἀλλὰ μεταβέβηκεν ἐκ τοῦ θανάτου εἰς τὴν ζωήν.¶",
+      "transliteration": "Amēn amēn legō humin hoti ho ton logon mou akouōn kai pisteuōn tō pempsanti me echei zōēn aiōnion kai eis krisin ouk erchetai alla metabebēken ek tou thanatou eis tēn zōēn",
+      "literalGloss": "amen amen mówić ty że/bo (rodzajnik) (rodzajnik) Słowo/słowo mnie słuchać/słyszeć i/a wierzyć (rodzajnik) posłać mnie mieć życie wieczny i/a do/ku sąd nie przychodzić lecz/ale to depart z/od (rodzajnik) śmierć do/ku (rodzajnik) życie",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.25",
+      "verseId": "JHN.5.25",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἀμὴν ἀμὴν λέγω ὑμῖν ὅτι ἔρχεται ὥρα καὶ νῦν ἐστιν ὅτε οἱ νεκροὶ ἀκούσουσιν τῆς φωνῆς τοῦ υἱοῦ τοῦ θεοῦ καὶ οἱ ἀκούσαντες ζήσουσιν.¶",
+      "transliteration": "Amēn amēn legō humin hoti erchetai hōra kai nun estin hote hoi nekroi akousousin tēs phōnēs tou huiou tou theou kai hoi akousantes zēsousin",
+      "literalGloss": "amen amen mówić ty że/bo przychodzić godzina i/a teraz być gdy (rodzajnik) umarły słuchać/słyszeć (rodzajnik) głos (rodzajnik) syn (rodzajnik) Bóg i/a (rodzajnik) słuchać/słyszeć żyć",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.26",
+      "verseId": "JHN.5.26",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ὥσπερ γὰρ ὁ πατὴρ ἔχει ζωὴν ἐν ἑαυτῷ, οὕτως καὶ τῷ υἱῷ ἔδωκεν ζωὴν ἔχειν ἐν ἑαυτῷ,",
+      "transliteration": "Hōsper gar ho patēr echei zōēn en he'autō houtōs kai tō huiō edōken zōēn echein en he'autō",
+      "literalGloss": "jak właśnie bowiem (rodzajnik) ojciec mieć życie w siebie tak i/a (rodzajnik) syn dawać życie mieć w siebie",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.27",
+      "verseId": "JHN.5.27",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ ἐξουσίαν ἔδωκεν αὐτῷ καὶ κρίσιν ποιεῖν, ὅτι υἱὸς ἀνθρώπου ἐστίν.¶",
+      "transliteration": "kai exousian edōken autō kai krisin poiein hoti huios anthrōpou estin",
+      "literalGloss": "i/a władza dawać on/ona/to i/a sąd czynić że/bo syn człowiek być",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.28",
+      "verseId": "JHN.5.28",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Μὴ θαυμάζετε τοῦτο, ὅτι ἔρχεται ὥρα ἐν ᾗ πάντες οἱ ἐν τοῖς μνημείοις ἀκούσουσιν τῆς φωνῆς αὐτοῦ",
+      "transliteration": "Mē thaumazete touto hoti erchetai hōra en hē pantes hoi en tois mnēmeiois akousousin tēs phōnēs autou",
+      "literalGloss": "nie to marvel ten że/bo przychodzić godzina w który każdy/wszystek (rodzajnik) w (rodzajnik) grób słuchać/słyszeć (rodzajnik) głos on/ona/to",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.29",
+      "verseId": "JHN.5.29",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ ἐκπορεύσονται, οἱ τὰ ἀγαθὰ ποιήσαντες εἰς ἀνάστασιν ζωῆς, οἱ δὲ τὰ φαῦλα πράξαντες εἰς ἀνάστασιν κρίσεως.",
+      "transliteration": "kai ekporeusontai hoi ta agatha poiēsantes eis anastasin zōēs hoi de ta phaula praxantes eis anastasin kriseōs",
+      "literalGloss": "i/a wychodzić (rodzajnik) (rodzajnik) dobry czynić do/ku zmartwychwstanie życie (rodzajnik) zaś/a (rodzajnik) zło to do do/ku zmartwychwstanie sąd",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.30",
+      "verseId": "JHN.5.30",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "οὐ δύναμαι ἐγὼ ποιεῖν ἀπ᾽ ἐμαυτοῦ οὐδέν· καθὼς ἀκούω κρίνω, καὶ ἡ κρίσις ἡ ἐμὴ δικαία ἐστίν, ὅτι οὐ ζητῶ τὸ θέλημα τὸ ἐμὸν ἀλλὰ τὸ θέλημα τοῦ πέμψαντός με πατρός.¶",
+      "transliteration": "ou dunamai egō poiein ap᾽ emautou ouden kathōs akouō krinō kai hē krisis hē emē dikaia estin hoti ou zētō to thelēma to emon alla to thelēma tou pempsantos me patros",
+      "literalGloss": "nie móc ja czynić od/z ja nikt jak słuchać/słyszeć sądzić i/a (rodzajnik) sąd (rodzajnik) ja sprawiedliwy być że/bo nie szukać (rodzajnik) wola (rodzajnik) ja lecz/ale (rodzajnik) wola (rodzajnik) posłać mnie ojciec",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.31",
+      "verseId": "JHN.5.31",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἐὰν ἐγὼ μαρτυρῶ περὶ ἐμαυτοῦ, ἡ μαρτυρία μου οὐκ ἔστιν ἀληθής·",
+      "transliteration": "Ean egō marturō peri emautou hē marturia mou ouk estin alēthēs",
+      "literalGloss": "jeśli ja świadczyć o/około ja (rodzajnik) świadectwo mnie nie być true",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.32",
+      "verseId": "JHN.5.32",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἄλλος ἐστὶν ὁ μαρτυρῶν περὶ ἐμοῦ, καὶ οἶδα ὅτι ἀληθής ἐστιν ἡ μαρτυρία ἣν μαρτυρεῖ περὶ ἐμοῦ.¶",
+      "transliteration": "allos estin ho marturōn peri emou kai oida hoti alēthēs estin hē marturia hēn marturei peri emou",
+      "literalGloss": "another być (rodzajnik) świadczyć o/około ja i/a wiedzieć że/bo true być (rodzajnik) świadectwo który świadczyć o/około ja",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.33",
+      "verseId": "JHN.5.33",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὑμεῖς ἀπεστάλκατε πρὸς Ἰωάννην, καὶ μεμαρτύρηκεν τῇ ἀληθείᾳ·",
+      "transliteration": "humeis apestalkate pros Iōannēn kai memarturēken tēa alētheia",
+      "literalGloss": "ty posyłać do/u/z Jan i/a świadczyć (rodzajnik) prawda",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.34",
+      "verseId": "JHN.5.34",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐγὼ δὲ οὐ παρὰ ἀνθρώπου τὴν μαρτυρίαν λαμβάνω ἀλλὰ ταῦτα λέγω ἵνα ὑμεῖς σωθῆτε.",
+      "transliteration": "egō de ou para anthrōpou tēn marturian lambanō alla tauta legō ina humeis sōthēte",
+      "literalGloss": "ja zaś/a nie od/u/obok człowiek (rodzajnik) świadectwo brać lecz/ale ten mówić aby ty zbawić",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.35",
+      "verseId": "JHN.5.35",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐκεῖνος ἦν ὁ λύχνος ὁ καιόμενος καὶ φαίνων, ὑμεῖς δὲ ἠθελήσατε ἀγαλλιαθῆναι πρὸς ὥραν ἐν τῷ φωτὶ αὐτοῦ.",
+      "transliteration": "ekeinos ēn ho luchnos ho kaiomenos kai phainōn humeis de ēthelēsate agalliathēnai pros hōran en tō phōti autou",
+      "literalGloss": "tamten być (rodzajnik) lamp (rodzajnik) to kindle i/a świecić ty zaś/a chcieć to rejoice do/u/z godzina w (rodzajnik) światło on/ona/to",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.36",
+      "verseId": "JHN.5.36",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐγὼ δὲ ἔχω τὴν μαρτυρίαν μείζω τοῦ Ἰωάννου· τὰ γὰρ ἔργα ἃ δέδωκέν μοι ὁ πατὴρ ἵνα τελειώσω αὐτά, αὐτὰ τὰ ἔργα ἃ ἐγὼ ποιῶ, μαρτυρεῖ περὶ ἐμοῦ ὅτι ὁ πατήρ με ἀπέσταλκεν.",
+      "transliteration": "egō de echō tēn marturian meizō tou Iōannou ta gar erga ha dedōken moi ho patēr ina teleiōsō auta auta ta erga ha egō poiō marturei peri emou hoti ho patēr me apestalken",
+      "literalGloss": "ja zaś/a mieć (rodzajnik) świadectwo wielki (rodzajnik) Jan (rodzajnik) bowiem dzieło/uczynek który dawać mnie (rodzajnik) ojciec aby udoskonalić on/ona/to on/ona/to (rodzajnik) dzieło/uczynek który ja czynić świadczyć o/około ja że/bo (rodzajnik) ojciec mnie posyłać",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.37",
+      "verseId": "JHN.5.37",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ ὁ πέμψας με πατὴρ ἐκεῖνος μεμαρτύρηκεν περὶ ἐμοῦ· οὔτε φωνὴν αὐτοῦ πώποτε ἀκηκόατε, οὔτε εἶδος αὐτοῦ ἑωράκατε,",
+      "transliteration": "kai ho pempsas me patēr ekeinos memarturēken peri emou oute phōnēn autou pōpote akēkoate oute eidos autou he'ōrakate",
+      "literalGloss": "i/a (rodzajnik) posłać mnie ojciec tamten świadczyć o/około ja ani głos on/ona/to kiedykolwiek / nigdy słuchać/słyszeć ani appearance on/ona/to widzieć",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.38",
+      "verseId": "JHN.5.38",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ τὸν λόγον αὐτοῦ οὐκ ἔχετε ἐν ὑμῖν μένοντα, ὅτι ὃν ἀπέστειλεν ἐκεῖνος, τούτῳ ὑμεῖς οὐ πιστεύετε.¶",
+      "transliteration": "kai ton logon autou ouk echete en humin menonta hoti hon apesteilen ekeinos toutō humeis ou pisteuete",
+      "literalGloss": "i/a (rodzajnik) Słowo/słowo on/ona/to nie mieć w ty pozostawać/trwać że/bo który posyłać tamten ten ty nie wierzyć",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.39",
+      "verseId": "JHN.5.39",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐραυνᾶτε τὰς γραφάς, ὅτι ὑμεῖς δοκεῖτε ἐν αὐταῖς ζωὴν αἰώνιον ἔχειν· καὶ ἐκεῖναί εἰσιν αἱ μαρτυροῦσαι περὶ ἐμοῦ,",
+      "transliteration": "eraunate tas graphas hoti humeis dokeite en autais zōēn aiōnion echein kai ekeinai eisin hai marturousai peri emou",
+      "literalGloss": "to look for (rodzajnik) Pismo że/bo ty sądzić/wydawać się w on/ona/to życie wieczny mieć i/a tamten być (rodzajnik) świadczyć o/około ja",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.40",
+      "verseId": "JHN.5.40",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ οὐ θέλετε ἐλθεῖν πρός με ἵνα ζωὴν ἔχητε.",
+      "transliteration": "kai ou thelete elthein pros me ina zōēn echēte",
+      "literalGloss": "i/a nie chcieć przychodzić do/u/z mnie aby życie mieć",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.41",
+      "verseId": "JHN.5.41",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "δόξαν παρὰ ἀνθρώπων οὐ λαμβάνω·",
+      "transliteration": "doxan para anthrōpōn ou lambanō",
+      "literalGloss": "chwała od/u/obok człowiek nie brać",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.42",
+      "verseId": "JHN.5.42",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἀλλ᾽ ἔγνωκα ὑμᾶς ὅτι τὴν ἀγάπην τοῦ θεοῦ οὐκ ἔχετε ἐν ἑαυτοῖς.¶",
+      "transliteration": "all᾽ egnōka humas hoti tēn agapēn tou theou ouk echete en he'autois",
+      "literalGloss": "lecz/ale poznać/wiedzieć ty że/bo (rodzajnik) miłość (rodzajnik) Bóg nie mieć w siebie",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.43",
+      "verseId": "JHN.5.43",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἐγὼ ἐλήλυθα ἐν τῷ ὀνόματι τοῦ πατρός μου, καὶ οὐ λαμβάνετέ με· ἐὰν ἄλλος ἔλθῃ ἐν τῷ ὀνόματι τῷ ἰδίῳ, ἐκεῖνον λήμψεσθε.¶",
+      "transliteration": "Egō elēlutha en tō onomati tou patros mou kai ou lambanete me ean allos elthē en tō onomati tō idiō ekeinon lēmpsesthe",
+      "literalGloss": "ja przychodzić w (rodzajnik) imię (rodzajnik) ojciec mnie i/a nie brać mnie jeśli another przychodzić w (rodzajnik) imię (rodzajnik) własny tamten brać",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.44",
+      "verseId": "JHN.5.44",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Πῶς δύνασθε ὑμεῖς πιστεῦσαι δόξαν παρὰ ἀλλήλων λαμβάνοντες καὶ τὴν δόξαν τὴν παρὰ τοῦ μόνου θεοῦ οὐ ζητεῖτε;¶",
+      "transliteration": "Pōs dunasthe humeis pisteusai doxan para allēlōn lambanontes kai tēn doxan tēn para tou monou theou ou zēteite",
+      "literalGloss": "jak? móc ty wierzyć chwała od/u/obok nawzajem brać i/a (rodzajnik) chwała (rodzajnik) od/u/obok (rodzajnik) sam Bóg nie szukać",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.45",
+      "verseId": "JHN.5.45",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Μὴ δοκεῖτε ὅτι ἐγὼ κατηγορήσω ὑμῶν πρὸς τὸν πατέρα· ἔστιν ὁ κατηγορῶν ὑμῶν Μωϋσῆς εἰς ὃν ὑμεῖς ἠλπίκατε.",
+      "transliteration": "Mē dokeite hoti egō katēgorēsō humōn pros ton patera estin ho katēgorōn humōn Mōusēs eis hon humeis ēlpikate",
+      "literalGloss": "nie sądzić/wydawać się że/bo ja oskarżać ty do/u/z (rodzajnik) ojciec być (rodzajnik) oskarżać ty Mojżesz do/ku który ty mieć nadzieję",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.46",
+      "verseId": "JHN.5.46",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "εἰ γὰρ ἐπιστεύετε Μωϋσεῖ, ἐπιστεύετε ἂν ἐμοί· περὶ γὰρ ἐμοῦ ἐκεῖνος ἔγραψεν.",
+      "transliteration": "ei gar episteuete Mōusei episteuete an emoi peri gar emou ekeinos egrapsen",
+      "literalGloss": "jeśli bowiem wierzyć Mojżesz wierzyć -by (partykuła) ja o/około bowiem ja tamten pisać",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    },
+    {
+      "id": "original.JHN.5.47",
+      "verseId": "JHN.5.47",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "εἰ δὲ τοῖς ἐκείνου γράμμασιν οὐ πιστεύετε, πῶς τοῖς ἐμοῖς ῥήμασιν πιστεύσετε;¶",
+      "transliteration": "ei de tois ekeinou grammasin ou pisteuete pōs tois emois rhēmasin pisteusete",
+      "literalGloss": "jeśli zaś/a (rodzajnik) tamten something written nie wierzyć jak? (rodzajnik) ja słowo/wypowiedź wierzyć",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.jhn5.hueres_hugies",
+      "term": "ὑγιής (hygiḗs)",
+      "verseRefs": [
+        "JHN.5.4",
+        "JHN.5.6",
+        "JHN.5.9",
+        "JHN.5.11",
+        "JHN.5.14",
+        "JHN.5.15"
+      ],
+      "status": "zweryfikowane (oczekuje na L0)",
+      "summary": "Cały, zdrów, w pełni sprawny — wielokrotne powtórzenie tego słowa podkreśla całkowitą odbudowę człowieka po trzydziestu ośmiu latach niemocy."
+    },
+    {
+      "id": "study.jhn5.ergazomai",
+      "term": "ἐργάζομαι (ergázomai)",
+      "verseRefs": [
+        "JHN.5.17"
+      ],
+      "status": "zweryfikowane (oczekuje na L0)",
+      "summary": "„Ojciec aż dotąd działa i Ja działam” — czas teraźniejszy ciągły wskazuje na nieustanną troskę i podtrzymywanie stworzenia przez Boga także w szabat."
+    },
+    {
+      "id": "study.jhn5.eraunate",
+      "term": "ἐραυνᾶτε (eraunāte)",
+      "verseRefs": [
+        "JHN.5.39"
+      ],
+      "status": "zweryfikowane (oczekuje na L0)",
+      "summary": "Forma czasownika może oznaczać zarówno tryb oznajmujący („Badacie Pisma”), jak i rozkazujący („Badajcie Pisma”); kontekst (wskazanie na rozbieżność między badaniem liter a niechęcią przyjścia do Jezusa w w. 40) przemawia za trybem oznajmującym."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.JHN.5.2.bethesda",
+      "verseId": "JHN.5.2",
+      "title": "Nazwa sadzawki w w. 2: „Betzatha” (Βηθζαθά) vs „Bethesda” (Βηθεσδά)",
+      "note": "Kodeks Synajski i SBLGNT czytają „Bethzatha” (lub „Bethsaida” w części tradycji), podczas gdy większość późniejszych rękopisów (TR) podaje „Bethesda” („Dom Miłosierdzia”)."
+    },
+    {
+      "id": "variant.JHN.5.3b-4",
+      "verseId": "JHN.5.4",
+      "title": "Wiersz 4 („Anioł zstępował do sadzawki...”)",
+      "note": "Pominięty w najstarszych świadectwach aleksandryjskich (P66, P75, א, B, SBLGNT); obecny w tradycji bizantyjskiej i Textus Receptus. Przekład podaje tekst z zachowaniem tradycyjnej numeracji i wyraźnym przypisem."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.JHN.5.6-24",
+      "verseRange": "6–24",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Jak odpowiadam na pytanie Jezusa: „Czy chcesz stać się zdrowy?”",
+      "guidance": "Po 38 latach czekania człowiek przy sadzawce patrzył tylko na brak pomocy ze strony ludzi. Jezus kieruje jego wzrok na siebie samego — Ten, kto słucha Jego Słowa i ufa Ojcu, już dziś przechodzi ze śmierci do życia.",
+      "prayerFocus": "Panie Jezu, podnieś mnie ze wszystkiego, co paraliżuje moje serce. Chcę słuchać Twojego Słowa, przyjąć życie od Ojca i już więcej nie wracać do dawnych dróg."
+    }
+  ],
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "Uzdrowienie przy sadzawce Betesda"
+    },
+    {
+      "verseNumber": 16,
+      "title": "Jedność działania Ojca i Syna"
+    },
+    {
+      "verseNumber": 24,
+      "title": "Słowo dające życie i zapowiedź sądu"
+    },
+    {
+      "verseNumber": 31,
+      "title": "Cztery świadectwa o Synu"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "JHN.5.4",
+      "text": "Końcówka w. 3 („czekających na poruszenie wody”) oraz cały w. 4 nie występują w najstarszych rękopisach (m.in. P66, P75, Kodeks Synajski, Watykański, SBLGNT). Zawierają je późniejsze manuskrypty oraz Textus Receptus."
+    }
+  ]
+}

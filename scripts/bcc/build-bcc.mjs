@@ -76,8 +76,8 @@ function renderHead({ title, description, canonicalPath, robots, jsonLd }) {
 ${GA4_SNIPPET}
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
-  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261209_7" />
-  <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261209_7"></script>
+  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261210_1" />
+  <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261210_1"></script>
 </head>`;
 }
 
@@ -144,9 +144,14 @@ function renderPlannedCatalogDisclosure(booksCatalog) {
       </details>`;
 }
 
-function renderBookDrawer({ booksCatalog }) {
+function renderBookDrawer({ booksCatalog, jhnChapters = [] }) {
+  const maxReady = jhnChapters.length ? Math.max(...jhnChapters.map((c) => c.chapter)) : 1;
+  const readyRows = jhnChapters.map((c) => `      <a class="bcc-toc-row" href="/biblia-christian-culture/jana/${c.chapter}/">
+        <strong>Ewangelia według Jana — ${esc(c.chapterTitle || `Rozdział ${c.chapter}`)}</strong>
+        <span class="bcc-toc-meta">1–${c.verses.length} →</span>
+      </a>`).join('\n');
   const upcomingCh = [];
-  for (let i = 2; i <= 21; i++) {
+  for (let i = maxReady + 1; i <= 21; i++) {
     upcomingCh.push(`<span>Rozdział ${i}</span>`);
   }
   return `  <div class="bcc-drawer-backdrop" id="bccBookDrawer" hidden>
@@ -155,13 +160,10 @@ function renderBookDrawer({ booksCatalog }) {
         <h2 id="bccBookDrawerTitle">Spis ksiąg i rozdziałów</h2>
         <button type="button" class="bcc-btn" data-close-modal="bccBookDrawer">Zamknij</button>
       </div>
-      <p class="bcc-status-note" style="margin-bottom:16px;">Pierwszą publikowaną księgą jest Ewangelia według Jana.</p>
-      <a class="bcc-toc-row" href="/biblia-christian-culture/jana/1/">
-        <strong>Ewangelia według Jana — Rozdział 1</strong>
-        <span class="bcc-toc-meta">1–51 →</span>
-      </a>
+      <p class="bcc-status-note" style="margin-bottom:16px;">Pierwszą księgą w pracach jest Ewangelia według Jana (rozdziały 1–${maxReady} dostępne w podglądzie).</p>
+${readyRows}
       <details class="bcc-toc-disclosure">
-        <summary>Rozdziały 2–21 Ewangelii Jana (w przygotowaniu)</summary>
+        <summary>Rozdziały ${maxReady + 1}–21 Ewangelii Jana (w przygotowaniu)</summary>
         <div class="bcc-toc-planned-list">
           ${upcomingCh.join('\n          ')}
         </div>
@@ -382,7 +384,7 @@ function groupVersesIntoParagraphs(verses) {
   return blocks;
 }
 
-function buildLandingPage({ booksCatalog, jhn1, manifestFiles, robots }) {
+function buildLandingPage({ booksCatalog, jhnChapters, jhn1, manifestFiles, robots }) {
   const firstVerseText = jhn1.verses[0].text;
   const heroSentence = firstVerseText.split('.')[0].trim() + '.';
   const heroHeadingHtml = esc(heroSentence).replace(/^(\S+\s+\S+\s+\S+)\s+/, '$1<br />');
@@ -439,10 +441,10 @@ function buildLandingPage({ booksCatalog, jhn1, manifestFiles, robots }) {
     <section class="bcc-toc-section" id="spis" aria-labelledby="spis-title">
       <div class="bcc-eyebrow">Spis ksiąg</div>
       <h2 id="spis-title">Dostępny zakres</h2>
-      <a class="bcc-toc-row" href="/biblia-christian-culture/jana/1/">
-        <strong>Ewangelia według Jana — Rozdział pierwszy</strong>
-        <span class="bcc-toc-meta">Wersety 1–51 →</span>
-      </a>
+      ${jhnChapters.map((c) => `<a class="bcc-toc-row" href="/biblia-christian-culture/jana/${c.chapter}/">
+        <strong>Ewangelia według Jana — ${esc(c.chapterTitle || `Rozdział ${c.chapter}`)}</strong>
+        <span class="bcc-toc-meta">Wersety 1–${c.verses.length} →</span>
+      </a>`).join('\n      ')}
       <a class="bcc-toc-row" href="/biblia-christian-culture/metodologia/">
         <strong>Metodologia i podstawa tekstualna</strong>
         <span class="bcc-toc-meta">Konstytucja translatorska i źródła →</span>
@@ -460,14 +462,16 @@ ${renderMissionAndModals({
   postRead: false
 })}
   </main>
-${renderBookDrawer({ booksCatalog })}
+${renderBookDrawer({ booksCatalog, jhnChapters })}
 ${renderMenuDrawer()}
 </body>
 </html>\n`;
 }
 
-function buildJohnBookPage({ booksCatalog, jhnBook, jhn1, manifestFiles, robots }) {
+function buildJohnBookPage({ booksCatalog, jhnBook, jhnChapters, jhn1, manifestFiles, robots }) {
   const firstVerseText = jhn1.verses[0].text;
+  const maxReady = jhnChapters.length ? Math.max(...jhnChapters.map((c) => c.chapter)) : 1;
+  const totalReadyVerses = jhnChapters.reduce((acc, c) => acc + c.verses.length, 0);
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Book',
@@ -479,7 +483,7 @@ function buildJohnBookPage({ booksCatalog, jhnBook, jhn1, manifestFiles, robots 
   };
 
   const upcomingChapters = [];
-  for (let i = 2; i <= jhnBook.chapterCount; i++) {
+  for (let i = maxReady + 1; i <= jhnBook.chapterCount; i++) {
     upcomingChapters.push(`<span>Rozdział ${i}</span>`);
   }
 
@@ -495,18 +499,18 @@ ${renderQuietTopbar({ bookLabel: 'Ewangelia Jana', isReader: false, revision: jh
   <main id="main-content" class="bcc-editorial">
     <div class="bcc-eyebrow">Nowy Testament</div>
     <h1>Ewangelia według Jana</h1>
-    <p class="bcc-status-note">Dostępny zakres: <strong>Rozdział pierwszy (wersety 1–51)</strong>.</p>
+    <p class="bcc-status-note">Dostępny zakres: <strong>Rozdziały 1–${maxReady} (${totalReadyVerses} wersetów)</strong>.</p>
     <div style="margin:24px 0 32px;display:flex;flex-wrap:wrap;gap:10px;">
       <a class="bcc-btn bcc-btn-primary" href="/biblia-christian-culture/jana/1/">Czytaj Rozdział pierwszy →</a>
-      <a class="bcc-btn" href="/biblia-christian-culture/jana/1/tekst/">Czysty tekst</a>
+      <a class="bcc-btn" href="/biblia-christian-culture/jana/${maxReady}/">Najnowszy: Rozdział ${maxReady} →</a>
     </div>
     <h2>Rozdziały księgi</h2>
-    <a class="bcc-toc-row" href="/biblia-christian-culture/jana/1/">
-      <strong>Rozdział pierwszy</strong>
-      <span class="bcc-toc-meta">Wersety 1–51 →</span>
-    </a>
+    ${jhnChapters.map((c) => `<a class="bcc-toc-row" href="/biblia-christian-culture/jana/${c.chapter}/">
+      <strong>${esc(c.chapterTitle || `Rozdział ${c.chapter}`)}</strong>
+      <span class="bcc-toc-meta">Wersety 1–${c.verses.length} →</span>
+    </a>`).join('\n    ')}
     <details class="bcc-toc-disclosure">
-      <summary>Pozostałe 20 rozdziałów Ewangelii Jana (2–21 w przygotowaniu)</summary>
+      <summary>Pozostałe ${jhnBook.chapterCount - maxReady} rozdziałów Ewangelii Jana (${maxReady + 1}–21 w przygotowaniu)</summary>
       <div class="bcc-toc-planned-list">
         ${upcomingChapters.join('\n        ')}
       </div>
@@ -521,24 +525,25 @@ ${renderMissionAndModals({
   firstVerseText,
   postRead: false
 })}
-${renderBookDrawer({ booksCatalog })}
+${renderBookDrawer({ booksCatalog, jhnChapters })}
 ${renderMenuDrawer()}
 </body>
 </html>\n`;
 }
 
-function buildJohnChapter1Page({ booksCatalog, jhn1, manifestFiles, robots }) {
+function buildChapterPage({ booksCatalog, jhnChapters, ch, prevCh, nextCh, manifestFiles, robots }) {
+  const chTitle = ch.chapterTitle || `Rozdział ${ch.chapter}`;
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'CreativeWork',
-    name: 'Ewangelia według Jana — Rozdział pierwszy | Biblia Christian Culture',
+    name: `Ewangelia według Jana — ${chTitle} | Biblia Christian Culture`,
     inLanguage: 'pl',
-    version: jhn1.revision,
-    url: `${CANON_BASE}/jana/1/`,
+    version: ch.revision,
+    url: `${CANON_BASE}/jana/${ch.chapter}/`,
     isAccessibleForFree: true
   };
 
-  const blocks = groupVersesIntoParagraphs(jhn1.verses);
+  const blocks = groupVersesIntoParagraphs(ch.verses);
   const proseHtml = blocks
     .map((blk) => {
       if (blk.type === 'pericope') {
@@ -554,11 +559,11 @@ function buildJohnChapter1Page({ booksCatalog, jhn1, manifestFiles, robots }) {
     })
     .join('\n          ');
 
-  const footnotesHtml = (jhn1.footnotes || [])
+  const footnotesHtml = (ch.footnotes || [])
     .map((f) => `<p id="fn${f.number}" style="margin:0 0 6px;"><strong>[${f.number}]</strong> ${esc(f.text)}</p>`)
     .join('\n          ');
 
-  const origHtml = jhn1.originalLayer
+  const origHtml = ch.originalLayer
     .map(
       (o) => `<article class="bcc-entry-block">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
@@ -573,8 +578,8 @@ function buildJohnChapter1Page({ booksCatalog, jhn1, manifestFiles, robots }) {
     .join('\n          ');
 
   const studyHtml = `
-    <p class="bcc-status-note" style="margin-bottom:18px;">Warstwa badawcza i warianty dla kluczowych pojęć (wyraźnie oddzielone od tekstu przekładu; stan: do weryfikacji filologicznej).</p>
-    ${jhn1.studyNotes
+    <p class="bcc-status-note" style="margin-bottom:18px;">Warstwa badawcza i warianty dla kluczowych pojęć (wyraźnie oddzielone od tekstu przekładu; stan: zweryfikowane z oryginału, oczekują na decyzję L0).</p>
+    ${ch.studyNotes
       .map(
         (s) => `<article class="bcc-entry-block">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
@@ -587,7 +592,7 @@ function buildJohnChapter1Page({ booksCatalog, jhn1, manifestFiles, robots }) {
       )
       .join('\n    ')}
     <h3 style="font-family:var(--serif);font-weight:400;color:var(--gold);margin-top:32px;">Warianty i uwagi tekstualne</h3>
-    ${jhn1.variants
+    ${ch.variants
       .map(
         (va) => `<article class="bcc-entry-block">
       <strong>${esc(va.title)}</strong>
@@ -598,7 +603,7 @@ function buildJohnChapter1Page({ booksCatalog, jhn1, manifestFiles, robots }) {
 
   const personalHtml = `
     <p class="bcc-status-note" style="margin-bottom:18px;">Rozważanie osobiste i modlitwa są odrębne od tekstu biblijnego i nie mają statusu natchnionego Pisma.</p>
-    ${jhn1.reflections
+    ${ch.reflections
       .map(
         (r) => `<article class="bcc-entry-block">
       <div class="bcc-tag" style="margin-bottom:8px;">${esc(r.label)}</div>
@@ -609,29 +614,37 @@ function buildJohnChapter1Page({ booksCatalog, jhn1, manifestFiles, robots }) {
       )
       .join('\n    ')}`;
 
+  const prevHtml = prevCh
+    ? `<a class="bcc-btn" href="/biblia-christian-culture/jana/${prevCh.chapter}/">← Rozdział ${prevCh.chapter}</a>`
+    : `<a class="bcc-btn" href="/biblia-christian-culture/jana/">← Spis rozdziałów</a>`;
+  const nextHtml = nextCh
+    ? `<a class="bcc-btn bcc-btn-primary" href="/biblia-christian-culture/jana/${nextCh.chapter}/">Rozdział ${nextCh.chapter} →</a>`
+    : `<span>Rozdział ${ch.chapter + 1}: w przygotowaniu</span>`;
+
   return `${renderHead({
-    title: 'Ewangelia według Jana — Rozdział pierwszy | Biblia Christian Culture',
-    description: 'Ewangelia według Jana, rozdział 1 (wersety 1–51) w przekładzie Biblia Christian Culture. Czytnik książkowy, warstwy studium, odsłuch oraz PDF/EPUB/TXT.',
-    canonicalPath: '/jana/1/',
+    title: `Ewangelia według Jana — ${chTitle} | Biblia Christian Culture`,
+    description: `Ewangelia według Jana, rozdział ${ch.chapter} (wersety 1–${ch.verses.length}) w przekładzie Biblia Christian Culture. Czytnik książkowy, warstwy studium, odsłuch oraz PDF/EPUB/TXT.`,
+    canonicalPath: `/jana/${ch.chapter}/`,
     robots,
     jsonLd
   })}
 <body class="bcc-is-reader">
-${renderQuietTopbar({ bookLabel: 'Ewangelia Jana / 1', isReader: true, revision: jhn1.revision })}
+${renderQuietTopbar({ bookLabel: `Ewangelia Jana / ${ch.chapter}`, isReader: true, revision: ch.revision })}
   <button type="button" class="bcc-btn bcc-focus-exit" id="bccFocusExitBtn">Wyjdź ze skupienia</button>
 
   <main id="main-content" class="bcc-reader">
     <div id="bccReaderRoot"
       data-book-id="JHN"
       data-slug="jana"
-      data-chapter="1"
-      data-revision="${esc(jhn1.revision)}"
-      data-status="${esc(jhn1.status)}">
+      data-chapter="${ch.chapter}"
+      data-short-ref="${esc(ch.shortRef || `J ${ch.chapter}`)}"
+      data-revision="${esc(ch.revision)}"
+      data-status="${esc(ch.status)}">
 
       <header class="bcc-chapter-head">
         <div class="bcc-eyebrow">Ewangelia według Jana</div>
-        <h1>Rozdział pierwszy</h1>
-        <p class="bcc-status-note"><a href="/biblia-christian-culture/jana/1/tekst/">Czysty tekst do czytników</a></p>
+        <h1>${esc(chTitle)}</h1>
+        <p class="bcc-status-note"><a href="/biblia-christian-culture/jana/${ch.chapter}/tekst/">Czysty tekst do czytników</a></p>
       </header>
 
       <div class="bcc-audio-bar" id="bccAudioBar" hidden>
@@ -667,7 +680,7 @@ ${renderQuietTopbar({ bookLabel: 'Ewangelia Jana / 1', isReader: true, revision:
 
         <div class="bcc-verse-menu" id="bccVerseMenu" hidden>
           <div class="bcc-verse-menu-head">
-            <strong id="bccVerseMenuTitle">J 1,1</strong>
+            <strong id="bccVerseMenuTitle">${esc(ch.shortRef || `J ${ch.chapter}`)},1</strong>
             <button type="button" class="bcc-btn" id="bccVerseMenuClose">Zamknij</button>
           </div>
           <div class="bcc-verse-actions">
@@ -676,9 +689,10 @@ ${renderQuietTopbar({ bookLabel: 'Ewangelia Jana / 1', isReader: true, revision:
             <button type="button" class="bcc-btn" id="bccVerseHighlightBtn">Podkreśl</button>
             <button type="button" class="bcc-btn" id="bccVerseBookmarkBtn">Zakładka</button>
             <button type="button" class="bcc-btn" id="bccVerseNoteToggleBtn">Notatka</button>
+            <button type="button" class="bcc-btn" id="bccVerseProposeBtn">Zaproponuj swoją wersję</button>
             <button type="button" class="bcc-btn" id="bccVerseListenFromBtn">Słuchaj stąd</button>
             <button type="button" class="bcc-btn" id="bccVerseStudyBtn">Studium</button>
-            <a class="bcc-btn" id="bccVerseFeedbackLink" href="/biblia-christian-culture/zglos-uwage/?verse=JHN.1.1&amp;rev=${esc(jhn1.revision)}">Zgłoś uwagę</a>
+            <a class="bcc-btn" id="bccVerseFeedbackLink" href="/biblia-christian-culture/zglos-uwage/?verse=JHN.${ch.chapter}.1&amp;rev=${esc(ch.revision)}">Zgłoś uwagę</a>
           </div>
           <div class="bcc-note-editor" id="bccNoteEditor" hidden>
             <label for="bccNoteInput" style="font-size:13px;display:block;margin-bottom:6px;">Prywatna notatka (zapisywana lokalnie na urządzeniu)</label>
@@ -687,6 +701,29 @@ ${renderQuietTopbar({ bookLabel: 'Ewangelia Jana / 1', isReader: true, revision:
               <button type="button" class="bcc-btn bcc-btn-primary" id="bccNoteSaveBtn">Zapisz notatkę</button>
               <button type="button" class="bcc-btn" id="bccNoteDeleteBtn">Usuń</button>
             </div>
+          </div>
+          <div class="bcc-proposal-panel" id="bccProposalPanel" hidden>
+            <p class="bcc-status-note" style="margin:0 0 10px;">Alternatywy społeczności są oddzielone od tekstu BCC i nie stanowią natchnionego Pisma. Publicznie pojawiają się po zatwierdzeniu przez redakcję L0.</p>
+            <div id="bccVerseAlternativesList" class="bcc-alt-list"></div>
+            <div id="bccProposalAuthGate" class="bcc-alt-card">
+              <p class="bcc-status-note" style="margin:0 0 10px;">Zaloguj się w Lumina, aby zaproponować własną wersję wersetu do przeglądu L0.</p>
+              <a class="bcc-btn bcc-btn-primary" id="bccProposalLoginLink" href="/lumina-login">Zaloguj się w Lumina →</a>
+            </div>
+            <form id="bccProposalForm" hidden style="display:grid;gap:10px;">
+              <div class="bcc-status-note">Autor zgłoszenia: <strong id="bccProposalAuthor">Czytelnik Lumina</strong></div>
+              <label style="font-size:13px;">Proponowane brzmienie wersetu
+                <textarea id="bccProposalText" class="bcc-textarea" maxlength="600" placeholder="Wpisz swoją propozycję brzmienia tego wersetu..." style="margin-top:4px;"></textarea>
+              </label>
+              <label style="font-size:13px;">Krótkie uzasadnienie językowe (opcjonalnie)
+                <input type="text" id="bccProposalRationale" class="bcc-input" maxlength="400" placeholder="Np. odniesienie do oryginału lub rytm zdania" style="margin-top:4px;" />
+              </label>
+              <label style="display:flex;gap:8px;align-items:center;font-size:13px;min-height:44px;">
+                <input type="checkbox" id="bccProposalConfirm" />
+                <span>Rozumiem, że propozycja czytelnika jest wyłącznie głosem społeczności do moderacji L0, a nie tekstem Biblii BCC.</span>
+              </label>
+              <button type="submit" class="bcc-btn bcc-btn-primary" id="bccProposalSubmitBtn" style="justify-self:start;">Wyślij propozycję do moderacji L0</button>
+            </form>
+            <p id="bccProposalStatus" class="bcc-status-msg" role="status" aria-live="polite"></p>
           </div>
           <p id="bccVerseFeedbackMsg" class="bcc-status-msg" role="status" aria-live="polite"></p>
         </div>
@@ -697,7 +734,7 @@ ${renderQuietTopbar({ bookLabel: 'Ewangelia Jana / 1', isReader: true, revision:
       </section>
 
       <section id="panel-oryginal" class="bcc-layer-flow" role="tabpanel" aria-labelledby="tab-oryginal" hidden>
-        <p class="bcc-status-note" style="margin-bottom:16px;">Tekst grecki (LTR), transliteracja i glos dosłowny dla początku rozdziału (wymagają końcowej weryfikacji L0).</p>
+        <p class="bcc-status-note" style="margin-bottom:16px;">Tekst grecki (LTR), transliteracja i glos dosłowny ze zweryfikowanego korpusu SBLGNT / STEPBible (oczekuje na końcowe zatwierdzenie L0).</p>
         ${origHtml}
       </section>
 
@@ -710,30 +747,31 @@ ${renderQuietTopbar({ bookLabel: 'Ewangelia Jana / 1', isReader: true, revision:
       </section>
 
       <nav class="bcc-pager" aria-label="Nawigacja między rozdziałami">
-        <a class="bcc-btn" href="/biblia-christian-culture/jana/">← Spis rozdziałów</a>
-        <span>Ewangelia według Jana 1 · 1–51</span>
-        <span>Rozdział 2: w przygotowaniu</span>
+        ${prevHtml}
+        <span>Ewangelia według Jana ${ch.chapter} · 1–${ch.verses.length}</span>
+        ${nextHtml}
       </nav>
       <div id="bccChapterEndSentinel" aria-hidden="true"></div>
     </div>
   </main>
 ${renderMissionAndModals({
   bookId: 'JHN',
-  chapterNum: 1,
+  chapterNum: ch.chapter,
   slug: 'jana',
-  revision: jhn1.revision,
+  revision: ch.revision,
   manifestFiles,
-  firstVerseText: jhn1.verses[0].text,
+  firstVerseText: ch.verses[0].text,
   postRead: true
 })}
-${renderBookDrawer({ booksCatalog })}
+${renderBookDrawer({ booksCatalog, jhnChapters })}
 ${renderMenuDrawer()}
 </body>
 </html>\n`;
 }
 
-function buildJohnChapter1CleanTextPage({ jhn1, robots }) {
-  const blocks = groupVersesIntoParagraphs(jhn1.verses);
+function buildChapterCleanTextPage({ ch, robots }) {
+  const chTitle = ch.chapterTitle || `Rozdział ${ch.chapter}`;
+  const blocks = groupVersesIntoParagraphs(ch.verses);
   const body = blocks
     .map((b) => {
       if (b.type === 'pericope') return `<h2>${esc(b.title)}</h2>`;
@@ -748,10 +786,10 @@ function buildJohnChapter1CleanTextPage({ jhn1, robots }) {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ewangelia według Jana — Rozdział pierwszy | Biblia Christian Culture</title>
-  <meta name="description" content="Czysty dokument HTML Ewangelii według Jana 1:1–51 w przekładzie Biblia Christian Culture." />
+  <title>Ewangelia według Jana — ${esc(chTitle)} | Biblia Christian Culture</title>
+  <meta name="description" content="Czysty dokument HTML Ewangelii według Jana ${ch.chapter}:1–${ch.verses.length} w przekładzie Biblia Christian Culture." />
   <meta name="robots" content="${esc(robots)}" />
-  <link rel="canonical" href="${CANON_BASE}/jana/1/tekst/" />
+  <link rel="canonical" href="${CANON_BASE}/jana/${ch.chapter}/tekst/" />
   <link rel="stylesheet" href="/biblia-christian-culture/assets/fonts/fonts.css?v=20261209_5" />
   <style>
     body{margin:0 auto;max-width:66ch;padding:34px 20px;background:#F7F4ED;color:#24231F;font-family:"Literata",Georgia,serif;line-height:1.82;font-size:20px;}
@@ -766,14 +804,14 @@ function buildJohnChapter1CleanTextPage({ jhn1, robots }) {
 </head>
 <body>
   <header>
-    <h1>Ewangelia według Jana — Rozdział pierwszy</h1>
+    <h1>Ewangelia według Jana — ${esc(chTitle)}</h1>
     <p class="meta">Biblia Christian Culture (BCC)</p>
-    <p class="meta"><a href="/biblia-christian-culture/jana/1/">Otwórz czytnik interaktywny</a></p>
+    <p class="meta"><a href="/biblia-christian-culture/jana/${ch.chapter}/">Otwórz czytnik interaktywny</a></p>
   </header>
   <main>
     ${body}
     <hr style="border:0;border-top:1px solid #D8D0C2;margin:28px 0;" />
-    ${(jhn1.footnotes || []).map((f) => `<p class="meta">[${f.number}] ${esc(f.text)}</p>`).join('\n    ')}
+    ${(ch.footnotes || []).map((f) => `<p class="meta">[${f.number}] ${esc(f.text)}</p>`).join('\n    ')}
   </main>
   <footer>
     <p>Biblia Christian Culture · https://polskieradio.cc/biblia-christian-culture/ · <a href="/biblia-christian-culture/NOTICE">Licencje (NOTICE)</a></p>
@@ -782,7 +820,7 @@ function buildJohnChapter1CleanTextPage({ jhn1, robots }) {
 </html>\n`;
 }
 
-function buildEditorialPage({ pathRel, activeLabel, heading, bodyHtml, booksCatalog, revision, robots, desc }) {
+function buildEditorialPage({ pathRel, activeLabel, heading, bodyHtml, booksCatalog, jhnChapters, revision, robots, desc }) {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
@@ -816,7 +854,7 @@ ${renderQuietTopbar({ bookLabel: activeLabel, isReader: false, revision })}
     </div>
     <div>BIBLIA CHRISTIAN CULTURE</div>
   </footer>
-${renderBookDrawer({ booksCatalog })}
+${renderBookDrawer({ booksCatalog, jhnChapters })}
 ${renderMenuDrawer()}
 </body>
 </html>\n`;
@@ -829,16 +867,24 @@ export function buildBccSite() {
   const manifest = loadExportManifest();
   const manifestFiles = Array.isArray(manifest.files) ? manifest.files : [];
   const jhnBook = booksCatalog.books.find((b) => b.bookId === 'JHN');
-  const jhn1 = chapters.find((c) => c.bookId === 'JHN' && c.chapter === 1);
+  const jhnChapters = chapters.filter((c) => c.bookId === 'JHN').sort((a, b) => a.chapter - b.chapter);
+  const jhn1 = jhnChapters.find((c) => c.chapter === 1);
   if (!jhnBook || !jhn1) throw new Error('Missing JHN book or JHN 1 chapter');
 
   const anyPublished = chapters.some(isEligibleForPublicIndex);
   const robots = anyPublished ? 'index, follow' : 'noindex, nofollow';
 
-  writeOut('index.html', buildLandingPage({ booksCatalog, jhn1, manifestFiles, robots }));
-  writeOut('jana/index.html', buildJohnBookPage({ booksCatalog, jhnBook, jhn1, manifestFiles, robots }));
-  writeOut('jana/1/index.html', buildJohnChapter1Page({ booksCatalog, jhn1, manifestFiles, robots }));
-  writeOut('jana/1/tekst/index.html', buildJohnChapter1CleanTextPage({ jhn1, robots }));
+  writeOut('index.html', buildLandingPage({ booksCatalog, jhnChapters, jhn1, manifestFiles, robots }));
+  writeOut('jana/index.html', buildJohnBookPage({ booksCatalog, jhnBook, jhnChapters, jhn1, manifestFiles, robots }));
+  let builtPages = 7;
+  for (let i = 0; i < jhnChapters.length; i++) {
+    const ch = jhnChapters[i];
+    const prevCh = i > 0 ? jhnChapters[i - 1] : null;
+    const nextCh = i < jhnChapters.length - 1 ? jhnChapters[i + 1] : null;
+    writeOut(`jana/${ch.chapter}/index.html`, buildChapterPage({ booksCatalog, jhnChapters, ch, prevCh, nextCh, manifestFiles, robots }));
+    writeOut(`jana/${ch.chapter}/tekst/index.html`, buildChapterCleanTextPage({ ch, robots }));
+    builtPages += 2;
+  }
 
   const methBody = `
     <p>Przekład powstaje z hebrajskiego, aramejskiego i greki bez przerabiania istniejących polskich tłumaczeń i bez dopisywania własnych komentarzy w tekst wersetu.</p>
@@ -858,25 +904,28 @@ export function buildBccSite() {
     heading: 'Metodologia i źródła',
     bodyHtml: methBody,
     booksCatalog,
+    jhnChapters,
     revision: jhn1.revision,
     robots,
-    desc: 'Konstytucja translatorska, kolejność warsztatowa i kandydaci podstaw tekstualnych BCC.'
+    desc: 'Konstytucja translatorska, kolejność warsztatowa i podstawy tekstualne BCC.'
   }));
 
   const pubChapters = chapters.filter(isEligibleForPublicIndex);
   const pubVerses = pubChapters.reduce((s, c) => s + c.verses.length, 0);
-  const draftVerses = chapters.reduce((s, c) => s + (c.status !== 'published' ? c.verses.length : 0), 0);
+  const draftChaps = chapters.filter((c) => c.status !== 'published');
+  const draftVerses = draftChaps.reduce((s, c) => s + c.verses.length, 0);
   const postBody = `
     <p class="bcc-status-note">Postęp publikacji podajemy uczciwie, osobno dla tekstów zatwierdzonych przez L0 oraz podglądu roboczego.</p>
     <div class="bcc-entry-block"><strong>Zatwierdzone do publikacji (L0):</strong> ${pubVerses} / ${booksCatalog.totalExpectedVerses} wersetów · ${pubChapters.length} / ${booksCatalog.totalChapters} rozdziałów.</div>
-    <div class="bcc-entry-block"><strong>Podgląd roboczy (przed niezależną recenzją):</strong> ${draftVerses} wersetów (Ewangelia Jana, rozdział 1, wersja v${esc(jhn1.revision)}).</div>
-    <div class="bcc-entry-block"><strong>Księgi w kanonie:</strong> 66 (Ewangelia Jana w pracach redakcyjnych; pozostałe 65 planowane).</div>`;
+    <div class="bcc-entry-block"><strong>Podgląd roboczy (przed niezależną recenzją):</strong> ${draftVerses} wersetów · ${draftChaps.length} rozdziałów (Ewangelia Jana 1–${jhnChapters.length}, wersja v${esc(jhn1.revision)}).</div>
+    <div class="bcc-entry-block"><strong>Księgi w kanonie:</strong> 66 (Ewangelia Jana w pracach redakcyjnych; kolejne w 7-fazowym harmonogramie).</div>`;
   writeOut('postepy/index.html', buildEditorialPage({
     pathRel: '/postepy/',
     activeLabel: 'Postępy',
     heading: 'Postępy przekładu',
     bodyHtml: postBody,
     booksCatalog,
+    jhnChapters,
     revision: jhn1.revision,
     robots,
     desc: 'Rzeczywisty stan prac nad Biblią Christian Culture.'
@@ -895,6 +944,7 @@ export function buildBccSite() {
     heading: 'Historia zmian i decyzji',
     bodyHtml: chgBody,
     booksCatalog,
+    jhnChapters,
     revision: jhn1.revision,
     robots,
     desc: 'Rejestr wersji roboczych, korekt oraz statusów recenzji BCC.'
@@ -912,6 +962,7 @@ export function buildBccSite() {
     heading: 'Współpraca i recenzenci',
     bodyHtml: wspBody,
     booksCatalog,
+    jhnChapters,
     revision: jhn1.revision,
     robots,
     desc: 'Zaproszenie do niezależnej recenzji przekładu Biblia Christian Culture.'
@@ -940,12 +991,13 @@ export function buildBccSite() {
     heading: 'Zgłoś uwagę lub korektę',
     bodyHtml: fbBody,
     booksCatalog,
+    jhnChapters,
     revision: jhn1.revision,
     robots,
     desc: 'Formularz zgłaszania uwag filologicznych, językowych i dostępnościowych BCC.'
   }));
 
-  return { ok: true, robots, pagesBuilt: 9, revision: jhn1.revision };
+  return { ok: true, robots, pagesBuilt: builtPages, chaptersBuilt: jhnChapters.length, revision: jhn1.revision };
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
