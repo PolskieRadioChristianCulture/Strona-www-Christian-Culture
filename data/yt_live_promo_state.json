@@ -1,7 +1,31 @@
 {
-  "lastPromotedIndex": 17,
-  "lastPromotedDate": "2026-12-09",
+  "lastPromotedIndex": 18,
+  "lastPromotedDate": "2026-12-10",
   "history": [
+    {
+      "date": "2026-12-10",
+      "channelName": "CC Nature Sounds",
+      "handle": "@CCNatureSounds",
+      "url": "https://www.youtube.com/@CCNatureSounds/live",
+      "results": {
+        "lumina": {
+          "status": "published",
+          "docId": "nNe6lXuCo9zfMfahvGQP"
+        },
+        "x": {
+          "status": "error",
+          "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-testid=\"tweetTextarea_0\"], div[role=\"textbox\"][contenteditable=\"true\"]') to be visible\u001b[22m\n"
+        },
+        "fb": {
+          "status": "skipped_disabled",
+          "reason": "fb_disabled_by_owner_20261124"
+        },
+        "wa": {
+          "status": "queued",
+          "targets": 3
+        }
+      }
+    },
     {
       "date": "2026-12-09",
       "channelName": "CC FILM",
