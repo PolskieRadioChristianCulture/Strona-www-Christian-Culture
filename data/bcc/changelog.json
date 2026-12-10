@@ -1,17 +1,18 @@
 {
   "schemaVersion": "1.0.0",
   "project": "Biblia Christian Culture (BCC)",
-  "latestRevision": "0.4.0",
+  "latestRevision": "0.4.1",
   "entries": [
     {
       "revision": "0.4.1",
       "date": "2026-12-10",
-      "scope": "Ewangelia według Jana 1–5 (213 wersetów) + „Zaproponuj swoją wersję”",
-      "status": "draft",
+      "scope": "Ewangelia według Jana 1–5 (213 wersetów) + publikacja seryjna L0 i oprawa wizualna",
+      "status": "published",
       "reviewStatus": "pending",
-      "previousReading": "Wersja 0.4.0 (wyłącznie J 1 z niepełną Warstwą II)",
-      "newReading": "Pełna Warstwa II SBLGNT/STEPBible dla J 1–5 (213 wersetów), poprawki audytu J 1 (w. 5, 14, 18, 28, 42), nowe rozdziały J 2–5 oraz panel społecznościowych alternatyw wersetów dla zalogowanych użytkowników Lumina.",
-      "reason": "Realizacja Fazy 1 po zatwierdzeniu L0 podstaw tekstualnych WLC/OSHB + SBLGNT + STEPBible-Data oraz wdrożenie interaktywnych propozycji czytelników z moderacją L0."
+      "previousReading": "Wersja robocza 0.4.0 (wyłącznie J 1)",
+      "newReading": "Opublikowano decyzją L0 (BCC-DEC-006) Ewangelia Jana 1–5 (213 wersetów SBLGNT/STEPBible) jako „Wersja robocza, bez niezależnej recenzji” z pełną oprawą (okładka, makieta 3D 1024px, logo, kod QR), eksportami PDF/EPUB/TXT i panelem „Zaproponuj swoją wersję”.",
+      "reason": "Zatwierdzenie L0 do publicznego udostępnienia partii J 1–5 zgodnie z pkt 25 Konstytucji BCC oraz BCC-DEC-006 przed niezależną recenzją.",
+      "approvedBy": "Czarek (L0)"
     },
     {
       "revision": "0.4.0",

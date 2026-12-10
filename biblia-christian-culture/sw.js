@@ -1,5 +1,5 @@
 /* Biblia Christian Culture — Offline PWA Service Worker (wersjonowany cache treści publicznych) */
-const BCC_CACHE_NAME = 'bcc-platform-v0.4.11';
+const BCC_CACHE_NAME = 'bcc-platform-v0.4.12';
 const CORE_ASSETS = [
   '/biblia-christian-culture/',
   '/biblia-christian-culture/jana/',

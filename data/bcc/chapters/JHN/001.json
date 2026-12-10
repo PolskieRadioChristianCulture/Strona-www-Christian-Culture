@@ -8,15 +8,20 @@
   "expectedVerseCount": 51,
   "edition": "bcc-pl",
   "revision": "0.4.1",
-  "status": "draft",
+  "status": "published",
   "coverage": "complete",
   "sourceEditionId": "sblgnt",
   "previewAllowed": true,
   "allowUnreviewedPreview": true,
-  "approval": null,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Czarek (L0)",
+    "approvedAt": "2026-12-10",
+    "decisionId": "BCC-DEC-006"
+  },
   "reviewStatus": "pending",
   "updatedAt": "2026-12-10",
-  "editorialNotice": "Wersja robocza 0.4.1 — 10 grudnia 2026 r. Uzupełniono Warstwę II (SBLGNT / STEPBible dla wszystkich 51 wersetów), wyrównano notatkę J 1,5 oraz dodano przypisy i warianty wymagane Konstytucją BCC (J 1,14; 1,18; 1,28; 1,42). Oczekuje na akceptację L0.",
+  "editorialNotice": "Wersja robocza, bez niezależnej recenzji (v0.4.1 — opublikowana decyzją L0 BCC-DEC-006, 10 grudnia 2026 r.). Uzupełniono Warstwę II (SBLGNT / STEPBible dla wszystkich 51 wersetów), wyrównano notatkę J 1,5 oraz dodano przypisy i warianty wymagane Konstytucją BCC (J 1,14; 1,18; 1,28; 1,42).",
   "verses": [
     {
       "id": "JHN.1.1",

@@ -63,7 +63,9 @@ export async function generatePromoPack() {
   const jhn1 = chapters.find((c) => c.bookId === 'JHN' && c.chapter === 1);
   if (!jhn1) throw new Error('Missing JHN 1');
 
-  const statusLabel = jhn1.status === 'published' ? 'zatwierdzona' : 'wersja robocza, bez recenzji';
+  const statusLabel = (jhn1.status === 'published' && jhn1.reviewStatus === 'verified')
+    ? 'wydanie po niezależnej recenzji'
+    : 'Wersja robocza, bez niezależnej recenzji';
   const canonicalUrl = `${CANON_BASE}/jana/1/`;
   const utmBase = `${canonicalUrl}?utm_medium=social&utm_campaign=bcc_launch&utm_content=jhn_01`;
 
@@ -83,8 +85,9 @@ export async function generatePromoPack() {
     chapter: 1,
     revision: jhn1.revision,
     status: jhn1.status,
+    reviewStatus: jhn1.reviewStatus,
     autoPublishAllowed: false,
-    queueStatus: 'pending_l0_approval',
+    queueStatus: jhn1.status === 'published' ? 'ready_l0_approved' : 'pending_l0_approval',
     canonicalUrl,
     utmTargets: {
       facebook: `${utmBase}&utm_source=facebook`,
@@ -94,7 +97,7 @@ export async function generatePromoPack() {
     },
     quoteRef: 'J 1,1',
     quote,
-    shortCopy: `Ewangelia według Jana 1:1–5 (Biblia Christian Culture v${jhn1.revision} — ${statusLabel}). Przekład z języków oryginalnych z warstwą Studium i Odsłuchem.`,
+    shortCopy: `Ewangelia według Jana 1–5 (Biblia Christian Culture v${jhn1.revision} — ${statusLabel}). Przekład z języków oryginalnych z warstwą Studium, eksportami PDF/EPUB/TXT i Odsłuchem.`,
     downloads: {
       manifest: `${CANON_BASE}/exports/manifest.json`
     },

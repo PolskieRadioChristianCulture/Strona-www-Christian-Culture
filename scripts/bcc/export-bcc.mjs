@@ -162,11 +162,16 @@ async function generateCoverPngBuffer({ title, subtitle, scopeLabel, revision, s
   return sharp(Buffer.from(svg)).png().toBuffer();
 }
 
+function resolveExportStatusLabel(chapters) {
+  const allPublished = chapters.every((c) => c.status === 'published');
+  const allVerified = chapters.every((c) => c.reviewStatus === 'verified');
+  if (allPublished && allVerified) return 'wydanie zatwierdzone po niezależnej recenzji';
+  return 'Wersja robocza, bez niezależnej recenzji';
+}
+
 export function buildTxtContent({ book, chapters, profile, scopeLabel, canonicalUrl }) {
   const rev = chapters[0].revision;
-  const statusLabel = chapters.every((c) => c.status === 'published')
-    ? 'wydanie zatwierdzone'
-    : 'propozycja robocza (przed niezależną recenzją)';
+  const statusLabel = resolveExportStatusLabel(chapters);
   const lines = [
     'BIBLIA CHRISTIAN CULTURE (BCC)',
     `${book.name} — ${scopeLabel}`,
@@ -600,9 +605,7 @@ html, body {
 
 async function generatePdfBuffer({ browser, book, chapters, profile, format, scopeLabel, canonicalUrl, fontCss }) {
   const rev = chapters[0].revision;
-  const statusLabel = chapters.every((c) => c.status === 'published')
-    ? 'wydanie zatwierdzone'
-    : 'propozycja robocza (bez niezależnej recenzji)';
+  const statusLabel = resolveExportStatusLabel(chapters);
   const bodyHtml = chapters.map((ch) => renderChapterBodyHtml(book, ch, profile)).join('\n');
 
   const frontHtml = renderFrontPagesHtml({
@@ -783,9 +786,7 @@ h3.pericope {
 
 function generateEpubBuffer({ book, chapters, profile, scopeLabel, canonicalUrl, coverPng }) {
   const rev = chapters[0].revision;
-  const statusLabel = chapters.every((c) => c.status === 'published')
-    ? 'wydanie zatwierdzone'
-    : 'propozycja robocza (bez niezależnej recenzji)';
+  const statusLabel = resolveExportStatusLabel(chapters);
   const fullTitle = `Biblia Christian Culture: ${book.name} (${scopeLabel}, ${profile})`;
 
   const epubCss = `body{font-family:Georgia,serif;line-height:1.68;color:#1a1c19;margin:5%;padding:0;}
@@ -906,7 +907,7 @@ export async function exportChaptersSet({
   const fontCss = inlineFontsCss();
   const rev = chapters[0].revision;
   const status = chapters.every((c) => c.status === 'published') ? 'published' : 'draft';
-  const statusLabel = status === 'published' ? 'zatwierdzone' : 'propozycja robocza';
+  const statusLabel = resolveExportStatusLabel(chapters);
   const coverPng = await generateCoverPngBuffer({
     title: book.name,
     subtitle: 'Biblia Christian Culture',
@@ -1083,7 +1084,8 @@ export async function buildAllOfficialExports() {
     generatedAt: new Date().toISOString(),
     edition: 'bcc-pl',
     revision: jhn1.revision,
-    status: 'draft',
+    status: jhnChapters.every((c) => c.status === 'published') ? 'published' : 'draft',
+    reviewStatus: jhnChapters.every((c) => c.reviewStatus === 'verified') ? 'verified' : 'pending',
     filesCount: allFiles.length,
     files: allFiles
   };

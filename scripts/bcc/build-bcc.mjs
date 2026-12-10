@@ -9,6 +9,13 @@ const OUT_ROOT = path.join(ROOT, 'biblia-christian-culture');
 const ORIGIN = 'https://polskieradio.cc';
 const CANON_BASE = `${ORIGIN}/biblia-christian-culture`;
 
+function getChapterStatusLabel(ch) {
+  if (ch && ch.status === 'published' && ch.reviewStatus === 'verified') {
+    return 'Wydanie po niezależnej recenzji';
+  }
+  return 'Wersja robocza, bez niezależnej recenzji';
+}
+
 function esc(str) {
   return String(str ?? '')
     .replace(/&/g, '&amp;')
@@ -454,7 +461,7 @@ function buildLandingPage({ booksCatalog, jhnChapters, jhn1, manifestFiles, robo
       <div class="bcc-fade-in">
         <div class="bcc-eyebrow">Przekład z języków oryginalnych</div>
         <h1>${heroHeadingHtml}</h1>
-        <p class="bcc-hero-sub">Ewangelia według Jana 1:1</p>
+        <p class="bcc-hero-sub">Ewangelia według Jana 1:1 · ${esc(getChapterStatusLabel(jhn1))}</p>
         <div class="bcc-hero-actions">
           <a class="bcc-hero-cta" id="bccPrimaryCta" href="/biblia-christian-culture/jana/1/">Otwórz Biblię &nbsp;→</a>
         </div>
@@ -537,7 +544,7 @@ ${renderQuietTopbar({ bookLabel: 'Ewangelia Jana', isReader: false, revision: jh
       <div style="flex:1 1 280px;">
         <div class="bcc-eyebrow">Nowy Testament</div>
         <h1>Ewangelia według Jana</h1>
-        <p class="bcc-status-note">Dostępny zakres: <strong>Rozdziały 1–${maxReady} (${totalReadyVerses} wersetów)</strong>.</p>
+        <p class="bcc-status-note">Dostępny zakres: <strong>Rozdziały 1–${maxReady} (${totalReadyVerses} wersetów)</strong> · ${esc(getChapterStatusLabel(jhn1))}.</p>
         <div style="margin:20px 0 0;display:flex;flex-wrap:wrap;gap:10px;">
           <a class="bcc-btn bcc-btn-primary" href="/biblia-christian-culture/jana/1/">Czytaj Rozdział pierwszy →</a>
           <a class="bcc-btn" href="/biblia-christian-culture/jana/${maxReady}/">Najnowszy: Rozdział ${maxReady} →</a>
@@ -684,7 +691,7 @@ ${renderQuietTopbar({ bookLabel: `Ewangelia Jana / ${ch.chapter}`, isReader: tru
       <header class="bcc-chapter-head">
         <div class="bcc-eyebrow">Ewangelia według Jana</div>
         <h1>${esc(chTitle)}</h1>
-        <p class="bcc-status-note"><a href="/biblia-christian-culture/jana/${ch.chapter}/tekst/">Czysty tekst do czytników</a></p>
+        <p class="bcc-status-note">Wersja v${esc(ch.revision)} · ${esc(getChapterStatusLabel(ch))} · <a href="/biblia-christian-culture/jana/${ch.chapter}/tekst/">Czysty tekst do czytników</a></p>
       </header>
 
       <div class="bcc-audio-bar" id="bccAudioBar" hidden>
@@ -845,7 +852,7 @@ function buildChapterCleanTextPage({ ch, robots }) {
 <body>
   <header>
     <h1>Ewangelia według Jana — ${esc(chTitle)}</h1>
-    <p class="meta">Biblia Christian Culture (BCC)</p>
+    <p class="meta">Biblia Christian Culture (BCC) · Wersja v${esc(ch.revision)} · ${esc(getChapterStatusLabel(ch))}</p>
     <p class="meta"><a href="/biblia-christian-culture/jana/${ch.chapter}/">Otwórz czytnik interaktywny</a></p>
   </header>
   <main>
@@ -952,12 +959,14 @@ export function buildBccSite() {
 
   const pubChapters = chapters.filter(isEligibleForPublicIndex);
   const pubVerses = pubChapters.reduce((s, c) => s + c.verses.length, 0);
+  const verifiedChaps = pubChapters.filter((c) => c.reviewStatus === 'verified');
   const draftChaps = chapters.filter((c) => c.status !== 'published');
   const draftVerses = draftChaps.reduce((s, c) => s + c.verses.length, 0);
   const postBody = `
-    <p class="bcc-status-note">Postęp publikacji podajemy uczciwie, osobno dla tekstów zatwierdzonych przez L0 oraz podglądu roboczego.</p>
-    <div class="bcc-entry-block"><strong>Zatwierdzone do publikacji (L0):</strong> ${pubVerses} / ${booksCatalog.totalExpectedVerses} wersetów · ${pubChapters.length} / ${booksCatalog.totalChapters} rozdziałów.</div>
-    <div class="bcc-entry-block"><strong>Podgląd roboczy (przed niezależną recenzją):</strong> ${draftVerses} wersetów · ${draftChaps.length} rozdziałów (Ewangelia Jana 1–${jhnChapters.length}, wersja v${esc(jhn1.revision)}).</div>
+    <p class="bcc-status-note">Postęp publikacji podajemy uczciwie, rozróżniając teksty opublikowane decyzją L0 przed niezależną recenzją oraz wydania po niezależnej recenzji.</p>
+    <div class="bcc-entry-block"><strong>Opublikowane decyzją L0 (Wersja robocza, bez niezależnej recenzji):</strong> ${pubVerses} / ${booksCatalog.totalExpectedVerses} wersetów · ${pubChapters.length} / ${booksCatalog.totalChapters} rozdziałów (Ewangelia Jana 1–${jhnChapters.length}, v${esc(jhn1.revision)}).</div>
+    <div class="bcc-entry-block"><strong>Po niezależnej recenzji ludzkiej:</strong> ${verifiedChaps.length} / ${booksCatalog.totalChapters} rozdziałów.</div>
+    ${draftChaps.length ? `<div class="bcc-entry-block"><strong>Szkice nieopublikowane:</strong> ${draftVerses} wersetów · ${draftChaps.length} rozdziałów.</div>` : ''}
     <div class="bcc-entry-block"><strong>Księgi w kanonie:</strong> 66 (Ewangelia Jana w pracach redakcyjnych; kolejne w 7-fazowym harmonogramie).</div>`;
   writeOut('postepy/index.html', buildEditorialPage({
     pathRel: '/postepy/',

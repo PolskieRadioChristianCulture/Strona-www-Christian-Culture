@@ -8,15 +8,20 @@
   "expectedVerseCount": 47,
   "edition": "bcc-pl",
   "revision": "0.4.1",
-  "status": "draft",
+  "status": "published",
   "coverage": "complete",
   "sourceEditionId": "sblgnt",
   "previewAllowed": true,
   "allowUnreviewedPreview": true,
-  "approval": null,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Czarek (L0)",
+    "approvedAt": "2026-12-10",
+    "decisionId": "BCC-DEC-006"
+  },
   "reviewStatus": "pending",
   "updatedAt": "2026-12-10",
-  "editorialNotice": "Wersja robocza 0.4.1 — 10 grudnia 2026 r. Przekład bezpośredni z greckiego tekstu SBLGNT / STEPBible zgodnie z Konstytucją BCC v1.0. Oczekuje na decyzję i recenzję L0.",
+  "editorialNotice": "Wersja robocza, bez niezależnej recenzji (v0.4.1 — opublikowana decyzją L0 BCC-DEC-006, 10 grudnia 2026 r.). Przekład bezpośredni z greckiego tekstu SBLGNT / STEPBible zgodnie z Konstytucją BCC v1.0.",
   "chapterTitle": "Rozdział piąty",
   "verses": [
     {

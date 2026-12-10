@@ -1,9 +1,10 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-10T09:37:36.063Z",
+  "generatedAt": "2026-12-10T09:47:51.988Z",
   "edition": "bcc-pl",
   "revision": "0.4.1",
-  "status": "draft",
+  "status": "published",
+  "reviewStatus": "pending",
   "filesCount": 16,
   "files": [
     {
@@ -15,9 +16,9 @@
       "format": "TXT",
       "mime": "text/plain; charset=utf-8",
       "revision": "0.4.1",
-      "status": "draft",
-      "bytes": 7462,
-      "sha256": "75744fc9f2d9f8025c4df9f38765a93a3d14c534f8c3e96a1903dff060a3cb42",
+      "status": "published",
+      "bytes": 7454,
+      "sha256": "476a3d7183451d2589c3306e990d23ebc1cb933c7cdd915a015af1fdb30a3bb0",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.4.1.txt"
     },
     {
@@ -29,10 +30,10 @@
       "format": "EPUB",
       "mime": "application/epub+zip",
       "revision": "0.4.1",
-      "status": "draft",
+      "status": "published",
       "epubcheck": "PASS",
-      "bytes": 1795864,
-      "sha256": "0652252c2e727f38e06793b8820b5c75129aa9cf36542f010658a1ec47ab682a",
+      "bytes": 1795858,
+      "sha256": "f4f40f4de4f533fa5c4840712f97e8c9d4dbaad01b99e44724d549aaac899f32",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.4.1.epub"
     },
     {
@@ -44,10 +45,10 @@
       "format": "PDF A5",
       "mime": "application/pdf",
       "revision": "0.4.1",
-      "status": "draft",
+      "status": "published",
       "pages": 7,
-      "bytes": 1059250,
-      "sha256": "e9aafcc551fc13d12c7bdfbaadeb81339e47cffff68f69ff88f6616d39e1d02c",
+      "bytes": 1058210,
+      "sha256": "178bcbd3cd4c24cee18cc14a7a6ef3a52c46567b5dd7f147306d8c7263c8a57f",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.4.1.pdf"
     },
     {
@@ -59,10 +60,10 @@
       "format": "PDF A4",
       "mime": "application/pdf",
       "revision": "0.4.1",
-      "status": "draft",
+      "status": "published",
       "pages": 5,
-      "bytes": 1056326,
-      "sha256": "b5467801a18c60e0eec5a405febd0bf9021dedb8e2cfdbe1b0b4fd5e2c92499e",
+      "bytes": 1055264,
+      "sha256": "d2a6d043cc6cbac9f2a27ad5e32966b38ffc01eb4cbea8f84703a0e2676446ea",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-a4-v0.4.1.pdf"
     },
     {
@@ -74,9 +75,9 @@
       "format": "TXT",
       "mime": "text/plain; charset=utf-8",
       "revision": "0.4.1",
-      "status": "draft",
-      "bytes": 36029,
-      "sha256": "c3299003ddd527a0b3e56aa421dd8f1d18131d6cc3dcb297a6f4c1047c63147c",
+      "status": "published",
+      "bytes": 36021,
+      "sha256": "827b125c25804f34e31149718221943e4c6f8b0ee84d74e670a997db12668de4",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-studyjne-v0.4.1.txt"
     },
     {
@@ -88,10 +89,10 @@
       "format": "EPUB",
       "mime": "application/epub+zip",
       "revision": "0.4.1",
-      "status": "draft",
+      "status": "published",
       "epubcheck": "PASS",
-      "bytes": 1806138,
-      "sha256": "e5c7cf2b36e5c131999cbeff5f3d6a0321c41ddf1db087cfbfb7b667ec6a0149",
+      "bytes": 1806132,
+      "sha256": "e0820926fd9fdfef2f79168ae42014d7c78911707619d2ad33b8f63b5221f8df",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-studyjne-v0.4.1.epub"
     },
     {
@@ -103,10 +104,10 @@
       "format": "PDF A5",
       "mime": "application/pdf",
       "revision": "0.4.1",
-      "status": "draft",
+      "status": "published",
       "pages": 26,
-      "bytes": 1432134,
-      "sha256": "aac89ab146ff1f146ec3cca154cd81491d11cc78e634efb78b091a30e3b34adb",
+      "bytes": 1431061,
+      "sha256": "d990b65c5dac63f7c070851969d616e93429a4f76d448d921ca6ed57a4a701fd",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-studyjne-v0.4.1.pdf"
     },
     {
@@ -118,10 +119,10 @@
       "format": "PDF A4",
       "mime": "application/pdf",
       "revision": "0.4.1",
-      "status": "draft",
+      "status": "published",
       "pages": 16,
-      "bytes": 1417982,
-      "sha256": "e86c9bd780120b634a2443b528fc48fcd64883a49381adf15e503c2d2039ddfe",
+      "bytes": 1416939,
+      "sha256": "c8be9bd7bca4935150d77c7189c588b34ba6dd3e10c5f9997389531454a54a15",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-studyjne-a4-v0.4.1.pdf"
     },
     {
@@ -133,9 +134,9 @@
       "format": "TXT",
       "mime": "text/plain; charset=utf-8",
       "revision": "0.4.1",
-      "status": "draft",
-      "bytes": 28808,
-      "sha256": "5df46bf7a77216e28c9946ec427b579b8622850bdc2bd3010703c73ac42102ae",
+      "status": "published",
+      "bytes": 28800,
+      "sha256": "881f19b28dc16effafce1b49c2ba1a857326ca286cee339bb4acf6507de80725",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-05-z-21-pl-czytelnicze-v0.4.1.txt"
     },
     {
@@ -147,10 +148,10 @@
       "format": "EPUB",
       "mime": "application/epub+zip",
       "revision": "0.4.1",
-      "status": "draft",
+      "status": "published",
       "epubcheck": "PASS",
-      "bytes": 1808407,
-      "sha256": "c405db9fa3f70b4d398b5c014885cb76f90e95ef8da5092fac039236325ef27f",
+      "bytes": 1808401,
+      "sha256": "036f450152cb150ca42512cfffb762dbb0574d7eaf1b1c3b988dd97fe282455e",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-05-z-21-pl-czytelnicze-v0.4.1.epub"
     },
     {
@@ -162,10 +163,10 @@
       "format": "PDF A5",
       "mime": "application/pdf",
       "revision": "0.4.1",
-      "status": "draft",
+      "status": "published",
       "pages": 24,
-      "bytes": 1138656,
-      "sha256": "7aa0bbc0194360359208fb3f8b166b5afe1f61f79745130ffaa34b0fc2d24207",
+      "bytes": 1137603,
+      "sha256": "e94ae039aad08c327c72da84365a28d5f99dda7e375db5428d65049a77fe99b3",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-05-z-21-pl-czytelnicze-v0.4.1.pdf"
     },
     {
@@ -177,10 +178,10 @@
       "format": "PDF A4",
       "mime": "application/pdf",
       "revision": "0.4.1",
-      "status": "draft",
+      "status": "published",
       "pages": 13,
-      "bytes": 1127445,
-      "sha256": "b9dd0a2b740efae435d14aac32dc67c8c873a3b5d7105626f09753191fbbe763",
+      "bytes": 1126375,
+      "sha256": "29b512c19d36eb81de6326031793e365a957d282852da45496110736df817225",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-05-z-21-pl-czytelnicze-a4-v0.4.1.pdf"
     },
     {
@@ -192,9 +193,9 @@
       "format": "TXT",
       "mime": "text/plain; charset=utf-8",
       "revision": "0.4.1",
-      "status": "draft",
-      "bytes": 147450,
-      "sha256": "a47c49e4fc6d03a20c26e8f1c77940af71f5c887da4c3137f859696ef1682d47",
+      "status": "published",
+      "bytes": 147442,
+      "sha256": "6b56903a0ceb098d6ef7a77f4ee7552fd8e845b4d8fb335fec2f713d399ae47e",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-05-z-21-pl-studyjne-v0.4.1.txt"
     },
     {
@@ -206,10 +207,10 @@
       "format": "EPUB",
       "mime": "application/epub+zip",
       "revision": "0.4.1",
-      "status": "draft",
+      "status": "published",
       "epubcheck": "PASS",
-      "bytes": 1851625,
-      "sha256": "ab7384173b4bf7d6fc94f2fee941c9b16f14f6407660b3a3c219bde5c16d4cb3",
+      "bytes": 1851619,
+      "sha256": "ac73b3ee8f509fcabb6489b7109e700264aa1fa37d76d42ed235015027289a7f",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-05-z-21-pl-studyjne-v0.4.1.epub"
     },
     {
@@ -221,10 +222,10 @@
       "format": "PDF A5",
       "mime": "application/pdf",
       "revision": "0.4.1",
-      "status": "draft",
+      "status": "published",
       "pages": 102,
-      "bytes": 1843248,
-      "sha256": "d2b09fea5046f005e7fa4b16b42e1c7f6fdac246a3b8a5faf8bf04f57cbbb44a",
+      "bytes": 1842174,
+      "sha256": "ef118210e4a3f737e70b51e45429fec6b93d70d5ef5591c97bf160a35b6d6d03",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-05-z-21-pl-studyjne-v0.4.1.pdf"
     },
     {
@@ -236,10 +237,10 @@
       "format": "PDF A4",
       "mime": "application/pdf",
       "revision": "0.4.1",
-      "status": "draft",
+      "status": "published",
       "pages": 57,
-      "bytes": 1785156,
-      "sha256": "f2722a17e36d4dd05aac2ace8bba7c0aa2f5404c572e30a849f34c840cd19d58",
+      "bytes": 1784087,
+      "sha256": "89255a8b10e064a76b24faa1b1f5183f9c6ee054ace0171fb5546d76ad8f4dc0",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-05-z-21-pl-studyjne-a4-v0.4.1.pdf"
     }
   ]

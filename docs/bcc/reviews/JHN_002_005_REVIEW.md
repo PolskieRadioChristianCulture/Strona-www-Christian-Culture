@@ -40,6 +40,6 @@
 
 ---
 
-## 3. Decyzja dla L0 (Czarka)
+## 3. Decyzja L0 (Czarka)
 
-Po przejrzeniu J 1 (`v0.4.1`) oraz J 2–5 (`v0.4.1`) na stronie `/biblia-christian-culture/jana/` możesz zatwierdzić całą partię 5 rozdziałów do publikacji (`status: "published"`, `allowUnreviewedPublication: true` z etykietą pkt 25 *„Wersja robocza, bez niezależnej recenzji”*) lub wskazać ewentualne poprawki w wersetach powyżej.
+Zatwierdzono do publikacji seryjnej dnia **2026-12-10** zgodnie z `BCC-DEC-006` (`status: "published"`, `allowUnreviewedPublication: true`, `reviewStatus: "pending"`, etykieta pkt 25 Konstytucji: *„Wersja robocza, bez niezależnej recenzji”*). Miejsca `YELLOW` pozostają udokumentowane w Warstwie III (`Głębia`) do niezależnej recenzji ludzkiej.

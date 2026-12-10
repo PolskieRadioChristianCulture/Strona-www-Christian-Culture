@@ -58,37 +58,41 @@ function startStaticServer(rootDir) {
   });
 }
 
-test('BCC Data v0.4.0 & Workflow Gate: 51 verses, 7 pericopes, footnote, study layers preserved, draft isolated', () => {
+test('BCC Data v0.4.1 & Workflow Gate: 213 verses (JHN 1-5), 7 pericopes in J1, study layers preserved, published via L0 decision BCC-DEC-006', () => {
   const val = runBccValidation();
   assert.equal(val.ok, true, val.errors.join('; '));
   assert.equal(val.stats.booksCount, 66);
-  assert.equal(val.stats.publishedChapters, 0);
+  assert.equal(val.stats.publishedChapters, 5);
 
   const { chapters, changelog } = loadBccData();
   const jhn1 = chapters.find((c) => c.bookId === 'JHN' && c.chapter === 1);
-  assert.equal(jhn1.revision, '0.4.0');
-  assert.equal(jhn1.status, 'draft');
+  assert.equal(jhn1.revision, '0.4.1');
+  assert.equal(jhn1.status, 'published');
+  assert.equal(jhn1.reviewStatus, 'pending');
+  assert.equal(jhn1.allowUnreviewedPublication, true);
   assert.equal(jhn1.verses.length, 51);
   assert.equal(jhn1.pericopes.length, 7);
-  assert.equal(jhn1.footnotes.length, 1);
-  assert.ok(jhn1.originalLayer.length >= 5, 'Original layer preserved');
+  assert.ok(jhn1.footnotes.length >= 3, 'Audit footnotes preserved');
+  assert.ok(jhn1.originalLayer.length >= 51, 'Original layer preserved across all 51 verses');
   assert.ok(jhn1.studyNotes.length >= 7, 'Study notes preserved');
   assert.ok(jhn1.variants.length >= 2, 'Variants preserved');
   assert.ok(jhn1.reflections.length >= 1, 'Reflections preserved');
   assert.ok(changelog.entries.some((e) => e.revision === '0.1.0'), 'v0.1.0 history retained');
-  assert.ok(changelog.entries.some((e) => e.revision === '0.4.0'), 'v0.4.0 changelog added');
-  assert.equal(isEligibleForPublicIndex(jhn1), false);
+  assert.ok(changelog.entries.some((e) => e.revision === '0.4.0'), 'v0.4.0 changelog retained');
+  assert.ok(changelog.entries.some((e) => e.revision === '0.4.1' && e.status === 'published'), 'v0.4.1 publish entry added');
+  assert.equal(isEligibleForPublicIndex(jhn1), true);
 
   assert.equal(canTransitionStatus('draft', 'published'), false);
   assert.equal(canTransitionStatus('published', 'in_review'), true);
-  assert.equal(fs.existsSync(path.join(BCC_DIR, 'jana', '2', 'index.html')), false);
+  assert.equal(fs.existsSync(path.join(BCC_DIR, 'jana', '5', 'index.html')), true);
 });
 
-test('BCC Public HTML & Security Invariants: noindex on draft, canonical CC-ONE & GA4, zero Mission Control leak', () => {
+test('BCC Public HTML & Security Invariants: indexable + unreviewed label per pkt 25, canonical CC-ONE & GA4, zero Mission Control leak', () => {
   const htmlRelPaths = [
     'index.html',
     'jana/index.html',
     'jana/1/index.html',
+    'jana/5/index.html',
     'jana/1/tekst/index.html',
     'metodologia/index.html',
     'postepy/index.html',
@@ -99,16 +103,21 @@ test('BCC Public HTML & Security Invariants: noindex on draft, canonical CC-ONE 
 
   for (const rel of htmlRelPaths) {
     const html = fs.readFileSync(path.join(BCC_DIR, rel), 'utf8');
-    assert.match(html, /<meta name="robots" content="noindex, nofollow"\s*\/>/, `Expected noindex in ${rel}`);
+    assert.match(html, /<meta name="robots" content="index, follow"\s*\/>/, `Expected index, follow in ${rel}`);
     assert.doesNotMatch(html, /Mission Control/i, `Forbidden internal term in ${rel}`);
-    if (rel !== 'jana/1/tekst/index.html') {
+    if (!rel.endsWith('/tekst/index.html')) {
       assert.match(html, /<\/script><script src="\/js\/cc-analytics\.js\?v=20261026_1" defer><\/script>/);
       assert.match(html, /src="\/js\/cc-core\.js\?v=20261128_ccone1" defer data-cc-one="1"/);
     }
   }
 
+  for (const rel of ['index.html', 'jana/index.html', 'jana/1/index.html', 'jana/5/index.html', 'jana/1/tekst/index.html']) {
+    const html = fs.readFileSync(path.join(BCC_DIR, rel), 'utf8');
+    assert.match(html, /Wersja robocza, bez niezależnej recenzji/, `Expected Constitution pkt 25 status label in ${rel}`);
+  }
+
   const szukaj = fs.readFileSync(path.join(ROOT, 'szukaj', 'catalog.json'), 'utf8');
-  assert.doesNotMatch(szukaj, /biblia-christian-culture\/jana\/1/);
+  assert.match(szukaj, /biblia-christian-culture/);
 });
 
 test('BCC Export Manifest & Cross-Format Snapshot Parity: all 51 verses + 7 pericopes + footnote match across HTML, PDF, EPUB, TXT', async () => {
@@ -116,8 +125,9 @@ test('BCC Export Manifest & Cross-Format Snapshot Parity: all 51 verses + 7 peri
   const jhn1 = chapters[0];
   const manifestPath = path.join(BCC_DIR, 'exports', 'manifest.json');
   const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
-  assert.equal(manifest.revision, '0.4.0');
-  assert.ok(manifest.files.length >= 14);
+  assert.equal(manifest.revision, '0.4.1');
+  assert.equal(manifest.status, 'published');
+  assert.ok(manifest.files.length >= 16);
 
   for (const f of manifest.files) {
     const full = path.join(BCC_DIR, 'exports', f.filename);
@@ -133,8 +143,8 @@ test('BCC Export Manifest & Cross-Format Snapshot Parity: all 51 verses + 7 peri
 
   const readerHtml = fs.readFileSync(path.join(BCC_DIR, 'jana', '1', 'index.html'), 'utf8');
   const cleanHtml = fs.readFileSync(path.join(BCC_DIR, 'jana', '1', 'tekst', 'index.html'), 'utf8');
-  const txtContent = fs.readFileSync(path.join(BCC_DIR, 'exports', 'bcc-jana-01-pl-czytelnicze-v0.4.0.txt'), 'utf8');
-  const pdfBuf = fs.readFileSync(path.join(BCC_DIR, 'exports', 'bcc-jana-01-pl-czytelnicze-v0.4.0.pdf'));
+  const txtContent = fs.readFileSync(path.join(BCC_DIR, 'exports', 'bcc-jana-01-pl-czytelnicze-v0.4.1.txt'), 'utf8');
+  const pdfBuf = fs.readFileSync(path.join(BCC_DIR, 'exports', 'bcc-jana-01-pl-czytelnicze-v0.4.1.pdf'));
   const parser = new PDFParse({ data: pdfBuf });
   const parsedPdf = await parser.getText();
   await parser.destroy();
