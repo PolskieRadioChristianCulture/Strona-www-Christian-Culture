@@ -426,7 +426,7 @@ function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFi
   <div class="bcc-modal-backdrop" id="bccExportsModal" hidden>
     <div class="bcc-modal" role="dialog" aria-modal="true" aria-labelledby="bccExportsTitle">
       <div class="bcc-modal-head">
-        <h3 id="bccExportsTitle">Wydania do pobrania (PDF, EPUB 3, TXT)</h3>
+        <h3 id="bccExportsTitle">Wydania do pobrania<span style="display:block;font-family:var(--sans);font-size:13px;font-weight:500;color:var(--gold);margin-top:4px;letter-spacing:0.04em;">(PDF, EPUB 3, TXT)</span></h3>
         <button type="button" class="bcc-btn" data-close-modal="bccExportsModal">Zamknij</button>
       </div>
       <p class="bcc-status-note" style="margin-bottom:12px;">Wszystkie pliki generowane z jednego źródła. Wydania studyjne zawierają tekst grecki, glosy i przypisy.</p>

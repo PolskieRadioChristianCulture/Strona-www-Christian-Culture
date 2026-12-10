@@ -156,7 +156,7 @@ async function generateCoverPngBuffer({ title, subtitle, scopeLabel, revision, s
     <text x="400" y="470" fill="#D5D2C8" font-family="serif" font-size="26" text-anchor="middle">${esc(subtitle)}</text>
     <line x1="250" y1="560" x2="550" y2="560" stroke="#A77D48" stroke-width="2"/>
     <text x="400" y="640" fill="#DFBE8A" font-family="sans-serif" font-size="24" text-anchor="middle">${esc(scopeLabel)}</text>
-    <text x="400" y="700" fill="#B6B5AC" font-family="sans-serif" font-size="20" text-anchor="middle">Wersja ${esc(revision)} · ${esc(statusLabel)}</text>
+    <text x="400" y="700" fill="#B6B5AC" font-family="sans-serif" font-size="20" text-anchor="middle">Osobisty przekład Pisma Świętego</text>
     <text x="400" y="1060" fill="#B6B5AC" font-family="sans-serif" font-size="20" text-anchor="middle">polskieradio.cc/biblia-christian-culture</text>
   </svg>`;
   return sharp(Buffer.from(svg)).png().toBuffer();
@@ -170,16 +170,14 @@ function resolveExportStatusLabel(chapters) {
 }
 
 export function buildTxtContent({ book, chapters, profile, scopeLabel, canonicalUrl }) {
-  const rev = chapters[0].revision;
-  const statusLabel = resolveExportStatusLabel(chapters);
   const lines = [
     'BIBLIA CHRISTIAN CULTURE (BCC)',
     `${book.name} — ${scopeLabel}`,
-    `Profil: ${profile} | Wersja: ${rev} | Status: ${statusLabel} | Data: ${chapters[0].updatedAt}`,
+    `Wydanie ${profile}`,
     `Adres kanoniczny: ${canonicalUrl}`,
     'Wydanie bezpłatne: Biblia Christian Culture jest całkowicie za darmo (Mt 10,8).',
     'Fundacja i dobrowolne wsparcie misji: https://polskieradio.cc/fundacja/ | https://polskieradio.cc/wspieraj | BLIK: 537 137 043 | Zrzutka: https://zrzutka.pl/z/ChristianCulture | Patronite: https://patronite.pl/CRISTIANCULTURE | Revolut: https://revolut.me/christianculture',
-    `Podstawa tekstualna: WLC/OSHB (ST) i SBLGNT/STEPBible (NT) | Licencja końcowa: do decyzji L0 (zob. NOTICE).`,
+    `Podstawa tekstualna: WLC / OSHB (ST) oraz SBLGNT / STEPBible (NT).`,
     '====================================================================',
     ''
   ];
@@ -207,7 +205,7 @@ export function buildTxtContent({ book, chapters, profile, scopeLabel, canonical
 
     if (profile === 'studyjne') {
       if (Array.isArray(ch.originalLayer) && ch.originalLayer.length) {
-        lines.push('', '--- WARSTWA ORYGINAŁU (DO WERYFIKACJI) ---', '');
+        lines.push('', '--- WARSTWA ORYGINAŁU ---', '');
         for (const o of ch.originalLayer) {
           lines.push(`[${o.verseId}] ${o.greekFocus || o.hebrewFocus || ''}`);
           if (o.transliteration) lines.push(`Transliteracja: ${o.transliteration}`);
@@ -216,7 +214,7 @@ export function buildTxtContent({ book, chapters, profile, scopeLabel, canonical
         }
       }
       if (Array.isArray(ch.studyNotes) && ch.studyNotes.length) {
-        lines.push('--- STUDIUM I ETYMOLOGIA (DO WERYFIKACJI) ---', '');
+        lines.push('--- STUDIUM I ETYMOLOGIA ---', '');
         for (const s of ch.studyNotes) {
           lines.push(`• ${s.term} (${s.verseRefs.join(', ')}): ${s.summary}`);
         }
@@ -574,7 +572,7 @@ html, body {
           ${logoB64 ? `<img class="top-logo" src="data:${logoMime};base64,${logoB64}" alt="Logo Biblia Christian Culture" />` : '<p class="brand-kicker">Biblia Christian Culture</p>'}
           <h1 class="doc-title">${esc(book.name)}</h1>
           <p class="doc-sub">${esc(scopeLabel)}</p>
-          <div class="meta-pill">Wydanie ${esc(profile)} · Wersja ${esc(rev)} (${esc(statusLabel)}) · ${esc(updatedAt)}</div>
+          <div class="meta-pill">Wydanie ${esc(profile)}</div>
         </div>
 
         <div class="free-box">
@@ -597,7 +595,7 @@ html, body {
         <div class="bottom-note">
           <div>
             <div>Strona główna i aktualizacje: <strong style="color:#E7C983;">${esc(canonicalUrl)}</strong></div>
-            <div>Podstawa tekstualna: WLC / OSHB (ST) oraz SBLGNT / STEPBible (NT). Wybór licencji końcowej w trakcie decyzji L0 (NOTICE).</div>
+            <div>Podstawa tekstualna: WLC / OSHB (ST) oraz SBLGNT / STEPBible (NT).</div>
           </div>
           ${qrB64 ? `<div class="qr-box"><img src="data:${qrMime};base64,${qrB64}" alt="Kod QR do strony Biblia Christian Culture" /><span>Zeskanuj QR</span></div>` : ''}
         </div>
@@ -744,7 +742,7 @@ h3.pericope {
 <body>
   ${bodyHtml}
   <footer class="colophon">
-    <p style="margin:0;">Biblia Christian Culture (BCC) · v${esc(rev)} · ${esc(statusLabel)} · Bezpłatnie do czytania i pobrania: ${esc(canonicalUrl)} · Wsparcie misji i Fundacji: https://polskieradio.cc/wspieraj (BLIK 537 137 043)</p>
+    <p style="margin:0;">Biblia Christian Culture · Bezpłatnie do czytania i pobrania: ${esc(canonicalUrl)} · Wsparcie misji i Fundacji: https://polskieradio.cc/wspieraj (BLIK 537 137 043)</p>
   </footer>
 </body>
 </html>`;
@@ -768,7 +766,7 @@ h3.pericope {
       printBackground: true,
       outline: true,
       displayHeaderFooter: true,
-      headerTemplate: `<div style="width:100%;font-family:sans-serif;font-size:7pt;color:#666;padding:0 14mm;display:flex;justify-content:space-between;"><span>Biblia Christian Culture · ${esc(book.name)}</span><span>v${esc(rev)}</span></div>`,
+      headerTemplate: `<div style="width:100%;font-family:sans-serif;font-size:7pt;color:#666;padding:0 14mm;display:flex;justify-content:space-between;"><span>Biblia Christian Culture · ${esc(book.name)}</span><span>Wydanie ${esc(profile)}</span></div>`,
       footerTemplate: `<div style="width:100%;font-family:sans-serif;font-size:7.5pt;color:#555;padding:0 14mm;display:flex;justify-content:space-between;"><span>${esc(canonicalUrl)}</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`
     });
 
@@ -846,7 +844,7 @@ h1,h2,h3{font-family:Georgia,serif;color:#111;}
     },
     {
       name: 'OEBPS/title.xhtml',
-      data: `<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pl" lang="pl"><head><meta charset="utf-8"/><title>${esc(fullTitle)}</title><link rel="stylesheet" type="text/css" href="style.css"/></head><body style="margin:3%;background-color:#0B0B0A;color:#EFE8D8;"><div class="bcc-front-wrap"><div class="bcc-front-inner">${hasLogoPng ? '<p style="margin:0 0 0.4em;"><img src="logo.png" alt="Logo Biblia Christian Culture" style="width:120px;height:120px;"/></p>' : '<p class="bcc-front-kicker">Biblia Christian Culture</p>'}<h1 class="bcc-front-title">${esc(book.name)}</h1><p class="bcc-front-sub">${esc(scopeLabel)}</p><p class="meta-line" style="color:#B9AF9B;">Wydanie ${esc(profile)} · Wersja ${esc(rev)} (${esc(statusLabel)}) · ${esc(chapters[0].updatedAt)}</p><div class="bcc-front-free"><h2>Słowo Boże całkowicie za darmo</h2><p>„Darmo otrzymaliście, darmo dawajcie” (Mt 10,8). Ten przekład Pisma Świętego — podobnie jak Radio Christian Culture 24/7, Biblia Audio i Akademia Biblijna — jest i pozostanie całkowicie bezpłatny dla każdego człowieka.</p></div><div class="bcc-front-support"><h3>Fundacja Christian Culture i Dobrowolne Wsparcie</h3><p style="margin:0 0 0.5em;">Możesz dobrowolnie wesprzeć rozwój przekładu, serwery oraz inicjatywę <a href="https://polskieradio.cc/fundacja/">Fundacji Christian Culture</a>:</p><p style="margin:0 0 0.35em;"><strong>BLIK na telefon:</strong> 537 137 043</p><p style="margin:0 0 0.35em;"><strong>Strona wsparcia:</strong> <a href="https://polskieradio.cc/wspieraj">https://polskieradio.cc/wspieraj</a></p><p style="margin:0 0 0.35em;"><strong>Zrzutka.pl:</strong> <a href="https://zrzutka.pl/z/ChristianCulture">https://zrzutka.pl/z/ChristianCulture</a></p><p style="margin:0 0 0.35em;"><strong>Patronite:</strong> <a href="https://patronite.pl/CRISTIANCULTURE">https://patronite.pl/CRISTIANCULTURE</a></p><p style="margin:0 0 0.35em;"><strong>Revolut:</strong> <a href="https://revolut.me/christianculture">https://revolut.me/christianculture</a></p><p style="margin:0;"><strong>Przelew misyjny (treści biblijne i aplikacje · Cezary Rogowski):</strong><br/>PLN: 48 2910 0006 0000 0000 0527 2629<br/>EUR / GBP / USD IBAN: LT23 3250 0920 7156 6231</p></div>${hasQrPng ? '<p style="margin:0.8em 0 0.3em;"><img src="qr.png" alt="Kod QR do strony Biblia Christian Culture" style="width:128px;height:128px;"/></p>' : ''}<p class="meta-line" style="color:#9E9583;">Kanoniczny adres: <a href="${esc(canonicalUrl)}" style="color:#E7C983;">${esc(canonicalUrl)}</a><br/>Podstawa tekstualna: WLC / OSHB (ST) oraz SBLGNT / STEPBible (NT). Licencja końcowa w decyzji L0 (NOTICE).</p></div></div></body></html>\n`
+      data: `<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="pl" lang="pl"><head><meta charset="utf-8"/><title>${esc(fullTitle)}</title><link rel="stylesheet" type="text/css" href="style.css"/></head><body style="margin:3%;background-color:#0B0B0A;color:#EFE8D8;"><div class="bcc-front-wrap"><div class="bcc-front-inner">${hasLogoPng ? '<p style="margin:0 0 0.4em;"><img src="logo.png" alt="Logo Biblia Christian Culture" style="width:120px;height:120px;"/></p>' : '<p class="bcc-front-kicker">Biblia Christian Culture</p>'}<h1 class="bcc-front-title">${esc(book.name)}</h1><p class="bcc-front-sub">${esc(scopeLabel)}</p><p class="meta-line" style="color:#B9AF9B;">Wydanie ${esc(profile)}</p><div class="bcc-front-free"><h2>Słowo Boże całkowicie za darmo</h2><p>„Darmo otrzymaliście, darmo dawajcie” (Mt 10,8). Ten przekład Pisma Świętego — podobnie jak Radio Christian Culture 24/7, Biblia Audio i Akademia Biblijna — jest i pozostanie całkowicie bezpłatny dla każdego człowieka.</p></div><div class="bcc-front-support"><h3>Fundacja Christian Culture i Dobrowolne Wsparcie</h3><p style="margin:0 0 0.5em;">Możesz dobrowolnie wesprzeć rozwój przekładu, serwery oraz inicjatywę <a href="https://polskieradio.cc/fundacja/">Fundacji Christian Culture</a>:</p><p style="margin:0 0 0.35em;"><strong>BLIK na telefon:</strong> 537 137 043</p><p style="margin:0 0 0.35em;"><strong>Strona wsparcia:</strong> <a href="https://polskieradio.cc/wspieraj">https://polskieradio.cc/wspieraj</a></p><p style="margin:0 0 0.35em;"><strong>Zrzutka.pl:</strong> <a href="https://zrzutka.pl/z/ChristianCulture">https://zrzutka.pl/z/ChristianCulture</a></p><p style="margin:0 0 0.35em;"><strong>Patronite:</strong> <a href="https://patronite.pl/CRISTIANCULTURE">https://patronite.pl/CRISTIANCULTURE</a></p><p style="margin:0 0 0.35em;"><strong>Revolut:</strong> <a href="https://revolut.me/christianculture">https://revolut.me/christianculture</a></p><p style="margin:0;"><strong>Przelew misyjny (treści biblijne i aplikacje · Cezary Rogowski):</strong><br/>PLN: 48 2910 0006 0000 0000 0527 2629<br/>EUR / GBP / USD IBAN: LT23 3250 0920 7156 6231</p></div>${hasQrPng ? '<p style="margin:0.8em 0 0.3em;"><img src="qr.png" alt="Kod QR do strony Biblia Christian Culture" style="width:128px;height:128px;"/></p>' : ''}<p class="meta-line" style="color:#9E9583;">Kanoniczny adres: <a href="${esc(canonicalUrl)}" style="color:#E7C983;">${esc(canonicalUrl)}</a><br/>Podstawa tekstualna: WLC / OSHB (ST) oraz SBLGNT / STEPBible (NT).</p></div></div></body></html>\n`
     }
   ];
 

@@ -177,6 +177,8 @@ test('BCC Export Manifest & Cross-Format Snapshot Parity: all 51 verses + 7 peri
 
   assert.ok(readerHtml.includes('Namaszczony.'), 'Missing footnote in readerHtml');
   assert.ok(normPdf.includes('Namaszczony.'), 'Missing footnote in PDF');
+  assert.doesNotMatch(txtContent, /Wersja robocza|bez niezależnej recenzji|decyzji L0|NOTICE|Wersja 0\.5\.0/);
+  assert.doesNotMatch(normPdf, /Wersja robocza|bez niezależnej recenzji|decyzji L0|NOTICE|Wersja 0\.5\.0/);
 
   // Single source of truth for John 1:1 across landing hero, reader, clean HTML, PDF, TXT, and promo pack
   const landingHtml = fs.readFileSync(path.join(BCC_DIR, 'index.html'), 'utf8');
