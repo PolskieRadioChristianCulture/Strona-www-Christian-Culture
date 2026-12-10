@@ -291,8 +291,8 @@ async function scheduleVisibility(page, { date, time }, premiere) {
 export function uploadStateFromText(text) {
   const t = (text || '').toLowerCase();
   if (/nie udało|niepowodzenie|failed|przesyłanie anulowane|upload cancel/.test(t)) return 'error';
-  // „Przetwarzam do 4K…” = plik jest już w całości na YouTube (przetwarzanie dzieje się po stronie serwera)
-  if (/zakończon|complete|przetwarza|przetworzon|processing|processed|sprawdzan|100\s*%/.test(t)) return 'done';
+  // „Przetwarzam do 4K…” / „Sprawdzam: ...” = plik jest już w całości na YouTube (przetwarzanie dzieje się po stronie serwera)
+  if (/zakończon|complete|przetwarza|przetworzon|processing|processed|sprawdzan|sprawdzam|checking|weryfikacja trwa|weryfikacja została|100\s*%/.test(t)) return 'done';
   if (/przesyłanie|przesłano|uploading|uploaded|pozostał|remaining|\d+\s*%/.test(t)) return 'uploading';
   return 'unknown';
 }

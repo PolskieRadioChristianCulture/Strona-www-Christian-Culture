@@ -27,8 +27,8 @@ test('ochrona przed dublami: ten sam plik na tym samym kanale jest blokowany, ma
 });
 
 test('stan przesyłania rozpoznawany z etykiety Studio (PL/EN)', () => {
-  for (const [s, e] of [['Przesłano 50%', 'uploading'], ['Przesyłanie: 37%… Pozostało 5 min', 'uploading'], ['Uploading 12%', 'uploading'],
-    ['Przesłano 100%', 'done'], ['Przetwarzam do 4K ... 4 minuty do końca', 'done'], ['Przesyłanie zakończone', 'done'], ['Upload complete … Processing', 'done'],
+  for (const [s, e] of [['Przesłano 50%', 'uploading'], ['Przesłano 50% Wkrótce nastąpi weryfikacja', 'uploading'], ['Przesyłanie: 37%… Pozostało 5 min', 'uploading'], ['Uploading 12%', 'uploading'],
+    ['Przesłano 100%', 'done'], ['Przetwarzam do 4K ... 4 minuty do końca', 'done'], ['Sprawdzam: 46% ... 6 minut do końca', 'done'], ['Weryfikacja trwa dłużej niż zwykle, ale nadal jest w toku. Więcej informacji', 'done'], ['Checking 42% ... 5 minutes left', 'done'], ['Przesyłanie zakończone', 'done'], ['Upload complete … Processing', 'done'],
     ['Nie udało się przesłać pliku', 'error'], ['', 'unknown']]) assert.equal(uploadStateFromText(s), e, s);
 });
 
