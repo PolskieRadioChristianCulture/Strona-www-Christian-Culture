@@ -813,14 +813,19 @@ summary:focus-visible,
   line-height: 1.65;
 }
 
-/* On-demand Verse Action Bar */
+/* On-demand Verse Action Bar (osadzane bezpośrednio pod akapitem klikniętego wersetu) */
 .bcc-verse-menu {
   max-width: 650px;
-  margin: 24px auto;
+  margin: 14px 0 22px;
   padding: 16px;
   border: 1px solid var(--gold);
-  border-radius: 4px;
+  border-top: 3px solid var(--gold);
+  border-radius: 6px;
   background: var(--paper);
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.55;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.14);
 }
 
 .bcc-verse-menu-head {
@@ -828,7 +833,36 @@ summary:focus-visible,
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
+}
+
+.bcc-verse-quote-preview {
+  margin: 0 0 12px;
+  padding: 8px 12px;
+  border-left: 2px solid var(--gold);
+  font-family: var(--serif);
+  font-size: 15.5px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.bcc-auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 14px 0;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.bcc-auth-divider::before,
+.bcc-auth-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--line);
 }
 
 .bcc-verse-actions {

@@ -89,8 +89,8 @@ function renderHead({ title, description, canonicalPath, robots, jsonLd }) {
 ${GA4_SNIPPET}
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
-  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261210_6" />
-  <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261210_1"></script>
+  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261210_7" />
+  <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261210_2"></script>
 </head>`;
 }
 
@@ -209,6 +209,8 @@ function renderMenuDrawer() {
       <div style="border-top:1px solid var(--line);padding-top:16px;margin-bottom:18px;">
         <p class="bcc-eyebrow" style="margin:0 0 8px;">Konto i tryb offline</p>
         <p id="bccIdentityStatus" class="bcc-status-note" style="margin-bottom:10px;">Czytasz bez logowania.</p>
+        <button type="button" class="bcc-btn bcc-btn-primary" id="bccMenuLoginBtn" style="width:100%;margin-bottom:8px;">Zaloguj się w BCC</button>
+        <button type="button" class="bcc-btn" id="bccMenuLogoutBtn" hidden style="width:100%;margin-bottom:8px;">Wyloguj się</button>
         <button type="button" class="bcc-btn" id="bccClearOfflineBtn" style="width:100%;">Wyczyść pamięć offline BCC</button>
         <p id="bccOfflineStatus" class="bcc-status-msg" role="status" aria-live="polite"></p>
       </div>
@@ -394,6 +396,48 @@ function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFi
         <a class="bcc-btn" href="https://elevenreader.io/" target="_blank" rel="noopener noreferrer">Otwórz ElevenReader ↗</a>
       </div>
       <p id="bccElevenStatus" class="bcc-status-msg" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <div class="bcc-modal-backdrop" id="bccAuthModal" hidden>
+    <div class="bcc-modal" role="dialog" aria-modal="true" aria-labelledby="bccAuthTitle">
+      <div class="bcc-modal-head">
+        <h3 id="bccAuthTitle">Konto Christian Culture — bez opuszczania Biblii</h3>
+        <button type="button" class="bcc-btn" data-close-modal="bccAuthModal">Zamknij</button>
+      </div>
+      <p class="bcc-status-note" style="margin-bottom:14px;">Logowanie odbywa się bezpośrednio na tej stronie — zachowujesz swój rozdział i zaznaczony werset.</p>
+      <div id="bccAuthGuestBox">
+        <button type="button" class="bcc-btn bcc-btn-primary" id="bccAuthGoogleBtn" style="width:100%;">Zaloguj przez Google</button>
+        <div class="bcc-auth-divider"><span>lub e-mail i hasło</span></div>
+        <form id="bccAuthEmailForm" novalidate style="display:grid;gap:10px;">
+          <div id="bccAuthNameWrap" hidden>
+            <label style="font-size:13px;display:block;">Imię lub podpis publiczny
+              <input type="text" id="bccAuthName" class="bcc-input" maxlength="80" autocomplete="name" placeholder="Np. Jan Kowalski" style="margin-top:4px;" />
+            </label>
+          </div>
+          <label style="font-size:13px;display:block;">Adres e-mail
+            <input type="email" id="bccAuthEmail" class="bcc-input" autocomplete="email" required placeholder="twoj@email.pl" style="margin-top:4px;" />
+          </label>
+          <label style="font-size:13px;display:block;">Hasło
+            <input type="password" id="bccAuthPassword" class="bcc-input" autocomplete="current-password" minlength="6" required placeholder="Minimum 6 znaków" style="margin-top:4px;" />
+          </label>
+          <div id="bccAuthConsentWrap" hidden>
+            <label style="display:flex;gap:8px;align-items:flex-start;font-size:13px;min-height:44px;padding-top:6px;">
+              <input type="checkbox" id="bccAuthConsent" />
+              <span>Akceptuję <a href="/polityka-prywatnosci" target="_blank" rel="noopener noreferrer" style="color:var(--gold);text-decoration:underline;">politykę prywatności</a> konta Christian Culture / LUMINA.</span>
+            </label>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px;">
+            <button type="submit" class="bcc-btn bcc-btn-primary" id="bccAuthSubmitBtn">Zaloguj przez e-mail</button>
+            <button type="button" class="bcc-btn" id="bccAuthModeToggle">Nie masz konta? Załóż konto tutaj</button>
+          </div>
+        </form>
+      </div>
+      <div id="bccAuthSignedInBox" hidden style="display:grid;gap:12px;">
+        <p class="bcc-status-note">Zalogowano jako: <strong id="bccAuthUserLabel">Czytelnik</strong>.</p>
+        <button type="button" class="bcc-btn" id="bccAuthLogoutBtn" style="justify-self:start;">Wyloguj się</button>
+      </div>
+      <p id="bccAuthStatus" class="bcc-status-msg" role="status" aria-live="polite"></p>
     </div>
   </div>`;
 }
@@ -612,7 +656,7 @@ function buildChapterPage({ booksCatalog, jhnChapters, ch, prevCh, nextCh, manif
 
   const origHtml = ch.originalLayer
     .map(
-      (o) => `<article class="bcc-entry-block">
+      (o) => `<article class="bcc-entry-block" id="orig-${esc(o.verseId)}">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>${esc(o.verseId)}</strong>
         <span class="bcc-tag">${esc(o.verificationStatus)}</span>
@@ -727,18 +771,21 @@ ${renderQuietTopbar({ bookLabel: `Ewangelia Jana / ${ch.chapter}`, isReader: tru
 
         <div class="bcc-verse-menu" id="bccVerseMenu" hidden>
           <div class="bcc-verse-menu-head">
-            <strong id="bccVerseMenuTitle">${esc(ch.shortRef || `J ${ch.chapter}`)},1</strong>
+            <strong id="bccVerseMenuTitle">${esc(ch.shortRef || `J ${ch.chapter}`)},1 · Biblia Christian Culture</strong>
             <button type="button" class="bcc-btn" id="bccVerseMenuClose">Zamknij</button>
           </div>
+          <p class="bcc-verse-quote-preview" id="bccVerseQuotePreview"></p>
           <div class="bcc-verse-actions">
-            <button type="button" class="bcc-btn bcc-btn-primary" id="bccVerseCopyBtn">Kopiuj</button>
-            <button type="button" class="bcc-btn" id="bccVerseShareBtn">Udostępnij</button>
-            <button type="button" class="bcc-btn" id="bccVerseHighlightBtn">Podkreśl</button>
-            <button type="button" class="bcc-btn" id="bccVerseBookmarkBtn">Zakładka</button>
-            <button type="button" class="bcc-btn" id="bccVerseNoteToggleBtn">Notatka</button>
-            <button type="button" class="bcc-btn" id="bccVerseProposeBtn">Zaproponuj swoją wersję</button>
+            <button type="button" class="bcc-btn bcc-btn-primary" id="bccVerseHighlightBtn" aria-pressed="false">Podkreśl</button>
+            <button type="button" class="bcc-btn" id="bccVerseNoteToggleBtn">Notatka / Pisanie</button>
+            <button type="button" class="bcc-btn" id="bccVerseProposeBtn">Zaproponuj wersję</button>
             <button type="button" class="bcc-btn" id="bccVerseListenFromBtn">Słuchaj stąd</button>
+            <button type="button" class="bcc-btn" id="bccVerseBookmarkBtn" aria-pressed="false">Zakładka</button>
+            <button type="button" class="bcc-btn" id="bccVerseCopyBtn">Kopiuj</button>
+            <button type="button" class="bcc-btn" id="bccVerseShareBtn">Udostępnij</button>
+            <button type="button" class="bcc-btn" id="bccVerseOrigBtn">Oryginał</button>
             <button type="button" class="bcc-btn" id="bccVerseStudyBtn">Studium</button>
+            <button type="button" class="bcc-btn" id="bccVersePersonalBtn">Osobiście</button>
             <a class="bcc-btn" id="bccVerseFeedbackLink" href="/biblia-christian-culture/zglos-uwage/?verse=JHN.${ch.chapter}.1&amp;rev=${esc(ch.revision)}">Zgłoś uwagę</a>
           </div>
           <div class="bcc-note-editor" id="bccNoteEditor" hidden>
@@ -753,8 +800,8 @@ ${renderQuietTopbar({ bookLabel: `Ewangelia Jana / ${ch.chapter}`, isReader: tru
             <p class="bcc-status-note" style="margin:0 0 10px;">Alternatywy społeczności są oddzielone od tekstu BCC i nie stanowią natchnionego Pisma. Publicznie pojawiają się po zatwierdzeniu przez redakcję.</p>
             <div id="bccVerseAlternativesList" class="bcc-alt-list"></div>
             <div id="bccProposalAuthGate" class="bcc-alt-card">
-              <p class="bcc-status-note" style="margin:0 0 10px;">Zaloguj się w Lumina, aby zaproponować własną wersję wersetu do przeglądu redakcyjnego.</p>
-              <a class="bcc-btn bcc-btn-primary" id="bccProposalLoginLink" href="/lumina-login">Zaloguj się w Lumina →</a>
+              <p class="bcc-status-note" style="margin:0 0 10px;">Zaloguj się bezpośrednio na tej stronie (bez opuszczania Biblii), aby zaproponować własną wersję wersetu do przeglądu redakcyjnego.</p>
+              <button type="button" class="bcc-btn bcc-btn-primary" id="bccProposalLoginBtn">Zaloguj się tutaj →</button>
             </div>
             <form id="bccProposalForm" hidden style="display:grid;gap:10px;">
               <div class="bcc-status-note">Autor zgłoszenia: <strong id="bccProposalAuthor">Czytelnik Lumina</strong></div>

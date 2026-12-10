@@ -29,7 +29,7 @@
   <script>
     window._ccFundacjaRibbonInit=true;(function(){try{var t=localStorage.getItem('bcc_theme_v1');if(t==='paper'||t==='night'||t==='sepia')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   </script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Ewangelia według Jana — Rozdział pierwszy | Biblia Christian Culture","inLanguage":"pl","version":"0.4.1","url":"https://polskieradio.cc/biblia-christian-culture/jana/1/","isAccessibleForFree":true}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Ewangelia według Jana — Rozdział pierwszy | Biblia Christian Culture","inLanguage":"pl","version":"0.4.2","url":"https://polskieradio.cc/biblia-christian-culture/jana/1/","isAccessibleForFree":true}</script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y4EFTVBPE3"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -39,8 +39,8 @@
   </script><script src="/js/cc-analytics.js?v=20261026_1" defer></script>
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
-  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261210_6" />
-  <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261210_1"></script>
+  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261210_7" />
+  <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261210_2"></script>
 </head>
 <body class="bcc-is-reader">
   <a class="skip-link" href="#main-content">Przejdź do treści</a>
@@ -85,7 +85,7 @@
         <button type="button" class="bcc-top-btn" id="bccFocusToggle" aria-pressed="false">Skupienie</button>
         <button type="button" class="bcc-top-btn" id="bccFullscreenToggle" aria-pressed="false">Pełny ekran</button>
         <button type="button" class="bcc-top-btn" id="bccAudioToggle" aria-expanded="false" aria-controls="bccAudioBar">Słuchaj</button>
-        <button type="button" class="bcc-top-btn" id="bccMenuDrawerBtn" aria-expanded="false" aria-controls="bccMenuDrawer" data-rev="0.4.1">Menu</button>
+        <button type="button" class="bcc-top-btn" id="bccMenuDrawerBtn" aria-expanded="false" aria-controls="bccMenuDrawer" data-rev="0.4.2">Menu</button>
       </div>
     </div>
   </div>
@@ -97,7 +97,7 @@
       data-slug="jana"
       data-chapter="1"
       data-short-ref="J 1"
-      data-revision="0.4.1"
+      data-revision="0.4.2"
       data-status="published">
 
       <header class="bcc-chapter-head">
@@ -166,19 +166,22 @@
 
         <div class="bcc-verse-menu" id="bccVerseMenu" hidden>
           <div class="bcc-verse-menu-head">
-            <strong id="bccVerseMenuTitle">J 1,1</strong>
+            <strong id="bccVerseMenuTitle">J 1,1 · Biblia Christian Culture</strong>
             <button type="button" class="bcc-btn" id="bccVerseMenuClose">Zamknij</button>
           </div>
+          <p class="bcc-verse-quote-preview" id="bccVerseQuotePreview"></p>
           <div class="bcc-verse-actions">
-            <button type="button" class="bcc-btn bcc-btn-primary" id="bccVerseCopyBtn">Kopiuj</button>
-            <button type="button" class="bcc-btn" id="bccVerseShareBtn">Udostępnij</button>
-            <button type="button" class="bcc-btn" id="bccVerseHighlightBtn">Podkreśl</button>
-            <button type="button" class="bcc-btn" id="bccVerseBookmarkBtn">Zakładka</button>
-            <button type="button" class="bcc-btn" id="bccVerseNoteToggleBtn">Notatka</button>
-            <button type="button" class="bcc-btn" id="bccVerseProposeBtn">Zaproponuj swoją wersję</button>
+            <button type="button" class="bcc-btn bcc-btn-primary" id="bccVerseHighlightBtn" aria-pressed="false">Podkreśl</button>
+            <button type="button" class="bcc-btn" id="bccVerseNoteToggleBtn">Notatka / Pisanie</button>
+            <button type="button" class="bcc-btn" id="bccVerseProposeBtn">Zaproponuj wersję</button>
             <button type="button" class="bcc-btn" id="bccVerseListenFromBtn">Słuchaj stąd</button>
+            <button type="button" class="bcc-btn" id="bccVerseBookmarkBtn" aria-pressed="false">Zakładka</button>
+            <button type="button" class="bcc-btn" id="bccVerseCopyBtn">Kopiuj</button>
+            <button type="button" class="bcc-btn" id="bccVerseShareBtn">Udostępnij</button>
+            <button type="button" class="bcc-btn" id="bccVerseOrigBtn">Oryginał</button>
             <button type="button" class="bcc-btn" id="bccVerseStudyBtn">Studium</button>
-            <a class="bcc-btn" id="bccVerseFeedbackLink" href="/biblia-christian-culture/zglos-uwage/?verse=JHN.1.1&amp;rev=0.4.1">Zgłoś uwagę</a>
+            <button type="button" class="bcc-btn" id="bccVersePersonalBtn">Osobiście</button>
+            <a class="bcc-btn" id="bccVerseFeedbackLink" href="/biblia-christian-culture/zglos-uwage/?verse=JHN.1.1&amp;rev=0.4.2">Zgłoś uwagę</a>
           </div>
           <div class="bcc-note-editor" id="bccNoteEditor" hidden>
             <label for="bccNoteInput" style="font-size:13px;display:block;margin-bottom:6px;">Prywatna notatka (zapisywana lokalnie na urządzeniu)</label>
@@ -192,8 +195,8 @@
             <p class="bcc-status-note" style="margin:0 0 10px;">Alternatywy społeczności są oddzielone od tekstu BCC i nie stanowią natchnionego Pisma. Publicznie pojawiają się po zatwierdzeniu przez redakcję.</p>
             <div id="bccVerseAlternativesList" class="bcc-alt-list"></div>
             <div id="bccProposalAuthGate" class="bcc-alt-card">
-              <p class="bcc-status-note" style="margin:0 0 10px;">Zaloguj się w Lumina, aby zaproponować własną wersję wersetu do przeglądu redakcyjnego.</p>
-              <a class="bcc-btn bcc-btn-primary" id="bccProposalLoginLink" href="/lumina-login">Zaloguj się w Lumina →</a>
+              <p class="bcc-status-note" style="margin:0 0 10px;">Zaloguj się bezpośrednio na tej stronie (bez opuszczania Biblii), aby zaproponować własną wersję wersetu do przeglądu redakcyjnego.</p>
+              <button type="button" class="bcc-btn bcc-btn-primary" id="bccProposalLoginBtn">Zaloguj się tutaj →</button>
             </div>
             <form id="bccProposalForm" hidden style="display:grid;gap:10px;">
               <div class="bcc-status-note">Autor zgłoszenia: <strong id="bccProposalAuthor">Czytelnik Lumina</strong></div>
@@ -223,7 +226,7 @@
 
       <section id="panel-oryginal" class="bcc-layer-flow" role="tabpanel" aria-labelledby="tab-oryginal" hidden>
         <p class="bcc-status-note" style="margin-bottom:16px;">Tekst grecki (LTR), transliteracja i glos dosłowny ze zweryfikowanego korpusu SBLGNT / STEPBible.</p>
-        <article class="bcc-entry-block">
+        <article class="bcc-entry-block" id="orig-JHN.1.1">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.1</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -232,7 +235,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>En archēa ēn ho logos kai ho logos ēn pros ton theon kai theos ēn ho logos</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> W początku był/istniał Ten Logos (Słowo), i Ten Logos był ku Bogu / przy Bogu, i Bogiem (co do natury/istoty) był Ten Logos.</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.2">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.2</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -241,7 +244,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>houtos ēn en archēa pros ton theon</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> Ten był/istniał w początku ku Bogu / z Bogiem.</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.3">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.3</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -250,7 +253,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>panta di᾽ autou egeneto kai chōris autou egeneto oude hen ho gegonen</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> Wszystko przez Niego zaistniało, a bez Niego nie zaistniało ani jedno, co powstało.</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.4">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.4</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -259,7 +262,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>en autō zōē ēn kai hē zōē ēn to phōs tōn anthrōpōn</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> W Nim życie było/istniało, i to życie było światłem ludzi;</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.5">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.5</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -268,7 +271,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>kai to phōs en tēa skotia phainei kai hē skotia auto ou katelaben</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> i światło w ciemności świeci, a ciemność go nie pochwyciła / nie opanowała / nie pojęła.</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.6">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.6</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -277,7 +280,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>Egeneto anthrōpos apestalmenos para theou onoma autō Iōannēs</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> stać się człowiek posyłać od/u/obok Bóg imię on/ona/to Jan</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.7">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.7</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -286,7 +289,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>houtos ēlthen eis marturian ina marturēsē peri tou phōtos ina pantes pisteusōsin di᾽ autou</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> ten przychodzić do/ku świadectwo aby świadczyć o/około (rodzajnik) światło aby każdy/wszystek wierzyć przez on/ona/to</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.8">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.8</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -295,7 +298,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>ouk ēn ekeinos to phōs all᾽ ina marturēsē peri tou phōtos</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> nie być tamten (rodzajnik) światło lecz/ale aby świadczyć o/około (rodzajnik) światło</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.9">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.9</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -304,7 +307,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>ēn to phōs to alēthinon ho phōtizei panta anthrōpon erchomenon eis ton kosmon</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> być (rodzajnik) światło (rodzajnik) prawdziwy który oświecać / rozjaśniać każdy/wszystek człowiek przychodzić do/ku (rodzajnik) świat</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.10">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.10</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -313,7 +316,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>en tō kosmō ēn kai ho kosmos di᾽ autou egeneto kai ho kosmos auton ouk egnō</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> w (rodzajnik) świat być i/a (rodzajnik) świat przez on/ona/to stać się i/a (rodzajnik) świat on/ona/to nie poznać/wiedzieć</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.11">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.11</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -322,7 +325,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>eis ta idia ēlthen kai hoi idioi auton ou parelabon</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> do/ku (rodzajnik) własny przychodzić i/a (rodzajnik) własny on/ona/to nie przyjąć/zabrać</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.12">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.12</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -331,7 +334,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>hosoi de elabon auton edōken autois exousian tekna theou genesthai tois pisteuousin eis to onoma autou</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> ile/jak wiele zaś/a brać on/ona/to dawać on/ona/to władza dziecko Bóg stać się (rodzajnik) wierzyć do/ku (rodzajnik) imię on/ona/to</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.13">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.13</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -340,7 +343,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>hoi ouk ex haimatōn oude ek thelēmatos sarkos oude ek thelēmatos andros all᾽ ek theou egennēthēsan</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> który nie z/od krew ani z/od wola ciało ani z/od wola mąż/mężczyzna lecz/ale z/od Bóg zrodzić</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.14">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.14</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -349,7 +352,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>kai ho logos sarx egeneto kai eskēnōsen en hēmin kai etheasametha tēn doxan autou doxan hōs monogenous para patros plērēs charitos kai alētheias</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> i/a (rodzajnik) Słowo/słowo ciało stać się i/a zamieszkać / rozbić namiot w mnie i/a oglądać (rodzajnik) chwała on/ona/to chwała jak/gdy jednorodzony od/u/obok ojciec pełen / pełny łaska i/a prawda</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.15">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.15</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -358,7 +361,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>Iōannēs marturei peri autou kai kekragen legōn houtos ēn hon eipon ho opisō mou erchomenos emprosthen mou gegonen hoti prōtos mou ēn</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> Jan świadczyć o/około on/ona/to i/a wołać mówić ten być który rzec (rodzajnik) za/po mnie przychodzić przed mnie stać się że/bo pierwszy mnie być</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.16">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.16</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -367,7 +370,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>hoti ek tou plērōmatos autou hēmeis pantes elabomen kai charin anti charitos</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> że/bo z/od (rodzajnik) pełnia on/ona/to mnie każdy/wszystek brać i/a łaska zamiast łaska</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.17">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.17</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -376,7 +379,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>hoti ho nomos dia Mōuseōs edothē hē charis kai hē alētheia dia Iēsou Christou egeneto</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> że/bo (rodzajnik) Prawo/prawo przez Mojżesz dawać (rodzajnik) łaska i/a (rodzajnik) prawda przez Jezus Chrystus stać się</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.18">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.18</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -385,7 +388,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>Theon oudeis he&#39;ōraken pōpote ho monogenēs theos ho ōn eis ton kolpon tou patros ekeinos exēgēsato</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> Bóg nikt widzieć kiedykolwiek / nigdy (rodzajnik) jednorodzony Bóg (rodzajnik) być do/ku (rodzajnik) łono (rodzajnik) ojciec tamten objawić / oznajmić / opowiedzieć</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.19">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.19</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -394,7 +397,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>kai hautē estin hē marturia tou Iōannou hote apesteilan pros auton hoi Ioudaioi ex Hi&#39;erosolumōn hi&#39;ereis kai Leuitas ina erōtēsōsin auton su tis ei</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> i/a ten być (rodzajnik) świadectwo (rodzajnik) Jan gdy posyłać do/u/z on/ona/to (rodzajnik) Żyd z/od Jerozolima kapłan i/a Lewita aby pytać/prosić on/ona/to ty kto?/co? być</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.20">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.20</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -403,7 +406,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>kai hōmologēsen kai ouk ērnēsato kai hōmologēsen hoti egō ouk eimi ho christos</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> i/a wyznać i/a nie wyprzeć się / zaprzeć się i/a wyznać że/bo ja nie być (rodzajnik) Chrystus</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.21">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.21</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -412,7 +415,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>Kai ērōtēsan auton ti oun su Ēlias ei kai legei ouk eimi ho prophētēs ei su kai apekrithē ou</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> i/a pytać/prosić on/ona/to kto?/co? więc ty Eliasz być i/a mówić nie być (rodzajnik) prorok być ty i/a odpowiadać nie</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.22">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.22</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -421,7 +424,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>eipan oun autō tis ei ina apokrisin dōmen tois pempsasin hēmas ti legeis peri seautou</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> rzec więc on/ona/to kto?/co? być aby odpowiedź dawać (rodzajnik) posłać mnie kto?/co? mówić o/około ty</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.23">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.23</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -430,7 +433,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>ephē egō phōnē boōntos en tēa erēmō euthunate tēn hodon kuriou kathōs eipen Ēsaias ho prophētēs</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> powiedzieć / rzec ja głos wołać / krzyczeć w (rodzajnik) pustynia prostować (rodzajnik) droga Pan jak rzec Izajasz (rodzajnik) prorok</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.24">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.24</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -439,7 +442,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>kai hoi apestalmenoi ēsan ek tōn Pharisaiōn</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> i/a (rodzajnik) posyłać być z/od (rodzajnik) faryzeusz</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.25">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.25</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -448,7 +451,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>kai ērōtēsan auton kai eipan autō ti oun baptizeis ei su ouk ei ho christos oude Ēlias oude ho prophētēs</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> i/a pytać/prosić on/ona/to i/a rzec on/ona/to kto?/co? więc chrzcić jeśli ty nie być (rodzajnik) Chrystus ani Eliasz ani (rodzajnik) prorok</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.26">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.26</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -457,7 +460,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>apekrithē autois ho Iōannēs legōn egō baptizō en hudati mesos de humōn hestēken hon humeis ouk oidate</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> odpowiadać on/ona/to (rodzajnik) Jan mówić ja chrzcić w woda środek zaś/a ty stać który ty nie wiedzieć</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.27">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.27</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -466,7 +469,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>autos estin ho opisō mou erchomenos hos emprosthen mou gegonen hou ouk eimi egō axios ina lusō autou ton himanta tou hupodēmatos</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> on/ona/to być (rodzajnik) za/po mnie przychodzić który przed mnie stać się który nie być ja godny aby rozwiązać on/ona/to (rodzajnik) rzemyk / rzemyk sandała (rodzajnik) sandał / obuwie</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.28">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.28</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -475,7 +478,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>tauta en Bēthania egeneto peran tou Iordanou hopou ēn ho Iōannēs baptizōn</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> ten w Betania stać się po drugiej stronie / za (rodzajnik) Jordan gdzie być (rodzajnik) Jan chrzcić</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.29">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.29</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -484,7 +487,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>Tēa epaurion blepei ho Iōannēs ton Iēsoun erchomenon pros auton kai legei ide ho amnos tou theou ho airōn tēn hamartian tou kosmou</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> (rodzajnik) nazajutrz widzieć/patrzeć (rodzajnik) Jan (rodzajnik) Jezus przychodzić do/u/z on/ona/to i/a mówić oto (rodzajnik) baranek (rodzajnik) Bóg (rodzajnik) podnieść/zabrać (rodzajnik) grzech (rodzajnik) świat</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.30">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.30</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -493,7 +496,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>houtos estin huper hou egō eipon opisō mou erchetai anēr hos emprosthen mou gegonen hoti prōtos mou ēn</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> ten być za/ponad który ja rzec za/po mnie przychodzić mąż/mężczyzna który przed mnie stać się że/bo pierwszy mnie być</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.31">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.31</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -502,7 +505,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>kagō ouk ēdein auton all᾽ ina phanerōthēa tō Israēl dia touto ēlthon egō en tō hudati baptizōn</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> ja nie wiedzieć/ujrzeć on/ona/to lecz/ale aby objawić (rodzajnik) Izrael przez ten przychodzić ja w (rodzajnik) woda chrzcić</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.32">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.32</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -511,7 +514,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>kai emarturēsen Iōannēs legōn hoti tetheamai to pneuma katabainon hōs peristeran ex ouranou kai emeinen ep᾽ auton</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> i/a świadczyć Jan mówić że/bo oglądać (rodzajnik) Duch/duch zstępować jak/gdy gołębica z/od niebo i/a pozostawać/trwać na/nad on/ona/to</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.33">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.33</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -520,7 +523,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>kagō ouk ēdein auton all᾽ ho pempsas me baptizein en hudati ekeinos moi eipen eph᾽ hon an idēs to pneuma katabainon kai menon ep᾽ auton houtos estin ho baptizōn en pneumati hagiō</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> ja nie wiedzieć/ujrzeć on/ona/to lecz/ale (rodzajnik) posłać mnie chrzcić w woda tamten mnie rzec na/nad który -by (partykuła) wiedzieć/ujrzeć (rodzajnik) Duch/duch zstępować i/a pozostawać/trwać na/nad on/ona/to ten być (rodzajnik) chrzcić w Duch/duch święty</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.34">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.34</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -529,7 +532,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>kagō he&#39;ōraka kai memarturēka hoti houtos estin ho huios tou theou</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> ja widzieć i/a świadczyć że/bo ten być (rodzajnik) syn (rodzajnik) Bóg</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.35">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.35</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -538,7 +541,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>Tēa epaurion palin heistēkei ho Iōannēs kai ek tōn mathētōn autou duo</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> (rodzajnik) nazajutrz znowu stać (rodzajnik) Jan i/a z/od (rodzajnik) uczeń on/ona/to dwa</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.36">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.36</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -547,7 +550,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>kai emblepsas tō Iēsou peripatounti legei ide ho amnos tou theou</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> i/a spojrzeć na / przypatrzeć się (rodzajnik) Jezus chodzić mówić oto (rodzajnik) baranek (rodzajnik) Bóg</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.37">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.37</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -556,7 +559,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>kai ēkousan hoi duo mathētai autou lalountos kai ēkolouthēsan tō Iēsou</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> i/a słuchać/słyszeć (rodzajnik) dwa uczeń on/ona/to mówić i/a iść za (rodzajnik) Jezus</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.38">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.38</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -565,7 +568,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>Strapheis de ho Iēsous kai theasamenos autous akolouthountas legei autois ti zēteite hoi de eipan autō rhabbi ho legetai methermēneuomenon didaskale pou meneis</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> obrócić się / odwrócić się zaś/a (rodzajnik) Jezus i/a oglądać on/ona/to iść za mówić on/ona/to kto?/co? szukać (rodzajnik) zaś/a rzec on/ona/to Rabbi który mówić tłumaczyć / znaczyć nauczyciel gdzie? pozostawać/trwać</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.39">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.39</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -574,7 +577,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>legei autois erchesthe kai opsesthe ēlthan oun kai eidan pou menei kai par᾽ autō emeinan tēn hēmeran ekeinēn hōra de ēn hōs dekatē</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> mówić on/ona/to przychodzić i/a ukazać się przychodzić więc i/a wiedzieć/ujrzeć gdzie? pozostawać/trwać i/a od/u/obok on/ona/to pozostawać/trwać (rodzajnik) dzień tamten godzina zaś/a być jak/gdy dziesiąta</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.40">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.40</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -583,7 +586,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>ēn Andreas ho adelphos Simōnos Petrou heis ek tōn duo tōn akousantōn para Iōannou kai akolouthēsantōn autō</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> być Andrzej (rodzajnik) brat Szymon Piotr jeden z/od (rodzajnik) dwa (rodzajnik) słuchać/słyszeć od/u/obok Jan i/a iść za on/ona/to</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.41">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.41</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -592,7 +595,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>Heuriskei houtos prōton ton adelphon ton idion Simōna kai legei autō heurēkamen ton Messian ho estin methermēneuomenon ho christos</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> znaleźć ten pierwszy (rodzajnik) brat (rodzajnik) własny Szymon i/a mówić on/ona/to znaleźć (rodzajnik) Mesjasz który być tłumaczyć / znaczyć (rodzajnik) Chrystus</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.42">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.42</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -601,7 +604,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>kai ēgagen auton pros ton Iēsoun emblepsas de autō ho Iēsous eipen su ei Simōn ho huios Iōannou su klēthēsē Kēphas ho hermēneuetai Petros</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> i/a prowadzić on/ona/to do/u/z (rodzajnik) Jezus spojrzeć na / przypatrzeć się zaś/a on/ona/to (rodzajnik) Jezus rzec ty być Szymon (rodzajnik) syn Jan ty wołać/nazywać Kefas / Skała który tłumaczyć / wyjaśniać Piotr</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.43">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.43</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -610,7 +613,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>Tēa epaurion ēthelēsen exelthein eis tēn Galilaian kai heuriskei Philippon kai legei autō ho Iēsous akolouthei moi</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> (rodzajnik) nazajutrz chcieć wychodzić do/ku (rodzajnik) Galilea i/a znaleźć Filip i/a mówić on/ona/to (rodzajnik) Jezus iść za mnie</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.44">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.44</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -619,7 +622,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>ēn de ho Philippos apo Bēthsaida ek tēs poleōs Andreou kai Petrou</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> być zaś/a (rodzajnik) Filip od/z Betsaida z/od (rodzajnik) miasto Andrzej i/a Piotr</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.45">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.45</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -628,7 +631,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>Heuriskei Philippos ton Nathanaēl kai legei autō hon egrapsen Mōusēs en tō nomō kai hoi prophētai heurēkamen Iēsoun ton huion tou Iōsēph ton apo Nazaret</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> znaleźć Filip (rodzajnik) Natanael i/a mówić on/ona/to który pisać Mojżesz w (rodzajnik) Prawo/prawo i/a (rodzajnik) prorok znaleźć Jezus (rodzajnik) syn (rodzajnik) Józef (rodzajnik) od/z Nazaret</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.46">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.46</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -637,7 +640,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>kai eipen autō Nathanaēl ek Nazaret dunatai ti agathon einai legei autō ho Philippos erchou kai ide</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> i/a rzec on/ona/to Natanael z/od Nazaret móc ktoś/pewien dobry być mówić on/ona/to (rodzajnik) Filip przychodzić i/a wiedzieć/ujrzeć</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.47">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.47</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -646,7 +649,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>Eiden ho Iēsous ton Nathanaēl erchomenon pros auton kai legei peri autou ide alēthōs Israēlitēs en hō dolos ouk estin</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> wiedzieć/ujrzeć (rodzajnik) Jezus (rodzajnik) Natanael przychodzić do/u/z on/ona/to i/a mówić o/około on/ona/to oto prawdziwie / zaprawdę Izraelita w który podstęp / fałsz nie być</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.48">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.48</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -655,7 +658,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>legei autō Nathanaēl pothen me ginōskeis apekrithē ho Iēsous kai eipen autō pro tou se Philippon phōnēsai onta hupo tēn sukēn eidon se</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> mówić on/ona/to Natanael skąd mnie poznać/wiedzieć odpowiadać (rodzajnik) Jezus i/a rzec on/ona/to przed (rodzajnik) ty Filip wołać być przez/pod (rodzajnik) drzewo figowe wiedzieć/ujrzeć ty</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.49">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.49</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -664,7 +667,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>apekrithē autō Nathanaēl kai legei rhabbi su ei ho huios tou theou su ho basileus ei tou Israēl</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> odpowiadać on/ona/to Natanael i/a mówić Rabbi ty być (rodzajnik) syn (rodzajnik) Bóg ty (rodzajnik) król być (rodzajnik) Izrael</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.50">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.50</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -673,7 +676,7 @@
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>Apekrithē Iēsous kai eipen autō hoti eipon soi hoti eidon se hupokatō tēs sukēs pisteueis meizō toutōn opsē</em></p>
       <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> odpowiadać Jezus i/a rzec on/ona/to że/bo rzec ty że/bo wiedzieć/ujrzeć ty pod / poniżej (rodzajnik) drzewo figowe wierzyć wielki ten widzieć</p>
     </article>
-          <article class="bcc-entry-block">
+          <article class="bcc-entry-block" id="orig-JHN.1.51">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
         <strong>JHN.1.51</strong>
         <span class="bcc-tag">zweryfikowany z SBLGNT / STEPBible (oczekuje na L0)</span>
@@ -917,22 +920,22 @@
       </div>
       <p class="bcc-status-note" style="margin-bottom:14px;">Wszystkie pliki generowane z jednego źródła. Wydania studyjne zawierają tekst grecki, glosy i przypisy.</p>
       <div id="bccExportsModalList" style="display:grid;gap:8px;">
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.4.1.txt" download>Rozdział 1 (wersety 1–51 z 51) (czytelnicze) · TXT</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.4.1.epub" download>Rozdział 1 (wersety 1–51 z 51) (czytelnicze) · EPUB 3</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.4.1.pdf" download>Rozdział 1 (wersety 1–51 z 51) (czytelnicze) · PDF A5</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-a4-v0.4.1.pdf" download>Rozdział 1 (wersety 1–51 z 51) (czytelnicze) · PDF A4</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-studyjne-v0.4.1.txt" download>Rozdział 1 (wersety 1–51 z 51) (studyjne) · TXT</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-studyjne-v0.4.1.epub" download>Rozdział 1 (wersety 1–51 z 51) (studyjne) · EPUB 3</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-studyjne-v0.4.1.pdf" download>Rozdział 1 (wersety 1–51 z 51) (studyjne) · PDF A5</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-studyjne-a4-v0.4.1.pdf" download>Rozdział 1 (wersety 1–51 z 51) (studyjne) · PDF A4</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-05-z-21-pl-czytelnicze-v0.4.1.txt" download>Zakres 1–5 z 21 rozdziałów (J 1–5 · 213 wersetów) (czytelnicze) · TXT</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-05-z-21-pl-czytelnicze-v0.4.1.epub" download>Zakres 1–5 z 21 rozdziałów (J 1–5 · 213 wersetów) (czytelnicze) · EPUB 3</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-05-z-21-pl-czytelnicze-v0.4.1.pdf" download>Zakres 1–5 z 21 rozdziałów (J 1–5 · 213 wersetów) (czytelnicze) · PDF A5</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-05-z-21-pl-czytelnicze-a4-v0.4.1.pdf" download>Zakres 1–5 z 21 rozdziałów (J 1–5 · 213 wersetów) (czytelnicze) · PDF A4</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-05-z-21-pl-studyjne-v0.4.1.txt" download>Zakres 1–5 z 21 rozdziałów (J 1–5 · 213 wersetów) (studyjne) · TXT</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-05-z-21-pl-studyjne-v0.4.1.epub" download>Zakres 1–5 z 21 rozdziałów (J 1–5 · 213 wersetów) (studyjne) · EPUB 3</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-05-z-21-pl-studyjne-v0.4.1.pdf" download>Zakres 1–5 z 21 rozdziałów (J 1–5 · 213 wersetów) (studyjne) · PDF A5</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-05-z-21-pl-studyjne-a4-v0.4.1.pdf" download>Zakres 1–5 z 21 rozdziałów (J 1–5 · 213 wersetów) (studyjne) · PDF A4</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.4.2.txt" download>Rozdział 1 (wersety 1–51 z 51) (czytelnicze) · TXT</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.4.2.epub" download>Rozdział 1 (wersety 1–51 z 51) (czytelnicze) · EPUB 3</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.4.2.pdf" download>Rozdział 1 (wersety 1–51 z 51) (czytelnicze) · PDF A5</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-a4-v0.4.2.pdf" download>Rozdział 1 (wersety 1–51 z 51) (czytelnicze) · PDF A4</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-studyjne-v0.4.2.txt" download>Rozdział 1 (wersety 1–51 z 51) (studyjne) · TXT</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-studyjne-v0.4.2.epub" download>Rozdział 1 (wersety 1–51 z 51) (studyjne) · EPUB 3</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-studyjne-v0.4.2.pdf" download>Rozdział 1 (wersety 1–51 z 51) (studyjne) · PDF A5</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-studyjne-a4-v0.4.2.pdf" download>Rozdział 1 (wersety 1–51 z 51) (studyjne) · PDF A4</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-10-z-21-pl-czytelnicze-v0.4.2.txt" download>Zakres 1–10 z 21 rozdziałów (J 1–10 · 479 wersetów) (czytelnicze) · TXT</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-10-z-21-pl-czytelnicze-v0.4.2.epub" download>Zakres 1–10 z 21 rozdziałów (J 1–10 · 479 wersetów) (czytelnicze) · EPUB 3</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-10-z-21-pl-czytelnicze-v0.4.2.pdf" download>Zakres 1–10 z 21 rozdziałów (J 1–10 · 479 wersetów) (czytelnicze) · PDF A5</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-10-z-21-pl-czytelnicze-a4-v0.4.2.pdf" download>Zakres 1–10 z 21 rozdziałów (J 1–10 · 479 wersetów) (czytelnicze) · PDF A4</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-10-z-21-pl-studyjne-v0.4.2.txt" download>Zakres 1–10 z 21 rozdziałów (J 1–10 · 479 wersetów) (studyjne) · TXT</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-10-z-21-pl-studyjne-v0.4.2.epub" download>Zakres 1–10 z 21 rozdziałów (J 1–10 · 479 wersetów) (studyjne) · EPUB 3</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-10-z-21-pl-studyjne-v0.4.2.pdf" download>Zakres 1–10 z 21 rozdziałów (J 1–10 · 479 wersetów) (studyjne) · PDF A5</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-10-z-21-pl-studyjne-a4-v0.4.2.pdf" download>Zakres 1–10 z 21 rozdziałów (J 1–10 · 479 wersetów) (studyjne) · PDF A4</a>
       </div>
     </div>
   </div>
@@ -947,10 +950,52 @@
       <div style="display:flex;flex-wrap:wrap;gap:8px;">
         <button type="button" class="bcc-btn bcc-btn-primary" id="bccElevenShareEpubBtn">Udostępnij EPUB / link</button>
         <button type="button" class="bcc-btn" id="bccElevenCopyTextUrlBtn">Kopiuj adres czystego tekstu</button>
-        <a class="bcc-btn" href="/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.4.1.epub" download>Pobierz EPUB</a>
+        <a class="bcc-btn" href="/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.4.2.epub" download>Pobierz EPUB</a>
         <a class="bcc-btn" href="https://elevenreader.io/" target="_blank" rel="noopener noreferrer">Otwórz ElevenReader ↗</a>
       </div>
       <p id="bccElevenStatus" class="bcc-status-msg" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <div class="bcc-modal-backdrop" id="bccAuthModal" hidden>
+    <div class="bcc-modal" role="dialog" aria-modal="true" aria-labelledby="bccAuthTitle">
+      <div class="bcc-modal-head">
+        <h3 id="bccAuthTitle">Konto Christian Culture — bez opuszczania Biblii</h3>
+        <button type="button" class="bcc-btn" data-close-modal="bccAuthModal">Zamknij</button>
+      </div>
+      <p class="bcc-status-note" style="margin-bottom:14px;">Logowanie odbywa się bezpośrednio na tej stronie — zachowujesz swój rozdział i zaznaczony werset.</p>
+      <div id="bccAuthGuestBox">
+        <button type="button" class="bcc-btn bcc-btn-primary" id="bccAuthGoogleBtn" style="width:100%;">Zaloguj przez Google</button>
+        <div class="bcc-auth-divider"><span>lub e-mail i hasło</span></div>
+        <form id="bccAuthEmailForm" novalidate style="display:grid;gap:10px;">
+          <div id="bccAuthNameWrap" hidden>
+            <label style="font-size:13px;display:block;">Imię lub podpis publiczny
+              <input type="text" id="bccAuthName" class="bcc-input" maxlength="80" autocomplete="name" placeholder="Np. Jan Kowalski" style="margin-top:4px;" />
+            </label>
+          </div>
+          <label style="font-size:13px;display:block;">Adres e-mail
+            <input type="email" id="bccAuthEmail" class="bcc-input" autocomplete="email" required placeholder="twoj@email.pl" style="margin-top:4px;" />
+          </label>
+          <label style="font-size:13px;display:block;">Hasło
+            <input type="password" id="bccAuthPassword" class="bcc-input" autocomplete="current-password" minlength="6" required placeholder="Minimum 6 znaków" style="margin-top:4px;" />
+          </label>
+          <div id="bccAuthConsentWrap" hidden>
+            <label style="display:flex;gap:8px;align-items:flex-start;font-size:13px;min-height:44px;padding-top:6px;">
+              <input type="checkbox" id="bccAuthConsent" />
+              <span>Akceptuję <a href="/polityka-prywatnosci" target="_blank" rel="noopener noreferrer" style="color:var(--gold);text-decoration:underline;">politykę prywatności</a> konta Christian Culture / LUMINA.</span>
+            </label>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px;">
+            <button type="submit" class="bcc-btn bcc-btn-primary" id="bccAuthSubmitBtn">Zaloguj przez e-mail</button>
+            <button type="button" class="bcc-btn" id="bccAuthModeToggle">Nie masz konta? Załóż konto tutaj</button>
+          </div>
+        </form>
+      </div>
+      <div id="bccAuthSignedInBox" hidden style="display:grid;gap:12px;">
+        <p class="bcc-status-note">Zalogowano jako: <strong id="bccAuthUserLabel">Czytelnik</strong>.</p>
+        <button type="button" class="bcc-btn" id="bccAuthLogoutBtn" style="justify-self:start;">Wyloguj się</button>
+      </div>
+      <p id="bccAuthStatus" class="bcc-status-msg" role="status" aria-live="polite"></p>
     </div>
   </div>
   <div class="bcc-drawer-backdrop" id="bccBookDrawer" hidden>
@@ -959,7 +1004,7 @@
         <h2 id="bccBookDrawerTitle">Spis ksiąg i rozdziałów</h2>
         <button type="button" class="bcc-btn" data-close-modal="bccBookDrawer">Zamknij</button>
       </div>
-      <p class="bcc-status-note" style="margin-bottom:16px;">Pierwszą księgą w pracach jest Ewangelia według Jana (rozdziały 1–5 dostępne w podglądzie).</p>
+      <p class="bcc-status-note" style="margin-bottom:16px;">Pierwszą księgą w pracach jest Ewangelia według Jana (rozdziały 1–10 dostępne w podglądzie).</p>
       <a class="bcc-toc-row" href="/biblia-christian-culture/jana/1/">
         <strong>Ewangelia według Jana — Rozdział pierwszy</strong>
         <span class="bcc-toc-meta">1–51 →</span>
@@ -980,14 +1025,29 @@
         <strong>Ewangelia według Jana — Rozdział piąty</strong>
         <span class="bcc-toc-meta">1–47 →</span>
       </a>
+      <a class="bcc-toc-row" href="/biblia-christian-culture/jana/6/">
+        <strong>Ewangelia według Jana — Rozdział szósty</strong>
+        <span class="bcc-toc-meta">1–71 →</span>
+      </a>
+      <a class="bcc-toc-row" href="/biblia-christian-culture/jana/7/">
+        <strong>Ewangelia według Jana — Rozdział siódmy</strong>
+        <span class="bcc-toc-meta">1–53 →</span>
+      </a>
+      <a class="bcc-toc-row" href="/biblia-christian-culture/jana/8/">
+        <strong>Ewangelia według Jana — Rozdział ósmy</strong>
+        <span class="bcc-toc-meta">1–59 →</span>
+      </a>
+      <a class="bcc-toc-row" href="/biblia-christian-culture/jana/9/">
+        <strong>Ewangelia według Jana — Rozdział dziewiąty</strong>
+        <span class="bcc-toc-meta">1–41 →</span>
+      </a>
+      <a class="bcc-toc-row" href="/biblia-christian-culture/jana/10/">
+        <strong>Ewangelia według Jana — Rozdział dziesiąty</strong>
+        <span class="bcc-toc-meta">1–42 →</span>
+      </a>
       <details class="bcc-toc-disclosure">
-        <summary>Rozdziały 6–21 Ewangelii Jana (w przygotowaniu)</summary>
+        <summary>Rozdziały 11–21 Ewangelii Jana (w przygotowaniu)</summary>
         <div class="bcc-toc-planned-list">
-          <span>Rozdział 6</span>
-          <span>Rozdział 7</span>
-          <span>Rozdział 8</span>
-          <span>Rozdział 9</span>
-          <span>Rozdział 10</span>
           <span>Rozdział 11</span>
           <span>Rozdział 12</span>
           <span>Rozdział 13</span>
@@ -1096,6 +1156,8 @@
       <div style="border-top:1px solid var(--line);padding-top:16px;margin-bottom:18px;">
         <p class="bcc-eyebrow" style="margin:0 0 8px;">Konto i tryb offline</p>
         <p id="bccIdentityStatus" class="bcc-status-note" style="margin-bottom:10px;">Czytasz bez logowania.</p>
+        <button type="button" class="bcc-btn bcc-btn-primary" id="bccMenuLoginBtn" style="width:100%;margin-bottom:8px;">Zaloguj się w BCC</button>
+        <button type="button" class="bcc-btn" id="bccMenuLogoutBtn" hidden style="width:100%;margin-bottom:8px;">Wyloguj się</button>
         <button type="button" class="bcc-btn" id="bccClearOfflineBtn" style="width:100%;">Wyczyść pamięć offline BCC</button>
         <p id="bccOfflineStatus" class="bcc-status-msg" role="status" aria-live="polite"></p>
       </div>

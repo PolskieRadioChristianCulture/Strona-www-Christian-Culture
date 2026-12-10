@@ -171,24 +171,237 @@
     }
   }
 
+  var liveAuthUser = null;
+  var liveAuthProfile = null;
+  var luminaDbModPromise = null;
+  var luminaAuthWired = false;
+  var authUiListeners = [];
+
+  function notifyAuthUi() {
+    authUiListeners.forEach(function (fn) {
+      try { fn(); } catch (_) {}
+    });
+  }
+
+  function getCurrentIdentitySession() {
+    if (liveAuthUser && liveAuthUser.uid) {
+      return {
+        authenticated: true,
+        uid: liveAuthUser.uid,
+        name: (liveAuthProfile && liveAuthProfile.name) || liveAuthUser.displayName || liveAuthUser.email || 'Czytelnik',
+        email: liveAuthUser.email || ''
+      };
+    }
+    var ci = window.CCIdentity;
+    if (ci && typeof ci.getVerifiedSession === 'function') {
+      var vs = ci.getVerifiedSession();
+      if (vs && vs.authenticated && vs.user && vs.user.uid) {
+        return {
+          authenticated: true,
+          uid: vs.user.uid,
+          name: vs.user.name || vs.user.displayName || vs.user.email || 'Czytelnik',
+          email: vs.user.email || ''
+        };
+      }
+    }
+    return null;
+  }
+
+  function ensureLuminaDb() {
+    if (!luminaDbModPromise) {
+      luminaDbModPromise = import('/lumina-db.js?v=20261013_notifsafe1')
+        .then(async function (mod) {
+          if (mod && typeof mod.ensureDbReady === 'function') {
+            await mod.ensureDbReady();
+          }
+          if (mod && !luminaAuthWired && typeof mod.onAuthChange === 'function') {
+            luminaAuthWired = true;
+            mod.onAuthChange(function (user, profile) {
+              liveAuthUser = user || null;
+              liveAuthProfile = profile || null;
+              notifyAuthUi();
+            });
+          }
+          if (mod && typeof mod.getCurrentUser === 'function') {
+            liveAuthUser = mod.getCurrentUser() || liveAuthUser;
+          }
+          if (mod && typeof mod.getCurrentProfile === 'function') {
+            liveAuthProfile = mod.getCurrentProfile() || liveAuthProfile;
+          }
+          return mod;
+        });
+    }
+    return luminaDbModPromise;
+  }
+
   function initIdentityAndOffline() {
     var statusEl = document.getElementById('bccIdentityStatus');
+    var menuLoginBtn = document.getElementById('bccMenuLoginBtn');
+    var menuLogoutBtn = document.getElementById('bccMenuLogoutBtn');
+    var authGuestBox = document.getElementById('bccAuthGuestBox');
+    var authSignedBox = document.getElementById('bccAuthSignedInBox');
+    var authUserLabel = document.getElementById('bccAuthUserLabel');
+    var authStatus = document.getElementById('bccAuthStatus');
+    var authGoogleBtn = document.getElementById('bccAuthGoogleBtn');
+    var authEmailForm = document.getElementById('bccAuthEmailForm');
+    var authNameWrap = document.getElementById('bccAuthNameWrap');
+    var authNameInput = document.getElementById('bccAuthName');
+    var authEmailInput = document.getElementById('bccAuthEmail');
+    var authPassInput = document.getElementById('bccAuthPassword');
+    var authConsentWrap = document.getElementById('bccAuthConsentWrap');
+    var authConsentInput = document.getElementById('bccAuthConsent');
+    var authSubmitBtn = document.getElementById('bccAuthSubmitBtn');
+    var authModeToggle = document.getElementById('bccAuthModeToggle');
+    var authLogoutBtn = document.getElementById('bccAuthLogoutBtn');
+    var isRegisterMode = false;
+
     function updateIdentityUi() {
-      if (!statusEl) return;
-      var ci = window.CCIdentity;
-      if (ci && typeof ci.getSession === 'function') {
-        var sess = ci.getSession();
-        if (sess && sess.authenticated) {
-          statusEl.textContent = 'Zalogowano w Lumina (' + (sess.name || 'Czytelnik') + ') — opcjonalna synchronizacja notatek w tej sesji jest gotowa.';
+      var sess = getCurrentIdentitySession();
+      if (statusEl) {
+        statusEl.textContent = sess
+          ? 'Zalogowano jako ' + sess.name + ' — możesz proponować wersje wersetów bez opuszczania tej strony.'
+          : 'Czytasz bez logowania (zakładki i notatki pozostają lokalnie w urządzeniu).';
+      }
+      if (menuLoginBtn) menuLoginBtn.hidden = Boolean(sess);
+      if (menuLogoutBtn) menuLogoutBtn.hidden = !sess;
+      if (authGuestBox) authGuestBox.hidden = Boolean(sess);
+      if (authSignedBox) authSignedBox.hidden = !sess;
+      if (authUserLabel && sess) authUserLabel.textContent = sess.name + (sess.email ? ' (' + sess.email + ')' : '');
+    }
+
+    function setAuthMode(regMode) {
+      isRegisterMode = Boolean(regMode);
+      if (authNameWrap) authNameWrap.hidden = !isRegisterMode;
+      if (authConsentWrap) authConsentWrap.hidden = !isRegisterMode;
+      if (authPassInput) authPassInput.setAttribute('autocomplete', isRegisterMode ? 'new-password' : 'current-password');
+      if (authSubmitBtn) authSubmitBtn.textContent = isRegisterMode ? 'Załóż konto i zaloguj' : 'Zaloguj przez e-mail';
+      if (authModeToggle) authModeToggle.textContent = isRegisterMode ? 'Masz już konto? Zaloguj się' : 'Nie masz konta? Załóż konto tutaj';
+      if (authStatus) authStatus.textContent = '';
+    }
+
+    authUiListeners.push(updateIdentityUi);
+    updateIdentityUi();
+    setAuthMode(false);
+
+    if (window.CCIdentity && typeof window.CCIdentity.subscribe === 'function') {
+      window.CCIdentity.subscribe(function () {
+        notifyAuthUi();
+      });
+    }
+    window.addEventListener('lumina-auth-state', function (e) {
+      var detail = (e && e.detail) || {};
+      liveAuthUser = detail.user || null;
+      liveAuthProfile = detail.profile || null;
+      notifyAuthUi();
+    });
+
+    if (window.CCIdentity && typeof window.CCIdentity.getCachedProfileHint === 'function' && window.CCIdentity.getCachedProfileHint()) {
+      ensureLuminaDb().then(notifyAuthUi).catch(function () {});
+    }
+
+    if (menuLoginBtn) {
+      menuLoginBtn.addEventListener('click', function () {
+        closeModal('bccMenuDrawer');
+        if (authStatus) authStatus.textContent = '';
+        openModal('bccAuthModal');
+      });
+    }
+    if (authModeToggle) {
+      authModeToggle.addEventListener('click', function () {
+        setAuthMode(!isRegisterMode);
+      });
+    }
+    if (authGoogleBtn) {
+      authGoogleBtn.addEventListener('click', function () {
+        if (authStatus) authStatus.textContent = 'Łączenie z kontem Google na tej stronie...';
+        ensureLuminaDb()
+          .then(function (mod) {
+            if (!mod || typeof mod.loginWithGoogle !== 'function') {
+              throw new Error('Moduł logowania nie jest dostępny w tej chwili.');
+            }
+            return mod.loginWithGoogle();
+          })
+          .then(function (res) {
+            if (res && res.isRedirecting) return;
+            if (!res) {
+              if (authStatus) authStatus.textContent = 'Logowanie przez Google zostało anulowane.';
+              return;
+            }
+            liveAuthUser = res.user || liveAuthUser;
+            liveAuthProfile = res.profile || liveAuthProfile;
+            notifyAuthUi();
+            closeModal('bccAuthModal');
+            trackBcc('bcc_inpage_login', { method: 'google' });
+          })
+          .catch(function (err) {
+            if (authStatus) authStatus.textContent = 'Nie udało się zalogować przez Google: ' + ((err && err.message) || 'spróbuj ponownie lub użyj e-maila.');
+          });
+      });
+    }
+    if (authEmailForm) {
+      authEmailForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var email = (authEmailInput && authEmailInput.value || '').trim();
+        var password = (authPassInput && authPassInput.value) || '';
+        var displayName = (authNameInput && authNameInput.value || '').trim();
+        if (!email || password.length < 6) {
+          if (authStatus) authStatus.textContent = 'Podaj poprawny adres e-mail i hasło (minimum 6 znaków).';
           return;
         }
-      }
-      statusEl.innerHTML = 'Czytasz bez logowania (zakładki i notatki pozostają lokalnie w urządzeniu). <a href="/lumina-login" style="color:var(--gold);">Zaloguj przez Lumina</a>';
+        if (isRegisterMode) {
+          if (displayName.length < 2) {
+            if (authStatus) authStatus.textContent = 'Wpisz imię lub podpis publiczny (minimum 2 znaki).';
+            return;
+          }
+          if (authConsentInput && !authConsentInput.checked) {
+            if (authStatus) authStatus.textContent = 'Zaznacz akceptację polityki prywatności, aby założyć konto.';
+            return;
+          }
+        }
+        if (authStatus) authStatus.textContent = isRegisterMode ? 'Tworzenie konta na tej stronie...' : 'Logowanie na tej stronie...';
+        ensureLuminaDb()
+          .then(function (mod) {
+            if (isRegisterMode) {
+              return mod.registerWithEmail(email, password, { name: displayName });
+            }
+            return mod.loginWithEmail(email, password);
+          })
+          .then(function (res) {
+            if (res && res.user) {
+              liveAuthUser = res.user;
+              liveAuthProfile = res.profile || liveAuthProfile;
+            }
+            if (authPassInput) authPassInput.value = '';
+            notifyAuthUi();
+            closeModal('bccAuthModal');
+            trackBcc('bcc_inpage_login', { method: isRegisterMode ? 'register_email' : 'email' });
+          })
+          .catch(function (err) {
+            if (authStatus) authStatus.textContent = 'Błąd logowania: ' + ((err && err.message) || 'sprawdź dane i spróbuj ponownie.');
+          });
+      });
     }
-    updateIdentityUi();
-    if (window.CCIdentity && typeof window.CCIdentity.onChange === 'function') {
-      window.CCIdentity.onChange(updateIdentityUi);
+
+    function handleSignOut() {
+      Promise.resolve()
+        .then(function () { return luminaDbModPromise ? luminaDbModPromise : null; })
+        .then(function (mod) {
+          if (mod && typeof mod.logoutUser === 'function') return mod.logoutUser();
+          return null;
+        })
+        .catch(function () {})
+        .finally(function () {
+          liveAuthUser = null;
+          liveAuthProfile = null;
+          if (window.CCIdentity && typeof window.CCIdentity.logoutAllTabs === 'function') {
+            window.CCIdentity.logoutAllTabs({ skipLuminaDb: true }).catch(function () {});
+          }
+          notifyAuthUi();
+          closeModal('bccAuthModal');
+        });
     }
+    if (menuLogoutBtn) menuLogoutBtn.addEventListener('click', handleSignOut);
+    if (authLogoutBtn) authLogoutBtn.addEventListener('click', handleSignOut);
 
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', function () {
@@ -677,13 +890,14 @@
     var propToggleBtn = document.getElementById('bccVerseProposeBtn');
     var propAltList = document.getElementById('bccVerseAlternativesList');
     var propAuthGate = document.getElementById('bccProposalAuthGate');
-    var propLoginLink = document.getElementById('bccProposalLoginLink');
+    var propLoginBtn = document.getElementById('bccProposalLoginBtn');
     var propForm = document.getElementById('bccProposalForm');
     var propAuthorEl = document.getElementById('bccProposalAuthor');
     var propText = document.getElementById('bccProposalText');
     var propRationale = document.getElementById('bccProposalRationale');
     var propConfirm = document.getElementById('bccProposalConfirm');
     var propStatus = document.getElementById('bccProposalStatus');
+    var quotePreviewEl = document.getElementById('bccVerseQuotePreview');
     var activeVerseEl = null;
     var approvedProposalsMap = {};
 
@@ -715,32 +929,25 @@
     }
     refreshVerseBadges();
 
-    function getCurrentIdentitySession() {
-      var ci = window.CCIdentity;
-      if (ci && typeof ci.getSession === 'function') {
-        var s = ci.getSession();
-        if (s && s.authenticated) return s;
-      }
-      return null;
-    }
-
     function syncProposalAuthUi() {
       var sess = getCurrentIdentitySession();
-      if (propLoginLink) {
-        propLoginLink.href = '/lumina-login?next=' + encodeURIComponent(window.location.pathname + (window.location.hash || ''));
-      }
       if (sess) {
         if (propAuthGate) propAuthGate.hidden = true;
         if (propForm) propForm.hidden = false;
-        if (propAuthorEl) propAuthorEl.textContent = sess.name || sess.displayName || 'Zalogowany czytelnik Lumina';
+        if (propAuthorEl) propAuthorEl.textContent = sess.name || 'Zalogowany czytelnik';
       } else {
         if (propAuthGate) propAuthGate.hidden = false;
         if (propForm) propForm.hidden = true;
       }
     }
+    authUiListeners.push(syncProposalAuthUi);
     syncProposalAuthUi();
-    if (window.CCIdentity && typeof window.CCIdentity.onChange === 'function') {
-      window.CCIdentity.onChange(syncProposalAuthUi);
+    if (propLoginBtn) {
+      propLoginBtn.addEventListener('click', function () {
+        var st = document.getElementById('bccAuthStatus');
+        if (st) st.textContent = '';
+        openModal('bccAuthModal');
+      });
     }
 
     function renderVerseProposals(verseId) {
@@ -752,7 +959,7 @@
       if (!pubList.length && !locList.length) {
         var empty = document.createElement('p');
         empty.className = 'bcc-status-note';
-        empty.textContent = 'Brak zatwierdzonych propozycji społeczności dla tego wersetu. Zaloguj się w Lumina, aby zaproponować własne brzmienie.';
+        empty.textContent = 'Brak zatwierdzonych propozycji społeczności dla tego wersetu. Zaloguj się na tej stronie, aby zaproponować własne brzmienie.';
         propAltList.appendChild(empty);
         return;
       }
@@ -842,15 +1049,41 @@
       })
       .catch(function () {});
 
+    function syncVerseActionStates(rec) {
+      var hl = document.getElementById('bccVerseHighlightBtn');
+      var bm = document.getElementById('bccVerseBookmarkBtn');
+      var nt = document.getElementById('bccVerseNoteToggleBtn');
+      if (hl) {
+        hl.textContent = rec.highlight ? 'Usuń podkreślenie' : 'Podkreśl';
+        hl.setAttribute('aria-pressed', rec.highlight ? 'true' : 'false');
+      }
+      if (bm) {
+        bm.textContent = rec.bookmark ? 'Usuń zakładkę' : 'Zakładka';
+        bm.setAttribute('aria-pressed', rec.bookmark ? 'true' : 'false');
+      }
+      if (nt) {
+        nt.textContent = rec.note ? 'Edytuj notatkę' : 'Notatka / Pisanie';
+      }
+    }
+
     function selectVerse(el) {
       verseEls.forEach(function (v) { v.classList.remove('is-selected'); });
       activeVerseEl = el;
       if (!el || !menuEl) return;
       el.classList.add('is-selected');
+      var hostPara = el.closest('.bcc-para');
+      if (hostPara && hostPara.parentNode) {
+        hostPara.parentNode.insertBefore(menuEl, hostPara.nextSibling);
+      }
       var id = el.getAttribute('data-verse-id');
       var num = el.getAttribute('data-verse-num');
+      var txt = el.getAttribute('data-verse-text') || '';
       var rec = getAnnotations()[id] || {};
-      if (menuTitle) menuTitle.textContent = ctx.shortRef + ',' + num + ' · BCC v' + revision + ' (wersja robocza)';
+      if (menuTitle) menuTitle.textContent = ctx.shortRef + ',' + num + ' · Biblia Christian Culture';
+      if (quotePreviewEl) {
+        quotePreviewEl.textContent = '„' + (txt.length > 180 ? txt.slice(0, 177).trim() + '…' : txt) + '”';
+      }
+      syncVerseActionStates(rec);
       var fbLink = document.getElementById('bccVerseFeedbackLink');
       if (fbLink) fbLink.href = '/biblia-christian-culture/zglos-uwage/?verse=' + encodeURIComponent(id) + '&rev=' + encodeURIComponent(revision);
       if (noteInput) noteInput.value = rec.note || '';
@@ -865,6 +1098,16 @@
       if (fbMsg) fbMsg.textContent = '';
       menuEl.hidden = false;
     }
+
+    window.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && menuEl && !menuEl.hidden) {
+        var anyOpenOverlay = document.querySelector('.bcc-modal-backdrop:not([hidden]), .bcc-drawer-backdrop:not([hidden])');
+        if (!anyOpenOverlay) {
+          menuEl.hidden = true;
+          verseEls.forEach(function (v) { v.classList.remove('is-selected'); });
+        }
+      }
+    });
 
     verseEls.forEach(function (el) {
       var pressTimer = null;
@@ -897,7 +1140,7 @@
         if (!activeVerseEl) return;
         var num = activeVerseEl.getAttribute('data-verse-num');
         var txt = activeVerseEl.getAttribute('data-verse-text');
-        var citation = '„' + txt + '” — ' + ctx.shortRef + ',' + num + ' (Biblia Christian Culture v' + revision + ', wersja robocza) https://polskieradio.cc/biblia-christian-culture/' + ctx.slug + '/' + ctx.chapter + '/#w' + num;
+        var citation = '„' + txt + '” — ' + ctx.shortRef + ',' + num + ' (Biblia Christian Culture) https://polskieradio.cc/biblia-christian-culture/' + ctx.slug + '/' + ctx.chapter + '/#w' + num;
         if (navigator.clipboard) {
           navigator.clipboard.writeText(citation).then(function () {
             if (fbMsg) fbMsg.textContent = 'Skopiowano werset z odniesieniem i wersją.';
@@ -917,6 +1160,7 @@
         all[id].highlight = !all[id].highlight;
         saveJson(ANNOT_KEY, all);
         refreshVerseBadges();
+        syncVerseActionStates(all[id] || {});
         if (fbMsg) fbMsg.textContent = all[id].highlight ? 'Podkreślono werset.' : 'Usunięto podkreślenie.';
       });
     }
@@ -931,6 +1175,7 @@
         all[id].bookmark = !all[id].bookmark;
         saveJson(ANNOT_KEY, all);
         refreshVerseBadges();
+        syncVerseActionStates(all[id] || {});
         if (fbMsg) fbMsg.textContent = all[id].bookmark ? 'Dodano zakładkę lokalną.' : 'Usunięto zakładkę.';
       });
     }
@@ -1010,6 +1255,7 @@
         all[id].note = noteInput.value.trim();
         saveJson(ANNOT_KEY, all);
         refreshVerseBadges();
+        syncVerseActionStates(all[id] || {});
         if (fbMsg) fbMsg.textContent = 'Zapisano prywatną notatkę lokalnie.';
       });
     }
@@ -1024,7 +1270,20 @@
         }
         if (noteInput) noteInput.value = '';
         refreshVerseBadges();
+        syncVerseActionStates(all[id] || {});
         if (fbMsg) fbMsg.textContent = 'Usunięto notatkę.';
+      });
+    }
+
+    var origJump = document.getElementById('bccVerseOrigBtn');
+    if (origJump) {
+      origJump.addEventListener('click', function () {
+        activateLayer('oryginal');
+        var targetId = activeVerseEl ? ('orig-' + activeVerseEl.getAttribute('data-verse-id')) : '';
+        var origCard = targetId ? document.getElementById(targetId) : null;
+        var panel = document.getElementById('panel-oryginal');
+        if (origCard) origCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        else if (panel) panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
       });
     }
 
@@ -1033,6 +1292,15 @@
       studyJump.addEventListener('click', function () {
         activateLayer('glebia');
         var panel = document.getElementById('panel-glebia');
+        if (panel) panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    }
+
+    var personalJump = document.getElementById('bccVersePersonalBtn');
+    if (personalJump) {
+      personalJump.addEventListener('click', function () {
+        activateLayer('osobiscie');
+        var panel = document.getElementById('panel-osobiscie');
         if (panel) panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
       });
     }
@@ -1113,7 +1381,7 @@
           var chosenVoice = voices.find(function (v) { return v.name === voiceSel.value; });
           if (chosenVoice) utter.voice = chosenVoice;
         }
-        if (audioStatus) audioStatus.textContent = 'Czytanie: J 1,' + el.getAttribute('data-verse-num');
+        if (audioStatus) audioStatus.textContent = 'Czytanie: ' + ctx.shortRef + ',' + el.getAttribute('data-verse-num');
         utter.onend = function () { if (!stopRequested) nextVerse(i + 1); };
         utter.onerror = function () {
           clearSpeakingHighlight();
@@ -1172,7 +1440,7 @@
             var num = activeVerseEl.getAttribute('data-verse-num');
             var txt = activeVerseEl.getAttribute('data-verse-text');
             missionTools.prepareShareLinks(
-              '„' + txt + '” — ' + ctx.shortRef + ',' + num + ' (BCC v' + revision + ', wersja robocza)',
+              '„' + txt + '” — ' + ctx.shortRef + ',' + num + ' (Biblia Christian Culture)',
               'https://polskieradio.cc/biblia-christian-culture/' + ctx.slug + '/' + ctx.chapter + '/#w' + num
             );
             openModal('bccShareModal');

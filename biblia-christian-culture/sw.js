@@ -1,12 +1,12 @@
 /* Biblia Christian Culture — Offline PWA Service Worker (wersjonowany cache treści publicznych) */
-const BCC_CACHE_NAME = 'bcc-platform-v0.4.13';
+const BCC_CACHE_NAME = 'bcc-platform-v0.4.15';
 const CORE_ASSETS = [
   '/biblia-christian-culture/',
   '/biblia-christian-culture/jana/',
   '/biblia-christian-culture/jana/1/',
   '/biblia-christian-culture/jana/1/tekst/',
-  '/biblia-christian-culture/css/bcc.css?v=20261210_6',
-  '/biblia-christian-culture/js/bcc-reader.js?v=20261210_1',
+  '/biblia-christian-culture/css/bcc.css?v=20261210_7',
+  '/biblia-christian-culture/js/bcc-reader.js?v=20261210_2',
   '/biblia-christian-culture/assets/fonts/fonts.css?v=20261209_5',
   '/biblia-christian-culture/assets/fonts/cormorant-garamond-normal-latin-ext.woff2',
   '/biblia-christian-culture/assets/fonts/cormorant-garamond-normal-latin.woff2',

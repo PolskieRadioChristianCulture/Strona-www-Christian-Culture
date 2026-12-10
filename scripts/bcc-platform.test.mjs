@@ -58,15 +58,15 @@ function startStaticServer(rootDir) {
   });
 }
 
-test('BCC Data v0.4.1 & Workflow Gate: 213 verses (JHN 1-5), 7 pericopes in J1, study layers preserved, published via L0 decision BCC-DEC-006', () => {
+test('BCC Data v0.4.2 & Workflow Gate: 479 verses (JHN 1-10), 7 pericopes in J1, study layers preserved, published via L0 decision BCC-DEC-006', () => {
   const val = runBccValidation();
   assert.equal(val.ok, true, val.errors.join('; '));
   assert.equal(val.stats.booksCount, 66);
-  assert.equal(val.stats.publishedChapters, 5);
+  assert.equal(val.stats.publishedChapters, 10);
 
   const { chapters, changelog } = loadBccData();
   const jhn1 = chapters.find((c) => c.bookId === 'JHN' && c.chapter === 1);
-  assert.equal(jhn1.revision, '0.4.1');
+  assert.equal(jhn1.revision, '0.4.2');
   assert.equal(jhn1.status, 'published');
   assert.equal(jhn1.reviewStatus, 'pending');
   assert.equal(jhn1.allowUnreviewedPublication, true);
@@ -79,12 +79,12 @@ test('BCC Data v0.4.1 & Workflow Gate: 213 verses (JHN 1-5), 7 pericopes in J1, 
   assert.ok(jhn1.reflections.length >= 1, 'Reflections preserved');
   assert.ok(changelog.entries.some((e) => e.revision === '0.1.0'), 'v0.1.0 history retained');
   assert.ok(changelog.entries.some((e) => e.revision === '0.4.0'), 'v0.4.0 changelog retained');
-  assert.ok(changelog.entries.some((e) => e.revision === '0.4.1' && e.status === 'published'), 'v0.4.1 publish entry added');
+  assert.ok(changelog.entries.some((e) => e.revision === '0.4.2' && e.status === 'published'), 'v0.4.2 publish entry added');
   assert.equal(isEligibleForPublicIndex(jhn1), true);
 
   assert.equal(canTransitionStatus('draft', 'published'), false);
   assert.equal(canTransitionStatus('published', 'in_review'), true);
-  assert.equal(fs.existsSync(path.join(BCC_DIR, 'jana', '5', 'index.html')), true);
+  assert.equal(fs.existsSync(path.join(BCC_DIR, 'jana', '10', 'index.html')), true);
 });
 
 test('BCC Public HTML & Security Invariants: indexable + unreviewed label per pkt 25, canonical CC-ONE & GA4, zero Mission Control leak', () => {
@@ -93,6 +93,7 @@ test('BCC Public HTML & Security Invariants: indexable + unreviewed label per pk
     'jana/index.html',
     'jana/1/index.html',
     'jana/5/index.html',
+    'jana/10/index.html',
     'jana/1/tekst/index.html',
     'metodologia/index.html',
     'postepy/index.html',
@@ -105,13 +106,14 @@ test('BCC Public HTML & Security Invariants: indexable + unreviewed label per pk
     const html = fs.readFileSync(path.join(BCC_DIR, rel), 'utf8');
     assert.match(html, /<meta name="robots" content="index, follow"\s*\/>/, `Expected index, follow in ${rel}`);
     assert.doesNotMatch(html, /Mission Control/i, `Forbidden internal term in ${rel}`);
+    assert.doesNotMatch(html, /href="\/lumina-login/, `BCC must never redirect to /lumina-login in ${rel}`);
     if (!rel.endsWith('/tekst/index.html')) {
       assert.match(html, /<\/script><script src="\/js\/cc-analytics\.js\?v=20261026_1" defer><\/script>/);
       assert.match(html, /src="\/js\/cc-core\.js\?v=20261128_ccone1" defer data-cc-one="1"/);
     }
   }
 
-  for (const rel of ['index.html', 'jana/index.html', 'jana/1/index.html', 'jana/5/index.html', 'jana/1/tekst/index.html']) {
+  for (const rel of ['index.html', 'jana/index.html', 'jana/1/index.html', 'jana/5/index.html', 'jana/10/index.html', 'jana/1/tekst/index.html']) {
     const html = fs.readFileSync(path.join(BCC_DIR, rel), 'utf8');
     assert.doesNotMatch(html, /Wersja robocza, bez niezależnej recenzji/, `Unexpected technical draft banner in ${rel}`);
     assert.doesNotMatch(html, /Wersja v\d+\.\d+\.\d+/, `Unexpected technical version badge in ${rel}`);
@@ -126,7 +128,7 @@ test('BCC Export Manifest & Cross-Format Snapshot Parity: all 51 verses + 7 peri
   const jhn1 = chapters[0];
   const manifestPath = path.join(BCC_DIR, 'exports', 'manifest.json');
   const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
-  assert.equal(manifest.revision, '0.4.1');
+  assert.equal(manifest.revision, '0.4.2');
   assert.equal(manifest.status, 'published');
   assert.ok(manifest.files.length >= 16);
 
@@ -144,8 +146,8 @@ test('BCC Export Manifest & Cross-Format Snapshot Parity: all 51 verses + 7 peri
 
   const readerHtml = fs.readFileSync(path.join(BCC_DIR, 'jana', '1', 'index.html'), 'utf8');
   const cleanHtml = fs.readFileSync(path.join(BCC_DIR, 'jana', '1', 'tekst', 'index.html'), 'utf8');
-  const txtContent = fs.readFileSync(path.join(BCC_DIR, 'exports', 'bcc-jana-01-pl-czytelnicze-v0.4.1.txt'), 'utf8');
-  const pdfBuf = fs.readFileSync(path.join(BCC_DIR, 'exports', 'bcc-jana-01-pl-czytelnicze-v0.4.1.pdf'));
+  const txtContent = fs.readFileSync(path.join(BCC_DIR, 'exports', 'bcc-jana-01-pl-czytelnicze-v0.4.2.txt'), 'utf8');
+  const pdfBuf = fs.readFileSync(path.join(BCC_DIR, 'exports', 'bcc-jana-01-pl-czytelnicze-v0.4.2.pdf'));
   const parser = new PDFParse({ data: pdfBuf });
   const parsedPdf = await parser.getText();
   await parser.destroy();
@@ -296,10 +298,31 @@ test('BCC Playwright Etap 3 Artistic Mastering Audit (1440, 1920, 1024, 768, 390
     assert.equal(await page.isVisible('#panel-osobiscie'), true);
     await page.click('#tab-przeklad');
 
-    // Keyboard Enter on verse #w1 -> highlight -> private note
+    // Keyboard Enter on verse #w1 -> menu opens directly underneath #w1 paragraph -> highlight -> note -> in-page auth modal without redirect
     await page.focus('#w1');
     await page.keyboard.press('Enter');
     assert.equal(await page.isVisible('#bccVerseMenu'), true);
+    const menuCheck = await page.evaluate(() => {
+      const w1 = document.getElementById('w1');
+      const para = w1 && w1.closest('.bcc-para');
+      const menu = document.getElementById('bccVerseMenu');
+      const requiredBtns = ['bccVerseHighlightBtn', 'bccVerseNoteToggleBtn', 'bccVerseProposeBtn', 'bccVerseListenFromBtn', 'bccVerseOrigBtn', 'bccVerseStudyBtn', 'bccVersePersonalBtn'];
+      return {
+        underParagraph: Boolean(para && menu && para.nextElementSibling === menu),
+        allBtnsPresent: requiredBtns.every((id) => Boolean(document.getElementById(id)))
+      };
+    });
+    assert.equal(menuCheck.underParagraph, true, 'Verse action window must open directly beneath the clicked verse paragraph');
+    assert.equal(menuCheck.allBtnsPresent, true, 'All verse functions must be present inside #bccVerseMenu');
+
+    await page.click('#bccVerseProposeBtn');
+    assert.equal(await page.isVisible('#bccProposalPanel'), true);
+    await page.click('#bccProposalLoginBtn');
+    assert.equal(await page.isVisible('#bccAuthModal'), true, 'Login must open in-page modal #bccAuthModal without leaving BCC');
+    assert.match(page.url(), /\/biblia-christian-culture\/jana\/1\/$/);
+    await page.click('[data-close-modal="bccAuthModal"]');
+    assert.equal(await page.isVisible('#bccAuthModal'), false);
+
     await page.click('#bccVerseHighlightBtn');
     assert.equal(await page.evaluate(() => document.getElementById('w1').classList.contains('is-highlighted')), true);
     await page.click('#bccVerseNoteToggleBtn');
