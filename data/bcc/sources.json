@@ -1,7 +1,18 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-09",
-  "l0DecisionNote": "Final selection of textual base editions and distribution license requires explicit approval from Lead Editor (L0). No copyrighted dictionaries or modern Polish translations are bundled.",
+  "updatedAt": "2026-12-10",
+  "l0DecisionNote": "Approved by Lead Editor L0 (Czarek) on 2026-12-10: WLC/OSHB (OT), SBLGNT (NT), STEPBible-Data (morphology), verified locally via MojaBiblia / bible-scholar CC BY 4.0 datasets (data/bible/*.json, 1189 chapters). Public BCC distribution license pending final L0 pick (BCC-DEC-007).",
+  "localVerifiedDatasets": {
+    "chapterCorpusDir": "data/bible/",
+    "chapterFilesVerified": 1189,
+    "versesWithInterlinear": 31212,
+    "lexiconFiles": [
+      "data/bible/lexicon/G.json",
+      "data/bible/lexicon/H.json",
+      "data/bible/glosy-pl.json"
+    ],
+    "scholarRegistry": "data/bible-scholar/licenses-registry.json"
+  },
   "candidateBases": [
     {
       "id": "wlc-oshb",
@@ -12,7 +23,7 @@
       "attributionRequired": true,
       "redistributionWebPdfEpub": "Allowed with CC BY 4.0 attribution; verify before final release",
       "commercialRestrictions": "None under CC BY 4.0 with attribution",
-      "l0SelectionStatus": "pending_l0",
+      "l0SelectionStatus": "approved_l0_ot_base",
       "url": "https://hb.openscriptures.org/"
     },
     {
@@ -24,7 +35,7 @@
       "attributionRequired": true,
       "redistributionWebPdfEpub": "Free distribution allowed with copyright notice and edition integrity; confirm SBLGNT EULA conditions for all export formats",
       "commercialRestrictions": "Permitted for free non-commercial ministry resources; review EULA if physical print sales occur",
-      "l0SelectionStatus": "pending_l0",
+      "l0SelectionStatus": "approved_l0_nt_base",
       "url": "https://sblgnt.com/"
     },
     {
@@ -36,7 +47,7 @@
       "attributionRequired": false,
       "redistributionWebPdfEpub": "Verify specific transcription repository license before embedding full text",
       "commercialRestrictions": "None on historical text; check digital markup license",
-      "l0SelectionStatus": "pending_l0",
+      "l0SelectionStatus": "approved_l0_comparison_only",
       "url": "https://www.trinitarianbiblesociety.org/"
     },
     {
@@ -48,7 +59,7 @@
       "attributionRequired": true,
       "redistributionWebPdfEpub": "Cite textual variants descriptively without copying protected scholarly apparatus",
       "commercialRestrictions": "Varies by edition; strictly reference-only until verified",
-      "l0SelectionStatus": "pending_l0",
+      "l0SelectionStatus": "approved_l0_comparison_only",
       "url": "https://www.bibelwissenschaft.de/"
     },
     {
@@ -60,7 +71,7 @@
       "attributionRequired": true,
       "redistributionWebPdfEpub": "Allowed with Tyndale House / STEPBible CC BY 4.0 attribution after dataset check",
       "commercialRestrictions": "Must preserve CC BY 4.0 attribution and license notice",
-      "l0SelectionStatus": "pending_l0",
+      "l0SelectionStatus": "approved_l0_morphology",
       "url": "https://github.com/STEPBible/STEPBible-Data"
     }
   ],
