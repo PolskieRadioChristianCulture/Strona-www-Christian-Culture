@@ -89,9 +89,61 @@ function renderHead({ title, description, canonicalPath, robots, jsonLd }) {
 ${GA4_SNIPPET}
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
-  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261210_7" />
-  <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261210_2"></script>
+  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261210_8" />
+  <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261210_3"></script>
 </head>`;
+}
+
+function makeBreadcrumbJsonLd(items) {
+  return {
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map((it, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      name: it.name,
+      item: it.url
+    }))
+  };
+}
+
+function makeBccFaqJsonLd() {
+  return {
+    '@type': 'FAQPage',
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: 'Czym jest Biblia Christian Culture (BCC)?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Biblia Christian Culture to osobisty przekład Pisma Świętego na współczesny język polski z języków oryginalnych (hebrajskiego, aramejskiego i greki koine), prowadzony według Konstytucji Translatorskiej BCC v1.0.'
+        }
+      },
+      {
+        '@type': 'Question',
+        name: 'Z jakich źródeł oryginalnych powstaje przekład BCC?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Nowy Testament tłumaczony jest bezpośrednio z greckiego wydania SBLGNT z aparatem morfologicznym STEPBible (CC BY 4.0), bez przerabiania innych polskich lub angielskich przekładów.'
+        }
+      },
+      {
+        '@type': 'Question',
+        name: 'Jakie warstwy zawiera każdy rozdział w Biblii Christian Culture?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Każdy rozdział ma cztery wyraźnie oddzielone warstwy: Przekład (czysty tekst Pisma Świętego), Oryginał (greka, transliteracja, glos), Głębia (analiza słownictwa i warianty tekstualne) oraz Osobiście (oddzielna refleksja i modlitwa).'
+        }
+      },
+      {
+        '@type': 'Question',
+        name: 'Czy Biblia Christian Culture i pliki PDF/EPUB/TXT są bezpłatne?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Tak. Czytnik online, czyste wersje HTML do czytników ekranu oraz wszystkie paczki do pobrania (PDF A5, PDF A4, EPUB 3, TXT w profilach czytelniczym i studyjnym) są całkowicie darmowe dla każdego.'
+        }
+      }
+    ]
+  };
 }
 
 function renderQuietTopbar({ bookLabel, isReader, revision }) {
@@ -237,11 +289,15 @@ function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFi
   const fallbackExports = manifestFiles.length
     ? manifestFiles
     : [
-        { label: `Rozdział 1 (czytelnicze) · PDF A5`, format: 'PDF A5', url: `/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v${revision}.pdf`, bytes: 0 },
-        { label: `Rozdział 1 (czytelnicze) · PDF A4`, format: 'PDF A4', url: `/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-a4-v${revision}.pdf`, bytes: 0 },
-        { label: `Rozdział 1 (czytelnicze) · EPUB 3`, format: 'EPUB', url: `/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v${revision}.epub`, bytes: 0 },
-        { label: `Rozdział 1 (czytelnicze) · TXT`, format: 'TXT', url: `/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v${revision}.txt`, bytes: 0 }
+        { label: `Rozdział 1 (czytelnicze) · PDF A5`, scopeLabel: 'Rozdział 1', profile: 'czytelnicze', format: 'PDF A5', url: `/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v${revision}.pdf`, bytes: 0 },
+        { label: `Rozdział 1 (czytelnicze) · PDF A4`, scopeLabel: 'Rozdział 1', profile: 'czytelnicze', format: 'PDF A4', url: `/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-a4-v${revision}.pdf`, bytes: 0 },
+        { label: `Rozdział 1 (czytelnicze) · EPUB 3`, scopeLabel: 'Rozdział 1', profile: 'czytelnicze', format: 'EPUB', url: `/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v${revision}.epub`, bytes: 0 },
+        { label: `Rozdział 1 (czytelnicze) · TXT`, scopeLabel: 'Rozdział 1', profile: 'czytelnicze', format: 'TXT', url: `/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v${revision}.txt`, bytes: 0 }
       ];
+  const latestRangeEpub =
+    manifestFiles.find((f) => f.format === 'EPUB' && f.profile === 'czytelnicze' && /zakres/i.test(f.scope || f.filename || '')) ||
+    manifestFiles.find((f) => f.format === 'EPUB' && f.profile === 'czytelnicze');
+  const latestRangeEpubUrl = (latestRangeEpub && latestRangeEpub.url) || `/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v${revision}.epub`;
 
   return `  <section id="misja" class="bcc-mission${postRead ? ' bcc-mission-postread' : ''}" aria-labelledby="misja-heading">
     <h2 id="misja-heading">Pomóż nieść Słowo dalej.</h2>
@@ -355,12 +411,12 @@ function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFi
       </div>
       <div style="display:flex;align-items:center;gap:12px;padding-top:12px;border-top:1px solid var(--line);">
         <picture>
-          <source srcset="/biblia-christian-culture/assets/images/bcc-qr.webp?v=20261210_3" type="image/webp" />
-          <img class="bcc-qr-img" src="/biblia-christian-culture/assets/images/bcc-qr.jpg?v=20261210_3" alt="Kod QR do Biblii Christian Culture" width="84" height="84" loading="lazy" />
+          <source srcset="/biblia-christian-culture/assets/images/bcc-qr.webp?v=20261210_6" type="image/webp" />
+          <img class="bcc-qr-img" src="/biblia-christian-culture/assets/images/bcc-qr.png?v=20261210_6" alt="Kod QR do Biblii Christian Culture" width="84" height="84" loading="lazy" />
         </picture>
         <div style="font-size:13px;line-height:1.45;">
           <strong style="display:block;">Udostępnij kodem QR</strong>
-          <a href="/biblia-christian-culture/assets/images/bcc-qr.png?v=20261210_3" download="biblia-christian-culture-qr.png" style="color:var(--gold);">Pobierz kod QR (PNG) ↓</a>
+          <a id="bccQrDownloadLink" href="/biblia-christian-culture/assets/images/bcc-qr.png?v=20261210_6" download="biblia-christian-culture-qr.png" style="color:var(--gold);">Pobierz kod QR (PNG) ↓</a>
         </div>
       </div>
       <p id="bccShareStatus" class="bcc-status-msg" role="status" aria-live="polite"></p>
@@ -373,10 +429,21 @@ function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFi
         <h3 id="bccExportsTitle">Wydania do pobrania (PDF, EPUB 3, TXT)</h3>
         <button type="button" class="bcc-btn" data-close-modal="bccExportsModal">Zamknij</button>
       </div>
-      <p class="bcc-status-note" style="margin-bottom:14px;">Wszystkie pliki generowane z jednego źródła. Wydania studyjne zawierają tekst grecki, glosy i przypisy.</p>
+      <p class="bcc-status-note" style="margin-bottom:12px;">Wszystkie pliki generowane z jednego źródła. Wydania studyjne zawierają tekst grecki, glosy i przypisy.</p>
+      <div class="bcc-export-tabs" role="tablist" aria-label="Profil wydania">
+        <button type="button" class="bcc-export-tab" role="tab" id="bccExportTabReader" data-export-tab="czytelnicze" aria-selected="true">Czytelnicze</button>
+        <button type="button" class="bcc-export-tab" role="tab" id="bccExportTabStudy" data-export-tab="studyjne" aria-selected="false">Studyjne</button>
+      </div>
       <div id="bccExportsModalList" style="display:grid;gap:8px;">
         ${fallbackExports
-          .map((f) => `<a class="bcc-btn" style="justify-content:flex-start;" href="${esc(f.url)}" download>${esc(f.label)}</a>`)
+          .filter((f) => !f.profile || f.profile === 'czytelnicze')
+          .map((f) => {
+            const title = (f.scopeLabel || f.label || '').replace(/\s*\((czytelnicze|studyjne)\).*$/i, '').trim();
+            const kb = f.bytes ? Math.max(1, Math.round(f.bytes / 1024)) : 0;
+            const sizeBadge = kb >= 1024 ? `${(kb / 1024).toFixed(1)} MB` : (kb ? `${kb} KB` : '');
+            const badge = `${f.format || 'PLIK'}${sizeBadge ? ' · ' + sizeBadge : ''}`;
+            return `<a class="bcc-export-item" href="${esc(f.url)}" download data-bcc-export-format="${esc(f.format || '')}" data-bcc-export-profile="${esc(f.profile || 'czytelnicze')}"><span class="bcc-export-title"><strong>${esc(title)}</strong><span class="bcc-export-sub">Wydanie czytelnicze</span></span><span class="bcc-export-badge">${esc(badge)}</span></a>`;
+          })
           .join('\n        ')}
       </div>
     </div>
@@ -392,7 +459,7 @@ function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFi
       <div style="display:flex;flex-wrap:wrap;gap:8px;">
         <button type="button" class="bcc-btn bcc-btn-primary" id="bccElevenShareEpubBtn">Udostępnij EPUB / link</button>
         <button type="button" class="bcc-btn" id="bccElevenCopyTextUrlBtn">Kopiuj adres czystego tekstu</button>
-        <a class="bcc-btn" href="/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v${esc(revision)}.epub" download>Pobierz EPUB</a>
+        <a class="bcc-btn" href="${esc(latestRangeEpubUrl)}" download>Pobierz EPUB</a>
         <a class="bcc-btn" href="https://elevenreader.io/" target="_blank" rel="noopener noreferrer">Otwórz ElevenReader ↗</a>
       </div>
       <p id="bccElevenStatus" class="bcc-status-msg" role="status" aria-live="polite"></p>
@@ -472,12 +539,25 @@ function buildLandingPage({ booksCatalog, jhnChapters, jhn1, manifestFiles, robo
   const heroHeadingHtml = esc(heroSentence).replace(/^(\S+\s+\S+\s+\S+)\s+/, '$1<br />');
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'CreativeWork',
-    name: 'Biblia Christian Culture (BCC)',
-    alternateName: 'List miłości. Słowo prawdy. Wezwanie do życia.',
-    inLanguage: 'pl',
-    url: `${CANON_BASE}/`,
-    publisher: { '@type': 'Organization', name: 'Christian Culture', url: ORIGIN }
+    '@graph': [
+      {
+        '@type': 'CreativeWork',
+        name: 'Biblia Christian Culture (BCC)',
+        alternateName: 'List miłości. Słowo prawdy. Wezwanie do życia.',
+        description: `${heroSentence} Osobisty przekład Pisma Świętego z języków oryginalnych (SBLGNT / STEPBible) — Ewangelia według Jana 1–${jhnChapters.length}.`,
+        inLanguage: 'pl',
+        isAccessibleForFree: true,
+        url: `${CANON_BASE}/`,
+        publisher: { '@type': 'Organization', name: 'Christian Culture', url: ORIGIN },
+        hasPart: jhnChapters.map((c) => ({
+          '@type': 'Chapter',
+          name: `Ewangelia według Jana — ${c.chapterTitle || `Rozdział ${c.chapter}`}`,
+          position: c.chapter,
+          url: `${CANON_BASE}/jana/${c.chapter}/`
+        }))
+      },
+      makeBccFaqJsonLd()
+    ]
   };
 
   return `${renderHead({
@@ -555,14 +635,37 @@ function buildJohnBookPage({ booksCatalog, jhnBook, jhnChapters, jhn1, manifestF
   const firstVerseText = jhn1.verses[0].text;
   const maxReady = jhnChapters.length ? Math.max(...jhnChapters.map((c) => c.chapter)) : 1;
   const totalReadyVerses = jhnChapters.reduce((acc, c) => acc + c.verses.length, 0);
+  const remainingCount = Math.max(0, jhnBook.chapterCount - maxReady);
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'Book',
-    name: 'Ewangelia według Jana — Biblia Christian Culture (BCC)',
-    inLanguage: 'pl',
-    url: `${CANON_BASE}/jana/`,
-    bookEdition: `Robocza v${jhn1.revision}`,
-    isAccessibleForFree: true
+    '@graph': [
+      {
+        '@type': 'Book',
+        name: 'Ewangelia według Jana — Biblia Christian Culture (BCC)',
+        inLanguage: 'pl',
+        url: `${CANON_BASE}/jana/`,
+        bookEdition: `v${jhn1.revision} (${maxReady}/${jhnBook.chapterCount} rozdziałów, ${totalReadyVerses} wersetów)`,
+        isAccessibleForFree: true,
+        publisher: { '@type': 'Organization', name: 'Christian Culture', url: ORIGIN },
+        hasPart: jhnChapters.map((c) => ({
+          '@type': 'Chapter',
+          name: `Ewangelia według Jana — ${c.chapterTitle || `Rozdział ${c.chapter}`}`,
+          position: c.chapter,
+          url: `${CANON_BASE}/jana/${c.chapter}/`
+        })),
+        encoding: manifestFiles.slice(0, 8).map((f) => ({
+          '@type': 'MediaObject',
+          encodingFormat: f.mime || f.format,
+          contentUrl: f.url.startsWith('http') ? f.url : `${ORIGIN}${f.url}`,
+          name: f.label
+        }))
+      },
+      makeBreadcrumbJsonLd([
+        { name: 'Christian Culture', url: ORIGIN },
+        { name: 'Biblia Christian Culture', url: `${CANON_BASE}/` },
+        { name: 'Ewangelia według Jana', url: `${CANON_BASE}/jana/` }
+      ])
+    ]
   };
 
   const upcomingChapters = [];
@@ -600,12 +703,12 @@ ${renderQuietTopbar({ bookLabel: 'Ewangelia Jana', isReader: false, revision: jh
       <strong>${esc(c.chapterTitle || `Rozdział ${c.chapter}`)}</strong>
       <span class="bcc-toc-meta">Wersety 1–${c.verses.length} →</span>
     </a>`).join('\n    ')}
-    <details class="bcc-toc-disclosure">
-      <summary>Pozostałe ${jhnBook.chapterCount - maxReady} rozdziałów Ewangelii Jana (${maxReady + 1}–21 w przygotowaniu)</summary>
+    ${remainingCount > 0 ? `<details class="bcc-toc-disclosure">
+      <summary>Pozostałe ${remainingCount} rozdziałów Ewangelii Jana (${maxReady + 1}–21 w przygotowaniu)</summary>
       <div class="bcc-toc-planned-list">
         ${upcomingChapters.join('\n        ')}
       </div>
-    </details>
+    </details>` : `<p class="bcc-status-note" style="margin-top:16px;"><strong>Ewangelia według Jana jest kompletna (21/21 rozdziałów · ${totalReadyVerses} wersetów).</strong> Możesz pobrać całą księgę jako EPUB 3, PDF A5/A4 lub TXT poniżej.</p>`}
   </main>
 ${renderMissionAndModals({
   bookId: 'JHN',
@@ -626,12 +729,28 @@ function buildChapterPage({ booksCatalog, jhnChapters, ch, prevCh, nextCh, manif
   const chTitle = ch.chapterTitle || `Rozdział ${ch.chapter}`;
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'CreativeWork',
-    name: `Ewangelia według Jana — ${chTitle} | Biblia Christian Culture`,
-    inLanguage: 'pl',
-    version: ch.revision,
-    url: `${CANON_BASE}/jana/${ch.chapter}/`,
-    isAccessibleForFree: true
+    '@graph': [
+      {
+        '@type': 'Chapter',
+        name: `Ewangelia według Jana — ${chTitle} | Biblia Christian Culture`,
+        position: ch.chapter,
+        inLanguage: 'pl',
+        version: ch.revision,
+        url: `${CANON_BASE}/jana/${ch.chapter}/`,
+        isAccessibleForFree: true,
+        isPartOf: {
+          '@type': 'Book',
+          name: 'Ewangelia według Jana — Biblia Christian Culture',
+          url: `${CANON_BASE}/jana/`
+        }
+      },
+      makeBreadcrumbJsonLd([
+        { name: 'Christian Culture', url: ORIGIN },
+        { name: 'Biblia Christian Culture', url: `${CANON_BASE}/` },
+        { name: 'Ewangelia według Jana', url: `${CANON_BASE}/jana/` },
+        { name: chTitle, url: `${CANON_BASE}/jana/${ch.chapter}/` }
+      ])
+    ]
   };
 
   const blocks = groupVersesIntoParagraphs(ch.verses);
@@ -712,6 +831,9 @@ function buildChapterPage({ booksCatalog, jhnChapters, ch, prevCh, nextCh, manif
     ? `<a class="bcc-btn bcc-btn-primary" href="/biblia-christian-culture/jana/${nextCh.chapter}/">Rozdział ${nextCh.chapter} →</a>`
     : `<span>Rozdział ${ch.chapter + 1}: w przygotowaniu</span>`;
 
+  const prevHref = prevCh ? `/biblia-christian-culture/jana/${prevCh.chapter}/` : '';
+  const nextHref = nextCh ? `/biblia-christian-culture/jana/${nextCh.chapter}/` : '';
+
   return `${renderHead({
     title: `Ewangelia według Jana — ${chTitle} | Biblia Christian Culture`,
     description: `Ewangelia według Jana, rozdział ${ch.chapter} (wersety 1–${ch.verses.length}) w przekładzie Biblia Christian Culture. Czytnik książkowy, warstwy studium, odsłuch oraz PDF/EPUB/TXT.`,
@@ -720,6 +842,7 @@ function buildChapterPage({ booksCatalog, jhnChapters, ch, prevCh, nextCh, manif
     jsonLd
   })}
 <body class="bcc-is-reader">
+  <div class="bcc-read-progress" id="bccReadProgress" aria-hidden="true"></div>
 ${renderQuietTopbar({ bookLabel: `Ewangelia Jana / ${ch.chapter}`, isReader: true, revision: ch.revision })}
   <button type="button" class="bcc-btn bcc-focus-exit" id="bccFocusExitBtn">Wyjdź ze skupienia</button>
 
@@ -730,7 +853,9 @@ ${renderQuietTopbar({ bookLabel: `Ewangelia Jana / ${ch.chapter}`, isReader: tru
       data-chapter="${ch.chapter}"
       data-short-ref="${esc(ch.shortRef || `J ${ch.chapter}`)}"
       data-revision="${esc(ch.revision)}"
-      data-status="${esc(ch.status)}">
+      data-status="${esc(ch.status)}"
+      data-prev-url="${esc(prevHref)}"
+      data-next-url="${esc(nextHref)}">
 
       <header class="bcc-chapter-head">
         <div class="bcc-eyebrow">Ewangelia według Jana</div>
@@ -848,6 +973,17 @@ ${renderQuietTopbar({ bookLabel: `Ewangelia Jana / ${ch.chapter}`, isReader: tru
       <div id="bccChapterEndSentinel" aria-hidden="true"></div>
     </div>
   </main>
+  <nav class="bcc-mobile-bar" id="bccMobileBar" aria-label="Szybka nawigacja mobilna">
+    ${prevHref
+      ? `<a class="bcc-mobile-bar-btn" href="${esc(prevHref)}" aria-label="Poprzedni rozdział">← ${prevCh.chapter}</a>`
+      : `<a class="bcc-mobile-bar-btn" href="/biblia-christian-culture/jana/" aria-label="Spis rozdziałów">Spis</a>`}
+    <button type="button" class="bcc-mobile-bar-btn" id="bccMobileBookBtn" aria-label="Księgi i rozdziały">Rozdz.</button>
+    <button type="button" class="bcc-mobile-bar-btn is-primary" id="bccMobileListenBtn" aria-label="Słuchaj rozdziału">Słuchaj</button>
+    <button type="button" class="bcc-mobile-bar-btn" id="bccMobileAaBtn" aria-label="Ustawienia tekstu Aa">Aa</button>
+    ${nextHref
+      ? `<a class="bcc-mobile-bar-btn" href="${esc(nextHref)}" aria-label="Następny rozdział">${nextCh.chapter} →</a>`
+      : `<a class="bcc-mobile-bar-btn" href="/biblia-christian-culture/jana/" aria-label="Cała księga">Spis</a>`}
+  </nav>
 ${renderMissionAndModals({
   bookId: 'JHN',
   chapterNum: ch.chapter,
@@ -914,12 +1050,25 @@ function buildChapterCleanTextPage({ ch, robots }) {
 </html>\n`;
 }
 
-function buildEditorialPage({ pathRel, activeLabel, heading, bodyHtml, booksCatalog, jhnChapters, revision, robots, desc }) {
+function buildEditorialPage({ pathRel, activeLabel, heading, bodyHtml, booksCatalog, jhnChapters, revision, robots, desc, includeFaq = false }) {
+  const graph = [
+    {
+      '@type': 'WebPage',
+      name: `${heading} — Biblia Christian Culture`,
+      description: desc,
+      inLanguage: 'pl',
+      url: `${CANON_BASE}${pathRel}`
+    },
+    makeBreadcrumbJsonLd([
+      { name: 'Christian Culture', url: ORIGIN },
+      { name: 'Biblia Christian Culture', url: `${CANON_BASE}/` },
+      { name: heading, url: `${CANON_BASE}${pathRel}` }
+    ])
+  ];
+  if (includeFaq) graph.push(makeBccFaqJsonLd());
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'WebPage',
-    name: `${heading} — Biblia Christian Culture`,
-    url: `${CANON_BASE}${pathRel}`
+    '@graph': graph
   };
   return `${renderHead({
     title: `${heading} — Biblia Christian Culture (BCC)`,
@@ -1001,7 +1150,8 @@ export function buildBccSite() {
     jhnChapters,
     revision: jhn1.revision,
     robots,
-    desc: 'Konstytucja translatorska, kolejność warsztatowa i podstawy tekstualne BCC.'
+    desc: 'Konstytucja translatorska, kolejność warsztatowa i podstawy tekstualne BCC.',
+    includeFaq: true
   }));
 
   const pubChapters = chapters.filter(isEligibleForPublicIndex);
@@ -1092,6 +1242,65 @@ export function buildBccSite() {
     robots,
     desc: 'Formularz zgłaszania uwag filologicznych, językowych i dostępnościowych BCC.'
   }));
+
+  // SEO & AI Discovery Artifacts: biblia-christian-culture/llms.txt + sitemaps/bcc.xml
+  const maxChapter = jhnChapters.length ? Math.max(...jhnChapters.map((c) => c.chapter)) : 1;
+  const totalJhnVerses = jhnChapters.reduce((acc, c) => acc + c.verses.length, 0);
+  const llmsLines = [
+    '# Biblia Christian Culture (BCC) — Osobisty przekład Pisma Świętego z języków oryginalnych',
+    `> Bezpłatny, bezpośredni przekład Pisma Świętego na współczesny język polski z tekstów oryginalnych (SBLGNT / STEPBible, CC BY 4.0). Motto: „Czułość Ojcowskiego serca. Ostrość obosiecznego miecza. Wierność oryginałowi.”`,
+    '',
+    '## Zakres i aktualny stan publikacji',
+    `- **Kanon**: 66 ksiąg (${booksCatalog.totalChapters} rozdziałów)`,
+    `- **Wersja aktualna**: v${jhn1.revision}`,
+    `- **Opublikowane księgi**: Ewangelia według Jana — rozdziały 1–${maxChapter} z 21 (${totalJhnVerses} wersetów)`,
+    '- **Strona główna**: https://polskieradio.cc/biblia-christian-culture/',
+    '- **Spis rozdziałów Ewangelii Jana**: https://polskieradio.cc/biblia-christian-culture/jana/',
+    '- **Sitemap**: https://polskieradio.cc/sitemaps/bcc.xml',
+    '',
+    '## Cztery wyraźnie oddzielone warstwy',
+    '1. **Warstwa I — Przekład**: czysty tekst Pisma Świętego bez dopisków i bez mieszania komentarza.',
+    '2. **Warstwa II — Oryginał**: tekst grecki (LTR), transliteracja i glosa dosłowna dla każdego wersetu.',
+    '3. **Warstwa III — Głębia**: analiza leksykalna, gramatyczna oraz warianty tekstualne.',
+    '4. **Warstwa IV — Osobiście**: refleksja duchowa i modlitwa wyraźnie oznaczone jako odrębne od tekstu biblijnego.',
+    '',
+    '## Rozdziały Ewangelii według Jana (czytnik + czysty HTML)',
+    ...jhnChapters.map((c) => `- **J ${c.chapter} (${c.verses.length} wersetów)**: ${CANON_BASE}/jana/${c.chapter}/ | Czysty tekst: ${CANON_BASE}/jana/${c.chapter}/tekst/`),
+    '',
+    '## Bezpłatne wydania do pobrania (PDF A5/A4, EPUB 3, TXT)',
+    `- **Manifest eksportów JSON**: ${CANON_BASE}/exports/manifest.json`,
+    ...manifestFiles.map((f) => `- **${f.label}** (${f.format}): ${ORIGIN}${f.url}`),
+    '',
+    '## Dokumentacja i metodologia',
+    `- Metodologia i źródła: ${CANON_BASE}/metodologia/`,
+    `- Postępy prac: ${CANON_BASE}/postepy/`,
+    `- Historia zmian: ${CANON_BASE}/historia-zmian/`,
+    `- Licencje i atrybucje: ${CANON_BASE}/NOTICE`
+  ];
+  writeOut('llms.txt', llmsLines.join('\n') + '\n');
+
+  if (anyPublished) {
+    const modDate = String(jhnChapters[jhnChapters.length - 1]?.updatedAt || '2026-12-10').slice(0, 10);
+    const sitemapUrls = [
+      { loc: `${CANON_BASE}/`, priority: '1.0', changefreq: 'daily' },
+      { loc: `${CANON_BASE}/jana/`, priority: '0.95', changefreq: 'daily' },
+      ...jhnChapters.flatMap((c) => [
+        { loc: `${CANON_BASE}/jana/${c.chapter}/`, priority: '0.9', changefreq: 'weekly' },
+        { loc: `${CANON_BASE}/jana/${c.chapter}/tekst/`, priority: '0.7', changefreq: 'weekly' }
+      ]),
+      { loc: `${CANON_BASE}/metodologia/`, priority: '0.7', changefreq: 'monthly' },
+      { loc: `${CANON_BASE}/postepy/`, priority: '0.7', changefreq: 'daily' },
+      { loc: `${CANON_BASE}/historia-zmian/`, priority: '0.6', changefreq: 'daily' },
+      { loc: `${CANON_BASE}/wspolpraca/`, priority: '0.5', changefreq: 'monthly' },
+      { loc: `${CANON_BASE}/zglos-uwage/`, priority: '0.4', changefreq: 'monthly' }
+    ];
+    const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapUrls
+      .map((u) => `  <url>\n    <loc>${esc(u.loc)}</loc>\n    <lastmod>${esc(modDate)}</lastmod>\n    <changefreq>${u.changefreq}</changefreq>\n    <priority>${u.priority}</priority>\n  </url>`)
+      .join('\n')}\n</urlset>\n`;
+    const bccSitemapPath = path.join(ROOT, 'sitemaps', 'bcc.xml');
+    fs.mkdirSync(path.dirname(bccSitemapPath), { recursive: true });
+    fs.writeFileSync(bccSitemapPath, xml, 'utf8');
+  }
 
   return { ok: true, robots, pagesBuilt: builtPages, chaptersBuilt: jhnChapters.length, revision: jhn1.revision };
 }

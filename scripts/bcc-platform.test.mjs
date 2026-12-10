@@ -58,15 +58,15 @@ function startStaticServer(rootDir) {
   });
 }
 
-test('BCC Data v0.4.3 & Workflow Gate: 682 verses (JHN 1-15), 7 pericopes in J1, study layers preserved, published via L0 decision BCC-DEC-006', () => {
+test('BCC Data v0.5.0 & Workflow Gate: 879 verses (JHN 1-21 complete), 7 pericopes in J1, study layers preserved, published via L0 decision BCC-DEC-006', () => {
   const val = runBccValidation();
   assert.equal(val.ok, true, val.errors.join('; '));
   assert.equal(val.stats.booksCount, 66);
-  assert.equal(val.stats.publishedChapters, 15);
+  assert.equal(val.stats.publishedChapters, 21);
 
   const { chapters, changelog } = loadBccData();
   const jhn1 = chapters.find((c) => c.bookId === 'JHN' && c.chapter === 1);
-  assert.equal(jhn1.revision, '0.4.3');
+  assert.equal(jhn1.revision, '0.5.0');
   assert.equal(jhn1.status, 'published');
   assert.equal(jhn1.reviewStatus, 'pending');
   assert.equal(jhn1.allowUnreviewedPublication, true);
@@ -79,13 +79,14 @@ test('BCC Data v0.4.3 & Workflow Gate: 682 verses (JHN 1-15), 7 pericopes in J1,
   assert.ok(jhn1.reflections.length >= 1, 'Reflections preserved');
   assert.ok(changelog.entries.some((e) => e.revision === '0.1.0'), 'v0.1.0 history retained');
   assert.ok(changelog.entries.some((e) => e.revision === '0.4.0'), 'v0.4.0 changelog retained');
-  assert.ok(changelog.entries.some((e) => e.revision === '0.4.3' && e.status === 'published'), 'v0.4.3 publish entry added');
+  assert.ok(changelog.entries.some((e) => e.revision === '0.5.0' && e.status === 'published'), 'v0.5.0 publish entry added');
   assert.equal(isEligibleForPublicIndex(jhn1), true);
 
   assert.equal(canTransitionStatus('draft', 'published'), false);
   assert.equal(canTransitionStatus('published', 'in_review'), true);
   assert.equal(fs.existsSync(path.join(BCC_DIR, 'jana', '10', 'index.html')), true);
   assert.equal(fs.existsSync(path.join(BCC_DIR, 'jana', '15', 'index.html')), true);
+  assert.equal(fs.existsSync(path.join(BCC_DIR, 'jana', '21', 'index.html')), true);
 });
 
 test('BCC Public HTML & Security Invariants: indexable + unreviewed label per pkt 25, canonical CC-ONE & GA4, zero Mission Control leak', () => {
@@ -96,6 +97,7 @@ test('BCC Public HTML & Security Invariants: indexable + unreviewed label per pk
     'jana/5/index.html',
     'jana/10/index.html',
     'jana/15/index.html',
+    'jana/21/index.html',
     'jana/1/tekst/index.html',
     'metodologia/index.html',
     'postepy/index.html',
@@ -115,7 +117,7 @@ test('BCC Public HTML & Security Invariants: indexable + unreviewed label per pk
     }
   }
 
-  for (const rel of ['index.html', 'jana/index.html', 'jana/1/index.html', 'jana/5/index.html', 'jana/10/index.html', 'jana/15/index.html', 'jana/1/tekst/index.html']) {
+  for (const rel of ['index.html', 'jana/index.html', 'jana/1/index.html', 'jana/5/index.html', 'jana/10/index.html', 'jana/15/index.html', 'jana/21/index.html', 'jana/1/tekst/index.html']) {
     const html = fs.readFileSync(path.join(BCC_DIR, rel), 'utf8');
     assert.doesNotMatch(html, /Wersja robocza, bez niezależnej recenzji/, `Unexpected technical draft banner in ${rel}`);
     assert.doesNotMatch(html, /Wersja v\d+\.\d+\.\d+/, `Unexpected technical version badge in ${rel}`);
@@ -123,6 +125,10 @@ test('BCC Public HTML & Security Invariants: indexable + unreviewed label per pk
 
   const szukaj = fs.readFileSync(path.join(ROOT, 'szukaj', 'catalog.json'), 'utf8');
   assert.match(szukaj, /biblia-christian-culture/);
+  assert.match(fs.readFileSync(path.join(ROOT, 'sitemaps', 'bcc.xml'), 'utf8'), /\/biblia-christian-culture\/jana\/21\//);
+  assert.match(fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8'), /sitemaps\/bcc\.xml/);
+  assert.match(fs.readFileSync(path.join(BCC_DIR, 'llms.txt'), 'utf8'), /879 wersetów/);
+  assert.match(fs.readFileSync(path.join(ROOT, 'llms.txt'), 'utf8'), /biblia-christian-culture\/llms\.txt/);
 });
 
 test('BCC Export Manifest & Cross-Format Snapshot Parity: all 51 verses + 7 pericopes + footnote match across HTML, PDF, EPUB, TXT', async () => {
@@ -130,7 +136,7 @@ test('BCC Export Manifest & Cross-Format Snapshot Parity: all 51 verses + 7 peri
   const jhn1 = chapters[0];
   const manifestPath = path.join(BCC_DIR, 'exports', 'manifest.json');
   const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
-  assert.equal(manifest.revision, '0.4.3');
+  assert.equal(manifest.revision, '0.5.0');
   assert.equal(manifest.status, 'published');
   assert.ok(manifest.files.length >= 16);
 
@@ -148,8 +154,8 @@ test('BCC Export Manifest & Cross-Format Snapshot Parity: all 51 verses + 7 peri
 
   const readerHtml = fs.readFileSync(path.join(BCC_DIR, 'jana', '1', 'index.html'), 'utf8');
   const cleanHtml = fs.readFileSync(path.join(BCC_DIR, 'jana', '1', 'tekst', 'index.html'), 'utf8');
-  const txtContent = fs.readFileSync(path.join(BCC_DIR, 'exports', 'bcc-jana-01-pl-czytelnicze-v0.4.3.txt'), 'utf8');
-  const pdfBuf = fs.readFileSync(path.join(BCC_DIR, 'exports', 'bcc-jana-01-pl-czytelnicze-v0.4.3.pdf'));
+  const txtContent = fs.readFileSync(path.join(BCC_DIR, 'exports', 'bcc-jana-01-pl-czytelnicze-v0.5.0.txt'), 'utf8');
+  const pdfBuf = fs.readFileSync(path.join(BCC_DIR, 'exports', 'bcc-jana-01-pl-czytelnicze-v0.5.0.pdf'));
   const parser = new PDFParse({ data: pdfBuf });
   const parsedPdf = await parser.getText();
   await parser.destroy();
@@ -357,9 +363,13 @@ test('BCC Playwright Etap 3 Artistic Mastering Audit (1440, 1920, 1024, 768, 390
     assert.equal(actionRowsDesktop.uniqueTops.length, 1, `Expected all 6 desktop buttons on 1 row, got tops: ${actionRowsDesktop.uniqueTops.join(', ')}`);
 
     // Exports modal, ElevenReader modal, Share modal
+    assert.equal(await page.evaluate(() => getComputedStyle(document.getElementById('bccMobileBar')).display !== 'none'), false, 'Desktop 1440 must hide mobile thumb bar');
     await page.click('#bccOpenExportsModalBtn');
     assert.equal(await page.isVisible('#bccExportsModal'), true);
     assert.ok((await page.locator('#bccExportsModalList a').count()) >= 4, 'Exports modal must list PDF/EPUB/TXT downloads');
+    await page.click('#bccExportTabStudy');
+    assert.equal(await page.locator('#bccExportsModalList a[data-bcc-export-profile="studyjne"]').count() >= 4, true, 'Study tab must switch to studyjne exports');
+    await page.click('#bccExportTabReader');
     await page.click('[data-close-modal="bccExportsModal"]');
 
     await page.click('#bccMissionElevenBtn');
@@ -385,13 +395,21 @@ test('BCC Playwright Etap 3 Artistic Mastering Audit (1440, 1920, 1024, 768, 390
     assert.match(await page.textContent('#bccPrayerResult'), /Zapisano lokalnie/);
     await page.click('[data-close-modal="bccPrayerModal"]');
 
+    const tracked = await page.evaluate(() => {
+      const fromDl = (window.dataLayer || [])
+        .filter((x) => x && x[0] === 'event')
+        .map((x) => ({ name: x[1], params: x[2] || {} }));
+      return (window.__bccTracked || []).concat(fromDl);
+    });
+    assert.equal(tracked.some((ev) => ev.name === 'bcc_donation_confirmed'), false);
+    assert.equal(tracked.some((ev) => ev.name === 'bcc_layer_toggle' && ev.params?.service_group === 'biblia_bcc'), true, 'Expected bcc_layer_toggle GA4 event with service_group=biblia_bcc');
+    assert.equal(tracked.some((ev) => ev.name === 'bcc_verse_action' && ev.params && ev.params.action === 'note_save'), true, 'Expected bcc_verse_action GA4 event');
+    assert.equal(tracked.some((ev) => ev.name === 'bcc_prayer_save'), true, 'Expected bcc_prayer_save GA4 event');
+    assert.doesNotMatch(JSON.stringify(tracked), /Notatka prywatna test|JHN\.1\.1/);
+
     // Returning user on landing page sees adapted single primary CTA ("Kontynuuj: Ewangelia Jana 1")
     await page.goto(`${baseUrl}/biblia-christian-culture/`, { waitUntil: 'networkidle' });
     assert.match(await page.textContent('#bccPrimaryCta'), /Kontynuuj: Ewangelia Jana 1/);
-
-    const tracked = await page.evaluate(() => window.__bccTracked);
-    assert.equal(tracked.some((ev) => ev.name === 'bcc_donation_confirmed'), false);
-    assert.doesNotMatch(JSON.stringify(tracked), /Notatka prywatna test/);
 
     assert.equal(consoleErrors.length, 0, 'Console errors: ' + consoleErrors.join(' | '));
     assert.equal(badResponses.length, 0, 'HTTP errors: ' + badResponses.join(' | '));
@@ -445,7 +463,7 @@ test('BCC Playwright Etap 3 Artistic Mastering Audit (1440, 1920, 1024, 768, 390
     const mobChecks390 = await p390.evaluate(() => {
       const overflow = document.documentElement.scrollWidth > window.innerWidth;
       const smallControls = [];
-      document.querySelectorAll('button, .bcc-btn, .bcc-top-btn, .bcc-layer-tab, .bcc-hero-cta').forEach((el) => {
+      document.querySelectorAll('button, .bcc-btn, .bcc-top-btn, .bcc-layer-tab, .bcc-hero-cta, .bcc-mobile-bar-btn').forEach((el) => {
         const st = getComputedStyle(el);
         if (el.hidden || st.display === 'none' || st.visibility === 'hidden') return;
         const r = el.getBoundingClientRect();
@@ -453,10 +471,28 @@ test('BCC Playwright Etap 3 Artistic Mastering Audit (1440, 1920, 1024, 768, 390
           smallControls.push(`${el.tagName}#${el.id}:${Math.round(r.width)}x${Math.round(r.height)}`);
         }
       });
-      return { overflow, smallControls };
+      const mobBar = document.getElementById('bccMobileBar');
+      const mobBarVisible = Boolean(mobBar && getComputedStyle(mobBar).display !== 'none');
+      return { overflow, smallControls, mobBarVisible };
     });
     assert.equal(mobChecks390.overflow, false, 'Mobile 390 overflow');
+    assert.equal(mobChecks390.mobBarVisible, true, 'Mobile 390 must display bottom thumb bar');
     assert.deepEqual(mobChecks390.smallControls, [], 'Touch targets <44px: ' + mobChecks390.smallControls.join(', '));
+
+    await p390.click('#bccOpenExportsModalBtn');
+    const exportsGeom390 = await p390.evaluate(() => {
+      const modal = document.querySelector('#bccExportsModal .bcc-modal');
+      const mr = modal.getBoundingClientRect();
+      const items = [...document.querySelectorAll('#bccExportsModalList .bcc-export-item')];
+      const clipped = items.filter((el) => {
+        const r = el.getBoundingClientRect();
+        return r.left < mr.left - 1 || r.right > mr.right + 1 || el.scrollWidth > el.clientWidth + 2;
+      }).map((el) => el.textContent.trim());
+      return { count: items.length, clipped };
+    });
+    assert.ok(exportsGeom390.count >= 4, 'Exports modal 390 must show items');
+    assert.deepEqual(exportsGeom390.clipped, [], 'Clipped export items on 390px: ' + exportsGeom390.clipped.join(', '));
+    await p390.click('[data-close-modal="bccExportsModal"]');
     await ctx390.close();
 
     // 4. Mobile 360x800
@@ -472,11 +508,24 @@ test('BCC Playwright Etap 3 Artistic Mastering Audit (1440, 1920, 1024, 768, 390
     assert.equal(await p360.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), true);
     await ctx360.close();
 
-    // 5. Narrow 320x568 + reducedMotion
+    // 5. Narrow 320x568 + reducedMotion + zero clipping in Exports Modal
     const ctx320 = await browser.newContext({ viewport: { width: 320, height: 568 }, reducedMotion: 'reduce' });
     const p320 = await ctx320.newPage();
     await p320.goto(`${baseUrl}/biblia-christian-culture/jana/1/`, { waitUntil: 'networkidle' });
     assert.equal(await p320.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), true);
+    await p320.click('#bccOpenExportsModalBtn');
+    const exportsGeom320 = await p320.evaluate(() => {
+      const modal = document.querySelector('#bccExportsModal .bcc-modal');
+      const mr = modal.getBoundingClientRect();
+      const items = [...document.querySelectorAll('#bccExportsModalList .bcc-export-item')];
+      const clipped = items.filter((el) => {
+        const r = el.getBoundingClientRect();
+        return r.left < mr.left - 1 || r.right > mr.right + 1 || el.scrollWidth > el.clientWidth + 2;
+      }).map((el) => el.textContent.trim());
+      return { count: items.length, clipped };
+    });
+    assert.ok(exportsGeom320.count >= 4, 'Exports modal 320 must show items');
+    assert.deepEqual(exportsGeom320.clipped, [], 'Clipped export items on 320px: ' + exportsGeom320.clipped.join(', '));
     await ctx320.close();
   } finally {
     await browser.close();

@@ -1,0 +1,997 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "JHN",
+  "slug": "jana",
+  "bookName": "Ewangelia według Jana",
+  "shortRef": "J 18",
+  "chapter": 18,
+  "expectedVerseCount": 40,
+  "edition": "bcc-pl",
+  "revision": "0.5.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "sblgnt",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Czarek (L0)",
+    "approvedAt": "2026-12-10",
+    "decisionId": "BCC-DEC-006"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-10",
+  "editorialNotice": "Przekład bezpośredni z greckiego tekstu SBLGNT / STEPBible (v0.5.0, 10 grudnia 2026 r.), opublikowany seryjnie decyzją L0 (BCC-DEC-006). Oczekuje na niezależną recenzję ludzką.",
+  "chapterTitle": "Rozdział osiemnasty",
+  "verses": [
+    {
+      "id": "JHN.18.1",
+      "number": 1,
+      "text": "Gdy Jezus to powiedział, wyszedł ze swoimi uczniami na drugą stronę potoku Cedron, gdzie był ogród, do którego wszedł On i Jego uczniowie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.1"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.JHN.18.36-38"
+      ],
+      "pericope": "Pojmanie Jezusa w ogrodzie za potokiem Cedron"
+    },
+    {
+      "id": "JHN.18.2",
+      "number": 2,
+      "text": "A miejsce to znał również Judasz, który Go wydawał, bo Jezus często gromadził się tam ze swoimi uczniami.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.2"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.3",
+      "number": 3,
+      "text": "Judasz więc, wziąwszy oddział żołnierzy oraz strażników od arcykapłanów i od faryzeuszy, przychodzi tam z latarniami, pochodniami i bronią.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.4",
+      "number": 4,
+      "text": "Jezus zatem, wiedząc wszystko, co miało na Niego przyjść, wyszedł naprzeciw i mówi do nich: „Kogo szukacie?”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.18.5",
+      "number": 5,
+      "text": "Odpowiedzieli Mu: „Jezusa z Nazaretu”. Mówi im Jezus: „Ja jestem”. Stał też z nimi Judasz, który Go wydawał.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn18.egoeimi"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.6",
+      "number": 6,
+      "text": "Gdy więc powiedział im: „Ja jestem”, cofnęli się wstecz i upadli na ziemię.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn18.egoeimi"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.7",
+      "number": 7,
+      "text": "Zapytał ich więc ponownie: „Kogo szukacie?”. A oni rzekli: „Jezusa z Nazaretu”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.7"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.8",
+      "number": 8,
+      "text": "Odpowiedział Jezus: „Powiedziałem wam, że Ja jestem; jeśli więc Mnie szukacie, pozwólcie tym odejść” —",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn18.egoeimi"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.9",
+      "number": 9,
+      "text": "aby wypełniło się słowo, które wypowiedział: „Z tych, których Mi dałeś, nie straciłem ani jednego”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.9"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.10",
+      "number": 10,
+      "text": "Wtedy Szymon Piotr, mając miecz, dobył go, uderzył sługę arcykapłana i odciął mu prawe ucho; słudze zaś było na imię Malchos.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.10"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.18.11",
+      "number": 11,
+      "text": "Rzekł więc Jezus do Piotra: „Schowaj swój miecz do pochwy! Kielicha, który dał Mi Ojciec — czyż miałbym go nie wypić?”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.11"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn18.poterion"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.12",
+      "number": 12,
+      "text": "Wówczas oddział, dowódca oraz strażnicy Judejczyków pojmali Jezusa, związali Go",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.12"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "pericope": "Przesłuchanie u Annasza i pierwsze wyparcie się Piotra"
+    },
+    {
+      "id": "JHN.18.13",
+      "number": 13,
+      "text": "i zaprowadzili najpierw do Annasza; był on bowiem teściem Kajfasza, który pełnił urząd arcykapłana w owym roku.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.13"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.14",
+      "number": 14,
+      "text": "A to Kajfasz doradził Judejczykom, że korzystnie jest, aby jeden człowiek umarł za lud.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.14"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.15",
+      "number": 15,
+      "text": "Szedł zaś za Jezusem Szymon Piotr oraz inny uczeń; a uczeń ten był znany arcykapłanowi i wszedł razem z Jezusem na dziedziniec pałacu arcykapłana.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.15"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.18.16",
+      "number": 16,
+      "text": "Piotr natomiast stał przed drzwiami na zewnątrz. Wyszedł więc ten drugi uczeń, który był znany arcykapłanowi, porozmawiał z odźwierną i wprowadził Piotra.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.16"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.17",
+      "number": 17,
+      "text": "Mówi więc do Piotra służąca pełniąca straż przy drzwiach: „Czy i ty nie jesteś spośród uczniów tego człowieka?”. On mówi: „Nie jestem”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.17"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.18",
+      "number": 18,
+      "text": "Stali zaś niewolnicy i strażnicy, którzy rozpalili ognisko z węgla drzewnego, bo było zimno, i grzali się; a także Piotr stał z nimi i grzał się.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.18"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.19",
+      "number": 19,
+      "text": "Arcykapłan więc wypytywał Jezusa o Jego uczniów i o Jego naukę.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.19"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "pericope": "Odpowiedź przed arcykapłanem i dalsze zaparcie się Piotra"
+    },
+    {
+      "id": "JHN.18.20",
+      "number": 20,
+      "text": "Odpowiedział mu Jezus: „Ja otwarcie przemawiałem do świata; zawsze nauczałem w synagodze i w świątyni, gdzie gromadzą się wszyscy Judejczycy, a w ukryciu nie mówiłem niczego.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.20"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.21",
+      "number": 21,
+      "text": "Dlaczego Mnie pytasz? Zapytaj tych, którzy słyszeli, co do nich mówiłem — oto oni wiedzą, co Ja powiedziałem”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.21"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.22",
+      "number": 22,
+      "text": "Kiedy to powiedział, jeden ze strażników stojących obok wymierzył Jezusowi policzek, mówiąc: „Tak odpowiadasz arcykapłanowi?”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.22"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.18.23",
+      "number": 23,
+      "text": "Odpowiedział mu Jezus: „Jeśli powiedziałem coś złego, wskaż świadectwo zła; jeśli jednak dobrze, dlaczego Mnie bijesz?”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.23"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.24",
+      "number": 24,
+      "text": "Annasz odesłał Go więc związanego do arcykapłana Kajfasza.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.24"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.25",
+      "number": 25,
+      "text": "Szymon Piotr zaś wciąż stał i grzał się. Powiedzieli więc do niego: „Czy i ty nie jesteś spośród Jego uczniów?”. Tamten zaprzeczył i rzekł: „Nie jestem”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.25"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.18.26",
+      "number": 26,
+      "text": "Mówi jeden ze sług arcykapłana, krewny tego, któremu Piotr odciął ucho: „Czyż ja nie widziałem cię z Nim w ogrodzie?”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.26"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.27",
+      "number": 27,
+      "text": "Piotr więc znowu zaprzeczył — i natychmiast zapiał kogut.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.27"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.28",
+      "number": 28,
+      "text": "Prowadzą więc Jezusa od Kajfasza do pretorium, a było wczesnym rankiem; sami zaś nie weszli do pretorium, aby się nie skalać, lecz móc spożyć Paschę.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.28"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "pericope": "Jezus przed Piłatem — Królestwo nie z tego świata"
+    },
+    {
+      "id": "JHN.18.29",
+      "number": 29,
+      "text": "Wyszedł więc Piłat na zewnątrz do nich i mówi: „Jakie oskarżenie wnosicie przeciwko temu człowiekowi?”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.29"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.30",
+      "number": 30,
+      "text": "Odpowiedzieli i rzekli mu: „Gdyby ten człowiek nie czynił zła, nie wydalibyśmy Go tobie”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.30"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.31",
+      "number": 31,
+      "text": "Powiedział im więc Piłat: „Weźcie Go sami i osądźcie według waszego Prawa”. Rzekli mu Judejczycy: „Nam nie wolno nikogo zabić” —",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.31"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.32",
+      "number": 32,
+      "text": "aby wypełniło się słowo Jezusa, które wypowiedział, wskazując, jaką śmiercią miał umrzeć.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.32"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.33",
+      "number": 33,
+      "text": "Wszedł więc Piłat znów do pretorium, zawołał Jezusa i rzekł Mu: „Czy Ty jesteś Królem Judejczyków?”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.33"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.18.34",
+      "number": 34,
+      "text": "Odpowiedział mu Jezus: „Czy sam z siebie to mówisz, czy inni powiedzieli ci o Mnie?”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.34"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.35",
+      "number": 35,
+      "text": "Odpowiedział Piłat: „Czyż ja jestem Judejczykiem? Twój naród i arcykapłani wydali Cię mnie — co uczyniłeś?”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.35"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.36",
+      "number": 36,
+      "text": "Odpowiedział Jezus: „Moje królestwo nie jest z tego świata; gdyby Moje królestwo było z tego świata, moi ludzie walczyliby, abym nie został wydany Judejczykom — teraz jednak Moje królestwo nie jest stąd”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.36"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [],
+      "paragraphStart": true
+    },
+    {
+      "id": "JHN.18.37",
+      "number": 37,
+      "text": "Powiedział Mu więc Piłat: „A zatem jesteś królem?”. Odpowiedział Jezus: „Ty mówisz, że Ja jestem królem. Ja na to się narodziłem i po to przyszedłem na świat, abym zaświadczył o prawdzie. Każdy, kto jest z prawdy, słucha Mojego głosu”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.37"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn18.aletheia"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.38",
+      "number": 38,
+      "text": "Mówi Mu Piłat: „Czym jest prawda?”. A powiedziawszy to, znów wyszedł do Judejczyków i mówi do nich: „Ja nie znajduję w Nim żadnej winy.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.38"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.jhn18.aletheia"
+      ],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.39",
+      "number": 39,
+      "text": "Jest jednak u was zwyczaj, że na Paschę uwalniam wam jednego; chcecie więc, abym uwolnił wam Króla Judejczyków?”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.39"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    },
+    {
+      "id": "JHN.18.40",
+      "number": 40,
+      "text": "Krzyknęli więc znów wszyscy, mówiąc: „Nie Tego, lecz Barabasza!”. A Barabasz był rozbójnikiem.",
+      "status": "published",
+      "sourceRefs": [
+        "original.JHN.18.40"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": []
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.JHN.18.1",
+      "verseId": "JHN.18.1",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ταῦτα εἰπὼν ὁ Ἰησοῦς ἐξῆλθεν σὺν τοῖς μαθηταῖς αὐτοῦ πέραν τοῦ χειμάρρου τοῦ Κεδρὼν ὅπου ἦν κῆπος εἰς ὃν εἰσῆλθεν αὐτὸς καὶ οἱ μαθηταὶ αὐτοῦ.",
+      "transliteration": "Tauta eipōn ho Iēsous exēlthen sun tois mathētais autou peran tou cheimarrou tou Kedrōn hopou ēn kēpos eis hon eisēlthen autos kai hoi mathētai autou",
+      "literalGloss": "this to say [ten/ta/to] Jesus to go out u/z [ten/ta/to] disciple he other side [ten/ta/to] brook [ten/ta/to] Kidron where(-ever) to be garden toward which to enter he i/a [ten/ta/to] disciple he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.2",
+      "verseId": "JHN.18.2",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἤιδει δὲ καὶ Ἰούδας ὁ παραδιδοὺς αὐτὸν τὸν τόπον, ὅτι πολλάκις συνήχθη ὁ Ἰησοῦς ἐκεῖ μετὰ τῶν μαθητῶν αὐτοῦ.¶",
+      "transliteration": "ēidei de kai Ioudas ho paradidous auton ton topon hoti pollakis sunēchthē ho Iēsous ekei meta tōn mathētōn autou",
+      "literalGloss": "to perceive but i/a Judah [ten/ta/to] to deliver he [ten/ta/to] place that often to assemble [ten/ta/to] Jesus there u/z [ten/ta/to] disciple he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.3",
+      "verseId": "JHN.18.3",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ὁ οὖν Ἰούδας λαβὼν τὴν σπεῖραν καὶ ἐκ τῶν ἀρχιερέων καὶ ἐκ τῶν Φαρισαίων ὑπηρέτας ἔρχεται ἐκεῖ μετὰ φανῶν καὶ λαμπάδων καὶ ὅπλων.¶",
+      "transliteration": "Ho oun Ioudas labōn tēn speiran kai ek tōn archiereōn kai ek tōn Pharisaiōn hupēretas erchetai ekei meta phanōn kai lampadōn kai hoplōn",
+      "literalGloss": "[ten/ta/to] therefore Judah to take [ten/ta/to] band i/a out from [ten/ta/to] high-priest i/a out from [ten/ta/to] Pharisee sługa to come there u/z torch i/a window i/a weapon",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.4",
+      "verseId": "JHN.18.4",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἰησοῦς οὖν εἰδὼς πάντα τὰ ἐρχόμενα ἐπ᾽ αὐτὸν ἐξῆλθεν καὶ λέγει αὐτοῖς· τίνα ζητεῖτε;",
+      "transliteration": "Iēsous oun eidōs panta ta erchomena ep᾽ auton exēlthen kai legei autois tina zēteite",
+      "literalGloss": "Jesus therefore to perceive all [ten/ta/to] to come upon he to go out i/a to speak he which? to seek",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.5",
+      "verseId": "JHN.18.5",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἀπεκρίθησαν αὐτῷ· Ἰησοῦν τὸν Ναζωραῖον. λέγει αὐτοῖς ὁ Ἰησοῦς· ἐγώ εἰμι. εἱστήκει δὲ καὶ Ἰούδας ὁ παραδιδοὺς αὐτὸν μετ᾽ αὐτῶν.",
+      "transliteration": "apekrithēsan autō Iēsoun ton Nazōraion legei autois ho Iēsous egō eimi heistēkei de kai Ioudas ho paradidous auton met᾽ autōn",
+      "literalGloss": "to answer he Jesus [ten/ta/to] Nazarene to speak he [ten/ta/to] Jesus I to be to stand but i/a Judah [ten/ta/to] to deliver he u/z he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.6",
+      "verseId": "JHN.18.6",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὡς οὖν εἶπεν αὐτοῖς ὅτι· ἐγώ εἰμι, ἀπῆλθον εἰς τὰ ὀπίσω καὶ ἔπεσαν χαμαί.¶",
+      "transliteration": "hōs oun eipen autois hoti egō eimi apēlthon eis ta opisō kai epesan chamai",
+      "literalGloss": "which therefore to say he that I to be to go away toward [ten/ta/to] after i/a to collapse on the ground",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.7",
+      "verseId": "JHN.18.7",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Πάλιν οὖν ἐπηρώτησεν αὐτούς· τίνα ζητεῖτε; οἱ δὲ εἶπαν· Ἰησοῦν τὸν Ναζωραῖον.",
+      "transliteration": "Palin oun epērōtēsen autous tina zēteite hoi de eipan Iēsoun ton Nazōraion",
+      "literalGloss": "again therefore to question he which? to seek [ten/ta/to] i/a to say Jesus [ten/ta/to] Nazarene",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.8",
+      "verseId": "JHN.18.8",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἀπεκρίθη ὁ Ἰησοῦς· εἶπον ὑμῖν ὅτι ἐγώ εἰμι. εἰ οὖν ἐμὲ ζητεῖτε, ἄφετε τούτους ὑπάγειν·",
+      "transliteration": "apekrithē ho Iēsous eipon humin hoti egō eimi ei oun eme zēteite aphete toutous hupagein",
+      "literalGloss": "to answer [ten/ta/to] Jesus to say you that I to be if therefore I to seek to release this to go",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.9",
+      "verseId": "JHN.18.9",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἵνα πληρωθῇ ὁ λόγος ὃν εἶπεν ὅτι οὓς δέδωκάς μοι οὐκ ἀπώλεσα ἐξ αὐτῶν οὐδένα.",
+      "transliteration": "ina plērōthēa ho logos hon eipen hoti hous dedōkas moi ouk apōlesa ex autōn oudena",
+      "literalGloss": "in order that to fulfill [ten/ta/to] Słowo which to say that which to give I no to destroy out from he none",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.10",
+      "verseId": "JHN.18.10",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Σίμων οὖν Πέτρος ἔχων μάχαιραν εἵλκυσεν αὐτὴν καὶ ἔπαισεν τὸν τοῦ ἀρχιερέως δοῦλον καὶ ἀπέκοψεν αὐτοῦ τὸ ὠτάριον τὸ δεξιόν· ἦν δὲ ὄνομα τῷ δούλῳ Μάλχος.¶",
+      "transliteration": "Simōn oun Petros echōn machairan eilkusen autēn kai epaisen ton tou archiereōs doulon kai apekopsen autou to ōtarion to dexion ēn de onoma tō doulō Malchos",
+      "literalGloss": "Simon therefore Peter to have sword to draw he i/a to strike [ten/ta/to] [ten/ta/to] high-priest sługa i/a to cut off he [ten/ta/to] ucho [ten/ta/to] prawy było/był/była but imię [ten/ta/to] sługa Malchus",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.11",
+      "verseId": "JHN.18.11",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Εἶπεν οὖν ὁ Ἰησοῦς τῷ Πέτρῳ· βάλε τὴν μάχαιραν σου εἰς τὴν θήκην. τὸ ποτήριον ὃ δέδωκέν μοι ὁ πατὴρ οὐ μὴ πίω αὐτό;¶",
+      "transliteration": "Eipen oun ho Iēsous tō Petrō bale tēn machairan sou eis tēn thēkēn to potērion ho dedōken moi ho patēr ou mē piō auto",
+      "literalGloss": "to say therefore [ten/ta/to] Jesus [ten/ta/to] Peter to throw [ten/ta/to] sword you toward [ten/ta/to] sheath [ten/ta/to] cup which to give I [ten/ta/to] ojciec no not to drink he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.12",
+      "verseId": "JHN.18.12",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἡ οὖν σπεῖρα καὶ ὁ χιλίαρχος καὶ οἱ ὑπηρέται τῶν Ἰουδαίων συνέλαβον τὸν Ἰησοῦν καὶ ἔδησαν αὐτὸν",
+      "transliteration": "Hē oun speira kai ho chiliarchos kai hoi hupēretai tōn Ioudaiōn sunelabon ton Iēsoun kai edēsan auton",
+      "literalGloss": "[ten/ta/to] therefore band i/a [ten/ta/to] military officer i/a [ten/ta/to] sługa [ten/ta/to] Jewish to seize [ten/ta/to] Jesus i/a to bind he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.13",
+      "verseId": "JHN.18.13",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ ἤγαγον αὐτὸν πρὸς Ἅνναν πρῶτον· ἦν γὰρ πενθερὸς τοῦ Καϊάφα ὃς ἦν ἀρχιερεὺς τοῦ ἐνιαυτοῦ ἐκείνου.",
+      "transliteration": "kai ēgagon auton pros Hannan prōton ēn gar pentheros tou Kaiapha hos ēn archiereus tou eniautou ekeinou",
+      "literalGloss": "i/a to bring he to Annas pierwszy to be for father-in-law [ten/ta/to] Caiaphas which było/był/była high-priest [ten/ta/to] rok that",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.14",
+      "verseId": "JHN.18.14",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἦν δὲ Καϊάφας ὁ συμβουλεύσας τοῖς Ἰουδαίοις ὅτι συμφέρει ἕνα ἄνθρωπον ἀποθανεῖν ὑπὲρ τοῦ λαοῦ.¶",
+      "transliteration": "ēn de Kaiaphas ho sumbouleusas tois Ioudaiois hoti sumpherei hena anthrōpon apothanein huper tou laou",
+      "literalGloss": "było/był/była but Caiaphas [ten/ta/to] to consult [ten/ta/to] Jewish that to be profitable one człowiek/mężczyzna to die above [ten/ta/to] a people",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.15",
+      "verseId": "JHN.18.15",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἠκολούθει δὲ τῷ Ἰησοῦ Σίμων Πέτρος καὶ ὁ ἄλλος μαθητής. ὁ δὲ μαθητὴς ἐκεῖνος ἦν γνωστὸς τῷ ἀρχιερεῖ καὶ συνεισῆλθεν τῷ Ἰησοῦ εἰς τὴν αὐλὴν τοῦ ἀρχιερέως.¶",
+      "transliteration": "Ēkolouthei de tō Iēsou Simōn Petros kai ho allos mathētēs ho de mathētēs ekeinos ēn gnōstos tō archierei kai suneisēlthen tō Iēsou eis tēn aulēn tou archiereōs",
+      "literalGloss": "to follow but [ten/ta/to] Jesus Simon Peter i/a [ten/ta/to] another disciple [ten/ta/to] but disciple that było/był/była acquainted with [ten/ta/to] high-priest i/a to enter with [ten/ta/to] Jesus toward [ten/ta/to] palace [ten/ta/to] high-priest",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.16",
+      "verseId": "JHN.18.16",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ὁ δὲ Πέτρος εἱστήκει πρὸς τῇ θύρᾳ ἔξω. ἐξῆλθεν οὖν ὁ μαθητὴς ὁ ἄλλος ὁ ἦν γνωστὸς τοῦ ἀρχιερέως καὶ εἶπεν τῇ θυρωρῷ καὶ εἰσήγαγεν τὸν Πέτρον.",
+      "transliteration": "Ho de Petros heistēkei pros tēa thura exō exēlthen oun ho mathētēs ho allos ho ēn gnōstos tou archiereōs kai eipen tēa thurōrō kai eisēgagen ton Petron",
+      "literalGloss": "[ten/ta/to] but Peter to stand to [ten/ta/to] drzwi out to go out therefore [ten/ta/to] disciple [ten/ta/to] another [ten/ta/to] było/był/była acquainted with [ten/ta/to] high-priest i/a to say [ten/ta/to] gatekeeper i/a to bring in [ten/ta/to] Peter",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.17",
+      "verseId": "JHN.18.17",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "λέγει οὖν τῷ Πέτρῳ ἡ παιδίσκη ἡ θυρωρός· μὴ καὶ σὺ ἐκ τῶν μαθητῶν εἶ τοῦ ἀνθρώπου τούτου; λέγει ἐκεῖνος· οὐκ εἰμί.",
+      "transliteration": "legei oun tō Petrō hē paidiskē hē thurōros mē kai su ek tōn mathētōn ei tou anthrōpou toutou legei ekeinos ouk eimi",
+      "literalGloss": "to speak therefore [ten/ta/to] Peter [ten/ta/to] maidservant [ten/ta/to] gatekeeper not i/a you out from [ten/ta/to] disciple to be [ten/ta/to] człowiek/mężczyzna this to speak that no to be",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.18",
+      "verseId": "JHN.18.18",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "εἱστήκεισαν δὲ οἱ δοῦλοι καὶ οἱ ὑπηρέται ἀνθρακιὰν πεποιηκότες, ὅτι ψῦχος ἦν, καὶ ἐθερμαίνοντο· ἦν δὲ καὶ ὁ Πέτρος μετ᾽ αὐτῶν ἑστὼς καὶ θερμαινόμενος.¶",
+      "transliteration": "heistēkeisan de hoi douloi kai hoi hupēretai anthrakian pepoiēkotes hoti psuchos ēn kai ethermainonto ēn de kai ho Petros met᾽ autōn hestōs kai thermainomenos",
+      "literalGloss": "to stand but [ten/ta/to] slave i/a [ten/ta/to] sługa charcoal fire to do that cold to be i/a to warm było/był/była but i/a [ten/ta/to] Peter u/z he to stand i/a to warm",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.19",
+      "verseId": "JHN.18.19",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ὁ οὖν ἀρχιερεὺς ἠρώτησεν τὸν Ἰησοῦν περὶ τῶν μαθητῶν αὐτοῦ καὶ περὶ τῆς διδαχῆς αὐτοῦ.",
+      "transliteration": "Ho oun archiereus ērōtēsen ton Iēsoun peri tōn mathētōn autou kai peri tēs didachēs autou",
+      "literalGloss": "[ten/ta/to] therefore high-priest to ask [ten/ta/to] Jesus about [ten/ta/to] disciple he i/a about [ten/ta/to] teaching he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.20",
+      "verseId": "JHN.18.20",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἀπεκρίθη αὐτῷ ὁ Ἰησοῦς· ἐγὼ παρρησίᾳ λελάληκα τῷ κόσμῳ. ἐγὼ πάντοτε ἐδίδαξα ἐν τῇ συναγωγῇ καὶ ἐν τῷ ἱερῷ ὅπου πάντες οἱ Ἰουδαῖοι συνέρχονται, καὶ ἐν κρυπτῷ ἐλάλησα οὐδέν.",
+      "transliteration": "apekrithē autō ho Iēsous egō parrēsia lelalēka tō kosmō egō pantote edidaxa en tēa sunagōgēa kai en tō hi'erō hopou pantes hoi Ioudaioi sunerchontai kai en kruptō elalēsa ouden",
+      "literalGloss": "to answer he [ten/ta/to] Jesus I boldness to speak [ten/ta/to] świat I always to teach w [ten/ta/to] synagogue i/a w [ten/ta/to] świątynia where(-ever) all [ten/ta/to] Jewish to assemble i/a w hidden to speak none",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.21",
+      "verseId": "JHN.18.21",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "τί με ἐρωτᾷς; ἐρώτησον τοὺς ἀκηκοότας τί ἐλάλησα αὐτοῖς. ἴδε οὗτοι οἴδασιν ἃ εἶπον ἐγώ.",
+      "transliteration": "ti me erōtas erōtēson tous akēkootas ti elalēsa autois ide houtoi oidasin ha eipon egō",
+      "literalGloss": "which? I to ask to ask [ten/ta/to] to hear which? to speak he look! this to perceive which to say I",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.22",
+      "verseId": "JHN.18.22",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ταῦτα δὲ αὐτοῦ εἰπόντος εἷς παρεστηκὼς τῶν ὑπηρετῶν ἔδωκεν ῥάπισμα τῷ Ἰησοῦ εἰπών· οὕτως ἀποκρίνῃ τῷ ἀρχιερεῖ;",
+      "transliteration": "tauta de autou eipontos heis parestēkōs tōn hupēretōn edōken rhapisma tō Iēsou eipōn houtōs apokrinē tō archierei",
+      "literalGloss": "this but he to say one to stand by [ten/ta/to] sługa to give slap [ten/ta/to] Jesus to say thus(-ly) to answer [ten/ta/to] high-priest",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.23",
+      "verseId": "JHN.18.23",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἀπεκρίθη αὐτῷ ὁ Ἰησοῦς· εἰ κακῶς ἐλάλησα, μαρτύρησον περὶ τοῦ κακοῦ· εἰ δὲ καλῶς, τί με δέρεις;¶",
+      "transliteration": "apekrithē autō ho Iēsous ei kakōs elalēsa marturēson peri tou kakou ei de kalōs ti me dereis",
+      "literalGloss": "to answer he [ten/ta/to] Jesus if zło to speak to testify about [ten/ta/to] zło if but well which? I to beat up",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.24",
+      "verseId": "JHN.18.24",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἀπέστειλεν οὖν αὐτὸν ὁ Ἅννας δεδεμένον πρὸς Καϊάφαν τὸν ἀρχιερέα.",
+      "transliteration": "Apesteilen oun auton ho Hannas dedemenon pros Kaiaphan ton archierea",
+      "literalGloss": "to send therefore he [ten/ta/to] Annas to bind to Caiaphas [ten/ta/to] high-priest",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.25",
+      "verseId": "JHN.18.25",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἦν δὲ Σίμων Πέτρος ἑστὼς καὶ θερμαινόμενος. εἶπον οὖν αὐτῷ· μὴ καὶ σὺ ἐκ τῶν μαθητῶν αὐτοῦ εἶ; ἠρνήσατο ἐκεῖνος καὶ εἶπεν· οὐκ εἰμί.",
+      "transliteration": "ēn de Simōn Petros hestōs kai thermainomenos eipon oun autō mē kai su ek tōn mathētōn autou ei ērnēsato ekeinos kai eipen ouk eimi",
+      "literalGloss": "było/był/była but Simon Peter to stand i/a to warm to say therefore he not i/a you out from [ten/ta/to] disciple he to be to deny that i/a to say no to be",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.26",
+      "verseId": "JHN.18.26",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "λέγει εἷς ἐκ τῶν δούλων τοῦ ἀρχιερέως συγγενὴς ὢν οὗ ἀπέκοψεν Πέτρος τὸ ὠτίον· οὐκ ἐγώ σε εἶδον ἐν τῷ κήπῳ μετ᾽ αὐτοῦ;",
+      "transliteration": "legei heis ek tōn doulōn tou archiereōs sungenēs ōn hou apekopsen Petros to ōtion ouk egō se eidon en tō kēpō met᾽ autou",
+      "literalGloss": "to speak one out from [ten/ta/to] slave [ten/ta/to] high-priest kindred to be which to cut off Peter [ten/ta/to] ucho no I you to perceive w [ten/ta/to] garden u/z he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.27",
+      "verseId": "JHN.18.27",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "πάλιν οὖν ἠρνήσατο ὁ Πέτρος, καὶ εὐθέως ἀλέκτωρ ἐφώνησεν.¶",
+      "transliteration": "palin oun ērnēsato ho Petros kai eutheōs alektōr ephōnēsen",
+      "literalGloss": "again therefore to deny [ten/ta/to] Peter i/a immediately rooster to call",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.28",
+      "verseId": "JHN.18.28",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἄγουσιν οὖν τὸν Ἰησοῦν ἀπὸ τοῦ Καϊάφα εἰς τὸ πραιτώριον· ἦν δὲ πρωΐ. καὶ αὐτοὶ οὐκ εἰσῆλθον εἰς τὸ πραιτώριον, ἵνα μὴ μιανθῶσιν ἀλλὰ ἵνα φάγωσιν τὸ πάσχα.",
+      "transliteration": "Agousin oun ton Iēsoun apo tou Kaiapha eis to praitōrion ēn de prōi kai autoi ouk eisēlthon eis to praitōrion ina mē mianthōsin alla ina phagōsin to pascha",
+      "literalGloss": "to bring therefore [ten/ta/to] Jesus away from [ten/ta/to] Caiaphas toward [ten/ta/to] praetorium to be but early i/a he no to enter toward [ten/ta/to] praetorium in order that not to stain but in order that to eat [ten/ta/to] Passover",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.29",
+      "verseId": "JHN.18.29",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐξῆλθεν οὖν ὁ Πιλᾶτος ἔξω πρὸς αὐτοὺς καὶ φησίν· τίνα κατηγορίαν φέρετε κατὰ τοῦ ἀνθρώπου τούτου;¶",
+      "transliteration": "exēlthen oun ho Pilatos exō pros autous kai phēsin tina katēgorian pherete kata tou anthrōpou toutou",
+      "literalGloss": "to go out therefore [ten/ta/to] Pilate out to he i/a to say which? accusation to bear according to [ten/ta/to] człowiek/mężczyzna this",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.30",
+      "verseId": "JHN.18.30",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἀπεκρίθησαν καὶ εἶπαν αὐτῷ· εἰ μὴ ἦν οὗτος κακὸν ποιῶν, οὐκ ἄν σοι παρεδώκαμεν αὐτόν.",
+      "transliteration": "apekrithēsan kai eipan autō ei mē ēn houtos kakon poiōn ouk an soi paredōkamen auton",
+      "literalGloss": "to answer i/a to say he if not to be this zło to do no if you to deliver he",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.31",
+      "verseId": "JHN.18.31",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "εἶπεν οὖν αὐτοῖς ὁ Πιλᾶτος· λάβετε αὐτὸν ὑμεῖς καὶ κατὰ τὸν νόμον ὑμῶν κρίνατε αὐτόν. εἶπον οὖν αὐτῷ οἱ Ἰουδαῖοι· ἡμῖν οὐκ ἔξεστιν ἀποκτεῖναι οὐδένα·",
+      "transliteration": "eipen oun autois ho Pilatos labete auton humeis kai kata ton nomon humōn krinate auton eipon oun autō hoi Ioudaioi hēmin ouk exestin apokteinai oudena",
+      "literalGloss": "to say therefore he [ten/ta/to] Pilate to take he you i/a according to [ten/ta/to] prawo you to judge he to say therefore he [ten/ta/to] Jewish I no it is permitted to kill none",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.32",
+      "verseId": "JHN.18.32",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἵνα ὁ λόγος τοῦ Ἰησοῦ πληρωθῇ ὃν εἶπεν σημαίνων ποίῳ θανάτῳ ἤμελλεν ἀποθνῄσκειν.¶",
+      "transliteration": "ina ho logos tou Iēsou plērōthēa hon eipen sēmainōn poiō thanatō ēmellen apothnēskein",
+      "literalGloss": "in order that [ten/ta/to] Słowo [ten/ta/to] Jesus to fulfill which to say to signify what? śmierć to ensue to die",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.33",
+      "verseId": "JHN.18.33",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Εἰσῆλθεν οὖν πάλιν εἰς τὸ πραιτώριον ὁ Πιλᾶτος καὶ ἐφώνησεν τὸν Ἰησοῦν καὶ εἶπεν αὐτῷ· σὺ εἶ ὁ βασιλεὺς τῶν Ἰουδαίων;",
+      "transliteration": "Eisēlthen oun palin eis to praitōrion ho Pilatos kai ephōnēsen ton Iēsoun kai eipen autō su ei ho basileus tōn Ioudaiōn",
+      "literalGloss": "to enter therefore again toward [ten/ta/to] praetorium [ten/ta/to] Pilate i/a to call [ten/ta/to] Jesus i/a to say he you to be [ten/ta/to] król [ten/ta/to] Jewish",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.34",
+      "verseId": "JHN.18.34",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἀπεκρίθη αὐτῷ ὁ Ἰησοῦς· ἀπὸ σεαυτοῦ σὺ τοῦτο λέγεις ἢ ἄλλοι εἶπόν σοι περὶ ἐμοῦ;",
+      "transliteration": "apekrithē autō ho Iēsous apo seautou su touto legeis ē alloi eipon soi peri emou",
+      "literalGloss": "to answer he [ten/ta/to] Jesus away from yourself you this to speak or another to say you about I",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.35",
+      "verseId": "JHN.18.35",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἀπεκρίθη ὁ Πιλᾶτος· μήτι ἐγὼ Ἰουδαῖός εἰμι; τὸ ἔθνος τὸ σὸν καὶ οἱ ἀρχιερεῖς παρέδωκάν σε ἐμοί· τί ἐποίησας;¶",
+      "transliteration": "apekrithē ho Pilatos mēti egō Ioudaios eimi to ethnos to son kai hoi archiereis paredōkan se emoi ti epoiēsas",
+      "literalGloss": "to answer [ten/ta/to] Pilate not + τις I Jewish to be [ten/ta/to] naród [ten/ta/to] your i/a [ten/ta/to] high-priest to deliver you I which? to do",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.36",
+      "verseId": "JHN.18.36",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἀπεκρίθη ὁ Ἰησοῦς· ἡ βασιλεία ἡ ἐμὴ οὐκ ἔστιν ἐκ τοῦ κόσμου τούτου· εἰ ἐκ τοῦ κόσμου τούτου ἦν ἡ βασιλεία ἡ ἐμή, οἱ ὑπηρέται οἱ ἐμοὶ ἠγωνίζοντο ἂν ἵνα μὴ παραδοθῶ τοῖς Ἰουδαίοις· νῦν δὲ ἡ βασιλεία ἡ ἐμὴ οὐκ ἔστιν ἐντεῦθεν.¶",
+      "transliteration": "Apekrithē ho Iēsous hē basileia hē emē ouk estin ek tou kosmou toutou ei ek tou kosmou toutou ēn hē basileia hē emē hoi hupēretai hoi emoi ēgōnizonto an ina mē paradothō tois Ioudaiois nun de hē basileia hē emē ouk estin enteuthen",
+      "literalGloss": "to answer [ten/ta/to] Jesus [ten/ta/to] królestwo [ten/ta/to] my no to be out from [ten/ta/to] świat this if out from [ten/ta/to] świat this to be [ten/ta/to] królestwo [ten/ta/to] my [ten/ta/to] sługa [ten/ta/to] my to struggle if in order that not to deliver [ten/ta/to] Jewish now but [ten/ta/to] królestwo [ten/ta/to] my no to be from here",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.37",
+      "verseId": "JHN.18.37",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Εἶπεν οὖν αὐτῷ ὁ Πιλᾶτος· οὐκοῦν βασιλεὺς εἶ σύ; ἀπεκρίθη ὁ Ἰησοῦς· σὺ λέγεις ὅτι βασιλεύς εἰμι ἐγώ. ἐγὼ εἰς τοῦτο γεγέννημαι καὶ εἰς τοῦτο ἐλήλυθα εἰς τὸν κόσμον ἵνα μαρτυρήσω τῇ ἀληθείᾳ. πᾶς ὁ ὢν ἐκ τῆς ἀληθείας ἀκούει μου τῆς φωνῆς.¶",
+      "transliteration": "Eipen oun autō ho Pilatos oukoun basileus ei su apekrithē ho Iēsous su legeis hoti basileus eimi egō egō eis touto gegennēmai kai eis touto elēlutha eis ton kosmon ina marturēsō tēa alētheia pas ho ōn ek tēs alētheias akouei mou tēs phōnēs",
+      "literalGloss": "to say therefore he [ten/ta/to] Pilate so król to be you to answer [ten/ta/to] Jesus you to speak that król to be I I toward this to beget i/a toward this to come toward [ten/ta/to] świat in order that to testify [ten/ta/to] prawda all [ten/ta/to] to be out from [ten/ta/to] prawda to hear I [ten/ta/to] voice",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.38",
+      "verseId": "JHN.18.38",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Λέγει αὐτῷ ὁ Πιλᾶτος· τί ἐστιν ἀλήθεια; καὶ τοῦτο εἰπὼν πάλιν ἐξῆλθεν πρὸς τοὺς Ἰουδαίους καὶ λέγει αὐτοῖς· ἐγὼ οὐδεμίαν εὑρίσκω ἐν αὐτῷ αἰτίαν.",
+      "transliteration": "Legei autō ho Pilatos ti estin alētheia kai touto eipōn palin exēlthen pros tous Ioudaious kai legei autois egō oudemian heuriskō en autō aitian",
+      "literalGloss": "to speak he [ten/ta/to] Pilate which? to be prawda i/a this to say again to go out to [ten/ta/to] Jewish i/a to speak he I none to find w he cause",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.39",
+      "verseId": "JHN.18.39",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἔστιν δὲ συνήθεια ὑμῖν ἵνα ἕνα ἀπολύσω ὑμῖν ἐν τῷ πάσχα· βούλεσθε οὖν ἀπολύσω ὑμῖν τὸν βασιλέα τῶν Ἰουδαίων;",
+      "transliteration": "estin de sunētheia humin ina hena apolusō humin en tō pascha boulesthe oun apolusō humin ton basilea tōn Ioudaiōn",
+      "literalGloss": "to be but custom you in order that one to release you w [ten/ta/to] Passover to plan therefore to release you [ten/ta/to] król [ten/ta/to] Jewish",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.JHN.18.40",
+      "verseId": "JHN.18.40",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐκραύγασαν οὖν πάλιν πάντες λέγοντες· μὴ τοῦτον ἀλλὰ τὸν Βαραββᾶν· ἦν δὲ ὁ Βαραββᾶς λῃστής.¶",
+      "transliteration": "ekraugasan oun palin pantes legontes mē touton alla ton Barabban ēn de ho Barabbas lēstēs",
+      "literalGloss": "to shout therefore again all to speak not this but [ten/ta/to] Barabbas było/był/była but [ten/ta/to] Barabbas robber",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.jhn18.egoeimi",
+      "term": "ἐγώ εἰμι (w. 5–8)",
+      "verseRefs": [
+        "JHN.18.5",
+        "JHN.18.6",
+        "JHN.18.8"
+      ],
+      "status": "zweryfikowane (oczekuje na L0)",
+      "summary": "Wobec uzbrojonego oddziału i pochodni samo słowo „Ja jestem” powala napastników na ziemię — pokazując, że Jezus nie zostaje schwytany z bezsilności, lecz dobrowolnie oddaje siebie i jednocześnie chroni uczniów (w. 8–9)."
+    },
+    {
+      "id": "study.jhn18.poterion",
+      "term": "τὸ ποτήριον ὃ δέδωκέν μοι ὁ πατήρ (w. 11)",
+      "verseRefs": [
+        "JHN.18.11"
+      ],
+      "status": "zweryfikowane (oczekuje na L0)",
+      "summary": "Kielich męki pochodzi z ręki Ojca, a Jezus przyjmuje go w całkowitym posłuszeństwie, powstrzymując przemoc miecza."
+    },
+    {
+      "id": "study.jhn18.aletheia",
+      "term": "πᾶς ὁ ὢν ἐκ τῆς ἀληθείας ἀκούει μου τῆς φωνῆς (w. 37–38)",
+      "verseRefs": [
+        "JHN.18.37",
+        "JHN.18.38"
+      ],
+      "status": "zweryfikowane (oczekuje na L0)",
+      "summary": "Przed Piłatem spotykają się dwie logiki: siła imperium („Czym jest prawda?”) i królowanie przez świadectwo prawdzie, której głos rozpoznają owce Pasterza (por. J 10,3–5.27)."
+    }
+  ],
+  "variants": [],
+  "reflections": [
+    {
+      "id": "refl.JHN.18.36-38",
+      "verseRange": "36–38",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Jakim głosem kieruję się wtedy, gdy najłatwiej byłoby zaprzeć się prawdy albo zapytać sceptycznie: „Czym jest prawda?”?",
+      "guidance": "W ogrodzie Piotr dobywa miecza, a na dziedzińcu trzykrotnie zaprzecza ze strachu. Tymczasem Jezus nie walczy siłą tego świata i nie ratuje się kłamstwem — pozostaje wierny prawdzie i spokojnie bierze kielich z rąk Ojca.",
+      "prayerFocus": "Królu prawdy, zachowaj mnie przed lękiem i kompromisem. Spraw, abym należał do prawdy i rozpoznawał Twój głos pośród zgiełku tego świata."
+    }
+  ],
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "Pojmanie Jezusa w ogrodzie za potokiem Cedron"
+    },
+    {
+      "verseNumber": 12,
+      "title": "Przesłuchanie u Annasza i pierwsze wyparcie się Piotra"
+    },
+    {
+      "verseNumber": 19,
+      "title": "Odpowiedź przed arcykapłanem i dalsze zaparcie się Piotra"
+    },
+    {
+      "verseNumber": 28,
+      "title": "Jezus przed Piłatem — Królestwo nie z tego świata"
+    }
+  ],
+  "footnotes": []
+}

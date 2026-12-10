@@ -1,8 +1,19 @@
 {
   "schemaVersion": "1.0.0",
   "project": "Biblia Christian Culture (BCC)",
-  "latestRevision": "0.4.3",
+  "latestRevision": "0.5.0",
   "entries": [
+    {
+      "revision": "0.5.0",
+      "date": "2026-12-10",
+      "scope": "Kompletna Ewangelia według Jana 1–21 (197 nowych wersetów w J 16–21; łącznie J 1–21 = 879 wersetów — 100% księgi) + Mobile UX, GA4 biblia_bcc i SEO/AI-GEO",
+      "status": "published",
+      "reviewStatus": "pending",
+      "previousReading": "Wersja 0.4.3 (Ewangelia Jana 1–15)",
+      "newReading": "Domknięto całą Ewangelię według Jana (J 16–21, 197 wersetów SBLGNT/STEPBible; łącznie 21/21 rozdziałów, 879 wersetów), naprawiono zawijanie kart w modalu pobrań z zakładkami Czytelnicze/Studyjne, wdrożono dolny pasek mobilny, pasek postępu i gest swipe, rozszerzono analitykę GA4 (biblia_bcc) oraz wygenerowano llms.txt i sitemaps/bcc.xml.",
+      "reason": "Ukończenie całej Ewangelii według Jana w Fazie 1 planu BCC oraz wdrożenie pakietu Mobile UX + GA4 + SEO/AI-GEO na polecenie L0 (10.12.2026).",
+      "approvedBy": "Czarek (L0)"
+    },
     {
       "revision": "0.4.3",
       "date": "2026-12-10",

@@ -29,7 +29,7 @@
   <script>
     window._ccFundacjaRibbonInit=true;(function(){try{var t=localStorage.getItem('bcc_theme_v1');if(t==='paper'||t==='night'||t==='sepia')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   </script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Ewangelia według Jana — Rozdział ósmy | Biblia Christian Culture","inLanguage":"pl","version":"0.4.3","url":"https://polskieradio.cc/biblia-christian-culture/jana/8/","isAccessibleForFree":true}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Chapter","name":"Ewangelia według Jana — Rozdział ósmy | Biblia Christian Culture","position":8,"inLanguage":"pl","version":"0.5.0","url":"https://polskieradio.cc/biblia-christian-culture/jana/8/","isAccessibleForFree":true,"isPartOf":{"@type":"Book","name":"Ewangelia według Jana — Biblia Christian Culture","url":"https://polskieradio.cc/biblia-christian-culture/jana/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Christian Culture","item":"https://polskieradio.cc"},{"@type":"ListItem","position":2,"name":"Biblia Christian Culture","item":"https://polskieradio.cc/biblia-christian-culture/"},{"@type":"ListItem","position":3,"name":"Ewangelia według Jana","item":"https://polskieradio.cc/biblia-christian-culture/jana/"},{"@type":"ListItem","position":4,"name":"Rozdział ósmy","item":"https://polskieradio.cc/biblia-christian-culture/jana/8/"}]}]}</script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y4EFTVBPE3"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -39,10 +39,11 @@
   </script><script src="/js/cc-analytics.js?v=20261026_1" defer></script>
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
-  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261210_7" />
-  <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261210_2"></script>
+  <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261210_8" />
+  <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261210_3"></script>
 </head>
 <body class="bcc-is-reader">
+  <div class="bcc-read-progress" id="bccReadProgress" aria-hidden="true"></div>
   <a class="skip-link" href="#main-content">Przejdź do treści</a>
   <div class="bcc-topbar">
     <div class="bcc-topbar-inner">
@@ -85,7 +86,7 @@
         <button type="button" class="bcc-top-btn" id="bccFocusToggle" aria-pressed="false">Skupienie</button>
         <button type="button" class="bcc-top-btn" id="bccFullscreenToggle" aria-pressed="false">Pełny ekran</button>
         <button type="button" class="bcc-top-btn" id="bccAudioToggle" aria-expanded="false" aria-controls="bccAudioBar">Słuchaj</button>
-        <button type="button" class="bcc-top-btn" id="bccMenuDrawerBtn" aria-expanded="false" aria-controls="bccMenuDrawer" data-rev="0.4.3">Menu</button>
+        <button type="button" class="bcc-top-btn" id="bccMenuDrawerBtn" aria-expanded="false" aria-controls="bccMenuDrawer" data-rev="0.5.0">Menu</button>
       </div>
     </div>
   </div>
@@ -97,8 +98,10 @@
       data-slug="jana"
       data-chapter="8"
       data-short-ref="J 8"
-      data-revision="0.4.3"
-      data-status="published">
+      data-revision="0.5.0"
+      data-status="published"
+      data-prev-url="/biblia-christian-culture/jana/7/"
+      data-next-url="/biblia-christian-culture/jana/9/">
 
       <header class="bcc-chapter-head">
         <div class="bcc-eyebrow">Ewangelia według Jana</div>
@@ -169,7 +172,7 @@
             <button type="button" class="bcc-btn" id="bccVerseOrigBtn">Oryginał</button>
             <button type="button" class="bcc-btn" id="bccVerseStudyBtn">Studium</button>
             <button type="button" class="bcc-btn" id="bccVersePersonalBtn">Osobiście</button>
-            <a class="bcc-btn" id="bccVerseFeedbackLink" href="/biblia-christian-culture/zglos-uwage/?verse=JHN.8.1&amp;rev=0.4.3">Zgłoś uwagę</a>
+            <a class="bcc-btn" id="bccVerseFeedbackLink" href="/biblia-christian-culture/zglos-uwage/?verse=JHN.8.1&amp;rev=0.5.0">Zgłoś uwagę</a>
           </div>
           <div class="bcc-note-editor" id="bccNoteEditor" hidden>
             <label for="bccNoteInput" style="font-size:13px;display:block;margin-bottom:6px;">Prywatna notatka (zapisywana lokalnie na urządzeniu)</label>
@@ -794,6 +797,13 @@
       <div id="bccChapterEndSentinel" aria-hidden="true"></div>
     </div>
   </main>
+  <nav class="bcc-mobile-bar" id="bccMobileBar" aria-label="Szybka nawigacja mobilna">
+    <a class="bcc-mobile-bar-btn" href="/biblia-christian-culture/jana/7/" aria-label="Poprzedni rozdział">← 7</a>
+    <button type="button" class="bcc-mobile-bar-btn" id="bccMobileBookBtn" aria-label="Księgi i rozdziały">Rozdz.</button>
+    <button type="button" class="bcc-mobile-bar-btn is-primary" id="bccMobileListenBtn" aria-label="Słuchaj rozdziału">Słuchaj</button>
+    <button type="button" class="bcc-mobile-bar-btn" id="bccMobileAaBtn" aria-label="Ustawienia tekstu Aa">Aa</button>
+    <a class="bcc-mobile-bar-btn" href="/biblia-christian-culture/jana/9/" aria-label="Następny rozdział">9 →</a>
+  </nav>
   <section id="misja" class="bcc-mission bcc-mission-postread" aria-labelledby="misja-heading">
     <h2 id="misja-heading">Pomóż nieść Słowo dalej.</h2>
     <p class="bcc-status-note">Słowo dostępne dla każdego, niezależnie od wsparcia.</p>
@@ -906,12 +916,12 @@
       </div>
       <div style="display:flex;align-items:center;gap:12px;padding-top:12px;border-top:1px solid var(--line);">
         <picture>
-          <source srcset="/biblia-christian-culture/assets/images/bcc-qr.webp?v=20261210_3" type="image/webp" />
-          <img class="bcc-qr-img" src="/biblia-christian-culture/assets/images/bcc-qr.jpg?v=20261210_3" alt="Kod QR do Biblii Christian Culture" width="84" height="84" loading="lazy" />
+          <source srcset="/biblia-christian-culture/assets/images/bcc-qr.webp?v=20261210_6" type="image/webp" />
+          <img class="bcc-qr-img" src="/biblia-christian-culture/assets/images/bcc-qr.png?v=20261210_6" alt="Kod QR do Biblii Christian Culture" width="84" height="84" loading="lazy" />
         </picture>
         <div style="font-size:13px;line-height:1.45;">
           <strong style="display:block;">Udostępnij kodem QR</strong>
-          <a href="/biblia-christian-culture/assets/images/bcc-qr.png?v=20261210_3" download="biblia-christian-culture-qr.png" style="color:var(--gold);">Pobierz kod QR (PNG) ↓</a>
+          <a id="bccQrDownloadLink" href="/biblia-christian-culture/assets/images/bcc-qr.png?v=20261210_6" download="biblia-christian-culture-qr.png" style="color:var(--gold);">Pobierz kod QR (PNG) ↓</a>
         </div>
       </div>
       <p id="bccShareStatus" class="bcc-status-msg" role="status" aria-live="polite"></p>
@@ -924,24 +934,20 @@
         <h3 id="bccExportsTitle">Wydania do pobrania (PDF, EPUB 3, TXT)</h3>
         <button type="button" class="bcc-btn" data-close-modal="bccExportsModal">Zamknij</button>
       </div>
-      <p class="bcc-status-note" style="margin-bottom:14px;">Wszystkie pliki generowane z jednego źródła. Wydania studyjne zawierają tekst grecki, glosy i przypisy.</p>
+      <p class="bcc-status-note" style="margin-bottom:12px;">Wszystkie pliki generowane z jednego źródła. Wydania studyjne zawierają tekst grecki, glosy i przypisy.</p>
+      <div class="bcc-export-tabs" role="tablist" aria-label="Profil wydania">
+        <button type="button" class="bcc-export-tab" role="tab" id="bccExportTabReader" data-export-tab="czytelnicze" aria-selected="true">Czytelnicze</button>
+        <button type="button" class="bcc-export-tab" role="tab" id="bccExportTabStudy" data-export-tab="studyjne" aria-selected="false">Studyjne</button>
+      </div>
       <div id="bccExportsModalList" style="display:grid;gap:8px;">
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.4.3.txt" download>Rozdział 1 (wersety 1–51 z 51) (czytelnicze) · TXT</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.4.3.epub" download>Rozdział 1 (wersety 1–51 z 51) (czytelnicze) · EPUB 3</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.4.3.pdf" download>Rozdział 1 (wersety 1–51 z 51) (czytelnicze) · PDF A5</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-a4-v0.4.3.pdf" download>Rozdział 1 (wersety 1–51 z 51) (czytelnicze) · PDF A4</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-studyjne-v0.4.3.txt" download>Rozdział 1 (wersety 1–51 z 51) (studyjne) · TXT</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-studyjne-v0.4.3.epub" download>Rozdział 1 (wersety 1–51 z 51) (studyjne) · EPUB 3</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-studyjne-v0.4.3.pdf" download>Rozdział 1 (wersety 1–51 z 51) (studyjne) · PDF A5</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-studyjne-a4-v0.4.3.pdf" download>Rozdział 1 (wersety 1–51 z 51) (studyjne) · PDF A4</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-15-z-21-pl-czytelnicze-v0.4.3.txt" download>Zakres 1–15 z 21 rozdziałów (J 1–15 · 682 wersetów) (czytelnicze) · TXT</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-15-z-21-pl-czytelnicze-v0.4.3.epub" download>Zakres 1–15 z 21 rozdziałów (J 1–15 · 682 wersetów) (czytelnicze) · EPUB 3</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-15-z-21-pl-czytelnicze-v0.4.3.pdf" download>Zakres 1–15 z 21 rozdziałów (J 1–15 · 682 wersetów) (czytelnicze) · PDF A5</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-15-z-21-pl-czytelnicze-a4-v0.4.3.pdf" download>Zakres 1–15 z 21 rozdziałów (J 1–15 · 682 wersetów) (czytelnicze) · PDF A4</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-15-z-21-pl-studyjne-v0.4.3.txt" download>Zakres 1–15 z 21 rozdziałów (J 1–15 · 682 wersetów) (studyjne) · TXT</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-15-z-21-pl-studyjne-v0.4.3.epub" download>Zakres 1–15 z 21 rozdziałów (J 1–15 · 682 wersetów) (studyjne) · EPUB 3</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-15-z-21-pl-studyjne-v0.4.3.pdf" download>Zakres 1–15 z 21 rozdziałów (J 1–15 · 682 wersetów) (studyjne) · PDF A5</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-15-z-21-pl-studyjne-a4-v0.4.3.pdf" download>Zakres 1–15 z 21 rozdziałów (J 1–15 · 682 wersetów) (studyjne) · PDF A4</a>
+        <a class="bcc-export-item" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.5.0.txt" download data-bcc-export-format="TXT" data-bcc-export-profile="czytelnicze"><span class="bcc-export-title"><strong>Rozdział 1 (wersety 1–51 z 51)</strong><span class="bcc-export-sub">Wydanie czytelnicze</span></span><span class="bcc-export-badge">TXT · 7 KB</span></a>
+        <a class="bcc-export-item" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.5.0.epub" download data-bcc-export-format="EPUB" data-bcc-export-profile="czytelnicze"><span class="bcc-export-title"><strong>Rozdział 1 (wersety 1–51 z 51)</strong><span class="bcc-export-sub">Wydanie czytelnicze</span></span><span class="bcc-export-badge">EPUB · 1.3 MB</span></a>
+        <a class="bcc-export-item" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.5.0.pdf" download data-bcc-export-format="PDF A5" data-bcc-export-profile="czytelnicze"><span class="bcc-export-title"><strong>Rozdział 1 (wersety 1–51 z 51)</strong><span class="bcc-export-sub">Wydanie czytelnicze</span></span><span class="bcc-export-badge">PDF A5 · 1.4 MB</span></a>
+        <a class="bcc-export-item" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-a4-v0.5.0.pdf" download data-bcc-export-format="PDF A4" data-bcc-export-profile="czytelnicze"><span class="bcc-export-title"><strong>Rozdział 1 (wersety 1–51 z 51)</strong><span class="bcc-export-sub">Wydanie czytelnicze</span></span><span class="bcc-export-badge">PDF A4 · 1.4 MB</span></a>
+        <a class="bcc-export-item" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-21-z-21-pl-czytelnicze-v0.5.0.txt" download data-bcc-export-format="TXT" data-bcc-export-profile="czytelnicze"><span class="bcc-export-title"><strong>Zakres 1–21 z 21 rozdziałów (J 1–21 · 879 wersetów)</strong><span class="bcc-export-sub">Wydanie czytelnicze</span></span><span class="bcc-export-badge">TXT · 119 KB</span></a>
+        <a class="bcc-export-item" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-21-z-21-pl-czytelnicze-v0.5.0.epub" download data-bcc-export-format="EPUB" data-bcc-export-profile="czytelnicze"><span class="bcc-export-title"><strong>Zakres 1–21 z 21 rozdziałów (J 1–21 · 879 wersetów)</strong><span class="bcc-export-sub">Wydanie czytelnicze</span></span><span class="bcc-export-badge">EPUB · 1.4 MB</span></a>
+        <a class="bcc-export-item" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-21-z-21-pl-czytelnicze-v0.5.0.pdf" download data-bcc-export-format="PDF A5" data-bcc-export-profile="czytelnicze"><span class="bcc-export-title"><strong>Zakres 1–21 z 21 rozdziałów (J 1–21 · 879 wersetów)</strong><span class="bcc-export-sub">Wydanie czytelnicze</span></span><span class="bcc-export-badge">PDF A5 · 1.7 MB</span></a>
+        <a class="bcc-export-item" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-21-z-21-pl-czytelnicze-a4-v0.5.0.pdf" download data-bcc-export-format="PDF A4" data-bcc-export-profile="czytelnicze"><span class="bcc-export-title"><strong>Zakres 1–21 z 21 rozdziałów (J 1–21 · 879 wersetów)</strong><span class="bcc-export-sub">Wydanie czytelnicze</span></span><span class="bcc-export-badge">PDF A4 · 1.7 MB</span></a>
       </div>
     </div>
   </div>
@@ -956,7 +962,7 @@
       <div style="display:flex;flex-wrap:wrap;gap:8px;">
         <button type="button" class="bcc-btn bcc-btn-primary" id="bccElevenShareEpubBtn">Udostępnij EPUB / link</button>
         <button type="button" class="bcc-btn" id="bccElevenCopyTextUrlBtn">Kopiuj adres czystego tekstu</button>
-        <a class="bcc-btn" href="/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.4.3.epub" download>Pobierz EPUB</a>
+        <a class="bcc-btn" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-21-z-21-pl-czytelnicze-v0.5.0.epub" download>Pobierz EPUB</a>
         <a class="bcc-btn" href="https://elevenreader.io/" target="_blank" rel="noopener noreferrer">Otwórz ElevenReader ↗</a>
       </div>
       <p id="bccElevenStatus" class="bcc-status-msg" role="status" aria-live="polite"></p>
@@ -1010,7 +1016,7 @@
         <h2 id="bccBookDrawerTitle">Spis ksiąg i rozdziałów</h2>
         <button type="button" class="bcc-btn" data-close-modal="bccBookDrawer">Zamknij</button>
       </div>
-      <p class="bcc-status-note" style="margin-bottom:16px;">Pierwszą księgą w pracach jest Ewangelia według Jana (rozdziały 1–15 dostępne w podglądzie).</p>
+      <p class="bcc-status-note" style="margin-bottom:16px;">Pierwszą księgą w pracach jest Ewangelia według Jana (rozdziały 1–21 dostępne w podglądzie).</p>
       <a class="bcc-toc-row" href="/biblia-christian-culture/jana/1/">
         <strong>Ewangelia według Jana — Rozdział pierwszy</strong>
         <span class="bcc-toc-meta">1–51 →</span>
@@ -1071,15 +1077,34 @@
         <strong>Ewangelia według Jana — Rozdział piętnasty</strong>
         <span class="bcc-toc-meta">1–27 →</span>
       </a>
+      <a class="bcc-toc-row" href="/biblia-christian-culture/jana/16/">
+        <strong>Ewangelia według Jana — Rozdział szesnasty</strong>
+        <span class="bcc-toc-meta">1–33 →</span>
+      </a>
+      <a class="bcc-toc-row" href="/biblia-christian-culture/jana/17/">
+        <strong>Ewangelia według Jana — Rozdział siedemnasty</strong>
+        <span class="bcc-toc-meta">1–26 →</span>
+      </a>
+      <a class="bcc-toc-row" href="/biblia-christian-culture/jana/18/">
+        <strong>Ewangelia według Jana — Rozdział osiemnasty</strong>
+        <span class="bcc-toc-meta">1–40 →</span>
+      </a>
+      <a class="bcc-toc-row" href="/biblia-christian-culture/jana/19/">
+        <strong>Ewangelia według Jana — Rozdział dziewiętnasty</strong>
+        <span class="bcc-toc-meta">1–42 →</span>
+      </a>
+      <a class="bcc-toc-row" href="/biblia-christian-culture/jana/20/">
+        <strong>Ewangelia według Jana — Rozdział dwudziesty</strong>
+        <span class="bcc-toc-meta">1–31 →</span>
+      </a>
+      <a class="bcc-toc-row" href="/biblia-christian-culture/jana/21/">
+        <strong>Ewangelia według Jana — Rozdział dwudziesty pierwszy</strong>
+        <span class="bcc-toc-meta">1–25 →</span>
+      </a>
       <details class="bcc-toc-disclosure">
-        <summary>Rozdziały 16–21 Ewangelii Jana (w przygotowaniu)</summary>
+        <summary>Rozdziały 22–21 Ewangelii Jana (w przygotowaniu)</summary>
         <div class="bcc-toc-planned-list">
-          <span>Rozdział 16</span>
-          <span>Rozdział 17</span>
-          <span>Rozdział 18</span>
-          <span>Rozdział 19</span>
-          <span>Rozdział 20</span>
-          <span>Rozdział 21</span>
+          
         </div>
       </details>
       <details class="bcc-toc-disclosure">

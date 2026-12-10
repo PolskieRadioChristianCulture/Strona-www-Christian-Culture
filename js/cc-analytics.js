@@ -119,6 +119,7 @@
   function detectServiceGroup(pathname) {
     var p = String(pathname || '/').toLowerCase();
     if (/^\/sba\/studium(\/|$)/.test(p)) return 'sba_studium';
+    if (/^\/biblia-christian-culture(\/|$|\.html)/.test(p)) return 'biblia_bcc';
     if (/^\/(sba|mojabiblia|scrolluj-biblie)(\/|$|\.html)/.test(p)) return 'biblia_studium';
     if (/^\/(biblia-audio|biblia-do-pobrania)(\/|$|\.html)/.test(p)) return 'biblia_audio';
     if (/^\/(akademia|kursy)(\/|$|\.html)/.test(p)) return 'akademia';

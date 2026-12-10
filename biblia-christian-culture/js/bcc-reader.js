@@ -19,6 +19,9 @@
       delete safe.prayerText;
       delete safe.email;
       delete safe.phone;
+      delete safe.verse;
+      delete safe.verse_ref;
+      delete safe.verse_text;
       if (typeof window.ccTrack === 'function') {
         window.ccTrack(eventName, safe);
       } else if (typeof window.gtag === 'function') {
@@ -97,7 +100,8 @@
         aaBtn.setAttribute('aria-expanded', next ? 'false' : 'true');
       });
       document.addEventListener('click', function (e) {
-        if (!aaPop.hidden && !aaPop.contains(e.target) && e.target !== aaBtn) {
+        var mobAa = document.getElementById('bccMobileAaBtn');
+        if (!aaPop.hidden && !aaPop.contains(e.target) && e.target !== aaBtn && e.target !== mobAa) {
           aaPop.hidden = true;
           aaBtn.setAttribute('aria-expanded', 'false');
         }
@@ -433,28 +437,79 @@
     }
   }
 
+  function formatExportMeta(f) {
+    var scopeTitle = f.scopeLabel || f.label || f.filename;
+    scopeTitle = scopeTitle
+      .replace(/\s*\((czytelnicze|studyjne)\).*$/i, '')
+      .replace(/\s*·\s*(PDF A5|PDF A4|EPUB 3|EPUB|TXT).*$/i, '')
+      .trim();
+    var subText = f.profile === 'studyjne'
+      ? 'Wydanie studyjne (oryginał, glosy, przypisy)'
+      : 'Wydanie czytelnicze';
+    var kb = f.bytes ? Math.max(1, Math.round(f.bytes / 1024)) : 0;
+    var sizeText = kb >= 1024 ? ((kb / 1024).toFixed(1) + ' MB') : (kb ? (kb + ' KB') : '');
+    var badge = (f.format || 'PLIK') + (sizeText ? ' · ' + sizeText : '');
+    return { title: scopeTitle, sub: subText, badge: badge };
+  }
+
   function initExportsManifest() {
     var listEl = document.getElementById('bccExportsModalList');
+    var tabs = Array.from(document.querySelectorAll('.bcc-export-tab[data-export-tab]'));
+    var activeProfile = 'czytelnicze';
+    var cachedFiles = [];
+
+    function renderList() {
+      if (!listEl || !cachedFiles.length) return;
+      listEl.innerHTML = '';
+      var filtered = cachedFiles.filter(function (f) {
+        return !f.profile || f.profile === activeProfile;
+      });
+      if (!filtered.length) filtered = cachedFiles;
+      filtered.forEach(function (f) {
+        var meta = formatExportMeta(f);
+        var a = document.createElement('a');
+        a.className = 'bcc-export-item';
+        a.href = f.url;
+        a.setAttribute('download', '');
+        a.setAttribute('data-bcc-export-format', f.format || '');
+        a.setAttribute('data-bcc-export-profile', f.profile || '');
+        var titleWrap = document.createElement('span');
+        titleWrap.className = 'bcc-export-title';
+        var strong = document.createElement('strong');
+        strong.textContent = meta.title;
+        var sub = document.createElement('span');
+        sub.className = 'bcc-export-sub';
+        sub.textContent = meta.sub;
+        titleWrap.appendChild(strong);
+        titleWrap.appendChild(sub);
+        var badge = document.createElement('span');
+        badge.className = 'bcc-export-badge';
+        badge.textContent = meta.badge;
+        a.appendChild(titleWrap);
+        a.appendChild(badge);
+        a.addEventListener('click', function () {
+          trackBcc('bcc_export', { format: f.format, profile: f.profile, scope: f.scope, revision: f.revision });
+        });
+        listEl.appendChild(a);
+      });
+    }
+
+    tabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        activeProfile = tab.getAttribute('data-export-tab') || 'czytelnicze';
+        tabs.forEach(function (t) {
+          t.setAttribute('aria-selected', t === tab ? 'true' : 'false');
+        });
+        renderList();
+      });
+    });
+
     fetch('/biblia-christian-culture/exports/manifest.json', { cache: 'no-store' })
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (manifest) {
         if (!manifest || !Array.isArray(manifest.files) || !manifest.files.length) return;
-        if (listEl) {
-          listEl.innerHTML = '';
-          manifest.files.forEach(function (f) {
-            var kb = f.bytes ? ' (' + Math.max(1, Math.round(f.bytes / 1024)) + ' KB)' : '';
-            var a = document.createElement('a');
-            a.className = 'bcc-btn';
-            a.href = f.url;
-            a.setAttribute('download', '');
-            a.setAttribute('data-bcc-export-format', f.format);
-            a.textContent = f.label + kb;
-            a.addEventListener('click', function () {
-              trackBcc('bcc_export', { format: f.format, profile: f.profile, scope: f.scope, revision: f.revision });
-            });
-            listEl.appendChild(a);
-          });
-        }
+        cachedFiles = manifest.files;
+        renderList();
       })
       .catch(function () {});
   }
@@ -546,6 +601,20 @@
         }
         saveJson(PRAYER_REMINDER_KEY, { enabled: true, updatedAt: new Date().toISOString() });
         if (resEl) resEl.textContent = 'Zapisano lokalnie w tej przeglądarce. Żadne dane osobowe ani treści modlitw nie opuszczają urządzenia.';
+        trackBcc('bcc_prayer_save', {
+          book: readerContext.bookId || 'JHN',
+          chapter: readerContext.chapter || 1
+        });
+      });
+    }
+
+    var qrDl = document.getElementById('bccQrDownloadLink');
+    if (qrDl) {
+      qrDl.addEventListener('click', function () {
+        trackBcc('bcc_qr_download', {
+          book: readerContext.bookId || 'JHN',
+          chapter: readerContext.chapter || 1
+        });
       });
     }
 
@@ -835,15 +904,42 @@
       }
     });
 
-    // Eksponowanie patronatu dopiero po zakończeniu lektury rozdziału
+    // Eksponowanie patronatu dopiero po zakończeniu lektury rozdziału + pasek postępu czytania i pomiar GA4
     var missionPostRead = document.querySelector('.bcc-mission-postread');
     var endSentinel = document.getElementById('bccChapterEndSentinel');
+    var progressBar = document.getElementById('bccReadProgress');
+    var chapterEnteredAt = Date.now();
+    var readCompleteTracked = false;
+
+    function maybeTrackReadComplete(pct) {
+      if (readCompleteTracked) return;
+      if (pct >= 85 && (Date.now() - chapterEnteredAt) >= 8000) {
+        readCompleteTracked = true;
+        trackBcc('bcc_chapter_read_complete', {
+          book: ctx.bookId,
+          chapter: ctx.chapter,
+          revision: revision
+        });
+      }
+    }
+
+    function updateReadProgress() {
+      var doc = document.documentElement;
+      var maxScroll = Math.max(1, (doc.scrollHeight || 1) - (window.innerHeight || 1));
+      var pct = Math.max(0, Math.min(100, Math.round((window.scrollY / maxScroll) * 100)));
+      if (progressBar) progressBar.style.width = pct + '%';
+      maybeTrackReadComplete(pct);
+    }
+    window.addEventListener('scroll', updateReadProgress, { passive: true });
+    updateReadProgress();
+
     if (missionPostRead) {
       if (endSentinel && 'IntersectionObserver' in window) {
         var obs = new IntersectionObserver(function (entries) {
           entries.forEach(function (entry) {
             if (entry.isIntersecting) {
               missionPostRead.classList.add('is-revealed');
+              maybeTrackReadComplete(100);
               obs.disconnect();
             }
           });
@@ -856,16 +952,19 @@
 
     // 4 warstwy: Przekład, Oryginał, Głębia, Osobiście
     var tabs = Array.from(document.querySelectorAll('[role="tab"][data-layer]'));
-    function activateLayer(layerName) {
+    function activateLayer(layerName, shouldTrack) {
       tabs.forEach(function (t) {
         var on = t.getAttribute('data-layer') === layerName;
         t.setAttribute('aria-selected', on ? 'true' : 'false');
         var panel = document.getElementById(t.getAttribute('aria-controls'));
         if (panel) panel.hidden = !on;
       });
+      if (shouldTrack !== false) {
+        trackBcc('bcc_layer_toggle', { book: ctx.bookId, chapter: ctx.chapter, layer: layerName });
+      }
     }
     tabs.forEach(function (tab, idx) {
-      tab.addEventListener('click', function () { activateLayer(tab.getAttribute('data-layer')); });
+      tab.addEventListener('click', function () { activateLayer(tab.getAttribute('data-layer'), true); });
       tab.addEventListener('keydown', function (e) {
         if (e.key === 'ArrowRight') {
           var next = tabs[(idx + 1) % tabs.length];
@@ -1097,6 +1196,7 @@
       renderVerseProposals(id);
       if (fbMsg) fbMsg.textContent = '';
       menuEl.hidden = false;
+      trackBcc('bcc_verse_action', { action: 'open', book: ctx.bookId, chapter: ctx.chapter });
     }
 
     window.addEventListener('keydown', function (e) {
@@ -1144,7 +1244,7 @@
         if (navigator.clipboard) {
           navigator.clipboard.writeText(citation).then(function () {
             if (fbMsg) fbMsg.textContent = 'Skopiowano werset z odniesieniem i wersją.';
-            trackBcc('bcc_share', { method: 'verse_copy', verse: activeVerseEl.getAttribute('data-verse-id') });
+            trackBcc('bcc_share', { method: 'verse_copy', book: ctx.bookId, chapter: ctx.chapter });
           });
         }
       });
@@ -1162,6 +1262,7 @@
         refreshVerseBadges();
         syncVerseActionStates(all[id] || {});
         if (fbMsg) fbMsg.textContent = all[id].highlight ? 'Podkreślono werset.' : 'Usunięto podkreślenie.';
+        trackBcc('bcc_verse_action', { action: 'highlight', book: ctx.bookId, chapter: ctx.chapter });
       });
     }
 
@@ -1177,6 +1278,7 @@
         refreshVerseBadges();
         syncVerseActionStates(all[id] || {});
         if (fbMsg) fbMsg.textContent = all[id].bookmark ? 'Dodano zakładkę lokalną.' : 'Usunięto zakładkę.';
+        trackBcc('bcc_verse_action', { action: 'bookmark', book: ctx.bookId, chapter: ctx.chapter });
       });
     }
 
@@ -1243,7 +1345,7 @@
         if (propStatus) {
           propStatus.textContent = 'Zapisano propozycję do kolejki moderacji L0 (i skopiowano do schowka). Publicznie pojawi się po zatwierdzeniu przez redakcję.';
         }
-        trackBcc('bcc_proposal_draft', { book: ctx.bookId, chapter: ctx.chapter, verse: id });
+        trackBcc('bcc_proposal_draft', { book: ctx.bookId, chapter: ctx.chapter });
       });
     }
     if (noteSave) {
@@ -1257,6 +1359,7 @@
         refreshVerseBadges();
         syncVerseActionStates(all[id] || {});
         if (fbMsg) fbMsg.textContent = 'Zapisano prywatną notatkę lokalnie.';
+        trackBcc('bcc_verse_action', { action: 'note_save', book: ctx.bookId, chapter: ctx.chapter });
       });
     }
     if (noteDel) {
@@ -1354,6 +1457,25 @@
       if (audioStatus) audioStatus.textContent = 'Odsłuch zatrzymany.';
     }
 
+    var listenActiveSec = 0;
+    var fired60 = false;
+    var fired300 = false;
+    var listenTimer = window.setInterval(function () {
+      try {
+        if ('speechSynthesis' in window && window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+          listenActiveSec += 1;
+          if (!fired60 && listenActiveSec >= 60) {
+            fired60 = true;
+            trackBcc('bcc_listen_60s', { book: ctx.bookId, chapter: ctx.chapter, method: 'webspeech' });
+          }
+          if (!fired300 && listenActiveSec >= 300) {
+            fired300 = true;
+            trackBcc('bcc_listen_300s', { book: ctx.bookId, chapter: ctx.chapter, method: 'webspeech' });
+          }
+        }
+      } catch (_) {}
+    }, 1000);
+
     function speakFromIndex(idx) {
       if (!('speechSynthesis' in window)) {
         if (audioStatus) {
@@ -1407,7 +1529,7 @@
         }
         var startIdx = activeVerseEl ? verseEls.indexOf(activeVerseEl) : 0;
         speakFromIndex(startIdx >= 0 ? startIdx : 0);
-        trackBcc('bcc_listen_click', { method: 'webspeech', verse: activeVerseEl ? activeVerseEl.getAttribute('data-verse-id') : (ctx.bookId + '.' + ctx.chapter + '.1') });
+        trackBcc('bcc_listen_click', { method: 'webspeech', book: ctx.bookId, chapter: ctx.chapter });
       });
     }
     if (pauseBtn) {
@@ -1426,11 +1548,74 @@
         if (audioBar) audioBar.hidden = false;
         var idx = activeVerseEl ? verseEls.indexOf(activeVerseEl) : 0;
         speakFromIndex(idx >= 0 ? idx : 0);
-        trackBcc('bcc_listen_click', { method: 'webspeech_from_verse', verse: activeVerseEl ? activeVerseEl.getAttribute('data-verse-id') : (ctx.bookId + '.' + ctx.chapter + '.1') });
+        trackBcc('bcc_listen_click', { method: 'webspeech_from_verse', book: ctx.bookId, chapter: ctx.chapter });
       });
     }
 
-    window.addEventListener('pagehide', stopSpeech);
+    // Dolny pasek mobilny + gest swipe lewo/prawo między rozdziałami
+    var mobBookBtn = document.getElementById('bccMobileBookBtn');
+    if (mobBookBtn) {
+      mobBookBtn.addEventListener('click', function () { openModal('bccBookDrawer'); });
+    }
+    var mobAaBtn = document.getElementById('bccMobileAaBtn');
+    if (mobAaBtn) {
+      mobAaBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var aaPop = document.getElementById('bccAaPopover');
+        var aaBtn = document.getElementById('bccAaBtn');
+        if (aaPop) {
+          var next = !aaPop.hidden;
+          aaPop.hidden = next;
+          if (aaBtn) aaBtn.setAttribute('aria-expanded', next ? 'false' : 'true');
+          if (!aaPop.hidden) window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      });
+    }
+    var mobListenBtn = document.getElementById('bccMobileListenBtn');
+    if (mobListenBtn && audioBar) {
+      mobListenBtn.addEventListener('click', function () {
+        audioBar.hidden = false;
+        if (audioToggle) audioToggle.setAttribute('aria-expanded', 'true');
+        if ('speechSynthesis' in window && window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+          window.speechSynthesis.pause();
+          if (audioStatus) audioStatus.textContent = 'Wstrzymano odtwarzanie.';
+        } else {
+          var idx = activeVerseEl ? verseEls.indexOf(activeVerseEl) : 0;
+          speakFromIndex(idx >= 0 ? idx : 0);
+          trackBcc('bcc_listen_click', { method: 'mobile_bar_webspeech', book: ctx.bookId, chapter: ctx.chapter });
+        }
+      });
+    }
+
+    var swipeSurface = document.querySelector('.bcc-verses');
+    var prevUrl = root.getAttribute('data-prev-url') || '';
+    var nextUrl = root.getAttribute('data-next-url') || '';
+    if (swipeSurface && (prevUrl || nextUrl)) {
+      var sx = 0;
+      var sy = 0;
+      swipeSurface.addEventListener('touchstart', function (e) {
+        if (!e.changedTouches || !e.changedTouches.length) return;
+        sx = e.changedTouches[0].clientX;
+        sy = e.changedTouches[0].clientY;
+      }, { passive: true });
+      swipeSurface.addEventListener('touchend', function (e) {
+        if (!e.changedTouches || !e.changedTouches.length) return;
+        if (document.querySelector('.bcc-modal-backdrop:not([hidden]), .bcc-drawer-backdrop:not([hidden])')) return;
+        var sel = window.getSelection && window.getSelection();
+        if (sel && String(sel.toString() || '').trim()) return;
+        var dx = e.changedTouches[0].clientX - sx;
+        var dy = e.changedTouches[0].clientY - sy;
+        if (Math.abs(dx) > 75 && Math.abs(dx) > Math.abs(dy) * 2.2) {
+          if (dx > 0 && prevUrl) window.location.href = prevUrl;
+          else if (dx < 0 && nextUrl) window.location.href = nextUrl;
+        }
+      }, { passive: true });
+    }
+
+    window.addEventListener('pagehide', function () {
+      clearInterval(listenTimer);
+      stopSpeech();
+    });
     return Object.assign(ctx, {
       onShareActiveVerse: function (missionTools) {
         var shareBtn = document.getElementById('bccVerseShareBtn');
