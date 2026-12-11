@@ -534,3 +534,304 @@ test('BCC Playwright Etap 3 Artistic Mastering Audit (1440, 1920, 1024, 768, 390
     server.close();
   }
 });
+
+test('BCC Share: All 21 chapters static HTML + JS + Mobile (1,2,8,21) & selected non-first verse', async () => {
+  const { chapters } = loadBccData();
+  const jhnChapters = chapters
+    .filter((c) => c.bookId === 'JHN')
+    .sort((a, b) => a.chapter - b.chapter);
+  assert.equal(jhnChapters.length, 21, 'Must have 21 Gospel of John chapters');
+
+  function decodeHtmlEntities(str) {
+    return str
+      .replace(/&quot;/g, '"')
+      .replace(/&#39;/g, "'")
+      .replace(/&amp;/g, '&')
+      .replace(/&lt;/g, '<')
+      .replace(/&gt;/g, '>');
+  }
+
+  function extractAttr(tagHtml, attrName) {
+    const m = tagHtml.match(new RegExp(`${attrName}="([^"]*)"`));
+    return m ? decodeHtmlEntities(m[1]) : '';
+  }
+
+  function verifySharePayload({ chNum, vNum, vText, waHref, fbHref, xHref, copiedText, nativePayload, isVerseSpecific }) {
+    const padCh = String(chNum).padStart(2, '0');
+    const expectedUtmContent = `jhn_${padCh}`;
+    const expectedSig = `— J ${chNum},${vNum} (Biblia Christian Culture)`;
+    const expectedQuote = `„${vText}” ${expectedSig}`;
+    const expectedHash = isVerseSpecific ? `#w${vNum}` : '';
+    const expectedBasePath = `/biblia-christian-culture/jana/${chNum}/`;
+
+    // WhatsApp
+    const waParsed = new URL(waHref);
+    assert.equal(waParsed.hostname, 'wa.me');
+    const waText = waParsed.searchParams.get('text') || '';
+    assert.ok(waText.includes(expectedQuote), `J ${chNum}:${vNum} WA text must include exact quote+sig`);
+    const waLinkMatch = waText.match(/https:\/\/polskieradio\.cc\/biblia-christian-culture\/\S+/);
+    assert.ok(waLinkMatch, `J ${chNum}:${vNum} WA text must contain canonical URL`);
+    const waTarget = new URL(waLinkMatch[0]);
+    assert.equal(waTarget.pathname, expectedBasePath);
+    assert.equal(waTarget.hash, expectedHash);
+    assert.equal(waTarget.searchParams.get('utm_source'), 'whatsapp');
+    assert.equal(waTarget.searchParams.get('utm_medium'), 'social');
+    assert.equal(waTarget.searchParams.get('utm_campaign'), 'bcc_launch');
+    assert.equal(waTarget.searchParams.get('utm_content'), expectedUtmContent);
+
+    // Facebook
+    const fbParsed = new URL(fbHref);
+    assert.equal(fbParsed.hostname, 'www.facebook.com');
+    const fbTargetStr = fbParsed.searchParams.get('u') || '';
+    const fbTarget = new URL(fbTargetStr);
+    assert.equal(fbTarget.pathname, expectedBasePath);
+    assert.equal(fbTarget.hash, expectedHash);
+    assert.equal(fbTarget.searchParams.get('utm_source'), 'facebook');
+    assert.equal(fbTarget.searchParams.get('utm_medium'), 'social');
+    assert.equal(fbTarget.searchParams.get('utm_campaign'), 'bcc_launch');
+    assert.equal(fbTarget.searchParams.get('utm_content'), expectedUtmContent);
+
+    // X
+    const xParsed = new URL(xHref);
+    assert.equal(xParsed.hostname, 'x.com');
+    const xText = xParsed.searchParams.get('text') || '';
+    assert.ok(xText.includes(expectedQuote), `J ${chNum}:${vNum} X text must include exact quote+sig`);
+    const xLinkMatch = xText.match(/https:\/\/polskieradio\.cc\/biblia-christian-culture\/\S+/);
+    assert.ok(xLinkMatch, `J ${chNum}:${vNum} X text must contain canonical URL`);
+    const xTarget = new URL(xLinkMatch[0]);
+    assert.equal(xTarget.pathname, expectedBasePath);
+    assert.equal(xTarget.hash, expectedHash);
+    assert.equal(xTarget.searchParams.get('utm_source'), 'x');
+    assert.equal(xTarget.searchParams.get('utm_medium'), 'social');
+    assert.equal(xTarget.searchParams.get('utm_campaign'), 'bcc_launch');
+    assert.equal(xTarget.searchParams.get('utm_content'), expectedUtmContent);
+
+    if (copiedText !== undefined) {
+      assert.equal(copiedText, `${expectedQuote} — https://polskieradio.cc${expectedBasePath}${expectedHash}`);
+    }
+    if (nativePayload !== undefined) {
+      assert.equal(nativePayload.text, expectedQuote);
+      assert.equal(nativePayload.url, `https://polskieradio.cc${expectedBasePath}${expectedHash}`);
+    }
+  }
+
+  // 1. Static HTML pre-JS check across all 21 chapters
+  for (const ch of jhnChapters) {
+    const chNum = ch.chapter;
+    const padCh = String(chNum).padStart(2, '0');
+    const v1 = ch.verses.find((v) => v.number === 1);
+    assert.ok(v1, `Chapter ${chNum} must have verse 1`);
+    const htmlPath = path.join(BCC_DIR, 'jana', String(chNum), 'index.html');
+    const html = fs.readFileSync(htmlPath, 'utf8');
+
+    const btnMatch = html.match(/<button[^>]*id="bccShareOpenBtn"[^>]*>/);
+    const waMatch = html.match(/<a[^>]*id="bccShareWaLink"[^>]*>/);
+    const fbMatch = html.match(/<a[^>]*id="bccShareFbLink"[^>]*>/);
+    const xMatch = html.match(/<a[^>]*id="bccShareXLink"[^>]*>/);
+    assert.ok(btnMatch && waMatch && fbMatch && xMatch, `Chapter ${chNum} HTML missing share controls`);
+
+    assert.equal(extractAttr(btnMatch[0], 'data-share-chapter'), String(chNum));
+    assert.equal(extractAttr(btnMatch[0], 'data-share-book'), 'JHN');
+    assert.equal(extractAttr(btnMatch[0], 'data-share-short-ref'), `J ${chNum}`);
+    assert.equal(extractAttr(btnMatch[0], 'data-share-utm-content'), `jhn_${padCh}`);
+    assert.equal(extractAttr(btnMatch[0], 'data-share-url'), `https://polskieradio.cc/biblia-christian-culture/jana/${chNum}/`);
+    assert.equal(extractAttr(btnMatch[0], 'data-share-quote'), `„${v1.text}” — J ${chNum},1 (Biblia Christian Culture)`);
+
+    verifySharePayload({
+      chNum,
+      vNum: 1,
+      vText: v1.text,
+      waHref: extractAttr(waMatch[0], 'href'),
+      fbHref: extractAttr(fbMatch[0], 'href'),
+      xHref: extractAttr(xMatch[0], 'href'),
+      isVerseSpecific: false
+    });
+
+    if (chNum > 1) {
+      const shareSectionSlice = html.slice(html.indexOf('id="bccShareOpenBtn"'));
+      assert.ok(!shareSectionSlice.includes('— J 1,1'), `Chapter ${chNum} static share block must not contain J 1,1`);
+      assert.ok(!shareSectionSlice.includes('utm_content=jhn_01'), `Chapter ${chNum} static share block must not contain jhn_01`);
+    }
+  }
+
+  // 2. Live Browser Verification (Desktop all 21 chapters + Mobile 1, 2, 8, 21 & non-first verse 5)
+  const { server, baseUrl } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  async function installShareMocks(ctx) {
+    await ctx.addInitScript(() => {
+      window.__shareCaptured = { copied: [], shared: [] };
+      try {
+        Object.defineProperty(navigator, 'clipboard', {
+          configurable: true,
+          value: {
+            writeText: (txt) => {
+              window.__shareCaptured.copied.push(txt);
+              return Promise.resolve();
+            }
+          }
+        });
+      } catch {}
+      try {
+        Object.defineProperty(navigator, 'share', {
+          configurable: true,
+          value: (payload) => {
+            window.__shareCaptured.shared.push(payload);
+            return Promise.resolve();
+          }
+        });
+      } catch {}
+    });
+  }
+
+  try {
+    const deskCtx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+    await installShareMocks(deskCtx);
+    const deskPage = await deskCtx.newPage();
+
+    for (const ch of jhnChapters) {
+      const chNum = ch.chapter;
+      const v1 = ch.verses.find((v) => v.number === 1);
+      await deskPage.goto(`${baseUrl}/biblia-christian-culture/jana/${chNum}/`, { waitUntil: 'networkidle' });
+      await deskPage.evaluate(() => {
+        window.__shareCaptured.copied = [];
+        window.__shareCaptured.shared = [];
+      });
+      await deskPage.click('#bccShareOpenBtn');
+      await deskPage.waitForSelector('#bccShareModal:not([hidden])');
+      await deskPage.click('#bccCopyShareLinkBtn');
+      await deskPage.click('#bccNativeShareBtn');
+      const snap = await deskPage.evaluate(() => ({
+        wa: document.getElementById('bccShareWaLink')?.getAttribute('href') || '',
+        fb: document.getElementById('bccShareFbLink')?.getAttribute('href') || '',
+        x: document.getElementById('bccShareXLink')?.getAttribute('href') || '',
+        copied: window.__shareCaptured.copied.slice(),
+        shared: window.__shareCaptured.shared.slice()
+      }));
+      verifySharePayload({
+        chNum,
+        vNum: 1,
+        vText: v1.text,
+        waHref: snap.wa,
+        fbHref: snap.fb,
+        xHref: snap.x,
+        copiedText: snap.copied[0],
+        nativePayload: snap.shared[0],
+        isVerseSpecific: false
+      });
+      await deskPage.click('#bccShareModal [data-close-modal="bccShareModal"]');
+    }
+    await deskCtx.close();
+
+    // Mobile (390x844) checks for chapters 1, 2, 8, 21 + verse 5 selection
+    const mobCtx = await browser.newContext({
+      viewport: { width: 390, height: 844 },
+      isMobile: true,
+      hasTouch: true
+    });
+    await installShareMocks(mobCtx);
+    const mobPage = await mobCtx.newPage();
+
+    for (const targetCh of [1, 2, 8, 21]) {
+      const chData = jhnChapters.find((c) => c.chapter === targetCh);
+      const v1 = chData.verses.find((v) => v.number === 1);
+      const v5 = chData.verses.find((v) => v.number === 5);
+      assert.ok(v1 && v5);
+
+      await mobPage.goto(`${baseUrl}/biblia-christian-culture/jana/${targetCh}/`, { waitUntil: 'networkidle' });
+      await mobPage.evaluate(() => {
+        window.__shareCaptured.copied = [];
+        window.__shareCaptured.shared = [];
+      });
+
+      // Default verse 1 via #bccShareOpenBtn
+      await mobPage.click('#bccShareOpenBtn');
+      await mobPage.waitForSelector('#bccShareModal:not([hidden])');
+      await mobPage.click('#bccCopyShareLinkBtn');
+      await mobPage.click('#bccNativeShareBtn');
+      const v1Snap = await mobPage.evaluate(() => ({
+        wa: document.getElementById('bccShareWaLink')?.getAttribute('href') || '',
+        fb: document.getElementById('bccShareFbLink')?.getAttribute('href') || '',
+        x: document.getElementById('bccShareXLink')?.getAttribute('href') || '',
+        copied: window.__shareCaptured.copied.slice(),
+        shared: window.__shareCaptured.shared.slice()
+      }));
+      verifySharePayload({
+        chNum: targetCh,
+        vNum: 1,
+        vText: v1.text,
+        waHref: v1Snap.wa,
+        fbHref: v1Snap.fb,
+        xHref: v1Snap.x,
+        copiedText: v1Snap.copied[0],
+        nativePayload: v1Snap.shared[0],
+        isVerseSpecific: false
+      });
+      await mobPage.click('#bccShareModal [data-close-modal="bccShareModal"]');
+
+      // Select verse 5 and share via verse action menu (#bccVerseShareBtn)
+      await mobPage.evaluate(() => {
+        window.__shareCaptured.copied = [];
+        window.__shareCaptured.shared = [];
+      });
+      await mobPage.click('.bcc-v[data-verse-num="5"]');
+      await mobPage.waitForSelector('#bccVerseShareBtn');
+      await mobPage.click('#bccVerseShareBtn');
+      await mobPage.waitForSelector('#bccShareModal:not([hidden])');
+      await mobPage.click('#bccCopyShareLinkBtn');
+      await mobPage.click('#bccNativeShareBtn');
+      const v5Snap = await mobPage.evaluate(() => ({
+        wa: document.getElementById('bccShareWaLink')?.getAttribute('href') || '',
+        fb: document.getElementById('bccShareFbLink')?.getAttribute('href') || '',
+        x: document.getElementById('bccShareXLink')?.getAttribute('href') || '',
+        copied: window.__shareCaptured.copied.slice(),
+        shared: window.__shareCaptured.shared.slice()
+      }));
+      verifySharePayload({
+        chNum: targetCh,
+        vNum: 5,
+        vText: v5.text,
+        waHref: v5Snap.wa,
+        fbHref: v5Snap.fb,
+        xHref: v5Snap.x,
+        copiedText: v5Snap.copied[0],
+        nativePayload: v5Snap.shared[0],
+        isVerseSpecific: true
+      });
+      await mobPage.click('#bccShareModal [data-close-modal="bccShareModal"]');
+
+      // Re-open via bottom #bccShareOpenBtn while verse 5 remains selected
+      await mobPage.evaluate(() => {
+        window.__shareCaptured.copied = [];
+        window.__shareCaptured.shared = [];
+      });
+      await mobPage.click('#bccShareOpenBtn');
+      await mobPage.waitForSelector('#bccShareModal:not([hidden])');
+      await mobPage.click('#bccCopyShareLinkBtn');
+      await mobPage.click('#bccNativeShareBtn');
+      const v5BottomSnap = await mobPage.evaluate(() => ({
+        wa: document.getElementById('bccShareWaLink')?.getAttribute('href') || '',
+        fb: document.getElementById('bccShareFbLink')?.getAttribute('href') || '',
+        x: document.getElementById('bccShareXLink')?.getAttribute('href') || '',
+        copied: window.__shareCaptured.copied.slice(),
+        shared: window.__shareCaptured.shared.slice()
+      }));
+      verifySharePayload({
+        chNum: targetCh,
+        vNum: 5,
+        vText: v5.text,
+        waHref: v5BottomSnap.wa,
+        fbHref: v5BottomSnap.fb,
+        xHref: v5BottomSnap.x,
+        copiedText: v5BottomSnap.copied[0],
+        nativePayload: v5BottomSnap.shared[0],
+        isVerseSpecific: true
+      });
+      await mobPage.click('#bccShareModal [data-close-modal="bccShareModal"]');
+    }
+    await mobCtx.close();
+  } finally {
+    await browser.close();
+    server.close();
+  }
+});

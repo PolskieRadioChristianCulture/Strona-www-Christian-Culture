@@ -90,7 +90,7 @@ ${GA4_SNIPPET}
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
   <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261210_8" />
-  <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261210_3"></script>
+  <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261211_1"></script>
 </head>`;
 }
 
@@ -282,10 +282,19 @@ function renderMenuDrawer() {
   </div>`;
 }
 
-function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFiles, firstVerseText, postRead }) {
-  const wspieramUrl = `/wspieramto?campaign=bcc_launch&book=${encodeURIComponent(bookId)}&chapter=${encodeURIComponent(String(chapterNum || 1))}&edition=bcc-pl`;
+function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFiles, firstVerseText, postRead, shortRef }) {
+  const resolvedChapter = Math.max(1, Number(chapterNum || 1));
+  const resolvedBookId = String(bookId || 'JHN').toUpperCase();
+  const resolvedShortRef = shortRef || (resolvedBookId === 'JHN' ? `J ${resolvedChapter}` : `${resolvedBookId} ${resolvedChapter}`);
+  const shareUtmContent = `${resolvedBookId.toLowerCase()}_${String(resolvedChapter).padStart(2, '0')}`;
+  const wspieramUrl = `/wspieramto?campaign=bcc_launch&book=${encodeURIComponent(resolvedBookId)}&chapter=${encodeURIComponent(String(resolvedChapter))}&edition=bcc-pl`;
   const canonicalShareUrl = `${CANON_BASE}/${slug === 'projekt' ? '' : chapterNum ? `${slug}/${chapterNum}/` : `${slug}/`}`;
-  const shareQuote = `„${firstVerseText || ''}” — J 1,1 (Biblia Christian Culture)`;
+  const shareQuote = `„${firstVerseText || ''}” — ${resolvedShortRef},1 (Biblia Christian Culture)`;
+  const utmTail = `utm_medium=social&utm_campaign=bcc_launch&utm_content=${shareUtmContent}`;
+  const shareSep = canonicalShareUrl.indexOf('?') >= 0 ? '&' : '?';
+  const waInitialHref = `https://wa.me/?text=${encodeURIComponent(`${shareQuote} ${canonicalShareUrl}${shareSep}utm_source=whatsapp&${utmTail}`)}`;
+  const fbInitialHref = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(`${canonicalShareUrl}${shareSep}utm_source=facebook&${utmTail}`)}`;
+  const xInitialHref = `https://x.com/intent/tweet?text=${encodeURIComponent(`${shareQuote} ${canonicalShareUrl}${shareSep}utm_source=x&${utmTail}`)}`;
   const fallbackExports = manifestFiles.length
     ? manifestFiles
     : [
@@ -306,7 +315,7 @@ function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFi
       <button type="button" class="bcc-btn" id="bccOpenPatronageBtn">Obejmuję patronat</button>
       <a class="bcc-btn" id="bccWspieramToLink" href="${wspieramUrl}">Wspieram TO</a>
       <button type="button" class="bcc-btn" id="bccPrayerBtn">Modlę się</button>
-      <button type="button" class="bcc-btn" id="bccShareOpenBtn" data-share-url="${esc(canonicalShareUrl)}" data-share-quote="${esc(shareQuote)}">Podaję dalej</button>
+      <button type="button" class="bcc-btn" id="bccShareOpenBtn" data-share-url="${esc(canonicalShareUrl)}" data-share-quote="${esc(shareQuote)}" data-share-book="${esc(resolvedBookId)}" data-share-chapter="${resolvedChapter}" data-share-short-ref="${esc(resolvedShortRef)}" data-share-utm-content="${esc(shareUtmContent)}">Podaję dalej</button>
       <button type="button" class="bcc-btn" id="bccOpenExportsModalBtn">PDF / EPUB / TXT</button>
       <button type="button" class="bcc-btn" id="bccMissionElevenBtn">ElevenReader</button>
     </div>
@@ -405,9 +414,9 @@ function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFi
       </div>
       <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;">
         <a class="bcc-btn" href="/mess" data-bcc-share-chan="lumi_messenger">Lumi Messenger</a>
-        <a class="bcc-btn" id="bccShareWaLink" href="https://wa.me/?text=" target="_blank" rel="noopener noreferrer" data-bcc-share-chan="whatsapp">WhatsApp ↗</a>
-        <a class="bcc-btn" id="bccShareFbLink" href="https://www.facebook.com/sharer/sharer.php?u=" target="_blank" rel="noopener noreferrer" data-bcc-share-chan="facebook">Facebook ↗</a>
-        <a class="bcc-btn" id="bccShareXLink" href="https://x.com/intent/tweet?text=" target="_blank" rel="noopener noreferrer" data-bcc-share-chan="x">X ↗</a>
+        <a class="bcc-btn" id="bccShareWaLink" href="${esc(waInitialHref)}" target="_blank" rel="noopener noreferrer" data-bcc-share-chan="whatsapp">WhatsApp ↗</a>
+        <a class="bcc-btn" id="bccShareFbLink" href="${esc(fbInitialHref)}" target="_blank" rel="noopener noreferrer" data-bcc-share-chan="facebook">Facebook ↗</a>
+        <a class="bcc-btn" id="bccShareXLink" href="${esc(xInitialHref)}" target="_blank" rel="noopener noreferrer" data-bcc-share-chan="x">X ↗</a>
       </div>
       <div style="display:flex;align-items:center;gap:12px;padding-top:12px;border-top:1px solid var(--line);">
         <picture>
@@ -619,6 +628,7 @@ ${renderMissionAndModals({
   bookId: 'JHN',
   chapterNum: 1,
   slug: 'jana',
+  shortRef: jhn1.shortRef || 'J 1',
   revision: jhn1.revision,
   manifestFiles,
   firstVerseText,
@@ -714,6 +724,7 @@ ${renderMissionAndModals({
   bookId: 'JHN',
   chapterNum: 1,
   slug: 'jana',
+  shortRef: jhn1.shortRef || 'J 1',
   revision: jhn1.revision,
   manifestFiles,
   firstVerseText,
@@ -988,6 +999,7 @@ ${renderMissionAndModals({
   bookId: 'JHN',
   chapterNum: ch.chapter,
   slug: 'jana',
+  shortRef: ch.shortRef || `J ${ch.chapter}`,
   revision: ch.revision,
   manifestFiles,
   firstVerseText: ch.verses[0].text,

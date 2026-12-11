@@ -620,23 +620,83 @@
 
     var shareOpen = document.getElementById('bccShareOpenBtn');
     var rev = readerContext.revision || '0.4.0';
-    function prepareShareLinks(customQuote, customUrl) {
-      var baseUrl = customUrl || (shareOpen && shareOpen.getAttribute('data-share-url')) || window.location.href.split('#')[0];
-      var defaultQuote = (shareOpen && shareOpen.getAttribute('data-share-quote')) || '„Na początku już istniało Słowo. I Słowo było z Bogiem. I Bogiem było Słowo.” — J 1,1 (Biblia Christian Culture)';
-      var quote = customQuote || defaultQuote;
-      var utmTail = 'utm_medium=social&utm_campaign=bcc_launch&utm_content=jhn_01';
-      var sep = baseUrl.indexOf('?') >= 0 ? '&' : '?';
+    var activeShare = null;
+
+    function resolveShareDefaults() {
+      var readerRoot = document.getElementById('bccReaderRoot');
+      var chNum = Number(
+        (readerContext && readerContext.chapter) ||
+        (readerRoot && readerRoot.getAttribute('data-chapter')) ||
+        (shareOpen && shareOpen.getAttribute('data-share-chapter')) ||
+        1
+      );
+      if (!chNum || isNaN(chNum)) chNum = 1;
+      var bkId = String(
+        (readerContext && readerContext.bookId) ||
+        (readerRoot && readerRoot.getAttribute('data-book-id')) ||
+        (shareOpen && shareOpen.getAttribute('data-share-book')) ||
+        'JHN'
+      ).toUpperCase();
+      var sRef =
+        (readerContext && readerContext.shortRef) ||
+        (readerRoot && readerRoot.getAttribute('data-short-ref')) ||
+        (shareOpen && shareOpen.getAttribute('data-share-short-ref')) ||
+        ('J ' + chNum);
+      var slug =
+        (readerContext && readerContext.slug) ||
+        (readerRoot && readerRoot.getAttribute('data-slug')) ||
+        'jana';
+      var padCh = String(chNum).length < 2 ? ('0' + chNum) : String(chNum);
+      var utmContent =
+        (shareOpen && shareOpen.getAttribute('data-share-utm-content')) ||
+        (bkId.toLowerCase() + '_' + padCh);
+      var selectedVerseEl = document.querySelector('.bcc-v.is-selected[data-verse-num]');
+      if (selectedVerseEl) {
+        var vNum = selectedVerseEl.getAttribute('data-verse-num');
+        var vTxt = selectedVerseEl.getAttribute('data-verse-text') || '';
+        return {
+          quote: '„' + vTxt + '” — ' + sRef + ',' + vNum + ' (Biblia Christian Culture)',
+          url: 'https://polskieradio.cc/biblia-christian-culture/' + slug + '/' + chNum + '/#w' + vNum,
+          utmContent: bkId.toLowerCase() + '_' + padCh
+        };
+      }
+      var firstVerseEl = document.querySelector('.bcc-v[data-verse-num="1"]') || document.querySelector('.bcc-v[data-verse-num]');
+      var fallbackQuote = firstVerseEl
+        ? ('„' + (firstVerseEl.getAttribute('data-verse-text') || '') + '” — ' + sRef + ',' + (firstVerseEl.getAttribute('data-verse-num') || '1') + ' (Biblia Christian Culture)')
+        : ('„Na początku już istniało Słowo. I Słowo było z Bogiem. I Bogiem było Słowo.” — J 1,1 (Biblia Christian Culture)');
+      return {
+        quote: (shareOpen && shareOpen.getAttribute('data-share-quote')) || fallbackQuote,
+        url: (shareOpen && shareOpen.getAttribute('data-share-url')) || window.location.href.split('#')[0],
+        utmContent: utmContent
+      };
+    }
+
+    function appendQueryBeforeHash(rawUrl, queryStr) {
+      var hashIdx = rawUrl.indexOf('#');
+      var preHash = hashIdx >= 0 ? rawUrl.slice(0, hashIdx) : rawUrl;
+      var hashPart = hashIdx >= 0 ? rawUrl.slice(hashIdx) : '';
+      var sep = preHash.indexOf('?') >= 0 ? '&' : '?';
+      return preHash + sep + queryStr + hashPart;
+    }
+
+    function prepareShareLinks(customQuote, customUrl, customUtmContent) {
+      var defaults = resolveShareDefaults();
+      var baseUrl = customUrl || defaults.url;
+      var quote = customQuote || defaults.quote;
+      var utmContent = customUtmContent || defaults.utmContent;
+      var utmTail = 'utm_medium=social&utm_campaign=bcc_launch&utm_content=' + encodeURIComponent(utmContent);
 
       var wa = document.getElementById('bccShareWaLink');
       var fb = document.getElementById('bccShareFbLink');
       var xl = document.getElementById('bccShareXLink');
-      if (wa) wa.href = 'https://wa.me/?text=' + encodeURIComponent(quote + ' ' + baseUrl + sep + 'utm_source=whatsapp&' + utmTail);
-      if (fb) fb.href = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(baseUrl + sep + 'utm_source=facebook&' + utmTail);
-      if (xl) xl.href = 'https://x.com/intent/tweet?text=' + encodeURIComponent(quote + ' ' + baseUrl + sep + 'utm_source=x&' + utmTail);
-      return { baseUrl: baseUrl, quote: quote };
+      if (wa) wa.href = 'https://wa.me/?text=' + encodeURIComponent(quote + ' ' + appendQueryBeforeHash(baseUrl, 'utm_source=whatsapp&' + utmTail));
+      if (fb) fb.href = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(appendQueryBeforeHash(baseUrl, 'utm_source=facebook&' + utmTail));
+      if (xl) xl.href = 'https://x.com/intent/tweet?text=' + encodeURIComponent(quote + ' ' + appendQueryBeforeHash(baseUrl, 'utm_source=x&' + utmTail));
+      activeShare = { baseUrl: baseUrl, quote: quote, utmContent: utmContent };
+      return activeShare;
     }
 
-    var activeShare = prepareShareLinks();
+    activeShare = prepareShareLinks();
     if (shareOpen) {
       shareOpen.addEventListener('click', function () {
         activeShare = prepareShareLinks();
@@ -1624,9 +1684,13 @@
             if (!activeVerseEl) return;
             var num = activeVerseEl.getAttribute('data-verse-num');
             var txt = activeVerseEl.getAttribute('data-verse-text');
+            var chNum = Number(ctx.chapter || 1);
+            var padCh = String(chNum).length < 2 ? ('0' + chNum) : String(chNum);
+            var utmContent = String(ctx.bookId || 'JHN').toLowerCase() + '_' + padCh;
             missionTools.prepareShareLinks(
               '„' + txt + '” — ' + ctx.shortRef + ',' + num + ' (Biblia Christian Culture)',
-              'https://polskieradio.cc/biblia-christian-culture/' + ctx.slug + '/' + ctx.chapter + '/#w' + num
+              'https://polskieradio.cc/biblia-christian-culture/' + ctx.slug + '/' + chNum + '/#w' + num,
+              utmContent
             );
             openModal('bccShareModal');
           });
