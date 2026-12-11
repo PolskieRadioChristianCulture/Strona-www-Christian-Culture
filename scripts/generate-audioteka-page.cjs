@@ -1063,26 +1063,22 @@ const htmlContent = `<!DOCTYPE html>
     // ─── AUDIO ENGINE LOGIC ───
     const STREAMS = {
       biblia_audio: {
-        url: 'https://stream.polskieradio.cc/biblia',
-        fallback: 'https://stream.polskieradio.cc/biblia',
+        url: 'https://stream.zeno.fm/imo45hqnshyuv',
         station: 'BIBLIA AUDIO CC 24/7',
         title: 'Pismo Święte — Słuchowisko Ciągłe'
       },
       poland: {
-        url: 'https://stream.polskieradio.cc/live',
-        fallback: 'https://stream.polskieradio.cc/live',
+        url: 'https://stream.zeno.fm/vz96pvl3pnktv',
         station: 'RADIO CHRISTIAN CULTURE POLSKA',
         title: 'Audycje, rozważania i muzyka na żywo'
       },
       instrumental_worship: {
-        url: 'https://stream.polskieradio.cc/worship',
-        fallback: 'https://stream.polskieradio.cc/worship',
+        url: 'https://polskieradio.cc/audio/worship/CCM%20(1).mp3',
         station: 'WORSHIP LIVE 24/7',
         title: 'Pieśni uwielbienia i modlitwa'
       },
       biblia_spiewana: {
-        url: 'https://stream.polskieradio.cc/spiewana',
-        fallback: 'https://stream.polskieradio.cc/spiewana',
+        url: 'https://polskieradio.cc/audio/biblia_spiewana/%C5%9Apiewane%20Przypowie%C5%9Bci%20Salomona%201.mp3',
         station: 'BIBLIA ŚPIEWANA',
         title: 'Wersety biblijne w pieśniach'
       }
