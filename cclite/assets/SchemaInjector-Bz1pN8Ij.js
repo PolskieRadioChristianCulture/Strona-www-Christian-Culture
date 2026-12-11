@@ -1,0 +1,1 @@
+import{j as n}from"./vendor_react-WHfpAUCB.js";const r=({type:t,data:s})=>{const e={"@context":"https://schema.org","@type":t,...s};return n.jsx("script",{type:"application/ld+json",dangerouslySetInnerHTML:{__html:JSON.stringify(e)}})};export{r as S};

@@ -1,0 +1,1 @@
+import{r as n}from"./vendor_react-WHfpAUCB.js";function o({type:e,data:r}){return n.useEffect(()=>{const t=document.createElement("script");return t.type="application/ld+json",t.text=JSON.stringify({"@context":"https://schema.org","@type":e,...r}),document.head.appendChild(t),()=>{document.head.removeChild(t)}},[e,r]),null}export{o as S};
