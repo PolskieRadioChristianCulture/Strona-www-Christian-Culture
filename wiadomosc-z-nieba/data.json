@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T08:32:42.890Z",
+  "generatedAt": "2026-12-11T08:29:56.626Z",
   "environment": "PRODUCTION",
   "mode": "PRODUCTION_LIVE",
   "autoPublishEnabled": true,
@@ -44,104 +44,6 @@
   "tenDays": [
     {
       "dayIndex": 1,
-      "runDate": "2026-12-01",
-      "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-12-01",
-      "idempotencyKey": "wzn:2026-12-01:day:335",
-      "verse": {
-        "day": 335,
-        "reference": "Księga Izajasza 12:2",
-        "referencePl": "Księga Izajasza 12,2",
-        "text": "Oto Bóg jest moim zbawieniem, zaufam i nie będę się lękał, gdyż JEHOWA BÓG jest moją mocą i moją pieśnią; i on stał się moim zbawieniem.",
-        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
-        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
-        "canonicalVerified": true,
-        "sha256": "6e3333aaa1b01638fcc0905f8151efff2a5903efa4086c0de11c6da5fdc031e6"
-      },
-      "themeId": "strach",
-      "themeLabel": "Strach — odwaga i Boża obecność",
-      "sections": {
-        "hook": "🤍 Odwaga zaczyna się tam, gdzie kończy się samotne zmaganie.",
-        "verseBlock": "📖 „Oto Bóg jest moim zbawieniem, zaufam i nie będę się lękał, gdyż JEHOWA BÓG jest moją mocą i moją pieśnią; i on stał się moim zbawieniem.”\nKsięga Izajasza 12,2 — przekład UBG-2025.",
-        "reflection": "Odwaga w rozumieniu Pisma Świętego nie oznacza braku emocji, ale świadome oparcie się na Bogu pośród niepewności. W Chrystusie mamy pewność, że nawet trudne ścieżki nie są poza zasięgiem Jego opieki. Zrób dzisiejszy krok spokojnie, nie oddając steru swojego serca lękowi.",
-        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
-        "signature": "❤️ Wiadomości z nieba | Christian Culture"
-      },
-      "bodyText": "🤍 Odwaga zaczyna się tam, gdzie kończy się samotne zmaganie.\n\n📖 „Oto Bóg jest moim zbawieniem, zaufam i nie będę się lękał, gdyż JEHOWA BÓG jest moją mocą i moją pieśnią; i on stał się moim zbawieniem.”\nKsięga Izajasza 12,2 — przekład UBG-2025.\n\nOdwaga w rozumieniu Pisma Świętego nie oznacza braku emocji, ale świadome oparcie się na Bogu pośród niepewności. W Chrystusie mamy pewność, że nawet trudne ścieżki nie są poza zasięgiem Jego opieki. Zrób dzisiejszy krok spokojnie, nie oddając steru swojego serca lękowi.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/werset-dnia/generated/werset-day-335-ksiega-izajasza-12-2.jpg",
-      "actionUrl": "https://polskieradio.cc/werset-dnia",
-      "theology": {
-        "ok": true,
-        "passedCount": 10,
-        "totalCount": 10,
-        "checks": [
-          {
-            "id": "source_verified",
-            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
-            "passed": true,
-            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
-          },
-          {
-            "id": "verbatim_quote_preserved",
-            "label": "Dosłowny cytat biblijny zachowany w 100%",
-            "passed": true,
-            "detail": "Księga Izajasza 12,2"
-          },
-          {
-            "id": "five_elements_present",
-            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
-            "passed": true,
-            "detail": "zdania refleksji: 3, długość: 271 zn."
-          },
-          {
-            "id": "publisher_disclosed",
-            "label": "Jawne oznaczenie wydawcy Christian Culture",
-            "passed": true,
-            "detail": "wydawca: Christian Culture"
-          },
-          {
-            "id": "no_supernatural_impersonation",
-            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_prosperity_or_guilt_manipulation",
-            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_unbiblical_jesus_quotes",
-            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_nonbiblical_traditions",
-            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_internal_jargon",
-            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "link_integrity",
-            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
-            "passed": true,
-            "detail": "https://polskieradio.cc/werset-dnia"
-          }
-        ]
-      }
-    },
-    {
-      "dayIndex": 2,
       "runDate": "2026-12-02",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-02",
@@ -239,7 +141,7 @@
       }
     },
     {
-      "dayIndex": 3,
+      "dayIndex": 2,
       "runDate": "2026-12-03",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-03",
@@ -337,7 +239,7 @@
       }
     },
     {
-      "dayIndex": 4,
+      "dayIndex": 3,
       "runDate": "2026-12-04",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-04",
@@ -435,7 +337,7 @@
       }
     },
     {
-      "dayIndex": 5,
+      "dayIndex": 4,
       "runDate": "2026-12-05",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-05",
@@ -533,7 +435,7 @@
       }
     },
     {
-      "dayIndex": 6,
+      "dayIndex": 5,
       "runDate": "2026-12-06",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-06",
@@ -631,7 +533,7 @@
       }
     },
     {
-      "dayIndex": 7,
+      "dayIndex": 6,
       "runDate": "2026-12-07",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-07",
@@ -729,7 +631,7 @@
       }
     },
     {
-      "dayIndex": 8,
+      "dayIndex": 7,
       "runDate": "2026-12-08",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-08",
@@ -827,7 +729,7 @@
       }
     },
     {
-      "dayIndex": 9,
+      "dayIndex": 8,
       "runDate": "2026-12-09",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-09",
@@ -925,7 +827,7 @@
       }
     },
     {
-      "dayIndex": 10,
+      "dayIndex": 9,
       "runDate": "2026-12-10",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-10",
@@ -976,6 +878,104 @@
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
             "detail": "zdania refleksji: 3, długość: 278 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 10,
+      "runDate": "2026-12-11",
+      "status": "PUBLISHED_LIVE",
+      "postId": "wzn_post_2026-12-11",
+      "idempotencyKey": "wzn:2026-12-11:day:345",
+      "verse": {
+        "day": 345,
+        "reference": "Księga Jeremiasza 1:5",
+        "referencePl": "Księga Jeremiasza 1,5",
+        "text": "Zanim ukształtowałem cię w łonie, znałem cię, zanim wyszedłeś z łona, uświęciłem cię i ustanowiłem prorokiem dla narodów.",
+        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
+        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
+        "canonicalVerified": true,
+        "sha256": "d0e30502e88eb1803228070d76a26e9559f8c1b6f4b8d880acfbd7b29d4104de"
+      },
+      "themeId": "zmeczenie",
+      "themeLabel": "Zmęczenie — odpoczynek w Chrystusie",
+      "sections": {
+        "hook": "🤍 Nie musisz wszystkiego dźwigać sam.",
+        "verseBlock": "📖 „Zanim ukształtowałem cię w łonie, znałem cię, zanim wyszedłeś z łona, uświęciłem cię i ustanowiłem prorokiem dla narodów.”\nKsięga Jeremiasza 1,5 — przekład UBG-2025.",
+        "reflection": "W świecie, który oczekuje ciągłej wydajności, łatwo zapomnieć o odpoczynku dla duszy. Pismo Święte przypomina, że prawdziwe wytchnienie rodzi się w zaufaniu Bogu, który zna granice naszych możliwości. Ten dzień może być łagodniejszy, gdy przestaniesz nieść wszystko o własnych siłach.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "🤍 Nie musisz wszystkiego dźwigać sam.\n\n📖 „Zanim ukształtowałem cię w łonie, znałem cię, zanim wyszedłeś z łona, uświęciłem cię i ustanowiłem prorokiem dla narodów.”\nKsięga Jeremiasza 1,5 — przekład UBG-2025.\n\nW świecie, który oczekuje ciągłej wydajności, łatwo zapomnieć o odpoczynku dla duszy. Pismo Święte przypomina, że prawdziwe wytchnienie rodzi się w zaufaniu Bogu, który zna granice naszych możliwości. Ten dzień może być łagodniejszy, gdy przestaniesz nieść wszystko o własnych siłach.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/werset-dnia/generated/werset-day-345-ksiega-jeremiasza-1-5.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "Księga Jeremiasza 1,5"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 284 zn."
           },
           {
             "id": "publisher_disclosed",
