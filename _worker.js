@@ -2613,6 +2613,18 @@ export default {
       return Response.redirect(redirectUrl.toString(), 301);
     }
 
+    if ((request.method === 'GET' || request.method === 'HEAD') && url.pathname === '/cclite') {
+      const target = new URL(url);
+      target.pathname = '/cclite/';
+      return Response.redirect(target, 301);
+    }
+    if ((request.method === 'GET' || request.method === 'HEAD') &&
+        /^\/cclite\/(?:ksiazka|profil|post|inspiration)\/[^/]+\/?$/.test(url.pathname)) {
+      const target = new URL(url);
+      target.pathname = '/cclite/';
+      return env.ASSETS.fetch(new Request(target, request));
+    }
+
     // Zamienniki subdomen cclite.pl (randka, centrum, usługi -> polskieradio.cc)
     if (/^\/(randka|randki)\/?$/i.test(decodedP)) {
       const redirectUrl = new URL(request.url);

@@ -38,7 +38,7 @@ const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["static/index.esm-DkOZO
             <a href="https://polskieradio.cc/BiblijneUwielbienie" target="_blank" rel="noopener noreferrer">Biblijne Uwielbienie ↗</a>
             <a href="https://polskieradio.cc/mojabiblia" target="_blank" rel="noopener noreferrer">MojaBiblia ↗</a>
             <a href="https://polskieradio.cc/akademia" target="_blank" rel="noopener noreferrer">Akademia Biblijna ↗</a>
-            <a href="https://cclite.pl" target="_blank" rel="noopener noreferrer">CC Lite PWA ↗</a>
+            <a href="https://polskieradio.cc/cclite/" target="_blank" rel="noopener noreferrer">CC Lite PWA ↗</a>
           </div>
           <div class="footer-col">
             <div class="footer-heading">Media</div>

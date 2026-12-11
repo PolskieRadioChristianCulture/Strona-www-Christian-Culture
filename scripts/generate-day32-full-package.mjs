@@ -518,7 +518,7 @@ Pierwszy rozdział Księgi Wyjścia ukazuje fundamentalną prawdę teologiczną:
 
 *Wszystkie materiały formacyjne i publicystyczne w ekosystemie Christian Culture są całkowicie bezpłatne. Dołącz do naszej bazy subskrybentów i śledź codzienne analizy w ramach projektu „Z Biblią za Pan Brat”.*
 
-🌐 **Źródła i powiązane serwisy:** [polskieradio.cc](https://www.polskieradio.cc) | [polskieradio.cc/lumina](https://www.polskieradio.cc/lumina) | [cclite.pl](https://www.cclite.pl)  
+🌐 **Źródła i powiązane serwisy:** [polskieradio.cc](https://www.polskieradio.cc) | [polskieradio.cc/lumina](https://www.polskieradio.cc/lumina) | [cclite.pl](https://polskieradio.cc/cclite/)
 💬 *Dołącz do społeczności:* [Grupa WhatsApp CCN / CC](https://chat.whatsapp.com/DBTRDxQWamZDWaOkjupSt0)
 `;
 

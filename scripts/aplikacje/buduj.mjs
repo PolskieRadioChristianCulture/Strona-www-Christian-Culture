@@ -62,8 +62,8 @@ const APPS = [
     badgePlay: false,
     isIcon: true,
     img: '/cc_app_lite.jpg',
-    hrefPl: 'https://cclite.pl/',
-    hrefEn: 'https://cclite.pl/',
+    hrefPl: 'https://polskieradio.cc/cclite/',
+    hrefEn: 'https://polskieradio.cc/cclite/',
     ext: true,
     catLabelPl: 'Lekka aplikacja PWA · 0 zł',
     catLabelEn: 'Lightweight PWA · Free',
@@ -521,7 +521,7 @@ const T = {
       ]
     },
     copyBtn: 'Skopiuj link CC Lite (cclite.pl)',
-    copyDone: 'Skopiowano: https://cclite.pl/',
+    copyDone: 'Skopiowano: https://polskieradio.cc/cclite/',
     pwaBtn: 'Zainstaluj tę stronę teraz (PWA)',
     promoEyebrow: 'Christian Culture',
     promoH2a: 'Polecamy',
@@ -664,7 +664,7 @@ const T = {
       ]
     },
     copyBtn: 'Copy CC Lite link (cclite.pl)',
-    copyDone: 'Copied: https://cclite.pl/',
+    copyDone: 'Copied: https://polskieradio.cc/cclite/',
     pwaBtn: 'Install this hub as PWA',
     promoEyebrow: 'Christian Culture',
     promoH2a: 'Featured',
@@ -952,7 +952,7 @@ function renderPage(lang) {
             </div>
             <p>${esc(c.sideLiteDesc)}</p>
             <div class="cta">
-              <a class="btn btn--gold btn--sm" href="https://cclite.pl/" target="_blank" rel="noopener" data-promo="flag-cclite">${esc(c.sideLiteCta)}</a>
+              <a class="btn btn--gold btn--sm" href="https://polskieradio.cc/cclite/" target="_blank" rel="noopener" data-promo="flag-cclite">${esc(c.sideLiteCta)}</a>
               <a class="btn btn--ghost btn--sm" href="#instalacja">${en ? 'How to add' : 'Jak dodać?'}</a>
             </div>
           </article>
@@ -1024,7 +1024,7 @@ ${cardsHtml}
         <div class="install-bar">
           <div class="cta">
             <a class="btn btn--cc btn--sm" href="${esc(playUrl)}" target="_blank" rel="noopener" data-promo="inst-play">${esc(c.flagPlayBtn)}</a>
-            <button type="button" class="btn btn--ghost btn--sm" id="copyHubBtn" data-copy="https://cclite.pl/" data-done="${esc(c.copyDone)}">${esc(c.copyBtn)}</button>
+            <button type="button" class="btn btn--ghost btn--sm" id="copyHubBtn" data-copy="https://polskieradio.cc/cclite/" data-done="${esc(c.copyDone)}">${esc(c.copyBtn)}</button>
             <button type="button" class="btn btn--gold btn--sm" id="pwaInstallBtn" hidden>${esc(c.pwaBtn)}</button>
           </div>
         </div>
@@ -1079,7 +1079,7 @@ ${cardsHtml}
       <h2>${esc(c.fAppsHead)}</h2>
       <ul>
         <li><a href="${esc(playUrl)}" target="_blank" rel="noopener">Christian Culture (Google Play)</a></li>
-        <li><a href="https://cclite.pl/" target="_blank" rel="noopener">CC Lite PWA</a></li>
+        <li><a href="https://polskieradio.cc/cclite/" target="_blank" rel="noopener">CC Lite PWA</a></li>
         <li><a href="https://christian-culture.web.app/" target="_blank" rel="noopener">${en ? 'Good That You Are Here' : 'Dobrze, że jesteś'}</a></li>
         <li><a href="/lumina">LUMINA Portal</a></li>
         <li><a href="/mess">LUMI Messenger</a></li>

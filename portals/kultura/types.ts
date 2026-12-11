@@ -224,9 +224,9 @@ export const MARIUSZ_PRIEST_NUMBER = "+48 537 137 043";
 export const RADIO_LISTEN_NUMBER_PL = "712-432-6911";
 export const RADIO_LISTEN_NUMBER_EN = "712-432-6911";
 export const SHOP_URL = "https://my-store-1009741.creator-spring.com/";
-export const CHRISTIAN_CULTURE_HOMEPAGE_URL = "https://cclite.pl";
+export const CHRISTIAN_CULTURE_HOMEPAGE_URL = "https://polskieradio.cc/cclite/";
 export const COACH_HOLISTYCZNY_URL = "https://wa.me/48537137043";
-export const CHRISTIAN_DATING_APP_URL = "https://randka.cclite.pl";
+export const CHRISTIAN_DATING_APP_URL = "https://polskieradio.cc/lumina";
 export const SMS_SUB_NUMBER = "4321";
 export const REVOLUT_LINK = "https://revolut.me/christianculture";
 export const YOUTUBE_DAILY_MIRACLES_PLAYLIST_URL = "https://youtube.com/playlist?list=PLQBdxcl9HBc8jNIM45udIp2N6ucvK75rW";
@@ -236,7 +236,7 @@ export const STUDIO_DOBREGO_SLOWA_URL = "https://youtube.com/@RadioChristianCult
 export const RADIO_EMAIL = "radiochristianculture@gmail.com";
 export const CCTV_EMAIL = "christianculturetv@gmail.com";
 export const POLSKIE_RADIO_CC_URL = "https://polskieradio.cc";
-export const CCLITE_PL_URL = "https://cclite.pl";
+export const CCLITE_PL_URL = "https://polskieradio.cc/cclite/";
 
 export const USER_ROLES = [
   { id: 'WITNESS', pl: 'Cyfrowy Świadek Chrystusa', en: 'Digital Witness of Christ' },

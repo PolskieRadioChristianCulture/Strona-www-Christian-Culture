@@ -6,7 +6,7 @@
 
 export const ECOSYSTEM_QR_ITEMS = Object.freeze([
   { id: 'qr-organizer', title: 'Organizer online', subtitle: 'polskieradio.cc/organizer', url: 'https://polskieradio.cc/organizer' },
-  { id: 'qr-radio', title: 'Radio CC • wszystkie stacje', subtitle: 'cclite.pl/', url: 'https://cclite.pl/' },
+  { id: 'qr-radio', title: 'Radio CC • wszystkie stacje', subtitle: 'cclite.pl/', url: 'https://polskieradio.cc/cclite/' },
   { id: 'qr-audiobible', title: 'Biblia Audio', subtitle: 'polskieradio.cc/audiobible/', url: 'https://polskieradio.cc/audiobible/' },
   { id: 'qr-sba', title: 'Scrolluj Biblię', subtitle: 'polskieradio.cc/sba/', url: 'https://polskieradio.cc/sba/' },
   { id: 'qr-ai', title: 'AI dla Jezusa', subtitle: 'polskieradio.cc/ai/aplikacja', url: 'https://polskieradio.cc/ai/aplikacja' },

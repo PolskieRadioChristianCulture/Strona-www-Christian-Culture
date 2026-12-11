@@ -76,7 +76,7 @@ test('Audio Bible keeps the shared search without Polish overlays', () => {
   assert.equal(applyPageStandard('audiobible/index.html', rendered), rendered);
 });
 
-test('cc-omni-search.js: search for "cclite" returns cclite.pl as #1 and matches context guide', () => {
+test('cc-omni-search.js: search for "cclite" returns the CC Lite route as #1 and matches context guide', () => {
   const normQuery = 'cclite';
   const scored = [];
   for (const item of catalogData.items) {
@@ -92,11 +92,11 @@ test('cc-omni-search.js: search for "cclite" returns cclite.pl as #1 and matches
 
   assert.ok(scored.length >= 10, 'Found at least 10 results for cclite');
   assert.ok(scored[0].item.title.includes('cclite.pl'), 'Top result is cclite.pl');
-  assert.equal(scored[0].item.url, 'https://cclite.pl');
+  assert.equal(scored[0].item.url, 'https://polskieradio.cc/cclite/');
 
   const guide = catalogData.contextGuides && (catalogData.contextGuides.cclite || catalogData.contextGuides.aplikacja);
   assert.ok(guide, 'Context guide for cclite or aplikacja exists');
-  assert.ok(guide.shortcuts.some(s => s.url === 'https://cclite.pl'), 'Contains shortcut to cclite.pl');
+  assert.ok(guide.shortcuts.some(s => s.url === 'https://polskieradio.cc/cclite/'), 'Contains shortcut to cclite.pl');
 });
 
 test('cc-omni-search.js: search for "aplikacja" matches context guide and cclite.pl', () => {

@@ -10652,7 +10652,7 @@ ${isStandalonePage ? '' : `
     ] },
     { title: 'Społeczność', items: [
       ['LUMINA', '/lumina', 'people'], ['Tablica', '/tablica', 'board'], ['LUMI Mess', '/mess', 'chat'],
-      ['Shorts', '/shorts', 'video'], ['Moje Centrum', '/moje-centrum', 'user'], ['CC Lite', 'https://cclite.pl', 'phone']
+      ['Shorts', '/shorts', 'video'], ['Moje Centrum', '/moje-centrum', 'user'], ['CC Lite', 'https://polskieradio.cc/cclite/', 'phone']
     ] },
     { title: 'Współpraca, usługi i wsparcie', items: [
       ['Wspieraj', '/wspieraj', 'heart'], ['CC Pomoc', '/help', 'help'], ['Współpraca', '/wspolpraca', 'hands'], ['Nadawaj z nami', '/nadawaj', 'broadcast'],

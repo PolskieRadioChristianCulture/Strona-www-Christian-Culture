@@ -11,7 +11,7 @@ async function run() {
   ];
 
   const results = {
-    url: 'https://cclite.pl',
+    url: 'https://polskieradio.cc/cclite/',
     testedAt: new Date().toISOString(),
     viewports: {}
   };
@@ -29,7 +29,7 @@ async function run() {
     const startTime = Date.now();
     let status = 0;
     try {
-      const res = await page.goto('https://cclite.pl', { waitUntil: 'domcontentloaded', timeout: 15000 });
+      const res = await page.goto('https://polskieradio.cc/cclite/', { waitUntil: 'domcontentloaded', timeout: 15000 });
       status = res ? res.status() : 0;
       await page.waitForTimeout(3500);
     } catch (e) {

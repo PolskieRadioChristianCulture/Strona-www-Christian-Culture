@@ -143,7 +143,7 @@
     var playUrl = en ? PLAY_APP_URL_EN : PLAY_APP_URL_PL;
     return [
       { id: 'play', b: 'GOOGLE PLAY', t: en ? 'Christian Culture Android App — free 24/7' : 'Aplikacja Christian Culture na Androida — pobierz 0 zł', href: playUrl, ext: true, cc: true },
-      { id: 'cclite', b: 'PWA · 0 ZŁ', t: en ? 'CC Lite — fast web & mobile companion (cclite.pl)' : 'CC Lite — lekka aplikacja webowa i PWA na każdy telefon', href: 'https://cclite.pl/', ext: true },
+      { id: 'cclite', b: 'PWA · 0 ZŁ', t: en ? 'CC Lite — fast web & mobile companion (cclite.pl)' : 'CC Lite — lekka aplikacja webowa i PWA na każdy telefon', href: 'https://polskieradio.cc/cclite/', ext: true },
       { id: 'dzj', b: en ? 'DAILY STUDY' : 'ROZWAŻANIE', t: en ? 'Dobrze, że jesteś — morning inspiration & Scripture' : 'Dobrze, że jesteś — poranne rozważania i cytaty dnia', href: 'https://christian-culture.web.app/', ext: true },
       { id: 'lumina', b: 'LUMI MESS', t: en ? 'LUMINA portal & community prayer rooms' : 'Portal LUMINA i pokoje rozmów LUMI Messenger', href: '/mess' },
       { id: 'bible', b: 'MOJABIBLIA', t: en ? 'Interlinear Bible UBG with Hebrew/Greek codes' : 'MojaBiblia Interlinearna UBG — kody Stronga i porównanie przekładów', href: '/mojabiblia' },

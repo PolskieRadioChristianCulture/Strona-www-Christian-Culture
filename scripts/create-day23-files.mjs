@@ -603,7 +603,7 @@ export function getDay23Html() {
         <a href="/akademia/kurscodzienny" class="hover:text-amber-300 transition min-h-[44px] flex items-center">Kurs Codzienny</a>
         <a href="/lumina" class="hover:text-amber-300 transition min-h-[44px] flex items-center">LUMINA</a>
         <a href="/news" class="hover:text-amber-300 transition min-h-[44px] flex items-center">CCN News</a>
-        <a href="https://cclite.pl" class="hover:text-amber-300 transition min-h-[44px] flex items-center">cclite.pl</a>
+        <a href="https://polskieradio.cc/cclite/" class="hover:text-amber-300 transition min-h-[44px] flex items-center">cclite.pl</a>
       </div>
       <p>© 2026 Christian Culture • polskieradio.cc • Wszelkie materiały bezpłatne dla użytkowników.</p>
       <p>Wsparcie misji: <a href="https://patronite.pl/osobowoscplus" class="text-amber-500 hover:text-amber-300 transition">patronite.pl/osobowoscplus</a></p>

@@ -106,7 +106,7 @@ async function main() {
     platform: 'CC_LITE',
     channelId: 'dobrze-ze-jestes-app',
     remoteId: dzjDocId,
-    publicUrl: 'https://cclite.pl',
+    publicUrl: 'https://polskieradio.cc/cclite/',
     status: 'VERIFIED',
     publishedAt: '2026-09-26T06:00:00.000Z',
     lastVerifiedAt: now,

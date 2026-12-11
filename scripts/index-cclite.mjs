@@ -33,23 +33,23 @@ data.contextGuides.aplikacja = {
     {
       ref: "Mt 28:19-20",
       text: "Idźcie więc i nauczajcie wszystkie narody (...) A oto Ja jestem z wami przez wszystkie dni aż do skończenia świata.",
-      url: "https://cclite.pl"
+      url: "https://polskieradio.cc/cclite/"
     },
     {
       ref: "Kol 3:16",
       text: "Słowo Chrystusa niech mieszka w was obficie ze wszelką mądrością, nauczajcie i napominajcie jedni drugich przez psalmy, hymny i pieśni duchowe.",
-      url: "https://cclite.pl"
+      url: "https://polskieradio.cc/cclite/"
     }
   ],
   shortcuts: [
     {
       title: "cclite.pl — Aplikacja Webowa PWA (Uruchom)",
-      url: "https://cclite.pl",
+      url: "https://polskieradio.cc/cclite/",
       icon: "📱"
     },
     {
       title: "Ściana Modlitwy w cclite.pl",
-      url: "https://cclite.pl",
+      url: "https://polskieradio.cc/cclite/",
       icon: "🙏"
     },
     {
@@ -78,23 +78,23 @@ data.contextGuides.cclite = {
     {
       ref: "Ps 119:105",
       text: "Twoje słowo jest pochodnią dla moich nóg i światłością na mojej ścieżce.",
-      url: "https://cclite.pl"
+      url: "https://polskieradio.cc/cclite/"
     }
   ],
   shortcuts: [
     {
       title: "Uruchom cclite.pl",
-      url: "https://cclite.pl",
+      url: "https://polskieradio.cc/cclite/",
       icon: "📱"
     },
     {
       title: "Poranne Inspiracje (cclite.pl)",
-      url: "https://cclite.pl",
+      url: "https://polskieradio.cc/cclite/",
       icon: "🌅"
     },
     {
       title: "Ściana Modlitwy (cclite.pl)",
-      url: "https://cclite.pl",
+      url: "https://polskieradio.cc/cclite/",
       icon: "🙏"
     }
   ]
@@ -104,7 +104,7 @@ const ccliteItems = [
   {
     title: "cclite.pl — Oficjalna Aplikacja Webowa Ekosystemu Christian Culture (PWA)",
     category: "Narzędzia i misja",
-    url: "https://cclite.pl",
+    url: "https://polskieradio.cc/cclite/",
     description: "Uniwersalna, lekka progresywna aplikacja internetowa (PWA) całego ekosystemu Christian Culture. Działa natychmiast na smartfonach (Android, iOS) i komputerach bez pobierania z Google Play/App Store. Radio 24/7, rozważania biblijne, ściana modlitwy, czytelnia Pisma Świętego, asystent Miriam AI i alerty na żywo.",
     tags: [
       "cclite",
@@ -129,7 +129,7 @@ const ccliteItems = [
   {
     title: "cclite.pl — Codzienne Rozważania i Inspiracje Biblijne („Dobrze, że jesteś”)",
     category: "Biblia i formacja",
-    url: "https://cclite.pl",
+    url: "https://polskieradio.cc/cclite/",
     description: "Dostęp do porannych i wieczornych inspiracji oraz codziennych rozważań biblijnych z cyklu „Dobrze, że jesteś” (dawniej Cuda Każdego Dnia). Zintegrowany z centralną bazą ekosystemu Mission Control (mcDb), lektorem TTS, wersetem dnia i modlitwą.",
     tags: [
       "cclite rozważania",
@@ -147,7 +147,7 @@ const ccliteItems = [
   {
     title: "cclite.pl — Ściana Modlitwy & Zgłaszanie Intencji Modlitewnych",
     category: "Społeczność & Relacje",
-    url: "https://cclite.pl",
+    url: "https://polskieradio.cc/cclite/",
     description: "Wspólnotowy moduł modlitewny w cclite.pl połączony z bazą modlitewną ekosystemu polskieradio.cc/modlitwa i Mission Control. Zgłaszaj własne prośby modlitewne, módl się za braci i siostry oraz klikaj przycisk „Módl się”.",
     tags: [
       "cclite modlitwa",
@@ -164,7 +164,7 @@ const ccliteItems = [
   {
     title: "cclite.pl — Radio Christian Culture & Tryb Samochodowy (Car Mode)",
     category: "Radio & Live",
-    url: "https://cclite.pl",
+    url: "https://polskieradio.cc/cclite/",
     description: "Mobilny odtwarzacz strumieniowy Radia Christian Culture w aplikacji cclite.pl z dedykowanym poziomym trybem samochodowym (Car Mode): powiększone przyciski min. 44px, wysoki kontrast, wygaszacz ekranu i bezpieczna obsługa podczas jazdy.",
     tags: [
       "cclite radio",
@@ -181,7 +181,7 @@ const ccliteItems = [
   {
     title: "cclite.pl — Czytelnia Biblijna & Wyszukiwarka Wersetów",
     category: "Biblia i formacja",
-    url: "https://cclite.pl",
+    url: "https://polskieradio.cc/cclite/",
     description: "Wbudowana w cclite.pl wyszukiwarka wersetów Pisma Świętego, czytnik całych rozdziałów biblijnych, wersety dnia oraz plany czytania Biblii online na telefonie i komputerze.",
     tags: [
       "cclite biblia",
@@ -197,7 +197,7 @@ const ccliteItems = [
   {
     title: "cclite.pl — Szkoła Biblijna i Formacja Chrześcijańska",
     category: "Biblia i formacja",
-    url: "https://cclite.pl",
+    url: "https://polskieradio.cc/cclite/",
     description: "Dostęp do multimedialnych lekcji biblijnych, studium Pisma Świętego i materiałów formacyjnych w dedykowanym panelu Szkoły Biblijnej w aplikacji cclite.pl.",
     tags: [
       "cclite szkoła biblijna",
@@ -212,7 +212,7 @@ const ccliteItems = [
   {
     title: "cclite.pl — Asystent Wiary Miriam AI & Czat Biblijny",
     category: "Narzędzia i misja",
-    url: "https://cclite.pl",
+    url: "https://polskieradio.cc/cclite/",
     description: "Chrześcijański asystent AI i asystent głosowy Miriam w cclite.pl. Zadawaj pytania o wersety, wiarę, teologię biblijną i etykę chrześcijańską oparte na czystym Słowie Bożym.",
     tags: [
       "miriam ai cclite",
@@ -228,7 +228,7 @@ const ccliteItems = [
   {
     title: "cclite.pl — Studio Wyobraźni & Kreator Pieśni (Song Creator)",
     category: "Media i treści",
-    url: "https://cclite.pl",
+    url: "https://polskieradio.cc/cclite/",
     description: "Kreatywne moduły Imagination Studio oraz Song Creator w cclite.pl: twórz chrześcijańskie pieśni uwielbienia, teksty psalmów i aranżacje muzyczne ku chwale Bożej.",
     tags: [
       "cclite piosenki",
@@ -243,7 +243,7 @@ const ccliteItems = [
   {
     title: "cclite.pl — Pasek Emisyjny & Ticker Alertowy Na Żywo (TopNewsTicker)",
     category: "Radio & Live",
-    url: "https://cclite.pl",
+    url: "https://polskieradio.cc/cclite/",
     description: "Dynamiczny pasek informacyjny w cclite.pl zsynchronizowany z sygnałem LIVE i alertami emisyjnymi ekosystemu Christian Culture z natychmiastowym wyświetlaniem komunikatów specjalnych.",
     tags: [
       "cclite news ticker",
@@ -258,7 +258,7 @@ const ccliteItems = [
   {
     title: "cclite.pl — Mecenat Ewangelizacyjny & Darowizna Wdowi Grosz",
     category: "Narzędzia i misja",
-    url: "https://cclite.pl",
+    url: "https://polskieradio.cc/cclite/",
     description: "Bezpieczny moduł darowizn i mecenatu ewangelizacyjnego „Wdowi Grosz” w aplikacji cclite.pl. Wspieraj bezpłatne narzędzia biblijne, radio bez reklam i misję ewangelizacyjną Christian Culture.",
     tags: [
       "wdowi grosz cclite",
@@ -273,7 +273,7 @@ const ccliteItems = [
   {
     title: "cclite.pl — Żywa Mapa Ekosystemu CC & Katalog Zasobów",
     category: "Narzędzia i misja",
-    url: "https://cclite.pl",
+    url: "https://polskieradio.cc/cclite/",
     description: "Interaktywny przewodnik po wszystkich serwisach ekosystemu Christian Culture: radiu, telewizji CCTV24, portalu społecznościowym LUMINA, portalach wiedzy CCN News i akademii.",
     tags: [
       "cclite mapa",
@@ -287,7 +287,7 @@ const ccliteItems = [
   {
     title: "cclite.pl — Telewizja CCTV24 Live & Transmisje Modlitewne",
     category: "Radio & Live",
-    url: "https://cclite.pl",
+    url: "https://polskieradio.cc/cclite/",
     description: "Transmisje wideo na żywo, studio CCTV24, nabożeństwa i czuwania modlitewne dostępne bezpośrednio z poziomu aplikacji internetowej cclite.pl.",
     tags: [
       "cctv24 cclite",

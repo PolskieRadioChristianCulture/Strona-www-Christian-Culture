@@ -71,7 +71,7 @@ export const DailyDetail: React.FC<DailyDetailProps> = ({
         await navigator.share({
           title: 'Werset Dnia - Christian Culture',
           text: fullContent,
-          url: 'https://cclite.pl'
+          url: 'https://polskieradio.cc/cclite/'
         });
       } catch (err) {
         console.debug("Share cancelled");

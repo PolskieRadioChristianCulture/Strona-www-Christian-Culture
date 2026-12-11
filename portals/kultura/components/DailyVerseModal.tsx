@@ -29,7 +29,7 @@ export const DailyVerseModal: React.FC<DailyVerseModalProps> = ({
         await navigator.share({
           title: 'Werset Dnia - Christian Culture',
           text: shareText,
-          url: 'https://cclite.pl'
+          url: 'https://polskieradio.cc/cclite/'
         });
       } catch (err) {
         console.debug("Share cancelled or failed", err);

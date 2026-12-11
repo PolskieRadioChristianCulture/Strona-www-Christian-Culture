@@ -243,7 +243,7 @@ async function run() {
         platform: 'CC_LITE',
         channelId: 'aplikacja_dobrze_ze_jestes',
         remoteId: 'ref_day26_2026-09-26',
-        publicUrl: 'https://cclite.pl',
+        publicUrl: 'https://polskieradio.cc/cclite/',
         status: 'VERIFIED',
         publishedAt: '2026-09-26T06:00:00Z',
         lastVerifiedAt: new Date().toISOString(),

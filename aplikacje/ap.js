@@ -90,7 +90,7 @@
   var copyHubBtn = $('copyHubBtn');
   if (copyHubBtn) {
     copyHubBtn.addEventListener('click', function () {
-      var url = copyHubBtn.getAttribute('data-copy') || 'https://cclite.pl/';
+      var url = copyHubBtn.getAttribute('data-copy') || 'https://polskieradio.cc/cclite/';
       if (navigator.clipboard) {
         navigator.clipboard.writeText(url).then(function () {
           say(copyHubBtn.getAttribute('data-done') || url);

@@ -99,7 +99,7 @@ export const ANALYTICS_MC_SNAPSHOT = {
       propertyId: '526422549',
       accountId: '385962006',
       name: 'Biblia Audio CC (Konto GA4: 385962006)',
-      measurementId: 'G-K8PKXF3KSM (defaultUri: https://biblia.cclite.pl, zastąpiony przez G-Y4EFTVBPE3)',
+      measurementId: 'G-K8PKXF3KSM (defaultUri: https://polskieradio.cc/mojabiblia, zastąpiony przez G-Y4EFTVBPE3)',
       streamId: '13684646910',
       gcpProject: 'lumina-cc (413985877183) — Admin & Data API ACTIVE (200 OK)',
       domains: ['biblia.cclite.pl', 'polskieradio.cc/biblia-audio (obecnie pod G-Y4EFTVBPE3)'],

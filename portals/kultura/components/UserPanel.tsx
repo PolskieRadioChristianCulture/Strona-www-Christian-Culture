@@ -99,7 +99,7 @@ export const UserPanel: React.FC<UserPanelProps> = ({
       : `I'm using Christian Culture 2026 biblical organizer. Helps my daily sanctification. Install at https://cclite.pl. — ${userPersona.name}`;
 
     try {
-      if (navigator.share) await navigator.share({ title: 'Christian Culture 2026', text: msg, url: 'https://cclite.pl' });
+      if (navigator.share) await navigator.share({ title: 'Christian Culture 2026', text: msg, url: 'https://polskieradio.cc/cclite/' });
       else await navigator.clipboard.writeText(msg);
       addToast(appLanguage === 'pl' ? "Zaproszenie gotowe! ✨" : "Invitation ready! ✨", "success");
     } catch (err) {

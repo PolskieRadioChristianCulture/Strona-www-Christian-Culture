@@ -58,7 +58,7 @@ export async function runCcInside() {
     sources: [
       "https://polskieradio.cc/news/gdy-lek-o-jutro-odbiera-ci-pokoj-5-zasad-cezary-rogowski",
       "https://polskieradio.cc/akademia#kurscodzienny",
-      "https://cclite.pl"
+      "https://polskieradio.cc/cclite/"
     ],
     published_at: timestamp,
     updated_at: timestamp,

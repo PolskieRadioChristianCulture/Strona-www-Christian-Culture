@@ -8125,7 +8125,7 @@ export const INITIAL_ARTICLES: Article[] = [
     },
     {
       "label": "CC Lite",
-      "url": "https://www.cclite.pl"
+      "url": "https://polskieradio.cc/cclite/"
     },
     {
       "label": "Grupa WhatsApp CCN / CC",

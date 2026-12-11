@@ -121,7 +121,7 @@ export const RadioModePlayer: React.FC<RadioModePlayerProps> = ({
     }
     fullContent += `\n\nChristian Culture | cclite.pl`;
     try { await navigator.clipboard.writeText(fullContent); } catch (err) {}
-    if (navigator.share) { try { await navigator.share({ title: 'Werset Dnia - Christian Culture', text: fullContent, url: 'https://cclite.pl' }); } catch (err) {} }
+    if (navigator.share) { try { await navigator.share({ title: 'Werset Dnia - Christian Culture', text: fullContent, url: 'https://polskieradio.cc/cclite/' }); } catch (err) {} }
   }, [dailyVerse, appLanguage]);
 
   const handlePressStart = useCallback(() => {
