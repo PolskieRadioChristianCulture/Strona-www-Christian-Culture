@@ -1968,6 +1968,17 @@ export default {
       canonicalTarget.hostname = 'polskieradio.cc';
       return Response.redirect(canonicalTarget.toString(), 301);
     }
+
+    // Aliasy Biblia Christian Culture: /CzytamBiblię (wszystkie warianty wielkości liter, bez znaków PL i z ukośnikiem) -> 301 /biblia-christian-culture/
+    let decodedBccAlias = url.pathname.replace(/\/$/, '').toLowerCase();
+    try {
+      decodedBccAlias = decodeURIComponent(url.pathname).replace(/\/$/, '').toLowerCase();
+    } catch (e) {}
+    if (['/czytambiblię', '/czytambiblie', '/czytam-biblię', '/czytam-biblie'].includes(decodedBccAlias)) {
+      const bccTarget = new URL(request.url);
+      bccTarget.pathname = '/biblia-christian-culture/';
+      return Response.redirect(bccTarget.toString(), 301);
+    }
     // Owner-approved THE JOURNAL landing and campaign aliases. /nastolatki remains reserved.
     // Advanced-mode Functions must handle redirects themselves rather than relying on _redirects.
     const journalPath = url.pathname.toLowerCase().replace(/\/$/, '');
