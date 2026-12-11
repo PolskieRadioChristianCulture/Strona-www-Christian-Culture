@@ -6830,13 +6830,17 @@
     const btn = 'min-height:44px;min-width:44px;padding:10px 14px;border-radius:999px;font:600 0.8rem/1.2 inherit;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;';
     return `
       <div class="cc-wzn-card-wrap" style="margin-top:10px;">
-        <div class="cc-wzn-card" role="img" aria-label="Grafika Wiadomość z Nieba: „${vEsc}” — ${rEsc}"
+        <div class="cc-wzn-card"
           style="position:relative;width:100%;max-width:340px;aspect-ratio:1/1;border-radius:14px;overflow:hidden;container-type:inline-size;background:#000 url('${WZN_TEMPLATE}') center/cover no-repeat;box-shadow:0 8px 24px rgba(0,0,0,.5);">
-          <div style="position:absolute;left:45%;right:5%;top:23%;bottom:17%;display:flex;flex-direction:column;justify-content:center;gap:2cqw;text-align:left;">
+          <div aria-hidden="true" style="position:absolute;left:45%;right:5%;top:23%;bottom:17%;display:flex;flex-direction:column;justify-content:center;gap:2cqw;text-align:left;">
             <span class="cc-wzn-eyebrow" style="font:600 2.1cqw/1.2 'Cinzel',Georgia,serif;letter-spacing:.2em;text-transform:uppercase;color:#ff3b3b;">Masz nową wiadomość</span>
             <p class="cc-wzn-verse" style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:600;font-size:${size}cqw;line-height:1.28;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.85);">„${vEsc}”</p>
             <span class="cc-wzn-ref" style="font:600 2.6cqw/1.3 'Cinzel',Georgia,serif;color:#d9d9de;">${rEsc}<small class="cc-wzn-version" style="display:block;margin-top:.5cqw;font:500 1.8cqw/1.3 system-ui,sans-serif;color:#9a9aa3;">Biblia UBG-2025</small></span>
           </div>
+          <button type="button" class="cc-wzn-zoom" aria-haspopup="dialog"
+            aria-label="Powiększ grafikę Wiadomość z Nieba: „${vEsc}” — ${rEsc}"
+            onclick="event.stopPropagation(); window.wznChatPreview(this)"
+            style="position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;border-radius:inherit;background:transparent;cursor:zoom-in;outline-offset:-4px;"></button>
         </div>
         <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;">
           <button type="button" class="cc-wzn-btn-download" onclick="window.wznChatDownload(this)" data-wzn-verse="${vEsc}" data-wzn-ref="${rEsc}" data-wzn-date="${dEsc}" data-wzn-url="${uEsc}"
@@ -6915,6 +6919,38 @@
     const fb = box && box.querySelector('.cc-wzn-feedback');
     if (fb) fb.textContent = msg;
   }
+  window.wznChatPreview = function(btn) {
+    const card = btn.closest('.cc-wzn-card');
+    if (!card || document.querySelector('.cc-wzn-preview[open]')) return;
+
+    const dialog = document.createElement('dialog');
+    dialog.className = 'cc-wzn-preview';
+    dialog.setAttribute('aria-label', 'Podgląd grafiki Wiadomość z Nieba');
+    dialog.style.cssText = 'position:fixed;inset:0;margin:auto;padding:12px;border:0;border-radius:16px;background:#101117;color:#fff;max-width:100%;max-height:100%;box-sizing:border-box;';
+
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.textContent = 'Zamknij podgląd';
+    close.style.cssText = 'display:block;margin:0 0 8px auto;min-height:44px;padding:0 12px;border:1px solid #bac1d1;border-radius:10px;background:#212532;color:#fff;cursor:pointer;';
+    close.addEventListener('click', () => dialog.close());
+
+    const preview = card.cloneNode(true);
+    preview.querySelector('.cc-wzn-zoom').remove();
+    preview.setAttribute('role', 'img');
+    preview.setAttribute('aria-label', btn.getAttribute('aria-label').replace('Powiększ grafikę', 'Grafika'));
+    preview.style.width = 'min(1080px, calc(100vw - 24px), calc(100dvh - 80px))';
+    preview.style.maxWidth = 'none';
+    dialog.append(close, preview);
+    dialog.addEventListener('keydown', event => { if (event.key === 'Escape') event.stopPropagation(); });
+    dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
+    dialog.addEventListener('close', () => {
+      dialog.remove();
+      if (btn.isConnected) btn.focus({ preventScroll: true });
+    }, { once: true });
+    document.body.append(dialog);
+    dialog.showModal();
+    close.focus();
+  };
   window.wznChatDownload = async function(btn) {
     const d = btn.dataset;
     wznFeedback(btn, 'Przygotowuję grafikę…');
