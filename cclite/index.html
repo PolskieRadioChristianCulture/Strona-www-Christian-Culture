@@ -12,14 +12,14 @@
           'https://www.gstatic.com/cv/js/sender/v1/cast_sender.js?loadCastFramework=1',
           'https://cdn.jsdelivr.net/npm/hls.js@1.7.3/dist/hls.min.js'
         ];
-        
+
         scripts.forEach(src => {
             const script = document.createElement('script');
             script.src = src;
             script.async = true;
             document.body.appendChild(script);
         });
-        
+
         // Handle GTAG specifically
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
@@ -43,11 +43,11 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="Christian Culture Radio">
     <link rel="manifest" href="/cclite/manifest.json">
-    
+
     <meta name="keywords" content="Christian Culture, Radio, Biblia Audio, Wiara, Chrześcijaństwo, Modlitwa, Miriam CC, Joshua System">
     <meta name="author" content="Christian Culture">
     <meta name="robots" content="index, follow">
-    
+
     <!-- Open Graph / Premium Link Preview -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Christian Culture">
@@ -58,7 +58,7 @@
     <meta property="og:image" content="https://polskieradio.cc/cclite/android-chrome-512x512.png">
     <meta property="og:image:width" content="512">
     <meta property="og:image:height" content="512">
-    
+
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://polskieradio.cc/cclite/">
@@ -69,26 +69,23 @@
     <meta name="msapplication-TileColor" content="#C5A059">
     <meta name="msapplication-TileImage" content="/cclite/android-chrome-192x192.png?v=6">
     <meta name="msapplication-tap-highlight" content="no">
-    
+
 
     <script>
       window.OneSignalDeferred = window.OneSignalDeferred || [];
-      
-      // Prevent OneSignal from throwing "Can only be used on: cclite.pl" on preview domains
+
+      // Register Web Push only on the canonical CC Lite origin.
       const hostname = window.location.hostname;
-      const isOneSignalAllowed = 
-        hostname === 'cclite.pl' || 
-        hostname === 'www.cclite.pl' || 
-        hostname === 'localhost' || 
-        hostname === '127.0.0.1';
+      const isOneSignalAllowed =
+        hostname === 'polskieradio.cc';
 
       if (isOneSignalAllowed) {
         OneSignalDeferred.push(async function(OneSignal) {
           await OneSignal.init({
             appId: "c68fe286-4c70-43b0-ba5a-1e4d195b09c6",
             safari_web_id: "web.onesignal.auto.5f176c09-6482-49c9-87ea-0c57aa3981a0",
-            serviceWorkerParam: { scope: '/push/onesignal/' },
-            serviceWorkerPath: 'OneSignalSDKWorker.js',
+            serviceWorkerParam: { scope: '/cclite/push/onesignal/' },
+            serviceWorkerPath: '/cclite/push/onesignal/OneSignalSDKWorker.js',
             notifyButton: {
               enable: true,
               position: 'bottom-left',
@@ -111,11 +108,11 @@
         console.warn('[OneSignal] Initialization skipped: domain not authorized (' + hostname + ').');
       }
     </script>
-    
+
 
     <title>Christian Culture RADIO</title>
     <meta name="description" content="Christian Culture RADIO - Ekskluzywne Radio HI-RES, Planer Biblijny i Asystent Miriam CC v4.8.200." />
-    
+
 
     <!-- Icon Integrity Audit - Christian Culture -->
     <link rel="apple-touch-icon" sizes="180x180" href="/cclite/apple-touch-icon.png?v=6">
@@ -140,7 +137,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-    
+
 
 
     <style>
@@ -160,10 +157,10 @@
       .dim-verse { opacity: 0.1; transform: scale(0.5); transform-origin: center top; transition: all 0.7s cubic-bezier(0.22, 1, 0.36, 1); pointer-events: none; }
       .glowing-gold-border { border-color: var(--color-gold) !important; box-shadow: 0 0 30px rgba(192, 199, 208, 0.6), inset 0 0 20px rgba(192, 199, 208, 0.3); animation: glowing-border-pulse 1.5s infinite alternate; }
       @keyframes glowing-border-pulse { from { box-shadow: 0 0 10px rgba(192, 199, 208, 0.3), inset 0 0 5px rgba(192, 199, 208, 0.1); } to { box-shadow: 0 0 30px rgba(192, 199, 208, 0.8), inset 0 0 15px rgba(192, 199, 208, 0.4); } }
-      
-      @keyframes slide-down-full { 
-        from { transform: translateY(-100%); opacity: 0; } 
-        to { transform: translateY(0); opacity: 1; } 
+
+      @keyframes slide-down-full {
+        from { transform: translateY(-100%); opacity: 0; }
+        to { transform: translateY(0); opacity: 1; }
       }
       .animate-slide-down-full { animation: slide-down-full 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
 
@@ -172,11 +169,11 @@
 
       .no-scrollbar::-webkit-scrollbar { display: none; }
       .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-      
+
       .scrollbar-gold::-webkit-scrollbar { width: 4px; }
       .scrollbar-gold::-webkit-scrollbar-track { background: rgba(0,0,0,0.1); }
       .scrollbar-gold::-webkit-scrollbar-thumb { background: var(--color-gold); border-radius: 10px; opacity: 0.3; }
-    </style>
+    </style>
   <script type="module" crossorigin src="/cclite/assets/index-A3-_vYb4.js"></script>
   <link rel="modulepreload" crossorigin href="/cclite/assets/vendor_react-WHfpAUCB.js">
   <link rel="modulepreload" crossorigin href="/cclite/assets/vendor_motion-BBlTfiV1.js">
@@ -276,11 +273,11 @@
       // Silent Auto-Recovery on Chunk Load Error
       window.addEventListener('error', function(e) {
         var msg = e && e.message ? String(e.message) : '';
-        if (msg.includes('Failed to fetch dynamically imported module') || 
-            msg.includes('Loading chunk') || 
+        if (msg.includes('Failed to fetch dynamically imported module') ||
+            msg.includes('Loading chunk') ||
             msg.includes('Importing a module script failed') ||
             msg.includes('dynamically imported module')) {
-          
+
           console.warn('[PWA] Wykryto błąd ładowania nowego modułu:', msg);
           e.preventDefault();
 
@@ -313,8 +310,8 @@
 
         window.onerror = function(message, source, lineno, colno, error) {
           const msg = typeof message === 'string' ? message : '';
-          const isBenign = 
-            msg.includes('Can only be used on') || 
+          const isBenign =
+            msg.includes('Can only be used on') ||
             msg.includes('Script error') ||
             msg.includes('WebSocket') ||
             msg.includes('vite') ||
@@ -336,8 +333,8 @@
         };
         window.addEventListener('unhandledrejection', function(event) {
           const reasonStr = event.reason ? String(event.reason) : '';
-          const isBenign = 
-            reasonStr.includes('Can only be used on') || 
+          const isBenign =
+            reasonStr.includes('Can only be used on') ||
             reasonStr.includes('Script error') ||
             reasonStr.includes('WebSocket') ||
             reasonStr.includes('vite') ||
@@ -366,11 +363,11 @@
             });
           }
         };
-        
+
         window.handleCredentialResponse = (response, isManagementCenter = false) => {
           const event = new CustomEvent('google-credential-response', { detail: { response, isManagementCenter } });
           window.dispatchEvent(event);
         };
-    </script>
+    </script>
   </body>
 </html>
