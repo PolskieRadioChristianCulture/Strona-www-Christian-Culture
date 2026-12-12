@@ -94,6 +94,20 @@ function toolsForQuotes(q,id,today){
  inputs.innerHTML='<button id="own">'+t('Wgraj własne tło','Choose your photo')+'</button><input hidden type="file" multiple accept="image/jpeg,image/png,image/webp"><select aria-label="'+t('Tło','Background')+'"><option>'+t('Złoty świt','Golden dawn')+'</option><option>'+t('Błękit','Sky')+'</option><option>'+t('Szałwia','Sage')+'</option></select><select aria-label="'+t('Format','Format')+'"><option>16:9</option><option>1:1</option><option>9:16</option></select><small>'+t('Zdjęcia zostają na urządzeniu • JPG, PNG, WebP • do 12 MB każde','Photos stay on your device • JPG, PNG, WebP • up to 12 MB each')+'</small>'
  box.insertBefore(inputs,c)
  const [theme,ratio]=inputs.querySelectorAll('select'),picker=inputs.querySelector('input')
+ const labels=t('Modlitwa|Na ławce|Dolina|Szlak|Poranek|Las|Rodzina|Oliwka|Zimowy poranek|Zimowa cisza|Góry|Zimowy las','Prayer|Bench|Valley|Trail|Morning|Forest|Family|Olive tree|Winter morning|Winter quiet|Mountains|Winter forest').split('|')
+ const gallery=document.createElement('div')
+ gallery.className='templates'
+ inputs.before(gallery)
+ gallery.before(Object.assign(document.createElement('strong'),{textContent:t('Wybierz szablon','Choose a template')+' · '+labels.length}))
+ labels.forEach((label,i)=>{
+ theme.add(new Option(label))
+ const b=document.createElement('button')
+ b.innerHTML='<img alt="" src="/cytaty/templates/'+i+'-240.webp"><span>'+label+'</span>'
+ b.onclick=()=>{theme.selectedIndex=i+3;draw()}
+ gallery.append(b)
+ })
+ const offset=theme.length
+ theme.selectedIndex=3+({white:0,moody:8,muller:5,spurgeon:7,murray:2,taylor:3,'taylor-effort':11}[x[0]]??0)
  let files=[],version=0
  $('own').onclick=()=>picker.click()
  picker.onchange=()=>{
@@ -103,26 +117,27 @@ function toolsForQuotes(q,id,today){
  if(selected.length>12||selected.some(f=>!/^image\/(jpeg|png|webp)$/.test(f.type)||f.size>12*1024*1024)){
  box.lastChild.textContent=t('Wybierz do 12 zdjęć JPG, PNG lub WebP po maks. 12 MB.','Choose up to 12 JPG, PNG or WebP images, 12 MB each.');return}
  files=selected
- theme.length=3
+ theme.length=offset
  files.forEach((f,i)=>theme.add(new Option(t('Moje zdjęcie ','My photo ')+(i+1))))
- theme.selectedIndex=3;draw()
+ theme.selectedIndex=offset;draw()
  }
  theme.onchange=ratio.onchange=draw
  draw()
  async function draw(){
  const rev=++version,idx=theme.selectedIndex,fmt=ratio.selectedIndex
+ Array.from(gallery.children).forEach((b,i)=>b.setAttribute('aria-pressed',String(i===idx-3)))
  box.lastChild.textContent=''
  if(a.href)URL.revokeObjectURL(a.href)
  a.removeAttribute('href');a.removeAttribute('download');a.hidden=share.hidden=true
  const w=c.width=fmt?1080:1600,h=c.height=[900,1080,1920][fmt]
  let img
  if(idx>=3){
- const src=URL.createObjectURL(files[idx-3])
+ const src=idx<offset?'/cytaty/templates/'+(idx-3)+'-1600.webp':URL.createObjectURL(files[idx-offset])
  try{
  img=new Image();img.src=src;await img.decode()
  if(img.naturalWidth*img.naturalHeight>32000000)throw Error()
  }catch{if(rev===version){theme.selectedIndex=0;draw();box.lastChild.textContent=t('Nie można odczytać zdjęcia. Spróbuj mniejszego pliku.','Cannot read image. Try a smaller file.')}return}
- finally{URL.revokeObjectURL(src)}
+ finally{if(idx>=offset)URL.revokeObjectURL(src)}
  }
  if(!box.open||rev!==version)return
  if(img){
