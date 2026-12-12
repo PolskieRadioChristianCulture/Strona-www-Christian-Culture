@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Media Bliżej Boga • Dla Ciebie | Christian Culture</title>
+<meta name="description" content="Słowo na dziś, Radio Christian Culture i dwa sposoby czytania Biblii. Wybierz chwilę dla siebie każdego dnia.">
+<link rel="canonical" href="https://polskieradio.cc/dlaCiebie">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#fffaf0;background:#101b22;font:16px/1.5 system-ui}
+body:before{content:'';position:fixed;inset:0;z-index:-1;background:linear-gradient(90deg,#06131fe8,transparent 95%),linear-gradient(0deg,#08141dfc,transparent 68%),url('/images/homepage/bg-dzj-mountains.png') center/cover}
+main{width:min(1200px,91%);margin:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:24px 0 36px;gap:50px}
+header,nav,.bar,.actions,a,button{display:flex;align-items:center;gap:12px}
+header,.bar{justify-content:space-between}
+a,button{font:600 15px system-ui;color:inherit;text-decoration:none;cursor:pointer;min-height:46px;justify-content:center;border-radius:32px;padding:0 20px;border:1px solid #ffffff50;background:#10192270;transition:background .2s}
+a:hover,button:hover,button[aria-pressed=true]{background:#ffffff28}
+:focus-visible{outline:3px solid #ffdc94;outline-offset:3px}
+.brand{padding:0;border:none;background:none;letter-spacing:2px;font-size:13px}
+img{border-radius:50%}
+small,time{color:#ffdc94;letter-spacing:2px;text-transform:uppercase;font:bold 12px system-ui}
+h1,h2,blockquote{font:normal clamp(64px,8.4vw,129px)/.98 Georgia;letter-spacing:-.05em;margin:24px 0}
+i{color:#ffe0a2}
+p{font-size:clamp(17px,2vw,22px);color:#edece7}
+.actions{flex-wrap:wrap;margin-top:30px}
+.actions>*{min-height:56px;backdrop-filter:blur(12px)}
+.primary{background:#ff7a00;border:0;color:white;text-shadow:0 1px 3px #743000}
+.primary:hover{background:#ff8c33}.primary:active{background:#e66a00}
+svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+#week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:18px}
+#week button{border-radius:18px;flex-direction:column;padding:12px 0;gap:3px;font-size:13px}
+#week b{font:26px Georgia}
+#week [aria-pressed=true]{background:#ffe1a8;color:#17212a}
+footer{padding-top:20px;border-top:1px solid #ffffff45}
+dialog{background:#12232e;color:inherit;border:1px solid #ffe1a84a;border-radius:26px;width:min(560px,94%);padding:30px;max-height:90svh}
+dialog::backdrop{background:#030d16af;backdrop-filter:blur(9px)}
+dialog a,dialog button{margin-top:12px}
+.close,#menu{width:46px;padding:0;font-size:26px}
+.close{float:right;margin:0}
+h2{font-size:38px}
+blockquote{font-size:clamp(23px,4vw,32px);line-height:1.36;letter-spacing:-.015em}
+#panel{margin:0;height:100dvh;max-height:100dvh;width:min(350px,95vw);border-radius:0 24px 24px 0}
+#status{display:block;margin-top:12px;color:#ffe1a8}
+#status:empty{display:none}
+@media(max-width:680px){
+main{gap:34px;padding:16px 0 24px}
+nav a,.brand{display:none}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:20px}
+.actions>*{padding:0 6px;font-size:14px;gap:6px}
+.primary{grid-column:span 2}
+#week{gap:3px}#week button{border-radius:12px;font-size:11px}#week b{font-size:21px}
+h1{font-size:clamp(50px,14vw,80px)}time,small{font-size:10px;letter-spacing:1px}
+body:before{background-position:62% center}
+}
+@media(prefers-reduced-motion:no-preference){section,dialog[open]{animation:enter .55s ease-out}@keyframes enter{from{opacity:0;transform:translateY(12px)}}}
+</style>
+<main>
+<header><nav><button id="menu" aria-label="Otwórz menu" data-open="panel">+</button><a class="brand" href="/"><img src="/dlugi/assets/cc-logo.webp" width="46" height="46" alt="">CHRISTIAN CULTURE</a></nav><nav><a href="/wyszukiwarka/">Szukaj</a><a href="/wspieramto">Wspieram to</a></nav></header>
+<section>
+<time id="today"></time>
+<h1>Media<br><i>Bliżej Boga</i></h1>
+<p>Zacznij dzień od tego, co dla Ciebie ważne.</p>
+<div class="actions">
+<button class="primary" id="word">Otwórz Słowo na dziś <span aria-hidden="true">↗</span></button>
+<button id="radio"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 4L20 12 6 20Z"/></svg><span>Włącz radio</span></button>
+<button data-open="bible"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21"/></svg>Czytaj Biblię</button>
+</div><audio id="audio" preload="none"></audio><output id="status"></output>
+</section>
+<footer><div class="bar"><small>Ostatnie 7 dni</small><span>Wybierz dzień ↓</span></div><div id="week"></div></footer>
+</main>
+<dialog id="panel" aria-labelledby="navtitle"><button class="close" aria-label="Zamknij">×</button><h2 id="navtitle">Dla Ciebie</h2>
+<a href="/">Christian Culture</a><a href="/wyszukiwarka/">Wyszukiwarka</a><a href="/biblia-audio/">Biblia Audio</a><a href="/lumina">LUMINA</a><a href="/mess">LUMI MESS</a><a href="/wspieramto">Wspieram to</a></dialog>
+<dialog id="bible" aria-labelledby="readtitle"><button class="close" aria-label="Zamknij">×</button><h2 id="readtitle">Czytaj Biblię</h2><a href="/biblia-christian-culture/">Biblia Christian Culture ↗</a><a href="/sba/">Scrolluj Biblię ↗</a></dialog>
+<dialog id="verse" aria-labelledby="ref"><button class="close" aria-label="Zamknij">×</button><small id="date"></small><h2 id="ref"></h2><blockquote id="text"></blockquote><div id="credit"></div><button data-open="bible">Czytaj Biblię →</button></dialog>
+<script>
+const el=id=>document.getElementById(id)
+document.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>el(b.dataset.open).showModal())
+document.querySelectorAll('.close').forEach(b=>b.onclick=()=>b.parentElement.close())
+const fmt=d=>d.toLocaleDateString('pl-PL',{weekday:'long',day:'numeric',month:'long',year:'numeric'})
+let current,source
+function read(d){
+ const n=(Date.UTC(2025,d.getMonth(),d.getDate())-Date.UTC(2025,0,1))/86400000
+ el('date').textContent=fmt(d)
+ el('ref').textContent='Słowo dnia'
+ el('text').textContent='Wczytywanie…'
+ el('credit').textContent=''
+ el('verse').showModal()
+ for(const b of el('week').children)b.setAttribute('aria-pressed',String(b.title===fmt(d)))
+ source??=fetch('/data/werset_dnia_365_ubg.json').then(r=>r.json())
+ source.then(({verses})=>{
+ if(el('date').textContent!==fmt(d))return
+ const v=verses.find(x=>x.day===n+1)
+ el('ref').textContent=v.reference
+ el('text').textContent=v.text
+ el('credit').textContent=[v.translation,v.license].filter(Boolean).join(' • ')
+ }).catch(()=>{source=null;el('text').textContent='Nie udało się pobrać wersetu. Spróbuj ponownie lub otwórz Biblię.'})
+}
+function refresh(){
+ const now=new Date()
+ if(current===fmt(now))return
+ el('today').textContent=current=fmt(now)
+ el('week').replaceChildren()
+ for(let i=6;i>=0;i--){
+ const d=new Date(now.getFullYear(),now.getMonth(),now.getDate()-i,12),b=document.createElement('button')
+ b.title=fmt(d);b.setAttribute('aria-label',b.title)
+ b.innerHTML=(i?d.toLocaleDateString('pl-PL',{weekday:'short'}):'Dziś')+'<b>'+d.getDate()+'</b>'
+ b.setAttribute('aria-pressed',String(!i))
+ b.onclick=()=>read(d);el('week').append(b)
+ }
+}
+refresh();setInterval(refresh,30000);document.addEventListener('visibilitychange',refresh)
+el('word').onclick=()=>read(new Date())
+const audio=el('audio'),radio=el('radio')
+function state(label,message,active){
+ radio.querySelector('span').textContent=label
+ radio.querySelector('path').setAttribute('d',active?'M5 5H19V19H5Z':'M6 4L20 12 6 20Z')
+ el('status').textContent=message
+}
+function stop(message=''){
+ audio.pause();audio.removeAttribute('src');audio.load();state('Włącz radio',message,false)
+}
+audio.onplaying=()=>state('Zatrzymaj','Radio PL • Na żywo',true)
+audio.onwaiting=()=>state('Zatrzymaj','Łączenie…',true)
+audio.onpause=()=>{if(audio.paused&&audio.hasAttribute('src'))stop()}
+audio.onerror=()=>stop('Nie udało się włączyć radia. Spróbuj ponownie.')
+radio.onclick=()=>{
+ if(audio.hasAttribute('src'))return stop()
+ audio.src='https://stream.zeno.fm/vz96pvl3pnktv'
+ state('Anuluj','Łączenie…',true)
+ audio.play().catch(e=>{if(e.name!=='AbortError')audio.onerror()})
+}
+</script></html>
