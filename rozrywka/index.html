@@ -201,8 +201,141 @@
       footer.site a{font-weight:700;text-decoration:none;padding:8px 4px;display:inline-block}
       footer.site a:hover{text-decoration:underline}
     </style>
+    <style>
+      /* ================= PREMIUM: ruch, głębia, efekty ================= */
+      :root{ --grad:linear-gradient(120deg,#f76707,#ffa94d 55%,#e85d04); }
+      body{overflow-x:clip}
+      ::selection{background:var(--orange);color:#fff}
+      #bgFx{position:fixed;inset:0;z-index:0;pointer-events:none}
+      main,footer.site{position:relative;z-index:1}
+
+      /* szkło na paskach */
+      .appbar,nav.games{background:var(--bg);background:color-mix(in srgb, var(--bg) 84%, transparent);
+        backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+      .score{box-shadow:0 4px 14px rgba(232,93,4,.18)}
+      .score.bump{animation:bump .55s ease}
+      @keyframes bump{0%{transform:scale(1)}35%{transform:scale(1.16)}100%{transform:scale(1)}}
+
+      /* nawigacja gier */
+      nav.games button{transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s ease,border-color .18s ease}
+      nav.games button:hover{transform:translateY(-2px);border-color:var(--orange);box-shadow:0 6px 16px rgba(232,93,4,.18)}
+      nav.games button[aria-current="true"]{background:var(--grad);border-color:transparent;color:#fff;box-shadow:0 8px 20px rgba(232,93,4,.35)}
+
+      /* hero: poświata kursora, dryfująca łuna, unoszące się symbole */
+      .hero{position:relative}
+      .hero::before{content:"";position:absolute;inset:-30px 0 auto 0;height:430px;pointer-events:none;
+        background:radial-gradient(430px circle at var(--mx,72%) var(--my,26%),rgba(232,93,4,.17),transparent 65%)}
+      .hero::after{content:"";position:absolute;top:-24px;right:-6px;width:280px;height:280px;border-radius:50%;
+        background:radial-gradient(circle,rgba(255,150,50,.30),transparent 65%);filter:blur(26px);
+        pointer-events:none;animation:orbFloat 11s ease-in-out infinite}
+      @keyframes orbFloat{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-34px,26px) scale(1.12)}}
+      .hero .addr,.hero h1,.hero p.lead,.hero blockquote{position:relative;z-index:1}
+      .hero h1 span{background:var(--grad);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;
+        color:transparent;animation:shineText 5.5s ease-in-out infinite}
+      @keyframes shineText{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+      .hero blockquote{background:color-mix(in srgb, var(--panel2) 80%, transparent);
+        backdrop-filter:blur(6px);box-shadow:var(--shadow)}
+      .float-glyph{position:absolute;z-index:0;pointer-events:none;opacity:.55;font-size:1.9rem;animation:floaty 7s ease-in-out infinite}
+      .g1{top:2px;right:13%}
+      .g2{top:118px;right:1%;font-size:1.5rem;animation-delay:-2.2s}
+      .g3{top:178px;left:-4px;font-size:1.6rem;animation-delay:-4.1s}
+      @media (max-width:640px){.g1{right:3%}.g3{display:none}}
+      @keyframes floaty{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-14px) rotate(5deg)}}
+
+      /* odsłanianie elementów startowych (treść domyślnie widoczna) */
+      .rv-play{animation:rvIn .6s cubic-bezier(.22,.8,.3,1) backwards}
+      @keyframes rvIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+      /* menu gier */
+      .menu-item{position:relative;transition:background .2s ease,transform .25s ease,box-shadow .25s ease}
+      .menu-item:hover{transform:translateX(6px);box-shadow:0 10px 24px rgba(20,16,8,.10)}
+      .menu-item .arr{transition:transform .25s ease,color .25s ease}
+      .menu-item:hover .arr{transform:translateX(5px);color:var(--orange)}
+      .menu-item .num{transition:transform .25s ease}
+      .menu-item:hover .num{transform:scale(1.15) rotate(-4deg)}
+
+      /* przejścia widoków */
+      .view.active{animation:viewIn .45s cubic-bezier(.22,.8,.3,1)}
+      @keyframes viewIn{from{opacity:0;transform:translateY(14px) scale(.995)}to{opacity:1;transform:none}}
+
+      /* nagłówki gier */
+      .game-head h2{position:relative;display:inline-block}
+      .game-head h2::after{content:"";position:absolute;left:2px;bottom:-7px;height:4px;width:64px;border-radius:99px;background:var(--grad)}
+      .game-head .back{transition:transform .2s ease}
+      .game-head .back:hover{transform:translateX(-4px)}
+
+      /* przyciski: połysk i sprężystość */
+      .btn{position:relative;overflow:hidden;transition:transform .15s ease,box-shadow .2s ease,background .2s ease,border-color .2s ease}
+      .btn:active{transform:scale(.97)}
+      .btn-primary{box-shadow:0 10px 22px rgba(232,93,4,.32)}
+      .btn-primary:hover{box-shadow:0 14px 28px rgba(232,93,4,.42)}
+      .btn-primary::after{content:"";position:absolute;top:0;left:-80%;width:45%;height:100%;
+        background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);
+        transform:skewX(-20deg);transition:left .55s ease}
+      .btn-primary:hover::after{left:135%}
+
+      /* pasek postępu: żywy gradient */
+      .bar i{background:linear-gradient(90deg,var(--orange),#ffa94d);transition:width .55s cubic-bezier(.22,.8,.3,1)}
+      .bar i::after{content:"";display:block;height:100%;
+        background:repeating-linear-gradient(115deg,rgba(255,255,255,.22) 0 8px,transparent 8px 16px);
+        background-size:200% 100%;animation:barber 1.1s linear infinite}
+      @keyframes barber{from{background-position:0 0}to{background-position:45px 0}}
+
+      /* sceny gier i odpowiedzi */
+      .stage{box-shadow:0 16px 38px rgba(20,16,8,.10)}
+      .options button{transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease,background .18s ease}
+      .options button:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 8px 18px rgba(20,16,8,.10)}
+      .options button.correct{animation:correctPulse .55s ease}
+      @keyframes correctPulse{0%{box-shadow:0 0 0 0 rgba(23,114,69,.45)}100%{box-shadow:0 0 0 15px rgba(23,114,69,0)}}
+      .explain.show,.msg.show{animation:fadeSlide .35s ease}
+      @keyframes fadeSlide{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+      .rebus-symbols.pop{animation:symIn .5s cubic-bezier(.22,.8,.3,1)}
+      @keyframes symIn{0%{opacity:0;transform:scale(.85)}60%{transform:scale(1.06)}100%{opacity:1;transform:scale(1)}}
+
+      /* kafelki wersetu */
+      .tile{transition:transform .15s ease,box-shadow .15s ease,background .15s ease,color .15s ease,border-color .15s ease}
+      .tile:hover{transform:translateY(-2px)}
+      .tile.picked{box-shadow:0 6px 14px rgba(232,93,4,.35)}
+
+      /* krzyżówka */
+      .cells input{transition:transform .15s ease,border-color .15s ease,background .15s ease,box-shadow .15s ease}
+      .cells input:focus{transform:scale(1.1);border-color:var(--orange);box-shadow:0 6px 14px rgba(232,93,4,.25);position:relative;z-index:2}
+      .cells input.ok{animation:cellPop .35s ease}
+      @keyframes cellPop{0%{transform:scale(.8)}55%{transform:scale(1.16)}100%{transform:scale(1)}}
+      .haslo{position:relative;overflow:hidden}
+      .haslo::after{content:"";position:absolute;top:-60%;left:-35%;width:38%;height:220%;
+        background:linear-gradient(100deg,transparent,rgba(255,255,255,.10),transparent);
+        transform:rotate(10deg);animation:hasloSheen 6.5s ease-in-out infinite}
+      @keyframes hasloSheen{0%,55%{left:-35%}88%,100%{left:135%}}
+
+      /* memory: prawdziwy obrót 3D */
+      .mcard{background:transparent;padding:0;perspective:700px;transition:transform .18s ease}
+      .mcard:hover{transform:translateY(-3px)}
+      .mcard.open,.mcard.matched{background:transparent;border:none}
+      .mcard .flip{display:block;position:relative;width:100%;height:100%;
+        transform-style:preserve-3d;transition:transform .5s cubic-bezier(.3,.7,.3,1)}
+      .mcard.open .flip,.mcard.matched .flip{transform:rotateY(180deg)}
+      .mcard .face{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+        border-radius:14px;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+      .mcard .face.front{background:linear-gradient(135deg,#f76707,#e85d04 60%,#d9480f);color:#fff;box-shadow:0 8px 18px rgba(232,93,4,.30)}
+      .mcard .face.backface{background:var(--panel);border:2px solid var(--line);transform:rotateY(180deg);color:var(--ink)}
+      .mcard.matched .face.backface{background:var(--green-soft);border-color:var(--green)}
+      .mcard.matched{animation:matchPop .45s ease}
+      @keyframes matchPop{0%{transform:scale(1)}40%{transform:scale(1.07)}100%{transform:scale(1)}}
+      .mcard .ic{font-size:clamp(1.7rem,8vw,2.4rem);line-height:1.1}
+      .mcard .cap{display:block;color:var(--muted)}
+      .mcard.matched .cap{color:var(--green)}
+
+      @media (prefers-reduced-motion: reduce){
+        .hero::after,.float-glyph,.hero h1 span,.bar i::after,.haslo::after,
+        .score.bump,.options button.correct,.cells input.ok,.mcard.matched,.rv-play{animation:none !important}
+        .mcard .flip{transition:none}
+        .btn-primary::after{display:none}
+      }
+    </style>
   </head>
   <body>
+    <canvas id="bgFx" aria-hidden="true"></canvas>
     <div class="appbar">
       <span class="brand">Rozrywka <em>Christian Culture</em></span>
       <span class="score" aria-live="polite">⭐ <span id="scoreVal">0</span> <small>pkt</small></span>
@@ -222,6 +355,9 @@
       <!-- ============ START ============ -->
       <section class="view active" id="view-home">
         <div class="hero">
+          <span class="float-glyph g1" aria-hidden="true">🐟</span>
+          <span class="float-glyph g2" aria-hidden="true">⭐</span>
+          <span class="float-glyph g3" aria-hidden="true">🕊️</span>
           <span class="addr">polskieradio.cc/rozrywka</span>
           <h1>Biblijne zabawy<br />dla <span>całej rodziny</span></h1>
           <p class="lead">Krzyżówka z hasłem, rebusy obrazkowe, quiz wiedzy, układanie wersetów i gry logiczne. Krótka chwila przy Słowie — w domu, w drodze i z dziećmi przy stole.</p>
@@ -433,16 +569,81 @@
       var totalScore = 0;
       var scoreEl = document.getElementById('scoreVal');
       var awarded = {}; // klucz -> true, żeby nie doliczać dwa razy
+      var displayedScore = 0;
       function addPoints(key, pts){
         if (awarded[key]) return 0;
         awarded[key] = true;
         totalScore += pts;
-        scoreEl.textContent = totalScore;
+        var pill = scoreEl.parentElement;
+        pill.classList.remove('bump'); void pill.offsetWidth; pill.classList.add('bump');
+        var from = displayedScore, to = totalScore, t0 = null;
+        function step(ts){
+          if (!t0) t0 = ts;
+          var p = Math.min(1, (ts - t0) / 550);
+          displayedScore = Math.round(from + (to - from) * (1 - Math.pow(1 - p, 3)));
+          scoreEl.textContent = displayedScore;
+          if (p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
         return pts;
       }
       function markDone(id, text){
         var el = document.querySelector('[data-done="'+id+'"]');
         if (el) el.textContent = text;
+      }
+
+      /* ---------- konfetti po ukończeniu gry ---------- */
+      var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function celebrate(){
+        if (reduceMotion) return;
+        var cv = document.getElementById('confettiFx');
+        if (!cv){
+          cv = document.createElement('canvas');
+          cv.id = 'confettiFx';
+          cv.setAttribute('aria-hidden', 'true');
+          cv.style.cssText = 'position:fixed;inset:0;z-index:200;pointer-events:none';
+          document.body.appendChild(cv);
+        }
+        var ctx = cv.getContext('2d');
+        cv.width = window.innerWidth; cv.height = window.innerHeight;
+        var colors = ['#e85d04', '#ffa94d', '#ffd8a8', '#177245', '#ffffff', '#f76707'];
+        var parts = [];
+        for (var i = 0; i < 110; i++){
+          parts.push({
+            x: cv.width / 2 + (Math.random() - 0.5) * cv.width * 0.5,
+            y: cv.height * 0.28 + (Math.random() - 0.5) * 60,
+            vx: (Math.random() - 0.5) * 9,
+            vy: -(4 + Math.random() * 7),
+            s: 5 + Math.random() * 7,
+            r: Math.random() * Math.PI,
+            vr: (Math.random() - 0.5) * 0.3,
+            c: colors[i % colors.length],
+            circ: Math.random() < 0.35
+          });
+        }
+        var start = null;
+        function frame(ts){
+          if (!start) start = ts;
+          var t = ts - start;
+          ctx.clearRect(0, 0, cv.width, cv.height);
+          var alive = false;
+          parts.forEach(function(p){
+            p.vy += 0.22; p.x += p.vx; p.y += p.vy; p.r += p.vr; p.vx *= 0.99;
+            if (p.y < cv.height + 30 && t < 2600){
+              alive = true;
+              ctx.save();
+              ctx.globalAlpha = Math.max(0, 1 - t / 2600);
+              ctx.translate(p.x, p.y); ctx.rotate(p.r);
+              ctx.fillStyle = p.c;
+              if (p.circ){ ctx.beginPath(); ctx.arc(0, 0, p.s / 2, 0, 7); ctx.fill(); }
+              else ctx.fillRect(-p.s / 2, -p.s / 3, p.s, p.s * 0.66);
+              ctx.restore();
+            }
+          });
+          if (alive) requestAnimationFrame(frame);
+          else ctx.clearRect(0, 0, cv.width, cv.height);
+        }
+        requestAnimationFrame(frame);
       }
 
       /* ---------- nawigacja ---------- */
@@ -566,6 +767,7 @@
           document.getElementById('hasloVerse').classList.add('show');
           showMsg(crossMsg, 'Cała krzyżówka rozwiązana! Hasło główne to NADZIEJA.' + (pts ? ' Zdobywasz ' + pts + ' pkt.' : ''), 'ok');
           markDone('krzyzowka', '✓ ukończona');
+          celebrate();
         } else {
           showMsg(crossMsg, 'Dobrych haseł: ' + st.correctWords + ' z ' + CROSS.length + ' (poprawnych liter: ' + st.correctCells + ' z ' + st.totalCells + '). Czerwone kratki popraw i spróbuj ponownie.', 'warn');
         }
@@ -606,7 +808,7 @@
           if (els.step) els.step.textContent = cfg.stepLabel + ' ' + (idx + 1) + ' z ' + items.length;
           if (els.bar) els.bar.style.width = Math.round((idx / items.length) * 100) + '%';
           if (els.score) els.score.textContent = score + ' pkt';
-          if (els.symbols) els.symbols.textContent = it.symbols || '';
+          if (els.symbols){ els.symbols.textContent = it.symbols || ''; els.symbols.classList.remove('pop'); void els.symbols.offsetWidth; els.symbols.classList.add('pop'); }
           if (els.question) els.question.textContent = it.q || '';
           els.explain.className = 'explain';
           els.explain.innerHTML = '';
@@ -651,6 +853,7 @@
             if (els.bar) els.bar.style.width = '100%';
             cfg.onFinish(score, els);
             markDone(cfg.key, '✓ ' + score + ' pkt');
+            celebrate();
           } else render();
         });
         if (els.restart) els.restart.addEventListener('click', function(){
@@ -828,6 +1031,7 @@
           document.querySelector('#view-werset .stage').style.display = 'none';
           document.getElementById('verseFinal').style.display = 'block';
           document.querySelector('#verseFinal .score-big').textContent = '+' + vScore + ' pkt';
+          celebrate();
         } else renderVerse();
       });
       document.getElementById('verseRestart').addEventListener('click', function(){
@@ -861,7 +1065,7 @@
           var b = document.createElement('button');
           b.type = 'button'; b.className = 'mcard';
           b.setAttribute('aria-label', 'Zakryta karta memory');
-          b.innerHTML = '<span class="back">CC</span>';
+          b.innerHTML = '<span class="flip"><span class="face front"><span class="back">CC</span></span><span class="face backface"><span class="ic">' + card.icon + '</span><span class="cap">' + card.cap + '</span></span></span>';
           b.addEventListener('click', function(){ flipCard(b, card); });
           memGrid.appendChild(b);
         });
@@ -873,7 +1077,6 @@
           memTimer = setInterval(function(){ memSeconds++; document.getElementById('memTime').textContent = memTimeFmt(memSeconds); }, 1000);
         }
         btn.classList.add('open');
-        btn.innerHTML = '<span>' + card.icon + '</span><span class="cap">' + card.cap + '</span>';
         btn.setAttribute('aria-label', card.cap);
         if (!memFirst){ memFirst = { btn: btn, card: card }; return; }
         memMoves++;
@@ -890,6 +1093,7 @@
             var got = addPoints('memory', pts);
             showMsg(memMsg, 'Wszystkie pary znalezione w ' + memMoves + ' ruchach (czas ' + memTimeFmt(memSeconds) + ')!' + (got ? ' Zdobywasz ' + got + ' pkt.' : ' Punkty za memory już były doliczone w tej wizycie.'), 'ok');
             markDone('memory', '✓ ' + memMoves + ' ruchów');
+            celebrate();
           }
         } else {
           memLock = true;
@@ -898,7 +1102,6 @@
           setTimeout(function(){
             [first.btn, btn].forEach(function(x){
               x.classList.remove('open');
-              x.innerHTML = '<span class="back">CC</span>';
               x.setAttribute('aria-label', 'Zakryta karta memory');
             });
             memLock = false;
@@ -947,7 +1150,7 @@
               ex.innerHTML = '<b>Dobrze!</b> ' + set.explain + (tries === 1 ? ' <b>+10 pkt</b>' : '');
               ex.classList.add('show');
               var doneCount = oddWrap.querySelectorAll('.options button.correct').length;
-              if (doneCount === ODD.length) markDone('niepasuje', '✓ ukończone');
+              if (doneCount === ODD.length){ markDone('niepasuje', '✓ ukończone'); celebrate(); }
             } else {
               b.classList.add('wrong');
               b.disabled = true;
@@ -961,6 +1164,77 @@
         stage.appendChild(ex);
         oddWrap.appendChild(stage);
       });
+
+      /* ================= EFEKTY PREMIUM ================= */
+      // tło: unoszące się pomarańczowe drobiny
+      (function(){
+        if (reduceMotion) return;
+        var cv = document.getElementById('bgFx');
+        if (!cv) return;
+        var ctx = cv.getContext('2d');
+        var W, H, dots = [];
+        function size(){
+          W = cv.width = window.innerWidth;
+          H = cv.height = window.innerHeight;
+          var n = Math.min(46, Math.floor(W / 26));
+          dots = [];
+          for (var i = 0; i < n; i++){
+            dots.push({ x: Math.random() * W, y: Math.random() * H, r: 1 + Math.random() * 2.6,
+              s: 0.12 + Math.random() * 0.35, ph: Math.random() * 6.28, a: 0.10 + Math.random() * 0.22 });
+          }
+        }
+        size();
+        window.addEventListener('resize', size);
+        var run = true;
+        document.addEventListener('visibilitychange', function(){
+          run = !document.hidden;
+          if (run) requestAnimationFrame(draw);
+        });
+        function draw(ts){
+          if (!run) return;
+          ctx.clearRect(0, 0, W, H);
+          dots.forEach(function(d){
+            d.y -= d.s;
+            d.x += Math.sin(ts / 2400 + d.ph) * 0.18;
+            if (d.y < -6){ d.y = H + 6; d.x = Math.random() * W; }
+            var tw = 0.65 + 0.35 * Math.sin(ts / 900 + d.ph);
+            ctx.beginPath();
+            ctx.arc(d.x, d.y, d.r, 0, 7);
+            ctx.fillStyle = 'rgba(232,93,4,' + (d.a * tw).toFixed(3) + ')';
+            ctx.fill();
+          });
+          requestAnimationFrame(draw);
+        }
+        requestAnimationFrame(draw);
+      })();
+
+      // poświata podążająca za kursorem w sekcji startowej
+      var heroEl = document.querySelector('.hero');
+      if (heroEl && !reduceMotion && window.matchMedia('(pointer: fine)').matches){
+        heroEl.addEventListener('pointermove', function(e){
+          var r = heroEl.getBoundingClientRect();
+          heroEl.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100) + '%');
+          heroEl.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100) + '%');
+        });
+      }
+
+      // płynne odsłanianie elementów na stronie startowej
+      if ('IntersectionObserver' in window && !reduceMotion){
+        var rvIdx = 0;
+        var io = new IntersectionObserver(function(entries){
+          entries.forEach(function(en){
+            if (en.isIntersecting){
+              var el = en.target;
+              el.style.animationDelay = Math.min(rvIdx++ * 70, 350) + 'ms';
+              el.classList.add('rv-play');
+              io.unobserve(el);
+            }
+          });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.menu-item, .howto, .hero blockquote').forEach(function(el){
+          io.observe(el);
+        });
+      }
     })();
     </script>
   </body>
