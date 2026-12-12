@@ -2547,7 +2547,7 @@ export default {
       }
     }
 
-    if (decodedP === '/ogłoszenia' || decodedP === '/tablica-ogloszen') {
+    if (decodedP === '/ogłośto' || decodedP === '/ogłoszenia' || decodedP === '/tablica-ogloszen') {
       const redirectUrl = new URL(request.url);
       redirectUrl.pathname = '/ogloszenia';
       return Response.redirect(redirectUrl.toString(), 301);
