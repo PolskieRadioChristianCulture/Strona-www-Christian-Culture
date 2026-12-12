@@ -122,29 +122,61 @@
       @media (prefers-color-scheme: dark){.msg.warn{color:var(--orange)}}
       .msg.bad{background:var(--red-soft);color:var(--red)}
 
-      /* ---------- krzyżówka ---------- */
-      .cross-wrap{margin-top:10px;display:grid;gap:22px}
-      .cross-row .clue{font-size:.98rem;margin-bottom:8px}
-      .cross-row .clue b{color:var(--orange-dark);margin-right:6px}
-      @media (prefers-color-scheme: dark){.cross-row .clue b{color:var(--orange)}}
-      .cells{display:flex;gap:4px;margin-left:calc(var(--off) * (var(--cell) + 4px))}
-      :root{--cell:min(40px,9.4vw)}
-      .cells input{width:var(--cell);height:var(--cell);flex:0 0 auto;text-align:center;font-size:calc(var(--cell)*.5);
-        font-weight:800;text-transform:uppercase;border:2px solid var(--line);border-radius:9px;
-        background:var(--panel);color:var(--ink);padding:0;caret-color:var(--orange)}
-      .cells input.hl{border-color:var(--orange);background:var(--orange-soft)}
-      .cells input.ok{border-color:var(--green);background:var(--green-soft);color:var(--green)}
-      .cells input.bad{border-color:var(--red);background:var(--red-soft);color:var(--red)}
-      .haslo{margin-top:26px;background:var(--ink);color:var(--bg);border-radius:var(--radius);padding:20px;text-align:center}
-      @media (prefers-color-scheme: dark){.haslo{background:var(--panel2);color:var(--ink);border:1px solid var(--line)}}
-      .haslo .lbl{font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;opacity:.75}
-      .haslo .word{display:flex;justify-content:center;gap:5px;margin-top:12px;flex-wrap:wrap}
-      .haslo .word span{width:min(36px,8.8vw);height:46px;display:flex;align-items:center;justify-content:center;
-        border:2px solid var(--orange);border-radius:9px;font-family:"Cormorant Garamond",serif;
-        font-size:1.55rem;font-weight:700;color:var(--orange)}
-      .haslo .verse{display:none;margin-top:14px;font-family:"Cormorant Garamond",serif;font-size:1.25rem;line-height:1.4}
-      .haslo .verse.show{display:block}
-      .haslo .verse small{display:block;font-family:"Public Sans",sans-serif;font-size:.8rem;opacity:.75;margin-top:6px}
+      /* ---------- krzyżówka klasyczna ---------- */
+      .cw-current{display:flex;align-items:center;gap:10px;margin-top:16px;background:var(--ink);color:var(--bg);
+        border-radius:14px;padding:10px 12px}
+      @media (prefers-color-scheme: dark){.cw-current{background:var(--panel2);color:var(--ink);border:1px solid var(--line)}}
+      .cw-current-txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+      .cw-dir-lbl{font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--orange)}
+      #cwClueTxt{font-weight:700;line-height:1.3}
+      .cw-nav{flex:0 0 auto;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--orange);
+        background:transparent;color:inherit;font-size:1.3rem;font-weight:800;line-height:1}
+      .cw-toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+      .cw-dir-toggle{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+      .cw-dir-toggle button{border:none;background:var(--panel);color:var(--ink);padding:9px 16px;font-weight:800;font-size:.88rem;min-height:42px}
+      .cw-dir-toggle button[aria-pressed="true"]{background:var(--orange);color:#fff}
+      .cw-sound{border:1.5px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;
+        padding:9px 16px;font-weight:700;font-size:.88rem;min-height:42px}
+      .cw-sound[aria-pressed="true"]{border-color:var(--orange);background:var(--orange-soft);color:var(--orange-dark)}
+      @media (prefers-color-scheme: dark){.cw-sound[aria-pressed="true"]{color:var(--orange)}}
+      .cw-layout{display:grid;gap:22px;margin-top:16px;align-items:start}
+      @media (min-width:840px){.cw-layout{grid-template-columns:minmax(0,1fr) 300px}}
+      .cw-grid{display:grid;grid-template-columns:repeat(11,1fr);gap:3px;background:var(--ink);
+        padding:6px;border-radius:14px;box-shadow:var(--shadow)}
+      @media (prefers-color-scheme: dark){.cw-grid{background:#000;border:1px solid var(--line)}}
+      .cw-cell{position:relative;aspect-ratio:1/1;background:var(--panel);border-radius:4px;min-width:0}
+      .cw-cell.black{background:transparent}
+      .cw-cell .cw-num{position:absolute;top:1px;left:3px;font-size:.56rem;font-weight:800;color:var(--muted);z-index:2;pointer-events:none;line-height:1}
+      .cw-cell input{width:100%;height:100%;border:none;background:transparent;text-align:center;
+        font-size:clamp(.8rem,3.2vw,1.2rem);font-weight:800;text-transform:uppercase;color:var(--ink);
+        padding:0;caret-color:var(--orange);border-radius:4px;min-height:0}
+      .cw-cell.in-word{background:var(--orange-soft)}
+      .cw-cell.active-cell{background:#ffd8a8;box-shadow:inset 0 0 0 3px var(--orange)}
+      @media (prefers-color-scheme: dark){.cw-cell.active-cell{background:#5a3408}}
+      .cw-cell input.ok{color:var(--green)}
+      .cw-cell input.bad{color:var(--red)}
+      .cw-cell.bad-cell{background:var(--red-soft)}
+      .cw-cell.solved-cell{background:var(--green-soft)}
+      .cw-cell.solved-cell input{color:var(--green)}
+      .cw-cell.hinted-cell input{color:var(--orange-dark)}
+      @media (prefers-color-scheme: dark){.cw-cell.hinted-cell input{color:var(--orange)}}
+      .cw-tip{color:var(--muted);font-size:.85rem;margin:10px 2px 0}
+      .cw-clues{display:grid;gap:18px}
+      .cw-clue-panel h3{margin:0 0 6px;font-size:1.35rem}
+      .cw-clue{display:flex;gap:9px;align-items:flex-start;width:100%;text-align:left;background:none;border:none;
+        border-bottom:1px solid var(--line);padding:9px 8px;color:var(--ink);font-size:.95rem;line-height:1.35;min-height:44px}
+      .cw-clue b{color:var(--orange-dark);flex:0 0 auto}
+      @media (prefers-color-scheme: dark){.cw-clue b{color:var(--orange)}}
+      .cw-clue .tick{margin-left:auto;flex:0 0 auto;color:var(--green);font-weight:800;visibility:hidden}
+      .cw-clue.active{background:var(--orange-soft);border-radius:8px}
+      .cw-clue.solved{opacity:.62}
+      .cw-clue.solved .tick{visibility:visible}
+      .cw-done{display:none;margin-top:22px;background:var(--ink);color:var(--bg);border-radius:var(--radius);padding:22px;text-align:center}
+      @media (prefers-color-scheme: dark){.cw-done{background:var(--panel2);color:var(--ink);border:1px solid var(--line)}}
+      .cw-done.show{display:block}
+      .cw-done .lbl{font-size:.8rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--orange)}
+      .cw-done .verse{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.3rem;line-height:1.4;margin:12px 0 0}
+      .cw-done .verse small{display:block;font-family:"Public Sans",sans-serif;font-size:.8rem;opacity:.75;margin-top:6px}
 
       /* ---------- rebusy / quiz / nie pasuje ---------- */
       .stage{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
@@ -297,16 +329,28 @@
       .tile:hover{transform:translateY(-2px)}
       .tile.picked{box-shadow:0 6px 14px rgba(232,93,4,.35)}
 
-      /* krzyżówka */
-      .cells input{transition:transform .15s ease,border-color .15s ease,background .15s ease,box-shadow .15s ease}
-      .cells input:focus{transform:scale(1.1);border-color:var(--orange);box-shadow:0 6px 14px rgba(232,93,4,.25);position:relative;z-index:2}
-      .cells input.ok{animation:cellPop .35s ease}
-      @keyframes cellPop{0%{transform:scale(.8)}55%{transform:scale(1.16)}100%{transform:scale(1)}}
-      .haslo{position:relative;overflow:hidden}
-      .haslo::after{content:"";position:absolute;top:-60%;left:-35%;width:38%;height:220%;
-        background:linear-gradient(100deg,transparent,rgba(255,255,255,.10),transparent);
-        transform:rotate(10deg);animation:hasloSheen 6.5s ease-in-out infinite}
-      @keyframes hasloSheen{0%,55%{left:-35%}88%,100%{left:135%}}
+      /* krzyżówka klasyczna: efekty jak w prawdziwych grach */
+      .cw-grid{box-shadow:0 18px 40px rgba(20,16,8,.16)}
+      .cw-cell{transition:background .18s ease,transform .15s ease,box-shadow .15s ease}
+      .cw-cell:focus-within{transform:scale(1.08);z-index:3;box-shadow:0 8px 18px rgba(232,93,4,.35),inset 0 0 0 3px var(--orange)}
+      .cw-cell input{transition:color .15s ease}
+      .cw-cell input.pop{animation:letterPop .28s ease}
+      @keyframes letterPop{0%{transform:scale(.6)}55%{transform:scale(1.28)}100%{transform:scale(1)}}
+      .cw-cell.shake{animation:cellShake .4s ease}
+      @keyframes cellShake{0%,100%{transform:translateX(0)}20%{transform:translateX(-3px)}45%{transform:translateX(3px)}70%{transform:translateX(-2px)}90%{transform:translateX(1px)}}
+      .cw-cell input.wave{animation:wordWave .55s ease both;animation-delay:var(--d,0ms)}
+      @keyframes wordWave{0%{transform:translateY(0)}35%{transform:translateY(-22%) scale(1.18);color:var(--green)}100%{transform:translateY(0)}}
+      .cw-clue{transition:background .18s ease,transform .18s ease,opacity .3s ease}
+      .cw-clue:hover{transform:translateX(4px)}
+      .cw-current{position:relative;overflow:hidden}
+      .cw-current::after{content:"";position:absolute;top:-60%;left:-35%;width:32%;height:220%;
+        background:linear-gradient(100deg,transparent,rgba(255,255,255,.12),transparent);
+        transform:rotate(10deg);animation:cwSheen 7s ease-in-out infinite}
+      @keyframes cwSheen{0%,55%{left:-35%}88%,100%{left:135%}}
+      .cw-done.show{animation:fadeSlide .45s ease}
+      .cw-nav,.cw-sound,.cw-dir-toggle button{transition:transform .15s ease,background .18s ease,color .18s ease,border-color .18s ease}
+      .cw-nav:hover,.cw-sound:hover{transform:scale(1.07)}
+      .cw-nav:active,.cw-sound:active{transform:scale(.95)}
 
       /* memory: prawdziwy obrót 3D */
       .mcard{background:transparent;padding:0;perspective:700px;transition:transform .18s ease}
@@ -327,8 +371,8 @@
       .mcard.matched .cap{color:var(--green)}
 
       @media (prefers-reduced-motion: reduce){
-        .hero::after,.float-glyph,.hero h1 span,.bar i::after,.haslo::after,
-        .score.bump,.options button.correct,.cells input.ok,.mcard.matched,.rv-play{animation:none !important}
+        .hero::after,.float-glyph,.hero h1 span,.bar i::after,.cw-current::after,
+        .score.bump,.options button.correct,.cw-cell input.pop,.cw-cell input.wave,.cw-cell.shake,.mcard.matched,.rv-play{animation:none !important}
         .mcard .flip{transition:none}
         .btn-primary::after{display:none}
       }
@@ -370,7 +414,7 @@
         <div class="menu" role="list">
           <button type="button" class="menu-item" data-go="krzyzowka">
             <span class="num">1</span>
-            <span class="txt"><b>Krzyżówka biblijna</b><span>Osiem haseł z historii biblijnych. Pomarańczowa kolumna odkryje hasło główne.</span></span>
+            <span class="txt"><b>Krzyżówka biblijna</b><span>Klasyczna siatka z czarnymi polami: jedenaście haseł w pionie i w poziomie, które naprawdę się przecinają.</span></span>
             <span class="meta"><span class="pts">do 40 pkt</span><span class="done" data-done="krzyzowka"></span></span>
             <span class="arr" aria-hidden="true">→</span>
           </button>
@@ -422,17 +466,45 @@
         <div class="game-head">
           <button type="button" class="back" data-go="home">← Wróć do listy gier</button>
           <h2>Krzyżówka biblijna</h2>
-          <p>Wpisz odpowiedzi wielkimi literami — kursor sam przeskoczy do następnej kratki. Litery w pomarańczowej kolumnie, czytane z góry na dół, utworzą hasło główne.</p>
+          <p>Klasyczna krzyżówka: prawdziwa siatka z czarnymi polami i hasła w pionie oraz w poziomie. Kliknij kratkę albo definicję, aby wybrać hasło; ponowne kliknięcie tej samej kratki zmienia kierunek. Wpisana litera sama przeskakuje dalej, a poprawnie rozwiązane hasło zapala się na zielono.</p>
         </div>
-        <div class="cross-wrap" id="crossWrap"></div>
-        <div class="haslo">
-          <div class="lbl">Hasło główne</div>
-          <div class="word" id="hasloWord" aria-live="polite"></div>
-          <p class="verse" id="hasloVerse">„A nadzieja nie zawodzi, ponieważ miłość Boga rozlana jest w naszych sercach przez Ducha Świętego, który został nam dany.”<small>List do Rzymian 5,5</small></p>
+        <div class="progress-line"><span id="cwStep">Hasła: 0 z 11</span><span class="bar"><i id="cwBar"></i></span><span id="cwLetters">Litery: 0 / 45</span></div>
+        <div class="cw-current" aria-live="polite">
+          <button type="button" class="cw-nav" id="cwPrev" aria-label="Poprzednie hasło">‹</button>
+          <div class="cw-current-txt"><span class="cw-dir-lbl" id="cwDirLbl">Poziomo 2</span><span id="cwClueTxt">Żona Abrahama, matka Izaaka</span></div>
+          <button type="button" class="cw-nav" id="cwNext" aria-label="Następne hasło">›</button>
+        </div>
+        <div class="cw-toolbar">
+          <div class="cw-dir-toggle" role="group" aria-label="Kierunek wpisywania">
+            <button type="button" id="cwDirA" aria-pressed="true">Poziomo →</button>
+            <button type="button" id="cwDirD" aria-pressed="false">Pionowo ↓</button>
+          </div>
+          <button type="button" class="cw-sound" id="cwSound" aria-pressed="false">🔇 Dźwięk: wyłączony</button>
+        </div>
+        <div class="cw-layout">
+          <div class="cw-board">
+            <div class="cw-grid" id="cwGrid" role="group" aria-label="Siatka krzyżówki"></div>
+            <p class="cw-tip">Wskazówka: strzałki na klawiaturze przesuwają kursor po siatce, spacja zmienia kierunek hasła, a kliknięcie definicji po prawej przenosi od razu do właściwego miejsca.</p>
+          </div>
+          <div class="cw-clues">
+            <div class="cw-clue-panel">
+              <h3>Poziomo</h3>
+              <div id="cwAcrossList"></div>
+            </div>
+            <div class="cw-clue-panel">
+              <h3>Pionowo</h3>
+              <div id="cwDownList"></div>
+            </div>
+          </div>
+        </div>
+        <div class="cw-done" id="cwDone">
+          <div class="lbl">Krzyżówka rozwiązana!</div>
+          <p class="verse">„Całe Pismo jest natchnione przez Boga i pożyteczne do nauki, do przekonywania, do poprawiania, do wychowywania w sprawiedliwości.”<small>Drugi List do Tymoteusza 3,16</small></p>
         </div>
         <div class="actions">
           <button type="button" class="btn btn-primary" id="crossCheck">Sprawdź krzyżówkę</button>
-          <button type="button" class="btn btn-ghost" id="crossHint">Podpowiedź (odkryj 1 literę)</button>
+          <button type="button" class="btn btn-ghost" id="crossHint">Odkryj literę</button>
+          <button type="button" class="btn btn-ghost" id="crossHintWord">Odkryj całe hasło</button>
           <button type="button" class="btn btn-ghost" id="crossReset">Wyczyść</button>
         </div>
         <p class="msg" id="crossMsg" role="status"></p>
@@ -668,135 +740,396 @@
         return a;
       }
 
-      /* ================= KRZYŻÓWKA ================= */
-      var CROSS = [
-        { clue: 'Zbudował arkę na polecenie Boga', answer: 'NOE',     hl: 0, off: 2 },
-        { clue: 'Naczynie, które ocaliło Noego, jego rodzinę i zwierzęta', answer: 'ARKA', hl: 0, off: 2 },
-        { clue: 'Ogród, w którym Bóg umieścił pierwszych ludzi', answer: 'EDEN', hl: 1, off: 1 },
-        { clue: 'Syn Boga, Mesjasz i Zbawiciel świata', answer: 'JEZUS', hl: 2, off: 0 },
-        { clue: 'Prorok Starego Testamentu, który zapowiedział narodziny Mesjasza', answer: 'IZAJASZ', hl: 0, off: 2 },
-        { clue: 'Imię Mesjasza oznaczające „Bóg z nami”', answer: 'EMANUEL', hl: 0, off: 2 },
-        { clue: 'Prorok, który spędził trzy dni we wnętrzu wielkiej ryby', answer: 'JONASZ', hl: 0, off: 2 },
-        { clue: 'Patriarcha nazywany ojcem wiary', answer: 'ABRAHAM', hl: 0, off: 2 }
-      ];
-      var crossWrap = document.getElementById('crossWrap');
-      var crossInputs = []; // [wiersz][kolumna]
-      var hasloWord = document.getElementById('hasloWord');
-      var hasloSpans = [];
-      CROSS.forEach(function(row, ri){
-        var wrap = document.createElement('div');
-        wrap.className = 'cross-row';
-        var clue = document.createElement('div');
-        clue.className = 'clue';
-        clue.innerHTML = '<b>' + (ri + 1) + '.</b>' + row.clue + ' (' + row.answer.length + ')';
-        var cells = document.createElement('div');
-        cells.className = 'cells';
-        cells.style.setProperty('--off', row.off);
-        crossInputs[ri] = [];
-        row.answer.split('').forEach(function(ch, ci){
-          var inp = document.createElement('input');
-          inp.type = 'text';
-          inp.maxLength = 1;
-          inp.autocomplete = 'off';
-          inp.setAttribute('aria-label', 'Hasło ' + (ri + 1) + ', litera ' + (ci + 1));
-          if (ci === row.hl) inp.className = 'hl';
-          inp.addEventListener('input', function(){
-            inp.value = inp.value.toUpperCase().replace(/[^A-ZĄĆĘŁŃÓŚŹŻ]/g, '');
-            inp.classList.remove('ok', 'bad');
-            if (inp.value && ci < row.answer.length - 1) crossInputs[ri][ci + 1].focus();
-            updateHaslo();
-          });
-          inp.addEventListener('keydown', function(e){
-            if (e.key === 'Backspace' && !inp.value && ci > 0){
-              e.preventDefault();
-              crossInputs[ri][ci - 1].focus();
-              crossInputs[ri][ci - 1].value = '';
-              updateHaslo();
-            }
-            if (e.key === 'ArrowRight' && ci < row.answer.length - 1) crossInputs[ri][ci + 1].focus();
-            if (e.key === 'ArrowLeft' && ci > 0) crossInputs[ri][ci - 1].focus();
-          });
-          cells.appendChild(inp);
-          crossInputs[ri][ci] = inp;
-        });
-        wrap.appendChild(clue);
-        wrap.appendChild(cells);
-        crossWrap.appendChild(wrap);
-        var hs = document.createElement('span');
-        hs.textContent = '·';
-        hasloWord.appendChild(hs);
-        hasloSpans.push(hs);
-      });
-      function updateHaslo(){
-        CROSS.forEach(function(row, ri){
-          var v = crossInputs[ri][row.hl].value.toUpperCase();
-          hasloSpans[ri].textContent = (v === row.answer[row.hl]) ? v : (v ? v : '·');
-        });
-      }
-      function crossState(){
-        var correctCells = 0, totalCells = 0, correctWords = 0;
-        CROSS.forEach(function(row, ri){
-          var wordOk = true;
-          row.answer.split('').forEach(function(ch, ci){
-            totalCells++;
-            if (crossInputs[ri][ci].value.toUpperCase() === ch) correctCells++; else wordOk = false;
-          });
-          if (wordOk) correctWords++;
-        });
-        return { correctCells: correctCells, totalCells: totalCells, correctWords: correctWords };
-      }
-      var crossMsg = document.getElementById('crossMsg');
+      /* ================= KRZYŻÓWKA KLASYCZNA ================= */
       function showMsg(el, text, kind){
         el.textContent = text;
         el.className = 'msg show ' + kind;
       }
-      document.getElementById('crossCheck').addEventListener('click', function(){
-        CROSS.forEach(function(row, ri){
-          row.answer.split('').forEach(function(ch, ci){
-            var inp = crossInputs[ri][ci];
-            var v = inp.value.toUpperCase();
-            inp.classList.remove('ok', 'bad');
-            if (v === ch) inp.classList.add('ok');
-            else if (v) inp.classList.add('bad');
-          });
-        });
-        updateHaslo();
-        var st = crossState();
-        if (st.correctWords === CROSS.length){
-          var pts = addPoints('krzyzowka', 40);
-          document.getElementById('hasloVerse').classList.add('show');
-          showMsg(crossMsg, 'Cała krzyżówka rozwiązana! Hasło główne to NADZIEJA.' + (pts ? ' Zdobywasz ' + pts + ' pkt.' : ''), 'ok');
-          markDone('krzyzowka', '✓ ukończona');
-          celebrate();
-        } else {
-          showMsg(crossMsg, 'Dobrych haseł: ' + st.correctWords + ' z ' + CROSS.length + ' (poprawnych liter: ' + st.correctCells + ' z ' + st.totalCells + '). Czerwone kratki popraw i spróbuj ponownie.', 'warn');
+      // Siatka 12 x 11. Hasła naprawdę się przecinają:
+      // SALOMON (pionowo) przecina wszystkie hasła poziome, EDEN przecina REBEKĘ,
+      // JONASZ zaczyna się od JERYCHA, a OLIWA od litery O hasła NOE.
+      var CW_WORDS = [
+        { n: 2, dir: 'A', r: 1, c: 6, a: 'SARA',    clue: 'Żona Abrahama, matka Izaaka' },
+        { n: 3, dir: 'A', r: 2, c: 1, a: 'REBEKA',  clue: 'Żona Izaaka, matka Jakuba i Ezawa' },
+        { n: 4, dir: 'A', r: 3, c: 6, a: 'LEWI',    clue: 'Syn Jakuba; od jego imienia nazwano pokolenie kapłańskie' },
+        { n: 5, dir: 'A', r: 4, c: 3, a: 'NEBO',    clue: 'Góra, z której Mojżesz zobaczył Ziemię Obiecaną' },
+        { n: 6, dir: 'A', r: 5, c: 6, a: 'MARIA',   clue: 'Matka Jezusa, żona Józefa' },
+        { n: 7, dir: 'A', r: 6, c: 0, a: 'JERYCHO', clue: 'Miasto, którego mury runęły przy dźwięku trąb' },
+        { n: 8, dir: 'A', r: 7, c: 6, a: 'NOE',     clue: 'Zbudował arkę na polecenie Boga' },
+        { n: 1, dir: 'D', r: 0, c: 2, a: 'EDEN',    clue: 'Ogród, w którym Bóg umieścił pierwszych ludzi' },
+        { n: 2, dir: 'D', r: 1, c: 6, a: 'SALOMON', clue: 'Syn Dawida, król Izraela słynący z mądrości' },
+        { n: 7, dir: 'D', r: 6, c: 0, a: 'JONASZ',  clue: 'Prorok, który spędził trzy dni we wnętrzu wielkiej ryby' },
+        { n: 9, dir: 'D', r: 7, c: 7, a: 'OLIWA',   clue: 'Drzewo, którego gałązkę gołębica przyniosła do arki Noego' }
+      ];
+      var CW_ROWS = 12, CW_COLS = 11;
+      var cwGridEl = document.getElementById('cwGrid');
+      var cwMsg = document.getElementById('crossMsg');
+      var cwCellMap = {};
+      var cwWordCells = [];
+      CW_WORDS.forEach(function(w, wi){
+        cwWordCells[wi] = [];
+        for (var i = 0; i < w.a.length; i++){
+          var r = w.r + (w.dir === 'D' ? i : 0);
+          var c = w.c + (w.dir === 'A' ? i : 0);
+          var k = r + ',' + c;
+          if (!cwCellMap[k]) cwCellMap[k] = { r: r, c: c, letter: w.a[i], num: 0, across: -1, down: -1, input: null, el: null, locked: false };
+          if (w.dir === 'A') cwCellMap[k].across = wi; else cwCellMap[k].down = wi;
+          cwWordCells[wi].push(cwCellMap[k]);
         }
+        cwCellMap[w.r + ',' + w.c].num = w.n;
       });
-      var hintsUsed = 0;
-      document.getElementById('crossHint').addEventListener('click', function(){
-        if (hintsUsed >= 3){ showMsg(crossMsg, 'Wykorzystano już wszystkie trzy podpowiedzi. Dasz radę dalej samodzielnie!', 'warn'); return; }
-        var empty = [];
-        CROSS.forEach(function(row, ri){
-          row.answer.split('').forEach(function(ch, ci){
-            if (crossInputs[ri][ci].value.toUpperCase() !== ch) empty.push([ri, ci]);
+      var cwTotalCells = Object.keys(cwCellMap).length;
+      var cwDir = 'A';
+      var cwActiveWord = 0;
+      var cwActiveKey = '1,6';
+      var cwSolved = {};
+      var cwWrongFlag = {};
+      var cwClueEls = {};
+      var cwHints = 0;
+      var cwFinished = false;
+
+      /* ----- dźwięki: domyślnie wyłączone, włączane przyciskiem ----- */
+      var cwSoundOn = false;
+      var cwAudio = null;
+      function cwTone(freq, dur, delay, type, vol){
+        if (!cwSoundOn) return;
+        try {
+          if (!cwAudio) cwAudio = new (window.AudioContext || window.webkitAudioContext)();
+          if (cwAudio.state === 'suspended') cwAudio.resume();
+          var t = cwAudio.currentTime + (delay || 0);
+          var o = cwAudio.createOscillator();
+          var g = cwAudio.createGain();
+          o.type = type || 'sine';
+          o.frequency.value = freq;
+          g.gain.setValueAtTime(0.0001, t);
+          g.gain.exponentialRampToValueAtTime(vol || 0.05, t + 0.015);
+          g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+          o.connect(g); g.connect(cwAudio.destination);
+          o.start(t); o.stop(t + dur + 0.05);
+        } catch (e) { /* brak dźwięku nie przeszkadza w grze */ }
+      }
+      function cwTickSound(){ cwTone(540, 0.05, 0, 'sine', 0.03); }
+      function cwCorrectSound(){ cwTone(659, 0.09, 0, 'sine', 0.05); cwTone(880, 0.14, 0.09, 'sine', 0.05); }
+      function cwErrorSound(){ cwTone(185, 0.13, 0, 'triangle', 0.04); }
+      function cwFanfareSound(){ [523, 659, 784, 1046].forEach(function(f, i){ cwTone(f, 0.16, i * 0.11, 'sine', 0.05); }); }
+      var cwSoundBtn = document.getElementById('cwSound');
+      cwSoundBtn.addEventListener('click', function(){
+        cwSoundOn = !cwSoundOn;
+        cwSoundBtn.setAttribute('aria-pressed', cwSoundOn ? 'true' : 'false');
+        cwSoundBtn.textContent = cwSoundOn ? '🔊 Dźwięk: włączony' : '🔇 Dźwięk: wyłączony';
+        if (cwSoundOn) cwCorrectSound();
+      });
+
+      /* ----- budowa siatki ----- */
+      var CW_NORM = { 'Ą': 'A', 'Ć': 'C', 'Ę': 'E', 'Ł': 'L', 'Ń': 'N', 'Ó': 'O', 'Ś': 'S', 'Ź': 'Z', 'Ż': 'Z' };
+      function cwNormalize(ch){ return CW_NORM[ch] || ch; }
+      for (var gr = 0; gr < CW_ROWS; gr++){
+        for (var gc = 0; gc < CW_COLS; gc++){
+          (function(r, c){
+            var k = r + ',' + c;
+            var co = cwCellMap[k];
+            var div = document.createElement('div');
+            if (!co){
+              div.className = 'cw-cell black';
+              div.setAttribute('aria-hidden', 'true');
+            } else {
+              div.className = 'cw-cell';
+              if (co.num){
+                var ns = document.createElement('span');
+                ns.className = 'cw-num';
+                ns.textContent = co.num;
+                div.appendChild(ns);
+              }
+              var inp = document.createElement('input');
+              inp.type = 'text';
+              inp.maxLength = 1;
+              inp.autocomplete = 'off';
+              inp.setAttribute('spellcheck', 'false');
+              inp.setAttribute('aria-label', 'Rząd ' + (r + 1) + ', kolumna ' + (c + 1) + (co.num ? ', początek hasła numer ' + co.num : ''));
+              co.input = inp;
+              co.el = div;
+              div.appendChild(inp);
+              inp.addEventListener('click', function(){
+                var hasA = co.across >= 0, hasD = co.down >= 0;
+                var target;
+                if (cwActiveKey === k && hasA && hasD) target = (cwDir === 'A' ? co.down : co.across);
+                else if (cwDir === 'A' && hasA) target = co.across;
+                else if (cwDir === 'D' && hasD) target = co.down;
+                else target = hasA ? co.across : co.down;
+                selectCwWord(target, k, false);
+              });
+              inp.addEventListener('focus', function(){
+                if (cwWordCells[cwActiveWord].indexOf(co) >= 0){ cwActiveKey = k; refreshCwHighlights(); return; }
+                var hasA = co.across >= 0, hasD = co.down >= 0;
+                var target = (cwDir === 'A' && hasA) ? co.across : (cwDir === 'D' && hasD) ? co.down : (hasA ? co.across : co.down);
+                selectCwWord(target, k, false);
+              });
+              inp.addEventListener('input', function(){
+                if (co.locked) return;
+                var raw = inp.value.toUpperCase();
+                var ch = raw ? cwNormalize(raw[raw.length - 1]) : '';
+                inp.value = (ch && /[A-Z]/.test(ch)) ? ch : '';
+                inp.classList.remove('ok', 'bad');
+                co.el.classList.remove('bad-cell');
+                if (inp.value){
+                  inp.classList.remove('pop'); void inp.offsetWidth; inp.classList.add('pop');
+                  cwTickSound();
+                  var cells = cwWordCells[cwActiveWord];
+                  var idx = cells.indexOf(co);
+                  if (idx >= 0 && idx < cells.length - 1) cells[idx + 1].input.focus();
+                }
+                cwAfterEdit(co);
+              });
+              inp.addEventListener('keydown', function(e){
+                var cells = cwWordCells[cwActiveWord];
+                var idx = cells.indexOf(co);
+                if (e.key === ' '){
+                  e.preventDefault();
+                  if (co.across >= 0 && co.down >= 0) selectCwWord(cwDir === 'A' ? co.down : co.across, k, false);
+                } else if (e.key === 'Backspace'){
+                  e.preventDefault();
+                  if (co.locked) return;
+                  if (inp.value){ inp.value = ''; inp.classList.remove('ok', 'bad'); co.el.classList.remove('bad-cell'); cwAfterEdit(co); }
+                  else if (idx > 0){
+                    var prev = cells[idx - 1];
+                    prev.input.focus();
+                    if (!prev.locked){ prev.input.value = ''; prev.input.classList.remove('ok', 'bad'); prev.el.classList.remove('bad-cell'); cwAfterEdit(prev); }
+                  }
+                } else if (e.key.indexOf('Arrow') === 0){
+                  e.preventDefault();
+                  var dr = e.key === 'ArrowDown' ? 1 : e.key === 'ArrowUp' ? -1 : 0;
+                  var dc = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+                  var nk = (r + dr) + ',' + (c + dc);
+                  var nc = cwCellMap[nk];
+                  if (nc){
+                    if (dc !== 0 && nc.across >= 0) selectCwWord(nc.across, nk, false);
+                    else if (dr !== 0 && nc.down >= 0) selectCwWord(nc.down, nk, false);
+                    nc.input.focus();
+                  }
+                }
+              });
+            }
+            cwGridEl.appendChild(div);
+          })(gr, gc);
+        }
+      }
+
+      /* ----- listy definicji ----- */
+      function buildCwClueList(dir, containerId){
+        var cont = document.getElementById(containerId);
+        CW_WORDS.map(function(w, wi){ return { w: w, wi: wi }; })
+          .filter(function(x){ return x.w.dir === dir; })
+          .sort(function(a, b){ return a.w.n - b.w.n; })
+          .forEach(function(x){
+            var b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'cw-clue';
+            b.innerHTML = '<b>' + x.w.n + '.</b><span>' + x.w.clue + ' (' + x.w.a.length + ')</span><span class="tick" aria-hidden="true">✓</span>';
+            b.addEventListener('click', function(){ selectCwWord(x.wi, null, true); });
+            cont.appendChild(b);
+            cwClueEls[x.wi] = b;
           });
+      }
+      buildCwClueList('A', 'cwAcrossList');
+      buildCwClueList('D', 'cwDownList');
+
+      /* ----- wybór hasła i podświetlenie ----- */
+      function selectCwWord(wi, key, focus){
+        cwActiveWord = wi;
+        cwDir = CW_WORDS[wi].dir;
+        var cells = cwWordCells[wi];
+        var valid = key && cells.some(function(co){ return (co.r + ',' + co.c) === key; });
+        if (!valid){
+          var pick = null;
+          for (var i = 0; i < cells.length; i++){ if (cells[i].input.value.toUpperCase() !== cells[i].letter){ pick = cells[i]; break; } }
+          if (!pick) pick = cells[0];
+          key = pick.r + ',' + pick.c;
+        }
+        cwActiveKey = key;
+        refreshCwHighlights();
+        if (focus){ var co = cwCellMap[key]; if (co) co.input.focus(); }
+      }
+      function refreshCwHighlights(){
+        Object.keys(cwCellMap).forEach(function(k){
+          cwCellMap[k].el.classList.remove('in-word', 'active-cell');
         });
-        if (!empty.length) return;
-        var pick = empty[Math.floor(Math.random() * empty.length)];
-        var inp = crossInputs[pick[0]][pick[1]];
-        inp.value = CROSS[pick[0]].answer[pick[1]];
-        inp.classList.remove('bad'); inp.classList.add('ok');
-        hintsUsed++;
-        updateHaslo();
-        showMsg(crossMsg, 'Odkryto jedną literę (podpowiedź ' + hintsUsed + ' z 3).', 'warn');
+        cwWordCells[cwActiveWord].forEach(function(co){ co.el.classList.add('in-word'); });
+        var act = cwCellMap[cwActiveKey];
+        if (act) act.el.classList.add('active-cell');
+        Object.keys(cwClueEls).forEach(function(wi){
+          cwClueEls[wi].classList.toggle('active', parseInt(wi, 10) === cwActiveWord);
+        });
+        var w = CW_WORDS[cwActiveWord];
+        document.getElementById('cwDirLbl').textContent = (cwDir === 'A' ? 'Poziomo ' : 'Pionowo ') + w.n;
+        document.getElementById('cwClueTxt').textContent = w.clue;
+        document.getElementById('cwDirA').setAttribute('aria-pressed', cwDir === 'A' ? 'true' : 'false');
+        document.getElementById('cwDirD').setAttribute('aria-pressed', cwDir === 'D' ? 'true' : 'false');
+      }
+      document.getElementById('cwDirA').addEventListener('click', function(){
+        var co = cwCellMap[cwActiveKey];
+        if (co && co.across >= 0) selectCwWord(co.across, cwActiveKey, true);
+      });
+      document.getElementById('cwDirD').addEventListener('click', function(){
+        var co = cwCellMap[cwActiveKey];
+        if (co && co.down >= 0) selectCwWord(co.down, cwActiveKey, true);
+      });
+      function cwStepWord(delta){
+        var list = CW_WORDS.map(function(w, wi){ return { w: w, wi: wi }; })
+          .filter(function(x){ return x.w.dir === cwDir; })
+          .sort(function(a, b){ return a.w.n - b.w.n; });
+        var pos = 0;
+        list.forEach(function(x, i){ if (x.wi === cwActiveWord) pos = i; });
+        var next = list[(pos + delta + list.length) % list.length];
+        selectCwWord(next.wi, null, true);
+      }
+      document.getElementById('cwPrev').addEventListener('click', function(){ cwStepWord(-1); });
+      document.getElementById('cwNext').addEventListener('click', function(){ cwStepWord(1); });
+
+      /* ----- logika gry ----- */
+      function cwUpdateProgress(){
+        var solvedCount = Object.keys(cwSolved).length;
+        document.getElementById('cwStep').textContent = 'Hasła: ' + solvedCount + ' z ' + CW_WORDS.length;
+        document.getElementById('cwBar').style.width = Math.round((solvedCount / CW_WORDS.length) * 100) + '%';
+        var letters = 0;
+        Object.keys(cwCellMap).forEach(function(k){
+          var co = cwCellMap[k];
+          if (co.input.value.toUpperCase() === co.letter) letters++;
+        });
+        document.getElementById('cwLetters').textContent = 'Litery: ' + letters + ' / ' + cwTotalCells;
+      }
+      function cwAfterEdit(co){
+        [co.across, co.down].forEach(function(wi){ if (wi >= 0) cwEvalWord(wi); });
+        cwUpdateProgress();
+      }
+      function cwEvalWord(wi){
+        if (cwSolved[wi]) return;
+        var cells = cwWordCells[wi];
+        var full = cells.every(function(co){ return co.input.value.toUpperCase() !== ''; });
+        if (!full){ cwWrongFlag[wi] = false; return; }
+        var ok = cells.every(function(co){ return co.input.value.toUpperCase() === co.letter; });
+        if (ok){ solveCwWord(wi, false); return; }
+        if (!cwWrongFlag[wi]){
+          cwWrongFlag[wi] = true;
+          cells.forEach(function(co){
+            if (co.input.value.toUpperCase() !== co.letter){
+              co.el.classList.remove('shake'); void co.el.offsetWidth; co.el.classList.add('shake');
+            }
+          });
+          cwErrorSound();
+          var w = CW_WORDS[wi];
+          showMsg(cwMsg, 'Hasło ' + w.n + ' (' + (w.dir === 'A' ? 'poziomo' : 'pionowo') + ') jest już całe wypełnione, ale któraś litera się nie zgadza. Zwróć uwagę na miejsca przecięć z innymi hasłami.', 'warn');
+        }
+      }
+      function solveCwWord(wi, silent){
+        if (cwSolved[wi]) return;
+        cwSolved[wi] = true;
+        cwWordCells[wi].forEach(function(co, i){
+          co.el.classList.add('solved-cell');
+          co.el.classList.remove('bad-cell');
+          co.input.classList.remove('bad');
+          co.input.classList.add('ok');
+          co.input.style.setProperty('--d', (i * 70) + 'ms');
+          co.input.classList.remove('wave'); void co.input.offsetWidth; co.input.classList.add('wave');
+          co.locked = true;
+          co.input.readOnly = true;
+        });
+        if (cwClueEls[wi]) cwClueEls[wi].classList.add('solved');
+        if (!silent) cwCorrectSound();
+        cwUpdateProgress();
+        if (Object.keys(cwSolved).length === CW_WORDS.length) finishCrossword();
+      }
+      function finishCrossword(){
+        if (cwFinished) return;
+        cwFinished = true;
+        var pts = addPoints('krzyzowka', 40);
+        document.getElementById('cwDone').classList.add('show');
+        showMsg(cwMsg, 'Cała krzyżówka rozwiązana — wszystkie hasła poziome i pionowe są poprawne!' + (pts ? ' Zdobywasz ' + pts + ' pkt.' : ''), 'ok');
+        markDone('krzyzowka', '✓ ukończona');
+        cwFanfareSound();
+        celebrate();
+      }
+      document.getElementById('crossCheck').addEventListener('click', function(){
+        var foundNew = [];
+        Object.keys(cwCellMap).forEach(function(k){
+          var co = cwCellMap[k];
+          if (co.locked) return;
+          var v = co.input.value.toUpperCase();
+          co.input.classList.remove('ok', 'bad');
+          co.el.classList.remove('bad-cell');
+          if (v === co.letter) co.input.classList.add('ok');
+          else if (v){ co.input.classList.add('bad'); co.el.classList.add('bad-cell'); }
+        });
+        CW_WORDS.forEach(function(w, wi){
+          if (cwSolved[wi]) return;
+          var ok = cwWordCells[wi].every(function(co){ return co.input.value.toUpperCase() === co.letter; });
+          if (ok) foundNew.push(wi);
+        });
+        foundNew.forEach(function(wi){ solveCwWord(wi, true); });
+        if (foundNew.length) cwCorrectSound();
+        cwUpdateProgress();
+        if (cwFinished) return;
+        var letters = 0;
+        Object.keys(cwCellMap).forEach(function(k){
+          var co = cwCellMap[k];
+          if (co.input.value.toUpperCase() === co.letter) letters++;
+        });
+        showMsg(cwMsg, 'Rozwiązanych haseł: ' + Object.keys(cwSolved).length + ' z ' + CW_WORDS.length + ' (poprawnych liter: ' + letters + ' z ' + cwTotalCells + '). Czerwone kratki popraw i spróbuj ponownie.', 'warn');
+      });
+      document.getElementById('crossHint').addEventListener('click', function(){
+        if (cwFinished) return;
+        if (cwHints >= 6){ showMsg(cwMsg, 'Wykorzystano już wszystkie sześć podpowiedzi literowych. Dasz radę dalej samodzielnie!', 'warn'); return; }
+        var pool = cwWordCells[cwActiveWord].filter(function(co){ return !co.locked && co.input.value.toUpperCase() !== co.letter; });
+        if (!pool.length){
+          Object.keys(cwCellMap).forEach(function(k){
+            var co = cwCellMap[k];
+            if (!co.locked && co.input.value.toUpperCase() !== co.letter) pool.push(co);
+          });
+        }
+        if (!pool.length) return;
+        var co = pool[Math.floor(Math.random() * pool.length)];
+        co.input.value = co.letter;
+        co.locked = true;
+        co.input.readOnly = true;
+        co.el.classList.add('hinted-cell');
+        co.input.classList.remove('bad', 'pop'); void co.input.offsetWidth; co.input.classList.add('pop');
+        cwHints++;
+        var wiA = co.across, wiD = co.down;
+        if (wiA >= 0) selectCwWord(wiA, co.r + ',' + co.c, false);
+        cwAfterEdit(co);
+        if (wiD >= 0 && wiD !== wiA) cwEvalWord(wiD);
+        showMsg(cwMsg, 'Odkryto jedną literę (podpowiedź ' + cwHints + ' z 6).', 'warn');
+      });
+      document.getElementById('crossHintWord').addEventListener('click', function(){
+        if (cwFinished) return;
+        if (cwSolved[cwActiveWord]){ showMsg(cwMsg, 'To hasło jest już rozwiązane. Wybierz inne z listy definicji.', 'warn'); return; }
+        cwWordCells[cwActiveWord].forEach(function(co){
+          co.input.value = co.letter;
+          if (!co.locked){ co.el.classList.add('hinted-cell'); }
+        });
+        solveCwWord(cwActiveWord, false);
+        if (!cwFinished) showMsg(cwMsg, 'Odkryto całe hasło ' + CW_WORDS[cwActiveWord].n + '. Pozostałe hasła spróbuj rozwiązać samodzielnie.', 'warn');
       });
       document.getElementById('crossReset').addEventListener('click', function(){
-        crossInputs.forEach(function(row){ row.forEach(function(inp){ inp.value = ''; inp.classList.remove('ok', 'bad'); }); });
-        hintsUsed = 0;
-        document.getElementById('hasloVerse').classList.remove('show');
-        crossMsg.className = 'msg';
-        updateHaslo();
+        Object.keys(cwCellMap).forEach(function(k){
+          var co = cwCellMap[k];
+          co.input.value = '';
+          co.locked = false;
+          co.input.readOnly = false;
+          co.input.classList.remove('ok', 'bad', 'wave', 'pop');
+          co.el.classList.remove('solved-cell', 'hinted-cell', 'bad-cell', 'shake');
+        });
+        Object.keys(cwClueEls).forEach(function(wi){ cwClueEls[wi].classList.remove('solved'); });
+        cwSolved = {};
+        cwWrongFlag = {};
+        cwHints = 0;
+        cwFinished = false;
+        document.getElementById('cwDone').classList.remove('show');
+        cwMsg.className = 'msg';
+        selectCwWord(0, null, false);
+        cwUpdateProgress();
       });
+      selectCwWord(0, null, false);
+      cwUpdateProgress();
 
       /* ================= WSPÓLNY SILNIK: REBUSY I QUIZ ================= */
       function makeStageGame(cfg){
