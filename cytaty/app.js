@@ -27,17 +27,143 @@ if(id.startsWith('author-'))$('f0').value=q[1]
 function filter(){
 const found=data.filter(x=>['f0','f1'].every(k=>!$(k).value||$(k).value===x[k==='f0'?1:2+en])&&fold(x.slice(0,7).join(' ')).includes(fold($('search').value.trim())))
 $('count').textContent=found.length?t('Liczba myśli: ','Quotes: ')+found.length:t('Brak wyników. Zmień filtry.','No results. Try other filters.')
-$('results').innerHTML=found.map(x=>card(x)).join('')
+$('results').innerHTML=found.map(x=>card(x).replace('</article>','<button data-poster="'+x[0]+'">'+t('Grafika','Image')+'</button></article>')).join('')
 }
 for(let k of ['search','f0','f1'])$(k).oninput=filter
 filter()
 $('random').onclick=()=>{const a=data.filter(x=>x!==q);location.href=url('quote-'+a[Math.floor(Math.random()*a.length)][0],en)}
-const content=q[4+en]+' — '+q[1]+' • '+q[6]+t(' • tłum. CC','')+' '+q[7]
+const current=toolsForQuotes(q,id,today)
+const content=q=>q[4+en]+' — '+q[1]+' • '+q[6]+t(' • tłum. CC','')+' '+q[7]
 async function copy(text){try{await navigator.clipboard.writeText(text);$('notice').textContent=t('Skopiowano','Copied')}catch{$('notice').textContent=t('Zaznacz tekst i skopiuj ręcznie.','Select and copy manually.')}clearTimeout(timeout);timeout=setTimeout(()=>$('notice').textContent='',2500)}
-$('copy').onclick=()=>copy(content)
+$('copy').onclick=()=>copy(content(current()))
 $('share').textContent=t('Udostępnij','Share')
-$('share').onclick=async()=>{const shareURL=location.origin+url('quote-'+q[0],en);if(navigator.share){try{await navigator.share({title:q[6],url:shareURL})}catch(e){if(e.name!=='AbortError')copy(shareURL)}}else copy(shareURL)}
+$('share').onclick=async()=>{const q=current();const shareURL=location.origin+url('quote-'+q[0],en);if(navigator.share){try{await navigator.share({title:q[6],url:shareURL})}catch(e){if(e.name!=='AbortError')copy(shareURL)}}else copy(shareURL)}
 scrollTo(0,0)
 }
 
+let timer
+function toolsForQuotes(q,id,today){
+ clearInterval(timer)
+ const hero=document.querySelector('.hero'),panel=hero.lastElementChild
+ const carousel=!id||id==='day'
+ const order=data.slice(data.indexOf(today)).concat(data.slice(0,data.indexOf(today)))
+ let index=0,playing=carousel&&!matchMedia('(prefers-reduced-motion: reduce)').matches
+ const area=document.createElement('div')
+ panel.append(area)
+ area.className='row controls'
+ area.innerHTML=(carousel?'<button id="prev" aria-label="'+t('Poprzednia myśl','Previous quote')+'">←</button><span id="position"></span><button id="next" aria-label="'+t('Następna myśl','Next quote')+'">→</button><button id="pause"></button>':'')+'<button class="primary" id="graphic">'+t('Utwórz grafikę','Create image')+'</button>'
+ function pause(){playing=false;if(carousel)$('pause').textContent=t('Wznów','Resume')}
+ function play(){playing=true;$('pause').textContent=t('Pauza','Pause')}
+ function move(step){
+ index=(index+step+order.length)%order.length
+ q=order[index]
+ const article=panel.querySelector('article')
+ article.querySelector('small').textContent=q[2+en]
+ article.querySelector('blockquote').textContent='“'+q[4+en]+'”'
+ const [author,book,read]=article.querySelectorAll('a')
+ author.href=url('author-'+authorId(q),en);author.textContent=q[1]
+ book.href=q[7];book.textContent=q[6]+' ↗'
+ read.href=url('quote-'+q[0],en)
+ panel.firstElementChild.textContent=index?t('Z kolekcji','From the collection'):t('Myśl dnia','Quote of the day')+' · '+stamp
+ $('position').textContent=(index+1)+' / '+order.length
+ if(id==='day')hero.nextElementSibling.innerHTML='<small>'+t('Kontekst • opracowanie CC','Context • CC editorial')+'</small><p>'+q[12+en]+'</p>'+t('<p>Oryginał • '+q[5]+'</p><p>Przekład własny Christian Culture z angielskiego.</p>','')+'<strong>'+q[8+en]+'</strong><p>'+q[10+en]+'</p><a href="https://polskieradio.cc/biblia-christian-culture/">'+t('Otwórz Biblię','Open the Bible')+' ↗</a>'
+ }
+ if(carousel){
+ move(0);playing?play():pause()
+ $('prev').onclick=()=>{pause();move(-1)}
+ $('next').onclick=()=>{pause();move(1)}
+ $('pause').onclick=()=>playing?pause():play()
+ panel.onfocusin=e=>{if(e.target!==$('pause'))pause()}
+ timer=setInterval(()=>{if(playing&&!document.hidden&&!panel.matches(':hover')&&!getSelection().toString())move(1)},12000)
+ }
+ $('graphic').onclick=()=>poster(q)
+ $('results').onclick=e=>{if(e.target.dataset.poster)poster(data.find(x=>x[0]===e.target.dataset.poster))}
+ async function poster(x){
+ pause()
+ const box=document.createElement('dialog')
+ box.setAttribute('aria-label',t('Grafika do udostępnienia','Share image'))
+ box.innerHTML='<button autofocus>'+t('Zamknij','Close')+' ×</button><canvas width="1600" height="900"></canvas><div class="row"><a class="pill primary">'+t('Pobierz PNG','Download PNG')+'</a><button hidden>'+t('Udostępnij grafikę','Share image')+'</button></div><p role="status"></p>'
+ document.body.append(box)
+ const c=box.querySelector('canvas'),ctx=c.getContext('2d'),a=box.querySelector('a'),share=box.querySelector('[hidden]')
+ c.setAttribute('aria-label',x[4+en]+' — '+x[1])
+ box.firstChild.onclick=()=>box.close()
+ box.onclose=()=>{if(a.href)URL.revokeObjectURL(a.href);box.remove()}
+ box.showModal()
+ const inputs=document.createElement('div')
+ inputs.className='row choices'
+ inputs.innerHTML='<button id="own">'+t('Wgraj własne tło','Choose your photo')+'</button><input hidden type="file" multiple accept="image/jpeg,image/png,image/webp"><select aria-label="'+t('Tło','Background')+'"><option>'+t('Złoty świt','Golden dawn')+'</option><option>'+t('Błękit','Sky')+'</option><option>'+t('Szałwia','Sage')+'</option></select><select aria-label="'+t('Format','Format')+'"><option>16:9</option><option>1:1</option><option>9:16</option></select><small>'+t('Zdjęcia zostają na urządzeniu • JPG, PNG, WebP • do 12 MB każde','Photos stay on your device • JPG, PNG, WebP • up to 12 MB each')+'</small>'
+ box.insertBefore(inputs,c)
+ const [theme,ratio]=inputs.querySelectorAll('select'),picker=inputs.querySelector('input')
+ let files=[],version=0
+ $('own').onclick=()=>picker.click()
+ picker.onchange=()=>{
+ if(!picker.files.length)return
+ const selected=Array.from(picker.files)
+ picker.value=''
+ if(selected.length>12||selected.some(f=>!/^image\/(jpeg|png|webp)$/.test(f.type)||f.size>12*1024*1024)){
+ box.lastChild.textContent=t('Wybierz do 12 zdjęć JPG, PNG lub WebP po maks. 12 MB.','Choose up to 12 JPG, PNG or WebP images, 12 MB each.');return}
+ files=selected
+ theme.length=3
+ files.forEach((f,i)=>theme.add(new Option(t('Moje zdjęcie ','My photo ')+(i+1))))
+ theme.selectedIndex=3;draw()
+ }
+ theme.onchange=ratio.onchange=draw
+ draw()
+ async function draw(){
+ const rev=++version,idx=theme.selectedIndex,fmt=ratio.selectedIndex
+ box.lastChild.textContent=''
+ if(a.href)URL.revokeObjectURL(a.href)
+ a.removeAttribute('href');a.removeAttribute('download');a.hidden=share.hidden=true
+ const w=c.width=fmt?1080:1600,h=c.height=[900,1080,1920][fmt]
+ let img
+ if(idx>=3){
+ const src=URL.createObjectURL(files[idx-3])
+ try{
+ img=new Image();img.src=src;await img.decode()
+ if(img.naturalWidth*img.naturalHeight>32000000)throw Error()
+ }catch{if(rev===version){theme.selectedIndex=0;draw();box.lastChild.textContent=t('Nie można odczytać zdjęcia. Spróbuj mniejszego pliku.','Cannot read image. Try a smaller file.')}return}
+ finally{URL.revokeObjectURL(src)}
+ }
+ if(!box.open||rev!==version)return
+ if(img){
+ const scale=Math.max(w/img.width,h/img.height)
+ ctx.drawImage(img,(w-img.width*scale)*(fmt?.75:.5),(h-img.height*scale)/2,img.width*scale,img.height*scale)
+ }
+ const grad=fmt?ctx.createLinearGradient(0,0,0,h):ctx.createLinearGradient(0,0,w,0)
+ grad.addColorStop(0,'#fffaf1');grad.addColorStop(fmt?.49:.4,'rgba(255,250,241,.94)')
+ grad.addColorStop(fmt?.79:.72,img?'rgba(255,250,241,0)': ['#f8deb4','#c7deef','#c6d9cd'][idx])
+ grad.addColorStop(1,img?'rgba(255,250,241,0)':['#d99849','#799ebf','#81a390'][idx])
+ ctx.fillStyle=grad;ctx.fillRect(0,0,w,h)
+ if(fmt===1)ctx.scale(.8,.8)
+ const ink='#101a2d',gold='#97601c'
+ function line(str,font,y,color=ink){ctx.font=font;ctx.fillStyle=color;ctx.fillText(str,80,y)}
+ line('C H R I S T I A N   C U L T U R E','bold 23px Arial',78,gold)
+ line(t('Złote Myśli','Words of Wisdom'),'bold 62px Georgia',144)
+ ctx.fillStyle=gold;ctx.fillRect(80,184,120,4)
+ let size=84,rows
+ do{
+ rows=[''];ctx.font=size+'px Georgia'
+ for(const word of (t('„','“')+x[4+en]+'”').split(' ')){
+ const i=rows.length-1,v=(rows[i]+' '+word).trim()
+ if(ctx.measureText(v).width>(fmt?920:715))rows.push(word);else rows[i]=v
+ }
+ if(rows.length*size*1.12<=404)break
+ size-=2
+ }while(size>28)
+ rows.forEach((v,i)=>line(v,size+'px Georgia',430+(i-(rows.length-1)/2)*size*1.12+size*.3))
+ line('—  '+x[1],'42px Arial',702)
+ if(fmt){ctx.fillStyle='#fffaf1';ctx.fillRect(0,fmt===1?1225:1790,1400,130)}
+ line('polskieradio.cc/cytaty','bold 39px Arial',fmt?(fmt===1?1300:1870):830,'#a84400')
+ c.toBlob(blob=>{
+ if(!box.open||!blob||rev!==version)return; a.hidden=false
+ const file=new File([blob],'CC-'+x[0]+'-'+(en?'en':'pl')+'.png',{type:'image/png'})
+ a.href=URL.createObjectURL(blob);a.download=file.name
+ if(navigator.canShare?.({files:[file]})){
+ share.hidden=false;share.onclick=async()=>{try{await navigator.share({files:[file]})}catch(err){if(err.name!=='AbortError')box.lastChild.textContent=t('Pobierz plik PNG.','Download the PNG file.')}}
+ }
+ })
+ }
+ }
+ return ()=>q
+}
 render();setInterval(()=>{if(day()!==stamp)render()},30000)

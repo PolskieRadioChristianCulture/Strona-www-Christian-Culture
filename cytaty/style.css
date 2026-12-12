@@ -21,3 +21,11 @@ input{flex:1;min-width:180px;cursor:text}footer{margin-top:48px;border-top:1px s
 .primary{color:white;background:#bd5100;border:none}.primary:hover{color:white;background:#984200}
 #notice{position:fixed;bottom:15px;left:5%;background:#17273a;color:white;border-radius:20px;padding:10px 20px}#notice:empty{display:none}
 @media(max-width:800px){.hero,.grid{grid-template-columns:1fr;gap:18px}.hero{padding:24px 0}header{gap:5px}.brand{font-size:11px}nav{gap:6px}button,.pill,select{padding:10px 13px}input{flex-basis:100%}.lead{font-size:20px}h1{font-size:50px}}
+
+.controls{margin:16px 0;gap:8px}.controls button{min-width:44px;justify-content:center}
+dialog{background:var(--paper);color:var(--ink);width:min(980px,96%);border:none;border-radius:20px;padding:16px}
+dialog::backdrop{background:#071425bf}canvas{display:block;width:100%;margin:12px auto;border-radius:12px}
+[hidden]{display:none}[data-poster]{margin-left:10px}
+.hero>div{min-width:0}.feature{overflow-wrap:anywhere}
+
+.choices{margin-top:12px}.choices small{letter-spacing:0;text-transform:none;font-size:13px}dialog canvas{width:auto;max-width:100%;max-height:50dvh}dialog{max-height:94dvh}dialog [hidden]{display:none}
