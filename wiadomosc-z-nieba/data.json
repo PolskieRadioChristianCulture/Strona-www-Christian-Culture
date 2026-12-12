@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:47:33.018Z",
+  "generatedAt": "2026-12-12T08:44:06.638Z",
   "environment": "PRODUCTION",
   "mode": "PRODUCTION_LIVE",
   "autoPublishEnabled": true,
@@ -44,104 +44,6 @@
   "tenDays": [
     {
       "dayIndex": 1,
-      "runDate": "2026-12-02",
-      "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-12-02",
-      "idempotencyKey": "wzn:2026-12-02:day:336",
-      "verse": {
-        "day": 336,
-        "reference": "Księga Izajasza 25:8",
-        "referencePl": "Księga Izajasza 25,8",
-        "text": "Połknie śmierć w zwycięstwie, a Pan BÓG otrze łzy z każdego oblicza i zdejmie z całej ziemi hańbę swego ludu, bo tak PAN powiedział.",
-        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
-        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
-        "canonicalVerified": true,
-        "sha256": "397eb80b938daddc44864a3bdffa33a26e677e635beeb1f335cb48b124b60cbb"
-      },
-      "themeId": "brak_nadziei",
-      "themeLabel": "Brak nadziei — nowy początek",
-      "sections": {
-        "hook": "🌅 Dzisiaj możesz zacząć od nowa.",
-        "verseBlock": "📖 „Połknie śmierć w zwycięstwie, a Pan BÓG otrze łzy z każdego oblicza i zdejmie z całej ziemi hańbę swego ludu, bo tak PAN powiedział.”\nKsięga Izajasza 25,8 — przekład UBG-2025.",
-        "reflection": "Gdy coś nie wyszło raz czy kolejny, najłatwiej uwierzyć, że nic już się nie zmieni. Słowo Boże niesie jednak inną perspektywę: historia człowieka z Bogiem nie kończy się w miejscu upadku ani łez. W Chrystusie zawsze istnieje droga ku odnowie, która zaczyna się od dzisiejszego zaufania.",
-        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Przeczytaj dzisiaj fragment Biblii.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.",
-        "signature": "❤️ Wiadomości z nieba | Christian Culture"
-      },
-      "bodyText": "🌅 Dzisiaj możesz zacząć od nowa.\n\n📖 „Połknie śmierć w zwycięstwie, a Pan BÓG otrze łzy z każdego oblicza i zdejmie z całej ziemi hańbę swego ludu, bo tak PAN powiedział.”\nKsięga Izajasza 25,8 — przekład UBG-2025.\n\nGdy coś nie wyszło raz czy kolejny, najłatwiej uwierzyć, że nic już się nie zmieni. Słowo Boże niesie jednak inną perspektywę: historia człowieka z Bogiem nie kończy się w miejscu upadku ani łez. W Chrystusie zawsze istnieje droga ku odnowie, która zaczyna się od dzisiejszego zaufania.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/werset-dnia/generated/werset-day-336-ksiega-izajasza-25-8.jpg",
-      "actionUrl": "https://polskieradio.cc/werset-dnia",
-      "theology": {
-        "ok": true,
-        "passedCount": 10,
-        "totalCount": 10,
-        "checks": [
-          {
-            "id": "source_verified",
-            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
-            "passed": true,
-            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
-          },
-          {
-            "id": "verbatim_quote_preserved",
-            "label": "Dosłowny cytat biblijny zachowany w 100%",
-            "passed": true,
-            "detail": "Księga Izajasza 25,8"
-          },
-          {
-            "id": "five_elements_present",
-            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
-            "passed": true,
-            "detail": "zdania refleksji: 3, długość: 286 zn."
-          },
-          {
-            "id": "publisher_disclosed",
-            "label": "Jawne oznaczenie wydawcy Christian Culture",
-            "passed": true,
-            "detail": "wydawca: Christian Culture"
-          },
-          {
-            "id": "no_supernatural_impersonation",
-            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_prosperity_or_guilt_manipulation",
-            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_unbiblical_jesus_quotes",
-            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_nonbiblical_traditions",
-            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_internal_jargon",
-            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "link_integrity",
-            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
-            "passed": true,
-            "detail": "https://polskieradio.cc/werset-dnia"
-          }
-        ]
-      }
-    },
-    {
-      "dayIndex": 2,
       "runDate": "2026-12-03",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-03",
@@ -239,7 +141,7 @@
       }
     },
     {
-      "dayIndex": 3,
+      "dayIndex": 2,
       "runDate": "2026-12-04",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-04",
@@ -337,7 +239,7 @@
       }
     },
     {
-      "dayIndex": 4,
+      "dayIndex": 3,
       "runDate": "2026-12-05",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-05",
@@ -435,7 +337,7 @@
       }
     },
     {
-      "dayIndex": 5,
+      "dayIndex": 4,
       "runDate": "2026-12-06",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-06",
@@ -533,7 +435,7 @@
       }
     },
     {
-      "dayIndex": 6,
+      "dayIndex": 5,
       "runDate": "2026-12-07",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-07",
@@ -631,7 +533,7 @@
       }
     },
     {
-      "dayIndex": 7,
+      "dayIndex": 6,
       "runDate": "2026-12-08",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-08",
@@ -729,7 +631,7 @@
       }
     },
     {
-      "dayIndex": 8,
+      "dayIndex": 7,
       "runDate": "2026-12-09",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-09",
@@ -827,7 +729,7 @@
       }
     },
     {
-      "dayIndex": 9,
+      "dayIndex": 8,
       "runDate": "2026-12-10",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-10",
@@ -925,7 +827,7 @@
       }
     },
     {
-      "dayIndex": 10,
+      "dayIndex": 9,
       "runDate": "2026-12-11",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-11",
@@ -976,6 +878,104 @@
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
             "detail": "zdania refleksji: 3, długość: 284 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 10,
+      "runDate": "2026-12-12",
+      "status": "PUBLISHED_LIVE",
+      "postId": "wzn_post_2026-12-12",
+      "idempotencyKey": "wzn:2026-12-12:day:346",
+      "verse": {
+        "day": 346,
+        "reference": "Księga Jeremiasza 31:3",
+        "referencePl": "Księga Jeremiasza 31,3",
+        "text": "Powiedz: Dawno PAN mi się ukazał, mówiąc: Owszem, umiłowałem cię wieczną miłością, dlatego przyciągam cię swoim miłosierdziem.",
+        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
+        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
+        "canonicalVerified": true,
+        "sha256": "3b9e18fecbfd179d8bef358ade7d9642042192de563824cb0a82264c74df2806"
+      },
+      "themeId": "poczucie_winy",
+      "themeLabel": "Poczucie winy — przebaczenie i łaska",
+      "sections": {
+        "hook": "💬 Bóg nie zamyka drzwi przed szczerym sercem.",
+        "verseBlock": "📖 „Powiedz: Dawno PAN mi się ukazał, mówiąc: Owszem, umiłowałem cię wieczną miłością, dlatego przyciągam cię swoim miłosierdziem.”\nKsięga Jeremiasza 31,3 — przekład UBG-2025.",
+        "reflection": "Ukrywanie błędów przed sobą i Bogiem tylko pogłębia ciężar sumienia, natomiast szczerość otwiera drogę do wolności. Słowo Boże jasno wskazuje, że przebaczenie jest darem Bożego miłosierdzia przez Jezusa Chrystusa, a nie nagrodą za bezbłędność. Dzisiaj możesz przyjść przed Boga w prawdzie i odetchnąć nowym początkiem.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Zatrzymaj się na chwilę modlitwy.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "💬 Bóg nie zamyka drzwi przed szczerym sercem.\n\n📖 „Powiedz: Dawno PAN mi się ukazał, mówiąc: Owszem, umiłowałem cię wieczną miłością, dlatego przyciągam cię swoim miłosierdziem.”\nKsięga Jeremiasza 31,3 — przekład UBG-2025.\n\nUkrywanie błędów przed sobą i Bogiem tylko pogłębia ciężar sumienia, natomiast szczerość otwiera drogę do wolności. Słowo Boże jasno wskazuje, że przebaczenie jest darem Bożego miłosierdzia przez Jezusa Chrystusa, a nie nagrodą za bezbłędność. Dzisiaj możesz przyjść przed Boga w prawdzie i odetchnąć nowym początkiem.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/werset-dnia/generated/werset-day-346-ksiega-jeremiasza-31-3.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "Księga Jeremiasza 31,3"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 318 zn."
           },
           {
             "id": "publisher_disclosed",
