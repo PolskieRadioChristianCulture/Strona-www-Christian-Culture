@@ -1,0 +1,967 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Rozrywka Christian Culture — krzyżówka, rebusy i gry biblijne</title>
+    <meta name="description" content="Biblijna krzyżówka z hasłem, rebusy obrazkowe, quiz wiedzy, układanie wersetów i gry logiczne. Rozrywka dla całej rodziny od Christian Culture." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+      body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+    </style>
+    <style>
+      :root{
+        --bg:#ffffff; --bg2:#f4f4f2; --panel:#ffffff; --panel2:#f7f6f3;
+        --ink:#17140f; --muted:#5d594f; --line:#e3e0d8;
+        --orange:#e85d04; --orange-dark:#bc4a02; --orange-soft:#fdeee1;
+        --green:#177245; --green-soft:#e2f2e8; --red:#b3261e; --red-soft:#fbe9e7;
+        --gold:#b07d10;
+        --shadow:0 10px 30px rgba(20,16,8,.08);
+        --radius:18px;
+      }
+      @media (prefers-color-scheme: dark){
+        :root{
+          --bg:#0f0e0c; --bg2:#161411; --panel:#191713; --panel2:#201d18;
+          --ink:#f4f1ea; --muted:#b3aca0; --line:#332f28;
+          --orange:#ff7a1a; --orange-dark:#ff9440; --orange-soft:#3a2410;
+          --green:#4cc07e; --green-soft:#14301f; --red:#ff8a80; --red-soft:#3a1713;
+          --shadow:0 10px 30px rgba(0,0,0,.45);
+        }
+      }
+      *{box-sizing:border-box}
+      html{scroll-behavior:smooth}
+      body{margin:0;background:var(--bg);color:var(--ink);
+        font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+        font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+      h1,h2,h3,.serif{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif}
+      a{color:var(--orange-dark)}
+      button{font:inherit;cursor:pointer}
+      :focus-visible{outline:3px solid var(--orange);outline-offset:2px;border-radius:6px}
+
+      /* ---------- pasek aplikacji ---------- */
+      .appbar{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line);
+        display:flex;align-items:center;gap:10px;padding:8px 14px}
+      .appbar .brand{font-weight:800;font-size:.86rem;letter-spacing:.02em;white-space:nowrap}
+      .appbar .brand em{font-style:normal;color:var(--orange)}
+      .score{margin-left:auto;display:flex;align-items:center;gap:8px;background:var(--orange-soft);
+        color:var(--orange-dark);font-weight:800;font-size:.9rem;border-radius:999px;padding:6px 14px;white-space:nowrap}
+      @media (prefers-color-scheme: dark){.score{color:var(--orange)}}
+      .score small{font-weight:600;opacity:.75}
+
+      nav.games{position:sticky;top:53px;z-index:49;background:var(--bg);border-bottom:1px solid var(--line);
+        display:flex;flex-wrap:wrap;gap:8px;padding:10px 14px}
+      nav.games button{flex:0 0 auto;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);
+        border-radius:999px;padding:8px 16px;font-weight:700;font-size:.88rem;min-height:44px}
+      nav.games button[aria-current="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+      @media (prefers-color-scheme: dark){nav.games button[aria-current="true"]{background:var(--orange);border-color:var(--orange);color:#171106}}
+
+      main{max-width:860px;margin:0 auto;padding:0 16px 56px}
+      .view{display:none}
+      .view.active{display:block;animation:viewIn .28s ease}
+      @keyframes viewIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+      @media (prefers-reduced-motion: reduce){.view.active{animation:none} html{scroll-behavior:auto}}
+
+      /* ---------- hero ---------- */
+      .hero{padding:38px 0 8px;text-align:left}
+      .hero .addr{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+        color:var(--orange-dark);border:1.5px solid var(--orange);border-radius:999px;padding:5px 14px;margin-bottom:18px}
+      @media (prefers-color-scheme: dark){.hero .addr{color:var(--orange)}}
+      .hero h1{font-size:clamp(2.9rem,9vw,4.6rem);line-height:.98;margin:0 0 14px;font-weight:700}
+      .hero h1 span{color:var(--orange)}
+      .hero p.lead{font-size:1.13rem;color:var(--muted);max-width:34em;margin:0 0 10px}
+      .hero blockquote{margin:22px 0 0;padding:18px 20px;background:var(--panel2);border-radius:var(--radius);
+        font-family:"Cormorant Garamond",Georgia,serif;font-size:1.35rem;line-height:1.35}
+      .hero blockquote footer{font-family:"Public Sans",sans-serif;font-size:.82rem;color:var(--muted);margin-top:8px}
+
+      /* ---------- menu gier ---------- */
+      .menu{margin-top:34px;border-top:2px solid var(--ink)}
+      .menu-item{display:flex;align-items:center;gap:16px;width:100%;text-align:left;background:none;border:none;
+        border-bottom:1px solid var(--line);padding:18px 6px;color:var(--ink);min-height:76px}
+      .menu-item:hover{background:var(--panel2)}
+      .menu-item .num{font-family:"Cormorant Garamond",serif;font-size:1.7rem;font-weight:700;color:var(--orange);width:44px;flex:0 0 auto;text-align:center}
+      .menu-item .txt{flex:1;min-width:0}
+      .menu-item .txt b{display:block;font-size:1.06rem}
+      .menu-item .txt span{display:block;color:var(--muted);font-size:.9rem;margin-top:2px}
+      .menu-item .meta{flex:0 0 auto;text-align:right}
+      .menu-item .pts{display:block;font-weight:800;color:var(--orange-dark);font-size:.85rem}
+      @media (prefers-color-scheme: dark){.menu-item .pts{color:var(--orange)}}
+      .menu-item .done{display:block;font-size:.78rem;color:var(--green);font-weight:700}
+      .menu-item .arr{font-size:1.3rem;color:var(--muted);flex:0 0 auto}
+
+      .howto{margin-top:30px;background:var(--bg2);border-radius:var(--radius);padding:20px 22px}
+      .howto h2{margin:0 0 8px;font-size:1.5rem}
+      .howto ul{margin:0;padding-left:20px;color:var(--muted)}
+      .howto li{margin:4px 0}
+
+      /* ---------- nagłówki gier ---------- */
+      .game-head{padding:30px 0 6px}
+      .game-head .back{background:none;border:none;color:var(--orange-dark);font-weight:700;padding:8px 4px;min-height:44px}
+      @media (prefers-color-scheme: dark){.game-head .back{color:var(--orange)}}
+      .game-head h2{font-size:clamp(2rem,6.5vw,2.9rem);margin:2px 0 6px;line-height:1.05}
+      .game-head p{color:var(--muted);margin:0;max-width:36em}
+      .progress-line{display:flex;align-items:center;gap:12px;margin:18px 0 4px;font-weight:700;font-size:.9rem}
+      .bar{flex:1;height:10px;background:var(--bg2);border-radius:99px;overflow:hidden;border:1px solid var(--line)}
+      .bar i{display:block;height:100%;background:var(--orange);width:0;transition:width .35s ease}
+
+      .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;border:none;
+        padding:12px 22px;font-weight:800;font-size:.95rem;min-height:48px;text-decoration:none}
+      .btn-primary{background:var(--orange);color:#fff}
+      .btn-primary:hover{background:var(--orange-dark)}
+      .btn-ghost{background:var(--panel);color:var(--ink);border:1.5px solid var(--line)}
+      .btn-ghost:hover{border-color:var(--ink)}
+      .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+      .msg{margin-top:14px;font-weight:700;border-radius:12px;padding:12px 16px;display:none}
+      .msg.show{display:block}
+      .msg.ok{background:var(--green-soft);color:var(--green)}
+      .msg.warn{background:var(--orange-soft);color:var(--orange-dark)}
+      @media (prefers-color-scheme: dark){.msg.warn{color:var(--orange)}}
+      .msg.bad{background:var(--red-soft);color:var(--red)}
+
+      /* ---------- krzyżówka ---------- */
+      .cross-wrap{margin-top:10px;display:grid;gap:22px}
+      .cross-row .clue{font-size:.98rem;margin-bottom:8px}
+      .cross-row .clue b{color:var(--orange-dark);margin-right:6px}
+      @media (prefers-color-scheme: dark){.cross-row .clue b{color:var(--orange)}}
+      .cells{display:flex;gap:4px;margin-left:calc(var(--off) * (var(--cell) + 4px))}
+      :root{--cell:min(40px,9.4vw)}
+      .cells input{width:var(--cell);height:var(--cell);flex:0 0 auto;text-align:center;font-size:calc(var(--cell)*.5);
+        font-weight:800;text-transform:uppercase;border:2px solid var(--line);border-radius:9px;
+        background:var(--panel);color:var(--ink);padding:0;caret-color:var(--orange)}
+      .cells input.hl{border-color:var(--orange);background:var(--orange-soft)}
+      .cells input.ok{border-color:var(--green);background:var(--green-soft);color:var(--green)}
+      .cells input.bad{border-color:var(--red);background:var(--red-soft);color:var(--red)}
+      .haslo{margin-top:26px;background:var(--ink);color:var(--bg);border-radius:var(--radius);padding:20px;text-align:center}
+      @media (prefers-color-scheme: dark){.haslo{background:var(--panel2);color:var(--ink);border:1px solid var(--line)}}
+      .haslo .lbl{font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;opacity:.75}
+      .haslo .word{display:flex;justify-content:center;gap:5px;margin-top:12px;flex-wrap:wrap}
+      .haslo .word span{width:min(36px,8.8vw);height:46px;display:flex;align-items:center;justify-content:center;
+        border:2px solid var(--orange);border-radius:9px;font-family:"Cormorant Garamond",serif;
+        font-size:1.55rem;font-weight:700;color:var(--orange)}
+      .haslo .verse{display:none;margin-top:14px;font-family:"Cormorant Garamond",serif;font-size:1.25rem;line-height:1.4}
+      .haslo .verse.show{display:block}
+      .haslo .verse small{display:block;font-family:"Public Sans",sans-serif;font-size:.8rem;opacity:.75;margin-top:6px}
+
+      /* ---------- rebusy / quiz / nie pasuje ---------- */
+      .stage{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+        box-shadow:var(--shadow);padding:24px 20px;margin-top:14px}
+      .rebus-symbols{font-size:clamp(2.6rem,11vw,4rem);text-align:center;letter-spacing:.12em;
+        padding:18px 6px;line-height:1.3;word-break:break-word}
+      .stage .q{font-family:"Cormorant Garamond",serif;font-size:1.45rem;line-height:1.3;margin:0 0 6px}
+      .options{display:grid;gap:10px;margin-top:16px}
+      .options button{text-align:left;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);
+        border-radius:12px;padding:14px 16px;font-weight:600;font-size:1rem;min-height:52px;width:100%}
+      .options button:hover:not(:disabled){border-color:var(--orange)}
+      .options button:disabled{cursor:default;opacity:.85}
+      .options button.correct{border-color:var(--green);background:var(--green-soft);color:var(--green);font-weight:800;opacity:1}
+      .options button.wrong{border-color:var(--red);background:var(--red-soft);color:var(--red);opacity:1}
+      .explain{display:none;margin-top:16px;background:var(--panel2);border-radius:12px;padding:14px 16px;color:var(--muted)}
+      .explain.show{display:block}
+      .explain b{color:var(--ink)}
+      .explain .ref{font-weight:700;color:var(--orange-dark)}
+      @media (prefers-color-scheme: dark){.explain .ref{color:var(--orange)}}
+      .final{text-align:center;padding:10px 0 4px}
+      .final .big{font-family:"Cormorant Garamond",serif;font-size:2.2rem;margin:6px 0}
+      .final .score-big{font-size:3rem;font-weight:800;color:var(--orange);font-family:"Cormorant Garamond",serif}
+
+      /* ---------- werset ---------- */
+      .verse-target{min-height:64px;border:2px dashed var(--line);border-radius:14px;padding:12px;
+        display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px;background:var(--panel2)}
+      .verse-target:empty::after{content:"Dotknij słów poniżej, aby ułożyć werset…";color:var(--muted);font-size:.92rem}
+      .tiles{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+      .tile{border:1.5px solid var(--ink);background:var(--panel);color:var(--ink);border-radius:999px;
+        padding:10px 18px;font-weight:700;font-size:1rem;min-height:46px}
+      .tile:hover{border-color:var(--orange);color:var(--orange-dark)}
+      .tile.used{visibility:hidden}
+      .tile.picked{background:var(--orange);border-color:var(--orange);color:#fff}
+      .verse-ref{margin-top:14px;font-weight:700;color:var(--muted);display:none}
+      .verse-ref.show{display:block}
+
+      /* ---------- memory ---------- */
+      .memory-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}
+      .mcard{aspect-ratio:3/3.4;border:none;border-radius:14px;font-size:clamp(1.7rem,8vw,2.4rem);
+        display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+        background:var(--orange);color:#fff;min-height:64px;padding:6px;transition:transform .18s ease}
+      .mcard .back{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:1.3rem;letter-spacing:.05em}
+      .mcard .cap{font-size:.62rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;display:none}
+      .mcard.open{background:var(--panel);border:2px solid var(--line);color:var(--ink)}
+      .mcard.open .cap{display:block;color:var(--muted)}
+      .mcard.matched{background:var(--green-soft);border:2px solid var(--green);color:var(--ink)}
+      .mcard.matched .cap{display:block;color:var(--green)}
+      .mem-stats{display:flex;gap:18px;font-weight:700;margin-top:14px;flex-wrap:wrap}
+      .mem-stats span b{color:var(--orange-dark)}
+      @media (prefers-color-scheme: dark){.mem-stats span b{color:var(--orange)}}
+
+      footer.site{border-top:1px solid var(--line);margin-top:54px;padding:26px 16px 10px;text-align:center;color:var(--muted);font-size:.9rem}
+      footer.site nav{display:flex;justify-content:center;gap:8px 22px;flex-wrap:wrap;margin-bottom:12px}
+      footer.site a{font-weight:700;text-decoration:none;padding:8px 4px;display:inline-block}
+      footer.site a:hover{text-decoration:underline}
+    </style>
+  </head>
+  <body>
+    <div class="appbar">
+      <span class="brand">Rozrywka <em>Christian Culture</em></span>
+      <span class="score" aria-live="polite">⭐ <span id="scoreVal">0</span> <small>pkt</small></span>
+    </div>
+
+    <nav class="games" aria-label="Wybierz grę">
+      <button type="button" data-go="home" aria-current="true">🏠 Start</button>
+      <button type="button" data-go="krzyzowka">Krzyżówka</button>
+      <button type="button" data-go="rebusy">Rebusy</button>
+      <button type="button" data-go="quiz">Quiz biblijny</button>
+      <button type="button" data-go="werset">Ułóż werset</button>
+      <button type="button" data-go="memory">Memory</button>
+      <button type="button" data-go="niepasuje">Co nie pasuje?</button>
+    </nav>
+
+    <main>
+      <!-- ============ START ============ -->
+      <section class="view active" id="view-home">
+        <div class="hero">
+          <span class="addr">polskieradio.cc/rozrywka</span>
+          <h1>Biblijne zabawy<br />dla <span>całej rodziny</span></h1>
+          <p class="lead">Krzyżówka z hasłem, rebusy obrazkowe, quiz wiedzy, układanie wersetów i gry logiczne. Krótka chwila przy Słowie — w domu, w drodze i z dziećmi przy stole.</p>
+          <blockquote>
+            „Twoje słowo jest lampą dla moich stóp i światłem na mojej ścieżce.”
+            <footer>Księga Psalmów 119,105</footer>
+          </blockquote>
+        </div>
+
+        <div class="menu" role="list">
+          <button type="button" class="menu-item" data-go="krzyzowka">
+            <span class="num">1</span>
+            <span class="txt"><b>Krzyżówka biblijna</b><span>Osiem haseł z historii biblijnych. Pomarańczowa kolumna odkryje hasło główne.</span></span>
+            <span class="meta"><span class="pts">do 40 pkt</span><span class="done" data-done="krzyzowka"></span></span>
+            <span class="arr" aria-hidden="true">→</span>
+          </button>
+          <button type="button" class="menu-item" data-go="rebusy">
+            <span class="num">2</span>
+            <span class="txt"><b>Rebusy obrazkowe</b><span>Sześć historii biblijnych zapisanych obrazkami. Rozpoznasz je wszystkie?</span></span>
+            <span class="meta"><span class="pts">do 60 pkt</span><span class="done" data-done="rebusy"></span></span>
+            <span class="arr" aria-hidden="true">→</span>
+          </button>
+          <button type="button" class="menu-item" data-go="quiz">
+            <span class="num">3</span>
+            <span class="txt"><b>Quiz biblijny</b><span>Dziesięć pytań — od Księgi Rodzaju po Ewangelię. Po każdym odpowiedź z wyjaśnieniem.</span></span>
+            <span class="meta"><span class="pts">do 100 pkt</span><span class="done" data-done="quiz"></span></span>
+            <span class="arr" aria-hidden="true">→</span>
+          </button>
+          <button type="button" class="menu-item" data-go="werset">
+            <span class="num">4</span>
+            <span class="txt"><b>Ułóż werset</b><span>Pomieszane słowa czekają na właściwą kolejność. Trzy wersety do ułożenia.</span></span>
+            <span class="meta"><span class="pts">do 45 pkt</span><span class="done" data-done="werset"></span></span>
+            <span class="arr" aria-hidden="true">→</span>
+          </button>
+          <button type="button" class="menu-item" data-go="memory">
+            <span class="num">5</span>
+            <span class="txt"><b>Memory biblijne</b><span>Osiem par symboli: ryba, gołębica, kotwica, korona… Znajdź je w jak najmniejszej liczbie ruchów.</span></span>
+            <span class="meta"><span class="pts">do 30 pkt</span><span class="done" data-done="memory"></span></span>
+            <span class="arr" aria-hidden="true">→</span>
+          </button>
+          <button type="button" class="menu-item" data-go="niepasuje">
+            <span class="num">6</span>
+            <span class="txt"><b>Co nie pasuje?</b><span>Cztery zestawy pojęć i jedno, które do reszty nie należy. Czysta logika i znajomość Biblii.</span></span>
+            <span class="meta"><span class="pts">do 40 pkt</span><span class="done" data-done="niepasuje"></span></span>
+            <span class="arr" aria-hidden="true">→</span>
+          </button>
+        </div>
+
+        <div class="howto">
+          <h2>Jak grać?</h2>
+          <ul>
+            <li>Wybierz grę z listy powyżej albo z paska na górze strony.</li>
+            <li>Za dobre odpowiedzi zbierasz punkty — licznik jest zawsze widoczny u góry.</li>
+            <li>Punkty liczą się tylko w tej wizycie na stronie; po odświeżeniu zaczynasz od zera.</li>
+            <li>Najlepiej gra się razem: jedna osoba czyta pytania, reszta zgaduje przy stole.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============ KRZYŻÓWKA ============ -->
+      <section class="view" id="view-krzyzowka">
+        <div class="game-head">
+          <button type="button" class="back" data-go="home">← Wróć do listy gier</button>
+          <h2>Krzyżówka biblijna</h2>
+          <p>Wpisz odpowiedzi wielkimi literami — kursor sam przeskoczy do następnej kratki. Litery w pomarańczowej kolumnie, czytane z góry na dół, utworzą hasło główne.</p>
+        </div>
+        <div class="cross-wrap" id="crossWrap"></div>
+        <div class="haslo">
+          <div class="lbl">Hasło główne</div>
+          <div class="word" id="hasloWord" aria-live="polite"></div>
+          <p class="verse" id="hasloVerse">„A nadzieja nie zawodzi, ponieważ miłość Boga rozlana jest w naszych sercach przez Ducha Świętego, który został nam dany.”<small>List do Rzymian 5,5</small></p>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn btn-primary" id="crossCheck">Sprawdź krzyżówkę</button>
+          <button type="button" class="btn btn-ghost" id="crossHint">Podpowiedź (odkryj 1 literę)</button>
+          <button type="button" class="btn btn-ghost" id="crossReset">Wyczyść</button>
+        </div>
+        <p class="msg" id="crossMsg" role="status"></p>
+      </section>
+
+      <!-- ============ REBUSY ============ -->
+      <section class="view" id="view-rebusy">
+        <div class="game-head">
+          <button type="button" class="back" data-go="home">← Wróć do listy gier</button>
+          <h2>Rebusy obrazkowe</h2>
+          <p>Każdy rząd obrazków opowiada jedną historię biblijną. Wybierz właściwy tytuł — za odpowiedź za pierwszym podejściem dostajesz 10 punktów.</p>
+        </div>
+        <div class="progress-line"><span id="rebusStep">Rebus 1 z 6</span><span class="bar"><i id="rebusBar"></i></span><span id="rebusScore">0 pkt</span></div>
+        <div class="stage" id="rebusStage">
+          <div class="rebus-symbols" id="rebusSymbols" aria-label="Obrazki rebusu"></div>
+          <div class="options" id="rebusOptions"></div>
+          <div class="explain" id="rebusExplain"></div>
+          <div class="actions">
+            <button type="button" class="btn btn-primary" id="rebusNext" style="display:none">Następny rebus →</button>
+          </div>
+        </div>
+        <div class="stage final" id="rebusFinal" style="display:none">
+          <div class="score-big" id="rebusFinalScore"></div>
+          <p class="big">Rebusy ukończone!</p>
+          <p id="rebusFinalText" style="color:var(--muted)"></p>
+          <div class="actions" style="justify-content:center">
+            <button type="button" class="btn btn-primary" id="rebusRestart">Zagraj jeszcze raz</button>
+            <button type="button" class="btn btn-ghost" data-go="quiz">Przejdź do quizu →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ QUIZ ============ -->
+      <section class="view" id="view-quiz">
+        <div class="game-head">
+          <button type="button" class="back" data-go="home">← Wróć do listy gier</button>
+          <h2>Quiz biblijny</h2>
+          <p>Dziesięć pytań z całej Biblii. Po każdej odpowiedzi zobaczysz krótkie wyjaśnienie z odnośnikiem — to dobra okazja, żeby zajrzeć do tekstu razem z dziećmi.</p>
+        </div>
+        <div class="progress-line"><span id="quizStep">Pytanie 1 z 10</span><span class="bar"><i id="quizBar"></i></span><span id="quizScore">0 pkt</span></div>
+        <div class="stage" id="quizStage">
+          <p class="q" id="quizQuestion"></p>
+          <div class="options" id="quizOptions"></div>
+          <div class="explain" id="quizExplain"></div>
+          <div class="actions">
+            <button type="button" class="btn btn-primary" id="quizNext" style="display:none">Następne pytanie →</button>
+          </div>
+        </div>
+        <div class="stage final" id="quizFinal" style="display:none">
+          <div class="score-big" id="quizFinalScore"></div>
+          <p class="big" id="quizFinalTitle"></p>
+          <p id="quizFinalText" style="color:var(--muted)"></p>
+          <div class="actions" style="justify-content:center">
+            <button type="button" class="btn btn-primary" id="quizRestart">Zagraj jeszcze raz</button>
+            <button type="button" class="btn btn-ghost" data-go="krzyzowka">Przejdź do krzyżówki →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ UŁÓŻ WERSET ============ -->
+      <section class="view" id="view-werset">
+        <div class="game-head">
+          <button type="button" class="back" data-go="home">← Wróć do listy gier</button>
+          <h2>Ułóż werset</h2>
+          <p>Dotykaj słów w odpowiedniej kolejności, aby odtworzyć werset. Dotknięcie słowa w polu ułożenia cofa je z powrotem. Za każdy werset ułożony bezbłędnie za pierwszym razem: 15 punktów.</p>
+        </div>
+        <div class="progress-line"><span id="verseStep">Werset 1 z 3</span><span class="bar"><i id="verseBar"></i></span><span id="verseScore">0 pkt</span></div>
+        <div class="stage">
+          <p class="q">Ułóż werset:</p>
+          <div class="verse-target" id="verseTarget" aria-live="polite"></div>
+          <div class="tiles" id="verseTiles"></div>
+          <p class="verse-ref" id="verseRef"></p>
+          <div class="actions">
+            <button type="button" class="btn btn-primary" id="verseCheck">Sprawdź werset</button>
+            <button type="button" class="btn btn-ghost" id="verseReset">Od nowa</button>
+            <button type="button" class="btn btn-primary" id="verseNext" style="display:none">Następny werset →</button>
+          </div>
+          <p class="msg" id="verseMsg" role="status"></p>
+        </div>
+        <div class="stage final" id="verseFinal" style="display:none">
+          <div class="score-big">+45 pkt</div>
+          <p class="big">Wszystkie wersety ułożone!</p>
+          <p style="color:var(--muted)">„Słowo Chrystusa niech mieszka w was obficie” — List do Kolosan 3,16. Warto wracać do tych słów w ciągu tygodnia.</p>
+          <div class="actions" style="justify-content:center">
+            <button type="button" class="btn btn-primary" id="verseRestart">Zagraj jeszcze raz</button>
+            <button type="button" class="btn btn-ghost" data-go="memory">Przejdź do memory →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ MEMORY ============ -->
+      <section class="view" id="view-memory">
+        <div class="game-head">
+          <button type="button" class="back" data-go="home">← Wróć do listy gier</button>
+          <h2>Memory biblijne</h2>
+          <p>Odkrywaj karty i znajdź osiem par symboli znanych z Biblii i tradycji chrześcijańskiej. Mniej ruchów — tym lepiej: komplet par w maksymalnie 20 ruchach daje 30 punktów, do 30 ruchów — 20 punktów.</p>
+        </div>
+        <div class="mem-stats">
+          <span>Ruchy: <b id="memMoves">0</b></span>
+          <span>Pary: <b id="memPairs">0 / 8</b></span>
+          <span>Czas: <b id="memTime">0:00</b></span>
+        </div>
+        <div class="memory-grid" id="memoryGrid"></div>
+        <p class="msg" id="memMsg" role="status"></p>
+        <div class="actions">
+          <button type="button" class="btn btn-ghost" id="memRestart">Nowa gra (przetasuj)</button>
+        </div>
+      </section>
+
+      <!-- ============ CO NIE PASUJE ============ -->
+      <section class="view" id="view-niepasuje">
+        <div class="game-head">
+          <button type="button" class="back" data-go="home">← Wróć do listy gier</button>
+          <h2>Co nie pasuje?</h2>
+          <p>W każdym zestawie trzy pojęcia łączy wspólna cecha, a jedno do nich nie należy. Znajdź je i przeczytaj, dlaczego. Za każdą dobrą odpowiedź za pierwszym podejściem: 10 punktów.</p>
+        </div>
+        <div id="oddWrap"></div>
+      </section>
+    </main>
+
+    <footer class="site">
+      <nav>
+        <a href="https://polskieradio.cc" target="_blank" rel="noopener">polskieradio.cc</a>
+        <a href="https://polskieradio.cc/biblia-christian-culture/" target="_blank" rel="noopener">Biblia Christian Culture</a>
+        <a href="https://polskieradio.cc/fundacja/" target="_blank" rel="noopener">Fundacja Christian Culture</a>
+      </nav>
+      <p>Rozrywka Christian Culture · Media Bliżej Boga — łączymy wiarę, media i technologię.<br />Cytaty biblijne podano w brzmieniu powszechnie znanych polskich przekładów; tekst Biblii Christian Culture (BCC) jest w opracowaniu.</p>
+    </footer>
+
+    <script>
+    (function(){
+      "use strict";
+      /* ---------- punkty globalne ---------- */
+      var totalScore = 0;
+      var scoreEl = document.getElementById('scoreVal');
+      var awarded = {}; // klucz -> true, żeby nie doliczać dwa razy
+      function addPoints(key, pts){
+        if (awarded[key]) return 0;
+        awarded[key] = true;
+        totalScore += pts;
+        scoreEl.textContent = totalScore;
+        return pts;
+      }
+      function markDone(id, text){
+        var el = document.querySelector('[data-done="'+id+'"]');
+        if (el) el.textContent = text;
+      }
+
+      /* ---------- nawigacja ---------- */
+      var navBtns = document.querySelectorAll('nav.games button');
+      function go(id){
+        document.querySelectorAll('.view').forEach(function(v){ v.classList.remove('active'); });
+        var view = document.getElementById('view-' + id);
+        if (view) view.classList.add('active');
+        navBtns.forEach(function(b){ b.setAttribute('aria-current', b.getAttribute('data-go') === id ? 'true' : 'false'); });
+        window.scrollTo({top:0, behavior:'smooth'});
+      }
+      document.querySelectorAll('[data-go]').forEach(function(b){
+        b.addEventListener('click', function(){ go(b.getAttribute('data-go')); });
+      });
+
+      function shuffle(arr){
+        var a = arr.slice();
+        for (var i = a.length - 1; i > 0; i--){
+          var j = Math.floor(Math.random() * (i + 1));
+          var t = a[i]; a[i] = a[j]; a[j] = t;
+        }
+        return a;
+      }
+
+      /* ================= KRZYŻÓWKA ================= */
+      var CROSS = [
+        { clue: 'Zbudował arkę na polecenie Boga', answer: 'NOE',     hl: 0, off: 2 },
+        { clue: 'Naczynie, które ocaliło Noego, jego rodzinę i zwierzęta', answer: 'ARKA', hl: 0, off: 2 },
+        { clue: 'Ogród, w którym Bóg umieścił pierwszych ludzi', answer: 'EDEN', hl: 1, off: 1 },
+        { clue: 'Syn Boga, Mesjasz i Zbawiciel świata', answer: 'JEZUS', hl: 2, off: 0 },
+        { clue: 'Prorok Starego Testamentu, który zapowiedział narodziny Mesjasza', answer: 'IZAJASZ', hl: 0, off: 2 },
+        { clue: 'Imię Mesjasza oznaczające „Bóg z nami”', answer: 'EMANUEL', hl: 0, off: 2 },
+        { clue: 'Prorok, który spędził trzy dni we wnętrzu wielkiej ryby', answer: 'JONASZ', hl: 0, off: 2 },
+        { clue: 'Patriarcha nazywany ojcem wiary', answer: 'ABRAHAM', hl: 0, off: 2 }
+      ];
+      var crossWrap = document.getElementById('crossWrap');
+      var crossInputs = []; // [wiersz][kolumna]
+      var hasloWord = document.getElementById('hasloWord');
+      var hasloSpans = [];
+      CROSS.forEach(function(row, ri){
+        var wrap = document.createElement('div');
+        wrap.className = 'cross-row';
+        var clue = document.createElement('div');
+        clue.className = 'clue';
+        clue.innerHTML = '<b>' + (ri + 1) + '.</b>' + row.clue + ' (' + row.answer.length + ')';
+        var cells = document.createElement('div');
+        cells.className = 'cells';
+        cells.style.setProperty('--off', row.off);
+        crossInputs[ri] = [];
+        row.answer.split('').forEach(function(ch, ci){
+          var inp = document.createElement('input');
+          inp.type = 'text';
+          inp.maxLength = 1;
+          inp.autocomplete = 'off';
+          inp.setAttribute('aria-label', 'Hasło ' + (ri + 1) + ', litera ' + (ci + 1));
+          if (ci === row.hl) inp.className = 'hl';
+          inp.addEventListener('input', function(){
+            inp.value = inp.value.toUpperCase().replace(/[^A-ZĄĆĘŁŃÓŚŹŻ]/g, '');
+            inp.classList.remove('ok', 'bad');
+            if (inp.value && ci < row.answer.length - 1) crossInputs[ri][ci + 1].focus();
+            updateHaslo();
+          });
+          inp.addEventListener('keydown', function(e){
+            if (e.key === 'Backspace' && !inp.value && ci > 0){
+              e.preventDefault();
+              crossInputs[ri][ci - 1].focus();
+              crossInputs[ri][ci - 1].value = '';
+              updateHaslo();
+            }
+            if (e.key === 'ArrowRight' && ci < row.answer.length - 1) crossInputs[ri][ci + 1].focus();
+            if (e.key === 'ArrowLeft' && ci > 0) crossInputs[ri][ci - 1].focus();
+          });
+          cells.appendChild(inp);
+          crossInputs[ri][ci] = inp;
+        });
+        wrap.appendChild(clue);
+        wrap.appendChild(cells);
+        crossWrap.appendChild(wrap);
+        var hs = document.createElement('span');
+        hs.textContent = '·';
+        hasloWord.appendChild(hs);
+        hasloSpans.push(hs);
+      });
+      function updateHaslo(){
+        CROSS.forEach(function(row, ri){
+          var v = crossInputs[ri][row.hl].value.toUpperCase();
+          hasloSpans[ri].textContent = (v === row.answer[row.hl]) ? v : (v ? v : '·');
+        });
+      }
+      function crossState(){
+        var correctCells = 0, totalCells = 0, correctWords = 0;
+        CROSS.forEach(function(row, ri){
+          var wordOk = true;
+          row.answer.split('').forEach(function(ch, ci){
+            totalCells++;
+            if (crossInputs[ri][ci].value.toUpperCase() === ch) correctCells++; else wordOk = false;
+          });
+          if (wordOk) correctWords++;
+        });
+        return { correctCells: correctCells, totalCells: totalCells, correctWords: correctWords };
+      }
+      var crossMsg = document.getElementById('crossMsg');
+      function showMsg(el, text, kind){
+        el.textContent = text;
+        el.className = 'msg show ' + kind;
+      }
+      document.getElementById('crossCheck').addEventListener('click', function(){
+        CROSS.forEach(function(row, ri){
+          row.answer.split('').forEach(function(ch, ci){
+            var inp = crossInputs[ri][ci];
+            var v = inp.value.toUpperCase();
+            inp.classList.remove('ok', 'bad');
+            if (v === ch) inp.classList.add('ok');
+            else if (v) inp.classList.add('bad');
+          });
+        });
+        updateHaslo();
+        var st = crossState();
+        if (st.correctWords === CROSS.length){
+          var pts = addPoints('krzyzowka', 40);
+          document.getElementById('hasloVerse').classList.add('show');
+          showMsg(crossMsg, 'Cała krzyżówka rozwiązana! Hasło główne to NADZIEJA.' + (pts ? ' Zdobywasz ' + pts + ' pkt.' : ''), 'ok');
+          markDone('krzyzowka', '✓ ukończona');
+        } else {
+          showMsg(crossMsg, 'Dobrych haseł: ' + st.correctWords + ' z ' + CROSS.length + ' (poprawnych liter: ' + st.correctCells + ' z ' + st.totalCells + '). Czerwone kratki popraw i spróbuj ponownie.', 'warn');
+        }
+      });
+      var hintsUsed = 0;
+      document.getElementById('crossHint').addEventListener('click', function(){
+        if (hintsUsed >= 3){ showMsg(crossMsg, 'Wykorzystano już wszystkie trzy podpowiedzi. Dasz radę dalej samodzielnie!', 'warn'); return; }
+        var empty = [];
+        CROSS.forEach(function(row, ri){
+          row.answer.split('').forEach(function(ch, ci){
+            if (crossInputs[ri][ci].value.toUpperCase() !== ch) empty.push([ri, ci]);
+          });
+        });
+        if (!empty.length) return;
+        var pick = empty[Math.floor(Math.random() * empty.length)];
+        var inp = crossInputs[pick[0]][pick[1]];
+        inp.value = CROSS[pick[0]].answer[pick[1]];
+        inp.classList.remove('bad'); inp.classList.add('ok');
+        hintsUsed++;
+        updateHaslo();
+        showMsg(crossMsg, 'Odkryto jedną literę (podpowiedź ' + hintsUsed + ' z 3).', 'warn');
+      });
+      document.getElementById('crossReset').addEventListener('click', function(){
+        crossInputs.forEach(function(row){ row.forEach(function(inp){ inp.value = ''; inp.classList.remove('ok', 'bad'); }); });
+        hintsUsed = 0;
+        document.getElementById('hasloVerse').classList.remove('show');
+        crossMsg.className = 'msg';
+        updateHaslo();
+      });
+
+      /* ================= WSPÓLNY SILNIK: REBUSY I QUIZ ================= */
+      function makeStageGame(cfg){
+        var idx = 0, score = 0, tries = 0, items = cfg.items;
+        var els = cfg.els;
+        function render(){
+          var it = items[idx];
+          tries = 0;
+          if (els.step) els.step.textContent = cfg.stepLabel + ' ' + (idx + 1) + ' z ' + items.length;
+          if (els.bar) els.bar.style.width = Math.round((idx / items.length) * 100) + '%';
+          if (els.score) els.score.textContent = score + ' pkt';
+          if (els.symbols) els.symbols.textContent = it.symbols || '';
+          if (els.question) els.question.textContent = it.q || '';
+          els.explain.className = 'explain';
+          els.explain.innerHTML = '';
+          els.next.style.display = 'none';
+          els.options.innerHTML = '';
+          var order = shuffle(it.options.map(function(_, i){ return i; }));
+          order.forEach(function(oi){
+            var b = document.createElement('button');
+            b.type = 'button';
+            b.textContent = it.options[oi];
+            b.addEventListener('click', function(){ answer(b, oi === it.correct); });
+            els.options.appendChild(b);
+          });
+        }
+        function answer(btn, isCorrect){
+          tries++;
+          if (isCorrect){
+            btn.classList.add('correct');
+            els.options.querySelectorAll('button').forEach(function(b){ b.disabled = true; });
+            var it = items[idx];
+            if (tries === 1){
+              score += 10;
+              addPoints(cfg.key + '-' + idx, 10);
+            }
+            if (els.score) els.score.textContent = score + ' pkt';
+            els.explain.innerHTML = '<b>Dobrze!</b> ' + it.explain + ' <span class="ref">' + it.ref + '</span>';
+            els.explain.classList.add('show');
+            els.next.textContent = (idx === items.length - 1) ? 'Zobacz wynik 🏁' : cfg.nextLabel;
+            els.next.style.display = 'inline-flex';
+          } else {
+            btn.classList.add('wrong');
+            btn.disabled = true;
+            els.explain.innerHTML = '<b>Niezupełnie.</b> Spróbuj jeszcze raz — punkty zdobędziesz tylko za odpowiedź za pierwszym podejściem.';
+            els.explain.classList.add('show');
+          }
+        }
+        els.next.addEventListener('click', function(){
+          idx++;
+          if (idx >= items.length){
+            els.stage.style.display = 'none';
+            els.final.style.display = 'block';
+            if (els.bar) els.bar.style.width = '100%';
+            cfg.onFinish(score, els);
+            markDone(cfg.key, '✓ ' + score + ' pkt');
+          } else render();
+        });
+        if (els.restart) els.restart.addEventListener('click', function(){
+          idx = 0; score = 0;
+          els.stage.style.display = 'block';
+          els.final.style.display = 'none';
+          render();
+        });
+        render();
+        return { restart: function(){ idx = 0; score = 0; els.stage.style.display = 'block'; els.final.style.display = 'none'; render(); } };
+      }
+
+      /* ================= REBUSY ================= */
+      var REBUSY = [
+        { symbols: '👨 👩 🐍 🌳 🍎', options: ['Stworzenie świata w sześć dni', 'Adam i Ewa w ogrodzie Eden', 'Budowa wieży Babel'], correct: 1,
+          explain: 'Pierwsi ludzie, wąż-kusiciel, drzewo i owoc — to historia upadku w ogrodzie Eden.', ref: 'Księga Rodzaju 3' },
+        { symbols: '🌧️ 🌊 🚢 🦒 🐘 🦁 🕊️ 🌈', options: ['Wyjście Izraelitów z Egiptu', 'Przejście przez Morze Czerwone', 'Arka Noego i potop'], correct: 2,
+          explain: 'Noe zbudował arkę, zwierzęta weszły parami, a po potopie Bóg dał tęczę jako znak przymierza. Gołębica przyniosła gałązkę oliwną.', ref: 'Księga Rodzaju 6–9' },
+        { symbols: '⭐ 👶 🐫 👑 👑 👑 🎁', options: ['Mędrcy ze Wschodu u Dzieciątka Jezus', 'Pasterze w noc Bożego Narodzenia', 'Ucieczka Świętej Rodziny do Egiptu'], correct: 0,
+          explain: 'Gwiazda poprowadziła mędrców do Betlejem. Przynieśli złoto, kadzidło i mirrę.', ref: 'Ewangelia według Mateusza 2,1–12' },
+        { symbols: '🌊 ⛵ 🌩️ 🐋 🙏 🏙️', options: ['Jezus ucisza burzę na jeziorze', 'Jonasz i wielka ryba', 'Paweł rozbija się u brzegów Malty'], correct: 1,
+          explain: 'Jonasz uciekał przed Bogiem statkiem, wpadł do morza i spędził trzy dni we wnętrzu wielkiej ryby, a potem głosił w Niniwie.', ref: 'Księga Jonasza 1–3' },
+        { symbols: '🦁 🦁 🕳️ 🙏 🌙 ☀️ 👑', options: ['Dawid pokonuje Goliata', 'Samson walczy z lwem', 'Daniel w jaskini lwów'], correct: 2,
+          explain: 'Daniel modlił się mimo zakazu króla, więc wrzucono go do jaskini lwów — a Bóg zamknął paszcze lwów i rano Daniel wyszedł cały.', ref: 'Księga Daniela 6' },
+        { symbols: '🏰 🧱 🎺 🎺 🚶 🚶 💥', options: ['Zdobycie Jerycha', 'Budowa murów Jerozolimy', 'Oblężenie Samarii'], correct: 0,
+          explain: 'Izraelici przez siedem dni obchodzili Jerycho, a siódmego dnia przy dźwięku trąb mury miasta runęły.', ref: 'Księga Jozuego 6' }
+      ];
+      makeStageGame({
+        key: 'rebusy', stepLabel: 'Rebus', nextLabel: 'Następny rebus →',
+        items: REBUSY,
+        els: {
+          step: document.getElementById('rebusStep'), bar: document.getElementById('rebusBar'), score: document.getElementById('rebusScore'),
+          symbols: document.getElementById('rebusSymbols'), options: document.getElementById('rebusOptions'),
+          explain: document.getElementById('rebusExplain'), next: document.getElementById('rebusNext'),
+          stage: document.getElementById('rebusStage'), final: document.getElementById('rebusFinal'),
+          restart: document.getElementById('rebusRestart')
+        },
+        onFinish: function(score, els){
+          document.getElementById('rebusFinalScore').textContent = score + ' / 60 pkt';
+          document.getElementById('rebusFinalText').textContent =
+            score === 60 ? 'Komplet! Rozpoznałeś wszystkie historie za pierwszym podejściem.' :
+            score >= 40 ? 'Świetna znajomość historii biblijnych. Pozostałe warto przeczytać jeszcze raz w domu.' :
+            'Dobry początek! Te historie znajdziesz w Biblii — odnośniki były przy każdym rebusie.';
+          els.final.querySelector('.score-big').textContent = score + ' / 60 pkt';
+        }
+      });
+
+      /* ================= QUIZ ================= */
+      var QUIZ = [
+        { q: 'Przez ile dni Bóg stwarzał świat, zanim siódmego dnia odpoczął?', options: ['Trzy dni', 'Sześć dni', 'Siedem dni', 'Dziesięć dni'], correct: 1,
+          explain: 'Księga Rodzaju opisuje sześć dni stworzenia; siódmego dnia Bóg odpoczął i ten dzień pobłogosławił.', ref: 'Księga Rodzaju 1–2' },
+        { q: 'Ile ksiąg liczy Biblia w kanonie przyjętym przez Christian Culture?', options: ['39 ksiąg', '54 księgi', '66 ksiąg', '73 księgi'], correct: 2,
+          explain: 'Biblia Christian Culture obejmuje 66 ksiąg: 39 Starego Testamentu i 27 Nowego Testamentu.', ref: 'Kanon BCC' },
+        { q: 'Kto wyprowadził Izraelitów z niewoli egipskiej?', options: ['Abraham', 'Józef', 'Mojżesz', 'Jozue'], correct: 2,
+          explain: 'Mojżesz stanął przed faraonem, a potem poprowadził lud przez Morze Czerwone i pustynię; na górze Synaj otrzymał Dziesięć Przykazań.', ref: 'Księga Wyjścia' },
+        { q: 'W jakim mieście urodził się Jezus?', options: ['W Nazarecie', 'W Betlejem', 'W Jerozolimie', 'W Kafarnaum'], correct: 1,
+          explain: 'Jezus urodził się w Betlejem judzkim, mieście Dawida — tak zapowiadał już prorok Micheasz.', ref: 'Ewangelia według Mateusza 2,1; Księga Micheasza 5,1' },
+        { q: 'Co oznacza imię Emanuel?', options: ['„Bóg jest siłą”', '„Pan zbawia”', '„Bóg z nami”', '„Król pokoju”'], correct: 2,
+          explain: 'Imię Emanuel znaczy „Bóg z nami” — to zapowiedź proroka Izajasza wypełniona w narodzinach Jezusa.', ref: 'Księga Izajasza 7,14; Ewangelia według Mateusza 1,23' },
+        { q: 'Który apostoł trzykrotnie zaparł się Jezusa?', options: ['Jan', 'Piotr', 'Andrzej', 'Tomasz'], correct: 1,
+          explain: 'Piotr zaparł się Jezusa trzy razy, zanim zapiał kogut — dokładnie tak, jak Jezus zapowiedział. Po zmartwychwstaniu Jezus mu wybaczył i powierzył opiekę nad wspólnotą.', ref: 'Ewangelia według Mateusza 26,69–75; Ewangelia według Jana 21,15–17' },
+        { q: 'Który psalm zaczyna się od słów „Pan jest moim pasterzem, niczego mi nie zabraknie”?', options: ['Psalm 1', 'Psalm 23', 'Psalm 51', 'Psalm 150'], correct: 1,
+          explain: 'Psalm 23 to jeden z najbardziej znanych psalmów Dawida — obraz Boga jako dobrego Pasterza.', ref: 'Księga Psalmów 23' },
+        { q: 'Ile chlebów i ryb miał chłopiec, którymi Jezus nakarmił tłum?', options: ['Dwa chleby i pięć ryb', 'Siedem chlebów i jedną rybę', 'Pięć chlebów i dwie ryby', 'Jeden chleb i jedną rybę'], correct: 2,
+          explain: 'Andrzej przyprowadził chłopca z pięcioma chlebami jęczmiennymi i dwiema rybami — Jezus nakarmił nimi około pięciu tysięcy mężczyzn, a zostało dwanaście koszy ułomków.', ref: 'Ewangelia według Jana 6,1–13' },
+        { q: 'Kto zdradził Jezusa za trzydzieści srebrników?', options: ['Piłat', 'Kajfasz', 'Judasz Iskariota', 'Herod'], correct: 2,
+          explain: 'Judasz Iskariota, jeden z dwunastu apostołów, wydał Jezusa arcykapłanom za trzydzieści srebrników i wskazał Go pocałunkiem w ogrodzie Getsemane.', ref: 'Ewangelia według Mateusza 26,14–16.47–49' },
+        { q: 'Jak nazywa się modlitwa, której Jezus nauczył swoich uczniów?', options: ['Zdrowaś Maryjo', 'Ojcze nasz', 'Wyznanie wiary', 'Magnificat'], correct: 1,
+          explain: '„Ojcze nasz” to wzór modlitwy z Kazania na Górze: uwielbienie Boga, prośba o chleb powszedni, przebaczenie i wybawienie od zła.', ref: 'Ewangelia według Mateusza 6,9–13' }
+      ];
+      makeStageGame({
+        key: 'quiz', stepLabel: 'Pytanie', nextLabel: 'Następne pytanie →',
+        items: QUIZ.map(function(it){ return { q: it.q, options: it.options, correct: it.correct, explain: it.explain, ref: it.ref }; }),
+        els: {
+          step: document.getElementById('quizStep'), bar: document.getElementById('quizBar'), score: document.getElementById('quizScore'),
+          question: document.getElementById('quizQuestion'), options: document.getElementById('quizOptions'),
+          explain: document.getElementById('quizExplain'), next: document.getElementById('quizNext'),
+          stage: document.getElementById('quizStage'), final: document.getElementById('quizFinal'),
+          restart: document.getElementById('quizRestart')
+        },
+        onFinish: function(score){
+          document.getElementById('quizFinalScore').textContent = score + ' / 100 pkt';
+          var title = document.getElementById('quizFinalTitle');
+          var text = document.getElementById('quizFinalText');
+          if (score === 100){ title.textContent = 'Komplet punktów!'; text.textContent = 'Znasz Biblię jak własną kieszeń. Podziel się tą zabawą z kimś przy niedzielnym stole.'; }
+          else if (score >= 70){ title.textContent = 'Bardzo dobry wynik!'; text.textContent = 'Kilka pytań umknęło — wyjaśnienia przy pytaniach wskażą Ci, gdzie zajrzeć w Biblii.'; }
+          else if (score >= 40){ title.textContent = 'Dobra robota!'; text.textContent = 'Podstawa jest solidna. Zagraj jeszcze raz — pytania ułożą się w innej kolejności odpowiedzi.'; }
+          else { title.textContent = 'To dopiero początek drogi'; text.textContent = 'Każde pytanie miało wyjaśnienie z odnośnikiem. Przeczytaj te fragmenty i wróć po lepszy wynik.'; }
+        }
+      });
+
+      /* ================= UŁÓŻ WERSET ================= */
+      var VERSES = [
+        { words: ['Pan', 'jest', 'moim', 'pasterzem,', 'niczego', 'mi', 'nie', 'zabraknie.'], ref: 'Księga Psalmów 23,1' },
+        { words: ['Na', 'początku', 'już', 'istniało', 'Słowo.'], ref: 'Ewangelia według Jana 1,1 (przekład roboczy BCC)' },
+        { words: ['Ufaj', 'Panu', 'z', 'całego', 'swojego', 'serca.'], ref: 'Księga Przysłów 3,5' }
+      ];
+      var vIdx = 0, vScore = 0, vMistakes = 0, vDone = false;
+      var verseTarget = document.getElementById('verseTarget');
+      var verseTiles = document.getElementById('verseTiles');
+      var verseMsg = document.getElementById('verseMsg');
+      var verseRef = document.getElementById('verseRef');
+      var verseNext = document.getElementById('verseNext');
+      var picked = []; // elementy .tile.picked w polu docelowym
+      function renderVerse(){
+        vMistakes = 0; vDone = false; picked = [];
+        verseTarget.innerHTML = ''; verseTiles.innerHTML = '';
+        verseMsg.className = 'msg'; verseRef.className = 'verse-ref'; verseNext.style.display = 'none';
+        document.getElementById('verseStep').textContent = 'Werset ' + (vIdx + 1) + ' z ' + VERSES.length;
+        document.getElementById('verseBar').style.width = Math.round((vIdx / VERSES.length) * 100) + '%';
+        document.getElementById('verseScore').textContent = vScore + ' pkt';
+        document.getElementById('verseCheck').style.display = 'inline-flex';
+        var order = shuffle(VERSES[vIdx].words.map(function(w, i){ return { w: w, i: i }; }));
+        // unikaj ułożenia od razu poprawnego
+        if (order.every(function(o, k){ return o.i === k; })) { var t = order[0]; order[0] = order[1]; order[1] = t; }
+        order.forEach(function(o){
+          var b = document.createElement('button');
+          b.type = 'button'; b.className = 'tile'; b.textContent = o.w;
+          b.setAttribute('data-idx', o.i);
+          b.addEventListener('click', function(){
+            if (vDone) return;
+            if (b.classList.contains('picked')){
+              b.classList.remove('picked');
+              verseTiles.appendChild(b);
+              picked = picked.filter(function(p){ return p !== b; });
+            } else {
+              b.classList.add('picked');
+              verseTarget.appendChild(b);
+              picked.push(b);
+            }
+          });
+          verseTiles.appendChild(b);
+        });
+      }
+      document.getElementById('verseCheck').addEventListener('click', function(){
+        if (picked.length < VERSES[vIdx].words.length){
+          showMsg(verseMsg, 'Ułóż najpierw wszystkie słowa wersetu.', 'warn');
+          return;
+        }
+        var ok = picked.every(function(b, k){ return parseInt(b.getAttribute('data-idx'), 10) === k; });
+        if (ok){
+          vDone = true;
+          verseRef.textContent = '📖 ' + VERSES[vIdx].ref;
+          verseRef.classList.add('show');
+          if (vMistakes === 0){
+            vScore += 15;
+            addPoints('werset-' + vIdx, 15);
+            document.getElementById('verseScore').textContent = vScore + ' pkt';
+            showMsg(verseMsg, 'Dokładnie tak brzmi ten werset! +15 pkt.', 'ok');
+          } else {
+            showMsg(verseMsg, 'Werset ułożony poprawnie. Punktów nie ma, bo wcześniej były pomyłki — ale słowo zostaje w pamięci!', 'ok');
+          }
+          document.getElementById('verseCheck').style.display = 'none';
+          verseNext.textContent = (vIdx === VERSES.length - 1) ? 'Zobacz podsumowanie 🏁' : 'Następny werset →';
+          verseNext.style.display = 'inline-flex';
+          if (vIdx === VERSES.length - 1) markDone('werset', '✓ ' + vScore + ' pkt');
+        } else {
+          vMistakes++;
+          showMsg(verseMsg, 'Kolejność jeszcze nie ta. Dotknij słowa w górnym polu, aby je cofnąć, i spróbuj inaczej.', 'bad');
+        }
+      });
+      document.getElementById('verseReset').addEventListener('click', function(){ if (!vDone) renderVerseKeep(); });
+      function renderVerseKeep(){
+        picked.slice().forEach(function(b){
+          b.classList.remove('picked');
+          verseTiles.appendChild(b);
+        });
+        picked = [];
+        verseMsg.className = 'msg';
+      }
+      verseNext.addEventListener('click', function(){
+        vIdx++;
+        if (vIdx >= VERSES.length){
+          document.getElementById('verseBar').style.width = '100%';
+          document.querySelector('#view-werset .stage').style.display = 'none';
+          document.getElementById('verseFinal').style.display = 'block';
+          document.querySelector('#verseFinal .score-big').textContent = '+' + vScore + ' pkt';
+        } else renderVerse();
+      });
+      document.getElementById('verseRestart').addEventListener('click', function(){
+        vIdx = 0; vScore = 0;
+        document.querySelector('#view-werset .stage').style.display = 'block';
+        document.getElementById('verseFinal').style.display = 'none';
+        renderVerse();
+      });
+      renderVerse();
+
+      /* ================= MEMORY ================= */
+      var SYMBOLS = [
+        { icon: '🐟', cap: 'Ryba' }, { icon: '🕊️', cap: 'Gołębica' }, { icon: '⚓', cap: 'Kotwica' },
+        { icon: '👑', cap: 'Korona' }, { icon: '🍞', cap: 'Chleb' }, { icon: '⭐', cap: 'Gwiazda' },
+        { icon: '🔥', cap: 'Ogień' }, { icon: '🌿', cap: 'Gałązka oliwna' }
+      ];
+      var memGrid = document.getElementById('memoryGrid');
+      var memMsg = document.getElementById('memMsg');
+      var memFirst = null, memLock = false, memMoves = 0, memPairs = 0, memTimer = null, memSeconds = 0, memStarted = false;
+      function memTimeFmt(s){ return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); }
+      function buildMemory(){
+        memFirst = null; memLock = false; memMoves = 0; memPairs = 0; memSeconds = 0; memStarted = false;
+        if (memTimer) { clearInterval(memTimer); memTimer = null; }
+        document.getElementById('memMoves').textContent = '0';
+        document.getElementById('memPairs').textContent = '0 / 8';
+        document.getElementById('memTime').textContent = '0:00';
+        memMsg.className = 'msg';
+        memGrid.innerHTML = '';
+        var deck = shuffle(SYMBOLS.concat(SYMBOLS).map(function(s, i){ return { icon: s.icon, cap: s.cap, key: s.cap, id: i }; }));
+        deck.forEach(function(card){
+          var b = document.createElement('button');
+          b.type = 'button'; b.className = 'mcard';
+          b.setAttribute('aria-label', 'Zakryta karta memory');
+          b.innerHTML = '<span class="back">CC</span>';
+          b.addEventListener('click', function(){ flipCard(b, card); });
+          memGrid.appendChild(b);
+        });
+      }
+      function flipCard(btn, card){
+        if (memLock || btn.classList.contains('open') || btn.classList.contains('matched')) return;
+        if (!memStarted){
+          memStarted = true;
+          memTimer = setInterval(function(){ memSeconds++; document.getElementById('memTime').textContent = memTimeFmt(memSeconds); }, 1000);
+        }
+        btn.classList.add('open');
+        btn.innerHTML = '<span>' + card.icon + '</span><span class="cap">' + card.cap + '</span>';
+        btn.setAttribute('aria-label', card.cap);
+        if (!memFirst){ memFirst = { btn: btn, card: card }; return; }
+        memMoves++;
+        document.getElementById('memMoves').textContent = memMoves;
+        if (memFirst.card.key === card.key){
+          btn.classList.add('matched');
+          memFirst.btn.classList.add('matched');
+          memFirst = null;
+          memPairs++;
+          document.getElementById('memPairs').textContent = memPairs + ' / 8';
+          if (memPairs === 8){
+            if (memTimer) clearInterval(memTimer);
+            var pts = memMoves <= 12 ? 30 : (memMoves <= 20 ? 30 : (memMoves <= 30 ? 20 : 10));
+            var got = addPoints('memory', pts);
+            showMsg(memMsg, 'Wszystkie pary znalezione w ' + memMoves + ' ruchach (czas ' + memTimeFmt(memSeconds) + ')!' + (got ? ' Zdobywasz ' + got + ' pkt.' : ' Punkty za memory już były doliczone w tej wizycie.'), 'ok');
+            markDone('memory', '✓ ' + memMoves + ' ruchów');
+          }
+        } else {
+          memLock = true;
+          var first = memFirst;
+          memFirst = null;
+          setTimeout(function(){
+            [first.btn, btn].forEach(function(x){
+              x.classList.remove('open');
+              x.innerHTML = '<span class="back">CC</span>';
+              x.setAttribute('aria-label', 'Zakryta karta memory');
+            });
+            memLock = false;
+          }, 750);
+        }
+      }
+      document.getElementById('memRestart').addEventListener('click', buildMemory);
+      buildMemory();
+
+      /* ================= CO NIE PASUJE ================= */
+      var ODD = [
+        { items: ['Mateusz', 'Marek', 'Łukasz', 'Piotr'], odd: 3,
+          explain: 'Mateusz, Marek i Łukasz napisali Ewangelie. Piotr był apostołem i autorem dwóch listów, ale nie Ewangelii.' },
+        { items: ['Noe', 'Abraham', 'Izaak', 'Faraon'], odd: 3,
+          explain: 'Noe, Abraham i Izaak to patriarchowie — przodkowie ludu Izraela. Faraon był władcą Egiptu, który ten lud uciskał.' },
+        { items: ['Jordan', 'Nil', 'Eufrat', 'Nazaret'], odd: 3,
+          explain: 'Jordan, Nil i Eufrat to rzeki znane z Biblii. Nazaret to miasto, w którym dorastał Jezus.' },
+        { items: ['Harfa', 'Trąba', 'Flet', 'Arka'], odd: 3,
+          explain: 'Harfa, trąba i flet to instrumenty, na których grano m.in. w psalmach. Arka to statek zbudowany przez Noego — nie instrument.' }
+      ];
+      var oddWrap = document.getElementById('oddWrap');
+      ODD.forEach(function(set, si){
+        var stage = document.createElement('div');
+        stage.className = 'stage';
+        var title = document.createElement('p');
+        title.className = 'q';
+        title.textContent = 'Zestaw ' + (si + 1) + '. Które pojęcie nie pasuje do pozostałych?';
+        stage.appendChild(title);
+        var opts = document.createElement('div');
+        opts.className = 'options';
+        var ex = document.createElement('div');
+        ex.className = 'explain';
+        var tries = 0, solved = false;
+        shuffle(set.items.map(function(_, i){ return i; })).forEach(function(oi){
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.textContent = set.items[oi];
+          b.addEventListener('click', function(){
+            if (solved) return;
+            tries++;
+            if (oi === set.odd){
+              solved = true;
+              b.classList.add('correct');
+              opts.querySelectorAll('button').forEach(function(x){ x.disabled = true; });
+              if (tries === 1) addPoints('niepasuje-' + si, 10);
+              ex.innerHTML = '<b>Dobrze!</b> ' + set.explain + (tries === 1 ? ' <b>+10 pkt</b>' : '');
+              ex.classList.add('show');
+              var doneCount = oddWrap.querySelectorAll('.options button.correct').length;
+              if (doneCount === ODD.length) markDone('niepasuje', '✓ ukończone');
+            } else {
+              b.classList.add('wrong');
+              b.disabled = true;
+              ex.innerHTML = '<b>To pojęcie pasuje do reszty.</b> Szukaj dalej — zostało mniej opcji.';
+              ex.classList.add('show');
+            }
+          });
+          opts.appendChild(b);
+        });
+        stage.appendChild(opts);
+        stage.appendChild(ex);
+        oddWrap.appendChild(stage);
+      });
+    })();
+    </script>
+  </body>
+</html>
