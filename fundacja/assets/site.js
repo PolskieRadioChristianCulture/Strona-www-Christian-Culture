@@ -305,6 +305,55 @@
     loadLiveFundraise();
   }
 
+
+  /* ---------- duży licznik odliczający do końca zbiórki ---------- */
+  (function initCountdown() {
+    const daysEl2 = $('#cd-days'), hoursEl = $('#cd-hours'), minEl = $('#cd-minutes'), secEl = $('#cd-seconds');
+    if (!daysEl2 || !hoursEl || !minEl || !secEl) return;
+    // Termin: koniec dnia 31 grudnia 2026 w strefie Europe/Warsaw (CET, UTC+1).
+    const END_MS = Date.parse('2026-12-31T23:59:59+01:00');
+    const gridEl = $('#cd-grid'), endEl = $('#cd-end'), srEl = $('#cd-sr');
+    const pad = n => String(n).padStart(2, '0');
+    let lastSec = null, lastSrMinute = null;
+    function plural(n, one, few, many) {
+      if (n === 1) return one;
+      const d = n % 10, h = n % 100;
+      return (d >= 2 && d <= 4 && (h < 12 || h > 14)) ? few : many;
+    }
+    function tick() {
+      const diff = END_MS - Date.now();
+      if (diff <= 0) {
+        if (gridEl) gridEl.hidden = true;
+        if (endEl) endEl.hidden = false;
+        if (srEl) srEl.textContent = 'Zbiórka zakończona.';
+        return false;
+      }
+      const totalSec = Math.floor(diff / 1000);
+      const d = Math.floor(totalSec / 86400);
+      const h = Math.floor((totalSec % 86400) / 3600);
+      const m = Math.floor((totalSec % 3600) / 60);
+      const s = totalSec % 60;
+      daysEl2.textContent = String(d);
+      hoursEl.textContent = pad(h);
+      minEl.textContent = pad(m);
+      secEl.textContent = pad(s);
+      if (s !== lastSec) {
+        lastSec = s;
+        secEl.classList.remove('tick');
+        void secEl.offsetWidth;
+        secEl.classList.add('tick');
+      }
+      if (m !== lastSrMinute && srEl) {
+        lastSrMinute = m;
+        srEl.textContent = 'Do końca zbiórki pozostało: ' + d + ' ' + plural(d, 'dzień', 'dni', 'dni') + ', ' + h + ' ' + plural(h, 'godzina', 'godziny', 'godzin') + ', ' + m + ' ' + plural(m, 'minuta', 'minuty', 'minut') + '.';
+      }
+      return true;
+    }
+    if (tick() && typeof setInterval === 'function') {
+      const timer = setInterval(() => { if (!tick()) clearInterval(timer); }, 1000);
+    }
+  })();
+
   refreshLiveFundraise(true);
   if (typeof setInterval === 'function') {
     setInterval(() => {

@@ -480,3 +480,19 @@ footer{border-top:1px solid var(--line);background:var(--bg2)}
 @media(max-width:600px){
   .share-kit-actions .btn{width:100%}
 }
+
+/* ===== Duży licznik odliczający do końca zbiórki ===== */
+.fund-countdown{margin-top:6px;padding:18px;border-radius:16px;background:linear-gradient(160deg,#0a0a0c,#17171c 55%,#0a0a0c);border:1px solid rgba(255,122,0,.45);box-shadow:0 18px 40px -22px rgba(0,0,0,.75),inset 0 1px 0 rgba(255,255,255,.08);color:#fff}
+.fund-countdown-title{display:flex;align-items:center;justify-content:center;gap:9px;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:#ffb26b;text-align:center}
+.fund-countdown-title .dot{width:9px;height:9px;border-radius:50%;background:#ff7a00;box-shadow:0 0 0 0 rgba(255,122,0,.55);animation:cdPulse 1.6s ease-out infinite}
+@keyframes cdPulse{0%{box-shadow:0 0 0 0 rgba(255,122,0,.55)}70%{box-shadow:0 0 0 10px rgba(255,122,0,0)}100%{box-shadow:0 0 0 0 rgba(255,122,0,0)}}
+.fund-countdown-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+.cd-cell{display:grid;justify-items:center;gap:2px;padding:14px 4px 10px;border-radius:14px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.12);box-shadow:inset 0 1px 0 rgba(255,255,255,.09)}
+.cd-num{font-family:var(--serif);font-size:clamp(2rem,6vw,3.4rem);line-height:1;font-weight:700;color:#fff;font-variant-numeric:tabular-nums;text-shadow:0 0 22px rgba(255,122,0,.35)}
+.cd-sec .cd-num{color:#ff8c33}
+.cd-num.tick{animation:cdTick .45s var(--ease)}
+@keyframes cdTick{0%{transform:translateY(-6px) scale(1.06);opacity:.55}100%{transform:none;opacity:1}}
+.cd-lab{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:800;color:rgba(255,255,255,.72)}
+.fund-countdown-end{margin:14px 0 4px;text-align:center;font-family:var(--serif);font-size:clamp(1.6rem,4vw,2.4rem);font-weight:700;color:#ff8c33}
+@media(max-width:600px){.fund-countdown{padding:14px 10px}.fund-countdown-grid{gap:7px}.cd-cell{padding:10px 2px 8px;border-radius:11px}.cd-lab{font-size:.62rem;letter-spacing:.14em}}
+@media(prefers-reduced-motion:reduce){.fund-countdown-title .dot,.cd-num.tick{animation:none}}
