@@ -1,20 +1,34 @@
 const {chromium}=require('playwright');
 const assert=require('node:assert/strict');
 const authMock=`
-export const getFirebaseAuthUser=()=>sessionStorage.mockUid?{uid:sessionStorage.mockUid}:null;
+export const getFirebaseAuthUser=()=>sessionStorage.mockUid?{uid:sessionStorage.mockUid,auth:{app:{}}}:null;
 export async function waitForAuthReady(){}
 export function onAuthChange(cb){cb(getFirebaseAuthUser())}
 export async function loginWithGoogle(){sessionStorage.mockUid='player1'}
 export async function logoutUser(){sessionStorage.removeItem('mockUid')}`;
-(async()=>{let b=await chromium.launch({channel:'chrome'});try{
+(async()=>{
+const {merge}=await import('data:text/javascript;base64,'+require('node:fs').readFileSync('rozrywka/play-sync.js').toString('base64'));
+const games=['quiz','memory'];
+const first={awarded:{'quiz-L1-0':10,'memory-L2':15},levelsDone:{quiz:{1:true}},totalScore:25};
+const second={awarded:{'quiz-L1-0':10,'memory-L2':20,'quiz-L2-0':10},levelsDone:{memory:{2:true}},totalScore:40};
+const combined=merge(first,second,games);
+assert.equal(combined.totalScore,40);
+assert.deepEqual(combined.levelsDone,{quiz:{1:true},memory:{2:true}});
+assert.deepEqual(merge(second,combined,games),combined);
+assert.equal(merge({awarded:{'quiz-L1-0':true},totalScore:10},combined,games).totalScore,40);
+let b=await chromium.launch({channel:'chrome'});try{
 for(const width of [360,390,1440]){
 const p=await b.newPage({viewport:{width,height:width===360?640:850}});
 p.setDefaultTimeout(7500);
 p.on('pageerror',err=>{throw err});
 await p.route('**/*',r=>{
  const path=new URL(r.request().url()).pathname;
+ if(path.endsWith('/firebase-firestore.js'))return r.fulfill({contentType:'text/javascript',body:`
+ export const getFirestore=()=>({}),doc=(db,col,id)=>id;
+ export async function setDoc(id,meta){if(id!=='ccplay-v1-player1')throw Error('wrong id');window.record={...meta,play:{awarded:{'memory-L1':25},totalScore:25,levelsDone:{memory:{1:true}}}}}
+ export async function runTransaction(db,fn){return fn({get:async()=>({data:()=>window.record}),update:(ref,data)=>Object.assign(window.record,data)})}`});
  if(path==='/lumina-db.js')return r.fulfill({contentType:'text/javascript',body:authMock});
- if(!/^\/rozrywka\/(play.css|account.js|english.js|quiz-en.js|packs-en.js)?$/.test(path))return r.abort();
+ if(!/^\/rozrywka\/(play.css|play-sync.js|account.js|english.js|quiz-en.js|packs-en.js)?$/.test(path))return r.abort();
  return r.fulfill({path:path.slice(1)+(path.endsWith('/')?'index.html':'')});
 });
 await p.goto('https://localhost/rozrywka/?lang=en');
@@ -48,7 +62,11 @@ await p.click('#view-memory .back');
 await p.click('#playAccount button');
 await p.getByText('Sign in with Google',{exact:true}).click();
 await p.getByText('Sign out of LUMINA',{exact:true}).waitFor();
+await p.getByText('Sync scores',{exact:true}).waitFor();
 assert.equal(await p.locator('#scoreVal').textContent(),'0');
+await p.getByText('Sync scores',{exact:true}).click();
+await p.getByText('Scores synced.',{exact:true}).waitFor();
+assert.equal(await p.locator('#scoreVal').textContent(),'25');
 await p.click('nav [data-go=memory]');
 await p.click('#lvl-memory button:nth-of-type(2)');
 await p.click('#view-memory .back');
