@@ -228,6 +228,46 @@
       .mem-stats span b{color:var(--orange-dark)}
       @media (prefers-color-scheme: dark){.mem-stats span b{color:var(--orange)}}
 
+      /* ---------- poziomy trudności ---------- */
+      .lvl-picker{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:16px}
+      .lvl-picker .lvl-lbl{font-weight:800;font-size:.88rem;margin-right:2px}
+      .lvl-btn{border:1.5px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;
+        min-width:40px;min-height:40px;padding:6px 10px;font-weight:800;font-size:.9rem;
+        transition:transform .15s ease,border-color .15s ease,background .15s ease,color .15s ease}
+      .lvl-btn:hover{border-color:var(--orange);transform:translateY(-2px)}
+      .lvl-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+      @media (prefers-color-scheme: dark){.lvl-btn[aria-pressed="true"]{background:var(--orange);border-color:var(--orange);color:#171106}}
+      .lvl-btn.done{border-color:var(--green);color:var(--green)}
+      .lvl-btn.done::after{content:" ✓"}
+      .lvl-btn[aria-pressed="true"].done{color:var(--bg)}
+      @media (prefers-color-scheme: dark){.lvl-btn[aria-pressed="true"].done{color:#171106}}
+      .lvl-name{font-size:.88rem;color:var(--muted);font-weight:700;margin-left:4px}
+      .cw-grid.dense .cw-cell input{font-size:.7rem}
+      .cw-grid.dense .cw-cell .cw-num{font-size:.45rem}
+
+      /* ---------- kalambury ---------- */
+      #kalCard{text-align:center}
+      .kal-cat{display:inline-block;background:var(--orange-soft);color:var(--orange-dark);font-weight:800;
+        font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:5px 14px}
+      @media (prefers-color-scheme: dark){.kal-cat{color:var(--orange)}}
+      .kal-word{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;
+        font-size:clamp(2.4rem,9vw,4.2rem);text-align:center;margin:18px 0 4px;line-height:1.05}
+      .kal-word.good{color:var(--green)}
+      .kal-word.missed{color:var(--red)}
+      .kal-timer{display:flex;align-items:center;gap:14px;max-width:440px;margin:12px auto 0}
+      .kal-time-num{font-size:1.8rem;font-weight:800;min-width:54px;text-align:center;font-variant-numeric:tabular-nums}
+      .kal-time-num.low{color:var(--red);animation:kalPulse .5s ease-in-out infinite alternate}
+      @keyframes kalPulse{from{transform:scale(1)}to{transform:scale(1.18)}}
+      .kal-bar{flex:1}
+      .kal-bar i{background:var(--green);transition:width .12s linear}
+      .kal-bar i.low{background:var(--red)}
+      .kal-hint{color:var(--muted);text-align:center}
+      .kal-results{display:grid;gap:0;margin:16px auto 4px;max-width:440px;text-align:left}
+      .kal-results div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:7px 2px}
+      .kal-results .ok{color:var(--green);font-weight:800;white-space:nowrap}
+      .kal-results .miss{color:var(--muted);white-space:nowrap}
+      @media (prefers-reduced-motion: reduce){.kal-time-num.low{animation:none}}
+
       footer.site{border-top:1px solid var(--line);margin-top:54px;padding:26px 16px 10px;text-align:center;color:var(--muted);font-size:.9rem}
       footer.site nav{display:flex;justify-content:center;gap:8px 22px;flex-wrap:wrap;margin-bottom:12px}
       footer.site a{font-weight:700;text-decoration:none;padding:8px 4px;display:inline-block}
@@ -322,6 +362,8 @@
       .explain.show,.msg.show{animation:fadeSlide .35s ease}
       @keyframes fadeSlide{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
       .rebus-symbols.pop{animation:symIn .5s cubic-bezier(.22,.8,.3,1)}
+      #kalCard.pop .kal-word{animation:symIn .45s cubic-bezier(.22,.8,.3,1)}
+      #kalCard.shake{animation:cellShake .4s ease}
       @keyframes symIn{0%{opacity:0;transform:scale(.85)}60%{transform:scale(1.06)}100%{opacity:1;transform:scale(1)}}
 
       /* kafelki wersetu */
@@ -372,7 +414,7 @@
 
       @media (prefers-reduced-motion: reduce){
         .hero::after,.float-glyph,.hero h1 span,.bar i::after,.cw-current::after,
-        .score.bump,.options button.correct,.cw-cell input.pop,.cw-cell input.wave,.cw-cell.shake,.mcard.matched,.rv-play{animation:none !important}
+        .score.bump,.options button.correct,.cw-cell input.pop,.cw-cell input.wave,.cw-cell.shake,.mcard.matched,.rv-play,#kalCard.shake,#kalCard.pop .kal-word{animation:none !important}
         .mcard .flip{transition:none}
         .btn-primary::after{display:none}
       }
@@ -393,6 +435,7 @@
       <button type="button" data-go="werset">Ułóż werset</button>
       <button type="button" data-go="memory">Memory</button>
       <button type="button" data-go="niepasuje">Co nie pasuje?</button>
+      <button type="button" data-go="kalambury">Kalambury</button>
     </nav>
 
     <main>
@@ -404,7 +447,7 @@
           <span class="float-glyph g3" aria-hidden="true">🕊️</span>
           <span class="addr">polskieradio.cc/rozrywka</span>
           <h1>Biblijne zabawy<br />dla <span>całej rodziny</span></h1>
-          <p class="lead">Krzyżówka z hasłem, rebusy obrazkowe, quiz wiedzy, układanie wersetów i gry logiczne. Krótka chwila przy Słowie — w domu, w drodze i z dziećmi przy stole.</p>
+          <p class="lead">Krzyżówka, rebusy obrazkowe, quiz wiedzy, układanie wersetów, gry logiczne i rodzinne kalambury. Krótka chwila przy Słowie — w domu, w drodze i z dziećmi przy stole. Każda z siedmiu gier ma dziesięć poziomów trudności: od rodzinnej rozgrzewki po wyzwania dla znawców Biblii.</p>
           <blockquote>
             „Twoje słowo jest lampą dla moich stóp i światłem na mojej ścieżce.”
             <footer>Księga Psalmów 119,105</footer>
@@ -414,38 +457,44 @@
         <div class="menu" role="list">
           <button type="button" class="menu-item" data-go="krzyzowka">
             <span class="num">1</span>
-            <span class="txt"><b>Krzyżówka biblijna</b><span>Klasyczna siatka z czarnymi polami: jedenaście haseł w pionie i w poziomie, które naprawdę się przecinają.</span></span>
-            <span class="meta"><span class="pts">do 40 pkt</span><span class="done" data-done="krzyzowka"></span></span>
+            <span class="txt"><b>Krzyżówka biblijna</b><span>Dziesięć poziomów: od pięciu krótkich haseł dla dzieci po dużą siatkę z dwunastoma hasłami dla znawców. Klasyczna siatka z czarnymi polami — hasła w pionie i w poziomie naprawdę się przecinają.</span></span>
+            <span class="meta"><span class="pts">10 poziomów · do 340 pkt</span><span class="done" data-done="krzyzowka"></span></span>
             <span class="arr" aria-hidden="true">→</span>
           </button>
           <button type="button" class="menu-item" data-go="rebusy">
             <span class="num">2</span>
-            <span class="txt"><b>Rebusy obrazkowe</b><span>Sześć historii biblijnych zapisanych obrazkami. Rozpoznasz je wszystkie?</span></span>
-            <span class="meta"><span class="pts">do 60 pkt</span><span class="done" data-done="rebusy"></span></span>
+            <span class="txt"><b>Rebusy obrazkowe</b><span>Dziesięć poziomów, a na każdym trzy historie biblijne zapisane obrazkami — od Arki Noego po wóz ognisty Eliasza.</span></span>
+            <span class="meta"><span class="pts">10 poziomów · do 300 pkt</span><span class="done" data-done="rebusy"></span></span>
             <span class="arr" aria-hidden="true">→</span>
           </button>
           <button type="button" class="menu-item" data-go="quiz">
             <span class="num">3</span>
-            <span class="txt"><b>Quiz biblijny</b><span>Dziesięć pytań — od Księgi Rodzaju po Ewangelię. Po każdym odpowiedź z wyjaśnieniem.</span></span>
-            <span class="meta"><span class="pts">do 100 pkt</span><span class="done" data-done="quiz"></span></span>
+            <span class="txt"><b>Quiz biblijny</b><span>Dziesięć poziomów po pięć pytań — od Księgi Rodzaju po Księgę Objawienia. Po każdej odpowiedzi wyjaśnienie z odnośnikiem.</span></span>
+            <span class="meta"><span class="pts">10 poziomów · do 500 pkt</span><span class="done" data-done="quiz"></span></span>
             <span class="arr" aria-hidden="true">→</span>
           </button>
           <button type="button" class="menu-item" data-go="werset">
             <span class="num">4</span>
-            <span class="txt"><b>Ułóż werset</b><span>Pomieszane słowa czekają na właściwą kolejność. Trzy wersety do ułożenia.</span></span>
-            <span class="meta"><span class="pts">do 45 pkt</span><span class="done" data-done="werset"></span></span>
+            <span class="txt"><b>Ułóż werset</b><span>Dziesięć poziomów: wersety rosną od pięciu do osiemnastu pomieszanych słów czekających na właściwą kolejność.</span></span>
+            <span class="meta"><span class="pts">10 poziomów · do 203 pkt</span><span class="done" data-done="werset"></span></span>
             <span class="arr" aria-hidden="true">→</span>
           </button>
           <button type="button" class="menu-item" data-go="memory">
             <span class="num">5</span>
-            <span class="txt"><b>Memory biblijne</b><span>Osiem par symboli: ryba, gołębica, kotwica, korona… Znajdź je w jak najmniejszej liczbie ruchów.</span></span>
-            <span class="meta"><span class="pts">do 30 pkt</span><span class="done" data-done="memory"></span></span>
+            <span class="txt"><b>Memory biblijne</b><span>Dziesięć poziomów: od czterech par symboli dla najmłodszych po osiemnaście par dla mistrzów pamięci.</span></span>
+            <span class="meta"><span class="pts">10 poziomów · do 300 pkt</span><span class="done" data-done="memory"></span></span>
             <span class="arr" aria-hidden="true">→</span>
           </button>
           <button type="button" class="menu-item" data-go="niepasuje">
             <span class="num">6</span>
-            <span class="txt"><b>Co nie pasuje?</b><span>Cztery zestawy pojęć i jedno, które do reszty nie należy. Czysta logika i znajomość Biblii.</span></span>
-            <span class="meta"><span class="pts">do 40 pkt</span><span class="done" data-done="niepasuje"></span></span>
+            <span class="txt"><b>Co nie pasuje?</b><span>Dziesięć poziomów po dwa zestawy pojęć. W każdym zestawie jedno pojęcie nie należy do pozostałych.</span></span>
+            <span class="meta"><span class="pts">10 poziomów · do 200 pkt</span><span class="done" data-done="niepasuje"></span></span>
+            <span class="arr" aria-hidden="true">→</span>
+          </button>
+          <button type="button" class="menu-item" data-go="kalambury">
+            <span class="num">7</span>
+            <span class="txt"><b>Kalambury biblijne</b><span>Gra rodzinna przy jednym urządzeniu: jedna osoba pokazuje hasło gestami — bez słów — a reszta zgaduje na czas. Dziesięć poziomów: coraz mniej czasu i coraz trudniejsze hasła.</span></span>
+            <span class="meta"><span class="pts">10 poziomów · do 900 pkt</span><span class="done" data-done="kalambury"></span></span>
             <span class="arr" aria-hidden="true">→</span>
           </button>
         </div>
@@ -454,6 +503,7 @@
           <h2>Jak grać?</h2>
           <ul>
             <li>Wybierz grę z listy powyżej albo z paska na górze strony.</li>
+            <li>W każdej grze wybierzesz poziom trudności od 1 do 10 — ukończone poziomy zaznaczają się zieloną fajką.</li>
             <li>Za dobre odpowiedzi zbierasz punkty — licznik jest zawsze widoczny u góry.</li>
             <li>Punkty liczą się tylko w tej wizycie na stronie; po odświeżeniu zaczynasz od zera.</li>
             <li>Najlepiej gra się razem: jedna osoba czyta pytania, reszta zgaduje przy stole.</li>
@@ -466,8 +516,9 @@
         <div class="game-head">
           <button type="button" class="back" data-go="home">← Wróć do listy gier</button>
           <h2>Krzyżówka biblijna</h2>
-          <p>Klasyczna krzyżówka: prawdziwa siatka z czarnymi polami i hasła w pionie oraz w poziomie. Kliknij kratkę albo definicję, aby wybrać hasło; ponowne kliknięcie tej samej kratki zmienia kierunek. Wpisana litera sama przeskakuje dalej, a poprawnie rozwiązane hasło zapala się na zielono.</p>
+          <p>Klasyczna krzyżówka: prawdziwa siatka z czarnymi polami i hasła w pionie oraz w poziomie. Wybierz poziom — od 1 (pięć krótkich haseł) do 10 (dwanaście haseł w dużej siatce). Kliknij kratkę albo definicję, aby wybrać hasło; ponowne kliknięcie tej samej kratki zmienia kierunek. Wpisana litera sama przeskakuje dalej, a poprawnie rozwiązane hasło zapala się na zielono.</p>
         </div>
+        <div class="lvl-picker" id="lvl-krzyzowka" aria-label="Poziom trudności krzyżówki"></div>
         <div class="progress-line"><span id="cwStep">Hasła: 0 z 11</span><span class="bar"><i id="cwBar"></i></span><span id="cwLetters">Litery: 0 / 45</span></div>
         <div class="cw-current" aria-live="polite">
           <button type="button" class="cw-nav" id="cwPrev" aria-label="Poprzednie hasło">‹</button>
@@ -500,6 +551,7 @@
         <div class="cw-done" id="cwDone">
           <div class="lbl">Krzyżówka rozwiązana!</div>
           <p class="verse">„Całe Pismo jest natchnione przez Boga i pożyteczne do nauki, do przekonywania, do poprawiania, do wychowywania w sprawiedliwości.”<small>Drugi List do Tymoteusza 3,16</small></p>
+          <div><button type="button" class="btn btn-primary" id="cwNextLevel" style="display:none;margin-top:16px">Następny poziom →</button></div>
         </div>
         <div class="actions">
           <button type="button" class="btn btn-primary" id="crossCheck">Sprawdź krzyżówkę</button>
@@ -515,9 +567,10 @@
         <div class="game-head">
           <button type="button" class="back" data-go="home">← Wróć do listy gier</button>
           <h2>Rebusy obrazkowe</h2>
-          <p>Każdy rząd obrazków opowiada jedną historię biblijną. Wybierz właściwy tytuł — za odpowiedź za pierwszym podejściem dostajesz 10 punktów.</p>
+          <p>Każdy rząd obrazków opowiada jedną historię biblijną. Na każdym z dziesięciu poziomów czekają trzy rebusy — im wyższy poziom, tym mniej oczywiste historie. Wybierz właściwy tytuł — za odpowiedź za pierwszym podejściem dostajesz 10 punktów.</p>
         </div>
-        <div class="progress-line"><span id="rebusStep">Rebus 1 z 6</span><span class="bar"><i id="rebusBar"></i></span><span id="rebusScore">0 pkt</span></div>
+        <div class="lvl-picker" id="lvl-rebusy" aria-label="Poziom trudności rebusów"></div>
+        <div class="progress-line"><span id="rebusStep">Rebus 1 z 3</span><span class="bar"><i id="rebusBar"></i></span><span id="rebusScore">0 pkt</span></div>
         <div class="stage" id="rebusStage">
           <div class="rebus-symbols" id="rebusSymbols" aria-label="Obrazki rebusu"></div>
           <div class="options" id="rebusOptions"></div>
@@ -532,6 +585,7 @@
           <p id="rebusFinalText" style="color:var(--muted)"></p>
           <div class="actions" style="justify-content:center">
             <button type="button" class="btn btn-primary" id="rebusRestart">Zagraj jeszcze raz</button>
+            <button type="button" class="btn btn-ghost" id="rebusNextLevel" style="display:none">Następny poziom →</button>
             <button type="button" class="btn btn-ghost" data-go="quiz">Przejdź do quizu →</button>
           </div>
         </div>
@@ -542,9 +596,10 @@
         <div class="game-head">
           <button type="button" class="back" data-go="home">← Wróć do listy gier</button>
           <h2>Quiz biblijny</h2>
-          <p>Dziesięć pytań z całej Biblii. Po każdej odpowiedzi zobaczysz krótkie wyjaśnienie z odnośnikiem — to dobra okazja, żeby zajrzeć do tekstu razem z dziećmi.</p>
+          <p>Pięć pytań na każdym z dziesięciu poziomów — od najprostszych po takie, przy których zajrzą do Biblii nawet dorośli. Po każdej odpowiedzi zobaczysz krótkie wyjaśnienie z odnośnikiem — to dobra okazja, żeby zajrzeć do tekstu razem z dziećmi.</p>
         </div>
-        <div class="progress-line"><span id="quizStep">Pytanie 1 z 10</span><span class="bar"><i id="quizBar"></i></span><span id="quizScore">0 pkt</span></div>
+        <div class="lvl-picker" id="lvl-quiz" aria-label="Poziom trudności quizu"></div>
+        <div class="progress-line"><span id="quizStep">Pytanie 1 z 5</span><span class="bar"><i id="quizBar"></i></span><span id="quizScore">0 pkt</span></div>
         <div class="stage" id="quizStage">
           <p class="q" id="quizQuestion"></p>
           <div class="options" id="quizOptions"></div>
@@ -559,6 +614,7 @@
           <p id="quizFinalText" style="color:var(--muted)"></p>
           <div class="actions" style="justify-content:center">
             <button type="button" class="btn btn-primary" id="quizRestart">Zagraj jeszcze raz</button>
+            <button type="button" class="btn btn-ghost" id="quizNextLevel" style="display:none">Następny poziom →</button>
             <button type="button" class="btn btn-ghost" data-go="krzyzowka">Przejdź do krzyżówki →</button>
           </div>
         </div>
@@ -569,9 +625,10 @@
         <div class="game-head">
           <button type="button" class="back" data-go="home">← Wróć do listy gier</button>
           <h2>Ułóż werset</h2>
-          <p>Dotykaj słów w odpowiedniej kolejności, aby odtworzyć werset. Dotknięcie słowa w polu ułożenia cofa je z powrotem. Za każdy werset ułożony bezbłędnie za pierwszym razem: 15 punktów.</p>
+          <p>Dotykaj słów w odpowiedniej kolejności, aby odtworzyć werset. Dotknięcie słowa w polu ułożenia cofa je z powrotem. Na każdym z dziesięciu poziomów czeka jeden werset — im wyższy poziom, tym jest dłuższy (od pięciu do osiemnastu słów), a punkty zależą od długości wersetu.</p>
         </div>
-        <div class="progress-line"><span id="verseStep">Werset 1 z 3</span><span class="bar"><i id="verseBar"></i></span><span id="verseScore">0 pkt</span></div>
+        <div class="lvl-picker" id="lvl-werset" aria-label="Poziom trudności układania wersetu"></div>
+        <div class="progress-line"><span id="verseStep">Poziom 1 z 10</span><span class="bar"><i id="verseBar"></i></span><span id="verseScore">0 pkt</span></div>
         <div class="stage">
           <p class="q">Ułóż werset:</p>
           <div class="verse-target" id="verseTarget" aria-live="polite"></div>
@@ -586,10 +643,11 @@
         </div>
         <div class="stage final" id="verseFinal" style="display:none">
           <div class="score-big">+45 pkt</div>
-          <p class="big">Wszystkie wersety ułożone!</p>
+          <p class="big">Poziom ukończony — werset ułożony!</p>
           <p style="color:var(--muted)">„Słowo Chrystusa niech mieszka w was obficie” — List do Kolosan 3,16. Warto wracać do tych słów w ciągu tygodnia.</p>
           <div class="actions" style="justify-content:center">
             <button type="button" class="btn btn-primary" id="verseRestart">Zagraj jeszcze raz</button>
+            <button type="button" class="btn btn-ghost" id="verseNextLevel" style="display:none">Następny poziom →</button>
             <button type="button" class="btn btn-ghost" data-go="memory">Przejdź do memory →</button>
           </div>
         </div>
@@ -600,16 +658,18 @@
         <div class="game-head">
           <button type="button" class="back" data-go="home">← Wróć do listy gier</button>
           <h2>Memory biblijne</h2>
-          <p>Odkrywaj karty i znajdź osiem par symboli znanych z Biblii i tradycji chrześcijańskiej. Mniej ruchów — tym lepiej: komplet par w maksymalnie 20 ruchach daje 30 punktów, do 30 ruchów — 20 punktów.</p>
+          <p>Odkrywaj karty i znajduj pary symboli znanych z Biblii i tradycji chrześcijańskiej. Poziom 1 to tylko cztery pary — w sam raz dla najmłodszych; poziom 10 to aż osiemnaście par. Im mniej ruchów, tym więcej punktów.</p>
         </div>
+        <div class="lvl-picker" id="lvl-memory" aria-label="Poziom trudności memory"></div>
         <div class="mem-stats">
           <span>Ruchy: <b id="memMoves">0</b></span>
-          <span>Pary: <b id="memPairs">0 / 8</b></span>
+          <span>Pary: <b id="memPairs">0 / 4</b></span>
           <span>Czas: <b id="memTime">0:00</b></span>
         </div>
         <div class="memory-grid" id="memoryGrid"></div>
         <p class="msg" id="memMsg" role="status"></p>
         <div class="actions">
+          <button type="button" class="btn btn-primary" id="memNextLevel" style="display:none">Następny poziom →</button>
           <button type="button" class="btn btn-ghost" id="memRestart">Nowa gra (przetasuj)</button>
         </div>
       </section>
@@ -619,9 +679,57 @@
         <div class="game-head">
           <button type="button" class="back" data-go="home">← Wróć do listy gier</button>
           <h2>Co nie pasuje?</h2>
-          <p>W każdym zestawie trzy pojęcia łączy wspólna cecha, a jedno do nich nie należy. Znajdź je i przeczytaj, dlaczego. Za każdą dobrą odpowiedź za pierwszym podejściem: 10 punktów.</p>
+          <p>Na każdym z dziesięciu poziomów czekają dwa zestawy. W każdym trzy pojęcia łączy wspólna cecha, a jedno do nich nie należy. Znajdź je i przeczytaj, dlaczego. Za każdą dobrą odpowiedź za pierwszym podejściem: 10 punktów.</p>
         </div>
+        <div class="lvl-picker" id="lvl-niepasuje" aria-label="Poziom trudności gry Co nie pasuje"></div>
         <div id="oddWrap"></div>
+        <div class="actions">
+          <button type="button" class="btn btn-primary" id="oddNextLevel" style="display:none">Następny poziom →</button>
+        </div>
+      </section>
+
+      <!-- ============ KALAMBURY ============ -->
+      <section class="view" id="view-kalambury">
+        <div class="game-head">
+          <button type="button" class="back" data-go="home">← Wróć do listy gier</button>
+          <h2>Kalambury biblijne</h2>
+          <p>Gra dla całej rodziny przy jednym urządzeniu. Jedna osoba losuje hasło — postać, miejsce albo wydarzenie biblijne — i pokazuje je gestami oraz mimiką, bez słów i bez wskazywania liter. Reszta zgaduje na głos, a gdy hasło padnie, pokazujący klika „Odgadnięte!”. Im wyższy poziom, tym mniej czasu i trudniejsze hasła.</p>
+        </div>
+        <div class="lvl-picker" id="lvl-kalambury" aria-label="Poziom trudności kalamburów"></div>
+        <div class="progress-line"><span id="kalStep">Hasła: 0 / 4</span><span class="bar"><i id="kalBar"></i></span><span id="kalScore">0 pkt</span></div>
+        <div class="stage" id="kalStage">
+          <div id="kalIntro">
+            <p class="q">Gotowi? Jedna osoba bierze urządzenie i pokazuje hasła, reszta zgaduje.</p>
+            <p style="color:var(--muted)">Na tym poziomie: <b id="kalIntroInfo"></b> Za odgadnięte hasło dostajecie 10 pkt, a jeśli uda się w pierwszej połowie czasu — bonus +5 pkt. Poziom zalicza co najmniej połowa odgadniętych haseł.</p>
+            <div class="actions">
+              <button type="button" class="btn btn-primary" id="kalStart">Losuj pierwsze hasło 🎭</button>
+              <button type="button" class="cw-sound" id="kalSound" aria-pressed="false">🔇 Dźwięk: wyłączony</button>
+            </div>
+          </div>
+          <div id="kalCard" style="display:none">
+            <span class="kal-cat" id="kalCat">Postać</span>
+            <div class="kal-word" id="kalWord">Noe</div>
+            <div class="kal-timer">
+              <div class="kal-time-num" id="kalTimeNum">60</div>
+              <div class="bar kal-bar"><i id="kalTimeBar"></i></div>
+            </div>
+            <p class="kal-hint">Pokazuj bez słów! Reszta zgaduje na głos — gdy padnie hasło, kliknij „Odgadnięte!”.</p>
+            <div class="actions" style="justify-content:center">
+              <button type="button" class="btn btn-primary" id="kalGood">✓ Odgadnięte!</button>
+              <button type="button" class="btn btn-ghost" id="kalSkip">Pomiń hasło →</button>
+            </div>
+          </div>
+        </div>
+        <div class="stage final" id="kalFinal" style="display:none">
+          <div class="score-big" id="kalFinalScore"></div>
+          <p class="big" id="kalFinalTitle"></p>
+          <p id="kalFinalText" style="color:var(--muted)"></p>
+          <div class="kal-results" id="kalResults"></div>
+          <div class="actions" style="justify-content:center">
+            <button type="button" class="btn btn-primary" id="kalRestart">Zagraj jeszcze raz</button>
+            <button type="button" class="btn btn-ghost" id="kalNextLevel" style="display:none">Następny poziom →</button>
+          </div>
+        </div>
       </section>
     </main>
 
@@ -662,6 +770,69 @@
       function markDone(id, text){
         var el = document.querySelector('[data-done="'+id+'"]');
         if (el) el.textContent = text;
+      }
+
+      /* ---------- poziomy trudności (wspólne dla wszystkich gier) ---------- */
+      var LEVEL_NAMES = ['Dla początkujących', 'Łatwy', 'Coraz śmielej', 'Średni', 'Średni z plusem', 'Trudny', 'Dla wytrwałych', 'Ekspert', 'Mistrzowski', 'Tylko dla znawców'];
+      var levelState = { krzyzowka: 1, rebusy: 1, quiz: 1, werset: 1, memory: 1, niepasuje: 1, kalambury: 1 };
+      var levelsDone = { krzyzowka: {}, rebusy: {}, quiz: {}, werset: {}, memory: {}, niepasuje: {}, kalambury: {} };
+      var pickerHandlers = {};
+      function refreshMenuProgress(){
+        Object.keys(levelsDone).forEach(function(g){
+          var n = Object.keys(levelsDone[g]).length;
+          var el = document.querySelector('[data-done="' + g + '"]');
+          if (el) el.textContent = n === 0 ? '' : (n >= 10 ? '✓ wszystkie poziomy!' : '✓ poziomy: ' + n + ' / 10');
+        });
+      }
+      function buildPicker(game){
+        var cont = document.getElementById('lvl-' + game);
+        if (!cont) return;
+        cont.innerHTML = '';
+        var lbl = document.createElement('span');
+        lbl.className = 'lvl-lbl';
+        lbl.textContent = 'Poziom trudności:';
+        cont.appendChild(lbl);
+        for (var i = 1; i <= 10; i++){
+          (function(i){
+            var b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'lvl-btn' + (levelsDone[game][i] ? ' done' : '');
+            b.textContent = i;
+            b.setAttribute('aria-pressed', levelState[game] === i ? 'true' : 'false');
+            b.setAttribute('aria-label', 'Poziom ' + i + (levelsDone[game][i] ? ' (ukończony)' : ''));
+            b.addEventListener('click', function(){
+              if (levelState[game] === i) return;
+              levelState[game] = i;
+              buildPicker(game);
+              if (pickerHandlers[game]) pickerHandlers[game](i);
+            });
+            cont.appendChild(b);
+          })(i);
+        }
+        var nm = document.createElement('span');
+        nm.className = 'lvl-name';
+        nm.textContent = 'Poziom ' + levelState[game] + ' z 10 · ' + LEVEL_NAMES[levelState[game] - 1];
+        cont.appendChild(nm);
+      }
+      function completeLevel(game){
+        levelsDone[game][levelState[game]] = true;
+        buildPicker(game);
+        refreshMenuProgress();
+      }
+      function wireNextLevel(btnId, game){
+        var b = document.getElementById(btnId);
+        if (!b) return;
+        b.addEventListener('click', function(){
+          if (levelState[game] >= 10) return;
+          levelState[game]++;
+          buildPicker(game);
+          if (pickerHandlers[game]) pickerHandlers[game](levelState[game]);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+      function syncNextLevel(btnId, game){
+        var b = document.getElementById(btnId);
+        if (b) b.style.display = levelState[game] < 10 ? 'inline-flex' : 'none';
       }
 
       /* ---------- konfetti po ukończeniu gry ---------- */
@@ -745,40 +916,214 @@
         el.textContent = text;
         el.className = 'msg show ' + kind;
       }
-      // Siatka 12 x 11. Hasła naprawdę się przecinają:
-      // SALOMON (pionowo) przecina wszystkie hasła poziome, EDEN przecina REBEKĘ,
-      // JONASZ zaczyna się od JERYCHA, a OLIWA od litery O hasła NOE.
-      var CW_WORDS = [
-        { n: 2, dir: 'A', r: 1, c: 6, a: 'SARA',    clue: 'Żona Abrahama, matka Izaaka' },
-        { n: 3, dir: 'A', r: 2, c: 1, a: 'REBEKA',  clue: 'Żona Izaaka, matka Jakuba i Ezawa' },
-        { n: 4, dir: 'A', r: 3, c: 6, a: 'LEWI',    clue: 'Syn Jakuba; od jego imienia nazwano pokolenie kapłańskie' },
-        { n: 5, dir: 'A', r: 4, c: 3, a: 'NEBO',    clue: 'Góra, z której Mojżesz zobaczył Ziemię Obiecaną' },
-        { n: 6, dir: 'A', r: 5, c: 6, a: 'MARIA',   clue: 'Matka Jezusa, żona Józefa' },
-        { n: 7, dir: 'A', r: 6, c: 0, a: 'JERYCHO', clue: 'Miasto, którego mury runęły przy dźwięku trąb' },
-        { n: 8, dir: 'A', r: 7, c: 6, a: 'NOE',     clue: 'Zbudował arkę na polecenie Boga' },
-        { n: 1, dir: 'D', r: 0, c: 2, a: 'EDEN',    clue: 'Ogród, w którym Bóg umieścił pierwszych ludzi' },
-        { n: 2, dir: 'D', r: 1, c: 6, a: 'SALOMON', clue: 'Syn Dawida, król Izraela słynący z mądrości' },
-        { n: 7, dir: 'D', r: 6, c: 0, a: 'JONASZ',  clue: 'Prorok, który spędził trzy dni we wnętrzu wielkiej ryby' },
-        { n: 9, dir: 'D', r: 7, c: 7, a: 'OLIWA',   clue: 'Drzewo, którego gałązkę gołębica przyniosła do arki Noego' }
+      // Dziesięć poziomów krzyżówki: zestawy haseł tematycznych o rosnącej liczbie i długości.
+      // Układ siatki (przecięcia, czarne pola, numeracja) buduje generator cwGenerateLayout.
+      var CW_LEVELS = [
+        [ // Poziom 1 — na początku
+          { a: 'ADAM', clue: 'Pierwszy człowiek, stworzony przez Boga na Jego obraz' },
+          { a: 'EWA', clue: 'Pierwsza kobieta, żona Adama' },
+          { a: 'EDEN', clue: 'Ogród, w którym Bóg umieścił pierwszych ludzi' },
+          { a: 'NOE', clue: 'Zbudował arkę i uratował swoją rodzinę przed potopem' },
+          { a: 'ARKA', clue: 'Wielki statek zbudowany na polecenie Boga' }
+        ],
+        [ // Poziom 2 — patriarchowie
+          { a: 'ABRAHAM', clue: 'Ojciec wierzących; Bóg zawarł z nim przymierze' },
+          { a: 'SARA', clue: 'Żona Abrahama, matka Izaaka' },
+          { a: 'IZAAK', clue: 'Syn obietnicy, przyprowadzony na górę Moria' },
+          { a: 'JAKUB', clue: 'Syn Izaaka; otrzymał imię Izrael' },
+          { a: 'REBEKA', clue: 'Żona Izaaka, matka Jakuba i Ezawa' },
+          { a: 'LOT', clue: 'Bratanek Abrahama, który mieszkał w Sodomie' }
+        ],
+        [ // Poziom 3 — z Egiptu do Ziemi Obiecanej
+          { a: 'MOJZESZ', clue: 'Wyprowadził Izraelitów z niewoli egipskiej' },
+          { a: 'AARON', clue: 'Brat Mojżesza, pierwszy arcykapłan Izraela' },
+          { a: 'FARAON', clue: 'Władca Egiptu, który nie chciał wypuścić Izraelitów' },
+          { a: 'PASCHA', clue: 'Święto upamiętniające wyjście z Egiptu' },
+          { a: 'MANNA', clue: 'Pokarm, który Bóg zsyłał Izraelitom na pustyni' },
+          { a: 'SYNAJ', clue: 'Góra, na której Mojżesz otrzymał Dziesięć Przykazań' },
+          { a: 'JOZUE', clue: 'Następca Mojżesza; wprowadził lud do Ziemi Obiecanej' }
+        ],
+        [ // Poziom 4 — sędziowie i królowie
+          { a: 'SAMSON', clue: 'Sędzia, którego nadludzka siła tkwiła we włosach' },
+          { a: 'DEBORA', clue: 'Prorokini i sędzia Izraela' },
+          { a: 'GEDEON', clue: 'Pokonał Midianitów z zaledwie trzystoma wojownikami' },
+          { a: 'SAUL', clue: 'Pierwszy król Izraela' },
+          { a: 'DAWID', clue: 'Pasterz i król, autor wielu psalmów' },
+          { a: 'SALOMON', clue: 'Syn Dawida, król słynący z mądrości' },
+          { a: 'GOLIAT', clue: 'Filistyński olbrzym pokonany przez Dawida' },
+          { a: 'RUT', clue: 'Moabitka, prababka króla Dawida' }
+        ],
+        [ // Poziom 5 — prorocy
+          { a: 'ELIASZ', clue: 'Prorok, który wstąpił do nieba na wozie ognistym' },
+          { a: 'ELIZEUSZ', clue: 'Uczeń i następca Eliasza' },
+          { a: 'IZAJASZ', clue: 'Prorok, który zapowiedział narodziny Emanuela' },
+          { a: 'JEREMIASZ', clue: 'Prorok płaczący nad losem Jerozolimy' },
+          { a: 'EZECHIEL', clue: 'Prorok, który widział dolinę suchych kości' },
+          { a: 'DANIEL', clue: 'Prorok wrzucony do jaskini lwów' },
+          { a: 'JONASZ', clue: 'Prorok, który spędził trzy dni we wnętrzu wielkiej ryby' },
+          { a: 'MICHEASZ', clue: 'Prorok, który zapowiedział narodziny władcy w Betlejem' },
+          { a: 'SAMUEL', clue: 'Ostatni sędzia i prorok; namaścił dwóch królów' }
+        ],
+        [ // Poziom 6 — narodziny Jezusa
+          { a: 'MARIA', clue: 'Matka Jezusa, żona Józefa' },
+          { a: 'JOZEF', clue: 'Mąż Marii, potomek króla Dawida' },
+          { a: 'BETLEJEM', clue: 'Miasto, w którym urodził się Jezus' },
+          { a: 'HEROD', clue: 'Król, który kazał szukać Dzieciątka, aby Je zgładzić' },
+          { a: 'GABRIEL', clue: 'Archanioł, który zwiastował Marii narodziny Jezusa' },
+          { a: 'PASTERZE', clue: 'Pierwsi goście u żłóbka w noc narodzin Jezusa' },
+          { a: 'GWIAZDA', clue: 'Prowadziła mędrców ze Wschodu do Betlejem' },
+          { a: 'NAZARET', clue: 'Miasto, w którym dorastał Jezus' }
+        ],
+        [ // Poziom 7 — cuda Jezusa
+          { a: 'KANA', clue: 'Miejscowość wesela, na którym Jezus przemienił wodę w wino' },
+          { a: 'WINO', clue: 'W Kanie Jezus przemienił w nie wodę' },
+          { a: 'LAZARZ', clue: 'Przyjaciel Jezusa wskrzeszony po czterech dniach w grobie' },
+          { a: 'BURZA', clue: 'Jezus uciszył ją na jeziorze jednym słowem' },
+          { a: 'CHLEB', clue: 'Pięć sztuk wystarczyło, by nakarmić pięć tysięcy ludzi' },
+          { a: 'RYBY', clue: 'Dwie sztuki z posiłku chłopca przy rozmnożeniu chleba' },
+          { a: 'WIARA', clue: 'Jezus mówił, że potrafi przenosić góry' },
+          { a: 'JAIR', clue: 'Przełożony synagogi, którego córkę Jezus wskrzesił' },
+          { a: 'BARTYMEUSZ', clue: 'Niewidomy żebrak spod Jerycha, który odzyskał wzrok' }
+        ],
+        [ // Poziom 8 — przypowieści Jezusa
+          { a: 'SIEWCA', clue: 'Bohater przypowieści, którego ziarno padało na różne gleby' },
+          { a: 'GORCZYCA', clue: 'Maleńkie ziarno z przypowieści o Królestwie Bożym' },
+          { a: 'TALENT', clue: 'Pieniądz powierzony sługom w przypowieści' },
+          { a: 'PERLA', clue: 'Kupiec z przypowieści oddał za nią wszystko, co miał' },
+          { a: 'SKARB', clue: 'Ukryty w polu w przypowieści Jezusa' },
+          { a: 'OWCA', clue: 'Zgubiona; pasterz zostawił dziewięćdziesiąt dziewięć, by jej szukać' },
+          { a: 'DRACHMA', clue: 'Zgubiona moneta z przypowieści o kobiecie, która miała dziesięć monet' },
+          { a: 'FARYZEUSZ', clue: 'Modlił się w świątyni obok celnika' },
+          { a: 'CELNIK', clue: 'W przypowieści bił się w piersi i prosił o miłosierdzie' },
+          { a: 'SAMARYTANIN', clue: 'Miłosierny; pomógł pobitemu przy drodze z Jerozolimy' }
+        ],
+        [ // Poziom 9 — Dzieje Apostolskie
+          { a: 'PIOTR', clue: 'Apostoł, który głosił w dniu Pięćdziesiątnicy' },
+          { a: 'PAWEL', clue: 'Apostoł narodów, autor wielu listów' },
+          { a: 'SZCZEPAN', clue: 'Pierwszy męczennik, ukamienowany w Jerozolimie' },
+          { a: 'FILIP', clue: 'Ewangelista, który ochrzcił dworzanina etiopskiego' },
+          { a: 'BARNABA', clue: 'Towarzysz podróży misyjnych Pawła' },
+          { a: 'TYMOTEUSZ', clue: 'Młody współpracownik Pawła z Listry' },
+          { a: 'SYLAS', clue: 'Współwięzień Pawła w Filippi; o północy śpiewali hymny' },
+          { a: 'LIDIA', clue: 'Sprzedawczyni purpury z Filippi, pierwsza nawrócona w Europie' },
+          { a: 'KORNELIUSZ', clue: 'Setnik z Cezarei, pierwszy poganin przyjęty do wspólnoty' },
+          { a: 'AREOPAG', clue: 'Wzgórze w Atenach, na którym przemawiał Paweł' },
+          { a: 'ANTIOCHIA', clue: 'Miasto, w którym uczniów po raz pierwszy nazwano chrześcijanami' }
+        ],
+        [ // Poziom 10 — Księga Objawienia
+          { a: 'ALFA', clue: 'Pierwsza litera greckiego alfabetu; tytuł Chrystusa' },
+          { a: 'OMEGA', clue: 'Ostatnia litera greckiego alfabetu; Chrystus jest Alfą i nią' },
+          { a: 'BARANEK', clue: 'Boży; symbol Chrystusa w Księdze Objawienia' },
+          { a: 'TRABY', clue: 'Siedem z nich rozbrzmiewa w wizjach Księgi Objawienia' },
+          { a: 'PIECZEC', clue: 'Jedna z siedmiu na księdze w Księdze Objawienia' },
+          { a: 'JEROZOLIMA', clue: 'Nowa zstępuje z nieba w Księdze Objawienia' },
+          { a: 'DRZEWO', clue: 'Życia; rośnie nad rzeką w Nowej Jerozolimie' },
+          { a: 'RZEKA', clue: 'Wody życia w Nowej Jerozolimie' },
+          { a: 'KORONA', clue: 'Życia, obiecana tym, którzy wytrwają w wierze' },
+          { a: 'AMEN', clue: 'Słowo kończące Biblię: „niech się stanie”' },
+          { a: 'CHWALA', clue: 'Oddawana Barankowi przez mieszkańców nieba' },
+          { a: 'SIEDEM', clue: 'Tyle kościołów otrzymało listy w Księdze Objawienia' }
+        ]
       ];
-      var CW_ROWS = 12, CW_COLS = 11;
+      var CW_WORDS = [];
+      var CW_ROWS = 0, CW_COLS = 0;
+      /* Generator klasycznej siatki: układa hasła tak, aby naprawdę się przecinały.
+         Zasady jak w prawdziwej krzyżówce: hasło nie może stykać się bokiem z obcymi
+         literami, a przed i za hasłem musi być czarne pole lub brzeg siatki. */
+      function cwGenerateLayout(list){
+        function tryLayout(order){
+          var grid = {}, placed = [], unplaced = [];
+          function cellAt(r, c){ return grid[r + ',' + c]; }
+          function canPlace(w, dir, r, c){
+            var len = w.length, cross = 0, i, rr, cc;
+            var br = dir === 'D' ? r - 1 : r, bc = dir === 'A' ? c - 1 : c;
+            var ar = dir === 'D' ? r + len : r, ac = dir === 'A' ? c + len : c;
+            if (cellAt(br, bc) || cellAt(ar, ac)) return -1;
+            for (i = 0; i < len; i++){
+              rr = dir === 'D' ? r + i : r; cc = dir === 'A' ? c + i : c;
+              var ex = cellAt(rr, cc);
+              if (ex){ if (ex !== w[i]) return -1; cross++; }
+              else if (dir === 'A'){ if (cellAt(rr - 1, cc) || cellAt(rr + 1, cc)) return -1; }
+              else { if (cellAt(rr, cc - 1) || cellAt(rr, cc + 1)) return -1; }
+            }
+            return cross;
+          }
+          function doPlace(item, dir, r, c){
+            for (var i = 0; i < item.a.length; i++){
+              var rr = dir === 'D' ? r + i : r, cc = dir === 'A' ? c + i : c;
+              grid[rr + ',' + cc] = item.a[i];
+            }
+            placed.push({ a: item.a, clue: item.clue, dir: dir, r: r, c: c, n: 0 });
+          }
+          doPlace(order[0], 'A', 0, 0);
+          for (var wi = 1; wi < order.length; wi++){
+            var item = order[wi], w = item.a, best = null;
+            Object.keys(grid).forEach(function(k){
+              var p = k.split(','), gr = +p[0], gc = +p[1], letter = grid[k];
+              for (var i = 0; i < w.length; i++){
+                if (w[i] !== letter) continue;
+                var s1 = canPlace(w, 'A', gr, gc - i);
+                if (s1 > 0 && (!best || s1 > best.s)) best = { dir: 'A', r: gr, c: gc - i, s: s1 };
+                var s2 = canPlace(w, 'D', gr - i, gc);
+                if (s2 > 0 && (!best || s2 > best.s)) best = { dir: 'D', r: gr - i, c: gc, s: s2 };
+              }
+            });
+            if (best) doPlace(item, best.dir, best.r, best.c);
+            else unplaced.push(item);
+          }
+          return { placed: placed, unplaced: unplaced, grid: grid };
+        }
+        var bestRes = null;
+        for (var attempt = 0; attempt < 500; attempt++){
+          var rest = shuffle(list);
+          var first = rest.reduce(function(a, b){ return b.a.length > a.a.length ? b : a; });
+          rest = [first].concat(rest.filter(function(x){ return x !== first; }));
+          var res = tryLayout(rest);
+          if (!bestRes || res.unplaced.length < bestRes.unplaced.length) bestRes = res;
+          if (res.unplaced.length === 0) break;
+        }
+        var placed = bestRes.placed, grid = bestRes.grid;
+        if (bestRes.unplaced.length){
+          // awaryjnie: hasła bez przecięć dokłada się w osobnych wierszach pod siatką
+          var maxR0 = 0;
+          Object.keys(grid).forEach(function(k){ var r = +k.split(',')[0]; if (r > maxR0) maxR0 = r; });
+          var row = maxR0 + 2;
+          bestRes.unplaced.forEach(function(item){
+            for (var i = 0; i < item.a.length; i++) grid[row + ',' + i] = item.a[i];
+            placed.push({ a: item.a, clue: item.clue, dir: 'A', r: row, c: 0, n: 0 });
+            row += 2;
+          });
+        }
+        var minR = 1e9, minC = 1e9, maxR = -1, maxC = -1;
+        Object.keys(grid).forEach(function(k){
+          var p = k.split(','), r = +p[0], c = +p[1];
+          if (r < minR) minR = r; if (c < minC) minC = c;
+          if (r > maxR) maxR = r; if (c > maxC) maxC = c;
+        });
+        placed.forEach(function(w){ w.r -= minR; w.c -= minC; });
+        var rows = maxR - minR + 1, cols = maxC - minC + 1;
+        var filled = {};
+        Object.keys(grid).forEach(function(k){
+          var p = k.split(',');
+          filled[(+p[0] - minR) + ',' + (+p[1] - minC)] = grid[k];
+        });
+        var num = 0, startNum = {};
+        for (var r2 = 0; r2 < rows; r2++){
+          for (var c2 = 0; c2 < cols; c2++){
+            if (!filled[r2 + ',' + c2]) continue;
+            var startA = !filled[r2 + ',' + (c2 - 1)] && !!filled[r2 + ',' + (c2 + 1)];
+            var startD = !filled[(r2 - 1) + ',' + c2] && !!filled[(r2 + 1) + ',' + c2];
+            if (startA || startD){ num++; startNum[r2 + ',' + c2] = num; }
+          }
+        }
+        placed.forEach(function(w){ w.n = startNum[w.r + ',' + w.c] || 0; });
+        return { words: placed, rows: rows, cols: cols };
+      }
       var cwGridEl = document.getElementById('cwGrid');
       var cwMsg = document.getElementById('crossMsg');
       var cwCellMap = {};
       var cwWordCells = [];
-      CW_WORDS.forEach(function(w, wi){
-        cwWordCells[wi] = [];
-        for (var i = 0; i < w.a.length; i++){
-          var r = w.r + (w.dir === 'D' ? i : 0);
-          var c = w.c + (w.dir === 'A' ? i : 0);
-          var k = r + ',' + c;
-          if (!cwCellMap[k]) cwCellMap[k] = { r: r, c: c, letter: w.a[i], num: 0, across: -1, down: -1, input: null, el: null, locked: false };
-          if (w.dir === 'A') cwCellMap[k].across = wi; else cwCellMap[k].down = wi;
-          cwWordCells[wi].push(cwCellMap[k]);
-        }
-        cwCellMap[w.r + ',' + w.c].num = w.n;
-      });
-      var cwTotalCells = Object.keys(cwCellMap).length;
+      var cwTotalCells = 0;
       var cwDir = 'A';
       var cwActiveWord = 0;
       var cwActiveKey = '1,6';
@@ -823,6 +1168,35 @@
       /* ----- budowa siatki ----- */
       var CW_NORM = { 'Ą': 'A', 'Ć': 'C', 'Ę': 'E', 'Ł': 'L', 'Ń': 'N', 'Ó': 'O', 'Ś': 'S', 'Ź': 'Z', 'Ż': 'Z' };
       function cwNormalize(ch){ return CW_NORM[ch] || ch; }
+      var cwLayoutCache = {};
+      function buildCrossword(level){
+        if (!cwLayoutCache[level]) cwLayoutCache[level] = cwGenerateLayout(CW_LEVELS[level - 1]);
+        var layout = cwLayoutCache[level];
+        CW_WORDS = layout.words;
+        CW_ROWS = layout.rows;
+        CW_COLS = layout.cols;
+        cwCellMap = {};
+        cwWordCells = [];
+        CW_WORDS.forEach(function(w, wi){
+          cwWordCells[wi] = [];
+          for (var i = 0; i < w.a.length; i++){
+            var r = w.r + (w.dir === 'D' ? i : 0);
+            var c = w.c + (w.dir === 'A' ? i : 0);
+            var k = r + ',' + c;
+            if (!cwCellMap[k]) cwCellMap[k] = { r: r, c: c, letter: w.a[i], num: 0, across: -1, down: -1, input: null, el: null, locked: false };
+            if (w.dir === 'A') cwCellMap[k].across = wi; else cwCellMap[k].down = wi;
+            cwWordCells[wi].push(cwCellMap[k]);
+          }
+          cwCellMap[w.r + ',' + w.c].num = w.n;
+        });
+        cwTotalCells = Object.keys(cwCellMap).length;
+        cwDir = 'A'; cwActiveWord = 0; cwActiveKey = ''; cwSolved = {}; cwWrongFlag = {}; cwHints = 0; cwFinished = false;
+        cwClueEls = {};
+        document.getElementById('cwDone').classList.remove('show');
+        cwMsg.className = 'msg'; cwMsg.textContent = '';
+        cwGridEl.innerHTML = '';
+        cwGridEl.style.gridTemplateColumns = 'repeat(' + CW_COLS + ', 1fr)';
+        cwGridEl.classList.toggle('dense', CW_COLS >= 13);
       for (var gr = 0; gr < CW_ROWS; gr++){
         for (var gc = 0; gc < CW_COLS; gc++){
           (function(r, c){
@@ -913,6 +1287,13 @@
           })(gr, gc);
         }
       }
+        document.getElementById('cwAcrossList').innerHTML = '';
+        document.getElementById('cwDownList').innerHTML = '';
+        buildCwClueList('A', 'cwAcrossList');
+        buildCwClueList('D', 'cwDownList');
+        selectCwWord(0, null, false);
+        cwUpdateProgress();
+      }
 
       /* ----- listy definicji ----- */
       function buildCwClueList(dir, containerId){
@@ -930,9 +1311,6 @@
             cwClueEls[x.wi] = b;
           });
       }
-      buildCwClueList('A', 'cwAcrossList');
-      buildCwClueList('D', 'cwDownList');
-
       /* ----- wybór hasła i podświetlenie ----- */
       function selectCwWord(wi, key, focus){
         cwActiveWord = wi;
@@ -1041,10 +1419,11 @@
       function finishCrossword(){
         if (cwFinished) return;
         cwFinished = true;
-        var pts = addPoints('krzyzowka', 40);
+        var pts = addPoints('krzyzowka-L' + levelState.krzyzowka, CW_WORDS.length * 4);
         document.getElementById('cwDone').classList.add('show');
         showMsg(cwMsg, 'Cała krzyżówka rozwiązana — wszystkie hasła poziome i pionowe są poprawne!' + (pts ? ' Zdobywasz ' + pts + ' pkt.' : ''), 'ok');
-        markDone('krzyzowka', '✓ ukończona');
+        completeLevel('krzyzowka');
+        syncNextLevel('cwNextLevel', 'krzyzowka');
         cwFanfareSound();
         celebrate();
       }
@@ -1110,26 +1489,11 @@
         if (!cwFinished) showMsg(cwMsg, 'Odkryto całe hasło ' + CW_WORDS[cwActiveWord].n + '. Pozostałe hasła spróbuj rozwiązać samodzielnie.', 'warn');
       });
       document.getElementById('crossReset').addEventListener('click', function(){
-        Object.keys(cwCellMap).forEach(function(k){
-          var co = cwCellMap[k];
-          co.input.value = '';
-          co.locked = false;
-          co.input.readOnly = false;
-          co.input.classList.remove('ok', 'bad', 'wave', 'pop');
-          co.el.classList.remove('solved-cell', 'hinted-cell', 'bad-cell', 'shake');
-        });
-        Object.keys(cwClueEls).forEach(function(wi){ cwClueEls[wi].classList.remove('solved'); });
-        cwSolved = {};
-        cwWrongFlag = {};
-        cwHints = 0;
-        cwFinished = false;
-        document.getElementById('cwDone').classList.remove('show');
-        cwMsg.className = 'msg';
-        selectCwWord(0, null, false);
-        cwUpdateProgress();
+        buildCrossword(levelState.krzyzowka);
       });
-      selectCwWord(0, null, false);
-      cwUpdateProgress();
+      pickerHandlers.krzyzowka = function(lv){ buildCrossword(lv); };
+      wireNextLevel('cwNextLevel', 'krzyzowka');
+      buildCrossword(1);
 
       /* ================= WSPÓLNY SILNIK: REBUSY I QUIZ ================= */
       function makeStageGame(cfg){
@@ -1185,7 +1549,6 @@
             els.final.style.display = 'block';
             if (els.bar) els.bar.style.width = '100%';
             cfg.onFinish(score, els);
-            markDone(cfg.key, '✓ ' + score + ' pkt');
             celebrate();
           } else render();
         });
@@ -1196,27 +1559,110 @@
           render();
         });
         render();
-        return { restart: function(){ idx = 0; score = 0; els.stage.style.display = 'block'; els.final.style.display = 'none'; render(); } };
+        return {
+          restart: function(){ idx = 0; score = 0; els.stage.style.display = 'block'; els.final.style.display = 'none'; render(); },
+          setItems: function(newItems, newKey){
+            items = newItems; cfg.key = newKey; idx = 0; score = 0;
+            els.stage.style.display = 'block';
+            els.final.style.display = 'none';
+            render();
+          }
+        };
       }
 
       /* ================= REBUSY ================= */
-      var REBUSY = [
-        { symbols: '👨 👩 🐍 🌳 🍎', options: ['Stworzenie świata w sześć dni', 'Adam i Ewa w ogrodzie Eden', 'Budowa wieży Babel'], correct: 1,
-          explain: 'Pierwsi ludzie, wąż-kusiciel, drzewo i owoc — to historia upadku w ogrodzie Eden.', ref: 'Księga Rodzaju 3' },
-        { symbols: '🌧️ 🌊 🚢 🦒 🐘 🦁 🕊️ 🌈', options: ['Wyjście Izraelitów z Egiptu', 'Przejście przez Morze Czerwone', 'Arka Noego i potop'], correct: 2,
-          explain: 'Noe zbudował arkę, zwierzęta weszły parami, a po potopie Bóg dał tęczę jako znak przymierza. Gołębica przyniosła gałązkę oliwną.', ref: 'Księga Rodzaju 6–9' },
-        { symbols: '⭐ 👶 🐫 👑 👑 👑 🎁', options: ['Mędrcy ze Wschodu u Dzieciątka Jezus', 'Pasterze w noc Bożego Narodzenia', 'Ucieczka Świętej Rodziny do Egiptu'], correct: 0,
-          explain: 'Gwiazda poprowadziła mędrców do Betlejem. Przynieśli złoto, kadzidło i mirrę.', ref: 'Ewangelia według Mateusza 2,1–12' },
-        { symbols: '🌊 ⛵ 🌩️ 🐋 🙏 🏙️', options: ['Jezus ucisza burzę na jeziorze', 'Jonasz i wielka ryba', 'Paweł rozbija się u brzegów Malty'], correct: 1,
-          explain: 'Jonasz uciekał przed Bogiem statkiem, wpadł do morza i spędził trzy dni we wnętrzu wielkiej ryby, a potem głosił w Niniwie.', ref: 'Księga Jonasza 1–3' },
-        { symbols: '🦁 🦁 🕳️ 🙏 🌙 ☀️ 👑', options: ['Dawid pokonuje Goliata', 'Samson walczy z lwem', 'Daniel w jaskini lwów'], correct: 2,
-          explain: 'Daniel modlił się mimo zakazu króla, więc wrzucono go do jaskini lwów — a Bóg zamknął paszcze lwów i rano Daniel wyszedł cały.', ref: 'Księga Daniela 6' },
-        { symbols: '🏰 🧱 🎺 🎺 🚶 🚶 💥', options: ['Zdobycie Jerycha', 'Budowa murów Jerozolimy', 'Oblężenie Samarii'], correct: 0,
-          explain: 'Izraelici przez siedem dni obchodzili Jerycho, a siódmego dnia przy dźwięku trąb mury miasta runęły.', ref: 'Księga Jozuego 6' }
+      // Dziesięć poziomów rebusów, po trzy na poziom. s = obrazki, o = odpowiedzi,
+      // c = indeks poprawnej, e = wyjaśnienie, r = odnośnik biblijny.
+      var REBUSY_LEVELS = [
+        [ // Poziom 1
+          { s: '👨 👩 🐍 🌳 🍎', o: ['Stworzenie świata w sześć dni', 'Adam i Ewa w ogrodzie Eden', 'Budowa wieży Babel'], c: 1,
+            e: 'Pierwsi ludzie, wąż-kusiciel, drzewo i owoc — to historia upadku w ogrodzie Eden.', r: 'Księga Rodzaju 3' },
+          { s: '🌧️ 🌊 🚢 🦒 🐘 🦁 🕊️ 🌈', o: ['Wyjście Izraelitów z Egiptu', 'Przejście przez Morze Czerwone', 'Arka Noego i potop'], c: 2,
+            e: 'Noe zbudował arkę, zwierzęta weszły parami, a po potopie Bóg dał tęczę jako znak przymierza. Gołębica przyniosła gałązkę oliwną.', r: 'Księga Rodzaju 6–9' },
+          { s: '🌍 ✨ ☀️ 🌙 ⭐ 🌱', o: ['Bóg stwarza świat', 'Budowa arki Noego', 'Raj utracony'], c: 0,
+            e: '„Na początku Bóg stworzył niebo i ziemię” — światło, słońce, księżyc, gwiazdy i rośliny powstały na Jego słowo.', r: 'Księga Rodzaju 1' }
+        ],
+        [ // Poziom 2
+          { s: '⭐ 👶 🐫 👑 👑 👑 🎁', o: ['Mędrcy ze Wschodu u Dzieciątka Jezus', 'Pasterze w noc Bożego Narodzenia', 'Ucieczka Świętej Rodziny do Egiptu'], c: 0,
+            e: 'Gwiazda poprowadziła mędrców do Betlejem. Przynieśli złoto, kadzidło i mirrę.', r: 'Ewangelia według Mateusza 2,1–12' },
+          { s: '🐑 🐑 🌙 👼 ⭐ 👶', o: ['Pasterze dowiadują się o narodzinach Jezusa', 'Dawid pasie owce ojca', 'Zagubiona owca znaleziona'], c: 0,
+            e: 'Anioł ogłosił pasterzom na polu wielką radość: w Betlejem urodził się Zbawiciel.', r: 'Ewangelia według Łukasza 2,8–20' },
+          { s: '👶 🧺 🌊 🌴 👑', o: ['Kąpiel faraona w Nilu', 'Mały Mojżesz w koszyku na Nilu', 'Jezus ucisza burzę'], c: 1,
+            e: 'Matka Mojżesza ukryła go w koszyku wśród sitowia Nilu, a córka faraona znalazła dziecko i je przygarnęła.', r: 'Księga Wyjścia 2,1–10' }
+        ],
+        [ // Poziom 3
+          { s: '🌊 ⛵ 🌩️ 🐋 🙏 🏙️', o: ['Jezus ucisza burzę na jeziorze', 'Jonasz i wielka ryba', 'Paweł rozbija się u brzegów Malty'], c: 1,
+            e: 'Jonasz uciekał przed Bogiem statkiem, wpadł do morza i spędził trzy dni we wnętrzu wielkiej ryby, a potem głosił w Niniwie.', r: 'Księga Jonasza 1–3' },
+          { s: '🦁 🦁 🕳️ 🙏 🌙 ☀️ 👑', o: ['Dawid pokonuje Goliata', 'Samson walczy z lwem', 'Daniel w jaskini lwów'], c: 2,
+            e: 'Daniel modlił się mimo zakazu króla, więc wrzucono go do jaskini lwów — a Bóg zamknął paszcze lwów i rano Daniel wyszedł cały.', r: 'Księga Daniela 6' },
+          { s: '🏰 🧱 🎺 🎺 🚶 🚶 💥', o: ['Zdobycie Jerycha', 'Budowa murów Jerozolimy', 'Oblężenie Samarii'], c: 0,
+            e: 'Izraelici przez siedem dni obchodzili Jerycho, a siódmego dnia przy dźwięku trąb mury miasta runęły.', r: 'Księga Jozuego 6' }
+        ],
+        [ // Poziom 4
+          { s: '👕 🌈 💭 ⭐ 🌙 👑', o: ['Józef i jego kolorowa szata', 'Jakub błogosławi synów', 'Mojżesz na górze Synaj'], c: 0,
+            e: 'Józef dostał od ojca wyjątkową szatę i śnił o słońcu, księżycu i gwiazdach kłaniających się przed nim — bracia znienawidzili go za to.', r: 'Księga Rodzaju 37' },
+          { s: '🚶🚶 🌊 ⛰️ 📜 🔥', o: ['Budowa wieży Babel', 'Wyjście z Egiptu i góra Synaj', 'Ucieczka Lota z Sodomy'], c: 1,
+            e: 'Izraelici przeszli przez Morze Czerwone, a na górze Synaj Mojżesz otrzymał tablice z przykazaniami.', r: 'Księga Wyjścia 14 i 19–20' },
+          { s: '🏗️ 🗼 🗣️ ❓ 🌍', o: ['Budowa świątyni Salomona', 'Wieża Babel i pomieszanie języków', 'Budowa arki Noego'], c: 1,
+            e: 'Ludzie chcieli zbudować wieżę sięgającą nieba. Bóg pomieszał ich języki i rozproszył ich po całej ziemi.', r: 'Księga Rodzaju 11,1–9' }
+        ],
+        [ // Poziom 5
+          { s: '💪 🦁 🐝 🍯', o: ['Daniel w jaskini lwów', 'Dawid walczy z niedźwiedziem', 'Samson i lew z miodem'], c: 2,
+            e: 'Samson rozerwał lwa gołymi rękami, a później znalazł w jego padlinie rój pszczół i miód — stąd jego zagadka weselna.', r: 'Księga Sędziów 14' },
+          { s: '👩 🌾 🤲 👴 💍', o: ['Rut zbiera kłosy na polu Booza', 'Rebeka przy studni', 'Żona Lota ogląda się za siebie'], c: 0,
+            e: 'Rut, wdowa z Moabu, zbierała kłosy za żniwiarzami na polu Booza, który okazał jej wielką życzliwość i później ją poślubił.', r: 'Księga Rut 2' },
+          { s: '🧔 🏜️ 🐦‍⬛ 🍞 🌅', o: ['Noe wypuszcza kruka z arki', 'Eliasz karmiony przez kruki', 'Piotr i kogut o świcie'], c: 1,
+            e: 'Podczas suszy Bóg nakarmił Eliasza nad potokiem Kerit: kruki przynosiły mu chleb i mięso rano i wieczorem.', r: 'Pierwsza Księga Królewska 17,2–6' }
+        ],
+        [ // Poziom 6
+          { s: '👨 🌊 🕊️ ☁️ 🔊', o: ['Zesłanie Ducha Świętego', 'Chrzest Jezusa w Jordanie', 'Przemienienie na górze'], c: 1,
+            e: 'Gdy Jezus wyszedł z wody po zanurzeniu przez Jana, Duch Święty zstąpił na Niego jak gołębica, a z nieba rozległ się głos Ojca.', r: 'Ewangelia według Mateusza 3,13–17' },
+          { s: '💍 💧 🏺 🍷 🎉', o: ['Ostatnia Wieczerza', 'Wesele w Kanie Galilejskiej', 'Uczta u Szymona faryzeusza'], c: 1,
+            e: 'Na weselu w Kanie zabrakło wina. Jezus kazał napełnić stągwie wodą — i woda stała się winem. To był Jego pierwszy znak.', r: 'Ewangelia według Jana 2,1–11' },
+          { s: '⛰️ ✨ 👨 ☁️ 👴 🧔', o: ['Przemienienie Jezusa na górze', 'Mojżesz na górze Synaj', 'Wniebowstąpienie Jezusa'], c: 0,
+            e: 'Na wysokiej górze twarz Jezusa zajaśniała jak słońce, a obok Niego ukazali się Mojżesz i Eliasz. Z obłoku przemówił głos Ojca.', r: 'Ewangelia według Mateusza 17,1–8' }
+        ],
+        [ // Poziom 7
+          { s: '👦 🍞🍞🍞🍞🍞 🐟🐟 👥👥', o: ['Ostatnia Wieczerza', 'Nakarmienie pięciu tysięcy', 'Manna na pustyni'], c: 1,
+            e: 'Chłopiec miał pięć chlebów i dwie ryby. Jezus je pobłogosławił i nakarmił nimi około pięciu tysięcy mężczyzn; zostało dwanaście koszy ułomków.', r: 'Ewangelia według Jana 6,1–13' },
+          { s: '⛵ 🌩️ 🌊 😴 ✋ 😌', o: ['Jezus ucisza burzę', 'Jonasz w czasie sztormu', 'Rozbicie statku Pawła'], c: 0,
+            e: 'Jezus spał w łodzi podczas wielkiej burzy. Przebudzony, zgromił wiatr i fale — i nastała wielka cisza.', r: 'Ewangelia według Marka 4,35–41' },
+          { s: '🪦 😢 🗣️ 🚶‍♂️ 🎉', o: ['Wskrzeszenie Łazarza', 'Pogrzeb Jezusa', 'Syn wdowy z Nain'], c: 0,
+            e: 'Łazarz leżał w grobie już cztery dni, gdy Jezus zawołał: „Łazarzu, wyjdź na zewnątrz!” — i zmarły wyszedł.', r: 'Ewangelia według Jana 11' }
+        ],
+        [ // Poziom 8
+          { s: '🍞 🍷 🪑 👥 🦶 💧', o: ['Wesele w Kanie', 'Uczta w domu Zacheusza', 'Ostatnia Wieczerza'], c: 2,
+            e: 'Podczas ostatniej wieczerzy Jezus łamał chleb i podawał kielich, a także umył uczniom nogi na znak pokornej miłości.', r: 'Ewangelia według Łukasza 22,14–20; Ewangelia według Jana 13' },
+          { s: '🌙 🌳 🙏 😓 😴😴😴', o: ['Modlitwa Jezusa w Getsemane', 'Daniel modli się przy oknie', 'Jezus modli się na pustyni'], c: 0,
+            e: 'W ogrodzie Getsemane Jezus modlił się w śmiertelnej udręce, a trzej uczniowie nie mogli czuwać z Nim ani jednej godziny.', r: 'Ewangelia według Mateusza 26,36–46' },
+          { s: '🌅 🪦 🪨 👼 👩👩', o: ['Niewiasty przy pustym grobie', 'Strażnicy przy grobie Jezusa', 'Marta i Maria w Betanii'], c: 0,
+            e: 'Wczesnym rankiem pierwszego dnia tygodnia kobiety zastały kamień odwalony, a anioł oznajmił: „Nie ma Go tu, zmartwychwstał”.', r: 'Ewangelia według Mateusza 28,1–7' }
+        ],
+        [ // Poziom 9
+          { s: '🏠 👥 🔥 🗣️ 🌍', o: ['Budowa wieży Babel', 'Zesłanie Ducha Świętego', 'Pożar Sodomy'], c: 1,
+            e: 'Duch Święty zstąpił na uczniów jak ogień, a oni zaczęli mówić innymi językami — tego dnia nawróciło się około trzech tysięcy osób.', r: 'Dzieje Apostolskie 2' },
+          { s: '🐴 ⚡ 😵 👁️ 🙏', o: ['Nawrócenie Pawła pod Damaszkiem', 'Upadek Jonasza do morza', 'Śmierć Ananiasza'], c: 0,
+            e: 'Światłość z nieba powaliła Saula na drodze do Damaszku. Usłyszał głos: „Saulu, Saulu, dlaczego Mnie prześladujesz?” i na trzy dni stracił wzrok.', r: 'Dzieje Apostolskie 9,1–9' },
+          { s: '⛓️ 🎶 🙏 🌍 💥 🔓', o: ['Piotr w więzieniu Heroda', 'Paweł i Sylas śpiewają w więzieniu', 'Daniel w jaskini lwów'], c: 1,
+            e: 'Paweł i Sylas o północy modlili się i śpiewali hymny w więzieniu w Filippi, gdy wielkie trzęsienie ziemi otworzyło wszystkie drzwi.', r: 'Dzieje Apostolskie 16,25–26' }
+        ],
+        [ // Poziom 10
+          { s: '🏙️ 🔥 🏃‍♀️ 👀 🧂', o: ['Żona Lota zamienia się w słup soli', 'Ucieczka Józefa do Egiptu', 'Mieszkańcy Niniwy pokutują'], c: 0,
+            e: 'Podczas ucieczki z Sodomy żona Lota obejrzała się za siebie wbrew poleceniu aniołów — i stała się słupem soli.', r: 'Księga Rodzaju 19,15–26' },
+          { s: '🏜️ 🌅 ❓ 🍞 🐦', o: ['Rozmnożenie chleba nad jeziorem', 'Manna i przepiórki na pustyni', 'Uczta Baltazara'], c: 1,
+            e: 'Każdego ranka Izraelici znajdowali na pustyni drobny pokarm jak szron. Pytali: „Co to jest?” — po hebrajsku „man hu”, stąd nazwa manna.', r: 'Księga Wyjścia 16' },
+          { s: '🔥 🐴 🌪️ 👴 ⬆️', o: ['Wniebowzięcie Eliasza', 'Henoch zabrany do nieba', 'Mojżesz na górze Nebo'], c: 0,
+            e: 'Gdy Eliasz szedł z Elizeuszem, wóz ognisty z ognistymi końmi rozdzielił ich, a Eliasz wstąpił do nieba wśród wichru.', r: 'Druga Księga Królewska 2,11' }
+        ]
       ];
-      makeStageGame({
-        key: 'rebusy', stepLabel: 'Rebus', nextLabel: 'Następny rebus →',
-        items: REBUSY,
+      function rebusyItems(lv){
+        return REBUSY_LEVELS[lv - 1].map(function(x){
+          return { symbols: x.s, options: x.o, correct: x.c, explain: x.e, ref: x.r };
+        });
+      }
+      var rebusyGame = makeStageGame({
+        key: 'rebusy-L1', stepLabel: 'Rebus', nextLabel: 'Następny rebus →',
+        items: rebusyItems(1),
         els: {
           step: document.getElementById('rebusStep'), bar: document.getElementById('rebusBar'), score: document.getElementById('rebusScore'),
           symbols: document.getElementById('rebusSymbols'), options: document.getElementById('rebusOptions'),
@@ -1225,41 +1671,146 @@
           restart: document.getElementById('rebusRestart')
         },
         onFinish: function(score, els){
-          document.getElementById('rebusFinalScore').textContent = score + ' / 60 pkt';
+          document.getElementById('rebusFinalScore').textContent = score + ' / 30 pkt';
           document.getElementById('rebusFinalText').textContent =
-            score === 60 ? 'Komplet! Rozpoznałeś wszystkie historie za pierwszym podejściem.' :
-            score >= 40 ? 'Świetna znajomość historii biblijnych. Pozostałe warto przeczytać jeszcze raz w domu.' :
+            score === 30 ? 'Komplet! Rozpoznałeś wszystkie historie za pierwszym podejściem.' :
+            score >= 20 ? 'Świetna znajomość historii biblijnych. Pozostałe warto przeczytać jeszcze raz w domu.' :
             'Dobry początek! Te historie znajdziesz w Biblii — odnośniki były przy każdym rebusie.';
-          els.final.querySelector('.score-big').textContent = score + ' / 60 pkt';
+          els.final.querySelector('.score-big').textContent = score + ' / 30 pkt';
+          completeLevel('rebusy');
+          syncNextLevel('rebusNextLevel', 'rebusy');
         }
       });
+      pickerHandlers.rebusy = function(lv){ rebusyGame.setItems(rebusyItems(lv), 'rebusy-L' + lv); };
+      wireNextLevel('rebusNextLevel', 'rebusy');
 
       /* ================= QUIZ ================= */
-      var QUIZ = [
-        { q: 'Przez ile dni Bóg stwarzał świat, zanim siódmego dnia odpoczął?', options: ['Trzy dni', 'Sześć dni', 'Siedem dni', 'Dziesięć dni'], correct: 1,
-          explain: 'Księga Rodzaju opisuje sześć dni stworzenia; siódmego dnia Bóg odpoczął i ten dzień pobłogosławił.', ref: 'Księga Rodzaju 1–2' },
-        { q: 'Ile ksiąg liczy Biblia w kanonie przyjętym przez Christian Culture?', options: ['39 ksiąg', '54 księgi', '66 ksiąg', '73 księgi'], correct: 2,
-          explain: 'Biblia Christian Culture obejmuje 66 ksiąg: 39 Starego Testamentu i 27 Nowego Testamentu.', ref: 'Kanon BCC' },
-        { q: 'Kto wyprowadził Izraelitów z niewoli egipskiej?', options: ['Abraham', 'Józef', 'Mojżesz', 'Jozue'], correct: 2,
-          explain: 'Mojżesz stanął przed faraonem, a potem poprowadził lud przez Morze Czerwone i pustynię; na górze Synaj otrzymał Dziesięć Przykazań.', ref: 'Księga Wyjścia' },
-        { q: 'W jakim mieście urodził się Jezus?', options: ['W Nazarecie', 'W Betlejem', 'W Jerozolimie', 'W Kafarnaum'], correct: 1,
-          explain: 'Jezus urodził się w Betlejem judzkim, mieście Dawida — tak zapowiadał już prorok Micheasz.', ref: 'Ewangelia według Mateusza 2,1; Księga Micheasza 5,1' },
-        { q: 'Co oznacza imię Emanuel?', options: ['„Bóg jest siłą”', '„Pan zbawia”', '„Bóg z nami”', '„Król pokoju”'], correct: 2,
-          explain: 'Imię Emanuel znaczy „Bóg z nami” — to zapowiedź proroka Izajasza wypełniona w narodzinach Jezusa.', ref: 'Księga Izajasza 7,14; Ewangelia według Mateusza 1,23' },
-        { q: 'Który apostoł trzykrotnie zaparł się Jezusa?', options: ['Jan', 'Piotr', 'Andrzej', 'Tomasz'], correct: 1,
-          explain: 'Piotr zaparł się Jezusa trzy razy, zanim zapiał kogut — dokładnie tak, jak Jezus zapowiedział. Po zmartwychwstaniu Jezus mu wybaczył i powierzył opiekę nad wspólnotą.', ref: 'Ewangelia według Mateusza 26,69–75; Ewangelia według Jana 21,15–17' },
-        { q: 'Który psalm zaczyna się od słów „Pan jest moim pasterzem, niczego mi nie zabraknie”?', options: ['Psalm 1', 'Psalm 23', 'Psalm 51', 'Psalm 150'], correct: 1,
-          explain: 'Psalm 23 to jeden z najbardziej znanych psalmów Dawida — obraz Boga jako dobrego Pasterza.', ref: 'Księga Psalmów 23' },
-        { q: 'Ile chlebów i ryb miał chłopiec, którymi Jezus nakarmił tłum?', options: ['Dwa chleby i pięć ryb', 'Siedem chlebów i jedną rybę', 'Pięć chlebów i dwie ryby', 'Jeden chleb i jedną rybę'], correct: 2,
-          explain: 'Andrzej przyprowadził chłopca z pięcioma chlebami jęczmiennymi i dwiema rybami — Jezus nakarmił nimi około pięciu tysięcy mężczyzn, a zostało dwanaście koszy ułomków.', ref: 'Ewangelia według Jana 6,1–13' },
-        { q: 'Kto zdradził Jezusa za trzydzieści srebrników?', options: ['Piłat', 'Kajfasz', 'Judasz Iskariota', 'Herod'], correct: 2,
-          explain: 'Judasz Iskariota, jeden z dwunastu apostołów, wydał Jezusa arcykapłanom za trzydzieści srebrników i wskazał Go pocałunkiem w ogrodzie Getsemane.', ref: 'Ewangelia według Mateusza 26,14–16.47–49' },
-        { q: 'Jak nazywa się modlitwa, której Jezus nauczył swoich uczniów?', options: ['Zdrowaś Maryjo', 'Ojcze nasz', 'Wyznanie wiary', 'Magnificat'], correct: 1,
-          explain: '„Ojcze nasz” to wzór modlitwy z Kazania na Górze: uwielbienie Boga, prośba o chleb powszedni, przebaczenie i wybawienie od zła.', ref: 'Ewangelia według Mateusza 6,9–13' }
+      // Dziesięć poziomów quizu, po pięć pytań na poziom — od najprostszych po eksperckie.
+      var QUIZ_LEVELS = [
+        [ // Poziom 1
+          { q: 'Przez ile dni Bóg stwarzał świat, zanim siódmego dnia odpoczął?', options: ['Trzy dni', 'Sześć dni', 'Siedem dni', 'Dziesięć dni'], correct: 1,
+            explain: 'Księga Rodzaju opisuje sześć dni stworzenia; siódmego dnia Bóg odpoczął i ten dzień pobłogosławił.', ref: 'Księga Rodzaju 1–2' },
+          { q: 'Ile ksiąg liczy Biblia w kanonie przyjętym przez Christian Culture?', options: ['39 ksiąg', '54 księgi', '66 ksiąg', '73 księgi'], correct: 2,
+            explain: 'Biblia Christian Culture obejmuje 66 ksiąg: 39 Starego Testamentu i 27 Nowego Testamentu.', ref: 'Kanon BCC' },
+          { q: 'Kto wyprowadził Izraelitów z niewoli egipskiej?', options: ['Abraham', 'Józef', 'Mojżesz', 'Jozue'], correct: 2,
+            explain: 'Mojżesz stanął przed faraonem, a potem poprowadził lud przez Morze Czerwone i pustynię; na górze Synaj otrzymał Dziesięć Przykazań.', ref: 'Księga Wyjścia' },
+          { q: 'W jakim mieście urodził się Jezus?', options: ['W Nazarecie', 'W Betlejem', 'W Jerozolimie', 'W Kafarnaum'], correct: 1,
+            explain: 'Jezus urodził się w Betlejem judzkim, mieście Dawida — tak zapowiadał już prorok Micheasz.', ref: 'Ewangelia według Mateusza 2,1; Księga Micheasza 5,1' },
+          { q: 'Co oznacza imię Emanuel?', options: ['„Bóg jest siłą”', '„Pan zbawia”', '„Bóg z nami”', '„Król pokoju”'], correct: 2,
+            explain: 'Imię Emanuel znaczy „Bóg z nami” — to zapowiedź proroka Izajasza wypełniona w narodzinach Jezusa.', ref: 'Księga Izajasza 7,14; Ewangelia według Mateusza 1,23' }
+        ],
+        [ // Poziom 2
+          { q: 'Który apostoł trzykrotnie zaparł się Jezusa?', options: ['Jan', 'Piotr', 'Andrzej', 'Tomasz'], correct: 1,
+            explain: 'Piotr zaparł się Jezusa trzy razy, zanim zapiał kogut — dokładnie tak, jak Jezus zapowiedział. Po zmartwychwstaniu Jezus mu wybaczył i powierzył opiekę nad wspólnotą.', ref: 'Ewangelia według Mateusza 26,69–75; Ewangelia według Jana 21,15–17' },
+          { q: 'Który psalm zaczyna się od słów „Pan jest moim pasterzem, niczego mi nie zabraknie”?', options: ['Psalm 1', 'Psalm 23', 'Psalm 51', 'Psalm 150'], correct: 1,
+            explain: 'Psalm 23 to jeden z najbardziej znanych psalmów Dawida — obraz Boga jako dobrego Pasterza.', ref: 'Księga Psalmów 23' },
+          { q: 'Ile chlebów i ryb miał chłopiec, którymi Jezus nakarmił tłum?', options: ['Dwa chleby i pięć ryb', 'Siedem chlebów i jedną rybę', 'Pięć chlebów i dwie ryby', 'Jeden chleb i jedną rybę'], correct: 2,
+            explain: 'Andrzej przyprowadził chłopca z pięcioma chlebami jęczmiennymi i dwiema rybami — Jezus nakarmił nimi około pięciu tysięcy mężczyzn, a zostało dwanaście koszy ułomków.', ref: 'Ewangelia według Jana 6,1–13' },
+          { q: 'Kto zdradził Jezusa za trzydzieści srebrników?', options: ['Piłat', 'Kajfasz', 'Judasz Iskariota', 'Herod'], correct: 2,
+            explain: 'Judasz Iskariota, jeden z dwunastu apostołów, wydał Jezusa arcykapłanom za trzydzieści srebrników i wskazał Go pocałunkiem w ogrodzie Getsemane.', ref: 'Ewangelia według Mateusza 26,14–16.47–49' },
+          { q: 'Jak nazywa się modlitwa, której Jezus nauczył swoich uczniów?', options: ['Zdrowaś Maryjo', 'Ojcze nasz', 'Wyznanie wiary', 'Magnificat'], correct: 1,
+            explain: '„Ojcze nasz” to wzór modlitwy z Kazania na Górze: uwielbienie Boga, prośba o chleb powszedni, przebaczenie i wybawienie od zła.', ref: 'Ewangelia według Mateusza 6,9–13' }
+        ],
+        [ // Poziom 3
+          { q: 'Ile plag spadło na Egipt, zanim faraon wypuścił Izraelitów?', options: ['Siedem', 'Dziesięć', 'Dwanaście', 'Trzy'], correct: 1,
+            explain: 'Dziesięć plag — od wód zamienionych w krew po śmierć pierworodnych — złamało opór faraona, choć tylko na krótko.', ref: 'Księga Wyjścia 7–12' },
+          { q: 'Jak nazywała się żona Abrahama?', options: ['Hagar', 'Rebeka', 'Sara', 'Rachela'], correct: 2,
+            explain: 'Sara, mimo podeszłego wieku, urodziła Izaaka — syna obietnicy.', ref: 'Księga Rodzaju 17,15–21' },
+          { q: 'Kto był pierwszym królem Izraela?', options: ['Dawid', 'Salomon', 'Saul', 'Samuel'], correct: 2,
+            explain: 'Saul z pokolenia Beniamina został namaszczony przez Samuela na pierwszego króla Izraela.', ref: 'Pierwsza Księga Samuela 10' },
+          { q: 'Przez ile dni Jonasz przebywał we wnętrzu wielkiej ryby?', options: ['Jeden dzień', 'Trzy dni', 'Siedem dni', 'Czterdzieści dni'], correct: 1,
+            explain: 'Jonasz był we wnętrzu ryby trzy dni i trzy noce — Jezus przywołał to jako znak swojej śmierci i zmartwychwstania.', ref: 'Księga Jonasza 2,1; Ewangelia według Mateusza 12,40' },
+          { q: 'Który uczeń wyszedł z łodzi i szedł po wodzie ku Jezusowi?', options: ['Jan', 'Andrzej', 'Piotr', 'Jakub'], correct: 2,
+            explain: 'Piotr szedł po wodzie, ale gdy zobaczył silny wiatr, przestraszył się i zaczął tonąć. Jezus wyciągnął do niego rękę.', ref: 'Ewangelia według Mateusza 14,28–31' }
+        ],
+        [ // Poziom 4
+          { q: 'Jak nazywał się starszy brat Mojżesza?', options: ['Aaron', 'Korach', 'Jozue', 'Kaleb'], correct: 0,
+            explain: 'Aaron był rzecznikiem Mojżesza przed faraonem i pierwszym arcykapłanem Izraela.', ref: 'Księga Wyjścia 4,14; 28,1' },
+          { q: 'Przez ile lat Izraelici wędrowali przez pustynię?', options: ['7 lat', '12 lat', '40 lat', '70 lat'], correct: 2,
+            explain: 'Wędrówka trwała czterdzieści lat — aż wyrosło nowe pokolenie, które weszło do Ziemi Obiecanej.', ref: 'Księga Liczb 14,33–34' },
+          { q: 'Ile gładkich kamieni wybrał Dawid z potoku przed walką z Goliatem?', options: ['Jeden', 'Trzy', 'Pięć', 'Siedem'], correct: 2,
+            explain: 'Dawid wziął pięć gładkich kamieni, ale wystarczył pierwszy — trafił Goliata w czoło.', ref: 'Pierwsza Księga Samuela 17,40–49' },
+          { q: 'W jakiej miejscowości Jezus dokonał pierwszego znaku, przemieniając wodę w wino?', options: ['W Kafarnaum', 'W Kanie Galilejskiej', 'W Betanii', 'W Nazarecie'], correct: 1,
+            explain: 'Wesele w Kanie Galilejskiej — tam Jezus objawił swoją chwałę i uwierzyli w Niego Jego uczniowie.', ref: 'Ewangelia według Jana 2,1–11' },
+          { q: 'Kto zanurzał ludzi w Jordanie, w tym także Jezusa?', options: ['Piotr', 'Jan, zwany Chrzcicielem', 'Szymon', 'Nikodem'], correct: 1,
+            explain: 'Jan głosił na pustyni judzkiej wezwanie do nawrócenia i zanurzył także Jezusa, choć czuł się tego niegodny.', ref: 'Ewangelia według Mateusza 3' }
+        ],
+        [ // Poziom 5
+          { q: 'Ile ksiąg liczy Nowy Testament?', options: ['12 ksiąg', '21 ksiąg', '27 ksiąg', '39 ksiąg'], correct: 2,
+            explain: 'Nowy Testament to 27 ksiąg: cztery Ewangelie, Dzieje Apostolskie, dwadzieścia jeden listów i Księga Objawienia.', ref: 'Kanon BCC' },
+          { q: 'Kto napisał najwięcej ksiąg Nowego Testamentu?', options: ['Łukasz', 'Jan', 'Piotr', 'Paweł'], correct: 3,
+            explain: 'Paweł jest autorem trzynastu listów — od Listu do Rzymian po List do Filemona.', ref: 'Listy apostoła Pawła' },
+          { q: 'Jak nazywa się ogród, w którym Jezus modlił się w noc przed ukrzyżowaniem?', options: ['Eden', 'Getsemane', 'Golgota', 'Betania'], correct: 1,
+            explain: 'Getsemane u stóp Góry Oliwnej — tam Jezus modlił się: „Ojcze, nie moja, lecz Twoja wola niech się stanie”.', ref: 'Ewangelia według Mateusza 26,36–39' },
+          { q: 'Ile chlebów było przy drugim rozmnożeniu, gdy Jezus nakarmił cztery tysiące ludzi?', options: ['Pięć chlebów', 'Siedem chlebów', 'Dwa chleby', 'Dwanaście chlebów'], correct: 1,
+            explain: 'Przy drugim nakarmieniu było siedem chlebów i kilka rybek, a zebrano siedem koszy ułomków.', ref: 'Ewangelia według Mateusza 15,32–38' },
+          { q: 'Kto był pierwszym męczennikiem chrześcijańskim?', options: ['Szczepan', 'Jakub', 'Paweł', 'Barnaba'], correct: 0,
+            explain: 'Szczepan, jeden z siedmiu diakonów, został ukamienowany, modląc się za swoich oprawców.', ref: 'Dzieje Apostolskie 7,54–60' }
+        ],
+        [ // Poziom 6
+          { q: 'Który prorok uciekał przed królową Izebel po zwycięstwie na górze Karmel?', options: ['Elizeusz', 'Eliasz', 'Jeremiasz', 'Amos'], correct: 1,
+            explain: 'Eliasz po pokonaniu proroków Baala uciekł na pustynię, gdzie anioł nakarmił go podpłomykiem i dzbanem wody.', ref: 'Pierwsza Księga Królewska 19' },
+          { q: 'Ile lat miał Abraham, gdy urodził mu się Izaak?', options: ['75 lat', '86 lat', '100 lat', '120 lat'], correct: 2,
+            explain: 'Abraham miał sto lat, a Sara dziewięćdziesiąt, gdy urodził się Izaak — dziecko obietnicy.', ref: 'Księga Rodzaju 21,5' },
+          { q: 'Jak nazywała się matka proroka Samuela?', options: ['Anna', 'Peninna', 'Debora', 'Jael'], correct: 0,
+            explain: 'Anna wyprosiła syna w modlitwie w Szilo i oddała go na służbę Panu w przybytku.', ref: 'Pierwsza Księga Samuela 1' },
+          { q: 'Kto zajął miejsce Judasza w gronie dwunastu apostołów?', options: ['Barnaba', 'Maciej', 'Sylas', 'Tymoteusz'], correct: 1,
+            explain: 'Po modlitwie wylosowano Macieja, który towarzyszył Jezusowi od chrztu w Jordanie po wniebowstąpienie.', ref: 'Dzieje Apostolskie 1,23–26' },
+          { q: 'W jakim języku napisano większość Starego Testamentu?', options: ['Po grecku', 'Po łacinie', 'Po hebrajsku', 'Po aramejsku'], correct: 2,
+            explain: 'Większość Starego Testamentu powstała po hebrajsku; niewielkie fragmenty Ksiąg Daniela i Ezdrasza — po aramejsku.', ref: 'Języki biblijne' }
+        ],
+        [ // Poziom 7
+          { q: 'Ile psalmów liczy Księga Psalmów?', options: ['100', '120', '150', '200'], correct: 2,
+            explain: 'Księga Psalmów to sto pięćdziesiąt pieśni i modlitw — największa księga Biblii.', ref: 'Księga Psalmów' },
+          { q: 'Kto był ojcem Jana Chrzciciela?', options: ['Zachariasz', 'Szymon', 'Józef', 'Annasz'], correct: 0,
+            explain: 'Zachariasz, kapłan, stracił mowę, gdy nie uwierzył aniołowi zapowiadającemu narodziny syna.', ref: 'Ewangelia według Łukasza 1,5–20' },
+          { q: 'Który król zbudował pierwszą świątynię w Jerozolimie?', options: ['Dawid', 'Salomon', 'Ezechiasz', 'Herod'], correct: 1,
+            explain: 'Salomon zbudował świątynię według planów przygotowanych przez Dawida; budowa trwała siedem lat.', ref: 'Pierwsza Księga Królewska 6' },
+          { q: 'Jak nazywał się setnik, którego dom jako pierwszy spośród pogan przyjął Ewangelię?', options: ['Korneliusz', 'Sergiusz', 'Feliks', 'Kwintus'], correct: 0,
+            explain: 'Korneliusz z Cezarei — Piotr wszedł do jego domu, a Duch Święty zstąpił na wszystkich słuchających słowa.', ref: 'Dzieje Apostolskie 10' },
+          { q: 'Przez ile dni padał deszcz podczas potopu za dni Noego?', options: ['7 dni', '40 dni', '100 dni', '150 dni'], correct: 1,
+            explain: 'Deszcz padał czterdzieści dni i czterdzieści nocy, a wody przykrywały ziemię jeszcze przez długie miesiące.', ref: 'Księga Rodzaju 7,12–24' }
+        ],
+        [ // Poziom 8
+          { q: 'Komu tradycja przypisuje autorstwo Księgi Objawienia?', options: ['Pawłowi', 'Janowi', 'Łukaszowi', 'Jakubowi'], correct: 1,
+            explain: 'Apostoł Jan, zesłany na wyspę Patmos, spisał objawienie Jezusa Chrystusa.', ref: 'Księga Objawienia 1,1–9' },
+          { q: 'Jak nazywała się żona króla Achaba, która prześladowała proroków?', options: ['Izebel', 'Atalia', 'Herodiada', 'Dalila'], correct: 0,
+            explain: 'Izebel sprowadziła kult Baala i prześladowała proroków Pana; Eliasz zapowiedział jej smutny koniec.', ref: 'Pierwsza Księga Królewska 16,31; 21' },
+          { q: 'Ile talentów otrzymał sługa, który zakopał pieniądze pana w ziemi?', options: ['Pięć', 'Dwa', 'Jeden', 'Dziesięć'], correct: 2,
+            explain: 'Sługa z jednym talentem zakopał go zamiast nim obracać — w przypowieści usłyszał surowe słowa pana.', ref: 'Ewangelia według Mateusza 25,14–30' },
+          { q: 'Jak nazywał się syn Dawida, który zbuntował się przeciw własnemu ojcu?', options: ['Adoniasz', 'Absalom', 'Amnon', 'Salomon'], correct: 1,
+            explain: 'Absalom podburzył Izrael przeciw Dawidowi i zginął w bitwie w lesie Efraima, zawisnąwszy włosami na dębie.', ref: 'Druga Księga Samuela 15–18' },
+          { q: 'Który z apostołów według Ewangelii Jana był przy krzyżu Jezusa wraz z Jego Matką?', options: ['Piotr', 'Tomasz', 'Jan', 'Filip'], correct: 2,
+            explain: 'Jan, „uczeń, którego Jezus miłował”, usłyszał spod krzyża: „Oto matka twoja” — i wziął Maryję do siebie.', ref: 'Ewangelia według Jana 19,25–27' }
+        ],
+        [ // Poziom 9
+          { q: 'Która księga Biblii jest najdłuższa?', options: ['Księga Rodzaju', 'Księga Izajasza', 'Księga Psalmów', 'Księga Jeremiasza'], correct: 2,
+            explain: 'Księga Psalmów ze stu pięćdziesięcioma psalmami to najdłuższa księga Biblii.', ref: 'Księga Psalmów' },
+          { q: 'Ile lat żył Matuzalem, najdłużej żyjący człowiek w Biblii?', options: ['777 lat', '930 lat', '969 lat', '1000 lat'], correct: 2,
+            explain: 'Matuzalem, dziadek Noego, żył 969 lat — stąd powiedzenie „matuzalemowy wiek”.', ref: 'Księga Rodzaju 5,27' },
+          { q: 'Kto został żoną Booza i prababką króla Dawida?', options: ['Rut', 'Naomi', 'Orpa', 'Tamar'], correct: 0,
+            explain: 'Rut Moabitka powiedziała Noemi: „Twój Bóg będzie moim Bogiem” — a jej prawnukiem był król Dawid.', ref: 'Księga Rut 1,16; 4,17' },
+          { q: 'W którym mieście Paweł przemawiał na Areopagu o „nieznanym Bogu”?', options: ['W Koryncie', 'W Efezie', 'W Atenach', 'W Rzymie'], correct: 2,
+            explain: 'Na Areopagu w Atenach Paweł ogłosił Boga, który stworzył świat i nie mieszka w świątyniach zbudowanych rękami.', ref: 'Dzieje Apostolskie 17,22–31' },
+          { q: 'Kogo wskrzesił Piotr w Joppie?', options: ['Łazarza', 'Tabita (Dorkas)', 'Eutycha', 'Córkę Jaira'], correct: 1,
+            explain: 'Tabita, uczennica znana z dobrych uczynków, zmarła w Joppie; Piotr pomodlił się i przywrócił ją do życia.', ref: 'Dzieje Apostolskie 9,36–42' }
+        ],
+        [ // Poziom 10
+          { q: 'Które zdanie uchodzi za najkrótszy werset Biblii?', options: ['„Bóg jest miłością”', '„Jezus zapłakał”', '„Radujcie się zawsze”', '„Pan jest pasterzem”'], correct: 1,
+            explain: '„Jezus zapłakał” — dwa słowa przy grobie Łazarza, pełne współczucia Jezusa.', ref: 'Ewangelia według Jana 11,35' },
+          { q: 'Ile ksiąg tworzy Pięcioksiąg Mojżesza?', options: ['Cztery', 'Pięć', 'Siedem', 'Dwanaście'], correct: 1,
+            explain: 'Pięcioksiąg to Księga Rodzaju, Wyjścia, Kapłańska, Liczb i Powtórzonego Prawa.', ref: 'Pięcioksiąg' },
+          { q: 'Jak nazywała się matka Jana Chrzciciela?', options: ['Elżbieta', 'Maria Magdalena', 'Salome', 'Joanna'], correct: 0,
+            explain: 'Elżbieta, krewna Marii i matka Jana — jej mężem był kapłan Zachariasz.', ref: 'Ewangelia według Łukasza 1,5.36' },
+          { q: 'Który prorok na polecenie Boga poślubił kobietę o złej sławie, jako znak dla Izraela?', options: ['Ozeasz', 'Joel', 'Abdiasz', 'Nahum'], correct: 0,
+            explain: 'Małżeństwo Ozeasza z Gomer stało się obrazem wiernej miłości Boga do niewiernego Izraela.', ref: 'Księga Ozeasza 1,2–3' },
+          { q: 'Ile pokoleń od Abrahama do Jezusa wylicza genealogia w Ewangelii Mateusza?', options: ['28', '40', '42', '70'], correct: 2,
+            explain: 'Mateusz układa rodowód w trzy serie po czternaście pokoleń — razem czterdzieści dwa pokolenia.', ref: 'Ewangelia według Mateusza 1,17' }
+        ]
       ];
-      makeStageGame({
-        key: 'quiz', stepLabel: 'Pytanie', nextLabel: 'Następne pytanie →',
-        items: QUIZ.map(function(it){ return { q: it.q, options: it.options, correct: it.correct, explain: it.explain, ref: it.ref }; }),
+      var quizGame = makeStageGame({
+        key: 'quiz-L1', stepLabel: 'Pytanie', nextLabel: 'Następne pytanie →',
+        items: QUIZ_LEVELS[0],
         els: {
           step: document.getElementById('quizStep'), bar: document.getElementById('quizBar'), score: document.getElementById('quizScore'),
           question: document.getElementById('quizQuestion'), options: document.getElementById('quizOptions'),
@@ -1268,21 +1819,33 @@
           restart: document.getElementById('quizRestart')
         },
         onFinish: function(score){
-          document.getElementById('quizFinalScore').textContent = score + ' / 100 pkt';
+          document.getElementById('quizFinalScore').textContent = score + ' / 50 pkt';
           var title = document.getElementById('quizFinalTitle');
           var text = document.getElementById('quizFinalText');
-          if (score === 100){ title.textContent = 'Komplet punktów!'; text.textContent = 'Znasz Biblię jak własną kieszeń. Podziel się tą zabawą z kimś przy niedzielnym stole.'; }
-          else if (score >= 70){ title.textContent = 'Bardzo dobry wynik!'; text.textContent = 'Kilka pytań umknęło — wyjaśnienia przy pytaniach wskażą Ci, gdzie zajrzeć w Biblii.'; }
-          else if (score >= 40){ title.textContent = 'Dobra robota!'; text.textContent = 'Podstawa jest solidna. Zagraj jeszcze raz — pytania ułożą się w innej kolejności odpowiedzi.'; }
+          if (score === 50){ title.textContent = 'Komplet punktów!'; text.textContent = 'Znasz Biblię jak własną kieszeń. Podziel się tą zabawą z kimś przy niedzielnym stole.'; }
+          else if (score >= 40){ title.textContent = 'Bardzo dobry wynik!'; text.textContent = 'Kilka pytań umknęło — wyjaśnienia przy pytaniach wskażą Ci, gdzie zajrzeć w Biblii.'; }
+          else if (score >= 25){ title.textContent = 'Dobra robota!'; text.textContent = 'Podstawa jest solidna. Zagraj jeszcze raz — odpowiedzi ułożą się w innej kolejności.'; }
           else { title.textContent = 'To dopiero początek drogi'; text.textContent = 'Każde pytanie miało wyjaśnienie z odnośnikiem. Przeczytaj te fragmenty i wróć po lepszy wynik.'; }
+          completeLevel('quiz');
+          syncNextLevel('quizNextLevel', 'quiz');
         }
       });
+      pickerHandlers.quiz = function(lv){ quizGame.setItems(QUIZ_LEVELS[lv - 1], 'quiz-L' + lv); };
+      wireNextLevel('quizNextLevel', 'quiz');
 
       /* ================= UŁÓŻ WERSET ================= */
+      // Dziesięć poziomów: na każdym jeden werset, coraz dłuższy — od pięciu do osiemnastu słów.
       var VERSES = [
-        { words: ['Pan', 'jest', 'moim', 'pasterzem,', 'niczego', 'mi', 'nie', 'zabraknie.'], ref: 'Księga Psalmów 23,1' },
         { words: ['Na', 'początku', 'już', 'istniało', 'Słowo.'], ref: 'Ewangelia według Jana 1,1 (przekład roboczy BCC)' },
-        { words: ['Ufaj', 'Panu', 'z', 'całego', 'swojego', 'serca.'], ref: 'Księga Przysłów 3,5' }
+        { words: ['Ufaj', 'Panu', 'z', 'całego', 'swojego', 'serca.'], ref: 'Księga Przysłów 3,5' },
+        { words: ['Pan', 'jest', 'moją', 'światłością', 'i', 'moim', 'zbawieniem.'], ref: 'Księga Psalmów 27,1' },
+        { words: ['Pan', 'jest', 'moim', 'pasterzem,', 'niczego', 'mi', 'nie', 'zabraknie.'], ref: 'Księga Psalmów 23,1' },
+        { words: ['Wszystko', 'mogę', 'w', 'Tym,', 'który', 'mnie', 'umacnia', 'w', 'Chrystusie.'], ref: 'List do Filipian 4,13' },
+        { words: ['Powierz', 'Panu', 'swoją', 'drogę', 'i', 'zaufaj', 'Mu,', 'a', 'On', 'będzie', 'działał.'], ref: 'Księga Psalmów 37,5' },
+        { words: ['Wznoszę', 'oczy', 'ku', 'górom:', 'Skąd', 'nadejdzie', 'mi', 'pomoc?', 'Pomoc', 'moja', 'od', 'Pana.'], ref: 'Księga Psalmów 121,1–2' },
+        { words: ['Wiemy,', 'że', 'Bóg', 'współdziała', 'we', 'wszystkim', 'ku', 'dobremu', 'z', 'tymi,', 'którzy', 'Boga', 'miłują.'], ref: 'List do Rzymian 8,28' },
+        { words: ['Przyjdźcie', 'do', 'Mnie', 'wszyscy,', 'którzy', 'jesteście', 'spracowani', 'i', 'obciążeni,', 'a', 'Ja', 'wam', 'dam', 'ukojenie.'], ref: 'Ewangelia według Mateusza 11,28' },
+        { words: ['Albowiem', 'tak', 'Bóg', 'umiłował', 'świat,', 'że', 'Syna', 'swego', 'jednorodzonego', 'dał,', 'aby', 'każdy,', 'kto', 'w', 'Niego', 'wierzy,', 'nie', 'zginął.'], ref: 'Ewangelia według Jana 3,16' }
       ];
       var vIdx = 0, vScore = 0, vMistakes = 0, vDone = false;
       var verseTarget = document.getElementById('verseTarget');
@@ -1295,7 +1858,7 @@
         vMistakes = 0; vDone = false; picked = [];
         verseTarget.innerHTML = ''; verseTiles.innerHTML = '';
         verseMsg.className = 'msg'; verseRef.className = 'verse-ref'; verseNext.style.display = 'none';
-        document.getElementById('verseStep').textContent = 'Werset ' + (vIdx + 1) + ' z ' + VERSES.length;
+        document.getElementById('verseStep').textContent = 'Poziom ' + (vIdx + 1) + ' z ' + VERSES.length + ' · werset z ' + VERSES[vIdx].words.length + ' słów';
         document.getElementById('verseBar').style.width = Math.round((vIdx / VERSES.length) * 100) + '%';
         document.getElementById('verseScore').textContent = vScore + ' pkt';
         document.getElementById('verseCheck').style.display = 'inline-flex';
@@ -1332,17 +1895,17 @@
           verseRef.textContent = '📖 ' + VERSES[vIdx].ref;
           verseRef.classList.add('show');
           if (vMistakes === 0){
-            vScore += 15;
-            addPoints('werset-' + vIdx, 15);
+            var vPts = VERSES[vIdx].words.length + 10;
+            vScore += vPts;
+            addPoints('werset-L' + (vIdx + 1), vPts);
             document.getElementById('verseScore').textContent = vScore + ' pkt';
-            showMsg(verseMsg, 'Dokładnie tak brzmi ten werset! +15 pkt.', 'ok');
+            showMsg(verseMsg, 'Dokładnie tak brzmi ten werset! +' + vPts + ' pkt.', 'ok');
           } else {
             showMsg(verseMsg, 'Werset ułożony poprawnie. Punktów nie ma, bo wcześniej były pomyłki — ale słowo zostaje w pamięci!', 'ok');
           }
           document.getElementById('verseCheck').style.display = 'none';
-          verseNext.textContent = (vIdx === VERSES.length - 1) ? 'Zobacz podsumowanie 🏁' : 'Następny werset →';
+          verseNext.textContent = 'Zobacz podsumowanie 🏁';
           verseNext.style.display = 'inline-flex';
-          if (vIdx === VERSES.length - 1) markDone('werset', '✓ ' + vScore + ' pkt');
         } else {
           vMistakes++;
           showMsg(verseMsg, 'Kolejność jeszcze nie ta. Dotknij słowa w górnym polu, aby je cofnąć, i spróbuj inaczej.', 'bad');
@@ -1358,42 +1921,54 @@
         verseMsg.className = 'msg';
       }
       verseNext.addEventListener('click', function(){
-        vIdx++;
-        if (vIdx >= VERSES.length){
-          document.getElementById('verseBar').style.width = '100%';
-          document.querySelector('#view-werset .stage').style.display = 'none';
-          document.getElementById('verseFinal').style.display = 'block';
-          document.querySelector('#verseFinal .score-big').textContent = '+' + vScore + ' pkt';
-          celebrate();
-        } else renderVerse();
+        document.getElementById('verseBar').style.width = '100%';
+        document.querySelector('#view-werset .stage').style.display = 'none';
+        document.getElementById('verseFinal').style.display = 'block';
+        document.querySelector('#verseFinal .score-big').textContent = '+' + vScore + ' pkt';
+        completeLevel('werset');
+        syncNextLevel('verseNextLevel', 'werset');
+        celebrate();
       });
-      document.getElementById('verseRestart').addEventListener('click', function(){
-        vIdx = 0; vScore = 0;
+      function startVerseLevel(lv){
+        vIdx = lv - 1; vScore = 0;
         document.querySelector('#view-werset .stage').style.display = 'block';
         document.getElementById('verseFinal').style.display = 'none';
         renderVerse();
-      });
+      }
+      document.getElementById('verseRestart').addEventListener('click', function(){ startVerseLevel(levelState.werset); });
+      pickerHandlers.werset = function(lv){ startVerseLevel(lv); };
+      wireNextLevel('verseNextLevel', 'werset');
       renderVerse();
 
       /* ================= MEMORY ================= */
       var SYMBOLS = [
         { icon: '🐟', cap: 'Ryba' }, { icon: '🕊️', cap: 'Gołębica' }, { icon: '⚓', cap: 'Kotwica' },
         { icon: '👑', cap: 'Korona' }, { icon: '🍞', cap: 'Chleb' }, { icon: '⭐', cap: 'Gwiazda' },
-        { icon: '🔥', cap: 'Ogień' }, { icon: '🌿', cap: 'Gałązka oliwna' }
+        { icon: '🔥', cap: 'Ogień' }, { icon: '🌿', cap: 'Gałązka oliwna' }, { icon: '✝️', cap: 'Krzyż' },
+        { icon: '📖', cap: 'Biblia' }, { icon: '🕯️', cap: 'Świeca' }, { icon: '🍇', cap: 'Winogrona' },
+        { icon: '🌾', cap: 'Kłos' }, { icon: '🐑', cap: 'Owca' }, { icon: '🦁', cap: 'Lew' },
+        { icon: '🏺', cap: 'Dzban' }, { icon: '🎺', cap: 'Trąba' }, { icon: '💧', cap: 'Woda' }
       ];
+      // Dziesięć poziomów memory: liczba par rośnie od 4 (dla najmłodszych) do 18 (mistrzowie).
+      var MEM_LEVEL_PAIRS = [4, 5, 6, 7, 8, 10, 12, 14, 16, 18];
+      var memPairsTotal = 4;
       var memGrid = document.getElementById('memoryGrid');
       var memMsg = document.getElementById('memMsg');
       var memFirst = null, memLock = false, memMoves = 0, memPairs = 0, memTimer = null, memSeconds = 0, memStarted = false;
       function memTimeFmt(s){ return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); }
       function buildMemory(){
+        memPairsTotal = MEM_LEVEL_PAIRS[levelState.memory - 1];
         memFirst = null; memLock = false; memMoves = 0; memPairs = 0; memSeconds = 0; memStarted = false;
         if (memTimer) { clearInterval(memTimer); memTimer = null; }
         document.getElementById('memMoves').textContent = '0';
-        document.getElementById('memPairs').textContent = '0 / 8';
+        document.getElementById('memPairs').textContent = '0 / ' + memPairsTotal;
         document.getElementById('memTime').textContent = '0:00';
+        document.getElementById('memNextLevel').style.display = 'none';
         memMsg.className = 'msg';
         memGrid.innerHTML = '';
-        var deck = shuffle(SYMBOLS.concat(SYMBOLS).map(function(s, i){ return { icon: s.icon, cap: s.cap, key: s.cap, id: i }; }));
+        memGrid.style.gridTemplateColumns = 'repeat(' + (memPairsTotal <= 6 ? 4 : memPairsTotal <= 10 ? 5 : 6) + ', 1fr)';
+        var pool = SYMBOLS.slice(0, memPairsTotal);
+        var deck = shuffle(pool.concat(pool).map(function(s, i){ return { icon: s.icon, cap: s.cap, key: s.cap, id: i }; }));
         deck.forEach(function(card){
           var b = document.createElement('button');
           b.type = 'button'; b.className = 'mcard';
@@ -1419,13 +1994,15 @@
           memFirst.btn.classList.add('matched');
           memFirst = null;
           memPairs++;
-          document.getElementById('memPairs').textContent = memPairs + ' / 8';
-          if (memPairs === 8){
+          document.getElementById('memPairs').textContent = memPairs + ' / ' + memPairsTotal;
+          if (memPairs === memPairsTotal){
             if (memTimer) clearInterval(memTimer);
-            var pts = memMoves <= 12 ? 30 : (memMoves <= 20 ? 30 : (memMoves <= 30 ? 20 : 10));
-            var got = addPoints('memory', pts);
-            showMsg(memMsg, 'Wszystkie pary znalezione w ' + memMoves + ' ruchach (czas ' + memTimeFmt(memSeconds) + ')!' + (got ? ' Zdobywasz ' + got + ' pkt.' : ' Punkty za memory już były doliczone w tej wizycie.'), 'ok');
-            markDone('memory', '✓ ' + memMoves + ' ruchów');
+            var bonus = memMoves <= Math.ceil(memPairsTotal * 1.8) ? 10 : (memMoves <= Math.ceil(memPairsTotal * 2.6) ? 5 : 0);
+            var pts = memPairsTotal * 2 + bonus;
+            var got = addPoints('memory-L' + levelState.memory, pts);
+            showMsg(memMsg, 'Wszystkie pary znalezione w ' + memMoves + ' ruchach (czas ' + memTimeFmt(memSeconds) + ')!' + (got ? ' Zdobywasz ' + got + ' pkt.' : ' Punkty za ten poziom już były doliczone w tej wizycie.'), 'ok');
+            completeLevel('memory');
+            syncNextLevel('memNextLevel', 'memory');
             celebrate();
           }
         } else {
@@ -1442,61 +2019,369 @@
         }
       }
       document.getElementById('memRestart').addEventListener('click', buildMemory);
+      pickerHandlers.memory = function(){ buildMemory(); };
+      wireNextLevel('memNextLevel', 'memory');
       buildMemory();
 
       /* ================= CO NIE PASUJE ================= */
-      var ODD = [
-        { items: ['Mateusz', 'Marek', 'Łukasz', 'Piotr'], odd: 3,
-          explain: 'Mateusz, Marek i Łukasz napisali Ewangelie. Piotr był apostołem i autorem dwóch listów, ale nie Ewangelii.' },
-        { items: ['Noe', 'Abraham', 'Izaak', 'Faraon'], odd: 3,
-          explain: 'Noe, Abraham i Izaak to patriarchowie — przodkowie ludu Izraela. Faraon był władcą Egiptu, który ten lud uciskał.' },
-        { items: ['Jordan', 'Nil', 'Eufrat', 'Nazaret'], odd: 3,
-          explain: 'Jordan, Nil i Eufrat to rzeki znane z Biblii. Nazaret to miasto, w którym dorastał Jezus.' },
-        { items: ['Harfa', 'Trąba', 'Flet', 'Arka'], odd: 3,
-          explain: 'Harfa, trąba i flet to instrumenty, na których grano m.in. w psalmach. Arka to statek zbudowany przez Noego — nie instrument.' }
+      // Dziesięć poziomów, po dwa zestawy pojęć na poziom.
+      var ODD_LEVELS = [
+        [ // Poziom 1
+          { items: ['Mateusz', 'Marek', 'Łukasz', 'Piotr'], odd: 3,
+            explain: 'Mateusz, Marek i Łukasz napisali Ewangelie. Piotr był apostołem i autorem dwóch listów, ale nie Ewangelii.' },
+          { items: ['Noe', 'Abraham', 'Izaak', 'Faraon'], odd: 3,
+            explain: 'Noe, Abraham i Izaak to patriarchowie — przodkowie ludu Izraela. Faraon był władcą Egiptu, który ten lud uciskał.' }
+        ],
+        [ // Poziom 2
+          { items: ['Jordan', 'Nil', 'Eufrat', 'Nazaret'], odd: 3,
+            explain: 'Jordan, Nil i Eufrat to rzeki znane z Biblii. Nazaret to miasto, w którym dorastał Jezus.' },
+          { items: ['Harfa', 'Trąba', 'Flet', 'Arka'], odd: 3,
+            explain: 'Harfa, trąba i flet to instrumenty, na których grano m.in. w psalmach. Arka to statek zbudowany przez Noego — nie instrument.' }
+        ],
+        [ // Poziom 3
+          { items: ['Betlejem', 'Nazaret', 'Jerozolima', 'Jordan'], odd: 3,
+            explain: 'Betlejem, Nazaret i Jerozolima to miasta znane z Biblii. Jordan to rzeka, w której Jan zanurzał ludzi.' },
+          { items: ['Księga Psalmów', 'Księga Przysłów', 'Księga Koheleta', 'Księga Wyjścia'], odd: 3,
+            explain: 'Psalmy, Przypowieści (Przysłów) i Koheleta to księgi poetyckie i mądrościowe. Księga Wyjścia opowiada historię Mojżesza i wyjścia z Egiptu.' }
+        ],
+        [ // Poziom 4
+          { items: ['Księga Jozuego', 'Księga Sędziów', 'Księga Rut', 'Księga Przypowieści'], odd: 3,
+            explain: 'Księgi Jozuego, Sędziów i Rut opowiadają historię Izraela. Księga Przypowieści to zbiór mądrych powiedzeń, nie opowieść.' },
+          { items: ['Synaj', 'Tabor', 'Karmel', 'Jordan'], odd: 3,
+            explain: 'Synaj, Tabor i Karmel to góry znane z Biblii. Jordan to rzeka.' }
+        ],
+        [ // Poziom 5
+          { items: ['Abraham', 'Mojżesz', 'Dawid', 'Paweł'], odd: 3,
+            explain: 'Abraham, Mojżesz i Dawid żyli w czasach Starego Testamentu. Paweł działał po zmartwychwstaniu Jezusa, w czasach Nowego Testamentu.' },
+          { items: ['Pascha', 'Pięćdziesiątnica', 'Święto Namiotów', 'Baranek'], odd: 3,
+            explain: 'Pascha, Pięćdziesiątnica i Święto Namiotów to święta Izraela. Baranek to zwierzę ofiarne i symbol Chrystusa, nie święto.' }
+        ],
+        [ // Poziom 6
+          { items: ['Eliasz', 'Elizeusz', 'Izajasz', 'Dawid'], odd: 3,
+            explain: 'Eliasz, Elizeusz i Izajasz byli prorokami. Dawid był królem i psalmistą.' },
+          { items: ['List do Rzymian', 'List do Koryntian', 'List do Galatów', 'Dzieje Apostolskie'], odd: 3,
+            explain: 'Trzy pierwsze to listy apostoła Pawła. Dzieje Apostolskie napisał Łukasz jako opowieść o początkach Kościoła.' }
+        ],
+        [ // Poziom 7
+          { items: ['Złoto', 'Kadzidło', 'Mirra', 'Srebro'], odd: 3,
+            explain: 'Złoto, kadzidło i mirrę przynieśli Dzieciątku mędrcy ze Wschodu. Srebro kojarzy się z trzydziestoma srebrnikami Judasza.' },
+          { items: ['Piotr', 'Jan', 'Jakub', 'Paweł'], odd: 3,
+            explain: 'Piotr, Jan i Jakub należeli do grona Dwunastu wybranych przez Jezusa. Paweł został powołany później, już po zmartwychwstaniu.' }
+        ],
+        [ // Poziom 8
+          { items: ['Tygrys', 'Eufrat', 'Jordan', 'Morze Galilejskie'], odd: 3,
+            explain: 'Tygrys, Eufrat i Jordan to rzeki. Morze Galilejskie to jezioro, nad którym Jezus powołał pierwszych uczniów.' },
+          { items: ['Samson', 'Gedeon', 'Debora', 'Saul'], odd: 3,
+            explain: 'Samson, Gedeon i Debora byli sędziami Izraela. Saul był pierwszym królem.' }
+        ],
+        [ // Poziom 9
+          { items: ['Serafin', 'Cherubin', 'Archanioł', 'Apostoł'], odd: 3,
+            explain: 'Serafinowie, cherubinowie i archaniołowie to istoty anielskie. Apostoł to człowiek posłany przez Jezusa.' },
+          { items: ['Księga Daniela', 'Księga Ezechiela', 'Księga Izajasza', 'Księga Rut'], odd: 3,
+            explain: 'Daniel, Ezechiel i Izajasz to księgi prorockie. Księga Rut to opowieść historyczna z czasów sędziów.' }
+        ],
+        [ // Poziom 10
+          { items: ['Melchizedek', 'Aaron', 'Lewi', 'Juda'], odd: 3,
+            explain: 'Melchizedek był kapłanem, Aaron arcykapłanem, a z pokolenia Lewiego wywodzili się kapłani. Juda dał początek linii królewskiej, nie kapłańskiej.' },
+          { items: ['Sardes', 'Filadelfia', 'Laodycea', 'Betlejem'], odd: 3,
+            explain: 'Sardes, Filadelfia i Laodycea to miasta, do których skierowano listy w Księdze Objawienia. Betlejem to miasto narodzin Jezusa.' }
+        ]
       ];
       var oddWrap = document.getElementById('oddWrap');
-      ODD.forEach(function(set, si){
-        var stage = document.createElement('div');
-        stage.className = 'stage';
-        var title = document.createElement('p');
-        title.className = 'q';
-        title.textContent = 'Zestaw ' + (si + 1) + '. Które pojęcie nie pasuje do pozostałych?';
-        stage.appendChild(title);
-        var opts = document.createElement('div');
-        opts.className = 'options';
-        var ex = document.createElement('div');
-        ex.className = 'explain';
-        var tries = 0, solved = false;
-        shuffle(set.items.map(function(_, i){ return i; })).forEach(function(oi){
-          var b = document.createElement('button');
-          b.type = 'button';
-          b.textContent = set.items[oi];
-          b.addEventListener('click', function(){
-            if (solved) return;
-            tries++;
-            if (oi === set.odd){
-              solved = true;
-              b.classList.add('correct');
-              opts.querySelectorAll('button').forEach(function(x){ x.disabled = true; });
-              if (tries === 1) addPoints('niepasuje-' + si, 10);
-              ex.innerHTML = '<b>Dobrze!</b> ' + set.explain + (tries === 1 ? ' <b>+10 pkt</b>' : '');
-              ex.classList.add('show');
-              var doneCount = oddWrap.querySelectorAll('.options button.correct').length;
-              if (doneCount === ODD.length){ markDone('niepasuje', '✓ ukończone'); celebrate(); }
-            } else {
-              b.classList.add('wrong');
-              b.disabled = true;
-              ex.innerHTML = '<b>To pojęcie pasuje do reszty.</b> Szukaj dalej — zostało mniej opcji.';
-              ex.classList.add('show');
-            }
+      function buildOddLevel(lv){
+        oddWrap.innerHTML = '';
+        document.getElementById('oddNextLevel').style.display = 'none';
+        var solvedSets = 0;
+        var sets = ODD_LEVELS[lv - 1];
+        sets.forEach(function(set, si){
+          var stage = document.createElement('div');
+          stage.className = 'stage';
+          var title = document.createElement('p');
+          title.className = 'q';
+          title.textContent = 'Zestaw ' + (si + 1) + '. Które pojęcie nie pasuje do pozostałych?';
+          stage.appendChild(title);
+          var opts = document.createElement('div');
+          opts.className = 'options';
+          var ex = document.createElement('div');
+          ex.className = 'explain';
+          var tries = 0, solved = false;
+          shuffle(set.items.map(function(_, i){ return i; })).forEach(function(oi){
+            var b = document.createElement('button');
+            b.type = 'button';
+            b.textContent = set.items[oi];
+            b.addEventListener('click', function(){
+              if (solved) return;
+              tries++;
+              if (oi === set.odd){
+                solved = true;
+                b.classList.add('correct');
+                opts.querySelectorAll('button').forEach(function(x){ x.disabled = true; });
+                if (tries === 1) addPoints('niepasuje-L' + lv + '-' + si, 10);
+                ex.innerHTML = '<b>Dobrze!</b> ' + set.explain + (tries === 1 ? ' <b>+10 pkt</b>' : '');
+                ex.classList.add('show');
+                solvedSets++;
+                if (solvedSets === sets.length){
+                  completeLevel('niepasuje');
+                  syncNextLevel('oddNextLevel', 'niepasuje');
+                  celebrate();
+                }
+              } else {
+                b.classList.add('wrong');
+                b.disabled = true;
+                ex.innerHTML = '<b>To pojęcie pasuje do reszty.</b> Szukaj dalej — zostało mniej opcji.';
+                ex.classList.add('show');
+              }
+            });
+            opts.appendChild(b);
           });
-          opts.appendChild(b);
+          stage.appendChild(opts);
+          stage.appendChild(ex);
+          oddWrap.appendChild(stage);
         });
-        stage.appendChild(opts);
-        stage.appendChild(ex);
-        oddWrap.appendChild(stage);
+      }
+      buildOddLevel(1);
+      pickerHandlers.niepasuje = function(lv){ buildOddLevel(lv); };
+      wireNextLevel('oddNextLevel', 'niepasuje');
+
+      /* ================= KALAMBURY BIBLIJNE ================= */
+      // Gra rodzinna przy jednym urządzeniu: pokazujący prezentuje hasło bez słów,
+      // reszta zgaduje na głos. Dziesięć poziomów: liczba haseł rośnie, czas maleje,
+      // a pula haseł robi się coraz trudniejsza.
+      var KAL_CONFIG = [
+        { cards: 4, time: 60 }, { cards: 4, time: 55 }, { cards: 5, time: 50 }, { cards: 5, time: 45 },
+        { cards: 6, time: 45 }, { cards: 6, time: 40 }, { cards: 7, time: 35 }, { cards: 7, time: 30 },
+        { cards: 8, time: 30 }, { cards: 8, time: 25 }
+      ];
+      var KAL_POOLS = [
+        [ // Poziom 1
+          { w: 'Noe', k: 'Postać' }, { w: 'Mojżesz', k: 'Postać' }, { w: 'Dawid', k: 'Postać' },
+          { w: 'Jonasz', k: 'Postać' }, { w: 'Maria', k: 'Postać' }, { w: 'Jezus', k: 'Postać' },
+          { w: 'Goliat', k: 'Postać' }, { w: 'Adam i Ewa', k: 'Postacie' },
+          { w: 'Arka Noego', k: 'Przedmiot' }, { w: 'Potop', k: 'Wydarzenie' }
+        ],
+        [ // Poziom 2
+          { w: 'Abraham', k: 'Postać' }, { w: 'Sara', k: 'Postać' }, { w: 'Józef, syn Jakuba', k: 'Postać' },
+          { w: 'Faraon', k: 'Postać' }, { w: 'Betlejem', k: 'Miejsce' }, { w: 'Jerycho', k: 'Miejsce' },
+          { w: 'Rozmnożenie chleba', k: 'Wydarzenie' }, { w: 'Burza na jeziorze', k: 'Wydarzenie' },
+          { w: 'Lew', k: 'Zwierzę' }, { w: 'Owca', k: 'Zwierzę' }
+        ],
+        [ // Poziom 3
+          { w: 'Salomon', k: 'Postać' }, { w: 'Królowa z Saby', k: 'Postać' }, { w: 'Eliasz', k: 'Postać' },
+          { w: 'Daniel', k: 'Postać' }, { w: 'Jaskinia lwów', k: 'Miejsce' }, { w: 'Wieża Babel', k: 'Wydarzenie' },
+          { w: 'Złoty cielec', k: 'Przedmiot' }, { w: 'Manna', k: 'Przedmiot' },
+          { w: 'Rzeka Jordan', k: 'Miejsce' }, { w: 'Trąba', k: 'Przedmiot' }
+        ],
+        [ // Poziom 4
+          { w: 'Gedeon', k: 'Postać' }, { w: 'Debora', k: 'Postać' }, { w: 'Dalila', k: 'Postać' },
+          { w: 'Rut', k: 'Postać' }, { w: 'Booz', k: 'Postać' },
+          { w: 'Eliasz karmiony przez kruki', k: 'Wydarzenie' }, { w: 'Góra Synaj', k: 'Miejsce' },
+          { w: 'Tablice z przykazaniami', k: 'Przedmiot' }, { w: 'Gorejący krzew', k: 'Wydarzenie' },
+          { w: 'Pascha', k: 'Wydarzenie' }
+        ],
+        [ // Poziom 5
+          { w: 'Jan Chrzciciel', k: 'Postać' }, { w: 'Herod', k: 'Postać' }, { w: 'Mędrcy ze Wschodu', k: 'Postacie' },
+          { w: 'Ucieczka do Egiptu', k: 'Wydarzenie' }, { w: 'Nazaret', k: 'Miejsce' }, { w: 'Kafarnaum', k: 'Miejsce' },
+          { w: 'Wesele w Kanie', k: 'Wydarzenie' }, { w: 'Łazarz', k: 'Postać' },
+          { w: 'Zacheusz', k: 'Postać' }, { w: 'Marta i Maria', k: 'Postacie' }
+        ],
+        [ // Poziom 6
+          { w: 'Piotr chodzi po wodzie', k: 'Wydarzenie' }, { w: 'Nikodem', k: 'Postać' },
+          { w: 'Samarytanka przy studni', k: 'Postać' }, { w: 'Bartymeusz', k: 'Postać' },
+          { w: 'Córka Jaira', k: 'Postać' }, { w: 'Krzyż', k: 'Przedmiot' },
+          { w: 'Korona cierniowa', k: 'Przedmiot' }, { w: 'Ostatnia Wieczerza', k: 'Wydarzenie' },
+          { w: 'Getsemane', k: 'Miejsce' }, { w: 'Pusty grób', k: 'Wydarzenie' }
+        ],
+        [ // Poziom 7
+          { w: 'Paweł', k: 'Postać' }, { w: 'Szczepan', k: 'Postać' }, { w: 'Korneliusz', k: 'Postać' },
+          { w: 'Lidia', k: 'Postać' }, { w: 'Damaszek', k: 'Miejsce' }, { w: 'Areopag', k: 'Miejsce' },
+          { w: 'Paweł i Sylas w więzieniu', k: 'Wydarzenie' }, { w: 'Pięćdziesiątnica', k: 'Wydarzenie' },
+          { w: 'Tabita', k: 'Postać' }, { w: 'Dworzanin etiopski', k: 'Postać' }
+        ],
+        [ // Poziom 8
+          { w: 'Melchizedek', k: 'Postać' }, { w: 'Rahab', k: 'Postać' }, { w: 'Jozue', k: 'Postać' },
+          { w: 'Zatrzymane słońce', k: 'Wydarzenie' }, { w: 'Balaam i oślica', k: 'Wydarzenie' },
+          { w: 'Oślica', k: 'Zwierzę' }, { w: 'Hiob', k: 'Postać' }, { w: 'Wąż miedziany', k: 'Przedmiot' },
+          { w: 'Uzdrowienie Naamana', k: 'Wydarzenie' }, { w: 'Estera', k: 'Postać' }
+        ],
+        [ // Poziom 9
+          { w: 'Ozeasz', k: 'Postać' }, { w: 'Amos', k: 'Postać' }, { w: 'Micheasz', k: 'Postać' },
+          { w: 'Habakuk', k: 'Postać' }, { w: 'Sofoniasz', k: 'Postać' }, { w: 'Aggeusz', k: 'Postać' },
+          { w: 'Malachiasz', k: 'Postać' }, { w: 'Ezdrasz', k: 'Postać' }, { w: 'Nehemiasz', k: 'Postać' },
+          { w: 'Zachariasz, ojciec Jana', k: 'Postać' }
+        ],
+        [ // Poziom 10
+          { w: 'Sadok', k: 'Postać' }, { w: 'Abiatar', k: 'Postać' }, { w: 'Joab', k: 'Postać' },
+          { w: 'Achitofel', k: 'Postać' }, { w: 'Itaj', k: 'Postać' }, { w: 'Akila i Pryscylla', k: 'Postacie' },
+          { w: 'Febe', k: 'Postać' }, { w: 'Onesym', k: 'Postać' }, { w: 'Archip', k: 'Postać' },
+          { w: 'Józef Barsaba', k: 'Postać' }
+        ]
+      ];
+      var kalDeck = [], kalIdx = 0, kalScore = 0, kalResults = [];
+      var kalTimer = null, kalEndAt = 0, kalLeft = 0, kalLastBeep = -1, kalBusy = false;
+      var kalStage = document.getElementById('kalStage');
+      var kalIntro = document.getElementById('kalIntro');
+      var kalCard = document.getElementById('kalCard');
+      var kalFinal = document.getElementById('kalFinal');
+      var kalWordEl = document.getElementById('kalWord');
+      var kalSoundOn = false, kalAudio = null;
+      function kalTone(freq, dur, delay){
+        if (!kalSoundOn) return;
+        try {
+          if (!kalAudio) kalAudio = new (window.AudioContext || window.webkitAudioContext)();
+          if (kalAudio.state === 'suspended') kalAudio.resume();
+          var t = kalAudio.currentTime + (delay || 0);
+          var o = kalAudio.createOscillator();
+          var g = kalAudio.createGain();
+          o.type = 'sine';
+          o.frequency.value = freq;
+          g.gain.setValueAtTime(0.0001, t);
+          g.gain.exponentialRampToValueAtTime(0.05, t + 0.015);
+          g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+          o.connect(g); g.connect(kalAudio.destination);
+          o.start(t); o.stop(t + dur + 0.05);
+        } catch (e) { /* brak dźwięku nie przeszkadza w grze */ }
+      }
+      var kalSoundBtn = document.getElementById('kalSound');
+      kalSoundBtn.addEventListener('click', function(){
+        kalSoundOn = !kalSoundOn;
+        kalSoundBtn.setAttribute('aria-pressed', kalSoundOn ? 'true' : 'false');
+        kalSoundBtn.textContent = kalSoundOn ? '🔊 Dźwięk: włączony' : '🔇 Dźwięk: wyłączony';
+        if (kalSoundOn){ kalTone(659, 0.09, 0); kalTone(880, 0.14, 0.09); }
       });
+      function kalCfg(){ return KAL_CONFIG[levelState.kalambury - 1]; }
+      function kalStopTimer(){ if (kalTimer){ clearInterval(kalTimer); kalTimer = null; } }
+      function kalUpdateHud(){
+        var cfg = kalCfg();
+        var guessed = 0;
+        kalResults.forEach(function(r){ if (r.ok) guessed++; });
+        document.getElementById('kalStep').textContent = 'Odgadnięte: ' + guessed + ' / ' + cfg.cards;
+        document.getElementById('kalBar').style.width = Math.round((kalResults.length / cfg.cards) * 100) + '%';
+        document.getElementById('kalScore').textContent = kalScore + ' pkt';
+      }
+      function kalShowIntro(){
+        kalStopTimer();
+        kalIdx = 0; kalScore = 0; kalResults = []; kalBusy = false;
+        kalStage.style.display = 'block';
+        kalIntro.style.display = 'block';
+        kalCard.style.display = 'none';
+        kalFinal.style.display = 'none';
+        var cfg = kalCfg();
+        document.getElementById('kalIntroInfo').textContent = cfg.cards + ' haseł, na każde ' + cfg.time + ' sekund.';
+        kalUpdateHud();
+      }
+      function kalStartRound(){
+        var cfg = kalCfg();
+        kalDeck = shuffle(KAL_POOLS[levelState.kalambury - 1]).slice(0, cfg.cards);
+        kalIdx = 0; kalScore = 0; kalResults = []; kalBusy = false;
+        kalStage.style.display = 'block';
+        kalIntro.style.display = 'none';
+        kalFinal.style.display = 'none';
+        kalNextCard();
+      }
+      function kalDrawTimer(){
+        var cfg = kalCfg();
+        var num = document.getElementById('kalTimeNum');
+        var bar = document.getElementById('kalTimeBar');
+        num.textContent = Math.ceil(kalLeft);
+        bar.style.width = Math.round((kalLeft / cfg.time) * 100) + '%';
+        var low = kalLeft <= 5.5;
+        num.classList.toggle('low', low);
+        bar.classList.toggle('low', low);
+      }
+      function kalNextCard(){
+        var cfg = kalCfg();
+        if (kalIdx >= kalDeck.length){ kalFinishRound(); return; }
+        var item = kalDeck[kalIdx];
+        kalCard.style.display = 'block';
+        document.getElementById('kalCat').textContent = item.k;
+        kalWordEl.textContent = item.w;
+        kalWordEl.classList.remove('good', 'missed');
+        kalCard.classList.remove('pop'); void kalCard.offsetWidth; kalCard.classList.add('pop');
+        kalLeft = cfg.time;
+        kalLastBeep = -1;
+        kalEndAt = Date.now() + cfg.time * 1000;
+        kalDrawTimer();
+        kalStopTimer();
+        kalTimer = setInterval(function(){
+          kalLeft = Math.max(0, (kalEndAt - Date.now()) / 1000);
+          kalDrawTimer();
+          var whole = Math.ceil(kalLeft);
+          if (whole <= 5 && whole >= 1 && whole !== kalLastBeep){ kalLastBeep = whole; kalTone(980, 0.07, 0); }
+          if (kalLeft <= 0) kalAnswer(false, true);
+        }, 100);
+        kalUpdateHud();
+      }
+      function kalAnswer(ok, timeout){
+        if (kalBusy || kalCard.style.display === 'none') return;
+        kalBusy = true;
+        kalStopTimer();
+        var cfg = kalCfg();
+        var item = kalDeck[kalIdx];
+        if (ok){
+          var pts = 10 + (kalLeft > cfg.time / 2 ? 5 : 0);
+          kalScore += pts;
+          kalResults.push({ w: item.w, ok: true, label: '+' + pts + ' pkt' });
+          kalWordEl.classList.add('good');
+          kalTone(659, 0.09, 0); kalTone(880, 0.16, 0.09);
+        } else {
+          kalResults.push({ w: item.w, ok: false, label: timeout ? 'czas minął' : 'pominięte' });
+          kalWordEl.classList.add('missed');
+          kalCard.classList.remove('shake'); void kalCard.offsetWidth; kalCard.classList.add('shake');
+          kalTone(185, 0.15, 0);
+        }
+        kalIdx++;
+        kalUpdateHud();
+        setTimeout(function(){ kalBusy = false; kalNextCard(); }, ok ? 650 : 850);
+      }
+      function kalFinishRound(){
+        kalStopTimer();
+        kalStage.style.display = 'none';
+        kalFinal.style.display = 'block';
+        var cfg = kalCfg();
+        var guessed = 0;
+        kalResults.forEach(function(r){ if (r.ok) guessed++; });
+        var need = Math.ceil(cfg.cards / 2);
+        var passed = guessed >= need;
+        var got = addPoints('kalambury-L' + levelState.kalambury, kalScore);
+        document.getElementById('kalFinalScore').textContent = kalScore + ' pkt';
+        document.getElementById('kalFinalTitle').textContent = passed ? 'Poziom zaliczony! 🎉' : 'Tym razem poziom niezaliczony';
+        document.getElementById('kalFinalText').textContent =
+          'Odgadnięte hasła: ' + guessed + ' z ' + cfg.cards + '. ' +
+          (passed ? 'Świetna zabawa — możecie przejść poziom wyżej albo zagrać jeszcze raz po lepszy wynik.'
+                  : 'Do zaliczenia potrzeba co najmniej ' + need + ' odgadniętych haseł. Spróbujcie jeszcze raz — hasła wylosują się inaczej.') +
+          (got ? '' : ' Punkty za ten poziom były już doliczone w tej wizycie.');
+        var res = document.getElementById('kalResults');
+        res.innerHTML = '';
+        kalResults.forEach(function(r){
+          var d = document.createElement('div');
+          var a = document.createElement('span');
+          a.textContent = r.w;
+          var b = document.createElement('span');
+          b.className = r.ok ? 'ok' : 'miss';
+          b.textContent = r.ok ? '✓ ' + r.label : '✗ ' + r.label;
+          d.appendChild(a);
+          d.appendChild(b);
+          res.appendChild(d);
+        });
+        if (passed){
+          completeLevel('kalambury');
+          syncNextLevel('kalNextLevel', 'kalambury');
+          celebrate();
+        } else {
+          document.getElementById('kalNextLevel').style.display = 'none';
+        }
+        kalUpdateHud();
+      }
+      document.getElementById('kalStart').addEventListener('click', kalStartRound);
+      document.getElementById('kalRestart').addEventListener('click', kalStartRound);
+      document.getElementById('kalGood').addEventListener('click', function(){ kalAnswer(true, false); });
+      document.getElementById('kalSkip').addEventListener('click', function(){ kalAnswer(false, false); });
+      pickerHandlers.kalambury = function(){ kalShowIntro(); };
+      wireNextLevel('kalNextLevel', 'kalambury');
+      kalShowIntro();
+
+      /* ---------- start: selektory poziomów ---------- */
+      ['krzyzowka', 'rebusy', 'quiz', 'werset', 'memory', 'niepasuje', 'kalambury'].forEach(function(g){ buildPicker(g); });
 
       /* ================= EFEKTY PREMIUM ================= */
       // tło: unoszące się pomarańczowe drobiny
