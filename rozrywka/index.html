@@ -759,22 +759,27 @@
       }
     </style>
   <link rel="stylesheet" href="./play.css?v=ccplay-en-01">
-</head>
+<style>
+nav.games button[data-go="home"]{display:grid;place-items:center;min-width:44px;min-height:44px;padding:0;background:#172439;color:white;border:1px solid #718197;border-radius:50%}
+nav.games button[data-go="home"][aria-current="true"],nav.games button[data-go="home"]:hover{background:#304968;color:white;border-color:#95abc4}
+nav.games button[data-go="home"]:focus-visible{outline:3px solid #ff7a00;outline-offset:2px}
+.appbar svg{vertical-align:middle}
+</style></head>
   <body>
     <canvas id="bgFx" aria-hidden="true"></canvas>
     <div class="appbar">
-      <a class="brand" href="/rozrywka/" data-go="home" aria-label="CC PLAY — lista gier"><i aria-hidden="true">▶</i>CC <em>PLAY</em></a>
-      <span class="score" aria-live="polite">⭐ <span id="scoreVal">0</span> <small>pkt</small></span>
+      <a class="brand" href="/rozrywka/" data-go="home" aria-label="CC PLAY — lista gier"><i aria-hidden="true"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v16l13-8Z"/></svg></i>CC <em>PLAY</em></a>
+      <span class="score" aria-live="polite"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 15 9l7 .8-5.2 4.9 1.4 7L12 18l-6.2 3.7 1.4-7L2 9.8 9 9Z"/></svg> <span id="scoreVal">0</span> <small>pkt</small></span>
       <div class="theme-switch" role="group" aria-label="Wybierz wygląd strony: jasny lub ciemny">
-        <button type="button" id="themeLight" aria-pressed="true" title="Wersja jasna strony"><span class="t-ic" aria-hidden="true">☀️</span><span class="t-lbl">Jasna</span></button>
-        <button type="button" id="themeDark" aria-pressed="false" title="Wersja ciemna strony"><span class="t-ic" aria-hidden="true">🌙</span><span class="t-lbl">Ciemna</span></button>
+        <button type="button" id="themeLight" aria-pressed="true" title="Wersja jasna strony"><span class="t-ic" aria-hidden="true"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="t-lbl">Jasna</span></button>
+        <button type="button" id="themeDark" aria-pressed="false" title="Wersja ciemna strony"><span class="t-ic" aria-hidden="true"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg></span><span class="t-lbl">Ciemna</span></button>
       </div>
-      <button type="button" class="fs-btn" id="fsBtn" aria-pressed="false" title="Gra na całym monitorze — bez pasków przeglądarki">⛶ Pełny ekran</button>
+      <button type="button" class="fs-btn" id="fsBtn" aria-pressed="false" title="Gra na całym monitorze — bez pasków przeglądarki">Pełny ekran</button>
     </div>
 
     <div class="play-tools"><a id="language" href="?lang=en" lang="en">English</a><div id="playAccount"><button type="button">LUMINA</button><output role="status"></output></div></div>
 <nav class="games" aria-label="Wybierz grę">
-      <button type="button" data-go="home" aria-current="true">🏠 Start</button>
+      <button type="button" data-go="home" aria-current="true" aria-label="Start" title="Start"><svg aria-hidden="true" focusable="false" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10 12 3l9 7v10a1 1 0 0 1-1 1h-5v-8H9v8H4a1 1 0 0 1-1-1Z"/></svg></button>
       <button type="button" data-go="krzyzowka">Krzyżówka</button>
       <button type="button" data-go="rebusy">Rebusy</button>
       <button type="button" data-go="quiz">Quiz biblijny</button>
@@ -794,7 +799,7 @@
               <span class="kicker">Wyzwanie dnia</span>
 <h1>Biblijne zabawy<br><span>dla całej rodziny</span></h1>
 <div id="today"></div>
-<div class="play-actions"><button id="playNow">▶  Zagraj teraz</button><button hidden id="resumeGame"></button></div>
+<div class="play-actions"><button id="playNow">Zagraj teraz</button><button hidden id="resumeGame"></button></div>
             </div>
           </div>
 
@@ -872,8 +877,8 @@
             <li>Za dobre odpowiedzi zbierasz punkty — licznik jest zawsze widoczny u góry.</li>
             <li><span id="storageNote">Na tym urządzeniu zapisujemy punkty i poziomy. Po odświeżeniu rozpoczniesz ostatni poziom od początku.</span></li>
             <li>Najlepiej gra się razem: jedna osoba czyta pytania, reszta zgaduje przy stole.</li>
-            <li>Na komputerze gry rozciągają się na całą szerokość monitora, a przycisk „⛶ Pełny ekran” u góry strony włącza grę na całym ekranie — bez pasków przeglądarki (wychodzisz klawiszem Esc).</li>
-            <li>Wygląd strony zmienisz w każdej chwili przełącznikiem „☀️ Jasna / 🌙 Ciemna” w górnym pasku — wersja ciemna jest łagodniejsza dla oczu wieczorem.</li>
+            <li>Na komputerze gry rozciągają się na całą szerokość monitora, a przycisk „Pełny ekran” u góry strony włącza grę na całym ekranie — bez pasków przeglądarki (wychodzisz klawiszem Esc).</li>
+            <li>Wygląd strony zmienisz w każdej chwili przełącznikiem „Jasna / Ciemna” w górnym pasku — wersja ciemna jest łagodniejsza dla oczu wieczorem.</li>
             <li>Każdą grę polecisz bliskim przyciskiem „udostępniamTO” — jest na karcie gry i na jej stronie. Wyślesz link prosto do tej gry przez Facebooka, WhatsApp, Telegram, X lub e-mail, a na telefonie także przez inne aplikacje. Możesz też skopiować gotowy tekst polecenia.</li>
           </ul>
         </div>
@@ -900,7 +905,7 @@
             <button type="button" id="cwDirA" aria-pressed="true">Poziomo →</button>
             <button type="button" id="cwDirD" aria-pressed="false">Pionowo ↓</button>
           </div>
-          <button type="button" class="cw-sound" id="cwSound" aria-pressed="false">🔇 Dźwięk: wyłączony</button>
+          <button type="button" class="cw-sound" id="cwSound" aria-pressed="false">Dźwięk: wyłączony</button>
         </div>
         <div class="cw-layout">
           <div class="cw-board">
@@ -1084,8 +1089,8 @@
             <p class="q">Gotowi? Jedna osoba bierze urządzenie i pokazuje hasła, reszta zgaduje.</p>
             <p style="color:var(--muted)">Na tym poziomie: <b id="kalIntroInfo"></b> Za odgadnięte hasło dostajecie 10 pkt, a jeśli uda się w pierwszej połowie czasu — bonus +5 pkt. Poziom zalicza co najmniej połowa odgadniętych haseł.</p>
             <div class="actions">
-              <button type="button" class="btn btn-primary" id="kalStart">Losuj pierwsze hasło 🎭</button>
-              <button type="button" class="cw-sound" id="kalSound" aria-pressed="false">🔇 Dźwięk: wyłączony</button>
+              <button type="button" class="btn btn-primary" id="kalStart">Losuj pierwsze hasło</button>
+              <button type="button" class="cw-sound" id="kalSound" aria-pressed="false">Dźwięk: wyłączony</button>
             </div>
           </div>
           <div id="kalCard" style="display:none">
@@ -1146,7 +1151,7 @@
     </footer>
 
     <script src="./account.js"></script>
-    <script src="./english.js"></script>
+    <script src="./english.js?v=outline1"></script>
     <script src="./quiz-en.js"></script>
     <script src="./packs-en.js"></script>
     <script>
@@ -1332,7 +1337,7 @@
         if (!fsBtn) return;
         var on = !!(document.fullscreenElement || pseudoFs);
         fsBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
-        fsBtn.textContent = on ? tr('✕ Zamknij pełny ekran','✕ Exit full screen') : tr('⛶ Pełny ekran','⛶ Full screen');
+        fsBtn.innerHTML = on ? '<svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg>' + tr(' Zamknij pełny ekran',' Exit full screen') : '<svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m6 0h6v-6"/></svg>' + tr(' Pełny ekran',' Full screen');
         document.body.classList.toggle('pseudo-fs', pseudoFs);
       }
       if (fsBtn){
@@ -1641,7 +1646,7 @@
       cwSoundBtn.addEventListener('click', function(){
         cwSoundOn = !cwSoundOn;
         cwSoundBtn.setAttribute('aria-pressed', cwSoundOn ? 'true' : 'false');
-        cwSoundBtn.textContent = cwSoundOn ? tr('🔊 Dźwięk: włączony','🔊 Sound on') : tr('🔇 Dźwięk: wyłączony','🔇 Sound off');
+        cwSoundBtn.textContent = cwSoundOn ? tr('Dźwięk: włączony','Sound on') : tr('Dźwięk: wyłączony','Sound off');
         if (cwSoundOn) cwCorrectSound();
       });
 
@@ -2014,7 +2019,7 @@
             if (els.score) els.score.textContent = score + tr(' pkt',' pts');
             els.explain.innerHTML = tr('<b>Dobrze!</b> ','<b>Correct!</b> ') + it.explain + ' <span class="ref">' + it.ref + '</span>';
             els.explain.classList.add('show');
-            els.next.textContent = (idx === items.length - 1) ? tr('Zobacz wynik 🏁','See result 🏁') : cfg.nextLabel;
+            els.next.textContent = (idx === items.length - 1) ? tr('Zobacz wynik','See result') : cfg.nextLabel;
             els.next.style.display = 'inline-flex';
           } else {
             btn.classList.add('wrong');
@@ -2382,7 +2387,7 @@
         var ok = picked.every(function(b, k){ return parseInt(b.getAttribute('data-idx'), 10) === k; });
         if (ok){
           vDone = true;
-          verseRef.textContent = '📖 ' + VERSES[vIdx].ref;
+          verseRef.textContent = VERSES[vIdx].ref;
           verseRef.classList.add('show');
           if (vMistakes === 0){
             var vPts = VERSES[vIdx].words.length + 10;
@@ -2394,7 +2399,7 @@
             showMsg(verseMsg, en?'Correct! No points after a second attempt.':'Werset ułożony poprawnie. Punktów nie ma, bo wcześniej były pomyłki — ale słowo zostaje w pamięci!', 'ok');
           }
           document.getElementById('verseCheck').style.display = 'none';
-          verseNext.textContent = tr('Zobacz podsumowanie 🏁','See result 🏁');
+          verseNext.textContent = tr('Zobacz podsumowanie','See result');
           verseNext.style.display = 'inline-flex';
         } else {
           vMistakes++;
@@ -2738,7 +2743,7 @@
       kalSoundBtn.addEventListener('click', function(){
         kalSoundOn = !kalSoundOn;
         kalSoundBtn.setAttribute('aria-pressed', kalSoundOn ? 'true' : 'false');
-        kalSoundBtn.textContent = kalSoundOn ? tr('🔊 Dźwięk: włączony','🔊 Sound on') : tr('🔇 Dźwięk: wyłączony','🔇 Sound off');
+        kalSoundBtn.textContent = kalSoundOn ? tr('Dźwięk: włączony','Sound on') : tr('Dźwięk: wyłączony','Sound off');
         if (kalSoundOn){ kalTone(659, 0.09, 0); kalTone(880, 0.14, 0.09); }
       });
       function kalCfg(){ return KAL_CONFIG[levelState.kalambury - 1]; }

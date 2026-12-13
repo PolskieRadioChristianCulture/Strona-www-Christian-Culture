@@ -6,9 +6,10 @@ window.playEnglish = () => {
   const names={home:'Home',quiz:'Bible quiz',memory:'Bible memory',krzyzowka:'Crossword',rebusy:'Picture puzzles',werset:'Build a verse',niepasuje:'Odd one out',kalambury:'Charades'};
 
   for(const [id,title] of Object.entries(names)){
+    if(id==='home'){const home=$('nav.games [data-go=home]');put('#view-home h2',title);home.title=title;home.setAttribute('aria-label',title);continue;}
     put('nav.games [data-go="'+id+'"]',title);
     put('#view-'+id+' h2',title);
-    if(id==='home')continue;
+
     const card=$('.menu [data-go="'+id+'"]');
     card.querySelector('b').textContent=title;
     card.querySelector('.pts').textContent='10 levels';
@@ -26,7 +27,7 @@ window.playEnglish = () => {
   $('.hero h1').innerHTML='Bible games<br><span>for the whole family</span>';
   $('.hero-media img').alt='';
   put('.kicker','Daily challenge');
-  put('#playNow','▶  Play now');
+  put('#playNow','Play now');
   put('.score small','pts');
   put('#themeLight .t-lbl','Light');put('#themeDark .t-lbl','Dark');
   $('#themeLight').title='Light mode';$('#themeDark').title='Dark mode';
@@ -65,7 +66,7 @@ for(const [id,value] of Object.entries(instructions))put('#view-'+id+' .game-hea
 put('.cw-tip','Use the arrow keys to move. Press space to change direction.');
 put('#cwDone .verse','Explore the Bible · 2 Timothy 3:16');
 put('#verseFinal p:not(.big)','Choose another level or play again.');
-const words={'Poziomo →':'Across →','Pionowo ↓':'Down ↓','Poziomo':'Across','Pionowo':'Down','🔇 Dźwięk: wyłączony':'🔇 Sound off','Krzyżówka rozwiązana!':'Crossword solved!','Następny poziom →':'Next level →','Sprawdź krzyżówkę':'Check answers','Odkryj literę':'Reveal a letter','Odkryj całe hasło':'Reveal word','Wyczyść':'Clear','Rebusy ukończone!':'Puzzles complete!','Zagraj jeszcze raz':'Play again','Przejdź do quizu →':'Bible quiz →','Ułóż werset:':'Build the paraphrase:','Sprawdź werset':'Check order','Od nowa':'Restart','Następny werset →':'Next verse →','Poziom ukończony — werset ułożony!':'Level complete!','Przejdź do memory →':'Play memory →','Gotowi? Jedna osoba bierze urządzenie i pokazuje hasła, reszta zgaduje.':'Ready? One player acts out the words. Everyone else guesses.','Na tym poziomie:':'This level:','Losuj pierwsze hasło 🎭':'Draw first card 🎭','Pokazuj bez słów! Reszta zgaduje na głos — gdy padnie hasło, kliknij „Odgadnięte!”.':'Act without speaking. Tap Guessed when your team gets it right.','✓ Odgadnięte!':'✓ Guessed!','Pomiń hasło →':'Skip →'};
+const words={'Poziomo →':'Across →','Pionowo ↓':'Down ↓','Poziomo':'Across','Pionowo':'Down','Dźwięk: wyłączony':'Sound off','Krzyżówka rozwiązana!':'Crossword solved!','Następny poziom →':'Next level →','Sprawdź krzyżówkę':'Check answers','Odkryj literę':'Reveal a letter','Odkryj całe hasło':'Reveal word','Wyczyść':'Clear','Rebusy ukończone!':'Puzzles complete!','Zagraj jeszcze raz':'Play again','Przejdź do quizu →':'Bible quiz →','Ułóż werset:':'Build the paraphrase:','Sprawdź werset':'Check order','Od nowa':'Restart','Następny werset →':'Next verse →','Poziom ukończony — werset ułożony!':'Level complete!','Przejdź do memory →':'Play memory →','Gotowi? Jedna osoba bierze urządzenie i pokazuje hasła, reszta zgaduje.':'Ready? One player acts out the words. Everyone else guesses.','Na tym poziomie:':'This level:','Losuj pierwsze hasło':'Draw first card','Pokazuj bez słów! Reszta zgaduje na głos — gdy padnie hasło, kliknij „Odgadnięte!”.':'Act without speaking. Tap Guessed when your team gets it right.','✓ Odgadnięte!':'✓ Guessed!','Pomiń hasło →':'Skip →'};
 const walker=document.createTreeWalker(document.querySelector('main'),NodeFilter.SHOW_TEXT);
 while(walker.nextNode()){
  const key=walker.currentNode.nodeValue.trim();
@@ -75,7 +76,7 @@ while(walker.nextNode()){
   const info=$('#kalIntroInfo');
   info.parentNode.replaceChildren('This level: ',info,' Earn 10 points per guess and 5 extra points for answering in the first half of the time. Guess at least half the cards to pass.');
   $('#fsBtn').title='Full screen';
-  $('#fsBtn').textContent='⛶ Full screen';
+  $('#fsBtn').textContent='Full screen';
   $('#cwPrev').setAttribute('aria-label','Previous clue');
   $('#cwNext').setAttribute('aria-label','Next clue');
   $('#cwGrid').setAttribute('aria-label','Crossword grid');

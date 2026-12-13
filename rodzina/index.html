@@ -916,7 +916,7 @@ async function enterFamily(id){
     const room = await getDoc(doc(db, "lumina_family_rooms", roomId));
     roomName = room.exists() ? (room.data().name || "Twoja rodzina") : "Twoja rodzina";
   } catch (e) { roomName = "Twoja rodzina"; }
-  authStatus.textContent = roomName + " • " + (user.displayName || user.email || "");
+  authStatus.textContent = roomName;
   showPanel(roomName,
     "Jesteś zalogowany jako " + (user.displayName || user.email) +
     ". Dane planera są prywatne dla członków rodziny i zapisują się automatycznie. " +
@@ -970,7 +970,7 @@ onAuthStateChanged(auth, async u => {
     return;
   }
   authBtn.textContent = "Moja rodzina";
-  authStatus.textContent = user.displayName || user.email || "Zalogowano";
+  authStatus.textContent = "Zalogowano";
   try {
     const id = await findFamily();
     if (id) await enterFamily(id);
