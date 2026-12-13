@@ -758,7 +758,7 @@
         .share-btn:hover{transform:none}
       }
     </style>
-  <link rel="stylesheet" href="./play.css?v=0670374b">
+  <link rel="stylesheet" href="./play.css?v=ccplay-en-01">
 </head>
   <body>
     <canvas id="bgFx" aria-hidden="true"></canvas>
@@ -772,7 +772,8 @@
       <button type="button" class="fs-btn" id="fsBtn" aria-pressed="false" title="Gra na całym monitorze — bez pasków przeglądarki">⛶ Pełny ekran</button>
     </div>
 
-    <nav class="games" aria-label="Wybierz grę">
+    <div class="play-tools"><a id="language" href="?lang=en" lang="en">English</a><div id="playAccount"><button type="button">LUMINA</button><output role="status"></output></div></div>
+<nav class="games" aria-label="Wybierz grę">
       <button type="button" data-go="home" aria-current="true">🏠 Start</button>
       <button type="button" data-go="krzyzowka">Krzyżówka</button>
       <button type="button" data-go="rebusy">Rebusy</button>
@@ -1144,9 +1145,25 @@
       <p>Rozrywka Christian Culture · Media Bliżej Boga — łączymy wiarę, media i technologię.<br />Cytaty biblijne podano w brzmieniu powszechnie znanych polskich przekładów; tekst Biblii Christian Culture (BCC) jest w opracowaniu.</p>
     </footer>
 
+    <script src="./account.js"></script>
+    <script src="./english.js"></script>
+    <script src="./quiz-en.js"></script>
+    <script src="./packs-en.js"></script>
     <script>
-    (function(){
+    (async function(){
       "use strict";
+      const en=new URLSearchParams(location.search).get('lang')==='en';
+      const tr=(pl,english)=>en?english:pl;
+      if(en){
+        const language=document.getElementById('language');
+        language.lang='pl';language.textContent='Polski';language.href='?lang=pl';
+        window.playEnglish();
+      }
+      const main=document.querySelector('main');
+      main.inert=true;
+      const saveKey=window.ccPlayAccount ? await window.ccPlayAccount(en) : 'ccplay.v1';
+      main.inert=false;
+
       /* ---------- punkty globalne ---------- */
       var totalScore = 0;
       var scoreEl = document.getElementById('scoreVal');
@@ -1175,7 +1192,7 @@
       }
 
       /* ---------- poziomy trudności (wspólne dla wszystkich gier) ---------- */
-      var LEVEL_NAMES = ['Dla początkujących', 'Łatwy', 'Coraz śmielej', 'Średni', 'Średni z plusem', 'Trudny', 'Dla wytrwałych', 'Ekspert', 'Mistrzowski', 'Tylko dla znawców'];
+      var LEVEL_NAMES = en ? ['Beginner','Easy','Warm-up','Intermediate','Intermediate plus','Hard','Advanced','Expert','Master','Challenge'] : ['Dla początkujących', 'Łatwy', 'Coraz śmielej', 'Średni', 'Średni z plusem', 'Trudny', 'Dla wytrwałych', 'Ekspert', 'Mistrzowski', 'Tylko dla znawców'];
       var levelState = { krzyzowka: 1, rebusy: 1, quiz: 1, werset: 1, memory: 1, niepasuje: 1, kalambury: 1 };
       var levelsDone = { krzyzowka: {}, rebusy: {}, quiz: {}, werset: {}, memory: {}, niepasuje: {}, kalambury: {} };
       var pickerHandlers = {};
@@ -1184,6 +1201,7 @@
         Object.keys(levelsDone).forEach(function(g){
           var n = Object.keys(levelsDone[g]).length;
           var el = document.querySelector('[data-done="' + g + '"]');
+          if(el && en){el.textContent=n?'✓ '+n+' / 10':'';return;}
           if (el) el.textContent = n === 0 ? '' : (n >= 10 ? '✓ wszystkie poziomy!' : '✓ poziomy: ' + n + ' / 10');
         });
       }
@@ -1193,7 +1211,7 @@
         cont.innerHTML = '';
         var lbl = document.createElement('span');
         lbl.className = 'lvl-lbl';
-        lbl.textContent = 'Poziom trudności:';
+        lbl.textContent = tr('Poziom trudności:','Difficulty:');
         cont.appendChild(lbl);
         for (var i = 1; i <= 10; i++){
           (function(i){
@@ -1202,7 +1220,7 @@
             b.className = 'lvl-btn' + (levelsDone[game][i] ? ' done' : '');
             b.textContent = i;
             b.setAttribute('aria-pressed', levelState[game] === i ? 'true' : 'false');
-            b.setAttribute('aria-label', 'Poziom ' + i + (levelsDone[game][i] ? ' (ukończony)' : ''));
+            b.setAttribute('aria-label', tr('Poziom ','Level ') + i + (levelsDone[game][i] ? tr(' (ukończony)',' (completed)') : ''));
             b.addEventListener('click', function(){
               if (levelState[game] === i) return;
               levelState[game] = i;
@@ -1214,7 +1232,7 @@
         }
         var nm = document.createElement('span');
         nm.className = 'lvl-name';
-        nm.textContent = 'Poziom ' + levelState[game] + ' z 10 · ' + LEVEL_NAMES[levelState[game] - 1];
+        nm.textContent = tr('Poziom ','Level ') + levelState[game] + tr(' z 10 · ',' of 10 · ') + LEVEL_NAMES[levelState[game] - 1];
         cont.appendChild(nm); savePlay();
       }
       function completeLevel(game){
@@ -1314,7 +1332,7 @@
         if (!fsBtn) return;
         var on = !!(document.fullscreenElement || pseudoFs);
         fsBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
-        fsBtn.textContent = on ? '✕ Zamknij pełny ekran' : '⛶ Pełny ekran';
+        fsBtn.textContent = on ? tr('✕ Zamknij pełny ekran','✕ Exit full screen') : tr('⛶ Pełny ekran','⛶ Full screen');
         document.body.classList.toggle('pseudo-fs', pseudoFs);
       }
       if (fsBtn){
@@ -1623,13 +1641,14 @@
       cwSoundBtn.addEventListener('click', function(){
         cwSoundOn = !cwSoundOn;
         cwSoundBtn.setAttribute('aria-pressed', cwSoundOn ? 'true' : 'false');
-        cwSoundBtn.textContent = cwSoundOn ? '🔊 Dźwięk: włączony' : '🔇 Dźwięk: wyłączony';
+        cwSoundBtn.textContent = cwSoundOn ? tr('🔊 Dźwięk: włączony','🔊 Sound on') : tr('🔇 Dźwięk: wyłączony','🔇 Sound off');
         if (cwSoundOn) cwCorrectSound();
       });
 
       /* ----- budowa siatki ----- */
       var CW_NORM = { 'Ą': 'A', 'Ć': 'C', 'Ę': 'E', 'Ł': 'L', 'Ń': 'N', 'Ó': 'O', 'Ś': 'S', 'Ź': 'Z', 'Ż': 'Z' };
       function cwNormalize(ch){ return CW_NORM[ch] || ch; }
+      if(en) CW_LEVELS=window.playPacks.cw;
       var cwLayoutCache = {};
       function buildCrossword(level){
         if (!cwLayoutCache[level]) cwLayoutCache[level] = cwGenerateLayout(CW_LEVELS[level - 1]);
@@ -1681,7 +1700,7 @@
               inp.maxLength = 1;
               inp.autocomplete = 'off';
               inp.setAttribute('spellcheck', 'false');
-              inp.setAttribute('aria-label', 'Rząd ' + (r + 1) + ', kolumna ' + (c + 1) + (co.num ? ', początek hasła numer ' + co.num : ''));
+              inp.setAttribute('aria-label', tr('Rząd ','Row ') + (r + 1) + tr(', kolumna ',', column ') + (c + 1) + (co.num ? tr(', początek hasła numer ',', word ') + co.num : ''));
               co.input = inp;
               co.el = div;
               div.appendChild(inp);
@@ -1800,7 +1819,7 @@
           cwClueEls[wi].classList.toggle('active', parseInt(wi, 10) === cwActiveWord);
         });
         var w = CW_WORDS[cwActiveWord];
-        document.getElementById('cwDirLbl').textContent = (cwDir === 'A' ? 'Poziomo ' : 'Pionowo ') + w.n;
+        document.getElementById('cwDirLbl').textContent = (cwDir === 'A' ? tr('Poziomo ','Across ') : tr('Pionowo ','Down ')) + w.n;
         document.getElementById('cwClueTxt').textContent = w.clue;
         document.getElementById('cwDirA').setAttribute('aria-pressed', cwDir === 'A' ? 'true' : 'false');
         document.getElementById('cwDirD').setAttribute('aria-pressed', cwDir === 'D' ? 'true' : 'false');
@@ -1828,14 +1847,14 @@
       /* ----- logika gry ----- */
       function cwUpdateProgress(){
         var solvedCount = Object.keys(cwSolved).length;
-        document.getElementById('cwStep').textContent = 'Hasła: ' + solvedCount + ' z ' + CW_WORDS.length;
+        document.getElementById('cwStep').textContent = tr('Hasła: ','Words: ') + solvedCount + tr(' z ',' of ') + CW_WORDS.length;
         document.getElementById('cwBar').style.width = Math.round((solvedCount / CW_WORDS.length) * 100) + '%';
         var letters = 0;
         Object.keys(cwCellMap).forEach(function(k){
           var co = cwCellMap[k];
           if (co.input.value.toUpperCase() === co.letter) letters++;
         });
-        document.getElementById('cwLetters').textContent = 'Litery: ' + letters + ' / ' + cwTotalCells;
+        document.getElementById('cwLetters').textContent = tr('Litery: ','Letters: ') + letters + ' / ' + cwTotalCells;
       }
       function cwAfterEdit(co){
         [co.across, co.down].forEach(function(wi){ if (wi >= 0) cwEvalWord(wi); });
@@ -1857,7 +1876,7 @@
           });
           cwErrorSound();
           var w = CW_WORDS[wi];
-          showMsg(cwMsg, 'Hasło ' + w.n + ' (' + (w.dir === 'A' ? 'poziomo' : 'pionowo') + ') jest już całe wypełnione, ale któraś litera się nie zgadza. Zwróć uwagę na miejsca przecięć z innymi hasłami.', 'warn');
+          showMsg(cwMsg, en?'Check the letters in this answer.':'Hasło ' + w.n + ' (' + (w.dir === 'A' ? 'poziomo' : 'pionowo') + ') jest już całe wypełnione, ale któraś litera się nie zgadza. Zwróć uwagę na miejsca przecięć z innymi hasłami.', 'warn');
         }
       }
       function solveCwWord(wi, silent){
@@ -1883,7 +1902,7 @@
         cwFinished = true;
         var pts = addPoints('krzyzowka-L' + levelState.krzyzowka, CW_WORDS.length * 4);
         document.getElementById('cwDone').classList.add('show');
-        showMsg(cwMsg, 'Cała krzyżówka rozwiązana — wszystkie hasła poziome i pionowe są poprawne!' + (pts ? ' Zdobywasz ' + pts + ' pkt.' : ''), 'ok');
+        showMsg(cwMsg, en?'Crossword complete!':'Cała krzyżówka rozwiązana — wszystkie hasła poziome i pionowe są poprawne!' + (pts ? ' Zdobywasz ' + pts + ' pkt.' : ''), 'ok');
         completeLevel('krzyzowka');
         syncNextLevel('cwNextLevel', 'krzyzowka');
         cwFanfareSound();
@@ -1914,11 +1933,11 @@
           var co = cwCellMap[k];
           if (co.input.value.toUpperCase() === co.letter) letters++;
         });
-        showMsg(cwMsg, 'Rozwiązanych haseł: ' + Object.keys(cwSolved).length + ' z ' + CW_WORDS.length + ' (poprawnych liter: ' + letters + ' z ' + cwTotalCells + '). Czerwone kratki popraw i spróbuj ponownie.', 'warn');
+        showMsg(cwMsg, en?'Correct answers: '+Object.keys(cwSolved).length+' / '+CW_WORDS.length+'':'Rozwiązanych haseł: ' + Object.keys(cwSolved).length + tr(' z ',' of ') + CW_WORDS.length + ' (poprawnych liter: ' + letters + tr(' z ',' of ') + cwTotalCells + '). Czerwone kratki popraw i spróbuj ponownie.', 'warn');
       });
       document.getElementById('crossHint').addEventListener('click', function(){
         if (cwFinished) return;
-        if (cwHints >= 6){ showMsg(cwMsg, 'Wykorzystano już wszystkie sześć podpowiedzi literowych. Dasz radę dalej samodzielnie!', 'warn'); return; }
+        if (cwHints >= 6){ showMsg(cwMsg, en?'You have used all six letter hints.':'Wykorzystano już wszystkie sześć podpowiedzi literowych. Dasz radę dalej samodzielnie!', 'warn'); return; }
         var pool = cwWordCells[cwActiveWord].filter(function(co){ return !co.locked && co.input.value.toUpperCase() !== co.letter; });
         if (!pool.length){
           Object.keys(cwCellMap).forEach(function(k){
@@ -1938,17 +1957,17 @@
         if (wiA >= 0) selectCwWord(wiA, co.r + ',' + co.c, false);
         cwAfterEdit(co);
         if (wiD >= 0 && wiD !== wiA) cwEvalWord(wiD);
-        showMsg(cwMsg, 'Odkryto jedną literę (podpowiedź ' + cwHints + ' z 6).', 'warn');
+        showMsg(cwMsg, en?'One letter revealed.':'Odkryto jedną literę (podpowiedź ' + cwHints + ' z 6).', 'warn');
       });
       document.getElementById('crossHintWord').addEventListener('click', function(){
         if (cwFinished) return;
-        if (cwSolved[cwActiveWord]){ showMsg(cwMsg, 'To hasło jest już rozwiązane. Wybierz inne z listy definicji.', 'warn'); return; }
+        if (cwSolved[cwActiveWord]){ showMsg(cwMsg, en?'Already solved. Select another clue.':'To hasło jest już rozwiązane. Wybierz inne z listy definicji.', 'warn'); return; }
         cwWordCells[cwActiveWord].forEach(function(co){
           co.input.value = co.letter;
           if (!co.locked){ co.el.classList.add('hinted-cell'); }
         });
         solveCwWord(cwActiveWord, false);
-        if (!cwFinished) showMsg(cwMsg, 'Odkryto całe hasło ' + CW_WORDS[cwActiveWord].n + '. Pozostałe hasła spróbuj rozwiązać samodzielnie.', 'warn');
+        if (!cwFinished) showMsg(cwMsg, en?'Answer revealed.':'Odkryto całe hasło ' + CW_WORDS[cwActiveWord].n + '. Pozostałe hasła spróbuj rozwiązać samodzielnie.', 'warn');
       });
       document.getElementById('crossReset').addEventListener('click', function(){
         buildCrossword(levelState.krzyzowka);
@@ -1964,9 +1983,9 @@
         function render(){
           var it = items[idx];
           tries = 0;
-          if (els.step) els.step.textContent = cfg.stepLabel + ' ' + (idx + 1) + ' z ' + items.length;
+          if (els.step) els.step.textContent = cfg.stepLabel + ' ' + (idx + 1) + tr(' z ',' of ') + items.length;
           if (els.bar) els.bar.style.width = Math.round((idx / items.length) * 100) + '%';
-          if (els.score) els.score.textContent = score + ' pkt';
+          if (els.score) els.score.textContent = score + tr(' pkt',' pts');
           if (els.symbols){ els.symbols.textContent = it.symbols || ''; els.symbols.classList.remove('pop'); void els.symbols.offsetWidth; els.symbols.classList.add('pop'); }
           if (els.question) els.question.textContent = it.q || '';
           els.explain.className = 'explain';
@@ -1992,15 +2011,15 @@
               score += 10;
               addPoints(cfg.key + '-' + idx, 10);
             }
-            if (els.score) els.score.textContent = score + ' pkt';
-            els.explain.innerHTML = '<b>Dobrze!</b> ' + it.explain + ' <span class="ref">' + it.ref + '</span>';
+            if (els.score) els.score.textContent = score + tr(' pkt',' pts');
+            els.explain.innerHTML = tr('<b>Dobrze!</b> ','<b>Correct!</b> ') + it.explain + ' <span class="ref">' + it.ref + '</span>';
             els.explain.classList.add('show');
-            els.next.textContent = (idx === items.length - 1) ? 'Zobacz wynik 🏁' : cfg.nextLabel;
+            els.next.textContent = (idx === items.length - 1) ? tr('Zobacz wynik 🏁','See result 🏁') : cfg.nextLabel;
             els.next.style.display = 'inline-flex';
           } else {
             btn.classList.add('wrong');
             btn.disabled = true;
-            els.explain.innerHTML = '<b>Niezupełnie.</b> Spróbuj jeszcze raz — punkty zdobędziesz tylko za odpowiedź za pierwszym podejściem.';
+            els.explain.innerHTML = en ? 'Try again. Only the first answer earns points.' : '<b>Niezupełnie.</b> Spróbuj jeszcze raz — punkty zdobędziesz tylko za odpowiedź za pierwszym podejściem.';
             els.explain.classList.add('show');
           }
         }
@@ -2122,8 +2141,9 @@
           return { symbols: x.s, options: x.o, correct: x.c, explain: x.e, ref: x.r };
         });
       }
+      if(en) REBUSY_LEVELS=window.playPacks.rebus;
       var rebusyGame = makeStageGame({
-        key: 'rebusy-L1', stepLabel: 'Rebus', nextLabel: 'Następny rebus →',
+        key: 'rebusy-L1', stepLabel: tr('Rebus','Puzzle'), nextLabel: tr('Następny rebus →','Next puzzle →'),
         items: rebusyItems(1),
         els: {
           step: document.getElementById('rebusStep'), bar: document.getElementById('rebusBar'), score: document.getElementById('rebusScore'),
@@ -2133,12 +2153,13 @@
           restart: document.getElementById('rebusRestart')
         },
         onFinish: function(score, els){
-          document.getElementById('rebusFinalScore').textContent = score + ' / 30 pkt';
+          document.getElementById('rebusFinalScore').textContent = score + tr(' / 30 pkt',' / 30 pts');
           document.getElementById('rebusFinalText').textContent =
             score === 30 ? 'Komplet! Rozpoznałeś wszystkie historie za pierwszym podejściem.' :
             score >= 20 ? 'Świetna znajomość historii biblijnych. Pozostałe warto przeczytać jeszcze raz w domu.' :
             'Dobry początek! Te historie znajdziesz w Biblii — odnośniki były przy każdym rebusie.';
-          els.final.querySelector('.score-big').textContent = score + ' / 30 pkt';
+          els.final.querySelector('.score-big').textContent = score + tr(' / 30 pkt',' / 30 pts');
+          if(en)document.getElementById('rebusFinalText').textContent='You finished the set. Try the next level!';
           completeLevel('rebusy');
           syncNextLevel('rebusNextLevel', 'rebusy');
         }
@@ -2270,8 +2291,9 @@
             explain: 'Mateusz układa rodowód w trzy serie po czternaście pokoleń — razem czterdzieści dwa pokolenia.', ref: 'Ewangelia według Mateusza 1,17' }
         ]
       ];
+      if(en) QUIZ_LEVELS=window.playQuizEN;
       var quizGame = makeStageGame({
-        key: 'quiz-L1', stepLabel: 'Pytanie', nextLabel: 'Następne pytanie →',
+        key: 'quiz-L1', stepLabel: tr('Pytanie','Question'), nextLabel: tr('Następne pytanie →','Next question →'),
         items: QUIZ_LEVELS[0],
         els: {
           step: document.getElementById('quizStep'), bar: document.getElementById('quizBar'), score: document.getElementById('quizScore'),
@@ -2288,6 +2310,11 @@
           else if (score >= 40){ title.textContent = 'Bardzo dobry wynik!'; text.textContent = 'Kilka pytań umknęło — wyjaśnienia przy pytaniach wskażą Ci, gdzie zajrzeć w Biblii.'; }
           else if (score >= 25){ title.textContent = 'Dobra robota!'; text.textContent = 'Podstawa jest solidna. Zagraj jeszcze raz — odpowiedzi ułożą się w innej kolejności.'; }
           else { title.textContent = 'To dopiero początek drogi'; text.textContent = 'Każde pytanie miało wyjaśnienie z odnośnikiem. Przeczytaj te fragmenty i wróć po lepszy wynik.'; }
+          if(en){
+            document.getElementById('quizFinalScore').textContent=score+' / 50 pts';
+            title.textContent=score===50?'Perfect score!':'Level complete!';
+            text.textContent='Try another level or play again with your family.';
+          }
           completeLevel('quiz');
           syncNextLevel('quizNextLevel', 'quiz');
         }
@@ -2309,6 +2336,7 @@
         { words: ['Przyjdźcie', 'do', 'Mnie', 'wszyscy,', 'którzy', 'jesteście', 'spracowani', 'i', 'obciążeni,', 'a', 'Ja', 'wam', 'dam', 'ukojenie.'], ref: 'Ewangelia według Mateusza 11,28' },
         { words: ['Albowiem', 'tak', 'Bóg', 'umiłował', 'świat,', 'że', 'Syna', 'swego', 'jednorodzonego', 'dał,', 'aby', 'każdy,', 'kto', 'w', 'Niego', 'wierzy,', 'nie', 'zginął.'], ref: 'Ewangelia według Jana 3,16' }
       ];
+      if(en) VERSES=window.playPacks.verses;
       var vIdx = 0, vScore = 0, vMistakes = 0, vDone = false;
       var verseTarget = document.getElementById('verseTarget');
       var verseTiles = document.getElementById('verseTiles');
@@ -2320,9 +2348,9 @@
         vMistakes = 0; vDone = false; picked = [];
         verseTarget.innerHTML = ''; verseTiles.innerHTML = '';
         verseMsg.className = 'msg'; verseRef.className = 'verse-ref'; verseNext.style.display = 'none';
-        document.getElementById('verseStep').textContent = 'Poziom ' + (vIdx + 1) + ' z ' + VERSES.length + ' · werset z ' + VERSES[vIdx].words.length + ' słów';
+        document.getElementById('verseStep').textContent = tr('Poziom ','Level ') + (vIdx + 1) + tr(' z ',' of ') + VERSES.length + tr(' · werset z ',' · ') + VERSES[vIdx].words.length + tr(' słów',' words');
         document.getElementById('verseBar').style.width = Math.round((vIdx / VERSES.length) * 100) + '%';
-        document.getElementById('verseScore').textContent = vScore + ' pkt';
+        document.getElementById('verseScore').textContent = vScore + tr(' pkt',' pts');
         document.getElementById('verseCheck').style.display = 'inline-flex';
         var order = shuffle(VERSES[vIdx].words.map(function(w, i){ return { w: w, i: i }; }));
         // unikaj ułożenia od razu poprawnego
@@ -2348,7 +2376,7 @@
       }
       document.getElementById('verseCheck').addEventListener('click', function(){
         if (picked.length < VERSES[vIdx].words.length){
-          showMsg(verseMsg, 'Ułóż najpierw wszystkie słowa wersetu.', 'warn');
+          showMsg(verseMsg, en?'Use every word before checking.':'Ułóż najpierw wszystkie słowa wersetu.', 'warn');
           return;
         }
         var ok = picked.every(function(b, k){ return parseInt(b.getAttribute('data-idx'), 10) === k; });
@@ -2360,17 +2388,17 @@
             var vPts = VERSES[vIdx].words.length + 10;
             vScore += vPts;
             addPoints('werset-L' + (vIdx + 1), vPts);
-            document.getElementById('verseScore').textContent = vScore + ' pkt';
-            showMsg(verseMsg, 'Dokładnie tak brzmi ten werset! +' + vPts + ' pkt.', 'ok');
+            document.getElementById('verseScore').textContent = vScore + tr(' pkt',' pts');
+            showMsg(verseMsg, en?'Correct order!':'Dokładnie tak brzmi ten werset! +' + vPts + ' pkt.', 'ok');
           } else {
-            showMsg(verseMsg, 'Werset ułożony poprawnie. Punktów nie ma, bo wcześniej były pomyłki — ale słowo zostaje w pamięci!', 'ok');
+            showMsg(verseMsg, en?'Correct! No points after a second attempt.':'Werset ułożony poprawnie. Punktów nie ma, bo wcześniej były pomyłki — ale słowo zostaje w pamięci!', 'ok');
           }
           document.getElementById('verseCheck').style.display = 'none';
-          verseNext.textContent = 'Zobacz podsumowanie 🏁';
+          verseNext.textContent = tr('Zobacz podsumowanie 🏁','See result 🏁');
           verseNext.style.display = 'inline-flex';
         } else {
           vMistakes++;
-          showMsg(verseMsg, 'Kolejność jeszcze nie ta. Dotknij słowa w górnym polu, aby je cofnąć, i spróbuj inaczej.', 'bad');
+          showMsg(verseMsg, en?'Try another order. Tap a word to return it.':'Kolejność jeszcze nie ta. Dotknij słowa w górnym polu, aby je cofnąć, i spróbuj inaczej.', 'bad');
         }
       });
       document.getElementById('verseReset').addEventListener('click', function(){ if (!vDone) renderVerseKeep(); });
@@ -2386,7 +2414,7 @@
         document.getElementById('verseBar').style.width = '100%';
         document.querySelector('#view-werset .stage').style.display = 'none';
         document.getElementById('verseFinal').style.display = 'block';
-        document.querySelector('#verseFinal .score-big').textContent = '+' + vScore + ' pkt';
+        document.querySelector('#verseFinal .score-big').textContent = '+' + vScore + tr(' pkt',' pts');
         completeLevel('werset');
         syncNextLevel('verseNextLevel', 'werset');
         celebrate();
@@ -2412,6 +2440,7 @@
         { icon: '🏺', cap: 'Dzban' }, { icon: '🎺', cap: 'Trąba' }, { icon: '💧', cap: 'Woda' }
       ];
       // Dziesięć poziomów memory: liczba par rośnie od 4 (dla najmłodszych) do 18 (mistrzowie).
+      if(en) 'Fish|Dove|Anchor|Crown|Bread|Star|Fire|Olive branch|Cross|Bible|Candle|Grapes|Wheat|Sheep|Lion|Jar|Trumpet|Water'.split('|').forEach((caption,i)=>SYMBOLS[i].cap=caption);
       var MEM_LEVEL_PAIRS = [4, 5, 6, 7, 8, 10, 12, 14, 16, 18];
       var memPairsTotal = 4;
       var memGrid = document.getElementById('memoryGrid');
@@ -2434,7 +2463,7 @@
         deck.forEach(function(card){
           var b = document.createElement('button');
           b.type = 'button'; b.className = 'mcard';
-          b.setAttribute('aria-label', 'Zakryta karta memory');
+          b.setAttribute('aria-label', tr('Zakryta karta memory','Face-down card'));
           b.innerHTML = '<span class="flip"><span class="face front"><span class="back">CC</span></span><span class="face backface"><span class="ic">' + card.icon + '</span><span class="cap">' + card.cap + '</span></span></span>';
           b.addEventListener('click', function(){ flipCard(b, card); });
           memGrid.appendChild(b);
@@ -2462,7 +2491,7 @@
             var bonus = memMoves <= Math.ceil(memPairsTotal * 1.8) ? 10 : (memMoves <= Math.ceil(memPairsTotal * 2.6) ? 5 : 0);
             var pts = memPairsTotal * 2 + bonus;
             var got = addPoints('memory-L' + levelState.memory, pts);
-            showMsg(memMsg, 'Wszystkie pary znalezione w ' + memMoves + ' ruchach (czas ' + memTimeFmt(memSeconds) + ')!' + (got ? ' Zdobywasz ' + got + ' pkt.' : ' Punkty za ten poziom już były doliczone w tej wizycie.'), 'ok');
+            showMsg(memMsg, en ? 'All pairs found! Moves: '+memMoves+' · '+memTimeFmt(memSeconds)+' · +'+got+' pts' : 'Wszystkie pary znalezione w ' + memMoves + ' ruchach (czas ' + memTimeFmt(memSeconds) + ')!' + (got ? ' Zdobywasz ' + got + ' pkt.' : ' Punkty za ten poziom już były doliczone w tej wizycie.'), 'ok');
             completeLevel('memory');
             syncNextLevel('memNextLevel', 'memory');
             celebrate();
@@ -2474,7 +2503,7 @@
           setTimeout(function(){
             [first.btn, btn].forEach(function(x){
               x.classList.remove('open');
-              x.setAttribute('aria-label', 'Zakryta karta memory');
+              x.setAttribute('aria-label', tr('Zakryta karta memory','Face-down card'));
             });
             memLock = false;
           }, 750);
@@ -2550,6 +2579,7 @@
         ]
       ];
       var oddWrap = document.getElementById('oddWrap');
+      if(en) ODD_LEVELS=window.playPacks.odd;
       function buildOddLevel(lv){
         oddWrap.innerHTML = '';
         document.getElementById('oddNextLevel').style.display = 'none';
@@ -2560,7 +2590,7 @@
           stage.className = 'stage';
           var title = document.createElement('p');
           title.className = 'q';
-          title.textContent = 'Zestaw ' + (si + 1) + '. Które pojęcie nie pasuje do pozostałych?';
+          title.textContent = tr('Zestaw ','Set ') + (si + 1) + tr('. Które pojęcie nie pasuje do pozostałych?','. Which item does not belong?');
           stage.appendChild(title);
           var opts = document.createElement('div');
           opts.className = 'options';
@@ -2579,7 +2609,7 @@
                 b.classList.add('correct');
                 opts.querySelectorAll('button').forEach(function(x){ x.disabled = true; });
                 if (tries === 1) addPoints('niepasuje-L' + lv + '-' + si, 10);
-                ex.innerHTML = '<b>Dobrze!</b> ' + set.explain + (tries === 1 ? ' <b>+10 pkt</b>' : '');
+                ex.innerHTML = tr('<b>Dobrze!</b> ','<b>Correct!</b> ') + set.explain + (tries === 1 ? tr(' <b>+10 pkt</b>',' <b>+10 pts</b>') : '');
                 ex.classList.add('show');
                 solvedSets++;
                 if (solvedSets === sets.length){
@@ -2590,7 +2620,7 @@
               } else {
                 b.classList.add('wrong');
                 b.disabled = true;
-                ex.innerHTML = '<b>To pojęcie pasuje do reszty.</b> Szukaj dalej — zostało mniej opcji.';
+                ex.innerHTML = tr('<b>To pojęcie pasuje do reszty.</b> Szukaj dalej — zostało mniej opcji.','That one belongs. Try another option.');
                 ex.classList.add('show');
               }
             });
@@ -2678,6 +2708,7 @@
           { w: 'Józef Barsaba', k: 'Postać' }
         ]
       ];
+      if(en) KAL_POOLS=window.playPacks.charades;
       var kalDeck = [], kalIdx = 0, kalScore = 0, kalResults = [];
       var kalTimer = null, kalEndAt = 0, kalLeft = 0, kalLastBeep = -1, kalBusy = false;
       var kalStage = document.getElementById('kalStage');
@@ -2707,7 +2738,7 @@
       kalSoundBtn.addEventListener('click', function(){
         kalSoundOn = !kalSoundOn;
         kalSoundBtn.setAttribute('aria-pressed', kalSoundOn ? 'true' : 'false');
-        kalSoundBtn.textContent = kalSoundOn ? '🔊 Dźwięk: włączony' : '🔇 Dźwięk: wyłączony';
+        kalSoundBtn.textContent = kalSoundOn ? tr('🔊 Dźwięk: włączony','🔊 Sound on') : tr('🔇 Dźwięk: wyłączony','🔇 Sound off');
         if (kalSoundOn){ kalTone(659, 0.09, 0); kalTone(880, 0.14, 0.09); }
       });
       function kalCfg(){ return KAL_CONFIG[levelState.kalambury - 1]; }
@@ -2716,9 +2747,9 @@
         var cfg = kalCfg();
         var guessed = 0;
         kalResults.forEach(function(r){ if (r.ok) guessed++; });
-        document.getElementById('kalStep').textContent = 'Odgadnięte: ' + guessed + ' / ' + cfg.cards;
+        document.getElementById('kalStep').textContent = tr('Odgadnięte: ','Guessed: ') + guessed + ' / ' + cfg.cards;
         document.getElementById('kalBar').style.width = Math.round((kalResults.length / cfg.cards) * 100) + '%';
-        document.getElementById('kalScore').textContent = kalScore + ' pkt';
+        document.getElementById('kalScore').textContent = kalScore + tr(' pkt',' pts');
       }
       function kalShowIntro(){
         kalStopTimer();
@@ -2728,7 +2759,7 @@
         kalCard.style.display = 'none';
         kalFinal.style.display = 'none';
         var cfg = kalCfg();
-        document.getElementById('kalIntroInfo').textContent = cfg.cards + ' haseł, na każde ' + cfg.time + ' sekund.';
+        document.getElementById('kalIntroInfo').textContent = cfg.cards + tr(' haseł, na każde ',' cards, each with ') + cfg.time + tr(' sekund.',' seconds.');
         kalUpdateHud();
       }
       function kalStartRound(){
@@ -2782,11 +2813,11 @@
         if (ok){
           var pts = 10 + (kalLeft > cfg.time / 2 ? 5 : 0);
           kalScore += pts;
-          kalResults.push({ w: item.w, ok: true, label: '+' + pts + ' pkt' });
+          kalResults.push({ w: item.w, ok: true, label: '+' + pts + tr(' pkt',' pts') });
           kalWordEl.classList.add('good');
           kalTone(659, 0.09, 0); kalTone(880, 0.16, 0.09);
         } else {
-          kalResults.push({ w: item.w, ok: false, label: timeout ? 'czas minął' : 'pominięte' });
+          kalResults.push({ w: item.w, ok: false, label: timeout ? tr('czas minął','time up') : tr('pominięte','skipped') });
           kalWordEl.classList.add('missed');
           kalCard.classList.remove('shake'); void kalCard.offsetWidth; kalCard.classList.add('shake');
           kalTone(185, 0.15, 0);
@@ -2805,13 +2836,14 @@
         var need = Math.ceil(cfg.cards / 2);
         var passed = guessed >= need;
         var got = addPoints('kalambury-L' + levelState.kalambury, kalScore);
-        document.getElementById('kalFinalScore').textContent = kalScore + ' pkt';
-        document.getElementById('kalFinalTitle').textContent = passed ? 'Poziom zaliczony! 🎉' : 'Tym razem poziom niezaliczony';
+        document.getElementById('kalFinalScore').textContent = kalScore + tr(' pkt',' pts');
+        document.getElementById('kalFinalTitle').textContent = passed ? tr('Poziom zaliczony! 🎉','Level complete! 🎉') : tr('Tym razem poziom niezaliczony','Try this level again');
         document.getElementById('kalFinalText').textContent =
-          'Odgadnięte hasła: ' + guessed + ' z ' + cfg.cards + '. ' +
+          'Odgadnięte hasła: ' + guessed + tr(' z ',' of ') + cfg.cards + '. ' +
           (passed ? 'Świetna zabawa — możecie przejść poziom wyżej albo zagrać jeszcze raz po lepszy wynik.'
                   : 'Do zaliczenia potrzeba co najmniej ' + need + ' odgadniętych haseł. Spróbujcie jeszcze raz — hasła wylosują się inaczej.') +
           (got ? '' : ' Punkty za ten poziom były już doliczone w tej wizycie.');
+        if(en)document.getElementById('kalFinalText').textContent='Guessed: '+guessed+' / '+cfg.cards+' · Required: '+need;
         var res = document.getElementById('kalResults');
         res.innerHTML = '';
         kalResults.forEach(function(r){
@@ -2843,7 +2875,7 @@
       kalShowIntro();
 
       /* ================= udostępniamTO — POLECANIE KAŻDEJ GRY ================= */
-      var SHARE_BASE = 'https://polskieradio.cc/rozrywka/';
+      var SHARE_BASE = 'https://polskieradio.cc/rozrywka/'+(en?'?lang=en':'');
       var SHARE_GAMES = {
         krzyzowka: { name: 'Krzyżówka biblijna', desc: 'Klasyczna krzyżówka z hasłami w pionie i w poziomie.' },
         rebusy: { name: 'Rebusy obrazkowe', desc: 'Historie biblijne zapisane obrazkami — zgadniesz wszystkie?' },
@@ -2939,6 +2971,18 @@
         }
       }
       function makeShareBtn(id, small){
+        if(en){
+          const button=document.createElement('button');
+          button.type='button';button.className='share-btn';button.textContent='Share';
+          button.onclick=async()=>{
+            const url=shareUrl(id);
+            try{
+              if(navigator.share)await navigator.share({url});
+              else{await navigator.clipboard.writeText(url);button.textContent='Link copied'}
+            }catch(e){if(e.name!=='AbortError')window.prompt('Copy the link',url)}
+          };
+          return button;
+        }
         var b = document.createElement('button');
         b.type = 'button';
         b.className = 'share-btn' + (small ? ' small' : '');
@@ -2979,7 +3023,7 @@ const shelf=document.querySelector('.menu');
 const resume=document.querySelector('#resumeGame');
 const today=games[(Math.floor((Date.now()-new Date().getTimezoneOffset()*60000)/86400000))%games.length];
 const titleFor=g=>document.querySelector('#view-'+g+' h2').textContent;
-document.querySelector('#today').textContent=titleFor(today)+' · 10 poziomów';
+document.querySelector('#today').textContent=titleFor(today)+tr(' · 10 poziomów',' · 10 levels');
 document.querySelector('#playNow').onclick=()=>go(today);
 document.querySelectorAll('[data-slide]').forEach(btn=>btn.onclick=()=>{
   const step=shelf.firstElementChild.offsetWidth+16;
@@ -2991,13 +3035,18 @@ function renderProgress(){
   const counts=games.map(g=>Object.keys(levelsDone[g]).length);
   const completed=counts.reduce((sum,n)=>sum+n,0);
   const started=counts.filter(Boolean).length;
-  const achievements=[
+  const achievements=en?[
+    ['First step','Complete one level',completed>=1],
+    ['Explorer','Complete a level in each of the 7 games',started===7],
+    ['Game master','Finish all 10 levels in one game',counts.includes(10)],
+    ['CC PLAY champion','Complete all 70 levels',completed===70]
+  ]:[
     ['Pierwszy krok','Ukończ jeden poziom',completed>=1],
     ['Odkrywca','Ukończ poziom w każdej z 7 gier',started===7],
     ['Mistrz gry','Ukończ 10 poziomów jednej gry',counts.includes(10)],
     ['Mistrz CC PLAY','Ukończ wszystkie 70 poziomów',completed===70]
   ];
-  document.getElementById('progressCount').textContent='Ukończone poziomy: '+completed+' z 70';
+  document.getElementById('progressCount').textContent=tr('Ukończone poziomy: ','Levels completed: ')+completed+tr(' z 70',' of 70');
   document.getElementById('journey').value=completed;
   const badges=document.getElementById('badges');
   badges.replaceChildren();
@@ -3006,30 +3055,30 @@ function renderProgress(){
     const label=document.createElement('strong');
     label.textContent=(earned?'★ ':'☆ ')+name;
     row.classList.toggle('earned',earned);
-    row.append(label,earned?'Zdobyto · '+goal:goal);
+    row.append(label,earned?tr('Zdobyto · ','Earned · ')+goal:goal);
     badges.append(row);
   }
   document.getElementById('shareResult').hidden=!completed;
   document.getElementById('resultStatus').textContent='';
 }
 document.getElementById('shareResult').onclick=async()=>{
-  const text='Gramy w CC PLAY! '+document.getElementById('progressCount').textContent+'. Dołącz do zabawy!';
-  const url='https://polskieradio.cc/rozrywka/';
+  const text=en?'Join me in CC PLAY! '+document.getElementById('progressCount').textContent:'Gramy w CC PLAY! '+document.getElementById('progressCount').textContent+'. Dołącz do zabawy!';
+  const url=SHARE_BASE;
   const output=document.getElementById('resultStatus');
   try{
     if(navigator.share){await navigator.share({text,url});return}
     await navigator.clipboard.writeText(text+' '+url);
-    output.textContent='Skopiowano wynik i link do gier.';
+    output.textContent=tr('Skopiowano wynik i link do gier.','Result and link copied.');
   }catch(error){if(error.name!=='AbortError')output.textContent=text+' '+url}
 };
-const saveKey='ccplay.v1';
+
 function savePlay(){
   try{localStorage.setItem(saveKey,JSON.stringify({lastGame,levelState,levelsDone,totalScore,awarded}))}
-  catch{document.querySelector('#storageNote').textContent='Zapis niedostępny. Punkty pozostaną tylko do zamknięcia strony.'}
+  catch{document.querySelector('#storageNote').textContent=tr('Zapis niedostępny. Punkty pozostaną tylko do zamknięcia strony.','Storage unavailable. Progress lasts until you leave the page.')}
 }
 function updateResume(){
   resume.hidden=!lastGame;
-  if(lastGame)resume.textContent='Wróć do gry · '+titleFor(lastGame)+' · '+levelState[lastGame];
+  if(lastGame)resume.textContent=tr('Wróć do gry · ','Resume · ')+titleFor(lastGame)+' · '+levelState[lastGame];
 }
 try{
   const d=JSON.parse(localStorage.getItem(saveKey)||'{}');
@@ -3052,9 +3101,9 @@ updateResume();
 resume.onclick=()=>go(lastGame);
 document.querySelectorAll('.game-head').forEach(head=>{
   const details=document.createElement('details');
-  details.innerHTML='<summary>Zasady i udostępnianie</summary>';
+  details.innerHTML=en?'<summary>How to play</summary>':'<summary>Zasady i udostępnianie</summary>';
   details.append(...head.querySelectorAll(':scope > p,:scope > figure,:scope > .share-row'));
-  head.append(details);
+  head.append(details);if(en)details.append(makeShareBtn(head.parentElement.id.slice(5),false));
 });
 function openFromHash(){
         var h = (window.location.hash || '').replace('#', '');

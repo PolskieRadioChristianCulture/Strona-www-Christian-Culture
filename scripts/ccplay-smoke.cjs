@@ -3,7 +3,7 @@ const {chromium}=require('playwright');
 for(const width of [360,1440,390]){
 let p=await b.newPage({viewport:{width,height:width===360?640:850}});
 p.on('pageerror',e=>{throw e});
-await p.route('**/*',r=>{let u=new URL(r.request().url());return u.pathname==='/rozrywka/'||u.pathname==='/rozrywka/play.css'?r.fulfill({path:'rozrywka/'+(u.pathname.endsWith('/')?'index.html':'play.css')}):r.abort()});
+await p.route('**/*',r=>{let u=new URL(r.request().url());return u.pathname==='/rozrywka/'||['play.css','account.js','english.js','packs-en.js','quiz-en.js'].includes(u.pathname.split('/').pop())?r.fulfill({path:'rozrywka/'+(u.pathname.endsWith('/')?'index.html':u.pathname.split('/').pop())}):r.abort()});
 p.setDefaultTimeout(15000);
 await p.goto('https://localhost/rozrywka/');await p.waitForTimeout(500);
 const snap=async n=>p.screenshot({path:require('node:os').tmpdir()+'/play'+width+n+'.jpg'});

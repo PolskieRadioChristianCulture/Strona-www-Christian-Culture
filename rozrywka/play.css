@@ -85,3 +85,10 @@ body.game-mode .lvl-picker{display:grid;grid-template-columns:repeat(5,1fr)}
 .play-progress .earned{background:var(--green-soft);color:var(--green)}
 #shareResult[hidden]{display:none}
 #resultStatus{display:block;margin-top:8px}
+
+.play-tools,#playAccount{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.play-tools{justify-content:center;padding:0 12px}
+.play-tools a,#playAccount button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:transparent;color:var(--ink);font:700 14px Arial;border:none;text-decoration:none;cursor:pointer}
+#playAccount output{font-size:.85rem;max-width:38ch}
+#playAccount output:empty{display:none}
+html[lang=en] .hero h1{overflow-wrap:anywhere}
