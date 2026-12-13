@@ -1,0 +1,76 @@
+body .appbar{display:flex;align-items:center;flex-wrap:nowrap;gap:12px;padding:10px max(16px,calc((100% - 1220px)/2));background:var(--bg)}
+.appbar a.brand{font:950 23px/1 Arial,sans-serif;letter-spacing:-1px;text-decoration:none;color:var(--ink)}
+.brand i{display:inline-grid;place-items:center;width:34px;height:34px;background:#ff7a00;border-radius:12px;color:white;font:18px Arial;vertical-align:middle;margin-right:8px}
+.appbar .score{margin-left:auto}
+.appbar .theme-switch{margin:0;padding:0}
+.theme-switch button{min-width:44px;min-height:44px}
+body nav.games{position:static;display:flex;justify-content:center;flex-wrap:nowrap;overflow-x:auto;padding:6px 12px;gap:4px;scrollbar-width:thin}
+nav.games button{flex:none;min-height:44px}
+body:not(.game-mode) main{max-width:1260px;width:100%;padding:0 20px}
+#view-home .hero{padding:0;margin:18px 0;display:block}
+.hero:after,.hero:before,.game-head h2:after,.float-glyph{display:none!important}
+#view-home .hero-media{width:100%;margin:0;height:auto;border-radius:30px;background:#172031}
+.hero-media>img{position:absolute;inset:0}
+#view-home .hero-media:after{background:linear-gradient(90deg,#0c172d 0%,#101d35ed 24%,#13203e94 45%,transparent 75%)}
+#view-home .hero-overlay{position:relative;inset:auto;max-width:100%;padding:clamp(30px,4vw,64px);align-items:flex-start;text-align:left}
+#view-home h1{color:white;font:800 clamp(42px,5vw,76px)/1.01 'Public Sans',Arial,sans-serif;letter-spacing:-.055em;margin:19px 0}
+#view-home h1 span{background:none;color:#ffd69e;-webkit-text-fill-color:currentColor;animation:none}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.16em;color:#ffdcad;text-transform:uppercase}
+#today{color:white;font-size:17px;font-weight:600;margin-bottom:24px}
+.play-actions,.shelf{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.play-actions button,.shelf button{border:0;border-radius:50px;min-height:48px;min-width:48px;background:var(--panel2);color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+.play-actions button{padding:0 22px}
+#playNow{background:#ff7a00;color:white;text-shadow:0 1px 3px #884000}
+#playNow:hover{background:#ff8c33}#playNow:active{background:#e66a00}
+.shelf{margin-top:30px;gap:6px}
+.shelf h2{margin:0 auto 0 0;font:800 clamp(22px,3vw,32px) 'Public Sans',Arial;letter-spacing:-.04em}
+.shelf button{font-size:22px}
+#view-home .menu{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin:0;padding:16px 0;scrollbar-width:thin}
+.menu>*{flex:0 0 clamp(235px,23vw,293px);scroll-snap-align:start;min-width:0}
+.menu .menu-item .body{padding:14px;flex-wrap:wrap;gap:6px}
+.menu-item .body .txt span,.menu-item .num{display:none!important}
+.menu .menu-item .body .meta{width:100%;text-align:left;order:3}
+.game-head details{width:100%}
+.game-head summary{cursor:pointer;line-height:44px;font-weight:700}
+body.game-mode .game-head{padding:4px 0}
+body.game-mode .game-head h2{font:bold 26px 'Public Sans',Arial;margin:0}
+.game-head button.back{min-height:44px;padding:0}
+body.game-mode .lvl-picker{margin:0;gap:4px}
+.lvl-picker .lvl-btn{width:44px;height:44px}
+.lvl-picker .lvl-lbl{display:none}
+@media(max-width:950px){body nav.games{justify-content:flex-start}}
+@media(max-width:700px){
+body .appbar{padding:6px 10px;gap:5px}
+.appbar a.brand{font-size:18px}.brand i{width:26px;height:26px;font-size:13px;margin-right:4px}
+.appbar .score{font-size:13px;padding:5px}.appbar .theme-switch .t-lbl,.appbar .fs-btn{display:none}
+body:not(.game-mode) main{padding:0 12px}
+#view-home .hero{margin:10px 0}
+#view-home .hero-media{border-radius:22px}
+#view-home .hero-media img{object-position:77% center}
+#view-home .hero-media:after{background:linear-gradient(0deg,#0c172d 3%,#101d35e6 32%,#101d3544 70%,transparent)}
+#view-home .hero-overlay{padding:145px 18px 20px}
+#view-home h1{font-size:clamp(30px,9vw,44px);margin:10px 0}
+#today{font-size:15px;margin-bottom:14px}
+.play-actions button{padding:0 14px;font-size:14px}
+.shelf{margin-top:16px}.shelf button{min-width:44px}
+body.game-mode nav.games{display:none}
+body.game-mode .lvl-picker{display:grid;grid-template-columns:repeat(5,1fr)}
+.lvl-picker .lvl-btn{width:100%}.lvl-name{grid-column:1/-1}
+}
+@media(max-height:700px) and (max-width:700px){#view-home .hero-overlay{padding-top:90px}}
+@media(prefers-reduced-motion:reduce){.menu,.menu *{scroll-behavior:auto!important;transition:none!important}}
+.game-head details{order:5}
+@media(min-width:701px){#view-home h1{font-size:clamp(34px,4.35vw,64px)}}
+@media(max-width:700px){
+ #view-home .hero-media img{height:235px;object-position:85% 40%}
+ #view-home .hero-media:after{background:linear-gradient(to bottom,transparent 70px,#0c172d99 140px,#0c172d 226px)}
+ #view-home .hero-overlay{padding-top:164px}
+ #view-home .kicker{position:absolute;top:12px;left:12px;background:#0c172de6;border-radius:20px;padding:8px 12px;font-size:10px}
+ .game-head details:not([open]) summary{font-size:14px}
+ .play-actions button{min-height:44px}
+}
+@media(max-width:700px) and (max-height:700px){
+ #view-home .hero-overlay{padding-top:136px}
+ #view-home .hero-media img{height:190px}
+ #view-home .hero-media:after{background:linear-gradient(to bottom,transparent 65px,#0c172dbb 138px,#0c172d 190px)}
+}
