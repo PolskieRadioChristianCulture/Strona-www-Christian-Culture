@@ -2,7 +2,7 @@
  * these checks improve UX and are NOT an authorization boundary.
  * Inject the host's existing Firebase SDK/Auth/Firestore; never initialize a second app.
  */
-export const FAMILY_LIMITS = Object.freeze({ slots: 4, memberships: 20, messages: 50, text: 1000 });
+export const FAMILY_LIMITS = Object.freeze({ slots: 8, memberships: 20, messages: 50, text: 1000 });
 const ROOT = 'lumina_family_rooms';
 const MEMBERS = 'lumina_family_members';
 const fail = code => { throw Object.assign(new Error(code), { code }); };

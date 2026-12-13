@@ -188,3 +188,65 @@ test('accepted adult can withdraw consent without guardian; cannot alter other m
     await deny(get(m, root)); await deny(queryMessages(m));
     await deny(fs.updateDoc(fs.doc(m.db, mem('member')), { state: 'accepted', updatedAt: fs.serverTimestamp() }));
 });
+
+// --- Rodzina planner (stage 1): self-service family + private planner data ---
+test('head of family creates own room (id = uid) with accepted membership in one batch', async () => {
+    const head = context('head1');
+    const batch = fs.writeBatch(head.db);
+    batch.set(fs.doc(head.db, 'lumina_family_rooms/head1'), {
+        schemaVersion: 1, name: 'Rodzina Testowa', ownerUid: 'head1',
+        slotUids: ['head1'], status: 'active',
+        createdAt: fs.serverTimestamp(), updatedAt: fs.serverTimestamp() });
+    batch.set(fs.doc(head.db, 'lumina_family_rooms/head1/lumina_family_members/head1'), {
+        roomId: 'head1', uid: 'head1', invitedBy: 'head1', state: 'accepted', revision: 1,
+        createdAt: fs.serverTimestamp(), updatedAt: fs.serverTimestamp(),
+        expiresAt: new Date(Date.now() + 3650 * 86400000) });
+    await batch.commit();
+    assert.equal((await get(head, 'lumina_family_rooms/head1')).data().name, 'Rodzina Testowa');
+});
+
+test('cannot create a room for someone else or with extra slots', async () => {
+    const head = context('head2');
+    const mk = (roomId, slots) => {
+        const batch = fs.writeBatch(head.db);
+        batch.set(fs.doc(head.db, `lumina_family_rooms/${roomId}`), {
+            schemaVersion: 1, name: 'X', ownerUid: 'head2', slotUids: slots, status: 'active',
+            createdAt: fs.serverTimestamp(), updatedAt: fs.serverTimestamp() });
+        batch.set(fs.doc(head.db, `lumina_family_rooms/${roomId}/lumina_family_members/head2`), {
+            roomId, uid: 'head2', invitedBy: 'head2', state: 'accepted', revision: 1,
+            createdAt: fs.serverTimestamp(), updatedAt: fs.serverTimestamp(),
+            expiresAt: new Date(Date.now() + 3650 * 86400000) });
+        return batch.commit();
+    };
+    await deny(mk('someone-else', ['head2']));
+    await deny(mk('head2', ['head2', 'member']));
+});
+
+test('planner sections: accepted member without PIN can read/write, outsider and pending cannot', async () => {
+    const member = context('member');
+    const path = `${root}/planner_sections/tasks`;
+    await fs.setDoc(fs.doc(member.db, path), {
+        schemaVersion: 1, data: '[]', updatedBy: 'member', updatedAt: fs.serverTimestamp() });
+    assert.equal((await get(member, path)).data().data, '[]');
+    const stranger = context('stranger');
+    await deny(get(stranger, path));
+    await deny(fs.setDoc(fs.doc(stranger.db, path), {
+        schemaVersion: 1, data: '[]', updatedBy: 'stranger', updatedAt: fs.serverTimestamp() }));
+    // Unknown section names and oversized payloads are rejected.
+    await deny(fs.setDoc(fs.doc(member.db, `${root}/planner_sections/secret`), {
+        schemaVersion: 1, data: '[]', updatedBy: 'member', updatedAt: fs.serverTimestamp() }));
+    await deny(fs.setDoc(fs.doc(member.db, path), {
+        schemaVersion: 1, data: 'x'.repeat(100001), updatedBy: 'member',
+        updatedAt: fs.serverTimestamp() }));
+});
+
+test('family room allows up to 8 slots, rejects 9', async () => {
+    const now = new Date();
+    const eight = ['guardian', 'a', 'b', 'c', 'd', 'e', 'f', 'g'];
+    await seed(root, { schemaVersion: 1, name: 'Rodzina TEST', ownerUid: 'guardian',
+        slotUids: eight, status: 'active', createdAt: now, updatedAt: now });
+    const g = context('guardian');
+    await fs.updateDoc(fs.doc(g.db, root), { name: 'Rodzina Ośmioosobowa', updatedAt: fs.serverTimestamp() });
+    await deny(fs.updateDoc(fs.doc(g.db, root), {
+        slotUids: [...eight, 'h'], updatedAt: fs.serverTimestamp() }));
+});

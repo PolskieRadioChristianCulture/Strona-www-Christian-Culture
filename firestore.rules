@@ -42,6 +42,48 @@ service cloud.firestore {
         exists(m) && get(m).data.state == 'accepted' && get(m).data.uid == request.auth.uid &&
         get(m).data.roomId == roomId;
     }
+    // Rodzina planner (polskieradio.cc/rodzina): same family room, but the
+    // planner deliberately does not require the chat PIN (decision 2026-12-13).
+    // Access still requires a non-anonymous account, an active slot and an
+    // accepted membership document.
+    function plannerMember(roomId) {
+      let m = membershipPath(roomId, request.auth.uid);
+      return signed() && kidGate() && activeSlot(roomId, request.auth.uid) &&
+        exists(m) && get(m).data.state == 'accepted' && get(m).data.uid == request.auth.uid &&
+        get(m).data.roomId == roomId;
+    }
+    function plannerOwner(roomId) {
+      let root = roomPath(roomId);
+      return plannerMember(roomId) && get(root).data.ownerUid == request.auth.uid;
+    }
+    function validPlannerSection(d, section) {
+      return section in ['events', 'tasks', 'shop', 'meals', 'dates', 'prayers', 'budget'] &&
+        d.keys().hasAll(['schemaVersion', 'data', 'updatedBy', 'updatedAt']) &&
+        d.keys().hasOnly(['schemaVersion', 'data', 'updatedBy', 'updatedAt']) &&
+        d.schemaVersion == 1 && d.data is string && d.data.size() <= 100000 &&
+        d.updatedBy == request.auth.uid && d.updatedAt == request.time;
+    }
+    // Self-service family creation (stage 1): the room id equals the owner's
+    // UID, so one account can create at most one family room this way. The
+    // room and the owner's accepted membership must be written in one batch.
+    function selfCreateRoom(d, roomId) {
+      let m = getAfter(membershipPath(roomId, request.auth.uid)).data;
+      return signed() && kidGate() && roomId == request.auth.uid &&
+        validRoom(d) && d.ownerUid == request.auth.uid &&
+        d.slotUids == [request.auth.uid] && d.status == 'active' &&
+        d.createdAt == request.time && d.updatedAt == request.time &&
+        m.roomId == roomId && m.uid == request.auth.uid &&
+        m.invitedBy == request.auth.uid && m.state == 'accepted' && m.revision == 1;
+    }
+    function selfCreateMembership(d, roomId, uid) {
+      let r = getAfter(roomPath(roomId)).data;
+      return signed() && kidGate() && roomId == request.auth.uid && uid == request.auth.uid &&
+        validMembership(d, roomId, uid) && d.invitedBy == request.auth.uid &&
+        d.state == 'accepted' && d.revision == 1 &&
+        d.createdAt == request.time && d.updatedAt == request.time &&
+        d.expiresAt > request.time && d.expiresAt <= request.time + duration.value(3650, 'd') &&
+        r.ownerUid == request.auth.uid && r.slotUids == [request.auth.uid] && r.status == 'active';
+    }
     // Server-only PIN verifier and sessions. No browser may create an unlock.
     function familyPinUnlocked(roomId) {
       let policy = /databases/$(database)/documents/lumina_family_rooms/$(roomId)/security/pin;
@@ -52,10 +94,12 @@ service cloud.firestore {
         get(session).data.expiresAt > request.time;
     }
     function validSlots(s, ownerUid) {
-      return s is list && s.size() >= 1 && s.size() <= 4 && s.toSet().size() == s.size() &&
+      return s is list && s.size() >= 1 && s.size() <= 8 && s.toSet().size() == s.size() &&
         ownerUid in s && validUid(s[0]) &&
         (s.size() < 2 || validUid(s[1])) && (s.size() < 3 || validUid(s[2])) &&
-        (s.size() < 4 || validUid(s[3]));
+        (s.size() < 4 || validUid(s[3])) && (s.size() < 5 || validUid(s[4])) &&
+        (s.size() < 6 || validUid(s[5])) && (s.size() < 7 || validUid(s[6])) &&
+        (s.size() < 8 || validUid(s[7]));
     }
     function validRoom(d) {
       return d.keys().hasAll(['schemaVersion', 'name', 'ownerUid', 'slotUids', 'status', 'createdAt', 'updatedAt']) &&
@@ -98,19 +142,21 @@ service cloud.firestore {
         d.diff(resource.data).affectedKeys().hasOnly(['state', 'updatedAt']) && d.updatedAt == request.time;
     }
     match /lumina_family_rooms/{roomId} {
-      allow get: if guardian(roomId) || accepted(roomId);
-      allow list, create, delete: if false;
-      allow update: if guardian(roomId) && validRoom(request.resource.data) &&
+      allow get: if guardian(roomId) || accepted(roomId) || plannerMember(roomId);
+      allow list, delete: if false;
+      allow create: if selfCreateRoom(request.resource.data, roomId);
+      allow update: if (guardian(roomId) || plannerOwner(roomId)) && validRoom(request.resource.data) &&
         request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name', 'slotUids', 'status', 'updatedAt']) &&
         request.resource.data.updatedAt == request.time;
 
       match /lumina_family_members/{uid} {
         allow get: if (signed() && kidGate() && uid == request.auth.uid) || guardian(roomId) ||
-          (accepted(roomId) && resource.data.state == 'accepted');
-        allow list: if request.query.limit != null && request.query.limit <= 4 &&
-          (guardian(roomId) || (accepted(roomId) && resource.data.state == 'accepted'));
-        allow create: if validMembership(request.resource.data, roomId, uid) &&
-          guardianInvite(request.resource.data, roomId, uid) && request.resource.data.revision == 1;
+          ((accepted(roomId) || plannerMember(roomId)) && resource.data.state == 'accepted');
+        allow list: if request.query.limit != null && request.query.limit <= 8 &&
+          (guardian(roomId) || ((accepted(roomId) || plannerMember(roomId)) && resource.data.state == 'accepted'));
+        allow create: if selfCreateMembership(request.resource.data, roomId, uid) ||
+          (validMembership(request.resource.data, roomId, uid) &&
+          guardianInvite(request.resource.data, roomId, uid) && request.resource.data.revision == 1);
         allow update: if validMembership(request.resource.data, roomId, uid) && (
           answer(request.resource.data, roomId, uid) || revoke(request.resource.data, roomId, uid) ||
           leaveFamily(request.resource.data, roomId, uid) ||
@@ -125,6 +171,15 @@ service cloud.firestore {
         allow list: if accepted(roomId) && request.query.limit != null && request.query.limit <= 50;
         allow create: if accepted(roomId) && validMessage(request.resource.data, messageId);
         allow update, delete: if false;
+      }
+      // Private family planner data (Rodzina app). One document per section,
+      // JSON payload validated by size; only accepted family members.
+      match /planner_sections/{section} {
+        allow get: if plannerMember(roomId);
+        allow list: if plannerMember(roomId) && request.query.limit != null && request.query.limit <= 7;
+        allow create, update: if plannerMember(roomId) &&
+          validPlannerSection(request.resource.data, section);
+        allow delete: if false;
       }
     }
     function validMessage(d, messageId) {

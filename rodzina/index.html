@@ -285,6 +285,17 @@ footer a{color:var(--orange);font-weight:700;text-decoration:none}
 html[data-theme="dark"] .toast{background:#fff;color:#0b0b10}
 .toast.show{transform:translate(-50%,0)}
 
+
+.auth-box{display:flex;align-items:center;gap:8px}
+.auth-status{font-size:13px;font-weight:700;color:var(--muted);max-width:220px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.auth-panel{display:none;margin:18px 0;padding:20px;border:1px solid var(--line);border-radius:20px;background:var(--surface)}
+.auth-panel.open{display:block}
+.auth-panel h2{margin:0 0 8px;font-size:22px}
+.auth-panel p{margin:0 0 14px;color:var(--muted)}
+.auth-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.auth-row input{flex:1;min-width:220px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
+@media(max-width:760px){.auth-status{display:none}}
+
 /* reveal */
 .rv.in{animation:rise .65s cubic-bezier(.2,.8,.2,1) both}
 @keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
@@ -299,6 +310,7 @@ html[data-theme="dark"] .toast{background:#fff;color:#0b0b10}
     <a href="#tydzien">Tydzień</a><a href="#zadania">Zadania</a><a href="#zakupy">Zakupy</a>
     <a href="#posilki">Posiłki</a><a href="#daty">Ważne daty</a><a href="#budzet">Budżet</a><a href="#modlitwa">Modlitwa</a>
   </nav>
+  <span class="auth-box"><span class="auth-status" id="authStatus">Tryb demo — bez logowania</span><button class="btn btn-ghost" id="authBtn" type="button">Zaloguj się kontem Google</button></span>
   <button class="icon-btn" id="themeBtn" aria-label="Przełącz tryb jasny / ciemny" title="Tryb jasny / ciemny">🌙</button>
   <button class="btn btn-orange" id="shareTop">udostępniamTO</button>
 </div></div>
@@ -331,6 +343,19 @@ html[data-theme="dark"] .toast{background:#fff;color:#0b0b10}
       </label>
       <input class="hero-file" type="file" id="heroFile" accept="image/*" aria-label="Wgraj własne zdjęcie rodziny jako grafikę Hero">
       <button class="hero-upload hero-reset" id="heroReset" type="button" hidden>Przywróć oryginalne</button>
+    </div>
+  </section>
+
+  
+  <section class="auth-panel" id="authPanel" aria-live="polite">
+    <h2 id="authPanelTitle">Twoja rodzina</h2>
+    <p id="authPanelText"></p>
+    <form class="auth-row" id="familyCreateForm" hidden>
+      <input id="familyName" maxlength="80" placeholder="Nazwa rodziny, np. Rodzina Kowalskich" aria-label="Nazwa rodziny">
+      <button class="btn btn-orange" type="submit">Załóż moją rodzinę</button>
+    </form>
+    <div class="auth-row" id="authActions" hidden>
+      <button class="btn btn-ghost" id="signOutBtn" type="button">Wyloguj się</button>
     </div>
   </section>
 
@@ -757,11 +782,182 @@ $("#verseShare").addEventListener("click",function(){var txt="„"+verses[vIdx].
 $("#shareClose").addEventListener("click",closeShare);
 $("#shareModal").addEventListener("click",function(e){if(e.target===this)closeShare()});
 
+
+/* ---------- MOST DANYCH DLA LOGOWANIA (Firestore) ---------- */
+function renderAllPlanner(){renderWeek();renderEvents();renderTasks();renderShop();renderMeals();renderDates();renderPrayers();renderBudget()}
+window.__rodzinaSnapshot=function(){return{
+ events:JSON.stringify(events),tasks:JSON.stringify(tasks),shop:JSON.stringify(shop),
+ meals:JSON.stringify(meals),dates:JSON.stringify(dates),prayers:JSON.stringify(prayers),
+ budget:JSON.stringify({income:income,expenses:expenses})}};
+window.__rodzinaApply=function(section,data){
+ try{var v=JSON.parse(data)}catch(e){return false}
+ if(section==="events"&&v&&typeof v==="object")events=v;
+ else if(section==="tasks"&&Array.isArray(v))tasks=v;
+ else if(section==="shop"&&Array.isArray(v))shop=v;
+ else if(section==="meals"&&Array.isArray(v)&&v.length===7)meals=v;
+ else if(section==="dates"&&Array.isArray(v))dates=v;
+ else if(section==="prayers"&&Array.isArray(v))prayers=v;
+ else if(section==="budget"&&v&&Array.isArray(v.expenses)){income=+v.income||0;expenses=v.expenses}
+ else return false;
+ renderAllPlanner();return true};
+window.__rodzinaToast=toast;
+
 /* ---------- INIT + REVEAL ---------- */
 renderWeek();renderEvents();renderTasks();renderShop();renderMeals();renderDates();renderPrayers();renderBudget();
 var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target)}})},{threshold:.08});
 $$(".rv").forEach(function(el){io.observe(el)});
 })();
 </script>
+
+<script type="module">
+/* Logowanie Google + prywatne dane rodziny (Firebase ekosystemu Christian Culture).
+   Bez logowania aplikacja działa w trybie demo, jak dotychczas. */
+import { getApp } from "https://www.gstatic.com/firebasejs/10.9.0/firebase-app.js";
+import { getAuth, onAuthStateChanged, GoogleAuthProvider, signInWithPopup, signOut }
+  from "https://www.gstatic.com/firebasejs/10.9.0/firebase-auth.js";
+import { collection, collectionGroup, doc, getDoc, getDocs, limit, onSnapshot, query,
+  serverTimestamp, setDoc, where, writeBatch }
+  from "https://www.gstatic.com/firebasejs/10.9.0/firebase-firestore.js";
+import { db } from "/firebase-config.js";
+
+const auth = getAuth(getApp());
+const $id = id => document.getElementById(id);
+const authBtn = $id("authBtn"), authStatus = $id("authStatus"), panel = $id("authPanel");
+const panelTitle = $id("authPanelTitle"), panelText = $id("authPanelText");
+const createForm = $id("familyCreateForm"), authActions = $id("authActions");
+const SECTIONS = ["events","tasks","shop","meals","dates","prayers","budget"];
+let user = null, roomId = null, roomName = "", unsub = null, saveTimer = null;
+let lastSaved = {}, applyingRemote = false;
+
+function toast(m){ if (window.__rodzinaToast) window.__rodzinaToast(m); }
+function showPanel(title, text, showCreate){
+  panel.classList.add("open"); panelTitle.textContent = title; panelText.textContent = text;
+  createForm.hidden = !showCreate; authActions.hidden = !user;
+}
+function errText(e){
+  const c = (e && e.code) || "";
+  if (c.includes("popup-closed") || c.includes("cancelled-popup")) return "Logowanie anulowane. Spróbuj ponownie, gdy będziesz gotowy.";
+  if (c.includes("popup-blocked")) return "Przeglądarka zablokowała okno logowania. Zezwól na wyskakujące okna dla tej strony i spróbuj ponownie.";
+  if (c.includes("unauthorized-domain")) return "Ta domena nie jest jeszcze dopisana do logowania Google w Firebase. Zgłoś to administratorowi Christian Culture.";
+  if (c.includes("permission-denied")) return "Brak uprawnień do danych rodziny. Możliwe, że reguły bezpieczeństwa nie są jeszcze wdrożone albo nie należysz do tej rodziny.";
+  if (c.includes("network")) return "Brak połączenia z internetem. Sprawdź sieć i spróbuj ponownie.";
+  return "Coś poszło nie tak. Spróbuj ponownie za chwilę.";
+}
+
+authBtn.addEventListener("click", async () => {
+  if (user) { panel.scrollIntoView({behavior:"smooth", block:"center"}); return; }
+  authBtn.disabled = true;
+  try {
+    const provider = new GoogleAuthProvider();
+    provider.setCustomParameters({ prompt: "select_account" });
+    await signInWithPopup(auth, provider);
+  } catch (e) { toast(errText(e)); }
+  authBtn.disabled = false;
+});
+$id("signOutBtn").addEventListener("click", async () => {
+  try { await saveNow(); await signOut(auth); toast("Wylogowano. Aplikacja działa teraz w trybie demo."); }
+  catch (e) { toast(errText(e)); }
+});
+
+createForm.addEventListener("submit", async ev => {
+  ev.preventDefault();
+  if (!user) return;
+  const name = ($id("familyName").value || "").trim() || ("Rodzina " + (user.displayName || ""));
+  const btn = createForm.querySelector("button"); btn.disabled = true;
+  try {
+    const now = serverTimestamp();
+    const batch = writeBatch(db);
+    batch.set(doc(db, "lumina_family_rooms", user.uid), {
+      schemaVersion: 1, name: name.slice(0,80), ownerUid: user.uid,
+      slotUids: [user.uid], status: "active", createdAt: now, updatedAt: now });
+    batch.set(doc(db, "lumina_family_rooms", user.uid, "lumina_family_members", user.uid), {
+      roomId: user.uid, uid: user.uid, invitedBy: user.uid, state: "accepted", revision: 1,
+      createdAt: now, updatedAt: now,
+      expiresAt: new Date(Date.now() + 3650*24*3600*1000) });
+    await batch.commit();
+    toast("Rodzina założona 🏠 Dane planera zapisują się teraz prywatnie dla Twojej rodziny.");
+    await enterFamily(user.uid);
+  } catch (e) { toast(errText(e)); }
+  btn.disabled = false;
+});
+
+async function findFamily(){
+  const q = query(collectionGroup(db, "lumina_family_members"),
+    where("uid", "==", user.uid), limit(20));
+  const snap = await getDocs(q);
+  const mine = snap.docs.map(d => d.data()).filter(m => m.state === "accepted" && m.roomId);
+  return mine.length ? mine[0].roomId : null;
+}
+
+async function enterFamily(id){
+  roomId = id;
+  try {
+    const room = await getDoc(doc(db, "lumina_family_rooms", roomId));
+    roomName = room.exists() ? (room.data().name || "Twoja rodzina") : "Twoja rodzina";
+  } catch (e) { roomName = "Twoja rodzina"; }
+  authStatus.textContent = roomName + " • " + (user.displayName || user.email || "");
+  showPanel(roomName,
+    "Jesteś zalogowany jako " + (user.displayName || user.email) +
+    ". Dane planera są prywatne dla członków rodziny i zapisują się automatycznie. " +
+    "Zapraszanie kolejnych członków rodziny dodamy w kolejnym etapie.", false);
+  if (unsub) unsub();
+  lastSaved = {};
+  unsub = onSnapshot(query(collection(db, "lumina_family_rooms", roomId, "planner_sections"), limit(7)),
+    snap => {
+      applyingRemote = true;
+      snap.forEach(d => {
+        if (SECTIONS.includes(d.id) && d.data().data && d.data().data !== lastSaved[d.id]) {
+          if (window.__rodzinaApply(d.id, d.data().data)) lastSaved[d.id] = d.data().data;
+        }
+      });
+      applyingRemote = false;
+      // Pierwsze wejście bez danych w chmurze: zapisz obecny stan jako startowy.
+      if (snap.empty) saveNow();
+    },
+    e => toast(errText(e)));
+  clearInterval(saveTimer);
+  saveTimer = setInterval(saveNow, 3000);
+}
+
+async function saveNow(){
+  if (!user || !roomId || applyingRemote || !window.__rodzinaSnapshot) return;
+  const snap = window.__rodzinaSnapshot();
+  for (const section of SECTIONS) {
+    if (snap[section] !== lastSaved[section]) {
+      try {
+        await setDoc(doc(db, "lumina_family_rooms", roomId, "planner_sections", section), {
+          schemaVersion: 1, data: snap[section], updatedBy: user.uid, updatedAt: serverTimestamp() });
+        lastSaved[section] = snap[section];
+      } catch (e) { toast(errText(e)); return; }
+    }
+  }
+}
+document.addEventListener("visibilitychange", () => { if (document.hidden) saveNow(); });
+
+onAuthStateChanged(auth, async u => {
+  user = u && !u.isAnonymous ? u : null;
+  if (unsub) { unsub(); unsub = null; }
+  clearInterval(saveTimer); roomId = null; lastSaved = {};
+  if (!user) {
+    authBtn.textContent = "Zaloguj się kontem Google";
+    authStatus.textContent = "Tryb demo — bez logowania";
+    panel.classList.remove("open");
+    return;
+  }
+  authBtn.textContent = "Moja rodzina";
+  authStatus.textContent = user.displayName || user.email || "Zalogowano";
+  try {
+    const id = await findFamily();
+    if (id) await enterFamily(id);
+    else showPanel("Załóż swoją rodzinę",
+      "Jesteś zalogowany jako " + (user.displayName || user.email) +
+      ". Jako głowa rodziny załóż swoją rodzinę — dane planera będą prywatne i wspólne " +
+      "dla jej członków na telefonie i komputerze.", true);
+  } catch (e) {
+    showPanel("Logowanie działa, ale…", errText(e), false);
+  }
+});
+</script>
+
 </body>
 </html>
