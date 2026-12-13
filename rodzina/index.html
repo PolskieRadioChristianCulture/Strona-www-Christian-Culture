@@ -482,6 +482,7 @@ html[data-theme="dark"] .avatar{background:var(--orange)}
       </form>
 
       <h3>Wysłane zaproszenia</h3>
+      <p class="empty-note">Wersja panelu zaproszeń: 2026-12-13c</p>
       <ul class="people-list" id="invitesList"></ul>
       <p class="empty-note" id="invitesEmpty">Nie masz jeszcze wysłanych zaproszeń.</p>
     </div>
@@ -1367,7 +1368,7 @@ document.addEventListener("visibilitychange", () => { if (document.hidden) saveN
 import { sendFamilyInvites as _sendFamilyInvites, getInvitePreview as _getInvitePreview,
   acceptFamilyInvite as _acceptFamilyInvite, revokeFamilyInvite as _revokeFamilyInvite,
   removeFamilyMember as _removeFamilyMember, scrubOldInvites as _scrubOldInvites }
-  from "./zaproszenia-bez-blaze.js";
+  from "./zaproszenia-bez-blaze.js?v=20261213c";
 
 const FAMILY_SEATS = 8;          /* limit miejsc w rodzinie (decyzja Czarka) */
 const INVITE_VALID_DAYS = 7;     /* ważność zaproszenia (decyzja Czarka) */
@@ -1486,7 +1487,11 @@ function inviteErrText(e){
     return "Ten link zaproszenia nie działa. Poproś głowę rodziny o nowe zaproszenie.";
   if (c.includes("already-exists"))
     return "Ta osoba jest już w rodzinie albo ma aktywne zaproszenie.";
-  return "Coś poszło nie tak. Spróbuj ponownie za chwilę.";
+  if (c.includes("failed-precondition") || c.includes("aborted"))
+    return "Zapis zaproszenia nie powiódł się. Odśwież stronę i spróbuj ponownie" +
+      (c ? " (kod: " + c + ")" : "") + ".";
+  return "Coś poszło nie tak. Spróbuj ponownie za chwilę" +
+    (c ? " (kod: " + c + ")" : "") + ".";
 }
 const TERMINAL_REASONS = ["expired","revoked","used","already-used",
   "not-found","invalid-token","family-full"];
@@ -1586,7 +1591,7 @@ async function loadFamilyPeople(){
   try {
     const snap = await getDocs(query(
       collection(db, "lumina_family_rooms", roomId, "lumina_family_members"),
-      limit(20)));
+      limit(8)));
     familyMembers = snap.docs.map(d => Object.assign({ uid: d.id }, d.data()));
     /* Głowa rodziny zawsze na liście, nawet gdyby dokument nie miał imienia. */
     if (!familyMembers.some(m => m.uid === user.uid))
@@ -1600,7 +1605,7 @@ async function loadFamilyPeople(){
     try {
       const snap = await getDocs(query(
         collection(db, "lumina_family_rooms", roomId, "family_invites"),
-        limit(50)));
+        limit(20)));
       familyInvites = snap.docs.map(d => Object.assign({ id: d.id }, d.data()))
         .sort((a, b) => (toDateObj(b.sentAt || b.createdAt) || 0) -
                         (toDateObj(a.sentAt || a.createdAt) || 0));
@@ -1710,6 +1715,7 @@ inviteForm.addEventListener("submit", async ev => {
     if (allOk) inviteEmails.value = "";
     await loadFamilyPeople();
   } catch (e) {
+    console.error("Wysyłka zaproszeń Rodziny:", e && e.code, e);
     showFormMsgs(msgs.concat([{ kind: "err", text: inviteErrText(e) }]));
   }
   inviteSendBtn.disabled = false;
