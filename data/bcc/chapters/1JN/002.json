@@ -7,7 +7,7 @@
   "chapter": 2,
   "expectedVerseCount": 29,
   "edition": "bcc-pl",
-  "revision": "0.1.0",
+  "revision": "0.2.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "sblgnt",
@@ -17,11 +17,11 @@
   "approval": {
     "approvedBy": "Czarek (L0)",
     "approvedAt": "2026-12-13",
-    "decisionId": "BCC-DEC-007"
+    "decisionId": "BCC-DEC-009"
   },
   "reviewStatus": "pending",
   "updatedAt": "2026-12-13",
-  "editorialNotice": "Pierwszy List Jana (v0.1.0) — opublikowany decyzją L0, bez niezależnej recenzji.",
+  "editorialNotice": "Wersja robocza, bez niezależnej recenzji (v0.2.0 — opublikowana decyzją L0 BCC-DEC-009, 13 grudnia 2026 r.). Uzupełniono pełne Warstwy II–IV ze zweryfikowanego korpusu SBLGNT (morphgnt/sblgnt + STEPBible), dodano przypisy i warianty tekstualne (w tym 1 J 5,7–8) oraz poprawiono błędy składniowe (2,22–23; 3,20; 4,2; 4,15–16).",
   "chapterTitle": "Rozdział drugi",
   "pericopes": [
     {
@@ -56,10 +56,16 @@
       "number": 1,
       "text": "Moje dzieci, piszę wam to, abyście nie grzeszyli. A jeśli ktoś zgrzeszy, mamy Orędownika u Ojca — Jezusa Chrystusa, Sprawiedliwego.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.2.1"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": [],
+      "studyRefs": [
+        "study.1jn2.parakletos"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ],
       "pericope": "Orędownik u Ojca",
       "paragraphStart": true
     },
@@ -68,112 +74,173 @@
       "number": 2,
       "text": "On jest przebłaganiem za nasze grzechy, a nie tylko za nasze, lecz także za grzechy całego świata.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.2.2"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn2.hilasmos"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ]
     },
     {
       "id": "1JN.2.3",
       "number": 3,
       "text": "I po tym poznajemy, że Go poznaliśmy: jeśli zachowujemy Jego przykazania.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.2.3"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn2.ginosko_teleioo"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ]
     },
     {
       "id": "1JN.2.4",
       "number": 4,
       "text": "Kto mówi: „Poznałem Go”, a nie zachowuje Jego przykazań, jest kłamcą i nie ma w nim prawdy.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.2.4"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn2.ginosko_teleioo"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ]
     },
     {
       "id": "1JN.2.5",
       "number": 5,
       "text": "Lecz kto zachowuje Jego słowo, w tym naprawdę miłość Boga stała się doskonała. Po tym poznajemy, że jesteśmy w Nim.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.2.5"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn2.ginosko_teleioo"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ]
     },
     {
       "id": "1JN.2.6",
       "number": 6,
       "text": "Kto mówi, że trwa w Nim, powinien postępować tak, jak On postępował.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.2.6"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn2.ginosko_teleioo"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ]
     },
     {
       "id": "1JN.2.7",
       "number": 7,
       "text": "Umiłowani, nie piszę wam nowego przykazania, lecz przykazanie dawne, które mieliście od początku. Dawne przykazanie jest słowem, które usłyszeliście.",
       "status": "draft",
-      "sourceRefs": [],
-      "variants": [],
+      "sourceRefs": [
+        "original.1JN.2.7"
+      ],
+      "variants": [
+        "variant.1JN.2.7.agapetoi"
+      ],
       "studyRefs": [],
-      "reflectionRefs": [],
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ],
       "pericope": "Przykazanie dawne i nowe",
-      "paragraphStart": true
+      "paragraphStart": true,
+      "footnoteRef": 1
     },
     {
       "id": "1JN.2.8",
       "number": 8,
       "text": "A jednak piszę wam przykazanie nowe, które jest prawdziwe w Nim i w was, ponieważ ciemność przemija, a prawdziwa światłość już świeci.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.2.8"
+      ],
       "variants": [],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ]
     },
     {
       "id": "1JN.2.9",
       "number": 9,
       "text": "Kto mówi, że jest w światłości, a nienawidzi swojego brata, aż dotąd jest w ciemności.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.2.9"
+      ],
       "variants": [],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ]
     },
     {
       "id": "1JN.2.10",
       "number": 10,
       "text": "Kto miłuje swojego brata, trwa w światłości i nie ma w nim zgorszenia.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.2.10"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn2.skandalon_bios"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ]
     },
     {
       "id": "1JN.2.11",
       "number": 11,
       "text": "Lecz kto nienawidzi swojego brata, jest w ciemności i w ciemności chodzi, i nie wie, dokąd idzie, ponieważ ciemność zaślepiła jego oczy.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.2.11"
+      ],
       "variants": [],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ]
     },
     {
       "id": "1JN.2.12",
       "number": 12,
       "text": "Piszę wam, dzieci, ponieważ zostały wam przebaczone grzechy ze względu na Jego imię.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.2.12"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": [],
+      "studyRefs": [
+        "study.1jn2.parakletos"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ],
       "pericope": "Piszę wam",
       "paragraphStart": true
     },
@@ -182,30 +249,49 @@
       "number": 13,
       "text": "Piszę wam, ojcowie, ponieważ poznaliście Tego, który jest od początku. Piszę wam, młodzieńcy, ponieważ zwyciężyliście Złego.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.2.13"
+      ],
       "variants": [],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ]
     },
     {
       "id": "1JN.2.14",
       "number": 14,
       "text": "Napisałem wam, dzieci, ponieważ poznaliście Ojca. Napisałem wam, ojcowie, ponieważ poznaliście Tego, który jest od początku. Napisałem wam, młodzieńcy, ponieważ jesteście mocni, słowo Boga trwa w was i zwyciężyliście Złego.",
       "status": "draft",
-      "sourceRefs": [],
-      "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "sourceRefs": [
+        "original.1JN.2.14"
+      ],
+      "variants": [
+        "variant.1JN.2.13-14.division"
+      ],
+      "studyRefs": [
+        "study.1jn2.parakletos"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ],
+      "footnoteRef": 2
     },
     {
       "id": "1JN.2.15",
       "number": 15,
       "text": "Nie miłujcie świata ani tego, co jest na świecie. Jeśli ktoś miłuje świat, nie ma w nim miłości Ojca.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.2.15"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": [],
+      "studyRefs": [
+        "study.1jn2.skandalon_bios"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ],
       "pericope": "Nie miłujcie świata",
       "paragraphStart": true
     },
@@ -214,30 +300,48 @@
       "number": 16,
       "text": "Ponieważ wszystko, co jest na świecie — pożądanie ciała, pożądanie oczu i pycha życia — nie pochodzi od Ojca, lecz pochodzi ze świata.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.2.16"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn2.skandalon_bios"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ]
     },
     {
       "id": "1JN.2.17",
       "number": 17,
       "text": "A świat przemija i jego pożądanie, lecz kto czyni wolę Boga, trwa na wieki.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.2.17"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn2.skandalon_bios"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ]
     },
     {
       "id": "1JN.2.18",
       "number": 18,
       "text": "Dzieci, jest ostatnia godzina. I tak jak słyszeliście, że przychodzi antychryst, tak teraz pojawiło się wielu antychrystów. Po tym poznajemy, że jest ostatnia godzina.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.2.18"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": [],
+      "studyRefs": [
+        "study.1jn2.parakletos"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ],
       "pericope": "Ostatnia godzina",
       "paragraphStart": true
     },
@@ -246,115 +350,602 @@
       "number": 19,
       "text": "Wyszli spośród nas, lecz nie byli z nas. Gdyby bowiem byli z nas, pozostaliby z nami. Lecz wyszli, aby stało się jasne, że nie wszyscy są z nas.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.2.19"
+      ],
       "variants": [],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ]
     },
     {
       "id": "1JN.2.20",
       "number": 20,
       "text": "Wy zaś macie namaszczenie od Świętego i wszyscy wiecie.",
       "status": "draft",
-      "sourceRefs": [],
-      "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "sourceRefs": [
+        "original.1JN.2.20"
+      ],
+      "variants": [
+        "variant.1JN.2.20.pantes"
+      ],
+      "studyRefs": [
+        "study.1jn2.arneomai_chrisma"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ],
+      "footnoteRef": 3
     },
     {
       "id": "1JN.2.21",
       "number": 21,
       "text": "Nie napisałem wam dlatego, że nie znacie prawdy, lecz dlatego, że ją znacie i wiecie, że żadne kłamstwo nie pochodzi z prawdy.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.2.21"
+      ],
       "variants": [],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ]
     },
     {
       "id": "1JN.2.22",
       "number": 22,
-      "text": "Kim jest kłamca, jeśli nie tym, który zaprzecza, że Jezus jest Mesjaszem? Ten jest antychrystem — ten, który zaprzecza Ojcu i Synowi.",
+      "text": "Kim jest kłamca, jeśli nie tym, który zaprzecza, że Jezus jest Mesjaszem? Ten jest antychrystem — ten, który wypiera się Ojca i Syna.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.2.22"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn2.arneomai_chrisma"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ],
+      "footnoteRef": 4
     },
     {
       "id": "1JN.2.23",
       "number": 23,
-      "text": "Każdy, kto zaprzecza Synowi, nie ma także Ojca. Kto wyznaje Syna, ma także Ojca.",
+      "text": "Każdy, kto wypiera się Syna, nie ma także Ojca. Kto wyznaje Syna, ma także Ojca.",
       "status": "draft",
-      "sourceRefs": [],
-      "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "sourceRefs": [
+        "original.1JN.2.23"
+      ],
+      "variants": [
+        "variant.1JN.2.23.second_half"
+      ],
+      "studyRefs": [
+        "study.1jn2.arneomai_chrisma"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ],
+      "footnoteRef": 5
     },
     {
       "id": "1JN.2.24",
       "number": 24,
       "text": "Niech w was trwa to, co usłyszeliście od początku. Jeśli w was będzie trwać to, co usłyszeliście od początku, i wy będziecie trwać w Synu i w Ojcu.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.2.24"
+      ],
       "variants": [],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ]
     },
     {
       "id": "1JN.2.25",
       "number": 25,
       "text": "A to jest obietnica, którą On sam nam obiecał: życie wieczne.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.2.25"
+      ],
       "variants": [],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ]
     },
     {
       "id": "1JN.2.26",
       "number": 26,
       "text": "Napisałem wam to o tych, którzy was zwodzą.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.2.26"
+      ],
       "variants": [],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ]
     },
     {
       "id": "1JN.2.27",
       "number": 27,
       "text": "A namaszczenie, które od Niego otrzymaliście, trwa w was i nie potrzebujecie, aby ktoś was uczył. Lecz tak jak Jego namaszczenie uczy was o wszystkim i jest prawdziwe, a nie jest kłamstwem — i tak jak was nauczyło — trwajcie w Nim.",
       "status": "draft",
-      "sourceRefs": [],
-      "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "sourceRefs": [
+        "original.1JN.2.27"
+      ],
+      "variants": [
+        "variant.1JN.2.27.menete"
+      ],
+      "studyRefs": [
+        "study.1jn2.arneomai_chrisma"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ],
+      "footnoteRef": 6
     },
     {
       "id": "1JN.2.28",
       "number": 28,
       "text": "A teraz, dzieci, trwajcie w Nim, abyśmy, gdy się objawi, mieli śmiałość i nie zostali zawstydzeni przed Nim przy Jego przyjściu.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.2.28"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn2.parakletos",
+        "study.1jn2.arneomai_chrisma"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ]
     },
     {
       "id": "1JN.2.29",
       "number": 29,
       "text": "Jeśli wiecie, że On jest sprawiedliwy, wiecie także, że każdy, kto czyni sprawiedliwość, został z Niego zrodzony.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.2.29"
+      ],
       "variants": [],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.2.1-29"
+      ]
     }
   ],
-  "footnotes": [],
-  "originalLayer": [],
-  "studyNotes": [],
-  "variants": [],
-  "reflections": []
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "text": "Wariant tekstualny: najstarsze świadki (א, A, B, C, SBLGNT) czytają „Umiłowani” (Ἀγαπητοί) oraz kończą werset słowami „słowem, które usłyszeliście”; Textus Receptus (UBG) ma „Bracia” (Ἀδελφοί) i powtarza na końcu „od początku”."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "text": "Wariant i podział wersetów: SBLGNT (א, A, B, C) umieszcza zdanie „Napisałem wam, dzieci, ponieważ poznaliście Ojca” w aoryście (ἔγραψα) na początku w. 14; Textus Receptus (UBG) ma czas teraźniejszy „Piszę” (γράφω) na końcu w. 13."
+    },
+    {
+      "id": "fn.3",
+      "number": 3,
+      "text": "Wariant tekstualny: SBLGNT (א, B, Ψ) czyta „i wszyscy wiecie” (οἴδατε πάντες); późniejsze kodeksy i Textus Receptus (UBG: A, C, K, L) mają „i wiecie wszystko” (οἴδατε πάντα)."
+    },
+    {
+      "id": "fn.4",
+      "number": 4,
+      "text": "Mesjasz (gr. ὁ Χριστός) — dosłownie: „Namaszczony” (por. J 1,41; 20,31)."
+    },
+    {
+      "id": "fn.5",
+      "number": 5,
+      "text": "Wariant tekstualny: druga połowa wersetu („Kto wyznaje Syna, ma także Ojca”) jest poświadczona przez najstarsze rękopisy (א, A, B, C, P, SBLGNT); była pomijana w starszych wydaniach Textus Receptus (m.in. BG 1632)."
+    },
+    {
+      "id": "fn.6",
+      "number": 6,
+      "text": "Wariant tekstualny: SBLGNT czyta „Jego namaszczenie” (αὐτοῦ) oraz tryb rozkazujący „trwajcie w Nim” (μένετε); Textus Receptus (UBG) ma „to samo namaszczenie” (αὐτό) i czas przyszły „pozostaniecie” (μενεῖτε)."
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.1JN.2.1",
+      "verseId": "1JN.2.1",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Τεκνία μου, ταῦτα γράφω ὑμῖν ἵνα μὴ ἁμάρτητε. καὶ ἐάν τις ἁμάρτῃ, παράκλητον ἔχομεν πρὸς τὸν πατέρα Ἰησοῦν Χριστὸν δίκαιον,",
+      "transliteration": "Teknia mou tauta graphō hymin hina mē hamartēte kai ean tis hamartēi paraklēton echomen pros ton patera Iēsoun Christon dikaion",
+      "literalGloss": "dziecię/dziecko ja ten pisać wy aby nie grzeszyć i jeśli ktoś/coś grzeszyć Orędownik mieć u/wobec/ku [ten/ta/to] Ojciec Jezus Chrystus/Mesjasz sprawiedliwy",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.2",
+      "verseId": "1JN.2.2",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν, οὐ περὶ τῶν ἡμετέρων δὲ μόνον ἀλλὰ καὶ περὶ ὅλου τοῦ κόσμου.",
+      "transliteration": "kai autos hilasmos estin peri tōn hamartiōn hēmōn ou peri tōn hēmeterōn de monon alla kai peri holou tou kosmou",
+      "literalGloss": "i on/sam przebłaganie być o/za [ten/ta/to] grzech my nie o/za [ten/ta/to] nasz zaś/a tylko/sam lecz i o/za cały [ten/ta/to] świat",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.3",
+      "verseId": "1JN.2.3",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Καὶ ἐν τούτῳ γινώσκομεν ὅτι ἐγνώκαμεν αὐτόν, ἐὰν τὰς ἐντολὰς αὐτοῦ τηρῶμεν.",
+      "transliteration": "Kai en toutōi ginōskomen hoti egnōkamen auton ean tas entolas autou tērōmen",
+      "literalGloss": "i w ten poznawać/znać że/ponieważ poznawać/znać on/sam jeśli [ten/ta/to] przykazanie on/sam zachowywać/strzec",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.4",
+      "verseId": "1JN.2.4",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὁ λέγων ὅτι Ἔγνωκα αὐτὸν καὶ τὰς ἐντολὰς αὐτοῦ μὴ τηρῶν ψεύστης ἐστίν, καὶ ἐν τούτῳ ἡ ἀλήθεια οὐκ ἔστιν·",
+      "transliteration": "ho legōn hoti Egnōka auton kai tas entolas autou mē tērōn pseustēs estin kai en toutōi hē alētheia ouk estin",
+      "literalGloss": "[ten/ta/to] mówić że/ponieważ poznawać/znać on/sam i [ten/ta/to] przykazanie on/sam nie zachowywać/strzec kłamca być i w ten [ten/ta/to] prawda nie być",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.5",
+      "verseId": "1JN.2.5",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὃς δ’ ἂν τηρῇ αὐτοῦ τὸν λόγον, ἀληθῶς ἐν τούτῳ ἡ ἀγάπη τοῦ θεοῦ τετελείωται. ἐν τούτῳ γινώσκομεν ὅτι ἐν αὐτῷ ἐσμεν·",
+      "transliteration": "hos d an tērēi autou ton logon alēthōs en toutōi hē agapē tou theou teteleiōtai en toutōi ginōskomen hoti en autōi esmen",
+      "literalGloss": "który/co zaś/a [partykuła] zachowywać/strzec on/sam [ten/ta/to] słowo naprawdę w ten [ten/ta/to] miłość [ten/ta/to] Bóg udoskonalać/dopełniać w ten poznawać/znać że/ponieważ w on/sam być",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.6",
+      "verseId": "1JN.2.6",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὁ λέγων ἐν αὐτῷ μένειν ὀφείλει καθὼς ἐκεῖνος περιεπάτησεν καὶ αὐτὸς περιπατεῖν.",
+      "transliteration": "ho legōn en autōi menein opheilei kathōs ekeinos periepatēsen kai autos peripatein",
+      "literalGloss": "[ten/ta/to] mówić w on/sam trwać/pozostawać powinien tak jak tamten/On chodzić i on/sam chodzić",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.7",
+      "verseId": "1JN.2.7",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ἀγαπητοί, οὐκ ἐντολὴν καινὴν γράφω ὑμῖν, ἀλλ’ ἐντολὴν παλαιὰν ἣν εἴχετε ἀπ’ ἀρχῆς· ἡ ἐντολὴ ἡ παλαιά ἐστιν ὁ λόγος ὃν ἠκούσατε.",
+      "transliteration": "Agapētoi ouk entolēn kainēn graphō hymin all entolēn palaian hēn eichete ap archēs hē entolē hē palaia estin ho logos hon ēkousate",
+      "literalGloss": "umiłowany nie przykazanie nowy pisać wy lecz przykazanie dawny który/co mieć od początek [ten/ta/to] przykazanie [ten/ta/to] dawny być [ten/ta/to] słowo który/co słyszeć/słuchać",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.8",
+      "verseId": "1JN.2.8",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "πάλιν ἐντολὴν καινὴν γράφω ὑμῖν, ὅ ἐστιν ἀληθὲς ἐν αὐτῷ καὶ ἐν ὑμῖν, ὅτι ἡ σκοτία παράγεται καὶ τὸ φῶς τὸ ἀληθινὸν ἤδη φαίνει.",
+      "transliteration": "palin entolēn kainēn graphō hymin ho estin alēthes en autōi kai en hymin hoti hē skotia paragetai kai to phōs to alēthinon ēdē phainei",
+      "literalGloss": "znowu/jednak przykazanie nowy pisać wy który/co być prawdziwy w on/sam i w wy że/ponieważ [ten/ta/to] ciemność przemijać i [ten/ta/to] światłość [ten/ta/to] prawdziwy już świecić",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.9",
+      "verseId": "1JN.2.9",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὁ λέγων ἐν τῷ φωτὶ εἶναι καὶ τὸν ἀδελφὸν αὐτοῦ μισῶν ἐν τῇ σκοτίᾳ ἐστὶν ἕως ἄρτι.",
+      "transliteration": "ho legōn en tōi phōti einai kai ton adelphon autou misōn en tēi skotiai estin heōs arti",
+      "literalGloss": "[ten/ta/to] mówić w [ten/ta/to] światłość być i [ten/ta/to] brat on/sam nienawidzić w [ten/ta/to] ciemność być aż do dotąd/teraz",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.10",
+      "verseId": "1JN.2.10",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὁ ἀγαπῶν τὸν ἀδελφὸν αὐτοῦ ἐν τῷ φωτὶ μένει, καὶ σκάνδαλον ἐν αὐτῷ οὐκ ἔστιν·",
+      "transliteration": "ho agapōn ton adelphon autou en tōi phōti menei kai skandalon en autōi ouk estin",
+      "literalGloss": "[ten/ta/to] miłować [ten/ta/to] brat on/sam w [ten/ta/to] światłość trwać/pozostawać i zgorszenie/powód upadku w on/sam nie być",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.11",
+      "verseId": "1JN.2.11",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὁ δὲ μισῶν τὸν ἀδελφὸν αὐτοῦ ἐν τῇ σκοτίᾳ ἐστὶν καὶ ἐν τῇ σκοτίᾳ περιπατεῖ, καὶ οὐκ οἶδεν ποῦ ὑπάγει, ὅτι ἡ σκοτία ἐτύφλωσεν τοὺς ὀφθαλμοὺς αὐτοῦ.",
+      "transliteration": "ho de misōn ton adelphon autou en tēi skotiai estin kai en tēi skotiai peripatei kai ouk oiden pou hypagei hoti hē skotia etyphlōsen tous ophthalmous autou",
+      "literalGloss": "[ten/ta/to] zaś/a nienawidzić [ten/ta/to] brat on/sam w [ten/ta/to] ciemność być i w [ten/ta/to] ciemność chodzić i nie wiedzieć dokąd/gdzie iść/odchodzić że/ponieważ [ten/ta/to] ciemność zaślepić [ten/ta/to] oko on/sam",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.12",
+      "verseId": "1JN.2.12",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Γράφω ὑμῖν, τεκνία, ὅτι ἀφέωνται ὑμῖν αἱ ἁμαρτίαι διὰ τὸ ὄνομα αὐτοῦ·",
+      "transliteration": "Graphō hymin teknia hoti apheōntai hymin hai hamartiai dia to onoma autou",
+      "literalGloss": "pisać wy dziecię/dziecko że/ponieważ przebaczać/odpuszczać wy [ten/ta/to] grzech przez/ze względu na [ten/ta/to] imię on/sam",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.13",
+      "verseId": "1JN.2.13",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "γράφω ὑμῖν, πατέρες, ὅτι ἐγνώκατε τὸν ἀπ’ ἀρχῆς· γράφω ὑμῖν, νεανίσκοι, ὅτι νενικήκατε τὸν πονηρόν.",
+      "transliteration": "graphō hymin pateres hoti egnōkate ton ap archēs graphō hymin neaniskoi hoti nenikēkate ton ponēron",
+      "literalGloss": "pisać wy Ojciec że/ponieważ poznawać/znać [ten/ta/to] od początek pisać wy młodzieniec że/ponieważ zwyciężać [ten/ta/to] Zły/zły",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.14",
+      "verseId": "1JN.2.14",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἔγραψα ὑμῖν, παιδία, ὅτι ἐγνώκατε τὸν πατέρα· ἔγραψα ὑμῖν, πατέρες, ὅτι ἐγνώκατε τὸν ἀπ’ ἀρχῆς· ἔγραψα ὑμῖν, νεανίσκοι, ὅτι ἰσχυροί ἐστε καὶ ὁ λόγος τοῦ θεοῦ ἐν ὑμῖν μένει καὶ νενικήκατε τὸν πονηρόν.",
+      "transliteration": "egrapsa hymin paidia hoti egnōkate ton patera egrapsa hymin pateres hoti egnōkate ton ap archēs egrapsa hymin neaniskoi hoti ischyroi este kai ho logos tou theou en hymin menei kai nenikēkate ton ponēron",
+      "literalGloss": "pisać wy dziecko że/ponieważ poznawać/znać [ten/ta/to] Ojciec pisać wy Ojciec że/ponieważ poznawać/znać [ten/ta/to] od początek pisać wy młodzieniec że/ponieważ mocny być i [ten/ta/to] słowo [ten/ta/to] Bóg w wy trwać/pozostawać i zwyciężać [ten/ta/to] Zły/zły",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.15",
+      "verseId": "1JN.2.15",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Μὴ ἀγαπᾶτε τὸν κόσμον μηδὲ τὰ ἐν τῷ κόσμῳ. ἐάν τις ἀγαπᾷ τὸν κόσμον, οὐκ ἔστιν ἡ ἀγάπη τοῦ πατρὸς ἐν αὐτῷ·",
+      "transliteration": "Mē agapate ton kosmon mēde ta en tōi kosmōi ean tis agapai ton kosmon ouk estin hē agapē tou patros en autōi",
+      "literalGloss": "nie miłować [ten/ta/to] świat ani [ten/ta/to] w [ten/ta/to] świat jeśli ktoś/coś miłować [ten/ta/to] świat nie być [ten/ta/to] miłość [ten/ta/to] Ojciec w on/sam",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.16",
+      "verseId": "1JN.2.16",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὅτι πᾶν τὸ ἐν τῷ κόσμῳ, ἡ ἐπιθυμία τῆς σαρκὸς καὶ ἡ ἐπιθυμία τῶν ὀφθαλμῶν καὶ ἡ ἀλαζονεία τοῦ βίου, οὐκ ἔστιν ἐκ τοῦ πατρός, ἀλλὰ ἐκ τοῦ κόσμου ἐστίν·",
+      "transliteration": "hoti pan to en tōi kosmōi hē epithymia tēs sarkos kai hē epithymia tōn ophthalmōn kai hē alazoneia tou biou ouk estin ek tou patros alla ek tou kosmou estin",
+      "literalGloss": "że/ponieważ każdy/wszystek [ten/ta/to] w [ten/ta/to] świat [ten/ta/to] pożądanie [ten/ta/to] ciało i [ten/ta/to] pożądanie [ten/ta/to] oko i [ten/ta/to] pycha/chełpliwość [ten/ta/to] życie/dobra życia nie być z [ten/ta/to] Ojciec lecz z [ten/ta/to] świat być",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.17",
+      "verseId": "1JN.2.17",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ ὁ κόσμος παράγεται καὶ ἡ ἐπιθυμία αὐτοῦ, ὁ δὲ ποιῶν τὸ θέλημα τοῦ θεοῦ μένει εἰς τὸν αἰῶνα.",
+      "transliteration": "kai ho kosmos paragetai kai hē epithymia autou ho de poiōn to thelēma tou theou menei eis ton aiōna",
+      "literalGloss": "i [ten/ta/to] świat przemijać i [ten/ta/to] pożądanie on/sam [ten/ta/to] zaś/a czynić [ten/ta/to] wola [ten/ta/to] Bóg trwać/pozostawać do/w/ku [ten/ta/to] wiek/wieczność",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.18",
+      "verseId": "1JN.2.18",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Παιδία, ἐσχάτη ὥρα ἐστίν, καὶ καθὼς ἠκούσατε ὅτι ἀντίχριστος ἔρχεται, καὶ νῦν ἀντίχριστοι πολλοὶ γεγόνασιν· ὅθεν γινώσκομεν ὅτι ἐσχάτη ὥρα ἐστίν.",
+      "transliteration": "Paidia eschatē hōra estin kai kathōs ēkousate hoti antichristos erchetai kai nyn antichristoi polloi gegonasin hothen ginōskomen hoti eschatē hōra estin",
+      "literalGloss": "dziecko ostatni godzina być i tak jak słyszeć/słuchać że/ponieważ antychryst przychodzić i teraz antychryst wielu/liczny stawać się/pojawiać się stąd/po tym poznawać/znać że/ponieważ ostatni godzina być",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.19",
+      "verseId": "1JN.2.19",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐξ ἡμῶν ἐξῆλθαν, ἀλλ’ οὐκ ἦσαν ἐξ ἡμῶν· εἰ γὰρ ἐξ ἡμῶν ἦσαν, μεμενήκεισαν ἂν μεθ’ ἡμῶν· ἀλλ’ ἵνα φανερωθῶσιν ὅτι οὐκ εἰσὶν πάντες ἐξ ἡμῶν.",
+      "transliteration": "ex hēmōn exēlthan all ouk ēsan ex hēmōn ei gar ex hēmōn ēsan memenēkeisan an meth hēmōn all hina phanerōthōsin hoti ouk eisin pantes ex hēmōn",
+      "literalGloss": "z my wychodzić lecz nie być z my jeśli/czy bowiem z my być trwać/pozostawać [partykuła] z my lecz aby objawiać że/ponieważ nie być każdy/wszystek z my",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.20",
+      "verseId": "1JN.2.20",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ ὑμεῖς χρῖσμα ἔχετε ἀπὸ τοῦ ἁγίου καὶ οἴδατε πάντες·",
+      "transliteration": "kai hymeis chrisma echete apo tou hagiou kai oidate pantes",
+      "literalGloss": "i wy namaszczenie mieć od [ten/ta/to] święty i wiedzieć każdy/wszystek",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.21",
+      "verseId": "1JN.2.21",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "οὐκ ἔγραψα ὑμῖν ὅτι οὐκ οἴδατε τὴν ἀλήθειαν, ἀλλ’ ὅτι οἴδατε αὐτήν, καὶ ὅτι πᾶν ψεῦδος ἐκ τῆς ἀληθείας οὐκ ἔστιν.",
+      "transliteration": "ouk egrapsa hymin hoti ouk oidate tēn alētheian all hoti oidate autēn kai hoti pan pseudos ek tēs alētheias ouk estin",
+      "literalGloss": "nie pisać wy że/ponieważ nie wiedzieć [ten/ta/to] prawda lecz że/ponieważ wiedzieć on/sam i że/ponieważ każdy/wszystek kłamstwo z [ten/ta/to] prawda nie być",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.22",
+      "verseId": "1JN.2.22",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "τίς ἐστιν ὁ ψεύστης εἰ μὴ ὁ ἀρνούμενος ὅτι Ἰησοῦς οὐκ ἔστιν ὁ χριστός; οὗτός ἐστιν ὁ ἀντίχριστος, ὁ ἀρνούμενος τὸν πατέρα καὶ τὸν υἱόν.",
+      "transliteration": "tis estin ho pseustēs ei mē ho arnoumenos hoti Iēsous ouk estin ho christos houtos estin ho antichristos ho arnoumenos ton patera kai ton huion",
+      "literalGloss": "kto/co być [ten/ta/to] kłamca jeśli/czy nie [ten/ta/to] wypierać się/zaprzeczać że/ponieważ Jezus nie być [ten/ta/to] Chrystus/Mesjasz ten być [ten/ta/to] antychryst [ten/ta/to] wypierać się/zaprzeczać [ten/ta/to] Ojciec i [ten/ta/to] Syn",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.23",
+      "verseId": "1JN.2.23",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "πᾶς ὁ ἀρνούμενος τὸν υἱὸν οὐδὲ τὸν πατέρα ἔχει· ὁ ὁμολογῶν τὸν υἱὸν καὶ τὸν πατέρα ἔχει.",
+      "transliteration": "pas ho arnoumenos ton huion oude ton patera echei ho homologōn ton huion kai ton patera echei",
+      "literalGloss": "każdy/wszystek [ten/ta/to] wypierać się/zaprzeczać [ten/ta/to] Syn ani [ten/ta/to] Ojciec mieć [ten/ta/to] wyznawać [ten/ta/to] Syn i [ten/ta/to] Ojciec mieć",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.24",
+      "verseId": "1JN.2.24",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὑμεῖς ὃ ἠκούσατε ἀπ’ ἀρχῆς, ἐν ὑμῖν μενέτω· ἐὰν ἐν ὑμῖν μείνῃ ὃ ἀπ’ ἀρχῆς ἠκούσατε, καὶ ὑμεῖς ἐν τῷ υἱῷ καὶ ἐν τῷ πατρὶ μενεῖτε.",
+      "transliteration": "hymeis ho ēkousate ap archēs en hymin menetō ean en hymin meinēi ho ap archēs ēkousate kai hymeis en tōi huiōi kai en tōi patri meneite",
+      "literalGloss": "wy który/co słyszeć/słuchać od początek w wy trwać/pozostawać jeśli w wy trwać/pozostawać który/co od początek słyszeć/słuchać i wy w [ten/ta/to] Syn i w [ten/ta/to] Ojciec trwać/pozostawać",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.25",
+      "verseId": "1JN.2.25",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ αὕτη ἐστὶν ἡ ἐπαγγελία ἣν αὐτὸς ἐπηγγείλατο ἡμῖν, τὴν ζωὴν τὴν αἰώνιον.",
+      "transliteration": "kai hautē estin hē epangelia hēn autos epēngeilato hēmin tēn zōēn tēn aiōnion",
+      "literalGloss": "i ten być [ten/ta/to] obietnica który/co on/sam obiecywać my [ten/ta/to] życie [ten/ta/to] wieczny",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.26",
+      "verseId": "1JN.2.26",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ταῦτα ἔγραψα ὑμῖν περὶ τῶν πλανώντων ὑμᾶς.",
+      "transliteration": "Tauta egrapsa hymin peri tōn planōntōn hymas",
+      "literalGloss": "ten pisać wy o/za [ten/ta/to] zwodzić wy",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.27",
+      "verseId": "1JN.2.27",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ ὑμεῖς τὸ χρῖσμα ὃ ἐλάβετε ἀπ’ αὐτοῦ μένει ἐν ὑμῖν, καὶ οὐ χρείαν ἔχετε ἵνα τις διδάσκῃ ὑμᾶς· ἀλλ’ ὡς τὸ αὐτοῦ χρῖσμα διδάσκει ὑμᾶς περὶ πάντων, καὶ ἀληθές ἐστιν καὶ οὐκ ἔστιν ψεῦδος, καὶ καθὼς ἐδίδαξεν ὑμᾶς, μένετε ἐν αὐτῷ.",
+      "transliteration": "kai hymeis to chrisma ho elabete ap autou menei en hymin kai ou chreian echete hina tis didaskēi hymas all hōs to autou chrisma didaskei hymas peri pantōn kai alēthes estin kai ouk estin pseudos kai kathōs edidaxen hymas menete en autōi",
+      "literalGloss": "i wy [ten/ta/to] namaszczenie który/co otrzymywać/przyjmować od on/sam trwać/pozostawać w wy i nie potrzeba mieć aby ktoś/coś nauczać wy lecz jak [ten/ta/to] on/sam namaszczenie nauczać wy o/za każdy/wszystek i prawdziwy być i nie być kłamstwo i tak jak nauczać wy trwać/pozostawać w on/sam",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.28",
+      "verseId": "1JN.2.28",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Καὶ νῦν, τεκνία, μένετε ἐν αὐτῷ, ἵνα ἐὰν φανερωθῇ σχῶμεν παρρησίαν καὶ μὴ αἰσχυνθῶμεν ἀπ’ αὐτοῦ ἐν τῇ παρουσίᾳ αὐτοῦ.",
+      "transliteration": "Kai nyn teknia menete en autōi hina ean phanerōthēi schōmen parrēsian kai mē aischynthōmen ap autou en tēi parousiai autou",
+      "literalGloss": "i teraz dziecię/dziecko trwać/pozostawać w on/sam aby jeśli objawiać mieć śmiałość i nie zostać zawstydzonym od on/sam w [ten/ta/to] przyjście on/sam",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.2.29",
+      "verseId": "1JN.2.29",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐὰν εἰδῆτε ὅτι δίκαιός ἐστιν, γινώσκετε ὅτι πᾶς ὁ ποιῶν τὴν δικαιοσύνην ἐξ αὐτοῦ γεγέννηται.",
+      "transliteration": "ean eidēte hoti dikaios estin ginōskete hoti pas ho poiōn tēn dikaiosynēn ex autou gegennētai",
+      "literalGloss": "jeśli wiedzieć że/ponieważ sprawiedliwy być poznawać/znać że/ponieważ każdy/wszystek [ten/ta/to] czynić [ten/ta/to] sprawiedliwość z on/sam zrodzić",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.1jn2.parakletos",
+      "term": "παράκλητος · τεκνία / παιδία (w. 1, 12–14, 18, 28)",
+      "verseRefs": [
+        "1JN.2.1",
+        "1JN.2.12",
+        "1JN.2.14",
+        "1JN.2.18",
+        "1JN.2.28"
+      ],
+      "status": "zweryfikowane (oczekuje na niezależną recenzję)",
+      "summary": "Słowo παράκλητος („Orędownik”, „Rzecznik” — ten, kto staje po naszej stronie u Ojca) występuje w Nowym Testamencie wyłącznie w pismach Janowych (J 14,16.26; 15,26; 16,7 o Duchu Świętym oraz tutaj o Jezusie Chrystusie). Jan używa także dwóch czułych określeń odbiorców: zdrobnienia τεκνία („drogie dzieci / dzieciątka”, por. J 13,33) w w. 1.12.28 oraz παιδία („dzieci”) w w. 14.18."
+    },
+    {
+      "id": "study.1jn2.hilasmos",
+      "term": "ἱλασμός (w. 2)",
+      "verseRefs": [
+        "1JN.2.2"
+      ],
+      "status": "zweryfikowane (oczekuje na niezależną recenzję)",
+      "summary": "Rzeczownik ἱλασμός (występujący w NT tylko w 1 J 2,2 i 4,10; w Septuagincie powiązany z dniem pojednania i przebłagalnią ἱλαστήριον w Kpł 16) obejmuje zarazem usunięcie winy grzechu, jak i przywrócenie pojednania z Bogiem („przebłaganie / ofiara przebłagalna”). W 1 J 4,10 podkreślono, że to sam Bóg z miłości posłał Syna jako ἱλασμός — nie jest to więc pogańskie ułagadzanie niechętnego bóstwa."
+    },
+    {
+      "id": "study.1jn2.ginosko_teleioo",
+      "term": "ἐγνώκαμεν · τετελείωται · περιπατέω (w. 3–6)",
+      "verseRefs": [
+        "1JN.2.3",
+        "1JN.2.4",
+        "1JN.2.5",
+        "1JN.2.6"
+      ],
+      "status": "zweryfikowane (oczekuje na niezależną recenzję)",
+      "summary": "Greckie perfectum ἐγνώκαμεν / ἔγνωκα (w. 3–4) wyraża poznanie, które trwa jako obecna relacja („poznaliśmy i znamy”). Czasownik τελειόω („stała się doskonała / osiągnęła pełnię”, w. 5) oznacza dojrzałość i osiągnięcie celu, nie bezbłędny perfekcjonizm. Zwrot περιπατεῖν (w. 6, dosł. „chodzić”, oddany tu „postępować”) kontynuuje obraz drogi życia z 1,6–7."
+    },
+    {
+      "id": "study.1jn2.skandalon_bios",
+      "term": "σκάνδαλον · ἀλαζονεία τοῦ βίου (w. 10, 15–17)",
+      "verseRefs": [
+        "1JN.2.10",
+        "1JN.2.15",
+        "1JN.2.16",
+        "1JN.2.17"
+      ],
+      "status": "zweryfikowane (oczekuje na niezależną recenzję)",
+      "summary": "Słowo σκάνδαλον (w. 10, „zgorszenie”) dosłownie oznacza kamień lub przeszkodę powodującą potknięcie i upadek — kto miłuje brata, idzie w świetle i nie potyka się w ciemności (w. 11). W w. 16 ἀλαζονεία τοῦ βίου („pycha życia”) używa słowa βίος (dobra materialne, styl życia, majętność — por. 3,17), odróżniając je od ζωή (życie duchowe i wieczne)."
+    },
+    {
+      "id": "study.1jn2.arneomai_chrisma",
+      "term": "ἀρνέομαι · χρῖσμα · παρρησία (w. 20–28)",
+      "verseRefs": [
+        "1JN.2.20",
+        "1JN.2.22",
+        "1JN.2.23",
+        "1JN.2.27",
+        "1JN.2.28"
+      ],
+      "status": "zweryfikowane (oczekuje na niezależną recenzję)",
+      "summary": "Czasownik ἀρνέομαι z biernikiem osoby (w. 22–23) oznacza wyparcie się lub odrzucenie Osoby („wypiera się Ojca i Syna”, por. J 13,38 BCC). Słowo χρῖσμα („namaszczenie”, w. 20.27) nawiązuje do daru Ducha i prawdy Ewangelii, a παρρησία („śmiałość”, w. 28) wyraża wolną od wstydu i lęku ufność przed Chrystusem w dniu Jego przyjścia (παρουσία)."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.1JN.2.7.agapetoi",
+      "verseId": "1JN.2.7",
+      "title": "1 J 2,7 — „Umiłowani” vs „Bracia” oraz drugie „od początku”",
+      "note": "SBLGNT (א, A, B, C, P) czyta zwrot Ἀγαπητοί („Umiłowani”) i nie powtarza ἀπ᾽ ἀρχῆς na końcu zdania. TR/UBG czytają Ἀδελφοί („Bracia”) z końcowym ἀπ᾽ ἀρχῆς."
+    },
+    {
+      "id": "variant.1JN.2.13-14.division",
+      "verseId": "1JN.2.14",
+      "title": "1 J 2,13–14 — „Napisałem wam, dzieci” (ἔγραψα) w w. 14 vs „Piszę” w w. 13",
+      "note": "Wydania krytyczne (SBLGNT, NA28) łączą zdanie „Napisałem wam, dzieci, ponieważ poznaliście Ojca” z triadą aorystów w w. 14 (ἔγραψα — א, A, B, C). TR/UBG kończą w. 13 czasem teraźniejszym γράφω."
+    },
+    {
+      "id": "variant.1JN.2.20.pantes",
+      "verseId": "1JN.2.20",
+      "title": "1 J 2,20 — „wszyscy wiecie” (πάντες) vs „wiecie wszystko” (πάντα)",
+      "note": "Różnica jednej litery: SBLGNT (א, B, Ψ) ma mianownik liczby mnogiej πάντες („wszyscy wiecie [prawdę]”, co rozwija w. 21), natomiast tradycja bizantyjska / TR / UBG (A, C, K, L) czyta biernik πάντα („wiecie wszystko”)."
+    },
+    {
+      "id": "variant.1JN.2.23.second_half",
+      "verseId": "1JN.2.23",
+      "title": "1 J 2,23 — obecność zdania „Kto wyznaje Syna, ma także Ojca”",
+      "note": "Zdanie to znajduje się w najlepszych świadkach greckich (א, A, B, C, P, SBLGNT); wypadło w części późnych rękopisów przez homoioteleuton (powtórzenie słów τὸν πατέρα ἔχει)."
+    },
+    {
+      "id": "variant.1JN.2.27.menete",
+      "verseId": "1JN.2.27",
+      "title": "1 J 2,27 — „Jego namaszczenie” i tryb rozkazujący „trwajcie”",
+      "note": "SBLGNT czyta τὸ αὐτοῦ χρῖσμα („Jego namaszczenie”) oraz tryb rozkazujący μένετε („trwajcie”, por. w. 28); TR/UBG mają τὸ αὐτὸ χρῖσμα („to namaszczenie”) i formę przyszłą μενεῖτε („pozostaniecie”)."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.1JN.2.1-29",
+      "verseRange": "1–29",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Co dziś naprawdę zajmuje moje serce — przemijający świat czy trwanie w Chrystusie i miłości do brata?",
+      "guidance": "Jan pisze z czułością ojca: nie chce, byśmy grzeszyli, ale kiedy upadniemy, nie odsyła nas w rozpacz — wskazuje na Orędownika u Ojca. Dojrzałość wiary nie polega na głośnych deklaracjach, lecz na cichym trwaniu w słowie, które usłyszeliśmy od początku.",
+      "prayerFocus": "Panie Jezu, mój sprawiedliwy Orędowniku u Ojca, strzeż mojego serca przed tym, co przemija. Naucz mnie trwać w Tobie tak głęboko, bym w dniu Twojego przyjścia stanął przed Tobą ze śmiałością i radością."
+    }
+  ]
 }

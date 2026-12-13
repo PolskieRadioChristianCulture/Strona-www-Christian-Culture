@@ -7,7 +7,7 @@
   "chapter": 1,
   "expectedVerseCount": 10,
   "edition": "bcc-pl",
-  "revision": "0.1.0",
+  "revision": "0.2.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "sblgnt",
@@ -17,11 +17,11 @@
   "approval": {
     "approvedBy": "Czarek (L0)",
     "approvedAt": "2026-12-13",
-    "decisionId": "BCC-DEC-007"
+    "decisionId": "BCC-DEC-009"
   },
   "reviewStatus": "pending",
   "updatedAt": "2026-12-13",
-  "editorialNotice": "Pierwszy List Jana (v0.1.0) — opublikowany decyzją L0, bez niezależnej recenzji.",
+  "editorialNotice": "Wersja robocza, bez niezależnej recenzji (v0.2.0 — opublikowana decyzją L0 BCC-DEC-009, 13 grudnia 2026 r.). Uzupełniono pełne Warstwy II–IV ze zweryfikowanego korpusu SBLGNT (morphgnt/sblgnt + STEPBible), dodano przypisy i warianty tekstualne (w tym 1 J 5,7–8) oraz poprawiono błędy składniowe (2,22–23; 3,20; 4,2; 4,15–16).",
   "chapterTitle": "Rozdział pierwszy",
   "pericopes": [
     {
@@ -41,10 +41,16 @@
       "number": 1,
       "text": "To, co było od początku, co usłyszeliśmy, co zobaczyliśmy naszymi oczami, na co patrzyliśmy i czego dotknęły nasze ręce — o Słowie życia —",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.1.1"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": [],
+      "studyRefs": [
+        "study.1jn1.logos_zoes"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.1.1-10"
+      ],
       "pericope": "Słowo życia",
       "paragraphStart": true
     },
@@ -53,40 +59,65 @@
       "number": 2,
       "text": "a życie zostało objawione i zobaczyliśmy je, i świadczymy, i zwiastujemy wam życie wieczne, które było u Ojca i zostało nam objawione —",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.1.2"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn1.logos_zoes"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.1.1-10"
+      ]
     },
     {
       "id": "1JN.1.3",
       "number": 3,
       "text": "to, co zobaczyliśmy i usłyszeliśmy, zwiastujemy także wam, abyście i wy mieli wspólnotę z nami. A nasza wspólnota jest z Ojcem i z Jego Synem, Jezusem Chrystusem.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.1.3"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn1.koinonia"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.1.1-10"
+      ]
     },
     {
       "id": "1JN.1.4",
       "number": 4,
       "text": "I piszemy to, aby nasza radość była pełna.",
       "status": "draft",
-      "sourceRefs": [],
-      "variants": [],
+      "sourceRefs": [
+        "original.1JN.1.4"
+      ],
+      "variants": [
+        "variant.1JN.1.4.joy"
+      ],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.1.1-10"
+      ],
+      "footnoteRef": 1
     },
     {
       "id": "1JN.1.5",
       "number": 5,
       "text": "A takie jest przesłanie, które usłyszeliśmy od Niego i zwiastujemy wam: Bóg jest światłością i nie ma w Nim żadnej ciemności.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.1.5"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": [],
+      "studyRefs": [
+        "study.1jn1.phos_peripateo"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.1.1-10"
+      ],
       "pericope": "Bóg jest światłością",
       "paragraphStart": true
     },
@@ -95,55 +126,268 @@
       "number": 6,
       "text": "Jeśli mówimy, że mamy z Nim wspólnotę, a chodzimy w ciemności, kłamiemy i nie czynimy prawdy.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.1.6"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn1.koinonia",
+        "study.1jn1.phos_peripateo"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.1.1-10"
+      ]
     },
     {
       "id": "1JN.1.7",
       "number": 7,
       "text": "Lecz jeśli chodzimy w światłości, tak jak On jest w światłości, mamy wspólnotę ze sobą nawzajem, a krew Jezusa, Jego Syna, oczyszcza nas z każdego grzechu.",
       "status": "draft",
-      "sourceRefs": [],
-      "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "sourceRefs": [
+        "original.1JN.1.7"
+      ],
+      "variants": [
+        "variant.1JN.1.7.jesus"
+      ],
+      "studyRefs": [
+        "study.1jn1.koinonia",
+        "study.1jn1.phos_peripateo"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.1.1-10"
+      ],
+      "footnoteRef": 2
     },
     {
       "id": "1JN.1.8",
       "number": 8,
       "text": "Jeśli mówimy, że nie mamy grzechu, zwodzimy samych siebie i nie ma w nas prawdy.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.1.8"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn1.homologeo"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.1.1-10"
+      ]
     },
     {
       "id": "1JN.1.9",
       "number": 9,
       "text": "Jeśli wyznajemy nasze grzechy, On jest wierny i sprawiedliwy, aby przebaczyć nam grzechy i oczyścić nas z wszelkiej nieprawości.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.1.9"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn1.homologeo"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.1.1-10"
+      ]
     },
     {
       "id": "1JN.1.10",
       "number": 10,
       "text": "Jeśli mówimy, że nie zgrzeszyliśmy, czynimy Go kłamcą i nie ma w nas Jego słowa.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.1.10"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn1.homologeo"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.1.1-10"
+      ]
     }
   ],
-  "footnotes": [],
-  "originalLayer": [],
-  "studyNotes": [],
-  "variants": [],
-  "reflections": []
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "text": "Wariant tekstualny: najstarsze rękopisy (א, B, L oraz SBLGNT) czytają „aby nasza radość była pełna” (ἡ χαρὰ ἡμῶν); tradycja bizantyjska i Textus Receptus (UBG) mają „piszemy wam, aby wasza radość była pełna” (ὑμῖν ... ὑμῶν)."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "text": "Wariant tekstualny: SBLGNT (א, B, C) czyta „krew Jezusa, Jego Syna”; późniejsze rękopisy i Textus Receptus (UBG) dodają tytuł „Chrystusa” („Jezusa Chrystusa, Jego Syna”)."
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.1JN.1.1",
+      "verseId": "1JN.1.1",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ὃ ἦν ἀπ’ ἀρχῆς, ὃ ἀκηκόαμεν, ὃ ἑωράκαμεν τοῖς ὀφθαλμοῖς ἡμῶν, ὃ ἐθεασάμεθα καὶ αἱ χεῖρες ἡμῶν ἐψηλάφησαν, περὶ τοῦ λόγου τῆς ζωῆς—",
+      "transliteration": "Ho ēn ap archēs ho akēkoamen ho heōrakamen tois ophthalmois hēmōn ho etheasametha kai hai cheires hēmōn epsēlaphēsan peri tou logou tēs zōēs",
+      "literalGloss": "który/co być od początek który/co słyszeć/słuchać który/co widzieć [ten/ta/to] oko my który/co patrzeć/oglądać i [ten/ta/to] ręka my dotykać o/za [ten/ta/to] słowo [ten/ta/to] życie",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.1.2",
+      "verseId": "1JN.1.2",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ ἡ ζωὴ ἐφανερώθη, καὶ ἑωράκαμεν καὶ μαρτυροῦμεν καὶ ἀπαγγέλλομεν ὑμῖν τὴν ζωὴν τὴν αἰώνιον ἥτις ἦν πρὸς τὸν πατέρα καὶ ἐφανερώθη ἡμῖν—",
+      "transliteration": "kai hē zōē ephanerōthē kai heōrakamen kai martyroumen kai apangellomen hymin tēn zōēn tēn aiōnion hētis ēn pros ton patera kai ephanerōthē hēmin",
+      "literalGloss": "i [ten/ta/to] życie objawiać i widzieć i świadczyć i oznajmiać/zwiastować wy [ten/ta/to] życie [ten/ta/to] wieczny który być u/wobec/ku [ten/ta/to] Ojciec i objawiać my",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.1.3",
+      "verseId": "1JN.1.3",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὃ ἑωράκαμεν καὶ ἀκηκόαμεν ἀπαγγέλλομεν καὶ ὑμῖν, ἵνα καὶ ὑμεῖς κοινωνίαν ἔχητε μεθ’ ἡμῶν· καὶ ἡ κοινωνία δὲ ἡ ἡμετέρα μετὰ τοῦ πατρὸς καὶ μετὰ τοῦ υἱοῦ αὐτοῦ Ἰησοῦ Χριστοῦ·",
+      "transliteration": "ho heōrakamen kai akēkoamen apangellomen kai hymin hina kai hymeis koinōnian echēte meth hēmōn kai hē koinōnia de hē hēmetera meta tou patros kai meta tou huiou autou Iēsou Christou",
+      "literalGloss": "który/co widzieć i słyszeć/słuchać oznajmiać/zwiastować i wy aby i wy wspólnota mieć z my i [ten/ta/to] wspólnota zaś/a [ten/ta/to] nasz z [ten/ta/to] Ojciec i z [ten/ta/to] Syn on/sam Jezus Chrystus/Mesjasz",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.1.4",
+      "verseId": "1JN.1.4",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ ταῦτα γράφομεν ἡμεῖς ἵνα ἡ χαρὰ ἡμῶν ᾖ πεπληρωμένη.",
+      "transliteration": "kai tauta graphomen hēmeis hina hē chara hēmōn ēi peplērōmenē",
+      "literalGloss": "i ten pisać my aby [ten/ta/to] radość my być wypełniać",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.1.5",
+      "verseId": "1JN.1.5",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Καὶ ἔστιν αὕτη ἡ ἀγγελία ἣν ἀκηκόαμεν ἀπ’ αὐτοῦ καὶ ἀναγγέλλομεν ὑμῖν, ὅτι ὁ θεὸς φῶς ἐστιν καὶ σκοτία ἐν αὐτῷ οὐκ ἔστιν οὐδεμία.",
+      "transliteration": "Kai estin hautē hē angelia hēn akēkoamen ap autou kai anangellomen hymin hoti ho theos phōs estin kai skotia en autōi ouk estin oudemia",
+      "literalGloss": "i być ten [ten/ta/to] przesłanie który/co słyszeć/słuchać od on/sam i oznajmiać/zwiastować wy że/ponieważ [ten/ta/to] Bóg światłość być i ciemność w on/sam nie być nikt/żaden",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.1.6",
+      "verseId": "1JN.1.6",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐὰν εἴπωμεν ὅτι κοινωνίαν ἔχομεν μετ’ αὐτοῦ καὶ ἐν τῷ σκότει περιπατῶμεν, ψευδόμεθα καὶ οὐ ποιοῦμεν τὴν ἀλήθειαν·",
+      "transliteration": "ean eipōmen hoti koinōnian echomen met autou kai en tōi skotei peripatōmen pseudometha kai ou poioumen tēn alētheian",
+      "literalGloss": "jeśli mówić że/ponieważ wspólnota mieć z on/sam i w [ten/ta/to] ciemność chodzić kłamać i nie czynić [ten/ta/to] prawda",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.1.7",
+      "verseId": "1JN.1.7",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐὰν δὲ ἐν τῷ φωτὶ περιπατῶμεν ὡς αὐτός ἐστιν ἐν τῷ φωτί, κοινωνίαν ἔχομεν μετ’ ἀλλήλων καὶ τὸ αἷμα Ἰησοῦ τοῦ υἱοῦ αὐτοῦ καθαρίζει ἡμᾶς ἀπὸ πάσης ἁμαρτίας.",
+      "transliteration": "ean de en tōi phōti peripatōmen hōs autos estin en tōi phōti koinōnian echomen met allēlōn kai to haima Iēsou tou huiou autou katharizei hēmas apo pasēs hamartias",
+      "literalGloss": "jeśli zaś/a w [ten/ta/to] światłość chodzić jak on/sam być w [ten/ta/to] światłość wspólnota mieć z nawzajem i [ten/ta/to] krew Jezus [ten/ta/to] Syn on/sam oczyszczać my od każdy/wszystek grzech",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.1.8",
+      "verseId": "1JN.1.8",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐὰν εἴπωμεν ὅτι ἁμαρτίαν οὐκ ἔχομεν, ἑαυτοὺς πλανῶμεν καὶ ἡ ἀλήθεια οὐκ ἔστιν ἐν ἡμῖν.",
+      "transliteration": "ean eipōmen hoti hamartian ouk echomen heautous planōmen kai hē alētheia ouk estin en hēmin",
+      "literalGloss": "jeśli mówić że/ponieważ grzech nie mieć samego siebie zwodzić i [ten/ta/to] prawda nie być w my",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.1.9",
+      "verseId": "1JN.1.9",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐὰν ὁμολογῶμεν τὰς ἁμαρτίας ἡμῶν, πιστός ἐστιν καὶ δίκαιος ἵνα ἀφῇ ἡμῖν τὰς ἁμαρτίας καὶ καθαρίσῃ ἡμᾶς ἀπὸ πάσης ἀδικίας.",
+      "transliteration": "ean homologōmen tas hamartias hēmōn pistos estin kai dikaios hina aphēi hēmin tas hamartias kai katharisēi hēmas apo pasēs adikias",
+      "literalGloss": "jeśli wyznawać [ten/ta/to] grzech my wierny być i sprawiedliwy aby przebaczać/odpuszczać my [ten/ta/to] grzech i oczyszczać my od każdy/wszystek nieprawość",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.1.10",
+      "verseId": "1JN.1.10",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐὰν εἴπωμεν ὅτι οὐχ ἡμαρτήκαμεν, ψεύστην ποιοῦμεν αὐτὸν καὶ ὁ λόγος αὐτοῦ οὐκ ἔστιν ἐν ἡμῖν.",
+      "transliteration": "ean eipōmen hoti ouch hēmartēkamen pseustēn poioumen auton kai ho logos autou ouk estin en hēmin",
+      "literalGloss": "jeśli mówić że/ponieważ nie grzeszyć kłamca czynić on/sam i [ten/ta/to] słowo on/sam nie być w my",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.1jn1.logos_zoes",
+      "term": "περὶ τοῦ λόγου τῆς ζωῆς · πρὸς τὸν πατέρα (w. 1–2)",
+      "verseRefs": [
+        "1JN.1.1",
+        "1JN.1.2"
+      ],
+      "status": "zweryfikowane (oczekuje na niezależną recenzję)",
+      "summary": "Prolog listu bezpośrednio nawiązuje do Ewangelii Jana 1,1–4. Greckie formy perfectum ἀκηκόαμεν („usłyszeliśmy / słyszeliśmy”) i ἑωράκαμεν („zobaczyliśmy / widzieliśmy”) podkreślają trwały skutek bezpośredniego spotkania świadków, a aorysty ἐθεασάμεθα („uważnie oglądaliśmy”) i ἐψηλάφησαν („dotknęły”) akcentują historyczną realność wcielenia. Zwrot ἦν πρὸς τὸν πατέρα („było u Ojca”) odpowiada konstrukcji ἦν πρὸς τὸν θεόν z J 1,1–2 (oddanej tam „było z Bogiem”), wyrażając osobową więź twarzą w twarz."
+    },
+    {
+      "id": "study.1jn1.koinonia",
+      "term": "κοινωνία (w. 3, 6, 7)",
+      "verseRefs": [
+        "1JN.1.3",
+        "1JN.1.6",
+        "1JN.1.7"
+      ],
+      "status": "zweryfikowane (oczekuje na niezależną recenzję)",
+      "summary": "Greckie κοινωνία oznacza głębokie, wzajemne uczestnictwo i więź („wspólnota”), nie zaś jedynie formalną przynależność grupową. W 1 Liście Jana wspólnota wierzących ze sobą nawzajem wyrasta wprost ze wspólnoty z Ojcem i Jego Synem, Jezusem Chrystusem."
+    },
+    {
+      "id": "study.1jn1.phos_peripateo",
+      "term": "φῶς · σκοτία · περιπατέω (w. 5–7)",
+      "verseRefs": [
+        "1JN.1.5",
+        "1JN.1.6",
+        "1JN.1.7"
+      ],
+      "status": "zweryfikowane (oczekuje na niezależną recenzję)",
+      "summary": "Stwierdzenie „Bóg jest światłością” (ὁ θεὸς φῶς ἐστιν) wyraża absolutną czystość, prawdę i jawność Jego natury — wzmocnioną greckim podwójnym przeczeniem οὐκ ἔστιν οὐδεμία („nie ma w Nim żadnej ciemności”). Czasownik περιπατέω („chodzić”) oraz zwrot „czynić prawdę” (ποιεῖν τὴν ἀλήθειαν, por. J 3,21) to obrazy codziennego kierunku życia, a czas teraźniejszy καθαρίζει („oczyszcza”) wskazuje na nieustanne działanie krwi Jezusa."
+    },
+    {
+      "id": "study.1jn1.homologeo",
+      "term": "ὁμολογέω · ἀδικία (w. 8–10)",
+      "verseRefs": [
+        "1JN.1.8",
+        "1JN.1.9",
+        "1JN.1.10"
+      ],
+      "status": "zweryfikowane (oczekuje na niezależną recenzję)",
+      "summary": "Czasownik ὁμολογέω oznacza dosłownie „mówić to samo” — czyli szczerze zgodzić się z Bożą oceną naszego grzechu zamiast wypierać go przed samym sobą (w. 8.10). Podstawą przebaczenia i oczyszczenia z wszelkiej nieprawości (ἀδικία) jest wierność i sprawiedliwość samego Boga."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.1JN.1.4.joy",
+      "verseId": "1JN.1.4",
+      "title": "1 J 1,4 — „nasza radość” (ἡμῶν) vs „wasza radość” (ὑμῶν)",
+      "note": "Podstawa SBLGNT (kodeksy א, B, L) czyta „piszemy [my] to, aby nasza radość była pełna”, podkreślając apostolską wspólnotę radości z odbiorcami. Textus Receptus / UBG (A, C, K, P) czytają „piszemy wam, aby wasza radość była pełna”."
+    },
+    {
+      "id": "variant.1JN.1.7.jesus",
+      "verseId": "1JN.1.7",
+      "title": "1 J 1,7 — „Jezusa, Jego Syna” vs „Jezusa Chrystusa, Jego Syna”",
+      "note": "SBLGNT (א, B, C) zachowuje krótszą formę „Ἰησοῦ τοῦ υἱοῦ αὐτοῦ”. Tradycja bizantyjska i TR/UBG (A, K, P) rozszerzają imię o tytuł „Χριστοῦ”."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.1JN.1.1-10",
+      "verseRange": "1–10",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy przynoszę przed Boga swoje życie w prawdzie, czy próbuję ukrywać ciemne zakamarki za maską?",
+      "guidance": "Światłość Boga nie ma nas zawstydzić ani zmiażdżyć — ma nas uzdrowić i przywrócić do wspólnoty. Chodzenie w światłości nie polega na udawaniu bezgrzeszności, lecz na uczciwości serca, które nie ucieka od Ojca i ufa oczyszczającej krwi Jezusa.",
+      "prayerFocus": "Ojcze, Ty jesteś światłością i nie ma w Tobie żadnej ciemności. Daj mi odwagę żyć przed Tobą w prawdzie, szczerze wyznawać każdy grzech i doświadczać radości prawdziwej wspólnoty z Tobą i z ludźmi."
+    }
+  ]
 }

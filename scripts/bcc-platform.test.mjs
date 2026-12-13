@@ -848,19 +848,74 @@ test('BCC Share: All 21 chapters static HTML + JS + Mobile (1,2,8,21) & selected
   }
 });
 
-test('BCC 1 List Jana (1JN): all 5 chapters (105 verses) match canonical BCC layout, CSS/JS, and share attributes', async () => {
-  const { chapters } = loadBccData();
+test('BCC 1 List Jana (1JN v0.2.0): full 4 layers (105/105 SBLGNT), Comma Johanneum note, linguistic fixes, 16 official exports, modals & search parity', async () => {
+  const { chapters, changelog } = loadBccData();
   const oneJohnChapters = chapters
     .filter((c) => c.bookId === '1JN')
     .sort((a, b) => a.chapter - b.chapter);
   assert.equal(oneJohnChapters.length, 5, 'Must have 5 chapters of 1 John');
   const totalVerses = oneJohnChapters.reduce((sum, c) => sum + c.verses.length, 0);
   assert.equal(totalVerses, 105, '1 John must have 105 verses total');
+  assert.ok(changelog.entries.some((e) => e.revision === '0.5.1' && e.status === 'published'), 'v0.5.1 changelog entry for 1JN v0.2.0 required');
 
   const bookIndexHtml = fs.readFileSync(path.join(BCC_DIR, '1-jana', 'index.html'), 'utf8');
   assert.match(bookIndexHtml, /\/biblia-christian-culture\/css\/bcc\.css/);
   assert.match(bookIndexHtml, /\/biblia-christian-culture\/js\/bcc-reader\.js/);
   assert.match(bookIndexHtml, /Pierwszy List Jana/);
+
+  // Data integrity: v0.2.0, BCC-DEC-009, 100% originalLayer, non-empty footnotes/variants/studyNotes/reflections
+  for (const ch of oneJohnChapters) {
+    assert.equal(ch.revision, '0.2.0', `1JN ch ${ch.chapter} must be v0.2.0`);
+    assert.equal(ch.approval?.decisionId, 'BCC-DEC-009', `1JN ch ${ch.chapter} must reference BCC-DEC-009`);
+    assert.equal(ch.originalLayer.length, ch.verses.length, `1JN ch ${ch.chapter} must have 100% SBLGNT originalLayer`);
+    assert.ok(ch.footnotes.length >= 2, `1JN ch ${ch.chapter} must have footnotes`);
+    assert.ok(ch.variants.length >= 2, `1JN ch ${ch.chapter} must have textual variants`);
+    assert.ok(ch.studyNotes.length >= 3, `1JN ch ${ch.chapter} must have studyNotes`);
+    assert.ok(ch.reflections.length >= 1, `1JN ch ${ch.chapter} must have personal reflection`);
+  }
+
+  // Verified linguistic fixes and pure SBLGNT (no Comma Johanneum interpolation in 1 J 5:7 Greek)
+  const ch2 = oneJohnChapters.find((c) => c.chapter === 2);
+  const ch3 = oneJohnChapters.find((c) => c.chapter === 3);
+  const ch4 = oneJohnChapters.find((c) => c.chapter === 4);
+  const ch5 = oneJohnChapters.find((c) => c.chapter === 5);
+  assert.match(ch2.verses.find((v) => v.number === 22).text, /wypiera się Ojca i Syna/);
+  assert.match(ch2.verses.find((v) => v.number === 23).text, /wypiera się Syna, nie ma także Ojca/);
+  assert.match(ch3.verses.find((v) => v.number === 20).text, /jeśli nasze serce nas oskarża, to Bóg jest większy/);
+  assert.match(ch4.verses.find((v) => v.number === 15).text, /w tym trwa Bóg, a on w Bogu/);
+  assert.match(ch4.verses.find((v) => v.number === 16).text, /pokładamy w niej ufność/);
+  const orig57 = ch5.originalLayer.find((o) => o.verseId === '1JN.5.7');
+  assert.ok(orig57 && orig57.greekFocus.includes('ὅτι τρεῖς εἰσιν οἱ μαρτυροῦντες'), '1JN 5:7 must use pure SBLGNT Greek');
+  assert.equal(orig57.greekFocus.includes('οὐρανῷ'), false, '1JN 5:7 originalLayer must NOT contain TR Comma Johanneum');
+  assert.ok(ch5.footnotes.some((f) => /Comma Johanneum/i.test(f.text)), '1JN 5 must include Comma Johanneum footnote');
+
+  // Official 1JN exports parity (16 1JN files + 16 JHN files = 32 total, all EPUBCheck PASS)
+  const manifest = JSON.parse(fs.readFileSync(path.join(BCC_DIR, 'exports', 'manifest.json'), 'utf8'));
+  assert.ok(manifest.files.length >= 32, `Expected >= 32 total export files (JHN + 1JN), got ${manifest.files.length}`);
+  const oneJohnExports = manifest.files.filter((f) => f.bookId === '1JN');
+  assert.equal(oneJohnExports.length, 16, 'Expected 16 official export files for 1JN');
+  for (const f of oneJohnExports) {
+    if (f.format === 'EPUB') assert.equal(f.epubcheck, 'PASS', `EPUBCheck must pass for ${f.filename}`);
+  }
+  const oneJohnTxt = fs.readFileSync(path.join(BCC_DIR, 'exports', 'bcc-1-jana-zakres-01-05-z-05-pl-czytelnicze-v0.2.0.txt'), 'utf8');
+  const oneJohnPdfBuf = fs.readFileSync(path.join(BCC_DIR, 'exports', 'bcc-1-jana-zakres-01-05-z-05-pl-czytelnicze-v0.2.0.pdf'));
+  const oneJohnParser = new PDFParse({ data: oneJohnPdfBuf });
+  const oneJohnParsedPdf = await oneJohnParser.getText();
+  await oneJohnParser.destroy();
+  const normOneJohnPdf = oneJohnParsedPdf.text.replace(/\s+/g, ' ');
+  for (const ch of oneJohnChapters) {
+    for (const v of ch.verses) {
+      assert.ok(oneJohnTxt.includes(v.text), `Missing verse ${v.id} in 1JN range TXT`);
+      assert.ok(normOneJohnPdf.includes(v.text), `Missing verse ${v.id} in 1JN range PDF`);
+    }
+  }
+  assert.ok(normOneJohnPdf.includes('Comma Johanneum'), '1JN range PDF must include Comma Johanneum footnote');
+  assert.doesNotMatch(oneJohnTxt, /Wersja robocza|bez niezależnej recenzji|decyzji L0|NOTICE/);
+
+  // Search index parity for BCC + 1JN
+  const szukaj = fs.readFileSync(path.join(ROOT, 'szukaj', 'catalog.json'), 'utf8');
+  assert.match(szukaj, /\/biblia-christian-culture\//);
+  assert.match(szukaj, /\/biblia-christian-culture\/1-jana\//);
 
   for (const ch of oneJohnChapters) {
     const chNum = ch.chapter;
@@ -870,6 +925,7 @@ test('BCC 1 List Jana (1JN): all 5 chapters (105 verses) match canonical BCC lay
     const html = fs.readFileSync(path.join(BCC_DIR, '1-jana', String(chNum), 'index.html'), 'utf8');
     assert.match(html, /class="bcc-is-reader"/);
     assert.match(html, /data-book-id="1JN"/);
+    assert.match(html, /data-book-scope="1JN"/);
     assert.match(html, new RegExp(`data-share-utm-content="1jn_${padCh}"`));
     assert.ok(html.includes(`— 1 J ${chNum},1 (Biblia Christian Culture)`), `1JN ch ${chNum} missing share signature`);
     assert.ok(html.includes(`utm_content%3D1jn_${padCh}`), `1JN ch ${chNum} missing static utm_content=1jn_${padCh}`);
@@ -883,6 +939,11 @@ test('BCC 1 List Jana (1JN): all 5 chapters (105 verses) match canonical BCC lay
   try {
     const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
     const page = await ctx.newPage();
+    const consoleErrors = [];
+    const badResponses = [];
+    page.on('console', (msg) => { if (msg.type() === 'error') consoleErrors.push(msg.text()); });
+    page.on('response', (res) => { if (res.url().startsWith(baseUrl) && res.status() >= 400) badResponses.push(`${res.status()} ${res.url()}`); });
+
     for (const ch of oneJohnChapters) {
       const chNum = ch.chapter;
       const padCh = String(chNum).padStart(2, '0');
@@ -898,6 +959,39 @@ test('BCC 1 List Jana (1JN): all 5 chapters (105 verses) match canonical BCC lay
       assert.ok(waText.includes(`/biblia-christian-culture/1-jana/${chNum}/`), `Live WA URL missing /1-jana/${chNum}/`);
       await page.click('#bccShareModal [data-close-modal="bccShareModal"]');
     }
+
+    // Verify dynamic modals, all 4 layers, scoped exports, ElevenReader links, and LAST_READ_KEY on 1-jana/5/
+    await page.goto(`${baseUrl}/biblia-christian-culture/1-jana/5/`, { waitUntil: 'networkidle' });
+    const runtimeCheck = await page.evaluate(() => {
+      const saved = JSON.parse(localStorage.getItem('bcc_last_read_v1') || 'null');
+      const patronageText = document.getElementById('bccPatronageModal')?.textContent || '';
+      const exportsLinks = Array.from(document.querySelectorAll('#bccExportsModalList a')).map((a) => a.getAttribute('href') || '');
+      const elevenModal = document.getElementById('bccElevenModal');
+      return {
+        saved,
+        patronageHas1Jn: patronageText.includes('1 List Jana') && patronageText.includes('Rozdział 5'),
+        patronageHasJohn: patronageText.includes('Ewangelia Jana'),
+        exportsCount: exportsLinks.length,
+        exportsAll1Jn: exportsLinks.length > 0 && exportsLinks.every((h) => h.includes('bcc-1-jana-')),
+        elevenCleanUrl: elevenModal?.getAttribute('data-clean-text-url') || '',
+        elevenEpubUrl: elevenModal?.getAttribute('data-epub-url') || '',
+        origText: document.getElementById('panel-oryginal')?.textContent || '',
+        glebiaText: document.getElementById('panel-glebia')?.textContent || '',
+        osobiscieText: document.getElementById('panel-osobiscie')?.textContent || ''
+      };
+    });
+    assert.equal(runtimeCheck.saved?.label, '1 List Jana 5', 'LAST_READ_KEY must save 1 List Jana 5');
+    assert.equal(runtimeCheck.patronageHas1Jn, true, 'Patronage modal must reference 1 List Jana Rozdział 5');
+    assert.equal(runtimeCheck.patronageHasJohn, false, 'Patronage modal on 1JN must NOT hardcode Ewangelia Jana');
+    assert.equal(runtimeCheck.exportsAll1Jn, true, `Exports modal on 1JN must list only 1JN exports (got ${runtimeCheck.exportsCount})`);
+    assert.match(runtimeCheck.elevenCleanUrl, /\/biblia-christian-culture\/1-jana\/5\/tekst\/$/);
+    assert.match(runtimeCheck.elevenEpubUrl, /bcc-1-jana-zakres-01-05-z-05-pl-czytelnicze-v0\.2\.0\.epub$/);
+    assert.ok(runtimeCheck.origText.includes('ὅτι τρεῖς εἰσιν οἱ μαρτυροῦντες'), 'Layer II must render SBLGNT for 1 J 5:7');
+    assert.ok(runtimeCheck.glebiaText.includes('Comma Johanneum'), 'Layer III must render Comma Johanneum variant');
+    assert.equal(runtimeCheck.osobiscieText.includes('w przygotowaniu'), false, 'Layer IV must not show placeholder');
+    assert.deepEqual(consoleErrors, [], `Console errors on 1JN: ${consoleErrors.join(' | ')}`);
+    assert.deepEqual(badResponses, [], `Bad HTTP responses on 1JN: ${badResponses.join(' | ')}`);
+
     await ctx.close();
   } finally {
     await browser.close();

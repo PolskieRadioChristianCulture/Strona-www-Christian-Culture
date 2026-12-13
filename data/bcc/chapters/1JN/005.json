@@ -7,7 +7,7 @@
   "chapter": 5,
   "expectedVerseCount": 21,
   "edition": "bcc-pl",
-  "revision": "0.1.0",
+  "revision": "0.2.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "sblgnt",
@@ -17,11 +17,11 @@
   "approval": {
     "approvedBy": "Czarek (L0)",
     "approvedAt": "2026-12-13",
-    "decisionId": "BCC-DEC-007"
+    "decisionId": "BCC-DEC-009"
   },
   "reviewStatus": "pending",
   "updatedAt": "2026-12-13",
-  "editorialNotice": "Pierwszy List Jana (v0.1.0) — opublikowany decyzją L0, bez niezależnej recenzji.",
+  "editorialNotice": "Wersja robocza, bez niezależnej recenzji (v0.2.0 — opublikowana decyzją L0 BCC-DEC-009, 13 grudnia 2026 r.). Uzupełniono pełne Warstwy II–IV ze zweryfikowanego korpusu SBLGNT (morphgnt/sblgnt + STEPBible), dodano przypisy i warianty tekstualne (w tym 1 J 5,7–8) oraz poprawiono błędy składniowe (2,22–23; 3,20; 4,2; 4,15–16).",
   "chapterTitle": "Rozdział piąty",
   "pericopes": [
     {
@@ -46,10 +46,16 @@
       "number": 1,
       "text": "Każdy, kto wierzy, że Jezus jest Mesjaszem, został zrodzony z Boga. I każdy, kto miłuje Tego, który zrodził, miłuje także tego, który został z Niego zrodzony.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.5.1"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": [],
+      "studyRefs": [
+        "study.1jn5.pan_to_gegennemenon"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.5.1-21"
+      ],
       "pericope": "Wiara, która zwycięża świat",
       "paragraphStart": true
     },
@@ -58,50 +64,79 @@
       "number": 2,
       "text": "Po tym poznajemy, że miłujemy dzieci Boga: gdy miłujemy Boga i czynimy Jego przykazania.",
       "status": "draft",
-      "sourceRefs": [],
-      "variants": [],
+      "sourceRefs": [
+        "original.1JN.5.2"
+      ],
+      "variants": [
+        "variant.1JN.5.2.poiomen"
+      ],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.5.1-21"
+      ],
+      "footnoteRef": 1
     },
     {
       "id": "1JN.5.3",
       "number": 3,
       "text": "Taka bowiem jest miłość Boga: abyśmy zachowywali Jego przykazania. A Jego przykazania nie są ciężkie,",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.5.3"
+      ],
       "variants": [],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.5.1-21"
+      ]
     },
     {
       "id": "1JN.5.4",
       "number": 4,
       "text": "ponieważ każdy, kto został zrodzony z Boga, zwycięża świat. A tym zwycięstwem, które zwyciężyło świat, jest nasza wiara.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.5.4"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn5.pan_to_gegennemenon"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.5.1-21"
+      ]
     },
     {
       "id": "1JN.5.5",
       "number": 5,
       "text": "Kim jest ten, który zwycięża świat, jeśli nie tym, który wierzy, że Jezus jest Synem Boga?",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.5.5"
+      ],
       "variants": [],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.5.1-21"
+      ]
     },
     {
       "id": "1JN.5.6",
       "number": 6,
       "text": "To jest Ten, który przyszedł przez wodę i krew — Jezus Chrystus. Nie tylko w wodzie, lecz w wodzie i we krwi. A Duch jest Tym, który świadczy, ponieważ Duch jest prawdą.",
       "status": "draft",
-      "sourceRefs": [],
-      "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": [],
+      "sourceRefs": [
+        "original.1JN.5.6"
+      ],
+      "variants": [
+        "variant.1JN.5.6.water_blood"
+      ],
+      "studyRefs": [
+        "study.1jn5.hydor_haima"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.5.1-21"
+      ],
       "pericope": "Świadectwo o Synu",
       "paragraphStart": true
     },
@@ -110,157 +145,572 @@
       "number": 7,
       "text": "Trzej bowiem są świadkami:",
       "status": "draft",
-      "sourceRefs": [],
-      "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "sourceRefs": [
+        "original.1JN.5.7"
+      ],
+      "variants": [
+        "variant.1JN.5.7-8.comma_johanneum"
+      ],
+      "studyRefs": [
+        "study.1jn5.hydor_haima"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.5.1-21"
+      ],
+      "footnoteRef": 2
     },
     {
       "id": "1JN.5.8",
       "number": 8,
       "text": "Duch, woda i krew, a ci trzej świadczą zgodnie.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.5.8"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn5.hydor_haima"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.5.1-21"
+      ]
     },
     {
       "id": "1JN.5.9",
       "number": 9,
       "text": "Jeśli przyjmujemy świadectwo ludzi, świadectwo Boga jest większe, ponieważ takie jest świadectwo Boga, które złożył o swoim Synu.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.5.9"
+      ],
       "variants": [],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.5.1-21"
+      ]
     },
     {
       "id": "1JN.5.10",
       "number": 10,
       "text": "Kto pokłada ufność w Synu Boga, ma to świadectwo w sobie. Kto nie wierzy Bogu, uczynił Go kłamcą, ponieważ nie uwierzył świadectwu, które Bóg złożył o swoim Synu.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.5.10"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn5.pan_to_gegennemenon"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.5.1-21"
+      ]
     },
     {
       "id": "1JN.5.11",
       "number": 11,
       "text": "A takie jest to świadectwo: Bóg dał nam życie wieczne, a to życie jest w Jego Synu.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.5.11"
+      ],
       "variants": [],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.5.1-21"
+      ]
     },
     {
       "id": "1JN.5.12",
       "number": 12,
       "text": "Kto ma Syna, ma życie. Kto nie ma Syna Boga, nie ma życia.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.5.12"
+      ],
       "variants": [],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.5.1-21"
+      ]
     },
     {
       "id": "1JN.5.13",
       "number": 13,
       "text": "Napisałem wam to, abyście wiedzieli, że macie życie wieczne — wam, którzy pokładacie ufność w imieniu Syna Boga.",
       "status": "draft",
-      "sourceRefs": [],
-      "variants": [],
+      "sourceRefs": [
+        "original.1JN.5.13"
+      ],
+      "variants": [
+        "variant.1JN.5.13.shorter"
+      ],
       "studyRefs": [],
-      "reflectionRefs": [],
+      "reflectionRefs": [
+        "refl.1JN.5.1-21"
+      ],
       "pericope": "Abyście wiedzieli",
-      "paragraphStart": true
+      "paragraphStart": true,
+      "footnoteRef": 3
     },
     {
       "id": "1JN.5.14",
       "number": 14,
       "text": "A taka jest śmiałość, którą mamy wobec Niego: jeśli o coś prosimy zgodnie z Jego wolą, On nas wysłuchuje.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.5.14"
+      ],
       "variants": [],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.5.1-21"
+      ]
     },
     {
       "id": "1JN.5.15",
       "number": 15,
       "text": "I jeśli wiemy, że wysłuchuje nas, o cokolwiek prosimy, wiemy, że mamy to, o co Go prosiliśmy.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.5.15"
+      ],
       "variants": [],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.5.1-21"
+      ]
     },
     {
       "id": "1JN.5.16",
       "number": 16,
       "text": "Jeśli ktoś zobaczy swojego brata, który grzeszy grzechem nie ku śmierci, niech prosi, a On da mu życie — tym, którzy grzeszą nie ku śmierci. Jest grzech ku śmierci. Nie mówię, aby o taki prosić.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.5.16"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn5.hamartia_pros_thanaton"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.5.1-21"
+      ]
     },
     {
       "id": "1JN.5.17",
       "number": 17,
       "text": "Wszelka nieprawość jest grzechem, a jest grzech nie ku śmierci.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.5.17"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn5.hamartia_pros_thanaton"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.5.1-21"
+      ]
     },
     {
       "id": "1JN.5.18",
       "number": 18,
       "text": "Wiemy, że każdy, kto został zrodzony z Boga, nie grzeszy, lecz Ten, który został zrodzony z Boga, strzeże go, a Zły go nie dotyka.",
       "status": "draft",
-      "sourceRefs": [],
-      "variants": [],
+      "sourceRefs": [
+        "original.1JN.5.18"
+      ],
+      "variants": [
+        "variant.1JN.5.18.terei_auton"
+      ],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.5.1-21"
+      ],
+      "footnoteRef": 4
     },
     {
       "id": "1JN.5.19",
       "number": 19,
       "text": "Wiemy, że jesteśmy z Boga, a cały świat leży w mocy Złego.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.5.19"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn5.alethinos_eidola"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.5.1-21"
+      ]
     },
     {
       "id": "1JN.5.20",
       "number": 20,
       "text": "Wiemy zaś, że Syn Boga przyszedł i dał nam zrozumienie, abyśmy poznali Prawdziwego. I jesteśmy w Prawdziwym, w Jego Synu, Jezusie Chrystusie. On jest prawdziwym Bogiem i życiem wiecznym.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.5.20"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn5.alethinos_eidola"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.5.1-21"
+      ]
     },
     {
       "id": "1JN.5.21",
       "number": 21,
       "text": "Dzieci, strzeżcie się bożków.",
       "status": "draft",
-      "sourceRefs": [],
-      "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "sourceRefs": [
+        "original.1JN.5.21"
+      ],
+      "variants": [
+        "variant.1JN.5.21.amen"
+      ],
+      "studyRefs": [
+        "study.1jn5.alethinos_eidola"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.5.1-21"
+      ],
+      "footnoteRef": 5
     }
   ],
-  "footnotes": [],
-  "originalLayer": [],
-  "studyNotes": [],
-  "variants": [],
-  "reflections": []
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "text": "Wariant tekstualny: SBLGNT (B, L, P) czyta „czynimy Jego przykazania” (ποιῶμεν); Textus Receptus (UBG: א, A) ma „zachowujemy” (τηρῶμεν)."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "text": "Comma Johanneum (w. 7–8): najstarsze rękopisy greckie (א, A, B, P, Ψ — żaden rękopis grecki sprzed XIV w. nie zawiera tej frazy) oraz wydania krytyczne SBLGNT/NA28/UBS5 nie zawierają słów „w niebie: Ojciec, Słowo i Duch Święty, a ci trzej jedno są. A trzej świadczą na ziemi:”. Rozszerzona formuła weszła do późniejszej tradycji łacińskiej (Wulgaty) i drukowanego Textus Receptus (stąd obecna w BG i UBG)."
+    },
+    {
+      "id": "fn.3",
+      "number": 3,
+      "text": "Wariant tekstualny: SBLGNT zachowuje zwarte brzmienie wersetu; Textus Receptus (UBG) powtarza na końcu zdanie „i abyście wierzyli w imię Syna Bożego”."
+    },
+    {
+      "id": "fn.4",
+      "number": 4,
+      "text": "Wariant tekstualny: SBLGNT (A*, B) czyta τηρεῖ αὐτόν („Ten, który został zrodzony z Boga [Chrystus], strzeże go”); Textus Receptus (UBG: א, K, L, P) ma τηρεῖ ἑαυτόν („kto się narodził z Boga, zachowuje samego siebie”)."
+    },
+    {
+      "id": "fn.5",
+      "number": 5,
+      "text": "Wariant tekstualny: końcowe „Amen” (ἀμήν) pojawia się w późniejszych rękopisach i Textus Receptus (UBG); brak go w najstarszych świadkach (א, A, B, SBLGNT)."
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.1JN.5.1",
+      "verseId": "1JN.5.1",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Πᾶς ὁ πιστεύων ὅτι Ἰησοῦς ἐστιν ὁ χριστὸς ἐκ τοῦ θεοῦ γεγέννηται, καὶ πᾶς ὁ ἀγαπῶν τὸν γεννήσαντα ἀγαπᾷ καὶ τὸν γεγεννημένον ἐξ αὐτοῦ.",
+      "transliteration": "Pas ho pisteuōn hoti Iēsous estin ho christos ek tou theou gegennētai kai pas ho agapōn ton gennēsanta agapai kai ton gegennēmenon ex autou",
+      "literalGloss": "każdy/wszystek [ten/ta/to] wierzyć/ufać że/ponieważ Jezus być [ten/ta/to] Chrystus/Mesjasz z [ten/ta/to] Bóg zrodzić i każdy/wszystek [ten/ta/to] miłować [ten/ta/to] zrodzić miłować i [ten/ta/to] zrodzić z on/sam",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.5.2",
+      "verseId": "1JN.5.2",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐν τούτῳ γινώσκομεν ὅτι ἀγαπῶμεν τὰ τέκνα τοῦ θεοῦ, ὅταν τὸν θεὸν ἀγαπῶμεν καὶ τὰς ἐντολὰς αὐτοῦ ποιῶμεν·",
+      "transliteration": "en toutōi ginōskomen hoti agapōmen ta tekna tou theou hotan ton theon agapōmen kai tas entolas autou poiōmen",
+      "literalGloss": "w ten poznawać/znać że/ponieważ miłować [ten/ta/to] dziecko [ten/ta/to] Bóg gdy [ten/ta/to] Bóg miłować i [ten/ta/to] przykazanie on/sam czynić",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.5.3",
+      "verseId": "1JN.5.3",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "αὕτη γάρ ἐστιν ἡ ἀγάπη τοῦ θεοῦ ἵνα τὰς ἐντολὰς αὐτοῦ τηρῶμεν, καὶ αἱ ἐντολαὶ αὐτοῦ βαρεῖαι οὐκ εἰσίν,",
+      "transliteration": "hautē gar estin hē agapē tou theou hina tas entolas autou tērōmen kai hai entolai autou bareiai ouk eisin",
+      "literalGloss": "ten bowiem być [ten/ta/to] miłość [ten/ta/to] Bóg aby [ten/ta/to] przykazanie on/sam zachowywać/strzec i [ten/ta/to] przykazanie on/sam ciężki nie być",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.5.4",
+      "verseId": "1JN.5.4",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὅτι πᾶν τὸ γεγεννημένον ἐκ τοῦ θεοῦ νικᾷ τὸν κόσμον. καὶ αὕτη ἐστὶν ἡ νίκη ἡ νικήσασα τὸν κόσμον, ἡ πίστις ἡμῶν·",
+      "transliteration": "hoti pan to gegennēmenon ek tou theou nikai ton kosmon kai hautē estin hē nikē hē nikēsasa ton kosmon hē pistis hēmōn",
+      "literalGloss": "że/ponieważ każdy/wszystek [ten/ta/to] zrodzić z [ten/ta/to] Bóg zwyciężać [ten/ta/to] świat i ten być [ten/ta/to] zwycięstwo [ten/ta/to] zwyciężać [ten/ta/to] świat [ten/ta/to] wiara my",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.5.5",
+      "verseId": "1JN.5.5",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "τίς δέ ἐστιν ὁ νικῶν τὸν κόσμον εἰ μὴ ὁ πιστεύων ὅτι Ἰησοῦς ἐστιν ὁ υἱὸς τοῦ θεοῦ;",
+      "transliteration": "tis de estin ho nikōn ton kosmon ei mē ho pisteuōn hoti Iēsous estin ho huios tou theou",
+      "literalGloss": "kto/co zaś/a być [ten/ta/to] zwyciężać [ten/ta/to] świat jeśli/czy nie [ten/ta/to] wierzyć/ufać że/ponieważ Jezus być [ten/ta/to] Syn [ten/ta/to] Bóg",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.5.6",
+      "verseId": "1JN.5.6",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Οὗτός ἐστιν ὁ ἐλθὼν δι’ ὕδατος καὶ αἵματος, Ἰησοῦς Χριστός· οὐκ ἐν τῷ ὕδατι μόνον ἀλλ’ ἐν τῷ ὕδατι καὶ ἐν τῷ αἵματι· καὶ τὸ πνεῦμά ἐστιν τὸ μαρτυροῦν, ὅτι τὸ πνεῦμά ἐστιν ἡ ἀλήθεια.",
+      "transliteration": "Houtos estin ho elthōn di hydatos kai haimatos Iēsous Christos ouk en tōi hydati monon all en tōi hydati kai en tōi haimati kai to pneuma estin to martyroun hoti to pneuma estin hē alētheia",
+      "literalGloss": "ten być [ten/ta/to] przychodzić przez/ze względu na woda i krew Jezus Chrystus/Mesjasz nie w [ten/ta/to] woda tylko/sam lecz w [ten/ta/to] woda i w [ten/ta/to] krew i [ten/ta/to] Duch/duch być [ten/ta/to] świadczyć że/ponieważ [ten/ta/to] Duch/duch być [ten/ta/to] prawda",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.5.7",
+      "verseId": "1JN.5.7",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὅτι τρεῖς εἰσιν οἱ μαρτυροῦντες,",
+      "transliteration": "hoti treis eisin hoi martyrountes",
+      "literalGloss": "że/ponieważ trzej być [ten/ta/to] świadczyć",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.5.8",
+      "verseId": "1JN.5.8",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "τὸ πνεῦμα καὶ τὸ ὕδωρ καὶ τὸ αἷμα, καὶ οἱ τρεῖς εἰς τὸ ἕν εἰσιν.",
+      "transliteration": "to pneuma kai to hydōr kai to haima kai hoi treis eis to hen eisin",
+      "literalGloss": "[ten/ta/to] Duch/duch i [ten/ta/to] woda i [ten/ta/to] krew i [ten/ta/to] trzej do/w/ku [ten/ta/to] jeden być",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.5.9",
+      "verseId": "1JN.5.9",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "εἰ τὴν μαρτυρίαν τῶν ἀνθρώπων λαμβάνομεν, ἡ μαρτυρία τοῦ θεοῦ μείζων ἐστίν, ὅτι αὕτη ἐστὶν ἡ μαρτυρία τοῦ θεοῦ ὅτι μεμαρτύρηκεν περὶ τοῦ υἱοῦ αὐτοῦ.",
+      "transliteration": "ei tēn martyrian tōn anthrōpōn lambanomen hē martyria tou theou meizōn estin hoti hautē estin hē martyria tou theou hoti memartyrēken peri tou huiou autou",
+      "literalGloss": "jeśli/czy [ten/ta/to] świadectwo [ten/ta/to] człowiek otrzymywać/przyjmować [ten/ta/to] świadectwo [ten/ta/to] Bóg wielki/większy być że/ponieważ ten być [ten/ta/to] świadectwo [ten/ta/to] Bóg że/ponieważ świadczyć o/za [ten/ta/to] Syn on/sam",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.5.10",
+      "verseId": "1JN.5.10",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὁ πιστεύων εἰς τὸν υἱὸν τοῦ θεοῦ ἔχει τὴν μαρτυρίαν ἐν αὑτῷ· ὁ μὴ πιστεύων τῷ θεῷ ψεύστην πεποίηκεν αὐτόν, ὅτι οὐ πεπίστευκεν εἰς τὴν μαρτυρίαν ἣν μεμαρτύρηκεν ὁ θεὸς περὶ τοῦ υἱοῦ αὐτοῦ.",
+      "transliteration": "ho pisteuōn eis ton huion tou theou echei tēn martyrian en hautōi ho mē pisteuōn tōi theōi pseustēn pepoiēken auton hoti ou pepisteuken eis tēn martyrian hēn memartyrēken ho theos peri tou huiou autou",
+      "literalGloss": "[ten/ta/to] wierzyć/ufać do/w/ku [ten/ta/to] Syn [ten/ta/to] Bóg mieć [ten/ta/to] świadectwo w samego siebie [ten/ta/to] nie wierzyć/ufać [ten/ta/to] Bóg kłamca czynić on/sam że/ponieważ nie wierzyć/ufać do/w/ku [ten/ta/to] świadectwo który/co świadczyć [ten/ta/to] Bóg o/za [ten/ta/to] Syn on/sam",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.5.11",
+      "verseId": "1JN.5.11",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ αὕτη ἐστὶν ἡ μαρτυρία, ὅτι ζωὴν αἰώνιον ἔδωκεν ὁ θεὸς ἡμῖν, καὶ αὕτη ἡ ζωὴ ἐν τῷ υἱῷ αὐτοῦ ἐστιν.",
+      "transliteration": "kai hautē estin hē martyria hoti zōēn aiōnion edōken ho theos hēmin kai hautē hē zōē en tōi huiōi autou estin",
+      "literalGloss": "i ten być [ten/ta/to] świadectwo że/ponieważ życie wieczny dawać [ten/ta/to] Bóg my i ten [ten/ta/to] życie w [ten/ta/to] Syn on/sam być",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.5.12",
+      "verseId": "1JN.5.12",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὁ ἔχων τὸν υἱὸν ἔχει τὴν ζωήν· ὁ μὴ ἔχων τὸν υἱὸν τοῦ θεοῦ τὴν ζωὴν οὐκ ἔχει.",
+      "transliteration": "ho echōn ton huion echei tēn zōēn ho mē echōn ton huion tou theou tēn zōēn ouk echei",
+      "literalGloss": "[ten/ta/to] mieć [ten/ta/to] Syn mieć [ten/ta/to] życie [ten/ta/to] nie mieć [ten/ta/to] Syn [ten/ta/to] Bóg [ten/ta/to] życie nie mieć",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.5.13",
+      "verseId": "1JN.5.13",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ταῦτα ἔγραψα ὑμῖν ἵνα εἰδῆτε ὅτι ζωὴν ἔχετε αἰώνιον, τοῖς πιστεύουσιν εἰς τὸ ὄνομα τοῦ υἱοῦ τοῦ θεοῦ.",
+      "transliteration": "Tauta egrapsa hymin hina eidēte hoti zōēn echete aiōnion tois pisteuousin eis to onoma tou huiou tou theou",
+      "literalGloss": "ten pisać wy aby wiedzieć że/ponieważ życie mieć wieczny [ten/ta/to] wierzyć/ufać do/w/ku [ten/ta/to] imię [ten/ta/to] Syn [ten/ta/to] Bóg",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.5.14",
+      "verseId": "1JN.5.14",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ αὕτη ἐστὶν ἡ παρρησία ἣν ἔχομεν πρὸς αὐτόν, ὅτι ἐάν τι αἰτώμεθα κατὰ τὸ θέλημα αὐτοῦ ἀκούει ἡμῶν.",
+      "transliteration": "kai hautē estin hē parrēsia hēn echomen pros auton hoti ean ti aitōmetha kata to thelēma autou akouei hēmōn",
+      "literalGloss": "i ten być [ten/ta/to] śmiałość który/co mieć u/wobec/ku on/sam że/ponieważ jeśli ktoś/coś prosić według/zgodnie z [ten/ta/to] wola on/sam słyszeć/słuchać my",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.5.15",
+      "verseId": "1JN.5.15",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ ἐὰν οἴδαμεν ὅτι ἀκούει ἡμῶν ὃ ἐὰν αἰτώμεθα, οἴδαμεν ὅτι ἔχομεν τὰ αἰτήματα ἃ ᾐτήκαμεν ἀπ’ αὐτοῦ.",
+      "transliteration": "kai ean oidamen hoti akouei hēmōn ho ean aitōmetha oidamen hoti echomen ta aitēmata ha ēitēkamen ap autou",
+      "literalGloss": "i jeśli wiedzieć że/ponieważ słyszeć/słuchać my który/co jeśli prosić wiedzieć że/ponieważ mieć [ten/ta/to] prośba który/co prosić od on/sam",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.5.16",
+      "verseId": "1JN.5.16",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐάν τις ἴδῃ τὸν ἀδελφὸν αὐτοῦ ἁμαρτάνοντα ἁμαρτίαν μὴ πρὸς θάνατον, αἰτήσει, καὶ δώσει αὐτῷ ζωήν, τοῖς ἁμαρτάνουσιν μὴ πρὸς θάνατον. ἔστιν ἁμαρτία πρὸς θάνατον· οὐ περὶ ἐκείνης λέγω ἵνα ἐρωτήσῃ.",
+      "transliteration": "ean tis idēi ton adelphon autou hamartanonta hamartian mē pros thanaton aitēsei kai dōsei autōi zōēn tois hamartanousin mē pros thanaton estin hamartia pros thanaton ou peri ekeinēs legō hina erōtēsēi",
+      "literalGloss": "jeśli ktoś/coś widzieć [ten/ta/to] brat on/sam grzeszyć grzech nie u/wobec/ku śmierć prosić i dawać on/sam życie [ten/ta/to] grzeszyć nie u/wobec/ku śmierć być grzech u/wobec/ku śmierć nie o/za tamten/On mówić aby prosić/pytać",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.5.17",
+      "verseId": "1JN.5.17",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "πᾶσα ἀδικία ἁμαρτία ἐστίν, καὶ ἔστιν ἁμαρτία οὐ πρὸς θάνατον.",
+      "transliteration": "pasa adikia hamartia estin kai estin hamartia ou pros thanaton",
+      "literalGloss": "każdy/wszystek nieprawość grzech być i być grzech nie u/wobec/ku śmierć",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.5.18",
+      "verseId": "1JN.5.18",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Οἴδαμεν ὅτι πᾶς ὁ γεγεννημένος ἐκ τοῦ θεοῦ οὐχ ἁμαρτάνει, ἀλλ’ ὁ γεννηθεὶς ἐκ τοῦ θεοῦ τηρεῖ αὐτόν, καὶ ὁ πονηρὸς οὐχ ἅπτεται αὐτοῦ.",
+      "transliteration": "Oidamen hoti pas ho gegennēmenos ek tou theou ouch hamartanei all ho gennētheis ek tou theou tērei auton kai ho ponēros ouch haptetai autou",
+      "literalGloss": "wiedzieć że/ponieważ każdy/wszystek [ten/ta/to] zrodzić z [ten/ta/to] Bóg nie grzeszyć lecz [ten/ta/to] zrodzić z [ten/ta/to] Bóg zachowywać/strzec on/sam i [ten/ta/to] Zły/zły nie dotykać on/sam",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.5.19",
+      "verseId": "1JN.5.19",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "οἴδαμεν ὅτι ἐκ τοῦ θεοῦ ἐσμεν, καὶ ὁ κόσμος ὅλος ἐν τῷ πονηρῷ κεῖται.",
+      "transliteration": "oidamen hoti ek tou theou esmen kai ho kosmos holos en tōi ponērōi keitai",
+      "literalGloss": "wiedzieć że/ponieważ z [ten/ta/to] Bóg być i [ten/ta/to] świat cały w [ten/ta/to] Zły/zły leżeć",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.5.20",
+      "verseId": "1JN.5.20",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "οἴδαμεν δὲ ὅτι ὁ υἱὸς τοῦ θεοῦ ἥκει, καὶ δέδωκεν ἡμῖν διάνοιαν ἵνα γινώσκωμεν τὸν ἀληθινόν· καὶ ἐσμὲν ἐν τῷ ἀληθινῷ, ἐν τῷ υἱῷ αὐτοῦ Ἰησοῦ Χριστῷ. οὗτός ἐστιν ὁ ἀληθινὸς θεὸς καὶ ζωὴ αἰώνιος.",
+      "transliteration": "oidamen de hoti ho huios tou theou hēkei kai dedōken hēmin dianoian hina ginōskōmen ton alēthinon kai esmen en tōi alēthinōi en tōi huiōi autou Iēsou Christōi houtos estin ho alēthinos theos kai zōē aiōnios",
+      "literalGloss": "wiedzieć zaś/a że/ponieważ [ten/ta/to] Syn [ten/ta/to] Bóg przybyć/przyjść i dawać my zrozumienie/umysł aby poznawać/znać [ten/ta/to] prawdziwy i być w [ten/ta/to] prawdziwy w [ten/ta/to] Syn on/sam Jezus Chrystus/Mesjasz ten być [ten/ta/to] prawdziwy Bóg i życie wieczny",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.5.21",
+      "verseId": "1JN.5.21",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Τεκνία, φυλάξατε ἑαυτὰ ἀπὸ τῶν εἰδώλων.",
+      "transliteration": "Teknia phylaxate heauta apo tōn eidōlōn",
+      "literalGloss": "dziecię/dziecko strzec się samego siebie od [ten/ta/to] bożek",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.1jn5.pan_to_gegennemenon",
+      "term": "πᾶν τὸ γεγεννημένον · πιστεύω εἰς / τῷ θεῷ (w. 1–5, 10)",
+      "verseRefs": [
+        "1JN.5.1",
+        "1JN.5.4",
+        "1JN.5.10"
+      ],
+      "status": "zweryfikowane (oczekuje na niezależną recenzję)",
+      "summary": "W w. 4 Jan używa zbiorczego rodzaju nijakiego πᾶν τὸ γεγεννημένον („wszystko, co zostało zrodzone z Boga”, por. J 17,24), oddanego osobowo „każdy, kto został zrodzony z Boga”. W w. 10 przekład precyzyjnie rozróżnia konstrukcję relacyjną πιστεύων εἰς τὸν υἱόν („pokłada ufność w Synu Boga”) od πιστεύων τῷ θεῷ („wierzy Bogu” — uznaje prawdziwość Jego świadectwa)."
+    },
+    {
+      "id": "study.1jn5.hydor_haima",
+      "term": "δι᾽ ὕδατος καὶ αἵματος · εἰς τὸ ἕν (w. 6–8)",
+      "verseRefs": [
+        "1JN.5.6",
+        "1JN.5.7",
+        "1JN.5.8"
+      ],
+      "status": "zweryfikowane (oczekuje na niezależną recenzję)",
+      "summary": "Przyjście Jezusa Chrystusa „przez wodę i krew” wskazuje na realną historię Jego misji — od chrztu w Jordanie aż po śmierć na krzyżu (przeciw naukom pomniejszającym człowieczeństwo i mękę Chrystusa; por. także J 19,34). Zwrot εἰς τὸ ἕν εἰσιν (w. 8, dosł. „są ku jednemu”) oznacza pełną zgodność trzech świadków."
+    },
+    {
+      "id": "study.1jn5.hamartia_pros_thanaton",
+      "term": "ἁμαρτία πρὸς θάνατον (w. 16–17)",
+      "verseRefs": [
+        "1JN.5.16",
+        "1JN.5.17"
+      ],
+      "status": "zweryfikowane (oczekuje na niezależną recenzję)",
+      "summary": "Wyrażenie „grzech ku śmierci” było w historii egzegezy rozumiane różnie — najczęściej jako świadome, zatwardziałe odrzucenie Chrystusa i prawdy (w kontekście odstępców z 2,18–23 i 4,1–3) albo uporczywy grzech prowadzący do duchowej lub fizycznej śmierci. Jan nie zakazuje modlitwy, lecz zaznacza granicę swojej obietnicy („nie mówię, aby o taki prosić”). W słowach „On da mu życie” (δώσει αὐτῷ ζωήν) wielka litera „On” wskazuje na Boga jako Dawcę życia."
+    },
+    {
+      "id": "study.1jn5.alethinos_eidola",
+      "term": "ἐν τῷ πονηρῷ · οὗτός ἐστιν ὁ ἀληθινὸς θεός · εἴδωλα (w. 19–21)",
+      "verseRefs": [
+        "1JN.5.19",
+        "1JN.5.20",
+        "1JN.5.21"
+      ],
+      "status": "zweryfikowane (oczekuje na niezależną recenzję)",
+      "summary": "W w. 19 ἐν τῷ πονηρῷ może być rodzajem męskim („w mocy Złego”, w nawiązaniu do osobowego Złego z w. 18) lub nijakim („w złu / niegodziwości”). W w. 20 zaimek οὗτος („On”) gramatycznie stoi bezpośrednio po słowach „w Jego Synu, Jezusie Chrystusie” (klasyczna lektura chrystologiczna), ale bywa też odnoszony do „Prawdziwego” (Boga Ojca) — przekład „On” uczciwie zachowuje otwartość oryginału. Zakończenie „strzeżcie się bożków” (εἴδωλα) przestrzega przed każdym fałszywym obrazem Boga."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.1JN.5.2.poiomen",
+      "verseId": "1JN.5.2",
+      "title": "1 J 5,2 — „czynimy” (ποιῶμεν) vs „zachowujemy” (τηρῶμεν)",
+      "note": "SBLGNT (B, L, P) czyta ποιῶμεν („czynimy Jego przykazania”), natomiast א, A i TR/UBG mają τηρῶμεν („zachowujemy”, jak w w. 3)."
+    },
+    {
+      "id": "variant.1JN.5.6.water_blood",
+      "verseId": "1JN.5.6",
+      "title": "1 J 5,6 — „przez wodę i krew” vs dodatek „i Ducha”",
+      "note": "SBLGNT i TR zgodnie czytają „przez wodę i krew”; część rękopisów (m.in. א, A) dodaje „i Ducha” (καὶ πνεύματος)."
+    },
+    {
+      "id": "variant.1JN.5.7-8.comma_johanneum",
+      "verseId": "1JN.5.7",
+      "title": "1 J 5,7–8 — Comma Johanneum (świadkowie w niebie i na ziemi)",
+      "note": "Zgodnie z zatwierdzoną przez L0 podstawą tekstualną NT (SBLGNT, decyzja BCC-DEC-003) przekład podaje tekst poświadczony przez wszystkie starożytne kodeksy greckie (א, A, B, K, L, P, Ψ), starożytne przekłady (syryjskie, koptyjskie, ormiańskie) i wczesnych Ojców Kościoła: trzej świadkowie to Duch, woda i krew. Słowa o trzech świadkach w niebie („Ojciec, Słowo i Duch Święty, a ci trzej jedno są”) pojawiły się najpierw jako glosa marginalna w tekstach łacińskich, a do greckiego druku trafiły dopiero w XVI w. (3. wydanie Erazma z Rotterdamu, Textus Receptus, a stąd do BG i UBG). Nauka o Bogu w Trójcy opiera się na całym świadectwie Pisma Świętego niezależnie od tego późnego dopisku."
+    },
+    {
+      "id": "variant.1JN.5.13.shorter",
+      "verseId": "1JN.5.13",
+      "title": "1 J 5,13 — krótsza lekcja SBLGNT vs powtórzenie w TR",
+      "note": "SBLGNT (א, B) kończy werset na słowach „wam, którzy pokładacie ufność w imieniu Syna Boga”; TR/UBG rozbudowują zdanie o powtórzone „i abyście wierzyli w imię Syna Bożego”."
+    },
+    {
+      "id": "variant.1JN.5.18.terei_auton",
+      "verseId": "1JN.5.18",
+      "title": "1 J 5,18 — „Ten, który został zrodzony z Boga, strzeże go” (αὐτόν) vs „zachowuje siebie” (ἑαυτόν)",
+      "note": "SBLGNT (A*, B) różnicuje imiesłów perfectum ὁ γεγεννημένος (wierzący narodzony z Boga) od aorystu ὁ γεννηθείς (Chrystus — „Ten, który został zrodzony z Boga”), który „strzeże go” (τηρεῖ αὐτόν). Tradycja bizantyjska / TR / UBG (א, Aᶜ, K, L, P) czytają τηρεῖ ἑαυτόν („strzeże samego siebie”)."
+    },
+    {
+      "id": "variant.1JN.5.21.amen",
+      "verseId": "1JN.5.21",
+      "title": "1 J 5,21 — końcowe „Amen”",
+      "note": "Słowo ἀμήν występuje w późniejszej tradycji liturgicznej i TR/UBG; brak go w א, A, B oraz SBLGNT."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.1JN.5.1-21",
+      "verseRange": "1–21",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Jakie „bożki” — fałszywe obrazy Boga lub zamienniki zaufania — próbują dziś zająć miejsce prawdziwego Chrystusa w moim życiu?",
+      "guidance": "Cały list prowadzi do jednej spokojnej pewności: kto ma Syna, ma życie. Boże przykazania nie są ciężarem, kiedy płyną z relacji miłości, a modlitwa zgodna z Jego wolą spotyka się z uważnym sercem Ojca, który nas słucha i strzeże.",
+      "prayerFocus": "Panie Jezu, Synu Boga, Ty dałeś mi zrozumienie, abym poznał Prawdziwego. Strzeż mojego serca przed wszystkim, co chciałoby zająć Twoje miejsce, i umacniaj we mnie wiarę, która zwycięża świat."
+    }
+  ]
 }

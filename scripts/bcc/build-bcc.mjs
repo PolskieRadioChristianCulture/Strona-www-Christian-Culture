@@ -90,7 +90,7 @@ ${GA4_SNIPPET}
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
   <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261210_8" />
-  <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261211_1"></script>
+  <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261213_1"></script>
 </head>`;
 }
 
@@ -292,31 +292,41 @@ function renderMenuDrawer() {
   </div>`;
 }
 
-function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFiles, firstVerseText, postRead, shortRef }) {
+function renderMissionAndModals({ bookId, bookName, fullBookName, chapterNum, slug, revision, manifestFiles, firstVerseText, postRead, shortRef, isLanding = false }) {
   const resolvedChapter = Math.max(1, Number(chapterNum || 1));
   const resolvedBookId = String(bookId || 'JHN').toUpperCase();
+  const resolvedBookLabel = bookName || (resolvedBookId === '1JN' ? '1 List Jana' : 'Ewangelia Jana');
+  const resolvedFullBookName = fullBookName || (resolvedBookId === '1JN' ? 'Pierwszy List Jana' : 'Ewangelia według Jana');
   const resolvedShortRef = shortRef || (resolvedBookId === 'JHN' ? `J ${resolvedChapter}` : `${resolvedBookId} ${resolvedChapter}`);
   const shareUtmContent = `${resolvedBookId.toLowerCase()}_${String(resolvedChapter).padStart(2, '0')}`;
   const wspieramUrl = `/wspieramto?campaign=bcc_launch&book=${encodeURIComponent(resolvedBookId)}&chapter=${encodeURIComponent(String(resolvedChapter))}&edition=bcc-pl`;
   const canonicalShareUrl = `${CANON_BASE}/${slug === 'projekt' ? '' : chapterNum ? `${slug}/${chapterNum}/` : `${slug}/`}`;
+  const cleanTextShareUrl = `${CANON_BASE}/${slug === 'projekt' ? 'jana/1' : `${slug}/${resolvedChapter}`}/tekst/`;
   const shareQuote = `„${firstVerseText || ''}” — ${resolvedShortRef},1 (Biblia Christian Culture)`;
   const utmTail = `utm_medium=social&utm_campaign=bcc_launch&utm_content=${shareUtmContent}`;
   const shareSep = canonicalShareUrl.indexOf('?') >= 0 ? '&' : '?';
   const waInitialHref = `https://wa.me/?text=${encodeURIComponent(`${shareQuote} ${canonicalShareUrl}${shareSep}utm_source=whatsapp&${utmTail}`)}`;
   const fbInitialHref = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(`${canonicalShareUrl}${shareSep}utm_source=facebook&${utmTail}`)}`;
   const xInitialHref = `https://x.com/intent/tweet?text=${encodeURIComponent(`${shareQuote} ${canonicalShareUrl}${shareSep}utm_source=x&${utmTail}`)}`;
-  const fallbackExports = manifestFiles.length
+  const scopedManifestFiles = isLanding
     ? manifestFiles
+    : manifestFiles.filter((f) => !f.bookId || f.bookId === resolvedBookId);
+  const activeManifestFiles = scopedManifestFiles.length ? scopedManifestFiles : manifestFiles;
+  const fallbackExports = activeManifestFiles.length
+    ? activeManifestFiles
     : [
-        { label: `Rozdział 1 (czytelnicze) · PDF A5`, scopeLabel: 'Rozdział 1', profile: 'czytelnicze', format: 'PDF A5', url: `/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v${revision}.pdf`, bytes: 0 },
-        { label: `Rozdział 1 (czytelnicze) · PDF A4`, scopeLabel: 'Rozdział 1', profile: 'czytelnicze', format: 'PDF A4', url: `/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-a4-v${revision}.pdf`, bytes: 0 },
-        { label: `Rozdział 1 (czytelnicze) · EPUB 3`, scopeLabel: 'Rozdział 1', profile: 'czytelnicze', format: 'EPUB', url: `/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v${revision}.epub`, bytes: 0 },
-        { label: `Rozdział 1 (czytelnicze) · TXT`, scopeLabel: 'Rozdział 1', profile: 'czytelnicze', format: 'TXT', url: `/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v${revision}.txt`, bytes: 0 }
+        { bookId: resolvedBookId, label: `Rozdział 1 (czytelnicze) · PDF A5`, scopeLabel: 'Rozdział 1', profile: 'czytelnicze', format: 'PDF A5', url: `/biblia-christian-culture/exports/bcc-${slug}-01-pl-czytelnicze-v${revision}.pdf`, bytes: 0 },
+        { bookId: resolvedBookId, label: `Rozdział 1 (czytelnicze) · PDF A4`, scopeLabel: 'Rozdział 1', profile: 'czytelnicze', format: 'PDF A4', url: `/biblia-christian-culture/exports/bcc-${slug}-01-pl-czytelnicze-a4-v${revision}.pdf`, bytes: 0 },
+        { bookId: resolvedBookId, label: `Rozdział 1 (czytelnicze) · EPUB 3`, scopeLabel: 'Rozdział 1', profile: 'czytelnicze', format: 'EPUB', url: `/biblia-christian-culture/exports/bcc-${slug}-01-pl-czytelnicze-v${revision}.epub`, bytes: 0 },
+        { bookId: resolvedBookId, label: `Rozdział 1 (czytelnicze) · TXT`, scopeLabel: 'Rozdział 1', profile: 'czytelnicze', format: 'TXT', url: `/biblia-christian-culture/exports/bcc-${slug}-01-pl-czytelnicze-v${revision}.txt`, bytes: 0 }
       ];
+  const bookOnlyFiles = manifestFiles.filter((f) => !f.bookId || f.bookId === resolvedBookId);
   const latestRangeEpub =
-    manifestFiles.find((f) => f.format === 'EPUB' && f.profile === 'czytelnicze' && /zakres/i.test(f.scope || f.filename || '')) ||
+    bookOnlyFiles.find((f) => f.format === 'EPUB' && f.profile === 'czytelnicze' && /zakres/i.test(f.scope || f.filename || '')) ||
+    bookOnlyFiles.find((f) => f.format === 'EPUB' && f.profile === 'czytelnicze') ||
     manifestFiles.find((f) => f.format === 'EPUB' && f.profile === 'czytelnicze');
-  const latestRangeEpubUrl = (latestRangeEpub && latestRangeEpub.url) || `/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v${revision}.epub`;
+  const latestRangeEpubUrl = (latestRangeEpub && latestRangeEpub.url) || `/biblia-christian-culture/exports/bcc-${slug}-01-pl-czytelnicze-v${revision}.epub`;
+  const exportsScopeAttr = isLanding ? 'ALL' : resolvedBookId;
 
   return `  <section id="misja" class="bcc-mission${postRead ? ' bcc-mission-postread' : ''}" aria-labelledby="misja-heading">
     <h2 id="misja-heading">Pomóż nieść Słowo dalej.</h2>
@@ -347,6 +357,7 @@ function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFi
     <div class="bcc-footer-links">
       <a href="/biblia-christian-culture/">Start</a>
       <a href="/biblia-christian-culture/jana/1/">Ewangelia Jana 1</a>
+      <a href="/biblia-christian-culture/1-jana/1/">1 List Jana 1</a>
       <a href="/biblia-christian-culture/metodologia/">Metodologia</a>
       <a href="/biblia-christian-culture/postepy/">Postępy</a>
       <a href="/biblia-christian-culture/historia-zmian/">Historia zmian</a>
@@ -368,8 +379,8 @@ function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFi
       <div style="display:grid;gap:12px;">
         <label style="font-size:13px;">Zakres
           <select id="bccPatronScope" class="bcc-select" style="margin-top:4px;">
-            <option value="chapter">Ewangelia Jana — Rozdział 1</option>
-            <option value="book">Ewangelia według Jana</option>
+            <option value="chapter">${esc(resolvedBookLabel)} — Rozdział ${resolvedChapter}</option>
+            <option value="book">${esc(resolvedFullBookName)}</option>
             <option value="project">Cały projekt Biblia Christian Culture</option>
           </select>
         </label>
@@ -453,7 +464,7 @@ function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFi
         <button type="button" class="bcc-export-tab" role="tab" id="bccExportTabReader" data-export-tab="czytelnicze" aria-selected="true">Czytelnicze</button>
         <button type="button" class="bcc-export-tab" role="tab" id="bccExportTabStudy" data-export-tab="studyjne" aria-selected="false">Studyjne</button>
       </div>
-      <div id="bccExportsModalList" style="display:grid;gap:8px;">
+      <div id="bccExportsModalList" data-book-scope="${esc(exportsScopeAttr)}" style="display:grid;gap:8px;">
         ${fallbackExports
           .filter((f) => !f.profile || f.profile === 'czytelnicze')
           .map((f) => {
@@ -468,7 +479,7 @@ function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFi
     </div>
   </div>
 
-  <div class="bcc-modal-backdrop" id="bccElevenModal" hidden>
+  <div class="bcc-modal-backdrop" id="bccElevenModal" data-clean-text-url="${esc(cleanTextShareUrl)}" data-epub-url="${esc(latestRangeEpubUrl)}" data-book-label="${esc(resolvedBookLabel)} ${resolvedChapter}" hidden>
     <div class="bcc-modal" role="dialog" aria-modal="true" aria-labelledby="bccElevenTitle">
       <div class="bcc-modal-head">
         <h3 id="bccElevenTitle">Słuchaj w ElevenReader</h3>
@@ -478,7 +489,7 @@ function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFi
       <div style="display:flex;flex-wrap:wrap;gap:8px;">
         <button type="button" class="bcc-btn bcc-btn-primary" id="bccElevenShareEpubBtn">Udostępnij EPUB / link</button>
         <button type="button" class="bcc-btn" id="bccElevenCopyTextUrlBtn">Kopiuj adres czystego tekstu</button>
-        <a class="bcc-btn" href="${esc(latestRangeEpubUrl)}" download>Pobierz EPUB</a>
+        <a class="bcc-btn" id="bccElevenDownloadEpubLink" href="${esc(latestRangeEpubUrl)}" download>Pobierz EPUB</a>
         <a class="bcc-btn" href="https://elevenreader.io/" target="_blank" rel="noopener noreferrer">Otwórz ElevenReader ↗</a>
       </div>
       <p id="bccElevenStatus" class="bcc-status-msg" role="status" aria-live="polite"></p>
@@ -650,13 +661,16 @@ function buildLandingPage({ booksCatalog, publishedBooks, jhn1, manifestFiles, r
 
 ${renderMissionAndModals({
   bookId: 'JHN',
+  bookName: 'Ewangelia Jana',
+  fullBookName: 'Ewangelia według Jana',
   chapterNum: 1,
   slug: 'jana',
   shortRef: jhn1.shortRef || 'J 1',
   revision: jhn1.revision,
   manifestFiles,
   firstVerseText,
-  postRead: false
+  postRead: false,
+  isLanding: true
 })}
   </main>
 ${renderBookDrawer({ booksCatalog, publishedBooks })}
@@ -688,12 +702,14 @@ function buildBookPage({ booksCatalog, book, bookChapters, firstChapter, publish
           position: c.chapter,
           url: `${CANON_BASE}/${book.slug}/${c.chapter}/`
         })),
-        encoding: book.bookId === 'JHN' ? manifestFiles.slice(0, 8).map((f) => ({
-          '@type': 'MediaObject',
-          encodingFormat: f.mime || f.format,
-          contentUrl: f.url.startsWith('http') ? f.url : `${ORIGIN}${f.url}`,
-          name: f.label
-        })) : undefined
+        encoding: manifestFiles.filter((f) => f.bookId === book.bookId).length
+          ? manifestFiles.filter((f) => f.bookId === book.bookId).slice(0, 8).map((f) => ({
+            '@type': 'MediaObject',
+            encodingFormat: f.mime || f.format,
+            contentUrl: f.url.startsWith('http') ? f.url : `${ORIGIN}${f.url}`,
+            name: f.label
+          }))
+          : undefined
       },
       makeBreadcrumbJsonLd([
         { name: 'Christian Culture', url: ORIGIN },
@@ -710,7 +726,7 @@ function buildBookPage({ booksCatalog, book, bookChapters, firstChapter, publish
 
   return `${renderHead({
     title: `${fullBookName} — Biblia Christian Culture (BCC)`,
-    description: `Spis rozdziałów, status przekładu i czytanie ${fullBookName} w Biblii Christian Culture.`,
+    description: `Spis rozdziałów, status przekładu i czytanie księgi: ${fullBookName} w Biblii Christian Culture.`,
     canonicalPath: `/${book.slug}/`,
     robots,
     jsonLd
@@ -743,10 +759,12 @@ ${renderQuietTopbar({ bookLabel: book.name || fullBookName, isReader: false, rev
       <div class="bcc-toc-planned-list">
         ${upcomingChapters.join('\n        ')}
       </div>
-    </details>` : `<p class="bcc-status-note" style="margin-top:16px;"><strong>${esc(fullBookName)} (${book.chapterCount}/${book.chapterCount} rozdziałów · ${totalReadyVerses} wersetów).</strong>${book.bookId === 'JHN' ? ' Możesz pobrać całą księgę jako EPUB 3, PDF A5/A4 lub TXT poniżej.' : ''}</p>`}
+    </details>` : `<p class="bcc-status-note" style="margin-top:16px;"><strong>${esc(fullBookName)} (${book.chapterCount}/${book.chapterCount} rozdziałów · ${totalReadyVerses} wersetów).</strong>${manifestFiles.some((f) => f.bookId === book.bookId) ? ' Możesz pobrać całą księgę jako EPUB 3, PDF A5/A4 lub TXT poniżej.' : ''}</p>`}
   </main>
 ${renderMissionAndModals({
   bookId: book.bookId,
+  bookName: book.name,
+  fullBookName,
   chapterNum: 1,
   slug: book.slug,
   shortRef: firstChapter.shortRef || `${book.bookId} 1`,
@@ -883,6 +901,17 @@ function buildChapterPage({ booksCatalog, publishedBooks, book, ch, prevCh, next
   const prevHref = prevCh ? `/biblia-christian-culture/${ch.slug}/${prevCh.chapter}/` : '';
   const nextHref = nextCh ? `/biblia-christian-culture/${ch.slug}/${nextCh.chapter}/` : '';
 
+  const bookFiles = manifestFiles.filter((f) => !f.bookId || f.bookId === ch.bookId);
+  const bookEpubEntry =
+    bookFiles.find((f) => f.format === 'EPUB' && f.profile === 'czytelnicze' && /zakres/i.test(f.scope || f.filename || '')) ||
+    bookFiles.find((f) => f.format === 'EPUB' && f.profile === 'czytelnicze');
+  const bookTxtEntry =
+    bookFiles.find((f) => f.format === 'TXT' && f.profile === 'czytelnicze' && /zakres/i.test(f.scope || f.filename || '')) ||
+    bookFiles.find((f) => f.format === 'TXT' && f.profile === 'czytelnicze');
+  const bookEpubUrl = (bookEpubEntry && bookEpubEntry.url) || `${CANON_BASE}/exports/bcc-${ch.slug}-01-pl-czytelnicze-v${ch.revision}.epub`;
+  const bookTxtUrl = (bookTxtEntry && bookTxtEntry.url) || `${CANON_BASE}/exports/bcc-${ch.slug}-01-pl-czytelnicze-v${ch.revision}.txt`;
+  const cleanTextUrl = `${CANON_BASE}/${ch.slug}/${ch.chapter}/tekst/`;
+
   return `${renderHead({
     title: `${fullBookName} — ${chTitle} | Biblia Christian Culture`,
     description: `${fullBookName}, rozdział ${ch.chapter} (wersety 1–${ch.verses.length}) w przekładzie Biblia Christian Culture. Czytnik książkowy, warstwy studium, odsłuch oraz PDF/EPUB/TXT.`,
@@ -898,11 +927,15 @@ ${renderQuietTopbar({ bookLabel: `${shortBookLabel} / ${ch.chapter}`, isReader: 
   <main id="main-content" class="bcc-reader">
     <div id="bccReaderRoot"
       data-book-id="${esc(ch.bookId)}"
+      data-book-name="${esc(shortBookLabel)}"
       data-slug="${esc(ch.slug)}"
       data-chapter="${ch.chapter}"
       data-short-ref="${esc(chShortRef)}"
       data-revision="${esc(ch.revision)}"
       data-status="${esc(ch.status)}"
+      data-clean-text-url="${esc(cleanTextUrl)}"
+      data-epub-url="${esc(bookEpubUrl)}"
+      data-txt-url="${esc(bookTxtUrl)}"
       data-prev-url="${esc(prevHref)}"
       data-next-url="${esc(nextHref)}">
 
@@ -1035,6 +1068,8 @@ ${renderQuietTopbar({ bookLabel: `${shortBookLabel} / ${ch.chapter}`, isReader: 
   </nav>
 ${renderMissionAndModals({
   bookId: ch.bookId,
+  bookName: shortBookLabel,
+  fullBookName,
   chapterNum: ch.chapter,
   slug: ch.slug,
   shortRef: chShortRef,
@@ -1068,7 +1103,7 @@ function buildChapterCleanTextPage({ ch, robots }) {
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>${esc(fullBookName)} — ${esc(chTitle)} | Biblia Christian Culture</title>
-  <meta name="description" content="Czysty dokument HTML ${esc(fullBookName)} ${ch.chapter}:1–${ch.verses.length} w przekładzie Biblia Christian Culture." />
+  <meta name="description" content="Czysty dokument HTML: ${esc(fullBookName)} ${ch.chapter}:1–${ch.verses.length} w przekładzie Biblia Christian Culture." />
   <meta name="robots" content="${esc(robots)}" />
   <link rel="canonical" href="${CANON_BASE}/${esc(ch.slug)}/${ch.chapter}/tekst/" />
   <link rel="stylesheet" href="/biblia-christian-culture/assets/fonts/fonts.css?v=20261209_5" />
@@ -1328,7 +1363,7 @@ export function buildBccSite() {
     '',
     '## Zakres i aktualny stan publikacji',
     `- **Kanon**: 66 ksiąg (${booksCatalog.totalChapters} rozdziałów)`,
-    `- **Wersja aktualna**: v${jhn1.revision}`,
+    `- **Wersja aktualna**: v${changelog.latestRevision || jhn1.revision}`,
     `- **Opublikowane księgi**: ${publishedBooksLine}`,
     '- **Strona główna**: https://polskieradio.cc/biblia-christian-culture/',
     '- **Spis rozdziałów Ewangelii Jana**: https://polskieradio.cc/biblia-christian-culture/jana/',

@@ -336,7 +336,7 @@ function renderChapterBodyHtml(book, ch, profile) {
     ${versesHtml}
     ${footnotesHtml}
     ${partialNote}
-    ${origHtml ? `<h3>Warstwa oryginału (do weryfikacji)</h3>${origHtml}` : ''}
+    ${origHtml ? `<h3>Warstwa oryginału (SBLGNT / STEPBible)</h3>${origHtml}` : ''}
     ${studyHtml ? `<h3>Studium, etymologia i gramatyka</h3>${studyHtml}` : ''}
     ${variantHtml ? `<h3>Warianty i przypisy tekstualne</h3>${variantHtml}` : ''}
     ${reflHtml ? `<h3>Rozważanie osobiste (odrębne od przekładu)</h3>${reflHtml}` : ''}
@@ -931,6 +931,8 @@ export async function exportChaptersSet({
         const full = path.join(outDir, name);
         atomicWriteBuffer(full, buildTxtContent({ book, chapters, profile, scopeLabel, canonicalUrl }));
         files.push({
+          bookId: book.bookId,
+          bookName: book.name,
           filename: name,
           label: `${scopeLabel} (${profile}) · TXT`,
           scope: scopeSlug,
@@ -952,6 +954,8 @@ export async function exportChaptersSet({
         atomicWriteBuffer(full, generateEpubBuffer({ book, chapters, profile, scopeLabel, canonicalUrl, coverPng }));
         const ec = validateEpub ? runEpubCheck(full, epubJar) : { checked: false, status: 'SKIPPED' };
         files.push({
+          bookId: book.bookId,
+          bookName: book.name,
           filename: name,
           label: `${scopeLabel} (${profile}) · EPUB 3`,
           scope: scopeSlug,
@@ -983,6 +987,8 @@ export async function exportChaptersSet({
         });
         atomicWriteBuffer(full, buffer);
         files.push({
+          bookId: book.bookId,
+          bookName: book.name,
           filename: name,
           label: `${scopeLabel} (${profile}) · PDF A5`,
           scope: scopeSlug,
@@ -1014,6 +1020,8 @@ export async function exportChaptersSet({
         });
         atomicWriteBuffer(full, buffer);
         files.push({
+          bookId: book.bookId,
+          bookName: book.name,
           filename: name,
           label: `${scopeLabel} (${profile}) · PDF A4`,
           scope: scopeSlug,
@@ -1052,43 +1060,60 @@ export async function buildAllOfficialExports() {
   }
 
   const allFiles = [];
-  allFiles.push(
-    ...(await exportChaptersSet({
-      book: jhnBook,
-      chapters: [jhn1],
-      scopeSlug: 'jana-01',
-      scopeLabel: `Rozdział 1 (wersety 1–${jhn1.verses.length} z ${jhn1.expectedVerseCount})`,
-      canonicalUrl: `${CANON_BASE}/jana/1/`
+  const booksWithChapters = [...booksCatalog.books]
+    .sort((a, b) => a.order - b.order)
+    .map((book) => ({
+      book,
+      chapters: chapters.filter((c) => c.bookId === book.bookId && c.status === 'published').sort((a, b) => a.chapter - b.chapter)
     }))
-  );
+    .filter((entry) => entry.chapters.length > 0);
 
-  const maxCh = jhnChapters[jhnChapters.length - 1];
-  const totalJhnVerses = jhnChapters.reduce((acc, c) => acc + c.verses.length, 0);
-  const scopeSlug = maxCh.chapter > 1
-    ? `jana-zakres-01-${String(maxCh.chapter).padStart(2, '0')}-z-${jhnBook.chapterCount}`
-    : `jana-zakres-01-z-${jhnBook.chapterCount}`;
-  const scopeLabel = maxCh.chapter > 1
-    ? `Zakres 1–${maxCh.chapter} z ${jhnBook.chapterCount} rozdziałów (J 1–${maxCh.chapter} · ${totalJhnVerses} wersetów)`
-    : `Zakres 1 z ${jhnBook.chapterCount} rozdziałów (J 1:1–${jhn1.verses.length})`;
+  for (const { book, chapters: bookChapters } of booksWithChapters) {
+    const ch1 = bookChapters[0];
+    const shortPrefix = (ch1.shortRef || `${book.bookId} 1`).replace(/\s+\d+$/, '');
+    const bookPrefix = book.bookId === 'JHN' ? '' : `${book.name} — `;
 
-  allFiles.push(
-    ...(await exportChaptersSet({
-      book: jhnBook,
-      chapters: jhnChapters,
-      scopeSlug,
-      scopeLabel,
-      canonicalUrl: `${CANON_BASE}/jana/`,
-      formats: ['pdf-a5', 'pdf-a4', 'epub', 'txt']
-    }))
-  );
+    allFiles.push(
+      ...(await exportChaptersSet({
+        book,
+        chapters: [ch1],
+        scopeSlug: `${book.slug}-01`,
+        scopeLabel: `${bookPrefix}Rozdział 1 (wersety 1–${ch1.verses.length} z ${ch1.expectedVerseCount})`,
+        canonicalUrl: `${CANON_BASE}/${book.slug}/1/`
+      }))
+    );
 
+    const maxCh = bookChapters[bookChapters.length - 1];
+    const totalBookVerses = bookChapters.reduce((acc, c) => acc + c.verses.length, 0);
+    const padMax = String(maxCh.chapter).padStart(2, '0');
+    const padCount = String(book.chapterCount).padStart(2, '0');
+    const rangeSlug = maxCh.chapter > 1
+      ? `${book.slug}-zakres-01-${padMax}-z-${padCount}`
+      : `${book.slug}-zakres-01-z-${padCount}`;
+    const rangeLabel = maxCh.chapter > 1
+      ? `${bookPrefix}Zakres 1–${maxCh.chapter} z ${book.chapterCount} rozdziałów (${shortPrefix} 1–${maxCh.chapter} · ${totalBookVerses} wersetów)`
+      : `${bookPrefix}Zakres 1 z ${book.chapterCount} rozdziałów (${shortPrefix} 1:1–${ch1.verses.length})`;
+
+    allFiles.push(
+      ...(await exportChaptersSet({
+        book,
+        chapters: bookChapters,
+        scopeSlug: rangeSlug,
+        scopeLabel: rangeLabel,
+        canonicalUrl: `${CANON_BASE}/${book.slug}/`,
+        formats: ['pdf-a5', 'pdf-a4', 'epub', 'txt']
+      }))
+    );
+  }
+
+  const allPublishedChapters = booksWithChapters.flatMap((b) => b.chapters);
   const manifest = {
     schemaVersion: '1.0.0',
     generatedAt: new Date().toISOString(),
     edition: 'bcc-pl',
     revision: jhn1.revision,
-    status: jhnChapters.every((c) => c.status === 'published') ? 'published' : 'draft',
-    reviewStatus: jhnChapters.every((c) => c.reviewStatus === 'verified') ? 'verified' : 'pending',
+    status: allPublishedChapters.every((c) => c.status === 'published') ? 'published' : 'draft',
+    reviewStatus: allPublishedChapters.every((c) => c.reviewStatus === 'verified') ? 'verified' : 'pending',
     filesCount: allFiles.length,
     files: allFiles
   };

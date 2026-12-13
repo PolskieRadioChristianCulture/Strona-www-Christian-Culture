@@ -461,10 +461,15 @@
     function renderList() {
       if (!listEl || !cachedFiles.length) return;
       listEl.innerHTML = '';
-      var filtered = cachedFiles.filter(function (f) {
+      var bookScope = listEl.getAttribute('data-book-scope') || 'ALL';
+      var scoped = bookScope && bookScope !== 'ALL'
+        ? cachedFiles.filter(function (f) { return !f.bookId || f.bookId === bookScope; })
+        : cachedFiles;
+      if (!scoped.length) scoped = cachedFiles;
+      var filtered = scoped.filter(function (f) {
         return !f.profile || f.profile === activeProfile;
       });
-      if (!filtered.length) filtered = cachedFiles;
+      if (!filtered.length) filtered = scoped;
       filtered.forEach(function (f) {
         var meta = formatExportMeta(f);
         var a = document.createElement('a');
@@ -806,7 +811,22 @@
 
     var elevenCopy = document.getElementById('bccElevenCopyTextUrlBtn');
     var elevenSt = document.getElementById('bccElevenStatus');
-    var cleanTextUrl = 'https://polskieradio.cc/biblia-christian-culture/jana/1/tekst/';
+    var elevenModal = document.getElementById('bccElevenModal');
+    var elevenDlLink = document.getElementById('bccElevenDownloadEpubLink');
+    var cleanTextUrl =
+      (readerContext && readerContext.cleanTextUrl) ||
+      (elevenModal && elevenModal.getAttribute('data-clean-text-url')) ||
+      'https://polskieradio.cc/biblia-christian-culture/jana/1/tekst/';
+    var elevenEpubUrl =
+      (readerContext && readerContext.epubUrl) ||
+      (elevenModal && elevenModal.getAttribute('data-epub-url')) ||
+      (elevenDlLink && elevenDlLink.getAttribute('href')) ||
+      ('/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v' + rev + '.epub');
+    var elevenTitle =
+      'Biblia Christian Culture — ' +
+      ((readerContext && readerContext.bookName && readerContext.chapter)
+        ? (readerContext.bookName + ' ' + readerContext.chapter)
+        : ((elevenModal && elevenModal.getAttribute('data-book-label')) || 'Jana 1'));
     if (elevenCopy) {
       elevenCopy.addEventListener('click', function () {
         if (navigator.clipboard) {
@@ -820,18 +840,21 @@
     var elevenShare = document.getElementById('bccElevenShareEpubBtn');
     if (elevenShare) {
       elevenShare.addEventListener('click', function () {
-        var epubUrl = '/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v' + rev + '.epub';
-        fetch(epubUrl)
-          .then(function (r) { return r.blob(); })
+        var epubFilename = (elevenEpubUrl.split('/').pop() || ('bcc-' + (readerContext && readerContext.slug || 'jana') + '.epub'));
+        fetch(elevenEpubUrl)
+          .then(function (r) {
+            if (!r.ok) throw new Error('EPUB HTTP ' + r.status);
+            return r.blob();
+          })
           .then(function (blob) {
-            var file = new File([blob], 'bcc-jana-01-pl-czytelnicze-v' + rev + '.epub', { type: 'application/epub+zip' });
+            var file = new File([blob], epubFilename, { type: 'application/epub+zip' });
             if (navigator.canShare && navigator.canShare({ files: [file] }) && navigator.share) {
-              return navigator.share({ title: 'Biblia Christian Culture — Jana 1', files: [file] }).then(function () {
+              return navigator.share({ title: elevenTitle, files: [file] }).then(function () {
                 if (elevenSt) elevenSt.textContent = 'Przekazano plik EPUB do systemowego udostępniania.';
               });
             }
             if (navigator.share) {
-              return navigator.share({ title: 'Biblia Christian Culture — Jana 1', url: cleanTextUrl }).then(function () {
+              return navigator.share({ title: elevenTitle, url: cleanTextUrl }).then(function () {
                 if (elevenSt) elevenSt.textContent = 'Udostępniono link rozdziału.';
               });
             }
@@ -856,17 +879,25 @@
 
     var revision = root.getAttribute('data-revision') || '0.4.1';
     var status = root.getAttribute('data-status') || 'draft';
+    var parsedBookId = root.getAttribute('data-book-id') || 'JHN';
+    var parsedSlug = root.getAttribute('data-slug') || 'jana';
+    var parsedChapter = Number(root.getAttribute('data-chapter') || 1);
+    var parsedBookName = root.getAttribute('data-book-name') || (parsedBookId === '1JN' ? '1 List Jana' : 'Ewangelia Jana');
     var ctx = {
-      bookId: root.getAttribute('data-book-id') || 'JHN',
-      slug: root.getAttribute('data-slug') || 'jana',
-      chapter: Number(root.getAttribute('data-chapter') || 1),
-      shortRef: root.getAttribute('data-short-ref') || ('J ' + (root.getAttribute('data-chapter') || 1)),
+      bookId: parsedBookId,
+      bookName: parsedBookName,
+      slug: parsedSlug,
+      chapter: parsedChapter,
+      shortRef: root.getAttribute('data-short-ref') || ('J ' + parsedChapter),
+      cleanTextUrl: root.getAttribute('data-clean-text-url') || ('https://polskieradio.cc/biblia-christian-culture/' + parsedSlug + '/' + parsedChapter + '/tekst/'),
+      epubUrl: root.getAttribute('data-epub-url') || '',
+      txtUrl: root.getAttribute('data-txt-url') || ('/biblia-christian-culture/exports/bcc-' + parsedSlug + '-01-pl-czytelnicze-v' + revision + '.txt'),
       revision: revision
     };
 
     saveJson(LAST_READ_KEY, {
       url: '/biblia-christian-culture/' + ctx.slug + '/' + ctx.chapter + '/',
-      label: 'Ewangelia Jana ' + ctx.chapter,
+      label: ctx.bookName + ' ' + ctx.chapter,
       revision: revision
     });
 
@@ -1539,7 +1570,7 @@
     function speakFromIndex(idx) {
       if (!('speechSynthesis' in window)) {
         if (audioStatus) {
-          audioStatus.innerHTML = 'Ta przeglądarka nie obsługuje lektora. Skorzystaj z <a href="/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v' + revision + '.txt" download>pliku TXT</a> lub ElevenReader.';
+          audioStatus.innerHTML = 'Ta przeglądarka nie obsługuje lektora. Skorzystaj z <a href="' + ctx.txtUrl + '" download>pliku TXT</a> lub ElevenReader.';
         }
         return;
       }

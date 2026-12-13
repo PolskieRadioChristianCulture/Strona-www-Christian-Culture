@@ -511,6 +511,30 @@ const CORE_PROJECTS = [
     featured: true
   },
   {
+    title: "Biblia Christian Culture (BCC) — Osobisty przekład Pisma Świętego",
+    category: "Biblia i formacja",
+    url: "https://polskieradio.cc/biblia-christian-culture/",
+    description: "Nowy, czytelny przekład Pisma Świętego z języków oryginalnych (SBLGNT) z czterema warstwami lektury: Przekład, Oryginał grecki, Głębia (przypisy i warianty tekstowe) oraz Osobiście, a także darmowe wydania PDF, EPUB i TXT.",
+    tags: ["biblia christian culture", "bcc", "przekład biblii", "nowy testament", "sblgnt", "greka", "ewangelia jana", "1 list jana", "epub", "pdf", "pismo święte", "czytnik biblii"],
+    featured: true
+  },
+  {
+    title: "Ewangelia według Jana 1–21 — Biblia Christian Culture",
+    category: "Biblia i formacja",
+    url: "https://polskieradio.cc/biblia-christian-culture/jana/",
+    description: "Pełna Ewangelia według Jana (21 rozdziałów, 879 wersetów) w nowym przekładzie Biblia Christian Culture z greckim tekstem SBLGNT, przypisami, wariantami tekstowymi, refleksjami oraz eksportami PDF, EPUB i TXT.",
+    tags: ["ewangelia jana", "ewangelia według jana", "jana 1", "jana 1-21", "biblia christian culture", "bcc", "sblgnt", "słowo", "logos", "nowy testament"],
+    featured: true
+  },
+  {
+    title: "Pierwszy List Jana 1–5 — Biblia Christian Culture",
+    category: "Biblia i formacja",
+    url: "https://polskieradio.cc/biblia-christian-culture/1-jana/",
+    description: "Pełny Pierwszy List Jana (5 rozdziałów, 105 wersetów) w przekładzie Biblia Christian Culture z pełnym oryginałem greckim SBLGNT (105/105 wersetów), aparatem tekstowym (w tym Comma Johanneum w 1 J 5,7–8), komentarzem i wydaniami PDF, EPUB oraz TXT.",
+    tags: ["1 list jana", "pierwszy list jana", "1 jana", "1 j", "1jn", "biblia christian culture", "bcc", "sblgnt", "comma johanneum", "bóg jest miłością", "bóg jest światłem", "nowy testament"],
+    featured: true
+  },
+  {
     title: "Radio Christian Culture (6 Stacji 24/7)",
     category: "Radio & Live",
     url: "https://polskieradio.cc/player",

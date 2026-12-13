@@ -40,7 +40,7 @@
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script src="/js/cc-identity-core.js?v=20261128_ccone1" defer></script>
   <link rel="stylesheet" href="/biblia-christian-culture/css/bcc.css?v=20261210_8" />
-  <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261211_1"></script>
+  <script defer src="/biblia-christian-culture/js/bcc-reader.js?v=20261213_1"></script>
 </head>
 <body class="bcc-is-reader">
   <div class="bcc-read-progress" id="bccReadProgress" aria-hidden="true"></div>
@@ -95,11 +95,15 @@
   <main id="main-content" class="bcc-reader">
     <div id="bccReaderRoot"
       data-book-id="JHN"
+      data-book-name="Ewangelia Jana"
       data-slug="jana"
       data-chapter="8"
       data-short-ref="J 8"
       data-revision="0.5.0"
       data-status="published"
+      data-clean-text-url="https://polskieradio.cc/biblia-christian-culture/jana/8/tekst/"
+      data-epub-url="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-21-z-21-pl-czytelnicze-v0.5.0.epub"
+      data-txt-url="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-21-z-21-pl-czytelnicze-v0.5.0.txt"
       data-prev-url="/biblia-christian-culture/jana/7/"
       data-next-url="/biblia-christian-culture/jana/9/">
 
@@ -833,6 +837,7 @@
     <div class="bcc-footer-links">
       <a href="/biblia-christian-culture/">Start</a>
       <a href="/biblia-christian-culture/jana/1/">Ewangelia Jana 1</a>
+      <a href="/biblia-christian-culture/1-jana/1/">1 List Jana 1</a>
       <a href="/biblia-christian-culture/metodologia/">Metodologia</a>
       <a href="/biblia-christian-culture/postepy/">Postępy</a>
       <a href="/biblia-christian-culture/historia-zmian/">Historia zmian</a>
@@ -854,7 +859,7 @@
       <div style="display:grid;gap:12px;">
         <label style="font-size:13px;">Zakres
           <select id="bccPatronScope" class="bcc-select" style="margin-top:4px;">
-            <option value="chapter">Ewangelia Jana — Rozdział 1</option>
+            <option value="chapter">Ewangelia Jana — Rozdział 8</option>
             <option value="book">Ewangelia według Jana</option>
             <option value="project">Cały projekt Biblia Christian Culture</option>
           </select>
@@ -939,7 +944,7 @@
         <button type="button" class="bcc-export-tab" role="tab" id="bccExportTabReader" data-export-tab="czytelnicze" aria-selected="true">Czytelnicze</button>
         <button type="button" class="bcc-export-tab" role="tab" id="bccExportTabStudy" data-export-tab="studyjne" aria-selected="false">Studyjne</button>
       </div>
-      <div id="bccExportsModalList" style="display:grid;gap:8px;">
+      <div id="bccExportsModalList" data-book-scope="JHN" style="display:grid;gap:8px;">
         <a class="bcc-export-item" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.5.0.txt" download data-bcc-export-format="TXT" data-bcc-export-profile="czytelnicze"><span class="bcc-export-title"><strong>Rozdział 1 (wersety 1–51 z 51)</strong><span class="bcc-export-sub">Wydanie czytelnicze</span></span><span class="bcc-export-badge">TXT · 7 KB</span></a>
         <a class="bcc-export-item" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.5.0.epub" download data-bcc-export-format="EPUB" data-bcc-export-profile="czytelnicze"><span class="bcc-export-title"><strong>Rozdział 1 (wersety 1–51 z 51)</strong><span class="bcc-export-sub">Wydanie czytelnicze</span></span><span class="bcc-export-badge">EPUB · 1.3 MB</span></a>
         <a class="bcc-export-item" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.5.0.pdf" download data-bcc-export-format="PDF A5" data-bcc-export-profile="czytelnicze"><span class="bcc-export-title"><strong>Rozdział 1 (wersety 1–51 z 51)</strong><span class="bcc-export-sub">Wydanie czytelnicze</span></span><span class="bcc-export-badge">PDF A5 · 1.4 MB</span></a>
@@ -952,7 +957,7 @@
     </div>
   </div>
 
-  <div class="bcc-modal-backdrop" id="bccElevenModal" hidden>
+  <div class="bcc-modal-backdrop" id="bccElevenModal" data-clean-text-url="https://polskieradio.cc/biblia-christian-culture/jana/8/tekst/" data-epub-url="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-21-z-21-pl-czytelnicze-v0.5.0.epub" data-book-label="Ewangelia Jana 8" hidden>
     <div class="bcc-modal" role="dialog" aria-modal="true" aria-labelledby="bccElevenTitle">
       <div class="bcc-modal-head">
         <h3 id="bccElevenTitle">Słuchaj w ElevenReader</h3>
@@ -962,7 +967,7 @@
       <div style="display:flex;flex-wrap:wrap;gap:8px;">
         <button type="button" class="bcc-btn bcc-btn-primary" id="bccElevenShareEpubBtn">Udostępnij EPUB / link</button>
         <button type="button" class="bcc-btn" id="bccElevenCopyTextUrlBtn">Kopiuj adres czystego tekstu</button>
-        <a class="bcc-btn" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-21-z-21-pl-czytelnicze-v0.5.0.epub" download>Pobierz EPUB</a>
+        <a class="bcc-btn" id="bccElevenDownloadEpubLink" href="https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-21-z-21-pl-czytelnicze-v0.5.0.epub" download>Pobierz EPUB</a>
         <a class="bcc-btn" href="https://elevenreader.io/" target="_blank" rel="noopener noreferrer">Otwórz ElevenReader ↗</a>
       </div>
       <p id="bccElevenStatus" class="bcc-status-msg" role="status" aria-live="polite"></p>

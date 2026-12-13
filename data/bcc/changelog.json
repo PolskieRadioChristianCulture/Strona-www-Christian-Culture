@@ -1,8 +1,19 @@
 {
   "schemaVersion": "1.0.0",
   "project": "Biblia Christian Culture (BCC)",
-  "latestRevision": "0.5.0",
+  "latestRevision": "0.5.1",
   "entries": [
+    {
+      "revision": "0.5.1",
+      "date": "2026-12-13",
+      "scope": "Pierwszy List Jana 1–5 (1JN v0.2.0 — 105 wersetów z pełnymi Warstwami II–IV SBLGNT, przypisami wariantowymi, korektami RED, eksportami PDF/EPUB/TXT i naprawą UI/JS/@w)",
+      "status": "published",
+      "reviewStatus": "pending",
+      "previousReading": "Wersja 0.5.0 (Ewangelia Jana 1–21) + szkic 1 Listu Jana v0.1.0 bez Warstw II–IV",
+      "newReading": "Zakończono audyt konstytucyjny 1 Listu Jana (105/105 wersetów) i wdrożono pakiet naprawczy decyzją L0 (BCC-DEC-009): poprawiono 4 błędy polszczyzny (1 J 2,22–23; 3,20; 4,2; 4,15–16), uzupełniono 100% Warstwy II z czystego SBLGNT (bez domieszek TR), dodano 21 przypisów i 19 wariantów tekstualnych (w tym Comma Johanneum w 1 J 5,7–8 oraz 1 J 4,3 i 5,18), pełne Warstwy III (Głębia) i IV (Osobiście), wygenerowano 16 plików PDF/EPUB 3/TXT dla 1 Listu Jana, usunięto twarde odniesienia do Ewangelii Jana w UI/JS oraz przywrócono BCC i 1 List Jana w wyszukiwarce @w.",
+      "reason": "Pełne wyrównanie Pierwszego Listu Jana do standardów Konstytucji Translatorskiej BCC v1.0 na podstawie decyzji L0 (BCC-DEC-009, 13.12.2026).",
+      "approvedBy": "Czarek (L0)"
+    },
     {
       "revision": "0.5.0",
       "date": "2026-12-10",

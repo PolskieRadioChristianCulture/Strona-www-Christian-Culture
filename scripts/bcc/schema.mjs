@@ -157,6 +157,16 @@ export function validateChapterSnapshot(ch, booksCatalog) {
     if (ch.reviewStatus !== 'verified' && ch.allowUnreviewedPublication !== true) {
       errors.push('Published chapter without independent verification requires allowUnreviewedPublication=true from L0');
     }
+    if (ch.sourceEditionId) {
+      if (!Array.isArray(ch.originalLayer) || ch.originalLayer.length < (ch.verses || []).length) {
+        errors.push(`Published chapter ${ch.bookId}.${ch.chapter} with sourceEditionId=${ch.sourceEditionId} requires complete originalLayer (>= ${ch.verses?.length || 0} entries, got ${ch.originalLayer?.length || 0})`);
+      }
+      for (const v of ch.verses || []) {
+        if (!Array.isArray(v.sourceRefs) || v.sourceRefs.length === 0) {
+          errors.push(`Published verse ${v.id} must link at least one sourceRefs entry in originalLayer`);
+        }
+      }
+    }
   }
 
   if (booksCatalog && Array.isArray(booksCatalog.books)) {

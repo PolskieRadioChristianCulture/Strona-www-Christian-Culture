@@ -7,7 +7,7 @@
   "chapter": 3,
   "expectedVerseCount": 24,
   "edition": "bcc-pl",
-  "revision": "0.1.0",
+  "revision": "0.2.0",
   "status": "published",
   "coverage": "complete",
   "sourceEditionId": "sblgnt",
@@ -17,11 +17,11 @@
   "approval": {
     "approvedBy": "Czarek (L0)",
     "approvedAt": "2026-12-13",
-    "decisionId": "BCC-DEC-007"
+    "decisionId": "BCC-DEC-009"
   },
   "reviewStatus": "pending",
   "updatedAt": "2026-12-13",
-  "editorialNotice": "Pierwszy List Jana (v0.1.0) — opublikowany decyzją L0, bez niezależnej recenzji.",
+  "editorialNotice": "Wersja robocza, bez niezależnej recenzji (v0.2.0 — opublikowana decyzją L0 BCC-DEC-009, 13 grudnia 2026 r.). Uzupełniono pełne Warstwy II–IV ze zweryfikowanego korpusu SBLGNT (morphgnt/sblgnt + STEPBible), dodano przypisy i warianty tekstualne (w tym 1 J 5,7–8) oraz poprawiono błędy składniowe (2,22–23; 3,20; 4,2; 4,15–16).",
   "chapterTitle": "Rozdział trzeci",
   "pericopes": [
     {
@@ -51,42 +51,69 @@
       "number": 1,
       "text": "Zobaczcie, jak wielką miłość dał nam Ojciec, abyśmy zostali nazwani dziećmi Boga — i nimi jesteśmy! Dlatego świat nas nie poznaje, ponieważ nie poznał Jego.",
       "status": "draft",
-      "sourceRefs": [],
-      "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": [],
+      "sourceRefs": [
+        "original.1JN.3.1"
+      ],
+      "variants": [
+        "variant.1JN.3.1.kai_esmen"
+      ],
+      "studyRefs": [
+        "study.1jn3.tekna_theou"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.3.1-24"
+      ],
       "pericope": "Dzieci Boga",
-      "paragraphStart": true
+      "paragraphStart": true,
+      "footnoteRef": 1
     },
     {
       "id": "1JN.3.2",
       "number": 2,
       "text": "Umiłowani, teraz jesteśmy dziećmi Boga, a jeszcze się nie objawiło, czym będziemy. Wiemy, że gdy On się objawi, będziemy do Niego podobni, ponieważ zobaczymy Go takim, jaki jest.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.3.2"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn3.tekna_theou"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.3.1-24"
+      ]
     },
     {
       "id": "1JN.3.3",
       "number": 3,
       "text": "I każdy, kto ma w Nim tę nadzieję, oczyszcza samego siebie, tak jak On jest czysty.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.3.3"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn3.tekna_theou"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.3.1-24"
+      ]
     },
     {
       "id": "1JN.3.4",
       "number": 4,
       "text": "Każdy, kto czyni grzech, czyni także bezprawie, a grzech jest bezprawiem.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.3.4"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": [],
+      "studyRefs": [
+        "study.1jn3.anomia_hamartano"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.3.1-24"
+      ],
       "pericope": "Grzech i sprawiedliwość",
       "paragraphStart": true
     },
@@ -95,70 +122,107 @@
       "number": 5,
       "text": "I wiecie, że On został objawiony, aby usunąć grzechy, a w Nim nie ma grzechu.",
       "status": "draft",
-      "sourceRefs": [],
-      "variants": [],
+      "sourceRefs": [
+        "original.1JN.3.5"
+      ],
+      "variants": [
+        "variant.1JN.3.5.sins"
+      ],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.3.1-24"
+      ],
+      "footnoteRef": 2
     },
     {
       "id": "1JN.3.6",
       "number": 6,
       "text": "Każdy, kto trwa w Nim, nie grzeszy. Każdy, kto grzeszy, nie widział Go ani Go nie poznał.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.3.6"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn3.anomia_hamartano"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.3.1-24"
+      ]
     },
     {
       "id": "1JN.3.7",
       "number": 7,
       "text": "Dzieci, niech nikt was nie zwodzi. Kto czyni sprawiedliwość, jest sprawiedliwy, tak jak On jest sprawiedliwy.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.3.7"
+      ],
       "variants": [],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.3.1-24"
+      ]
     },
     {
       "id": "1JN.3.8",
       "number": 8,
       "text": "Kto czyni grzech, jest z diabła, ponieważ diabeł grzeszy od początku. Po to został objawiony Syn Boga, aby zniszczyć dzieła diabła.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.3.8"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn3.anomia_hamartano"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.3.1-24"
+      ]
     },
     {
       "id": "1JN.3.9",
       "number": 9,
       "text": "Każdy, kto został zrodzony z Boga, nie czyni grzechu, ponieważ Jego nasienie trwa w nim. I nie może grzeszyć, ponieważ został zrodzony z Boga.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.3.9"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn3.anomia_hamartano"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.3.1-24"
+      ]
     },
     {
       "id": "1JN.3.10",
       "number": 10,
       "text": "Po tym poznaje się dzieci Boga i dzieci diabła: każdy, kto nie czyni sprawiedliwości, nie jest z Boga — ani ten, kto nie miłuje swojego brata.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.3.10"
+      ],
       "variants": [],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.3.1-24"
+      ]
     },
     {
       "id": "1JN.3.11",
       "number": 11,
       "text": "Takie bowiem jest przesłanie, które usłyszeliście od początku: abyśmy miłowali się nawzajem.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.3.11"
+      ],
       "variants": [],
       "studyRefs": [],
-      "reflectionRefs": [],
+      "reflectionRefs": [
+        "refl.1JN.3.1-24"
+      ],
       "pericope": "Miłujmy się nawzajem",
       "paragraphStart": true
     },
@@ -167,137 +231,552 @@
       "number": 12,
       "text": "Nie tak jak Kain, który był ze Złego i zamordował swojego brata. A dlaczego go zamordował? Ponieważ jego czyny były złe, a czyny jego brata sprawiedliwe.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.3.12"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn3.sphazo_splagchna"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.3.1-24"
+      ]
     },
     {
       "id": "1JN.3.13",
       "number": 13,
       "text": "Nie dziwcie się, bracia, jeśli świat was nienawidzi.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.3.13"
+      ],
       "variants": [],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.3.1-24"
+      ]
     },
     {
       "id": "1JN.3.14",
       "number": 14,
       "text": "My wiemy, że przeszliśmy ze śmierci do życia, ponieważ miłujemy braci. Kto nie miłuje, trwa w śmierci.",
       "status": "draft",
-      "sourceRefs": [],
-      "variants": [],
+      "sourceRefs": [
+        "original.1JN.3.14"
+      ],
+      "variants": [
+        "variant.1JN.3.13-14.18.short"
+      ],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.3.1-24"
+      ],
+      "footnoteRef": 3
     },
     {
       "id": "1JN.3.15",
       "number": 15,
       "text": "Każdy, kto nienawidzi swojego brata, jest zabójcą, a wiecie, że żaden zabójca nie ma w sobie trwającego życia wiecznego.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.3.15"
+      ],
       "variants": [],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.3.1-24"
+      ]
     },
     {
       "id": "1JN.3.16",
       "number": 16,
       "text": "Po tym poznaliśmy miłość: On oddał za nas swoje życie. I my powinniśmy oddać życie za braci.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.3.16"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn3.sphazo_splagchna"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.3.1-24"
+      ]
     },
     {
       "id": "1JN.3.17",
       "number": 17,
       "text": "Lecz kto posiada dobra tego świata i widzi swojego brata w potrzebie, a zamyka przed nim swoje serce — jak miłość Boga może trwać w nim?",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.3.17"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn3.sphazo_splagchna"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.3.1-24"
+      ]
     },
     {
       "id": "1JN.3.18",
       "number": 18,
       "text": "Dzieci, nie miłujmy słowem ani językiem, lecz czynem i prawdą.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.3.18"
+      ],
       "variants": [],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.3.1-24"
+      ]
     },
     {
       "id": "1JN.3.19",
       "number": 19,
       "text": "Po tym poznamy, że jesteśmy z prawdy, i przed Nim uspokoimy nasze serce —",
       "status": "draft",
-      "sourceRefs": [],
-      "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": [],
+      "sourceRefs": [
+        "original.1JN.3.19"
+      ],
+      "variants": [
+        "variant.1JN.3.19.heart"
+      ],
+      "studyRefs": [
+        "study.1jn3.kardia_parresia"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.3.1-24"
+      ],
       "pericope": "Śmiałość przed Bogiem",
       "paragraphStart": true
     },
     {
       "id": "1JN.3.20",
       "number": 20,
-      "text": "jeśli nasze serce nas oskarża, Bóg jest większy od naszego serca i wie wszystko.",
+      "text": "ponieważ jeśli nasze serce nas oskarża, to Bóg jest większy od naszego serca i wie wszystko.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.3.20"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn3.kardia_parresia"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.3.1-24"
+      ],
+      "footnoteRef": 4
     },
     {
       "id": "1JN.3.21",
       "number": 21,
       "text": "Umiłowani, jeśli nasze serce nas nie oskarża, mamy śmiałość wobec Boga",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.3.21"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn3.kardia_parresia"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.3.1-24"
+      ]
     },
     {
       "id": "1JN.3.22",
       "number": 22,
       "text": "i otrzymujemy od Niego to, o co prosimy, ponieważ zachowujemy Jego przykazania i czynimy to, co miłe przed Nim.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.3.22"
+      ],
       "variants": [],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.3.1-24"
+      ]
     },
     {
       "id": "1JN.3.23",
       "number": 23,
       "text": "A takie jest Jego przykazanie: abyśmy pokładali ufność w imieniu Jego Syna, Jezusa Chrystusa, i miłowali się nawzajem, tak jak nam przykazał.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.3.23"
+      ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": []
+      "studyRefs": [
+        "study.1jn3.kardia_parresia"
+      ],
+      "reflectionRefs": [
+        "refl.1JN.3.1-24"
+      ]
     },
     {
       "id": "1JN.3.24",
       "number": 24,
       "text": "I kto zachowuje Jego przykazania, trwa w Nim, a On w nim. I po tym poznajemy, że On trwa w nas: po Duchu, którego nam dał.",
       "status": "draft",
-      "sourceRefs": [],
+      "sourceRefs": [
+        "original.1JN.3.24"
+      ],
       "variants": [],
       "studyRefs": [],
-      "reflectionRefs": []
+      "reflectionRefs": [
+        "refl.1JN.3.1-24"
+      ]
     }
   ],
-  "footnotes": [],
-  "originalLayer": [],
-  "studyNotes": [],
-  "variants": [],
-  "reflections": []
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "text": "Wariant tekstualny: słowa „— i nimi jesteśmy!” (καὶ ἐσμέν) występują w najstarszych kodeksach (א, A, B, C, P, SBLGNT); brak ich w Textus Receptus / UBG."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "text": "Wariant tekstualny: SBLGNT czyta „usunąć grzechy” (τὰς ἁμαρτίας) bez zaimka „nasze” (ἡμῶν, obecnego w TR/UBG)."
+    },
+    {
+      "id": "fn.3",
+      "number": 3,
+      "text": "Wariant tekstualny: SBLGNT (א, A, B) czyta „Kto nie miłuje, trwa w śmierci” bez dopełnienia „brata” (τὸν ἀδελφόν, obecnego w TR/UBG)."
+    },
+    {
+      "id": "fn.4",
+      "number": 4,
+      "text": "Złożona konstrukcja grecka z podwójnym spójnikiem ὅτι (ὅτι ἐὰν ... ὅτι) dopuszcza przekład przyczynowy („ponieważ jeśli... to”) albo uogólniający („w czymkolwiek serce nas oskarża, Bóg jest większy...”)."
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.1JN.3.1",
+      "verseId": "1JN.3.1",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἴδετε ποταπὴν ἀγάπην δέδωκεν ἡμῖν ὁ πατὴρ ἵνα τέκνα θεοῦ κληθῶμεν, καὶ ἐσμέν. διὰ τοῦτο ὁ κόσμος οὐ γινώσκει ἡμᾶς ὅτι οὐκ ἔγνω αὐτόν.",
+      "transliteration": "idete potapēn agapēn dedōken hēmin ho patēr hina tekna theou klēthōmen kai esmen dia touto ho kosmos ou ginōskei hēmas hoti ouk egnō auton",
+      "literalGloss": "widzieć jak wielki/jaki miłość dawać my [ten/ta/to] Ojciec aby dziecko Bóg nazywać i być przez/ze względu na ten [ten/ta/to] świat nie poznawać/znać my że/ponieważ nie poznawać/znać on/sam",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.3.2",
+      "verseId": "1JN.3.2",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἀγαπητοί, νῦν τέκνα θεοῦ ἐσμεν, καὶ οὔπω ἐφανερώθη τί ἐσόμεθα. οἴδαμεν ὅτι ἐὰν φανερωθῇ ὅμοιοι αὐτῷ ἐσόμεθα, ὅτι ὀψόμεθα αὐτὸν καθώς ἐστιν.",
+      "transliteration": "agapētoi nyn tekna theou esmen kai oupō ephanerōthē ti esometha oidamen hoti ean phanerōthēi homoioi autōi esometha hoti opsometha auton kathōs estin",
+      "literalGloss": "umiłowany teraz dziecko Bóg być i jeszcze nie objawiać kto/co być wiedzieć że/ponieważ jeśli objawiać podobny on/sam być że/ponieważ widzieć on/sam tak jak być",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.3.3",
+      "verseId": "1JN.3.3",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ πᾶς ὁ ἔχων τὴν ἐλπίδα ταύτην ἐπ’ αὐτῷ ἁγνίζει ἑαυτὸν καθὼς ἐκεῖνος ἁγνός ἐστιν.",
+      "transliteration": "kai pas ho echōn tēn elpida tautēn ep autōi hagnizei heauton kathōs ekeinos hagnos estin",
+      "literalGloss": "i każdy/wszystek [ten/ta/to] mieć [ten/ta/to] nadzieja ten na/w on/sam oczyszczać samego siebie tak jak tamten/On czysty być",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.3.4",
+      "verseId": "1JN.3.4",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Πᾶς ὁ ποιῶν τὴν ἁμαρτίαν καὶ τὴν ἀνομίαν ποιεῖ, καὶ ἡ ἁμαρτία ἐστὶν ἡ ἀνομία.",
+      "transliteration": "Pas ho poiōn tēn hamartian kai tēn anomian poiei kai hē hamartia estin hē anomia",
+      "literalGloss": "każdy/wszystek [ten/ta/to] czynić [ten/ta/to] grzech i [ten/ta/to] bezprawie czynić i [ten/ta/to] grzech być [ten/ta/to] bezprawie",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.3.5",
+      "verseId": "1JN.3.5",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ οἴδατε ὅτι ἐκεῖνος ἐφανερώθη ἵνα τὰς ἁμαρτίας ἄρῃ, καὶ ἁμαρτία ἐν αὐτῷ οὐκ ἔστιν.",
+      "transliteration": "kai oidate hoti ekeinos ephanerōthē hina tas hamartias arēi kai hamartia en autōi ouk estin",
+      "literalGloss": "i wiedzieć że/ponieważ tamten/On objawiać aby [ten/ta/to] grzech usuwać/zabierać i grzech w on/sam nie być",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.3.6",
+      "verseId": "1JN.3.6",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "πᾶς ὁ ἐν αὐτῷ μένων οὐχ ἁμαρτάνει· πᾶς ὁ ἁμαρτάνων οὐχ ἑώρακεν αὐτὸν οὐδὲ ἔγνωκεν αὐτόν.",
+      "transliteration": "pas ho en autōi menōn ouch hamartanei pas ho hamartanōn ouch heōraken auton oude egnōken auton",
+      "literalGloss": "każdy/wszystek [ten/ta/to] w on/sam trwać/pozostawać nie grzeszyć każdy/wszystek [ten/ta/to] grzeszyć nie widzieć on/sam ani poznawać/znać on/sam",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.3.7",
+      "verseId": "1JN.3.7",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "τεκνία, μηδεὶς πλανάτω ὑμᾶς· ὁ ποιῶν τὴν δικαιοσύνην δίκαιός ἐστιν, καθὼς ἐκεῖνος δίκαιός ἐστιν·",
+      "transliteration": "teknia mēdeis planatō hymas ho poiōn tēn dikaiosynēn dikaios estin kathōs ekeinos dikaios estin",
+      "literalGloss": "dziecię/dziecko nikt/żaden zwodzić wy [ten/ta/to] czynić [ten/ta/to] sprawiedliwość sprawiedliwy być tak jak tamten/On sprawiedliwy być",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.3.8",
+      "verseId": "1JN.3.8",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὁ ποιῶν τὴν ἁμαρτίαν ἐκ τοῦ διαβόλου ἐστίν, ὅτι ἀπ’ ἀρχῆς ὁ διάβολος ἁμαρτάνει. εἰς τοῦτο ἐφανερώθη ὁ υἱὸς τοῦ θεοῦ ἵνα λύσῃ τὰ ἔργα τοῦ διαβόλου.",
+      "transliteration": "ho poiōn tēn hamartian ek tou diabolou estin hoti ap archēs ho diabolos hamartanei eis touto ephanerōthē ho huios tou theou hina lysēi ta erga tou diabolou",
+      "literalGloss": "[ten/ta/to] czynić [ten/ta/to] grzech z [ten/ta/to] diabeł być że/ponieważ od początek [ten/ta/to] diabeł grzeszyć do/w/ku ten objawiać [ten/ta/to] Syn [ten/ta/to] Bóg aby niszczyć/rozwiązywać [ten/ta/to] czyn/dzieło [ten/ta/to] diabeł",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.3.9",
+      "verseId": "1JN.3.9",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "πᾶς ὁ γεγεννημένος ἐκ τοῦ θεοῦ ἁμαρτίαν οὐ ποιεῖ, ὅτι σπέρμα αὐτοῦ ἐν αὐτῷ μένει, καὶ οὐ δύναται ἁμαρτάνειν, ὅτι ἐκ τοῦ θεοῦ γεγέννηται.",
+      "transliteration": "pas ho gegennēmenos ek tou theou hamartian ou poiei hoti sperma autou en autōi menei kai ou dynatai hamartanein hoti ek tou theou gegennētai",
+      "literalGloss": "każdy/wszystek [ten/ta/to] zrodzić z [ten/ta/to] Bóg grzech nie czynić że/ponieważ nasienie on/sam w on/sam trwać/pozostawać i nie móc grzeszyć że/ponieważ z [ten/ta/to] Bóg zrodzić",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.3.10",
+      "verseId": "1JN.3.10",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐν τούτῳ φανερά ἐστιν τὰ τέκνα τοῦ θεοῦ καὶ τὰ τέκνα τοῦ διαβόλου· πᾶς ὁ μὴ ποιῶν δικαιοσύνην οὐκ ἔστιν ἐκ τοῦ θεοῦ, καὶ ὁ μὴ ἀγαπῶν τὸν ἀδελφὸν αὐτοῦ.",
+      "transliteration": "en toutōi phanera estin ta tekna tou theou kai ta tekna tou diabolou pas ho mē poiōn dikaiosynēn ouk estin ek tou theou kai ho mē agapōn ton adelphon autou",
+      "literalGloss": "w ten jawny być [ten/ta/to] dziecko [ten/ta/to] Bóg i [ten/ta/to] dziecko [ten/ta/to] diabeł każdy/wszystek [ten/ta/to] nie czynić sprawiedliwość nie być z [ten/ta/to] Bóg i [ten/ta/to] nie miłować [ten/ta/to] brat on/sam",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.3.11",
+      "verseId": "1JN.3.11",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Ὅτι αὕτη ἐστὶν ἡ ἀγγελία ἣν ἠκούσατε ἀπ’ ἀρχῆς, ἵνα ἀγαπῶμεν ἀλλήλους·",
+      "transliteration": "Hoti hautē estin hē angelia hēn ēkousate ap archēs hina agapōmen allēlous",
+      "literalGloss": "że/ponieważ ten być [ten/ta/to] przesłanie który/co słyszeć/słuchać od początek aby miłować nawzajem",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.3.12",
+      "verseId": "1JN.3.12",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "οὐ καθὼς Κάϊν ἐκ τοῦ πονηροῦ ἦν καὶ ἔσφαξεν τὸν ἀδελφὸν αὐτοῦ· καὶ χάριν τίνος ἔσφαξεν αὐτόν; ὅτι τὰ ἔργα αὐτοῦ πονηρὰ ἦν, τὰ δὲ τοῦ ἀδελφοῦ αὐτοῦ δίκαια.",
+      "transliteration": "ou kathōs Kain ek tou ponērou ēn kai esphaxen ton adelphon autou kai charin tinos esphaxen auton hoti ta erga autou ponēra ēn ta de tou adelphou autou dikaia",
+      "literalGloss": "nie tak jak Kain z [ten/ta/to] Zły/zły być i zamordować/zarżnąć [ten/ta/to] brat on/sam i z powodu kto/co zamordować/zarżnąć on/sam że/ponieważ [ten/ta/to] czyn/dzieło on/sam Zły/zły być [ten/ta/to] zaś/a [ten/ta/to] brat on/sam sprawiedliwy",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.3.13",
+      "verseId": "1JN.3.13",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "μὴ θαυμάζετε, ἀδελφοί, εἰ μισεῖ ὑμᾶς ὁ κόσμος.",
+      "transliteration": "mē thaumazete adelphoi ei misei hymas ho kosmos",
+      "literalGloss": "nie dziwić się brat jeśli/czy nienawidzić wy [ten/ta/to] świat",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.3.14",
+      "verseId": "1JN.3.14",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἡμεῖς οἴδαμεν ὅτι μεταβεβήκαμεν ἐκ τοῦ θανάτου εἰς τὴν ζωήν, ὅτι ἀγαπῶμεν τοὺς ἀδελφούς· ὁ μὴ ἀγαπῶν μένει ἐν τῷ θανάτῳ.",
+      "transliteration": "hēmeis oidamen hoti metabebēkamen ek tou thanatou eis tēn zōēn hoti agapōmen tous adelphous ho mē agapōn menei en tōi thanatōi",
+      "literalGloss": "my wiedzieć że/ponieważ przechodzić z [ten/ta/to] śmierć do/w/ku [ten/ta/to] życie że/ponieważ miłować [ten/ta/to] brat [ten/ta/to] nie miłować trwać/pozostawać w [ten/ta/to] śmierć",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.3.15",
+      "verseId": "1JN.3.15",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "πᾶς ὁ μισῶν τὸν ἀδελφὸν αὐτοῦ ἀνθρωποκτόνος ἐστίν, καὶ οἴδατε ὅτι πᾶς ἀνθρωποκτόνος οὐκ ἔχει ζωὴν αἰώνιον ἐν αὐτῷ μένουσαν.",
+      "transliteration": "pas ho misōn ton adelphon autou anthrōpoktonos estin kai oidate hoti pas anthrōpoktonos ouk echei zōēn aiōnion en autōi menousan",
+      "literalGloss": "każdy/wszystek [ten/ta/to] nienawidzić [ten/ta/to] brat on/sam zabójca być i wiedzieć że/ponieważ każdy/wszystek zabójca nie mieć życie wieczny w on/sam trwać/pozostawać",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.3.16",
+      "verseId": "1JN.3.16",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐν τούτῳ ἐγνώκαμεν τὴν ἀγάπην, ὅτι ἐκεῖνος ὑπὲρ ἡμῶν τὴν ψυχὴν αὐτοῦ ἔθηκεν· καὶ ἡμεῖς ὀφείλομεν ὑπὲρ τῶν ἀδελφῶν τὰς ψυχὰς θεῖναι.",
+      "transliteration": "en toutōi egnōkamen tēn agapēn hoti ekeinos hyper hēmōn tēn psychēn autou ethēken kai hēmeis opheilomen hyper tōn adelphōn tas psychas theinai",
+      "literalGloss": "w ten poznawać/znać [ten/ta/to] miłość że/ponieważ tamten/On za my [ten/ta/to] życie/dusza on/sam oddać/położyć i my powinien za [ten/ta/to] brat [ten/ta/to] życie/dusza oddać/położyć",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.3.17",
+      "verseId": "1JN.3.17",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὃς δ’ ἂν ἔχῃ τὸν βίον τοῦ κόσμου καὶ θεωρῇ τὸν ἀδελφὸν αὐτοῦ χρείαν ἔχοντα καὶ κλείσῃ τὰ σπλάγχνα αὐτοῦ ἀπ’ αὐτοῦ, πῶς ἡ ἀγάπη τοῦ θεοῦ μένει ἐν αὐτῷ;",
+      "transliteration": "hos d an echēi ton bion tou kosmou kai theōrēi ton adelphon autou chreian echonta kai kleisēi ta splanchna autou ap autou pōs hē agapē tou theou menei en autōi",
+      "literalGloss": "który/co zaś/a [partykuła] mieć [ten/ta/to] życie/dobra życia [ten/ta/to] świat i widzieć/dostrzegać [ten/ta/to] brat on/sam potrzeba mieć i zamykać [ten/ta/to] wnętrze/serce on/sam od on/sam jak [ten/ta/to] miłość [ten/ta/to] Bóg trwać/pozostawać w on/sam",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.3.18",
+      "verseId": "1JN.3.18",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "Τεκνία, μὴ ἀγαπῶμεν λόγῳ μηδὲ τῇ γλώσσῃ ἀλλὰ ἐν ἔργῳ καὶ ἀληθείᾳ.",
+      "transliteration": "Teknia mē agapōmen logōi mēde tēi glōssēi alla en ergōi kai alētheiai",
+      "literalGloss": "dziecię/dziecko nie miłować słowo ani [ten/ta/to] język lecz w czyn/dzieło i prawda",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.3.19",
+      "verseId": "1JN.3.19",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἐν τούτῳ γνωσόμεθα ὅτι ἐκ τῆς ἀληθείας ἐσμέν, καὶ ἔμπροσθεν αὐτοῦ πείσομεν τὴν καρδίαν ἡμῶν",
+      "transliteration": "en toutōi gnōsometha hoti ek tēs alētheias esmen kai emprosthen autou peisomen tēn kardian hēmōn",
+      "literalGloss": "w ten poznawać/znać że/ponieważ z [ten/ta/to] prawda być i przed on/sam uspokajać/przekonywać [ten/ta/to] serce my",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.3.20",
+      "verseId": "1JN.3.20",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ὅτι ἐὰν καταγινώσκῃ ἡμῶν ἡ καρδία, ὅτι μείζων ἐστὶν ὁ θεὸς τῆς καρδίας ἡμῶν καὶ γινώσκει πάντα.",
+      "transliteration": "hoti ean kataginōskēi hēmōn hē kardia hoti meizōn estin ho theos tēs kardias hēmōn kai ginōskei panta",
+      "literalGloss": "że/ponieważ jeśli oskarżać/potępiać my [ten/ta/to] serce że/ponieważ wielki/większy być [ten/ta/to] Bóg [ten/ta/to] serce my i poznawać/znać każdy/wszystek",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.3.21",
+      "verseId": "1JN.3.21",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "ἀγαπητοί, ἐὰν ἡ καρδία μὴ καταγινώσκῃ ἡμῶν, παρρησίαν ἔχομεν πρὸς τὸν θεόν,",
+      "transliteration": "agapētoi ean hē kardia mē kataginōskēi hēmōn parrēsian echomen pros ton theon",
+      "literalGloss": "umiłowany jeśli [ten/ta/to] serce nie oskarżać/potępiać my śmiałość mieć u/wobec/ku [ten/ta/to] Bóg",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.3.22",
+      "verseId": "1JN.3.22",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ ὃ ἐὰν αἰτῶμεν λαμβάνομεν ἀπ’ αὐτοῦ, ὅτι τὰς ἐντολὰς αὐτοῦ τηροῦμεν καὶ τὰ ἀρεστὰ ἐνώπιον αὐτοῦ ποιοῦμεν.",
+      "transliteration": "kai ho ean aitōmen lambanomen ap autou hoti tas entolas autou tēroumen kai ta aresta enōpion autou poioumen",
+      "literalGloss": "i który/co jeśli prosić otrzymywać/przyjmować od on/sam że/ponieważ [ten/ta/to] przykazanie on/sam zachowywać/strzec i [ten/ta/to] miły/podobający się przed on/sam czynić",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.3.23",
+      "verseId": "1JN.3.23",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ αὕτη ἐστὶν ἡ ἐντολὴ αὐτοῦ, ἵνα πιστεύσωμεν τῷ ὀνόματι τοῦ υἱοῦ αὐτοῦ Ἰησοῦ Χριστοῦ καὶ ἀγαπῶμεν ἀλλήλους, καθὼς ἔδωκεν ἐντολὴν ἡμῖν.",
+      "transliteration": "kai hautē estin hē entolē autou hina pisteusōmen tōi onomati tou huiou autou Iēsou Christou kai agapōmen allēlous kathōs edōken entolēn hēmin",
+      "literalGloss": "i ten być [ten/ta/to] przykazanie on/sam aby wierzyć/ufać [ten/ta/to] imię [ten/ta/to] Syn on/sam Jezus Chrystus/Mesjasz i miłować nawzajem tak jak dawać przykazanie my",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    },
+    {
+      "id": "original.1JN.3.24",
+      "verseId": "1JN.3.24",
+      "language": "grc",
+      "direction": "ltr",
+      "greekFocus": "καὶ ὁ τηρῶν τὰς ἐντολὰς αὐτοῦ ἐν αὐτῷ μένει καὶ αὐτὸς ἐν αὐτῷ· καὶ ἐν τούτῳ γινώσκομεν ὅτι μένει ἐν ἡμῖν, ἐκ τοῦ πνεύματος οὗ ἡμῖν ἔδωκεν.",
+      "transliteration": "kai ho tērōn tas entolas autou en autōi menei kai autos en autōi kai en toutōi ginōskomen hoti menei en hēmin ek tou pneumatos hou hēmin edōken",
+      "literalGloss": "i [ten/ta/to] zachowywać/strzec [ten/ta/to] przykazanie on/sam w on/sam trwać/pozostawać i on/sam w on/sam i w ten poznawać/znać że/ponieważ trwać/pozostawać w my z [ten/ta/to] Duch/duch który/co my dawać",
+      "verificationStatus": "zweryfikowany z SBLGNT / STEPBible"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.1jn3.tekna_theou",
+      "term": "ποταπὴν ἀγάπην · τέκνα θεοῦ (w. 1–3)",
+      "verseRefs": [
+        "1JN.3.1",
+        "1JN.3.2",
+        "1JN.3.3"
+      ],
+      "status": "zweryfikowane (oczekuje na niezależną recenzję)",
+      "summary": "Przymiotnik ποταπός wyraża zdumienie jakością („jak niezwykłą / jakiego rodzaju miłość”). W w. 2 greckie ἐὰν φανερωθῇ nie wymienia jawnie podmiotu — może znaczyć „gdy On się objawi” (w nawiązaniu do 2,28 oraz „do Niego podobni”) albo „gdy się to objawi”; wielka litera „On” jest świadomą decyzją redakcyjną."
+    },
+    {
+      "id": "study.1jn3.anomia_hamartano",
+      "term": "ἀνομία · czas teraźniejszy w 3,4–9 (οὐχ ἁμαρτάνει)",
+      "verseRefs": [
+        "1JN.3.4",
+        "1JN.3.6",
+        "1JN.3.8",
+        "1JN.3.9"
+      ],
+      "status": "zweryfikowane (oczekuje na niezależną recenzję)",
+      "summary": "Rzeczownik ἀνομία („bezprawie”) oznacza postawę buntu wobec Bożego ładu i woli. Ostre zdania z w. 6 i 9 („nie grzeszy”, „nie może grzeszyć”) należy czytać razem z 1,8–10 i 2,1: tam Jan mówi o pojedynczym upadku wierzącego (aoryst ἁμάρτῃ), tutaj konsekwentnie używa czasu teraźniejszego (ἁμαρτάνει, ποιῶν τὴν ἁμαρτίαν, ἁμαρτάνειν), wskazując na kierunek życia i trwałe praktykowanie grzechu niezgodne z nowym narodzeniem i trwaniem Bożego „nasienia” (σπέρμα, w. 9). Przekład BCC nie dopisuje komentarza do tekstu wersetu, pozostawiając uczciwie siłę oryginału."
+    },
+    {
+      "id": "study.1jn3.sphazo_splagchna",
+      "term": "ἔσφαξεν · τὴν ψυχὴν ἔθηκεν · σπλάγχνα (w. 12, 16–17)",
+      "verseRefs": [
+        "1JN.3.12",
+        "1JN.3.16",
+        "1JN.3.17"
+      ],
+      "status": "zweryfikowane (oczekuje na niezależną recenzję)",
+      "summary": "Czasownik σφάζω (w. 12, „zamordował”) oznacza brutalne zarżnięcie — znacznie mocniejsze niż zwykłe „zabił”. W w. 16 greka ma samo τὴν ἀγάπην („miłość”), bez późniejszego dopisku „Boga”. W w. 17 σπλάγχνα (dosł. „wnętrzności” — biblijne siedlisko najgłębszego współczucia) oddano naturalnym polskim obrazem „swoje serce”."
+    },
+    {
+      "id": "study.1jn3.kardia_parresia",
+      "term": "πείσομεν τὴν καρδίαν · παρρησία · πιστεύω τῷ ὀνόματι (w. 19–24)",
+      "verseRefs": [
+        "1JN.3.19",
+        "1JN.3.20",
+        "1JN.3.21",
+        "1JN.3.23"
+      ],
+      "status": "zweryfikowane (oczekuje na niezależną recenzję)",
+      "summary": "Czasownik πείθω (w. 19) znaczy „przekonywać / uspokajać” zalęknione sumienie wobec faktu, że Bóg widzi głębiej niż nasze oskarżające serce (w. 20). W w. 23 konstrukcję πιστεύω + celownik imienia oddano „pokładać ufność w imieniu” (spójnie z J 1,12), ukazując wiarę i miłość bliźniego jako jedno nierozłączne przykazanie."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.1JN.3.1.kai_esmen",
+      "verseId": "1JN.3.1",
+      "title": "1 J 3,1 — obecność zdania „i nimi jesteśmy!” (καὶ ἐσμέν)",
+      "note": "Najstarsze rękopisy (א, A, B, C, P, SBLGNT) zawierają okrzyk καὶ ἐσμέν („i nimi jesteśmy!”), podkreślający rzeczywiste usynowienie już teraz (por. w. 2). TR/UBG pomijają te dwa słowa."
+    },
+    {
+      "id": "variant.1JN.3.5.sins",
+      "verseId": "1JN.3.5",
+      "title": "1 J 3,5 — „grzechy” vs „nasze grzechy”",
+      "note": "SBLGNT (א, A, B) ma ogólne τὰς ἁμαρτίας („grzechy”); TR/UBG (C, K, L) dodają zaimek ἡμῶν („nasze”)."
+    },
+    {
+      "id": "variant.1JN.3.13-14.18.short",
+      "verseId": "1JN.3.14",
+      "title": "1 J 3,13–14 oraz 3,18 — krótsze lekcje SBLGNT",
+      "note": "W SBLGNT brak słów „i / moi” w w. 13 (Μὴ θαυμάζετε, ἀδελφοί), słowa „brata” w w. 14b (ὁ μὴ ἀγαπῶν μένει ἐν τῷ θανάτῳ) oraz „moje” w w. 18 (Τεκνία) — obecnych w Textus Receptus / UBG."
+    },
+    {
+      "id": "variant.1JN.3.19.heart",
+      "verseId": "1JN.3.19",
+      "title": "1 J 3,19 — „poznamy” (γνωσόμεθα) i l. poj. „serce” (καρδίαν)",
+      "note": "SBLGNT (א, A, B, C) ma czas przyszły γνωσόμεθα i liczbę pojedynczą τὴν καρδίαν („nasze serce”); TR/UBG mają czas teraźniejszy γινώσκομεν i liczbę mnogą τὰς καρδίας („nasze serca”)."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.1JN.3.1-24",
+      "verseRange": "1–24",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy moja miłość kończy się na słowach, czy otwiera serce na konkretną potrzebę człowieka obok mnie?",
+      "guidance": "Jan przypomina dwie rzeczy naraz: jesteśmy naprawdę dziećmi Boga — nie tylko z nazwy — i właśnie dlatego miłość nie może pozostać teorią. A kiedy sumienie słusznie lub zbyt surowo nas oskarża, mamy pociechę większą niż nasze emocje: Bóg zna wszystko i jest większy od naszego serca.",
+      "prayerFocus": "Ojcze, dziękuję Ci za niezwykłą miłość, dzięki której jestem Twoim dzieckiem. Uczyń moją miłość konkretną w czynie i prawdzie, a gdy moje serce się lęka, uspokój je swoją łaską i prawdą."
+    }
+  ]
 }
