@@ -112,7 +112,8 @@ service cloud.firestore {
     }
     function validMembership(d, roomId, uid) {
       return d.keys().hasAll(['roomId', 'uid', 'invitedBy', 'state', 'revision', 'createdAt', 'updatedAt', 'expiresAt']) &&
-        d.keys().hasOnly(['roomId', 'uid', 'invitedBy', 'state', 'revision', 'createdAt', 'updatedAt', 'expiresAt']) &&
+        d.keys().hasOnly(['roomId', 'uid', 'invitedBy', 'state', 'revision', 'createdAt', 'updatedAt', 'expiresAt',
+          'inviteTokenHash', 'email']) &&
         d.roomId == roomId && d.roomId is string && d.roomId.size() <= 128 &&
         d.uid == uid && validUid(d.uid) && validUid(d.invitedBy) &&
         d.state in ['pending', 'accepted', 'declined', 'revoked'] &&
@@ -143,18 +144,170 @@ service cloud.firestore {
         d.state == 'declined' &&
         d.diff(resource.data).affectedKeys().hasOnly(['state', 'updatedAt']) && d.updatedAt == request.time;
     }
+    // --- Zaproszenia e-mail BEZ Blaze (Worker tylko do wysyłki) ---
+    // Zapisy wykonuje przeglądarka pod regułami; Worker Cloudflare trzyma
+    // wyłącznie klucz Resend i czyta zaproszenie tokenem głowy rodziny.
+    // Jawny token nigdy nie trafia do bazy — tylko skrót SHA-256, który
+    // jest jednocześnie identyfikatorem dokumentu podglądu
+    // family_invite_tokens/{tokenHash}. Znajomość skrótu nie wystarcza do
+    // dołączenia: akceptacja wymaga zweryfikowanego konta Google o adresie
+    // zaproszonym (email_verified + zgodność adresu), ważnego terminu
+    // i wolnego miejsca (limit 8 egzekwuje validRoom/validSlots).
+    function invitePath(roomId, inviteId) {
+      return /databases/$(database)/documents/lumina_family_rooms/$(roomId)/family_invites/$(inviteId);
+    }
+    function inviteTokenPath(tokenHash) {
+      return /databases/$(database)/documents/family_invite_tokens/$(tokenHash);
+    }
+    function validInvite(d, roomId) {
+      return d.keys().hasAll(['email', 'emailHash', 'tokenHash', 'status', 'deliveryStatus',
+          'createdAt', 'updatedAt', 'lastSentAt', 'expiresAt', 'resendCount',
+          'invitedByUid', 'invitedByName', 'familyName']) &&
+        d.keys().hasOnly(['email', 'emailHash', 'tokenHash', 'status', 'deliveryStatus',
+          'createdAt', 'updatedAt', 'lastSentAt', 'expiresAt', 'resendCount',
+          'invitedByUid', 'invitedByName', 'familyName',
+          'acceptedUid', 'acceptedAt', 'terminalAt', 'emailScrubbedAt', 'sentAt']) &&
+        d.email is string && d.email.size() > 3 && d.email.size() <= 254 &&
+        d.email == d.email.lower() && d.email.matches('^[^@\\s]+@[^@\\s]+\\.[a-z]{2,}$') &&
+        d.emailHash == hashing.sha256(d.email.toUtf8()).toHexString() &&
+        d.tokenHash is string && d.tokenHash.matches('^[0-9a-f]{64}$') &&
+        d.status in ['pending', 'accepted', 'revoked', 'expired', 'bounced'] &&
+        d.deliveryStatus in ['queued', 'sent', 'failed', 'bounced', 'mock'] &&
+        d.invitedByUid == request.auth.uid &&
+        d.invitedByName is string && d.invitedByName.size() <= 80 &&
+        d.familyName is string && d.familyName.size() <= 80 &&
+        d.resendCount is int && d.resendCount >= 0 && d.resendCount <= 100 &&
+        d.createdAt is timestamp && d.updatedAt == request.time &&
+        d.lastSentAt is timestamp && d.expiresAt is timestamp;
+    }
+    function ownerCreatesInvite(d, roomId) {
+      return plannerOwner(roomId) && validInvite(d, roomId) &&
+        d.status == 'pending' && d.createdAt == request.time &&
+        d.expiresAt > request.time &&
+        d.expiresAt <= request.time + duration.value(7, 'd') &&
+        // Dokument podglądu musi powstać w tej samej paczce (batch).
+        getAfter(inviteTokenPath(d.tokenHash)).data.roomId == roomId &&
+        getAfter(inviteTokenPath(d.tokenHash)).data.status == 'pending';
+    }
+    function ownerUpdatesInvite(d, roomId) {
+      // Głowa rodziny: ponowna wysyłka (rotacja tokenu + nowy termin),
+      // cofnięcie, oznaczenie wygaśnięcia/odbicia, status dostawy oraz
+      // kasowanie adresu po 30 dniach od stanu końcowego (retencja).
+      // Adres zaproszenia i zapraszający są niezmienne, poza kasowaniem
+      // adresu w retencji (wtedy email/emailHash znikają razem).
+      return plannerOwner(roomId) &&
+        d.invitedByUid == resource.data.invitedByUid &&
+        d.createdAt == resource.data.createdAt &&
+        d.updatedAt == request.time &&
+        (
+          // zwykła aktualizacja z adresem (walidacja pełna)
+          (d.keys().hasAll(['email', 'emailHash']) && validInvite(d, roomId) &&
+           d.email == resource.data.email &&
+           ((resource.data.status == 'pending' &&
+             d.status in ['pending', 'revoked', 'expired', 'bounced'] &&
+             d.expiresAt <= request.time + duration.value(7, 'd')) ||
+            (resource.data.status != 'pending' && d.status == resource.data.status &&
+             d.tokenHash == resource.data.tokenHash))) ||
+          // retencja: usunięcie adresu po 30 dniach od stanu końcowego
+          (!d.keys().hasAny(['email', 'emailHash']) &&
+           resource.data.status in ['accepted', 'revoked', 'expired', 'bounced'] &&
+           resource.data.get('terminalAt', resource.data.expiresAt) <=
+             request.time - duration.value(30, 'd') &&
+           d.status == resource.data.status &&
+           d.tokenHash == resource.data.tokenHash &&
+           d.diff(resource.data).affectedKeys()
+             .hasOnly(['email', 'emailHash', 'emailScrubbedAt', 'updatedAt']))
+        );
+    }
+    // Akceptacja jednym kliknięciem: zaproszona osoba (zweryfikowane konto
+    // Google o zaproszonym adresie) w jednej paczce aktualizuje zaproszenie,
+    // pokój (slot), członkostwo i usuwa dokument podglądu tokenu.
+    function inviteAcceptable(roomId, inviteId) {
+      let inv = get(invitePath(roomId, inviteId)).data;
+      return signed() && kidGate() &&
+        request.auth.token.email_verified == true &&
+        request.auth.token.email.lower() == inv.email &&
+        inv.status == 'pending' && inv.expiresAt > request.time;
+    }
+    function inviteeAcceptsInvite(d, roomId, inviteId) {
+      return inviteAcceptable(roomId, inviteId) &&
+        d.status == 'accepted' && d.acceptedUid == request.auth.uid &&
+        d.acceptedAt == request.time && d.terminalAt == request.time &&
+        d.updatedAt == request.time &&
+        d.diff(resource.data).affectedKeys()
+          .hasOnly(['status', 'acceptedUid', 'acceptedAt', 'terminalAt', 'updatedAt']) &&
+        // członkostwo z tym samym skrótem tokenu powstaje w tej paczce
+        getAfter(membershipPath(roomId, request.auth.uid)).data.inviteTokenHash ==
+          resource.data.tokenHash &&
+        getAfter(membershipPath(roomId, request.auth.uid)).data.state == 'accepted';
+    }
+    function inviteeJoinsRoom(d, roomId) {
+      // Pokój: dopisanie wyłącznie własnego UID do slotUids (limit 8
+      // i bramka Kids w validRoom), na podstawie ważnego zaproszenia
+      // wskazanego w powstającym członkostwie.
+      let m = getAfter(membershipPath(roomId, request.auth.uid)).data;
+      let tok = get(inviteTokenPath(m.inviteTokenHash)).data;
+      let inv = get(invitePath(roomId, tok.inviteId)).data;
+      return signed() && kidGate() &&
+        request.auth.token.email_verified == true &&
+        request.auth.token.email.lower() == inv.email &&
+        inv.status == 'pending' && inv.expiresAt > request.time &&
+        inv.tokenHash == m.inviteTokenHash &&
+        tok.roomId == roomId && tok.status == 'pending' &&
+        !(request.auth.uid in resource.data.slotUids) &&
+        d.slotUids == resource.data.slotUids.concat([request.auth.uid]) &&
+        d.diff(resource.data).affectedKeys().hasOnly(['slotUids', 'updatedAt']) &&
+        d.updatedAt == request.time && validRoom(d);
+    }
+    function inviteeCreatesMembership(d, roomId, uid) {
+      let tok = get(inviteTokenPath(d.inviteTokenHash)).data;
+      let inv = get(invitePath(roomId, tok.inviteId)).data;
+      let r = getAfter(roomPath(roomId)).data;
+      return signed() && kidGate() && uid == request.auth.uid &&
+        validMembership(d, roomId, uid) &&
+        request.auth.token.email_verified == true &&
+        request.auth.token.email.lower() == inv.email &&
+        (!d.keys().hasAny(['email']) || d.email == inv.email) &&
+        inv.status == 'pending' && inv.expiresAt > request.time &&
+        inv.tokenHash == d.inviteTokenHash &&
+        tok.roomId == roomId && tok.status == 'pending' &&
+        d.invitedBy == r.ownerUid && d.state == 'accepted' &&
+        d.createdAt == request.time && d.updatedAt == request.time &&
+        d.expiresAt > request.time &&
+        d.expiresAt <= request.time + duration.value(3650, 'd') &&
+        request.auth.uid in r.slotUids && kidsSlotsSafe(r.slotUids);
+    }
+    function ownerRemovesSlot(d, roomId) {
+      // Usunięcie członka przez głowę rodziny (planer, bez PIN-u czatu):
+      // slotUids traci dokładnie jeden UID inny niż właściciel; wpisy
+      // usuniętego w planerze zostają (decyzja Czarka).
+      return plannerOwner(roomId) &&
+        d.slotUids.size() == resource.data.slotUids.size() - 1 &&
+        resource.data.slotUids.hasAll(d.slotUids) &&
+        d.ownerUid in d.slotUids &&
+        d.diff(resource.data).affectedKeys().hasOnly(['slotUids', 'updatedAt']) &&
+        d.updatedAt == request.time && validRoom(d);
+    }
+    function ownerRevokesMembership(d, roomId, uid) {
+      return plannerOwner(roomId) && uid != request.auth.uid &&
+        resource.data.state == 'accepted' && d.state == 'revoked' &&
+        d.diff(resource.data).affectedKeys().hasOnly(['state', 'updatedAt']) &&
+        d.updatedAt == request.time;
+    }
     match /lumina_family_rooms/{roomId} {
       allow get: if guardian(roomId) || accepted(roomId) || plannerMember(roomId);
       allow list, delete: if false;
       allow create: if selfCreateRoom(request.resource.data, roomId);
-      allow update: if request.resource.data.updatedAt == request.time &&
+      allow update: if (request.resource.data.updatedAt == request.time &&
         (
           (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name', 'updatedAt']) &&
             (plannerOwner(roomId) || guardian(roomId))) ||
           (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name', 'slotUids', 'status', 'updatedAt']) &&
             guardian(roomId))
         ) &&
-        validRoom(request.resource.data);
+        validRoom(request.resource.data)) ||
+        inviteeJoinsRoom(request.resource.data, roomId) ||
+        ownerRemovesSlot(request.resource.data, roomId);
 
       match /lumina_family_members/{uid} {
         allow get: if (signed() && kidGate() && uid == request.auth.uid) || guardian(roomId) ||
@@ -162,10 +315,12 @@ service cloud.firestore {
         allow list: if request.query.limit != null && request.query.limit <= 8 &&
           (guardian(roomId) || ((accepted(roomId) || plannerMember(roomId)) && resource.data.state == 'accepted'));
         allow create: if selfCreateMembership(request.resource.data, roomId, uid) ||
+          inviteeCreatesMembership(request.resource.data, roomId, uid) ||
           (validMembership(request.resource.data, roomId, uid) &&
           guardianInvite(request.resource.data, roomId, uid) && request.resource.data.revision == 1);
         allow update: if validMembership(request.resource.data, roomId, uid) && (
           answer(request.resource.data, roomId, uid) || revoke(request.resource.data, roomId, uid) ||
+          ownerRevokesMembership(request.resource.data, roomId, uid) ||
           leaveFamily(request.resource.data, roomId, uid) ||
           (resource.data.state in ['declined', 'revoked'] &&
            guardianInvite(request.resource.data, roomId, uid) &&
@@ -188,17 +343,22 @@ service cloud.firestore {
           validPlannerSection(request.resource.data, section);
         allow delete: if false;
       }
-      // E-mail invitations (Rodzina stage B). Created, accepted and revoked
-      // only by Cloud Functions (Admin SDK). The family head may read the
-      // list for the "Moja rodzina" panel; nobody writes from the browser.
-      // Plain invite tokens are never stored — only SHA-256 hashes.
+      // E-mail invitations (Rodzina, droga bez Blaze). Zapisy z przeglądarki
+      // pod regułami: głowa rodziny tworzy/cofa/ponawia, zaproszona osoba
+      // akceptuje własnym zweryfikowanym kontem Google. Worker Cloudflare
+      // tylko wysyła e-mail (klucz Resend) i czyta zaproszenie tokenem
+      // głowy rodziny. Jawny token nigdy w bazie — tylko skrót SHA-256.
       match /family_invites/{inviteId} {
         allow get: if plannerOwner(roomId);
         allow list: if plannerOwner(roomId) &&
           request.query.limit != null && request.query.limit <= 20;
-        allow create, update, delete: if false;
+        allow create: if ownerCreatesInvite(request.resource.data, roomId);
+        allow update: if ownerUpdatesInvite(request.resource.data, roomId) ||
+          inviteeAcceptsInvite(request.resource.data, roomId, inviteId);
+        allow delete: if false;
       }
-      // Per-family daily invite counter (anti-spam). Server-only.
+      // Licznik dzienny rodziny nie jest już potrzebny w Firestore —
+      // limity wysyłki egzekwuje Worker w KV. Zostaje zamknięty.
       match /family_invite_daily/{day} {
         allow read, write: if false;
       }
@@ -1156,12 +1316,45 @@ service cloud.firestore {
       allow delete: if isMasterAdmin() || (isAuthenticated() && request.auth.uid == presenceId);
     }
 
-    // E-mail invite token index and global daily counter (Rodzina stage B).
-    // Server-only: no browser access, also excluded from the Master Admin
-    // wildcard below so invite tokens/addresses stay unreachable from clients.
+    // Dokument podglądu zaproszenia (droga bez Blaze). Identyfikatorem jest
+    // skrót SHA-256 tokenu, więc odczyt wymaga znajomości tokenu z linku
+    // e-maila; dokument zawiera wyłącznie dane karty zaproszenia (imię
+    // zapraszającego, nazwa rodziny, zamaskowany adres, termin, status).
+    // Lista jest zabroniona — nie da się wyliczyć zaproszeń. Zapis tylko
+    // głowa rodziny wskazanej w dokumencie; usunięcie także przez
+    // zaproszoną osobę w paczce akceptacji (token jednorazowy).
     match /family_invite_tokens/{tokenHash} {
-      allow read, write: if false;
+      allow get: if true;
+      allow list: if false;
+      allow create: if signed() && kidGate() &&
+        tokenHash.matches('^[0-9a-f]{64}$') &&
+        request.resource.data.keys().hasAll(['roomId', 'inviteId', 'invitedByName',
+          'familyName', 'maskedEmail', 'status', 'createdAt', 'expiresAt']) &&
+        request.resource.data.keys().hasOnly(['roomId', 'inviteId', 'invitedByName',
+          'familyName', 'maskedEmail', 'status', 'createdAt', 'expiresAt']) &&
+        request.resource.data.status == 'pending' &&
+        request.resource.data.createdAt == request.time &&
+        request.resource.data.expiresAt > request.time &&
+        request.resource.data.expiresAt <= request.time + duration.value(7, 'd') &&
+        get(roomPath(request.resource.data.roomId)).data.ownerUid == request.auth.uid &&
+        getAfter(invitePath(request.resource.data.roomId,
+          request.resource.data.inviteId)).data.tokenHash == tokenHash;
+      allow update: if signed() && kidGate() &&
+        get(roomPath(resource.data.roomId)).data.ownerUid == request.auth.uid &&
+        request.resource.data.diff(resource.data).affectedKeys()
+          .hasOnly(['status', 'expiresAt']) &&
+        request.resource.data.status in ['pending', 'revoked', 'expired', 'bounced'] &&
+        request.resource.data.expiresAt <= request.time + duration.value(7, 'd');
+      allow delete: if signed() && kidGate() &&
+        (get(roomPath(resource.data.roomId)).data.ownerUid == request.auth.uid ||
+         (request.auth.token.email_verified == true &&
+          request.auth.token.email.lower() ==
+            get(invitePath(resource.data.roomId, resource.data.inviteId)).data.email &&
+          getAfter(invitePath(resource.data.roomId,
+            resource.data.inviteId)).data.status == 'accepted'));
     }
+    // Globalny licznik dzienny nie jest już potrzebny w Firestore —
+    // limity egzekwuje Worker w KV. Zostaje zamknięty.
     match /lumina_family_invite_limits/{day} {
       allow read, write: if false;
     }
