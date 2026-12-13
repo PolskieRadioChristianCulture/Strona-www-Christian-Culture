@@ -1,0 +1,25 @@
+# Worker zaproszeń Rodziny — tylko wysyłka e-mail (bez Blaze).
+# Sekret RESEND_API_KEY ustawia Czarek osobiście:
+#   npx wrangler secret put RESEND_API_KEY
+# (wklejenie w terminalu; klucz nigdy w repozytorium ani czacie).
+name = "rodzina-zaproszenia"
+main = "src/index.js"
+compatibility_date = "2026-12-13"
+
+# Trasa na domenie misji — ten sam origin co aplikacja, bez CORS.
+# Worker ma pierwszeństwo przed Pages tylko dla tego prefiksu.
+routes = [
+  { pattern = "polskieradio.cc/api/rodzina-zaproszenia/*", zone_name = "polskieradio.cc" },
+]
+
+[vars]
+FIREBASE_PROJECT_ID = "lumina-cc"
+# Bezpiecznik: wysyłka wyłączona do czasu publikacji reguł i testu (L0).
+EMAIL_ENABLED = "false"
+
+# Liczniki dzienne anty-spam (20/rodzina, 100 globalnie).
+# Utworzenie: npx wrangler kv namespace create INVITE_KV
+# i wstawienie zwróconego id poniżej (id nie jest sekretem).
+[[kv_namespaces]]
+binding = "INVITE_KV"
+id = "e08bb43b69dc45caaaf75edceb16ebc1"

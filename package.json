@@ -41,6 +41,7 @@
     "test:ai-gateway:acceptance": "node --test tests/cc-ai-gateway/gateway.test.mjs tests/cc-ai-gateway/runtime.test.mjs",
     "test:all": "npm run test:cc-regression && npm run test:cc-one && npm run test:family && npm run test:ai-gateway:acceptance && npm run test:unit && npm run test:push && npm run test:security-edge && npm run test:mobile-premium && npm run test:firestore-rules && npm run test:smoke && npm run test:guardian:extended && npm run build:lumina",
     "test:family": "node --test tests/lumi-family-client.test.mjs tests/lumi-family-ui.test.mjs tests/lumi-family-candidate.test.mjs tests/lumi-planner-omega.test.mjs",
+    "test:family-invites": "node --test tests/family-invites-core.test.mjs tests/family-invites-rules.test.mjs",
     "test": "npm run test:all",
     "matrix": "node scripts/agent-matrix/launch_grid.js",
     "matrix:local": "node scripts/agent-matrix/launch_grid.js --local",

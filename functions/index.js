@@ -5,6 +5,16 @@
 const chatPush = require('./lumina-chat-push-functions.js');
 exports.familyRoomPin = require('./lumi-family-pin.cjs').familyRoomPin;
 
+// Rodzina Christian Culture — zaproszenia e-mail (etap B).
+// Wysyłka Resend za flagą FAMILY_INVITES_EMAIL_ENABLED (domyślnie mock).
+const familyInvites = require('./family-invites.js');
+exports.sendFamilyInvites = familyInvites.sendFamilyInvites;
+exports.getInvitePreview = familyInvites.getInvitePreview;
+exports.acceptFamilyInvite = familyInvites.acceptFamilyInvite;
+exports.revokeFamilyInvite = familyInvites.revokeFamilyInvite;
+exports.removeFamilyMember = familyInvites.removeFamilyMember;
+exports.cleanupFamilyInvites = familyInvites.cleanupFamilyInvites;
+
 exports.onDirectMessageCreated = chatPush.onDirectMessageCreated;
 exports.onMessageRequestCreated = chatPush.onMessageRequestCreated;
 exports.onPublicChatMessageCreated = chatPush.onPublicChatMessageCreated;

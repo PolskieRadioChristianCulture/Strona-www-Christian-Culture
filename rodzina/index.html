@@ -319,6 +319,58 @@ html[data-theme="dark"] .toast{background:#fff;color:#0b0b10}
 .rv.in{animation:rise .65s cubic-bezier(.2,.8,.2,1) both}
 @keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.ticker-track{animation:none}.hero-date .dot{animation:none}*{scroll-behavior:auto}}
+
+/* ---------- ZAPROSZENIA E-MAIL (etap D) ---------- */
+.family-panel{display:none;margin:18px 0;padding:22px;border:1px solid var(--line);border-radius:20px;background:var(--surface);box-shadow:var(--shadow-sm)}
+.family-panel.open{display:block}
+.family-panel h2{margin:0 0 6px;font-size:22px;letter-spacing:-.02em}
+.family-panel h3{margin:22px 0 10px;font-size:16px;letter-spacing:-.01em}
+.family-panel .lead-sm{margin:0;color:var(--muted);line-height:1.55}
+.seats{display:inline-flex;align-items:center;gap:8px;margin-top:12px;padding:8px 14px;border-radius:999px;background:var(--orange-soft);color:var(--ink);font-size:13px;font-weight:700}
+.seats b{color:var(--orange)}
+.people-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.people-list li{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--surface-soft)}
+.avatar{width:38px;height:38px;border-radius:50%;background:var(--black);color:#fff;display:grid;place-items:center;font-weight:800;flex:none}
+html[data-theme="dark"] .avatar{background:var(--orange)}
+.who{min-width:0;flex:1}
+.who b{display:block;overflow-wrap:anywhere}
+.who span{display:block;color:var(--muted);font-size:13px;overflow-wrap:anywhere}
+.tag{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:999px;background:var(--orange-soft);color:var(--orange);white-space:nowrap}
+.tag.ok{background:rgba(26,158,84,.14);color:var(--green)}
+.tag.bad{background:rgba(226,59,59,.12);color:var(--red)}
+.tag.grey{background:var(--bg2);color:var(--muted)}
+.row-actions{display:flex;gap:8px;flex-wrap:wrap;margin-left:auto}
+.btn-sm{padding:8px 14px;font-size:13px;min-height:40px}
+.btn-danger{background:transparent;color:var(--red);border:1px solid var(--line)}
+.btn-danger:hover{border-color:var(--red)}
+.btn[disabled]{opacity:.55;cursor:wait;transform:none}
+.invite-form{display:grid;gap:10px}
+.invite-form label{font-weight:700}
+.invite-form .hint{margin:0;color:var(--muted);font-size:13.5px;line-height:1.5}
+.invite-form textarea{width:100%;padding:13px 15px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;resize:vertical;min-height:56px}
+.invite-form textarea:focus{outline:3px solid color-mix(in srgb,var(--orange) 35%,transparent);border-color:var(--orange)}
+.form-msgs{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.form-msgs li{padding:10px 14px;border-radius:12px;font-size:14px;line-height:1.5;background:var(--surface-soft);border:1px solid var(--line)}
+.form-msgs li.err{background:rgba(226,59,59,.08);border-color:rgba(226,59,59,.35)}
+.form-msgs li.ok{background:rgba(26,158,84,.1);border-color:rgba(26,158,84,.35)}
+.empty-note{margin:0;color:var(--muted);font-size:14px}
+.panel-foot{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:18px}
+.invite-card{display:none;margin:18px 0;padding:26px;border-radius:24px;background:linear-gradient(135deg,#0b0b10,#1c1c26);color:#fff;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.invite-card.open{display:block;animation:rise .5s cubic-bezier(.2,.8,.2,1) both}
+.invite-card::before{content:"❤️";position:absolute;right:14px;top:6px;font-size:64px;opacity:.16}
+.invite-card .kicker{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--orange2)}
+.invite-card h2{margin:8px 0 10px;font-size:clamp(22px,3.4vw,30px);letter-spacing:-.02em;line-height:1.2;max-width:640px}
+.invite-card h2:focus{outline:none}
+.invite-card p{margin:0 0 12px;color:rgba(255,255,255,.82);line-height:1.6;max-width:640px}
+.invite-card .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+.invite-card .btn-ghost:hover{border-color:var(--orange2);color:var(--orange2)}
+.invite-acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;position:relative;z-index:1}
+.invite-msg{margin-top:14px;padding:12px 16px;border-radius:14px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);line-height:1.55;max-width:640px}
+.invite-msg.err{border-color:rgba(255,138,30,.65)}
+.invite-msg.ok{border-color:rgba(26,158,84,.8)}
+:focus-visible{outline:3px solid color-mix(in srgb,var(--orange) 55%,transparent);outline-offset:2px}
+@media(max-width:560px){.family-panel,.invite-card{padding:18px}.row-actions{margin-left:0}}
+
 </style>
 </head>
 <body>
@@ -376,6 +428,22 @@ html[data-theme="dark"] .toast{background:#fff;color:#0b0b10}
   </section>
 
   
+  
+  <!-- KARTA ZAPROSZENIA (wejście z linku ?zaproszenie=…, widoczna przed logowaniem) -->
+  <section class="invite-card" id="inviteCard" aria-labelledby="inviteTitle" hidden>
+    <span class="kicker">Zaproszenie do rodziny</span>
+    <h2 id="inviteTitle" tabindex="-1">Wczytuję zaproszenie…</h2>
+    <p id="inviteText">Chwileczkę — sprawdzam, kto Cię zaprasza.</p>
+    <p id="inviteHint" hidden></p>
+    <div class="invite-msg" id="inviteMsg" role="status" aria-live="polite" hidden></div>
+    <div class="invite-acts">
+      <button class="btn btn-orange" id="inviteJoinBtn" type="button" hidden>DołączamTO — zaloguj się kontem Google</button>
+      <button class="btn btn-ghost" id="inviteRetryBtn" type="button" hidden>Spróbuj ponownie</button>
+      <button class="btn btn-ghost" id="inviteSignOutBtn" type="button" hidden>Wyloguj się</button>
+      <button class="btn btn-ghost" id="inviteLaterBtn" type="button">Nie teraz</button>
+    </div>
+  </section>
+
   <section class="auth-panel" id="authPanel" aria-live="polite">
     <h2 id="authPanelTitle">Twoja rodzina</h2>
     <p id="authPanelText"></p>
@@ -388,6 +456,42 @@ html[data-theme="dark"] .toast{background:#fff;color:#0b0b10}
     </div>
     <p class="mini" style="margin:12px 0 0"><a href="#prywatnosc" style="color:var(--orange);font-weight:700;text-decoration:none">Zasady prywatności i usuwania danych</a></p>
   </section>
+
+  <!-- PANEL „MOJA RODZINA” (tylko po zalogowaniu i założeniu rodziny) -->
+  <section class="family-panel" id="familyPanel" aria-labelledby="familyPanelTitle" hidden>
+    <h2 id="familyPanelTitle">Moja rodzina</h2>
+    <p class="lead-sm">Zapraszaj bliskich jednym kliknięciem: wpisz ich adresy e-mail, a otrzymają zaproszenie ważne 7 dni. Rodzina ma 8 miejsc.</p>
+    <span class="seats" id="seatsInfo" role="status" aria-live="polite"></span>
+
+    <h3>Członkowie rodziny</h3>
+    <ul class="people-list" id="membersList"></ul>
+    <p class="empty-note" id="membersEmpty" hidden>Na razie jesteś tu tylko Ty. Zaproś bliskich poniżej. ❤️</p>
+
+    <div id="inviteBox">
+      <h3>Zaproś bliskich</h3>
+      <form class="invite-form" id="inviteForm" novalidate>
+        <label for="inviteEmails">Adresy e-mail bliskich</label>
+        <p class="hint" id="inviteEmailsHint">Wpisz adresy e-mail bliskich, oddzielone przecinkami — np. zona@gmail.com, syn@gmail.com. Jednorazowo możesz zaprosić do 7 osób.</p>
+        <textarea id="inviteEmails" rows="2" autocomplete="off" spellcheck="false"
+          placeholder="zona@gmail.com, syn@gmail.com"
+          aria-describedby="inviteEmailsHint"></textarea>
+        <ul class="form-msgs" id="inviteFormMsgs" aria-live="polite"></ul>
+        <div>
+          <button class="btn btn-orange" id="inviteSendBtn" type="submit">Wyślij zaproszenia</button>
+        </div>
+      </form>
+
+      <h3>Wysłane zaproszenia</h3>
+      <ul class="people-list" id="invitesList"></ul>
+      <p class="empty-note" id="invitesEmpty">Nie masz jeszcze wysłanych zaproszeń.</p>
+    </div>
+    <p class="empty-note" id="inviteOwnerNote" hidden>Zapraszać i usuwać członków może głowa rodziny.</p>
+
+    <div class="panel-foot">
+      <button class="btn btn-ghost btn-sm" id="familyRefreshBtn" type="button">Odśwież listę</button>
+    </div>
+  </section>
+
 
   <div class="ticker" aria-hidden="true"><div class="ticker-track" id="tickerTrack"></div></div>
 
@@ -1196,12 +1300,18 @@ async function enterFamily(id){
   try {
     const room = await getDoc(doc(db, "lumina_family_rooms", roomId));
     roomName = room.exists() ? (room.data().name || "Twoja rodzina") : "Twoja rodzina";
-  } catch (e) { roomName = "Twoja rodzina"; }
+    ownerUid = room.exists() ? (room.data().ownerUid || roomId) : roomId;
+  } catch (e) { roomName = "Twoja rodzina"; ownerUid = roomId; }
+  isOwner = !!user && user.uid === ownerUid;
   authStatus.textContent = roomName;
   showPanel(roomName,
     "Jesteś zalogowany jako " + (user.displayName || user.email) +
     ". Dane planera są prywatne dla członków rodziny i zapisują się automatycznie. " +
-    "Zapraszanie kolejnych członków rodziny dodamy w kolejnym etapie.", false);
+    (isOwner
+      ? "Bliskich zaprosisz w panelu „Moja rodzina” poniżej."
+      : "Członków rodziny zobaczysz w panelu „Moja rodzina” poniżej."), false);
+  showFamilyPanel();
+  loadFamilyPeople();
   if (unsub) unsub();
   lastSaved = {};
   unsub = onSnapshot(query(collection(db, "lumina_family_rooms", roomId, "planner_sections"), limit(8)),
@@ -1245,6 +1355,557 @@ async function saveNow(){
 window.__rodzinaSaveNow = saveNow;
 document.addEventListener("visibilitychange", () => { if (document.hidden) saveNow(); });
 
+
+/* ================= ZAPROSZENIA E-MAIL (etap D) =================
+   Panel „Moja rodzina” + karta zaproszenia z linku ?zaproszenie=<token>.
+   Funkcje serwerowe (etap B, region europe-west1): sendFamilyInvites,
+   getInvitePreview, acceptFamilyInvite, revokeFamilyInvite, removeFamilyMember.
+   Kontrakt błędów: funkcja zwraca details.reason (kod, np. "expired",
+   "email-mismatch") i opcjonalnie details.invitedEmail / currentEmail /
+   expiresAt / freeSlots — interfejs mapuje je na komunikaty po polsku.
+   Tryb demo bez logowania działa jak dotychczas. */
+import { getFunctions, httpsCallable }
+  from "https://www.gstatic.com/firebasejs/10.9.0/firebase-functions.js";
+
+const FAMILY_SEATS = 8;          /* limit miejsc w rodzinie (decyzja Czarka) */
+const INVITE_VALID_DAYS = 7;     /* ważność zaproszenia (decyzja Czarka) */
+const functionsSvc = getFunctions(getApp(), "europe-west1");
+const callSendInvites = httpsCallable(functionsSvc, "sendFamilyInvites");
+const callInvitePreview = httpsCallable(functionsSvc, "getInvitePreview");
+const callAcceptInvite = httpsCallable(functionsSvc, "acceptFamilyInvite");
+const callRevokeInvite = httpsCallable(functionsSvc, "revokeFamilyInvite");
+const callRemoveMember = httpsCallable(functionsSvc, "removeFamilyMember");
+
+let isOwner = false, ownerUid = null;
+let familyMembers = [], familyInvites = [];
+let inviteToken = null, invitePreview = null;
+let pendingInviteAccept = false, inviteBusy = false;
+
+const familyPanel = $id("familyPanel"), membersList = $id("membersList"),
+  membersEmpty = $id("membersEmpty"), invitesList = $id("invitesList"),
+  invitesEmpty = $id("invitesEmpty"), seatsInfo = $id("seatsInfo"),
+  inviteBox = $id("inviteBox"), inviteOwnerNote = $id("inviteOwnerNote"),
+  inviteForm = $id("inviteForm"), inviteEmails = $id("inviteEmails"),
+  inviteSendBtn = $id("inviteSendBtn"), inviteFormMsgs = $id("inviteFormMsgs");
+const inviteCard = $id("inviteCard"), inviteTitle = $id("inviteTitle"),
+  inviteText = $id("inviteText"), inviteHint = $id("inviteHint"),
+  inviteMsg = $id("inviteMsg"), inviteJoinBtn = $id("inviteJoinBtn"),
+  inviteRetryBtn = $id("inviteRetryBtn"), inviteSignOutBtn = $id("inviteSignOutBtn"),
+  inviteLaterBtn = $id("inviteLaterBtn");
+
+function toDateObj(v){
+  if (!v) return null;
+  if (typeof v.toDate === "function") return v.toDate();
+  if (typeof v.seconds === "number") return new Date(v.seconds * 1000);
+  const d = new Date(v);
+  return isNaN(d) ? null : d;
+}
+function fmtDate(v){
+  const d = toDateObj(v);
+  return d ? new Intl.DateTimeFormat("pl-PL",
+    { day: "numeric", month: "long", year: "numeric" }).format(d) : "";
+}
+function reasonOf(e){
+  const d = (e && e.details) || {};
+  if (d.reason || d.code || d.status) return String(d.reason || d.code || d.status);
+  const m = String((e && e.message) || "");
+  const known = ["email-mismatch","already-member","already-invited","family-full",
+    "limit-exceeded","invalid-email","own-email","member-email","resend-too-soon",
+    "daily-limit","rate-limited","invalid-token","not-found","expired","revoked",
+    "already-used","used","bounced","not-owner"];
+  for (const k of known) if (m.includes(k)) return k;
+  return "";
+}
+/* Wszystkie komunikaty po polsku, ciepłe, z następnym krokiem (projekt 1.4).
+   Nigdy nie pokazujemy kodu błędu ani angielskiego komunikatu Firebase. */
+function inviteErrText(e){
+  const r = reasonOf(e), d = (e && e.details) || {};
+  const c = String((e && e.code) || "");
+  const exp = fmtDate(d.expiresAt);
+  switch (r) {
+    case "expired":
+      return "To zaproszenie wygasło" + (exp ? " " + exp : "") +
+        ". Poproś głowę rodziny o wysłanie nowego.";
+    case "revoked": case "used": case "already-used":
+      return "To zaproszenie nie jest już aktywne. Poproś o nowe zaproszenie.";
+    case "not-found": case "invalid-token":
+      return "Ten link zaproszenia nie działa. Otwórz go jeszcze raz wprost " +
+        "z e-maila albo poproś głowę rodziny o nowe zaproszenie.";
+    case "email-mismatch": {
+      const invited = d.invitedEmail || d.email || "";
+      const current = d.currentEmail || (user && user.email) || "";
+      return "Zaproszenie wysłano na adres " + (invited || "z e-maila") +
+        ". Jesteś zalogowany jako " + (current || "inne konto") +
+        ". Wyloguj się i zaloguj właściwym kontem albo poproś o zaproszenie na ten adres.";
+    }
+    case "family-full": case "limit-exceeded": {
+      const free = (typeof d.freeSlots === "number") ? d.freeSlots : null;
+      return free === null
+        ? "Rodzina ma już komplet 8 osób. Porozmawiaj z głową rodziny."
+        : "Rodzina ma 8 miejsc. Zostało wolnych: " + free +
+          " — usuń kogoś z listy albo cofnij zaproszenie, aby zaprosić kolejną osobę.";
+    }
+    case "already-member": return "Jesteś już w tej rodzinie.";
+    case "already-invited":
+      return (d.email ? d.email + " ma" : "Ta osoba ma") + " już zaproszenie" +
+        (exp ? " ważne do " + exp : "") + ". Możesz wysłać ponownie.";
+    case "invalid-email":
+      return "Adres „" + (d.email || "") + "” wygląda na niepełny — sprawdź, " +
+        "czy nie brakuje @ albo końcówki.";
+    case "own-email": return "To Twój adres — jesteś już w rodzinie.";
+    case "member-email":
+      return (d.email || "Ta osoba") + " jest już w Twojej rodzinie.";
+    case "resend-too-soon":
+      return "Zaproszenie na ten adres wysłano niedawno. Odczekaj godzinę " +
+        "przed ponowną wysyłką.";
+    case "daily-limit":
+      return "Dziś wysłano już maksymalną liczbę zaproszeń. " +
+        "Spróbuj ponownie jutro — zaproszenia poczekają.";
+    case "rate-limited":
+      return "Dziś wysłano już dużo zaproszeń z tej rodziny. Spróbuj ponownie jutro — " +
+        "to zabezpieczenie przed spamem.";
+    case "bounced":
+      return "Nie udało się dostarczyć zaproszenia" +
+        (d.email ? " na adres " + d.email : "") + " — sprawdź adres.";
+    case "not-owner":
+      return "Zapraszać i usuwać członków może tylko głowa rodziny.";
+  }
+  if (c.includes("unauthenticated"))
+    return "Zaloguj się kontem Google, aby kontynuować.";
+  if (c.includes("permission-denied"))
+    return "Brak uprawnień do tej operacji. Zapraszać może tylko głowa rodziny.";
+  if (c.includes("resource-exhausted"))
+    return "Dziś wysłano już dużo zaproszeń z tej rodziny. Spróbuj ponownie jutro.";
+  if (c.includes("unavailable") || c.includes("deadline") || c.includes("network"))
+    return "Usługa zaproszeń jest chwilowo niedostępna. Sprawdź połączenie " +
+      "i spróbuj ponownie za chwilę.";
+  if (c.includes("not-found"))
+    return "Ten link zaproszenia nie działa. Poproś głowę rodziny o nowe zaproszenie.";
+  if (c.includes("already-exists"))
+    return "Ta osoba jest już w rodzinie albo ma aktywne zaproszenie.";
+  return "Coś poszło nie tak. Spróbuj ponownie za chwilę.";
+}
+const TERMINAL_REASONS = ["expired","revoked","used","already-used",
+  "not-found","invalid-token","family-full"];
+
+function inviteStatus(inv){
+  let s = String(inv.status || "pending");
+  const exp = toDateObj(inv.expiresAt);
+  if (s === "pending" && exp && exp < new Date()) s = "expired";
+  return s;
+}
+const STATUS_LABEL = { pending: "oczekuje", accepted: "dołączono",
+  revoked: "cofnięto", expired: "wygasło", bounced: "nie dostarczono",
+  declined: "odrzucono" };
+const STATUS_CLASS = { pending: "", accepted: "ok", revoked: "grey",
+  expired: "grey", bounced: "bad", declined: "grey" };
+
+function el(tag, cls, text){
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text != null) n.textContent = text;
+  return n;
+}
+function showFormMsgs(items){ /* items: [{text, kind: "err"|"ok"|""}] */
+  inviteFormMsgs.replaceChildren(...items.map(i => el("li", i.kind || "", i.text)));
+}
+
+function renderPeople(){
+  const accepted = familyMembers.filter(m => !m.state || m.state === "accepted");
+  const pending = familyInvites.filter(i => inviteStatus(i) === "pending");
+  const used = accepted.length + pending.length;
+  const free = Math.max(0, FAMILY_SEATS - used);
+  seatsInfo.replaceChildren(
+    el("span", "", "Miejsca w rodzinie: "),
+    el("b", "", used + " / " + FAMILY_SEATS),
+    el("span", "", free ? " · wolnych: " + free : " · komplet ❤️"));
+
+  membersList.replaceChildren(...accepted.map(m => {
+    const name = m.displayName || m.name || m.email || "Członek rodziny";
+    const li = el("li");
+    li.append(el("span", "avatar", (name.trim()[0] || "?").toUpperCase()));
+    const who = el("span", "who");
+    who.append(el("b", "", name));
+    if (m.email && m.email !== name) who.append(el("span", "", m.email));
+    li.append(who);
+    if (m.uid === ownerUid || m.uid === roomId) li.append(el("span", "tag", "głowa rodziny"));
+    else if (user && m.uid === user.uid) li.append(el("span", "tag ok", "Ty"));
+    if (isOwner && user && m.uid !== user.uid) {
+      const acts = el("span", "row-actions");
+      const btn = el("button", "btn btn-danger btn-sm", "Usuń z rodziny");
+      btn.type = "button";
+      btn.setAttribute("aria-label", "Usuń z rodziny: " + name);
+      btn.addEventListener("click", () => removeMember(m, name, btn));
+      acts.append(btn); li.append(acts);
+    }
+    return li;
+  }));
+  membersEmpty.hidden = accepted.length > 1;
+
+  invitesList.replaceChildren(...familyInvites.map(inv => {
+    const st = inviteStatus(inv);
+    const li = el("li");
+    li.append(el("span", "avatar", "✉"));
+    const who = el("span", "who");
+    who.append(el("b", "", inv.email || "adres ukryty"));
+    const sent = fmtDate(inv.sentAt || inv.createdAt), exp = fmtDate(inv.expiresAt);
+    who.append(el("span", "",
+      [sent ? "wysłano " + sent : "", exp ? "ważne do " + exp : ""]
+        .filter(Boolean).join(" · ")));
+    li.append(who);
+    li.append(el("span", "tag " + (STATUS_CLASS[st] || ""),
+      STATUS_LABEL[st] || st));
+    if (isOwner && ["pending","expired","bounced"].includes(st)) {
+      const acts = el("span", "row-actions");
+      const resend = el("button", "btn btn-ghost btn-sm", "Wyślij ponownie");
+      resend.type = "button";
+      resend.setAttribute("aria-label", "Wyślij ponownie zaproszenie do " + (inv.email || ""));
+      resend.addEventListener("click", () => resendInvite(inv, resend));
+      acts.append(resend);
+      if (st === "pending") {
+        const revoke = el("button", "btn btn-danger btn-sm", "Cofnij zaproszenie");
+        revoke.type = "button";
+        revoke.setAttribute("aria-label", "Cofnij zaproszenie do " + (inv.email || ""));
+        revoke.addEventListener("click", () => revokeInvite(inv, revoke));
+        acts.append(revoke);
+      }
+      li.append(acts);
+    }
+    return li;
+  }));
+  invitesEmpty.hidden = familyInvites.length > 0;
+  inviteBox.hidden = !isOwner;
+  inviteOwnerNote.hidden = isOwner;
+}
+
+async function loadFamilyPeople(){
+  if (!user || !roomId) return;
+  try {
+    const snap = await getDocs(query(
+      collection(db, "lumina_family_rooms", roomId, "lumina_family_members"),
+      limit(20)));
+    familyMembers = snap.docs.map(d => Object.assign({ uid: d.id }, d.data()));
+    /* Głowa rodziny zawsze na liście, nawet gdyby dokument nie miał imienia. */
+    if (!familyMembers.some(m => m.uid === user.uid))
+      familyMembers.unshift({ uid: user.uid, state: "accepted",
+        displayName: user.displayName, email: user.email });
+  } catch (e) {
+    familyMembers = [{ uid: user.uid, state: "accepted",
+      displayName: user.displayName, email: user.email }];
+  }
+  if (isOwner) {
+    try {
+      const snap = await getDocs(query(
+        collection(db, "lumina_family_rooms", roomId, "family_invites"),
+        limit(50)));
+      familyInvites = snap.docs.map(d => Object.assign({ id: d.id }, d.data()))
+        .sort((a, b) => (toDateObj(b.sentAt || b.createdAt) || 0) -
+                        (toDateObj(a.sentAt || a.createdAt) || 0));
+    } catch (e) {
+      familyInvites = [];
+      showFormMsgs([{ kind: "err", text:
+        "Lista zaproszeń będzie dostępna po włączeniu usługi zaproszeń. " +
+        "Jeśli problem się powtarza, zgłoś to administratorowi Christian Culture." }]);
+    }
+  } else familyInvites = [];
+  renderPeople();
+}
+
+function showFamilyPanel(){
+  familyPanel.hidden = false;
+  familyPanel.classList.add("open");
+}
+function hideFamilyPanel(){
+  familyPanel.hidden = true;
+  familyPanel.classList.remove("open");
+  familyMembers = []; familyInvites = []; isOwner = false; ownerUid = null;
+}
+$id("familyRefreshBtn").addEventListener("click", loadFamilyPeople);
+
+/* --- Walidacja adresów po stronie przeglądarki (projekt 1.1) --- */
+function validateInviteEmails(raw){
+  const errors = [], infos = [];
+  const parts = String(raw || "").split(/[,;\n]+/)
+    .map(s => s.trim().toLowerCase()).filter(Boolean);
+  const emails = [...new Set(parts)];
+  if (emails.length < parts.length)
+    infos.push("Powtarzające się adresy wysłałem tylko raz.");
+  if (!emails.length) {
+    errors.push("Wpisz co najmniej jeden adres e-mail.");
+    return { emails, errors, infos };
+  }
+  if (emails.length > FAMILY_SEATS - 1)
+    errors.push("Jednorazowo możesz zaprosić do " + (FAMILY_SEATS - 1) +
+      " osób — rodzina ma " + FAMILY_SEATS + " miejsc, a jedno jest Twoje.");
+  const memberEmails = new Set(familyMembers
+    .map(m => String(m.email || "").toLowerCase()).filter(Boolean));
+  const activeInvites = new Map(familyInvites
+    .filter(i => inviteStatus(i) === "pending")
+    .map(i => [String(i.email || "").toLowerCase(), i]));
+  for (const email of emails) {
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email))
+      errors.push("Adres „" + email + "” wygląda na niepełny — sprawdź, " +
+        "czy nie brakuje @ albo końcówki.");
+    else if (user && email === String(user.email || "").toLowerCase())
+      errors.push("To Twój adres — jesteś już w rodzinie.");
+    else if (memberEmails.has(email))
+      errors.push(email + " jest już w Twojej rodzinie.");
+    else if (activeInvites.has(email)) {
+      const exp = fmtDate(activeInvites.get(email).expiresAt);
+      errors.push(email + " ma już zaproszenie" +
+        (exp ? " ważne do " + exp : "") +
+        ". Możesz wysłać ponownie przyciskiem przy zaproszeniu poniżej.");
+    }
+  }
+  const accepted = familyMembers
+    .filter(m => !m.state || m.state === "accepted").length;
+  const pending = familyInvites.filter(i => inviteStatus(i) === "pending").length;
+  const free = Math.max(0, FAMILY_SEATS - accepted - pending);
+  if (!errors.length && emails.length > free)
+    errors.push("Rodzina ma " + FAMILY_SEATS + " miejsc. Zostało wolnych: " +
+      free + " — usuń kogoś z listy albo cofnij zaproszenie, " +
+      "aby zaprosić kolejną osobę.");
+  return { emails, errors, infos };
+}
+
+inviteForm.addEventListener("submit", async ev => {
+  ev.preventDefault();
+  if (!user || !roomId || !isOwner) return;
+  const { emails, errors, infos } = validateInviteEmails(inviteEmails.value);
+  const msgs = infos.map(text => ({ text }));
+  if (errors.length) {
+    showFormMsgs(msgs.concat(errors.map(text => ({ kind: "err", text }))));
+    inviteEmails.focus();
+    return; /* przy błędzie nie wysyłamy niczego */
+  }
+  inviteSendBtn.disabled = true;
+  inviteSendBtn.textContent = "Wysyłam…";
+  try {
+    const res = await callSendInvites({ roomId, emails });
+    const data = (res && res.data) || {};
+    const results = data.results || data.invites ||
+      (Array.isArray(data) ? data : []);
+    let allOk = true;
+    if (results.length) {
+      for (const r of results) {
+        const email = r.email || "";
+        const ok = ["sent","ok","pending","queued"].includes(String(r.status || ""));
+        if (ok) {
+          const exp = fmtDate(r.expiresAt);
+          msgs.push({ kind: "ok", text: "Wysłano zaproszenie do " + email +
+            (exp ? " (ważne do " + exp + ")" : "") + ". ❤️" });
+        } else {
+          allOk = false;
+          msgs.push({ kind: "err", text: inviteErrText(
+            { details: Object.assign({ email }, r) }) });
+        }
+      }
+    } else {
+      msgs.push({ kind: "ok", text: "Zaproszenia wysłane. ❤️" });
+    }
+    showFormMsgs(msgs);
+    if (allOk) inviteEmails.value = "";
+    await loadFamilyPeople();
+  } catch (e) {
+    showFormMsgs(msgs.concat([{ kind: "err", text: inviteErrText(e) }]));
+  }
+  inviteSendBtn.disabled = false;
+  inviteSendBtn.textContent = "Wyślij zaproszenia";
+});
+
+async function resendInvite(inv, btn){
+  if (!window.confirm("Wysłać ponownie zaproszenie do " + inv.email +
+      "? Poprzedni link przestanie działać, a nowy będzie ważny " +
+      INVITE_VALID_DAYS + " dni.")) return;
+  btn.disabled = true;
+  try {
+    await callSendInvites({ roomId, emails: [inv.email],
+      resend: true, inviteId: inv.id });
+    toast("Zaproszenie wysłane ponownie do " + inv.email + " ❤️");
+    await loadFamilyPeople();
+  } catch (e) { toast(inviteErrText(e)); btn.disabled = false; }
+}
+async function revokeInvite(inv, btn){
+  if (!window.confirm("Cofnąć zaproszenie do " + inv.email +
+      "? Link z e-maila przestanie działać od razu.")) return;
+  btn.disabled = true;
+  try {
+    await callRevokeInvite({ roomId, inviteId: inv.id });
+    toast("Zaproszenie cofnięte. Link przestał działać.");
+    await loadFamilyPeople();
+  } catch (e) { toast(inviteErrText(e)); btn.disabled = false; }
+}
+async function removeMember(member, name, btn){
+  if (!window.confirm("Usunąć " + name + " z rodziny? " +
+      "Osoba straci dostęp do planera od razu, a jej wpisy zostaną jako dane rodziny."))
+    return;
+  btn.disabled = true;
+  try {
+    await callRemoveMember({ roomId, uid: member.uid, memberUid: member.uid });
+    toast(name + " usunięto z rodziny.");
+    await loadFamilyPeople();
+  } catch (e) { toast(inviteErrText(e)); btn.disabled = false; }
+}
+
+/* --- Karta zaproszenia z linku (projekt 1.3) --- */
+function setInviteMsg(text, kind){
+  inviteMsg.hidden = !text;
+  inviteMsg.className = "invite-msg" + (kind ? " " + kind : "");
+  inviteMsg.textContent = text || "";
+}
+function updateInviteJoinBtn(){
+  inviteJoinBtn.textContent = user
+    ? "DołączamTO"
+    : "DołączamTO — zaloguj się kontem Google";
+}
+async function loadInvitePreview(){
+  inviteRetryBtn.hidden = true;
+  inviteJoinBtn.hidden = true;
+  inviteSignOutBtn.hidden = true;
+  setInviteMsg("");
+  inviteTitle.textContent = "Wczytuję zaproszenie…";
+  inviteText.textContent = "Chwileczkę — sprawdzam, kto Cię zaprasza.";
+  inviteHint.hidden = true;
+  try {
+    const res = await callInvitePreview({ token: inviteToken });
+    const d = (res && res.data) || {};
+    invitePreview = d;
+    const st = String(d.status || "pending");
+    if (st !== "pending") {
+      inviteTitle.textContent = "To zaproszenie nie jest już aktywne";
+      inviteText.textContent = inviteErrText({ details: d });
+      inviteLaterBtn.textContent = "Zamknij";
+      return;
+    }
+    const who = d.invitedByName || d.inviterName || "Głowa rodziny";
+    const family = d.familyName || "Rodzina Christian Culture";
+    inviteTitle.textContent = who + " zaprasza Cię do rodziny „" + family +
+      "” w Rodzinie Christian Culture ❤️";
+    const exp = fmtDate(d.expiresAt);
+    inviteText.textContent = "Wspólny planer Waszej rodziny: kalendarz, zadania, " +
+      "zakupy, posiłki, ważne daty i wspólna modlitwa — wszystko w jednym miejscu." +
+      (exp ? " Zaproszenie jest ważne do " + exp + "." : "");
+    const addr = d.invitedEmail || d.maskedEmail || "";
+    inviteHint.textContent = addr
+      ? "Zaloguj się kontem o adresie " + addr + ", na który przyszło zaproszenie."
+      : "Zaloguj się kontem Google o adresie, na który przyszło zaproszenie.";
+    inviteHint.hidden = false;
+    updateInviteJoinBtn();
+    inviteJoinBtn.hidden = false;
+    inviteLaterBtn.textContent = "Nie teraz";
+  } catch (e) {
+    invitePreview = null;
+    inviteTitle.textContent = "Nie udało się wczytać zaproszenia";
+    inviteText.textContent = inviteErrText(e);
+    inviteRetryBtn.hidden = TERMINAL_REASONS.includes(reasonOf(e));
+    inviteLaterBtn.textContent = "Zamknij";
+  }
+  inviteTitle.focus({ preventScroll: true });
+}
+
+async function acceptInvite(){
+  setInviteMsg("Dołączam Cię do rodziny…", "");
+  inviteJoinBtn.disabled = true;
+  try {
+    const res = await callAcceptInvite({ token: inviteToken });
+    const d = (res && res.data) || {};
+    pendingInviteAccept = false;
+    inviteToken = null; invitePreview = null;
+    inviteTitle.textContent = "Witaj w rodzinie! ❤️";
+    inviteText.textContent = "Jesteś już członkiem rodziny" +
+      (d.familyName ? " „" + d.familyName + "”" : "") +
+      ". Planer jest wspólny dla całej rodziny i zapisuje się automatycznie.";
+    inviteHint.hidden = true;
+    setInviteMsg("", "");
+    inviteJoinBtn.hidden = true;
+    inviteSignOutBtn.hidden = true;
+    inviteLaterBtn.textContent = "Otwórz planer";
+    inviteLaterBtn.dataset.action = "planner";
+    toast("Witaj w rodzinie! ❤️");
+    if (d.roomId) await enterFamily(d.roomId);
+    else { const id = await findFamily(); if (id) await enterFamily(id); }
+  } catch (e) {
+    pendingInviteAccept = false;
+    const r = reasonOf(e);
+    if (r === "already-member") {
+      inviteToken = null;
+      inviteTitle.textContent = "Jesteś już w tej rodzinie ❤️";
+      inviteText.textContent = "Możesz od razu korzystać z planera rodziny.";
+      inviteHint.hidden = true;
+      setInviteMsg("", "");
+      inviteJoinBtn.hidden = true;
+      inviteLaterBtn.textContent = "Otwórz planer";
+      inviteLaterBtn.dataset.action = "planner";
+      if (!roomId) { const id = await findFamily(); if (id) await enterFamily(id); }
+    } else {
+      setInviteMsg(inviteErrText(e), "err");
+      inviteSignOutBtn.hidden = r !== "email-mismatch";
+      if (TERMINAL_REASONS.includes(r)) inviteJoinBtn.hidden = true;
+    }
+  }
+  inviteJoinBtn.disabled = false;
+  updateInviteJoinBtn();
+}
+
+inviteJoinBtn.addEventListener("click", async () => {
+  if (inviteBusy || !inviteToken) return;
+  inviteBusy = true;
+  try {
+    if (!user) {
+      pendingInviteAccept = true; /* listener logowania nie zakłada wtedy rodziny */
+      const provider = new GoogleAuthProvider();
+      provider.setCustomParameters({ prompt: "select_account" });
+      const cred = await signInWithPopup(auth, provider);
+      user = cred.user;
+    }
+    await acceptInvite();
+  } catch (e) {
+    pendingInviteAccept = false;
+    setInviteMsg(errText(e), "err");
+  }
+  inviteBusy = false;
+});
+inviteRetryBtn.addEventListener("click", loadInvitePreview);
+inviteSignOutBtn.addEventListener("click", async () => {
+  try {
+    pendingInviteAccept = false;
+    await signOut(auth);
+    inviteSignOutBtn.hidden = true;
+    setInviteMsg("Wylogowano. Zaloguj się teraz kontem Google, " +
+      "na które przyszło zaproszenie.", "");
+    updateInviteJoinBtn();
+  } catch (e) { setInviteMsg(errText(e), "err"); }
+});
+inviteLaterBtn.addEventListener("click", () => {
+  const toPlanner = inviteLaterBtn.dataset.action === "planner";
+  /* „Nie teraz” zamyka kartę; zaproszenie zostaje ważne — można wrócić z e-maila. */
+  inviteCard.hidden = true;
+  inviteCard.classList.remove("open");
+  inviteToken = null; invitePreview = null; pendingInviteAccept = false;
+  delete inviteLaterBtn.dataset.action;
+  if (toPlanner) {
+    const target = $id("tydzien");
+    if (target) target.scrollIntoView({ behavior: "smooth" });
+  }
+});
+
+/* Wejście z linku: token bierzemy do pamięci i od razu czyścimy adres
+   (history.replaceState), żeby nie wyciekał przez udostępnienie ekranu. */
+(function initInviteFromUrl(){
+  const params = new URLSearchParams(window.location.search);
+  const token = (params.get("zaproszenie") || "").trim();
+  if (!token) return;
+  params.delete("zaproszenie");
+  const qs = params.toString();
+  history.replaceState(null, "",
+    window.location.pathname + (qs ? "?" + qs : "") + window.location.hash);
+  inviteToken = token;
+  inviteCard.hidden = false;
+  inviteCard.classList.add("open");
+  inviteCard.scrollIntoView({ behavior: "smooth", block: "center" });
+  loadInvitePreview();
+})();
+
 onAuthStateChanged(auth, async u => {
   user = u && !u.isAnonymous ? u : null;
   if (unsub) { unsub(); unsub = null; }
@@ -1253,6 +1914,8 @@ onAuthStateChanged(auth, async u => {
     authBtn.textContent = "Zaloguj się kontem Google";
     authStatus.textContent = "Tryb demo — bez logowania";
     panel.classList.remove("open");
+    hideFamilyPanel();
+    updateInviteJoinBtn();
     if (hadFamily) {
       hadFamily = false;
       if (window.__rodzinaResetDemo) window.__rodzinaResetDemo();
@@ -1261,9 +1924,12 @@ onAuthStateChanged(auth, async u => {
   }
   authBtn.textContent = "Moja rodzina";
   authStatus.textContent = "Zalogowano";
+  updateInviteJoinBtn();
+  if (pendingInviteAccept) return; /* dołączanie z zaproszenia obsłuży karta */
   try {
     const id = await findFamily();
     if (id) await enterFamily(id);
+    else if (inviteToken) { /* karta zaproszenia jest otwarta — nie zakładamy rodziny */ }
     else showPanel("Załóż swoją rodzinę",
       "Jesteś zalogowany jako " + (user.displayName || user.email) +
       ". Jako głowa rodziny załóż swoją rodzinę — dane planera będą prywatne i wspólne " +
