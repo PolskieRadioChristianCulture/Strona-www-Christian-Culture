@@ -1,14 +1,14 @@
 {
   "standardVersion": "CCN Global SEO & AI Search 2026 v1.0",
-  "generatedAt": "2026-12-10T10:46:08.463Z",
+  "generatedAt": "2026-12-13T09:25:54.150Z",
   "zeroFakeDataPolicy": true,
   "counts": {
-    "totalValidatedUrls": 121,
-    "validUrls": 121,
+    "totalValidatedUrls": 126,
+    "validUrls": 126,
     "invalidUrls": 0,
-    "newsArticlesCount": 115,
-    "googleNews48hCount": 69,
-    "akademiaUrlsCount": 102,
+    "newsArticlesCount": 120,
+    "googleNews48hCount": 74,
+    "akademiaUrlsCount": 105,
     "bibliaUrlsCount": 7,
     "muzykaUrlsCount": 9,
     "videoUrlsCount": 12,
@@ -25,37 +25,37 @@
     {
       "path": "/sitemap.xml",
       "exists": true,
-      "sizeBytes": 1636,
+      "sizeBytes": 1755,
       "status": "OK"
     },
     {
       "path": "/feed.xml",
       "exists": true,
-      "sizeBytes": 26078,
+      "sizeBytes": 28349,
       "status": "OK"
     },
     {
       "path": "/news/feed.xml",
       "exists": true,
-      "sizeBytes": 35823,
+      "sizeBytes": 37333,
       "status": "OK"
     },
     {
       "path": "/sitemaps/news.xml",
       "exists": true,
-      "sizeBytes": 54307,
+      "sizeBytes": 56721,
       "status": "OK"
     },
     {
       "path": "/sitemaps/news-google.xml",
       "exists": true,
-      "sizeBytes": 54716,
+      "sizeBytes": 58433,
       "status": "OK"
     },
     {
       "path": "/sitemaps/akademia.xml",
       "exists": true,
-      "sizeBytes": 19294,
+      "sizeBytes": 19861,
       "status": "OK"
     },
     {
@@ -92,9 +92,9 @@
   "indexNow": {
     "keyConfigured": true,
     "keyNote": "Skonfigurowany (cc77...8e)",
-    "totalQueued": 76,
+    "totalQueued": 81,
     "pendingCount": 0,
-    "submittedCount": 76,
+    "submittedCount": 81,
     "failedCount": 0,
     "recentItems": [
       {
@@ -291,7 +291,7 @@
         "url": "https://polskieradio.cc/edukacja/tragedia-szkola-wyszkow-przemoc-biblia",
         "section": "edukacja",
         "publishedAt": "2026-10-17T08:15:00Z",
-        "queuedAt": "2026-12-10T10:46:07.876Z",
+        "queuedAt": "2026-12-13T09:25:52.723Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -310,7 +310,7 @@
         "url": "https://polskieradio.cc/rodzina/tragedia-szkola-wyszkow-przemoc-biblia",
         "section": "rodzina",
         "publishedAt": "2026-10-17T08:15:00Z",
-        "queuedAt": "2026-12-10T10:46:07.876Z",
+        "queuedAt": "2026-12-13T09:25:52.723Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -329,7 +329,7 @@
         "url": "https://polskieradio.cc/misje/wojna-ukraina-jezus-pokoj-znaki-czasow",
         "section": "misje",
         "publishedAt": "2026-10-17T08:00:00Z",
-        "queuedAt": "2026-12-10T10:46:07.876Z",
+        "queuedAt": "2026-12-13T09:25:52.723Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -348,7 +348,7 @@
         "url": "https://polskieradio.cc/spoleczenstwo/wojna-ukraina-jezus-pokoj-znaki-czasow",
         "section": "spoleczenstwo",
         "publishedAt": "2026-10-17T08:00:00Z",
-        "queuedAt": "2026-12-10T10:46:07.876Z",
+        "queuedAt": "2026-12-13T09:25:52.723Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -367,7 +367,7 @@
         "url": "https://polskieradio.cc/akademia/dzien-17",
         "section": "akademia",
         "publishedAt": "2026-10-17T04:00:00Z",
-        "queuedAt": "2026-12-10T10:46:07.876Z",
+        "queuedAt": "2026-12-13T09:25:52.723Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -399,8 +399,48 @@
   "alerts": [],
   "sampleValidatedPages": [
     {
+      "file": "news/czy-jezus-urodzil-sie-w-grudniu-co-wiemy-z-tekstu-i-historii.html",
+      "canonicalUrl": "https://polskieradio.cc/news/czy-jezus-urodzil-sie-w-grudniu-co-wiemy-z-tekstu-i-historii",
+      "section": "news",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
       "file": "news/wolnosc-sumienia-nie-jest-przywilejem-wiekszosci-biblia-a-prawa-czlowieka.html",
       "canonicalUrl": "https://polskieradio.cc/news/wolnosc-sumienia-nie-jest-przywilejem-wiekszosci-biblia-a-prawa-czlowieka",
+      "section": "news",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "news/boze-narodzenie-a-ubostwo-kto-zostaje-poza-swiateczna-reklama.html",
+      "canonicalUrl": "https://polskieradio.cc/news/boze-narodzenie-a-ubostwo-kto-zostaje-poza-swiateczna-reklama",
+      "section": "news",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "news/jak-odmawiac-drogich-prezentow-bez-wstydu.html",
+      "canonicalUrl": "https://polskieradio.cc/finanse/jak-odmawiac-drogich-prezentow-bez-wstydu",
+      "section": "news",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "news/swiety-mikolaj-bez-reklamy-ile-naprawde-kosztuje-dziecko-nasza-potrzeba-imponowania.html",
+      "canonicalUrl": "https://polskieradio.cc/news/swiety-mikolaj-bez-reklamy-ile-naprawde-kosztuje-dziecko-nasza-potrzeba-imponowania",
+      "section": "news",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "news/czy-biblijna-milosc-wymaga-zgody-na-przemoc-w-rodzinie.html",
+      "canonicalUrl": "https://polskieradio.cc/news/czy-biblijna-milosc-wymaga-zgody-na-przemoc-w-rodzinie",
       "section": "news",
       "valid": true,
       "errors": [],
@@ -553,46 +593,6 @@
     {
       "file": "news/silni-az-do-wyczerpania-dlaczego-mezczyzni-wciaz-boja-sie-prosic-o-pomoc.html",
       "canonicalUrl": "https://polskieradio.cc/news/silni-az-do-wyczerpania-dlaczego-mezczyzni-wciaz-boja-sie-prosic-o-pomoc",
-      "section": "news",
-      "valid": true,
-      "errors": [],
-      "warnings": []
-    },
-    {
-      "file": "news/papiez-leon-xiv-rozaniec-peru-jeden-ojciec-jezus.html",
-      "canonicalUrl": "https://polskieradio.cc/news/papiez-leon-xiv-rozaniec-peru-jeden-ojciec-jezus",
-      "section": "news",
-      "valid": true,
-      "errors": [],
-      "warnings": []
-    },
-    {
-      "file": "news/dzien-tolerancji-czy-szacunek-oznacza-zgode-na-wszystko.html",
-      "canonicalUrl": "https://polskieradio.cc/news/dzien-tolerancji-czy-szacunek-oznacza-zgode-na-wszystko",
-      "section": "news",
-      "valid": true,
-      "errors": [],
-      "warnings": []
-    },
-    {
-      "file": "news/implanty-mozgowe-bci-neuralink-bioetyka-imago-dei.html",
-      "canonicalUrl": "https://polskieradio.cc/nauka/implanty-mozgowe-bci-neuralink-bioetyka-imago-dei",
-      "section": "news",
-      "valid": true,
-      "errors": [],
-      "warnings": []
-    },
-    {
-      "file": "news/gdy-religia-staje-sie-konkursem-na-nienaganny-wizerunek.html",
-      "canonicalUrl": "https://polskieradio.cc/news",
-      "section": "news",
-      "valid": true,
-      "errors": [],
-      "warnings": []
-    },
-    {
-      "file": "news/jak-przygotowac-domowy-budzet-na-grudzien-bez-kredytu.html",
-      "canonicalUrl": "https://polskieradio.cc/finanse/jak-przygotowac-domowy-budzet-na-grudzien-bez-kredytu",
       "section": "news",
       "valid": true,
       "errors": [],
