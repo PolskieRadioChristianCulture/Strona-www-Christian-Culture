@@ -11,6 +11,7 @@ import { sprawdzPliki, plikiLekcji } from './kurs-codzienny/straznik-lekcji.mjs'
 import { enforceReleaseBranch } from './cc-release-branch-guard.mjs';
 import { enforceProtectedPages } from './cc-protected-pages.mjs';
 import { enforceImageFreshness } from './cc-image-freshness-guard.mjs';
+import { applyWranglerJsonImportCompat } from './cc-wrangler-json-compat.mjs';
 
 const ROOT = process.cwd();
 const OUTPUT = path.join(ROOT, '.pages-release');
@@ -80,6 +81,15 @@ for (const relativePath of tracked) {
     const standardized = applyPageStandard(relativePath, original);
     if (standardized === original) fs.copyFileSync(source, destination);
     else fs.writeFileSync(destination, standardized);
+  } else if (relativePath.toLowerCase().endsWith('.js')) {
+    // Tylko kopia wydania: importy JSON `with { type: 'json' }` -> `assert`,
+    // bo wrangler 3.x (esbuild 0.17) na Cloudflare Pages nie parsuje `with`,
+    // a źródła muszą zostać w zapisie `with` dla Node 22/24 (testy i build).
+    // Zastępuje dotychczasowe obejście `sed` w komendzie budowania Pages.
+    const original = fs.readFileSync(source, 'utf8');
+    const compatible = applyWranglerJsonImportCompat(original);
+    if (compatible === original) fs.copyFileSync(source, destination);
+    else fs.writeFileSync(destination, compatible);
   } else {
     fs.copyFileSync(source, destination);
   }
