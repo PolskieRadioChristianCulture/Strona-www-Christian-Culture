@@ -60,7 +60,9 @@ service cloud.firestore {
       return section in ['events', 'tasks', 'shop', 'meals', 'dates', 'prayers', 'budget', 'hero'] &&
         d.keys().hasAll(['schemaVersion', 'data', 'updatedBy', 'updatedAt']) &&
         d.keys().hasOnly(['schemaVersion', 'data', 'updatedBy', 'updatedAt']) &&
-        d.schemaVersion == 1 && d.data is string && d.data.size() <= 100000 &&
+        d.schemaVersion == 1 && d.data is string &&
+        ((section == 'hero' && d.data.size() <= 750000) ||
+         (section != 'hero' && d.data.size() <= 100000)) &&
         d.updatedBy == request.auth.uid && d.updatedAt == request.time;
     }
     // Self-service family creation (stage 1): the room id equals the owner's

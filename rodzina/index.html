@@ -577,18 +577,22 @@ var heroImg=$("#heroImg"),heroFile=$("#heroFile"),heroReset=$("#heroReset"),hero
 heroFile.addEventListener("change",function(){
  var f=heroFile.files&&heroFile.files[0];
  if(!f)return;
- if(!/^image\//.test(f.type)){toast("Wybierz plik graficzny, np. zdjęcie JPG lub PNG");heroFile.value="";return}
- prepareHeroDataUrl(f,function(err,dataUrl){
-  if(err||!dataUrl){toast("Nie udało się zapisać tej grafiki. Spróbuj mniejsze zdjęcie JPG, PNG lub WebP.");heroFile.value="";return}
+ if(!/^image\//.test(f.type)){toast("Wybierz plik graficzny, np. zdjęcie JPG, PNG lub WebP");heroFile.value="";return}
+ prepareHeroVersions(f,function(err,res){
+  if(err||!res||!res.localSrc){toast("Nie udało się zapisać tej grafiki. Spróbuj inne zdjęcie JPG, PNG lub WebP.");heroFile.value="";return}
   heroUserTouched=true;
-  applyHeroVisual(dataUrl);
-  saveHeroLocal(dataUrl);
+  heroCloudSrc=res.cloudSrc||null;
+  heroTag=res.tag||null;
+  applyHeroVisual(res.localSrc);
+  saveHeroLocal({src:res.localSrc,lsSrc:res.cloudSrc||res.localSrc,tag:heroTag});
   if(window.__rodzinaSaveNow)window.__rodzinaSaveNow();
-  toast("Twoje zdjęcie rodziny zostało zapisane jako grafika Hero 🏠");
+  toast("Twoje zdjęcie rodziny zostało zapisane w pełnej jakości jako grafika Hero 🏠");
  });
 });
 heroReset.addEventListener("click",function(){
  heroUserTouched=true;
+ heroCloudSrc=null;
+ heroTag=null;
  applyHeroVisual(null);
  saveHeroLocal(null);
  heroFile.value="";
@@ -600,16 +604,33 @@ var HERO_LS_KEY="cc_rodzina_hero_v1";
 var HERO_IDB_NAME="cc_rodzina_media_v1";
 var HERO_IDB_STORE="kv";
 var HERO_IDB_KEY="hero_custom_v1";
-var HERO_MAX_BYTES=82000;
+var HERO_LOCAL_MAX_BYTES=3500000;
+var HERO_LS_MAX_BYTES=1200000;
+var HERO_CLOUD_MAX_BYTES=560000;
 var HERO_ALT_DEFAULT="Rodzina wspólnie planująca tydzień przy kuchennym stole — kalendarz, tablet i otwarta Biblia";
 var HERO_ALT_CUSTOM="Twoje zdjęcie rodziny jako grafika główna planera Rodzina Christian Culture";
-var heroUserTouched=false;
+var heroUserTouched=false,heroCloudSrc=null,heroTag=null;
 
-function isValidHeroDataUrl(src){
- return typeof src==="string"&&/^data:image\/(webp|jpeg|jpg|png|gif);base64,/i.test(src)&&src.length<=95000;
+function isValidHeroDataUrl(src,maxBytes){
+ var lim=maxBytes||HERO_LOCAL_MAX_BYTES;
+ return typeof src==="string"&&/^data:image\/(webp|jpeg|jpg|png|gif);base64,/i.test(src)&&src.length<=lim;
+}
+function parseStoredHero(raw,maxBytes){
+ if(!raw)return null;
+ if(typeof raw==="string"){
+  if(raw.charAt(0)==="{"){
+   try{raw=JSON.parse(raw)}catch(e){return null}
+  }else if(isValidHeroDataUrl(raw,maxBytes)){
+   return{src:raw,tag:null};
+  }
+ }
+ if(raw&&typeof raw==="object"&&isValidHeroDataUrl(raw.src,maxBytes)){
+  return{src:raw.src,tag:typeof raw.tag==="string"?raw.tag:null};
+ }
+ return null;
 }
 function applyHeroVisual(src){
- if(isValidHeroDataUrl(src)){
+ if(isValidHeroDataUrl(src,HERO_LOCAL_MAX_BYTES)){
   heroCustomUrl=src;
   heroImg.src=src;
   heroImg.classList.add("custom");
@@ -645,69 +666,79 @@ function idbHeroOp(mode,val,cb){
   };
  }catch(e){if(cb)cb(null)}
 }
-function saveHeroLocal(dataUrl){
+function saveHeroLocal(rec){
+ var valid=parseStoredHero(rec,HERO_LOCAL_MAX_BYTES);
+ var lsCandidate=(rec&&rec.lsSrc)?parseStoredHero({src:rec.lsSrc,tag:valid?valid.tag:null},HERO_LS_MAX_BYTES):valid;
  try{
-  if(dataUrl&&isValidHeroDataUrl(dataUrl))window.localStorage.setItem(HERO_LS_KEY,dataUrl);
-  else window.localStorage.removeItem(HERO_LS_KEY);
- }catch(e){}
- idbHeroOp(dataUrl?"set":"del",dataUrl||null);
+  if(lsCandidate&&lsCandidate.src.length<=HERO_LS_MAX_BYTES){
+   window.localStorage.setItem(HERO_LS_KEY,JSON.stringify(lsCandidate));
+  }else{
+   window.localStorage.removeItem(HERO_LS_KEY);
+  }
+ }catch(e){try{window.localStorage.removeItem(HERO_LS_KEY)}catch(_){}}
+ idbHeroOp(valid?"set":"del",valid||null);
 }
 function restoreHeroLocal(){
  try{
-  var cached=window.localStorage.getItem(HERO_LS_KEY);
-  if(isValidHeroDataUrl(cached))applyHeroVisual(cached);
+  var lsRec=parseStoredHero(window.localStorage.getItem(HERO_LS_KEY),HERO_LS_MAX_BYTES);
+  if(lsRec){heroTag=lsRec.tag;applyHeroVisual(lsRec.src)}
  }catch(e){}
  idbHeroOp("get",null,function(val){
-  if(!heroUserTouched&&!heroCustomUrl&&isValidHeroDataUrl(val)){
-   applyHeroVisual(val);
-   try{window.localStorage.setItem(HERO_LS_KEY,val)}catch(e){}
+  if(heroUserTouched)return;
+  var idbRec=parseStoredHero(val,HERO_LOCAL_MAX_BYTES);
+  if(!idbRec)return;
+  if(!heroCustomUrl||(idbRec.src.length>=heroCustomUrl.length)){
+   heroTag=idbRec.tag||heroTag;
+   applyHeroVisual(idbRec.src);
+   if(idbRec.src.length<=HERO_LS_MAX_BYTES){
+    try{window.localStorage.setItem(HERO_LS_KEY,JSON.stringify(idbRec))}catch(e){}
+   }
   }
  });
 }
-function prepareHeroDataUrl(file,cb){
+function encodeCanvasTarget(img,widths,quals,maxBytes){
+ var nw=img.naturalWidth||0,nh=img.naturalHeight||0;
+ if(!nw||!nh)return null;
+ var canvas=document.createElement("canvas");
+ var ctx=canvas.getContext&&canvas.getContext("2d");
+ if(!ctx)return null;
+ for(var wi=0;wi<widths.length;wi++){
+  var scale=Math.min(1,widths[wi]/Math.max(nw,nh));
+  canvas.width=Math.max(1,Math.round(nw*scale));
+  canvas.height=Math.max(1,Math.round(nh*scale));
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  ctx.drawImage(img,0,0,canvas.width,canvas.height);
+  var mimes=["image/webp","image/jpeg"];
+  for(var mi=0;mi<mimes.length;mi++){
+   for(var qi=0;qi<quals.length;qi++){
+    var out="";
+    try{out=canvas.toDataURL(mimes[mi],quals[qi])}catch(e){out=""}
+    if(isValidHeroDataUrl(out,maxBytes))return out;
+   }
+  }
+ }
+ return null;
+}
+function prepareHeroVersions(file,cb){
  var reader=new FileReader();
  reader.onerror=function(){cb(new Error("read_error"))};
  reader.onload=function(){
   var raw=String(reader.result||"");
-  if(isValidHeroDataUrl(raw)&&raw.length<=HERO_MAX_BYTES&&!/^data:image\/svg/i.test(raw)){
-   cb(null,raw);return;
-  }
+  var rawSafe=isValidHeroDataUrl(raw,HERO_LOCAL_MAX_BYTES)&&!/^data:image\/svg/i.test(raw);
   var img=new Image();
   img.onerror=function(){
-   if(isValidHeroDataUrl(raw))cb(null,raw);
+   if(rawSafe)cb(null,{localSrc:raw,cloudSrc:raw.length<=HERO_CLOUD_MAX_BYTES?raw:null,tag:"h_"+Date.now().toString(36)+"_"+raw.length});
    else cb(new Error("decode_error"));
   };
   img.onload=function(){
    var nw=img.naturalWidth||0,nh=img.naturalHeight||0;
    if(!nw||!nh){cb(new Error("empty_image"));return}
-   var widths=[1280,960,720,540];
-   var quals=[0.84,0.72,0.60,0.46];
-   var chosen=null;
-   var canvas=document.createElement("canvas");
-   var ctx=canvas.getContext&&canvas.getContext("2d");
-   if(!ctx){
-    if(isValidHeroDataUrl(raw))cb(null,raw);
-    else cb(new Error("no_canvas"));
-    return;
-   }
-   for(var wi=0;wi<widths.length&&!chosen;wi++){
-    var maxW=widths[wi];
-    var scale=Math.min(1,maxW/Math.max(nw,nh));
-    canvas.width=Math.max(1,Math.round(nw*scale));
-    canvas.height=Math.max(1,Math.round(nh*scale));
-    ctx.clearRect(0,0,canvas.width,canvas.height);
-    ctx.drawImage(img,0,0,canvas.width,canvas.height);
-    var mimes=["image/webp","image/jpeg"];
-    for(var mi=0;mi<mimes.length&&!chosen;mi++){
-     for(var qi=0;qi<quals.length;qi++){
-      var out="";
-      try{out=canvas.toDataURL(mimes[mi],quals[qi])}catch(e){out=""}
-      if(isValidHeroDataUrl(out)&&out.length<=HERO_MAX_BYTES){chosen=out;break}
-     }
-    }
-   }
-   if(chosen)cb(null,chosen);
-   else cb(new Error("too_large"));
+   var localSrc=rawSafe?raw:encodeCanvasTarget(img,[2560,2048,1920,1600],[0.93,0.90,0.84],HERO_LOCAL_MAX_BYTES);
+   if(!localSrc&&rawSafe)localSrc=raw;
+   if(!localSrc){cb(new Error("local_too_large"));return}
+   var cloudSrc=localSrc.length<=HERO_CLOUD_MAX_BYTES?localSrc:encodeCanvasTarget(img,[1920,1600,1280,960],[0.90,0.84,0.78,0.70,0.60],HERO_CLOUD_MAX_BYTES);
+   var tag="h_"+Date.now().toString(36)+"_"+localSrc.length;
+   cb(null,{localSrc:localSrc,cloudSrc:cloudSrc||null,tag:tag});
   };
   img.src=raw;
  };
@@ -947,8 +978,8 @@ window.__rodzinaSnapshot=function(){return{
  events:JSON.stringify(events),tasks:JSON.stringify(tasks),shop:JSON.stringify(shop),
  meals:JSON.stringify(meals),dates:JSON.stringify(dates),prayers:JSON.stringify(prayers),
  budget:JSON.stringify({income:income,expenses:expenses}),
- hero:JSON.stringify({src:heroCustomUrl||null})}};
-var demoInitial=Object.assign(window.__rodzinaSnapshot(),{hero:JSON.stringify({src:null})});
+ hero:JSON.stringify({src:heroCloudSrc||(isValidHeroDataUrl(heroCustomUrl,HERO_CLOUD_MAX_BYTES)?heroCustomUrl:null),tag:heroTag||null})}};
+var demoInitial=Object.assign(window.__rodzinaSnapshot(),{hero:JSON.stringify({src:null,tag:null})});
 window.__rodzinaApply=function(section,data){
  try{var v=JSON.parse(data)}catch(e){return false}
  if(section==="events"&&v&&typeof v==="object")events=v;
@@ -959,10 +990,21 @@ window.__rodzinaApply=function(section,data){
  else if(section==="prayers"&&Array.isArray(v))prayers=v;
  else if(section==="budget"&&v&&Array.isArray(v.expenses)){income=+v.income||0;expenses=v.expenses}
  else if(section==="hero"&&v&&typeof v==="object"&&("src" in v)){
-  var nextSrc=(typeof v.src==="string"&&isValidHeroDataUrl(v.src))?v.src:null;
+  var nextSrc=(typeof v.src==="string"&&isValidHeroDataUrl(v.src,740000))?v.src:null;
+  var nextTag=typeof v.tag==="string"?v.tag:null;
   heroUserTouched=true;
+  if(!nextSrc){
+   heroCloudSrc=null;heroTag=null;
+   applyHeroVisual(null);saveHeroLocal(null);
+   return true;
+  }
+  heroCloudSrc=nextSrc;
+  if(nextTag&&heroTag&&nextTag===heroTag&&heroCustomUrl){
+   return true;
+  }
+  heroTag=nextTag;
   applyHeroVisual(nextSrc);
-  saveHeroLocal(nextSrc);
+  saveHeroLocal({src:nextSrc,tag:nextTag});
   return true;
  }
  else return false;

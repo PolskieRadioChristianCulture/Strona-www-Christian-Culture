@@ -58,41 +58,53 @@ test('rodzina/index.html zapisuje wgraną grafikę Hero w pamięci przeglądarki
     assert.ok(initialSrc && initialSrc.startsWith('data:image/webp;base64,'));
     assert.equal(await page.locator('#heroReset').isHidden(), true);
 
-    const sampleBuffer = await sharp({
-      create: { width: 1600, height: 900, channels: 3, background: { r: 196, g: 163, b: 90 } }
-    })
-      .png()
+    // Wysokiej rozdzielczości zdjęcie 2000x1125 z szumem/detalami (>300KB PNG) — nie może być degradowane do 540px
+    const w = 2000, h = 1125;
+    const rawPixels = Buffer.alloc(w * h * 3);
+    for (let i = 0; i < rawPixels.length; i += 3) {
+      rawPixels[i] = (i * 13) % 256;
+      rawPixels[i + 1] = (i * 37) % 256;
+      rawPixels[i + 2] = (i * 73) % 256;
+    }
+    const sampleBuffer = await sharp(rawPixels, { raw: { width: w, height: h, channels: 3 } })
+      .jpeg({ quality: 92 })
       .toBuffer();
 
     await page.locator('#heroFile').setInputFiles({
-      name: 'rodzina-test-photo.png',
-      mimeType: 'image/png',
+      name: 'rodzina-test-photo-hd.jpg',
+      mimeType: 'image/jpeg',
       buffer: sampleBuffer
     });
 
     await page.waitForFunction(() => {
       const img = document.getElementById('heroImg');
-      return Boolean(img && img.classList.contains('custom'));
-    }, { timeout: 10000 });
+      return Boolean(img && img.classList.contains('custom') && img.naturalWidth === 2000);
+    }, { timeout: 15000 });
 
     const uploadedSrc = await page.locator('#heroImg').getAttribute('src');
+    const uploadedDims = await page.evaluate(() => {
+      const img = document.getElementById('heroImg');
+      return { w: img.naturalWidth, h: img.naturalHeight };
+    });
+    assert.deepEqual(uploadedDims, { w: 2000, h: 1125 }, 'Oryginalna rozdzielczość 2000x1125 musi zostać zachowana');
     assert.ok(uploadedSrc && uploadedSrc.startsWith('data:image/'), 'Hero src powinien być data URL');
     assert.notEqual(uploadedSrc, initialSrc);
-    assert.ok(uploadedSrc.length <= 95000, `Zapisany obraz przekroczył limit 95KB: ${uploadedSrc.length}`);
     assert.equal(await page.locator('#heroReset').isHidden(), false);
 
-    const snapshotHero = await page.evaluate(() => JSON.parse(window.__rodzinaSnapshot().hero));
-    assert.equal(snapshotHero.src, uploadedSrc);
+    const snapshotHeroRaw = await page.evaluate(() => window.__rodzinaSnapshot().hero);
+    const snapshotHero = JSON.parse(snapshotHeroRaw);
+    assert.ok(snapshotHeroRaw.length <= 750000, `Wersja chmurowa przekroczyła 750KB: ${snapshotHeroRaw.length}`);
+    assert.ok(snapshotHero.src && snapshotHero.src.startsWith('data:image/'));
 
-    // Przeładowanie strony musi przywrócić dokładnie tę samą wgraną grafikę Hero!
+    // Przeładowanie strony musi przywrócić dokładnie pełną rozdzielczość 2000x1125!
     await page.reload({ waitUntil: 'domcontentloaded' });
     await page.waitForFunction(() => {
       const img = document.getElementById('heroImg');
-      return Boolean(img && img.classList.contains('custom'));
-    }, { timeout: 10000 });
+      return Boolean(img && img.classList.contains('custom') && img.naturalWidth === 2000);
+    }, { timeout: 15000 });
 
     const reloadedSrc = await page.locator('#heroImg').getAttribute('src');
-    assert.equal(reloadedSrc, uploadedSrc, 'Po przeładowaniu strony grafika Hero musi pozostać zapisana');
+    assert.equal(reloadedSrc, uploadedSrc, 'Po przeładowaniu strony grafika Hero musi pozostać w 100% oryginalnej jakości');
     assert.equal(await page.locator('#heroReset').isHidden(), false);
 
     // Przywrócenie oryginalnej grafiki musi zapisać reset po przeładowaniu
