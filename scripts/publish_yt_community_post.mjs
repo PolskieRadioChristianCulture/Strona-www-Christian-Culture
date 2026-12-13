@@ -18,9 +18,15 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import sharp from 'sharp';
 import { launchStudio } from './yt_studio_session.mjs';
-import { generateWiadomoscZNiebaCard } from './generate_wiadomosc_z_nieba_card.mjs';
+import {
+  generateWiadomoscZNiebaCard,
+  findWiadomoscZNiebaEntry,
+  TEMPLATE_PATH
+} from './generate_wiadomosc_z_nieba_card.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -60,27 +66,125 @@ const POLL_BANK = [
   }
 ];
 
-function loadTodayWiadomoscZNieba(ymd) {
+export async function loadTodayWiadomoscZNieba(
+  ymd,
+  {
+    allowRemoteFetch = true,
+    dataPath = path.join(ROOT, 'wiadomosc-z-nieba', 'data.json'),
+    cardDir = path.join(ROOT, 'images', 'social', 'yt-community')
+  } = {}
+) {
   try {
-    const dataPath = path.join(ROOT, 'wiadomosc-z-nieba', 'data.json');
-    if (!fs.existsSync(dataPath)) return null;
-    const d = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
-    const entry = (d.tenDays || []).find(x => x.runDate === ymd) || (d.tenDays || [])[0];
-    if (!entry?.verse) return null;
-    const datedCard = path.join(ROOT, 'images', 'social', 'yt-community', `wiadomosc_z_nieba_${ymd}.jpg`);
-    const fallbackCard = path.join(ROOT, 'images', 'wiadomosc-z-nieba', 'szablon-1x1.jpg');
+    const entry = await findWiadomoscZNiebaEntry(ymd, { allowRemoteFetch, dataPath, syncLocal: false });
+    if (!entry?.verse?.text || !(entry?.verse?.referencePl || entry?.verse?.reference)) return null;
+    const datedCard = path.join(cardDir, `wiadomosc_z_nieba_${ymd}.jpg`);
     return {
-      ref: entry.verse.referencePl || entry.verse.reference,
-      text: entry.verse.text,
-      image: fs.existsSync(datedCard) ? datedCard : fallbackCard
+      ref: String(entry.verse.referencePl || entry.verse.reference).trim(),
+      text: String(entry.verse.text).trim(),
+      image: fs.existsSync(datedCard) ? datedCard : null,
+      expectedCard: datedCard
     };
   } catch {
     return null;
   }
 }
 
-function buildPromoBank(ymd) {
-  const wzn = loadTodayWiadomoscZNieba(ymd);
+function sha256File(filePath) {
+  return crypto.createHash('sha256').update(fs.readFileSync(filePath)).digest('hex');
+}
+
+export async function assertValidCommunityImage(
+  imagePath,
+  { requireRenderedVerse = false, templatePath = TEMPLATE_PATH } = {}
+) {
+  if (!imagePath || typeof imagePath !== 'string') {
+    throw new Error('Brak ścieżki grafiki do publikacji na YouTube Community.');
+  }
+  const absPath = path.resolve(imagePath);
+  if (!fs.existsSync(absPath)) {
+    throw new Error(`Plik grafiki nie istnieje: ${absPath}`);
+  }
+  const stat = fs.statSync(absPath);
+  if (stat.size < 5000) {
+    throw new Error(`Plik grafiki jest podejrzanie mały (${stat.size} B): ${absPath}`);
+  }
+
+  const baseLower = path.basename(absPath).toLowerCase();
+  if (baseLower.includes('szablon-1x1') || baseLower.includes('szablon')) {
+    throw new Error(`ZABLOKOWANO publikację pustego szablonu graficznego (${baseLower}) na YouTube Community!`);
+  }
+
+  if (templatePath && fs.existsSync(templatePath)) {
+    if (sha256File(absPath) === sha256File(templatePath)) {
+      throw new Error(`ZABLOKOWANO publikację grafiki identycznej z pustym szablonem szablon-1x1.jpg (${absPath})!`);
+    }
+  }
+
+  const meta = await sharp(absPath).metadata();
+  if (!meta.width || !meta.height || meta.width < 400 || meta.height < 400) {
+    throw new Error(`Nieprawidłowe wymiary grafiki (${meta.width}x${meta.height}): ${absPath}`);
+  }
+
+  const isWznCard = requireRenderedVerse || baseLower.startsWith('wiadomosc_z_nieba_');
+  if (isWznCard) {
+    if (!templatePath || !fs.existsSync(templatePath)) {
+      throw new Error(`Brak szablonu referencyjnego do weryfikacji karty Wiadomość z Nieba: ${templatePath}`);
+    }
+    const extractRect = { left: 475, top: 238, width: 560, height: 690 };
+    const [tplBuf, imgBuf] = await Promise.all([
+      sharp(templatePath).resize(1080, 1080).extract(extractRect).removeAlpha().raw().toBuffer(),
+      sharp(absPath).resize(1080, 1080).extract(extractRect).removeAlpha().raw().toBuffer()
+    ]);
+    let changedPixels = 0;
+    let brightTextPixels = 0;
+    for (let i = 0; i < tplBuf.length; i += 3) {
+      const diff =
+        Math.abs(imgBuf[i] - tplBuf[i]) +
+        Math.abs(imgBuf[i + 1] - tplBuf[i + 1]) +
+        Math.abs(imgBuf[i + 2] - tplBuf[i + 2]);
+      if (diff > 45) changedPixels++;
+      if (
+        (imgBuf[i] > 160 || imgBuf[i + 1] > 160 || imgBuf[i + 2] > 160) &&
+        tplBuf[i] < 80 &&
+        tplBuf[i + 1] < 80 &&
+        tplBuf[i + 2] < 80
+      ) {
+        brightTextPixels++;
+      }
+    }
+    if (changedPixels < 2500 || brightTextPixels < 1500) {
+      throw new Error(
+        `ZABLOKOWANO kartę Wiadomość z Nieba bez wersetu! (changedPixels=${changedPixels}, brightTextPixels=${brightTextPixels}, file=${absPath})`
+      );
+    }
+  }
+
+  return { ok: true, path: absPath, width: meta.width, height: meta.height };
+}
+
+export async function validateCommunityPayload(payload, opts = {}) {
+  if (!payload) {
+    throw new Error('Brak ładunku posta YouTube Community.');
+  }
+  if (payload.type === 'poll' || payload.type === 'quiz') return payload;
+  const imgPath = payload.image || payload.imagePath;
+  if (!payload.text || !String(payload.text).trim()) {
+    throw new Error(`Post obrazkowy (${payload.id || 'unknown'}) nie zawiera treści tekstowej.`);
+  }
+  if (String(payload.id || '').startsWith('promo_wiadomosc_z_nieba_')) {
+    if (!String(payload.text).includes('„') || !String(payload.text).includes('UBG')) {
+      throw new Error(`Post Wiadomość z Nieba (${payload.id}) nie zawiera pełnego wersetu dnia — publikacja zablokowana!`);
+    }
+  }
+  await assertValidCommunityImage(imgPath, {
+    ...opts,
+    requireRenderedVerse: Boolean(payload.requiresRenderedVerse || String(payload.id || '').startsWith('promo_wiadomosc_z_nieba_'))
+  });
+  return payload;
+}
+
+export async function buildPromoBank(ymd, opts = {}) {
+  const wzn = await loadTodayWiadomoscZNieba(ymd, opts);
   const wznText = wzn
     ? [
         `📩 Masz dziś nową Wiadomość z Nieba:`,
@@ -99,17 +203,7 @@ function buildPromoBank(ymd) {
         `Napisz w komentarzu, jak ten werset przemawia dziś do Ciebie! 💛`,
         `#WiadomośćZNieba #Biblia #SłowoBoże #ChristianCulture #Wiara`
       ].join('\n')
-    : [
-        '📩 Nie masz nowych wiadomości? A może jedna czeka dziś na Ciebie od Boga?',
-        '',
-        '📖 Przeczytaj dzisiejszą Wiadomość z Nieba:',
-        'https://polskieradio.cc/wiadomosc-z-nieba/',
-        '',
-        '📻 Radio 24/7, Biblia Audio, MojaBiblia i Kurs Codzienny:',
-        'https://polskieradio.cc',
-        '',
-        '#WiadomośćZNieba #Biblia #SłowoBoże #ChristianCulture #Wiara'
-      ].join('\n');
+    : null;
 
   return [
     {
@@ -145,7 +239,8 @@ function buildPromoBank(ymd) {
     },
     {
       id: `promo_wiadomosc_z_nieba_${ymd}`,
-      image: wzn?.image || path.join(ROOT, 'images', 'wiadomosc-z-nieba', 'szablon-1x1.jpg'),
+      image: wzn?.image || null,
+      requiresRenderedVerse: true,
       text: wznText
     },
     {
@@ -165,7 +260,7 @@ function buildPromoBank(ymd) {
     },
     {
       id: 'promo_mojabiblia_akademia',
-      image: wzn?.image || path.join(ROOT, 'images', 'wiadomosc-z-nieba', 'szablon-1x1.jpg'),
+      image: path.join(ROOT, 'images', 'academy', 'akademia_biblijna_logo_gold.jpg'),
       text: [
         '📖 Czy znasz już bezpłatną interlinearną MojaBiblia i Kurs Codzienny „Z Biblią za Pan Brat”?',
         '',
@@ -227,7 +322,7 @@ function loadQuizFromKcDay(kcDay) {
   }
 }
 
-export function buildDailyPostPayload(state, forcedType = null) {
+export async function buildDailyPostPayload(state, forcedType = null, opts = {}) {
   const { ymd, dow, kcDay } = getWarsawDateInfo();
   let type = forcedType;
   if (!type) {
@@ -248,7 +343,7 @@ export function buildDailyPostPayload(state, forcedType = null) {
     return { ymd, type: 'poll', ...poll, nextPollIndex: idx + 1 };
   }
 
-  const promoBank = buildPromoBank(ymd);
+  const promoBank = await buildPromoBank(ymd, opts);
   const idx = (state.promoIndex || 0) % promoBank.length;
   const promo = promoBank[idx];
   return { ymd, type: 'image', ...promo, nextPromoIndex: idx + 1 };
@@ -315,33 +410,33 @@ async function publishPostOnCurrentChannel(page, payload) {
   }
 
   if (payload.type === 'image') {
+    const imageFile = payload.image || payload.imagePath;
+    await validateCommunityPayload({ ...payload, image: imageFile });
     await focusAndTypeText(payload.text);
 
-    if (payload.image && fs.existsSync(payload.image)) {
-      const imgBtn = composer.locator('button[aria-label="Dodaj grafikę"]:visible, button[aria-label="Add image"]:visible').first();
-      await imgBtn.click();
-      await page.waitForTimeout(1500);
+    const imgBtn = composer.locator('button[aria-label="Dodaj grafikę"]:visible, button[aria-label="Add image"]:visible').first();
+    await imgBtn.click();
+    await page.waitForTimeout(1500);
 
-      // Click "Wybierz z komputera" / file input
-      const fileChooserPromise = page.waitForEvent('filechooser', { timeout: 8000 }).catch(() => null);
-      const selectFromPc = composer.locator('button:has-text("Wybierz z komputera"), button:has-text("Select from your computer"), button:has-text("Wybierz")').first();
-      if (await selectFromPc.isVisible().catch(() => false)) {
-        await selectFromPc.click();
-        const chooser = await fileChooserPromise;
-        if (chooser) {
-          await chooser.setFiles(path.resolve(payload.image));
-        } else {
-          const fileInput = page.locator('input[type="file"]').last();
-          await fileInput.setInputFiles(path.resolve(payload.image));
-        }
+    // Click "Wybierz z komputera" / file input
+    const fileChooserPromise = page.waitForEvent('filechooser', { timeout: 8000 }).catch(() => null);
+    const selectFromPc = composer.locator('button:has-text("Wybierz z komputera"), button:has-text("Select from your computer"), button:has-text("Wybierz")').first();
+    if (await selectFromPc.isVisible().catch(() => false)) {
+      await selectFromPc.click();
+      const chooser = await fileChooserPromise;
+      if (chooser) {
+        await chooser.setFiles(path.resolve(imageFile));
       } else {
         const fileInput = page.locator('input[type="file"]').last();
-        await fileInput.setInputFiles(path.resolve(payload.image));
+        await fileInput.setInputFiles(path.resolve(imageFile));
       }
-
-      // Wait for image preview to finish uploading
-      await page.waitForTimeout(6000);
+    } else {
+      const fileInput = page.locator('input[type="file"]').last();
+      await fileInput.setInputFiles(path.resolve(imageFile));
     }
+
+    // Wait for image preview to finish uploading
+    await page.waitForTimeout(6000);
   } else if (payload.type === 'poll') {
     const pollBtn = composer.locator('button[aria-label="Dodaj ankietę tekstową"]:visible, button[aria-label="Add text poll"]:visible').first();
     await pollBtn.click();
@@ -430,13 +525,25 @@ async function main() {
   const state = loadState();
   const { ymd } = getWarsawDateInfo();
 
-  // Automatyczne wygenerowanie oficjalnej karty 1:1 „Wiadomość z Nieba” na dziś (jeśli jeszcze nie istnieje)
+  // Automatyczne wygenerowanie oficjalnej karty 1:1 „Wiadomość z Nieba” na dziś (jeśli jeszcze nie istnieje lub była pusta)
   const expectedCard = path.join(ROOT, 'images', 'social', 'yt-community', `wiadomosc_z_nieba_${ymd}.jpg`);
-  if (!customTextFile && !fs.existsSync(expectedCard)) {
-    try {
-      await generateWiadomoscZNiebaCard(ymd, { outPath: expectedCard });
-    } catch (err) {
-      console.warn(`⚠️ Nie udało się wygenerować karty Wiadomość z Nieba dla ${ymd}: ${err.message}`);
+  let wznGenError = null;
+  if (!customTextFile) {
+    let needsRegen = !fs.existsSync(expectedCard);
+    if (!needsRegen) {
+      try {
+        await assertValidCommunityImage(expectedCard, { requireRenderedVerse: true });
+      } catch {
+        needsRegen = true;
+      }
+    }
+    if (needsRegen) {
+      try {
+        await generateWiadomoscZNiebaCard(ymd, { outPath: expectedCard });
+      } catch (err) {
+        wznGenError = err;
+        console.warn(`⚠️ Nie udało się wygenerować karty Wiadomość z Nieba dla ${ymd}: ${err.message}`);
+      }
     }
   }
 
@@ -445,9 +552,16 @@ async function main() {
         type: 'image',
         id: `custom_${path.basename(customTextFile, path.extname(customTextFile))}`,
         text: fs.readFileSync(customTextFile, 'utf8').trim(),
-        imagePath: customImage || null
+        image: customImage || null
       }
-    : buildDailyPostPayload(state, forcedType);
+    : await buildDailyPostPayload(state, forcedType);
+
+  if (payload.type === 'image') {
+    if (wznGenError && String(payload.id || '').startsWith('promo_wiadomosc_z_nieba_')) {
+      throw new Error(`ZABLOKOWANO publikację Wiadomość z Nieba (${ymd}): ${wznGenError.message}`);
+    }
+    await validateCommunityPayload(payload);
+  }
 
   if (!state.postsByDate[ymd]) {
     state.postsByDate[ymd] = { type: payload.type, id: payload.id, channels: {} };
@@ -511,7 +625,10 @@ async function main() {
   console.log(`\n🎉 Podsumowanie YT Community (${ymd}): ${okCount}/${targets.length} kanałów OK.`);
 }
 
-main().catch(err => {
-  console.error('❌ Fatal error:', err.message);
-  process.exit(1);
-});
+const isMainModule = process.argv[1] && path.resolve(process.argv[1]) === path.resolve(__filename);
+if (isMainModule) {
+  main().catch(err => {
+    console.error('❌ Fatal error:', err.message);
+    process.exit(1);
+  });
+}

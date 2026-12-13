@@ -12,6 +12,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
 
@@ -20,22 +21,67 @@ const __dirname = path.dirname(__filename);
 const ROOT = path.resolve(__dirname, '..');
 
 const DATA_PATH = path.join(ROOT, 'wiadomosc-z-nieba', 'data.json');
-const TEMPLATE_PATH = path.join(ROOT, 'images', 'wiadomosc-z-nieba', 'szablon-1x1.jpg');
+export const TEMPLATE_PATH = path.join(ROOT, 'images', 'wiadomosc-z-nieba', 'szablon-1x1.jpg');
 const OUT_DIR = path.join(ROOT, 'images', 'social', 'yt-community');
+const LIVE_DATA_URL = 'https://polskieradio.cc/wiadomosc-z-nieba/data.json';
 
 function todayWarsaw() {
   return new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Warsaw' }).format(new Date());
 }
 
-export async function generateWiadomoscZNiebaCard(targetDate = null, { outPath = null } = {}) {
+function sha256Buffer(buf) {
+  return crypto.createHash('sha256').update(buf).digest('hex');
+}
+
+function extractValidDay(data, ymd) {
+  const entry = (data?.tenDays || []).find((d) => d?.runDate === ymd);
+  const text = String(entry?.verse?.text || '').trim();
+  const ref = String(entry?.verse?.referencePl || entry?.verse?.reference || '').trim();
+  if (!entry || !text || !ref) return null;
+  return entry;
+}
+
+export async function findWiadomoscZNiebaEntry(ymd, { allowRemoteFetch = true, dataPath = DATA_PATH, syncLocal = false } = {}) {
+  let localData = null;
+  if (fs.existsSync(dataPath)) {
+    try {
+      localData = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
+      const foundLocal = extractValidDay(localData, ymd);
+      if (foundLocal) return foundLocal;
+    } catch {
+      localData = null;
+    }
+  }
+
+  if (allowRemoteFetch) {
+    try {
+      const res = await fetch(`${LIVE_DATA_URL}?v=${Date.now()}`, { signal: AbortSignal.timeout(15000) });
+      if (res.ok) {
+        const remoteData = await res.json();
+        const foundRemote = extractValidDay(remoteData, ymd);
+        if (foundRemote) {
+          if (syncLocal && Array.isArray(remoteData?.tenDays)) {
+            fs.mkdirSync(path.dirname(dataPath), { recursive: true });
+            fs.writeFileSync(dataPath, JSON.stringify(remoteData, null, 2), 'utf8');
+          }
+          return foundRemote;
+        }
+      }
+    } catch {
+      // handled cleanly by missing entry throw below
+    }
+  }
+
+  return null;
+}
+
+export async function generateWiadomoscZNiebaCard(targetDate = null, { outPath = null, allowRemoteFetch = true, dataPath = DATA_PATH } = {}) {
   const ymd = targetDate || todayWarsaw();
-  if (!fs.existsSync(DATA_PATH)) throw new Error(`Brak pliku danych: ${DATA_PATH}`);
   if (!fs.existsSync(TEMPLATE_PATH)) throw new Error(`Brak szablonu 1:1: ${TEMPLATE_PATH}`);
 
-  const data = JSON.parse(fs.readFileSync(DATA_PATH, 'utf8'));
-  const day = (data.tenDays || []).find((d) => d.runDate === ymd);
-  if (!day || !day.verse) {
-    throw new Error(`Nie znaleziono wpisu Wiadomość z Nieba dla daty ${ymd} w wiadomosc-z-nieba/data.json`);
+  const day = await findWiadomoscZNiebaEntry(ymd, { allowRemoteFetch, dataPath, syncLocal: true });
+  if (!day || !day.verse?.text || !(day.verse?.referencePl || day.verse?.reference)) {
+    throw new Error(`Nie znaleziono wpisu Wiadomość z Nieba z pełnym wersetem dla daty ${ymd} (lokalnie ani LIVE)`);
   }
 
   fs.mkdirSync(OUT_DIR, { recursive: true });
@@ -59,7 +105,7 @@ export async function generateWiadomoscZNiebaCard(targetDate = null, { outPath =
 </body>
 </html>`, { waitUntil: 'networkidle' });
 
-    const jpgBase64 = await page.evaluate(async ({ tplBase64, verseTextRaw, referencePl }) => {
+    const renderResult = await page.evaluate(async ({ tplBase64, verseTextRaw, referencePl }) => {
       await document.fonts.ready;
       await Promise.all([
         document.fonts.load('italic 600 48px "Cormorant Garamond"'),
@@ -95,6 +141,12 @@ export async function generateWiadomoscZNiebaCard(targetDate = null, { outPath =
       const canvas = document.getElementById('c');
       const ctx = canvas.getContext('2d');
       ctx.drawImage(img, 0, 0, S, S);
+
+      const boxX = Math.round(S * 0.44);
+      const boxY = Math.round(S * 0.22);
+      const boxW = Math.round(S * 0.52);
+      const boxH = Math.round(S * 0.64);
+      const beforeData = ctx.getImageData(boxX, boxY, boxW, boxH).data;
 
       const x = S * 0.45;
       const w = S * 0.50;
@@ -148,20 +200,47 @@ export async function generateWiadomoscZNiebaCard(targetDate = null, { outPath =
       ctx.font = '500 20px "Inter", system-ui, sans-serif';
       ctx.fillText('Biblia UBG-2025', x, y + 40);
 
+      const afterData = ctx.getImageData(boxX, boxY, boxW, boxH).data;
+      let changedPixels = 0;
+      for (let i = 0; i < beforeData.length; i += 4) {
+        const diff =
+          Math.abs(afterData[i] - beforeData[i]) +
+          Math.abs(afterData[i + 1] - beforeData[i + 1]) +
+          Math.abs(afterData[i + 2] - beforeData[i + 2]);
+        if (diff > 45) changedPixels++;
+      }
+
       const dataUrl = canvas.toDataURL('image/jpeg', 0.94);
-      return dataUrl.split(',')[1];
+      return {
+        jpgBase64: dataUrl.split(',')[1],
+        changedPixels,
+        lineCount: lines.length
+      };
     }, {
       tplBase64,
-      verseTextRaw: day.verse.text,
-      referencePl: day.verse.referencePl || day.verse.reference
+      verseTextRaw: String(day.verse.text).trim(),
+      referencePl: String(day.verse.referencePl || day.verse.reference).trim()
     });
 
-    fs.writeFileSync(finalOut, Buffer.from(jpgBase64, 'base64'));
-    console.log(`✅ Wygenerowano kartę 1:1 Wiadomość z Nieba (${ymd}): ${finalOut}`);
+    if (!renderResult || renderResult.changedPixels < 2500 || renderResult.lineCount < 1) {
+      throw new Error(
+        `Wygenerowana karta Wiadomość z Nieba (${ymd}) nie przeszła kontroli pikseli tekstu (changedPixels=${renderResult?.changedPixels ?? 0})`
+      );
+    }
+
+    const outBuf = Buffer.from(renderResult.jpgBase64, 'base64');
+    const tplBuf = fs.readFileSync(TEMPLATE_PATH);
+    if (sha256Buffer(outBuf) === sha256Buffer(tplBuf)) {
+      throw new Error(`Wygenerowana karta (${ymd}) jest identyczna z pustym szablonem szablon-1x1.jpg!`);
+    }
+
+    fs.writeFileSync(finalOut, outBuf);
+    console.log(`✅ Wygenerowano kartę 1:1 Wiadomość z Nieba (${ymd}): ${finalOut} (changedPixels=${renderResult.changedPixels})`);
     return {
       ok: true,
       date: ymd,
       path: finalOut,
+      changedPixels: renderResult.changedPixels,
       reference: day.verse.referencePl || day.verse.reference,
       text: day.verse.text
     };
