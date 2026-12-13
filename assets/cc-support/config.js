@@ -17,5 +17,5 @@ export const support = Object.freeze({
   revolut: 'https://revolut.me/christianculture',
   email: 'radiochristianculture@gmail.com',
   shop: 'https://polskieradio.cc/sklep',
-  fundraisers: ['https://zrzutka.pl/rs4g4v', 'https://zrzutka.pl/3bbxzn']
+  fundraisers: ['https://zrzutka.pl/z/ChristianCulture', 'https://zrzutka.pl/3bbxzn']
 });

@@ -124,6 +124,15 @@ main{perspective:1400px}
 
 /* impact */
 .impact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.zrzutka-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:22px;align-items:center}
+.zrzutka-video-wrap{padding:14px}
+.zrzutka-video{width:100%;aspect-ratio:16/9;display:block;border-radius:14px;border:1px solid rgba(242,196,109,.35);background:#070707;object-fit:cover}
+.zrzutka-cap{margin:10px 4px 2px;font-size:13px;color:var(--muted)}
+.zrzutka-card{padding:26px;display:grid;gap:14px}
+.zrzutka-list{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.zrzutka-list li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start;font-size:15px;color:var(--muted)}
+.zrzutka-list li strong{color:var(--fg)}
+@media (max-width:980px){.zrzutka-grid{grid-template-columns:minmax(0,1fr)}}
 .imp-l{padding:26px}
 .amounts{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
 .amounts button{all:unset;cursor:pointer;min-height:52px;min-width:84px;padding:0 16px;border-radius:14px;font-weight:800;font-size:18px;text-align:center;background:rgba(255,255,255,.06);border:1px solid var(--line);transition:all .25s}
@@ -264,6 +273,31 @@ button.way{all:unset;box-sizing:border-box;cursor:pointer;display:grid;gap:6px;p
 </div>
 
 <main class="wrap">
+  <section id="zrzutka-misja">
+    <div class="sec-head reveal"><div class="eyebrow">Zrzutka.pl · 0% prowizji · 100% na misję</div><h2>Pomaganie wzmacnia — pomóż i Ty</h2><p>Każda wpłata jednorazowa, cykliczna lub własna Skarbonka pozwala nieść Radio 24/7, Biblię Audio i przekład Słowa Bożego dalej.</p></div>
+    <div class="zrzutka-grid reveal">
+      <div class="glass zrzutka-video-wrap">
+        <video class="zrzutka-video" controls playsinline preload="metadata" poster="/assets/cc-support/zrzutka-apel-cc-poster.jpg">
+          <source src="/assets/cc-support/zrzutka-apel-cc-16x9.mp4" type="video/mp4">
+        </video>
+        <p class="zrzutka-cap">Pomaganie wzmacnia — obejrzyj apel i zobacz, jak współtworzysz Christian Culture</p>
+      </div>
+      <div class="glass zrzutka-card">
+        <h3 style="font-size:clamp(20px,2.2vw,26px)">Wspieraj na Zrzutka.pl — 0% prowizji</h3>
+        <ul class="zrzutka-list">
+          <li><span>💛</span><div><strong>Wpłaty jednorazowe i cykliczne:</strong> 100% przekazanego daru trafia bezpośrednio na utrzymanie transmisji, aplikacji i produkcji Biblii Audio.</div></li>
+          <li><span>📚</span><div><strong>Oferty cyfrowe i cegiełki:</strong> odbieraj publikacje misyjne oraz dołączaj jako współtwórca kolejnych odcinków Biblii Audio.</div></li>
+          <li><span>🏺</span><div><strong>Skarbonki społecznościowe:</strong> załóż własną darmową skarbonkę urodzinową, rodzinną lub dla wspólnoty w 3 kliknięcia.</div></li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn primary" href="https://zrzutka.pl/z/ChristianCulture" target="_blank" rel="noopener" data-donate="zrzutka-spot">Wesprzyj na Zrzutka.pl ↗</a>
+          <a class="btn ghost" href="https://zrzutka.pl/z/ChristianCulture" target="_blank" rel="noopener" data-donate="zrzutka-skarbonka">Załóż Skarbonkę ↗</a>
+          <a class="btn ghost" href="/fundacja/">Fundacja Christian Culture →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="zasieg">
     <div class="sec-head reveal"><div class="eyebrow">Zasięg misji · ostatnie 28 dni</div><h2>Tyle osób już dociera do Słowa</h2><p>Liczby z naszych statystyk strony. Twoje wsparcie sprawia, że rosną.</p></div>
     <div class="reach">
@@ -305,7 +339,7 @@ button.way{all:unset;box-sizing:border-box;cursor:pointer;display:grid;gap:6px;p
       <article class="glass pcard reveal"><div class="k">Z zagranicy · Revolut</div><h3>GBP · EUR (SEPA) · USD</h3><div class="acc num">LT23 3250 0920 7156 6231</div><div class="row"><button class="copy" type="button" data-copy="LT233250092071566231" data-copy-text="LT233250092071566231" data-label="IBAN">Kopiuj IBAN</button></div><p style="margin-top:10px">Bez prowizji za przewalutowanie.</p></article>
     </div>
     <div class="cta-row" style="margin-top:16px">
-      <a class="btn primary" href="https://zrzutka.pl/z/ChristianCulture" target="_blank" rel="noopener" data-donate="zrzutka">Zrzutka.pl (BLIK / Karta) ↗</a><a class="btn ghost" href="/fundacja/">Fundacja Christian Culture →</a><a class="btn ghost" href="/wspieramto">Nowe Studio RTV (wspieramTO) →</a><a class="btn ghost" href="https://zrzutka.pl/3bbxzn" target="_blank" rel="noopener" data-donate="zrzutka">Zbiórka 3bbxzn ↗</a>
+      <a class="btn primary" href="https://zrzutka.pl/z/ChristianCulture" target="_blank" rel="noopener" data-donate="zrzutka">Zrzutka.pl (BLIK / Karta — 0% prowizji) ↗</a><a class="btn ghost" href="/fundacja/">Fundacja Christian Culture →</a><a class="btn ghost" href="/wspieramto">Nowe Studio RTV (WspieramTO) →</a><a class="btn ghost" href="https://zrzutka.pl/3bbxzn" target="_blank" rel="noopener" data-donate="zrzutka">Dodatkowa zbiórka ↗</a>
       <a class="btn ghost" id="shop-link" href="https://polskieradio.cc/sklep">Sklep CC →</a>
       <a class="btn ghost" href="https://revolut.me/christianculture" target="_blank" rel="noopener" data-donate="kawa">Postaw misyjną kawę ↗</a>
     </div>
