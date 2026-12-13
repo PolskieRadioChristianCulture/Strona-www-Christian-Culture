@@ -62,7 +62,7 @@ test('BCC Data v0.5.0 & Workflow Gate: 879 verses (JHN 1-21 complete), 7 pericop
   const val = runBccValidation();
   assert.equal(val.ok, true, val.errors.join('; '));
   assert.equal(val.stats.booksCount, 66);
-  assert.equal(val.stats.publishedChapters, 21);
+  assert.equal(val.stats.publishedChapters, 26);
 
   const { chapters, changelog } = loadBccData();
   const jhn1 = chapters.find((c) => c.bookId === 'JHN' && c.chapter === 1);
@@ -87,6 +87,9 @@ test('BCC Data v0.5.0 & Workflow Gate: 879 verses (JHN 1-21 complete), 7 pericop
   assert.equal(fs.existsSync(path.join(BCC_DIR, 'jana', '10', 'index.html')), true);
   assert.equal(fs.existsSync(path.join(BCC_DIR, 'jana', '15', 'index.html')), true);
   assert.equal(fs.existsSync(path.join(BCC_DIR, 'jana', '21', 'index.html')), true);
+  assert.equal(fs.existsSync(path.join(BCC_DIR, '1-jana', 'index.html')), true);
+  assert.equal(fs.existsSync(path.join(BCC_DIR, '1-jana', '1', 'index.html')), true);
+  assert.equal(fs.existsSync(path.join(BCC_DIR, '1-jana', '5', 'index.html')), true);
 });
 
 test('BCC Public HTML & Security Invariants: indexable + unreviewed label per pkt 25, canonical CC-ONE & GA4, zero Mission Control leak', () => {
@@ -99,6 +102,10 @@ test('BCC Public HTML & Security Invariants: indexable + unreviewed label per pk
     'jana/15/index.html',
     'jana/21/index.html',
     'jana/1/tekst/index.html',
+    '1-jana/index.html',
+    '1-jana/1/index.html',
+    '1-jana/5/index.html',
+    '1-jana/1/tekst/index.html',
     'metodologia/index.html',
     'postepy/index.html',
     'historia-zmian/index.html',
@@ -114,26 +121,31 @@ test('BCC Public HTML & Security Invariants: indexable + unreviewed label per pk
     if (!rel.endsWith('/tekst/index.html')) {
       assert.match(html, /<\/script><script src="\/js\/cc-analytics\.js\?v=20261026_1" defer><\/script>/);
       assert.match(html, /src="\/js\/cc-core\.js\?v=20261128_ccone1" defer data-cc-one="1"/);
+      assert.match(html, /\/biblia-christian-culture\/css\/bcc\.css/, `Missing canonical BCC stylesheet in ${rel}`);
+      assert.match(html, /\/biblia-christian-culture\/js\/bcc-reader\.js/, `Missing canonical BCC reader script in ${rel}`);
     }
   }
 
-  for (const rel of ['index.html', 'jana/index.html', 'jana/1/index.html', 'jana/5/index.html', 'jana/10/index.html', 'jana/15/index.html', 'jana/21/index.html', 'jana/1/tekst/index.html']) {
+  for (const rel of ['index.html', 'jana/index.html', 'jana/1/index.html', 'jana/5/index.html', 'jana/10/index.html', 'jana/15/index.html', 'jana/21/index.html', 'jana/1/tekst/index.html', '1-jana/index.html', '1-jana/1/index.html', '1-jana/5/index.html', '1-jana/1/tekst/index.html']) {
     const html = fs.readFileSync(path.join(BCC_DIR, rel), 'utf8');
     assert.doesNotMatch(html, /Wersja robocza, bez niezależnej recenzji/, `Unexpected technical draft banner in ${rel}`);
     assert.doesNotMatch(html, /Wersja v\d+\.\d+\.\d+/, `Unexpected technical version badge in ${rel}`);
+    assert.doesNotMatch(html, /Wersja robocza 0\.1/, `Unexpected unstandardized draft badge in ${rel}`);
   }
 
   const szukaj = fs.readFileSync(path.join(ROOT, 'szukaj', 'catalog.json'), 'utf8');
   assert.match(szukaj, /biblia-christian-culture/);
   assert.match(fs.readFileSync(path.join(ROOT, 'sitemaps', 'bcc.xml'), 'utf8'), /\/biblia-christian-culture\/jana\/21\//);
+  assert.match(fs.readFileSync(path.join(ROOT, 'sitemaps', 'bcc.xml'), 'utf8'), /\/biblia-christian-culture\/1-jana\/5\//);
   assert.match(fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8'), /sitemaps\/bcc\.xml/);
   assert.match(fs.readFileSync(path.join(BCC_DIR, 'llms.txt'), 'utf8'), /879 wersetów/);
+  assert.match(fs.readFileSync(path.join(BCC_DIR, 'llms.txt'), 'utf8'), /105 wersetów/);
   assert.match(fs.readFileSync(path.join(ROOT, 'llms.txt'), 'utf8'), /biblia-christian-culture\/llms\.txt/);
 });
 
 test('BCC Export Manifest & Cross-Format Snapshot Parity: all 51 verses + 7 pericopes + footnote match across HTML, PDF, EPUB, TXT', async () => {
   const { chapters } = loadBccData();
-  const jhn1 = chapters[0];
+  const jhn1 = chapters.find((c) => c.bookId === 'JHN' && c.chapter === 1);
   const manifestPath = path.join(BCC_DIR, 'exports', 'manifest.json');
   const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
   assert.equal(manifest.revision, '0.5.0');
@@ -237,8 +249,8 @@ test('BCC Playwright Etap 3 Artistic Mastering Audit (1440, 1920, 1024, 768, 390
     assert.equal(landingChecks.cormorantLoaded, true, 'Cormorant Garamond failed to load');
     assert.match(landingChecks.primaryCtaText, /Otwórz Biblię/);
     assert.equal(landingChecks.hasDuplicateContinue, false, 'Duplicate continue button must not exist');
-    assert.equal(landingChecks.disclosureOpenByDefault, false, '65 untranslated books must be collapsed by default');
-    assert.equal(landingChecks.plannedBooksCount, 65, 'Must list all 65 planned books inside disclosure');
+    assert.equal(landingChecks.disclosureOpenByDefault, false, '64 untranslated books must be collapsed by default');
+    assert.equal(landingChecks.plannedBooksCount, 64, 'Must list all 64 planned books inside disclosure');
 
     await page.goto(`${baseUrl}/biblia-christian-culture/jana/1/`, { waitUntil: 'networkidle' });
     await page.evaluate(() => document.fonts.ready);
@@ -830,6 +842,63 @@ test('BCC Share: All 21 chapters static HTML + JS + Mobile (1,2,8,21) & selected
       await mobPage.click('#bccShareModal [data-close-modal="bccShareModal"]');
     }
     await mobCtx.close();
+  } finally {
+    await browser.close();
+    server.close();
+  }
+});
+
+test('BCC 1 List Jana (1JN): all 5 chapters (105 verses) match canonical BCC layout, CSS/JS, and share attributes', async () => {
+  const { chapters } = loadBccData();
+  const oneJohnChapters = chapters
+    .filter((c) => c.bookId === '1JN')
+    .sort((a, b) => a.chapter - b.chapter);
+  assert.equal(oneJohnChapters.length, 5, 'Must have 5 chapters of 1 John');
+  const totalVerses = oneJohnChapters.reduce((sum, c) => sum + c.verses.length, 0);
+  assert.equal(totalVerses, 105, '1 John must have 105 verses total');
+
+  const bookIndexHtml = fs.readFileSync(path.join(BCC_DIR, '1-jana', 'index.html'), 'utf8');
+  assert.match(bookIndexHtml, /\/biblia-christian-culture\/css\/bcc\.css/);
+  assert.match(bookIndexHtml, /\/biblia-christian-culture\/js\/bcc-reader\.js/);
+  assert.match(bookIndexHtml, /Pierwszy List Jana/);
+
+  for (const ch of oneJohnChapters) {
+    const chNum = ch.chapter;
+    const padCh = String(chNum).padStart(2, '0');
+    const v1 = ch.verses.find((v) => v.number === 1);
+    assert.ok(v1, `1JN ch ${chNum} must have verse 1`);
+    const html = fs.readFileSync(path.join(BCC_DIR, '1-jana', String(chNum), 'index.html'), 'utf8');
+    assert.match(html, /class="bcc-is-reader"/);
+    assert.match(html, /data-book-id="1JN"/);
+    assert.match(html, new RegExp(`data-share-utm-content="1jn_${padCh}"`));
+    assert.ok(html.includes(`— 1 J ${chNum},1 (Biblia Christian Culture)`), `1JN ch ${chNum} missing share signature`);
+    assert.ok(html.includes(`utm_content%3D1jn_${padCh}`), `1JN ch ${chNum} missing static utm_content=1jn_${padCh}`);
+    for (const v of ch.verses) {
+      assert.ok(html.includes(`id="w${v.number}"`), `Missing verse ${v.number} in 1-jana/${chNum}`);
+    }
+  }
+
+  const { server, baseUrl } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+  try {
+    const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+    const page = await ctx.newPage();
+    for (const ch of oneJohnChapters) {
+      const chNum = ch.chapter;
+      const padCh = String(chNum).padStart(2, '0');
+      await page.goto(`${baseUrl}/biblia-christian-culture/1-jana/${chNum}/`, { waitUntil: 'networkidle' });
+      const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
+      assert.equal(overflow, false, `1-jana/${chNum} overflow on 390px`);
+      await page.click('#bccShareOpenBtn');
+      await page.waitForSelector('#bccShareModal:not([hidden])');
+      const waHref = await page.getAttribute('#bccShareWaLink', 'href');
+      const waText = new URL(waHref).searchParams.get('text') || '';
+      assert.ok(waText.includes(`— 1 J ${chNum},1 (Biblia Christian Culture)`), `Live WA text missing 1 J ${chNum},1`);
+      assert.ok(waText.includes(`utm_content=1jn_${padCh}`), `Live WA URL missing utm_content=1jn_${padCh}`);
+      assert.ok(waText.includes(`/biblia-christian-culture/1-jana/${chNum}/`), `Live WA URL missing /1-jana/${chNum}/`);
+      await page.click('#bccShareModal [data-close-modal="bccShareModal"]');
+    }
+    await ctx.close();
   } finally {
     await browser.close();
     server.close();
