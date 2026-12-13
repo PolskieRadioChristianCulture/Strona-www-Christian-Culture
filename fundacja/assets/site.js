@@ -231,7 +231,20 @@
       barEl.setAttribute('aria-valuenow', String(data.raisedPln));
     }
     if (donationsEl && data.donationsCount != null) donationsEl.textContent = String(data.donationsCount);
-    if (daysEl && data.daysLeftText) daysEl.textContent = String(data.daysLeftText);
+    if (daysEl) {
+      // Automatyczne odliczanie do terminu zbiórki (31 grudnia 2026) — licznik
+      // sam maleje każdego dnia i nie starzeje się jak statyczny tekst z danych.
+      const endsAt = data.endsAt || '2026-12-31';
+      const parts = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Warsaw', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+      const todayUtc = Date.parse(parts + 'T00:00:00Z');
+      const endUtc = Date.parse(endsAt + 'T00:00:00Z');
+      if (!Number.isNaN(todayUtc) && !Number.isNaN(endUtc)) {
+        const days = Math.round((endUtc - todayUtc) / 86400000);
+        daysEl.textContent = days > 1 ? days + ' dni' : (days === 1 ? '1 dzień' : (days === 0 ? 'ostatni dzień' : 'zakończona'));
+      } else if (data.daysLeftText) {
+        daysEl.textContent = String(data.daysLeftText);
+      }
+    }
     const rem = typeof data.remainingPln === 'number' ? data.remainingPln : Math.max(0, data.goalPln - data.raisedPln);
     if (remEl) {
       remEl.textContent = fmt(rem);
