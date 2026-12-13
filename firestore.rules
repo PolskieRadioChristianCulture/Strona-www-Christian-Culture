@@ -188,6 +188,20 @@ service cloud.firestore {
           validPlannerSection(request.resource.data, section);
         allow delete: if false;
       }
+      // E-mail invitations (Rodzina stage B). Created, accepted and revoked
+      // only by Cloud Functions (Admin SDK). The family head may read the
+      // list for the "Moja rodzina" panel; nobody writes from the browser.
+      // Plain invite tokens are never stored — only SHA-256 hashes.
+      match /family_invites/{inviteId} {
+        allow get: if plannerOwner(roomId);
+        allow list: if plannerOwner(roomId) &&
+          request.query.limit != null && request.query.limit <= 20;
+        allow create, update, delete: if false;
+      }
+      // Per-family daily invite counter (anti-spam). Server-only.
+      match /family_invite_daily/{day} {
+        allow read, write: if false;
+      }
     }
     function validMessage(d, messageId) {
       return d.keys().hasAll(['senderUid', 'clientMessageId', 'text', 'createdAt']) &&
@@ -1142,9 +1156,21 @@ service cloud.firestore {
       allow delete: if isMasterAdmin() || (isAuthenticated() && request.auth.uid == presenceId);
     }
 
+    // E-mail invite token index and global daily counter (Rodzina stage B).
+    // Server-only: no browser access, also excluded from the Master Admin
+    // wildcard below so invite tokens/addresses stay unreachable from clients.
+    match /family_invite_tokens/{tokenHash} {
+      allow read, write: if false;
+    }
+    match /lumina_family_invite_limits/{day} {
+      allow read, write: if false;
+    }
+
     match /{topCollection}/{rest=**} {
       allow read, write: if isMasterAdmin() && topCollection != 'lumina_family_rooms' &&
-        topCollection != 'lumi_agent_commands';
+        topCollection != 'lumi_agent_commands' &&
+        topCollection != 'family_invite_tokens' &&
+        topCollection != 'lumina_family_invite_limits';
     }
   }
 }
