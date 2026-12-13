@@ -30,7 +30,7 @@ const CORE_ECOSYSTEM = [
   { label: '🔎 MojaBiblia (UBG)', url: '/mojabiblia', tags: ['werset', 'biblia', 'ubg', 'strong', 'czytaj'] },
   { label: '🕊️ LUMINA Społeczność', url: '/lumina', tags: ['lumina', 'społeczność', 'posty', 'znajomi'] },
   { label: '🪪 Wizytówki CC', url: '/wizytowki', tags: ['wizytówki', 'ewangelizacja', 'zamów', 'rozdaj'] },
-  { label: '🧡 Wspieram to', url: '/wspieraj', tags: ['wspieraj', 'patronite', 'darowizna', 'pomoc', 'modlitwa'] },
+  { label: '🧡 wspieramTO', url: '/wspieraj', tags: ['wspieraj', 'patronite', 'darowizna', 'pomoc', 'modlitwa'] },
   { label: '🔍 Wyszukiwarka CC', url: '/wyszukiwarka', tags: ['szukaj', 'wyszukiwarka', 'wszystko'] }
 ];
 

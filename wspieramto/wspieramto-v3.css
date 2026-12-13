@@ -44,7 +44,7 @@ a { color: inherit; }
   flex: 0 0 auto; display: inline-flex; align-items: center; gap: 7px;
   background: rgba(255, 122, 0, 0.16); border: 1px solid rgba(255, 122, 0, 0.45);
   color: #ffb870; padding: 3px 10px; border-radius: 999px;
-  font-size: 11px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase;
+  font-size: 11px; font-weight: 800; letter-spacing: .06em; text-transform: none;
 }
 .tick__badge i { width: 7px; height: 7px; border-radius: 50%; background: var(--orange); animation: pulseDot 2s ease-in-out infinite; }
 .tick__track { flex: 1; min-width: 0; overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); }
@@ -67,7 +67,7 @@ a { color: inherit; }
 .brand img { border-radius: 10px; }
 .brand span { display: flex; flex-direction: column; line-height: 1.15; }
 .brand b { font-size: 15px; font-weight: 800; color: #fff; white-space: nowrap; }
-.brand small { font-size: 11px; color: var(--gold-light); letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; }
+.brand small { font-size: 11px; color: var(--gold-light); letter-spacing: .04em; text-transform: none; white-space: nowrap; }
 
 .menu { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: 2px; }
 .menu a {
@@ -148,7 +148,7 @@ a { color: inherit; }
   display: inline-flex; align-items: center; gap: 9px;
   padding: 6px 14px; border-radius: 999px;
   background: rgba(196, 163, 90, 0.14); border: 1px solid rgba(196, 163, 90, 0.42);
-  color: var(--gold-light); font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase;
+  color: var(--gold-light); font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: none;
   margin-bottom: 18px;
 }
 .pulse-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--orange); box-shadow: 0 0 10px var(--orange); animation: pulseDot 2s ease-in-out infinite; }

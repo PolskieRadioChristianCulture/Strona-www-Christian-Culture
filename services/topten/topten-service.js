@@ -410,11 +410,11 @@ async function vote(db, request, user, trackId, action, nowMs) {
   }
   if (changes === 1) return { accepted: true, replay: false };
 
-  if (action === 'like') throw new ApiError(429, 'like_used_today', 'LubięTO dla tego utworu dostępne jutro.');
+  if (action === 'like') throw new ApiError(429, 'like_used_today', 'lubięTO dla tego utworu dostępne jutro.');
   const st = (await myState(db, user.uid, nowMs)).tracks[trackId] || {};
-  if ((st.boostsToday || 0) >= BOOSTS_PER_DAY) throw new ApiError(429, 'boost_limit', 'Wykorzystano 7/7 PodbijTO dla tego utworu dziś.');
+  if ((st.boostsToday || 0) >= BOOSTS_PER_DAY) throw new ApiError(429, 'boost_limit', 'Wykorzystano 7/7 podbijTO dla tego utworu dziś.');
   const mins = st.nextBoostAt ? Math.max(1, Math.ceil((st.nextBoostAt - nowMs) / 60000)) : 60;
-  throw new ApiError(429, 'boost_cooldown', `PodbijTO ponownie za ${mins} min.`);
+  throw new ApiError(429, 'boost_cooldown', `podbijTO ponownie za ${mins} min.`);
 }
 
 // ─── Alerty nietypowych głosów (§9, §22): sygnał dla redakcji, bez automatycznych blokad ───
@@ -684,7 +684,7 @@ export async function evaluateFollowAlerts(db, env, nowMs, fetchImpl = fetch) {
       const diff = f.last_rank - t.rank;
       if (t.rank <= 10 && f.last_rank > 10) msg = `„${t.title}” wchodzi do TOP 10 (miejsce ${t.rank}).`;
       else if (diff >= NOTIFY_RANK_STEP) msg = `„${t.title}” awansuje o ${diff} m. — teraz ${t.rank}.`;
-      else if (diff <= -NOTIFY_RANK_STEP) msg = `„${t.title}” spada o ${-diff} m. — teraz ${t.rank}. Wesprzyj głosem LubięTO.`;
+      else if (diff <= -NOTIFY_RANK_STEP) msg = `„${t.title}” spada o ${-diff} m. — teraz ${t.rank}. Wesprzyj głosem lubięTO.`;
       else continue; // drobne ruchy nie aktualizują punktu odniesienia
     }
     await db.prepare('UPDATE topten_follows SET last_rank = ? WHERE user_id = ? AND track_id = ?').bind(t.rank, f.user_id, f.track_id).run();
@@ -707,7 +707,7 @@ const escHtml = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;',
 export function shareText(track) {
   const place = track.rank ? `jest na ${track.rank}. miejscu notowania` : 'jest w notowaniu';
   return `🎵 „${track.title}” — ${track.artist} ${place} topTEN Polskiego Radia Christian Culture! `
-    + '🧡 Zagłosuj LubięTO (raz dziennie) i podbij utwór 🚀 — każdy głos się liczy.';
+    + '🧡 Zagłosuj lubięTO (raz dziennie) i podbij utwór 🚀 — każdy głos się liczy.';
 }
 
 async function shareImage(youtubeIdValue, fetchImpl) {
@@ -738,7 +738,7 @@ export async function handleTopTenSharePage(request, env, { fetchImpl = fetch, n
   const shareUrl = `https://polskieradio.cc/topTEN/utwor/${t.id}`;
   const target = `/topTEN/#${t.id}`;
   const title = `„${t.title}” — ${t.artist} | topTEN Christian Culture`;
-  const desc = `${rank ? `Miejsce ${rank} w notowaniu. ` : ''}Posłuchaj, zagłosuj LubięTO i podbij utwór. Masz ulubionego artystę? Zgłoś go do topTEN!`;
+  const desc = `${rank ? `Miejsce ${rank} w notowaniu. ` : ''}Posłuchaj, zagłosuj lubięTO i podbij utwór. Masz ulubionego artystę? Zgłoś go do topTEN!`;
   return html(`<!doctype html>
 <html lang="pl">
 <head>
@@ -860,8 +860,8 @@ export function renderTopTenSeo(html, data) {
   const updated = new Date(data.updatedAt).toLocaleString('pl-PL', { timeZone: 'Europe/Warsaw', dateStyle: 'long', timeStyle: 'short' });
   const leaders = top.slice(0, 3).map(t => `${t.rank}. „${t.title}” — ${t.artist}`).join('; ');
   const description = top.length
-    ? `Aktualne notowanie topTEN (${week}): ${leaders}. Głosuj LubięTO i PodbijTO, zgłaszaj ulubionych artystów chrześcijańskich.`
-    : `Notowanie topTEN Polskiego Radia Christian Culture (${week}). Głosuj LubięTO i PodbijTO, zgłaszaj ulubionych artystów chrześcijańskich.`;
+    ? `Aktualne notowanie topTEN (${week}): ${leaders}. Głosuj lubięTO i podbijTO, zgłaszaj ulubionych artystów chrześcijańskich.`
+    : `Notowanie topTEN Polskiego Radia Christian Culture (${week}). Głosuj lubięTO i podbijTO, zgłaszaj ulubionych artystów chrześcijańskich.`;
 
   const jsonLd = {
     '@context': 'https://schema.org',

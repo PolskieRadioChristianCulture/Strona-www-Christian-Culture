@@ -341,7 +341,7 @@ const gatewayPillars = [
       { title: 'Centrum Aplikacji CC', desc: 'Android, Windows i narzędzia WWW', url: '/aplikacje', badge: 'Aplikacje' },
       { title: 'Mapa Ekosystemu CC', desc: 'Pełny przegląd projektów i nowości', url: '/mapa', badge: 'Mapa' },
       { title: 'Biblioteka & Książki', desc: 'E-booki i publikacje Cezarego Rogowskiego', url: '/biblioteka', badge: 'Książki' },
-      { title: 'WspieramTO — Nowe Studio 4K', desc: 'Wspieraj darmowe media bez reklam', url: '/wspieramto', badge: 'Misja' }
+      { title: 'wspieramTO — Nowe Studio 4K', desc: 'Wspieraj darmowe media bez reklam', url: '/wspieramto', badge: 'Misja' }
     ]
   }
 ];

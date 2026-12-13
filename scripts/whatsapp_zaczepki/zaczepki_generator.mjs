@@ -12,10 +12,10 @@ import { executeWithGeminiFallback, getActiveGeminiKey } from '../live_content_v
 
 const SUPPORT_CTA_VARIANTS = [
   "🎙️ Trwa produkcja słuchowiska Biblia Audio CC od Księgi Rodzaju! Posłuchaj pierwszych rozdziałów lub zostań patronem tego nagrania: https://polskieradio.cc/biblia-audio",
-  "🤍 Tworzysz z nami wolne, niezależne Boże media i Biblię Audio? Dołącz do akcji „Wspieram To”: https://polskieradio.cc/wspieraj",
+  "🤍 Tworzysz z nami wolne, niezależne Boże media i Biblię Audio? Dołącz do akcji „wspieramTO”: https://polskieradio.cc/wspieraj",
   "🕊️ Jeśli to dzieło jest dla Ciebie błogosławieństwem, wesprzyj naszą misję jednym kliknięciem: https://polskieradio.cc/wspieraj",
   "✨ Nagrywamy Słowo Boże z dźwiękiem 3D i muzyką filmową. Posłuchaj Księgi Rodzaju i zostań jej patronem: https://polskieradio.cc/biblia-audio",
-  "🌿 Wolne Boże radio, rzetelna publicystyka CCN i Biblia Audio bez reklam. Wspieram To: https://polskieradio.cc/wspieraj",
+  "🌿 Wolne Boże radio, rzetelna publicystyka CCN i Biblia Audio bez reklam. wspieramTO: https://polskieradio.cc/wspieraj",
   "🙌 Dziękujemy, że jesteś z nami! Każde wsparcie to kolejny rozdział Pisma Świętego nagrany w najwyższej jakości: https://polskieradio.cc/biblia-audio"
 ];
 

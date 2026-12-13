@@ -159,7 +159,7 @@
       icon: 'fa-solid fa-church',
       badge: 'PRO · KOŚCIÓŁ',
       benefits: [
-        'USŁUGI W WERSJI PRO powiązane wyłącznie ze WspieramTO (bez odrębnych opłat)',
+        'USŁUGI W WERSJI PRO powiązane wyłącznie ze wspieramTO (bez odrębnych opłat)',
         'Synchronizacja planu nabożeństwa na żywo z rolami RBAC i eksportem wydarzeń .ics',
         'Prywatne intencje modlitewne (aiAllowed: false) i dwustopniowo zatwierdzane cele darów'
       ]
@@ -711,7 +711,7 @@
     appendWalletLog({
       action: 'patron_activated',
       method: data.supportMethod,
-      note: options.donorRef ? ('Ref: ' + String(options.donorRef).slice(0, 64)) : 'Aktywacja statusu Patrona CC (WspieramTO)'
+      note: options.donorRef ? ('Ref: ' + String(options.donorRef).slice(0, 64)) : 'Aktywacja statusu Patrona CC (wspieramTO)'
     });
     notifyListeners();
     return getStatus();
@@ -811,13 +811,13 @@
       el.title = 'Pełna wersja PRO Właściciela Ekosystemu Christian Culture';
     } else if (st.tier === 'patron') {
       el.textContent = 'PRO · PATRON';
-      el.title = 'Wersja PRO aktywna dzięki mecenatowi w systemie WspieramTO';
+      el.title = 'Wersja PRO aktywna dzięki mecenatowi w systemie wspieramTO';
     } else if (st.tier === 'trial') {
       el.textContent = 'PRO · ' + st.daysLeft + 'd';
       el.title = 'Wersja PRO aktywna przez jeszcze ' + st.daysLeft + ' dni (7 dni na start bez opłat)';
     } else {
       el.textContent = 'PRO';
-      el.title = 'Kliknij, aby odblokować pełną wersję PRO dla Patronów WspieramTO';
+      el.title = 'Kliknij, aby odblokować pełną wersję PRO dla Patronów wspieramTO';
     }
   }
 

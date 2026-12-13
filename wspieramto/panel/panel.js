@@ -17,48 +17,48 @@
   var DICT = {
     pl: {
       skip: 'Przejdź do treści',
-      tickBadge: 'WspieramTO PRO',
-      brandSub: 'WspieramTO · Panel Użytkownika',
-      navHome: 'WspieramTO',
+      tickBadge: 'wspieramTO PRO',
+      brandSub: 'wspieramTO · Panel Użytkownika',
+      navHome: 'wspieramTO',
       navWallet: 'Portfel PRO',
       navServices: 'Moje Usługi PRO',
       navPatronage: 'Mecenat',
       navCenter: 'Moje Centrum',
       navCta: 'Wesprzyj teraz',
-      heroBadge: 'WspieramTO · Panel Użytkownika PRO',
+      heroBadge: 'wspieramTO · Panel Użytkownika PRO',
       h1a: 'Twoje centrum',
       h1b: 'usług PRO',
-      heroLead: 'Wszystkie usługi PRO ekosystemu Christian Culture działają w oparciu o jeden centralny portfel uprawnień WspieramTO — bez odrębnych abonamentów i bez paywalli w aplikacjach.',
+      heroLead: 'Wszystkie usługi PRO ekosystemu Christian Culture działają w oparciu o jeden centralny portfel uprawnień wspieramTO — bez odrębnych abonamentów i bez paywalli w aplikacjach.',
       heroCtaLogin: 'Zaloguj z Google (LUMINA)',
       heroCtaManage: 'Zarządzaj usługami PRO ↓',
-      heroCtaBack: 'Poznaj WspieramTO →',
+      heroCtaBack: 'Poznaj wspieramTO →',
       trust1: '1 portfel uprawnień dla wszystkich aplikacji',
       trust2: 'Zero odrębnych subskrypcji',
       trust3: 'Natychmiastowa spójność CCProManager.SERVICES',
-      walletLiveLabel: 'PORTFEL WSPIERAMTO',
+      walletLiveLabel: 'PORTFEL wspieramTO',
       walletServicesLabel: 'usług PRO w jednym rejestrze',
       walletQuickList: 'Lista usług PRO ↓',
       walletQuickSupport: 'Wesprzyj 1-Click ↗',
       gateEyebrow: 'Strefa Zalogowanego Użytkownika LUMINA & CC',
-      gateTitle: 'Zaloguj się, aby otworzyć swój Panel Użytkownika WspieramTO',
-      gateLead: 'Po zalogowaniu jednym kliknięciem przez Google uzyskasz natychmiastowy dostęp do swojego portfela uprawnień PRO, zarządzania statusem Patrona WspieramTO oraz pełnej listy wszystkich zintegrowanych narzędzi i wtyczek Christian Culture.',
+      gateTitle: 'Zaloguj się, aby otworzyć swój Panel Użytkownika wspieramTO',
+      gateLead: 'Po zalogowaniu jednym kliknięciem przez Google uzyskasz natychmiastowy dostęp do swojego portfela uprawnień PRO, zarządzania statusem Patrona wspieramTO oraz pełnej listy wszystkich zintegrowanych narzędzi i wtyczek Christian Culture.',
       gatePerk1: 'Podgląd aktywnego statusu PRO (Patron CC / 7-dniowy start / Właściciel)',
       gatePerk2: 'Wszystkie moduły zarejestrowane w CCProManager.SERVICES w jednym miejscu',
-      gatePerk3: 'Synchronizacja mecenatu WspieramTO bez oddzielnych płatności w aplikacjach',
+      gatePerk3: 'Synchronizacja mecenatu wspieramTO bez oddzielnych płatności w aplikacjach',
       gateLoginBtn: 'Zaloguj się przez Google (LUMINA)',
-      gateBackBtn: 'Wróć do WspieramTO',
-      walletEyebrow: 'Centralny Portfel Uprawnień WspieramTO',
+      gateBackBtn: 'Wróć do wspieramTO',
+      walletEyebrow: 'Centralny Portfel Uprawnień wspieramTO',
       walletTitle: 'Twój profil i status PRO w ekosystemie',
       openLuminaProfile: 'Mój profil LUMINA →',
       openMyCenter: 'Moje Centrum →',
       statusLabel: 'BIEŻĄCY STATUS PORTFELA',
       accessLevelLabel: 'Poziom dostępu PRO',
-      btnOpenSupport: 'Wesprzyj w WspieramTO (1-Click)',
+      btnOpenSupport: 'Wesprzyj w wspieramTO (1-Click)',
       btnSeeStudio: 'Cel: Nowe Studio 4K →',
       patEyebrow: 'Jeden mecenat zamiast dziesięciu abonamentów',
-      patTitle: 'Zarządzanie mecenatem WspieramTO',
+      patTitle: 'Zarządzanie mecenatem wspieramTO',
       patLead: 'Nie prowadzimy oddzielnych płatności w aplikacjach. Wybierz preferowany kanał wsparcia i zsynchronizuj swój status Patrona CC w portfelu.',
-      channelsTitle: 'Bezpośrednie kanały WspieramTO',
+      channelsTitle: 'Bezpośrednie kanały wspieramTO',
       channelsLead: 'Każda wpłata bezpośrednio utrzymuje 37 kanałów Radia/TV 24/7, Biblię Audio i rozwój narzędzi:',
       syncTitle: 'Synchronizacja statusu Patrona CC',
       syncLead: 'Wspierasz już misję CC przez Zrzutka.pl, Patronite, Revolut lub przelew bankowy? Potwierdź status w swoim portfelu:',
@@ -71,54 +71,54 @@
       filterAi: 'AI & Biblia',
       filterMedia: 'Media & Społeczność',
       logEyebrow: 'Przejrzysta historia w Twojej przeglądarce',
-      logTitle: 'Dziennik Portfela WspieramTO',
+      logTitle: 'Dziennik Portfela wspieramTO',
       btnClearLog: 'Wyczyść historię lokalną',
       promoHead: '★ Polecamy w ekosystemie Christian Culture'
     },
     en: {
       skip: 'Skip to content',
-      tickBadge: 'WspieramTO PRO',
-      brandSub: 'WspieramTO · User Panel',
-      navHome: 'WspieramTO',
+      tickBadge: 'wspieramTO PRO',
+      brandSub: 'wspieramTO · User Panel',
+      navHome: 'wspieramTO',
       navWallet: 'PRO Wallet',
       navServices: 'My PRO Services',
       navPatronage: 'Patronage',
       navCenter: 'My Center',
       navCta: 'Support Now',
-      heroBadge: 'WspieramTO · User PRO Panel',
+      heroBadge: 'wspieramTO · User PRO Panel',
       h1a: 'Your central',
       h1b: 'PRO hub',
-      heroLead: 'Every PRO service in the Christian Culture ecosystem runs on one central WspieramTO entitlement wallet — no separate subscriptions and no in-app paywalls.',
+      heroLead: 'Every PRO service in the Christian Culture ecosystem runs on one central wspieramTO entitlement wallet — no separate subscriptions and no in-app paywalls.',
       heroCtaLogin: 'Sign in with Google (LUMINA)',
       heroCtaManage: 'Manage PRO Services ↓',
-      heroCtaBack: 'Explore WspieramTO →',
+      heroCtaBack: 'Explore wspieramTO →',
       trust1: '1 entitlement wallet across all apps',
       trust2: 'Zero separate subscriptions',
       trust3: 'Instant CCProManager.SERVICES consistency',
-      walletLiveLabel: 'WSPIERAMTO WALLET',
+      walletLiveLabel: 'wspieramTO WALLET',
       walletServicesLabel: 'PRO services in one registry',
       walletQuickList: 'PRO services list ↓',
       walletQuickSupport: '1-Click Support ↗',
       gateEyebrow: 'Signed-in LUMINA & CC User Area',
-      gateTitle: 'Sign in to open your WspieramTO User Panel',
+      gateTitle: 'Sign in to open your wspieramTO User Panel',
       gateLead: 'One-click Google sign-in unlocks your central PRO wallet overview, Patron status management, and all registered Christian Culture PRO modules and plugins.',
       gatePerk1: 'Live PRO status overview (CC Patron / 7-day Trial / Owner)',
       gatePerk2: 'Every module registered in CCProManager.SERVICES in one place',
-      gatePerk3: 'Single WspieramTO patronage without separate app payments',
+      gatePerk3: 'Single wspieramTO patronage without separate app payments',
       gateLoginBtn: 'Sign in with Google (LUMINA)',
-      gateBackBtn: 'Back to WspieramTO',
-      walletEyebrow: 'Central WspieramTO Entitlement Wallet',
+      gateBackBtn: 'Back to wspieramTO',
+      walletEyebrow: 'Central wspieramTO Entitlement Wallet',
       walletTitle: 'Your profile & ecosystem PRO status',
       openLuminaProfile: 'My LUMINA Profile →',
       openMyCenter: 'My Center →',
       statusLabel: 'CURRENT WALLET STATUS',
       accessLevelLabel: 'PRO access level',
-      btnOpenSupport: 'Support via WspieramTO (1-Click)',
+      btnOpenSupport: 'Support via wspieramTO (1-Click)',
       btnSeeStudio: 'Goal: New 4K Studio →',
       patEyebrow: 'One patronage instead of ten subscriptions',
-      patTitle: 'Manage WspieramTO Patronage',
+      patTitle: 'Manage wspieramTO Patronage',
       patLead: 'No individual app checkouts. Choose your support channel and sync your CC Patron status in your central wallet.',
-      channelsTitle: 'Direct WspieramTO Channels',
+      channelsTitle: 'Direct wspieramTO Channels',
       channelsLead: 'Every gift directly sustains 37 ad-free 24/7 Radio & TV channels, Audio Bible and mission tools:',
       syncTitle: 'Sync CC Patron Status',
       syncLead: 'Already supporting via Zrzutka, Patronite, Revolut or bank transfer? Confirm your Patron status in your wallet:',
@@ -131,7 +131,7 @@
       filterAi: 'AI & Bible',
       filterMedia: 'Media & Community',
       logEyebrow: 'Transparent history stored locally in your browser',
-      logTitle: 'WspieramTO Wallet Log',
+      logTitle: 'wspieramTO Wallet Log',
       btnClearLog: 'Clear local history',
       promoHead: '★ Featured in Christian Culture'
     }
@@ -236,7 +236,7 @@
     if (!window.CCEco) return;
     var en = state.lang === 'en';
     var items = [
-      { id: 'panel-wsp', b: 'WSPIERAMTO PRO', t: en ? 'One patronage unlocks every PRO module across Christian Culture' : 'Jeden mecenat WspieramTO odblokowuje wszystkie usługi PRO Christian Culture', href: '/wspieramto', cc: true },
+      { id: 'panel-wsp', b: 'wspieramTO PRO', t: en ? 'One patronage unlocks every PRO module across Christian Culture' : 'Jeden mecenat wspieramTO odblokowuje wszystkie usługi PRO Christian Culture', href: '/wspieramto', cc: true },
       { id: 'panel-zrz', b: 'ZRZUTKA.PL', t: '<strong>zrzutka.pl/z/ChristianCulture</strong> (BLIK / Karta)', href: 'https://zrzutka.pl/z/ChristianCulture', cc: true },
       { id: 'panel-mc', b: 'MOJE CENTRUM', t: en ? 'Your favorites, history and PRO cards in /moje-centrum' : 'Ulubione, historia i karty PRO w /moje-centrum', href: '/moje-centrum' }
     ];
@@ -267,7 +267,7 @@
 
       var statusText = st.active
         ? (en ? 'Unlocked in wallet' : 'Odblokowane w portfelu')
-        : (en ? 'Requires WspieramTO' : 'Wymaga WspieramTO');
+        : (en ? 'Requires wspieramTO' : 'Wymaga wspieramTO');
 
       return (
         '<article class="svc-card magic-card ' + (st.active ? 'is-unlocked' : '') + '">' +
@@ -343,17 +343,17 @@
         if (st.tier === 'owner') {
           heroStatusSummary.textContent = en ? 'Owner session active — all PRO modules unlocked.' : 'Sesja Właściciela aktywna — pełny dostęp do wszystkich usług PRO.';
         } else if (st.tier === 'patron') {
-          heroStatusSummary.textContent = en ? 'Active WspieramTO Patron — all PRO modules unlocked.' : 'Aktywny Mecenat WspieramTO — wszystkie usługi PRO są odblokowane.';
+          heroStatusSummary.textContent = en ? 'Active wspieramTO Patron — all PRO modules unlocked.' : 'Aktywny Mecenat wspieramTO — wszystkie usługi PRO są odblokowane.';
         } else if (st.tier === 'trial') {
           heroStatusSummary.textContent = en ? ('7-day PRO start: ' + st.daysLeft + ' days left.') : ('Darmowy start PRO: pozostało ' + st.daysLeft + ' z 7 dni.');
         } else {
-          heroStatusSummary.textContent = en ? 'Basic tier — support via WspieramTO to unlock PRO.' : 'Wersja podstawowa — wsparcie w WspieramTO odblokowuje PRO.';
+          heroStatusSummary.textContent = en ? 'Basic tier — support via wspieramTO to unlock PRO.' : 'Wersja podstawowa — wsparcie w wspieramTO odblokowuje PRO.';
         }
       }
     } else {
       if (heroActionText) heroActionText.textContent = DICT[state.lang].heroCtaLogin;
       if (heroStatusSummary) {
-        heroStatusSummary.textContent = en ? 'Sign in with Google (LUMINA) to open your personal WspieramTO wallet.' : 'Zaloguj się przez Google (LUMINA), aby otworzyć swój osobisty portfel WspieramTO.';
+        heroStatusSummary.textContent = en ? 'Sign in with Google (LUMINA) to open your personal wspieramTO wallet.' : 'Zaloguj się przez Google (LUMINA), aby otworzyć swój osobisty portfel wspieramTO.';
       }
     }
 
@@ -409,14 +409,14 @@
         statusTitleEl.textContent = en ? 'Ecosystem Owner Full PRO Access' : 'Pełny Dostęp Właściciela Ekosystemu Christian Culture';
         statusDescEl.textContent = en ? 'Every registered PRO module in CCProManager.SERVICES is active.' : 'Wszystkie usługi w centralnym rejestrze CCProManager.SERVICES są aktywne.';
       } else if (st.tier === 'patron') {
-        statusTitleEl.textContent = en ? 'Active WspieramTO Patron (CC Patron)' : 'Aktywny Mecenat WspieramTO (Status Patrona CC)';
+        statusTitleEl.textContent = en ? 'Active wspieramTO Patron (CC Patron)' : 'Aktywny Mecenat wspieramTO (Status Patrona CC)';
         statusDescEl.textContent = en ? 'Thank you for sustaining ad-free Gospel media. Every PRO module is unlocked.' : 'Dziękujemy! Twój mecenat utrzymuje wolne media Boże 24/7 i odblokowuje wszystkie ' + totalServices + ' usług PRO.';
       } else if (st.tier === 'trial') {
         statusTitleEl.textContent = en ? ('Free PRO Start: ' + st.daysLeft + ' / 7 days left') : ('Darmowy Start PRO: pozostało ' + st.daysLeft + ' z 7 dni');
-        statusDescEl.textContent = en ? 'Explore every PRO feature freely. Confirm your WspieramTO patronage anytime.' : 'Korzystasz z pełnych możliwości PRO na start. W dowolnym momencie możesz potwierdzić mecenat WspieramTO.';
+        statusDescEl.textContent = en ? 'Explore every PRO feature freely. Confirm your wspieramTO patronage anytime.' : 'Korzystasz z pełnych możliwości PRO na start. W dowolnym momencie możesz potwierdzić mecenat wspieramTO.';
       } else {
-        statusTitleEl.textContent = en ? 'Basic Tier (Support in WspieramTO unlocks PRO)' : 'Wersja Podstawowa (Wsparcie w WspieramTO odblokowuje pełnię PRO)';
-        statusDescEl.textContent = en ? 'There are zero separate app payments — one WspieramTO gift unlocks everything.' : 'Nie prowadzimy oddzielnych płatności w aplikacjach. Jedno wsparcie w WspieramTO odblokowuje cały pakiet PRO.';
+        statusTitleEl.textContent = en ? 'Basic Tier (Support in wspieramTO unlocks PRO)' : 'Wersja Podstawowa (Wsparcie w wspieramTO odblokowuje pełnię PRO)';
+        statusDescEl.textContent = en ? 'There are zero separate app payments — one wspieramTO gift unlocks everything.' : 'Nie prowadzimy oddzielnych płatności w aplikacjach. Jedno wsparcie w wspieramTO odblokowuje cały pakiet PRO.';
       }
     }
 

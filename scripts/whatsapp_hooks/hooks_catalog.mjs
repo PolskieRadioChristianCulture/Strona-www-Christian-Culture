@@ -21,7 +21,7 @@ export const HOOKS_BY_CATEGORY = {
       lead: 'Dzieci nie pamiętają rzeczy, które im kupiliśmy — pamiętają naszą obecność, spokój i modlitwę, gdy przychodzą burze.',
       verse: '„Wychowuj dziecko w drodze, którą ma iść, a gdy się zestarzeje, nie odstąpi od niej.” — Księga Przysłów 22:6 (UBG)',
       cta: '👉 Posłuchajcie wspólnie wieczornego słuchowiska Biblia Audio z najmłodszymi: https://polskieradio.cc/player',
-      supportPlea: '❤️ P.S. Działamy dzięki dobrowolnym sercom Darczyńców. Dołącz do akcji „Wspieram To”: https://polskieradio.cc/wspieraj'
+      supportPlea: '❤️ P.S. Działamy dzięki dobrowolnym sercom Darczyńców. Dołącz do akcji „wspieramTO”: https://polskieradio.cc/wspieraj'
     }
   ],
 
@@ -40,7 +40,7 @@ export const HOOKS_BY_CATEGORY = {
       lead: 'Boży odpoczynek nie jest lenistwem — jest aktem wiary, że świat nie zawali się, gdy oddasz stery swojemu Ojcu.',
       verse: '„Przyjdźcie do mnie wszyscy, którzy jesteście spracowani i obciążeni, a ja wam dam odpoczynek.” — Ewangelia Mateusza 11:28 (UBG)',
       cta: '👉 Włącz kojący strumień muzyki uwielbienia i pokoju w radiu CC: https://polskieradio.cc/player',
-      supportPlea: '❤️ P.S. Tworzymy przestrzeń wytchnienia dostępną 24/7 dla każdego. Wspieram To: https://polskieradio.cc/wspieraj'
+      supportPlea: '❤️ P.S. Tworzymy przestrzeń wytchnienia dostępną 24/7 dla każdego. wspieramTO: https://polskieradio.cc/wspieraj'
     }
   ],
 
@@ -59,7 +59,7 @@ export const HOOKS_BY_CATEGORY = {
       lead: 'Gdy Bóg jest Wspólnikiem w Twojej pracy, lęk o jutro ustępuje miejsca pewności Jego opatrzności.',
       verse: '„Powierz PANU swoje dzieła, a twoje zamysły będą utwierdzone.” — Księga Przysłów 16:3 (UBG)',
       cta: '👉 Odkryj 5 biblijnych zasad uciszania lęku o przyszłość: https://polskieradio.cc/news/gdy-lek-o-jutro-odbiera-ci-pokoj-5-zasad-cezary-rogowski',
-      supportPlea: '❤️ P.S. Rozwijamy narzędzia edukacyjne i aplikacje za 0 zł dzięki darowiznom. Wspieram To: https://polskieradio.cc/wspieraj'
+      supportPlea: '❤️ P.S. Rozwijamy narzędzia edukacyjne i aplikacje za 0 zł dzięki darowiznom. wspieramTO: https://polskieradio.cc/wspieraj'
     }
   ],
 
@@ -78,7 +78,7 @@ export const HOOKS_BY_CATEGORY = {
       lead: 'Dzielenie się świadectwem rozpala wiarę u tych, którzy właśnie przechodzą przez ciemną dolinę.',
       verse: '„Wołaj do mnie, a odpowiem ci i oznajmię ci rzeczy wielkie i niedostępne, o których nie wiesz.” — Księga Jeremiasza 33:3 (UBG)',
       cta: '👉 Posłuchaj świadectw i rozważania na dziś w aplikacji: https://polskieradio.cc/player',
-      supportPlea: '❤️ P.S. Każdy Twój gest ma znaczenie dla zasięgu Ewangelii. Dołącz do akcji „Wspieram To”: https://polskieradio.cc/wspieraj'
+      supportPlea: '❤️ P.S. Każdy Twój gest ma znaczenie dla zasięgu Ewangelii. Dołącz do akcji „wspieramTO”: https://polskieradio.cc/wspieraj'
     }
   ],
 
@@ -160,7 +160,7 @@ export const HOOKS_BY_CATEGORY = {
       lead: 'W świecie pełnym niepewności i hałasu jedno pozostaje niezmienne — Boża łaska odnawia się dla Ciebie każdego poranka.',
       verse: '„Nie ustały łaski PANA, nie wyczerpało się jego miłosierdzie. Odnawia się każdego poranka, wielka jest twoja wierność.” — Lamentacje Jeremiasza 3:22-23 (UBG)',
       cta: '👉 Sprawdź tętniącą życiem wyszukiwarkę całego ekosystemu Christian Culture: https://polskieradio.cc/wyszukiwarka',
-      supportPlea: '❤️ P.S. Jeśli cenisz wolne chrześcijańskie media tworzone z serca — dołącz do akcji „Wspieram To”: https://polskieradio.cc/wspieraj'
+      supportPlea: '❤️ P.S. Jeśli cenisz wolne chrześcijańskie media tworzone z serca — dołącz do akcji „wspieramTO”: https://polskieradio.cc/wspieraj'
     },
     {
       id: 'ogolne-02',
@@ -168,7 +168,7 @@ export const HOOKS_BY_CATEGORY = {
       lead: 'Czasem jedno ciepłe słowo, werset przesłany przyjacielowi lub chwila modlitwy może uratować czyjąś nadzieję.',
       verse: '„A baczmy jedni na drugich, abyśmy się pobudzali do miłości i dobrych uczynków.” — Hebrajczyków 10:24 (UBG)',
       cta: '👉 Odkrywaj nowe artykuły i analizy redakcji na portalu CCN News: https://polskieradio.cc/news',
-      supportPlea: '❤️ P.S. Działamy dzięki wsparciu ludzi takich jak Ty. Wspieram To: https://polskieradio.cc/wspieraj'
+      supportPlea: '❤️ P.S. Działamy dzięki wsparciu ludzi takich jak Ty. wspieramTO: https://polskieradio.cc/wspieraj'
     }
   ]
 };

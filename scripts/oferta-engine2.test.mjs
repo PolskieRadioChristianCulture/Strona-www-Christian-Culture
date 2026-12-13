@@ -30,7 +30,7 @@ test('Engine 2 preview satisfies CC FULL PREMIUM ecosystem shell, GA4, Favorites
   assert.match(html, /\/js\/cc-analytics\.js/);
   assert.match(html, /class="header-right\b/);
   assert.match(html, /\/js\/cc-favorites\.js/);
-  assert.match(html, /Wspieram to/);
+  assert.match(html, /wspieramTO/);
   assert.match(html, /data-cc-wspieramto="true"/);
   assert.match(html, /\/components\/cc-wspieramto-modal\.js/);
   assert.match(html, /id="tickRun"/);

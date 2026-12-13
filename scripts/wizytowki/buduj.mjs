@@ -41,7 +41,7 @@ const TICKER = [
   { id: 'katalog', b: 'Katalog', t: `<strong>${total} wizytówek</strong> twórców, artystów, kanałów i służb`, href: '/wizytówki' },
   { id: 'artysci', b: 'Nowość', t: `Artyści i zespoły: <strong>${artists.map((a) => esc(a.title)).join(' · ')}</strong>`, href: '/wizytówki#artysci' },
   { id: 'zglos', cc: true, b: 'Bezpłatnie', t: 'Zgłoś swoją wizytówkę — <strong>0 zł</strong>, grupa WhatsApp', href: '/wizytówka#zglos' },
-  { id: 'wspieraj', cc: true, b: 'Wspieram to', t: 'Pomóż nieść Ewangelię dalej — <strong>polskieradio.cc/wspieraj</strong>', href: '/wspieraj' },
+  { id: 'wspieraj', cc: true, b: 'wspieramTO', t: 'Pomóż nieść Ewangelię dalej — <strong>polskieradio.cc/wspieraj</strong>', href: '/wspieraj' },
   { id: 'ss', b: 'Kanał 24/7', t: 'Spiritual Sounds — Psalmy non-stop', href: '/SpiritualSounds/tv/' },
   { id: 'radio', b: 'Radio', t: 'Polskie Radio CC, Biblia Audio i Radio Global 24/7', href: '/player' },
   { id: 'lumina', b: 'LUMINA', t: 'Społeczność ludzi wiary', href: '/lumina' },
@@ -120,7 +120,7 @@ ${links.map(([h, t, hot]) => `      <li><a${hot ? ' class="is-hot"' : ''} href="
     </ul></nav>
     <!-- .header-right = miejsce na gwiazdkę „Ulubione” z js/cc-favorites.js -->
     <div class="header-right nav__actions">
-      <a class="support-btn" href="/wspieraj" data-track="nav-wspieram">${HEART}<span class="support-txt">Wspieram to</span></a>
+      <a class="support-btn" href="/wspieraj" data-track="nav-wspieram">${HEART}<span class="support-txt">wspieramTO</span></a>
     </div>
     <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
   </div>
@@ -183,7 +183,7 @@ function promoAndPatron() {
             <h2 class="h2" id="h-pat">Wizytówki są <em>za darmo</em> dzięki ludziom</h2>
             <p class="lead">Przygotowanie i utrzymanie każdej wizytówki kosztuje 0 zł — bo misję wspierają ludzie dobrej woli. Dołącz do nich.</p>
             <div class="cta">
-              <a class="btn btn--cc" href="/wspieraj" data-track="patron-wspieram">${HEART}Wspieram to</a>
+              <a class="btn btn--cc" href="/wspieraj" data-track="patron-wspieram">${HEART}wspieramTO</a>
               <a class="btn btn--ghost" href="https://patronite.pl/osobowoscplus" target="_blank" rel="noopener" data-track="patron-patronite">Zostań patronem</a>
               <button class="btn btn--ghost" type="button" data-share>Udostępnij</button>
             </div>
@@ -199,7 +199,7 @@ function footer() {
   return `<footer class="footer">
   <div class="wrap footer__grid">
     <div><h2>Wizytówki</h2><ul><li><a href="/wizytówki">Katalog wizytówek</a></li><li><a href="/wizytówka#zglos">Zgłoś wizytówkę</a></li><li><a href="${esc(DATA.whatsapp)}" target="_blank" rel="noopener">Grupa WhatsApp</a></li></ul></div>
-    <div><h2>Christian Culture</h2><ul><li><a href="/">Strona główna</a></li><li><a href="/master">Telewizja CC</a></li><li><a href="/Global/">Christian Culture Global</a></li><li><a href="/wspieraj">Wspieram to</a></li></ul></div>
+    <div><h2>Christian Culture</h2><ul><li><a href="/">Strona główna</a></li><li><a href="/master">Telewizja CC</a></li><li><a href="/Global/">Christian Culture Global</a></li><li><a href="/wspieraj">wspieramTO</a></li></ul></div>
     <p style="max-width:40ch;margin:0">Każda wizytówka powstaje na zgłoszenie i za zgodą jej właściciela. Razem możemy więcej — ku chwale Boga i dla dobra ludzi.</p>
   </div>
 </footer>

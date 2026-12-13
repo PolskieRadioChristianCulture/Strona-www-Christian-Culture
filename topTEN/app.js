@@ -289,7 +289,7 @@ function showWspieramTOInfo() {
         <h4 style="margin: 0 0 6px; font-size: 14px; color: #111;">Kluczowe filary wspieramTO:</h4>
         <ul style="margin: 0; padding-left: 18px; font-size: 13px; color: #444;">
           <li><strong>0% prowizji dla radia:</strong> 100% każdej przekazanej kwoty trafia bezpośrednio do twórcy.</li>
-          <li><strong>Uczciwy ranking:</strong> Wsparcie finansowe <u>nie daje punktów</u> na liście przebojów topTEN — ranking zależy wyłącznie od głosów słuchaczy (LubięTO / PodbijTO).</li>
+          <li><strong>Uczciwy ranking:</strong> Wsparcie finansowe <u>nie daje punktów</u> na liście przebojów topTEN — ranking zależy wyłącznie od głosów słuchaczy (lubięTO / podbijTO).</li>
           <li><strong>Sprawdzone metody:</strong> Metody wsparcia są weryfikowane przez redakcję przed publikacją na karcie utworu.</li>
         </ul>
       </div>
@@ -314,10 +314,10 @@ function voteButtons(track) {
   const boostMaxed = boosts >= 7;
   return `
     <button class="btn-action btn-lubieto" id="btnVoteLubieTO" type="button" ${my.likedToday || state.busy ? 'disabled' : ''}>
-      ${my.likedToday ? '✓ Polubiono dziś — LubięTO dostępne jutro' : '🧡 LubięTO (+777 pkt)'}
+      ${my.likedToday ? '✓ Polubiono dziś — lubięTO dostępne jutro' : '🧡 lubięTO (+777 pkt)'}
     </button>
     <button class="btn-action btn-podbijto" id="btnVotePodbijTO" type="button" ${boostMaxed || coolMin || state.busy ? 'disabled' : ''}>
-      ${boostMaxed ? 'Wykorzystano 7/7 PodbijTO dziś' : coolMin ? `⏳ PodbijTO ponownie za ${coolMin} min` : `🚀 PodbijTO (+77) [${7 - boosts} z 7]`}
+      ${boostMaxed ? 'Wykorzystano 7/7 podbijTO dziś' : coolMin ? `⏳ podbijTO ponownie za ${coolMin} min` : `🚀 podbijTO (+77) [${7 - boosts} z 7]`}
     </button>`;
 }
 
@@ -353,7 +353,7 @@ function openTrackModal(trackId, { keepFocus = false } = {}) {
       <div style="font-size: 13px; font-weight: 800; color: #111;">Oddaj swój głos w notowaniu:</div>
       <div class="vote-action-row">${voteButtons(track)}</div>
       <p class="vote-info-note">
-        <strong>Zasady:</strong> LubięTO jest dostępne 1x na dobę (+777 pkt). PodbijTO możesz wykonać do 7 razy na dobę w odstępach min. 60 minut (+77 pkt za podbicie). Limity liczy serwer według czasu polskiego.
+        <strong>Zasady:</strong> lubięTO jest dostępne 1x na dobę (+777 pkt). podbijTO możesz wykonać do 7 razy na dobę w odstępach min. 60 minut (+77 pkt za podbicie). Limity liczy serwer według czasu polskiego.
       </p>
       <hr style="border: 0; border-top: 1px solid #eee; margin: 4px 0;">
       <button class="btn-action btn-share" id="btnTrackShare" type="button">📤 Udostępnij — poproś znajomych o głos</button>
@@ -471,21 +471,21 @@ function shareContent(track, award = null) {
     const url = `${SITE}/topTEN/`;
     return {
       url, title: 'topTEN — notowanie muzyki chrześcijańskiej',
-      text: '🎶 Notowanie topTEN Polskiego Radia Christian Culture trwa! 🧡 Głosuj codziennie LubięTO, podbijaj ulubione utwory 🚀 i zgłaszaj swoich ulubionych artystów.',
+      text: '🎶 Notowanie topTEN Polskiego Radia Christian Culture trwa! 🧡 Głosuj codziennie lubięTO, podbijaj ulubione utwory 🚀 i zgłaszaj swoich ulubionych artystów.',
     };
   }
   if (award) {
     return {
       url: `${SITE}/topTEN/utwor/${track.id}`,
       title: `${award.label}: „${track.title}” — ${track.artist} | topTEN`,
-      text: `${award.label} w notowaniu topTEN Polskiego Radia Christian Culture (zamknięte ${fmtDate(award.closedAt)}): „${track.title}” — ${track.artist}, ${track.rank}. miejsce, ${fmtPoints(track.score)} pkt! 🎉 Posłuchaj i wspieraj głosami LubięTO i PodbijTO w nowym tygodniu 🧡`,
+      text: `${award.label} w notowaniu topTEN Polskiego Radia Christian Culture (zamknięte ${fmtDate(award.closedAt)}): „${track.title}” — ${track.artist}, ${track.rank}. miejsce, ${fmtPoints(track.score)} pkt! 🎉 Posłuchaj i wspieraj głosami lubięTO i podbijTO w nowym tygodniu 🧡`,
     };
   }
   const place = track.rank ? `jest na ${track.rank}. miejscu notowania` : 'jest w notowaniu';
   return {
     url: `${SITE}/topTEN/utwor/${track.id}`,
     title: `„${track.title}” — ${track.artist} | topTEN`,
-    text: `🎵 „${track.title}” — ${track.artist} ${place} topTEN Polskiego Radia Christian Culture! 🧡 Zagłosuj LubięTO (raz dziennie) i podbij utwór 🚀 — każdy głos się liczy.`,
+    text: `🎵 „${track.title}” — ${track.artist} ${place} topTEN Polskiego Radia Christian Culture! 🧡 Zagłosuj lubięTO (raz dziennie) i podbij utwór 🚀 — każdy głos się liczy.`,
   };
 }
 
@@ -632,7 +632,7 @@ async function buildShareCard(track, award = null) {
   ctx.fillStyle = '#111';
   ctx.font = font(900, 40);
   ctx.textAlign = 'center';
-  ctx.fillText('Zagłosuj LubięTO 🧡 i podbij 🚀', W / 2, boxY + 54);
+  ctx.fillText('Zagłosuj lubięTO 🧡 i podbij 🚀', W / 2, boxY + 54);
   ctx.font = font(700, 32);
   ctx.fillText('polskieradio.cc/topTEN', W / 2, boxY + 98);
   ctx.fillStyle = '#bdbdbd';
@@ -741,7 +741,7 @@ async function handleVote(trackId, action) {
     if (!res.replay) ccEvent('topten_vote', { vote_type: action, item_id: trackId, rank: findTrack(trackId)?.rank ?? 0 });
     const title = findTrack(trackId)?.title || '';
     showToast(action === 'like'
-      ? `🎉 Dziękujemy! +777 pkt LubięTO dla „${title}”. Udostępnij utwór i poproś znajomych o głos 📤`
+      ? `🎉 Dziękujemy! +777 pkt lubięTO dla „${title}”. Udostępnij utwór i poproś znajomych o głos 📤`
       : `🚀 Podbito „${title}” o +77 pkt (${res.me?.boostsToday ?? '?'}/7 dziś).`);
   } catch (e) {
     showToast(e.message);
@@ -813,7 +813,7 @@ function showAccountModal() {
   if (!state.user) {
     showModal('Logowanie do konta Christian Culture', `
       <div style="line-height: 1.6;">
-        <p>Zaloguj się kontem Google, aby głosować <strong>LubięTO</strong> i <strong>PodbijTO</strong> oraz obserwować utwory. To samo konto działa w całym ekosystemie Christian Culture (LUMINA).</p>
+        <p>Zaloguj się kontem Google, aby głosować <strong>lubięTO</strong> i <strong>podbijTO</strong> oraz obserwować utwory. To samo konto działa w całym ekosystemie Christian Culture (LUMINA).</p>
         <p style="font-size: 13px; color: #666;">Głosy liczy serwer — jedno konto to jeden słuchacz. Nie publikujemy, kto na co głosował.</p>
         <button class="primary-btn" type="button" data-login="true">Zaloguj przez Google →</button>
       </div>`);
@@ -933,11 +933,11 @@ document.addEventListener('DOMContentLoaded', () => {
         <div style="line-height: 1.6;">
           <h3>Jak liczone są punkty w notowaniach?</h3>
           <ul>
-            <li><strong>🧡 LubięTO (+777 pkt):</strong> jeden głos na utwór na dobę (czas polski) z jednego konta.</li>
-            <li><strong>🚀 PodbijTO (+77 pkt):</strong> do 7 razy na dobę na utwór, w odstępach minimum 60 minut.</li>
+            <li><strong>🧡 lubięTO (+777 pkt):</strong> jeden głos na utwór na dobę (czas polski) z jednego konta.</li>
+            <li><strong>🚀 podbijTO (+77 pkt):</strong> do 7 razy na dobę na utwór, w odstępach minimum 60 minut.</li>
             <li><strong>🤝 wspieramTO:</strong> bezpośrednie wsparcie artysty — bez wpływu na punkty.</li>
           </ul>
-          <p>Jeden słuchacz może dać utworowi najwyżej 1316 pkt dziennie (777 + 7 × 77). Przy remisie wyżej jest utwór z większą liczbą głosujących, potem z większą liczbą LubięTO, potem ten, który wcześniej osiągnął wynik.</p>
+          <p>Jeden słuchacz może dać utworowi najwyżej 1316 pkt dziennie (777 + 7 × 77). Przy remisie wyżej jest utwór z większą liczbą głosujących, potem z większą liczbą lubięTO, potem ten, który wcześniej osiągnął wynik.</p>
           <p>Tydzień notowania trwa od niedzieli 20:00 do następnej niedzieli 20:00 czasu polskiego. Głosy podejrzane o nadużycie mogą zostać wstrzymane przez redakcję.</p>
         </div>`);
     }
@@ -992,8 +992,8 @@ document.addEventListener('DOMContentLoaded', () => {
       <div style="line-height: 1.6;">
         <h3>Regulamin głosowania:</h3>
         <p>1. Głosować mogą zalogowani słuchacze (konto Google z potwierdzonym adresem e-mail). Tydzień notowania trwa od niedzieli 20:00 do następnej niedzieli 20:00.</p>
-        <p>2. Każdy słuchacz ma 1 głos <strong>LubięTO (+777 pkt)</strong> na dobę na dany utwór.</p>
-        <p>3. Dodatkowo przysługuje maksymalnie 7 akcji <strong>PodbijTO (+77 pkt)</strong> na dobę na utwór, z minimalnym odstępem 60 minut.</p>
+        <p>2. Każdy słuchacz ma 1 głos <strong>lubięTO (+777 pkt)</strong> na dobę na dany utwór.</p>
+        <p>3. Dodatkowo przysługuje maksymalnie 7 akcji <strong>podbijTO (+77 pkt)</strong> na dobę na utwór, z minimalnym odstępem 60 minut.</p>
         <p>4. Głosowanie jest w 100% bezpłatne. Limity sprawdza serwer; głosy podejrzane o nadużycie (boty, masowe konta) mogą zostać wstrzymane przez redakcję.</p>
         <p><a href="/topTEN/regulamin.html" style="color: #FF7A00; font-weight: 700;">Przeczytaj pełny regulamin notowań →</a></p>
       </div>`);

@@ -428,7 +428,7 @@ const T = {
     menuCatalog: 'Wszystkie (16)',
     menuInstall: 'Instalacja',
     menuPromo: 'Polecamy',
-    supportTxt: 'Wspieram to',
+    supportTxt: 'wspieramTO',
     menuBtn: 'Menu',
     chips: [
       { label: 'Android · Google Play & APK', cc: true },
@@ -536,7 +536,7 @@ const T = {
     patH2a: 'Wszystkie aplikacje za darmo',
     patH2b: 'dzięki ludziom',
     patLead: 'Nie wyświetlamy reklam i nie blokujemy Słowa Bożego płatnym abonamentem. Jeśli te narzędzia służą Twojemu sercu — wesprzyj ich rozwój.',
-    patCta: 'Wspieram to',
+    patCta: 'wspieramTO',
     patPatronite: 'Zostań patronem na Patronite',
     patShare: 'Udostępnij ten katalog',
     patShared: 'Link skopiowany do schowka',

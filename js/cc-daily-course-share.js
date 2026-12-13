@@ -271,7 +271,7 @@
       wBox.id = 'ccWspieramToCourseBox';
       wBox.className = 'cc-wa-channel';
       wBox.style.borderColor = 'rgba(196,163,90,0.45)';
-      wBox.setAttribute('aria-label', 'WspieramTO — Dom i Nowe Studio Christian Culture');
+      wBox.setAttribute('aria-label', 'wspieramTO — Dom i Nowe Studio Christian Culture');
       var psHtml = '';
       try {
         var todayPl = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Warsaw', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
@@ -282,10 +282,10 @@
             + '</p>';
         }
       } catch (_) {}
-      wBox.innerHTML = '<h2 style="color:#E2CC9A">WspieramTO — Budujemy Dom + Nowe Studio CC</h2>'
+      wBox.innerHTML = '<h2 style="color:#E2CC9A">wspieramTO — Budujemy Dom + Nowe Studio CC</h2>'
         + '<p>Wszystkie lekcje Akademii, Biblia Audio i Radio 24/7 są w 100% bezpłatne (ZERO COST). Pomóż nam utrzymać codzienną misję i wybudować Nowe Studio Radiowo-Telewizyjne Christian Culture.</p>'
         + '<div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:10px">'
-        + '<a href="/wspieramto" style="background:#FF7A00;color:#fff"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 21.35 10.55 20.03C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35Z"/></svg><span>WspieramTO — Dom + Studio CC →</span></a>'
+        + '<a href="/wspieramto" style="background:#FF7A00;color:#fff;text-transform:none"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 21.35 10.55 20.03C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35Z"/></svg><span>wspieramTO — Dom + Studio CC →</span></a>'
         + '<a href="/biblia-audio" style="background:#161b26;color:#E2CC9A;border:1px solid rgba(196,163,90,0.45)"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg><span>Słuchaj Biblii Audio →</span></a>'
         + '</div>'
         + psHtml;

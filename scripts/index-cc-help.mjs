@@ -480,7 +480,7 @@ ${JSON.stringify(schemaOrgJSON, null, 2)}
       <a href="#wolontariat">Zostań specjalistą</a>
     </nav>
     <div class="header-actions">
-      <a class="support" href="https://polskieradio.cc/wspieraj">Wspieram to</a>
+      <a class="support" href="https://polskieradio.cc/wspieraj">wspieramTO</a>
       <button class="menu-toggle" id="open-menu" type="button" aria-expanded="false" aria-controls="cc-mobile-edge-dialog" aria-label="Otwórz panel">+</button>
     </div>
   </div>

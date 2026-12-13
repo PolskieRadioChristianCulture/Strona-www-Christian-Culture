@@ -379,7 +379,7 @@ const CORE_PROJECTS = [
   title: "Pobierz — Biblioteka Plików Christian Culture",
   category: "Narzędzia i misja",
   url: "https://polskieradio.cc/pobierz",
-  description: "Otwarta biblioteka plików Christian Culture: oficjalne logotypy Radio CC i LUMINA, grafiki kampanii (#antyHALLOWEEN, #WspieramTo), materiały audio i wideo.",
+  description: "Otwarta biblioteka plików Christian Culture: oficjalne logotypy Radio CC i LUMINA, grafiki kampanii (#antyHALLOWEEN, #wspieramTO), materiały audio i wideo.",
   tags: ["pobierz", "pliki", "biblioteka", "logo", "grafiki", "zasoby", "media kit", "identyfikacja", "download"],
   featured: true
 },
@@ -403,7 +403,7 @@ const CORE_PROJECTS = [
   "title": "Audio Bible – Free English Audio Bible Online & 24/7 Broadcast | Christian Culture",
   "category": "Biblia i formacja",
   "url": "https://polskieradio.cc/audiobible/",
-  "description": "Free Audio Bible Online in English from Genesis to Revelation (66 books). Dramatic Bible narration, Focus Mode, Bible Audio TV 24/7, Christian Culture Global Radio 24/7, and international English WspieramTO support.",
+  "description": "Free Audio Bible Online in English from Genesis to Revelation (66 books). Dramatic Bible narration, Focus Mode, Bible Audio TV 24/7, Christian Culture Global Radio 24/7, and international English wspieramTO support.",
   "tags": [
     "audio bible",
     "audiobible",
@@ -632,7 +632,7 @@ const CORE_PROJECTS = [
     title: "topTEN — Notowanie Muzyki Chrześcijańskiej na żywo (lista przebojów)",
     category: "Muzyka i radio",
     url: "https://polskieradio.cc/topTEN/",
-    description: "Oficjalna lista przebojów Polskiego Radia Christian Culture. Ranking na żywo liczony z głosów słuchaczy: LubięTO (+777 pkt raz dziennie) i PodbijTO (+77 pkt do 7 razy dziennie). Tygodniowe notowania, archiwum, teledyski, udostępnianie utworów i bezpośrednie wsparcie artystów wspieramTO. Wszystkie utwory z historii notowań oglądasz na oficjalnym kanale YouTube topTEN | Christian Culture.",
+    description: "Oficjalna lista przebojów Polskiego Radia Christian Culture. Ranking na żywo liczony z głosów słuchaczy: lubięTO (+777 pkt raz dziennie) i podbijTO (+77 pkt do 7 razy dziennie). Tygodniowe notowania, archiwum, teledyski, udostępnianie utworów i bezpośrednie wsparcie artystów wspieramTO. Wszystkie utwory z historii notowań oglądasz na oficjalnym kanale YouTube topTEN | Christian Culture.",
     tags: ["topten", "top ten", "top 10", "lista przebojów", "lista przebojow", "notowanie", "notowania", "ranking muzyki",
       "muzyka chrześcijańska", "muzyka chrzescijanska", "głosowanie", "glosowanie", "lubięto", "lubieto", "podbijto",
       "wspieramto", "przeboje", "worship", "gospel", "teledyski", "christian music chart", "youtube topten", "kanał youtube", "kanal youtube", "toptenchristianculture"],
@@ -649,7 +649,7 @@ const CORE_PROJECTS = [
     title: "topTEN — Regulamin notowań i programu wspieramTO",
     category: "Muzyka i radio",
     url: "https://polskieradio.cc/topTEN/regulamin/",
-    description: "Zasady głosowania LubięTO i PodbijTO, punktacja 777/77, tygodniowy cykl notowań, nominacje i bezpośrednie wsparcie artystów.",
+    description: "Zasady głosowania lubięTO i podbijTO, punktacja 777/77, tygodniowy cykl notowań, nominacje i bezpośrednie wsparcie artystów.",
     tags: ["regulamin topten", "zasady głosowania", "punktacja", "777", "77", "wspieramto regulamin"]
   },
   {

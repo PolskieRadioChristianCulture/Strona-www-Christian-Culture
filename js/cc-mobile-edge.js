@@ -40,7 +40,7 @@
       yis: 'Your Imagination Studio (YIS)',
       search: 'Szukaj w ekosystemie',
       mail: 'Newsletter — Bądźmy w kontakcie',
-      heart: 'Wspieram To — Wolne Media Boże',
+      heart: 'wspieramTO — Wolne Media Boże',
       close: 'Zamknij panel nawigacji',
       open: 'Otwórz panel nawigacji',
       star: 'Dodaj tę stronę do Ulubionych',
@@ -174,7 +174,7 @@
     ['calendar','HOLOS — planer','/holos'], ['play','Kino VOD','/vod'],
     ['search','Szukaj w ekosystemie','/szukaj'],
     ['mail','LIVE LETTER • Newsletter CC','/newsletter'],
-    ['heart','Wspieram To','/wspieraj'],
+    ['heart','wspieramTO','/wspieraj'],
   ];
 
   function mount({legacy, placement = legacy, trigger: customTrigger, secondary = [], hideLegacy = true, profile = 'home', items = commonItems, canUseFullMenu = () => true, allowDesktop = document.body?.dataset.ccEdgeDesktop === 'true'}) {
@@ -822,7 +822,7 @@
         ['yis','Your Imagination Studio (YIS)','/yis'],
         ['search','Szukaj w ekosystemie','/szukaj'],
         ['mail','LIVE LETTER • Newsletter CC','/newsletter'],
-        ['heart','Wspieram To','/wspieraj'],
+        ['heart','wspieramTO','/wspieraj'],
       ] : commonItems;
 
       const burger = document.querySelector(

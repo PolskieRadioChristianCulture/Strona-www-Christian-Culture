@@ -285,7 +285,7 @@ function renderMenuDrawer() {
           <a class="bcc-btn" style="justify-content:flex-start;" href="/ai/aplikacja">AI dla Jezusa</a>
           <a class="bcc-btn" style="justify-content:flex-start;" href="/mess">Lumi Messenger</a>
           <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-audio">Biblia Audio CC (UBG)</a>
-          <a class="bcc-btn" style="justify-content:flex-start;" href="/wspieramto">Wspieram TO</a>
+          <a class="bcc-btn" style="justify-content:flex-start;" href="/wspieramto">wspieramTO</a>
         </div>
       </div>
     </div>
@@ -323,7 +323,7 @@ function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFi
     <p class="bcc-status-note">Słowo dostępne dla każdego, niezależnie od wsparcia.</p>
     <div class="bcc-actions">
       <button type="button" class="bcc-btn" id="bccOpenPatronageBtn">Obejmuję patronat</button>
-      <a class="bcc-btn" id="bccWspieramToLink" href="${wspieramUrl}">Wspieram TO</a>
+      <a class="bcc-btn" id="bccWspieramToLink" href="${wspieramUrl}">wspieramTO</a>
       <button type="button" class="bcc-btn" id="bccPrayerBtn">Modlę się</button>
       <button type="button" class="bcc-btn" id="bccShareOpenBtn" data-share-url="${esc(canonicalShareUrl)}" data-share-quote="${esc(shareQuote)}" data-share-book="${esc(resolvedBookId)}" data-share-chapter="${resolvedChapter}" data-share-short-ref="${esc(resolvedShortRef)}" data-share-utm-content="${esc(shareUtmContent)}">Podaję dalej</button>
       <button type="button" class="bcc-btn" id="bccOpenExportsModalBtn">PDF / EPUB / TXT</button>
@@ -376,7 +376,7 @@ function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFi
         <label style="font-size:13px;">Forma zaangażowania
           <select id="bccPatronKind" class="bcc-select" style="margin-top:4px;">
             <option value="prayer">Patronat modlitewny (bezpłatny)</option>
-            <option value="financial_once">Wsparcie jednorazowe (Wspieram TO / Zrzutka)</option>
+            <option value="financial_once">Wsparcie jednorazowe (wspieramTO / Zrzutka)</option>
             <option value="financial_recurring">Wsparcie cykliczne (Patronite)</option>
           </select>
         </label>
@@ -387,7 +387,7 @@ function renderMissionAndModals({ bookId, chapterNum, slug, revision, manifestFi
       </div>
       <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;">
         <button type="button" class="bcc-btn bcc-btn-primary" id="bccPatronSaveDeclBtn">Zapisz deklarację lokalnie</button>
-        <a class="bcc-btn" href="${wspieramUrl}" id="bccPatronGoSupport">Wspieram TO ↗</a>
+        <a class="bcc-btn" href="${wspieramUrl}" id="bccPatronGoSupport">wspieramTO ↗</a>
         <a class="bcc-btn" href="https://patronite.pl/CRISTIANCULTURE" target="_blank" rel="noopener noreferrer" data-bcc-external="patronite">Patronite ↗</a>
         <a class="bcc-btn" href="https://zrzutka.pl/z/ChristianCulture" target="_blank" rel="noopener noreferrer" data-bcc-external="zrzutka">Zrzutka.pl ↗</a>
       </div>
@@ -1268,7 +1268,7 @@ export function buildBccSite() {
     <p>Projekt zaprasza niezależnych specjalistów od języków biblijnych (greka, hebrajski, aramejski) oraz redaktorów języka polskiego, a także osoby wspierające modlitwą.</p>
     <div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap;">
       <a class="bcc-btn bcc-btn-primary" href="/biblia-christian-culture/zglos-uwage/">Zgłoś gotowość recenzji / uwagę</a>
-      <a class="bcc-btn" href="/wspieramto?campaign=bcc_launch&amp;edition=bcc-pl">Wspieram TO</a>
+      <a class="bcc-btn" href="/wspieramto?campaign=bcc_launch&amp;edition=bcc-pl">wspieramTO</a>
     </div>`;
   writeOut('wspolpraca/index.html', buildEditorialPage({
     pathRel: '/wspolpraca/',

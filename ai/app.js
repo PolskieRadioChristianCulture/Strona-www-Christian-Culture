@@ -894,7 +894,7 @@ function openProModal() {
   wspieramLink.href = 'https://polskieradio.cc/wspieramto';
   wspieramLink.target = '_blank';
   wspieramLink.rel = 'noopener noreferrer';
-  wspieramLink.textContent = 'Mecenas CC (WspieramTO)';
+  wspieramLink.textContent = 'Mecenas CC (wspieramTO)';
   wspieramLink.addEventListener('click', (e) => {
     trackAiEvent('donate_click', { method: 'wspieramto', place: 'ai_pro_modal' });
     if (typeof window !== 'undefined' && window.CCProManager && typeof window.CCProManager.openUpgradeModal === 'function') {

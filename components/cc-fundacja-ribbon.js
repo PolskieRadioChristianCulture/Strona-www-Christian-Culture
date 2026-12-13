@@ -1,5 +1,5 @@
 /**
- * Christian Culture — Czerwony pasek informacyjny Fundacji CC z pływającym przyciskiem WspieramTO
+ * Christian Culture — Czerwony pasek informacyjny Fundacji CC z pływającym przyciskiem wspieramTO
  * Aktywny automatycznie do 2026-12-31 (Europe/Warsaw) pod górną belką stron publicznych.
  * Podgląd po wygaśnięciu / zamknięciu: ?show_fundacja_ribbon=1
  */
@@ -56,7 +56,7 @@
       '.cc-fr-inner{max-width:1280px;margin:0 auto;padding:6px 12px;display:flex;align-items:center;justify-content:center;gap:12px;min-height:48px;}',
       '.cc-fr-copy{font-size:13.5px;font-weight:700;line-height:1.3;color:#FFFFFF;text-align:center;}',
       '.cc-fr-copy .cc-fr-mob{display:none;}',
-      '.cc-fr-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 18px;border-radius:999px;background:#FF7A00;color:#FFFFFF !important;text-decoration:none !important;font-size:13.5px;font-weight:800;white-space:nowrap;flex:0 0 auto;border:1px solid rgba(255,255,255,.25);box-shadow:0 6px 18px rgba(0,0,0,.32);animation:ccFrFloat 2.8s ease-in-out infinite;transition:background .2s ease,transform .15s ease;}',
+      '.cc-fr-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 18px;border-radius:999px;background:#FF7A00;color:#FFFFFF !important;text-decoration:none !important;text-transform:none;font-size:13.5px;font-weight:800;white-space:nowrap;flex:0 0 auto;border:1px solid rgba(255,255,255,.25);box-shadow:0 6px 18px rgba(0,0,0,.32);animation:ccFrFloat 2.8s ease-in-out infinite;transition:background .2s ease,transform .15s ease;}',
       '.cc-fr-btn:hover,.cc-fr-btn:focus-visible{background:#FF8C33;outline:2px solid #FFFFFF;outline-offset:2px;}',
       '.cc-fr-btn:active{background:#E66A00;transform:scale(.97);}',
       '.cc-fr-close{min-width:44px;min-height:44px;padding:0;border:0;border-radius:10px;background:transparent;color:#FFFFFF;font-size:20px;font-weight:700;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;opacity:.88;transition:background .2s ease,opacity .2s ease;}',
@@ -122,7 +122,7 @@
       '    <span class="cc-fr-desk">❤️ Pomóż założyć Fundację Christian Culture (<span data-cc-fr-amount>240 zł</span> / <span data-cc-fr-goal>2 550 zł</span>) • 🎁 Album muzyczny w prezencie</span>',
       '    <span class="cc-fr-mob">❤️ Fundacja CC <span class="cc-fr-mob-amounts">(<span data-cc-fr-amount>240 zł</span> / <span data-cc-fr-goal>2 550 zł</span>)</span><span class="cc-fr-mob-gift">🎁 Album w prezencie</span></span>',
       '  </div>',
-      '  <a class="cc-fr-btn" href="' + supportUrl + '">WspieramTO</a>',
+      '  <a class="cc-fr-btn" href="' + supportUrl + '">wspieramTO</a>',
       '  <button type="button" class="cc-fr-close" aria-label="Zamknij pasek zbiórki" title="Zamknij">&times;</button>',
       '</div>'
     ].join('');

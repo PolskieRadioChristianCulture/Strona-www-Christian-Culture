@@ -150,6 +150,6 @@ test('edge panel distinguishes support heart from the one favorites star', () =>
   assert.notEqual(heart,star);
   assert.ok(heart.startsWith('M20.8 4.6'));
   assert.equal([...dialog.querySelectorAll('path')].filter(p=>p.getAttribute('d')===star).length,1);
-  assert.equal(support.getAttribute('aria-label'),'WspieramTo — wspieraj misję');
+  assert.equal(support.getAttribute('aria-label'),'wspieramTO — Wolne Media Boże');
   w.close();
 });

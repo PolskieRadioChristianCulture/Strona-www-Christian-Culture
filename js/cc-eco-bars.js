@@ -12,7 +12,7 @@
 
   var PROMOS = [
     { id: 'wspieraj', href: '/wspieraj', img: '/assets/promo/promo-wspieraj-klasyczny.webp', imgLang: 'pl',
-      k: 'Wspieram to', kEn: 'I support this', h: 'Pomóż nieść Słowo dalej', hEn: 'Help carry the Word further',
+      k: 'wspieramTO', kEn: 'I support this', h: 'Pomóż nieść Słowo dalej', hEn: 'Help carry the Word further',
       p: 'Modlitwa, darowizna, BLIK, przelew albo patronat — każda forma pomaga.', pEn: 'Prayer, donation, BLIK, transfer or patronage — every way helps.', u: 'PolskieRadio.cc/wspieraj' },
     { id: 'kartki', href: '/kartki/', img: '/assets/promo/promo-kartki-16x9.webp', imgLang: 'pl',
       k: 'E-Kartki CC', kEn: 'Musical E-Cards', h: 'Muzyczne E-Kartki Christian Culture', hEn: 'Christian Culture Musical E-Cards',

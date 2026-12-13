@@ -59,7 +59,7 @@ test('PL & EN catalogs satisfy strict P0 noindex, CC standards, and descender-sa
     assert.ok(html.includes('og-adventist-world-1200x630.jpg'), `Missing OG image in ${rel}`);
     assert.ok(html.includes('hreflang="pl"') && html.includes('hreflang="en"'), `Missing hreflang in ${rel}`);
     assert.ok(html.includes('cc-wspieramto-modal.js'), `Missing WspieramTO modal script in ${rel}`);
-    assert.ok(html.includes('href="/wspieramto"') && html.includes('data-cc-wspieramto') && html.includes('WspieramTO'), `Missing WspieramTO trigger in ${rel}`);
+    assert.ok(html.includes('href="/wspieramto"') && html.includes('data-cc-wspieramto') && html.includes('wspieramTO'), `Missing wspieramTO trigger in ${rel}`);
   }
 
   const css = fs.readFileSync(path.join(awRoot, 'aw.css'), 'utf8');
@@ -79,7 +79,7 @@ test('All 98 static PL & EN institution profiles exist cleanly with noindex, Wsp
       assert.ok(!html.includes('Mission Control'), `Forbidden phrase in ${rel}`);
       assert.ok(html.includes(rec.slug), `Slug reference missing in ${rel}`);
       assert.ok(html.includes('cc-wspieramto-modal.js'), `Missing WspieramTO modal script in ${rel}`);
-      assert.ok(html.includes('href="/wspieramto"') && html.includes('data-cc-wspieramto') && html.includes('WspieramTO'), `Missing WspieramTO trigger in ${rel}`);
+      assert.ok(html.includes('href="/wspieramto"') && html.includes('data-cc-wspieramto') && html.includes('wspieramTO'), `Missing wspieramTO trigger in ${rel}`);
     }
   }
 });

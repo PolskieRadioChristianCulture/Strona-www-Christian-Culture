@@ -9102,7 +9102,7 @@ ${isStandalonePage ? '' : `
             </div>
             <div class="cc-omni-footer-right">
               <span id="ccOmniShareMsg" class="cc-omni-share-msg" role="status" aria-live="polite"></span>
-              <a href="https://polskieradio.cc/wspieraj" data-cc-wspieramto="true" id="ccOmniSupport" class="cc-omni-iconbtn cc-omni-support-btn" aria-label="Wspieram To — Wolne Media Boże" title="Wspieram To">
+              <a href="https://polskieradio.cc/wspieraj" data-cc-wspieramto="true" id="ccOmniSupport" class="cc-omni-iconbtn cc-omni-support-btn" aria-label="wspieramTO — Wolne Media Boże" title="wspieramTO">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg>
               </a>
               <button type="button" id="ccOmniShare" class="cc-omni-iconbtn" aria-label="Udostępnij wyszukiwarkę Christian Culture" title="Udostępnij">
@@ -9447,8 +9447,8 @@ ${isStandalonePage ? '' : `
             const heartLink = document.createElement('a');
             heartLink.href = '/wspieraj';
             heartLink.dataset.edgeKey = 'heart';
-            heartLink.setAttribute('aria-label', 'Wspieram To — Wolne Media Boże');
-            heartLink.title = 'Wspieram To — Wolne Media Boże';
+            heartLink.setAttribute('aria-label', 'wspieramTO — Wolne Media Boże');
+            heartLink.title = 'wspieramTO — Wolne Media Boże';
             heartLink.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"></path></svg>';
             const searchLink = nav.querySelector('[data-edge-key="search"]');
             if (searchLink && searchLink.nextSibling) nav.insertBefore(heartLink, searchLink.nextSibling);
@@ -10087,13 +10087,13 @@ ${isStandalonePage ? '' : `
     if (/^(wsparcie|wspieram|wspieraj|konto|numer konta|iban|blik|darowizna|zrzutka|dziesiecina|milion gestow|milion drobnych gestow|maly gest)$/.test(q)) {
       return `
         <div class="cc-omni-guide" id="ccInstantSupportCard" style="border-color:rgba(255,122,0,0.55);background:linear-gradient(135deg,rgba(255,122,0,0.12),rgba(20,24,33,0.4));">
-          <div class="cc-omni-guide-badge" style="background:#FF7A00;color:#fff;">🧡 Milion Drobnych Gestów & WspieramTO 2.0 (100% na Misję Ewangelii)</div>
+          <div class="cc-omni-guide-badge" style="background:#FF7A00;color:#fff;">🧡 Milion Drobnych Gestów & wspieramTO 2.0 (100% na Misję Ewangelii)</div>
           <h4 class="cc-omni-guide-topic">Mały gest. Wielka misja. Wsparcie od 2 zł / 5 zł</h4>
           <p class="cc-omni-guide-summary">Konto PLN (mBank): <strong>87 1140 2004 0000 3802 8491 7164</strong> • Odbiorca: <strong>Christian Culture</strong> • Tytuł: <em>Dar na cele kultu religijnego</em></p>
           <div class="cc-omni-guide-pills">
             <a href="/milion-gestow" class="cc-omni-guide-pill" style="background:#FF7A00;color:#fff;border-color:#FF7A00;font-weight:700;"><span>✨</span><span>Milion Drobnych Gestów (/milion-gestow) →</span></a>
             <button type="button" class="cc-omni-guide-pill cc-instant-copy-btn" data-copy-text="87 1140 2004 0000 3802 8491 7164" data-copy-msg="Skopiowano numer konta PLN (IBAN) do schowka!" data-copy-method="iban_pln" style="cursor:pointer;"><span>📋</span><span>Kopiuj nr konta PLN (1-klik)</span></button>
-            <a href="/wspieramto" class="cc-omni-guide-pill"><span>💳</span><span>WspieramTO 2.0 (/wspieramto) →</span></a>
+            <a href="/wspieramto" class="cc-omni-guide-pill"><span>💳</span><span>wspieramTO 2.0 (/wspieramto) →</span></a>
           </div>
         </div>`;
     }

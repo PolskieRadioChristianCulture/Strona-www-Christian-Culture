@@ -367,8 +367,8 @@ const newMobilePanel = `<div class="mobile-hero-panel">
           <button class="mobile-btn-czytaj" type="button" data-modal="modalCzytaj" aria-label="Czytaj powieść online">
             CZYTAJ
           </button>
-          <button class="mobile-btn-wspieram" type="button" data-modal="modalWspieramTo" aria-label="Wspieram to przez Revolut">
-            WSPIERAM TO
+          <button class="mobile-btn-wspieram" type="button" data-modal="modalWspieramTo" aria-label="wspieramTO przez Revolut">
+            wspieramTO
           </button>
         </div>
         <div class="mobile-sublinks">

@@ -43,7 +43,7 @@ test('applyPageStandard never alters frozen broadcast, OBS, embed or admin scree
 test('cc-fundacja-ribbon.js meets expiration, orange WspieramTO CTA, 44px touch targets and safety rules', () => {
   assert.ok(ribbonJs.includes("2026-12-31"), 'automatyczne wygasanie 31.12.2026');
   assert.ok(ribbonJs.includes('#FF7A00'), 'pomarańczowy CTA #FF7A00');
-  assert.ok(ribbonJs.includes('WspieramTO'), 'etykieta WspieramTO');
+  assert.ok(ribbonJs.includes('wspieramTO'), 'etykieta wspieramTO');
   assert.ok(ribbonJs.includes('/fundacja/#prezent'), 'docelowy link /fundacja/#prezent');
   assert.ok(ribbonJs.includes('44px'), 'minimalny cel dotykowy 44px');
   assert.ok(ribbonJs.includes('prefers-reduced-motion'), 'obsługa prefers-reduced-motion');

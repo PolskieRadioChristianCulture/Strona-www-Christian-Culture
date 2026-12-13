@@ -234,7 +234,7 @@ export const BASE_KNOWLEDGE_RECORDS = [
     id: 'support:wspieramto',
     canonicalUrl: '/wspieramto',
     type: 'support',
-    title: 'WspieramTO — Mecenat misji niosącej nadzieję',
+    title: 'wspieramTO — Mecenat misji niosącej nadzieję',
     language: 'pl',
     topics: ['nadzieja', 'wspieramto'],
     visibility: 'public',

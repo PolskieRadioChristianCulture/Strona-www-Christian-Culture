@@ -116,7 +116,7 @@
     ['#modalKsiazki .modal-body > div:last-child > :nth-child(1)', { en: 'Go to the online reader' + ARROW, de: 'Zum Online-Reader' + ARROW }],
     ['#modalKsiazki .modal-body > div:last-child > :nth-child(2)', { en: 'Support the next volumes' + ARROW, de: 'Die nächsten Bände unterstützen' + ARROW }],
 
-    // Okno: Wspieram to
+    // Okno: wspieramTO
     ['#modalWspieramTo .modal-fs-brand-sub', { en: 'SUPPORT', de: 'UNTERSTÜTZEN' }],
     ['#modalWspieramTo .modal-kicker', { en: 'Supporting the Author’s Work', de: 'Unterstützung der Autorin' }],
     ['#modalWspieramTo .modal-title', { en: 'Your support matters!', de: 'Deine Unterstützung zählt!' }],
@@ -207,7 +207,7 @@
       copied: 'Skopiowano adres: ',
       edge: {
         home: 'Strona główna Christian Culture', novel: `Czytaj online: ${T}`, author: 'O autorce',
-        support: 'Wspieram to (Revolut)', contact: 'Kontakt z autorką', lumina: 'Profil LUMINA autorki',
+        support: 'wspieramTO (Revolut)', contact: 'Kontakt z autorką', lumina: 'Profil LUMINA autorki',
         news: 'CCN News', search: 'Szukaj w ekosystemie'
       }
     },

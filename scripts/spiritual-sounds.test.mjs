@@ -133,7 +133,7 @@ vm.runInNewContext(ecoJs, ecoBox);
 const eco = ecoBox.module.exports;
 
 test('v2: patronat „Wspieram to” na wszystkich stronach (link /wspieraj) + Patronite na wizytówce', () => {
-  assert.match(pages.pl, /href="\/wspieraj"[^>]*>[\s\S]{0,400}?Wspieram to/);
+  assert.match(pages.pl, /href="\/wspieraj"[^>]*>[\s\S]{0,400}?wspieramTO/);
   assert.match(pages.en, /href="\/wspieraj"[^>]*>[\s\S]{0,400}?I support this/);
   assert.match(pages.tv, /class="tv-support" href="\/wspieraj"/);
   assert.match(pages.tv, /class="tv-patron" href="\/wspieraj"/);

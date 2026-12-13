@@ -92,7 +92,7 @@ test('standard cc-full-premium-www: logo .png, .header-right, ticker, Polecamy, 
       assert.match(html, new RegExp(`src="${s.replace(/\//g, '\\/')}(\\?[^"]*)?"[^>]*defer`), `${lang} ${s}`);
     }
   }
-  assert.match(plHtml, /href="\/wspieraj"[^>]*>[\s\S]*?Wspieram to/);
+  assert.match(plHtml, /href="\/wspieraj"[^>]*>[\s\S]*?wspieramTO/);
   assert.match(enHtml, /href="\/wspieraj"[^>]*>[\s\S]*?Support this/);
   assert.doesNotMatch(apCss, /@media\s*\(prefers-reduced-motion:\s*reduce\)[^}]*animation\s*:\s*none/i);
 });

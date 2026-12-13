@@ -254,7 +254,7 @@
           kicker: 'Krok 4 · Wzrost zasięgu',
           title: 'Stań ramię w ramię z misją „Celujemy w Milion”',
           desc: 'Wspieraj rozwój darmowych portali, Biblii Audio i ewangelizacji modlitwą, poleceniem lub patronatem.',
-          cta: 'Wspieram to',
+          cta: 'wspieramTO',
           url: '/wspieraj'
         }
       ]

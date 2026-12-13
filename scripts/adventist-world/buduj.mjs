@@ -151,12 +151,12 @@ function tickerAndHeaderHtml({ lang, plPath, enPath, isProfile = false }) {
     { href: '/', label: isEn ? 'Christian Culture Home' : 'Strona główna CC' },
     { href: isEn ? '/aplikacje/en/' : '/aplikacje/', label: isEn ? 'CC Apps Hub' : 'Centrum Aplikacji CC' },
     { href: '/mojabiblia', label: 'MojaBiblia' },
-    { href: '/wspieramto', label: '♥ WspieramTO', wspieramto: true }
+    { href: '/wspieramto', label: '♥ wspieramTO', wspieramto: true }
   ];
 
   const skipText = isEn ? 'Skip to main content' : 'Przejdź do treści';
   const badgeText = isEn ? 'ECOSYSTEM 24/7' : 'EKOSYSTEM 24/7';
-  const ctaText = 'WspieramTO';
+  const ctaText = 'wspieramTO';
 
   return `
 <a class="skip" href="#tresc">${esc(skipText)}</a>
@@ -186,7 +186,7 @@ function tickerAndHeaderHtml({ lang, plPath, enPath, isProfile = false }) {
 
     <!-- .header-right hosts Favorites Star (cc-favorites.js) + Global Auth + Support CTA + Lang Switch -->
     <div class="header-right">
-      <a class="btn-orange head-cta wspieramto-trigger" href="/wspieramto" data-cc-wspieramto aria-label="WspieramTO">
+      <a class="btn-orange head-cta wspieramto-trigger" href="/wspieramto" data-cc-wspieramto aria-label="wspieramTO">
         <span class="cta-heart" aria-hidden="true">♥</span>
         <span class="cta-text">${esc(ctaText)}</span>
       </a>
@@ -223,7 +223,7 @@ function promoAndFooterHtml(lang) {
           <h2 class="h2">${isEn ? 'Explore more <em>Christian Culture</em> tools' : 'Poznaj narzędzia <em>Christian Culture</em>'}</h2>
           <p class="sec-lead">${isEn ? 'Radio 24/7, interlinear Bible, prayer plans, and apps built to remain free and ad-free for everyone.' : 'Radio 24/7, interlinearna Biblia, plany modlitwy i aplikacje — wszystkie całkowicie darmowe i wolne od reklam.'}</p>
         </div>
-        <a class="btn-orange wspieramto-trigger" href="/wspieramto" data-cc-wspieramto>♥ WspieramTO</a>
+        <a class="btn-orange wspieramto-trigger" href="/wspieramto" data-cc-wspieramto>♥ wspieramTO</a>
       </div>
       <div class="promo-grid" id="awPromoGrid"></div>
     </div>
@@ -259,7 +259,7 @@ function promoAndFooterHtml(lang) {
           <li><a href="/">${isEn ? 'Main Portal' : 'Strona główna CC'}</a></li>
           <li><a href="${isEn ? '/aplikacje/en/' : '/aplikacje/'}">${isEn ? 'CC Apps Hub' : 'Centrum Aplikacji'}</a></li>
           <li><a href="/mojabiblia">MojaBiblia Interlinearna</a></li>
-          <li><a class="wspieramto-trigger" href="/wspieramto" data-cc-wspieramto>♥ WspieramTO</a></li>
+          <li><a class="wspieramto-trigger" href="/wspieramto" data-cc-wspieramto>♥ wspieramTO</a></li>
           <li><a href="https://patronite.pl/ChristianCulture" target="_blank" rel="noopener noreferrer">Patronite · 0 zł</a></li>
         </ul>
       </div>
@@ -369,7 +369,7 @@ ${tickerAndHeaderHtml({ lang, plPath: `${BASE}/`, enPath: `${BASE}/en/`, isProfi
         <p class="hero-lead">${esc(description)}</p>
         <div class="hero-actions">
           <a class="btn-orange" href="#katalog">▶ ${isEn ? 'Explore Directory (49)' : 'Przeglądaj katalog (49)'}</a>
-          <a class="btn-wspieramto wspieramto-trigger" href="/wspieramto" data-cc-wspieramto>♥ WspieramTO</a>
+          <a class="btn-wspieramto wspieramto-trigger" href="/wspieramto" data-cc-wspieramto>♥ wspieramTO</a>
           <a class="btn-glass" href="${BASE}/data/institutions.json" target="_blank" rel="noopener noreferrer">↓ ${isEn ? 'Open Data JSON' : 'Dane otwarte JSON'}</a>
         </div>
         <p class="hero-note">
@@ -671,7 +671,7 @@ ${tickerAndHeaderHtml({ lang, plPath: `${BASE}/instytucja/${rec.slug}/`, enPath:
       <p class="hero-lead" style="margin-bottom:22px;">${esc(desc)}</p>
       <div class="hero-actions" style="margin-bottom:0;">
         ${extPrimary ? `<a class="btn-gold" href="${esc(extPrimary)}" target="_blank" rel="noopener noreferrer">${isEn ? (rec.website ? 'Visit Official Website ↗' : 'View Official Source ↗') : (rec.website ? 'Otwórz oficjalną stronę ↗' : 'Zobacz w wykazie źródłowym ↗')}</a>` : ''}
-        <a class="btn-orange wspieramto-trigger" href="/wspieramto" data-cc-wspieramto>♥ WspieramTO</a>
+        <a class="btn-orange wspieramto-trigger" href="/wspieramto" data-cc-wspieramto>♥ wspieramTO</a>
         <a class="btn-glass" href="${catalogHref}#katalog">← ${isEn ? 'Back to All 49 Institutions' : 'Wróć do wszystkich 49 instytucji'}</a>
       </div>
     </div>
@@ -726,7 +726,7 @@ ${tickerAndHeaderHtml({ lang, plPath: `${BASE}/instytucja/${rec.slug}/`, enPath:
             : `Wpis ma charakter wyłącznie informacyjny (status: unclaimed, brak osobistego właściciela). W etapie P1 instytucja będzie mogła zgłosić korektę lub objąć opiekę nad wizytówką.`}
         </p>
         <div style="display:flex;flex-wrap:wrap;gap:10px;">
-          <a class="btn-wspieramto wspieramto-trigger" href="/wspieramto" data-cc-wspieramto>♥ WspieramTO</a>
+          <a class="btn-wspieramto wspieramto-trigger" href="/wspieramto" data-cc-wspieramto>♥ wspieramTO</a>
           <a class="btn-glass" href="${catalogHref}#zgloszenie">${isEn ? 'Propose a Correction →' : 'Zgłoś korektę danych →'}</a>
         </div>
       </div>

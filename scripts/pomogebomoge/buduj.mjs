@@ -86,7 +86,7 @@ function stronaBezStylu(j, wszystkie) {
     zrzutka: `        <h3>${esc(P.zrzutka.h3)}</h3>
         <p>${esc(P.zrzutka.p)}</p>
         <a class="przycisk" href="https://zrzutka.pl/z/ChristianCulture" target="_blank" rel="noopener noreferrer" data-ga="support_external_click" data-ga-metoda="zrzutka_1">${esc(P.zrzutka.cta)} Christian Culture</a>
-        <a class="przycisk przycisk--cichy" href="/wspieramto" data-ga="support_external_click" data-ga-metoda="wspieramto_hub">WspieramTO (/wspieramto)</a>
+        <a class="przycisk przycisk--cichy" href="/wspieramto" data-ga="support_external_click" data-ga-metoda="wspieramto_hub">wspieramTO (/wspieramto)</a>
         <a class="przycisk przycisk--cichy" href="https://zrzutka.pl/3bbxzn" target="_blank" rel="noopener noreferrer" data-ga="support_external_click" data-ga-metoda="zrzutka_2">${esc(P.zrzutka.cta)} 3bbxzn</a>`,
   };
   const url = BAZA + L.sciezka;
