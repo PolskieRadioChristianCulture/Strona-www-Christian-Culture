@@ -27,6 +27,8 @@ html[data-theme="dark"]{
   --shadow:0 20px 50px -20px rgba(0,0,0,.7);
   --shadow-sm:0 8px 24px -10px rgba(0,0,0,.6);
 }
+html[data-theme="light"]{color-scheme:light}
+html[data-theme="dark"]{color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow-x:hidden}
@@ -169,18 +171,20 @@ html[data-theme="dark"] .card.dark{background:#fff;color:#0b0b10;border-color:#f
 .addrow .btn{min-height:42px;padding:8px 16px}
 .mini{font-size:12.5px;color:var(--muted)}
 
-/* week calendar */
+/* week calendar — tydzień biblijny: od niedzieli do szabatu (soboty) */
 .week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
-.day{border:1.5px solid var(--line);background:var(--surface-soft);border-radius:16px;padding:12px 4px;text-align:center;cursor:pointer;transition:all .18s;min-height:86px;min-width:0;overflow:hidden;width:100%}
+.day{border:1.5px solid var(--line);background:var(--surface-soft);color:var(--ink);-webkit-text-fill-color:var(--ink);border-radius:16px;padding:12px 4px;text-align:center;cursor:pointer;transition:all .18s;min-height:86px;min-width:0;overflow:hidden;width:100%}
 .day:hover{border-color:var(--orange);transform:translateY(-2px)}
-.day.sel{border-color:var(--orange);background:var(--orange-soft)}
+.day.sel{border-color:var(--orange);background:var(--orange-soft);color:var(--ink);-webkit-text-fill-color:var(--ink)}
 .day.today{border-color:var(--black)}
 html[data-theme="dark"] .day.today{border-color:#fff}
-.day .dn{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.day .dd{font-size:22px;font-weight:800;margin:2px 0}
+.day.sabbath{border-style:dashed}
+.day.sabbath .dn{color:var(--orange)}
+.day .dn{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);-webkit-text-fill-color:currentColor}
+.day .dd{font-size:22px;font-weight:800;margin:2px 0;color:var(--ink);-webkit-text-fill-color:var(--ink)}
 .day .dots{display:flex;gap:4px;justify-content:center;min-height:8px}
 .day .dots i{width:7px;height:7px;border-radius:50%;background:var(--orange)}
-.day .cnt{font-size:11px;color:var(--muted);font-weight:600}
+.day .cnt{font-size:11px;color:var(--ink2);-webkit-text-fill-color:var(--ink2);font-weight:600}
 @media(max-width:560px){.week{gap:5px}.day{padding:8px 1px;min-height:70px;border-radius:12px}.day .dd{font-size:16px}.day .cnt{display:none}.day .dn{font-size:9.5px}.card{padding:17px 14px}.grid,.kpis,.wrap{min-width:0}.card{min-width:0}}
 .evlist{margin-top:14px;display:flex;flex-direction:column;gap:8px}
 .ev{display:flex;gap:12px;align-items:center;background:var(--surface-soft);border:1px solid var(--line);border-radius:14px;padding:11px 14px;animation:pop .3s ease}
@@ -218,12 +222,12 @@ html[data-theme="dark"] .fbtn.on{background:#fff;color:#0b0b10;border-color:#fff
 
 /* meals */
 .meals{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
-.meal{border:1.5px solid var(--line);border-radius:16px;padding:12px;background:var(--surface-soft);cursor:pointer;transition:all .18s;min-height:118px;min-width:0;width:100%}
+.meal{border:1.5px solid var(--line);border-radius:16px;padding:12px;background:var(--surface-soft);color:var(--ink);-webkit-text-fill-color:var(--ink);cursor:pointer;transition:all .18s;min-height:118px;min-width:0;width:100%}
 .meal:hover{border-color:var(--orange);transform:translateY(-2px)}
 .meal.today{border-color:var(--orange);background:var(--orange-soft)}
-.meal .dn{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--orange)}
-.meal .dd{font-size:12px;color:var(--muted);font-weight:600;margin-bottom:6px}
-.meal .dish{font-weight:700;font-size:14px;line-height:1.3}
+.meal .dn{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--orange);-webkit-text-fill-color:currentColor}
+.meal .dd{font-size:12px;color:var(--ink2);-webkit-text-fill-color:var(--ink2);font-weight:700;margin-bottom:6px}
+.meal .dish{font-weight:700;font-size:14px;line-height:1.3;color:var(--ink);-webkit-text-fill-color:var(--ink)}
 .meal .note{font-family:"Caveat",cursive;font-size:16px;color:var(--muted);margin-top:4px;line-height:1.2}
 @media(max-width:900px){.meals{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:420px){.meals{grid-template-columns:1fr}}
@@ -347,7 +351,7 @@ html[data-theme="dark"] .toast{background:#fff;color:#0b0b10}
   <!-- KALENDARZ + MODLITWA -->
   <div class="grid">
     <section class="card full rv" id="tydzien">
-      <div class="card-head"><div class="ic">📅</div><div><h2>Kalendarz tygodnia</h2><p id="weekRange">Wybierz dzień, aby zobaczyć i dodać wydarzenia.</p></div><span class="sp chip orange" id="weekChip">Ten tydzień</span></div>
+      <div class="card-head"><div class="ic">📅</div><div><h2>Kalendarz tygodnia</h2><p id="weekRange">Tydzień biblijny: od niedzieli do szabatu (soboty). Wybierz dzień, aby zobaczyć i dodać wydarzenia.</p></div><span class="sp chip orange" id="weekChip">Niedziela — Szabat</span></div>
       <div class="week" id="weekGrid"></div>
       <div class="evlist" id="evList"></div>
       <form class="addrow" id="evForm">
@@ -407,7 +411,7 @@ html[data-theme="dark"] .toast{background:#fff;color:#0b0b10}
     </section>
 
     <section class="card full rv" id="posilki">
-      <div class="card-head"><div class="ic">🍽️</div><div><h2>Plan posiłków — obiady na cały tydzień</h2><p>Kliknij dzień, aby zmienić danie. Koniec z pytaniem „co dziś na obiad?”.</p></div><span class="sp chip orange">7 dni</span></div>
+      <div class="card-head"><div class="ic">🍽️</div><div><h2>Plan posiłków — obiady na cały tydzień</h2><p>Od niedzieli do szabatu (soboty). Kliknij dzień, aby zmienić danie. Koniec z pytaniem „co dziś na obiad?”.</p></div><span class="sp chip orange">Niedziela — Szabat</span></div>
       <div class="meals" id="mealGrid"></div>
       <form class="addrow" id="mealForm" style="display:none">
         <input type="text" id="mealInput" placeholder="Wpisz danie" maxlength="50">
@@ -503,7 +507,7 @@ themeBtn.addEventListener("click",function(){setTheme(document.documentElement.g
 var now=new Date();
 var dni=["niedziela","poniedziałek","wtorek","środa","czwartek","piątek","sobota"];
 var dniS=["Niedz.","Pon.","Wt.","Śr.","Czw.","Pt.","Sob."];
-var dniM=["Pon.","Wt.","Śr.","Czw.","Pt.","Sob.","Niedz."];
+var dniM=["Niedz.","Pon.","Wt.","Śr.","Czw.","Pt.","Sob."];
 var mies=["stycznia","lutego","marca","kwietnia","maja","czerwca","lipca","sierpnia","września","października","listopada","grudnia"];
 var miesS=["sty","lut","mar","kwi","maj","cze","lip","sie","wrz","paź","lis","gru"];
 $("#todayLine").textContent="Dziś jest "+dni[now.getDay()]+", "+now.getDate()+" "+mies[now.getMonth()]+" "+now.getFullYear()+" r.";
@@ -533,11 +537,11 @@ heroReset.addEventListener("click",function(){
  toast("Przywrócono oryginalną grafikę Hero");
 });
 
-/* Monday of current week */
-function monday(d){var x=new Date(d.getFullYear(),d.getMonth(),d.getDate());var day=(x.getDay()+6)%7;x.setDate(x.getDate()-day);return x}
-var mon=monday(now);
+/* Niedziela — początek tygodnia biblijnego; tydzień kończy się w szabat (sobotę) */
+function sundayOfWeek(d){var x=new Date(d.getFullYear(),d.getMonth(),d.getDate());x.setDate(x.getDate()-x.getDay());return x}
+var mon=sundayOfWeek(now);
 var weekDays=[];for(var i=0;i<7;i++){var dd=new Date(mon);dd.setDate(mon.getDate()+i);weekDays.push(dd)}
-$("#weekRange").textContent="Tydzień "+weekDays[0].getDate()+" "+mies[weekDays[0].getMonth()]+" — "+weekDays[6].getDate()+" "+mies[weekDays[6].getMonth()]+" "+weekDays[6].getFullYear()+" r. Wybierz dzień, aby zobaczyć i dodać wydarzenia.";
+$("#weekRange").textContent="Tydzień biblijny: niedziela "+weekDays[0].getDate()+" "+mies[weekDays[0].getMonth()]+" — szabat "+weekDays[6].getDate()+" "+mies[weekDays[6].getMonth()]+" "+weekDays[6].getFullYear()+" r. Wybierz dzień, aby zobaczyć i dodać wydarzenia.";
 
 /* ---------- VERSES ---------- */
 var verses=[
@@ -557,20 +561,20 @@ $("#versePrev").addEventListener("click",function(){vIdx=(vIdx+verses.length-1)%
 $("#verseNext").addEventListener("click",function(){vIdx=(vIdx+1)%verses.length;renderVerse()});
 
 /* ticker */
-var tickItems=["📅 Planujcie tydzień razem — w niedzielę wieczorem","🙏 Wspólna modlitwa codziennie o 20:00","🛒 Lista zakupów robi się sama, gdy każdy dopisuje na bieżąco","🍽️ Plan posiłków = mniej stresu i mniej marnowania jedzenia","💰 Budżet domowy: najpierw Bóg, potem oszczędności, potem wydatki","🎂 Urodziny bliskich — planer policzy dni za Ciebie"];
+var tickItems=["📅 Tydzień biblijny — od niedzieli do szabatu, planujcie go razem","🙏 Wspólna modlitwa codziennie o 20:00","🛒 Lista zakupów robi się sama, gdy każdy dopisuje na bieżąco","🍽️ Plan posiłków = mniej stresu i mniej marnowania jedzenia","💰 Budżet domowy: najpierw Bóg, potem oszczędności, potem wydatki","🎂 Urodziny bliskich — planer policzy dni za Ciebie"];
 var tickHTML=tickItems.map(function(x){return "<span>"+x+"</span>"}).join("<span><b>✚</b></span>");
 $("#tickerTrack").innerHTML=tickHTML+"<span><b>✚</b></span>"+tickHTML+"<span><b>✚</b></span>";
 
 /* ---------- STATE ---------- */
 var members={"Mama":"av-m","Tata":"av-c","Dziecko":"av-d","Wszyscy":"av-w"};
 var events={
- 0:[{t:"Planowanie tygodnia przy herbacie",time:"19:00",who:"Wszyscy"}],
- 1:[{t:"Odwieźć dziecko na zajęcia",time:"16:30",who:"Tata"}],
- 2:[{t:"Zakupy tygodniowe",time:"17:30",who:"Mama"}],
- 3:[],
- 4:[{t:"Rodzinny wieczór filmowy",time:"19:30",who:"Wszyscy"}],
- 5:[{t:"Szabat — odpoczynek i czas z Bogiem",time:"—",who:"Wszyscy"}],
- 6:[{t:"Nabożeństwo",time:"10:00",who:"Wszyscy"},{t:"Obiad u babci",time:"14:00",who:"Wszyscy"}]
+ 0:[{t:"Nabożeństwo",time:"10:00",who:"Wszyscy"},{t:"Obiad u babci",time:"14:00",who:"Wszyscy"}],
+ 1:[{t:"Planowanie tygodnia przy herbacie",time:"19:00",who:"Wszyscy"}],
+ 2:[{t:"Odwieźć dziecko na zajęcia",time:"16:30",who:"Tata"}],
+ 3:[{t:"Zakupy tygodniowe",time:"17:30",who:"Mama"}],
+ 4:[],
+ 5:[{t:"Rodzinny wieczór filmowy",time:"19:30",who:"Wszyscy"}],
+ 6:[{t:"Szabat — odpoczynek i czas z Bogiem",time:"—",who:"Wszyscy"}]
 };
 var tasks=[
  {t:"Pozmywać po śniadaniu",who:"Dziecko",done:false},
@@ -590,13 +594,13 @@ var shop=[
  {t:"Płyn do naczyń",cat:"Chemia",done:false}
 ];
 var meals=[
+ {dish:"Naleśniki z serem",note:"niedzielna radość"},
  {dish:"Rosół z makaronem",note:"jak u babci"},
  {dish:"Kotlet schabowy i ziemniaki",note:"ulubione dziecka"},
  {dish:"Makaron z sosem pomidorowym",note:"szybki dzień"},
  {dish:"Ryba pieczona z warzywami",note:"lekko i zdrowo"},
  {dish:"Pizza domowa",note:"robimy razem!"},
- {dish:"Zupa krem z dyni",note:"szabat — bez pośpiechu"},
- {dish:"Naleśniki z serem",note:"niedzielna radość"}
+ {dish:"Zupa krem z dyni",note:"szabat — bez pośpiechu"}
 ];
 var dates=[
  {t:"Wigilia — wieczerza rodzinna",date:"2026-12-24",icon:"🎄"},
@@ -620,23 +624,24 @@ var expenses=[
 ];
 
 /* ---------- CALENDAR ---------- */
-var selDay=(now.getDay()+6)%7;
+var selDay=now.getDay();
 function renderWeek(){
  var g=$("#weekGrid");g.innerHTML="";
  weekDays.forEach(function(d,idx){
   var isToday=d.toDateString()===now.toDateString();
+  var isSabbath=idx===6;
   var div=document.createElement("button");div.type="button";
-  div.className="day"+(idx===selDay?" sel":"")+(isToday?" today":"");
-  div.setAttribute("aria-label",dniM[idx]+" "+d.getDate());
+  div.className="day"+(idx===selDay?" sel":"")+(isToday?" today":"")+(isSabbath?" sabbath":"");
+  div.setAttribute("aria-label",(isSabbath?"Szabat — sobota":dniM[idx])+" "+d.getDate());
   var dots=(events[idx]||[]).map(function(){return "<i></i>"}).join("");
-  div.innerHTML='<div class="dn">'+dniM[idx]+(isToday?" • dziś":"")+'</div><div class="dd">'+d.getDate()+'</div><div class="dots">'+dots+'</div><div class="cnt">'+((events[idx]||[]).length?events[idx].length+" wydarzeń":"—")+'</div>';
+  div.innerHTML='<div class="dn">'+(isSabbath?"Szabat":dniM[idx])+(isToday?" • dziś":"")+'</div><div class="dd">'+d.getDate()+'</div><div class="dots">'+dots+'</div><div class="cnt">'+((events[idx]||[]).length?events[idx].length+" wydarzeń":"—")+'</div>';
   div.addEventListener("click",function(){selDay=idx;renderWeek();renderEvents()});
   g.appendChild(div);
  });
 }
 function renderEvents(){
  var list=$("#evList");var evs=events[selDay]||[];
- var dayName=["poniedziałek","wtorek","środę","czwartek","piątek","sobotę","niedzielę"][selDay];
+ var dayName=["niedzielę","poniedziałek","wtorek","środę","czwartek","piątek","sobotę — szabat"][selDay];
  if(!evs.length){list.innerHTML='<p class="mini" style="margin:2px 0">Brak wydarzeń w '+dayName+' — wolny czas dla rodziny. Dodaj coś poniżej.</p>'}
  else{list.innerHTML=evs.map(function(e,i){return '<div class="ev"><span class="tm">'+esc(e.time)+'</span><div><div class="tt">'+esc(e.t)+'</div><div class="who">'+esc(e.who)+'</div></div><button class="del" data-del-ev="'+i+'" aria-label="Usuń wydarzenie">✕</button></div>'}).join("")}
  $$("#evList [data-del-ev]").forEach(function(b){b.addEventListener("click",function(){events[selDay].splice(+b.getAttribute("data-del-ev"),1);renderWeek();renderEvents();updateKpis();toast("Wydarzenie usunięte")})});
@@ -678,7 +683,7 @@ function renderMeals(){
  meals.forEach(function(m,idx){
   var d=weekDays[idx];var isToday=d.toDateString()===now.toDateString();
   var div=document.createElement("button");div.type="button";div.className="meal"+(isToday?" today":"");div.style.textAlign="left";
-  div.innerHTML='<div class="dn">'+dniM[idx]+(isToday?" • dziś":"")+'</div><div class="dd">'+d.getDate()+" "+miesS[d.getMonth()]+'</div><div class="dish">'+esc(m.dish)+'</div>'+(m.note?'<div class="note">'+esc(m.note)+'</div>':"");
+  div.innerHTML='<div class="dn">'+(idx===6?"Szabat":dniM[idx])+(isToday?" • dziś":"")+'</div><div class="dd">'+d.getDate()+" "+miesS[d.getMonth()]+'</div><div class="dish">'+esc(m.dish)+'</div>'+(m.note?'<div class="note">'+esc(m.note)+'</div>':"");
   div.addEventListener("click",function(){mealEdit=idx;$("#mealForm").style.display="flex";$("#mealInput").value=m.dish;$("#mealInput").focus()});
   g.appendChild(div);
  });
