@@ -98,6 +98,8 @@ html[data-theme="dark"] .btn-black{background:#fff;color:#0b0b10}
 .hero-upload svg{width:23px;height:23px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 button.hero-upload{font:inherit}
 .hero-reset[hidden]{display:none}
+/* własne zdjęcie użytkownika: kadrowanie symetryczne (środek kadru), nie jak grafika startowa */
+.hero-img.custom{object-position:50% 50%}
 .hero-file{position:absolute;width:1px;height:1px;min-height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0;padding:0;margin:-1px}
 @media(max-width:980px){
   .hero{display:block}
@@ -515,6 +517,7 @@ heroFile.addEventListener("change",function(){
  if(heroCustomUrl)URL.revokeObjectURL(heroCustomUrl);
  heroCustomUrl=URL.createObjectURL(f);
  heroImg.src=heroCustomUrl;
+ heroImg.classList.add("custom");
  heroImg.alt="Twoje zdjęcie rodziny jako grafika główna planera Rodzina Christian Culture";
  heroReset.hidden=false;
  toast("Twoje zdjęcie rodziny jest teraz grafiką Hero 🏠");
@@ -522,6 +525,7 @@ heroFile.addEventListener("change",function(){
 heroReset.addEventListener("click",function(){
  if(heroCustomUrl){URL.revokeObjectURL(heroCustomUrl);heroCustomUrl=null}
  heroImg.src=heroOriginal;
+ heroImg.classList.remove("custom");
  heroImg.alt="Rodzina wspólnie planująca tydzień przy kuchennym stole — kalendarz, tablet i otwarta Biblia";
  heroFile.value="";heroReset.hidden=true;
  toast("Przywrócono oryginalną grafikę Hero");
