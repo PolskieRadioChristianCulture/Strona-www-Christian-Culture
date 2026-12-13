@@ -24,5 +24,22 @@ await p.waitForTimeout(800);
 require('node:assert').equal(await p.locator('#scoreVal').textContent(),'10');
 if(!i){await p.reload();await p.click('#resumeGame')}
 }
+
+await p.click('#quizNext');
+for(let q=2;q<=5;q++){
+  const options=p.locator('#quizOptions button');
+  for(let k=0;k<await options.count();k++){
+    await options.nth(k).click();
+    if(await p.locator('#quizNext').isVisible())break;
+  }
+  await p.click('#quizNext');
+}
+await p.click('#view-quiz .back');
+const assert=require('node:assert');
+assert.equal(await p.locator('#badges .earned').count(),1);
+assert.equal(await p.locator('#journey').getAttribute('value'),'1');
+await p.reload();
+assert.equal(await p.locator('#badges .earned').count(),1);
+await p.click('#resumeGame');
 await p.click('#lvl-quiz button:nth-of-type(2)');await p.reload();await p.click('#resumeGame');require('node:assert').match(await p.locator('#lvl-quiz .lvl-name').innerText(),/Poziom 2 /);await p.close();console.log(width,'PASS');
 }}finally{await b.close()}})()

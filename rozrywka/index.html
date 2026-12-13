@@ -758,7 +758,7 @@
         .share-btn:hover{transform:none}
       }
     </style>
-  <link rel="stylesheet" href="./play.css?v=13">
+  <link rel="stylesheet" href="./play.css?v=14">
 </head>
   <body>
     <canvas id="bgFx" aria-hidden="true"></canvas>
@@ -850,7 +850,16 @@
           </a>
         </div>
 
-        <div class="howto"><p class="lead">Krzyżówka, rebusy obrazkowe, quiz wiedzy, układanie wersetów, gry logiczne i rodzinne kalambury. Krótka chwila przy Słowie — w domu, w drodze i z dziećmi przy stole. Każda z siedmiu gier ma dziesięć poziomów trudności: od rodzinnej rozgrzewki po wyzwania dla znawców Biblii.</p>
+        <section class="play-progress" aria-labelledby="progressTitle">
+<h2 id="progressTitle">Twoje osiągnięcia</h2>
+<p id="progressCount" aria-live="polite"></p>
+<progress id="journey" max="70" value="0" aria-labelledby="progressCount"></progress>
+<ul id="badges"></ul>
+<button id="shareResult" class="btn btn-primary" hidden>Podziel się wynikiem</button>
+<output id="resultStatus"></output>
+<p>Postępy są wspólne dla osób grających w tej przeglądarce.</p>
+</section>
+<div class="howto"><p class="lead">Krzyżówka, rebusy obrazkowe, quiz wiedzy, układanie wersetów, gry logiczne i rodzinne kalambury. Krótka chwila przy Słowie — w domu, w drodze i z dziećmi przy stole. Każda z siedmiu gier ma dziesięć poziomów trudności: od rodzinnej rozgrzewki po wyzwania dla znawców Biblii.</p>
           <blockquote>
             „Twoje słowo jest lampą dla moich stóp i światłem na mojej ścieżce.”
             <footer>Księga Psalmów 119,105</footer>
@@ -1171,6 +1180,7 @@
       var levelsDone = { krzyzowka: {}, rebusy: {}, quiz: {}, werset: {}, memory: {}, niepasuje: {}, kalambury: {} };
       var pickerHandlers = {};
       function refreshMenuProgress(){
+        renderProgress();
         Object.keys(levelsDone).forEach(function(g){
           var n = Object.keys(levelsDone[g]).length;
           var el = document.querySelector('[data-done="' + g + '"]');
@@ -2977,6 +2987,41 @@ document.querySelectorAll('[data-slide]').forEach(btn=>btn.onclick=()=>{
   shelf.scrollTo({left:dir>0&&shelf.scrollLeft>=max-2?0:dir<0&&shelf.scrollLeft<2?max:shelf.scrollLeft+dir*step,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
 });
 let lastGame;
+function renderProgress(){
+  const counts=games.map(g=>Object.keys(levelsDone[g]).length);
+  const completed=counts.reduce((sum,n)=>sum+n,0);
+  const started=counts.filter(Boolean).length;
+  const achievements=[
+    ['Pierwszy krok','Ukończ jeden poziom',completed>=1],
+    ['Odkrywca','Ukończ poziom w każdej z 7 gier',started===7],
+    ['Mistrz gry','Ukończ 10 poziomów jednej gry',counts.includes(10)],
+    ['Mistrz CC PLAY','Ukończ wszystkie 70 poziomów',completed===70]
+  ];
+  document.getElementById('progressCount').textContent='Ukończone poziomy: '+completed+' z 70';
+  document.getElementById('journey').value=completed;
+  const badges=document.getElementById('badges');
+  badges.replaceChildren();
+  for(const [name,goal,earned] of achievements){
+    const row=document.createElement('li');
+    const label=document.createElement('strong');
+    label.textContent=(earned?'★ ':'☆ ')+name;
+    row.classList.toggle('earned',earned);
+    row.append(label,earned?'Zdobyto · '+goal:goal);
+    badges.append(row);
+  }
+  document.getElementById('shareResult').hidden=!completed;
+  document.getElementById('resultStatus').textContent='';
+}
+document.getElementById('shareResult').onclick=async()=>{
+  const text='Gramy w CC PLAY! '+document.getElementById('progressCount').textContent+'. Dołącz do zabawy!';
+  const url='https://polskieradio.cc/rozrywka/';
+  const output=document.getElementById('resultStatus');
+  try{
+    if(navigator.share){await navigator.share({text,url});return}
+    await navigator.clipboard.writeText(text+' '+url);
+    output.textContent='Skopiowano wynik i link do gier.';
+  }catch(error){if(error.name!=='AbortError')output.textContent=text+' '+url}
+};
 const saveKey='ccplay.v1';
 function savePlay(){
   try{localStorage.setItem(saveKey,JSON.stringify({lastGame,levelState,levelsDone,totalScore,awarded}))}
