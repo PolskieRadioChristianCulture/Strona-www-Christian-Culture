@@ -372,6 +372,7 @@ html[data-theme="dark"] .toast{background:#fff;color:#0b0b10}
     <div class="auth-row" id="authActions" hidden>
       <button class="btn btn-ghost" id="signOutBtn" type="button">Wyloguj się</button>
     </div>
+    <p class="mini" style="margin:12px 0 0"><a href="#prywatnosc" style="color:var(--orange);font-weight:700;text-decoration:none">Zasady prywatności i usuwania danych</a></p>
   </section>
 
   <div class="ticker" aria-hidden="true"><div class="ticker-track" id="tickerTrack"></div></div>
@@ -501,9 +502,30 @@ html[data-theme="dark"] .toast{background:#fff;color:#0b0b10}
     </div>
   </section>
 
+  <!-- PRYWATNOSC -->
+  <section class="card rv" id="prywatnosc" aria-labelledby="prywatnoscTitle" style="margin-top:14px">
+    <div class="card-head">
+      <div class="ic">🔒</div>
+      <div>
+        <h2 id="prywatnoscTitle">Twoje dane w aplikacji Rodzina</h2>
+        <p>Przejrzyste zasady logowania Google, prywatności planera i usuwania danych.</p>
+      </div>
+      <span class="sp chip">ZERO reklam</span>
+    </div>
+    <p style="margin:0 0 10px;line-height:1.6">
+      Gdy logujesz się kontem Google, przechowujemy: identyfikator konta, nazwę i adres e-mail z konta Google oraz dane, które sam wpisujesz do planera (kalendarz, zadania, zakupy, posiłki, ważne daty, intencje modlitwy, budżet). Dane planera widzą wyłącznie członkowie Twojej rodziny. Dane przechowuje Google w usłudze Firebase (Firestore) w ramach projektu Christian Culture. Zdjęcie rodziny nie jest wysyłane na serwer — zostaje wyłącznie w Twojej przeglądarce. Nie sprzedajemy danych i nie używamy ich do reklam.
+    </p>
+    <p style="margin:0 0 10px;line-height:1.6">
+      <strong>Usunięcie konta i danych:</strong> możesz poprosić o usunięcie swojej rodziny i wszystkich jej danych, pisząc do administratora Christian Culture na adres <a href="mailto:radiochristianculture@gmail.com" style="color:var(--orange);font-weight:700;text-decoration:none">radiochristianculture@gmail.com</a>. Po potwierdzeniu tożsamości usuniemy pokój rodzinny wraz z danymi planera. Członek rodziny może w każdej chwili opuścić rodzinę; głowa rodziny może usuwać członków.
+    </p>
+    <p class="mini" style="margin:0;line-height:1.6">
+      Administratorem danych jest Christian Culture / Polskie Radio Christian Culture (Cezary Rogowski / Fundacja Christian Culture w organizacji). Masz prawo dostępu do danych, ich sprostowania, usunięcia i przeniesienia. Zobacz też: <a href="/polityka-prywatnosci" style="color:var(--orange);font-weight:700;text-decoration:none">Polityka prywatności ekosystemu</a>.
+    </p>
+  </section>
+
   <footer>
-    Rodzina Christian Culture • <a href="https://polskieradio.cc/rodzina" target="_blank" rel="noopener">polskieradio.cc/rodzina</a> • Media Bliżej Boga — łączymy wiarę, media i technologię.<br>
-    <span class="mini">Wpisy dodane na tej stronie działają w bieżącej sesji przeglądarki — po odświeżeniu wracają przykładowe dane startowe.</span>
+    Rodzina Christian Culture • <a href="https://polskieradio.cc/rodzina" target="_blank" rel="noopener">polskieradio.cc/rodzina</a> • <a href="#prywatnosc">Prywatność i dane</a> • <a href="/polityka-prywatnosci">Polityka prywatności</a><br>
+    <span class="mini">Bez logowania aplikacja działa w trybie demo (w bieżącej sesji przeglądarki). Po zalogowaniu kontem Google dane planera zapisują się prywatnie dla Twojej rodziny.</span>
   </footer>
 </div>
 

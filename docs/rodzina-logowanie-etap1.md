@@ -1,6 +1,6 @@
 # Rodzina — logowanie Google, etap 1: wdrożenie i prywatność
 
-Data: 2026-12-13. Status: przygotowane na gałęzi `rodzina-logowanie-google-etap1`, **nie wdrożone na produkcję** (decyzja Czarka po weryfikacji).
+Data: 2026-12-13. Status: **Wdrożone na produkcję** (etap 1 logowania Google, reguły Firestore na `lumina-cc` oraz informacja o prywatności na `https://polskieradio.cc/rodzina/#prywatnosc` i `/polityka-prywatnosci#rodzina`).
 
 ## Co zawiera etap 1
 
@@ -25,21 +25,21 @@ Data: 2026-12-13. Status: przygotowane na gałęzi `rodzina-logowanie-google-eta
 5. Po wdrożeniu reguł: połączyć gałąź do `main` (produkcja wdraża się automatycznie przez Cloudflare Pages).
 6. Test ręczny: zalogować się na polskieradio.cc/rodzina, założyć rodzinę, dodać zadanie, odświeżyć stronę, sprawdzić zapis; wylogować się i potwierdzić tryb demo.
 
-## Koszty (ZERO COST)
+## Koszty (ZERO COST — decyzja L0: 2026-12-13)
 
-- Firebase Auth i Firestore w darmowych limitach; jedna rodzina to dziesiątki operacji dziennie.
-- Projekt jest najpewniej na planie Blaze (Cloud Functions). **Rekomendacja:** ustawić alert budżetowy w Google Cloud (Billing → Budgets & alerts), np. 5 zł miesięcznie, żeby przekroczenie limitów nie zaskoczyło rachunkiem. Nie wdrażamy żadnych płatności.
+- Firebase Auth i Firestore działają wyłącznie w darmowych limitach (jedna rodzina to dziesiątki operacji dziennie).
+- **Decyzja L0 (Cezary Rogowski):** Nie szukamy ani nie uruchamiamy płatnych planów biznesowych Google Cloud. Ekosystem pozostaje ściśle w modelu **ZERO COST**. Jeśli w przyszłości darmowe limity Firestore zbliżyłyby się do progu, zamiast płatnego planu Google Cloud przygotujemy bezpłatne rozwiązanie na **Cloudflare** (Workers + D1 / KV).
 
-## Szkic informacji o przetwarzaniu danych (do akceptacji Czarka, nie publikować bez zgody)
+## Informacja o przetwarzaniu danych (opublikowana 2026-12-13 na `/rodzina/#prywatnosc` i `/polityka-prywatnosci#rodzina`)
 
 > **Twoje dane w aplikacji Rodzina**
 > Gdy logujesz się kontem Google, przechowujemy: identyfikator konta, nazwę i adres e-mail z konta Google oraz dane, które sam wpisujesz do planera (kalendarz, zadania, zakupy, posiłki, ważne daty, intencje modlitwy, budżet). Dane planera widzą wyłącznie członkowie Twojej rodziny. Dane przechowuje Google w usłudze Firebase (Firestore) w ramach projektu Christian Culture. Zdjęcie rodziny nie jest wysyłane na serwer — zostaje w Twojej przeglądarce. Nie sprzedajemy danych i nie używamy ich do reklam.
 >
-> **Usunięcie konta i danych:** możesz poprosić o usunięcie swojej rodziny i wszystkich jej danych, pisząc do administratora Christian Culture. Po potwierdzeniu tożsamości usuniemy pokój rodzinny wraz z danymi planera. Członek rodziny może w każdej chwili opuścić rodzinę; głowa rodziny może usuwać członków.
+> **Usunięcie konta i danych:** możesz poprosić o usunięcie swojej rodziny i wszystkich jej danych, pisząc do administratora Christian Culture na adres `radiochristianculture@gmail.com`. Po potwierdzeniu tożsamości usuniemy pokój rodzinny wraz z danymi planera. Członek rodziny może w każdej chwili opuścić rodzinę; głowa rodziny może usuwać członków.
 >
-> Administratorem danych jest Fundacja Christian Culture (w organizacji) / Cezary Rogowski. Masz prawo dostępu do danych, ich sprostowania, usunięcia i przeniesienia.
+> Administratorem danych jest Christian Culture / Polskie Radio Christian Culture (Cezary Rogowski / Fundacja Christian Culture w organizacji). Masz prawo dostępu do danych, ich sprostowania, usunięcia i przeniesienia.
 
-Uwagi do decyzji Czarka: adres kontaktowy do wniosków o usunięcie danych, ostateczny administrator (fundacja po rejestracji), region bazy Firestore (preferowana UE), retencja kopii zapasowych.
+Uwagi uzupełniające na kolejne etapy: docelowa nazwa Fundacji po zakończeniu rejestracji, wybór regionu UE dla nowych baz oraz retencja kopii przy przeniesieniu ewentualnego etapu skalowania na Cloudflare.
 
 ## Etap 2 (następny krok)
 
