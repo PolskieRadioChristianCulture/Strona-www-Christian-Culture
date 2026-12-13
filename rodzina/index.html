@@ -1358,23 +1358,26 @@ document.addEventListener("visibilitychange", () => { if (document.hidden) saveN
 
 /* ================= ZAPROSZENIA E-MAIL (etap D) =================
    Panel „Moja rodzina” + karta zaproszenia z linku ?zaproszenie=<token>.
-   Funkcje serwerowe (etap B, region europe-west1): sendFamilyInvites,
+   Warstwa bez Blaze (adapter zaproszenia-bez-blaze.js + Worker): sendFamilyInvites,
    getInvitePreview, acceptFamilyInvite, revokeFamilyInvite, removeFamilyMember.
    Kontrakt błędów: funkcja zwraca details.reason (kod, np. "expired",
    "email-mismatch") i opcjonalnie details.invitedEmail / currentEmail /
    expiresAt / freeSlots — interfejs mapuje je na komunikaty po polsku.
    Tryb demo bez logowania działa jak dotychczas. */
-import { getFunctions, httpsCallable }
-  from "https://www.gstatic.com/firebasejs/10.9.0/firebase-functions.js";
+import { sendFamilyInvites as _sendFamilyInvites, getInvitePreview as _getInvitePreview,
+  acceptFamilyInvite as _acceptFamilyInvite, revokeFamilyInvite as _revokeFamilyInvite,
+  removeFamilyMember as _removeFamilyMember, scrubOldInvites as _scrubOldInvites }
+  from "./zaproszenia-bez-blaze.js";
 
 const FAMILY_SEATS = 8;          /* limit miejsc w rodzinie (decyzja Czarka) */
 const INVITE_VALID_DAYS = 7;     /* ważność zaproszenia (decyzja Czarka) */
-const functionsSvc = getFunctions(getApp(), "europe-west1");
-const callSendInvites = httpsCallable(functionsSvc, "sendFamilyInvites");
-const callInvitePreview = httpsCallable(functionsSvc, "getInvitePreview");
-const callAcceptInvite = httpsCallable(functionsSvc, "acceptFamilyInvite");
-const callRevokeInvite = httpsCallable(functionsSvc, "revokeFamilyInvite");
-const callRemoveMember = httpsCallable(functionsSvc, "removeFamilyMember");
+/* Droga bez Blaze: zapisy Firestore pod regułami + Worker wysyłki.
+   Kontrakt jak httpsCallable: wynik w { data }. */
+const callSendInvites = async (a) => ({ data: await _sendFamilyInvites(db, user, a) });
+const callInvitePreview = async (a) => ({ data: await _getInvitePreview(db, a.token) });
+const callAcceptInvite = async (a) => ({ data: await _acceptFamilyInvite(db, user, a.token) });
+const callRevokeInvite = async (a) => ({ data: await _revokeFamilyInvite(db, user, a) });
+const callRemoveMember = async (a) => ({ data: await _removeFamilyMember(db, user, a) });
 
 let isOwner = false, ownerUid = null;
 let familyMembers = [], familyInvites = [];
