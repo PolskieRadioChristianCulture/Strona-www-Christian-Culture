@@ -789,6 +789,7 @@ window.__rodzinaSnapshot=function(){return{
  events:JSON.stringify(events),tasks:JSON.stringify(tasks),shop:JSON.stringify(shop),
  meals:JSON.stringify(meals),dates:JSON.stringify(dates),prayers:JSON.stringify(prayers),
  budget:JSON.stringify({income:income,expenses:expenses})}};
+var demoInitial=window.__rodzinaSnapshot();
 window.__rodzinaApply=function(section,data){
  try{var v=JSON.parse(data)}catch(e){return false}
  if(section==="events"&&v&&typeof v==="object")events=v;
@@ -800,6 +801,9 @@ window.__rodzinaApply=function(section,data){
  else if(section==="budget"&&v&&Array.isArray(v.expenses)){income=+v.income||0;expenses=v.expenses}
  else return false;
  renderAllPlanner();return true};
+window.__rodzinaResetDemo=function(){
+ Object.keys(demoInitial).forEach(function(k){window.__rodzinaApply(k,demoInitial[k])});
+};
 window.__rodzinaToast=toast;
 
 /* ---------- INIT + REVEAL ---------- */
@@ -827,7 +831,7 @@ const panelTitle = $id("authPanelTitle"), panelText = $id("authPanelText");
 const createForm = $id("familyCreateForm"), authActions = $id("authActions");
 const SECTIONS = ["events","tasks","shop","meals","dates","prayers","budget"];
 let user = null, roomId = null, roomName = "", unsub = null, saveTimer = null;
-let lastSaved = {}, applyingRemote = false;
+let lastSaved = {}, applyingRemote = false, hadFamily = false;
 
 function toast(m){ if (window.__rodzinaToast) window.__rodzinaToast(m); }
 function showPanel(title, text, showCreate){
@@ -873,7 +877,7 @@ createForm.addEventListener("submit", async ev => {
     batch.set(doc(db, "lumina_family_rooms", user.uid, "lumina_family_members", user.uid), {
       roomId: user.uid, uid: user.uid, invitedBy: user.uid, state: "accepted", revision: 1,
       createdAt: now, updatedAt: now,
-      expiresAt: new Date(Date.now() + 3650*24*3600*1000) });
+      expiresAt: new Date(Date.now() + 3600*24*3600*1000) });
     await batch.commit();
     toast("Rodzina założona 🏠 Dane planera zapisują się teraz prywatnie dla Twojej rodziny.");
     await enterFamily(user.uid);
@@ -891,6 +895,7 @@ async function findFamily(){
 
 async function enterFamily(id){
   roomId = id;
+  hadFamily = true;
   try {
     const room = await getDoc(doc(db, "lumina_family_rooms", roomId));
     roomName = room.exists() ? (room.data().name || "Twoja rodzina") : "Twoja rodzina";
@@ -942,6 +947,10 @@ onAuthStateChanged(auth, async u => {
     authBtn.textContent = "Zaloguj się kontem Google";
     authStatus.textContent = "Tryb demo — bez logowania";
     panel.classList.remove("open");
+    if (hadFamily) {
+      hadFamily = false;
+      if (window.__rodzinaResetDemo) window.__rodzinaResetDemo();
+    }
     return;
   }
   authBtn.textContent = "Moja rodzina";

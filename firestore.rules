@@ -145,9 +145,14 @@ service cloud.firestore {
       allow get: if guardian(roomId) || accepted(roomId) || plannerMember(roomId);
       allow list, delete: if false;
       allow create: if selfCreateRoom(request.resource.data, roomId);
-      allow update: if (guardian(roomId) || plannerOwner(roomId)) && validRoom(request.resource.data) &&
-        request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name', 'slotUids', 'status', 'updatedAt']) &&
-        request.resource.data.updatedAt == request.time;
+      allow update: if request.resource.data.updatedAt == request.time &&
+        (
+          (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name', 'updatedAt']) &&
+            (plannerOwner(roomId) || guardian(roomId))) ||
+          (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name', 'slotUids', 'status', 'updatedAt']) &&
+            guardian(roomId))
+        ) &&
+        validRoom(request.resource.data);
 
       match /lumina_family_members/{uid} {
         allow get: if (signed() && kidGate() && uid == request.auth.uid) || guardian(roomId) ||

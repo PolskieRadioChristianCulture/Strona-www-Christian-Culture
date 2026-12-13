@@ -62,7 +62,7 @@ test('default candidate is disabled and does not query Firestore', async () => {
     assert.equal(f.state.query, undefined);
     c.dispose();
 });
-test('only the stored guardian can invite; pending slots count towards four', async () => {
+test('only the stored guardian can invite; pending slots count towards eight', async () => {
     const f = fixture();
     f.signIn('member');
     await assert.rejects(f.client.invite('test-family', 'fourth'), { code: 'family/guardian-only' });
@@ -70,8 +70,12 @@ test('only the stored guardian can invite; pending slots count towards four', as
     assert.deepEqual(await f.client.invite('test-family', 'fourth'), { state: 'pending' });
     assert.equal(f.docs.get(ROOM).slotUids.length, 4);
     assert.equal(f.docs.get(membership('fourth')).state, 'pending');
-    await assert.rejects(f.client.invite('test-family', 'fifth'), { code: 'family/room-full' });
     await assert.rejects(f.client.invite('test-family', 'fourth'), { code: 'family/already-invited' });
+    for (const extra of ['fifth', 'sixth', 'seventh', 'eighth']) {
+        assert.deepEqual(await f.client.invite('test-family', extra), { state: 'pending' });
+    }
+    assert.equal(f.docs.get(ROOM).slotUids.length, 8);
+    await assert.rejects(f.client.invite('test-family', 'ninth'), { code: 'family/room-full' });
 });
 test('invite acceptance reads only own invitation, not room or members list', async () => {
     const f = fixture(); f.signIn('pending');
