@@ -248,6 +248,10 @@ test('planner sections: accepted member without PIN can read/write planner, chat
     await fs.setDoc(fs.doc(member.db, path), {
         schemaVersion: 1, data: '[]', updatedBy: 'member', updatedAt: fs.serverTimestamp() });
     assert.equal((await get(member, path)).data().data, '[]');
+    const heroPath = `${root}/planner_sections/hero`;
+    await fs.setDoc(fs.doc(member.db, heroPath), {
+        schemaVersion: 1, data: '{"src":"data:image/webp;base64,AA=="}', updatedBy: 'member', updatedAt: fs.serverTimestamp() });
+    assert.equal((await fs.getDocs(fs.query(fs.collection(member.db, `${root}/planner_sections`), fs.limit(8)))).size, 2);
     assert.equal((await get(member, root)).data().name, 'Rodzina TEST');
     // Chat messages stay strictly PIN-protected even when planner works without PIN.
     await deny(queryMessages(member));

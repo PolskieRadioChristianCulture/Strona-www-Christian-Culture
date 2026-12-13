@@ -103,7 +103,7 @@ html[data-theme="dark"] .btn-black{background:#fff;color:#0b0b10}
 @media(max-width:640px){.hero-in{padding:28px 20px 24px}.hero-clock{display:none}}
 
 
-/* hero: własne zdjęcie rodziny (wgrywane lokalnie, bez serwera) */
+/* hero: własne zdjęcie rodziny (trwały zapis lokalny i synchronizacja rodziny) */
 .hero-photo-actions{position:absolute;right:18px;bottom:18px;z-index:3;display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
 .hero-upload{display:inline-flex;align-items:center;gap:9px;padding:10px 15px;min-height:44px;border-radius:999px;border:1.5px solid rgba(255,255,255,.9);background:rgba(5,5,8,.58);color:#fff;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);cursor:pointer;font-weight:700;font-size:13.5px;line-height:1;box-shadow:0 10px 24px -12px rgba(0,0,0,.55);transition:border-color .18s ease,background .18s ease,color .18s ease}
 .hero-upload:hover{border-color:var(--orange2);color:var(--orange2);background:rgba(5,5,8,.78)}
@@ -578,22 +578,142 @@ heroFile.addEventListener("change",function(){
  var f=heroFile.files&&heroFile.files[0];
  if(!f)return;
  if(!/^image\//.test(f.type)){toast("Wybierz plik graficzny, np. zdjęcie JPG lub PNG");heroFile.value="";return}
- if(heroCustomUrl)URL.revokeObjectURL(heroCustomUrl);
- heroCustomUrl=URL.createObjectURL(f);
- heroImg.src=heroCustomUrl;
- heroImg.classList.add("custom");
- heroImg.alt="Twoje zdjęcie rodziny jako grafika główna planera Rodzina Christian Culture";
- heroReset.hidden=false;
- toast("Twoje zdjęcie rodziny jest teraz grafiką Hero 🏠");
+ prepareHeroDataUrl(f,function(err,dataUrl){
+  if(err||!dataUrl){toast("Nie udało się zapisać tej grafiki. Spróbuj mniejsze zdjęcie JPG, PNG lub WebP.");heroFile.value="";return}
+  heroUserTouched=true;
+  applyHeroVisual(dataUrl);
+  saveHeroLocal(dataUrl);
+  if(window.__rodzinaSaveNow)window.__rodzinaSaveNow();
+  toast("Twoje zdjęcie rodziny zostało zapisane jako grafika Hero 🏠");
+ });
 });
 heroReset.addEventListener("click",function(){
- if(heroCustomUrl){URL.revokeObjectURL(heroCustomUrl);heroCustomUrl=null}
- heroImg.src=heroOriginal;
- heroImg.classList.remove("custom");
- heroImg.alt="Rodzina wspólnie planująca tydzień przy kuchennym stole — kalendarz, tablet i otwarta Biblia";
- heroFile.value="";heroReset.hidden=true;
+ heroUserTouched=true;
+ applyHeroVisual(null);
+ saveHeroLocal(null);
+ heroFile.value="";
+ if(window.__rodzinaSaveNow)window.__rodzinaSaveNow();
  toast("Przywrócono oryginalną grafikę Hero");
 });
+
+var HERO_LS_KEY="cc_rodzina_hero_v1";
+var HERO_IDB_NAME="cc_rodzina_media_v1";
+var HERO_IDB_STORE="kv";
+var HERO_IDB_KEY="hero_custom_v1";
+var HERO_MAX_BYTES=82000;
+var HERO_ALT_DEFAULT="Rodzina wspólnie planująca tydzień przy kuchennym stole — kalendarz, tablet i otwarta Biblia";
+var HERO_ALT_CUSTOM="Twoje zdjęcie rodziny jako grafika główna planera Rodzina Christian Culture";
+var heroUserTouched=false;
+
+function isValidHeroDataUrl(src){
+ return typeof src==="string"&&/^data:image\/(webp|jpeg|jpg|png|gif);base64,/i.test(src)&&src.length<=95000;
+}
+function applyHeroVisual(src){
+ if(isValidHeroDataUrl(src)){
+  heroCustomUrl=src;
+  heroImg.src=src;
+  heroImg.classList.add("custom");
+  heroImg.alt=HERO_ALT_CUSTOM;
+  heroReset.hidden=false;
+ }else{
+  heroCustomUrl=null;
+  heroImg.src=heroOriginal;
+  heroImg.classList.remove("custom");
+  heroImg.alt=HERO_ALT_DEFAULT;
+  heroReset.hidden=true;
+ }
+}
+function idbHeroOp(mode,val,cb){
+ try{
+  if(!window.indexedDB){if(cb)cb(null);return}
+  var req=window.indexedDB.open(HERO_IDB_NAME,1);
+  req.onupgradeneeded=function(ev){
+   var d=ev.target.result;
+   if(!d.objectStoreNames.contains(HERO_IDB_STORE))d.createObjectStore(HERO_IDB_STORE);
+  };
+  req.onerror=function(){if(cb)cb(null)};
+  req.onsuccess=function(ev){
+   var d=ev.target.result;
+   try{
+    var tx=d.transaction(HERO_IDB_STORE,mode==="get"?"readonly":"readwrite");
+    var st=tx.objectStore(HERO_IDB_STORE);
+    var op=mode==="get"?st.get(HERO_IDB_KEY):(mode==="set"?st.put(val,HERO_IDB_KEY):st.delete(HERO_IDB_KEY));
+    op.onsuccess=function(){if(cb)cb(mode==="get"?op.result:true)};
+    op.onerror=function(){if(cb)cb(null)};
+    tx.oncomplete=function(){try{d.close()}catch(e){}};
+   }catch(e){try{d.close()}catch(_){} if(cb)cb(null)}
+  };
+ }catch(e){if(cb)cb(null)}
+}
+function saveHeroLocal(dataUrl){
+ try{
+  if(dataUrl&&isValidHeroDataUrl(dataUrl))window.localStorage.setItem(HERO_LS_KEY,dataUrl);
+  else window.localStorage.removeItem(HERO_LS_KEY);
+ }catch(e){}
+ idbHeroOp(dataUrl?"set":"del",dataUrl||null);
+}
+function restoreHeroLocal(){
+ try{
+  var cached=window.localStorage.getItem(HERO_LS_KEY);
+  if(isValidHeroDataUrl(cached))applyHeroVisual(cached);
+ }catch(e){}
+ idbHeroOp("get",null,function(val){
+  if(!heroUserTouched&&!heroCustomUrl&&isValidHeroDataUrl(val)){
+   applyHeroVisual(val);
+   try{window.localStorage.setItem(HERO_LS_KEY,val)}catch(e){}
+  }
+ });
+}
+function prepareHeroDataUrl(file,cb){
+ var reader=new FileReader();
+ reader.onerror=function(){cb(new Error("read_error"))};
+ reader.onload=function(){
+  var raw=String(reader.result||"");
+  if(isValidHeroDataUrl(raw)&&raw.length<=HERO_MAX_BYTES&&!/^data:image\/svg/i.test(raw)){
+   cb(null,raw);return;
+  }
+  var img=new Image();
+  img.onerror=function(){
+   if(isValidHeroDataUrl(raw))cb(null,raw);
+   else cb(new Error("decode_error"));
+  };
+  img.onload=function(){
+   var nw=img.naturalWidth||0,nh=img.naturalHeight||0;
+   if(!nw||!nh){cb(new Error("empty_image"));return}
+   var widths=[1280,960,720,540];
+   var quals=[0.84,0.72,0.60,0.46];
+   var chosen=null;
+   var canvas=document.createElement("canvas");
+   var ctx=canvas.getContext&&canvas.getContext("2d");
+   if(!ctx){
+    if(isValidHeroDataUrl(raw))cb(null,raw);
+    else cb(new Error("no_canvas"));
+    return;
+   }
+   for(var wi=0;wi<widths.length&&!chosen;wi++){
+    var maxW=widths[wi];
+    var scale=Math.min(1,maxW/Math.max(nw,nh));
+    canvas.width=Math.max(1,Math.round(nw*scale));
+    canvas.height=Math.max(1,Math.round(nh*scale));
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    ctx.drawImage(img,0,0,canvas.width,canvas.height);
+    var mimes=["image/webp","image/jpeg"];
+    for(var mi=0;mi<mimes.length&&!chosen;mi++){
+     for(var qi=0;qi<quals.length;qi++){
+      var out="";
+      try{out=canvas.toDataURL(mimes[mi],quals[qi])}catch(e){out=""}
+      if(isValidHeroDataUrl(out)&&out.length<=HERO_MAX_BYTES){chosen=out;break}
+     }
+    }
+   }
+   if(chosen)cb(null,chosen);
+   else cb(new Error("too_large"));
+  };
+  img.src=raw;
+ };
+ reader.readAsDataURL(file);
+}
+restoreHeroLocal();
 
 /* Niedziela — początek tygodnia biblijnego; tydzień kończy się w szabat (sobotę) */
 function sundayOfWeek(d){var x=new Date(d.getFullYear(),d.getMonth(),d.getDate());x.setDate(x.getDate()-x.getDay());return x}
@@ -826,8 +946,9 @@ function renderAllPlanner(){renderWeek();renderEvents();renderTasks();renderShop
 window.__rodzinaSnapshot=function(){return{
  events:JSON.stringify(events),tasks:JSON.stringify(tasks),shop:JSON.stringify(shop),
  meals:JSON.stringify(meals),dates:JSON.stringify(dates),prayers:JSON.stringify(prayers),
- budget:JSON.stringify({income:income,expenses:expenses})}};
-var demoInitial=window.__rodzinaSnapshot();
+ budget:JSON.stringify({income:income,expenses:expenses}),
+ hero:JSON.stringify({src:heroCustomUrl||null})}};
+var demoInitial=Object.assign(window.__rodzinaSnapshot(),{hero:JSON.stringify({src:null})});
 window.__rodzinaApply=function(section,data){
  try{var v=JSON.parse(data)}catch(e){return false}
  if(section==="events"&&v&&typeof v==="object")events=v;
@@ -837,6 +958,13 @@ window.__rodzinaApply=function(section,data){
  else if(section==="dates"&&Array.isArray(v))dates=v;
  else if(section==="prayers"&&Array.isArray(v))prayers=v;
  else if(section==="budget"&&v&&Array.isArray(v.expenses)){income=+v.income||0;expenses=v.expenses}
+ else if(section==="hero"&&v&&typeof v==="object"&&("src" in v)){
+  var nextSrc=(typeof v.src==="string"&&isValidHeroDataUrl(v.src))?v.src:null;
+  heroUserTouched=true;
+  applyHeroVisual(nextSrc);
+  saveHeroLocal(nextSrc);
+  return true;
+ }
  else return false;
  renderAllPlanner();return true};
 window.__rodzinaResetDemo=function(){
@@ -867,7 +995,7 @@ const $id = id => document.getElementById(id);
 const authBtn = $id("authBtn"), authStatus = $id("authStatus"), panel = $id("authPanel");
 const panelTitle = $id("authPanelTitle"), panelText = $id("authPanelText");
 const createForm = $id("familyCreateForm"), authActions = $id("authActions");
-const SECTIONS = ["events","tasks","shop","meals","dates","prayers","budget"];
+const SECTIONS = ["events","tasks","shop","meals","dates","prayers","budget","hero"];
 let user = null, roomId = null, roomName = "", unsub = null, saveTimer = null;
 let lastSaved = {}, applyingRemote = false, hadFamily = false;
 
@@ -945,17 +1073,19 @@ async function enterFamily(id){
     "Zapraszanie kolejnych członków rodziny dodamy w kolejnym etapie.", false);
   if (unsub) unsub();
   lastSaved = {};
-  unsub = onSnapshot(query(collection(db, "lumina_family_rooms", roomId, "planner_sections"), limit(7)),
+  unsub = onSnapshot(query(collection(db, "lumina_family_rooms", roomId, "planner_sections"), limit(8)),
     snap => {
       applyingRemote = true;
+      let remoteHasHero = false;
       snap.forEach(d => {
+        if (d.id === "hero") remoteHasHero = true;
         if (SECTIONS.includes(d.id) && d.data().data && d.data().data !== lastSaved[d.id]) {
           if (window.__rodzinaApply(d.id, d.data().data)) lastSaved[d.id] = d.data().data;
         }
       });
       applyingRemote = false;
-      // Pierwsze wejście bez danych w chmurze: zapisz obecny stan jako startowy.
-      if (snap.empty) saveNow();
+      // Pierwsze wejście bez danych (lub bez sekcji hero) w chmurze: zapisz obecny stan.
+      if (snap.empty || !remoteHasHero) saveNow();
     },
     e => toast(errText(e)));
   clearInterval(saveTimer);
@@ -971,10 +1101,17 @@ async function saveNow(){
         await setDoc(doc(db, "lumina_family_rooms", roomId, "planner_sections", section), {
           schemaVersion: 1, data: snap[section], updatedBy: user.uid, updatedAt: serverTimestamp() });
         lastSaved[section] = snap[section];
-      } catch (e) { toast(errText(e)); return; }
+      } catch (e) {
+        if (section === "hero" && String(e && e.code || "").includes("permission-denied")) {
+          console.warn("Hero cloud sync oczekuje na aktywację reguły hero:", e);
+          continue;
+        }
+        toast(errText(e)); return;
+      }
     }
   }
 }
+window.__rodzinaSaveNow = saveNow;
 document.addEventListener("visibilitychange", () => { if (document.hidden) saveNow(); });
 
 onAuthStateChanged(auth, async u => {

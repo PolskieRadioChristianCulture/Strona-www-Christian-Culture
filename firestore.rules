@@ -57,7 +57,7 @@ service cloud.firestore {
       return plannerMember(roomId) && get(root).data.ownerUid == request.auth.uid;
     }
     function validPlannerSection(d, section) {
-      return section in ['events', 'tasks', 'shop', 'meals', 'dates', 'prayers', 'budget'] &&
+      return section in ['events', 'tasks', 'shop', 'meals', 'dates', 'prayers', 'budget', 'hero'] &&
         d.keys().hasAll(['schemaVersion', 'data', 'updatedBy', 'updatedAt']) &&
         d.keys().hasOnly(['schemaVersion', 'data', 'updatedBy', 'updatedAt']) &&
         d.schemaVersion == 1 && d.data is string && d.data.size() <= 100000 &&
@@ -181,7 +181,7 @@ service cloud.firestore {
       // JSON payload validated by size; only accepted family members.
       match /planner_sections/{section} {
         allow get: if plannerMember(roomId);
-        allow list: if plannerMember(roomId) && request.query.limit != null && request.query.limit <= 7;
+        allow list: if plannerMember(roomId) && request.query.limit != null && request.query.limit <= 8;
         allow create, update: if plannerMember(roomId) &&
           validPlannerSection(request.resource.data, section);
         allow delete: if false;
