@@ -1171,7 +1171,7 @@
       var displayedScore = 0;
       function addPoints(key, pts){
         if (awarded[key]) return 0;
-        awarded[key] = true;
+        awarded[key] = pts || true;
         totalScore += pts; savePlay();
         var pill = scoreEl.parentElement;
         pill.classList.remove('bump'); void pill.offsetWidth; pill.classList.add('bump');
@@ -3072,7 +3072,9 @@ document.getElementById('shareResult').onclick=async()=>{
   }catch(error){if(error.name!=='AbortError')output.textContent=text+' '+url}
 };
 
+var syncChanged;
 function savePlay(){
+  if(syncChanged)syncChanged();
   try{localStorage.setItem(saveKey,JSON.stringify({lastGame,levelState,levelsDone,totalScore,awarded}))}
   catch{document.querySelector('#storageNote').textContent=tr('Zapis niedostępny. Punkty pozostaną tylko do zamknięcia strony.','Storage unavailable. Progress lasts until you leave the page.')}
 }
@@ -3115,6 +3117,21 @@ function openFromHash(){
       /* ---------- start: selektory poziomów ---------- */
       ['krzyzowka', 'rebusy', 'quiz', 'werset', 'memory', 'niepasuje', 'kalambury'].forEach(function(g){ buildPicker(g); });
 
+      if(saveKey.startsWith('ccplay.v1.user.')){
+  Promise.all([import('/lumina-db.js'),import('./play-sync.js')]).then(([api,sync])=>{
+    const current=api.getFirebaseAuthUser;
+    const user=current();
+    if(!user?.uid||saveKey!=='ccplay.v1.user.'+user.uid)return;
+    syncChanged=sync.setup({user,current,tr,games,read:()=>({awarded,totalScore,levelsDone}),apply:s=>{
+      awarded=s.awarded;
+      games.forEach(g=>Object.assign(levelsDone[g],s.levelsDone[g]));
+      scoreEl.textContent=displayedScore=totalScore=s.totalScore;
+      refreshMenuProgress();
+      const notify=syncChanged;
+      try{syncChanged=null;games.forEach(buildPicker);savePlay()}finally{syncChanged=notify}
+    }});
+  }).catch(()=>{document.querySelector('#playAccount output').textContent=tr('Synchronizacja niedostępna.','Sync unavailable.')});
+}
       /* ================= EFEKTY PREMIUM ================= */
       // tło: unoszące się pomarańczowe drobiny
       (function(){
