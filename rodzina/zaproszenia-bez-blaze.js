@@ -6,7 +6,7 @@
 // błędy z .details.reason.
 import {
   doc, collection, getDoc, getDocs, query, where, limit,
-  writeBatch, runTransaction, serverTimestamp, Timestamp, deleteField,
+  writeBatch, runTransaction, serverTimestamp, Timestamp, deleteField, arrayUnion,
 } from 'https://www.gstatic.com/firebasejs/10.9.0/firebase-firestore.js';
 
 const MAX_MEMBERS = 8;
@@ -119,7 +119,7 @@ export async function sendFamilyInvites(db, user, { roomId, emails: input, resen
       }
       const token = generateToken();
       const tokenHash = await sha256Hex(token);
-      const expiresAtMs = nowMs + TOKEN_TTL_MS;
+      const expiresAtMs = nowMs + TOKEN_TTL_MS - 5 * 60 * 1000;
       const inviteRef = pending ? doc(invitesCol, pending.id) : doc(invitesCol);
       if (pending?.tokenHash && pending.tokenHash !== tokenHash) {
         tx.delete(doc(db, 'family_invite_tokens', pending.tokenHash));
@@ -137,7 +137,7 @@ export async function sendFamilyInvites(db, user, { roomId, emails: input, resen
         acceptedUid: null, acceptedAt: null, terminalAt: null, emailScrubbedAt: null,
       });
       tx.set(doc(db, 'family_invite_tokens', tokenHash), {
-        roomId, inviteId: inviteRef.id,
+        roomId, inviteId: inviteRef.id, ownerUid: room.ownerUid,
         invitedByName: (user.displayName || 'Głowa rodziny').slice(0, 80),
         familyName: (room.name || 'Rodzina Christian Culture').slice(0, 80),
         maskedEmail: maskEmail(email), status: 'pending',
@@ -227,18 +227,15 @@ export async function acceptFamilyInvite(db, user, token) {
   if (!tokenSnap.exists()) {
     throw err('not-found', 'To zaproszenie nie jest już aktywne. Poproś o nowe zaproszenie.');
   }
-  const { roomId, inviteId, familyName, maskedEmail } = tokenSnap.data();
+  const { roomId, inviteId, familyName, maskedEmail, ownerUid } = tokenSnap.data();
   if (!user.emailVerified || normalizeEmail(user.email) === null) {
     throw err('email-mismatch', 'Adres konta Google nie jest zweryfikowany.',
       { invitedEmail: maskedEmail, currentEmail: user.email || null });
   }
   const roomRef = doc(db, 'lumina_family_rooms', roomId);
   const memberRef = doc(roomRef, 'lumina_family_members', user.uid);
-  const [roomSnap, memberSnap] = await Promise.all([getDoc(roomRef), getDoc(memberRef)]);
-  if (!roomSnap.exists()) throw err('not-found', 'Nie znaleziono rodziny.');
-  const room = roomSnap.data();
-  const alreadyMember = memberSnap.exists() && memberSnap.data().state === 'accepted' &&
-    room.slotUids.includes(user.uid);
+  const memberSnap = await getDoc(memberRef);
+  const alreadyMember = memberSnap.exists() && memberSnap.data().state === 'accepted';
   const inviteRef = doc(roomRef, 'family_invites', inviteId);
   const batch = writeBatch(db);
   batch.update(inviteRef, {
@@ -248,20 +245,16 @@ export async function acceptFamilyInvite(db, user, token) {
   });
   batch.delete(tokenRef);
   if (!alreadyMember) {
-    if (room.slotUids.length >= MAX_MEMBERS) {
-      throw err('family-full', 'Rodzina ma już komplet 8 osób. Porozmawiaj z głową rodziny.',
-        { freeSlots: 0 });
-    }
     batch.update(roomRef, {
-      slotUids: [...room.slotUids, user.uid], updatedAt: serverTimestamp(),
+      slotUids: arrayUnion(user.uid), updatedAt: serverTimestamp(),
     });
     const old = memberSnap.exists() ? memberSnap.data() : null;
     batch.set(memberRef, {
-      roomId, uid: user.uid, invitedBy: room.ownerUid, state: 'accepted',
+      roomId, uid: user.uid, invitedBy: ownerUid || roomId, state: 'accepted',
       revision: Math.min((old?.revision || 0) + 1, 3),
       createdAt: old?.createdAt || serverTimestamp(),
       updatedAt: serverTimestamp(),
-      expiresAt: Timestamp.fromMillis(Date.now() + 3650 * 24 * 60 * 60 * 1000),
+      expiresAt: Timestamp.fromMillis(Date.now() + 3600 * 24 * 60 * 60 * 1000),
       inviteTokenHash: tokenHash, email: normalizeEmail(user.email),
     });
   }
@@ -277,7 +270,7 @@ export async function acceptFamilyInvite(db, user, token) {
   return {
     status: alreadyMember ? 'already-member' : 'accepted',
     ...(alreadyMember ? { reason: 'already-member' } : {}),
-    roomId, familyName: familyName || room.name || null,
+    roomId, familyName: familyName || null,
   };
 }
 
