@@ -764,6 +764,30 @@ nav.games button[data-go="home"]{display:grid;place-items:center;min-width:44px;
 nav.games button[data-go="home"][aria-current="true"],nav.games button[data-go="home"]:hover{background:#304968;color:white;border-color:#95abc4}
 nav.games button[data-go="home"]:focus-visible{outline:3px solid #ff7a00;outline-offset:2px}
 .appbar svg{vertical-align:middle}
+
+      /* Kontrast krzyżówki (2026-12-13): tło siatki nadal zlane z tłem strony,
+         ale pola, litery, numery i aktywne hasło wyraźnie mocniejsze. */
+      body .cw-grid{background:var(--bg);border:none;box-shadow:none}
+      body .cw-cell{background:#ffffff;border:2px solid #857d6e;box-shadow:inset 0 0 0 1px rgba(23,20,15,.08)}
+      body .cw-cell.black{background:transparent;border-color:transparent;box-shadow:none}
+      body .cw-cell input{color:#0d0b08;font-weight:900}
+      body .cw-cell .cw-num{color:#423c30;font-weight:900;font-size:.62rem}
+      body .cw-grid.dense .cw-cell .cw-num{font-size:.52rem}
+      body .cw-cell.in-word{background:#ffd3a1;border-color:#c95a08}
+      body .cw-cell.active-cell{background:#ffae57;box-shadow:inset 0 0 0 3px #a83e02}
+      body .cw-cell:focus-within{box-shadow:0 8px 18px rgba(232,93,4,.45),inset 0 0 0 3px #a83e02}
+      body .cw-clue{border-bottom:1.5px solid #c9c2b2}
+      body .cw-clue b{color:#9a3d02;font-weight:900}
+      body .cw-clue.active{background:#ffd3a1;outline:2px solid #c95a08;font-weight:700}
+      [data-theme="dark"] .cw-cell{background:#262219;border-color:#8a7f6c;box-shadow:inset 0 0 0 1px rgba(244,241,234,.10)}
+      [data-theme="dark"] .cw-cell.black{background:transparent;border-color:transparent;box-shadow:none}
+      [data-theme="dark"] .cw-cell input{color:#ffffff}
+      [data-theme="dark"] .cw-cell .cw-num{color:#e6ddcb}
+      [data-theme="dark"] .cw-cell.in-word{background:#633a0a;border-color:#ff9440}
+      [data-theme="dark"] .cw-cell.active-cell{background:#96550e;box-shadow:inset 0 0 0 3px #ffb15e}
+      [data-theme="dark"] .cw-clue{border-bottom-color:#57503f}
+      [data-theme="dark"] .cw-clue b{color:#ffb15e}
+      [data-theme="dark"] .cw-clue.active{background:#633a0a;outline-color:#ff9440}
 </style></head>
   <body>
     <canvas id="bgFx" aria-hidden="true"></canvas>
