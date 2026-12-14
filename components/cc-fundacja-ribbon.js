@@ -41,7 +41,7 @@
 
   function formatPln(val) {
     var n = Math.round(Number(val));
-    if (!Number.isFinite(n)) return '240 zł';
+    if (!Number.isFinite(n)) return '300 zł';
     return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0') + ' zł';
   }
 
@@ -119,8 +119,8 @@
     ].join('') : [
       '<div class="cc-fr-inner">',
       '  <div class="cc-fr-copy">',
-      '    <span class="cc-fr-desk">❤️ Pomóż założyć Fundację Christian Culture (<span data-cc-fr-amount>240 zł</span> / <span data-cc-fr-goal>2 550 zł</span>) • 🎁 Album muzyczny w prezencie</span>',
-      '    <span class="cc-fr-mob">❤️ Fundacja CC <span class="cc-fr-mob-amounts">(<span data-cc-fr-amount>240 zł</span> / <span data-cc-fr-goal>2 550 zł</span>)</span><span class="cc-fr-mob-gift">🎁 Album w prezencie</span></span>',
+      '    <span class="cc-fr-desk">❤️ Pomóż założyć Fundację Christian Culture (<span data-cc-fr-amount>300 zł</span> / <span data-cc-fr-goal>2 550 zł</span>) • 🎁 Album muzyczny w prezencie</span>',
+      '    <span class="cc-fr-mob">❤️ Fundacja CC <span class="cc-fr-mob-amounts">(<span data-cc-fr-amount>300 zł</span> / <span data-cc-fr-goal>2 550 zł</span>)</span><span class="cc-fr-mob-gift">🎁 Album w prezencie</span></span>',
       '  </div>',
       '  <a class="cc-fr-btn" href="' + supportUrl + '">wspieramTO</a>',
       '  <button type="button" class="cc-fr-close" aria-label="Zamknij pasek zbiórki" title="Zamknij">&times;</button>',
