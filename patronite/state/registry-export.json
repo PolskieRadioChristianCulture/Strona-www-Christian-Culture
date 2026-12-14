@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-09T15:00:01.524Z",
+  "exportedAt": "2026-12-14T06:00:01.428Z",
   "flags": [
     {
       "key": "kill_switch",
@@ -14,8 +14,8 @@
       "updated_by": "owner_l0_2026-11-20"
     }
   ],
-  "jobsCount": 7,
-  "zrzutkaJobsCount": 7,
+  "jobsCount": 8,
+  "zrzutkaJobsCount": 8,
   "jobs": [
     {
       "job_id": "PAT-20261123-mission-report",
@@ -968,6 +968,142 @@
           "created_at": "2026-12-09T15:00:01.148Z"
         }
       ]
+    },
+    {
+      "job_id": "PAT-20261214-mission-report",
+      "created_at": "2026-12-14T06:00:01.099Z",
+      "scheduled_for": "2026-12-14T09:00:00+01:00",
+      "prep_at": "2026-12-14T07:00:00+01:00",
+      "series_type": "mission-report",
+      "title": "Dziennik Misji: Dział CC Pomoc otwarty dla osób szukających wsparcia",
+      "topic_key": "src-cc-pomoc-portal",
+      "content_hash": "cb0c5b3c1445bf6ba31154a764e76d199a8238ef432346514549c4f1d3ce25e8",
+      "sources_json": "[{\"sourceName\":\"polskieradio.cc/help\",\"sourceRef\":\"help.html + cc-pomoc/\",\"verifiedDate\":\"2026-12-14\",\"status\":\"ZREALIZOWANE\",\"publicUrl\":\"https://polskieradio.cc/help\",\"claim\":\"Uruchomiliśmy dział CC Pomoc z szeroką bazą darmowych przewodników wsparcia kryzysowego\"}]",
+      "qa_status": "PASS",
+      "qa_details_json": "{\"overallStatus\":\"PASS\",\"passedCount\":12,\"totalCount\":12,\"failedChecks\":[],\"checks\":[{\"id\":\"sources_confirmed\",\"name\":\"Źródła informacji dostępne i potwierdzone\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Potwierdzono 1 źródło(a) faktów.\"},{\"id\":\"language_and_lengths\",\"name\":\"Poprawność językowa oraz limity redakcyjne\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Długości w normie (tytuł 68, zajawka 150, treść 1235).\"},{\"id\":\"no_unverified_promises\",\"name\":\"Brak niepotwierdzonych obietnic, klikbajtu i manipulacji\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw.\"},{\"id\":\"bible_quotes_verified\",\"name\":\"Cytaty biblijne i pełne nazwy ksiąg\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Brak cytatów wymagających korekty.\"},{\"id\":\"mission_doctrine_compliance\",\"name\":\"Zgodność doktrynalna i misyjna Christian Culture\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego.\"},{\"id\":\"graphic_dimensions\",\"name\":\"Grafika 1068 × 630 px i limit 10 MB\",\"passed\":true,\"status\":\"PASS\",\"message\":\"1068×630 png, 773 KB\"},{\"id\":\"logo_integrity\",\"name\":\"Oryginalne proporcje znaków Christian Culture i Patronite\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Proporcja lockupu nienaruszona (8.625).\"},{\"id\":\"safe_zones_and_alt\",\"name\":\"Napisy w bezpiecznych strefach + tekst alternatywny obrazu\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Strefa bezpieczna y<=434 (limit 495).\"},{\"id\":\"copyright_and_privacy\",\"name\":\"Prawa autorskie fotografii i ochrona prywatności\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zatwierdzone źródło foto CC: images/ogloszenia-infolinia-nadzieja.jpg\"},{\"id\":\"links_valid\",\"name\":\"Weryfikacja poprawności wszystkich odnośników\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zweryfikowano 1 link(i) w repozytorium polskieradio.cc.\"},{\"id\":\"not_duplicate\",\"name\":\"Brak powtórzeń z ostatnich 30 dni\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Temat i treść unikalne w oknie 30 dni.\"},{\"id\":\"visibility_config\",\"name\":\"Poprawna konfiguracja widoczności posta\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Widoczność ustawiona na: PUBLICZNY\"}]}",
+      "graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\drafts\\PAT-20261214-mission-report\\graphic-1068x630.png",
+      "square_graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\drafts\\PAT-20261214-mission-report\\promo-1080x1080.png",
+      "visibility": "PUBLICZNY",
+      "publish_status": "SZKIC",
+      "published_url": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\drafts\\PAT-20261214-mission-report",
+      "remote_post_id": "PAT-20261214-mission-report",
+      "verified_at": "2026-12-14T06:00:01.097Z",
+      "error_code": null,
+      "attempts": 1,
+      "sources": [
+        {
+          "sourceName": "polskieradio.cc/help",
+          "sourceRef": "help.html + cc-pomoc/",
+          "verifiedDate": "2026-12-14",
+          "status": "ZREALIZOWANE",
+          "publicUrl": "https://polskieradio.cc/help",
+          "claim": "Uruchomiliśmy dział CC Pomoc z szeroką bazą darmowych przewodników wsparcia kryzysowego"
+        }
+      ],
+      "qaDetails": {
+        "overallStatus": "PASS",
+        "passedCount": 12,
+        "totalCount": 12,
+        "failedChecks": [],
+        "checks": [
+          {
+            "id": "sources_confirmed",
+            "name": "Źródła informacji dostępne i potwierdzone",
+            "passed": true,
+            "status": "PASS",
+            "message": "Potwierdzono 1 źródło(a) faktów."
+          },
+          {
+            "id": "language_and_lengths",
+            "name": "Poprawność językowa oraz limity redakcyjne",
+            "passed": true,
+            "status": "PASS",
+            "message": "Długości w normie (tytuł 68, zajawka 150, treść 1235)."
+          },
+          {
+            "id": "no_unverified_promises",
+            "name": "Brak niepotwierdzonych obietnic, klikbajtu i manipulacji",
+            "passed": true,
+            "status": "PASS",
+            "message": "Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw."
+          },
+          {
+            "id": "bible_quotes_verified",
+            "name": "Cytaty biblijne i pełne nazwy ksiąg",
+            "passed": true,
+            "status": "PASS",
+            "message": "Brak cytatów wymagających korekty."
+          },
+          {
+            "id": "mission_doctrine_compliance",
+            "name": "Zgodność doktrynalna i misyjna Christian Culture",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego."
+          },
+          {
+            "id": "graphic_dimensions",
+            "name": "Grafika 1068 × 630 px i limit 10 MB",
+            "passed": true,
+            "status": "PASS",
+            "message": "1068×630 png, 773 KB"
+          },
+          {
+            "id": "logo_integrity",
+            "name": "Oryginalne proporcje znaków Christian Culture i Patronite",
+            "passed": true,
+            "status": "PASS",
+            "message": "Proporcja lockupu nienaruszona (8.625)."
+          },
+          {
+            "id": "safe_zones_and_alt",
+            "name": "Napisy w bezpiecznych strefach + tekst alternatywny obrazu",
+            "passed": true,
+            "status": "PASS",
+            "message": "Strefa bezpieczna y<=434 (limit 495)."
+          },
+          {
+            "id": "copyright_and_privacy",
+            "name": "Prawa autorskie fotografii i ochrona prywatności",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zatwierdzone źródło foto CC: images/ogloszenia-infolinia-nadzieja.jpg"
+          },
+          {
+            "id": "links_valid",
+            "name": "Weryfikacja poprawności wszystkich odnośników",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zweryfikowano 1 link(i) w repozytorium polskieradio.cc."
+          },
+          {
+            "id": "not_duplicate",
+            "name": "Brak powtórzeń z ostatnich 30 dni",
+            "passed": true,
+            "status": "PASS",
+            "message": "Temat i treść unikalne w oknie 30 dni."
+          },
+          {
+            "id": "visibility_config",
+            "name": "Poprawna konfiguracja widoczności posta",
+            "passed": true,
+            "status": "PASS",
+            "message": "Widoczność ustawiona na: PUBLICZNY"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "evidence_id": "PAT-20261214-mission-report-EV-1",
+          "job_id": "PAT-20261214-mission-report",
+          "claim": "Uruchomiliśmy dział CC Pomoc z szeroką bazą darmowych przewodników wsparcia kryzysowego",
+          "status": "ZREALIZOWANE",
+          "source_name": "polskieradio.cc/help",
+          "source_ref": "help.html + cc-pomoc/",
+          "verified_date": "2026-12-14",
+          "created_at": "2026-12-14T06:00:01.100Z"
+        }
+      ]
     }
   ],
   "zrzutkaJobs": [
@@ -1744,6 +1880,120 @@
             "passed": true,
             "status": "PASS",
             "message": "Zatwierdzone źródło foto CC: images/ogloszenia-dom-studio.jpg"
+          },
+          {
+            "id": "links_valid",
+            "name": "Weryfikacja poprawności wszystkich odnośników",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zweryfikowano 1 link(i) w repozytorium polskieradio.cc."
+          },
+          {
+            "id": "not_duplicate",
+            "name": "Brak powtórzeń z ostatnich 30 dni",
+            "passed": true,
+            "status": "PASS",
+            "message": "Temat i treść unikalne w oknie 30 dni."
+          },
+          {
+            "id": "visibility_config",
+            "name": "Poprawna konfiguracja widoczności posta",
+            "passed": true,
+            "status": "PASS",
+            "message": "Widoczność ustawiona na: PUBLICZNY"
+          }
+        ]
+      }
+    },
+    {
+      "zrzutka_job_id": "ZRZ-20261214-mission-report",
+      "patronite_job_id": "PAT-20261214-mission-report",
+      "fundraiser_code": "rs4g4v",
+      "created_at": "2026-12-14T06:00:01.424Z",
+      "scheduled_for": "2026-12-14T09:00:00+01:00",
+      "prep_at": "2026-12-14T07:00:00+01:00",
+      "series_type": "mission-report",
+      "title": "Dziennik Misji: Dział CC Pomoc otwarty dla osób szukających wsparcia",
+      "topic_key": "src-cc-pomoc-portal",
+      "content_hash": "479c4a9d84bd3866dc1a2b6c3880df7b45037892c3ae5adda96e1db19816e6c1",
+      "qa_status": "PASS",
+      "qa_details_json": "{\"overallStatus\":\"PASS\",\"passedCount\":12,\"totalCount\":12,\"failedChecks\":[],\"checks\":[{\"id\":\"sources_confirmed\",\"name\":\"Źródła informacji dostępne i potwierdzone\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Potwierdzono 1 źródło(a) faktów.\"},{\"id\":\"language_and_lengths\",\"name\":\"Poprawność językowa oraz limity redakcyjne\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Długości w normie (tytuł 68, zajawka 150, treść 1236).\"},{\"id\":\"no_unverified_promises\",\"name\":\"Brak niepotwierdzonych obietnic, klikbajtu i manipulacji\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw.\"},{\"id\":\"bible_quotes_verified\",\"name\":\"Cytaty biblijne i pełne nazwy ksiąg\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Brak cytatów wymagających korekty.\"},{\"id\":\"mission_doctrine_compliance\",\"name\":\"Zgodność doktrynalna i misyjna Christian Culture\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego.\"},{\"id\":\"graphic_dimensions\",\"name\":\"Grafika 1068 × 630 px i limit 10 MB\",\"passed\":true,\"status\":\"PASS\",\"message\":\"1068×630 png, 770 KB\"},{\"id\":\"logo_integrity\",\"name\":\"Oryginalne proporcje znaków Christian Culture i Zrzutka.pl\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Proporcja lockupu nienaruszona (8.625).\"},{\"id\":\"safe_zones_and_alt\",\"name\":\"Napisy w bezpiecznych strefach + tekst alternatywny obrazu\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Strefa bezpieczna y<=434 (limit 495).\"},{\"id\":\"copyright_and_privacy\",\"name\":\"Prawa autorskie fotografii i ochrona prywatności\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zatwierdzone źródło foto CC: images/ogloszenia-infolinia-nadzieja.jpg\"},{\"id\":\"links_valid\",\"name\":\"Weryfikacja poprawności wszystkich odnośników\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Zweryfikowano 1 link(i) w repozytorium polskieradio.cc.\"},{\"id\":\"not_duplicate\",\"name\":\"Brak powtórzeń z ostatnich 30 dni\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Temat i treść unikalne w oknie 30 dni.\"},{\"id\":\"visibility_config\",\"name\":\"Poprawna konfiguracja widoczności posta\",\"passed\":true,\"status\":\"PASS\",\"message\":\"Widoczność ustawiona na: PUBLICZNY\"}]}",
+      "graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\zrzutka\\drafts\\ZRZ-20261214-mission-report\\graphic-1068x630.png",
+      "square_graphic_path": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\zrzutka\\drafts\\ZRZ-20261214-mission-report\\promo-1080x1080.png",
+      "publish_status": "SZKIC",
+      "published_url": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\patronite\\zrzutka\\drafts\\ZRZ-20261214-mission-report",
+      "remote_update_id": "ZRZ-20261214-mission-report",
+      "verified_at": "2026-12-14T06:00:01.423Z",
+      "error_code": null,
+      "attempts": 1,
+      "qaDetails": {
+        "overallStatus": "PASS",
+        "passedCount": 12,
+        "totalCount": 12,
+        "failedChecks": [],
+        "checks": [
+          {
+            "id": "sources_confirmed",
+            "name": "Źródła informacji dostępne i potwierdzone",
+            "passed": true,
+            "status": "PASS",
+            "message": "Potwierdzono 1 źródło(a) faktów."
+          },
+          {
+            "id": "language_and_lengths",
+            "name": "Poprawność językowa oraz limity redakcyjne",
+            "passed": true,
+            "status": "PASS",
+            "message": "Długości w normie (tytuł 68, zajawka 150, treść 1236)."
+          },
+          {
+            "id": "no_unverified_promises",
+            "name": "Brak niepotwierdzonych obietnic, klikbajtu i manipulacji",
+            "passed": true,
+            "status": "PASS",
+            "message": "Treść wolna od manipulacji, obietnic bez pokrycia i poufnych nazw."
+          },
+          {
+            "id": "bible_quotes_verified",
+            "name": "Cytaty biblijne i pełne nazwy ksiąg",
+            "passed": true,
+            "status": "PASS",
+            "message": "Brak cytatów wymagających korekty."
+          },
+          {
+            "id": "mission_doctrine_compliance",
+            "name": "Zgodność doktrynalna i misyjna Christian Culture",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zgodny z misją i 28 Zasadami Wiary Kościoła Bożego."
+          },
+          {
+            "id": "graphic_dimensions",
+            "name": "Grafika 1068 × 630 px i limit 10 MB",
+            "passed": true,
+            "status": "PASS",
+            "message": "1068×630 png, 770 KB"
+          },
+          {
+            "id": "logo_integrity",
+            "name": "Oryginalne proporcje znaków Christian Culture i Zrzutka.pl",
+            "passed": true,
+            "status": "PASS",
+            "message": "Proporcja lockupu nienaruszona (8.625)."
+          },
+          {
+            "id": "safe_zones_and_alt",
+            "name": "Napisy w bezpiecznych strefach + tekst alternatywny obrazu",
+            "passed": true,
+            "status": "PASS",
+            "message": "Strefa bezpieczna y<=434 (limit 495)."
+          },
+          {
+            "id": "copyright_and_privacy",
+            "name": "Prawa autorskie fotografii i ochrona prywatności",
+            "passed": true,
+            "status": "PASS",
+            "message": "Zatwierdzone źródło foto CC: images/ogloszenia-infolinia-nadzieja.jpg"
           },
           {
             "id": "links_valid",

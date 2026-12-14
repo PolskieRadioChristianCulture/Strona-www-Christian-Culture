@@ -1512,7 +1512,7 @@ function formatBroadcasterTweet(item) {
   const estimateXLength = (txt) => {
     const normalized = String(txt || '')
       .replace(/https?:\/\/[^\s]+/gi, 'X'.repeat(23))
-      .replace(/\bpolskieradio\.cc(?:\/[^\s]*)?/gi, 'X'.repeat(23));
+      .replace(/\b(?:[a-z0-9-]+\.)+(?:cc|pl|com|org|net|eu|tv|fm|info|io|app|dev)(?:\/[^\s]*)?/gi, 'X'.repeat(23));
     return normalized.length;
   };
 

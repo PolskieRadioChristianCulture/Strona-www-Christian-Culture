@@ -56,7 +56,7 @@ test('rodzina/index.html zapisuje wgraną grafikę Hero w pamięci przeglądarki
     await page.goto(baseUrl, { waitUntil: 'domcontentloaded' });
     const initialSrc = await page.locator('#heroImg').getAttribute('src');
     assert.ok(initialSrc && initialSrc.startsWith('data:image/webp;base64,'));
-    assert.equal(await page.locator('#heroReset').isHidden(), true);
+    assert.equal(await page.locator('#heroResetDesktop').isHidden(), true);
 
     // Wysokiej rozdzielczości zdjęcie 2000x1125 z szumem/detalami (>300KB PNG) — nie może być degradowane do 540px
     const w = 2000, h = 1125;
@@ -70,7 +70,7 @@ test('rodzina/index.html zapisuje wgraną grafikę Hero w pamięci przeglądarki
       .jpeg({ quality: 92 })
       .toBuffer();
 
-    await page.locator('#heroFile').setInputFiles({
+    await page.locator('#heroFileDesktop').setInputFiles({
       name: 'rodzina-test-photo-hd.jpg',
       mimeType: 'image/jpeg',
       buffer: sampleBuffer
@@ -89,12 +89,13 @@ test('rodzina/index.html zapisuje wgraną grafikę Hero w pamięci przeglądarki
     assert.deepEqual(uploadedDims, { w: 2000, h: 1125 }, 'Oryginalna rozdzielczość 2000x1125 musi zostać zachowana');
     assert.ok(uploadedSrc && uploadedSrc.startsWith('data:image/'), 'Hero src powinien być data URL');
     assert.notEqual(uploadedSrc, initialSrc);
-    assert.equal(await page.locator('#heroReset').isHidden(), false);
+    assert.equal(await page.locator('#heroResetDesktop').isHidden(), false);
 
     const snapshotHeroRaw = await page.evaluate(() => window.__rodzinaSnapshot().hero);
     const snapshotHero = JSON.parse(snapshotHeroRaw);
     assert.ok(snapshotHeroRaw.length <= 750000, `Wersja chmurowa przekroczyła 750KB: ${snapshotHeroRaw.length}`);
-    assert.ok(snapshotHero.src && snapshotHero.src.startsWith('data:image/'));
+    assert.ok(snapshotHero.v >= 2);
+    assert.ok(snapshotHero.desktop?.src && snapshotHero.desktop.src.startsWith('data:image/'));
 
     // Przeładowanie strony musi przywrócić dokładnie pełną rozdzielczość 2000x1125!
     await page.reload({ waitUntil: 'domcontentloaded' });
@@ -105,17 +106,17 @@ test('rodzina/index.html zapisuje wgraną grafikę Hero w pamięci przeglądarki
 
     const reloadedSrc = await page.locator('#heroImg').getAttribute('src');
     assert.equal(reloadedSrc, uploadedSrc, 'Po przeładowaniu strony grafika Hero musi pozostać w 100% oryginalnej jakości');
-    assert.equal(await page.locator('#heroReset').isHidden(), false);
+    assert.equal(await page.locator('#heroResetDesktop').isHidden(), false);
 
     // Przywrócenie oryginalnej grafiki musi zapisać reset po przeładowaniu
-    await page.locator('#heroReset').click();
+    await page.locator('#heroResetDesktop').click();
     await page.waitForFunction(() => {
       const img = document.getElementById('heroImg');
       return Boolean(img && !img.classList.contains('custom'));
     }, { timeout: 5000 });
     await page.reload({ waitUntil: 'domcontentloaded' });
     assert.equal(await page.locator('#heroImg').getAttribute('src'), initialSrc);
-    assert.equal(await page.locator('#heroReset').isHidden(), true);
+    assert.equal(await page.locator('#heroResetDesktop').isHidden(), true);
 
     await context.close();
   } finally {

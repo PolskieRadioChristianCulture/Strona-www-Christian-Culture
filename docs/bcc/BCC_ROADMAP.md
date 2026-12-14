@@ -10,14 +10,14 @@
 
 | Faza | Zakres ksiąg | Kody w `books.json` | Ksiąg | Rozdziałów | Wersetów | Status bieżący |
 |---|---|---|---:|---:|---:|---|
-| **Faza 1** | Dokończenie Ewangelii Jana (rozdz. 2–21) | `JHN` | 1 | 21 *(1 szkic + 20 do zrobienia)* | 879 *(51 + 828)* | `JHN 1` w `draft`, audyt `JHN_001_REVIEW.md` gotowy |
-| **Faza 2** | Księga Psalmów | `PSA` | 1 | 150 | 2 461 | Oczekuje na wybór podstawy ST (`BCC-DEC-002`) |
-| **Faza 3** | Reszta Ewangelii (Mateusz, Marek, Łukasz) | `MAT`, `MRK`, `LUK` | 3 | 68 | 2 900 | Oczekuje na wybór podstawy NT (`BCC-DEC-003`) |
+| **Faza 1** | Ewangelia według Jana (rozdz. 1–21) | `JHN` | 1 | 21 *(21 opublikowanych)* | 879 | **Ukończona i opublikowana (`v0.5.0`, `BCC-DEC-006`)** |
+| **Faza 2** | Księga Psalmów | `PSA` | 1 | 150 *(15 w `draft` / 135 do zrobienia)* | 2 461 *(153 w `draft`)* | **W toku (`BCC-DEC-002` zatwierdzone):** `PSA 1–15` w `draft` (`PSA_001_015_REVIEW.md`; 6 luk Ketiv/Qere `BLOCKED`) |
+| **Faza 3** | Reszta Ewangelii (Mateusz, Marek, Łukasz) | `MAT`, `MRK`, `LUK` | 3 | 68 | 2 900 | Oczekuje (`BCC-DEC-003` zatwierdzone) |
 | **Faza 4** | Apokalipsa św. Jana | `REV` | 1 | 22 | 404 | Oczekuje |
 | **Faza 5** | Księga Izajasza | `ISA` | 1 | 66 | 1 292 | Oczekuje |
 | **Faza 6** | Reszta Nowego Testamentu | `ACT`, `ROM`–`JUD` | 22 | 149 | 3 774 | Oczekuje |
 | **Faza 7** | Reszta Starego Testamentu | `GEN`–`EST`, `JOB`, `PRO`–`SNG`, `JER`–`MAL` | 37 | 713 | 19 392 | Oczekuje |
-| **RAZEM** | **Całe Pismo Święte** | **66 ksiąg** | **66** | **1 189** | **31 102** | **1 szkic / 0 opublikowanych** |
+| **RAZEM** | **Całe Pismo Święte** | **66 ksiąg** | **66** | **1 189** | **31 102** | **21 opublikowanych (879 w.) / 15 szkiców (153 w.)** |
 
 *(Podsumowanie cząstkowe: Nowy Testament = Fazy 1, 3, 4, 6 → 27 ksiąg, 260 rozdziałów, 7 957 wersetów. Stary Testament = Fazy 2, 5, 7 → 39 ksiąg, 929 rozdziałów, 23 145 wersetów.)*
 

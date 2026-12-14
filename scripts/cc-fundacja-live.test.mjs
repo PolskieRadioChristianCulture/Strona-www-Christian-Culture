@@ -56,7 +56,7 @@ test('fundacja/assets/site.js executes cleanly without line-112 selector bug and
     let fetchCalls = 0;
     const fetchOpts = [];
     const intervals = [];
-    let nowMs = 1_800_000_000_000;
+    let nowMs = Date.parse('2026-12-03T12:25:00.000Z');
     const dispatchedEvents = [];
 
     class FakeDate extends Date {
