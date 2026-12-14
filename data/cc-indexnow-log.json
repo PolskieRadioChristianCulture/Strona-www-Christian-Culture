@@ -1,6 +1,35 @@
 {
   "entries": [
     {
+      "timestamp": "2026-12-14T05:07:15.793Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "Bing Direct",
+      "httpStatus": 200,
+      "urlCount": 614
+    },
+    {
+      "timestamp": "2026-12-14T05:07:15.080Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "IndexNow Global",
+      "httpStatus": 200,
+      "urlCount": 614
+    },
+    {
+      "timestamp": "2026-12-14T05:07:11.697Z",
+      "level": "INFO",
+      "event": "INDEXNOW_ENQUEUED",
+      "count": 25,
+      "sampleUrls": [
+        "https://polskieradio.cc/finanse/cbdc-prawo-niedzielne-apokalipsa-13",
+        "https://polskieradio.cc/finanse",
+        "https://polskieradio.cc/news/czy-jezus-urodzil-sie-w-grudniu-co-wiemy-z-tekstu-i-historii",
+        "https://polskieradio.cc/news/wolnosc-sumienia-nie-jest-przywilejem-wiekszosci-biblia-a-prawa-czlowieka",
+        "https://polskieradio.cc/news/boze-narodzenie-a-ubostwo-kto-zostaje-poza-swiateczna-reklama"
+      ]
+    },
+    {
       "timestamp": "2026-12-13T09:25:54.146Z",
       "level": "INFO",
       "event": "INDEXNOW_SUBMITTED",
