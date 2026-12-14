@@ -1,0 +1,13 @@
+# Worker zgłoszeń #NiosęTO — prawdziwa mapa i liczniki (ZERO COST).
+# Wdrożony w Cloudflare jako „niose-to” z trasą /api/niose-to/*.
+name = "niose-to"
+main = "src/index.js"
+compatibility_date = "2026-12-14"
+
+routes = [
+  { pattern = "polskieradio.cc/api/niose-to/*", zone_name = "polskieradio.cc" },
+]
+
+[[kv_namespaces]]
+binding = "NIOSE_KV"
+id = "4420e78bb1374523a4bfc305084542e6"

@@ -25,7 +25,6 @@ a{color:var(--orange2)}
 html[data-theme="light"] a{color:#c85a00}
 :focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:6px}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-.preview-bar{background:linear-gradient(90deg,#ff7a00,#ff9d2e);color:#1a0e00;text-align:center;font-weight:700;font-size:.86rem;padding:8px 14px;letter-spacing:.02em}
 header.nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--line)}
 .nav-in{display:flex;align-items:center;gap:18px;padding:13px 20px;max-width:1180px;margin:0 auto;flex-wrap:wrap}
 .logo{font-size:1.45rem;font-weight:900;letter-spacing:-.02em;color:var(--text);text-decoration:none}
@@ -73,6 +72,26 @@ html[data-theme="light"] .verse .label{color:#b55000}
 .btn-main:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 20px 46px rgba(255,122,0,.55)}
 .btn-ghost{background:transparent;color:var(--text);border:2px solid var(--line)}
 .btn-ghost:hover{border-color:var(--orange);transform:translateY(-2px)}
+/* STATYSTYKI NA ŻYWO */
+.live-stats{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.live-stats .label{font-weight:800}
+.live-stats .nums{display:flex;gap:22px;flex-wrap:wrap;margin-top:8px}
+.live-stats .num b{font-size:1.9rem;font-weight:900;background:linear-gradient(92deg,var(--orange),var(--orange2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.live-stats .num span{display:block;color:var(--muted);font-size:.85rem;margin-top:-4px}
+.live-stats .recent{color:var(--muted);font-size:.93rem;margin-top:10px}
+.live-stats .recent b{color:var(--text)}
+.globe-legend{color:var(--muted);font-size:.88rem;margin-top:12px;text-align:center}
+.globe-legend .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 4px 0 12px;vertical-align:-1px}
+.globe-legend .dot-real{background:#ffd9ad;box-shadow:0 0 10px 3px rgba(255,140,30,.8)}
+.globe-legend .dot-plan{background:rgba(255,122,0,.55)}
+.consent{display:flex;gap:10px;align-items:flex-start;margin-top:18px;font-weight:600;cursor:pointer}
+.consent input{width:20px;height:20px;margin-top:2px;accent-color:#ff7a00;flex:none}
+.hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
+.error-msg{margin-top:16px;font-weight:800;color:#ff6b5e;font-size:1rem}
+.delete-row{margin-top:14px}
+.btn-delete{background:transparent;border:1.5px solid var(--line);color:var(--muted);border-radius:999px;padding:9px 18px;cursor:pointer;font-weight:700;font-size:.9rem}
+.btn-delete:hover{border-color:#ff6b5e;color:#ff6b5e}
+button[disabled]{opacity:.6;cursor:wait}
 /* GLOBE */
 .globe-box{position:relative;border-radius:28px;overflow:hidden;background:radial-gradient(120% 120% at 50% 0%,#17110a 0%,#070605 55%,#030303 100%);border:1px solid var(--line);box-shadow:var(--shadow);min-height:340px}
 #globe{display:block;width:100%;height:auto;cursor:grab;touch-action:none}
@@ -189,9 +208,9 @@ html[data-theme="light"] .logo-mark,html[data-theme="light"] .hero-logo{filter:d
       <p class="lead">Każdego dnia <strong>jeden werset biblijny wyrusza z Polski o świcie</strong> i przez dwadzieścia cztery godziny podróżuje dookoła świata zgodnie z ruchem słońca — <strong>od człowieka do człowieka</strong>. W każdej strefie czasowej ktoś ma swoją godzinę niesienia. Może właśnie Ty?</p>
 
       <div class="verse" aria-label="Werset dnia">
-        <div class="label">Werset dnia • w drodze dookoła świata</div>
-        <blockquote>„Tak będzie z moim słowem, które wychodzi z moich ust: nie wróci do mnie puste, lecz wykona to, co mi się podoba, i spełni pomyślnie to, z czym je posłałem.”</blockquote>
-        <cite>Księga Izajasza, rozdział pięćdziesiąty piąty, werset jedenasty</cite>
+        <div class="label" id="verseLabel">Werset dnia • w drodze dookoła świata</div>
+        <blockquote id="verseText">„Tak będzie z moim słowem, które wychodzi z moich ust: nie wróci do mnie puste, lecz wykona to, co mi się podoba, i spełni pomyślnie to, z czym je posłałem.”</blockquote>
+        <cite id="verseRef">Księga Izajasza, rozdział pięćdziesiąty piąty, werset jedenasty</cite>
       </div>
 
       <div class="live-clock" role="status" aria-live="polite">
@@ -209,17 +228,30 @@ html[data-theme="light"] .logo-mark,html[data-theme="light"] .hero-logo{filter:d
         <div class="tz" id="tzInfo">Wykrywam Twoją strefę czasową…</div>
       </div>
 
+      <div class="live-stats" aria-label="Prawdziwe zgłoszenia z dzisiejszego dnia">
+        <div class="label">Łańcuch Słowa dziś <span style="color:var(--muted);font-weight:600">(prawdziwe zgłoszenia)</span></div>
+        <div class="nums">
+          <div class="num"><b id="statCarriers">—</b><span>niosących dziś</span></div>
+          <div class="num"><b id="statCities">—</b><span>miast</span></div>
+          <div class="num"><b id="statNominations">—</b><span>nominacji</span></div>
+        </div>
+        <p class="recent" id="recentCities">Łączę się z mapą zgłoszeń…</p>
+      </div>
+
       <div class="cta-row">
         <a class="btn btn-main" href="#nioseto">NiosęTO — dołączam</a>
         <a class="btn btn-ghost" href="#trasa">Zobacz trasę Słowa</a>
       </div>
     </div>
 
+    <div>
     <div class="globe-box">
       <canvas id="globe" width="760" height="760" role="img" aria-label="Interaktywna kula ziemska 3D: rozświetlone miasta Polonii i świata połączone łukami światła, pas dnia zgodny z rzeczywistym czasem. Kulę można obracać przeciąganiem."></canvas>
       <button type="button" class="globe-pause" id="globePause" aria-pressed="false">⏸ Zatrzymaj planetę</button>
       <span class="globe-badge">Na żywo • dzień i noc</span>
       <span class="globe-hint">Przeciągnij, aby obrócić Ziemię</span>
+    </div>
+    <p class="globe-legend"><span class="dot dot-real"></span>jasne rozświetlenia z nazwami — prawdziwe zgłoszenia z dziś<span class="dot dot-plan"></span>mniejsze punkty i łuki — plan trasy Słowa</p>
     </div>
   </div>
 </div>
@@ -241,7 +273,7 @@ html[data-theme="light"] .logo-mark,html[data-theme="light"] .hero-logo{filter:d
 <section id="trasa" class="alt">
   <div class="wrap reveal">
     <h2>Trasa <span class="accent">dwudziestu czterech godzin</span></h2>
-    <p class="section-lead">Oś czasu podróży Słowa według czasu UTC (godziny orientacyjne w podglądzie). Bieżąca strefa świeci na pomarańczowo — dokładnie tam Słowo jest w tej chwili.</p>
+    <p class="section-lead">Plan trasy Słowa według czasu UTC — świt przesuwa się co godzinę o jedną strefę na zachód, więc godziny są orientacyjne. Bieżąca strefa planu świeci na pomarańczowo, a prawdziwe zgłoszenia niosących rozświetlają glob powyżej.</p>
     <div class="route" id="routeGrid" aria-label="Oś czasu trasy Słowa"></div>
   </div>
 </section>
@@ -249,32 +281,44 @@ html[data-theme="light"] .logo-mark,html[data-theme="light"] .hero-logo{filter:d
 <section id="nioseto">
   <div class="wrap reveal">
     <h2>Powiedz: <span class="accent">NiosęTO</span></h2>
-    <p class="section-lead">Wpisz imię i miasto, a zobaczysz swoje miasto rozświetlone na globie. Możesz od razu nominować kolejnego niosącego. W podglądzie wszystko dzieje się tylko w Twojej przeglądarce — nic nie wysyłamy na serwer.</p>
+    <p class="section-lead">Wpisz imię i miasto, a Twoje zgłoszenie trafi na wspólną mapę świata i zobaczysz swoje miasto rozświetlone na globie. Możesz od razu nominować kolejnego niosącego.</p>
     <div class="form-grid">
       <form class="card" id="carryForm" novalidate>
         <label for="fName">Twoje imię</label>
-        <input type="text" id="fName" name="name" placeholder="np. Anna" autocomplete="given-name" required>
+        <input type="text" id="fName" name="name" placeholder="np. Anna" autocomplete="given-name" maxlength="40" required>
         <label for="fCity">Twoje miasto</label>
-        <input type="text" id="fCity" name="city" placeholder="np. Lublin, Londyn, Chicago…" autocomplete="address-level2" required>
+        <input type="text" id="fCity" name="city" placeholder="np. Lublin, Londyn, Chicago…" autocomplete="address-level2" maxlength="60" list="citiesList" required>
+        <datalist id="citiesList"></datalist>
+        <label for="fCountry">Kraj (opcjonalnie)</label>
+        <input type="text" id="fCountry" name="country" placeholder="np. Polska, Wielka Brytania, Kanada…" autocomplete="country-name" maxlength="60">
         <fieldset>
           <legend>Nominuję następnego niosącego (opcjonalnie)</legend>
           <label for="fNomName">Imię nominowanej osoby</label>
-          <input type="text" id="fNomName" name="nomName" placeholder="np. Marek">
+          <input type="text" id="fNomName" name="nomName" placeholder="np. Marek" maxlength="40">
           <label for="fNomCity">Jej miasto</label>
-          <input type="text" id="fNomCity" name="nomCity" placeholder="np. Toronto">
+          <input type="text" id="fNomCity" name="nomCity" placeholder="np. Toronto" maxlength="60" list="citiesList">
         </fieldset>
+        <label class="consent" for="fConsent">
+          <input type="checkbox" id="fConsent" name="consent">
+          <span>Zgadzam się, aby moje imię i miasto pokazały się na wspólnej mapie #NiosęTO. Bez zgody zgłoszenie policzymy anonimowo.</span>
+        </label>
+        <input type="text" id="fWebsite" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="cta-row">
           <button class="btn btn-main" type="submit" id="carryBtn">NiosęTO</button>
         </div>
         <p class="success-msg hidden" id="successMsg" role="status"></p>
-        <p class="form-note">Podgląd: dane zostają lokalnie w przeglądarce. W wersji produkcyjnej — po akceptacji — miasto pojawi się na wspólnej mapie świata.</p>
+        <p class="error-msg hidden" id="errorMsg" role="alert"></p>
+        <div class="delete-row hidden" id="deleteRow">
+          <button class="btn-delete" type="button" id="deleteBtn">Usuń moje zgłoszenie z mapy</button>
+        </div>
+        <p class="form-note">Prywatność: zapisujemy tylko imię wyświetlane, miasto, opcjonalnie kraj oraz imię i miasto nominowanej osoby — bez adresów e-mail i numerów telefonu. Dane służą wyłącznie wspólnej mapie i licznikom #NiosęTO, przechowujemy je do trzystu siedemdziesięciu dni, a swoje zgłoszenie możesz w każdej chwili usunąć przyciskiem powyżej. Udział jest bezpłatny, bo Ewangelia nie jest na sprzedaż.</p>
       </form>
 
       <div>
         <div class="share-card" id="shareCard" aria-label="Karta do udostępnienia">
           <div class="big"><span style="color:var(--orange)">#</span>Niosę<span class="to">TO</span></div>
           <div class="who" id="cardWho">Twoje imię i miasto pojawią się tutaj</div>
-          <p class="verse-sm">„Nie wróci do mnie puste, lecz wykona to, co mi się podoba…”<br><span style="font-style:normal;font-weight:700">Księga Izajasza, rozdział pięćdziesiąty piąty, werset jedenasty</span></p>
+          <p class="verse-sm"><span id="cardVerse">„Nie wróci do mnie puste, lecz wykona to, co mi się podoba…”</span><br><span style="font-style:normal;font-weight:700" id="cardVerseRef">Księga Izajasza, rozdział pięćdziesiąty piąty, werset jedenasty</span></p>
           <p class="nom hidden" id="cardNom"></p>
           <p style="color:#cbb69a;font-size:.9rem">Słowo, które okrąża Ziemię • polskieradio.cc/niose-to</p>
         </div>
@@ -292,17 +336,11 @@ html[data-theme="light"] .logo-mark,html[data-theme="light"] .hero-logo{filter:d
 <section id="atlas" class="alt">
   <div class="wrap reveal">
     <h2>Atlas <span class="accent">Słowa</span></h2>
-    <p class="section-lead">Archiwum podróży wersetów — każdy dzień to jedna pełna orbita wokół Ziemi. Poniżej przykładowe dni z podglądu.</p>
-    <div class="atlas">
-      <article class="day"><div class="date">Dzień przykładowy • poniedziałek</div>
-        <blockquote>„Twoje słowo jest lampą dla moich stóp i światłem na mojej ścieżce.”</blockquote>
-        <p class="meta">Księga Psalmów, psalm sto dziewiętnasty, werset sto piąty<br>Trasa: Warszawa → Londyn → Chicago → Sydney → Warszawa • niosących: 1 248 (przykład)</p></article>
-      <article class="day"><div class="date">Dzień przykładowy • wtorek</div>
-        <blockquote>„Niebo i ziemia przeminą, ale moje słowa nie przeminą.”</blockquote>
-        <p class="meta">Ewangelia według świętego Mateusza, rozdział dwudziesty czwarty, werset trzydziesty piąty<br>Trasa: Lublin → Toronto → Auckland → Jerozolima → Lublin • niosących: 987 (przykład)</p></article>
-      <article class="day"><div class="date">Dzień przykładowy • środa</div>
-        <blockquote>„Na początku było Słowo, a Słowo było u Boga i Bogiem było Słowo.”</blockquote>
-        <p class="meta">Ewangelia według świętego Jana, rozdział pierwszy, werset pierwszy<br>Trasa: Warszawa → São Paulo → Tokio → Warszawa • niosących: 1 530 (przykład)</p></article>
+    <p class="section-lead">Archiwum podróży wersetów — każdy dzień to jedna pełna orbita wokół Ziemi. Poniżej prawdziwe dni łańcucha, z wersetem dnia i liczbą zgłoszeń.</p>
+    <div class="atlas" id="atlasGrid">
+      <article class="day"><div class="date">Atlas Słowa</div>
+        <blockquote>Łączę się z archiwum zgłoszeń…</blockquote>
+        <p class="meta">Za chwilę pokażą się tutaj prawdziwe dni niesienia.</p></article>
     </div>
   </div>
 </section>
@@ -323,7 +361,7 @@ html[data-theme="light"] .logo-mark,html[data-theme="light"] .hero-logo{filter:d
     <details><summary>Czy muszę wstawać dokładnie o szóstej rano?</summary><p>Twoja godzina niesienia to symboliczny świt w Twojej strefie czasowej. Jeśli szósta rano jest dla Ciebie niemożliwa, nieś Słowo o pierwszej możliwej porze — liczy się serce, nie stoper.</p></details>
     <details><summary>Czy udział coś kosztuje?</summary><p>Nie. Treści biblijne i duchowe w Christian Culture są bezpłatne, bo Ewangelia nie jest na sprzedaż. Dobrowolne wsparcie finansuje jedynie infrastrukturę i działalność misyjną.</p></details>
     <details><summary>Co, jeśli w mojej strefie czasowej nikt się nie zgłosi?</summary><p>Słowo i tak przejdzie dalej — niesione modlitwą radia i niosących z sąsiednich stref. A może to właśnie Ty jesteś pierwszą osobą w swoim mieście?</p></details>
-    <details><summary>Jak nominować kolejnego niosącego?</summary><p>Po kliknięciu NiosęTO wpisz imię i miasto osoby, którą zapraszasz, i wyślij jej kartę przyciskiem udostępniamTO. Najlepiej kogoś, u kogo świt dopiero nadchodzi.</p></details>
+    <details><summary>Jak nominować kolejnego niosącego?</summary><p>W formularzu NiosęTO wpisz imię i miasto osoby, którą zapraszasz, a potem wyślij jej kartę przyciskiem udostępniamTO. Najlepiej kogoś, u kogo świt dopiero nadchodzi. Nie zbieramy adresów e-mail ani telefonów nominowanych osób.</p></details>
     <details><summary>Co dzieje się w szabat?</summary><p>Łańcuch odpoczywa od zachodu słońca w piątek do zachodu słońca w sobotę. Słowo nie śpi — ale odpoczywa w szabat, a my razem z nim.</p></details>
     <div class="cta-row">
       <a class="btn btn-main" href="#nioseto">Dołączam — NiosęTO</a>
@@ -347,7 +385,7 @@ html[data-theme="light"] .logo-mark,html[data-theme="light"] .hero-logo{filter:d
         <a href="https://polskieradio.cc/fundacja" target="_blank" rel="noopener">Fundacja — wspieramTO</a>
       </nav>
     </div>
-    <p class="foot-note">Podgląd interaktywnej strony #NiosęTO przygotowany do akceptacji L0. Dane przykładowe oznaczone jako podgląd; formularz działa wyłącznie lokalnie w przeglądarce i niczego nie wysyła na serwer.</p>
+    <p class="foot-note">#NiosęTO — Słowo, które okrąża Ziemię. Zgłoszenia z formularza trafiają na wspólną mapę świata; jasne rozświetlenia globu to prawdziwe zgłoszenia z bieżącego dnia, a łuki i mniejsze punkty pokazują plan trasy. Treści biblijne i duchowe są bezpłatne, bo Ewangelia nie jest na sprzedaż.</p>
   </div>
 </footer>
 <canvas id="confetti" aria-hidden="true"></canvas>
@@ -358,6 +396,46 @@ html[data-theme="light"] .logo-mark,html[data-theme="light"] .hero-logo{filter:d
    „ogranicz ruch” (Windows), które wcześniej zatrzymywało planetę i efekty.
    Planetę można zatrzymać przyciskiem w ramce globu. */
 const reducedMotion = false;
+
+/* ---------- Werset dnia: rotacja dzienna, ta sama dla wszystkich ---------- */
+const VERSES = [
+  {text:"Tak będzie z moim słowem, które wychodzi z moich ust: nie wróci do mnie puste, lecz wykona to, co mi się podoba, i spełni pomyślnie to, z czym je posłałem.", short:"Nie wróci do mnie puste, lecz wykona to, co mi się podoba…", ref:"Księga Izajasza, rozdział pięćdziesiąty piąty, werset jedenasty"},
+  {text:"Twoje słowo jest lampą dla moich stóp i światłem na mojej ścieżce.", short:"Twoje słowo jest lampą dla moich stóp i światłem na mojej ścieżce.", ref:"Księga Psalmów, psalm sto dziewiętnasty, werset sto piąty"},
+  {text:"Niebo i ziemia przeminą, ale moje słowa nie przeminą.", short:"Niebo i ziemia przeminą, ale moje słowa nie przeminą.", ref:"Ewangelia według świętego Mateusza, rozdział dwudziesty czwarty, werset trzydziesty piąty"},
+  {text:"Na początku było Słowo, a Słowo było u Boga i Bogiem było Słowo.", short:"Na początku było Słowo, a Słowo było u Boga i Bogiem było Słowo.", ref:"Ewangelia według świętego Jana, rozdział pierwszy, werset pierwszy"},
+  {text:"Trawa usycha, kwiat więdnie, ale słowo naszego Boga trwa na wieki.", short:"Trawa usycha, kwiat więdnie, ale słowo naszego Boga trwa na wieki.", ref:"Księga Izajasza, rozdział czterdziesty, werset ósmy"},
+  {text:"Przez słowo PANA zostały uczynione niebiosa, a tchnieniem jego ust wszystkie ich zastępy.", short:"Przez słowo PANA zostały uczynione niebiosa…", ref:"Księga Psalmów, psalm trzydziesty trzeci, werset szósty"},
+  {text:"Słowo Boże bowiem jest żywe i skuteczne, ostrzejsze niż wszelki miecz obosieczny.", short:"Słowo Boże bowiem jest żywe i skuteczne…", ref:"List do Hebrajczyków, rozdział czwarty, werset dwunasty"},
+  {text:"Ja jestem światłością świata. Kto idzie za mną, nie będzie chodził w ciemności, ale będzie miał światłość życia.", short:"Ja jestem światłością świata…", ref:"Ewangelia według świętego Jana, rozdział ósmy, werset dwunasty"},
+  {text:"Prawo PANA jest doskonałe, nawraca duszę; świadectwo PANA jest pewne, daje mądrość prostaczkom.", short:"Prawo PANA jest doskonałe, nawraca duszę…", ref:"Księga Psalmów, psalm dziewiętnasty, werset siódmy"},
+  {text:"Miłe słowa są jak plaster miodu, słodyczą dla duszy i lekarstwem dla kości.", short:"Miłe słowa są jak plaster miodu…", ref:"Księga Przysłów, rozdział szesnasty, werset dwudziesty czwarty"},
+  {text:"Powstań, świeć, bo przyszła twoja światłość i chwała PANA wzeszła nad tobą.", short:"Powstań, świeć, bo przyszła twoja światłość…", ref:"Księga Izajasza, rozdział sześćdziesiąty, werset pierwszy"},
+  {text:"Wy jesteście światłością świata. Nie może się ukryć miasto położone na górze.", short:"Wy jesteście światłością świata…", ref:"Ewangelia według świętego Mateusza, rozdział piąty, werset czternasty"},
+  {text:"Wykład twoich słów oświeca i daje zrozumienie prostaczkom.", short:"Wykład twoich słów oświeca i daje zrozumienie prostaczkom.", ref:"Księga Psalmów, psalm sto dziewiętnasty, werset sto trzydziesty"},
+  {text:"Całe Pismo jest natchnione przez Boga i pożyteczne do nauki, do upominania, do poprawiania, do wychowywania w sprawiedliwości.", short:"Całe Pismo jest natchnione przez Boga…", ref:"Drugi List do Tymoteusza, rozdział trzeci, werset szesnasty"}
+];
+function warsawDay(date){
+  const parts=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Warsaw",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(date||new Date());
+  const get=t=>parts.find(x=>x.type===t).value;
+  return get("year")+"-"+get("month")+"-"+get("day");
+}
+function verseForDay(day){
+  const ordinal=Math.floor(Date.parse(day+"T12:00:00Z")/864e5);
+  return VERSES[((ordinal%VERSES.length)+VERSES.length)%VERSES.length];
+}
+const todayVerse=verseForDay(warsawDay());
+(function applyVerse(){
+  document.getElementById("verseText").textContent="„"+todayVerse.text+"”";
+  document.getElementById("verseRef").textContent=todayVerse.ref;
+  const label=new Intl.DateTimeFormat("pl-PL",{timeZone:"Europe/Warsaw",weekday:"long",day:"numeric",month:"long"}).format(new Date());
+  document.getElementById("verseLabel").textContent="Werset dnia • "+label+" • w drodze dookoła świata";
+  document.getElementById("cardVerse").textContent="„"+todayVerse.short+"”";
+  document.getElementById("cardVerseRef").textContent=todayVerse.ref;
+})();
+
+/* ---------- Zaplecze #NiosęTO (Worker + KV) ---------- */
+const API="/api/niose-to";
+let realCities=[]; /* prawdziwe zgłoszenia z dziś: {name,city,lat,lon} */
 
 /* ---------- Trasa 24 godzin (UTC, orientacyjnie) ---------- */
 const ROUTE = [
@@ -639,17 +717,31 @@ function drawGlobe(t){
       }
     }
   });
-  /* miasta */
+  /* miasta planu trasy — mniejsze i przygaszone */
   CITIES.forEach((c,i)=>{
     const p=project(c.lat,c.lon);
     if(p.z<=0.05)return;
     const pulse=reducedMotion?0:0.5+0.5*Math.sin(t/520+i*1.3);
-    ctx.fillStyle="rgba(255,122,0,"+(0.16+0.20*pulse).toFixed(3)+")";
-    ctx.beginPath();ctx.arc(p.x,p.y,7+6*pulse,0,6.283);ctx.fill();
-    ctx.fillStyle="#ffd9ad";ctx.beginPath();ctx.arc(p.x,p.y,2.6,0,6.283);ctx.fill();
-    ctx.fillStyle="rgba(255,240,222,.92)";
-    ctx.font="600 "+Math.max(10,W*0.017)+"px 'Segoe UI',system-ui,sans-serif";
-    ctx.fillText(c.name,p.x+7,p.y-6);
+    ctx.fillStyle="rgba(255,122,0,"+(0.10+0.12*pulse).toFixed(3)+")";
+    ctx.beginPath();ctx.arc(p.x,p.y,5+4*pulse,0,6.283);ctx.fill();
+    ctx.fillStyle="rgba(255,217,173,.75)";ctx.beginPath();ctx.arc(p.x,p.y,1.9,0,6.283);ctx.fill();
+    ctx.fillStyle="rgba(255,240,222,.55)";
+    ctx.font="600 "+Math.max(9,W*0.014)+"px 'Segoe UI',system-ui,sans-serif";
+    ctx.fillText(c.name,p.x+6,p.y-5);
+  });
+  /* prawdziwe zgłoszenia z dziś — jasne rozświetlenia z nazwami miast */
+  realCities.forEach((c,i)=>{
+    if(c.lat==null||c.lon==null)return;
+    const p=project(c.lat,c.lon);
+    if(p.z<=0.02)return;
+    const pulse=reducedMotion?0.6:0.5+0.5*Math.sin(t/420+i*1.7);
+    const gg=ctx.createRadialGradient(p.x,p.y,0,p.x,p.y,20+14*pulse);
+    gg.addColorStop(0,"rgba(255,236,200,.95)");gg.addColorStop(.4,"rgba(255,140,30,.65)");
+    gg.addColorStop(1,"rgba(255,140,30,0)");
+    ctx.fillStyle=gg;ctx.beginPath();ctx.arc(p.x,p.y,20+14*pulse,0,6.283);ctx.fill();
+    ctx.fillStyle="#fff";ctx.beginPath();ctx.arc(p.x,p.y,3.2,0,6.283);ctx.fill();
+    ctx.font="800 "+Math.max(11,W*0.019)+"px 'Segoe UI',system-ui,sans-serif";
+    ctx.fillStyle="#ffe9c9";ctx.fillText(c.city,p.x+9,p.y-8);
   });
   /* miasto gościa po kliknięciu NiosęTO */
   if(userCity){
@@ -738,46 +830,221 @@ function findCity(name){
   const n=normalize(name);
   const hit=CITIES.find(c=>normalize(c.name)===n);
   if(hit)return {name:hit.name,lat:hit.lat,lon:hit.lon};
-  /* nieznane miasto: punkt w Europie Środkowej jako przykład w podglądzie */
-  return {name:name,lat:51.5,lon:19.5,approx:true};
+  return {name:name,lat:null,lon:null,unknown:true};
 }
+/* podpowiedzi miast w formularzu */
+(function fillCityHints(){
+  const dl=document.getElementById("citiesList");
+  CITIES.forEach(c=>{const o=document.createElement("option");o.value=c.name;dl.appendChild(o);});
+})();
+
 let cardData={name:"",city:"",nomName:"",nomCity:""};
 const form=document.getElementById("carryForm");
-form.addEventListener("submit",function(e){
+const successMsg=document.getElementById("successMsg");
+const errorMsg=document.getElementById("errorMsg");
+function showError(text){
+  errorMsg.textContent=text;errorMsg.classList.remove("hidden");
+  successMsg.classList.add("hidden");
+}
+function showSuccess(text){
+  successMsg.textContent=text;successMsg.classList.remove("hidden");
+  errorMsg.classList.add("hidden");
+}
+function updateCard(){
+  if(cardData.name)
+    document.getElementById("cardWho").textContent=cardData.name+" • "+cardData.city+" — niosę Słowo o świcie";
+  const nom=document.getElementById("cardNom");
+  if(cardData.nomName){
+    nom.textContent="Nominuję: "+cardData.nomName+(cardData.nomCity?" ("+cardData.nomCity+")":"")+" — Twoja godzina nadchodzi!";
+    nom.classList.remove("hidden");
+  } else nom.classList.add("hidden");
+}
+
+/* ---------- Prawdziwe statystyki, mapa i Atlas z zaplecza ---------- */
+function plural(n,one,few,many){return n===1?one:((n%10>=2&&n%10<=4&&(n%100<12||n%100>14))?few:many);}
+function renderStats(data){
+  const t=data.today;
+  document.getElementById("statCarriers").textContent=t.carriers;
+  document.getElementById("statCities").textContent=t.cities;
+  document.getElementById("statNominations").textContent=t.nominations;
+  realCities=t.recent.filter(r=>r.lat!=null&&r.lon!=null);
+  const recentEl=document.getElementById("recentCities");
+  if(t.carriers===0){
+    recentEl.innerHTML="Dziś łańcuch dopiero się zaczyna — <b>bądź pierwszą osobą</b>, która powie: NiosęTO.";
+  } else if(t.recent.length){
+    const names=[...new Set(t.recent.map(r=>r.city))].slice(0,8);
+    recentEl.innerHTML="Ostatnio dołączyły miasta: <b>"+names.map(escapeHtml).join(" • ")+"</b>";
+  } else {
+    recentEl.textContent="Dzisiejsze zgłoszenia są anonimowe — miasta pojawią się tu, gdy niosący wyrażą na to zgodę.";
+  }
+  renderAtlas(data.atlas);
+}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function renderAtlas(atlas){
+  const grid=document.getElementById("atlasGrid");
+  grid.innerHTML="";
+  if(!atlas||!atlas.length){
+    grid.innerHTML='<article class="day"><div class="date">Atlas Słowa • początek</div>'+
+      '<blockquote>„'+escapeHtml(todayVerse.short)+'”</blockquote>'+
+      '<p class="meta">'+escapeHtml(todayVerse.ref)+'<br>Atlas zaczyna się dziś — pierwszy dzień łańcucha zapisze się tutaj, gdy pojawią się zgłoszenia. Bądź pierwszą osobą na mapie.</p></article>';
+    return;
+  }
+  atlas.forEach(day=>{
+    const verse=verseForDay(day.date);
+    const label=new Intl.DateTimeFormat("pl-PL",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"UTC"})
+      .format(new Date(day.date+"T12:00:00Z"));
+    const art=document.createElement("article");art.className="day";
+    const route=day.cityNames&&day.cityNames.length?("<br>Miasta: "+day.cityNames.map(escapeHtml).join(" → ")):"";
+    art.innerHTML='<div class="date">'+escapeHtml(label)+'</div>'+
+      '<blockquote>„'+escapeHtml(verse.short)+'”</blockquote>'+
+      '<p class="meta">'+escapeHtml(verse.ref)+'<br>Niosących: '+day.carriers+" "+plural(day.carriers,"osoba","osoby","osób")+
+      " • miast: "+day.cities+" • nominacji: "+day.nominations+route+"</p>";
+    grid.appendChild(art);
+  });
+}
+async function loadStats(){
+  try{
+    const res=await fetch(API+"/stats",{headers:{"Accept":"application/json"}});
+    if(!res.ok)throw new Error("stats "+res.status);
+    renderStats(await res.json());
+    return true;
+  }catch(err){
+    document.getElementById("recentCities").textContent=
+      "Chwilowo nie mogę połączyć się z mapą zgłoszeń. Spróbuj odświeżyć stronę za moment — formularz i glob działają dalej.";
+    const grid=document.getElementById("atlasGrid");
+    grid.innerHTML='<article class="day"><div class="date">Atlas Słowa</div>'+
+      '<blockquote>Chwilowo nie mogę połączyć się z archiwum zgłoszeń.</blockquote>'+
+      '<p class="meta">Odśwież stronę za moment. Nie pokazujemy żadnych zastępczych liczb.</p></article>';
+    return false;
+  }
+}
+loadStats();
+setInterval(loadStats,120000);
+
+/* ---------- Zgłoszenie NiosęTO na serwer ---------- */
+const LINK_RE=/(https?:|www\.|@|\.(pl|com|net|org|cc|io|eu|de|uk)\b)/i;
+function checkField(value,min,max,label){
+  if(value.length<min)return "Uzupełnij proszę pole: "+label+".";
+  if(value.length>max)return "Pole „"+label+"” jest za długie (maksymalnie "+max+" znaków).";
+  if(value&&LINK_RE.test(value))return "Pole „"+label+"” nie może zawierać linków ani adresów e-mail.";
+  return "";
+}
+form.addEventListener("submit",async function(e){
   e.preventDefault();
   const name=document.getElementById("fName").value.trim();
   const city=document.getElementById("fCity").value.trim();
+  const country=document.getElementById("fCountry").value.trim();
   const nomName=document.getElementById("fNomName").value.trim();
   const nomCity=document.getElementById("fNomCity").value.trim();
-  const msg=document.getElementById("successMsg");
-  if(!name||!city){
-    msg.textContent="Wpisz proszę imię i miasto — tak Słowo pozna Twoją godzinę.";
-    msg.classList.remove("hidden");return;
+  const consent=document.getElementById("fConsent").checked;
+  const website=document.getElementById("fWebsite").value;
+  const problem=checkField(name,2,40,"Twoje imię")||checkField(city,2,60,"Twoje miasto")||
+    checkField(country,0,60,"Kraj")||checkField(nomName,0,40,"Imię nominowanej osoby")||
+    checkField(nomCity,0,60,"Miasto nominowanej osoby");
+  if(problem){showError(problem);return;}
+  const btn=document.getElementById("carryBtn");
+  btn.disabled=true;btn.textContent="Wysyłam zgłoszenie…";
+  try{
+    const res=await fetch(API+"/zgloszenie",{
+      method:"POST",headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({name:name,city:city,country:country,consent:consent,
+        nomName:nomName,nomCity:nomCity,website:website})
+    });
+    const data=await res.json().catch(()=>null);
+    if(!res.ok||!data||!data.ok)
+      throw new Error((data&&data.error)||"Serwer chwilowo nie odpowiada. Spróbuj ponownie za moment.");
+    cardData={name:name,city:city,nomName:nomName,nomCity:nomCity};
+    updateCard();
+    /* własne miasto na globie od razu, na podstawie odpowiedzi serwera */
+    const entry=data.entry||{};
+    let lat=entry.lat,lon=entry.lon;
+    if(lat==null){const local=findCity(city);lat=local.lat;lon=local.lon;}
+    if(lat!=null){
+      userCity={name:city,lat:lat,lon:lon};
+      rotY=-lon*D2R;rotX=-lat*D2R*0.55;velY=AUTO_ROT_SPEED;resumeRotAt=performance.now()+2500;
+      if(consent&&!realCities.some(r=>r.city===city&&r.name===name))
+        realCities.unshift({name:name,city:city,lat:lat,lon:lon});
+    } else userCity=null;
+    flash=1;
+    const rect=canvas.getBoundingClientRect();
+    burst(rect.left+rect.width/2,rect.top+rect.height/2);
+    /* liczniki: dane serwera + własne zgłoszenie, jeśli mapa jeszcze go nie widzi */
+    if(data.stats){
+      const seen=data.stats.today.recent.some(r=>r.name===name&&r.city===city);
+      if(!seen&&consent){
+        data.stats.today.carriers+=1;
+        if(!data.stats.today.recent.some(r=>r.city===city))data.stats.today.cities+=1;
+        if(nomName)data.stats.today.nominations+=1;
+        data.stats.today.recent.unshift({name:name,city:city,country:country,lat:lat,lon:lon,at:entry.at});
+      } else if(!seen&&!consent){
+        data.stats.today.carriers+=1;
+        if(nomName)data.stats.today.nominations+=1;
+      }
+      renderStats(data.stats);
+      if(consent&&lat!=null&&!realCities.some(r=>r.city===city&&r.name===name))
+        realCities.unshift({name:name,city:city,lat:lat,lon:lon});
+    }
+    try{
+      localStorage.setItem("nioseTO",JSON.stringify(cardData));
+      if(data.id&&data.token)
+        localStorage.setItem("nioseTO-zgloszenie",JSON.stringify({id:data.id,day:data.day,token:data.token}));
+    }catch(err){}
+    document.getElementById("deleteRow").classList.remove("hidden");
+    showSuccess("Dziękujemy, "+name+"! Twoje zgłoszenie jest zapisane"+
+      (consent?(lat!=null?(", a "+city+" świeci teraz na wspólnej mapie świata.")
+        :(". Miasta "+city+" nie udało się jeszcze umieścić na globie — zgłoszenie liczy się w statystykach."))
+        :(" anonimowo — imię i miasto nie pokazują się na mapie."))+
+      (nomName?" Nominacja dla: "+nomName+".":"")+
+      " Teraz wyślij kartę przyciskiem udostępniamTO.");
+    canvas.scrollIntoView({behavior:"smooth",block:"center"});
+    setTimeout(loadStats,40000); /* mapa KV odświeża się z krótkim opóźnieniem */
+  }catch(err){
+    showError(err.message||"Nie udało się wysłać zgłoszenia. Sprawdź połączenie i spróbuj ponownie.");
+  }finally{
+    btn.disabled=false;btn.textContent="NiosęTO";
   }
-  cardData={name:name,city:city,nomName:nomName,nomCity:nomCity};
-  userCity=findCity(city);
-  /* obróć glob ku miastu gościa */
-  rotY=-userCity.lon*D2R; rotX=-userCity.lat*D2R*0.55; velY=AUTO_ROT_SPEED; resumeRotAt=performance.now()+2500;
-  flash=1;
-  const rect=canvas.getBoundingClientRect();
-  burst(rect.left+rect.width/2,rect.top+rect.height/2);
-  document.getElementById("cardWho").textContent=name+" • "+city+" — niosę Słowo o świcie";
-  const nom=document.getElementById("cardNom");
-  if(nomName){
-    nom.textContent="Nominuję: "+nomName+(nomCity?" ("+nomCity+")":"")+" — Twoja godzina nadchodzi!";
-    nom.classList.remove("hidden");
-  } else nom.classList.add("hidden");
-  msg.textContent="Dziękujemy, "+name+"! "+city+" świeci teraz na globie."+
-    (userCity.approx?" (W podglądzie nieznane miasta pokazujemy orientacyjnie w Europie Środkowej.)":"")+
-    (nomName?" Nominacja dla: "+nomName+".":"");
-  msg.classList.remove("hidden");
-  try{localStorage.setItem("nioseTO",JSON.stringify(cardData));}catch(err){}
-  canvas.scrollIntoView({behavior:reducedMotion?"auto":"smooth",block:"center"});
 });
+
+/* ---------- Usunięcie własnego zgłoszenia ---------- */
+document.getElementById("deleteBtn").addEventListener("click",async function(){
+  let saved=null;
+  try{saved=JSON.parse(localStorage.getItem("nioseTO-zgloszenie")||"null");}catch(err){}
+  if(!saved){showError("W tej przeglądarce nie ma zapisanego zgłoszenia do usunięcia.");return;}
+  const btn=this;btn.disabled=true;btn.textContent="Usuwam…";
+  try{
+    const res=await fetch(API+"/zgloszenie",{
+      method:"DELETE",headers:{"Content-Type":"application/json"},
+      body:JSON.stringify(saved)
+    });
+    const data=await res.json().catch(()=>null);
+    if(!res.ok||!data||!data.ok)
+      throw new Error((data&&data.error)||"Nie udało się usunąć zgłoszenia. Spróbuj ponownie.");
+    try{localStorage.removeItem("nioseTO-zgloszenie");}catch(err){}
+    document.getElementById("deleteRow").classList.add("hidden");
+    userCity=null;
+    showSuccess("Twoje zgłoszenie zostało usunięte z mapy #NiosęTO. Dziękujemy za niesienie Słowa.");
+    setTimeout(loadStats,40000);
+    loadStats();
+  }catch(err){
+    showError(err.message||"Nie udało się usunąć zgłoszenia. Spróbuj ponownie.");
+  }finally{
+    btn.disabled=false;btn.textContent="Usuń moje zgłoszenie z mapy";
+  }
+});
+
+/* powrót gościa: karta i przycisk usunięcia z poprzedniego zgłoszenia */
+(function restore(){
+  try{
+    const savedCard=JSON.parse(localStorage.getItem("nioseTO")||"null");
+    if(savedCard&&savedCard.name){cardData=savedCard;updateCard();}
+    if(localStorage.getItem("nioseTO-zgloszenie"))
+      document.getElementById("deleteRow").classList.remove("hidden");
+  }catch(err){}
+})();
 
 /* udostępniamTO */
 document.getElementById("shareBtn").addEventListener("click",async function(){
-  const text="#NiosęTO — Słowo, które okrąża Ziemię. "+
+  const text="#NiosęTO — Słowo, które okrąża Ziemię. Werset dnia: „"+todayVerse.short+"” ("+todayVerse.ref+"). "+
     (cardData.name?("Niosę je z miasta "+cardData.city+". "):"")+
     (cardData.nomName?("Nominuję: "+cardData.nomName+". "):"")+
     "Dołącz o świcie w swojej strefie czasowej: https://polskieradio.cc/niose-to";
@@ -788,6 +1055,16 @@ document.getElementById("shareBtn").addEventListener("click",async function(){
   }catch(err){note.textContent="Udostępnianie anulowane — karta jest gotowa do pobrania poniżej.";}
 });
 
+function wrapText(x,text,cx,y,maxWidth,lineHeight,maxLines){
+  const words=text.split(" ");const lines=[];let line="";
+  words.forEach(w=>{
+    const test=line?line+" "+w:w;
+    if(x.measureText(test).width>maxWidth&&line){lines.push(line);line=w;}
+    else line=test;
+  });
+  if(line)lines.push(line);
+  lines.slice(0,maxLines).forEach((l,i)=>x.fillText(l,cx,y+i*lineHeight));
+}
 /* karta PNG do pobrania */
 document.getElementById("downloadBtn").addEventListener("click",function(){
   const c=document.createElement("canvas");c.width=1080;c.height=1080;
@@ -802,11 +1079,9 @@ document.getElementById("downloadBtn").addEventListener("click",function(){
   x.fillStyle="#f7f2ea";x.font="700 52px 'Segoe UI',Arial,sans-serif";
   x.fillText(cardData.name?(cardData.name+" • "+cardData.city):"Słowo, które okrąża Ziemię",540,420);
   x.font="italic 44px Georgia,serif";x.fillStyle="#e6d7c2";
-  x.fillText("„Nie wróci do mnie puste,",540,560);
-  x.fillText("lecz wykona to, co mi się podoba…”",540,625);
+  wrapText(x,"„"+todayVerse.short+"”",540,560,880,58,3);
   x.font="700 36px 'Segoe UI',Arial,sans-serif";x.fillStyle="#ffb347";
-  x.fillText("Księga Izajasza, rozdział pięćdziesiąty piąty,",540,720);
-  x.fillText("werset jedenasty",540,770);
+  wrapText(x,todayVerse.ref,540,740,880,48,2);
   if(cardData.nomName){
     x.fillStyle="#ffd9ad";x.font="800 42px 'Segoe UI',Arial,sans-serif";
     x.fillText("Nominuję: "+cardData.nomName+(cardData.nomCity?" ("+cardData.nomCity+")":""),540,880);
