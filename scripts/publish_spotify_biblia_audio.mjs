@@ -244,7 +244,12 @@ export function buildV7EpisodesInventory() {
     '16_1-36': 'Manna z Nieba, Przepiórki i Święty Szabat dla PANA',
     '17_1-16': 'Woda ze Skały na Horebie i Walka z Amalekiem: PAN Moją Chorągwią',
     '18_1-27': 'Spotkanie z Teściem Jetrem, Świadectwo Wybawienia i Ustanowienie Sędziów',
-    '19_1-25': 'Przybycie pod Górę Synaj, Królestwo Kapłanów i Zstąpienie PANA w Ogniu'
+    '19_1-25': 'Przybycie pod Górę Synaj, Królestwo Kapłanów i Zstąpienie PANA w Ogniu',
+    '20_1-26': 'Dziesięć Przykazań (Dekalog), Bojaźń Boża na Synaju i Ołtarz Przymierza',
+    '21_1-36': 'Prawa Przymierza: Służba, Świętość Życia, Sprawiedliwość i Odpowiedzialność',
+    '22_1-31': 'Prawa Uczciwości, Restytucji i Bożej Troski o Bezbronnych oraz Świętość Ludu',
+    '23_1-33': 'Sprawiedliwość w Sądzie, Miłosierdzie wobec Wroga, Święta PANA i Anioł Przymierza',
+    '24_1-18': 'Przymierze Krwi pod Górą Synaj, Wizja Boga Izraela i Chwała w Ogniu'
   };
 
   const items = [];
