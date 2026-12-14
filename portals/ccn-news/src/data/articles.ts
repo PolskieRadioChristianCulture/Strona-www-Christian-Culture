@@ -41,6 +41,8 @@ export const AUTHORS: Record<string, Author> = {
 };
 
 export const BREAKING_NEWS: string[] = [
+  "NOWY ARTYKUŁ CCN RODZINA: Dlaczego przy stole tak łatwo wraca dawna uraza? Badania nad przebaczeniem (Wade 2014, Baskin 2004, Coleman 2022) i egzegeza UBG (Hbr 12:15, Ef 4:26–32) — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/dlaczego-przy-stole-tak-latwo-wraca-dawna-uraza)",
+  "NOWY ARTYKUŁ CCN HISTORIA: Stan wojenny: wiara, strach i odwaga sumienia w czasach próby — Dz.U. 1981 nr 29, wyrok TK K 35/08, archiwa IPN i Biblia UBG (Ps 27:1; Dz 5:29; 2 Tm 1:7) Cezarego Rogowskiego (https://polskieradio.cc/historia/stan-wojenny-wiara-strach-i-odwaga-sumienia-w-czasach-proby)",
   "NOWY ARTYKUŁ CCN NEWS & BIBLIA: Czy Jezus urodził się w grudniu? Co wiemy z tekstu (UBG) i źródeł historycznych (Klemens Aleksandryjski, Chronograf z 354 r.) — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/czy-jezus-urodzil-sie-w-grudniu-co-wiemy-z-tekstu-i-historii)",
   "DZIEŃ PRAW CZŁOWIEKA (10 GRUDNIA) | NOWY ARTYKUŁ CCN NEWS: Wolność sumienia nie jest przywilejem większości. Biblia a prawa człowieka — art. 18 PDPCz, art. 53 Konstytucji RP, raporty Pew i Open Doors 2026 oraz egzegeza UBG Cezarego Rogowskiego (https://polskieradio.cc/news/wolnosc-sumienia-nie-jest-przywilejem-wiekszosci-biblia-a-prawa-czlowieka)",
   "NOWY ARTYKUŁ CCN NEWS: Boże Narodzenie a ubóstwo: kto zostaje poza świąteczną reklamą? Dane GUS/Eurostat/EAPN/ZBP 2026 i egzegeza UBG (2 Kor 8:9, Mt 25:40, 1 J 3:18) Cezarego Rogowskiego (https://polskieradio.cc/news/boze-narodzenie-a-ubostwo-kto-zostaje-poza-swiateczna-reklama)",
@@ -123,6 +125,198 @@ export const BREAKING_NEWS: string[] = [
 
 export const INITIAL_ARTICLES: Article[] = [
   {
+    "id": "art-dlaczego-przy-stole-tak-latwo-wraca-dawna-uraza",
+    "title": "Dlaczego przy stole tak łatwo wraca dawna uraza?",
+    "slug": "dlaczego-przy-stole-tak-latwo-wraca-dawna-uraza",
+    "seoTitle": "Dlaczego przy stole tak łatwo wraca dawna uraza?",
+    "metaDescription": "Co mówią badania nad przebaczeniem (Wade 2014, Baskin 2004, Coleman 2022) i Biblia UBG (Hbr 12:15, Ef 4:26-32) o starych żalach przy rodzinnym stole.",
+    "excerpt": "Wystarczy jedno znajome westchnienie przy stole, uwaga o pracy albo przypomnienie dawnej historii sprzed lat, aby dorosły człowiek poczuł w środku napięcie sprzed dekady. Rodzinne spotkania w połowie grudnia potrafią w jednej chwili połączyć bliskość z echem niewyjaśnionych żalów, których nikt nie planował wnosić do jadalni. Zweryfikowane badania psychologii relacji i przebaczenia (Baskin i Enright, 2004; Wade i in., 2014; Schoppe-Sullivan i in., 2021; Coleman i in., 2022) oraz egzegeza Pisma Świętego w przekładzie UBG pokazują, skąd bierze się ten powrót dawnych ran — i jak zatrzymać spór, zanim rozleje się na cały dom.",
+    "content": [
+      "Wystarczy jedno znajome westchnienie przy stole, uwaga o pracy albo przypomnienie dawnej historii sprzed lat, aby dorosły człowiek poczuł w środku napięcie sprzed dekady. Rodzinne spotkania w połowie grudnia potrafią w jednej chwili połączyć bliskość z echem niewyjaśnionych żalów, których nikt nie planował wnosić do jadalni. Zweryfikowane badania psychologii relacji i przebaczenia (Baskin i Enright, 2004; Wade i in., 2014; Schoppe-Sullivan i in., 2021; Coleman i in., 2022) oraz egzegeza Pisma Świętego w przekładzie UBG pokazują, skąd bierze się ten powrót dawnych ran — i jak zatrzymać spór, zanim rozleje się na cały dom.",
+      "1. NIEWIDZIALNY BAGAŻ PRZY RODZINNYM STOLE: DLACZEGO STARE SPRAWY WRACAJĄ W KILKA SEKUND?",
+      "W codziennym biegu potrafimy przez wiele miesięcy funkcjonować spokojnie, utrzymując poprawne kontakty telefoniczne czy krótkie wiadomości z krewnymi. Dopiero wspólny stół — miejsce o silnym ładunku wspomnień, oczekiwań i dawnych ról rodzinnych — zdejmuje z nas codzienny pancerz i wystawia na bezpośredni kontakt z ludźmi, którzy znają nas od najwcześniejszych lat. Niekiedy wystarczy drobny komentarz albo niezręczne milczenie, by odżyło poczucie bycia niesprawiedliwie ocenionym lub pominiętym.",
+      "Nie wynika to z tego, że bliscy celowo pragną zepsuć spotkanie ani że rodzice czy dzieci są z natury „toksyczni”. W większości domów spotykają się ludzie noszący w sobie odmienne doświadczenia, zmęczenie i niedopowiedziane oczekiwania. Aby zrozumieć ten mechanizm uczciwie i bez raniących uproszczeń, rozdzielmy dwie płaszczyzny: najpierw przyjrzyjmy się ustaleniom recenzowanych badań psychologicznych nad urazą, atrybucją intencji i przebaczeniem, a następnie przejdźmy do wyraźnie wyodrębnionego komentarza biblijnego.",
+      "2. FAKTY NAUKOWE: CO PSYCHOLOGIA MÓWI O RUMINACJI, ROZBIEŻNOŚCI PERSPEKTYW I PRZEBACZENIU?",
+      "Jednym z powodów, dla których dawna uraza powraca przy stole tak żywo, jest różnica w tym, jak różne pokolenia interpretują te same wydarzenia z przeszłości. Zespół Sarah J. Schoppe-Sullivan, Joshui Colemana, Jingyi Wang i J. J. Yan zbadał ten mechanizm w pracy „Mothers' attributions for estrangement from their adult children” (Couple and Family Psychology: Research and Practice, 2021, t. 12, nr 3, s. 146–154; DOI: 10.1037/cfp0000198). Badacze wykazali, że kiedy relacja rodzinna ulega napięciu lub ochłodzeniu, strony bardzo często przypisują sobie zupełnie inne intencje i przyczyny konfliktu: to, co dla jednej osoby jest bolesną raną wymagającą wysłuchania, dla drugiej bywa nieporozumieniem albo skutkiem zewnętrznych okoliczności. Bez nazwania tych rozbieżności każda kolejna rozmowa przy stole wraca do punktu wyjścia.",
+      "Równie ważną rolę odgrywa poczucie bezpieczeństwa więzi i styl radzenia sobie z dystansem w rodzinie. Joshua Coleman, Philip A. Cowan i Carolyn Pape Cowan w artykule „Attachment security, divorce, parental estrangement, and reconciliation” na łamach „Journal of Social and Personal Relationships” (2022, t. 39, nr 3, s. 778–795; DOI: 10.1177/02654075211046305) przeanalizowali związek między przywiązaniem a możliwością pojednania. Z badań wynika, że utrwalone obawy przed odrzuceniem lub krytyką sprzyjają wycofaniu albo obronnemu atakowi przy pierwszym sygnale napięcia, natomiast bezpieczna, otwarta komunikacja i gotowość do wysłuchania racji drugiej strony zwiększają szansę na stopniową odbudowę zaufania.",
+      "Współczesna psychologia kliniczna wyjaśnia też, dlaczego samo postanowienie „nie będę już o tym myśleć” zwykle nie wystarcza przy grudniowym stole. T. W. Baskin i Robert D. Enright w metaanalizie „Intervention Studies on Forgiveness: A Meta-Analysis” (Journal of Counseling & Development, 2004, t. 82, nr 1, s. 79–90; DOI: 10.1002/j.1556-6678.2004.tb00288.x) porównali jednorazowe podejścia decyzyjne z ustrukturyzowanym procesem pracy nad przebaczeniem. Okazało się, że trwałe uwolnienie się od chronicznego gniewu i żalu zachodzi znacznie skuteczniej wtedy, gdy człowiek uczciwie rozpoznaje doznaną krzywdę i świadomie przechodzi przez proces zmiany emocjonalnej, zamiast jedynie tłumić wspomnienia.",
+      "Skuteczność takiego podejścia potwierdziła później szeroka metaanaliza Nathaniela G. Wade’a, Williama T. Hoyta, Julii E. M. Kidwell i Everetta L. Worthingtona Jr. pt. „Efficacy of Psychotherapeutic Interventions to Promote Forgiveness: A Meta-Analysis” w czasopiśmie „Journal of Consulting and Clinical Psychology” (2014, t. 82, nr 1, s. 154–170; DOI: 10.1037/a0035268). Przegląd 54 raportów badawczych (N = 2 323 uczestników w pomiarze po interwencji) wykazał, że celowe modele pracy nad przebaczeniem wyraźnie zwiększały gotowość do odpuszczenia urazy w porównaniu z brakiem interwencji (wielkość efektu Δ+ = 0,56) oraz z innymi oddziaływaniami (Δ+ = 0,45), przynosząc jednocześnie spadek objawów depresyjnych i lękowych oraz wzrost nadziei. Artykuł ma charakter informacyjno-formacyjny i nie zastępuje indywidualnej konsultacji psychologicznej, psychoterapeutycznej ani medycznej w sytuacjach przemocy czy długotrwałego kryzysu.",
+      "3. JAK DZIAŁA PUŁAPKA STOŁU: RUMINACJA, ROLA SPRZED LAT I CIĘŻAR NIEWYPOWIEDZIANYCH SŁÓW",
+      "Przekładając język badań na dynamikę rodzinnego spotkania, łatwo zauważyć trzy zjawiska, które uruchamiają dawne żale. Po pierwsze, w gronie krewnych błyskawicznie wracają utrwalone przed laty role: ktoś znów czuje się traktowany jak młodszy brat, którego zdanie nie waży tyle samo, a ktoś inny przyjmuje rolę sędziego lub rozjemcy na siłę. Po drugie, w głowie działa cicha ruminacja — powracające w myślach dawne zdania, które przez miesiące nikt nie wyjaśnił w cztery oczy, nabierają w ciszy coraz ostrzejszych barw.",
+      "Po trzecie, presja „idealnej świątecznej atmosfery” sprawia, że często próbujemy przykryć głębokie różnice uprzejmym uśmiechem bez prawdziwej rozmowy. Tymczasem tłumiona uraza nie znika pod obrusem — czeka tylko na zmęczenie, zły ton głosu albo temat, który dotyka dawnego bólu. Warto jasno podkreślić: uczciwe nazwanie tego mechanizmu nie służy szukaniu winnych w jednym pokoleniu ani pogłębianiu podziałów, lecz odzyskaniu wolności i trzeźwej troski o relację.",
+      "4. ROZDZIELENIE FAKTÓW OD TEOLOGII: „KORZEŃ GORYCZY”, ŁASKA I ODPOWIEDZIALNOŚĆ W BIBLII (UBG)",
+      "Wyraźnie oddzielając obserwacje nauk społecznych od refleksji wiary, spójrzmy na dawne urazy w świetle Pisma Świętego (Uwspółcześniona Biblia Gdańska — UBG) oraz 28 Zasad Wiary Kościoła Bożego (Sola Scriptura — Zasada 1, zbawienie z łaski przez wiarę — Zasada 10, wzrost w Chrystusie — Zasada 11, życie chrześcijańskie — Zasada 22, rodzina — Zasada 23). Anonimowy autor Listu do Hebrajczyków w I wieku po Chrystusie, pisząc pasterską zachętę do chrześcijan pochodzenia żydowskiego zmagających się z zniechęceniem i presją otoczenia, zostawia obraz niezwykle celny dla każdego domu: „Dążcie do pokoju ze wszystkimi i do świętości, bez której nikt nie ujrzy Pana. Uważajcie, żeby nikt nie pozbawił się łaski Boga, żeby jakiś korzeń goryczy, wyrastając, nie wyrządził szkody i aby przez niego nie skalało się wielu” (Hbr 12:14–15 UBG). Grecki rzeczownik πικρία (pikria, Strong G4088) oznacza gorzki jad i pielęgnowaną niechęć, która jak podziemny korzeń długo pozostaje niewidoczna, ale gdy wykiełkuje przy wspólnym stole, rani nie tylko jedną osobę, lecz całe otoczenie.",
+      "Podobną precyzję psychologiczną i duchową znajdujemy w Liście do Efezjan, napisanym przez apostoła Pawła w rzymskim więzieniu około 60–62 roku po Chrystusie jako list okólny dla zborów Azji Mniejszej. Paweł odróżnia naturalne wzburzenie od utrwalonej urazy: „Gniewajcie się, lecz nie grzeszcie; niech nad waszym gniewem nie zachodzi słońce. Nie dawajcie miejsca diabłu... Wszelka gorycz i zapalczywość, gniew, wrzask i złorzeczenie niech zostaną usunięte spośród was wraz ze wszelką złośliwością. Bądźcie dla siebie nawzajem życzliwi, miłosierni, przebaczając sobie, jak i wam Bóg przebaczył w Chrystusie” (Ef 4:26–27, 31–32 UBG). Chwilowe rozdrażnienie (gr. παροργισμός, parorgismos, Strong G3950) potrzebuje szybkiego wygaszenia, natomiast odpowiedź wierzącego opiera się na czasowniku χαρίζομαι (charizomai, Strong G5483 — darować z łaski, okazać niezasłużoną przychylność).",
+      "Stary Testament dodaje do tego trzeźwy realizm hebrajskiej literatury mądrościowej z Księgi Przysłów Salomona: „Łagodna odpowiedź uśmierza zapalczywość, a przykre słowa wzniecają gniew” (Prz 15:1 UBG) oraz „Kto zaczyna kłótnię, jest jak ten, co puszcza wodę; dlatego zaniechaj sporu, zanim wybuchnie” (Prz 17:14 UBG). Autor ostrzega, że pierwsze ostre słowo przy stole przypomina wyjęcie jednej cegły z tamy — potem woda rozlewa się sama. W tym samym rozdziale czytamy: „Lepszy jest kęs suchego chleba, a przy tym spokój, niż dom pełen bydła ofiarnego z kłótnią” (Prz 17:1 UBG), gdzie hebrajskie שָׁלוֹם (szalom, Strong H7965) oznacza pełnię pokoju i pojednanej relacji. Z kolei Ewangelia Mateusza przypomina drogę dojrzałej odpowiedzialności: trudne sprawy rozwiązuje się najpierw w rozmowie w cztery oczy, a nie w obecności całego stołu („Jeśli twój brat zgrzeszy przeciwko tobie, idź, strofuj go sam na sam” — Mt 18:15 UBG; Kol 3:13 UBG).",
+      "Najważniejszy fundament chrześcijańskiej nadziei leży jednak w Ewangelii łaski (Ef 2:8–10 UBG; gr. χάρις, charis, Strong G5485 i ποίημα, poiēma, Strong G4161): to Bóg w Jezusie Chrystusie pierwszy przyjął nas i przebaczył nasze długi, nie na podstawie naszych zasług, lecz z darmowego daru. Z tej właśnie łaski płynie siła, by nie pielęgnować odwetu — a jednocześnie biblijne wezwanie do pokoju („Jeśli to możliwe, o ile to od was zależy, ze wszystkimi ludźmi żyjcie w pokoju” — Rz 12:18 UBG) zachowuje realizm i szacunek dla granic. Przebaczenie w sercu uwalnia nas od jadu goryczy, nie oznacza jednak obowiązku wystawiania siebie ani dzieci na trwającą krzywdę czy przemoc, jeśli druga strona odrzuca bezpieczeństwo i pokój.",
+      "5. ZANIM USIĄDZIESZ DO STOŁU: PIĘĆ DECYZJI CHRONIĄCYCH POKÓJ W RODZINIE (PRZEWODNIK EkoCC)",
+      "Aby grudniowy stół nie stał się sądem nad przeszłością, warto zastosować pięć spokojnych, konkretnych kroków:",
+      "1. Rozmawiaj o trudnej sprawie w cztery oczy wcześniej, a nie przy wszystkich (Mt 18:15 UBG). Rodzinny obiad z udziałem kilkunastu osób to najgorsze miejsce na wyjaśnianie wieloletnich nieporozumień — umów spokojną rozmowę osobno, przed spotkaniem albo po nim.",
+      "2. Zatrzymaj pierwsze ostre słowo, zanim puści tama (Prz 15:1; 17:14 UBG). Gdy czujesz rosnące napięcie przy docinku, zrób dwa spokojne oddechy, napij się wody lub przejdź na chwilę do kuchni, zamiast odpowiadać tym samym tonem.",
+      "3. Oddziel intencję sprzed lat od własnej interpretacji (Schoppe-Sullivan i in., 2021). Zamiast zaczynać od oskarżenia „Zawsze mnie lekceważyłeś”, powiedz o swoim doświadczeniu: „Kiedy słyszę taki komentarz, wraca mi dawne napięcie i trudno mi wtedy rozmawiać spokojnie”.",
+      "4. Wybierz proces uwalniania goryczy zamiast jej tłumienia (Wade i in., 2014; Hbr 12:15 UBG). Jeśli dawna rana wciąż piecze, nazwij ją uczciwie w modlitwie przed Bogiem i skorzystaj ze wsparcia mądrej rozmowy duszpasterskiej lub psychologicznej, zamiast udawać, że nic się nie stało.",
+      "5. Szanuj słowo „o ile to od was zależy” (Rz 12:18 UBG). Bierz pełną odpowiedzialność za swój ton, życzliwość i gotowość do pojednania, ale pamiętaj, że nie odpowiadasz za reakcje każdego człowieka przy stole — czasem najlepszą troską o pokój jest krótka, kulturalna granica i wcześniejszy powrót do domu.",
+      "Dlaczego przy stole tak łatwo wraca dawna uraza? Badania naukowe (Baskin i Enright, 2004; Wade i in., 2014; Schoppe-Sullivan i in., 2021; Coleman i in., 2022) pokazują, że przy wspólnym stole zderzają się dawne role przywiązaniowe, rozbieżne interpretacje przeszłości i tłumiona przez miesiące gorycz, której nie leczy samo udawanie zgody. Z kolei Pismo Święte w przekładzie UBG (Hbr 12:14–15; Ef 4:26–32; Prz 15:1; 17:1, 14; Mt 18:15; Rz 12:18; Ef 2:8–10) wzywa nas, by nie hodować pod powierzchnią „korzenia goryczy”, lecz czerpać z daru Bożego przebaczenia w Chrystusie i brać dojrzałą odpowiedzialność za własne słowa. Pokój przy stole nie rodzi się z perfekcyjnej ciszy, lecz z serca, które samo doświadczyło łaski.",
+      "Zanim usiądziesz do kolejnego rodzinnego posiłku, przeczytaj spokojnie List do Efezjan 4:26–32 oraz List do Hebrajczyków 12:14–15 w przekładzie UBG na PolskieRadio.cc w module MojaBiblia (https://polskieradio.cc/mojabiblia) i zastanów się, czy jest jedna sprawa, którą warto wyjaśnić w cztery oczy lub oddać Bogu przed świętami. Jeśli ten artykuł pomógł Ci spojrzeć spokojniej na trudną relację, udostępnij go bliskiej osobie. Możesz też pomodlić się krótką modlitwą:\n\n„Panie Boże, Ojcze miłosierdzia, Ty znasz każdą historię i każde niewypowiedziane słowo w naszych rodzinach. Dziękuję Ci za łaskę i przebaczenie, które darowałeś nam w Jezusie Chrystusie. Uchroń moje serce przed korzeniem goryczy, pychą i pochopnym osądem. Daj mi mądrość łagodnej odpowiedzi, odwagę do szczerej rozmowy w cztery oczy i pokój, który potrafi kochać prawdą oraz stawiać zdrowe granice. Amen.”"
+    ],
+    "category": "wiara",
+    "categoryLabel": "Rodzina & Relacje CC",
+    "author": AUTHORS.cezary,
+    "publishedAt": "2026-12-14T09:30:00+01:00",
+    "dateFormatted": "14 grudnia 2026",
+    "imageUrl": "/images/news/art-dlaczego-przy-stole-tak-latwo-wraca-dawna-uraza.jpg",
+    "imageAlt": "Starszy ojciec i dorosła córka rozmawiający spokojnie przy kubkach herbaty obok nakrytego rodzinnego stołu ze świecami w naturalnym świetle dnia.",
+    "imageCaption": "Ilustracja AI (poglądowa, nieprzedstawiająca konkretnego wydarzenia): Spokojny grudniowy pokój rodzinny przed posiłkiem — przy drewnianym stole ze świecami woskowymi starszy ojciec i dorosła córka rozmawiają spokojnie przy kubkach herbaty w naturalnym świetle okna, wybierając życzliwość zamiast dawnego napięcia.",
+    "readTimeMinutes": 8,
+    "isHero": true,
+    "isPopular": true,
+    "popularRank": 1,
+    "series": "Rodzina & Relacje · CCN News",
+    "tags": [
+      "Rodzina CC",
+      "Pojednanie",
+      "Przebaczenie",
+      "Psychologia relacji",
+      "Biblia UBG",
+      "Cezary Rogowski",
+      "CCN News"
+    ],
+    "scriptureReference": {
+      "verse": "Hbr 12:14–15; Ef 4:26–32; Prz 15:1; Mt 18:15",
+      "text": "Dążcie do pokoju ze wszystkimi... Bądźcie dla siebie nawzajem życzliwi, miłosierni, przebaczając sobie, jak i wam Bóg przebaczył w Chrystusie."
+    },
+    "sources": [
+      {
+        "label": "Wade N. G., Hoyt W. T., Kidwell J. E. M., Worthington E. L. Jr. — „Efficacy of Psychotherapeutic Interventions to Promote Forgiveness: A Meta-Analysis”, Journal of Consulting and Clinical Psychology, 2014, Vol. 82, No. 1, s. 154–170 (54 raporty badawcze, N = 2 323)",
+        "url": "https://doi.org/10.1037/a0035268"
+      },
+      {
+        "label": "Baskin T. W., Enright R. D. — „Intervention Studies on Forgiveness: A Meta-Analysis”, Journal of Counseling & Development, 2004, Vol. 82, No. 1, s. 79–90",
+        "url": "https://doi.org/10.1002/j.1556-6678.2004.tb00288.x"
+      },
+      {
+        "label": "Coleman J., Cowan P. A., Cowan C. P. — „Attachment security, divorce, parental estrangement, and reconciliation”, Journal of Social and Personal Relationships, 2022, Vol. 39, Issue 3, s. 778–795",
+        "url": "https://doi.org/10.1177/02654075211046305"
+      },
+      {
+        "label": "Schoppe-Sullivan S. J., Coleman J., Wang J., Yan J. J. — „Mothers' attributions for estrangement from their adult children”, Couple and Family Psychology: Research and Practice, 2021, Vol. 12, No. 3, s. 146–154",
+        "url": "https://doi.org/10.1037/cfp0000198"
+      },
+      {
+        "label": "Uwspółcześniona Biblia Gdańska (UBG-2025) — Księga Przypowieści Salomona 15:1; 17:1, 14; Ewangelia Mateusza 18:15, 21–22; List do Rzymian 12:18; List do Efezjan 2:8–10; 4:26–27, 31–32; List do Kolosan 3:13; List do Hebrajczyków 12:14–15",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "Strong’s Hebrew & Greek Concordance (słownik interlinearny MojaBiblia CC na PolskieRadio.cc) — H7965 (szalom — pokój, pełnia), G3950 (parorgismos — rozdrażnienie), G4088 (pikria — gorycz), G4161 (poiēma — dzieło Boże), G5483 (charizomai — przebaczyć z łaski), G5485 (charis — łaska)",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "28 Zasad Wiary Kościoła Bożego — Zasady 1 (Pismo Święte jedynym autorytetem), 10 (Zbawienie z łaski przez wiarę), 11 (Wzrost w Chrystusie), 22 (Życie chrześcijańskie) oraz 23 (Małżeństwo i rodzina)",
+        "url": "https://polskieradio.cc"
+      }
+    ],
+    "primaryPortalUrl": "https://polskieradio.cc/news/dlaczego-przy-stole-tak-latwo-wraca-dawna-uraza",
+    "primaryPortalLabel": "Rodzina & Relacje CC — CCN News"
+  },
+  {
+    "id": "art-stan-wojenny-wiara-strach-i-odwaga-sumienia-w-czasach-proby",
+    "title": "Stan wojenny: wiara, strach i odwaga sumienia w czasach próby",
+    "slug": "stan-wojenny-wiara-strach-i-odwaga-sumienia-w-czasach-proby",
+    "seoTitle": "Stan wojenny: wiara, strach i odwaga sumienia | CCN",
+    "metaDescription": "13 grudnia 1981 r. w świetle dokumentów Dz.U. nr 29, ustaleń IPN i Biblii UBG. Co historia stanu wojennego mówi o strachu, władzy i odwadze sumienia?",
+    "excerpt": "Trzynasty grudnia 1981 roku zapisał się w polskiej historii nie tylko jako data wyprowadzenia wojska na ulice, wyłączenia telefonów i masowych internowań, lecz także jako bolesny test ludzkiego sumienia pod presją strachu. Gdy po 45 latach sięgamy po dokumenty Dziennika Ustaw, ustalenia Instytutu Pamięci Narodowej oraz archiwa pomocy charytatywnej, łatwiej oddzielić twarde fakty historyczne od późniejszych uproszczeń. Zestawienie tych źródeł z biblijną nauką o strachu, władzy i sumieniu w przekładzie Uwspółcześnionej Biblii Gdańskiej (UBG) pozwala zrozumieć, skąd człowiek czerpie cichą, ale nieugiętą odwagę w czasach próby.",
+    "content": [
+      "Trzynasty grudnia 1981 roku zapisał się w polskiej historii nie tylko jako data wyprowadzenia wojska na ulice, wyłączenia telefonów i masowych internowań, lecz także jako bolesny test ludzkiego sumienia pod presją strachu. Gdy po 45 latach sięgamy po dokumenty Dziennika Ustaw, ustalenia Instytutu Pamięci Narodowej oraz archiwa pomocy charytatywnej, łatwiej oddzielić twarde fakty historyczne od późniejszych uproszczeń. Zestawienie tych źródeł z biblijną nauką o strachu, władzy i sumieniu w przekładzie Uwspółcześnionej Biblii Gdańskiej (UBG) pozwala zrozumieć, skąd człowiek czerpie cichą, ale nieugiętą odwagę w czasach próby.",
+      "1. NOC Z 12 NA 13 GRUDNIA 1981 ROKU: CO POTWIERDZAJĄ DOKUMENTY PRAWNE I ARCHIWA IPN",
+      "Aby rzetelnie mówić o stanie wojennym, trzeba najpierw oddzielić zweryfikowane dokumenty historyczne od publicystycznych skrótów. Operacja militaryzacji kraju i masowych zatrzymań działaczy opozycji — prowadzona przez aparat Ministerstwa Spraw Wewnętrznych m.in. pod kryptonimem „Jodła” — rozpoczęła się w nocy z 12 na 13 grudnia 1981 roku, zanim obywatele usłyszeli poranne przemówienie gen. Wojciecha Jaruzelskiego o powołaniu Wojskowej Rady Ocalenia Narodowego (WRON). Wprowadzono wówczas godzinę policyjną, zawieszono działalność związków zawodowych i stowarzyszeń, zmilitaryzowano kluczowe zakłady pracy, odcięto łączność telefoniczną oraz zaostrzono cenzurę korespondencji i prasy.",
+      "Szczególnie wymowne świadectwo mechanizmów tamtej władzy zawiera sam Dziennik Ustaw PRL z 1981 r. nr 29 (poz. 154, 155 i 156), w którym opublikowano dekret o stanie wojennym, uchwałę Rady Państwa oraz dekret o postępowaniach szczególnych przed sądami wojskowymi. Choć cały pakiet nosił datę 12 grudnia 1981 roku, w rzeczywistości został ogłoszony dopiero 14 grudnia z mocą wsteczną, w trakcie trwającej trzeciej sesji Sejmu VIII kadencji.",
+      "Po latach, w wyroku z 16 marca 2011 roku (sygn. akt K 35/08, Dz.U. 2011 nr 64 poz. 342), Trybunał Konstytucyjny orzekł jednoznacznie, że dekrety te były niezgodne zarówno z ówczesną konstytucją, jak i z normami prawa międzynarodowego. Zgodnie z Konstytucją PRL Rada Państwa mogła bowiem wydawać dekrety wyłącznie w przerwach między sesjami Sejmu, a nie podczas obrad izby.",
+      "Równie precyzyjne dane o skali represji przynoszą badania historyków Instytutu Pamięci Narodowej oparte na zachowanych statystykach MSW. Do końca grudnia 1982 roku wydano łącznie 10 132 decyzje o internowaniu, którymi objęto 9 736 konkretnych osób — 8 728 mężczyzn oraz 1 008 kobiet (396 osób było internowanych więcej niż jeden raz). Gdy pod naciskiem społecznym i międzynarodowym zamykano cywilne ośrodki odosobnienia, między 5 listopada 1982 roku a lutym 1983 roku powołano do tzw. wojskowych obozów specjalnych w 13 jednostkach na terenie kraju dalsze 1 711 osób z 35 województw pod pozorem rutynowych ćwiczeń wojskowych.",
+      "2. CENA OPORU I POMOC BLIŹNIEMU: OD KOPALNI „WUJEK” PO KOMITETY SOLIDARNOŚCI",
+      "Stan wojenny nie był wyłącznie bezkrwawą operacją administracyjną, co potwierdzają zarówno ustalenia historyków, jak i dokumentacja sejmowa z początku transformacji ustrojowej. Już 16 grudnia 1981 roku podczas pacyfikacji strajku w Kopalni Węgla Kamiennego „Wujek” w Katowicach od broni palnej oddziałów ZOMO zginęło dziewięciu górników (sześciu na miejscu i trzech kolejnych zmarłych w szpitalach w wyniku odniesionych ran). Według badań IPN bezpośrednie działania aparatu bezpieczeństwa od 13 grudnia 1981 roku do formalnego zniesienia stanu wojennego 22 lipca 1983 roku (po wcześniejszym zawieszeniu 31 grudnia 1982 roku) pochłonęły życie co najmniej 56 osób, a raport Sejmowej Komisji Nadzwyczajnej do Zbadania Działalności MSW z 26 września 1991 roku (tzw. raport Rokity) spośród 122 zbadanych przypadków niewyjaśnionych zgonów lat 80. wskazał w 88 sprawach na związek z działaniami funkcjonariuszy resortu.",
+      "W atmosferze strachu, niepewności co do losu bliskich i zablokowanej informacji szczególnego znaczenia nabrała praktyczna pomoc organizowana przez środowiska chrześcijańskie i obywatelskie. Już 17 grudnia 1981 roku w Warszawie powołano Prymasowski Komitet Pomocy Osobom Pozbawionym Wolności i ich Rodzinom (działający przy kościele św. Marcina przy ul. Piwnej, pod kierownictwem bp. Władysława Miziołka), a podobne diecezjalne i lokalne inicjatywy powstawały w całym kraju. Wolontariusze tworzyli kartoteki osób zaginionych i zatrzymanych, organizowali paczki żywnościowe, leki i ciepłą odzież zimową do ośrodków odosobnienia oraz zapewniali wsparcie prawne i materialne rodzinom pozbawionym jedynych żywicieli — niosąc pomoc potrzebującym ponad podziałami wyznaniowymi i środowiskowymi.",
+      "Historycy zwracają przy tym uwagę na fakt ważny dla uczciwej pamięci o tamtym czasie: obok głośnych świadectw solidarności i modlitwy nie brakowało w społeczeństwie postaw lęku, konformizmu, zmęczenia kolejkami i wycofania w sferę wyłącznie prywatną. Rzetelna historiografia nie tworzy więc z grudnia 1981 roku bezskazowego mitu, lecz pokazuje napięcie między presją aparatu państwa a codziennymi wyborami zwykłych ludzi — od otwartego sprzeciwu po ciche ukrywanie druków czy dzielenie się chlebem z rodziną aresztowanego sąsiada.",
+      "3. STRACH JAKO NARZĘDZIE WŁADZY A BIBLIJNA ANATOMIA ODWAGI (PS 27:1; 2 TM 1:7 UBG)",
+      "Oddzielając sprawozdanie historyczne od refleksji teologicznej, warto postawić zasadnicze pytanie: jak Pismo Święte rozumie strach i odwagę w obliczu przeważającej siły państwa? W świetle Biblii lęk sam w sobie nie jest oznaką zdrady wiary — jest naturalną reakcją stworzonego człowieka w chwili zagrożenia życia, wolności lub bezpieczeństwa rodziny. Prorocy i psalmiści nie udają ludzi pozbawionych emocji, lecz przenoszą swój lęk przed oblicze Boga: „PAN jest moją światłością i moim zbawieniem, kogóż będę się bać? PAN jest mocą mego życia, kogóż mam się lękać? Choćby wojsko rozbiło naprzeciw mnie obóz, moje serce się nie ulęknie; choćby wojna wybuchła przeciw mnie, nawet wtedy będę ufał” (Ps 27:1, 3 UBG).",
+      "W językach biblijnych rozróżnienie między paralizującym przerażeniem a dojrzałą postawą serca jest bardzo wyraźne. Gdy Bóg mówi przez proroka Izajasza: „Nie bój się, bo ja jestem z tobą. Nie lękaj się, bo ja jestem twoim Bogiem. Umocnię cię, wspomogę cię i podeprę cię prawicą swojej sprawiedliwości” (Iz 41:10 UBG), hebrajski czasownik yare (Strong H3372) opisuje lęk przed zagrożeniem, ale i cześć wobec Boga, która wypiera strach przed człowiekiem. Podstawą odwagi nie jest więc przekonanie, że nic złego nam się nie stanie, lecz pewność Bożej obecności nawet w ciemnej godzinie historii.",
+      "Jeszcze precyzyjniej opisuje to apostoł Paweł w drugim liście do Tymoteusza, pisanym z rzymskiego więzienia w obliczu zbliżającej się egzekucji: „Nie dał nam bowiem Bóg ducha bojaźni, lecz mocy i miłości, i zdrowego umysłu” (2 Tm 1:7 UBG). Grecki rzeczownik deilia (Strong G1167) oznacza tchórzostwo — kapitulancką uległość dyktowaną lękiem — i stoi w ostrym kontraście wobec trzech darów Ducha: mocy (gr. dynamis, Strong G1411), miłości (gr. agapē) oraz zdrowego umysłu, czyli trzeźwego opanowania i równowagi (gr. sōphronismos, Strong G4995). Z perspektywy Ewangelii odwaga chrześcijanina nie polega na brawurze ani na politycznym zacietrzewieniu, lecz na połączeniu duchowej mocy, miłości bliźniego i trzeźwości osądu.",
+      "4. GDZIE KOŃCZY SIĘ POSŁUSZEŃSTWO PAŃSTWU, A ZACZYNA WIERNOŚĆ SUMIENIU? (RZ 13:1–5; DZ 5:29 UBG)",
+      "W warunkach systemu autorytarnego chrześcijanie zawsze zmagali się z napięciem między nakazem szacunku wobec porządku publicznego a wiernością Bożemu prawu. W Liście do Rzymian 13:1–5 UBG apostoł Paweł naucza: „Każda dusza niech będzie poddana władzom zwierzchnim. Nie ma bowiem władzy innej, jak tylko od Boga... Jest bowiem sługą Boga dla twojego dobra... Dlatego trzeba być poddanym nie tylko z powodu gniewu, ale i ze względu na sumienie” (por. 1 P 2:13–14, 17 UBG: „Wszystkich szanujcie, braci miłujcie, Boga się bójcie, króla czcijcie”). Ten fragment wyklucza zarówno chrześcijańską anarchię, jak i bezmyślne podsycanie przemocy.",
+      "Jednak czytany w kontekście całego kanonu Pisma Świętego — zgodnie z zasadą Sola Scriptura (28 Zasad Wiary Kościoła Bożego, Zasada 1 i 19) — List do Rzymian 13 nigdy nie daje państwu prawa do zajmowania miejsca Boga ani do gwałcenia sumienia (gr. syneidēsis, Strong G4893). Paweł sam wskazuje, że władza ma być „sługą Boga dla twojego dobra” oraz chronić sprawiedliwość, nie zaś nakazywać czynienie zła. Gdy więc ziemskie dekrety przekraczają swoje granice i żądają wyparcia się prawdy, miłości bliźniego lub oddania czci systemowi ponad Boga, Biblia wskazuje wyraźną granicę: „Wtedy Piotr i apostołowie odpowiedzieli: Bardziej trzeba słuchać Boga niż ludzi” (Dz 5:29 UBG; gr. peitharcheō, Strong G3980 — być posłusznym zwierzchności).",
+      "Taką postawę dokumentują liczne karty Starego i Nowego Testamentu bez cienia nienawiści wobec sprawujących urząd. Szadrak, Meszak i Abed-Nego odmówili pokłonu przed posągiem króla Nabuchodonozora, otwarcie mówiąc, że pozostaną wierni Bogu niezależnie od tego, czy zostaną ocaleni przed piecem (Dn 3:16–18 UBG). Daniel mimo pisemnego zakazu modlitwy trzykrotnie w ciągu dnia klękał przy otwartym oknie (Dn 6:10 UBG), a sam Jezus Chrystus przypomniał uczniom właściwą hierarchię lęku i odpowiedzialności: „Nie bójcie się tych, którzy zabijają ciało, lecz nie mogą zabić duszy... Każdego więc, kto mnie wyzna przed ludźmi, i ja wyznam przed moim Ojcem, który jest w niebie” (Mt 10:28, 32 UBG).",
+      "5. ŁASKA ZAMIAST BOJAŹLIWEGO BOHATERSTWA: PERSPEKTYWA EWANGELII (EF 2:8–10; 1 P 3:14–16 UBG)",
+      "Wspominanie bohaterów przeszłości niesie ze sobą subtelną pokusę moralizatorstwa — przekonania, że w godzinie próby wszystko zależy od siły naszego własnego charakteru. Tymczasem Ewangelia przypomina uczciwie o ludzkiej słabości: w noc aresztowania Jezusa nawet Piotr, który chwilę wcześniej obiecywał pójść za Mistrzem na śmierć, uległ strachowi i zaparł się Go trzykrotnie, zanim został podniesiony przez przebaczającą łaskę Zmartwychwstałego. Człowiek o własnych siłach bywa chwiejny, dlatego chrześcijańska odwaga nigdy nie jest powodem do wywyższania się nad innymi.",
+      "Centrum biblijnego posłania pozostaje zbawienie z łaski przez wiarę w Jezusa Chrystusa, a nie z zasług czy heroizmu: „Łaską bowiem jesteście zbawieni przez wiarę, i to nie jest z was, jest to dar Boga. Nie z uczynków, aby nikt się nie chlubił. Jesteśmy bowiem jego dziełem, stworzeni w Chrystusie Jezusie do dobrych uczynków, które Bóg wcześniej przygotował, abyśmy w nich postępowali” (Ef 2:8–10 UBG; gr. charis, Strong G5485 — łaska; dōron, Strong G1435 — dar; por. 28 Zasad Wiary, Zasada 10). Dobro czynione w warunkach represji — tak jak pomoc udzielana internowanym w grudniu 1981 roku — nie kupuje człowiekowi nieba, lecz jest owocem wdzięczności za dar już otrzymany od Chrystusa.",
+      "Na tym fundamencie apostoł Piotr buduje wezwanie do wierności pozbawionej agresji i pogardy: „Ale jeśli nawet cierpicie dla sprawiedliwości, błogosławieni jesteście. Nie bójcie się ich gróźb ani się nie lękajcie. Lecz Pana Boga uświęcajcie w waszych sercach i bądźcie zawsze gotowi udzielić odpowiedzi każdemu, kto domaga się od was uzasadnienia waszej nadziei, z łagodnością i bojaźnią. Miejcie czyste sumienie...” (1 P 3:14–16 UBG). Pismo Święte nie obiecuje wierzącym nietykalności w burzach historii ani doczesnego tryumfu politycznego, lecz gwarantuje czyste sumienie i pokój z Bogiem, którego żaden dekret nie potrafi odebrać.",
+      "6. CZTERY LEKCJE ZE STANU WOJENNEGO NA CZASY WSPÓŁCZESNEJ PRESJI",
+      "Choć w 2026 roku nie żyjemy w realiach godziny policyjnej z 1981 roku, mechanizmy strachu, dezinformacji i pokusy konformizmu wciąż wracają w życiu zawodowym, społecznym i rodzinnym. Zestawienie doświadczeń grudnia 1981 roku z nauczaniem Pisma Świętego podsuwa cztery konkretne wnioski na dziś:",
+      "1. Sprawdzaj fakty i nie daj się sparaliżować panice informacyjnej. W stanie wojennym brak rzetelnej informacji był narzędziem zastraszania; dziś podobną rolę pełni chaos sensacyjnych nagłówków i plotek. Zanim ulegniesz lękowi lub wydasz wyrok o drugim człowieku, weryfikuj źródła i zachowaj „zdrowy umysł” (2 Tm 1:7 UBG).",
+      "2. Ćwicz wierność sumieniu w małych wyborach, zanim przyjdzie wielka próba. Daniel nie zaczął modlić się dopiero po wydaniu zakazu — czynił to „jak to czynił przedtem” (Dn 6:10 UBG). Uczciwość w pracy, odmowa kłamstwa i szacunek wobec słabszych w zwykły wtorek budują odporność sumienia na czas kryzysu.",
+      "3. Odpowiadaj na strach konkretnym miłosierdziem wobec bliźnich. Najpiękniejszą odpowiedzią chrześcijan w grudniu 1981 roku było szukanie zaginionych, paczki dla rodzin internowanych i cicha obecność przy skrzywdzonych. Zamiast jałowej kłótni o historię, zauważ dziś człowieka obok siebie, który dźwiga samotność lub niesprawiedliwość (Ef 2:10 UBG).",
+      "4. Pamiętaj, kto naprawdę jest Panem dziejów i Twojego jutra (Ps 27:1, 14 UBG). Państwa, dekrety i kryzysy przemijają, lecz słowo i wierność Jezusa Chrystusa trwają na wieki — a każdy z nas „sam za siebie zda rachunek Bogu” (Rz 14:12 UBG).",
+      "Odpowiadając na pytanie o wiarę, strach i odwagę sumienia w czasach próby: historia stanu wojennego w Polsce (13 grudnia 1981 – 22 lipca 1983), potwierdzona przez Dziennik Ustaw PRL nr 29 z 1981 r., wyrok Trybunału Konstytucyjnego K 35/08 oraz archiwa IPN dokumentujące blisko dziesięć tysięcy internowanych, ofiary KWK „Wujek” i pracę komitetów pomocy, uczy trzeźwego realizmu. Pokazuje, że w godzinie bezprawia strach jest ludzkim faktem, lecz nie musi mieć ostatniego słowa tam, gdzie człowiek powierza swoje sumienie Bogu. W świetle Pisma Świętego (Ps 27:1; Dz 5:29; 2 Tm 1:7; Ef 2:8–10 UBG) prawdziwa odwaga sumienia nie rodzi się z pychy ani z nienawiści do przeciwników, lecz z łaski Chrystusa, trzeźwego umysłu i czynnej miłości bliźniego.",
+      "Zatrzymaj się dziś na chwilę wdzięczności za wolność sumienia i słowa, którą dziś dysponujesz, i otwórz w MojaBiblia CC (https://polskieradio.cc/mojabiblia) Psalm 27 oraz 2 List do Tymoteusza 1:7 w przekładzie UBG. Jeśli zmagasz się obecnie z lękiem przed presją otoczenia lub trudną decyzją etyczną, powierz tę sprawę Bogu w krótkiej modlitwie:\n\n„Panie Boże, Ty jesteś naszą światłością i zbawieniem także wtedy, gdy historia niesie niepokój i lęk. Dziękujemy Ci za łaskę Jezusa Chrystusa, w której mamy pokój sumienia i siłę do czynienia dobra. Strzeż nas przed tchórzostwem i zniechęceniem, daj nam ducha mocy, miłości i zdrowego umysłu oraz naucz nieść pomoc tym, którzy dziś cierpią niesprawiedliwość. Amen.”"
+    ],
+    "category": "historia",
+    "categoryLabel": "CCN Historia & Źródła",
+    "author": AUTHORS.cezary,
+    "publishedAt": "2026-12-13T18:00:00+01:00",
+    "dateFormatted": "13 grudnia 2026",
+    "imageUrl": "/images/historia/art-stan-wojenny-wiara-strach-odwaga-sumienia.jpg",
+    "imageAlt": "Zimowy zmierzch przy oszronionym oknie polskiego mieszkania; na drewnianym stole otwarta stara Biblia, płonąca świeca i wełniany szalik.",
+    "imageCaption": "Ilustracja AI (poglądowa — nie przedstawia konkretnego wydarzenia dokumentalnego): Zimowy zmierzch grudnia 1981 roku w polskim mieszkaniu przy oszronionym oknie wychodzącym na cichą, zaśnieżoną ulicę; na drewnianym stole otwarta stara Biblia, płomień małej mosiężnej świecy i wełniany szalik — symbol cichej odwagi sumienia i modlitwy w godzinie próby.",
+    "readTimeMinutes": 9,
+    "isHero": false,
+    "isPopular": true,
+    "popularRank": 2,
+    "series": "Historia & Wiara · CCN News",
+    "tags": [
+      "Stan wojenny",
+      "13 grudnia 1981",
+      "Historia Polski",
+      "Odwaga sumienia",
+      "Biblia UBG",
+      "Cezary Rogowski",
+      "CCN Historia"
+    ],
+    "scriptureReference": {
+      "verse": "Ps 27:1; Dz 5:29; 2 Tm 1:7; Ef 2:8–10",
+      "text": "PAN jest moją światłością i moim zbawieniem, kogóż będę się bać?... Nie dał nam bowiem Bóg ducha bojaźni, lecz mocy i miłości, i zdrowego umysłu."
+    },
+    "sources": [
+      {
+        "label": "Dziennik Ustaw PRL z 1981 r. nr 29, poz. 154, 155, 156 — Dekret z dnia 12 grudnia 1981 r. o stanie wojennym, Uchwała Rady Państwa oraz Dekret o postępowaniach szczególnych (ogłoszone 14 grudnia 1981 r. z mocą wsteczną)",
+        "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19810290154"
+      },
+      {
+        "label": "Trybunał Konstytucyjny — Wyrok z dnia 16 marca 2011 r., sygn. akt K 35/08 (Dz.U. z 2011 r. nr 64, poz. 342) stwierdzający niezgodność dekretów stanu wojennego z Konstytucją PRL i prawem międzynarodowym",
+        "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20110640342"
+      },
+      {
+        "label": "Instytut Pamięci Narodowej (IPN) & Przystanek Historia — Badania i statystyki stanu wojennego 1981–1983 (10 132 decyzje o internowaniu wobec 9 736 osób: 8 728 mężczyzn, 1 008 kobiet; 1 711 powołanych do wojskowych obozów specjalnych; ofiary śmiertelne w tym 9 górników KWK „Wujek” z 16 grudnia 1981 r.)",
+        "url": "https://przystanekhistoria.pl/"
+      },
+      {
+        "label": "Sejm RP — Sprawozdanie Komisji Nadzwyczajnej do Zbadania Działalności MSW z 26 września 1991 r. („Raport Rokity”: 122 zbadane zgony z lat 80., wskazany związek działań MSW w 88 przypadkach) oraz Encyklopedia Solidarności — Prymasowski Komitet Pomocy Osobom Pozbawionym Wolności i ich Rodzinom (powołany 17 grudnia 1981 r.)",
+        "url": "https://encysol.pl/"
+      },
+      {
+        "label": "Uwspółcześniona Biblia Gdańska (UBG-2025) — Księga Psalmów 27:1, 3, 14; Księga Izajasza 41:10; Księga Daniela 3:16–18; 6:10–11; Ewangelia Mateusza 10:28, 32–33; Dzieje Apostolskie 4:19–20; 5:29; List do Rzymian 13:1–5; 14:12, 23; List do Efezjan 2:8–10; 2 List do Tymoteusza 1:7; 1 List Piotra 2:13–17; 3:14–16",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "Strong’s Hebrew & Greek Concordance (MojaBiblia CC) — G1167 (deilia — tchórzostwo/bojaźń), G1411 (dynamis — moc), G4995 (sōphronismos — zdrowy umysł/opanowanie), G3980 (peitharcheō — być posłusznym zwierzchności), G4893 (syneidēsis — sumienie), G5485 (charis — łaska), G1435 (dōron — dar), H3372 (yare — bać się/czcić)",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "28 Zasad Wiary Kościoła Bożego — Zasady 1 (Pismo Święte), 10 (Zbawienie z łaski przez wiarę), 19 (Prawo Boże) oraz 22 (Chrześcijańskie życie)",
+        "url": "https://polskieradio.cc"
+      }
+    ],
+    "primaryPortalUrl": "https://polskieradio.cc/historia/stan-wojenny-wiara-strach-i-odwaga-sumienia-w-czasach-proby",
+    "primaryPortalLabel": "CCN Historia — Źródła i Biblia"
+  },
+  {
     "id": "art-czy-jezus-urodzil-sie-w-grudniu-co-wiemy-z-tekstu-i-historii",
     "title": "Czy Jezus urodził się w grudniu? Co wiemy z tekstu i historii",
     "slug": "czy-jezus-urodzil-sie-w-grudniu-co-wiemy-z-tekstu-i-historii",
@@ -172,7 +366,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "imageAlt": "Otwarta stara księga, zwój pergaminowy, pióro trzcinowe, gałązka oliwna i gliniana lampka oliwna na drewnianym stole przed kamiennym oknem z widokiem na wzgórza Judei nocą.",
     "imageCaption": "Ilustracja AI (poglądowa — nie przedstawia konkretnego wydarzenia dokumentalnego): Pracownia badacza historii i Pisma Świętego o zmierzchu przy kamiennym łukowym oknie z widokiem na wzgórza Judei pod gwiaździstym niebem; na drewnianym stole otwarta stara księga, zwinięty zwój pergaminowy, pióro trzcinowe, gałązka oliwna i gliniana lampka oliwna.",
     "readTimeMinutes": 9,
-    "isHero": true,
+    "isHero": false,
     "isPopular": true,
     "popularRank": 1,
     "series": "Egzegeza & Historia · CCN News",
@@ -272,7 +466,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "imageAlt": "Otwarta skórzana Biblia, zabytkowe mosiężne szalki sprawiedliwości i pióro wieczne na drewnianym biurku przy oknie.",
     "imageCaption": "Ilustracja AI (poglądowa — nie przedstawia konkretnego wydarzenia dokumentalnego): Ciche drewniane biurko w ciepłym świetle poranka — otwarta skórzana Biblia, zabytkowe mosiężne szalki sprawiedliwości oraz pióro wieczne na czystej kartce papieru jako symbol wolności sumienia i godności człowieka.",
     "readTimeMinutes": 9,
-    "isHero": true,
+    "isHero": false,
     "isPopular": true,
     "popularRank": 1,
     "series": "Dzień Praw Człowieka · CCN News",
@@ -1277,7 +1471,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "imageAlt": "Otwarte Pismo Święte, czysty notatnik, pióro i kubek herbaty na drewnianym stole — symbol grudniowego rachunku sumienia i pojednania.",
     "imageCaption": "Ilustracja AI (poglądowa, nieprzedstawiająca konkretnego wydarzenia): Spokojny grudniowy wieczór przy drewnianym stole domowym z otwartym Pismem Świętym, czystym notatnikiem, piórem i kubkiem herbaty — symbol cichej refleksji sumienia oraz gotowości do pokornego pojednania.",
     "readTimeMinutes": 9,
-    "isHero": true,
+    "isHero": false,
     "isPopular": true,
     "popularRank": 1,
     "series": "eM — Motywacja Christian Culture",

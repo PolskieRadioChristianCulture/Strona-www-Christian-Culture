@@ -1,6 +1,27 @@
 {
   "entries": [
     {
+      "timestamp": "2026-12-14T08:37:30.303Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMITTED",
+      "httpStatus": 200,
+      "urlCount": 2,
+      "maskedKey": "cc77...8e"
+    },
+    {
+      "timestamp": "2026-12-14T08:37:29.589Z",
+      "level": "INFO",
+      "event": "INDEXNOW_ENQUEUED",
+      "count": 25,
+      "sampleUrls": [
+        "https://polskieradio.cc/finanse/cbdc-prawo-niedzielne-apokalipsa-13",
+        "https://polskieradio.cc/finanse",
+        "https://polskieradio.cc/news/dlaczego-przy-stole-tak-latwo-wraca-dawna-uraza",
+        "https://polskieradio.cc/historia/stan-wojenny-wiara-strach-i-odwaga-sumienia-w-czasach-proby",
+        "https://polskieradio.cc/news/czy-jezus-urodzil-sie-w-grudniu-co-wiemy-z-tekstu-i-historii"
+      ]
+    },
+    {
       "timestamp": "2026-12-14T05:07:15.793Z",
       "level": "INFO",
       "event": "INDEXNOW_SUBMIT_SUCCESS",
