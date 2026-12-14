@@ -742,7 +742,7 @@ function bindHeroUpload(inputId,resetId,variant){
    saveHeroLocal(variant,{src:res.localSrc,lsSrc:res.cloudSrc||res.localSrc,tag:res.tag||null,updatedAt:heroVariants[variant].updatedAt});
    if(!res.cloudSrc&&window.__rodzinaEnsureHeroCloud)window.__rodzinaEnsureHeroCloud();
    if(window.__rodzinaSaveNow)window.__rodzinaSaveNow();
-   toast("Zdjęcie na "+HERO_VARIANT_LABEL[variant]+" zapisane jako grafika Hero 🏠");
+   toast(res.cloudSrc?"Zdjęcie na "+HERO_VARIANT_LABEL[variant]+" zapisane jako wspólna grafika Hero 🏠":"Zdjęcie zapisane na tym urządzeniu; przygotowuję kopię wspólną dla rodziny…");
   },cloudMax);
  });
  reset.addEventListener("click",function(){
@@ -1297,7 +1297,7 @@ $$(".rv").forEach(function(el){io.observe(el)});
 import { getApp } from "https://www.gstatic.com/firebasejs/10.9.0/firebase-app.js";
 import { getAuth, onAuthStateChanged, GoogleAuthProvider, signInWithPopup, signOut }
   from "https://www.gstatic.com/firebasejs/10.9.0/firebase-auth.js";
-import { collection, collectionGroup, doc, getDoc, getDocs, limit, onSnapshot, query,
+import { collection, collectionGroup, doc, documentId, getDoc, getDocs, limit, onSnapshot, query,
   serverTimestamp, setDoc, where, writeBatch }
   from "https://www.gstatic.com/firebasejs/10.9.0/firebase-firestore.js";
 import { db } from "/firebase-config.js";
@@ -1391,6 +1391,7 @@ async function enterFamily(id){
   const generation = ++familyGeneration;
   roomId = id;
   remoteLoaded = false;
+  heroSaveErrorShown = false;
   hadFamily = true;
   try { window.localStorage.setItem(activeRoomKey(), id); } catch (e) {}
   try {
@@ -1412,7 +1413,7 @@ async function enterFamily(id){
   loadFamilyPeople();
   if (unsub) unsub();
   lastSaved = {};
-  unsub = onSnapshot(query(collection(db, "lumina_family_rooms", roomId, "planner_sections"), limit(8)),
+  unsub = onSnapshot(query(collection(db, "lumina_family_rooms", roomId, "planner_sections"), where(documentId(), "in", SECTIONS), limit(8)),
     snap => {
       if (generation !== familyGeneration) return;
       const firstLoad = !remoteLoaded;
@@ -1446,18 +1447,26 @@ async function enterFamily(id){
   saveTimer = setInterval(saveNow, 3000);
 }
 
+let heroSaveErrorShown = false;
 async function saveNow(){
   if (!user || !roomId || !remoteLoaded || applyingRemote || !window.__rodzinaSnapshot) return;
+  const generation = familyGeneration, targetRoom = roomId, targetUser = user;
   const snap = window.__rodzinaSnapshot();
   for (const section of SECTIONS) {
+    if (generation !== familyGeneration || roomId !== targetRoom || user !== targetUser) return;
     if (snap[section] !== lastSaved[section]) {
       try {
-        await setDoc(doc(db, "lumina_family_rooms", roomId, "planner_sections", section), {
-          schemaVersion: 1, data: snap[section], updatedBy: user.uid, updatedAt: serverTimestamp() });
+        await setDoc(doc(db, "lumina_family_rooms", targetRoom, "planner_sections", section), {
+          schemaVersion: 1, data: snap[section], updatedBy: targetUser.uid, updatedAt: serverTimestamp() });
+        if (generation !== familyGeneration || roomId !== targetRoom || user !== targetUser) return;
         lastSaved[section] = snap[section];
       } catch (e) {
         if (section === "hero" && String(e && e.code || "").includes("permission-denied")) {
           console.warn("Hero cloud sync oczekuje na aktywację reguły hero:", e);
+          if (!heroSaveErrorShown) {
+            heroSaveErrorShown = true;
+            toast("Zdjęcie rodziny jest na tym urządzeniu, ale nie zapisało się jeszcze dla całej rodziny. Zgłoś to administratorowi Christian Culture.");
+          }
           continue;
         }
         toast(errText(e)); return;
@@ -2007,6 +2016,8 @@ inviteLaterBtn.addEventListener("click", () => {
   if (toPlanner) {
     const target = $id("tydzien");
     if (target) target.scrollIntoView({ behavior: "smooth" });
+  } else if (user && !roomId) {
+    findFamily().then(id => { if (id && user && !roomId) return enterFamily(id); }).catch(e => toast(errText(e)));
   }
 });
 
@@ -2049,13 +2060,15 @@ onAuthStateChanged(auth, async u => {
   updateInviteJoinBtn();
   if (pendingInviteAccept) return; /* dołączanie z zaproszenia obsłuży karta */
   try {
-    const id = await findFamily();
-    if (id) await enterFamily(id);
-    else if (inviteToken) { /* karta zaproszenia jest otwarta — nie zakładamy rodziny */ }
-    else showPanel("Załóż swoją rodzinę",
-      "Jesteś zalogowany jako " + (user.displayName || user.email) +
-      ". Jako głowa rodziny załóż swoją rodzinę — dane planera będą prywatne i wspólne " +
-      "dla jej członków na telefonie i komputerze.", true);
+    if (inviteToken) { /* karta zaproszenia jest otwarta — najpierw dołączenie do zaproszonej rodziny */ }
+    else {
+      const id = await findFamily();
+      if (id) await enterFamily(id);
+      else showPanel("Załóż swoją rodzinę",
+        "Jesteś zalogowany jako " + (user.displayName || user.email) +
+        ". Jako głowa rodziny załóż swoją rodzinę — dane planera będą prywatne i wspólne " +
+        "dla jej członków na telefonie i komputerze.", true);
+    }
   } catch (e) {
     showPanel("Logowanie działa, ale…", errText(e), false);
   }
