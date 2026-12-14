@@ -1,0 +1,716 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="data:,">
+<title>Cytat Dnia — Christian Culture</title>
+<meta name="description" content="Cytat Dnia — 366 myśli chrześcijańskich opartych na Piśmie, jedna na każdy dzień roku. Rano czytasz, wieczorem wciąż ją pamiętasz. Christian Culture.">
+<link rel="canonical" href="https://polskieradio.cc/cytat-dnia/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cytat Dnia — Christian Culture">
+<meta property="og:description" content="Cytat Dnia — 366 myśli chrześcijańskich opartych na Piśmie, jedna na każdy dzień roku. Rano czytasz, wieczorem wciąż ją pamiętasz. Christian Culture.">
+<meta property="og:url" content="https://polskieradio.cc/cytat-dnia/">
+<meta property="og:image" content="https://polskieradio.cc/images/social/cc-bible-deep-promo-16x9.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="Cytat Dnia — Christian Culture">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:site_name" content="Christian Culture">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cytat Dnia — Christian Culture">
+<meta name="twitter:description" content="Cytat Dnia — 366 myśli chrześcijańskich opartych na Piśmie, jedna na każdy dzień roku. Rano czytasz, wieczorem wciąż ją pamiętasz. Christian Culture.">
+<meta name="twitter:image" content="https://polskieradio.cc/images/social/cc-bible-deep-promo-16x9.jpg">
+<meta name="twitter:image:alt" content="Cytat Dnia — Christian Culture">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  :root{
+    --bg:#070605; --bg2:#120d09; --ink:#fff8ef; --muted:rgba(255,244,230,.68);
+    --line:rgba(255,190,120,.22); --accent:#ff7a1a; --accent2:#ffb347;
+    --card:rgba(255,255,255,.055); --card-ink:#fff8ef; --glow:rgba(255,122,26,.55);
+    --orb1:#fff3d6; --orb2:#ff9a2e; --orb3:#7a2d00;
+    --shadow:0 30px 80px rgba(0,0,0,.55);
+  }
+  body[data-theme="cisza"]{
+    --bg:#f7f3ec; --bg2:#fffdf8; --ink:#1c140d; --muted:rgba(28,20,13,.66);
+    --line:rgba(190,100,20,.25); --card:rgba(255,255,255,.72); --card-ink:#1c140d;
+    --glow:rgba(255,140,40,.35); --shadow:0 30px 70px rgba(120,70,20,.18);
+  }
+  body[data-theme="glebia"]{
+    --bg:#000; --bg2:#050505; --ink:#ffffff; --muted:rgba(255,255,255,.62);
+    --line:rgba(255,255,255,.16); --accent:#ff8a2a; --card:rgba(255,255,255,.04);
+    --glow:rgba(255,138,42,.4);
+  }
+  html{scroll-behavior:smooth;overflow-x:clip}
+  body{
+    margin:0; font-family:"Manrope",system-ui,sans-serif; color:var(--ink);
+    background:
+      radial-gradient(1100px 620px at 82% -10%, color-mix(in srgb, var(--accent) 26%, transparent), transparent 62%),
+      radial-gradient(800px 520px at -10% 32%, color-mix(in srgb, var(--accent) 13%, transparent), transparent 60%),
+      linear-gradient(180deg,var(--bg2),var(--bg) 46%);
+    min-height:100vh; overflow-x:clip;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+    transition:background .6s ease,color .6s ease;
+  }
+  button{font:inherit;cursor:pointer;min-height:44px}
+  a{color:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+  /* ---------- top row ---------- */
+  .top{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 0 6px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.14em;font-size:12px;text-transform:uppercase}
+  .brand .cross{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;background:linear-gradient(145deg,var(--accent2),var(--accent));box-shadow:0 6px 22px var(--glow);color:#1c0d00;font-size:16px;line-height:1}
+  .brand small{display:block;letter-spacing:.06em;font-weight:600;text-transform:none;color:var(--muted);font-size:12px;margin-top:2px}
+  .themes{display:flex;gap:6px;padding:5px;border:1px solid var(--line);border-radius:999px;background:var(--card);backdrop-filter:blur(10px)}
+  .themes button{border:0;background:transparent;color:var(--muted);padding:8px 14px;border-radius:999px;font-weight:700;font-size:13px;min-height:38px;transition:.25s}
+  .themes button[aria-pressed="true"]{background:linear-gradient(145deg,var(--accent2),var(--accent));color:#1c0d00;box-shadow:0 6px 20px var(--glow)}
+  /* ---------- hero ---------- */
+  .hero{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:34px;align-items:center;padding:34px 0 54px}
+  #particles{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.85}
+  .hero>*{position:relative;z-index:1}
+  .kicker{display:inline-flex;align-items:center;gap:9px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:13px;font-weight:700;color:var(--muted)}
+  .kicker .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 var(--glow);animation:pulse 2.2s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 var(--glow)}70%{box-shadow:0 0 0 10px transparent}100%{box-shadow:0 0 0 0 transparent}}
+  h1{font-size:clamp(44px,7vw,84px);line-height:.98;margin:22px 0 6px;letter-spacing:-.02em;font-weight:800}
+  h1 .grad{background:linear-gradient(92deg,var(--accent2),var(--accent) 60%,#ff5e00);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .date-line{color:var(--muted);font-weight:600;font-size:15px}
+  .quote-card{
+    margin-top:26px;padding:30px 30px 24px;border-radius:26px;background:var(--card);
+    border:1px solid var(--line);backdrop-filter:blur(14px);box-shadow:var(--shadow);
+    transform-style:preserve-3d;transition:transform .35s ease;position:relative;overflow:hidden;
+  }
+  .quote-card::before{content:"";position:absolute;inset:0;background:radial-gradient(420px 200px at var(--mx,80%) var(--my,0%),color-mix(in srgb,var(--accent) 20%,transparent),transparent 65%);pointer-events:none}
+  .quote-mark{font-family:"Cormorant Garamond",serif;font-size:72px;line-height:1;color:var(--accent);display:block;height:46px;margin:2px 0 8px}
+  blockquote{margin:0;font-family:"Cormorant Garamond",serif;font-size:clamp(29px,4.4vw,44px);line-height:1.16;font-weight:600;font-style:italic}
+  .author{margin-top:20px;display:flex;align-items:center;gap:13px;flex-wrap:wrap}
+  .author .ava{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:linear-gradient(145deg,var(--accent2),var(--accent));color:#1c0d00;box-shadow:0 8px 24px var(--glow)}
+  .author b{font-size:17px;display:block}
+  .author span{color:var(--muted);font-size:13.5px;font-weight:600}
+  .tag{margin-left:auto;padding:7px 12px;border-radius:999px;border:1px solid var(--line);font-size:12.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--accent2)}
+  body[data-theme="cisza"] .tag{color:#b35400}
+  .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+  .btn{border-radius:999px;padding:13px 22px;font-weight:800;font-size:15px;border:1px solid var(--line);background:var(--card);color:var(--ink);display:inline-flex;align-items:center;gap:9px;text-decoration:none;transition:transform .2s,box-shadow .2s;min-height:48px}
+  .btn:hover{transform:translateY(-2px)}
+  .btn.primary{background:linear-gradient(145deg,var(--accent2),var(--accent));color:#1c0d00;border-color:transparent;box-shadow:0 14px 34px var(--glow)}
+  .btn svg{width:18px;height:18px;flex:none}
+  .nav-quotes{display:flex;gap:8px;margin-top:16px;align-items:center;color:var(--muted);font-size:13.5px;font-weight:700}
+  .nav-quotes button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;display:grid;place-items:center}
+  /* ---------- 3D scene ---------- */
+  .scene{position:relative;height:560px;perspective:1100px;display:grid;place-items:center;overflow:visible}
+  .orb-wrap{position:relative;width:300px;height:300px;transform-style:preserve-3d;animation:floaty 7s ease-in-out infinite}
+  @keyframes floaty{0%,100%{transform:translateY(-10px) rotateY(-6deg)}50%{transform:translateY(14px) rotateY(7deg)}}
+  .orb{position:absolute;inset:0;border-radius:50%;
+    background:radial-gradient(circle at 34% 28%,#fff 0,var(--orb1) 22%,var(--orb2) 55%,var(--orb3) 88%);
+    box-shadow:0 0 55px color-mix(in srgb,var(--accent) 45%,transparent),0 0 130px color-mix(in srgb,var(--accent) 24%,transparent),0 0 230px color-mix(in srgb,var(--accent) 10%,transparent),inset -28px -34px 70px rgba(0,0,0,.45),inset 18px 20px 50px rgba(255,255,255,.5),inset 0 0 0 1px rgba(255,220,170,.35);
+  }
+  .orb::before{content:"";position:absolute;left:13%;top:8%;width:46%;height:34%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.95),rgba(255,255,255,.35) 55%,transparent 78%);filter:blur(6px);transform:rotate(-18deg)}
+  .orb::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 115%,transparent 55%,rgba(0,0,0,.35));}
+  .orb-cross{position:absolute;inset:0;display:grid;place-items:center;z-index:2;transform:translateZ(46px)}
+  .orb-cross svg{width:118px;height:182px;overflow:visible;animation:crossGlow 5.5s ease-in-out infinite}
+  @keyframes crossGlow{0%,100%{filter:drop-shadow(0 0 14px rgba(255,244,214,.75)) drop-shadow(10px 16px 20px rgba(90,32,0,.45))}50%{filter:drop-shadow(0 0 26px rgba(255,244,214,.95)) drop-shadow(10px 16px 24px rgba(90,32,0,.5))}}
+  .ring{position:absolute;inset:-52px;border-radius:50%;border:2px solid color-mix(in srgb,var(--accent) 65%,transparent);transform-style:preserve-3d}
+  .ring.r1{animation:spin1 16s linear infinite;border-color:color-mix(in srgb,var(--accent2) 80%,transparent)}
+  .ring.r2{inset:-86px;animation:spin2 24s linear infinite;border-style:dashed;opacity:.75}
+  .ring.r3{inset:-24px;animation:spin3 11s linear infinite;opacity:.55}
+  @keyframes spin1{from{transform:rotateX(72deg) rotateZ(0)}to{transform:rotateX(72deg) rotateZ(360deg)}}
+  @keyframes spin2{from{transform:rotateX(64deg) rotateY(18deg) rotateZ(360deg)}to{transform:rotateX(64deg) rotateY(18deg) rotateZ(0)}}
+  @keyframes spin3{from{transform:rotateY(74deg) rotateZ(0)}to{transform:rotateY(74deg) rotateZ(360deg)}}
+  .sat{position:absolute;width:14px;height:14px;border-radius:50%;background:#fff;box-shadow:0 0 22px var(--accent2),0 0 44px var(--glow)}
+  .sat.s1{top:-56px;left:50%}
+  .sat.s2{bottom:-30px;right:6px;width:10px;height:10px}
+  .halo{position:absolute;left:50%;top:50%;width:min(640px,98%);aspect-ratio:1;border-radius:50%;pointer-events:none;filter:blur(10px);
+    background:radial-gradient(circle,rgba(255,150,50,.40) 0%,rgba(255,138,42,.30) 24%,rgba(255,122,26,.20) 40%,rgba(255,122,26,.115) 55%,rgba(255,122,26,.055) 68%,rgba(255,122,26,.022) 80%,rgba(255,122,26,.006) 90%,rgba(255,122,26,0) 100%);
+    animation:breathe 5.5s ease-in-out infinite}
+  @keyframes breathe{0%,100%{transform:translate(-50%,-50%) scale(.94);opacity:.8}50%{transform:translate(-50%,-50%) scale(1.04);opacity:1}}
+  .chip{position:absolute;z-index:3;padding:13px 17px;border-radius:18px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(12px);box-shadow:var(--shadow);max-width:230px}
+  .chip b{display:block;font-size:15px}
+  .chip span{color:var(--muted);font-size:13px;font-weight:600;line-height:1.4;display:block;margin-top:3px}
+  .chip.c1{top:26px;left:-6px;animation:floaty 8s ease-in-out infinite reverse}
+  .chip.c2{bottom:34px;right:-4px;animation:floaty 9s ease-in-out infinite}
+  .chip .big{font-family:"Cormorant Garamond",serif;font-size:34px;color:var(--accent2);line-height:1}
+  body[data-theme="cisza"] .chip .big{color:#b35400}
+  /* ---------- sections ---------- */
+  section{padding:38px 0}
+  h2{font-size:clamp(28px,4vw,42px);letter-spacing:-.02em;margin:0 0 10px;font-weight:800}
+  .lead{color:var(--muted);font-size:16.5px;line-height:1.65;max-width:680px;margin:0;font-weight:500}
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+  .panel{border:1px solid var(--line);border-radius:26px;padding:28px;background:var(--card);backdrop-filter:blur(10px);position:relative;overflow:hidden}
+  .panel.new{background:linear-gradient(150deg,color-mix(in srgb,var(--accent) 24%,transparent),var(--card) 62%)}
+  .panel .badge{display:inline-block;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;border:1px solid var(--line);color:var(--muted)}
+  .panel.new .badge{background:linear-gradient(145deg,var(--accent2),var(--accent));color:#1c0d00;border-color:transparent}
+  .panel h3{font-size:26px;margin:16px 0 8px;letter-spacing:-.01em}
+  .panel p{color:var(--muted);line-height:1.65;margin:0;font-weight:500}
+  .panel ul{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+  .panel li{display:flex;gap:10px;align-items:flex-start;font-weight:600;font-size:15px}
+  .panel li::before{content:"✦";color:var(--accent);flex:none}
+  .panel .btn{margin-top:22px}
+  /* ritual */
+  .ritual{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:center;margin-top:8px}
+  .timer-box{display:grid;place-items:center;position:relative}
+  .timer-ring{width:270px;height:270px;transform:rotate(-90deg)}
+  .timer-ring circle{fill:none;stroke-width:10;stroke-linecap:round}
+  .timer-ring .track{stroke:var(--line)}
+  .timer-ring .prog{stroke:url(#gradStroke);stroke-dasharray:754;stroke-dashoffset:754;transition:stroke-dashoffset .5s linear;filter:drop-shadow(0 0 12px var(--glow))}
+  .timer-center{position:absolute;text-align:center}
+  .timer-center .time{font-size:58px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+  .timer-center .step-name{color:var(--accent2);font-weight:800;text-transform:uppercase;letter-spacing:.09em;font-size:12.5px}
+  body[data-theme="cisza"] .timer-center .step-name{color:#b35400}
+  .steps{display:grid;gap:12px;margin-top:24px}
+  .step{display:flex;gap:16px;align-items:flex-start;padding:17px 19px;border-radius:20px;border:1px solid var(--line);background:var(--card);transition:.35s;opacity:.72}
+  .step.active{opacity:1;border-color:var(--accent);box-shadow:0 14px 36px color-mix(in srgb,var(--accent) 22%,transparent);transform:translateX(6px)}
+  .step .num{width:40px;height:40px;flex:none;border-radius:50%;display:grid;place-items:center;font-weight:800;border:1px solid var(--line);color:var(--muted)}
+  .step.active .num{background:linear-gradient(145deg,var(--accent2),var(--accent));color:#1c0d00;border-color:transparent}
+  .step b{font-size:16.5px}
+  .step span{display:block;color:var(--muted);font-size:14px;line-height:1.55;margin-top:2px;font-weight:500}
+  .step .mins{margin-left:auto;color:var(--muted);font-weight:800;font-size:13px;white-space:nowrap;padding-top:4px}
+  .reflect{margin-top:22px}
+  .reflect label{font-weight:800;font-size:15px;display:block;margin-bottom:10px}
+  .reflect textarea{width:100%;min-height:84px;resize:vertical;border-radius:18px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:16px;font:inherit;font-size:15.5px;line-height:1.55}
+  .reflect textarea::placeholder{color:var(--muted)}
+  /* week */
+  .week{display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin-top:28px}
+  .day{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:18px 15px;text-align:left;color:var(--ink);transition:.25s;display:flex;flex-direction:column;gap:8px;min-height:168px}
+  .day:hover{transform:translateY(-4px);border-color:var(--accent)}
+  .day.today{background:linear-gradient(160deg,color-mix(in srgb,var(--accent) 30%,transparent),var(--card) 70%);border-color:var(--accent)}
+  .day .dow{font-size:12px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--accent2)}
+  body[data-theme="cisza"] .day .dow{color:#b35400}
+  .day .dnum{font-size:27px;font-weight:800;line-height:1}
+  .day .dquote{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:16.5px;line-height:1.3;color:var(--muted);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+  .day .dauthor{margin-top:auto;font-size:12.5px;font-weight:800}
+  /* footer */
+  footer{border-top:1px solid var(--line);padding:34px 0 calc(40px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));margin-top:26px}
+  .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+  .foot .slogan{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:26px;font-weight:600}
+  .foot nav{display:flex;gap:8px;flex-wrap:wrap}
+  .foot nav a{padding:11px 16px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-weight:700;font-size:14px;background:var(--card);display:inline-flex;align-items:center;min-height:44px}
+  .note{color:var(--muted);font-size:13.5px;font-weight:600;margin-top:18px;line-height:1.6}
+  .toast{position:fixed;left:50%;bottom:calc(24px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,80px);background:#1c0d00;color:#ffe9d2;border:1px solid rgba(255,170,90,.5);padding:14px 22px;border-radius:999px;font-weight:800;font-size:14.5px;box-shadow:0 18px 44px rgba(0,0,0,.5);transition:transform .4s cubic-bezier(.2,1.4,.4,1);z-index:50;max-width:92vw;text-align:center}
+  .toast.show{transform:translate(-50%,0)}
+  .fade-swap{animation:swap .55s ease}
+  @keyframes swap{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  @media (max-width:920px){
+    .hero{grid-template-columns:1fr;padding-top:18px}
+    .scene{height:460px;margin-top:6px}
+    .orb-wrap{width:230px;height:230px}
+    .ring.r1{inset:-36px}
+    .ring.r2{inset:-56px}
+    .ring.r3{inset:-16px}
+    .halo{width:min(460px,92vw)}
+    .chip.c1{left:0;top:8px}.chip.c2{right:0;bottom:10px}
+    .duo,.ritual{grid-template-columns:1fr}
+    .week{grid-template-columns:repeat(2,1fr)}
+    .day{min-height:150px}
+    .day:last-child{grid-column:span 2}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .quote-card{padding:24px 20px 20px}
+    .tag{margin-left:0}
+    .scene{height:420px}
+    .chip{max-width:185px;padding:11px 14px}
+    .chip span:not(.big){display:none}
+    .chip.c2 span{display:block}
+    .actions .btn{flex:1;justify-content:center;padding:13px 12px}
+    .themes button{padding:8px 11px}
+  }
+</style>
+</head>
+<body data-theme="swit">
+<div class="wrap">
+  <div class="top">
+    <div class="brand">
+      <span class="cross" aria-hidden="true">✝</span>
+      <span>Christian Culture<small>Media Bliżej Boga</small></span>
+    </div>
+    <div class="themes" role="group" aria-label="Klimat strony">
+      <button type="button" data-set-theme="swit" aria-pressed="true">Złoty świt</button>
+      <button type="button" data-set-theme="cisza" aria-pressed="false">Biała cisza</button>
+      <button type="button" data-set-theme="glebia" aria-pressed="false">Czarna głębia</button>
+    </div>
+  </div>
+
+  <header class="hero">
+    <canvas id="particles" aria-hidden="true"></canvas>
+    <div>
+      <span class="kicker"><span class="dot"></span><span id="kickerText">Cytat na dziś</span></span>
+      <h1>Cytat <span class="grad">Dnia</span></h1>
+      <p class="date-line" id="dateLine"></p>
+
+      <article class="quote-card" id="quoteCard">
+        <span class="quote-mark" aria-hidden="true">“</span>
+        <blockquote id="quoteText"></blockquote>
+        <div class="author">
+          <span class="ava" id="authorAva" aria-hidden="true"></span>
+          <span><b id="authorName"></b><span id="authorRole"></span></span>
+          <span class="tag" id="quoteTag"></span>
+        </div>
+      </article>
+
+      <div class="actions">
+        <button class="btn primary" id="shareBtn" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.6 6.8-4.2M8.6 13.4l6.8 4.2"/></svg>
+          udostępniamTO
+        </button>
+        <button class="btn" id="downloadBtn" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 20h16"/></svg>
+          Pobierz kartę
+        </button>
+        <button class="btn" id="copyBtn" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          kopiujęTO
+        </button>
+      </div>
+
+      <div class="nav-quotes">
+        <button type="button" id="prevQuote" aria-label="Poprzedni cytat">←</button>
+        <span id="quoteCounter"></span>
+        <button type="button" id="nextQuote" aria-label="Następny cytat">→</button>
+        <span>przeglądaj kolejne propozycje</span>
+      </div>
+    </div>
+
+    <div class="scene" id="scene" aria-hidden="true">
+      <div class="halo"></div>
+      <div class="orb-wrap" id="orbWrap">
+        <div class="ring r2"></div>
+        <div class="ring r1"></div>
+        <div class="ring r3"></div>
+        <div class="orb"></div>
+        <div class="orb-cross">
+          <svg viewBox="0 0 120 184" role="img" aria-label="Krzyż światła">
+            <defs>
+              <linearGradient id="crossFace" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#ffffff"/>
+                <stop offset="38%" stop-color="#fff6e3"/>
+                <stop offset="72%" stop-color="#ffe3b3"/>
+                <stop offset="100%" stop-color="#ffc478"/>
+              </linearGradient>
+              <linearGradient id="crossSide" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#d97a1e"/>
+                <stop offset="55%" stop-color="#a34d05"/>
+                <stop offset="100%" stop-color="#6e2c00"/>
+              </linearGradient>
+              <linearGradient id="crossSheen" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="rgba(255,255,255,0)"/>
+                <stop offset="45%" stop-color="rgba(255,255,255,.85)"/>
+                <stop offset="60%" stop-color="rgba(255,255,255,0)"/>
+                <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+              </linearGradient>
+              <filter id="crossBlur" x="-40%" y="-40%" width="180%" height="180%">
+                <feGaussianBlur stdDeviation="7"/>
+              </filter>
+              <clipPath id="crossClip">
+                <path d="M46 6h28v40h38v28H74v104H46V74H8V46h38z"/>
+              </clipPath>
+            </defs>
+            <!-- miękki cień rzucany na kulę -->
+            <path d="M46 6h28v40h38v28H74v104H46V74H8V46h38z" transform="translate(16 22)" fill="rgba(84,30,0,.5)" filter="url(#crossBlur)"/>
+            <!-- bryła: warstwy wytłoczenia w głąb -->
+            <path d="M46 6h28v40h38v28H74v104H46V74H8V46h38z" transform="translate(11 13)" fill="url(#crossSide)"/>
+            <path d="M46 6h28v40h38v28H74v104H46V74H8V46h38z" transform="translate(8 9.5)" fill="#c96a12"/>
+            <path d="M46 6h28v40h38v28H74v104H46V74H8V46h38z" transform="translate(5 6)" fill="#e8943a"/>
+            <path d="M46 6h28v40h38v28H74v104H46V74H8V46h38z" transform="translate(2.5 3)" fill="#f7bd72"/>
+            <!-- lico krzyża -->
+            <path d="M46 6h28v40h38v28H74v104H46V74H8V46h38z" fill="url(#crossFace)" stroke="rgba(255,255,255,.95)" stroke-width="1.6" stroke-linejoin="round"/>
+            <!-- faza: światło na górnych i lewych krawędziach -->
+            <path d="M46 178V74H8V46h38V6h28" fill="none" stroke="rgba(255,255,255,.95)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#crossClip)"/>
+            <!-- cień wewnętrzny na dolnych i prawych krawędziach -->
+            <path d="M74 6v40h38v28H74v104" fill="none" stroke="rgba(190,96,10,.55)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#crossClip)"/>
+            <!-- wędrujący błysk światła po licu -->
+            <g clip-path="url(#crossClip)">
+              <rect x="-90" y="-20" width="70" height="230" fill="url(#crossSheen)" transform="skewX(-18)">
+                <animate attributeName="x" values="-110;190;190" keyTimes="0;.45;1" dur="5.5s" repeatCount="indefinite"/>
+              </rect>
+            </g>
+          </svg>
+        </div>
+        <span class="sat s1"></span>
+        <span class="sat s2"></span>
+      </div>
+      <div class="chip c1"><span class="big">366</span><b>myśli na każdy dzień roku</b><span>Także na rok przestępny — żaden dzień bez światła.</span></div>
+      <div class="chip c2"><b>Jedna myśl, która zostaje</b><span>Rano czytasz. Wieczorem wciąż ją pamiętasz.</span></div>
+    </div>
+  </header>
+
+  <section aria-labelledby="duoTitle">
+    <h2 id="duoTitle">Dwa poranne spotkania ze Słowem</h2>
+    <p class="lead">Werset Dnia zostaje dokładnie taki, jaki jest — to on jest sercem poranka. Cytat Dnia to nowa, siostrzana propozycja: myśl człowieka, który szedł za Bogiem przed nami i zostawił nam drogowskaz.</p>
+    <div class="duo">
+      <div class="panel">
+        <span class="badge">Zostaje bez zmian</span>
+        <h3>Werset Dnia</h3>
+        <p>Samo Słowo Boże na dziś. Czytasz, słuchasz, rozważasz — prosto z Biblii, bez pośredników.</p>
+        <ul>
+          <li>Werset na każdy dzień</li>
+          <li>Kontekst i rozważanie</li>
+          <li>Udostępnianie bliskim</li>
+        </ul>
+        <a class="btn" href="https://polskieradio.cc/werset-dnia" target="_blank" rel="noopener">Otwórz Werset Dnia →</a>
+      </div>
+      <div class="panel new">
+        <span class="badge">Nowa propozycja</span>
+        <h3>Cytat Dnia</h3>
+        <p>Myśl kaznodziejów, pisarzy i świadków wiary, którzy kochali Boga. Krótka, głęboka, do zabrania ze sobą w dzień.</p>
+        <ul>
+          <li>366 cytatów na cały rok</li>
+          <li>Karta do pobrania i wysłania</li>
+          <li>Rytuał „5 minut z Bogiem”</li>
+        </ul>
+        <a class="btn primary" href="#rytual">Zobacz rytuał ↓</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="rytual" aria-labelledby="ritualTitle">
+    <div class="ritual">
+      <div class="timer-box">
+        <svg class="timer-ring" viewBox="0 0 270 270" aria-hidden="true">
+          <defs>
+            <linearGradient id="gradStroke" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#ffb347"/><stop offset="100%" stop-color="#ff5e00"/>
+            </linearGradient>
+          </defs>
+          <circle class="track" cx="135" cy="135" r="120"></circle>
+          <circle class="prog" id="timerProg" cx="135" cy="135" r="120"></circle>
+        </svg>
+        <div class="timer-center">
+          <div class="step-name" id="timerStep">Gotowy?</div>
+          <div class="time" id="timerTime">5:00</div>
+          <div class="actions" style="justify-content:center;margin-top:8px">
+            <button class="btn primary" id="timerToggle" type="button">ZaczynamTO</button>
+            <button class="btn" id="timerReset" type="button">Od nowa</button>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h2 id="ritualTitle">5 minut z Bogiem</h2>
+        <p class="lead">Cytat to dopiero drzwi. Wejdź do środka: pięć minut ciszy, Słowa i modlitwy — zanim dzień zacznie mówić głośniej niż Bóg.</p>
+        <div class="steps" id="steps">
+          <div class="step" data-step="0"><span class="num">1</span><div><b>Zatrzymaj się</b><span>Odłóż telefon. Oddychaj powoli. „Bądźcie cicho i wiedzcie, że Ja jestem Bogiem”.</span></div><span class="mins">1 min</span></div>
+          <div class="step" data-step="1"><span class="num">2</span><div><b>Przeczytaj powoli</b><span>Cytat dnia jeszcze raz — słowo po słowie. Które słowo zatrzymuje Cię najbardziej?</span></div><span class="mins">1 min</span></div>
+          <div class="step" data-step="2"><span class="num">3</span><div><b>Porozmawiaj z Bogiem</b><span>Powiedz Mu własnymi słowami, co ta myśl poruszyła w Twoim sercu. On słucha.</span></div><span class="mins">2 min</span></div>
+          <div class="step" data-step="3"><span class="num">4</span><div><b>Zapisz jedną myśl</b><span>Jedno zdanie, które zabierzesz w dzień. Wróć do niego wieczorem.</span></div><span class="mins">1 min</span></div>
+        </div>
+        <div class="reflect">
+          <label for="myThought" id="reflectLabel">Moja jedna myśl na dziś</label>
+          <textarea id="myThought" placeholder="Dziś Bóg mówi do mnie…"></textarea>
+          <div class="actions">
+            <button class="btn" id="copyThought" type="button">kopiujęTO moją myśl</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="weekTitle">
+    <h2 id="weekTitle">Najbliższe siedem dni</h2>
+    <p class="lead">Tak wyglądałby tydzień z Cytatem Dnia. Dotknij dnia, aby zobaczyć jego cytat na górze strony.</p>
+    <div class="week" id="week"></div>
+  </section>
+
+  <footer>
+    <div class="foot">
+      <div>
+        <div class="slogan">„Łączymy wiarę, media i technologię”</div>
+        <p class="note">Christian Culture • Ewangelia nie jest na sprzedaż — treści biblijne i duchowe pozostają bezpłatne.</p>
+      </div>
+      <nav aria-label="Linki Christian Culture">
+        <a href="https://polskieradio.cc/werset-dnia" target="_blank" rel="noopener">Werset Dnia</a>
+        <a href="https://polskieradio.cc" target="_blank" rel="noopener">polskieradio.cc</a>
+      </nav>
+    </div>
+    <p class="note">Podgląd propozycji Cytatu Dnia — Werset Dnia pozostaje w obecnej formie, bez żadnych zmian.</p>
+  </footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<canvas id="cardCanvas" width="1080" height="1080" hidden></canvas>
+
+<script>
+var QUOTES = [
+  {t:"Gdy burza szaleje wokół Ciebie, trzymaj się Kotwicy, która nie puszcza — nadziei zakotwiczonej w Bogu.",a:"myśl chrześcijańska",r:"na podstawie Listu do Hebrajczyków 6,19",tag:"Kotwica",p:"W czym dziś zakotwiczysz swoje serce, gdy wokół wieje wiatr?"},
+  {t:"Miłość nie zawsze wygląda wielko — czasem to chleb podany głodnemu i czas podarowany samotnemu.",a:"myśl chrześcijańska",r:"na podstawie Ewangelii Mateusza 25,35–40",tag:"Miłość",p:"Komu dziś możesz okazać miłość w prosty, konkretny sposób?"},
+  {t:"Nigdy nie bój się powierzyć nieznanej przyszłości znanemu Bogu.",a:"Corrie ten Boom",r:"świadek wiary",tag:"Zaufanie",p:"Którą nieznaną sprawę powierzysz dziś Bogu?"},
+  {t:"Bóg szepcze do nas w naszych przyjemnościach, przemawia w sumieniu, ale krzyczy w naszym bólu.",a:"C. S. Lewis",r:"pisarz i myśliciel",tag:"Słuchanie",p:"Co Bóg próbuje Ci powiedzieć przez to, co przeżywasz?"},
+  {t:"Wiara widzi niewidzialne, wierzy w niewiarygodne i otrzymuje niemożliwe.",a:"Charles Spurgeon",r:"kaznodzieja",tag:"Wiara",p:"W co niemożliwe uwierzysz dziś na nowo?"},
+  {t:"To, co myślimy o Bogu, jest najważniejszą rzeczą o nas samych.",a:"A. W. Tozer",r:"pastor i autor",tag:"Poznanie Boga",p:"Jakiego Boga naprawdę znasz — a jakiego tylko sobie wyobrażasz?"},
+  {t:"Czyń tyle dobra, ile możesz, wszystkimi sposobami, jakie możesz, wszystkim ludziom, jakim możesz.",a:"John Wesley",r:"kaznodzieja",tag:"Dobro",p:"Komu dziś możesz zrobić dobro, nie odkładając tego na jutro?"},
+  {t:"Modlitwa nie zmienia Boga, ale zmienia tego, kto się modli.",a:"Søren Kierkegaard",r:"filozof wiary",tag:"Modlitwa",p:"Jak modlitwa zmienia dziś Ciebie?"},
+  {t:"Bóg nie powołuje uzdolnionych — On uzdalnia powołanych.",a:"myśl chrześcijańska",r:"przysłowie wiary",tag:"Powołanie",p:"Do czego Bóg Cię powołuje, choć czujesz się niegotowy?"},
+  {t:"Gdy nie możesz dostrzec ręki Boga, ufaj Jego sercu.",a:"Charles Spurgeon",r:"kaznodzieja",tag:"Zaufanie",p:"Gdzie dziś nie widzisz ręki Boga, a możesz zaufać Jego sercu?"},
+  {t:"Zatrzymaj się i w ciszy uznaj, że On jest Bogiem — także wtedy, gdy wszystko wokół drży.",a:"myśl chrześcijańska",r:"na podstawie Księgi Psalmów 46,11",tag:"Cisza",p:"Kiedy dziś dasz Bogu pięć minut prawdziwej ciszy?"},
+  {t:"Nie bój się — Bóg, który Cię powołał, idzie przed Tobą i nie opuszcza Cię w drodze.",a:"myśl chrześcijańska",r:"na podstawie Księgi Powtórzonego Prawa 31,8",tag:"Odwaga",p:"Przed jakim krokiem cofasz się ze strachu, choć Bóg idzie przed Tobą?"},
+  {t:"Łaska to nie pozwolenie na grzech — to moc, by żyć inaczej.",a:"myśl chrześcijańska",r:"przysłowie wiary",tag:"Łaska",p:"Gdzie dziś łaska może dać Ci moc do zmiany?"},
+  {t:"Człowiek patrzy na to, co widoczne dla oczu, Bóg zaś patrzy na serce — i widzi w Tobie więcej, niż Ty sam.",a:"myśl chrześcijańska",r:"na podstawie 1 Księgi Samuela",tag:"Tożsamość",p:"Co Bóg widzi w Tobie, czego Ty jeszcze nie dostrzegasz?"}
+];
+
+var now = new Date();
+var startOfYear = new Date(now.getFullYear(),0,0);
+var dayOfYear = Math.floor((now - startOfYear)/86400000);
+var todayIdx = (dayOfYear - 1) % QUOTES.length;
+var current = todayIdx;
+var shownDate = new Date(now);
+
+var DAYS = ["niedziela","poniedziałek","wtorek","środa","czwartek","piątek","sobota"];
+var DAYS_SHORT = ["niedz.","pon.","wt.","śr.","czw.","pt.","sob."];
+var MONTHS = ["stycznia","lutego","marca","kwietnia","maja","czerwca","lipca","sierpnia","września","października","listopada","grudnia"];
+
+function $(id){return document.getElementById(id)}
+function fmtDate(d){return DAYS[d.getDay()] + ", " + d.getDate() + " " + MONTHS[d.getMonth()] + " " + d.getFullYear()}
+function initials(name){
+  var clean = name.replace(/^myśl chrześcijańska\s*/,"");
+  var parts = clean.split(/\s+/).filter(function(w){return /^[A-ZĄĆĘŁŃÓŚŹŻ]/.test(w) && !/^(II|III|IV|V)$/.test(w)});
+  if(!parts.length) return "✝";
+  return (parts[0][0] + (parts.length>1?parts[parts.length-1][0]:"")).toUpperCase();
+}
+function toast(msg){
+  var t=$("toast"); t.textContent=msg; t.classList.add("show");
+  clearTimeout(t._h); t._h=setTimeout(function(){t.classList.remove("show")},2800);
+}
+function render(animate){
+  var q = QUOTES[current];
+  var card = $("quoteCard");
+  if(animate){card.classList.remove("fade-swap"); void card.offsetWidth; card.classList.add("fade-swap");}
+  $("quoteText").textContent = q.t;
+  $("authorName").textContent = q.a;
+  $("authorRole").textContent = q.r;
+  $("authorAva").textContent = initials(q.a);
+  $("quoteTag").textContent = q.tag;
+  $("reflectLabel").textContent = "Moja jedna myśl na dziś — " + q.p;
+  $("dateLine").textContent = fmtDate(shownDate) + " • dzień " + dayOfYear + " z 366";
+  $("kickerText").textContent = (current===todayIdx) ? "Cytat na dziś" : "Propozycja do wyboru";
+  $("quoteCounter").textContent = (current+1) + " / " + QUOTES.length;
+  document.querySelectorAll(".day").forEach(function(el,i){
+    el.classList.toggle("today", ((todayIdx+i)%QUOTES.length)===current && i===Math.round((shownDate-now)/86400000));
+  });
+}
+$("prevQuote").addEventListener("click",function(){current=(current-1+QUOTES.length)%QUOTES.length;render(true)});
+$("nextQuote").addEventListener("click",function(){current=(current+1)%QUOTES.length;render(true)});
+
+/* week strip */
+(function buildWeek(){
+  var week=$("week");
+  for(var i=0;i<7;i++){
+    (function(i){
+      var d=new Date(now); d.setDate(now.getDate()+i);
+      var idx=(todayIdx+i)%QUOTES.length; var q=QUOTES[idx];
+      var b=document.createElement("button");
+      b.type="button"; b.className="day"+(i===0?" today":"");
+      b.setAttribute("aria-label","Cytat na "+fmtDate(d)+": "+q.a);
+      b.innerHTML='<span class="dow">'+(i===0?"dziś":DAYS_SHORT[d.getDay()])+'</span>'+
+        '<span class="dnum">'+d.getDate()+'</span>'+
+        '<span class="dquote">„'+q.t+'”</span>'+
+        '<span class="dauthor">'+q.a+'</span>';
+      b.addEventListener("click",function(){
+        current=idx; shownDate=d; render(true);
+        window.scrollTo({top:0,behavior:"smooth"});
+        toast(i===0?"To cytat na dziś ✝":"Podgląd cytatu na "+fmtDate(d));
+      });
+      week.appendChild(b);
+    })(i);
+  }
+})();
+
+/* themes */
+document.querySelectorAll("[data-set-theme]").forEach(function(btn){
+  btn.addEventListener("click",function(){
+    document.body.setAttribute("data-theme",btn.getAttribute("data-set-theme"));
+    document.querySelectorAll("[data-set-theme]").forEach(function(b){b.setAttribute("aria-pressed", b===btn ? "true":"false")});
+    toast("Klimat: "+btn.textContent.trim());
+  });
+});
+
+/* tilt + glow follow */
+var card=$("quoteCard");
+card.addEventListener("pointermove",function(e){
+  var r=card.getBoundingClientRect();
+  var x=(e.clientX-r.left)/r.width, y=(e.clientY-r.top)/r.height;
+  card.style.setProperty("--mx",(x*100)+"%");
+  card.style.setProperty("--my",(y*100)+"%");
+  card.style.transform="perspective(900px) rotateY("+((x-.5)*7)+"deg) rotateX("+((.5-y)*7)+"deg)";
+});
+card.addEventListener("pointerleave",function(){card.style.transform=""});
+var scene=$("scene"), orbWrap=$("orbWrap");
+scene.addEventListener("pointermove",function(e){
+  var r=scene.getBoundingClientRect();
+  var x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
+  orbWrap.style.translate=(x*26)+"px "+(y*20)+"px";
+});
+scene.addEventListener("pointerleave",function(){orbWrap.style.translate=""});
+
+/* particles */
+(function(){
+  var cv=$("particles"), ctx=cv.getContext("2d"), W,H,parts=[];
+  function resize(){
+    var hero=cv.parentElement.getBoundingClientRect();
+    W=cv.width=hero.width; H=cv.height=hero.height;
+  }
+  resize(); window.addEventListener("resize",resize);
+  for(var i=0;i<70;i++)parts.push({x:Math.random(),y:Math.random(),r:Math.random()*2.2+.6,s:Math.random()*.00045+.00012,o:Math.random()*.7+.25,ph:Math.random()*6.28});
+  var t0=performance.now();
+  (function loop(t){
+    ctx.clearRect(0,0,W,H);
+    parts.forEach(function(p){
+      p.y-=p.s; if(p.y<-.02){p.y=1.02;p.x=Math.random()}
+      var tw=.55+.45*Math.sin(t/700+p.ph);
+      ctx.beginPath();
+      ctx.arc(p.x*W+Math.sin(t/1600+p.ph)*14,p.y*H,p.r,0,6.283);
+      ctx.fillStyle="rgba(255,170,80,"+(p.o*tw)+")";
+      ctx.shadowColor="rgba(255,140,40,.9)"; ctx.shadowBlur=10;
+      ctx.fill();
+    });
+    requestAnimationFrame(loop);
+  })(t0);
+})();
+
+/* copy / share / download */
+function quotePlain(){
+  var q=QUOTES[current];
+  return "„"+q.t+"”\n— "+q.a+"\n\nCytat Dnia • Christian Culture • polskieradio.cc";
+}
+function copyText(text,msg){
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(function(){toast(msg)},function(){fallbackCopy(text,msg)});
+  } else fallbackCopy(text,msg);
+}
+function fallbackCopy(text,msg){
+  var ta=document.createElement("textarea"); ta.value=text; ta.style.position="fixed"; ta.style.opacity="0";
+  document.body.appendChild(ta); ta.select();
+  try{document.execCommand("copy"); toast(msg)}catch(e){toast("Nie udało się skopiować")}
+  document.body.removeChild(ta);
+}
+$("copyBtn").addEventListener("click",function(){copyText(quotePlain(),"Skopiowano cytat — wklej i wyślij komuś bliskiemu ❤️")});
+$("shareBtn").addEventListener("click",function(){
+  var q=QUOTES[current];
+  if(navigator.share){
+    navigator.share({title:"Cytat Dnia — Christian Culture",text:quotePlain(),url:"https://polskieradio.cc/cytat-dnia/"}).catch(function(){});
+  } else {
+    copyText(quotePlain(),"Skopiowano — wklej tam, gdzie chcesz udostępnićTO ❤️");
+  }
+});
+$("copyThought").addEventListener("click",function(){
+  var v=$("myThought").value.trim();
+  if(!v){toast("Najpierw zapisz swoją jedną myśl ✍️"); $("myThought").focus(); return;}
+  copyText("Moja myśl na dziś ("+fmtDate(now)+"):\n"+v+"\n\n— Cytat Dnia • Christian Culture","Skopiowano Twoją myśl ❤️");
+});
+
+function wrapText(ctx,text,maxWidth){
+  var words=text.split(/\s+/),lines=[],line="";
+  words.forEach(function(w){
+    var test=line?line+" "+w:w;
+    if(ctx.measureText(test).width>maxWidth && line){lines.push(line);line=w}else line=test;
+  });
+  if(line)lines.push(line);
+  return lines;
+}
+$("downloadBtn").addEventListener("click",function(){
+  var q=QUOTES[current];
+  var draw=function(){
+    var cv=$("cardCanvas"),ctx=cv.getContext("2d"),S=1080;
+    var light=document.body.getAttribute("data-theme")==="cisza";
+    var bg=ctx.createLinearGradient(0,0,S,S);
+    if(light){bg.addColorStop(0,"#fffdf8");bg.addColorStop(1,"#f3e7d7")}
+    else{bg.addColorStop(0,"#1a1007");bg.addColorStop(.55,"#0a0603");bg.addColorStop(1,"#000")}
+    ctx.fillStyle=bg;ctx.fillRect(0,0,S,S);
+    var glow=ctx.createRadialGradient(S*.5,S*.30,40,S*.5,S*.30,600);
+    glow.addColorStop(0,"rgba(255,150,50,.72)");glow.addColorStop(.3,"rgba(255,132,36,.42)");glow.addColorStop(.52,"rgba(255,116,22,.22)");glow.addColorStop(.7,"rgba(255,110,20,.10)");glow.addColorStop(.86,"rgba(255,110,20,.035)");glow.addColorStop(1,"rgba(255,110,20,0)");
+    ctx.fillStyle=glow;ctx.fillRect(0,0,S,S);
+    var orb=ctx.createRadialGradient(S*.5-40,S*.27-46,10,S*.5,S*.27,150);
+    orb.addColorStop(0,"#ffffff");orb.addColorStop(.35,"#ffe9c4");orb.addColorStop(.75,"#ff9a2e");orb.addColorStop(1,"#8a3400");
+    ctx.beginPath();ctx.arc(S*.5,S*.27,132,0,6.283);ctx.fillStyle=orb;
+    ctx.shadowColor="rgba(255,140,40,.85)";ctx.shadowBlur=90;ctx.fill();ctx.shadowBlur=0;
+    ctx.strokeStyle="rgba(255,170,80,.8)";ctx.lineWidth=3;
+    ctx.beginPath();ctx.ellipse(S*.5,S*.27,215,62,-.32,0,6.283);ctx.stroke();
+    ctx.strokeStyle="rgba(255,170,80,.45)";ctx.setLineDash([8,10]);
+    ctx.beginPath();ctx.ellipse(S*.5,S*.27,258,80,-.32,0,6.283);ctx.stroke();ctx.setLineDash([]);
+    var cx=S*.5,cy=S*.27;
+    function drawCross(dx,dy,fill){
+      ctx.fillStyle=fill;
+      ctx.fillRect(cx-15+dx,cy-84+dy,30,168);
+      ctx.fillRect(cx-52+dx,cy-44+dy,104,30);
+    }
+    /* cień na kuli i warstwy bryły krzyża */
+    ctx.save();
+    ctx.shadowColor="rgba(84,30,0,.55)";ctx.shadowBlur=30;ctx.shadowOffsetX=16;ctx.shadowOffsetY=22;
+    drawCross(0,0,"rgba(84,30,0,.55)");
+    ctx.restore();
+    drawCross(11,13,"#7a3402");
+    drawCross(8,9.5,"#a34d05");
+    drawCross(5,6,"#d97a1e");
+    drawCross(2.5,3,"#f2ac54");
+    var face=ctx.createLinearGradient(cx-52,cy-84,cx+52,cy+84);
+    face.addColorStop(0,"#ffffff");face.addColorStop(.4,"#fff6e3");face.addColorStop(.75,"#ffe3b3");face.addColorStop(1,"#ffc478");
+    ctx.save();
+    ctx.shadowColor="rgba(255,244,214,.9)";ctx.shadowBlur=30;
+    drawCross(0,0,face);
+    ctx.restore();
+    /* faza: jasna krawędź u góry i z lewej */
+    ctx.fillStyle="rgba(255,255,255,.95)";
+    ctx.fillRect(cx-15,cy-84,30,4);ctx.fillRect(cx-15,cy-84,4,168);
+    ctx.fillRect(cx-52,cy-44,104,4);ctx.fillRect(cx-52,cy-44,4,30);
+    ctx.textAlign="center";
+    ctx.fillStyle=light?"#b35400":"#ffb347";
+    ctx.font="800 30px Manrope, sans-serif";
+    ctx.fillText("C Y T A T   D N I A",S*.5,S*.52);
+    ctx.fillStyle=light?"#1c140d":"#fff8ef";
+    ctx.font="italic 600 62px 'Cormorant Garamond', serif";
+    var lines=wrapText(ctx,"„"+q.t+"”",860);
+    var y=S*.585;
+    lines.forEach(function(l){ctx.fillText(l,S*.5,y);y+=76});
+    ctx.font="800 34px Manrope, sans-serif";
+    ctx.fillStyle=light?"#7a3c00":"#ffd9ae";
+    ctx.fillText("— "+q.a,S*.5,y+26);
+    ctx.font="700 27px Manrope, sans-serif";
+    ctx.fillStyle=light?"rgba(28,20,13,.62)":"rgba(255,244,230,.66)";
+    ctx.fillText("Christian Culture • Media Bliżej Boga • polskieradio.cc",S*.5,S*.945);
+    var a=document.createElement("a");
+    a.download="cytat-dnia-christian-culture.png";
+    a.href=cv.toDataURL("image/png");
+    document.body.appendChild(a);a.click();document.body.removeChild(a);
+    toast("Karta pobrana — wyślij ją komuś, kto dziś tego potrzebuje ❤️");
+  };
+  if(document.fonts && document.fonts.ready){document.fonts.ready.then(draw)}else draw();
+});
+
+/* 5-minute ritual timer */
+var TOTAL=300,left=TOTAL,timerId=null,running=false;
+var STEP_BOUNDS=[240,180,60,0], STEP_NAMES=["Zatrzymaj się","Przeczytaj powoli","Porozmawiaj z Bogiem","Zapisz jedną myśl"];
+function fmtTime(s){return Math.floor(s/60)+":"+("0"+(s%60)).slice(-2)}
+function renderTimer(){
+  $("timerTime").textContent=fmtTime(left);
+  var circ=754;
+  $("timerProg").style.strokeDashoffset=String(circ*(left/TOTAL));
+  var active=-1;
+  if(left<TOTAL && left>0){
+    for(var i=0;i<4;i++){if(left>STEP_BOUNDS[i]){active=i;break}}
+    if(active<0)active=3;
+  }
+  document.querySelectorAll(".step").forEach(function(el,i){el.classList.toggle("active",i===active)});
+  $("timerStep").textContent = left===0 ? "Amen ✝" : (active>=0 ? STEP_NAMES[active] : "Gotowy?");
+  $("timerToggle").textContent = running ? "Pauza" : (left<TOTAL && left>0 ? "WracamTO" : "ZaczynamTO");
+}
+$("timerToggle").addEventListener("click",function(){
+  if(running){clearInterval(timerId);running=false;renderTimer();return;}
+  if(left===0)left=TOTAL;
+  running=true;renderTimer();
+  timerId=setInterval(function(){
+    left--;
+    if(left<=0){left=0;clearInterval(timerId);running=false;toast("Pięć minut z Bogiem za Tobą. Idź w dzień ze światłem ✝");}
+    renderTimer();
+  },1000);
+});
+$("timerReset").addEventListener("click",function(){
+  clearInterval(timerId);running=false;left=TOTAL;renderTimer();
+});
+
+render(false);
+renderTimer();
+</script>
+</body>
+</html>
