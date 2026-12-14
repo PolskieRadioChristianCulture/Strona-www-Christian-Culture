@@ -937,6 +937,21 @@
                 </button>
             </header>
 
+            <!-- Integracja z główną wyszukiwarką Christian Culture (2026-12-14) -->
+            <style>
+                .menu-cc-suggestions{display:none;margin:10px 0 4px;background:rgba(10,10,12,.92);border:1px solid rgba(255,122,0,.45);border-radius:16px;padding:10px;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+                .menu-cc-suggestions.open{display:block}
+                .menu-cc-suggestions-title{color:#ffb26b;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:2px 6px 8px}
+                .menu-cc-suggestion{display:flex;gap:10px;align-items:flex-start;padding:9px 10px;border-radius:12px;color:#fff;text-decoration:none}
+                .menu-cc-suggestion:hover,.menu-cc-suggestion:focus{background:rgba(255,122,0,.16);outline:none}
+                .menu-cc-suggestion i{color:#ff7a00;margin-top:3px}
+                .menu-cc-suggestion b{display:block;font-size:.95rem;line-height:1.25}
+                .menu-cc-suggestion span{display:block;color:rgba(255,255,255,.72);font-size:.82rem;line-height:1.3}
+                .menu-cc-suggestions-all{display:block;margin-top:8px;padding:10px;border-top:1px solid rgba(255,255,255,.14);color:#ffb26b;font-weight:700;text-decoration:none;text-align:center}
+                .menu-cc-suggestions-all:hover{text-decoration:underline}
+            </style>
+            <div id="menuCcSuggestions" class="menu-cc-suggestions" role="listbox" aria-label="Podpowiedzi z głównej wyszukiwarki Christian Culture"></div>
+
             <!-- Top Pinned: Najczęściej używane -->
             <section class="menu-cc-quick-strip" aria-label="Najczęściej używane">
                 <div class="strip-label">
@@ -1008,6 +1023,36 @@
                         </div>
                         <i class="fa-solid fa-chevron-right pill-arrow"></i>
                     </button>
+                </div>
+            </section>
+
+            <!-- Nowości misji (2026-12-14) -->
+            <section class="menu-cc-quick-strip" aria-label="Nowości misji">
+                <div class="strip-label">
+                    <i class="fa-solid fa-sparkles"></i>
+                    <span>NOWOŚCI MISJI</span>
+                </div>
+                <div class="strip-pills-row">
+                    <a href="https://polskieradio.cc/CKKC/" class="strip-pill-card pill-slowo" data-title="CKKC" data-keywords="ckkc centrum krzewienia kultury chrześcijańskiej kultura edukacja media technologia">
+                        <div class="pill-icon"><i class="fa-solid fa-landmark"></i></div>
+                        <div class="pill-info"><span class="pill-name">CKKC</span><span class="pill-desc">Centrum Krzewienia Kultury Chrześcijańskiej</span></div>
+                        <i class="fa-solid fa-chevron-right pill-arrow"></i>
+                    </a>
+                    <a href="https://polskieradio.cc/niose-to/" class="strip-pill-card pill-media" data-title="#NiosęTO" data-keywords="niose-to niosęto słowo okrąża ziemię sztafeta nominacja werset światło polonia">
+                        <div class="pill-icon"><i class="fa-solid fa-earth-europe"></i></div>
+                        <div class="pill-info"><span class="pill-name">#NiosęTO</span><span class="pill-desc">Słowo, które okrąża Ziemię</span></div>
+                        <i class="fa-solid fa-chevron-right pill-arrow"></i>
+                    </a>
+                    <a href="https://polskieradio.cc/rozrywka/" class="strip-pill-card pill-spolecznosc" data-title="Rozrywka Christian Culture" data-keywords="rozrywka gry biblijne krzyżówka quiz wykreślanki memory kalambury zabawa rodzina">
+                        <div class="pill-icon"><i class="fa-solid fa-puzzle-piece"></i></div>
+                        <div class="pill-info"><span class="pill-name">Rozrywka CC</span><span class="pill-desc">Gry biblijne dla całej rodziny</span></div>
+                        <i class="fa-solid fa-chevron-right pill-arrow"></i>
+                    </a>
+                    <a href="https://polskieradio.cc/rodzina/" class="strip-pill-card pill-slowo" data-title="Rodzina Christian Culture" data-keywords="rodzina planer organizer kalendarz zadania zakupy posiłki modlitwa budżet">
+                        <div class="pill-icon"><i class="fa-solid fa-people-roof"></i></div>
+                        <div class="pill-info"><span class="pill-name">Rodzina CC</span><span class="pill-desc">Planer rodzinny</span></div>
+                        <i class="fa-solid fa-chevron-right pill-arrow"></i>
+                    </a>
                 </div>
             </section>
 
@@ -4294,6 +4339,80 @@
                     filterMenuCC(e.target.value);
                 });
             }
+
+            // Integracja MENU CC z główną wyszukiwarką Christian Culture (2026-12-14):
+            // podpowiedzi z tego samego katalogu /szukaj/catalog.json, Enter -> /wyszukiwarka?q=...
+            (function initMenuCcOmniSearch() {
+                const box = document.getElementById("menuCcSuggestions");
+                if (!menuCcSearchInput || !box) return;
+                let catalog = null, loading = null, timer = null;
+                const norm = (s) => (s || "").toString().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ł/g, "l");
+                const esc = (s) => (s || "").toString().replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+                function loadCatalog() {
+                    if (catalog) return Promise.resolve(catalog);
+                    if (!loading) {
+                        loading = fetch("/szukaj/catalog.json", { credentials: "same-origin" })
+                            .then((r) => (r.ok ? r.json() : Promise.reject(new Error("catalog"))))
+                            .then((data) => { catalog = Array.isArray(data.items) ? data.items : []; return catalog; })
+                            .catch(() => { catalog = []; return catalog; });
+                    }
+                    return loading;
+                }
+                function render(query, items) {
+                    const q = query.trim();
+                    if (!q) { box.classList.remove("open"); box.innerHTML = ""; return; }
+                    const allUrl = "/wyszukiwarka?q=" + encodeURIComponent(q);
+                    let html = '<div class="menu-cc-suggestions-title">Z głównej wyszukiwarki Christian Culture</div>';
+                    if (items.length) {
+                        html += items.map((it) =>
+                            '<a class="menu-cc-suggestion" role="option" href="' + esc(it.url) + '">' +
+                            '<i class="fa-solid fa-magnifying-glass"></i><span><b>' + esc(it.title) + '</b>' +
+                            '<span>' + esc(it.category || "") + (it.description ? " — " + esc(it.description.slice(0, 110)) + "…" : "") + '</span></span></a>'
+                        ).join("");
+                    } else {
+                        html += '<div class="menu-cc-suggestion"><i class="fa-solid fa-circle-question"></i><span><b>Brak podpowiedzi dla „' + esc(q) + '”</b><span>Pełna wyszukiwarka sprawdzi też wersety i archiwum.</span></span></div>';
+                    }
+                    html += '<a class="menu-cc-suggestions-all" href="' + allUrl + '">Szukaj w całej wyszukiwarce Christian Culture →</a>';
+                    box.innerHTML = html;
+                    box.classList.add("open");
+                }
+                function suggest(query) {
+                    const q = norm(query.trim());
+                    if (q.length < 2) { render("", []); return; }
+                    loadCatalog().then((items) => {
+                        if (norm(menuCcSearchInput.value.trim()) !== q) return;
+                        const scored = [];
+                        for (const it of items) {
+                            const title = norm(it.title), tags = norm((it.tags || []).join(" ")), desc = norm(it.description);
+                            let score = 0;
+                            if (title.includes(q)) score += 5;
+                            if (tags.includes(q)) score += 3;
+                            if (desc.includes(q)) score += 1;
+                            if (score && it.featured) score += 1;
+                            if (score) scored.push({ it, score });
+                        }
+                        scored.sort((a, b) => b.score - a.score);
+                        render(query, scored.slice(0, 6).map((s) => s.it));
+                    });
+                }
+                menuCcSearchInput.addEventListener("focus", loadCatalog);
+                menuCcSearchInput.addEventListener("input", (e) => {
+                    clearTimeout(timer);
+                    timer = setTimeout(() => suggest(e.target.value), 160);
+                });
+                menuCcSearchInput.addEventListener("keydown", (e) => {
+                    const q = menuCcSearchInput.value.trim();
+                    if (e.key === "Enter" && q) {
+                        e.preventDefault();
+                        window.location.href = "/wyszukiwarka?q=" + encodeURIComponent(q);
+                    } else if (e.key === "Escape") {
+                        box.classList.remove("open");
+                    }
+                });
+                if (menuCcSearchClear) {
+                    menuCcSearchClear.addEventListener("click", () => { box.classList.remove("open"); box.innerHTML = ""; });
+                }
+            })();
 
             if (menuCcSearchClear) {
                 menuCcSearchClear.addEventListener("click", () => {
