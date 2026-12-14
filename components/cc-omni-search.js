@@ -34,6 +34,9 @@
   // 2. Globalny stan wyszukiwarki
   let catalogData = window.__ccSearchCatalog || null;
   let isCatalogLoading = false;
+  let liveSyncAt = 0;
+  let liveSyncInFlight = null;
+  const LIVE_SYNC_TTL_MS = 90000;
   let activeIndex = -1;
   let currentResults = [];
   let currentQuery = '';
@@ -222,8 +225,69 @@
   }
 
   // 4. Pobieranie katalogu (z cache)
+  function mergeLiveEcosystemItems(liveItems) {
+    if (!Array.isArray(liveItems) || !liveItems.length) return 0;
+    if (!catalogData || !Array.isArray(catalogData.items)) {
+      catalogData = { items: [], contextGuides: {} };
+    }
+    const existingKeys = new Set();
+    for (const it of catalogData.items) {
+      if (!it || !it.title || !it.url) continue;
+      existingKeys.add(`${String(it.url).toLowerCase()}|${String(it.title).toLowerCase()}`);
+    }
+    let added = 0;
+    for (const item of liveItems) {
+      if (!item || !item.title || !item.url) continue;
+      const key = `${String(item.url).toLowerCase()}|${String(item.title).toLowerCase()}`;
+      if (existingKeys.has(key)) continue;
+      existingKeys.add(key);
+      catalogData.items.push({ ...item, _live: true });
+      added += 1;
+    }
+    if (added > 0) {
+      window.__ccSearchCatalog = catalogData;
+    }
+    return added;
+  }
+
+  async function hydrateLiveEcosystem(force = false) {
+    if (typeof fetch !== 'function') return 0;
+    const now = Date.now();
+    if (!force && liveSyncAt > 0 && (now - liveSyncAt) < LIVE_SYNC_TTL_MS) return 0;
+    if (liveSyncInFlight) return liveSyncInFlight;
+
+    liveSyncInFlight = (async () => {
+      try {
+        const ctrl = typeof AbortController === 'function' ? new AbortController() : null;
+        const timer = ctrl ? setTimeout(() => ctrl.abort(), 4000) : null;
+        const resp = await fetch('/api/cc-ecosystem/live', {
+          cache: 'no-cache',
+          ...(ctrl ? { signal: ctrl.signal } : {})
+        });
+        if (timer) clearTimeout(timer);
+        if (!resp || !resp.ok) return 0;
+        const json = await resp.json();
+        liveSyncAt = Date.now();
+        if (json && Array.isArray(json.liveItems)) {
+          catalogData.liveGeneratedAt = json.generatedAt || null;
+          catalogData.liveStats = json.stats || null;
+          return mergeLiveEcosystemItems(json.liveItems);
+        }
+      } catch {
+        // Offline / tryb plikowy: statyczny katalog działa niezależnie
+      } finally {
+        liveSyncInFlight = null;
+      }
+      return 0;
+    })();
+    return liveSyncInFlight;
+  }
+
   async function loadCatalog() {
-    if (catalogData && catalogData.items) return catalogData;
+    if (catalogData && catalogData.items) {
+      hydrateLiveEcosystem(false);
+      return catalogData;
+    }
     if (isCatalogLoading) {
       return new Promise(resolve => {
         const interval = setInterval(() => {
@@ -245,6 +309,15 @@
           catalogData = json.items ? json : { items: Array.isArray(json) ? json : [], contextGuides: {} };
           window.__ccSearchCatalog = catalogData;
           isCatalogLoading = false;
+          hydrateLiveEcosystem(false).then((added) => {
+            if (added > 0) {
+              const overlay = document.getElementById('ccOmniOverlay');
+              const input = document.getElementById('ccOmniInput');
+              if (overlay && overlay.classList.contains('cc-open') && input) {
+                renderResults(input.value || '', activeFilter);
+              }
+            }
+          });
           return catalogData;
         }
       } catch {
@@ -253,6 +326,7 @@
     }
     isCatalogLoading = false;
     catalogData = { items: [], contextGuides: {} };
+    await hydrateLiveEcosystem(true);
     return catalogData;
   }
 
@@ -262,19 +336,19 @@
     const url = item.url || '';
     const title = item.title || '';
 
-    if (item.type === 'profile' || cat.includes('Społeczność') || url.includes('/lumina.') || title.startsWith('Profil:')) {
+    if (item.type === 'profile' || item.type === 'post' || cat.includes('Społeczność') || url.includes('/lumina.') || url.includes('/tablica') || title.startsWith('Profil:')) {
       return { group: 'community', name: 'Profile & Społeczność', icon: '👤' };
     }
-    if (item.type === 'reflection' || cat.includes('Biblia') || url.includes('/werset-dnia') || url.includes('/mojabiblia') || title.includes('Rozważanie') || title.includes('Werset')) {
+    if (item.type === 'reflection' || item.type === 'sermon' || cat.includes('Biblia') || cat.includes('Słowo') || url.includes('/werset-dnia') || url.includes('/mojabiblia') || url.includes('/kazania') || title.includes('Rozważanie') || title.includes('Werset')) {
       return { group: 'bible', name: 'Słowo Boże & Rozważania', icon: '📖' };
     }
-    if (cat.includes('Radio') || url.includes('radio') || url.includes('cctv24') || url.includes('player') || title.includes('Muzyka') || title.includes('Audycja') || title.includes('Śniadaniowa')) {
+    if (item.type === 'audio' || item.type === 'music' || cat.includes('Radio') || cat.includes('Muzyka') || cat.includes('Audycje') || url.includes('radio') || url.includes('cctv24') || url.includes('player') || url.includes('topten') || title.includes('Muzyka') || title.includes('Audycja') || title.includes('Śniadaniowa')) {
       return { group: 'radio', name: 'Audycje & Muzyka', icon: '📻' };
     }
-    if (cat.includes('Media') || url.includes('/vod') || url.includes('/kino') || title.includes('Film') || title.includes('VOD')) {
+    if (item.type === 'video' || cat.includes('Media') || url.includes('/vod') || url.includes('/kino') || title.includes('Film') || title.includes('VOD')) {
       return { group: 'vod', name: 'Kino VOD & Kanały', icon: '🎬' };
     }
-    if (cat.includes('Portale') || cat.includes('Artykuły') || cat.includes('Wiedza') || url.includes('/news') || url.includes('/nauka') || url.includes('/historia') || url.includes('/biologia') || url.includes('/prawo') || url.includes('/seks')) {
+    if (item.type === 'article' || item.type === 'update' || cat.includes('Portale') || cat.includes('Artykuły') || cat.includes('Wiedza') || cat.includes('Aktualności') || url.includes('/news') || url.includes('/nauka') || url.includes('/historia') || url.includes('/biologia') || url.includes('/prawo') || url.includes('/seks')) {
       return { group: 'news', name: 'Wiedza & Publicystyka', icon: '📰' };
     }
     return { group: 'modules', name: 'Moduły & Platformy', icon: '🌐' };
@@ -11593,6 +11667,11 @@ ${isStandalonePage ? '' : `
 
     loadCatalog().then(() => {
       renderResults(initialQuery || (input ? input.value : ''), activeFilter);
+      hydrateLiveEcosystem(false).then((added) => {
+        if (added > 0) {
+          renderResults(input ? (input.value || initialQuery || '') : (initialQuery || ''), activeFilter);
+        }
+      });
     });
 
     overlay.classList.add('cc-open');
@@ -11755,6 +11834,7 @@ ${isStandalonePage ? '' : `
     close: closeSearch,
     toggle: toggleSearch,
     loadCatalog: loadCatalog,
+    hydrateLiveEcosystem: hydrateLiveEcosystem,
     publicationTime: publicationTime,
     performSearch: performSearch,
     getRecentSearches: getRecentSearches,

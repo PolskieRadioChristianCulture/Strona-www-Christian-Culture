@@ -50,6 +50,7 @@ import {
   sanitizePluginIds,
   isToolAllowedForSession
 } from './plugin-registry.js';
+import { buildAiEcosystemLiveBrief } from '../cc-ecosystem-db/live-ecosystem-service.js';
 
 const MAX_REQ_PER_MIN = 20;
 const OWNER_REQ_PER_MIN = 120;
@@ -275,7 +276,7 @@ export const BIBLICAL_DECALOGUE_CANON = [
   '- Gdy użytkownik prosi o pełny tekst Dziesięciu Przykazań według ks. Jakuba Wujka (BJW 1962) lub Biblii (Wj 20,1–17), podaj pełny, nieskrócony tekst biblijny wszystkich dziesięciu przykazań I–X.'
 ].join('\n');
 
-function buildSystemInstruction({ assistant, mode, moduleName, sources, scriptureHits, mojabibliaVerses = [], contextGuides, todayReflection, media, memoryNotes, userPersonalization = null, workspaceActions = [], connectedApps = [], privateMode, tools, voiceConversation = false, responseDepth = 'balanced' }) {
+function buildSystemInstruction({ assistant, mode, moduleName, sources, scriptureHits, mojabibliaVerses = [], contextGuides, todayReflection, liveEcosystemBrief = '', media, memoryNotes, userPersonalization = null, workspaceActions = [], connectedApps = [], privateMode, tools, voiceConversation = false, responseDepth = 'balanced' }) {
   const modeNote = MODE_INSTRUCTIONS[mode] || MODE_INSTRUCTIONS['CC Auto'];
   const isFemale = assistant?.gender === 'female';
   const hasMedia = Array.isArray(media) && media.length > 0;
@@ -385,6 +386,13 @@ function buildSystemInstruction({ assistant, mode, moduleName, sources, scriptur
 
   if (todayReflection) {
     lines.push(`Dzisiejsze rozważanie Christian Culture: „${todayReflection.title || ''}” (${todayReflection.reading || ''}) — ${todayReflection.memoryVerse || todayReflection.teaser || ''}`.slice(0, 420));
+  }
+
+  if (liveEcosystemBrief) {
+    lines.push(
+      'AKTUALNA BAZA DANYCH CHRISTIAN CULTURE NA ŻYWO (synchronizowana na bieżąco z D1 i katalogów CC — używaj przy pytaniach o nowości, wpisy, odcinki, kazania i zasoby):\n' +
+      liveEcosystemBrief
+    );
   }
 
   if (Array.isArray(contextGuides) && contextGuides.length) {
@@ -551,7 +559,7 @@ async function callOpenAiCompatibleChat({ endpoint, apiKey, model, providerName,
   }
 }
 
-function buildKnowledgeHubFallback({ assistant, mode, message, scriptureHits, mojabibliaVerses = [], contextGuides, todayReflection, sources, media, workspaceActions = [], activeContext = null, scholarData = null }) {
+function buildKnowledgeHubFallback({ assistant, mode, message, scriptureHits, mojabibliaVerses = [], contextGuides, todayReflection, liveEcosystem = null, sources, media, workspaceActions = [], activeContext = null, scholarData = null }) {
   const parts = [];
   const speaker = assistant?.name || 'AI dla Jezusa';
   const isFemale = assistant?.gender === 'female';
@@ -617,6 +625,14 @@ function buildKnowledgeHubFallback({ assistant, mode, message, scriptureHits, mo
         ? `Dla hasła „${message}” poniżej w oknie czatu ${isFemale ? 'osadziłam' : 'osadziłem'} pasujące materiały multimedialne Christian Culture, a ponadto możesz przejrzeć pełne Pismo Święte w module **Biblia** po lewej.`
         : `Dla hasła „${message}” ${isFemale ? 'osadziłam' : 'osadziłem'} najważniejsze wskazówki bezpośrednio w tym oknie, a pełne Pismo Święte znajdziesz w module **Biblia** po lewej.`
     );
+  }
+
+  if (liveEcosystem?.matches?.length && (sources.length < 3 || /\b(now|najnow|dzis|dzisiaj|aktualn|co nowego|tablic|lumina|bibli|kaza|sklep|topten)\w*/i.test(message))) {
+    const livePreview = liveEcosystem.matches
+      .slice(0, 3)
+      .map((m) => `- [${m.title}](${m.url}) — ${String(m.description || '').slice(0, 140)}`)
+      .join('\n');
+    parts.push(`**Na bieżąco w bazie Christian Culture:**\n${livePreview}`);
   }
 
   if (Array.isArray(workspaceActions) && workspaceActions.length) {
@@ -776,7 +792,27 @@ export async function processAiChat(payload = {}, env = {}, deps = {}) {
 
   const contextGuides = matchContextGuides(effectiveMessage);
   const media = resolveEcosystemMedia(effectiveMessage, { assistantId: assistant.id, mode, limit: 4 });
-  const todayReflection = await loadTodayReflection(env);
+  const [todayReflection, liveEcosystem] = await Promise.all([
+    loadTodayReflection(env),
+    buildAiEcosystemLiveBrief(effectiveMessage, env, { deps })
+  ]);
+
+  if (Array.isArray(liveEcosystem?.matches) && liveEcosystem.matches.length) {
+    const seenUrls = new Set(sources.map((s) => String(s.url || '').toLowerCase()));
+    for (const m of liveEcosystem.matches) {
+      if (sources.length >= 5) break;
+      const uKey = String(m.url || '').toLowerCase();
+      if (!uKey || seenUrls.has(uKey)) continue;
+      seenUrls.add(uKey);
+      sources.push({
+        title: m.title,
+        url: m.url,
+        snippet: m.description,
+        type: m.type || 'live',
+        live: true
+      });
+    }
+  }
 
   const detectedRefs = extractCommaAndColonRefs(effectiveMessage).slice(0, 2);
   const scriptureHits = [];
@@ -942,6 +978,7 @@ export async function processAiChat(payload = {}, env = {}, deps = {}) {
 
   const toolsUsed = [...tools];
   if (sources.length || contextGuides.length) toolsUsed.push('cc_search');
+  if (liveEcosystem?.snapshot?.ok) toolsUsed.push('cc_ecosystem_live_db');
   if (scriptureHits.length) toolsUsed.push('cc_find_scripture');
   if (activeContextSnapshot) toolsUsed.push('cc_bible_get_verse');
   if (/gł[eę]boki[e|ego]|studium|zbadaj werset|analiza/i.test(effectiveMessage) && (activeContextSnapshot || detectedRefs.length)) {
@@ -1009,6 +1046,7 @@ export async function processAiChat(payload = {}, env = {}, deps = {}) {
     mojabibliaVerses,
     contextGuides,
     todayReflection,
+    liveEcosystemBrief: liveEcosystem?.promptBlock || '',
     media,
     memoryNotes,
     userPersonalization,
@@ -1086,6 +1124,7 @@ export async function processAiChat(payload = {}, env = {}, deps = {}) {
       mojabibliaVerses: publicMojabibliaVerses,
       contextGuides,
       todayReflection,
+      liveEcosystem,
       sources,
       media,
       workspaceActions,

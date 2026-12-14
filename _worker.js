@@ -20,6 +20,7 @@ import { handleKnowledgeGraphApi } from './services/cc-one/knowledge-graph-servi
 import { handleIdentityMe, handleProEntitlementApi } from './services/cc-one/identity-pro-service.js';
 import { handleLuminaFeedApi } from './services/lumina-feed/lumina-feed-d1-service.js';
 import { handleOrganizerApi } from './services/organizer/organizer-service.js';
+import { handleEcosystemLiveApi } from './services/cc-ecosystem-db/live-ecosystem-service.js';
 
 const BLOCKED_PREFIXES = [
   '/.git/', '/.codex/', '/.cursor/', '/.claude/', '/repozytoria-cc/', '/joma_shared_memory/',
@@ -2054,6 +2055,9 @@ export default {
     }
     if (url.pathname === '/api/cc-one/knowledge-graph') {
       return handleKnowledgeGraphApi(request);
+    }
+    if (url.pathname === '/api/cc-ecosystem/live' || url.pathname === '/api/cc-ecosystem/search') {
+      return handleEcosystemLiveApi(request, env);
     }
     if (url.pathname === '/api/cc-support/entitlement' || url.pathname === '/api/cc-support/entitlement/start-trial') {
       return handleProEntitlementApi(request, env, { verifyToken: (tok) => verifyFirebaseIdToken(tok) });

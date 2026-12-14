@@ -1573,6 +1573,179 @@ function loadBibliotekaPionierow() {
   }
 }
 
+const PL_AUDIO_BOOKS = {
+  genesis: 'Księga Rodzaju',
+  exodus: 'Księga Wyjścia',
+  leviticus: 'Księga Kapłańska',
+  numbers: 'Księga Liczb',
+  deuteronomy: 'Księga Powtórzonego Prawa',
+  psalms: 'Księga Psalmów',
+  isaiah: 'Księga Izajasza',
+  matthew: 'Ewangelia Mateusza',
+  mark: 'Ewangelia Marka',
+  luke: 'Ewangelia Łukasza',
+  john: 'Ewangelia Jana',
+  revelation: 'Apokalipsa'
+};
+
+function loadBibliaAudioCatalogs() {
+  const out = [];
+  const plPath = path.join(ROOT, 'biblia-audio', 'data', 'catalog.json');
+  if (fs.existsSync(plPath)) {
+    try {
+      const list = JSON.parse(fs.readFileSync(plPath, 'utf8'));
+      for (const ch of (Array.isArray(list) ? list : [])) {
+        if (!ch || ch.status !== 'published' || !ch.audioUrl) continue;
+        const bookPl = PL_AUDIO_BOOKS[ch.book] || ch.book || 'Biblia';
+        out.push({
+          title: `Biblia Audio: ${bookPl} ${ch.chapter} — ${ch.description || 'Słuchowisko UBG'}`,
+          category: 'Radio & Audio',
+          type: 'audio',
+          url: 'https://polskieradio.cc/biblia-audio',
+          description: `Opublikowany rozdział Biblii Audio CC (${bookPl} ${ch.chapter}): ${ch.description || 'słuchowisko UBG-2025'}.`,
+          tags: ['biblia audio', bookPl, `${bookPl} ${ch.chapter}`, ch.id].filter(Boolean),
+          featured: false
+        });
+      }
+    } catch (err) {
+      console.warn('Nie udało się wczytać biblia-audio/data/catalog.json:', err.message);
+    }
+  }
+  const enPath = path.join(ROOT, 'biblia-audio', 'data', 'catalog-en.json');
+  if (fs.existsSync(enPath)) {
+    try {
+      const list = JSON.parse(fs.readFileSync(enPath, 'utf8'));
+      for (const ch of (Array.isArray(list) ? list : [])) {
+        if (!ch || ch.status !== 'published' || !ch.audioUrl) continue;
+        out.push({
+          title: `Audio Bible EN: ${ch.book} ${ch.chapter} — ${ch.description || 'KJV Drama'}`,
+          category: 'Radio & Audio',
+          type: 'audio',
+          url: 'https://polskieradio.cc/audiobible',
+          description: `Published English Audio Bible chapter (${ch.book} ${ch.chapter}): ${ch.description || 'Dramatic Audio Bible KJV'}.`,
+          tags: ['audio bible', 'english', ch.book, `${ch.book} ${ch.chapter}`, ch.id].filter(Boolean),
+          featured: false
+        });
+      }
+    } catch (err) {
+      console.warn('Nie udało się wczytać biblia-audio/data/catalog-en.json:', err.message);
+    }
+  }
+  return out;
+}
+
+function loadKazaniaCatalog() {
+  const p = path.join(ROOT, 'kazania', 'data', 'kazania.json');
+  if (!fs.existsSync(p)) return [];
+  try {
+    const raw = JSON.parse(fs.readFileSync(p, 'utf8'));
+    const sermons = Array.isArray(raw?.sermons) ? raw.sermons : [];
+    return sermons.filter((s) => s && s.title).map((s) => ({
+      title: `Kazanie: ${s.title}${s.ref ? ` (${s.ref})` : ''}`,
+      category: 'Biblia i formacja',
+      type: 'sermon',
+      url: 'https://polskieradio.cc/kazania/',
+      description: String(s.desc || s.series || 'Konspekt kazania biblijnego UBG-2025.').slice(0, 240),
+      tags: ['kazania', 'kazania z pasją', s.cat, s.series, s.ref].filter(Boolean),
+      featured: false
+    }));
+  } catch (err) {
+    console.warn('Nie udało się wczytać kazania/data/kazania.json:', err.message);
+    return [];
+  }
+}
+
+function loadSklepCatalog() {
+  const p = path.join(ROOT, 'sklep', 'catalog.json');
+  if (!fs.existsSync(p)) return [];
+  try {
+    const raw = JSON.parse(fs.readFileSync(p, 'utf8'));
+    const out = [{
+      title: 'Sklep Christian Culture — Produkty z Misją i Bezpłatne E-booki',
+      category: 'Narzędzia i misja',
+      url: 'https://polskieradio.cc/sklep',
+      description: raw?.activeCampaign?.titlePl || 'Oficjalny Sklep Christian Culture oraz darmowe pliki PDF, e-booki i albumy.',
+      tags: ['sklep', 'shop', 'prezenty z misją', 'e-booki za darmo', 'merch'],
+      featured: true
+    }];
+    for (const c of (Array.isArray(raw?.collections) ? raw.collections.slice(0, 12) : [])) {
+      if (!c || !c.name) continue;
+      out.push({
+        title: `Sklep CC — ${c.name}`,
+        category: 'Narzędzia i misja',
+        url: 'https://polskieradio.cc/sklep',
+        description: `Kolekcja Sklepu Christian Culture (${(c.categories || []).join(', ') || 'odzież i akcesoria'}).`,
+        tags: ['sklep', c.name, ...(Array.isArray(c.categories) ? c.categories : [])].filter(Boolean),
+        featured: false
+      });
+    }
+    return out;
+  } catch (err) {
+    console.warn('Nie udało się wczytać sklep/catalog.json:', err.message);
+    return [];
+  }
+}
+
+function loadEcosystemRecentUpdates() {
+  const p = path.join(ROOT, 'data', 'ecosystem-map.json');
+  const hubs = [
+    {
+      title: 'Biblia Christian Culture (BCC) — Osobisty Przekład z Oryginałów',
+      category: 'Biblia i formacja',
+      url: 'https://polskieradio.cc/biblia-christian-culture/',
+      description: 'Współczesny polski przekład Pisma Świętego z hebrajskiego i greckiego z czterema warstwami lektury, oryginałem i wydaniami PDF/EPUB/TXT.',
+      tags: ['biblia christian culture', 'bcc', 'ewangelia jana', '1 list jana', 'przekład', 'epub', 'pdf'],
+      featured: true
+    },
+    {
+      title: 'Rodzina Christian Culture — Prywatny Planer Rodzinny',
+      category: 'LUMINA i społeczność',
+      url: 'https://polskieradio.cc/rodzina',
+      description: 'Bezpieczny planer rodzinny dla maksymalnie 8 bliskich osób: wydarzenia, zadania, zakupy, modlitwy i budżet.',
+      tags: ['rodzina', 'planer rodzinny', 'zadania', 'modlitwy', 'lumina'],
+      featured: true
+    },
+    {
+      title: 'Centrum Krzewienia Kultury Chrześcijańskiej (/CKKC)',
+      category: 'Wspieraj Misję',
+      url: 'https://polskieradio.cc/CKKC',
+      description: 'Stowarzyszenie i Centrum Krzewienia Kultury Chrześcijańskiej — misja, projekty, wsparcie i współpraca.',
+      tags: ['ckkc', 'stowarzyszenie', 'kultura chrześcijańska', 'wsparcie'],
+      featured: false
+    },
+    {
+      title: 'CC PLAY & Rozrywka — Gry Biblijne Christian Culture',
+      category: 'Narzędzia i misja',
+      url: 'https://polskieradio.cc/rozrywka',
+      description: '10 rodzinnych gier biblijnych online z synchronizacją wyników i wyzwaniami wersetowymi.',
+      tags: ['rozrywka', 'cc play', 'gry biblijne', 'wykreślanki', 'wyzwanie'],
+      featured: false
+    }
+  ];
+  if (!fs.existsSync(p)) return hubs;
+  try {
+    const raw = JSON.parse(fs.readFileSync(p, 'utf8'));
+    const logs = Array.isArray(raw?.updatesLog) ? raw.updatesLog.slice(0, 25) : [];
+    for (const u of logs) {
+      if (!u || !u.topic) continue;
+      const t = String(u.topic).trim();
+      if (/mission[\s_-]?control/i.test(t)) continue;
+      hubs.push({
+        title: u.date ? `${t} (${u.date})` : t,
+        category: 'Aktualności Ekosystemu',
+        type: 'update',
+        url: 'https://polskieradio.cc/mapa',
+        description: `Wpis z Żywej Mapy Ekosystemu Christian Culture (${u.date || 'aktualne'}).`,
+        tags: ['nowości', 'aktualności', 'mapa ekosystemu', u.date].filter(Boolean),
+        featured: false
+      });
+    }
+  } catch (err) {
+    console.warn('Nie udało się wczytać data/ecosystem-map.json:', err.message);
+  }
+  return hubs;
+}
+
 // --- 9. BUDOWANIE PEŁNEGO INDEKSU ---
 async function build() {
   console.log('🔄 Rozpoczynam indeksowanie ekosystemu Christian Culture...');
@@ -1597,6 +1770,18 @@ async function build() {
   const pionierzy = loadBibliotekaPionierow();
   console.log(`✅ Zindeksowano Bibliotekę Pionierów: ${pionierzy.length}`);
 
+  const bibliaAudioItems = loadBibliaAudioCatalogs();
+  console.log(`✅ Zindeksowano Biblię Audio PL/EN: ${bibliaAudioItems.length}`);
+
+  const kazaniaItems = loadKazaniaCatalog();
+  console.log(`✅ Zindeksowano Kazania z Pasją: ${kazaniaItems.length}`);
+
+  const sklepItems = loadSklepCatalog();
+  console.log(`✅ Zindeksowano Sklep CC: ${sklepItems.length}`);
+
+  const ecosystemUpdates = loadEcosystemRecentUpdates();
+  console.log(`✅ Zindeksowano nowości Mapy Ekosystemu i moduły główne: ${ecosystemUpdates.length}`);
+
   const rawItems = [
     ...CORE_PROJECTS,
     ...CCN_PORTALS,
@@ -1605,7 +1790,11 @@ async function build() {
     ...dailyCourse,
     ...lexicon,
     ...reflections,
-    ...pionierzy
+    ...pionierzy,
+    ...bibliaAudioItems,
+    ...kazaniaItems,
+    ...sklepItems,
+    ...ecosystemUpdates
   ];
 
   // Resolve aliases and relative URLs before deduplication. Prefer current source records.

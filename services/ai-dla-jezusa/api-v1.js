@@ -59,6 +59,7 @@ import {
   deleteTtsSession,
   synthesizeTtsWithSession
 } from './tts-byok-service.js';
+import { searchLiveEcosystem } from '../cc-ecosystem-db/live-ecosystem-service.js';
 
 const CORS_HEADERS = {
   'Access-Control-Allow-Origin': '*',
@@ -403,8 +404,40 @@ export async function handleAiDlaJezusaApi(request, env = {}, deps = {}) {
     const limit = url.searchParams.get('limit') || '10';
     const cursor = url.searchParams.get('cursor') || '';
 
-    const results = searchKnowledgeHub(q, { lang, type, limit, cursor });
-    return jsonResponse(results);
+    const staticRes = searchKnowledgeHub(q, { lang, type, limit, cursor });
+    const liveRes = await searchLiveEcosystem(q, env, { limit: Number(limit) || 10, deps }).catch(() => null);
+    if (liveRes && Array.isArray(liveRes.results) && liveRes.results.length) {
+      const existingUrls = new Set((staticRes.results || []).map((r) => String(r.canonical_url || r.url || '').toLowerCase()));
+      const extra = [];
+      for (const item of liveRes.results) {
+        const u = String(item.url || '').toLowerCase();
+        if (!u || existingUrls.has(u)) continue;
+        if (type && String(item.type || '').toLowerCase() !== String(type).toLowerCase()) continue;
+        existingUrls.add(u);
+        extra.push({
+          id: item.id,
+          type: item.type || 'page',
+          title: item.title,
+          canonical_url: item.url,
+          snippet: item.description,
+          category: item.category,
+          tags: item.tags || [],
+          source_system: item.source || 'cc-live-db',
+          published_at: item.publishedAt || liveRes.generatedAt,
+          live: true
+        });
+      }
+      const maxLim = Math.min(50, Math.max(1, parseInt(limit, 10) || 10));
+      const merged = [...(staticRes.results || []), ...extra].slice(0, maxLim);
+      return jsonResponse({
+        ...staticRes,
+        total: Math.max(Number(staticRes.total || 0), merged.length) + extra.length,
+        results: merged,
+        live_synced: true,
+        live_generated_at: liveRes.generatedAt
+      });
+    }
+    return jsonResponse({ ...staticRes, live_synced: Boolean(liveRes?.generatedAt), live_generated_at: liveRes?.generatedAt || null });
   }
 
   // 4. GET /api/ai-dla-jezusa/v1/documents/:id
