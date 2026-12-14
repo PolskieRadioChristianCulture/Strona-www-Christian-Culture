@@ -501,7 +501,7 @@ html[data-theme="dark"] .avatar{background:var(--orange)}
       </form>
 
       <h3>Wysłane zaproszenia</h3>
-      <p class="empty-note">Wersja panelu zaproszeń: 2026-12-14d</p>
+      <p class="empty-note">Wersja panelu zaproszeń: 2026-12-14e</p>
       <ul class="people-list" id="invitesList"></ul>
       <p class="empty-note" id="invitesEmpty">Nie masz jeszcze wysłanych zaproszeń.</p>
     </div>
@@ -651,7 +651,7 @@ html[data-theme="dark"] .avatar{background:var(--orange)}
       <span class="sp chip">ZERO reklam</span>
     </div>
     <p style="margin:0 0 10px;line-height:1.6">
-      Gdy logujesz się kontem Google, przechowujemy: identyfikator konta, nazwę i adres e-mail z konta Google oraz dane, które sam wpisujesz do planera (kalendarz, zadania, zakupy, posiłki, ważne daty, intencje modlitwy, budżet). Dane planera widzą wyłącznie członkowie Twojej rodziny. Dane przechowuje Google w usłudze Firebase (Firestore) w ramach projektu Christian Culture. Zdjęcie rodziny nie jest wysyłane na serwer — zostaje wyłącznie w Twojej przeglądarce. Nie sprzedajemy danych i nie używamy ich do reklam.
+      Gdy logujesz się kontem Google, przechowujemy: identyfikator konta, nazwę i adres e-mail z konta Google oraz dane, które sam wpisujesz do planera (kalendarz, zadania, zakupy, posiłki, ważne daty, intencje modlitwy, budżet). Dane planera widzą wyłącznie członkowie Twojej rodziny. Dane przechowuje Google w usłudze Firebase (Firestore) w ramach projektu Christian Culture. Jeśli dodasz zdjęcie rodziny po zalogowaniu, jego pomniejszona kopia jest zapisywana prywatnie w Firebase i widoczna wyłącznie dla członków Twojej rodziny, aby wspólna grafika działała na ich urządzeniach. Nie sprzedajemy danych i nie używamy ich do reklam.
     </p>
     <p style="margin:0 0 10px;line-height:1.6">
       <strong>Usunięcie konta i danych:</strong> możesz poprosić o usunięcie swojej rodziny i wszystkich jej danych, pisząc do administratora Christian Culture na adres <a href="mailto:radiochristianculture@gmail.com" style="color:var(--orange);font-weight:700;text-decoration:none">radiochristianculture@gmail.com</a>. Po potwierdzeniu tożsamości usuniemy pokój rodzinny wraz z danymi planera. Członek rodziny może w każdej chwili opuścić rodzinę; głowa rodziny może usuwać członków.
@@ -719,8 +719,8 @@ var heroImg=$("#heroImg"),heroOriginal="data:image/webp;base64,UklGRkhOBQBXRUJQV
    użytkownik nie wgra dedykowanego — tak dotychczasowe jedno zdjęcie działa dalej. */
 var heroMedia=window.matchMedia("(max-width: 980px)");
 var heroVariants={
- desktop:{src:null,cloudSrc:null,tag:null},
- mobile:{src:null,cloudSrc:null,tag:null}
+ desktop:{src:null,cloudSrc:null,tag:null,deleted:false,updatedAt:0},
+ mobile:{src:null,cloudSrc:null,tag:null,deleted:false,updatedAt:0}
 };
 var heroTouched={desktop:false,mobile:false};
 var HERO_VARIANT_LABEL={desktop:"komputer",mobile:"telefon"};
@@ -737,16 +737,17 @@ function bindHeroUpload(inputId,resetId,variant){
   prepareHeroVersions(f,function(err,res){
    if(err||!res||!res.localSrc){toast("Nie udało się zapisać tej grafiki. Spróbuj inne zdjęcie JPG, PNG lub WebP.");input.value="";return}
    heroTouched[variant]=true;
-   heroVariants[variant]={src:res.localSrc,cloudSrc:res.cloudSrc||null,tag:res.tag||null};
+   heroVariants[variant]={src:res.localSrc,cloudSrc:res.cloudSrc||null,tag:res.tag||null,deleted:false,updatedAt:Date.now()};
    applyHeroVisual();
-   saveHeroLocal(variant,{src:res.localSrc,lsSrc:res.cloudSrc||res.localSrc,tag:res.tag||null});
+   saveHeroLocal(variant,{src:res.localSrc,lsSrc:res.cloudSrc||res.localSrc,tag:res.tag||null,updatedAt:heroVariants[variant].updatedAt});
+   if(!res.cloudSrc&&window.__rodzinaEnsureHeroCloud)window.__rodzinaEnsureHeroCloud();
    if(window.__rodzinaSaveNow)window.__rodzinaSaveNow();
    toast("Zdjęcie na "+HERO_VARIANT_LABEL[variant]+" zapisane jako grafika Hero 🏠");
   },cloudMax);
  });
  reset.addEventListener("click",function(){
   heroTouched[variant]=true;
-  heroVariants[variant]={src:null,cloudSrc:null,tag:null};
+  heroVariants[variant]={src:null,cloudSrc:null,tag:"del_"+Date.now().toString(36),deleted:true,updatedAt:Date.now()};
   applyHeroVisual();
   saveHeroLocal(variant,null);
   input.value="";
@@ -786,7 +787,7 @@ function parseStoredHero(raw,maxBytes){
   }
  }
  if(raw&&typeof raw==="object"&&isValidHeroDataUrl(raw.src,maxBytes)){
-  return{src:raw.src,tag:typeof raw.tag==="string"?raw.tag:null};
+  return{src:raw.src,tag:typeof raw.tag==="string"?raw.tag:null,updatedAt:typeof raw.updatedAt==="number"&&isFinite(raw.updatedAt)?raw.updatedAt:0};
  }
  return null;
 }
@@ -834,7 +835,7 @@ function idbHeroOp(mode,key,val,cb){
 }
 function saveHeroLocal(variant,rec){
  var valid=parseStoredHero(rec,HERO_LOCAL_MAX_BYTES);
- var lsCandidate=(rec&&rec.lsSrc)?parseStoredHero({src:rec.lsSrc,tag:valid?valid.tag:null},HERO_LS_MAX_BYTES):valid;
+ var lsCandidate=(rec&&rec.lsSrc)?parseStoredHero({src:rec.lsSrc,tag:valid?valid.tag:null,updatedAt:valid?valid.updatedAt:0},HERO_LS_MAX_BYTES):valid;
  try{
   if(lsCandidate&&lsCandidate.src.length<=HERO_LS_MAX_BYTES){
    window.localStorage.setItem(HERO_LS_KEYS[variant],JSON.stringify(lsCandidate));
@@ -850,6 +851,7 @@ function restoreHeroVariant(variant){
   if(lsRec&&!heroTouched[variant]){
    heroVariants[variant].src=lsRec.src;
    heroVariants[variant].tag=lsRec.tag;
+   heroVariants[variant].updatedAt=lsRec.updatedAt||0;
    if(lsRec.src.length<=HERO_CLOUD_TOTAL_MAX_BYTES)heroVariants[variant].cloudSrc=lsRec.src;
   }
  }catch(e){}
@@ -865,8 +867,10 @@ function restoreHeroVariant(variant){
   if(!heroVariants[variant].src||idbRec.src.length>=heroVariants[variant].src.length){
    heroVariants[variant].src=idbRec.src;
    heroVariants[variant].tag=idbRec.tag||heroVariants[variant].tag;
+   heroVariants[variant].updatedAt=idbRec.updatedAt||heroVariants[variant].updatedAt||0;
    if(idbRec.src.length<=HERO_CLOUD_TOTAL_MAX_BYTES&&!heroVariants[variant].cloudSrc)heroVariants[variant].cloudSrc=idbRec.src;
    applyHeroVisual();
+   if(window.__rodzinaEnsureHeroCloud)window.__rodzinaEnsureHeroCloud();
    if(idbRec.src.length<=HERO_LS_MAX_BYTES){
     try{window.localStorage.setItem(HERO_LS_KEYS[variant],JSON.stringify(idbRec))}catch(e){}
    }
@@ -879,6 +883,7 @@ function restoreLegacyHero(){
   if(lsRec&&!heroTouched.desktop&&!heroVariants.desktop.src){
    heroVariants.desktop.src=lsRec.src;
    heroVariants.desktop.tag=lsRec.tag;
+   heroVariants.desktop.updatedAt=lsRec.updatedAt||0;
    if(lsRec.src.length<=HERO_CLOUD_TOTAL_MAX_BYTES)heroVariants.desktop.cloudSrc=lsRec.src;
    applyHeroVisual();
   }
@@ -890,8 +895,10 @@ function restoreLegacyHero(){
   if(!heroVariants.desktop.src||idbRec.src.length>=heroVariants.desktop.src.length){
    heroVariants.desktop.src=idbRec.src;
    heroVariants.desktop.tag=idbRec.tag||heroVariants.desktop.tag;
+   heroVariants.desktop.updatedAt=idbRec.updatedAt||heroVariants.desktop.updatedAt||0;
    if(idbRec.src.length<=HERO_CLOUD_TOTAL_MAX_BYTES&&!heroVariants.desktop.cloudSrc)heroVariants.desktop.cloudSrc=idbRec.src;
    applyHeroVisual();
+   if(window.__rodzinaEnsureHeroCloud)window.__rodzinaEnsureHeroCloud();
   }
  });
 }
@@ -949,7 +956,35 @@ function prepareHeroVersions(file,cb,cloudMaxBytes){
  };
  reader.readAsDataURL(file);
 }
+/* Migracja starszych zdjęć hero: lokalny oryginał mógł być za duży do Firestore
+   i nie mieć cloudSrc. Dorabiamy pomniejszoną kopię wspólną dla rodziny,
+   bez ponownego wgrywania zdjęcia przez głowę rodziny. */
+var heroCloudEnsuring={};
+function ensureHeroCloudVariant(variant){
+ var rec=heroVariants[variant];
+ if(!rec||!rec.src||rec.deleted)return;
+ if(rec.cloudSrc&&isValidHeroDataUrl(rec.cloudSrc,HERO_CLOUD_TOTAL_MAX_BYTES))return;
+ if(isValidHeroDataUrl(rec.src,HERO_CLOUD_TOTAL_MAX_BYTES)){rec.cloudSrc=rec.src;return}
+ var key=variant+":"+(rec.tag||"")+":"+rec.src.length;
+ if(heroCloudEnsuring[key])return;
+ heroCloudEnsuring[key]=true;
+ var img=new Image();
+ img.onload=function(){
+  var otherCloud=(heroVariants[otherHeroVariant(variant)].cloudSrc||"").length;
+  var cloudMax=Math.max(180000,Math.min(HERO_CLOUD_MAX_BYTES,HERO_CLOUD_TOTAL_MAX_BYTES-otherCloud));
+  var cloudSrc=encodeCanvasTarget(img,[1920,1600,1280,960,800],[0.90,0.84,0.78,0.70,0.60,0.50],cloudMax);
+  if(cloudSrc&&heroVariants[variant].src===rec.src){
+   heroVariants[variant].cloudSrc=cloudSrc;
+   if(!heroVariants[variant].tag)heroVariants[variant].tag="h_mig_"+Date.now().toString(36)+"_"+rec.src.length;
+   saveHeroLocal(variant,{src:rec.src,lsSrc:cloudSrc,tag:heroVariants[variant].tag,updatedAt:heroVariants[variant].updatedAt||0});
+   if(window.__rodzinaSaveNow)window.__rodzinaSaveNow();
+  }
+ };
+ img.src=rec.src;
+}
+window.__rodzinaEnsureHeroCloud=function(){ensureHeroCloudVariant("desktop");ensureHeroCloudVariant("mobile")};
 restoreHeroLocal();
+window.__rodzinaEnsureHeroCloud();
 
 /* Niedziela — początek tygodnia biblijnego; tydzień kończy się w szabat (sobotę) */
 function sundayOfWeek(d){var x=new Date(d.getFullYear(),d.getMonth(),d.getDate());x.setDate(x.getDate()-x.getDay());return x}
@@ -1183,10 +1218,10 @@ window.__rodzinaSnapshot=function(){return{
  events:JSON.stringify(events),tasks:JSON.stringify(tasks),shop:JSON.stringify(shop),
  meals:JSON.stringify(meals),dates:JSON.stringify(dates),prayers:JSON.stringify(prayers),
  budget:JSON.stringify({income:income,expenses:expenses}),
- hero:JSON.stringify({v:2,
-  desktop:{src:heroVariants.desktop.cloudSrc||(isValidHeroDataUrl(heroVariants.desktop.src,HERO_CLOUD_TOTAL_MAX_BYTES)?heroVariants.desktop.src:null),tag:heroVariants.desktop.tag||null},
-  mobile:{src:heroVariants.mobile.cloudSrc||(isValidHeroDataUrl(heroVariants.mobile.src,HERO_CLOUD_TOTAL_MAX_BYTES)?heroVariants.mobile.src:null),tag:heroVariants.mobile.tag||null}})}};
-var demoInitial=Object.assign(window.__rodzinaSnapshot(),{hero:JSON.stringify({v:2,desktop:{src:null,tag:null},mobile:{src:null,tag:null}})});
+ hero:JSON.stringify({v:3,
+  desktop:{src:heroVariants.desktop.deleted?null:(heroVariants.desktop.cloudSrc||(isValidHeroDataUrl(heroVariants.desktop.src,HERO_CLOUD_TOTAL_MAX_BYTES)?heroVariants.desktop.src:null)),tag:heroVariants.desktop.tag||null,deleted:!!heroVariants.desktop.deleted,updatedAt:heroVariants.desktop.updatedAt||0},
+  mobile:{src:heroVariants.mobile.deleted?null:(heroVariants.mobile.cloudSrc||(isValidHeroDataUrl(heroVariants.mobile.src,HERO_CLOUD_TOTAL_MAX_BYTES)?heroVariants.mobile.src:null)),tag:heroVariants.mobile.tag||null,deleted:!!heroVariants.mobile.deleted,updatedAt:heroVariants.mobile.updatedAt||0}})}};
+var demoInitial=Object.assign(window.__rodzinaSnapshot(),{hero:JSON.stringify({v:3,desktop:{src:null,tag:null,deleted:false,updatedAt:0},mobile:{src:null,tag:null,deleted:false,updatedAt:0}})});
 window.__rodzinaApply=function(section,data){
  try{var v=JSON.parse(data)}catch(e){return false}
  if(section==="events"&&v&&typeof v==="object")events=v;
@@ -1204,18 +1239,40 @@ window.__rodzinaApply=function(section,data){
    var rv=remoteVariants[variant]||{};
    var nextSrc=(typeof rv.src==="string"&&isValidHeroDataUrl(rv.src,HERO_CLOUD_TOTAL_MAX_BYTES))?rv.src:null;
    var nextTag=typeof rv.tag==="string"?rv.tag:null;
-   heroTouched[variant]=true;
-   if(!nextSrc){
-    heroVariants[variant]={src:null,cloudSrc:null,tag:null};
+   var nextUpdatedAt=typeof rv.updatedAt==="number"&&isFinite(rv.updatedAt)?rv.updatedAt:0;
+   var local=heroVariants[variant];
+   if(rv.deleted===true){
+    if(window.__rodzinaIsOwner&&local&&local.src&&!local.deleted&&(local.updatedAt||0)>nextUpdatedAt)return;
+    heroTouched[variant]=true;
+    heroVariants[variant]={src:null,cloudSrc:null,tag:nextTag,deleted:true,updatedAt:nextUpdatedAt};
     saveHeroLocal(variant,null);
     return;
    }
-   if(nextTag&&heroVariants[variant].tag&&nextTag===heroVariants[variant].tag&&heroVariants[variant].src){
-    heroVariants[variant].cloudSrc=nextSrc;
+   if(!nextSrc){
+    /* Starszy pusty zapis w chmurze nie kasuje zdjęcia dodanego lokalnie
+       przez głowę rodziny; lokalna kopia zostanie dosynchronizowana. */
+    if(window.__rodzinaIsOwner&&local&&local.src&&!local.deleted){
+     if(window.__rodzinaEnsureHeroCloud)window.__rodzinaEnsureHeroCloud();
+     return;
+    }
+    heroTouched[variant]=true;
+    heroVariants[variant]={src:null,cloudSrc:null,tag:nextTag,deleted:false,updatedAt:nextUpdatedAt};
+    saveHeroLocal(variant,null);
     return;
    }
-   heroVariants[variant]={src:nextSrc,cloudSrc:nextSrc,tag:nextTag};
-   saveHeroLocal(variant,{src:nextSrc,tag:nextTag});
+   if(window.__rodzinaIsOwner&&local&&local.src&&!local.deleted&&nextTag!==local.tag&&(local.updatedAt||0)>nextUpdatedAt){
+    if(window.__rodzinaEnsureHeroCloud)window.__rodzinaEnsureHeroCloud();
+    return;
+   }
+   heroTouched[variant]=true;
+   if(nextTag&&local.tag&&nextTag===local.tag&&local.src){
+    local.cloudSrc=nextSrc;
+    local.deleted=false;
+    local.updatedAt=Math.max(local.updatedAt||0,nextUpdatedAt);
+    return;
+   }
+   heroVariants[variant]={src:nextSrc,cloudSrc:nextSrc,tag:nextTag,deleted:false,updatedAt:nextUpdatedAt};
+   saveHeroLocal(variant,{src:nextSrc,tag:nextTag,updatedAt:nextUpdatedAt});
   });
   applyHeroVisual();
   return true;
@@ -1253,6 +1310,7 @@ const createForm = $id("familyCreateForm"), authActions = $id("authActions");
 const SECTIONS = ["events","tasks","shop","meals","dates","prayers","budget","hero"];
 let user = null, roomId = null, roomName = "", unsub = null, saveTimer = null;
 let lastSaved = {}, applyingRemote = false, hadFamily = false;
+let remoteLoaded = false, familyGeneration = 0;
 
 function toast(m){ if (window.__rodzinaToast) window.__rodzinaToast(m); }
 function showPanel(title, text, showCreate){
@@ -1306,23 +1364,43 @@ createForm.addEventListener("submit", async ev => {
   btn.disabled = false;
 });
 
+function activeRoomKey(){ return "cc_rodzina_active_room_v1_" + (user ? user.uid : ""); }
 async function findFamily(){
   const q = query(collectionGroup(db, "lumina_family_members"),
     where("uid", "==", user.uid), limit(20));
   const snap = await getDocs(q);
   const mine = snap.docs.map(d => d.data()).filter(m => m.state === "accepted" && m.roomId);
-  return mine.length ? mine[0].roomId : null;
+  if (!mine.length) return null;
+  /* Osoba może należeć do dwóch rodzin. Nie wybieramy przypadkowej pierwszej
+     z zapytania: najpierw ostatnio otwarta/dołączona rodzina na tym urządzeniu,
+     potem najświeższe członkostwo (np. świeżo przyjęte zaproszenie). */
+  let preferred = null;
+  try { preferred = window.localStorage.getItem(activeRoomKey()); } catch (e) {}
+  if (preferred && mine.some(m => m.roomId === preferred)) return preferred;
+  const stamp = m => {
+    const t = m.updatedAt || m.createdAt;
+    if (t && typeof t.toMillis === "function") return t.toMillis();
+    if (t && typeof t.seconds === "number") return t.seconds * 1000;
+    return 0;
+  };
+  mine.sort((a,b) => stamp(b) - stamp(a));
+  return mine[0].roomId;
 }
 
 async function enterFamily(id){
+  const generation = ++familyGeneration;
   roomId = id;
+  remoteLoaded = false;
   hadFamily = true;
+  try { window.localStorage.setItem(activeRoomKey(), id); } catch (e) {}
   try {
     const room = await getDoc(doc(db, "lumina_family_rooms", roomId));
     roomName = room.exists() ? (room.data().name || "Twoja rodzina") : "Twoja rodzina";
     ownerUid = room.exists() ? (room.data().ownerUid || roomId) : roomId;
   } catch (e) { roomName = "Twoja rodzina"; ownerUid = roomId; }
+  if (generation !== familyGeneration) return;
   isOwner = !!user && user.uid === ownerUid;
+  window.__rodzinaIsOwner = isOwner;
   authStatus.textContent = roomName;
   showPanel(roomName,
     "Jesteś zalogowany jako " + (user.displayName || user.email) +
@@ -1336,25 +1414,40 @@ async function enterFamily(id){
   lastSaved = {};
   unsub = onSnapshot(query(collection(db, "lumina_family_rooms", roomId, "planner_sections"), limit(8)),
     snap => {
+      if (generation !== familyGeneration) return;
+      const firstLoad = !remoteLoaded;
       applyingRemote = true;
-      let remoteHasHero = false;
+      const remoteSections = new Set();
       snap.forEach(d => {
-        if (d.id === "hero") remoteHasHero = true;
-        if (SECTIONS.includes(d.id) && d.data().data && d.data().data !== lastSaved[d.id]) {
+        if (!SECTIONS.includes(d.id)) return;
+        remoteSections.add(d.id);
+        if (d.data().data && d.data().data !== lastSaved[d.id]) {
           if (window.__rodzinaApply(d.id, d.data().data)) lastSaved[d.id] = d.data().data;
         }
       });
       applyingRemote = false;
-      // Pierwsze wejście bez danych (lub bez sekcji hero) w chmurze: zapisz obecny stan.
-      if (snap.empty || !remoteHasHero) saveNow();
+      remoteLoaded = true;
+      if (firstLoad) {
+        /* Nie zasiewamy brakujących sekcji lokalnym demo nowego członka.
+           Wyjątek: głowa rodziny przy pustym pokoju migruje swój planer,
+           a przy brakującym hero dosynchronizuje własne zdjęcie rodziny. */
+        const localSnap = window.__rodzinaSnapshot ? window.__rodzinaSnapshot() : {};
+        for (const section of SECTIONS) {
+          if (remoteSections.has(section)) continue;
+          const ownerSeeds = isOwner && (snap.empty || section === "hero");
+          if (!ownerSeeds) lastSaved[section] = localSnap[section];
+        }
+        if (window.__rodzinaEnsureHeroCloud) window.__rodzinaEnsureHeroCloud();
+        saveNow();
+      }
     },
-    e => toast(errText(e)));
+    e => { if (generation === familyGeneration) toast(errText(e)); });
   clearInterval(saveTimer);
   saveTimer = setInterval(saveNow, 3000);
 }
 
 async function saveNow(){
-  if (!user || !roomId || applyingRemote || !window.__rodzinaSnapshot) return;
+  if (!user || !roomId || !remoteLoaded || applyingRemote || !window.__rodzinaSnapshot) return;
   const snap = window.__rodzinaSnapshot();
   for (const section of SECTIONS) {
     if (snap[section] !== lastSaved[section]) {
@@ -1936,8 +2029,9 @@ inviteLaterBtn.addEventListener("click", () => {
 
 onAuthStateChanged(auth, async u => {
   user = u && !u.isAnonymous ? u : null;
+  familyGeneration++;
   if (unsub) { unsub(); unsub = null; }
-  clearInterval(saveTimer); roomId = null; lastSaved = {};
+  clearInterval(saveTimer); roomId = null; lastSaved = {}; remoteLoaded = false; window.__rodzinaIsOwner = false;
   if (!user) {
     authBtn.textContent = "Zaloguj się kontem Google";
     authStatus.textContent = "Tryb demo — bez logowania";
