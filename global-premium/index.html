@@ -76,8 +76,6 @@ h1 .glow{color:var(--orange);text-shadow:0 0 34px rgba(255,122,26,.55)}
 .btn-primary{background:linear-gradient(135deg,var(--orange),#ff9a3d);color:#1a0d02;box-shadow:0 12px 34px rgba(255,122,26,.35)}
 .btn-ghost{background:rgba(255,255,255,.04);border-color:var(--line);color:var(--white)}
 .btn-ghost:hover{border-color:rgba(255,178,94,.6)}
-.hero-note{margin-top:18px;font-size:12.5px;color:var(--faint);letter-spacing:.02em}
-.hero-note b{color:var(--amber)}
 
 .globe-stage{position:relative;aspect-ratio:1;max-width:560px;width:100%;margin:0 auto}
 #globe{width:100%;height:100%;display:block}
@@ -206,17 +204,6 @@ h2 em{font-family:"Cormorant Garamond",serif;font-style:italic;text-transform:no
 .verse cite{display:block;margin-top:18px;font-family:Archivo,sans-serif;font-style:normal;font-size:11px;
   font-weight:800;letter-spacing:.3em;color:var(--faint)}
 
-/* decision */
-.decision{margin:70px 0 90px;border:1px solid var(--line);border-radius:28px;padding:clamp(26px,4.5vw,44px);background:var(--panel)}
-.changes{display:grid;grid-template-columns:repeat(2,1fr);gap:12px 30px;margin:24px 0 6px;padding:0;list-style:none}
-.changes li{color:var(--muted);font-size:14.5px;line-height:1.55;padding-left:26px;position:relative}
-.changes li::before{content:"✦";position:absolute;left:0;color:var(--orange)}
-.changes li b{color:var(--white)}
-@media(max-width:760px){.changes{grid-template-columns:1fr}}
-.decide-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.decide-msg{margin-top:18px;border:1px dashed rgba(255,178,94,.55);border-radius:16px;padding:16px 18px;
-  color:var(--amber);font-size:14.5px;line-height:1.6;display:none}
-.decide-msg.show{display:block}
 footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--faint);font-size:13px;line-height:1.7}
 footer b{color:var(--muted)}
 </style>
@@ -226,9 +213,9 @@ footer b{color:var(--muted)}
 <header class="topbar">
   <div class="wrap topbar-in">
     <div class="brand"><span class="cross" aria-hidden="true"></span>
-      <span>CHRISTIAN CULTURE GLOBAL<small>MEDIA BLIŻEJ BOGA · ALTERNATYWA: /GLOBAL-PREMIUM/</small></span>
+      <span>CHRISTIAN CULTURE GLOBAL<small>MEDIA BLIŻEJ BOGA</small></span>
     </div>
-    <span class="badge"><i></i>ALTERNATYWA PREMIUM · GLOBAL</span>
+    <span class="badge"><i></i>GLOBAL · NA ŻYWO 24/7</span>
   </div>
 </header>
 
@@ -240,8 +227,7 @@ footer b{color:var(--muted)}
         <p class="kicker">INTERNATIONAL CHRISTIAN MEDIA NETWORK · 24/7</p>
         <h1><span class="thin">Faith.</span>Music.<span class="glow">Hope.</span></h1>
         <p class="pl-sub">Wiara. Muzyka. Nadzieja — dla Polonii i świata.</p>
-        <p class="lead">Alternatywna scena Global Premium:
-          żyjący glob światła, a na nim <b>gołąb nadziei z nutami</b>.
+        <p class="lead">Żyjący glob światła, a na nim <b>gołąb nadziei z nutami</b>.
           Miasta Polonii budzą się o różnych godzinach, a jeden strumień Słowa <b>nie zasypia nigdy</b> —
           bo gdy w Warszawie zapada noc, w Chicago dopiero wstaje dzień.</p>
         <div class="cta-row">
@@ -249,8 +235,6 @@ footer b{color:var(--muted)}
           <a class="btn btn-ghost" href="#polonia">Zobacz Polonię na globie ↓</a>
           <button class="btn btn-ghost" id="btnShare" type="button">udostępniamTO</button>
         </div>
-        <p class="hero-note">Ta wersja to alternatywa premium pod adresem <b>polskieradio.cc/global-premium/</b> —
-          klasyczna strona <a href="https://polskieradio.cc/Global/">/Global/</a> działa bez zmian.</p>
       </div>
       <div class="globe-stage" aria-label="Obracający się glob światła z gołębiem nadziei, nutami i miastami Polonii">
         <canvas id="globe"></canvas>
@@ -320,7 +304,7 @@ footer b{color:var(--muted)}
       <div class="sec-head reveal">
         <h2>Polonia <em>nie śpi.</em><br>Słowo też nie.</h2>
         <p>Zegary na żywo — ta sama chwila, sześć miast. Kliknij miasto, a glob obróci się
-           właśnie do niego. Gość z Chicago zobaczy siebie w misji od pierwszej sekundy.</p>
+           właśnie do niego.</p>
       </div>
       <div class="clocks reveal" id="clocks"></div>
       <p class="clock-hint">Aktualnie podświetlone: <b id="clockHint">Warszawa</b> — glob powyżej obraca się do wybranego miasta.</p>
@@ -332,7 +316,7 @@ footer b{color:var(--muted)}
     <div class="wrap">
       <div class="sec-head reveal">
         <h2>Ruch, który <em>już rośnie</em></h2>
-        <p>Global Premium nie zaczyna od zera — wzmacnia to, co Bóg już robi. Dane ze sprawozdania
+        <p>Bóg już działa przez tę misję na całym świecie. Dane ze sprawozdania
            misyjnego za listopad 2026 r.</p>
       </div>
       <div class="stats reveal" id="stats">
@@ -351,8 +335,8 @@ footer b{color:var(--muted)}
     <div class="wrap">
       <div class="sec-head reveal">
         <h2>Dwa strumienie.<br><em>Jeden cel.</em></h2>
-        <p>Muzyka, która wskazuje na Jezusa, i Biblia na dziś — oba kanały
-           żyją na stronie: pulsują, grają wizualnie i zapraszają jednym dotknięciem.</p>
+        <p>Muzyka, która wskazuje na Jezusa, i Biblia na dziś — słuchaj
+           jednym dotknięciem, z każdego miejsca na świecie.</p>
       </div>
       <div class="channels reveal">
         <article class="channel">
@@ -380,8 +364,8 @@ footer b{color:var(--muted)}
     <div class="wrap">
       <div class="sec-head reveal">
         <h2>Artyści <em>Global</em></h2>
-        <p>Prawdziwe świadectwa i autorskie utwory. Każda karta reaguje na ruch —
-           najedź lub dotknij, a zobaczysz głębię 3D.</p>
+        <p>Prawdziwe świadectwa i autorskie utwory artystów,
+           którzy swoją muzyką wskazują na Jezusa.</p>
       </div>
       <div class="artists reveal" id="artists">
         <article class="artist">
@@ -390,7 +374,7 @@ footer b{color:var(--muted)}
           <h3>Gerald Welch</h3>
           <p>Chrześcijański autor i kompozytor. Droga wiary przez cztery dekady — albumy
              <i>THE CALL</i> i nadchodzący <i>SECOND WIND</i>.</p>
-          <div class="track"><b>1980s Archive</b><span>showcase →</span></div>
+          <div class="track"><b>1980s Archive</b><span>poznaj →</span></div>
         </article>
         <article class="artist">
           <div class="mono">JJ</div>
@@ -403,11 +387,11 @@ footer b{color:var(--muted)}
         </article>
         <article class="artist">
           <div class="mono">AF</div>
-          <div class="genre">Artist Showcase · Holandia</div>
+          <div class="genre">Zespół · Holandia</div>
           <h3>Ark of Fire</h3>
           <p>Chrześcijański rock i metal z Holandii — muzyka duchowej walki, w centrum
              Ewangelia i ofiara Jezusa Chrystusa.</p>
-          <div class="track"><b>It Is Finished</b><span>showcase →</span></div>
+          <div class="track"><b>It Is Finished</b><span>poznaj →</span></div>
         </article>
       </div>
     </div>
@@ -419,7 +403,7 @@ footer b{color:var(--muted)}
       <div class="fund reveal">
         <div class="fund-grid">
           <div>
-            <p class="kicker" style="margin-bottom:12px">/WSPIERAJ + /FUNDACJA/ · ŻYCIE W TLE</p>
+            <p class="kicker" style="margin-bottom:12px">FUNDACJA CHRISTIAN CULTURE</p>
             <h2>Pomóż założyć <em style="font-family:'Cormorant Garamond',serif;font-style:italic;text-transform:none;color:var(--orange2)">Fundację</em><br>Christian Culture</h2>
             <p>Ewangelia nie jest na sprzedaż — treści biblijne zostają <b>bezpłatne dla każdego</b>.
                Wsparcie finansuje infrastrukturę misji: radio 24/7, Biblię Audio i strony takie jak ta.</p>
@@ -439,8 +423,7 @@ footer b{color:var(--muted)}
               <div><b data-u="s">–</b><span>sekund</span></div>
             </div>
             <p style="font-size:13px;color:var(--faint);margin:14px 2px 0;line-height:1.6">
-              Licznik i pasek zbiórki żyją też tutaj — Polonia widzi
-              cel i może dołożyć cegiełkę z każdego zakątka świata.</p>
+              Dołóż swoją cegiełkę z każdego zakątka świata.</p>
           </div>
         </div>
       </div>
@@ -457,8 +440,8 @@ footer b{color:var(--muted)}
 
 <footer>
   <div class="wrap">
-    <b>Christian Culture Global</b> · Łączymy wiarę, media i technologię · alternatywa premium: polskieradio.cc/global-premium/<br>
-    Klasyczna strona <a href="https://polskieradio.cc/Global/">polskieradio.cc/Global/</a> działa bez zmian. wspieramTO • udostępniamTO
+    <b>Christian Culture Global</b> · Łączymy wiarę, media i technologię<br>
+    wspieramTO • udostępniamTO
   </div>
 </footer>
 
@@ -566,18 +549,6 @@ document.getElementById("btnShare").addEventListener("click",function(){
   if(navigator.share){navigator.share(data).catch(function(){});}
   else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(data.url);}
 });
-document.getElementById("btnFix").addEventListener("click",function(){
-  decision="Czarek: alternatywa premium /global-premium/ do poprawek — napiszę, co doszlifować.";
-  show("✎ Dobrze, Czarek — napisz w rozmowie, co doszlifować (gołąb, nuty, kolory, teksty, adres), a poprawię podgląd przed publikacją.");
-});
-document.getElementById("btnCopy").addEventListener("click",function(){
-  var text=decision||"Czarek: oglądam alternatywę premium /global-premium/ — decyzja za chwilę.";
-  if(navigator.clipboard&&navigator.clipboard.writeText){
-    navigator.clipboard.writeText(text).then(function(){show("📋 Skopiowano: „"+text+"” — wklej w rozmowie.")},
-      function(){show("Skopiuj ręcznie: „"+text+"”")});
-  }else{show("Skopiuj ręcznie: „"+text+"”")}
-});
-
 /* ---------- globe canvas ---------- */
 var canvas=document.getElementById("globe"), ctx=canvas.getContext("2d");
 var W=0,H=0,DPR=1;
