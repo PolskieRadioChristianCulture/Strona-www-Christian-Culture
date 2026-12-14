@@ -6,7 +6,7 @@
 // błędy z .details.reason.
 import {
   doc, collection, getDoc, getDocs, query, where, limit,
-  writeBatch, runTransaction, serverTimestamp, Timestamp, deleteField, arrayUnion,
+  writeBatch, serverTimestamp, Timestamp, deleteField, arrayUnion,
 } from 'https://www.gstatic.com/firebasejs/10.9.0/firebase-firestore.js';
 
 const MAX_MEMBERS = 8;
@@ -68,96 +68,35 @@ export async function sendFamilyInvites(db, user, { roomId, emails: input, resen
   const nowMs = Date.now();
   const roomRef = doc(db, 'lumina_family_rooms', roomId);
   const invitesCol = collection(roomRef, 'family_invites');
-  // Tokeny i skróty liczymy PRZED transakcją: w środku transakcji nie
-  // wykonujemy operacji asynchronicznych spoza Firestore (crypto.subtle),
-  // a ponowienie transakcji przez SDK nie rotuje tokenu w trakcie zapisu.
-  const prepared = new Map();
-  for (const email of emails) {
-    const token = generateToken();
-    prepared.set(email, {
-      token,
-      tokenHash: await sha256Hex(token),
-      emailHash: await sha256Hex(email),
-    });
-  }
 
-  let planned;
+  // UWAGA (naprawa 2026-12-14d): webowe SDK Firestore NIE pozwala na
+  // tx.get(query(...)) — Transaction.get przyjmuje tylko DocumentReference
+  // i rzuca firestore/invalid-argument, zanim cokolwiek się zapisze.
+  // Dlatego odczyty robimy zwykłymi zapytaniami poza transakcją, a zapis
+  // każdego zaproszenia jedną paczką writeBatch (zaproszenie + dokument
+  // tokenu razem, jak wymagają reguły existsAfter/getAfter).
+  let room, pendingByEmail, memberEmails;
   try {
-  planned = await runTransaction(db, async (tx) => {
-    const roomSnap = await tx.get(roomRef);
+    const roomSnap = await getDoc(roomRef);
     if (!roomSnap.exists()) throw err('not-found', 'Nie znaleziono rodziny.');
-    const room = roomSnap.data();
+    room = roomSnap.data();
     if (room.ownerUid !== user.uid) {
       throw err('not-owner', 'Tylko głowa rodziny może zarządzać zaproszeniami.');
     }
-    const pendingSnap = await tx.get(query(invitesCol, where('status', '==', 'pending'), limit(20)));
-    const pendingByEmail = new Map();
+    const pendingSnap = await getDocs(
+      query(invitesCol, where('status', '==', 'pending'), limit(20)));
+    pendingByEmail = new Map();
     pendingSnap.forEach((d) => {
       const data = d.data();
       if (data.email && millis(data.expiresAt) > nowMs) {
         pendingByEmail.set(data.email, { id: d.id, ...data });
       }
     });
-    // Bez zapytania o członków w transakcji: listę członków reguły
-    // wiążą z bramką PIN czatu, a planer celowo działa bez PIN-u —
-    // to zapytanie potrafiło odrzucić całą transakcję zaproszenia.
-    // Adres członka wyłapuje walidacja panelu, a ostatecznie reguły
-    // akceptacji (already-member) bez szkody dla rodziny.
-    const memberEmails = new Set();
-
-    let freeSlots = MAX_MEMBERS - room.slotUids.length - pendingByEmail.size;
-    const results = [];
-    const toSend = [];
-    for (const email of emails) {
-      const reject = (reason, message, extra = {}) =>
-        results.push({ email, status: 'rejected', reason, message, ...extra });
-      if (email === normalizeEmail(user.email)) { reject('own-email', 'To Twój adres — jesteś już w rodzinie.'); continue; }
-      if (memberEmails.has(email)) { reject('member-email', 'Ta osoba jest już w Twojej rodzinie.'); continue; }
-      const pending = pendingByEmail.get(email);
-      if (pending && !resend) {
-        reject('already-invited', 'Ta osoba ma już aktywne zaproszenie. Możesz wysłać je ponownie.',
-          { expiresAt: millis(pending.expiresAt) });
-        continue;
-      }
-      if (pending && inviteId && pending.id !== inviteId) {
-        reject('not-found', 'Nie znaleziono zaproszenia.'); continue;
-      }
-      if (!pending && freeSlots <= 0) {
-        reject('family-full',
-          'Rodzina ma 8 miejsc i wszystkie są zajęte albo zarezerwowane zaproszeniami.',
-          { freeSlots: Math.max(0, freeSlots) });
-        continue;
-      }
-      const { token, tokenHash, emailHash } = prepared.get(email);
-      const expiresAtMs = nowMs + TOKEN_TTL_MS - 5 * 60 * 1000;
-      const inviteRef = pending ? doc(invitesCol, pending.id) : doc(invitesCol);
-      if (pending?.tokenHash && pending.tokenHash !== tokenHash) {
-        tx.delete(doc(db, 'family_invite_tokens', pending.tokenHash));
-      }
-      tx.set(inviteRef, {
-        email, emailHash, tokenHash, status: 'pending',
-        deliveryStatus: 'queued',
-        createdAt: pending?.createdAt || serverTimestamp(),
-        updatedAt: serverTimestamp(), lastSentAt: serverTimestamp(),
-        expiresAt: Timestamp.fromMillis(expiresAtMs),
-        resendCount: pending ? (pending.resendCount || 0) + 1 : 0,
-        invitedByUid: user.uid,
-        invitedByName: (user.displayName || 'Głowa rodziny').slice(0, 80),
-        familyName: (room.name || 'Rodzina Christian Culture').slice(0, 80),
-        acceptedUid: null, acceptedAt: null, terminalAt: null, emailScrubbedAt: null,
-      });
-      tx.set(doc(db, 'family_invite_tokens', tokenHash), {
-        roomId, inviteId: inviteRef.id, ownerUid: room.ownerUid,
-        invitedByName: (user.displayName || 'Głowa rodziny').slice(0, 80),
-        familyName: (room.name || 'Rodzina Christian Culture').slice(0, 80),
-        maskedEmail: maskEmail(email), status: 'pending',
-        createdAt: serverTimestamp(), expiresAt: Timestamp.fromMillis(expiresAtMs),
-      });
-      if (!pending) freeSlots -= 1;
-      toSend.push({ email, inviteId: inviteRef.id, token, expiresAtMs, resent: Boolean(pending) });
-    }
-    return { results, toSend };
-  });
+    const membersSnap = await getDocs(query(
+      collection(roomRef, 'lumina_family_members'),
+      where('state', '==', 'accepted'), limit(MAX_MEMBERS)));
+    memberEmails = new Set();
+    membersSnap.forEach((d) => { if (d.data().email) memberEmails.add(d.data().email); });
   } catch (e) {
     if (e && e.details && e.details.reason) throw e;
     const code = (e && e.code) || 'unknown';
@@ -166,15 +105,76 @@ export async function sendFamilyInvites(db, user, { roomId, emails: input, resen
       'Odśwież stronę i spróbuj ponownie.', { code });
   }
 
-  const idToken = await user.getIdToken();
   const results = [
     ...invalid.map((email) => ({
       email, status: 'rejected', reason: 'invalid-email',
       message: 'Adres wygląda na niepełny — sprawdź, czy nie brakuje @ albo końcówki.',
     })),
-    ...planned.results,
   ];
-  for (const item of planned.toSend) {
+  const toSend = [];
+  let freeSlots = MAX_MEMBERS - (room.slotUids || []).length - pendingByEmail.size;
+  for (const email of emails) {
+    const reject = (reason, message, extra = {}) =>
+      results.push({ email, status: 'rejected', reason, message, ...extra });
+    if (email === normalizeEmail(user.email)) { reject('own-email', 'To Twój adres — jesteś już w rodzinie.'); continue; }
+    if (memberEmails.has(email)) { reject('member-email', 'Ta osoba jest już w Twojej rodzinie.'); continue; }
+    const pending = pendingByEmail.get(email);
+    if (pending && !resend) {
+      reject('already-invited', 'Ta osoba ma już aktywne zaproszenie. Możesz wysłać je ponownie.',
+        { expiresAt: millis(pending.expiresAt) });
+      continue;
+    }
+    if (pending && inviteId && pending.id !== inviteId) {
+      reject('not-found', 'Nie znaleziono zaproszenia.'); continue;
+    }
+    if (!pending && freeSlots <= 0) {
+      reject('family-full',
+        'Rodzina ma 8 miejsc i wszystkie są zajęte albo zarezerwowane zaproszeniami.',
+        { freeSlots: Math.max(0, freeSlots) });
+      continue;
+    }
+    const token = generateToken();
+    const tokenHash = await sha256Hex(token);
+    const expiresAtMs = nowMs + TOKEN_TTL_MS - 5 * 60 * 1000;
+    const inviteRef = pending ? doc(invitesCol, pending.id) : doc(invitesCol);
+    const batch = writeBatch(db);
+    if (pending?.tokenHash && pending.tokenHash !== tokenHash) {
+      batch.delete(doc(db, 'family_invite_tokens', pending.tokenHash));
+    }
+    batch.set(inviteRef, {
+      email, emailHash: await sha256Hex(email), tokenHash, status: 'pending',
+      deliveryStatus: 'queued',
+      createdAt: pending?.createdAt || serverTimestamp(),
+      updatedAt: serverTimestamp(), lastSentAt: serverTimestamp(),
+      expiresAt: Timestamp.fromMillis(expiresAtMs),
+      resendCount: pending ? (pending.resendCount || 0) + 1 : 0,
+      invitedByUid: user.uid,
+      invitedByName: (user.displayName || 'Głowa rodziny').slice(0, 80),
+      familyName: (room.name || 'Rodzina Christian Culture').slice(0, 80),
+      acceptedUid: null, acceptedAt: null, terminalAt: null, emailScrubbedAt: null,
+    });
+    batch.set(doc(db, 'family_invite_tokens', tokenHash), {
+      roomId, inviteId: inviteRef.id, ownerUid: room.ownerUid,
+      invitedByName: (user.displayName || 'Głowa rodziny').slice(0, 80),
+      familyName: (room.name || 'Rodzina Christian Culture').slice(0, 80),
+      maskedEmail: maskEmail(email), status: 'pending',
+      createdAt: serverTimestamp(), expiresAt: Timestamp.fromMillis(expiresAtMs),
+    });
+    try {
+      await batch.commit();
+    } catch (e) {
+      const code = (e && e.code) || 'unknown';
+      reject('firestore-' + code,
+        'Zapis zaproszenia nie powiódł się (kod: ' + code + '). Odśwież stronę i spróbuj ponownie.',
+        { code });
+      continue;
+    }
+    if (!pending) freeSlots -= 1;
+    toSend.push({ email, inviteId: inviteRef.id, token, expiresAtMs, resent: Boolean(pending) });
+  }
+
+  const idToken = await user.getIdToken();
+  for (const item of toSend) {
     const res = await fetch(WORKER_SEND_URL, {
       method: 'POST',
       headers: { authorization: `Bearer ${idToken}`, 'content-type': 'application/json' },
