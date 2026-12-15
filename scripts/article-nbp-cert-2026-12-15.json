@@ -1,0 +1,119 @@
+{
+  "portal": "finanse",
+  "type": "ANALIZA",
+  "title": "„System stabilny, ryzyko rośnie”: co raport NBP i alarm CERT Polska mówią o AI i Twoich finansach przed świętami?",
+  "slug": "stabilnosc-finansowa-2026-zagrozenia-ai-i-roztropnosc-biblii",
+  "author": "Cezary Rogowski",
+  "date": "2026-12-15",
+  "lead": "Opublikowany 10 grudnia 2026 roku „Raport o stabilności systemu finansowego” Narodowego Banku Polskiego potwierdza odporność kapitałową polskich banków, lecz ostrzega przed pogorszeniem ogólnej oceny ryzyka systemowego wskutek zagrożeń ICT i rozwoju zaawansowanych modeli sztucznej inteligencji. Dzień później CERT Polska opublikował dane za listopad 2026 roku: liczba zgłoszeń wzrosła do 90,8 tysiąca, a liczba zgłoszonych podejrzanych SMS-ów podskoczyła aż o 59 procent miesiąc do miesiąca, tuż przed szczytem przedświątecznych zakupów. Poniższa analiza ściśle oddziela twarde dane NBP, RPP, GUS i CSIRT NASK od biblijnego komentarza o roztropności, ochronie przed chciwością i odpowiedzialnym szafarstwie w przekładzie Uwspółcześnionej Biblii Gdańskiej (UBG).",
+  "sections": [
+    {
+      "heading": "1. CO POKAZUJE RAPORT NBP Z 10 GRUDNIA 2026 R.: STABILNE BANKI, ROSNĄCE RYZYKO ICT",
+      "paragraphs": [
+        "W opublikowanym 10 grudnia 2026 roku cyklicznym „Raporcie o stabilności systemu finansowego. Grudzień 2026” (opartym na danych dostępnych do 30 października 2026 r.) Narodowy Bank Polski przedstawia trzeźwy, dwuwymiarowy obraz polskiego rynku finansowego. Z jednej strony krajowy system bankowy pozostaje stabilny i odporny na szoki makroekonomiczne, a tradycyjne rodzaje ryzyka — kredytowe, płynności, walutowe i stopy procentowej — nie zagrażają jego ciągłości. W pierwszym półroczu 2026 roku banki przeznaczyły około 10 miliardów złotych na wzmocnienie kapitału rezerwowego, przy jednoczesnym wzroście ekspozycji na ryzyko kredytowe o ponad 60 miliardów złotych.",
+        "Z drugiej strony bank centralny wyraźnie sygnalizuje, że ogólna ocena ryzyka systemowego uległa pogorszeniu względem poprzedniej edycji raportu z czerwca 2026 roku. Główną przyczyną tego pogorszenia nie jest klasyczna niewypłacalność kredytobiorców, lecz rosnące ryzyko technologii informacyjno-komunikacyjnych (ICT) oraz napięte otoczenie geopolityczne. Komitet Stabilności Finansowej w funkcji makroostrożnościowej (KSF-M) zdecydował nawet o wyodrębnieniu ryzyka ICT z kategorii ryzyka geopolitycznego i potraktowaniu go jako osobnego, samodzielnego źródła ryzyka systemowego.",
+        "Zagrożenie to nie ma charakteru lokalnego ani czysto teoretycznego. NBP przywołuje w grudniowym dokumencie ostrzeżenia wydane w czerwcu 2026 roku przez Europejską Radę ds. Ryzyka Systemowego (ERRS) oraz rekomendacje Komisji Nadzoru Finansowego (KNF), podkreślając, że bezpieczeństwo cyfrowe nie może być już traktowane wyłącznie jako sprawa działów informatycznych. W warunkach cyfrowej bankowości zakłócenie dostępności usług lub utrata zaufania do bezpieczeństwa informacji staje się zagrożeniem dla całej gospodarki."
+      ]
+    },
+    {
+      "heading": "2. SZTUCZNA INTELIGENCJA W FINANSACH: CZTERY KANAŁY ZAGROŻEŃ WEDŁUG RAMKI 1.1 NBP",
+      "paragraphs": [
+        "Szczególną uwagę w grudniowym raporcie NBP poświęcono Ramce 1.1 zatytułowanej „Ryzyka dla stabilności finansowej związane z rozwojem sztucznej inteligencji”. Analitycy banku centralnego wskazują, że dynamiczne wdrażanie zaawansowanych modeli AI (określanych skrótem FAIM) zasadniczo zmienia krajobraz cyberzagrożeń. Modele te osiągnęły niespotykaną wcześniej zdolność automatycznego odnajdywania luk w systemach informatycznych, co w połączeniu z asymetrią dostępu do narzędzi ochronnych zwiększa ryzyko operacyjne zarówno dla instytucji finansowych, jak i ich klientów.",
+        "NBP opisuje ponadto trzy kolejne mechanizmy ryzyka związane z samą architekturą rynku AI. Pierwszym jest wysoka koncentracja dostawców chmury obliczeniowej i zaawansowanych modeli AI — awaria lub zakłócenie działania u jednego z kilku globalnych podmiotów może przełożyć się na równoczesne przestoje w wielu bankach. Drugim pozostają ograniczenia samych modeli generatywnych, takie jak tzw. halucynacje oraz trudność w pełnej weryfikacji poprawności ich wycen, co rodzi ryzyko błędnych decyzji inwestycyjnych, zachowań stadnych oraz odpowiedzialności prawnej.",
+        "Trzeci mechanizm dotyczy finansowania samego boomu technologicznego w skali globalnej, w tym nieprzejrzystego zjawiska określanego jako „circular financing” (finansowanie w obiegu zamkniętym między producentami sprzętu, dostawcami mocy obliczeniowej i spółkami AI). Według NBP rosnące emisje obligacji przez gigantów technologicznych oraz wysokie napięcia geopolityczne wywierają presję na globalne rynki długu i podnoszą koszt pieniądza również dla państw. W Polsce rentowność 10-letnich Skarbowych Papierów Wartościowych osiągnęła na koniec października 2026 roku poziom 6,3 procent, co oznacza wzrost o około 1,40 punktu procentowego od marca 2026 roku."
+      ]
+    },
+    {
+      "heading": "3. LISTOPADOWA FALA CYBERATAKÓW W POLSCE: +59% PODEJRZANYCH SMS-ÓW W RAPORCIE CERT POLSKA",
+      "paragraphs": [
+        "Ostrzeżenia makroostrożnościowe NBP znajdują bezpośrednie potwierdzenie w codziennych statystykach ataków wymierzonych w polskich obywateli. Z opublikowanego 11 grudnia 2026 roku „Podsumowania Miesiąca CERT Polska nr 11/2026” (CSIRT NASK) wynika, że w samym listopadzie 2026 roku do zespołu wpłynęło 90,8 tysiąca zgłoszeń zagrożeń wobec 78,9 tysiąca w październiku. Na ich podstawie eksperci zarejestrowali 23,9 tysiąca realnych incydentów cyberbezpieczeństwa, w porównaniu z 21,5 tysiąca miesiąc wcześniej.",
+        "Szczególnie gwałtownie wzrosła skala ataków wykorzystujących wiadomości tekstowe przed okresem świątecznych zakupów. W listopadzie 2026 roku Polacy zgłosili do CERT Polska 35,7 tysiąca podejrzanych SMS-ów, co oznacza wzrost aż o 59 procent wobec października (22,4 tysiąca zgłoszeń). Od początku stycznia do końca listopada 2026 roku zespół przyjął łącznie 195,9 tysiąca takich zgłoszeń, a na podstawie wytworzonych wzorców operatorzy telekomunikacyjni zablokowali w samym listopadzie 87,5 tysiąca fałszywych wiadomości SMS (wobec 31,7 tysiąca w październiku).",
+        "Wśród najczęstszych kampanii obserwowanych w listopadzie 2026 roku CERT Polska wymienia fałszywe strony logowania wykorzystujące wizerunek serwisu Allegro, SMS-y podszywające się pod firmy kurierskie z informacją o rzekomym braku adresu dostawy, a także fałszywe komunikaty udające policję, Europol oraz Główny Inspektorat Transportu Drogowego (rzekome mandaty w fałszywych domenach przypominających gov.pl). Zespół zwraca również uwagę na fałszywe wezwania do odnowienia domeny kierowane do właścicieli stron internetowych oraz fałszywe platformy inwestycyjne wykorzystujące wizerunki znanych osób i podszywające się pod portale informacyjne, takie jak Gazeta.pl."
+      ]
+    },
+    {
+      "heading": "4. STOPY 3,75%, INFLACJA 3,1% I SPORY O KREDYTY ZŁOTOWE: TŁO DOMOWEGO BUDŻETU",
+      "paragraphs": [
+        "Cyfrowe zagrożenia nakładają się w grudniu 2026 roku na wymagające otoczenie makroekonomiczne polskich rodzin. Z komunikatu po posiedzeniu Rady Polityki Pieniężnej w dniach 1–2 grudnia 2026 roku wynika, że RPP utrzymała podstawowe stopy procentowe NBP na niezmienionym poziomie, ze stopą referencyjną wynoszącą 3,75 procent w skali rocznej (stopa lombardowa 4,25 procent, depozytowa 3,25 procent). Jednocześnie według wstępnego szacunku GUS tempo wzrostu polskiego PKB w trzecim kwartale 2026 roku spowolniło do 3,5 procent rok do roku z 4,1 procent w drugim kwartale, a zatrudnienie w sektorze przedsiębiorstw lekko się obniżało.",
+        "Według szybkiego szacunku Głównego Urzędu Statystycznego z 30 listopada 2026 roku roczna inflacja CPI w listopadzie wyniosła 3,1 procent wobec 3,5 procent w październiku, zaś w ujęciu miesięcznym ceny spadły o 0,2 procent, głównie dzięki tańszym paliwom (NBP szacuje przy tym listopadową inflację bazową, bez cen żywności i energii, w pobliżu 3 procent rok do roku). Zarówno RPP, jak i raport stabilności finansowej NBP zwracają jednak uwagę na utrzymującą się niepewność geopolityczną, w tym wpływ konfliktu na Bliskim Wschodzie na globalne ceny surowców oraz koszt obsługi długu publicznego.",
+        "Dla gospodarstw domowych istotnym wątkiem grudniowego raportu NBP jest także ryzyko prawne przenoszące się z wygaszanego portfela kredytów walutowych na złotowe kredyty konsumenckie, szczególnie wokół tzw. sankcji kredytu darmowego (SKD) i spraw przed TSUE. Bank centralny ocenia, że koszty tych sporów nie zagrażają stabilności całego systemu bankowego, ale w trzeciej rekomendacji wprost apeluje o proporcjonalność przepisów i ograniczenie ich nadużywania, a od banków wymaga oferowania konsumentom prostych, w pełni przejrzystych umów."
+      ]
+    },
+    {
+      "heading": "5. ROZDZIELENIE FAKTÓW OD TEOLOGII: ROZTROPNOŚĆ, PIENIĄDZE I ŁASKA CHRYSTUSA (UBG-2025)",
+      "paragraphs": [
+        "Oddzielając ściśle opisane wyżej dane instytucjonalne NBP, GUS i CERT Polska od komentarza teologicznego opartego na Uwspółcześnionej Biblii Gdańskiej (UBG-2025) oraz 28 Zasadach Wiary Kościoła Bożego (Zasada 1 — Pismo Święte jako jedyny autorytet, 2 Tm 3:16–17; Zasada 10 — Zbawienie z łaski; Zasada 21 — Szafarstwo; Zasada 22 — Chrześcijańskie życie), należy na początku odrzucić sensacyjne i niebiblijne skojarzenia. Ani rozwój modeli AI, ani cyfrowa bankowość czy zagrożenia ICT z raportu NBP nie stanowią same w sobie wypełnienia proroctwa o „znamieniu bestii” z 13. rozdziału Apokalipsy, które w kontekście biblijnym dotyczy przymusu kultu i lojalności duchowej wobec fałszywego porządku, a nie algorytmów czy zabezpieczeń sieciowych.",
+        "Pismo Święte uczy natomiast niezwykle trzeźwej czujności wobec oszustwa, pośpiechu i iluzji szybkiego zysku. Księga Przysłów w dwóch uzupełniających się wersetach przeciwstawia łatwowierność dojrzałej rozwadze: „Prosty wierzy każdemu słowu, a roztropny zważa na swoje kroki” (Prz 14:15 UBG; hebr. peti, Strong H6612 — naiwny, łatwowierny; arum, Strong H6175 — roztropny, przezorny; bin, Strong H0995 — uważnie badać) oraz „Roztropny dostrzega zło i ukrywa się, ale prości idą dalej i ponoszą karę” (Prz 22:3 UBG). Z perspektywy biblijnej wiara nie polega na bezkrytycznym kliknięciu w każdą wiadomość podszywającą się pod kuriera, bank czy znany portal, lecz na spokojnym sprawdzeniu faktów przed wykonaniem kroku.",
+        "Równie wyraźnie Słowo Boże demaskuje psychologiczny haczyk, na którym opierają się fałszywe platformy inwestycyjne i pochopne pożyczki: „Łatwo zdobyte bogactwo zmniejsza się, a kto je gromadzi swą ręką, pomnaża je” (Prz 13:11 UBG) oraz „Myśli pracowitego przynoszą pewny dostatek, a myśli każdego spieszącego się – niedostatek” (Prz 21:5 UBG). Apostoł Paweł w Pierwszym Liście do Tymoteusza 6:9–10 (UBG) dodaje ostrzeżenie przed duchowym spustoszeniem chciwości: „A ci, którzy chcą być bogaci, wpadają w pokusy i w sidła oraz w wiele głupich i szkodliwych pożądliwości, które pogrążają ludzi w zgubie i zatraceniu”. Z kolei Jezus Chrystus wzywa do łączenia prawości serca z przenikliwym realizmem: „Bądźcie więc roztropni jak węże i niewinni jak gołębice” (Mt 10:16 UBG; gr. phronimos, Strong G5429 — roztropny, rozważny; akeraios, Strong G0185 — czysty, bez podstępu) oraz do rzetelnego liczenia kosztów: „Bo któż z was, chcąc zbudować wieżę, najpierw nie usiądzie i nie obliczy wydatków, czy mu wystarczy na ukończenie?” (Łk 14:28 UBG; gr. psēphizō, Strong G5585 — skalkulować; dapanē, Strong G1160 — wydatek). Wszystko to zakorzenione jest w Ewangelii łaski, a nie w obietnicy ziemskiego bogactwa: „Łaską bowiem jesteście zbawieni przez wiarę, i to nie jest z was, jest to dar Boga” (Ef 2:8 UBG; gr. charis, Strong G5485 — łaska; dōron, Strong G1435 — dar)."
+      ]
+    },
+    {
+      "heading": "6. PIĘĆ ZASAD OCHRONY OSZCZĘDNOŚCI I CYFROWEJ CZUJNOŚCI PRZED ŚWIĘTAMI",
+      "paragraphs": [
+        "Wiedza z grudniowych raportów NBP i CERT Polska nie ma budzić lęku przed bankowością ani paraliżu przed technologią, lecz prowadzić do spokojnej dyscypliny domowego budżetu. Poniżej przedstawiamy pięć prostych nawyków łączących techniczne zabezpieczenia z biblijną roztropnością — pamiętając, że modlitwa nigdy nie zastępuje weryfikacji umów, zabezpieczeń konta ani kontaktu z bankiem czy policją w razie wyłudzenia:",
+        "1. Weryfikuj komunikaty poza linkiem i korzystaj z numeru 8080: nigdy nie loguj się do banku, sklepu internetowego, operatora hostingu ani serwisu rządowego przez odnośnik z SMS-a lub e-maila. Adres wpisuj ręcznie lub otwieraj oficjalną aplikację, a podejrzane SMS-y (np. o paczce lub mandacie) przekazuj bezpłatnie pod numer 8080 do CSIRT NASK.",
+        "2. Odrzucaj obietnice „szybkiego zysku” i fałszywe wizerunki AI: w dobie generatywnej sztucznej inteligencji podrobienie zdjęcia, głosu lub artykułu przypominającego znany portal zajmuje minuty. Każdą propozycję inwestycji sprawdzaj na liście ostrzeżeń publicznych KNF i pamiętaj o Przysłowiu 13:11 UBG.",
+        "3. Stosuj higienę kont i niskie limity: włącz uwierzytelnianie dwuskładnikowe (2FA, najlepiej aplikacją lub kluczem sprzętowym), obniż dzienne limity przelewów i płatności kartą, a do zakupów online używaj osobnego rachunku lub karty wirtualnej zasilanej na konkretną kwotę.",
+        "4. Zanim podpiszesz pożyczkę lub raty, policz pełny koszt (Łk 14:28; Prz 22:7 UBG): przy stopie referencyjnej 3,75 procent i zmienności cen surowców najpierw buduj poduszkę finansową, a każdą umowę czytaj przed podpisaniem bez liczenia na późniejsze spory sądowe.",
+        "5. Łącz modlitwę o pokój serca z realną odpowiedzialnością: nie podejmuj decyzji finansowych pod presją czasu czy przedświątecznego stresu, dawaj sobie 24 godziny namysłu przed większym wydatkiem i uczciwie rozmawiaj z domownikami o granicach budżetu."
+      ]
+    }
+  ],
+  "conclusion": "Co mówią grudniowy raport NBP z 10 grudnia 2026 roku i alarmujące statystyki CERT Polska z 11 grudnia o AI i bezpieczeństwie naszych finansów przed świętami? Polski sektor bankowy pozostaje kapitałowo stabilny i odporny, inflacja wyhamowała w listopadzie do 3,1 procent r/r przy stopie referencyjnej 3,75 procent, ale realnym źródłem narastającego ryzyka staje się cyberprzestrzeń wzmocniona przez sztuczną inteligencję oraz fala wyłudzeń wymierzona w pośpiech konsumentów (+59 procent zgłoszeń SMS w listopadzie). W świetle Ewangelii w przekładzie UBG chrześcijanin nie ulega ani panice, ani łatwowierności: zachowuje serce wolne od miłości do pieniędzy (1 Tm 6:10), pamięta o zbawieniu wyłącznie z Bożej łaski (Ef 2:8–10) i łączy modlitwę z trzeźwą, techniczną czujnością na każdym kroku (Prz 14:15; Mt 10:16).",
+  "cta": "Otwórz dziś bezpłatny serwis MojaBiblia CC (https://polskieradio.cc/mojabiblia) i przeczytaj w przekładzie UBG Księgę Przysłów 14:15; 21:5; 22:3, 7, Ewangelię Łukasza 14:28 oraz Pierwszy List do Tymoteusza 6:6–10. Jeszcze dziś poświęć dziesięć minut na konkretny przegląd bezpieczeństwa swojego telefonu i konta: włącz uwierzytelnianie dwuskładnikowe (2FA), obniż limity dzienne na karcie, zapisz w telefonie numer 8080 do zgłaszania fałszywych SMS-ów i przypomnij o tej zasadzie starszym członkom swojej rodziny. Pamiętaj, że zaufanie Bogu zawsze idzie w parze z rzetelnym zabezpieczeniem technicznym i prawnym, a nie z lekkomyślnością. Możesz też pomodlić się krótką modlitwą:\n\n„Panie Boże, Dawco wszelkiej mądrości i pokoju, dziękujemy Ci za dar zbawienia w Jezusie Chrystusie, który nie zależy od naszego stanu posiadania ani od zmiennych okoliczności świata. Chroń nasze serca przed pośpiechem, lękiem i pokusą łatwego zysku, a naszym umysłom daj trzeźwość i roztropność w codziennych decyzjach finansowych oraz w świecie cyfrowym. Naucz nas odpowiedzialnie zarządzać tym, co nam powierzyłeś, i wspierać mądrze naszych bliskich. Amen.”\n\n[Status redakcyjny: Do autoryzacji autora i akceptacji wydawcy — Bramka T4 / L0. Dział: Finanse, Technologie i Bezpieczeństwo (CCN Finanse). Kanoniczny URL do potwierdzenia przez L0: https://polskieradio.cc/finanse/stabilnosc-finansowa-2026-zagrozenia-ai-i-roztropnosc-biblii]",
+  "sources": [
+    {
+      "name": "Narodowy Bank Polski (NBP) — „Raport o stabilności systemu finansowego. Grudzień 2026” (opubl. 10 grudnia 2026 r., dane do 30.10.2026 r.: ocena stabilności, wyodrębnienie ryzyka ICT przez KSF-M, Ramka 1.1 o ryzykach AI/FAIM i circular financing, rentowność 10-letnich SPW 6,3%, 10 mld zł na kapitał rezerwowy, rekomendacje ws. ICT i SKD)",
+      "url": "https://nbp.pl/wp-content/uploads/2026/12/Raport-o-stabilnosci-systemu-finansowego.-Grudzien-2026.pdf"
+    },
+    {
+      "name": "CERT Polska / CSIRT NASK — „Podsumowanie Miesiąca CERT Polska nr 11/2026 (listopad 2026)” (opubl. 11 grudnia 2026 r.: 90,8 tys. zgłoszeń, 23,9 tys. incydentów, 35,7 tys. zgłoszeń SMS/+59% m/m, 87,5 tys. zablokowanych SMS-ów, kampanie Allegro/kurierzy/policja/GITD/hosting/fałszywe inwestycje, numer 8080) oraz nr 10/2026",
+      "url": "https://cert.pl/uploads/docs/Podsumowanie_CERT_Polska_2026_11.pdf"
+    },
+    {
+      "name": "Narodowy Bank Polski (RPP) — „Informacja po posiedzeniu Rady Polityki Pieniężnej w dniach 1–2 grudnia 2026 r.” (stopa referencyjna 3,75%, lombardowa 4,25%, depozytowa 3,25%, PKB w III kw. 3,5% r/r, szacunek inflacji bazowej ok. 3% r/r)",
+      "url": "https://nbp.pl/wp-content/uploads/2026/12/Komunikat-RPP-2026.12-grudzien.pdf"
+    },
+    {
+      "name": "Główny Urząd Statystyczny (GUS) — „Szybki szacunek wskaźnika cen towarów i usług konsumpcyjnych w listopadzie 2026 r.” (30 listopada 2026 r.: CPI +3,1% r/r, -0,2% m/m, klasyfikacja COICOP 2018)",
+      "url": "https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/szybki-szacunek-wskaznika-cen-towarow-i-uslug-konsumpcyjnych-w-listopadzie-2026-r-,21,47.html"
+    },
+    {
+      "name": "Uwspółcześniona Biblia Gdańska (UBG-2025) & Strong’s Concordance (MojaBiblia CC) — Prz 13:11; Prz 14:15 (H6612 peti, H6175 arum, H0995 bin); Prz 21:5; Prz 22:3, 7; Mt 10:16 (G5429 phronimos, G0185 akeraios); Łk 14:28 (G5585 psēphizō, G1160 dapanē); Ef 2:8–10 (G5485 charis, G1435 dōron); 1 Tm 6:9–10; 2 Tm 3:16–17",
+      "url": "https://polskieradio.cc/mojabiblia"
+    },
+    {
+      "name": "28 Zasad Wiary Kościoła Bożego — Zasada 1 (Pismo Święte), Zasada 10 (Zbawienie z łaski), Zasada 19 (Prawo Boże), Zasada 21 (Szafarstwo), Zasada 22 (Chrześcijańskie życie)",
+      "url": "https://polskieradio.cc"
+    }
+  ],
+  "scripture": "Księga Przysłów 13:11; 14:15; 21:5; 22:3, 7; Ewangelia według św. Mateusza 10:16; Ewangelia według św. Łukasza 14:28; List do Efezjan 2:8–10; Pierwszy List do Tymoteusza 6:9–10 (UBG-2025)",
+  "imagePath": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\images\\finanse\\art-stabilnosc-finansowa-2026-ai-cert-biblia.jpg",
+  "imageCaption": "Ilustracja AI (poglądowa — nie przedstawia autentycznego zdarzenia ani fotografii dokumentalnej): Laptop, smartfon z symbolem kłódki bezpieczeństwa, zamknięte Pismo Święte i papierowy notatnik budżetowy na dębowym biurku w naturalnym świetle poranka — symbol połączenia cyfrowej czujności, odpowiedzialnego planowania finansowego i biblijnej roztropności.",
+  "tags": [
+    "@CezaryRogowski",
+    "@ChristianCulture",
+    "@MojaBiblia",
+    "@Lumina",
+    "#FinansePoBozemu",
+    "#Cyberbezpieczenstwo",
+    "#NBP2026",
+    "#CERTPolska",
+    "#BibliaUBG",
+    "#EkoCC"
+  ],
+  "seo": {
+    "title": "Raport NBP i CERT Polska 2026: AI, finanse i Biblia UBG",
+    "description": "Analiza raportu NBP z 10.12.2026 i danych CERT Polska nr 11/2026: ryzyko ICT i AI w bankach, +59% SMS-ów oszustów, stopy 3,75% oraz etyka UBG.",
+    "keywords": [
+      "Raport o stabilnosci systemu finansowego grudzien 2026 NBP",
+      "CERT Polska listopad 2026 smishing SMS 8080",
+      "ryzyko ICT sztuczna inteligencja banki Polska",
+      "stopy procentowe RPP grudzien 2026 3 75 inflacja GUS 3 1",
+      "finanse chrzescijanskie Biblia UBG roztropnosc",
+      "Przyslow 14 15 Przyslow 22 3 Lukasza 14 28 UBG",
+      "ochrona oszczednosci przed swietami phishing",
+      "Cezary Rogowski CCN Finanse"
+    ]
+  }
+}
