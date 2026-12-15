@@ -572,3 +572,27 @@ footer{border-top:1px solid var(--line);background:var(--bg2)}
   #fund-meta{min-height:3.2em}
   .float-support{transform:none!important;animation:none!important}
 }
+
+/* ===== Definitywna stabilna szerokość telefonu 2026-12-15 (poprawka 3) =====
+   Przyczyna zgłoszenia „prawa strona wychodzi poza ekran i wraca”: przesuwane
+   paski marquee/ticker o szerokości treści, dekoracje absolutne (aurora, rays,
+   spot, halo) oraz starszy CSS z pamięci podręcznej telefonu. Na telefonie
+   układ jest teraz statyczny i twardo ograniczony do szerokości ekranu;
+   komputer z myszą zachowuje pełną wersję premium z ruchem. */
+@media(max-width:780px){
+  html,body{width:100%!important;max-width:100%!important;overflow-x:hidden!important;overflow-x:clip!important;overscroll-behavior-x:none!important}
+  body{position:relative!important;touch-action:pan-y pinch-zoom!important}
+  main,footer,section,.wrap,.hero,.areas,.kw,.funding,.join{max-width:100%!important;overflow-x:clip!important}
+  .site-header{left:0!important;right:0!important;width:100%!important;max-width:100%!important;overflow:visible!important}
+  #navlinks{left:12px!important;right:12px!important;width:auto!important;max-width:calc(100% - 24px)!important}
+  .spot,.rays,.aurora,.progress,.scroll-cue,.emblem-halo,.emblem-sheen,.ring-orbit{display:none!important}
+  .marquee,.areas .track,.kw-ticker .track{width:100%!important;max-width:100%!important;min-width:0!important;flex-wrap:wrap!important;white-space:normal!important;transform:none!important}
+  .areas .track[aria-hidden="true"]{display:none!important}
+  .areas .track a{white-space:normal!important;text-align:center}
+  .triad{flex-wrap:wrap!important}
+  .chapter summary{grid-template-columns:auto minmax(0,1fr) auto!important}
+  .budget>div,.budget dt,.footer,.nav,.split>*,.cards>*,.bricks>*,.steps>*,.faq>*{min-width:0!important}
+  .card::after{inset:0!important}
+  .ring-wrap .ring{overflow:hidden!important}
+  .float-support{left:12px!important;right:12px!important;width:auto!important;min-width:0!important;transform:none!important;white-space:normal!important}
+}

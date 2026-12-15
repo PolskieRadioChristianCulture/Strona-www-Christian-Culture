@@ -1,6 +1,33 @@
 <!doctype html>
 <html lang="pl">
 <head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style id="mobile-szerokosc-krytyczna">
+/* Krytyczne ograniczenie szerokości telefonu — działa zanim wczyta się arkusz stylów,
+   także gdy telefon ma w pamięci podręcznej starszy CSS. Komputer bez zmian. */
+@media(max-width:780px){
+  html,body{width:100%!important;max-width:100%!important;overflow-x:hidden!important;overflow-x:clip!important;overscroll-behavior-x:none!important}
+  body{position:relative!important;touch-action:pan-y pinch-zoom!important}
+  main,footer,section,.wrap,.hero,.areas,.kw,.funding,.join{max-width:100%!important;overflow-x:clip!important}
+  .site-header{left:0!important;right:0!important;width:100%!important;max-width:100%!important;overflow:visible!important}
+  #navlinks{left:12px!important;right:12px!important;width:auto!important;max-width:calc(100% - 24px)!important}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .spot,.rays,.aurora,.progress,.scroll-cue,.emblem-halo,.emblem-sheen,.kw::before,.kw::after,.ring-orbit{display:none!important}
+  .marquee,.areas .track,.kw-ticker .track{width:100%!important;max-width:100%!important;min-width:0!important;flex-wrap:wrap!important;white-space:normal!important;transform:none!important}
+  .areas .track[aria-hidden="true"]{display:none!important}
+  .hero{min-height:0!important}
+  [data-reveal],[data-kw-reveal]{opacity:1!important;transform:none!important;filter:none!important}
+  img,svg,video,iframe{max-width:100%!important}
+  .ring-wrap{width:min(300px,100%)!important}
+  .ring-wrap .ring{overflow:hidden!important}
+  .triad{flex-wrap:wrap!important}
+  .chapter summary{grid-template-columns:auto minmax(0,1fr) auto!important}
+  .budget>div,.budget dt,.footer,.nav{min-width:0!important}
+  .card::after{inset:0!important}
+  .float-support{left:12px!important;right:12px!important;width:auto!important;min-width:0!important;transform:none!important;white-space:normal!important}
+}
+</style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y4EFTVBPE3"></script>
 <script>
@@ -10,8 +37,6 @@
 
   gtag('config','G-Y4EFTVBPE3',(function(){try{var s=location.search,k='cc_team';if(/[?&]cc_team=1/.test(s))localStorage.setItem(k,'1');if(/[?&]cc_team=0/.test(s))localStorage.removeItem(k);if(localStorage.getItem(k)==='1'||/[?&]in_mcr=1/.test(s)||window.obsstudio)return{traffic_type:'internal'}}catch(e){}return{}})());
 </script><script src="/js/cc-analytics.js?v=20261026_1" defer></script>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Fundacja Christian Culture – Kultura • Wiara • Edukacja</title>
 <meta name="description" content="Inicjatywa utworzenia Fundacji Christian Culture: misja, projekty, zbiórka założycielska i projekt statutu. Wiara, kultura, edukacja i technologia w służbie ludziom.">
 <meta name="theme-color" content="#ffffff">
@@ -39,8 +64,8 @@
 <link rel="preload" href="/fundacja/assets/emblem-hd.webp" as="image" type="image/webp">
 <script>(function(){var d=document.documentElement,t='light';d.classList.add('js');try{var s=localStorage.getItem('cc-theme');if(s)t=s;else if(matchMedia('(prefers-color-scheme: dark)').matches)t='dark'}catch(e){}d.setAttribute('data-theme',t==='dark'?'dark':'light')})()</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://polskieradio.cc/fundacja/#webpage","url":"https://polskieradio.cc/fundacja/","name":"Fundacja Christian Culture – Kultura • Wiara • Edukacja","description":"Inicjatywa utworzenia Fundacji Christian Culture: misja, projekty, zbiórka założycielska i projekt statutu. Wiara, kultura, edukacja i technologia w służbie ludziom.","inLanguage":"pl-PL","datePublished":"2026-11-29","dateModified":"2026-12-15","isPartOf":{"@type":"WebSite","@id":"https://polskieradio.cc/#website","url":"https://polskieradio.cc/","name":"Christian Culture"},"about":{"@id":"https://polskieradio.cc/fundacja/#organization"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://polskieradio.cc/fundacja/assets/og.jpg","width":1200,"height":630},"breadcrumb":{"@id":"https://polskieradio.cc/fundacja/#breadcrumb"}},{"@type":"Organization","@id":"https://polskieradio.cc/fundacja/#organization","name":"Fundacja Christian Culture","alternateName":"Fundacja CC","url":"https://polskieradio.cc/fundacja/","logo":{"@type":"ImageObject","url":"https://polskieradio.cc/fundacja/assets/logo.webp","width":1200,"height":1200},"image":"https://polskieradio.cc/fundacja/assets/og.jpg","slogan":"Kultura • Wiara • Edukacja","description":"Inicjatywa utworzenia fundacji o charakterze chrześcijańskim i ponadwyznaniowym (w trakcie tworzenia, przed rejestracją w KRS). Cele: kultura chrześcijańska, edukacja, media, wsparcie rodziny i Polonii.","founder":{"@type":"Person","name":"Cezary Rogowski"},"foundingLocation":{"@type":"Place","name":"Ostrowiec Świętokrzyski, Polska"},"areaServed":[{"@type":"Country","name":"Polska"},{"@type":"Place","name":"Polonia na świecie"}],"knowsAbout":["kultura chrześcijańska","Biblia Audio","edukacja biblijna","media chrześcijańskie","radio internetowe"]},{"@type":"BreadcrumbList","@id":"https://polskieradio.cc/fundacja/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Christian Culture","item":"https://polskieradio.cc/"},{"@type":"ListItem","position":2,"name":"Fundacja Christian Culture","item":"https://polskieradio.cc/fundacja/"}]}]}</script>
-<link rel="stylesheet" href="/fundacja/assets/style.css?v=19">
-<script defer src="/fundacja/assets/site.js?v=17"></script>
+<link rel="stylesheet" href="/fundacja/assets/style.css?v=20-20261215">
+<script defer src="/fundacja/assets/site.js?v=18-20261215"></script>
 
 <style>
 .kw{padding:56px 0;background:linear-gradient(180deg,#0b0b0d,#17130f);color:#fff}
@@ -590,6 +615,7 @@ var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 var fine=matchMedia('(hover: hover) and (pointer: fine)').matches;
 var mobile=matchMedia('(max-width: 780px)').matches;
 var kw=document.querySelector('.kw'); if(!kw) return;
+if(mobile){var f0=document.getElementById('fund-bar-fill');if(f0)f0.style.width='12.2%';return;}
 // iskry światła
 if(!reduced&&!mobile){for(var i=0;i<26;i++){var sp=document.createElement('span');sp.className='spark';var sz=4+Math.random()*7;sp.style.width=sp.style.height=sz+'px';sp.style.left=(Math.random()*98)+'%';sp.style.animationDuration=(6+Math.random()*8)+'s';sp.style.animationDelay=(-Math.random()*12)+'s';kw.appendChild(sp);}}
 // poświata za kursorem / dotykiem
@@ -635,6 +661,7 @@ if(fund){var fio=new IntersectionObserver(function(en){if(en[0].isIntersecting){
 <script id="ring-premium-js">
 (function(){
 var wrap=document.getElementById('ring-wrap');if(!wrap)return;
+if(matchMedia('(max-width: 780px)').matches){wrap.classList.add('in');return;}
 var title=document.getElementById('ring-title'),amount=document.getElementById('fund-budget-goal'),sub=document.getElementById('ring-sub');
 var data=[['Fundusz założycielski','1 000 zł','39% celu kampanii'],['Notariusz i dokumentacja','800 zł','31% celu kampanii • szacunek'],['Formalności i rezerwa','750 zł','29% celu kampanii • szacunek']];
 var segs=wrap.querySelectorAll('.seg'),legend=document.querySelectorAll('#ring-legend [data-ring]');

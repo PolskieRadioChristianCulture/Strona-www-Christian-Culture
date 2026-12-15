@@ -6,6 +6,7 @@
   const root = document.documentElement;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const mobile = matchMedia('(max-width: 780px)').matches;
 
   /* ---------- menu ---------- */
   const menu = $('.menu'), nav = $('#navlinks');
@@ -81,7 +82,7 @@
 
   /* ---------- marquee: druga kopia dla płynnej pętli ---------- */
   const track = $('.track');
-  if (track) {
+  if (track && !mobile) {
     const clone = track.cloneNode(true);
     clone.setAttribute('aria-hidden', 'true');
     $$('a', clone).forEach(a => a.tabIndex = -1);
@@ -100,7 +101,7 @@
       if (el.classList.contains('tilt')) setTimeout(() => el.classList.add('settled'), 1300);
     }
   }, { threshold: 0, rootMargin: '0px 0px -8% 0px' });
-  $$('[data-reveal]').forEach(el => io.observe(el));
+  if (mobile) $$('[data-reveal]').forEach(el => el.classList.add('in')); else $$('[data-reveal]').forEach(el => io.observe(el));
 
   /* ---------- aktywna pozycja menu ---------- */
   const links = new Map($$('#navlinks a[href^="#"]').map(a => [a.getAttribute('href').slice(1), a]));
