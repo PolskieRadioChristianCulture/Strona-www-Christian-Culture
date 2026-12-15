@@ -413,21 +413,9 @@ footer{border-top:1px solid var(--line);background:var(--bg2)}
   .track a{font-size:.95rem;padding:10px 18px}
 }
 @media(hover:none){.spot{display:none}}
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .js [data-reveal]{opacity:1;transform:none;filter:none}
-  .js .marquee{animation:none}
-  .areas .marquee{width:auto;max-width:none;-webkit-mask:none;mask:none}
-  .areas .track{flex-wrap:wrap;justify-content:center;padding-inline:16px}
-  .areas .track[aria-hidden]{display:none}
-  .timeline{--fill:1}
-  .seg{stroke-dasharray:calc(var(--len) - 14) 2550}
-  .budget>div{--fill:1}
-  .emblem-tilt{animation:emblemFade 1.2s ease both!important}
-  .emblem-halo{animation:halo 7s ease-in-out infinite alternate!important}
-  .emblem-sheen{animation:sheen 8s cubic-bezier(.45,.05,.25,1) 1.2s infinite!important}
-}
+/* Animacje premium zawsze włączone — także przy systemowym „ogranicz ruch”
+   (decyzja Czarka 2026-12-15, jak #NiosęTO). Na telefonie ruch jest bezpieczny:
+   transform/opacity wewnątrz przyciętych kontenerów, bez zmiany szerokości. */
 @keyframes emblemFade{from{opacity:0}}
 
 /* ===== Licznik LIVE zbiórki i pakiet „Podaj dalej” (QR) ===== */
@@ -495,7 +483,7 @@ footer{border-top:1px solid var(--line);background:var(--bg2)}
 .cd-lab{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:800;color:rgba(255,255,255,.72)}
 .fund-countdown-end{margin:14px 0 4px;text-align:center;font-family:var(--serif);font-size:clamp(1.6rem,4vw,2.4rem);font-weight:700;color:#ff8c33}
 @media(max-width:600px){.fund-countdown{padding:14px 10px}.fund-countdown-grid{gap:7px}.cd-cell{padding:10px 2px 8px;border-radius:11px}.cd-lab{font-size:.62rem;letter-spacing:.14em}}
-@media(prefers-reduced-motion:reduce){.fund-countdown-title .dot,.cd-num.tick{animation:none}}
+/* Licznik odliczający zawsze żywy (puls i tick sekundy). */
 
 /* ===== Stabilizacja mobilna 2026-12-15 =====
    Telefon: bez żyroskopowego ruchu, ciężkich blurów i tiltu; komputer bez zmian. */

@@ -61,8 +61,8 @@
 <link rel="preload" href="/fundacja/assets/emblem-hd.webp" as="image" type="image/webp">
 <script>(function(){var d=document.documentElement,t='light';d.classList.add('js');try{var s=localStorage.getItem('cc-theme');if(s)t=s;else if(matchMedia('(prefers-color-scheme: dark)').matches)t='dark'}catch(e){}d.setAttribute('data-theme',t==='dark'?'dark':'light')})()</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://polskieradio.cc/fundacja/#webpage","url":"https://polskieradio.cc/fundacja/","name":"Fundacja Christian Culture – Kultura • Wiara • Edukacja","description":"Inicjatywa utworzenia Fundacji Christian Culture: misja, projekty, zbiórka założycielska i projekt statutu. Wiara, kultura, edukacja i technologia w służbie ludziom.","inLanguage":"pl-PL","datePublished":"2026-11-29","dateModified":"2026-12-15","isPartOf":{"@type":"WebSite","@id":"https://polskieradio.cc/#website","url":"https://polskieradio.cc/","name":"Christian Culture"},"about":{"@id":"https://polskieradio.cc/fundacja/#organization"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://polskieradio.cc/fundacja/assets/og.jpg","width":1200,"height":630},"breadcrumb":{"@id":"https://polskieradio.cc/fundacja/#breadcrumb"}},{"@type":"Organization","@id":"https://polskieradio.cc/fundacja/#organization","name":"Fundacja Christian Culture","alternateName":"Fundacja CC","url":"https://polskieradio.cc/fundacja/","logo":{"@type":"ImageObject","url":"https://polskieradio.cc/fundacja/assets/logo.webp","width":1200,"height":1200},"image":"https://polskieradio.cc/fundacja/assets/og.jpg","slogan":"Kultura • Wiara • Edukacja","description":"Inicjatywa utworzenia fundacji o charakterze chrześcijańskim i ponadwyznaniowym (w trakcie tworzenia, przed rejestracją w KRS). Cele: kultura chrześcijańska, edukacja, media, wsparcie rodziny i Polonii.","founder":{"@type":"Person","name":"Cezary Rogowski"},"foundingLocation":{"@type":"Place","name":"Ostrowiec Świętokrzyski, Polska"},"areaServed":[{"@type":"Country","name":"Polska"},{"@type":"Place","name":"Polonia na świecie"}],"knowsAbout":["kultura chrześcijańska","Biblia Audio","edukacja biblijna","media chrześcijańskie","radio internetowe"]},{"@type":"BreadcrumbList","@id":"https://polskieradio.cc/fundacja/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Christian Culture","item":"https://polskieradio.cc/"},{"@type":"ListItem","position":2,"name":"Fundacja Christian Culture","item":"https://polskieradio.cc/fundacja/"}]}]}</script>
-<link rel="stylesheet" href="/fundacja/assets/style.css?v=21-20261215">
-<script defer src="/fundacja/assets/site.js?v=19-20261215"></script>
+<link rel="stylesheet" href="/fundacja/assets/style.css?v=22-20261215">
+<script defer src="/fundacja/assets/site.js?v=20-20261215"></script>
 
 <style>
 .kw{padding:56px 0;background:linear-gradient(180deg,#0b0b0d,#17130f);color:#fff}
@@ -124,7 +124,7 @@
 @keyframes kwBar{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
 .float-support{animation:kwPulse 2.6s ease-in-out infinite}
 @keyframes kwPulse{0%,100%{transform:translateY(0);box-shadow:0 12px 35px #0007,0 0 0 0 #ff7a0055}50%{transform:translateY(-3px);box-shadow:0 18px 42px #0008,0 0 0 12px #ff7a0000}}
-@media(prefers-reduced-motion:reduce){.kw::before,.kw .spark,.kw h2 em,.wall i.on,.kw-ticker .track,.trust span,.fund-bar-fill::after,.float-support{animation:none!important}.kw [data-kw-reveal]{opacity:1;transform:none;transition:none}}
+/* Animacje premium zawsze włączone — także przy systemowym „ogranicz ruch” (decyzja Czarka 2026-12-15, jak #NiosęTO). */
 </style>
 
 <style id="ring-premium">
@@ -153,7 +153,7 @@
 .budget div[data-ring]{cursor:pointer;border-radius:14px;padding:8px 10px;transition:background .3s,transform .3s,box-shadow .3s;outline:none}
 .budget div[data-ring]:hover,.budget div[data-ring]:focus-visible,.budget div[data-ring].active{background:#ff7a0014;transform:translateX(5px);box-shadow:inset 3px 0 0 #ff7a00}
 .budget .pct{opacity:.62;font-weight:700;font-size:.86em}
-@media(prefers-reduced-motion:reduce){.ring-wrap::before,.ring-wrap::after,.ring-orbit{animation:none!important}.ring-wrap .seg{transition:none;stroke-dasharray:calc(var(--len) - 22) 2550}}
+/* Pierścień premium zawsze żywy — orbitująca iskierka i rysowanie segmentów także przy „ogranicz ruch”. */
 </style>
 
 <style id="mobile-stabilizacja">
@@ -208,7 +208,7 @@
   .wall{grid-template-columns:repeat(14,minmax(0,1fr))!important}
   .ring-wrap{width:min(300px,82vw)!important}
 }
-@media(max-width:780px) and (prefers-reduced-motion:no-preference){
+@media(max-width:780px){
   /* hero: unoszenie emblematu, halo, refleks i lekka aurora w przyciętym hero */
   .hero{overflow:hidden!important}
   .aurora{display:block!important;inset:0!important;filter:blur(34px)!important;opacity:.55!important}
@@ -657,7 +657,7 @@
 <a class="float-support" href="https://patronite.pl/z/fundacja-christian-culture?utm_source=polskieradio_cc&utm_medium=website&utm_campaign=fundacja_kamien_wegielny&utm_content=plywajacy_przycisk">♥ wspieramTO — 310&nbsp;/&nbsp;2&nbsp;550&nbsp;zł</a>
 <script id="kw-zycie-js">
 (function(){
-var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var reduced=false; /* animacje premium zawsze włączone (Czarek 2026-12-15) */
 var fine=matchMedia('(hover: hover) and (pointer: fine)').matches;
 var mobile=matchMedia('(max-width: 780px)').matches;
 var kw=document.querySelector('.kw'); if(!kw) return;
@@ -706,11 +706,10 @@ if(fund){var fio=new IntersectionObserver(function(en){if(en[0].isIntersecting){
 <script id="ring-premium-js">
 (function(){
 var wrap=document.getElementById('ring-wrap');if(!wrap)return;
-if(matchMedia('(max-width: 780px)').matches){wrap.classList.add('in');return;}
 var title=document.getElementById('ring-title'),amount=document.getElementById('fund-budget-goal'),sub=document.getElementById('ring-sub');
 var data=[['Fundusz założycielski','1 000 zł','39% celu kampanii'],['Notariusz i dokumentacja','800 zł','31% celu kampanii • szacunek'],['Formalności i rezerwa','750 zł','29% celu kampanii • szacunek']];
 var segs=wrap.querySelectorAll('.seg'),legend=document.querySelectorAll('#ring-legend [data-ring]');
-var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var reduced=false; /* animacje premium zawsze włączone (Czarek 2026-12-15) */
 var fine=matchMedia('(hover: hover) and (pointer: fine)').matches;
 var mobile=matchMedia('(max-width: 780px)').matches;
 function show(i){wrap.classList.add('focus');segs.forEach(function(x,j){x.classList.toggle('active',i===j)});legend.forEach(function(x,j){x.classList.toggle('active',i===j)});title.textContent=data[i][0];amount.textContent=data[i][1];sub.textContent=data[i][2];}
@@ -718,7 +717,7 @@ function reset(){wrap.classList.remove('focus');segs.forEach(function(x){x.class
 segs.forEach(function(x,i){if(fine){x.addEventListener('pointerenter',function(){show(i)});x.addEventListener('pointerleave',reset);}x.addEventListener('click',function(){show(i)});});
 legend.forEach(function(x,i){if(fine){x.addEventListener('pointerenter',function(){show(i)});x.addEventListener('pointerleave',reset);}x.addEventListener('focus',function(){show(i)});x.addEventListener('blur',reset);x.addEventListener('click',function(){show(i)});});
 var io=new IntersectionObserver(function(en){if(en[0].isIntersecting){io.disconnect();wrap.classList.add('in');
-  if(!reduced&&!mobile){var t0=null;function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1600,1),e=1-Math.pow(1-p,3);if(!wrap.classList.contains('focus'))amount.textContent=Math.round(2550*e).toLocaleString('pl-PL')+' zł';if(p<1)requestAnimationFrame(step);else if(!wrap.classList.contains('focus'))amount.textContent='2 550 zł';}requestAnimationFrame(step);}
+  if(!reduced){var t0=null;function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1600,1),e=1-Math.pow(1-p,3);if(!wrap.classList.contains('focus'))amount.textContent=Math.round(2550*e).toLocaleString('pl-PL')+' zł';if(p<1)requestAnimationFrame(step);else if(!wrap.classList.contains('focus'))amount.textContent='2 550 zł';}requestAnimationFrame(step);}
 }},{threshold:.35});io.observe(wrap);
 })();
 </script>

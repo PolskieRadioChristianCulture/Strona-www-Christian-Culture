@@ -4,7 +4,7 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const root = document.documentElement;
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const reduce = false; /* animacje premium zawsze włączone (Czarek 2026-12-15, jak #NiosęTO) */
   const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
   const mobile = matchMedia('(max-width: 780px)').matches;
 
