@@ -1,13 +1,13 @@
 {
   "standardVersion": "CCN Global SEO & AI Search 2026 v1.0",
-  "generatedAt": "2026-12-15T05:54:17.565Z",
+  "generatedAt": "2026-12-15T06:05:55.450Z",
   "zeroFakeDataPolicy": true,
   "counts": {
-    "totalValidatedUrls": 128,
-    "validUrls": 128,
+    "totalValidatedUrls": 129,
+    "validUrls": 129,
     "invalidUrls": 0,
-    "newsArticlesCount": 122,
-    "googleNews48hCount": 76,
+    "newsArticlesCount": 123,
+    "googleNews48hCount": 77,
     "akademiaUrlsCount": 107,
     "bibliaUrlsCount": 7,
     "muzykaUrlsCount": 9,
@@ -31,25 +31,25 @@
     {
       "path": "/feed.xml",
       "exists": true,
-      "sizeBytes": 29381,
+      "sizeBytes": 29786,
       "status": "OK"
     },
     {
       "path": "/news/feed.xml",
       "exists": true,
-      "sizeBytes": 37433,
+      "sizeBytes": 37465,
       "status": "OK"
     },
     {
       "path": "/sitemaps/news.xml",
       "exists": true,
-      "sizeBytes": 57648,
+      "sizeBytes": 58146,
       "status": "OK"
     },
     {
       "path": "/sitemaps/news-google.xml",
       "exists": true,
-      "sizeBytes": 59863,
+      "sizeBytes": 60631,
       "status": "OK"
     },
     {
@@ -92,9 +92,9 @@
   "indexNow": {
     "keyConfigured": true,
     "keyNote": "Skonfigurowany (cc77...8e)",
-    "totalQueued": 83,
+    "totalQueued": 84,
     "pendingCount": 0,
-    "submittedCount": 83,
+    "submittedCount": 84,
     "failedCount": 0,
     "recentItems": [
       {
@@ -291,7 +291,7 @@
         "url": "https://polskieradio.cc/edukacja/tragedia-szkola-wyszkow-przemoc-biblia",
         "section": "edukacja",
         "publishedAt": "2026-10-17T08:15:00Z",
-        "queuedAt": "2026-12-15T05:54:17.555Z",
+        "queuedAt": "2026-12-15T06:05:54.771Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -310,7 +310,7 @@
         "url": "https://polskieradio.cc/rodzina/tragedia-szkola-wyszkow-przemoc-biblia",
         "section": "rodzina",
         "publishedAt": "2026-10-17T08:15:00Z",
-        "queuedAt": "2026-12-15T05:54:17.555Z",
+        "queuedAt": "2026-12-15T06:05:54.771Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -329,7 +329,7 @@
         "url": "https://polskieradio.cc/misje/wojna-ukraina-jezus-pokoj-znaki-czasow",
         "section": "misje",
         "publishedAt": "2026-10-17T08:00:00Z",
-        "queuedAt": "2026-12-15T05:54:17.555Z",
+        "queuedAt": "2026-12-15T06:05:54.771Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -348,7 +348,7 @@
         "url": "https://polskieradio.cc/spoleczenstwo/wojna-ukraina-jezus-pokoj-znaki-czasow",
         "section": "spoleczenstwo",
         "publishedAt": "2026-10-17T08:00:00Z",
-        "queuedAt": "2026-12-15T05:54:17.555Z",
+        "queuedAt": "2026-12-15T06:05:54.771Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -367,7 +367,7 @@
         "url": "https://polskieradio.cc/akademia/dzien-17",
         "section": "akademia",
         "publishedAt": "2026-10-17T04:00:00Z",
-        "queuedAt": "2026-12-15T05:54:17.555Z",
+        "queuedAt": "2026-12-15T06:05:54.771Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -382,11 +382,7 @@
         },
         "status": "SUBMITTED"
       }
-    ],
-    "keyMasked": "cc777b...c28e",
-    "totalIndexedUrls": 626,
-    "lastSubmittedCount": 626,
-    "lastSubmittedAt": "2026-12-15T05:54:19.401Z"
+    ]
   },
   "externalWebmasterTools": {
     "googleSearchConsole": {
@@ -402,6 +398,14 @@
   },
   "alerts": [],
   "sampleValidatedPages": [
+    {
+      "file": "news/dziecko-po-rozwodzie-w-swieta-jak-nie-zmuszac-do-wybierania-strony.html",
+      "canonicalUrl": "https://polskieradio.cc/news/dziecko-po-rozwodzie-w-swieta-jak-nie-zmuszac-do-wybierania-strony",
+      "section": "news",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
     {
       "file": "news/dlaczego-przy-stole-tak-latwo-wraca-dawna-uraza.html",
       "canonicalUrl": "https://polskieradio.cc/news/dlaczego-przy-stole-tak-latwo-wraca-dawna-uraza",
@@ -593,15 +597,6 @@
       "valid": true,
       "errors": [],
       "warnings": []
-    },
-    {
-      "file": "news/okno-zycia-wola-takze-do-ciebie.html",
-      "canonicalUrl": "https://polskieradio.cc/news/okno-zycia-wola-takze-do-ciebie",
-      "section": "news",
-      "valid": true,
-      "errors": [],
-      "warnings": []
     }
-  ],
-  "lastInstantIndexingAt": "2026-12-15T05:54:19.400Z"
+  ]
 }
