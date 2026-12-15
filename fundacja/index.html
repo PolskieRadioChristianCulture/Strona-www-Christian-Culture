@@ -63,6 +63,47 @@
 .float-support{position:fixed;left:14px;right:14px;bottom:14px;z-index:99;background:#ff6a00;color:#fff;text-align:center;font-weight:900;font-size:18px;padding:16px;border-radius:999px;text-decoration:none;box-shadow:0 12px 35px #0007}
 @media(min-width:900px){.float-support{left:auto;right:24px;width:280px}}
 </style>
+
+<style id="kw-zycie">
+.kw{position:relative;overflow:hidden;isolation:isolate}
+.kw::before{content:"";position:absolute;inset:-40%;z-index:-2;background:radial-gradient(40% 32% at 22% 30%,#ff7a0040,transparent 70%),radial-gradient(36% 30% at 82% 18%,#ffb34733,transparent 70%),radial-gradient(45% 36% at 60% 92%,#ff5a0026,transparent 70%);animation:kwAurora 14s ease-in-out infinite alternate}
+.kw::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;z-index:-1;pointer-events:none;background:radial-gradient(circle,#ff8a0030,transparent 65%);transform:translate(-50%,-50%);left:var(--mx,72%);top:var(--my,24%);transition:left .5s ease-out,top .5s ease-out}
+@keyframes kwAurora{from{transform:translate(-3%,-2%) rotate(0deg) scale(1)}to{transform:translate(3%,3%) rotate(4deg) scale(1.08)}}
+.kw .spark{position:absolute;bottom:-12px;border-radius:50%;background:radial-gradient(circle,#fff3d6,#ff8a00 60%,transparent 72%);opacity:0;pointer-events:none;animation:kwRise linear infinite;z-index:0}
+@keyframes kwRise{0%{transform:translateY(0) translateX(0) scale(.7);opacity:0}12%{opacity:.95}70%{opacity:.55}100%{transform:translateY(-560px) translateX(34px) scale(1.15);opacity:0}}
+.kw .wrap{position:relative;z-index:1}
+.kw h2 em{background:linear-gradient(100deg,#ff7a00,#ffc46b,#ff7a00);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:kwShine 4.5s linear infinite}
+@keyframes kwShine{to{background-position:200% 0}}
+.wall i{transition:background .45s,box-shadow .45s,transform .45s;transform-origin:bottom}
+.wall i.on{animation:kwBrickGlow 3.2s ease-in-out infinite}
+.wall i.lit{background:linear-gradient(90deg,#ffd08a,#ff7a00);box-shadow:0 0 16px #ff8a00cc;transform:scaleY(1.35)}
+.wall i.next{background:linear-gradient(90deg,#ffe1ae,#ff9a2e);box-shadow:0 0 12px #ff8a0099}
+@keyframes kwBrickGlow{0%,100%{box-shadow:0 0 8px #ff7a0066}50%{box-shadow:0 0 18px #ff8a00bb}}
+.kw-ticker{overflow:hidden;border-block:1px solid #ffffff26;margin:22px 0;padding:10px 0;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.kw-ticker .track{display:flex;gap:38px;width:max-content;white-space:nowrap;font-weight:800;letter-spacing:.04em;animation:kwTicker 26s linear infinite}
+.kw-ticker:hover .track{animation-play-state:paused}
+.kw-ticker b{color:#ff9a2e}
+@keyframes kwTicker{to{transform:translateX(-50%)}}
+.trust span{animation:kwFloat 5s ease-in-out infinite}
+.trust span:nth-child(2n){animation-delay:-1.6s}.trust span:nth-child(3n){animation-delay:-3.1s}
+@keyframes kwFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.brick{position:relative;overflow:hidden;transform-style:preserve-3d;transition:transform .35s ease,box-shadow .35s ease;will-change:transform}
+.brick::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 32%,#ffffff55 48%,transparent 62%);transform:translateX(-120%);pointer-events:none}
+.brick:hover{box-shadow:0 26px 70px #ff7a0040}
+.brick:hover::after{transform:translateX(120%);transition:transform .9s ease}
+.brick a{position:relative;transition:transform .25s,filter .25s}
+.brick a:hover{transform:translateY(-2px) scale(1.02);filter:brightness(1.08)}
+.steps div,.faq details{transition:transform .3s,border-color .3s,background .3s}
+.steps div:hover,.faq details:hover{transform:translateY(-4px);border-color:#ff8a0088;background:#ffffff18}
+.kw [data-kw-reveal]{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.kw [data-kw-reveal].in{opacity:1;transform:none}
+.fund-bar-fill{position:relative;overflow:hidden;transition:width 1.8s cubic-bezier(.2,.8,.2,1)}
+.fund-bar-fill::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent,#ffffff88,transparent);animation:kwBar 2.2s linear infinite}
+@keyframes kwBar{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.float-support{animation:kwPulse 2.6s ease-in-out infinite}
+@keyframes kwPulse{0%,100%{transform:translateY(0);box-shadow:0 12px 35px #0007,0 0 0 0 #ff7a0055}50%{transform:translateY(-3px);box-shadow:0 18px 42px #0008,0 0 0 12px #ff7a0000}}
+@media(prefers-reduced-motion:reduce){.kw::before,.kw .spark,.kw h2 em,.wall i.on,.kw-ticker .track,.trust span,.fund-bar-fill::after,.float-support{animation:none!important}.kw [data-kw-reveal]{opacity:1;transform:none;transition:none}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Przejdź do treści</a>
@@ -170,6 +211,7 @@
 <p class="lead2">Fundator: Cezary Rogowski. Dlaczego teraz? Do 31 grudnia 2026 r. chcemy domknąć 2 550 zł na fundusz założycielski, notariusza i formalności. Ewangelia nie jest na sprzedaż — treści biblijne pozostają bezpłatne, wsparcie finansuje infrastrukturę i działalność misyjną.</p>
 <div class="wall" aria-label="Fundament: 12 procent cegiełek już świeci"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <div class="trust"><span>🌍 37 krajów</span><span>📻 Radio 24/7</span><span>📖 Treści bezpłatne</span><span>♥ Patronite 0% prowizji</span><span>🔎 Publiczne rozliczenie</span><span>🗓️ Aktualizacja: 15.12.2026</span></div>
+<div class="kw-ticker" aria-hidden="true"><div class="track"><span>📻 Radio <b>24/7</b></span><span>🌍 <b>37 krajów</b></span><span>📖 Biblia Audio</span><span>✦ Cytat Dnia — <b>366 myśli</b></span><span>🧱 <b>112 cegiełek</b> domyka fundament</span><span>♥ wspieramTO</span><span>🕊️ #NiosęTO — Słowo okrąża Ziemię</span><span>📻 Radio <b>24/7</b></span><span>🌍 <b>37 krajów</b></span><span>📖 Biblia Audio</span><span>✦ Cytat Dnia — <b>366 myśli</b></span><span>🧱 <b>112 cegiełek</b> domyka fundament</span><span>♥ wspieramTO</span><span>🕊️ #NiosęTO — Słowo okrąża Ziemię</span></div></div>
 <div class="bricks">
 <article class="brick"><strong>20 zł</strong><h3>Cegiełka światła</h3><p>112 takich cegiełek domyka zbiórkę.</p><a href="https://patronite.pl/z/fundacja-christian-culture?utm_source=polskieradio_cc&utm_medium=website&utm_campaign=fundacja_kamien_wegielny&utm_content=cegielka_20">wspieramTO 20 zł</a></article>
 <article class="brick"><strong>50 zł</strong><h3>Kamień fundamentu</h3><p>45 takich cegiełek domyka zbiórkę.</p><a href="https://patronite.pl/z/fundacja-christian-culture?utm_source=polskieradio_cc&utm_medium=website&utm_campaign=fundacja_kamien_wegielny&utm_content=cegielka_50">wspieramTO 50 zł</a></article>
@@ -450,5 +492,51 @@
     </div>
   </div>
 </footer>
-<a class="float-support" href="https://patronite.pl/z/fundacja-christian-culture?utm_source=polskieradio_cc&utm_medium=website&utm_campaign=fundacja_kamien_wegielny&utm_content=plywajacy_przycisk">♥ wspieramTO — 310 / 2 550 zł</a></body>
+<a class="float-support" href="https://patronite.pl/z/fundacja-christian-culture?utm_source=polskieradio_cc&utm_medium=website&utm_campaign=fundacja_kamien_wegielny&utm_content=plywajacy_przycisk">♥ wspieramTO — 310 / 2 550 zł</a>
+<script id="kw-zycie-js">
+(function(){
+var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var kw=document.querySelector('.kw'); if(!kw) return;
+// iskry światła
+if(!reduced){for(var i=0;i<26;i++){var sp=document.createElement('span');sp.className='spark';var sz=4+Math.random()*7;sp.style.width=sp.style.height=sz+'px';sp.style.left=(Math.random()*98)+'%';sp.style.animationDuration=(6+Math.random()*8)+'s';sp.style.animationDelay=(-Math.random()*12)+'s';kw.appendChild(sp);}}
+// poświata za kursorem / dotykiem
+kw.addEventListener('pointermove',function(e){var r=kw.getBoundingClientRect();kw.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');kw.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');},{passive:true});
+// odsłanianie sekcji
+var els=kw.querySelectorAll('h2,.lead2,.wall,.trust,.kw-ticker,.brick,.steps div,.faq details');
+els.forEach(function(el,i){el.setAttribute('data-kw-reveal','');el.style.transitionDelay=(Math.min(i,8)*70)+'ms';});
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.18});
+els.forEach(function(el){io.observe(el);});
+// żywa ściana: zapalanie po kolei + wędrująca fala światła
+var bricks=[].slice.call(kw.querySelectorAll('.wall i'));
+var on=bricks.filter(function(b){return b.classList.contains('on');});
+if(!reduced&&bricks.length){
+  var wall=kw.querySelector('.wall');
+  var wio=new IntersectionObserver(function(en){if(en[0].isIntersecting){wio.disconnect();
+    on.forEach(function(b,i){b.style.opacity='.25';setTimeout(function(){b.style.opacity='1';b.classList.add('lit');setTimeout(function(){b.classList.remove('lit');},650);},i*110);});
+    var idx=0;setInterval(function(){bricks.forEach(function(b){b.classList.remove('lit');});for(var k=0;k<4;k++){var b=bricks[(idx+k)%bricks.length];if(b)b.classList.add('lit');}idx=(idx+1)%bricks.length;},260);
+  }},{threshold:.35});
+  wio.observe(wall);
+}
+// cegiełka w drodze: najazd na kartę zapala kolejne cegiełki fundamentu
+var counts=[1,3,6];
+kw.querySelectorAll('.brick').forEach(function(card,ci){
+  function prev(onOff){var start=on.length;for(var k=0;k<counts[ci];k++){var b=bricks[start+k];if(b)b.classList.toggle('next',onOff);}}
+  card.addEventListener('pointerenter',function(){prev(true);});
+  card.addEventListener('pointerleave',function(){prev(false);card.style.transform='';});
+  // tilt 3D karty
+  if(!reduced)card.addEventListener('pointermove',function(e){var r=card.getBoundingClientRect();var x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform='perspective(800px) rotateY('+(x*10)+'deg) rotateX('+(-y*10)+'deg) translateY(-6px)';});
+});
+// liczniki: odliczanie w górę + pasek postępu
+function countUp(el,to,fmt){if(!el)return;if(reduced){el.textContent=fmt(to);return;}var t0=null;function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1700,1);var e=1-Math.pow(1-p,3);el.textContent=fmt(Math.round(to*e));if(p<1)requestAnimationFrame(step);}requestAnimationFrame(step);}
+var pl=function(n){return n.toLocaleString('pl-PL');};
+var fund=document.querySelector('.live-fundraise');
+if(fund){var fio=new IntersectionObserver(function(en){if(en[0].isIntersecting){fio.disconnect();
+  countUp(document.getElementById('fund-raised'),310,function(n){return pl(n)+' zł';});
+  countUp(document.getElementById('fund-remaining'),2240,function(n){return pl(n)+' zł';});
+  countUp(document.getElementById('fund-pct'),12,function(n){return n+'%';});
+  var fill=document.getElementById('fund-bar-fill');if(fill){fill.style.width='0%';requestAnimationFrame(function(){requestAnimationFrame(function(){fill.style.width='12.2%';});});}
+}},{threshold:.3});fio.observe(fund);}
+})();
+</script>
+</body>
 </html>
