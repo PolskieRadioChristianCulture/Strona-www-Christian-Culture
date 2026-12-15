@@ -406,7 +406,7 @@
           <span>z <span id="fund-goal">2 550 zł</span></span>
         </div>
         <div class="fund-bar" id="fund-bar" role="progressbar" aria-valuemin="0" aria-valuemax="2550" aria-valuenow="310" aria-label="Postęp zbiórki założycielskiej Fundacji Christian Culture">
-          <span class="fund-bar-fill" id="fund-bar-fill" style="width:9.4%"></span>
+          <span class="fund-bar-fill" id="fund-bar-fill" style="width:12.2%"></span>
         </div>
         <div class="fund-stats">
           <span>Wpłaty: <b id="fund-donations">6</b></span>
@@ -690,15 +690,14 @@ kw.querySelectorAll('.brick').forEach(function(card,ci){
   // tilt 3D karty — tylko mysz, dotyk podczas przewijania nie rusza karty
   if(!reduced&&fine)card.addEventListener('pointermove',function(e){var r=card.getBoundingClientRect();var x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform='perspective(800px) rotateY('+(x*10)+'deg) rotateX('+(-y*10)+'deg) translateY(-6px)';});
 });
-// liczniki: odliczanie w górę + pasek postępu
-function countUp(el,to,fmt){if(!el)return;if(reduced){el.textContent=fmt(to);return;}var t0=null;function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1700,1);var e=1-Math.pow(1-p,3);el.textContent=fmt(Math.round(to*e));if(p<1)requestAnimationFrame(step);}requestAnimationFrame(step);}
-var pl=function(n){return n.toLocaleString('pl-PL');};
+// pasek postępu: animujemy tylko pasek, nigdy liczb (liczby ustawia wyłącznie
+// site.js z jednego zestawu danych zbiórki; animacja od zera pokazywała „0 zł”).
 var fund=document.querySelector('.live-fundraise');
 if(fund){var fio=new IntersectionObserver(function(en){if(en[0].isIntersecting){fio.disconnect();
-  countUp(document.getElementById('fund-raised'),310,function(n){return pl(n)+' zł';});
-  countUp(document.getElementById('fund-remaining'),2240,function(n){return pl(n)+' zł';});
-  countUp(document.getElementById('fund-pct'),12,function(n){return n+'%';});
-  var fill=document.getElementById('fund-bar-fill');if(fill){fill.style.width='0%';requestAnimationFrame(function(){requestAnimationFrame(function(){fill.style.width='12.2%';});});}
+  var bar=document.getElementById('fund-bar'),fill=document.getElementById('fund-bar-fill');
+  if(bar&&fill){var now=parseFloat(bar.getAttribute('aria-valuenow')),max=parseFloat(bar.getAttribute('aria-valuemax'));
+    if(isFinite(now)&&isFinite(max)&&max>0){var pct=Math.min(100,Math.max(0,now/max*100));
+      fill.style.width='0%';requestAnimationFrame(function(){requestAnimationFrame(function(){fill.style.width=(Math.round(pct*10)/10)+'%';});});}}
 }},{threshold:.3});fio.observe(fund);}
 })();
 </script>

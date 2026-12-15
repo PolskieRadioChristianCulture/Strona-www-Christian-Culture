@@ -201,8 +201,16 @@
   let lastLiveFetchAt = 0;
   let hasAppliedLive = false;
 
-  function applyFundraiseData(data, isLive) {
-    if (!data || typeof data.raisedPln !== 'number' || typeof data.goalPln !== 'number') return;
+  let lastLiveData = null;
+
+  function isValidFundraiseData(data) {
+    return !!data && Number.isFinite(data.raisedPln) && Number.isFinite(data.goalPln)
+      && data.raisedPln >= 0 && data.goalPln > 0;
+  }
+
+  function applyFundraiseData(data, mode) {
+    // mode: 'live' | 'cache' | 'fallback' — dane zastępcze nigdy nie są oznaczane jako LIVE.
+    if (!isValidFundraiseData(data)) return false;
     const raisedEl = $('#fund-raised');
     const goalEl = $('#fund-goal');
     const budgetGoalEl = $('#fund-budget-goal');
@@ -215,8 +223,10 @@
     const bricksEl = $('#fund-bricks');
     const metaEl = $('#fund-meta');
 
-    const pctRaw = data.goalPln > 0 ? Math.min(100, (data.raisedPln / data.goalPln) * 100) : 0;
-    const pctDisplay = typeof data.percentDisplay === 'number' ? data.percentDisplay : Math.round(pctRaw);
+    // Jeden zestaw danych: procent, brakująca kwota i pasek wynikają wyłącznie
+    // z raisedPln/goalPln, więc karta nie może pokazać niespójnych liczb.
+    const pctRaw = Math.min(100, (data.raisedPln / data.goalPln) * 100);
+    const pctDisplay = Math.round(pctRaw);
     const barWidth = data.raisedPln > 0 ? Math.max(2, Math.round(pctRaw * 10) / 10) : 0;
 
     if (raisedEl) raisedEl.textContent = fmt(data.raisedPln);
@@ -243,7 +253,7 @@
         daysEl.textContent = String(data.daysLeftText);
       }
     }
-    const rem = typeof data.remainingPln === 'number' ? data.remainingPln : Math.max(0, data.goalPln - data.raisedPln);
+    const rem = Math.max(0, data.goalPln - data.raisedPln);
     if (remEl) {
       remEl.textContent = fmt(rem);
     }
@@ -252,14 +262,39 @@
     }
     if (metaEl) {
       const ts = data.fetchedAt || data.verifiedAt;
-      if (isLive && ts) {
-        const d = new Date(ts);
-        const hms = Number.isNaN(d.getTime()) ? '' : d.toLocaleTimeString('pl-PL', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+      const d = ts ? new Date(ts) : null;
+      const when = d && !Number.isNaN(d.getTime())
+        ? d.toLocaleString('pl-PL', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }) : '';
+      if (mode === 'live') {
+        const hms = d && !Number.isNaN(d.getTime()) ? d.toLocaleTimeString('pl-PL', { hour: '2-digit', minute: '2-digit', second: '2-digit' }) : '';
         metaEl.textContent = 'Stan LIVE z Patronite (' + (hms ? 'odświeżono o ' + hms + ', ' : '') + 'auto-odświeżanie co 60 s). Wszystkie wpłaty są jawne na stronie zbiórki.';
+      } else if (mode === 'cache') {
+        metaEl.textContent = 'Ostatni poprawny odczyt z Patronite' + (when ? ' zapisany ' + when : '') + '. Sprawdź aktualny stan na Patronite.';
       } else {
-        metaEl.textContent = 'Ostatni zweryfikowany stan z Patronite. Aktualne wpłaty zobaczysz też bezpośrednio na stronie zbiórki.';
+        metaEl.textContent = 'Ostatni zweryfikowany stan z Patronite' + (when ? ' z ' + when : '') + '. Sprawdź aktualny stan na Patronite.';
       }
     }
+    return true;
+  }
+
+  function readFundraiseCache() {
+    try {
+      const raw = (typeof localStorage !== 'undefined' && localStorage.getItem(LIVE_CACHE_KEY))
+        || (typeof sessionStorage !== 'undefined' && sessionStorage.getItem(LIVE_CACHE_KEY));
+      if (!raw) return null;
+      const parsed = JSON.parse(raw);
+      if (parsed && isValidFundraiseData(parsed.data)) {
+        if (!parsed.data.fetchedAt && parsed.ts) parsed.data.fetchedAt = new Date(parsed.ts).toISOString();
+        return parsed.data;
+      }
+    } catch (e) {}
+    return null;
+  }
+
+  function saveFundraiseCache(data) {
+    const payload = JSON.stringify({ ts: Date.now(), data });
+    try { if (typeof localStorage !== 'undefined') localStorage.setItem(LIVE_CACHE_KEY, payload); } catch (e) {}
+    try { if (typeof sessionStorage !== 'undefined') sessionStorage.setItem(LIVE_CACHE_KEY, payload); } catch (e) {}
   }
 
   async function loadLiveFundraise() {
@@ -269,14 +304,11 @@
       const res = await fetch(WORKER_URL, { cache: 'no-store' });
       if (res.ok) {
         const data = await res.json();
-        if (data && data.ok) {
+        if (data && data.ok && isValidFundraiseData(data)) {
           hasAppliedLive = true;
-          applyFundraiseData(data, true);
-          try {
-            if (typeof sessionStorage !== 'undefined' && sessionStorage) {
-              sessionStorage.setItem(LIVE_CACHE_KEY, JSON.stringify({ ts: Date.now(), data }));
-            }
-          } catch (e) {}
+          lastLiveData = data;
+          applyFundraiseData(data, 'live');
+          saveFundraiseCache(data);
           try {
             if (typeof CustomEvent === 'function' && typeof window !== 'undefined' && typeof window.dispatchEvent === 'function') {
               window.dispatchEvent(new CustomEvent('cc-fundacja-live-data', { detail: data }));
@@ -286,14 +318,30 @@
         }
       }
     } catch (e) {}
-    if (!hasAppliedLive) {
-      try {
-        const res = await fetch(FALLBACK_URL, { cache: 'no-cache' });
-        if (res.ok) {
-          const data = await res.json();
-          applyFundraiseData(data, false);
-        }
-      } catch (e) {}
+    // Źródło chwilowo niedostępne: ostatni poprawny odczyt z datą zapisu,
+    // nigdy zera i nigdy oznaczenie LIVE dla danych zastępczych.
+    if (hasAppliedLive && lastLiveData) {
+      applyFundraiseData(lastLiveData, 'cache');
+      return false;
+    }
+    const cached = readFundraiseCache();
+    let fallback = null;
+    try {
+      const res = await fetch(FALLBACK_URL, { cache: 'no-cache' });
+      if (res.ok) {
+        const data = await res.json();
+        if (isValidFundraiseData(data)) fallback = data;
+      }
+    } catch (e) {}
+    const cachedAt = cached ? Date.parse(cached.fetchedAt || cached.verifiedAt || '') : NaN;
+    const fallbackAt = fallback ? Date.parse(fallback.verifiedAt || fallback.fetchedAt || '') : NaN;
+    if (cached && (Number.isNaN(fallbackAt) || (!Number.isNaN(cachedAt) && cachedAt >= fallbackAt))) {
+      applyFundraiseData(cached, 'cache');
+    } else if (fallback) {
+      applyFundraiseData(fallback, 'fallback');
+    } else {
+      const metaEl = $('#fund-meta');
+      if (metaEl) metaEl.textContent = 'Sprawdź aktualny stan na Patronite.';
     }
     return false;
   }
