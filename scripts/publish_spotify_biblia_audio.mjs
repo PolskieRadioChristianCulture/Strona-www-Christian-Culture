@@ -249,7 +249,9 @@ export function buildV7EpisodesInventory() {
     '21_1-36': 'Prawa Przymierza: Służba, Świętość Życia, Sprawiedliwość i Odpowiedzialność',
     '22_1-31': 'Prawa Uczciwości, Restytucji i Bożej Troski o Bezbronnych oraz Świętość Ludu',
     '23_1-33': 'Sprawiedliwość w Sądzie, Miłosierdzie wobec Wroga, Święta PANA i Anioł Przymierza',
-    '24_1-18': 'Przymierze Krwi pod Górą Synaj, Wizja Boga Izraela i Chwała w Ogniu'
+    '24_1-18': 'Przymierze Krwi pod Górą Synaj, Wizja Boga Izraela i Chwała w Ogniu',
+    '25_1-40': 'Dary na Przybytek, Arka Przymierza, Stół Chlebów Pokładnych i Złoty Świecznik',
+    '26_1-37': 'Konstrukcja Przybytku: Zasłony z Cherubinami, Deski z Akacji i Zasłona Miejsca Najświętszego'
   };
 
   const items = [];
