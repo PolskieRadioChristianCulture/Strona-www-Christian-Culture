@@ -496,3 +496,36 @@ footer{border-top:1px solid var(--line);background:var(--bg2)}
 .fund-countdown-end{margin:14px 0 4px;text-align:center;font-family:var(--serif);font-size:clamp(1.6rem,4vw,2.4rem);font-weight:700;color:#ff8c33}
 @media(max-width:600px){.fund-countdown{padding:14px 10px}.fund-countdown-grid{gap:7px}.cd-cell{padding:10px 2px 8px;border-radius:11px}.cd-lab{font-size:.62rem;letter-spacing:.14em}}
 @media(prefers-reduced-motion:reduce){.fund-countdown-title .dot,.cd-num.tick{animation:none}}
+
+/* ===== Stabilizacja mobilna 2026-12-15 =====
+   Telefon: bez żyroskopowego ruchu, ciężkich blurów i tiltu; komputer bez zmian. */
+@media(max-width:780px){
+  html,body{overflow-x:clip}
+  .spot{display:none!important}
+  .rays{display:none}
+  .aurora{filter:blur(34px);opacity:.65}
+  .aurora i{animation:none}
+  .emblem-halo{animation:none}
+  .emblem-img{animation:none;filter:drop-shadow(0 12px 20px rgba(16,38,63,.14))}
+  .emblem-sheen{display:none}
+  .emblem-tilt{animation:emblemFade .8s ease both;transform:none}
+  h2 em,.shine{animation:none}
+  .site-header.scrolled{background:rgba(255,255,255,.96);backdrop-filter:none;-webkit-backdrop-filter:none}
+  [data-theme="dark"] .site-header.scrolled{background:rgba(10,22,40,.96)}
+  .pill,.ghost{backdrop-filter:none;-webkit-backdrop-filter:none}
+  #navlinks{backdrop-filter:none;-webkit-backdrop-filter:none;background:#fff}
+  [data-theme="dark"] #navlinks{background:#0d1d33}
+  .glass,[data-theme="dark"] .glass{backdrop-filter:none;-webkit-backdrop-filter:none}
+  .js [data-reveal]{transform:translate3d(0,14px,0);filter:none;transition:opacity .55s var(--ease) var(--d,0s),transform .55s var(--ease) var(--d,0s)}
+  .tilt{transform:none!important;transition:none}
+  .tilt::before{display:none}
+  .js .marquee{animation-duration:64s}
+  .marquee{max-width:100%}
+  .btn{transform:none}
+  .brand:hover img{transform:none}
+  .cd-num.tick{animation:none}
+  .fund-countdown-title .dot,.dot,.timeline .current::before{animation:none}
+}
+@media(hover:none) and (pointer:coarse){
+  .tilt{transform:none!important}
+}

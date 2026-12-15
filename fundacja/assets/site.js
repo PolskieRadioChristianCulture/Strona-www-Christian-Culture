@@ -174,7 +174,7 @@
 
   /* ---------- emblemat: pochylenie za wskaźnikiem / żyroskopem ---------- */
   const hero = $(".hero"), tiltEl = $(".emblem-tilt");
-  if (hero && tiltEl && !reduce) {
+  if (hero && tiltEl && !reduce && fine) {
     let tx = 0, ty = 0, cx = 0, cy = 0, raf = 0;
     const loop = () => {
       cx += (tx - cx) * .08; cy += (ty - cy) * .08;
@@ -188,18 +188,15 @@
       tx = (e.clientX - r.left) / r.width * 2 - 1; ty = (e.clientY - r.top) / r.height * 2 - 1; kick();
     }, { passive: true });
     hero.addEventListener("pointerleave", () => { tx = ty = 0; kick(); });
-    addEventListener("deviceorientation", e => {
-      if (e.gamma == null) return;
-      tx = Math.max(-1, Math.min(1, e.gamma / 35)); ty = Math.max(-1, Math.min(1, (e.beta - 45) / 35)); kick();
-    }, { passive: true });
+    /* zyroskop usuniety 2026-12-15: na telefonie emblemat ruszal sie przy kazdym ruchu reki */
   }
 
   /* ---------- licznik LIVE zbiórki Patronite + kopiowanie wpisu ---------- */
   const WORKER_URL = 'https://cc-fundacja-zbiorka.nazirczarkes.workers.dev/api/zbiorka';
   const FALLBACK_URL = '/fundacja/data/zbiorka.json';
   const LIVE_CACHE_KEY = 'cc_fundacja_live_cache_v1';
-  const LIVE_REFRESH_INTERVAL_MS = 30000;
-  const LIVE_EVENT_MIN_GAP_MS = 10000;
+  const LIVE_REFRESH_INTERVAL_MS = 60000;
+  const LIVE_EVENT_MIN_GAP_MS = 30000;
   let lastLiveFetchAt = 0;
   let hasAppliedLive = false;
 
@@ -257,7 +254,7 @@
       if (isLive && ts) {
         const d = new Date(ts);
         const hms = Number.isNaN(d.getTime()) ? '' : d.toLocaleTimeString('pl-PL', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
-        metaEl.textContent = 'Stan LIVE z Patronite (' + (hms ? 'odświeżono o ' + hms + ', ' : '') + 'auto-odświeżanie co 30 s). Wszystkie wpłaty są jawne na stronie zbiórki.';
+        metaEl.textContent = 'Stan LIVE z Patronite (' + (hms ? 'odświeżono o ' + hms + ', ' : '') + 'auto-odświeżanie co 60 s). Wszystkie wpłaty są jawne na stronie zbiórki.';
       } else {
         metaEl.textContent = 'Ostatni zweryfikowany stan z Patronite. Aktualne wpłaty zobaczysz też bezpośrednio na stronie zbiórki.';
       }
@@ -340,8 +337,7 @@
       if (s !== lastSec) {
         lastSec = s;
         secEl.classList.remove('tick');
-        void secEl.offsetWidth;
-        secEl.classList.add('tick');
+        requestAnimationFrame(() => secEl.classList.add('tick'));
       }
       if (m !== lastSrMinute && srEl) {
         lastSrMinute = m;

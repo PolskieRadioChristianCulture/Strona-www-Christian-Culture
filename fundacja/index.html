@@ -39,8 +39,8 @@
 <link rel="preload" href="/fundacja/assets/emblem-hd.webp" as="image" type="image/webp">
 <script>(function(){var d=document.documentElement,t='light';d.classList.add('js');try{var s=localStorage.getItem('cc-theme');if(s)t=s;else if(matchMedia('(prefers-color-scheme: dark)').matches)t='dark'}catch(e){}d.setAttribute('data-theme',t==='dark'?'dark':'light')})()</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://polskieradio.cc/fundacja/#webpage","url":"https://polskieradio.cc/fundacja/","name":"Fundacja Christian Culture – Kultura • Wiara • Edukacja","description":"Inicjatywa utworzenia Fundacji Christian Culture: misja, projekty, zbiórka założycielska i projekt statutu. Wiara, kultura, edukacja i technologia w służbie ludziom.","inLanguage":"pl-PL","datePublished":"2026-11-29","dateModified":"2026-12-15","isPartOf":{"@type":"WebSite","@id":"https://polskieradio.cc/#website","url":"https://polskieradio.cc/","name":"Christian Culture"},"about":{"@id":"https://polskieradio.cc/fundacja/#organization"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://polskieradio.cc/fundacja/assets/og.jpg","width":1200,"height":630},"breadcrumb":{"@id":"https://polskieradio.cc/fundacja/#breadcrumb"}},{"@type":"Organization","@id":"https://polskieradio.cc/fundacja/#organization","name":"Fundacja Christian Culture","alternateName":"Fundacja CC","url":"https://polskieradio.cc/fundacja/","logo":{"@type":"ImageObject","url":"https://polskieradio.cc/fundacja/assets/logo.webp","width":1200,"height":1200},"image":"https://polskieradio.cc/fundacja/assets/og.jpg","slogan":"Kultura • Wiara • Edukacja","description":"Inicjatywa utworzenia fundacji o charakterze chrześcijańskim i ponadwyznaniowym (w trakcie tworzenia, przed rejestracją w KRS). Cele: kultura chrześcijańska, edukacja, media, wsparcie rodziny i Polonii.","founder":{"@type":"Person","name":"Cezary Rogowski"},"foundingLocation":{"@type":"Place","name":"Ostrowiec Świętokrzyski, Polska"},"areaServed":[{"@type":"Country","name":"Polska"},{"@type":"Place","name":"Polonia na świecie"}],"knowsAbout":["kultura chrześcijańska","Biblia Audio","edukacja biblijna","media chrześcijańskie","radio internetowe"]},{"@type":"BreadcrumbList","@id":"https://polskieradio.cc/fundacja/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Christian Culture","item":"https://polskieradio.cc/"},{"@type":"ListItem","position":2,"name":"Fundacja Christian Culture","item":"https://polskieradio.cc/fundacja/"}]}]}</script>
-<link rel="stylesheet" href="/fundacja/assets/style.css?v=17">
-<script defer src="/fundacja/assets/site.js?v=15"></script>
+<link rel="stylesheet" href="/fundacja/assets/style.css?v=18">
+<script defer src="/fundacja/assets/site.js?v=16"></script>
 
 <style>
 .kw{padding:56px 0;background:linear-gradient(180deg,#0b0b0d,#17130f);color:#fff}
@@ -132,6 +132,49 @@
 .budget div[data-ring]:hover,.budget div[data-ring]:focus-visible,.budget div[data-ring].active{background:#ff7a0014;transform:translateX(5px);box-shadow:inset 3px 0 0 #ff7a00}
 .budget .pct{opacity:.62;font-weight:700;font-size:.86em}
 @media(prefers-reduced-motion:reduce){.ring-wrap::before,.ring-wrap::after,.ring-orbit{animation:none!important}.ring-wrap .seg{transition:none;stroke-dasharray:calc(var(--len) - 22) 2550}}
+</style>
+
+<style id="mobile-stabilizacja">
+/* Stabilizacja mobilna 2026-12-15: życie premium zostaje, ale telefon nie walczy z animacjami.
+   Na komputerze (mysz) nic się nie zmienia. */
+#fund-raised,#fund-remaining,#fund-pct,.ring-label .amount,.cd-num{font-variant-numeric:tabular-nums}
+@media(max-width:780px){
+  html,body{overflow-x:clip}
+  body{padding-bottom:calc(94px + env(safe-area-inset-bottom));touch-action:pan-y pinch-zoom}
+  /* pływający przycisk: nieruchomy, nad bezpieczną strefą, nie zasłania stopki */
+  .float-support{left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));padding:15px 12px;font-size:17px;animation:none;transform:none}
+  /* Kamień węgielny: bez ogromnej warstwy -40%, poświaty za palcem i 26 iskier */
+  .kw::before{inset:0;animation:none}
+  .kw::after{display:none}
+  .kw .spark{display:none}
+  .kw h2 em{animation:none}
+  .trust span{animation:none}
+  .wall{grid-template-columns:repeat(14,1fr);gap:4px}
+  .wall i{height:12px}
+  .wall i.on{animation:none}
+  .wall i.lit{transform:none}
+  .kw-ticker .track{animation-duration:40s}
+  .brick{will-change:auto;transform:none!important;transition:box-shadow .3s}
+  .brick::after{display:none}
+  .brick a:hover{transform:none;filter:none}
+  .steps div:hover,.faq details:hover{transform:none}
+  .kw [data-kw-reveal]{transform:translateY(12px);transition:opacity .45s ease,transform .45s ease}
+  .fund-bar-fill::after{animation:none}
+  /* pierścień: mniejszy margines bezpieczeństwa, bez cieni i obrotu halo */
+  .ring-wrap{width:min(320px,82vw)}
+  .ring-wrap::before{animation:none}
+  .ring-wrap::after{inset:0;animation:none}
+  .ring-wrap .ring{filter:none}
+  .ring-wrap.focus .seg.active{filter:none}
+  .ring-wrap.focus .ring-label .amount{transform:none}
+  .ring-orbit{animation-duration:18s}
+  .ring-orbit i{box-shadow:0 0 10px #ff8a0099}
+  .budget div[data-ring]:hover,.budget div[data-ring].active{transform:none}
+}
+@media(hover:none) and (pointer:coarse){
+  .brick:hover{box-shadow:0 18px 50px #0008}
+  .track a:hover{transform:none}
+}
 </style>
 </head>
 <body>
@@ -531,11 +574,13 @@
 <script id="kw-zycie-js">
 (function(){
 var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var fine=matchMedia('(hover: hover) and (pointer: fine)').matches;
+var mobile=matchMedia('(max-width: 780px)').matches;
 var kw=document.querySelector('.kw'); if(!kw) return;
 // iskry światła
-if(!reduced){for(var i=0;i<26;i++){var sp=document.createElement('span');sp.className='spark';var sz=4+Math.random()*7;sp.style.width=sp.style.height=sz+'px';sp.style.left=(Math.random()*98)+'%';sp.style.animationDuration=(6+Math.random()*8)+'s';sp.style.animationDelay=(-Math.random()*12)+'s';kw.appendChild(sp);}}
+if(!reduced&&!mobile){for(var i=0;i<26;i++){var sp=document.createElement('span');sp.className='spark';var sz=4+Math.random()*7;sp.style.width=sp.style.height=sz+'px';sp.style.left=(Math.random()*98)+'%';sp.style.animationDuration=(6+Math.random()*8)+'s';sp.style.animationDelay=(-Math.random()*12)+'s';kw.appendChild(sp);}}
 // poświata za kursorem / dotykiem
-kw.addEventListener('pointermove',function(e){var r=kw.getBoundingClientRect();kw.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');kw.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');},{passive:true});
+if(fine)kw.addEventListener('pointermove',function(e){var r=kw.getBoundingClientRect();kw.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');kw.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');},{passive:true});
 // odsłanianie sekcji
 var els=kw.querySelectorAll('h2,.lead2,.wall,.trust,.kw-ticker,.brick,.steps div,.faq details');
 els.forEach(function(el,i){el.setAttribute('data-kw-reveal','');el.style.transitionDelay=(Math.min(i,8)*70)+'ms';});
@@ -548,7 +593,7 @@ if(!reduced&&bricks.length){
   var wall=kw.querySelector('.wall');
   var wio=new IntersectionObserver(function(en){if(en[0].isIntersecting){wio.disconnect();
     on.forEach(function(b,i){b.style.opacity='.25';setTimeout(function(){b.style.opacity='1';b.classList.add('lit');setTimeout(function(){b.classList.remove('lit');},650);},i*110);});
-    var idx=0;setInterval(function(){bricks.forEach(function(b){b.classList.remove('lit');});for(var k=0;k<4;k++){var b=bricks[(idx+k)%bricks.length];if(b)b.classList.add('lit');}idx=(idx+1)%bricks.length;},260);
+    if(!mobile){var idx=0,waveOn=true;new IntersectionObserver(function(en){waveOn=en[0].isIntersecting;}).observe(wall);setInterval(function(){if(!waveOn||document.hidden)return;bricks.forEach(function(b){b.classList.remove('lit');});for(var k=0;k<4;k++){var b=bricks[(idx+k)%bricks.length];if(b)b.classList.add('lit');}idx=(idx+1)%bricks.length;},260);}
   }},{threshold:.35});
   wio.observe(wall);
 }
@@ -556,13 +601,13 @@ if(!reduced&&bricks.length){
 var counts=[1,3,6];
 kw.querySelectorAll('.brick').forEach(function(card,ci){
   function prev(onOff){var start=on.length;for(var k=0;k<counts[ci];k++){var b=bricks[start+k];if(b)b.classList.toggle('next',onOff);}}
-  card.addEventListener('pointerenter',function(){prev(true);});
-  card.addEventListener('pointerleave',function(){prev(false);card.style.transform='';});
-  // tilt 3D karty
-  if(!reduced)card.addEventListener('pointermove',function(e){var r=card.getBoundingClientRect();var x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform='perspective(800px) rotateY('+(x*10)+'deg) rotateX('+(-y*10)+'deg) translateY(-6px)';});
+  if(fine){card.addEventListener('pointerenter',function(){prev(true);});
+  card.addEventListener('pointerleave',function(){prev(false);card.style.transform='';});}
+  // tilt 3D karty — tylko mysz, dotyk podczas przewijania nie rusza karty
+  if(!reduced&&fine)card.addEventListener('pointermove',function(e){var r=card.getBoundingClientRect();var x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform='perspective(800px) rotateY('+(x*10)+'deg) rotateX('+(-y*10)+'deg) translateY(-6px)';});
 });
 // liczniki: odliczanie w górę + pasek postępu
-function countUp(el,to,fmt){if(!el)return;if(reduced){el.textContent=fmt(to);return;}var t0=null;function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1700,1);var e=1-Math.pow(1-p,3);el.textContent=fmt(Math.round(to*e));if(p<1)requestAnimationFrame(step);}requestAnimationFrame(step);}
+function countUp(el,to,fmt){if(!el)return;if(reduced||mobile){el.textContent=fmt(to);return;}var t0=null;function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1700,1);var e=1-Math.pow(1-p,3);el.textContent=fmt(Math.round(to*e));if(p<1)requestAnimationFrame(step);}requestAnimationFrame(step);}
 var pl=function(n){return n.toLocaleString('pl-PL');};
 var fund=document.querySelector('.live-fundraise');
 if(fund){var fio=new IntersectionObserver(function(en){if(en[0].isIntersecting){fio.disconnect();
@@ -581,10 +626,11 @@ var title=document.getElementById('ring-title'),amount=document.getElementById('
 var data=[['Fundusz założycielski','1 000 zł','39% celu kampanii'],['Notariusz i dokumentacja','800 zł','31% celu kampanii • szacunek'],['Formalności i rezerwa','750 zł','29% celu kampanii • szacunek']];
 var segs=wrap.querySelectorAll('.seg'),legend=document.querySelectorAll('#ring-legend [data-ring]');
 var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var fine=matchMedia('(hover: hover) and (pointer: fine)').matches;
 function show(i){wrap.classList.add('focus');segs.forEach(function(x,j){x.classList.toggle('active',i===j)});legend.forEach(function(x,j){x.classList.toggle('active',i===j)});title.textContent=data[i][0];amount.textContent=data[i][1];sub.textContent=data[i][2];}
 function reset(){wrap.classList.remove('focus');segs.forEach(function(x){x.classList.remove('active')});legend.forEach(function(x){x.classList.remove('active')});title.textContent='Cel kampanii';amount.textContent='2 550 zł';sub.textContent='✨ 310 zł już świeci • 12%';}
-segs.forEach(function(x,i){x.addEventListener('pointerenter',function(){show(i)});x.addEventListener('pointerleave',reset);x.addEventListener('click',function(){show(i)});});
-legend.forEach(function(x,i){x.addEventListener('pointerenter',function(){show(i)});x.addEventListener('pointerleave',reset);x.addEventListener('focus',function(){show(i)});x.addEventListener('blur',reset);x.addEventListener('click',function(){show(i)});});
+segs.forEach(function(x,i){if(fine){x.addEventListener('pointerenter',function(){show(i)});x.addEventListener('pointerleave',reset);}x.addEventListener('click',function(){show(i)});});
+legend.forEach(function(x,i){if(fine){x.addEventListener('pointerenter',function(){show(i)});x.addEventListener('pointerleave',reset);}x.addEventListener('focus',function(){show(i)});x.addEventListener('blur',reset);x.addEventListener('click',function(){show(i)});});
 var io=new IntersectionObserver(function(en){if(en[0].isIntersecting){io.disconnect();wrap.classList.add('in');
   if(!reduced){var t0=null;function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1600,1),e=1-Math.pow(1-p,3);if(!wrap.classList.contains('focus'))amount.textContent=Math.round(2550*e).toLocaleString('pl-PL')+' zł';if(p<1)requestAnimationFrame(step);else if(!wrap.classList.contains('focus'))amount.textContent='2 550 zł';}requestAnimationFrame(step);}
 }},{threshold:.35});io.observe(wrap);
