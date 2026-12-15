@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:39:34.810Z",
+  "generatedAt": "2026-12-15T13:18:29.338Z",
   "environment": "PRODUCTION",
   "mode": "PRODUCTION_LIVE",
   "autoPublishEnabled": true,
@@ -44,104 +44,6 @@
   "tenDays": [
     {
       "dayIndex": 1,
-      "runDate": "2026-12-05",
-      "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-12-05",
-      "idempotencyKey": "wzn:2026-12-05:day:339",
-      "verse": {
-        "day": 339,
-        "reference": "Księga Izajasza 40:29",
-        "referencePl": "Księga Izajasza 40,29",
-        "text": "On dodaje siły spracowanemu i przymnaża mocy temu, który nie ma żadnej siły.",
-        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
-        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
-        "canonicalVerified": true,
-        "sha256": "9caabf75f697ae83d575519955fdffabbb0869cc2d38737147f202b2acbb19d0"
-      },
-      "themeId": "zmeczenie",
-      "themeLabel": "Zmęczenie — odpoczynek w Chrystusie",
-      "sections": {
-        "hook": "🤍 Nie musisz wszystkiego dźwigać sam.",
-        "verseBlock": "📖 „On dodaje siły spracowanemu i przymnaża mocy temu, który nie ma żadnej siły.”\nKsięga Izajasza 40,29 — przekład UBG-2025.",
-        "reflection": "W świecie, który oczekuje ciągłej wydajności, łatwo zapomnieć o odpoczynku dla duszy. Pismo Święte przypomina, że prawdziwe wytchnienie rodzi się w zaufaniu Bogu, który zna granice naszych możliwości. Ten dzień może być łagodniejszy, gdy przestaniesz nieść wszystko o własnych siłach.",
-        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
-        "signature": "❤️ Wiadomości z nieba | Christian Culture"
-      },
-      "bodyText": "🤍 Nie musisz wszystkiego dźwigać sam.\n\n📖 „On dodaje siły spracowanemu i przymnaża mocy temu, który nie ma żadnej siły.”\nKsięga Izajasza 40,29 — przekład UBG-2025.\n\nW świecie, który oczekuje ciągłej wydajności, łatwo zapomnieć o odpoczynku dla duszy. Pismo Święte przypomina, że prawdziwe wytchnienie rodzi się w zaufaniu Bogu, który zna granice naszych możliwości. Ten dzień może być łagodniejszy, gdy przestaniesz nieść wszystko o własnych siłach.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/werset-dnia/generated/werset-day-339-ksiega-izajasza-40-29.jpg",
-      "actionUrl": "https://polskieradio.cc/werset-dnia",
-      "theology": {
-        "ok": true,
-        "passedCount": 10,
-        "totalCount": 10,
-        "checks": [
-          {
-            "id": "source_verified",
-            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
-            "passed": true,
-            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
-          },
-          {
-            "id": "verbatim_quote_preserved",
-            "label": "Dosłowny cytat biblijny zachowany w 100%",
-            "passed": true,
-            "detail": "Księga Izajasza 40,29"
-          },
-          {
-            "id": "five_elements_present",
-            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
-            "passed": true,
-            "detail": "zdania refleksji: 3, długość: 284 zn."
-          },
-          {
-            "id": "publisher_disclosed",
-            "label": "Jawne oznaczenie wydawcy Christian Culture",
-            "passed": true,
-            "detail": "wydawca: Christian Culture"
-          },
-          {
-            "id": "no_supernatural_impersonation",
-            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_prosperity_or_guilt_manipulation",
-            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_unbiblical_jesus_quotes",
-            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_nonbiblical_traditions",
-            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_internal_jargon",
-            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "link_integrity",
-            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
-            "passed": true,
-            "detail": "https://polskieradio.cc/werset-dnia"
-          }
-        ]
-      }
-    },
-    {
-      "dayIndex": 2,
       "runDate": "2026-12-06",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-06",
@@ -239,7 +141,7 @@
       }
     },
     {
-      "dayIndex": 3,
+      "dayIndex": 2,
       "runDate": "2026-12-07",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-07",
@@ -337,7 +239,7 @@
       }
     },
     {
-      "dayIndex": 4,
+      "dayIndex": 3,
       "runDate": "2026-12-08",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-08",
@@ -435,7 +337,7 @@
       }
     },
     {
-      "dayIndex": 5,
+      "dayIndex": 4,
       "runDate": "2026-12-09",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-09",
@@ -533,7 +435,7 @@
       }
     },
     {
-      "dayIndex": 6,
+      "dayIndex": 5,
       "runDate": "2026-12-10",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-10",
@@ -631,7 +533,7 @@
       }
     },
     {
-      "dayIndex": 7,
+      "dayIndex": 6,
       "runDate": "2026-12-11",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-11",
@@ -729,7 +631,7 @@
       }
     },
     {
-      "dayIndex": 8,
+      "dayIndex": 7,
       "runDate": "2026-12-12",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-12",
@@ -827,7 +729,7 @@
       }
     },
     {
-      "dayIndex": 9,
+      "dayIndex": 8,
       "runDate": "2026-12-13",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-13",
@@ -925,7 +827,7 @@
       }
     },
     {
-      "dayIndex": 10,
+      "dayIndex": 9,
       "runDate": "2026-12-14",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-14",
@@ -976,6 +878,104 @@
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
             "detail": "zdania refleksji: 3, długość: 275 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 10,
+      "runDate": "2026-12-15",
+      "status": "PUBLISHED_LIVE",
+      "postId": "wzn_post_2026-12-15",
+      "idempotencyKey": "wzn:2026-12-15:day:349",
+      "verse": {
+        "day": 349,
+        "reference": "Księga Daniela 2:21",
+        "referencePl": "Księga Daniela 2,21",
+        "text": "On zmienia czasy i okresy, usuwa królów i ustanawia królów. Daje mądrość mądrym, a wiedzę rozumnym;",
+        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
+        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
+        "canonicalVerified": true,
+        "sha256": "e6e73cb412d8c2779bcc160c89b8382fe2a3120f7d30e65e8cd9f07544e84d73"
+      },
+      "themeId": "trudne_decyzje",
+      "themeLabel": "Trudne decyzje — Boże prowadzenie i mądrość",
+      "sections": {
+        "hook": "💬 Może właśnie tych słów potrzebujesz, gdy stoisz na rozdrożu.",
+        "verseBlock": "📖 „On zmienia czasy i okresy, usuwa królów i ustanawia królów. Daje mądrość mądrym, a wiedzę rozumnym;”\nKsięga Daniela 2,21 — przekład UBG-2025.",
+        "reflection": "Często mamy gotowy plan i oczekujemy jedynie, że wszystko potoczy się dokładnie po naszej myśli. Pismo Święte pokazuje, że prawdziwa dojrzałość polega na oddaniu swoich ścieżek pod mądre prowadzenie Boga. Taka postawa chroni przed pochopnymi błędami i daje spokojniejszą pewność co do kolejnego kroku.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "💬 Może właśnie tych słów potrzebujesz, gdy stoisz na rozdrożu.\n\n📖 „On zmienia czasy i okresy, usuwa królów i ustanawia królów. Daje mądrość mądrym, a wiedzę rozumnym;”\nKsięga Daniela 2,21 — przekład UBG-2025.\n\nCzęsto mamy gotowy plan i oczekujemy jedynie, że wszystko potoczy się dokładnie po naszej myśli. Pismo Święte pokazuje, że prawdziwa dojrzałość polega na oddaniu swoich ścieżek pod mądre prowadzenie Boga. Taka postawa chroni przed pochopnymi błędami i daje spokojniejszą pewność co do kolejnego kroku.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/werset-dnia/generated/werset-day-349-ksiega-daniela-2-21.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "Księga Daniela 2,21"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 301 zn."
           },
           {
             "id": "publisher_disclosed",
