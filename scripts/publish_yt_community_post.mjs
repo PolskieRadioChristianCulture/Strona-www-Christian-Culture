@@ -469,25 +469,36 @@ async function publishPostOnCurrentChannel(page, payload) {
     const opts = payload.options || [];
     for (let i = 0; i < opts.length; i++) {
       if (i >= 2) {
-        const addOpt = composer.locator('button:has-text("Dodaj kolejną opcję"), button:has-text("Add another option")').first();
+        const addOpt = composer
+          .locator(
+            'button:has-text("Dodaj odpowiedź"):visible, button:has-text("Add answer"):visible, button:has-text("Dodaj kolejną opcję"):visible, button:has-text("Add another option"):visible'
+          )
+          .first();
         if (await addOpt.isVisible().catch(() => false)) {
           await addOpt.click();
           await page.waitForTimeout(500);
         }
       }
-      const optInputs = composer.locator('ytd-quiz-choice-input-renderer input, input[placeholder*="Odpowiedź"], input[placeholder*="Answer"]');
+      const optInputs = composer.locator(
+        'ytd-backstage-quiz-editor-renderer textarea[placeholder*="Odpowiedź"]:visible, ytd-backstage-quiz-editor-renderer textarea[placeholder*="Answer"]:visible, textarea[placeholder*="Odpowiedź"]:visible, textarea[placeholder*="Answer"]:visible, ytd-quiz-choice-input-renderer input:visible, input[placeholder*="Odpowiedź"]:visible, input[placeholder*="Answer"]:visible'
+      );
       const inp = optInputs.nth(i);
       await inp.waitFor({ state: 'visible', timeout: 8000 });
       await inp.fill(opts[i]);
       await page.waitForTimeout(300);
     }
 
-    // Mark correct answer
-    const correctChecks = composer.locator('ytd-quiz-choice-input-renderer button[aria-label*="poprawn" i], ytd-quiz-choice-input-renderer button[aria-label*="correct" i], ytd-quiz-choice-input-renderer tp-yt-paper-checkbox');
+    // Mark correct answer (only click if not already aria-pressed="true")
+    const correctChecks = composer.locator(
+      'button[aria-label*="poprawn" i]:visible, button[aria-label*="correct" i]:visible, ytd-quiz-choice-input-renderer tp-yt-paper-checkbox:visible'
+    );
     const cBtn = correctChecks.nth(payload.correctIndex || 0);
     if (await cBtn.isVisible().catch(() => false)) {
-      await cBtn.click();
-      await page.waitForTimeout(400);
+      const pressed = await cBtn.getAttribute('aria-pressed').catch(() => null);
+      if (pressed !== 'true') {
+        await cBtn.click();
+        await page.waitForTimeout(400);
+      }
     }
   }
 
