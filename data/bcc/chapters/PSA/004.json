@@ -1,0 +1,305 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmow",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 4",
+  "chapter": 4,
+  "chapterTitle": "Psalm 4",
+  "expectedVerseCount": 8,
+  "edition": "bcc-pl",
+  "revision": "0.6.0",
+  "status": "draft",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": false,
+  "allowUnreviewedPreview": false,
+  "allowUnreviewedPublication": false,
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-14",
+  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów), bezpośredni przekład z hebrajskiego WLC / OSHB (BCC-DEC-002, BCC-DEC-004, BCC-DEC-005), oczekuje na przegląd L0 i niezależną recenzję.",
+  "ketivQereAuditStatus": "COMPLETE_LOCAL_WLC",
+  "superscription": {
+    "text": "Dla prowadzącego chór; na instrumenty strunowe. Psalm Dawida.",
+    "hebrewFocus": "לַמְנַצֵּ֥חַ בִּנְגִינ֗וֹת מִזְמ֥וֹר לְדָוִֽד",
+    "transliteration": "lam.na.Tze.ach bin.gi.Not miz.Mor le.da.Vid",
+    "literalGloss": "to the u/z a psalm Dawid",
+    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_04.json)."
+  },
+  "verses": [
+    {
+      "id": "PSA.4.1",
+      "number": 1,
+      "text": "Gdy wołam, odpowiedz mi, Boże mojej sprawiedliwości! W ucisku uczyniłeś mi przestronnie; okaż mi łaskę i wysłuchaj mojej modlitwy.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.4.1"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.4.1-8"
+      ],
+      "pericope": "Modlitwa wieczorna i radość w sercu",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.4.2",
+      "number": 2,
+      "text": "Synowie człowieczy, jak długo moja chwała ma być w hańbie? Jak długo będziecie kochać marność i szukać kłamstwa? Sela.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.4.2"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.4.1-8"
+      ]
+    },
+    {
+      "id": "PSA.4.3",
+      "number": 3,
+      "text": "Wiedzcie, że PAN wyróżnił oddanego sobie człowieka; PAN wysłucha, gdy zawołam do Niego.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.4.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa4.chasid"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.4.1-8"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.4.4",
+      "number": 4,
+      "text": "Zadrżyjcie i nie grzeszcie! Rozmawiajcie z własnym sercem na waszym posłaniu i ucichnijcie. Sela.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.4.4"
+      ],
+      "variants": [
+        "variant.PSA.4.4.rigzu"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.4.1-8"
+      ],
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.4.5",
+      "number": 5,
+      "text": "Złóżcie ofiary sprawiedliwości i złóżcie ufność w PANU.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.4.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.4.1-8"
+      ]
+    },
+    {
+      "id": "PSA.4.6",
+      "number": 6,
+      "text": "Wielu mówi: „Kto nam ukaże dobro?”. Podnieś nad nami światło Swojego oblicza, PANIE!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.4.6"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.4.1-8"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.4.7",
+      "number": 7,
+      "text": "Włożyłeś w moje serce większą radość niż w czasie, gdy obfitowało ich zboże i młody moszcz.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.4.7"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.4.1-8"
+      ]
+    },
+    {
+      "id": "PSA.4.8",
+      "number": 8,
+      "text": "W pokoju razem położę się i zasnę, bo Ty, PANIE, sam jeden sprawiasz, że mieszkam bezpiecznie.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.4.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa4.shalom"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.4.1-8"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.4.0",
+      "verseId": "PSA.4.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּ֥חַ בִּנְגִינ֗וֹת מִזְמ֥וֹר לְדָוִֽד",
+      "transliteration": "lam.na.Tze.ach bin.gi.Not miz.Mor le.da.Vid",
+      "literalGloss": "to the u/z a psalm Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.4.1",
+      "verseId": "PSA.4.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בְּקָרְאִ֡י עֲנֵ֤נִי׀ אֱלֹ֘הֵ֤י צִדְקִ֗י בַּ֭צָּר הִרְחַ֣בְתָּ לִּ֑י חָ֝נֵּ֗נִי וּשְׁמַ֥ע תְּפִלָּתִֽי",
+      "transliteration": "be.ka.re.'I 'a.Ne.ni 'e.Lo.Hei tzid.Ki Ba.tzor hir.Chav.ta Li cho.ne.ni u.she.Ma' te.fi.la.Ti",
+      "literalGloss": "wołać/nazywać odpowiadać Bóg sprawiedliwość in the you have made wide mnie/mój okazać łaskę słuchać/słyszeć modlitwa",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.4.2",
+      "verseId": "PSA.4.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בְּנֵ֥י אִ֡ישׁ עַד־ מֶ֬ה כְבוֹדִ֣י לִ֭כְלִמָּה תֶּאֱהָב֣וּן רִ֑יק תְּבַקְשׁ֖וּ כָזָ֣ב סֶֽלָה",
+      "transliteration": "be.Nei 'ish 'ad- meh khe.vo.Di Likh.li.mah te.'e.ha.Vun Rik te.vak.Shu kha.Zav Se.lah",
+      "literalGloss": "syn mąż/człowiek aż do co? chwała become into kochać vanity szukać falsehood Selah",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.4.3",
+      "verseId": "PSA.4.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וּדְע֗וּ כִּֽי־ הִפְלָ֣ה יְ֭הוָה חָסִ֣יד ל֑וֹ יְהוָ֥ה יִ֝שְׁמַ֗ע בְּקָרְאִ֥י אֵלָֽיו",
+      "transliteration": "u.de.'U ki- hif.Lah Yah.weh cha.Sid lo Yah.weh yish.Ma' be.ka.re.'I 'e.Lav",
+      "literalGloss": "wiedzieć/poznać bo/że/gdy he has set apart JHWH (PAN) the faithful jego/mu JHWH (PAN) słuchać/słyszeć wołać/nazywać do/ku",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.4.4",
+      "verseId": "PSA.4.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "רִגְז֗וּ וְֽאַל־ תֶּ֫חֱטָ֥אוּ אִמְר֣וּ בִ֭לְבַבְכֶם עַֽל־ מִשְׁכַּבְכֶ֗ם וְדֹ֣מּוּ סֶֽלָה",
+      "transliteration": "rig.Zu ve.'al- te.che.Ta.'u 'im.Ru Vil.vav.khem 'al- mish.kav.Khem ve.Do.mu Se.lah",
+      "literalGloss": "tremble nie (zakaz) grzeszyć mówić/rzec serce na/nad bed be silent Selah",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.4.5",
+      "verseId": "PSA.4.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "זִבְח֥וּ זִבְחֵי־ צֶ֑דֶק וּ֝בִטְח֗וּ אֶל־ יְהוָֽה",
+      "transliteration": "ziv.Chu ziv.chei- Tze.dek u.vit.Chu 'el- Yah.weh",
+      "literalGloss": "składać ofiarę sacrifices of sprawiedliwość ufać do/ku JHWH (PAN)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.4.6",
+      "verseId": "PSA.4.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "רַבִּ֥ים אֹמְרִים֮ מִֽי־ יַרְאֵ֪נ֫וּ ט֥וֹב נְֽסָה־ עָ֭לֵינוּ א֨וֹר פָּנֶ֬יךָ יְהוָֽה",
+      "transliteration": "ra.Bim 'o.me.Rim mi- yar.'E.nu Tov ne.sah- 'A.lei.nu 'or pa.Nei.kha Yah.weh",
+      "literalGloss": "wielu/wielki mówić/rzec kto? widzieć dobry nieść/podnosić na/nad światło oblicze/przed JHWH (PAN)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.4.7",
+      "verseId": "PSA.4.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "נָתַ֣תָּה שִׂמְחָ֣ה בְלִבִּ֑י מֵעֵ֬ת דְּגָנָ֖ם וְתִֽירוֹשָׁ֣ם רָֽבּוּ",
+      "transliteration": "na.Ta.tah sim.Chah ve.li.Bi me.'Et de.ga.Nam ve.ti.ro.Sham Ra.bu",
+      "literalGloss": "dawać radość serce czas of when grain new wine they abound",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.4.8",
+      "verseId": "PSA.4.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בְּשָׁל֣וֹם יַחְדָּו֮ אֶשְׁכְּבָ֪ה וְאִ֫ישָׁ֥ן כִּֽי־ אַתָּ֣ה יְהוָ֣ה לְבָדָ֑ד לָ֝בֶ֗טַח תּוֹשִׁיבֵֽנִי",
+      "transliteration": "be.sha.Lom yach.Dav 'esh.ke.Vah ve.'I.Shan ki- 'a.Tah Yah.weh le.va.Dad la.Ve.tach to.shi.Ve.ni",
+      "literalGloss": "pokój razem leżeć I may sleep bo/że/gdy ty JHWH (PAN) to to mieszkać/siedzieć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa4.chasid",
+      "term": "חָסִיד (ḥāsîd)",
+      "verseRefs": [
+        "PSA.4.3"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Od rdzenia חֶסֶד (ḥesed — wierna miłość przymierza): człowiek objęty wierną miłością Boga i odpowiadający wiernym oddaniem (wierny / oddany Bogu)."
+    },
+    {
+      "id": "study.psa4.shalom",
+      "term": "בְּשָׁלוֹם (bešālôm)",
+      "verseRefs": [
+        "PSA.4.8"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Šālôm — pełnia pokoju, bezpieczeństwa i pojednania z Bogiem, pozwalająca bez lęku zasnąć nawet w obliczu zagrożenia."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.4.4.rigzu",
+      "verseId": "PSA.4.4",
+      "title": "Znaczenie czasownika רִגְזוּ w w. 4 („Zadrżyjcie” vs „Gniewajcie się”)",
+      "note": "Hebrajskie rāgaz oznacza poruszenie wewnętrzne, drżenie z przejęcia lub wzburzenie gniewem. Septuaginta oddała je przez ὀργίζεσθε („gniewajcie się i nie grzeszcie”, cyt. w Ef 4,26)."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.4.1-8",
+      "verseRange": "1–8",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy szukam dziś światła Bożego oblicza bardziej niż ziemskiej obfitości?",
+      "guidance": "Przed snem Psalmista ucisza serce na własnym posłaniu i wybiera radość płynącą nie ze spichlerzy, lecz z samej obecności PANA.",
+      "prayerFocus": "PANIE, podnieś nade mną światło Twojego oblicza i pozwól mi dziś zasnąć w Twoim głębokim pokoju."
+    }
+  ],
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "Modlitwa wieczorna i radość w sercu"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.4.1",
+      "text": "Nagłówek masorecki: „Dla prowadzącego chór; na instrumenty strunowe. Psalm Dawida”. Obraz „uczyniłeś mi przestronnie” (hirḥavtā lî) przeciwstawia ciasnotę udręki wolności oddechu."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "verseId": "PSA.4.4",
+      "text": "Hebrajskie „Zadrżyjcie” (rigzû) może też oznaczać „Wzburzcie się / gniewajcie się” — w takim ujęciu cytuje ten werset apostoł Paweł w Ef 4,26 za Septuagintą."
+    }
+  ]
+}

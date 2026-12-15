@@ -1,0 +1,349 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmow",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 6",
+  "chapter": 6,
+  "chapterTitle": "Psalm 6",
+  "expectedVerseCount": 10,
+  "edition": "bcc-pl",
+  "revision": "0.6.0",
+  "status": "draft",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": false,
+  "allowUnreviewedPreview": false,
+  "allowUnreviewedPublication": false,
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-14",
+  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów), bezpośredni przekład z hebrajskiego WLC / OSHB (BCC-DEC-002, BCC-DEC-004, BCC-DEC-005), oczekuje na przegląd L0 i niezależną recenzję.",
+  "ketivQereAuditStatus": "COMPLETE_LOCAL_WLC",
+  "superscription": {
+    "text": "Dla prowadzącego chór; na instrumenty strunowe, na oktawę. Psalm Dawida.",
+    "hebrewFocus": "לַמְנַצֵּ֣חַ בִּ֭נְגִינוֹת עַֽל־ הַשְּׁמִינִ֗ית מִזְמ֥וֹר לְדָוִֽד",
+    "transliteration": "lam.na.Tze.ach Bin.gi.not 'al- ha.she.mi.Nit miz.Mor le.da.Vid",
+    "literalGloss": "to the u/z na/nad [ten/ta/to] a psalm Dawid",
+    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_06.json)."
+  },
+  "verses": [
+    {
+      "id": "PSA.6.1",
+      "number": 1,
+      "text": "PANIE, nie karć mnie w Swoim gniewie i nie karcąc w Swoim zapale mnie nie dyscyplinuj!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.6.1"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.6.1-10"
+      ],
+      "pericope": "Wołanie ze zmęczenia i ciemności nocy",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.6.2",
+      "number": 2,
+      "text": "Okaż mi łaskę, PANIE, bo opadłem z sił; uzdrów mnie, PANIE, bo zatrwożyły się moje kości!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.6.2"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.6.1-10"
+      ]
+    },
+    {
+      "id": "PSA.6.3",
+      "number": 3,
+      "text": "I moja dusza jest głęboko zatrwożona — a Ty, PANIE, jak długo jeszcze?",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.6.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.6.1-10"
+      ]
+    },
+    {
+      "id": "PSA.6.4",
+      "number": 4,
+      "text": "Powróć, PANIE, wyrwij moją duszę; wybaw mnie ze względu na Twoją wierną miłość!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.6.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa6.chesed"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.6.1-10"
+      ]
+    },
+    {
+      "id": "PSA.6.5",
+      "number": 5,
+      "text": "Bo w śmierci nie ma pamięci o Tobie; w Szeolu któż będzie Ci dziękował?",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.6.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa6.sheol"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.6.1-10"
+      ],
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.6.6",
+      "number": 6,
+      "text": "Zmęczyłem się swoim jękiem; każdej nocy oblewam łzami swoje łoże, zalewam łzami swoje posłanie.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.6.6"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.6.1-10"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.6.7",
+      "number": 7,
+      "text": "Zmartwiało od zgryzoty moje oko, osłabło przez wszystkich moich dręczycieli.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.6.7"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.6.1-10"
+      ]
+    },
+    {
+      "id": "PSA.6.8",
+      "number": 8,
+      "text": "Odstąpcie ode mnie wszyscy czyniący nieprawość, bo PAN usłyszał głos mojego płaczu!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.6.8"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.6.1-10"
+      ],
+      "pericope": "Nagła pewność wysłuchania",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.6.9",
+      "number": 9,
+      "text": "PAN usłyszał moje błaganie, PAN przyjmie moją modlitwę.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.6.9"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.6.1-10"
+      ]
+    },
+    {
+      "id": "PSA.6.10",
+      "number": 10,
+      "text": "Niech okryją się wstydem i bardzo się zatrwożą wszyscy moi wrogowie; niech zawrócą i w jednej chwili okryją się wstydem.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.6.10"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.6.1-10"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.6.0",
+      "verseId": "PSA.6.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּ֣חַ בִּ֭נְגִינוֹת עַֽל־ הַשְּׁמִינִ֗ית מִזְמ֥וֹר לְדָוִֽד",
+      "transliteration": "lam.na.Tze.ach Bin.gi.not 'al- ha.she.mi.Nit miz.Mor le.da.Vid",
+      "literalGloss": "to the u/z na/nad [ten/ta/to] a psalm Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.6.1",
+      "verseId": "PSA.6.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְֽהוָ֗ה אַל־ בְּאַפְּךָ֥ תוֹכִיחֵ֑נִי וְֽאַל־ בַּחֲמָתְךָ֥ תְיַסְּרֵֽנִי",
+      "transliteration": "Yah.weh 'al- be.'a.pe.Kha to.khi.Che.ni ve.'al- ba.cha.ma.te.Kha te.ya.se.Re.ni",
+      "literalGloss": "JHWH (PAN) nie (zakaz) nozdrza/gniew karcić nie (zakaz) w you discipline",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.6.2",
+      "verseId": "PSA.6.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "חָנֵּ֥נִי יְהוָה֮ כִּ֤י אֻמְלַ֫ל אָ֥נִי רְפָאֵ֥נִי יְהוָ֑ה כִּ֖י נִבְהֲל֣וּ עֲצָמָֽי",
+      "transliteration": "cho.ne.ni Yah.weh ki 'um.Lal 'A.ni re.fa.'E.ni Yah.weh ki niv.ha.Lu 'a.tza.Mai",
+      "literalGloss": "okazać łaskę JHWH (PAN) bo/że/gdy am frail ja heal JHWH (PAN) bo/że/gdy they are disturbed kość",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.6.3",
+      "verseId": "PSA.6.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְ֭נַפְשִׁי נִבְהֲלָ֣ה מְאֹ֑ד יְ֝הוָ֗ה עַד־ מָתָֽי",
+      "transliteration": "Ve.naf.shi niv.ha.Lah me.'Od Yah.weh 'ad- ma.Tai",
+      "literalGloss": "dusza/życie it is disturbed bardzo JHWH (PAN) aż do when?",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.6.4",
+      "verseId": "PSA.6.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שׁוּבָ֣ה יְ֭הוָה חַלְּצָ֣ה נַפְשִׁ֑י ה֝וֹשִׁיעֵ֗נִי לְמַ֣עַן חַסְדֶּֽךָ",
+      "transliteration": "shu.Vah Yah.weh cha.le.Tzah naf.Shi ho.shi.'E.ni le.Ma.'an chas.De.kha",
+      "literalGloss": "wracać JHWH (PAN) rescue dusza/życie wybawić aby/ze względu na łaska/miłosierdzie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.6.5",
+      "verseId": "PSA.6.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּ֤י אֵ֣ין בַּמָּ֣וֶת זִכְרֶ֑ךָ בִּ֝שְׁא֗וֹל מִ֣י יֽוֹדֶה־ לָּֽךְ",
+      "transliteration": "ki 'ein ba.Ma.vet zikh.Re.kha bish.'ol mi yo.deh- Lakh",
+      "literalGloss": "bo/że/gdy nie ma śmierć is remembrance of Szeol (kraina umarłych) kto? will he give thanks ty/twój",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.6.6",
+      "verseId": "PSA.6.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יָגַ֤עְתִּי׀ בְּֽאַנְחָתִ֗י אַשְׂחֶ֣ה בְכָל־ לַ֭יְלָה מִטָּתִ֑י בְּ֝דִמְעָתִ֗י עַרְשִׂ֥י אַמְסֶֽה",
+      "transliteration": "ya.Ga'.ti be.'an.cha.Ti 'as.Cheh ve.khol- Lay.lah mi.ta.Ti be.dim.'a.Ti 'ar.Si 'am.Seh",
+      "literalGloss": "I have become weary by I make swim wszystko/każdy noc bed u/z couch I melt",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.6.7",
+      "verseId": "PSA.6.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עָֽשְׁשָׁ֣ה מִכַּ֣עַס עֵינִ֑י עָֽ֝תְקָ֗ה בְּכָל־ צוֹרְרָֽי",
+      "transliteration": "'a.she.Shah mi.Ka.'as 'ei.Ni 'a.te.Kah be.khol tzo.Rai",
+      "literalGloss": "it has wasted away from oko it has grown weak wszystko/każdy ciemiężyć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.6.8",
+      "verseId": "PSA.6.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "ס֣וּרוּ מִ֭מֶּנִּי כָּל־ פֹּ֣עֲלֵי אָ֑וֶן כִּֽי־ שָׁמַ֥ע יְ֝הוָ֗ה ק֣וֹל בִּכְיִֽי",
+      "transliteration": "Su.ru Mi.me.ni kol- Po.'a.lei 'A.ven ki- sha.Ma' Yah.weh Kol bikh.Yi",
+      "literalGloss": "odstąpić z/od wszystko/każdy those who do of wickedness bo/że/gdy słuchać/słyszeć JHWH (PAN) głos weeping",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.6.9",
+      "verseId": "PSA.6.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שָׁמַ֣ע יְ֭הוָה תְּחִנָּתִ֑י יְ֝הוָ֗ה תְּֽפִלָּתִ֥י יִקָּֽח",
+      "transliteration": "sha.Ma' Yah.weh te.chi.na.Ti Yah.weh te.fi.la.Ti yi.Kach",
+      "literalGloss": "słuchać/słyszeć JHWH (PAN) supplication JHWH (PAN) modlitwa brać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.6.10",
+      "verseId": "PSA.6.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יֵבֹ֤שׁוּ׀ וְיִבָּהֲל֣וּ מְ֭אֹד כָּל־ אֹיְבָ֑י יָ֝שֻׁ֗בוּ יֵבֹ֥שׁוּ רָֽגַע",
+      "transliteration": "ye.Vo.shu ve.yi.ba.ha.Lu Me.'od kol- 'o.ye.Vai ya.Shu.vu ye.Vo.shu Ra.ga'",
+      "literalGloss": "may they be ashamed they may be disturbed bardzo wszystko/każdy wróg wracać they will be ashamed a moment",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa6.chesed",
+      "term": "לְמַעַן חַסְדֶּךָ (lemaʿan ḥasdeḵā)",
+      "verseRefs": [
+        "PSA.6.4"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Psalmista w bólu odwołuje się nie do własnej niewinności, lecz wyłącznie do ḥesed — wiernej miłości Boga."
+    },
+    {
+      "id": "study.psa6.sheol",
+      "term": "שְׁאוֹל (šeʾôl)",
+      "verseRefs": [
+        "PSA.6.5"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Szeol — starotestamentowe określenie krainy umarłych, grobu i ciszy śmierci, gdzie ustaje ziemskie wielbienie Boga w zgromadzeniu żyjących."
+    }
+  ],
+  "variants": [],
+  "reflections": [
+    {
+      "id": "refl.PSA.6.1-10",
+      "verseRange": "1–10",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy pozwalam sobie przynieść przed Boga nawet niedokończone zdania mojego bólu?",
+      "guidance": "W w. 3 zdanie urywa się w pół słowa: „a Ty, PANIE, jak długo jeszcze?”. Bóg nie odtrąca łez wylanych na nocnym posłaniu — On słyszy sam głos płaczu.",
+      "prayerFocus": "PANIE, uzdrów to, co we mnie zmęczone i zatrwożone, i daj mi pewność, że usłyszałeś głos mojego płaczu."
+    }
+  ],
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "Wołanie ze zmęczenia i ciemności nocy"
+    },
+    {
+      "verseNumber": 8,
+      "title": "Nagła pewność wysłuchania"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.6.1",
+      "text": "Nagłówek masorecki: „Dla prowadzącego chór; na instrumenty strunowe, na oktawę (hebr. haššemînît — ósma struna lub niższy rejestr). Psalm Dawida”."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "verseId": "PSA.6.5",
+      "text": "Szeol (hebr. šeʾôl) — kraina umarłych / grób w starotestamentowej perspektywie braku ziemskiego uwielbienia."
+    }
+  ]
+}

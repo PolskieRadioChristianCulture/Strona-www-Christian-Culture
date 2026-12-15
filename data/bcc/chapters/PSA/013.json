@@ -1,0 +1,239 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmow",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 13",
+  "chapter": 13,
+  "chapterTitle": "Psalm 13",
+  "expectedVerseCount": 6,
+  "edition": "bcc-pl",
+  "revision": "0.6.0",
+  "status": "draft",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": false,
+  "allowUnreviewedPreview": false,
+  "allowUnreviewedPublication": false,
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-14",
+  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów), bezpośredni przekład z hebrajskiego WLC / OSHB (BCC-DEC-002, BCC-DEC-004, BCC-DEC-005), oczekuje na przegląd L0 i niezależną recenzję.",
+  "ketivQereAuditStatus": "COMPLETE_LOCAL_WLC",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Psalm Dawida.",
+    "hebrewFocus": "לַמְנַצֵּ֗חַ מִזְמ֥וֹר לְדָוִֽד",
+    "transliteration": "lam.na.Tze.ach miz.Mor le.da.Vid",
+    "literalGloss": "to the a psalm Dawid",
+    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_13.json)."
+  },
+  "verses": [
+    {
+      "id": "PSA.13.1",
+      "number": 1,
+      "text": "Jak długo, PANIE, będziesz o mnie zapominał na zawsze? Jak długo będziesz ukrywał Swoje oblicze przede mną?",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.13.1"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.13.1-6"
+      ],
+      "pericope": "Jak długo jeszcze? Od skargi do pieśni",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.13.2",
+      "number": 2,
+      "text": "Jak długo mam układać troski w mojej duszy, smutek w moim sercu przez cały dzień? Jak długo mój wróg będzie się wywyższał nade mną?",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.13.2"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.13.1-6"
+      ]
+    },
+    {
+      "id": "PSA.13.3",
+      "number": 3,
+      "text": "Spójrz, odpowiedz mi, PANIE, mój Boże! Rozjaśnij moje oczy, abym nie zasnął snem śmierci,",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.13.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.13.1-6"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.13.4",
+      "number": 4,
+      "text": "aby nie powiedział mój wróg: „Przemogłem go!”, i nie radowali się moi dręczyciele, gdy się zachwieję.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.13.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.13.1-6"
+      ]
+    },
+    {
+      "id": "PSA.13.5",
+      "number": 5,
+      "text": "Ja zaś zaufałem Twojej wiernej miłości; rozraduje się moje serce z Twojego wybawienia.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.13.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa13.chesed"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.13.1-6"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.13.6",
+      "number": 6,
+      "text": "Zaśpiewam PANU, bo wyświadczył mi dobro!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.13.6"
+      ],
+      "variants": [
+        "variant.PSA.13.6.lxx"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.13.1-6"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.13.0",
+      "verseId": "PSA.13.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּ֗חַ מִזְמ֥וֹר לְדָוִֽד",
+      "transliteration": "lam.na.Tze.ach miz.Mor le.da.Vid",
+      "literalGloss": "to the a psalm Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.13.1",
+      "verseId": "PSA.13.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עַד־ אָ֣נָה יְ֭הוָה תִּשְׁכָּחֵ֣נִי נֶ֑צַח עַד־ אָ֓נָה׀ תַּסְתִּ֖יר אֶת־ פָּנֶ֣יךָ מִמֶּֽנִּי",
+      "transliteration": "'ad- 'A.nah Yah.weh tish.ka.Che.ni Ne.tzach 'ad- 'A.nah tas.Tir 'et- pa.Nei.kha mi.Me.ni",
+      "literalGloss": "aż do when? JHWH (PAN) zapomnieć na wieki aż do when? ukryć (dopełnienie) oblicze/przed z/od",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.13.2",
+      "verseId": "PSA.13.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עַד־ אָ֨נָה אָשִׁ֪ית עֵצ֡וֹת בְּנַפְשִׁ֗י יָג֣וֹן בִּלְבָבִ֣י יוֹמָ֑ם עַד־ אָ֓נָה׀ יָר֖וּם אֹיְבִ֣י עָלָֽי",
+      "transliteration": "'ad- 'A.nah 'a.Shit e.Tzot be.naf.Shi ya.Gon bil.va.Vi yo.Mam 'ad- 'A.nah ya.Rum 'o.ye.Vi 'a.Lai",
+      "literalGloss": "aż do when? położyć/ustanowić counsels dusza/życie smutek serce by day aż do when? wywyższyć wróg na/nad",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.13.3",
+      "verseId": "PSA.13.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הַבִּ֣יטָֽה עֲ֭נֵנִי יְהוָ֣ה אֱלֹהָ֑י הָאִ֥ירָה עֵ֝ינַ֗י פֶּן־ אִישַׁ֥ן הַמָּֽוֶת",
+      "transliteration": "ha.Bi.tah 'A.ne.ni Yah.weh 'e.lo.Hai ha.'I.rah 'ei.Nai pen- 'i.Shan ha.Ma.vet",
+      "literalGloss": "pay attention odpowiadać JHWH (PAN) Bóg świecić oko aby nie I should sleep śmierć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.13.4",
+      "verseId": "PSA.13.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "פֶּן־ יֹאמַ֣ר אֹיְבִ֣י יְכָלְתִּ֑יו צָרַ֥י יָ֝גִ֗ילוּ כִּ֣י אֶמּֽוֹט",
+      "transliteration": "pen- yo.Mar 'o.ye.Vi ye.khal.Tiv tza.Rai ya.Gi.lu ki 'e.Mot",
+      "literalGloss": "aby nie mówić/rzec wróg móc opponents they will rejoice bo/że/gdy I am shaken",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.13.5",
+      "verseId": "PSA.13.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַאֲנִ֤י׀ בְּחַסְדְּךָ֣ בָטַחְתִּי֮ יָ֤גֵ֥ל לִבִּ֗י בִּֽישׁוּעָ֫תֶ֥ךָ",
+      "transliteration": "va.'a.Ni be.chas.de.Kha va.tach.Ti ya.Gel li.Bi bi.shu.'A.Te.kha",
+      "literalGloss": "ja łaska/miłosierdzie ufać may it rejoice serce w",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.13.6",
+      "verseId": "PSA.13.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אָשִׁ֥ירָה לַיהוָ֑ה כִּ֖י גָמַ֣ל עָלָֽי",
+      "transliteration": "'a.Shi.rah la.Yah.weh ki ga.Mal 'a.Lai",
+      "literalGloss": "I will sing JHWH (PAN) bo/że/gdy odstawić od piersi na/nad",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa13.chesed",
+      "term": "בְּחַסְדְּךָ בָטַחְתִּי (beḥasdeḵā vāṭaḥtî)",
+      "verseRefs": [
+        "PSA.13.5"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Zwrotny punkt psalmu: po czterokrotnym „Jak długo?” (ʿad-ʾānâ) w w. 1–2 pojawia się świadomy wybór zaufania „Twojej wiernej miłości” (ḥesed)."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.13.6.lxx",
+      "verseId": "PSA.13.6",
+      "title": "Dodatkowy stych w Septuagincie po w. 6",
+      "note": "Septuaginta (LXX) dopowiada na końcu: „i zagram imieniu Pana Najwyższego” (por. Ps 7,17). W tekście hebrajskim WLC psalm kończy się zwięzłym „bo wyświadczył mi dobro”."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.13.1-6",
+      "verseRange": "1–6",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy wierzę, że wolno mi mówić Bogu „Jak długo?” i zaraz potem powiedzieć „Zaufałem Twojej wiernej miłości”?",
+      "guidance": "Psalm 13 nie przeskakuje bólu na siłę, lecz przeprowadza serce przez szczerą skargę do zaufania: okoliczności między w. 1 a w. 5 jeszcze się nie zmieniły, ale zmieniło się spojrzenie modlącego.",
+      "prayerFocus": "PANIE, rozjaśnij moje oczy, gdy ciężar dnia mnie przytłacza; wybieram dziś zaufanie Twojej wiernej miłości."
+    }
+  ],
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "Jak długo jeszcze? Od skargi do pieśni"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.13.1",
+      "text": "Nagłówek masorecki: „Dla prowadzącego chór. Psalm Dawida”. Czterokrotne wołanie „Jak długo?” w w. 1–2 przechodzi w modlitwę o światło w oczach (w. 3) i wyznanie ufności (w. 5–6)."
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmow",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 11",
+  "chapter": 11,
+  "chapterTitle": "Psalm 11",
+  "expectedVerseCount": 7,
+  "edition": "bcc-pl",
+  "revision": "0.6.0",
+  "status": "draft",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": false,
+  "allowUnreviewedPreview": false,
+  "allowUnreviewedPublication": false,
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-14",
+  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów). Uwaga: zawiera werset(y) PSA.11.1 z brakiem tokenu Ketiv/Qere w lokalnym data/bible/PSA (status BLOCKED przed in_review).",
+  "ketivQereAuditStatus": "BLOCKED_MISSING_LOCAL_KQ_TOKEN",
+  "blockedVerses": [
+    "PSA.11.1"
+  ],
+  "superscription": {
+    "text": "Dla prowadzącego chór. Psalm Dawida.",
+    "hebrewFocus": "לַמְנַצֵּ֗חַ לְדָ֫וִ֥ד",
+    "transliteration": "lam.na.Tze.ach le.Da.Vid",
+    "literalGloss": "to the Dawid",
+    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_11.json)."
+  },
+  "verses": [
+    {
+      "id": "PSA.11.1",
+      "number": 1,
+      "text": "W PANU znalazłem schronienie! Jak możecie mówić do mojej duszy: „[… — do weryfikacji WLC Ketiv/Qere] na waszą górę jak ptak!",
+      "status": "blocked_kq",
+      "sourceRefs": [
+        "original.PSA.11.1"
+      ],
+      "variants": [
+        "variant.PSA.11.1.kq"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.11.1-7"
+      ],
+      "pericope": "Fundamenty i tron PANA w świątyni",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.11.2",
+      "number": 2,
+      "text": "Bo oto niegodziwi napinają łuk, osadzili swoją strzałę na cięciwie, aby strzelać z ciemności w prawych sercem.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.11.2"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.11.1-7"
+      ]
+    },
+    {
+      "id": "PSA.11.3",
+      "number": 3,
+      "text": "Gdy fundamenty zostają zburzone, cóż może uczynić sprawiedliwy?”.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.11.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.11.1-7"
+      ]
+    },
+    {
+      "id": "PSA.11.4",
+      "number": 4,
+      "text": "PAN jest w Swojej świętej świątyni, PAN ma Swój tron w niebiosach; Jego oczy widzą, Jego powieki badają synów ludzkich.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.11.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.11.1-7"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.11.5",
+      "number": 5,
+      "text": "PAN bada sprawiedliwego, a niegodziwego i miłującego przemoc nienawidzi Jego dusza.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.11.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.11.1-7"
+      ]
+    },
+    {
+      "id": "PSA.11.6",
+      "number": 6,
+      "text": "Spuści jak deszcz na niegodziwych sidła, ogień i siarkę, a palący wicher będzie działem ich kielicha.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.11.6"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.11.1-7"
+      ]
+    },
+    {
+      "id": "PSA.11.7",
+      "number": 7,
+      "text": "Bo sprawiedliwy jest PAN — kocha sprawiedliwe czyny; prawy będzie oglądał Jego oblicze!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.11.7"
+      ],
+      "variants": [
+        "variant.PSA.11.7.panemo"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.11.1-7"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.11.0",
+      "verseId": "PSA.11.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּ֗חַ לְדָ֫וִ֥ד",
+      "transliteration": "lam.na.Tze.ach le.Da.Vid",
+      "literalGloss": "to the Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.11.1",
+      "verseId": "PSA.11.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בַּֽיהוָ֨ה׀ חָסִ֗יתִי אֵ֭יךְ תֹּאמְר֣וּ לְנַפְשִׁ֑י הַרְכֶ֥ם צִפּֽוֹר",
+      "transliteration": "ba.Yah.weh cha.Si.ti 'eikh to.me.Ru le.naf.Shi har.Khem tzi.Por",
+      "literalGloss": "JHWH (PAN) I have taken refuge jak? mówić/rzec dusza/życie góra a bird",
+      "verificationStatus": "BLOCKED — częściowy: w lokalnym data/bible/PSA brak 1 tokenu Ketiv/Qere (wymaga uzupełnienia z pełnego WLC/OSHB)"
+    },
+    {
+      "id": "original.PSA.11.2",
+      "verseId": "PSA.11.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּ֤י הִנֵּ֪ה הָרְשָׁעִ֡ים יִדְרְכ֬וּן קֶ֗שֶׁת כּוֹנְנ֣וּ חִצָּ֣ם עַל־ יֶ֑תֶר לִיר֥וֹת בְּמוֹ־ אֹ֝֗פֶל לְיִשְׁרֵי־ לֵֽב",
+      "transliteration": "ki hi.Neh ha.re.sha.'Im yid.re.Khun Ke.shet ko.Nu chi.Tzam 'al- Ye.ter li.Rot be.mov- 'O.fel le.yish.rei- Lev",
+      "literalGloss": "bo/że/gdy oto bezbożny deptać łuk przygotować/utwierdzić arrow na/nad reszta to w ciemność prawy serce",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.11.3",
+      "verseId": "PSA.11.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּ֣י הַ֭שָּׁתוֹת יֵֽהָרֵס֑וּן צַ֝דִּ֗יק מַה־ פָּעָֽל",
+      "transliteration": "ki Ha.sha.tot ye.ha.re.Sun tza.Dik mah- pa.'Al",
+      "literalGloss": "bo/że/gdy [ten/ta/to] they will be torn down sprawiedliwy co? does he do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.11.4",
+      "verseId": "PSA.11.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהוָ֤ה׀ בְּֽהֵ֘יכַ֤ל קָדְשׁ֗וֹ יְהוָה֮ בַּשָּׁמַ֪יִם כִּ֫סְא֥וֹ עֵינָ֥יו יֶחֱז֑וּ עַפְעַפָּ֥יו יִ֝בְחֲנ֗וּ בְּנֵ֣י אָדָֽם",
+      "transliteration": "Yah.weh be.Hei.Khal ka.de.Sho Yah.weh ba.sha.Ma.yim kis.'O 'ei.Nav ye.che.Zu 'af.'a.Pav yiv.cha.Nu be.Nei 'a.Dam",
+      "literalGloss": "JHWH (PAN) is in świętość JHWH (PAN) niebo throne oko they see eyelids they test syn człowiek (Adam)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.11.5",
+      "verseId": "PSA.11.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהוָה֮ צַדִּ֪יק יִ֫בְחָ֥ן וְ֭רָשָׁע וְאֹהֵ֣ב חָמָ֑ס שָֽׂנְאָ֥ה נַפְשֽׁוֹ",
+      "transliteration": "Yah.weh tza.Dik yiv.Chan Ve.ra.sho' ve.'o.Hev cha.Mas sa.ne.'Ah naf.Sho",
+      "literalGloss": "JHWH (PAN) sprawiedliwy he tests bezbożny kochać violence nienawidzić dusza/życie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.11.6",
+      "verseId": "PSA.11.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יַמְטֵ֥ר עַל־ רְשָׁעִ֗ים פַּ֫חִ֥ים אֵ֣שׁ וְ֭גָפְרִית וְר֥וּחַ זִלְעָפ֗וֹת מְנָ֣ת כּוֹסָֽם",
+      "transliteration": "yam.Ter 'al- re.sha.'Im pa.Chim 'esh Ve.ga.fe.rit ve.Ru.ach zil.'a.Fot me.Nat ko.Sam",
+      "literalGloss": "he will rain down na/nad bezbożny snares ogień sulfur duch/wiatr burning heat the portion of cup",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.11.7",
+      "verseId": "PSA.11.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּֽי־ צַדִּ֣יק יְ֭הוָה צְדָק֣וֹת אָהֵ֑ב יָ֝שָׁ֗ר יֶחֱז֥וּ פָנֵֽימוֹ",
+      "transliteration": "ki- tza.Dik Yah.weh tze.da.Kot 'a.Hev ya.Shar ye.che.Zu fa.Nei.mov",
+      "literalGloss": "bo/że/gdy sprawiedliwy JHWH (PAN) sprawiedliwość kochać prawy they will see oblicze/przed",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    }
+  ],
+  "studyNotes": [],
+  "variants": [
+    {
+      "id": "variant.PSA.11.1.kq",
+      "verseId": "PSA.11.1",
+      "title": "BLOCKED — brak tokenu Ketiv/Qere w lokalnym data/bible/PSA_11.json (w. 1)",
+      "note": "W lokalnym pliku interlinearnym data/bible/PSA_11.json między לְנַפְשִׁי („do mojej duszy”) a הַרְכֶם צִפּוֹר („na waszą górę [jak] ptak”) brakuje czasownika Ketiv/Qere. Werset oznaczony jako BLOCKED do uzupełnienia z WLC/OSHB."
+    },
+    {
+      "id": "variant.PSA.11.7.panemo",
+      "verseId": "PSA.11.7",
+      "title": "Liczba podmiotu i zaimek פָנֵימוֹ w w. 7",
+      "note": "W hebrajskim przymiotnik „prawy” (yāšār) stoi w liczbie pojedynczej z czasownikiem w liczbie mnogiej („prawi będą oglądać”), a poetycka forma sufiksowa pānêmô („Jego oblicze” lub „ich oblicze”) bywa rozumiana jako „prawi ujrzą Jego oblicze” albo „Jego oblicze patrzy na prawego”."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.11.1-7",
+      "verseRange": "1–7",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Co jest moim punktem odniesienia, kiedy walą się ludzkie fundamenty?",
+      "guidance": "Na pytanie przerażonych doradców: „Gdy fundamenty zostają zburzone, cóż może uczynić sprawiedliwy?”, Psalm 11 odpowiada jednym spojrzeniem w górę: PAN jest w Swojej świątyni, Jego tron w niebiosach nie drży.",
+      "prayerFocus": "PANIE, Ty kochasz sprawiedliwość i patrzysz na synów ludzkich; spraw, bym z czystym sercem oglądał Twoje oblicze."
+    }
+  ],
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "Fundamenty i tron PANA w świątyni"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.11.1",
+      "text": "Nagłówek masorecki: „Dla prowadzącego chór. Psalm Dawida”. W w. 1 brakuje 1 tokenu Ketiv/Qere między „do mojej duszy” a „na waszą górę jak ptak” w lokalnym pliku data/bible/PSA_11.json."
+    }
+  ]
+}

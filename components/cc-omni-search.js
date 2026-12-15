@@ -4281,7 +4281,8 @@
       if (isTodayQuery && todayDayNum) {
         const dayStr = String(todayDayNum);
         const dayPadded = todayDayNum < 10 ? '0' + todayDayNum : String(todayDayNum);
-        if (normTitle.includes(dayStr) || normTags.includes(dayStr) || itemUrl.includes(`dzien-${dayPadded}`)) {
+        const dayRegex = new RegExp('(?:dzien|lekcja)\\s*0?' + dayStr + '(?!\\d)');
+        if (dayRegex.test(normTitle) || dayRegex.test(normTags) || itemUrl.includes(`dzien-${dayPadded}`)) {
           score += 55;
         }
       }

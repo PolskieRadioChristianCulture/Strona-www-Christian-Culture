@@ -1,0 +1,204 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmow",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 15",
+  "chapter": 15,
+  "chapterTitle": "Psalm 15",
+  "expectedVerseCount": 5,
+  "edition": "bcc-pl",
+  "revision": "0.6.0",
+  "status": "draft",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": false,
+  "allowUnreviewedPreview": false,
+  "allowUnreviewedPublication": false,
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-14",
+  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów), bezpośredni przekład z hebrajskiego WLC / OSHB (BCC-DEC-002, BCC-DEC-004, BCC-DEC-005), oczekuje na przegląd L0 i niezależną recenzję.",
+  "ketivQereAuditStatus": "COMPLETE_LOCAL_WLC",
+  "superscription": {
+    "text": "Psalm Dawida.",
+    "hebrewFocus": "מִזְמ֗וֹר לְדָ֫וִ֥ד",
+    "transliteration": "miz.Mor le.Da.Vid",
+    "literalGloss": "a psalm Dawid",
+    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_15.json)."
+  },
+  "verses": [
+    {
+      "id": "PSA.15.1",
+      "number": 1,
+      "text": "PANIE, kto będzie gościł w Twoim namiocie? Kto zamieszka na Twojej świętej górze?",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.15.1"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.15.1-5"
+      ],
+      "pericope": "Kto zamieszka na świętej górze PANA?",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.15.2",
+      "number": 2,
+      "text": "Ten, kto postępuje nieskazitelnie, czyni sprawiedliwość i mówi prawdę w swoim sercu;",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.15.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa15.tamim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.15.1-5"
+      ]
+    },
+    {
+      "id": "PSA.15.3",
+      "number": 3,
+      "text": "kto nie obmawia swoim językiem, nie wyrządza swojemu bliźniemu zła i zniewagi nie rzuca na swojego bliskiego;",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.15.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.15.1-5"
+      ]
+    },
+    {
+      "id": "PSA.15.4",
+      "number": 4,
+      "text": "kto gardzi w swoich oczach człowiekiem odrzuconym przez prawość, a szanuje bojących się PANA; kto przysiągł choćby na własną szkodę i nie zmienia słowa;",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.15.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.15.1-5"
+      ]
+    },
+    {
+      "id": "PSA.15.5",
+      "number": 5,
+      "text": "kto swojego srebra nie pożycza na lichwę i łapówki przeciw niewinnemu nie bierze. Kto tak postępuje, nie zachwieje się na wieki!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.15.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.15.1-5"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.15.0",
+      "verseId": "PSA.15.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִזְמ֗וֹר לְדָ֫וִ֥ד",
+      "transliteration": "miz.Mor le.Da.Vid",
+      "literalGloss": "a psalm Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.15.1",
+      "verseId": "PSA.15.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְ֭הֹוָה מִי־ יָג֣וּר בְּאָהֳלֶ֑ךָ מִֽי־ יִ֝שְׁכֹּ֗ן בְּהַ֣ר קָדְשֶֽׁךָ",
+      "transliteration": "Yah.weh mi- ya.Gur be.'o.ho.Le.kha mi- yish.Kon be.Har kod.She.cha",
+      "literalGloss": "JHWH (PAN) kto? przebywać obcy namiot kto? mieszkać góra świętość",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.15.2",
+      "verseId": "PSA.15.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הוֹלֵ֣ךְ תָּ֭מִים וּפֹעֵ֥ל צֶ֑דֶק וְדֹבֵ֥ר אֱ֝מֶ֗ת בִּלְבָבֽוֹ",
+      "transliteration": "ho.Lekh Ta.mim u.fo.'El Tze.dek ve.do.Ver 'e.Met bil.va.Vo",
+      "literalGloss": "iść/chodzić nieskazitelny one who does sprawiedliwość mówić prawda serce",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.15.3",
+      "verseId": "PSA.15.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לֹֽא־ רָגַ֨ל׀ עַל־ לְשֹׁנ֗וֹ לֹא־ עָשָׂ֣ה לְרֵעֵ֣הוּ רָעָ֑ה וְ֝חֶרְפָּ֗ה לֹא־ נָשָׂ֥א עַל־ קְרֹֽבוֹ",
+      "transliteration": "lo'- ra.Gal 'al- le.sho.No lo'- 'a.Sah le.re.'E.hu ra.'Ah ve.cher.Pah lo'- na.Sa' 'al- ke.Ro.ov",
+      "literalGloss": "nie he takes slander na/nad język nie czynić/robić bliźni zło/zły reproach nie nieść/podnosić na/nad kinsman",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.15.4",
+      "verseId": "PSA.15.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "נִבְזֶ֤ה׀ בְּֽעֵ֘ינָ֤יו נִמְאָ֗ס וְאֶת־ יִרְאֵ֣י יְהוָ֣ה יְכַבֵּ֑ד נִשְׁבַּ֥ע לְ֝הָרַ֗ע וְלֹ֣א יָמִֽר",
+      "transliteration": "niv.Zeh be.'Ei.Nav nim.'As ve.'Et yir.'Ei Yah.weh ye.kha.Bed nish.Ba' le.ha.Ra' ve.Lo' ya.Mir",
+      "literalGloss": "gardzić oko a rejected person (dopełnienie) those fearing JHWH (PAN) he honors przysięgać być złym nie he changes",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.15.5",
+      "verseId": "PSA.15.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כַּסְפּ֤וֹ׀ לֹא־ נָתַ֣ן בְּנֶשֶׁךְ֮ וְשֹׁ֥חַד עַל־ נָקִ֗י לֹ֥א לָ֫קָ֥ח עֹֽשֵׂה־ אֵ֑לֶּה לֹ֖א יִמּ֣וֹט לְעוֹלָֽם",
+      "transliteration": "kas.Po lo'- na.Tan be.ne.sheKh ve.Sho.chad 'al- na.Ki lo' la.Kach 'o.seh- 'E.leh lo' yi.Mot le.'o.Lam",
+      "literalGloss": "srebro nie dawać for a bribe na/nad the innocent nie brać czynić/robić ci/te nie he will be shaken wieczność/na wieki",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa15.tamim",
+      "term": "הוֹלֵךְ תָּמִים (hôlēḵ tāmîm)",
+      "verseRefs": [
+        "PSA.15.2"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Tāmîm oznacza spójność, prawość i nieskazitelność serca — życie bez pęknięcia między wiarą w świątyni a uczciwością wobec bliźniego."
+    }
+  ],
+  "variants": [],
+  "reflections": [
+    {
+      "id": "refl.PSA.15.1-5",
+      "verseRange": "1–5",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy moja rozmowa, wierność obietnicom i stosunek do pieniędzy pasują do gości Bożego namiotu?",
+      "guidance": "Psalm 15 łączy bliskość z Bogiem („gościć w Twoim namiocie”) ze zwyczajną codziennością: prawdą w sercu, brakiem plotki, dotrzymywaniem kosztownego słowa i czystymi rękami.",
+      "prayerFocus": "PANIE, ukształtuj we mnie serce prawe, które mówi prawdę i dotrzymuje słowa, abym trwał blisko Ciebie."
+    }
+  ],
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "Kto zamieszka na świętej górze PANA?"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.15.1",
+      "text": "Nagłówek masorecki: „Psalm Dawida”. W w. 4 wyrażenie „przysiągł na własną szkodę i nie zmienia” (nišbaʿ lehāraʿ welōʾ yāmîr) podkreśla wierność danemu słowu nawet wtedy, gdy okazuje się ono kosztowne."
+    }
+  ]
+}

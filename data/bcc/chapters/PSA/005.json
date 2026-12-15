@@ -1,0 +1,408 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmow",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 5",
+  "chapter": 5,
+  "chapterTitle": "Psalm 5",
+  "expectedVerseCount": 12,
+  "edition": "bcc-pl",
+  "revision": "0.6.0",
+  "status": "draft",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": false,
+  "allowUnreviewedPreview": false,
+  "allowUnreviewedPublication": false,
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-14",
+  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów). Uwaga: zawiera werset(y) PSA.5.8 z brakiem tokenu Ketiv/Qere w lokalnym data/bible/PSA (status BLOCKED przed in_review).",
+  "ketivQereAuditStatus": "BLOCKED_MISSING_LOCAL_KQ_TOKEN",
+  "blockedVerses": [
+    "PSA.5.8"
+  ],
+  "superscription": {
+    "text": "Dla prowadzącego chór; na flety. Psalm Dawida.",
+    "hebrewFocus": "לַמְנַצֵּ֥חַ אֶֽל־ הַנְּחִיל֗וֹת מִזְמ֥וֹר לְדָוִֽד",
+    "transliteration": "lam.na.Tze.ach 'el- ha.ne.chi.Lot miz.Mor le.da.Vid",
+    "literalGloss": "to the do/ku [ten/ta/to] a psalm Dawid",
+    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_05.json)."
+  },
+  "verses": [
+    {
+      "id": "PSA.5.1",
+      "number": 1,
+      "text": "Nakłoń ucha ku moim słowom, PANIE, zrozum moje ciche westchnienie.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.5.1"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.5.1-7"
+      ],
+      "pericope": "Poranna modlitwa i wejście do domu PANA",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.5.2",
+      "number": 2,
+      "text": "Wsłuchaj się w głos mojego wołania o pomoc, mój Królu i mój Boże, bo do Ciebie się modlę.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.5.2"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.5.1-7"
+      ]
+    },
+    {
+      "id": "PSA.5.3",
+      "number": 3,
+      "text": "PANIE, o poranku słyszysz mój głos; o poranku przedstawiam Ci moją modlitwę i wypatruję.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.5.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.5.1-7"
+      ]
+    },
+    {
+      "id": "PSA.5.4",
+      "number": 4,
+      "text": "Bo Ty nie jesteś Bogiem, który ma upodobanie w niegodziwości; zły nie zamieszka u Ciebie jako gość.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.5.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.5.1-7"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.5.5",
+      "number": 5,
+      "text": "Zuchwali nie ostoją się przed Twoimi oczami; nienawidzisz wszystkich czyniących nieprawość.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.5.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.5.1-7"
+      ]
+    },
+    {
+      "id": "PSA.5.6",
+      "number": 6,
+      "text": "Wytracisz mówiących kłamstwo; człowiekiem krwi i podstępu brzydzi się PAN.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.5.6"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.5.1-7"
+      ]
+    },
+    {
+      "id": "PSA.5.7",
+      "number": 7,
+      "text": "Ja zaś dzięki obfitości Twojej wiernej miłości wejdę do Twojego domu, pokłonię się ku przybytkowi Twojej świętości w bojaźni przed Tobą.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.5.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa5.chesed"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.5.1-7"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.5.8",
+      "number": 8,
+      "text": "PANIE, prowadź mnie w Twojej sprawiedliwości ze względu na moich przeciwników; [… — do weryfikacji WLC Ketiv/Qere] przede mną Twoją drogę.",
+      "status": "blocked_kq",
+      "sourceRefs": [
+        "original.PSA.5.8"
+      ],
+      "variants": [
+        "variant.PSA.5.8.kq"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.5.8-12"
+      ],
+      "pericope": "Prowadzenie w prawości i tarcza przychylności",
+      "paragraphStart": true,
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.5.9",
+      "number": 9,
+      "text": "Bo w ich ustach nie ma nic pewnego, ich wnętrze to zagłada; otwartym grobem jest ich gardło, swoim językiem pochlebiają.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.5.9"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.5.8-12"
+      ]
+    },
+    {
+      "id": "PSA.5.10",
+      "number": 10,
+      "text": "Uznaj ich za winnych, Boże! Niech upadną przez własne zamysły; z powodu mnóstwa ich przestępstw odrzuć ich, bo zbuntowali się przeciwko Tobie.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.5.10"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.5.8-12"
+      ]
+    },
+    {
+      "id": "PSA.5.11",
+      "number": 11,
+      "text": "A niech radują się wszyscy, którzy w Tobie szukają schronienia; na wieki niech wykrzykują z radości! Osłaniaj ich, a rozweselą się w Tobie ci, którzy kochają Twoje imię.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.5.11"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.5.8-12"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.5.12",
+      "number": 12,
+      "text": "Bo Ty błogosławisz sprawiedliwemu, PANIE; jak wielką tarczą otaczasz go przychylnością.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.5.12"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.5.8-12"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.5.0",
+      "verseId": "PSA.5.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּ֥חַ אֶֽל־ הַנְּחִיל֗וֹת מִזְמ֥וֹר לְדָוִֽד",
+      "transliteration": "lam.na.Tze.ach 'el- ha.ne.chi.Lot miz.Mor le.da.Vid",
+      "literalGloss": "to the do/ku [ten/ta/to] a psalm Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.5.1",
+      "verseId": "PSA.5.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֲמָרַ֖י הַאֲזִ֥ינָה׀ יְהוָ֗ה בִּ֣ינָה הֲגִֽיגִי",
+      "transliteration": "'a.ma.Rai ha.'a.Zi.nah Yah.weh Bi.nah ha.Gi.gi",
+      "literalGloss": "words give ear to JHWH (PAN) rozumieć sighing",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.5.2",
+      "verseId": "PSA.5.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הַקְשִׁ֤יבָה׀ לְק֬וֹל שַׁוְעִ֗י מַלְכִּ֥י וֵאלֹהָ֑י כִּֽי־ אֵ֝לֶ֗יךָ אֶתְפַּלָּֽל",
+      "transliteration": "hak.Shi.vah le.Kol shav.'I mal.Ki ve.lo.Hai ki- 'e.Lei.kha 'et.pa.Lal",
+      "literalGloss": "pay attention głos cry for help król Bóg bo/że/gdy do/ku I pray",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.5.3",
+      "verseId": "PSA.5.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְֽהוָ֗ה בֹּ֭קֶר תִּשְׁמַ֣ע קוֹלִ֑י בֹּ֥קֶר אֶֽעֱרָךְ־ לְ֝ךָ֗ וַאֲצַפֶּֽה",
+      "transliteration": "Yah.weh Bo.ker tish.Ma' ko.Li Bo.ker 'e.'e.rokh- le.kha va.'a.tza.Peh",
+      "literalGloss": "JHWH (PAN) poranek słuchać/słyszeć głos poranek I arrange twój/tobie so",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.5.4",
+      "verseId": "PSA.5.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּ֤י׀ לֹ֤א אֵֽל־ חָפֵ֘ץ רֶ֥שַׁע׀ אָ֑תָּה לֹ֖א יְגֻרְךָ֣ רָֽע",
+      "transliteration": "ki lo' 'el- cha.Fetz Re.sha' 'A.tah lo' ye.gur.Kha Ra'",
+      "literalGloss": "bo/że/gdy nie Bóg/bóg desirous of wickedness ty nie przebywać obcy zło/zły",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.5.5",
+      "verseId": "PSA.5.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לֹֽא־ יִתְיַצְּב֣וּ הֽ֭וֹלְלִים לְנֶ֣גֶד עֵינֶ֑יךָ שָׂ֝נֵ֗אתָ כָּל־ פֹּ֥עֲלֵי אָֽוֶן",
+      "transliteration": "lo'- yit.ya.tze.Vu Ho.lim le.Ne.ged 'ei.Nei.kha Sa.Ne.ta kol- Po.'a.lei 'A.ven",
+      "literalGloss": "nie stanąć chwalić przed oko nienawidzić wszystko/każdy those who do of wickedness",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.5.6",
+      "verseId": "PSA.5.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תְּאַבֵּד֮ דֹּבְרֵ֪י כָ֫זָ֥ב אִישׁ־ דָּמִ֥ים וּמִרְמָ֗ה יְתָ֘עֵ֥ב׀ יְהוָֽה",
+      "transliteration": "te.'a.Bed doe.Rei kha.Zav 'ish- da.Mim u.mir.Mah ye.Ta.'Ev Yah.weh",
+      "literalGloss": "ginąć mówić of falsehood mąż/człowiek krew podstęp he abhors JHWH (PAN)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.5.7",
+      "verseId": "PSA.5.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַאֲנִ֗י בְּרֹ֣ב חַ֭סְדְּךָ אָב֣וֹא בֵיתֶ֑ךָ אֶשְׁתַּחֲוֶ֥ה אֶל־ הֵֽיכַל־ קָ֝דְשְׁךָ֗ בְּיִרְאָתֶֽךָ",
+      "transliteration": "va.'a.Ni be.Ro Chas.de.kha 'a.Vo' vei.Te.kha 'esh.ta.cha.Veh 'el- hei.khal- kod.she.cha be.yir.'a.Te.kha",
+      "literalGloss": "ja obfitość łaska/miłosierdzie wchodzić/przychodzić dom I will bow down do/ku the temple of świętość bojaźń",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.5.8",
+      "verseId": "PSA.5.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהוָ֤ה׀ נְחֵ֬נִי בְצִדְקָתֶ֗ךָ לְמַ֥עַן שׁוֹרְרָ֑י לְפָנַ֣י דַּרְכֶּֽךָ",
+      "transliteration": "Yah.weh ne.Che.ni ve.tzid.ka.Te.cha le.Ma.'an sho.Rai le.fa.Nai dar.Ke.kha",
+      "literalGloss": "JHWH (PAN) prowadzić sprawiedliwość aby/ze względu na enemies oblicze/przed droga",
+      "verificationStatus": "BLOCKED — częściowy: w lokalnym data/bible/PSA brak 1 tokenu Ketiv/Qere (wymaga uzupełnienia z pełnego WLC/OSHB)"
+    },
+    {
+      "id": "original.PSA.5.9",
+      "verseId": "PSA.5.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּ֤י אֵ֪ין בְּפִ֡יהוּ נְכוֹנָה֮ קִרְבָּ֪ם הַ֫וּ֥וֹת קֶֽבֶר־ פָּת֥וּחַ גְּרוֹנָ֑ם לְ֝שׁוֹנָ֗ם יַחֲלִֽיקוּן",
+      "transliteration": "ki 'ein be.Fi.hu ne.kho.Nah kir.Bam ha.Vot ke.ver- pa.Tu.ach ge.ro.Nam le.sho.Nam ya.cha.Li.kun",
+      "literalGloss": "bo/że/gdy nie ma usta przygotować/utwierdzić wnętrze is destructions grób otworzyć throat język they speak flattery",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.5.10",
+      "verseId": "PSA.5.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הַֽאֲשִׁימֵ֨ם׀ אֱֽלֹהִ֗ים יִפְּלוּ֮ מִֽמֹּעֲצ֪וֹתֵ֫יהֶ֥ם בְּרֹ֣ב פִּ֭שְׁעֵיהֶם הַדִּיחֵ֑מוֹ כִּי־ מָ֥רוּ בָֽךְ",
+      "transliteration": "ha.'a.shi.Mem 'elo.Him yi.pe.Lu mi.mo.'a.Tzo.Tei.Hem be.Ro Pish.'ei.hem ha.di.Che.mov ki- Ma.ru Vakh",
+      "literalGloss": "hold guilty Bóg upaść from obfitość występek banish bo/że/gdy buntować się twój/tobie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.5.11",
+      "verseId": "PSA.5.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְיִשְׂמְח֨וּ כָל־ ח֪וֹסֵי בָ֡ךְ לְעוֹלָ֣ם יְ֭רַנֵּנוּ וְתָסֵ֣ךְ עָלֵ֑ימוֹ וְֽיַעְלְצ֥וּ בְ֝ךָ֗ אֹהֲבֵ֥י שְׁמֶֽךָ",
+      "transliteration": "ve.yis.me.Chu khol- Cho.sei vakh le.'o.Lam Ye.ra.ne.nu ve.ta.Sekh 'a.Lei.mov ve.ya'.le.Tzu ve.kha 'o.ha.Vei she.Me.kha",
+      "literalGloss": "let them rejoice wszystko/każdy those who seek refuge twój/tobie wieczność/na wieki let them shout for joy you may cover na/nad let them exult twój/tobie kochać imię",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.5.12",
+      "verseId": "PSA.5.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּֽי־ אַתָּה֮ תְּבָרֵ֪ךְ צַ֫דִּ֥יק יְהוָ֑ה כַּ֝צִּנָּ֗ה רָצ֥וֹן תַּעְטְרֶֽנּוּ",
+      "transliteration": "ki- 'a.Tah te.va.Rekh tza.Dik Yah.weh ka.tzi.Nah ra.Tzon ta'.te.Re.nu",
+      "literalGloss": "bo/że/gdy ty błogosławić sprawiedliwy JHWH (PAN) like the upodobanie you surround",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa5.chesed",
+      "term": "בְּרֹב חַסְדְּךָ (berōv ḥasdeḵā — od חֶסֶד)",
+      "verseRefs": [
+        "PSA.5.7"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Psalmista wchodzi do Bożej obecności nie na podstawie własnej zasługi, lecz „dzięki obfitości Twojej wiernej miłości” (ḥesed, wg BCC_LEXICON.json)."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.5.8.kq",
+      "verseId": "PSA.5.8",
+      "title": "BLOCKED — brak tokenu Ketiv/Qere w lokalnym data/bible/PSA_05.json (w. 8)",
+      "note": "W lokalnym pliku interlinearnym data/bible/PSA_05.json przed słowami „לְפָנַי דַּרְכֶּךָ” („przede mną Twoją drogę”) brakuje czasownika Ketiv/Qere. Zgodnie z pkt 5.3 i 26 Konstytucji BCC werset oznaczono jako BLOCKED do czasu uzupełnienia z pełnego korpusu WLC/OSHB."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.5.1-7",
+      "verseRange": "1–7",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Z czym przychodzę do Boga dziś rano — czy wypatruję Jego odpowiedzi?",
+      "guidance": "Psalm 5 trzyma razem dwie prawdy: świętość Boga, która nie znosi kłamstwa ani okrucieństwa, oraz obfitość Jego wiernej miłości, która otwiera przed człowiekiem drzwi Jego domu.",
+      "prayerFocus": "Mój Królu i mój Boże, o poranku przynoszę Ci moje ciche westchnienia i ufam Twojej wiernej miłości."
+    },
+    {
+      "id": "refl.PSA.5.8-12",
+      "verseRange": "8–12",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy pozwalam PANU wyprostować moją dzisiejszą ścieżkę?",
+      "guidance": "Przychylność PANA w w. 12 jest porównana do wielkiej pawęży (ṣinnâ) — tarczy okrywającej całego człowieka.",
+      "prayerFocus": "PANIE, wyrównaj przede mną Twoją drogę i osłoń moje serce Twoją przychylnością."
+    }
+  ],
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "Poranna modlitwa i wejście do domu PANA"
+    },
+    {
+      "verseNumber": 8,
+      "title": "Prowadzenie w prawości i tarcza przychylności"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.5.1",
+      "text": "Nagłówek masorecki: „Dla prowadzącego chór; na flety (hebr. neḥîlôt — prawdopodobnie instrumenty dęte). Psalm Dawida”. W w. 7 „Twój dom” oznacza miejsce Bożej obecności (namiot spotkania lub świątynię)."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "verseId": "PSA.5.8",
+      "text": "Miejsce wymagające weryfikacji WLC Ketiv/Qere: w lokalnym źródle interlinearnym pominięto czasownik przed „przede mną Twoją drogę”."
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmow",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 2",
+  "chapter": 2,
+  "chapterTitle": "Psalm 2",
+  "expectedVerseCount": 12,
+  "edition": "bcc-pl",
+  "revision": "0.6.0",
+  "status": "draft",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": false,
+  "allowUnreviewedPreview": false,
+  "allowUnreviewedPublication": false,
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-14",
+  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów), bezpośredni przekład z hebrajskiego WLC / OSHB (BCC-DEC-002, BCC-DEC-004, BCC-DEC-005), oczekuje na przegląd L0 i niezależną recenzję.",
+  "ketivQereAuditStatus": "COMPLETE_LOCAL_WLC",
+  "verses": [
+    {
+      "id": "PSA.2.1",
+      "number": 1,
+      "text": "Dlaczego burzą się narody, a ludy snują marne zamysły?",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.2.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa2.hagah_riq"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.2.1-6"
+      ],
+      "pericope": "Bunt narodów i śmiech Wszechmocnego",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.2.2",
+      "number": 2,
+      "text": "Stają królowie ziemi i władcy naradzają się wspólnie przeciwko PANU i przeciwko Jego Pomazańcowi:",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.2.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa2.mashiach"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.2.1-6"
+      ]
+    },
+    {
+      "id": "PSA.2.3",
+      "number": 3,
+      "text": "„Zerwijmy Ich więzy i zrzućmy z siebie Ich powrozy!”",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.2.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.2.1-6"
+      ]
+    },
+    {
+      "id": "PSA.2.4",
+      "number": 4,
+      "text": "Zasiadający w niebiosach śmieje się, Pan szydzi z nich.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.2.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa2.adonai"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.2.1-6"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.2.5",
+      "number": 5,
+      "text": "Wtedy przemówi do nich w Swoim gniewie i w Swoim płonącym gniewie przerazi ich:",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.2.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.2.1-6"
+      ]
+    },
+    {
+      "id": "PSA.2.6",
+      "number": 6,
+      "text": "„To Ja ustanowiłem Mojego króla na Syjonie, Mojej świętej górze!”",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.2.6"
+      ],
+      "variants": [
+        "variant.PSA.2.6.lxx"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.2.1-6"
+      ]
+    },
+    {
+      "id": "PSA.2.7",
+      "number": 7,
+      "text": "Ogłoszę postanowienie PANA: On rzekł do mnie: „Ty jesteś Moim Synem; Ja dziś Ciebie zrodziłem.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.2.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa2.yalad"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.2.7-12"
+      ],
+      "pericope": "Dekret PANA dla Jego Pomazańca",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.2.8",
+      "number": 8,
+      "text": "Proś Mnie, a dam Ci narody jako Twoje dziedzictwo i krańce ziemi jako Twoją posiadłość.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.2.8"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.2.7-12"
+      ]
+    },
+    {
+      "id": "PSA.2.9",
+      "number": 9,
+      "text": "Rozbijesz je żelaznym berłem, jak naczynie garncarza je potrzaskasz”.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.2.9"
+      ],
+      "variants": [
+        "variant.PSA.2.9.roah"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.2.7-12"
+      ],
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.2.10",
+      "number": 10,
+      "text": "Teraz więc, królowie, okażcie rozsądek! Przyjmijcie przestrogę, sędziowie ziemi!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.2.10"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.2.7-12"
+      ],
+      "pericope": "Wezwanie do królów ziemi",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.2.11",
+      "number": 11,
+      "text": "Służcie PANU z bojaźnią i radujcie się ze drżeniem.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.2.11"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.2.7-12"
+      ]
+    },
+    {
+      "id": "PSA.2.12",
+      "number": 12,
+      "text": "Ucałujcie Syna, aby nie zapłonął gniewem i nie zginęlibyście w drodze, bo wnet rozgorzeje Jego gniew. Szczęśliwi wszyscy, którzy w Nim szukają schronienia!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.2.12"
+      ],
+      "variants": [
+        "variant.PSA.2.12.bar"
+      ],
+      "studyRefs": [
+        "study.psa2.nashqu_bar",
+        "study.psa2.chasah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.2.7-12"
+      ],
+      "footnoteRef": 2
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.2.1",
+      "verseId": "PSA.2.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לָ֭מָּה רָגְשׁ֣וּ גוֹיִ֑ם וּ֝לְאֻמִּ֗ים יֶהְגּוּ־ רִֽיק",
+      "transliteration": "La.mah ra.ge.Shu go.Yim u.le.'u.Mim yeh.gu- Rik",
+      "literalGloss": "co? do they plot naród peoples do they devise? vanity",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.2.2",
+      "verseId": "PSA.2.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִ֥תְיַצְּב֨וּ׀ מַלְכֵי־ אֶ֗רֶץ וְרוֹזְנִ֥ים נֽוֹסְדוּ־ יָ֑חַד עַל־ יְ֝הוָה וְעַל־ מְשִׁיחֽוֹ",
+      "transliteration": "yit.ya.tze.Vu mal.khei- 'E.retz ve.roz.Nim nos.du- Ya.chad 'al- Yah.weh ve.'al- me.shi.Cho",
+      "literalGloss": "stanąć król ziemia/kraj rulers they seat themselves razem na/nad JHWH (PAN) na/nad anointed",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.2.3",
+      "verseId": "PSA.2.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "נְֽ֭נַתְּקָה אֶת־ מֽוֹסְרוֹתֵ֑ימוֹ וְנַשְׁלִ֖יכָה מִמֶּ֣נּוּ עֲבֹתֵֽימוֹ",
+      "transliteration": "Ne.na.te.kah 'et- mos.ro.Tei.mov ve.nash.Li.khah mi.Me.nu 'a.vo.Tei.mov",
+      "literalGloss": "let us tear off (dopełnienie) fetters rzucić z/od ropes",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.2.4",
+      "verseId": "PSA.2.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יוֹשֵׁ֣ב בַּשָּׁמַ֣יִם יִשְׂחָ֑ק אֲ֝דֹנָ֗י יִלְעַג־ לָֽמוֹ",
+      "transliteration": "yo.Shev ba.sha.Ma.yim yis.Chak 'a.do.Nai yil.'ag- la.mo",
+      "literalGloss": "mieszkać/siedzieć niebo he laughs Pan he mocks ich/im",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.2.5",
+      "verseId": "PSA.2.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אָ֤ז יְדַבֵּ֣ר אֵלֵ֣ימוֹ בְאַפּ֑וֹ וּֽבַחֲרוֹנ֥וֹ יְבַהֲלֵֽמוֹ",
+      "transliteration": "'az ye.da.Ber 'e.Lei.mov ve.'a.Po u.va.cha.ro.No ye.va.ha.Le.mov",
+      "literalGloss": "wtedy mówić do/ku nozdrza/gniew w he terrifies",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.2.6",
+      "verseId": "PSA.2.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַ֭אֲנִי נָסַ֣כְתִּי מַלְכִּ֑י עַל־ צִ֝יּ֗וֹן הַר־ קָדְשִֽׁי",
+      "transliteration": "Va.'a.ni na.Sakh.ti mal.Ki 'al- tzi.Yon har- kod.shi",
+      "literalGloss": "ja I have installed król na/nad Zion góra świętość",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.2.7",
+      "verseId": "PSA.2.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֲסַפְּרָ֗ה אֶֽ֫ל חֹ֥ק יְֽהוָ֗ה אָמַ֘ר אֵלַ֥י בְּנִ֥י אַ֑תָּה אֲ֝נִ֗י הַיּ֥וֹם יְלִדְתִּֽיךָ",
+      "transliteration": "'a.sa.pe.Rah 'el chok Yah.weh 'a.Mar 'e.Lai be.Ni 'A.tah 'a.Ni hai.Yom ye.lid.Ti.kha",
+      "literalGloss": "pisarz do/ku ustawa JHWH (PAN) mówić/rzec do/ku syn ty ja dzień rodzić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.2.8",
+      "verseId": "PSA.2.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שְׁאַ֤ל מִמֶּ֗נִּי וְאֶתְּנָ֣ה ג֭וֹיִם נַחֲלָתֶ֑ךָ וַ֝אֲחֻזָּתְךָ֗ אַפְסֵי־ אָֽרֶץ",
+      "transliteration": "she.'Al mi.Me.ni ve.'e.te.Nah Go.yim na.cha.la.Te.kha va.'a.chu.za.te.kha 'af.sei- 'A.retz",
+      "literalGloss": "pytać/prosić z/od dawać naród inheritance possession the ends of ziemia/kraj",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.2.9",
+      "verseId": "PSA.2.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תְּ֭רֹעֵם בְּשֵׁ֣בֶט בַּרְזֶ֑ל כִּכְלִ֖י יוֹצֵ֣ר תְּנַפְּצֵֽם",
+      "transliteration": "Te.ro.'em be.She.vet bar.Zel kikh.Li yo.Tzer te.na.pe.Tzem",
+      "literalGloss": "być złym plemię/berło żelazo naczynie/sprzęt a potter you will smash",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.2.10",
+      "verseId": "PSA.2.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְ֭עַתָּה מְלָכִ֣ים הַשְׂכִּ֑ילוּ הִ֝וָּסְר֗וּ שֹׁ֣פְטֵי אָֽרֶץ",
+      "transliteration": "Ve.'a.tah me.la.Khim has.Ki.lu hi.va.se.Ru Sho.fe.tei 'A.retz",
+      "literalGloss": "teraz król act prudently let yourselves be instructed sądzić ziemia/kraj",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.2.11",
+      "verseId": "PSA.2.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עִבְד֣וּ אֶת־ יְהוָ֣ה בְּיִרְאָ֑ה וְ֝גִ֗ילוּ בִּרְעָדָֽה",
+      "transliteration": "'iv.Du 'et- Yah.weh be.yir.'Ah ve.Gi.lu bir.'a.Dah",
+      "literalGloss": "służyć (dopełnienie) JHWH (PAN) bojaźń rejoice u/z",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.2.12",
+      "verseId": "PSA.2.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "נַשְּׁקוּ־ בַ֡ר פֶּן־ יֶאֱנַ֤ף׀ וְתֹ֬אבְדוּ דֶ֗רֶךְ כִּֽי־ יִבְעַ֣ר כִּמְעַ֣ט אַפּ֑וֹ אַ֝שְׁרֵ֗י כָּל־ ח֥וֹסֵי בֽוֹ",
+      "transliteration": "na.she.ku- var pen- ye.'e.Naf ve.Toe.du De.rekh ki- yiv.'Ar kim.'At 'a.Po 'ash.Rei kol- Cho.sei vo",
+      "literalGloss": "kiss syn aby nie he should be angry ginąć droga bo/że/gdy it burns mało nozdrza/gniew how blessed! wszystko/każdy those who seek refuge jego/mu",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa2.hagah_riq",
+      "term": "יֶהְגּוּ־רִיק (yehgû-rîq)",
+      "verseRefs": [
+        "PSA.2.1"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Ten sam czasownik הָגָה (hāgâ) co w Ps 1,2 („rozmyśla” nad Prawem) tutaj opisuje puste, bezowocne („marne”, rîq) pomruki buntu narodów."
+    },
+    {
+      "id": "study.psa2.mashiach",
+      "term": "מְשִׁיחוֹ (mešîḥô — od מָשִׁיחַ)",
+      "verseRefs": [
+        "PSA.2.2"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "„Jego Pomazaniec” (Mesjasz / gr. Christos) — król z rodu Dawida namaszczony przez Boga, a w pełnym świetle objawienia wskazujący na Jezusa Chrystusa (por. Dz 4,25–26)."
+    },
+    {
+      "id": "study.psa2.adonai",
+      "term": "אֲדֹנָי (ʾĂdōnāy) vs יְהוָה (YHWH)",
+      "verseRefs": [
+        "PSA.2.4"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "W w. 4 w tekście masoreckim występuje tytuł ʾĂdōnāy („Pan” — zapisany normalnym krojem), w odróżnieniu od tetragramu יְהוָה w w. 2, 7 i 11 (zapisanego wersalikami „PAN” zgodnie z decyzją BCC-DEC-004)."
+    },
+    {
+      "id": "study.psa2.yalad",
+      "term": "בְּנִי אַתָּה אֲנִי הַיּוֹם יְלִדְתִּיךָ",
+      "verseRefs": [
+        "PSA.2.7"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Formuła adopcji królewskiej i ojcowskiego przymierza w Izraelu, odniesiona w Nowym Testamencie do zmartwychwstania i wywyższenia Jezusa (Dz 13,33; Hbr 1,5; 5,5)."
+    },
+    {
+      "id": "study.psa2.nashqu_bar",
+      "term": "נַשְּׁקוּ־בַר (naššeqû-var)",
+      "verseRefs": [
+        "PSA.2.12"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Trudne, wielokrotnie dyskutowane sformułowanie: aramejsko-poetyckie bar („Syn”, por. Prz 31,2) daje „Ucałujcie Syna” (gest hołdu i wierności), natomiast hebrajskie bar („czysty / czystość”) oraz LXX skłaniały tłumaczy do „przyjmijcie pouczenie” lub „oddajcie pokłon w czystości”."
+    },
+    {
+      "id": "study.psa2.chasah",
+      "term": "חוֹסֵי בוֹ (ḥôsê vô — od חָסָה)",
+      "verseRefs": [
+        "PSA.2.12"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Dosł. „szukający schronienia w Nim” — obraz ukrycia się pod bezpiecznymi skrzydłami lub w twierdzy Boga."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.2.6.lxx",
+      "verseId": "PSA.2.6",
+      "title": "Wariant osoby mówiącej w w. 6 (WLC/MT vs LXX)",
+      "note": "Tekst masorecki (WLC) ma 1. osobę („Ja ustanowiłem Mojego króla na Syjonie”), natomiast Septuaginta oddaje wypowiedź w stronie biernej z perspektywy króla („Zostałem ustanowiony przez Niego królem...”)."
+    },
+    {
+      "id": "variant.PSA.2.9.roah",
+      "verseId": "PSA.2.9",
+      "title": "Wariant wokalizacji czasownika תְּרֹעֵם w w. 9 (רָעַע vs רָעָה)",
+      "note": "Wokalizacja masorecka (תְּרֹעֵם) wywodzi formę od רָעַע („rozbić / skruszyć”), co współgra z drugim członem wersetu („potrzaskasz”). Odczyt bez samogłosek (LXX, por. Ap 2,27; 12,5; 19,15) rozumie ten sam rdzeń jako רָעָה („paść / rządzić żelaznym berłem”)."
+    },
+    {
+      "id": "variant.PSA.2.12.bar",
+      "verseId": "PSA.2.12",
+      "title": "Wariant interpretacyjny i tekstualny w w. 12: נַשְּׁקוּ־בַר",
+      "note": "WLC: נַשְּׁקוּ־בַר („Ucałujcie Syna” — z użyciem formy bar jak w Prz 31,2). LXX i Wulgata mają „przyjmijcie pouczenie / karność” (δράξασθε παιδείας). Wymaga decyzji L0 w raporcie YELLOW."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.2.1-6",
+      "verseRange": "1–6",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy zgiełk świata zasłania mi dziś spokój Bożego tronu?",
+      "guidance": "Psalm 2 nie ukrywa ludzkiego buntu ani napięcia historii, ale pokazuje nieporównywalną dysproporcję między hałasem mocarstw a spokojem Boga, który panuje i ma swojego Pomazańca.",
+      "prayerFocus": "PANIE, kiedy wokół słychać niepokój i ludzkie plany przeciwko Tobie, zakotwicz moje serce w pewności Twojego panowania."
+    },
+    {
+      "id": "refl.PSA.2.7-12",
+      "verseRange": "7–12",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Jak wygląda moja dzisiejsza bojaźń PANA i szukanie w Nim schronienia?",
+      "guidance": "Psalm kończy się nie groźbą bez wyjścia, lecz zaproszeniem: szczęśliwi są wszyscy, którzy chowają się w Nim — drżenie szacunku łączy się tu z najgłębszą radością.",
+      "prayerFocus": "Panie Jezu, Synu Boga, oddaję Ci cześć z radością i drżeniem; Ty jesteś moim jedynym bezpiecznym schronieniem."
+    }
+  ],
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "Bunt narodów i śmiech Wszechmocnego"
+    },
+    {
+      "verseNumber": 7,
+      "title": "Dekret PANA dla Jego Pomazańca"
+    },
+    {
+      "verseNumber": 10,
+      "title": "Wezwanie do królów ziemi"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.2.9",
+      "text": "Tekst masorecki czyta „rozbijesz je” (od rdzenia rāʿaʿ); w Septuagincie i cytatach w Apokalipsie (Ap 2,27; 12,5; 19,15) ten sam zapis spółgłoskowy odczytano jako „będziesz je pasł / rządził nimi”."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "verseId": "PSA.2.12",
+      "text": "Wyrażenie „Ucałujcie Syna” (hebr./aram. naššeqû-var) oznacza akt czci i poddania się królowi ustanowionemu przez Boga; alternatywne tłumaczenie starożytnych przekładów (LXX): „Przyjmijcie pouczenie”."
+    }
+  ]
+}

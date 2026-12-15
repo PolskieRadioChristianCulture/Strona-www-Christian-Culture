@@ -1,0 +1,253 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmow",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 1",
+  "chapter": 1,
+  "chapterTitle": "Psalm 1",
+  "expectedVerseCount": 6,
+  "edition": "bcc-pl",
+  "revision": "0.6.0",
+  "status": "draft",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": false,
+  "allowUnreviewedPreview": false,
+  "allowUnreviewedPublication": false,
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-14",
+  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów), bezpośredni przekład z hebrajskiego WLC / OSHB (BCC-DEC-002, BCC-DEC-004, BCC-DEC-005), oczekuje na przegląd L0 i niezależną recenzję.",
+  "ketivQereAuditStatus": "COMPLETE_LOCAL_WLC",
+  "verses": [
+    {
+      "id": "PSA.1.1",
+      "number": 1,
+      "text": "Szczęśliwy człowiek, który nie poszedł za radą niegodziwych, na drodze grzeszników nie stanął i w gronie szyderców nie zasiadł,",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.1.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa1.ashrei"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.1.1-3"
+      ],
+      "pericope": "Dwie drogi człowieka",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.1.2",
+      "number": 2,
+      "text": "lecz w Prawie PANA ma upodobanie i nad Jego Prawem rozmyśla dniem i nocą.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.1.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa1.torah_hagah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.1.1-3"
+      ]
+    },
+    {
+      "id": "PSA.1.3",
+      "number": 3,
+      "text": "Będzie on jak drzewo zasadzone nad strumieniami wód, które wydaje swój owoc w swoim czasie, a jego liść nie więdnie; i wszystko, co uczyni, powiedzie się.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.1.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.1.1-3"
+      ]
+    },
+    {
+      "id": "PSA.1.4",
+      "number": 4,
+      "text": "Nie tak niegodziwi — oni są jak plewa, którą rozwiewa wiatr.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.1.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa1.ruach"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.1.4-6"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.1.5",
+      "number": 5,
+      "text": "Dlatego nie ostoją się niegodziwi na sądzie ani grzesznicy w zgromadzeniu sprawiedliwych.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.1.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.1.4-6"
+      ]
+    },
+    {
+      "id": "PSA.1.6",
+      "number": 6,
+      "text": "Bo PAN zna drogę sprawiedliwych, a droga niegodziwych zginie.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.1.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa1.yada"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.1.4-6"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.1.1",
+      "verseId": "PSA.1.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַ֥שְֽׁרֵי־ הָאִ֗ישׁ אֲשֶׁ֤ר׀ לֹ֥א הָלַךְ֮ בַּעֲצַ֪ת רְשָׁ֫עִ֥ים וּבְדֶ֣רֶךְ חַ֭טָּאִים לֹ֥א עָמָ֑ד וּבְמוֹשַׁ֥ב לֵ֝צִ֗ים לֹ֣א יָשָֽׁב",
+      "transliteration": "'Ash.rei- ha.'Ish 'a.Sher lo' ha.laKh ba.'a.Tzat re.Sha.'Im u.ve.De.rekh Cha.ta.'im lo' 'a.Mad u.ve.mo.Shav le.Tzim lo' ya.Shav",
+      "literalGloss": "how blessed! mąż/człowiek który/że nie iść/chodzić w bezbożny droga sinners nie stać w mockers nie mieszkać/siedzieć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.1.2",
+      "verseId": "PSA.1.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּ֤י אִ֥ם בְּתוֹרַ֥ת יְהוָ֗ה חֶ֫פְצ֥וֹ וּֽבְתוֹרָת֥וֹ יֶהְגֶּ֗ה יוֹמָ֥ם וָלָֽיְלָה",
+      "transliteration": "ki 'im be.to.Rat Yah.weh chef.Tzo u.ve.to.ra.To yeh.Geh yo.Mam va.La.ye.lah",
+      "literalGloss": "bo/że/gdy jeśli Prawo (Tora) JHWH (PAN) delight Prawo (Tora) he meditates by day noc",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.1.3",
+      "verseId": "PSA.1.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְֽהָיָ֗ה כְּעֵץ֮ שָׁת֪וּל עַֽל־ פַּלְגֵ֫י מָ֥יִם אֲשֶׁ֤ר פִּרְי֨וֹ׀ יִתֵּ֬ן בְּעִתּ֗וֹ וְעָלֵ֥הוּ לֹֽא־ יִבּ֑וֹל וְכֹ֖ל אֲשֶׁר־ יַעֲשֶׂ֣ה יַצְלִֽיחַ",
+      "transliteration": "ve.ha.Yah ke.'Etz sha.Tul 'al- pal.Gei Ma.yim 'a.Sher pir.Yo yi.Ten be.'i.To ve.'a.Le.hu lo'- yi.Bol ve.Khol 'a.Sher- ya.'a.Seh yatz.Li.ach",
+      "literalGloss": "być/stać się drzewo planted na/nad streams of woda który/że owoc dawać czas leafage nie it withers wszystko/każdy który/że czynić/robić powodzić się",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.1.4",
+      "verseId": "PSA.1.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לֹא־ כֵ֥ן הָרְשָׁעִ֑ים כִּ֥י אִם־ כַּ֝מֹּ֗ץ אֲֽשֶׁר־ תִּדְּפֶ֥נּוּ רֽוּחַ",
+      "transliteration": "lo'- khen ha.re.sha.'Im ki 'im- ka.Motz 'asher- ti.de.Fe.nu Ru.ach",
+      "literalGloss": "nie tak/dlatego bezbożny bo/że/gdy jeśli they are like the który/że it drives about duch/wiatr",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.1.5",
+      "verseId": "PSA.1.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עַל־ כֵּ֤ן׀ לֹא־ יָקֻ֣מוּ רְ֭שָׁעִים בַּמִּשְׁפָּ֑ט וְ֝חַטָּאִ֗ים בַּעֲדַ֥ת צַדִּיקִֽים",
+      "transliteration": "'al- ken lo'- ya.Ku.mu Re.sha.'im ba.mish.Pat ve.cha.ta.'Im ba.'a.Dat tza.di.Kim",
+      "literalGloss": "na/nad tak/dlatego nie wstać bezbożny sąd/prawo sinners w sprawiedliwy",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.1.6",
+      "verseId": "PSA.1.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּֽי־ יוֹדֵ֣עַ יְ֭הוָה דֶּ֣רֶךְ צַדִּיקִ֑ים וְדֶ֖רֶךְ רְשָׁעִ֣ים תֹּאבֵֽד",
+      "transliteration": "ki- yo.De.a' Yah.weh De.rekh tza.di.Kim ve.De.rekh re.sha.'Im to.Ved",
+      "literalGloss": "bo/że/gdy wiedzieć/poznać JHWH (PAN) droga sprawiedliwy droga bezbożny ginąć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa1.ashrei",
+      "term": "אַשְׁרֵי (ʾašrê)",
+      "verseRefs": [
+        "PSA.1.1"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Liczba mnoga konstrukcyjna od ʾešer — okrzyk zachwytu nad głębokim szczęściem i spełnieniem życia zakorzenionego w Bogu („O, jakże szczęśliwy!”). W tradycji polskiej często oddawane jako „błogosławiony” (por. Ps 2,12)."
+    },
+    {
+      "id": "study.psa1.torah_hagah",
+      "term": "תּוֹרָה (tôrâ) i הָגָה (hāgâ)",
+      "verseRefs": [
+        "PSA.1.2"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Tora oznacza pouczenie, wskazanie i Prawo PANA; czasownik hāgâ wskazuje na ciche powtarzanie, mruczenie i rozważanie Słowa na głos (kontrast do pustego knowania narodów w Ps 2,1, gdzie pada ten sam czasownik)."
+    },
+    {
+      "id": "study.psa1.ruach",
+      "term": "רוּחַ (rûaḥ)",
+      "verseRefs": [
+        "PSA.1.4"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Rzeczownik rûaḥ oznacza tu podmuch wiatru porywający lekką plewę (zgodność kontekstowa z Ps 1,4)."
+    },
+    {
+      "id": "study.psa1.yada",
+      "term": "יוֹדֵעַ (yôdēaʿ — od יָדַע)",
+      "verseRefs": [
+        "PSA.1.6"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Hebrajskie „znać” (yādaʿ) oznacza nie samą wiedzę teoretyczną, lecz osobistą troskę, bliskość i strzeżenie drogi sprawiedliwych przez PANA."
+    }
+  ],
+  "variants": [],
+  "reflections": [
+    {
+      "id": "refl.PSA.1.1-3",
+      "verseRange": "1–3",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Przy jakim źródle zapuszczam dziś korzenie mojego serca?",
+      "guidance": "Zastanów się, jakich głosów i rad słuchasz najczęściej. Rozważanie Prawa PANA dniem i nocą nie jest ciężarem, lecz codziennym piciem żywej wody, dzięki której życie wydaje owoc w swoim czasie.",
+      "prayerFocus": "PANIE, oderwij moje serce od jałowych dróg i zasadź mnie głęboko nad strumieniami Twojego Słowa."
+    },
+    {
+      "id": "refl.PSA.1.4-6",
+      "verseRange": "4–6",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy pamiętam, że PAN osobiście zna moją drogę?",
+      "guidance": "Słowo „zna” w Ps 1,6 niesie obietnicę czułej opieki: Bóg widzi każdy krok i nie myli drogi prawości z pozorami sukcesu.",
+      "prayerFocus": "Ojcze, prowadź mnie drogą, którą Ty znasz i strzeżesz, abym ostał się przed Tobą w prawdzie."
+    }
+  ],
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "Dwie drogi człowieka"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.1.1",
+      "text": "Hebrajskie אַשְׁרֵי (ʾašrê) oznacza pełnię szczęścia i duchowego rozkwitu człowieka idącego za Bogiem (tradycyjnie: „Błogosławiony”). Zwróć uwagę na trzy etapy oddalenia: iść za radą → stanąć na drodze → zasiąść na stałe."
+    }
+  ]
+}

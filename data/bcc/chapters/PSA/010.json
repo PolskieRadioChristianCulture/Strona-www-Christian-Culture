@@ -1,0 +1,545 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmow",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 10",
+  "chapter": 10,
+  "chapterTitle": "Psalm 10",
+  "expectedVerseCount": 18,
+  "edition": "bcc-pl",
+  "revision": "0.6.0",
+  "status": "draft",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": false,
+  "allowUnreviewedPreview": false,
+  "allowUnreviewedPublication": false,
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-14",
+  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów). Uwaga: zawiera werset(y) PSA.10.10, PSA.10.12 z brakiem tokenu Ketiv/Qere w lokalnym data/bible/PSA (status BLOCKED przed in_review).",
+  "ketivQereAuditStatus": "BLOCKED_MISSING_LOCAL_KQ_TOKEN",
+  "blockedVerses": [
+    "PSA.10.10",
+    "PSA.10.12"
+  ],
+  "verses": [
+    {
+      "id": "PSA.10.1",
+      "number": 1,
+      "text": "Dlaczego, PANIE, stoisz z daleka, ukrywasz się w czasach udręki?",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.10.1"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.10.1-11"
+      ],
+      "pericope": "Dlaczego stoisz z daleka, PANIE?",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.10.2",
+      "number": 2,
+      "text": "W pysze niegodziwego zapala się pościg za uciśnionym — niech zostaną schwytani w knowaniach, które obmyślili!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.10.2"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.10.1-11"
+      ]
+    },
+    {
+      "id": "PSA.10.3",
+      "number": 3,
+      "text": "Bo niegodziwy chełpi się pragnieniem swojej duszy, a chciwiec błogosławi samemu sobie — znieważając PANA.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.10.3"
+      ],
+      "variants": [
+        "variant.PSA.10.3.berek"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.10.1-11"
+      ]
+    },
+    {
+      "id": "PSA.10.4",
+      "number": 4,
+      "text": "Niegodziwy w wyniosłości swego oblicza nie szuka Go; „Nie ma Boga!” — to wszystkie jego myśli.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.10.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.10.1-11"
+      ]
+    },
+    {
+      "id": "PSA.10.5",
+      "number": 5,
+      "text": "Trwałe są jego drogi w każdym czasie; wysoko ponad nim są Twoje wyroki; wszystkich swoich przeciwników zbywa parsknięciem.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.10.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.10.1-11"
+      ]
+    },
+    {
+      "id": "PSA.10.6",
+      "number": 6,
+      "text": "Powiedział w swoim sercu: „Nie zachwieję się, z pokolenia na pokolenie nie spotka mnie zło”.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.10.6"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.10.1-11"
+      ]
+    },
+    {
+      "id": "PSA.10.7",
+      "number": 7,
+      "text": "Przekleństwem pełne są jego usta, podstępem i uciskiem; pod jego językiem trud i nieprawość.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.10.7"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.10.1-11"
+      ]
+    },
+    {
+      "id": "PSA.10.8",
+      "number": 8,
+      "text": "Zasiada w zasadzce pośród zagród, w ukryciu zabija niewinnego; jego oczy wypatrują bezbronnego.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.10.8"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.10.1-11"
+      ]
+    },
+    {
+      "id": "PSA.10.9",
+      "number": 9,
+      "text": "Czai się w ukryciu jak lew w swojej kryjówce, czai się, aby porwać uciśnionego; porywa uciśnionego, wciągając go w swoją sieć.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.10.9"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.10.1-11"
+      ]
+    },
+    {
+      "id": "PSA.10.10",
+      "number": 10,
+      "text": "Przycupnie, pochyli się — i wpadną w jego szpony [… — do weryfikacji WLC Ketiv/Qere].",
+      "status": "blocked_kq",
+      "sourceRefs": [
+        "original.PSA.10.10"
+      ],
+      "variants": [
+        "variant.PSA.10.10.kq"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.10.1-11"
+      ],
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.10.11",
+      "number": 11,
+      "text": "Powiedział w swoim sercu: „Zapomniał Bóg, zakrył Swoje oblicze, nigdy nie zobaczy!”",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.10.11"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.10.1-11"
+      ]
+    },
+    {
+      "id": "PSA.10.12",
+      "number": 12,
+      "text": "Powstań, PANIE! Boże, podnieś Twoją rękę, nie zapominaj o [… — do weryfikacji WLC Ketiv/Qere]!",
+      "status": "blocked_kq",
+      "sourceRefs": [
+        "original.PSA.10.12"
+      ],
+      "variants": [
+        "variant.PSA.10.12.kq"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.10.12-18"
+      ],
+      "pericope": "Król na wieki i obrońca sieroty",
+      "paragraphStart": true,
+      "footnoteRef": 3
+    },
+    {
+      "id": "PSA.10.13",
+      "number": 13,
+      "text": "Dlaczego niegodziwy znieważa Boga? Powiedział w swoim sercu: „Nie będziesz dochodził!”.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.10.13"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.10.12-18"
+      ]
+    },
+    {
+      "id": "PSA.10.14",
+      "number": 14,
+      "text": "Widziałeś! Bo Ty spoglądasz na trud i zgryzotę, aby wziąć je w Twoje ręce; Tobie powierza się bezbronny, sierocie Ty stałeś się pomocnikiem.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.10.14"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.10.12-18"
+      ]
+    },
+    {
+      "id": "PSA.10.15",
+      "number": 15,
+      "text": "Złam ramię niegodziwego i złego; dochodź jego niegodziwości, aż już nic nie znajdziesz.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.10.15"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.10.12-18"
+      ]
+    },
+    {
+      "id": "PSA.10.16",
+      "number": 16,
+      "text": "PAN jest Królem na wieki i na zawsze; zginęły narody z Jego ziemi.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.10.16"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.10.12-18"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.10.17",
+      "number": 17,
+      "text": "Pragnienie pokornych usłyszałeś, PANIE; utwierdzisz ich serce, nakłonisz Swoje ucho,",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.10.17"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.10.12-18"
+      ]
+    },
+    {
+      "id": "PSA.10.18",
+      "number": 18,
+      "text": "aby wymierzyć sprawiedliwość sierocie i uciśnionemu, by nigdy więcej nie siał postrachu śmiertelny człowiek z ziemi.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.10.18"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.10.12-18"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.10.1",
+      "verseId": "PSA.10.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לָמָ֣ה יְ֭הוָה תַּעֲמֹ֣ד בְּרָח֑וֹק תַּ֝עְלִ֗ים לְעִתּ֥וֹת בַּצָּרָֽה",
+      "transliteration": "la.Mah Yah.weh ta.'a.Mod be.ra.Chok ta'.Lim le.'i.Tot ba.tza.Rah",
+      "literalGloss": "co? JHWH (PAN) stać at do you hide? czas ucisk",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.10.2",
+      "verseId": "PSA.10.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בְּגַאֲוַ֣ת רָ֭שָׁע יִדְלַ֣ק עָנִ֑י יִתָּפְשׂ֓וּ׀ בִּמְזִמּ֖וֹת ז֣וּ חָשָֽׁבוּ",
+      "transliteration": "be.ga.'a.Vat Ra.sho' yid.Lak 'a.Ni yi.ta.fe.Su bim.zi.Mot zu cha.Sha.vu",
+      "literalGloss": "w bezbożny he hotly pursues the afflicted they are caught by which myśleć/zaliczyć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.10.3",
+      "verseId": "PSA.10.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּֽי־ הִלֵּ֣ל רָ֭שָׁע עַל־ תַּאֲוַ֣ת נַפְשׁ֑וֹ וּבֹצֵ֥עַ בֵּ֝רֵ֗ךְ נִ֘אֵ֥ץ׀ יְהוָֽה",
+      "transliteration": "ki- hi.Lel Ra.sho' 'al- ta.'a.Vat naf.Sho u.vo.Tze.a' be.Rekh ni.'Etz Yah.weh",
+      "literalGloss": "bo/że/gdy chwalić bezbożny na/nad the desire of dusza/życie one greedy for unjust gain błogosławić he spurns JHWH (PAN)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.10.4",
+      "verseId": "PSA.10.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "רָשָׁ֗ע כְּגֹ֣בַהּ אַ֭פּוֹ בַּל־ יִדְרֹ֑שׁ אֵ֥ין אֱ֝לֹהִ֗ים כָּל־ מְזִמּוֹתָֽיו",
+      "transliteration": "ra.Sha' ke.Goah 'a.po bal- yid.Rosh 'ein 'E.lo.Him kol- me.zi.mo.Tav",
+      "literalGloss": "bezbożny according to nozdrza/gniew not szukać nie ma Bóg wszystko/każdy thoughts",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.10.5",
+      "verseId": "PSA.10.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יָ֘חִ֤ילוּ בְּכָל־ עֵ֗ת מָר֣וֹם מִ֭שְׁפָּטֶיךָ מִנֶּגְדּ֑וֹ כָּל־ צ֝וֹרְרָ֗יו יָפִ֥יחַ בָּהֶֽם",
+      "transliteration": "ya.Chi.lu be.khol 'Et ma.Rom Mish.pa.tei.kha mi.neg.Do kol- tzo.Rav ya.Fi.ach ba.Hem",
+      "literalGloss": "they endure wszystko/każdy czas are height sąd/prawo przed wszystko/każdy ciemiężyć he breathes out ich/im",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.10.6",
+      "verseId": "PSA.10.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אָמַ֣ר בְּ֭לִבּוֹ בַּל־ אֶמּ֑וֹט לְדֹ֥ר וָ֝דֹ֗ר אֲשֶׁ֣ר לֹֽא־ בְרָֽע",
+      "transliteration": "'a.Mar be.li.bo bal- 'e.Mot le.Dor va.Dor 'a.Sher lo'- ve.Ra'",
+      "literalGloss": "mówić/rzec serce not I will be shaken pokolenie pokolenie który/że nie zło/zły",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.10.7",
+      "verseId": "PSA.10.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אָלָ֤ה פִּ֣יהוּ מָ֭לֵא וּמִרְמ֣וֹת וָתֹ֑ךְ תַּ֥חַת לְ֝שׁוֹנ֗וֹ עָמָ֥ל וָאָֽוֶן",
+      "transliteration": "'a.Lah Pi.hu Ma.le' u.mir.Mot va.Tokh Ta.chat le.sho.No 'a.Mal va.'A.ven",
+      "literalGloss": "a curse usta napełnić podstęp oppression pod/zamiast język trud wickedness",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.10.8",
+      "verseId": "PSA.10.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יֵשֵׁ֤ב׀ בְּמַאְרַ֬ב חֲצֵרִ֗ים בַּֽ֭מִּסְתָּרִים יַהֲרֹ֣ג נָקִ֑י עֵ֝ינָ֗יו לְֽחֵלְכָ֥ה יִצְפֹּֽנוּ",
+      "transliteration": "ye.Shev be.ma'.Rav cha.tze.Rim Ba.mis.ta.rim ya.ha.Rog na.Ki 'ei.Nav le.che.le.Khah yitz.Po.nu",
+      "literalGloss": "mieszkać/siedzieć w villages in the zabić the innocent oko for they lie hidden",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.10.9",
+      "verseId": "PSA.10.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יֶאֱרֹ֬ב בַּמִּסְתָּ֨ר׀ כְּאַרְיֵ֬ה בְסֻכֹּ֗ה יֶ֭אֱרֹב לַחֲט֣וֹף עָנִ֑י יַחְטֹ֥ף עָ֝נִ֗י בְּמָשְׁכ֥וֹ בְרִשְׁתּֽוֹ",
+      "transliteration": "ye.'e.Ro ba.mis.Tar ke.'ar.Yeh ve.su.Koh ye.'e.ro la.cha.Tof 'a.Ni yach.Tof 'a.Ni be.ma.she.Kho ve.rish.To",
+      "literalGloss": "he lies in wait in the lew w he lies in wait to the afflicted he seizes the afflicted when w",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.10.10",
+      "verseId": "PSA.10.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יָשֹׁ֑חַ וְנָפַ֥ל בַּ֝עֲצוּמָ֗יו",
+      "transliteration": "ya.Sho.ach ve.na.Fal ba.'a.tzu.Mav",
+      "literalGloss": "he is bowed down upaść among",
+      "verificationStatus": "BLOCKED — częściowy: w lokalnym data/bible/PSA brak 1 tokenu Ketiv/Qere (wymaga uzupełnienia z pełnego WLC/OSHB)"
+    },
+    {
+      "id": "original.PSA.10.11",
+      "verseId": "PSA.10.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אָמַ֣ר בְּ֭לִבּוֹ שָׁ֣כַֽח אֵ֑ל הִסְתִּ֥יר פָּ֝נָ֗יו בַּל־ רָאָ֥ה לָנֶֽצַח",
+      "transliteration": "'a.Mar be.li.bo Sha.khach 'El his.Tir pa.Nav bal- ra.'Ah la.Ne.tzach",
+      "literalGloss": "mówić/rzec serce zapomnieć Bóg/bóg ukryć oblicze/przed not widzieć na wieki",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.10.12",
+      "verseId": "PSA.10.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "קוּמָ֤ה יְהוָ֗ה אֵ֭ל נְשָׂ֣א יָדֶ֑ךָ אַל־ תִּשְׁכַּ֥ח",
+      "transliteration": "ku.Mah Yah.weh 'el ne.Sa' ya.De.kha 'al- tish.Kach",
+      "literalGloss": "wstać JHWH (PAN) Bóg/bóg nieść/podnosić ręka nie (zakaz) zapomnieć",
+      "verificationStatus": "BLOCKED — częściowy: w lokalnym data/bible/PSA brak 1 tokenu Ketiv/Qere (wymaga uzupełnienia z pełnego WLC/OSHB)"
+    },
+    {
+      "id": "original.PSA.10.13",
+      "verseId": "PSA.10.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עַל־ מֶ֤ה׀ נִאֵ֖ץ רָשָׁ֥ע׀ אֱלֹהִ֑ים אָמַ֥ר בְּ֝לִבּ֗וֹ לֹ֣א תִּדְרֹֽשׁ",
+      "transliteration": "'al- meh ni.'Etz ra.Sha' 'E.lo.Him 'a.Mar be.li.Bo lo' tid.Rosh",
+      "literalGloss": "na/nad co? has he spurned bezbożny Bóg mówić/rzec serce nie szukać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.10.14",
+      "verseId": "PSA.10.14",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "רָאִ֡תָה כִּֽי־ אַתָּ֤ה׀ עָ֘מָ֤ל וָכַ֨עַס׀ תַּבִּיט֮ לָתֵ֪ת בְּיָ֫דֶ֥ךָ עָ֭לֶיךָ יַעֲזֹ֣ב חֵלֶ֑כָה יָ֝ת֗וֹם אַתָּ֤ה׀ הָיִ֬יתָ עוֹזֵֽר",
+      "transliteration": "ra.'I.tah ki- 'a.Tah 'a.Mal va.Kha.'as ta.Bit la.Tet be.Ya.De.kha 'A.lei.kha ya.'a.Zo che.Le.khah ya.Tom 'a.Tah ha.Yi.ta o.Zer",
+      "literalGloss": "widzieć bo/że/gdy ty trud vexation you pay attention dawać ręka na/nad opuścić an unfortunate person the fatherless ty być/stać się pomagać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.10.15",
+      "verseId": "PSA.10.15",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שְׁ֭בֹר זְר֣וֹעַ רָשָׁ֑ע וָ֝רָ֗ע תִּֽדְרוֹשׁ־ רִשְׁע֥וֹ בַל־ תִּמְצָֽא",
+      "transliteration": "She.vor ze.Ro.a' ra.Sha' va.Ra' tid.ro.osh- rish.'O val- tim.Tza'",
+      "literalGloss": "łamać ramię bezbożny zło/zły szukać wickedness not znaleźć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.10.16",
+      "verseId": "PSA.10.16",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהוָ֣ה מֶ֭לֶךְ עוֹלָ֣ם וָעֶ֑ד אָבְד֥וּ ג֝וֹיִ֗ם מֵֽאַרְצֽוֹ",
+      "transliteration": "Yah.weh Me.lekh o.Lam va.'Ed 'a.ve.Du go.Yim me.'ar.tzo",
+      "literalGloss": "JHWH (PAN) król wieczność/na wieki ever ginąć naród ziemia/kraj",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.10.17",
+      "verseId": "PSA.10.17",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תַּאֲוַ֬ת עֲנָוִ֣ים שָׁמַ֣עְתָּ יְהוָ֑ה תָּכִ֥ין לִ֝בָּ֗ם תַּקְשִׁ֥יב אָזְנֶֽךָ",
+      "transliteration": "ta.'a.Vat 'a.na.Vim sha.Ma'.ta Yah.weh ta.Khin li.Bam tak.Shiv 'a.ze.Ne.kha",
+      "literalGloss": "the desire of humble people słuchać/słyszeć JHWH (PAN) przygotować/utwierdzić serce you cause to pay attention ucho",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.10.18",
+      "verseId": "PSA.10.18",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לִשְׁפֹּ֥ט יָת֗וֹם וָ֫דָ֥ךְ בַּל־ יוֹסִ֥יף ע֑וֹד לַעֲרֹ֥ץ אֱ֝נ֗וֹשׁ מִן־ הָאָֽרֶץ",
+      "transliteration": "lish.Pot ya.Tom va.Dakh bal- yo.Sif od la.'a.Rotz 'e.No.osh min- ha.'A.retz",
+      "literalGloss": "sądzić the fatherless the oppressed not dodać jeszcze drżeć człowiek z/od ziemia/kraj",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    }
+  ],
+  "studyNotes": [],
+  "variants": [
+    {
+      "id": "variant.PSA.10.3.berek",
+      "verseId": "PSA.10.3",
+      "title": "Składnia w. 3: וּבֹצֵעַ בֵּרֵךְ נִאֵץ יְהוָה",
+      "note": "Możliwe dwa podziały zdania: (a) „a chciwiec błogosławi sobie / chlubi się zyskiem, znieważając PANA”, lub (b) w tradycji rabinistycznej eufemizm (tiqqun sopherim) „złorzeczy/przeklina i znieważa PANA”."
+    },
+    {
+      "id": "variant.PSA.10.10.kq",
+      "verseId": "PSA.10.10",
+      "title": "BLOCKED — brak tokenu Ketiv/Qere w lokalnym data/bible/PSA_10.json (w. 10)",
+      "note": "W lokalnym pliku interlinearnym data/bible/PSA_10.json w. 10 kończy się po בַּעֲצוּמָיו (brak tokenu Ketiv/Qere). Zablokowane do uzupełnienia z pełnego WLC/OSHB."
+    },
+    {
+      "id": "variant.PSA.10.12.kq",
+      "verseId": "PSA.10.12",
+      "title": "BLOCKED — brak tokenu Ketiv/Qere w lokalnym data/bible/PSA_10.json (w. 12)",
+      "note": "W lokalnym pliku interlinearnym data/bible/PSA_10.json w. 12 kończy się czasownikiem אַל־תִּשְׁכַּח bez dopełnienia Ketiv/Qere. Zablokowane do uzupełnienia z pełnego WLC/OSHB."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.10.1-11",
+      "verseRange": "1–11",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Co robię w chwili, gdy mam wrażenie, że Bóg stoi z daleka?",
+      "guidance": "Psalm 10 nie tłumi pytania „Dlaczego?” — wylewa je wprost przed PANA, demaskując złudzenie bezkarności przemocy.",
+      "prayerFocus": "PANIE, kiedy wydaje się, że zło triumfuje w ukryciu, nie pozwól mi zwątpić w Twoją obecność."
+    },
+    {
+      "id": "refl.PSA.10.12-18",
+      "verseRange": "12–18",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Komu dziś mogę być pomocą tak, jak Bóg jest pomocnikiem dla sieroty?",
+      "guidance": "W. 14 mówi z niezwykłą bezpośredniością: „Widziałeś!”. Bóg nie tylko słyszy pragnienie pokornych, lecz sam bierze cudze cierpienie w Swoje ręce.",
+      "prayerFocus": "PANIE, Ty słyszysz pragnienie pokornych i umacniasz ich serce; weź w Swoje ręce moje troski i naucz mnie stawać po stronie bezbronnych."
+    }
+  ],
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "Dlaczego stoisz z daleka, PANIE?"
+    },
+    {
+      "verseNumber": 12,
+      "title": "Król na wieki i obrońca sieroty"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.10.1",
+      "text": "W Septuagincie (LXX) i Wulgacie Psalm 10 stanowi drugą część Psalmu 9 (wspólny akrostych), stąd różnica numeracji psalmów 10–147 między Biblią hebrajską a LXX."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "verseId": "PSA.10.10",
+      "text": "Brak tokenu Ketiv/Qere na końcu w. 10 w lokalnym korpusie data/bible/PSA_10.json — wymaga uzupełnienia z WLC/OSHB."
+    },
+    {
+      "id": "fn.3",
+      "number": 3,
+      "verseId": "PSA.10.12",
+      "text": "Brak tokenu Ketiv/Qere na końcu w. 12 w lokalnym korpusie data/bible/PSA_10.json — wymaga uzupełnienia z WLC/OSHB."
+    }
+  ]
+}

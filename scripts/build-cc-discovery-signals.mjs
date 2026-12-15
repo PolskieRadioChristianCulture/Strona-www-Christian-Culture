@@ -606,6 +606,15 @@ export async function buildAllDiscoverySignals() {
     { path: '/ai/aplikacja', lastmod: '2026-11-26', priority: '0.98', changefreq: 'daily' },
     { path: '/wspieramto', lastmod: '2026-11-21', priority: '0.90', changefreq: 'weekly' },
     { path: '/kazania/', lastmod: '2026-11-28', priority: '0.90', changefreq: 'weekly' },
+    { path: '/cytat-dnia/', lastmod: '2026-12-14', priority: '0.92', changefreq: 'daily' },
+    { path: '/rozrywka/', lastmod: '2026-12-14', priority: '0.92', changefreq: 'weekly' },
+    { path: '/cytaty/', lastmod: '2026-12-14', priority: '0.90', changefreq: 'weekly' },
+    { path: '/fundacja/', lastmod: '2026-12-14', priority: '0.92', changefreq: 'weekly' },
+    { path: '/CKKC/', lastmod: '2026-12-14', priority: '0.92', changefreq: 'weekly' },
+    { path: '/niose-to/', lastmod: '2026-12-14', priority: '0.92', changefreq: 'daily' },
+    { path: '/global-premium/', lastmod: '2026-12-14', priority: '0.92', changefreq: 'weekly' },
+    { path: '/cc-worldwide/', lastmod: '2026-12-14', priority: '0.92', changefreq: 'weekly' },
+    { path: '/katalog/', lastmod: '2026-12-15', priority: '0.92', changefreq: 'weekly' },
     ...(() => {
       const pionierzyFile = path.join(ROOT, 'biblioteka-pionierow', 'data', 'partia-01.json');
       if (!fs.existsSync(pionierzyFile)) return [];

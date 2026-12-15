@@ -1,0 +1,526 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmow",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 7",
+  "chapter": 7,
+  "chapterTitle": "Psalm 7",
+  "expectedVerseCount": 17,
+  "edition": "bcc-pl",
+  "revision": "0.6.0",
+  "status": "draft",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": false,
+  "allowUnreviewedPreview": false,
+  "allowUnreviewedPublication": false,
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-14",
+  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów), bezpośredni przekład z hebrajskiego WLC / OSHB (BCC-DEC-002, BCC-DEC-004, BCC-DEC-005), oczekuje na przegląd L0 i niezależną recenzję.",
+  "ketivQereAuditStatus": "COMPLETE_LOCAL_WLC",
+  "superscription": {
+    "text": "Pieśń żarliwa (sziggajon) Dawida, którą zaśpiewał PANU z powodu słów Kusza Beniaminity.",
+    "hebrewFocus": "שִׁגָּי֗וֹן לְדָ֫וִ֥ד אֲשֶׁר־ שָׁ֥ר לַיהוָ֑ה עַל־ דִּבְרֵי־ כ֝֗וּשׁ בֶּן־ יְמִינִֽי",
+    "transliteration": "shi.ga.Yon le.Da.Vid 'a.Sher- shar la.Yah.weh 'al- div.rei- Khush ben- ye.mi.Ni",
+    "literalGloss": "a Shiggaion Dawid który/że he sang JHWH (PAN) na/nad słowo/sprawa Kusz a Ben- jaminite",
+    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_07.json)."
+  },
+  "verses": [
+    {
+      "id": "PSA.7.1",
+      "number": 1,
+      "text": "PANIE, mój Boże, w Tobie szukałem schronienia; wybaw mnie od wszystkich moich prześladowców i ocal mnie,",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.7.1"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.7.1-9"
+      ],
+      "pericope": "Ucieczka do Boga i wyznanie prawości",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.7.2",
+      "number": 2,
+      "text": "by nie rozszarpał jak lew mojej duszy, porywając — a nie ma nikogo, kto by ocalił.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.7.2"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.7.1-9"
+      ]
+    },
+    {
+      "id": "PSA.7.3",
+      "number": 3,
+      "text": "PANIE, mój Boże, jeśli uczyniłem to, jeśli jest nieprawość na moich dłoniach,",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.7.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.7.1-9"
+      ]
+    },
+    {
+      "id": "PSA.7.4",
+      "number": 4,
+      "text": "jeśli odpłaciłem złem temu, kto żył ze mną w pokoju — a raczej ocaliłem mojego dręczyciela bez przyczyny —",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.7.4"
+      ],
+      "variants": [
+        "variant.PSA.7.4.shalom"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.7.1-9"
+      ]
+    },
+    {
+      "id": "PSA.7.5",
+      "number": 5,
+      "text": "niech wróg ściga moją duszę, niech ją dopadnie i wdepcze w ziemię moje życie, a moją chwałę niech złoży w prochu! Sela.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.7.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.7.1-9"
+      ]
+    },
+    {
+      "id": "PSA.7.6",
+      "number": 6,
+      "text": "Powstań, PANIE, w Swoim gniewie, podnieś się przeciwko zaciekłości moich dręczycieli i przebudź się dla mnie — wyznaczyłeś sąd!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.7.6"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.7.10-17"
+      ],
+      "pericope": "Apel do Sprawiedliwego Sędziego",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.7.7",
+      "number": 7,
+      "text": "Niech zgromadzenie ludów otoczy Ciebie, a ponad nim wróć na wysokość!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.7.7"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.7.10-17"
+      ]
+    },
+    {
+      "id": "PSA.7.8",
+      "number": 8,
+      "text": "PAN sądzi ludy; osądź mnie, PANIE, według mojej sprawiedliwości i według mojej niewinności we mnie.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.7.8"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.7.10-17"
+      ]
+    },
+    {
+      "id": "PSA.7.9",
+      "number": 9,
+      "text": "Niech ustanie wreszcie zło niegodziwych, a utwierdź sprawiedliwego — Ty, który badasz serca i nerki, sprawiedliwy Boże!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.7.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa7.libbot_kelayot"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.7.1-9"
+      ]
+    },
+    {
+      "id": "PSA.7.10",
+      "number": 10,
+      "text": "Moja tarcza jest przy Bogu, który wybawia prawych sercem.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.7.10"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.7.10-17"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.7.11",
+      "number": 11,
+      "text": "Bóg jest Sędzią sprawiedliwym i Bogiem pałającym gniewem każdego dnia.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.7.11"
+      ],
+      "variants": [
+        "variant.PSA.7.11.lxx"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.7.10-17"
+      ]
+    },
+    {
+      "id": "PSA.7.12",
+      "number": 12,
+      "text": "Jeśli kto się nie nawróci, On naostrzy Swój miecz, Swój łuk napiął i wycelował go;",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.7.12"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.7.10-17"
+      ]
+    },
+    {
+      "id": "PSA.7.13",
+      "number": 13,
+      "text": "i przygotował dla niego narzędzia śmierci, Swoje strzały uczynił ognistymi.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.7.13"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.7.10-17"
+      ]
+    },
+    {
+      "id": "PSA.7.14",
+      "number": 14,
+      "text": "Oto człowiek wije się w bólach z nieprawością, poczyna trud i rodzi kłamstwo.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.7.14"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.7.10-17"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.7.15",
+      "number": 15,
+      "text": "Dół wykopał i wydrążył go, i wpadł w jamę, którą sam uczynił.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.7.15"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.7.10-17"
+      ]
+    },
+    {
+      "id": "PSA.7.16",
+      "number": 16,
+      "text": "Spadnie jego trud na jego własną głowę i na jego ciemię zstąpi jego przemoc.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.7.16"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.7.10-17"
+      ]
+    },
+    {
+      "id": "PSA.7.17",
+      "number": 17,
+      "text": "Będę dziękował PANU według Jego sprawiedliwości i będę śpiewał psalmy imieniu PANA Najwyższego!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.7.17"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.7.10-17"
+      ],
+      "paragraphStart": true
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.7.0",
+      "verseId": "PSA.7.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שִׁגָּי֗וֹן לְדָ֫וִ֥ד אֲשֶׁר־ שָׁ֥ר לַיהוָ֑ה עַל־ דִּבְרֵי־ כ֝֗וּשׁ בֶּן־ יְמִינִֽי",
+      "transliteration": "shi.ga.Yon le.Da.Vid 'a.Sher- shar la.Yah.weh 'al- div.rei- Khush ben- ye.mi.Ni",
+      "literalGloss": "a Shiggaion Dawid który/że he sang JHWH (PAN) na/nad słowo/sprawa Kusz a Ben- jaminite",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.7.1",
+      "verseId": "PSA.7.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהוָ֣ה אֱ֭לֹהַי בְּךָ֣ חָסִ֑יתִי הוֹשִׁיעֵ֥נִי מִכָּל־ רֹ֝דְפַ֗י וְהַצִּילֵֽנִי",
+      "transliteration": "Yah.weh 'E.lo.hai be.Kha cha.Si.ti ho.shi.'E.ni mi.kol ro.de.Fai ve.ha.tzi.Le.ni",
+      "literalGloss": "JHWH (PAN) Bóg twój/tobie I have sought refuge wybawić wszystko/każdy ścigać ratować",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.7.2",
+      "verseId": "PSA.7.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "פֶּן־ יִטְרֹ֣ף כְּאַרְיֵ֣ה נַפְשִׁ֑י פֹּ֝רֵ֗ק וְאֵ֣ין מַצִּֽיל",
+      "transliteration": "pen- yit.Rof ke.'ar.Yeh naf.Shi po.Rek ve.'Ein ma.Tzil",
+      "literalGloss": "aby nie he should tear to pieces lew dusza/życie tearing nie ma ratować",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.7.3",
+      "verseId": "PSA.7.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהוָ֣ה אֱ֭לֹהַי אִם־ עָשִׂ֣יתִי זֹ֑את אִֽם־ יֶשׁ־ עָ֥וֶל בְּכַפָּֽי",
+      "transliteration": "Yah.weh 'E.lo.hai 'im- 'a.Si.ti Zot 'im- yesh- 'A.vel be.kha.Pai",
+      "literalGloss": "JHWH (PAN) Bóg jeśli czynić/robić ta/to jeśli jest is unrighteousness dłoń",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.7.4",
+      "verseId": "PSA.7.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אִם־ גָּ֭מַלְתִּי שֽׁוֹלְמִ֥י רָ֑ע וָאֲחַלְּצָ֖ה צוֹרְרִ֣י רֵיקָֽם",
+      "transliteration": "'im- Ga.mal.ti shol.Mi Ra' va.'a.cha.le.Tzah tzo.Ri rei.Kam",
+      "literalGloss": "jeśli odstawić od piersi oddać/zapłacić zło/zły I have rescued ciemiężyć without cause",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.7.5",
+      "verseId": "PSA.7.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִֽרַדֹּ֥ף אוֹיֵ֨ב׀ נַפְשִׁ֡י וְיַשֵּׂ֗ג וְיִרְמֹ֣ס לָאָ֣רֶץ חַיָּ֑י וּכְבוֹדִ֓י׀ לֶעָפָ֖ר יַשְׁכֵּ֣ן סֶֽלָה",
+      "transliteration": "yi.ra.Dof 'o.Yev naf.Shi ve.ya.Seg ve.yir.Mos la.'A.retz chai.Yai u.khe.vo.Di le.'a.Far yash.Ken Se.lah",
+      "literalGloss": "ścigać wróg dusza/życie may he overtake it he may trample ziemia/kraj żywy/życie chwała to the mieszkać Selah",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.7.6",
+      "verseId": "PSA.7.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "ק֘וּמָ֤ה יְהוָ֨ה׀ בְּאַפֶּ֗ךָ הִ֭נָּשֵׂא בְּעַבְר֣וֹת צוֹרְרָ֑י וְע֥וּרָה אֵ֝לַ֗י מִשְׁפָּ֥ט צִוִּֽיתָ",
+      "transliteration": "ku.Mah Yah.weh be.'a.Pe.kha Hi.na.se' be.'av.Rot tzo.Rai ve.'U.rah 'e.Lai mish.Pat tzi.Vi.ta",
+      "literalGloss": "wstać JHWH (PAN) nozdrza/gniew nieść/podnosić gniew ciemiężyć pobudzić do/ku sąd/prawo nakazać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.7.7",
+      "verseId": "PSA.7.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַעֲדַ֣ת לְ֭אֻמִּים תְּסוֹבְבֶ֑ךָּ וְ֝עָלֶ֗יהָ לַמָּר֥וֹם שֽׁוּבָה",
+      "transliteration": "va.'a.Dat Le.'u.mim te.so.Ve.ka ve.'a.Lei.ha la.ma.Rom Shu.vah",
+      "literalGloss": "an assembly of nations obrócić się na/nad to the wracać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.7.8",
+      "verseId": "PSA.7.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהוָה֮ יָדִ֪ין עַ֫מִּ֥ים שָׁפְטֵ֥נִי יְהוָ֑ה כְּצִדְקִ֖י וּכְתֻמִּ֣י עָלָֽי",
+      "transliteration": "Yah.weh ya.Din 'a.Mim sha.fe.Te.ni Yah.weh ke.tzid.Ki u.khe.tu.Mi 'a.Lai",
+      "literalGloss": "JHWH (PAN) let him judge lud sądzić JHWH (PAN) sprawiedliwość according to na/nad",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.7.9",
+      "verseId": "PSA.7.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִגְמָר־ נָ֬א רַ֨ע׀ רְשָׁעִים֮ וּתְכוֹנֵ֪ן צַ֫דִּ֥יק וּבֹחֵ֣ן לִ֭בּ֗וֹת וּכְלָי֗וֹת אֱלֹהִ֥ים צַדִּֽיק",
+      "transliteration": "yig.mor- na' ra' re.sha.'Im u.te.kho.Nen tza.Dik u.vo.Chen li.Bot u.khe.la.Yot 'E.lo.Him tza.Dik",
+      "literalGloss": "may it come to an end proszę zło/zły bezbożny przygotować/utwierdzić sprawiedliwy who tests hearts nerki Bóg sprawiedliwy",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.7.10",
+      "verseId": "PSA.7.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מָֽגִנִּ֥י עַל־ אֱלֹהִ֑ים מ֝וֹשִׁ֗יעַ יִשְׁרֵי־ לֵֽב",
+      "transliteration": "ma.gi.Ni 'al- 'E.lo.Him mo.Shi.a' yish.rei- Lev",
+      "literalGloss": "shield na/nad Bóg wybawić prawy serce",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.7.11",
+      "verseId": "PSA.7.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֱ֭לֹהִים שׁוֹפֵ֣ט צַדִּ֑יק וְ֝אֵ֗ל זֹעֵ֥ם בְּכָל־ יֽוֹם",
+      "transliteration": "'E.lo.Him sho.Fet tza.Dik ve.'El zo.'Em be.khol Yom",
+      "literalGloss": "Bóg sądzić sprawiedliwy Bóg/bóg is indignant wszystko/każdy dzień",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.7.12",
+      "verseId": "PSA.7.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אִם־ לֹ֣א יָ֭שׁוּב חַרְבּ֣וֹ יִלְט֑וֹשׁ קַשְׁתּ֥וֹ דָ֝רַ֗ךְ וַֽיְכוֹנְנֶֽהָ",
+      "transliteration": "'im- lo' Ya.shuv char.Bo yil.To.osh kash.To da.Rakh Vay.kho.Ne.ha",
+      "literalGloss": "jeśli nie wracać miecz he will sharpen łuk deptać przygotować/utwierdzić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.7.13",
+      "verseId": "PSA.7.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְ֭לוֹ הֵכִ֣ין כְּלֵי־ מָ֑וֶת חִ֝צָּ֗יו לְֽדֹלְקִ֥ים יִפְעָֽל",
+      "transliteration": "ve.lo he.Khin ke.lei- Ma.vet chi.Tzav le.do.le.Kim yif.'Al",
+      "literalGloss": "jego/mu przygotować/utwierdzić naczynie/sprzęt śmierć arrows into he will make",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.7.14",
+      "verseId": "PSA.7.14",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הִנֵּ֥ה יְחַבֶּל־ אָ֑וֶן וְהָרָ֥ה עָ֝מָ֗ל וְיָ֣לַד שָֽׁקֶר",
+      "transliteration": "hi.Neh ye.cha.bel- 'A.ven ve.ha.Rah 'a.Mal ve.Ya.lad Sha.ker",
+      "literalGloss": "oto he is in labor with wickedness he conceives trud rodzić kłamstwo",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.7.15",
+      "verseId": "PSA.7.15",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בּ֣וֹר כָּ֭רָֽה וַֽיַּחְפְּרֵ֑הוּ וַ֝יִּפֹּ֗ל בְּשַׁ֣חַת יִפְעָֽל",
+      "transliteration": "Bor Ka.rah vai.yach.pe.Re.hu vai.yi.Pol be.Sha.chat yif.'Al",
+      "literalGloss": "a pit he digs he has dug upaść w which he made",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.7.16",
+      "verseId": "PSA.7.16",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יָשׁ֣וּב עֲמָל֣וֹ בְרֹאשׁ֑וֹ וְעַ֥ל קָ֝דְקֳד֗וֹ חֲמָס֥וֹ יֵרֵֽד",
+      "transliteration": "ya.Shuv a.ma.Lo ve.ro.Sho ve.'Al ka.de.ko.Do cha.ma.So ye.Red",
+      "literalGloss": "wracać trud głowa na/nad scalp violence zstępować",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.7.17",
+      "verseId": "PSA.7.17",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אוֹדֶ֣ה יְהוָ֣ה כְּצִדְק֑וֹ וַ֝אֲזַמְּרָ֗ה שֵֽׁם־ יְהוָ֥ה עֶלְיֽוֹן",
+      "transliteration": "'o.Deh Yah.weh ke.tzid.Ko va.'a.za.me.Rah shem- Yah.weh el.Yon",
+      "literalGloss": "I will give thanks to JHWH (PAN) sprawiedliwość I will sing praise to imię JHWH (PAN) the Most High",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa7.libbot_kelayot",
+      "term": "בֹּחֵן לִבּוֹת וּכְלָיוֹת (bōḥēn libbôt ûḵelāyôt)",
+      "verseRefs": [
+        "PSA.7.9"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Hebrajskie „serca i nerki” oznaczają całość ludzkiego wnętrza: zarówno myśli i wybory (serce), jak i najgłębsze poruszenia oraz sumienie (nerki). Bóg zna pobudki lepiej niż oskarżyciele."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.7.4.shalom",
+      "verseId": "PSA.7.4",
+      "title": "Składnia wtrącenia w w. 4 (וָאֲחַלְּצָה צוֹרְרִי רֵיקָם)",
+      "note": "Wariant lektury: albo nawiasowe stwierdzenie niewinności („a raczej ocaliłem mojego wroga bez przyczyny”), albo „czyżbym ograbił mojego przeciwnika bez powodu” (por. syryjski przekład Peszitta)."
+    },
+    {
+      "id": "variant.PSA.7.11.lxx",
+      "verseId": "PSA.7.11",
+      "title": "Wariant w w. 11: וְאֵל זֹעֵם בְּכָל־יוֹם (WLC vs LXX)",
+      "note": "WLC czyta „i Bóg pałający oburzeniem każdego dnia”; LXX nie powtarza wyrazu ʾēl („Bóg”), czytając „Sędzia sprawiedliwy, mocny i cierpliwy, nie podnoszący gniewu każdego dnia”."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.7.1-9",
+      "verseRange": "1–9",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy w obliczu niesprawiedliwych oskarżeń oddaję sąd Temu, który bada serce i sumienie?",
+      "guidance": "Psalm 7 uczy uczciwości przed Bogiem: zamiast brać odwet we własne ręce, Dawid poddaje własne dłonie i sumienie pod wzrok Najwyższego Sędziego.",
+      "prayerFocus": "Sprawiedliwy Boże, Ty badasz serca i nerki; oczyść moje pobudki i bądź moją tarczą."
+    },
+    {
+      "id": "refl.PSA.7.10-17",
+      "verseRange": "10–17",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy wierzę, że zło ostatecznie zawala się pod własnym ciężarem, a sprawiedliwość PANA trwa?",
+      "guidance": "Ostrzeżenia Psalmu 7 (w. 12–13) zaczynają się od warunku: „Jeśli kto się nie nawróci”. Boża sprawiedliwość jest twarda wobec zatwardziałości, ale otwarta na nawrócenie.",
+      "prayerFocus": "Będę dziękował PANU według Jego sprawiedliwości i ufał, że Ty naprawisz każdą krzywdę."
+    }
+  ],
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "Ucieczka do Boga i wyznanie prawości"
+    },
+    {
+      "verseNumber": 6,
+      "title": "Apel do Sprawiedliwego Sędziego"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.7.1",
+      "text": "Nagłówek masorecki: „Sziggajon (pieśń żarliwa / pełna poruszenia) Dawida, którą zaśpiewał PANU z powodu słów Kusza Beniaminity”."
+    }
+  ]
+}

@@ -1,0 +1,615 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmow",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 9",
+  "chapter": 9,
+  "chapterTitle": "Psalm 9",
+  "expectedVerseCount": 20,
+  "edition": "bcc-pl",
+  "revision": "0.6.0",
+  "status": "draft",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": false,
+  "allowUnreviewedPreview": false,
+  "allowUnreviewedPublication": false,
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-14",
+  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów). Uwaga: zawiera werset(y) PSA.9.12, PSA.9.18 z brakiem tokenu Ketiv/Qere w lokalnym data/bible/PSA (status BLOCKED przed in_review).",
+  "ketivQereAuditStatus": "BLOCKED_MISSING_LOCAL_KQ_TOKEN",
+  "blockedVerses": [
+    "PSA.9.12",
+    "PSA.9.18"
+  ],
+  "superscription": {
+    "text": "Dla prowadzącego chór; na melodię „Śmierć syna” (albo almut labben). Psalm Dawida.",
+    "hebrewFocus": "לַ֭מְנַצֵּחַ עַלְמ֥וּת לַבֵּ֗ן מִזְמ֥וֹר לְדָוִֽד",
+    "transliteration": "Lam.na.tze.ach 'al.Mut la.Ben miz.Mor le.da.Vid",
+    "literalGloss": "to the alumoth labben a psalm Dawid",
+    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_09.json); znaczenie muzyczne terminu ʿalmût labbēn niejednoznaczne (YELLOW)."
+  },
+  "verses": [
+    {
+      "id": "PSA.9.1",
+      "number": 1,
+      "text": "Będę dziękował PANU całym moim sercem, opowiem wszystkie Twoje cudowne dzieła.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.9.1"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.9.1-10"
+      ],
+      "pericope": "Dziękczynienie i sprawiedliwy tron PANA",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.9.2",
+      "number": 2,
+      "text": "Będę się radował i weselił w Tobie, będę śpiewał psalmy Twojemu imieniu, Najwyższy!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.9.2"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.9.1-10"
+      ]
+    },
+    {
+      "id": "PSA.9.3",
+      "number": 3,
+      "text": "Gdy moi wrogowie zawracają wstecz, potykają się i giną sprzed Twojego oblicza,",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.9.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.9.1-10"
+      ]
+    },
+    {
+      "id": "PSA.9.4",
+      "number": 4,
+      "text": "bo Ty rozstrzygnąłeś mój sąd i moją sprawę; zasiadłeś na tronie jako Sędzia sprawiedliwy.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.9.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.9.1-10"
+      ]
+    },
+    {
+      "id": "PSA.9.5",
+      "number": 5,
+      "text": "Zgromiłeś narody, wytraciłeś niegodziwego, ich imię wymazałeś na wieki i na zawsze.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.9.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.9.1-10"
+      ]
+    },
+    {
+      "id": "PSA.9.6",
+      "number": 6,
+      "text": "Wróg! Dobiegły końca spustoszenia na wieki, a miasta wyrwałeś z korzeniami — zginęła sama pamięć o nich!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.9.6"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.9.1-10"
+      ]
+    },
+    {
+      "id": "PSA.9.7",
+      "number": 7,
+      "text": "A PAN zasiada na wieki; przygotował dla sądu Swój tron.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.9.7"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.9.1-10"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.9.8",
+      "number": 8,
+      "text": "I On będzie sądził świat w sprawiedliwości, osądzi ludy w prawości.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.9.8"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.9.1-10"
+      ]
+    },
+    {
+      "id": "PSA.9.9",
+      "number": 9,
+      "text": "I stanie się PAN warownią dla uciśnionego, warownią na czasy udręki.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.9.9"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.9.1-10"
+      ]
+    },
+    {
+      "id": "PSA.9.10",
+      "number": 10,
+      "text": "I zaufają Tobie ci, którzy znają Twoje imię, bo nie opuściłeś szukających Ciebie, PANIE.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.9.10"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.9.1-10"
+      ]
+    },
+    {
+      "id": "PSA.9.11",
+      "number": 11,
+      "text": "Śpiewajcie psalmy PANU, który mieszka na Syjonie, głoście pośród ludów Jego czyny!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.9.11"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.9.11-20"
+      ],
+      "pericope": "Wołanie uciśnionych i nadzieja, która nie zginie",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.9.12",
+      "number": 12,
+      "text": "Bo Ten, który dochodzi krwi, o nich pamiętał; nie zapomniał krzyku [… — do weryfikacji WLC Ketiv/Qere].",
+      "status": "blocked_kq",
+      "sourceRefs": [
+        "original.PSA.9.12"
+      ],
+      "variants": [
+        "variant.PSA.9.12.kq"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.9.11-20"
+      ],
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.9.13",
+      "number": 13,
+      "text": "Okaż mi łaskę, PANIE! Spójrz na moje utrapienie ze strony tych, którzy mnie nienawidzą, Ty, który podnosisz mnie z bram śmierci,",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.9.13"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.9.11-20"
+      ]
+    },
+    {
+      "id": "PSA.9.14",
+      "number": 14,
+      "text": "abym opowiedział wszystkie Twoje pochwały w bramach córki Syjonu i radował się w Twoim wybawieniu.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.9.14"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.9.11-20"
+      ]
+    },
+    {
+      "id": "PSA.9.15",
+      "number": 15,
+      "text": "Narody zapadły się w dół, który wykonały; w sieci, którą ukryły, uwięzła ich własna noga.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.9.15"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.9.11-20"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.9.16",
+      "number": 16,
+      "text": "Dał się poznać PAN — wykonał sąd; w czynie swoich dłoni uwikłał się niegodziwy. Higgajon. Sela.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.9.16"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa9.higgaion"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.9.11-20"
+      ]
+    },
+    {
+      "id": "PSA.9.17",
+      "number": 17,
+      "text": "Zawrócą niegodziwi do Szeolu — wszystkie narody zapominające o Bogu.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.9.17"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.9.11-20"
+      ]
+    },
+    {
+      "id": "PSA.9.18",
+      "number": 18,
+      "text": "Bo nie na zawsze będzie zapomniany potrzebujący; nadzieja [… — do weryfikacji WLC Ketiv/Qere] nie zginie na wieki!",
+      "status": "blocked_kq",
+      "sourceRefs": [
+        "original.PSA.9.18"
+      ],
+      "variants": [
+        "variant.PSA.9.18.kq"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.9.11-20"
+      ],
+      "footnoteRef": 3
+    },
+    {
+      "id": "PSA.9.19",
+      "number": 19,
+      "text": "Powstań, PANIE! Niech nie bierze góry śmiertelny człowiek; niech narody będą sądzone przed Twoim obliczem.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.9.19"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.9.11-20"
+      ]
+    },
+    {
+      "id": "PSA.9.20",
+      "number": 20,
+      "text": "Ześlij na nich lęk, PANIE; niech poznają narody, że są tylko śmiertelnymi ludźmi. Sela.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.9.20"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.9.11-20"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.9.0",
+      "verseId": "PSA.9.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַ֭מְנַצֵּחַ עַלְמ֥וּת לַבֵּ֗ן מִזְמ֥וֹר לְדָוִֽד",
+      "transliteration": "Lam.na.tze.ach 'al.Mut la.Ben miz.Mor le.da.Vid",
+      "literalGloss": "to the alumoth labben a psalm Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.9.1",
+      "verseId": "PSA.9.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אוֹדֶ֣ה יְ֭הוָה בְּכָל־ לִבִּ֑י אֲ֝סַפְּרָ֗ה כָּל־ נִפְלְאוֹתֶֽיךָ",
+      "transliteration": "'o.Deh Yah.weh be.khol li.Bi 'a.sa.pe.Rah kol- nif.le.'o.Tei.kha",
+      "literalGloss": "I will give thanks to JHWH (PAN) wszystko/każdy serce pisarz wszystko/każdy wonders",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.9.2",
+      "verseId": "PSA.9.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֶשְׂמְחָ֣ה וְאֶעֶלְצָ֣ה בָ֑ךְ אֲזַמְּרָ֖ה שִׁמְךָ֣ עֶלְיֽוֹן",
+      "transliteration": "'es.me.Chah ve.'e.'el.Tzah Vakh 'a.za.me.Rah shim.Kha el.Yon",
+      "literalGloss": "I will rejoice I will exult twój/tobie I will sing praises to imię O Most High",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.9.3",
+      "verseId": "PSA.9.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בְּשׁוּב־ אוֹיְבַ֥י אָח֑וֹר יִכָּשְׁל֥וּ וְ֝יֹאבְד֗וּ מִפָּנֶֽיךָ",
+      "transliteration": "be.shuv- 'oy.Vai 'a.Chor yi.ka.she.Lu ve.yoe.Du mi.pa.Nei.kha",
+      "literalGloss": "wracać wróg backwards they stumble ginąć oblicze/przed",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.9.4",
+      "verseId": "PSA.9.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּֽי־ עָ֭שִׂיתָ מִשְׁפָּטִ֣י וְדִינִ֑י יָשַׁ֥בְתָּ לְ֝כִסֵּ֗א שׁוֹפֵ֥ט צֶֽדֶק",
+      "transliteration": "ki- 'A.si.ta mish.pa.Ti ve.di.Ni ya.Shav.ta le.khi.Se' sho.Fet Tze.dek",
+      "literalGloss": "bo/że/gdy czynić/robić sąd/prawo cause mieszkać/siedzieć to sądzić sprawiedliwość",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.9.5",
+      "verseId": "PSA.9.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "גָּעַ֣רְתָּ ג֭וֹיִם אִבַּ֣דְתָּ רָשָׁ֑ע שְׁמָ֥ם מָ֝חִ֗יתָ לְעוֹלָ֥ם וָעֶֽד",
+      "transliteration": "ga.'Ar.ta Go.yim 'i.Bad.ta ra.Sha' she.Mam ma.Chi.ta le.'o.Lam va.'Ed",
+      "literalGloss": "you have rebuked naród ginąć bezbożny imię you have wiped out wieczność/na wieki ever",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.9.6",
+      "verseId": "PSA.9.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הָֽאוֹיֵ֨ב׀ תַּ֥מּוּ חֳרָב֗וֹת לָ֫נֶ֥צַח וְעָרִ֥ים נָתַ֑שְׁתָּ אָבַ֖ד זִכְרָ֣ם הֵֽמָּה",
+      "transliteration": "ha.'o.Yev Ta.mu cho.ra.Vot la.Ne.tzach ve.'a.Rim na.Tash.ta 'a.Vad zikh.Ram He.mah",
+      "literalGloss": "wróg dokończyć ruins na wieki miasto you have plucked up ginąć memory oni",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.9.7",
+      "verseId": "PSA.9.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַֽ֭יהוָה לְעוֹלָ֣ם יֵשֵׁ֑ב כּוֹנֵ֖ן לַמִּשְׁפָּ֣ט כִּסְאֽוֹ",
+      "transliteration": "va.Yah.weh le.'o.Lam ye.Shev ko.Nen la.mish.Pat kis.'O",
+      "literalGloss": "JHWH (PAN) wieczność/na wieki mieszkać/siedzieć przygotować/utwierdzić sąd/prawo throne",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.9.8",
+      "verseId": "PSA.9.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְה֗וּא יִשְׁפֹּֽט־ תֵּבֵ֥ל בְּצֶ֑דֶק יָדִ֥ין לְ֝אֻמִּ֗ים בְּמֵישָׁרִֽים",
+      "transliteration": "ve.Hu' yish.pot- te.Vel be.Tze.dek ya.Din le.'u.Mim be.mei.sha.Rim",
+      "literalGloss": "on/ona/to sądzić the world sprawiedliwość he will judge the nations u/z",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.9.9",
+      "verseId": "PSA.9.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וִ֘יהִ֤י יְהוָ֣ה מִשְׂגָּ֣ב לַדָּ֑ךְ מִ֝שְׂגָּ֗ב לְעִתּ֥וֹת בַּצָּרָֽה",
+      "transliteration": "vi.Hi Yah.weh mis.Gav la.Dakh mis.Gav le.'i.Tot ba.tza.Rah",
+      "literalGloss": "być/stać się JHWH (PAN) a refuge for the a refuge czas ucisk",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.9.10",
+      "verseId": "PSA.9.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְיִבְטְח֣וּ בְ֭ךָ יוֹדְעֵ֣י שְׁמֶ֑ךָ כִּ֤י לֹֽא־ עָזַ֖בְתָּ דֹרְשֶׁ֣יךָ יְהוָֽה",
+      "transliteration": "ve.yiv.te.Chu Ve.kha yod.'Ei she.Me.kha ki lo'- 'a.Zav.ta do.re.Shei.kha Yah.weh",
+      "literalGloss": "ufać twój/tobie wiedzieć/poznać imię bo/że/gdy nie opuścić szukać JHWH (PAN)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.9.11",
+      "verseId": "PSA.9.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "זַמְּר֗וּ לַ֭יהוָה יֹשֵׁ֣ב צִיּ֑וֹן הַגִּ֥ידוּ בָ֝עַמִּ֗ים עֲלִֽילוֹתָֽיו",
+      "transliteration": "za.me.Ru la.Yah.weh yo.Shev tzi.Yon ha.Gi.du va.'a.Mim a.Li.lo.Tav",
+      "literalGloss": "sing praises JHWH (PAN) mieszkać/siedzieć Zion oznajmić lud deeds",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.9.12",
+      "verseId": "PSA.9.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּֽי־ דֹרֵ֣שׁ דָּ֭מִים אוֹתָ֣ם זָכָ֑ר לֹֽא־ שָׁ֝כַ֗ח צַעֲקַ֥ת",
+      "transliteration": "ki- do.Resh Da.mim 'o.Tam za.Khar lo'- Sha.Khach tza.'a.Kat",
+      "literalGloss": "bo/że/gdy szukać krew (dopełnienie) pamiętać nie zapomnieć the cry of distress of",
+      "verificationStatus": "BLOCKED — częściowy: w lokalnym data/bible/PSA brak 1 tokenu Ketiv/Qere (wymaga uzupełnienia z pełnego WLC/OSHB)"
+    },
+    {
+      "id": "original.PSA.9.13",
+      "verseId": "PSA.9.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "חָֽנְנֵ֬נִי יְהוָ֗ה רְאֵ֣ה עָ֭נְיִי מִשֹּׂנְאָ֑י מְ֝רוֹמְמִ֗י מִשַּׁ֥עֲרֵי מָֽוֶת",
+      "transliteration": "cha.ne.Ne.ni Yah.weh re.'Eh 'A.ne.yi mi.so.ne.'Ai me.ro.Mi mi.Sha.'a.rei Ma.vet",
+      "literalGloss": "okazać łaskę JHWH (PAN) widzieć affliction nienawidzić wywyższyć brama śmierć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.9.14",
+      "verseId": "PSA.9.14",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לְמַ֥עַן אֲסַפְּרָ֗ה כָּֽל־ תְּהִלָּ֫תֶ֥יךָ בְּשַֽׁעֲרֵ֥י בַת־ צִיּ֑וֹן אָ֝גִ֗ילָה בִּישׁוּעָתֶֽךָ",
+      "transliteration": "le.Ma.'an 'a.sa.pe.Rah kal- te.hi.La.Tei.kha be.sha.'a.Rei vat- tzi.Yon 'a.Gi.lah bi.shu.'a.Te.kha",
+      "literalGloss": "aby/ze względu na pisarz wszystko/każdy praises brama córka Zion I will rejoice w",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.9.15",
+      "verseId": "PSA.9.15",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "טָבְע֣וּ ג֭וֹיִם בְּשַׁ֣חַת עָשׂ֑וּ בְּרֶֽשֶׁת־ ז֥וּ טָ֝מָ֗נוּ נִלְכְּדָ֥ה רַגְלָֽם",
+      "transliteration": "ta.ve.'U Go.yim be.Sha.chat 'a.Su be.re.shet- zu ta.Ma.nu nil.ke.Dah rag.Lam",
+      "literalGloss": "they have sunk naród w czynić/robić w which they had hidden zdobyć noga",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.9.16",
+      "verseId": "PSA.9.16",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "נ֤וֹדַ֨ע׀ יְהוָה֮ מִשְׁפָּ֪ט עָ֫שָׂ֥ה בְּפֹ֣עַל כַּ֭פָּיו נוֹקֵ֣שׁ רָשָׁ֑ע הִגָּי֥וֹן סֶֽלָה",
+      "transliteration": "no.Da' Yah.weh mish.Pat 'a.Sah be.Fo.'al Ka.pav no.Kesh ra.Sha' hi.ga.Yon Se.lah",
+      "literalGloss": "wiedzieć/poznać JHWH (PAN) sąd/prawo czynić/robić by dłoń he is striking down bezbożny Higgaion Selah",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.9.17",
+      "verseId": "PSA.9.17",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יָשׁ֣וּבוּ רְשָׁעִ֣ים לִשְׁא֑וֹלָה כָּל־ גּ֝וֹיִ֗ם שְׁכֵחֵ֥י אֱלֹהִֽים",
+      "transliteration": "ya.Shu.vu re.sha.'Im lish.'o.lah kol- go.Yim she.khe.Chei 'E.lo.Him",
+      "literalGloss": "wracać bezbożny Szeol (kraina umarłych) wszystko/każdy naród forgetful of Bóg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.9.18",
+      "verseId": "PSA.9.18",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּ֤י לֹ֣א לָ֭נֶצַח יִשָּׁכַ֣ח אֶבְי֑וֹן תִּקְוַ֥ת תֹּאבַ֥ד לָעַֽד",
+      "transliteration": "ki lo' La.ne.tzach yi.sha.Khach 'ev.Yon tik.Vat to.Vad la.'Ad",
+      "literalGloss": "bo/że/gdy nie na wieki zapomnieć the needy nadzieja ginąć for",
+      "verificationStatus": "BLOCKED — częściowy: w lokalnym data/bible/PSA brak 1 tokenu Ketiv/Qere (wymaga uzupełnienia z pełnego WLC/OSHB)"
+    },
+    {
+      "id": "original.PSA.9.19",
+      "verseId": "PSA.9.19",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "קוּמָ֣ה יְ֭הוָה אַל־ יָעֹ֣ז אֱנ֑וֹשׁ יִשָּׁפְט֥וּ ג֝וֹיִ֗ם עַל־ פָּנֶֽיךָ",
+      "transliteration": "ku.Mah Yah.weh 'al- ya.'Oz 'e.No.osh yi.sha.fe.Tu go.Yim 'al- pa.Nei.kha",
+      "literalGloss": "wstać JHWH (PAN) nie (zakaz) it prevail człowiek sądzić naród na/nad oblicze/przed",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.9.20",
+      "verseId": "PSA.9.20",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שִׁ֘יתָ֤ה יְהוָ֨ה׀ מוֹרָ֗ה לָ֫הֶ֥ם יֵדְע֥וּ גוֹיִ֑ם אֱנ֖וֹשׁ הֵ֣מָּה סֶּֽלָה",
+      "transliteration": "shi.Tah Yah.weh mo.Rah la.Hem ye.de.'U go.Yim 'e.No.osh He.mah Se.lah",
+      "literalGloss": "położyć/ustanowić JHWH (PAN) terror ich/im wiedzieć/poznać naród człowiek oni Selah",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa9.higgaion",
+      "term": "הִגָּיוֹן סֶלָה (higgāyôn selâ)",
+      "verseRefs": [
+        "PSA.9.16"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Rzeczownik higgāyôn (od tego samego rdzenia הָגָה co „rozmyślać” w Ps 1,2) w połączeniu z Sela wskazuje na cichy akord lub chwilę głębokiego namysłu nad sprawiedliwym sądem PANA."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.9.12.kq",
+      "verseId": "PSA.9.12",
+      "title": "BLOCKED — brak tokenu Ketiv/Qere w lokalnym data/bible/PSA_09.json (w. 12)",
+      "note": "W lokalnym pliku interlinearnym data/bible/PSA_09.json werset 12 kończy się formą konstrukcyjną צַעֲקַת („krzyk [kogo?]”), ponieważ importer pominął wyraz oznaczony Ketiv/Qere. Werset zablokowany (pkt 5.3) do uzupełnienia z WLC/OSHB."
+    },
+    {
+      "id": "variant.PSA.9.18.kq",
+      "verseId": "PSA.9.18",
+      "title": "BLOCKED — brak tokenu Ketiv/Qere w lokalnym data/bible/PSA_09.json (w. 18)",
+      "note": "W lokalnym pliku data/bible/PSA_09.json po formie konstrukcyjnej תִּקְוַת („nadzieja [kogo?]”) brakuje wyrazu Ketiv/Qere oraz w hebrajskim występuje elipsa przeczenia z pierwszej części wersetu („nie zginie na wieki”). Zablokowany do weryfikacji WLC."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.9.1-10",
+      "verseRange": "1–10",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Jakie Boże czyny mogę dziś opowiedzieć z wdzięcznością?",
+      "guidance": "Psalm 9 nazywa PANA „warownią dla uciśnionego” (miśgāb) i zapewnia, że Bóg nigdy nie porzuca tych, którzy Go szukają.",
+      "prayerFocus": "PANIE, Ty nie opuszczasz szukających Ciebie; chcę Ci dziękować całym sercem i ufać Twojemu imieniu."
+    },
+    {
+      "id": "refl.PSA.9.11-20",
+      "verseRange": "11–20",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy przynoszę przed PANA krzywdy tych, o których świat zapomina?",
+      "guidance": "Bóg pamięta zarówno o przelanej krwi, jak i o cichym wołaniu bezbronnych.",
+      "prayerFocus": "Boże sprawiedliwy, pamiętaj o cierpiących i nie pozwól, aby zło miało ostatnie słowo."
+    }
+  ],
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "Dziękczynienie i sprawiedliwy tron PANA"
+    },
+    {
+      "verseNumber": 11,
+      "title": "Wołanie uciśnionych i nadzieja, która nie zginie"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.9.1",
+      "text": "Nagłówek masorecki: „Dla prowadzącego chór; na almut labben (prawdopodobnie nazwa melodii lub głosów). Psalm Dawida”. W Biblii hebrajskiej Ps 9 i Ps 10 tworzą wspólną kompozycję alfabetyczną (akrostych)."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "verseId": "PSA.9.12",
+      "text": "Brak 1 tokenu Ketiv/Qere po wyrazie „krzyk” w lokalnym pliku data/bible/PSA_09.json — wymaga uzupełnienia z pełnego WLC/OSHB przed recenzją."
+    },
+    {
+      "id": "fn.3",
+      "number": 3,
+      "verseId": "PSA.9.18",
+      "text": "Brak 1 tokenu Ketiv/Qere po wyrazie „nadzieja” w lokalnym pliku data/bible/PSA_09.json; ponadto przeczenie „nie” z pierwszego stychu rozciąga się poetycko na drugi człon zdania."
+    }
+  ]
+}

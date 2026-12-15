@@ -1,0 +1,294 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmow",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 12",
+  "chapter": 12,
+  "chapterTitle": "Psalm 12",
+  "expectedVerseCount": 8,
+  "edition": "bcc-pl",
+  "revision": "0.6.0",
+  "status": "draft",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": false,
+  "allowUnreviewedPreview": false,
+  "allowUnreviewedPublication": false,
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-14",
+  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów), bezpośredni przekład z hebrajskiego WLC / OSHB (BCC-DEC-002, BCC-DEC-004, BCC-DEC-005), oczekuje na przegląd L0 i niezależną recenzję.",
+  "ketivQereAuditStatus": "COMPLETE_LOCAL_WLC",
+  "superscription": {
+    "text": "Dla prowadzącego chór; na oktawę. Psalm Dawida.",
+    "hebrewFocus": "לַמְנַצֵּ֥חַ עַֽל־ הַשְּׁמִינִ֗ית מִזְמ֥וֹר לְדָוִֽד",
+    "transliteration": "lam.na.Tze.ach 'al- ha.she.mi.Nit miz.Mor le.da.Vid",
+    "literalGloss": "to the na/nad [ten/ta/to] a psalm Dawid",
+    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_12.json)."
+  },
+  "verses": [
+    {
+      "id": "PSA.12.1",
+      "number": 1,
+      "text": "Wybaw, PANIE, bo zabrakło wiernego, bo zniknęli prawi spośród synów ludzkich!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.12.1"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.12.1-8"
+      ],
+      "pericope": "Fałsz ludzkich warg i czyste słowa PANA",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.12.2",
+      "number": 2,
+      "text": "Kłamstwo mówią jeden do drugiego; gładkimi wargami, z sercem i sercem przemawiają.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.12.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa12.lev_valev"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.12.1-8"
+      ]
+    },
+    {
+      "id": "PSA.12.3",
+      "number": 3,
+      "text": "Niech wytnie PAN wszystkie gładkie wargi, język mówiący zuchwałe rzeczy,",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.12.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.12.1-8"
+      ]
+    },
+    {
+      "id": "PSA.12.4",
+      "number": 4,
+      "text": "tych, którzy powiedzieli: „Naszym językiem zwyciężymy, nasze wargi są z nami — któż jest panem nad nami?”.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.12.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.12.1-8"
+      ]
+    },
+    {
+      "id": "PSA.12.5",
+      "number": 5,
+      "text": "„Z powodu ucisku udręczonych, z powodu jęku ubogich teraz powstanę — mówi PAN — postawię w zbawieniu tego, ku któremu dyszą wrogością”.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.12.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.12.1-8"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.12.6",
+      "number": 6,
+      "text": "Słowa PANA są słowami czystymi — jak srebro wytopione w tyglu z ziemi, siedmiokrotnie oczyszczone.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.12.6"
+      ],
+      "variants": [
+        "variant.PSA.12.6.baalil"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.12.1-8"
+      ],
+      "paragraphStart": true,
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.12.7",
+      "number": 7,
+      "text": "Ty, PANIE, ustrzeżesz ich, zachowasz każdego z nich od tego pokolenia na wieki.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.12.7"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.12.1-8"
+      ]
+    },
+    {
+      "id": "PSA.12.8",
+      "number": 8,
+      "text": "Wokoło przechadzają się niegodziwi, gdy wśród synów ludzkich wywyższona zostaje podłość.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.12.8"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.12.1-8"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.12.0",
+      "verseId": "PSA.12.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּ֥חַ עַֽל־ הַשְּׁמִינִ֗ית מִזְמ֥וֹר לְדָוִֽד",
+      "transliteration": "lam.na.Tze.ach 'al- ha.she.mi.Nit miz.Mor le.da.Vid",
+      "literalGloss": "to the na/nad [ten/ta/to] a psalm Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.12.1",
+      "verseId": "PSA.12.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הוֹשִׁ֣יעָה יְ֭הוָה כִּי־ גָמַ֣ר חָסִ֑יד כִּי־ פַ֥סּוּ אֱ֝מוּנִ֗ים מִבְּנֵ֥י אָדָֽם",
+      "transliteration": "ho.Shi.'ah Yah.weh ki- ga.Mar cha.Sid ki- Fa.su 'e.mu.Nim mi.be.Nei 'a.Dam",
+      "literalGloss": "wybawić JHWH (PAN) bo/że/gdy he has come to an end the faithful bo/że/gdy they have vanished faithful people syn człowiek (Adam)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.12.2",
+      "verseId": "PSA.12.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שָׁ֤וְא׀ יְֽדַבְּרוּ֮ אִ֤ישׁ אֶת־ רֵ֫עֵ֥הוּ שְׂפַ֥ת חֲלָק֑וֹת בְּלֵ֖ב וָלֵ֣ב יְדַבֵּֽרוּ",
+      "transliteration": "shav' ye.da.be.Ru 'ish 'et- re.'E.hu se.Fat cha.la.Kot be.Lev va.Lev ye.da.Be.ru",
+      "literalGloss": "falsehood mówić mąż/człowiek z/u bliźni warga/mowa flatteries serce serce mówić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.12.3",
+      "verseId": "PSA.12.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יַכְרֵ֣ת יְ֭הוָה כָּל־ שִׂפְתֵ֣י חֲלָק֑וֹת לָ֝שׁ֗וֹן מְדַבֶּ֥רֶת גְּדֹלֽוֹת",
+      "transliteration": "yakh.Ret Yah.weh kol- sif.Tei cha.la.Kot la.Shon me.da.Be.ret ge.do.Lot",
+      "literalGloss": "odciąć/zawrzeć (przymierze) JHWH (PAN) wszystko/każdy warga/mowa flatteries język mówić wielki",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.12.4",
+      "verseId": "PSA.12.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֲשֶׁ֤ר אָֽמְר֨וּ׀ לִלְשֹׁנֵ֣נוּ נַ֭גְבִּיר שְׂפָתֵ֣ינוּ אִתָּ֑נוּ מִ֖י אָד֣וֹן לָֽנוּ",
+      "transliteration": "'a.Sher 'a.me.Ru lil.sho.Ne.nu Nag.bir se.fa.Tei.nu 'i.Ta.nu mi 'a.Don La.nu",
+      "literalGloss": "który/że mówić/rzec język we will make strong warga/mowa z/u kto? pan nasz/nam",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.12.5",
+      "verseId": "PSA.12.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִשֹּׁ֥ד עֲנִיִּים֮ מֵאַנְקַ֪ת אֶבְי֫וֹנִ֥ים עַתָּ֣ה אָ֭קוּם יֹאמַ֣ר יְהוָ֑ה אָשִׁ֥ית בְּ֝יֵ֗שַׁע יָפִ֥יחַֽ לֽוֹ",
+      "transliteration": "mi.Shod 'a.ni.Yim me.'an.Kat 'ev.Yo.Nim 'a.Tah 'A.kum yo.Mar Yah.weh 'a.Shit be.Ye.sha' ya.Fi.ach lo",
+      "literalGloss": "from afflicted people from needy people teraz wstać mówić/rzec JHWH (PAN) położyć/ustanowić w one who he pants jego/mu",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.12.6",
+      "verseId": "PSA.12.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אִֽמֲר֣וֹת יְהוָה֮ אֲמָר֪וֹת טְהֹ֫ר֥וֹת כֶּ֣סֶף צָ֭רוּף בַּעֲלִ֣יל לָאָ֑רֶץ מְ֝זֻקָּ֗ק שִׁבְעָתָֽיִם",
+      "transliteration": "'i.ma.Rot Yah.weh 'a.ma.Rot te.Ho.Rot Ke.sef Tza.ruf ba.'a.Lil la.'A.retz me.zu.Kak shiv.'a.Ta.yim",
+      "literalGloss": "the words of JHWH (PAN) are words pure srebro refined w ziemia/kraj purified sevenfold",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.12.7",
+      "verseId": "PSA.12.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַתָּֽה־ יְהוָ֥ה תִּשְׁמְרֵ֑ם תִּצְּרֶ֓נּוּ׀ מִן־ הַדּ֖וֹר ז֣וּ לְעוֹלָֽם",
+      "transliteration": "'a.tah- Yah.weh tish.me.Rem ti.tze.Re.nu min- ha.Dor zu le.'o.Lam",
+      "literalGloss": "ty JHWH (PAN) strzec you will guard z/od pokolenie this wieczność/na wieki",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.12.8",
+      "verseId": "PSA.12.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "סָבִ֗יב רְשָׁעִ֥ים יִתְהַלָּכ֑וּן כְּרֻ֥ם זֻ֝לּ֗וּת לִבְנֵ֥י אָדָֽם",
+      "transliteration": "sa.Viv re.sha.'Im yit.ha.la.Khun ke.Rum zu.Lut liv.Nei 'a.Dam",
+      "literalGloss": "wokół bezbożny iść/chodzić wywyższyć vileness syn człowiek (Adam)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa12.lev_valev",
+      "term": "בְּלֵב וָלֵב (belēv wālēv)",
+      "verseRefs": [
+        "PSA.12.2"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Hebrajski idiom „z sercem i sercem” (podwójne serce) wyraża dwulicowość — coś innego na ustach, coś innego w ukrytych zamiarach."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.12.6.baalil",
+      "verseId": "PSA.12.6",
+      "title": "Znaczenie rzadkiego rzeczownika בַּעֲלִיל לָאָרֶץ w w. 6",
+      "note": "Hapax legomenon baʿălîl oznacza najprawdopodobniej piec/tygiel hutniczy (z gliny/ziemi) lub wyraźne/jawne wypróbowanie „na oczach ziemi” (LXX: δοκίμιον τῇ γῇ)."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.12.1-8",
+      "verseRange": "1–8",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czym różni się mowa ludzi pochlebiających od czystego Słowa PANA?",
+      "guidance": "W świecie pełnym manipulacji słowem i pustych obietnic, słowa PANA są czyste jak siedmiokrotnie oczyszczone srebro — nie zawierają domieszki fałszu ani podstępu.",
+      "prayerFocus": "PANIE, oczyść moje wargi z wszelkiej dwulicowości i zakotwicz mnie w czystości Twojego Słowa."
+    }
+  ],
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "Fałsz ludzkich warg i czyste słowa PANA"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.12.1",
+      "text": "Nagłówek masorecki: „Dla prowadzącego chór; na oktawę. Psalm Dawida”. Wyrażenie „z sercem i sercem” w w. 2 to hebrajski obraz dwulicowości."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "verseId": "PSA.12.6",
+      "text": "Wyraz hebrajski baʿălîl występuje w Biblii tylko tutaj — oddaje się go jako „w tyglu / piecu hutniczym z ziemi” albo „wypróbowane wobec ziemi”."
+    }
+  ]
+}
