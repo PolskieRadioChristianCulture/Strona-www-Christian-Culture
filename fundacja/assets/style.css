@@ -576,3 +576,12 @@ footer{border-top:1px solid var(--line);background:var(--bg2)}
 /* Bezpieczne życie mobilne 2026-12-15: animacje przywrócone w index.html
    (blok mobile-zycie-bezpieczne) wyłącznie jako transform/opacity wewnątrz
    przyciętych kontenerów; ograniczenia szerokości powyżej zostają. */
+
+/* Poprawka 2026-12-15 (zgłoszenie Czarka): ikona przewijania pod napisem
+   KULTURA • WIARA • EDUKACJA ma być wyraźnie niżej i nie nachodzić na tekst.
+   Na telefonie hero dostaje większy dolny odstęp, a ikona siada przy samym
+   dole hero — między napisem a ikoną zostaje czysta przerwa. */
+@media(max-width:780px){
+  .hero{padding-bottom:118px!important}
+  .scroll-cue{bottom:16px!important}
+}
