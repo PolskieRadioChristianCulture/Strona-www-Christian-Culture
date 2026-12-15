@@ -529,3 +529,46 @@ footer{border-top:1px solid var(--line);background:var(--bg2)}
 @media(hover:none) and (pointer:coarse){
   .tilt{transform:none!important}
 }
+
+/* ===== Stabilna szerokość na telefonie 2026-12-15 (poprawka 2) =====
+   Czarek zgłosił, że strona nadal „rozszerza się i zwęża”. Na telefonie
+   wyłączamy więc cały ruch układu: animacje, przejścia, transformacje,
+   przesuwane paski, reveal i hero zależne od wysokości viewportu.
+   Komputer z myszą zachowuje pełną wersję premium. */
+@media(max-width:780px){
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-x:clip;scroll-behavior:auto}
+  body{width:100%;max-width:100%;overflow-x:clip}
+  main,footer,section,header,.wrap,.hero,.kw{max-width:100%;overflow-x:clip}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .hero{min-height:0!important;align-items:flex-start;padding:104px 0 64px}
+  .hero-inner{padding-top:190px!important;width:100%}
+  .hero{--cx:50%;--cy:150px}
+  .hero .emblem-stage{width:150px!important;transform:translate(-50%,-50%)!important}
+  .emblem-tilt,.emblem-img,.emblem-halo{transform:none!important;filter:none!important}
+  .aurora,.rays,.spot,.scroll-cue,.progress{display:none!important}
+  h1{font-size:2.35rem!important}
+  h2{font-size:2rem!important}
+  .section{padding-block:64px!important}
+  .wrap{padding-inline:16px!important}
+  .js [data-reveal],.kw [data-kw-reveal]{opacity:1!important;transform:none!important;filter:none!important}
+  .tilt,.brick,.card,.steps div,.faq details,.budget div[data-ring],.btn,.track a{transform:none!important}
+  .areas .marquee,.kw-ticker .track{width:auto!important;max-width:100%!important;flex-wrap:wrap!important;white-space:normal!important;justify-content:center}
+  .areas .track{flex-wrap:wrap;justify-content:center;padding-inline:8px}
+  .areas .track[aria-hidden="true"]{display:none!important}
+  .kw-ticker{mask-image:none!important;-webkit-mask-image:none!important}
+  .kw-ticker .track{gap:10px 18px;text-align:center}
+  .split,.cards,.bricks,.steps,.faq,.share-kit,.gift-kit,.founders-book{grid-template-columns:minmax(0,1fr)!important}
+  .wall{grid-template-columns:repeat(14,minmax(0,1fr))!important}
+  .fund-countdown-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+  .cd-num{font-size:1.9rem!important}
+  .ring-wrap{width:min(300px,100%)!important}
+  .ring-orbit{display:none!important}
+  .ring-label .amount{font-size:2.2rem!important;transform:none!important}
+  .ring-label .ring-sub{white-space:normal!important;text-align:center}
+  .budget dd{white-space:normal!important}
+  img,svg,video{max-width:100%!important;height:auto}
+  .emblem-img{height:100%!important}
+  p,li,dd,dt,a,strong,span{overflow-wrap:break-word}
+  #fund-meta{min-height:3.2em}
+  .float-support{transform:none!important;animation:none!important}
+}

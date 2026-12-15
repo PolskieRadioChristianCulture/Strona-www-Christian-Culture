@@ -39,8 +39,8 @@
 <link rel="preload" href="/fundacja/assets/emblem-hd.webp" as="image" type="image/webp">
 <script>(function(){var d=document.documentElement,t='light';d.classList.add('js');try{var s=localStorage.getItem('cc-theme');if(s)t=s;else if(matchMedia('(prefers-color-scheme: dark)').matches)t='dark'}catch(e){}d.setAttribute('data-theme',t==='dark'?'dark':'light')})()</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://polskieradio.cc/fundacja/#webpage","url":"https://polskieradio.cc/fundacja/","name":"Fundacja Christian Culture – Kultura • Wiara • Edukacja","description":"Inicjatywa utworzenia Fundacji Christian Culture: misja, projekty, zbiórka założycielska i projekt statutu. Wiara, kultura, edukacja i technologia w służbie ludziom.","inLanguage":"pl-PL","datePublished":"2026-11-29","dateModified":"2026-12-15","isPartOf":{"@type":"WebSite","@id":"https://polskieradio.cc/#website","url":"https://polskieradio.cc/","name":"Christian Culture"},"about":{"@id":"https://polskieradio.cc/fundacja/#organization"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://polskieradio.cc/fundacja/assets/og.jpg","width":1200,"height":630},"breadcrumb":{"@id":"https://polskieradio.cc/fundacja/#breadcrumb"}},{"@type":"Organization","@id":"https://polskieradio.cc/fundacja/#organization","name":"Fundacja Christian Culture","alternateName":"Fundacja CC","url":"https://polskieradio.cc/fundacja/","logo":{"@type":"ImageObject","url":"https://polskieradio.cc/fundacja/assets/logo.webp","width":1200,"height":1200},"image":"https://polskieradio.cc/fundacja/assets/og.jpg","slogan":"Kultura • Wiara • Edukacja","description":"Inicjatywa utworzenia fundacji o charakterze chrześcijańskim i ponadwyznaniowym (w trakcie tworzenia, przed rejestracją w KRS). Cele: kultura chrześcijańska, edukacja, media, wsparcie rodziny i Polonii.","founder":{"@type":"Person","name":"Cezary Rogowski"},"foundingLocation":{"@type":"Place","name":"Ostrowiec Świętokrzyski, Polska"},"areaServed":[{"@type":"Country","name":"Polska"},{"@type":"Place","name":"Polonia na świecie"}],"knowsAbout":["kultura chrześcijańska","Biblia Audio","edukacja biblijna","media chrześcijańskie","radio internetowe"]},{"@type":"BreadcrumbList","@id":"https://polskieradio.cc/fundacja/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Christian Culture","item":"https://polskieradio.cc/"},{"@type":"ListItem","position":2,"name":"Fundacja Christian Culture","item":"https://polskieradio.cc/fundacja/"}]}]}</script>
-<link rel="stylesheet" href="/fundacja/assets/style.css?v=18">
-<script defer src="/fundacja/assets/site.js?v=16"></script>
+<link rel="stylesheet" href="/fundacja/assets/style.css?v=19">
+<script defer src="/fundacja/assets/site.js?v=17"></script>
 
 <style>
 .kw{padding:56px 0;background:linear-gradient(180deg,#0b0b0d,#17130f);color:#fff}
@@ -174,6 +174,19 @@
 @media(hover:none) and (pointer:coarse){
   .brick:hover{box-shadow:0 18px 50px #0008}
   .track a:hover{transform:none}
+}
+</style>
+<style id="mobile-stabilna-szerokosc">
+@media(max-width:780px){
+  html,body{overflow-x:clip!important;width:100%!important;max-width:100%!important}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .kw [data-kw-reveal]{opacity:1!important;transform:none!important}
+  .kw-ticker .track{width:auto!important;max-width:100%!important;flex-wrap:wrap!important;white-space:normal!important;justify-content:center}
+  .ring-orbit{display:none!important}
+  .ring-wrap{width:min(300px,100%)!important}
+  .bricks,.steps,.faq{grid-template-columns:minmax(0,1fr)!important}
+  .wall{grid-template-columns:repeat(14,minmax(0,1fr))!important}
+  .float-support{transform:none!important}
 }
 </style>
 </head>
@@ -627,12 +640,13 @@ var data=[['Fundusz założycielski','1 000 zł','39% celu kampanii'],['Notarius
 var segs=wrap.querySelectorAll('.seg'),legend=document.querySelectorAll('#ring-legend [data-ring]');
 var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 var fine=matchMedia('(hover: hover) and (pointer: fine)').matches;
+var mobile=matchMedia('(max-width: 780px)').matches;
 function show(i){wrap.classList.add('focus');segs.forEach(function(x,j){x.classList.toggle('active',i===j)});legend.forEach(function(x,j){x.classList.toggle('active',i===j)});title.textContent=data[i][0];amount.textContent=data[i][1];sub.textContent=data[i][2];}
 function reset(){wrap.classList.remove('focus');segs.forEach(function(x){x.classList.remove('active')});legend.forEach(function(x){x.classList.remove('active')});title.textContent='Cel kampanii';amount.textContent='2 550 zł';sub.textContent='✨ 310 zł już świeci • 12%';}
 segs.forEach(function(x,i){if(fine){x.addEventListener('pointerenter',function(){show(i)});x.addEventListener('pointerleave',reset);}x.addEventListener('click',function(){show(i)});});
 legend.forEach(function(x,i){if(fine){x.addEventListener('pointerenter',function(){show(i)});x.addEventListener('pointerleave',reset);}x.addEventListener('focus',function(){show(i)});x.addEventListener('blur',reset);x.addEventListener('click',function(){show(i)});});
 var io=new IntersectionObserver(function(en){if(en[0].isIntersecting){io.disconnect();wrap.classList.add('in');
-  if(!reduced){var t0=null;function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1600,1),e=1-Math.pow(1-p,3);if(!wrap.classList.contains('focus'))amount.textContent=Math.round(2550*e).toLocaleString('pl-PL')+' zł';if(p<1)requestAnimationFrame(step);else if(!wrap.classList.contains('focus'))amount.textContent='2 550 zł';}requestAnimationFrame(step);}
+  if(!reduced&&!mobile){var t0=null;function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1600,1),e=1-Math.pow(1-p,3);if(!wrap.classList.contains('focus'))amount.textContent=Math.round(2550*e).toLocaleString('pl-PL')+' zł';if(p<1)requestAnimationFrame(step);else if(!wrap.classList.contains('focus'))amount.textContent='2 550 zł';}requestAnimationFrame(step);}
 }},{threshold:.35});io.observe(wrap);
 })();
 </script>
