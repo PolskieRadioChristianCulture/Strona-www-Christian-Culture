@@ -210,21 +210,28 @@
 
   // ---------- NABÓR: kreator zgłoszenia ----------
   if (PAGE === 'nabor') {
-    var f = { name: $('cName'), field: $('cField'), desc: $('cDesc') };
+    var f = { name: $('cName'), field: $('cField'), desc: $('cDesc'), slug: $('cSlug'), links: $('cLinks'), email: $('cEmail'), consent: $('cConsent') };
     var pv = { url: $('pUrl'), field: $('pField'), name: $('pName'), desc: $('pDesc') };
     var slug = function (s) { return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l').replace(/Ł/g, 'L').replace(/[^A-Za-z0-9]+/g, '').slice(0, 28) || 'TwojaMisja'; };
+    function adres() { return slug((f.slug && f.slug.value.trim()) || f.name.value); }
     function msg() {
-      return 'Szczęść Boże! Zgłaszam wizytówkę do Christian Culture.\n\nNazwa: ' + (f.name.value.trim() || '—') + '\nDziedzina: ' + f.field.value + '\nO mnie / o misji: ' + (f.desc.value.trim() || '—') + '\nProponowany adres: PolskieRadio.cc/' + slug(f.name.value) + '\n\nRazem możemy więcej. Ku chwale Boga i dla dobra ludzi!';
+      return 'Szczęść Boże! Zgłaszam wizytówkę do Christian Culture (#BioręTO).\n\nNazwa: ' + (f.name.value.trim() || '—') + '\nDziedzina: ' + f.field.value + '\nO mnie / o misji: ' + (f.desc.value.trim() || '—') + '\nProponowany adres: PolskieRadio.cc/' + adres() + '\nMoje linki:\n' + ((f.links && f.links.value.trim()) || '—') + '\nE-mail do kontaktu: ' + ((f.email && f.email.value.trim()) || '—') + '\nZgoda na publikację po akceptacji zgłoszenia: ' + (f.consent && f.consent.checked ? 'TAK' : '—') + '\n\nRazem możemy więcej. Ku chwale Boga i dla dobra ludzi!';
+    }
+    function valid() {
+      if (!f.name.value.trim()) { say('Wpisz nazwę wizytówki'); f.name.focus(); return false; }
+      if (f.consent && !f.consent.checked) { say('Zaznacz zgodę na publikację po akceptacji'); f.consent.focus(); return false; }
+      return true;
     }
     function paint() {
-      pv.url.textContent = 'PolskieRadio.cc/' + slug(f.name.value);
+      pv.url.textContent = 'PolskieRadio.cc/' + adres();
       pv.field.textContent = f.field.value;
       pv.name.textContent = f.name.value.trim() || 'Twoja Misja w Christian Culture';
       pv.desc.textContent = f.desc.value.trim() || 'Tworzę chrześcijańską muzykę, dzielę się świadectwem wiary i chcę służyć swoimi talentami ku chwale Boga i dla dobra ludzi.';
     }
-    [f.name, f.field, f.desc].forEach(function (el) { el.addEventListener('input', paint); });
+    [f.name, f.field, f.desc, f.slug].forEach(function (el) { if (el) el.addEventListener('input', paint); }); [f.name, f.field, f.desc].forEach(function (el) { el.addEventListener('input', paint); });
     paint();
-    $('cWa').addEventListener('click', function () { copy(msg()).then(function () { say('Zgłoszenie skopiowane — wklej je na grupie'); }); window.open(DATA.whatsapp, '_blank', 'noopener'); track('wizytowka_zgloszenie', { target: 'whatsapp' }); });
+    $('cWa').addEventListener('click', function () { if (!valid()) return; copy(msg()).then(function () { say('Zgłoszenie skopiowane — wklej je na grupie'); }); window.open(DATA.whatsapp, '_blank', 'noopener'); track('wizytowka_zgloszenie', { target: 'whatsapp' }); });
+    var cMail = $('cMail'); if (cMail) cMail.addEventListener('click', function () { if (!valid()) return; window.location.href = 'mailto:kontakt@polskieradio.cc?subject=' + encodeURIComponent('Zgłoszenie wizytówki #BioręTO — ' + (f.name.value.trim() || 'nowa wizytówka')) + '&body=' + encodeURIComponent(msg()); track('wizytowka_zgloszenie', { target: 'email' }); });
     $('cCopy').addEventListener('click', function () { copy(msg()).then(function () { say('Tekst skopiowany'); }); track('wizytowka_zgloszenie', { target: 'kopiuj' }); });
 
     // Radio — te same stacje co na /wizytówka (repertuar CC), odtwarzanie przez CCChatRadio lub YouTube
