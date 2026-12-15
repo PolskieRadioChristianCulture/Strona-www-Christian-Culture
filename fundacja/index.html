@@ -104,6 +104,35 @@
 @keyframes kwPulse{0%,100%{transform:translateY(0);box-shadow:0 12px 35px #0007,0 0 0 0 #ff7a0055}50%{transform:translateY(-3px);box-shadow:0 18px 42px #0008,0 0 0 12px #ff7a0000}}
 @media(prefers-reduced-motion:reduce){.kw::before,.kw .spark,.kw h2 em,.wall i.on,.kw-ticker .track,.trust span,.fund-bar-fill::after,.float-support{animation:none!important}.kw [data-kw-reveal]{opacity:1;transform:none;transition:none}}
 </style>
+
+<style id="ring-premium">
+/* Żywy pierścień celu kampanii */
+.ring-wrap{position:relative!important;width:min(340px,86vw)!important;aspect-ratio:1;margin:26px auto 8px!important;display:grid;place-items:center;isolation:isolate}
+.ring-wrap::before{content:"";position:absolute;inset:4%;border-radius:50%;background:radial-gradient(circle at 50% 42%,#ff8a0022,transparent 62%);animation:ringBreath 4.5s ease-in-out infinite;z-index:-1}
+.ring-wrap::after{content:"";position:absolute;inset:-1.5%;border-radius:50%;border:1.5px dashed #ff7a0055;animation:ringSpin 46s linear infinite;z-index:-1}
+@keyframes ringBreath{0%,100%{transform:scale(.96);opacity:.65}50%{transform:scale(1.04);opacity:1}}
+@keyframes ringSpin{to{transform:rotate(360deg)}}
+.ring-wrap .ring{width:100%!important;height:100%!important;transform:rotate(-90deg);overflow:visible;filter:drop-shadow(0 14px 26px #00000022)}
+.ring-wrap .track-c{fill:none;stroke:#00000010;stroke-width:13}
+.ring-wrap .seg{fill:none;stroke-width:13;stroke-linecap:round;stroke-dasharray:0 2550;stroke-dashoffset:calc(-1 * var(--off));transition:stroke-dasharray 1.6s cubic-bezier(.2,.8,.2,1),opacity .35s,stroke-width .35s,filter .35s;cursor:pointer}
+.ring-wrap.in .seg{stroke-dasharray:calc(var(--len) - 22) 2550}
+.ring-wrap .s1{stroke:url(#ringGrad1)}
+.ring-wrap .s2{stroke:url(#ringGrad2);transition-delay:.18s,0s,0s,0s}
+.ring-wrap .s3{stroke:url(#ringGrad3);transition-delay:.36s,0s,0s,0s}
+.ring-wrap.focus .seg{opacity:.22}
+.ring-wrap.focus .seg.active{opacity:1;stroke-width:17;filter:drop-shadow(0 0 10px #ff7a00aa)}
+.ring-orbit{position:absolute;inset:0;animation:ringSpin 9s linear infinite;pointer-events:none}
+.ring-orbit i{position:absolute;top:1.2%;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:radial-gradient(circle,#fff7e0,#ff8a00 62%,transparent 74%);box-shadow:0 0 18px #ff8a00cc,0 0 42px #ff7a0066}
+.ring-label{position:absolute!important;inset:0;display:flex!important;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:2px;padding:18%;pointer-events:none}
+.ring-label .muted{letter-spacing:.22em;text-transform:uppercase;font-size:12px;font-weight:800;opacity:.72}
+.ring-label .amount{font-size:clamp(34px,9vw,46px)!important;line-height:1.02;font-weight:900;letter-spacing:-.02em;transition:transform .3s}
+.ring-label .ring-sub{margin-top:8px;font-size:13px;font-weight:800;color:#e65c00;background:#ff7a0018;border:1px solid #ff7a0044;border-radius:999px;padding:5px 12px;white-space:nowrap}
+.ring-wrap.focus .ring-label .amount{transform:scale(1.06)}
+.budget div[data-ring]{cursor:pointer;border-radius:14px;padding:8px 10px;transition:background .3s,transform .3s,box-shadow .3s;outline:none}
+.budget div[data-ring]:hover,.budget div[data-ring]:focus-visible,.budget div[data-ring].active{background:#ff7a0014;transform:translateX(5px);box-shadow:inset 3px 0 0 #ff7a00}
+.budget .pct{opacity:.62;font-weight:700;font-size:.86em}
+@media(prefers-reduced-motion:reduce){.ring-wrap::before,.ring-wrap::after,.ring-orbit{animation:none!important}.ring-wrap .seg{transition:none;stroke-dasharray:calc(var(--len) - 22) 2550}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Przejdź do treści</a>
@@ -270,19 +299,25 @@
           <p class="sr" id="cd-sr"></p>
         </div>
       </div>
-      <div class="ring-wrap">
+      <div class="ring-wrap" id="ring-wrap" role="img" aria-label="Cel kampanii 2 550 złotych: fundusz założycielski 1 000 złotych, notariusz i dokumentacja 800 złotych, formalności i rezerwa 750 złotych. Zebrano 310 złotych, czyli 12 procent celu.">
         <svg class="ring" viewBox="0 0 120 120" aria-hidden="true">
+          <defs>
+            <linearGradient id="ringGrad1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb347"/><stop offset="1" stop-color="#ff5a00"/></linearGradient>
+            <linearGradient id="ringGrad2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3b959"/><stop offset="1" stop-color="#a9781d"/></linearGradient>
+            <linearGradient id="ringGrad3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a3a42"/><stop offset="1" stop-color="#0b0b0d"/></linearGradient>
+          </defs>
           <circle class="track-c" cx="60" cy="60" r="50"/>
-          <circle class="seg s1" cx="60" cy="60" r="50" pathLength="2550" style="--len:1000;--off:0"/>
-          <circle class="seg s2" cx="60" cy="60" r="50" pathLength="2550" style="--len:800;--off:1000"/>
-          <circle class="seg s3" cx="60" cy="60" r="50" pathLength="2550" style="--len:750;--off:1800"/>
+          <circle class="seg s1" data-ring="0" cx="60" cy="60" r="50" pathLength="2550" style="--len:1000;--off:0"/>
+          <circle class="seg s2" data-ring="1" cx="60" cy="60" r="50" pathLength="2550" style="--len:800;--off:1000"/>
+          <circle class="seg s3" data-ring="2" cx="60" cy="60" r="50" pathLength="2550" style="--len:750;--off:1800"/>
         </svg>
-        <div class="ring-label"><span class="muted">Cel kampanii</span><div class="amount" id="fund-budget-goal">2 550 zł</div></div>
+        <span class="ring-orbit" aria-hidden="true"><i></i></span>
+        <div class="ring-label"><span class="muted" id="ring-title">Cel kampanii</span><div class="amount" id="fund-budget-goal">2 550 zł</div><span class="ring-sub" id="ring-sub">✨ 310 zł już świeci • 12%</span></div>
       </div>
-      <dl class="budget">
-        <div style="--w:1000"><dt><i class="k1" aria-hidden="true"></i>Fundusz założycielski</dt><dd>1 000 zł</dd></div>
-        <div style="--w:800"><dt><i class="k2" aria-hidden="true"></i>Notariusz i dokumentacja (szacunek)</dt><dd>800 zł</dd></div>
-        <div style="--w:750"><dt><i class="k3" aria-hidden="true"></i>Formalności i rezerwa (szacunek)</dt><dd>750 zł</dd></div>
+      <dl class="budget" id="ring-legend">
+        <div style="--w:1000" data-ring="0" tabindex="0"><dt><i class="k1" aria-hidden="true"></i>Fundusz założycielski</dt><dd>1 000 zł <span class="pct">• 39%</span></dd></div>
+        <div style="--w:800" data-ring="1" tabindex="0"><dt><i class="k2" aria-hidden="true"></i>Notariusz i dokumentacja (szacunek)</dt><dd>800 zł <span class="pct">• 31%</span></dd></div>
+        <div style="--w:750" data-ring="2" tabindex="0"><dt><i class="k3" aria-hidden="true"></i>Formalności i rezerwa (szacunek)</dt><dd>750 zł <span class="pct">• 29%</span></dd></div>
       </dl>
       <small id="fund-meta">Ostatni zweryfikowany stan z Patronite. Aktualne wpłaty zobaczysz bezpośrednio na stronie zbiórki.</small>
     </div>
@@ -536,6 +571,23 @@ if(fund){var fio=new IntersectionObserver(function(en){if(en[0].isIntersecting){
   countUp(document.getElementById('fund-pct'),12,function(n){return n+'%';});
   var fill=document.getElementById('fund-bar-fill');if(fill){fill.style.width='0%';requestAnimationFrame(function(){requestAnimationFrame(function(){fill.style.width='12.2%';});});}
 }},{threshold:.3});fio.observe(fund);}
+})();
+</script>
+
+<script id="ring-premium-js">
+(function(){
+var wrap=document.getElementById('ring-wrap');if(!wrap)return;
+var title=document.getElementById('ring-title'),amount=document.getElementById('fund-budget-goal'),sub=document.getElementById('ring-sub');
+var data=[['Fundusz założycielski','1 000 zł','39% celu kampanii'],['Notariusz i dokumentacja','800 zł','31% celu kampanii • szacunek'],['Formalności i rezerwa','750 zł','29% celu kampanii • szacunek']];
+var segs=wrap.querySelectorAll('.seg'),legend=document.querySelectorAll('#ring-legend [data-ring]');
+var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function show(i){wrap.classList.add('focus');segs.forEach(function(x,j){x.classList.toggle('active',i===j)});legend.forEach(function(x,j){x.classList.toggle('active',i===j)});title.textContent=data[i][0];amount.textContent=data[i][1];sub.textContent=data[i][2];}
+function reset(){wrap.classList.remove('focus');segs.forEach(function(x){x.classList.remove('active')});legend.forEach(function(x){x.classList.remove('active')});title.textContent='Cel kampanii';amount.textContent='2 550 zł';sub.textContent='✨ 310 zł już świeci • 12%';}
+segs.forEach(function(x,i){x.addEventListener('pointerenter',function(){show(i)});x.addEventListener('pointerleave',reset);x.addEventListener('click',function(){show(i)});});
+legend.forEach(function(x,i){x.addEventListener('pointerenter',function(){show(i)});x.addEventListener('pointerleave',reset);x.addEventListener('focus',function(){show(i)});x.addEventListener('blur',reset);x.addEventListener('click',function(){show(i)});});
+var io=new IntersectionObserver(function(en){if(en[0].isIntersecting){io.disconnect();wrap.classList.add('in');
+  if(!reduced){var t0=null;function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1600,1),e=1-Math.pow(1-p,3);if(!wrap.classList.contains('focus'))amount.textContent=Math.round(2550*e).toLocaleString('pl-PL')+' zł';if(p<1)requestAnimationFrame(step);else if(!wrap.classList.contains('focus'))amount.textContent='2 550 zł';}requestAnimationFrame(step);}
+}},{threshold:.35});io.observe(wrap);
 })();
 </script>
 </body>
