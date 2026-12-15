@@ -82,7 +82,7 @@
 
   /* ---------- marquee: druga kopia dla płynnej pętli ---------- */
   const track = $('.track');
-  if (track && !mobile) {
+  if (track && !reduce) {
     const clone = track.cloneNode(true);
     clone.setAttribute('aria-hidden', 'true');
     $$('a', clone).forEach(a => a.tabIndex = -1);
@@ -101,7 +101,7 @@
       if (el.classList.contains('tilt')) setTimeout(() => el.classList.add('settled'), 1300);
     }
   }, { threshold: 0, rootMargin: '0px 0px -8% 0px' });
-  if (mobile) $$('[data-reveal]').forEach(el => el.classList.add('in')); else $$('[data-reveal]').forEach(el => io.observe(el));
+  if (reduce) $$('[data-reveal]').forEach(el => el.classList.add('in')); else $$('[data-reveal]').forEach(el => io.observe(el));
 
   /* ---------- aktywna pozycja menu ---------- */
   const links = new Map($$('#navlinks a[href^="#"]').map(a => [a.getAttribute('href').slice(1), a]));
