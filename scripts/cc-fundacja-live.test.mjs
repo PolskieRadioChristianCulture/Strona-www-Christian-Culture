@@ -131,12 +131,12 @@ test('fundacja/assets/site.js executes cleanly without line-112 selector bug and
     assert.equal(win.document.getElementById('fund-remaining').textContent, '2\u00a0310 zł');
     assert.equal(win.document.getElementById('fund-days').textContent, '28 dni');
     assert.equal(win.document.getElementById('fund-bar-fill').style.width, '9.4%');
-    assert.match(win.document.getElementById('fund-meta').textContent, /auto-odświeżanie co 30 s/i);
+    assert.match(win.document.getElementById('fund-meta').textContent, /auto-odświeżanie co 60 s/i);
     assert.ok(dispatchedEvents.some((e) => e.type === 'cc-fundacja-live-data'), 'site.js musi rozgłaszać aktualizację LIVE do paska');
 
-    assert.ok(intervals.some((it) => it.ms === 30000), 'musi być zarejestrowane cykliczne odświeżanie co 30 s');
-    const liveInterval = intervals.find((it) => it.ms === 30000);
-    nowMs += 30000;
+    assert.ok(intervals.some((it) => it.ms === 60000), 'musi być zarejestrowane cykliczne odświeżanie co 60 s');
+    const liveInterval = intervals.find((it) => it.ms === 60000);
+    nowMs += 60000;
     liveInterval.fn();
     await new Promise((r) => setTimeout(r, 20));
 
@@ -144,11 +144,11 @@ test('fundacja/assets/site.js executes cleanly without line-112 selector bug and
     assert.equal(win.document.getElementById('fund-raised').textContent, '340 zł');
     assert.equal(win.document.getElementById('fund-donations').textContent, '5');
 
-    nowMs += 15000;
+    nowMs += 30000;
     win.document.dispatchEvent(new win.Event('visibilitychange'));
     await new Promise((r) => setTimeout(r, 20));
 
-    assert.equal(fetchCalls, 3, 'powrót na kartę po >=10s musi natychmiast odświeżyć stan');
+    assert.equal(fetchCalls, 3, 'powrót na kartę po >=30s musi natychmiast odświeżyć stan');
     assert.equal(win.document.getElementById('fund-raised').textContent, '500 zł');
     assert.equal(win.document.getElementById('fund-donations').textContent, '7');
   } finally {

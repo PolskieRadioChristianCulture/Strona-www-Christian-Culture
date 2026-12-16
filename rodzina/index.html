@@ -833,21 +833,41 @@ function idbHeroOp(mode,key,val,cb){
   };
  }catch(e){if(cb)cb(null)}
 }
+function isDeletedHeroLs(raw){
+ try{
+  if(!raw||raw.charAt(0)!=="{")return false;
+  var p=JSON.parse(raw);
+  return !!(p&&p.deleted===true);
+ }catch(e){return false}
+}
 function saveHeroLocal(variant,rec){
  var valid=parseStoredHero(rec,HERO_LOCAL_MAX_BYTES);
  var lsCandidate=(rec&&rec.lsSrc)?parseStoredHero({src:rec.lsSrc,tag:valid?valid.tag:null,updatedAt:valid?valid.updatedAt:0},HERO_LS_MAX_BYTES):valid;
  try{
-  if(lsCandidate&&lsCandidate.src.length<=HERO_LS_MAX_BYTES){
-   window.localStorage.setItem(HERO_LS_KEYS[variant],JSON.stringify(lsCandidate));
+  if(valid){
+   if(lsCandidate&&lsCandidate.src.length<=HERO_LS_MAX_BYTES){
+    window.localStorage.setItem(HERO_LS_KEYS[variant],JSON.stringify(lsCandidate));
+   }else{
+    window.localStorage.removeItem(HERO_LS_KEYS[variant]);
+   }
   }else{
-   window.localStorage.removeItem(HERO_LS_KEYS[variant]);
+   window.localStorage.setItem(HERO_LS_KEYS[variant],JSON.stringify({deleted:true,updatedAt:Date.now()}));
+   if(variant==="desktop")window.localStorage.removeItem(HERO_LS_KEY_LEGACY);
   }
  }catch(e){try{window.localStorage.removeItem(HERO_LS_KEYS[variant])}catch(_){}}
  idbHeroOp(valid?"set":"del",HERO_IDB_KEYS[variant],valid||null);
+ if(!valid&&variant==="desktop")idbHeroOp("del",HERO_IDB_KEY_LEGACY,null);
 }
 function restoreHeroVariant(variant){
+ var rawLs=null;
+ try{rawLs=window.localStorage.getItem(HERO_LS_KEYS[variant])}catch(e){}
+ if(isDeletedHeroLs(rawLs)){
+  idbHeroOp("del",HERO_IDB_KEYS[variant],null);
+  if(variant==="desktop")idbHeroOp("del",HERO_IDB_KEY_LEGACY,null);
+  return;
+ }
  try{
-  var lsRec=parseStoredHero(window.localStorage.getItem(HERO_LS_KEYS[variant]),HERO_LS_MAX_BYTES);
+  var lsRec=parseStoredHero(rawLs,HERO_LS_MAX_BYTES);
   if(lsRec&&!heroTouched[variant]){
    heroVariants[variant].src=lsRec.src;
    heroVariants[variant].tag=lsRec.tag;
@@ -857,6 +877,9 @@ function restoreHeroVariant(variant){
  }catch(e){}
  idbHeroOp("get",HERO_IDB_KEYS[variant],null,function(val){
   if(heroTouched[variant])return;
+  var nowLs=null;
+  try{nowLs=window.localStorage.getItem(HERO_LS_KEYS[variant])}catch(e){}
+  if(isDeletedHeroLs(nowLs))return;
   var idbRec=parseStoredHero(val,HERO_LOCAL_MAX_BYTES);
   if(!idbRec){
    /* Migracja: dotychczasowe jedno zdjęcie (v1) staje się wariantem komputerowym;
