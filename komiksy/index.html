@@ -76,6 +76,27 @@ footer a{color:var(--orange2);font-weight:800;text-decoration:none}
 .social-icon svg{width:55%;height:55%}
 .social-icon:hover{transform:translateY(-3px);border-color:var(--orange);background:rgba(255,122,0,.2);box-shadow:0 10px 24px rgba(255,106,0,.25)}
 .social-label{text-align:center;color:var(--muted);font-weight:800;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;margin:0 0 12px}
+
+/* standard szablonu wizytówek: sloty właściciela do uzupełnienia + dodawanie własnych linków */
+.social-slot{position:relative}
+.social-slot.empty .social-icon{border-style:dashed;opacity:.42;cursor:pointer;background:rgba(255,255,255,.045)}
+.social-slot.empty .social-icon:hover{opacity:.85;border-color:rgba(255,150,50,.65);transform:translateY(-2px)}
+.social-remove{position:absolute;top:-5px;right:-5px;width:20px;height:20px;padding:0;border:0;border-radius:50%;background:#fff;color:#0b0b0b;font-size:.78rem;font-weight:900;line-height:1;display:grid;place-items:center;box-shadow:0 4px 12px rgba(0,0,0,.55);z-index:2;cursor:pointer}
+.social-remove:hover{background:var(--orange)}
+.add-profile{display:block;margin:14px auto 0;padding:10px 18px;border-radius:999px;border:1px dashed rgba(255,150,50,.55);color:var(--orange2);font-weight:800;font-size:.92rem;background:rgba(255,122,0,.06);cursor:pointer;font-family:inherit}
+.add-profile:hover{background:rgba(255,122,0,.16);color:#fff}
+.profile-form{max-width:560px;margin:14px auto 0;padding:18px;border-radius:20px;border:1px solid rgba(255,150,50,.3);background:linear-gradient(160deg,var(--panel2),var(--panel));text-align:left}
+.profile-form[hidden]{display:none}
+.profile-form h2{margin:0 0 14px;font-size:1rem}
+.profile-form label{display:block;margin:0 0 6px;font-size:.84rem;font-weight:750;color:var(--muted)}
+.profile-form select,.profile-form input{width:100%;min-height:48px;margin-bottom:14px;padding:0 14px;border-radius:14px;border:1px solid var(--line);background:#0b0b0b;color:#fff;font:inherit;font-size:.98rem}
+.profile-form select:focus,.profile-form input:focus{outline:2px solid var(--orange);outline-offset:1px}
+.form-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.form-save{padding:12px 22px;border:0;border-radius:999px;font-weight:850;color:#1a0e00;background:linear-gradient(135deg,var(--orange2),var(--orange));cursor:pointer;font-family:inherit}
+.form-cancel{padding:12px 18px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--muted);font-weight:750;cursor:pointer;font-family:inherit}
+.form-note{margin:12px 0 0;color:var(--muted);font-size:.84rem;line-height:1.5}
+.form-error{margin:0 0 12px;color:#ffb0a0;font-size:.9rem;font-weight:700}
+.form-error[hidden]{display:none}
 /* standard szablonu wizytówek: biały pływający przycisk zakładania wizytówki */
 .float-banner{position:fixed;z-index:60;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:min(680px,calc(100% - 28px));display:flex;align-items:center;gap:14px;padding:12px 22px 12px 16px;border-radius:26px;background:linear-gradient(180deg,#ffffff,#f2f0ec);color:#0b0b0b;text-decoration:none;overflow:hidden;isolation:isolate;box-shadow:0 24px 55px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.25),0 8px 30px rgba(255,140,30,.18);animation:floaty 5s ease-in-out infinite}
 .float-banner::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(105deg,transparent 35%,rgba(255,170,70,.28) 50%,transparent 65%);transform:translateX(-130%);animation:shine 4.5s ease-in-out infinite}
@@ -106,15 +127,41 @@ body{padding-bottom:104px}
 </div>
 </div>
 </header>
-<nav class="socials" aria-label="Profile i kanały Christian Culture">
-<p class="social-label">Profile i kanały Christian Culture</p>
-<div class="social-row">
-<div class="social-slot"><a class="social-icon" href="https://polskieradio.cc/tvw/" target="_blank" rel="noopener" aria-label="Christian Culture TV" title="Christian Culture TV"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.1 7.2a2.8 2.8 0 0 0-2-2C18.4 4.8 12 4.8 12 4.8s-6.4 0-8.1.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1.6 12a29 29 0 0 0 .3 4.8 2.8 2.8 0 0 0 2 2c1.7.4 8.1.4 8.1.4s6.4 0 8.1-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22.4 12a29 29 0 0 0-.3-4.8ZM9.8 15.3V8.7L15.7 12l-5.9 3.3Z"/></svg></a></div>
-<div class="social-slot"><a class="social-icon" href="https://www.instagram.com/radiochristianculture/" target="_blank" rel="noopener" aria-label="Instagram — Radio Christian Culture" title="Instagram — Radio Christian Culture"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="1.25" fill="currentColor" stroke="none"/></svg></a></div>
-<div class="social-slot"><a class="social-icon" href="https://www.facebook.com/RadioChristianCulture/" target="_blank" rel="noopener" aria-label="Facebook — Radio Christian Culture" title="Facebook — Radio Christian Culture"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 21.5v-7.2h2.5l.4-3h-2.9V9.4c0-.9.3-1.5 1.6-1.5h1.4V5.2c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8.2v3h2.5v7.2h2.9Z"/></svg></a></div>
-<div class="social-slot"><a class="social-icon" href="https://www.threads.com/@radiochristianculture" target="_blank" rel="noopener" aria-label="Threads — Radio Christian Culture" title="Threads — Radio Christian Culture"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="M15.8 9.2c.9.8 1.4 1.9 1.2 3-.3 1.9-2.2 3-4.3 2.6-2.5-.5-3.8-2.7-3.2-5.2.5-2.2 2.4-3.6 4.6-3.3"/></svg></a></div>
-<div class="social-slot"><a class="social-icon" href="mailto:kontakt@polskieradio.cc" aria-label="E-mail — kontakt@polskieradio.cc" title="E-mail — kontakt@polskieradio.cc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.8" y="5" width="18.4" height="14" rx="2.6"/><path d="m3.6 6.8 8.4 6.4 8.4-6.4"/></svg></a></div>
+<nav class="socials" aria-label="Profile i kanały natanaELa">
+<p class="social-label">Profile i kanały natanaELa</p>
+<div class="social-row" id="socialRow">
+<div class="social-slot filled"><a class="social-icon" href="https://polskieradio.cc/tvw/" target="_blank" rel="noopener" aria-label="YouTube — Christian Culture TV" title="YouTube — Christian Culture TV"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.1 7.2a2.8 2.8 0 0 0-2-2C18.4 4.8 12 4.8 12 4.8s-6.4 0-8.1.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1.6 12a29 29 0 0 0 .3 4.8 2.8 2.8 0 0 0 2 2c1.7.4 8.1.4 8.1.4s6.4 0 8.1-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22.4 12a29 29 0 0 0-.3-4.8ZM9.8 15.3V8.7L15.7 12l-5.9 3.3Z"/></svg></a></div>
+<div class="social-slot filled"><a class="social-icon" href="https://www.instagram.com/radiochristianculture/" target="_blank" rel="noopener" aria-label="Instagram — Radio Christian Culture" title="Instagram — Radio Christian Culture"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="1.25" fill="currentColor" stroke="none"/></svg></a></div>
+<div class="social-slot filled"><a class="social-icon" href="https://www.facebook.com/RadioChristianCulture/" target="_blank" rel="noopener" aria-label="Facebook — Radio Christian Culture" title="Facebook — Radio Christian Culture"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 21.5v-7.2h2.5l.4-3h-2.9V9.4c0-.9.3-1.5 1.6-1.5h1.4V5.2c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8.2v3h2.5v7.2h2.9Z"/></svg></a></div>
+<div class="social-slot empty" data-platform="x"><button class="social-icon" type="button" data-add-platform="x" aria-label="Dodaj profil: X" title="X — dodaj profil"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3l-6.7 7.7L22 21h-6.2l-4.8-6.3L5.4 21h-3l7.2-8.2L2 3h6.4l4.4 5.8L17.8 3Zm-1.1 16.1h1.7L7.4 4.8H5.6l11.1 14.3Z"/></svg></button></div>
+<div class="social-slot empty" data-platform="tiktok"><button class="social-icon" type="button" data-add-platform="tiktok" aria-label="Dodaj profil: TikTok" title="TikTok — dodaj profil"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.7 3c.4 2.4 1.9 3.9 4.3 4.1v3.1c-1.6 0-3.1-.5-4.3-1.4v6.4c0 3.5-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.3 15c0-3.2 2.7-5.7 6.1-5.5v3.2c-1.6-.4-3 .7-3 2.3 0 1.4 1.1 2.5 2.6 2.5 1.6 0 2.7-1.2 2.7-3.1V3h3Z"/></svg></button></div>
+<div class="social-slot empty" data-platform="twitch"><button class="social-icon" type="button" data-add-platform="twitch" aria-label="Dodaj profil: Twitch" title="Twitch — dodaj profil"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.3 2.5 3.5 7v13.5h5V23h2.7l2.5-2.5h3.8L22 16V2.5H5.3Zm14.4 12.3-2.8 2.8h-4.7l-2.5 2.5v-2.5H5.8V4.8h13.9v10ZM16.4 8v5h-2.3V8h2.3Zm-5.2 0v5H8.9V8h2.3Z"/></svg></button></div>
+<div class="social-slot filled"><a class="social-icon" href="mailto:kontakt@polskieradio.cc" aria-label="E-mail — kontakt@polskieradio.cc" title="E-mail — kontakt@polskieradio.cc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.8" y="5" width="18.4" height="14" rx="2.6"/><path d="m3.6 6.8 8.4 6.4 8.4-6.4"/></svg></a></div>
 </div>
+<button class="add-profile" id="addProfileBtn" type="button" aria-expanded="false" aria-controls="profileForm">+ Dodaj profil</button>
+<form class="profile-form" id="profileForm" hidden novalidate>
+<h2>Dodaj profil lub kanał</h2>
+<label for="platformSelect">Platforma</label>
+<select id="platformSelect">
+<option value="youtube">YouTube</option>
+<option value="instagram">Instagram</option>
+<option value="facebook">Facebook</option>
+<option value="x">X</option>
+<option value="tiktok">TikTok</option>
+<option value="twitch">Twitch</option>
+<option value="threads">Threads</option>
+<option value="email">E-mail</option>
+<option value="web">Inna strona</option>
+</select>
+<label for="profileUrl">Adres profilu</label>
+<input id="profileUrl" type="text" inputmode="url" autocomplete="off" placeholder="np. tiktok.com/@TwojProfil">
+<p class="form-error" id="formError" hidden></p>
+<div class="form-actions">
+<button class="form-save" type="submit">DodajTO</button>
+<button class="form-cancel" id="formCancel" type="button">Anuluj</button>
+</div>
+<p class="form-note">Właściciel wizytówki uzupełnia własne linki. Dodane profile zapisują się tylko w tej karcie przeglądarki.</p>
+</form>
 </nav>
 <main>
 <section id="czytaj">
@@ -181,6 +228,47 @@ async function copyLink(){try{await navigator.clipboard.writeText(URL);toast('Sk
 async function share(){if(navigator.share){try{await navigator.share({title:'natanaEL KOMIKS',text:'Komiksy chrześcijańskie — historie biblijne w komiksowej formie, bezpłatnie.',url:URL})}catch(e){}}else copyLink()}
 ['shareTop','share2'].forEach(id=>document.getElementById(id).onclick=share);
 ['copyTop','copy2'].forEach(id=>document.getElementById(id).onclick=copyLink);
+</script>
+
+<script>
+(function(){
+  var PLATFORMS={
+    youtube:{label:"YouTube",svg:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.1 7.2a2.8 2.8 0 0 0-2-2C18.4 4.8 12 4.8 12 4.8s-6.4 0-8.1.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1.6 12a29 29 0 0 0 .3 4.8 2.8 2.8 0 0 0 2 2c1.7.4 8.1.4 8.1.4s6.4 0 8.1-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22.4 12a29 29 0 0 0-.3-4.8ZM9.8 15.3V8.7L15.7 12l-5.9 3.3Z"/></svg>'},
+    instagram:{label:"Instagram",svg:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="1.25" fill="currentColor" stroke="none"/></svg>'},
+    facebook:{label:"Facebook",svg:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 21.5v-7.2h2.5l.4-3h-2.9V9.4c0-.9.3-1.5 1.6-1.5h1.4V5.2c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8.2v3h2.5v7.2h2.9Z"/></svg>'},
+    x:{label:"X",svg:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3l-6.7 7.7L22 21h-6.2l-4.8-6.3L5.4 21h-3l7.2-8.2L2 3h6.4l4.4 5.8L17.8 3Zm-1.1 16.1h1.7L7.4 4.8H5.6l11.1 14.3Z"/></svg>'},
+    tiktok:{label:"TikTok",svg:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.7 3c.4 2.4 1.9 3.9 4.3 4.1v3.1c-1.6 0-3.1-.5-4.3-1.4v6.4c0 3.5-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.3 15c0-3.2 2.7-5.7 6.1-5.5v3.2c-1.6-.4-3 .7-3 2.3 0 1.4 1.1 2.5 2.6 2.5 1.6 0 2.7-1.2 2.7-3.1V3h3Z"/></svg>'},
+    twitch:{label:"Twitch",svg:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.3 2.5 3.5 7v13.5h5V23h2.7l2.5-2.5h3.8L22 16V2.5H5.3Zm14.4 12.3-2.8 2.8h-4.7l-2.5 2.5v-2.5H5.8V4.8h13.9v10ZM16.4 8v5h-2.3V8h2.3Zm-5.2 0v5H8.9V8h2.3Z"/></svg>'},
+    email:{label:"E-mail",svg:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.8" y="5" width="18.4" height="14" rx="2.6"/><path d="m3.6 6.8 8.4 6.4 8.4-6.4"/></svg>'},
+    threads:{label:"Threads",svg:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="M15.8 9.2c.9.8 1.4 1.9 1.2 3-.3 1.9-2.2 3-4.3 2.6-2.5-.5-3.8-2.7-3.2-5.2.5-2.2 2.4-3.6 4.6-3.3"/></svg>'},
+    web:{label:"Strona",svg:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M3.2 12h17.6M12 3.2c2.5 2.5 3.8 5.5 3.8 8.8s-1.3 6.3-3.8 8.8c-2.5-2.5-3.8-5.5-3.8-8.8s1.3-6.3 3.8-8.8Z"/></svg>'}
+  };
+  var row=document.getElementById("socialRow"),form=document.getElementById("profileForm"),
+      addBtn=document.getElementById("addProfileBtn"),sel=document.getElementById("platformSelect"),
+      input=document.getElementById("profileUrl"),err=document.getElementById("formError");
+  function openForm(platform){if(platform&&PLATFORMS[platform])sel.value=platform;form.hidden=false;addBtn.setAttribute("aria-expanded","true");err.hidden=true;input.focus();}
+  function closeForm(){form.hidden=true;addBtn.setAttribute("aria-expanded","false");input.value="";err.hidden=true;}
+  addBtn.addEventListener("click",function(){form.hidden?openForm():closeForm();});
+  document.getElementById("formCancel").addEventListener("click",closeForm);
+  row.addEventListener("click",function(ev){
+    var b=ev.target.closest("[data-add-platform]");if(b){openForm(b.getAttribute("data-add-platform"));return;}
+    var rm=ev.target.closest(".social-remove");if(rm){var slot=rm.closest(".social-slot");var key=slot.getAttribute("data-platform");
+      if(key&&["x","tiktok","twitch"].indexOf(key)!==-1){slot.className="social-slot empty";slot.innerHTML='<button class="social-icon" type="button" data-add-platform="'+key+'" aria-label="Dodaj profil: '+PLATFORMS[key].label+'" title="'+PLATFORMS[key].label+' — dodaj profil">'+PLATFORMS[key].svg+'</button>';}
+      else slot.remove();}
+  });
+  form.addEventListener("submit",function(ev){
+    ev.preventDefault();var platform=sel.value,raw=input.value.trim(),url=null;
+    if(platform==="email"){var addr=raw.replace(/^mailto:/i,"");if(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(addr))url="mailto:"+addr;}
+    else if(raw){var cand=/^[a-z][a-z0-9+.-]*:\/\//i.test(raw)?raw:"https://"+raw;
+      try{var u=new URL(cand);if((u.protocol==="https:"||u.protocol==="http:")&&u.hostname.indexOf(".")!==-1)url=u.href;}catch(e){url=null;}}
+    if(!url){err.textContent=platform==="email"?"Wpisz poprawny adres e-mail, np. kontakt@polskieradio.cc":"Wpisz poprawny adres, np. tiktok.com/@TwojProfil";err.hidden=false;input.focus();return;}
+    var slot=row.querySelector('.social-slot.empty[data-platform="'+platform+'"]');
+    if(!slot){slot=document.createElement("div");slot.setAttribute("data-platform",platform);row.appendChild(slot);}
+    slot.className="social-slot filled";
+    slot.innerHTML='<a class="social-icon" href="'+url.replace(/"/g,"&quot;")+'"'+(url.indexOf("mailto:")!==0?' target="_blank" rel="noopener"':"")+' aria-label="'+PLATFORMS[platform].label+": "+url.replace(/^mailto:/,"").replace(/"/g,"&quot;")+'" title="'+PLATFORMS[platform].label+'">'+PLATFORMS[platform].svg+'</a><button class="social-remove" type="button" aria-label="Usuń profil '+PLATFORMS[platform].label+'" title="Usuń profil">×</button>';
+    closeForm();
+  });
+})();
 </script>
 </body>
 </html>
