@@ -2541,12 +2541,13 @@ export default {
       return Response.redirect(redirectUrl.toString(), 301);
     }
 
-    // LUMI KIDS: krótkie adresy (np. /kids) → /lumi-kids/ oraz /kids/app → /lumi-kids/app/
+    // Christian Culture Kids: /kids → portal dzieci (kids/index.html, decyzja L0 2026-12-16).
+    // LUMI KIDS: krótkie adresy → /lumi-kids/ oraz /kids/app → /lumi-kids/app/
     {
-      const kidsAlias = /^\/(kids|lumikids|lumi_kids|lumi-kid|lumi\.kids|lumi%20kids|lumi kids)(\/app)?\/?$/i.exec(decodedP);
+      const kidsAlias = /^\/(?:kids(\/app)|(lumikids|lumi_kids|lumi-kid|lumi\.kids|lumi%20kids|lumi kids)(\/app)?)\/?$/i.exec(decodedP);
       if (kidsAlias) {
         const redirectUrl = new URL(request.url);
-        redirectUrl.pathname = kidsAlias[2] ? '/lumi-kids/app/' : '/lumi-kids/';
+        redirectUrl.pathname = (kidsAlias[1] || kidsAlias[3]) ? '/lumi-kids/app/' : '/lumi-kids/';
         return Response.redirect(redirectUrl.toString(), 301);
       }
     }
