@@ -97,6 +97,9 @@ footer a{color:var(--orange2);font-weight:800;text-decoration:none}
 .form-note{margin:12px 0 0;color:var(--muted);font-size:.84rem;line-height:1.5}
 .form-error{margin:0 0 12px;color:#ffb0a0;font-size:.9rem;font-weight:700}
 .form-error[hidden]{display:none}
+.owner-login{display:inline-flex;align-items:center;gap:8px;margin:12px auto 0;padding:11px 20px;border-radius:999px;border:1px solid rgba(255,150,50,.55);color:#fff;font-weight:800;font-size:.92rem;background:rgba(255,122,0,.12);text-decoration:none}
+.owner-login:hover{background:rgba(255,122,0,.24)}
+.owner-note{max-width:560px;margin:10px auto 0;color:var(--muted);font-size:.84rem;line-height:1.5;text-align:center}
 /* standard szablonu wizytówek: biały pływający przycisk zakładania wizytówki */
 .float-banner{position:fixed;z-index:60;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:min(680px,calc(100% - 28px));display:flex;align-items:center;gap:14px;padding:12px 22px 12px 16px;border-radius:26px;background:linear-gradient(180deg,#ffffff,#f2f0ec);color:#0b0b0b;text-decoration:none;overflow:hidden;isolation:isolate;box-shadow:0 24px 55px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.25),0 8px 30px rgba(255,140,30,.18);animation:floaty 5s ease-in-out infinite}
 .float-banner::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(105deg,transparent 35%,rgba(255,170,70,.28) 50%,transparent 65%);transform:translateX(-130%);animation:shine 4.5s ease-in-out infinite}
@@ -138,6 +141,7 @@ body{padding-bottom:104px}
 <div class="social-slot empty" data-platform="twitch"><button class="social-icon" type="button" data-add-platform="twitch" aria-label="Dodaj profil: Twitch" title="Twitch — dodaj profil"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.3 2.5 3.5 7v13.5h5V23h2.7l2.5-2.5h3.8L22 16V2.5H5.3Zm14.4 12.3-2.8 2.8h-4.7l-2.5 2.5v-2.5H5.8V4.8h13.9v10ZM16.4 8v5h-2.3V8h2.3Zm-5.2 0v5H8.9V8h2.3Z"/></svg></button></div>
 <div class="social-slot filled"><a class="social-icon" href="mailto:kontakt@polskieradio.cc" aria-label="E-mail — kontakt@polskieradio.cc" title="E-mail — kontakt@polskieradio.cc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.8" y="5" width="18.4" height="14" rx="2.6"/><path d="m3.6 6.8 8.4 6.4 8.4-6.4"/></svg></a></div>
 </div>
+<div style="text-align:center"><a class="owner-login" href="https://polskieradio.cc/lumina" target="_blank" rel="noopener">Zaloguj się przez Google / Lumina</a><p class="owner-note">Właściciel wizytówki loguje się przez Google/Lumina i sam uzupełnia linki oraz dodaje własne kanały.</p></div>
 <button class="add-profile" id="addProfileBtn" type="button" aria-expanded="false" aria-controls="profileForm">+ Dodaj profil</button>
 <form class="profile-form" id="profileForm" hidden novalidate>
 <h2>Dodaj profil lub kanał</h2>
