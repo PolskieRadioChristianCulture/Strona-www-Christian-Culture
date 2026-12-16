@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:44:31.583Z",
+  "generatedAt": "2026-12-16T08:01:15.413Z",
   "environment": "PRODUCTION",
   "mode": "PRODUCTION_LIVE",
   "autoPublishEnabled": true,
@@ -44,104 +44,6 @@
   "tenDays": [
     {
       "dayIndex": 1,
-      "runDate": "2026-12-06",
-      "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-12-06",
-      "idempotencyKey": "wzn:2026-12-06:day:340",
-      "verse": {
-        "day": 340,
-        "reference": "Księga Izajasza 54:10",
-        "referencePl": "Księga Izajasza 54,10",
-        "text": "A choćby i góry się poruszyły i pagórki się zachwiały, moje miłosierdzie nie odstąpi od ciebie, a przymierze mojego pokoju nie zachwieje się, mówi PAN, który lituje się nad tobą.",
-        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
-        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
-        "canonicalVerified": true,
-        "sha256": "a208f3a3f06928b69d662ad567f1b062ab181c2929a51c63ea6d96eca3a9061c"
-      },
-      "themeId": "poczucie_winy",
-      "themeLabel": "Poczucie winy — przebaczenie i łaska",
-      "sections": {
-        "hook": "💬 Bóg nie zamyka drzwi przed szczerym sercem.",
-        "verseBlock": "📖 „A choćby i góry się poruszyły i pagórki się zachwiały, moje miłosierdzie nie odstąpi od ciebie, a przymierze mojego pokoju nie zachwieje się, mówi PAN, który lituje się nad tobą.”\nKsięga Izajasza 54,10 — przekład UBG-2025.",
-        "reflection": "Ukrywanie błędów przed sobą i Bogiem tylko pogłębia ciężar sumienia, natomiast szczerość otwiera drogę do wolności. Słowo Boże jasno wskazuje, że przebaczenie jest darem Bożego miłosierdzia przez Jezusa Chrystusa, a nie nagrodą za bezbłędność. Dzisiaj możesz przyjść przed Boga w prawdzie i odetchnąć nowym początkiem.",
-        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Przeczytaj dzisiaj fragment Biblii.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.",
-        "signature": "❤️ Wiadomości z nieba | Christian Culture"
-      },
-      "bodyText": "💬 Bóg nie zamyka drzwi przed szczerym sercem.\n\n📖 „A choćby i góry się poruszyły i pagórki się zachwiały, moje miłosierdzie nie odstąpi od ciebie, a przymierze mojego pokoju nie zachwieje się, mówi PAN, który lituje się nad tobą.”\nKsięga Izajasza 54,10 — przekład UBG-2025.\n\nUkrywanie błędów przed sobą i Bogiem tylko pogłębia ciężar sumienia, natomiast szczerość otwiera drogę do wolności. Słowo Boże jasno wskazuje, że przebaczenie jest darem Bożego miłosierdzia przez Jezusa Chrystusa, a nie nagrodą za bezbłędność. Dzisiaj możesz przyjść przed Boga w prawdzie i odetchnąć nowym początkiem.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/werset-dnia/generated/werset-day-340-ksiega-izajasza-54-10.jpg",
-      "actionUrl": "https://polskieradio.cc/werset-dnia",
-      "theology": {
-        "ok": true,
-        "passedCount": 10,
-        "totalCount": 10,
-        "checks": [
-          {
-            "id": "source_verified",
-            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
-            "passed": true,
-            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
-          },
-          {
-            "id": "verbatim_quote_preserved",
-            "label": "Dosłowny cytat biblijny zachowany w 100%",
-            "passed": true,
-            "detail": "Księga Izajasza 54,10"
-          },
-          {
-            "id": "five_elements_present",
-            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
-            "passed": true,
-            "detail": "zdania refleksji: 3, długość: 318 zn."
-          },
-          {
-            "id": "publisher_disclosed",
-            "label": "Jawne oznaczenie wydawcy Christian Culture",
-            "passed": true,
-            "detail": "wydawca: Christian Culture"
-          },
-          {
-            "id": "no_supernatural_impersonation",
-            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_prosperity_or_guilt_manipulation",
-            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_unbiblical_jesus_quotes",
-            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_nonbiblical_traditions",
-            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_internal_jargon",
-            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "link_integrity",
-            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
-            "passed": true,
-            "detail": "https://polskieradio.cc/werset-dnia"
-          }
-        ]
-      }
-    },
-    {
-      "dayIndex": 2,
       "runDate": "2026-12-07",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-07",
@@ -239,7 +141,7 @@
       }
     },
     {
-      "dayIndex": 3,
+      "dayIndex": 2,
       "runDate": "2026-12-08",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-08",
@@ -337,7 +239,7 @@
       }
     },
     {
-      "dayIndex": 4,
+      "dayIndex": 3,
       "runDate": "2026-12-09",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-09",
@@ -435,7 +337,7 @@
       }
     },
     {
-      "dayIndex": 5,
+      "dayIndex": 4,
       "runDate": "2026-12-10",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-10",
@@ -533,7 +435,7 @@
       }
     },
     {
-      "dayIndex": 6,
+      "dayIndex": 5,
       "runDate": "2026-12-11",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-11",
@@ -631,7 +533,7 @@
       }
     },
     {
-      "dayIndex": 7,
+      "dayIndex": 6,
       "runDate": "2026-12-12",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-12",
@@ -729,7 +631,7 @@
       }
     },
     {
-      "dayIndex": 8,
+      "dayIndex": 7,
       "runDate": "2026-12-13",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-13",
@@ -827,7 +729,7 @@
       }
     },
     {
-      "dayIndex": 9,
+      "dayIndex": 8,
       "runDate": "2026-12-14",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-14",
@@ -925,7 +827,7 @@
       }
     },
     {
-      "dayIndex": 10,
+      "dayIndex": 9,
       "runDate": "2026-12-15",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-15",
@@ -976,6 +878,104 @@
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
             "detail": "zdania refleksji: 3, długość: 301 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 10,
+      "runDate": "2026-12-16",
+      "status": "PUBLISHED_LIVE",
+      "postId": "wzn_post_2026-12-16",
+      "idempotencyKey": "wzn:2026-12-16:day:350",
+      "verse": {
+        "day": 350,
+        "reference": "Księga Daniela 12:3",
+        "referencePl": "Księga Daniela 12,3",
+        "text": "Ci, którzy są mądrzy, będą świecić jak blask firmamentu, a ci, którzy przyprowadzili wielu do sprawiedliwości – jak gwiazdy na wieki wieków.",
+        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
+        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
+        "canonicalVerified": true,
+        "sha256": "b4e7a28e6bbc63d33347a2324cde28a5856f5f19692fa1e75c35488512a098b9"
+      },
+      "themeId": "trudne_decyzje",
+      "themeLabel": "Trudne decyzje — Boże prowadzenie i mądrość",
+      "sections": {
+        "hook": "📩 Nie każda droga wyglądająca dobrze z zewnątrz prowadzi w bezpieczne miejsce.",
+        "verseBlock": "📖 „Ci, którzy są mądrzy, będą świecić jak blask firmamentu, a ci, którzy przyprowadzili wielu do sprawiedliwości – jak gwiazdy na wieki wieków.”\nKsięga Daniela 12,3 — przekład UBG-2025.",
+        "reflection": "Codziennie podejmujemy dziesiątki wyborów — czasem drobnych, a czasem wpływających na całe lata życia. To biblijne przypomnienie zachęca, by nie ufać wyłącznie chwilowym emocjom czy pierwszym wrażeniom, ale pytać o Bożą mądrość. Zanim dziś podejmiesz ostateczną decyzję, zatrzymaj się na chwilę refleksji w świetle Słowa Bożego.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Zatrzymaj się na chwilę modlitwy.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "📩 Nie każda droga wyglądająca dobrze z zewnątrz prowadzi w bezpieczne miejsce.\n\n📖 „Ci, którzy są mądrzy, będą świecić jak blask firmamentu, a ci, którzy przyprowadzili wielu do sprawiedliwości – jak gwiazdy na wieki wieków.”\nKsięga Daniela 12,3 — przekład UBG-2025.\n\nCodziennie podejmujemy dziesiątki wyborów — czasem drobnych, a czasem wpływających na całe lata życia. To biblijne przypomnienie zachęca, by nie ufać wyłącznie chwilowym emocjom czy pierwszym wrażeniom, ale pytać o Bożą mądrość. Zanim dziś podejmiesz ostateczną decyzję, zatrzymaj się na chwilę refleksji w świetle Słowa Bożego.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/werset-dnia/generated/werset-day-350-ksiega-daniela-12-3.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "Księga Daniela 12,3"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 328 zn."
           },
           {
             "id": "publisher_disclosed",
