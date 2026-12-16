@@ -41,6 +41,7 @@ export const AUTHORS: Record<string, Author> = {
 };
 
 export const BREAKING_NEWS: string[] = [
+  "NOWY ARTYKUŁ eM (@MCC): Kiedy dom pachnie ciastem, ale brakuje w nim pokoju? Badania (APA 2023, Kasser 2002, Daminger 2019, van Eldik 2020) i egzegeza UBG (Prz 17:1, Łk 10:40–42, J 14:27) — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/kiedy-dom-pachnie-ciastem-ale-brakuje-w-nim-pokoju)",
   "NOWY ARTYKUŁ CCN RODZINA: Dziecko po rozwodzie w święta: jak nie zmuszać go do wybierania strony? Badania (van Dijk 2020/2022, Amato 2006), Kodeks rodzinny i egzegeza UBG (Mt 18:6, Kol 3:21) — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/dziecko-po-rozwodzie-w-swieta-jak-nie-zmuszac-do-wybierania-strony)",
   "NOWY ARTYKUŁ CCN RODZINA: Dlaczego przy stole tak łatwo wraca dawna uraza? Badania nad przebaczeniem (Wade 2014, Baskin 2004, Coleman 2022) i egzegeza UBG (Hbr 12:15, Ef 4:26–32) — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/dlaczego-przy-stole-tak-latwo-wraca-dawna-uraza)",
   "NOWY ARTYKUŁ CCN HISTORIA: Stan wojenny: wiara, strach i odwaga sumienia w czasach próby — Dz.U. 1981 nr 29, wyrok TK K 35/08, archiwa IPN i Biblia UBG (Ps 27:1; Dz 5:29; 2 Tm 1:7) Cezarego Rogowskiego (https://polskieradio.cc/historia/stan-wojenny-wiara-strach-i-odwaga-sumienia-w-czasach-proby)",
@@ -126,6 +127,99 @@ export const BREAKING_NEWS: string[] = [
 
 export const INITIAL_ARTICLES: Article[] = [
   {
+    "id": "art-kiedy-dom-pachnie-ciastem-ale-brakuje-w-nim-pokoju",
+    "title": "Kiedy dom pachnie ciastem, ale brakuje w nim pokoju",
+    "slug": "kiedy-dom-pachnie-ciastem-ale-brakuje-w-nim-pokoju",
+    "seoTitle": "Kiedy dom pachnie ciastem, ale brakuje w nim pokoju?",
+    "metaDescription": "Zapach wypieków i czysty stół nie zastąpią zgody. Sprawdź, co badania naukowe i Biblia (UBG) mówią o stresie przedświątecznym i pokoju w domu.",
+    "excerpt": "Świeżo upieczone ciasto, czyste okna i starannie ułożony stół potrafią stworzyć obraz idealnego domu, za którym kryje się jednak ciche zmęczenie, zniecierpliwienie i napięcie między najbliższymi. W grudniowym pośpiechu bardzo łatwo poświęcić siły na oprawę spotkania, tracąc cierpliwość do ludzi, dla których to wszystko przygotowujemy. Zweryfikowane badania psychologiczne (APA, 2023; Kasser i Sheldon, 2002; Daminger, 2019; van Eldik i in., 2020) oraz egzegeza Pisma Świętego w przekładzie UBG pokazują, dlaczego zewnętrzne starania nie zastąpią zgody — i jak odzyskać w domu pokój Chrystusa.",
+    "content": [
+      "Świeżo upieczone ciasto, czyste okna i starannie ułożony stół potrafią stworzyć obraz idealnego domu, za którym kryje się jednak ciche zmęczenie, zniecierpliwienie i napięcie między najbliższymi. W grudniowym pośpiechu bardzo łatwo poświęcić siły na oprawę spotkania, tracąc cierpliwość do ludzi, dla których to wszystko przygotowujemy. Zweryfikowane badania psychologiczne (APA, 2023; Kasser i Sheldon, 2002; Daminger, 2019; van Eldik i in., 2020) oraz egzegeza Pisma Świętego w przekładzie UBG pokazują, dlaczego zewnętrzne starania nie zastąpią zgody — i jak odzyskać w domu pokój Chrystusa.",
+      "1. ZAPACH WYPIEKÓW I CISZA PRZY STOLE: DLACZEGO OPRAWA NIE TWORZY POKOJU",
+      "W wielu domach druga połowa grudnia zaczyna się od listy zadań, która rośnie szybciej niż doba. Trzeba posprzątać pokoje, upiec ciasta, dopilnować zakupów, skończyć sprawy zawodowe przed końcem roku i pamiętać o każdym drobnym szczególe dla gości. Na zewnątrz wszystko wygląda wówczas wzorowo: w kuchni unosi się zapach wanilii i przypraw korzennych, a na stole czekają świeże obrusy.",
+      "Jednocześnie za tą dopracowaną scenografią coraz częściej narasta ciche napięcie, które nie potrzebuje nawet głośnej kłótni, by odebrać domownikom radość. Wystarczy jedno ostre zdanie wypowiedziane z przemęczenia, westchnienie nad nieumytym naczyniem albo milczące wycofanie się do osobnego pokoju, by cały wysiłek zamienił się w atmosferę chłodu. Właśnie wtedy rodzi się bolesny kontrast między zapachem domowych wypieków a brakiem prawdziwego pokoju w sercach.",
+      "Aby uczciwie odpowiedzieć na ten problem, rozdzielmy dwie płaszczyzny, zgodnie ze standardem redakcyjnym Christian Culture. Najpierw przyjrzyjmy się twardym danym z recenzowanych badań nad stresem przedświątecznym, niewidzialnym obciążeniem domowym i klimatem relacji. Następnie przejdziemy do wyraźnie wyodrębnionego komentarza teologicznego opartego na Piśmie Świętym w przekładzie Uwspółcześnionej Biblii Gdańskiej (UBG-2025).",
+      "2. FAKTY NAUKOWE: STRES ŚWIĄTECZNY, NIEWIDZIALNE OBCIĄŻENIE I KLIMAT DOMU",
+      "Dyskomfort odczuwany podczas przedświątecznych przygotowań nie jest odosobnioną słabością jednostek, lecz zjawiskiem dobrze opisanym w badaniach psychologicznych i socjologicznych. W ogólnokrajowym sondażu Amerykańskiego Towarzystwa Psychologicznego (APA, komunikat z 30 listopada 2023 r., „Even a joyous holiday season can cause stress for most Americans”) aż 89 procent dorosłych przyznało, że takie czynniki jak presja finansowa, brak czasu, tęsknota za bliskimi czy przewidywane napięcia rodzinne wywołują u nich stres w sezonie świątecznym. Aż 41 procent badanych stwierdziło, że ich poziom stresu rośnie w tym okresie w porównaniu z pozostałą częścią roku, a 43 procent przyznało, że napięcie odbiera im zdolność cieszenia się świętami. Choć 80 procent ankietowanych kojarzyło ten czas z radością, aż 72 procent określiło swoje przeżycia jako słodko-gorzkie.",
+      "Skąd bierze się rozczarowanie, gdy po tygodniach zakupów i gotowania satysfakcja okazuje się mniejsza od oczekiwań? Odpowiada na to badanie Tima Kassera i Kennona M. Sheldona opublikowane w czasopiśmie „Journal of Happiness Studies” (2002, t. 3, nr 4, s. 313–329; DOI: 10.1023/A:1021516410457) na próbie 117 osób w wieku od 18 do 80 lat. Badacze wykazali, że wyższy dobrostan, spokój i satysfakcję z okresu Bożego Narodzenia zgłaszali ci uczestnicy, dla których najważniejsze były bliskość z rodziną oraz doświadczenia religijne i duchowe. Przeciwnie — im większy nacisk kładziono na wydatki, zakupy i konsumpcyjną oprawę świąt, tym niższy był poziom dobrostanu i tym silniejszy okazywał się odczuwany stres.",
+      "Drugim źródłem napięć w zadbanym domu jest nierówny i często niewidoczny podział odpowiedzialności za planowanie. Socjolożka Allison Daminger z Uniwersytetu Harvarda w badaniu „The Cognitive Dimension of Household Labor” opublikowanym w „American Sociological Review” (2019, t. 84, nr 4, s. 609–633; DOI: 10.1177/0003122419859007) przeprowadziła 70 pogłębionych wywiadów wśród 35 par. Wykazała, że praca domowa obejmuje nie tylko czynności fizyczne, takie jak pieczenie czy sprzątanie, lecz także cztery etapy tzw. pracy poznawczej (cognitive labor): przewidywanie potrzeb, wyszukiwanie rozwiązań, podejmowanie decyzji i monitorowanie efektów. Ponieważ przewidywanie i pilnowanie szczegółów odbywa się w ciszy, bywa niedostrzegane przez drugą stronę i łatwo staje się ukrytym zarzewiem żalu oraz przemęczenia.",
+      "Napięcie między dorosłymi nigdy nie zostaje zamknięte wyłącznie w kuchni, lecz oddziałuje na cały klimat rodzinny. Potwierdza to obszerna metaanaliza W. M. van Eldik, A. D. de Haan, L. Q. Parry, P. T. Daviesa, M. P. C. M. Luijk, L. R. Arends i P. Prinziego opublikowana w „Psychological Bulletin” (2020, t. 146, nr 7, s. 553–594; DOI: 10.1037/bul0000233), obejmująca 169 badań dotyczących przystosowania dzieci oraz 61 badań nad ich reakcjami na konflikty między rodzicami. Wyniki pokazują spójnie, że niekonstruktywny spór, wrogość i wycofanie emocjonalne dorosłych obniżają poczucie bezpieczeństwa w domu i obciążają reakcje emocjonalne oraz fizjologiczne najmłodszych. Niniejsza analiza ma charakter informacyjno-formacyjny i nie zastępuje indywidualnej konsultacji psychologicznej, terapii rodzinnej ani pomocy medycznej w sytuacjach długotrwałego kryzysu.",
+      "3. GDY PRZYGOTOWANIA STAJĄ SIĘ CIĘŻAREM: CZTERY CICHE PUŁAPKI W DOMU",
+      "Przekładając te ustalenia na zwykłą codzienność połowy grudnia, warto nazwać cztery ciche mechanizmy, które psują atmosferę nawet w bardzo życzliwych rodzinach. Pierwszym jest zamiana gościnności w egzamin z perfekcji, kiedy lęk przed oceną rodziny lub gości staje się ważniejszy niż radość ze spotkania. Drugim jest ciche męczeństwo w kuchni: branie na siebie wszystkich obowiązków bez proszenia o pomoc, połączone z rosnącą goryczą, że nikt tego sam z siebie nie zauważył.",
+      "Trzecią pułapką bywa przenoszenie zmęczenia na ton głosu, kiedy krótkie pytania domowników brzmią w uszach zapracowanego gospodarza jak kolejne żądania. Czwartą jest przekonanie, że najpierw trzeba dopiąć wszystkie porządki, a dopiero potem znajdzie się czas na rozmowę, modlitwę i uśmiech. Tymczasem wyczerpanie nie mija po ustawieniu ostatniego talerza na stole — bez zatrzymania się wcześniej siadamy do wieczerzy zbyt zmęczeni, by naprawdę słuchać siebie nawzajem.",
+      "4. ROZDZIELENIE FAKTÓW OD TEOLOGII: MARTA, KĘS SUCHEGO CHLEBA I POKÓJ CHRYSTUSA (UBG-2025)",
+      "Przechodząc do odrębnej płaszczyzny refleksji wiary w oparciu o Uwspółcześnioną Biblię Gdańską (UBG-2025) oraz 28 Zasad Wiary Kościoła Bożego (Sola Scriptura — Zasada 1; Syn Boży — Zasada 4; zbawienie z łaski przez wiarę — Zasada 10; jedność w Ciele Chrystusa — Zasada 14; chrześcijańskie życie — Zasada 22; małżeństwo i rodzina — Zasada 23), zauważmy, że Pismo Święte z zadziwiającą trzeźwością opisuje dokładnie ten domowy paradoks. W Księdze Przypowieści Salomona — zbiorze starotestamentowej literatury mądrościowej uczącej praktycznej bojaźni Bożej w codzienności — czytamy dwa niezwykle wymowne kontrasty: „Lepsza jest potrawa z jarzyn, gdzie miłość, niż tuczny wół, gdzie panuje nienawiść” (Prz 15:17 UBG) oraz „Lepszy jest kęs suchego chleba, a przy tym spokój, niż dom pełen bydła ofiarnego z kłótnią” (Prz 17:1 UBG). Hebrajski rzeczownik שַׁלְוָה (šalwāh, Strong H7962) oznacza tu cichy, bezpieczny spokój, spokrewniony z pełnią biblijnego שָׁלוֹם (šālôm, Strong H7965) — pokojem płynącym ze zgody z Bogiem i drugim człowiekiem. Skromny posiłek w atmosferze miłości ma w oczach Stwórcy większą wartość niż najbogatsza uczta podszyta żalem i kłótnią.",
+      "Ten sam dylemat powraca na kartach Ewangelii w domu w Betanii, opisanym przez ewangelistę Łukasza około lat sześćdziesiątych I wieku po Chrystusie. W realiach starożytnej gościnności przygotowanie posiłku dla Nauczyciela i Jego uczniów było wyrazem czci i oddania, dlatego zabieganie Marty miało szlachetną intencję. A jednak tekst ewangeliczny pokazuje moment, w którym dobra troska zamienia się w wewnętrzny niepokój i pretensję do siostry: „Ale Marta krzątała się koło rozmaitych posług, a podszedłszy, powiedziała: Panie, czy nie obchodzi cię, że moja siostra zostawiła mnie samą przy usługiwaniu? Powiedz jej, aby mi pomogła. A Jezus jej odpowiedział: Marto, Marto, troszczysz się i martwisz o wiele spraw; Ale jedno jest potrzebne. Maria wybrała dobrą cząstkę, która nie będzie jej odebrana” (Łk 10:40–42 UBG). Greckie czasowniki μεριμνάω (merimnaō, Strong G3309 — zamartwiać się, rozpraszać uwagę troską) oraz τυρβάζω (turbazō, Strong G5182 — być wzburzonym i rozbitym w środku) trafnie nazywają stan człowieka, któremu liczba spraw odbiera obecność przy Chrystusie i życzliwość wobec bliskich.",
+      "Jakiego pokoju potrzebuje więc chrześcijański dom? Apostoł Paweł w Liście do Rzymian przypomina jasno: „Królestwo Boże bowiem to nie pokarm i napój, ale sprawiedliwość, pokój i radość w Duchu Świętym” (Rz 14:17 UBG), a wcześniej zachęca z realizmem: „Jeśli to możliwe, o ile to od was zależy, ze wszystkimi ludźmi żyjcie w pokoju” (Rz 12:18 UBG; por. Prz 15:1 UBG). Sam Jezus przed swoją męką obiecał uczniom pokój inny niż chwilowe uspokojenie okoliczności: „Pokój zostawiam wam, mój pokój daję wam; daję wam nie tak, jak daje świat. Niech się nie trwoży wasze serce ani się nie lęka” (J 14:27 UBG; gr. εἰρήνη, eirēnē, Strong G1515).",
+      "W Liście do Efezjan Paweł dopowiada teologiczne serce tej obietnicy: „Łaską bowiem jesteście zbawieni przez wiarę, i to nie jest z was, jest to dar Boga. Nie z uczynków, aby nikt się nie chlubił... On bowiem jest naszym pokojem” (Ef 2:8–9, 14 UBG; gr. χάρις, charis, Strong G5485; por. Ef 2:10 — ποίημα, poiēma, Strong G4161). Boża akceptacja nie zależy od liczby potraw, wypastowanej podłogi ani bezbłędnego scenariusza — to łaska Chrystusa uwalnia nas z przymusu udowadniania własnej wartości. Dzięki niej możemy słuchać wezwania z Listu do Kolosan: „A pokój Boży niech rządzi [gr. βραβεύω, brabeuō, Strong G1018 — rozstrzyga jako sędzia] w waszych sercach” (Kol 3:15 UBG; por. Kol 3:12–14; Flp 4:6–7 UBG).",
+      "5. PIĘĆ KROKÓW KU PRAWDZIWEMU POKOJOWI W DOMU NA TEN TYDZIEŃ (PRZEWODNIK EkoCC)",
+      "Odbudowa pokoju nie wymaga rewolucji ani porzucenia rodzinnej tradycji gościnności. Wystarczy pięć prostych, świadomych decyzji podjętych jeszcze przed szczytem grudniowych obowiązków:",
+      "1. Wykreśl z listy dwie lub trzy rzeczy wyłącznie wizerunkowe, które nie budują bliskości (Prz 17:1 UBG; Kasser i Sheldon, 2002). Goście naprawdę nie potrzebują piątego rodzaju ciasta ani idealnie ułożonych szaf — znacznie bardziej potrzebują gospodarzy, którzy mają siłę spojrzeć im w oczy i spokojnie porozmawiać.",
+      "2. Podzielcie nie tylko zadania fizyczne, ale także planowanie i pamiętanie o szczegółach (Daminger, 2019; Kol 3:13 UBG). Zamiast liczyć na to, że bliscy domyślą się skali pracy poznawczej, usiądźcie razem na piętnaście minut z kartką i przekażcie konkretne punkty od początku do końca jednej osobie — razem z przypomnieniem i realizacją.",
+      "3. Zatrzymaj się przed momentem wybuchu i oddziel swoje zmęczenie od tonu rozmowy z bliskimi (Prz 15:1; Ef 4:31–32 UBG). Gdy czujesz rosnące rozdrażnienie w kuchni, powiedz wprost: „Jestem bardzo zmęczony i potrzebuję dziesięciu minut ciszy, żeby nie odpowiedzieć opryskliwie”, zamiast ranić słowem tych, dla których pracujesz.",
+      "4. Wybierz codziennie kwadrans „dobrej cząstki” przed rozpoczęciem bieganiny (Łk 10:42; Flp 4:6–7 UBG). Kilka minut lektury Pisma Świętego w spokoju oraz krótka modlitwa z podziękowaniem porządkują serce wcześniej niż lista zakupów i przypominają, że pokój Boży strzeże naszych myśli w Chrystusie.",
+      "5. Jeśli napięcie w domu wynika z głębokich, powracających konfliktów lub ran, sięgnij po rozmowę z zaufanym duszpasterzem albo profesjonalne wsparcie psychologa czy mediatora rodzinnego (Rz 12:18; 14:19 UBG; van Eldik i in., 2020). Modlitwa i wiara otwierają serce na łaskę Boga, lecz nie zastępują mądrej terapii ani ochrony bezpieczeństwa tam, gdzie relacje wymagają fachowej naprawy.",
+      "Kiedy dom pachnie ciastem, ale brakuje w nim pokoju, problem nie polega na tym, że pieczenie czy gościnność są złe, lecz na odwróceniu kolejności między oprawą a człowiekiem. Zweryfikowane badania naukowe (APA, 2023; Kasser i Sheldon, 2002; Daminger, 2019; van Eldik i in., 2020) potwierdzają, że nadmiar presji materialnej, niewidzialne przeciążenie planowaniem i napięcie w relacjach podkopują radość oraz poczucie bezpieczeństwa znacznie bardziej niż skromniejszy stół. Pismo Święte w przekładzie UBG-2025 (Prz 15:17; 17:1; Łk 10:40–42; J 14:27; Rz 14:17; Kol 3:15; Flp 4:6–7; Ef 2:8–10, 14) przypomina natomiast, że Królestwo Boże to nie perfekcyjny jadłospis, lecz sprawiedliwość, pokój i radość płynące z łaski Jezusa Chrystusa. Warto więc odłożyć nadmiar oczekiwań wcześniej, podzielić odpowiedzialność i pozwolić, by w samym środku przygotowań gospodarzem domu pozostał pokój Chrystusa.",
+      "Zatrzymaj się dzisiaj na chwilę w swojej kuchni lub przy stole, otwórz w module MojaBiblia na PolskieRadio.cc (https://polskieradio.cc/mojabiblia) Księgę Przypowieści Salomona 17:1 oraz Ewangelię Łukasza 10:38–42 w przekładzie UBG i zapytaj spokojnie siebie oraz swoich bliskich, z której jednej rzeczy możemy w tym tygodniu zrezygnować, aby mieć dla siebie więcej cierpliwości. Jeśli ten tekst może wnieść oddech w czyjeś grudniowe przygotowania, podziel się nim na Tablicy LUMINA (https://polskieradio.cc/tablica) lub prześlij bliskiej osobie. Możesz też powierzyć swój dom Bogu w krótkiej modlitwie:\n\n„Panie Jezu, Ty sam przynosisz pokój, którego świat i perfekcyjny plan dnia nie potrafią wytworzyć. Dziękuję Ci za Twoją łaskę, dzięki której nie muszę zasługiwać na miłość bezbłędnością ani zmęczeniem ponad siły. Strzeż mojego serca przed zniecierpliwieniem, ulecz ciche napięcia w naszym domu i naucz nas wybierać tę dobrą cząstkę: obecność przy Tobie oraz życzliwą troskę o siebie nawzajem. Niech Twój pokój rządzi przy naszym stole ważniej niż najpiękniejsza oprawa. Amen.”"
+    ],
+    "category": "wiara",
+    "categoryLabel": "eM · Motywacja CC",
+    "author": AUTHORS.cezary,
+    "publishedAt": "2026-12-16T08:00:00+01:00",
+    "dateFormatted": "16 grudnia 2026",
+    "imageUrl": "/images/em/art-kiedy-dom-pachnie-ciastem-ale-brakuje-w-nim-pokoju.jpg",
+    "imageAlt": "Domowa kuchnia w grudniowym popołudniowym świetle ze świeżo upieczonym ciastem na stole i dorosłymi siedzącymi z dala od siebie.",
+    "imageCaption": "Ilustracja AI (poglądowa, nieprzedstawiająca konkretnego wydarzenia): Domowa kuchnia w grudniowym popołudniowym świetle — na drewnianym stole stygnie świeżo upieczone ciasto obok dwóch nietkniętych filiżanek herbaty, podczas gdy w głębi pokoju dorośli siedzą w cichym zmęczeniu z dala od siebie, obrazując kontrast między zewnętrznym przygotowaniem domu a brakiem pokoju w relacjach.",
+    "readTimeMinutes": 8,
+    "isHero": true,
+    "isPopular": true,
+    "popularRank": 1,
+    "series": "eM · Motywacja Christian Culture",
+    "tags": [
+      "Motywacja eM",
+      "Pokój w domu",
+      "Rodzina CC",
+      "Stres świąteczny",
+      "Biblia UBG",
+      "Cezary Rogowski",
+      "CCN News"
+    ],
+    "scriptureReference": {
+      "verse": "Prz 15:17; 17:1; Łk 10:40–42; J 14:27",
+      "text": "Lepszy jest kęs suchego chleba, a przy tym spokój, niż dom pełen bydła ofiarnego z kłótnią."
+    },
+    "sources": [
+      {
+        "sourceName": "American Psychological Association (APA) — „Even a joyous holiday season can cause stress for most Americans” (komunikat z badania ogólnokrajowego, 30.11.2023: 89% dorosłych odczuwa stres świąteczny, 41% wyższy niż w pozostałej części roku, 43% traci radość przez stres, 72% opisuje sezon jako słodko-gorzki)",
+        "sourceUrl": "https://www.apa.org/news/press/releases/2023/11/holiday-season-stress"
+      },
+      {
+        "sourceName": "Kasser T., Sheldon K. M. — „What Makes for a Merry Christmas?”, Journal of Happiness Studies, 2002, Vol. 3, No. 4, s. 313–329 (N = 117 osób w wieku 18–80 lat; wyższy dobrostan przy fokusie na rodzinie i duchowości vs spadek dobrostanu przy dominacji wydatków i materializmu)",
+        "sourceUrl": "https://doi.org/10.1023/A:1021516410457"
+      },
+      {
+        "sourceName": "Daminger A. — „The Cognitive Dimension of Household Labor”, American Sociological Review, 2019, Vol. 84, No. 4, s. 609–633 (70 pogłębionych wywiadów wśród 35 par; cztery etapy niewidzialnej pracy poznawczej w domu: przewidywanie, wyszukiwanie opcji, decydowanie, monitorowanie)",
+        "sourceUrl": "https://doi.org/10.1177/0003122419859007"
+      },
+      {
+        "sourceName": "van Eldik W. M., de Haan A. D., Parry L. Q., Davies P. T., Luijk M. P. C. M., Arends L. R., Prinzie P. — „The Interparental Relationship: Meta-Analytic Associations With Children's Maladjustment and Responses to Interparental Conflict”, Psychological Bulletin, 2020, Vol. 146, No. 7, s. 553–594 (169 badań przystosowania dzieci oraz 61 badań nad ich reakcjami na konflikt między rodzicami)",
+        "sourceUrl": "https://doi.org/10.1037/bul0000233"
+      },
+      {
+        "sourceName": "Uwspółcześniona Biblia Gdańska (UBG-2025) — Księga Przypowieści Salomona 15:1, 17; 17:1, 14; Ewangelia Łukasza 10:38–42; Ewangelia Jana 14:27; List do Rzymian 12:18; 14:17–19; List do Efezjan 2:8–10, 14; 4:31–32; List do Filipian 4:6–7; List do Kolosan 3:12–15",
+        "sourceUrl": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "sourceName": "Strong’s Hebrew & Greek Concordance (słownik interlinearny MojaBiblia CC na PolskieRadio.cc) — H7962 (šalwāh — cichy spokój), H7965 (šālôm — pełnia pokoju i pojednania), G1515 (eirēnē — pokój Chrystusa i zgoda), G3309 (merimnaō — zamartwiać się), G5182 (turbazō — być wewnętrznie wzburzonym), G1018 (brabeuō — kierować jak sędzia), G5485 (charis — łaska), G4161 (poiēma — dzieło Boże)",
+        "sourceUrl": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "sourceName": "28 Zasad Wiary Kościoła Bożego — Zasady 1 (Pismo Święte jedynym autorytetem), 4 (Syn Boży), 10 (Zbawienie z łaski przez wiarę), 14 (Jedność w Ciele Chrystusa), 22 (Chrześcijańskie życie) oraz 23 (Małżeństwo i rodzina)",
+        "sourceUrl": "https://polskieradio.cc"
+      }
+    ]
+  },
+  {
     "id": "art-dziecko-po-rozwodzie-w-swieta-jak-nie-zmuszac-do-wybierania-strony",
     "title": "Dziecko po rozwodzie w święta: jak nie zmuszać go do wybierania strony?",
     "slug": "dziecko-po-rozwodzie-w-swieta-jak-nie-zmuszac-do-wybierania-strony",
@@ -172,7 +266,7 @@ export const INITIAL_ARTICLES: Article[] = [
     "imageAlt": "Dziewięcioletnie dziecko rysujące spokojnie w szkicowniku przy drewnianym stole obok jasnego okna, kubka herbaty i gałązki świerkowej.",
     "imageCaption": "Ilustracja AI (poglądowa, nieprzedstawiająca konkretnego wydarzenia): Spokojne grudniowe popołudnie przy drewnianym stole w pobliżu jasnego okna — dziewięcioletnie dziecko rysuje w szkicowniku obok ciepłego kubka herbaty i małej gałązki świerkowej, jako symbol bezpiecznego dzieciństwa chronionego przed konfliktem dorosłych.",
     "readTimeMinutes": 8,
-    "isHero": true,
+    "isHero": false,
     "isPopular": true,
     "popularRank": 1,
     "series": "Rodzina & Relacje · CCN News",
