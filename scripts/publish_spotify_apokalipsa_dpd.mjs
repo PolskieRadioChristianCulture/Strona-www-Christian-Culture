@@ -54,6 +54,7 @@ async function dismissCookieBanner(page) {
   await page.evaluate(() => {
     const sdk = document.querySelector('#onetrust-consent-sdk');
     if (sdk) sdk.remove();
+    document.querySelectorAll('.ab-iam-root, [role="complementary"].ab-iam-root, iframe[title="Carousel Modal"]').forEach((el) => el.remove());
   }).catch(() => {});
 }
 
