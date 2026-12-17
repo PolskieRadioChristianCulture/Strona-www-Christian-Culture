@@ -399,6 +399,21 @@
     }
   })();
 
+  // Licznik dni od razu przy wczytaniu, niezależnie od odpowiedzi źródła:
+  // termin 31 grudnia 2026 r., dziś liczony w strefie Europe/Warsaw tak jak
+  // na Patronite (17 grudnia 2026 r. = 14 dni). Statyczny tekst w HTML jest
+  // tylko wartością początkową i nie może zostać jako nieaktualny.
+  (function initDaysLeft() {
+    const daysEl = $('#fund-days');
+    if (!daysEl) return;
+    const parts = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Warsaw', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+    const todayUtc = Date.parse(parts + 'T00:00:00Z');
+    const endUtc = Date.parse('2026-12-31T00:00:00Z');
+    if (Number.isNaN(todayUtc) || Number.isNaN(endUtc)) return;
+    const days = Math.round((endUtc - todayUtc) / 86400000);
+    daysEl.textContent = days > 1 ? days + ' dni' : (days === 1 ? '1 dzień' : (days === 0 ? 'ostatni dzień' : 'zakończona'));
+  })();
+
   refreshLiveFundraise(true);
   if (typeof setInterval === 'function') {
     setInterval(() => {
