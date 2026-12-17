@@ -1970,6 +1970,55 @@ export default {
       return Response.redirect(canonicalTarget.toString(), 301);
     }
 
+    // Gra biblijna 3D SŁOWO – THE WORD (polskieradio.cc/The_Word) — proxy HTTP + WebSocket do Workera slowo-the-word
+    const rawWordPath = url.pathname;
+    const lowerWordPath = rawWordPath.toLowerCase();
+    if (['/the_word', '/the-word', '/the-word/', '/slowo-the-word', '/slowo-the-word/'].includes(lowerWordPath) || rawWordPath === '/the_word/') {
+      const target = new URL(request.url);
+      target.pathname = '/The_Word/';
+      return Response.redirect(target.toString(), 301);
+    }
+    if (lowerWordPath.startsWith('/the_word/')) {
+      let decodedWord = rawWordPath;
+      try { decodedWord = decodeURIComponent(rawWordPath); } catch {
+        return new Response('Bad Request', { status: 400 });
+      }
+      if (decodedWord.includes('\0') || decodedWord.includes('..') || decodedWord.includes('\\') || /\/(?:\.env|\.git)/i.test(decodedWord)) {
+        return new Response('Forbidden', { status: 403 });
+      }
+      const rest = rawWordPath.slice('/The_Word'.length);
+      let upstreamPath;
+      if (rest === '/' || rest === '') {
+        upstreamPath = '/game/';
+      } else if (rest.startsWith('/api/') || rest.startsWith('/content/') || rest.startsWith('/game/')) {
+        upstreamPath = rest;
+      } else {
+        upstreamPath = `/game${rest}`;
+      }
+      const upstreamUrl = new URL(`${upstreamPath}${url.search}`, 'https://slowo-the-word.nazirczarkes.workers.dev');
+      if ((request.headers.get('Upgrade') || '').toLowerCase() === 'websocket') {
+        return fetch(new Request(upstreamUrl.toString(), request));
+      }
+      const fwdHeaders = new Headers(request.headers);
+      fwdHeaders.delete('host');
+      const upstreamRes = await fetch(upstreamUrl.toString(), {
+        method: request.method,
+        headers: fwdHeaders,
+        body: ['GET', 'HEAD'].includes(request.method) ? undefined : request.body,
+        redirect: 'manual',
+      });
+      const resHeaders = new Headers(upstreamRes.headers);
+      const loc = resHeaders.get('location');
+      if (loc && loc.startsWith('/game/')) {
+        resHeaders.set('location', loc.replace(/^\/game\//, '/The_Word/'));
+      }
+      return new Response(upstreamRes.body, {
+        status: upstreamRes.status,
+        statusText: upstreamRes.statusText,
+        headers: resHeaders,
+      });
+    }
+
     // Aliasy Biblia Christian Culture: /CzytamBiblię (wszystkie warianty wielkości liter, bez znaków PL i z ukośnikiem) -> 301 /biblia-christian-culture/
     let decodedBccAlias = url.pathname.replace(/\/$/, '').toLowerCase();
     try {
