@@ -1,6 +1,64 @@
 {
   "entries": [
     {
+      "timestamp": "2026-12-17T05:05:26.604Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "Bing Direct",
+      "httpStatus": 200,
+      "urlCount": 630
+    },
+    {
+      "timestamp": "2026-12-17T05:05:26.191Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "IndexNow Global",
+      "httpStatus": 200,
+      "urlCount": 630
+    },
+    {
+      "timestamp": "2026-12-17T05:05:25.045Z",
+      "level": "INFO",
+      "event": "INDEXNOW_ENQUEUED",
+      "count": 25,
+      "sampleUrls": [
+        "https://polskieradio.cc/finanse/cbdc-prawo-niedzielne-apokalipsa-13",
+        "https://polskieradio.cc/finanse",
+        "https://polskieradio.cc/news/kiedy-dom-pachnie-ciastem-ale-brakuje-w-nim-pokoju",
+        "https://polskieradio.cc/news/dziecko-po-rozwodzie-w-swieta-jak-nie-zmuszac-do-wybierania-strony",
+        "https://polskieradio.cc/news/dlaczego-przy-stole-tak-latwo-wraca-dawna-uraza"
+      ]
+    },
+    {
+      "timestamp": "2026-12-17T05:04:20.795Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "Bing Direct",
+      "httpStatus": 200,
+      "urlCount": 630
+    },
+    {
+      "timestamp": "2026-12-17T05:04:20.257Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "IndexNow Global",
+      "httpStatus": 200,
+      "urlCount": 630
+    },
+    {
+      "timestamp": "2026-12-17T05:04:19.252Z",
+      "level": "INFO",
+      "event": "INDEXNOW_ENQUEUED",
+      "count": 25,
+      "sampleUrls": [
+        "https://polskieradio.cc/finanse/cbdc-prawo-niedzielne-apokalipsa-13",
+        "https://polskieradio.cc/finanse",
+        "https://polskieradio.cc/news/kiedy-dom-pachnie-ciastem-ale-brakuje-w-nim-pokoju",
+        "https://polskieradio.cc/news/dziecko-po-rozwodzie-w-swieta-jak-nie-zmuszac-do-wybierania-strony",
+        "https://polskieradio.cc/news/dlaczego-przy-stole-tak-latwo-wraca-dawna-uraza"
+      ]
+    },
+    {
       "timestamp": "2026-12-17T04:29:53.068Z",
       "level": "INFO",
       "event": "INDEXNOW_SUBMIT_SUCCESS",
