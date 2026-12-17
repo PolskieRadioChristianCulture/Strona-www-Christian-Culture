@@ -585,6 +585,23 @@ service cloud.firestore {
       return newData.get(k, false) == true && oldData.get(k, false) != true;
     }
 
+    // Właściciel wizytówki natanaEL KOMIKS wskazany przez Czarka (2026-12-17):
+    // wyłącznie zweryfikowany adres Google o tym skrócie może automatycznie
+    // otrzymać isOfficial, i wyłącznie dla tej jednej wizytówki.
+    function isDesignatedNatanaelKomiksOwner() {
+      return request.auth != null &&
+        request.auth.token.get('email_verified', false) == true &&
+        request.auth.token.get('email', '') is string &&
+        hashing.sha256(request.auth.token.get('email', '').lower().toUtf8()).toHexString().lower() ==
+          'fcc36459ad88cb01cb10a0c399ae5a8981d5ea00fb41b7f3553fc42e740651b8';
+    }
+
+    function natanaelKomiksOwnerFlagAllowed(data) {
+      return isDesignatedNatanaelKomiksOwner() &&
+        data.get('wizytowkaSlug', '') == 'natanael-komiks' &&
+        data.get('isOfficial', false) == true;
+    }
+
     function profileCreateIsSafe(data) {
       return !data.keys().hasAny(['email', 'fcmToken', 'fcmTokens']) &&
         !flagElevated(data, {}, 'isAdmin') &&
@@ -592,7 +609,7 @@ service cloud.firestore {
         !flagElevated(data, {}, 'admin') &&
         !flagElevated(data, {}, 'isVerified') &&
         !flagElevated(data, {}, 'verified') &&
-        !flagElevated(data, {}, 'isOfficial') &&
+        (!flagElevated(data, {}, 'isOfficial') || natanaelKomiksOwnerFlagAllowed(data)) &&
         !(data.get('role', 'user') in elevatedRoles()) &&
         !isReservedSlug(data.get('slug', ''));
     }
@@ -608,7 +625,7 @@ service cloud.firestore {
         !flagElevated(n, o, 'admin') &&
         !flagElevated(n, o, 'isVerified') &&
         !flagElevated(n, o, 'verified') &&
-        !flagElevated(n, o, 'isOfficial') &&
+        (!flagElevated(n, o, 'isOfficial') || natanaelKomiksOwnerFlagAllowed(n)) &&
         (n.get('role', 'user') == o.get('role', 'user') || !(n.get('role', 'user') in elevatedRoles())) &&
         (n.get('slug', '') == o.get('slug', '') || !isReservedSlug(n.get('slug', '')));
     }
