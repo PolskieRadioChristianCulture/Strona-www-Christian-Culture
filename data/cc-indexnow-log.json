@@ -1,6 +1,43 @@
 {
   "entries": [
     {
+      "timestamp": "2026-12-17T04:29:53.068Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "Bing Direct",
+      "httpStatus": 200,
+      "urlCount": 630
+    },
+    {
+      "timestamp": "2026-12-17T04:29:52.259Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "IndexNow Global",
+      "httpStatus": 200,
+      "urlCount": 630
+    },
+    {
+      "timestamp": "2026-12-17T04:29:50.996Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMITTED",
+      "httpStatus": 200,
+      "urlCount": 1,
+      "maskedKey": "cc77...8e"
+    },
+    {
+      "timestamp": "2026-12-17T04:29:49.620Z",
+      "level": "INFO",
+      "event": "INDEXNOW_ENQUEUED",
+      "count": 25,
+      "sampleUrls": [
+        "https://polskieradio.cc/finanse/cbdc-prawo-niedzielne-apokalipsa-13",
+        "https://polskieradio.cc/finanse",
+        "https://polskieradio.cc/news/kiedy-dom-pachnie-ciastem-ale-brakuje-w-nim-pokoju",
+        "https://polskieradio.cc/news/dziecko-po-rozwodzie-w-swieta-jak-nie-zmuszac-do-wybierania-strony",
+        "https://polskieradio.cc/news/dlaczego-przy-stole-tak-latwo-wraca-dawna-uraza"
+      ]
+    },
+    {
       "timestamp": "2026-12-15T06:05:55.447Z",
       "level": "INFO",
       "event": "INDEXNOW_SUBMITTED",

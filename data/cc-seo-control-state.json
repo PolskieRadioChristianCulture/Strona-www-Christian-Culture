@@ -1,14 +1,14 @@
 {
   "standardVersion": "CCN Global SEO & AI Search 2026 v1.0",
-  "generatedAt": "2026-12-15T06:05:55.450Z",
+  "generatedAt": "2026-12-17T04:29:50.999Z",
   "zeroFakeDataPolicy": true,
   "counts": {
-    "totalValidatedUrls": 129,
-    "validUrls": 129,
+    "totalValidatedUrls": 130,
+    "validUrls": 130,
     "invalidUrls": 0,
-    "newsArticlesCount": 123,
-    "googleNews48hCount": 77,
-    "akademiaUrlsCount": 107,
+    "newsArticlesCount": 124,
+    "googleNews48hCount": 78,
+    "akademiaUrlsCount": 109,
     "bibliaUrlsCount": 7,
     "muzykaUrlsCount": 9,
     "videoUrlsCount": 12,
@@ -31,31 +31,31 @@
     {
       "path": "/feed.xml",
       "exists": true,
-      "sizeBytes": 29786,
+      "sizeBytes": 30064,
       "status": "OK"
     },
     {
       "path": "/news/feed.xml",
       "exists": true,
-      "sizeBytes": 37465,
+      "sizeBytes": 37226,
       "status": "OK"
     },
     {
       "path": "/sitemaps/news.xml",
       "exists": true,
-      "sizeBytes": 58146,
+      "sizeBytes": 58602,
       "status": "OK"
     },
     {
       "path": "/sitemaps/news-google.xml",
       "exists": true,
-      "sizeBytes": 60631,
+      "sizeBytes": 61334,
       "status": "OK"
     },
     {
       "path": "/sitemaps/akademia.xml",
       "exists": true,
-      "sizeBytes": 20239,
+      "sizeBytes": 20617,
       "status": "OK"
     },
     {
@@ -92,9 +92,9 @@
   "indexNow": {
     "keyConfigured": true,
     "keyNote": "Skonfigurowany (cc77...8e)",
-    "totalQueued": 84,
+    "totalQueued": 85,
     "pendingCount": 0,
-    "submittedCount": 84,
+    "submittedCount": 85,
     "failedCount": 0,
     "recentItems": [
       {
@@ -291,7 +291,7 @@
         "url": "https://polskieradio.cc/edukacja/tragedia-szkola-wyszkow-przemoc-biblia",
         "section": "edukacja",
         "publishedAt": "2026-10-17T08:15:00Z",
-        "queuedAt": "2026-12-15T06:05:54.771Z",
+        "queuedAt": "2026-12-17T04:29:49.618Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -310,7 +310,7 @@
         "url": "https://polskieradio.cc/rodzina/tragedia-szkola-wyszkow-przemoc-biblia",
         "section": "rodzina",
         "publishedAt": "2026-10-17T08:15:00Z",
-        "queuedAt": "2026-12-15T06:05:54.771Z",
+        "queuedAt": "2026-12-17T04:29:49.618Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -329,7 +329,7 @@
         "url": "https://polskieradio.cc/misje/wojna-ukraina-jezus-pokoj-znaki-czasow",
         "section": "misje",
         "publishedAt": "2026-10-17T08:00:00Z",
-        "queuedAt": "2026-12-15T06:05:54.771Z",
+        "queuedAt": "2026-12-17T04:29:49.618Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -348,7 +348,7 @@
         "url": "https://polskieradio.cc/spoleczenstwo/wojna-ukraina-jezus-pokoj-znaki-czasow",
         "section": "spoleczenstwo",
         "publishedAt": "2026-10-17T08:00:00Z",
-        "queuedAt": "2026-12-15T06:05:54.771Z",
+        "queuedAt": "2026-12-17T04:29:49.618Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -367,7 +367,7 @@
         "url": "https://polskieradio.cc/akademia/dzien-17",
         "section": "akademia",
         "publishedAt": "2026-10-17T04:00:00Z",
-        "queuedAt": "2026-12-15T06:05:54.771Z",
+        "queuedAt": "2026-12-17T04:29:49.618Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -382,7 +382,11 @@
         },
         "status": "SUBMITTED"
       }
-    ]
+    ],
+    "keyMasked": "cc777b...c28e",
+    "totalIndexedUrls": 630,
+    "lastSubmittedCount": 630,
+    "lastSubmittedAt": "2026-12-17T04:29:53.070Z"
   },
   "externalWebmasterTools": {
     "googleSearchConsole": {
@@ -398,6 +402,14 @@
   },
   "alerts": [],
   "sampleValidatedPages": [
+    {
+      "file": "news/kiedy-dom-pachnie-ciastem-ale-brakuje-w-nim-pokoju.html",
+      "canonicalUrl": "https://polskieradio.cc/news/kiedy-dom-pachnie-ciastem-ale-brakuje-w-nim-pokoju",
+      "section": "news",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
     {
       "file": "news/dziecko-po-rozwodzie-w-swieta-jak-nie-zmuszac-do-wybierania-strony.html",
       "canonicalUrl": "https://polskieradio.cc/news/dziecko-po-rozwodzie-w-swieta-jak-nie-zmuszac-do-wybierania-strony",
@@ -589,14 +601,7 @@
       "valid": true,
       "errors": [],
       "warnings": []
-    },
-    {
-      "file": "news/fundusz-sprawiedliwosci-ktorego-nie-znasz.html",
-      "canonicalUrl": "https://polskieradio.cc/finanse/fundusz-sprawiedliwosci-ktorego-nie-znasz",
-      "section": "news",
-      "valid": true,
-      "errors": [],
-      "warnings": []
     }
-  ]
+  ],
+  "lastInstantIndexingAt": "2026-12-17T04:29:53.070Z"
 }
