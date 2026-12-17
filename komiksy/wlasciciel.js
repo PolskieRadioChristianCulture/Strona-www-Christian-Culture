@@ -18,6 +18,9 @@ const CONFIG = {
   appId: '1:413985877183:web:b0c99a686a4fb1b875aa0a',
 };
 const SLUG = 'natanael-komiks';
+// Adres właściciela wskazanego przez Czarka przechowujemy jako skrót,
+// aby nie publikować prywatnego e-maila w kodzie strony.
+const OWNER_EMAIL_SHA256 = 'fcc36459ad88cb01cb10a0c399ae5a8981d5ea00fb41b7f3553fc42e740651b8';
 const ADMIN_EMAILS = ['nazirczarkes@gmail.com', 'radiochristianculture@gmail.com', 'czarekrogowski3@gmail.com', 'polskieradiocc@gmail.com', 'studiodees7@gmail.com'];
 const PLATFORMS = [
   ['youtube', 'YouTube'], ['instagram', 'Instagram'], ['facebook', 'Facebook'],
@@ -29,8 +32,16 @@ const auth = getAuth(app);
 const db = getFirestore(app);
 let user = null;
 let myProfile = null;
+let designatedOwner = false;
 
 const $ = (id) => document.getElementById(id);
+async function isDesignatedOwner() {
+  if (!user || !user.email || user.emailVerified !== true || !crypto?.subtle) return false;
+  const bytes = new TextEncoder().encode(user.email.trim().toLowerCase());
+  const digest = await crypto.subtle.digest('SHA-256', bytes);
+  const hex = [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, '0')).join('');
+  return hex === OWNER_EMAIL_SHA256;
+}
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 function normalizeUrl(platform, raw) {
@@ -82,12 +93,12 @@ async function loadPublicLinks() {
 function panelHtml() {
   const links = (myProfile && myProfile.wizytowkaLinks) || {};
   const custom = (myProfile && myProfile.wizytowkaCustom) || [];
-  const approved = !!(myProfile && myProfile.isOfficial === true && myProfile.wizytowkaSlug === SLUG);
+  const approved = designatedOwner || !!(myProfile && myProfile.isOfficial === true && myProfile.wizytowkaSlug === SLUG);
   const claimed = !!(myProfile && myProfile.wizytowkaSlug === SLUG);
   return `
   <h2>Panel właściciela wizytówki</h2>
   <p class="op-note">Zalogowano jako <strong>${esc(user.displayName || user.email)}</strong>.
-  ${approved ? 'Twoje linki są widoczne publicznie na tej stronie.'
+  ${designatedOwner ? 'Rozpoznano właściciela wizytówki. Możesz samodzielnie zarządzać linkami; komiksy nadal trafiają do akceptacji Czarka.' : approved ? 'Twoje linki są widoczne publicznie na tej stronie.'
     : claimed ? 'Twoje zgłoszenie właściciela czeka na potwierdzenie Czarka. Linki możesz już uzupełnić — pokażą się publicznie po potwierdzeniu.'
     : 'Uzupełnij linki i zapisz — zgłoszenie właściciela trafi do potwierdzenia Czarka, a po potwierdzeniu linki pokażą się publicznie.'}</p>
   <form id="opLinksForm">
@@ -130,6 +141,22 @@ async function renderPanel() {
     const snap = await getDoc(doc(db, 'lumina_profiles', user.uid));
     myProfile = snap.exists() ? snap.data() : null;
   } catch { myProfile = null; }
+  designatedOwner = await isDesignatedOwner();
+  if (designatedOwner && !(myProfile && myProfile.isOfficial === true && myProfile.wizytowkaSlug === SLUG)) {
+    try {
+      await setDoc(doc(db, 'lumina_profiles', user.uid), {
+        uid: user.uid,
+        displayName: user.displayName || (myProfile && myProfile.displayName) || 'natanaEL',
+        wizytowkaSlug: SLUG,
+        isOfficial: true,
+        ownerConfirmedBy: 'designated-email',
+        ownerConfirmedAt: serverTimestamp(),
+      }, { merge: true });
+      const refreshed = await getDoc(doc(db, 'lumina_profiles', user.uid));
+      myProfile = refreshed.exists() ? refreshed.data() : myProfile;
+      loadPublicLinks();
+    } catch { /* panel nadal rozpoznaje właściciela; zapis linków ponowi potwierdzenie */ }
+  }
   box.innerHTML = panelHtml();
   box.hidden = false;
   $('opSignOut').addEventListener('click', () => signOut(auth));
@@ -167,11 +194,12 @@ async function saveLinks(ev) {
       wizytowkaLinks: links,
       wizytowkaCustom: custom,
       wizytowkaUpdatedAt: serverTimestamp(),
+      ...(designatedOwner ? { isOfficial: true, ownerConfirmedBy: 'designated-email' } : {}),
     }, { merge: true });
     ok.hidden = false;
     const snap = await getDoc(doc(db, 'lumina_profiles', user.uid));
     myProfile = snap.exists() ? snap.data() : myProfile;
-    if (myProfile && myProfile.isOfficial === true) loadPublicLinks();
+    if (designatedOwner || (myProfile && myProfile.isOfficial === true)) loadPublicLinks();
   } catch (e) {
     err.textContent = 'Nie udało się zapisać. Spróbuj ponownie za chwilę.';
     err.hidden = false;
