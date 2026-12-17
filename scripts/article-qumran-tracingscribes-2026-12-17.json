@@ -1,0 +1,119 @@
+{
+  "portal": "historia",
+  "type": "ANALIZA",
+  "title": "Zwoje z Qumran pod mikroskopem chemii i AI: czego uczy nas nowy projekt TRACINGSCRIBES?",
+  "slug": "zwoje-z-qumran-chemia-i-ai-odslaniaja-warsztat-starozytnych-kopistow",
+  "author": "Cezary Rogowski",
+  "date": "2026-12-17",
+  "lead": "Już 1 stycznia 2027 roku startuje pięcioletni międzynarodowy projekt TRACINGSCRIBES o budżecie blisko 2,5 miliona euro z Europejskiej Rady ds. Badań Naukowych, który połączy chemię analityczną, sztuczną inteligencję i paleografię w badaniu Zwojów znad Morza Martwego. Po głośnej decyzji Uniwersytetu w Groningen z 11 listopada 2026 roku o utrzymaniu współpracy badawczej z Izraelskim Urzędem Starożytności naukowcy zyskują dostęp do 250 próbek pergaminu, papirusu i atramentu spośród ponad 25 tysięcy zachowanych fragmentów. Zestawienie twardych danych projektowych CORDIS i recenzowanych wyników modelu AI Enoch (PLOS ONE, 2025) z Pismem Świętym w przekładzie Uwspółcześnionej Biblii Gdańskiej (UBG) pozwala oddzielić rzetelne ustalenia archeometrii od sensacji i zobaczyć, jak historia tekstu potwierdza trwałość Słowa Bożego.",
+  "sections": [
+    {
+      "heading": "1. NOWY ROZDZIAŁ ARCHEOMETRII: PROJEKT TRACINGSCRIBES (START: 1 STYCZNIA 2027)",
+      "paragraphs": [
+        "W bazie projektów Komisji Europejskiej CORDIS (umowa grantowa nr 101268238, podpisana 1 września 2026 r., DOI: 10.3030/101268238) wyznaczono oficjalną datę rozpoczęcia pięcioletniego programu TRACINGSCRIBES na 1 stycznia 2027 roku, z zakończeniem zaplanowanym na 31 grudnia 2031 roku. Przedsięwzięciem kieruje prof. Mladen Popović z Instytutu Qumran na Uniwersytecie w Groningen, który otrzymał prestiżowy grant ERC Advanced Grant o wartości 2 492 476 euro (z czego 1 916 500 euro przypada na Groningen, 253 476 euro na Uniwersytet Południowej Danii w Odense, 196 250 euro na Izraelski Urząd Starożytności oraz 126 250 euro na Uniwersytet w Pizie). W części porównawczej uczestniczą także Uniwersytet Neapolitański im. Fryderyka II, KU Leuven oraz muzea egipskie w Berlinie i Turynie.",
+        "Głównym pytaniem badawczym zespołu nie jest już sama treść słynnych rękopisów odkrytych między zimą 1946/1947 a rokiem 1965 w jaskiniach Qumran i innych miejscach Pustyni Judzkiej, lecz miejsce ich fizycznego wytworzenia. Jak wyjaśnia oficjalny komunikat Izraelskiego Urzędu Starożytności (IAA) oraz izraelskiego Ministerstwa Spraw Zagranicznych z 30 czerwca 2026 roku, spośród przeszło 25 000 fragmentów zwojów przechowywanych w Jerozolimie naukowcy pobiorą i przeanalizują około 250 próbek pergaminu, papirusu oraz atramentu. Po raz pierwszy w historii papirusy z Qumran i Pustyni Judzkiej zostaną bezpośrednio zestawione pod względem składu chemicznego z papirusami pochodzącymi z Egiptu.",
+        "Ważnym punktem wyjścia dla startu projektu w styczniu 2027 roku stało się stanowisko Uniwersytetu w Groningen z 11 listopada 2026 roku (zaktualizowane 26 listopada 2026 roku), w którym uczelnia potwierdziła kontynuację współpracy naukowej z IAA mimo presji środowisk postulujących bojkot instytucjonalny. Władze uniwersytetu podkreśliły, że same fotografie cyfrowe i wydania krytyczne nie wystarczą do badań materiałowych, ponieważ analiza śladowych pierwiastków, kolagenu oraz struktury atramentu wymaga fizycznego dostępu do obiektów konserwowanych w Jerozolimie. Jednocześnie zadeklarowano pełną niezależność metodologiczną badań oraz otwartą publikację wyników naukowych dla dobra całego świata nauki."
+      ]
+    },
+    {
+      "heading": "2. CO POKAZAŁ MODEL AI „ENOCH” I DATOWANIE RADIOCARBONOWE (PLOS ONE 2025)?",
+      "paragraphs": [
+        "Projekt TRACINGSCRIBES nie startuje z pustego miejsca, lecz wyrasta bezpośrednio z wcześniejszego programu ERC „The Hands That Wrote the Bible” (2015–2022) oraz głośnej publikacji zespołu prof. Popovicia i dr. Marufa Dhaliego w recenzowanym czasopiśmie PLOS ONE z 4 czerwca 2025 roku (DOI: 10.1371/journal.pone.0323185). Tradycyjna paleografia przez dziesięciolecia borykała się z poważnym problemem metodologicznym: niemal żaden ze Zwojów znad Morza Martwego nie nosi wewnętrznej daty rocznej, a między V–IV wiekiem p.n.e. a I–II wiekiem n.e. brakowało innych dobrze datowanych dokumentów porównawczych. W efekcie ustalanie wieku zwojów na podstawie samego kształtu liter bywało obarczone subiektywnymi założeniami.",
+        "Aby przełamać ten impas, badacze połączyli fizykę jądrową z uczeniem maszynowym. Najpierw wykonano precyzyjne datowanie radiowęglowe metodą C14 dla 24 nowych próbek zwojów, uzyskując twarde, fizyczne punkty odniesienia w czasie, a następnie wytrenowano na nich model sztucznej inteligencji o nazwie Enoch. Wykorzystując sieć neuronową BiNet do wykrywania mikroskopijnych krzywizn śladu atramentu i geometrii całych liter, model Enoch osiągnął w walidacji krzyżowej średni błąd bezwzględny (MAE) na poziomie od 27,9 do 30,7 roku, co oznacza precyzję rzędu około plus minus 30 lat.",
+        "Następnie przeszkolony model przeanalizował cyfrowe obrazy 135 niedatowanych dotąd rękopisów, uzyskując 79 procent zgodności w niezależnej ocenie paleografów po fakcie. Okazało się, że zarówno fizyczne pomiary radiowęglowe, jak i predykcje modelu Enoch często wskazują daty starsze niż dotąd przyjmowane szacunki paleograficzne, a style pisma zwane hasmonejskim i herodiańskim współistniały ze sobą znacznie dłużej, niż zakładał klasyczny podręcznikowy schemat. Szczególną uwagę zwróciły dwa biblijne zwoje: fragment Księgi Daniela 4Q114 (rozdziały 8–11), którego skalibrowany przedział radiowęglowy 2σ wyniósł 230–160 r. p.n.e., oraz kopia Księgi Kaznodziei Salomona 4Q109, osadzona przez model Enoch w III wieku p.n.e."
+      ]
+    },
+    {
+      "heading": "3. UCZCIWA GRANICA NAUKI: CO CHEMIK WIDZI W ATRAMENCIE, A CZEGO NIE ROZSTRZYGA",
+      "paragraphs": [
+        "Oddzielając skrupulatnie dane laboratoryjne od interpretacji historycznych i światopoglądowych, trzeba jasno wskazać, co nowe narzędzia potrafią ustalić, a gdzie kończą się ich kompetencje. W nadchodzącym projekcie TRACINGSCRIBES dr Maruf Dhali zastosuje algorytmy głębokiego uczenia do grupowania wielowymiarowych danych chemicznych z 250 próbek, łącząc je z analizą kodykologiczną (sposobem wyprawiania skór, szycia arkuszy, wyznaczania marginesów i kolumn). Pozwoli to odpowiedzieć na pytania natury czysto historycznej: czy zwoje z Qumran powstawały wyłącznie w pustynnej wspólnocie nad Morzem Martwym, czy też część z nich przywieziono z Jerozolimy lub innych ośrodków piśmienniczych Judei i ukryto w jaskiniach w obliczu zagrożenia.",
+        "Równie ważna jest trzeźwość w odbiorze tez towarzyszących publikacji PLOS ONE z 2025 roku na temat zwojów Daniela (4Q114) i Kaznodziei (4Q109). Część świeckich badaczy z kręgów krytyki historycznej z góry przyjmuje, że Księga Daniela została ukończona dopiero w latach 60. II wieku p.n.e., a Księga Kaznodziei powstała w III wieku p.n.e. zamiast w czasach króla Salomona w X wieku p.n.e. Tymczasem sam pomiar fizyczny wieku pergaminu określa wyłącznie najpóźniejszy możliwy czas powstania danej kopii (terminus ante quem) — nie rozstrzyga natomiast, czy tekst istniał już wcześniej i został spisany przez proroka Daniela w VI wieku p.n.e.",
+        "Z perspektywy rzetelnej historiografii warto jednak zauważyć twardy zysk poznawczy płynący z tych badań. Fizyczne datowanie kopii 4Q114 na przedział 230–160 r. p.n.e. oraz 4Q109 na III wiek p.n.e. obala dawne hiperkrytyczne spekulacje z XIX i XX wieku, które przesuwały powstanie wielu ksiąg Starego Testamentu niemal na próg epoki Nowego Testamentu. Co więcej, pokazuje ono, że przepisywanie i obieg ksiąg biblijnych w Judei były głęboko zakorzenione na długo przed powstaniem machabejskim, a rękopisy przekazywano z wyjątkową starannością rzemieślniczą."
+      ]
+    },
+    {
+      "heading": "4. KOMENTARZ TEOLOGICZNY: NIEZMIENNE SŁOWO BOGA W KRUCHYCH RĘKOPISACH (IZ 40:8; 2 TM 3:16–17 UBG)",
+      "paragraphs": [
+        "Przechodząc od sprawozdania naukowego do komentarza teologicznego w świetle Pisma Świętego (przekład Uwspółcześnionej Biblii Gdańskiej, UBG-2025) oraz zgodnie z Kanonem 28 Zasad Wiary Kościoła Bożego (Zasada 1 — Pismo Święte jako jedyny autorytet w sprawach wiary i życia), stajemy wobec uderzającego kontrastu między kruchością materii a trwałością Bożego objawienia. Zwoje z pustynnych jaskiń to zaledwie skóra zwierzęca, włókna papirusowe i sadza zmieszana ze spoiwem, podatne na wilgoć, czas i pożary wojen. A jednak to właśnie w jaskini nr 1 w Qumran przetrwał niemal w całości Wielki Zwój Izajasza (1QIsa^a), w którym zapisano proroctwo tak dokładnie opisujące los samego słowa Bożego: „Trawa usycha, kwiat więdnie, ale słowo naszego Boga trwa na wieki” (Iz 40:8 UBG).",
+        "Nowy Testament wprost wiąże tę starotestamentową obietnicę z Ewangelią głoszoną w Jezusie Chrystusie. Apostoł Piotr przypomina wierzącym rozproszonym po Azji Mniejszej: „Gdyż wszelkie ciało jest jak trawa, a wszelka chwała człowieka jak kwiat trawy. Trawa uschła, a jej kwiat opadł; Lecz słowo Pana trwa na wieki. A jest to słowo, które zostało wam zwiastowane” (1 P 1:24–25 UBG). Bóg nie pozostawił swojego objawienia wyłącznie w ulotnych ustnych legendach, lecz posłużył się ludźmi piszącymi konkretnym atramentem na konkretnym pergaminie, zachowując przesłanie zbawienia przez tysiąclecia.",
+        "Tę samą zasadę wyłożył apostoł Paweł w swoim ostatnim liście do Tymoteusza, wskazując na źródło autorytetu Pisma: „Całe Pismo jest natchnione przez Boga i pożyteczne do nauki, do strofowania, do poprawiania, do wychowywania w sprawiedliwości; Aby człowiek Boży był doskonały, do wszelkiego dobrego dzieła w pełni przygotowany” (2 Tm 3:16–17 UBG). Greckie słowo θεόπνευστος (theopneustos, Strong G2315) oznacza dosłownie „tchnięte przez Boga”, a γραφή (graphē, Strong G1124) odnosi się do świętych Pism Starego i Nowego Testamentu. Dlatego psalmista wyznawał z przekonaniem, że Boże słowo trwa na wieki w niebie (Ps 119:89 UBG) i pozostaje pochodnią dla naszych nóg na ziemi (Ps 119:105 UBG)."
+      ]
+    },
+    {
+      "heading": "5. OD ZWOJU W NAZARECIE DO EWANGELII ŁASKI (ŁK 4:16–21; EF 2:8–10 UBG)",
+      "paragraphs": [
+        "Dla chrześcijanina zwoje znad Morza Martwego mają również głęboko osobisty, chrystocentryczny wymiar. Ewangelia Łukasza opisuje moment, w którym sam Pan Jezus Chrystus w sobotni dzień szabatu wszedł do synagogi w Nazarecie, wstał, aby czytać, a „podano mu księgę proroka Izajasza. Gdy otworzył księgę, znalazł miejsce, gdzie było napisane” (Łk 4:16–17 UBG). Po odczytaniu proroctwa o Namaszczonym, który głosi ubogim dobrą nowinę i przynosi wyzwolenie, Jezus zwinął zwój i wypowiedział słowa: „Dziś wypełniły się te słowa Pisma w waszych uszach” (Łk 4:21 UBG).",
+        "Oznacza to, że gdy badacze w Jerozolimie i Groningen analizują dziś mikroskopijne ślady atramentu na rękopisach Księgi Izajasza czy Księgi Psalmów sprzed ponad dwóch tysięcy lat, dotykają tej samej tradycji tekstualnej, z której czytano w synagogach za czasów ziemskiej służby Jezusa. Sam Zbawiciel potwierdził niezawodność natchnionego tekstu, mówiąc w Kazaniu na Górze: „Dopóki niebo i ziemia nie przeminą, ani jedna jota, ani jedna kreska nie przeminie z prawa, aż wszystko się wypełni” (Mt 5:18 UBG). Apostoł Paweł dopowiada zaś sens tej historii dla naszego codziennego życia: „Wszystko bowiem, co przedtem napisano, ku naszej nauce napisano, abyśmy przez cierpliwość i pociechę z Pism mieli nadzieję” (Rz 15:4 UBG).",
+        "Jednocześnie Ewangelia uczy nas właściwej hierarchii wartości, chroniąc przed bałwochwalstwem wobec samej materii czy samej nauki. Archeologia i sztuczna inteligencja potrafią potwierdzić starożytność kopii i rzetelność przekazu, ale żaden spektrometr nie otwiera ludzkiego serca na Boga. Zbawienie nie przychodzi przez posiadanie wiedzy historycznej ani przez własne wysiłki, lecz wyłącznie przez Chrystusa: „Łaską bowiem jesteście zbawieni przez wiarę, i to nie jest z was, jest to dar Boga. Nie z uczynków, aby nikt się nie chlubił” (Ef 2:8–9 UBG; gr. χάρις charis, Strong G5485 — łaska; πίστις pistis, Strong G4102 — wiara), abyśmy jako nowe stworzenie postępowali w dobrych uczynkach przygotowanych przez Boga (Ef 2:10 UBG)."
+      ]
+    },
+    {
+      "heading": "6. CZTERY ZASADY MĄDREGO KORZYSTANIA Z ARCHEOLOGII I AI W STUDIUM BIBLII",
+      "paragraphs": [
+        "W epoce głośnych nagłówków łączących sztuczną inteligencję z Biblią warto kierować się czterema trzeźwymi zasadami, które chronią zarówno przed bezkrytycznym entuzjazmem, jak i przed nieuzasadnionym lękiem wobec nauki:",
+        "1. Sięgaj po źródła pierwotne zamiast krzykliwych streszczeń. Zanim uwierzysz w internetową sensację o „AI przepisującej Biblię”, sprawdź oryginalny komunikat uczelni lub czasopisma naukowego (jak CORDIS 101268238 czy PLOS ONE 2025) i oddziel dane fizyczne od hipotez komentatorów.",
+        "2. Odróżniaj wiek zachowanego pergaminu od czasu powstania księgi. Datowanie radiowęglowe i paleografia wskazują jedynie, kiedy przepisano konkretny egzemplarz, co w wypadku Qumran potwierdza wysoką starożytność i staranność przekazu biblijnego.",
+        "3. Traktuj narzędzia cyfrowe wyłącznie jako pomoc, nigdy jako duchowy autorytet. Modele takie jak Enoch potrafią wspomagać historyków w klasyfikacji pisma, ale o sensie i prawdzie duchowej rozstrzyga samo natchnione Słowo Boże czytane w kontekście całego kanonu (2 Tm 3:16–17 UBG).",
+        "4. Czytaj Biblię regularnie, nie tylko przy okazji archeologicznych odkryć. Najlepszym dowodem żywotności Pisma Świętego nie jest gablotka w muzeum, lecz codzienna przemiana sumienia i życia człowieka, który w prostocie serca otwiera Słowo Boże w modlitwie i zaufaniu Jezusowi Chrystusowi."
+      ]
+    }
+  ],
+  "conclusion": "Czego więc uczy nas nowy projekt TRACINGSCRIBES? Pokazuje on, że najnowocześniejsza chemia analityczna i sztuczna inteligencja nie są wrogiem wiary, lecz rzetelnym narzędziem historycznym, które w latach 2027–2031 pozwoli jeszcze dokładniej poznać warsztat i geografię starożytnych żydowskich kopistów dbających o przekaz najstarszych znanych rękopisów biblijnych. Jednocześnie trzeźwe rozdzielenie ustaleń naukowych od egzegezy Pisma Świętego (UBG-2025) przypomina nam prawdę zapisaną w Księdze Izajasza 40:8 i 1 Liście Piotra 1:25: ludzkie narzędzia i epoki przemijają jak trawa, ale żywe Słowo naszego Boga i Ewangelia łaski w Jezusie Chrystusie trwają na wieki.",
+  "cta": "Otwórz dziś w bezpłatnym serwisie MojaBiblia CC (https://polskieradio.cc/mojabiblia) Księgę Izajasza 40:6–8, Ewangelię Łukasza 4:16–21 oraz 2 List do Tymoteusza 3:14–17 w przekładzie UBG-2025, aby samemu zobaczyć, jak wiernie przetrwało Słowo Boże od zwojów pustyni aż po współczesne ekrany. Udostępnij ten materiał na Tablicy LUMINA oraz osobom pytającym o historyczną wiarygodność Biblii. Możesz zakończyć lekturę krótką modlitwą:\n\n„Panie Boże, Stwórco nieba, ziemi i wszelkiej prawdy, dziękujemy Ci, że w swojej opatrzności zachowałeś przez tysiąclecia Pismo Święte i posłałeś swojego Syna, Jezusa Chrystusa, jako żywe Słowo i jedynego Zbawiciela. Daj nam pokorę wobec faktów historii, mądrość w korzystaniu z osiągnięć nauki oraz głęboką miłość do Twojego Słowa, aby prowadziło nas każdego dnia ku wierze, prawdzie i dobru. Amen.”\n\n[Status redakcyjny: DO AUTORYZACJI AUTORA I AKCEPTACJI WYDAWCY (L0) — Bramka bezpieczeństwa T4. Dział: CCN Historia & Nauka. Kanoniczny URL do potwierdzenia przez L0: https://polskieradio.cc/historia/zwoje-z-qumran-chemia-i-ai-odslaniaja-warsztat-starozytnych-kopistow]",
+  "tags": [
+    "@CezaryRogowski",
+    "@Lumina",
+    "@ChristianCulture",
+    "@MojaBiblia",
+    "@BibliaAudioCC",
+    "#Wiara",
+    "#Biblia",
+    "#JezusChrystus",
+    "#Prawda",
+    "#SłowoBoże",
+    "#Qumran",
+    "#Historia",
+    "#Nauka",
+    "#ChristianCulture"
+  ],
+  "sources": [
+    {
+      "name": "Komisja Europejska CORDIS — Fact Sheet projektu TRACINGSCRIBES (Grant Agreement ID: 101268238, DOI: 10.3030/101268238; podpisanie umowy: 01.09.2026; realizacja: 01.01.2027–31.12.2031; budżet UE: 2 492 476,00 EUR; aktualizacja: 07.11.2026)",
+      "url": "https://cordis.europa.eu/project/id/101268238"
+    },
+    {
+      "name": "University of Groningen — oficjalne oświadczenie o kontynuacji współpracy badawczej z Izraelskim Urzędem Starożytności (IAA) w badaniach nad Zwojami znad Morza Martwego (11.11.2026, aktualizacja 26.11.2026) oraz komunikat o grancie ERC prof. Mladena Popovicia (23.06.2026)",
+      "url": "https://www.rug.nl/about-ug/latest-news/news/archief2026/nieuwsberichten/1110-voortzetting-onderzoek-dode-zeerollen"
+    },
+    {
+      "name": "Israel Antiquities Authority (IAA) & Ministry of Foreign Affairs of Israel — komunikat „Where Did the Dead Sea Scrolls Come From? / New international project to trace the origins of the Dead Sea Scrolls initiated” (30.06.2026; wypowiedzi prof. M. Popovicia i dr Ilit Cohen-Ofri, zakres 250 próbek z ponad 25 000 fragmentów)",
+      "url": "https://www.gov.il/en/pages/new-project-to-trace-the-origins-of-the-dead-sea-scrolls-initiated-30-jun-2026"
+    },
+    {
+      "name": "Popović M., Dhali M. A., Schomaker L., van der Plicht J., Lund Rasmussen K., La Nasa J., Degano I., Colombini M. P., Tigchelaar E. — „Dating ancient manuscripts using radiocarbon and AI-based writing style analysis”, PLOS ONE 20(6): e0323185 (04.06.2025, DOI: 10.1371/journal.pone.0323185)",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0323185"
+    },
+    {
+      "name": "Uwspółcześniona Biblia Gdańska (UBG-2025) & Strong’s Concordance (MojaBiblia CC) — Iz 40:8; Ps 119:89, 105; Mt 5:18; Łk 4:16–17, 21; Rz 15:4; Ef 2:8–10 (G5485 charis, G4102 pistis); 2 Tm 3:15–17 (G2315 theopneustos, G1124 graphē); 1 P 1:24–25",
+      "url": "https://polskieradio.cc/mojabiblia"
+    }
+  ],
+  "scripture": "Przekład UBG-2025 (Uwspółcześniona Biblia Gdańska): Iz 40:8; 1 P 1:24–25; 2 Tm 3:15–17 (G2315 theopneustos, G1124 graphē); Mt 5:18; Ps 119:89, 105; Łk 4:16–17, 21; Rz 15:4; Ef 2:8–10 (G5485 charis, G4102 pistis). Zgodność z 28 Zasadami Wiary Kościoła Bożego (Zasady 1, 4, 9, 10, 11).",
+  "imagePath": "C:\\Users\\czark\\Christian_Culture_Projekty\\polskieradio.cc\\images\\historia\\art-zwoje-qumran-chemia-ai-2027-wiernosc-pisma.jpg",
+  "imageCaption": "Ilustracja AI (poglądowa — nie przedstawia konkretnego dokumentu ani fotografii prasowej): Starożytny fragment pergaminowego zwoju na bezkwasowym podłożu pod głowicą spektrometru i mikroskopu optycznego w laboratorium archeometrii w Jerozolimie, z wapiennymi wzgórzami Pustyni Judzkiej w tle.",
+  "seo": {
+    "title": "Zwoje z Qumran: chemia i AI (TRACINGSCRIBES 2027) | CCN",
+    "description": "Projekt TRACINGSCRIBES (ERC 2,49 mln EUR, start 1.01.2027): 250 próbek z Qumran, chemia, AI i model Enoch (PLOS ONE) w świetle Pisma Świętego UBG.",
+    "keywords": [
+      "Zwoje z Qumran",
+      "Zwoje znad Morza Martwego",
+      "TRACINGSCRIBES",
+      "Enoch AI",
+      "archeologia biblijna",
+      "historia Pisma Świętego",
+      "UBG",
+      "CCN Historia",
+      "Cezary Rogowski"
+    ]
+  }
+}
