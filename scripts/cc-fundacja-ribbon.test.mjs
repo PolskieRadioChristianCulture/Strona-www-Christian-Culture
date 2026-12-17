@@ -119,3 +119,36 @@ test('ribbon support button on the foundation page opens its Patronite campaign'
     await win.happyDOM.close();
   }
 });
+
+test('cc-fundacja-ribbon.js places ribbon directly after sticky .lumina-nav without fixed overlap', async () => {
+  const win = new Window({ url: 'https://polskieradio.cc/lumina?show_fundacja_ribbon=1' });
+  try {
+    win.document.body.innerHTML = '<nav class="lumina-nav" style="position:sticky;top:0;height:64px">LUMINA</nav><main>Feed</main>';
+    const nav = win.document.querySelector('.lumina-nav');
+    nav.getBoundingClientRect = () => ({ top: 0, bottom: 64, left: 0, right: 390, width: 390, height: 64 });
+
+    vm.runInNewContext(ribbonJs, {
+      window: win,
+      document: win.document,
+      location: win.location,
+      sessionStorage: win.sessionStorage,
+      getComputedStyle: (el) => {
+        if (el === win.document.body) return { display: 'block', overflow: 'visible', overflowY: 'visible', position: 'static', visibility: 'visible' };
+        if (el === nav) return { display: 'flex', position: 'sticky', visibility: 'visible' };
+        return win.getComputedStyle(el);
+      },
+      Intl,
+      fetch: async () => ({ ok: false }),
+      ResizeObserver: undefined,
+      console,
+    });
+
+    const bar = win.document.getElementById('ccFundacjaRibbon');
+    assert.ok(bar, 'pasek musi się zamontować');
+    assert.equal(nav.nextElementSibling, bar, 'pasek musi zostać wstawiony bezpośrednio po .lumina-nav');
+    assert.equal(bar.classList.contains('is-fixed'), false, 'pasek po sticky .lumina-nav nie może być is-fixed');
+    assert.equal(bar.classList.contains('is-sticky'), false, 'pasek po sticky .lumina-nav nie może być is-sticky z top:0');
+  } finally {
+    await win.happyDOM.close();
+  }
+});

@@ -71,8 +71,9 @@
   }
 
   function findTopBars() {
-    var candidates = document.querySelectorAll('header, #mainHeader, .site-header, .ak-header, .cin-header, .topbar, .navbar');
+    var candidates = document.querySelectorAll('header, #mainHeader, .site-header, .ak-header, .cin-header, .topbar, .navbar, .lumina-nav');
     var fixedBottom = 0;
+    var stickyHeader = null;
     var staticHeader = null;
     for (var i = 0; i < candidates.length; i++) {
       var el = candidates[i];
@@ -82,13 +83,15 @@
       if (st.display === 'none' || st.visibility === 'hidden') continue;
       var rect = el.getBoundingClientRect();
       if (rect.height < 36 || rect.height > 125 || rect.width < 200) continue;
-      if ((st.position === 'fixed' || st.position === 'sticky') && rect.top <= 12) {
+      if (st.position === 'fixed' && rect.top <= 12) {
         if (rect.bottom > fixedBottom) fixedBottom = rect.bottom;
+      } else if (st.position === 'sticky' && rect.top <= 12) {
+        if (!stickyHeader) stickyHeader = el;
       } else if (!staticHeader && rect.top >= -5 && rect.top <= 40) {
         staticHeader = el;
       }
     }
-    return { fixedBottom: Math.round(fixedBottom), staticHeader: staticHeader };
+    return { fixedBottom: Math.round(fixedBottom), stickyHeader: stickyHeader, staticHeader: staticHeader };
   }
 
   function mountRibbon() {
@@ -151,11 +154,13 @@
         document.body.prepend(spacer);
       }
       document.body.appendChild(bar);
+    } else if (bars.stickyHeader && bars.stickyHeader.parentNode && !isGridOrLockedBody) {
+      bars.stickyHeader.insertAdjacentElement('afterend', bar);
     } else if (bars.staticHeader && bars.staticHeader.parentNode && !isHeaderInGridOrFlex && !isGridOrLockedBody) {
       bar.classList.add('is-sticky');
       bars.staticHeader.insertAdjacentElement('afterend', bar);
-    } else if (bars.staticHeader) {
-      anchorHeader = bars.staticHeader;
+    } else if (bars.stickyHeader || bars.staticHeader) {
+      anchorHeader = bars.stickyHeader || bars.staticHeader;
       bar.classList.add('is-fixed');
       bar.style.top = Math.max(0, Math.round(anchorHeader.getBoundingClientRect().bottom)) + 'px';
       document.body.appendChild(bar);

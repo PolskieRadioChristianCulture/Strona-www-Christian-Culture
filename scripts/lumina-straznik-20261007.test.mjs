@@ -425,10 +425,19 @@ test('LUMI KIDS reguły: izolacja pilotażu i blokada konta dziecka w publicznej
   assert.doesNotMatch(r, /match \/kids_[a-z_]+\/[^}]*allow (read|write)[^;]*: if true/);
 });
 
-test('LUMI KIDS: krótkie adresy /kids i /kids/app prowadzą do /lumi-kids/', async () => {
+test('LUMI KIDS: /kids prowadzi do portalu dzieci, a /kids/app i /lumikids prowadzą do /lumi-kids/', async () => {
   const w = await readFile('_worker.js', 'utf8');
-  assert.match(w, /kidsAlias = \/\^\\\/\(kids\|lumikids/);
-  assert.match(w, /kidsAlias\[2\] \? '\/lumi-kids\/app\/' : '\/lumi-kids\/'/);
+  const m = w.match(/const kidsAlias = (\/[^;]+\/i)\.exec\(decodedP\);/);
+  assert.ok(m, 'Brak wyrażenia kidsAlias w _worker.js');
+  assert.match(w, /\(kidsAlias\[1\] \|\| kidsAlias\[3\]\) \? '\/lumi-kids\/app\/' : '\/lumi-kids\/'/);
+  const re = new RegExp(m[1].slice(1, m[1].lastIndexOf('/')), 'i');
+  assert.equal(re.exec('/kids'), null);
+  const appHit = re.exec('/kids/app');
+  assert.ok(appHit && (appHit[1] || appHit[3]));
+  const aliasHit = re.exec('/lumikids');
+  assert.ok(aliasHit && !(aliasHit[1] || aliasHit[3]));
+  const aliasAppHit = re.exec('/lumikids/app');
+  assert.ok(aliasAppHit && (aliasAppHit[1] || aliasAppHit[3]));
 });
 
 test('LUMI KIDS: zgłoszenie rodziny do pilotażu — tylko rodzic, bez danych dziecka, tylko kids_waitlist', async () => {

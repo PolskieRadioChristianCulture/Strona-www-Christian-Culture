@@ -76,6 +76,7 @@
   .lumi-app-promo{position:fixed;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 92px);z-index:2147483000;max-width:520px;margin:0 auto;
     display:flex;align-items:center;gap:12px;padding:12px 12px 12px 14px;border-radius:18px;background:#0A1420;color:#EAF4FA;
     border:1px solid rgba(127,227,242,.35);box-shadow:0 14px 40px rgba(0,0,0,.45);font-family:inherit}
+  body.lumi-standalone .lumi-app-promo{bottom:calc(env(safe-area-inset-bottom,0px) + 186px)}
   .lumi-app-promo img{width:44px;height:44px;border-radius:11px;flex:0 0 44px}
   .lumi-app-promo .lap-txt{flex:1;min-width:0;line-height:1.3}
   .lumi-app-promo b{display:block;font-size:15px}
