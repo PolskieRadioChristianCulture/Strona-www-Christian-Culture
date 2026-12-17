@@ -377,11 +377,7 @@
       0% { transform: translateY(-2px); }
       100% { transform: translateY(3px); }
     }
-    @media (prefers-reduced-motion: reduce) {
-      .wave-line-1, .wave-line-2, .ll-status-dot {
-        animation: none !important;
-      }
-    }
+    /* Animacje premium zawsze włączone (standard Christian Culture). */
 
     /* ══════════ COMMUNITY COUNTER ══════════ */
     .ll-counter-block {
@@ -789,7 +785,7 @@
         <div>
           <div class="ll-kicker">
             <i class="fa-solid fa-envelope-open-text"></i>
-            <span>Oficjalny Biuletyn Ekosystemu</span>
+            <span>Dobre słowo i wieści z misji • Oficjalny Biuletyn Ekosystemu</span>
           </div>
           <h1 class="ll-h1" id="heroTitle">
             Nie przegap tego, co <span class="highlight">naprawdę</span> ma znaczenie.
@@ -1047,6 +1043,19 @@
           <div id="llUnsubFeedback" class="ll-status-feedback" role="alert" aria-live="polite"></div>
         </div>
 
+      </div>
+    </section>
+  
+    <!-- ══════════ UDOSTĘPNIANIE ══════════ -->
+    <section class="ll-form-section" aria-labelledby="shareTitle" style="padding-top:0;">
+      <div class="ll-form-card" style="text-align:center;">
+        <h2 class="ll-section-title" id="shareTitle">Zaproś bliskich</h2>
+        <p class="ll-section-desc" style="margin:0 auto 20px;">Dobre słowo i wieści z misji mogą trafić także do Twojej rodziny i przyjaciół. Udostępnij stronę zapisu — każdy zapisuje się sam i potwierdza zgodę linkiem w e-mailu, a wypisać się można w każdej chwili jednym kliknięciem.</p>
+        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+          <button type="button" id="llShareBtn" class="ll-btn-signal" style="border:0;cursor:pointer;font:inherit;">udostępniamTO</button>
+          <button type="button" id="llCopyBtn" class="ll-btn-ghost" style="cursor:pointer;font:inherit;">Kopiuj link</button>
+        </div>
+        <p id="llShareFeedback" role="status" aria-live="polite" style="min-height:1.4em;margin:14px 0 0;color:var(--muted);"></p>
       </div>
     </section>
   </main>
@@ -1350,5 +1359,22 @@
       }
     })();
   </script>
+
+<script>
+(function(){
+  var url='https://polskieradio.cc/newsletter/';
+  var fb=document.getElementById('llShareFeedback');
+  var shareBtn=document.getElementById('llShareBtn');
+  var copyBtn=document.getElementById('llCopyBtn');
+  if(shareBtn){shareBtn.addEventListener('click',function(){
+    if(navigator.share){navigator.share({title:'Dobre słowo i wieści z misji — newsletter Christian Culture',text:'Zapisz się na newsletter Christian Culture: dobre słowo i wieści z misji.',url:url}).catch(function(){});}
+    else if(navigator.clipboard){navigator.clipboard.writeText(url).then(function(){fb.textContent='Link skopiowany — wklej go i wyślij bliskim.';});}
+  });}
+  if(copyBtn){copyBtn.addEventListener('click',function(){
+    if(navigator.clipboard){navigator.clipboard.writeText(url).then(function(){fb.textContent='Link skopiowany: '+url;});}
+    else{fb.textContent=url;}
+  });}
+})();
+</script>
 </body>
 </html>
