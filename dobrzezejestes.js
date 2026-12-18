@@ -1,5 +1,5 @@
-import { db } from "./firebase-config.js";
-import { collection, query, orderBy, limit, getDocs } from "https://www.gstatic.com/firebasejs/10.9.0/firebase-firestore.js";
+import { db } from "./firebase-config.js?v=20261218_perf2";
+import { collection, query, orderBy, limit, getDocs } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
 window.shareDzjContent = function() {
     const textToShare = window.currentDzjTitle + "\n\n" + window.currentDzjText;

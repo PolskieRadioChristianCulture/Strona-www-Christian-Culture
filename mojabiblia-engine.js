@@ -284,11 +284,31 @@
       }
     }
 
+    async ensureFullLexicon() {
+      if (this._fullLexiconLoaded) return this.lexicon;
+      if (!this._fullLexiconPromise) {
+        this._fullLexiconPromise = fetch('/data/bible/strong_lexicon.json')
+          .then(res => (res.ok ? res.json() : null))
+          .then(data => {
+            if (data && typeof data === 'object') {
+              Object.assign(this.lexicon, data);
+              this._fullLexiconLoaded = true;
+            }
+            return this.lexicon;
+          })
+          .catch(err => {
+            console.warn('[MojaBiblia] Błąd leniwego ładowania leksykonu:', err);
+            this._fullLexiconPromise = null;
+            return this.lexicon;
+          });
+      }
+      return this._fullLexiconPromise;
+    }
+
     async loadMetadataAndLexicon() {
       try {
-        const [booksRes, lexRes, glossRes] = await Promise.all([
+        const [booksRes, glossRes] = await Promise.all([
           fetch('/data/bible/bible_books_metadata.json'),
-          fetch('/data/bible/strong_lexicon.json'),
           fetch('/data/bible/glosy-pl.json?v=20261013_1').catch(() => null)
         ]);
         if (glossRes && glossRes.ok) {
@@ -299,12 +319,8 @@
           this.books = await booksRes.json();
           this.renderBookSelector();
         }
-
-        if (lexRes.ok) {
-          this.lexicon = await lexRes.json();
-        }
       } catch (err) {
-        console.warn('[MojaBiblia] Błąd ładowania metadanych / leksykonu:', err);
+        console.warn('[MojaBiblia] Błąd ładowania metadanych:', err);
       }
     }
 
@@ -1276,7 +1292,7 @@
       if (!this.strongModal) return;
       const prefix = strongCode.charAt(0).toUpperCase();
 
-      // Lazy-loading leksykonu jeśli brak hasła
+      // Lazy-loading leksykonu jeśli brak hasła (najpierw lekki chunk G/H, fallback pełny leksykon)
       if (!this.lexicon[strongCode] && (prefix === 'G' || prefix === 'H')) {
         try {
           const chunkRes = await fetch(`/data/bible/lexicon/${prefix}.json`);
@@ -1286,6 +1302,9 @@
           }
         } catch (e) {
           console.warn('[MojaBiblia] Błąd ładowania chunka leksykonu:', e);
+        }
+        if (!this.lexicon[strongCode]) {
+          await this.ensureFullLexicon();
         }
       }
 
@@ -1982,7 +2001,7 @@
     }
 
     // ── SZYBKIE WYSZUKIWANIE (Werset, Słowo Oryginału lub Kod Stronga) ──
-    handleSearch(query) {
+    async handleSearch(query) {
       if (!query) return;
       const q = query.trim();
       if (window.CCAnalyticsMC && typeof window.CCAnalyticsMC.trackBibleSearch === 'function') {
@@ -2023,7 +2042,11 @@
         }
       }
 
-      // Wyszukiwanie słowa greckiego lub hebrajskiego w załadowanym leksykonie
+      // Wyszukiwanie słowa greckiego lub hebrajskiego (leniwie ładuje pełny leksykon tylko dla greki/hebrajskiego)
+      const isOrigScript = /[\u0370-\u03FF\u1F00-\u1FFF\u0590-\u05FF]/.test(q);
+      if (isOrigScript && Object.keys(this.lexicon).length === 0) {
+        await this.ensureFullLexicon();
+      }
       const lowerQ = q.toLowerCase();
       const foundInLexicon = Object.values(this.lexicon).find(item => 
         (item.translit && item.translit.toLowerCase() === lowerQ) ||

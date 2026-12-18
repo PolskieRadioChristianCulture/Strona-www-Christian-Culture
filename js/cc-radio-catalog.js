@@ -10,6 +10,6 @@
     { id: 'pozytywne_audio', name: 'Pozytywne Audio', playlistUrl: '/pozytywne_audio_playlist.json', streamUrl: 'https://audio.pozytywneaudio.pl/audiobooki/zycie-ma-sens/001.mp3', logo: '/Logo Globalna Biblia Audio.jpg' },
     { id: 'instrumental_worship', name: 'Instrumental Worship', playlistUrl: '/worship_playlist.json', streamUrl: '/audio/worship/CCM%20(1).mp3', logo: '/worship_logo_bg.jpg' },
     { id: 'biblia_spiewana', name: 'Biblia Śpiewana', playlistUrl: '/biblia_spiewana_playlist.json', streamUrl: '/audio/biblia_spiewana/%C5%9Apiewane%20Przypowie%C5%9Bci%20Salomona%201.mp3', logo: '/Logo_Biblia_Spiewana.jpg' },
-    { id: 'radio_cc_women', name: 'Radio CC Women', streamUrl: '', logo: '/assets/ccw-icon.png' }
+    { id: 'radio_cc_women', name: 'Radio CC Women', streamUrl: '', logo: '/assets/ccw-icon-opt.webp' }
   ].map(station => Object.freeze(station)));
 })();

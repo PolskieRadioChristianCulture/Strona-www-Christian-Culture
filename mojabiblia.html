@@ -195,7 +195,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,400&family=Inter:wght@300;400;500;600;700;800&family=Noto+Serif+Hebrew:wght@400;600;700;800&family=Noto+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
 
   <!-- Christian Culture — Premium Design System -->
   <link rel="stylesheet" href="css/christian-culture-design-system.css">
@@ -632,9 +633,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      background: rgba(14, 22, 40, 0.85);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
+      background: rgba(14, 22, 40, 0.94);
       border: 1.5px solid var(--border-color);
       border-radius: 18px;
       padding: 10px 14px;
@@ -3132,7 +3131,7 @@
   <main class="mb-main-container">
     <div class="mb-chapter-hero" style="display:flex; flex-direction:column; align-items:center; gap:8px;">
       <h2 id="mbChapterTitle">Ewangelia wg św. Jana – Rozdział 1</h2>
-      <p id="mbChapterSubtitle">Prolog o Wcieleniu Odwiecznego Słowa (Logosu) • Greka Nowotestamentowa</p>
+      <p id="mbChapterSubtitle" style="min-height:1.5em;">Prolog o Wcieleniu Odwiecznego Słowa (Logosu) • Greka Nowotestamentowa</p>
       <div style="margin-top:6px;">
         <button type="button" class="lumina-share-btn-l" onclick="window.mbShareChapterToLumina()" title="Opublikuj ten rozdział na Tablicy Społeczności LUMINA" style="min-height:44px;">
           <span class="lumina-badge-l-icon">L</span>
@@ -3155,8 +3154,8 @@
     <!-- Slot banera integracji (np. powrót do Wersetu Dnia) -->
     <div id="mbIntegrationBannerSlot" style="display:none;"></div>
 
-    <!-- Kontener dynamiczny -->
-    <div id="mbContentArea"></div>
+    <!-- Kontener dynamiczny (min-height eliminuje CLS podczas ładowania rozdziału) -->
+    <div id="mbContentArea" style="min-height:75vh;contain:layout style;"></div>
 
     <!-- ══════════ DOLNA NAWIGACJA ROZDZIAŁÓW (PREMIUM BOTTOM CHAPTER BAR) ══════════ -->
     <div class="mb-bottom-nav-bar">
@@ -3280,7 +3279,7 @@
 
   <!-- Silnik Lumina Share & MojaBiblia -->
   <script defer src="js/lumina-share.js"></script>
-  <script defer src="mojabiblia-engine.js?v=2.5.0_20261121_reader_default"></script>
+  <script defer src="mojabiblia-engine.js?v=2.5.0_20261218_perf2"></script>
 <!-- EkoCC INFO ⓘ Standard Strategiczny -->
 <script defer src="/components/ekocc-info.js?v=20261121_toolbar_safe"></script>
   <script defer src="/js/cc-mobile-edge.js?v=20261119_gold3"></script>

@@ -4,9 +4,9 @@
  * Funkcje: Sterowanie 3 stacjami radiowymi, RWD, Canvas Visualizer, Modale
  */
 
-import { db } from "./firebase-config.js";
+import { db } from "./firebase-config.js?v=20261218_perf2";
 import './js/cc-radio-catalog.js';
-import { doc, getDoc } from "https://www.gstatic.com/firebasejs/10.9.0/firebase-firestore.js";
+import { doc, getDoc } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
 // Global YouTube audio bridge for playlist stations (CC Women)
 var ytPlayerBridge = null;
