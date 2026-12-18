@@ -305,6 +305,80 @@
     }
   }
 
+  function getTodayWarsawDate() {
+    try {
+      return new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Warsaw' }).format(new Date());
+    } catch (_) {
+      return new Date().toISOString().slice(0, 10);
+    }
+  }
+
+  function findTodayWznElement() {
+    const today = getTodayWarsawDate();
+    const candidates = [
+      'wzn_chat_' + today + '_evening',
+      'wzn_chat_' + today + '_morning'
+    ];
+    const boxes = [
+      document.getElementById('publicChatMessagesBox'),
+      document.getElementById('ccGlobalChatMessages')
+    ].filter(Boolean);
+
+    for (let b = 0; b < boxes.length; b++) {
+      const box = boxes[b];
+      for (let i = 0; i < candidates.length; i++) {
+        const id = candidates[i];
+        const el = box.querySelector('#msg_' + id + ', [data-message-id="' + id + '"], [data-msg-id="' + id + '"]');
+        if (el) return el;
+      }
+      const allWzn = box.querySelectorAll('[data-message-id^="wzn_chat_"], [data-msg-id^="wzn_chat_"]');
+      if (allWzn.length) return allWzn[allWzn.length - 1];
+    }
+    return null;
+  }
+
+  function scrollToTodayWznMessage() {
+    const highlightAndScroll = (el) => {
+      try {
+        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      } catch (_) {
+        el.scrollIntoView(true);
+      }
+      el.classList.add('chat-message-highlight', 'chat-message-target');
+      setTimeout(() => {
+        el.classList.remove('chat-message-highlight');
+        el.classList.remove('chat-message-target');
+      }, 4500);
+    };
+
+    const existing = findTodayWznElement();
+    if (existing) {
+      highlightAndScroll(existing);
+      return;
+    }
+
+    if (typeof window.openDirectMessagesModal === 'function') {
+      window.openDirectMessagesModal('public');
+      let attempts = 0;
+      const retry = () => {
+        const el = findTodayWznElement();
+        if (el) {
+          highlightAndScroll(el);
+          return;
+        }
+        if (++attempts < 8) {
+          setTimeout(retry, 250);
+        } else {
+          window.open('/wiadomosc-z-nieba/', '_blank', 'noopener,noreferrer');
+        }
+      };
+      setTimeout(retry, 180);
+      return;
+    }
+
+    window.open('/wiadomosc-z-nieba/', '_blank', 'noopener,noreferrer');
+  }
+
   function openTodayReflection() {
     if (typeof window.openTodayDevotionalModal === 'function') {
       window.openTodayDevotionalModal();
@@ -393,7 +467,10 @@
         '  <button type="button" id="lumiHubNoteCancel" class="lumi-hub-note-cancel" aria-label="Anuluj">×</button>',
         '</div>',
         '<div class="lumi-hub-stories-wrap">',
-        '  <button type="button" id="lumiHubRozwazaniaBtn" class="lumi-hub-rozwazania-pill" title="Dzisiejsze rozważanie">Rozważania</button>',
+        '  <div class="lumi-hub-quick-pills">',
+        '    <button type="button" id="lumiHubWznBtn" class="lumi-hub-wzn-pill" title="Przejdź do dzisiejszej Wiadomości z Nieba" aria-label="Dzisiejsza Wiadomość z Nieba">Z Nieba <span class="lumi-hub-wzn-new">NEW</span></button>',
+        '    <button type="button" id="lumiHubRozwazaniaBtn" class="lumi-hub-rozwazania-pill" title="Dzisiejsze rozważanie">Rozważania</button>',
+        '  </div>',
         '  <div class="lumi-hub-stories" id="lumiHubStories" role="list" aria-label="Twoja relacja i osoby online"></div>',
         '</div>'
       ].join('');
@@ -402,6 +479,7 @@
       const input = document.getElementById('lumiHubSearchInput');
       const searchBtn = document.getElementById('lumiHubSearchBtn');
       const aiBtn = document.getElementById('lumiHubAiBtn');
+      const wznBtn = document.getElementById('lumiHubWznBtn');
       const rozwBtn = document.getElementById('lumiHubRozwazaniaBtn');
       const noteEditor = document.getElementById('lumiHubNoteEditor');
       const noteInput = document.getElementById('lumiHubNoteInput');
@@ -419,6 +497,9 @@
       }
       if (aiBtn) {
         aiBtn.addEventListener('click', () => openAiForJesus(input.value));
+      }
+      if (wznBtn) {
+        wznBtn.addEventListener('click', scrollToTodayWznMessage);
       }
       if (rozwBtn) {
         rozwBtn.addEventListener('click', openTodayReflection);
