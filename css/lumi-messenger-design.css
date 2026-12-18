@@ -918,6 +918,7 @@ html[data-lumina-theme="light"] .lumi-hub-note-editor {
   gap: 6px;
 }
 .lumi-hub-wzn-pill {
+  position: static !important;
   min-width: 44px;
   min-height: 44px;
   padding: 6px 10px;
@@ -967,6 +968,7 @@ html[data-lumina-theme="light"] .lumi-hub-note-editor {
   .lumi-hub-wzn-new { animation: none; }
 }
 .lumi-hub-rozwazania-pill {
+  position: static !important;
   min-width: 44px;
   min-height: 44px;
   padding: 6px 12px;

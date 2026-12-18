@@ -340,7 +340,7 @@
   function scrollToTodayWznMessage() {
     const highlightAndScroll = (el) => {
       try {
-        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
       } catch (_) {
         el.scrollIntoView(true);
       }

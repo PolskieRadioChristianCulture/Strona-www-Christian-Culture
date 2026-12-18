@@ -37,7 +37,7 @@ test('ekran główny: jasny panel, wyszukiwarka bez białego prostokąta, dolny 
   assert.match(css, /grid-template-columns:repeat\(5,minmax\(0,1fr\)\)!important/);
 });
 test('/mess ładuje nowe wersje plików', () => {
-  assert.match(page, /lumi-messenger-design\.css\?v=(?:20261130_etap(?:1b|2|3)|20261201_okno1|20261202_cinema1|20261203_mess[1-5]|20261203_public_shortcut|20261203_hub5|20261218_1)/);
+  assert.match(page, /lumi-messenger-design\.css\?v=(?:20261130_etap(?:1b|2|3)|20261201_okno1|20261202_cinema1|20261203_mess[1-5]|20261203_public_shortcut|20261203_hub5|20261218_1|20261218_2)/);
   assert.match(page, /lumi-standalone\.js\?v=(?:20261130_etap[123]|20261203_public_shortcut|20261203_hub5)/);
   assert.match(page, /lumi-app-promo\.js\?v=20261130_2/);
 });
@@ -77,7 +77,7 @@ test('okno „Pokoje i działania” w jasnym motywie: białe tło, ciemny tekst
   assert.match(css, /\[data-lumina-theme="light"\] body #lumiMoreRooms\{background:#FFFFFF!important;color:#0F172A!important/);
   assert.match(css, /\[data-lumina-theme="light"\] body #lumiMoreRooms #lumiMoreRoomsTitle\{color:#0F172A!important\}/);
   assert.match(css, /\[data-lumina-theme="light"\] body #lumiMoreRooms#lumiMoreRooms \.lumi-more-items>button\{[\s\S]*?background:#F8FAFC!important;color:#0F172A!important/);
-  assert.match(page, /lumi-messenger-design\.css\?v=(?:20261201_okno1|20261202_cinema1|20261203_mess[1-5]|20261203_public_shortcut|20261203_hub5|20261218_1)/);
+  assert.match(page, /lumi-messenger-design\.css\?v=(?:20261201_okno1|20261202_cinema1|20261203_mess[1-5]|20261203_public_shortcut|20261203_hub5|20261218_1|20261218_2)/);
 });
 
 test('jedna biała wersja LUMI MESS wszędzie (L0 07.12.2026): brak przełącznika dark, wszystkie powierzchnie kierują do /mess', async () => {
