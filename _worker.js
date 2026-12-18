@@ -21,6 +21,13 @@ import { handleIdentityMe, handleProEntitlementApi } from './services/cc-one/ide
 import { handleLuminaFeedApi } from './services/lumina-feed/lumina-feed-d1-service.js';
 import { handleOrganizerApi } from './services/organizer/organizer-service.js';
 import { handleEcosystemLiveApi } from './services/cc-ecosystem-db/live-ecosystem-service.js';
+import {
+  handleMilionOgImageRequest,
+  resolveMilionOgCount,
+  buildMilionOgImageUrl,
+  rewriteMilionOgHtml,
+  MILION_OG_IMAGE_PATH,
+} from './services/og/milion-og-service.js';
 
 const BLOCKED_PREFIXES = [
   '/.git/', '/.codex/', '/.cursor/', '/.claude/', '/repozytoria-cc/', '/joma_shared_memory/',
@@ -570,9 +577,10 @@ async function handleSocialProfileCrawler(rawSlug, url) {
   });
 }
 
-function handleSocialMilionCrawler(url) {
+async function handleSocialMilionCrawler(url, env, ctx) {
   const canonical = 'https://polskieradio.cc/milion';
-  const ogImage = 'https://polskieradio.cc/assets/milion-og.jpg';
+  const { count } = await resolveMilionOgCount(env, ctx, { maxAgeMs: 60_000 });
+  const ogImage = buildMilionOgImageUrl(count, 'https://polskieradio.cc');
   const title = 'CELUJEMY W PIERWSZY MILION • Christian Culture Radio & Widget';
   const desc = 'Oficjalny licznik słuchaczy i wsparcia misji Christian Culture. Dołącz do dzieła, pobierz darmowy widget odtwarzacza na stronę lub słuchaj radia na żywo.';
 
@@ -592,6 +600,7 @@ function handleSocialMilionCrawler(url) {
   <meta property="og:description" content="${desc}">
   <meta property="og:image" content="${ogImage}">
   <meta property="og:image:secure_url" content="${ogImage}">
+  <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Celujemy w pierwszy milion słuchaczy - Radio Christian Culture">
@@ -623,9 +632,44 @@ function handleSocialMilionCrawler(url) {
     status: 200,
     headers: {
       'Content-Type': 'text/html; charset=utf-8',
-      'Cache-Control': 'public, max-age=300, s-maxage=600',
+      'Cache-Control': 'public, max-age=60, s-maxage=300',
       'X-Robots-Tag': 'all',
     },
+  });
+}
+
+async function maybeRewriteMilionOgResponse(request, response, url, decodedP, env, ctx) {
+  if (!response || response.status !== 200) return response;
+  if (request.method !== 'GET' && request.method !== 'HEAD') return response;
+  const isTargetPath =
+    url.pathname === '/' ||
+    url.pathname === '/index.html' ||
+    decodedP === '/milion' ||
+    decodedP === '/milion.html' ||
+    decodedP === '/widget' ||
+    decodedP === '/widget.html';
+  if (!isTargetPath) return response;
+  const ct = (response.headers.get('content-type') || '').toLowerCase();
+  if (!ct.includes('text/html')) return response;
+
+  let html = await response.text();
+  if (request.method === 'HEAD' && !html && env?.ASSETS) {
+    const getResp = await env.ASSETS.fetch(new Request(request.url, { method: 'GET', headers: { Accept: 'text/html' } }));
+    if (getResp.ok) html = await getResp.text();
+  }
+  const { count } = await resolveMilionOgCount(env, ctx, { maxAgeMs: 60_000 });
+  const rewritten = rewriteMilionOgHtml(html, count, 'https://polskieradio.cc');
+  const headers = new Headers(response.headers);
+  headers.delete('content-length');
+  headers.set('Content-Type', 'text/html; charset=utf-8');
+  headers.set('Cache-Control', 'public, max-age=0, must-revalidate');
+  const prevEtag = headers.get('etag');
+  if (prevEtag) {
+    headers.set('etag', `"${prevEtag.replace(/^W\//, '').replace(/"/g, '')}-milion-${count}"`);
+  }
+  return new Response(request.method === 'HEAD' ? null : rewritten, {
+    status: response.status,
+    headers,
   });
 }
 
@@ -2358,6 +2402,10 @@ export default {
     const podcastsRoute = await handlePodcastsRoute(request, env);
     if (podcastsRoute) return podcastsRoute;
 
+    if (url.pathname === MILION_OG_IMAGE_PATH) {
+      return handleMilionOgImageRequest(request, env, ctx);
+    }
+
     if (url.pathname.startsWith('/api/tresci-18/')) {
       return handleAdultContent(request, env, url);
     }
@@ -2506,7 +2554,7 @@ export default {
     // Przechwycenie social crawlerów dla /milion oraz /widget
     if (decodedP === '/milion' || decodedP === '/milion.html' || decodedP === '/widget' || decodedP === '/widget.html') {
       if (isCrawler) {
-        return handleSocialMilionCrawler(url);
+        return handleSocialMilionCrawler(url, env, ctx);
       }
     }
 
@@ -2532,7 +2580,7 @@ export default {
     ];
     if (MILION_ALIASES.includes(decodedP) || decodedP === '/embed') {
       if (isCrawler) {
-        return handleSocialMilionCrawler(url);
+        return handleSocialMilionCrawler(url, env, ctx);
       }
       return Response.redirect('https://polskieradio.cc/milion', 301);
     }
@@ -3508,41 +3556,29 @@ export default {
       return env.ASSETS.fetch(new Request(targetUrl, request));
     }
 
-    const assetResp = await env.ASSETS.fetch(request);
+    let assetResp = await env.ASSETS.fetch(request);
     if (assetResp.status === 404 && !url.pathname.includes('.')) {
       const dirUrl = new URL(request.url);
       dirUrl.pathname = url.pathname.replace(/\/$/, '') + '/';
       const dirResp = await env.ASSETS.fetch(new Request(dirUrl, request));
       if (dirResp.status < 400) {
-        return dirResp;
-      }
-
-      const fallbackUrl = new URL(request.url);
-      fallbackUrl.pathname = url.pathname.replace(/\/$/, '') + '.html';
-      let fallbackResp = await env.ASSETS.fetch(new Request(fallbackUrl, request));
-      if (fallbackResp.status < 400) {
-        if (url.searchParams.has('q') || url.searchParams.has('query') || url.searchParams.has('in_mcr')) {
-          const r = new Response(fallbackResp.body, fallbackResp);
-          r.headers.set('X-Robots-Tag', 'noindex, follow, noarchive');
-          return r;
+        assetResp = dirResp;
+      } else {
+        const fallbackUrl = new URL(request.url);
+        fallbackUrl.pathname = url.pathname.replace(/\/$/, '') + '.html';
+        let fallbackResp = await env.ASSETS.fetch(new Request(fallbackUrl, request));
+        if (fallbackResp.status >= 400) {
+          const lowerFallbackUrl = new URL(request.url);
+          lowerFallbackUrl.pathname = lowerPath + '.html';
+          fallbackResp = await env.ASSETS.fetch(new Request(lowerFallbackUrl, request));
         }
-        return fallbackResp;
-      }
-
-      const lowerFallbackUrl = new URL(request.url);
-      lowerFallbackUrl.pathname = lowerPath + '.html';
-      fallbackResp = await env.ASSETS.fetch(new Request(lowerFallbackUrl, request));
-      if (fallbackResp.status < 400) {
-        if (url.searchParams.has('q') || url.searchParams.has('query') || url.searchParams.has('in_mcr')) {
-          const r = new Response(fallbackResp.body, fallbackResp);
-          r.headers.set('X-Robots-Tag', 'noindex, follow, noarchive');
-          return r;
+        if (fallbackResp.status < 400) {
+          assetResp = fallbackResp;
         }
-        return fallbackResp;
       }
     }
 
-    const finalResp = assetResp;
+    const finalResp = await maybeRewriteMilionOgResponse(request, assetResp, url, decodedP, env, ctx);
     if (url.searchParams.has('q') || url.searchParams.has('query') || url.searchParams.has('in_mcr')) {
       const respWithHeader = new Response(finalResp.body, finalResp);
       respWithHeader.headers.set('X-Robots-Tag', 'noindex, follow, noarchive');

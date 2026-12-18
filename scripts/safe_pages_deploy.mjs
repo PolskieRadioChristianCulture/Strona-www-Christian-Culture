@@ -43,7 +43,9 @@ const CRITICAL_FILES = [
   'js/cc-back-to-top.js',
   'js/cc-edge-plus.js',
   'components/cc-omni-search.js',
-  'js/cc-favorites.js'
+  'js/cc-favorites.js',
+  'assets/og/milion-og-template.bin',
+  'services/og/milion-og-service.js'
 ];
 
 // Incydent 17.11.2026 16:27: ten skrypt wdrożył wydanie z lokalnego main bez origin/main i cofnął /ccwomen.
