@@ -1398,14 +1398,19 @@ body.bcc-fullscreen .bcc-reader {
     margin-top: 10px;
   }
   .bcc-hero-nav {
-    padding: 14px 6vw;
+    padding: 12px 14px;
+    gap: 6px;
   }
   .bcc-brand {
-    font-size: 19px;
+    font-size: 16.5px;
     white-space: nowrap;
   }
   .bcc-navlinks {
     gap: 4px;
+  }
+  .bcc-navlinks a {
+    padding: 8px 10px;
+    font-size: 13px;
   }
   .bcc-navlinks a[href="#manifest"] {
     display: none;

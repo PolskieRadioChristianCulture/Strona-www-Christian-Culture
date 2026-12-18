@@ -535,6 +535,14 @@ const CORE_PROJECTS = [
     featured: true
   },
   {
+    title: "Księga Psalmów 1–13 — Biblia Christian Culture",
+    category: "Biblia i formacja",
+    url: "https://polskieradio.cc/biblia-christian-culture/psalmy/",
+    description: "Nowy przekład Psalmów 1–13 w Biblii Christian Culture z oryginalnym tekstem hebrajskim, przypisami filologicznymi, kontekstem historycznym i warstwą modlitewną (dostępne także pod skrótem /CzytamBiblię).",
+    tags: ["księga psalmów", "psalmy", "psalm 1", "psalm 2", "psalm 3", "psalm 4", "psalm 5", "psalm 6", "psalm 7", "psalm 8", "psalm 9", "psalm 10", "psalm 11", "psalm 12", "psalm 13", "biblia christian culture", "bcc", "czytambiblię", "stary testament", "hebrajski"],
+    featured: true
+  },
+  {
     title: "Radio Christian Culture (6 Stacji 24/7)",
     category: "Radio & Live",
     url: "https://polskieradio.cc/player",
