@@ -851,27 +851,48 @@
     renderReflectionCard(null);
     renderMap(null);
 
-    function loadTodayReflection() {
-      fetch('/rozwazania_baza.json', { cache: 'no-cache' })
-        .then(function (r) { return r.ok ? r.json() : null; })
-        .then(function (list) {
-          activeReflection = pickReflection(list, info.dateStr);
-          if (activeReflection) {
-            renderVerse(activeReflection);
-            renderReflectionCard(activeReflection);
-            renderMap(activeReflection);
+    function loadTodayReflection(forceRefresh) {
+      var dateKey = info && info.dateStr ? info.dateStr : '';
+      var applyReflection = function (picked) {
+        if (!picked) return;
+        activeReflection = picked;
+        renderVerse(activeReflection);
+        renderReflectionCard(activeReflection);
+        renderMap(activeReflection);
+      };
+      var sharedPromise;
+      if (!forceRefresh && window.__ccDzjTodayPromise && (!window.__ccDzjTodayDate || window.__ccDzjTodayDate === dateKey)) {
+        sharedPromise = window.__ccDzjTodayPromise;
+      } else {
+        var apiUrl = '/api/dzj/today' + (dateKey ? '?date=' + encodeURIComponent(dateKey) : '');
+        sharedPromise = fetch(apiUrl)
+          .then(function (r) { return r && r.ok ? r.json() : null; })
+          .then(function (data) { return (data && data.ok && data.reflection) ? data.reflection : null; })
+          .catch(function () { return null; });
+        window.__ccDzjTodayDate = dateKey;
+        window.__ccDzjTodayPromise = sharedPromise;
+      }
+      sharedPromise
+        .then(function (picked) {
+          if (picked) {
+            applyReflection(picked);
+            return;
           }
+          return fetch('/rozwazania_baza.json')
+            .then(function (r) { return r.ok ? r.json() : null; })
+            .then(function (list) { applyReflection(pickReflection(list, info.dateStr)); })
+            .catch(function () {});
         })
         .catch(function () {});
     }
-    loadTodayReflection();
+    loadTodayReflection(false);
 
     // @007 (L0 24.11.2026): o północy czasu polskiego (js/cc-new-day.js) — Werset i rozważanie nowego dnia
     window.addEventListener('cc:new-day', function (e) {
       var date = e && e.detail && e.detail.date;
       info = getWarsawNowInfo();
       if (date && activeReflection && activeReflection.date === date) return;
-      loadTodayReflection();
+      loadTodayReflection(true);
     });
   }
 
@@ -1154,15 +1175,32 @@
     }, 56000);
   }
 
+  function initSanctificationVisibilityPause() {
+    var section = document.getElementById('sciezka-uswiecenia');
+    if (!section) return;
+    if (typeof IntersectionObserver !== 'function') {
+      section.classList.add('cc-in-view');
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      for (var i = 0; i < entries.length; i++) {
+        section.classList.toggle('cc-in-view', entries[i].isIntersecting);
+      }
+    }, { rootMargin: '0px', threshold: 0.05 });
+    io.observe(section);
+  }
+
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', function () {
       initHeroCascade();
       initMoreToggle();
       initSanctificationWidget();
+      initSanctificationVisibilityPause();
     });
   } else {
     initHeroCascade();
     initMoreToggle();
     initSanctificationWidget();
+    initSanctificationVisibilityPause();
   }
 })();

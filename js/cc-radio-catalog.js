@@ -3,7 +3,7 @@
   'use strict';
   if (window.CCRadioStations) return;
   window.CCRadioStations = Object.freeze([
-    { id: 'poland', name: 'Radio PL', streamUrl: 'https://stream.zeno.fm/vz96pvl3pnktv', logo: '/Aplikacja Christian Culture.png' },
+    { id: 'poland', name: 'Radio PL', streamUrl: 'https://stream.zeno.fm/vz96pvl3pnktv', logo: '/images/home/aplikacja-cc-logo-opt.webp' },
     { id: 'global', name: 'Radio Global', streamUrl: 'https://stream.zeno.fm/umej2cuqncluv', logo: '/Aplikacja CC Lite.jpg' },
     { id: 'biblia_audio', name: 'Radio Biblia', streamUrl: 'https://stream.zeno.fm/imo45hqnshyuv', logo: '/Logo Biblia Audio CC.jpg' },
     { id: 'global_biblia', name: 'Global Biblia', playlistUrl: '/playlist.json', streamUrl: '/biblia-audio/audio-en/Book_Of_Genesis_19_1-38_Bible_Audio_CC_EN.mp3', logo: '/biblia-audio/assets/bible-audio-en-cover-1x1.jpg' },

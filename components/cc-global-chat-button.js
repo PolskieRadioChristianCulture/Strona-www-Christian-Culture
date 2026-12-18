@@ -520,11 +520,33 @@
     if (dailyDialoguePromise) return dailyDialoguePromise;
     if (typeof fetch !== 'function') return Promise.resolve(null);
 
-    const qs = cacheBustDate || dailyDialogueCacheBustDate ? `?d=${encodeURIComponent(cacheBustDate || dailyDialogueCacheBustDate)}` : '';
-    dailyDialoguePromise = fetch(`/rozwazania_baza.json${qs}`)
-      .then(r => (r && r.ok) ? r.json() : null)
-      .then(list => {
-        const picked = pickTodayReflectionLocal(list);
+    const dateKey = cacheBustDate || dailyDialogueCacheBustDate || '';
+    const fetchTodayShared = () => {
+      if (typeof window !== 'undefined' && window.__ccDzjTodayPromise && window.__ccDzjTodayDate === dateKey) {
+        return window.__ccDzjTodayPromise;
+      }
+      const apiUrl = dateKey ? `/api/dzj/today?date=${encodeURIComponent(dateKey)}` : '/api/dzj/today';
+      const req = fetch(apiUrl)
+        .then(r => (r && r.ok) ? r.json() : null)
+        .then(data => (data && data.ok && data.reflection) ? data.reflection : null)
+        .catch(() => null);
+      if (typeof window !== 'undefined') {
+        window.__ccDzjTodayDate = dateKey;
+        window.__ccDzjTodayPromise = req;
+      }
+      return req;
+    };
+
+    const qs = dateKey ? `?d=${encodeURIComponent(dateKey)}` : '';
+    dailyDialoguePromise = fetchTodayShared()
+      .then(todayRef => {
+        if (todayRef) return todayRef;
+        return fetch(`/rozwazania_baza.json${qs}`)
+          .then(r => (r && r.ok) ? r.json() : null)
+          .then(list => pickTodayReflectionLocal(list))
+          .catch(() => null);
+      })
+      .then(picked => {
         const built = buildLocalDailyDialogue(picked);
         if (built && Array.isArray(built.turns) && built.turns.length) {
           dailyDialogueCache = built;

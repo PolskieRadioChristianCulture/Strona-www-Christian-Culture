@@ -529,11 +529,9 @@
 @keyframes ccShopStickerPulse {
   0%, 100% {
     transform: scale(1);
-    filter: drop-shadow(0 6px 14px rgba(196, 163, 90, 0.38));
   }
   50% {
-    transform: scale(1.06);
-    filter: drop-shadow(0 10px 22px rgba(255, 122, 0, 0.55));
+    transform: scale(1.03);
   }
 }
 #ccShopGiftSticker {
@@ -549,8 +547,13 @@
   display: block;
   width: 100%;
   text-decoration: none;
-  animation: ccShopStickerPulse 2.8s ease-in-out infinite;
+  filter: drop-shadow(0 6px 14px rgba(196, 163, 90, 0.35));
+  transition: transform 0.2s ease;
   transform-origin: center center;
+}
+#ccShopGiftSticker a:hover,
+#ccShopGiftSticker a:focus-visible {
+  transform: scale(1.06);
 }
 #ccShopGiftSticker a img {
   display: block;

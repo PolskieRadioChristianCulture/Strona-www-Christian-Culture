@@ -70,7 +70,7 @@ test('real release builder excludes private fixtures and keeps public and frozen
   for (const file of ['index.html', 'semantic-index.html', 'lumina.html', 'lumina-tablica.html']) put(file, html);
   for (const file of ['data/ccn-article-routes.js', '_headers', '_redirects', '_worker.js', 'lib/bu-voting-worker.js',
     'firebase-messaging-sw.js', 'manifest-lumina.json', 'robots.txt', 'js/cc-back-to-top.js', 'js/cc-edge-plus.js', 'components/cc-omni-search.js', 'js/cc-favorites.js',
-    'assets/og/milion-og-template.bin', 'services/og/milion-og-service.js']) put(file, 'fixture');
+    'assets/og/milion-og-template.bin', 'services/og/milion-og-service.js', 'services/dzj/today-reflection-service.js']) put(file, 'fixture');
   // Prawdziwe _headers: strażnik świeżości obrazów (cc-image-freshness-guard.mjs) sprawdza w budowaniu politykę cache.
   put('_headers', fs.readFileSync(new URL('../_headers', import.meta.url)));
   const frozen = ['cctv24-worship.html', 'cctv24-worship-live.html', 'stream-scene.html', 'cctv24.html', 'snadaniowa-live.html', 'zapolske-live.html'];
@@ -88,7 +88,7 @@ test('real release builder excludes private fixtures and keeps public and frozen
   const output = path.join(root, '.pages-release');
   for (const file of privatePaths) assert.equal(fs.existsSync(path.join(output, file)), false, file);
   for (const file of ['index.html', '_worker.js', 'lib/bu-voting-worker.js', 'data/cc-channels.json', 'mess.html', 'data/daily-course-push.json',
-    'assets/og/milion-og-template.bin', 'services/og/milion-og-service.js']) assert.equal(fs.existsSync(path.join(output, file)), true, file);
+    'assets/og/milion-og-template.bin', 'services/og/milion-og-service.js', 'services/dzj/today-reflection-service.js']) assert.equal(fs.existsSync(path.join(output, file)), true, file);
   for (const file of frozen) assert.equal(fs.readFileSync(path.join(output, file), 'utf8'), html, file);
 });
 

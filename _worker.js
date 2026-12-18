@@ -28,6 +28,10 @@ import {
   rewriteMilionOgHtml,
   MILION_OG_IMAGE_PATH,
 } from './services/og/milion-og-service.js';
+import {
+  DZJ_TODAY_API_PATH,
+  handleDzjTodayRequest,
+} from './services/dzj/today-reflection-service.js';
 
 const BLOCKED_PREFIXES = [
   '/.git/', '/.codex/', '/.cursor/', '/.claude/', '/repozytoria-cc/', '/joma_shared_memory/',
@@ -2401,6 +2405,10 @@ export default {
     if (personalHubRoute) return personalHubRoute;
     const podcastsRoute = await handlePodcastsRoute(request, env);
     if (podcastsRoute) return podcastsRoute;
+
+    if (url.pathname === DZJ_TODAY_API_PATH) {
+      return handleDzjTodayRequest(request, env, ctx);
+    }
 
     if (url.pathname === MILION_OG_IMAGE_PATH) {
       return handleMilionOgImageRequest(request, env, ctx);

@@ -111,9 +111,7 @@ button {
     left: 0;
     width: 100%;
     z-index: 1000;
-    background: rgba(10, 10, 10, 0.85);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+    background: rgba(10, 10, 10, 0.94);
     border-bottom: 1px solid rgba(212, 169, 74, 0.12);
     height: 70px;
     display: flex;
@@ -159,13 +157,11 @@ button {
     flex-direction: row;
     align-items: center;
     gap: 10px;
-    background: rgba(255, 255, 255, 0.025);
+    background: rgba(14, 14, 18, 0.92);
     border: 1.5px solid rgba(212, 169, 74, 0.25);
     border-radius: 30px;
     padding: 6px 14px;
     margin-left: clamp(0.4rem, 0.8vw, 1rem);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
     font-family: 'Outfit', 'Montserrat', sans-serif;
     font-size: 0.78rem;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
@@ -355,15 +351,13 @@ button {
     min-width: 40px !important;
     min-height: 40px !important;
     border-radius: 50% !important;
-    background: rgba(0, 0, 0, 0.6) !important;
+    background: rgba(12, 12, 16, 0.92) !important;
     border: 1.5px solid var(--border-gold-low) !important;
     color: var(--gold-primary) !important;
     display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4) !important;
-    backdrop-filter: blur(12px) !important;
-    -webkit-backdrop-filter: blur(12px) !important;
     transition: all 0.3s ease !important;
     cursor: pointer !important;
     margin: 0 4px !important;
@@ -415,8 +409,6 @@ button {
     padding: 3px !important;
     gap: 2px !important;
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5), 0 0 10px rgba(212, 175, 55, 0.10), inset 0 1px 1px rgba(255, 235, 170, 0.18) !important;
-    backdrop-filter: blur(28px) !important;
-    -webkit-backdrop-filter: blur(28px) !important;
     transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1) !important;
     user-select: none !important;
 }
@@ -533,8 +525,6 @@ button {
     background: linear-gradient(180deg, rgba(18, 18, 20, 0.99) 0%, rgba(8, 8, 10, 0.99) 100%);
     border-right: 1.5px solid rgba(212, 169, 74, 0.35);
     box-shadow: 10px 0 40px rgba(0, 0, 0, 0.9);
-    backdrop-filter: blur(28px);
-    -webkit-backdrop-filter: blur(28px);
     z-index: 99999;
     padding: 2.5rem 1.5rem;
     display: flex;
@@ -1294,14 +1284,23 @@ button {
     transform-box: fill-box;
     transform-origin: center;
     animation: ccWaveCorePulse 1.6s ease-in-out infinite;
+    animation-play-state: paused;
 }
 
 .station-waves-icon .wave-inner {
     animation: ccWaveArcPulse 1.6s ease-in-out 0.2s infinite;
+    animation-play-state: paused;
 }
 
 .station-waves-icon .wave-outer {
     animation: ccWaveArcPulse 1.6s ease-in-out 0.45s infinite;
+    animation-play-state: paused;
+}
+
+body.cc-audio-playing .station-waves-icon .wave-core,
+body.cc-audio-playing .station-waves-icon .wave-inner,
+body.cc-audio-playing .station-waves-icon .wave-outer {
+    animation-play-state: running;
 }
 
 .station-discover-track {
@@ -1448,7 +1447,13 @@ button {
     color: var(--text-pure-white);
     font-weight: 500;
     animation: scrollText 15s linear infinite;
+    animation-play-state: paused;
     padding-left: 100%;
+}
+
+body.cc-audio-playing .track-title,
+body.cc-audio-playing #playerTrackTitle {
+    animation-play-state: running;
 }
 
 @keyframes scrollText {
@@ -1590,7 +1595,7 @@ button {
     left: 0;
     width: 100vw;
     height: 100vh;
-    background: rgba(0, 0, 0, 0.85);
+    background: rgba(0, 0, 0, 0.90);
     z-index: 3000;
     display: flex;
     align-items: center;
@@ -1598,7 +1603,6 @@ button {
     opacity: 0;
     pointer-events: none;
     transition: var(--transition-smooth);
-    backdrop-filter: blur(8px);
 }
 
 .modal-overlay.active {
@@ -2697,8 +2701,6 @@ button {
     transform: translateY(15px);
     transition: var(--transition-smooth);
     box-shadow: 0 4px 18px rgba(0, 0, 0, 0.7), 0 0 10px rgba(212, 169, 74, 0.25);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
 }
 
 .back-to-top.visible {
@@ -2785,8 +2787,7 @@ button {
 .dzj-modal-overlay {
     position: absolute;
     inset: 0;
-    background: rgba(0, 0, 0, 0.8);
-    backdrop-filter: blur(10px);
+    background: rgba(0, 0, 0, 0.88);
 }
 .dzj-modal-content {
     position: relative;
@@ -2978,8 +2979,6 @@ button {
     border-radius: 24px;
     padding: 40px;
     margin-top: 40px;
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
     box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
 }
 
@@ -3148,9 +3147,7 @@ html {
 }
 
 .review-card-inner {
-    background: rgba(20, 20, 20, 0.55);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
+    background: rgba(20, 20, 20, 0.88);
     border: 1px solid var(--border-gold-low);
     border-radius: 16px;
     padding: 2rem;
@@ -3812,7 +3809,7 @@ html {
     width: 100vw;
     height: 100vh;
     height: 100dvh;
-    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/tlo_menu_cc.jpg');
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/home/tlo_menu_cc-opt.webp');
     background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
@@ -4569,7 +4566,6 @@ html {
         width: 100% !important;
         margin: 0 !important;
         background: rgba(12, 12, 12, 0.96) !important;
-        backdrop-filter: blur(14px) !important;
         box-shadow: 0 4px 18px rgba(0, 0, 0, 0.45) !important;
         overflow: hidden !important;
     }
@@ -4682,9 +4678,7 @@ html {
 }
 
 .qna-item {
-    background: rgba(16, 20, 34, 0.75);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
+    background: rgba(16, 20, 34, 0.94);
     border: 1px solid rgba(212, 169, 74, 0.22);
     border-radius: 14px;
     overflow: hidden;
@@ -4951,7 +4945,7 @@ html {
 #qna-section .collapsible-trigger-bar::before {
     background-image: 
         linear-gradient(90deg, #09090c 0%, rgba(9,9,12,0.96) 45%, rgba(9,9,12,0.55) 70%, rgba(9,9,12,0.18) 100%),
-        url('tlo_tv_biblia.jpg');
+        url('/images/home/tlo_tv_biblia-opt.webp');
     background-position: right 35% center;
 }
 
@@ -5354,6 +5348,9 @@ html {
 @media (min-width: 769px) {
     #ccGlobalChatFab.cc-chat-fab-wrap {
         bottom: max(25px, env(safe-area-inset-bottom)) !important;
+    }
+    #ccShopGiftSticker {
+        bottom: 92px !important;
     }
 }
 

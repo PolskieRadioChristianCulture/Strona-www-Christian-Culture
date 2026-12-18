@@ -11,7 +11,7 @@
   gtag('config','G-Y4EFTVBPE3',(function(){try{var s=location.search,k='cc_team';if(/[?&]cc_team=1/.test(s))localStorage.setItem(k,'1');if(/[?&]cc_team=0/.test(s))localStorage.removeItem(k);if(localStorage.getItem(k)==='1'||/[?&]in_mcr=1/.test(s)||window.obsstudio)return{traffic_type:'internal'}}catch(e){}return{}})());
 </script><script src="/js/cc-analytics.js?v=20261026_1" defer></script>
     <script src="/js/cc-polonia-hub.js?v=20261119_home2" defer></script>
-    <script src="/js/cc-ramowka.js?v=20261027_v1"></script>
+    <script src="/js/cc-ramowka.js?v=20261027_v1" defer></script>
     <!-- ==========================================
          1. PODSTAWOWE METADANE I SEO
          ========================================== -->
@@ -237,18 +237,33 @@
     }
     </script>
 
-    <!-- Google AdSense Verification Code -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6762200025251358"
-         crossorigin="anonymous"></script>
+    <!-- Google AdSense Verification Code (deferred post-load for Performance First) -->
+    <script>
+      window.addEventListener('load', function () {
+        setTimeout(function () {
+          if (document.querySelector('script[src*="adsbygoogle.js"]')) return;
+          var s = document.createElement('script');
+          s.async = true;
+          s.crossOrigin = 'anonymous';
+          s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6762200025251358';
+          document.head.appendChild(s);
+        }, 2500);
+      }, { once: true });
+    </script>
 
-    <style>.cc-home-skip{position:fixed;top:8px;left:12px;z-index:2147483647;transform:translateY(-160%);padding:12px 18px;min-height:44px;background:#fff;color:#171319;border-radius:8px;font:600 16px system-ui}.cc-home-skip:focus{transform:translateY(0);outline:3px solid #c4a35a;outline-offset:3px}</style>
-    <!-- Google Fonts: Cinzel (Headers) and Montserrat (UI & Body) -->
+    <style>.cc-home-skip{position:fixed;top:8px;left:12px;z-index:2147483647;transform:translateY(-160%);padding:12px 18px;min-height:44px;background:#fff;color:#171319;border-radius:8px;font:600 16px system-ui}.cc-home-skip:focus{transform:translateY(0);outline:3px solid #c4a35a;outline-offset:3px}
+    html.cc-tab-hidden *, html.cc-tab-hidden *::before, html.cc-tab-hidden *::after { animation-play-state: paused !important; }
+    #ccMoreSectionsWrapper .collapsible-section, .site-footer, footer { content-visibility: auto; contain-intrinsic-size: 600px; }
+    </style>
+    <link rel="preload" as="image" href="/images/home/cc-portrait-hero-opt.webp" fetchpriority="high">
+    <!-- Google Fonts: trimmed weights for fast Chromebook & mobile rendering -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;700;800&family=Montserrat:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
     
-    <!-- FontAwesome for Premium Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- FontAwesome (non-blocking load with noscript fallback) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 
     <!-- ==========================================
          2. OPEN GRAPH (Facebook, WhatsApp, LinkedIn, Discord)
@@ -428,14 +443,15 @@
             font-size: 1.15rem;
             color: #FFFFFF;
             box-shadow: 0 4px 15px rgba(255, 122, 0, 0.4);
-            animation: helpline-float-pulse 2.2s infinite, helpline-ring 4s 2s infinite;
             flex-shrink: 0;
             margin: 0 !important;
-            transition: transform 0.2s, background 0.2s;
+            transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
         }
-        #helplineFloat:hover .hf-btn {
+        #helplineFloat:hover .hf-btn,
+        #helplineFloat:focus-visible .hf-btn {
             transform: scale(1.08);
             background: #FF8C33;
+            box-shadow: 0 0 0 4px rgba(255, 122, 0, 0.28), 0 6px 18px rgba(255, 122, 0, 0.5);
         }
         #helplineFloat:active .hf-btn {
             background: #E66A00;
@@ -619,8 +635,9 @@
         .side-promo-right { right: 14px; }
         .side-promo-inner {
             background: rgba(10, 10, 10, 0.88);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
+            backdrop-filter: none;
+            -webkit-backdrop-filter: none;
+            background: rgba(10, 12, 18, 0.94);
             border: 1px solid rgba(212, 169, 74, 0.25);
             border-radius: 16px;
             padding: 14px 12px;
@@ -742,7 +759,7 @@
         <a class="side-promo-inner side-slide active" href="/sklep" data-cta-placement="home_side_promo_dec">
             <span class="side-badge">🎁 DO KOŃCA GRUDNIA</span><br>
             <span class="side-badge-gold">⭐ Prezenty z Misją</span>
-            <img src="/sklep/assets/sklep-promo-grudzien-2026.jpg" alt="Sklep polskieradio.cc — Prezenty z misją do końca grudnia" class="side-img" loading="lazy" decoding="async">
+            <img src="/images/home/sklep-promo-grudzien-2026-opt.webp" width="480" height="270" alt="Sklep polskieradio.cc — Prezenty z misją do końca grudnia" class="side-img" loading="lazy" decoding="async">
             <div class="side-title">Prezenty z Misją<br>Prezent Gratis!</div>
             <div class="side-sub">Dla nowych klientów<br>Koszulki • Kubki • Bluzy<br>polskieradio.cc/sklep</div>
             <span class="side-cta">🎁 ODBIERZ TERAZ</span>
@@ -750,7 +767,7 @@
         <a class="side-promo-inner side-slide" href="/sklep" data-cta-placement="home_side_promo">
             <span class="side-badge">🔥 NOWOŚĆ</span><br>
             <span class="side-badge-gold">⭐ Mega Hit Lata 2026</span>
-            <img src="kubek_filipian.png" alt="Kubek Wszystko mogę w tym który mnie umacnia" class="side-img" loading="lazy" decoding="async">
+            <img src="/images/home/kubek_filipian-opt.webp" width="400" height="400" alt="Kubek Wszystko mogę w tym który mnie umacnia" class="side-img" loading="lazy" decoding="async">
             <div class="side-title">Kubek<br>„Wszystko mogę<br>w Tym…"</div>
             <div class="side-sub">Filipian 4:13<br>Christian Culture TV<br>Oficjalny sklep</div>
             <span class="side-cta">🛒 KUP TERAZ</span>
@@ -758,7 +775,7 @@
         <a class="side-promo-inner side-slide" href="/sklep" data-cta-placement="home_side_promo">
             <span class="side-badge">🔥 KOLEKCJA 2026</span><br>
             <span class="side-badge-gold">⭐ Koszulka Premium FAITH</span>
-            <img src="koszulka_faith_2026.jpg" alt="Koszulka FAITH Christian Culture 2026" class="side-img" loading="lazy" decoding="async">
+            <img src="/images/home/koszulka_faith_2026-opt.webp" width="400" height="400" alt="Koszulka FAITH Christian Culture 2026" class="side-img" loading="lazy" decoding="async">
             <div class="side-title">Koszulka<br>„FAITH”</div>
             <div class="side-sub">Kolekcja 2026<br>Christian Culture TV<br>Oficjalny sklep</div>
             <span class="side-cta">🛒 KUP TERAZ</span>
@@ -766,7 +783,7 @@
         <a class="side-promo-inner side-slide" href="/sklep" data-cta-placement="home_side_promo">
             <span class="side-badge">🔥 EDYCJA LIMITOWANA</span><br>
             <span class="side-badge-gold">⭐ Kubek Christian Culture</span>
-            <img src="kubek_cc_2026.jpg" alt="Kubek Christian Culture 2026" class="side-img" loading="lazy" decoding="async">
+            <img src="/images/home/kubek_cc_2026-opt.webp" width="400" height="400" alt="Kubek Christian Culture 2026" class="side-img" loading="lazy" decoding="async">
             <div class="side-title">Kubek<br>„Christian Culture”</div>
             <div class="side-sub">Kolekcja 2026<br>Christian Culture TV<br>Oficjalny sklep</div>
             <span class="side-cta">🛒 KUP TERAZ</span>
@@ -778,7 +795,7 @@
         <a class="side-promo-inner" href="https://patronite.pl/osobowoscplus" target="_blank" rel="noopener" style="border-color: rgba(212, 169, 74, 0.5); text-decoration: none;">
             <span class="side-badge" style="background: linear-gradient(135deg, #D4A94A, #aa820a); color: #000; font-weight: 900;">🤍 WSPARCIE MISJI</span><br>
             <span class="side-badge-gold">Zeskanuj Kod QR</span>
-            <img src="wsparcie_cc_qr.png" alt="Wsparcie Misji QR" loading="lazy" decoding="async" style="width: 100%; height: auto; display: block; background: #000; border: none; object-fit: contain; margin: 8px 0 12px 0; border-radius: 8px; padding: 4px;">
+            <img src="/images/home/wsparcie_cc_qr-opt.webp" width="400" height="400" alt="Wsparcie Misji QR" loading="lazy" decoding="async" style="width: 100%; height: auto; display: block; background: #000; border: none; object-fit: contain; margin: 8px 0 12px 0; border-radius: 8px; padding: 4px;">
             <div class="side-title" style="color: #D4A94A; font-size: 0.9rem;">Wesprzyj Misję<br>Christian Culture</div>
             <div class="side-sub" style="color: #e0e0e0; margin-bottom: 10px; font-size: 0.72rem; line-height: 1.5;">BLIK: <strong>537 137 043</strong><br>Patronite • Revolut</div>
             <span class="side-cta" style="text-align: center; display: block;">🤍 WESPRZYJ TERAZ</span>
@@ -824,6 +841,7 @@
         if (leftSlides.length > 1) {
             var currentLeftSlide = 0;
             setInterval(function() {
+                if (document.hidden) return;
                 leftSlides[currentLeftSlide].classList.remove('active');
                 currentLeftSlide = (currentLeftSlide + 1) % leftSlides.length;
                 leftSlides[currentLeftSlide].classList.add('active');
@@ -2323,7 +2341,7 @@
         <div class="hero-container">
             <!-- Left Column: Character Image (masked) -->
             <div class="hero-image-col">
-                <img loading="eager" fetchpriority="high" decoding="async" src="/images/home/cc-portrait-lossless-20261024.webp" width="940" height="788" alt="Christian Culture - Portret" class="hero-character-img">
+                <img loading="eager" fetchpriority="high" decoding="async" src="/images/home/cc-portrait-hero-opt.webp" width="940" height="788" alt="Christian Culture - Portret" class="hero-character-img">
             </div>
             
             <!-- Right Column: Branding Typography -->
@@ -2428,15 +2446,15 @@
                             }
                         </style>
                         <!-- Rotacyjne tła transmisji (9 zdjęć) -->
-                        <img loading="lazy" decoding="async" id="liveBg0" src="promo_dzj.jpg"        alt="Dobrze, że jesteś - Transmisja na żywo"  class="live-bg-img showing-in">
-                        <img loading="lazy" decoding="async" id="liveBg1" src="tlo_tv_dzj.jpg"       alt="Dobrze, że jesteś - Studio TV"           class="live-bg-img inactive">
-                        <img loading="lazy" decoding="async" id="liveBg2" src="tlo_tv_polska.jpg"    alt="Zjednoczeni za Polskę - NA ŻYWO"         class="live-bg-img inactive">
-                        <img loading="lazy" decoding="async" id="liveBg3" src="tlo_tv_biblia.jpg"    alt="Biblia Audio Christian Culture"          class="live-bg-img inactive">
-                        <img loading="lazy" decoding="async" id="liveBg4" src="tlo_tv_live2.png"     alt="Dobrze, że jesteś - Program Live"       class="live-bg-img inactive">
-                        <img loading="lazy" decoding="async" id="liveBg5" src="tlo_tv_worship_bw.png" alt="Christian Culture TV Studio"           class="live-bg-img inactive">
-                        <img loading="lazy" decoding="async" id="liveBg6" src="tlo_tv_nocna.jpg"     alt="Instrumental Worship Music - CCTV"      class="live-bg-img inactive">
-                        <img loading="lazy" decoding="async" id="liveBg7" src="tlo_tv_radiocc.jpg"   alt="Polskie Radio Christian Culture"         class="live-bg-img inactive">
-                        <img loading="lazy" decoding="async" id="liveBg8" src="tlo_tv_koszulki.jpg"  alt="Koszulka Jezu Ty się tym zajmij"        class="live-bg-img inactive">
+                        <img loading="lazy" decoding="async" id="liveBg0" src="/images/home/promo_dzj-opt.webp"        alt="Dobrze, że jesteś - Transmisja na żywo"  class="live-bg-img showing-in">
+                        <img loading="lazy" decoding="async" id="liveBg1" src="/images/home/tlo_tv_dzj-opt.webp"       alt="Dobrze, że jesteś - Studio TV"           class="live-bg-img inactive">
+                        <img loading="lazy" decoding="async" id="liveBg2" src="/images/home/tlo_tv_polska-opt.webp"    alt="Zjednoczeni za Polskę - NA ŻYWO"         class="live-bg-img inactive">
+                        <img loading="lazy" decoding="async" id="liveBg3" src="/images/home/tlo_tv_biblia-opt.webp"    alt="Biblia Audio Christian Culture"          class="live-bg-img inactive">
+                        <img loading="lazy" decoding="async" id="liveBg4" src="/images/home/tlo_tv_live2-opt.webp"     alt="Dobrze, że jesteś - Program Live"       class="live-bg-img inactive">
+                        <img loading="lazy" decoding="async" id="liveBg5" src="/images/home/tlo_tv_worship_bw-opt.webp" alt="Christian Culture TV Studio"           class="live-bg-img inactive">
+                        <img loading="lazy" decoding="async" id="liveBg6" src="/images/home/tlo_tv_nocna-opt.webp"     alt="Instrumental Worship Music - CCTV"      class="live-bg-img inactive">
+                        <img loading="lazy" decoding="async" id="liveBg7" src="/images/home/tlo_tv_radiocc-opt.webp"   alt="Polskie Radio Christian Culture"         class="live-bg-img inactive">
+                        <img loading="lazy" decoding="async" id="liveBg8" src="/images/home/tlo_tv_koszulki-opt.webp"  alt="Koszulka Jezu Ty się tym zajmij"        class="live-bg-img inactive">
                         <a href="master" onclick="playMasterLiveInline(event)" style="display: block; position: absolute; top: 0; left: 0; width: 100%; height: 100%; text-decoration: none; cursor: pointer; z-index: 4;"
                            title="Odtwórz aktualną transmisję ramówki na żywo">
                             <!-- Overlay + Play Button -->
@@ -2477,7 +2495,7 @@
                                     current = next;
                                 }
 
-                                setInterval(showNext, 6500);
+                                setInterval(function() { if (!document.hidden) showNext(); }, 6500);
                             })();
                         </script>
                     </div>
@@ -2709,7 +2727,8 @@
                     </div>
                     <div class="dzj-video-container" style="position: relative; width: 100%; aspect-ratio: 16/9; background: #000; overflow: hidden;">
                         <iframe 
-                            src="https://www.youtube.com/embed/videoseries?list=PLQBdxcl9HBc8jNIM45udIp2N6ucvK75rW&rel=0" 
+                            data-lazy-iframe-src="https://www.youtube.com/embed/videoseries?list=PLQBdxcl9HBc8jNIM45udIp2N6ucvK75rW&rel=0" 
+                            loading="lazy"
                             title="Dobrze, że jesteś - Playlista Christian Culture" 
                             style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;"
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
@@ -2849,7 +2868,7 @@
                     <div style="flex: 1 1 260px; max-width: 340px; margin: 0 auto; display: flex; flex-direction: column; justify-content: flex-start; padding-top: 10px;">
                         <div style="width: 100%; aspect-ratio: 9/16; border-radius: 12px; overflow: hidden; border: 1px solid rgba(212, 169, 74,0.3); background: #000; position: relative; box-shadow: 0 10px 25px rgba(0,0,0,0.5);">
                             <!-- Używamy normalnego linku embed ale formatowanego do proporcji 9:16 dla formatu Shorts -->
-                            <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;" src="https://www.youtube.com/embed/IEj259GRhaw?rel=0&autoplay=0" title="Christian Culture Shorts" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;" data-lazy-iframe-src="https://www.youtube.com/embed/IEj259GRhaw?rel=0&autoplay=0" loading="lazy" title="Christian Culture Shorts" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                         </div>
                         <p style="text-align: center; font-size: 0.75rem; color: #a1a1aa; margin-top: 12px; text-transform: uppercase; letter-spacing: 0.05em;">Zobacz wideo-podsumowanie</p>
 
@@ -2920,7 +2939,7 @@
                     <div class="app-card-content">
                         <a href="https://play.google.com/store/apps/details?id=pl.cclite.app&hl=pl" target="_blank" class="app-icon-link">
                             <div class="app-icon-wrapper" style="width: 90px; height: 90px; border-radius: 20px; overflow: hidden; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.4); border: 1.5px solid var(--gold-primary);">
-                                <img loading="lazy" decoding="async" src="cc_app_culture.png" alt="Logo Christian Culture App" class="app-icon" style="width: 100%; height: 100%; object-fit: cover; display: block;" onerror="this.onerror=null; this.src='Aplikacja Christian Culture.png';">
+                                <img loading="lazy" decoding="async" src="cc_app_culture.png" alt="Logo Christian Culture App" class="app-icon" style="width: 100%; height: 100%; object-fit: cover; display: block;" onerror="this.onerror=null; this.src='/images/home/aplikacja-cc-logo-opt.webp';">
                             </div>
                         </a>
                         <h3 class="app-name">Christian Culture</h3>
@@ -3554,7 +3573,7 @@
                 <!-- Support Card 3: Sklep -->
                 <div class="support-card store">
                     <div class="support-card-glow"></div>
-                    <div class="support-card-icon"><img src="/sklep/assets/naklejka-prezent-misja.png" alt="Odbierz prezent – wspieraj Misję" width="48" height="48" style="width:48px;height:48px;object-fit:contain;" loading="lazy" decoding="async"></div>
+                    <div class="support-card-icon"><img src="/images/home/naklejka-prezent-misja-opt.webp" alt="Odbierz prezent – wspieraj Misję" width="48" height="48" style="width:48px;height:48px;object-fit:contain;" loading="lazy" decoding="async"></div>
                     <h3 class="support-title">Odwiedź Nasz Sklep</h3>
                     <p class="support-desc">Kupuj unikalne koszulki, bluzy, kubki, torby i naklejki Christian Culture — do końca grudnia prezent gratis dla nowych klientów!</p>
                     <a href="/sklep" data-cta-placement="home_support_card" class="btn btn-outline btn-block"><i class="fa-solid fa-cart-shopping"></i> Otwórz Sklep (Prezenty z misją)</a>
@@ -3921,7 +3940,7 @@
             <!-- Left Side: Station Info & Selector -->
             <div class="player-left">
                 <div class="station-thumbnail-container">
-                    <img loading="lazy" decoding="async" src="./Aplikacja Christian Culture.png" id="playerStationLogo" class="station-thumbnail-img" alt="Logo stacji">
+                    <img loading="lazy" decoding="async" src="/images/home/aplikacja-cc-logo-opt.webp" id="playerStationLogo" class="station-thumbnail-img" alt="Logo stacji">
                 </div>
                 <div class="station-details">
                     <div class="station-selection-dropdown">
@@ -4519,7 +4538,12 @@
                 document.documentElement.style.setProperty('margin-top', '0px', 'important');
             }
             cleanGoogleBanner();
-            setInterval(cleanGoogleBanner, 500);
+            if (window.CCHomeLanguage && window.CCHomeLanguage.get() === 'en') {
+                setInterval(function() { if (!document.hidden) cleanGoogleBanner(); }, 1000);
+            }
+            document.addEventListener('visibilitychange', function() {
+                document.documentElement.classList.toggle('cc-tab-hidden', document.hidden);
+            });
 
             // --- Real-time Header Schedule Updater ---
             function updateHeaderSchedule() {
@@ -4711,10 +4735,17 @@
             }
 
             updateHeaderSchedule();
-            setInterval(updateHeaderSchedule, 10000);
+            setInterval(function() { if (!document.hidden) updateHeaderSchedule(); }, 10000);
         });
     </script>
-    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script>
+      if (window.CCHomeLanguage && window.CCHomeLanguage.get() === 'en') {
+        var gtScript = document.createElement('script');
+        gtScript.async = true;
+        gtScript.src = '//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+        document.body.appendChild(gtScript);
+      }
+    </script>
     <script type="module" src="app.js?v=20261121_pozytywne1"></script>
     <script type="module" src="dobrzezejestes.js?v=20260831_v8"></script>
     <script>
@@ -4788,6 +4819,10 @@
                     sectionEl.classList.add('is-open');
                     if (trigger) trigger.setAttribute('aria-expanded', 'true');
                     if (pillLabel) pillLabel.textContent = 'Zwiń';
+                    sectionEl.querySelectorAll('iframe[data-lazy-iframe-src]').forEach(function(frame) {
+                        frame.src = frame.getAttribute('data-lazy-iframe-src');
+                        frame.removeAttribute('data-lazy-iframe-src');
+                    });
                 } else {
                     sectionEl.classList.remove('is-open');
                     if (trigger) trigger.setAttribute('aria-expanded', 'false');

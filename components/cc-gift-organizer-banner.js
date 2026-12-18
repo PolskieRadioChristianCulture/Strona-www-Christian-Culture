@@ -71,7 +71,7 @@
   }
 
   function overlayOpen() {
-    var nodes = document.querySelectorAll('dialog[open], [aria-modal="true"]');
+    var nodes = document.querySelectorAll('dialog[open], [aria-modal="true"], #ccHomeVideoBanner.is-open');
     for (var i = 0; i < nodes.length; i++) {
       if (isReallyVisible(nodes[i])) return true;
     }

@@ -72,9 +72,9 @@
     style.textContent = [
       '.cc-hvb-wrap{position:fixed;left:18px;top:calc(50% - 16px);bottom:auto;z-index:9200;width:clamp(192px,calc((100vh - 400px) * 0.5625),228px);max-width:calc(100vw - 24px);transform:translateY(calc(-50% + 18px)) scale(.96);opacity:0;pointer-events:none;transition:transform .45s cubic-bezier(.2,.75,.2,1),opacity .4s ease;font-family:Inter,Manrope,system-ui,-apple-system,sans-serif;}',
       '.cc-hvb-wrap.is-open{transform:translateY(-50%) scale(1);opacity:1;pointer-events:auto;}',
-      '.cc-hvb-shell{position:relative;border-radius:22px;padding:2px;overflow:hidden;background:rgba(196,163,90,.28);box-shadow:0 24px 60px rgba(0,0,0,.68);}',
-      '.cc-hvb-orbit{position:absolute;inset:-60%;pointer-events:none;background:conic-gradient(from 0deg,transparent 0deg,transparent 260deg,#ff7a00 315deg,#ffe4a1 345deg,transparent 360deg);animation:ccHvbSpin 5.5s linear infinite;}',
-      '@keyframes ccHvbSpin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}',
+      'body.cc-hvb-open #ccShopGiftSticker{opacity:0 !important;pointer-events:none !important;transition:opacity .25s ease;}',
+      '.cc-hvb-shell{position:relative;border-radius:22px;padding:2px;overflow:hidden;background:linear-gradient(135deg,#c4a35a 0%,#ff7a00 48%,#ebd69f 100%);box-shadow:0 24px 60px rgba(0,0,0,.68);}',
+      '.cc-hvb-orbit{display:none;}',
       '.cc-hvb-card{position:relative;z-index:2;background:#081224;border-radius:20px;overflow:hidden;color:#f3f6fb;}',
       '.cc-hvb-head{display:flex;align-items:center;justify-content:space-between;gap:4px;padding:4px 4px 4px 10px;background:rgba(5,9,20,.94);border-bottom:1px solid rgba(255,255,255,.1);}',
       '.cc-hvb-badge{display:inline-flex;align-items:center;gap:6px;font-size:10.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#ebd69f;line-height:1.15;}',
@@ -84,7 +84,7 @@
       '.cc-hvb-ico:hover{background:rgba(255,255,255,.12);color:#fff;}',
       '.cc-hvb-media{position:relative;width:100%;aspect-ratio:9/16;max-height:calc(100vh - 395px);background:#040812;overflow:hidden;cursor:pointer;}',
       '.cc-hvb-media video{position:absolute;inset:0;width:100% !important;height:100% !important;max-width:none !important;max-height:none !important;object-fit:cover !important;display:block;}',
-      '.cc-hvb-sound-pill{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(5,9,20,.88);backdrop-filter:blur(8px);color:#fff;font-size:12.5px;font-weight:800;white-space:nowrap;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.55);transition:opacity .25s,transform .25s;}',
+      '.cc-hvb-sound-pill{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(5,9,20,.94);color:#fff;font-size:12.5px;font-weight:800;white-space:nowrap;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.55);transition:opacity .25s,transform .25s;}',
       '.cc-hvb-sound-pill.is-hidden{opacity:0;pointer-events:none;transform:translateX(-50%) translateY(8px);}',
       '.cc-hvb-foot{box-sizing:border-box;padding:8px 9px 9px;background:#081224;display:flex;flex-direction:column;gap:6px;}',
       '.cc-hvb-cta{display:inline-flex;flex-wrap:wrap;align-items:center;justify-content:center;column-gap:4px;row-gap:1px;min-height:44px;width:100%;box-sizing:border-box;padding:7px 12px;border-radius:999px;background:#ff7a00;color:#fff;text-decoration:none;font-size:12px;font-weight:800;line-height:1.18;text-align:center;box-shadow:0 8px 22px rgba(255,122,0,.38);transition:background .2s,transform .15s;}',
@@ -118,8 +118,7 @@
       '      </div>',
       '    </div>',
       '    <div class="cc-hvb-media" id="ccHvbMedia">',
-      '      <video id="ccHvbVideo" playsinline preload="auto" poster="/wspieramto/assets/wsparcie-zrzutka-poster.jpg">',
-      '        <source src="/wspieramto/assets/wsparcie-zrzutka-web.mp4" type="video/mp4">',
+      '      <video id="ccHvbVideo" playsinline preload="none" poster="/wspieramto/assets/wsparcie-zrzutka-poster.webp" data-src="/wspieramto/assets/wsparcie-zrzutka-web.mp4">',
       '      </video>',
       '      <button type="button" class="cc-hvb-sound-pill is-hidden" id="ccHvbSoundPill" aria-label="Włącz dźwięk zaproszenia">🔊 Włącz dźwięk (0:21)</button>',
       '    </div>',
@@ -163,15 +162,43 @@
       trackBanner('home_video_banner_show', { autoplay_with_sound: !!withSound });
     }
 
+    function isConstrainedDevice() {
+      try {
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return true;
+        var conn = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+        if (conn) {
+          if (conn.saveData) return true;
+          if (/^(slow-2g|2g|3g)$/i.test(conn.effectiveType || '')) return true;
+        }
+        if (typeof navigator.hardwareConcurrency === 'number' && navigator.hardwareConcurrency <= 4) return true;
+        if (typeof navigator.deviceMemory === 'number' && navigator.deviceMemory <= 4) return true;
+      } catch (e) {}
+      return false;
+    }
+
+    function ensureVideoSrc() {
+      if (!vid) return;
+      var lazySrc = vid.getAttribute('data-src');
+      if (lazySrc && !vid.getAttribute('src')) {
+        vid.setAttribute('src', lazySrc);
+        try { vid.load(); } catch (e) {}
+      }
+    }
+
     function syncAudioUI() {
       if (!vid) return;
-      var muted = vid.muted || vid.paused;
+      var hasSrc = !!vid.getAttribute('src');
+      var muted = vid.muted || vid.paused || !hasSrc;
       if (muteBtn) muteBtn.textContent = vid.muted ? '🔇' : '🔊';
-      if (soundPill) soundPill.classList.toggle('is-hidden', !muted);
+      if (soundPill) {
+        soundPill.textContent = hasSrc ? '🔊 Włącz dźwięk (0:21)' : '▶ Obejrzyj zaproszenie (0:21)';
+        soundPill.classList.toggle('is-hidden', !muted);
+      }
     }
 
     function enableSound(restartIfShort, trigger) {
       if (!vid) return;
+      ensureVideoSrc();
       if (restartIfShort && vid.currentTime > 1.5 && vid.currentTime < 6) {
         try { vid.currentTime = 0; } catch (e) {}
       }
@@ -188,6 +215,7 @@
       trackBanner('home_video_banner_close', { trigger: trigger || 'button', watched_sec: watchedSec });
       if (vid) { try { vid.pause(); } catch (e) {} }
       wrap.classList.remove('is-open');
+      document.body.classList.remove('cc-hvb-open');
       setTimeout(function () { if (wrap.parentNode) wrap.parentNode.removeChild(wrap); }, 420);
     }
 
@@ -261,11 +289,22 @@
     requestAnimationFrame(function () {
       requestAnimationFrame(function () {
         wrap.classList.add('is-open');
+        document.body.classList.add('cc-hvb-open');
         if (!vid) {
           markShown(false);
           return;
         }
 
+        // Performance First (Wave 1c): na domyślnym widoku pokazuj lekki poster WebP + click-to-play
+        // (oszczędność 3.33 MB MP4 i dekodowania H.264 na Chromebookach / wolnych łączach).
+        if (!forceShow || isConstrainedDevice()) {
+          vid.muted = true;
+          markShown(false);
+          syncAudioUI();
+          return;
+        }
+
+        ensureVideoSrc();
         if (isRadioPlaying()) {
           vid.muted = true;
           markShown(false);
@@ -293,10 +332,53 @@
     });
   }
 
-  var delayMs = forceShow ? 500 : 4500;
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', function () { setTimeout(mountBanner, delayMs); });
+  function isOtherBannerOpen() {
+    try {
+      var gift = document.getElementById('ccGiftOrg');
+      if (gift && gift.classList.contains('cc-on')) return true;
+      var modals = document.querySelectorAll('dialog[open], [aria-modal="true"]');
+      for (var i = 0; i < modals.length; i++) {
+        var cs = getComputedStyle(modals[i]);
+        if (cs.display !== 'none' && cs.visibility !== 'hidden' && Number(cs.opacity) > 0.05) return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+
+  function safeMount() {
+    if (!forceShow && isOtherBannerOpen()) return;
+    mountBanner();
+  }
+
+  if (forceShow) {
+    if (document.readyState === 'complete') setTimeout(safeMount, 500);
+    else window.addEventListener('load', function () { setTimeout(safeMount, 500); }, { once: true });
   } else {
-    setTimeout(mountBanner, delayMs);
+    var isMobileViewport = window.matchMedia && window.matchMedia('(max-width: 640px)').matches;
+    if (isMobileViewport) {
+      // Mobile Performance First: nie zasłaniaj ekranu startowego i nie przejmuj LCP —
+      // pokaż baner dopiero po pierwszym przewinięciu (>120 px) lub dotknięciu.
+      var triggered = false;
+      function triggerMobileMount() {
+        if (triggered) return;
+        triggered = true;
+        window.removeEventListener('scroll', onMobileScroll);
+        window.removeEventListener('pointerdown', triggerMobileMount);
+        safeMount();
+      }
+      function onMobileScroll() {
+        if ((window.scrollY || window.pageYOffset || 0) > 120) triggerMobileMount();
+      }
+      function armMobileTriggers() {
+        window.addEventListener('scroll', onMobileScroll, { passive: true });
+        window.addEventListener('pointerdown', triggerMobileMount, { passive: true, once: true });
+      }
+      if (document.readyState === 'complete') armMobileTriggers();
+      else window.addEventListener('load', armMobileTriggers, { once: true });
+    } else {
+      function scheduleDesktopMount() { setTimeout(safeMount, 4000); }
+      if (document.readyState === 'complete') scheduleDesktopMount();
+      else window.addEventListener('load', scheduleDesktopMount, { once: true });
+    }
   }
 })();

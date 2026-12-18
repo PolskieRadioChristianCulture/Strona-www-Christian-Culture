@@ -96,14 +96,10 @@ document.addEventListener("DOMContentLoaded", () => {
                         <span>POSŁUCHAJ HYMNU</span>
                     </div>
                     <div class="dzj-youtube-container">
-                        <iframe 
-                            src="https://www.youtube.com/embed/wKfdQrKwYtw?si=IrRVVy4LlgUqtnTq" 
-                            title="Dobrze, że jesteś - Hymn" 
-                            frameborder="0" 
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                            referrerpolicy="strict-origin-when-cross-origin" 
-                            allowfullscreen
-                        ></iframe>
+                        <button type="button" class="dzj-yt-facade" data-yt-src="https://www.youtube.com/embed/wKfdQrKwYtw?autoplay=1&rel=0" aria-label="Odtwórz hymn Dobrze, że jesteś" style="position:relative;width:100%;height:100%;padding:0;border:0;background:#0a0d14;cursor:pointer;display:block;overflow:hidden;border-radius:12px;" onclick="var f=document.createElement('iframe');f.src=this.getAttribute('data-yt-src');f.title='Dobrze, że jesteś - Hymn';f.style.cssText='width:100%;height:100%;border:0;';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';f.referrerPolicy='strict-origin-when-cross-origin';f.allowFullscreen=true;this.replaceWith(f);">
+                            <img src="https://i.ytimg.com/vi/wKfdQrKwYtw/hqdefault.jpg" alt="Dobrze, że jesteś - Hymn" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;display:block;">
+                            <span aria-hidden="true" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:44px;border-radius:12px;background:#FF7A00;color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;box-shadow:0 8px 24px rgba(0,0,0,.55);">▶</span>
+                        </button>
                     </div>
                 </div>
 
@@ -149,10 +145,27 @@ document.addEventListener("DOMContentLoaded", () => {
             console.warn("LUMINA/DZJ: Błąd Firestore (przełączam na rozwazania_baza.json):", e.message);
         }
 
-        // 2. Fallback do rozwazania_baza.json (gdy Firestore jest niedostępny lub limit wyczerpany)
+        // 2. Lekki endpoint /api/dzj/today (współdzielony w oknie) z fallbackiem do rozwazania_baza.json
         if (!docData) {
             try {
-                const res = await fetch('/rozwazania_baza.json?v=' + Date.now());
+                if (typeof window !== 'undefined' && window.__ccDzjTodayPromise && (!window.__ccDzjTodayDate || window.__ccDzjTodayDate === todayStr)) {
+                    docData = await window.__ccDzjTodayPromise;
+                } else {
+                    const p = fetch('/api/dzj/today?date=' + encodeURIComponent(todayStr))
+                        .then(r => (r && r.ok) ? r.json() : null)
+                        .then(d => (d && d.ok && d.reflection) ? d.reflection : null)
+                        .catch(() => null);
+                    if (typeof window !== 'undefined') {
+                        window.__ccDzjTodayDate = todayStr;
+                        window.__ccDzjTodayPromise = p;
+                    }
+                    docData = await p;
+                }
+            } catch (_) {}
+        }
+        if (!docData) {
+            try {
+                const res = await fetch('/rozwazania_baza.json');
                 if (res.ok) {
                     const list = await res.json();
                     if (Array.isArray(list) && list.length > 0) {

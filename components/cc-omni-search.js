@@ -11821,12 +11821,8 @@ ${isStandalonePage ? '' : `
       });
     }
 
-    // G. Wstępne załadowanie katalogu przy bezczynności przeglądarki
-    if ('requestIdleCallback' in window) {
-      window.requestIdleCallback(() => loadCatalog(), { timeout: 3000 });
-    } else {
-      setTimeout(() => loadCatalog(), 1500);
-    }
+    // G. Performance First (Wave 1): katalog (822 KB) ładujemy wyłącznie po otwarciu
+    // wyszukiwarki (klik / Ctrl+K / fokus), bez obciążania startu strony i Chromebooków.
   }
 
   // 10. Eksport do przestrzeni globalnej

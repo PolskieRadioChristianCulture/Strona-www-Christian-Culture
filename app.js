@@ -21,7 +21,7 @@ let STATIONS = {
         name: "RADIO PL",
         streamUrl: "https://stream.zeno.fm/vz96pvl3pnktv",
         accentColors: ["#FF2D55", "#00F0FF"], // Coral-Red to Cyan
-        logo: "./Aplikacja Christian Culture.png",
+        logo: "/images/home/aplikacja-cc-logo-opt.webp",
         tracks: [
             "Volan - Cyber Toksyczna Warszawska Noc",
             "Polonez 2077 - Elektryczna Mgła",
@@ -885,10 +885,14 @@ function initializeApp() {
     // Check and keep fallback loop alive
     setInterval(updateLocalTrackTitleFallback, 15000);
     
-    // Resize Visualizer Canvas
+    // Resize Visualizer Canvas (idle: 1 static frame, active playback: throttled ~30 FPS loop)
     if (visualizerCanvas) {
         resizeCanvas();
-        window.addEventListener("resize", resizeCanvas);
+        window.addEventListener("resize", () => {
+            resizeCanvas();
+            if (!isPlaying || document.hidden) drawVisualizerFrame(true);
+        });
+        document.addEventListener("visibilitychange", syncVisualizerState);
         startVisualizer();
     }
 }
@@ -1276,13 +1280,8 @@ function initYtBridge() {
         }
     }
 }
-if (typeof document !== 'undefined') {
-    if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', initYtBridge);
-    } else {
-        initYtBridge();
-    }
-}
+// Performance First (Wave 1): YouTube iframe_api ładujemy wyłącznie leniwie po kliknięciu
+// stacji playlistowej YT (np. Radio CC Women), a nie na starcie każdej wizyty.
 
 function playRadio() {
     isPlaying = true;
@@ -1604,6 +1603,7 @@ function updatePlayerUI(playing) {
             hBtn.style.boxShadow = 'none';
         }
     }
+    syncVisualizerState();
 }
 
 // Dynamic volume icon changer
@@ -1769,80 +1769,120 @@ function updateLocalTrackTitleFallback() {
 }
 
 // 8. HIGH-PERFORMANCE DYNAMIC CANVAS VISUALIZER
+const VISUALIZER_BAR_COUNT = 42;
+let visualizerBars = null;
+let visualizerGrad = null;
+let visualizerGradKey = "";
+let visualizerLastFrameMs = 0;
+
+function ensureVisualizerBars() {
+    if (visualizerBars) return visualizerBars;
+    visualizerBars = [];
+    for (let i = 0; i < VISUALIZER_BAR_COUNT; i++) {
+        visualizerBars.push({
+            x: 0,
+            targetHeight: 4,
+            currentHeight: 4,
+            speed: 0.1 + Math.random() * 0.15
+        });
+    }
+    return visualizerBars;
+}
+
+function getVisualizerGradient(height) {
+    const c0 = (activeStation && activeStation.accentColors && activeStation.accentColors[0]) || '#C4A35A';
+    const c1 = (activeStation && activeStation.accentColors && activeStation.accentColors[1]) || c0;
+    const key = `${activeStation ? activeStation.id : 'default'}|${c0}|${c1}|${height}`;
+    if (!visualizerGrad || visualizerGradKey !== key) {
+        const grad = canvasCtx.createLinearGradient(0, height, 0, 0);
+        grad.addColorStop(0, c0);
+        grad.addColorStop(1, c1);
+        visualizerGrad = grad;
+        visualizerGradKey = key;
+    }
+    return visualizerGrad;
+}
+
 function resizeCanvas() {
     if (!visualizerCanvas || !visualizerCanvas.parentElement) return;
     const parent = visualizerCanvas.parentElement;
     visualizerCanvas.width = parent.clientWidth;
     visualizerCanvas.height = 45;
+    visualizerGradKey = "";
+}
+
+function drawVisualizerFrame(forceStatic) {
+    if (!visualizerCanvas || !canvasCtx) return;
+    const width = visualizerCanvas.width;
+    const height = visualizerCanvas.height;
+    if (!width || !height) return;
+
+    const bars = ensureVisualizerBars();
+    canvasCtx.fillStyle = 'rgba(0, 0, 0, 0.4)';
+    canvasCtx.fillRect(0, 0, width, height);
+
+    const padding = 4;
+    const totalPadding = padding * (VISUALIZER_BAR_COUNT - 1);
+    const barWidth = (width - totalPadding) / VISUALIZER_BAR_COUNT;
+
+    if (!forceStatic && isPlaying) {
+        waveOffset += 0.08;
+    }
+
+    canvasCtx.fillStyle = getVisualizerGradient(height);
+
+    for (let i = 0; i < VISUALIZER_BAR_COUNT; i++) {
+        const bar = bars[i];
+        if (!forceStatic && isPlaying) {
+            const sineVal1 = Math.sin(i * 0.3 + waveOffset);
+            const sineVal2 = Math.cos(i * 0.7 - waveOffset * 1.5);
+            const randomNoise = Math.sin(Date.now() * bar.speed * 0.03) * 0.4;
+            bar.targetHeight = 6 + Math.abs(sineVal1 * 0.5 + sineVal2 * 0.35 + randomNoise * 0.15) * (height - 12);
+            bar.currentHeight += (bar.targetHeight - bar.currentHeight) * 0.2;
+        } else {
+            bar.targetHeight = 2.5 + Math.abs(Math.sin(i * 0.18)) * 2.5;
+            bar.currentHeight = bar.targetHeight;
+        }
+        const barX = i * (barWidth + padding);
+        const barY = height - bar.currentHeight - 2;
+        drawRoundedRect(canvasCtx, barX, barY, barWidth, bar.currentHeight, 2);
+    }
+}
+
+function visualizerLoop(now) {
+    if (!isPlaying || document.hidden) {
+        animFrameId = null;
+        drawVisualizerFrame(true);
+        return;
+    }
+    animFrameId = requestAnimationFrame(visualizerLoop);
+    if (now - visualizerLastFrameMs < 33) return;
+    visualizerLastFrameMs = now;
+    drawVisualizerFrame(false);
+}
+
+function syncVisualizerState() {
+    if (document.body) {
+        document.body.classList.toggle('cc-audio-playing', !!isPlaying);
+    }
+    if (!visualizerCanvas || !canvasCtx) return;
+    if (isPlaying && !document.hidden) {
+        if (animFrameId === null) {
+            visualizerLastFrameMs = 0;
+            animFrameId = requestAnimationFrame(visualizerLoop);
+        }
+    } else {
+        if (animFrameId !== null) {
+            cancelAnimationFrame(animFrameId);
+            animFrameId = null;
+        }
+        drawVisualizerFrame(true);
+    }
 }
 
 function startVisualizer() {
-    if (!visualizerCanvas || !canvasCtx) return;
-    // Generate some random heights for our visualizer bars
-    const barCount = 42;
-    const bars = [];
-    for (let i = 0; i < barCount; i++) {
-        bars.push({
-            x: 0,
-            targetHeight: 5,
-            currentHeight: 5,
-            speed: 0.1 + Math.random() * 0.15
-        });
-    }
-
-    function draw() {
-        animFrameId = requestAnimationFrame(draw);
-        
-        const width = visualizerCanvas.width;
-        const height = visualizerCanvas.height;
-        
-        // Clear canvas with subtle transparency
-        canvasCtx.fillStyle = 'rgba(0, 0, 0, 0.4)';
-        canvasCtx.fillRect(0, 0, width, height);
-        
-        const padding = 4;
-        const totalPadding = padding * (barCount - 1);
-        const barWidth = (width - totalPadding) / barCount;
-        
-        waveOffset += isPlaying ? 0.08 : 0.01;
-        
-        // Draw each vertical bar
-        for (let i = 0; i < barCount; i++) {
-            const bar = bars[i];
-            
-            // Calculate height using layered sine waves when playing
-            if (isPlaying) {
-                // Multi-frequency wave formula
-                const sineVal1 = Math.sin(i * 0.3 + waveOffset);
-                const sineVal2 = Math.cos(i * 0.7 - waveOffset * 1.5);
-                const randomNoise = Math.sin(Date.now() * bar.speed * 0.03) * 0.4;
-                
-                // Target height fluctuates between 4px and 35px
-                bar.targetHeight = 6 + Math.abs(sineVal1 * 0.5 + sineVal2 * 0.35 + randomNoise * 0.15) * (height - 12);
-            } else {
-                // If paused, drop bars down to a quiet idle state
-                bar.targetHeight = 2 + Math.sin(i * 0.1 + waveOffset) * 1.5;
-            }
-            
-            // Smoothly interpolate towards the target height
-            bar.currentHeight += (bar.targetHeight - bar.currentHeight) * 0.2;
-            
-            const barX = i * (barWidth + padding);
-            const barY = height - bar.currentHeight - 2;
-            
-            // Create a gorgeous gradient for each bar using the active station's colors
-            const gradient = canvasCtx.createLinearGradient(0, height, 0, 0);
-            gradient.addColorStop(0, activeStation.accentColors[0]);
-            gradient.addColorStop(1, activeStation.accentColors[1] || activeStation.accentColors[0]);
-            
-            canvasCtx.fillStyle = gradient;
-            
-            // Draw a rounded rectangle bar
-            drawRoundedRect(canvasCtx, barX, barY, barWidth, bar.currentHeight, 2);
-        }
-    }
-    
-    draw();
+    ensureVisualizerBars();
+    syncVisualizerState();
 }
 
 // Helper to draw rounded visualizer bars
