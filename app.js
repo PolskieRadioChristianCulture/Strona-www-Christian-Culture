@@ -874,6 +874,12 @@ const modalCloseBtn = document.getElementById("modalCloseBtn");
 const visualizerCanvas = document.getElementById("visualizerCanvas");
 const canvasCtx = visualizerCanvas ? visualizerCanvas.getContext("2d") : null;
 
+const VISUALIZER_BAR_COUNT = 42;
+let visualizerBars = null;
+let visualizerGrad = null;
+let visualizerGradKey = "";
+let visualizerLastFrameMs = 0;
+
 // 3. INITIALIZATION
 function initializeApp() {
     // Dynamically render station dropdown menu items
@@ -1769,11 +1775,7 @@ function updateLocalTrackTitleFallback() {
 }
 
 // 8. HIGH-PERFORMANCE DYNAMIC CANVAS VISUALIZER
-const VISUALIZER_BAR_COUNT = 42;
-let visualizerBars = null;
-let visualizerGrad = null;
-let visualizerGradKey = "";
-let visualizerLastFrameMs = 0;
+// (state vars hoisted above initializeApp to prevent TDZ ReferenceError in ES module init)
 
 function ensureVisualizerBars() {
     if (visualizerBars) return visualizerBars;

@@ -105,3 +105,21 @@ test('LUMINA discovery cards provide native keyboard links to real destinations 
     assert.match(html, /\.why-item:focus-visible/);
   } finally { await win.happyDOM.close(); }
 });
+
+test('app.js declares visualizer state before initializeApp() and homepage/DZJ CTAs preserve 44px touch targets', async () => {
+  const [appJs, dzjJs, homeHtml] = await Promise.all([
+    readFile('app.js', 'utf8'),
+    readFile('dobrzezejestes.js', 'utf8'),
+    readFile('index.html', 'utf8')
+  ]);
+  const initCallIdx = appJs.indexOf('document.addEventListener("DOMContentLoaded", initializeApp)');
+  assert.ok(initCallIdx > 0, 'app.js boot block exists');
+  for (const decl of ['const VISUALIZER_BAR_COUNT', 'let visualizerBars', 'let visualizerGrad', 'let visualizerGradKey', 'let visualizerLastFrameMs']) {
+    const declIdx = appJs.indexOf(decl);
+    assert.ok(declIdx > 0 && declIdx < initCallIdx, `${decl} must be declared before initializeApp() boot to prevent TDZ ReferenceError`);
+  }
+  assert.match(dzjJs, /window\.shareDzjContent\(\)[\s\S]{0,120}min-height:\s*44px/);
+  assert.match(homeHtml, /id="btnTvVersion"[\s\S]{0,200}min-height:\s*44px/);
+  assert.match(homeHtml, /id="btnCopyDecalogue"[\s\S]{0,120}min-height:\s*44px/);
+  assert.match(homeHtml, /id="btnShareDecalogue"[\s\S]{0,120}min-height:\s*44px/);
+});
