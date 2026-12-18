@@ -12169,6 +12169,14 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
 function renderPublicChatMessages(messages) {
             const box = document.getElementById('publicChatMessagesBox');
             if (!box) return;
+            // Performance First (Wave 3): nie buduj ~4 000 węzłów DOM w ukrytym oknie czatu na starcie
+            const modalEl = document.getElementById('directMessagesModal');
+            const isModalOpen = !modalEl || modalEl.classList.contains('open') || (modalEl.style.display && modalEl.style.display !== 'none');
+            if (!isModalOpen) {
+                window.__ccDeferredPublicChatMessages = messages;
+                return;
+            }
+            window.__ccDeferredPublicChatMessages = null;
             const wasNearBottom = (box.scrollHeight - box.scrollTop - box.clientHeight) < 160 || box.scrollHeight <= box.clientHeight || !window._publicChatInitialScrollDone;
 
             const myUser = window.LuminaDB?.getCurrentUser();
@@ -13416,6 +13424,12 @@ window.addEventListener('lumina-auth-state', () => {
             const m = document.getElementById('directMessagesModal');
             if (m) {
                 m.classList.add('open');
+                if (Array.isArray(window.__ccDeferredPublicChatMessages)) {
+                    const deferred = window.__ccDeferredPublicChatMessages;
+                    window.__ccDeferredPublicChatMessages = null;
+                    if (typeof window.renderPublicChatMessages === 'function') window.renderPublicChatMessages(deferred);
+                    else renderPublicChatMessages(deferred);
+                }
                 checkAndShowCommanderTab();
                 let targetTab = preferredTab || 'public';
                 switchMessengerMainTab(targetTab);

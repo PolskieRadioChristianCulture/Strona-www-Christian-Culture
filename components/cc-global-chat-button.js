@@ -5947,6 +5947,10 @@
         const isOpenNow = overlay.classList.contains('is-open');
         syncChatOverlayTopLayer(overlay, isOpenNow, false);
         document.documentElement.classList.toggle('cc-chat-scroll-lock', isOpenNow);
+        if (isOpenNow && ccDeferredChatRender) {
+          ccDeferredChatRender = false;
+          try { renderChatMessages(); } catch (_) {}
+        }
         if (isOpenNow && typeof window.ccLumiMaybeShowOnboarding === 'function') setTimeout(window.ccLumiMaybeShowOnboarding, 700);
         if (typeof window.ccResetUnreadAnchors === 'function') window.ccResetUnreadAnchors(isOpenNow);
         if (isOpenNow && typeof window.ccEnsureLuminaDb === 'function') {
@@ -8206,9 +8210,17 @@
     attach();
   })();
 
+  let ccDeferredChatRender = false;
   function renderChatMessages() {
     const list = document.getElementById('ccChatMessagesList');
     if (!list) return;
+    // Performance First (Wave 3): nie buduj ~4 000 węzłów DOM w zamkniętej szufladzie czatu
+    const overlayEl = document.getElementById('ccGlobalChatOverlay');
+    if (overlayEl && !overlayEl.classList.contains('is-open')) {
+      ccDeferredChatRender = true;
+      return;
+    }
+    ccDeferredChatRender = false;
 
     let msgs = getChatMessagesForPartner(currentChatPartner);
     const user = getUserState();

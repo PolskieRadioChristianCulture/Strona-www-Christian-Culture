@@ -27,7 +27,7 @@ test('/mojabiblia lazy-loads 9.66 MB strong_lexicon.json and reserves chapter he
   const html = read('mojabiblia.html');
   assert.match(html, /id="mbContentArea"[^>]*min-height:\s*75vh/, '#mbContentArea must reserve min-height: 75vh');
   assert.match(html, /id="mbChapterSubtitle"[^>]*min-height:/, '#mbChapterSubtitle must reserve min-height');
-  assert.match(html, /mojabiblia-engine\.js\?v=2\.5\.0_20261218_perf2/, 'mojabiblia-engine.js cache-buster must be bumped');
+  assert.match(html, /mojabiblia-engine\.js\?v=2\.5\.0_20261218_perf[2-9]/, 'mojabiblia-engine.js cache-buster must be bumped');
 });
 
 test('/akademia and akademia/index.html mirror use optimized WebP, hero preload, and no heavy blur', () => {

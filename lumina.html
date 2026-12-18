@@ -370,7 +370,63 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Manrope:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+    <style id="cc-perf-wave3-lumina">
+        /* Performance First (Wave 3): eliminacja 415 kosztownych warstw backdrop-filter i pętli dekoracyjnych na idle */
+        html body .card-new-badge,
+        html body .card-heart,
+        html body .card-badge-chat,
+        html body .card-badge-envelope,
+        html body .lumina-bubble-theirs,
+        html body .qna-item,
+        html body .filter-chip,
+        html body .modal-overlay,
+        html body .cc-nav-modal,
+        html body .why-item,
+        html body .scripture-card,
+        html body .lumina-smart-bar-container,
+        html body .cc-asst-welcome-bubble,
+        html body .lumina-nav,
+        html body .omni-dropdown,
+        html body .notif-dropdown,
+        html body .top-nav-drawer,
+        html[data-lumina-theme="light"] body .card-new-badge,
+        html[data-lumina-theme="light"] body .card-heart,
+        html[data-lumina-theme="light"] body .card-badge-chat,
+        html[data-lumina-theme="light"] body .card-badge-envelope,
+        html[data-lumina-theme="light"] body .lumina-bubble-theirs,
+        html[data-lumina-theme="light"] body .qna-item,
+        html[data-lumina-theme="light"] body .filter-chip,
+        html[data-lumina-theme="light"] body .modal-overlay,
+        html[data-lumina-theme="light"] body .cc-nav-modal,
+        html[data-lumina-theme="light"] body .why-item,
+        html[data-lumina-theme="light"] body .scripture-card,
+        html[data-lumina-theme="light"] body .lumina-smart-bar-container,
+        html[data-lumina-theme="light"] body .cc-asst-welcome-bubble,
+        html[data-lumina-theme="light"] body .lumina-nav,
+        html[data-lumina-theme="light"] body .omni-dropdown,
+        html[data-lumina-theme="light"] body .notif-dropdown,
+        html[data-lumina-theme="light"] body .top-nav-drawer {
+            backdrop-filter: none !important;
+            -webkit-backdrop-filter: none !important;
+        }
+        html body .scripture-card::before,
+        html body .scripture-card:nth-child(1),
+        html body .scripture-card:nth-child(2) {
+            animation: none !important;
+        }
+        html body #luminaFloatingRadioBar:not(.visible) .mini-radio-waves span {
+            animation-play-state: paused !important;
+            will-change: auto !important;
+        }
+        #odkrywaj,
+        #qna-section,
+        footer {
+            content-visibility: auto;
+            contain-intrinsic-size: auto 600px;
+        }
+    </style>
     <link rel="stylesheet" href="/css/christian-culture-design-system.css?v=20260919_lounge_v4_perfect">
     <!-- Lumina Auto-Repair & Error Guardian Engine -->
     <script src="lumina-auto-repair.js?v=20260919_jola_fix"></script>
@@ -11598,6 +11654,14 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
         function renderPublicChatMessages(messages) {
             const box = document.getElementById('publicChatMessagesBox');
             if (!box) return;
+            // Performance First (Wave 3): nie buduj ~4 000 węzłów DOM w ukrytym oknie czatu na starcie
+            const modalEl = document.getElementById('directMessagesModal');
+            const isModalOpen = !modalEl || modalEl.classList.contains('open') || (modalEl.style.display && modalEl.style.display !== 'none');
+            if (!isModalOpen) {
+                window.__ccDeferredPublicChatMessages = messages;
+                return;
+            }
+            window.__ccDeferredPublicChatMessages = null;
             const wasNearBottom = (box.scrollHeight - box.scrollTop - box.clientHeight) < 160 || box.scrollHeight <= box.clientHeight || !window._publicChatInitialScrollDone;
 
             const myUser = window.LuminaDB?.getCurrentUser();
@@ -12995,6 +13059,12 @@ window.addEventListener('lumina-auth-state', () => {
                 m.setAttribute('aria-hidden', 'false');
                 m.style.display = 'flex';
                 m.classList.add('open');
+                if (Array.isArray(window.__ccDeferredPublicChatMessages)) {
+                    const deferred = window.__ccDeferredPublicChatMessages;
+                    window.__ccDeferredPublicChatMessages = null;
+                    if (typeof window.renderPublicChatMessages === 'function') window.renderPublicChatMessages(deferred);
+                    else renderPublicChatMessages(deferred);
+                }
                 checkAndShowCommanderTab();
                 const initialTab = preferredTab || 'public';
                 switchMessengerMainTab(initialTab);

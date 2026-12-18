@@ -307,14 +307,20 @@
 
     async loadMetadataAndLexicon() {
       try {
-        const [booksRes, glossRes] = await Promise.all([
-          fetch('/data/bible/bible_books_metadata.json'),
-          fetch('/data/bible/glosy-pl.json?v=20261013_1').catch(() => null)
-        ]);
-        if (glossRes && glossRes.ok) {
-          try { this.glossPl = await glossRes.json(); } catch (e) { this.glossPl = {}; }
-        }
+        // Performance First (Wave 3): nie blokuj startu 1. rozdziału na dużym glosy-pl.json —
+        // pobierz go w tle, a czekaj wyłącznie na lekki spis 66 ksiąg.
+        this._glossPromise = fetch('/data/bible/glosy-pl.json?v=20261013_1')
+          .then(res => (res.ok ? res.json() : {}))
+          .then(data => {
+            this.glossPl = data || {};
+            return this.glossPl;
+          })
+          .catch(() => {
+            this.glossPl = {};
+            return this.glossPl;
+          });
 
+        const booksRes = await fetch('/data/bible/bible_books_metadata.json');
         if (booksRes.ok) {
           this.books = await booksRes.json();
           this.renderBookSelector();

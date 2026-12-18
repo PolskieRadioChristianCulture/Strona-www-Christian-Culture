@@ -1019,7 +1019,7 @@ class LuminaCoursesEngine {
             <div class="cin-stage-meta">(${rangeText})</div>
           </div>
           <div class="cin-stage-image-wrap">
-            <img src="/images/academy/stage${stageOrder}_art.jpg?v=20260927_hd1" alt="${stage.title_pl}" onerror="this.src='/images/stages/stage${stageOrder}.jpg?v=20260927_hd1'" />
+            <img loading="lazy" decoding="async" src="/images/academy/stage${stageOrder}_art-opt.webp" alt="${stage.title_pl}" onerror="this.src='/images/stages/stage${stageOrder}.jpg?v=20260927_hd1'" />
           </div>
           <div class="cin-stage-footer">
             ${footerHtml}
@@ -1091,7 +1091,7 @@ class LuminaCoursesEngine {
         </div>
 
         <div class="cin-feature-artwork-visual">
-          <img src="${lesson.image || `/images/lessons/${lesson.id}.svg`}" alt="${lesson.title.pl}" onerror="this.src='/images/academy/spotlight_bible_rays.jpg'" />
+          <img loading="lazy" decoding="async" src="${lesson.image || `/images/lessons/${lesson.id}.svg`}" alt="${lesson.title.pl}" onerror="this.src='/images/academy/spotlight_bible_rays-opt.webp'" />
         </div>
       </div>
 
@@ -1103,7 +1103,7 @@ class LuminaCoursesEngine {
             <p class="cin-pillar-desc">Poznaj prawdę poprzez głębokie studium Słowa.</p>
           </div>
           <div class="cin-pillar-thumb">
-            <img src="/images/academy/card_odkryj_exact.jpg?v=20260927_hd1" alt="Moduł Odkryj" />
+            <img loading="lazy" decoding="async" src="/images/academy/card_odkryj_exact-opt.webp" alt="Moduł Odkryj" />
           </div>
         </div>
 
@@ -1113,7 +1113,7 @@ class LuminaCoursesEngine {
             <p class="cin-pillar-desc">Sprawdź zrozumienie i utrwal wiedzę.</p>
           </div>
           <div class="cin-pillar-thumb">
-            <img src="/images/academy/card_quiz_exact.jpg?v=20260927_hd1" alt="Quiz" />
+            <img loading="lazy" decoding="async" src="/images/academy/card_quiz_exact-opt.webp" alt="Quiz" />
           </div>
         </div>
 
@@ -1123,7 +1123,7 @@ class LuminaCoursesEngine {
             <p class="cin-pillar-desc">Notuj myśli, modlitwy i to co Bóg do Ciebie mówi.</p>
           </div>
           <div class="cin-pillar-thumb">
-            <img src="/images/academy/card_dziennik_exact.jpg?v=20260927_hd1" alt="Dziennik" />
+            <img loading="lazy" decoding="async" src="/images/academy/card_dziennik_exact-opt.webp" alt="Dziennik" />
           </div>
         </div>
       </div>
