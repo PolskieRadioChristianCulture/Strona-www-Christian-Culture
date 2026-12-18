@@ -2,11 +2,11 @@
 import { applyChannelNumbering } from './cc-channel-numbering.mjs';
 import { styleBrandToHtml } from './cc-brand-to-style.mjs';
 export const BACK_TO_TOP_SCRIPT = '/js/cc-back-to-top.js?v=20261119_btt7';
-export const OMNI_SEARCH_SCRIPT = '/components/cc-omni-search.js?v=20261213_to1';
+export const OMNI_SEARCH_SCRIPT = '/components/cc-omni-search.js?v=20261218_perf1';
 export const FAVORITES_SCRIPT = '/js/cc-favorites.js?v=20261120_fav4';
 export const NEWSLETTER_SCRIPT = '/js/cc-newsletter.js?v=20261030_nl1';
 export const MOBILE_EDGE_CSS = '/css/cc-mobile-edge.css?v=20261113_edge13';
-export const MOBILE_EDGE_SCRIPT = '/js/cc-mobile-edge.js?v=20261213_to1';
+export const MOBILE_EDGE_SCRIPT = '/js/cc-mobile-edge.js?v=20261218_perf1';
 export const EDGE_PLUS_SCRIPT = '/js/cc-edge-plus.js?v=20261110_edgep2';
 export const INFOLINIA_NADZIEJA_SCRIPT = '/components/cc-infolinia-nadzieja-modal.js?v=20261125_in3';
 export const FUNDACJA_RIBBON_SCRIPT = '/components/cc-fundacja-ribbon.js?v=20261213_to1';
@@ -49,18 +49,18 @@ export function applyPageStandard(file, html) {
   html = applyChannelNumbering(file, html);
   html = styleBrandToHtml(html).html;
   // Refresh the shared chat loader even when back-to-top is already installed.
-  html = html.replace(/(src=["'])(\/(?:components|js)\/cc-support-footer\.js)(?:\?[^"']*)?(["'])/g, '$1$2?v=20261213_to1$3');
+  html = html.replace(/(src=["'])(\/(?:components|js)\/cc-support-footer\.js)(?:\?[^"']*)?(["'])/g, '$1$2?v=20261213_to1_perf1$3');
   // Skrypt logowania (ładuje stopkę i czat): jeden aktualny adres na wszystkich stronach.
   // Cloudflare trzyma stare adresy ?v= do 7 dni, więc 7 starych wersji = stary czat na części stron (@007 16.11.2026).
   html = html.replace(/(src=["'])((?:\/|(?:\.\.\/)+)?js\/cc-global-auth\.js)(?:\?[^"']*)?(["'])/g, '$1$2?v=20261116_a007_auth$3');
   html = html.replace(/(src=["'])(\/?lumina-bottom-nav\.js)(?:\?[^"']*)?(["'])/g, '$1$2?v=20261122_consent1$3');
-  html = html.replace(/(src=["'])(\/?app\.js)(?:\?[^"']*)?(["'])/g, '$1$2?v=20261119_stations1$3');
-  html = html.replace(/(src=["'])(\/components\/cc-global-chat-button\.js)(?:\?[^"']*)?(["'])/g, '$1$2?v=20261211_wzn_preview$3');
+  html = html.replace(/(src=["'])(\/?app\.js)(?:\?[^"']*)?(["'])/g, '$1$2?v=20261218_perf1$3');
+  html = html.replace(/(src=["'])(\/components\/cc-global-chat-button\.js)(?:\?[^"']*)?(["'])/g, '$1$2?v=20261218_perf1$3');
   html = html.replace(/(src=["'])(\/js\/cc-back-to-top\.js)(?:\?[^"']*)?(["'])/g, '$1$2?v=20261119_btt7$3');
-  html = html.replace(/(src=["'])(\/components\/cc-omni-search\.js)(?:\?[^"']*)?(["'])/g, '$1$2?v=20261213_to1$3');
+  html = html.replace(/(src=["'])(\/components\/cc-omni-search\.js)(?:\?[^"']*)?(["'])/g, '$1$2?v=20261218_perf1$3');
   html = html.replace(/(src=["'])(\/js\/cc-favorites\.js)(?:\?[^"']*)?(["'])/g, '$1$2?v=20261120_fav4$3');
   html = html.replace(/(src=["'])(\/js\/cc-newsletter\.js)(?:\?[^"']*)?(["'])/g, '$1$2?v=20261030_nl1$3');
-  html = html.replace(/(src=["'])(\/js\/cc-mobile-edge\.js)(?:\?[^"']*)?(["'])/g, '$1$2?v=20261213_to1$3');
+  html = html.replace(/(src=["'])(\/js\/cc-mobile-edge\.js)(?:\?[^"']*)?(["'])/g, '$1$2?v=20261218_perf1$3');
   html = html.replace(/(src=["'])(\/components\/ekocc-info\.js)(?:\?[^"']*)?(["'])/g, '$1$2?v=20261119_info2$3');
   html = html.replace(/(src=["'])(\/js\/cc-edge-plus\.js)(?:\?[^"']*)?(["'])/g, '$1$2?v=20261110_edgep2$3');
   html = html.replace(/(src=["'])(\/components\/cc-infolinia-nadzieja-modal\.js)(?:\?[^"']*)?(["'])/g, '$1$2?v=20261125_in3$3');

@@ -39,7 +39,7 @@ function ensureStyles() {
   if (document.querySelector('link[href*="cc-warm-welcome.css"]')) return;
   const link = document.createElement('link');
   link.rel = 'stylesheet';
-  link.href = '/css/cc-warm-welcome.css';
+  link.href = '/css/cc-warm-welcome.css?v=20261218_perf1';
   document.head.appendChild(link);
 }
 
