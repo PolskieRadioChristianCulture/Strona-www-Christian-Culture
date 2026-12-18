@@ -1694,9 +1694,11 @@ function loadSklepCatalog() {
   }
 }
 
+import {playEntries} from './cc-play-search.mjs';
 function loadEcosystemRecentUpdates() {
   const p = path.join(ROOT, 'data', 'ecosystem-map.json');
   const hubs = [
+    ...playEntries(),
     {
       title: 'Biblia Christian Culture (BCC) — Osobisty Przekład z Oryginałów',
       category: 'Biblia i formacja',

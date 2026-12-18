@@ -41,8 +41,9 @@ test('rodzina/index.html zapisuje wgraną grafikę Hero w pamięci przeglądarki
   const { port } = server.address();
   const baseUrl = `http://127.0.0.1:${port}/rodzina/`;
 
-  const browser = await chromium.launch({ headless: true });
+  let browser;
   try {
+    browser = await chromium.launch({ headless: true });
     const context = await browser.newContext();
     const page = await context.newPage();
     await page.route('https://www.gstatic.com/**', (route) =>
@@ -120,7 +121,7 @@ test('rodzina/index.html zapisuje wgraną grafikę Hero w pamięci przeglądarki
 
     await context.close();
   } finally {
-    await browser.close();
     server.close();
+    await browser?.close();
   }
 });
