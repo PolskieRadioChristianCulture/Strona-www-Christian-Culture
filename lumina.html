@@ -420,6 +420,41 @@
             animation-play-state: paused !important;
             will-change: auto !important;
         }
+        html body .lumina-nav {
+            height: 56px;
+            min-height: 56px;
+            box-sizing: border-box;
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+            flex-wrap: nowrap;
+        }
+        html body .lumina-nav-actions {
+            flex-wrap: nowrap;
+            white-space: nowrap;
+            height: 48px;
+            align-items: center;
+        }
+        #ccFundacjaRibbonSlot:not([hidden]) {
+            min-height: 57px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        @media (max-width: 900px) {
+            html body.user-is-guest #ccFundacjaRibbonSlot:not([hidden]) {
+                margin-top: 42px;
+            }
+            html body .lumina-mobile-auth-bar {
+                position: fixed !important;
+                top: 56px !important;
+                left: 0 !important;
+                right: 0 !important;
+                margin: 0 !important;
+                z-index: 10000 !important;
+            }
+            html body.user-is-guest .lumina-nav {
+                margin-bottom: 0 !important;
+            }
+        }
         #odkrywaj,
         #qna-section,
         footer {
@@ -4706,6 +4741,15 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
             </div>
         </div>
     </nav>
+    <div data-cc-fundacja-ribbon-slot id="ccFundacjaRibbonSlot"></div>
+    <script>
+    (function(){try{
+      var s=document.getElementById('ccFundacjaRibbonSlot');if(!s)return;
+      if(/[?&]show_fundacja_ribbon=1/.test(location.search))return;
+      var d=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Warsaw',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+      if(d>'2026-12-31'||sessionStorage.getItem('cc_fundacja_ribbon_closed_v1')==='1'){s.hidden=true;}
+    }catch(e){}})();
+    </script>
 
     <!-- ══════════ HERO SECTION ══════════ -->
     <header class="hero-section" id="heroHeader">

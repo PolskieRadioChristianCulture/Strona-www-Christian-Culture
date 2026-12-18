@@ -114,6 +114,18 @@
       console.log('[MojaBiblia] Inicjalizacja silnika badawczego...');
       this.loadLocalPreferences();
       this.bindDOMElements();
+      // Performance First (Wave 3.5): równoległy prefetch domyślnego JHN_01.json wraz z metadanymi
+      try {
+        const qp = new URLSearchParams(window.location.search);
+        const hasCustom = qp.has('q') || qp.has('ref') || qp.has('book') || qp.has('b') || qp.has('chapter') || qp.has('ch') || qp.has('c');
+        if (!hasCustom) {
+          this._prefetchedChapters = {
+            'JHN_01.json': fetch('/data/bible/JHN_01.json')
+              .then(r => (r.ok ? r.json() : null))
+              .catch(() => null)
+          };
+        }
+      } catch (_) {}
       await this.loadMetadataAndLexicon();
       this.parseUrlParams();
       await this.loadChapter(this.currentBookId, this.currentChapter);
@@ -458,9 +470,16 @@
       let data = null;
 
       try {
-        const res = await fetch(`/data/bible/${fileKey}`);
-        if (res.ok) {
-          data = await res.json();
+        if (this._prefetchedChapters && this._prefetchedChapters[fileKey]) {
+          const prefetched = this._prefetchedChapters[fileKey];
+          delete this._prefetchedChapters[fileKey];
+          data = await prefetched;
+        }
+        if (!data) {
+          const res = await fetch(`/data/bible/${fileKey}`);
+          if (res.ok) {
+            data = await res.json();
+          }
         }
       } catch (e) {
         console.log('[MojaBiblia] Plik rozdziału niedostępny w bundlu, generowanie widoku badawczego...');
