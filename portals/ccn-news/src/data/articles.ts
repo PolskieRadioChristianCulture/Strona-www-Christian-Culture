@@ -129,6 +129,106 @@ export const BREAKING_NEWS: string[] = [
 
 export const INITIAL_ARTICLES: Article[] = [
   {
+    "id": "art-nowy-rok-stary-czlowiek-dlaczego-postanowienia-nie-wystarcza-bez-przemiany-serca",
+    "title": "Nowy rok, stary człowiek? Dlaczego postanowienia nie wystarczą bez przemiany serca",
+    "slug": "nowy-rok-stary-czlowiek-dlaczego-postanowienia-nie-wystarcza-bez-przemiany-serca",
+    "seoTitle": "Nowy rok, stary człowiek? Postanowienia a serce | eM CC",
+    "metaDescription": "Dlaczego same postanowienia noworoczne nie wystarczą? Rzetelne badania psychologiczne, obalenie mitów oraz biblijna egzegeza UBG o przemianie serca.",
+    "excerpt": "Pierwszy dzień stycznia budzi w wielu z nas cichą nadzieję, że wraz ze zmianą kartki w kalendarzu łatwiej będzie zostawić za sobą dawne zmęczenie, zaniedbania i powracające błędy. Rzetelna psychologia pokazuje jednak, że sama data nie zastępuje konkretnego planu, a popularne hasła o „nowym sobie” szybko zderzają się z codziennymi nawykami. Pismo Święte w przekładzie Uwspółcześnionej Biblii Gdańskiej (UBG) idzie jeszcze głębiej: prawdziwa odnowa nie zaczyna się od zaciśniętych zębów, lecz od przemiany serca, którą Bóg daje przez łaskę i wiarę.",
+    "content": [
+      "Pierwszy dzień stycznia budzi w wielu z nas cichą nadzieję, że wraz ze zmianą kartki w kalendarzu łatwiej będzie zostawić za sobą dawne zmęczenie, zaniedbania i powracające błędy. Rzetelna psychologia pokazuje jednak, że sama data nie zastępuje konkretnego planu, a popularne hasła o „nowym sobie” szybko zderzają się z codziennymi nawykami. Pismo Święte w przekładzie Uwspółcześnionej Biblii Gdańskiej (UBG) idzie jeszcze głębiej: prawdziwa odnowa nie zaczyna się od zaciśniętych zębów, lecz od przemiany serca, którą Bóg daje przez łaskę i wiarę.",
+      "1. EFEKT ŚWIEŻEGO STARTU: DLACZEGO 1 STYCZNIA BUDZI NADZIEJĘ — I GDZIE KOŃCZY SIĘ SIŁA DATY?",
+      "Przełom roku nie jest przypadkowym wymysłem rynku kalendarzy. Badania Hengchen Dai, Katherine L. Milkman i Jasona Riisa opublikowane w czasopiśmie „Management Science” („The Fresh Start Effect: Temporal Landmarks Motivate Aspirational Behavior”, 2014, t. 60, nr 10, s. 2563–2582; DOI: 10.1287/mnsc.2014.1901) wyjaśniają tzw. efekt świeżego startu: wyraziste punkty orientacyjne w czasie — początek tygodnia, miesiąca czy właśnie nowego roku — pomagają ludziom oddzielić w myślach przeszłe potknięcia od przyszłych dążeń i wzmacniają motywację do podjęcia zmian. W polskiej praktyce społecznej widać to od lat — przykładowo w badaniu CBOS („Aktualne problemy i wydarzenia” 176, styczeń 2005 r., ogólnopolska próba N = 1 089, w tym podpróba N = 581 osób deklarujących noworoczne plany) ponad połowa badanych wchodziła w styczeń z konkretnymi zamierzeniami dotyczącymi pracy, finansów, zdrowia lub życia rodzinnego.",
+      "Równocześnie wokół noworocznych postanowień narosło wiele powtarzanych bez sprawdzenia haseł — zwłaszcza twierdzenie, jakoby „90 procent postanowień upadało już w połowie stycznia”. Rzetelne badania empiryczne nie potwierdzają takiego fatalizmu. John C. Norcross, Marci S. Mrykalo i Matthew D. Blagys („Auld lang syne: success predictors, change processes, and self-reported outcomes of New Year's resolvers and nonresolvers”, Journal of Clinical Psychology, 2002, t. 58, nr 4, s. 397–405; DOI: 10.1002/jclp.1151) obserwowali przez sześć miesięcy 159 osób podejmujących postanowienia noworoczne oraz 123 osoby odkładające zmianę na później: po pół roku 46 procent podejmujących postanowienia wciąż utrzymywało sukces, wobec zaledwie 4 procent w grupie odkładającej działanie. Jeszcze szerszy eksperyment terenowy przeprowadzili Martin Oscarsson, Per Carlbring, Gerhard Andersson i Alexander Rozental („A large-scale experiment on New Year's resolutions: Approach-oriented goals are more successful than avoidance-oriented goals”, PLOS ONE, 2020, 15(12): e0234097; DOI: 10.1371/journal.pone.0234097) na próbie N = 1 066 uczestników: po roku 55 procent badanych uznało swoje postanowienie za utrzymane.",
+      "Dlaczego więc tak wiele osób mimo szczerych chęci czuje pod koniec stycznia rozczarowanie? Ponieważ sam punkt zwrotny w kalendarzu otwiera jedynie krótkie okno zapału, lecz nie przebudowuje ani mechanizmów nawykowych, ani głębszego źródła naszych wyborów. Aby zachować przejrzystość redakcyjną, oddzielamy w tym artykule dwie płaszczyzny: najpierw przedstawiamy zweryfikowane ustalenia psychologii zmiany zachowania, a następnie przechodzimy do odrębnego komentarza teologicznego opartego na Piśmie Świętym w przekładzie UBG i 28 Zasadach Wiary Kościoła Bożego.",
+      "2. CO MÓWI PSYCHOLOGIA O TRWAŁOŚCI ZMIAN: OD OGÓLNEJ CHĘCI DO KONKRETNEJ STRUKTURY",
+      "Pierwsza ważna obserwacja z dużego eksperymentu Oscarssona i współpracowników (2020, N = 1 066) dotyczy samego sposobu formułowania celu. Uczestnicy, którzy wyznaczali cele dążeniowe — nastawione na wprowadzenie dobrego, konkretnego działania (approach-oriented goals) — osiągali po roku istotnie wyższy odsetek powodzenia (58,9%) niż osoby stawiające sobie cele czysto unikowe, oparte wyłącznie na zakazach (avoidance-oriented goals: 47,1%). Sama walka z listą „czego już nigdy nie zrobię” znacznie częściej wyczerpuje zasoby samokontroli niż budowanie nowego, sensownego rytmu dnia.",
+      "Drugim mitem wymagającym sprostowania jest popularne przekonanie o „21 dniach na wyrobienie nawyku”. W badaniu Phillippy Lally, Cornelii H. M. van Jaarsveld, Henry'ego W. W. Pottsa i Jane Wardle („How are habits formed: Modelling habit formation in the real world”, European Journal of Social Psychology, 2010, t. 40, nr 6, s. 998–1009; DOI: 10.1002/ejsp.674) modelowano codzienną automatyzację prostych zachowań w realnych warunkach życia. Średni czas potrzebny na osiągnięcie stabilnego poziomu automatyzmu wyniósł 66 dni, przy ogromnej rozpiętości indywidualnej od 18 do aż 254 dni. Co ważne, jednorazowe opuszczenie dnia nie przekreślało procesu — decydowała spokojna konsekwencja w kolejnych tygodniach.",
+      "Z kolei metaanaliza Petera M. Gollwitzera i Paschala Sheerana („Implementation intentions and goal achievement: A meta-analysis of effects and processes”, Advances in Experimental Social Psychology, 2006, t. 38, s. 69–119; DOI: 10.1016/S0065-2601(06)38002-1), obejmująca 94 niezależne testy, wykazała średnio-duży pozytywny efekt (d = 0,65) tzw. intencji implementacyjnych, czyli prostego planu typu „Jeśli nastąpi sytuacja Y, to wykonam konkretne działanie X”. Ogólne życzenie poprawy przegrywa w zderzeniu ze zmęczeniem; konkretna decyzja powiązana z porą dnia i okolicznością ułatwia działanie. Niniejszy tekst ma charakter informacyjno-formacyjny i nie zastępuje indywidualnej pomocy lekarskiej ani psychoterapeutycznej w przypadku uzależnień czy głębokiego kryzysu emocjonalnego.",
+      "3. ROZDZIELENIE FAKTÓW OD TEOLOGII: DLACZEGO KALENDARZ NIE TWORZY NOWEGO SERCA (UBG)",
+      "Przechodząc do odrębnego komentarza teologicznego w świetle Pisma Świętego w przekładzie Uwspółcześnionej Biblii Gdańskiej (UBG) oraz 28 Zasad Wiary Kościoła Bożego (Sola Scriptura — Zasada 1; rola Ducha Świętego — Zasada 5; natura człowieka — Zasada 7; zbawienie z łaski przez wiarę — Zasada 10; wzrost w Chrystusie — Zasada 11), trzeba uczciwie powiedzieć: techniki nawykowe porządkują kalendarz, ale nie leczą ludzkiego serca. Biblia nigdy nie twierdzi, że człowiek potrzebuje tylko lepszej listy zadań na styczeń. Przeciwnie — wskazuje na znacznie głębszy problem natury duchowej.",
+      "W Starym Testamencie szczególnie mocno brzmią dwa świadectwa prorockie i jeden psalm pokutny. W VI wieku przed Chrystusem prorok Ezechiel przemawiał w Babilonii do wygnańców z Judy, którzy przez pokolenia łamali przymierze mimo kolejnych prób reformy religijnej. W Księdze Ezechiela 36:26–27 (UBG) Bóg nie wzywa wyczerpanego ludu do kolejnej przysięgi, lecz składa obietnicę stwórczą: „I dam wam nowe serce, i włożę nowego ducha do waszego wnętrza. Wyjmę serce kamienne z waszego ciała, a dam wam serce mięsiste. Włożę mego Ducha do waszego wnętrza i sprawię, że będziecie chodzić według moich ustaw i będziecie przestrzegać moich sądów, i wykonywać je”. Hebrajskie słowa tego wersetu — חָדָשׁ (ḥādāš, Strong H2319 — nowe, świeże), לֵב (lēb, Strong H3820a — serce jako centrum woli, sumienia i myśli) oraz רוּחַ (rûaḥ, Strong H7307 — duch, tchnienie Boże) — ukazują, że wewnętrzna odnowa jest dziełem Boga (por. Jr 31:31, 33 UBG). Podobnie w Psalmie 51:10 (UBG), opatrzonym historycznym nagłówkiem wskazującym na skruchę króla Dawida po upadku z Batszebą i rozmowie z prorokiem Natanem, psalmista nie prosi o drobny retusz charakteru, ale woła: „Stwórz we mnie serce czyste, o Boże, i odnów we mnie ducha prawego”. Użyty tu czasownik בָּרָא (bārā’, Strong H1254) opisuje w Biblii wyłącznie Boski akt stworzenia z niczego — ten sam, którym Bóg powołał świat w Księdze Rodzaju 1:1.",
+      "W Nowym Testamencie apostoł Paweł — pisząc List do Rzymian około 57 roku po Chr. z Koryntu — opisuje z niezwykłą szczerością bezradność samej ludzkiej deklaracji wobec wewnętrznego skażenia: „Gdyż wiem, że we mnie, to jest w moim ciele, nie mieszka dobro, bo chęć jest we mnie, ale wykonać tego, co jest dobre, nie potrafię” (Rz 7:18 UBG), by zaraz wskazać jedyne wyjście: „Dziękuję Bogu przez Jezusa Chrystusa, naszego Pana” oraz „Dlatego teraz żadnego potępienia nie ma dla tych, którzy są w Jezusie Chrystusie, którzy nie postępują według ciała, ale według Ducha” (Rz 7:25; 8:1 UBG). Chwilę wcześniej w Drugim Liście do Koryntian 5:17 (ok. 55–56 r. po Chr.) apostoł streszcza serce Ewangelii słowami: „Tak więc jeśli ktoś jest w Chrystusie, nowym jest stworzeniem; to, co stare, przeminęło, oto wszystko stało się nowe” — używając greckiego określenia καινὴ κτίσις (kainē ktisis, Strong G2537 + G2937: nowe jakościowo stworzenie, przeciwstawione staremu porządkowi).",
+      "Z tej prawdy wypływa wezwanie z Listu do Efezjan 4:22–24 (UBG), napisanego przez Pawła podczas uwięzienia około 60–62 roku po Chr.: „Że – co się tyczy poprzedniego postępowania – powinniście zrzucić z siebie starego człowieka, który ulega zepsuciu przez zwodnicze żądze; i odnowić się w duchu waszego umysłu; i przyoblec się w nowego człowieka, który jest stworzony według Boga w sprawiedliwości i w prawdziwej świętości”. Greckie przeciwieństwo παλαιός (palaios, Strong G3820 — stary, zużyty) i καινός (kainos, Strong G2537 — nowy w swojej jakości) oraz bierny bezokolicznik ἀνανεοῦσθαι (ananeoō, Strong G0365 — dawać się odnawiać) pokazują kierunek biblijnej zmiany: najpierw Bóg rodzi nas na nowo przez obmycie odrodzenia i odnowienie Ducha Świętego (Tt 3:5 UBG; gr. ἀνακαίνωσις anakainōsis, Strong G0342), a dopiero potem człowiek uczy się żyć nowym życiem.",
+      "4. ŁASKA, WIARA I ODPOWIEDZIALNOŚĆ: NOWY ROK BEZ KULTU SAMOWYSTARCZALNOŚCI",
+      "Współczesna kultura motywacyjna bardzo często stawia człowieka w roli własnego zbawiciela: wystarczy odpowiednio silna deklaracja 1 stycznia, by naprawić całe życie. Tymczasem Ewangelia przynosi ulgę ludziom zmęczonym takim ciężarem. W Liście do Efezjan 2:8–10 (UBG) czytamy fundament chrześcijańskiej nadziei: „Łaską bowiem jesteście zbawieni przez wiarę, i to nie jest z was, jest to dar Boga. Nie z uczynków, aby nikt się nie chlubił. Jesteśmy bowiem jego dziełem, stworzeni w Chrystusie Jezusie do dobrych uczynków, które Bóg wcześniej przygotował, abyśmy w nich postępowali”. Słowa χάρις (charis, Strong G5485 — niezasłużona przychylność), πίστις (pistis, Strong G4102 — wiara, ufność) i δῶρον (dōron, Strong G1435 — dar) przypominają jasno: Bóg nie kocha nas za bezbłędną realizację noworocznej tabeli. Zbawienie i nowe serce są darem łaski przyjętym przez wiarę w Jezusa Chrystusa.",
+      "Zarazem Pismo Święte chroni nas przed drugą skrajnością — biernością i zwalaniem własnego lenistwa na brak cudownego nastroju. W Liście do Filipian 2:12–13 (UBG) oba wymiary stoją obok siebie w idealnej harmonii: „z bojaźnią i drżeniem wykonujcie swoje zbawienie. Bóg bowiem sprawia w was i chęć, i wykonanie według jego upodobania”. Łaska nie znosi odpowiedzialności — ona ją uzdalnia. Bóg daje nowe pragnienia i moc Ducha Świętego (πνεῦμα pneuma, Strong G4151), natomiast człowiek odpowiada codzienną wiernością w małych decyzjach, modlitwą, odkładaniem egoizmu i porządkowaniem swoich zobowiązań (Rz 12:1–2; 28 Zasad Wiary: Zasady 11, 19 i 22).",
+      "5. PIĘĆ KONKRETNYCH KROKÓW NA PROGU NOWEGO ROKU: ŁĄCZENIE MODLITWY Z MĄDRYM PLANEM",
+      "Jak więc wejść w 1 stycznia z realizmem, bez udawania wszechmocy i bez zniechęcenia? Poniższe pięć kroków łączy duchowy fundament łaski (UBG) z mechanizmami zmiany potwierdzonymi w badaniach psychologicznych:",
+      "1. Zacznij od modlitwy o nowe serce i uczciwego podsumowania przed Bogiem (Ps 51:10; Ez 36:26 UBG). Zanim wypiszesz cele na kartce, powierz Panu to, z czym sam nie dajesz sobie rady: złość, lęk, zaniedbane relacje czy wewnętrzne wypalenie. Proś Boga o przemianę motywacji, a nie tylko o lepszy wynik.",
+      "2. Zamień listę zakazów na jeden lub dwa cele dążeniowe „ku dobru” (Oscarsson i in., 2020; Ef 4:22–24 UBG). Zamiast samego „przestanę marnować wieczory”, sformułuj jasne „zaczynam”: „codziennie przez 15 minut czytam Pismo Święte z rodziną” albo „trzy razy w tygodniu wychodzę na 30-minutowy spacer”. Cele pozytywne mają wyraźnie wyższą trwałość i budują zdrowe nawyki.",
+      "3. Zapisz konkretny plan typu „Jeśli–To” dla wybranej zmiany (Gollwitzer i Sheeran, 2006). Zamiast ogólnego „będę bardziej cierpliwy” lub „będę więcej się modlić”, określ wyzwalacz: „Jeśli rano zaparzę pierwszą kawę, to przed otwarciem wiadomości przeczytam jeden rozdział Biblii” albo „Jeśli poczuję narastającą irytację w rozmowie, to najpierw wezmę trzy spokojne oddechy i pomodlę się w myśli, zanim odpowiem”.",
+      "4. Zaplanuj cierpliwość na więcej niż kilka tygodni i nie rezygnuj po jednym potknięciu (Lally i in., 2010; Rz 8:1 UBG). Skoro wyrobienie automatyzmu zajmuje średnio 66 dni (a bywa, że dłużej), pojedynczy gorszy dzień w połowie stycznia nie oznacza powrotu do punktu wyjścia. W Chrystusie nie żyjemy pod ciągłym potępieniem — po błędzie wracamy do Boga przez pokutę i podejmujemy rytm na nowo następnego ranka.",
+      "5. Nie buduj przemiany w izolacji — włącz rodzinę lub zaufanego brata czy siostrę we wspólnocie (Flp 2:12–13; Ef 2:10 UBG). Uczciwa rozmowa o jednym konkretnym obszarze, nad którym pracujesz w tym roku, i wzajemna modlitwa dają realne oparcie wtedy, gdy początkowy entuzjazm stycznia naturalnie opada.",
+      "Nowy rok nie czyni nikogo nowym człowiekiem samą zmianą daty, ale nie przekreśla też sensu mądrych postanowień. Rzetelna psychologia (Dai i in., 2014; Norcross i in., 2002; Gollwitzer i Sheeran, 2006; Lally i in., 2010; Oscarsson i in., 2020) potwierdza, że ponad połowa wytrwałych postanowień ma szansę przetrwać rok, gdy cele są sformułowane dążeniowo, rozpisane na konkretne sytuacje „Jeśli–To” i cierpliwie utrwalane przez wiele tygodni. Jednak najgłębszą zmianę — odnowienie serca, motywacji i sumienia — Biblia w przekładzie UBG przypisuje wyłącznie Bożej łasce w Jezusie Chrystusie oraz działaniu Ducha Świętego (Ez 36:26–27; Ps 51:10; 2 Kor 5:17; Ef 2:8–10; Ef 4:22–24; Flp 2:12–13). Gdy ludzka odpowiedzialność wyrasta z Bożego daru, nowy rok przestaje być wyścigiem z samym sobą i staje się spokojną drogą wierności.",
+      "Zanim zamkniesz ten tekst, przeczytaj na spokojnie Psalm 51:10–12, Księgę Ezechiela 36:26–27 oraz List do Efezjan 2:8–10 i 4:22–24 w serwisie MojaBiblia CC (https://polskieradio.cc/mojabiblia). Wybierz jedną konkretną rzecz, którą chcesz powierzyć Bogu i ułożyć w prosty plan „Jeśli–To” na najbliższe tygodnie, a potem podziel się tym artykułem na Tablicy LUMINA lub prześlij go bliskiej osobie.\n\n„Panie Boże, Ty jesteś Stwórcą nowego serca i Panem każdego nowego roku. Dziękuję Ci za łaskę w Jezusie Chrystusie, dzięki której nie muszę kupować Twojej miłości perfekcyjną listą postanowień. Oczyść moje serce, odnów mojego ducha, naucz mnie łączyć zaufanie Tobie z codzienną odpowiedzialnością i prowadź mnie w tym roku ku prawdzie, pokojowi i miłości bliźniego. Amen.”"
+    ],
+    "category": "wiara",
+    "categoryLabel": "eM · Motywacja CC",
+    "author": AUTHORS.cezary,
+    "publishedAt": "2027-01-01T06:10:00+01:00",
+    "dateFormatted": "1 stycznia 2027",
+    "imageUrl": "/images/em/art-nowy-rok-stary-czlowiek-dlaczego-postanowienia-nie-wystarcza-bez-przemiany-serca.jpg",
+    "imageAlt": "Jasny poranek noworoczny przy drewnianym stole z otwartą Biblią, lnianym notesem i gałązką świerkową.",
+    "imageCaption": "Ilustracja AI (poglądowa, nieprzedstawiająca konkretnego wydarzenia dokumentalnego): Jasny poranek noworoczny przy drewnianym stole obok oszronionego okna — otwarta Biblia z materiałową zakładką, zamknięty lniany notes z drewnianym piórem, ceramiczny kubek ciepłej kawy oraz zielona gałązka świerkowa w szklanym słoiczku w naturalnym świetle zimowego słońca.",
+    "readTimeMinutes": 9,
+    "isHero": false,
+    "isPopular": false,
+    "series": "eM · Motywacja Christian Culture",
+    "tags": [
+      "Motywacja eM",
+      "Nowy Rok",
+      "Przemiana serca",
+      "Biblia UBG",
+      "Cezary Rogowski",
+      "CCN News"
+    ],
+    "scriptureReference": {
+      "verse": "Ez 36:26–27; Ps 51:10; 2 Kor 5:17; Ef 2:8–10; Ef 4:22–24",
+      "text": "I dam wam nowe serce, i włożę nowego ducha do waszego wnętrza. Wyjmę serce kamienne z waszego ciała, a dam wam serce mięsiste."
+    },
+    "sources": [
+      {
+        "label": "Dai H., Milkman K. L., Riis J. — „The Fresh Start Effect: Temporal Landmarks Motivate Aspirational Behavior”, Management Science, 2014, t. 60, nr 10, s. 2563–2582 (wpływ punktów zwrotnych w kalendarzu na motywację do zmian)",
+        "url": "https://doi.org/10.1287/mnsc.2014.1901"
+      },
+      {
+        "label": "Oscarsson M., Carlbring P., Andersson G., Rozental A. — „A large-scale experiment on New Year's resolutions: Approach-oriented goals are more successful than avoidance-oriented goals”, PLOS ONE, 2020, 15(12): e0234097 (N = 1 066; 55% sukcesu po roku; cele dążeniowe 58,9% vs unikowe 47,1%)",
+        "url": "https://doi.org/10.1371/journal.pone.0234097"
+      },
+      {
+        "label": "Norcross J. C., Mrykalo M. S., Blagys M. D. — „Auld lang syne: success predictors, change processes, and self-reported outcomes of New Year's resolvers and nonresolvers”, Journal of Clinical Psychology, 2002, t. 58, nr 4, s. 397–405 (159 osób podejmujących postanowienia vs 123 odkładających zmianę; po 6 miesiącach 46% vs 4%)",
+        "url": "https://doi.org/10.1002/jclp.1151"
+      },
+      {
+        "label": "Lally P., van Jaarsveld C. H. M., Potts H. W. W., Wardle J. — „How are habits formed: Modelling habit formation in the real world”, European Journal of Social Psychology, 2010, t. 40, nr 6, s. 998–1009 (średnio 66 dni do automatyzmu nawyku, zakres 18–254 dni)",
+        "url": "https://doi.org/10.1002/ejsp.674"
+      },
+      {
+        "label": "Gollwitzer P. M., Sheeran P. — „Implementation intentions and goal achievement: A meta-analysis of effects and processes”, Advances in Experimental Social Psychology, 2006, t. 38, s. 69–119 (metaanaliza 94 niezależnych testów; wielkość efektu d = 0,65 dla planów Jeśli–To)",
+        "url": "https://doi.org/10.1016/S0065-2601(06)38002-1"
+      },
+      {
+        "label": "CBOS (Centrum Badania Opinii Społecznej) — Badanie „Aktualne problemy i wydarzenia” (176), styczeń 2005 r. (ogólnopolska próba reprezentatywna dorosłych mieszkańców Polski N = 1 089; podpróba osób deklarujących noworoczne plany N = 581)",
+        "url": "https://cbos.pl"
+      },
+      {
+        "label": "Uwspółcześniona Biblia Gdańska (UBG) — Księga Psalmów 51:10, 12; Księga Jeremiasza 31:31, 33; Księga Ezechiela 36:25–27; List do Rzymian 7:18–19, 24–25; 8:1–4; 12:1–2; 2 List do Koryntian 5:17; List do Efezjan 2:8–10; 4:22–24; List do Filipian 2:12–13; List do Tytusa 3:4–6",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "Strong’s Hebrew & Greek Concordance (leksykon MojaBiblia CC) — H1254 (bārā’ — stworzyć z niczego), H2319 (ḥādāš — nowy), H3820a (lēb — serce), H7307 (rûaḥ — duch), G0342 (anakainōsis — odnowienie), G0365 (ananeoō — odnowić się), G2537 (kainos — nowy jakościowo), G2937 (ktisis — stworzenie), G3820 (palaios — stary), G4102 (pistis — wiara), G4151 (pneuma — Duch), G5485 (charis — łaska), G1435 (dōron — dar)",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "28 Zasad Wiary Kościoła Bożego — Zasady 1 (Pismo Święte), 5 (Duch Święty), 7 (Natura człowieka), 10 (Zbawienie z łaski przez wiarę), 11 (Wzrost w Chrystusie), 19 (Prawo Boże) oraz 22 (Chrześcijańskie życie)",
+        "url": "https://polskieradio.cc"
+      }
+    ],
+    "primaryPortalUrl": "https://polskieradio.cc/news/nowy-rok-stary-czlowiek-dlaczego-postanowienia-nie-wystarcza-bez-przemiany-serca",
+    "primaryPortalLabel": "CCN News"
+  },
+  {
     "id": "art-drogie-swieta-tanie-relacje-dlaczego-latwiej-kupic-prezent-niz-przeprosic",
     "title": "Drogie święta, tanie relacje: dlaczego łatwiej kupić prezent niż przeprosić?",
     "slug": "drogie-swieta-tanie-relacje-dlaczego-latwiej-kupic-prezent-niz-przeprosic",
