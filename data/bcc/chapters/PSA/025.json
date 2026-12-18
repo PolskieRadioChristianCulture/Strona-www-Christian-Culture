@@ -1,0 +1,656 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmow",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 25",
+  "chapter": 25,
+  "chapterTitle": "Psalm 25",
+  "expectedVerseCount": 22,
+  "edition": "bcc-pl",
+  "revision": "0.6.0",
+  "status": "draft",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": false,
+  "allowUnreviewedPreview": false,
+  "allowUnreviewedPublication": false,
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-17",
+  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów), bezpośredni przekład z hebrajskiego WLC / OSHB (BCC-DEC-002, BCC-DEC-004, BCC-DEC-005), oczekuje na przegląd L0 i niezależną recenzję.",
+  "ketivQereAuditStatus": "COMPLETE_LOCAL_WLC",
+  "superscription": {
+    "text": "Dawida.",
+    "hebrewFocus": "לְדָוִ֡ד",
+    "transliteration": "le.da.Vid",
+    "literalGloss": "of",
+    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_25.json). Psalm akrostyczny według kolejnych liter alfabetu hebrajskiego."
+  },
+  "verses": [
+    {
+      "id": "PSA.25.1",
+      "number": 1,
+      "text": "Ku Tobie, PANIE, podnoszę moją duszę.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.25.1"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.25.1-14"
+      ],
+      "pericope": "Prośba o prowadzenie i pamięć pełną miłosierdzia",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.25.2",
+      "number": 2,
+      "text": "Boże mój, Tobie zaufałem — niech nie doznam wstydu, niech moi wrogowie nie tryumfują nade mną!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.25.2"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.25.1-14"
+      ]
+    },
+    {
+      "id": "PSA.25.3",
+      "number": 3,
+      "text": "Tak, nikt z tych, którzy wyczekują Ciebie, nie dozna wstydu; doznają wstydu ci, którzy bez powodu dopuszczają się zdrady.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.25.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.25.1-14"
+      ]
+    },
+    {
+      "id": "PSA.25.4",
+      "number": 4,
+      "text": "Twoje drogi, PANIE, daj mi poznać; Twoich ścieżek mnie naucz!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.25.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.25.1-14"
+      ]
+    },
+    {
+      "id": "PSA.25.5",
+      "number": 5,
+      "text": "Poprowadź mnie w Twojej prawdzie i naucz mnie, bo Ty jesteś Bogiem mojego zbawienia; Ciebie wyczekuję przez cały dzień.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.25.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.25.1-14"
+      ]
+    },
+    {
+      "id": "PSA.25.6",
+      "number": 6,
+      "text": "Wspomnij na Twoje miłosierdzie, PANIE, i na Twoją wierną miłość, bo one są od wieków!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.25.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa25.rachamim_chesed"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.25.1-14"
+      ]
+    },
+    {
+      "id": "PSA.25.7",
+      "number": 7,
+      "text": "Grzechów mojej młodości i moich występków nie wspominaj; według Twojej wiernej miłości pamiętaj o mnie Ty — ze względu na Twoją dobroć, PANIE!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.25.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa25.rachamim_chesed"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.25.1-14"
+      ]
+    },
+    {
+      "id": "PSA.25.8",
+      "number": 8,
+      "text": "Dobry i prawy jest PAN, dlatego wskazuje grzesznikom drogę.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.25.8"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.25.1-14"
+      ],
+      "pericope": "Dobroć PANA i tajemnica przymierza",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.25.9",
+      "number": 9,
+      "text": "Prowadzi pokornych w sprawiedliwości i uczy pokornych Swojej drogi.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.25.9"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.25.1-14"
+      ]
+    },
+    {
+      "id": "PSA.25.10",
+      "number": 10,
+      "text": "Wszystkie ścieżki PANA to wierna miłość i wierność dla strzegących Jego przymierza i Jego świadectw.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.25.10"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa25.rachamim_chesed"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.25.1-14"
+      ]
+    },
+    {
+      "id": "PSA.25.11",
+      "number": 11,
+      "text": "Ze względu na Twoje imię, PANIE, przebacz moją winę, bo jest wielka.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.25.11"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.25.1-14"
+      ]
+    },
+    {
+      "id": "PSA.25.12",
+      "number": 12,
+      "text": "Któż jest tym człowiekiem, który boi się PANA? Wskaże mu drogę, którą ma wybrać.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.25.12"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.25.1-14"
+      ]
+    },
+    {
+      "id": "PSA.25.13",
+      "number": 13,
+      "text": "Jego dusza spocznie w dobru, a jego potomstwo odziedziczy ziemię.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.25.13"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.25.1-14"
+      ]
+    },
+    {
+      "id": "PSA.25.14",
+      "number": 14,
+      "text": "Zażyła rada PANA należy do tych, którzy się Go boją, i Swoje przymierze im objawia.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.25.14"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa25.sod"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.25.1-14"
+      ],
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.25.15",
+      "number": 15,
+      "text": "Moje oczy zawsze zwrócone są ku PANU, bo On sam wyprowadzi z sieci moje stopy.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.25.15"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.25.15-22"
+      ],
+      "pericope": "Oczy utkwione w PANU pośród udręk",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.25.16",
+      "number": 16,
+      "text": "Zwróć się ku mnie i zmiłuj się nade mną, bo jestem samotny i uciśniony.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.25.16"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.25.15-22"
+      ]
+    },
+    {
+      "id": "PSA.25.17",
+      "number": 17,
+      "text": "Udręki mojego serca rozszerzyły się — wyprowadź mnie z moich utrapień!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.25.17"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.25.15-22"
+      ]
+    },
+    {
+      "id": "PSA.25.18",
+      "number": 18,
+      "text": "Spójrz na moją niedolę i mój trud, i odpuść wszystkie moje grzechy!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.25.18"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.25.15-22"
+      ]
+    },
+    {
+      "id": "PSA.25.19",
+      "number": 19,
+      "text": "Spójrz na moich wrogów, jakże są liczni i jak okrutną nienawiścią mnie nienawidzą!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.25.19"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.25.15-22"
+      ]
+    },
+    {
+      "id": "PSA.25.20",
+      "number": 20,
+      "text": "Strzeż mojego życia i wyrwij mnie; niech nie doznam wstydu, bo w Tobie szukam schronienia!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.25.20"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.25.15-22"
+      ]
+    },
+    {
+      "id": "PSA.25.21",
+      "number": 21,
+      "text": "Niech prawość i uczciwość strzegą mnie, bo Ciebie wyczekuję.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.25.21"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.25.15-22"
+      ]
+    },
+    {
+      "id": "PSA.25.22",
+      "number": 22,
+      "text": "Odkup, Boże, Izraela ze wszystkich jego udręk!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.25.22"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.25.15-22"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.25.0",
+      "verseId": "PSA.25.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לְדָוִ֡ד",
+      "transliteration": "le.da.Vid",
+      "literalGloss": "of",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.25.1",
+      "verseId": "PSA.25.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֵלֶ֥יךָ יְ֝הוָ֗ה נַפְשִׁ֥י אֶשָּֽׂא",
+      "transliteration": "'e.Lei.kha Yah.weh naf.Shi 'e.Sa'",
+      "literalGloss": "to O Yahweh desire I lift up",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.25.2",
+      "verseId": "PSA.25.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֱֽלֹהַ֗י בְּךָ֣ בָ֭טַחְתִּי אַל־ אֵב֑וֹשָׁה אַל־ יַֽעַלְצ֖וּ אֹיְבַ֣י לִֽי",
+      "transliteration": "'elo.Hai be.Kha Va.tach.ti 'al- 'e.Vo.o.shah 'al- ya.'al.Tzu 'o.ye.Vai Li",
+      "literalGloss": "O God w I trust may not I be ashamed may not they exult enemies to",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.25.3",
+      "verseId": "PSA.25.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "גַּ֣ם כָּל־ קֹ֭וֶיךָ לֹ֣א יֵבֹ֑שׁוּ יֵ֝בֹ֗שׁוּ הַבּוֹגְדִ֥ים רֵיקָֽם",
+      "transliteration": "gam kol- Koei.cha lo' ye.Vo.shu ye.Vo.shu ha.bog.Dim rei.Kam",
+      "literalGloss": "also all those who wait for not they will be ashamed they will be ashamed those in vain",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.25.4",
+      "verseId": "PSA.25.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "דְּרָכֶ֣יךָ יְ֭הוָה הוֹדִיעֵ֑נִי אֹ֖רְחוֹתֶ֣יךָ לַמְּדֵֽנִי",
+      "transliteration": "de.ra.Khei.kha Yah.weh ho.di.'E.ni 'o.re.cho.Tei.kha la.me.De.ni",
+      "literalGloss": "ways O Yahweh make known to paths teach",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.25.5",
+      "verseId": "PSA.25.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הַדְרִ֘יכֵ֤נִי בַאֲמִתֶּ֨ךָ׀ וְֽלַמְּדֵ֗נִי כִּֽי־ אַ֭תָּה אֱלֹהֵ֣י יִשְׁעִ֑י אוֹתְךָ֥ קִ֝וִּ֗יתִי כָּל־ הַיּֽוֹם",
+      "transliteration": "had.Ri.Khe.ni va.'a.mi.Te.kha ve.la.me.De.ni ki- 'A.tah 'e.lo.Hei yish.'I 'ot.Kha ki.Vi.ti kol- hai.Yom",
+      "literalGloss": "lead w teach for you are the God of zbawienie obj. I have waited for all [ten/ta/to]",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.25.6",
+      "verseId": "PSA.25.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "זְכֹר־ רַחֲמֶ֣יךָ יְ֭הוָה וַחֲסָדֶ֑יךָ כִּ֖י מֵעוֹלָ֣ם הֵֽמָּה",
+      "transliteration": "ze.khor- ra.cha.Mei.kha Yah.weh va.cha.sa.Dei.kha ki me.'o.Lam He.mah",
+      "literalGloss": "remember compassions O Yahweh covenant loyalties for are from they",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.25.7",
+      "verseId": "PSA.25.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "חַטֹּ֤אות נְעוּרַ֨י׀ וּפְשָׁעַ֗י אַל־ תִּ֫זְכֹּ֥ר כְּחַסְדְּךָ֥ זְכָר־ לִי־ אַ֑תָּה לְמַ֖עַן טוּבְךָ֣ יְהוָֽה",
+      "transliteration": "cha.Tot ne.'u.Rai u.fe.sha.'Ai 'al- tiz.Kor ke.chas.de.Kha ze.khor- li- 'A.tah le.Ma.'an tu.ve.Kha Yah.weh",
+      "literalGloss": "the sins of youths transgressions may not you remember according to remember to you on account of goodness O Yahweh",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.25.8",
+      "verseId": "PSA.25.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "טוֹב־ וְיָשָׁ֥ר יְהוָ֑ה עַל־ כֵּ֤ן יוֹרֶ֖ה חַטָּאִ֣ים בַּדָּֽרֶךְ",
+      "transliteration": "tov- ve.ya.Shar Yah.weh 'al- ken yo.Reh cha.ta.'Im ba.Da.rekh",
+      "literalGloss": "is good upright Yahweh there- -fore he teaches sinners in the",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.25.9",
+      "verseId": "PSA.25.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יַדְרֵ֣ךְ עֲ֭נָוִים בַּמִּשְׁפָּ֑ט וִֽילַמֵּ֖ד עֲנָוִ֣ים דַּרְכּֽוֹ",
+      "transliteration": "yad.Rekh 'A.na.vim ba.mish.Pat vi.la.Med 'a.na.Vim dar.Ko",
+      "literalGloss": "he leads humble people in the so humble people droga",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.25.10",
+      "verseId": "PSA.25.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כָּל־ אָרְח֣וֹת יְ֭הוָה חֶ֣סֶד וֶאֱמֶ֑ת לְנֹצְרֵ֥י בְ֝רִית֗וֹ וְעֵדֹתָֽיו",
+      "transliteration": "kol- 'a.re.Chot Yah.weh Che.sed ve.'e.Met le.no.tze.Rei ve.ri.To ve.'e.do.Tav",
+      "literalGloss": "all the paths of Yahweh are covenant loyalty faithfulness to of covenant testimonies",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.25.11",
+      "verseId": "PSA.25.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לְמַֽעַן־ שִׁמְךָ֥ יְהוָ֑ה וְֽסָלַחְתָּ֥ לַ֝עֲוֹנִ֗י כִּ֣י רַב־ הֽוּא",
+      "transliteration": "le.ma.'an- shim.Kha Yah.weh ve.sa.lach.Ta la.'a.vo.Ni ki rav- Hu'",
+      "literalGloss": "for the sake of imię O Yahweh you will forgive to for is great it",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.25.12",
+      "verseId": "PSA.25.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִי־ זֶ֣ה הָ֭אִישׁ יְרֵ֣א יְהוָ֑ה י֝וֹרֶ֗נּוּ בְּדֶ֣רֶךְ יִבְחָֽר",
+      "transliteration": "mi- zeh Ha.'ish ye.Re' Yah.weh yo.Re.nu be.De.rekh yiv.Char",
+      "literalGloss": "who? this is the the fearing of Yahweh he teaches w which he will choose",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.25.13",
+      "verseId": "PSA.25.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "נַ֭פְשׁוֹ בְּט֣וֹב תָּלִ֑ין וְ֝זַרְע֗וֹ יִ֣ירַשׁ אָֽרֶץ",
+      "transliteration": "naf.sho be.Tov ta.Lin ve.zar.'O Yi.rash 'A.retz",
+      "literalGloss": "self w it will remain offspring it will possess the land",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.25.14",
+      "verseId": "PSA.25.14",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "ס֣וֹד יְ֭הוָה לִירֵאָ֑יו וּ֝בְרִית֗וֹ לְהוֹדִיעָֽם",
+      "transliteration": "Sod Yah.weh li.re.'Av u.ve.ri.To le.ho.di.'Am",
+      "literalGloss": "the counsel of Yahweh belongs to przymierze to",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.25.15",
+      "verseId": "PSA.25.15",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עֵינַ֣י תָּ֭מִיד אֶל־ יְהוָ֑ה כִּ֤י הֽוּא־ יוֹצִ֖יא מֵרֶ֣שֶׁת רַגְלָֽי",
+      "transliteration": "'ei.Nai Ta.mid 'el- Yah.weh ki hu'- yo.Tzi' me.Re.shet rag.Lai",
+      "literalGloss": "eyes continually are to Yahweh for he he will bring out from feet",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.25.16",
+      "verseId": "PSA.25.16",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "פְּנֵה־ אֵלַ֥י וְחָנֵּ֑נִי כִּֽי־ יָחִ֖יד וְעָנִ֣י אָֽנִי",
+      "transliteration": "pe.neh- 'e.Lai ve.cho.Ne.ni ki- ya.Chid ve.'a.Ni 'A.ni",
+      "literalGloss": "turn to show favor to for am solitary afflicted I",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.25.17",
+      "verseId": "PSA.25.17",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "צָר֣וֹת לְבָבִ֣י הִרְחִ֑יבוּ מִ֝מְּצֽוּקוֹתַ֗י הוֹצִיאֵֽנִי",
+      "transliteration": "tza.Rot le.va.Vi hir.Chi.vu mi.me.tzu.ko.Tai ho.tzi.'E.ni",
+      "literalGloss": "the troubles of serce they have made wide from deliver",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.25.18",
+      "verseId": "PSA.25.18",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "רְאֵ֣ה עָ֭נְיִי וַעֲמָלִ֑י וְ֝שָׂ֗א לְכָל־ חַטֹּאותָֽי",
+      "transliteration": "re.'Eh 'A.ne.yi va.'a.ma.Li ve.Sa' le.khol cha.to.Tai",
+      "literalGloss": "consider affliction trouble forgive to sins",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.25.19",
+      "verseId": "PSA.25.19",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "רְאֵֽה־ אוֹיְבַ֥י כִּי־ רָ֑בּוּ וְשִׂנְאַ֖ת חָמָ֣ס שְׂנֵאֽוּנִי",
+      "transliteration": "re.'eh- 'oy.Vai ki- Ra.bu ve.sin.'At cha.Mas se.ne.'U.ni",
+      "literalGloss": "consider enemies for they have become many hatred of violence they have hated",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.25.20",
+      "verseId": "PSA.25.20",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שָׁמְרָ֣ה נַ֭פְשִׁי וְהַצִּילֵ֑נִי אַל־ אֵ֝ב֗וֹשׁ כִּֽי־ חָסִ֥יתִי בָֽךְ",
+      "transliteration": "sha.me.Rah Naf.shi ve.ha.tzi.Le.ni 'al- 'e.Vo.osh ki- cha.Si.ti Vakh",
+      "literalGloss": "preserve życie deliver may not I be put to shame for I have taken refuge w",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.25.21",
+      "verseId": "PSA.25.21",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תֹּם־ וָיֹ֥שֶׁר יִצְּר֑וּנִי כִּ֝֗י קִוִּיתִֽיךָ יְהוָה",
+      "transliteration": "tom- va.Yo.sher yi.tze.Ru.ni Ki ki.vi.Ti.cha Yah.weh",
+      "literalGloss": "integrity uprightness may they preserve for I have waited for Yahweh",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.25.22",
+      "verseId": "PSA.25.22",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "פְּדֵ֣ה אֱ֭לֹהִים אֶת־ יִשְׂרָאֵ֑ל מִ֝כֹּ֗ל צָֽרוֹתָיו",
+      "transliteration": "pe.Deh 'E.lo.Him 'et- Yis.ra.'El mi.Kol Tza.ro.tav",
+      "literalGloss": "redeem O God obj. Israel from troubles",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa25.rachamim_chesed",
+      "term": "רַחֲמֶיךָ וַחֲסָדֶיךָ",
+      "verseRefs": [
+        "PSA.25.6",
+        "PSA.25.7",
+        "PSA.25.10"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Zestawienie „miłosierdzia/współczucia” (raḥămîm) oraz „wiernej miłości” (ḥesed) i „wierności/prawdy” (ʾĕmet) — fundament relacji przymierza."
+    },
+    {
+      "id": "study.psa25.sod",
+      "term": "סוֹד יְהוָה (sôd YHWH)",
+      "verseRefs": [
+        "PSA.25.14"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Bóg nie tylko wydaje rozkazy z daleka, lecz dopuszcza ludzi bojaźni Bożej do zażyłej przyjaźni i poznania Jego zamysłów."
+    }
+  ],
+  "variants": [],
+  "reflections": [
+    {
+      "id": "refl.PSA.25.1-14",
+      "verseRange": "1–14",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy pamiętam, że PAN nie wraca do dawnych grzechów, lecz pamięta o mnie według Swojej wiernej miłości?",
+      "guidance": "W centrum psalmu stoi prośba ucznia: „Twoich ścieżek mnie naucz” oraz obietnica zażyłej bliskości z Bogiem.",
+      "prayerFocus": "PANIE, prowadź mnie w Twojej prawdzie i nie pamiętaj błędów mojej młodości, lecz pamiętaj o mnie w Twojej dobroci."
+    },
+    {
+      "id": "refl.PSA.25.15-22",
+      "verseRange": "15–22",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Dokąd kieruję oczy w chwilach samotności i ucisku?",
+      "guidance": "Dawid nie wpatruje się w sieć pod stopami, lecz patrzy na Tego, który potrafi z niej wyprowadzić.",
+      "prayerFocus": "Moje oczy są przy Tobie, PANIE; strzeż mojego serca i odkup nas ze wszystkich udręk."
+    }
+  ],
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "Prośba o prowadzenie i pamięć pełną miłosierdzia"
+    },
+    {
+      "verseNumber": 8,
+      "title": "Dobroć PANA i tajemnica przymierza"
+    },
+    {
+      "verseNumber": 15,
+      "title": "Oczy utkwione w PANU pośród udręk"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.25.1",
+      "text": "Psalm 25 ma budowę akrostyczną (kolejne wersety zaczynają się od kolejnych liter alfabetu hebrajskiego, z opuszczeniem Waw i powtórzeniem Resz oraz dodanym w. 22 zaczynającym się od Pe)."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "verseId": "PSA.25.14",
+      "text": "Hebrajskie סוֹד (sôd) oznacza bliską, poufną radę lub krąg przyjaciół, którym powierza się tajemnicę serca."
+    }
+  ]
+}

@@ -251,7 +251,11 @@ export function buildV7EpisodesInventory() {
     '23_1-33': 'Sprawiedliwość w Sądzie, Miłosierdzie wobec Wroga, Święta PANA i Anioł Przymierza',
     '24_1-18': 'Przymierze Krwi pod Górą Synaj, Wizja Boga Izraela i Chwała w Ogniu',
     '25_1-40': 'Dary na Przybytek, Arka Przymierza, Stół Chlebów Pokładnych i Złoty Świecznik',
-    '26_1-37': 'Konstrukcja Przybytku: Zasłony z Cherubinami, Deski z Akacji i Zasłona Miejsca Najświętszego'
+    '26_1-37': 'Konstrukcja Przybytku: Zasłony z Cherubinami, Deski z Akacji i Zasłona Miejsca Najświętszego',
+    '27_1-21': 'Ołtarz Całopalenia z Miedzi, Dziedziniec Przybytku i Czysta Oliwa do Świecznika',
+    '28_1-43': 'Święte Szaty Aarona, Efod, Pektorał Sądu, Urim i Tummim oraz Korona Świętości',
+    '29_1-46': 'Poświęcenie Kapłanów, Ofiary Pojednania, Codzienny Baranek oraz Chwała PANA Pośród Izraela',
+    '30_1-38': 'Ołtarz Kadzenia ze Złota, Okup za Duszę, Kadź Miedziana, Święty Olejek Namaszczenia i Kadzidło PANA'
   };
 
   const items = [];

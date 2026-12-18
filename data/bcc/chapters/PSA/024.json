@@ -1,0 +1,372 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmow",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 24",
+  "chapter": 24,
+  "chapterTitle": "Psalm 24",
+  "expectedVerseCount": 10,
+  "edition": "bcc-pl",
+  "revision": "0.6.0",
+  "status": "draft",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": false,
+  "allowUnreviewedPreview": false,
+  "allowUnreviewedPublication": false,
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-17",
+  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów), bezpośredni przekład z hebrajskiego WLC / OSHB (BCC-DEC-002, BCC-DEC-004, BCC-DEC-005), oczekuje na przegląd L0 i niezależną recenzję.",
+  "ketivQereAuditStatus": "COMPLETE_LOCAL_WLC",
+  "superscription": {
+    "text": "Dawida. Psalm.",
+    "hebrewFocus": "לְדָוִ֗ד מִ֫זְמ֥וֹר",
+    "transliteration": "le.da.Vid miz.Mor",
+    "literalGloss": "of a psalm",
+    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_24.json)."
+  },
+  "verses": [
+    {
+      "id": "PSA.24.1",
+      "number": 1,
+      "text": "Do PANA należy ziemia i wszystko, co ją napełnia, świat i ci, którzy na nim mieszkają.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.24.1"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.24.1-10"
+      ],
+      "pericope": "Ziemia należy do PANA — kto wstąpi na Jego górę?",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.24.2",
+      "number": 2,
+      "text": "Bo On sam na morzach go ugruntował i na rzekach go utwierdził.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.24.2"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.24.1-10"
+      ]
+    },
+    {
+      "id": "PSA.24.3",
+      "number": 3,
+      "text": "Kto wstąpi na górę PANA i kto stanie w miejscu Jego świętości?",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.24.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.24.1-10"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.24.4",
+      "number": 4,
+      "text": "Człowiek o niewinnych dłoniach i czystym sercu, który nie unosi ku marności mojej duszy i nie przysięga podstępnie.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.24.4"
+      ],
+      "variants": [
+        "variant.PSA.24.4.ketiv"
+      ],
+      "studyRefs": [
+        "study.psa24.chamsin"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.24.1-10"
+      ],
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.24.5",
+      "number": 5,
+      "text": "Otrzyma błogosławieństwo od PANA i sprawiedliwość od Boga swojego zbawienia.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.24.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.24.1-10"
+      ]
+    },
+    {
+      "id": "PSA.24.6",
+      "number": 6,
+      "text": "Oto pokolenie tych, którzy Go szukają, którzy szukają Twojego oblicza — Jakubie! Sela.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.24.6"
+      ],
+      "variants": [
+        "variant.PSA.24.6.yaakov"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.24.1-10"
+      ],
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.24.7",
+      "number": 7,
+      "text": "Podnieście, bramy, swoje głowy i podnieście się, odwieczne wrota, aby wszedł Król chwały!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.24.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa24.melek"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.24.1-10"
+      ],
+      "pericope": "Bramy odwieczne otwierają się przed Królem chwały",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.24.8",
+      "number": 8,
+      "text": "Któż to jest ten Król chwały? PAN mocny i potężny, PAN potężny w bitwie!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.24.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa24.melek"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.24.1-10"
+      ]
+    },
+    {
+      "id": "PSA.24.9",
+      "number": 9,
+      "text": "Podnieście, bramy, swoje głowy i podnieście je, odwieczne wrota, aby wszedł Król chwały!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.24.9"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.24.1-10"
+      ]
+    },
+    {
+      "id": "PSA.24.10",
+      "number": 10,
+      "text": "Któż to jest ten Król chwały? PAN Zastępów — On jest Królem chwały! Sela.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.24.10"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa24.melek"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.24.1-10"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.24.0",
+      "verseId": "PSA.24.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לְדָוִ֗ד מִ֫זְמ֥וֹר",
+      "transliteration": "le.da.Vid miz.Mor",
+      "literalGloss": "of a psalm",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.24.1",
+      "verseId": "PSA.24.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַֽ֭יהוָה הָאָ֣רֶץ וּמְלוֹאָ֑הּ תֵּ֝בֵ֗ל וְיֹ֣שְׁבֵי בָֽהּ",
+      "transliteration": "la.Yah.weh ha.'A.retz u.me.lo.'Ah te.Vel ve.Yo.she.vei Vah",
+      "literalGloss": "belongs to [ten/ta/to] what fills the world those who dwell w",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.24.2",
+      "verseId": "PSA.24.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי־ ה֭וּא עַל־ יַמִּ֣ים יְסָדָ֑הּ וְעַל־ נְ֝הָר֗וֹת יְכוֹנְנֶֽהָ",
+      "transliteration": "ki- hu' 'al- ya.Mim ye.sa.Dah ve.'al- ne.ha.Rot ye.kho.Ne.ha",
+      "literalGloss": "for he on the seas he founded on the rivers he established",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.24.3",
+      "verseId": "PSA.24.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִֽי־ יַעֲלֶ֥ה בְהַר־ יְהוָ֑ה וּמִי־ יָ֝קוּם בִּמְק֥וֹם קָדְשֽׁוֹ",
+      "transliteration": "mi- ya.'a.Leh ve.har- Yah.weh u.mi- Ya.kum bim.Kom ka.de.Sho",
+      "literalGloss": "who? will he go up on Yahweh who? will he stand w holiness",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.24.4",
+      "verseId": "PSA.24.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "נְקִ֥י כַפַּ֗יִם וּֽבַר־ לֵ֫בָ֥ב אֲשֶׁ֤ר׀ לֹא־ נָשָׂ֣א לַשָּׁ֣וְא נַפְשִׁ֑י וְלֹ֖א נִשְׁבַּ֣ע לְמִרְמָֽה",
+      "transliteration": "ne.Ki kha.Pa.yim u.var- le.Vav 'a.Sher lo'- na.Sa' la.Shav' naf.Shi ve.Lo' nish.Ba' le.mir.Mah",
+      "literalGloss": "a person innocent of hands a person pure of serce who not he has lifted up to the desire not he has sworn an oath to",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.24.5",
+      "verseId": "PSA.24.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִשָּׂ֣א בְ֭רָכָה מֵאֵ֣ת יְהוָ֑ה וּ֝צְדָקָ֗ה מֵאֱלֹהֵ֥י יִשְׁעֽוֹ",
+      "transliteration": "yi.Sa' Ve.ra.khah me.'Et Yah.weh u.tze.da.Kah me.'e.lo.Hei yish.'O",
+      "literalGloss": "he will lift up blessing from Yahweh righteousness from zbawienie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.24.6",
+      "verseId": "PSA.24.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "זֶ֭ה דּ֣וֹר מְבַקְשֵׁ֨י פָנֶ֖יךָ יַעֲקֹ֣ב סֶֽלָה",
+      "transliteration": "zeh Dor me.vak.Shei fa.Nei.kha ya.'a.Ko Se.lah",
+      "literalGloss": "this is the generation of those who seek of face O Jacob Selah",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.24.7",
+      "verseId": "PSA.24.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שְׂא֤וּ שְׁעָרִ֨ים׀ רָֽאשֵׁיכֶ֗ם וְֽ֭הִנָּשְׂאוּ פִּתְחֵ֣י עוֹלָ֑ם וְ֝יָב֗וֹא מֶ֣לֶךְ הַכָּבֽוֹד",
+      "transliteration": "se.'U she.'a.Rim ra.shei.Khem Ve.hi.na.se.'u pit.Chei o.Lam ve.ya.Vo' Me.lekh ha.ka.Vod",
+      "literalGloss": "lift up O gates heads be lifted up O doors of antiquity so the king of [ten/ta/to]",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.24.8",
+      "verseId": "PSA.24.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִ֥י זֶה֮ מֶ֤לֶךְ הַכָּ֫ב֥וֹד יְ֭הוָה עִזּ֣וּז וְגִבּ֑וֹר יְ֝הוָ֗ה גִּבּ֥וֹר מִלְחָמָֽה",
+      "transliteration": "mi zeh Me.lekh ha.Ka.Vod Yah.weh 'i.Zuz ve.gi.Bor Yah.weh gi.Bor mil.cha.Mah",
+      "literalGloss": "who? is this the king of [ten/ta/to] Yahweh strong mighty Yahweh mighty of battle",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.24.9",
+      "verseId": "PSA.24.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שְׂא֤וּ שְׁעָרִ֨ים׀ רָֽאשֵׁיכֶ֗ם וּ֭שְׂאוּ פִּתְחֵ֣י עוֹלָ֑ם וְ֝יָבֹא מֶ֣לֶךְ הַכָּבֽוֹד",
+      "transliteration": "se.'U she.'a.Rim ra.shei.Khem U.se.'u pit.Chei o.Lam Ve.ya.vo' Me.lekh ha.ka.Vod",
+      "literalGloss": "lift up O gates heads lift up O doors of antiquity so the king of [ten/ta/to]",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.24.10",
+      "verseId": "PSA.24.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִ֤י ה֣וּא זֶה֮ מֶ֤לֶךְ הַכָּ֫ב֥וֹד יְהוָ֥ה צְבָא֑וֹת ה֤וּא מֶ֖לֶךְ הַכָּב֣וֹד סֶֽלָה",
+      "transliteration": "mi hu' zeh Me.lekh ha.Ka.Vod Yah.weh tze.va.'ot hu' Me.lekh ha.ka.Vod Se.lah",
+      "literalGloss": "who? that is this the king of [ten/ta/to] Yahweh of hosts he is the king of [ten/ta/to] Selah",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa24.chamsin",
+      "term": "נְקִי כַפַּיִם וּבַר־לֵבָב",
+      "verseRefs": [
+        "PSA.24.4"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Warunek bliskości ze Świętym Bogiem obejmuje zarówno zewnętrzne czyny („niewinne dłonie”), jak i wewnętrzną szczerość („czyste serce”)."
+    },
+    {
+      "id": "study.psa24.melek",
+      "term": "מֶלֶךְ הַכָּבוֹד (meleḵ hakkāvôd)",
+      "verseRefs": [
+        "PSA.24.7",
+        "PSA.24.8",
+        "PSA.24.10"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Liturgiczny dialog bram: Stwórca całego świata wkracza jako PAN Zastępów (יְהוָה צְבָאוֹת) — Król chwały."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.24.4.ketiv",
+      "verseId": "PSA.24.4",
+      "title": "Ps 24,4: Ketiv נַפְשִׁי („mojej duszy”) vs Qere נַפְשׁוֹ („swojej duszy”)",
+      "note": "Lokalny korpus WLC/OSHB zachowuje Ketiv נַפְשִׁי; aparat masorecki Qere oraz większość przekładów przyjmują 3. os. נַפְשׁוֹ („swojej duszy”)."
+    },
+    {
+      "id": "variant.PSA.24.6.yaakov",
+      "verseId": "PSA.24.6",
+      "title": "Ps 24,6: WLC יַעֲקֹב („Jakub / Jakubie”) vs LXX („Boga Jakuba”)",
+      "note": "WLC nie ma słowa „Bóg” przed „Jakub”, natomiast LXX i Syriac dodają „Boga Jakuba”."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.24.1-10",
+      "verseRange": "1–10",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy otwieram „bramy” mojego serca, aby mógł wejść Król chwały?",
+      "guidance": "Ten sam Bóg, do którego należy cała ziemia, pragnie ludzi o czystym sercu, którzy naprawdę szukają Jego oblicza.",
+      "prayerFocus": "Królu chwały, oczyść moje dłonie i moje serce, i wejdź do mojego domu."
+    }
+  ],
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "Ziemia należy do PANA — kto wstąpi na Jego górę?"
+    },
+    {
+      "verseNumber": 7,
+      "title": "Bramy odwieczne otwierają się przed Królem chwały"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.24.4",
+      "text": "Tekst pisany (Ketiv) brzmi נַפְשִׁי („mojej duszy”, jako mowa samego Boga lub psalmisty), natomiast Qere i część przekładów czytają נַפְשׁוֹ („swojej duszy”)."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "verseId": "PSA.24.6",
+      "text": "W WLC werset kończy się wołaczem „Jakubie!” (tzn. wierny Izrael szukający Boga); LXX i przekład syryjski czytają „oblicza Boga Jakuba”. Sela — wskazówka muzyczna."
+    }
+  ]
+}

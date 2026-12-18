@@ -2,11 +2,11 @@
   "campaignId": "best-of-cc-sylwester-2026",
   "youtubeUrl": "https://youtu.be/vuLnz8S8ABU",
   "spotifyUrl": "https://distrokid.com/hyperfollow/christianculture/the-best-of-christian-culture",
-  "lastXPostAt": "2026-12-14T10:15:03.162Z",
-  "xCount": 4,
-  "xVariantIdx": 4,
-  "lastTablicaPostAt": "2026-12-12T10:15:02.346Z",
-  "tablicaCount": 4,
+  "lastXPostAt": "2026-12-17T10:15:02.582Z",
+  "xCount": 5,
+  "xVariantIdx": 5,
+  "lastTablicaPostAt": "2026-12-17T10:15:02.582Z",
+  "tablicaCount": 5,
   "waSentGroups": {
     "120363368533590919@g.us": {
       "lastSentIso": "2026-12-13T10:15:03.481Z",
@@ -124,13 +124,13 @@
       "groupName": "Słowo Boże - ode mnie, dla Ciebie"
     },
     "120363240931838859@g.us": {
-      "lastSentIso": "2026-12-02T16:15:03.323Z",
-      "waveId": "wave-2-wojownik-tuwim",
+      "lastSentIso": "2026-12-17T10:15:02.582Z",
+      "waveId": "wave-4-pokoj-arcydzielo",
       "groupName": "Biblijne Zasady Zdrowia"
     },
     "120363236559353459@g.us": {
-      "lastSentIso": "2026-12-02T16:15:03.323Z",
-      "waveId": "wave-2-wojownik-tuwim",
+      "lastSentIso": "2026-12-17T10:15:02.582Z",
+      "waveId": "wave-4-pokoj-arcydzielo",
       "groupName": "Zwyciężamy w imieniu Jezus!"
     },
     "120363407287854319@g.us": {
@@ -217,7 +217,7 @@
   "waNazirLastSentAt": "2026-11-24T15:11:04.555Z",
   "lastGift": "organizer",
   "organizerXCount": 2,
-  "organizerVariantIdx": 8,
+  "organizerVariantIdx": 9,
   "organizerTablicaCount": 1,
   "organizerWaSentGroups": {
     "120363217285508754@g.us": {
@@ -349,10 +349,101 @@
       "lastSentIso": "2026-12-14T16:15:03.052Z",
       "waveId": "wave-3-duch-odwaga",
       "groupName": "Doświadczenia Mocy Bożej"
+    },
+    "120363404255791506@g.us": {
+      "lastSentIso": "2026-12-17T16:15:02.693Z",
+      "waveId": "wave-4-pokoj-arcydzielo",
+      "groupName": "Dzień Dobry"
+    },
+    "120363232573493805@g.us": {
+      "lastSentIso": "2026-12-17T16:15:02.693Z",
+      "waveId": "wave-4-pokoj-arcydzielo",
+      "groupName": "Chrześcijański Singiel"
     }
   },
   "organizerWaNazirLastSentAt": null,
   "history": [
+    {
+      "timestamp": "2026-12-17T16:15:02.693Z",
+      "waveId": "wave-4-pokoj-arcydzielo",
+      "ymd": "2026-12-17",
+      "gift": "organizer",
+      "waGift": "organizer",
+      "x": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_48h"
+      },
+      "tablica": {
+        "ok": true,
+        "skipped": true,
+        "reason": "interval_96h"
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363404255791506@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1797524102714_u0r6p",
+            "status": "pending"
+          },
+          "name": "Dzień Dobry"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363232573493805@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1797524103054_tn6dn",
+            "status": "pending"
+          },
+          "name": "Chrześcijański Singiel"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-17T10:15:02.582Z",
+      "waveId": "wave-4-pokoj-arcydzielo",
+      "ymd": "2026-12-17",
+      "gift": "album",
+      "waGift": "album",
+      "x": {
+        "ok": true,
+        "screenshotPath": null
+      },
+      "tablica": {
+        "ok": true,
+        "docId": "OoWDgql0dIZ5NUs9KX1j",
+        "voice": "cezaryrgowski",
+        "author": "Cezary Rogowski",
+        "title": "💛 Dla serca w biegu: „Błogosławieństwo w Smutku i Radości”, „Popraw Koronę” i „Boże Arcydzieło” za darmo",
+        "sourceUrl": "https://polskieradio.cc/?show_video_banner=1#wave-4-pokoj-arcydzielo-2026-12-17",
+        "imageUrl": "https://polskieradio.cc/images/promo/the-best-of-christian-culture-2026.jpg"
+      },
+      "whatsapp": [
+        {
+          "ok": true,
+          "targetGroupId": "120363240931838859@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1797502515283_y8okg",
+            "status": "pending"
+          },
+          "name": "Biblijne Zasady Zdrowia"
+        },
+        {
+          "ok": true,
+          "targetGroupId": "120363236559353459@g.us",
+          "d1": {
+            "success": true,
+            "id": "cmd_1797502515549_5672z",
+            "status": "pending"
+          },
+          "name": "Zwyciężamy w imieniu Jezus!"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-14T16:15:03.052Z",
       "waveId": "wave-3-duch-odwaga",

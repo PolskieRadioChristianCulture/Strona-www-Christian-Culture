@@ -1,0 +1,333 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmow",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 28",
+  "chapter": 28,
+  "chapterTitle": "Psalm 28",
+  "expectedVerseCount": 9,
+  "edition": "bcc-pl",
+  "revision": "0.6.0",
+  "status": "draft",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": false,
+  "allowUnreviewedPreview": false,
+  "allowUnreviewedPublication": false,
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-17",
+  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów), bezpośredni przekład z hebrajskiego WLC / OSHB (BCC-DEC-002, BCC-DEC-004, BCC-DEC-005), oczekuje na przegląd L0 i niezależną recenzję.",
+  "ketivQereAuditStatus": "COMPLETE_LOCAL_WLC",
+  "superscription": {
+    "text": "Dawida.",
+    "hebrewFocus": "לְדָוִ֡ד",
+    "transliteration": "le.da.Vid",
+    "literalGloss": "of",
+    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_28.json)."
+  },
+  "verses": [
+    {
+      "id": "PSA.28.1",
+      "number": 1,
+      "text": "Do Ciebie, PANIE, wołam! Skało moja, nie pozostawaj głuchy wobec mnie — bo jeśli zamilkniesz wobec mnie, stanę się podobny do zstępujących do dołu!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.28.1"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.28.1-9"
+      ],
+      "pericope": "Wołanie do Skały o odpowiedź i rozróżnienie losu",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.28.2",
+      "number": 2,
+      "text": "Usłysz głos moich błagań o łaskę, gdy wołam do Ciebie o ratunek, gdy podnoszę moje ręce ku sanktuarium Twojej świętości.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.28.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa28.devir"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.28.1-9"
+      ],
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.28.3",
+      "number": 3,
+      "text": "Nie wlecz mnie razem z niegodziwymi ani z czyniącymi nieprawość, którzy mówią o pokoju ze swoimi bliźnimi, lecz zło mają w swoim sercu.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.28.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.28.1-9"
+      ]
+    },
+    {
+      "id": "PSA.28.4",
+      "number": 4,
+      "text": "Oddaj im według ich czynu i według zła ich postępków; według dzieła ich rąk oddaj im, zawróć na nich ich własną odpłatę!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.28.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.28.1-9"
+      ]
+    },
+    {
+      "id": "PSA.28.5",
+      "number": 5,
+      "text": "Ponieważ nie zważają na dzieła PANA ani na czyn Jego rąk — zburzy ich i nie odbuduje.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.28.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.28.1-9"
+      ]
+    },
+    {
+      "id": "PSA.28.6",
+      "number": 6,
+      "text": "Błogosławiony niech będzie PAN, bo usłyszał głos moich błagań o łaskę!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.28.6"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.28.1-9"
+      ],
+      "pericope": "Dziękczynienie wysłuchanego serca i modlitwa za lud",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.28.7",
+      "number": 7,
+      "text": "PAN jest moją siłą i moją tarczą! Jemu zaufało moje serce i doznałem pomocy; dlatego rozradowało się moje serce i moją pieśnią będę Mu dziękował.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.28.7"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.28.1-9"
+      ]
+    },
+    {
+      "id": "PSA.28.8",
+      "number": 8,
+      "text": "PAN jest siłą dla Swoich i twierdzą zbawienia Swojego pomazańca jest On.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.28.8"
+      ],
+      "variants": [
+        "variant.PSA.28.8.lamo"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.28.1-9"
+      ],
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.28.9",
+      "number": 9,
+      "text": "Wybaw Twój lud i pobłogosław Twojemu dziedzictwu; paś ich i noś ich aż na wieki!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.28.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa28.raah_nasa"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.28.1-9"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.28.0",
+      "verseId": "PSA.28.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לְדָוִ֡ד",
+      "transliteration": "le.da.Vid",
+      "literalGloss": "of",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.28.1",
+      "verseId": "PSA.28.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֵ֘לֶ֤יךָ יְהוָ֨ה׀ אֶקְרָ֗א צוּרִי֮ אַֽל־ תֶּחֱרַ֪שׁ מִ֫מֶּ֥נִּי פֶּן־ תֶּֽחֱשֶׁ֥ה מִמֶּ֑נִּי וְ֝נִמְשַׁ֗לְתִּי עִם־ י֥וֹרְדֵי בֽוֹר",
+      "transliteration": "'e.Lei.kha Yah.weh 'ek.Ra' tzu.Ri 'al- te.che.Rash mi.Me.ni pen- te.che.Sheh mi.Me.ni ve.nim.Shal.ti 'im- Yor.dei Vor",
+      "literalGloss": "to O Yahweh I call out O rock may not you be deaf from lest you should be silent from I will be equal u/z those who go down of the pit",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.28.2",
+      "verseId": "PSA.28.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שְׁמַ֤ע ק֣וֹל תַּ֭חֲנוּנַי בְּשַׁוְּעִ֣י אֵלֶ֑יךָ בְּנָשְׂאִ֥י יָ֝דַ֗י אֶל־ דְּבִ֥יר קָדְשֶֽׁךָ",
+      "transliteration": "she.Ma' Kol Ta.cha.nu.nai be.sha.ve.'I 'e.Lei.kha be.na.se.'I ya.Dai 'el- de.Vir kod.She.cha",
+      "literalGloss": "hear the sound of supplications when to when hands to the innermost room of holiness",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.28.3",
+      "verseId": "PSA.28.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַל־ תִּמְשְׁכֵ֣נִי עִם־ רְשָׁעִים֮ וְעִם־ פֹּ֪עֲלֵ֫י אָ֥וֶן דֹּבְרֵ֣י שָׁ֭לוֹם עִם־ רֵֽעֵיהֶ֑ם וְ֝רָעָ֗ה בִּלְבָבָֽם",
+      "transliteration": "'al- tim.she.Khe.ni 'im- re.sha.'Im ve.'im- po.'a.Lei 'A.ven doe.Rei Sha.lom 'im- re.'ei.Hem ve.ra.'Ah bil.va.Vam",
+      "literalGloss": "may not you drag away u/z wicked people u/z those who do of wickedness who speak of peace u/z neighbors zło is in",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.28.4",
+      "verseId": "PSA.28.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תֶּן־ לָהֶ֣ם כְּפָעֳלָם֮ וּכְרֹ֪עַ מַֽעַלְלֵ֫יהֶ֥ם כְּמַעֲשֵׂ֣ה יְ֭דֵיהֶם תֵּ֣ן לָהֶ֑ם הָשֵׁ֖ב גְּמוּלָ֣ם לָהֶֽם",
+      "transliteration": "ten- la.Hem ke.fo.'o.Lam u.khe.Ro.a' ma.'a.Lei.Hem ke.ma.'a.Seh Ye.dei.hem ten la.Hem ha.Shev ge.mu.Lam la.Hem",
+      "literalGloss": "requite to according to according to deeds according to hands requite to repay recompense to",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.28.5",
+      "verseId": "PSA.28.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּ֤י לֹ֤א יָבִ֡ינוּ אֶל־ פְּעֻלֹּ֣ת יְ֭הוָה וְאֶל־ מַעֲשֵׂ֣ה יָדָ֑יו יֶ֝הֶרְסֵ֗ם וְלֹ֣א יִבְנֵֽם",
+      "transliteration": "ki lo' ya.Vi.nu 'el- pe.'u.Lot Yah.weh ve.'el- ma.'a.Seh ya.Dav ye.her.Sem ve.Lo' yiv.Nem",
+      "literalGloss": "for not they consider to the deeds of Yahweh to the work of hands he will tear down not he will rebuild",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.28.6",
+      "verseId": "PSA.28.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בָּר֥וּךְ יְהוָ֑ה כִּי־ שָׁ֝מַע ק֣וֹל תַּחֲנוּנָֽי",
+      "transliteration": "ba.Rukh Yah.weh ki.Sha- Sha.ma' Kol ta.cha.nu.Nai",
+      "literalGloss": "be blessed Yahweh for he has heard the sound of supplications",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.28.7",
+      "verseId": "PSA.28.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהוָ֤ה׀ עֻזִּ֥י וּמָגִנִּי֮ בּ֤וֹ בָטַ֥ח לִבִּ֗י וְֽנֶ֫עֱזָ֥רְתִּי וַיַּעֲלֹ֥ז לִבִּ֑י וּֽמִשִּׁירִ֥י אֲהוֹדֶֽנּוּ",
+      "transliteration": "Yah.weh 'u.Zi u.ma.gi.Ni bo va.Tach li.Bi ve.Ne.'e.Za.re.ti vai.ya.'a.Loz li.Bi u.mi.shi.Ri 'a.ho.De.nu",
+      "literalGloss": "Yahweh is strength shield w it has trusted serce I was helped it exulted serce from I will give thanks to",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.28.8",
+      "verseId": "PSA.28.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהוָ֥ה עֹֽז־ לָ֑מוֹ וּמָ֘ע֤וֹז יְשׁוּע֖וֹת מְשִׁיח֣וֹ הֽוּא",
+      "transliteration": "Yah.weh 'oz- la.mo u.Ma.'oz ye.shu.'ot me.shi.Cho Hu'",
+      "literalGloss": "Yahweh is strength of is the refuge of the salvations of anointed he",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.28.9",
+      "verseId": "PSA.28.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הוֹשִׁ֤יעָה׀ אֶת־ עַמֶּ֗ךָ וּבָרֵ֥ךְ אֶת־ נַחֲלָתֶ֑ךָ וּֽרְעֵ֥ם וְ֝נַשְּׂאֵ֗ם עַד־ הָעוֹלָֽם",
+      "transliteration": "ho.Shi.'ah 'et- 'a.Me.kha u.va.Rekh 'et- na.cha.la.Te.kha u.re.'Em ve.na.se.'Em 'ad- ha.'o.Lam",
+      "literalGloss": "save obj. lud/ludzie bless obj. inheritance pasterz carry until [ten/ta/to]",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa28.devir",
+      "term": "דְּבִיר קָדְשֶׁךָ",
+      "verseRefs": [
+        "PSA.28.2"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Podniesienie rąk ku devîr („Miejscu Najświętszemu”) wyraża całkowitą bezradność i oczekiwanie na głos z obecności Boga."
+    },
+    {
+      "id": "study.psa28.raah_nasa",
+      "term": "וּרְעֵם וְנַשְּׂאֵם",
+      "verseRefs": [
+        "PSA.28.9"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Dwa pasterskie czasowniki na zakończenie psalmu: „paś ich” (רָעָה) i „noś ich na ramionach” (נָשָׂא), jak pasterz niosący słabe owce (por. Iz 40,11)."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.28.8.lamo",
+      "verseId": "PSA.28.8",
+      "title": "Ps 28,8: WLC לָמוֹ („dla nich”) vs LXX/część rkp. („dla Swojego ludu”)",
+      "note": "WLC czyta zaimek לָמוֹ („dla nich / dla swoich”); LXX (τοῦ λαοῦ αὐτοῦ) i część świadectw precyzują „Swojego ludu”."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.28.1-9",
+      "verseRange": "1–9",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy po prośbie o ratunek umiem zatrzymać się w dziękczynieniu, gdy PAN już odpowiedział?",
+      "guidance": "Psalm 28 przechodzi od lęku przed milczeniem Boga do wybuchu radości serca, a na końcu rozszerza modlitwę na cały lud.",
+      "prayerFocus": "PANIE, moja Siło i Tarczo, dziękuję Ci, że słyszysz głos mojego błagania — paś i noś nas na wieki."
+    }
+  ],
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "Wołanie do Skały o odpowiedź i rozróżnienie losu"
+    },
+    {
+      "verseNumber": 6,
+      "title": "Dziękczynienie wysłuchanego serca i modlitwa za lud"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.28.2",
+      "text": "Hebrajskie דְּבִיר (devîr) oznacza najświętsze miejsce świątyni — Miejsce Najświętsze (1 Krl 6,16)."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "verseId": "PSA.28.8",
+      "text": "W WLC לָמוֹ („dla nich”, w odniesieniu do ludu); kilka rękopisów hebrajskich i LXX czytają לְעַמּוֹ („dla Swojego ludu”)."
+    }
+  ]
+}

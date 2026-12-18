@@ -1,7 +1,31 @@
 {
-  "lastPromotedIndex": 19,
-  "lastPromotedDate": "2026-12-14",
+  "lastPromotedIndex": 0,
+  "lastPromotedDate": "2026-12-17",
   "history": [
+    {
+      "date": "2026-12-17",
+      "channelName": "Polskie Radio CC",
+      "handle": "@RadioChristianCulture",
+      "url": "https://www.youtube.com/@RadioChristianCulture/live",
+      "results": {
+        "lumina": {
+          "status": "published",
+          "docId": "ga46lW8YXkr5mX1H7530"
+        },
+        "x": {
+          "status": "error",
+          "error": "page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-testid=\"tweetTextarea_0\"], div[role=\"textbox\"][contenteditable=\"true\"]') to be visible\u001b[22m\n"
+        },
+        "fb": {
+          "status": "skipped_disabled",
+          "reason": "fb_disabled_by_owner_20261124"
+        },
+        "wa": {
+          "status": "queued",
+          "targets": 3
+        }
+      }
+    },
     {
       "date": "2026-12-14",
       "channelName": "Personality Plus",

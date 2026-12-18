@@ -1,6 +1,72 @@
 {
   "entries": [
     {
+      "timestamp": "2026-12-18T05:04:05.962Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "Bing Direct",
+      "httpStatus": 200,
+      "urlCount": 632
+    },
+    {
+      "timestamp": "2026-12-18T05:04:05.404Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "IndexNow Global",
+      "httpStatus": 200,
+      "urlCount": 632
+    },
+    {
+      "timestamp": "2026-12-18T05:04:04.270Z",
+      "level": "INFO",
+      "event": "INDEXNOW_ENQUEUED",
+      "count": 25,
+      "sampleUrls": [
+        "https://polskieradio.cc/finanse/cbdc-prawo-niedzielne-apokalipsa-13",
+        "https://polskieradio.cc/finanse",
+        "https://polskieradio.cc/finanse/ile-kosztuje-grudniowa-perfekcja-budzet-emocjonalny-rodziny",
+        "https://polskieradio.cc/news/kiedy-dom-pachnie-ciastem-ale-brakuje-w-nim-pokoju",
+        "https://polskieradio.cc/news/dziecko-po-rozwodzie-w-swieta-jak-nie-zmuszac-do-wybierania-strony"
+      ]
+    },
+    {
+      "timestamp": "2026-12-18T05:02:57.109Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "Bing Direct",
+      "httpStatus": 200,
+      "urlCount": 632
+    },
+    {
+      "timestamp": "2026-12-18T05:02:56.563Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMIT_SUCCESS",
+      "endpoint": "IndexNow Global",
+      "httpStatus": 200,
+      "urlCount": 632
+    },
+    {
+      "timestamp": "2026-12-18T05:02:55.278Z",
+      "level": "INFO",
+      "event": "INDEXNOW_SUBMITTED",
+      "httpStatus": 200,
+      "urlCount": 1,
+      "maskedKey": "cc77...8e"
+    },
+    {
+      "timestamp": "2026-12-18T05:02:53.911Z",
+      "level": "INFO",
+      "event": "INDEXNOW_ENQUEUED",
+      "count": 25,
+      "sampleUrls": [
+        "https://polskieradio.cc/finanse/cbdc-prawo-niedzielne-apokalipsa-13",
+        "https://polskieradio.cc/finanse",
+        "https://polskieradio.cc/finanse/ile-kosztuje-grudniowa-perfekcja-budzet-emocjonalny-rodziny",
+        "https://polskieradio.cc/news/kiedy-dom-pachnie-ciastem-ale-brakuje-w-nim-pokoju",
+        "https://polskieradio.cc/news/dziecko-po-rozwodzie-w-swieta-jak-nie-zmuszac-do-wybierania-strony"
+      ]
+    },
+    {
       "timestamp": "2026-12-17T05:05:26.604Z",
       "level": "INFO",
       "event": "INDEXNOW_SUBMIT_SUCCESS",

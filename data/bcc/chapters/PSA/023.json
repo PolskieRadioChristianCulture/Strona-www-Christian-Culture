@@ -1,0 +1,272 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmow",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 23",
+  "chapter": 23,
+  "chapterTitle": "Psalm 23",
+  "expectedVerseCount": 6,
+  "edition": "bcc-pl",
+  "revision": "0.6.0",
+  "status": "draft",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": false,
+  "allowUnreviewedPreview": false,
+  "allowUnreviewedPublication": false,
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-17",
+  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów), bezpośredni przekład z hebrajskiego WLC / OSHB (BCC-DEC-002, BCC-DEC-004, BCC-DEC-005), oczekuje na przegląd L0 i niezależną recenzję.",
+  "ketivQereAuditStatus": "COMPLETE_LOCAL_WLC",
+  "superscription": {
+    "text": "Psalm Dawida.",
+    "hebrewFocus": "מִזְמ֥וֹר לְדָוִ֑ד",
+    "transliteration": "miz.Mor le.da.Vid",
+    "literalGloss": "a psalm of",
+    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_23.json)."
+  },
+  "verses": [
+    {
+      "id": "PSA.23.1",
+      "number": 1,
+      "text": "PAN jest moim Pasterzem — niczego mi nie zabraknie.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.23.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa23.roee"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.23.1-6"
+      ],
+      "pericope": "Dobry Pasterz i droga przez dolinę cienia",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.23.2",
+      "number": 2,
+      "text": "Na zielonych pastwiskach pozwala mi odpoczywać, nad wody cichego wytchnienia mnie prowadzi.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.23.2"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.23.1-6"
+      ]
+    },
+    {
+      "id": "PSA.23.3",
+      "number": 3,
+      "text": "Pokrzepia moją duszę; prowadzi mnie po ścieżkach sprawiedliwości ze względu na Swoje imię.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.23.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.23.1-6"
+      ]
+    },
+    {
+      "id": "PSA.23.4",
+      "number": 4,
+      "text": "Choćbym nawet szedł doliną głębokiego cienia, nie ulęknę się zła, bo Ty jesteś ze mną; Twoja laska i Twój kij — one mnie pocieszają.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.23.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa23.tzalmavet"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.23.1-6"
+      ],
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.23.5",
+      "number": 5,
+      "text": "Zastawiasz przede mną stół na oczach moich wrogów; namaściłeś olejkiem moją głowę, mój kielich jest przepełniony.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.23.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.23.1-6"
+      ],
+      "pericope": "Zastawiony stół i mieszkanie w domu PANA",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.23.6",
+      "number": 6,
+      "text": "Tak, dobroć i wierna miłość będą podążać za mną przez wszystkie dni mojego życia, i zamieszkam w domu PANA na długie dni.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.23.6"
+      ],
+      "variants": [
+        "variant.PSA.23.6.shavti"
+      ],
+      "studyRefs": [
+        "study.psa23.chesed"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.23.1-6"
+      ],
+      "footnoteRef": 2
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.23.0",
+      "verseId": "PSA.23.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִזְמ֥וֹר לְדָוִ֑ד",
+      "transliteration": "miz.Mor le.da.Vid",
+      "literalGloss": "a psalm of",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.23.1",
+      "verseId": "PSA.23.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהוָ֥ה רֹ֝עִ֗י לֹ֣א אֶחְסָֽר",
+      "transliteration": "Yah.weh ro.'I lo' 'ech.Sar",
+      "literalGloss": "Yahweh is shepherd not I lack",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.23.2",
+      "verseId": "PSA.23.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בִּנְא֣וֹת דֶּ֭שֶׁא יַרְבִּיצֵ֑נִי עַל־ מֵ֖י מְנֻח֣וֹת יְנַהֲלֵֽנִי",
+      "transliteration": "bin.'ot De.she' yar.bi.Tze.ni 'al- mei me.nu.Chot ye.na.ha.Le.ni",
+      "literalGloss": "w grass he makes lie down at waters of rests he leads",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.23.3",
+      "verseId": "PSA.23.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "נַפְשִׁ֥י יְשׁוֹבֵ֑ב יַֽנְחֵ֥נִי בְמַעְגְּלֵי־ צֶ֝֗דֶק לְמַ֣עַן שְׁמֽוֹ",
+      "transliteration": "naf.Shi ye.sho.Vev yan.Che.ni ve.ma'.ge.lei- Tze.dek le.Ma.'an she.Mo",
+      "literalGloss": "self he restores he guides w righteousness for the sake of imię",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.23.4",
+      "verseId": "PSA.23.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "גַּ֤ם כִּֽי־ אֵלֵ֨ךְ בְּגֵ֪יא צַלְמָ֡וֶת לֹא־ אִ֘ירָ֤א רָ֗ע כִּי־ אַתָּ֥ה עִמָּדִ֑י שִׁבְטְךָ֥ וּ֝מִשְׁעַנְתֶּ֗ךָ הֵ֣מָּה יְנַֽחֲמֻֽנִי",
+      "transliteration": "gam ki- 'e.Lekh be.Gei' tzal.Ma.vet lo'- 'i.Ra' Ra' ki- 'a.Tah 'i.ma.Di shiv.te.Kha u.mish.'an.Te.kha He.mah ye.Na.cha.Mu.ni",
+      "literalGloss": "also for I will go w deep darkness not I will fear harm for you are with rod staff they they comfort",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.23.5",
+      "verseId": "PSA.23.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תַּעֲרֹ֬ךְ לְפָנַ֨י׀ שֻׁלְחָ֗ן נֶ֥גֶד צֹרְרָ֑י דִּשַּׁ֖נְתָּ בַשֶּׁ֥מֶן רֹ֝אשִׁ֗י כּוֹסִ֥י רְוָיָֽה",
+      "transliteration": "ta.'a.Rokh le.fa.Nai shul.Chan Ne.ged tzo.re.Rai di.Shan.ta va.She.men ro.Shi ko.Si re.va.Yah",
+      "literalGloss": "you arrange to a table before opposers you have refreshed with the głowa cup is saturation",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.23.6",
+      "verseId": "PSA.23.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַ֤ךְ׀ ט֤וֹב וָחֶ֣סֶד יִ֭רְדְּפוּנִי כָּל־ יְמֵ֣י חַיָּ֑י וְשַׁבְתִּ֥י בְּבֵית־ יְ֝הוָ֗ה לְאֹ֣רֶךְ יָמִֽים",
+      "transliteration": "'akh Tov va.Che.sed Yir.de.fu.ni kol- ye.Mei chai.Yai ve.shav.Ti be.veit- Yah.weh le.'O.rekh ya.Mim",
+      "literalGloss": "surely dobry covenant loyalty they will pursue all the days of życie I will return w Yahweh for days",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa23.roee",
+      "term": "יְהוָה רֹעִי (YHWH rōʿî)",
+      "verseRefs": [
+        "PSA.23.1"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Intymne wyznanie osobowej opieki Boga: „PAN jest moim Pasterzem” (por. J 10,11). Czasownik רָבַץ w Hiphil (w. 2) ukazuje pasterza dającego stadu bezpieczny odpoczynek."
+    },
+    {
+      "id": "study.psa23.tzalmavet",
+      "term": "גֵּיא צַלְמָוֶת (gêʾ ṣalmāwet)",
+      "verseRefs": [
+        "PSA.23.4"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Wyraz przechodzi z mówienia o PANU („On”) na bezpośredni szept do PANA („Ty jesteś ze mną”) właśnie w ciemnej dolinie."
+    },
+    {
+      "id": "study.psa23.chesed",
+      "term": "טוֹב וָחֶסֶד (ṭôv wāḥesed) i וְשַׁבְתִּי",
+      "verseRefs": [
+        "PSA.23.6"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Czasownik רָדַף („ścigać / podążać nieustannie”) przedstawia dobroć i wierną miłość PANA jako nieodstępnych towarzyszy pielgrzyma aż do domu Ojca."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.23.6.shavti",
+      "verseId": "PSA.23.6",
+      "title": "Ps 23,6: WLC וְשַׁבְתִּי („powrócę / zamieszkam”) vs LXX („abym mieszkał”)",
+      "note": "Forma spółgłoskowa dopuszcza rozumienie „zamieszkam” (od yāšav) lub „powrócę” (od šûv); LXX oddaje κατοικεῖν με („abym mieszkał”)."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.23.1-6",
+      "verseRange": "1–6",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy w ciemnej dolinie przechodzę z mówienia „o Bogu” na rozmowę wprost z Nim: „Ty jesteś ze mną”?",
+      "guidance": "Psalm 23 nie obiecuje życia bez ciemnych dolin i wrogów, lecz obecność Pasterza, który idzie obok i prowadzi aż do Swojego domu.",
+      "prayerFocus": "PANIE, mój Pasterzu, prowadź mnie dziś Twoją ścieżką i pozwól ufać, że jesteś ze mną w każdym cieniu."
+    }
+  ],
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "Dobry Pasterz i droga przez dolinę cienia"
+    },
+    {
+      "verseNumber": 5,
+      "title": "Zastawiony stół i mieszkanie w domu PANA"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.23.4",
+      "text": "Hebrajskie צַלְמָוֶת (ṣalmāwet) znaczy „głęboki cień / najgęstszy mrok”, a w tradycji odczytywane jest także jako „cień śmierci”."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "verseId": "PSA.23.6",
+      "text": "Czasownik וְשַׁבְתִּי może wywodzić się od יָשַׁב („zamieszkam / będę przebywał”) albo שׁוּב („powrócę, aby przebywać”). Rdzeń חֶסֶד (ḥesed) oznacza wierną miłość przymierza."
+    }
+  ]
+}

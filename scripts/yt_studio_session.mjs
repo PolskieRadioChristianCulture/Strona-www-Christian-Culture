@@ -253,6 +253,10 @@ export async function launchStudio({ headless = true, lockWaitMs = Number(proces
     }
   };
 
+  const attachDialogGuard = (p) => p.on('dialog', d => d.accept().catch(() => {}));
+  ctx.on('page', attachDialogGuard);
+  for (const p of ctx.pages()) attachDialogGuard(p);
+
   const page = ctx.pages()[0] || await ctx.newPage();
   return { ctx, page };
 }

@@ -1,0 +1,1366 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmow",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 18",
+  "chapter": 18,
+  "chapterTitle": "Psalm 18",
+  "expectedVerseCount": 50,
+  "edition": "bcc-pl",
+  "revision": "0.6.0",
+  "status": "draft",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": false,
+  "allowUnreviewedPreview": false,
+  "allowUnreviewedPublication": false,
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-17",
+  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów), bezpośredni przekład z hebrajskiego WLC / OSHB (BCC-DEC-002, BCC-DEC-004, BCC-DEC-005), oczekuje na przegląd L0 i niezależną recenzję.",
+  "ketivQereAuditStatus": "COMPLETE_LOCAL_WLC",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Słudze PANA, Dawidowi, który wypowiedział do PANA słowa tej pieśni w dniu, gdy PAN wyrwał go z ręki wszystkich jego wrogów i z dłoni Saula.",
+    "hebrewFocus": "לַמְנַצֵּ֤חַ׀ לְעֶ֥בֶד יְהוָ֗ה לְדָ֫וִ֥ד אֲשֶׁ֤ר דִּבֶּ֨ר׀ לַיהוָ֗ה אֶת־ דִּ֭בְרֵי הַשִּׁירָ֣ה הַזֹּ֑את בְּי֤וֹם הִֽצִּיל־ יְהוָ֘ה אוֹת֥וֹ מִכַּ֥ף כָּל־ אֹ֝יְבָ֗יו וּמִיַּ֥ד שָׁאֽוּל",
+    "transliteration": "lam.na.Tze.ach le.'E.ved Yah.weh le.Da.Vid 'a.Sher di.Ber la.Yah.weh 'et- Div.rei ha.shi.Rah ha.Zot be.Yom hi.tzil- Yah.weh 'o.To mi.Kaf kol- 'o.ye.Vav u.mi.Yad sha.'Ul",
+    "literalGloss": "to the of Yahweh of who he spoke to obj. the words of [ten/ta/to] [ten/ta/to] on when he delivered Yahweh obj. from all enemies from Saul",
+    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_18.json); w WLC część wersetu 18,1. Paralela w 2 Sm 22."
+  },
+  "verses": [
+    {
+      "id": "PSA.18.1",
+      "number": 1,
+      "text": "I powiedział: „Kocham Cię czule, PANIE, mocy moja!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.1"
+      ],
+      "variants": [
+        "variant.PSA.18.1.title"
+      ],
+      "studyRefs": [
+        "study.psa18.racham"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.18.1-19"
+      ],
+      "pericope": "Wyznanie miłości do PANA — Skały i Twierdzy",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.18.2",
+      "number": 2,
+      "text": "PAN jest moją skałą, moją twierdzą i moim wybawcą; mój Bóg jest moją opoką, w Nim szukam schronienia — moją tarczą, rogiem mojego zbawienia i moją warownią.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.2"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.1-19"
+      ]
+    },
+    {
+      "id": "PSA.18.3",
+      "number": 3,
+      "text": "Godnego chwały wzywam PANA i od moich wrogów zostaję wybawiony.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.1-19"
+      ]
+    },
+    {
+      "id": "PSA.18.4",
+      "number": 4,
+      "text": "Opasały mnie więzy śmierci, a potoki zguby napełniły mnie grozą;",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.1-19"
+      ],
+      "pericope": "Wołanie z otchłani i zstąpienie Boga w burzy",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.18.5",
+      "number": 5,
+      "text": "więzy Szeolu oplotły mnie, zastąpiły mi drogę sidła śmierci.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa18.sheol"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.18.1-19"
+      ]
+    },
+    {
+      "id": "PSA.18.6",
+      "number": 6,
+      "text": "W moim udręczeniu wzywałem PANA i do mojego Boga wołałem o pomoc; usłyszał mój głos ze Swojej świątyni, a mój krzyk o ratunek dotarł przed Jego oblicze, do Jego uszu.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.6"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.1-19"
+      ]
+    },
+    {
+      "id": "PSA.18.7",
+      "number": 7,
+      "text": "Wtedy ziemia zakołysała się i zatrzęsła, a fundamenty gór zadrżały i zachwiały się, bo zapłonął gniewem.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.7"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.1-19"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.18.8",
+      "number": 8,
+      "text": "Uniósł się dym z Jego nozdrzy, a z Jego ust ogień pochłaniający; rozżarzyły się od Niego węgle.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.8"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.1-19"
+      ]
+    },
+    {
+      "id": "PSA.18.9",
+      "number": 9,
+      "text": "Nachylił niebiosa i zstąpił, a gęsta ciemność była pod Jego stopami.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.9"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.1-19"
+      ]
+    },
+    {
+      "id": "PSA.18.10",
+      "number": 10,
+      "text": "Dosiadł cheruba i poszybował, mknął na skrzydłach wiatru.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.10"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.1-19"
+      ]
+    },
+    {
+      "id": "PSA.18.11",
+      "number": 11,
+      "text": "Ciemność uczynił Swoją zasłoną wokół Siebie — Swoim namiotem z ciemnych wód i gęstych obłoków.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.11"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.1-19"
+      ]
+    },
+    {
+      "id": "PSA.18.12",
+      "number": 12,
+      "text": "Od blasku przed Nim przeszły Jego obłoki: grad i rozżarzone węgle.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.12"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.1-19"
+      ]
+    },
+    {
+      "id": "PSA.18.13",
+      "number": 13,
+      "text": "Zagrzmiał w niebiosach PAN, a Najwyższy wydał Swój głos: grad i rozżarzone węgle.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.13"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.1-19"
+      ]
+    },
+    {
+      "id": "PSA.18.14",
+      "number": 14,
+      "text": "Wypuścił Swoje strzały i rozproszył ich; cisnął wiele błyskawic i wprawił ich w popłoch.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.14"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.1-19"
+      ]
+    },
+    {
+      "id": "PSA.18.15",
+      "number": 15,
+      "text": "Ukazały się koryta wód i odsłoniły się posady świata od Twojego gromienia, PANIE, od podmuchu tchnienia Twoich nozdrzy.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.15"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.1-19"
+      ]
+    },
+    {
+      "id": "PSA.18.16",
+      "number": 16,
+      "text": "Wyciągnął rękę z wysoka i chwycił mnie, wyciągnął mnie z wielkich wód.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.16"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.1-19"
+      ],
+      "pericope": "Wyciągnięcie z wielkich wód i wierność PANA",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.18.17",
+      "number": 17,
+      "text": "Wyrwał mnie od mojego potężnego wroga i od tych, którzy mnie nienawidzą, bo byli silniejsi ode mnie.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.17"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.1-19"
+      ]
+    },
+    {
+      "id": "PSA.18.18",
+      "number": 18,
+      "text": "Zaskoczyli mnie w dniu mojej klęski, lecz PAN stał się dla mnie oparciem.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.18"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.1-19"
+      ]
+    },
+    {
+      "id": "PSA.18.19",
+      "number": 19,
+      "text": "Wyprowadził mnie na szeroką przestrzeń, ocalił mnie, bo ma we mnie upodobanie.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.19"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.1-19"
+      ]
+    },
+    {
+      "id": "PSA.18.20",
+      "number": 20,
+      "text": "PAN wynagrodził mnie według mojej sprawiedliwości, odpłacił mi według czystości moich rąk,",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.20"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.18.21",
+      "number": 21,
+      "text": "bo strzegłem dróg PANA i nie odstąpiłem niegodziwie od mojego Boga.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.21"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ]
+    },
+    {
+      "id": "PSA.18.22",
+      "number": 22,
+      "text": "Bo wszystkie Jego wyroki były przede mną, a Jego ustaw nie odsuwałem od siebie.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.22"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ]
+    },
+    {
+      "id": "PSA.18.23",
+      "number": 23,
+      "text": "Byłem nienaganny wobec Niego i wystrzegałem się mojej winy.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.23"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ]
+    },
+    {
+      "id": "PSA.18.24",
+      "number": 24,
+      "text": "Dlatego PAN odpłacił mi według mojej sprawiedliwości, według czystości moich rąk przed Jego oczami.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.24"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ]
+    },
+    {
+      "id": "PSA.18.25",
+      "number": 25,
+      "text": "Z wiernym okazujesz się wierny, z człowiekiem nienagannym postępujesz nienagannie,",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.25"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ],
+      "pericope": "Wzajemność Bożych dróg i moc w boju",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.18.26",
+      "number": 26,
+      "text": "z czystym jesteś czysty, a wobec przewrotnego okazujesz się przebiegły.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.26"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ]
+    },
+    {
+      "id": "PSA.18.27",
+      "number": 27,
+      "text": "Bo Ty wybawiasz lud uciśniony, a oczy wyniosłe poniżasz.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.27"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ]
+    },
+    {
+      "id": "PSA.18.28",
+      "number": 28,
+      "text": "Bo Ty zapalasz moją lampę; PAN, mój Bóg, rozświetla moją ciemność.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.28"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ]
+    },
+    {
+      "id": "PSA.18.29",
+      "number": 29,
+      "text": "Bo z Tobą rozbijam oddział zbrojny, a z moim Bogiem przeskakuję mur.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.29"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ]
+    },
+    {
+      "id": "PSA.18.30",
+      "number": 30,
+      "text": "Bóg — doskonała jest Jego droga! Słowo PANA jest wypróbowane w ogniu; On jest tarczą dla wszystkich, którzy w Nim szukają schronienia.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.30"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.18.31",
+      "number": 31,
+      "text": "Bo któż jest Bogiem oprócz PANA? I któż jest Skałą, jeśli nie nasz Bóg?",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.31"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ]
+    },
+    {
+      "id": "PSA.18.32",
+      "number": 32,
+      "text": "To Bóg przepasuje mnie mocą i czyni doskonałą moją drogę.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.32"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ]
+    },
+    {
+      "id": "PSA.18.33",
+      "number": 33,
+      "text": "Uczynił moje nogi jak nogi łań i postawił mnie na moich wyżynach.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.33"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ]
+    },
+    {
+      "id": "PSA.18.34",
+      "number": 34,
+      "text": "Ćwiczy moje ręce do walki, tak że moje ramiona napinają łuk z brązu.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.34"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ]
+    },
+    {
+      "id": "PSA.18.35",
+      "number": 35,
+      "text": "Dałeś mi tarczę Twojego zbawienia, Twoja prawica mnie podtrzymała, a Twoja łagodna pokora uczyniła mnie wielkim.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.35"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa18.anavah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ],
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.18.36",
+      "number": 36,
+      "text": "Rozszerzyłeś przestrzeń dla mojego kroku pode mną i nie zachwiały się moje kostki.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.36"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ]
+    },
+    {
+      "id": "PSA.18.37",
+      "number": 37,
+      "text": "Ścigałem moich wrogów i dopadłem ich, i nie zawróciłem, aż ich wyniszczyłem.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.37"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.18.38",
+      "number": 38,
+      "text": "Rozgromiłem ich, tak że nie zdołali powstać; upadli pod moje stopy.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.38"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ]
+    },
+    {
+      "id": "PSA.18.39",
+      "number": 39,
+      "text": "Przepasałeś mnie mocą do bitwy, powaliłeś pode mnie tych, którzy powstali przeciwko mnie.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.39"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ]
+    },
+    {
+      "id": "PSA.18.40",
+      "number": 40,
+      "text": "Moich wrogów zmusiłeś do odwrócenia się plecami, a tych, którzy mnie nienawidzą — wygubiłem.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.40"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ]
+    },
+    {
+      "id": "PSA.18.41",
+      "number": 41,
+      "text": "Wołali o ratunek, lecz nie było wybawcy — do PANA, lecz im nie odpowiedział.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.41"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ]
+    },
+    {
+      "id": "PSA.18.42",
+      "number": 42,
+      "text": "Starłem ich na proch przed wiatrem, jak błoto uliczne ich wyrzuciłem.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.42"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ]
+    },
+    {
+      "id": "PSA.18.43",
+      "number": 43,
+      "text": "Wyrwałeś mnie ze sporów ludu, ustanowiłeś mnie głową narodów; lud, którego nie znałem, będzie mi służył.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.43"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ]
+    },
+    {
+      "id": "PSA.18.44",
+      "number": 44,
+      "text": "Na sam dźwięk ucha będą mi posłuszni; cudzoziemcy będą mi okazywać uległość.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.44"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ]
+    },
+    {
+      "id": "PSA.18.45",
+      "number": 45,
+      "text": "Cudzoziemcy opadną z sił i wyjdą drżąc ze swoich warowni.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.45"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ]
+    },
+    {
+      "id": "PSA.18.46",
+      "number": 46,
+      "text": "Żyje PAN i niech będzie błogosławiona moja Skała! Niech będzie wywyższony Bóg mojego zbawienia —",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.46"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ],
+      "pericope": "Uwielbienie żywego Boga wśród narodów",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.18.47",
+      "number": 47,
+      "text": "Bóg, który daje mi odpłatę i poddaje pode mnie ludy,",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.47"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ]
+    },
+    {
+      "id": "PSA.18.48",
+      "number": 48,
+      "text": "który wyrywa mnie od moich wrogów! Tak, wywyższasz mnie ponad tych, którzy powstają przeciwko mnie, od człowieka przemocy mnie ocalasz.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.48"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ]
+    },
+    {
+      "id": "PSA.18.49",
+      "number": 49,
+      "text": "Dlatego będę Ci dziękował wśród narodów, PANIE, i Twojemu imieniu będę śpiewał psalmy!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.49"
+      ],
+      "variants": [
+        "variant.PSA.18.49.nt"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ]
+    },
+    {
+      "id": "PSA.18.50",
+      "number": 50,
+      "text": "On daje wielkie wybawienia Swojemu królowi i okazuje wierną miłość Swojemu pomazańcowi — Dawidowi i jego potomstwu na wieki.”",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.18.50"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.18.20-50"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.18.0",
+      "verseId": "PSA.18.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּ֤חַ׀ לְעֶ֥בֶד יְהוָ֗ה לְדָ֫וִ֥ד אֲשֶׁ֤ר דִּבֶּ֨ר׀ לַיהוָ֗ה אֶת־ דִּ֭בְרֵי הַשִּׁירָ֣ה הַזֹּ֑את בְּי֤וֹם הִֽצִּיל־ יְהוָ֘ה אוֹת֥וֹ מִכַּ֥ף כָּל־ אֹ֝יְבָ֗יו וּמִיַּ֥ד שָׁאֽוּל",
+      "transliteration": "lam.na.Tze.ach le.'E.ved Yah.weh le.Da.Vid 'a.Sher di.Ber la.Yah.weh 'et- Div.rei ha.shi.Rah ha.Zot be.Yom hi.tzil- Yah.weh 'o.To mi.Kaf kol- 'o.ye.Vav u.mi.Yad sha.'Ul",
+      "literalGloss": "to the of Yahweh of who he spoke to obj. the words of [ten/ta/to] [ten/ta/to] on when he delivered Yahweh obj. from all enemies from Saul",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.1",
+      "verseId": "PSA.18.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַיֹּאמַ֡ר אֶרְחָמְךָ֖ יְהוָ֣ה חִזְקִֽי",
+      "transliteration": "vai.yo.Mar 'er.cha.me.Kha Yah.weh chiz.Ki",
+      "literalGloss": "he said I love O Yahweh strength",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.2",
+      "verseId": "PSA.18.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהוָ֤ה׀ סַֽלְעִ֥י וּמְצוּדָתִ֗י וּמְפַ֫לְטִ֥י אֵלִ֣י צ֭וּרִי אֶֽחֱסֶה־ בּ֑וֹ מָֽגִנִּ֥י וְקֶֽרֶן־ יִ֝שְׁעִ֗י מִשְׂגַּבִּֽי",
+      "transliteration": "Yah.weh sal.'I u.me.tzu.da.Ti u.me.Fal.Ti 'e.Li Tzu.ri 'e.che.seh- bo ma.gi.Ni ve.ke.ren- yish.'I mis.ga.Bi",
+      "literalGloss": "Yahweh is rock stronghold deliverer God is rock whom I take refuge w shield the horn of zbawienie refuge",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.3",
+      "verseId": "PSA.18.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מְ֭הֻלָּל אֶקְרָ֣א יְהוָ֑ה וּמִן־ אֹ֝יְבַ֗י אִוָּשֵֽׁעַ",
+      "transliteration": "Me.hu.lol 'ek.Ra' Yah.weh u.min- 'o.ye.Vai 'i.va.She.a'",
+      "literalGloss": "the one to be praised I call out to Yahweh from enemies I am delivered",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.4",
+      "verseId": "PSA.18.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֲפָפ֥וּנִי חֶבְלֵי־ מָ֑וֶת וְֽנַחֲלֵ֖י בְלִיַּ֣עַל יְבַֽעֲתֽוּנִי",
+      "transliteration": "'a.fa.Fu.ni chev.lei- Ma.vet ve.na.cha.Lei ve.li.Ya.'al ye.Va.'a.Tu.ni",
+      "literalGloss": "they encompassed the cords of śmierć the torrents of worthlessness they overwhelmed",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.5",
+      "verseId": "PSA.18.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "חֶבְלֵ֣י שְׁא֣וֹל סְבָב֑וּנִי קִ֝דְּמ֗וּנִי מ֣וֹקְשֵׁי מָֽוֶת",
+      "transliteration": "chev.Lei she.'ol se.va.Vu.ni ki.de.Mu.ni Mok.shei Ma.vet",
+      "literalGloss": "the cords of Sheol they surrounded they confronted the snares of śmierć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.6",
+      "verseId": "PSA.18.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בַּצַּר־ לִ֤י׀ אֶֽקְרָ֣א יְהוָה֮ וְאֶל־ אֱלֹהַ֪י אֲשַׁ֫וֵּ֥עַ יִשְׁמַ֣ע מֵהֵיכָל֣וֹ קוֹלִ֑י וְ֝שַׁוְעָתִ֗י לְפָנָ֤יו׀ תָּב֬וֹא בְאָזְנָֽיו",
+      "transliteration": "ba.tzar- li 'ek.Ra' Yah.weh ve.'el- 'e.lo.Hai 'a.Sha.Ve.a' yish.Ma' me.hei.kha.Lo ko.Li ve.shav.'a.Ti le.fa.Nav ta.Vo' ve.'a.ze.Nav",
+      "literalGloss": "when the to I called out to Yahweh to God I cried for help he heard from voice cry for help to it came w",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.7",
+      "verseId": "PSA.18.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַתִּגְעַ֬שׁ וַתִּרְעַ֨שׁ׀ הָאָ֗רֶץ וּמוֹסְדֵ֣י הָרִ֣ים יִרְגָּ֑זוּ וַ֝יִּתְגָּֽעֲשׁ֗וּ כִּי־ חָ֥רָה לֽוֹ",
+      "transliteration": "va.tig.'Ash va.tir.'Ash ha.'A.retz u.mos.Dei ha.Rim yir.Ga.zu vai.yit.ga.'a.Shu ki- Cha.rah lo",
+      "literalGloss": "it shook it quaked [ten/ta/to] the foundations of the mountains they trembled they shook back and forth for it burned to",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.8",
+      "verseId": "PSA.18.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עָ֘לָ֤ה עָשָׁ֨ן׀ בְּאַפּ֗וֹ וְאֵשׁ־ מִפִּ֥יו תֹּאכֵ֑ל גֶּ֝חָלִ֗ים בָּעֲר֥וּ מִמֶּֽנּוּ",
+      "transliteration": "'a.Lah 'a.Shan be.'a.Po ve.'esh- mi.Piv to.Khel ge.cha.Lim ba.'a.Ru mi.Me.nu",
+      "literalGloss": "it went up smoke w fire from it consumed coals they burned from",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.9",
+      "verseId": "PSA.18.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַיֵּ֣ט שָׁ֭מַיִם וַיֵּרַ֑ד וַ֝עֲרָפֶ֗ל תַּ֣חַת רַגְלָֽיו",
+      "transliteration": "vai.Yet Sha.ma.yim vai.ye.Rad va.'a.ra.Fel Ta.chat rag.Lav",
+      "literalGloss": "he bent down the heavens he came down thick darkness was under feet",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.10",
+      "verseId": "PSA.18.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַיִּרְכַּ֣ב עַל־ כְּ֭רוּב וַיָּעֹ֑ף וַ֝יֵּ֗דֶא עַל־ כַּנְפֵי־ רֽוּחַ",
+      "transliteration": "vai.yir.Kav 'al- Ke.ruv vai.ya.'Of vai.Ye.de' 'al- kan.fei- Ru.ach",
+      "literalGloss": "he rode on a cherub he flew he soared on the wings of the wind",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.11",
+      "verseId": "PSA.18.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יָ֤שֶׁת חֹ֨שֶׁךְ׀ סִתְר֗וֹ סְבִֽיבוֹתָ֥יו סֻכָּת֑וֹ חֶשְׁכַת־ מַ֝֗יִם עָבֵ֥י שְׁחָקִֽים",
+      "transliteration": "Ya.shet Cho.shekh sit.Ro se.vi.vo.Tav su.ka.To chesh.khat- Ma.yim 'a.Vei she.cha.Kim",
+      "literalGloss": "he made ciemność covering around canopy darkness of waters dark clouds of clouds",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.12",
+      "verseId": "PSA.18.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִנֹּ֗גַהּ נֶ֫גְדּ֥וֹ עָבָ֥יו עָבְר֑וּ בָּ֝רָ֗ד וְגַֽחֲלֵי־ אֵֽשׁ",
+      "transliteration": "mi.No.gah neg.Do 'a.Vav 'a.ve.Ru ba.Rad ve.ga.cha.lei- 'Esh",
+      "literalGloss": "from before dark clouds they passed on hail coals of fire",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.13",
+      "verseId": "PSA.18.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַיַּרְעֵ֬ם בַּשָּׁמַ֨יִם׀ יְֽהוָ֗ה וְ֭עֶלְיוֹן יִתֵּ֣ן קֹל֑וֹ בָּ֝רָ֗ד וְגַֽחֲלֵי־ אֵֽשׁ",
+      "transliteration": "vai.yar.'Em ba.sha.Ma.yim Yah.weh Ve.'el.yon yi.Ten ko.Lo ba.Rad ve.ga.cha.lei- 'Esh",
+      "literalGloss": "he thundered in the Yahweh the Most High he gave forth voice hail coals of fire",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.14",
+      "verseId": "PSA.18.14",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַיִּשְׁלַ֣ח חִ֭צָּיו וַיְפִיצֵ֑ם וּבְרָקִ֥ים רָ֝ב וַיְהֻמֵּֽם",
+      "transliteration": "vai.yish.Lach Chi.tzav vay.fi.Tzem u.ve.ra.Kim rav vay.hu.Mem",
+      "literalGloss": "he sent out arrows he scattered lightning flashes he shot he routed",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.15",
+      "verseId": "PSA.18.15",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַיֵּ֤רָא֨וּ׀ אֲפִ֥יקֵי מַ֗יִם וַֽיִּגָּלוּ֮ מוֹסְד֪וֹת תֵּ֫בֵ֥ל מִגַּעֲרָ֣תְךָ֣ יְהוָ֑ה מִ֝נִּשְׁמַ֗ת ר֣וּחַ אַפֶּֽךָ",
+      "transliteration": "vai.Ye.ra.'U 'a.Fi.kei Ma.yim vai.yi.ga.Lu mos.Dot te.Vel mi.ga.'a.Ra.te.kha Yah.weh mi.nish.Mat Ru.ach 'a.Pe.kha",
+      "literalGloss": "they appeared channels of woda they were uncovered the foundations of the world from O Yahweh from the breath of nostrils",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.16",
+      "verseId": "PSA.18.16",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִשְׁלַ֣ח מִ֭מָּרוֹם יִקָּחֵ֑נִי יַֽ֝מְשֵׁ֗נִי מִמַּ֥יִם רַבִּֽים",
+      "transliteration": "yish.Lach Mi.ma.rom yi.ka.Che.ni yam.She.ni mi.Ma.yim ra.Bim",
+      "literalGloss": "he stretched out from he took hold of he drew from many",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.17",
+      "verseId": "PSA.18.17",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יַצִּילֵ֗נִי מֵאֹיְבִ֥י עָ֑ז וּ֝מִשֹּׂנְאַ֗י כִּֽי־ אָמְצ֥וּ מִמֶּֽנִּי",
+      "transliteration": "ya.tzi.Le.ni me.'o.ye.Vi 'Az u.mi.so.ne.'Ai ki- 'a.me.Tzu mi.Me.ni",
+      "literalGloss": "he rescued from strong from for they were too strong for",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.18",
+      "verseId": "PSA.18.18",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְקַדְּמ֥וּנִי בְיוֹם־ אֵידִ֑י וַֽיְהִי־ יְהוָ֖ה לְמִשְׁעָ֣ן לִֽי",
+      "transliteration": "ye.ka.de.Mu.ni ve.yom- 'ei.Di vay.hi- Yah.weh le.mish.'An Li",
+      "literalGloss": "they confronted w calamity he became Yahweh into of",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.19",
+      "verseId": "PSA.18.19",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַיּוֹצִיאֵ֥נִי לַמֶּרְחָ֑ב יְ֝חַלְּצֵ֗נִי כִּ֘י חָ֥פֵֽץ בִּֽי",
+      "transliteration": "vai.yo.tzi.'E.ni la.mer.Chav ye.cha.le.Tze.ni ki Cha.fetz Bi",
+      "literalGloss": "he brought out to the he rescued for he delighted w",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.20",
+      "verseId": "PSA.18.20",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִגְמְלֵ֣נִי יְהוָ֣ה כְּצִדְקִ֑י כְּבֹ֥ר יָ֝דַ֗י יָשִׁ֥יב לִֽי",
+      "transliteration": "yig.me.Le.ni Yah.weh ke.tzid.Ki ke.Vor ya.Dai ya.Shiv Li",
+      "literalGloss": "he has dealt with Yahweh according to according to hands he has repaid to",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.21",
+      "verseId": "PSA.18.21",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּֽי־ שָׁ֭מַרְתִּי דַּרְכֵ֣י יְהוָ֑ה וְלֹֽא־ רָ֝שַׁ֗עְתִּי מֵאֱלֹהָֽי",
+      "transliteration": "ki.Sha- Sha.mar.ti dar.Khei Yah.weh ve.lo'- ra.Sha'.ti me.'e.lo.Hai",
+      "literalGloss": "for I have kept the ways of Yahweh not I have acted wickedly from",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.22",
+      "verseId": "PSA.18.22",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּ֣י כָל־ מִשְׁפָּטָ֣יו לְנֶגְדִּ֑י וְ֝חֻקֹּתָ֗יו לֹא־ אָסִ֥יר מֶֽנִּי",
+      "transliteration": "ki khol- mish.pa.Tav le.neg.Di ve.chu.ko.Tav lo'- 'a.Sir Me.ni",
+      "literalGloss": "for all judgments have been to statutes not I have turned aside from",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.23",
+      "verseId": "PSA.18.23",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וָאֱהִ֣י תָמִ֣ים עִמּ֑וֹ וָ֝אֶשְׁתַּמֵּ֗ר מֵעֲוֹנִֽי",
+      "transliteration": "va.'e.Hi ta.Mim i.Mo va.'esh.ta.Mer me.'a.vo.Ni",
+      "literalGloss": "I have been blameless u/z I have kept myself from",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.24",
+      "verseId": "PSA.18.24",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַיָּֽשֶׁב־ יְהוָ֣ה לִ֣י כְצִדְקִ֑י כְּבֹ֥ר יָ֝דַ֗י לְנֶ֣גֶד עֵינָֽיו",
+      "transliteration": "vai.ya.shev- Yah.weh li khe.tzid.Ki ke.Vor ya.Dai le.Ne.ged 'ei.Nav",
+      "literalGloss": "he has repaid Yahweh to according to according to hands to eyes",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.25",
+      "verseId": "PSA.18.25",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עִם־ חָסִ֥יד תִּתְחַסָּ֑ד עִם־ גְּבַ֥ר תָּ֝מִ֗ים תִּתַּמָּֽם",
+      "transliteration": "'im- cha.Sid tit.cha.Sad 'im- ge.Var ta.Mim ti.ta.Mam",
+      "literalGloss": "u/z a faithful person you show yourself faithful u/z a man of blameless you show yourself blameless",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.26",
+      "verseId": "PSA.18.26",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עִם־ נָבָ֥ר תִּתְבָּרָ֑ר וְעִם־ עִ֝קֵּ֗שׁ תִּתְפַּתָּֽל",
+      "transliteration": "'im- na.Var tit.ba.Rar ve.'im- 'i.Kesh tit.pa.Tal",
+      "literalGloss": "u/z one who purifies himself you show yourself pure u/z a perverse person you show yourself twisted",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.27",
+      "verseId": "PSA.18.27",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּֽי־ אַ֭תָּה עַם־ עָנִ֣י תוֹשִׁ֑יעַ וְעֵינַ֖יִם רָמ֣וֹת תַּשְׁפִּֽיל",
+      "transliteration": "ki- 'A.tah 'am- 'a.Ni to.Shi.a' ve.'ei.Na.yim ra.Mot tash.Pil",
+      "literalGloss": "for you a people afflicted you save eyes uplifted you bring low",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.28",
+      "verseId": "PSA.18.28",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּֽי־ אַ֭תָּה תָּאִ֣יר נֵרִ֑י יְהוָ֥ה אֱ֝לֹהַ֗י יַגִּ֥יהַּ חָשְׁכִּֽי",
+      "transliteration": "ki- 'A.tah ta.'Ir ne.Ri Yah.weh 'e.lo.Hai ya.Gi.ah cha.she.Ki",
+      "literalGloss": "for you you light lamp Yahweh God he lightens ciemność",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.29",
+      "verseId": "PSA.18.29",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּֽי־ בְ֭ךָ אָרֻ֣ץ גְּד֑וּד וּ֝בֵֽאלֹהַ֗י אֲדַלֶּג־ שֽׁוּר",
+      "transliteration": "ki- Ve.kha 'a.Rutz ge.Dud u.ve.lo.Hai 'a.da.leg- Shur",
+      "literalGloss": "for by I run a marauding band by I leap over a wall",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.30",
+      "verseId": "PSA.18.30",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הָאֵל֮ תָּמִ֪ים דַּ֫רְכּ֥וֹ אִמְרַֽת־ יְהוָ֥ה צְרוּפָ֑ה מָגֵ֥ן ה֝֗וּא לְכֹ֤ל׀ הַחֹסִ֬ים בּֽוֹ",
+      "transliteration": "ha.'El ta.Mim dar.Ko 'im.rat- Yah.weh tze.ru.Fah ma.Gen Hu' le.Khol ha.cho.Sim bo",
+      "literalGloss": "[ten/ta/to] is blameless droga the word of Yahweh is refined is a shield he for those w",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.31",
+      "verseId": "PSA.18.31",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּ֤י מִ֣י אֱ֭לוֹהַּ מִבַּלְעֲדֵ֣י יְהוָ֑ה וּמִ֥י צ֝֗וּר זוּלָתִ֥י אֱלֹהֵֽינוּ",
+      "transliteration": "ki mi 'E.lo.ah mi.bal.'a.Dei Yah.weh u.Mi Tzur zu.la.Ti 'e.lo.Hei.nu",
+      "literalGloss": "for who? is God from Yahweh who? is a rock except God",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.32",
+      "verseId": "PSA.18.32",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הָ֭אֵל הַמְאַזְּרֵ֣נִי חָ֑יִל וַיִּתֵּ֖ן תָּמִ֣ים דַּרְכִּֽי",
+      "transliteration": "Ha.'el ham.'a.ze.Re.ni Cha.yil vai.yi.Ten ta.Mim dar.Ki",
+      "literalGloss": "[ten/ta/to] is the strength he has made blameless droga",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.33",
+      "verseId": "PSA.18.33",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מְשַׁוֶּ֣ה רַ֭גְלַי כָּאַיָּל֑וֹת וְעַ֥ל בָּ֝מֹתַ֗י יַעֲמִידֵֽנִי",
+      "transliteration": "me.sha.Veh Rag.lai ka.'ai.ya.Lot ve.'Al ba.mo.Tai ya.'a.mi.De.ni",
+      "literalGloss": "he has made feet like the on high places he has made stand firm",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.34",
+      "verseId": "PSA.18.34",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מְלַמֵּ֣ד יָ֭דַי לַמִּלְחָמָ֑ה וְֽנִחֲתָ֥ה קֶֽשֶׁת־ נְ֝חוּשָׁ֗ה זְרוֹעֹתָֽי",
+      "transliteration": "me.la.Med Ya.dai la.mil.cha.Mah ve.ni.cha.Tah ke.shet- ne.chu.Shah ze.ro.'o.Tai",
+      "literalGloss": "he has trained hands for the it will stretch a bow of bronze arms",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.35",
+      "verseId": "PSA.18.35",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַתִּתֶּן־ לִי֮ מָגֵ֪ן יִ֫שְׁעֶ֥ךָ וִֽימִינְךָ֥ תִסְעָדֵ֑נִי וְֽעַנְוַתְךָ֥ תַרְבֵּֽנִי",
+      "transliteration": "va.ti.ten- li ma.Gen yish.'E.kha vi.mi.ne.Kha tis.'a.De.ni ve.'an.vat.Kha tar.Be.ni",
+      "literalGloss": "you have given to the shield of zbawienie right hand it has supported humility you have made great",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.36",
+      "verseId": "PSA.18.36",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תַּרְחִ֣יב צַעֲדִ֣י תַחְתָּ֑י וְלֹ֥א מָ֝עֲד֗וּ קַרְסֻלָּֽי",
+      "transliteration": "tar.Chiv tza.'a.Di tach.Tai ve.Lo' ma.'a.Du kar.su.Lai",
+      "literalGloss": "you have enlarged steps under not they have slipped ankles",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.37",
+      "verseId": "PSA.18.37",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֶרְדּ֣וֹף א֭וֹיְבַי וְאַשִּׂיגֵ֑ם וְלֹֽא־ אָ֝שׁוּב עַד־ כַּלּוֹתָֽם",
+      "transliteration": "'er.Dof 'oy.vai ve.'a.si.Gem ve.lo'- 'A.shuv 'ad- ka.lo.Tam",
+      "literalGloss": "I pursued enemies I overtook not I returned until destroyed",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.38",
+      "verseId": "PSA.18.38",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֶ֭מְחָצֵם וְלֹא־ יֻ֣כְלוּ ק֑וּם יִ֝פְּל֗וּ תַּ֣חַת רַגְלָֽי",
+      "transliteration": "'Em.cha.tzem ve.lo'- Yukh.lu Kum yi.pe.Lu Ta.chat rag.Lai",
+      "literalGloss": "I shattered not they were able surely to rise they fell under feet",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.39",
+      "verseId": "PSA.18.39",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַתְּאַזְּרֵ֣נִי חַ֭יִל לַמִּלְחָמָ֑ה תַּכְרִ֖יעַ קָמַ֣י תַּחְתָּֽי",
+      "transliteration": "va.te.'a.ze.Re.ni Cha.yil la.mil.cha.Mah takh.Ri.a' ka.Mai tach.Tai",
+      "literalGloss": "you girded strength for the you made bow down those who rose against under",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.40",
+      "verseId": "PSA.18.40",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְֽאֹיְבַ֗י נָתַ֣תָּה לִּ֣י עֹ֑רֶף וּ֝מְשַׂנְאַ֗י אַצְמִיתֵֽם",
+      "transliteration": "ve.'o.ye.Vai na.Ta.tah li 'O.ref u.me.san.'Ai 'atz.mi.Tem",
+      "literalGloss": "enemies you gave to the neck those who hated I destroyed",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.41",
+      "verseId": "PSA.18.41",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְשַׁוְּע֥וּ וְאֵין־ מוֹשִׁ֑יעַ עַל־ יְ֝הוָ֗ה וְלֹ֣א עָנָֽם",
+      "transliteration": "ye.sha.ve.'U ve.'ein- mo.Shi.a' 'al- Yah.weh ve.Lo' 'a.Nam",
+      "literalGloss": "they cried for help there not was a deliverer to Yahweh not he answered",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.42",
+      "verseId": "PSA.18.42",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְֽאֶשְׁחָקֵ֗ם כְּעָפָ֥ר עַל־ פְּנֵי־ ר֑וּחַ כְּטִ֖יט חוּצ֣וֹת אֲרִיקֵֽם",
+      "transliteration": "ve.'esh.cha.Kem ke.'a.Far 'al- pe.nei- Ru.ach ke.Tit chu.Tzot 'a.ri.Kem",
+      "literalGloss": "I crushed like on the face of the wind like the streets I poured out",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.43",
+      "verseId": "PSA.18.43",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תְּפַלְּטֵנִי֮ מֵרִ֪יבֵ֫י עָ֥ם תְּ֭שִׂימֵנִי לְרֹ֣אשׁ גּוֹיִ֑ם עַ֖ם לֹא־ יָדַ֣עְתִּי יַֽעַבְדֽוּנִי",
+      "transliteration": "te.fa.le.te.Ni me.Ri.Vei 'am Te.si.me.ni le.Rosh go.Yim 'am lo'- ya.Da'.ti Ya.'av.Du.ni",
+      "literalGloss": "you delivered from a people you appointed to nations a people which not I knew they serve",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.44",
+      "verseId": "PSA.18.44",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לְשֵׁ֣מַֽע אֹ֭זֶן יִשָּׁ֣מְעוּ לִ֑י בְּנֵֽי־ נֵ֝כָ֗ר יְכַחֲשׁוּ־ לִֽי",
+      "transliteration": "le.She.ma' 'O.zen yi.Sha.me.'u Li be.nei- ne.Khar ye.kha.cha.shu- Li",
+      "literalGloss": "to an ear they become obedient to sons of foreignness they cringe to",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.45",
+      "verseId": "PSA.18.45",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בְּנֵי־ נֵכָ֥ר יִבֹּ֑לוּ וְ֝יַחְרְג֗וּ מִֽמִּסְגְּרֽוֹתֵיהֶֽם",
+      "transliteration": "be.nei- ne.Khar yi.Bo.lu ve.yach.re.Gu Mi.mis.ge.Ro.tei.Hem",
+      "literalGloss": "sons of foreignness they wither they may come trembling from",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.46",
+      "verseId": "PSA.18.46",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "חַי־ יְ֭הוָה וּבָר֣וּךְ צוּרִ֑י וְ֝יָר֗וּם אֱלוֹהֵ֥י יִשְׁעִֽי",
+      "transliteration": "chai- Yah.weh u.va.Rukh tzu.Ri ve.ya.Rum 'e.lo.Hei yish.'I",
+      "literalGloss": "is living Yahweh be blessed rock may he be exalted the God of zbawienie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.47",
+      "verseId": "PSA.18.47",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הָאֵ֗ל הַנּוֹתֵ֣ן נְקָמ֣וֹת לִ֑י וַיַּדְבֵּ֖ר עַמִּ֣ים תַּחְתָּֽי",
+      "transliteration": "ha.'El ha.no.Ten ne.ka.Mot Li vai.yad.Ber 'a.Mim tach.Tai",
+      "literalGloss": "[ten/ta/to] is the vengeances to he has subdued peoples under",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.48",
+      "verseId": "PSA.18.48",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מְפַלְּטִ֗י מֵאֹ֫יְבָ֥י אַ֣ף מִן־ קָ֭מַי תְּרוֹמְמֵ֑נִי מֵאִ֥ישׁ חָ֝מָ֗ס תַּצִּילֵֽנִי",
+      "transliteration": "me.fa.le.Ti me.'O.ye.Vai 'af min- Ka.mai te.ro.Me.ni me.'Ish cha.Mas ta.tzi.Le.ni",
+      "literalGloss": "he has delivered from also more than those who rose against you have exalted from violence you have rescued",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.49",
+      "verseId": "PSA.18.49",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עַל־ כֵּ֤ן׀ אוֹדְךָ֖ בַגּוֹיִ֥ם׀ יְהוָ֑ה וּלְשִׁמְךָ֥ אֲזַמֵּֽרָה",
+      "transliteration": "'al- ken 'od.Kha va.go.Yim Yah.weh u.le.shim.Kha 'a.za.Me.rah",
+      "literalGloss": "there- -fore I will give thanks to among the O Yahweh to I will sing praises",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.18.50",
+      "verseId": "PSA.18.50",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְשׁוּע֪וֹת מַ֫לְכּ֥וֹ וְעֹ֤שֶׂה חֶ֨סֶד׀ לִמְשִׁיח֗וֹ לְדָוִ֥ד וּלְזַרְע֗וֹ עַד־ עוֹלָֽם",
+      "transliteration": "ye.shu.'ot mal.Ko ve.'O.seh Che.sed lim.shi.Cho le.da.Vid u.le.zar.'O 'ad- o.Lam",
+      "literalGloss": "the victories of król he is doing covenant loyalty to to to until perpetuity",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa18.racham",
+      "term": "אֶרְחָמְךָ (ʾerḥāmeḵā — od רָחַם)",
+      "verseRefs": [
+        "PSA.18.1"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Unikalne użycie rdzenia rḥm w Qal: najgłębsze, czułe przywiązanie serca (ten sam rdzeń oznacza też współczucie matczyne/ojcowskie, por. Ps 103,13)."
+    },
+    {
+      "id": "study.psa18.sheol",
+      "term": "חֶבְלֵי שְׁאוֹל (ḥevlê šeʾôl)",
+      "verseRefs": [
+        "PSA.18.5"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Dosłownie „powrozy/pęta Szeolu” — obraz myśliwego lub otchłani pętającej umierającego."
+    },
+    {
+      "id": "study.psa18.anavah",
+      "term": "עַנְוַתְךָ (ʿanwāteḵā)",
+      "verseRefs": [
+        "PSA.18.35"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Rzadkie odniesienie pokory/łagodności (ʿănāwâ) do samego Boga, który pochyla się nad człowiekiem, by go podnieść."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.18.1.title",
+      "verseId": "PSA.18.1",
+      "title": "Ps 18,1: WLC וַיֹּאמַר („I powiedział”) vs 2 Sm 22,1",
+      "note": "W WLC/OSHB słowa „I powiedział” rozpoczynają w. 1 po nagłówku, łącząc pieśń z sytuacją historyczną Dawida."
+    },
+    {
+      "id": "variant.PSA.18.49.nt",
+      "verseId": "PSA.18.49",
+      "title": "Ps 18,49: cytat w Rz 15,9 (LXX)",
+      "note": "Paweł w Rz 15,9 przytacza werset za LXX na świadectwo włączenia narodów do chwalenia Boga."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.18.1-19",
+      "verseRange": "1–19",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy moje wyznanie „Kocham Cię, PANIE” wypływa z doświadczenia Jego ratunku?",
+      "guidance": "Psalm 18 pokazuje Boga, który nie patrzy obojętnie z daleka — na jeden krzyk udręczonego dziecka porusza niebo i ziemię, aby je wyciągnąć z głębokich wód.",
+      "prayerFocus": "Kocham Cię, PANIE, moja Skało i Twierdzo — dziękuję, że zstępujesz tam, gdzie sam nie mam już sił."
+    },
+    {
+      "id": "refl.PSA.18.20-50",
+      "verseRange": "20–50",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy pamiętam, że to Boża łagodność podnosi mnie i rozpala moją lampę?",
+      "guidance": "Dawid nie przypisuje zwycięstwa własnej sile, lecz lampie zapalonej przez Boga i tarczy Jego zbawienia.",
+      "prayerFocus": "PANIE, rozjaśnij dziś moje ciemności i prowadź mnie po doskonałej drodze."
+    }
+  ],
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "Wyznanie miłości do PANA — Skały i Twierdzy"
+    },
+    {
+      "verseNumber": 4,
+      "title": "Wołanie z otchłani i zstąpienie Boga w burzy"
+    },
+    {
+      "verseNumber": 16,
+      "title": "Wyciągnięcie z wielkich wód i wierność PANA"
+    },
+    {
+      "verseNumber": 25,
+      "title": "Wzajemność Bożych dróg i moc w boju"
+    },
+    {
+      "verseNumber": 46,
+      "title": "Uwielbienie żywego Boga wśród narodów"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.18.1",
+      "text": "Czasownik אֶרְחָמְךָ pochodzi od rdzenia רחם („kochać czułą, serdeczną miłością”); w pniu Qal pojawia się w całej Biblii hebrajskiej tylko w tym miejscu."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "verseId": "PSA.18.35",
+      "text": "Wyrażenie וְעַנְוַתְךָ תַרְבֵּנִי bywa tłumaczone jako „Twoja łagodność/pokora (uniżenie się ku mnie) uczyniła mnie wielkim” albo (por. LXX) „Twoje pouczenie/łaskawość”."
+    }
+  ]
+}

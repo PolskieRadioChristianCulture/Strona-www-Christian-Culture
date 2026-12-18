@@ -2,6 +2,40 @@
   "version": "2.1",
   "items": [
     {
+      "id": "social-topic-https-polskieradio-cc-network-f638d788",
+      "format": "16:9",
+      "headline": "CC NETWORK — Oficjalna Sieć Ponad 40 Kanałów Medialnych Christian Culture",
+      "reference": "https://polskieradio.cc/network",
+      "motif": "CC MUSIC & RADIO • STREAM 24/7",
+      "palette": {
+        "bg": "#0B0F19",
+        "text": "#FFFFFF",
+        "accent": "#FF7A00"
+      },
+      "layout": "editorial-topic-card",
+      "emotion": "Prawda",
+      "file": "images/social/generated/topic-network-2f7340ae.jpg",
+      "hash": "f638d788",
+      "createdAt": "2026-12-17T08:31:04.508Z"
+    },
+    {
+      "id": "social-topic-https-polskieradio-cc-hazard-6c594006",
+      "format": "16:9",
+      "headline": "Hazard – jak wyjść z uzależnienia?",
+      "reference": "https://polskieradio.cc/hazard",
+      "motif": "CC POMOC • UZALEŻNIENIA I WYCHODZENIE Z NAŁOGÓW",
+      "palette": {
+        "bg": "#0A111F",
+        "text": "#FFFFFF",
+        "accent": "#C4A35A"
+      },
+      "layout": "help-photo-card",
+      "emotion": "Nadzieja",
+      "file": "images/social/generated/topic-hazard-eea0b915.jpg",
+      "hash": "6c594006",
+      "createdAt": "2026-12-17T07:01:00.687Z"
+    },
+    {
       "id": "social-topic-https-polskieradio-cc-en-burnout-support-d9524063",
       "format": "16:9",
       "headline": "Burnout",

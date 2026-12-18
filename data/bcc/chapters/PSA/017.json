@@ -1,0 +1,509 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmow",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 17",
+  "chapter": 17,
+  "chapterTitle": "Psalm 17",
+  "expectedVerseCount": 15,
+  "edition": "bcc-pl",
+  "revision": "0.6.0",
+  "status": "draft",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": false,
+  "allowUnreviewedPreview": false,
+  "allowUnreviewedPublication": false,
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-17",
+  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów). Uwaga: zawiera werset(y) PSA.17.11, PSA.17.14 z brakiem tokenu Ketiv/Qere w lokalnym data/bible/PSA (status BLOCKED przed in_review).",
+  "ketivQereAuditStatus": "BLOCKED_MISSING_LOCAL_KQ_TOKEN",
+  "blockedVerses": [
+    "PSA.17.11",
+    "PSA.17.14"
+  ],
+  "superscription": {
+    "text": "Modlitwa Dawida.",
+    "hebrewFocus": "תְּפִלָּ֗ה לְדָ֫וִ֥ד",
+    "transliteration": "te.fi.Lah le.Da.Vid",
+    "literalGloss": "a prayer of",
+    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_17.json)."
+  },
+  "verses": [
+    {
+      "id": "PSA.17.1",
+      "number": 1,
+      "text": "Wysłuchaj, PANIE, sprawiedliwości! Zważ na moje wołanie, nakłoń ucha ku mojej modlitwie z warg wolnych od podstępu.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.17.1"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.17.1-9"
+      ],
+      "pericope": "Wołanie o sprawiedliwy sąd i ochronę pod skrzydłami",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.17.2",
+      "number": 2,
+      "text": "Niech wyjdzie sprzed Twojego oblicza mój wyrok, niech Twoje oczy patrzą na to, co prawe.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.17.2"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.17.1-9"
+      ]
+    },
+    {
+      "id": "PSA.17.3",
+      "number": 3,
+      "text": "Zbadałeś moje serce, nawiedziłeś je nocą, wypróbowałeś mnie — i nic nie znalazłeś; postanowiłem, że moje usta nie wykroczą.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.17.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.17.1-9"
+      ]
+    },
+    {
+      "id": "PSA.17.4",
+      "number": 4,
+      "text": "Co do czynów ludzkich — dzięki słowu Twoich warg wystrzegałem się ścieżek gwałtownika.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.17.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.17.1-9"
+      ]
+    },
+    {
+      "id": "PSA.17.5",
+      "number": 5,
+      "text": "Moje kroki trzymały się mocno Twoich kolein; moje stopy nie zachwiały się.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.17.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.17.1-9"
+      ]
+    },
+    {
+      "id": "PSA.17.6",
+      "number": 6,
+      "text": "Ja wzywam Ciebie, bo Ty mi odpowiesz, Boże! Nakłoń ku mnie Swojego ucha, wysłuchaj mojej mowy.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.17.6"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.17.1-9"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.17.7",
+      "number": 7,
+      "text": "Okaż przedziwnie Swoją wierną miłość, Wybawco szukających schronienia przed powstającymi przeciw Twojej prawicy.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.17.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa17.chesed_ishon"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.17.1-9"
+      ]
+    },
+    {
+      "id": "PSA.17.8",
+      "number": 8,
+      "text": "Strzeż mnie jak źrenicy oka, ukryj mnie w cieniu Twoich skrzydeł",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.17.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa17.chesed_ishon"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.17.1-9"
+      ],
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.17.9",
+      "number": 9,
+      "text": "przed niegodziwymi, którzy mnie gnębią, przed wrogami mojego życia, którzy mnie otaczają.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.17.9"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.17.1-9"
+      ]
+    },
+    {
+      "id": "PSA.17.10",
+      "number": 10,
+      "text": "Zamknęli swoje nieczułe serca, ich usta przemawiają wyniośle.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.17.10"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.17.10-15"
+      ],
+      "pericope": "Osaczenie przez wrogów i nadzieja oglądania Bożego oblicza",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.17.11",
+      "number": 11,
+      "text": "Wytropili nasze kroki, teraz [… — do weryfikacji WLC Ketiv/Qere]; swoje oczy kierują na to, by powalić nas na ziemię.",
+      "status": "blocked_kq",
+      "sourceRefs": [
+        "original.PSA.17.11"
+      ],
+      "variants": [
+        "variant.PSA.17.11.kq"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.17.10-15"
+      ],
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.17.12",
+      "number": 12,
+      "text": "Podobny jest do lwa, który pragnie rozszarpać, i do młodego lwa siedzącego w ukryciu.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.17.12"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.17.10-15"
+      ]
+    },
+    {
+      "id": "PSA.17.13",
+      "number": 13,
+      "text": "Powstań, PANIE, wyjdź mu naprzeciw, powal go! Wyrwij moją duszę od niegodziwego Twoim mieczem,",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.17.13"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.17.10-15"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.17.14",
+      "number": 14,
+      "text": "od ludzi Twoją ręką, PANIE, od ludzi tego przemijającego świata, których dział jest w tym życiu — a ich brzuchy napełniasz [… — do weryfikacji WLC Ketiv/Qere]; nasycą się synowie, a swój dostatek zostawią swoim dzieciom.",
+      "status": "blocked_kq",
+      "sourceRefs": [
+        "original.PSA.17.14"
+      ],
+      "variants": [
+        "variant.PSA.17.14.kq"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.17.10-15"
+      ],
+      "footnoteRef": 3
+    },
+    {
+      "id": "PSA.17.15",
+      "number": 15,
+      "text": "Ja zaś w sprawiedliwości ujrzę Twoje oblicze; gdy się obudzę, nasycę się Twoim widokiem.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.17.15"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa17.temunah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.17.10-15"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.17.0",
+      "verseId": "PSA.17.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תְּפִלָּ֗ה לְדָ֫וִ֥ד",
+      "transliteration": "te.fi.Lah le.Da.Vid",
+      "literalGloss": "a prayer of",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.17.1",
+      "verseId": "PSA.17.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שִׁמְעָ֤ה יְהוָ֨ה׀ צֶ֗דֶק הַקְשִׁ֥יבָה רִנָּתִ֗י הַאֲזִ֥ינָה תְפִלָּתִ֑י בְּ֝לֹ֗א שִׂפְתֵ֥י מִרְמָֽה",
+      "transliteration": "shim.'Ah Yah.weh Tze.dek hak.Shi.vah ri.na.Ti ha.'a.Zi.nah te.fi.la.Ti be.Lo' sif.Tei mir.Mah",
+      "literalGloss": "hear O Yahweh righteousness pay attention to cry of entreaty give ear to modlitwa u/z lips of deceit",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.17.2",
+      "verseId": "PSA.17.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִ֭לְּפָנֶיךָ מִשְׁפָּטִ֣י יֵצֵ֑א עֵ֝ינֶ֗יךָ תֶּחֱזֶ֥ינָה מֵישָׁרִֽים",
+      "transliteration": "Mi.le.fa.nei.kha mish.pa.Ti ye.Tze' 'ei.Nei.kha te.che.Zei.nah mei.sha.Rim",
+      "literalGloss": "from judgment may it come forth eyes may they see uprightnesses",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.17.3",
+      "verseId": "PSA.17.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בָּ֘חַ֤נְתָּ לִבִּ֨י׀ פָּ֘קַ֤דְתָּ לַּ֗יְלָה צְרַפְתַּ֥נִי בַל־ תִּמְצָ֑א זַ֝מֹּתִ֗י בַּל־ יַעֲבָר־ פִּֽי",
+      "transliteration": "ba.Chan.ta li.Bi pa.Kad.ta Lay.lah tze.raf.Ta.ni val- tim.Tza' za.mo.Ti bal- ya.'a.vor- Pi",
+      "literalGloss": "you have tested serce you have visited noc you have tested not you will find I have resolved not it will transgress usta",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.17.4",
+      "verseId": "PSA.17.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לִפְעֻלּ֣וֹת אָ֭דָם בִּדְבַ֣ר שְׂפָתֶ֑יךָ אֲנִ֥י שָׁ֝מַ֗רְתִּי אָרְח֥וֹת פָּרִֽיץ",
+      "transliteration": "lif.'u.Lot 'A.dom bid.Var se.fa.Tei.kha 'a.Ni Sha.Mar.ti 'a.re.Chot pa.Ritz",
+      "literalGloss": "to humankind by lips I I have watched the paths of violent persons",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.17.5",
+      "verseId": "PSA.17.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תָּמֹ֣ךְ אֲ֭שֻׁרַי בְּמַעְגְּלוֹתֶ֑יךָ בַּל־ נָמ֥וֹטּוּ פְעָמָֽי",
+      "transliteration": "ta.Mokh 'A.shu.rai be.ma'.ge.lo.Tei.kha bal- na.Mo.tu fe.'a.Mai",
+      "literalGloss": "they have held firm steps w not they have been shaken footsteps",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.17.6",
+      "verseId": "PSA.17.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֲנִֽי־ קְרָאתִ֣יךָ כִֽי־ תַעֲנֵ֣נִי אֵ֑ל הַֽט־ אָזְנְךָ֥ לִ֝֗י שְׁמַ֣ע אִמְרָתִֽי",
+      "transliteration": "'a.ni- ke.ra.Ti.cha khi- ta.'a.Ne.ni 'El hat- 'a.ze.ne.Kha Li she.Ma' 'im.ra.Ti",
+      "literalGloss": "I I call out to for you will answer O God incline ucho to hear utterance",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.17.7",
+      "verseId": "PSA.17.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הַפְלֵ֣ה חֲ֭סָדֶיךָ מוֹשִׁ֣יעַ חוֹסִ֑ים מִ֝מִּתְקוֹמְמִ֗ים בִּֽימִינֶֽךָ",
+      "transliteration": "haf.Leh Cha.sa.dei.kha mo.Shi.a' cho.Sim mi.mit.ko.Mim Bi.mi.Ne.kha",
+      "literalGloss": "make wonderful covenant loyalties O deliverer of those who take refuge from by",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.17.8",
+      "verseId": "PSA.17.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שָׁ֭מְרֵנִי כְּאִישׁ֣וֹן בַּת־ עָ֑יִן בְּצֵ֥ל כְּ֝נָפֶ֗יךָ תַּסְתִּירֵֽנִי",
+      "transliteration": "Sham.re.ni ke.'i.Shon bat- 'A.yin be.Tzel ke.na.Fei.kha tas.ti.Re.ni",
+      "literalGloss": "keep like the daughter of an eye w wings you will hide",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.17.9",
+      "verseId": "PSA.17.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִפְּנֵ֣י רְ֭שָׁעִים ז֣וּ שַׁדּ֑וּנִי אֹיְבַ֥י בְּ֝נֶ֗פֶשׁ יַקִּ֥יפוּ עָלָֽי",
+      "transliteration": "mi.pe.Nei Re.sha.'im zu sha.Du.ni 'o.ye.Vai be.Ne.fesh ya.Ki.fu 'a.Lai",
+      "literalGloss": "from wicked people who they have assailed enemies u/z they surround on",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.17.10",
+      "verseId": "PSA.17.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "חֶלְבָּ֥מוֹ סָּגְר֑וּ פִּ֝֗ימוֹ דִּבְּר֥וּ בְגֵאֽוּת",
+      "transliteration": "chel.Ba.mov sa.ge.Ru pi.mo di.be.Ru ve.ge.'Ut",
+      "literalGloss": "fat they have closed up usta they have spoken u/z",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.17.11",
+      "verseId": "PSA.17.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַ֭שֻּׁרֵינוּ עַתָּ֣ה עֵינֵיהֶ֥ם יָ֝שִׁ֗יתוּ לִנְט֥וֹת בָּאָֽרֶץ",
+      "transliteration": "'A.shu.rei.nu 'a.Tah 'ei.nei.Hem ya.Shi.tu lin.Tot ba.'A.retz",
+      "literalGloss": "steps now eyes they set to on the",
+      "verificationStatus": "BLOCKED — częściowy: w lokalnym data/bible/PSA brak 1 tokenu Ketiv/Qere (wymaga uzupełnienia z pełnego WLC/OSHB)"
+    },
+    {
+      "id": "original.PSA.17.12",
+      "verseId": "PSA.17.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "דִּמְיֹנ֗וֹ כְּ֭אַרְיֵה יִכְס֣וֹף לִטְר֑וֹף וְ֝כִכְפִ֗יר יֹשֵׁ֥ב בְּמִסְתָּרִֽים",
+      "transliteration": "dim.yo.No Ke.'ar.yeh yikh.Sof lit.Rof ve.khikh.Fir yo.Shev be.mis.ta.Rim",
+      "literalGloss": "likeness is like which it longs to like which sits w",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.17.13",
+      "verseId": "PSA.17.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "קוּמָ֤ה יְהוָ֗ה קַדְּמָ֣ה פָ֭נָיו הַכְרִיעֵ֑הוּ פַּלְּטָ֥ה נַ֝פְשִׁ֗י מֵרָשָׁ֥ע חַרְבֶּֽךָ",
+      "transliteration": "ku.Mah Yah.weh ka.de.Mah Fa.nav hakh.ri.'E.hu pa.le.Tah naf.Shi me.ra.Sha' char.Be.kha",
+      "literalGloss": "arise O Yahweh confront face make bow down deliver życie from sword",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.17.14",
+      "verseId": "PSA.17.14",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִֽמְתִ֥ים יָדְךָ֨׀ יְהוָ֡ה מִֽמְתִ֬ים מֵחֶ֗לֶד חֶלְקָ֥ם בַּֽחַיִּים֮ תְּמַלֵּ֪א בִ֫טְנָ֥ם יִשְׂבְּע֥וּ בָנִ֑ים וְהִנִּ֥יחוּ יִ֝תְרָ֗ם לְעוֹלְלֵיהֶֽם",
+      "transliteration": "mi.Tim ya.de.Kha Yah.weh mi.Tim me.Che.led chel.Kam ba.chai.Yim te.ma.Le' vit.Nam yis.be.'U va.Nim ve.hi.Ni.chu yit.Ram le.'o.lei.Hem",
+      "literalGloss": "from ręka O Yahweh from from whom portion is in the you fill belly they are satisfied sons they leave abundance to",
+      "verificationStatus": "BLOCKED — częściowy: w lokalnym data/bible/PSA brak 1 tokenu Ketiv/Qere (wymaga uzupełnienia z pełnego WLC/OSHB)"
+    },
+    {
+      "id": "original.PSA.17.15",
+      "verseId": "PSA.17.15",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֲנִ֗י בְּ֭צֶדֶק אֶחֱזֶ֣ה פָנֶ֑יךָ אֶשְׂבְּעָ֥ה בְ֝הָקִ֗יץ תְּמוּנָתֶֽךָ",
+      "transliteration": "'a.Ni Be.tze.dek 'e.che.Zeh fa.Nei.kha 'es.be.'Ah ve.ha.Kitz te.mu.na.Te.kha",
+      "literalGloss": "I w I will see face I will be satisfied when likeness",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa17.chesed_ishon",
+      "term": "חֲסָדֶיךָ (ḥăsādeḵā) i בַּת־עָיִן",
+      "verseRefs": [
+        "PSA.17.7",
+        "PSA.17.8"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Połączenie prośby o „przedziwne okazanie wiernej miłości” (ḥesed) z dwoma obrazami intymnej ochrony: źrenicą oka oraz cieniem skrzydeł orła lub cherubów."
+    },
+    {
+      "id": "study.psa17.temunah",
+      "term": "תְּמוּנָתֶךָ (temûnāteḵā)",
+      "verseRefs": [
+        "PSA.17.15"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Wyraz temûnâ oznacza postać/obraz/widok (por. Lb 12,8 o Mojżeszu); psalmista stawia oglądanie Bożego oblicza ponad przemijający dostatek tego świata."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.17.11.kq",
+      "verseId": "PSA.17.11",
+      "title": "BLOCKED — brak tokenu Ketiv/Qere w lokalnym data/bible/PSA_17.json (w. 11)",
+      "note": "W lokalnym pliku interlinearnym pominięto token Ketiv/Qere pomiędzy עַתָּה a עֵינֵיהֶם. Status BLOCKED do czasu weryfikacji WLC/OSHB."
+    },
+    {
+      "id": "variant.PSA.17.14.kq",
+      "verseId": "PSA.17.14",
+      "title": "BLOCKED — brak tokenu Ketiv/Qere w lokalnym data/bible/PSA_17.json (w. 14)",
+      "note": "W lokalnym pliku interlinearnym pominięto token Ketiv/Qere pomiędzy בַּחַיִּים a תְּמַלֵּא. Status BLOCKED do czasu weryfikacji WLC/OSHB."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.17.1-9",
+      "verseRange": "1–9",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy pozwalam Bogu badać moje serce także w ciszy nocy?",
+      "guidance": "Obraz cienia Bożych skrzydeł przypomina, że modlitwa nie ucieka od prawdy o sercu, lecz chroni się w wiernej miłości Ojca.",
+      "prayerFocus": "Boże, strzeż mojego serca od podstępu i ukryj mnie w cieniu Twoich skrzydeł."
+    },
+    {
+      "id": "refl.PSA.17.10-15",
+      "verseRange": "10–15",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czym chcę się nasycić: chwilowym dostatkiem czy obliczem Boga?",
+      "guidance": "Ostatni werset kontrastuje dobra przemijającego świata z trwałym nasyceniem obecnością PANA.",
+      "prayerFocus": "PANIE, niech pragnienie oglądania Twojego oblicza będzie głębsze niż wszelkie zabiegi tego świata."
+    }
+  ],
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "Wołanie o sprawiedliwy sąd i ochronę pod skrzydłami"
+    },
+    {
+      "verseNumber": 10,
+      "title": "Osaczenie przez wrogów i nadzieja oglądania Bożego oblicza"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.17.8",
+      "text": "Dosłownie „źrenicy, córki oka” (כְּאִישׁוֹן בַּת־עָיִן) — hebrajski idiom oznaczający coś najcenniejszego i najstaranniej chronionego (por. Pwt 32,10)."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "verseId": "PSA.17.11",
+      "text": "Miejsce wymagające weryfikacji WLC Ketiv/Qere: w lokalnym źródle interlinearnym pominięto wyraz przed „עֵינֵיהֶם”."
+    },
+    {
+      "id": "fn.3",
+      "number": 3,
+      "verseId": "PSA.17.14",
+      "text": "Miejsce wymagające weryfikacji WLC Ketiv/Qere: w lokalnym źródle interlinearnym pominięto wyraz pomiędzy „בַּחַיִּים” a „תְּמַלֵּא”."
+    }
+  ]
+}

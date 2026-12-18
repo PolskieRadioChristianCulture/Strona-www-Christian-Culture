@@ -1,0 +1,416 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmow",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 16",
+  "chapter": 16,
+  "chapterTitle": "Psalm 16",
+  "expectedVerseCount": 11,
+  "edition": "bcc-pl",
+  "revision": "0.6.0",
+  "status": "draft",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": false,
+  "allowUnreviewedPreview": false,
+  "allowUnreviewedPublication": false,
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-17",
+  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów), bezpośredni przekład z hebrajskiego WLC / OSHB (BCC-DEC-002, BCC-DEC-004, BCC-DEC-005), oczekuje na przegląd L0 i niezależną recenzję.",
+  "ketivQereAuditStatus": "COMPLETE_LOCAL_WLC",
+  "superscription": {
+    "text": "Miktam Dawida.",
+    "hebrewFocus": "מִכְתָּ֥ם לְדָוִ֑ד",
+    "transliteration": "mikh.Tam le.da.Vid",
+    "literalGloss": "a miktam of",
+    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_16.json); termin muzyczno-literacki מִכְתָּם (miktam) o niejednoznacznym znaczeniu (YELLOW)."
+  },
+  "verses": [
+    {
+      "id": "PSA.16.1",
+      "number": 1,
+      "text": "Strzeż mnie, Boże, bo w Tobie szukam schronienia.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.16.1"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.16.1-4"
+      ],
+      "pericope": "PAN moim dobrem i schronieniem",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.16.2",
+      "number": 2,
+      "text": "Powiedziałaś do PANA: „Ty jesteś moim Panem; nie mam żadnego dobra poza Tobą”.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.16.2"
+      ],
+      "variants": [
+        "variant.PSA.16.2.amart"
+      ],
+      "studyRefs": [
+        "study.psa16.miktam_amar"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.16.1-4"
+      ],
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.16.3",
+      "number": 3,
+      "text": "A co do świętych, którzy są na ziemi, i szlachetnych — w nich jest całe moje upodobanie.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.16.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.16.1-4"
+      ]
+    },
+    {
+      "id": "PSA.16.4",
+      "number": 4,
+      "text": "Pomnożą się boleści tych, którzy biegną za innym bogiem; nie wyleję ich ofiar płynnych z krwi ani nie wezmę ich imion na moje wargi.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.16.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.16.1-4"
+      ]
+    },
+    {
+      "id": "PSA.16.5",
+      "number": 5,
+      "text": "PAN jest działem mojego dziedzictwa i moim kielichem; Ty podtrzymujesz mój los.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.16.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.16.5-11"
+      ],
+      "pericope": "Dziedzictwo, radość i droga życia",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.16.6",
+      "number": 6,
+      "text": "Sznury miernicze przypadły mi w miejscach pełnych uroku; tak, wspaniałe jest moje dziedzictwo!",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.16.6"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.16.5-11"
+      ]
+    },
+    {
+      "id": "PSA.16.7",
+      "number": 7,
+      "text": "Będę błogosławił PANA, który mi doradził; nawet nocami poucza mnie moje wnętrze.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.16.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa16.kilyot"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.16.5-11"
+      ]
+    },
+    {
+      "id": "PSA.16.8",
+      "number": 8,
+      "text": "Stawiam PANA przed sobą nieustannie; ponieważ On jest po mojej prawicy, nie zachwieję się.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.16.8"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.16.5-11"
+      ]
+    },
+    {
+      "id": "PSA.16.9",
+      "number": 9,
+      "text": "Dlatego ucieszyło się moje serce i rozradowała się moja chwała; także moje ciało spocznie bezpiecznie,",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.16.9"
+      ],
+      "variants": [
+        "variant.PSA.16.9.kavod"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.16.5-11"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.16.10",
+      "number": 10,
+      "text": "bo nie zostawisz mojej duszy w Szeolu, nie dopuścisz, by Twój wierny ujrzał dół zepsucia.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.16.10"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa16.sheol_shachat"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.16.5-11"
+      ],
+      "footnoteRef": 3
+    },
+    {
+      "id": "PSA.16.11",
+      "number": 11,
+      "text": "Dasz mi poznać ścieżkę życia; pełnia radości jest przed Twoim obliczem, rozkosze po Twojej prawicy na wieki.",
+      "status": "draft",
+      "sourceRefs": [
+        "original.PSA.16.11"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.16.5-11"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.16.0",
+      "verseId": "PSA.16.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִכְתָּ֥ם לְדָוִ֑ד",
+      "transliteration": "mikh.Tam le.da.Vid",
+      "literalGloss": "a miktam of",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.16.1",
+      "verseId": "PSA.16.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שָֽׁמְרֵ֥נִי אֵ֝֗ל כִּֽי־ חָסִ֥יתִי בָֽךְ",
+      "transliteration": "sha.me.Re.ni 'El ki- cha.Si.ti Vakh",
+      "literalGloss": "protect O God for I have taken refuge w",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.16.2",
+      "verseId": "PSA.16.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אָמַ֣רְתְּ לַֽ֭יהוָה אֲדֹנָ֣י אָ֑תָּה ט֝וֹבָתִ֗י בַּל־ עָלֶֽיךָ",
+      "transliteration": "'a.Mart la.Yah.weh 'a.do.Nai 'A.tah toa.Ti bal- 'a.Lei.kha",
+      "literalGloss": "you fem said to are the Lord you dobry not is on",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.16.3",
+      "verseId": "PSA.16.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לִ֭קְדוֹשִׁים אֲשֶׁר־ בָּאָ֣רֶץ הֵ֑מָּה וְ֝אַדִּירֵ֗י כָּל־ חֶפְצִי־ בָֽם",
+      "transliteration": "Lik.do.shim 'a.Sher- ba.'A.retz He.mah ve.'a.di.Rei kol- chef.tzi- Vam",
+      "literalGloss": "to who are in the they the majestic ones of whom all delight is in",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.16.4",
+      "verseId": "PSA.16.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִרְבּ֥וּ עַצְּבוֹתָם֮ אַחֵ֪ר מָ֫הָ֥רוּ בַּל־ אַסִּ֣יךְ נִסְכֵּיהֶ֣ם מִדָּ֑ם וּֽבַל־ אֶשָּׂ֥א אֶת־ שְׁ֝מוֹתָ֗ם עַל־ שְׂפָתָֽי",
+      "transliteration": "yir.Bu a.tze.vo.Tam 'a.Cher ma.Ha.ru bal- 'a.Sikh nis.kei.Hem mi.Dam u.val- 'e.Sa' 'e.toSh- She.mo.Tam 'al- se.fa.Tai",
+      "literalGloss": "they will increase sorrows those who another god they hurried after not I will pour out drink offerings from not I will take obj. names on lips",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.16.5",
+      "verseId": "PSA.16.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְֽהוָ֗ה מְנָת־ חֶלְקִ֥י וְכוֹסִ֑י אַ֝תָּ֗ה תּוֹמִ֥יךְ גּוֹרָלִֽי",
+      "transliteration": "Yah.weh me.not- chel.Ki ve.kho.Si 'a.Tah to.Mikh go.ra.Li",
+      "literalGloss": "Yahweh is the portion of possession cup you are holding lot",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.16.6",
+      "verseId": "PSA.16.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "חֲבָלִ֣ים נָֽפְלוּ־ לִ֭י בַּנְּעִמִ֑ים אַף־ נַ֝חֲלָ֗ת שָֽׁפְרָ֥ה עָלָֽי",
+      "transliteration": "cha.va.Lim na.fe.lu- li ba.ne.'i.Mim 'af- na.cha.Lat sha.fe.Rah 'a.Lai",
+      "literalGloss": "boundary lines they have fallen to in the also an inheritance it is beautiful on",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.16.7",
+      "verseId": "PSA.16.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֲבָרֵ֗ךְ אֶת־ יְ֭הוָה אֲשֶׁ֣ר יְעָצָ֑נִי אַף־ לֵ֝יל֗וֹת יִסְּר֥וּנִי כִלְיוֹתָֽי",
+      "transliteration": "'a.va.Rekh 'et- Yah.weh 'a.Sher ye.'a.Tza.ni 'af- lei.Lot yi.se.Ru.ni khil.yo.Tai",
+      "literalGloss": "I will bless obj. Yahweh who he has counseled also nights they have instructed kidneys",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.16.8",
+      "verseId": "PSA.16.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שִׁוִּ֬יתִי יְהוָ֣ה לְנֶגְדִּ֣י תָמִ֑יד כִּ֥י מִֽ֝ימִינִ֗י בַּל־ אֶמּֽוֹט",
+      "transliteration": "shi.Vi.ti Yah.weh le.neg.Di ta.Mid ki mi.mi.Ni bal- 'e.Mot",
+      "literalGloss": "I have placed Yahweh to continually for he is from not I will be shaken",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.16.9",
+      "verseId": "PSA.16.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לָכֵ֤ן׀ שָׂמַ֣ח לִ֭בִּי וַיָּ֣גֶל כְּבוֹדִ֑י אַף־ בְּ֝שָׂרִ֗י יִשְׁכֹּ֥ן לָבֶֽטַח",
+      "transliteration": "la.Khen sa.Mach Li.bi vai.Ya.gel ke.vo.Di 'af- be.sa.Ri yish.Kon la.Ve.tach",
+      "literalGloss": "to it is glad serce it rejoiced honor also ciało it will dwell to",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.16.10",
+      "verseId": "PSA.16.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּ֤י׀ לֹא־ תַעֲזֹ֣ב נַפְשִׁ֣י לִשְׁא֑וֹל לֹֽא־ תִתֵּ֥ן חֲ֝סִידְךָ֗ לִרְא֥וֹת שָֽׁחַת",
+      "transliteration": "ki lo'- ta.'a.Zo naf.Shi lish.'ol lo'- ti.Ten cha.si.de.kha lir.'ot Sha.chat",
+      "literalGloss": "for not you will abandon życie to not you will permit faithful one to the pit",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    },
+    {
+      "id": "original.PSA.16.11",
+      "verseId": "PSA.16.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תּֽוֹדִיעֵנִי֮ אֹ֤רַח חַ֫יִּ֥ים שֹׂ֣בַע שְׂ֭מָחוֹת אֶת־ פָּנֶ֑יךָ נְעִמ֖וֹת בִּימִינְךָ֣ נֶֽצַח",
+      "transliteration": "to.di.'e.Ni 'O.rach chai.Yim Soa' Se.ma.chot 'et- pa.Nei.kha ne.'i.Mot bi.mi.ne.Kha Ne.tzach",
+      "literalGloss": "you will make known to the path of życie abundance of gladnesses are with presence pleasant things are at perpetuity",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa16.miktam_amar",
+      "term": "אָמַרְתְּ (ʾāmart) i בַּל־עָלֶיךָ",
+      "verseRefs": [
+        "PSA.16.2"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "WLC zachowuje zwrot w 2. os. r. ż. do własnej duszy („powiedziałaś”), zaś zdanie „moje dobro nie istnieje ponad Tobą” wyraża wyłączność Boga jako jedynego źródła dobra."
+    },
+    {
+      "id": "study.psa16.kilyot",
+      "term": "כִלְיוֹתָי (kilyôtāy — dosł. nerki)",
+      "verseRefs": [
+        "PSA.16.7"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "W antropologii hebrajskiej nerki oznaczają najgłębsze wnętrze uczuć, sumienia i rozważania w ciszy nocy (por. Ps 7,9; 26,2)."
+    },
+    {
+      "id": "study.psa16.sheol_shachat",
+      "term": "שְׁאוֹל (šeʾôl) i שָׁחַת (šaḥat)",
+      "verseRefs": [
+        "PSA.16.10"
+      ],
+      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "summary": "Wyznanie niezachwianego zaufania, że wierność Boga (חָסִיד — wierny przymierzu) nie zostawi Go w mocy grobu i rozkładu; w NT odniesione wprost do zmartwychwstania Chrystusa (Dz 2,25–31)."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.16.2.amart",
+      "verseId": "PSA.16.2",
+      "title": "Ps 16,2: WLC אָמַרְתְּ („powiedziałaś”) vs LXX/Syriac („powiedziałem”)",
+      "note": "Tekst masorecki ma 2. os. r. ż. (zwrot do duszy), natomiast LXX (εἶπα) i Peszitta czytają 1. os. l. poj."
+    },
+    {
+      "id": "variant.PSA.16.9.kavod",
+      "verseId": "PSA.16.9",
+      "title": "Ps 16,9: WLC כְּבוֹדִי („moja chwała”) vs LXX („mój język”)",
+      "note": "Hebrajskie כְּבוֹדִי (tu równoległe do „serca”, tj. dusza/chwała) zostało oddane w LXX i Dz 2,26 jako ἡ γλῶσσά μου („mój język”)."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.16.1-4",
+      "verseRange": "1–4",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy naprawdę wyznaję Bogu, że nie mam żadnego dobra poza Nim?",
+      "guidance": "Psalm 16 uczy nazywać Boga zarówno PANEM (JHWH), jak i jedynym Panem swojego życia, odcinając się od wszystkiego, co próbuje zająć Jego miejsce.",
+      "prayerFocus": "PANIE, Ty jesteś moim jedynym dobrem; strzeż mojego serca przy Tobie."
+    },
+    {
+      "id": "refl.PSA.16.5-11",
+      "verseRange": "5–11",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Gdzie szukam pełni radości i bezpieczeństwa przed lękiem?",
+      "guidance": "Obecność przed obliczem PANA nie jest dodatkiem do życia, lecz samą ścieżką życia, która nie gaśnie nawet w obliczu śmierci.",
+      "prayerFocus": "Ojcze, naucz mnie stawiać Ciebie zawsze przed sobą i odpoczywać bezpiecznie przy Twojej prawicy."
+    }
+  ],
+  "pericopes": [
+    {
+      "verseNumber": 1,
+      "title": "PAN moim dobrem i schronieniem"
+    },
+    {
+      "verseNumber": 5,
+      "title": "Dziedzictwo, radość i droga życia"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.16.1",
+      "text": "Nagłówek masorecki: „Miktam (prawdopodobnie złoty wiersz lub pieśń pamięci/rytu) Dawida”."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "verseId": "PSA.16.2",
+      "text": "W tekście masoreckim (WLC) czasownik אָמַרְתְּ ma formę 2. os. r. ż. („powiedziałaś” — zwrot psalmisty do własnej duszy, por. Ps 42,6); LXX i przekład syryjski czytają 1. os. („powiedziałem”). Wyrażenie בַּל־עָלֶיךָ dosłownie znaczy „nie ponad Tobą / poza Tobą”."
+    },
+    {
+      "id": "fn.3",
+      "number": 3,
+      "verseId": "PSA.16.10",
+      "text": "Szeol (hebr. שְׁאוֹל) — biblijne określenie krainy umarłych; שַׁחַת (šaḥat) oznacza dół/grób lub zepsucie (w LXX διαφθοράν, cytowane w Dz 2,27 i 13,35)."
+    }
+  ]
+}
