@@ -4160,6 +4160,9 @@
                     });
 
                     window._cachedLiveProfiles = profiles;
+                    if (typeof window.updateTablicaMemberCount === 'function') {
+                        window.updateTablicaMemberCount();
+                    }
                     if (typeof window.syncAllProfilesToCarousel === 'function') {
                         window.syncAllProfilesToCarousel();
                     }
@@ -5447,8 +5450,8 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
                         <img src="lumina_anna2.jpg" alt="Anna" class="tablica-online-avatar-img" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='lumina_icon.jpg';">
                         <span class="tablica-online-dot"></span>
                     </div>
-                    <div class="tablica-online-more-btn" onclick="event.stopPropagation(); if(typeof window.openAllOnlineUsersModal==='function'){ window.openAllOnlineUsersModal(); } else { window.location.href='/tablica'; }" title="Zobacz wszystkich użytkowników dostępnych online ✨" aria-label="Liczba zalogowanych użytkowników online">
-                        +27
+                    <div id="tablicaMoreCountBtn" class="tablica-online-more-btn" onclick="event.stopPropagation(); if(typeof window.openAllOnlineUsersModal==='function'){ window.openAllOnlineUsersModal(); } else { window.location.href='/tablica'; }" title="Zobacz wszystkich członków społeczności LUMINA ✨" aria-label="Liczba członków społeczności LUMINA">
+                        +…
                     </div>
                 </div>
 
@@ -9752,7 +9755,20 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
         }
 
         // Initialize synchronization across all events
+        window.updateTablicaMemberCount = function() {
+            const el = document.getElementById('tablicaMoreCountBtn');
+            if (!el) return;
+            const total = Array.isArray(window._cachedLiveProfiles) ? window._cachedLiveProfiles.length : 0;
+            if (total > 0) {
+                const shown = document.querySelectorAll('#tablicaOnlineAvatarsContainer .tablica-online-avatar-item').length || 7;
+                const extra = Math.max(0, total - shown);
+                el.textContent = extra > 0 ? ('+' + extra) : String(total);
+                el.title = 'Zobacz wszystkich członków społeczności LUMINA (' + total + ' profili) ✨';
+                el.setAttribute('aria-label', 'Społeczność LUMINA: ' + total + ' profili');
+            }
+        };
         window.syncUserSavedProfileToHomepage = function() {
+            if (typeof window.updateTablicaMemberCount === 'function') window.updateTablicaMemberCount();
             if (typeof window.syncAllProfilesToCarousel === 'function') window.syncAllProfilesToCarousel();
             if (typeof window.renderTablicaOnlineAvatars === 'function') window.renderTablicaOnlineAvatars();
         };
