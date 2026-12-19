@@ -125,7 +125,7 @@ try {
 // High-performance caching, stale-while-revalidate & offline navigation
 // ══════════════════════════════════════════════════════════════════════════
 
-const CACHE_NAME = 'lumina-pwa-cache-v4.2.8-20261201-lm-badge';
+const CACHE_NAME = 'lumina-pwa-cache-v4.2.9-20261219-nobacktrap';
 const APP_SHELL_ASSETS = [
     './',
     './lumina.html',
