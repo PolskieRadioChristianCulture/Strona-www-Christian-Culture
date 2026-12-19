@@ -57,7 +57,7 @@ export function openEditProfileModal(profileData) {
     if (document.getElementById('editVerseRef')) document.getElementById('editVerseRef').value = profileData.verseRef || '';
     if (document.getElementById('editBioInput')) document.getElementById('editBioInput').value = profileData.bio || '';
     if (document.getElementById('editTagsInput')) document.getElementById('editTagsInput').value = (profileData.tags || []).join(', ');
-    if (document.getElementById('editPinInput')) document.getElementById('editPinInput').value = profileData.pin || '7777';
+    if (document.getElementById('editPinInput')) document.getElementById('editPinInput').value = '' /* etap 1: PIN nie jest już trzymany w publicznym JS */;
 
     const modal = document.getElementById('editProfileModal');
     if (modal) modal.classList.add('open');

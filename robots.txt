@@ -1,9 +1,11 @@
 # 🤖 ROBOTS.TXT — CHRISTIAN CULTURE & LUMINA ECOSYSTEM
 # Standard: CCN Global SEO & AI Search 2026 v1.0
 # Primary Host: https://polskieradio.cc
+# LUMINA: kanoniczny adres /lumina jest dozwolony; /mess i /randka przekierowują 301 do /lumina, /tablica 301 do /lumina-tablica (nie blokować przekierowań).
 
 User-agent: *
 Allow: /
+Allow: /lumina
 Disallow: /admin/
 Disallow: /mission-control/
 Disallow: /config/
@@ -15,7 +17,6 @@ Disallow: /api/organizer/
 Disallow: /organizer/private-assets/
 Disallow: /lumina-login
 Disallow: /lumina-profile
-Disallow: /mess
 Disallow: /bank-tresci
 Disallow: /content-registry
 Disallow: /karaoke-studio
@@ -32,7 +33,6 @@ Disallow: /api/organizer/
 Disallow: /organizer/private-assets/
 Disallow: /lumina-login
 Disallow: /lumina-profile
-Disallow: /mess
 
 User-agent: ChatGPT-User
 Allow: /
@@ -98,6 +98,7 @@ Disallow: /organizer/private-assets/
 
 User-agent: Googlebot
 Allow: /
+Allow: /lumina
 Disallow: /admin/
 Disallow: /api/organizer/
 Disallow: /organizer/private-assets/
@@ -108,6 +109,7 @@ Allow: /sitemaps/news-google.xml
 
 User-agent: Bingbot
 Allow: /
+Allow: /lumina
 Disallow: /admin/
 Disallow: /api/organizer/
 Disallow: /organizer/private-assets/
@@ -121,7 +123,6 @@ Disallow: /api/organizer/
 Disallow: /organizer/private-assets/
 Disallow: /lumina-login
 Disallow: /lumina-profile
-Disallow: /mess
 
 User-agent: ClaudeBot
 Allow: /
@@ -131,7 +132,6 @@ Disallow: /api/organizer/
 Disallow: /organizer/private-assets/
 Disallow: /lumina-login
 Disallow: /lumina-profile
-Disallow: /mess
 
 User-agent: anthropic-ai
 Allow: /

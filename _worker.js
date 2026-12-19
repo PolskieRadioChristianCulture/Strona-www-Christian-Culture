@@ -362,8 +362,8 @@ async function handleSocialPostCrawler(postId, url, userAgent) {
     image = 'https://polskieradio.cc/lumina_og.jpg';
   }
 
-  const destinationUrl = `https://polskieradio.cc/tablica?post=${encodeURIComponent(postId || '')}#${encodeURIComponent(postId || '')}`;
-  const canonicalUrl = `https://polskieradio.cc/tablica?post=${encodeURIComponent(postId || '')}`;
+  const destinationUrl = `https://polskieradio.cc/lumina-tablica?post=${encodeURIComponent(postId || '')}#${encodeURIComponent(postId || '')}`;
+  const canonicalUrl = `https://polskieradio.cc/lumina-tablica?post=${encodeURIComponent(postId || '')}`;
 
   const escapeHtml = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -576,7 +576,7 @@ async function handleSocialProfileCrawler(rawSlug, url) {
     headers: {
       'Content-Type': 'text/html; charset=utf-8',
       'Cache-Control': 'public, max-age=300, s-maxage=600',
-      'X-Robots-Tag': 'all',
+      'X-Robots-Tag': 'noindex, nofollow, noarchive',
     },
   });
 }
@@ -2443,7 +2443,7 @@ export default {
       if (isCrawler) {
         return handleSocialPostCrawler(postId, url, ua);
       }
-      return Response.redirect(`https://polskieradio.cc/tablica?post=${encodeURIComponent(postId)}#${encodeURIComponent(postId)}`, 302);
+      return Response.redirect(`https://polskieradio.cc/lumina-tablica?post=${encodeURIComponent(postId)}#${encodeURIComponent(postId)}`, 302);
     }
 
     // Endpoint wstecznej zgodności /v1/post/share
@@ -2458,6 +2458,41 @@ export default {
       decodedP = decodeURIComponent(url.pathname).toLowerCase().replace(/\/$/, '');
     } catch {
       decodedP = p;
+    }
+
+    // LUMINA — jeden kanoniczny adres /lumina (2026-12-19).
+    // Dawne /mess, /randka i aliasy czatu -> 301 /lumina; /tablica -> 301 /lumina-tablica.
+    // Parametry zapytania (np. ?room=tv_bcm24, ?post=...) są zachowywane.
+    // Blok stoi przed przechwyceniem crawlerów tablicy, więc roboty dostają OG
+    // dopiero pod adresem kanonicznym /lumina-tablica?post=...
+    if (request.method === 'GET' || request.method === 'HEAD') {
+      if (url.pathname === '/lumina/') {
+        const redirectUrl = new URL(request.url);
+        redirectUrl.pathname = '/lumina';
+        return Response.redirect(redirectUrl.toString(), 301);
+      }
+      if (/^\/(mess|czat|lumi|messenger|lumimess)$/.test(decodedP)) {
+        const redirectUrl = new URL(request.url);
+        redirectUrl.pathname = '/lumina';
+        if (!redirectUrl.searchParams.has('openPublicChat')) redirectUrl.searchParams.set('openPublicChat', '1');
+        return Response.redirect(redirectUrl.toString(), 301);
+      }
+      if (/^\/(randka|randki)$/.test(decodedP)) {
+        const redirectUrl = new URL(request.url);
+        redirectUrl.pathname = '/lumina';
+        return Response.redirect(redirectUrl.toString(), 301);
+      }
+      if (/^\/(bcm-czat|bcm-chat|bcm24-czat|bcm24-chat)$/.test(decodedP)) {
+        const redirectUrl = new URL(request.url);
+        redirectUrl.pathname = '/lumina';
+        redirectUrl.search = '?room=tv_bcm24';
+        return Response.redirect(redirectUrl.toString(), 302);
+      }
+      if (decodedP === '/tablica') {
+        const redirectUrl = new URL(request.url);
+        redirectUrl.pathname = '/lumina-tablica';
+        return Response.redirect(redirectUrl.toString(), 301);
+      }
     }
 
     // ──────────────────────────────────────────────────────────────────────────
@@ -2743,12 +2778,7 @@ export default {
       return env.ASSETS.fetch(new Request(target, request));
     }
 
-    // Zamienniki subdomen cclite.pl (randka, centrum, usługi -> polskieradio.cc)
-    if (/^\/(randka|randki)\/?$/i.test(decodedP)) {
-      const redirectUrl = new URL(request.url);
-      redirectUrl.pathname = '/lumina';
-      return Response.redirect(redirectUrl.toString(), 301);
-    }
+    // /randka i /randki obsługuje blok kanoniczny LUMINA wyżej (301 -> /lumina).
     // Centrum Aplikacji Christian Culture (/aplikacje/ PL & /aplikacje/en/ EN) — aliasy 301
     if (decodedP === '/apps/en' || decodedP === '/test/aplikacje/en') {
       const redirectUrl = new URL(request.url);
