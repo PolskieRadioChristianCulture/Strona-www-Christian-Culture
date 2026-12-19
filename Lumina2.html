@@ -9,7 +9,7 @@
 <link rel="canonical" href="https://polskieradio.cc/lumina">
 <meta property="og:title" content="LUMINA — chrześcijańska społeczność relacji">
 <meta property="og:description" content="Poznaj ludzi, którzy kochają Jezusa tak jak Ty. Bez swipe'owania.">
-<meta property="og:url" content="https://polskieradio.cc/Lumina2">
+<meta property="og:url" content="https://polskieradio.cc/lumina2">
 <link rel="icon" href="data:,">
 <title>LUMINA — chrześcijańska społeczność relacji | Christian Culture</title>
 <style>
@@ -202,6 +202,74 @@ dialog::backdrop{background:rgba(0,0,0,.78)}
 dialog h3{margin:0 0 10px;font-size:1.35rem}
 dialog ul{margin:0 0 18px;padding-left:20px;color:var(--muted);display:grid;gap:8px}
 dialog p{color:var(--muted)}
+
+/* ---------- etap 3: landing, pokoje, zaufanie, zgody ---------- */
+section[id]{scroll-margin-top:84px}
+.zone{display:flex;gap:12px;align-items:flex-start;background:#1a0f02;border:1px solid #4a2c08;border-radius:var(--radius);padding:16px 18px;margin:22px 0 4px;color:#ffe3c2}
+.zone b{color:#fff}
+.zone p{margin:0}
+.zone .zone-tag{flex:none;background:var(--orange);color:var(--orange-ink);font-weight:800;border-radius:999px;padding:5px 12px;font-size:.82rem;white-space:nowrap;margin-top:2px}
+@media(max-width:560px){.zone{flex-direction:column;gap:8px}}
+.lumina3-hero,.lumina3-host,.lumina3-verse,.lumina3-rooms,.lumina3-rhythm,.lumina3-trust,.lumina3-visibility,.lumina3-paths,.lumina3-support{padding:38px 0 8px;scroll-margin-top:84px}
+.lumina3-eyebrow{color:var(--orange2);font-weight:800;letter-spacing:.24em;font-size:.78rem;text-transform:uppercase;margin:0 0 10px;text-wrap:balance}
+.lumina3-title{font-size:clamp(1.9rem,5.4vw,3rem);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.lumina3-heading{font-size:clamp(1.5rem,4vw,2.1rem);line-height:1.2;margin:0 0 12px;text-wrap:balance}
+.lumina3-lead{color:#fff;font-size:1.14rem;max-width:760px;margin:0 0 12px;text-wrap:pretty}
+.lumina3-text{color:var(--muted);max-width:780px;margin:0 0 12px;text-wrap:pretty;overflow-wrap:break-word}
+.lumina3-actions{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0 6px}
+.lumina3-button{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 22px;border-radius:999px;border:1px solid var(--line);background:var(--panel2);color:#fff;font-weight:700;text-decoration:none;text-align:center;transition:transform .18s ease,border-color .18s ease}
+.lumina3-button:hover{border-color:var(--orange);transform:translateY(-1px)}
+.lumina3-button-primary{background:linear-gradient(180deg,var(--orange2),var(--orange));color:var(--orange-ink);border-color:transparent}
+@media(max-width:560px){.lumina3-actions .lumina3-button{width:100%}}
+.lumina3-badge{background:#1a0f02;border:1px solid var(--orange);border-radius:var(--radius);padding:16px 18px;color:#ffe3c2;max-width:780px;margin:0 0 14px}
+.lumina3-list{color:var(--muted);margin:0 0 12px;padding-left:22px;display:grid;gap:8px;max-width:780px}
+.lumina3-list strong{color:#fff}
+.lumina3-quote{margin:18px auto;max-width:760px;text-align:center;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px}
+.lumina3-quote p{font-size:clamp(1.15rem,3.4vw,1.5rem);line-height:1.45;margin:0 0 14px;text-wrap:balance}
+.lumina3-cite{color:var(--orange2);font-style:normal;font-weight:700}
+.lumina3-room-grid,.lumina3-trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+.lumina3-trust-grid{grid-template-columns:repeat(2,1fr)}
+@media(max-width:860px){.lumina3-room-grid,.lumina3-trust-grid{grid-template-columns:1fr}}
+.lumina3-room,.lumina3-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.lumina3-room{display:flex;flex-direction:column}
+.lumina3-room .lumina3-room-open{margin-top:auto;width:100%}
+.lumina3-room-title,.lumina3-card-title{margin:0 0 10px;font-size:1.2rem;line-height:1.3;text-wrap:balance}
+.lumina3-card{margin-top:16px}
+.lumina3-trust-grid .lumina3-card{margin-top:0}
+.lumina3-steps{list-style:none;margin:18px 0;padding:0;display:grid;gap:10px;counter-reset:r;max-width:860px}
+.lumina3-steps li{display:flex;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 18px;color:var(--muted);align-items:flex-start;text-wrap:pretty}
+.lumina3-steps li::before{counter-increment:r;content:counter(r);flex:none;width:36px;height:36px;border-radius:50%;background:var(--orange);color:var(--orange-ink);font-weight:800;display:grid;place-items:center}
+.lumina3-steps strong{color:#fff}
+.lumina3-note{background:#1a0f02;border:1px solid #4a2c08;border-radius:var(--radius);padding:16px 18px;color:#ffe3c2;max-width:860px;margin:16px 0 0;text-wrap:pretty}
+.lumina3-table{width:100%;border-collapse:collapse;margin:18px 0;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.lumina3-caption{text-align:left;font-weight:800;color:#fff;padding:14px 16px 6px}
+.lumina3-table th,.lumina3-table td{padding:13px 16px;text-align:left;vertical-align:top;border-top:1px solid var(--line);color:var(--muted);overflow-wrap:break-word}
+.lumina3-table thead th{color:var(--orange2);border-top:0}
+.lumina3-table tbody th{color:#fff;white-space:nowrap}
+.lumina3-path{color:var(--orange2);font-weight:700;word-break:break-all}
+@media(max-width:680px){
+  .lumina3-table,.lumina3-table tbody,.lumina3-table tr,.lumina3-table th,.lumina3-table td{display:block;width:100%}
+  .lumina3-caption{display:block;width:auto}
+  .lumina3-table thead{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+  .lumina3-table tbody tr{border-top:1px solid var(--line);padding:8px 0}
+  .lumina3-table tbody th{border-top:0;padding-bottom:2px;white-space:normal}
+  .lumina3-table td{border-top:0;padding-top:2px;padding-bottom:2px}
+  .lumina3-visibility td:nth-child(2)::before{content:"Gość: ";color:var(--orange2);font-weight:700}
+  .lumina3-visibility td:nth-child(3)::before{content:"Zalogowani: ";color:var(--orange2);font-weight:700}
+  .lumina3-visibility td:nth-child(4)::before{content:"Zgoda: ";color:var(--orange2);font-weight:700}
+  .lumina3-paths td:nth-child(2)::before{content:"Dla kogo: ";color:var(--orange2);font-weight:700}
+  .lumina3-paths td:nth-child(3)::before{content:"Co zawiera: ";color:var(--orange2);font-weight:700}
+}
+.lumina3-footer{color:var(--faint);text-align:center;padding:30px 10px 4px}
+.lumina3-footer .lumina3-text{margin:0 auto 10px}
+.example-tag{display:inline-block;border:1px solid var(--orange);color:var(--orange2);border-radius:999px;padding:3px 10px;font-size:.78rem;font-weight:700;margin-top:4px}
+.consent-status{min-height:1.6em;color:var(--orange2);font-weight:700;margin:14px 0 0}
+@media(max-width:560px){
+  .topbar .btn.ghost{display:none}
+  .topbar .btn.small{padding:9px 14px}
+  .bottom-nav ul{padding:6px 2px 8px}
+  .bottom-nav button{font-size:.72rem;padding:6px 0;min-width:0}
+}
 @media(max-width:560px){
   .preview-tag{display:none}
   .logo small{display:none}
@@ -258,7 +326,7 @@ dialog p{color:var(--muted)}
       </ul>
       <p class="verse"><strong>„Ja jestem światłością świata. Kto idzie za Mną, nie będzie chodził
         w ciemności, lecz będzie miał światło życia.”</strong>
-        <cite>Ewangelia Jana 8,12</cite></p>
+        <cite>Ewangelia Jana, rozdział ósmy, werset dwunasty</cite></p>
     </div>
   </div>
 
@@ -288,30 +356,427 @@ dialog p{color:var(--muted)}
     </div>
   </section>
 
-  <section aria-labelledby="pokoje-h">
-    <h2 id="pokoje-h">Trzy pokoje na start</h2>
-    <p class="sub">Gospodarz społeczności dba o rytm i bezpieczeństwo. Zacznij tam, gdzie Ci najbliżej.</p>
-    <div class="grid rooms">
-      <div class="card">
-        <span class="icon-badge"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ff7a00" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg></span>
-        <h3>Poznajmy się</h3>
-        <p>Przedstaw się jednym zdaniem i powiedz, skąd jesteś. Tu zaczyna się każda znajomość.</p>
-        <button class="btn small" type="button" data-goto="czat" style="margin-top:14px">Zobacz rozmowy</button>
-      </div>
-      <div class="card">
-        <span class="icon-badge"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ff7a00" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15z"/><path d="M4 18V5.5M20 18H6.5A2.5 2.5 0 0 0 4 20.5"/></svg></span>
-        <h3>Słowo na dziś</h3>
-        <p>Krótki fragment Pisma każdego ranka i rozmowa o tym, co Bóg mówi do nas dzisiaj.</p>
-        <button class="btn small" type="button" data-goto="media" style="margin-top:14px">Otwórz Media</button>
-      </div>
-      <div class="card">
-        <span class="icon-badge"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ff7a00" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18M7 8h10"/></svg></span>
-        <h3>Modlitwa</h3>
-        <p>Zostaw intencję albo pomódl się za kogoś. Nikt tu nie zostaje sam ze swoim ciężarem.</p>
-        <button class="btn small" type="button" data-goto="poznaj" style="margin-top:14px">Znajdź partnera modlitwy</button>
-      </div>
-    </div>
-  </section>
+  <div class="zone" role="note">
+    <span class="zone-tag">Część publiczna</span>
+    <p><b>To jest strona publiczna LUMINA.</b> Każdy może tu przeczytać o społeczności,
+    pokojach, rytmie tygodnia, bezpieczeństwie i zasadach widoczności.
+    Rozmowy, pełne profile i ustawienia należą do strefy zalogowanej —
+    otworzysz ją dolną nawigacją: Poznaj, Czat i Profil.</p>
+  </div>
+
+<section class="lumina3-hero" aria-labelledby="lumina3-hero-title">
+  <p class="lumina3-eyebrow">LUMINA · portal społeczności Christian Culture</p>
+  <h2 id="lumina3-hero-title" class="lumina3-title">Światło, które łączy ludzi</h2>
+  <p class="lumina3-lead">
+    LUMINA to spokojne miejsce spotkań chrześcijan i osób szukających Boga:
+    rozmowy, Słowo Boże i modlitwa — ponad podziałami wyznaniowymi,
+    z Jezusem Chrystusem w centrum i z szacunkiem dla każdej osoby.
+  </p>
+  <p class="lumina3-text">
+    Nie musisz od razu wszystkiego o sobie opowiadać. Zacznij od przeczytania
+    Słowa na dziś, zajrzyj do pokoju powitań albo zostaw intencję modlitewną.
+    Sam decydujesz, co o sobie pokazujesz i z kim chcesz rozmawiać.
+  </p>
+  <nav class="lumina3-actions" aria-label="Szybkie przejścia w LUMINA">
+    <a class="lumina3-button lumina3-button-primary" href="#lumina3-pokoje">Poznaj pokoje startowe</a>
+    <a class="lumina3-button" href="#lumina3-bezpieczenstwo">Zasady bezpieczeństwa</a>
+    <a class="lumina3-button" href="#lumina3-widocznosc">Co widzą inni?</a>
+  </nav>
+</section>
+
+<section class="lumina3-host" aria-labelledby="lumina3-host-title">
+  <p class="lumina3-eyebrow">Gospodarz społeczności</p>
+  <h2 id="lumina3-host-title" class="lumina3-heading">Cześć, jestem Geniuszek</h2>
+  <p class="lumina3-badge">
+    <strong>Geniuszek jest asystentem AI</strong> — członkiem zespołu Christian Culture,
+    a nie człowiekiem. Mówimy o tym wprost, żeby od pierwszego zdania było jasne,
+    z kim rozmawiasz.
+  </p>
+  <p class="lumina3-text">
+    Pomogę Ci odnaleźć się w LUMINA: wskażę właściwy pokój, wyjaśnię zasady
+    widoczności profilu, przypomnę o rytmie dnia i podpowiem, jak zgłosić
+    niepokojącą wiadomość. Mówię ciepło i konkretnie, bez urzędowego tonu.
+  </p>
+  <p class="lumina3-text">
+    Nie zastępuję pastora, księdza, terapeuty ani lekarza i nie podejmuję decyzji
+    za Ciebie. Gdy sprawa wymaga człowieka — na przykład zgłoszenie nadużycia —
+    kieruję ją do zespołu Christian Culture. Nigdy nie poproszę Cię o pieniądze,
+    kod BLIK, hasło ani kod z wiadomości SMS.
+  </p>
+  <ul class="lumina3-list">
+    <li><strong>Na start:</strong> pokażę Ci trzy pokoje i pomogę wybrać pierwszy krok.</li>
+    <li><strong>Na co dzień:</strong> przypomnę o Słowie na dziś i wieczornej modlitwie.</li>
+    <li><strong>W trudnej sytuacji:</strong> pokażę, jak zablokować, ukryć i zgłosić treść lub osobę.</li>
+  </ul>
+</section>
+
+<section class="lumina3-verse" aria-labelledby="lumina3-verse-title">
+  <p class="lumina3-eyebrow">Słowo, które prowadzi LUMINA</p>
+  <h2 id="lumina3-verse-title" class="lumina3-heading">Dzieci światłości</h2>
+  <blockquote class="lumina3-quote">
+    <p>„Dawniej bowiem byliście ciemnością, lecz teraz jesteście światłością w Panu: postępujcie jak dzieci światłości!”</p>
+    <cite class="lumina3-cite">List do Efezjan, rozdział piąty, werset ósmy</cite>
+  </blockquote>
+  <p class="lumina3-text">
+    Światłość w LUMINA nie oznacza wystawiania siebie na pokaz. Oznacza życie
+    w prawdzie przed Bogiem i życzliwość wobec ludzi: uczciwe słowa, czyste
+    intencje i rozmowy, które budują zamiast ranić. Dlatego w tej społeczności
+    nie ma miejsca na manipulację, wyłudzanie ani podszywanie się pod innych.
+  </p>
+</section>
+
+<section id="lumina3-pokoje" class="lumina3-rooms" aria-labelledby="lumina3-rooms-title">
+  <p class="lumina3-eyebrow">Trzy pokoje startowe</p>
+  <h2 id="lumina3-rooms-title" class="lumina3-heading">Zacznij tam, gdzie Ci najbliżej</h2>
+  <p class="lumina3-text">
+    Na początek otwieramy trzy proste pokoje. Każdy ma jeden cel, żeby rozmowy
+    nie mieszały się ze sobą i żeby łatwo było znaleźć to, czego szukasz.
+    Widok każdego pokoju otworzysz przyciskiem pod jego opisem. Rozmowy na żywo
+    z prawdziwymi osobami ruszą po podpięciu logowania i zaplecza serwerowego;
+    do tego czasu w pokojach znajdziesz zasady i powitanie gospodarza, bez
+    wymyślonych uczestników.
+  </p>
+
+  <div class="lumina3-room-grid">
+    <article class="lumina3-room" aria-labelledby="lumina3-room-poznajmy-title">
+      <h3 id="lumina3-room-poznajmy-title" class="lumina3-room-title">Poznajmy się</h3>
+      <p class="lumina3-text">
+        Pokój powitań. Przedstaw się krótko: imię, region i to, co lubisz robić.
+        Nie podawaj adresu, numeru telefonu ani innych danych, które pozwalają
+        odnaleźć Cię poza LUMINA.
+      </p>
+      <ul class="lumina3-list">
+        <li>Przywitaj nowe osoby jednym życzliwym zdaniem.</li>
+        <li>Rozmawiaj w pokoju, zanim przejdziesz do rozmowy prywatnej.</li>
+        <li>Pierwszy kontakt prywatny wymaga zgody drugiej osoby.</li>
+      </ul>
+          <button class="lumina3-button lumina3-room-open" type="button" data-room="poznajmy">Otwórz widok pokoju: Poznajmy się</button>
+    </article>
+
+    <article class="lumina3-room" aria-labelledby="lumina3-room-slowo-title">
+      <h3 id="lumina3-room-slowo-title" class="lumina3-room-title">Słowo na dziś</h3>
+      <p class="lumina3-text">
+        Codzienny werset z krótkim, chrystocentrycznym komentarzem i pytaniem
+        do refleksji. Rozmawiamy o Piśmie Świętym z szacunkiem, ponad podziałami
+        wyznaniowymi, bez sporów o to, kto ma rację w każdej sprawie.
+      </p>
+      <ul class="lumina3-list">
+        <li>Czytaj werset i komentarz o dowolnej porze dnia.</li>
+        <li>Podziel się jedną myślą, która Cię poruszyła.</li>
+        <li>Zadawaj pytania — nie ma głupich pytań o wiarę.</li>
+      </ul>
+          <button class="lumina3-button lumina3-room-open" type="button" data-room="slowo">Otwórz widok pokoju: Słowo na dziś</button>
+    </article>
+
+    <article class="lumina3-room" aria-labelledby="lumina3-room-modlitwa-title">
+      <h3 id="lumina3-room-modlitwa-title" class="lumina3-room-title">Modlitwa</h3>
+      <p class="lumina3-text">
+        Miejsce na intencje modlitewne i wdzięczność. Napisz krótko, o co prosisz,
+        bez nazwisk i szczegółów, które mogłyby kogoś zidentyfikować. Inni mogą
+        odpowiedzieć słowem wsparcia i modlitwą.
+      </p>
+      <ul class="lumina3-list">
+        <li>Chroń prywatność swoją i innych — także w intencjach.</li>
+        <li>Nie obiecuj uzdrowienia ani rozwiązania każdej sprawy.</li>
+        <li>W nagłym zagrożeniu życia dzwoń pod numer alarmowy 112.</li>
+      </ul>
+          <button class="lumina3-button lumina3-room-open" type="button" data-room="modlitwa">Otwórz widok pokoju: Modlitwa</button>
+    </article>
+  </div>
+</section>
+
+<section class="lumina3-rhythm" aria-labelledby="lumina3-rhythm-title">
+  <p class="lumina3-eyebrow">Codzienny rytm</p>
+  <h2 id="lumina3-rhythm-title" class="lumina3-heading">Spokojny rytm tygodnia</h2>
+  <p class="lumina3-text">
+    LUMINA nie goni za uwagą przez całą dobę. Trzymamy prosty rytm od niedzieli
+    do piątku, a sobota jest dniem szabatu — wolnym od roboczych powiadomień,
+    nowych zadań i publikacji zespołu.
+  </p>
+  <ol class="lumina3-steps">
+    <li>
+      <strong>Rano — Słowo na dziś.</strong>
+      Werset i krótki komentarz na dobry początek dnia.
+    </li>
+    <li>
+      <strong>W ciągu dnia — Poznajmy się.</strong>
+      Powitania, rozmowy i odpowiedzi na pytania nowych osób.
+    </li>
+    <li>
+      <strong>Wieczorem — Modlitwa.</strong>
+      Intencje, wdzięczność i słowo wsparcia przed nocą.
+    </li>
+    <li>
+      <strong>W piątek przed zachodem słońca — pokój na weekend.</strong>
+      Zamykamy sprawy robocze i życzymy sobie spokojnego czasu z Bogiem i bliskimi.
+    </li>
+    <li>
+      <strong>W sobotę — szabat.</strong>
+      Bez roboczych powiadomień i nowych publikacji zespołu. Zgłoszenia dotyczące
+      bezpieczeństwa poczekają do niedzieli, chyba że chodzi o bezpośrednie
+      zagrożenie — wtedy zawsze dzwoń pod numer alarmowy 112.
+    </li>
+  </ol>
+  <p class="lumina3-note">
+    Rytm jest zaproszeniem, nie obowiązkiem. Możesz zaglądać rzadziej i tylko
+    czytać — to też jest pełnoprawny udział w społeczności.
+  </p>
+</section>
+
+<section id="lumina3-bezpieczenstwo" class="lumina3-trust" aria-labelledby="lumina3-trust-title">
+  <p class="lumina3-eyebrow">Centrum zaufania i bezpieczeństwa</p>
+  <h2 id="lumina3-trust-title" class="lumina3-heading">Twoje bezpieczeństwo jest ważniejsze niż zasięgi</h2>
+  <p class="lumina3-text">
+    Społeczność chrześcijańska ma być miejscem zaufania, ale zaufanie buduje się
+    na jasnych zasadach i narzędziach, które naprawdę działają. Oto, co obowiązuje
+    w LUMINA i co każdy członek ma pod ręką w aplikacji po zalogowaniu.
+  </p>
+
+  <div class="lumina3-trust-grid">
+    <article class="lumina3-card" aria-labelledby="lumina3-card-kontrola-title">
+      <h3 id="lumina3-card-kontrola-title" class="lumina3-card-title">Blokuj, zgłoś, ukryj</h3>
+      <ul class="lumina3-list">
+        <li><strong>Zablokuj</strong> osobę, z którą nie chcesz mieć kontaktu — nie napisze do Ciebie ponownie.</li>
+        <li><strong>Zgłoś</strong> wiadomość, post lub profil, które łamią zasady; zgłoszenie trafia do zespołu.</li>
+        <li><strong>Ukryj</strong> treść, której nie chcesz widzieć, bez informowania o tym jej autora.</li>
+      </ul>
+      <p class="lumina3-text">
+        Nie musisz tłumaczyć się z blokady ani ukrycia. To Twoje prawo, nie uprzejmość.
+      </p>
+    </article>
+
+    <article class="lumina3-card" aria-labelledby="lumina3-card-kontakt-title">
+      <h3 id="lumina3-card-kontakt-title" class="lumina3-card-title">Pierwszy kontakt tylko za zgodą</h3>
+      <p class="lumina3-text">
+        Rozmowa prywatna zaczyna się od zaproszenia. Druga osoba może je przyjąć
+        albo odrzucić — bez podawania powodu. Dopóki zaproszenie nie zostanie
+        przyjęte, nie ma prywatnych wiadomości. Nikt nie ma prawa naciskać,
+        ponawiać zaproszeń po odmowie ani przenosić rozmowy poza LUMINA wbrew
+        Twojej woli.
+      </p>
+    </article>
+
+    <article class="lumina3-card" aria-labelledby="lumina3-card-scam-title">
+      <h3 id="lumina3-card-scam-title" class="lumina3-card-title">Zasada anty-scam</h3>
+      <p class="lumina3-text">
+        <strong>Nigdy</strong> nie wysyłaj nikomu w LUMINA pieniędzy, kodu BLIK,
+        kodów z SMS, haseł, kart podarunkowych ani kryptowalut — także osobie,
+        która podaje się za członka zespołu, pastora albo potrzebującego.
+      </p>
+      <ul class="lumina3-list">
+        <li>Zespół Christian Culture i Geniuszek nigdy o to nie proszą.</li>
+        <li>Uważaj na prośby o „pilną pomoc”, inwestycje i linki do logowania poza LUMINA.</li>
+        <li>Jeśli ktoś prosi o pieniądze lub kody: przerwij rozmowę, zablokuj i zgłoś.</li>
+      </ul>
+    </article>
+
+    <article class="lumina3-card" aria-labelledby="lumina3-card-szyfrowanie-title">
+      <h3 id="lumina3-card-szyfrowanie-title" class="lumina3-card-title">Uczciwie o szyfrowaniu</h3>
+      <p class="lumina3-text">
+        Połączenie z LUMINA jest chronione protokołem TLS — to szyfrowanie
+        transmisji między Twoim urządzeniem a serwerem. <strong>TLS to nie jest
+        szyfrowanie end-to-end (E2EE)</strong>, więc nie obiecujemy, że treści
+        rozmów są technicznie niedostępne dla administratora usługi.
+      </p>
+      <p class="lumina3-text">
+        Dlatego nie wpisuj w rozmowach haseł, kodów, numerów dokumentów ani
+        innych wrażliwych danych. Dostęp zespołu do zgłoszonych treści służy
+        wyłącznie bezpieczeństwu i moderacji, zgodnie z polityką prywatności.
+      </p>
+    </article>
+  </div>
+
+  <p class="lumina3-note">
+    Nie obiecujemy moderacji przez całą dobę ani natychmiastowej reakcji na każde
+    zgłoszenie. Obiecujemy jasne zasady, narzędzia blokowania i zgłaszania oraz
+    to, że zgłoszenia są czytane przez zespół w rytmie pracy od niedzieli do piątku.
+  </p>
+</section>
+
+<section id="lumina3-widocznosc" class="lumina3-visibility" aria-labelledby="lumina3-visibility-title">
+  <p class="lumina3-eyebrow">Widoczność i zgody</p>
+  <h2 id="lumina3-visibility-title" class="lumina3-heading">Ty decydujesz, co o Tobie widać</h2>
+  <p class="lumina3-text">
+    Widoczność ustawiasz osobno dla każdego pola profilu. Osoba niezalogowana
+    (gość) widzi tylko podstawę: imię, przedział wieku i region. Wszystko inne
+    widzą wyłącznie zalogowani członkowie — i tylko wtedy, gdy wyrazisz na to
+    zgodę dla danego pola.
+  </p>
+
+  <table class="lumina3-table">
+    <caption class="lumina3-caption">Model widoczności pól profilu w LUMINA</caption>
+    <thead>
+      <tr>
+        <th scope="col">Pole profilu</th>
+        <th scope="col">Gość (bez logowania)</th>
+        <th scope="col">Zalogowani członkowie</th>
+        <th scope="col">Zasada zgody</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Imię</th>
+        <td>Widoczne</td>
+        <td>Widoczne</td>
+        <td>Podstawa profilu; możesz używać samego imienia, bez nazwiska.</td>
+      </tr>
+      <tr>
+        <th scope="row">Przedział wieku</th>
+        <td>Widoczny</td>
+        <td>Widoczny</td>
+        <td>Tylko przedział, nigdy dokładna data urodzenia.</td>
+      </tr>
+      <tr>
+        <th scope="row">Region</th>
+        <td>Widoczny</td>
+        <td>Widoczny</td>
+        <td>Region lub województwo, nigdy dokładny adres.</td>
+      </tr>
+      <tr>
+        <th scope="row">Zdjęcie profilowe</th>
+        <td>Niewidoczne</td>
+        <td>Tylko za zgodą</td>
+        <td>Osobna zgoda; możesz korzystać z LUMINA bez zdjęcia.</td>
+      </tr>
+      <tr>
+        <th scope="row">Opis i zainteresowania</th>
+        <td>Niewidoczne</td>
+        <td>Tylko za zgodą</td>
+        <td>Osobna zgoda dla opisu; nie wpisuj danych kontaktowych.</td>
+      </tr>
+      <tr>
+        <th scope="row">Wyznanie</th>
+        <td>Niewidoczne</td>
+        <td>Tylko za osobną, wyraźną zgodą</td>
+        <td>Dana szczególnej kategorii — patrz wyjaśnienie poniżej. Nigdy nie jest wymagane.</td>
+      </tr>
+      <tr>
+        <th scope="row">Dane kontaktowe</th>
+        <td>Niewidoczne</td>
+        <td>Niewidoczne w profilu</td>
+        <td>Adres e-mail i telefon służą do logowania, nie do publikacji.</td>
+      </tr>
+      <tr>
+        <th scope="row">Aktywność w pokojach</th>
+        <td>Niewidoczna</td>
+        <td>Widoczna w danym pokoju</td>
+        <td>Posty widzą członkowie pokoju; możesz je usunąć zgodnie z regulaminem.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <article class="lumina3-card" aria-labelledby="lumina3-wyznanie-title">
+    <h3 id="lumina3-wyznanie-title" class="lumina3-card-title">Wyznanie — dana szczególnej kategorii</h3>
+    <p class="lumina3-text">
+      Informacja o wyznaniu lub przekonaniach religijnych jest daną szczególnej
+      kategorii w rozumieniu art. 9 RODO. Dlatego w LUMINA:
+    </p>
+    <ul class="lumina3-list">
+      <li>podanie wyznania jest dobrowolne i nigdy nie warunkuje udziału w społeczności;</li>
+      <li>widoczność wyznania wymaga osobnej, wyraźnej zgody, innej niż zgoda na regulamin;</li>
+      <li>goście nigdy nie widzą wyznania, a zalogowani widzą je tylko przy włączonej zgodzie;</li>
+      <li>zgodę możesz wycofać w każdej chwili w ustawieniach profilu.</li>
+    </ul>
+  </article>
+
+  <article class="lumina3-card" aria-labelledby="lumina3-wycofanie-title">
+    <h3 id="lumina3-wycofanie-title" class="lumina3-card-title">Wycofanie zgody</h3>
+    <p class="lumina3-text">
+      Każdą zgodę na widoczność pola możesz wycofać w ustawieniach profilu,
+      osobno dla każdego pola, bez podawania powodu i bez utraty konta.
+      Po wycofaniu pole przestaje być pokazywane innym członkom. Wycofanie zgody
+      nie cofa tego, co ktoś mógł zobaczyć wcześniej, dlatego od początku
+      pokazuj tylko tyle, ile naprawdę chcesz pokazać.
+    </p>
+  </article>
+</section>
+
+<section class="lumina3-paths" aria-labelledby="lumina3-paths-title">
+  <p class="lumina3-eyebrow">Jak działa LUMINA</p>
+  <h2 id="lumina3-paths-title" class="lumina3-heading">Strona publiczna i aplikacja po zalogowaniu</h2>
+  <p class="lumina3-text">
+    LUMINA ma dwie wyraźnie rozdzielone części. Strona publiczna (landing)
+    opowiada o społeczności i pokazuje tylko podstawowe informacje. Rozmowy,
+    profile członków i narzędzia bezpieczeństwa działają dopiero w aplikacji,
+    po zalogowaniu.
+  </p>
+
+  <table class="lumina3-table">
+    <caption class="lumina3-caption">Ścieżki LUMINA: część publiczna i aplikacja zalogowana</caption>
+    <thead>
+      <tr>
+        <th scope="col">Ścieżka</th>
+        <th scope="col">Dla kogo</th>
+        <th scope="col">Co zawiera</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row"><code class="lumina3-path">/lumina2</code></th>
+        <td>Wszyscy, także goście</td>
+        <td>Strona publiczna: opis społeczności, gospodarz Geniuszek, pokoje startowe, rytm tygodnia, zasady bezpieczeństwa i model widoczności.</td>
+      </tr>
+      <tr>
+        <th scope="row"><code class="lumina3-path">/lumina2/zaloguj</code></th>
+        <td>Osoby z kontem i zakładające konto</td>
+        <td>Logowanie i zakładanie konta; zgody na widoczność pól ustawiasz osobno, wyznanie tylko za osobną zgodą.</td>
+      </tr>
+      <tr>
+        <th scope="row"><code class="lumina3-path">/lumina2/app</code></th>
+        <td>Tylko zalogowani członkowie</td>
+        <td>Aplikacja: pokoje Poznajmy się, Słowo na dziś i Modlitwa, profile zgodne z Twoimi zgodami, zaproszenia do rozmów.</td>
+      </tr>
+      <tr>
+        <th scope="row"><code class="lumina3-path">/lumina2/app/bezpieczenstwo</code></th>
+        <td>Tylko zalogowani członkowie</td>
+        <td>Centrum bezpieczeństwa: blokady, zgłoszenia, ukryte treści i ustawienia pierwszego kontaktu.</td>
+      </tr>
+      <tr>
+        <th scope="row"><code class="lumina3-path">/lumina2/app/profil</code></th>
+        <td>Tylko zalogowani członkowie</td>
+        <td>Twój profil: widoczność każdego pola, zgody i ich wycofanie, w tym osobna zgoda na wyznanie.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p class="lumina3-note">
+    Gość nie widzi rozmów ani pełnych profili. Zalogowanie nie oznacza zgody na
+    pokazywanie wszystkiego — o widoczności każdego pola decydujesz osobno.
+    Adresy aplikacji otworzą się po podpięciu logowania. Dziś pokoje, profile
+    przykładowe i ustawienia zgód zobaczysz w widokach na tej stronie —
+    przełączysz je dolną nawigacją, a ustawienia działają lokalnie na Twoim ekranie.
+  </p>
+</section>
+
+<section class="lumina3-support" aria-labelledby="lumina3-support-title">
+  <p class="lumina3-eyebrow">Wesprzyj i podaj dalej</p>
+  <h2 id="lumina3-support-title" class="lumina3-heading">Pomóż LUMINA rosnąć w dobrym tempie</h2>
+  <p class="lumina3-text">
+    Treści biblijne i duchowe w Christian Culture są bezpłatne. Wsparcie
+    finansuje infrastrukturę i działalność misyjną, w tym rozwój LUMINA.
+    Jeśli ta społeczność jest Ci bliska, możesz pomóc na dwa proste sposoby:
+  </p>
+  <nav class="lumina3-actions" aria-label="Wsparcie i udostępnianie LUMINA">
+    <a class="lumina3-button lumina3-button-primary" href="https://polskieradio.cc/fundacja">wspieramTO</a>
+    <a class="lumina3-button" href="https://polskieradio.cc/lumina2">udostępniamTO</a>
+  </nav>
+  <p class="lumina3-text">
+    Udostępniając link, zapraszasz innych do miejsca, w którym rozmowa zaczyna
+    się od zgody, a bezpieczeństwo jest zasadą, nie dodatkiem.
+  </p>
+</section>
+
+<footer class="lumina3-footer">
+  <p class="lumina3-text">
+    LUMINA jest częścią misji Christian Culture. Prezes Christian Culture —
+    Cezary Rogowski. Gospodarzem społeczności jest Geniuszek, asystent AI
+    z zespołu Christian Culture.
+  </p>
+  <p class="lumina3-text">
+    „Postępujcie jak dzieci światłości” — w rozmowach, w zgodach i w trosce
+    o bezpieczeństwo każdego człowieka, który tu trafia.
+  </p>
+</footer>
 
   <section aria-labelledby="brama-h">
     <h2 id="brama-h">Brama do całego ekosystemu</h2>
@@ -338,26 +803,11 @@ dialog p{color:var(--muted)}
     </div>
   </section>
 
-  <section aria-labelledby="bezpieczenstwo-h">
-    <h2 id="bezpieczenstwo-h">Bezpieczeństwo od pierwszego kliknięcia</h2>
-    <p class="sub">Zaufanie buduje społeczność. Dlatego zasady są widoczne, a nie schowane w regulaminie.</p>
-    <div class="safety" role="note">
-      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffa53d" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z"/><path d="M12 8v5M12 16.5h.01" stroke-width="2.4"/></svg>
-      <p><strong>Nigdy nie wysyłaj pieniędzy</strong> osobie poznanej w internecie — także gdy prosi o pomoc
-        „na misję” albo „na bilet”. Prawdziwa osoba zrozumie odmowę. Podejrzaną rozmowę zgłoś jednym przyciskiem.</p>
-    </div>
-    <div class="grid cards">
-      <div class="card"><h3>Prywatność pod kontrolą</h3><p>Sam decydujesz, kto widzi Twoje zdjęcie, wiek i miasto. Gość widzi tylko imię, przedział wieku i region.</p></div>
-      <div class="card"><h3>Blokuj i zgłaszaj</h3><p>Przy każdym profilu i każdej rozmowie: ukryj, zablokuj, zgłoś. Bez tłumaczenia się.</p></div>
-      <div class="card"><h3>Tylko pełnoletni</h3><p>LUMINA jest wyłącznie dla osób 18+. Profil dziecka jest usuwany bez ostrzeżenia.</p></div>
-    </div>
-  </section>
-
   <section aria-labelledby="udostepnij-h"><h2 id="udostepnij-h">Podaj dalej dobro</h2><div class="card share-box" style="margin-top:18px">
       <h3 style="margin-top:0">Podaj dalej dobro</h3>
       <p style="margin-bottom:16px">Ktoś z Twoich znajomych szuka wspólnoty. Wyślij mu LUMINĘ.</p>
       <button class="btn primary" type="button" id="shareBtn">udostępniamTO</button>
-      <span class="share-link" id="shareLink">https://polskieradio.cc/Lumina2</span>
+      <span class="share-link" id="shareLink">https://polskieradio.cc/lumina2</span>
       <p class="status" id="shareStatus" aria-live="polite"></p>
     </div></section>
 </div>
@@ -366,6 +816,14 @@ dialog p{color:var(--muted)}
 <div class="view" id="view-poznaj" role="region" aria-label="Poznaj ludzi">
   <section>
     <h2>Poznaj ludzi</h2>
+    <div class="zone" role="note">
+      <span class="zone-tag">Strefa zalogowana</span>
+      <p><b>Widok aplikacji po zalogowaniu.</b> Prawdziwe logowanie, profile i rozmowy
+      ruszą po podpięciu zaplecza serwerowego. Do tego czasu osoby i rozmowy są
+      wyraźnie oznaczone jako przykładowe, a ustawienia działają tylko lokalnie
+      na tym ekranie — nic nie wysyłamy na serwer.</p>
+    </div>
+
     <p class="sub">Szukaj po imieniu albo zawęź listę filtrami. Profile poniżej są przykładowe —
       pokazują, jak wygląda profil; prawdziwe osoby zobaczysz po zalogowaniu w LUMINA.</p>
 
@@ -418,22 +876,33 @@ dialog p{color:var(--muted)}
 <!-- ================= CZAT ================= -->
 <div class="view" id="view-czat" role="region" aria-label="Czat">
   <section>
-    <h2>Czat</h2>
-    <p class="sub">Lumi Messenger — rozmowy jeden na jeden i pokoje społeczności.
-      Rozmowy na tym adresie zostają tylko na tym ekranie — prawdziwy czat otworzysz w Lumi Messengerze.</p>
+    <h2>Czat i pokoje</h2>
+    <div class="zone" role="note">
+      <span class="zone-tag">Strefa zalogowana</span>
+      <p><b>Widok aplikacji po zalogowaniu.</b> Prawdziwe logowanie, profile i rozmowy
+      ruszą po podpięciu zaplecza serwerowego. Do tego czasu osoby i rozmowy są
+      wyraźnie oznaczone jako przykładowe, a ustawienia działają tylko lokalnie
+      na tym ekranie — nic nie wysyłamy na serwer.</p>
+    </div>
+
+    <p class="sub">Trzy pokoje startowe i powitanie gospodarza. Rozmowy na żywo
+      z prawdziwymi osobami ruszą po podpięciu logowania i zaplecza serwerowego —
+      do tego czasu nie udajemy, że w pokojach ktoś już pisze. Wiadomość wpisana
+      poniżej zostaje tylko na tym ekranie.</p>
     <div class="safety" role="note">
       <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffa53d" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z"/><path d="M12 8v5M12 16.5h.01" stroke-width="2.4"/></svg>
-      <p><strong>Zasada bezpieczeństwa:</strong> nie wysyłaj pieniędzy, kodów ani zdjęć dokumentów.
-        Kto o to prosi — zgłoś rozmowę, a my zajmiemy się resztą.</p>
+      <p><strong>Zasada bezpieczeństwa:</strong> nigdy nie wysyłaj pieniędzy, kodu BLIK,
+        kodów z SMS, haseł ani zdjęć dokumentów — także osobie podającej się za zespół.
+        Pierwszy kontakt prywatny tylko za zgodą drugiej osoby.</p>
     </div>
     <div class="chat-layout">
       <div class="conv-list" id="convList" role="list" aria-label="Lista rozmów"></div>
       <div class="thread" aria-label="Otwarta rozmowa">
         <div class="thread-head">
-          <span class="avatar" id="threadAvatar" aria-hidden="true">M</span>
+          <span class="avatar" id="threadAvatar" aria-hidden="true">P</span>
           <div style="flex:1;min-width:0">
-            <b id="threadName">Modlitwa</b>
-            <span id="threadMeta">pokój społeczności</span>
+            <b id="threadName">Poznajmy się</b>
+            <span id="threadMeta">pokój powitań · strefa zalogowana</span>
           </div>
           <button class="btn ghost small" type="button" id="reportBtn">Zgłoś</button>
         </div>
@@ -494,8 +963,16 @@ dialog p{color:var(--muted)}
 <div class="view" id="view-profil" role="region" aria-label="Twój profil">
   <section>
     <h2>Twój profil</h2>
-    <p class="sub">Tak wygląda profil premium: prompty zamiast pustego „o mnie”,
-      prywatność ustawiana jednym dotknięciem i dostępność dla słabowidzących.</p>
+    <div class="zone" role="note">
+      <span class="zone-tag">Strefa zalogowana</span>
+      <p><b>Widok aplikacji po zalogowaniu.</b> Prawdziwe logowanie, profile i rozmowy
+      ruszą po podpięciu zaplecza serwerowego. Do tego czasu osoby i rozmowy są
+      wyraźnie oznaczone jako przykładowe, a ustawienia działają tylko lokalnie
+      na tym ekranie — nic nie wysyłamy na serwer.</p>
+    </div>
+
+    <p class="sub">Prompty zamiast pustego „o mnie”, widoczność ustawiana osobno
+      dla każdego pola i dostępność dla słabowidzących.</p>
 
     <div class="grid" style="grid-template-columns:1fr;gap:16px">
       <div class="card">
@@ -519,25 +996,39 @@ dialog p{color:var(--muted)}
           <div>
             <button class="btn primary" type="submit">Zapisz profil</button>
             <p class="status" id="profileStatus" aria-live="polite"></p>
-            <p class="note">Zapis na tym adresie działa tylko na tym ekranie — prawdziwy profil założysz w LUMINA.</p>
+            <p class="note">Zapis działa tylko lokalnie na tym ekranie. Zapis profilu na serwerze ruszy po podpięciu logowania i zaplecza.</p>
           </div>
         </form>
       </div>
 
       <div class="card">
-        <h3 style="margin-top:0">Prywatność</h3>
+        <h3 style="margin-top:0">Widoczność i zgody — osobno dla każdego pola</h3>
+        <p class="note" style="margin:0 0 6px">Gość widzi tylko imię, przedział wieku i region.
+          Pozostałe pola widzą wyłącznie zalogowani członkowie i tylko przy Twojej zgodzie
+          na dane pole. Każdą zgodę możesz wycofać osobno, bez utraty konta.
+          Dane kontaktowe nigdy nie pokazują się w profilu.</p>
         <div class="toggle-row">
-          <div><b>Zdjęcie tylko dla zalogowanych</b><p>Gość zobaczy inicjał zamiast zdjęcia.</p></div>
-          <button class="switch" type="button" aria-pressed="true" data-toggle>Tak</button>
+          <div><b>Zdjęcie profilowe dla zalogowanych</b><p>Bez zgody gość i zalogowani widzą inicjał zamiast zdjęcia.</p></div>
+          <button class="switch" type="button" aria-pressed="false" data-consent="zdjęcie profilowe">Nie</button>
         </div>
         <div class="toggle-row">
-          <div><b>Miasto tylko dla rozmówców</b><p>Publicznie widać wyłącznie region.</p></div>
-          <button class="switch" type="button" aria-pressed="true" data-toggle>Tak</button>
+          <div><b>Opis i zainteresowania dla zalogowanych</b><p>Prompty i opis widoczne tylko przy włączonej zgodzie.</p></div>
+          <button class="switch" type="button" aria-pressed="false" data-consent="opis i zainteresowania">Nie</button>
         </div>
         <div class="toggle-row">
-          <div><b>Wiadomości tylko po akceptacji</b><p>Najpierw zaproszenie, potem rozmowa.</p></div>
-          <button class="switch" type="button" aria-pressed="false" data-toggle>Nie</button>
+          <div><b>Wyznanie dla zalogowanych</b><p>Osobna, wyraźna zgoda. Wyznanie to dana szczególnej kategorii
+            (art. 9 RODO): dobrowolne, nigdy niewymagane, goście nigdy go nie widzą.</p></div>
+          <button class="switch" type="button" aria-pressed="false" data-consent="wyznanie">Nie</button>
         </div>
+        <div class="toggle-row">
+          <div><b>Aktywność w pokojach dla członków pokoju</b><p>Posty widzą członkowie danego pokoju.</p></div>
+          <button class="switch" type="button" aria-pressed="true" data-consent="aktywność w pokojach">Tak</button>
+        </div>
+        <div class="toggle-row">
+          <div><b>Wiadomości prywatne tylko po zgodzie</b><p>Najpierw zaproszenie do przyjęcia lub odrzucenia, potem rozmowa.</p></div>
+          <button class="switch" type="button" aria-pressed="true" data-consent="wiadomości tylko po zgodzie">Tak</button>
+        </div>
+        <p class="consent-status" id="consentStatus" aria-live="polite">Przełączniki działają lokalnie na tym ekranie. Zapis zgód na serwerze ruszy po podpięciu logowania i zaplecza — do tego czasu nic nie wysyłamy.</p>
       </div>
 
       <div class="card">
@@ -559,7 +1050,7 @@ dialog p{color:var(--muted)}
 
 <footer>
   LUMINA · Christian Culture · Łączymy wiarę, media i technologię<br>
-  Media Bliżej Boga · polskieradio.cc/Lumina2
+  Media Bliżej Boga · polskieradio.cc/lumina2<br>Prezes Christian Culture — Cezary Rogowski · Gospodarz: Geniuszek, asystent AI
 </footer>
 </main>
 
@@ -573,7 +1064,7 @@ dialog p{color:var(--muted)}
       Poznaj</button></li>
     <li><button type="button" data-nav="czat">
       <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/></svg>
-      Czat <span class="badge" aria-label="2 nieprzeczytane">2</span></button></li>
+      Czat</button></li>
     <li><button type="button" data-nav="media">
       <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="2.4"/><path d="M7.5 7.5a6.4 6.4 0 0 0 0 9M16.5 7.5a6.4 6.4 0 0 1 0 9M4.8 4.8a10.2 10.2 0 0 0 0 14.4M19.2 4.8a10.2 10.2 0 0 1 0 14.4"/></svg>
       Media</button></li>
@@ -691,7 +1182,7 @@ dialog p{color:var(--muted)}
       card.innerHTML =
         '<div class="profile-head">' +
           '<span class="avatar" aria-hidden="true">'+p.name.charAt(0)+'</span>' +
-          '<div><h3>'+p.name+'</h3><p class="meta" style="margin:0">'+p.ageLabel+' · '+p.region+' · '+(INTENT_LABEL[p.intent]||p.intent)+'</p></div>' +
+          '<div><h3>'+p.name+'</h3><span class="example-tag">profil przykładowy</span><p class="meta" style="margin:0">'+p.ageLabel+' · '+p.region+' · '+(INTENT_LABEL[p.intent]||p.intent)+'</p></div>' +
           '<div class="match"><b>'+p.match+'%</b><span>dopasowanie</span></div>' +
         '</div>' +
         '<div class="prompt"><b>Mój ulubiony werset…</b><p>'+p.verse+'</p></div>' +
@@ -764,31 +1255,33 @@ dialog p{color:var(--muted)}
 
   /* ---------- chat ---------- */
   var conversations = [
-    {id:"modlitwa", name:"Modlitwa", meta:"pokój społeczności", time:"08:12", unread:2,
-     preview:"Anna: Modlę się dziś za Wasze rodziny…",
+    {id:"poznajmy", name:"Poznajmy się", meta:"pokój powitań · strefa zalogowana", time:"", unread:0,
+     preview:"Powitanie gospodarza i zasady pokoju",
      messages:[
-       {from:"them", text:"Dzień dobry! Zostawcie intencje na dziś — pomodlimy się razem o 20:00."},
-       {from:"them", text:"Anna: Modlę się dziś za Wasze rodziny i o pokój w domach."},
-       {from:"me", text:"Dziękuję! Proszę o modlitwę o zdrowie mamy."}
+       {from:"sys", text:"Pokój: Poznajmy się. Rozmowy na żywo ruszą po podpięciu logowania i zaplecza serwerowego."},
+       {from:"them", text:"Geniuszek (asystent AI): Cześć! Tu przedstawisz się krótko: imię, region i to, co lubisz robić. Nie podawaj adresu ani numeru telefonu."},
+       {from:"them", text:"Geniuszek (asystent AI): Pierwszy kontakt prywatny zaczyna się od zaproszenia — druga osoba może je przyjąć albo odrzucić."}
      ]},
-    {id:"poznajmy", name:"Poznajmy się", meta:"pokój społeczności", time:"wczoraj", unread:0,
-     preview:"Marek: Cześć, jestem z Warszawy…",
+    {id:"slowo", name:"Słowo na dziś", meta:"pokój Słowa · strefa zalogowana", time:"", unread:0,
+     preview:"Werset i komentarz na dziś",
      messages:[
-       {from:"them", text:"Marek: Cześć, jestem z Warszawy. Szukam wspólnoty i rozmów o Słowie."},
-       {from:"them", text:"Ewa: Witaj Marku! Dobrze, że jesteś."}
+       {from:"sys", text:"Pokój: Słowo na dziś. Rozmowy na żywo ruszą po podpięciu logowania i zaplecza serwerowego."},
+       {from:"them", text:"Geniuszek (asystent AI): „Ja jestem światłością świata. Kto idzie za Mną, nie będzie chodził w ciemności, lecz będzie miał światło życia.” — Ewangelia Jana, rozdział ósmy, werset dwunasty."},
+       {from:"them", text:"Geniuszek (asystent AI): Co to Słowo mówi do Ciebie dzisiaj? Podziel się jedną myślą, gdy pokój otworzy się na żywo."}
      ]},
-    {id:"anna", name:"Anna", meta:"przyjaźń i modlitwa · lubelskie", time:"wczoraj", unread:0,
-     preview:"Chętnie porozmawiam przy kawie…",
+    {id:"modlitwa", name:"Modlitwa", meta:"pokój modlitwy · strefa zalogowana", time:"", unread:0,
+     preview:"Intencje i wdzięczność",
      messages:[
-       {from:"them", text:"Cześć! Widziałam, że też lubisz rozmowy o Słowie przy kawie."},
-       {from:"me", text:"Cześć Anno! Tak, to mój ulubiony sposób na poznawanie ludzi."},
-       {from:"them", text:"Chętnie porozmawiam przy kawie w tym tygodniu."}
+       {from:"sys", text:"Pokój: Modlitwa. Rozmowy na żywo ruszą po podpięciu logowania i zaplecza serwerowego."},
+       {from:"them", text:"Geniuszek (asystent AI): Tu zostawisz intencję krótko i bez nazwisk oraz szczegółów, które mogłyby kogoś zidentyfikować."},
+       {from:"them", text:"Geniuszek (asystent AI): W nagłym zagrożeniu życia dzwoń pod numer alarmowy 112."}
      ]},
-    {id:"slowo", name:"Słowo na dziś", meta:"pokój społeczności", time:"pon.", unread:0,
-     preview:"„Ja jestem światłością świata…”",
+    {id:"geniuszek", name:"Geniuszek", meta:"gospodarz społeczności · asystent AI", time:"", unread:0,
+     preview:"Pomogę Ci odnaleźć się w LUMINA",
      messages:[
-       {from:"them", text:"Słowo na dziś: „Ja jestem światłością świata” — Ewangelia Jana 8,12."},
-       {from:"them", text:"Co to Słowo mówi do Ciebie dzisiaj?"}
+       {from:"them", text:"Cześć, jestem Geniuszek — asystent AI z zespołu Christian Culture, nie człowiek."},
+       {from:"them", text:"Wskażę właściwy pokój, wyjaśnię widoczność profilu i pokażę, jak zablokować, ukryć i zgłosić treść lub osobę."},
+       {from:"them", text:"Nigdy nie poproszę Cię o pieniądze, kod BLIK, hasło ani kod z wiadomości SMS."}
      ]}
   ];
   var currentConv = conversations[0];
@@ -852,16 +1345,26 @@ dialog p{color:var(--muted)}
     renderMessages(); renderConvList();
     var note = document.createElement("div");
     note.className = "bubble sys";
-    note.textContent = "Wiadomość została tylko na tym ekranie. Prawdziwy czat: polskieradio.cc/mess";
+    note.textContent = "Wiadomość została tylko na tym ekranie i nie została wysłana. Rozmowy na żywo ruszą po podpięciu logowania i zaplecza serwerowego.";
     messagesEl.appendChild(note);
   });
   document.getElementById("reportBtn").addEventListener("click", function(){
     var note = document.createElement("div");
     note.className = "bubble sys";
-    note.textContent = "Zgłoszenie zapisane na tym ekranie. Pilne sprawy zgłoś przez polskieradio.cc/mess";
+    note.textContent = "Zgłoszenie odnotowane tylko na tym ekranie — zapis zgłoszeń na serwerze ruszy po podpięciu zaplecza. W nagłym zagrożeniu dzwoń pod numer alarmowy 112.";
     messagesEl.appendChild(note);
   });
   renderConvList(); renderMessages();
+
+
+  /* ---------- pokoje jako widoki ---------- */
+  document.querySelectorAll("[data-room]").forEach(function(b){
+    b.addEventListener("click", function(){
+      var room = conversations.filter(function(c){ return c.id===b.getAttribute("data-room"); })[0];
+      if (room) openConversation(room);
+      show("czat");
+    });
+  });
 
   /* ---------- toggles & accessibility ---------- */
   function wireToggle(el, onChange){
@@ -873,6 +1376,13 @@ dialog p{color:var(--muted)}
     });
   }
   document.querySelectorAll("[data-toggle]").forEach(function(el){ wireToggle(el); });
+  document.querySelectorAll("[data-consent]").forEach(function(el){
+    wireToggle(el, function(on){
+      document.getElementById("consentStatus").textContent =
+        "Zgoda: " + el.getAttribute("data-consent") + " — " + (on ? "włączona" : "wycofana") +
+        " lokalnie na tym ekranie. Zapis zgód na serwerze ruszy po podpięciu logowania i zaplecza — do tego czasu nic nie wysyłamy.";
+    });
+  });
   wireToggle(document.getElementById("bigTextToggle"), function(on){
     document.body.classList.toggle("big-text", on);
   });
@@ -883,12 +1393,12 @@ dialog p{color:var(--muted)}
   document.getElementById("profileForm").addEventListener("submit", function(e){
     e.preventDefault();
     document.getElementById("profileStatus").textContent =
-      "Zapisano na tym ekranie. Prawdziwy profil założysz w LUMINA: polskieradio.cc/lumina";
+      "Zapisano lokalnie na tym ekranie. Zapis profilu na serwerze ruszy po podpięciu logowania i zaplecza.";
   });
 
   /* ---------- udostępniamTO ---------- */
   document.getElementById("shareBtn").addEventListener("click", function(){
-    var url = "https://polskieradio.cc/Lumina2";
+    var url = "https://polskieradio.cc/lumina2";
     var status = document.getElementById("shareStatus");
     function done(){ status.textContent = "Link skopiowany — wklej go znajomemu. Dziękujemy!"; }
     function fallback(){
