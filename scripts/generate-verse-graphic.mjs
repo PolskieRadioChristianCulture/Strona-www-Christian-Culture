@@ -532,6 +532,348 @@ function renderThematicIconSvg(iconType, accent = '#E5C158') {
 }
 
 /**
+ * Nowy silnik graficzny „Werset Dnia” — Frosted Glass v2 (19.12.2026).
+ * Cztery przykładowe grafiki Dowódcy służą WYŁĄCZNIE jako wzór estetyki i układu
+ * (nie są zapisywane ani powielane jako statyczne szablony). Każda grafika powstaje
+ * na bazie ŚWIEŻEGO zdjęcia tła, na które silnik Sharp + SVG nakłada:
+ * - prawdziwy efekt matowego szkła (rozmycie Gaussa rzeczywistych pikseli pod kartą),
+ * - delikatną kremową taflę gwarantującą kontrast WCAG AAA dla ciemnego cytatu,
+ * - cienką złotą ramkę Champagne Gold z miękkimi refleksami na krawędziach,
+ * - pigułkę „📖 WERSET DNIA” nad kartą,
+ * - adaptacyjną stopkę (jasna lub ciemna zależnie od jasności zdjęcia pod napisem).
+ */
+export const GLASS_LAYOUTS = {
+  center: {
+    id: 'center',
+    box: { x: 158, y: 154, w: 964, h: 392, rx: 24 },
+    padX: 64,
+    padY: 36,
+    pillW: 256,
+    pillH: 46,
+    pillY: 72,
+    refPillMaxW: 640
+  },
+  left: {
+    id: 'left',
+    box: { x: 74, y: 156, w: 670, h: 434, rx: 24 },
+    padX: 46,
+    padY: 36,
+    pillW: 246,
+    pillH: 46,
+    pillY: 76,
+    refPillMaxW: 540
+  }
+};
+
+async function analyzePhotoForGlass(bgBuffer) {
+  const { data, info } = await sharp(bgBuffer)
+    .raw()
+    .toBuffer({ resolveWithObject: true });
+
+  const lum = (x, y) => {
+    const i = (y * info.width + x) * info.channels;
+    return 0.2126 * data[i] + 0.7152 * data[i + 1] + 0.0722 * data[i + 2];
+  };
+
+  // Średnia jasność strefy stopki (pod napisem CHRISTIAN CULTURE • POLSKIERADIO.CC/WERSET-DNIA)
+  let footerLumSum = 0;
+  let footerSamples = 0;
+  for (let y = 638; y <= 674; y += 6) {
+    for (let x = 280; x <= 1000; x += 20) {
+      footerLumSum += lum(x, y);
+      footerSamples++;
+    }
+  }
+  const footerLum = footerSamples ? footerLumSum / footerSamples : 60;
+
+  // Średnia energia krawędzi (detale/obiekt) po lewej vs po prawej dla automatycznego wyboru układu
+  const edgeEnergy = (xStart, xEnd) => {
+    let sum = 0;
+    let cnt = 0;
+    for (let y = 140; y <= 580; y += 12) {
+      for (let x = xStart; x <= xEnd; x += 12) {
+        sum += Math.abs(lum(x + 2, y) - lum(x - 2, y)) + Math.abs(lum(x, y + 2) - lum(x, y - 2));
+        cnt++;
+      }
+    }
+    return cnt ? sum / cnt : 0;
+  };
+  const leftEnergy = edgeEnergy(90, 500);
+  const rightEnergy = edgeEnergy(780, 1190);
+
+  // Jasność obszaru pod kartą (dla precyzyjnego dobrania krycia kremowej mgiełki szkła)
+  const regionAvgLum = (box) => {
+    let sum = 0;
+    let cnt = 0;
+    for (let y = box.y + 10; y < box.y + box.h - 10; y += 18) {
+      for (let x = box.x + 10; x < box.x + box.w - 10; x += 24) {
+        sum += lum(x, y);
+        cnt++;
+      }
+    }
+    return cnt ? sum / cnt : 140;
+  };
+
+  return {
+    footerLum,
+    footerIsLightBg: footerLum >= 165,
+    leftEnergy,
+    rightEnergy,
+    preferLeft: rightEnergy > leftEnergy * 1.18,
+    regionAvgLum
+  };
+}
+
+function findFreshBackgroundForVerse(info, rootDir = DEFAULT_ROOT) {
+  const freshDir = path.join(rootDir, 'images', 'werset-dnia', 'backgrounds');
+  if (!fs.existsSync(freshDir)) return null;
+  for (const ext of ['.jpg', '.jpeg', '.png', '.webp']) {
+    const candidate = path.join(freshDir, `bg-${info.slug}${ext}`);
+    if (fs.existsSync(candidate) && fs.statSync(candidate).size > 20000) {
+      return candidate;
+    }
+  }
+  return null;
+}
+
+function fitGlassQuoteLayout(quoteText, box, padX, availHeight) {
+  const innerW = box.w - padX * 2;
+  const isWide = box.w >= 850;
+  const candidates = isWide
+    ? [
+        { fontSize: 38, lineHeight: 52, charW: 19.6, maxLines: 4 },
+        { fontSize: 34, lineHeight: 47, charW: 17.5, maxLines: 4 },
+        { fontSize: 30, lineHeight: 42, charW: 15.5, maxLines: 5 },
+        { fontSize: 27, lineHeight: 38, charW: 14.0, maxLines: 6 },
+        { fontSize: 24, lineHeight: 34, charW: 12.5, maxLines: 7 },
+        { fontSize: 22, lineHeight: 30, charW: 11.4, maxLines: 8 }
+      ]
+    : [
+        { fontSize: 34, lineHeight: 46, charW: 17.6, maxLines: 5 },
+        { fontSize: 30, lineHeight: 42, charW: 15.6, maxLines: 6 },
+        { fontSize: 27, lineHeight: 37, charW: 14.0, maxLines: 7 },
+        { fontSize: 24, lineHeight: 33, charW: 12.5, maxLines: 8 },
+        { fontSize: 21, lineHeight: 29, charW: 11.0, maxLines: 9 },
+        { fontSize: 19, lineHeight: 26, charW: 9.9, maxLines: 10 }
+      ];
+
+  for (const c of candidates) {
+    const maxChars = Math.max(18, Math.floor(innerW / c.charW));
+    const lines = wrapTextLines(quoteText, maxChars, c.maxLines + 2);
+    const neededH = lines.length * c.lineHeight;
+    if (lines.length <= c.maxLines && neededH <= availHeight) {
+      return { ...c, maxChars, lines };
+    }
+  }
+
+  const last = candidates[candidates.length - 1];
+  const maxChars = Math.max(18, Math.floor(innerW / last.charW));
+  return { ...last, maxChars, lines: wrapTextLines(quoteText, maxChars, last.maxLines) };
+}
+
+async function composeGlassVerseCard(bgBuffer, info, scene, options = {}) {
+  const analysis = await analyzePhotoForGlass(bgBuffer);
+  const requestedLayout = (options.layout || 'auto').toLowerCase();
+  let layoutKey;
+  if (requestedLayout === 'center' || requestedLayout === 'left') {
+    layoutKey = requestedLayout;
+  } else if (analysis.preferLeft) {
+    layoutKey = 'left';
+  } else {
+    layoutKey = 'center';
+  }
+
+  const spec = GLASS_LAYOUTS[layoutKey];
+  const { box, padX, padY, refPillMaxW } = spec;
+  const cx = Math.round(box.x + box.w / 2);
+  const innerW = box.w - padX * 2;
+
+  // Dopasuj krycie kremowej tafli szkła do jasności tła, żeby tekst był zawsze krystalicznie czytelny
+  const avgLum = analysis.regionAvgLum(box);
+  let mistTop = 0.50;
+  let mistMid = 0.58;
+  let mistBot = 0.68;
+  if (avgLum < 95) {
+    mistTop = 0.66; mistMid = 0.74; mistBot = 0.80;
+  } else if (avgLum < 145) {
+    mistTop = 0.58; mistMid = 0.66; mistBot = 0.74;
+  } else if (avgLum > 205) {
+    mistTop = 0.36; mistMid = 0.44; mistBot = 0.56;
+  }
+
+  // 1. Prawdziwe rozmycie matowego szkła (Gauss blur z rzeczywistych pikseli pod kartą)
+  const blurredRegion = await sharp(bgBuffer)
+    .extract({ left: box.x, top: box.y, width: box.w, height: box.h })
+    .blur(18)
+    .modulate({ brightness: avgLum < 100 ? 1.18 : 1.07, saturation: 0.90 })
+    .png()
+    .toBuffer();
+
+  const cardMaskSvg = Buffer.from(
+    `<svg width="${box.w}" height="${box.h}" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="${box.w}" height="${box.h}" rx="${box.rx}" fill="#ffffff"/></svg>`
+  );
+  const frostedCutout = await sharp(blurredRegion)
+    .composite([{ input: cardMaskSvg, blend: 'dest-in' }])
+    .png()
+    .toBuffer();
+
+  // 2. Rozmyte tło pigułki „WERSET DNIA” nad kartą
+  const pillX = Math.round(cx - spec.pillW / 2);
+  const pillY = spec.pillY;
+  const pillBlurred = await sharp(bgBuffer)
+    .extract({ left: pillX, top: pillY, width: spec.pillW, height: spec.pillH })
+    .blur(14)
+    .modulate({ brightness: 1.08, saturation: 0.9 })
+    .png()
+    .toBuffer();
+  const pillMaskSvg = Buffer.from(
+    `<svg width="${spec.pillW}" height="${spec.pillH}" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="${spec.pillW}" height="${spec.pillH}" rx="${Math.round(spec.pillH / 2)}" fill="#ffffff"/></svg>`
+  );
+  const frostedPillCutout = await sharp(pillBlurred)
+    .composite([{ input: pillMaskSvg, blend: 'dest-in' }])
+    .png()
+    .toBuffer();
+
+  // 3. Miękki cień pod kartą (efekt unoszenia się szkła nad zdjęciem)
+  const shadowSvg = Buffer.from(
+    `<svg width="1280" height="720" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <filter id="cardDrop" x="-15%" y="-15%" width="130%" height="140%">
+          <feGaussianBlur stdDeviation="16"/>
+        </filter>
+      </defs>
+      <rect x="${box.x}" y="${box.y + 10}" width="${box.w}" height="${box.h}" rx="${box.rx}" fill="#1C150C" fill-opacity="0.26" filter="url(#cardDrop)"/>
+    </svg>`
+  );
+
+  // 4. Typografia i elementy SVG w środku karty
+  const quoteText = `„${info.text.replace(/^[„"']+|[”"']+$/g, '').trim()}”`;
+  const dayLabel = info.day ? `DZIEŃ ${info.day} / 365` : 'SŁOWO BOŻE NA DZIŚ';
+  const rawTheme = (info.theme || '').trim();
+  const maxKickerLen = box.w >= 850 ? 64 : 46;
+  const combinedKicker = rawTheme ? `${dayLabel}  •  ${rawTheme.toUpperCase()}` : `${dayLabel}  •  ${scene.badge}`;
+  const kickerText = combinedKicker.length <= maxKickerLen
+    ? combinedKicker
+    : (rawTheme && `${dayLabel}  •  ${rawTheme.toUpperCase()}`.length <= maxKickerLen + 6
+      ? `${dayLabel}  •  ${rawTheme.toUpperCase()}`
+      : dayLabel);
+
+  const kickerY = box.y + padY + 14;
+  const dividerY = kickerY + 16;
+  const dividerHalf = Math.min(220, Math.round(innerW * 0.34));
+
+  const refText = `${info.reference.toUpperCase()}  •  UBG`;
+  const refFontSize = box.w >= 850 ? 17 : 15;
+  const refPillH = box.w >= 850 ? 44 : 40;
+  const refPillY = box.y + box.h - padY - refPillH;
+  const estRefPillW = Math.round(refText.length * (refFontSize * 0.68) + 64);
+  const refPillW = Math.max(240, Math.min(refPillMaxW, estRefPillW));
+  const refPillX = Math.round(cx - refPillW / 2);
+
+  const quoteTop = dividerY + 24;
+  const quoteBottom = refPillY - 22;
+  const availH = Math.max(120, quoteBottom - quoteTop);
+  const qLayout = fitGlassQuoteLayout(quoteText, box, padX, availH);
+
+  const totalTextH = qLayout.lines.length * qLayout.lineHeight;
+  const quoteCenterY = quoteTop + availH / 2;
+  const startY = Math.round(quoteCenterY - totalTextH / 2 + qLayout.fontSize * 0.72);
+
+  const textNodes = qLayout.lines
+    .map((line, idx) => {
+      const y = startY + idx * qLayout.lineHeight;
+      return `<text x="${cx}" y="${y}" font-family="Georgia, 'Times New Roman', serif" font-size="${qLayout.fontSize}" font-style="italic" font-weight="bold" fill="#1E1810" text-anchor="middle">${escapeXml(line)}</text>`;
+    })
+    .join('\n      ');
+
+  // Stopka adaptacyjna: ciemny grafit na jasnym dole, czysta biel z delikatnym cieniem na ciemnym
+  const footerColor = analysis.footerIsLightBg ? '#261D12' : '#FFFFFF';
+  const footerShadow = analysis.footerIsLightBg
+    ? ''
+    : `<text x="${cx}" y="661" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#000000" fill-opacity="0.45" letter-spacing="2.2" text-anchor="middle">CHRISTIAN CULTURE  •  POLSKIERADIO.CC/WERSET-DNIA</text>`;
+
+  // Otwarta księga wektorowa w pigułce „WERSET DNIA”
+  const bookX = pillX + 26;
+  const bookY = pillY + 14;
+
+  const overlaySvg = Buffer.from(`<svg width="1280" height="720" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="glassTint" x1="0" y1="0" x2="0.15" y2="1">
+        <stop offset="0%" stop-color="#FFFDF8" stop-opacity="${mistTop.toFixed(2)}"/>
+        <stop offset="55%" stop-color="#FFFBF2" stop-opacity="${mistMid.toFixed(2)}"/>
+        <stop offset="100%" stop-color="#FFF9EC" stop-opacity="${mistBot.toFixed(2)}"/>
+      </linearGradient>
+      <linearGradient id="goldBorder" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#FFF4D6" stop-opacity="0.95"/>
+        <stop offset="30%" stop-color="#C8A86B" stop-opacity="0.90"/>
+        <stop offset="70%" stop-color="#B99652" stop-opacity="0.72"/>
+        <stop offset="100%" stop-color="#FFF0C8" stop-opacity="0.90"/>
+      </linearGradient>
+      <linearGradient id="warmGoldLine" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#9A7630" stop-opacity="0.06"/>
+        <stop offset="50%" stop-color="#9A7630" stop-opacity="0.65"/>
+        <stop offset="100%" stop-color="#9A7630" stop-opacity="0.06"/>
+      </linearGradient>
+      <linearGradient id="footerFade" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+        <stop offset="100%" stop-color="#000000" stop-opacity="${analysis.footerIsLightBg ? '0' : '0.42'}"/>
+      </linearGradient>
+      <radialGradient id="edgeGlintTop" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+        <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+
+    <!-- Subtelna winieta pod stopką tylko gdy dół zdjęcia jest ciemny/średni -->
+    <rect x="0" y="590" width="1280" height="130" fill="url(#footerFade)"/>
+
+    <!-- Górna pigułka „WERSET DNIA” (matowe szkło + złota obwódka + wektorowa księga) -->
+    <rect x="${pillX}" y="${pillY}" width="${spec.pillW}" height="${spec.pillH}" rx="${Math.round(spec.pillH / 2)}" fill="#FFFDF8" fill-opacity="0.76" stroke="#C6A566" stroke-width="1.8"/>
+    <g transform="translate(${bookX}, ${bookY})" fill="none" stroke="#9D7B3B" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M0 3 C5 1 10 2 12 4.5 C14 2 19 1 24 3 V18 C19 16 14 17 12 19.5 C10 17 5 16 0 18 Z"/>
+      <path d="M12 4.5 V19.5"/>
+    </g>
+    <text x="${cx + 18}" y="${pillY + 30}" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#2A2013" letter-spacing="2.4" text-anchor="middle">WERSET DNIA</text>
+
+    <!-- Główna karta Frosted Glass: kremowa półprzezroczysta tafla + złota ramka + miękkie bliki -->
+    <rect x="${box.x}" y="${box.y}" width="${box.w}" height="${box.h}" rx="${box.rx}" fill="url(#glassTint)" stroke="url(#goldBorder)" stroke-width="2.2"/>
+    <rect x="${box.x + 3}" y="${box.y + 3}" width="${box.w - 6}" height="${box.h - 6}" rx="${box.rx - 2}" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1"/>
+    <ellipse cx="${box.x + Math.round(box.w * 0.22)}" cy="${box.y + 1}" rx="68" ry="6" fill="url(#edgeGlintTop)"/>
+    <ellipse cx="${box.x + Math.round(box.w * 0.78)}" cy="${box.y + 1}" rx="56" ry="5" fill="url(#edgeGlintTop)"/>
+    <ellipse cx="${box.x + Math.round(box.w * 0.50)}" cy="${box.y + box.h - 1}" rx="72" ry="5" fill="url(#edgeGlintTop)" opacity="0.75"/>
+
+    <!-- Górny podpis dnia / tematu -->
+    <text x="${cx}" y="${kickerY}" font-family="Arial, Helvetica, sans-serif" font-size="${box.w >= 850 ? 13 : 12}" font-weight="bold" fill="#6F511A" letter-spacing="2.2" text-anchor="middle">${escapeXml(kickerText)}</text>
+    <line x1="${cx - dividerHalf}" y1="${dividerY}" x2="${cx + dividerHalf}" y2="${dividerY}" stroke="url(#warmGoldLine)" stroke-width="1.3"/>
+
+    <!-- Główny cytat biblijny -->
+    <g>
+      ${textNodes}
+    </g>
+
+    <!-- Referencja biblijna w pigułce -->
+    <rect x="${refPillX}" y="${refPillY}" width="${refPillW}" height="${refPillH}" rx="${Math.round(refPillH / 2)}" fill="#FFFCF5" fill-opacity="0.82" stroke="#B69148" stroke-width="1.5"/>
+    <text x="${cx}" y="${refPillY + Math.round(refPillH * 0.64)}" font-family="Georgia, 'Times New Roman', serif" font-size="${refFontSize}" font-weight="bold" fill="#2A2013" letter-spacing="1.4" text-anchor="middle">${escapeXml(refText)}</text>
+
+    <!-- Adaptacyjna stopka marki -->
+    ${footerShadow}
+    <text x="${cx}" y="660" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="${footerColor}" fill-opacity="0.94" letter-spacing="2.2" text-anchor="middle">CHRISTIAN CULTURE  •  POLSKIERADIO.CC/WERSET-DNIA</text>
+  </svg>`);
+
+  const finalBuffer = await sharp(bgBuffer)
+    .composite([
+      { input: shadowSvg, top: 0, left: 0 },
+      { input: frostedCutout, top: box.y, left: box.x },
+      { input: frostedPillCutout, top: pillY, left: pillX },
+      { input: overlaySvg, top: 0, left: 0 }
+    ])
+    .jpeg({ quality: 92, progressive: true })
+    .toBuffer();
+
+  return { finalBuffer, layoutKey, footerIsLightBg: analysis.footerIsLightBg, avgLum: Math.round(avgLum) };
+}
+
+/**
  * Zwraca relatywną ścieżkę docelowej grafiki dla danego wersetu
  */
 export function getVerseGraphicRelativePath(input = {}, rootDir = DEFAULT_ROOT) {
@@ -545,12 +887,13 @@ export function getVerseGraphicRelativePath(input = {}, rootDir = DEFAULT_ROOT) 
 export async function generateVerseGraphic(input = {}, options = {}) {
   const rootDir = options.rootDir || DEFAULT_ROOT;
   const force = Boolean(options.force);
+  const noMirror = Boolean(options.noMirror);
   const info = normalizeVerseInput(input, rootDir);
-  const relPath = `images/werset-dnia/generated/werset-${info.slug}.jpg`;
-  const outPath = path.join(rootDir, relPath);
+  const relPath = options.outRelPath || `images/werset-dnia/generated/werset-${info.slug}.jpg`;
+  const outPath = options.outPath || path.join(rootDir, relPath);
 
   if (!force && fs.existsSync(outPath) && fs.statSync(outPath).size > 15000) {
-    syncGeneratedGraphicMirrors(outPath, relPath, rootDir);
+    if (!noMirror) syncGeneratedGraphicMirrors(outPath, relPath, rootDir);
     return {
       ok: true,
       cached: true,
@@ -561,7 +904,42 @@ export async function generateVerseGraphic(input = {}, options = {}) {
     };
   }
 
-  const { scene, bgPath, hash } = selectThematicScene(info, rootDir);
+  const { scene, bgPath: thematicBgPath, hash } = selectThematicScene(info, rootDir);
+  const freshBgPath = options.bgPath || findFreshBackgroundForVerse(info, rootDir) || thematicBgPath;
+
+  if (!options.legacy) {
+    const outDir = path.dirname(outPath);
+    if (!fs.existsSync(outDir)) fs.mkdirSync(outDir, { recursive: true });
+    const bgBuffer = freshBgPath && fs.existsSync(freshBgPath)
+      ? await sharp(freshBgPath).resize(1280, 720, { fit: 'cover', position: 'center' }).toBuffer()
+      : await sharp({
+          create: { width: 1280, height: 720, channels: 3, background: { r: 226, g: 214, b: 192 } }
+        }).jpeg().toBuffer();
+
+    const { finalBuffer, layoutKey, footerIsLightBg, avgLum } = await composeGlassVerseCard(bgBuffer, info, scene, {
+      layout: options.layout || 'auto'
+    });
+    fs.writeFileSync(outPath, finalBuffer);
+
+    if (!noMirror) syncGeneratedGraphicMirrors(outPath, relPath, rootDir);
+
+    return {
+      ok: true,
+      cached: false,
+      style: 'glass-v2',
+      layout: layoutKey,
+      footerIsLightBg,
+      cardBgAvgLum: avgLum,
+      outPath,
+      relPath,
+      publicUrl: `https://polskieradio.cc/${relPath}`,
+      sceneId: scene.id,
+      bgUsed: freshBgPath ? path.basename(freshBgPath) : 'synthetic',
+      verseInfo: info
+    };
+  }
+
+  const bgPath = thematicBgPath;
   const quoteText = `„${info.text.replace(/^[„"']+|[”"']+$/g, '').trim()}”`;
 
   // Dobierz rozmiar czcionki do długości wersetu
@@ -698,7 +1076,7 @@ export async function generateVerseGraphic(input = {}, options = {}) {
     .jpeg({ quality: 92, progressive: true })
     .toFile(outPath);
 
-  syncGeneratedGraphicMirrors(outPath, relPath, rootDir);
+  if (!noMirror) syncGeneratedGraphicMirrors(outPath, relPath, rootDir);
 
   return {
     ok: true,
@@ -801,13 +1179,22 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(__filename
     const b64Arg = process.argv.find((a) => a.startsWith('--b64='));
     const dayArg = process.argv.find((a) => a.startsWith('--day='));
     const rootArg = process.argv.find((a) => a.startsWith('--root='));
+    const bgArg = process.argv.find((a) => a.startsWith('--bg='));
+    const layoutArg = process.argv.find((a) => a.startsWith('--layout='));
+    const outArg = process.argv.find((a) => a.startsWith('--out='));
     const force = process.argv.includes('--force');
+    const noMirror = process.argv.includes('--no-mirror');
+    const legacy = process.argv.includes('--legacy');
     const rootDir = rootArg ? rootArg.slice('--root='.length) : DEFAULT_ROOT;
+    const bgPath = bgArg ? bgArg.slice('--bg='.length) : null;
+    const layout = layoutArg ? layoutArg.slice('--layout='.length) : 'auto';
+    const outPath = outArg ? outArg.slice('--out='.length) : null;
+    const opts = { rootDir, force, noMirror, bgPath, layout, outPath, legacy };
 
     if (b64Arg) {
       const jsonStr = Buffer.from(b64Arg.slice('--b64='.length), 'base64').toString('utf8');
       const input = JSON.parse(jsonStr);
-      const res = await generateVerseGraphic(input, { rootDir, force });
+      const res = await generateVerseGraphic(input, opts);
       console.log(JSON.stringify(res));
       process.exit(0);
     }
@@ -819,14 +1206,14 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(__filename
         const data = JSON.parse(fs.readFileSync(versesPath, 'utf8'));
         let count = 0;
         for (const v of data.verses || []) {
-          await generateVerseGraphic(v, { rootDir, force });
+          await generateVerseGraphic(v, { rootDir, force, noMirror, layout, legacy });
           count++;
         }
         console.log(`✅ Wygenerowano ${count} dedykowanych grafik tematycznych dla 365 wersetów UBG.`);
         process.exit(0);
       } else {
         const day = parseInt(dayVal, 10);
-        const res = await generateVerseGraphic({ day }, { rootDir, force });
+        const res = await generateVerseGraphic({ day }, opts);
         console.log(JSON.stringify(res, null, 2));
         process.exit(0);
       }
@@ -836,7 +1223,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(__filename
     const now = new Date();
     const startOfYear = new Date(now.getFullYear(), 0, 0);
     const dayOfYear = Math.max(1, Math.min(365, Math.floor((now - startOfYear) / (1000 * 60 * 60 * 24))));
-    const res = await generateVerseGraphic({ day: dayOfYear }, { rootDir, force });
+    const res = await generateVerseGraphic({ day: dayOfYear }, opts);
     console.log(JSON.stringify(res, null, 2));
   })().catch((err) => {
     console.error('[BŁĄD] generate-verse-graphic:', err);
