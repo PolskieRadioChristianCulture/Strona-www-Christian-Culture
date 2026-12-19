@@ -1,0 +1,390 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 63",
+  "chapter": 63,
+  "chapterTitle": "Psalm 63",
+  "expectedVerseCount": 11,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Psalm Dawida, gdy przebywał na pustyni Judzkiej.",
+    "hebrewFocus": "מִזְמוֹר לְדָוִד בִּהְיוֹתוֹ בְּמִדְבַּר יְהוּדָה",
+    "transliteration": "mizmôr lədāwid bihyôtô bəmidbar yəhûdâ",
+    "literalGloss": "psalm/pieśń · do Dawid · w być/stać się · w pustynia · Juda",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Pragnienie Boga na pustyni — Twoja łaska lepsza niż życie",
+      "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Rozmyślanie w nocnych strażach i bezpieczne przylgnięcie do Boga",
+      "startVerse": 6,
+      "endVerse": 11
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.63.1",
+      "number": 1,
+      "text": "Boże, Ty jesteś moim Bogiem — od świtu szukam Ciebie! Ciebie pragnie moja dusza, za Tobą tęskni moje ciało w ziemi suchej, spragnionej i bezwodnej.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.63.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa63.tow_chasdecha"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.63.1-11"
+      ],
+      "pericope": "Pragnienie Boga na pustyni — Twoja łaska lepsza niż życie",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.63.2",
+      "number": 2,
+      "text": "Tak w świątyni wypatrywałem Ciebie, aby oglądać Twoją moc i Twoją chwałę.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.63.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa63.tow_chasdecha"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.63.1-11"
+      ],
+      "pericope": "Pragnienie Boga na pustyni — Twoja łaska lepsza niż życie"
+    },
+    {
+      "id": "PSA.63.3",
+      "number": 3,
+      "text": "Bo lepsza jest Twoja łaska niż życie — moje wargi będą Cię wysławiać!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.63.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa63.tow_chasdecha"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.63.1-11"
+      ],
+      "pericope": "Pragnienie Boga na pustyni — Twoja łaska lepsza niż życie"
+    },
+    {
+      "id": "PSA.63.4",
+      "number": 4,
+      "text": "Tak będę Cię błogosławił przez całe moje życie, w Twoim imieniu będę podnosił swoje dłonie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.63.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa63.tow_chasdecha"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.63.1-11"
+      ],
+      "pericope": "Pragnienie Boga na pustyni — Twoja łaska lepsza niż życie"
+    },
+    {
+      "id": "PSA.63.5",
+      "number": 5,
+      "text": "Jak tłustą i wyborną ucztą nasyci się moja dusza, a moje usta będą Cię chwalić radosnymi wargami,",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.63.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa63.tow_chasdecha"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.63.1-11"
+      ],
+      "pericope": "Pragnienie Boga na pustyni — Twoja łaska lepsza niż życie"
+    },
+    {
+      "id": "PSA.63.6",
+      "number": 6,
+      "text": "gdy wspominam Cię na moim posłaniu i w nocnych strażach rozmyślam o Tobie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.63.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa63.tow_chasdecha"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.63.1-11"
+      ],
+      "pericope": "Rozmyślanie w nocnych strażach i bezpieczne przylgnięcie do Boga",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.63.7",
+      "number": 7,
+      "text": "Bo stałeś się dla mnie pomocą, i w cieniu Twoich skrzydeł śpiewam z radością!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.63.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa63.tow_chasdecha"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.63.1-11"
+      ],
+      "pericope": "Rozmyślanie w nocnych strażach i bezpieczne przylgnięcie do Boga"
+    },
+    {
+      "id": "PSA.63.8",
+      "number": 8,
+      "text": "Moja dusza przylgnęła do Ciebie, a Twoja prawica mnie podtrzymuje.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.63.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa63.tow_chasdecha"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.63.1-11"
+      ],
+      "pericope": "Rozmyślanie w nocnych strażach i bezpieczne przylgnięcie do Boga"
+    },
+    {
+      "id": "PSA.63.9",
+      "number": 9,
+      "text": "Ci zaś, którzy czyhają na moje życie, by je zgubić, zejdą do głębin ziemi;",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.63.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa63.tow_chasdecha"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.63.1-11"
+      ],
+      "pericope": "Rozmyślanie w nocnych strażach i bezpieczne przylgnięcie do Boga"
+    },
+    {
+      "id": "PSA.63.10",
+      "number": 10,
+      "text": "zostaną wydani pod ostrze miecza, staną się łupem szakali.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.63.10"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa63.tow_chasdecha"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.63.1-11"
+      ],
+      "pericope": "Rozmyślanie w nocnych strażach i bezpieczne przylgnięcie do Boga"
+    },
+    {
+      "id": "PSA.63.11",
+      "number": 11,
+      "text": "Lecz król rozraduje się w Bogu; chlubić się będzie każdy, kto na Niego przysięga, bo usta mówiących kłamstwo zostaną zamknięte!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.63.11"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa63.tow_chasdecha"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.63.1-11"
+      ],
+      "pericope": "Rozmyślanie w nocnych strażach i bezpieczne przylgnięcie do Boga"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.63.0",
+      "verseId": "PSA.63.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִזְמוֹר לְדָוִד בִּהְיוֹתוֹ בְּמִדְבַּר יְהוּדָה",
+      "transliteration": "mizmôr lədāwid bihyôtô bəmidbar yəhûdâ",
+      "literalGloss": "psalm/pieśń · do Dawid · w być/stać się · w pustynia · Juda",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.63.1",
+      "verseId": "PSA.63.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֱלֹהִים אֵלִי אַתָּה אֲשַׁחֲרֶךָּ צָמְאָה לְךָ נַפְשִׁי כָּמַהּ לְךָ בְשָׂרִי בְּאֶרֶץ צִיָּה וְעָיֵף בְּלִי מָיִם",
+      "transliteration": "’ĕlōhîm ’ēlî ’atâ ’ăšaḥărekā ṣāmə’â ləḵā nafšî kāmah ləḵā vəśārî bə’ereṣ ṣiyâ wə‘āyēf bəlî māyim",
+      "literalGloss": "Bóg · Bóg/bóg · ty · szukać gorliwie / od świtu · pragnąć (mieć pragnienie) · do · dusza/życie · tęsknić / omdlewać z tęsknoty · do · ciało · w ziemia/kraj · susza · i znużony / spragniony · bez/nie · woda",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.63.2",
+      "verseId": "PSA.63.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כֵּן בַּקֹּדֶשׁ חֲזִיתִיךָ לִרְאוֹת עֻזְּךָ וּכְבוֹדֶךָ",
+      "transliteration": "kēn baqōdeš ḥăzîtîḵā lirôt ‘uzəḵā ûḵəvôdeḵā",
+      "literalGloss": "tak/dlatego · w świętość · oglądać/patrzeć · do widzieć · moc/siła · i chwała",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.63.3",
+      "verseId": "PSA.63.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי טוֹב חַסְדְּךָ מֵחַיִּים שְׂפָתַי יְשַׁבְּחוּנְךָ",
+      "transliteration": "kî ṭôv ḥasdəḵā mēḥayîm śəfātay yəšabəḥûnəḵā",
+      "literalGloss": "bo/że/gdy · dobry · łaska/miłosierdzie · z żywy/życie · warga/mowa · wysławiać / chwalić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.63.4",
+      "verseId": "PSA.63.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כֵּן אֲבָרֶכְךָ בְחַיָּי בְּשִׁמְךָ אֶשָּׂא כַפָּי",
+      "transliteration": "kēn ’ăvāreḵḵā vəḥayāy bəšimḵā ’eśā ḵapāy",
+      "literalGloss": "tak/dlatego · błogosławić · w żywy/życie · w imię · nieść/podnosić · dłoń",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.63.5",
+      "verseId": "PSA.63.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כְּמוֹ חֵלֶב וָדֶשֶׁן תִּשְׂבַּע נַפְשִׁי וְשִׂפְתֵי רְנָנוֹת יְהַלֶּל פִּי",
+      "transliteration": "kəmô ḥēlev wādešen tiśba‘ nafšî wəśiftê rənānôt yəhalel pî",
+      "literalGloss": "jak · tłuszcz · i tłustość/obfitość · nasycić · dusza/życie · i warga/mowa · radosny okrzyk · chwalić · usta",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.63.6",
+      "verseId": "PSA.63.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אִם זְכַרְתִּיךָ עַל יְצוּעָי בְּאַשְׁמֻרוֹת אֶהְגֶּה בָּךְ",
+      "transliteration": "’im zəḵartîḵā ‘al yəṣû‘āy bə’ašmurôt ’ehgeh bāḵ",
+      "literalGloss": "jeśli · pamiętać · na/nad · łoże / posłanie · w straż nocna · rozmyślać/wypowiadać · w",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.63.7",
+      "verseId": "PSA.63.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי הָיִיתָ עֶזְרָתָה לִּי וּבְצֵל כְּנָפֶיךָ אֲרַנֵּן",
+      "transliteration": "kî hāyîtā ‘ezrātâ lî ûvəṣēl kənāfêḵā ’ăranēn",
+      "literalGloss": "bo/że/gdy · być/stać się · pomoc/ratunek · do · i w cień · skrzydło · śpiewać radośnie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.63.8",
+      "verseId": "PSA.63.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "דָּבְקָה נַפְשִׁי אַחֲרֶיךָ בִּי תָּמְכָה יְמִינֶךָ",
+      "transliteration": "dāvəqâ nafšî ’aḥărêḵā bî tāməḵâ yəmîneḵā",
+      "literalGloss": "przywrzeć/przylgnąć · dusza/życie · po/za · w · podtrzymywać · prawica",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.63.9",
+      "verseId": "PSA.63.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְהֵמָּה לְשׁוֹאָה יְבַקְשׁוּ נַפְשִׁי יָבֹאוּ בְּתַחְתִּיּוֹת הָאָרֶץ",
+      "transliteration": "wəhēmâ ləšô’â yəvaqšû nafšî yāvōû bətaḥtiyôt hā’āreṣ",
+      "literalGloss": "i oni · do zagłada/burza · szukać · dusza/życie · wchodzić/przychodzić · w głębia / otchłań · ziemia/kraj",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.63.10",
+      "verseId": "PSA.63.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יַגִּירֻהוּ עַל יְדֵי חָרֶב מְנָת שֻׁעָלִים יִהְיוּ",
+      "transliteration": "yagîruhû ‘al yədê ḥārev mənāt šu‘ālîm yihyû",
+      "literalGloss": "wydać na łup / strącić · na/nad · ręka · miecz · dział/część · szakal / lis · być/stać się",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.63.11",
+      "verseId": "PSA.63.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְהַמֶּלֶךְ יִשְׂמַח בֵּאלֹהִים יִתְהַלֵּל כָּל הַנִּשְׁבָּע בּוֹ כִּי יִסָּכֵר פִּי דוֹבְרֵי שָׁקֶר",
+      "transliteration": "wəhameleḵ yiśmaḥ bēlōhîm yithalēl kāl hanišbā‘ bô kî yisāḵēr pî dôvərê šāqer",
+      "literalGloss": "i król · radować się/cieszyć · w Bóg · chwalić · wszystko/każdy · przysięgać · w · bo/że/gdy · zatkać / zamknąć · usta · mówić · kłamstwo",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Pustynia Judzka była miejscem ucieczki Dawida zarówno przed Saulem (1 Sm 23–24), jak i przed zbuntowanym synem Absalomem (2 Sm 15–17). Wczesny Kościół przyjął Psalm 63 jako jedną z głównych pieśni modlitwy porannej."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa63.tow_chasdecha",
+      "term": "כִּי־טוֹב חַסְדְּךָ מֵחַיִּים (Bo lepsza jest Twoja łaska niż życie)",
+      "verseRefs": [
+        "PSA.63.1",
+        "PSA.63.3",
+        "PSA.63.8"
+      ],
+      "summary": "Werset 3 należy do najwyższych szczytów duchowości Starego Testamentu: więź z Bogiem (חֶסֶד — przymierzowa miłość i wierność) ma większą wartość niż samo biologiczne trwanie. W w. 8 ten dwustronny związek oddają dwa czasowniki: „moja dusza przylgnęła (דָּבְקָה) do Ciebie” oraz „Twoja prawica mnie podtrzymuje (תָּמְכָה)”."
+    }
+  ],
+  "variants": [],
+  "reflections": [
+    {
+      "id": "refl.PSA.63.1-11",
+      "verseRange": "1–11",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czym dziś karmisz pragnienie swojej duszy — i jak smakuje chwila świadomej bliskości z Bogiem o poranku albo w ciszy nocy?",
+      "guidance": "Psalm 63 pokazuje, że nawet na życiowej pustyni dusza może być „nasycona jak wyborną ucztą”, gdy szuka najpierw samego Boga, a nie tylko Jego darów.",
+      "prayerFocus": "Boże, Ty jesteś moim Bogiem — od świtu szukam Ciebie! Niech moja dusza przylgnie do Ciebie, bo Twoja łaska jest cenniejsza niż samo życie."
+    }
+  ]
+}

@@ -1,0 +1,459 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 65",
+  "chapter": 65,
+  "chapterTitle": "Psalm 65",
+  "expectedVerseCount": 13,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Psalm Dawida. Pieśń.",
+    "hebrewFocus": "לַמְנַצֵּחַ מִזְמוֹר לְדָוִד שִׁיר",
+    "transliteration": "lamnaṣēaḥ mizmôr lədāwid šîr",
+    "literalGloss": "do prowadzący chór · psalm/pieśń · do Dawid · pieśń",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Słuchający modlitwy, przebaczający grzechy i bliskość Twojego domu",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Potęga Stwórcy nad morzami i narodami",
+      "startVerse": 5,
+      "endVerse": 8
+    },
+    {
+      "title": "Błogosławieństwo deszczu, obfitych plonów i śpiewającej ziemi",
+      "startVerse": 9,
+      "endVerse": 13
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.65.1",
+      "number": 1,
+      "text": "Tobie należy się pełna czci cisza i chwała, Boże, na Syjonie, i Tobie wypełni się ślub!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.65.1"
+      ],
+      "variants": [
+        "variant.PSA.65.1.dumijah"
+      ],
+      "studyRefs": [
+        "study.psa65.szomea_tefilah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.65.1-13"
+      ],
+      "pericope": "Słuchający modlitwy, przebaczający grzechy i bliskość Twojego domu",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.65.2",
+      "number": 2,
+      "text": "Ty, który słuchasz modlitwy — do Ciebie przychodzi wszelki człowiek!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.65.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa65.szomea_tefilah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.65.1-13"
+      ],
+      "pericope": "Słuchający modlitwy, przebaczający grzechy i bliskość Twojego domu"
+    },
+    {
+      "id": "PSA.65.3",
+      "number": 3,
+      "text": "Sprawy naszych win przerosły mnie — nasze występki Ty sam zakrywasz przebaczeniem.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.65.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa65.szomea_tefilah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.65.1-13"
+      ],
+      "pericope": "Słuchający modlitwy, przebaczający grzechy i bliskość Twojego domu"
+    },
+    {
+      "id": "PSA.65.4",
+      "number": 4,
+      "text": "Szczęśliwy ten, kogo wybierasz i przybliżasz do Siebie, aby mieszkał na Twoich dziedzińcach! Nasycimy się dobrem Twojego domu, świętością Twojej świątyni.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.65.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa65.szomea_tefilah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.65.1-13"
+      ],
+      "pericope": "Słuchający modlitwy, przebaczający grzechy i bliskość Twojego domu"
+    },
+    {
+      "id": "PSA.65.5",
+      "number": 5,
+      "text": "W zdumiewających czynach odpowiadasz nam sprawiedliwością, Boże naszego zbawienia — nadziejo wszystkich krańców ziemi i dalekich mórz!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.65.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa65.szomea_tefilah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.65.1-13"
+      ],
+      "pericope": "Potęga Stwórcy nad morzami i narodami",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.65.6",
+      "number": 6,
+      "text": "Ty mocą Swoją utwierdzasz góry, przepasany potęgą;",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.65.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa65.szomea_tefilah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.65.1-13"
+      ],
+      "pericope": "Potęga Stwórcy nad morzami i narodami"
+    },
+    {
+      "id": "PSA.65.7",
+      "number": 7,
+      "text": "uciszasz huk mórz, huk ich fal i zgiełk narodów!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.65.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa65.szomea_tefilah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.65.1-13"
+      ],
+      "pericope": "Potęga Stwórcy nad morzami i narodami"
+    },
+    {
+      "id": "PSA.65.8",
+      "number": 8,
+      "text": "Mieszkańcy najdalszych krańców przejmują się bojaźnią na widok Twoich znaków; krańce wschodu i zachodu napełniasz radosnym śpiewem.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.65.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa65.szomea_tefilah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.65.1-13"
+      ],
+      "pericope": "Potęga Stwórcy nad morzami i narodami"
+    },
+    {
+      "id": "PSA.65.9",
+      "number": 9,
+      "text": "Nawiedziłeś ziemię i obficie ją nawodniłeś, niezwykle ją wzbogaciłeś — strumień Boży pełen jest wody! Przygotowujesz ich zboże, bo tak ją przysposobiłeś:",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.65.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa65.szomea_tefilah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.65.1-13"
+      ],
+      "pericope": "Błogosławieństwo deszczu, obfitych plonów i śpiewającej ziemi",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.65.10",
+      "number": 10,
+      "text": "nasycasz jej bruzdy, wyrównujesz jej skiby, rzęsistym deszczem ją zmiękczasz i błogosławisz jej plonom.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.65.10"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa65.szomea_tefilah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.65.1-13"
+      ],
+      "pericope": "Błogosławieństwo deszczu, obfitych plonów i śpiewającej ziemi"
+    },
+    {
+      "id": "PSA.65.11",
+      "number": 11,
+      "text": "Uwieńczyłeś rok Swoją dobrocią, a Twoje ślady ociekają obfitością!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.65.11"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa65.szomea_tefilah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.65.1-13"
+      ],
+      "pericope": "Błogosławieństwo deszczu, obfitych plonów i śpiewającej ziemi"
+    },
+    {
+      "id": "PSA.65.12",
+      "number": 12,
+      "text": "Ociekają pastwiska na pustyni, a wzgórza opasują się radością.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.65.12"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa65.szomea_tefilah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.65.1-13"
+      ],
+      "pericope": "Błogosławieństwo deszczu, obfitych plonów i śpiewającej ziemi"
+    },
+    {
+      "id": "PSA.65.13",
+      "number": 13,
+      "text": "Łąki odziały się trzodami, a doliny okryły się zbożem — wykrzykują z radości i śpiewają!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.65.13"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa65.szomea_tefilah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.65.1-13"
+      ],
+      "pericope": "Błogosławieństwo deszczu, obfitych plonów i śpiewającej ziemi"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.65.0",
+      "verseId": "PSA.65.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ מִזְמוֹר לְדָוִד שִׁיר",
+      "transliteration": "lamnaṣēaḥ mizmôr lədāwid šîr",
+      "literalGloss": "do prowadzący chór · psalm/pieśń · do Dawid · pieśń",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.65.1",
+      "verseId": "PSA.65.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לְךָ דֻמִיָּה תְהִלָּה אֱלֹהִים בְּצִיּוֹן וּלְךָ יְשֻׁלַּם נֶדֶר",
+      "transliteration": "ləḵā dumiyâ təhilâ ’ĕlōhîm bəṣiyôn ûləḵā yəšulam neder",
+      "literalGloss": "do · cisza/ukojenie · chwała/pieśń chwały · Bóg · w Syjon · i do · oddać/zapłacić · ślub/przyrzeczenie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.65.2",
+      "verseId": "PSA.65.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שֹׁמֵעַ תְּפִלָּה עָדֶיךָ כָּל בָּשָׂר יָבֹאוּ",
+      "transliteration": "šōmēa‘ təfilâ ‘ādêḵā kāl bāśār yāvōû",
+      "literalGloss": "słuchać/słyszeć · modlitwa · aż do · wszystko/każdy · ciało · wchodzić/przychodzić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.65.3",
+      "verseId": "PSA.65.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "דִּבְרֵי עֲוֺנֹת גָּבְרוּ מֶנִּי פְּשָׁעֵינוּ אַתָּה תְכַפְּרֵם",
+      "transliteration": "divrê ‘ăwōnōt gāvərû menî pəšā‘ênû ’atâ təḵapərēm",
+      "literalGloss": "słowo/sprawa · nieprawość/wina · umocnić/zwyciężyć · z/od · występek · ty · przebłagać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.65.4",
+      "verseId": "PSA.65.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַשְׁרֵי תִּבְחַר וּתְקָרֵב יִשְׁכֹּן חֲצֵרֶיךָ נִשְׂבְּעָה בְּטוּב בֵּיתֶךָ קְדֹשׁ הֵיכָלֶךָ",
+      "transliteration": "’ašrê tivḥar ûtəqārēv yiškōn ḥăṣērêḵā niśbə‘â bəṭûv bêteḵā qədōš hêḵāleḵā",
+      "literalGloss": "szczęśliwy/błogosławiony · wybrać · i zbliżyć/przynieść · mieszkać · osada/dziedziniec · nasycić · w dobro · dom · święty · świątynia/pałac",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.65.5",
+      "verseId": "PSA.65.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "נוֹרָאוֹת בְּצֶדֶק תַּעֲנֵנוּ אֱלֹהֵי יִשְׁעֵנוּ מִבְטָח כָּל קַצְוֵי אֶרֶץ וְיָם רְחֹקִים",
+      "transliteration": "nôrāôt bəṣedeq ta‘ănēnû ’ĕlōhê yiš‘ēnû mivṭāḥ kāl qaṣwê ’ereṣ wəyām rəḥōqîm",
+      "literalGloss": "bać się · w sprawiedliwość · odpowiadać · Bóg · zbawienie/ratunek · ufność/oparcie · wszystko/każdy · kraniec · ziemia/kraj · i morze · daleki/z daleka",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.65.6",
+      "verseId": "PSA.65.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מֵכִין הָרִים בְּכֹחוֹ נֶאְזָר בִּגְבוּרָה",
+      "transliteration": "mēḵîn hārîm bəḵōḥô ne’zār bigvûrâ",
+      "literalGloss": "przygotować/utwierdzić · góra · w siła/moc · przepasać · w potęga/moc",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.65.7",
+      "verseId": "PSA.65.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מַשְׁבִּיחַ שְׁאוֹן יַמִּים שְׁאוֹן גַּלֵּיהֶם וַהֲמוֹן לְאֻמִּים",
+      "transliteration": "mašbîaḥ šəôn yamîm šəôn galêhem wahămôn lə’umîm",
+      "literalGloss": "wysławiać / chwalić · zgiełk/huk · morze · zgiełk/huk · fala / bałwan morski · i tłum/obfitość · naród/lud",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.65.8",
+      "verseId": "PSA.65.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַיִּירְאוּ יֹשְׁבֵי קְצָוֺת מֵאוֹתֹתֶיךָ מוֹצָאֵי בֹקֶר וָעֶרֶב תַּרְנִין",
+      "transliteration": "wayîrəû yōšəvê qəṣāwōt mēôtōtêḵā môṣā’ê vōqer wā‘erev tarnîn",
+      "literalGloss": "i bać się · mieszkać/siedzieć · kraniec · z znak · wyjście/wschód · poranek · i wieczór · śpiewać radośnie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.65.9",
+      "verseId": "PSA.65.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "פָּקַדְתָּ הָאָרֶץ וַתְּשֹׁקְקֶהָ רַבַּת תַּעְשְׁרֶנָּה פֶּלֶג אֱלֹהִים מָלֵא מָיִם תָּכִין דְּגָנָם כִּי כֵן תְּכִינֶהָ",
+      "transliteration": "pāqadtā hā’āreṣ watəšōqəqehā rabat ta‘šərenâ peleg ’ĕlōhîm mālē māyim tāḵîn dəgānām kî ḵēn təḵînehā",
+      "literalGloss": "nawiedzić/wyznaczyć · ziemia/kraj · i nawodnić obficie · wielu/wielki · wzbogacić się · strumień/kanał · Bóg · napełnić · woda · przygotować/utwierdzić · zboże · bo/że/gdy · tak/dlatego · przygotować/utwierdzić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.65.10",
+      "verseId": "PSA.65.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תְּלָמֶיהָ רַוֵּה נַחֵת גְּדוּדֶיהָ בִּרְבִיבִים תְּמֹגְגֶנָּה צִמְחָהּ תְּבָרֵךְ",
+      "transliteration": "təlāmêhā rawēh naḥēt gədûdêhā birvîvîm təmōgəgenâ ṣimḥāh təvārēḵ",
+      "literalGloss": "bruzda · nasycić się/napoić · napinać/zstępować · skiba / bruzda · w rzęsisty deszcz / krople · roztopić się / zadrżeć · latorośl / plon · błogosławić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.65.11",
+      "verseId": "PSA.65.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עִטַּרְתָּ שְׁנַת טוֹבָתֶךָ וּמַעְגָּלֶיךָ יִרְעֲפוּן דָּשֶׁן",
+      "transliteration": "‘iṭartā šənat ṭôvāteḵā ûma‘gālêḵā yir‘ăfûn dāšen",
+      "literalGloss": "otoczyć/uwieńczyć · rok · dobry · i koleina/ścieżka · ociekają / kropią · tłustość/obfitość",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.65.12",
+      "verseId": "PSA.65.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִרְעֲפוּ נְאוֹת מִדְבָּר וְגִיל גְּבָעוֹת תַּחְגֹּרְנָה",
+      "transliteration": "yir‘ăfû nəôt midbār wəgîl gəvā‘ôt taḥgōrənâ",
+      "literalGloss": "ociekają / kropią · pastwisko/niwa · pustynia · i radość / wesele · wzgórze · przypasać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.65.13",
+      "verseId": "PSA.65.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לָבְשׁוּ כָרִים הַצֹּאן וַעֲמָקִים יַעַטְפוּ בָר יִתְרוֹעֲעוּ אַף יָשִׁירוּ",
+      "transliteration": "lāvəšû ḵārîm haṣōn wa‘ămāqîm ya‘aṭfû vār yitrô‘ă‘û ’af yāšîrû",
+      "literalGloss": "ubrać · pastwisko/łąka · owce/trzoda · i dolina · omdlewać / słabnąć · zboże · wznosić okrzyk radości · także · śpiewać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "W w. 1 tekst masorecki WLC łączy słowa דֻמִיָּה („cisza / wyczekujące skupienie”) i תְהִלָּה („chwała”). Psalm 65 jest jednym z najpiękniejszych biblijnych hymnów dziękczynnych łączących łaskę przebaczenia (w. 3) z Bożą troską o stworzenie i plony ziemi (w. 9–13)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa65.szomea_tefilah",
+      "term": "שֹׁמֵעַ תְּפִלָּה עָדֶיךָ כָּל־בָּשָׂר יָבֹאוּ (Słuchający modlitwy — do Ciebie przychodzi wszelki człowiek)",
+      "verseRefs": [
+        "PSA.65.2",
+        "PSA.65.3",
+        "PSA.65.5"
+      ],
+      "summary": "Bóg w Psalmie 65 jest zarazem Bogiem przebaczającym grzechy (כָּפַר — zakrycie/przebłaganie winy, w. 3), Bogiem panującym nad kosmicznym chaosem mórz i narodów (w. 7) oraz Troskliwym Rolnikiem, który poi bruzdy ziemi deszczem (w. 9–13)."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.65.1.dumijah",
+      "verseId": "PSA.65.1",
+      "title": "Ps 65,1 (MT 65,2): WLC דֻמִיָּה („cisza”) vs LXX/Peszitta „przystoi” (נָאוָה / דָּמָה)",
+      "note": "WLC wokalizuje דֻמִיָּה („cisza / uciszone oczekiwanie” — „Tobie należy się cisza, chwała, Boże, na Syjonie”). LXX (σοὶ πρέπει ὕμνος) odczytuje tu „Tobie przystoi pieśń chwały”. Przekład BCC zachowuje pełne bogactwo WLC: „Tobie należy się pełna czci cisza i chwała”."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.65.1-13",
+      "verseRange": "1–13",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Za jakie codzienne dary Bożej dobroci — od przebaczenia po chleb, deszcz i piękno świata — możesz dziś złożyć Bogu szczere dziękczynienie?",
+      "guidance": "Psalm 65 uczy patrzeć na cały świat jako na przestrzeń Bożej hojności: Ten sam Bóg, który zakrywa nasze grzechy i ucisza burze, karmi ziemię deszczem i uwieńcza rok Swoją dobrocią.",
+      "prayerFocus": "Boże, który słuchasz modlitwy i przebaczasz nasze winy, dziękuję Ci za Twoją codzienną dobroć, za piękno stworzenia i za bliskość Twojej obecności."
+    }
+  ]
+}

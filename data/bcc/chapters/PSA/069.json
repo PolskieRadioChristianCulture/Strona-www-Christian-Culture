@@ -1,0 +1,1121 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 69",
+  "chapter": 69,
+  "chapterTitle": "Psalm 69",
+  "expectedVerseCount": 36,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Na melodię „Lilie” (Szoszannim). Dawida.",
+    "hebrewFocus": "לַמְנַצֵּחַ עַל שׁוֹשַׁנִּים לְדָוִד",
+    "transliteration": "lamnaṣēaḥ ‘al šôšanîm lədāwid",
+    "literalGloss": "do prowadzący chór · na/nad · Szoszannim (lilie) · do Dawid",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Wody podeszły aż do duszy — gorliwość o Twój dom mnie pożarła",
+      "startVerse": 1,
+      "endVerse": 12
+    },
+    {
+      "title": "Modlitwa w czasie łaski i gorycz piołunu oraz octu",
+      "startVerse": 13,
+      "endVerse": 21
+    },
+    {
+      "title": "Oddanie krzywdy sprawiedliwemu Sędziemu",
+      "startVerse": 22,
+      "endVerse": 28
+    },
+    {
+      "title": "Pieśń dziękczynienia, radość pokornych i odbudowa Syjonu",
+      "startVerse": 29,
+      "endVerse": 36
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.69.1",
+      "number": 1,
+      "text": "Wybaw mnie, Boże, bo wody podeszły aż do mojej duszy!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Wody podeszły aż do duszy — gorliwość o Twój dom mnie pożarła",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.69.2",
+      "number": 2,
+      "text": "Ugrzązłem w głębokim grzęzawisku, gdzie nie ma żadnego oparcia; wszedłem w głębiny wód, a nurt mnie zalewa.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Wody podeszły aż do duszy — gorliwość o Twój dom mnie pożarła"
+    },
+    {
+      "id": "PSA.69.3",
+      "number": 3,
+      "text": "Zmęczyłem się wołaniem, zachrypło moje gardło; osłabły moje oczy, gdy wyczekuję mojego Boga.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Wody podeszły aż do duszy — gorliwość o Twój dom mnie pożarła"
+    },
+    {
+      "id": "PSA.69.4",
+      "number": 4,
+      "text": "Więcej niż włosów na mojej głowie jest tych, którzy mnie nienawidzą bez powodu; potężni są moi prześladowcy, moi kłamliwi wrogowie — muszę oddawać to, czego nie zagrabiłem!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Wody podeszły aż do duszy — gorliwość o Twój dom mnie pożarła",
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.69.5",
+      "number": 5,
+      "text": "Boże, Ty znasz moją głupotę, a moje winy nie są przed Tobą ukryte.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Wody podeszły aż do duszy — gorliwość o Twój dom mnie pożarła"
+    },
+    {
+      "id": "PSA.69.6",
+      "number": 6,
+      "text": "Niech nie doznają przeze mnie wstydu ci, którzy czekają na Ciebie, Panie, BOŻE Zastępów; niech nie doznają przeze mnie hańby ci, którzy Cię szukają, Boże Izraela!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Wody podeszły aż do duszy — gorliwość o Twój dom mnie pożarła"
+    },
+    {
+      "id": "PSA.69.7",
+      "number": 7,
+      "text": "Bo to z powodu Ciebie znoszę zniewagę, a hańba okryła moją twarz.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Wody podeszły aż do duszy — gorliwość o Twój dom mnie pożarła"
+    },
+    {
+      "id": "PSA.69.8",
+      "number": 8,
+      "text": "Stałem się obcy dla moich braci i cudzoziemcem dla synów mojej matki —",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Wody podeszły aż do duszy — gorliwość o Twój dom mnie pożarła"
+    },
+    {
+      "id": "PSA.69.9",
+      "number": 9,
+      "text": "bo gorliwość o Twój dom mnie pożarła, a zniewagi tych, którzy Tobie urągają, spadły na mnie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Wody podeszły aż do duszy — gorliwość o Twój dom mnie pożarła",
+      "footnoteRef": 3
+    },
+    {
+      "id": "PSA.69.10",
+      "number": 10,
+      "text": "Płakałem, umartwiając postem moją duszę — i stało się to dla mnie powodem do zniewag.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.10"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Wody podeszły aż do duszy — gorliwość o Twój dom mnie pożarła"
+    },
+    {
+      "id": "PSA.69.11",
+      "number": 11,
+      "text": "Włożyłem wór żałobny jako swoją szatę — i stałem się dla nich pośmiewiskiem.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.11"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Wody podeszły aż do duszy — gorliwość o Twój dom mnie pożarła"
+    },
+    {
+      "id": "PSA.69.12",
+      "number": 12,
+      "text": "Rozprawiają o mnie siedzący w bramie, a pijący mocne napoje układają o mnie szydercze pieśni.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.12"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Wody podeszły aż do duszy — gorliwość o Twój dom mnie pożarła"
+    },
+    {
+      "id": "PSA.69.13",
+      "number": 13,
+      "text": "Ja zaś kieruję moją modlitwę do Ciebie, PANIE, w czasie łaski! Boże, w obfitości Twojego miłosierdzia odpowiedz mi przez niezawodne Twoje zbawienie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.13"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.et_racon"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Modlitwa w czasie łaski i gorycz piołunu oraz octu",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.69.14",
+      "number": 14,
+      "text": "Wyciągnij mnie z błota, abym nie ugrzązł; niech zostanę wyrwany od tych, którzy mnie nienawidzą, i z głębin wodnych!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.14"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Modlitwa w czasie łaski i gorycz piołunu oraz octu"
+    },
+    {
+      "id": "PSA.69.15",
+      "number": 15,
+      "text": "Niech nie porwie mnie nurt wód, niech nie pochłonie mnie otchłań i niech studnia nie zamknie nade mną swojej paszczy!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.15"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Modlitwa w czasie łaski i gorycz piołunu oraz octu"
+    },
+    {
+      "id": "PSA.69.16",
+      "number": 16,
+      "text": "Odpowiedz mi, PANIE, bo dobra jest Twoja łaska; według ogromu Twojego miłosierdzia zwróć się ku mnie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.16"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Modlitwa w czasie łaski i gorycz piołunu oraz octu"
+    },
+    {
+      "id": "PSA.69.17",
+      "number": 17,
+      "text": "Nie zakrywaj Swojego oblicza przed Swoim sługą, bo jestem w udręce — pośpiesznie mi odpowiedz!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.17"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Modlitwa w czasie łaski i gorycz piołunu oraz octu"
+    },
+    {
+      "id": "PSA.69.18",
+      "number": 18,
+      "text": "Zbliż się do mojej duszy, odkup ją; ze względu na moich wrogów wykup mnie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.18"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Modlitwa w czasie łaski i gorycz piołunu oraz octu"
+    },
+    {
+      "id": "PSA.69.19",
+      "number": 19,
+      "text": "Ty znasz moją zniewagę, mój wstyd i moją hańbę; przed Tobą są wszyscy moi ciemięzcy.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.19"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Modlitwa w czasie łaski i gorycz piołunu oraz octu"
+    },
+    {
+      "id": "PSA.69.20",
+      "number": 20,
+      "text": "Zniewaga złamała moje serce i opadłem z sił; czekałem na współczucie — lecz nikogo nie było, na pocieszycieli — lecz nie znalazłem.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.20"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Modlitwa w czasie łaski i gorycz piołunu oraz octu"
+    },
+    {
+      "id": "PSA.69.21",
+      "number": 21,
+      "text": "Do mojego pokarmu dali mi piołun, a w moim pragnieniu napoili mnie octem.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.21"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Modlitwa w czasie łaski i gorycz piołunu oraz octu",
+      "footnoteRef": 4
+    },
+    {
+      "id": "PSA.69.22",
+      "number": 22,
+      "text": "Niech ich własny stół przed nimi stanie się sidłem, a ich uczty pokojowe pułapką!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.22"
+      ],
+      "variants": [
+        "variant.PSA.69.22.liszlomim"
+      ],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Oddanie krzywdy sprawiedliwemu Sędziemu",
+      "paragraphStart": true,
+      "footnoteRef": 5
+    },
+    {
+      "id": "PSA.69.23",
+      "number": 23,
+      "text": "Niech zaćmią się ich oczy, by nie widzieli, a ich biodra spraw, by nieustannie drżały!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.23"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Oddanie krzywdy sprawiedliwemu Sędziemu"
+    },
+    {
+      "id": "PSA.69.24",
+      "number": 24,
+      "text": "Wylej na nich Swoje oburzenie i niech dosięgnie ich żar Twojego gniewu!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.24"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Oddanie krzywdy sprawiedliwemu Sędziemu"
+    },
+    {
+      "id": "PSA.69.25",
+      "number": 25,
+      "text": "Niech ich osada opustoszeje i niech w ich namiotach nikt nie mieszka!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.25"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Oddanie krzywdy sprawiedliwemu Sędziemu"
+    },
+    {
+      "id": "PSA.69.26",
+      "number": 26,
+      "text": "Bo ścigają tego, którego Ty sam dotknąłeś, i rozprawiają o bólu tych, których zraniłeś.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.26"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Oddanie krzywdy sprawiedliwemu Sędziemu"
+    },
+    {
+      "id": "PSA.69.27",
+      "number": 27,
+      "text": "Dołóż winę do ich winy i niech nie wejdą w Twoją sprawiedliwość;",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.27"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Oddanie krzywdy sprawiedliwemu Sędziemu"
+    },
+    {
+      "id": "PSA.69.28",
+      "number": 28,
+      "text": "niech zostaną wymazani z księgi żyjących i niech nie będą zapisani razem ze sprawiedliwymi!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.28"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Oddanie krzywdy sprawiedliwemu Sędziemu"
+    },
+    {
+      "id": "PSA.69.29",
+      "number": 29,
+      "text": "Ja zaś jestem ubogi i pełen bólu — niech Twoje zbawienie, Boże, osłoni mnie na wysokości!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.29"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Pieśń dziękczynienia, radość pokornych i odbudowa Syjonu",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.69.30",
+      "number": 30,
+      "text": "Będę chwalił imię Boga pieśnią i uwielbiał Go dziękczynieniem —",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.30"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.et_racon"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Pieśń dziękczynienia, radość pokornych i odbudowa Syjonu"
+    },
+    {
+      "id": "PSA.69.31",
+      "number": 31,
+      "text": "a będzie to milsze PANU niż wół, niż młody byk mający rogi i rozdzielone kopyta!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.31"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.et_racon"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Pieśń dziękczynienia, radość pokornych i odbudowa Syjonu"
+    },
+    {
+      "id": "PSA.69.32",
+      "number": 32,
+      "text": "Ujrzą to pokorni i rozradują się! Wy, którzy szukacie Boga — niech ożyje wasze serce!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.32"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Pieśń dziękczynienia, radość pokornych i odbudowa Syjonu"
+    },
+    {
+      "id": "PSA.69.33",
+      "number": 33,
+      "text": "Bo PAN wysłuchuje potrzebujących i nie gardzi Swoimi więźniami.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.33"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Pieśń dziękczynienia, radość pokornych i odbudowa Syjonu"
+    },
+    {
+      "id": "PSA.69.34",
+      "number": 34,
+      "text": "Niech Go chwalą niebiosa i ziemia, morza i wszystko, co w nich żyje!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.34"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Pieśń dziękczynienia, radość pokornych i odbudowa Syjonu"
+    },
+    {
+      "id": "PSA.69.35",
+      "number": 35,
+      "text": "Bo Bóg wybawi Syjon i odbuduje miasta Judy; zamieszkają tam i obejmą je w posiadanie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.35"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Pieśń dziękczynienia, radość pokornych i odbudowa Syjonu"
+    },
+    {
+      "id": "PSA.69.36",
+      "number": 36,
+      "text": "Potomstwo Jego sług odziedziczy je, a miłujący Jego imię zamieszkają w nim!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.69.36"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa69.pasyjny_nt"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.69.1-36"
+      ],
+      "pericope": "Pieśń dziękczynienia, radość pokornych i odbudowa Syjonu"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.69.0",
+      "verseId": "PSA.69.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ עַל שׁוֹשַׁנִּים לְדָוִד",
+      "transliteration": "lamnaṣēaḥ ‘al šôšanîm lədāwid",
+      "literalGloss": "do prowadzący chór · na/nad · Szoszannim (lilie) · do Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.1",
+      "verseId": "PSA.69.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הוֹשִׁיעֵנִי אֱלֹהִים כִּי בָאוּ מַיִם עַד נָפֶשׁ",
+      "transliteration": "hôšî‘ēnî ’ĕlōhîm kî vāû mayim ‘ad nāfeš",
+      "literalGloss": "wybawić · Bóg · bo/że/gdy · wchodzić/przychodzić · woda · aż do · dusza/życie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.2",
+      "verseId": "PSA.69.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "טָבַעְתִּי בִּיוֵן מְצוּלָה וְאֵין מָעֳמָד בָּאתִי בְמַעֲמַקֵּי מַיִם וְשִׁבֹּלֶת שְׁטָפָתְנִי",
+      "transliteration": "ṭāva‘tî bîwēn məṣûlâ wə’ên mā‘ŏmād bātî vəma‘ămaqê mayim wəšibōlet šəṭāfātənî",
+      "literalGloss": "ugrzęznąć/zapaść się · w grzęzawisko/błoto · otchłań / głębia · i nie ma · oparcie / grunt · wchodzić/przychodzić · w głębia · woda · i nurt / powódź · zalać / porwać nurtem",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.3",
+      "verseId": "PSA.69.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יָגַעְתִּי בְקָרְאִי נִחַר גְּרוֹנִי כָּלוּ עֵינַי מְיַחֵל לֵאלֹהָי",
+      "transliteration": "yāga‘tî vəqārə’î niḥar gərônî kālû ‘ênay məyaḥēl lēlōhāy",
+      "literalGloss": "utrudzić się/zmęczyć · w wołać/nazywać · wyschnąć / zachrypnąć · gardło · dokończyć · oko · pokładać nadzieję/czekać · do Bóg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.4",
+      "verseId": "PSA.69.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "רַבּוּ מִשַּׂעֲרוֹת רֹאשִׁי שֹׂנְאַי חִנָּם עָצְמוּ מַצְמִיתַי אֹיְבַי שֶׁקֶר אֲשֶׁר לֹא גָזַלְתִּי אָז אָשִׁיב",
+      "transliteration": "rabû miśa‘ărôt rōšî śōnə’ay ḥinām ‘āṣəmû maṣmîtay ’ōyəvay šeqer ’ăšer lō gāzaltî ’āz ’āšîv",
+      "literalGloss": "być licznym · z włos · głowa · nienawidzić · bez powodu/darmo · być licznym/silnym · wygubić/zniszczyć · wróg · kłamstwo · który/że · nie · rabować/łupić · wtedy · wracać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.5",
+      "verseId": "PSA.69.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֱלֹהִים אַתָּה יָדַעְתָּ לְאִוַּלְתִּי וְאַשְׁמוֹתַי מִמְּךָ לֹא נִכְחָדוּ",
+      "transliteration": "’ĕlōhîm ’atâ yāda‘tā lə’iwaltî wə’ašmôtay miməḵā lō niḵḥādû",
+      "literalGloss": "Bóg · ty · wiedzieć/poznać · do głupota · i wina / przewinienie · z/od · nie · ukryć/zataić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.6",
+      "verseId": "PSA.69.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַל יֵבֹשׁוּ בִי קֹוֶיךָ אֲדֹנָי יְהוִה צְבָאוֹת אַל יִכָּלְמוּ בִי מְבַקְשֶׁיךָ אֱלֹהֵי יִשְׂרָאֵל",
+      "transliteration": "’al yēvōšû vî qōwêḵā ’ădōnāy YHWH ṣəvāôt ’al yikāləmû vî məvaqšêḵā ’ĕlōhê yiśrā’ēl",
+      "literalGloss": "nie (zakaz) · zawstydzić się · w · czekać · Pan · JHWH (Bóg) · zastęp/wojsko · nie (zakaz) · zostać zawstydzonym · w · szukać · Bóg · Izrael",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.7",
+      "verseId": "PSA.69.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי עָלֶיךָ נָשָׂאתִי חֶרְפָּה כִּסְּתָה כְלִמָּה פָנָי",
+      "transliteration": "kî ‘ālêḵā nāśātî ḥerpâ kisətâ ḵəlimâ fānāy",
+      "literalGloss": "bo/że/gdy · na/nad · nieść/podnosić · zniewaga/hańba · okryć · hańba/zniewaga · oblicze/przed",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.8",
+      "verseId": "PSA.69.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מוּזָר הָיִיתִי לְאֶחָי וְנָכְרִי לִבְנֵי אִמִּי",
+      "transliteration": "mûzār hāyîtî lə’eḥāy wənāḵərî livnê ’imî",
+      "literalGloss": "obcy / cudzy · być/stać się · do brat · i obcy / cudzoziemiec · do syn · matka",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.9",
+      "verseId": "PSA.69.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי קִנְאַת בֵּיתְךָ אֲכָלָתְנִי וְחֶרְפּוֹת חוֹרְפֶיךָ נָפְלוּ עָלָי",
+      "transliteration": "kî qin’at bêtəḵā ’ăḵālātənî wəḥerpôt ḥôrəfêḵā nāfəlû ‘ālāy",
+      "literalGloss": "bo/że/gdy · gorliwość / żarliwość · dom · jeść · i zniewaga/hańba · urągać / znieważać · upaść · na/nad",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.10",
+      "verseId": "PSA.69.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וָאֶבְכֶּה בַצּוֹם נַפְשִׁי וַתְּהִי לַחֲרָפוֹת לִי",
+      "transliteration": "wā’evkeh vaṣôm nafšî watəhî laḥărāfôt lî",
+      "literalGloss": "i płakać · w post · dusza/życie · i być/stać się · do zniewaga/hańba · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.11",
+      "verseId": "PSA.69.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וָאֶתְּנָה לְבוּשִׁי שָׂק וָאֱהִי לָהֶם לְמָשָׁל",
+      "transliteration": "wā’etənâ ləvûšî śāq wā’ĕhî lāhem ləmāšāl",
+      "literalGloss": "i dawać · odzienie/szata · wór żałobny · i być/stać się · do · do przysłowie / pośmiewisko",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.12",
+      "verseId": "PSA.69.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יָשִׂיחוּ בִי יֹשְׁבֵי שָׁעַר וּנְגִינוֹת שׁוֹתֵי שֵׁכָר",
+      "transliteration": "yāśîḥû vî yōšəvê šā‘ar ûnəgînôt šôtê šēḵār",
+      "literalGloss": "skarżyć się / rozmyślać · w · mieszkać/siedzieć · brama · i instrumenty strunowe · pić · mocny napój / sycera",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.13",
+      "verseId": "PSA.69.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַאֲנִי תְפִלָּתִי לְךָ יְהוָה עֵת רָצוֹן אֱלֹהִים בְּרָב חַסְדֶּךָ עֲנֵנִי בֶּאֱמֶת יִשְׁעֶךָ",
+      "transliteration": "wa’ănî təfilātî ləḵā YHWH ‘ēt rāṣôn ’ĕlōhîm bərāv ḥasdeḵā ‘ănēnî be’ĕmet yiš‘eḵā",
+      "literalGloss": "i ja · modlitwa · do · JHWH (PAN) · czas · upodobanie · Bóg · w obfitość · łaska/miłosierdzie · odpowiadać · w prawda/wierność · zbawienie/ratunek",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.14",
+      "verseId": "PSA.69.14",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הַצִּילֵנִי מִטִּיט וְאַל אֶטְבָּעָה אִנָּצְלָה מִשֹּׂנְאַי וּמִמַּעֲמַקֵּי מָיִם",
+      "transliteration": "haṣîlēnî miṭîṭ wə’al ’eṭbā‘â ’ināṣəlâ miśōnə’ay ûmima‘ămaqê māyim",
+      "literalGloss": "ratować · z błoto/glina · i nie (zakaz) · ugrzęznąć/zapaść się · ratować · z nienawidzić · i z głębia · woda",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.15",
+      "verseId": "PSA.69.15",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַל תִּשְׁטְפֵנִי שִׁבֹּלֶת מַיִם וְאַל תִּבְלָעֵנִי מְצוּלָה וְאַל תֶּאְטַר עָלַי בְּאֵר פִּיהָ",
+      "transliteration": "’al tišṭəfēnî šibōlet mayim wə’al tivlā‘ēnî məṣûlâ wə’al te’ṭar ‘ālay bə’ēr pîhā",
+      "literalGloss": "nie (zakaz) · zalać / porwać nurtem · nurt / powódź · woda · i nie (zakaz) · pochłonąć/połknąć · otchłań / głębia · i nie (zakaz) · zamknąć / otoczyć · na/nad · studnia · usta",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.16",
+      "verseId": "PSA.69.16",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עֲנֵנִי יְהוָה כִּי טוֹב חַסְדֶּךָ כְּרֹב רַחֲמֶיךָ פְּנֵה אֵלָי",
+      "transliteration": "‘ănēnî YHWH kî ṭôv ḥasdeḵā kərōv raḥămêḵā pənēh ’ēlāy",
+      "literalGloss": "odpowiadać · JHWH (PAN) · bo/że/gdy · dobry · łaska/miłosierdzie · jak obfitość · miłosierdzie/litość · zwrócić się · do/ku",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.17",
+      "verseId": "PSA.69.17",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְאַל תַּסְתֵּר פָּנֶיךָ מֵעַבְדֶּךָ כִּי צַר לִי מַהֵר עֲנֵנִי",
+      "transliteration": "wə’al tastēr pānêḵā mē‘avdeḵā kî ṣar lî mahēr ‘ănēnî",
+      "literalGloss": "i nie (zakaz) · ukryć · oblicze/przed · z sługa · bo/że/gdy · ciemiężyć · do · szybko / spiesznie · odpowiadać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.18",
+      "verseId": "PSA.69.18",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "קָרְבָה אֶל נַפְשִׁי גְאָלָהּ לְמַעַן אֹיְבַי פְּדֵנִי",
+      "transliteration": "qārəvâ ’el nafšî gə’ālāh ləma‘an ’ōyəvay pədēnî",
+      "literalGloss": "zbliżyć/przynieść · do/ku · dusza/życie · odkupić/wybawić · aby/ze względu na · wróg · wykupić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.19",
+      "verseId": "PSA.69.19",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַתָּה יָדַעְתָּ חֶרְפָּתִי וּבָשְׁתִּי וּכְלִמָּתִי נֶגְדְּךָ כָּל צוֹרְרָי",
+      "transliteration": "’atâ yāda‘tā ḥerpātî ûvāšətî ûḵəlimātî negdəḵā kāl ṣôrərāy",
+      "literalGloss": "ty · wiedzieć/poznać · zniewaga/hańba · i wstyd/hańba · i hańba/zniewaga · przed · wszystko/każdy · ciemiężyć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.20",
+      "verseId": "PSA.69.20",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "חֶרְפָּה שָׁבְרָה לִבִּי וָאָנוּשָׁה וָאֲקַוֶּה לָנוּד וָאַיִן וְלַמְנַחֲמִים וְלֹא מָצָאתִי",
+      "transliteration": "ḥerpâ šāvərâ libî wā’ānûšâ wā’ăqaweh lānûd wā’ayin wəlamnaḥămîm wəlō māṣātî",
+      "literalGloss": "zniewaga/hańba · łamać · serce · i zaniemóc / być przybitym · i czekać · do uciekać/tułać się · i nie ma · i do pocieszać · i nie · znaleźć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.21",
+      "verseId": "PSA.69.21",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַיִּתְּנוּ בְּבָרוּתִי רֹאשׁ וְלִצְמָאִי יַשְׁקוּנִי חֹמֶץ",
+      "transliteration": "wayitənû bəvārûtî rōš wəliṣmā’î yašqûnî ḥōmeṣ",
+      "literalGloss": "i dawać · w pokarm / jedzenie · piołun / trucizna · i do pragnienie · napoić · ocet",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.22",
+      "verseId": "PSA.69.22",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהִי שֻׁלְחָנָם לִפְנֵיהֶם לְפָח וְלִשְׁלוֹמִים לְמוֹקֵשׁ",
+      "transliteration": "yəhî šulḥānām lifnêhem ləfāḥ wəlišlômîm ləmôqēš",
+      "literalGloss": "być/stać się · stół · do oblicze/przed · do sidła/pułapka · i do pokój · do sidła/pułapka",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.23",
+      "verseId": "PSA.69.23",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תֶּחְשַׁכְנָה עֵינֵיהֶם מֵרְאוֹת וּמָתְנֵיהֶם תָּמִיד הַמְעַד",
+      "transliteration": "teḥšaḵnâ ‘ênêhem mērəôt ûmātənêhem tāmîd ham‘ad",
+      "literalGloss": "zaćmić się · oko · z widzieć · i biodra · nieustannie · zachwiać się/poślizgnąć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.24",
+      "verseId": "PSA.69.24",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שְׁפָךְ עֲלֵיהֶם זַעְמֶךָ וַחֲרוֹן אַפְּךָ יַשִּׂיגֵם",
+      "transliteration": "šəfāḵ ‘ălêhem za‘meḵā waḥărôn ’apəḵā yaśîgēm",
+      "literalGloss": "wylać się/rozlać · na/nad · oburzenie/gniew · i żar gniewu · nozdrza/gniew · dopędzić/dosięgnąć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.25",
+      "verseId": "PSA.69.25",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תְּהִי טִירָתָם נְשַׁמָּה בְּאָהֳלֵיהֶם אַל יְהִי יֹשֵׁב",
+      "transliteration": "təhî ṭîrātām nəšamâ bə’āhŏlêhem ’al yəhî yōšēv",
+      "literalGloss": "być/stać się · osada / obozowisko · zdumieć się/przerazić · w namiot · nie (zakaz) · być/stać się · mieszkać/siedzieć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.26",
+      "verseId": "PSA.69.26",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי אַתָּה אֲשֶׁר הִכִּיתָ רָדָפוּ וְאֶל מַכְאוֹב חֲלָלֶיךָ יְסַפֵּרוּ",
+      "transliteration": "kî ’atâ ’ăšer hikîtā rādāfû wə’el maḵôv ḥălālêḵā yəsapērû",
+      "literalGloss": "bo/że/gdy · ty · który/że · uderzyć/pobić · ścigać · i do/ku · ból/cierpienie · zraniony / przebity · pisarz",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.27",
+      "verseId": "PSA.69.27",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תְּנָה עָוֺן עַל עֲוֺנָם וְאַל יָבֹאוּ בְּצִדְקָתֶךָ",
+      "transliteration": "tənâ ‘āwōn ‘al ‘ăwōnām wə’al yāvōû bəṣidqāteḵā",
+      "literalGloss": "dawać · nieprawość/wina · na/nad · nieprawość/wina · i nie (zakaz) · wchodzić/przychodzić · w sprawiedliwość",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.28",
+      "verseId": "PSA.69.28",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִמָּחוּ מִסֵּפֶר חַיִּים וְעִם צַדִּיקִים אַל יִכָּתֵבוּ",
+      "transliteration": "yimāḥû misēfer ḥayîm wə‘im ṣadîqîm ’al yikātēvû",
+      "literalGloss": "wymazać/zetrzeć · z księga/zwój · żywy/życie · i z/u · sprawiedliwy · nie (zakaz) · pisać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.29",
+      "verseId": "PSA.69.29",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַאֲנִי עָנִי וְכוֹאֵב יְשׁוּעָתְךָ אֱלֹהִים תְּשַׂגְּבֵנִי",
+      "transliteration": "wa’ănî ‘ānî wəḵô’ēv yəšû‘ātəḵā ’ĕlōhîm təśagəvēnî",
+      "literalGloss": "i ja · ubogi/uciśniony · i cierpieć ból · zbawienie/wybawienie · Bóg · osłonić wysoko/wywyższyć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.30",
+      "verseId": "PSA.69.30",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֲהַלְלָה שֵׁם אֱלֹהִים בְּשִׁיר וַאֲגַדְּלֶנּוּ בְתוֹדָה",
+      "transliteration": "’ăhallâ šēm ’ĕlōhîm bəšîr wa’ăgadəlenû vətôdâ",
+      "literalGloss": "chwalić · imię · Bóg · w pieśń · i wywyższać/uwielbiać · w dziękczynienie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.31",
+      "verseId": "PSA.69.31",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְתִיטַב לַיהוָה מִשּׁוֹר פָּר מַקְרִן מַפְרִיס",
+      "transliteration": "wətîṭav la-YHWH mišôr pār maqrin mafrîs",
+      "literalGloss": "i czynić dobrze · do JHWH (PAN) · z wół / byk · cielec · rogaty / mający rogi · mający rozdzielone kopyta",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.32",
+      "verseId": "PSA.69.32",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "רָאוּ עֲנָוִים יִשְׂמָחוּ דֹּרְשֵׁי אֱלֹהִים וִיחִי לְבַבְכֶם",
+      "transliteration": "rāû ‘ănāwîm yiśmāḥû dōrəšê ’ĕlōhîm wîḥî ləvavḵem",
+      "literalGloss": "widzieć · pokorny/cichy · radować się/cieszyć · szukać · Bóg · i żyć · serce",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.33",
+      "verseId": "PSA.69.33",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי שֹׁמֵעַ אֶל אֶבְיוֹנִים יְהוָה וְאֶת אֲסִירָיו לֹא בָזָה",
+      "transliteration": "kî šōmēa‘ ’el ’evyônîm YHWH wə’et ’ăsîrāyw lō vāzâ",
+      "literalGloss": "bo/że/gdy · słuchać/słyszeć · do/ku · ubogi/potrzebujący · JHWH (PAN) · i (dopełnienie) · więzień / jeniec · nie · gardzić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.34",
+      "verseId": "PSA.69.34",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהַלְלוּהוּ שָׁמַיִם וָאָרֶץ יַמִּים וְכָל רֹמֵשׂ בָּם",
+      "transliteration": "yəhallûhû šāmayim wā’āreṣ yamîm wəḵāl rōmēś bām",
+      "literalGloss": "chwalić · niebo · i ziemia/kraj · morze · i wszystko/każdy · pełzać · w",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.35",
+      "verseId": "PSA.69.35",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי אֱלֹהִים יוֹשִׁיעַ צִיּוֹן וְיִבְנֶה עָרֵי יְהוּדָה וְיָשְׁבוּ שָׁם וִירֵשׁוּהָ",
+      "transliteration": "kî ’ĕlōhîm yôšîa‘ ṣiyôn wəyivneh ‘ārê yəhûdâ wəyāšəvû šām wîrēšûhā",
+      "literalGloss": "bo/że/gdy · Bóg · wybawić · Syjon · i budować · miasto · Juda · i mieszkać/siedzieć · tam · i posiąść",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.69.36",
+      "verseId": "PSA.69.36",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְזֶרַע עֲבָדָיו יִנְחָלוּהָ וְאֹהֲבֵי שְׁמוֹ יִשְׁכְּנוּ בָהּ",
+      "transliteration": "wəzera‘ ‘ăvādāyw yinḥālûhā wə’ōhăvê šəmô yiškənû vāh",
+      "literalGloss": "i nasienie/potomstwo · sługa · dziedziczyć · i kochać · imię · mieszkać · w",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Psalm 69 (obok Ps 22) jest jednym z najczęściej cytowanych psalmów w Nowym Testamencie, zwłaszcza w relacjach o męce i służbie Jezusa Chrystusa."
+    },
+    {
+      "number": 2,
+      "verse": 4,
+      "text": "Słowa „nienawidzą mnie bez powodu” (שֹׂנְאַי חִנָּם) przytacza Jezus w J 15,25."
+    },
+    {
+      "number": 3,
+      "verse": 9,
+      "text": "Pierwszą część w. 9 („Gorliwość o Twój dom mnie pożera”) wspominają uczniowie przy oczyszczeniu świątyni (J 2,17), a drugą („zniewagi tych, którzy Tobie urągają, spadły na mnie”) cytuje Paweł o Chrystusie w Rz 15,3."
+    },
+    {
+      "number": 4,
+      "verse": 21,
+      "text": "Obraz piołunu (goryczy) i octu w pragnieniu wypełnił się na Golgocie (Mt 27,34.48; J 19,28–29)."
+    },
+    {
+      "number": 5,
+      "verse": 22,
+      "text": "Wersety 22–23 cytuje Paweł w Rz 11,9–10, a w. 25 przytacza Piotr w Dz 1,20 w odniesieniu do losu Judasza. Wzmianka o „księdze żyjących” (w. 28) stanowi starotestamentowe tło dla „księgi życia” w Flp 4,3 i Ap 3,5."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa69.pasyjny_nt",
+      "term": "Psalm 69 w Nowym Testamencie (J 2,17; 15,25; 19,28–29; Rz 15,3; Dz 1,20)",
+      "verseRefs": [
+        "PSA.69.4",
+        "PSA.69.9",
+        "PSA.69.21",
+        "PSA.69.25"
+      ],
+      "summary": "Psalm 69 jest modlitwą niewinnie prześladowanego Dawida, który jednocześnie uczciwie uznaje własną ludzką słabość (w. 5), a jednak cierpi „z powodu Boga” (w. 7, 9). Nowy Testament odczytuje ten wzorzec typologicznie jako zapowiedź odrzucenia, gorliwości i samotności cierpiącego Mesjasza."
+    },
+    {
+      "id": "study.psa69.et_racon",
+      "term": "עֵת רָצוֹן (czas łaski / czas upodobania) i pieśń ponad ofiary",
+      "verseRefs": [
+        "PSA.69.13",
+        "PSA.69.30",
+        "PSA.69.31"
+      ],
+      "summary": "Pośród głębokiej udręki psalmista ufa, że modlitwa trafia w Boży „czas łaski” (w. 13, por. Iz 49,8; 2 Kor 6,2), a zakończenie wznosi się ku pełnej wdzięczności pieśni, która jest milszą Bogu niż najdoskonalsza ofiara ze zwierząt (w. 30–31)."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.69.22.liszlomim",
+      "verseId": "PSA.69.22",
+      "title": "Ps 69,22 (MT 69,23): WLC וְלִשְׁלוֹמִים („ich uczty pokojowe / poczucie bezpieczeństwa”) vs LXX „odpłata”",
+      "note": "Spółgłoski לשלומים w WLC wokalizowane są jako וְלִשְׁלוֹמִים (uczty ofiar pokojowych / bezpieczny dobrobyt), podczas gdy LXX i Rz 11,9 czytają wokalizację „odpłata” (εἰς ἀνταπόδοσιν). Przekład BCC podąża za tekstem masoreckim WLC."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.69.1-36",
+      "verseRange": "1–36",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Gdy czujesz, że „wody podchodzą aż do duszy”, czy pamiętasz, że sam Jezus przeszedł przez głębszą samotność i odrzucenie — i że Bóg wysłuchuje potrzebujących i ożywia serca szukających Go?",
+      "guidance": "Psalm 69 nie wstydzi się skrajnego bólu i osamotnienia („czekałem na pocieszycieli, lecz nie znalazłem”), ale prowadzi z samego dna wód prosto do hymnu kosmicznej chwały (w. 30–36).",
+      "prayerFocus": "PANIE, w obfitości Twojego miłosierdzia zbliż się do mojej duszy. Dziękuję, że wysłuchujesz ubogich i ożywiasz serca tych, którzy Cię szukają."
+    }
+  ]
+}

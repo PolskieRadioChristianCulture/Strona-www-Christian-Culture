@@ -173,6 +173,23 @@ function getChapterUnitLabel(book, chNum) {
   return book && book.bookId === 'PSA' ? `Psalm ${chNum}` : `Rozdział ${chNum}`;
 }
 
+function compareSemver(a, b) {
+  const pa = String(a || '0.0.0').split('.').map((n) => parseInt(n, 10) || 0);
+  const pb = String(b || '0.0.0').split('.').map((n) => parseInt(n, 10) || 0);
+  for (let i = 0; i < 3; i++) {
+    if ((pa[i] || 0) !== (pb[i] || 0)) return (pa[i] || 0) - (pb[i] || 0);
+  }
+  return 0;
+}
+
+function resolveLatestRevision(chapters) {
+  return chapters.reduce((best, ch) => (compareSemver(ch.revision, best) > 0 ? ch.revision : best), chapters[0].revision);
+}
+
+function resolveLatestUpdatedAt(chapters) {
+  return chapters.reduce((best, ch) => (String(ch.updatedAt || '') > String(best || '') ? ch.updatedAt : best), chapters[0].updatedAt);
+}
+
 export function buildTxtContent({ book, chapters, profile, scopeLabel, canonicalUrl }) {
   const lines = [
     'BIBLIA CHRISTIAN CULTURE (BCC)',
@@ -633,7 +650,7 @@ html, body {
 }
 
 async function generatePdfBuffer({ browser, book, chapters, profile, format, scopeLabel, canonicalUrl, fontCss }) {
-  const rev = chapters[0].revision;
+  const rev = resolveLatestRevision(chapters);
   const statusLabel = resolveExportStatusLabel(chapters);
   const bodyHtml = chapters.map((ch) => renderChapterBodyHtml(book, ch, profile)).join('\n');
 
@@ -644,7 +661,7 @@ async function generatePdfBuffer({ browser, book, chapters, profile, format, sco
     scopeLabel,
     rev,
     statusLabel,
-    updatedAt: chapters[0].updatedAt,
+    updatedAt: resolveLatestUpdatedAt(chapters),
     canonicalUrl,
     fontCss
   });
@@ -814,7 +831,7 @@ h3.pericope {
 }
 
 function generateEpubBuffer({ book, chapters, profile, scopeLabel, canonicalUrl, coverPng }) {
-  const rev = chapters[0].revision;
+  const rev = resolveLatestRevision(chapters);
   const statusLabel = resolveExportStatusLabel(chapters);
   const fullTitle = `Biblia Christian Culture: ${book.name} (${scopeLabel}, ${profile})`;
 
@@ -890,7 +907,7 @@ h1,h2,h3{font-family:Georgia,serif;color:#111;}
 
   const uuidSeed = crypto.createHash('md5').update(`${book.bookId}-${scopeLabel}-${profile}-${rev}`).digest('hex');
   const uuid = `urn:uuid:${uuidSeed.slice(0, 8)}-${uuidSeed.slice(8, 12)}-${uuidSeed.slice(12, 16)}-${uuidSeed.slice(16, 20)}-${uuidSeed.slice(20, 32)}`;
-  const opf = `<?xml version="1.0" encoding="utf-8"?>\n<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="bookid" version="3.0" xml:lang="pl"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="bookid">${uuid}</dc:identifier><dc:title>${esc(fullTitle)}</dc:title><dc:creator>Christian Culture</dc:creator><dc:publisher>Christian Culture</dc:publisher><dc:language>pl</dc:language><meta property="dcterms:modified">${chapters[0].updatedAt}T12:00:00Z</meta></metadata><manifest>${manifestItems.join('\n')}</manifest><spine>${spineItems.join('\n')}</spine></package>\n`;
+  const opf = `<?xml version="1.0" encoding="utf-8"?>\n<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="bookid" version="3.0" xml:lang="pl"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="bookid">${uuid}</dc:identifier><dc:title>${esc(fullTitle)}</dc:title><dc:creator>Christian Culture</dc:creator><dc:publisher>Christian Culture</dc:publisher><dc:language>pl</dc:language><meta property="dcterms:modified">${resolveLatestUpdatedAt(chapters)}T12:00:00Z</meta></metadata><manifest>${manifestItems.join('\n')}</manifest><spine>${spineItems.join('\n')}</spine></package>\n`;
   zipEntries.push({ name: 'OEBPS/package.opf', data: opf });
 
   return buildEpubZipBuffer(zipEntries);
@@ -934,7 +951,7 @@ export async function exportChaptersSet({
 }) {
   fs.mkdirSync(outDir, { recursive: true });
   const fontCss = inlineFontsCss();
-  const rev = chapters[0].revision;
+  const rev = resolveLatestRevision(chapters);
   const status = chapters.every((c) => c.status === 'published') ? 'published' : 'draft';
   const statusLabel = resolveExportStatusLabel(chapters);
   const coverPng = await generateCoverPngBuffer({

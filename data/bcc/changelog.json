@@ -1,8 +1,19 @@
 {
   "schemaVersion": "1.0.0",
   "project": "Biblia Christian Culture (BCC)",
-  "latestRevision": "0.7.0",
+  "latestRevision": "0.8.0",
   "entries": [
+    {
+      "revision": "0.8.0",
+      "date": "2026-12-19",
+      "scope": "Księga Druga Psałterza — Psalmy 42–72 (PSA v0.8.0: 31 nowo przełożonych psalmów, 465 wersetów z oficjalnego WLC/OSHB; łącznie Psalmy 1–72 = 1 081 wersetów, cała BCC = 98/1189 rozdziałów, 2 065 wersetów + 16 odświeżonych eksportów PDF/EPUB 3/TXT dla zakresu 1–72)",
+      "status": "published",
+      "reviewStatus": "pending",
+      "previousReading": "Wersja 0.7.0 (Ewangelia Jana 1–21 + 1 List Jana 1–5 + Psalmy 1–41 = 67 rozdziałów, 1 600 wersetów)",
+      "newReading": "Na polecenie Prezesa Christian Culture — Cezarego Rogowskiego (BCC-DEC-011) przełożono bezpośrednio z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) i opublikowano całą Księgę Drugą Psałterza — Psalmy 42–72 (31 rozdziałów, 465 wersetów, tzw. Psałterz Elohistyczny: psalmy synów Koracha 42–49, pierwszy psalm Asafa 50, psalmy Dawida 51–71 w tym pokutny Ps 51, pasyjny Ps 69, modlitwa starości Ps 71 oraz mesjański Psalm 72 Salomona z doksologią Księgi II i kolofonem Dawida). Rozwiązano i udokumentowano wszystkie 15 miejsc Ketiv/Qere z WLC, zapewniono 100% polskich glos w Warstwie II RTL, pełny aparat Warstwy III (w tym cytaty NT: Rz 8,36; Hbr 1,8–9; Rz 3,4; Rz 3,10–12; 1 P 5,7; Ef 4,8; J 2,17; 15,25; 19,28–29; Dz 1,20) i Warstwę IV, zaktualizowano generator eksportów o najwyższą rewizję zakresu oraz wygenerowano 16 oficjalnych eksportów dla Psalmów 1–72 (EPUBCheck PASS).",
+      "reason": "Kontynuacja Fazy 2 planu BCC — ukończenie Księgi II Psałterza (Psalmy 42–72) na podstawie decyzji Prezesa Christian Culture — Cezarego Rogowskiego (BCC-DEC-011, 19.12.2026).",
+      "approvedBy": "Prezes Christian Culture — Cezary Rogowski"
+    },
     {
       "revision": "0.7.0",
       "date": "2026-12-19",

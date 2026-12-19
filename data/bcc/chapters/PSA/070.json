@@ -1,0 +1,221 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 70",
+  "chapter": 70,
+  "chapterTitle": "Psalm 70",
+  "expectedVerseCount": 5,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Dawida. Na przypomnienie.",
+    "hebrewFocus": "לַמְנַצֵּחַ לְדָוִד לְהַזְכִּיר",
+    "transliteration": "lamnaṣēaḥ lədāwid ləhazkîr",
+    "literalGloss": "do prowadzący chór · do Dawid · do pamiętać",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Naglące wołanie o ratunek — Boże, pośpiesz mi z pomocą!",
+      "startVerse": 1,
+      "endVerse": 5
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.70.1",
+      "number": 1,
+      "text": "Boże, pośpiesz na mój ratunek! PANIE, pośpiesz mi z pomocą!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.70.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa70.chuszah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.70.1-5"
+      ],
+      "pericope": "Naglące wołanie o ratunek — Boże, pośpiesz mi z pomocą!",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.70.2",
+      "number": 2,
+      "text": "Niech doznają wstydu i hańby ci, którzy nastają na moje życie; niech cofną się wstecz i zostaną zawstydzeni ci, którzy pragną mojego nieszczęścia!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.70.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa70.chuszah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.70.1-5"
+      ],
+      "pericope": "Naglące wołanie o ratunek — Boże, pośpiesz mi z pomocą!"
+    },
+    {
+      "id": "PSA.70.3",
+      "number": 3,
+      "text": "Niech zawrócą pod ciężarem własnego wstydu ci, którzy mówią: „Aha! Aha!”",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.70.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa70.chuszah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.70.1-5"
+      ],
+      "pericope": "Naglące wołanie o ratunek — Boże, pośpiesz mi z pomocą!"
+    },
+    {
+      "id": "PSA.70.4",
+      "number": 4,
+      "text": "Niech się weselą i radują w Tobie wszyscy, którzy Cię szukają, a miłujący Twoje zbawienie niech mówią nieustannie: „Wielki jest Bóg!”",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.70.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa70.chuszah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.70.1-5"
+      ],
+      "pericope": "Naglące wołanie o ratunek — Boże, pośpiesz mi z pomocą!"
+    },
+    {
+      "id": "PSA.70.5",
+      "number": 5,
+      "text": "Ja zaś jestem ubogi i potrzebujący — Boże, pośpiesz do mnie! Ty jesteś moją pomocą i moim wybawcą — PANIE, nie zwlekaj!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.70.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa70.chuszah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.70.1-5"
+      ],
+      "pericope": "Naglące wołanie o ratunek — Boże, pośpiesz mi z pomocą!"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.70.0",
+      "verseId": "PSA.70.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ לְדָוִד לְהַזְכִּיר",
+      "transliteration": "lamnaṣēaḥ lədāwid ləhazkîr",
+      "literalGloss": "do prowadzący chór · do Dawid · do pamiętać",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.70.1",
+      "verseId": "PSA.70.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֱלֹהִים לְהַצִּילֵנִי יְהוָה לְעֶזְרָתִי חוּשָׁה",
+      "transliteration": "’ĕlōhîm ləhaṣîlēnî YHWH lə‘ezrātî ḥûšâ",
+      "literalGloss": "Bóg · do ratować · JHWH (PAN) · do pomoc/ratunek · pośpieszyć się",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.70.2",
+      "verseId": "PSA.70.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יֵבֹשׁוּ וְיַחְפְּרוּ מְבַקְשֵׁי נַפְשִׁי יִסֹּגוּ אָחוֹר וְיִכָּלְמוּ חֲפֵצֵי רָעָתִי",
+      "transliteration": "yēvōšû wəyaḥpərû məvaqšê nafšî yisōgû ’āḥôr wəyikāləmû ḥăfēṣê rā‘ātî",
+      "literalGloss": "zawstydzić się · i zostać pohańbionym · szukać · dusza/życie · cofnąć się/odstąpić · wstecz/tył · i zostać zawstydzonym · mający upodobanie · zło/zły",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.70.3",
+      "verseId": "PSA.70.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יָשׁוּבוּ עַל עֵקֶב בָּשְׁתָּם הָאֹמְרִים הֶאָח הֶאָח",
+      "transliteration": "yāšûvû ‘al ‘ēqev bāšətām hā’ōmərîm he’āḥ he’āḥ",
+      "literalGloss": "wracać · na/nad · nagroda/koniec · wstyd/hańba · mówić/rzec · aha!/hej! · aha!/hej!",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.70.4",
+      "verseId": "PSA.70.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יָשִׂישׂוּ וְיִשְׂמְחוּ בְּךָ כָּל מְבַקְשֶׁיךָ וְיֹאמְרוּ תָמִיד יִגְדַּל אֱלֹהִים אֹהֲבֵי יְשׁוּעָתֶךָ",
+      "transliteration": "yāśîśû wəyiśməḥû bəḵā kāl məvaqšêḵā wəyōmərû tāmîd yigdal ’ĕlōhîm ’ōhăvê yəšû‘āteḵā",
+      "literalGloss": "radować się · i radować się/cieszyć · w · wszystko/każdy · szukać · i mówić/rzec · nieustannie · wywyższać/uwielbiać · Bóg · kochać · zbawienie/wybawienie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.70.5",
+      "verseId": "PSA.70.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַאֲנִי עָנִי וְאֶבְיוֹן אֱלֹהִים חוּשָׁה לִּי עֶזְרִי וּמְפַלְטִי אַתָּה יְהוָה אַל תְּאַחַר",
+      "transliteration": "wa’ănî ‘ānî wə’evyôn ’ĕlōhîm ḥûšâ lî ‘ezrî ûməfalṭî ’atâ YHWH ’al tə’aḥar",
+      "literalGloss": "i ja · ubogi/uciśniony · i ubogi/potrzebujący · Bóg · pośpieszyć się · do · pomoc · i wyrwać/ocalić · ty · JHWH (PAN) · nie (zakaz) · zwlekać/opóźniać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Psalm 70 stanowi samodzielną, elohistyczną redakcję końcowej modlitwy z Ps 40,13–17 (w Psałterzu Księgi II pełni rolę krótkiego, pilnego wezwania o pomoc, które otwiera także drogę do Ps 71). Werset 1 stał się jednym z najstarszych wersetów modlitwy Kościoła („Boże, wejrzyj ku wspomożeniu memu; Panie, pośpiesz ku ratunkowi memu”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa70.chuszah",
+      "term": "חוּשָׁה · אַל־תְּאַחַר (Pośpiesz! Nie zwlekaj!)",
+      "verseRefs": [
+        "PSA.70.1",
+        "PSA.70.5"
+      ],
+      "summary": "Krótka, pięciowierszowa modlitwa bez ozdobników uczy, że w nagłej chwili potrzeby nie trzeba długich mów — wystarczy szczere wyznanie własnej bezsilności („jestem ubogi i potrzebujący”) połączone z wołaniem: „Ty jesteś moją pomocą — PANIE, nie zwlekaj!”."
+    }
+  ],
+  "variants": [],
+  "reflections": [
+    {
+      "id": "refl.PSA.70.1-5",
+      "verseRange": "1–5",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy potrafisz w krótkiej, nagłej chwili dnia zwrócić się do Boga prostym wołaniem: „Boże, pośpiesz mi z pomocą — Ty jesteś moim wybawcą”?",
+      "guidance": "Psalm 70 pokazuje, że nawet pośród nagłego zagrożenia serce wierzącego potrafi pamiętać o radości całej wspólnoty szukających Boga: „Wielki jest Bóg!” (w. 4).",
+      "prayerFocus": "Boże, pośpiesz mi z pomocą! Ty jesteś moją pomocą i moim wybawcą — niech wszyscy, którzy Cię szukają, radują się w Tobie i wołają: „Wielki jest Bóg!”"
+    }
+  ]
+}

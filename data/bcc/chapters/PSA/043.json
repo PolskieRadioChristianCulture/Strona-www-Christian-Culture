@@ -1,0 +1,213 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 43",
+  "chapter": 43,
+  "chapterTitle": "Psalm 43",
+  "expectedVerseCount": 5,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "pericopes": [
+    {
+      "title": "Poślij Swoje światło i Swoją prawdę",
+      "startVerse": 1,
+      "endVerse": 5
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.43.1",
+      "number": 1,
+      "text": "Osądź mnie, Boże, i broń mojej sprawy przeciw ludowi pozbawionemu wierności; wyrwij mnie od człowieka podstępu i nieprawości!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.43.1"
+      ],
+      "variants": [
+        "variant.PSA.43.1.unity"
+      ],
+      "studyRefs": [
+        "study.psa43.or_weemet"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.43.1-5"
+      ],
+      "pericope": "Poślij Swoje światło i Swoją prawdę",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.43.2",
+      "number": 2,
+      "text": "Bo Ty jesteś Bogiem mojej twierdzy — czemu mnie odrzuciłeś? Czemu chodzę w żałobie pod uciskiem wroga?",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.43.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa43.or_weemet"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.43.1-5"
+      ],
+      "pericope": "Poślij Swoje światło i Swoją prawdę"
+    },
+    {
+      "id": "PSA.43.3",
+      "number": 3,
+      "text": "Poślij Swoje światło i Swoją prawdę — niech one mnie prowadzą, niech mnie przyprowadzą na Twoją świętą górę i do Twoich przybytków!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.43.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa43.or_weemet"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.43.1-5"
+      ],
+      "pericope": "Poślij Swoje światło i Swoją prawdę"
+    },
+    {
+      "id": "PSA.43.4",
+      "number": 4,
+      "text": "Wtedy przystąpię do ołtarza Bożego, do Boga mojej najgłębszej radości, i będę Cię wysławiał na harfie, Boże, mój Boże!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.43.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa43.or_weemet"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.43.1-5"
+      ],
+      "pericope": "Poślij Swoje światło i Swoją prawdę"
+    },
+    {
+      "id": "PSA.43.5",
+      "number": 5,
+      "text": "Czemu się przyginasz, moja duszo, i czemu burzysz się we mnie? Pokładaj nadzieję w Bogu, bo jeszcze będę Go wysławiał — On jest wybawieniem mojego oblicza i moim Bogiem!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.43.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa43.or_weemet"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.43.1-5"
+      ],
+      "pericope": "Poślij Swoje światło i Swoją prawdę"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.43.1",
+      "verseId": "PSA.43.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שָׁפְטֵנִי אֱלֹהִים וְרִיבָה רִיבִי מִגּוֹי לֹא חָסִיד מֵאִישׁ מִרְמָה וְעַוְלָה תְפַלְּטֵנִי",
+      "transliteration": "šāfəṭēnî ’ĕlōhîm wərîvâ rîvî migôy lō ḥāsîd mē’îš mirmâ wə‘awlâ təfaləṭēnî",
+      "literalGloss": "sądzić · Bóg · i spierać się/bronić sprawy · spór/proces · z naród · nie · wierny/pobożny · z mąż/człowiek · podstęp · i nieprawość/krzywda · wyrwać/ocalić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.43.2",
+      "verseId": "PSA.43.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי אַתָּה אֱלֹהֵי מָעוּזִּי לָמָה זְנַחְתָּנִי לָמָּה קֹדֵר אֶתְהַלֵּךְ בְּלַחַץ אוֹיֵב",
+      "transliteration": "kî ’atâ ’ĕlōhê mā‘ûzî lāmâ zənaḥtānî lāmâ qōdēr ’ethalēḵ bəlaḥaṣ ’ôyēv",
+      "literalGloss": "bo/że/gdy · ty · Bóg · twierdza/warownia · do co? · odrzucić · do co? · chodzić w żałobie · iść/chodzić · w ucisk · wróg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.43.3",
+      "verseId": "PSA.43.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שְׁלַח אוֹרְךָ וַאֲמִתְּךָ הֵמָּה יַנְחוּנִי יְבִיאוּנִי אֶל הַר קָדְשְׁךָ וְאֶל מִשְׁכְּנוֹתֶיךָ",
+      "transliteration": "šəlaḥ ’ôrəḵā wa’ămitəḵā hēmâ yanḥûnî yəvîûnî ’el har qādəšəḵā wə’el miškənôtêḵā",
+      "literalGloss": "posyłać · światło · i prawda/wierność · oni · prowadzić · wchodzić/przychodzić · do/ku · góra · świętość · i do/ku · przybytek/mieszkanie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.43.4",
+      "verseId": "PSA.43.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְאָבוֹאָה אֶל מִזְבַּח אֱלֹהִים אֶל אֵל שִׂמְחַת גִּילִי וְאוֹדְךָ בְכִנּוֹר אֱלֹהִים אֱלֹהָי",
+      "transliteration": "wə’āvô’â ’el mizbaḥ ’ĕlōhîm ’el ’ēl śimḥat gîlî wəôdəḵā vəḵinôr ’ĕlōhîm ’ĕlōhāy",
+      "literalGloss": "i wchodzić/przychodzić · do/ku · ołtarz · Bóg · do/ku · Bóg/bóg · radość · radość / wesele · i dziękować/wysławiać · w harfa/cytra · Bóg · Bóg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.43.5",
+      "verseId": "PSA.43.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מַה תִּשְׁתּוֹחֲחִי נַפְשִׁי וּמַה תֶּהֱמִי עָלָי הוֹחִילִי לֵאלֹהִים כִּי עוֹד אוֹדֶנּוּ יְשׁוּעֹת פָּנַי וֵאלֹהָי",
+      "transliteration": "ma tištôḥăḥî nafšî ûma tehĕmî ‘ālāy hôḥîlî lēlōhîm kî ‘ôd ’ôdenû yəšû‘ōt pānay wēlōhāy",
+      "literalGloss": "co? · pochylić się/uniżyć · dusza/życie · i co? · burzyć się/szumieć · na/nad · pokładać nadzieję/czekać · do Bóg · bo/że/gdy · jeszcze · dziękować/wysławiać · zbawienie/wybawienie · oblicze/przed · i Bóg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Psalm 43 nie posiada osobnego nagłówka i dzieli identyczny refren (w. 5) oraz słownictwo (w. 2 = Ps 42,9) z Psalmem 42; w wielu rękopisach hebrajskich oba psalmy tworzą jedną pieśń, zachowaną w kanonie jako dwa kolejne psalmy."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa43.or_weemet",
+      "term": "אוֹרְךָ וַאֲמִתְּךָ (’ôrəḵā wa’ămittəḵā — Twoje światło i Twoja prawda)",
+      "verseRefs": [
+        "PSA.43.3",
+        "PSA.43.4"
+      ],
+      "summary": "Światło i prawda/wierność występują tu jak dwaj Boży przewodnicy, którzy wyprowadzają modlącego się z mroku wygnania i przygnębienia aż do ołtarza radości (אֵל שִׂמְחַת גִּילִי — „Bóg radości mojego wesela”)."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.43.1.unity",
+      "verseId": "PSA.43.1",
+      "title": "Ps 43: brak nagłówka i jedność kompozycyjna z Ps 42",
+      "note": "W kilkudziesięciu rękopisach hebrajskich Ps 42 i Ps 43 zapisywane są łącznie. WLC oraz tradycja kanoniczna rozdzielają je na dwa psalmy — w BCC zachowano klasyczną numerację Ps 42 i Ps 43 z objaśnieniem ich ścisłej jedności."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.43.1-5",
+      "verseRange": "1–5",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "W której sprawie Twojego życia najbardziej potrzebujesz dziś Bożego „światła i prawdy”, aby wyprowadziły Cię z zamętu ku pokojowi i radości?",
+      "guidance": "Psalm 43 nie kończy się na skardze, lecz przechodzi w śmiałą prośbę o Boże prowadzenie. Najgłębsza radość (simchat gili) rodzi się w bliskości Boga, nie z samych sprzyjających okoliczności.",
+      "prayerFocus": "Boże mojej twierdzy, poślij mi dziś Swoje światło i Swoją prawdę. Niech one wyznaczą mój krok i zaprowadzą moje serce do prawdziwej radości w Tobie."
+    }
+  ]
+}

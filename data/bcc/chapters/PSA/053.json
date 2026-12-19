@@ -1,0 +1,264 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 53",
+  "chapter": 53,
+  "chapterTitle": "Psalm 53",
+  "expectedVerseCount": 6,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Na melodię „Machalat”. Pieśń pouczająca (maskil) Dawida.",
+    "hebrewFocus": "לַמְנַצֵּחַ עַל מָחֲלַת מַשְׂכִּיל לְדָוִד",
+    "transliteration": "lamnaṣēaḥ ‘al māḥălat maśkîl lədāwid",
+    "literalGloss": "do prowadzący chór · na/nad · Machalat (melodia) · maskil (pieśń pouczająca) · do Dawid",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Zepsucie serca odwróconego od Boga i nadzieja zbawienia z Syjonu",
+      "startVerse": 1,
+      "endVerse": 6
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.53.1",
+      "number": 1,
+      "text": "Powiedział głupiec w swoim sercu: „Nie ma Boga”. Zepsuli się i popełniali ohydną nieprawość — nie ma nikogo, kto czyni dobro.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.53.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa53.elohistyczny_ps14"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.53.1-6"
+      ],
+      "pericope": "Zepsucie serca odwróconego od Boga i nadzieja zbawienia z Syjonu",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.53.2",
+      "number": 2,
+      "text": "Bóg spojrzał z niebios na synów ludzkich, aby zobaczyć, czy jest ktoś rozumny, kto szuka Boga.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.53.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa53.elohistyczny_ps14"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.53.1-6"
+      ],
+      "pericope": "Zepsucie serca odwróconego od Boga i nadzieja zbawienia z Syjonu"
+    },
+    {
+      "id": "PSA.53.3",
+      "number": 3,
+      "text": "Wszyscy odstąpili, razem się zepsuli; nie ma nikogo, kto czyni dobro, nie ma ani jednego!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.53.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa53.elohistyczny_ps14"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.53.1-6"
+      ],
+      "pericope": "Zepsucie serca odwróconego od Boga i nadzieja zbawienia z Syjonu"
+    },
+    {
+      "id": "PSA.53.4",
+      "number": 4,
+      "text": "Czyż nie mają rozumu czyniący nieprawość, którzy pożerają Mój lud, jak gdyby jedli chleb, a Boga nie wzywają?",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.53.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa53.elohistyczny_ps14"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.53.1-6"
+      ],
+      "pericope": "Zepsucie serca odwróconego od Boga i nadzieja zbawienia z Syjonu"
+    },
+    {
+      "id": "PSA.53.5",
+      "number": 5,
+      "text": "Tam ogarnęła ich trwoga — trwoga tam, gdzie nie było powodu do lęku — bo Bóg rozproszył kości oblegającego cię wroga; okryłeś ich wstydem, bo Bóg nimi wzgardził.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.53.5"
+      ],
+      "variants": [
+        "variant.PSA.53.5.vs_ps14"
+      ],
+      "studyRefs": [
+        "study.psa53.elohistyczny_ps14"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.53.1-6"
+      ],
+      "pericope": "Zepsucie serca odwróconego od Boga i nadzieja zbawienia z Syjonu",
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.53.6",
+      "number": 6,
+      "text": "Oby z Syjonu przyszło wybawienie dla Izraela! Gdy Bóg odmieni los Swojego ludu, rozraduje się Jakub, rozweseli się Izrael!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.53.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa53.elohistyczny_ps14"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.53.1-6"
+      ],
+      "pericope": "Zepsucie serca odwróconego od Boga i nadzieja zbawienia z Syjonu"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.53.0",
+      "verseId": "PSA.53.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ עַל מָחֲלַת מַשְׂכִּיל לְדָוִד",
+      "transliteration": "lamnaṣēaḥ ‘al māḥălat maśkîl lədāwid",
+      "literalGloss": "do prowadzący chór · na/nad · Machalat (melodia) · maskil (pieśń pouczająca) · do Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.53.1",
+      "verseId": "PSA.53.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אָמַר נָבָל בְּלִבּוֹ אֵין אֱלֹהִים הִשְׁחִיתוּ וְהִתְעִיבוּ עָוֶל אֵין עֹשֵׂה טוֹב",
+      "transliteration": "’āmar nāvāl bəlibô ’ên ’ĕlōhîm hišḥîtû wəhit‘îvû ‘āwel ’ên ‘ōśēh ṭôv",
+      "literalGloss": "mówić/rzec · głupiec · w serce · nie ma · Bóg · niszczyć · i brzydzić się · nieprawość/krzywda · nie ma · czynić/robić · dobry",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.53.2",
+      "verseId": "PSA.53.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֱלֹהִים מִשָּׁמַיִם הִשְׁקִיף עַל בְּנֵי אָדָם לִרְאוֹת הֲיֵשׁ מַשְׂכִּיל דֹּרֵשׁ אֶת אֱלֹהִים",
+      "transliteration": "’ĕlōhîm mišāmayim hišqîf ‘al bənê ’ādām lirôt hăyēš maśkîl dōrēš ’et ’ĕlōhîm",
+      "literalGloss": "Bóg · z niebo · spojrzeć z góry · na/nad · syn · człowiek (Adam) · do widzieć · jest · być rozumnym/zważać · szukać · (dopełnienie) · Bóg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.53.3",
+      "verseId": "PSA.53.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כֻּלּוֹ סָג יַחְדָּו נֶאֱלָחוּ אֵין עֹשֵׂה טוֹב אֵין גַּם אֶחָד",
+      "transliteration": "kulô sāg yaḥdāw ne’ĕlāḥû ’ên ‘ōśēh ṭôv ’ên gam ’eḥād",
+      "literalGloss": "wszystko/każdy · cofnąć się/odstąpić · razem · zepsuć się · nie ma · czynić/robić · dobry · nie ma · także · jeden",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.53.4",
+      "verseId": "PSA.53.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הֲלֹא יָדְעוּ פֹּעֲלֵי אָוֶן אֹכְלֵי עַמִּי אָכְלוּ לֶחֶם אֱלֹהִים לֹא קָרָאוּ",
+      "transliteration": "hălō yādə‘û pō‘ălê ’āwen ’ōḵəlê ‘amî ’āḵəlû leḥem ’ĕlōhîm lō qārāû",
+      "literalGloss": "nie · wiedzieć/poznać · czynić/działać · nieprawość · jeść · lud · jeść · chleb/pokarm · Bóg · nie · wołać/nazywać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.53.5",
+      "verseId": "PSA.53.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שָׁם פָּחֲדוּ פַחַד לֹא הָיָה פָחַד כִּי אֱלֹהִים פִּזַּר עַצְמוֹת חֹנָךְ הֱבִשֹׁתָה כִּי אֱלֹהִים מְאָסָם",
+      "transliteration": "šām pāḥădû faḥad lō hāyâ fāḥad kî ’ĕlōhîm pizar ‘aṣmôt ḥōnāḵ hĕvišōtâ kî ’ĕlōhîm mə’āsām",
+      "literalGloss": "tam · drżeć/lękać się · lęk/groza · nie · być/stać się · lęk/groza · bo/że/gdy · Bóg · rozrzucić / rozproszyć · kość · rozłożyć obóz · zawstydzić się · bo/że/gdy · Bóg · odrzucić/gardzić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.53.6",
+      "verseId": "PSA.53.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִי יִתֵּן מִצִּיּוֹן יְשֻׁעוֹת יִשְׂרָאֵל בְּשׁוּב אֱלֹהִים שְׁבוּת עַמּוֹ יָגֵל יַעֲקֹב יִשְׂמַח יִשְׂרָאֵל",
+      "transliteration": "mî yitēn miṣiyôn yəšu‘ôt yiśrā’ēl bəšûv ’ĕlōhîm šəvût ‘amô yāgēl ya‘ăqōv yiśmaḥ yiśrā’ēl",
+      "literalGloss": "kto? · dawać · z Syjon · zbawienie/wybawienie · Izrael · w wracać · Bóg · niewola/los · lud · weselić się/radować · Jakub · radować się/cieszyć · Izrael",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Psalm 53 jest elohistycznym odpowiednikiem Psalmu 14 (zamiast imienia JHWH czterokrotnie używa imienia אֱלֹהִים — Bóg). Wersety 1–3 (wraz z Ps 14,1–3) przytacza apostoł Paweł w Rz 3,10–12 jako diagnozę powszechnej potrzeby zbawienia."
+    },
+    {
+      "number": 2,
+      "verse": 5,
+      "text": "Werset 5 wyraźnie różni się od Ps 14,5–6, podkreślając niespodziewaną klęskę najeźdźców oblegających lud Boży."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa53.elohistyczny_ps14",
+      "term": "Psalm 53 a Psalm 14 (Psałterz Elohistyczny)",
+      "verseRefs": [
+        "PSA.53.1",
+        "PSA.53.5",
+        "PSA.53.6"
+      ],
+      "summary": "Obecność dwóch niemal równoległych redakcji (Ps 14 w Księdze I i Ps 53 w Księdze II) potwierdza, że Psałterz powstał z połączenia starszych zbiorów liturgicznych. W Ps 53,5 odmienne spółgłoski w porównaniu z Ps 14,5–6 kierują uwagę na cudowne rozproszenie wrogów oblegających Jerozolimę."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.53.5.vs_ps14",
+      "verseId": "PSA.53.5",
+      "title": "Ps 53,5 (MT 53,6): WLC „rozproszył kości oblegającego cię” vs Ps 14,5–6",
+      "note": "W miejsce dwuwiersza z Ps 14,5–6 tekst masorecki Ps 53,5 podaje dramatyczny obraz nagłej paniki oblegających i rozproszenia ich kości (כִּי־אֱלֹהִים פִּזַּר עַצְמוֹת חֹנָךְ). Oba warianty stanowią integralne, równoprawne teksty kanoniczne."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.53.1-6",
+      "verseRange": "1–6",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Co oznacza w praktyce „szukać Boga” każdego dnia, aby nie żyć tak, jakby Go nie było?",
+      "guidance": "„Głupota” w Biblii to nie brak wykształcenia, lecz życie praktycznie bez Boga. Psalm 53 prowadzi od trzeźwej diagnozy ludzkiego serca prosto ku tęsknocie za zbawieniem, które przychodzi od samego Boga (w. 6).",
+      "prayerFocus": "Boże, strzeż mojego serca przed praktyczną obojętnością wobec Ciebie. Chcę Cię szczerze szukać i żyć w radości Twojego zbawienia."
+    }
+  ]
+}

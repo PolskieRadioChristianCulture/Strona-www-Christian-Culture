@@ -1,0 +1,824 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 44",
+  "chapter": 44,
+  "chapterTitle": "Psalm 44",
+  "expectedVerseCount": 26,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Synów Koracha. Pieśń pouczająca (maskil).",
+    "hebrewFocus": "לַמְנַצֵּחַ לִבְנֵי קֹרַח מַשְׂכִּיל",
+    "transliteration": "lamnaṣēaḥ livnê qōraḥ maśkîl",
+    "literalGloss": "do prowadzący chór · do syn · Korach · maskil (pieśń pouczająca)",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Wspomnienie dawnych dzieł i zwycięstw Boga",
+      "startVerse": 1,
+      "endVerse": 8
+    },
+    {
+      "title": "Gorycz klęski, rozproszenia i szyderstwa narodów",
+      "startVerse": 9,
+      "endVerse": 16
+    },
+    {
+      "title": "Wierność przymierzu w cierpieniu i wołanie o ratunek",
+      "startVerse": 17,
+      "endVerse": 26
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.44.1",
+      "number": 1,
+      "text": "Boże, słyszeliśmy na własne uszy, opowiadali nam nasi ojcowie o dziele, którego dokonałeś za ich dni, za dni dawnych.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa44.rz8_36"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Wspomnienie dawnych dzieł i zwycięstw Boga",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.44.2",
+      "number": 2,
+      "text": "Ty Swoją ręką wypędziłeś narody, a ich zasadziłeś; dotknąłeś ludy, a im dałeś się rozkrzewić.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa44.rz8_36"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Wspomnienie dawnych dzieł i zwycięstw Boga"
+    },
+    {
+      "id": "PSA.44.3",
+      "number": 3,
+      "text": "Bo nie swoim mieczem posiedli ziemię i nie ich ramię ich wybawiło, lecz Twoja prawica, Twoje ramię i światło Twojego oblicza — bo miałeś w nich upodobanie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa44.rz8_36"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Wspomnienie dawnych dzieł i zwycięstw Boga"
+    },
+    {
+      "id": "PSA.44.4",
+      "number": 4,
+      "text": "Ty sam jesteś moim Królem, Boże — rozkaż, by przyszło wybawienie dla Jakuba!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa44.rz8_36"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Wspomnienie dawnych dzieł i zwycięstw Boga"
+    },
+    {
+      "id": "PSA.44.5",
+      "number": 5,
+      "text": "W Tobie rozbijemy naszych przeciwników, w Twoim imieniu podepczemy tych, którzy powstają przeciw nam.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa44.rz8_36"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Wspomnienie dawnych dzieł i zwycięstw Boga"
+    },
+    {
+      "id": "PSA.44.6",
+      "number": 6,
+      "text": "Bo nie w swoim łuku pokładam ufność i mój miecz mnie nie wybawi —",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa44.rz8_36"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Wspomnienie dawnych dzieł i zwycięstw Boga"
+    },
+    {
+      "id": "PSA.44.7",
+      "number": 7,
+      "text": "to Ty wybawiłeś nas od naszych przeciwników i okryłeś wstydem tych, którzy nas nienawidzą.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa44.rz8_36"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Wspomnienie dawnych dzieł i zwycięstw Boga"
+    },
+    {
+      "id": "PSA.44.8",
+      "number": 8,
+      "text": "W Bogu chlubimy się przez cały dzień i Twoje imię będziemy wysławiać na wieki. Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa44.rz8_36"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Wspomnienie dawnych dzieł i zwycięstw Boga"
+    },
+    {
+      "id": "PSA.44.9",
+      "number": 9,
+      "text": "A jednak odrzuciłeś nas i okryłeś hańbą, i nie wyruszasz już z naszymi wojskami!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa44.rz8_36"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Gorycz klęski, rozproszenia i szyderstwa narodów",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.44.10",
+      "number": 10,
+      "text": "Sprawiasz, że cofamy się przed przeciwnikiem, a ci, którzy nas nienawidzą, łupią nas dla siebie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.10"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa44.rz8_36"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Gorycz klęski, rozproszenia i szyderstwa narodów"
+    },
+    {
+      "id": "PSA.44.11",
+      "number": 11,
+      "text": "Wydajesz nas jak owce na rzeź i rozproszyłeś nas wśród narodów.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.11"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa44.rz8_36"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Gorycz klęski, rozproszenia i szyderstwa narodów"
+    },
+    {
+      "id": "PSA.44.12",
+      "number": 12,
+      "text": "Sprzedajesz Swój lud za bezcen i nie podniosłeś ich ceny.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.12"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa44.rz8_36"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Gorycz klęski, rozproszenia i szyderstwa narodów"
+    },
+    {
+      "id": "PSA.44.13",
+      "number": 13,
+      "text": "Czynisz nas zniewagą dla naszych sąsiadów, pośmiewiskiem i wzgardą dla otoczenia.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.13"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa44.rz8_36"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Gorycz klęski, rozproszenia i szyderstwa narodów"
+    },
+    {
+      "id": "PSA.44.14",
+      "number": 14,
+      "text": "Czynisz nas przysłowiem wśród narodów, powodem potrząsania głową wśród ludów.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.14"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa44.rz8_36"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Gorycz klęski, rozproszenia i szyderstwa narodów"
+    },
+    {
+      "id": "PSA.44.15",
+      "number": 15,
+      "text": "Przez cały dzień moja hańba jest przede mną, a wstyd okrył moją twarz —",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.15"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa44.rz8_36"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Gorycz klęski, rozproszenia i szyderstwa narodów"
+    },
+    {
+      "id": "PSA.44.16",
+      "number": 16,
+      "text": "od głosu urągającego i bluźniercy, przed obliczem wroga i mściciela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.16"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa44.rz8_36"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Gorycz klęski, rozproszenia i szyderstwa narodów"
+    },
+    {
+      "id": "PSA.44.17",
+      "number": 17,
+      "text": "Wszystko to spadło na nas, a przecież nie zapomnieliśmy o Tobie i nie sprzeniewierzyliśmy się Twojemu przymierzu!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.17"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa44.rz8_36"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Wierność przymierzu w cierpieniu i wołanie o ratunek",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.44.18",
+      "number": 18,
+      "text": "Nasze serce nie cofnęło się wstecz ani nasze kroki nie zboczyły z Twojej ścieżki —",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.18"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa44.rz8_36"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Wierność przymierzu w cierpieniu i wołanie o ratunek"
+    },
+    {
+      "id": "PSA.44.19",
+      "number": 19,
+      "text": "a jednak zmiażdżyłeś nas w miejscu szakali i okryłeś nas mrokiem śmierci.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.19"
+      ],
+      "variants": [
+        "variant.PSA.44.19.tannim"
+      ],
+      "studyRefs": [
+        "study.psa44.rz8_36"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Wierność przymierzu w cierpieniu i wołanie o ratunek"
+    },
+    {
+      "id": "PSA.44.20",
+      "number": 20,
+      "text": "Gdybyśmy zapomnieli imienia naszego Boga i wyciągnęli dłonie do obcego boga —",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.20"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa44.taalumot_lev"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Wierność przymierzu w cierpieniu i wołanie o ratunek"
+    },
+    {
+      "id": "PSA.44.21",
+      "number": 21,
+      "text": "czyż Bóg by tego nie wybadał? Przecież On zna tajemnice serca!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.21"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa44.taalumot_lev"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Wierność przymierzu w cierpieniu i wołanie o ratunek"
+    },
+    {
+      "id": "PSA.44.22",
+      "number": 22,
+      "text": "To z powodu Ciebie zabijają nas przez cały dzień; policzono nas jak owce przeznaczone na rzeź.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.22"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa44.rz8_36"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Wierność przymierzu w cierpieniu i wołanie o ratunek",
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.44.23",
+      "number": 23,
+      "text": "Obudź się! Czemu śpisz, Panie? Przebudź się, nie odrzucaj nas na zawsze!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.23"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa44.rz8_36"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Wierność przymierzu w cierpieniu i wołanie o ratunek"
+    },
+    {
+      "id": "PSA.44.24",
+      "number": 24,
+      "text": "Czemu ukrywasz Swoje oblicze, zapominasz o naszej niedoli i naszym ucisku?",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.24"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa44.rz8_36"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Wierność przymierzu w cierpieniu i wołanie o ratunek"
+    },
+    {
+      "id": "PSA.44.25",
+      "number": 25,
+      "text": "Bo nasza dusza zapadła się w proch, a nasze ciało przywarło do ziemi.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.25"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa44.rz8_36"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Wierność przymierzu w cierpieniu i wołanie o ratunek"
+    },
+    {
+      "id": "PSA.44.26",
+      "number": 26,
+      "text": "Powstań nam na pomoc i wykup nas ze względu na Twoją łaskę!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.44.26"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa44.rz8_36"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.44.1-26"
+      ],
+      "pericope": "Wierność przymierzu w cierpieniu i wołanie o ratunek"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.44.0",
+      "verseId": "PSA.44.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ לִבְנֵי קֹרַח מַשְׂכִּיל",
+      "transliteration": "lamnaṣēaḥ livnê qōraḥ maśkîl",
+      "literalGloss": "do prowadzący chór · do syn · Korach · maskil (pieśń pouczająca)",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.1",
+      "verseId": "PSA.44.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֱלֹהִים בְּאָזְנֵינוּ שָׁמַעְנוּ אֲבוֹתֵינוּ סִפְּרוּ לָנוּ פֹּעַל פָּעַלְתָּ בִימֵיהֶם בִּימֵי קֶדֶם",
+      "transliteration": "’ĕlōhîm bə’āzənênû šāma‘nû ’ăvôtênû sipərû lānû pō‘al pā‘altā vîmêhem bîmê qedem",
+      "literalGloss": "Bóg · w ucho · słuchać/słyszeć · ojciec · pisarz · do · czyn/dzieło · czynić/działać · w dzień · w dzień · dawne czasy / prastarość",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.2",
+      "verseId": "PSA.44.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַתָּה יָדְךָ גּוֹיִם הוֹרַשְׁתָּ וַתִּטָּעֵם תָּרַע לְאֻמִּים וַתְּשַׁלְּחֵם",
+      "transliteration": "’atâ yādəḵā gôyim hôraštā watiṭā‘ēm tāra‘ lə’umîm watəšaləḥēm",
+      "literalGloss": "ty · ręka · naród · posiąść · i zasadzić · być złym · naród/lud · i posyłać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.3",
+      "verseId": "PSA.44.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי לֹא בְחַרְבָּם יָרְשׁוּ אָרֶץ וּזְרוֹעָם לֹא הוֹשִׁיעָה לָּמוֹ כִּי יְמִינְךָ וּזְרוֹעֲךָ וְאוֹר פָּנֶיךָ כִּי רְצִיתָם",
+      "transliteration": "kî lō vəḥarbām yārəšû ’āreṣ ûzərô‘ām lō hôšî‘â lāmô kî yəmînəḵā ûzərô‘ăḵā wəôr pānêḵā kî rəṣîtām",
+      "literalGloss": "bo/że/gdy · nie · w miecz · posiąść · ziemia/kraj · i ramię · nie · wybawić · do · bo/że/gdy · prawica · i ramię · i światło · oblicze/przed · bo/że/gdy · upodobać sobie/zechcieć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.4",
+      "verseId": "PSA.44.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַתָּה הוּא מַלְכִּי אֱלֹהִים צַוֵּה יְשׁוּעוֹת יַעֲקֹב",
+      "transliteration": "’atâ hû malkî ’ĕlōhîm ṣawēh yəšû‘ôt ya‘ăqōv",
+      "literalGloss": "ty · on/ona/to · król · Bóg · nakazać · zbawienie/wybawienie · Jakub",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.5",
+      "verseId": "PSA.44.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בְּךָ צָרֵינוּ נְנַגֵּחַ בְּשִׁמְךָ נָבוּס קָמֵינוּ",
+      "transliteration": "bəḵā ṣārênû nənagēaḥ bəšimḵā nāvûs qāmênû",
+      "literalGloss": "w · ucisk/przeciwnik · zetrzeć rogami / pokonać · w imię · deptać · wstać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.6",
+      "verseId": "PSA.44.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי לֹא בְקַשְׁתִּי אֶבְטָח וְחַרְבִּי לֹא תוֹשִׁיעֵנִי",
+      "transliteration": "kî lō vəqaštî ’evṭāḥ wəḥarbî lō tôšî‘ēnî",
+      "literalGloss": "bo/że/gdy · nie · w łuk · ufać · i miecz · nie · wybawić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.7",
+      "verseId": "PSA.44.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי הוֹשַׁעְתָּנוּ מִצָּרֵינוּ וּמְשַׂנְאֵינוּ הֱבִישׁוֹתָ",
+      "transliteration": "kî hôša‘tānû miṣārênû ûməśan’ênû hĕvîšôtā",
+      "literalGloss": "bo/że/gdy · wybawić · z ucisk/przeciwnik · i nienawidzić · zawstydzić się",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.8",
+      "verseId": "PSA.44.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בֵּאלֹהִים הִלַּלְנוּ כָל הַיּוֹם וְשִׁמְךָ לְעוֹלָם נוֹדֶה סֶלָה",
+      "transliteration": "bēlōhîm hilalnû ḵāl hayôm wəšimḵā lə‘ôlām nôdeh selâ",
+      "literalGloss": "w Bóg · chwalić · wszystko/każdy · dzień · i imię · do wieczność/na wieki · dziękować/wysławiać · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.9",
+      "verseId": "PSA.44.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַף זָנַחְתָּ וַתַּכְלִימֵנוּ וְלֹא תֵצֵא בְּצִבְאוֹתֵינוּ",
+      "transliteration": "’af zānaḥtā wataḵlîmēnû wəlō tēṣē bəṣivôtênû",
+      "literalGloss": "także · odrzucić · i zostać zawstydzonym · i nie · wychodzić · w zastęp/wojsko",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.10",
+      "verseId": "PSA.44.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תְּשִׁיבֵנוּ אָחוֹר מִנִּי צָר וּמְשַׂנְאֵינוּ שָׁסוּ לָמוֹ",
+      "transliteration": "təšîvēnû ’āḥôr minî ṣār ûməśan’ênû šāsû lāmô",
+      "literalGloss": "wracać · wstecz/tył · z/od · ucisk/przeciwnik · i nienawidzić · złupić / ograbić · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.11",
+      "verseId": "PSA.44.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תִּתְּנֵנוּ כְּצֹאן מַאֲכָל וּבַגּוֹיִם זֵרִיתָנוּ",
+      "transliteration": "titənēnû kəṣōn ma’ăḵāl ûvagôyim zērîtānû",
+      "literalGloss": "dawać · jak owce/trzoda · pokarm / rzeź · i w naród · rozproszyć / rozrzucić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.12",
+      "verseId": "PSA.44.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תִּמְכֹּר עַמְּךָ בְלֹא הוֹן וְלֹא רִבִּיתָ בִּמְחִירֵיהֶם",
+      "transliteration": "timkōr ‘aməḵā vəlō hôn wəlō ribîtā bimḥîrêhem",
+      "literalGloss": "sprzedać · lud · w nie · bogactwo / cena · i nie · pomnożyć · w cena / zapłata",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.13",
+      "verseId": "PSA.44.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תְּשִׂימֵנוּ חֶרְפָּה לִשְׁכֵנֵינוּ לַעַג וָקֶלֶס לִסְבִיבוֹתֵינוּ",
+      "transliteration": "təśîmēnû ḥerpâ lišḵēnênû la‘ag wāqeles lisvîvôtênû",
+      "literalGloss": "kłaść/ustanowić · zniewaga/hańba · do sąsiad · pośmiewisko / szyderstwo · i szyderstwo / wzgarda · do wokół",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.14",
+      "verseId": "PSA.44.14",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תְּשִׂימֵנוּ מָשָׁל בַּגּוֹיִם מְנוֹד רֹאשׁ בַּל אֻמִּים",
+      "transliteration": "təśîmēnû māšāl bagôyim mənôd rōš bal ’umîm",
+      "literalGloss": "kłaść/ustanowić · przysłowie / pośmiewisko · w naród · potrząsanie głową · głowa · naród/lud · naród/lud",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.15",
+      "verseId": "PSA.44.15",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כָּל הַיּוֹם כְּלִמָּתִי נֶגְדִּי וּבֹשֶׁת פָּנַי כִּסָּתְנִי",
+      "transliteration": "kāl hayôm kəlimātî negdî ûvōšet pānay kisātənî",
+      "literalGloss": "wszystko/każdy · dzień · hańba/zniewaga · przed · i wstyd/hańba · oblicze/przed · okryć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.16",
+      "verseId": "PSA.44.16",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִקּוֹל מְחָרֵף וּמְגַדֵּף מִפְּנֵי אוֹיֵב וּמִתְנַקֵּם",
+      "transliteration": "miqôl məḥārēf ûməgadēf mipənê ’ôyēv ûmitnaqēm",
+      "literalGloss": "z głos · urągać / znieważać · i bluźnierca / urągający · z oblicze/przed · wróg · i mściciel/mścić się",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.17",
+      "verseId": "PSA.44.17",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כָּל זֹאת בָּאַתְנוּ וְלֹא שְׁכַחֲנוּךָ וְלֹא שִׁקַּרְנוּ בִּבְרִיתֶךָ",
+      "transliteration": "kāl zōt bā’atnû wəlō šəḵaḥănûḵā wəlō šiqarnû bivrîteḵā",
+      "literalGloss": "wszystko/każdy · ta/to · wchodzić/przychodzić · i nie · zapomnieć · i nie · sprzeniewierzyć się · w przymierze",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.18",
+      "verseId": "PSA.44.18",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לֹא נָסוֹג אָחוֹר לִבֵּנוּ וַתֵּט אֲשֻׁרֵינוּ מִנִּי אָרְחֶךָ",
+      "transliteration": "lō nāsôg ’āḥôr libēnû watēṭ ’ăšurênû minî ’ārəḥeḵā",
+      "literalGloss": "nie · cofnąć się/odstąpić · wstecz/tył · serce · i wyciągnąć · krok/ślad · z/od · ścieżka/szlak",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.19",
+      "verseId": "PSA.44.19",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי דִכִּיתָנוּ בִּמְקוֹם תַּנִּים וַתְּכַס עָלֵינוּ בְצַלְמָוֶת",
+      "transliteration": "kî dikîtānû bimqôm tanîm watəḵas ‘ālênû vəṣalmāwet",
+      "literalGloss": "bo/że/gdy · zgnębić/skruszyć · w miejsce · potwory morskie / wieloryby · i okryć · na/nad · w głęboki cień/mrok śmierci",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.20",
+      "verseId": "PSA.44.20",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אִם שָׁכַחְנוּ שֵׁם אֱלֹהֵינוּ וַנִּפְרֹשׂ כַּפֵּינוּ לְאֵל זָר",
+      "transliteration": "’im šāḵaḥnû šēm ’ĕlōhênû wanifrōś kapênû lə’ēl zār",
+      "literalGloss": "jeśli · zapomnieć · imię · Bóg · i rozciągnąć / wyciągnąć · dłoń · do Bóg/bóg · obcy / cudzy",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.21",
+      "verseId": "PSA.44.21",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הֲלֹא אֱלֹהִים יַחֲקָר זֹאת כִּי הוּא יֹדֵעַ תַּעֲלֻמוֹת לֵב",
+      "transliteration": "hălō ’ĕlōhîm yaḥăqār zōt kî hû yōdēa‘ ta‘ălumôt lēv",
+      "literalGloss": "nie · Bóg · wybadać / zgłębić · ta/to · bo/że/gdy · on/ona/to · wiedzieć/poznać · tajemnica / skrytość · serce",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.22",
+      "verseId": "PSA.44.22",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי עָלֶיךָ הֹרַגְנוּ כָל הַיּוֹם נֶחְשַׁבְנוּ כְּצֹאן טִבְחָה",
+      "transliteration": "kî ‘ālêḵā hōragnû ḵāl hayôm neḥšavnû kəṣōn ṭivḥâ",
+      "literalGloss": "bo/że/gdy · na/nad · zabić · wszystko/każdy · dzień · myśleć/zaliczyć · jak owce/trzoda · rzeź",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.23",
+      "verseId": "PSA.44.23",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עוּרָה לָמָּה תִישַׁן אֲדֹנָי הָקִיצָה אַל תִּזְנַח לָנֶצַח",
+      "transliteration": "‘ûrâ lāmâ tîšan ’ădōnāy hāqîṣâ ’al tiznaḥ lāneṣaḥ",
+      "literalGloss": "pobudzić · do co? · spać/zasnąć · Pan · obudzić się · nie (zakaz) · odrzucić · do na wieki",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.24",
+      "verseId": "PSA.44.24",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לָמָּה פָנֶיךָ תַסְתִּיר תִּשְׁכַּח עָנְיֵנוּ וְלַחֲצֵנוּ",
+      "transliteration": "lāmâ fānêḵā tastîr tiškaḥ ‘ānəyēnû wəlaḥăṣēnû",
+      "literalGloss": "do co? · oblicze/przed · ukryć · zapomnieć · niedola/utrapienie · i ucisk",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.25",
+      "verseId": "PSA.44.25",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי שָׁחָה לֶעָפָר נַפְשֵׁנוּ דָּבְקָה לָאָרֶץ בִּטְנֵנוּ",
+      "transliteration": "kî šāḥâ le‘āfār nafšēnû dāvəqâ lā’āreṣ biṭnēnû",
+      "literalGloss": "bo/że/gdy · ugiąć się / zapaść się · do proch/pył · dusza/życie · przywrzeć/przylgnąć · do ziemia/kraj · łono/brzuch",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.44.26",
+      "verseId": "PSA.44.26",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "קוּמָה עֶזְרָתָה לָּנוּ וּפְדֵנוּ לְמַעַן חַסְדֶּךָ",
+      "transliteration": "qûmâ ‘ezrātâ lānû ûfədēnû ləma‘an ḥasdeḵā",
+      "literalGloss": "wstać · pomoc/ratunek · do · i wykupić · aby/ze względu na · łaska/miłosierdzie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Psalm 44 jest wielkim lamentem wspólnoty w obliczu niezrozumiałej klęski i prześladowania mimo dochowania wierności przymierzu."
+    },
+    {
+      "number": 2,
+      "verse": 22,
+      "text": "Werset 22 cytuje apostoł Paweł w Rz 8,36, aby pokazać, że cierpienie wierzących nie oznacza odłączenia od miłości Chrystusa, lecz wpisuje się w historię wiernego ludu Bożego."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa44.rz8_36",
+      "term": "כִּי־עָלֶיךָ הֹרַגְנוּ כָל־הַיּוֹם (z powodu Ciebie zabijają nas przez cały dzień)",
+      "verseRefs": [
+        "PSA.44.22",
+        "PSA.44.26"
+      ],
+      "summary": "Psalm 44 rozbija uproszczony schemat, jakoby każde cierpienie było karą za ukryty grzech. Wierny lud cierpi „ze względu na Boga” — i właśnie ten werset przywołuje Paweł w Rz 8,36–39 przed triumfalnym wyznaniem, że nic nie odłączy nas od miłości Bożej."
+    },
+    {
+      "id": "study.psa44.taalumot_lev",
+      "term": "תַּעֲלֻמוֹת לֵב (ta‘ălumôṯ lēv — tajemnice serca)",
+      "verseRefs": [
+        "PSA.44.20",
+        "PSA.44.21"
+      ],
+      "summary": "Psalmista odwołuje się do Bożej wszechwiedzy jako jedynego bezstronnego świadka wierności: przed ludźmi można przegrać, ale Bóg zna najgłębsze tajemnice ludzkiego serca."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.44.19.tannim",
+      "verseId": "PSA.44.19",
+      "title": "Ps 44,19 (MT 44,20): בִּמְקוֹם תַּנִּים („w miejscu szakali”)",
+      "note": "W tekstach biblijnych תַּנִּים oznacza szakale (zamieszkujące ruiny i pustkowia, por. Iz 13,22; Jr 9,10), choć formalnie zbiega się z liczbą mnogą od תַּנִּין („smok / potwór morski”). Kontekst ruiny i rozproszenia przemawia za przekładem „w miejscu szakali”."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.44.1-26",
+      "verseRange": "1–26",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Co podtrzymuje Twoją wierność Bogu, gdy przychodzi trudność, której nie potrafisz wytłumaczyć, a niebo wydaje się milczeć?",
+      "guidance": "Psalm 44 uczy odwagi modlitwy bez fałszywego udawania. Nawet gdy Bóg zdaje się „spać”, psalmista nie odchodzi do obcych bożków, lecz woła właśnie do Niego: „Wykup nas ze względu na Twoją łaskę!”.",
+      "prayerFocus": "Panie, Ty znasz tajemnice mojego serca. Gdy nie rozumiem swoich prób, strzeż mnie od odstępstwa i przyjdź mi z pomocą ze względu na Twoją wierną łaskę."
+    }
+  ]
+}

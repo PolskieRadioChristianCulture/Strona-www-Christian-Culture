@@ -1,0 +1,445 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 60",
+  "chapter": 60,
+  "chapterTitle": "Psalm 60",
+  "expectedVerseCount": 12,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Na melodię „Lilia świadectwa” (Szuszan-Edut). Pieśń (miktam) Dawida do nauczania, gdy walczył z Aram-Naharaim i Aram-Soba, a Joab powrócił i pobił Edomitów w Dolinie Soli — dwanaście tysięcy.",
+    "hebrewFocus": "לַמְנַצֵּחַ עַל שׁוּשַׁן עֵדוּת מִכְתָּם לְדָוִד לְלַמֵּד בְּהַצּוֹתוֹ אֶת אֲרַם נַהֲרַיִם וְאֶת אֲרַם צוֹבָה וַיָּשָׁב יוֹאָב וַיַּךְ אֶת אֱדוֹם בְּגֵיא מֶלַח שְׁנֵים עָשָׂר אָלֶף",
+    "transliteration": "lamnaṣēaḥ ‘al šûšan ‘ēdût miḵtām lədāwid ləlamēd bəhaṣôtô ’et ’ăram nahărayim wə’et ’ăram ṣôvâ wayāšāv yô’āv wayaḵ ’et ’ĕdôm bəgê melaḥ šənêm ‘āśār ’ālef",
+    "literalGloss": "do prowadzący chór · na/nad · Szuszan-Edut (lilia świadectwa) · Szuszan-Edut (lilia świadectwa) · miktam (pieśń) · do Dawid · do uczyć się · w walczyć / spierać się · (dopełnienie) · Aram-Naharaim · Aram-Naharaim · i (dopełnienie) · Aram-Soba · Aram-Soba · i wracać · Joab · i uderzyć/pobić · (dopełnienie) · Edom · w dolina · Sól (Dolina Soli) · dwa · -naście · tysiąc",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Lament po bolesnym wstrząsie i sztandar dla bojących się Boga",
+      "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Wyrocznia Boga w Jego świątyni i ufność silniejsza niż pomoc ludzka",
+      "startVerse": 6,
+      "endVerse": 12
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.60.1",
+      "number": 1,
+      "text": "Boże, odrzuciłeś nas, uczyniłeś w nas wyłom, rozgniewałeś się — przywróć nas z powrotem!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.60.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa60.beelohim_naaseh_chajil"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.60.1-12"
+      ],
+      "pericope": "Lament po bolesnym wstrząsie i sztandar dla bojących się Boga",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.60.2",
+      "number": 2,
+      "text": "Wstrząsnąłeś ziemią i rozszczepiłeś ją; ulecz jej pęknięcia, bo się chwieje!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.60.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa60.beelohim_naaseh_chajil"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.60.1-12"
+      ],
+      "pericope": "Lament po bolesnym wstrząsie i sztandar dla bojących się Boga"
+    },
+    {
+      "id": "PSA.60.3",
+      "number": 3,
+      "text": "Dałeś Swemu ludowi doświadczyć ciężkiej próby; napoiłeś nas winem odurzenia.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.60.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa60.beelohim_naaseh_chajil"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.60.1-12"
+      ],
+      "pericope": "Lament po bolesnym wstrząsie i sztandar dla bojących się Boga"
+    },
+    {
+      "id": "PSA.60.4",
+      "number": 4,
+      "text": "Dałeś bojącym się Ciebie sztandar, aby się wzniósł dla sprawy prawdy! Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.60.4"
+      ],
+      "variants": [
+        "variant.PSA.60.4.qoszet"
+      ],
+      "studyRefs": [
+        "study.psa60.beelohim_naaseh_chajil"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.60.1-12"
+      ],
+      "pericope": "Lament po bolesnym wstrząsie i sztandar dla bojących się Boga"
+    },
+    {
+      "id": "PSA.60.5",
+      "number": 5,
+      "text": "Aby zostali ocaleni Twoi umiłowani — wybaw Swoją prawicą i wysłuchaj mnie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.60.5"
+      ],
+      "variants": [
+        "variant.PSA.60.5.kq"
+      ],
+      "studyRefs": [
+        "study.psa60.beelohim_naaseh_chajil"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.60.1-12"
+      ],
+      "pericope": "Lament po bolesnym wstrząsie i sztandar dla bojących się Boga",
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.60.6",
+      "number": 6,
+      "text": "Bóg przemówił w Swojej świętości: „Rozraduję się! Rozdzielę Sychem i wymierzę dolinę Sukkot!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.60.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa60.beelohim_naaseh_chajil"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.60.1-12"
+      ],
+      "pericope": "Wyrocznia Boga w Jego świątyni i ufność silniejsza niż pomoc ludzka",
+      "paragraphStart": true,
+      "footnoteRef": 3
+    },
+    {
+      "id": "PSA.60.7",
+      "number": 7,
+      "text": "Mój jest Gilead i Mój jest Manasses, Efraim jest hełmem Mojej głowy, a Juda Moim berłem.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.60.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa60.beelohim_naaseh_chajil"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.60.1-12"
+      ],
+      "pericope": "Wyrocznia Boga w Jego świątyni i ufność silniejsza niż pomoc ludzka"
+    },
+    {
+      "id": "PSA.60.8",
+      "number": 8,
+      "text": "Moab jest misą do mycia Moich nóg, na Edom rzucę Mój sandał, a nad Filisteą wzniosę okrzyk triumfu!”",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.60.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa60.beelohim_naaseh_chajil"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.60.1-12"
+      ],
+      "pericope": "Wyrocznia Boga w Jego świątyni i ufność silniejsza niż pomoc ludzka"
+    },
+    {
+      "id": "PSA.60.9",
+      "number": 9,
+      "text": "Któż zaprowadzi mnie do warownego miasta? Któż poprowadzi mnie aż do Edomu?",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.60.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa60.beelohim_naaseh_chajil"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.60.1-12"
+      ],
+      "pericope": "Wyrocznia Boga w Jego świątyni i ufność silniejsza niż pomoc ludzka"
+    },
+    {
+      "id": "PSA.60.10",
+      "number": 10,
+      "text": "Czyż nie Ty, Boże, który nas odrzuciłeś i nie wyruszasz już, Boże, z naszymi wojskami?",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.60.10"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa60.beelohim_naaseh_chajil"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.60.1-12"
+      ],
+      "pericope": "Wyrocznia Boga w Jego świątyni i ufność silniejsza niż pomoc ludzka"
+    },
+    {
+      "id": "PSA.60.11",
+      "number": 11,
+      "text": "Udziel nam pomocy przeciw nieprzyjacielowi, bo daremny jest ratunek ludzki!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.60.11"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa60.beelohim_naaseh_chajil"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.60.1-12"
+      ],
+      "pericope": "Wyrocznia Boga w Jego świątyni i ufność silniejsza niż pomoc ludzka"
+    },
+    {
+      "id": "PSA.60.12",
+      "number": 12,
+      "text": "W Bogu dokonamy potężnych czynów, a On sam podepcze naszych nieprzyjaciół!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.60.12"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa60.beelohim_naaseh_chajil"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.60.1-12"
+      ],
+      "pericope": "Wyrocznia Boga w Jego świątyni i ufność silniejsza niż pomoc ludzka"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.60.0",
+      "verseId": "PSA.60.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ עַל שׁוּשַׁן עֵדוּת מִכְתָּם לְדָוִד לְלַמֵּד בְּהַצּוֹתוֹ אֶת אֲרַם נַהֲרַיִם וְאֶת אֲרַם צוֹבָה וַיָּשָׁב יוֹאָב וַיַּךְ אֶת אֱדוֹם בְּגֵיא מֶלַח שְׁנֵים עָשָׂר אָלֶף",
+      "transliteration": "lamnaṣēaḥ ‘al šûšan ‘ēdût miḵtām lədāwid ləlamēd bəhaṣôtô ’et ’ăram nahărayim wə’et ’ăram ṣôvâ wayāšāv yô’āv wayaḵ ’et ’ĕdôm bəgê melaḥ šənêm ‘āśār ’ālef",
+      "literalGloss": "do prowadzący chór · na/nad · Szuszan-Edut (lilia świadectwa) · Szuszan-Edut (lilia świadectwa) · miktam (pieśń) · do Dawid · do uczyć się · w walczyć / spierać się · (dopełnienie) · Aram-Naharaim · Aram-Naharaim · i (dopełnienie) · Aram-Soba · Aram-Soba · i wracać · Joab · i uderzyć/pobić · (dopełnienie) · Edom · w dolina · Sól (Dolina Soli) · dwa · -naście · tysiąc",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.60.1",
+      "verseId": "PSA.60.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֱלֹהִים זְנַחְתָּנוּ פְרַצְתָּנוּ אָנַפְתָּ תְּשׁוֹבֵב לָנוּ",
+      "transliteration": "’ĕlōhîm zənaḥtānû fəraṣtānû ’ānaftā təšôvēv lānû",
+      "literalGloss": "Bóg · odrzucić · wyłom uczynić / rozproszyć · rozgniewać się · wracać · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.60.2",
+      "verseId": "PSA.60.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הִרְעַשְׁתָּה אֶרֶץ פְּצַמְתָּהּ רְפָה שְׁבָרֶיהָ כִי מָטָה",
+      "transliteration": "hir‘aštâ ’ereṣ pəṣamtāh rəfâ šəvārêhā ḵî māṭâ",
+      "literalGloss": "zatrząść się · ziemia/kraj · rozłupać / rozszczepić · uzdrowić · szczelina / złamanie · bo/że/gdy · zachwiać się",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.60.3",
+      "verseId": "PSA.60.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הִרְאִיתָה עַמְּךָ קָשָׁה הִשְׁקִיתָנוּ יַיִן תַּרְעֵלָה",
+      "transliteration": "hir’îtâ ‘aməḵā qāšâ hišqîtānû yayin tar‘ēlâ",
+      "literalGloss": "widzieć · lud · twardy / ciężki · napoić · wino · odurzenie / zachwianie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.60.4",
+      "verseId": "PSA.60.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "נָתַתָּה לִּירֵאֶיךָ נֵּס לְהִתְנוֹסֵס מִפְּנֵי קֹשֶׁט סֶלָה",
+      "transliteration": "nātatâ lîrē’êḵā nēs ləhitnôsēs mipənê qōšeṭ selâ",
+      "literalGloss": "dawać · do bojący się · sztandar / znak · do uciekać · z oblicze/przed · prawda / łuk · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.60.5",
+      "verseId": "PSA.60.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לְמַעַן יֵחָלְצוּן יְדִידֶיךָ הוֹשִׁיעָה יְמִינְךָ וַעֲנֵנִי",
+      "transliteration": "ləma‘an yēḥāləṣûn yədîdêḵā hôšî‘â yəmînəḵā wa‘ănēnî",
+      "literalGloss": "aby/ze względu na · wyrwać/ocalić · miłość / umiłowany · wybawić · prawica · i odpowiedzieć / wysłuchać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb; Ketiv ועננו / Qere וַעֲנֵנִי)"
+    },
+    {
+      "id": "original.PSA.60.6",
+      "verseId": "PSA.60.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֱלֹהִים דִּבֶּר בְּקָדְשׁוֹ אֶעְלֹזָה אֲחַלְּקָה שְׁכֶם וְעֵמֶק סֻכּוֹת אֲמַדֵּד",
+      "transliteration": "’ĕlōhîm diber bəqādəšô ’e‘lōzâ ’ăḥaləqâ šəḵem wə‘ēmeq sukôt ’ămadēd",
+      "literalGloss": "Bóg · mówić · w świętość · rozradować się · schlebiać/gładzić · Sychem · i dolina · Sukkot · wymierzyć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.60.7",
+      "verseId": "PSA.60.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לִי גִלְעָד וְלִי מְנַשֶּׁה וְאֶפְרַיִם מָעוֹז רֹאשִׁי יְהוּדָה מְחֹקְקִי",
+      "transliteration": "lî gil‘ād wəlî mənašeh wə’efrayim mā‘ôz rōšî yəhûdâ məḥōqəqî",
+      "literalGloss": "do · Gilead · i do · Manasses · i Efraim · twierdza/warownia · głowa · Juda · berło / prawodawca",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.60.8",
+      "verseId": "PSA.60.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מוֹאָב סִיר רַחְצִי עַל אֱדוֹם אַשְׁלִיךְ נַעֲלִי עָלַי פְּלֶשֶׁת הִתְרֹעָעִי",
+      "transliteration": "mô’āv sîr raḥṣî ‘al ’ĕdôm ’ašlîḵ na‘ălî ‘ālay pəlešet hitrō‘ā‘î",
+      "literalGloss": "Moab · kocioł / garnek · misa do mycia · na/nad · Edom · rzucić · sandał · na/nad · Filistea · wznosić okrzyk radości",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.60.9",
+      "verseId": "PSA.60.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִי יֹבִלֵנִי עִיר מָצוֹר מִי נָחַנִי עַד אֱדוֹם",
+      "transliteration": "mî yōvilēnî ‘îr māṣôr mî nāḥanî ‘ad ’ĕdôm",
+      "literalGloss": "kto? · prowadzić / przywieść · miasto · oblężenie/twierdza · kto? · prowadzić · aż do · Edom",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.60.10",
+      "verseId": "PSA.60.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הֲלֹא אַתָּה אֱלֹהִים זְנַחְתָּנוּ וְלֹא תֵצֵא אֱלֹהִים בְּצִבְאוֹתֵינוּ",
+      "transliteration": "hălō ’atâ ’ĕlōhîm zənaḥtānû wəlō tēṣē ’ĕlōhîm bəṣivôtênû",
+      "literalGloss": "nie · ty · Bóg · odrzucić · i nie · wychodzić · Bóg · w zastęp/wojsko",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.60.11",
+      "verseId": "PSA.60.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הָבָה לָּנוּ עֶזְרָת מִצָּר וְשָׁוְא תְּשׁוּעַת אָדָם",
+      "transliteration": "hāvâ lānû ‘ezrāt miṣār wəšāwə təšû‘at ’ādām",
+      "literalGloss": "oddać/dać · do · pomoc/ratunek · z ucisk/przeciwnik · i fałsz/marność · wybawienie/zbawienie · człowiek (Adam)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.60.12",
+      "verseId": "PSA.60.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בֵּאלֹהִים נַעֲשֶׂה חָיִל וְהוּא יָבוּס צָרֵינוּ",
+      "transliteration": "bēlōhîm na‘ăśeh ḥāyil wəhû yāvûs ṣārênû",
+      "literalGloss": "w Bóg · czynić/robić · moc/wojsko · i on/ona/to · deptać · ucisk/przeciwnik",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Nagłówek osadza psalm w kampaniach Dawida przeciw Aramejczykom i Edomowi (2 Sm 8,1–14; 1 Krn 18,12). Wersety 5–12 powracają niemal dosłownie w drugiej części Ps 108,6–13."
+    },
+    {
+      "number": 2,
+      "verse": 5,
+      "text": "Hebrajskie Ketiv/Qere: Ketiv ועננו („wysłuchaj nas”) vs Qere וַעֲנֵנִי („wysłuchaj mnie”), przyjęte zgodnie z WLC."
+    },
+    {
+      "number": 3,
+      "verse": 6,
+      "text": "W w. 6–8 Bóg przemawia jako suwerenny Król nad całą ziemią obiecaną i sąsiednimi ludami: „rzucenie sandała” (w. 8) to starożytny gest przejęcia prawa własności."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa60.beelohim_naaseh_chajil",
+      "term": "בֵּאלֹהִים נַעֲשֶׂה־חָיִל (W Bogu dokonamy potężnych czynów)",
+      "verseRefs": [
+        "PSA.60.11",
+        "PSA.60.12"
+      ],
+      "summary": "Psalm 60 pokazuje, że nawet po dotkliwej porażce lud Boży nie szuka ratunku w samych ludzkich kalkulacjach („daremny jest ratunek ludzki”, w. 11), lecz opiera się na słowie Boga wypowiedzianym w Jego świątyni (w. 6)."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.60.4.qoszet",
+      "verseId": "PSA.60.4",
+      "title": "Ps 60,4 (MT 60,6): WLC מִפְּנֵי קֹשֶׁט („dla sprawy prawdy” vs LXX „przed łukiem”)",
+      "note": "Rzadkie słowo קֹשֶׁט znaczy w języku hebrajskim i aramejskim „prawda” (por. Prz 22,21), choć LXX i część przekładów odczytują je jako „łuk” (קֶשֶׁת — „aby ujść przed łukiem”). Przekład BCC zachowuje wokalizację WLC: „aby się wzniósł dla sprawy prawdy”."
+    },
+    {
+      "id": "variant.PSA.60.5.kq",
+      "verseId": "PSA.60.5",
+      "title": "Ps 60,5 (MT 60,7): Ketiv ועננו vs Qere וַעֲנֵנִי",
+      "note": "Ketiv ועננו („wysłuchaj nas”, 1 os. lm.) vs Qere וַעֲנֵנִי („wysłuchaj mnie”, 1 os. lp., zbieżne z głosem króla-dowódcy w w. 9). Przekład BCC podąża za Qere z WLC."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.60.1-12",
+      "verseRange": "1–12",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Kiedy ludzkie plany i siły zawodzą, czy potrafisz szczerze uznać: „daremny jest ratunek ludzki”, i wyruszyć naprzód w przekonaniu, że „w Bogu dokonamy potężnych czynów”?",
+      "guidance": "Psalm 60 nie zataja porażek ani pęknięć — przynosi je Bogu do uleczenia (w. 2). Zwycięstwo nie płynie z ludzkiej przewagi, lecz z posłuszeństwa Bożemu słowu.",
+      "prayerFocus": "Boże, ulecz pęknięcia w moim życiu i wspólnocie. Nie chcę opierać się na zawodnym ludzkim ratunku — proszę, idź z nami, bo tylko w Tobie możemy czynić wielkie rzeczy."
+    }
+  ]
+}

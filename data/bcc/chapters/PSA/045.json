@@ -1,0 +1,576 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 45",
+  "chapter": 45,
+  "chapterTitle": "Psalm 45",
+  "expectedVerseCount": 17,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Na melodię „Lilie” (Szoszannim). Synów Koracha. Pieśń pouczająca (maskil). Pieśń miłości.",
+    "hebrewFocus": "לַמְנַצֵּחַ עַל שֹׁשַׁנִּים לִבְנֵי קֹרַח מַשְׂכִּיל שִׁיר יְדִידֹת",
+    "transliteration": "lamnaṣēaḥ ‘al šōšanîm livnê qōraḥ maśkîl šîr yədîdōt",
+    "literalGloss": "do prowadzący chór · na/nad · Szoszannim (lilie) · do syn · Korach · maskil (pieśń pouczająca) · pieśń · miłość / umiłowany",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Chwała Króla sprawiedliwości i Jego wiecznego tronu",
+      "startVerse": 1,
+      "endVerse": 9
+    },
+    {
+      "title": "Oblubienica wprowadzona z radością do pałacu Króla",
+      "startVerse": 10,
+      "endVerse": 17
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.45.1",
+      "number": 1,
+      "text": "Moje serce wezbrało pięknym słowem; mówię: moje dzieło jest dla Króla! Mój język jest jak pióro wprawnego pisarza.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.45.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa45.kisecha_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.45.1-17"
+      ],
+      "pericope": "Chwała Króla sprawiedliwości i Jego wiecznego tronu",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.45.2",
+      "number": 2,
+      "text": "Jesteś najpiękniejszy spośród synów ludzkich, wdzięk wylał się na Twoje wargi; dlatego Bóg pobłogosławił Cię na wieki!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.45.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa45.kisecha_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.45.1-17"
+      ],
+      "pericope": "Chwała Króla sprawiedliwości i Jego wiecznego tronu"
+    },
+    {
+      "id": "PSA.45.3",
+      "number": 3,
+      "text": "Przypasz Swój miecz do biodra, Mocarzu — Twój majestat i Twoją wspaniałość!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.45.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa45.kisecha_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.45.1-17"
+      ],
+      "pericope": "Chwała Króla sprawiedliwości i Jego wiecznego tronu"
+    },
+    {
+      "id": "PSA.45.4",
+      "number": 4,
+      "text": "W swojej wspaniałości ruszaj zwycięsko w imię prawdy, pokory i sprawiedliwości, a Twoja prawica nauczy Cię czynów budzących podziw.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.45.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa45.kisecha_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.45.1-17"
+      ],
+      "pericope": "Chwała Króla sprawiedliwości i Jego wiecznego tronu"
+    },
+    {
+      "id": "PSA.45.5",
+      "number": 5,
+      "text": "Twoje strzały są ostre — ludy padają pod Tobą — przeszywają serca wrogów Króla.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.45.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa45.kisecha_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.45.1-17"
+      ],
+      "pericope": "Chwała Króla sprawiedliwości i Jego wiecznego tronu"
+    },
+    {
+      "id": "PSA.45.6",
+      "number": 6,
+      "text": "Twój tron, Boże, trwa na wieki wieków; berłem prawości jest berło Twojego królestwa!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.45.6"
+      ],
+      "variants": [
+        "variant.PSA.45.6.elohim"
+      ],
+      "studyRefs": [
+        "study.psa45.kisecha_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.45.1-17"
+      ],
+      "pericope": "Chwała Króla sprawiedliwości i Jego wiecznego tronu",
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.45.7",
+      "number": 7,
+      "text": "Umiłowałeś sprawiedliwość, a znienawidziłeś niegodziwość; dlatego namaścił Cię Bóg, Twój Bóg, olejkiem radości bardziej niż Twoich towarzyszy.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.45.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa45.kisecha_elohim",
+        "study.psa45.szemen_sason"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.45.1-17"
+      ],
+      "pericope": "Chwała Króla sprawiedliwości i Jego wiecznego tronu"
+    },
+    {
+      "id": "PSA.45.8",
+      "number": 8,
+      "text": "Mirrą, aloesem i kasją pachną wszystkie Twoje szaty; z pałaców z kości słoniowej dźwięki strun Cię rozweselają.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.45.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa45.szemen_sason"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.45.1-17"
+      ],
+      "pericope": "Chwała Króla sprawiedliwości i Jego wiecznego tronu"
+    },
+    {
+      "id": "PSA.45.9",
+      "number": 9,
+      "text": "Córki królów są wśród Twoich dostojnych kobiet; po Twojej prawicy stanęła królowa w szczerym złocie z Ofiru.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.45.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa45.kisecha_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.45.1-17"
+      ],
+      "pericope": "Chwała Króla sprawiedliwości i Jego wiecznego tronu"
+    },
+    {
+      "id": "PSA.45.10",
+      "number": 10,
+      "text": "Posłuchaj, córko, spójrz i nakłoń swego ucha: zapomnij o swoim ludzie i o domu swego ojca,",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.45.10"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa45.kisecha_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.45.1-17"
+      ],
+      "pericope": "Oblubienica wprowadzona z radością do pałacu Króla",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.45.11",
+      "number": 11,
+      "text": "a Król zapragnie twojego piękna — bo On jest twoim Panem, więc oddaj Mu pokłon!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.45.11"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa45.kisecha_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.45.1-17"
+      ],
+      "pericope": "Oblubienica wprowadzona z radością do pałacu Króla"
+    },
+    {
+      "id": "PSA.45.12",
+      "number": 12,
+      "text": "Córka Tyru przyjdzie z darem; najbogatsi wśród ludu będą zabiegać o twoją przychylność.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.45.12"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa45.kisecha_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.45.1-17"
+      ],
+      "pericope": "Oblubienica wprowadzona z radością do pałacu Króla"
+    },
+    {
+      "id": "PSA.45.13",
+      "number": 13,
+      "text": "Pełna chwały jest córka królewska w swoich komnatach; ze złotych tkanin jest jej szata.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.45.13"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa45.kisecha_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.45.1-17"
+      ],
+      "pericope": "Oblubienica wprowadzona z radością do pałacu Króla"
+    },
+    {
+      "id": "PSA.45.14",
+      "number": 14,
+      "text": "W haftowanych szatach prowadzą ją do Króla; za nią idą panny, jej towarzyszki, przyprowadzone do Ciebie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.45.14"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa45.kisecha_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.45.1-17"
+      ],
+      "pericope": "Oblubienica wprowadzona z radością do pałacu Króla"
+    },
+    {
+      "id": "PSA.45.15",
+      "number": 15,
+      "text": "Prowadzone są wśród radości i wesela — wchodzą do pałacu Króla!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.45.15"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa45.kisecha_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.45.1-17"
+      ],
+      "pericope": "Oblubienica wprowadzona z radością do pałacu Króla"
+    },
+    {
+      "id": "PSA.45.16",
+      "number": 16,
+      "text": "Miejsce Twoich ojców zajmą Twoi synowie; ustanowisz ich książętami na całej ziemi.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.45.16"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa45.kisecha_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.45.1-17"
+      ],
+      "pericope": "Oblubienica wprowadzona z radością do pałacu Króla"
+    },
+    {
+      "id": "PSA.45.17",
+      "number": 17,
+      "text": "Będę głosił pamięć Twojego imienia przez wszystkie pokolenia; dlatego ludy będą Cię wysławiać na wieki wieków!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.45.17"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa45.kisecha_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.45.1-17"
+      ],
+      "pericope": "Oblubienica wprowadzona z radością do pałacu Króla"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.45.0",
+      "verseId": "PSA.45.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ עַל שֹׁשַׁנִּים לִבְנֵי קֹרַח מַשְׂכִּיל שִׁיר יְדִידֹת",
+      "transliteration": "lamnaṣēaḥ ‘al šōšanîm livnê qōraḥ maśkîl šîr yədîdōt",
+      "literalGloss": "do prowadzący chór · na/nad · Szoszannim (lilie) · do syn · Korach · maskil (pieśń pouczająca) · pieśń · miłość / umiłowany",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.45.1",
+      "verseId": "PSA.45.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "רָחַשׁ לִבִּי דָּבָר טוֹב אֹמֵר אָנִי מַעֲשַׂי לְמֶלֶךְ לְשׁוֹנִי עֵט סוֹפֵר מָהִיר",
+      "transliteration": "rāḥaš libî dāvār ṭôv ’ōmēr ’ānî ma‘ăśay ləmeleḵ ləšônî ‘ēṭ sôfēr māhîr",
+      "literalGloss": "wzburzyć się / tryskać · serce · słowo/sprawa · dobry · mówić/rzec · ja · dzieło · do król · język · rylec / pióro · pisarz · biegły / wprawny",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.45.2",
+      "verseId": "PSA.45.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יָפְיָפִיתָ מִבְּנֵי אָדָם הוּצַק חֵן בְּשְׂפְתוֹתֶיךָ עַל כֵּן בֵּרַכְךָ אֱלֹהִים לְעוֹלָם",
+      "transliteration": "yāfəyāfîtā mibənê ’ādām hûṣaq ḥēn bəśəfətôtêḵā ‘al kēn bēraḵḵā ’ĕlōhîm lə‘ôlām",
+      "literalGloss": "być najpiękniejszym · z syn · człowiek (Adam) · wylać/odlać · łaska · w warga/mowa · na/nad · tak/dlatego · błogosławić · Bóg · do wieczność/na wieki",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.45.3",
+      "verseId": "PSA.45.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "חֲגוֹר חַרְבְּךָ עַל יָרֵךְ גִּבּוֹר הוֹדְךָ וַהֲדָרֶךָ",
+      "transliteration": "ḥăgôr ḥarbəḵā ‘al yārēḵ gibôr hôdəḵā wahădāreḵā",
+      "literalGloss": "przypasać · miecz · na/nad · biodro · mocarz · majestat/chwała · i chwała/majestat",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.45.4",
+      "verseId": "PSA.45.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַהֲדָרְךָ צְלַח רְכַב עַל דְּבַר אֱמֶת וְעַנְוָה צֶדֶק וְתוֹרְךָ נוֹרָאוֹת יְמִינֶךָ",
+      "transliteration": "wahădārəḵā ṣəlaḥ rəḵav ‘al dəvar ’ĕmet wə‘anwâ ṣedeq wətôrəḵā nôrāôt yəmîneḵā",
+      "literalGloss": "i chwała/majestat · powodzić się · jechać/dosiąść · na/nad · słowo/sprawa · prawda/wierność · i łagodność/pokora · sprawiedliwość · i strzelać/pouczać · bać się · prawica",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.45.5",
+      "verseId": "PSA.45.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "חִצֶּיךָ שְׁנוּנִים עַמִּים תַּחְתֶּיךָ יִפְּלוּ בְּלֵב אוֹיְבֵי הַמֶּלֶךְ",
+      "transliteration": "ḥiṣêḵā šənûnîm ‘amîm taḥtêḵā yipəlû bəlēv ’ôyəvê hameleḵ",
+      "literalGloss": "strzała · naostrzony · lud · pod/zamiast · upaść · w serce · wróg · król",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.45.6",
+      "verseId": "PSA.45.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּסְאֲךָ אֱלֹהִים עוֹלָם וָעֶד שֵׁבֶט מִישֹׁר שֵׁבֶט מַלְכוּתֶךָ",
+      "transliteration": "kis’ăḵā ’ĕlōhîm ‘ôlām wā‘ed šēveṭ mîšōr šēveṭ malḵûteḵā",
+      "literalGloss": "tron · Bóg · wieczność/na wieki · i wieczność/na zawsze · plemię/berło · równy grunt/równina · plemię/berło · królestwo",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.45.7",
+      "verseId": "PSA.45.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אָהַבְתָּ צֶּדֶק וַתִּשְׂנָא רֶשַׁע עַל כֵּן מְשָׁחֲךָ אֱלֹהִים אֱלֹהֶיךָ שֶׁמֶן שָׂשׂוֹן מֵחֲבֵרֶיךָ",
+      "transliteration": "’āhavtā ṣedeq watiśnā reša‘ ‘al kēn məšāḥăḵā ’ĕlōhîm ’ĕlōhêḵā šemen śāśôn mēḥăvērêḵā",
+      "literalGloss": "kochać · sprawiedliwość · i nienawidzić · bezbożność/niegodziwość · na/nad · tak/dlatego · namaścić · Bóg · Bóg · oliwa · radość · z towarzysz / pobratymiec",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.45.8",
+      "verseId": "PSA.45.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מֹר וַאֲהָלוֹת קְצִיעוֹת כָּל בִּגְדֹתֶיךָ מִן הֵיכְלֵי שֵׁן מִנִּי שִׂמְּחוּךָ",
+      "transliteration": "mōr wa’ăhālôt qəṣî‘ôt kāl bigdōtêḵā min hêḵəlê šēn minî śiməḥûḵā",
+      "literalGloss": "mirra · i aloes · kasja (wonność) · wszystko/każdy · szata · z/od · świątynia/pałac · ząb · instrument strunowy / struny · radować się/cieszyć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.45.9",
+      "verseId": "PSA.45.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בְּנוֹת מְלָכִים בְּיִקְּרוֹתֶיךָ נִצְּבָה שֵׁגַל לִימִינְךָ בְּכֶתֶם אוֹפִיר",
+      "transliteration": "bənôt məlāḵîm bəyiqərôtêḵā niṣəvâ šēgal lîmînəḵā bəḵetem ’ôfîr",
+      "literalGloss": "córka · król · w cenny/drogocenny · stać · królowa / małżonka królewska · do prawica · w szczere złoto · Ofir",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.45.10",
+      "verseId": "PSA.45.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שִׁמְעִי בַת וּרְאִי וְהַטִּי אָזְנֵךְ וְשִׁכְחִי עַמֵּךְ וּבֵית אָבִיךְ",
+      "transliteration": "šim‘î vat ûrə’î wəhaṭî ’āzənēḵ wəšiḵḥî ‘amēḵ ûvêt ’āvîḵ",
+      "literalGloss": "słuchać/słyszeć · córka · i widzieć · i wyciągnąć · ucho · i zapomnieć · lud · i dom · ojciec",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.45.11",
+      "verseId": "PSA.45.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְיִתְאָו הַמֶּלֶךְ יָפְיֵךְ כִּי הוּא אֲדֹנַיִךְ וְהִשְׁתַּחֲוִי לוֹ",
+      "transliteration": "wəyit’āw hameleḵ yāfəyēḵ kî hû ’ădōnayiḵ wəhištaḥăwî lô",
+      "literalGloss": "i pragnąć / pożądać · król · piękność / uroda · bo/że/gdy · on/ona/to · pan · i pokłonić się · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.45.12",
+      "verseId": "PSA.45.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וּבַת צֹר בְּמִנְחָה פָּנַיִךְ יְחַלּוּ עֲשִׁירֵי עָם",
+      "transliteration": "ûvat ṣōr bəminḥâ pānayiḵ yəḥalû ‘ăšîrê ‘ām",
+      "literalGloss": "i córka · Tyr · w ofiara pokarmowa · oblicze/przed · chorować · bogaty / możny · lud",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.45.13",
+      "verseId": "PSA.45.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כָּל כְּבוּדָּה בַת מֶלֶךְ פְּנִימָה מִמִּשְׁבְּצוֹת זָהָב לְבוּשָׁהּ",
+      "transliteration": "kāl kəvûdâ vat meleḵ pənîmâ mimišbəṣôt zāhāv ləvûšāh",
+      "literalGloss": "wszystko/każdy · wspaniałość / chwała · córka · król · wewnątrz · z złote obszycie / tkana oprawa · złoto · odzienie/szata",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.45.14",
+      "verseId": "PSA.45.14",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לִרְקָמוֹת תּוּבַל לַמֶּלֶךְ בְּתוּלוֹת אַחֲרֶיהָ רֵעוֹתֶיהָ מוּבָאוֹת לָךְ",
+      "transliteration": "lirqāmôt tûval lameleḵ bətûlôt ’aḥărêhā rē‘ôtêhā mûvāôt lāḵ",
+      "literalGloss": "do haftowana szata · prowadzić / przywieść · do król · dziewica / panna · po/za · towarzyszka / druhna · wchodzić/przychodzić · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.45.15",
+      "verseId": "PSA.45.15",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תּוּבַלְנָה בִּשְׂמָחֹת וָגִיל תְּבֹאֶינָה בְּהֵיכַל מֶלֶךְ",
+      "transliteration": "tûvalnâ biśmāḥōt wāgîl təvō’ênâ bəhêḵal meleḵ",
+      "literalGloss": "prowadzić / przywieść · w radość · i radość / wesele · wchodzić/przychodzić · w świątynia/pałac · król",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.45.16",
+      "verseId": "PSA.45.16",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תַּחַת אֲבֹתֶיךָ יִהְיוּ בָנֶיךָ תְּשִׁיתֵמוֹ לְשָׂרִים בְּכָל הָאָרֶץ",
+      "transliteration": "taḥat ’ăvōtêḵā yihyû vānêḵā təšîtēmô ləśārîm bəḵāl hā’āreṣ",
+      "literalGloss": "pod/zamiast · ojciec · być/stać się · syn · położyć/ustanowić · do książę/dowódca · w wszystko/każdy · ziemia/kraj",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.45.17",
+      "verseId": "PSA.45.17",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַזְכִּירָה שִׁמְךָ בְּכָל דֹּר וָדֹר עַל כֵּן עַמִּים יְהוֹדֻךָ לְעֹלָם וָעֶד",
+      "transliteration": "’azkîrâ šimḵā bəḵāl dōr wādōr ‘al kēn ‘amîm yəhôduḵā lə‘ōlām wā‘ed",
+      "literalGloss": "pamiętać · imię · w wszystko/każdy · pokolenie · i pokolenie · na/nad · tak/dlatego · lud · dziękować/wysławiać · do wieczność/na wieki · i wieczność/na zawsze",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Psalm 45 to jedyna królewska pieśń weselna w Psałterzu, od starożytności (Targum, a zwłaszcza List do Hebrajczyków) odczytywana jako proroctwo o wiecznym Królestwie Mesjasza i Jego oblubienicy."
+    },
+    {
+      "number": 2,
+      "verse": 6,
+      "text": "Wersety 6–7 (MT 7–8) są dosłownie zacytowane w Liście do Hebrajczyków 1,8–9 jako słowo Boga Ojca skierowane do Syna — Jezusa Chrystusa, którego tron jest wieczny i który jest namaszczony ponad wszystkich."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa45.kisecha_elohim",
+      "term": "כִּסְאֲךָ אֱלֹהִים עוֹלָם וָעֶד (Twój tron, Boże, trwa na wieki wieków)",
+      "verseRefs": [
+        "PSA.45.6",
+        "PSA.45.7"
+      ],
+      "summary": "Składnia wołacza „Boże” (אֱלֹהִים) skierowanego do Króla jest najnaturalniejszym odczytem hebrajskiego WLC, potwierdzonym przez LXX (ὁ θρόνος σου, ὁ θεός) i bezpośrednio przytoczonym w Hbr 1,8–9 w odniesieniu do boskości i wiecznego panowania Mesjasza."
+    },
+    {
+      "id": "study.psa45.szemen_sason",
+      "term": "שֶׁמֶן שָׂשׂוֹן (šemen śāśôn — olejek radości)",
+      "verseRefs": [
+        "PSA.45.7",
+        "PSA.45.8"
+      ],
+      "summary": "Czasownik מָשַׁח (māšaḥ — „namaścić”) łączy się z tytułem מָשִׁיחַ (Mesjasz / Pomazaniec). Namaszczenie Króla płynie z Jego miłości do sprawiedliwości i odrzucenia bezprawia."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.45.6.elohim",
+      "verseId": "PSA.45.6",
+      "title": "Ps 45,6 (MT 45,7): składnia כִּסְאֲךָ אֱלֹהִים",
+      "note": "Część nowożytnych komentatorów proponuje oddanie „twój Boży tron” lub „Bóg jest twoim tronem”, jednak najprostsza składnia WLC, świadectwo LXX oraz cytat w Hbr 1,8–9 jednoznacznie potwierdzają wołacz: „Twój tron, Boże, trwa na wieki wieków”."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.45.1-17",
+      "verseRange": "1–17",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Co w obrazie Króla, który panuje przez „prawdę, pokorę i sprawiedliwość”, najbardziej porusza Twoje serce w zderzeniu ze współczesnymi wizjami władzy?",
+      "guidance": "Psalm 45 kieruje wzrok ku Mesjaszowi — Królowi, którego piękno wyraża się w łasce na wargach, umiłowaniu sprawiedliwości i wiernej miłości do Swojej oblubienicy. Zaprasza do radosnego oddania Mu serca.",
+      "prayerFocus": "Panie Jezu, Królu prawdy, pokory i sprawiedliwości, niech moje serce wezbiera wdzięcznością dla Ciebie i z radością oddaje Ci cześć."
+    }
+  ]
+}

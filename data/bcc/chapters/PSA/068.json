@@ -1,0 +1,1065 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 68",
+  "chapter": 68,
+  "chapterTitle": "Psalm 68",
+  "expectedVerseCount": 35,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Dawida. Psalm. Pieśń.",
+    "hebrewFocus": "לַמְנַצֵּחַ לְדָוִד מִזְמוֹר שִׁיר",
+    "transliteration": "lamnaṣēaḥ lədāwid mizmôr šîr",
+    "literalGloss": "do prowadzący chór · do Dawid · psalm/pieśń · pieśń",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Powstaje Bóg — Ojciec sierot i Wyzwoliciel uciśnionych",
+      "startVerse": 1,
+      "endVerse": 6
+    },
+    {
+      "title": "Triumfalny pochód Boga od Synaju po górę Syjon",
+      "startVerse": 7,
+      "endVerse": 18
+    },
+    {
+      "title": "Bóg, który dzień po dniu dźwiga nasze brzemię",
+      "startVerse": 19,
+      "endVerse": 27
+    },
+    {
+      "title": "Hołd królestw ziemi dla Boga Izraela",
+      "startVerse": 28,
+      "endVerse": 35
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.68.1",
+      "number": 1,
+      "text": "Niech powstanie Bóg, niech rozproszą się Jego wrogowie i niech uciekają sprzed Jego oblicza ci, którzy Go nienawidzą!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Powstaje Bóg — Ojciec sierot i Wyzwoliciel uciśnionych",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.68.2",
+      "number": 2,
+      "text": "Jak dym rozwiewa się w powietrzu, tak ich rozwiejesz; jak wosk topi się od ognia, tak zginą niegodziwi sprzed oblicza Boga!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Powstaje Bóg — Ojciec sierot i Wyzwoliciel uciśnionych"
+    },
+    {
+      "id": "PSA.68.3",
+      "number": 3,
+      "text": "Sprawiedliwi zaś będą się radować, będą się weselić przed obliczem Boga i radować się pełnią wesela!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Powstaje Bóg — Ojciec sierot i Wyzwoliciel uciśnionych"
+    },
+    {
+      "id": "PSA.68.4",
+      "number": 4,
+      "text": "Śpiewajcie Bogu, grajcie Jego imieniu! Usypcie drogę Temu, który mknie ponad pustynnymi równinami — JAH jest Jego imię — i radujcie się przed Nim!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Powstaje Bóg — Ojciec sierot i Wyzwoliciel uciśnionych"
+    },
+    {
+      "id": "PSA.68.5",
+      "number": 5,
+      "text": "Ojciec sierot i obrońca wdów — taki jest Bóg w Swoim świętym mieszkaniu!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Powstaje Bóg — Ojciec sierot i Wyzwoliciel uciśnionych"
+    },
+    {
+      "id": "PSA.68.6",
+      "number": 6,
+      "text": "Bóg daje dom samotnym, wyprowadza więźniów ku wolności; jedynie buntownicy zamieszkają spieczoną ziemię.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Powstaje Bóg — Ojciec sierot i Wyzwoliciel uciśnionych"
+    },
+    {
+      "id": "PSA.68.7",
+      "number": 7,
+      "text": "Boże, gdy wyruszałeś na czele Swojego ludu, gdy kroczyłeś przez pustkowie, Sela —",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Triumfalny pochód Boga od Synaju po górę Syjon",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.68.8",
+      "number": 8,
+      "text": "ziemia zadrżała, a nawet niebiosa sączyły deszcz przed obliczem Boga — tego z Synaju — przed obliczem Boga, Boga Izraela!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Triumfalny pochód Boga od Synaju po górę Syjon"
+    },
+    {
+      "id": "PSA.68.9",
+      "number": 9,
+      "text": "Obfity deszcz zesłałeś, Boże; Swoje wyczerpane dziedzictwo Ty sam umocniłeś.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Triumfalny pochód Boga od Synaju po górę Syjon"
+    },
+    {
+      "id": "PSA.68.10",
+      "number": 10,
+      "text": "Twoja wspólnota w nim zamieszkała; w Swojej dobroci przygotowałeś je dla ubogiego, Boże!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.10"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Triumfalny pochód Boga od Synaju po górę Syjon"
+    },
+    {
+      "id": "PSA.68.11",
+      "number": 11,
+      "text": "Pan daje słowo — wielki jest zastęp kobiet zwiastujących dobrą nowinę!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.11"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Triumfalny pochód Boga od Synaju po górę Syjon"
+    },
+    {
+      "id": "PSA.68.12",
+      "number": 12,
+      "text": "„Królowie wojsk uciekają, uciekają! A pani domu dzieli łup!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.12"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Triumfalny pochód Boga od Synaju po górę Syjon"
+    },
+    {
+      "id": "PSA.68.13",
+      "number": 13,
+      "text": "Czyż będziecie wylegiwać się między zagrodami? Skrzydła gołębicy powleczone srebrem, a jej lotki lśniącym szczerym złotem!”",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.13"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Triumfalny pochód Boga od Synaju po górę Syjon"
+    },
+    {
+      "id": "PSA.68.14",
+      "number": 14,
+      "text": "Gdy Wszechmocny rozproszył tam królów, pobielało jak od śniegu na górze Salmon.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.14"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Triumfalny pochód Boga od Synaju po górę Syjon"
+    },
+    {
+      "id": "PSA.68.15",
+      "number": 15,
+      "text": "Górą potężną jest góra Baszan, górą wielu szczytów jest góra Baszan!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.15"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Triumfalny pochód Boga od Synaju po górę Syjon"
+    },
+    {
+      "id": "PSA.68.16",
+      "number": 16,
+      "text": "Czemu patrzycie z zazdrością, góry o wielu szczytach, na górę, którą upodobał sobie Bóg na Swoje mieszkanie? Tak, PAN zamieszka na niej na wieki!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.16"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Triumfalny pochód Boga od Synaju po górę Syjon"
+    },
+    {
+      "id": "PSA.68.17",
+      "number": 17,
+      "text": "Rydwanów Bożych są miriady — tysiące niezliczonych zastępów; Pan jest wśród nich, jak na Synaju, w świątyni!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.17"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Triumfalny pochód Boga od Synaju po górę Syjon"
+    },
+    {
+      "id": "PSA.68.18",
+      "number": 18,
+      "text": "Wstąpiłeś na wysokość, uprowadziłeś jeńców, przyjąłeś dary wśród ludzi — także od buntowników — abyś tam zamieszkał, PANIE Boże!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.18"
+      ],
+      "variants": [
+        "variant.PSA.68.18.ef4_8"
+      ],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Triumfalny pochód Boga od Synaju po górę Syjon",
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.68.19",
+      "number": 19,
+      "text": "Błogosławiony Pan! Dzień po dniu dźwiga nasze brzemię Bóg naszego zbawienia! Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.19"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Bóg, który dzień po dniu dźwiga nasze brzemię",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.68.20",
+      "number": 20,
+      "text": "Nasz Bóg jest Bogiem wybawienia, a u PANA, naszego Władcy, są wyjścia ze śmierci!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.20"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Bóg, który dzień po dniu dźwiga nasze brzemię"
+    },
+    {
+      "id": "PSA.68.21",
+      "number": 21,
+      "text": "Zaprawdę, Bóg zmiażdży głowę Swoich wrogów, owłosione ciemię każdego, kto trwa w swoich winach.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.21"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Bóg, który dzień po dniu dźwiga nasze brzemię"
+    },
+    {
+      "id": "PSA.68.22",
+      "number": 22,
+      "text": "Powiedział Pan: „Sprowadzę ich z Baszanu, sprowadzę ich z głębin morskich,",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.22"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Bóg, który dzień po dniu dźwiga nasze brzemię"
+    },
+    {
+      "id": "PSA.68.23",
+      "number": 23,
+      "text": "abyś mógł obmyć swoją stopę we krwi, a język twoich psów otrzymał swój udział z wrogów”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.23"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Bóg, który dzień po dniu dźwiga nasze brzemię"
+    },
+    {
+      "id": "PSA.68.24",
+      "number": 24,
+      "text": "Ujrzano Twój uroczysty pochód, Boże — pochód mojego Boga, mojego Króla, do świątyni:",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.24"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Bóg, który dzień po dniu dźwiga nasze brzemię"
+    },
+    {
+      "id": "PSA.68.25",
+      "number": 25,
+      "text": "na przedzie szli śpiewacy, za nimi grający na strunach, pośrodku dziewczęta uderzające w bębenki.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.25"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Bóg, który dzień po dniu dźwiga nasze brzemię"
+    },
+    {
+      "id": "PSA.68.26",
+      "number": 26,
+      "text": "„W zgromadzeniach błogosławcie Boga — PANA wy, ze źródła Izraela!”",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.26"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Bóg, który dzień po dniu dźwiga nasze brzemię"
+    },
+    {
+      "id": "PSA.68.27",
+      "number": 27,
+      "text": "Tam jest najmłodszy Beniamin na czele, książęta Judy w swoim zastępie, książęta Zabulona i książęta Neftalego.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.27"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Bóg, który dzień po dniu dźwiga nasze brzemię"
+    },
+    {
+      "id": "PSA.68.28",
+      "number": 28,
+      "text": "Twój Bóg nakazał ci moc — umocnij, Boże, to, czego dla nas dokonałeś!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.28"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Hołd królestw ziemi dla Boga Izraela",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.68.29",
+      "number": 29,
+      "text": "Ze względu na Twoją świątynię w Jerozolimie królowie przyniosą Ci dary.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.29"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Hołd królestw ziemi dla Boga Izraela"
+    },
+    {
+      "id": "PSA.68.30",
+      "number": 30,
+      "text": "Zgrom bestię z szuwarów, stado potężnych byków wraz z cielcami ludów, depczących sztabki srebra! Rozprosz ludy, które mają upodobanie w wojnach!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.30"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Hołd królestw ziemi dla Boga Izraela"
+    },
+    {
+      "id": "PSA.68.31",
+      "number": 31,
+      "text": "Przybędą wysłannicy z Egiptu; Kusz pośpiesznie wyciągnie swoje ręce ku Bogu!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.31"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Hołd królestw ziemi dla Boga Izraela"
+    },
+    {
+      "id": "PSA.68.32",
+      "number": 32,
+      "text": "Królestwa ziemi, śpiewajcie Bogu, grajcie Panu! Sela —",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.32"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Hołd królestw ziemi dla Boga Izraela"
+    },
+    {
+      "id": "PSA.68.33",
+      "number": 33,
+      "text": "Temu, który mknie po odwiecznych niebiosach niebios! Oto wydaje Swój głos, głos pełen mocy!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.33"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Hołd królestw ziemi dla Boga Izraela"
+    },
+    {
+      "id": "PSA.68.34",
+      "number": 34,
+      "text": "Oddajcie chwałę mocy Boga! Nad Izraelem jest Jego majestat, a Jego moc na obłokach!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.34"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Hołd królestw ziemi dla Boga Izraela"
+    },
+    {
+      "id": "PSA.68.35",
+      "number": 35,
+      "text": "Pełen majestatu jesteś, Boże, ze Swoich świątyń — Bóg Izraela sam daje moc i potęgę ludowi. Błogosławiony niech będzie Bóg!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.68.35"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa68.awi_jetomim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.68.1-35"
+      ],
+      "pericope": "Hołd królestw ziemi dla Boga Izraela"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.68.0",
+      "verseId": "PSA.68.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ לְדָוִד מִזְמוֹר שִׁיר",
+      "transliteration": "lamnaṣēaḥ lədāwid mizmôr šîr",
+      "literalGloss": "do prowadzący chór · do Dawid · psalm/pieśń · pieśń",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.1",
+      "verseId": "PSA.68.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יָקוּם אֱלֹהִים יָפוּצוּ אוֹיְבָיו וְיָנוּסוּ מְשַׂנְאָיו מִפָּנָיו",
+      "transliteration": "yāqûm ’ĕlōhîm yāfûṣû ’ôyəvāyw wəyānûsû məśan’āyw mipānāyw",
+      "literalGloss": "wstać · Bóg · rozproszyć · wróg · i uciekać · nienawidzić · z oblicze/przed",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.2",
+      "verseId": "PSA.68.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כְּהִנְדֹּף עָשָׁן תִּנְדֹּף כְּהִמֵּס דּוֹנַג מִפְּנֵי אֵשׁ יֹאבְדוּ רְשָׁעִים מִפְּנֵי אֱלֹהִים",
+      "transliteration": "kəhindōf ‘āšān tindōf kəhimēs dônag mipənê ’ēš yōvədû rəšā‘îm mipənê ’ĕlōhîm",
+      "literalGloss": "jak porywać/rozpraszać · dym · porywać/rozpraszać · jak stopnieć/rozpłynąć się · wosk · z oblicze/przed · ogień · ginąć · bezbożny · z oblicze/przed · Bóg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.3",
+      "verseId": "PSA.68.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְצַדִּיקִים יִשְׂמְחוּ יַעַלְצוּ לִפְנֵי אֱלֹהִים וְיָשִׂישׂוּ בְשִׂמְחָה",
+      "transliteration": "wəṣadîqîm yiśməḥû ya‘alṣû lifnê ’ĕlōhîm wəyāśîśû vəśimḥâ",
+      "literalGloss": "i sprawiedliwy · radować się/cieszyć · weselić się/radować · do oblicze/przed · Bóg · i radować się · w radość",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.4",
+      "verseId": "PSA.68.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שִׁירוּ לֵאלֹהִים זַמְּרוּ שְׁמוֹ סֹלּוּ לָרֹכֵב בָּעֲרָבוֹת בְּיָהּ שְׁמוֹ וְעִלְזוּ לְפָנָיו",
+      "transliteration": "šîrû lēlōhîm zamərû šəmô sōlû lārōḵēv bā‘ărāvôt bəyāh šəmô wə‘ilzû ləfānāyw",
+      "literalGloss": "śpiewać · do Bóg · śpiewać psalmy/grać · imię · usypać drogę / wywyższać · do jechać/dosiąść · w równina · w JAH (PAN) · imię · i rozradować się · do oblicze/przed",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.5",
+      "verseId": "PSA.68.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֲבִי יְתוֹמִים וְדַיַּן אַלְמָנוֹת אֱלֹהִים בִּמְעוֹן קָדְשׁוֹ",
+      "transliteration": "’ăvî yətômîm wədayan ’almānôt ’ĕlōhîm bim‘ôn qādəšô",
+      "literalGloss": "ojciec · sierota · i sędzia / obrońca · wdowa · Bóg · w przybytek/mieszkanie · świętość",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.6",
+      "verseId": "PSA.68.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֱלֹהִים מוֹשִׁיב יְחִידִים בַּיְתָה מוֹצִיא אֲסִירִים בַּכּוֹשָׁרוֹת אַךְ סוֹרֲרִים שָׁכְנוּ צְחִיחָה",
+      "transliteration": "’ĕlōhîm môšîv yəḥîdîm baytâ môṣî ’ăsîrîm bakôšārôt ’aḵ sôrărîm šāḵənû ṣəḥîḥâ",
+      "literalGloss": "Bóg · mieszkać/siedzieć · jedyny/samotny · dom · wychodzić · więzień / jeniec · w pomyślność / wolność · zaiste/tylko · buntownik / krnąbrny · mieszkać · spieczona ziemia",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.7",
+      "verseId": "PSA.68.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֱלֹהִים בְּצֵאתְךָ לִפְנֵי עַמֶּךָ בְּצַעְדְּךָ בִישִׁימוֹן סֶלָה",
+      "transliteration": "’ĕlōhîm bəṣētəḵā lifnê ‘ameḵā bəṣa‘dəḵā vîšîmôn selâ",
+      "literalGloss": "Bóg · w wychodzić · do oblicze/przed · lud · w kroczyć · w pustkowie / pustynia · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.8",
+      "verseId": "PSA.68.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֶרֶץ רָעָשָׁה אַף שָׁמַיִם נָטְפוּ מִפְּנֵי אֱלֹהִים זֶה סִינַי מִפְּנֵי אֱלֹהִים אֱלֹהֵי יִשְׂרָאֵל",
+      "transliteration": "’ereṣ rā‘āšâ ’af šāmayim nāṭəfû mipənê ’ĕlōhîm zeh sînay mipənê ’ĕlōhîm ’ĕlōhê yiśrā’ēl",
+      "literalGloss": "ziemia/kraj · zatrząść się · także · niebo · kapać / sączyć deszcz · z oblicze/przed · Bóg · ten · Synaj · z oblicze/przed · Bóg · Bóg · Izrael",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.9",
+      "verseId": "PSA.68.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "גֶּשֶׁם נְדָבוֹת תָּנִיף אֱלֹהִים נַחֲלָתְךָ וְנִלְאָה אַתָּה כוֹנַנְתָּהּ",
+      "transliteration": "gešem nədāvôt tānîf ’ĕlōhîm naḥălātəḵā wənil’â ’atâ ḵônantāh",
+      "literalGloss": "deszcz / ulewa · dobrowolna ofiara / ochoczość · kołysać · Bóg · dziedzictwo · i znużony / wyczerpany · ty · przygotować/utwierdzić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.10",
+      "verseId": "PSA.68.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "חַיָּתְךָ יָשְׁבוּ בָהּ תָּכִין בְּטוֹבָתְךָ לֶעָנִי אֱלֹהִים",
+      "transliteration": "ḥayātəḵā yāšəvû vāh tāḵîn bəṭôvātəḵā le‘ānî ’ĕlōhîm",
+      "literalGloss": "żywy/życie · mieszkać/siedzieć · w · przygotować/utwierdzić · w dobry · do ubogi/uciśniony · Bóg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.11",
+      "verseId": "PSA.68.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֲדֹנָי יִתֶּן אֹמֶר הַמְבַשְּׂרוֹת צָבָא רָב",
+      "transliteration": "’ădōnāy yiten ’ōmer hamvaśərôt ṣāvā rāv",
+      "literalGloss": "Pan · dawać · mowa/słowo · głosić dobrą nowinę · zastęp/wojsko · wielu/wielki",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.12",
+      "verseId": "PSA.68.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מַלְכֵי צְבָאוֹת יִדֹּדוּן יִדֹּדוּן וּנְוַת בַּיִת תְּחַלֵּק שָׁלָל",
+      "transliteration": "malḵê ṣəvāôt yidōdûn yidōdûn ûnəwat bayit təḥalēq šālāl",
+      "literalGloss": "król · zastęp/wojsko · uciekać/pierchać · uciekać/pierchać · i pani domu / domostwo · dom · schlebiać/gładzić · łup",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.13",
+      "verseId": "PSA.68.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אִם תִּשְׁכְּבוּן בֵּין שְׁפַתָּיִם כַּנְפֵי יוֹנָה נֶחְפָּה בַכֶּסֶף וְאֶבְרוֹתֶיהָ בִּירַקְרַק חָרוּץ",
+      "transliteration": "’im tiškəvûn bên šəfatāyim kanfê yônâ neḥpâ vakesef wə’evrôtêhā bîraqraq ḥārûṣ",
+      "literalGloss": "jeśli · leżeć · między · zagroda / ognisko · skrzydło · gołębica · pokryty / powleczony · w srebro · i lotka / pióro · w złocisto-zielonkawy blask · szczere złoto",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.14",
+      "verseId": "PSA.68.14",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בְּפָרֵשׂ שַׁדַּי מְלָכִים בָּהּ תַּשְׁלֵג בְּצַלְמוֹן",
+      "transliteration": "bəfārēś šaday məlāḵîm bāh tašlēg bəṣalmôn",
+      "literalGloss": "w rozciągnąć / wyciągnąć · Wszechmocny (Szaddaj) · król · w · padać jak śnieg · w Salmon (góra)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.15",
+      "verseId": "PSA.68.15",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הַר אֱלֹהִים הַר בָּשָׁן הַר גַּבְנֻנִּים הַר בָּשָׁן",
+      "transliteration": "har ’ĕlōhîm har bāšān har gavnunîm har bāšān",
+      "literalGloss": "góra · Bóg · góra · Baszan · góra · szczyt / grzbiet górski · góra · Baszan",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.16",
+      "verseId": "PSA.68.16",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לָמָּה תְּרַצְּדוּן הָרִים גַּבְנֻנִּים הָהָר חָמַד אֱלֹהִים לְשִׁבְתּוֹ אַף יְהוָה יִשְׁכֹּן לָנֶצַח",
+      "transliteration": "lāmâ təraṣədûn hārîm gavnunîm hāhār ḥāmad ’ĕlōhîm ləšivtô ’af YHWH yiškōn lāneṣaḥ",
+      "literalGloss": "do co? · patrzeć z zazdrością · góra · szczyt / grzbiet górski · góra · pożądać/cenić · Bóg · do mieszkać/siedzieć · także · JHWH (PAN) · mieszkać · do na wieki",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.17",
+      "verseId": "PSA.68.17",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "רֶכֶב אֱלֹהִים רִבֹּתַיִם אַלְפֵי שִׁנְאָן אֲדֹנָי בָם סִינַי בַּקֹּדֶשׁ",
+      "transliteration": "reḵev ’ĕlōhîm ribōtayim ’alfê šin’ān ’ădōnāy vām sînay baqōdeš",
+      "literalGloss": "rydwan · Bóg · mirjada / dziesięć tysięcy · tysiąc · tysiące / niezliczone zastępy · Pan · w · Synaj · w świętość",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.18",
+      "verseId": "PSA.68.18",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עָלִיתָ לַמָּרוֹם שָׁבִיתָ שֶּׁבִי לָקַחְתָּ מַתָּנוֹת בָּאָדָם וְאַף סוֹרְרִים לִשְׁכֹּן יָהּ אֱלֹהִים",
+      "transliteration": "‘ālîtā lamārôm šāvîtā ševî lāqaḥtā matānôt bā’ādām wə’af sôrərîm liškōn yāh ’ĕlōhîm",
+      "literalGloss": "wstępować · do wysokość · uprowadzić w niewolę · jeńcy / niewola · brać · dar · w człowiek (Adam) · i także · buntownik / krnąbrny · do mieszkać · JAH (PAN) · Bóg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.19",
+      "verseId": "PSA.68.19",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בָּרוּךְ אֲדֹנָי יוֹם יוֹם יַעֲמָס לָנוּ הָאֵל יְשׁוּעָתֵנוּ סֶלָה",
+      "transliteration": "bārûḵ ’ădōnāy yôm yôm ya‘ămās lānû hā’ēl yəšû‘ātēnû selâ",
+      "literalGloss": "błogosławić · Pan · dzień · dzień · dźwigać ciężar · do · Bóg/bóg · zbawienie/wybawienie · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.20",
+      "verseId": "PSA.68.20",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הָאֵל לָנוּ אֵל לְמוֹשָׁעוֹת וְלֵיהוִה אֲדֹנָי לַמָּוֶת תּוֹצָאוֹת",
+      "transliteration": "hā’ēl lānû ’ēl ləmôšā‘ôt ula-YHWH ’ădōnāy lamāwet tôṣāôt",
+      "literalGloss": "Bóg/bóg · do · Bóg/bóg · do zbawienie / wybawienie · i do JHWH (Bóg) · Pan · do śmierć · wyjście / ucieczka",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.21",
+      "verseId": "PSA.68.21",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַךְ אֱלֹהִים יִמְחַץ רֹאשׁ אֹיְבָיו קָדְקֹד שֵׂעָר מִתְהַלֵּךְ בַּאֲשָׁמָיו",
+      "transliteration": "’aḵ ’ĕlōhîm yimḥaṣ rōš ’ōyəvāyw qādəqōd śē‘ār mithalēḵ ba’ăšāmāyw",
+      "literalGloss": "zaiste/tylko · Bóg · rozgromić/zmiażdżyć · głowa · wróg · ciemię/głowa · włos · iść/chodzić · w wina/ofiara za winę",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.22",
+      "verseId": "PSA.68.22",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אָמַר אֲדֹנָי מִבָּשָׁן אָשִׁיב אָשִׁיב מִמְּצֻלוֹת יָם",
+      "transliteration": "’āmar ’ădōnāy mibāšān ’āšîv ’āšîv miməṣulôt yām",
+      "literalGloss": "mówić/rzec · Pan · z Baszan · wracać · wracać · z otchłań / głębia · morze",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.23",
+      "verseId": "PSA.68.23",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לְמַעַן תִּמְחַץ רַגְלְךָ בְּדָם לְשׁוֹן כְּלָבֶיךָ מֵאֹיְבִים מִנֵּהוּ",
+      "transliteration": "ləma‘an timḥaṣ ragləḵā bədām ləšôn kəlāvêḵā mē’ōyəvîm minēhû",
+      "literalGloss": "aby/ze względu na · rozgromić/zmiażdżyć · noga · w krew · język · pies · z wróg · z/od",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.24",
+      "verseId": "PSA.68.24",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "רָאוּ הֲלִיכוֹתֶיךָ אֱלֹהִים הֲלִיכוֹת אֵלִי מַלְכִּי בַקֹּדֶשׁ",
+      "transliteration": "rāû hălîḵôtêḵā ’ĕlōhîm hălîḵôt ’ēlî malkî vaqōdeš",
+      "literalGloss": "widzieć · pochód / procesja · Bóg · pochód / procesja · Bóg/bóg · król · w świętość",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.25",
+      "verseId": "PSA.68.25",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "קִדְּמוּ שָׁרִים אַחַר נֹגְנִים בְּתוֹךְ עֲלָמוֹת תּוֹפֵפוֹת",
+      "transliteration": "qidəmû šārîm ’aḥar nōgənîm bətôḵ ‘ălāmôt tôfēfôt",
+      "literalGloss": "wyjść naprzeciw/uprzedzić · śpiewać · po/za · grać na strunach · w środek · dziewczę / panna · grająca na bębenku",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.26",
+      "verseId": "PSA.68.26",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בְּמַקְהֵלוֹת בָּרְכוּ אֱלֹהִים יְהוָה מִמְּקוֹר יִשְׂרָאֵל",
+      "transliteration": "bəmaqhēlôt bārəḵû ’ĕlōhîm YHWH miməqôr yiśrā’ēl",
+      "literalGloss": "w zgromadzenie · błogosławić · Bóg · JHWH (PAN) · z źródło · Izrael",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.27",
+      "verseId": "PSA.68.27",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שָׁם בִּנְיָמִן צָעִיר רֹדֵם שָׂרֵי יְהוּדָה רִגְמָתָם שָׂרֵי זְבֻלוּן שָׂרֵי נַפְתָּלִי",
+      "transliteration": "šām binyāmin ṣā‘îr rōdēm śārê yəhûdâ rigmātām śārê zəvulûn śārê naftālî",
+      "literalGloss": "tam · Beniamin · najmłodszy / mały · panować / rządzić · książę/dowódca · Juda · zastęp / gromada · książę/dowódca · Zabulon · książę/dowódca · Neftali",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.28",
+      "verseId": "PSA.68.28",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "צִוָּה אֱלֹהֶיךָ עֻזֶּךָ עוּזָּה אֱלֹהִים זוּ פָּעַלְתָּ לָּנוּ",
+      "transliteration": "ṣiwâ ’ĕlōhêḵā ‘uzeḵā ‘ûzâ ’ĕlōhîm zû pā‘altā lānû",
+      "literalGloss": "nakazać · Bóg · moc/siła · wzmóc się/przemóc · Bóg · który/ten · czynić/działać · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.29",
+      "verseId": "PSA.68.29",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מֵהֵיכָלֶךָ עַל יְרוּשָׁלִָם לְךָ יוֹבִילוּ מְלָכִים שָׁי",
+      "transliteration": "mēhêḵāleḵā ‘al yərûšālim ləḵā yôvîlû məlāḵîm šāy",
+      "literalGloss": "z świątynia/pałac · na/nad · Jerozolima · do · prowadzić / przywieść · król · dar / hołd",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.30",
+      "verseId": "PSA.68.30",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "גְּעַר חַיַּת קָנֶה עֲדַת אַבִּירִים בְּעֶגְלֵי עַמִּים מִתְרַפֵּס בְּרַצֵּי כָסֶף בִּזַּר עַמִּים קְרָבוֹת יֶחְפָּצוּ",
+      "transliteration": "gə‘ar ḥayat qāneh ‘ădat ’abîrîm bə‘eglê ‘amîm mitrapēs bəraṣê ḵāsef bizar ‘amîm qərāvôt yeḥpāṣû",
+      "literalGloss": "zgromić/skarcić · żywy/życie · trzcina / szuwar · zgromadzenie · mocarny/byk · w cielę · lud · upokorzyć się / złożyć hołd · w sztabka / kruszec · srebro · rozproszyć · lud · bitwa / walka · mieć upodobanie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.31",
+      "verseId": "PSA.68.31",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יֶאֱתָיוּ חַשְׁמַנִּים מִנִּי מִצְרָיִם כּוּשׁ תָּרִיץ יָדָיו לֵאלֹהִים",
+      "transliteration": "ye’ĕtāyû ḥašmanîm minî miṣrāyim kûš tārîṣ yādāyw lēlōhîm",
+      "literalGloss": "przyjść · wysłannik / możnowładca · z/od · Egipt · Kusz · biec · ręka · do Bóg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.32",
+      "verseId": "PSA.68.32",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מַמְלְכוֹת הָאָרֶץ שִׁירוּ לֵאלֹהִים זַמְּרוּ אֲדֹנָי סֶלָה",
+      "transliteration": "mamləḵôt hā’āreṣ šîrû lēlōhîm zamərû ’ădōnāy selâ",
+      "literalGloss": "królestwo · ziemia/kraj · śpiewać · do Bóg · śpiewać psalmy/grać · Pan · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.33",
+      "verseId": "PSA.68.33",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לָרֹכֵב בִּשְׁמֵי שְׁמֵי קֶדֶם הֵן יִתֵּן בְּקוֹלוֹ קוֹל עֹז",
+      "transliteration": "lārōḵēv bišmê šəmê qedem hēn yitēn bəqôlô qôl ‘ōz",
+      "literalGloss": "do jechać/dosiąść · w niebo · niebo · dawne czasy / prastarość · oto · dawać · w głos · głos · moc/siła",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.34",
+      "verseId": "PSA.68.34",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תְּנוּ עֹז לֵאלֹהִים עַל יִשְׂרָאֵל גַּאֲוָתוֹ וְעֻזּוֹ בַּשְּׁחָקִים",
+      "transliteration": "tənû ‘ōz lēlōhîm ‘al yiśrā’ēl ga’ăwātô wə‘uzô bašəḥāqîm",
+      "literalGloss": "dawać · moc/siła · do Bóg · na/nad · Izrael · pycha/wyniosłość · i moc/siła · w obłok/niebo",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.68.35",
+      "verseId": "PSA.68.35",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "נוֹרָא אֱלֹהִים מִמִּקְדָּשֶׁיךָ אֵל יִשְׂרָאֵל הוּא נֹתֵן עֹז וְתַעֲצֻמוֹת לָעָם בָּרוּךְ אֱלֹהִים",
+      "transliteration": "nôrā ’ĕlōhîm mimiqdāšêḵā ’ēl yiśrā’ēl hû nōtēn ‘ōz wəta‘ăṣumôt lā‘ām bārûḵ ’ĕlōhîm",
+      "literalGloss": "bać się · Bóg · z świątynia/przybytek · Bóg/bóg · Izrael · on/ona/to · dawać · moc/siła · i moc / potęga · do lud · błogosławić · Bóg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Otwarcie psalmu („Niech powstanie Bóg...”) powtarza wprost modlitwę Mojżesza przy wyruszeniu Arki Przymierza z Lb 10,35. Psalm 68 jest jedną z najbardziej podniosłych i najbogatszych leksykalnie pieśni triumfalnych Starego Testamentu."
+    },
+    {
+      "number": 2,
+      "verse": 18,
+      "text": "Do w. 18 (MT 19) nawiązuje apostoł Paweł w Ef 4,8, odnosząc triumfalne wstąpienie Boga do Wniebowstąpienia Chrystusa, który udziela Kościołowi duchowych darów (zob. wariant tekstowy w Warstwie III)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa68.awi_jetomim",
+      "term": "אֲבִי יְתוֹמִים וְדַיַּן אַלְמָנוֹת · יוֹם יוֹם יַעֲמָס־לָנוּ (Ojciec sierot — dźwiga nasze brzemię)",
+      "verseRefs": [
+        "PSA.68.5",
+        "PSA.68.6",
+        "PSA.68.19"
+      ],
+      "summary": "Najbardziej poruszające rysy Wszechmocnego w tym pełnym majestatu hymnie to czułość wobec bezbronnych: jest Ojcem sierot, obrońcą wdów, daje dom samotnym (w. 5–6), a w w. 19 „dzień po dniu dźwiga nasze brzemię” (יַעֲמָס־לָנוּ) i ma „wyjścia ze śmierci” (w. 20)."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.68.18.ef4_8",
+      "verseId": "PSA.68.18",
+      "title": "Ps 68,18 (MT 68,19): WLC לָקַחְתָּ מַתָּנוֹת („przyjąłeś dary”) vs Ef 4,8 / Targum („rozdał dary”)",
+      "note": "Hebrajskie WLC oraz LXX czytają לָקַחְתָּ („wziąłeś / przyjąłeś dary wśród ludzi”), natomiast aramejski Targum, Peszitta oraz cytat Pawła w Ef 4,8 oddają ten wiersz w duchu królewskiej hojności zwycięzcy: „rozdał dary ludziom”. Przekład BCC wiernie oddaje hebrajski oryginał WLC, wyjaśniając aplikację chrystologiczną w Ef 4,8."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.68.1-35",
+      "verseRange": "1–35",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Jak łączy się w Twoim obrazie Boga Jego kosmiczna potęga z czułą troską „Ojca sierot”, który „dzień po dniu dźwiga Twoje brzemię”?",
+      "guidance": "Psalm 68 przypomina, że Bóg nie jest odległym władcą w chmurach — Ten, który poruszył Synaj, daje dom samotnym, wyprowadza z niewoli i każdego dnia niesie ciężar Swoich dzieci.",
+      "prayerFocus": "Błogosławiony jesteś, Panie, Boże naszego zbawienia! Dziękuję Ci, że dzień po dniu dźwigasz nasze brzemię i że u Ciebie jest wyjście nawet ze śmierci."
+    }
+  ]
+}

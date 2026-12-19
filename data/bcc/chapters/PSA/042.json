@@ -1,0 +1,427 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 42",
+  "chapter": 42,
+  "chapterTitle": "Psalm 42",
+  "expectedVerseCount": 11,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Pieśń pouczająca (maskil) synów Koracha.",
+    "hebrewFocus": "לַמְנַצֵּחַ מַשְׂכִּיל לִבְנֵי קֹרַח",
+    "transliteration": "lamnaṣēaḥ maśkîl livnê qōraḥ",
+    "literalGloss": "do prowadzący chór · maskil (pieśń pouczająca) · do syn · Korach",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Pragnienie Boga żywego w tęsknocie i łzach",
+      "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Wśród kipieli udręki — pamięć o łasce i pieśni w nocy",
+      "startVerse": 6,
+      "endVerse": 11
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.42.1",
+      "number": 1,
+      "text": "Jak łania tęskni za strumieniami wód, tak moja dusza tęskni za Tobą, Boże!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.42.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa42.el_chaj"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.42.1-11"
+      ],
+      "pericope": "Pragnienie Boga żywego w tęsknocie i łzach",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.42.2",
+      "number": 2,
+      "text": "Moja dusza pragnie Boga, Boga żywego — kiedy wejdę i ukażę się przed obliczem Boga?",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.42.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa42.el_chaj"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.42.1-11"
+      ],
+      "pericope": "Pragnienie Boga żywego w tęsknocie i łzach"
+    },
+    {
+      "id": "PSA.42.3",
+      "number": 3,
+      "text": "Moje łzy stały się moim chlebem we dnie i w nocy, gdy mówią do mnie przez cały dzień: „Gdzie jest twój Bóg?”",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.42.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa42.el_chaj"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.42.1-11"
+      ],
+      "pericope": "Pragnienie Boga żywego w tęsknocie i łzach"
+    },
+    {
+      "id": "PSA.42.4",
+      "number": 4,
+      "text": "Wspominam to i wylewam w sobie swoją duszę: jak szedłem w orszaku, kroczyłem z nimi aż do domu Bożego wśród radosnych okrzyków i dziękczynienia — w świętującym tłumie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.42.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa42.el_chaj"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.42.1-11"
+      ],
+      "pericope": "Pragnienie Boga żywego w tęsknocie i łzach"
+    },
+    {
+      "id": "PSA.42.5",
+      "number": 5,
+      "text": "Czemu się przyginasz, moja duszo, i czemu burzysz się we mnie? Pokładaj nadzieję w Bogu, bo jeszcze będę Go wysławiał za wybawienie płynące z Jego oblicza!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.42.5"
+      ],
+      "variants": [
+        "variant.PSA.42.5.panaw"
+      ],
+      "studyRefs": [
+        "study.psa42.refren_dialog"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.42.1-11"
+      ],
+      "pericope": "Pragnienie Boga żywego w tęsknocie i łzach",
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.42.6",
+      "number": 6,
+      "text": "Boże mój, moja dusza przygina się we mnie; dlatego wspominam Cię z ziemi Jordanu i ze szczytów Hermonu, z góry Mizar.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.42.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa42.el_chaj"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.42.1-11"
+      ],
+      "pericope": "Wśród kipieli udręki — pamięć o łasce i pieśni w nocy",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.42.7",
+      "number": 7,
+      "text": "Głębia woła do głębi na głos Twoich wodospadów; wszystkie Twoje kipiele i Twoje fale przeszły nade mną.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.42.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa42.el_chaj"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.42.1-11"
+      ],
+      "pericope": "Wśród kipieli udręki — pamięć o łasce i pieśni w nocy"
+    },
+    {
+      "id": "PSA.42.8",
+      "number": 8,
+      "text": "Za dnia PAN ześle Swoją łaskę, a w nocy Jego pieśń będzie ze mną — modlitwa do Boga mojego życia.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.42.8"
+      ],
+      "variants": [
+        "variant.PSA.42.8.kq"
+      ],
+      "studyRefs": [
+        "study.psa42.el_chaj"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.42.1-11"
+      ],
+      "pericope": "Wśród kipieli udręki — pamięć o łasce i pieśni w nocy",
+      "footnoteRef": 3
+    },
+    {
+      "id": "PSA.42.9",
+      "number": 9,
+      "text": "Powiem Bogu, mojej Skale: „Czemu o mnie zapomniałeś? Czemu chodzę w żałobie pod uciskiem wroga?”",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.42.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa42.el_chaj"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.42.1-11"
+      ],
+      "pericope": "Wśród kipieli udręki — pamięć o łasce i pieśni w nocy"
+    },
+    {
+      "id": "PSA.42.10",
+      "number": 10,
+      "text": "Jak miażdżenie w moich kościach ranią mnie zniewagi moich ciemięzców, gdy mówią do mnie przez cały dzień: „Gdzie jest twój Bóg?”",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.42.10"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa42.el_chaj"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.42.1-11"
+      ],
+      "pericope": "Wśród kipieli udręki — pamięć o łasce i pieśni w nocy"
+    },
+    {
+      "id": "PSA.42.11",
+      "number": 11,
+      "text": "Czemu się przyginasz, moja duszo, i czemu burzysz się we mnie? Pokładaj nadzieję w Bogu, bo jeszcze będę Go wysławiał — On jest wybawieniem mojego oblicza i moim Bogiem!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.42.11"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa42.refren_dialog"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.42.1-11"
+      ],
+      "pericope": "Wśród kipieli udręki — pamięć o łasce i pieśni w nocy"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.42.0",
+      "verseId": "PSA.42.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ מַשְׂכִּיל לִבְנֵי קֹרַח",
+      "transliteration": "lamnaṣēaḥ maśkîl livnê qōraḥ",
+      "literalGloss": "do prowadzący chór · maskil (pieśń pouczająca) · do syn · Korach",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.42.1",
+      "verseId": "PSA.42.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כְּאַיָּל תַּעֲרֹג עַל אֲפִיקֵי מָיִם כֵּן נַפְשִׁי תַעֲרֹג אֵלֶיךָ אֱלֹהִים",
+      "transliteration": "kə’ayāl ta‘ărōg ‘al ’ăfîqê māyim kēn nafšî ta‘ărōg ’ēlêḵā ’ĕlōhîm",
+      "literalGloss": "jak jeleń / łania · tęsknić / pragnąć · na/nad · koryto/strumień · woda · tak/dlatego · dusza/życie · tęsknić / pragnąć · do/ku · Bóg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.42.2",
+      "verseId": "PSA.42.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "צָמְאָה נַפְשִׁי לֵאלֹהִים לְאֵל חָי מָתַי אָבוֹא וְאֵרָאֶה פְּנֵי אֱלֹהִים",
+      "transliteration": "ṣāmə’â nafšî lēlōhîm lə’ēl ḥāy mātay ’āvô wə’ērā’eh pənê ’ĕlōhîm",
+      "literalGloss": "pragnąć (mieć pragnienie) · dusza/życie · do Bóg · do Bóg/bóg · żywy/życie · kiedy · wchodzić/przychodzić · i widzieć · oblicze/przed · Bóg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.42.3",
+      "verseId": "PSA.42.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הָיְתָה לִּי דִמְעָתִי לֶחֶם יוֹמָם וָלָיְלָה בֶּאֱמֹר אֵלַי כָּל הַיּוֹם אַיֵּה אֱלֹהֶיךָ",
+      "transliteration": "hāyətâ lî dim‘ātî leḥem yômām wālāyəlâ be’ĕmōr ’ēlay kāl hayôm ’ayēh ’ĕlōhêḵā",
+      "literalGloss": "być/stać się · do · łza · chleb/pokarm · za dnia/dniem · i noc · w mówić/rzec · do/ku · wszystko/każdy · dzień · gdzie? · Bóg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.42.4",
+      "verseId": "PSA.42.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֵלֶּה אֶזְכְּרָה וְאֶשְׁפְּכָה עָלַי נַפְשִׁי כִּי אֶעֱבֹר בַּסָּךְ אֶדַּדֵּם עַד בֵּית אֱלֹהִים בְּקוֹל רִנָּה וְתוֹדָה הָמוֹן חוֹגֵג",
+      "transliteration": "’ēleh ’ezkərâ wə’ešpəḵâ ‘ālay nafšî kî ’e‘ĕvōr basāḵ ’edadēm ‘ad bêt ’ĕlōhîm bəqôl rinâ wətôdâ hāmôn ḥôgēg",
+      "literalGloss": "ci/te · pamiętać · i wylać się/rozlać · na/nad · dusza/życie · bo/że/gdy · przechodzić · w tłum / orszak · kroczyć uroczyście · aż do · dom · Bóg · w głos · okrzyk · i dziękczynienie · tłum/obfitość · świętować",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.42.5",
+      "verseId": "PSA.42.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מַה תִּשְׁתּוֹחֲחִי נַפְשִׁי וַתֶּהֱמִי עָלָי הוֹחִילִי לֵאלֹהִים כִּי עוֹד אוֹדֶנּוּ יְשׁוּעוֹת פָּנָיו",
+      "transliteration": "ma tištôḥăḥî nafšî watehĕmî ‘ālāy hôḥîlî lēlōhîm kî ‘ôd ’ôdenû yəšû‘ôt pānāyw",
+      "literalGloss": "co? · pochylić się/uniżyć · dusza/życie · i burzyć się/szumieć · na/nad · pokładać nadzieję/czekać · do Bóg · bo/że/gdy · jeszcze · dziękować/wysławiać · zbawienie/wybawienie · oblicze/przed",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.42.6",
+      "verseId": "PSA.42.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֱלֹהַי עָלַי נַפְשִׁי תִשְׁתּוֹחָח עַל כֵּן אֶזְכָּרְךָ מֵאֶרֶץ יַרְדֵּן וְחֶרְמוֹנִים מֵהַר מִצְעָר",
+      "transliteration": "’ĕlōhay ‘ālay nafšî tištôḥāḥ ‘al kēn ’ezkārəḵā mē’ereṣ yardēn wəḥermônîm mēhar miṣ‘ār",
+      "literalGloss": "Bóg · na/nad · dusza/życie · pochylić się/uniżyć · na/nad · tak/dlatego · pamiętać · z ziemia/kraj · Jordan · i Hermon · z góra · Mizar (góra)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.42.7",
+      "verseId": "PSA.42.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תְּהוֹם אֶל תְּהוֹם קוֹרֵא לְקוֹל צִנּוֹרֶיךָ כָּל מִשְׁבָּרֶיךָ וְגַלֶּיךָ עָלַי עָבָרוּ",
+      "transliteration": "təhôm ’el təhôm qôrē ləqôl ṣinôrêḵā kāl mišbārêḵā wəgalêḵā ‘ālay ‘āvārû",
+      "literalGloss": "otchłań/głębia · do/ku · otchłań/głębia · wołać/nazywać · do głos · wodospad / upust wodny · wszystko/każdy · bałwan morski / kipiel · i fala / bałwan morski · na/nad · przechodzić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.42.8",
+      "verseId": "PSA.42.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יוֹמָם יְצַוֶּה יְהוָה חַסְדּוֹ וּבַלַּיְלָה שִׁירוֹ עִמִּי תְּפִלָּה לְאֵל חַיָּי",
+      "transliteration": "yômām yəṣaweh YHWH ḥasdô ûvalaylâ šîrô ‘imî təfilâ lə’ēl ḥayāy",
+      "literalGloss": "za dnia/dniem · nakazać · JHWH (PAN) · łaska/miłosierdzie · i w noc · pieśń · z/u · modlitwa · do Bóg/bóg · żywy/życie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb; Ketiv שירה / Qere שִׁירוֹ)"
+    },
+    {
+      "id": "original.PSA.42.9",
+      "verseId": "PSA.42.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אוֹמְרָה לְאֵל סַלְעִי לָמָה שְׁכַחְתָּנִי לָמָּה קֹדֵר אֵלֵךְ בְּלַחַץ אוֹיֵב",
+      "transliteration": "’ômərâ lə’ēl sal‘î lāmâ šəḵaḥtānî lāmâ qōdēr ’ēlēḵ bəlaḥaṣ ’ôyēv",
+      "literalGloss": "mówić/rzec · do Bóg/bóg · skała · do co? · zapomnieć · do co? · chodzić w żałobie · iść/chodzić · w ucisk · wróg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.42.10",
+      "verseId": "PSA.42.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בְּרֶצַח בְּעַצְמוֹתַי חֵרְפוּנִי צוֹרְרָי בְּאָמְרָם אֵלַי כָּל הַיּוֹם אַיֵּה אֱלֹהֶיךָ",
+      "transliteration": "bəreṣaḥ bə‘aṣmôtay ḥērəfûnî ṣôrərāy bə’āmərām ’ēlay kāl hayôm ’ayēh ’ĕlōhêḵā",
+      "literalGloss": "w miażdżenie / cios · w kość · urągać / znieważać · ciemiężyć · w mówić/rzec · do/ku · wszystko/każdy · dzień · gdzie? · Bóg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.42.11",
+      "verseId": "PSA.42.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מַה תִּשְׁתּוֹחֲחִי נַפְשִׁי וּמַה תֶּהֱמִי עָלָי הוֹחִילִי לֵאלֹהִים כִּי עוֹד אוֹדֶנּוּ יְשׁוּעֹת פָּנַי וֵאלֹהָי",
+      "transliteration": "ma tištôḥăḥî nafšî ûma tehĕmî ‘ālāy hôḥîlî lēlōhîm kî ‘ôd ’ôdenû yəšû‘ōt pānay wēlōhāy",
+      "literalGloss": "co? · pochylić się/uniżyć · dusza/życie · i co? · burzyć się/szumieć · na/nad · pokładać nadzieję/czekać · do Bóg · bo/że/gdy · jeszcze · dziękować/wysławiać · zbawienie/wybawienie · oblicze/przed · i Bóg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Psalm 42 otwiera Księgę Drugą Psałterza (Ps 42–72), zwaną w biblistyce Psałterzem Elohistycznym ze względu na dominację imienia אֱלֹהִים (Elohim, „Bóg”) nad imieniem יהוה (JHWH). Nagłówek przypisuje psalm synom Koracha — lewickiemu zespołowi śpiewaków świątynnych."
+    },
+    {
+      "number": 2,
+      "verse": 5,
+      "text": "Refren z w. 5 powraca w Ps 42,11 oraz w Ps 43,5, łącząc oba psalmy w jedną wielką modlitwę tęsknoty i nadziei."
+    },
+    {
+      "number": 3,
+      "verse": 8,
+      "text": "Hebrajskie Ketiv/Qere: zapis spółgłoskowy שירה (šîrâ, „pieśń”) vs odczyt masorecki Qere שִׁירוֹ (šîrô, „Jego pieśń”), przyjęty za WLC."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa42.el_chaj",
+      "term": "לְאֵל חָי (lə’ēl ḥāy — do Boga żywego)",
+      "verseRefs": [
+        "PSA.42.1",
+        "PSA.42.2"
+      ],
+      "summary": "Tęsknota psalmisty nie dotyczy idei ani samego obrządku, lecz osobowego spotkania z „Bogiem żywym” (’ēl ḥāy). Czasownik עָרַג (‘ārag) oznacza gwałtowne, cielesne pragnienie łani szukającej wody w porze suszy."
+    },
+    {
+      "id": "study.psa42.refren_dialog",
+      "term": "הוֹחִילִי לֵאלֹהִים (hôḥîlî lē’lōhîm — pokładaj nadzieję w Bogu)",
+      "verseRefs": [
+        "PSA.42.5",
+        "PSA.42.11"
+      ],
+      "summary": "Psalmista uczy duchowej szczerości: nie udaje, że nie cierpi („moje łzy stały się moim chlebem”), ale prowadzi dialog ze swoją niespokojną duszą, kierując ją z powrotem ku nadziei w Bogu."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.42.5.panaw",
+      "verseId": "PSA.42.5",
+      "title": "Ps 42,5: WLC יְשׁוּעוֹת פָּנָיו („wybawienie Jego oblicza”) vs LXX/Ps 42,11",
+      "note": "W w. 5 tekst masorecki WLC kończy się słowami יְשׁוּעוֹת פָּנָיו („wybawienie Jego oblicza”), a w. 6 otwiera wezwanie אֱלֹהַי („Boże mój”). Septuaginta, Peszitta i część rękopisów dzielą spółgłoski jak w w. 11 i Ps 43,5 („wybawienie mojego oblicza i mój Bóg”). Przekład BCC zachowuje podział WLC."
+    },
+    {
+      "id": "variant.PSA.42.8.kq",
+      "verseId": "PSA.42.8",
+      "title": "Ps 42,8 (MT 42,9): Ketiv שירה vs Qere שִׁירוֹ",
+      "note": "W WLC/OSHB odnotowano Ketiv שירה („pieśń”) i Qere שִׁירוֹ („Jego pieśń”). Zgodnie z masoreckim Qere przekład oddaje: „a w nocy Jego pieśń będzie ze mną”."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.42.1-11",
+      "verseRange": "1–11",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Jak reagujesz w chwilach duchowej suszy lub przygnębienia — czy milkniesz przed Bogiem, czy potrafisz szczerze wylać przed Nim swoje łzy i powiedzieć własnej duszy: „Pokładaj nadzieję w Bogu”?",
+      "guidance": "Psalm 42 zdejmuje ciężar udawania nieustannej pogody ducha. Wiara nie polega na braku fal, lecz na zwracaniu się do Boga żywego właśnie wtedy, gdy fale przechodzą nad głową.",
+      "prayerFocus": "Boże żywy, moja dusza pragnie Ciebie. Kiedy przychodzi przygnębienie, ześlij mi za dnia Swoją łaskę, a w nocy włóż w moje serce Swoją pieśń."
+    }
+  ]
+}

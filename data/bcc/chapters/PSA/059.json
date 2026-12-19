@@ -1,0 +1,595 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 59",
+  "chapter": 59,
+  "chapterTitle": "Psalm 59",
+  "expectedVerseCount": 17,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Na melodię „Nie niszcz” (Al-Taszchet). Pieśń (miktam) Dawida, gdy Saul posłał ludzi i strzegli domu, aby go zabić.",
+    "hebrewFocus": "לַמְנַצֵּחַ אַל תַּשְׁחֵת לְדָוִד מִכְתָּם בִּשְׁלֹחַ שָׁאוּל וַיִּשְׁמְרוּ אֶת הַבַּיִת לַהֲמִיתוֹ",
+    "transliteration": "lamnaṣēaḥ ’al tašḥēt lədāwid miḵtām bišlōaḥ šāûl wayišmərû ’et habayit lahămîtô",
+    "literalGloss": "do prowadzący chór · Al-Taszchet (nie niszcz) · Al-Taszchet (nie niszcz) · do Dawid · miktam (pieśń) · w posyłać · Saul · i strzec · (dopełnienie) · dom · do umrzeć",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Otoczony w nocy — wołanie do PANA Zastępów",
+      "startVerse": 1,
+      "endVerse": 8
+    },
+    {
+      "title": "Bóg moją twierdzą i poranna pieśń o Jego łasce",
+      "startVerse": 9,
+      "endVerse": 17
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.59.1",
+      "number": 1,
+      "text": "Uratuj mnie od moich wrogów, mój Boże, osłoń mnie na wysokości przed powstającymi przeciw mnie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.59.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa59.elohej_chasdi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.59.1-17"
+      ],
+      "pericope": "Otoczony w nocy — wołanie do PANA Zastępów",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.59.2",
+      "number": 2,
+      "text": "Uratuj mnie od czyniących nieprawość i wybaw mnie od ludzi żądnych krwi!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.59.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa59.elohej_chasdi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.59.1-17"
+      ],
+      "pericope": "Otoczony w nocy — wołanie do PANA Zastępów"
+    },
+    {
+      "id": "PSA.59.3",
+      "number": 3,
+      "text": "Bo oto czyhają na moje życie, zbierają się przeciw mnie silni — bez mojego występku i bez mojego grzechu, PANIE!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.59.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa59.elohej_chasdi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.59.1-17"
+      ],
+      "pericope": "Otoczony w nocy — wołanie do PANA Zastępów"
+    },
+    {
+      "id": "PSA.59.4",
+      "number": 4,
+      "text": "Bez mojej winy biegną i szykują się do ataku — obudź się, wyjdź mi naprzeciw i spójrz!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.59.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa59.elohej_chasdi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.59.1-17"
+      ],
+      "pericope": "Otoczony w nocy — wołanie do PANA Zastępów"
+    },
+    {
+      "id": "PSA.59.5",
+      "number": 5,
+      "text": "Ty zaś, PANIE, Boże Zastępów, Boże Izraela, przebudź się, by nawiedzić wszystkie narody; nie oszczędzaj żadnego z przewrotnych zdrajców! Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.59.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa59.elohej_chasdi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.59.1-17"
+      ],
+      "pericope": "Otoczony w nocy — wołanie do PANA Zastępów"
+    },
+    {
+      "id": "PSA.59.6",
+      "number": 6,
+      "text": "Wracają wieczorem, wyją jak psy i krążą wokół miasta.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.59.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa59.elohej_chasdi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.59.1-17"
+      ],
+      "pericope": "Otoczony w nocy — wołanie do PANA Zastępów"
+    },
+    {
+      "id": "PSA.59.7",
+      "number": 7,
+      "text": "Oto tryskają złem ze swoich ust, miecze są na ich wargach — mówią: „Bo któż słyszy?”",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.59.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa59.elohej_chasdi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.59.1-17"
+      ],
+      "pericope": "Otoczony w nocy — wołanie do PANA Zastępów"
+    },
+    {
+      "id": "PSA.59.8",
+      "number": 8,
+      "text": "Lecz Ty, PANIE, śmiejesz się z nich, szydzisz ze wszystkich narodów.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.59.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa59.elohej_chasdi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.59.1-17"
+      ],
+      "pericope": "Otoczony w nocy — wołanie do PANA Zastępów"
+    },
+    {
+      "id": "PSA.59.9",
+      "number": 9,
+      "text": "Mocy moja, na Ciebie będę zważał, bo Bóg jest moją twierdzą!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.59.9"
+      ],
+      "variants": [
+        "variant.PSA.59.9.uzzi"
+      ],
+      "studyRefs": [
+        "study.psa59.elohej_chasdi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.59.1-17"
+      ],
+      "pericope": "Bóg moją twierdzą i poranna pieśń o Jego łasce",
+      "paragraphStart": true,
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.59.10",
+      "number": 10,
+      "text": "Bóg mojej łaski wyjdzie mi naprzeciw; Bóg pozwoli mi spokojnie spojrzeć na moich prześladowców.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.59.10"
+      ],
+      "variants": [
+        "variant.PSA.59.10.kq"
+      ],
+      "studyRefs": [
+        "study.psa59.elohej_chasdi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.59.1-17"
+      ],
+      "pericope": "Bóg moją twierdzą i poranna pieśń o Jego łasce",
+      "footnoteRef": 3
+    },
+    {
+      "id": "PSA.59.11",
+      "number": 11,
+      "text": "Nie zabijaj ich, aby mój lud nie zapomniał — rozprosz ich Swoją mocą i powal, Panie, nasza Tarczo!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.59.11"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa59.elohej_chasdi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.59.1-17"
+      ],
+      "pericope": "Bóg moją twierdzą i poranna pieśń o Jego łasce"
+    },
+    {
+      "id": "PSA.59.12",
+      "number": 12,
+      "text": "Grzechem ich ust jest słowo ich warg; niech wpadną w sidła własnej pychy za przekleństwo i kłamstwo, które rozgłaszają!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.59.12"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa59.elohej_chasdi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.59.1-17"
+      ],
+      "pericope": "Bóg moją twierdzą i poranna pieśń o Jego łasce"
+    },
+    {
+      "id": "PSA.59.13",
+      "number": 13,
+      "text": "Połóż im kres w gniewie, połóż kres, aby ich nie było — i niech poznają, że Bóg panuje w Jakubie aż po krańce ziemi! Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.59.13"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa59.elohej_chasdi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.59.1-17"
+      ],
+      "pericope": "Bóg moją twierdzą i poranna pieśń o Jego łasce"
+    },
+    {
+      "id": "PSA.59.14",
+      "number": 14,
+      "text": "Niech wracają wieczorem, wyją jak psy i krążą wokół miasta,",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.59.14"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa59.elohej_chasdi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.59.1-17"
+      ],
+      "pericope": "Bóg moją twierdzą i poranna pieśń o Jego łasce"
+    },
+    {
+      "id": "PSA.59.15",
+      "number": 15,
+      "text": "niech błąkają się w poszukiwaniu żeru — a jeśli się nie nasycą, niech wyją przez noc!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.59.15"
+      ],
+      "variants": [
+        "variant.PSA.59.15.kq"
+      ],
+      "studyRefs": [
+        "study.psa59.elohej_chasdi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.59.1-17"
+      ],
+      "pericope": "Bóg moją twierdzą i poranna pieśń o Jego łasce",
+      "footnoteRef": 4
+    },
+    {
+      "id": "PSA.59.16",
+      "number": 16,
+      "text": "Ja zaś będę śpiewał o Twojej mocy i o poranku wyśpiewam z radością Twoją łaskę — bo byłeś dla mnie twierdzą i schronieniem w dniu mojej udręki!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.59.16"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa59.elohej_chasdi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.59.1-17"
+      ],
+      "pericope": "Bóg moją twierdzą i poranna pieśń o Jego łasce"
+    },
+    {
+      "id": "PSA.59.17",
+      "number": 17,
+      "text": "Mocy moja, Tobie będę śpiewał psalmy, bo Bóg jest moją twierdzą, Bogiem mojej łaski!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.59.17"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa59.elohej_chasdi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.59.1-17"
+      ],
+      "pericope": "Bóg moją twierdzą i poranna pieśń o Jego łasce"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.59.0",
+      "verseId": "PSA.59.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ אַל תַּשְׁחֵת לְדָוִד מִכְתָּם בִּשְׁלֹחַ שָׁאוּל וַיִּשְׁמְרוּ אֶת הַבַּיִת לַהֲמִיתוֹ",
+      "transliteration": "lamnaṣēaḥ ’al tašḥēt lədāwid miḵtām bišlōaḥ šāûl wayišmərû ’et habayit lahămîtô",
+      "literalGloss": "do prowadzący chór · Al-Taszchet (nie niszcz) · Al-Taszchet (nie niszcz) · do Dawid · miktam (pieśń) · w posyłać · Saul · i strzec · (dopełnienie) · dom · do umrzeć",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.59.1",
+      "verseId": "PSA.59.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הַצִּילֵנִי מֵאֹיְבַי אֱלֹהָי מִּמִתְקוֹמְמַי תְּשַׂגְּבֵנִי",
+      "transliteration": "haṣîlēnî mē’ōyəvay ’ĕlōhāy mimitqôməmay təśagəvēnî",
+      "literalGloss": "ratować · z wróg · Bóg · z wstać · osłonić wysoko/wywyższyć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.59.2",
+      "verseId": "PSA.59.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הַצִּילֵנִי מִפֹּעֲלֵי אָוֶן וּמֵאַנְשֵׁי דָמִים הוֹשִׁיעֵנִי",
+      "transliteration": "haṣîlēnî mipō‘ălê ’āwen ûmē’anšê dāmîm hôšî‘ēnî",
+      "literalGloss": "ratować · z czynić/działać · nieprawość · i z mąż/człowiek · krew · wybawić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.59.3",
+      "verseId": "PSA.59.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי הִנֵּה אָרְבוּ לְנַפְשִׁי יָגוּרוּ עָלַי עַזִים לֹא פִשְׁעִי וְלֹא חַטָּאתִי יְהוָה",
+      "transliteration": "kî hinēh ’ārəvû lənafšî yāgûrû ‘ālay ‘azîm lō fiš‘î wəlō ḥaṭātî YHWH",
+      "literalGloss": "bo/że/gdy · oto · czyhać/zaczaić się · do dusza/życie · przebywać obcy · na/nad · mocny/potężny · nie · występek · i nie · grzech · JHWH (PAN)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.59.4",
+      "verseId": "PSA.59.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בְּלִי עָוֺן יְרוּצוּן וְיִכּוֹנָנוּ עוּרָה לִקְרָאתִי וּרְאֵה",
+      "transliteration": "bəlî ‘āwōn yərûṣûn wəyikônānû ‘ûrâ liqrātî ûrə’ēh",
+      "literalGloss": "bez/nie · nieprawość/wina · biec · i przygotować/utwierdzić · pobudzić · do naprzeciw/spotkać · i widzieć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.59.5",
+      "verseId": "PSA.59.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְאַתָּה יְהוָה אֱלֹהִים צְבָאוֹת אֱלֹהֵי יִשְׂרָאֵל הָקִיצָה לִפְקֹד כָּל הַגּוֹיִם אַל תָּחֹן כָּל בֹּגְדֵי אָוֶן סֶלָה",
+      "transliteration": "wə’atâ YHWH ’ĕlōhîm ṣəvāôt ’ĕlōhê yiśrā’ēl hāqîṣâ lifqōd kāl hagôyim ’al tāḥōn kāl bōgədê ’āwen selâ",
+      "literalGloss": "i ty · JHWH (PAN) · Bóg · zastęp/wojsko · Bóg · Izrael · obudzić się · do nawiedzić/wyznaczyć · wszystko/każdy · naród · nie (zakaz) · okazać łaskę · wszystko/każdy · zdradzić · nieprawość · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.59.6",
+      "verseId": "PSA.59.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יָשׁוּבוּ לָעֶרֶב יֶהֱמוּ כַכָּלֶב וִיסוֹבְבוּ עִיר",
+      "transliteration": "yāšûvû lā‘erev yehĕmû ḵakālev wîsôvəvû ‘îr",
+      "literalGloss": "wracać · do wieczór · burzyć się/szumieć · jak pies · i obrócić się · miasto",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.59.7",
+      "verseId": "PSA.59.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הִנֵּה יַבִּיעוּן בְּפִיהֶם חֲרָבוֹת בְּשִׂפְתוֹתֵיהֶם כִּי מִי שֹׁמֵעַ",
+      "transliteration": "hinēh yabî‘ûn bəfîhem ḥărāvôt bəśiftôtêhem kî mî šōmēa‘",
+      "literalGloss": "oto · wylewać/przekazywać · w usta · miecz · w warga/mowa · bo/że/gdy · kto? · słuchać/słyszeć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.59.8",
+      "verseId": "PSA.59.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְאַתָּה יְהוָה תִּשְׂחַק לָמוֹ תִּלְעַג לְכָל גּוֹיִם",
+      "transliteration": "wə’atâ YHWH tiśḥaq lāmô til‘ag ləḵāl gôyim",
+      "literalGloss": "i ty · JHWH (PAN) · śmiać się · do · szydzić/drwić · do wszystko/każdy · naród",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.59.9",
+      "verseId": "PSA.59.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עֻזּוֹ אֵלֶיךָ אֶשְׁמֹרָה כִּי אֱלֹהִים מִשְׂגַּבִּי",
+      "transliteration": "‘uzô ’ēlêḵā ’ešmōrâ kî ’ĕlōhîm miśgabî",
+      "literalGloss": "moc/siła · do/ku · strzec · bo/że/gdy · Bóg · warownia/twierdza",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.59.10",
+      "verseId": "PSA.59.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֱלֹהֵי חַסְדִּי יְקַדְּמֵנִי אֱלֹהִים יַרְאֵנִי בְשֹׁרְרָי",
+      "transliteration": "’ĕlōhê ḥasdî yəqadəmēnî ’ĕlōhîm yar’ēnî vəšōrərāy",
+      "literalGloss": "Bóg · łaska/miłosierdzie · wyjść naprzeciw/uprzedzić · Bóg · widzieć · w przeciwnik/czyhający",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb; Ketiv חסדו / Qere חַסְדִּי)"
+    },
+    {
+      "id": "original.PSA.59.11",
+      "verseId": "PSA.59.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַל תַּהַרְגֵם פֶּן יִשְׁכְּחוּ עַמִּי הֲנִיעֵמוֹ בְחֵילְךָ וְהוֹרִידֵמוֹ מָגִנֵּנוּ אֲדֹנָי",
+      "transliteration": "’al tahargēm pen yiškəḥû ‘amî hănî‘ēmô vəḥêləḵā wəhôrîdēmô māginēnû ’ădōnāy",
+      "literalGloss": "nie (zakaz) · zabić · aby nie · zapomnieć · lud · kiwać/chwiać się · w moc/wojsko · i zstępować · tarcza · Pan",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.59.12",
+      "verseId": "PSA.59.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "חַטַּאת פִּימוֹ דְּבַר שְׂפָתֵימוֹ וְיִלָּכְדוּ בִגְאוֹנָם וּמֵאָלָה וּמִכַּחַשׁ יְסַפֵּרוּ",
+      "transliteration": "ḥaṭat pîmô dəvar śəfātêmô wəyilāḵədû vigônām ûmē’ālâ ûmikaḥaš yəsapērû",
+      "literalGloss": "grzech · usta · słowo/sprawa · warga/mowa · i zdobyć · w chluba / duma / majestat · i z przekleństwo/przysięga · i z kłamstwo / obłuda · pisarz",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.59.13",
+      "verseId": "PSA.59.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כַּלֵּה בְחֵמָה כַּלֵּה וְאֵינֵמוֹ וְיֵדְעוּ כִּי אֱלֹהִים מֹשֵׁל בְּיַעֲקֹב לְאַפְסֵי הָאָרֶץ סֶלָה",
+      "transliteration": "kalēh vəḥēmâ kalēh wə’ênēmô wəyēdə‘û kî ’ĕlōhîm mōšēl bəya‘ăqōv lə’afsê hā’āreṣ selâ",
+      "literalGloss": "dokończyć · w zapalczywość/gniew · dokończyć · i nie ma · i wiedzieć/poznać · bo/że/gdy · Bóg · panować · w Jakub · do kraniec/kres · ziemia/kraj · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.59.14",
+      "verseId": "PSA.59.14",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְיָשׁוּבוּ לָעֶרֶב יֶהֱמוּ כַכָּלֶב וִיסוֹבְבוּ עִיר",
+      "transliteration": "wəyāšûvû lā‘erev yehĕmû ḵakālev wîsôvəvû ‘îr",
+      "literalGloss": "i wracać · do wieczór · burzyć się/szumieć · jak pies · i obrócić się · miasto",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.59.15",
+      "verseId": "PSA.59.15",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הֵמָּה יְנִיעוּן לֶאֱכֹל אִם לֹא יִשְׂבְּעוּ וַיָּלִינוּ",
+      "transliteration": "hēmâ yənî‘ûn le’ĕḵōl ’im lō yiśbə‘û wayālînû",
+      "literalGloss": "oni · kiwać/chwiać się · do jeść · jeśli · nie · nasycić · i nocować/gościć/spocząć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb; Ketiv ינועון / Qere יְנִיעוּן)"
+    },
+    {
+      "id": "original.PSA.59.16",
+      "verseId": "PSA.59.16",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַאֲנִי אָשִׁיר עֻזֶּךָ וַאֲרַנֵּן לַבֹּקֶר חַסְדֶּךָ כִּי הָיִיתָ מִשְׂגָּב לִי וּמָנוֹס בְּיוֹם צַר לִי",
+      "transliteration": "wa’ănî ’āšîr ‘uzeḵā wa’ăranēn labōqer ḥasdeḵā kî hāyîtā miśgāv lî ûmānôs bəyôm ṣar lî",
+      "literalGloss": "i ja · śpiewać · moc/siła · i śpiewać radośnie · do poranek · łaska/miłosierdzie · bo/że/gdy · być/stać się · warownia/twierdza · do · i schronienie / ucieczka · w dzień · ucisk/przeciwnik · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.59.17",
+      "verseId": "PSA.59.17",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עֻזִּי אֵלֶיךָ אֲזַמֵּרָה כִּי אֱלֹהִים מִשְׂגַּבִּי אֱלֹהֵי חַסְדִּי",
+      "transliteration": "‘uzî ’ēlêḵā ’ăzamērâ kî ’ĕlōhîm miśgabî ’ĕlōhê ḥasdî",
+      "literalGloss": "moc/siła · do/ku · śpiewać psalmy/grać · bo/że/gdy · Bóg · warownia/twierdza · Bóg · łaska/miłosierdzie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Nagłówek nawiązuje do nocy, gdy wysłannicy Saula otoczyli dom Dawida, a Mikal pomogła mu uciec przez okno (1 Sm 19,11–12)."
+    },
+    {
+      "number": 2,
+      "verse": 9,
+      "text": "W w. 9 tekst masorecki WLC ma עֻזּוֹ („Jego mocy”), podczas gdy wiele rękopisów, LXX, Peszitta i identyczny refren w w. 17 czytają עֻזִּי („Mocy moja”) — zob. Warstwa III."
+    },
+    {
+      "number": 3,
+      "verse": 10,
+      "text": "Hebrajskie Ketiv/Qere: Ketiv חסדו („Bóg Jego łaski”) vs Qere חַסְדִּי („Bóg mojej łaski”), przyjęte zgodnie z WLC."
+    },
+    {
+      "number": 4,
+      "verse": 15,
+      "text": "Hebrajskie Ketiv/Qere: Ketiv ינועון (qal) vs Qere יְנִיעוּן (hifil, „błąkają się”), przyjęte zgodnie z WLC."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa59.elohej_chasdi",
+      "term": "אֱלֹהֵי חַסְדִּי (’ĕlōhê ḥasdî — Bóg mojej łaski)",
+      "verseRefs": [
+        "PSA.59.10",
+        "PSA.59.16",
+        "PSA.59.17"
+      ],
+      "summary": "Psalm 59 kontrastuje nocne wycie wrogów krążących wokół domu (w. 6, 14) z poranną pieśnią ocalonego (w. 16). Imię „Bóg mojej łaski” (אֱלֹהֵי חַסְדִּי) staje się kotwicą spokoju w chwili oblężenia."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.59.9.uzzi",
+      "verseId": "PSA.59.9",
+      "title": "Ps 59,9 (MT 59,10): WLC עֻזּוֹ („Jego moc”) vs rękopisy/LXX/w. 17 עֻזִּי („Mocy moja”)",
+      "note": "WLC zapisuje עֻזּוֹ (3 os. lp.), natomiast liczne rękopisy hebrajskie, LXX, Wulgata, Peszitta oraz równoległy refren w w. 17 czytają עֻזִּי („Mocy moja”). Przekład BCC przyjmuje wariant kontekstowy zgodny z w. 17, zachowując brzmienie WLC w Warstwie II."
+    },
+    {
+      "id": "variant.PSA.59.10.kq",
+      "verseId": "PSA.59.10",
+      "title": "Ps 59,10 (MT 59,11): Ketiv חסדו vs Qere חַסְדִּי",
+      "note": "Ketiv חסדו („Jego łaski”) vs masoreckie Qere חַסְדִּי („mojej łaski”), zbieżne z w. 17. Przekład BCC oddaje Qere z WLC: „Bóg mojej łaski wyjdzie mi naprzeciw”."
+    },
+    {
+      "id": "variant.PSA.59.15.kq",
+      "verseId": "PSA.59.15",
+      "title": "Ps 59,15 (MT 59,16): Ketiv ינועון vs Qere יְנִיעוּן",
+      "note": "Ketiv ינועון (qal) vs Qere יְנִיעוּן (hifil, „tułają się / błąkają się”). W obu formach sens jest zbieżny; przekład oddaje Qere z WLC."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.59.1-17",
+      "verseRange": "1–17",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Co pomaga Ci przetrwać „noc” niepokoju i osaczenia w takim zaufaniu, by już o poranku zaśpiewać o Bożej mocy i łasce?",
+      "guidance": "Psalm 59 uczy, by w chwili lęku powtarzać sobie prawdę o tym, kim jest Bóg: „Moja Mocy, moja Twierdzo, Boże mojej łaski”. Nocne zagrożenie mija, a Boża wierność wita każdy poranek.",
+      "prayerFocus": "Boże mojej łaski i mojej twierdzy, wyjdź mi naprzeciw w trudnych chwilach. Chcę o poranku śpiewać z radością o Twojej mocy i wierności."
+    }
+  ]
+}

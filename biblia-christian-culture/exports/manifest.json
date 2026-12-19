@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-19T08:16:01.689Z",
+  "generatedAt": "2026-12-19T08:49:29.091Z",
   "edition": "bcc-pl",
-  "revision": "0.7.0",
+  "revision": "0.8.0",
   "status": "published",
   "reviewStatus": "pending",
   "filesCount": 48,
@@ -53,8 +53,8 @@
       "revision": "0.7.0",
       "status": "published",
       "pages": 3,
-      "bytes": 1391681,
-      "sha256": "463c4396acb530e98a2fbf5c73bb14b81b64c26c8cc021741e74b8bbdf0a9ad7",
+      "bytes": 1391677,
+      "sha256": "ef628c61262c053147314714dea8998ce80a8d58f21ce7015be67b73b21a1af5",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-psalmy-01-pl-czytelnicze-v0.7.0.pdf"
     },
     {
@@ -71,7 +71,7 @@
       "status": "published",
       "pages": 3,
       "bytes": 1391254,
-      "sha256": "8bd64797724ece3fb54963c7db0767a03f7bed418b8779e25d037192977ac7db",
+      "sha256": "70fff8e4c544d6e3a58b10ffa96035e65bb07713a40aeed825682cf5b4a3ba44",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-psalmy-01-pl-czytelnicze-a4-v0.7.0.pdf"
     },
     {
@@ -120,8 +120,8 @@
       "revision": "0.7.0",
       "status": "published",
       "pages": 7,
-      "bytes": 1591987,
-      "sha256": "092fad5d4ea1968e1c3175f3a9b3168461dbb1a82a7219468f735e1c1e9d73cd",
+      "bytes": 1591986,
+      "sha256": "8d3d515fdd6c1f9d0607bf41003f5f158ef5b5a13de4b732d8f9e74c378dd8d1",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-psalmy-01-pl-studyjne-v0.7.0.pdf"
     },
     {
@@ -138,142 +138,142 @@
       "status": "published",
       "pages": 5,
       "bytes": 1588397,
-      "sha256": "07ba6db74f61a73b4f7b95d019711c9f658737fcb2a4ca6b76653fa6f77b7290",
+      "sha256": "750d38e7ac6d87e7ff14d574eac2e76666d66bf7185c3a5fe130afd4711dd2cb",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-psalmy-01-pl-studyjne-a4-v0.7.0.pdf"
     },
     {
       "bookId": "PSA",
       "bookName": "Księga Psalmów",
-      "filename": "bcc-psalmy-zakres-01-41-z-150-pl-czytelnicze-v0.7.0.txt",
-      "label": "Księga Psalmów — Zakres 1–41 z 150 psalmów (Ps 1–41 · 616 wersetów) (czytelnicze) · TXT",
-      "scope": "psalmy-zakres-01-41-z-150",
-      "scopeLabel": "Księga Psalmów — Zakres 1–41 z 150 psalmów (Ps 1–41 · 616 wersetów)",
+      "filename": "bcc-psalmy-zakres-01-72-z-150-pl-czytelnicze-v0.8.0.txt",
+      "label": "Księga Psalmów — Zakres 1–72 z 150 psalmów (Ps 1–72 · 1081 wersetów) (czytelnicze) · TXT",
+      "scope": "psalmy-zakres-01-72-z-150",
+      "scopeLabel": "Księga Psalmów — Zakres 1–72 z 150 psalmów (Ps 1–72 · 1081 wersetów)",
       "profile": "czytelnicze",
       "format": "TXT",
       "mime": "text/plain; charset=utf-8",
-      "revision": "0.7.0",
+      "revision": "0.8.0",
       "status": "published",
-      "bytes": 89073,
-      "sha256": "a6791e378ce4fd1bfc2256f7cb0ed580796b70ba70d83afd6045231aad3bf243",
-      "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-psalmy-zakres-01-41-z-150-pl-czytelnicze-v0.7.0.txt"
+      "bytes": 187975,
+      "sha256": "6f6040316bd2c8517027ac91ca4f41a9604ac0ee4423c1b9603798505e8b268c",
+      "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-psalmy-zakres-01-72-z-150-pl-czytelnicze-v0.8.0.txt"
     },
     {
       "bookId": "PSA",
       "bookName": "Księga Psalmów",
-      "filename": "bcc-psalmy-zakres-01-41-z-150-pl-czytelnicze-v0.7.0.epub",
-      "label": "Księga Psalmów — Zakres 1–41 z 150 psalmów (Ps 1–41 · 616 wersetów) (czytelnicze) · EPUB 3",
-      "scope": "psalmy-zakres-01-41-z-150",
-      "scopeLabel": "Księga Psalmów — Zakres 1–41 z 150 psalmów (Ps 1–41 · 616 wersetów)",
+      "filename": "bcc-psalmy-zakres-01-72-z-150-pl-czytelnicze-v0.8.0.epub",
+      "label": "Księga Psalmów — Zakres 1–72 z 150 psalmów (Ps 1–72 · 1081 wersetów) (czytelnicze) · EPUB 3",
+      "scope": "psalmy-zakres-01-72-z-150",
+      "scopeLabel": "Księga Psalmów — Zakres 1–72 z 150 psalmów (Ps 1–72 · 1081 wersetów)",
       "profile": "czytelnicze",
       "format": "EPUB",
       "mime": "application/epub+zip",
-      "revision": "0.7.0",
+      "revision": "0.8.0",
       "status": "published",
       "epubcheck": "PASS",
-      "bytes": 1478022,
-      "sha256": "22e6ea52b2bdda8b2c693f3bd56c184cc200aa86b0c9ccf80208408e7ccaada7",
-      "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-psalmy-zakres-01-41-z-150-pl-czytelnicze-v0.7.0.epub"
+      "bytes": 1537436,
+      "sha256": "6f801bea621752ff4c0a9d0e460c2d52d47f802714b29c37fc5e9e65feff33ff",
+      "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-psalmy-zakres-01-72-z-150-pl-czytelnicze-v0.8.0.epub"
     },
     {
       "bookId": "PSA",
       "bookName": "Księga Psalmów",
-      "filename": "bcc-psalmy-zakres-01-41-z-150-pl-czytelnicze-v0.7.0.pdf",
-      "label": "Księga Psalmów — Zakres 1–41 z 150 psalmów (Ps 1–41 · 616 wersetów) (czytelnicze) · PDF A5",
-      "scope": "psalmy-zakres-01-41-z-150",
-      "scopeLabel": "Księga Psalmów — Zakres 1–41 z 150 psalmów (Ps 1–41 · 616 wersetów)",
+      "filename": "bcc-psalmy-zakres-01-72-z-150-pl-czytelnicze-v0.8.0.pdf",
+      "label": "Księga Psalmów — Zakres 1–72 z 150 psalmów (Ps 1–72 · 1081 wersetów) (czytelnicze) · PDF A5",
+      "scope": "psalmy-zakres-01-72-z-150",
+      "scopeLabel": "Księga Psalmów — Zakres 1–72 z 150 psalmów (Ps 1–72 · 1081 wersetów)",
       "profile": "czytelnicze",
       "format": "PDF A5",
       "mime": "application/pdf",
-      "revision": "0.7.0",
+      "revision": "0.8.0",
       "status": "published",
-      "pages": 65,
-      "bytes": 1766718,
-      "sha256": "5e8581e23ce415b2054d4e67ca7165afaa8f580680d7db3d332776bd03c51ac6",
-      "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-psalmy-zakres-01-41-z-150-pl-czytelnicze-v0.7.0.pdf"
+      "pages": 148,
+      "bytes": 2022176,
+      "sha256": "d15409c4562901390135222de0b16e9a9292bbda1dc3b38ce2ab23dc1d0c20bd",
+      "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-psalmy-zakres-01-72-z-150-pl-czytelnicze-v0.8.0.pdf"
     },
     {
       "bookId": "PSA",
       "bookName": "Księga Psalmów",
-      "filename": "bcc-psalmy-zakres-01-41-z-150-pl-czytelnicze-a4-v0.7.0.pdf",
-      "label": "Księga Psalmów — Zakres 1–41 z 150 psalmów (Ps 1–41 · 616 wersetów) (czytelnicze) · PDF A4",
-      "scope": "psalmy-zakres-01-41-z-150",
-      "scopeLabel": "Księga Psalmów — Zakres 1–41 z 150 psalmów (Ps 1–41 · 616 wersetów)",
+      "filename": "bcc-psalmy-zakres-01-72-z-150-pl-czytelnicze-a4-v0.8.0.pdf",
+      "label": "Księga Psalmów — Zakres 1–72 z 150 psalmów (Ps 1–72 · 1081 wersetów) (czytelnicze) · PDF A4",
+      "scope": "psalmy-zakres-01-72-z-150",
+      "scopeLabel": "Księga Psalmów — Zakres 1–72 z 150 psalmów (Ps 1–72 · 1081 wersetów)",
       "profile": "czytelnicze",
       "format": "PDF A4",
       "mime": "application/pdf",
-      "revision": "0.7.0",
+      "revision": "0.8.0",
       "status": "published",
-      "pages": 37,
-      "bytes": 1733255,
-      "sha256": "01c536346cf63875228dcf5ff8ec7f07759e30c04d760318e4d5b0388b6913dd",
-      "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-psalmy-zakres-01-41-z-150-pl-czytelnicze-a4-v0.7.0.pdf"
+      "pages": 86,
+      "bytes": 1948951,
+      "sha256": "9c8ce17c6ea634ce9ab1d87c361f67aac6ffc06722611afdc71e28b3af602bdb",
+      "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-psalmy-zakres-01-72-z-150-pl-czytelnicze-a4-v0.8.0.pdf"
     },
     {
       "bookId": "PSA",
       "bookName": "Księga Psalmów",
-      "filename": "bcc-psalmy-zakres-01-41-z-150-pl-studyjne-v0.7.0.txt",
-      "label": "Księga Psalmów — Zakres 1–41 z 150 psalmów (Ps 1–41 · 616 wersetów) (studyjne) · TXT",
-      "scope": "psalmy-zakres-01-41-z-150",
-      "scopeLabel": "Księga Psalmów — Zakres 1–41 z 150 psalmów (Ps 1–41 · 616 wersetów)",
+      "filename": "bcc-psalmy-zakres-01-72-z-150-pl-studyjne-v0.8.0.txt",
+      "label": "Księga Psalmów — Zakres 1–72 z 150 psalmów (Ps 1–72 · 1081 wersetów) (studyjne) · TXT",
+      "scope": "psalmy-zakres-01-72-z-150",
+      "scopeLabel": "Księga Psalmów — Zakres 1–72 z 150 psalmów (Ps 1–72 · 1081 wersetów)",
       "profile": "studyjne",
       "format": "TXT",
       "mime": "text/plain; charset=utf-8",
-      "revision": "0.7.0",
+      "revision": "0.8.0",
       "status": "published",
-      "bytes": 420064,
-      "sha256": "235c09706e31d60955b5b20cfb0a764b3cb735e2d2701fc8d157c6b93a91cc92",
-      "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-psalmy-zakres-01-41-z-150-pl-studyjne-v0.7.0.txt"
+      "bytes": 754840,
+      "sha256": "5ac459dd35e6ec35c3d5255abe91bfb5cd3d7b7927ccf6c03cbdcd1eedc03225",
+      "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-psalmy-zakres-01-72-z-150-pl-studyjne-v0.8.0.txt"
     },
     {
       "bookId": "PSA",
       "bookName": "Księga Psalmów",
-      "filename": "bcc-psalmy-zakres-01-41-z-150-pl-studyjne-v0.7.0.epub",
-      "label": "Księga Psalmów — Zakres 1–41 z 150 psalmów (Ps 1–41 · 616 wersetów) (studyjne) · EPUB 3",
-      "scope": "psalmy-zakres-01-41-z-150",
-      "scopeLabel": "Księga Psalmów — Zakres 1–41 z 150 psalmów (Ps 1–41 · 616 wersetów)",
+      "filename": "bcc-psalmy-zakres-01-72-z-150-pl-studyjne-v0.8.0.epub",
+      "label": "Księga Psalmów — Zakres 1–72 z 150 psalmów (Ps 1–72 · 1081 wersetów) (studyjne) · EPUB 3",
+      "scope": "psalmy-zakres-01-72-z-150",
+      "scopeLabel": "Księga Psalmów — Zakres 1–72 z 150 psalmów (Ps 1–72 · 1081 wersetów)",
       "profile": "studyjne",
       "format": "EPUB",
       "mime": "application/epub+zip",
-      "revision": "0.7.0",
+      "revision": "0.8.0",
       "status": "published",
       "epubcheck": "PASS",
-      "bytes": 1631500,
-      "sha256": "913ba1e1bbe7a9fcae38d33b77b71f2cd845e70cb43fa7fbeab661a9fdee6484",
-      "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-psalmy-zakres-01-41-z-150-pl-studyjne-v0.7.0.epub"
+      "bytes": 1800765,
+      "sha256": "80903e16d3d0777e82ba031fb8a2a3ad5a599f0ce7b9005aea32ab8380fe21ee",
+      "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-psalmy-zakres-01-72-z-150-pl-studyjne-v0.8.0.epub"
     },
     {
       "bookId": "PSA",
       "bookName": "Księga Psalmów",
-      "filename": "bcc-psalmy-zakres-01-41-z-150-pl-studyjne-v0.7.0.pdf",
-      "label": "Księga Psalmów — Zakres 1–41 z 150 psalmów (Ps 1–41 · 616 wersetów) (studyjne) · PDF A5",
-      "scope": "psalmy-zakres-01-41-z-150",
-      "scopeLabel": "Księga Psalmów — Zakres 1–41 z 150 psalmów (Ps 1–41 · 616 wersetów)",
+      "filename": "bcc-psalmy-zakres-01-72-z-150-pl-studyjne-v0.8.0.pdf",
+      "label": "Księga Psalmów — Zakres 1–72 z 150 psalmów (Ps 1–72 · 1081 wersetów) (studyjne) · PDF A5",
+      "scope": "psalmy-zakres-01-72-z-150",
+      "scopeLabel": "Księga Psalmów — Zakres 1–72 z 150 psalmów (Ps 1–72 · 1081 wersetów)",
       "profile": "studyjne",
       "format": "PDF A5",
       "mime": "application/pdf",
-      "revision": "0.7.0",
+      "revision": "0.8.0",
       "status": "published",
-      "pages": 306,
-      "bytes": 3272374,
-      "sha256": "95d40f2541e4ee3c3c1ed040213c6415172280a5b66453bce046618193d16035",
-      "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-psalmy-zakres-01-41-z-150-pl-studyjne-v0.7.0.pdf"
+      "pages": 554,
+      "bytes": 4375243,
+      "sha256": "4e52bf6f8dd8f7007b5a04e4d674a4655bc5f864ce86810b567762aefbfb1ec7",
+      "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-psalmy-zakres-01-72-z-150-pl-studyjne-v0.8.0.pdf"
     },
     {
       "bookId": "PSA",
       "bookName": "Księga Psalmów",
-      "filename": "bcc-psalmy-zakres-01-41-z-150-pl-studyjne-a4-v0.7.0.pdf",
-      "label": "Księga Psalmów — Zakres 1–41 z 150 psalmów (Ps 1–41 · 616 wersetów) (studyjne) · PDF A4",
-      "scope": "psalmy-zakres-01-41-z-150",
-      "scopeLabel": "Księga Psalmów — Zakres 1–41 z 150 psalmów (Ps 1–41 · 616 wersetów)",
+      "filename": "bcc-psalmy-zakres-01-72-z-150-pl-studyjne-a4-v0.8.0.pdf",
+      "label": "Księga Psalmów — Zakres 1–72 z 150 psalmów (Ps 1–72 · 1081 wersetów) (studyjne) · PDF A4",
+      "scope": "psalmy-zakres-01-72-z-150",
+      "scopeLabel": "Księga Psalmów — Zakres 1–72 z 150 psalmów (Ps 1–72 · 1081 wersetów)",
       "profile": "studyjne",
       "format": "PDF A4",
       "mime": "application/pdf",
-      "revision": "0.7.0",
+      "revision": "0.8.0",
       "status": "published",
-      "pages": 180,
-      "bytes": 3110083,
-      "sha256": "1b8f2d0aceebe31509590b18b783ee6d81724cf5c242ef7eff79b1bb9271c0ef",
-      "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-psalmy-zakres-01-41-z-150-pl-studyjne-a4-v0.7.0.pdf"
+      "pages": 325,
+      "bytes": 4076617,
+      "sha256": "4328aa44a8198de46f25485af092275d13d175cbccd68cc0c44e391dd55e86e9",
+      "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-psalmy-zakres-01-72-z-150-pl-studyjne-a4-v0.8.0.pdf"
     },
     {
       "bookId": "JHN",
@@ -322,7 +322,7 @@
       "status": "published",
       "pages": 7,
       "bytes": 1474070,
-      "sha256": "f241411d6197614efbd3916fc62b5163b9e017fc1c99331d2e21ae2f1e5fcfe8",
+      "sha256": "d0a05ae202671a925dd4397903bd820e104e653dc4f0dbc5c417130fe0eccc88",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-v0.5.0.pdf"
     },
     {
@@ -339,7 +339,7 @@
       "status": "published",
       "pages": 5,
       "bytes": 1470728,
-      "sha256": "90135d994ad13ad85291daf6b504e1773da3f879f2cb50a13fcba9db8405d026",
+      "sha256": "d6d49baca0a42ac5a10c0bf71736075c0addad06f920ba40c2eec79a32358568",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-czytelnicze-a4-v0.5.0.pdf"
     },
     {
@@ -389,7 +389,7 @@
       "status": "published",
       "pages": 26,
       "bytes": 1846364,
-      "sha256": "2e31dc9f58dd8595d7f0ce1ae2fe5ac7c221d669abd822f9d7bd53b565edba3d",
+      "sha256": "29414deff4b13809396ec9c2e05553657f54d06cdfb9bd522cf02bd02ba39397",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-studyjne-v0.5.0.pdf"
     },
     {
@@ -406,7 +406,7 @@
       "status": "published",
       "pages": 15,
       "bytes": 1831436,
-      "sha256": "7b99c479b44c08a40600ff9e016beba5c1766be7ad70d78da5d0919e6e23dc19",
+      "sha256": "9b43fc9e968ea55ed8eb9ab7117a4ea0ea41615bfb5c277f40a83e558d9b8ff1",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-01-pl-studyjne-a4-v0.5.0.pdf"
     },
     {
@@ -456,7 +456,7 @@
       "status": "published",
       "pages": 86,
       "bytes": 1803745,
-      "sha256": "14543f08d77cad35d2b3f268e4a2c1454c7df900d154bb9b9681af87865c8302",
+      "sha256": "80998c624793bcd6f03b19d475da22c120c8da24d14aed31640894b285a9e87b",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-21-z-21-pl-czytelnicze-v0.5.0.pdf"
     },
     {
@@ -473,7 +473,7 @@
       "status": "published",
       "pages": 47,
       "bytes": 1759961,
-      "sha256": "e3ac50c9471c54035084b4334c8cb90c7225033c4f7d9b4e921ae978af6d26c8",
+      "sha256": "af780ad93b4e9e5c46dbae5fea376422fda4d9b3d1b3d643f57fc5b0fdcc3c20",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-21-z-21-pl-czytelnicze-a4-v0.5.0.pdf"
     },
     {
@@ -523,7 +523,7 @@
       "status": "published",
       "pages": 415,
       "bytes": 3645865,
-      "sha256": "200f34492f701620ec38fbd9e104e6387c905e51947930742424d42504d24b50",
+      "sha256": "83664990f98f86382d0dfa037b98341ae0a2f9a335aee39d5816cae53ffad820",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-21-z-21-pl-studyjne-v0.5.0.pdf"
     },
     {
@@ -540,7 +540,7 @@
       "status": "published",
       "pages": 225,
       "bytes": 3397799,
-      "sha256": "3ea0ed469ea0da950f0f23ccc863e4bd11bb666aab48be1e3e79d27321351a6c",
+      "sha256": "4d656119258dffd460a97027da686fb69bf4268cf43c6a0587f1ffbdf2ef254b",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-jana-zakres-01-21-z-21-pl-studyjne-a4-v0.5.0.pdf"
     },
     {
@@ -590,7 +590,7 @@
       "status": "published",
       "pages": 4,
       "bytes": 1428371,
-      "sha256": "2765324f1348c6d336730827829a57517a3267d6814ca6415461a0f7a83585e1",
+      "sha256": "b2683a77309133c2493b6252e4f538da5b7c6f7111949ab756e8c1a731d9a07a",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-1-jana-01-pl-czytelnicze-v0.2.0.pdf"
     },
     {
@@ -607,7 +607,7 @@
       "status": "published",
       "pages": 3,
       "bytes": 1426225,
-      "sha256": "96c401c510d63acc2fc445917565b052e0bdfc10065dff00a536099df3bbc9e9",
+      "sha256": "7d2915f7c4721f211c696d86f920b37545c885e85d3ba436f76e697450833597",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-1-jana-01-pl-czytelnicze-a4-v0.2.0.pdf"
     },
     {
@@ -657,7 +657,7 @@
       "status": "published",
       "pages": 9,
       "bytes": 1703545,
-      "sha256": "0823f96891335f6bf688a055bfefa2645cb7b64469d017d57209e13a8f9b48ad",
+      "sha256": "5c867557c60a564b72bc4aa0345d85e00e8f430806a20fa2c4e875da841beb71",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-1-jana-01-pl-studyjne-v0.2.0.pdf"
     },
     {
@@ -673,8 +673,8 @@
       "revision": "0.2.0",
       "status": "published",
       "pages": 6,
-      "bytes": 1698298,
-      "sha256": "55678359142ab9ccd5eb3a9ba6e09c1e709fc223b0511a0a49ae115ef347fe92",
+      "bytes": 1698299,
+      "sha256": "cdd14ef0a47b2c67b3822e87bf62046c7f69e07fb8929490dbdaf912079ee93a",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-1-jana-01-pl-studyjne-a4-v0.2.0.pdf"
     },
     {
@@ -724,7 +724,7 @@
       "status": "published",
       "pages": 15,
       "bytes": 1532302,
-      "sha256": "f2a888fa5d0e6c639d8ec91b553ab0720a2ae8e7828c347b05dff499d25ca1ac",
+      "sha256": "1acf096771805df8ac2bec8628f5b37bdf570c6ff7e105fca8b1256100b3ed74",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-1-jana-zakres-01-05-z-05-pl-czytelnicze-v0.2.0.pdf"
     },
     {
@@ -741,7 +741,7 @@
       "status": "published",
       "pages": 10,
       "bytes": 1525354,
-      "sha256": "1ef753c6fbf6985ed0cae6512c0516875519ae5296148e48eccb850d008768fa",
+      "sha256": "64701b662d48c64ab284ed9a5254b535045af77c5b19945c5e4fe2ff45a12cc3",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-1-jana-zakres-01-05-z-05-pl-czytelnicze-a4-v0.2.0.pdf"
     },
     {
@@ -790,8 +790,8 @@
       "revision": "0.2.0",
       "status": "published",
       "pages": 68,
-      "bytes": 2109992,
-      "sha256": "fc7339e5e3bd3644daf8b6c2d91e5166a6888cf9aee5cd21b27919585325646b",
+      "bytes": 2109993,
+      "sha256": "a0ed170b209b1e5459c43f30ef4c91c359c6a58a9511262949fece521c88de55",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-1-jana-zakres-01-05-z-05-pl-studyjne-v0.2.0.pdf"
     },
     {
@@ -808,7 +808,7 @@
       "status": "published",
       "pages": 37,
       "bytes": 2071348,
-      "sha256": "36387e61e9380cf852c79ece7de4ce13622ba99eaeb3a49db04e133c41d99ce4",
+      "sha256": "443c0ee703a3b845c1fc77308bada42617c211dceeeb1f1b2715d187c0f13278",
       "url": "https://polskieradio.cc/biblia-christian-culture/exports/bcc-1-jana-zakres-01-05-z-05-pl-studyjne-a4-v0.2.0.pdf"
     }
   ]

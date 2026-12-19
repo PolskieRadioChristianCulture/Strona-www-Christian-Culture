@@ -1,0 +1,396 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 57",
+  "chapter": 57,
+  "chapterTitle": "Psalm 57",
+  "expectedVerseCount": 11,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Na melodię „Nie niszcz” (Al-Taszchet). Pieśń (miktam) Dawida, gdy uciekł przed Saulem do jaskini.",
+    "hebrewFocus": "לַמְנַצֵּחַ אַל תַּשְׁחֵת לְדָוִד מִכְתָּם בְּבָרְחוֹ מִפְּנֵי שָׁאוּל בַּמְּעָרָה",
+    "transliteration": "lamnaṣēaḥ ’al tašḥēt lədāwid miḵtām bəvārəḥô mipənê šāûl bamə‘ārâ",
+    "literalGloss": "do prowadzący chór · Al-Taszchet (nie niszcz) · Al-Taszchet (nie niszcz) · do Dawid · miktam (pieśń) · w uciekać · z oblicze/przed · Saul · w jaskinia",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Schronienie w cieniu Bożych skrzydeł pośród zagrożenia",
+      "startVerse": 1,
+      "endVerse": 6
+    },
+    {
+      "title": "Gotowe serce, budzenie jutrzenki i chwała ponad niebiosa",
+      "startVerse": 7,
+      "endVerse": 11
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.57.1",
+      "number": 1,
+      "text": "Zmiłuj się nade mną, Boże, zmiłuj się nade mną, bo w Tobie znalazła schronienie moja dusza! W cieniu Twoich skrzydeł kryję się, aż przeminie zagłada!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.57.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa57.nachon_libi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.57.1-11"
+      ],
+      "pericope": "Schronienie w cieniu Bożych skrzydeł pośród zagrożenia",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.57.2",
+      "number": 2,
+      "text": "Wołam do Boga Najwyższego, do Boga, który doprowadza do końca to, co dla mnie postanowił.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.57.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa57.nachon_libi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.57.1-11"
+      ],
+      "pericope": "Schronienie w cieniu Bożych skrzydeł pośród zagrożenia"
+    },
+    {
+      "id": "PSA.57.3",
+      "number": 3,
+      "text": "Ześle ratunek z nieba i wybawi mnie; okryje wstydem tego, kto na mnie nastaje. Sela. Ześle Bóg Swoją łaskę i Swoją wierność!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.57.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa57.nachon_libi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.57.1-11"
+      ],
+      "pericope": "Schronienie w cieniu Bożych skrzydeł pośród zagrożenia"
+    },
+    {
+      "id": "PSA.57.4",
+      "number": 4,
+      "text": "Moje życie jest pośród lwów; leżę wśród ludzi ziejących ogniem — ich zęby to włócznie i strzały, a ich język to ostry miecz.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.57.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa57.nachon_libi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.57.1-11"
+      ],
+      "pericope": "Schronienie w cieniu Bożych skrzydeł pośród zagrożenia"
+    },
+    {
+      "id": "PSA.57.5",
+      "number": 5,
+      "text": "Bądź wywyższony ponad niebiosa, Boże; ponad całą ziemię niech jaśnieje Twoja chwała!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.57.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa57.nachon_libi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.57.1-11"
+      ],
+      "pericope": "Schronienie w cieniu Bożych skrzydeł pośród zagrożenia"
+    },
+    {
+      "id": "PSA.57.6",
+      "number": 6,
+      "text": "Zastawili sieć na moje kroki — moja dusza ugięła się; wykopali przede mną dół, ale sami w niego wpadli! Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.57.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa57.nachon_libi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.57.1-11"
+      ],
+      "pericope": "Schronienie w cieniu Bożych skrzydeł pośród zagrożenia"
+    },
+    {
+      "id": "PSA.57.7",
+      "number": 7,
+      "text": "Gotowe jest moje serce, Boże, gotowe jest moje serce — będę śpiewał i grał psalmy!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.57.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa57.nachon_libi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.57.1-11"
+      ],
+      "pericope": "Gotowe serce, budzenie jutrzenki i chwała ponad niebiosa",
+      "paragraphStart": true,
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.57.8",
+      "number": 8,
+      "text": "Obudź się, chwało moja! Obudź się, lutnio i harfo — obudzę jutrzenkę!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.57.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa57.nachon_libi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.57.1-11"
+      ],
+      "pericope": "Gotowe serce, budzenie jutrzenki i chwała ponad niebiosa"
+    },
+    {
+      "id": "PSA.57.9",
+      "number": 9,
+      "text": "Będę Cię wysławiał wśród ludów, Panie, będę Ci śpiewał psalmy wśród narodów —",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.57.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa57.nachon_libi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.57.1-11"
+      ],
+      "pericope": "Gotowe serce, budzenie jutrzenki i chwała ponad niebiosa"
+    },
+    {
+      "id": "PSA.57.10",
+      "number": 10,
+      "text": "bo wielka aż po niebiosa jest Twoja łaska, a aż pod obłoki sięga Twoja wierność!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.57.10"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa57.nachon_libi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.57.1-11"
+      ],
+      "pericope": "Gotowe serce, budzenie jutrzenki i chwała ponad niebiosa"
+    },
+    {
+      "id": "PSA.57.11",
+      "number": 11,
+      "text": "Bądź wywyższony ponad niebiosa, Boże; ponad całą ziemię niech jaśnieje Twoja chwała!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.57.11"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa57.nachon_libi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.57.1-11"
+      ],
+      "pericope": "Gotowe serce, budzenie jutrzenki i chwała ponad niebiosa"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.57.0",
+      "verseId": "PSA.57.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ אַל תַּשְׁחֵת לְדָוִד מִכְתָּם בְּבָרְחוֹ מִפְּנֵי שָׁאוּל בַּמְּעָרָה",
+      "transliteration": "lamnaṣēaḥ ’al tašḥēt lədāwid miḵtām bəvārəḥô mipənê šāûl bamə‘ārâ",
+      "literalGloss": "do prowadzący chór · Al-Taszchet (nie niszcz) · Al-Taszchet (nie niszcz) · do Dawid · miktam (pieśń) · w uciekać · z oblicze/przed · Saul · w jaskinia",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.57.1",
+      "verseId": "PSA.57.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "חָנֵּנִי אֱלֹהִים חָנֵּנִי כִּי בְךָ חָסָיָה נַפְשִׁי וּבְצֵל כְּנָפֶיךָ אֶחְסֶה עַד יַעֲבֹר הַוּוֹת",
+      "transliteration": "ḥānēnî ’ĕlōhîm ḥānēnî kî vəḵā ḥāsāyâ nafšî ûvəṣēl kənāfêḵā ’eḥseh ‘ad ya‘ăvōr haûôt",
+      "literalGloss": "okazać łaskę · Bóg · okazać łaskę · bo/że/gdy · w · szukać schronienia · dusza/życie · i w cień · skrzydło · szukać schronienia · aż do · przechodzić · zguba/nieprawość",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.57.2",
+      "verseId": "PSA.57.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֶקְרָא לֵאלֹהִים עֶלְיוֹן לָאֵל גֹּמֵר עָלָי",
+      "transliteration": "’eqrā lēlōhîm ‘elyôn lā’ēl gōmēr ‘ālāy",
+      "literalGloss": "wołać/nazywać · do Bóg · Najwyższy · do Bóg/bóg · położyć kres/dopełnić · na/nad",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.57.3",
+      "verseId": "PSA.57.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִשְׁלַח מִשָּׁמַיִם וְיוֹשִׁיעֵנִי חֵרֵף שֹׁאֲפִי סֶלָה יִשְׁלַח אֱלֹהִים חַסְדּוֹ וַאֲמִתּוֹ",
+      "transliteration": "yišlaḥ mišāmayim wəyôšî‘ēnî ḥērēf šō’ăfî selâ yišlaḥ ’ĕlōhîm ḥasdô wa’ămitô",
+      "literalGloss": "posyłać · z niebo · i wybawić · urągać / znieważać · nastawać / deptać · Sela (pauza muzyczna) · posyłać · Bóg · łaska/miłosierdzie · i prawda/wierność",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.57.4",
+      "verseId": "PSA.57.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "נַפְשִׁי בְּתוֹךְ לְבָאִם אֶשְׁכְּבָה לֹהֲטִים בְּנֵי אָדָם שִׁנֵּיהֶם חֲנִית וְחִצִּים וּלְשׁוֹנָם חֶרֶב חַדָּה",
+      "transliteration": "nafšî bətôḵ ləvā’im ’eškəvâ lōhăṭîm bənê ’ādām šinêhem ḥănît wəḥiṣîm ûləšônām ḥerev ḥadâ",
+      "literalGloss": "dusza/życie · w środek · lwica / lew · leżeć · zianie ogniem / pożerający · syn · człowiek (Adam) · ząb · włócznia · i strzała · i język · miecz · ostry",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.57.5",
+      "verseId": "PSA.57.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "רוּמָה עַל הַשָּׁמַיִם אֱלֹהִים עַל כָּל הָאָרֶץ כְּבוֹדֶךָ",
+      "transliteration": "rûmâ ‘al hašāmayim ’ĕlōhîm ‘al kāl hā’āreṣ kəvôdeḵā",
+      "literalGloss": "wywyższyć · na/nad · niebo · Bóg · na/nad · wszystko/każdy · ziemia/kraj · chwała",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.57.6",
+      "verseId": "PSA.57.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "רֶשֶׁת הֵכִינוּ לִפְעָמַי כָּפַף נַפְשִׁי כָּרוּ לְפָנַי שִׁיחָה נָפְלוּ בְתוֹכָהּ סֶלָה",
+      "transliteration": "rešet hēḵînû lif‘āmay kāfaf nafšî kārû ləfānay šîḥâ nāfəlû vətôḵāh selâ",
+      "literalGloss": "sieć · przygotować/utwierdzić · do krok/stopa · zgiąć / pochylić · dusza/życie · kopać/przebić/wyżłobić · do oblicze/przed · dół / pułapka · upaść · w środek · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.57.7",
+      "verseId": "PSA.57.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "נָכוֹן לִבִּי אֱלֹהִים נָכוֹן לִבִּי אָשִׁירָה וַאֲזַמֵּרָה",
+      "transliteration": "nāḵôn libî ’ĕlōhîm nāḵôn libî ’āšîrâ wa’ăzamērâ",
+      "literalGloss": "przygotować/utwierdzić · serce · Bóg · przygotować/utwierdzić · serce · śpiewać · i śpiewać psalmy/grać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.57.8",
+      "verseId": "PSA.57.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עוּרָה כְבוֹדִי עוּרָה הַנֵּבֶל וְכִנּוֹר אָעִירָה שָּׁחַר",
+      "transliteration": "‘ûrâ ḵəvôdî ‘ûrâ hanēvel wəḵinôr ’ā‘îrâ šāḥar",
+      "literalGloss": "pobudzić · chwała · pobudzić · lutnia/harfa · i harfa/cytra · pobudzić · jutrzenka/świt",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.57.9",
+      "verseId": "PSA.57.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אוֹדְךָ בָעַמִּים אֲדֹנָי אֲזַמֶּרְךָ בַּל אֻמִּים",
+      "transliteration": "’ôdəḵā vā‘amîm ’ădōnāy ’ăzamerḵā bal ’umîm",
+      "literalGloss": "dziękować/wysławiać · w lud · Pan · śpiewać psalmy/grać · nie/oby nie · naród/lud",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.57.10",
+      "verseId": "PSA.57.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי גָדֹל עַד שָׁמַיִם חַסְדֶּךָ וְעַד שְׁחָקִים אֲמִתֶּךָ",
+      "transliteration": "kî gādōl ‘ad šāmayim ḥasdeḵā wə‘ad šəḥāqîm ’ămiteḵā",
+      "literalGloss": "bo/że/gdy · wielki · aż do · niebo · łaska/miłosierdzie · i aż do · obłok/niebo · prawda/wierność",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.57.11",
+      "verseId": "PSA.57.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "רוּמָה עַל שָׁמַיִם אֱלֹהִים עַל כָּל הָאָרֶץ כְּבוֹדֶךָ",
+      "transliteration": "rûmâ ‘al šāmayim ’ĕlōhîm ‘al kāl hā’āreṣ kəvôdeḵā",
+      "literalGloss": "wywyższyć · na/nad · niebo · Bóg · na/nad · wszystko/każdy · ziemia/kraj · chwała",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Nagłówek odnosi psalm do schronienia Dawida w jaskini (Adullam lub Engedi, 1 Sm 22 lub 24). Nawet w ciemnej jaskini schronieniem Dawida nie jest sama skała, lecz „cień Bożych skrzydeł” (por. Ps 17,8; 36,7; 91,4)."
+    },
+    {
+      "number": 2,
+      "verse": 7,
+      "text": "Wersety 7–11 tworzą pierwszą część późniejszego psalmu hymnicznego Ps 108,1–5. „Chwało moja” (כְבוֹדִי, w. 8) oznacza poetycko duszę i całe wnętrze człowieka."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa57.nachon_libi",
+      "term": "נָכוֹן לִבִּי אֱלֹהִים · אָעִירָה שָּׁחַר (Gotowe jest moje serce — obudzę jutrzenkę!)",
+      "verseRefs": [
+        "PSA.57.7",
+        "PSA.57.8",
+        "PSA.57.11"
+      ],
+      "summary": "Wyjątkowe przejście od cienia jaskini (w. 1–6) do pieśni, która „budzi świt” (אָעִירָה שָּׁחַר). Dwukrotny refren (w. 5 i 11) przenosi uwagę z własnego zagrożenia na chwałę Boga ponad całą ziemią."
+    }
+  ],
+  "variants": [],
+  "reflections": [
+    {
+      "id": "refl.PSA.57.1-11",
+      "verseRange": "1–11",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy potrafisz już w środku trudnego czasu — zanim burza całkowicie minie — wyznać z ufnością: „Gotowe jest moje serce, Boże; bądź wywyższony ponad całą ziemię”?",
+      "guidance": "Psalm 57 uczy, że uwielbienie nie musi czekać na koniec „jaskini”. Gdy serce jest zakotwiczone w cieniu Bożych skrzydeł, pieśń wdzięczności potrafi wyprzedzić i obudzić poranek.",
+      "prayerFocus": "Boże Najwyższy, chronię się w cieniu Twoich skrzydeł. Utwierdź moje serce, abym z wdzięcznością wielbił Twoją łaskę sięgającą niebios."
+    }
+  ]
+}

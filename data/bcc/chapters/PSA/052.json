@@ -1,0 +1,335 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 52",
+  "chapter": 52,
+  "chapterTitle": "Psalm 52",
+  "expectedVerseCount": 9,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Pieśń pouczająca (maskil) Dawida, gdy przyszedł Doeg Edomita i doniósł Saulowi, mówiąc mu: „Dawid przyszedł do domu Achimeleka”.",
+    "hebrewFocus": "לַמְנַצֵּחַ מַשְׂכִּיל לְדָוִד בְּבוֹא דּוֹאֵג הָאֲדֹמִי וַיַּגֵּד לְשָׁאוּל וַיֹּאמֶר לוֹ בָּא דָוִד אֶל בֵּית אֲחִימֶלֶךְ",
+    "transliteration": "lamnaṣēaḥ maśkîl lədāwid bəvô dô’ēg hā’ădōmî wayagēd ləšāûl wayōmer lô bā dāwid ’el bêt ’ăḥîmeleḵ",
+    "literalGloss": "do prowadzący chór · maskil (pieśń pouczająca) · do Dawid · w wchodzić/przychodzić · Doeg · Edomita · i oznajmić · do Saul · i mówić/rzec · do · wchodzić/przychodzić · Dawid · do/ku · dom · Achimelek",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Ostrzeżenie dla mocarza chlubiącego się kłamstwem i krzywdą",
+      "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Upadek zadufanego a ufność jak bujne drzewo oliwne",
+      "startVerse": 6,
+      "endVerse": 9
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.52.1",
+      "number": 1,
+      "text": "Czemu chlubisz się złem, mocarzu? Przecież łaska Boża trwa przez cały dzień!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.52.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa52.zajit_raanan"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.52.1-9"
+      ],
+      "pericope": "Ostrzeżenie dla mocarza chlubiącego się kłamstwem i krzywdą",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.52.2",
+      "number": 2,
+      "text": "Twój język obmyśla zgubę — jest jak naostrzona brzytwa, twórco podstępu!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.52.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa52.zajit_raanan"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.52.1-9"
+      ],
+      "pericope": "Ostrzeżenie dla mocarza chlubiącego się kłamstwem i krzywdą"
+    },
+    {
+      "id": "PSA.52.3",
+      "number": 3,
+      "text": "Bardziej umiłowałeś zło niż dobro, kłamstwo niż głoszenie sprawiedliwości. Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.52.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa52.zajit_raanan"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.52.1-9"
+      ],
+      "pericope": "Ostrzeżenie dla mocarza chlubiącego się kłamstwem i krzywdą"
+    },
+    {
+      "id": "PSA.52.4",
+      "number": 4,
+      "text": "Umiłowałeś wszelkie zgubne słowa, podstępny języku!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.52.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa52.zajit_raanan"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.52.1-9"
+      ],
+      "pericope": "Ostrzeżenie dla mocarza chlubiącego się kłamstwem i krzywdą"
+    },
+    {
+      "id": "PSA.52.5",
+      "number": 5,
+      "text": "Dlatego Bóg również obali cię na zawsze — pochwyci cię i wyrwie z namiotu, wykorzeni cię z ziemi żyjących! Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.52.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa52.zajit_raanan"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.52.1-9"
+      ],
+      "pericope": "Ostrzeżenie dla mocarza chlubiącego się kłamstwem i krzywdą"
+    },
+    {
+      "id": "PSA.52.6",
+      "number": 6,
+      "text": "Ujrzą to sprawiedliwi i przejmą się bojaźnią, i będą się śmiać z niego, mówiąc:",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.52.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa52.zajit_raanan"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.52.1-9"
+      ],
+      "pericope": "Upadek zadufanego a ufność jak bujne drzewo oliwne",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.52.7",
+      "number": 7,
+      "text": "„Oto człowiek, który nie uczynił Boga swoją twierdzą, lecz zaufał obfitości swojego bogactwa i umacniał się w swojej nieprawości!”",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.52.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa52.zajit_raanan"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.52.1-9"
+      ],
+      "pericope": "Upadek zadufanego a ufność jak bujne drzewo oliwne"
+    },
+    {
+      "id": "PSA.52.8",
+      "number": 8,
+      "text": "Ja zaś jestem jak bujne drzewo oliwne w domu Bożym — zaufałem łasce Bożej na wieki wieków!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.52.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa52.zajit_raanan"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.52.1-9"
+      ],
+      "pericope": "Upadek zadufanego a ufność jak bujne drzewo oliwne"
+    },
+    {
+      "id": "PSA.52.9",
+      "number": 9,
+      "text": "Będę Cię wysławiał na wieki za to, czego dokonałeś, i będę wyczekiwał Twojego imienia — bo jest dobre — przed obliczem Twoich wiernych.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.52.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa52.zajit_raanan"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.52.1-9"
+      ],
+      "pericope": "Upadek zadufanego a ufność jak bujne drzewo oliwne"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.52.0",
+      "verseId": "PSA.52.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ מַשְׂכִּיל לְדָוִד בְּבוֹא דּוֹאֵג הָאֲדֹמִי וַיַּגֵּד לְשָׁאוּל וַיֹּאמֶר לוֹ בָּא דָוִד אֶל בֵּית אֲחִימֶלֶךְ",
+      "transliteration": "lamnaṣēaḥ maśkîl lədāwid bəvô dô’ēg hā’ădōmî wayagēd ləšāûl wayōmer lô bā dāwid ’el bêt ’ăḥîmeleḵ",
+      "literalGloss": "do prowadzący chór · maskil (pieśń pouczająca) · do Dawid · w wchodzić/przychodzić · Doeg · Edomita · i oznajmić · do Saul · i mówić/rzec · do · wchodzić/przychodzić · Dawid · do/ku · dom · Achimelek",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.52.1",
+      "verseId": "PSA.52.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מַה תִּתְהַלֵּל בְּרָעָה הַגִּבּוֹר חֶסֶד אֵל כָּל הַיּוֹם",
+      "transliteration": "ma tithalēl bərā‘â hagibôr ḥesed ’ēl kāl hayôm",
+      "literalGloss": "co? · chwalić · w zło/zły · mocarz · łaska/miłosierdzie · Bóg/bóg · wszystko/każdy · dzień",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.52.2",
+      "verseId": "PSA.52.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הַוּוֹת תַּחְשֹׁב לְשׁוֹנֶךָ כְּתַעַר מְלֻטָּשׁ עֹשֵׂה רְמִיָּה",
+      "transliteration": "haûôt taḥšōv ləšôneḵā kəta‘ar məluṭāš ‘ōśēh rəmiyâ",
+      "literalGloss": "zguba/nieprawość · myśleć/zaliczyć · język · jak brzytwa · naostrzyć · czynić/robić · podstęp/fałsz",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.52.3",
+      "verseId": "PSA.52.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אָהַבְתָּ רָּע מִטּוֹב שֶׁקֶר מִדַּבֵּר צֶדֶק סֶלָה",
+      "transliteration": "’āhavtā rā‘ miṭôv šeqer midabēr ṣedeq selâ",
+      "literalGloss": "kochać · zło/zły · z dobry · kłamstwo · z mówić · sprawiedliwość · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.52.4",
+      "verseId": "PSA.52.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אָהַבְתָּ כָל דִּבְרֵי בָלַע לְשׁוֹן מִרְמָה",
+      "transliteration": "’āhavtā ḵāl divrê vāla‘ ləšôn mirmâ",
+      "literalGloss": "kochać · wszystko/każdy · słowo/sprawa · pochłonięcie / zguba · język · podstęp",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.52.5",
+      "verseId": "PSA.52.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "גַּם אֵל יִתָּצְךָ לָנֶצַח יַחְתְּךָ וְיִסָּחֲךָ מֵאֹהֶל וְשֵׁרֶשְׁךָ מֵאֶרֶץ חַיִּים סֶלָה",
+      "transliteration": "gam ’ēl yitāṣəḵā lāneṣaḥ yaḥtəḵā wəyisāḥăḵā mē’ōhel wəšērešḵā mē’ereṣ ḥayîm selâ",
+      "literalGloss": "także · Bóg/bóg · zburzyć / obalić · do na wieki · porwać / wyrwać · i wyrwać · z namiot · i wykorzenić · z ziemia/kraj · żywy/życie · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.52.6",
+      "verseId": "PSA.52.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְיִרְאוּ צַדִּיקִים וְיִירָאוּ וְעָלָיו יִשְׂחָקוּ",
+      "transliteration": "wəyirû ṣadîqîm wəyîrāû wə‘ālāyw yiśḥāqû",
+      "literalGloss": "i widzieć · sprawiedliwy · i bać się · i na/nad · śmiać się",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.52.7",
+      "verseId": "PSA.52.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הִנֵּה הַגֶּבֶר לֹא יָשִׂים אֱלֹהִים מָעוּזּוֹ וַיִּבְטַח בְּרֹב עָשְׁרוֹ יָעֹז בְּהַוָּתוֹ",
+      "transliteration": "hinēh hagever lō yāśîm ’ĕlōhîm mā‘ûzô wayivṭaḥ bərōv ‘āšərô yā‘ōz bəhawātô",
+      "literalGloss": "oto · mąż/człowiek · nie · kłaść/ustanowić · Bóg · twierdza/warownia · i ufać · w obfitość · bogactwo · wzmóc się/przemóc · w zguba/nieprawość",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.52.8",
+      "verseId": "PSA.52.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַאֲנִי כְּזַיִת רַעֲנָן בְּבֵית אֱלֹהִים בָּטַחְתִּי בְחֶסֶד אֱלֹהִים עוֹלָם וָעֶד",
+      "transliteration": "wa’ănî kəzayit ra‘ănān bəvêt ’ĕlōhîm bāṭaḥtî vəḥesed ’ĕlōhîm ‘ôlām wā‘ed",
+      "literalGloss": "i ja · jak drzewo oliwne · zielony/bujny · w dom · Bóg · ufać · w łaska/miłosierdzie · Bóg · wieczność/na wieki · i wieczność/na zawsze",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.52.9",
+      "verseId": "PSA.52.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אוֹדְךָ לְעוֹלָם כִּי עָשִׂיתָ וַאֲקַוֶּה שִׁמְךָ כִי טוֹב נֶגֶד חֲסִידֶיךָ",
+      "transliteration": "’ôdəḵā lə‘ôlām kî ‘āśîtā wa’ăqaweh šimḵā ḵî ṭôv neged ḥăsîdêḵā",
+      "literalGloss": "dziękować/wysławiać · do wieczność/na wieki · bo/że/gdy · czynić/robić · i czekać · imię · bo/że/gdy · dobry · przed · wierny/pobożny",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Tło historyczne z nagłówka odnosi się do 1 Sm 21–22, gdzie Doeg Edomita zadenuncjował kapłana Achimeleka przed Saulem i wymordował kapłanów w Nob. Zderzenie ludzkiej przemocy z niezmienną łaską Bożą (חֶסֶד אֵל) stanowi oś psalmu."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa52.zajit_raanan",
+      "term": "כְּזַיִת רַעֲנָן בְּבֵית אֱלֹהִים (jak bujne drzewo oliwne w domu Bożym)",
+      "verseRefs": [
+        "PSA.52.5",
+        "PSA.52.8"
+      ],
+      "summary": "Psalm przeciwstawia dwa obrazy roślinne: krzewca zła Bóg „wykorzeni z ziemi żyjących” (וְשֵׁרֶשְׁךָ, w. 5), natomiast człowiek ufający Bożej łasce jest jak głęboko zakorzenione, długowieczne drzewo oliwne (זַיִת רַעֲנָן) rosnące w bliskości Boga."
+    }
+  ],
+  "variants": [],
+  "reflections": [
+    {
+      "id": "refl.PSA.52.1-9",
+      "verseRange": "1–9",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Gdy spotykasz się z niesprawiedliwością lub ostrym, raniącym słowem, czy pamiętasz, że „łaska Boża trwa przez cały dzień” i nie musisz odpowiadać tym samym językiem?",
+      "guidance": "Psalm 52 przypomina, że arogancja oparta na kłamstwie i sile ma krótkie korzenie. Trwałe, owocne życie — jak drzewo oliwne — wyrasta ze stałego zaufania Bożej łasce.",
+      "prayerFocus": "Boże, strzeż mojego języka od raniących słów i zakorzeń moje serce głęboko w Twojej łasce, abym ufał wyłącznie Tobie jako mojej twierdzy."
+    }
+  ]
+}

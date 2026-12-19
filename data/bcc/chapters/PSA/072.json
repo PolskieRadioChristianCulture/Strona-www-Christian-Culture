@@ -1,0 +1,684 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 72",
+  "chapter": 72,
+  "chapterTitle": "Psalm 72",
+  "expectedVerseCount": 20,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Salomona.",
+    "hebrewFocus": "לִשְׁלֹמֹה",
+    "transliteration": "lišlōmōh",
+    "literalGloss": "do Salomon",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Modlitwa o sprawiedliwe rządy Króla w obronie ubogich",
+      "startVerse": 1,
+      "endVerse": 7
+    },
+    {
+      "title": "Panowanie od morza do morza i błogosławieństwo dla wszystkich narodów",
+      "startVerse": 8,
+      "endVerse": 17
+    },
+    {
+      "title": "Doksologia kończąca Księgę Drugą Psałterza i zamknięcie modlitw Dawida",
+      "startVerse": 18,
+      "endVerse": 20
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.72.1",
+      "number": 1,
+      "text": "Boże, daj królowi Swoje sądy i Swoją sprawiedliwość synowi królewskiemu!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.72.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa72.krol_ubogich"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.72.1-20"
+      ],
+      "pericope": "Modlitwa o sprawiedliwe rządy Króla w obronie ubogich",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.72.2",
+      "number": 2,
+      "text": "Niech sądzi Twój lud ze sprawiedliwością, a Twoich uciśnionych według prawa!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.72.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa72.krol_ubogich"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.72.1-20"
+      ],
+      "pericope": "Modlitwa o sprawiedliwe rządy Króla w obronie ubogich"
+    },
+    {
+      "id": "PSA.72.3",
+      "number": 3,
+      "text": "Niech góry przyniosą ludowi pokój, a wzgórza sprawiedliwość!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.72.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa72.krol_ubogich"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.72.1-20"
+      ],
+      "pericope": "Modlitwa o sprawiedliwe rządy Króla w obronie ubogich"
+    },
+    {
+      "id": "PSA.72.4",
+      "number": 4,
+      "text": "Niech obroni uciśnionych spośród ludu, niech wybawi dzieci potrzebujących, a ciemiężcę niech zetrze!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.72.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa72.krol_ubogich"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.72.1-20"
+      ],
+      "pericope": "Modlitwa o sprawiedliwe rządy Króla w obronie ubogich"
+    },
+    {
+      "id": "PSA.72.5",
+      "number": 5,
+      "text": "Niech się Ciebie boją, dopóki trwa słońce i dopóki świeci księżyc — z pokolenia na pokolenie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.72.5"
+      ],
+      "variants": [
+        "variant.PSA.72.5.jiraucha"
+      ],
+      "studyRefs": [
+        "study.psa72.krol_ubogich"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.72.1-20"
+      ],
+      "pericope": "Modlitwa o sprawiedliwe rządy Króla w obronie ubogich"
+    },
+    {
+      "id": "PSA.72.6",
+      "number": 6,
+      "text": "Niech zstąpi jak deszcz na skoszoną łąkę, jak rzęsiste krople nawadniające ziemię.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.72.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa72.krol_ubogich"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.72.1-20"
+      ],
+      "pericope": "Modlitwa o sprawiedliwe rządy Króla w obronie ubogich"
+    },
+    {
+      "id": "PSA.72.7",
+      "number": 7,
+      "text": "Za jego dni niech rozkwitnie sprawiedliwy i pełnia pokoju — dopóki nie zniknie księżyc!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.72.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa72.krol_ubogich"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.72.1-20"
+      ],
+      "pericope": "Modlitwa o sprawiedliwe rządy Króla w obronie ubogich"
+    },
+    {
+      "id": "PSA.72.8",
+      "number": 8,
+      "text": "Niech panuje od morza aż do morza i od Rzeki aż po krańce ziemi!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.72.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa72.krol_ubogich"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.72.1-20"
+      ],
+      "pericope": "Panowanie od morza do morza i błogosławieństwo dla wszystkich narodów",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.72.9",
+      "number": 9,
+      "text": "Przed nim zegną kolana mieszkańcy pustyni, a jego wrogowie będą lizać proch.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.72.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa72.krol_ubogich"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.72.1-20"
+      ],
+      "pericope": "Panowanie od morza do morza i błogosławieństwo dla wszystkich narodów"
+    },
+    {
+      "id": "PSA.72.10",
+      "number": 10,
+      "text": "Królowie Tarszisz i wysp złożą dary, królowie Szeby i Seby przyniosą daninę.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.72.10"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa72.krol_ubogich"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.72.1-20"
+      ],
+      "pericope": "Panowanie od morza do morza i błogosławieństwo dla wszystkich narodów"
+    },
+    {
+      "id": "PSA.72.11",
+      "number": 11,
+      "text": "Oddadzą mu pokłon wszyscy królowie, wszystkie narody będą mu służyć!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.72.11"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa72.krol_ubogich"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.72.1-20"
+      ],
+      "pericope": "Panowanie od morza do morza i błogosławieństwo dla wszystkich narodów"
+    },
+    {
+      "id": "PSA.72.12",
+      "number": 12,
+      "text": "Bo uratuje potrzebującego, gdy woła o pomoc, oraz uciśnionego, który nie ma obrońcy.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.72.12"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa72.krol_ubogich"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.72.1-20"
+      ],
+      "pericope": "Panowanie od morza do morza i błogosławieństwo dla wszystkich narodów"
+    },
+    {
+      "id": "PSA.72.13",
+      "number": 13,
+      "text": "Ulituje się nad słabym i potrzebującym i wybawi życie ubogich.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.72.13"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa72.krol_ubogich"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.72.1-20"
+      ],
+      "pericope": "Panowanie od morza do morza i błogosławieństwo dla wszystkich narodów"
+    },
+    {
+      "id": "PSA.72.14",
+      "number": 14,
+      "text": "Od wyzysku i przemocy wykupi ich życie, a ich krew będzie cenna w jego oczach!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.72.14"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa72.krol_ubogich"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.72.1-20"
+      ],
+      "pericope": "Panowanie od morza do morza i błogosławieństwo dla wszystkich narodów"
+    },
+    {
+      "id": "PSA.72.15",
+      "number": 15,
+      "text": "Niech więc żyje i niech dadzą mu ze złota Szeby; niech nieustannie się za niego modlą i przez cały dzień niech mu błogosławią!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.72.15"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa72.krol_ubogich"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.72.1-20"
+      ],
+      "pericope": "Panowanie od morza do morza i błogosławieństwo dla wszystkich narodów"
+    },
+    {
+      "id": "PSA.72.16",
+      "number": 16,
+      "text": "Niech będzie obfitość zboża na ziemi — aż na szczytach gór niech szumi jego plon jak Liban, a mieszkańcy miast niech rozkwitną jak trawa na ziemi!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.72.16"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa72.krol_ubogich"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.72.1-20"
+      ],
+      "pericope": "Panowanie od morza do morza i błogosławieństwo dla wszystkich narodów"
+    },
+    {
+      "id": "PSA.72.17",
+      "number": 17,
+      "text": "Niech jego imię trwa na wieki, dopóki świeci słońce, niech rozkwita jego imię! Niech w nim błogosławią się wszystkie narody i niech go nazywają błogosławionym!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.72.17"
+      ],
+      "variants": [
+        "variant.PSA.72.17.kq"
+      ],
+      "studyRefs": [
+        "study.psa72.krol_ubogich"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.72.1-20"
+      ],
+      "pericope": "Panowanie od morza do morza i błogosławieństwo dla wszystkich narodów",
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.72.18",
+      "number": 18,
+      "text": "Błogosławiony PAN Bóg, Bóg Izraela, który sam jeden czyni cudowne dzieła!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.72.18"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa72.doksologia_ksiegi_ii"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.72.1-20"
+      ],
+      "pericope": "Doksologia kończąca Księgę Drugą Psałterza i zamknięcie modlitw Dawida",
+      "paragraphStart": true,
+      "footnoteRef": 3
+    },
+    {
+      "id": "PSA.72.19",
+      "number": 19,
+      "text": "I błogosławione niech będzie imię Jego chwały na wieki, a cała ziemia niech napełni się Jego chwałą! Amen i Amen!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.72.19"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa72.doksologia_ksiegi_ii"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.72.1-20"
+      ],
+      "pericope": "Doksologia kończąca Księgę Drugą Psałterza i zamknięcie modlitw Dawida"
+    },
+    {
+      "id": "PSA.72.20",
+      "number": 20,
+      "text": "Tu kończą się modlitwy Dawida, syna Jessego.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.72.20"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa72.doksologia_ksiegi_ii"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.72.1-20"
+      ],
+      "pericope": "Doksologia kończąca Księgę Drugą Psałterza i zamknięcie modlitw Dawida",
+      "footnoteRef": 4
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.72.0",
+      "verseId": "PSA.72.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לִשְׁלֹמֹה",
+      "transliteration": "lišlōmōh",
+      "literalGloss": "do Salomon",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.72.1",
+      "verseId": "PSA.72.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֱלֹהִים מִשְׁפָּטֶיךָ לְמֶלֶךְ תֵּן וְצִדְקָתְךָ לְבֶן מֶלֶךְ",
+      "transliteration": "’ĕlōhîm mišpāṭêḵā ləmeleḵ tēn wəṣidqātəḵā ləven meleḵ",
+      "literalGloss": "Bóg · sąd/prawo · do król · dawać · i sprawiedliwość · do syn · król",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.72.2",
+      "verseId": "PSA.72.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יָדִין עַמְּךָ בְצֶדֶק וַעֲנִיֶּיךָ בְמִשְׁפָּט",
+      "transliteration": "yādîn ‘aməḵā vəṣedeq wa‘ăniyêḵā vəmišpāṭ",
+      "literalGloss": "sądzić · lud · w sprawiedliwość · i ubogi/uciśniony · w sąd/prawo",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.72.3",
+      "verseId": "PSA.72.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִשְׂאוּ הָרִים שָׁלוֹם לָעָם וּגְבָעוֹת בִּצְדָקָה",
+      "transliteration": "yiśû hārîm šālôm lā‘ām ûgəvā‘ôt biṣdāqâ",
+      "literalGloss": "nieść/podnosić · góra · pokój · do lud · i wzgórze · w sprawiedliwość",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.72.4",
+      "verseId": "PSA.72.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִשְׁפֹּט עֲנִיֵּי עָם יוֹשִׁיעַ לִבְנֵי אֶבְיוֹן וִידַכֵּא עוֹשֵׁק",
+      "transliteration": "yišpōṭ ‘ăniyê ‘ām yôšîa‘ livnê ’evyôn wîdakē ‘ôšēq",
+      "literalGloss": "sądzić · ubogi/uciśniony · lud · wybawić · do syn · ubogi/potrzebujący · i zetrzeć / zmiażdżyć · ciemiężca",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.72.5",
+      "verseId": "PSA.72.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִירָאוּךָ עִם שָׁמֶשׁ וְלִפְנֵי יָרֵחַ דּוֹר דּוֹרִים",
+      "transliteration": "yîrāûḵā ‘im šāmeš wəlifnê yārēaḥ dôr dôrîm",
+      "literalGloss": "bać się · z/u · słońce · i do oblicze/przed · księżyc · pokolenie · pokolenie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.72.6",
+      "verseId": "PSA.72.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יֵרֵד כְּמָטָר עַל גֵּז כִּרְבִיבִים זַרְזִיף אָרֶץ",
+      "transliteration": "yērēd kəmāṭār ‘al gēz kirvîvîm zarzîf ’āreṣ",
+      "literalGloss": "zstępować · jak deszcz · na/nad · skoszona łąka / runo · jak rzęsisty deszcz / krople · ulewa / rzęsisty deszcz · ziemia/kraj",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.72.7",
+      "verseId": "PSA.72.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִפְרַח בְּיָמָיו צַדִּיק וְרֹב שָׁלוֹם עַד בְּלִי יָרֵחַ",
+      "transliteration": "yifraḥ bəyāmāyw ṣadîq wərōv šālôm ‘ad bəlî yārēaḥ",
+      "literalGloss": "zakwitnąć · w dzień · sprawiedliwy · i obfitość · pokój · aż do · bez/nie · księżyc",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.72.8",
+      "verseId": "PSA.72.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְיֵרְדְּ מִיָּם עַד יָם וּמִנָּהָר עַד אַפְסֵי אָרֶץ",
+      "transliteration": "wəyērəd miyām ‘ad yām ûmināhār ‘ad ’afsê ’āreṣ",
+      "literalGloss": "i panować / rządzić · z morze · aż do · morze · i z rzeka · aż do · kraniec/kres · ziemia/kraj",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.72.9",
+      "verseId": "PSA.72.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לְפָנָיו יִכְרְעוּ צִיִּים וְאֹיְבָיו עָפָר יְלַחֵכוּ",
+      "transliteration": "ləfānāyw yiḵrə‘û ṣiyîm wə’ōyəvāyw ‘āfār yəlaḥēḵû",
+      "literalGloss": "do oblicze/przed · powalić/zgiąć kolana · mieszkaniec pustyni · i wróg · proch/pył · lizać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.72.10",
+      "verseId": "PSA.72.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מַלְכֵי תַרְשִׁישׁ וְאִיִּים מִנְחָה יָשִׁיבוּ מַלְכֵי שְׁבָא וּסְבָא אֶשְׁכָּר יַקְרִיבוּ",
+      "transliteration": "malḵê taršîš wə’iyîm minḥâ yāšîvû malḵê šəvā ûsəvā ’eškār yaqrîvû",
+      "literalGloss": "król · Tarszisz · i wyspa / wybrzeże · ofiara pokarmowa · wracać · król · Szeba · i Seba · danina / dar · zbliżyć/przynieść",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.72.11",
+      "verseId": "PSA.72.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְיִשְׁתַּחֲווּ לוֹ כָל מְלָכִים כָּל גּוֹיִם יַעַבְדוּהוּ",
+      "transliteration": "wəyištaḥăwû lô ḵāl məlāḵîm kāl gôyim ya‘avdûhû",
+      "literalGloss": "i pokłonić się · do · wszystko/każdy · król · wszystko/każdy · naród · służyć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.72.12",
+      "verseId": "PSA.72.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי יַצִּיל אֶבְיוֹן מְשַׁוֵּעַ וְעָנִי וְאֵין עֹזֵר לוֹ",
+      "transliteration": "kî yaṣîl ’evyôn məšawēa‘ wə‘ānî wə’ên ‘ōzēr lô",
+      "literalGloss": "bo/że/gdy · ratować · ubogi/potrzebujący · wołać o pomoc · i ubogi/uciśniony · i nie ma · pomagać · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.72.13",
+      "verseId": "PSA.72.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יָחֹס עַל דַּל וְאֶבְיוֹן וְנַפְשׁוֹת אֶבְיוֹנִים יוֹשִׁיעַ",
+      "transliteration": "yāḥōs ‘al dal wə’evyôn wənafšôt ’evyônîm yôšîa‘",
+      "literalGloss": "ulitować się · na/nad · ubogi · i ubogi/potrzebujący · i dusza/życie · ubogi/potrzebujący · wybawić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.72.14",
+      "verseId": "PSA.72.14",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִתּוֹךְ וּמֵחָמָס יִגְאַל נַפְשָׁם וְיֵיקַר דָּמָם בְּעֵינָיו",
+      "transliteration": "mitôḵ ûmēḥāmās yig’al nafšām wəyêqar dāmām bə‘ênāyw",
+      "literalGloss": "z ucisk/wyzysk · i z przemoc/bezprawie · odkupić/wybawić · dusza/życie · i być drogim / kosztownym · krew · w oko",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.72.15",
+      "verseId": "PSA.72.15",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וִיחִי וְיִתֶּן לוֹ מִזְּהַב שְׁבָא וְיִתְפַּלֵּל בַּעֲדוֹ תָמִיד כָּל הַיּוֹם יְבָרֲכֶנְהוּ",
+      "transliteration": "wîḥî wəyiten lô mizəhav šəvā wəyitpalēl ba‘ădô tāmîd kāl hayôm yəvārăḵenhû",
+      "literalGloss": "i żyć · i dawać · do · z złoto · Szeba · i modlić się · wokół/za · nieustannie · wszystko/każdy · dzień · błogosławić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.72.16",
+      "verseId": "PSA.72.16",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהִי פִסַּת בַּר בָּאָרֶץ בְּרֹאשׁ הָרִים יִרְעַשׁ כַּלְּבָנוֹן פִּרְיוֹ וְיָצִיצוּ מֵעִיר כְּעֵשֶׂב הָאָרֶץ",
+      "transliteration": "yəhî fisat bar bā’āreṣ bərōš hārîm yir‘aš kaləvānôn piryô wəyāṣîṣû mē‘îr kə‘ēśev hā’āreṣ",
+      "literalGloss": "być/stać się · obfitość · zboże · w ziemia/kraj · w głowa · góra · zatrząść się · jak Liban · owoc · i zakwitnąć / rozkwitać · z miasto · jak roślinność · ziemia/kraj",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.72.17",
+      "verseId": "PSA.72.17",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהִי שְׁמוֹ לְעוֹלָם לִפְנֵי שֶׁמֶשׁ יִנּוֹן שְׁמוֹ וְיִתְבָּרְכוּ בוֹ כָּל גּוֹיִם יְאַשְּׁרוּהוּ",
+      "transliteration": "yəhî šəmô lə‘ôlām lifnê šemeš yinôn šəmô wəyitbārəḵû vô kāl gôyim yə’ašərûhû",
+      "literalGloss": "być/stać się · imię · do wieczność/na wieki · do oblicze/przed · słońce · trwać / rozkwitać · imię · i błogosławić · w · wszystko/każdy · naród · błogosławić/iść prosto",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb; Ketiv ינין / Qere יִנּוֹן)"
+    },
+    {
+      "id": "original.PSA.72.18",
+      "verseId": "PSA.72.18",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בָּרוּךְ יְהוָה אֱלֹהִים אֱלֹהֵי יִשְׂרָאֵל עֹשֵׂה נִפְלָאוֹת לְבַדּוֹ",
+      "transliteration": "bārûḵ YHWH ’ĕlōhîm ’ĕlōhê yiśrā’ēl ‘ōśēh niflāôt ləvadô",
+      "literalGloss": "błogosławić · JHWH (PAN) · Bóg · Bóg · Izrael · czynić/robić · czynić cuda/cudowny · do sam/oprócz",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.72.19",
+      "verseId": "PSA.72.19",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וּבָרוּךְ שֵׁם כְּבוֹדוֹ לְעוֹלָם וְיִמָּלֵא כְבוֹדוֹ אֶת כֹּל הָאָרֶץ אָמֵן וְאָמֵן",
+      "transliteration": "ûvārûḵ šēm kəvôdô lə‘ôlām wəyimālē ḵəvôdô ’et kōl hā’āreṣ ’āmēn wə’āmēn",
+      "literalGloss": "i błogosławić · imię · chwała · do wieczność/na wieki · i napełnić · chwała · (dopełnienie) · wszystko/każdy · ziemia/kraj · amen/zaprawdę · i amen/zaprawdę",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.72.20",
+      "verseId": "PSA.72.20",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כָּלּוּ תְפִלּוֹת דָּוִד בֶּן יִשָׁי",
+      "transliteration": "kālû təfilôt dāwid ben yišāy",
+      "literalGloss": "dokończyć · modlitwa · Dawid · syn · Jesse",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Hebrajski nagłówek לִשְׁלֹמֹה (li-šəlōmōh) może oznaczać zarówno „Salomona” (autorstwo), jak i „dla Salomona” (modlitwa Dawida za syna, por. w. 20). Obraz idealnego, wiecznego Króla pokoju i sprawiedliwości przerasta historycznego Salomona i od starożytności jest czytany mesjańsko o Chrystusie."
+    },
+    {
+      "number": 2,
+      "verse": 17,
+      "text": "Hebrajskie Ketiv/Qere: Ketiv ינין (hifil) vs Qere יִנּוֹן (nifal, „niech trwa / rozkwita jego imię”, przyjęte za WLC). Druga część wersetu („niech w nim błogosławią się wszystkie narody”) bezpośrednio wypełnia obietnicę daną Abrahamowi w Rdz 12,3 i 22,18."
+    },
+    {
+      "number": 3,
+      "verse": 18,
+      "text": "Wersety 18–19 tworzą uroczystą doksologię zamykającą Księgę Drugą Psałterza (Ps 42–72), analogicznie do Ps 41,13 (Księga I), Ps 89,52 (Księga III) i Ps 106,48 (Księga IV)."
+    },
+    {
+      "number": 4,
+      "verse": 20,
+      "text": "Werset 20 jest starożytnym kolofonem redakcyjnym, który pierwotnie zamykał główny zbiór psalmów Dawidowych (choć pojedyncze psalmy Dawida pojawiają się również w Księgach III–V)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa72.krol_ubogich",
+      "term": "כִּי־יַצִּיל אֶבְיוֹן מְשַׁוֵּעַ · יֵיקַר דָּמָם בְּעֵינָיו (Król broniący ubogich i ich cennej krwi)",
+      "verseRefs": [
+        "PSA.72.4",
+        "PSA.72.12",
+        "PSA.72.14"
+      ],
+      "summary": "Dlaczego wszystkie narody i królowie mają złożyć hołd temu Królowi (w. 8–11)? Werset 12 odpowiada słowem „Bo…” (כִּי): nie dla przemocy czy strachu, lecz dlatego, że ratuje bezbronnego, wykupuje od wyzysku i w Jego oczach cenne jest życie („krew”) każdego ubogiego (w. 14). Jest to mesjańska zapowiedź Królestwa Jezusa Chrystusa."
+    },
+    {
+      "id": "study.psa72.doksologia_ksiegi_ii",
+      "term": "בָּרוּךְ יְהוָה אֱלֹהִים אֱלֹהֵי יִשְׂרָאֵל · אָמֵן וְאָמֵן (Doksologia Księgi II)",
+      "verseRefs": [
+        "PSA.72.18",
+        "PSA.72.19",
+        "PSA.72.20"
+      ],
+      "summary": "Podwójne „Amen i Amen!” (אָמֵן וְאָמֵן) pieczętuje cały Psałterz Księgi Drugiej (Ps 42–72) wizją całej ziemi napełnionej chwałą Boga (por. Lb 14,21; Iz 6,3), a w. 20 zachowuje bezcenny ślad redakcji dawnego zbioru „modlitw Dawida, syna Jessego”."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.72.5.jiraucha",
+      "verseId": "PSA.72.5",
+      "title": "Ps 72,5: WLC יִירָאוּךָ („niech się Ciebie boją”) vs LXX („niech żyje / trwa długo”)",
+      "note": "Tekst masorecki WLC czyta יִירָאוּךָ („niech się Ciebie boją / czczą Cię, dopóki trwa słońce”), zwracając się bezpośrednio do Boga. LXX odczytuje tu rdzeń „trwać / przedłużyć dni” (יַאֲרִיךְ) o królu. Przekład BCC wiernie zachowuje tekst hebrajski WLC."
+    },
+    {
+      "id": "variant.PSA.72.17.kq",
+      "verseId": "PSA.72.17",
+      "title": "Ps 72,17: Ketiv ינין vs Qere יִנּוֹן",
+      "note": "WLC/OSHB notuje Ketiv ינין (hifil) i Qere יִנּוֹן (nifal — „niech trwa / rozkwita / wydaje latorośl jego imię”). W tradycji rabinicznej słowo יִנּוֹן (Jinnon) stało się nawet jednym z imion Mesjasza! Przekład BCC oddaje Qere z WLC."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.72.1-20",
+      "verseRange": "1–20",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "W jaki sposób Twoje codzienne decyzje i troska o słabszych mogą odbijać sprawiedliwość i miłosierdzie Królestwa Bożego, o którym śpiewa Psalm 72?",
+      "guidance": "Psalm 72 zamyka Księgę Drugą Psałterza wielką wizją Króla, dla którego krew i życie każdego człowieka bez obrońcy są bezcenne. Kończy się modlitwą, by cała ziemia napełniła się chwałą Boga: „Amen i Amen!”.",
+      "prayerFocus": "Błogosławiony PANIE Boże, jedyny czyniący cuda! Niech Twoje sprawiedliwe i miłosierne Królestwo przyjdzie do naszych serc, a cała ziemia niech napełni się Twoją chwałą. Amen i Amen!"
+    }
+  ]
+}

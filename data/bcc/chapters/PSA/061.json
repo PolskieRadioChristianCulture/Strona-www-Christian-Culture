@@ -1,0 +1,308 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 61",
+  "chapter": 61,
+  "chapterTitle": "Psalm 61",
+  "expectedVerseCount": 8,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Na instrumenty strunowe. Dawida.",
+    "hebrewFocus": "לַמְנַצֵּחַ עַל נְגִינַת לְדָוִד",
+    "transliteration": "lamnaṣēaḥ ‘al nəgînat lədāwid",
+    "literalGloss": "do prowadzący chór · na/nad · instrumenty strunowe · do Dawid",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Wprowadź mnie na skałę wyższą ode mnie",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Dziedzictwo bojących się Boga i wieczna wierność dla Króla",
+      "startVerse": 5,
+      "endVerse": 8
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.61.1",
+      "number": 1,
+      "text": "Wysłuchaj, Boże, mojego wołania, zważ na moją modlitwę!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.61.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa61.cur_jarum"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.61.1-8"
+      ],
+      "pericope": "Wprowadź mnie na skałę wyższą ode mnie",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.61.2",
+      "number": 2,
+      "text": "Z krańca ziemi wołam do Ciebie, gdy słabnie moje serce — wprowadź mnie na skałę, która jest wyższa ode mnie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.61.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa61.cur_jarum"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.61.1-8"
+      ],
+      "pericope": "Wprowadź mnie na skałę wyższą ode mnie"
+    },
+    {
+      "id": "PSA.61.3",
+      "number": 3,
+      "text": "Bo byłeś dla mnie schronieniem, potężną wieżą przed obliczem wroga.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.61.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa61.cur_jarum"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.61.1-8"
+      ],
+      "pericope": "Wprowadź mnie na skałę wyższą ode mnie"
+    },
+    {
+      "id": "PSA.61.4",
+      "number": 4,
+      "text": "Chcę mieszkać w Twoim namiocie na wieki, chronić się w ukryciu Twoich skrzydeł! Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.61.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa61.cur_jarum"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.61.1-8"
+      ],
+      "pericope": "Wprowadź mnie na skałę wyższą ode mnie"
+    },
+    {
+      "id": "PSA.61.5",
+      "number": 5,
+      "text": "Bo Ty, Boże, wysłuchałeś moich ślubów; dałeś mi dziedzictwo tych, którzy boją się Twojego imienia.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.61.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa61.cur_jarum"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.61.1-8"
+      ],
+      "pericope": "Dziedzictwo bojących się Boga i wieczna wierność dla Króla",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.61.6",
+      "number": 6,
+      "text": "Dni do dni króla dodasz; jego lata będą trwać z pokolenia na pokolenie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.61.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa61.cur_jarum"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.61.1-8"
+      ],
+      "pericope": "Dziedzictwo bojących się Boga i wieczna wierność dla Króla"
+    },
+    {
+      "id": "PSA.61.7",
+      "number": 7,
+      "text": "Zasiądzie na wieki przed obliczem Boga — spraw, aby łaska i prawda go strzegły!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.61.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa61.cur_jarum"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.61.1-8"
+      ],
+      "pericope": "Dziedzictwo bojących się Boga i wieczna wierność dla Króla"
+    },
+    {
+      "id": "PSA.61.8",
+      "number": 8,
+      "text": "Tak będę śpiewał psalmy Twojemu imieniu na zawsze, wypełniając moje śluby dzień po dniu.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.61.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa61.cur_jarum"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.61.1-8"
+      ],
+      "pericope": "Dziedzictwo bojących się Boga i wieczna wierność dla Króla"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.61.0",
+      "verseId": "PSA.61.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ עַל נְגִינַת לְדָוִד",
+      "transliteration": "lamnaṣēaḥ ‘al nəgînat lədāwid",
+      "literalGloss": "do prowadzący chór · na/nad · instrumenty strunowe · do Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.61.1",
+      "verseId": "PSA.61.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שִׁמְעָה אֱלֹהִים רִנָּתִי הַקְשִׁיבָה תְּפִלָּתִי",
+      "transliteration": "šim‘â ’ĕlōhîm rinātî haqšîvâ təfilātî",
+      "literalGloss": "słuchać/słyszeć · Bóg · okrzyk · uważnie słuchać/zważać · modlitwa",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.61.2",
+      "verseId": "PSA.61.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִקְצֵה הָאָרֶץ אֵלֶיךָ אֶקְרָא בַּעֲטֹף לִבִּי בְּצוּר יָרוּם מִמֶּנִּי תַנְחֵנִי",
+      "transliteration": "miqṣēh hā’āreṣ ’ēlêḵā ’eqrā ba‘ăṭōf libî bəṣûr yārûm mimenî tanḥēnî",
+      "literalGloss": "z kraniec · ziemia/kraj · do/ku · wołać/nazywać · w omdlewać / słabnąć · serce · w skała · wywyższyć · z/od · prowadzić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.61.3",
+      "verseId": "PSA.61.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי הָיִיתָ מַחְסֶה לִי מִגְדַּל עֹז מִפְּנֵי אוֹיֵב",
+      "transliteration": "kî hāyîtā maḥseh lî migdal ‘ōz mipənê ’ôyēv",
+      "literalGloss": "bo/że/gdy · być/stać się · schronienie/ucieczka · do · wieża · moc/siła · z oblicze/przed · wróg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.61.4",
+      "verseId": "PSA.61.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אָגוּרָה בְאָהָלְךָ עוֹלָמִים אֶחֱסֶה בְסֵתֶר כְּנָפֶיךָ סֶּלָה",
+      "transliteration": "’āgûrâ və’āhāləḵā ‘ôlāmîm ’eḥĕseh vəsēter kənāfêḵā selâ",
+      "literalGloss": "przebywać obcy · w namiot · wieczność/na wieki · szukać schronienia · w ukrycie/zasłona · skrzydło · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.61.5",
+      "verseId": "PSA.61.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי אַתָּה אֱלֹהִים שָׁמַעְתָּ לִנְדָרָי נָתַתָּ יְרֻשַּׁת יִרְאֵי שְׁמֶךָ",
+      "transliteration": "kî ’atâ ’ĕlōhîm šāma‘tā lindārāy nātatā yərušat yir’ê šəmeḵā",
+      "literalGloss": "bo/że/gdy · ty · Bóg · słuchać/słyszeć · do ślub/przyrzeczenie · dawać · dziedzictwo · bojący się · imię",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.61.6",
+      "verseId": "PSA.61.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יָמִים עַל יְמֵי מֶלֶךְ תּוֹסִיף שְׁנוֹתָיו כְּמוֹ דֹר וָדֹר",
+      "transliteration": "yāmîm ‘al yəmê meleḵ tôsîf šənôtāyw kəmô dōr wādōr",
+      "literalGloss": "dzień · na/nad · dzień · król · dodać · rok · jak · pokolenie · i pokolenie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.61.7",
+      "verseId": "PSA.61.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יֵשֵׁב עוֹלָם לִפְנֵי אֱלֹהִים חֶסֶד וֶאֱמֶת מַן יִנְצְרֻהוּ",
+      "transliteration": "yēšēv ‘ôlām lifnê ’ĕlōhîm ḥesed we’ĕmet man yinṣəruhû",
+      "literalGloss": "mieszkać/siedzieć · wieczność/na wieki · do oblicze/przed · Bóg · łaska/miłosierdzie · i prawda/wierność · wyznaczyć / sprawić · strzec/zachować",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.61.8",
+      "verseId": "PSA.61.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כֵּן אֲזַמְּרָה שִׁמְךָ לָעַד לְשַׁלְּמִי נְדָרַי יוֹם יוֹם",
+      "transliteration": "kēn ’ăzamərâ šimḵā lā‘ad ləšaləmî nədāray yôm yôm",
+      "literalGloss": "tak/dlatego · śpiewać psalmy/grać · imię · do wieczność/na zawsze · do oddać/zapłacić · ślub/przyrzeczenie · dzień · dzień",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Modlitwa Dawida z wygnania („z krańca ziemi”, w. 2) łączy osobistą prośbę o schronienie na wysokiej skale z obietnicą wiecznego tronu dla namaszczonego króla (w. 6–7, por. 2 Sm 7,13–16)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa61.cur_jarum",
+      "term": "בְּצוּר־יָרוּם מִמֶּנִּי תַנְחֵנִי (wprowadź mnie na skałę wyższą ode mnie)",
+      "verseRefs": [
+        "PSA.61.2",
+        "PSA.61.4"
+      ],
+      "summary": "Kiedy serce słabnie (בַּעֲטֹף לִבִּי), człowiek nie zdoła sam wspiąć się na bezpieczną skałę — potrzebuje, aby sam Bóg go tam wprowadził (תַנְחֵנִי). Bezpieczeństwo wiary to zarazem potężna wieża (w. 3) i delikatny cień Bożych skrzydeł (w. 4)."
+    }
+  ],
+  "variants": [],
+  "reflections": [
+    {
+      "id": "refl.PSA.61.1-8",
+      "verseRange": "1–8",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Gdy czujesz się daleko od celu albo Twoje serce słabnie, czy pozwalasz Bogu wprowadzić się na „skałę wyższą od Ciebie”, zamiast próbować wszystko udźwignąć własnymi siłami?",
+      "guidance": "Psalm 61 nie wymaga, byś był silny sam z siebie. Zaprasza do prostego wołania z każdego „krańca ziemi” — do Boga, którego łaska i prawda strzegą człowieka dzień po dniu.",
+      "prayerFocus": "Boże, kiedy moje serce słabnie, wprowadź mnie na Skałę wyższą ode mnie. Chcę chronić się pod Twoimi skrzydłami i wiernie wypełniać moje powołanie dzień po dniu."
+    }
+  ]
+}

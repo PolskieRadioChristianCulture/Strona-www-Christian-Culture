@@ -1,0 +1,350 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 47",
+  "chapter": 47,
+  "chapterTitle": "Psalm 47",
+  "expectedVerseCount": 9,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Synów Koracha. Psalm.",
+    "hebrewFocus": "לַמְנַצֵּחַ לִבְנֵי קֹרַח מִזְמוֹר",
+    "transliteration": "lamnaṣēaḥ livnê qōraḥ mizmôr",
+    "literalGloss": "do prowadzący chór · do syn · Korach · psalm/pieśń",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Radosny hołd wszystkich ludów dla Wielkiego Króla",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Bóg wstępuje na Swój święty tron jako Król całej ziemi",
+      "startVerse": 5,
+      "endVerse": 9
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.47.1",
+      "number": 1,
+      "text": "Wszystkie ludy, klaszczcie w dłonie! Wznoście okrzyki radości dla Boga pełnym głosem!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.47.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa47.am_elohej_abraham"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.47.1-9"
+      ],
+      "pericope": "Radosny hołd wszystkich ludów dla Wielkiego Króla",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.47.2",
+      "number": 2,
+      "text": "Bo PAN Najwyższy budzi lęk i podziw — jest Wielkim Królem nad całą ziemią!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.47.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa47.am_elohej_abraham"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.47.1-9"
+      ],
+      "pericope": "Radosny hołd wszystkich ludów dla Wielkiego Króla"
+    },
+    {
+      "id": "PSA.47.3",
+      "number": 3,
+      "text": "Poddaje ludy pod naszą władzę, a narody pod nasze stopy.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.47.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa47.am_elohej_abraham"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.47.1-9"
+      ],
+      "pericope": "Radosny hołd wszystkich ludów dla Wielkiego Króla"
+    },
+    {
+      "id": "PSA.47.4",
+      "number": 4,
+      "text": "Wybiera dla nas nasze dziedzictwo — chlubę Jakuba, którego umiłował. Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.47.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa47.am_elohej_abraham"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.47.1-9"
+      ],
+      "pericope": "Radosny hołd wszystkich ludów dla Wielkiego Króla"
+    },
+    {
+      "id": "PSA.47.5",
+      "number": 5,
+      "text": "Wstąpił Bóg wśród radosnych okrzyków, PAN przy dźwięku rogu!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.47.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa47.am_elohej_abraham"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.47.1-9"
+      ],
+      "pericope": "Bóg wstępuje na Swój święty tron jako Król całej ziemi",
+      "paragraphStart": true,
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.47.6",
+      "number": 6,
+      "text": "Śpiewajcie psalmy Bogu, śpiewajcie! Śpiewajcie naszemu Królowi, śpiewajcie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.47.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa47.am_elohej_abraham"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.47.1-9"
+      ],
+      "pericope": "Bóg wstępuje na Swój święty tron jako Król całej ziemi"
+    },
+    {
+      "id": "PSA.47.7",
+      "number": 7,
+      "text": "Bo Królem całej ziemi jest Bóg — śpiewajcie pieśń pełną mądrości!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.47.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa47.am_elohej_abraham"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.47.1-9"
+      ],
+      "pericope": "Bóg wstępuje na Swój święty tron jako Król całej ziemi"
+    },
+    {
+      "id": "PSA.47.8",
+      "number": 8,
+      "text": "Bóg zakrólował nad narodami; Bóg zasiadł na Swoim świętym tronie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.47.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa47.am_elohej_abraham"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.47.1-9"
+      ],
+      "pericope": "Bóg wstępuje na Swój święty tron jako Król całej ziemi"
+    },
+    {
+      "id": "PSA.47.9",
+      "number": 9,
+      "text": "Książęta ludów zgromadzili się razem z ludem Boga Abrahama — bo do Boga należą tarcze ziemi; On jest niezwykle wywyższony!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.47.9"
+      ],
+      "variants": [
+        "variant.PSA.47.9.am"
+      ],
+      "studyRefs": [
+        "study.psa47.am_elohej_abraham"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.47.1-9"
+      ],
+      "pericope": "Bóg wstępuje na Swój święty tron jako Król całej ziemi"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.47.0",
+      "verseId": "PSA.47.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ לִבְנֵי קֹרַח מִזְמוֹר",
+      "transliteration": "lamnaṣēaḥ livnê qōraḥ mizmôr",
+      "literalGloss": "do prowadzący chór · do syn · Korach · psalm/pieśń",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.47.1",
+      "verseId": "PSA.47.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כָּל הָעַמִּים תִּקְעוּ כָף הָרִיעוּ לֵאלֹהִים בְּקוֹל רִנָּה",
+      "transliteration": "kāl hā‘amîm tiq‘û ḵāf hārî‘û lēlōhîm bəqôl rinâ",
+      "literalGloss": "wszystko/każdy · lud · klaskać / dąć w róg · dłoń · wznosić okrzyk radości · do Bóg · w głos · okrzyk",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.47.2",
+      "verseId": "PSA.47.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי יְהוָה עֶלְיוֹן נוֹרָא מֶלֶךְ גָּדוֹל עַל כָּל הָאָרֶץ",
+      "transliteration": "kî YHWH ‘elyôn nôrā meleḵ gādôl ‘al kāl hā’āreṣ",
+      "literalGloss": "bo/że/gdy · JHWH (PAN) · Najwyższy · bać się · król · wielki · na/nad · wszystko/każdy · ziemia/kraj",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.47.3",
+      "verseId": "PSA.47.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יַדְבֵּר עַמִּים תַּחְתֵּינוּ וּלְאֻמִּים תַּחַת רַגְלֵינוּ",
+      "transliteration": "yadbēr ‘amîm taḥtênû ûlə’umîm taḥat raglênû",
+      "literalGloss": "mówić · lud · pod/zamiast · i naród/lud · pod/zamiast · noga",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.47.4",
+      "verseId": "PSA.47.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִבְחַר לָנוּ אֶת נַחֲלָתֵנוּ אֶת גְּאוֹן יַעֲקֹב אֲשֶׁר אָהֵב סֶלָה",
+      "transliteration": "yivḥar lānû ’et naḥălātēnû ’et gəôn ya‘ăqōv ’ăšer ’āhēv selâ",
+      "literalGloss": "wybrać · do · (dopełnienie) · dziedzictwo · (dopełnienie) · chluba / duma / majestat · Jakub · który/że · kochać · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.47.5",
+      "verseId": "PSA.47.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עָלָה אֱלֹהִים בִּתְרוּעָה יְהֹוָה בְּקוֹל שׁוֹפָר",
+      "transliteration": "‘ālâ ’ĕlōhîm bitrû‘â YHWH bəqôl šôfār",
+      "literalGloss": "wstępować · Bóg · w okrzyk radości · JHWH (PAN) · w głos · róg / szofar",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.47.6",
+      "verseId": "PSA.47.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "זַמְּרוּ אֱלֹהִים זַמֵּרוּ זַמְּרוּ לְמַלְכֵּנוּ זַמֵּרוּ",
+      "transliteration": "zamərû ’ĕlōhîm zamērû zamərû ləmalkēnû zamērû",
+      "literalGloss": "śpiewać psalmy/grać · Bóg · śpiewać psalmy/grać · śpiewać psalmy/grać · do król · śpiewać psalmy/grać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.47.7",
+      "verseId": "PSA.47.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי מֶלֶךְ כָּל הָאָרֶץ אֱלֹהִים זַמְּרוּ מַשְׂכִּיל",
+      "transliteration": "kî meleḵ kāl hā’āreṣ ’ĕlōhîm zamərû maśkîl",
+      "literalGloss": "bo/że/gdy · król · wszystko/każdy · ziemia/kraj · Bóg · śpiewać psalmy/grać · być rozumnym/zważać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.47.8",
+      "verseId": "PSA.47.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מָלַךְ אֱלֹהִים עַל גּוֹיִם אֱלֹהִים יָשַׁב עַל כִּסֵּא קָדְשׁוֹ",
+      "transliteration": "mālaḵ ’ĕlōhîm ‘al gôyim ’ĕlōhîm yāšav ‘al kisē qādəšô",
+      "literalGloss": "królować · Bóg · na/nad · naród · Bóg · mieszkać/siedzieć · na/nad · tron · świętość",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.47.9",
+      "verseId": "PSA.47.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "נְדִיבֵי עַמִּים נֶאֱסָפוּ עַם אֱלֹהֵי אַבְרָהָם כִּי לֵאלֹהִים מָגִנֵּי אֶרֶץ מְאֹד נַעֲלָה",
+      "transliteration": "nədîvê ‘amîm ne’ĕsāfû ‘am ’ĕlōhê ’avrāhām kî lēlōhîm māginê ’ereṣ mə’ōd na‘ălâ",
+      "literalGloss": "szlachetny / książę · lud · zebrać/zabrać · lud · Bóg · Abraham · bo/że/gdy · do Bóg · tarcza · ziemia/kraj · bardzo · wstępować",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Psalm 47 należy do psalmów królowania Boga. Jego uniwersalna wizja obejmuje nie tylko Izrael, lecz „wszystkie ludy” i „książąt narodów” zgromadzonych wokół Boga Abrahama (w. 9, por. Rdz 12,3)."
+    },
+    {
+      "number": 2,
+      "verse": 5,
+      "text": "Obraz wstąpienia Boga wśród okrzyków i dźwięku szofaru (w. 5) nawiązywał pierwotnie do wniesienia Arki Przymierza na Syjon, a w teologii chrześcijańskiej stał się klasycznym hymnem Wniebowstąpienia Chrystusa."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa47.am_elohej_abraham",
+      "term": "עַם אֱלֹהֵי אַבְרָהָם (lud Boga Abrahama)",
+      "verseRefs": [
+        "PSA.47.1",
+        "PSA.47.9"
+      ],
+      "summary": "Werset 9 ukazuje wypełnienie obietnicy danej Abrahamowi (Rdz 12,3): możni z obcych narodów gromadzą się nie jako pokonani niewolnicy, lecz jako uczestnicy ludu Boga Abrahama."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.47.9.am",
+      "verseId": "PSA.47.9",
+      "title": "Ps 47,9 (MT 47,10): עַם („lud”) vs LXX/Peszitta עִם („razem z ludem”)",
+      "note": "WLC ma bezspójnikowe apozycyjne עַם אֱלֹהֵי אַבְרָהָם („jako lud Boga Abrahama”), podczas gdy LXX (μετὰ τοῦ θεοῦ Αβρααμ) czyta przyimek עִם („razem z”). Przekład BCC oddaje pełnię tej otwartej wspólnoty: „zgromadzili się razem z ludem Boga Abrahama”."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.47.1-9",
+      "verseRange": "1–9",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy w Twojej modlitwie i codziennym nastawieniu jest miejsce na radosne uwielbienie Boga jako Króla całej ziemi, a nie tylko prośby w sprawach pilnych?",
+      "guidance": "Psalm 47 wzywa do śpiewu pełnego zarówno entuzjazmu (klaskanie, róg), jak i mądrości (maskil, w. 7). Kiedy pamiętamy, kto zasiada na świętym tronie, lęk przed historią ustępuje miejsca uwielbieniu.",
+      "prayerFocus": "Wielki Królu całej ziemi, uwielbiam Cię z radością! Niech Twoje królestwo sprawiedliwości i łaski rozciąga się nad moim sercem i nad wszystkimi narodami."
+    }
+  ]
+}

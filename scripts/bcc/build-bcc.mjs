@@ -253,7 +253,16 @@ ${booksHtml}
   </div>`;
 }
 
-function renderMenuDrawer() {
+function getPsalmsBooksLabel(maxCh) {
+  if (maxCh >= 150) return 'cały Psałterz';
+  if (maxCh >= 106) return 'Księgi I–IV Psałterza';
+  if (maxCh >= 89) return 'Księgi I–III Psałterza';
+  if (maxCh >= 72) return 'Księgi I–II Psałterza';
+  if (maxCh >= 41) return 'Księga I Psałterza';
+  return 'wybór';
+}
+
+function renderMenuDrawer(psaCount = 72) {
   return `  <div class="bcc-drawer-backdrop" id="bccMenuDrawer" hidden>
     <div class="bcc-drawer" role="dialog" aria-modal="true" aria-labelledby="bccMenuDrawerTitle">
       <div class="bcc-modal-head">
@@ -262,7 +271,7 @@ function renderMenuDrawer() {
       </div>
       <nav aria-label="Nawigacja projektu" style="display:grid;gap:8px;margin-bottom:20px;">
         <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/">Strona główna BCC</a>
-        <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/psalmy/">Księga Psalmów (1–41)</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/psalmy/">Księga Psalmów (1–${psaCount})</a>
         <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/jana/">Ewangelia według Jana (1–21)</a>
         <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/1-jana/">Pierwszy List Jana (1–5)</a>
         <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/jana/1/tekst/">Czysty HTML do czytników</a>
@@ -585,7 +594,7 @@ function buildLandingPage({ booksCatalog, publishedBooks, jhn1, manifestFiles, r
         <span class="bcc-toc-meta">${chapters.length}/${book.chapterCount} ${unitMeta} →</span>
       </a>`;
     if (isPsalms && chapters.length > 21) {
-      const highlightNums = [1, 23, 41].filter((n) => chapters.some((c) => c.chapter === n));
+      const highlightNums = [1, 23, 51, chapters[chapters.length - 1].chapter].filter((n, idx, arr) => arr.indexOf(n) === idx && chapters.some((c) => c.chapter === n));
       const highlightRows = highlightNums
         .map((n) => chapters.find((c) => c.chapter === n))
         .map((c) => `<a class="bcc-toc-row" href="/biblia-christian-culture/${esc(book.slug)}/${c.chapter}/">
@@ -597,7 +606,7 @@ function buildLandingPage({ booksCatalog, publishedBooks, jhn1, manifestFiles, r
         <span class="bcc-toc-meta">Wersety 1–${c.verses.length} →</span>
       </a>`).join('\n        ');
       return `${introRow}\n      ${highlightRows}\n      <details class="bcc-toc-book-disclosure" style="margin:8px 0 18px;">
-        <summary style="cursor:pointer;color:var(--gold);font-size:14px;padding:10px 0;">Rozwiń wszystkie dostępne psalmy (1–${chapters.length} · Księga I Psałterza)</summary>
+        <summary style="cursor:pointer;color:var(--gold);font-size:14px;padding:10px 0;">Rozwiń wszystkie dostępne psalmy (1–${chapters.length} · ${getPsalmsBooksLabel(chapters.length)})</summary>
         <div style="margin-top:8px;">
         ${allLinks}
         </div>
@@ -610,6 +619,8 @@ function buildLandingPage({ booksCatalog, publishedBooks, jhn1, manifestFiles, r
     return `${introRow}\n      ${chRows}`;
   }).join('\n      ');
 
+  const psaEntry = publishedBooks.find((x) => x.book.bookId === 'PSA');
+  const psaMax = psaEntry ? psaEntry.chapters.length : 0;
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -617,7 +628,7 @@ function buildLandingPage({ booksCatalog, publishedBooks, jhn1, manifestFiles, r
         '@type': 'CreativeWork',
         name: 'Biblia Christian Culture (BCC)',
         alternateName: 'List miłości. Słowo prawdy. Wezwanie do życia.',
-        description: `${heroSentence} Osobisty przekład Pisma Świętego z języków oryginalnych (WLC / OSHB oraz SBLGNT / STEPBible) — Księga Psalmów 1–41, Ewangelia według Jana 1–21 i Pierwszy List Jana 1–5.`,
+        description: `${heroSentence} Osobisty przekład Pisma Świętego z języków oryginalnych (WLC / OSHB oraz SBLGNT / STEPBible) — Księga Psalmów 1–${psaMax}, Ewangelia według Jana 1–21 i Pierwszy List Jana 1–5.`,
         inLanguage: 'pl',
         isAccessibleForFree: true,
         url: `${CANON_BASE}/`,
@@ -635,7 +646,7 @@ function buildLandingPage({ booksCatalog, publishedBooks, jhn1, manifestFiles, r
 
   return `${renderHead({
     title: 'Biblia Christian Culture (BCC) — Osobisty przekład Pisma Świętego',
-    description: `${heroSentence} Osobisty przekład Pisma Świętego z języków oryginalnych — Księga Psalmów (1–41), Ewangelia według Jana i Pierwszy List Jana.`,
+    description: `${heroSentence} Osobisty przekład Pisma Świętego z języków oryginalnych — Księga Psalmów (1–${psaMax}), Ewangelia według Jana i Pierwszy List Jana.`,
     canonicalPath: '/',
     robots,
     jsonLd
@@ -771,7 +782,7 @@ ${renderQuietTopbar({ bookLabel: book.name || fullBookName, isReader: false, rev
       <div style="flex:1 1 280px;">
         <div class="bcc-eyebrow">${book.testament === 'ot' ? 'Stary Testament' : 'Nowy Testament'}</div>
         <h1>${esc(fullBookName)}</h1>
-        <p class="bcc-status-note">Dostępny zakres: <strong>${isPsalms ? `Psalmy 1–${maxReady} — Księga I Psałterza` : `Rozdziały 1–${maxReady}`} (${totalReadyVerses} wersetów)</strong>.</p>
+        <p class="bcc-status-note">Dostępny zakres: <strong>${isPsalms ? `Psalmy 1–${maxReady} — ${getPsalmsBooksLabel(maxReady)}` : `Rozdziały 1–${maxReady}`} (${totalReadyVerses} wersetów)</strong>.</p>
         <div style="margin:20px 0 0;display:flex;flex-wrap:wrap;gap:10px;">
           <a class="bcc-btn bcc-btn-primary" href="/biblia-christian-culture/${esc(book.slug)}/1/">Czytaj ${isPsalms ? 'Psalm 1' : 'Rozdział pierwszy'} →</a>
           <a class="bcc-btn" href="/biblia-christian-culture/${esc(book.slug)}/${maxReady}/">Najnowszy: ${unitSingle} ${maxReady} →</a>
@@ -1423,7 +1434,7 @@ export function buildBccSite() {
     `- **Wersja aktualna**: v${changelog.latestRevision || jhn1.revision}`,
     `- **Opublikowane księgi**: ${publishedBooksLine}`,
     '- **Strona główna**: https://polskieradio.cc/biblia-christian-culture/',
-    '- **Spis Księgi Psalmów (1–41, Księga I)**: https://polskieradio.cc/biblia-christian-culture/psalmy/',
+    `- **Spis Księgi Psalmów (1–${(publishedBooks.find((x) => x.book.bookId === 'PSA')?.chapters.length) || 0}, ${getPsalmsBooksLabel((publishedBooks.find((x) => x.book.bookId === 'PSA')?.chapters.length) || 0)})**: https://polskieradio.cc/biblia-christian-culture/psalmy/`,
     '- **Spis rozdziałów Ewangelii Jana (1–21)**: https://polskieradio.cc/biblia-christian-culture/jana/',
     '- **Spis rozdziałów Pierwszego Listu Jana (1–5)**: https://polskieradio.cc/biblia-christian-culture/1-jana/',
     '- **Sitemap**: https://polskieradio.cc/sitemaps/bcc.xml',

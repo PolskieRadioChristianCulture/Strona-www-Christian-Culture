@@ -1,0 +1,419 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 46",
+  "chapter": 46,
+  "chapterTitle": "Psalm 46",
+  "expectedVerseCount": 11,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Synów Koracha. Na głosy wysokie (Alamot). Pieśń.",
+    "hebrewFocus": "לַמְנַצֵּחַ לִבְנֵי קֹרַח עַל עֲלָמוֹת שִׁיר",
+    "transliteration": "lamnaṣēaḥ livnê qōraḥ ‘al ‘ălāmôt šîr",
+    "literalGloss": "do prowadzący chór · do syn · Korach · na/nad · Alamot (głosy wysokie) · pieśń",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Bóg ucieczką wśród wstrząsów ziemi i morza",
+      "startVerse": 1,
+      "endVerse": 3
+    },
+    {
+      "title": "Rzeka radości w mieście Bożym — PAN Zastępów z nami",
+      "startVerse": 4,
+      "endVerse": 7
+    },
+    {
+      "title": "Zatrzymajcie się i poznajcie, że Ja jestem Bogiem",
+      "startVerse": 8,
+      "endVerse": 11
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.46.1",
+      "number": 1,
+      "text": "Bóg jest dla nas ucieczką i mocą, pomocą w uciskach najpewniejszą.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.46.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa46.nahar_pelagaw"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.46.1-11"
+      ],
+      "pericope": "Bóg ucieczką wśród wstrząsów ziemi i morza",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.46.2",
+      "number": 2,
+      "text": "Dlatego nie będziemy się bać, choćby ziemia się poruszyła i choćby góry zapadły się w głębię morza,",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.46.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa46.nahar_pelagaw"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.46.1-11"
+      ],
+      "pericope": "Bóg ucieczką wśród wstrząsów ziemi i morza"
+    },
+    {
+      "id": "PSA.46.3",
+      "number": 3,
+      "text": "choćby huczały i pieniły się jego wody, choćby góry trzęsły się od jego wezbrania. Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.46.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa46.nahar_pelagaw"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.46.1-11"
+      ],
+      "pericope": "Bóg ucieczką wśród wstrząsów ziemi i morza"
+    },
+    {
+      "id": "PSA.46.4",
+      "number": 4,
+      "text": "Jest rzeka, której strumienie rozweselają miasto Boże, święty przybytek Najwyższego.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.46.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa46.nahar_pelagaw"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.46.1-11"
+      ],
+      "pericope": "Rzeka radości w mieście Bożym — PAN Zastępów z nami",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.46.5",
+      "number": 5,
+      "text": "Bóg jest pośród niego — nie zachwieje się! Bóg przyjdzie mu z pomocą już o brzasku poranka.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.46.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa46.nahar_pelagaw"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.46.1-11"
+      ],
+      "pericope": "Rzeka radości w mieście Bożym — PAN Zastępów z nami"
+    },
+    {
+      "id": "PSA.46.6",
+      "number": 6,
+      "text": "Zaszumiały narody, zachwiały się królestwa; On wydał Swój głos — i ziemia się rozpłynęła.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.46.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa46.nahar_pelagaw"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.46.1-11"
+      ],
+      "pericope": "Rzeka radości w mieście Bożym — PAN Zastępów z nami"
+    },
+    {
+      "id": "PSA.46.7",
+      "number": 7,
+      "text": "PAN Zastępów jest z nami; naszą warownią jest Bóg Jakuba! Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.46.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa46.nahar_pelagaw"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.46.1-11"
+      ],
+      "pericope": "Rzeka radości w mieście Bożym — PAN Zastępów z nami"
+    },
+    {
+      "id": "PSA.46.8",
+      "number": 8,
+      "text": "Chodźcie, zobaczcie dzieła PANA, jakich zdumiewających rzeczy dokonał na ziemi!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.46.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa46.nahar_pelagaw"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.46.1-11"
+      ],
+      "pericope": "Zatrzymajcie się i poznajcie, że Ja jestem Bogiem",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.46.9",
+      "number": 9,
+      "text": "Kładzie kres wojnom aż po krańce ziemi, łamie łuk i kruszy włócznię, a wozy wojenne pali w ogniu.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.46.9"
+      ],
+      "variants": [
+        "variant.PSA.46.9.agalot"
+      ],
+      "studyRefs": [
+        "study.psa46.nahar_pelagaw"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.46.1-11"
+      ],
+      "pericope": "Zatrzymajcie się i poznajcie, że Ja jestem Bogiem"
+    },
+    {
+      "id": "PSA.46.10",
+      "number": 10,
+      "text": "„Zatrzymajcie się i poznajcie, że Ja jestem Bogiem! Będę wywyższony wśród narodów, będę wywyższony na ziemi!”",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.46.10"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa46.harpu"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.46.1-11"
+      ],
+      "pericope": "Zatrzymajcie się i poznajcie, że Ja jestem Bogiem",
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.46.11",
+      "number": 11,
+      "text": "PAN Zastępów jest z nami; naszą warownią jest Bóg Jakuba! Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.46.11"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa46.harpu"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.46.1-11"
+      ],
+      "pericope": "Zatrzymajcie się i poznajcie, że Ja jestem Bogiem"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.46.0",
+      "verseId": "PSA.46.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ לִבְנֵי קֹרַח עַל עֲלָמוֹת שִׁיר",
+      "transliteration": "lamnaṣēaḥ livnê qōraḥ ‘al ‘ălāmôt šîr",
+      "literalGloss": "do prowadzący chór · do syn · Korach · na/nad · Alamot (głosy wysokie) · pieśń",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.46.1",
+      "verseId": "PSA.46.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֱלֹהִים לָנוּ מַחֲסֶה וָעֹז עֶזְרָה בְצָרוֹת נִמְצָא מְאֹד",
+      "transliteration": "’ĕlōhîm lānû maḥăseh wā‘ōz ‘ezrâ vəṣārôt nimṣā mə’ōd",
+      "literalGloss": "Bóg · do · schronienie/ucieczka · i moc/siła · pomoc/ratunek · w ucisk · znaleźć · bardzo",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.46.2",
+      "verseId": "PSA.46.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עַל כֵּן לֹא נִירָא בְּהָמִיר אָרֶץ וּבְמוֹט הָרִים בְּלֵב יַמִּים",
+      "transliteration": "‘al kēn lō nîrā bəhāmîr ’āreṣ ûvəmôṭ hārîm bəlēv yamîm",
+      "literalGloss": "na/nad · tak/dlatego · nie · bać się · w zmieniać/odmieniać · ziemia/kraj · i w zachwiać się · góra · w serce · morze",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.46.3",
+      "verseId": "PSA.46.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יֶהֱמוּ יֶחְמְרוּ מֵימָיו יִרְעֲשׁוּ הָרִים בְּגַאֲוָתוֹ סֶלָה",
+      "transliteration": "yehĕmû yeḥmərû mêmāyw yir‘ăšû hārîm bəga’ăwātô selâ",
+      "literalGloss": "burzyć się/szumieć · burzyć się / pienić się · woda · zatrząść się · góra · w pycha/wyniosłość · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.46.4",
+      "verseId": "PSA.46.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "נָהָר פְּלָגָיו יְשַׂמְּחוּ עִיר אֱלֹהִים קְדֹשׁ מִשְׁכְּנֵי עֶלְיוֹן",
+      "transliteration": "nāhār pəlāgāyw yəśaməḥû ‘îr ’ĕlōhîm qədōš miškənê ‘elyôn",
+      "literalGloss": "rzeka · strumień/kanał · radować się/cieszyć · miasto · Bóg · święty · przybytek/mieszkanie · Najwyższy",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.46.5",
+      "verseId": "PSA.46.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֱלֹהִים בְּקִרְבָּהּ בַּל תִּמּוֹט יַעְזְרֶהָ אֱלֹהִים לִפְנוֹת בֹּקֶר",
+      "transliteration": "’ĕlōhîm bəqirbāh bal timôṭ ya‘zərehā ’ĕlōhîm lifnôt bōqer",
+      "literalGloss": "Bóg · w wnętrze · nie/oby nie · zachwiać się · pomagać · Bóg · do zwrócić się · poranek",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.46.6",
+      "verseId": "PSA.46.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הָמוּ גוֹיִם מָטוּ מַמְלָכוֹת נָתַן בְּקוֹלוֹ תָּמוּג אָרֶץ",
+      "transliteration": "hāmû gôyim māṭû mamlāḵôt nātan bəqôlô tāmûg ’āreṣ",
+      "literalGloss": "burzyć się/szumieć · naród · zachwiać się · królestwo · dawać · w głos · roztopić się / zadrżeć · ziemia/kraj",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.46.7",
+      "verseId": "PSA.46.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהוָה צְבָאוֹת עִמָּנוּ מִשְׂגָּב לָנוּ אֱלֹהֵי יַעֲקֹב סֶלָה",
+      "transliteration": "YHWH ṣəvāôt ‘imānû miśgāv lānû ’ĕlōhê ya‘ăqōv selâ",
+      "literalGloss": "JHWH (PAN) · zastęp/wojsko · z/u · warownia/twierdza · do · Bóg · Jakub · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.46.8",
+      "verseId": "PSA.46.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לְכוּ חֲזוּ מִפְעֲלוֹת יְהוָה אֲשֶׁר שָׂם שַׁמּוֹת בָּאָרֶץ",
+      "transliteration": "ləḵû ḥăzû mif‘ălôt YHWH ’ăšer śām šamôt bā’āreṣ",
+      "literalGloss": "iść/chodzić · oglądać/patrzeć · dzieło / czyn · JHWH (PAN) · który/że · kłaść/ustanowić · spustoszenie / zdumienie · w ziemia/kraj",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.46.9",
+      "verseId": "PSA.46.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מַשְׁבִּית מִלְחָמוֹת עַד קְצֵה הָאָרֶץ קֶשֶׁת יְשַׁבֵּר וְקִצֵּץ חֲנִית עֲגָלוֹת יִשְׂרֹף בָּאֵשׁ",
+      "transliteration": "mašbît milḥāmôt ‘ad qəṣēh hā’āreṣ qešet yəšabēr wəqiṣēṣ ḥănît ‘ăgālôt yiśrōf bā’ēš",
+      "literalGloss": "uciszyć/położyć kres · bitwa/wojna · aż do · kraniec · ziemia/kraj · łuk · łamać · i połamać / porąbać · włócznia · wóz wojenny / tarcza · palić · w ogień",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.46.10",
+      "verseId": "PSA.46.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הַרְפּוּ וּדְעוּ כִּי אָנֹכִי אֱלֹהִים אָרוּם בַּגּוֹיִם אָרוּם בָּאָרֶץ",
+      "transliteration": "harpû ûdə‘û kî ’ānōḵî ’ĕlōhîm ’ārûm bagôyim ’ārûm bā’āreṣ",
+      "literalGloss": "osłabnąć/zaniechać · i wiedzieć/poznać · bo/że/gdy · ja · Bóg · wywyższyć · w naród · wywyższyć · w ziemia/kraj",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.46.11",
+      "verseId": "PSA.46.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהוָה צְבָאוֹת עִמָּנוּ מִשְׂגָּב לָנוּ אֱלֹהֵי יַעֲקֹב סֶלָה",
+      "transliteration": "YHWH ṣəvāôt ‘imānû miśgāv lānû ’ĕlōhê ya‘ăqōv selâ",
+      "literalGloss": "JHWH (PAN) · zastęp/wojsko · z/u · warownia/twierdza · do · Bóg · Jakub · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Psalm 46 był inspiracją słynnego hymnu reformacyjnego „Warownym grodem jest nasz Bóg”. W strukturze 3 strof (w. 1–3, 4–7, 8–11) powtarza się potężny refren: „PAN Zastępów jest z nami” (w. 7 i 11)."
+    },
+    {
+      "number": 2,
+      "verse": 10,
+      "text": "Hebrajski rozkaźnik הַרְפּוּ (harpû) oznacza dosłownie „opuśćcie ręce / przestańcie walczyć / zatrzymajcie się w spokoju” — zarówno jako wezwanie do walczących narodów, jak i do niespokojnych serc ludzi ufających Bogu."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa46.nahar_pelagaw",
+      "term": "נָהָר פְּלָגָיו (rzeka, której strumienie rozweselają miasto Boże)",
+      "verseRefs": [
+        "PSA.46.4",
+        "PSA.46.5"
+      ],
+      "summary": "Historyczna Jerozolima nie leży nad wielką rzeką — obraz rzeki nawiązuje do rajskiego strumienia obecności Bożej (Rdz 2,10; Ez 47,1–12; Ap 22,1–2), przeciwstawionego wzburzonym wodom chaosu z w. 2–3."
+    },
+    {
+      "id": "study.psa46.harpu",
+      "term": "הַרְפּוּ וּדְעוּ כִּי־אָנֹכִי אֱלֹהִים (Zatrzymajcie się i poznajcie, że Ja jestem Bogiem)",
+      "verseRefs": [
+        "PSA.46.10",
+        "PSA.46.11"
+      ],
+      "summary": "W samym środku wojen i wstrząsów rozbrzmiewa bezpośredni głos Boga. Prawdziwy pokój nie rodzi się z ludzkiej kontroli, lecz z opuszczenia rąk przed Tym, który jest ponad narodami."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.46.9.agalot",
+      "verseId": "PSA.46.9",
+      "title": "Ps 46,9 (MT 46,10): עֲגָלוֹת („wozy wojenne” vs LXX „tarcze”)",
+      "note": "Hebrajskie WLC עֲגָלוֹת oznacza wozy (tu wozy bojowe / tabor wojenny), natomiast LXX oddaje je jako θυρεούς („tarcze”). Przekład BCC podąża za tekstem hebrajskim WLC: „wozy wojenne pali w ogniu”."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.46.1-11",
+      "verseRange": "1–11",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Co w Twoim życiu przypomina dziś „wzburzone morze” — i jak możesz odpowiedzieć na wezwanie Boga: „Zatrzymaj się i poznaj, że Ja jestem Bogiem”?",
+      "guidance": "Psalm 46 uczy spokoju zakorzenionego w obecności Boga („PAN Zastępów jest z nami”). Gdy wszystko wokół drży, rzeka Bożej obecności w środku miasta pozostaje cicha i niewzruszona.",
+      "prayerFocus": "Boże, Ty jesteś moją ucieczką i mocą. Wyciszam dziś mój pośpiech i lęk, aby z ufnością poznać, że Ty panujesz."
+    }
+  ]
+}

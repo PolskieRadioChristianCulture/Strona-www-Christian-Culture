@@ -1,0 +1,753 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 71",
+  "chapter": 71,
+  "chapterTitle": "Psalm 71",
+  "expectedVerseCount": 24,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "pericopes": [
+    {
+      "title": "Ufność od łona matki i prośba o wierność w starości",
+      "startVerse": 1,
+      "endVerse": 13
+    },
+    {
+      "title": "Nieustanna nadzieja i świadectwo dla przyszłego pokolenia",
+      "startVerse": 14,
+      "endVerse": 24
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.71.1",
+      "number": 1,
+      "text": "W Tobie, PANIE, znalazłem schronienie — niech nigdy nie doznam wstydu!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.71.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa71.ziqnah_sejwah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.71.1-24"
+      ],
+      "pericope": "Ufność od łona matki i prośba o wierność w starości",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.71.2",
+      "number": 2,
+      "text": "W Twojej sprawiedliwości uratuj mnie i ocal; nakłoń ku mnie Swojego ucha i wybaw mnie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.71.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa71.ziqnah_sejwah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.71.1-24"
+      ],
+      "pericope": "Ufność od łona matki i prośba o wierność w starości"
+    },
+    {
+      "id": "PSA.71.3",
+      "number": 3,
+      "text": "Bądź dla mnie skałą mieszkania, do której mogę zawsze przychodzić! Rozkazałeś mnie wybawić, bo Ty jesteś moją opoką i moją twierdzą.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.71.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa71.ziqnah_sejwah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.71.1-24"
+      ],
+      "pericope": "Ufność od łona matki i prośba o wierność w starości"
+    },
+    {
+      "id": "PSA.71.4",
+      "number": 4,
+      "text": "Boże mój, wyrwij mnie z ręki niegodziwego, z garści krzywdziciela i ciemiężcy!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.71.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa71.ziqnah_sejwah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.71.1-24"
+      ],
+      "pericope": "Ufność od łona matki i prośba o wierność w starości"
+    },
+    {
+      "id": "PSA.71.5",
+      "number": 5,
+      "text": "Bo Ty jesteś moją nadzieją, Panie BOŻE — moją ufnością od mojej młodości!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.71.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa71.ziqnah_sejwah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.71.1-24"
+      ],
+      "pericope": "Ufność od łona matki i prośba o wierność w starości"
+    },
+    {
+      "id": "PSA.71.6",
+      "number": 6,
+      "text": "Na Tobie opieram się od łona matki; z wnętrzności mojej matki Ty mnie wyprowadziłeś — w Tobie jest nieustannie moja chwała!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.71.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa71.ziqnah_sejwah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.71.1-24"
+      ],
+      "pericope": "Ufność od łona matki i prośba o wierność w starości"
+    },
+    {
+      "id": "PSA.71.7",
+      "number": 7,
+      "text": "Dla wielu stałem się jak dziwny znak, lecz Ty jesteś moją potężną ucieczką.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.71.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa71.ziqnah_sejwah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.71.1-24"
+      ],
+      "pericope": "Ufność od łona matki i prośba o wierność w starości"
+    },
+    {
+      "id": "PSA.71.8",
+      "number": 8,
+      "text": "Niech moje usta napełnią się Twoją chwałą, przez cały dzień Twoją wspaniałością!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.71.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa71.ziqnah_sejwah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.71.1-24"
+      ],
+      "pericope": "Ufność od łona matki i prośba o wierność w starości"
+    },
+    {
+      "id": "PSA.71.9",
+      "number": 9,
+      "text": "Nie odrzucaj mnie w czasie starości; gdy ustają moje siły, nie opuszczaj mnie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.71.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa71.ziqnah_sejwah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.71.1-24"
+      ],
+      "pericope": "Ufność od łona matki i prośba o wierność w starości"
+    },
+    {
+      "id": "PSA.71.10",
+      "number": 10,
+      "text": "Bo moi wrogowie mówią przeciwko mnie, a czyhający na moje życie naradzają się wspólnie,",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.71.10"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa71.ziqnah_sejwah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.71.1-24"
+      ],
+      "pericope": "Ufność od łona matki i prośba o wierność w starości"
+    },
+    {
+      "id": "PSA.71.11",
+      "number": 11,
+      "text": "mówiąc: „Bóg go opuścił! Ścigajcie go i chwytajcie, bo nie ma nikogo, kto by go uratował!”",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.71.11"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa71.ziqnah_sejwah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.71.1-24"
+      ],
+      "pericope": "Ufność od łona matki i prośba o wierność w starości"
+    },
+    {
+      "id": "PSA.71.12",
+      "number": 12,
+      "text": "Boże, nie oddalaj się ode mnie; Boże mój, pośpiesz mi na pomoc!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.71.12"
+      ],
+      "variants": [
+        "variant.PSA.71.12.kq"
+      ],
+      "studyRefs": [
+        "study.psa71.ziqnah_sejwah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.71.1-24"
+      ],
+      "pericope": "Ufność od łona matki i prośba o wierność w starości",
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.71.13",
+      "number": 13,
+      "text": "Niech doznają wstydu i znikną przeciwnicy mojej duszy; niech okryją się zniewagą i hańbą ci, którzy szukają mojego nieszczęścia!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.71.13"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa71.ziqnah_sejwah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.71.1-24"
+      ],
+      "pericope": "Ufność od łona matki i prośba o wierność w starości"
+    },
+    {
+      "id": "PSA.71.14",
+      "number": 14,
+      "text": "Ja zaś będę nieustannie miał nadzieję i będę pomnażał całą Twoją chwałę!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.71.14"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa71.ziqnah_sejwah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.71.1-24"
+      ],
+      "pericope": "Nieustanna nadzieja i świadectwo dla przyszłego pokolenia",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.71.15",
+      "number": 15,
+      "text": "Moje usta będą opowiadać o Twojej sprawiedliwości, przez cały dzień o Twoim zbawieniu — choć nie znam ich miary!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.71.15"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa71.ziqnah_sejwah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.71.1-24"
+      ],
+      "pericope": "Nieustanna nadzieja i świadectwo dla przyszłego pokolenia"
+    },
+    {
+      "id": "PSA.71.16",
+      "number": 16,
+      "text": "Przyjdę z potężnymi dziełami Pana BOGA; będę głosił wyłącznie Twoją sprawiedliwość!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.71.16"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa71.ziqnah_sejwah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.71.1-24"
+      ],
+      "pericope": "Nieustanna nadzieja i świadectwo dla przyszłego pokolenia"
+    },
+    {
+      "id": "PSA.71.17",
+      "number": 17,
+      "text": "Boże, uczyłeś mnie od mojej młodości, i aż dotąd ogłaszam Twoje cudowne dzieła.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.71.17"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa71.ziqnah_sejwah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.71.1-24"
+      ],
+      "pericope": "Nieustanna nadzieja i świadectwo dla przyszłego pokolenia"
+    },
+    {
+      "id": "PSA.71.18",
+      "number": 18,
+      "text": "Także aż do starości i siwizny, Boże, nie opuszczaj mnie, dopóki nie ogłoszę Twojego ramienia temu pokoleniu i każdemu, które przyjdzie — Twojej potęgi!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.71.18"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa71.ziqnah_sejwah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.71.1-24"
+      ],
+      "pericope": "Nieustanna nadzieja i świadectwo dla przyszłego pokolenia"
+    },
+    {
+      "id": "PSA.71.19",
+      "number": 19,
+      "text": "Twoja sprawiedliwość, Boże, sięga aż do wysokości! Dokonałeś wielkich rzeczy — Boże, któż jest podobny do Ciebie?",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.71.19"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa71.ziqnah_sejwah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.71.1-24"
+      ],
+      "pericope": "Nieustanna nadzieja i świadectwo dla przyszłego pokolenia"
+    },
+    {
+      "id": "PSA.71.20",
+      "number": 20,
+      "text": "Ty, który dałeś mi oglądać liczne i ciężkie utrapienia, znów mnie ożywisz i z głębin ziemi znów mnie wyprowadzisz!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.71.20"
+      ],
+      "variants": [
+        "variant.PSA.71.20.kq"
+      ],
+      "studyRefs": [
+        "study.psa71.ziqnah_sejwah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.71.1-24"
+      ],
+      "pericope": "Nieustanna nadzieja i świadectwo dla przyszłego pokolenia",
+      "footnoteRef": 3
+    },
+    {
+      "id": "PSA.71.21",
+      "number": 21,
+      "text": "Pomnożysz moją godność i znów mnie pocieszysz.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.71.21"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa71.ziqnah_sejwah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.71.1-24"
+      ],
+      "pericope": "Nieustanna nadzieja i świadectwo dla przyszłego pokolenia"
+    },
+    {
+      "id": "PSA.71.22",
+      "number": 22,
+      "text": "Ja również będę Cię wysławiał przy dźwięku lutni za Twoją wierność, mój Boże; będę Ci grał na harfie, Święty Izraela!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.71.22"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa71.ziqnah_sejwah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.71.1-24"
+      ],
+      "pericope": "Nieustanna nadzieja i świadectwo dla przyszłego pokolenia"
+    },
+    {
+      "id": "PSA.71.23",
+      "number": 23,
+      "text": "Rozradują się moje wargi, gdy będę Ci śpiewał psalmy — i moja dusza, którą wykupiłeś!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.71.23"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa71.ziqnah_sejwah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.71.1-24"
+      ],
+      "pericope": "Nieustanna nadzieja i świadectwo dla przyszłego pokolenia"
+    },
+    {
+      "id": "PSA.71.24",
+      "number": 24,
+      "text": "Również mój język przez cały dzień będzie opowiadał o Twojej sprawiedliwości, bo zawstydzili się i doznali hańby ci, którzy szukali mojego nieszczęścia.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.71.24"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa71.ziqnah_sejwah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.71.1-24"
+      ],
+      "pericope": "Nieustanna nadzieja i świadectwo dla przyszłego pokolenia"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.71.1",
+      "verseId": "PSA.71.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בְּךָ יְהוָה חָסִיתִי אַל אֵבוֹשָׁה לְעוֹלָם",
+      "transliteration": "bəḵā YHWH ḥāsîtî ’al ’ēvôšâ lə‘ôlām",
+      "literalGloss": "w · JHWH (PAN) · szukać schronienia · nie (zakaz) · zawstydzić się · do wieczność/na wieki",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.71.2",
+      "verseId": "PSA.71.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בְּצִדְקָתְךָ תַּצִּילֵנִי וּתְפַלְּטֵנִי הַטֵּה אֵלַי אָזְנְךָ וְהוֹשִׁיעֵנִי",
+      "transliteration": "bəṣidqātəḵā taṣîlēnî ûtəfaləṭēnî haṭēh ’ēlay ’āzənəḵā wəhôšî‘ēnî",
+      "literalGloss": "w sprawiedliwość · ratować · i wyrwać/ocalić · wyciągnąć · do/ku · ucho · i wybawić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.71.3",
+      "verseId": "PSA.71.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הֱיֵה לִי לְצוּר מָעוֹן לָבוֹא תָּמִיד צִוִּיתָ לְהוֹשִׁיעֵנִי כִּי סַלְעִי וּמְצוּדָתִי אָתָּה",
+      "transliteration": "hĕyēh lî ləṣûr mā‘ôn lāvô tāmîd ṣiwîtā ləhôšî‘ēnî kî sal‘î ûməṣûdātî ’ātâ",
+      "literalGloss": "być/stać się · do · do skała · przybytek/mieszkanie · do wchodzić/przychodzić · nieustannie · nakazać · do wybawić · bo/że/gdy · skała · i twierdza/warownia · ty",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.71.4",
+      "verseId": "PSA.71.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֱלֹהַי פַּלְּטֵנִי מִיַּד רָשָׁע מִכַּף מְעַוֵּל וְחוֹמֵץ",
+      "transliteration": "’ĕlōhay paləṭēnî miyad rāšā‘ mikaf mə‘awēl wəḥômēṣ",
+      "literalGloss": "Bóg · wyrwać/ocalić · z ręka · bezbożny · z dłoń · nieprawy / krzywdziciel · i bezwzględny / ciemiężca",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.71.5",
+      "verseId": "PSA.71.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי אַתָּה תִקְוָתִי אֲדֹנָי יְהוִה מִבְטַחִי מִנְּעוּרָי",
+      "transliteration": "kî ’atâ tiqwātî ’ădōnāy YHWH mivṭaḥî minə‘ûrāy",
+      "literalGloss": "bo/że/gdy · ty · nadzieja · Pan · JHWH (Bóg) · ufność/oparcie · z młodość",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.71.6",
+      "verseId": "PSA.71.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עָלֶיךָ נִסְמַכְתִּי מִבֶּטֶן מִמְּעֵי אִמִּי אַתָּה גוֹזִי בְּךָ תְהִלָּתִי תָמִיד",
+      "transliteration": "‘ālêḵā nismaḵtî mibeṭen mimə‘ê ’imî ’atâ gôzî bəḵā təhilātî tāmîd",
+      "literalGloss": "na/nad · podeprzeć · z łono/brzuch · z wnętrze/wnętrzności · matka · ty · ten, który wyprowadził / odłączył · w · chwała/pieśń chwały · nieustannie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.71.7",
+      "verseId": "PSA.71.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כְּמוֹפֵת הָיִיתִי לְרַבִּים וְאַתָּה מַחֲסִי עֹז",
+      "transliteration": "kəmôfēt hāyîtî lərabîm wə’atâ maḥăsî ‘ōz",
+      "literalGloss": "jak cud · być/stać się · do wielu/wielki · i ty · schronienie/ucieczka · moc/siła",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.71.8",
+      "verseId": "PSA.71.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִמָּלֵא פִי תְּהִלָּתֶךָ כָּל הַיּוֹם תִּפְאַרְתֶּךָ",
+      "transliteration": "yimālē fî təhilāteḵā kāl hayôm tif’arteḵā",
+      "literalGloss": "napełnić · usta · chwała/pieśń chwały · wszystko/każdy · dzień · chwała / ozdoba",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.71.9",
+      "verseId": "PSA.71.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַל תַּשְׁלִיכֵנִי לְעֵת זִקְנָה כִּכְלוֹת כֹּחִי אַל תַּעַזְבֵנִי",
+      "transliteration": "’al tašlîḵēnî lə‘ēt ziqnâ kiḵlôt kōḥî ’al ta‘azvēnî",
+      "literalGloss": "nie (zakaz) · rzucić · do czas · starość · jak dokończyć · siła/moc · nie (zakaz) · opuścić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.71.10",
+      "verseId": "PSA.71.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי אָמְרוּ אוֹיְבַי לִי וְשֹׁמְרֵי נַפְשִׁי נוֹעֲצוּ יַחְדָּו",
+      "transliteration": "kî ’āmərû ’ôyəvay lî wəšōmərê nafšî nô‘ăṣû yaḥdāw",
+      "literalGloss": "bo/że/gdy · mówić/rzec · wróg · do · i strzec · dusza/życie · radzić/doradzać · razem",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.71.11",
+      "verseId": "PSA.71.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לֵאמֹר אֱלֹהִים עֲזָבוֹ רִדְפוּ וְתִפְשׂוּהוּ כִּי אֵין מַצִּיל",
+      "transliteration": "lēmōr ’ĕlōhîm ‘ăzāvô ridfû wətifśûhû kî ’ên maṣîl",
+      "literalGloss": "do mówić/rzec · Bóg · opuścić · ścigać · i zostać schwytanym · bo/że/gdy · nie ma · ratować",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.71.12",
+      "verseId": "PSA.71.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֱלֹהִים אַל תִּרְחַק מִמֶּנִּי אֱלֹהַי לְעֶזְרָתִי חוּשָׁה",
+      "transliteration": "’ĕlōhîm ’al tirḥaq mimenî ’ĕlōhay lə‘ezrātî ḥûšâ",
+      "literalGloss": "Bóg · nie (zakaz) · oddalić się · z/od · Bóg · do pomoc/ratunek · śpieszyć się",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb; Ketiv חישה / Qere חוּשָׁה)"
+    },
+    {
+      "id": "original.PSA.71.13",
+      "verseId": "PSA.71.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יֵבֹשׁוּ יִכְלוּ שֹׂטְנֵי נַפְשִׁי יַעֲטוּ חֶרְפָּה וּכְלִמָּה מְבַקְשֵׁי רָעָתִי",
+      "transliteration": "yēvōšû yiḵlû śōṭənê nafšî ya‘ăṭû ḥerpâ ûḵəlimâ məvaqšê rā‘ātî",
+      "literalGloss": "zawstydzić się · dokończyć · oskarżać/być przeciwnikiem · dusza/życie · okryć się · zniewaga/hańba · i hańba/zniewaga · szukać · zło/zły",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.71.14",
+      "verseId": "PSA.71.14",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַאֲנִי תָּמִיד אֲיַחֵל וְהוֹסַפְתִּי עַל כָּל תְּהִלָּתֶךָ",
+      "transliteration": "wa’ănî tāmîd ’ăyaḥēl wəhôsaftî ‘al kāl təhilāteḵā",
+      "literalGloss": "i ja · nieustannie · pokładać nadzieję/czekać · i dodać · na/nad · wszystko/każdy · chwała/pieśń chwały",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.71.15",
+      "verseId": "PSA.71.15",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "פִּי יְסַפֵּר צִדְקָתֶךָ כָּל הַיּוֹם תְּשׁוּעָתֶךָ כִּי לֹא יָדַעְתִּי סְפֹרוֹת",
+      "transliteration": "pî yəsapēr ṣidqāteḵā kāl hayôm təšû‘āteḵā kî lō yāda‘tî səfōrôt",
+      "literalGloss": "usta · pisarz · sprawiedliwość · wszystko/każdy · dzień · wybawienie/zbawienie · bo/że/gdy · nie · wiedzieć/poznać · liczba / miara",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.71.16",
+      "verseId": "PSA.71.16",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אָבוֹא בִּגְבֻרוֹת אֲדֹנָי יְהוִה אַזְכִּיר צִדְקָתְךָ לְבַדֶּךָ",
+      "transliteration": "’āvô bigvurôt ’ădōnāy YHWH ’azkîr ṣidqātəḵā ləvadeḵā",
+      "literalGloss": "wchodzić/przychodzić · w potęga/moc · Pan · JHWH (Bóg) · pamiętać · sprawiedliwość · do sam/oprócz",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.71.17",
+      "verseId": "PSA.71.17",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֱלֹהִים לִמַּדְתַּנִי מִנְּעוּרָי וְעַד הֵנָּה אַגִּיד נִפְלְאוֹתֶיךָ",
+      "transliteration": "’ĕlōhîm limadtanî minə‘ûrāy wə‘ad hēnâ ’agîd nifləôtêḵā",
+      "literalGloss": "Bóg · uczyć się · z młodość · i aż do · tutaj · oznajmić · czynić cuda/cudowny",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.71.18",
+      "verseId": "PSA.71.18",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְגַם עַד זִקְנָה וְשֵׂיבָה אֱלֹהִים אַל תַּעַזְבֵנִי עַד אַגִּיד זְרוֹעֲךָ לְדוֹר לְכָל יָבוֹא גְּבוּרָתֶךָ",
+      "transliteration": "wəgam ‘ad ziqnâ wəśêvâ ’ĕlōhîm ’al ta‘azvēnî ‘ad ’agîd zərô‘ăḵā lədôr ləḵāl yāvô gəvûrāteḵā",
+      "literalGloss": "i także · aż do · starość · i siwizna · Bóg · nie (zakaz) · opuścić · aż do · oznajmić · ramię · do pokolenie · do wszystko/każdy · wchodzić/przychodzić · potęga/moc",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.71.19",
+      "verseId": "PSA.71.19",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְצִדְקָתְךָ אֱלֹהִים עַד מָרוֹם אֲשֶׁר עָשִׂיתָ גְדֹלוֹת אֱלֹהִים מִי כָמוֹךָ",
+      "transliteration": "wəṣidqātəḵā ’ĕlōhîm ‘ad mārôm ’ăšer ‘āśîtā gədōlôt ’ĕlōhîm mî ḵāmôḵā",
+      "literalGloss": "i sprawiedliwość · Bóg · aż do · wysokość · który/że · czynić/robić · wielki · Bóg · kto? · jak",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.71.20",
+      "verseId": "PSA.71.20",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֲשֶׁר הִרְאִיתַנִי צָרוֹת רַבּוֹת וְרָעוֹת תָּשׁוּב תְּחַיֵּינִי וּמִתְּהֹמוֹת הָאָרֶץ תָּשׁוּב תַּעֲלֵנִי",
+      "transliteration": "’ăšer hir’îtanî ṣārôt rabôt wərā‘ôt tāšûv təḥayênî ûmitəhōmôt hā’āreṣ tāšûv ta‘ălēnî",
+      "literalGloss": "który/że · widzieć · ucisk · wielu/wielki · i zło/zły · wracać · żyć · i z otchłań/głębia · ziemia/kraj · wracać · wstępować",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb; Ketiv הראיתנו / Qere הִרְאִיתַנִי; Ketiv תחיינו / Qere תְּחַיֵּינִי)"
+    },
+    {
+      "id": "original.PSA.71.21",
+      "verseId": "PSA.71.21",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תֶּרֶב גְּדֻלָּתִי וְתִסֹּב תְּנַחֲמֵנִי",
+      "transliteration": "terev gədulātî wətisōv tənaḥămēnî",
+      "literalGloss": "pomnożyć · wielkość / dostojeństwo · i obrócić się · pocieszać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.71.22",
+      "verseId": "PSA.71.22",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "גַּם אֲנִי אוֹדְךָ בִכְלִי נֶבֶל אֲמִתְּךָ אֱלֹהָי אֲזַמְּרָה לְךָ בְכִנּוֹר קְדוֹשׁ יִשְׂרָאֵל",
+      "transliteration": "gam ’ănî ’ôdəḵā viḵlî nevel ’ămitəḵā ’ĕlōhāy ’ăzamərâ ləḵā vəḵinôr qədôš yiśrā’ēl",
+      "literalGloss": "także · ja · dziękować/wysławiać · w naczynie/sprzęt · lutnia/harfa · prawda/wierność · Bóg · śpiewać psalmy/grać · do · w harfa/cytra · święty · Izrael",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.71.23",
+      "verseId": "PSA.71.23",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תְּרַנֵּנָּה שְׂפָתַי כִּי אֲזַמְּרָה לָּךְ וְנַפְשִׁי אֲשֶׁר פָּדִיתָ",
+      "transliteration": "təranēnâ śəfātay kî ’ăzamərâ lāḵ wənafšî ’ăšer pādîtā",
+      "literalGloss": "śpiewać radośnie · warga/mowa · bo/że/gdy · śpiewać psalmy/grać · do · i dusza/życie · który/że · wykupić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.71.24",
+      "verseId": "PSA.71.24",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "גַּם לְשׁוֹנִי כָּל הַיּוֹם תֶּהְגֶּה צִדְקָתֶךָ כִּי בֹשׁוּ כִי חָפְרוּ מְבַקְשֵׁי רָעָתִי",
+      "transliteration": "gam ləšônî kāl hayôm tehgeh ṣidqāteḵā kî vōšû ḵî ḥāfərû məvaqšê rā‘ātî",
+      "literalGloss": "także · język · wszystko/każdy · dzień · rozmyślać/wypowiadać · sprawiedliwość · bo/że/gdy · zawstydzić się · bo/że/gdy · zostać pohańbionym · szukać · zło/zły",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Psalm 71 nie ma osobnego nagłówka i naturalnie łączy się z Ps 70. Wersety 1–3 nawiązują do początku Ps 31,1–3. Jest to szczególna modlitwa człowieka u schyłku życia, który obejmuje wdzięczną pamięcią całe swoje życie — od narodzin aż po siwiznę."
+    },
+    {
+      "number": 2,
+      "verse": 12,
+      "text": "Hebrajskie Ketiv/Qere: Ketiv חישה vs Qere חוּשָׁה („pośpiesz się”), przyjęte zgodnie z WLC."
+    },
+    {
+      "number": 3,
+      "verse": 20,
+      "text": "Dwa hebrajskie przypadki Ketiv/Qere w w. 20: Ketiv הראיתנו („dałeś nam oglądać”) i תחיינו („ożywisz nas”) vs Qere הִרְאִיתַנִי („dałeś mi oglądać”) i תְּחַיֵּינִי („ożywisz mnie”), przyjęte za WLC (zob. Warstwa III)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa71.ziqnah_sejwah",
+      "term": "וְגַם עַד־זִקְנָה וְשֵׂיבָה (Także aż do starości i siwizny)",
+      "verseRefs": [
+        "PSA.71.6",
+        "PSA.71.9",
+        "PSA.71.18"
+      ],
+      "summary": "Psalm 71 nadaje starości głęboką godność i misję: człowiek, którego siły fizyczne słabną (w. 9), nie jest bezużyteczny — niesie w sobie największy skarb dla kolejnego pokolenia: świadectwo całego życia o wierności i potędze Boga (w. 17–18)."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.71.12.kq",
+      "verseId": "PSA.71.12",
+      "title": "Ps 71,12: Ketiv חישה vs Qere חוּשָׁה",
+      "note": "Wariant ortograficzny Ketiv חישה vs masoreckie Qere חוּשָׁה („pośpiesz się”), bez zmiany sensu."
+    },
+    {
+      "id": "variant.PSA.71.20.kq",
+      "verseId": "PSA.71.20",
+      "title": "Ps 71,20: Ketiv הראיתנו / תחיינו (liczba mnoga „nam/nas”) vs Qere הִרְאִיתַנִי / תְּחַיֵּינִי (liczba pojedyncza „mi/mnie”)",
+      "note": "Ketiv rozszerza doświadczenie próby i ożywienia na całą wspólnotę („dałeś nam oglądać… znów nas ożywisz”), natomiast masoreckie Qere w WLC utrzymuje pierwszą osobę liczby pojedynczej spójną z całym psalmem i końcówką wersetu („znów mnie wyprowadzisz”). Przekład BCC oddaje Qere z WLC."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.71.1-24",
+      "verseRange": "1–24",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Jakie doświadczenie Bożej wierności z dotychczasowych lat Twojego życia chcesz przekazać młodszemu pokoleniu, aby poznało moc Boga?",
+      "guidance": "Psalm 71 uczy nadziei, która nie słabnie z wiekiem ani wobec słabości ciała. Ten sam Bóg, który prowadził człowieka od łona matki, nie opuszcza go w siwiźnie i potrafi na nowo ożywić serce.",
+      "prayerFocus": "Panie BOŻE, Ty jesteś moją nadzieją od młodości aż po siwiznę. Nie opuszczaj mnie, gdy słabną moje siły, i używaj mojego życia, abym ogłaszał Twoją wierność kolejnemu pokoleniu."
+    }
+  ]
+}

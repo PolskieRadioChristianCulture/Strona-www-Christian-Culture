@@ -1,0 +1,433 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 62",
+  "chapter": 62,
+  "chapterTitle": "Psalm 62",
+  "expectedVerseCount": 12,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Według Jedutuna. Psalm Dawida.",
+    "hebrewFocus": "לַמְנַצֵּחַ עַל יְדוּתוּן מִזְמוֹר לְדָוִד",
+    "transliteration": "lamnaṣēaḥ ‘al yədûtûn mizmôr lədāwid",
+    "literalGloss": "do prowadzący chór · na/nad · Jedutun · psalm/pieśń · do Dawid",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Jedynie w Bogu ucisza się moja dusza",
+      "startVerse": 1,
+      "endVerse": 8
+    },
+    {
+      "title": "Złuda bogactwa a moc i łaska jedynego Boga",
+      "startVerse": 9,
+      "endVerse": 12
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.62.1",
+      "number": 1,
+      "text": "Jedynie w Bogu ucisza się moja dusza — od Niego pochodzi moje zbawienie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.62.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa62.ach_dumijah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.62.1-12"
+      ],
+      "pericope": "Jedynie w Bogu ucisza się moja dusza",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.62.2",
+      "number": 2,
+      "text": "Jedynie On jest moją skałą i moim zbawieniem, moją twierdzą — nie zachwieję się bardzo!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.62.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa62.ach_dumijah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.62.1-12"
+      ],
+      "pericope": "Jedynie w Bogu ucisza się moja dusza"
+    },
+    {
+      "id": "PSA.62.3",
+      "number": 3,
+      "text": "Jak długo będziecie nacierać na jednego człowieka i wszyscy go powalać jak pochyloną ścianę, jak chwiejący się mur?",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.62.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa62.ach_dumijah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.62.1-12"
+      ],
+      "pericope": "Jedynie w Bogu ucisza się moja dusza"
+    },
+    {
+      "id": "PSA.62.4",
+      "number": 4,
+      "text": "Jedynie o tym radzą, by strącić go z jego godności; upodobali sobie kłamstwo — ustami błogosławią, a w swoim wnętrzu przeklinają. Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.62.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa62.ach_dumijah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.62.1-12"
+      ],
+      "pericope": "Jedynie w Bogu ucisza się moja dusza"
+    },
+    {
+      "id": "PSA.62.5",
+      "number": 5,
+      "text": "Jedynie w Bogu ucisz się, moja duszo, bo od Niego pochodzi moja nadzieja!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.62.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa62.ach_dumijah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.62.1-12"
+      ],
+      "pericope": "Jedynie w Bogu ucisza się moja dusza",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.62.6",
+      "number": 6,
+      "text": "Jedynie On jest moją skałą i moim zbawieniem, moją twierdzą — nie zachwieję się!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.62.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa62.ach_dumijah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.62.1-12"
+      ],
+      "pericope": "Jedynie w Bogu ucisza się moja dusza"
+    },
+    {
+      "id": "PSA.62.7",
+      "number": 7,
+      "text": "W Bogu jest moje zbawienie i moja chwała; skała mojej mocy, moje schronienie jest w Bogu!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.62.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa62.ach_dumijah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.62.1-12"
+      ],
+      "pericope": "Jedynie w Bogu ucisza się moja dusza"
+    },
+    {
+      "id": "PSA.62.8",
+      "number": 8,
+      "text": "Ufajcie Mu w każdym czasie, ludu! Wylewajcie przed Nim swoje serca — Bóg jest naszym schronieniem! Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.62.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa62.ach_dumijah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.62.1-12"
+      ],
+      "pericope": "Jedynie w Bogu ucisza się moja dusza"
+    },
+    {
+      "id": "PSA.62.9",
+      "number": 9,
+      "text": "Jedynie tchnieniem są prości ludzie, a ułudą ludzie znaczni; gdy wstąpią na szalę wagi, wszyscy razem lżejsi są niż tchnienie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.62.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa62.ach_dumijah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.62.1-12"
+      ],
+      "pericope": "Złuda bogactwa a moc i łaska jedynego Boga",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.62.10",
+      "number": 10,
+      "text": "Nie pokładajcie ufności w ucisku ani nie łudźcie się grabieżą; a gdy bogactwo rośnie, nie przywiązujcie do niego serca!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.62.10"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa62.ach_dumijah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.62.1-12"
+      ],
+      "pericope": "Złuda bogactwa a moc i łaska jedynego Boga"
+    },
+    {
+      "id": "PSA.62.11",
+      "number": 11,
+      "text": "Raz przemówił Bóg, dwa razy to usłyszałem: że moc należy do Boga,",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.62.11"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa62.oz_wechesed"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.62.1-12"
+      ],
+      "pericope": "Złuda bogactwa a moc i łaska jedynego Boga",
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.62.12",
+      "number": 12,
+      "text": "a do Ciebie, Panie, należy łaska — bo Ty oddajesz każdemu człowiekowi według jego czynów!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.62.12"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa62.oz_wechesed"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.62.1-12"
+      ],
+      "pericope": "Złuda bogactwa a moc i łaska jedynego Boga"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.62.0",
+      "verseId": "PSA.62.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ עַל יְדוּתוּן מִזְמוֹר לְדָוִד",
+      "transliteration": "lamnaṣēaḥ ‘al yədûtûn mizmôr lədāwid",
+      "literalGloss": "do prowadzący chór · na/nad · Jedutun · psalm/pieśń · do Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.62.1",
+      "verseId": "PSA.62.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַךְ אֶל אֱלֹהִים דּוּמִיָּה נַפְשִׁי מִמֶּנּוּ יְשׁוּעָתִי",
+      "transliteration": "’aḵ ’el ’ĕlōhîm dûmiyâ nafšî mimenû yəšû‘ātî",
+      "literalGloss": "zaiste/tylko · do/ku · Bóg · cisza/ukojenie · dusza/życie · z/od · zbawienie/wybawienie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.62.2",
+      "verseId": "PSA.62.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַךְ הוּא צוּרִי וִישׁוּעָתִי מִשְׂגַּבִּי לֹא אֶמּוֹט רַבָּה",
+      "transliteration": "’aḵ hû ṣûrî wîšû‘ātî miśgabî lō ’emôṭ rabâ",
+      "literalGloss": "zaiste/tylko · on/ona/to · skała · i zbawienie/wybawienie · warownia/twierdza · nie · zachwiać się · wielu/wielki",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.62.3",
+      "verseId": "PSA.62.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עַד אָנָה תְּהוֹתְתוּ עַל אִישׁ תְּרָצְּחוּ כֻלְּכֶם כְּקִיר נָטוּי גָּדֵר הַדְּחוּיָה",
+      "transliteration": "‘ad ’ānâ təhôtətû ‘al ’îš tərāṣəḥû ḵuləḵem kəqîr nāṭûy gādēr hadəḥûyâ",
+      "literalGloss": "aż do · dokąd/jak długo · napadać / nacierać · na/nad · mąż/człowiek · mordować / obalać · wszystko/każdy · jak ściana / mur · wyciągnąć · mur / ogrodzenie · popychać/powalać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.62.4",
+      "verseId": "PSA.62.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַךְ מִשְּׂאֵתוֹ יָעֲצוּ לְהַדִּיחַ יִרְצוּ כָזָב בְּפִיו יְבָרֵכוּ וּבְקִרְבָּם יְקַלְלוּ סֶלָה",
+      "transliteration": "’aḵ miśə’ētô yā‘ăṣû ləhadîaḥ yirṣû ḵāzāv bəfîw yəvārēḵû ûvəqirbām yəqallû selâ",
+      "literalGloss": "zaiste/tylko · z wyniesienie / godność · radzić/doradzać · do odrzucić/wypędzić · upodobać sobie/zechcieć · kłamstwo/fałsz · w usta · błogosławić · i w wnętrze · przeklinać · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.62.5",
+      "verseId": "PSA.62.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַךְ לֵאלֹהִים דּוֹמִּי נַפְשִׁי כִּי מִמֶּנּוּ תִּקְוָתִי",
+      "transliteration": "’aḵ lēlōhîm dômî nafšî kî mimenû tiqwātî",
+      "literalGloss": "zaiste/tylko · do Bóg · zamilknąć/uciszyć się · dusza/życie · bo/że/gdy · z/od · nadzieja",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.62.6",
+      "verseId": "PSA.62.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַךְ הוּא צוּרִי וִישׁוּעָתִי מִשְׂגַּבִּי לֹא אֶמּוֹט",
+      "transliteration": "’aḵ hû ṣûrî wîšû‘ātî miśgabî lō ’emôṭ",
+      "literalGloss": "zaiste/tylko · on/ona/to · skała · i zbawienie/wybawienie · warownia/twierdza · nie · zachwiać się",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.62.7",
+      "verseId": "PSA.62.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עַל אֱלֹהִים יִשְׁעִי וּכְבוֹדִי צוּר עֻזִּי מַחְסִי בֵּאלֹהִים",
+      "transliteration": "‘al ’ĕlōhîm yiš‘î ûḵəvôdî ṣûr ‘uzî maḥsî bēlōhîm",
+      "literalGloss": "na/nad · Bóg · zbawienie/ratunek · i chwała · skała · moc/siła · schronienie/ucieczka · w Bóg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.62.8",
+      "verseId": "PSA.62.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בִּטְחוּ בוֹ בְכָל עֵת עָם שִׁפְכוּ לְפָנָיו לְבַבְכֶם אֱלֹהִים מַחֲסֶה לָּנוּ סֶלָה",
+      "transliteration": "biṭḥû vô vəḵāl ‘ēt ‘ām šifḵû ləfānāyw ləvavḵem ’ĕlōhîm maḥăseh lānû selâ",
+      "literalGloss": "ufać · w · w wszystko/każdy · czas · lud · wylać się/rozlać · do oblicze/przed · serce · Bóg · schronienie/ucieczka · do · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.62.9",
+      "verseId": "PSA.62.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַךְ הֶבֶל בְּנֵי אָדָם כָּזָב בְּנֵי אִישׁ בְּמֹאזְנַיִם לַעֲלוֹת הֵמָּה מֵהֶבֶל יָחַד",
+      "transliteration": "’aḵ hevel bənê ’ādām kāzāv bənê ’îš bəmōzənayim la‘ălôt hēmâ mēhevel yāḥad",
+      "literalGloss": "zaiste/tylko · marność/tchnienie · syn · człowiek (Adam) · kłamstwo/fałsz · syn · mąż/człowiek · w waga · do wstępować · oni · z marność/tchnienie · razem",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.62.10",
+      "verseId": "PSA.62.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַל תִּבְטְחוּ בְעֹשֶׁק וּבְגָזֵל אַל תֶּהְבָּלוּ חַיִל כִּי יָנוּב אַל תָּשִׁיתוּ לֵב",
+      "transliteration": "’al tivṭəḥû və‘ōšeq ûvəgāzēl ’al tehbālû ḥayil kî yānûv ’al tāšîtû lēv",
+      "literalGloss": "nie (zakaz) · ufać · w zdzierstwo / ucisk · i w grabież / rabunek · nie (zakaz) · pokładać próżną nadzieję · moc/wojsko · bo/że/gdy · pomnażać się / owocować · nie (zakaz) · położyć/ustanowić · serce",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.62.11",
+      "verseId": "PSA.62.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַחַת דִּבֶּר אֱלֹהִים שְׁתַּיִם זוּ שָׁמָעְתִּי כִּי עֹז לֵאלֹהִים",
+      "transliteration": "’aḥat diber ’ĕlōhîm šətayim zû šāmā‘ətî kî ‘ōz lēlōhîm",
+      "literalGloss": "jeden · mówić · Bóg · dwa · który/ten · słuchać/słyszeć · bo/że/gdy · moc/siła · do Bóg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.62.12",
+      "verseId": "PSA.62.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וּלְךָ אֲדֹנָי חָסֶד כִּי אַתָּה תְשַׁלֵּם לְאִישׁ כְּמַעֲשֵׂהוּ",
+      "transliteration": "ûləḵā ’ădōnāy ḥāsed kî ’atâ təšalēm lə’îš kəma‘ăśēhû",
+      "literalGloss": "i do · Pan · łaska/miłosierdzie · bo/że/gdy · ty · oddać/zapłacić · do mąż/człowiek · jak dzieło",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Kluczowym słowem Psalmu 62 jest partykuła אַךְ (’aḵ — „jedynie / zaiste”), powtórzona aż sześciokrotnie (w. 1, 2, 4, 5, 6, 9): jedynie Bóg jest skałą, a wszystko inne jest tylko tchnieniem (הֶבֶל)."
+    },
+    {
+      "number": 2,
+      "verse": 11,
+      "text": "Zestawienie „raz… dwa razy” to klasyczny hebrajski paralelizm mądrościowy podkreślający niezachwianą pewność. Zakończenie w. 12 („oddasz każdemu według jego czynów”) powraca w Prz 24,12, Mt 16,27, Rz 2,6 i Ap 22,12."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa62.ach_dumijah",
+      "term": "אַךְ אֶל־אֱלֹהִים דּוּמִיָּה נַפְשִׁי (Jedynie w Bogu ucisza się moja dusza)",
+      "verseRefs": [
+        "PSA.62.1",
+        "PSA.62.5",
+        "PSA.62.8"
+      ],
+      "summary": "Zauważ subtelną przemianę między pierwszą a drugą strofą: w w. 2 psalmista wyznaje „nie zachwieję się bardzo” (לֹא־אֶמּוֹט רַבָּה), a po głębszym uciszeniu duszy w w. 6 mówi już bez zastrzeżeń: „nie zachwieję się!” (לֹא אֶמּוֹט). Cisza zaufania nie jest biernością, lecz „wylaniem serca przed Bogiem” (w. 8)."
+    },
+    {
+      "id": "study.psa62.oz_wechesed",
+      "term": "עֹז לֵאלֹהִים · וּלְךָ אֲדֹנָי חָסֶד (moc należy do Boga, a do Ciebie, Panie, łaska)",
+      "verseRefs": [
+        "PSA.62.11",
+        "PSA.62.12"
+      ],
+      "summary": "Dwie prawdy, które razem dają człowiekowi całkowity pokój: Bóg ma zarówno pełną moc (עֹז), by obronić, jak i wierną łaskę (חָסֶד), by nie nadużyć mocy przeciw słabemu."
+    }
+  ],
+  "variants": [],
+  "reflections": [
+    {
+      "id": "refl.PSA.62.1-12",
+      "verseRange": "1–12",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czego najbardziej potrzebuje dziś Twoja dusza, aby naprawdę się uciszyć — i jak możesz przed Bogiem szczerze „wylać swoje serce” zamiast chować napięcie w sobie?",
+      "guidance": "Psalm 62 uczy wewnętrznej wolności wobec ludzi i wobec pieniędzy: kiedy serce jest przywiązane do Boga jako jedynej Skały, ani powodzenie nie uderza do głowy, ani ludzki nacisk nie obala.",
+      "prayerFocus": "Boże, jedynie w Tobie ucisza się moja dusza. Wylewam przed Tobą swoje serce i dziękuję, że w Tobie łączą się doskonała moc i wierna łaska."
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 64",
+  "chapter": 64,
+  "chapterTitle": "Psalm 64",
+  "expectedVerseCount": 10,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Psalm Dawida.",
+    "hebrewFocus": "לַמְנַצֵּחַ מִזְמוֹר לְדָוִד",
+    "transliteration": "lamnaṣēaḥ mizmôr lədāwid",
+    "literalGloss": "do prowadzący chór · psalm/pieśń · do Dawid",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Ochrona przed ukrytym spiskiem i gorzkimi słowami",
+      "startVerse": 1,
+      "endVerse": 6
+    },
+    {
+      "title": "Nagły wyrok Boga i radość ludzi prawego serca",
+      "startVerse": 7,
+      "endVerse": 10
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.64.1",
+      "number": 1,
+      "text": "Wysłuchaj, Boże, mojego głosu w mojej skardze; od trwogi przed wrogiem zachowaj moje życie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.64.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa64.chac_pitom"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.64.1-10"
+      ],
+      "pericope": "Ochrona przed ukrytym spiskiem i gorzkimi słowami",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.64.2",
+      "number": 2,
+      "text": "Ukryj mnie przed tajną zmową złoczyńców, przed wrzawą czyniących nieprawość,",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.64.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa64.chac_pitom"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.64.1-10"
+      ],
+      "pericope": "Ochrona przed ukrytym spiskiem i gorzkimi słowami"
+    },
+    {
+      "id": "PSA.64.3",
+      "number": 3,
+      "text": "którzy naostrzyli swój język jak miecz i napięli jako swoją strzałę gorzkie słowo,",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.64.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa64.chac_pitom"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.64.1-10"
+      ],
+      "pericope": "Ochrona przed ukrytym spiskiem i gorzkimi słowami"
+    },
+    {
+      "id": "PSA.64.4",
+      "number": 4,
+      "text": "aby z ukrycia strzelać do człowieka prawego — nagle strzelają do niego i nie znają lęku!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.64.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa64.chac_pitom"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.64.1-10"
+      ],
+      "pericope": "Ochrona przed ukrytym spiskiem i gorzkimi słowami"
+    },
+    {
+      "id": "PSA.64.5",
+      "number": 5,
+      "text": "Utwierdzają się nawzajem w złym zamiarze, naradzają się, jak ukryć sidła, i mówią: „Któż je zobaczy?”",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.64.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa64.chac_pitom"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.64.1-10"
+      ],
+      "pericope": "Ochrona przed ukrytym spiskiem i gorzkimi słowami"
+    },
+    {
+      "id": "PSA.64.6",
+      "number": 6,
+      "text": "Obmyślają nieprawość, mówiąc: „Ułożyliśmy misterny podstęp!” — bo wnętrze i serce człowieka są niezgłębione.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.64.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa64.chac_pitom"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.64.1-10"
+      ],
+      "pericope": "Ochrona przed ukrytym spiskiem i gorzkimi słowami"
+    },
+    {
+      "id": "PSA.64.7",
+      "number": 7,
+      "text": "Lecz Bóg wystrzelił w nich strzałę — nagle spadły na nich ciosy!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.64.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa64.chac_pitom"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.64.1-10"
+      ],
+      "pericope": "Nagły wyrok Boga i radość ludzi prawego serca",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.64.8",
+      "number": 8,
+      "text": "Ich własny język obrócił się przeciw nim i doprowadził ich do upadku; każdy, kto na nich patrzy, kiwa z przerażeniem głową.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.64.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa64.chac_pitom"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.64.1-10"
+      ],
+      "pericope": "Nagły wyrok Boga i radość ludzi prawego serca"
+    },
+    {
+      "id": "PSA.64.9",
+      "number": 9,
+      "text": "I przejęli się bojaźnią wszyscy ludzie, ogłosili dzieło Boże i rozważyli to, czego On dokonał.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.64.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa64.chac_pitom"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.64.1-10"
+      ],
+      "pericope": "Nagły wyrok Boga i radość ludzi prawego serca"
+    },
+    {
+      "id": "PSA.64.10",
+      "number": 10,
+      "text": "Sprawiedliwy rozraduje się w PANU i znajdzie w Nim schronienie, a wszyscy ludzie prawego serca będą się chlubić!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.64.10"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa64.chac_pitom"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.64.1-10"
+      ],
+      "pericope": "Nagły wyrok Boga i radość ludzi prawego serca"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.64.0",
+      "verseId": "PSA.64.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ מִזְמוֹר לְדָוִד",
+      "transliteration": "lamnaṣēaḥ mizmôr lədāwid",
+      "literalGloss": "do prowadzący chór · psalm/pieśń · do Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.64.1",
+      "verseId": "PSA.64.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שְׁמַע אֱלֹהִים קוֹלִי בְשִׂיחִי מִפַּחַד אוֹיֵב תִּצֹּר חַיָּי",
+      "transliteration": "šəma‘ ’ĕlōhîm qôlî vəśîḥî mipaḥad ’ôyēv tiṣōr ḥayāy",
+      "literalGloss": "słuchać/słyszeć · Bóg · głos · w skarga / rozmyślanie · z lęk/groza · wróg · strzec/zachować · żywy/życie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.64.2",
+      "verseId": "PSA.64.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תַּסְתִּירֵנִי מִסּוֹד מְרֵעִים מֵרִגְשַׁת פֹּעֲלֵי אָוֶן",
+      "transliteration": "tastîrēnî misôd mərē‘îm mērigšat pō‘ălê ’āwen",
+      "literalGloss": "ukryć · z zażyła rada/tajemnica · być złym · z zgiełk / gromada · czynić/działać · nieprawość",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.64.3",
+      "verseId": "PSA.64.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֲשֶׁר שָׁנְנוּ כַחֶרֶב לְשׁוֹנָם דָּרְכוּ חִצָּם דָּבָר מָר",
+      "transliteration": "’ăšer šānənû ḵaḥerev ləšônām dārəḵû ḥiṣām dāvār mār",
+      "literalGloss": "który/że · naostrzony · jak miecz · język · deptać · strzała · słowo/sprawa · gorzki",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.64.4",
+      "verseId": "PSA.64.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לִירוֹת בַּמִּסְתָּרִים תָּם פִּתְאֹם יֹרֻהוּ וְלֹא יִירָאוּ",
+      "transliteration": "lîrôt bamistārîm tām pit’ōm yōruhû wəlō yîrāû",
+      "literalGloss": "do strzelać/pouczać · w ukrycie/kryjówka · nienaganny/prawy · nagle · strzelać/pouczać · i nie · bać się",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.64.5",
+      "verseId": "PSA.64.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְחַזְּקוּ לָמוֹ דָּבָר רָע יְסַפְּרוּ לִטְמוֹן מוֹקְשִׁים אָמְרוּ מִי יִרְאֶה לָּמוֹ",
+      "transliteration": "yəḥazəqû lāmô dāvār rā‘ yəsapərû liṭmôn môqəšîm ’āmərû mî yir’eh lāmô",
+      "literalGloss": "umacniać · do · słowo/sprawa · zło/zły · pisarz · do ukryć/zastawić · sidła/pułapka · mówić/rzec · kto? · widzieć · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.64.6",
+      "verseId": "PSA.64.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יַחְפְּשׂוּ עוֹלֹת תַּמְנוּ חֵפֶשׂ מְחֻפָּשׂ וְקֶרֶב אִישׁ וְלֵב עָמֹק",
+      "transliteration": "yaḥpəśû ‘ôlōt tamnû ḥēfeś məḥupāś wəqerev ’îš wəlēv ‘āmōq",
+      "literalGloss": "obmyślać / poszukiwać · nieprawość/krzywda · dokończyć · knucie / podstęp · obmyślać / poszukiwać · i wnętrze · mąż/człowiek · i serce · głęboki",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.64.7",
+      "verseId": "PSA.64.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַיֹּרֵם אֱלֹהִים חֵץ פִּתְאוֹם הָיוּ מַכּוֹתָם",
+      "transliteration": "wayōrēm ’ĕlōhîm ḥēṣ pitôm hāyû makôtām",
+      "literalGloss": "i strzelać/pouczać · Bóg · strzała · nagle · być/stać się · cios / rana",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.64.8",
+      "verseId": "PSA.64.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַיַּכְשִׁילוּהוּ עָלֵימוֹ לְשׁוֹנָם יִתְנֹדֲדוּ כָּל רֹאֵה בָם",
+      "transliteration": "wayaḵšîlûhû ‘ālêmô ləšônām yitnōdădû kāl rō’ēh vām",
+      "literalGloss": "i potknąć się/upaść · na/nad · język · uciekać/pierchać · wszystko/każdy · widzieć · w",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.64.9",
+      "verseId": "PSA.64.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַיִּירְאוּ כָּל אָדָם וַיַּגִּידוּ פֹּעַל אֱלֹהִים וּמַעֲשֵׂהוּ הִשְׂכִּילוּ",
+      "transliteration": "wayîrəû kāl ’ādām wayagîdû pō‘al ’ĕlōhîm ûma‘ăśēhû hiśkîlû",
+      "literalGloss": "i bać się · wszystko/każdy · człowiek (Adam) · i oznajmić · czyn/dzieło · Bóg · i dzieło · być rozumnym/zważać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.64.10",
+      "verseId": "PSA.64.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִשְׂמַח צַדִּיק בַּיהוָה וְחָסָה בוֹ וְיִתְהַלְלוּ כָּל יִשְׁרֵי לֵב",
+      "transliteration": "yiśmaḥ ṣadîq ba-YHWH wəḥāsâ vô wəyithallû kāl yišrê lēv",
+      "literalGloss": "radować się/cieszyć · sprawiedliwy · w JHWH (PAN) · i szukać schronienia · w · i chwalić · wszystko/każdy · prawy · serce",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Psalm 64 podejmuje temat niszczącej siły obmowy, oszczerstwa i tajnych intryg („gorzkie słowo” jak strzała z ukrycia, w. 3–4), na które odpowiada sprawiedliwe, jawne działanie Boga (w. 7–9)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa64.chac_pitom",
+      "term": "פִּתְאֹם יֹרֻהוּ vs וַיֹּרֵם אֱלֹהִים חֵץ פִּתְאוֹם (nagła strzała ludzka a nagły sąd Boży)",
+      "verseRefs": [
+        "PSA.64.4",
+        "PSA.64.7",
+        "PSA.64.8"
+      ],
+      "summary": "Psalm opiera się na precyzyjnym odwróceniu poetyckim: ci, którzy „nagle strzelają” (פִּתְאֹם יֹרֻהוּ, w. 4) słowami oszczerstwa i myślą, że nikt nie widzi (w. 5), sami zostają nagle dosięgnięci przez Boży wyrok (w. 7), a ich własny język staje się przyczyną ich upadku (w. 8)."
+    }
+  ],
+  "variants": [],
+  "reflections": [
+    {
+      "id": "refl.PSA.64.1-10",
+      "verseRange": "1–10",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy sam strzeżesz swojego języka przed „gorzkim słowem” wypowiadanym za plecami innych — i czy w obliczu cudzych oszczerstw powierzasz obronę Bogu?",
+      "guidance": "Psalm 64 uczy trzeźwości wobec ludzkich intryg: choć ludzkie serce potrafi być zawiłe, nic nie pozostaje zakryte przed Bogiem. Ostateczne słowo należy do prawdy i radości prawego serca.",
+      "prayerFocus": "Boże, chroń mnie przed krzywdzącym słowem innych i oczyść mój własny język z wszelkiej goryczy. W Tobie szukam schronienia i radości."
+    }
+  ]
+}

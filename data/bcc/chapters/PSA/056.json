@@ -1,0 +1,471 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 56",
+  "chapter": 56,
+  "chapterTitle": "Psalm 56",
+  "expectedVerseCount": 13,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Na melodię „Gołębica z dalekich dębów” (Jonat Elem Rechokim). Pieśń (miktam) Dawida, gdy Filistyni pojmali go w Gat.",
+    "hebrewFocus": "לַמְנַצֵּחַ עַל יוֹנַת אֵלֶם רְחֹקִים לְדָוִד מִכְתָּם בֶּאֱחֹז אֹתוֹ פְלִשְׁתִּים בְּגַת",
+    "transliteration": "lamnaṣēaḥ ‘al yônat ’ēlem rəḥōqîm lədāwid miḵtām be’ĕḥōz ’ōtô fəlištîm bəgat",
+    "literalGloss": "do prowadzący chór · na/nad · gołębica · milczenie · daleki/z daleka · do Dawid · miktam (pieśń) · w uchwycić · (dopełnienie) · Filistyni · w Gat",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "W dniu lęku ufam Bogu — cóż może mi uczynić człowiek?",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Moje łzy w Twoim bukłaku i chodzenie w świetle żyjących",
+      "startVerse": 5,
+      "endVerse": 13
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.56.1",
+      "number": 1,
+      "text": "Zmiłuj się nade mną, Boże, bo człowiek na mnie nastaje; przez cały dzień walczy i uciska mnie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.56.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa56.jowm_ira"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.56.1-13"
+      ],
+      "pericope": "W dniu lęku ufam Bogu — cóż może mi uczynić człowiek?",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.56.2",
+      "number": 2,
+      "text": "Przez cały dzień depczą mnie moi wrogowie, bo wielu walczy przeciwko mnie z wyniosłością.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.56.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa56.jowm_ira"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.56.1-13"
+      ],
+      "pericope": "W dniu lęku ufam Bogu — cóż może mi uczynić człowiek?"
+    },
+    {
+      "id": "PSA.56.3",
+      "number": 3,
+      "text": "W dniu, gdy ogarnia mnie lęk, ja Tobie ufam!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.56.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa56.jowm_ira"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.56.1-13"
+      ],
+      "pericope": "W dniu lęku ufam Bogu — cóż może mi uczynić człowiek?"
+    },
+    {
+      "id": "PSA.56.4",
+      "number": 4,
+      "text": "W Bogu wysławiam Jego słowo — w Bogu złożyłem ufność, nie będę się bał! Cóż może mi uczynić śmiertelny człowiek?",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.56.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa56.jowm_ira"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.56.1-13"
+      ],
+      "pericope": "W dniu lęku ufam Bogu — cóż może mi uczynić człowiek?",
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.56.5",
+      "number": 5,
+      "text": "Przez cały dzień przekręcają moje słowa; wszystkie ich zamysły skierowane są przeciw mnie ku złemu.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.56.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa56.jowm_ira"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.56.1-13"
+      ],
+      "pericope": "Moje łzy w Twoim bukłaku i chodzenie w świetle żyjących",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.56.6",
+      "number": 6,
+      "text": "Zbierają się, czyhają w ukryciu, śledzą moje kroki, bo czyhają na moje życie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.56.6"
+      ],
+      "variants": [
+        "variant.PSA.56.6.kq"
+      ],
+      "studyRefs": [
+        "study.psa56.jowm_ira"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.56.1-13"
+      ],
+      "pericope": "Moje łzy w Twoim bukłaku i chodzenie w świetle żyjących",
+      "footnoteRef": 3
+    },
+    {
+      "id": "PSA.56.7",
+      "number": 7,
+      "text": "Czyż za taką nieprawość mieliby ujść bezkarnie? W gniewie powal te ludy, Boże!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.56.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa56.jowm_ira"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.56.1-13"
+      ],
+      "pericope": "Moje łzy w Twoim bukłaku i chodzenie w świetle żyjących"
+    },
+    {
+      "id": "PSA.56.8",
+      "number": 8,
+      "text": "Moją tułaczkę Ty policzyłeś; zbierz moje łzy w Twój bukłak — czyż nie są zapisane w Twojej księdze?",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.56.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa56.jowm_ira"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.56.1-13"
+      ],
+      "pericope": "Moje łzy w Twoim bukłaku i chodzenie w świetle żyjących",
+      "footnoteRef": 4
+    },
+    {
+      "id": "PSA.56.9",
+      "number": 9,
+      "text": "Wtedy cofną się wstecz moi wrogowie w dniu, gdy zawołam; jedno wiem na pewno: Bóg jest po mojej stronie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.56.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa56.jowm_ira"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.56.1-13"
+      ],
+      "pericope": "Moje łzy w Twoim bukłaku i chodzenie w świetle żyjących"
+    },
+    {
+      "id": "PSA.56.10",
+      "number": 10,
+      "text": "W Bogu wysławiam słowo, w PANU wysławiam słowo!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.56.10"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa56.jowm_ira"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.56.1-13"
+      ],
+      "pericope": "Moje łzy w Twoim bukłaku i chodzenie w świetle żyjących"
+    },
+    {
+      "id": "PSA.56.11",
+      "number": 11,
+      "text": "W Bogu złożyłem ufność, nie będę się bał — cóż może mi uczynić człowiek?",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.56.11"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa56.jowm_ira"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.56.1-13"
+      ],
+      "pericope": "Moje łzy w Twoim bukłaku i chodzenie w świetle żyjących"
+    },
+    {
+      "id": "PSA.56.12",
+      "number": 12,
+      "text": "Na mnie, Boże, spoczywają złożone Ci śluby; oddam Ci ofiary dziękczynienia,",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.56.12"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa56.jowm_ira"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.56.1-13"
+      ],
+      "pericope": "Moje łzy w Twoim bukłaku i chodzenie w świetle żyjących"
+    },
+    {
+      "id": "PSA.56.13",
+      "number": 13,
+      "text": "bo uratowałeś moje życie od śmierci, a moje nogi od potknięcia, abym chodził przed Bogiem w świetle żyjących!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.56.13"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa56.jowm_ira"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.56.1-13"
+      ],
+      "pericope": "Moje łzy w Twoim bukłaku i chodzenie w świetle żyjących"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.56.0",
+      "verseId": "PSA.56.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ עַל יוֹנַת אֵלֶם רְחֹקִים לְדָוִד מִכְתָּם בֶּאֱחֹז אֹתוֹ פְלִשְׁתִּים בְּגַת",
+      "transliteration": "lamnaṣēaḥ ‘al yônat ’ēlem rəḥōqîm lədāwid miḵtām be’ĕḥōz ’ōtô fəlištîm bəgat",
+      "literalGloss": "do prowadzący chór · na/nad · gołębica · milczenie · daleki/z daleka · do Dawid · miktam (pieśń) · w uchwycić · (dopełnienie) · Filistyni · w Gat",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.56.1",
+      "verseId": "PSA.56.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "חָנֵּנִי אֱלֹהִים כִּי שְׁאָפַנִי אֱנוֹשׁ כָּל הַיּוֹם לֹחֵם יִלְחָצֵנִי",
+      "transliteration": "ḥānēnî ’ĕlōhîm kî šə’āfanî ’ĕnôš kāl hayôm lōḥēm yilḥāṣēnî",
+      "literalGloss": "okazać łaskę · Bóg · bo/że/gdy · nastawać / deptać · człowiek · wszystko/każdy · dzień · walczyć · uciskać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.56.2",
+      "verseId": "PSA.56.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שָׁאֲפוּ שׁוֹרְרַי כָּל הַיּוֹם כִּי רַבִּים לֹחֲמִים לִי מָרוֹם",
+      "transliteration": "šā’ăfû šôrəray kāl hayôm kî rabîm lōḥămîm lî mārôm",
+      "literalGloss": "nastawać / deptać · przeciwnik/czyhający · wszystko/każdy · dzień · bo/że/gdy · wielu/wielki · walczyć · do · wysokość",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.56.3",
+      "verseId": "PSA.56.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יוֹם אִירָא אֲנִי אֵלֶיךָ אֶבְטָח",
+      "transliteration": "yôm ’îrā ’ănî ’ēlêḵā ’evṭāḥ",
+      "literalGloss": "dzień · bać się · ja · do/ku · ufać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.56.4",
+      "verseId": "PSA.56.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בֵּאלֹהִים אֲהַלֵּל דְּבָרוֹ בֵּאלֹהִים בָּטַחְתִּי לֹא אִירָא מַה יַּעֲשֶׂה בָשָׂר לִי",
+      "transliteration": "bēlōhîm ’ăhalēl dəvārô bēlōhîm bāṭaḥtî lō ’îrā ma ya‘ăśeh vāśār lî",
+      "literalGloss": "w Bóg · chwalić · słowo/sprawa · w Bóg · ufać · nie · bać się · co? · czynić/robić · ciało · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.56.5",
+      "verseId": "PSA.56.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כָּל הַיּוֹם דְּבָרַי יְעַצֵּבוּ עָלַי כָּל מַחְשְׁבֹתָם לָרָע",
+      "transliteration": "kāl hayôm dəvāray yə‘aṣēvû ‘ālay kāl maḥšəvōtām lārā‘",
+      "literalGloss": "wszystko/każdy · dzień · słowo/sprawa · przekręcać / ranić · na/nad · wszystko/każdy · myśl/zamiar · do zło/zły",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.56.6",
+      "verseId": "PSA.56.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יָגוּרוּ יִצְפּוֹנוּ הֵמָּה עֲקֵבַי יִשְׁמֹרוּ כַּאֲשֶׁר קִוּוּ נַפְשִׁי",
+      "transliteration": "yāgûrû yiṣpônû hēmâ ‘ăqēvay yišmōrû ka’ăšer qiûû nafšî",
+      "literalGloss": "przebywać obcy · ukryć/zachować/skarb · oni · pięta · strzec · jak który/że · czekać · dusza/życie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb; Ketiv יצפינו / Qere יִצְפּוֹנוּ)"
+    },
+    {
+      "id": "original.PSA.56.7",
+      "verseId": "PSA.56.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עַל אָוֶן פַּלֶּט לָמוֹ בְּאַף עַמִּים הוֹרֵד אֱלֹהִים",
+      "transliteration": "‘al ’āwen paleṭ lāmô bə’af ‘amîm hôrēd ’ĕlōhîm",
+      "literalGloss": "na/nad · nieprawość · ocalenie/wybawienie · do · w nozdrza/gniew · lud · zstępować · Bóg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.56.8",
+      "verseId": "PSA.56.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "נֹדִי סָפַרְתָּה אָתָּה שִׂימָה דִמְעָתִי בְנֹאדֶךָ הֲלֹא בְּסִפְרָתֶךָ",
+      "transliteration": "nōdî sāfartâ ’ātâ śîmâ dim‘ātî vənōdeḵā hălō bəsifrāteḵā",
+      "literalGloss": "tułaczka · pisarz · ty · kłaść/ustanowić · łza · w bukłak / naczynie · nie · w księga/zwój",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.56.9",
+      "verseId": "PSA.56.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אָז יָשׁוּבוּ אוֹיְבַי אָחוֹר בְּיוֹם אֶקְרָא זֶה יָדַעְתִּי כִּי אֱלֹהִים לִי",
+      "transliteration": "’āz yāšûvû ’ôyəvay ’āḥôr bəyôm ’eqrā zeh yāda‘tî kî ’ĕlōhîm lî",
+      "literalGloss": "wtedy · wracać · wróg · wstecz/tył · w dzień · wołać/nazywać · ten · wiedzieć/poznać · bo/że/gdy · Bóg · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.56.10",
+      "verseId": "PSA.56.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בֵּאלֹהִים אֲהַלֵּל דָּבָר בַּיהוָה אֲהַלֵּל דָּבָר",
+      "transliteration": "bēlōhîm ’ăhalēl dāvār ba-YHWH ’ăhalēl dāvār",
+      "literalGloss": "w Bóg · chwalić · słowo/sprawa · w JHWH (PAN) · chwalić · słowo/sprawa",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.56.11",
+      "verseId": "PSA.56.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בֵּאלֹהִים בָּטַחְתִּי לֹא אִירָא מַה יַּעֲשֶׂה אָדָם לִי",
+      "transliteration": "bēlōhîm bāṭaḥtî lō ’îrā ma ya‘ăśeh ’ādām lî",
+      "literalGloss": "w Bóg · ufać · nie · bać się · co? · czynić/robić · człowiek (Adam) · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.56.12",
+      "verseId": "PSA.56.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עָלַי אֱלֹהִים נְדָרֶיךָ אֲשַׁלֵּם תּוֹדֹת לָךְ",
+      "transliteration": "‘ālay ’ĕlōhîm nədārêḵā ’ăšalēm tôdōt lāḵ",
+      "literalGloss": "na/nad · Bóg · ślub/przyrzeczenie · oddać/zapłacić · dziękczynienie · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.56.13",
+      "verseId": "PSA.56.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי הִצַּלְתָּ נַפְשִׁי מִמָּוֶת הֲלֹא רַגְלַי מִדֶּחִי לְהִתְהַלֵּךְ לִפְנֵי אֱלֹהִים בְּאוֹר הַחַיִּים",
+      "transliteration": "kî hiṣaltā nafšî mimāwet hălō raglay mideḥî ləhithalēḵ lifnê ’ĕlōhîm bəôr haḥayîm",
+      "literalGloss": "bo/że/gdy · ratować · dusza/życie · z śmierć · nie · noga · z upadek / potknięcie · do iść/chodzić · do oblicze/przed · Bóg · w światło · żywy/życie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Nagłówek nawiązuje do ucieczki Dawida do filistyńskiego miasta Gat (1 Sm 21,11–16). W w. 4 słowo בָשָׂר (bāśār) znaczy dosłownie „ciało” — czyli kruchy, śmiertelny człowiek wobec wszechmocnego Boga."
+    },
+    {
+      "number": 2,
+      "verse": 4,
+      "text": "Refren z w. 4 i 11 („W Bogu złożyłem ufność, nie będę się bał — cóż może mi uczynić człowiek?”) odpowiada Ps 118,6 i echem powraca w Hbr 13,6."
+    },
+    {
+      "number": 3,
+      "verse": 6,
+      "text": "Hebrajskie Ketiv/Qere: Ketiv יצפינו (hifil) vs Qere יִצְפּוֹנוּ (qal, „czyhają w ukryciu”), przyjęte zgodnie z WLC."
+    },
+    {
+      "number": 4,
+      "verse": 8,
+      "text": "Kunsztowna hebrajska gra słów: נֹדִי (nōdî — „moja tułaczka”) i נֹאדֶךָ (nō’deḵā — „Twój bukłak”). Bóg nie gubi ani jednego kroku tułaczki ani jednej łzy Swoich dzieci."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa56.jowm_ira",
+      "term": "יוֹם אִירָא אֲנִי אֵלֶיךָ אֶבְטָח (W dniu, gdy się lękam, ja Tobie ufam)",
+      "verseRefs": [
+        "PSA.56.3",
+        "PSA.56.4",
+        "PSA.56.8"
+      ],
+      "summary": "Psalm 56 daje realizm duchowy: najpierw pojawia się „dzień lęku” (יוֹם אִירָא, w. 3), a decyzja ufności (אֶבְטָח) przeprowadza psalmistę do wolności („nie będę się bał”, w. 4 i 11). Kulminacją bliskości Boga jest obraz łez zebranych w Bożym bukłaku i zapisanych w księdze (w. 8)."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.56.6.kq",
+      "verseId": "PSA.56.6",
+      "title": "Ps 56,6 (MT 56,7): Ketiv יצפינו vs Qere יִצְפּוֹנוּ",
+      "note": "Ketiv יצפינו („ukrywają / zastawiają zasadzkę”) vs masoreckie Qere יִצְפּוֹנוּ („czają się w ukryciu”). Przekład BCC podąża za Qere z WLC."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.56.1-13",
+      "verseRange": "1–13",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Jaką różnicę w Twoim dniu czyni świadomość, że Bóg widzi każdą Twoją łzę i możesz powiedzieć: „W dniu, gdy się lękam, ja Tobie ufam”?",
+      "guidance": "Lęk nie wyklucza wiary — wiara zaczyna się w chwili, gdy pośrodku lęku świadomie wybierasz zaufanie Bogu i Jego Słowu, aby chodzić przed Nim „w świetle żyjących”.",
+      "prayerFocus": "Boże, w dniu, gdy ogarnia mnie lęk, wybieram zaufanie Tobie. Dziękuję, że widzisz każdą moją łzę i prowadzisz mnie w świetle życia."
+    }
+  ]
+}

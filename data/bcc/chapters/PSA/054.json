@@ -1,0 +1,290 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 54",
+  "chapter": 54,
+  "chapterTitle": "Psalm 54",
+  "expectedVerseCount": 7,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Na instrumenty strunowe. Pieśń pouczająca (maskil) Dawida, gdy przyszli Zifejczycy i powiedzieli Saulowi: „Czyż Dawid nie ukrywa się u nas?”",
+    "hebrewFocus": "לַמְנַצֵּחַ בִּנְגִינֹת מַשְׂכִּיל לְדָוִד בְּבוֹא הַזִּיפִים וַיֹּאמְרוּ לְשָׁאוּל הֲלֹא דָוִד מִסְתַּתֵּר עִמָּנוּ",
+    "transliteration": "lamnaṣēaḥ bingînōt maśkîl lədāwid bəvô hazîfîm wayōmərû ləšāûl hălō dāwid mistatēr ‘imānû",
+    "literalGloss": "do prowadzący chór · w instrumenty strunowe · maskil (pieśń pouczająca) · do Dawid · w wchodzić/przychodzić · Zifejczyk · i mówić/rzec · do Saul · nie · Dawid · ukryć · z/u",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Wołanie o ratunek przed zdradą i ufność w Bożą pomoc",
+      "startVerse": 1,
+      "endVerse": 7
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.54.1",
+      "number": 1,
+      "text": "Boże, w Twoim imieniu wybaw mnie i w Twojej mocy broń mojej sprawy!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.54.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa54.elohim_ozer"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.54.1-7"
+      ],
+      "pericope": "Wołanie o ratunek przed zdradą i ufność w Bożą pomoc",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.54.2",
+      "number": 2,
+      "text": "Boże, wysłuchaj mojej modlitwy, nakłoń ucha na słowa moich ust!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.54.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa54.elohim_ozer"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.54.1-7"
+      ],
+      "pericope": "Wołanie o ratunek przed zdradą i ufność w Bożą pomoc"
+    },
+    {
+      "id": "PSA.54.3",
+      "number": 3,
+      "text": "Bo obcy powstali przeciw mnie, a okrutnicy nastają na moje życie — nie stawiają Boga przed sobą. Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.54.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa54.elohim_ozer"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.54.1-7"
+      ],
+      "pericope": "Wołanie o ratunek przed zdradą i ufność w Bożą pomoc"
+    },
+    {
+      "id": "PSA.54.4",
+      "number": 4,
+      "text": "Oto Bóg jest moim pomocnikiem, Pan jest wśród tych, którzy podtrzymują moje życie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.54.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa54.elohim_ozer"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.54.1-7"
+      ],
+      "pericope": "Wołanie o ratunek przed zdradą i ufność w Bożą pomoc"
+    },
+    {
+      "id": "PSA.54.5",
+      "number": 5,
+      "text": "Niech odwróci zło na moich prześladowców — w Twojej wierności wytrać ich!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.54.5"
+      ],
+      "variants": [
+        "variant.PSA.54.5.kq"
+      ],
+      "studyRefs": [
+        "study.psa54.elohim_ozer"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.54.1-7"
+      ],
+      "pericope": "Wołanie o ratunek przed zdradą i ufność w Bożą pomoc",
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.54.6",
+      "number": 6,
+      "text": "Z ochoczego serca złożę Ci ofiarę, będę wysławiał Twoje imię, PANIE, bo jest dobre!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.54.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa54.elohim_ozer"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.54.1-7"
+      ],
+      "pericope": "Wołanie o ratunek przed zdradą i ufność w Bożą pomoc"
+    },
+    {
+      "id": "PSA.54.7",
+      "number": 7,
+      "text": "Bo z wszelkiego ucisku mnie wyrwał, a moje oko ze spokojem spojrzało na moich wrogów.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.54.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa54.elohim_ozer"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.54.1-7"
+      ],
+      "pericope": "Wołanie o ratunek przed zdradą i ufność w Bożą pomoc"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.54.0",
+      "verseId": "PSA.54.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ בִּנְגִינֹת מַשְׂכִּיל לְדָוִד בְּבוֹא הַזִּיפִים וַיֹּאמְרוּ לְשָׁאוּל הֲלֹא דָוִד מִסְתַּתֵּר עִמָּנוּ",
+      "transliteration": "lamnaṣēaḥ bingînōt maśkîl lədāwid bəvô hazîfîm wayōmərû ləšāûl hălō dāwid mistatēr ‘imānû",
+      "literalGloss": "do prowadzący chór · w instrumenty strunowe · maskil (pieśń pouczająca) · do Dawid · w wchodzić/przychodzić · Zifejczyk · i mówić/rzec · do Saul · nie · Dawid · ukryć · z/u",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.54.1",
+      "verseId": "PSA.54.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֱלֹהִים בְּשִׁמְךָ הוֹשִׁיעֵנִי וּבִגְבוּרָתְךָ תְדִינֵנִי",
+      "transliteration": "’ĕlōhîm bəšimḵā hôšî‘ēnî ûvigvûrātəḵā tədînēnî",
+      "literalGloss": "Bóg · w imię · wybawić · i w potęga/moc · sądzić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.54.2",
+      "verseId": "PSA.54.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֱלֹהִים שְׁמַע תְּפִלָּתִי הַאֲזִינָה לְאִמְרֵי פִי",
+      "transliteration": "’ĕlōhîm šəma‘ təfilātî ha’ăzînâ lə’imrê fî",
+      "literalGloss": "Bóg · słuchać/słyszeć · modlitwa · nakłonić ucha · do słowo/wypowiedź · usta",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.54.3",
+      "verseId": "PSA.54.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי זָרִים קָמוּ עָלַי וְעָרִיצִים בִּקְשׁוּ נַפְשִׁי לֹא שָׂמוּ אֱלֹהִים לְנֶגְדָּם סֶלָה",
+      "transliteration": "kî zārîm qāmû ‘ālay wə‘ārîṣîm biqšû nafšî lō śāmû ’ĕlōhîm lənegdām selâ",
+      "literalGloss": "bo/że/gdy · obcy / cudzy · wstać · na/nad · i okrutny · szukać · dusza/życie · nie · kłaść/ustanowić · Bóg · do przed · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.54.4",
+      "verseId": "PSA.54.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הִנֵּה אֱלֹהִים עֹזֵר לִי אֲדֹנָי בְּסֹמְכֵי נַפְשִׁי",
+      "transliteration": "hinēh ’ĕlōhîm ‘ōzēr lî ’ădōnāy bəsōməḵê nafšî",
+      "literalGloss": "oto · Bóg · pomagać · do · Pan · w podeprzeć · dusza/życie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.54.5",
+      "verseId": "PSA.54.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יָשִׁיב הָרַע לְשֹׁרְרָי בַּאֲמִתְּךָ הַצְמִיתֵם",
+      "transliteration": "yāšîv hāra‘ ləšōrərāy ba’ămitəḵā haṣmîtēm",
+      "literalGloss": "wracać · zło/zły · do przeciwnik/czyhający · w prawda/wierność · wygubić/zniszczyć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb; Ketiv ישוב / Qere יָשִׁיב)"
+    },
+    {
+      "id": "original.PSA.54.6",
+      "verseId": "PSA.54.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בִּנְדָבָה אֶזְבְּחָה לָּךְ אוֹדֶה שִּׁמְךָ יְהוָה כִּי טוֹב",
+      "transliteration": "bindāvâ ’ezbəḥâ lāḵ ’ôdeh šimḵā YHWH kî ṭôv",
+      "literalGloss": "w dobrowolna ofiara / ochoczość · składać ofiarę · do · dziękować/wysławiać · imię · JHWH (PAN) · bo/że/gdy · dobry",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.54.7",
+      "verseId": "PSA.54.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי מִכָּל צָרָה הִצִּילָנִי וּבְאֹיְבַי רָאֲתָה עֵינִי",
+      "transliteration": "kî mikāl ṣārâ hiṣîlānî ûvə’ōyəvay rā’ătâ ‘ênî",
+      "literalGloss": "bo/że/gdy · z wszystko/każdy · ucisk · ratować · i w wróg · widzieć · oko",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Tło historyczne z nagłówka odpowiada 1 Sm 23,19–20 (oraz 26,1), gdy mieszkańcy Zif z własnego pokolenia Judy zdradzili Saulowi kryjówkę Dawida."
+    },
+    {
+      "number": 2,
+      "verse": 5,
+      "text": "Hebrajskie Ketiv/Qere: Ketiv ישוב („powróci zło”) vs Qere יָשִׁיב („odwróci zło”, przyjęte zgodnie z WLC)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa54.elohim_ozer",
+      "term": "הִנֵּה אֱלֹהִים עֹזֵר לִי (Oto Bóg jest moim pomocnikiem)",
+      "verseRefs": [
+        "PSA.54.4",
+        "PSA.54.6"
+      ],
+      "summary": "Punkt zwrotny psalmu wyznacza słowo „Oto!” (הִנֵּה) w w. 4. Pośród zdrady własnych rodaków (Zifejczyków) Dawid odkrywa, że prawdziwym oparciem podtrzymującym jego życie (סֹמְכֵי נַפְשִׁי) jest sam Pan — co prowadzi od razu do dobrowolnego dziękczynienia (בִּנְדָבָה, w. 6)."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.54.5.kq",
+      "verseId": "PSA.54.5",
+      "title": "Ps 54,5 (MT 54,7): Ketiv ישוב vs Qere יָשִׁיב",
+      "note": "Ketiv ישוב („powróci zło na moich prześladowców”, qal) vs Qere יָשִׁיב („On odwróci zło na moich prześladowców”, hifil). Przekład BCC podąża za masoreckim Qere z WLC."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.54.1-7",
+      "verseRange": "1–7",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Kiedy zawodzi ludzka lojalność, w czym odnajdujesz pewność, że „Bóg jest Twoim pomocnikiem” i podtrzymuje Twoje życie?",
+      "guidance": "Psalm 54 pokazuje krótką, ale potężną drogę wiary: od naglącego wołania w chwili zdrady (w. 1–3) do spokojnego wyznania ufności (w. 4) i wdzięczności jeszcze przed pełnym rozwiązaniem sytuacji (w. 6–7).",
+      "prayerFocus": "Boże, mój Pomocniku, podtrzymuj moje życie w każdej próbie. Wysławiam Twoje imię, PANIE, bo jest dobre i wierne."
+    }
+  ]
+}

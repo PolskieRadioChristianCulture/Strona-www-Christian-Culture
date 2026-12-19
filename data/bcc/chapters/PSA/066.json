@@ -1,0 +1,654 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 66",
+  "chapter": 66,
+  "chapterTitle": "Psalm 66",
+  "expectedVerseCount": 20,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Pieśń. Psalm.",
+    "hebrewFocus": "לַמְנַצֵּחַ שִׁיר מִזְמוֹר",
+    "transliteration": "lamnaṣēaḥ šîr mizmôr",
+    "literalGloss": "do prowadzący chór · pieśń · psalm/pieśń",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Wezwanie całej ziemi do uwielbienia Boga za Jego dzieła",
+      "startVerse": 1,
+      "endVerse": 7
+    },
+    {
+      "title": "Próba ognia i wody — wyprowadzenie ku obfitości",
+      "startVerse": 8,
+      "endVerse": 12
+    },
+    {
+      "title": "Osobiste świadectwo wysłuchanej modlitwy",
+      "startVerse": 13,
+      "endVerse": 20
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.66.1",
+      "number": 1,
+      "text": "Wykrzykujcie z radości Bogu, cała ziemio!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.66.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa66.baesz_ubamajim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.66.1-20"
+      ],
+      "pericope": "Wezwanie całej ziemi do uwielbienia Boga za Jego dzieła",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.66.2",
+      "number": 2,
+      "text": "Śpiewajcie psalmy na chwałę Jego imienia, oddajcie Mu pełną chwałę w uwielbieniu!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.66.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa66.baesz_ubamajim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.66.1-20"
+      ],
+      "pericope": "Wezwanie całej ziemi do uwielbienia Boga za Jego dzieła"
+    },
+    {
+      "id": "PSA.66.3",
+      "number": 3,
+      "text": "Powiedzcie Bogu: „Jak zdumiewające są Twoje dzieła! Z powodu ogromu Twojej mocy ukorzą się przed Tobą Twoi wrogowie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.66.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa66.baesz_ubamajim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.66.1-20"
+      ],
+      "pericope": "Wezwanie całej ziemi do uwielbienia Boga za Jego dzieła"
+    },
+    {
+      "id": "PSA.66.4",
+      "number": 4,
+      "text": "Cała ziemia odda Ci pokłon i będzie Ci śpiewać psalmy — będzie śpiewać psalmy Twojemu imieniu!” Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.66.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa66.baesz_ubamajim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.66.1-20"
+      ],
+      "pericope": "Wezwanie całej ziemi do uwielbienia Boga za Jego dzieła"
+    },
+    {
+      "id": "PSA.66.5",
+      "number": 5,
+      "text": "Chodźcie i zobaczcie dzieła Boga — budzi podziw w Swoich czynach wobec synów ludzkich!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.66.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa66.baesz_ubamajim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.66.1-20"
+      ],
+      "pericope": "Wezwanie całej ziemi do uwielbienia Boga za Jego dzieła"
+    },
+    {
+      "id": "PSA.66.6",
+      "number": 6,
+      "text": "Zamienił morze w suchy ląd; przez rzekę przeszli pieszo — tam radowaliśmy się w Nim!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.66.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa66.baesz_ubamajim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.66.1-20"
+      ],
+      "pericope": "Wezwanie całej ziemi do uwielbienia Boga za Jego dzieła"
+    },
+    {
+      "id": "PSA.66.7",
+      "number": 7,
+      "text": "Panuje w Swojej potędze na wieki, Jego oczy czuwają nad narodami — buntownicy niech nie podnoszą głowy! Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.66.7"
+      ],
+      "variants": [
+        "variant.PSA.66.7.kq"
+      ],
+      "studyRefs": [
+        "study.psa66.baesz_ubamajim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.66.1-20"
+      ],
+      "pericope": "Wezwanie całej ziemi do uwielbienia Boga za Jego dzieła",
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.66.8",
+      "number": 8,
+      "text": "Błogosławcie, ludy, naszego Boga i sprawcie, by rozbrzmiewał głos Jego chwały!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.66.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa66.baesz_ubamajim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.66.1-20"
+      ],
+      "pericope": "Próba ognia i wody — wyprowadzenie ku obfitości",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.66.9",
+      "number": 9,
+      "text": "To On podtrzymuje naszą duszę przy życiu i nie pozwolił zachwiać się naszej nodze!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.66.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa66.baesz_ubamajim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.66.1-20"
+      ],
+      "pericope": "Próba ognia i wody — wyprowadzenie ku obfitości"
+    },
+    {
+      "id": "PSA.66.10",
+      "number": 10,
+      "text": "Bo wypróbowałeś nas, Boże, przetopiłeś nas, jak przetapia się srebro.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.66.10"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa66.baesz_ubamajim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.66.1-20"
+      ],
+      "pericope": "Próba ognia i wody — wyprowadzenie ku obfitości"
+    },
+    {
+      "id": "PSA.66.11",
+      "number": 11,
+      "text": "Wprowadziłeś nas w sieć, położyłeś ciężki ucisk na nasze biodra.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.66.11"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa66.baesz_ubamajim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.66.1-20"
+      ],
+      "pericope": "Próba ognia i wody — wyprowadzenie ku obfitości"
+    },
+    {
+      "id": "PSA.66.12",
+      "number": 12,
+      "text": "Pozwoliłeś ludziom jechać po naszych głowach; przeszliśmy przez ogień i przez wodę — ale wyprowadziłeś nas ku obfitości!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.66.12"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa66.baesz_ubamajim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.66.1-20"
+      ],
+      "pericope": "Próba ognia i wody — wyprowadzenie ku obfitości"
+    },
+    {
+      "id": "PSA.66.13",
+      "number": 13,
+      "text": "Wejdę do Twojego domu z całopaleniami; wypełnię Ci moje śluby,",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.66.13"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa66.baesz_ubamajim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.66.1-20"
+      ],
+      "pericope": "Osobiste świadectwo wysłuchanej modlitwy",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.66.14",
+      "number": 14,
+      "text": "które wypowiedziały moje wargi i wymówiły moje usta, gdy byłem w ucisku.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.66.14"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa66.baesz_ubamajim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.66.1-20"
+      ],
+      "pericope": "Osobiste świadectwo wysłuchanej modlitwy"
+    },
+    {
+      "id": "PSA.66.15",
+      "number": 15,
+      "text": "Ofiaruję Ci całopalenia z tucznych zwierząt wraz z wonnym dymem z baranów; złożę woły razem z kozłami. Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.66.15"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa66.baesz_ubamajim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.66.1-20"
+      ],
+      "pericope": "Osobiste świadectwo wysłuchanej modlitwy"
+    },
+    {
+      "id": "PSA.66.16",
+      "number": 16,
+      "text": "Chodźcie, posłuchajcie, a opowiem wam, wszyscy bojący się Boga, co uczynił dla mojej duszy!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.66.16"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa66.baesz_ubamajim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.66.1-20"
+      ],
+      "pericope": "Osobiste świadectwo wysłuchanej modlitwy"
+    },
+    {
+      "id": "PSA.66.17",
+      "number": 17,
+      "text": "Do Niego wołałem swoimi ustami, a pieśń wywyższenia była na moim języku.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.66.17"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa66.baesz_ubamajim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.66.1-20"
+      ],
+      "pericope": "Osobiste świadectwo wysłuchanej modlitwy"
+    },
+    {
+      "id": "PSA.66.18",
+      "number": 18,
+      "text": "Gdybym chował nieprawość w moim sercu, Pan by mnie nie wysłuchał —",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.66.18"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa66.baesz_ubamajim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.66.1-20"
+      ],
+      "pericope": "Osobiste świadectwo wysłuchanej modlitwy"
+    },
+    {
+      "id": "PSA.66.19",
+      "number": 19,
+      "text": "lecz Bóg naprawdę wysłuchał, zważył na głos mojej modlitwy!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.66.19"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa66.baesz_ubamajim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.66.1-20"
+      ],
+      "pericope": "Osobiste świadectwo wysłuchanej modlitwy"
+    },
+    {
+      "id": "PSA.66.20",
+      "number": 20,
+      "text": "Błogosławiony niech będzie Bóg, który nie odrzucił mojej modlitwy ani nie oddalił ode mnie Swojej łaski!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.66.20"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa66.baesz_ubamajim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.66.1-20"
+      ],
+      "pericope": "Osobiste świadectwo wysłuchanej modlitwy"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.66.0",
+      "verseId": "PSA.66.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ שִׁיר מִזְמוֹר",
+      "transliteration": "lamnaṣēaḥ šîr mizmôr",
+      "literalGloss": "do prowadzący chór · pieśń · psalm/pieśń",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.66.1",
+      "verseId": "PSA.66.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הָרִיעוּ לֵאלֹהִים כָּל הָאָרֶץ",
+      "transliteration": "hārî‘û lēlōhîm kāl hā’āreṣ",
+      "literalGloss": "wznosić okrzyk radości · do Bóg · wszystko/każdy · ziemia/kraj",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.66.2",
+      "verseId": "PSA.66.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "זַמְּרוּ כְבוֹד שְׁמוֹ שִׂימוּ כָבוֹד תְּהִלָּתוֹ",
+      "transliteration": "zamərû ḵəvôd šəmô śîmû ḵāvôd təhilātô",
+      "literalGloss": "śpiewać psalmy/grać · chwała · imię · kłaść/ustanowić · chwała · chwała/pieśń chwały",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.66.3",
+      "verseId": "PSA.66.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אִמְרוּ לֵאלֹהִים מַה נּוֹרָא מַעֲשֶׂיךָ בְּרֹב עֻזְּךָ יְכַחֲשׁוּ לְךָ אֹיְבֶיךָ",
+      "transliteration": "’imrû lēlōhîm ma nôrā ma‘ăśêḵā bərōv ‘uzəḵā yəḵaḥăšû ləḵā ’ōyəvêḵā",
+      "literalGloss": "mówić/rzec · do Bóg · co? · bać się · dzieło · w obfitość · moc/siła · okazywać uległość/kłamać · do · wróg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.66.4",
+      "verseId": "PSA.66.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כָּל הָאָרֶץ יִשְׁתַּחֲווּ לְךָ וִיזַמְּרוּ לָךְ יְזַמְּרוּ שִׁמְךָ סֶלָה",
+      "transliteration": "kāl hā’āreṣ yištaḥăwû ləḵā wîzamərû lāḵ yəzamərû šimḵā selâ",
+      "literalGloss": "wszystko/każdy · ziemia/kraj · pokłonić się · do · i śpiewać psalmy/grać · do · śpiewać psalmy/grać · imię · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.66.5",
+      "verseId": "PSA.66.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לְכוּ וּרְאוּ מִפְעֲלוֹת אֱלֹהִים נוֹרָא עֲלִילָה עַל בְּנֵי אָדָם",
+      "transliteration": "ləḵû ûrəû mif‘ălôt ’ĕlōhîm nôrā ‘ălîlâ ‘al bənê ’ādām",
+      "literalGloss": "iść/chodzić · i widzieć · dzieło / czyn · Bóg · bać się · uczynek/dzieło · na/nad · syn · człowiek (Adam)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.66.6",
+      "verseId": "PSA.66.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הָפַךְ יָם לְיַבָּשָׁה בַּנָּהָר יַעַבְרוּ בְרָגֶל שָׁם נִשְׂמְחָה בּוֹ",
+      "transliteration": "hāfaḵ yām ləyabāšâ banāhār ya‘avrû vərāgel šām niśməḥâ bô",
+      "literalGloss": "obrócić · morze · do ląd/suchy · w rzeka · przechodzić · w noga · tam · radować się/cieszyć · w",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.66.7",
+      "verseId": "PSA.66.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מֹשֵׁל בִּגְבוּרָתוֹ עוֹלָם עֵינָיו בַּגּוֹיִם תִּצְפֶּינָה הַסּוֹרְרִים אַל יָרוּמוּ לָמוֹ סֶלָה",
+      "transliteration": "mōšēl bigvûrātô ‘ôlām ‘ênāyw bagôyim tiṣpênâ hasôrərîm ’al yārûmû lāmô selâ",
+      "literalGloss": "panować · w potęga/moc · wieczność/na wieki · oko · w naród · wypatrywać/czuwać · buntownik / krnąbrny · nie (zakaz) · wywyższyć · do · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb; Ketiv ירימו / Qere יָרוּמוּ)"
+    },
+    {
+      "id": "original.PSA.66.8",
+      "verseId": "PSA.66.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בָּרְכוּ עַמִּים אֱלֹהֵינוּ וְהַשְׁמִיעוּ קוֹל תְּהִלָּתוֹ",
+      "transliteration": "bārəḵû ‘amîm ’ĕlōhênû wəhašmî‘û qôl təhilātô",
+      "literalGloss": "błogosławić · lud · Bóg · i słuchać/słyszeć · głos · chwała/pieśń chwały",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.66.9",
+      "verseId": "PSA.66.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הַשָּׂם נַפְשֵׁנוּ בַּחַיִּים וְלֹא נָתַן לַמּוֹט רַגְלֵנוּ",
+      "transliteration": "haśām nafšēnû baḥayîm wəlō nātan lamôṭ raglēnû",
+      "literalGloss": "kłaść/ustanowić · dusza/życie · w żywy/życie · i nie · dawać · do zachwianie · noga",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.66.10",
+      "verseId": "PSA.66.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי בְחַנְתָּנוּ אֱלֹהִים צְרַפְתָּנוּ כִּצְרָף כָּסֶף",
+      "transliteration": "kî vəḥantānû ’ĕlōhîm ṣəraftānû kiṣrāf kāsef",
+      "literalGloss": "bo/że/gdy · badać/doświadczać · Bóg · przetopić/oczyścić w ogniu · jak przetopić/oczyścić w ogniu · srebro",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.66.11",
+      "verseId": "PSA.66.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הֲבֵאתָנוּ בַמְּצוּדָה שַׂמְתָּ מוּעָקָה בְמָתְנֵינוּ",
+      "transliteration": "hăvētānû vaməṣûdâ śamtā mû‘āqâ vəmātənênû",
+      "literalGloss": "wchodzić/przychodzić · w twierdza/warownia · kłaść/ustanowić · ciężar / udręka · w biodra",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.66.12",
+      "verseId": "PSA.66.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הִרְכַּבְתָּ אֱנוֹשׁ לְרֹאשֵׁנוּ בָּאנוּ בָאֵשׁ וּבַמַּיִם וַתּוֹצִיאֵנוּ לָרְוָיָה",
+      "transliteration": "hirkavtā ’ĕnôš lərōšēnû bānû vā’ēš ûvamayim watôṣî’ēnû lārəwāyâ",
+      "literalGloss": "jechać/dosiąść · człowiek · do głowa · wchodzić/przychodzić · w ogień · i w woda · i wychodzić · do przepełnienie/obfitość",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.66.13",
+      "verseId": "PSA.66.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אָבוֹא בֵיתְךָ בְעוֹלוֹת אֲשַׁלֵּם לְךָ נְדָרָי",
+      "transliteration": "’āvô vêtəḵā və‘ôlôt ’ăšalēm ləḵā nədārāy",
+      "literalGloss": "wchodzić/przychodzić · dom · w ofiara całopalna · oddać/zapłacić · do · ślub/przyrzeczenie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.66.14",
+      "verseId": "PSA.66.14",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֲשֶׁר פָּצוּ שְׂפָתָי וְדִבֶּר פִּי בַּצַּר לִי",
+      "transliteration": "’ăšer pāṣû śəfātāy wədiber pî baṣar lî",
+      "literalGloss": "który/że · rozewrzeć · warga/mowa · i mówić · usta · w ucisk/przeciwnik · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.66.15",
+      "verseId": "PSA.66.15",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עֹלוֹת מֵחִים אַעֲלֶה לָּךְ עִם קְטֹרֶת אֵילִים אֶעֱשֶׂה בָקָר עִם עַתּוּדִים סֶלָה",
+      "transliteration": "‘ōlôt mēḥîm ’a‘ăleh lāḵ ‘im qəṭōret ’êlîm ’e‘ĕśeh vāqār ‘im ‘atûdîm selâ",
+      "literalGloss": "ofiara całopalna · tuczne zwierzę · wstępować · do · z/u · dym ofiarny / kadzidło · baran · czynić/robić · bydło · z/u · kozioł · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.66.16",
+      "verseId": "PSA.66.16",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לְכוּ שִׁמְעוּ וַאֲסַפְּרָה כָּל יִרְאֵי אֱלֹהִים אֲשֶׁר עָשָׂה לְנַפְשִׁי",
+      "transliteration": "ləḵû šim‘û wa’ăsapərâ kāl yir’ê ’ĕlōhîm ’ăšer ‘āśâ lənafšî",
+      "literalGloss": "iść/chodzić · słuchać/słyszeć · i pisarz · wszystko/każdy · bojący się · Bóg · który/że · czynić/robić · do dusza/życie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.66.17",
+      "verseId": "PSA.66.17",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֵלָיו פִּי קָרָאתִי וְרוֹמַם תַּחַת לְשׁוֹנִי",
+      "transliteration": "’ēlāyw pî qārātî wərômam taḥat ləšônî",
+      "literalGloss": "do/ku · usta · wołać/nazywać · i wywyższenie / pochwała · pod/zamiast · język",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.66.18",
+      "verseId": "PSA.66.18",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אָוֶן אִם רָאִיתִי בְלִבִּי לֹא יִשְׁמַע אֲדֹנָי",
+      "transliteration": "’āwen ’im rā’îtî vəlibî lō yišma‘ ’ădōnāy",
+      "literalGloss": "nieprawość · jeśli · widzieć · w serce · nie · słuchać/słyszeć · Pan",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.66.19",
+      "verseId": "PSA.66.19",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אָכֵן שָׁמַע אֱלֹהִים הִקְשִׁיב בְּקוֹל תְּפִלָּתִי",
+      "transliteration": "’āḵēn šāma‘ ’ĕlōhîm hiqšîv bəqôl təfilātî",
+      "literalGloss": "zaprawdę/jednak · słuchać/słyszeć · Bóg · uważnie słuchać/zważać · w głos · modlitwa",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.66.20",
+      "verseId": "PSA.66.20",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בָּרוּךְ אֱלֹהִים אֲשֶׁר לֹא הֵסִיר תְּפִלָּתִי וְחַסְדּוֹ מֵאִתִּי",
+      "transliteration": "bārûḵ ’ĕlōhîm ’ăšer lō hēsîr təfilātî wəḥasdô mē’itî",
+      "literalGloss": "błogosławić · Bóg · który/że · nie · odstąpić · modlitwa · i łaska/miłosierdzie · z z/u",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Psalm 66 łączy dziękczynienie całego ludu za wielkie dzieła Wyjścia i przejścia przez Morze Czerwone oraz Jordan (w. 6) z osobistym świadectwem ocalonego człowieka (w. 13–20)."
+    },
+    {
+      "number": 2,
+      "verse": 7,
+      "text": "Hebrajskie Ketiv/Qere: Ketiv ירימו (hifil) vs Qere יָרוּמוּ (qal, „niech się nie wynoszą”), przyjęte zgodnie z WLC."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa66.baesz_ubamajim",
+      "term": "בָּאנוּ־בָאֵשׁ וּבַמַּיִם וַתּוֹצִיאֵנוּ לָרְוָיָה (przeszliśmy przez ogień i wodę ku obfitości)",
+      "verseRefs": [
+        "PSA.66.10",
+        "PSA.66.12",
+        "PSA.66.18"
+      ],
+      "summary": "Obraz przetapiania srebra (w. 10) i przejścia przez skrajne żywioły ognia i wody (w. 12) nie oznacza, że Bóg porzucił Swój lud, lecz że oczyszcza go i przeprowadza do „obfitości / przestrzeni wolności” (לָרְוָיָה). Werset 18 przypomina z kolei o spójności moralnej modlitwy: Bóg nie akceptuje świadomie pielęgnowanego grzechu w sercu."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.66.7.kq",
+      "verseId": "PSA.66.7",
+      "title": "Ps 66,7: Ketiv ירימו vs Qere יָרוּמוּ",
+      "note": "WLC/OSHB notuje Ketiv ירימו oraz Qere יָרוּמוּ („niech się nie wywyższają / nie podnoszą głowy”). Przekład BCC oddaje brzmienie Qere z WLC."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.66.1-20",
+      "verseRange": "1–20",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Gdy patrzysz wstecz na trudną próbę „ognia i wody”, przez którą Bóg Cię przeprowadził, komu możesz dziś ze szczerą wdzięcznością opowiedzieć, „co Bóg uczynił dla Twojej duszy”?",
+      "guidance": "Psalm 66 uczy pamięci wdzięczności: w czasie próby łatwo składać obietnice, ale prawdziwa dojrzałość wiary polega na tym, by po ocaleniu wrócić do Boga z dziękczynieniem i świadectwem dla innych.",
+      "prayerFocus": "Błogosławiony jesteś, Boże, bo nie odrzuciłeś mojej modlitwy ani nie oddaliłeś ode mnie Swojej łaski! Oczyść moje serce z wszelkiej nieprawości i uczyń mnie wdzięcznym świadkiem Twoich dzieł."
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 58",
+  "chapter": 58,
+  "chapterTitle": "Psalm 58",
+  "expectedVerseCount": 11,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Na melodię „Nie niszcz” (Al-Taszchet). Pieśń (miktam) Dawida.",
+    "hebrewFocus": "לַמְנַצֵּחַ אַל תַּשְׁחֵת לְדָוִד מִכְתָּם",
+    "transliteration": "lamnaṣēaḥ ’al tašḥēt lədāwid miḵtām",
+    "literalGloss": "do prowadzący chór · Al-Taszchet (nie niszcz) · Al-Taszchet (nie niszcz) · do Dawid · miktam (pieśń)",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Oskarżenie niesprawiedliwych sędziów i zatwardziałych w złu",
+      "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Wezwanie sprawiedliwego sądu Bożego — jest Bóg, który sądzi na ziemi",
+      "startVerse": 6,
+      "endVerse": 11
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.58.1",
+      "number": 1,
+      "text": "Czy naprawdę w milczeniu wydajecie sprawiedliwe wyroki? Czy uczciwie sądzicie, synowie ludzcy?",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.58.1"
+      ],
+      "variants": [
+        "variant.PSA.58.1.elem"
+      ],
+      "studyRefs": [
+        "study.psa58.jesz_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.58.1-11"
+      ],
+      "pericope": "Oskarżenie niesprawiedliwych sędziów i zatwardziałych w złu",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.58.2",
+      "number": 2,
+      "text": "Przeciwnie — w sercu knujecie nieprawość, a na ziemi wasze ręce odważają przemoc!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.58.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa58.jesz_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.58.1-11"
+      ],
+      "pericope": "Oskarżenie niesprawiedliwych sędziów i zatwardziałych w złu"
+    },
+    {
+      "id": "PSA.58.3",
+      "number": 3,
+      "text": "Niegodziwi od łona matki zeszli na bezdroża; od urodzenia błądzą ci, którzy mówią kłamstwo.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.58.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa58.jesz_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.58.1-11"
+      ],
+      "pericope": "Oskarżenie niesprawiedliwych sędziów i zatwardziałych w złu"
+    },
+    {
+      "id": "PSA.58.4",
+      "number": 4,
+      "text": "Jad w nich jest jak jad węża — są jak głucha żmija, która zatyka swoje ucho,",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.58.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa58.jesz_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.58.1-11"
+      ],
+      "pericope": "Oskarżenie niesprawiedliwych sędziów i zatwardziałych w złu"
+    },
+    {
+      "id": "PSA.58.5",
+      "number": 5,
+      "text": "aby nie słyszeć głosu zaklinaczy ani najbieglejszego mistrza zaklęć.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.58.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa58.jesz_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.58.1-11"
+      ],
+      "pericope": "Oskarżenie niesprawiedliwych sędziów i zatwardziałych w złu"
+    },
+    {
+      "id": "PSA.58.6",
+      "number": 6,
+      "text": "Boże, wyłam zęby w ich ustach! Skrusz kły młodych lwów, PANIE!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.58.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa58.jesz_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.58.1-11"
+      ],
+      "pericope": "Wezwanie sprawiedliwego sądu Bożego — jest Bóg, który sądzi na ziemi",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.58.7",
+      "number": 7,
+      "text": "Niech rozpłyną się jak wody, które uciekają; gdy napnie swoje strzały, niech zostaną stępione!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.58.7"
+      ],
+      "variants": [
+        "variant.PSA.58.7.kq"
+      ],
+      "studyRefs": [
+        "study.psa58.jesz_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.58.1-11"
+      ],
+      "pericope": "Wezwanie sprawiedliwego sądu Bożego — jest Bóg, który sądzi na ziemi",
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.58.8",
+      "number": 8,
+      "text": "Niech będą jak ślimak, który pełznąc się rozpływa, jak poroniony płód, który nie ujrzał słońca!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.58.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa58.jesz_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.58.1-11"
+      ],
+      "pericope": "Wezwanie sprawiedliwego sądu Bożego — jest Bóg, który sądzi na ziemi"
+    },
+    {
+      "id": "PSA.58.9",
+      "number": 9,
+      "text": "Zanim wasze kotły poczują żar głogu — czy zielonego, czy płonącego — wicher porwie go precz!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.58.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa58.jesz_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.58.1-11"
+      ],
+      "pericope": "Wezwanie sprawiedliwego sądu Bożego — jest Bóg, który sądzi na ziemi"
+    },
+    {
+      "id": "PSA.58.10",
+      "number": 10,
+      "text": "Uradowa się sprawiedliwy, gdy ujrzy sprawiedliwą odpłatę; obmyje swoje stopy we krwi niegodziwego.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.58.10"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa58.jesz_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.58.1-11"
+      ],
+      "pericope": "Wezwanie sprawiedliwego sądu Bożego — jest Bóg, który sądzi na ziemi",
+      "footnoteRef": 3
+    },
+    {
+      "id": "PSA.58.11",
+      "number": 11,
+      "text": "I powie człowiek: „Zaprawdę, jest owoc dla sprawiedliwego; zaprawdę, jest Bóg, który sądzi na ziemi!”",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.58.11"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa58.jesz_elohim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.58.1-11"
+      ],
+      "pericope": "Wezwanie sprawiedliwego sądu Bożego — jest Bóg, który sądzi na ziemi"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.58.0",
+      "verseId": "PSA.58.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ אַל תַּשְׁחֵת לְדָוִד מִכְתָּם",
+      "transliteration": "lamnaṣēaḥ ’al tašḥēt lədāwid miḵtām",
+      "literalGloss": "do prowadzący chór · Al-Taszchet (nie niszcz) · Al-Taszchet (nie niszcz) · do Dawid · miktam (pieśń)",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.58.1",
+      "verseId": "PSA.58.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הַאֻמְנָם אֵלֶם צֶדֶק תְּדַבֵּרוּן מֵישָׁרִים תִּשְׁפְּטוּ בְּנֵי אָדָם",
+      "transliteration": "ha’umnām ’ēlem ṣedeq tədabērûn mêšārîm tišpəṭû bənê ’ādām",
+      "literalGloss": "czy naprawdę? · milczenie · sprawiedliwość · mówić · prawość/sprawiedliwość · sądzić · syn · człowiek (Adam)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.58.2",
+      "verseId": "PSA.58.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַף בְּלֵב עוֹלֹת תִּפְעָלוּן בָּאָרֶץ חֲמַס יְדֵיכֶם תְּפַלֵּסוּן",
+      "transliteration": "’af bəlēv ‘ôlōt tif‘ālûn bā’āreṣ ḥămas yədêḵem təfalēsûn",
+      "literalGloss": "także · w serce · nieprawość/krzywda · czynić/działać · w ziemia/kraj · przemoc/bezprawie · ręka · odważyć / przygotować drogę",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.58.3",
+      "verseId": "PSA.58.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "זֹרוּ רְשָׁעִים מֵרָחֶם תָּעוּ מִבֶּטֶן דֹּבְרֵי כָזָב",
+      "transliteration": "zōrû rəšā‘îm mērāḥem tā‘û mibeṭen dōvərê ḵāzāv",
+      "literalGloss": "obcy / cudzy · bezbożny · z łono matki · błądzić · z łono/brzuch · mówić · kłamstwo/fałsz",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.58.4",
+      "verseId": "PSA.58.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "חֲמַת לָמוֹ כִּדְמוּת חֲמַת נָחָשׁ כְּמוֹ פֶתֶן חֵרֵשׁ יַאְטֵם אָזְנוֹ",
+      "transliteration": "ḥămat lāmô kidmût ḥămat nāḥāš kəmô feten ḥērēš ya’ṭēm ’āzənô",
+      "literalGloss": "zapalczywość/gniew · do · jak podobieństwo · zapalczywość/gniew · wąż · jak · żmija / kobra · głuchy · zatykać / zamykać · ucho",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.58.5",
+      "verseId": "PSA.58.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֲשֶׁר לֹא יִשְׁמַע לְקוֹל מְלַחֲשִׁים חוֹבֵר חֲבָרִים מְחֻכָּם",
+      "transliteration": "’ăšer lō yišma‘ ləqôl məlaḥăšîm ḥôvēr ḥăvārîm məḥukām",
+      "literalGloss": "który/że · nie · słuchać/słyszeć · do głos · szeptać · zaklinacz · zaklęcie · uczynić mądrym",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.58.6",
+      "verseId": "PSA.58.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֱלֹהִים הֲרָס שִׁנֵּימוֹ בְּפִימוֹ מַלְתְּעוֹת כְּפִירִים נְתֹץ יְהוָה",
+      "transliteration": "’ĕlōhîm hărās šinêmô bəfîmô maltə‘ôt kəfîrîm nətōṣ YHWH",
+      "literalGloss": "Bóg · zburzyć · ząb · w usta · kieł / ząb · młody lew · zburzyć / obalić · JHWH (PAN)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.58.7",
+      "verseId": "PSA.58.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִמָּאֲסוּ כְמוֹ מַיִם יִתְהַלְּכוּ לָמוֹ יִדְרֹךְ חִצָּיו כְּמוֹ יִתְמֹלָלוּ",
+      "transliteration": "yimā’ăsû ḵəmô mayim yithaləḵû lāmô yidrōḵ ḥiṣāyw kəmô yitmōlālû",
+      "literalGloss": "odrzucić/gardzić · jak · woda · iść/chodzić · do · deptać · strzała · jak · zwiędnąć / zostać ściętym",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb; Ketiv חצו / Qere חִצָּיו)"
+    },
+    {
+      "id": "original.PSA.58.8",
+      "verseId": "PSA.58.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כְּמוֹ שַׁבְּלוּל תֶּמֶס יַהֲלֹךְ נֵפֶל אֵשֶׁת בַּל חָזוּ שָׁמֶשׁ",
+      "transliteration": "kəmô šabəlûl temes yahălōḵ nēfel ’ēšet bal ḥāzû šāmeš",
+      "literalGloss": "jak · ślimak · rozpływanie się · iść/chodzić · poroniony płód · kobieta/żona · nie/oby nie · oglądać/patrzeć · słońce",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.58.9",
+      "verseId": "PSA.58.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בְּטֶרֶם יָבִינוּ סִּירֹתֵיכֶם אָטָד כְּמוֹ חַי כְּמוֹ חָרוֹן יִשְׂעָרֶנּוּ",
+      "transliteration": "bəṭerem yāvînû sîrōtêḵem ’āṭād kəmô ḥay kəmô ḥārôn yiś‘ārenû",
+      "literalGloss": "w zanim · rozumieć · kocioł / garnek · cierń / głóg · jak · żywy/życie · jak · żar gniewu · szaleć jak burza",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.58.10",
+      "verseId": "PSA.58.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִשְׂמַח צַדִּיק כִּי חָזָה נָקָם פְּעָמָיו יִרְחַץ בְּדַם הָרָשָׁע",
+      "transliteration": "yiśmaḥ ṣadîq kî ḥāzâ nāqām pə‘āmāyw yirḥaṣ bədam hārāšā‘",
+      "literalGloss": "radować się/cieszyć · sprawiedliwy · bo/że/gdy · oglądać/patrzeć · pomsta / sprawiedliwa odpłata · krok/stopa · myć · w krew · bezbożny",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.58.11",
+      "verseId": "PSA.58.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְיֹאמַר אָדָם אַךְ פְּרִי לַצַּדִּיק אַךְ יֵשׁ אֱלֹהִים שֹׁפְטִים בָּאָרֶץ",
+      "transliteration": "wəyōmar ’ādām ’aḵ pərî laṣadîq ’aḵ yēš ’ĕlōhîm šōfəṭîm bā’āreṣ",
+      "literalGloss": "i mówić/rzec · człowiek (Adam) · zaiste/tylko · owoc · do sprawiedliwy · zaiste/tylko · jest · Bóg · sądzić · w ziemia/kraj",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Hebrajskie אֵלֶם w WLC znaczy „milczenie / niemota” (zob. wariant אֵלִים „możni / władcy” w Warstwie III). Psalm jest gwałtownym wołaniem pokrzywdzonego przeciw skorumpowanemu wymiarowi sprawiedliwości."
+    },
+    {
+      "number": 2,
+      "verse": 7,
+      "text": "Hebrajskie Ketiv/Qere: Ketiv חצו („jego strzała”) vs Qere חִצָּיו („jego strzały”), przyjęte zgodnie z WLC."
+    },
+    {
+      "number": 3,
+      "verse": 10,
+      "text": "Dramatyczna, starożytna obrazowość wojenna w. 6–10 oddaje sprawę bezprawia wyłącznie w ręce Boga (nie jest wezwaniem do prywatnej zemsty). Celem psalmu jest moralne zadośćuczynienie i pewność z w. 11: „Jest Bóg, który sądzi na ziemi”."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa58.jesz_elohim",
+      "term": "אַךְ־יֵשׁ אֱלֹהִים שֹׁפְטִים בָּאָרֶץ (Zaprawdę, jest Bóg, który sądzi na ziemi!)",
+      "verseRefs": [
+        "PSA.58.1",
+        "PSA.58.11"
+      ],
+      "summary": "Psalm 58 zamyka klamrą pytanie o sprawiedliwość: wobec ludzkich sędziów, którzy „odważają przemoc” (w. 2), jedyną ostateczną gwarancją moralnego ładu jest żywy Bóg, który widzi i sądzi na ziemi (w. 11)."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.58.1.elem",
+      "verseId": "PSA.58.1",
+      "title": "Ps 58,1 (MT 58,2): WLC אֵלֶם („w milczeniu”) vs poprawka wokalizacji אֵלִים („możni / władcy”)",
+      "note": "Tekst masorecki WLC wokalizuje spółgłoski אלם jako אֵלֶם („milczenie”, ironicznie: „czy naprawdę w milczeniu wydajecie sprawiedliwe wyroki?”). Wielu biblistów proponuje wokalizację אֵלִים („możni / władcy / sędziowie”). Przekład BCC zachowuje wokalizację WLC z wyjaśnieniem obu odczytów."
+    },
+    {
+      "id": "variant.PSA.58.7.kq",
+      "verseId": "PSA.58.7",
+      "title": "Ps 58,7 (MT 58,8): Ketiv חצו vs Qere חִצָּיו",
+      "note": "Ketiv חצו („jego strzała”) vs masoreckie Qere חִצָּיו („jego strzały”). Przekład BCC oddaje Qere z WLC: „gdy napnie swoje strzały”."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.58.1-11",
+      "verseRange": "1–11",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Jak chronisz swoje serce przed cynizmem i żądzą odwetu, gdy widzisz jawną niesprawiedliwość — oddając sąd w ręce Boga, który „sądzi na ziemi”?",
+      "guidance": "Psalm 58 przypomina, że Bóg nie jest obojętny wobec nadużyć władzy i krzywdy słabych. Oddanie sądu Bogu pozwala zachować własne serce w prawości bez wchodzenia na drogę przemocy.",
+      "prayerFocus": "Boże sprawiedliwy, Ty widzisz każdą krzywdę na ziemi. Strzeż mnie od znieczulenia na zło i od chęci osobistego odwetu; naucz mnie czynić dobro w pewności Twojego sprawiedliwego sądu."
+    }
+  ]
+}

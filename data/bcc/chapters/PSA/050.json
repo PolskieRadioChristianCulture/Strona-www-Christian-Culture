@@ -1,0 +1,735 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 50",
+  "chapter": 50,
+  "chapterTitle": "Psalm 50",
+  "expectedVerseCount": 23,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Psalm Asafa.",
+    "hebrewFocus": "מִזְמוֹר לְאָסָף",
+    "transliteration": "mizmôr lə’āsāf",
+    "literalGloss": "psalm/pieśń · do Asaf",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Bóg zwołuje niebo i ziemię na sąd przymierza",
+      "startVerse": 1,
+      "endVerse": 6
+    },
+    {
+      "title": "Prawdziwa cześć — ofiara dziękczynienia i wołanie w ucisku",
+      "startVerse": 7,
+      "endVerse": 15
+    },
+    {
+      "title": "Ostrzeżenie przed obłudą i wezwanie do prawego życia",
+      "startVerse": 16,
+      "endVerse": 23
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.50.1",
+      "number": 1,
+      "text": "Bóg, Bóg PAN przemówił i wezwał ziemię od wschodu słońca aż po jego zachód.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.50.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa50.zoweach_todah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.50.1-23"
+      ],
+      "pericope": "Bóg zwołuje niebo i ziemię na sąd przymierza",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.50.2",
+      "number": 2,
+      "text": "Z Syjonu, korony piękna, zajaśniał Bóg.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.50.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa50.zoweach_todah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.50.1-23"
+      ],
+      "pericope": "Bóg zwołuje niebo i ziemię na sąd przymierza"
+    },
+    {
+      "id": "PSA.50.3",
+      "number": 3,
+      "text": "Nadchodzi nasz Bóg i nie będzie milczał; przed Nim pożerający ogień, a wokół Niego szaleje potężna nawałnica.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.50.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa50.zoweach_todah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.50.1-23"
+      ],
+      "pericope": "Bóg zwołuje niebo i ziemię na sąd przymierza"
+    },
+    {
+      "id": "PSA.50.4",
+      "number": 4,
+      "text": "Wzywa niebiosa z wysoka i ziemię, aby osądzić Swój lud:",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.50.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa50.zoweach_todah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.50.1-23"
+      ],
+      "pericope": "Bóg zwołuje niebo i ziemię na sąd przymierza"
+    },
+    {
+      "id": "PSA.50.5",
+      "number": 5,
+      "text": "„Zgromadźcie Mi Moich wiernych, którzy zawarli ze Mną przymierze przy ofierze!”",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.50.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa50.zoweach_todah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.50.1-23"
+      ],
+      "pericope": "Bóg zwołuje niebo i ziemię na sąd przymierza"
+    },
+    {
+      "id": "PSA.50.6",
+      "number": 6,
+      "text": "Niebiosa ogłaszają Jego sprawiedliwość, bo sam Bóg jest Sędzią. Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.50.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa50.zoweach_todah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.50.1-23"
+      ],
+      "pericope": "Bóg zwołuje niebo i ziemię na sąd przymierza"
+    },
+    {
+      "id": "PSA.50.7",
+      "number": 7,
+      "text": "„Słuchaj, Mój ludu, a przemówię; Izraelu, będę świadczył przeciw tobie — Ja jestem Bogiem, twoim Bogiem!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.50.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa50.zoweach_todah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.50.1-23"
+      ],
+      "pericope": "Prawdziwa cześć — ofiara dziękczynienia i wołanie w ucisku",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.50.8",
+      "number": 8,
+      "text": "Nie za twoje ofiary cię karcę, bo twoje całopalenia są nieustannie przede Mną.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.50.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa50.zoweach_todah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.50.1-23"
+      ],
+      "pericope": "Prawdziwa cześć — ofiara dziękczynienia i wołanie w ucisku"
+    },
+    {
+      "id": "PSA.50.9",
+      "number": 9,
+      "text": "Nie wezmę cielca z twojego domu ani kozłów z twoich zagród,",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.50.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa50.zoweach_todah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.50.1-23"
+      ],
+      "pericope": "Prawdziwa cześć — ofiara dziękczynienia i wołanie w ucisku"
+    },
+    {
+      "id": "PSA.50.10",
+      "number": 10,
+      "text": "bo Moja jest wszelka zwierzyna leśna i bydło na tysiącach gór.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.50.10"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa50.zoweach_todah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.50.1-23"
+      ],
+      "pericope": "Prawdziwa cześć — ofiara dziękczynienia i wołanie w ucisku"
+    },
+    {
+      "id": "PSA.50.11",
+      "number": 11,
+      "text": "Znam każde ptactwo górskie, a to, co porusza się na polach, jest ze Mną.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.50.11"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa50.zoweach_todah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.50.1-23"
+      ],
+      "pericope": "Prawdziwa cześć — ofiara dziękczynienia i wołanie w ucisku"
+    },
+    {
+      "id": "PSA.50.12",
+      "number": 12,
+      "text": "Gdybym był głodny, nie mówiłbym ci o tym, bo Mój jest cały świat i wszystko, co go napełnia.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.50.12"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa50.zoweach_todah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.50.1-23"
+      ],
+      "pericope": "Prawdziwa cześć — ofiara dziękczynienia i wołanie w ucisku"
+    },
+    {
+      "id": "PSA.50.13",
+      "number": 13,
+      "text": "Czyż jadam mięso byków albo piję krew kozłów?",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.50.13"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa50.zoweach_todah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.50.1-23"
+      ],
+      "pericope": "Prawdziwa cześć — ofiara dziękczynienia i wołanie w ucisku"
+    },
+    {
+      "id": "PSA.50.14",
+      "number": 14,
+      "text": "Złóż Bogu ofiarę dziękczynienia i wypełnij Najwyższemu swoje śluby!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.50.14"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa50.zoweach_todah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.50.1-23"
+      ],
+      "pericope": "Prawdziwa cześć — ofiara dziękczynienia i wołanie w ucisku"
+    },
+    {
+      "id": "PSA.50.15",
+      "number": 15,
+      "text": "I wzywaj Mnie w dniu ucisku — wyrwę cię, a ty Mnie uwielbisz!”",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.50.15"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa50.zoweach_todah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.50.1-23"
+      ],
+      "pericope": "Prawdziwa cześć — ofiara dziękczynienia i wołanie w ucisku",
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.50.16",
+      "number": 16,
+      "text": "Lecz do niegodziwego Bóg mówi: „Jakie masz prawo rozpowiadać o Moich ustawach i brać Moje przymierze na swoje usta,",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.50.16"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa50.zoweach_todah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.50.1-23"
+      ],
+      "pericope": "Ostrzeżenie przed obłudą i wezwanie do prawego życia",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.50.17",
+      "number": 17,
+      "text": "skoro znienawidziłeś pouczenie i Moje słowa rzuciłeś za siebie?",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.50.17"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa50.zoweach_todah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.50.1-23"
+      ],
+      "pericope": "Ostrzeżenie przed obłudą i wezwanie do prawego życia"
+    },
+    {
+      "id": "PSA.50.18",
+      "number": 18,
+      "text": "Gdy widziałeś złodzieja, chętnie się z nim bratałeś, a z cudzołożnikami masz swój udział.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.50.18"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa50.zoweach_todah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.50.1-23"
+      ],
+      "pericope": "Ostrzeżenie przed obłudą i wezwanie do prawego życia"
+    },
+    {
+      "id": "PSA.50.19",
+      "number": 19,
+      "text": "Swoje usta puszczasz na zło, a twój język splata podstęp.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.50.19"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa50.zoweach_todah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.50.1-23"
+      ],
+      "pericope": "Ostrzeżenie przed obłudą i wezwanie do prawego życia"
+    },
+    {
+      "id": "PSA.50.20",
+      "number": 20,
+      "text": "Siadasz i obmawiasz swojego brata, na syna swojej matki rzucasz zniewagę.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.50.20"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa50.zoweach_todah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.50.1-23"
+      ],
+      "pericope": "Ostrzeżenie przed obłudą i wezwanie do prawego życia"
+    },
+    {
+      "id": "PSA.50.21",
+      "number": 21,
+      "text": "Czyniłeś to, a Ja milczałem — więc myślałeś, że jestem taki jak ty! Skarcę cię i postawię to wszystko przed twoimi oczami!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.50.21"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa50.zoweach_todah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.50.1-23"
+      ],
+      "pericope": "Ostrzeżenie przed obłudą i wezwanie do prawego życia"
+    },
+    {
+      "id": "PSA.50.22",
+      "number": 22,
+      "text": "Zrozumcie to wreszcie, wy, którzy zapominacie o Bogu, abym nie rozszarpał — i nie będzie nikogo, kto by uratował!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.50.22"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa50.zoweach_todah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.50.1-23"
+      ],
+      "pericope": "Ostrzeżenie przed obłudą i wezwanie do prawego życia"
+    },
+    {
+      "id": "PSA.50.23",
+      "number": 23,
+      "text": "Kto składa ofiarę dziękczynienia, ten oddaje Mi cześć, a temu, kto strzeże prawej drogi, ukażę zbawienie Boże!”",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.50.23"
+      ],
+      "variants": [
+        "variant.PSA.50.23.sam_derech"
+      ],
+      "studyRefs": [
+        "study.psa50.zoweach_todah"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.50.1-23"
+      ],
+      "pericope": "Ostrzeżenie przed obłudą i wezwanie do prawego życia"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.50.0",
+      "verseId": "PSA.50.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִזְמוֹר לְאָסָף",
+      "transliteration": "mizmôr lə’āsāf",
+      "literalGloss": "psalm/pieśń · do Asaf",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.50.1",
+      "verseId": "PSA.50.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֵל אֱלֹהִים יְהוָה דִּבֶּר וַיִּקְרָא אָרֶץ מִמִּזְרַח שֶׁמֶשׁ עַד מְבֹאוֹ",
+      "transliteration": "’ēl ’ĕlōhîm YHWH diber wayiqrā ’āreṣ mimizraḥ šemeš ‘ad məvōô",
+      "literalGloss": "Bóg/bóg · Bóg · JHWH (PAN) · mówić · i wołać/nazywać · ziemia/kraj · z wschód słońca · słońce · aż do · zachód słońca",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.50.2",
+      "verseId": "PSA.50.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִצִּיּוֹן מִכְלַל יֹפִי אֱלֹהִים הוֹפִיעַ",
+      "transliteration": "miṣiyôn miḵlal yōfî ’ĕlōhîm hôfîa‘",
+      "literalGloss": "z Syjon · korona / doskonałość · piękność / uroda · Bóg · zajaśnieć / ukazać się",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.50.3",
+      "verseId": "PSA.50.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יָבֹא אֱלֹהֵינוּ וְאַל יֶחֱרַשׁ אֵשׁ לְפָנָיו תֹּאכֵל וּסְבִיבָיו נִשְׂעֲרָה מְאֹד",
+      "transliteration": "yāvō ’ĕlōhênû wə’al yeḥĕraš ’ēš ləfānāyw tōḵēl ûsəvîvāyw niś‘ărâ mə’ōd",
+      "literalGloss": "wchodzić/przychodzić · Bóg · i nie (zakaz) · milczeć/być głuchym · ogień · do oblicze/przed · jeść · i wokół · szaleć jak burza · bardzo",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.50.4",
+      "verseId": "PSA.50.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִקְרָא אֶל הַשָּׁמַיִם מֵעָל וְאֶל הָאָרֶץ לָדִין עַמּוֹ",
+      "transliteration": "yiqrā ’el hašāmayim mē‘āl wə’el hā’āreṣ lādîn ‘amô",
+      "literalGloss": "wołać/nazywać · do/ku · niebo · z w górze / z wysoka · i do/ku · ziemia/kraj · do sądzić · lud",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.50.5",
+      "verseId": "PSA.50.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אִסְפוּ לִי חֲסִידָי כֹּרְתֵי בְרִיתִי עֲלֵי זָבַח",
+      "transliteration": "’isfû lî ḥăsîdāy kōrətê vərîtî ‘ălê zāvaḥ",
+      "literalGloss": "zebrać/zabrać · do · wierny/pobożny · odciąć/zawrzeć (przymierze) · przymierze · na/nad · ofiara",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.50.6",
+      "verseId": "PSA.50.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַיַּגִּידוּ שָׁמַיִם צִדְקוֹ כִּי אֱלֹהִים שֹׁפֵט הוּא סֶלָה",
+      "transliteration": "wayagîdû šāmayim ṣidqô kî ’ĕlōhîm šōfēṭ hû selâ",
+      "literalGloss": "i oznajmić · niebo · sprawiedliwość · bo/że/gdy · Bóg · sądzić · on/ona/to · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.50.7",
+      "verseId": "PSA.50.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שִׁמְעָה עַמִּי וַאֲדַבֵּרָה יִשְׂרָאֵל וְאָעִידָה בָּךְ אֱלֹהִים אֱלֹהֶיךָ אָנֹכִי",
+      "transliteration": "šim‘â ‘amî wa’ădabērâ yiśrā’ēl wə’ā‘îdâ bāḵ ’ĕlōhîm ’ĕlōhêḵā ’ānōḵî",
+      "literalGloss": "słuchać/słyszeć · lud · i mówić · Izrael · i świadczyć · w · Bóg · Bóg · ja",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.50.8",
+      "verseId": "PSA.50.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לֹא עַל זְבָחֶיךָ אוֹכִיחֶךָ וְעוֹלֹתֶיךָ לְנֶגְדִּי תָמִיד",
+      "transliteration": "lō ‘al zəvāḥêḵā ’ôḵîḥeḵā wə‘ôlōtêḵā lənegdî tāmîd",
+      "literalGloss": "nie · na/nad · ofiara · karcić · i ofiara całopalna · do przed · nieustannie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.50.9",
+      "verseId": "PSA.50.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לֹא אֶקַּח מִבֵּיתְךָ פָר מִמִּכְלְאֹתֶיךָ עַתּוּדִים",
+      "transliteration": "lō ’eqaḥ mibêtəḵā fār mimiḵlə’ōtêḵā ‘atûdîm",
+      "literalGloss": "nie · brać · z dom · cielec · z zagroda · kozioł",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.50.10",
+      "verseId": "PSA.50.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי לִי כָל חַיְתוֹ יָעַר בְּהֵמוֹת בְּהַרְרֵי אָלֶף",
+      "transliteration": "kî lî ḵāl ḥaytô yā‘ar bəhēmôt bəharrê ’ālef",
+      "literalGloss": "bo/że/gdy · do · wszystko/każdy · żywy/życie · las · bydło/zwierzę · w góra · tysiąc",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.50.11",
+      "verseId": "PSA.50.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יָדַעְתִּי כָּל עוֹף הָרִים וְזִיז שָׂדַי עִמָּדִי",
+      "transliteration": "yāda‘tî kāl ‘ôf hārîm wəzîz śāday ‘imādî",
+      "literalGloss": "wiedzieć/poznać · wszystko/każdy · ptak · góra · i zwierzyna polna · pole · ze mną/przy mnie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.50.12",
+      "verseId": "PSA.50.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אִם אֶרְעַב לֹא אֹמַר לָךְ כִּי לִי תֵבֵל וּמְלֹאָהּ",
+      "transliteration": "’im ’er‘av lō ’ōmar lāḵ kî lî tēvēl ûməlō’āh",
+      "literalGloss": "jeśli · łaknąć/być głodnym · nie · mówić/rzec · do · bo/że/gdy · do · świat/okrąg ziemi · i pełnia/to co napełnia",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.50.13",
+      "verseId": "PSA.50.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הַאוֹכַל בְּשַׂר אַבִּירִים וְדַם עַתּוּדִים אֶשְׁתֶּה",
+      "transliteration": "haôḵal bəśar ’abîrîm wədam ‘atûdîm ’ešteh",
+      "literalGloss": "jeść · ciało · mocarny/byk · i krew · kozioł · pić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.50.14",
+      "verseId": "PSA.50.14",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "זְבַח לֵאלֹהִים תּוֹדָה וְשַׁלֵּם לְעֶלְיוֹן נְדָרֶיךָ",
+      "transliteration": "zəvaḥ lēlōhîm tôdâ wəšalēm lə‘elyôn nədārêḵā",
+      "literalGloss": "składać ofiarę · do Bóg · dziękczynienie · i oddać/zapłacić · do Najwyższy · ślub/przyrzeczenie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.50.15",
+      "verseId": "PSA.50.15",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וּקְרָאֵנִי בְּיוֹם צָרָה אֲחַלֶּצְךָ וּתְכַבְּדֵנִי",
+      "transliteration": "ûqərā’ēnî bəyôm ṣārâ ’ăḥaleṣḵā ûtəḵabədēnî",
+      "literalGloss": "i wołać/nazywać · w dzień · ucisk · wyrwać/ocalić · i szanować/czcić/być ciężkim",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.50.16",
+      "verseId": "PSA.50.16",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְלָרָשָׁע אָמַר אֱלֹהִים מַה לְּךָ לְסַפֵּר חֻקָּי וַתִּשָּׂא בְרִיתִי עֲלֵי פִיךָ",
+      "transliteration": "wəlārāšā‘ ’āmar ’ĕlōhîm ma ləḵā ləsapēr ḥuqāy watiśā vərîtî ‘ălê fîḵā",
+      "literalGloss": "i do bezbożny · mówić/rzec · Bóg · co? · do · do pisarz · ustawa · i nieść/podnosić · przymierze · na/nad · usta",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.50.17",
+      "verseId": "PSA.50.17",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְאַתָּה שָׂנֵאתָ מוּסָר וַתַּשְׁלֵךְ דְּבָרַי אַחֲרֶיךָ",
+      "transliteration": "wə’atâ śānētā mûsār watašlēḵ dəvāray ’aḥărêḵā",
+      "literalGloss": "i ty · nienawidzić · karność / pouczenie · i rzucić · słowo/sprawa · po/za",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.50.18",
+      "verseId": "PSA.50.18",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אִם רָאִיתָ גַנָּב וַתִּרֶץ עִמּוֹ וְעִם מְנָאֲפִים חֶלְקֶךָ",
+      "transliteration": "’im rā’îtā ganāv watireṣ ‘imô wə‘im mənā’ăfîm ḥelqeḵā",
+      "literalGloss": "jeśli · widzieć · złodziej · i upodobać sobie/zechcieć · z/u · i z/u · cudzołożnik · dział",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.50.19",
+      "verseId": "PSA.50.19",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "פִּיךָ שָׁלַחְתָּ בְרָעָה וּלְשׁוֹנְךָ תַּצְמִיד מִרְמָה",
+      "transliteration": "pîḵā šālaḥtā vərā‘â ûləšônəḵā taṣmîd mirmâ",
+      "literalGloss": "usta · posyłać · w zło/zły · i język · splatać / zaprzęgać · podstęp",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.50.20",
+      "verseId": "PSA.50.20",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תֵּשֵׁב בְּאָחִיךָ תְדַבֵּר בְּבֶן אִמְּךָ תִּתֶּן דֹּפִי",
+      "transliteration": "tēšēv bə’āḥîḵā tədabēr bəven ’iməḵā titen dōfî",
+      "literalGloss": "mieszkać/siedzieć · w brat · mówić · w syn · matka · dawać · hańba / zniewaga",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.50.21",
+      "verseId": "PSA.50.21",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֵלֶּה עָשִׂיתָ וְהֶחֱרַשְׁתִּי דִּמִּיתָ הֱיוֹת אֶהְיֶה כָמוֹךָ אוֹכִיחֲךָ וְאֶעֶרְכָה לְעֵינֶיךָ",
+      "transliteration": "’ēleh ‘āśîtā wəheḥĕraštî dimîtā hĕyôt ’ehyeh ḵāmôḵā ’ôḵîḥăḵā wə’e‘erḵâ lə‘ênêḵā",
+      "literalGloss": "ci/te · czynić/robić · i milczeć/być głuchym · rozważać / wyobrażać sobie · być/stać się · być/stać się · jak · karcić · i przedkładać/ustawiać · do oko",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.50.22",
+      "verseId": "PSA.50.22",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בִּינוּ נָא זֹאת שֹׁכְחֵי אֱלוֹהַּ פֶּן אֶטְרֹף וְאֵין מַצִּיל",
+      "transliteration": "bînû nā zōt šōḵəḥê ’ĕlôah pen ’eṭrōf wə’ên maṣîl",
+      "literalGloss": "rozumieć · proszę · ta/to · zapomnieć · Bóg (Eloah) · aby nie · rozszarpać · i nie ma · ratować",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.50.23",
+      "verseId": "PSA.50.23",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "זֹבֵחַ תּוֹדָה יְכַבְּדָנְנִי וְשָׂם דֶּרֶךְ אַרְאֶנּוּ בְּיֵשַׁע אֱלֹהִים",
+      "transliteration": "zōvēaḥ tôdâ yəḵabədānənî wəśām dereḵ ’ar’enû bəyēša‘ ’ĕlōhîm",
+      "literalGloss": "składać ofiarę · dziękczynienie · szanować/czcić/być ciężkim · i kłaść/ustanowić · droga · widzieć · w zbawienie/ratunek · Bóg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Psalm 50 jest pierwszym psalmem Asafa w Psałterzu (kolejne to Ps 73–83). Otwiera go potrójne uroczyste imię Boże: אֵל אֱלֹהִים יְהוָה (’Ēl ’Ĕlōhîm YHWH — „Bóg, Bóg PAN”)."
+    },
+    {
+      "number": 2,
+      "verse": 15,
+      "text": "Werset 15 stanowi teologiczne centrum psalmu: Bóg nie potrzebuje ludzkich darów jakby czegoś Mu brakowało, lecz pragnie wdzięcznego serca, zaufania w chwili próby i życia zgodnego z Jego Słowem."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa50.zoweach_todah",
+      "term": "זְבַח לֵאלֹהִים תּוֹדָה (Złóż Bogu ofiarę dziękczynienia)",
+      "verseRefs": [
+        "PSA.50.14",
+        "PSA.50.15",
+        "PSA.50.23"
+      ],
+      "summary": "Psalm 50 demaskuje dwa wypaczenia religijności: formalizm rytualny (myślenie, że Bóg potrzebuje ofiar jak pogańskie bóstwa, w. 8–13) oraz obłudę moralną (recytowanie Bożego Prawa przy jednoczesnym kłamstwie, kradzieży i obmowie, w. 16–21). Odpowiedzią jest ofiara dziękczynienia (tôdâ) i prawe postępowanie."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.50.23.sam_derech",
+      "verseId": "PSA.50.23",
+      "title": "Ps 50,23: WLC וְשָׂם דֶּרֶךְ („kto wyznacza / strzeże prawej drogi”)",
+      "note": "Wyrażenie וְשָׂם דֶּרֶךְ („kto porządkuje / strzeże swojej drogi”) bywa w części przekładów łączone z LXX („i tam jest droga”). Przekład BCC podąża za zwartym sensem moralnym WLC: „a temu, kto strzeże prawej drogi, ukażę zbawienie Boże”."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.50.1-23",
+      "verseRange": "1–23",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy Twoje słowa wiary idą w parze z tym, jak mówisz o innych i jak postępujesz na co dzień — i czy potrafisz w trudnym dniu naprawdę wezwać Boga zamiast liczyć wyłącznie na siebie?",
+      "guidance": "Bóg z Psalmu 50 jest pełen majestatu, ale jednocześnie niezwykle bliski: zaprasza, by złożyć Mu wdzięczność i wołać do Niego w dniu ucisku, a także ostrzega przed tworzeniem sobie Boga na własne podobieństwo (w. 21).",
+      "prayerFocus": "Boże, nie chcę czcić Cię samymi wargami. Składam Ci dziś ofiarę dziękczynienia, proszę o czystość moich słów i ufnie wzywam Cię w każdej trudności."
+    }
+  ]
+}

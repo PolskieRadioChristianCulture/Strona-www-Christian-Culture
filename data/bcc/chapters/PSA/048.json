@@ -1,0 +1,491 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 48",
+  "chapter": 48,
+  "chapterTitle": "Psalm 48",
+  "expectedVerseCount": 14,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Pieśń. Psalm synów Koracha.",
+    "hebrewFocus": "שִׁיר מִזְמוֹר לִבְנֵי קֹרַח",
+    "transliteration": "šîr mizmôr livnê qōraḥ",
+    "literalGloss": "pieśń · psalm/pieśń · do syn · Korach",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Wspaniałość Syjonu — miasta Wielkiego Króla",
+      "startVerse": 1,
+      "endVerse": 3
+    },
+    {
+      "title": "Zdumienie i ucieczka wrogich królów",
+      "startVerse": 4,
+      "endVerse": 8
+    },
+    {
+      "title": "Rozważanie Bożej łaski i świadectwo dla przyszłych pokoleń",
+      "startVerse": 9,
+      "endVerse": 14
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.48.1",
+      "number": 1,
+      "text": "Wielki jest PAN i godzien najwyższej chwały w mieście naszego Boga, na Swojej świętej górze!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.48.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa48.szamanu_rainu"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.48.1-14"
+      ],
+      "pericope": "Wspaniałość Syjonu — miasta Wielkiego Króla",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.48.2",
+      "number": 2,
+      "text": "Pięknie wzniesiona, radość całej ziemi — góra Syjon na krańcach północy, gród Wielkiego Króla!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.48.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa48.szamanu_rainu"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.48.1-14"
+      ],
+      "pericope": "Wspaniałość Syjonu — miasta Wielkiego Króla"
+    },
+    {
+      "id": "PSA.48.3",
+      "number": 3,
+      "text": "Bóg w jej warowniach dał się poznać jako niezawodna twierdza.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.48.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa48.szamanu_rainu"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.48.1-14"
+      ],
+      "pericope": "Wspaniałość Syjonu — miasta Wielkiego Króla"
+    },
+    {
+      "id": "PSA.48.4",
+      "number": 4,
+      "text": "Bo oto królowie się zmówili, razem nadciągnęli —",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.48.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa48.szamanu_rainu"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.48.1-14"
+      ],
+      "pericope": "Zdumienie i ucieczka wrogich królów",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.48.5",
+      "number": 5,
+      "text": "lecz ledwie spojrzeli, osłupieli, przerażeni rzucili się do ucieczki!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.48.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa48.szamanu_rainu"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.48.1-14"
+      ],
+      "pericope": "Zdumienie i ucieczka wrogich królów"
+    },
+    {
+      "id": "PSA.48.6",
+      "number": 6,
+      "text": "Ogarnęło ich tam drżenie i ból jak u rodzącej —",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.48.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa48.szamanu_rainu"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.48.1-14"
+      ],
+      "pericope": "Zdumienie i ucieczka wrogich królów"
+    },
+    {
+      "id": "PSA.48.7",
+      "number": 7,
+      "text": "jak wtedy, gdy wschodnim wichrem rozbijasz okręty z Tarszisz!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.48.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa48.szamanu_rainu"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.48.1-14"
+      ],
+      "pericope": "Zdumienie i ucieczka wrogich królów"
+    },
+    {
+      "id": "PSA.48.8",
+      "number": 8,
+      "text": "Jak słyszeliśmy, tak ujrzeliśmy w mieście PANA Zastępów, w mieście naszego Boga: Bóg utwierdzi je na wieki! Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.48.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa48.szamanu_rainu"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.48.1-14"
+      ],
+      "pericope": "Zdumienie i ucieczka wrogich królów"
+    },
+    {
+      "id": "PSA.48.9",
+      "number": 9,
+      "text": "Rozważamy, Boże, Twoją łaskę pośród Twojej świątyni.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.48.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa48.szamanu_rainu"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.48.1-14"
+      ],
+      "pericope": "Rozważanie Bożej łaski i świadectwo dla przyszłych pokoleń",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.48.10",
+      "number": 10,
+      "text": "Jak Twoje imię, Boże, tak Twoja chwała sięga po krańce ziemi; Twoja prawica jest pełna sprawiedliwości.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.48.10"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa48.szamanu_rainu"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.48.1-14"
+      ],
+      "pericope": "Rozważanie Bożej łaski i świadectwo dla przyszłych pokoleń"
+    },
+    {
+      "id": "PSA.48.11",
+      "number": 11,
+      "text": "Niech się raduje góra Syjon, niech weselą się córki Judy z powodu Twoich sprawiedliwych sądów!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.48.11"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa48.szamanu_rainu"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.48.1-14"
+      ],
+      "pericope": "Rozważanie Bożej łaski i świadectwo dla przyszłych pokoleń"
+    },
+    {
+      "id": "PSA.48.12",
+      "number": 12,
+      "text": "Obejdźcie Syjon i okrążcie go, policzcie jego wieże,",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.48.12"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa48.szamanu_rainu"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.48.1-14"
+      ],
+      "pericope": "Rozważanie Bożej łaski i świadectwo dla przyszłych pokoleń"
+    },
+    {
+      "id": "PSA.48.13",
+      "number": 13,
+      "text": "zwróćcie uwagę na jego wały obronne, obejrzyjcie jego warownie, abyście mogli opowiedzieć przyszłemu pokoleniu,",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.48.13"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa48.szamanu_rainu"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.48.1-14"
+      ],
+      "pericope": "Rozważanie Bożej łaski i świadectwo dla przyszłych pokoleń"
+    },
+    {
+      "id": "PSA.48.14",
+      "number": 14,
+      "text": "że taki jest Bóg, nasz Bóg na wieki wieków: On sam będzie nas prowadził aż ponad śmierć!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.48.14"
+      ],
+      "variants": [
+        "variant.PSA.48.14.al_mut"
+      ],
+      "studyRefs": [
+        "study.psa48.szamanu_rainu"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.48.1-14"
+      ],
+      "pericope": "Rozważanie Bożej łaski i świadectwo dla przyszłych pokoleń",
+      "footnoteRef": 2
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.48.0",
+      "verseId": "PSA.48.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שִׁיר מִזְמוֹר לִבְנֵי קֹרַח",
+      "transliteration": "šîr mizmôr livnê qōraḥ",
+      "literalGloss": "pieśń · psalm/pieśń · do syn · Korach",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.48.1",
+      "verseId": "PSA.48.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "גָּדוֹל יְהוָה וּמְהֻלָּל מְאֹד בְּעִיר אֱלֹהֵינוּ הַר קָדְשׁוֹ",
+      "transliteration": "gādôl YHWH ûməhulāl mə’ōd bə‘îr ’ĕlōhênû har qādəšô",
+      "literalGloss": "wielki · JHWH (PAN) · i chwalić · bardzo · w miasto · Bóg · góra · świętość",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.48.2",
+      "verseId": "PSA.48.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְפֵה נוֹף מְשׂוֹשׂ כָּל הָאָרֶץ הַר צִיּוֹן יַרְכְּתֵי צָפוֹן קִרְיַת מֶלֶךְ רָב",
+      "transliteration": "yəfēh nôf məśôś kāl hā’āreṣ har ṣiyôn yarkətê ṣāfôn qiryat meleḵ rāv",
+      "literalGloss": "piękny · wzniesienie · radość / wesele · wszystko/każdy · ziemia/kraj · góra · Syjon · krańce / stoki · północ · gród / miasto · król · wielu/wielki",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.48.3",
+      "verseId": "PSA.48.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֱלֹהִים בְּאַרְמְנוֹתֶיהָ נוֹדַע לְמִשְׂגָּב",
+      "transliteration": "’ĕlōhîm bə’armənôtêhā nôda‘ ləmiśgāv",
+      "literalGloss": "Bóg · w pałac / warownia · wiedzieć/poznać · do warownia/twierdza",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.48.4",
+      "verseId": "PSA.48.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי הִנֵּה הַמְּלָכִים נוֹעֲדוּ עָבְרוּ יַחְדָּו",
+      "transliteration": "kî hinēh haməlāḵîm nô‘ădû ‘āvərû yaḥdāw",
+      "literalGloss": "bo/że/gdy · oto · król · zgromadzić się / zmówić się · przechodzić · razem",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.48.5",
+      "verseId": "PSA.48.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הֵמָּה רָאוּ כֵּן תָּמָהוּ נִבְהֲלוּ נֶחְפָּזוּ",
+      "transliteration": "hēmâ rāû kēn tāmāhû nivhălû neḥpāzû",
+      "literalGloss": "oni · widzieć · tak/dlatego · zdumieć się / osłupieć · przerazić/zatrwożyć · trwożyć się/śpieszyć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.48.6",
+      "verseId": "PSA.48.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "רְעָדָה אֲחָזָתַם שָׁם חִיל כַּיּוֹלֵדָה",
+      "transliteration": "rə‘ādâ ’ăḥāzātam šām ḥîl kayôlēdâ",
+      "literalGloss": "drżenie · uchwycić · tam · ból / drżenie · jak rodzić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.48.7",
+      "verseId": "PSA.48.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בְּרוּחַ קָדִים תְּשַׁבֵּר אֳנִיּוֹת תַּרְשִׁישׁ",
+      "transliteration": "bərûaḥ qādîm təšabēr ’ŏniyôt taršîš",
+      "literalGloss": "w duch/wiatr · wschodni wiatr · łamać · okręt · Tarszisz",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.48.8",
+      "verseId": "PSA.48.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כַּאֲשֶׁר שָׁמַעְנוּ כֵּן רָאִינוּ בְּעִיר יְהוָה צְבָאוֹת בְּעִיר אֱלֹהֵינוּ אֱלֹהִים יְכוֹנְנֶהָ עַד עוֹלָם סֶלָה",
+      "transliteration": "ka’ăšer šāma‘nû kēn rā’înû bə‘îr YHWH ṣəvāôt bə‘îr ’ĕlōhênû ’ĕlōhîm yəḵônənehā ‘ad ‘ôlām selâ",
+      "literalGloss": "jak który/że · słuchać/słyszeć · tak/dlatego · widzieć · w miasto · JHWH (PAN) · zastęp/wojsko · w miasto · Bóg · Bóg · przygotować/utwierdzić · aż do · wieczność/na wieki · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.48.9",
+      "verseId": "PSA.48.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "דִּמִּינוּ אֱלֹהִים חַסְדֶּךָ בְּקֶרֶב הֵיכָלֶךָ",
+      "transliteration": "dimînû ’ĕlōhîm ḥasdeḵā bəqerev hêḵāleḵā",
+      "literalGloss": "rozważać / wyobrażać sobie · Bóg · łaska/miłosierdzie · w wnętrze · świątynia/pałac",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.48.10",
+      "verseId": "PSA.48.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כְּשִׁמְךָ אֱלֹהִים כֵּן תְּהִלָּתְךָ עַל קַצְוֵי אֶרֶץ צֶדֶק מָלְאָה יְמִינֶךָ",
+      "transliteration": "kəšimḵā ’ĕlōhîm kēn təhilātəḵā ‘al qaṣwê ’ereṣ ṣedeq mālə’â yəmîneḵā",
+      "literalGloss": "jak imię · Bóg · tak/dlatego · chwała/pieśń chwały · na/nad · kraniec · ziemia/kraj · sprawiedliwość · napełnić · prawica",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.48.11",
+      "verseId": "PSA.48.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִשְׂמַח הַר צִיּוֹן תָּגֵלְנָה בְּנוֹת יְהוּדָה לְמַעַן מִשְׁפָּטֶיךָ",
+      "transliteration": "yiśmaḥ har ṣiyôn tāgēlənâ bənôt yəhûdâ ləma‘an mišpāṭêḵā",
+      "literalGloss": "radować się/cieszyć · góra · Syjon · weselić się/radować · córka · Juda · aby/ze względu na · sąd/prawo",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.48.12",
+      "verseId": "PSA.48.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "סֹבּוּ צִיּוֹן וְהַקִּיפוּהָ סִפְרוּ מִגְדָּלֶיהָ",
+      "transliteration": "sōbû ṣiyôn wəhaqîfûhā sifrû migdālêhā",
+      "literalGloss": "obrócić się · Syjon · i otoczyć/okrążyć · pisarz · wieża",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.48.13",
+      "verseId": "PSA.48.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שִׁיתוּ לִבְּכֶם לְחֵילָה פַּסְּגוּ אַרְמְנוֹתֶיהָ לְמַעַן תְּסַפְּרוּ לְדוֹר אַחֲרוֹן",
+      "transliteration": "šîtû libəḵem ləḥêlâ pasəgû ’armənôtêhā ləma‘an təsapərû lədôr ’aḥărôn",
+      "literalGloss": "położyć/ustanowić · serce · do wał obronny / przedmurze · przejść / obejrzeć · pałac / warownia · aby/ze względu na · pisarz · do pokolenie · późniejszy / ostatni",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.48.14",
+      "verseId": "PSA.48.14",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי זֶה אֱלֹהִים אֱלֹהֵינוּ עוֹלָם וָעֶד הוּא יְנַהֲגֵנוּ עַל מוּת",
+      "transliteration": "kî zeh ’ĕlōhîm ’ĕlōhênû ‘ôlām wā‘ed hû yənahăgēnû ‘al mût",
+      "literalGloss": "bo/że/gdy · ten · Bóg · Bóg · wieczność/na wieki · i wieczność/na zawsze · on/ona/to · prowadzić · na/nad · mut-labben (melodia)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Werset 2 („gród Wielkiego Króla”) nawiązuje bezpośrednio do słów Jezusa o Jerozolimie w Mt 5,35. „Krańce północy” (יַרְכְּתֵי צָפוֹן) to starożytny obraz poetycki wywyższonej siedziby Boga — tu przeniesiony na Syjon jako siedzibę jedynego, prawdziwego Boga."
+    },
+    {
+      "number": 2,
+      "verse": 14,
+      "text": "Końcowe słowa עַל־מוּת w WLC znaczą dosłownie „ponad śmierć / aż po śmierć” (zob. wariant tekstowy w Warstwie III)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa48.szamanu_rainu",
+      "term": "כַּאֲשֶׁר שָׁמַעְנוּ כֵּן רָאִינוּ (Jak słyszeliśmy, tak ujrzeliśmy)",
+      "verseRefs": [
+        "PSA.48.8",
+        "PSA.48.13"
+      ],
+      "summary": "Psalm 48 łączy dwa pokolenia wiary: wiara przyjęta ze słuchania (w. 8) zostaje potwierdzona osobistym doświadczeniem, a następnie przekazana „przyszłemu pokoleniu” (לְדוֹר אַחֲרוֹן, w. 13)."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.48.14.al_mut",
+      "verseId": "PSA.48.14",
+      "title": "Ps 48,14 (MT 48,15): WLC עַל־מוּת („aż ponad śmierć”) vs LXX „na wieki” (עוֹלָמוֹת)",
+      "note": "Tekst masorecki WLC zapisuje dwa słowa עַל־מוּת („aż po śmierć / ponad śmierć”, czasem odczytywane też jako wskazówka muzyczna z nagłówka kolejnego psalmu). LXX (εἰς τοὺς αἰῶνας) i część rękopisów łączą spółgłoski w עוֹלָמוֹת („na wieki”). Przekład BCC zachowuje wariant WLC z objaśnieniem tej tradycji."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.48.1-14",
+      "verseRange": "1–14",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Jakie doświadczenie Bożej wierności, o którym kiedyś tylko słyszałeś, dziś możesz potwierdzić z własnego życia — i komu warto o nim opowiedzieć?",
+      "guidance": "Psalm 48 zachęca, by w spokoju rozważać Bożą łaskę i utrwalać w pamięci ślady Jego opieki, tak aby kolejne pokolenie mogło poznać Boga, który prowadzi Swój lud przez całe życie aż ponad śmierć.",
+      "prayerFocus": "Wielki Boże, dziękuję Ci, że jesteś wiernym Przewodnikiem Swojego ludu. Naucz mnie rozważać Twoją łaskę i przekazywać świadectwo o Tobie innym."
+    }
+  ]
+}

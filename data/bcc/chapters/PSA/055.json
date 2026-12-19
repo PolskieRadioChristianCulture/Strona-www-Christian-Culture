@@ -1,0 +1,740 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 55",
+  "chapter": 55,
+  "chapterTitle": "Psalm 55",
+  "expectedVerseCount": 23,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-011"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.8.0 (Księga II Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-011, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Na instrumenty strunowe. Pieśń pouczająca (maskil) Dawida.",
+    "hebrewFocus": "לַמְנַצֵּחַ בִּנְגִינֹת מַשְׂכִּיל לְדָוִד",
+    "transliteration": "lamnaṣēaḥ bingînōt maśkîl lədāwid",
+    "literalGloss": "do prowadzący chór · w instrumenty strunowe · maskil (pieśń pouczająca) · do Dawid",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Trwoga w uciśnionym mieście i pragnienie skrzydeł gołębicy",
+      "startVerse": 1,
+      "endVerse": 8
+    },
+    {
+      "title": "Ból zdrady bliskiego przyjaciela",
+      "startVerse": 9,
+      "endVerse": 15
+    },
+    {
+      "title": "Modlitwa o każdej porze dnia — zrzuć na PANA swój ciężar",
+      "startVerse": 16,
+      "endVerse": 23
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.55.1",
+      "number": 1,
+      "text": "Nakłoń ucha, Boże, na moją modlitwę i nie ukrywaj się przed moim błaganiem!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.55.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa55.haszlech_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.55.1-23"
+      ],
+      "pericope": "Trwoga w uciśnionym mieście i pragnienie skrzydeł gołębicy",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.55.2",
+      "number": 2,
+      "text": "Zważ na mnie i odpowiedz mi! Błąkam się niespokojny w mojej skardze i jęczę",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.55.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa55.haszlech_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.55.1-23"
+      ],
+      "pericope": "Trwoga w uciśnionym mieście i pragnienie skrzydeł gołębicy"
+    },
+    {
+      "id": "PSA.55.3",
+      "number": 3,
+      "text": "z powodu głosu wroga, z powodu ucisku niegodziwego; bo zwalają na mnie nieprawość i w gniewie pałają do mnie wrogością.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.55.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa55.haszlech_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.55.1-23"
+      ],
+      "pericope": "Trwoga w uciśnionym mieście i pragnienie skrzydeł gołębicy"
+    },
+    {
+      "id": "PSA.55.4",
+      "number": 4,
+      "text": "Moje serce drży w moim wnętrzu, a groza śmierci spadła na mnie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.55.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa55.haszlech_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.55.1-23"
+      ],
+      "pericope": "Trwoga w uciśnionym mieście i pragnienie skrzydeł gołębicy"
+    },
+    {
+      "id": "PSA.55.5",
+      "number": 5,
+      "text": "Lęk i drżenie przeniknęły mnie, i ogarnęła mnie zgroza.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.55.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa55.haszlech_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.55.1-23"
+      ],
+      "pericope": "Trwoga w uciśnionym mieście i pragnienie skrzydeł gołębicy"
+    },
+    {
+      "id": "PSA.55.6",
+      "number": 6,
+      "text": "Powiedziałem więc: „Któż dałby mi skrzydła jak u gołębicy? Odleciałbym i znalazł spoczynek!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.55.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa55.haszlech_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.55.1-23"
+      ],
+      "pericope": "Trwoga w uciśnionym mieście i pragnienie skrzydeł gołębicy"
+    },
+    {
+      "id": "PSA.55.7",
+      "number": 7,
+      "text": "Oto uciekłbym daleko, zamieszkałbym na pustyni! Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.55.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa55.haszlech_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.55.1-23"
+      ],
+      "pericope": "Trwoga w uciśnionym mieście i pragnienie skrzydeł gołębicy"
+    },
+    {
+      "id": "PSA.55.8",
+      "number": 8,
+      "text": "Pośpieszyłbym do schronienia przed porywistym wiatrem i przed nawałnicą!”",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.55.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa55.haszlech_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.55.1-23"
+      ],
+      "pericope": "Trwoga w uciśnionym mieście i pragnienie skrzydeł gołębicy"
+    },
+    {
+      "id": "PSA.55.9",
+      "number": 9,
+      "text": "Pochłoń ich, Panie, pomieszaj ich języki — bo ujrzałem przemoc i spór w mieście!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.55.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa55.haszlech_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.55.1-23"
+      ],
+      "pericope": "Ból zdrady bliskiego przyjaciela",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.55.10",
+      "number": 10,
+      "text": "We dnie i w nocy krążą po jego murach, a w jego wnętrzu panują nieprawość i udręka.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.55.10"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa55.haszlech_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.55.1-23"
+      ],
+      "pericope": "Ból zdrady bliskiego przyjaciela"
+    },
+    {
+      "id": "PSA.55.11",
+      "number": 11,
+      "text": "Zagłada jest w jego środku, a z jego rynku nie ustępują ucisk i podstęp.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.55.11"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa55.haszlech_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.55.1-23"
+      ],
+      "pericope": "Ból zdrady bliskiego przyjaciela"
+    },
+    {
+      "id": "PSA.55.12",
+      "number": 12,
+      "text": "Bo to nie wróg mi urąga — wtedy bym to zniósł; nie ten, kto mnie nienawidzi, wynosi się nade mnie — wtedy ukryłbym się przed nim.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.55.12"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa55.haszlech_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.55.1-23"
+      ],
+      "pericope": "Ból zdrady bliskiego przyjaciela"
+    },
+    {
+      "id": "PSA.55.13",
+      "number": 13,
+      "text": "Lecz to ty — człowiek równy mi stanem, mój bliski przyjaciel i powiernik,",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.55.13"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa55.haszlech_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.55.1-23"
+      ],
+      "pericope": "Ból zdrady bliskiego przyjaciela"
+    },
+    {
+      "id": "PSA.55.14",
+      "number": 14,
+      "text": "z którym razem prowadziliśmy zażyłe rozmowy i w radosnym tłumie szliśmy do domu Bożego!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.55.14"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa55.haszlech_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.55.1-23"
+      ],
+      "pericope": "Ból zdrady bliskiego przyjaciela"
+    },
+    {
+      "id": "PSA.55.15",
+      "number": 15,
+      "text": "Niech śmierć ich zaskoczy, niech żywcem zstąpią do Szeolu — bo zło mieszka w ich domach i w ich wnętrzu!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.55.15"
+      ],
+      "variants": [
+        "variant.PSA.55.15.kq"
+      ],
+      "studyRefs": [
+        "study.psa55.haszlech_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.55.1-23"
+      ],
+      "pericope": "Ból zdrady bliskiego przyjaciela",
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.55.16",
+      "number": 16,
+      "text": "Ja zaś będę wołał do Boga, a PAN mnie wybawi!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.55.16"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa55.haszlech_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.55.1-23"
+      ],
+      "pericope": "Modlitwa o każdej porze dnia — zrzuć na PANA swój ciężar",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.55.17",
+      "number": 17,
+      "text": "Wieczorem, rano i w południe będę się żalił i jęczał, a On usłyszy mój głos.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.55.17"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa55.haszlech_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.55.1-23"
+      ],
+      "pericope": "Modlitwa o każdej porze dnia — zrzuć na PANA swój ciężar"
+    },
+    {
+      "id": "PSA.55.18",
+      "number": 18,
+      "text": "Wykupił w pokoju moje życie z toczonej przeciw mnie walki — choć wielu wystąpiło przeciwko mnie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.55.18"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa55.haszlech_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.55.1-23"
+      ],
+      "pericope": "Modlitwa o każdej porze dnia — zrzuć na PANA swój ciężar"
+    },
+    {
+      "id": "PSA.55.19",
+      "number": 19,
+      "text": "Usłyszy Bóg i upokorzy ich — Ten, który zasiada na tronie od praczasów! Sela. Bo nie ma w nich odmiany i nie boją się Boga.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.55.19"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa55.haszlech_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.55.1-23"
+      ],
+      "pericope": "Modlitwa o każdej porze dnia — zrzuć na PANA swój ciężar"
+    },
+    {
+      "id": "PSA.55.20",
+      "number": 20,
+      "text": "Tamten podniósł rękę na żyjących z nim w pokoju, zbezcześcił swoje przymierze.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.55.20"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa55.haszlech_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.55.1-23"
+      ],
+      "pericope": "Modlitwa o każdej porze dnia — zrzuć na PANA swój ciężar"
+    },
+    {
+      "id": "PSA.55.21",
+      "number": 21,
+      "text": "Usta jego były gładsze niż masło, a w sercu nosił wojnę; słowa jego były miększe niż oliwa, a w rzeczywistości były dobytymi mieczami.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.55.21"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa55.haszlech_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.55.1-23"
+      ],
+      "pericope": "Modlitwa o każdej porze dnia — zrzuć na PANA swój ciężar"
+    },
+    {
+      "id": "PSA.55.22",
+      "number": 22,
+      "text": "Zrzuć na PANA swój ciężar, a On sam cię podtrzyma — nigdy nie dopuści, by sprawiedliwy się zachwiał!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.55.22"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa55.haszlech_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.55.1-23"
+      ],
+      "pericope": "Modlitwa o każdej porze dnia — zrzuć na PANA swój ciężar",
+      "footnoteRef": 3
+    },
+    {
+      "id": "PSA.55.23",
+      "number": 23,
+      "text": "Ty zaś, Boże, strącisz ich w studnię zagłady; ludzie krwi i podstępu nie dożyją połowy swoich dni. Ja jednak pokładam ufność w Tobie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.55.23"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa55.haszlech_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.55.1-23"
+      ],
+      "pericope": "Modlitwa o każdej porze dnia — zrzuć na PANA swój ciężar"
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.55.0",
+      "verseId": "PSA.55.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ בִּנְגִינֹת מַשְׂכִּיל לְדָוִד",
+      "transliteration": "lamnaṣēaḥ bingînōt maśkîl lədāwid",
+      "literalGloss": "do prowadzący chór · w instrumenty strunowe · maskil (pieśń pouczająca) · do Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.55.1",
+      "verseId": "PSA.55.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הַאֲזִינָה אֱלֹהִים תְּפִלָּתִי וְאַל תִּתְעַלַּם מִתְּחִנָּתִי",
+      "transliteration": "ha’ăzînâ ’ĕlōhîm təfilātî wə’al tit‘alam mitəḥinātî",
+      "literalGloss": "nakłonić ucha · Bóg · modlitwa · i nie (zakaz) · ukryć się · z błaganie o łaskę",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.55.2",
+      "verseId": "PSA.55.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הַקְשִׁיבָה לִּי וַעֲנֵנִי אָרִיד בְּשִׂיחִי וְאָהִימָה",
+      "transliteration": "haqšîvâ lî wa‘ănēnî ’ārîd bəśîḥî wə’āhîmâ",
+      "literalGloss": "uważnie słuchać/zważać · do · i odpowiadać · błąkać się / niepokoić się · w skarga / rozmyślanie · i być wzburzonym / jęczeć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.55.3",
+      "verseId": "PSA.55.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִקּוֹל אוֹיֵב מִפְּנֵי עָקַת רָשָׁע כִּי יָמִיטוּ עָלַי אָוֶן וּבְאַף יִשְׂטְמוּנִי",
+      "transliteration": "miqôl ’ôyēv mipənê ‘āqat rāšā‘ kî yāmîṭû ‘ālay ’āwen ûvə’af yiśṭəmûnî",
+      "literalGloss": "z głos · wróg · z oblicze/przed · ucisk / prześladowanie · bezbożny · bo/że/gdy · zachwiać się · na/nad · nieprawość · i w nozdrza/gniew · pałać wrogością",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.55.4",
+      "verseId": "PSA.55.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לִבִּי יָחִיל בְּקִרְבִּי וְאֵימוֹת מָוֶת נָפְלוּ עָלָי",
+      "transliteration": "libî yāḥîl bəqirbî wə’êmôt māwet nāfəlû ‘ālāy",
+      "literalGloss": "serce · drżeć/wić się/trwać · w wnętrze · i groza / trwoga · śmierć · upaść · na/nad",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.55.5",
+      "verseId": "PSA.55.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִרְאָה וָרַעַד יָבֹא בִי וַתְּכַסֵּנִי פַּלָּצוּת",
+      "transliteration": "yir’â wāra‘ad yāvō vî watəḵasēnî palāṣût",
+      "literalGloss": "bojaźń · i drżenie · wchodzić/przychodzić · w · i okryć · dreszcz / zgroza",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.55.6",
+      "verseId": "PSA.55.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וָאֹמַר מִי יִתֶּן לִּי אֵבֶר כַּיּוֹנָה אָעוּפָה וְאֶשְׁכֹּנָה",
+      "transliteration": "wā’ōmar mî yiten lî ’ēver kayônâ ’ā‘ûfâ wə’eškōnâ",
+      "literalGloss": "i mówić/rzec · kto? · dawać · do · skrzydło · jak gołębica · latać · i mieszkać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.55.7",
+      "verseId": "PSA.55.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הִנֵּה אַרְחִיק נְדֹד אָלִין בַּמִּדְבָּר סֶלָה",
+      "transliteration": "hinēh ’arḥîq nədōd ’ālîn bamidbār selâ",
+      "literalGloss": "oto · oddalić się · uciekać/pierchać · nocować/gościć/spocząć · w pustynia · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.55.8",
+      "verseId": "PSA.55.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אָחִישָׁה מִפְלָט לִי מֵרוּחַ סֹעָה מִסָּעַר",
+      "transliteration": "’āḥîšâ miflāṭ lî mērûaḥ sō‘â misā‘ar",
+      "literalGloss": "pośpieszyć się · schronienie / ratunek · do · z duch/wiatr · porywisty · z wichura / nawałnica",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.55.9",
+      "verseId": "PSA.55.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בַּלַּע אֲדֹנָי פַּלַּג לְשׁוֹנָם כִּי רָאִיתִי חָמָס וְרִיב בָּעִיר",
+      "transliteration": "bala‘ ’ădōnāy palag ləšônām kî rā’îtî ḥāmās wərîv bā‘îr",
+      "literalGloss": "pochłonąć/połknąć · Pan · rozdzielić / pomieszać · język · bo/że/gdy · widzieć · przemoc/bezprawie · i spór/proces · w miasto",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.55.10",
+      "verseId": "PSA.55.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יוֹמָם וָלַיְלָה יְסוֹבְבֻהָ עַל חוֹמֹתֶיהָ וְאָוֶן וְעָמָל בְּקִרְבָּהּ",
+      "transliteration": "yômām wālaylâ yəsôvəvuhā ‘al ḥômōtêhā wə’āwen wə‘āmāl bəqirbāh",
+      "literalGloss": "za dnia/dniem · i noc · obrócić się · na/nad · mur · i nieprawość · i trud · w wnętrze",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.55.11",
+      "verseId": "PSA.55.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הַוּוֹת בְּקִרְבָּהּ וְלֹא יָמִישׁ מֵרְחֹבָהּ תֹּךְ וּמִרְמָה",
+      "transliteration": "haûôt bəqirbāh wəlō yāmîš mērəḥōvāh tōḵ ûmirmâ",
+      "literalGloss": "zguba/nieprawość · w wnętrze · i nie · ustąpić / zniknąć · z plac / rynek · ucisk/wyzysk · i podstęp",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.55.12",
+      "verseId": "PSA.55.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי לֹא אוֹיֵב יְחָרְפֵנִי וְאֶשָּׂא לֹא מְשַׂנְאִי עָלַי הִגְדִּיל וְאֶסָּתֵר מִמֶּנּוּ",
+      "transliteration": "kî lō ’ôyēv yəḥārəfēnî wə’eśā lō məśan’î ‘ālay higdîl wə’esātēr mimenû",
+      "literalGloss": "bo/że/gdy · nie · wróg · urągać / znieważać · i nieść/podnosić · nie · nienawidzić · na/nad · wywyższać/uwielbiać · i ukryć · z/od",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.55.13",
+      "verseId": "PSA.55.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְאַתָּה אֱנוֹשׁ כְּעֶרְכִּי אַלּוּפִי וּמְיֻדָּעִי",
+      "transliteration": "wə’atâ ’ĕnôš kə‘erkî ’alûfî ûməyudā‘î",
+      "literalGloss": "i ty · człowiek · jak równy stanem · wódz · i wiedzieć/poznać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.55.14",
+      "verseId": "PSA.55.14",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֲשֶׁר יַחְדָּו נַמְתִּיק סוֹד בְּבֵית אֱלֹהִים נְהַלֵּךְ בְּרָגֶשׁ",
+      "transliteration": "’ăšer yaḥdāw namtîq sôd bəvêt ’ĕlōhîm nəhalēḵ bərāgeš",
+      "literalGloss": "który/że · razem · prowadzić zażyłą rozmowę · zażyła rada/tajemnica · w dom · Bóg · iść/chodzić · w zgiełk / gromada",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.55.15",
+      "verseId": "PSA.55.15",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יַשִּׁי מָוֶת עָלֵימוֹ יֵרְדוּ שְׁאוֹל חַיִּים כִּי רָעוֹת בִּמְגוּרָם בְּקִרְבָּם",
+      "transliteration": "yašîmāwet ‘ālêmô yērədû šəôl ḥayîm kî rā‘ôt bimgûrām bəqirbām",
+      "literalGloss": "spustoszenie / zaskoczenie śmiercią · na/nad · zstępować · Szeol (kraina umarłych) · żywy/życie · bo/że/gdy · zło/zły · w mieszkanie / siedziba · w wnętrze",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb; Ketiv ישימות / Qere יַשִּׁי מָוֶת)"
+    },
+    {
+      "id": "original.PSA.55.16",
+      "verseId": "PSA.55.16",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֲנִי אֶל אֱלֹהִים אֶקְרָא וַיהוָה יוֹשִׁיעֵנִי",
+      "transliteration": "’ănî ’el ’ĕlōhîm ’eqrā wa-YHWH yôšî‘ēnî",
+      "literalGloss": "ja · do/ku · Bóg · wołać/nazywać · i JHWH (PAN) · wybawić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.55.17",
+      "verseId": "PSA.55.17",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עֶרֶב וָבֹקֶר וְצָהֳרַיִם אָשִׂיחָה וְאֶהֱמֶה וַיִּשְׁמַע קוֹלִי",
+      "transliteration": "‘erev wāvōqer wəṣāhŏrayim ’āśîḥâ wə’ehĕmeh wayišma‘ qôlî",
+      "literalGloss": "wieczór · i poranek · i południe · skarżyć się / rozmyślać · i burzyć się/szumieć · i słuchać/słyszeć · głos",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.55.18",
+      "verseId": "PSA.55.18",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "פָּדָה בְשָׁלוֹם נַפְשִׁי מִקֲּרָב לִי כִּי בְרַבִּים הָיוּ עִמָּדִי",
+      "transliteration": "pādâ vəšālôm nafšî miqărāv lî kî vərabîm hāyû ‘imādî",
+      "literalGloss": "wykupić · w pokój · dusza/życie · z bitwa / walka · do · bo/że/gdy · w wielu/wielki · być/stać się · ze mną/przy mnie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.55.19",
+      "verseId": "PSA.55.19",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִשְׁמַע אֵל וְיַעֲנֵם וְיֹשֵׁב קֶדֶם סֶלָה אֲשֶׁר אֵין חֲלִיפוֹת לָמוֹ וְלֹא יָרְאוּ אֱלֹהִים",
+      "transliteration": "yišma‘ ’ēl wəya‘ănēm wəyōšēv qedem selâ ’ăšer ’ên ḥălîfôt lāmô wəlō yārəû ’ĕlōhîm",
+      "literalGloss": "słuchać/słyszeć · Bóg/bóg · i gnębić/upokorzyć · i mieszkać/siedzieć · dawne czasy / prastarość · Sela (pauza muzyczna) · który/że · nie ma · zmiana / odmiana · do · i nie · bać się · Bóg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.55.20",
+      "verseId": "PSA.55.20",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שָׁלַח יָדָיו בִּשְׁלֹמָיו חִלֵּל בְּרִיתוֹ",
+      "transliteration": "šālaḥ yādāyw bišlōmāyw ḥilēl bərîtô",
+      "literalGloss": "posyłać · ręka · w pokój · zacząć/zbezcześcić · przymierze",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.55.21",
+      "verseId": "PSA.55.21",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "חָלְקוּ מַחְמָאֹת פִּיו וּקֲרָב לִבּוֹ רַכּוּ דְבָרָיו מִשֶּׁמֶן וְהֵמָּה פְתִחוֹת",
+      "transliteration": "ḥāləqû maḥmā’ōt pîw ûqărāv libô rakû dəvārāyw mišemen wəhēmâ fətiḥôt",
+      "literalGloss": "schlebiać/gładzić · masło / gładsze niż masło · usta · i bitwa / walka · serce · być gładszym / miękkim · słowo/sprawa · z oliwa · i oni · dobyty miecz",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.55.22",
+      "verseId": "PSA.55.22",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הַשְׁלֵךְ עַל יְהוָה יְהָבְךָ וְהוּא יְכַלְכְּלֶךָ לֹא יִתֵּן לְעוֹלָם מוֹט לַצַּדִּיק",
+      "transliteration": "hašlēḵ ‘al YHWH yəhāvəḵā wəhû yəḵalkəleḵā lō yitēn lə‘ôlām môṭ laṣadîq",
+      "literalGloss": "rzucić · na/nad · JHWH (PAN) · brzemię / ciężar · i on/ona/to · podtrzymać / zaopatrzyć · nie · dawać · do wieczność/na wieki · zachwiać się · do sprawiedliwy",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.55.23",
+      "verseId": "PSA.55.23",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְאַתָּה אֱלֹהִים תּוֹרִדֵם לִבְאֵר שַׁחַת אַנְשֵׁי דָמִים וּמִרְמָה לֹא יֶחֱצוּ יְמֵיהֶם וַאֲנִי אֶבְטַח בָּךְ",
+      "transliteration": "wə’atâ ’ĕlōhîm tôridēm liv’ēr šaḥat ’anšê dāmîm ûmirmâ lō yeḥĕṣû yəmêhem wa’ănî ’evṭaḥ bāḵ",
+      "literalGloss": "i ty · Bóg · zstępować · do studnia · dół/zepsucie · mąż/człowiek · krew · i podstęp · nie · przepołowić / dożyć połowy · dzień · i ja · ufać · w",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "footnotes": [
+    {
+      "number": 1,
+      "verse": 1,
+      "text": "Psalm 55 łączy obraz zdrady bliskiego przyjaciela (historycznie często wiązanej z Achitofelem za buntu Absaloma, 2 Sm 15–17, a typologicznie z Judaszem) z wezwaniem do złożenia całego brzemienia na PANA."
+    },
+    {
+      "number": 2,
+      "verse": 15,
+      "text": "Hebrajskie Ketiv/Qere: Ketiv ישימות („spustoszenia”) vs Qere יַשִּׁי מָוֶת („niech śmierć zaskoczy”), przyjęte zgodnie z WLC."
+    },
+    {
+      "number": 3,
+      "verse": 22,
+      "text": "Do słów „Zrzuć na PANA swój ciężar, a On sam cię podtrzyma” (הַשְׁלֵךְ עַל־יְהוָה יְהָבְךָ) nawiązuje bezpośrednio apostoł Piotr w 1 P 5,7 („Wszelką troskę swoją przerzućcie na Niego, gdyż On ma o was staranie”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa55.haszlech_al_yhwh",
+      "term": "הַשְׁלֵךְ עַל־יְהוָה יְהָבְךָ (Zrzuć na PANA swój ciężar)",
+      "verseRefs": [
+        "PSA.55.17",
+        "PSA.55.22"
+      ],
+      "summary": "Słowo יְהָבְךָ (yəhāvəḵā — „twój ciężar / to, co zostało ci zadane”) występuje w Starym Testamencie tylko tutaj. Po dramatycznym pragnieniu ucieczki na pustynię (w. 6–8) psalm odkrywa głębsze schronienie: nie ucieczkę od życia, lecz zrzucenie ciężaru na PANA i wytrwałą modlitwę wieczorem, rano i w południe (w. 17)."
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.55.15.kq",
+      "verseId": "PSA.55.15",
+      "title": "Ps 55,15 (MT 55,16): Ketiv ישימות vs Qere יַשִּׁי מָוֶת",
+      "note": "Ketiv ישימות czyta jedno słowo („spustoszenia na nich”), natomiast masoreckie Qere w WLC dzieli spółgłoski na dwa słowa יַשִּׁי מָוֶת („niech śmierć ich zaskoczy / spadnie na nich”). Przekład BCC oddaje Qere z WLC."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.55.1-23",
+      "verseRange": "1–23",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Jaki konkretny ciężar nosisz dziś sam na własnych barkach, kiedy Bóg wprost mówi: „Zrzuć na PANA swój ciężar, a On sam cię podtrzyma”?",
+      "guidance": "Psalm 55 pokazuje, jak głęboko rani zdrada ze strony kogoś bliskiego — i nie każe tego bólu ukrywać. Zamiast ucieczki w samotność zaprasza do trzykrotnego rytmu modlitwy w ciągu dnia i oddania brzemienia w Boże ręce.",
+      "prayerFocus": "PANIE, zrzucam dziś na Ciebie mój lęk, ból i ciężar, którego nie udźwignę sam. Podtrzymuj mnie i spraw, abym nigdy się nie zachwiał."
+    }
+  ]
+}

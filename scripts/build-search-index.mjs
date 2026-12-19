@@ -515,7 +515,7 @@ const CORE_PROJECTS = [
     category: "Biblia i formacja",
     url: "https://polskieradio.cc/biblia-christian-culture/",
     description: "Nowy, czytelny przekład Pisma Świętego z języków oryginalnych (hebrajski WLC/OSHB oraz grecki SBLGNT) z czterema warstwami lektury: Przekład, Oryginał, Głębia (przypisy i warianty tekstowe) oraz Osobiście, a także darmowe wydania PDF, EPUB 3 i TXT.",
-    tags: ["biblia christian culture", "bcc", "przekład biblii", "stary testament", "nowy testament", "wlc", "hebrajski", "sblgnt", "greka", "księga psalmów", "psalmy 1-41", "ewangelia jana", "1 list jana", "epub", "pdf", "pismo święte", "czytnik biblii"],
+    tags: ["biblia christian culture", "bcc", "przekład biblii", "stary testament", "nowy testament", "wlc", "hebrajski", "sblgnt", "greka", "księga psalmów", "psalmy 1-72", "ewangelia jana", "1 list jana", "epub", "pdf", "pismo święte", "czytnik biblii"],
     featured: true
   },
   {
@@ -535,17 +535,21 @@ const CORE_PROJECTS = [
     featured: true
   },
   {
-    title: "Księga Psalmów 1–41 (Księga I Psałterza) — Biblia Christian Culture",
+    title: "Księga Psalmów 1–72 (Księgi I–II Psałterza) — Biblia Christian Culture",
     category: "Biblia i formacja",
     url: "https://polskieradio.cc/biblia-christian-culture/psalmy/",
-    description: "Pełna Księga Pierwsza Psałterza (Psalmy 1–41, 616 wersetów) w przekładzie Biblia Christian Culture z oficjalnego hebrajskiego WLC/OSHB (RTL), 100% polskimi glosami, aparatem Ketiv/Qere, przypisami, warstwą modlitewną oraz darmowymi wydaniami PDF, EPUB 3 i TXT.",
+    description: "Pełne Księgi Pierwsza i Druga Psałterza (Psalmy 1–72, 1 081 wersetów) w przekładzie Biblia Christian Culture z oficjalnego hebrajskiego WLC/OSHB (RTL), 100% polskimi glosami, aparatem Ketiv/Qere, przypisami, warstwą modlitewną oraz darmowymi wydaniami PDF, EPUB 3 i TXT.",
     tags: [
-      "księga psalmów", "psalmy", "psalmy 1-41", "księga pierwsza psałterza", "psałterz",
+      "księga psalmów", "psalmy", "psalmy 1-72", "psalmy 42-72", "księga pierwsza psałterza", "księga druga psałterza", "psałterz",
       "psalm 1", "psalm 2", "psalm 8", "psalm 14", "psalm 16", "psalm 18", "psalm 19",
       "psalm 22", "psalm 23", "psalm 24", "psalm 25", "psalm 27", "psalm 29", "psalm 30",
       "psalm 31", "psalm 32", "psalm 33", "psalm 34", "psalm 35", "psalm 36", "psalm 37",
-      "psalm 38", "psalm 39", "psalm 40", "psalm 41",
-      "pan jest moim pasterzem", "biblia christian culture", "bcc", "czytambiblię",
+      "psalm 38", "psalm 39", "psalm 40", "psalm 41", "psalm 42", "psalm 43", "psalm 45",
+      "psalm 46", "psalm 47", "psalm 48", "psalm 49", "psalm 50", "psalm 51", "psalm 55",
+      "psalm 56", "psalm 57", "psalm 61", "psalm 62", "psalm 63", "psalm 65", "psalm 66",
+      "psalm 67", "psalm 68", "psalm 69", "psalm 70", "psalm 71", "psalm 72",
+      "pan jest moim pasterzem", "stwórz we mnie boże czyste serce", "bóg jest naszą ucieczką",
+      "biblia christian culture", "bcc", "czytambiblię",
       "stary testament", "hebrajski", "wlc", "epub", "pdf"
     ],
     featured: true
@@ -1712,7 +1716,7 @@ function loadEcosystemRecentUpdates() {
       category: 'Biblia i formacja',
       url: 'https://polskieradio.cc/biblia-christian-culture/',
       description: 'Współczesny polski przekład Pisma Świętego z hebrajskiego i greckiego z czterema warstwami lektury, oryginałem i wydaniami PDF/EPUB/TXT.',
-      tags: ['biblia christian culture', 'bcc', 'księga psalmów', 'psalmy 1-41', 'ewangelia jana', '1 list jana', 'przekład', 'epub', 'pdf'],
+      tags: ['biblia christian culture', 'bcc', 'księga psalmów', 'psalmy 1-72', 'ewangelia jana', '1 list jana', 'przekład', 'epub', 'pdf'],
       featured: true
     },
     {
