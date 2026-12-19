@@ -2488,6 +2488,18 @@ export default {
         redirectUrl.search = '?room=tv_bcm24';
         return Response.redirect(redirectUrl.toString(), 302);
       }
+      if (decodedP === '/lumina2') {
+        // LUMINA etap 3 — adres alternatywny: /lumina2 i /Lumina2 serwują Lumina2.html.
+        // Worker działa przed _redirects, więc reguła w _redirects sama nie wystarczała (404).
+        const assetUrl = new URL(request.url);
+        assetUrl.pathname = '/Lumina2.html';
+        assetUrl.search = '';
+        const assetResp = await env.ASSETS.fetch(new Request(assetUrl.toString(), { method: request.method, headers: { 'Accept': 'text/html' } }));
+        const headers = new Headers(assetResp.headers);
+        headers.set('X-Robots-Tag', 'noindex, nofollow');
+        headers.set('Cache-Control', 'public, max-age=0, must-revalidate');
+        return new Response(assetResp.body, { status: assetResp.status, headers });
+      }
       if (decodedP === '/tablica') {
         const redirectUrl = new URL(request.url);
         redirectUrl.pathname = '/lumina-tablica';
