@@ -2077,6 +2077,14 @@ export default {
       bccTarget.pathname = '/biblia-christian-culture/';
       return Response.redirect(bccTarget.toString(), 301);
     }
+    if (decodedBccAlias === '/biblia-christian-culture/psalmow' || decodedBccAlias.startsWith('/biblia-christian-culture/psalmow/')) {
+      const bccPsTarget = new URL(request.url);
+      const rest = decodedBccAlias.slice('/biblia-christian-culture/psalmow'.length).replace(/^\/+/, '');
+      bccPsTarget.pathname = !rest
+        ? '/biblia-christian-culture/psalmy/'
+        : (rest.includes('.') ? `/biblia-christian-culture/psalmy/${rest}` : `/biblia-christian-culture/psalmy/${rest}/`);
+      return Response.redirect(bccPsTarget.toString(), 301);
+    }
     // Owner-approved THE JOURNAL landing and campaign aliases. /nastolatki remains reserved.
     // Advanced-mode Functions must handle redirects themselves rather than relying on _redirects.
     const journalPath = url.pathname.toLowerCase().replace(/\/$/, '');

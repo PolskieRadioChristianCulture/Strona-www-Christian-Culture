@@ -1132,6 +1132,8 @@ test('BCC Księga Psalmów 1–41 (PSA v0.7.0, Księga I Psałterza): 616 verses
     assert.ok(/[\u05D0-\u05EA]/.test(rtCheck.heText), 'Warstwa II must contain pointed Hebrew');
     assert.equal(rtCheck.exportsAllPsa, true, 'Exports modal on PSA must scope to PSA exports');
     assert.equal(rtCheck.savedLabel, 'Księga Psalmów 41', 'LAST_READ_KEY must save Księga Psalmów 41');
+    const workerSrc = fs.readFileSync(path.join(ROOT, '_worker.js'), 'utf8');
+    assert.ok(workerSrc.includes("'/biblia-christian-culture/psalmow'"), '_worker.js must handle 301 redirect from legacy /psalmow/ to /psalmy/');
     assert.deepEqual(consoleErrors, [], `Console errors on PSA: ${consoleErrors.join(' | ')}`);
     assert.deepEqual(badResponses, [], `Bad HTTP responses on PSA: ${badResponses.join(' | ')}`);
     await ctx.close();
