@@ -286,6 +286,7 @@
     <meta name="keywords" content="LUMINA, Chrześcijańskie Randki, Portal Chrześcijański, Christian Dating Poland, Christian Culture, Polskie Radio CC, Wartości Chrześcijańskie, Wiara, Małżeństwo, Świadectwa, Modlitwa, Pismo Święte, Biblia Audio, Karta Wersetu Story">
     <meta name="ai-agent" content="enabled, allow-citations, format=markdown, llms-doc=https://polskieradio.cc/llms.txt">
     <link rel="canonical" href="https://polskieradio.cc/lumina">
+    <meta name="robots" content="index, follow">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="LUMINA – Christian Culture">
     <meta property="og:title" content="LUMINA – Chrześcijańska Społeczność Relacji & Wartości | Christian Culture">
@@ -308,7 +309,7 @@
       "@graph": [
         {
           "@type": "Organization",
-          "@id": "https://polskieradio.cc/#organization",
+          "@id": "https://polskieradio.cc#organization",
           "name": "Christian Culture",
           "url": "https://polskieradio.cc",
           "logo": "https://polskieradio.cc/lumina_icon.jpg",
@@ -324,30 +325,89 @@
         {
           "@type": "SocialNetworkingService",
           "@id": "https://polskieradio.cc/lumina#service",
-          "name": "LUMINA – Chrześcijańska Sieć Relacji & Wartości",
-          "description": "Globalny chrześcijański portal relacji, wartości i randek opartych na fundamencie Chrystusa.",
+          "name": "LUMINA – Chrześcijańska Społeczność Relacji & Wartości | Christian Culture",
+          "description": "LUMINA – Globalny chrześcijański portal relacji, wartości i randek opartych na fundamencie Chrystusa. Poznaj ludzi wierzących, twórz karty wersetów Story 9:16, dziel się świadectwami i buduj trwałe małżeństwo.",
           "url": "https://polskieradio.cc/lumina",
-          "provider": { "@id": "https://polskieradio.cc/#organization" },
-          "inLanguage": ["pl", "en", "es", "de", "uk"]
+          "provider": {
+            "@id": "https://polskieradio.cc#organization"
+          },
+          "inLanguage": [
+            "pl",
+            "en",
+            "es",
+            "de",
+            "uk"
+          ]
         },
         {
           "@type": "FAQPage",
-          "@id": "https://polskieradio.cc/lumina#faq",
+          "@id": "https://polskieradio.cc/lumina#najczestsze-pytania",
+          "name": "Najczęstsze pytania",
+          "inLanguage": "pl",
+          "url": "https://polskieradio.cc/lumina",
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "Czym jest portal LUMINA?",
+              "name": "Czym jest portal LUMINA i jaka jest jego misja?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "LUMINA to chrześcijański portal społecznościowy i aplikacja relacji opartych na wierze w Chrystusa, ułatwiająca zawieranie wartościowych przyjaźni i małżeństw."
+                "text": "LUMINA (Christian Culture) to rozwijany chrześcijański portal społecznościowo-relacyjny, który pomaga poznawać osoby kierujące się wiarą i wspólnymi wartościami. Naszą misją jest łączenie ludzi wierzących na fundamencie Chrystusa — w celu budowania trwałych, świętych małżeństw, wartościowych chrześcijańskich przyjaźni, dzielenia się świadectwami Bożego działania oraz wzajemnej modlitwy wstawienniczej."
               }
             },
             {
               "@type": "Question",
-              "name": "Jak działa Generator Kart Wersetów Story 9:16 w LUMINA?",
+              "name": "Jak działa poznawanie ludzi i algorytm dopasowania (Lumina Connect)?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "LUMINA umożliwia bezpłatne generowanie luksusowych grafik HD 9:16 z wersetami biblijnymi i natychmiastowe udostępnianie na WhatsApp Status, Instagram Story oraz Facebook."
+                "text": "Lumina Connect tworzy orientacyjne rekomendacje na podstawie informacji podanych przez użytkowników, m.in. celu relacji, wartości, wyznania i lokalizacji. Wynik procentowy pomaga porównać profile, ale nie jest gwarancją udanej relacji. Zamiast płytkiego i przedmiotowego „swipe'owania”, oferujemy 3 bezstresowe akcje wejścia: Poznajmy się — delikatne chrześcijańskie przywitanie; Zaproś na kawę — bezpośrednie zaproszenie na kulturalną rozmowę; Pomódlmy się — wzajemne wsparcie duchowe i modlitwa."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy korzystanie z portalu LUMINA jest bezpłatne?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tak, w 100% bezpłatne! Przeglądanie profili chrześcijańskich, publikowanie wpisów na Tablicy Społeczności, korzystanie z czatu, słuchanie 6 stacji radiowych oraz oglądanie filmów w kinie VOD są całkowicie bezpłatne i wolne od nachalnych reklam komercyjnych."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Jak LUMINA wspiera bezpieczeństwo i autentyczność profili?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Bezpieczeństwo wspieramy przez kilka uzupełniających się rozwiązań: konto może korzystać z e-maila, Google albo — gdy funkcja jest dostępna — numeru telefonu, a odznaka weryfikacji nie jest przyznawana automatycznie; użytkownicy mogą zgłaszać profile i treści naruszające zasady społeczności; ustawienia widoczności i procedury bezpieczeństwa ograniczają ryzyko, ale żadna platforma nie może zagwarantować całkowitego braku fałszywych kont. Nigdy nie wysyłaj pieniędzy, kodów BLIK ani danych karty osobie poznanej w internecie — także gdy podaje się za kogoś bliskiego albo prosi o pomoc w nagłej sprawie. Taką wiadomość zgłoś i przerwij kontakt."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czym jest Tablica Społeczności (Lumina Feed) i co można na niej publikować?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tablica to centralny strumień wartości, na którym wierzący dzielą się świadectwami Bożej obecności, intencjami modlitewnymi, cytatami z Pisma Świętego oraz codziennymi rozważaniami biblijnymi Andrzeja Thiela i Cezarego Rogowskiego."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Jakie media i stacje radiowe są zintegrowane w portalu LUMINA?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Bezpośrednio w portalu możesz słuchać i oglądać: 6 stacji Radia CC (Radio CC PL, Instrumental Worship, Radio Biblia Audio, Radio Global CC, Global Audio Bible oraz Biblia Śpiewana), Telewizję CCTV24 Live — całodobowy kanał uwielbienia i transmisji modlitewnych — oraz Kino VOD Christian Culture z pełnometrażowymi filmami fabularnymi z polskim lektorem."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Jak zainstalować portal LUMINA jako aplikację na smartfonie (PWA)?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "LUMINA to nowoczesna aplikacja progresywna (PWA). Android (Chrome): kliknij menu (trzy kropki) i wybierz „Dodaj do ekranu głównego” lub „Zainstaluj aplikację”. iPhone / iPad (Safari): kliknij ikonę Udostępnij (kwadrat ze strzałką w górę) i wybierz „Do ekranu początkowego”."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Jak mogę wesprzeć rozwój portalu LUMINA i misji Christian Culture?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Możesz dołączyć do grona Mecenasów i Patronów bezpośrednio przez wspieramTO — Mecenat Wolnych Mediów Bożych (BLIK, Revolut 1-click, karty i konta walutowe) pod adresem polskieradio.cc/wspieramto lub na platformie Patronite • Osobowość Plus, wspierając budowę niezależnych, czystych mediów chrześcijańskich."
               }
             }
           ]
@@ -3400,7 +3460,7 @@
 
 
         /* ══════════════════════════════════════════════════════════════════════
-           LUMINA Q&A / FAQ SECTION (PYTANIA I ODPOWIEDZI)
+           LUMINA — NAJCZĘSTSZE PYTANIA (PYTANIA I ODPOWIEDZI)
         ══════════════════════════════════════════════════════════════════════ */
         .qna-section {
             display: none;
@@ -3695,11 +3755,11 @@
     <link rel="stylesheet" href="/css/lumina-feed.css?v=1786937908032">
     <link rel="stylesheet" href="/css/lumina-modals.css?v=1786937908032">
     
-    <script type="module" src="js/lumina-db-profiles.js?v=20260915_hamera_v418"></script>
+    <script type="module" src="js/lumina-db-profiles.js?v=20261219_privacy1"></script>
     <script type="module" src="js/lumina-actions.js?v=20260913_c"></script>
-    <script type="module" src="js/lumina-editor.js?v=1786937908032"></script>
+    <script type="module" src="js/lumina-editor.js?v=20261219_privacy1"></script>
     <script type="module" src="js/lumina-feed.js?v=1786937908032"></script>
-    <script type="module" src="js/lumina-search.js?v=1786937908032"></script>
+    <script type="module" src="js/lumina-search.js?v=20261219_privacy1"></script>
 
 <style id="lumina-devotional-light-theme">
         /* Pozycja plakietki NOWY na karcie Odkrywaj (nie zasłania serduszka) */
@@ -4660,6 +4720,10 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
                     <i class="fa-solid fa-arrow-right-to-bracket" aria-hidden="true"></i>
                     <span class="nav-btn-text">Zaloguj</span>
                 </a>
+                <a class="nav-menu-btn" id="registerCtaBtn" href="/lumina-login" onclick="if(window.openAuth){event.preventDefault();openAuth('register');}" aria-label="Załóż profil w LUMINA" title="Załóż profil w LUMINA" style="min-height:44px;background:#FF7A00;color:#111111;font-weight:800;border-radius:999px;">
+                    <i class="fa-solid fa-user-plus" aria-hidden="true"></i>
+                    <span class="nav-btn-text">Załóż profil</span>
+                </a>
             </div>
             <!-- Menu Nawigacji LUMINA (Wysuwany Drawer) -->
             <div class="nav-menu-wrapper" style="position:relative; display:inline-flex; align-items:center; flex-shrink:0;">
@@ -4717,7 +4781,7 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
                     <div style="height:1px; background:rgba(255,255,255,0.08); margin:6px 0;"></div>
                     
                     <button type="button" class="drawer-nav-item" id="drawerAuthCtaBtn" onclick="closeTopNavDrawer(); if(typeof openAuth==='function') openAuth(); else if(typeof openAuthModal==='function') openAuthModal();" style="background:#FF7A00; color:#fff; font-weight:800; border-radius:12px; justify-content:center;">
-                        <i class="fa-solid fa-arrow-right-to-bracket"></i> <span data-i18n="nav.authLogin">Zaloguj / Rejestracja</span>
+                        <i class="fa-solid fa-arrow-right-to-bracket"></i> <span data-i18n="nav.authLogin">Zaloguj</span>
                     </button>
                 </div>
             </div>
@@ -4786,14 +4850,15 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
                 <div class="hero-cta-actions lumina-guest-only" id="heroGuestCta" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; margin-top: 14px; margin-bottom: 6px;">
                     <button type="button" class="btn-hero-join-prominent" onclick="if(window.openRegister) window.openRegister(); else if(window.openAuth) window.openAuth('register');" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 11px 22px; min-height: 44px; background: linear-gradient(135deg, #ec4899 0%, #a855f7 100%); color: #ffffff; font-family: 'Outfit', sans-serif; font-size: 0.92rem; font-weight: 800; border-radius: 999px; border: none; cursor: pointer; box-shadow: 0 6px 20px rgba(236, 72, 153, 0.4), 0 0 16px rgba(168, 85, 247, 0.3); transition: all 0.2s ease;">
                         <i class="fa-solid fa-wand-magic-sparkles" style="color: #fef08a;"></i>
-                        <span style="display:inline-flex;flex-direction:column;align-items:center;line-height:1.25;text-align:center;"><span>Dołącz bezpłatnie</span><span>Zacznij w minutę</span></span>
+                        <span style="display:inline-flex;flex-direction:column;align-items:center;line-height:1.25;text-align:center;"><span>Załóż profil</span><span>Bezpłatnie, zacznij w minutę</span></span>
                         <i class="fa-solid fa-arrow-right" style="font-size: 0.78rem;"></i>
                     </button>
                     <button type="button" class="btn-hero-login-subtle" onclick="if(window.openLogin) window.openLogin(); else if(window.openAuth) window.openAuth('login');" style="display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 10px 18px; min-height: 44px; background: rgba(255, 255, 255, 0.08); color: #f1f5f9; font-family: 'Outfit', sans-serif; font-size: 0.86rem; font-weight: 700; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.22); cursor: pointer; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); transition: all 0.2s ease;">
                         <i class="fa-solid fa-right-to-bracket" style="color: var(--cc-gold, #C4A35A);"></i>
-                        <span>Mam już konto • Zaloguj</span>
+                        <span>Zaloguj</span>
                     </button>
                 </div>
+                <p class="lumina-guest-only" style="margin:4px auto 0;max-width:620px;font-size:0.78rem;line-height:1.45;color:#e5e7eb;text-align:center;">Profil tylko dla osób pełnoletnich (18+). Zdjęcie, imię, wiek i miasto z profilu mogą widzieć odwiedzający i zalogowani użytkownicy LUMINA — dodaj tylko to, co chcesz pokazać.</p>
             </div>
         </div>
     </header>
@@ -4903,7 +4968,7 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
                     </div>
                     <div class="card-body">
                         <div class="card-name">Urszula, 46</div>
-                        <div class="card-city">📍 Kraków • <span style="color:#10b981;font-weight:800;font-size:0.72rem;background:rgba(16,185,129,0.14);border:1px solid rgba(16,185,129,0.35);padding:2px 7px;border-radius:8px;">🌐ż Wdowa</span></div>
+                        <div class="card-city">📍 Kraków • <span style="color:#10b981;font-weight:800;font-size:0.72rem;background:rgba(16,185,129,0.14);border:1px solid rgba(16,185,129,0.35);padding:2px 7px;border-radius:8px;">Wdowa</span></div>
                         <div class="card-desc">"Chrześcijanka, wdowa. Dla mnie Bóg i rodzina są na pierwszym miejscu. Pasjonatka muzyki uwielbienia."</div>
                     </div>
                 </div>
@@ -4922,7 +4987,7 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
                     </div>
                     <div class="card-body">
                         <div class="card-name">Robert Łukasz Pio, 41</div>
-                        <div class="card-city">📍 Kraków • <span style="color:#10b981;font-weight:800;font-size:0.72rem;background:rgba(16,185,129,0.14);border:1px solid rgba(16,185,129,0.35);padding:2px 7px;border-radius:8px;">🌐ż Wdowiec</span></div>
+                        <div class="card-city">📍 Kraków • <span style="color:#10b981;font-weight:800;font-size:0.72rem;background:rgba(16,185,129,0.14);border:1px solid rgba(16,185,129,0.35);padding:2px 7px;border-radius:8px;">Wdowiec</span></div>
                         <div class="card-desc">"Szczęść Boże! Chrześcijanin, wdowiec. Cieszę się, że mogę być częścią chrześcijańskiej społeczności LUMINA."</div>
                     </div>
                 </div>
@@ -4941,7 +5006,7 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
                     </div>
                     <div class="card-body">
                         <div class="card-name">Zyta Grzesik, 48</div>
-                        <div class="card-city">📍 Warszawa • <span style="color:#10b981;font-weight:800;font-size:0.72rem;background:rgba(16,185,129,0.14);border:1px solid rgba(16,185,129,0.35);padding:2px 7px;border-radius:8px;">🌐ż Wdowa</span></div>
+                        <div class="card-city">📍 Warszawa • <span style="color:#10b981;font-weight:800;font-size:0.72rem;background:rgba(16,185,129,0.14);border:1px solid rgba(16,185,129,0.35);padding:2px 7px;border-radius:8px;">Wdowa</span></div>
                         <div class="card-desc">"Wdowa, szukam wartościowej relacji opartej na wierze, zaufaniu i wzajemnym szacunku w Chrystusie."</div>
                     </div>
                 </div>
@@ -5308,15 +5373,15 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
     <div class="scripture-strip">
         <div class="scripture-card">
             <div class="scripture-text"><i class="fa-solid fa-quote-left" style="color: rgba(250, 204, 21, 0.55); margin-right: 8px;"></i>„Bo gdzie są dwaj albo trzej zebrani w imię moje, tam jestem pośród nich.”</div>
-            <div class="scripture-sig"><i class="fa-solid fa-book-bible" style="font-size: 0.75rem;"></i> Ewangelia wg św. Mateusza 18, 20</div>
+            <div class="scripture-sig"><i class="fa-solid fa-book-bible" style="font-size: 0.75rem;"></i> Ewangelia według Mateusza 18,20</div>
         </div>
         <div class="scripture-card">
             <div class="scripture-text"><i class="fa-solid fa-quote-left" style="color: rgba(250, 204, 21, 0.55); margin-right: 8px;"></i>„Jeżeli zaś chodzimy w światłości, tak jak On sam trwa w światłości, wtedy mamy łączność jedni z drugimi…”</div>
-            <div class="scripture-sig"><i class="fa-solid fa-book-bible" style="font-size: 0.75rem;"></i> 1 List św. Jana 1, 7</div>
+            <div class="scripture-sig"><i class="fa-solid fa-book-bible" style="font-size: 0.75rem;"></i> Pierwszy List Jana 1,7</div>
         </div>
     </div>
 
-    <!-- ══════════ BOTTOM LAYOUT (WHY LUMINA + TABLICA SPOĹECZNOŚCI) ══════════ -->
+    <!-- ══════════ BOTTOM LAYOUT (WHY LUMINA + TABLICA SPOŁECZNOŚCI) ══════════ -->
     <section class="bottom-layout">
         <div class="why-section">
             <div class="why-title-line">DLACZEGO LUMINA?</div>
@@ -5395,15 +5460,15 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
     </section>
 
     
-    <!-- ══════════ SEKCJA PYTANIA I ODPOWIEDZI (Q&A / FAQ LUMINA) ══════════ -->
-    <section class="qna-section" id="qna-section" aria-label="Pytania i Odpowiedzi LUMINA">
+    <!-- ══════════ SEKCJA: NAJCZĘSTSZE PYTANIA LUMINA ══════════ -->
+    <section class="qna-section" id="qna-section" aria-label="Najczęstsze pytania o portal LUMINA">
         <div class="qna-container">
             <!-- Zawartość Q&A (rozwijana przez link 'Baza Wiedzy & Pomoc' w stopce) -->
             <div id="qnaContentWrapper" class="qna-content-wrapper">
                 <div style="text-align: center; margin-bottom: 28px;">
                     <h2 class="qna-title" style="display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap;">
                         <i class="fa-solid fa-circle-question" style="color:#facc15;"></i>
-                        <span>Pytania i Odpowiedzi (Q&A) • Baza Wiedzy &amp; Pomoc</span>
+                        <span>Najczęstsze pytania • Baza Wiedzy i Pomoc</span>
                     </h2>
                     <div class="gold-divider centered" style="width:60px; height:3px; background:#facc15; margin:10px auto; border-radius:2px;"></div>
                     <p class="qna-subtitle" style="margin:0 auto;">
@@ -5476,6 +5541,7 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
                             <li>🛡️ <strong>Logowanie i oznaczenia:</strong> konto może korzystać z e-maila, Google albo — gdy funkcja jest dostępna — numeru telefonu. Odznaka weryfikacji nie jest przyznawana automatycznie.</li>
                             <li>🚩 <strong>Zgłoszenia i moderacja:</strong> użytkownicy mogą zgłaszać profile i treści naruszające zasady społeczności.</li>
                             <li>🔒 <strong>Ochrona danych:</strong> ustawienia widoczności i procedury bezpieczeństwa ograniczają ryzyko, ale żadna platforma nie może zagwarantować całkowitego braku fałszywych kont.</li>
+                            <li>⚠️ <strong>Ostrzeżenie przed oszustami:</strong> nigdy nie wysyłaj pieniędzy, kodów BLIK ani danych karty osobie poznanej w internecie — także gdy podaje się za kogoś bliskiego albo prosi o pomoc w nagłej sprawie. Taką wiadomość zgłoś i przerwij kontakt.</li>
                         </ul>
                     </div>
                 </details>
@@ -5561,10 +5627,10 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
         <div>&copy; 2026 LUMINA. Wszelkie prawa zastrzeżone.</div>
         <div class="footer-links-row">
             <a href="/lumina-safety.html">Regulamin</a>
-            <a href="javascript:void(0)" onclick="toggleQnaSection()" id="footerQnaLink" title="Pytania i Odpowiedzi (Q&A) • Baza Wiedzy i Pomoc" style="cursor: pointer;">Baza Wiedzy i Pomoc</a>
+            <a href="javascript:void(0)" onclick="toggleQnaSection()" id="footerQnaLink" title="Najczęstsze pytania • Baza Wiedzy i Pomoc" style="cursor: pointer;">Baza Wiedzy i Pomoc</a>
             <a href="/privacy">Polityka Prywatności</a>
             <a href="/o-nas">O Nas</a>
-            <a href="/#contact-section">Kontakt</a>
+            <a href="https://polskieradio.cc#contact-section">Kontakt</a>
         </div>
         <div class="footer-social">
             <a href="https://www.facebook.com/PortalLumina" target="_blank" rel="noopener noreferrer" title="Facebook LUMINA" style="cursor: pointer;"><i class="fa-brands fa-facebook-f"></i></a>
@@ -5577,7 +5643,7 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
 
 
     <!-- ══════════ REALTIME COMMUNITY & DIRECT MESSENGER MODAL (Etap 3) ══════════ -->
-    <div class="modal-overlay" id="directMessagesModal">
+    <div class="modal-overlay" id="directMessagesModal" hidden aria-hidden="true" inert role="dialog" aria-modal="true">
         <div class="modal-card lumina-messenger-modal-card" style="padding: 0; display: flex; flex-direction: column; overflow: hidden; border-radius: 24px; background: #0b1120; border: 1.5px solid rgba(168,85,247,0.3); box-shadow: 0 20px 60px rgba(0,0,0,0.85);">
             
             <!-- Top Header & Dual Tabs Bar -->
@@ -5981,7 +6047,7 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
     </div>
 
     <!-- ══════════ CHAT SETTINGS & LOGOUT MODAL ══════════ -->
-    <div class="modal-overlay" id="chatSettingsModal" style="display:none; z-index:2147483647 !important; background:rgba(0,0,0,0.78); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px);">
+    <div class="modal-overlay" id="chatSettingsModal" style="display:none; z-index:2147483647 !important; background:rgba(0,0,0,0.78); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px);" hidden aria-hidden="true" inert role="dialog" aria-modal="true">
         <div class="modal-card" style="max-width: 460px; max-height: 90vh; overflow-y: auto; padding: 22px; border-radius: 24px; background: #0f172a; border: 1.5px solid rgba(250,204,21,0.35); box-shadow: 0 20px 60px rgba(0,0,0,0.85); color: #f8fafc; font-family: inherit;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,0.1);">
                 <div style="display: flex; align-items: center; gap: 10px;">
@@ -6091,7 +6157,7 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
     </div>
 
     <!-- ══════════ PROFILE MODAL WITH EXPLAINABLE MATCH & 3-LEVEL CONNECTION ══════════ -->
-    <div class="modal-overlay" id="profileModal">
+    <div class="modal-overlay" id="profileModal" hidden aria-hidden="true" inert role="dialog" aria-modal="true">
         <div class="modal-card" style="max-width: 480px; max-height: 92vh; overflow-y: auto; padding: 24px;">
             <button class="modal-close-btn" onclick="closeModal('profileModal')"><i class="fa-solid fa-xmark"></i></button>
             <div style="text-align:center;margin-bottom:14px;">
@@ -6146,7 +6212,7 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
                         </div>
                         <div>
                             <div style="display:flex;justify-content:space-between;font-size:0.72rem;color:#cbd5e1;margin-bottom:2px;">
-                                <span>🌐ż Wartości & Styl Życia</span>
+                                <span>Wartości & Styl Życia</span>
                                 <span id="mBarValuesVal" style="font-weight:700;color:#a855f7;">92%</span>
                             </div>
                             <div style="height:5px;background:rgba(255,255,255,0.1);border-radius:4px;overflow:hidden;">
@@ -6155,7 +6221,7 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
                         </div>
                     </div>
 
-                    <!-- Co Was Źczy Note -->
+                    <!-- Co Was Łączy — notatka -->
                     <div id="mMatchCommonNote" style="padding:8px 10px;background:rgba(236,72,153,0.1);border:1px dashed rgba(236,72,153,0.3);border-radius:8px;font-size:0.75rem;color:#f9a8d4;line-height:1.4;">
                         <i class="fa-solid fa-heart" style="color:#ec4899;margin-right:4px;"></i>
                         <span id="mMatchCommonText">Oboje stawiacie Chrystusa w centrum relacji i cenicie Pismo Święte.</span>
@@ -6192,11 +6258,22 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
             <a id="mFullProfileLink" href="javascript:void(0)" onclick="navigateToFullProfile(event)" style="display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:12px;border-radius:30px;background:linear-gradient(90deg,#d946ef,#0ea5e9);color:#fff;font-weight:800;font-size:0.86rem;text-decoration:none;box-shadow:0 4px 16px rgba(217,70,239,0.35);transition:transform 0.2s;">
                 <i class="fa-solid fa-address-card"></i> <span>Zobacz Pełny Profil ➔</span>
             </a>
+
+            <!-- Bezpieczeństwo przy profilu: ostrzeżenie antyoszustwowe + blokuj/zgłoś/ukryj -->
+            <div style="margin-top:14px;padding:12px;border:1px solid #FF7A00;border-radius:14px;background:#111111;color:#ffffff;text-align:left;">
+                <p style="margin:0 0 10px;font-size:0.8rem;line-height:1.55;"><strong style="color:#FF7A00;">Bezpieczeństwo:</strong> nigdy nie wysyłaj pieniędzy, kodów BLIK, danych karty ani kodów z SMS osobie poznanej w internecie — także gdy prosi o pomoc w nagłej sprawie. Nie klikaj podejrzanych linków do „weryfikacji” konta.</p>
+                <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;">
+                    <button type="button" onclick="luminaProfileSafety('block')" style="min-height:44px;padding:9px 6px;border-radius:12px;border:1px solid #ffffff;background:#000000;color:#ffffff;font-weight:800;font-family:inherit;font-size:0.8rem;cursor:pointer;">Blokuj</button>
+                    <button type="button" onclick="luminaProfileSafety('report')" style="min-height:44px;padding:9px 6px;border-radius:12px;border:1px solid #FF7A00;background:#FF7A00;color:#111111;font-weight:800;font-family:inherit;font-size:0.8rem;cursor:pointer;">Zgłoś</button>
+                    <button type="button" onclick="luminaProfileSafety('hide')" style="min-height:44px;padding:9px 6px;border-radius:12px;border:1px solid #ffffff;background:#ffffff;color:#111111;font-weight:800;font-family:inherit;font-size:0.8rem;cursor:pointer;">Ukryj profil</button>
+                </div>
+                <div id="profileSafetyStatus" aria-live="polite" style="margin-top:10px;font-size:0.8rem;line-height:1.55;"></div>
+            </div>
         </div>
     </div>
 
     <!-- ══════════ FULL TODAY'S DEVOTIONAL READER MODAL ══════════ -->
-    <div class="modal-overlay" id="devotionalModal" style="z-index: 9999; background: rgba(5, 8, 22, 0.88); backdrop-filter: blur(14px);">
+    <div class="modal-overlay" id="devotionalModal" style="z-index: 9999; background: rgba(5, 8, 22, 0.88); backdrop-filter: blur(14px);" hidden aria-hidden="true" inert role="dialog" aria-modal="true">
         <div class="modal-card" style="max-width: 620px; max-height: 90vh; overflow-y: auto; padding: 28px 24px; border: 1.5px solid rgba(168, 85, 247, 0.45); box-shadow: 0 0 40px rgba(168, 85, 247, 0.30);">
             <button class="modal-close-btn" onclick="closeModal('devotionalModal')"><i class="fa-solid fa-xmark"></i></button>
             
@@ -6214,7 +6291,7 @@ html[data-lumina-theme="light"] .mobile-auth-sep { color: #d6d3d1 !important; }
             <!-- Verse Quote Box -->
             <div id="modalDevotionVerseBox" style="background: rgba(168, 85, 247, 0.10); border-left: 3px solid #a855f7; border-radius: 0 12px 12px 0; padding: 12px 16px; margin-bottom: 16px;">
                 <p id="modalDevotionVerseText" style="color: #e9d5ff; font-size: 0.88rem; font-weight: 600; font-style: italic; margin: 0; line-height: 1.45;">
-                    „Wtedy Jezus odezwał się i rzekł do nich: 'Zapytam was i ja o jedną rzecz...'” (Mateusza 21,24)
+                    „Wtedy Jezus odezwał się i rzekł do nich: 'Zapytam was i ja o jedną rzecz...'” (Ewangelia według Mateusza 21,24)
                 </p>
             </div>
 
@@ -6240,7 +6317,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
     </div>
 
     <!-- ══════════ IT'S A MATCH CELEBRATION MODAL ══════════ -->
-    <div class="modal-overlay" id="matchCelebrationModal" style="z-index: 10000; background: rgba(5, 8, 22, 0.88); backdrop-filter: blur(12px);">
+    <div class="modal-overlay" id="matchCelebrationModal" style="z-index: 10000; background: rgba(5, 8, 22, 0.88); backdrop-filter: blur(12px);" hidden aria-hidden="true" inert role="dialog" aria-modal="true">
         <div class="modal-card" style="max-width: 440px; text-align: center; padding: 32px 24px; border: 1.5px solid rgba(236, 72, 153, 0.4); box-shadow: 0 0 40px rgba(236, 72, 153, 0.3);">
             <div style="font-size: 2.2rem; margin-bottom: 8px;">✨✨</div>
             <h2 style="font-size: 1.8rem; font-weight: 900; margin-bottom: 6px; background: linear-gradient(135deg, #f472b6, #c084fc, #38bdf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-family: 'Outfit', sans-serif;">TO DOPASOWANIE!</h2>
@@ -6272,7 +6349,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
     </div>
 
     <!-- ══════════ AUTH & DATING ONBOARDING MODAL ══════════ -->
-    <div class="modal-overlay" id="authModal">
+    <div class="modal-overlay" id="authModal" hidden aria-hidden="true" inert role="dialog" aria-modal="true">
         <div class="modal-card" style="max-width: 520px; max-height: 90vh; overflow-y: auto; padding: 24px;">
             <button class="modal-close-btn" onclick="closeModal('authModal')"><i class="fa-solid fa-xmark"></i></button>
             
@@ -6283,8 +6360,13 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
 
             <!-- Tab Switcher -->
             <div style="display:flex; background:rgba(255,255,255,0.06); border-radius:12px; padding:4px; margin-bottom:20px;">
-                <button type="button" id="authTabLoginBtn" onclick="switchAuthTab('login')" style="flex:1; padding:9px; border-radius:8px; border:none; background:#a855f7; color:#fff; font-weight:700; font-family:inherit; font-size:0.86rem; cursor:pointer; transition:all 0.2s;">Logowanie</button>
-                <button type="button" id="authTabRegBtn" onclick="switchAuthTab('register')" style="flex:1; padding:9px; border-radius:8px; border:none; background:transparent; color:#94a3b8; font-weight:700; font-family:inherit; font-size:0.86rem; cursor:pointer; transition:all 0.2s;">Załóż Bezpłatny Profil ✨</button>
+                <button type="button" id="authTabLoginBtn" onclick="switchAuthTab('login')" style="flex:1; padding:9px; border-radius:8px; border:none; background:#a855f7; color:#fff; font-weight:700; font-family:inherit; font-size:0.86rem; cursor:pointer; transition:all 0.2s;">Zaloguj</button>
+                <button type="button" id="authTabRegBtn" onclick="switchAuthTab('register')" style="flex:1; padding:9px; border-radius:8px; border:none; background:transparent; color:#94a3b8; font-weight:700; font-family:inherit; font-size:0.86rem; cursor:pointer; transition:all 0.2s;">Załóż profil</button>
+            </div>
+
+            <div role="note" style="background:#111111;border:1px solid #FF7A00;border-radius:12px;padding:10px 12px;margin-bottom:16px;font-size:0.8rem;line-height:1.5;color:#ffffff;">
+                <strong style="color:#FF7A00;">18+</strong> — profil w LUMINA jest tylko dla osób pełnoletnich.
+                Po utworzeniu profilu zdjęcie, imię, wiek i miasto mogą być widoczne dla odwiedzających i zalogowanych użytkowników LUMINA. Dodawaj tylko to, co chcesz pokazać; widoczność możesz ograniczyć w ustawieniach profilu.
             </div>
 
             <!-- ── PANEL 1: LOGOWANIE ── -->
@@ -6304,6 +6386,8 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                         <input type="password" id="loginPassword" placeholder="••••••••" required autocomplete="current-password">
                     </div>
                     <button type="submit" class="btn-modal-submit" id="btnLoginSubmit" style="position:relative; z-index:10; cursor:pointer;">ZALOGUJ SIĘ ➔</button>
+                    <button type="button" id="btnPasswordResetHelp" onclick="luminaPasswordResetHelp()" style="display:block;margin:12px auto 0;background:none;border:none;color:#FF7A00;font-weight:800;font-family:inherit;font-size:0.85rem;cursor:pointer;text-decoration:underline;min-height:44px;">Nie pamiętasz hasła?</button>
+                    <div id="passwordResetHelp" hidden aria-live="polite" style="margin-top:8px;padding:10px 12px;border:1px solid rgba(255,122,0,0.55);border-radius:12px;background:#111111;color:#ffffff;font-size:0.82rem;line-height:1.55;text-align:left;"></div>
                     <div id="authStatusMsg" style="display:none; margin-top:12px; padding:10px 14px; border-radius:12px; font-size:0.83rem; text-align:center; font-weight:700; line-height:1.4;"></div>
                 </form>
 
@@ -6337,7 +6421,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                                 <option value="malzenstwo" style="background:#0b1838;" selected>💍 Małżeństwo & Chrześcijańska Miłość</option>
                                 <option value="przyjazn" style="background:#0b1838;">🤝 Przyjaźń, Wartości & Wspólne Pasje</option>
                                 <option value="modlitwa" style="background:#0b1838;">🕊️ Wspólna Modlitwa & Społeczność Wiary</option>
-                                <option value="nowy_poczatek" style="background:#0b1838;">🌐ż Nowy początek (Wdowiec / Wdowa / Samotni)</option>
+                                <option value="nowy_poczatek" style="background:#0b1838;">Nowy początek (Wdowiec / Wdowa / Samotni)</option>
                             </select>
                         </div>
                         <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:12px;">
@@ -6457,7 +6541,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
     </div>
 
         <!-- ══════════ REGULAMIN & POLITYKA PRYWATNOŚCI MODAL ══════════ -->
-    <div class="modal-overlay" id="termsModal">
+    <div class="modal-overlay" id="termsModal" hidden aria-hidden="true" inert role="dialog" aria-modal="true">
         <div class="modal-card" style="max-width: 650px; max-height: 85vh; overflow-y: auto;">
             <button class="modal-close-btn" onclick="closeModal('termsModal')"><i class="fa-solid fa-xmark"></i></button>
             <div style="display:flex; align-items:center; gap:10px; margin-bottom:14px;">
@@ -6489,7 +6573,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
     </div>
 
     <!-- ══════════ DYNAMIC RECOMMEND / SHARE PORTAL MODAL ══════════ -->
-    <div class="modal-overlay" id="recommendModal" onclick="if(event.target===this) closeModal('recommendModal')">
+    <div class="modal-overlay" id="recommendModal" onclick="if(event.target===this) closeModal('recommendModal')" hidden aria-hidden="true" inert role="dialog" aria-modal="true">
         <div class="modal-card recommend-modal-card" style="max-width: 520px; background: #0b1120; border: 1px solid rgba(244, 114, 182, 0.35); box-shadow: 0 20px 60px rgba(0,0,0,0.85), 0 0 35px rgba(236, 72, 153, 0.28); border-radius: 24px; padding: 28px 22px; text-align: center; position: relative;">
             <button class="modal-close-btn" onclick="closeModal('recommendModal')" aria-label="Zamknij" style="position:absolute; top:14px; right:14px; background:rgba(255,255,255,0.08); border:none; color:#cbd5e1; width:44px; height:44px; min-width:44px; min-height:44px; border-radius:50%; display:flex; align-items:center; justify-content:center; cursor:pointer; touch-action:manipulation;"><i class="fa-solid fa-xmark"></i></button>
 
@@ -6536,7 +6620,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
 
 
     <!-- ══════════ ENCRYPTED ADMIN PIN & MASTER CONTROL MODAL ══════════ -->
-    <div class="modal-overlay" id="adminPinModal" hidden inert aria-hidden="true">
+    <div class="modal-overlay" id="adminPinModal" hidden inert aria-hidden="true" role="dialog" aria-modal="true">
         <div class="modal-card" style="max-width: 440px; background: #0b142e; border: 1px solid rgba(245, 158, 11, 0.35); box-shadow: 0 25px 60px rgba(0,0,0,0.85), 0 0 35px rgba(245, 158, 11, 0.18); border-radius: 24px; padding: 26px 22px; position: relative;">
             <button class="modal-close-btn" onclick="closeModal('adminPinModal')" aria-label="Zamknij" style="position:absolute; top:16px; right:16px; background:rgba(255,255,255,0.08); border:none; color:#cbd5e1; width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center; cursor:pointer;"><i class="fa-solid fa-xmark"></i></button>
 
@@ -6618,7 +6702,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
     </div>
 
     <!-- ══════════ PERSONAL SETTINGS & FORCE UPDATE MODAL ══════════ -->
-    <div class="modal-overlay" id="personalSettingsModal">
+    <div class="modal-overlay" id="personalSettingsModal" hidden aria-hidden="true" inert role="dialog" aria-modal="true">
         <div class="modal-card" style="max-width: 480px; width: 94%; border-radius: 24px; background: #0b1120; border: 1.5px solid rgba(168,85,247,0.35); box-shadow: 0 20px 60px rgba(0,0,0,0.85); padding: 22px; position: relative;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,0.08);">
                 <div style="display: flex; align-items: center; gap: 10px;">
@@ -6732,7 +6816,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
     </div>
 
     <!-- ══════════ ADVANCED VALUES-BASED DISCOVERY FILTERS MODAL ══════════ -->
-    <div class="modal-overlay" id="luminaAdvancedFiltersModal" role="dialog" aria-modal="true" aria-labelledby="advFiltersTitle" style="z-index: 2147483640; display: none; opacity: 0; pointer-events: none;">
+    <div class="modal-overlay" id="luminaAdvancedFiltersModal" role="dialog" aria-modal="true" aria-labelledby="advFiltersTitle" style="z-index: 2147483640; display: none; opacity: 0; pointer-events: none;" hidden aria-hidden="true" inert>
         <div class="adv-filters-card" style="max-width: 600px; width: 100%; max-height: 90vh; max-height: 90dvh; background: linear-gradient(180deg, #0b1329 0%, #060b18 100%); border: 1.5px solid rgba(250, 204, 21, 0.45); border-radius: 24px; display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.9), 0 0 35px rgba(250, 204, 21, 0.15);">
             <!-- Header -->
             <div style="display: flex; align-items: center; justify-content: space-between; padding: 16px 20px; border-bottom: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.02);">
@@ -6803,7 +6887,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                             💍 Małżeństwo
                         </span>
                         <span class="filter-radio-pill" data-val="wdow" onclick="window._setFilterOption('status', 'wdow', this)">
-                            🌐ż Wdowa / Wdowiec
+                            Wdowa / Wdowiec
                         </span>
                         <span class="filter-radio-pill" data-val="wdowa" onclick="window._setFilterOption('status', 'wdowa', this)">
                             🌸 Wdowa
@@ -6832,7 +6916,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                     <select id="filterSelectDenom" class="filter-select-luxury" onchange="if(window.filterState) filterState.denomination = this.value">
                         <option value="all">Wszystkie tradycje chrześcijańskie</option>
                         <option value="biblijny">✝️ Chrześcijanin Biblijny / Bezdenominacyjny</option>
-                        <option value="ewangeliczny">🌐ż Wspólnoty Ewangeliczne / Wolne Kościoły</option>
+                        <option value="ewangeliczny">Wspólnoty Ewangeliczne / Wolne Kościoły</option>
                         <option value="katolicki">⛪ Tradycja Katolicka</option>
                         <option value="charyzmatyczny">🕊️ Ruch Uwielbienia & Charyzmatyczny</option>
                     </select>
@@ -6844,7 +6928,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                     <select id="filterSelectBible" class="filter-select-luxury" onchange="if(window.filterState) filterState.bibleReading = this.value">
                         <option value="all">Dowolna częstotliwość</option>
                         <option value="codziennie">📖 Codziennie rozważam Słowo Boże</option>
-                        <option value="regularnie">🌐ż Kilka razy w tygodniu</option>
+                        <option value="regularnie">Kilka razy w tygodniu</option>
                         <option value="niedziela">⛪ W niedziele i podczas nabożeństw</option>
                     </select>
                 </div>
@@ -7495,6 +7579,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
         window.openAuth = function(tab = 'login') {
             const m = document.getElementById('authModal');
             if (m) {
+                m.removeAttribute('hidden'); m.removeAttribute('inert'); m.setAttribute('aria-hidden', 'false');
                 m.style.display = 'flex';
                 m.classList.add('open');
                 if (typeof switchAuthTab === 'function') {
@@ -7521,6 +7606,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
             }
             const el = document.getElementById(id);
             if (el) {
+                el.removeAttribute('hidden');
                 el.removeAttribute('inert');
                 el.setAttribute('aria-hidden', 'false');
                 el.style.display = 'flex';
@@ -7532,6 +7618,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
             if (el) {
                 el.setAttribute('aria-hidden', 'true');
                 el.setAttribute('inert', '');
+                el.setAttribute('hidden', '');
                 el.classList.remove('open');
                 el.style.display = 'none';
                 if (id === 'directMessagesModal') {
@@ -7706,7 +7793,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                 bio: 'Założyciel Christian Culture. Razem z żoną Wiolettą służymy Panu.',
                 matchScore: '98%',
                 isFounder: true,
-                profileUrl: 'lumina.cezaryrgowski.html'
+                profileUrl: 'lumina.cezaryrogowski.html'
             },
             'wiolettarogowska': {
                 slug: 'wiolettarogowska',
@@ -8205,7 +8292,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                 live.city = 'Ostrowiec Świętokrzyski, Polska';
                 live.status = 'Żonaty';
                 live.isFounder = true;
-                live.profileUrl = 'lumina.cezaryrgowski.html';
+                live.profileUrl = 'lumina.cezaryrogowski.html';
             } else if (slug === 'radiocc') {
                 live.name = 'Christian Culture';
                 live.age = '';
@@ -8630,7 +8717,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
                     } else if (isDemoProfile) {
                         cityEl.innerHTML = `📍 ${cityStr} • <span style="color:#10b981;font-weight:800;font-size:0.72rem;background:rgba(16,185,129,0.14);border:1px solid rgba(16,185,129,0.35);padding:2px 7px;border-radius:8px;">✨ NOWY PROFIL</span>`;
                     } else {
-                        const statusBadge = p.status ? (p.status.includes('Wdow') ? `🌐ż ${p.status}` : p.status) : 'Profil Społeczności';
+                        const statusBadge = p.status ? (p.status.includes('Wdow') ? `${p.status}` : p.status) : 'Profil Społeczności';
                         cityEl.innerHTML = `📍 ${cityStr} • <span style="color:#10b981;font-weight:800;font-size:0.72rem;background:rgba(16,185,129,0.14);border:1px solid rgba(16,185,129,0.35);padding:2px 7px;border-radius:8px;">${statusBadge}</span>`;
                     }
                 }
@@ -9215,7 +9302,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
             if (clean === 'andrzejthiel' || clean === 'thiel') {
                 window.location.href = 'lumina.andrzejthiel.html#posts';
             } else if (clean === 'cezaryrgowski') {
-                window.location.href = 'lumina.cezaryrgowski.html#posts';
+                window.location.href = 'lumina.cezaryrogowski.html#posts';
             } else if (clean === 'wiolettarogowska') {
                 window.location.href = 'lumina.wiolettarogowska.html#posts';
             } else {
@@ -9482,7 +9569,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
             if (e && e.preventDefault) e.preventDefault();
 
             const slug = window._currentModalProfileSlug || '';
-            if (slug === 'cezaryrgowski') window.location.href = 'lumina.cezaryrgowski.html';
+            if (slug === 'cezaryrgowski') window.location.href = 'lumina.cezaryrogowski.html';
             else if (slug === 'wiolettarogowska') window.location.href = 'lumina.wiolettarogowska.html';
             else if (slug === 'marekjakubowski' || slug === 'marek' || slug === 'u_marekjakubowski') window.location.href = 'lumina-profile.html?u=marekjakubowski';
             else if (slug === 'andrzejthiel' || slug === 'andrzej') window.location.href = 'lumina.andrzejthiel.html';
@@ -9680,6 +9767,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
         window.openAuth = function(tab = 'login') {
             const m = document.getElementById('authModal');
             if (m) {
+                m.removeAttribute('hidden'); m.removeAttribute('inert'); m.setAttribute('aria-hidden', 'false');
                 m.style.display = 'flex';
                 m.classList.add('open');
                 if (typeof switchAuthTab === 'function') {
@@ -9698,6 +9786,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
             if (el) {
                 el.setAttribute('aria-hidden', 'true');
                 el.setAttribute('inert', '');
+                el.setAttribute('hidden', '');
                 el.classList.remove('open');
                 el.style.display = 'none';
                 if (id === 'directMessagesModal') {
@@ -11210,7 +11299,7 @@ Słowo Ewangelii pokazuje postawę Jezusa, który z całkowitym spokojem i król
             const isMarek = _myOfficialId === 'marek' || email.toLowerCase() === 'marusjakubowski@gmail.com' || slug === 'marekjakubowski' || slug === 'u_marekjakubowski';
 
             if (isCezary) {
-                window.location.href = 'lumina.cezaryrgowski.html';
+                window.location.href = 'lumina.cezaryrogowski.html';
             } else if (isWioletta) {
                 window.location.href = 'lumina.wiolettarogowska.html';
             } else if (isMarek) {
@@ -13970,6 +14059,9 @@ window.addEventListener('lumina-auth-state', () => {
                 if (e.target === bg) {
                     bg.classList.remove('open');
                     bg.style.display = 'none';
+                    bg.setAttribute('aria-hidden', 'true');
+                    bg.setAttribute('inert', '');
+                    bg.setAttribute('hidden', '');
                 }
             })
         );
@@ -14011,7 +14103,7 @@ window.addEventListener('lumina-auth-state', () => {
         // ── UNIVERSAL OMNI-SEARCH ENGINE (Global Shortcuts & Profiles Resolver) ──
         const OMNI_DIRECTORY = [
             { query: '@ccwomen @women @cc_women cc women ccwomen', name: 'CC Women • YouTube', handle: '@ccwomen', role: 'Oficjalny Kanał YouTube CC Women 🌸', avatar: 'logo_cc_women.jpg', url: 'lumina.ccwomen.html', type: 'channel' },
-            { query: '@cezary @cezaryrgowski @cezaryrogowski cezary rogowski', name: 'Cezary Rogowski', handle: '@cezary', role: 'Założyciel Christian Culture ✨', avatar: 'avatar_cezary_official.jpg', url: 'lumina.cezaryrgowski.html', type: 'founder' },
+            { query: '@cezary @cezaryrgowski @cezaryrogowski cezary rogowski', name: 'Cezary Rogowski', handle: '@cezary', role: 'Założyciel Christian Culture ✨', avatar: 'avatar_cezary_official.jpg', url: 'lumina.cezaryrogowski.html', type: 'founder' },
             { query: '@wioletta @wiolettarogowska wioletta rogowska', name: 'Wioletta Rogowska', handle: '@wioletta', role: 'Współzałożycielka Christian Culture 🌸', avatar: 'avatar_wioletta_official.jpg', url: 'lumina.wiolettarogowska.html', type: 'founder' },
             { query: '@radiocc @radio radio christian culture radio na zywo', name: 'Radio Christian Culture', handle: '@radiocc', role: 'Stacja Radiowa & Transmisja Na Żywo ✨', avatar: 'lumina_icon.jpg', url: 'index.html', type: 'media' },
             { query: '@lumina @tablica tablica spolecznosci posty', name: 'Tablica Społeczności', handle: '@lumina', role: 'Główny Strumień Wpisów i Świadectw ✨', avatar: 'lumina_icon.jpg', url: 'lumina-tablica.html', type: 'feed' },
@@ -14222,7 +14314,7 @@ window.addEventListener('lumina-auth-state', () => {
 
     
     <!-- ══════════ MODAL: WSPARCIE DZIEŁA (DONORBOX) ══════════ -->
-    <div class="modal-overlay" id="supportLuminaModal" onclick="if(event.target===this) closeSupportModal()">
+    <div class="modal-overlay" id="supportLuminaModal" onclick="if(event.target===this) closeSupportModal()" hidden aria-hidden="true" inert role="dialog" aria-modal="true">
         <div class="modal-card" style="max-width: 480px; width: 92%; max-height: 90vh; overflow-y:auto; background: linear-gradient(135deg, #0f172a, #1e1b4b); border: 1.5px solid rgba(245, 158, 11, 0.5); box-shadow: 0 25px 60px rgba(0,0,0,0.85), 0 0 35px rgba(245, 158, 11, 0.2); border-radius: 24px; padding: 24px; position: relative;">
             <button class="modal-close-btn" onclick="closeSupportModal()" aria-label="Zamknij" style="position:absolute; top:16px; right:16px; background:rgba(255,255,255,0.08); border:none; color:#cbd5e1; width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center; cursor:pointer;"><i class="fa-solid fa-xmark"></i></button>
             <div style="text-align:center; margin-bottom:16px;">
@@ -14244,7 +14336,7 @@ window.addEventListener('lumina-auth-state', () => {
     </div>
     
     <!-- ══════════ MODAL: WSZYSCY UŻYTKOWNICY ONLINE ══════════ -->
-    <div class="modal-overlay" id="modalAllOnlineUsers" onclick="if(event.target===this) closeModal('modalAllOnlineUsers')" style="z-index: 100003;">
+    <div class="modal-overlay" id="modalAllOnlineUsers" onclick="if(event.target===this) closeModal('modalAllOnlineUsers')" style="z-index: 100003;" hidden aria-hidden="true" inert role="dialog" aria-modal="true">
         <div class="modal-card" style="max-width: 520px; width: 94%; max-height: 85vh; display:flex; flex-direction:column; background:#0b1329; border: 1.5px solid rgba(52,211,153,0.4); box-shadow: 0 25px 60px rgba(0,0,0,0.9), 0 0 35px rgba(52,211,153,0.25); border-radius: 24px; padding: 22px; position: relative;">
             <button class="modal-close-btn" onclick="closeModal('modalAllOnlineUsers')" aria-label="Zamknij"><i class="fa-solid fa-xmark"></i></button>
             
@@ -14411,7 +14503,7 @@ window.addEventListener('lumina-auth-state', () => {
 
             container.innerHTML = validProfiles.map(function(p) {
                 var pSlug = p.slug || p.id || '';
-                var profileUrl = p.slug === 'cezaryrgowski' ? 'lumina.cezaryrgowski.html' : 
+                var profileUrl = p.slug === 'cezaryrgowski' ? 'lumina.cezaryrogowski.html' : 
                                    (p.slug === 'wiolettarogowska' ? 'lumina.wiolettarogowska.html' : ('lumina-profile.html?u=' + pSlug));
                 var avatar = p.avatar || 'lumina_icon.jpg';
                 var name = p.name || 'Użytkownik LUMINA';
@@ -14470,7 +14562,7 @@ window.addEventListener('lumina-auth-state', () => {
     </script>
 
     <!-- ══════════ MODAL: WYJAŚNIENIE PROFILU POGLĄDOWEGO ══════════ -->
-    <div class="modal-overlay" id="modalDemoProfileExplanation" onclick="if(event.target===this) closeModal('modalDemoProfileExplanation')" style="z-index: 100004;">
+    <div class="modal-overlay" id="modalDemoProfileExplanation" onclick="if(event.target===this) closeModal('modalDemoProfileExplanation')" style="z-index: 100004;" hidden aria-hidden="true" inert role="dialog" aria-modal="true">
         <div class="modal-card" style="max-width: 480px; text-align: center; background: #0b142e; border: 1.5px solid rgba(99, 102, 241, 0.4); border-radius: 24px; padding: 26px 22px;">
             <button class="modal-close-btn" onclick="closeModal('modalDemoProfileExplanation')"><i class="fa-solid fa-xmark"></i></button>
             <div style="width: 58px; height: 58px; border-radius: 50%; background: linear-gradient(135deg, #6366f1, #a855f7); display: flex; align-items: center; justify-content: center; margin: 0 auto 14px; font-size: 1.4rem; color: #fff; box-shadow: 0 4px 18px rgba(99, 102, 241, 0.4);">
@@ -14488,7 +14580,7 @@ window.addEventListener('lumina-auth-state', () => {
     </div>
 
     <!-- ══════════ MODAL: WYMÓG REGULAMINOWY UZUPEŁNIENIA PROFILU & ZDJĘCIA ══════════ -->
-    <div class="modal-overlay" id="modalRealPhotoRequired" style="z-index: 100003;">
+    <div class="modal-overlay" id="modalRealPhotoRequired" style="z-index: 100003;" hidden aria-hidden="true" inert role="dialog" aria-modal="true">
         <div class="modal-card" style="max-width: 500px; text-align: left; background: #0b142e; border: 2px solid rgba(245, 158, 11, 0.6); border-radius: 24px; padding: 26px 22px; box-shadow: 0 20px 60px rgba(0,0,0,0.8);">
             <button class="modal-close-btn" onclick="closeModal('modalRealPhotoRequired')"><i class="fa-solid fa-xmark"></i></button>
             
@@ -15099,7 +15191,7 @@ window.addEventListener('lumina-auth-state', () => {
     </script>
 
 <!-- Modal: Google Drive Integration -->
-<div id="googleDriveModal" class="lumina-modal-overlay" style="display:none; position:fixed; inset:0; z-index:100000; background:rgba(3,7,18,0.85); backdrop-filter:blur(10px); align-items:center; justify-content:center; padding:16px;" onclick="closeGoogleDriveModal(event)">
+<div id="googleDriveModal" class="lumina-modal-overlay" hidden aria-hidden="true" inert role="dialog" aria-modal="true" style="display:none; position:fixed; inset:0; z-index:100000; background:rgba(3,7,18,0.85); backdrop-filter:blur(10px); align-items:center; justify-content:center; padding:16px;" onclick="closeGoogleDriveModal(event)">
     <div class="lumina-modal-box" style="background:#0b1329; border:1.5px solid rgba(52,168,83,0.4); border-radius:24px; max-width:540px; width:100%; max-height:92vh; overflow-y:auto; padding:24px; box-shadow:0 20px 50px rgba(0,0,0,0.7); position:relative;" onclick="event.stopPropagation()">
         <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:18px;">
             <div style="display:flex; align-items:center; gap:10px;">
@@ -15252,7 +15344,7 @@ window.addEventListener('lumina-auth-state', () => {
     </button>
     <script defer src="/js/cc-owner-push-test.js?v=20261008_sender2"></script>
     <script src="/js/lumina-photo-nudge.js?v=20261011_1" defer></script>
-    <script src="js/lumina-community-people.js?v=20261011_all_members1" defer></script>
+    <script src="js/lumina-community-people.js?v=20261219_privacy1" defer></script>
     <script src="/js/lumina-member-home.js?v=20261014_zbyszek_off" defer></script>
 <script src="/js/lumina-support-project.js?v=20260921_support_project_v3" defer></script>
 <script>
@@ -15281,6 +15373,106 @@ window.addEventListener('lumina-auth-state', () => {
 <!-- CC ONE CORE -->
   <script src="/js/cc-core.js?v=20261128_ccone1" defer data-cc-one="1"></script>
   <script defer src="/js/lumi-public-hub.js?v=20261203_10"></script>
+
+<script>
+/* LUMINA etap 1 (2026-12-19): bezpieczeństwo profilu, odzyskiwanie hasła, synchronizacja modali.
+   Działania blokuj/ukryj zapisują się wyłącznie lokalnie na tym urządzeniu (brak backendu w tym pliku)
+   i nie udają zapisu serwerowego. Zgłoszenie przygotowuje wiadomość do administratora. */
+(function () {
+    function toast(msg) { if (typeof window.showToast === 'function') window.showToast(msg); }
+    function currentSlug() {
+        return window._currentModalProfileSlug ||
+            (document.getElementById('mName') && document.getElementById('mName').textContent.trim()) || 'profil';
+    }
+    function localList(key) {
+        try { return JSON.parse(localStorage.getItem(key) || '[]'); } catch (e) { return []; }
+    }
+    function saveLocal(key, slug) {
+        try {
+            var list = localList(key);
+            if (list.indexOf(slug) === -1) list.push(slug);
+            localStorage.setItem(key, JSON.stringify(list));
+        } catch (e) {}
+        document.querySelectorAll('[data-profile-slug="' + CSS.escape(String(slug)) + '"]').forEach(function (card) {
+            card.style.display = 'none';
+        });
+    }
+    window.luminaProfileSafety = function (action) {
+        var slug = currentSlug();
+        var status = document.getElementById('profileSafetyStatus');
+        if (action === 'report') {
+            var subject = encodeURIComponent('Zgłoszenie profilu LUMINA: ' + slug);
+            var body = encodeURIComponent('Zgłaszam profil: ' + slug + '\nPowód zgłoszenia (opisz, co się stało):\n');
+            if (status) status.innerHTML = 'Aby zgłosić ten profil administratorowi, wyślij wiadomość: ' +
+                '<a href="mailto:kontakt@polskieradio.cc?subject=' + subject + '&body=' + body + '" style="color:#FF7A00;font-weight:800;text-decoration:underline;">kontakt@polskieradio.cc</a>' +
+                '. Opisz sytuację i nie wysyłaj tej osobie pieniędzy ani kodów.';
+            toast('Przygotowaliśmy zgłoszenie — dokończ je w poczcie.');
+            return;
+        }
+        if (action === 'block') {
+            saveLocal('lumina_blocked_profiles_local', slug);
+            toast('Zablokowano lokalnie na tym urządzeniu. Profil nie będzie Ci się tutaj wyświetlał.');
+        } else {
+            saveLocal('lumina_hidden_profiles_local', slug);
+            toast('Ukryto profil na tym urządzeniu.');
+        }
+        if (typeof window.closeModal === 'function') window.closeModal('profileModal');
+    };
+    window.luminaPasswordResetHelp = async function () {
+        var box = document.getElementById('passwordResetHelp');
+        var emailEl = document.getElementById('loginEmail');
+        var email = emailEl ? emailEl.value.trim() : '';
+        if (!box) return;
+        box.hidden = false;
+        var db = window.LuminaDB;
+        var fn = db && (db.resetPassword || db.sendPasswordResetEmail || db.sendPasswordReset);
+        if (typeof fn === 'function' && email) {
+            try {
+                await fn.call(db, email);
+                box.textContent = 'Jeśli konto z tym adresem e-mail istnieje, wysłaliśmy na nie link do ustawienia nowego hasła. Sprawdź też folder spam.';
+                return;
+            } catch (e) { /* poniżej uczciwa instrukcja kontaktowa */ }
+        }
+        box.innerHTML = 'Wpisz powyżej adres e-mail konta i spróbuj ponownie. Jeśli nadal nie możesz się zalogować, napisz <strong>z adresu e-mail swojego konta</strong> na ' +
+            '<a href="mailto:kontakt@polskieradio.cc?subject=' + encodeURIComponent('LUMINA — odzyskiwanie hasła') + '" style="color:#FF7A00;font-weight:800;text-decoration:underline;">kontakt@polskieradio.cc</a>' +
+            ' z tematem „LUMINA — odzyskiwanie hasła”. <strong>Nigdy nie wysyłaj swojego hasła</strong> — administrator go nie potrzebuje. Konto założone przez Google odzyskasz przez logowanie Google.';
+    };
+    /* Modale startują ukryte (hidden + aria-hidden + inert). Ten strażnik zdejmuje ukrycie
+       przy każdym otwarciu (klasa .open albo display inny niż none), także gdy starszy kod
+       otwiera modal bezpośrednio, i przywraca ukrycie po zamknięciu. */
+    function syncModal(el) {
+        var open = el.classList.contains('open') ||
+            (el.style.display && el.style.display !== 'none');
+        if (open) {
+            if (el.hasAttribute('hidden')) el.removeAttribute('hidden');
+            if (el.hasAttribute('inert')) el.removeAttribute('inert');
+            if (el.getAttribute('aria-hidden') !== 'false') el.setAttribute('aria-hidden', 'false');
+        } else {
+            if (!el.hasAttribute('hidden')) el.setAttribute('hidden', '');
+            if (!el.hasAttribute('inert')) el.setAttribute('inert', '');
+            if (el.getAttribute('aria-hidden') !== 'true') el.setAttribute('aria-hidden', 'true');
+        }
+    }
+    var modals = document.querySelectorAll('.modal-overlay, .lumina-modal-overlay');
+    modals.forEach(syncModal);
+    if (window.MutationObserver) {
+        var observer = new MutationObserver(function (mutations) {
+            mutations.forEach(function (m) { syncModal(m.target); });
+        });
+        modals.forEach(function (el) {
+            observer.observe(el, { attributes: true, attributeFilter: ['class', 'style'] });
+        });
+    }
+    /* Profile ukryte/zablokowane lokalnie nie wracają po odświeżeniu na tym urządzeniu. */
+    ['lumina_blocked_profiles_local', 'lumina_hidden_profiles_local'].forEach(function (key) {
+        localList(key).forEach(function (slug) {
+            document.querySelectorAll('[data-profile-slug="' + CSS.escape(String(slug)) + '"]').forEach(function (card) {
+                card.style.display = 'none';
+            });
+        });
+    });
+})();
+</script>
 </body>
 </html>
 

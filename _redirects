@@ -196,10 +196,10 @@
 /bcm-24 /BCM24 301
 /BCM24-live /BCM24 301
 /bcm24-live /BCM24 301
-/bcm-czat /mess?room=tv_bcm24 302
-/bcm-chat /mess?room=tv_bcm24 302
-/bcm24-czat /mess?room=tv_bcm24 302
-/bcm24-chat /mess?room=tv_bcm24 302
+/bcm-czat /lumina?room=tv_bcm24 302
+/bcm-chat /lumina?room=tv_bcm24 302
+/bcm24-czat /lumina?room=tv_bcm24 302
+/bcm24-chat /lumina?room=tv_bcm24 302
 
 # === BCM — BIBLIJNY CZAS MODLITWY | CC WOMEN | JOLA WÓJCIK ===
 /BCM /BCM/ 200
@@ -300,15 +300,19 @@
 /%c5%9bpiewnik /BiblijneUwielbienie 301
 /%c5%9bpiewnik/ /BiblijneUwielbienie 301
 
-# === LUMI MESSENGER — jeden kanoniczny adres ===
-/mess/ /mess 301
-/czat /mess 301
-/czat/ /mess 301
-/lumi /mess 301
-/lumi/ /mess 301
-/messenger /mess 301
-/messenger/ /mess 301
-/lumimess /mess 301
+# === LUMINA — jeden kanoniczny adres https://polskieradio.cc/lumina (2026-12-19) ===
+# Dawne adresy czatu i randek przekierowują trwale do /lumina (bez łańcuchów).
+/lumina/ /lumina 301
+/mess /lumina?openPublicChat=1 301
+/mess/ /lumina?openPublicChat=1 301
+/czat /lumina?openPublicChat=1 301
+/czat/ /lumina?openPublicChat=1 301
+/lumi /lumina?openPublicChat=1 301
+/lumi/ /lumina?openPublicChat=1 301
+/messenger /lumina?openPublicChat=1 301
+/messenger/ /lumina?openPublicChat=1 301
+/lumimess /lumina?openPublicChat=1 301
+/lumimess/ /lumina?openPublicChat=1 301
 # === PROFIL AUTORA (autorska strona osobista CezaryRogowski) ===
 /cezaryrogowski /CezaryRogowski 301
 /cezaryrogowski/ /CezaryRogowski 301
@@ -369,7 +373,8 @@
 /filmy /vod 200
 /login /lumina-login 200
 /zaloguj /lumina-login 200
-/tablica /lumina-tablica 200
+/tablica /lumina-tablica 301
+/tablica/ /lumina-tablica 301
 /rolki /lumina-shorts 200
 /shorts /lumina-shorts 200
 /profil /lumina-profile 200
@@ -402,11 +407,12 @@
 /mariusz /lumina.mariusz 200
 /mariusz-zlota-raczka /lumina.mariusz 200
 /zlota-raczka /lumina.mariusz 200
-/lumina.cezaryrogowski /lumina.cezaryrgowski 200
-/lumina/rogowski /lumina.cezaryrgowski 200
+/lumina.cezaryrogowski /lumina.cezaryrogowski 200
+/lumina.cezaryrgowski /lumina.cezaryrogowski 301
+/lumina/rogowski /lumina.cezaryrogowski 200
 /lumina/cezaryrgowski /lumina.cezaryrgowski 200
-/lumina/cezary-rogowski /lumina.cezaryrgowski 200
-/lumina/cezaryrogowski /lumina.cezaryrgowski 200
+/lumina/cezary-rogowski /lumina.cezaryrogowski 200
+/lumina/cezaryrogowski /lumina.cezaryrogowski 200
 /lumina/rogowska /lumina.wiolettarogowska 200
 /lumina/wiolettarogowska /lumina.wiolettarogowska 200
 /lumina/wioletta-rogowska /lumina.wiolettarogowska 200

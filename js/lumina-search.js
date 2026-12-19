@@ -439,6 +439,10 @@ export function handleOmniSearchInput(val) {
         return;
     }
 
+    // Prywatność (etap 1): gość wyszukuje tylko po imieniu i regionie;
+    // nazwisko, miasto, stan cywilny i wyznanie nie mogą potwierdzać istnienia profilu.
+    const guestSearch = !document.body || document.body.classList.contains('user-is-guest');
+    const priv = (typeof window !== 'undefined' && window.LuminaPrivacy) || null;
     const normQuery = normalizeSearchString(queryRaw);
     const tokens = normQuery.split(/\s+/).filter(t => t.length > 0);
     const allProfiles = getAllSearchableProfiles();
@@ -458,7 +462,9 @@ export function handleOmniSearchInput(val) {
         const normTags = (item.tags || []).map(t => normalizeSearchString(t)).join(' ');
         const normAliases = (item.aliases || []).map(a => normalizeSearchString(a)).join(' ');
 
-        const combinedSearchText = `${normName} ${normHandle} ${normCity} ${normJob} ${normBio} ${normStatus} ${normChurch} ${normDenom} ${normTags} ${normAliases}`;
+        const combinedSearchText = guestSearch
+            ? `${normalizeSearchString(priv ? priv.firstName(item.name) : String(item.name || '').split(/\s+/)[0])} ${normalizeSearchString(priv ? priv.region(item.city) : 'Polska')} spolecznosc lumina`
+            : `${normName} ${normHandle} ${normCity} ${normJob} ${normBio} ${normStatus} ${normChurch} ${normDenom} ${normTags} ${normAliases}`;
 
         // Check if all search tokens match somewhere in the profile text
         const matchesAllTokens = tokens.every(token => combinedSearchText.includes(token));
@@ -497,14 +503,14 @@ export function handleOmniSearchInput(val) {
             const rawAv = item.avatar || '';
             const isLetter = rawAv.includes('googleusercontent.com/a/');
             const avatar = (!rawAv || isLetter || rawAv === 'icon.png') ? 'lumina_icon.jpg' : rawAv;
-            const name = item.name || 'Profil Społeczności';
+            const name = guestSearch && priv ? priv.firstName(item.name) : (item.name || 'Profil Społeczności');
             const isMission = item.isMissionAccount || item.badge === 'Media CC' || (item.slug && ['radiocc','cctv','ccmen','ccwomen','studiodobregoslowa','osobowoscplus','lumina','bibliaaudio','jolawojcik'].includes(item.slug.toLowerCase())) || (name && (name.toLowerCase().includes('christian culture') || name.toLowerCase().includes('portal lumina') || name.toLowerCase().includes('studio dobrego słowa') || name.toLowerCase().includes('osobowość +')));
             const hasValidAge = !isMission && item.age && Number(item.age) > 0 && item.profileCompleted !== false && !item.needsProfileCompletion && (item.hasRealPhoto !== false);
-            const ageStr = hasValidAge ? `, ${item.age}` : '';
-            const cityStr = item.city ? item.city.split(',')[0] : 'Polska';
-            const jobOrBio = item.job || item.bio || item.status || 'Profil społeczności';
+            const ageStr = hasValidAge ? (guestSearch && priv ? (priv.ageRange(item.age) ? `, ${priv.ageRange(item.age)}` : '') : `, ${item.age}`) : '';
+            const cityStr = guestSearch && priv ? priv.region(item.city) : (item.city ? item.city.split(',')[0] : 'Polska');
+            const jobOrBio = guestSearch ? 'Zaloguj się, aby zobaczyć pełny profil.' : (item.job || item.bio || item.status || 'Profil społeczności');
             const shortJob = jobOrBio.length > 70 ? jobOrBio.substring(0, 70) + '...' : jobOrBio;
-            const badgeLabel = item.badge || (item.isFounder ? 'Założyciel' : (item.isMissionAccount ? 'Media CC' : 'Społeczność'));
+            const badgeLabel = guestSearch ? 'Społeczność' : (item.badge || (item.isFounder ? 'Założyciel' : (item.isMissionAccount ? 'Media CC' : 'Społeczność')));
 
             // Click destination: modal or direct page
             const targetUrl = item.url || (item.slug ? `lumina-profile.html?u=${encodeURIComponent(item.slug)}` : 'lumina.html');
