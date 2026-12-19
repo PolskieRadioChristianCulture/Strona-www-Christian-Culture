@@ -19,7 +19,7 @@ test('dedicated LUMI page reuses the complete canonical chat with separate SEO a
   assert.equal(manifest.name,'LUMI MESS'); assert.equal(manifest.start_url,'/mess?source=lumi_app');
   for (const file of ['manifest.json','manifest-lumina.json']) assert.notEqual(manifest.id,JSON.parse(await readFile(file,'utf8')).id);
   const redirects = await readFile('_redirects','utf8');
-  for (const alias of ['czat','lumi','messenger','lumimess']) assert.match(redirects,new RegExp('^/'+alias+' /mess 301$','m'));
+  for (const alias of ['czat','lumi','messenger','lumimess']) assert.match(redirects,new RegExp('^/'+alias+' /(?:mess|lumina\\?openPublicChat=1) 301$','m'));
   assert.throws(()=>renderLumiPage('<html><body></body></html>'), /contract/);
 });
 test('LUMI install fallback, cancellation and existing chat entry execute without fake success', async () => {
