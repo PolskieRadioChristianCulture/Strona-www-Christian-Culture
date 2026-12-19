@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:54:24.302Z",
+  "generatedAt": "2026-12-19T07:28:51.711Z",
   "environment": "PRODUCTION",
   "mode": "PRODUCTION_LIVE",
   "autoPublishEnabled": true,
@@ -44,104 +44,6 @@
   "tenDays": [
     {
       "dayIndex": 1,
-      "runDate": "2026-12-09",
-      "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-12-09",
-      "idempotencyKey": "wzn:2026-12-09:day:343",
-      "verse": {
-        "day": 343,
-        "reference": "Księga Izajasza 60:1",
-        "referencePl": "Księga Izajasza 60,1",
-        "text": "Powstań, zajaśniej, ponieważ przyszła twoja światłość i chwała PANA wzeszła nad tobą.",
-        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
-        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
-        "canonicalVerified": true,
-        "sha256": "c94ffd18506d7d2e1352fd833556c7989f16f67189c52325677f15920fce88dd"
-      },
-      "themeId": "zbawienie",
-      "themeLabel": "Zbawienie — ewangelia i życie wieczne",
-      "sections": {
-        "hook": "📩 Ktoś o Tobie pamięta — oto centrum Dobrej Nowiny.",
-        "verseBlock": "📖 „Powstań, zajaśniej, ponieważ przyszła twoja światłość i chwała PANA wzeszła nad tobą.”\nKsięga Izajasza 60,1 — przekład UBG-2025.",
-        "reflection": "Każdy człowiek szuka sensu, akceptacji i pewności, że jego życie ma trwałą wartość. Ewangelia odpowiada na to poszukiwanie, wskazując na Chrystusa jako jedynego Zbawiciela, który oddał życie z miłości do świata. Zatrzymaj się dziś nad tą prawdą i otwórz serce na Jej światło.",
-        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
-        "signature": "❤️ Wiadomości z nieba | Christian Culture"
-      },
-      "bodyText": "📩 Ktoś o Tobie pamięta — oto centrum Dobrej Nowiny.\n\n📖 „Powstań, zajaśniej, ponieważ przyszła twoja światłość i chwała PANA wzeszła nad tobą.”\nKsięga Izajasza 60,1 — przekład UBG-2025.\n\nKażdy człowiek szuka sensu, akceptacji i pewności, że jego życie ma trwałą wartość. Ewangelia odpowiada na to poszukiwanie, wskazując na Chrystusa jako jedynego Zbawiciela, który oddał życie z miłości do świata. Zatrzymaj się dziś nad tą prawdą i otwórz serce na Jej światło.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/werset-dnia/generated/werset-day-343-ksiega-izajasza-60-1.jpg",
-      "actionUrl": "https://polskieradio.cc/werset-dnia",
-      "theology": {
-        "ok": true,
-        "passedCount": 10,
-        "totalCount": 10,
-        "checks": [
-          {
-            "id": "source_verified",
-            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
-            "passed": true,
-            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
-          },
-          {
-            "id": "verbatim_quote_preserved",
-            "label": "Dosłowny cytat biblijny zachowany w 100%",
-            "passed": true,
-            "detail": "Księga Izajasza 60,1"
-          },
-          {
-            "id": "five_elements_present",
-            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
-            "passed": true,
-            "detail": "zdania refleksji: 3, długość: 275 zn."
-          },
-          {
-            "id": "publisher_disclosed",
-            "label": "Jawne oznaczenie wydawcy Christian Culture",
-            "passed": true,
-            "detail": "wydawca: Christian Culture"
-          },
-          {
-            "id": "no_supernatural_impersonation",
-            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_prosperity_or_guilt_manipulation",
-            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_unbiblical_jesus_quotes",
-            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_nonbiblical_traditions",
-            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_internal_jargon",
-            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "link_integrity",
-            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
-            "passed": true,
-            "detail": "https://polskieradio.cc/werset-dnia"
-          }
-        ]
-      }
-    },
-    {
-      "dayIndex": 2,
       "runDate": "2026-12-10",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-10",
@@ -239,7 +141,7 @@
       }
     },
     {
-      "dayIndex": 3,
+      "dayIndex": 2,
       "runDate": "2026-12-11",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-11",
@@ -337,7 +239,7 @@
       }
     },
     {
-      "dayIndex": 4,
+      "dayIndex": 3,
       "runDate": "2026-12-12",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-12",
@@ -435,7 +337,7 @@
       }
     },
     {
-      "dayIndex": 5,
+      "dayIndex": 4,
       "runDate": "2026-12-13",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-13",
@@ -533,7 +435,7 @@
       }
     },
     {
-      "dayIndex": 6,
+      "dayIndex": 5,
       "runDate": "2026-12-14",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-14",
@@ -631,7 +533,7 @@
       }
     },
     {
-      "dayIndex": 7,
+      "dayIndex": 6,
       "runDate": "2026-12-15",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-15",
@@ -729,7 +631,7 @@
       }
     },
     {
-      "dayIndex": 8,
+      "dayIndex": 7,
       "runDate": "2026-12-16",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-16",
@@ -827,7 +729,7 @@
       }
     },
     {
-      "dayIndex": 9,
+      "dayIndex": 8,
       "runDate": "2026-12-17",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-17",
@@ -925,7 +827,7 @@
       }
     },
     {
-      "dayIndex": 10,
+      "dayIndex": 9,
       "runDate": "2026-12-18",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-18",
@@ -976,6 +878,104 @@
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
             "detail": "zdania refleksji: 3, długość: 359 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 10,
+      "runDate": "2026-12-19",
+      "status": "PUBLISHED_LIVE",
+      "postId": "wzn_post_2026-12-19",
+      "idempotencyKey": "wzn:2026-12-19:day:353",
+      "verse": {
+        "day": 353,
+        "reference": "Księga Micheasza 6:8",
+        "referencePl": "Księga Micheasza 6,8",
+        "text": "On ci oznajmił, człowieku, co jest dobre i czego PAN żąda od ciebie: jedynie tego, byś czynił sprawiedliwie, kochał miłosierdzie i pokornie chodził z twoim Bogiem.",
+        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
+        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
+        "canonicalVerified": true,
+        "sha256": "594e34e10b28bfb9cc2ebc51b562fc08915b1ccb903b288893a99de942fae4f0"
+      },
+      "themeId": "wdziecznosc",
+      "themeLabel": "Wdzięczność — dostrzeganie dobra",
+      "sections": {
+        "hook": "🌅 Dobre słowo pomaga dostrzec Bożą troskę w codzienności.",
+        "verseBlock": "📖 „On ci oznajmił, człowieku, co jest dobre i czego PAN żąda od ciebie: jedynie tego, byś czynił sprawiedliwie, kochał miłosierdzie i pokornie chodził z twoim Bogiem.”\nKsięga Micheasza 6,8 — przekład UBG-2025.",
+        "reflection": "Wdzięczne serce nie ignoruje wyzwań, ale odmawia zamknięcia się w narzekaniu. Kiedy patrzymy na życie w świetle Chrystusowej dobroci, nawet drobne chwile odzyskują wartość i sens. Niech ten fragment pomoże Ci spojrzeć dzisiaj na świat z większą życzliwością i spokojem.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "🌅 Dobre słowo pomaga dostrzec Bożą troskę w codzienności.\n\n📖 „On ci oznajmił, człowieku, co jest dobre i czego PAN żąda od ciebie: jedynie tego, byś czynił sprawiedliwie, kochał miłosierdzie i pokornie chodził z twoim Bogiem.”\nKsięga Micheasza 6,8 — przekład UBG-2025.\n\nWdzięczne serce nie ignoruje wyzwań, ale odmawia zamknięcia się w narzekaniu. Kiedy patrzymy na życie w świetle Chrystusowej dobroci, nawet drobne chwile odzyskują wartość i sens. Niech ten fragment pomoże Ci spojrzeć dzisiaj na świat z większą życzliwością i spokojem.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/werset-dnia/generated/werset-day-353-ksiega-micheasza-6-8.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "Księga Micheasza 6,8"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 269 zn."
           },
           {
             "id": "publisher_disclosed",
