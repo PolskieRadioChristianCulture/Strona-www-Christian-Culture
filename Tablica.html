@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="dark">
+<meta name="color-scheme" content="dark light">
+<script>try{var t=localStorage.getItem("cc-tablica-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="icon" type="image/png" href="https://polskieradio.cc/images/cc-globe-flame-logo.png">
 <link rel="apple-touch-icon" href="https://polskieradio.cc/images/cc-globe-flame-logo.png">
 <title>Tablica Christian Culture — cały ekosystem w jednym miejscu | polskieradio.cc</title>
@@ -52,6 +53,32 @@ a{color:inherit}
 button{font:inherit;cursor:pointer}
 img{display:block;max-width:100%}
 ::selection{background:var(--or);color:#fff}
+
+
+/* jasny tryb Tablicy */
+html[data-theme="light"]{--bg:#f6f4f1;--bg2:#ffffff;--card:#ffffff;--card2:#f1ede8;--line:#e3ddd5;--ink:#171412;--mut:#5d564f;--mut2:#7a7269;--shadow:0 18px 50px rgba(90,60,30,.14)}
+html[data-theme="light"] body{background:var(--bg);color:var(--ink)}
+html[data-theme="light"] .topbar{background:rgba(255,255,255,.92)}
+html[data-theme="light"] .logo{background:#fff;border-color:var(--line)}
+html[data-theme="light"] .topnav a:hover,html[data-theme="light"] .side a{color:var(--ink)}
+html[data-theme="light"] .side a.on{color:var(--ink)}
+html[data-theme="light"] .icon-btn,html[data-theme="light"] .chip,html[data-theme="light"] .tags button,html[data-theme="light"] .searchbar input,html[data-theme="light"] .comment-form input{color:var(--ink)}
+html[data-theme="light"] .side-note{background:linear-gradient(160deg,#fff4e8,#ffffff)}
+html[data-theme="light"] .hero{background:radial-gradient(120% 160% at 85% -20%,rgba(255,106,0,.28),transparent 55%),linear-gradient(150deg,#ffffff,#fff1e4 65%)}
+html[data-theme="light"] .hero p{color:#453e37}
+html[data-theme="light"] .hero .kicker{background:rgba(255,106,0,.10);border-color:rgba(255,106,0,.35)}
+html[data-theme="light"] .hero-stats span{background:rgba(255,255,255,.75);border-color:var(--line)}
+html[data-theme="light"] .hero-stats b{color:var(--ink)}
+html[data-theme="light"] .chip.on{color:#fff}
+html[data-theme="light"] .view-toggle button.on{background:var(--or);color:#fff}
+html[data-theme="light"] .post-body p{color:#332d28}
+html[data-theme="light"] .cta{background:var(--or);color:#fff}
+html[data-theme="light"] .act.share{color:var(--ink)}
+html[data-theme="light"] .act.share:hover{color:#fff}
+html[data-theme="light"] .progress{background:#e9e1d8}
+html[data-theme="light"] .miniplayer{background:rgba(255,255,255,.95);border-color:var(--line);color:var(--ink)}
+html[data-theme="light"] .bottomnav{background:rgba(255,255,255,.95)}
+.theme-btn{font-size:19px;line-height:1}
 
 /* ---------- top bar ---------- */
 .topbar{position:sticky;top:0;z-index:60;background:rgba(7,7,7,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
@@ -306,6 +333,7 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
       <a href="https://polskieradio.cc/lumina" aria-label="Wspólnota"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8.5" r="3.2"/><path d="M3.5 20c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5M16 5.8a3.2 3.2 0 0 1 0 5.9M17.8 15.3c1.6.7 2.5 2.2 2.9 4.7"/></svg></a>
     </nav>
     <div class="top-actions">
+      <button class="icon-btn theme-btn" id="themeBtn" aria-label="Przełącz jasny lub ciemny tryb" aria-pressed="false" title="Jasny / ciemny tryb">☀️</button>
       <button class="icon-btn" id="searchBtn" aria-label="Szukaj na tablicy"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4.6-4.6"/></svg></button>
       <button class="icon-btn" id="bellBtn" aria-label="Powiadomienia"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.6 3.2H4.4z"/><path d="M10 21a2.2 2.2 0 0 0 4 0"/></svg></button>
       <a class="join" href="https://polskieradio.cc/fundacja" target="_blank" rel="noopener"><span class="join-long">Dołącz / </span>Wspieraj</a>
@@ -786,6 +814,9 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
     }
   }catch(e){}
 })();
+</script>
+<script>
+(function(){var b=document.getElementById("themeBtn");if(!b)return;function apply(t){document.documentElement.dataset.theme=t;b.textContent=t==="light"?"🌙":"☀️";b.setAttribute("aria-pressed",t==="light"?"true":"false");try{localStorage.setItem("cc-tablica-theme",t)}catch(e){}}var cur=document.documentElement.dataset.theme==="light"?"light":"dark";b.textContent=cur==="light"?"🌙":"☀️";b.setAttribute("aria-pressed",cur==="light"?"true":"false");b.addEventListener("click",function(){apply(document.documentElement.dataset.theme==="light"?"dark":"light")})})();
 </script>
 </body>
 </html>
