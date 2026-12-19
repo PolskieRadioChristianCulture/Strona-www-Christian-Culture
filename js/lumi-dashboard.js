@@ -37,7 +37,7 @@
   }
   function openCommanderRoom() {
     if (!isCommander()) {
-      if (!isMember()) location.href = `/lumina-login?next=${encodeURIComponent('/mess?openCommander=1')}`;
+      if (!isMember()) startLogin('/mess?openCommander=1');
       return;
     }
     if (typeof window.openDirectMessagesModal === 'function') {
@@ -100,7 +100,7 @@
   }
   async function openFamilyRoom() {
     if (!isMember()) {
-      location.href = `/lumina-login?next=${encodeURIComponent('/mess?openFamily=1')}`;
+      startLogin('/mess?openFamily=1');
       return;
     }
     if (typeof window.openFamilyPanel === 'function') {
@@ -179,7 +179,15 @@
     button.addEventListener('click', openAssistantRoom);
     return button;
   }
-  function login() { location.href = '/lumina-login?next=%2Fmess'; }
+  function startLogin(target) {
+    const dest = target || (location.pathname + location.search + location.hash) || '/mess';
+    if (typeof window.ccLoginWithGoogle === 'function') {
+      window.ccLoginWithGoogle(dest);
+      return;
+    }
+    location.href = `/lumina-login?redirect=${encodeURIComponent(dest)}`;
+  }
+  function login() { startLogin('/mess'); }
   function safeImage(value) {
     try { const url = new URL(value || '/images/chat/cc-chat-button-128.webp', location.href); return url.protocol === 'https:' || url.origin === location.origin ? url.href : '/images/chat/cc-chat-button-128.webp'; }
     catch (_) { return '/images/chat/cc-chat-button-128.webp'; }
@@ -245,7 +253,7 @@
     const arrow = document.createElement('span'); arrow.className = 'lumi-card-arrow'; arrow.textContent = '›'; arrow.setAttribute('aria-hidden', 'true');
     button.prepend(img, body); button.append(arrow);
     button.addEventListener('click', () => {
-      if (!isMember()) { location.href = `/lumina-login?next=${encodeURIComponent('/mess?openChat=' + encodeURIComponent(entry.slug))}`; return; }
+      if (!isMember()) { startLogin('/mess?openChat=' + encodeURIComponent(entry.slug)); return; }
       window.CCUnifiedChat?.openCurrent({ tab: 'private', partner: entry.slug, name: entry.name, avatar: safeImage(entry.avatar) });
     });
     return button;

@@ -158,7 +158,8 @@
       } else {
         const auth = document.getElementById('authModal');
         if (auth) auth.classList.add('open');
-        else window.location.href = '/lumina-login?next=%2Fmess';
+        else if (typeof window.ccLoginWithGoogle === 'function') window.ccLoginWithGoogle(window.location.pathname + window.location.search + window.location.hash);
+        else window.location.href = `/lumina-login?redirect=${encodeURIComponent(window.location.pathname + window.location.search + window.location.hash)}`;
       }
       return;
     }
@@ -673,7 +674,8 @@
       if (!user || user.isAnonymous) {
         const auth = document.getElementById('authModal');
         if (auth) auth.classList.add('open');
-        else window.location.href = '/lumina-login?next=%2Fmess';
+        else if (typeof window.ccLoginWithGoogle === 'function') window.ccLoginWithGoogle(window.location.pathname + window.location.search + window.location.hash);
+        else window.location.href = `/lumina-login?redirect=${encodeURIComponent(window.location.pathname + window.location.search + window.location.hash)}`;
         return;
       }
       fileInput.click();

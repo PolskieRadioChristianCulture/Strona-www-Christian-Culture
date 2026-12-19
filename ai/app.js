@@ -8757,7 +8757,7 @@ function openProfileModal() {
       try {
         const mod = await ensureLuminaDb();
         if (!mod || typeof mod.loginWithGoogle !== 'function') {
-          window.location.href = `/lumina-login?redirect=${encodeURIComponent(window.location.pathname)}`;
+          window.location.href = `/lumina-login?redirect=${encodeURIComponent(window.location.pathname + window.location.search + window.location.hash)}`;
           return;
         }
         const res = await mod.loginWithGoogle();
