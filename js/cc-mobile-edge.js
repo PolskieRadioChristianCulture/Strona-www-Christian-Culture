@@ -798,7 +798,7 @@
             ['users', 'LUMINA — społeczność', '/lumina'],
             ['board', 'Tablica LUMINA', '/tablica'],
             ['chat', 'LUMI Messenger', '/mess'],
-            ['user', 'Konto i logowanie LUMINA', '/lumina-login'],
+            ['user', 'Konto i logowanie LUMINA', '/lumina-login?redirect=' + encodeURIComponent(location.pathname + location.search + location.hash)],
             ...commonItems.filter(item => !['users', 'chat'].includes(item[0])),
           ]
         });

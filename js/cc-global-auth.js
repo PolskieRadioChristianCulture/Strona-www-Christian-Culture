@@ -493,7 +493,7 @@
     // 4. Uniwersalne Logowanie Google
     window.ccLoginWithGoogle = async function(customRedirect = null) {
         if (!customRedirect) {
-            customRedirect = window.location.pathname || window.location.href;
+            customRedirect = (window.location.pathname + window.location.search + window.location.hash) || window.location.href;
         }
 
         const btns = document.querySelectorAll('.cc-auth-google-btn');

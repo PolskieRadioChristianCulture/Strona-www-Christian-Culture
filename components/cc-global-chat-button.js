@@ -5151,7 +5151,13 @@
         return;
       }
       const user = getUserState();
-      window.location.href = user.isLoggedIn ? '/lumina-tablica.html' : '/lumina-login?next=%2F';
+      if (user.isLoggedIn) {
+        window.location.href = '/lumina-tablica.html';
+      } else if (typeof window.ccLoginWithGoogle === 'function') {
+        window.ccLoginWithGoogle(window.location.pathname + window.location.search + window.location.hash);
+      } else {
+        window.location.href = '/lumina-login?redirect=' + encodeURIComponent(window.location.pathname + window.location.search + window.location.hash);
+      }
     });
 
     document.getElementById('ccMoreGoPublicBtn')?.addEventListener('click', () => {

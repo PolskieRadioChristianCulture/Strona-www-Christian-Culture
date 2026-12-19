@@ -6,6 +6,17 @@
   panel.id = 'ccDailySubscription'; panel.className = 'cc-daily-share';
   panel.innerHTML = '<h2>Nie przegap nowej lekcji</h2><p>Subskrypcja jest powiązana z Twoim kontem Christian Culture/LUMINA. Powiadomienia otrzymasz na urządzeniach, na których włączysz push. Możesz zrezygnować w każdej chwili.</p><label style="display:flex;align-items:flex-start;gap:10px;padding:12px 0"><input type="checkbox" style="width:22px;min-height:22px;flex-shrink:0" aria-label="Zgoda na powiadomienia nowych lekcji"><span>Chcę otrzymywać powiadomienia push o nowych lekcjach kursu „Z Biblią za Pan Brat” i zgadzam się na zapis tej preferencji przy moim koncie.</span></label><div style="margin:10px 0 16px"><label for="ccCourseHourSelect" style="display:block;margin-bottom:6px;font-weight:600;color:#e2cc9a">Preferowana godzina powiadomienia:</label><select id="ccCourseHourSelect" aria-label="Preferowana godzina powiadomienia" style="box-sizing:border-box;min-height:44px;min-width:44px;padding:10px 14px;border-radius:12px;border:1px solid #806120;background:#161b26;color:#f4f4f5;font:inherit;font-size:15px;width:100%;max-width:340px;cursor:pointer"><option value="6">06:00 (Poranek / przed pracą)</option><option value="7" selected>07:00 (Rano — zalecana)</option><option value="8">08:00 (Początek dnia)</option><option value="20">20:00 (Wieczorne rozważanie)</option></select></div><div class="cc-daily-share-actions"><button type="button" data-action="subscribe">Subskrybuj / Zapisz godzinę</button><button type="button" data-action="status">Sprawdź subskrypcję</button><button type="button" data-action="unsubscribe">Zrezygnuj</button></div><p role="status" aria-live="polite"></p><a id="ccCourseLoginLink" href="/lumina-login">Zaloguj się do swojego konta</a>';
   share.insertAdjacentElement('afterend',panel);
+  const ccLoginA = panel.querySelector('#ccCourseLoginLink');
+  if (ccLoginA) {
+    const here = location.pathname + location.search + location.hash;
+    ccLoginA.href = '/lumina-login?redirect=' + encodeURIComponent(here);
+    ccLoginA.addEventListener('click', (e) => {
+      if (typeof window.ccLoginWithGoogle === 'function') {
+        e.preventDefault();
+        window.ccLoginWithGoogle(here);
+      }
+    });
+  }
   const topAudioBtn = document.getElementById('btn-audio-tts');
   if (topAudioBtn && !document.getElementById('ccTopSubLink')) {
     const topLink = document.createElement('a');

@@ -276,15 +276,21 @@
         // Pobierz cel przekierowania z URL (np. ?redirect=tablica lub ?redirect=profil)
         function getRedirectTarget() {
             const params = new URLSearchParams(window.location.search);
-            const r = params.get('next') || params.get('redirect') || params.get('to') || params.get('target');
-            if (r) {
-                if (r.includes('projektant')) return '/projektant';
-                if (r === 'tablica' || r.includes('tablica')) return 'tablica';
-                if (r === 'profil' || r.includes('profil')) return 'profil';
-                if (r.startsWith('http') || r.startsWith('/')) return r;
-                return r;
+            const raw = params.get('next') || params.get('redirect') || params.get('return') || params.get('to') || params.get('target');
+            if (raw) {
+                const trimmed = String(raw).trim();
+                if (trimmed === 'tablica') return '/Tablica';
+                if (trimmed === 'profil') return '/lumina-profile.html';
+                if (trimmed.startsWith('/') && !trimmed.startsWith('//')) return trimmed;
+                try {
+                    const u = new URL(trimmed, window.location.origin);
+                    if (u.origin === window.location.origin || u.hostname === 'polskieradio.cc') {
+                        return u.pathname + u.search + u.hash;
+                    }
+                } catch (_) {}
+                if (trimmed.includes('projektant')) return '/projektant';
             }
-            return 'lumina';
+            return '/lumina';
         }
 
         // Błyskawiczne przekierowanie dla zalogowanych — okno nie pokazuje się zalogowanym

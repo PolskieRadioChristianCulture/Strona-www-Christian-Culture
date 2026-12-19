@@ -164,7 +164,7 @@
     <nav class="top-actions" aria-label="Czytnik i konto">
       <button class="icon" id="saved-verses" data-icon="heart" title="Ulubione wersety" aria-label="Ulubione wersety"></button>
       <button class="icon" id="ccTopBarFavBtn" data-cc-favorite-toggle="true" data-icon="star" title="Dodaj aplikację do ulubionych" aria-label="Dodaj aplikację do ulubionych" aria-pressed="false"></button>
-      <div data-cc-auth-mount><a class="icon login" href="https://polskieradio.cc/lumina-login" data-icon="user" title="Zaloguj z Google do LUMINA" aria-label="Zaloguj z Google do LUMINA"></a></div>
+      <div data-cc-auth-mount><a class="icon login" href="https://polskieradio.cc/lumina-login?redirect=%2Fsba%2F" onclick="if(typeof window.ccLoginWithGoogle==='function'){event.preventDefault();window.ccLoginWithGoogle('/sba/');}" data-icon="user" title="Zaloguj z Google do LUMINA" aria-label="Zaloguj z Google do LUMINA"></a></div>
     </nav>
   </header>
 

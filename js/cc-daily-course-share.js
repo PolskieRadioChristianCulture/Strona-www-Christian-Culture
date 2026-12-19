@@ -118,8 +118,19 @@
   invitation.id = 'ccDailyAccountInvitation';
   invitation.className = 'cc-daily-share';
   invitation.setAttribute('aria-label','Bezpłatne konto Christian Culture');
-  invitation.innerHTML = '<h2>Więcej możliwości — bezpłatnie</h2><p>Zaloguj się, by bezpłatnie korzystać z większej liczby możliwości i dołączyć do społeczności LUMINA.</p><div class="cc-daily-share-actions"><a href="/lumina-login">Zaloguj się — korzystaj bezpłatnie</a></div><p>Czytanie i udostępnianie lekcji pozostaje dostępne bez konta.</p>';
+  invitation.innerHTML = '<h2>Więcej możliwości — bezpłatnie</h2><p>Zaloguj się, by bezpłatnie korzystać z większej liczby możliwości i dołączyć do społeczności LUMINA.</p><div class="cc-daily-share-actions"><a href="/lumina-login" data-cc-inplace-login>Zaloguj się — korzystaj bezpłatnie</a></div><p>Czytanie i udostępnianie lekcji pozostaje dostępne bez konta.</p>';
   panel.insertAdjacentElement('afterend',invitation);
+  const invLink = invitation.querySelector('[data-cc-inplace-login]');
+  if (invLink) {
+    const here = location.pathname + location.search + location.hash;
+    invLink.href = '/lumina-login?redirect=' + encodeURIComponent(here);
+    invLink.addEventListener('click', (e) => {
+      if (typeof window.ccLoginWithGoogle === 'function') {
+        e.preventDefault();
+        window.ccLoginWithGoogle(here);
+      }
+    });
+  }
   function updateInvitation() {
     // UI events are only a refresh signal, never proof of authentication.
     const user = window.firebaseAuth?.currentUser;

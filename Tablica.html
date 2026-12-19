@@ -531,7 +531,7 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
       </div>
       <div class="composer-note">
         <span>Zasady wspólnoty: szacunek i bez danych osób trzecich · Gospodarz: <b>Geniuszek (AI)</b></span>
-        <a href="https://polskieradio.cc/lumina" id="composerLoginLink">Zaloguj Google / Lumina →</a>
+        <a href="/lumina-login?redirect=%2FTablica" id="composerLoginLink" data-cc-inplace-login>Zaloguj Google / Lumina →</a>
       </div>
     </section>
 
@@ -626,7 +626,7 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
     <p id="ccAuthDesc">Publikowanie wpisów, relacji 24 h oraz komentarzy jest dostępne po zalogowaniu jednym kontem Google / Lumina. Przeglądanie Tablicy pozostaje otwarte dla wszystkich bez logowania.</p>
     <p style="font-size:12.5px;margin-top:-6px"><b>Zasady wspólnoty:</b> wzajemny szacunek, zakaz danych osobowych osób trzecich i treści wprowadzających w błąd. Gospodarzem moderacji jest <b>Geniuszek (AI)</b>.</p>
     <div class="cc-modal-actions">
-      <a class="cc-btn-pri" href="https://polskieradio.cc/lumina?login=1&amp;return=%2FTablica">Zaloguj przez Google / Lumina →</a>
+      <a class="cc-btn-pri" id="ccAuthGoogleBtn" href="/lumina-login?redirect=%2FTablica" data-cc-inplace-login>Zaloguj przez Google / Lumina →</a>
       <button type="button" class="cc-btn-sec" data-close-modal>Wróć do przeglądania Tablicy</button>
     </div>
   </div>
@@ -1351,6 +1351,85 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }
     });
+  });
+})();
+</script>
+<script>
+(function(){
+  var luminaModPromise = null;
+  function loadLuminaDb(){
+    if(!luminaModPromise){
+      luminaModPromise = import('/lumina-db.js?v=20261013_notifsafe1').catch(function(){ luminaModPromise = null; return null; });
+    }
+    return luminaModPromise;
+  }
+  function applyUserUi(user, profile){
+    var trig = document.getElementById('composerTrigger');
+    var av = document.getElementById('composerAvatarImg');
+    var link = document.getElementById('composerLoginLink');
+    if(user && !user.isAnonymous){
+      var fullName = (profile && profile.name) || user.displayName || '';
+      var firstName = String(fullName).trim().split(/\s+/)[0];
+      if(trig) trig.textContent = firstName ? ('O czym myślisz, ' + firstName + '?') : 'O czym myślisz?';
+      if(av && ((profile && profile.avatar) || user.photoURL)) av.src = (profile && profile.avatar) || user.photoURL;
+      if(link){
+        link.textContent = firstName ? (firstName + ' · Wyloguj') : 'Wyloguj';
+        link.dataset.loggedIn = '1';
+      }
+      var authModal = document.getElementById('ccAuthModal');
+      if(authModal) authModal.classList.remove('open');
+      document.body.style.overflow = '';
+    } else {
+      if(trig) trig.textContent = 'O czym myślisz?';
+      if(av) av.src = '/images/cc-globe-flame-logo.png';
+      if(link){
+        link.textContent = 'Zaloguj Google / Lumina →';
+        link.dataset.loggedIn = '0';
+      }
+    }
+  }
+  try{
+    var cached = JSON.parse(localStorage.getItem('lumina_current_user') || 'null');
+    var cachedProf = JSON.parse(localStorage.getItem('lumina_current_user_profile') || 'null');
+    if(cached && cached.uid && !cached.isAnonymous) applyUserUi(cached, cachedProf);
+  }catch(e){}
+  window.tablicaSignInInPlace = async function(){
+    var mod = await loadLuminaDb();
+    var fn = (mod && mod.loginWithGoogle) || window.loginWithGoogle || (window.LuminaDB && window.LuminaDB.loginWithGoogle);
+    if(typeof fn !== 'function'){
+      window.location.href = '/lumina-login?redirect=' + encodeURIComponent(window.location.pathname + window.location.search + window.location.hash);
+      return;
+    }
+    try{
+      if(mod && typeof mod.ensureDbReady === 'function') await mod.ensureDbReady();
+      var res = await fn();
+      if(res && res.isRedirecting) return;
+      if(res && res.user){
+        applyUserUi(res.user, res.profile);
+        if(typeof toast === 'function') toast('Zalogowano na Tablicy Christian Culture!');
+      }
+    }catch(err){
+      if(err && err.code === 'auth/popup-closed-by-user') return;
+      if(typeof toast === 'function') toast('Nie udało się zalogować — spróbuj ponownie.');
+    }
+  };
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest && e.target.closest('[data-cc-inplace-login]');
+    if(!btn) return;
+    e.preventDefault();
+    if(btn.id === 'composerLoginLink' && btn.dataset.loggedIn === '1'){
+      loadLuminaDb().then(function(mod){
+        var logoutFn = (mod && (mod.logoutUser || mod.signOutUser)) || (window.LuminaDB && window.LuminaDB.logoutUser);
+        if(typeof logoutFn === 'function') logoutFn().then(function(){ applyUserUi(null, null); if(typeof toast === 'function') toast('Wylogowano.'); });
+        else { try{ localStorage.removeItem('lumina_current_user'); localStorage.removeItem('lumina_current_user_profile'); }catch(_){} applyUserUi(null, null); }
+      });
+      return;
+    }
+    window.tablicaSignInInPlace();
+  });
+  window.addEventListener('lumina-auth-state', function(){
+    var u = window.firebaseAuth && window.firebaseAuth.currentUser;
+    if(u) applyUserUi(u, null);
   });
 })();
 </script>

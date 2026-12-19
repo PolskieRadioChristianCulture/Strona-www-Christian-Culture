@@ -18,7 +18,7 @@ test('guest invitation is free, nonblocking, and follows actual auth rather than
   assert.equal(invitation.hidden,false);
   assert.match(invitation.textContent,/bezpłatnie/);
   assert.match(invitation.textContent,/pozostaje dostępne bez konta/);
-  assert.equal(invitation.querySelector('a').getAttribute('href'),'/lumina-login');
+  assert.equal(invitation.querySelector('a').getAttribute('href'),'/lumina-login?redirect=%2Fakademia%2Fkurscodzienny%2Fdzien-08');
   w.dispatchEvent(new w.CustomEvent('lumina-auth-state',{detail:{user:{uid:'fake'}}}));
   assert.equal(invitation.hidden,false);
   w.firebaseAuth={currentUser:{uid:'synthetic',isAnonymous:false}};

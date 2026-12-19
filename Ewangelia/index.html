@@ -145,7 +145,7 @@
       <button class="search-btn" id="searchBtn" type="button" aria-label="Szukaj w ekosystemie Christian Culture">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.6"/><path d="m16 16 5 5"/></svg>
       </button>
-      <a class="lumina" id="accountLogin" href="/lumina-login?redirect=%2FEwangelia" aria-label="Zaloguj się przez Google do LUMINA">
+      <a class="lumina" id="accountLogin" href="/lumina-login?redirect=%2FEwangelia" onclick="if(typeof window.ccLoginWithGoogle==='function'){event.preventDefault();window.ccLoginWithGoogle('/Ewangelia');}" aria-label="Zaloguj się przez Google do LUMINA">
         <span class="google-mark" aria-hidden="true">G</span><span>Zaloguj przez Google</span><strong>LUMINA</strong>
       </a>
       <details class="account-menu" id="accountMenu" hidden>
