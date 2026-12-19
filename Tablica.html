@@ -148,7 +148,7 @@ img{display:block;max-width:100%}
 .badge.live i{width:7px;height:7px;border-radius:50%;background:#fff;animation:pulse 1.4s infinite}
 .badge.orange{background:var(--or);color:#fff}
 .media{position:relative}
-.media img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.media img{width:100%;height:auto;object-fit:contain}
 .media::after{content:"";position:absolute;inset:auto 0 0;height:55%;background:linear-gradient(180deg,transparent,rgba(0,0,0,.82));pointer-events:none}
 .media-title{position:absolute;left:18px;right:18px;bottom:16px;z-index:2}
 .media-title h3{font-family:Archivo,sans-serif;font-size:clamp(21px,3.6vw,29px);line-height:1.12;letter-spacing:-.02em;margin:0;font-weight:800;text-shadow:0 2px 18px rgba(0,0,0,.6)}
@@ -219,8 +219,8 @@ img{display:block;max-width:100%}
 .posts.rolki{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .posts.rolki .post{border-radius:18px}
 .posts.rolki .post-head,.posts.rolki .post-body,.posts.rolki .comments,.posts.rolki .audio-strip{display:none}
-.posts.rolki .media img{aspect-ratio:9/15}
-.posts.rolki .graphic{min-height:0;aspect-ratio:9/15;padding:18px 15px;justify-content:flex-end}
+.posts.rolki .media img{width:100%;height:auto;object-fit:contain}
+.posts.rolki .graphic{min-height:0;padding:18px 15px;justify-content:flex-end}
 .posts.rolki .graphic h3{font-size:24px}
 .posts.rolki .graphic p{font-size:13px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .posts.rolki .media-title h3{font-size:19px}
