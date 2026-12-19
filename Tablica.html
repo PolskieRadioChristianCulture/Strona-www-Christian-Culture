@@ -104,7 +104,7 @@ html[data-theme="light"] .bottomnav{background:rgba(255,255,255,.95)}
 .searchbar input:focus{border-color:var(--or)}
 
 /* ---------- layout ---------- */
-.layout{max-width:1440px;margin:0 auto;padding:22px 18px 60px;display:grid;grid-template-columns:250px minmax(0,680px) 330px;gap:26px;justify-content:center;align-items:start}
+.layout{max-width:1440px;margin:0 auto;padding:22px 18px 60px;display:grid;grid-template-columns:minmax(220px,310px) minmax(0,680px) minmax(220px,310px);gap:26px;justify-content:center;align-items:start}
 .side{position:sticky;top:88px}
 .side nav{display:flex;flex-direction:column;gap:2px}
 .side a{display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:13px;color:#e8e8ea;text-decoration:none;font-weight:700;font-size:15px}
@@ -283,12 +283,12 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
   .topnav{display:none}
   .topbar-in{padding:9px 12px;gap:9px}
   .logo{width:40px;height:40px;flex-basis:40px;border-radius:11px}
-  .brand{gap:9px;flex:1;min-width:0}
-  .brand h1{font-size:14.5px;line-height:1.15;white-space:normal}
-  .brand small{font-size:11px}
-  .top-actions{gap:7px}
-  .icon-btn{width:40px;height:40px}
-  .join{padding:0 14px;height:40px;white-space:nowrap;font-size:14px}
+  .brand{gap:9px;flex:1;min-width:0;overflow:hidden}
+  .brand h1{font-size:14.5px;line-height:1.15;white-space:normal;overflow-wrap:anywhere}
+  .brand small{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .top-actions{gap:6px;flex:0 0 auto}
+  .icon-btn{width:38px;height:38px;flex:0 0 38px}
+  .join{padding:0 12px;height:38px;white-space:nowrap;font-size:13.5px;flex:0 0 auto}
   .join-long{display:none}
   .hero{padding:20px 18px 16px}
   .hero h2{font-size:31px;margin:12px 0 8px}
@@ -315,6 +315,18 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
   .filters{flex-wrap:wrap;gap:8px}
   .chip{padding:0 14px;height:42px;font-size:14px}
   .view-toggle{margin-left:0}
+}
+@media(max-width:440px){
+  .topbar-in{padding:8px 10px;gap:6px}
+  .logo{width:34px;height:34px;flex-basis:34px;border-radius:10px}
+  .brand{gap:7px}
+  .brand h1{font-size:13px;line-height:1.15}
+  .brand small{display:none}
+  .top-actions{gap:4px}
+  .icon-btn{width:34px;height:34px;flex-basis:34px}
+  .icon-btn svg{width:17px;height:17px}
+  .theme-btn{font-size:15px}
+  .join{padding:0 10px;height:34px;font-size:12.5px}
 }
 </style>
 </head>
@@ -862,6 +874,36 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
 </script>
 <script>
 (function(){var b=document.getElementById("themeBtn");if(!b)return;function apply(t){document.documentElement.dataset.theme=t;b.textContent=t==="light"?"🌙":"☀️";b.setAttribute("aria-pressed",t==="light"?"true":"false");try{localStorage.setItem("cc-tablica-theme",t)}catch(e){}}var cur=document.documentElement.dataset.theme==="light"?"light":"dark";b.textContent=cur==="light"?"🌙":"☀️";b.setAttribute("aria-pressed",cur==="light"?"true":"false");b.addEventListener("click",function(){apply(document.documentElement.dataset.theme==="light"?"dark":"light")})})();
+</script>
+<script>
+(function(){
+  var feed = document.getElementById('feed');
+  var mp = document.getElementById('miniplayer');
+  if(!feed || !mp) return;
+  function align(){
+    if(window.innerWidth <= 900){
+      mp.style.left = '';
+      mp.style.right = '';
+      mp.style.marginLeft = '';
+      mp.style.marginRight = '';
+      mp.style.width = '';
+      return;
+    }
+    var r = feed.getBoundingClientRect();
+    if(!r || r.width <= 0) return;
+    mp.style.left = Math.round(r.left) + 'px';
+    mp.style.right = 'auto';
+    mp.style.marginLeft = '0';
+    mp.style.marginRight = '0';
+    mp.style.width = Math.round(r.width) + 'px';
+  }
+  align();
+  window.addEventListener('resize', align, {passive:true});
+  window.addEventListener('load', align, {passive:true});
+  if(typeof ResizeObserver === 'function'){
+    try{ new ResizeObserver(align).observe(feed); }catch(e){}
+  }
+})();
 </script>
 </body>
 </html>
