@@ -2471,10 +2471,9 @@ export default {
         redirectUrl.pathname = '/lumina';
         return Response.redirect(redirectUrl.toString(), 301);
       }
-      if (/^\/(mess|czat|lumi|messenger|lumimess)$/.test(decodedP)) {
+      if (/^\/(czat|lumi|messenger|lumimess)$/.test(decodedP)) {
         const redirectUrl = new URL(request.url);
-        redirectUrl.pathname = '/lumina';
-        if (!redirectUrl.searchParams.has('openPublicChat')) redirectUrl.searchParams.set('openPublicChat', '1');
+        redirectUrl.pathname = '/mess';
         return Response.redirect(redirectUrl.toString(), 301);
       }
       if (/^\/(randka|randki)$/.test(decodedP)) {
@@ -2484,7 +2483,7 @@ export default {
       }
       if (/^\/(bcm-czat|bcm-chat|bcm24-czat|bcm24-chat)$/.test(decodedP)) {
         const redirectUrl = new URL(request.url);
-        redirectUrl.pathname = '/lumina';
+        redirectUrl.pathname = '/mess';
         redirectUrl.search = '?room=tv_bcm24';
         return Response.redirect(redirectUrl.toString(), 302);
       }

@@ -196,10 +196,10 @@
 /bcm-24 /BCM24 301
 /BCM24-live /BCM24 301
 /bcm24-live /BCM24 301
-/bcm-czat /lumina?room=tv_bcm24 302
-/bcm-chat /lumina?room=tv_bcm24 302
-/bcm24-czat /lumina?room=tv_bcm24 302
-/bcm24-chat /lumina?room=tv_bcm24 302
+/bcm-czat /mess?room=tv_bcm24 302
+/bcm-chat /mess?room=tv_bcm24 302
+/bcm24-czat /mess?room=tv_bcm24 302
+/bcm24-chat /mess?room=tv_bcm24 302
 
 # === BCM — BIBLIJNY CZAS MODLITWY | CC WOMEN | JOLA WÓJCIK ===
 /BCM /BCM/ 200
@@ -301,18 +301,18 @@
 /%c5%9bpiewnik/ /BiblijneUwielbienie 301
 
 # === LUMINA — jeden kanoniczny adres https://polskieradio.cc/lumina (2026-12-19) ===
-# Dawne adresy czatu i randek przekierowują trwale do /lumina (bez łańcuchów).
 /lumina/ /lumina 301
-/mess /lumina?openPublicChat=1 301
-/mess/ /lumina?openPublicChat=1 301
-/czat /lumina?openPublicChat=1 301
-/czat/ /lumina?openPublicChat=1 301
-/lumi /lumina?openPublicChat=1 301
-/lumi/ /lumina?openPublicChat=1 301
-/messenger /lumina?openPublicChat=1 301
-/messenger/ /lumina?openPublicChat=1 301
-/lumimess /lumina?openPublicChat=1 301
-/lumimess/ /lumina?openPublicChat=1 301
+
+# === LUMI MESSENGER — przywrócony samodzielny adres /mess (2026-12-19) ===
+/mess/ /mess 301
+/czat /mess 301
+/czat/ /mess 301
+/lumi /mess 301
+/lumi/ /mess 301
+/messenger /mess 301
+/messenger/ /mess 301
+/lumimess /mess 301
+/lumimess/ /mess 301
 # === PROFIL AUTORA (autorska strona osobista CezaryRogowski) ===
 /cezaryrogowski /CezaryRogowski 301
 /cezaryrogowski/ /CezaryRogowski 301
