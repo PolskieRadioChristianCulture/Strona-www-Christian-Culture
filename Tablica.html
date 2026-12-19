@@ -83,7 +83,7 @@ html[data-theme="light"] .bottomnav{background:rgba(255,255,255,.95)}
 
 
 /* ---------- Facebook-style Composer & Stories 24h ---------- */
-.composer-card{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px 16px 12px;box-shadow:var(--shadow)}
+.composer-card{margin-top:0;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px 16px 12px;box-shadow:var(--shadow)}
 .composer-row{display:flex;align-items:center;gap:11px}
 .composer-avatar{width:42px;height:42px;border-radius:50%;overflow:hidden;border:2px solid var(--or);background:#000;flex:0 0 42px;display:block}
 .composer-avatar img{width:100%;height:100%;object-fit:cover}
@@ -124,7 +124,7 @@ html[data-theme="light"] .bottomnav{background:rgba(255,255,255,.95)}
 .media{cursor:zoom-in}
 .media-title a{color:inherit;text-decoration:none}
 .media-title a:hover{text-decoration:underline}
-.media .big-play{top:38%;transform:translate(-50%,-50%)}
+.media .big-play{top:50%;transform:translate(-50%,-50%)}
 .post-text.clamped{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .read-more-btn{background:none;border:0;color:var(--or2);font-weight:800;font-size:14px;padding:4px 0 0;min-height:32px;display:block;margin-top:4px}
 .read-more-btn:hover{text-decoration:underline}
@@ -191,7 +191,7 @@ html[data-theme="light"] .login-chip{background:#fff;color:#171412}
   .composer-ico{width:38px;height:38px}
   .story-card{flex:0 0 104px;height:176px}
   .stories-next{display:none}
-  .media .big-play{width:54px;height:54px;top:21%}
+  .media .big-play{width:54px;height:54px;top:50%}
   .media .big-play svg{width:20px;height:20px}
 }
 @media(max-width:440px){
@@ -423,11 +423,10 @@ html[data-theme="light"] .comment-bubble{background:#f1ede8;color:#171412}
 .badge.orange{background:var(--or);color:#fff}
 .media{position:relative;min-height:180px;background:#0b0b0c;overflow:hidden}
 .media img{width:100%;height:auto;object-fit:contain}
-.media::after{content:"";position:absolute;inset:auto 0 0;height:55%;background:linear-gradient(180deg,transparent,rgba(0,0,0,.82));pointer-events:none}
-.media-title{position:absolute;left:18px;right:18px;bottom:16px;z-index:2}
-.media-title h3{font-family:Archivo,sans-serif;font-size:clamp(21px,3.6vw,29px);line-height:1.12;letter-spacing:-.02em;margin:0;font-weight:800;text-shadow:0 2px 18px rgba(0,0,0,.6)}
-.media-title p{margin:6px 0 0;color:#e3e3e7;font-size:14.5px;font-weight:600}
-.media .big-play{position:absolute;z-index:3;top:38%;left:50%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;background:rgba(255,106,0,.95);display:grid;place-items:center;color:#fff;text-decoration:none;box-shadow:0 16px 40px rgba(0,0,0,.5),0 0 0 10px rgba(255,106,0,.22)}
+.media-title{padding:14px 17px 0;color:var(--ink)}
+.media-title h3{font-family:Archivo,sans-serif;font-size:clamp(19px,3vw,24px);line-height:1.2;letter-spacing:-.015em;margin:0;font-weight:800}
+.media-title p{margin:4px 0 0;color:var(--mut);font-size:13.5px;font-weight:600}
+.media .big-play{position:absolute;z-index:3;top:50%;left:50%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;background:rgba(255,106,0,.95);display:grid;place-items:center;color:#fff;text-decoration:none;box-shadow:0 16px 40px rgba(0,0,0,.5),0 0 0 10px rgba(255,106,0,.22)}
 .post-body{padding:15px 17px 6px}
 .post-body p{margin:0;color:#dcdce0;line-height:1.62;font-size:15.5px}
 .post-body .hash{color:var(--or2);font-weight:800}
@@ -497,8 +496,9 @@ html[data-theme="light"] .comment-bubble{background:#f1ede8;color:#171412}
 .posts.rolki .graphic{min-height:0;padding:18px 15px;justify-content:flex-end}
 .posts.rolki .graphic h3{font-size:24px}
 .posts.rolki .graphic p{font-size:13px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.posts.rolki .media-title h3{font-size:19px}
-.posts.rolki .media-title p{font-size:12.5px}
+.posts.rolki .media-title{padding:10px 10px 4px}
+.posts.rolki .media-title h3{font-size:15px;line-height:1.22}
+.posts.rolki .media-title p{font-size:12px}
 .posts.rolki .actions{margin-top:0;border-top:0;padding:8px}
 .posts.rolki .act{font-size:0;gap:0;min-height:42px}
 .posts.rolki .act svg{width:21px;height:21px}
@@ -542,7 +542,7 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
   .hero-stats{gap:7px;margin-top:14px}
   .hero-stats span{padding:7px 11px;font-size:12px}
   .hero-stats b{font-size:14px}
-  .media .big-play{width:54px;height:54px;top:24%;transform:translate(-50%,-50%)}
+  .media .big-play{width:54px;height:54px;top:50%;transform:translate(-50%,-50%)}
   .media .big-play svg{width:20px;height:20px}
   .miniplayer{padding:8px 10px;gap:10px}
   .miniplayer .mp-ico{width:40px;height:40px;flex-basis:40px}
@@ -639,18 +639,6 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
 
   <!-- środek: feed -->
   <main class="feed" id="feed">
-    <section class="hero">
-      <span class="kicker"><i></i>NA ŻYWO · RADIO CHRISTIAN CULTURE</span>
-      <h2>Jedna tablica.<br>Cały ekosystem. <em>Jeden adres.</em></h2>
-      <p>Wigilia, Biblia, zdrowie, rozrywka, kartki i świadectwa — wszystko, co już tworzymy, w jednym miejscu, do którego wraca się codziennie.</p>
-      <div class="hero-stats">
-        <span><b>24/7</b>radio na żywo</span>
-        <span><b>Psalmy 1–72</b>Biblia Christian Culture</span>
-        <span><b>29</b>kanałów łańcuszka #NiosęTO</span>
-      </div>
-    </section>
-
-
     <section class="composer-card" id="ccComposer" aria-label="Dodaj wpis">
       <div class="composer-row">
         <a class="composer-avatar" href="https://polskieradio.cc/lumina" aria-label="Profil Lumina">
@@ -979,9 +967,12 @@ function postHTML(p, idx){
   if(p.media && safeUrl(p.media.img, false)){
     var imgSrc = safeUrl(p.media.img, false);
     var playHref = safeUrl(p.media.play, false);
-    media = '<div class="media"><img src="'+escapeHtml(imgSrc)+'" alt="'+escapeHtml(p.media.alt || p.media.title || author)+'" '+loadingAttr+'>'
+    var mTitle = String(p.media.title || '').trim();
+    var mSub = String(p.media.sub || '').trim();
+    media = '<div class="media"><img src="'+escapeHtml(imgSrc)+'" alt="'+escapeHtml(p.media.alt || mTitle || author)+'" '+loadingAttr+'>'
       + (playHref ? '<a class="big-play" href="'+escapeHtml(playHref)+'" target="_blank" rel="noopener" aria-label="Odtwórz na żywo">'+ICONS.play+'</a>' : '')
-      + '<div class="media-title"><h3>'+(ctaHrefLink ? '<a href="'+escapeHtml(ctaHrefLink)+'"'+(ctaHrefLink.indexOf('http')===0?' target="_blank" rel="noopener"':'')+'>'+escapeHtml(p.media.title || '')+'</a>' : escapeHtml(p.media.title || ''))+'</h3><p>'+escapeHtml(p.media.sub || '')+'</p></div></div>';
+      + '</div>'
+      + ((mTitle || mSub) ? '<div class="media-title">'+(mTitle ? '<h3>'+(ctaHrefLink ? '<a href="'+escapeHtml(ctaHrefLink)+'"'+(ctaHrefLink.indexOf('http')===0?' target="_blank" rel="noopener"':'')+'>'+escapeHtml(mTitle)+'</a>' : escapeHtml(mTitle))+'</h3>' : '')+(mSub ? '<p>'+escapeHtml(mSub)+'</p>' : '')+'</div>' : '');
   } else if(p.graphic){
     var gCls = safeClassToken(p.graphic.cls || 'g-akademia') || 'g-akademia';
     var gTitle = escapeHtml(p.graphic.title || '').replace(/\r?\n/g, '<br>');
