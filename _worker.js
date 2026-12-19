@@ -2461,7 +2461,7 @@ export default {
     }
 
     // LUMINA — jeden kanoniczny adres /lumina (2026-12-19).
-    // Dawne /mess, /randka i aliasy czatu -> 301 /lumina; /tablica -> 301 /lumina-tablica.
+    // Dawne /mess, /randka i aliasy czatu -> 301 /lumina; /Tablica = Tablica Christian Culture (stare ?post= -> /lumina-tablica).
     // Parametry zapytania (np. ?room=tv_bcm24, ?post=...) są zachowywane.
     // Blok stoi przed przechwyceniem crawlerów tablicy, więc roboty dostają OG
     // dopiero pod adresem kanonicznym /lumina-tablica?post=...
@@ -2501,9 +2501,25 @@ export default {
         return new Response(assetResp.body, { status: assetResp.status, headers });
       }
       if (decodedP === '/tablica') {
-        const redirectUrl = new URL(request.url);
-        redirectUrl.pathname = '/lumina-tablica';
-        return Response.redirect(redirectUrl.toString(), 301);
+        // Tablica Christian Culture etap 1 (2026-12-19): /Tablica serwuje Tablica.html.
+        // Stare linki do postow Luminy (/tablica?post=... / ?id=...) nadal ida do /lumina-tablica.
+        if (url.searchParams.has('post') || url.searchParams.has('id')) {
+          const redirectUrl = new URL(request.url);
+          redirectUrl.pathname = '/lumina-tablica';
+          return Response.redirect(redirectUrl.toString(), 301);
+        }
+        if (url.pathname !== '/Tablica') {
+          const redirectUrl = new URL(request.url);
+          redirectUrl.pathname = '/Tablica';
+          return Response.redirect(redirectUrl.toString(), 301);
+        }
+        const assetUrl = new URL(request.url);
+        assetUrl.pathname = '/Tablica.html';
+        assetUrl.search = '';
+        const assetResp = await env.ASSETS.fetch(new Request(assetUrl.toString(), { method: request.method, headers: { 'Accept': 'text/html' } }));
+        const headers = new Headers(assetResp.headers);
+        headers.set('Cache-Control', 'public, max-age=0, must-revalidate');
+        return new Response(assetResp.body, { status: assetResp.status, headers });
       }
     }
 
