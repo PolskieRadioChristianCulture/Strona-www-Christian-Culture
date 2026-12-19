@@ -267,7 +267,8 @@ html body div#ccGlobalChatFab button#ccChatFabBtn.cc-chat-fab-btn:hover {
 .post-more-btn{width:36px;height:36px;border-radius:50%;border:0;background:transparent;color:var(--mut);display:grid;place-items:center;font-size:19px;line-height:1}
 .post-more-btn:hover{background:var(--card2);color:var(--ink)}
 .post-menu{position:relative}
-.post-menu-pop{position:absolute;right:0;top:40px;z-index:20;min-width:190px;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:6px;box-shadow:0 18px 42px rgba(0,0,0,.55);display:none}
+.post-menu-pop{position:absolute;right:0;top:40px;z-index:45;min-width:196px;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:6px;box-shadow:0 18px 42px rgba(0,0,0,.55);display:none}
+.post:has(.post-menu-pop.open){position:relative;z-index:35}
 .post-menu-pop.open{display:block}
 .post-menu-pop button,.post-menu-pop a{width:100%;display:flex;align-items:center;gap:8px;padding:10px 12px;border:0;background:transparent;color:var(--ink);font-size:13.5px;font-weight:700;text-align:left;border-radius:10px;text-decoration:none}
 .post-menu-pop button:hover,.post-menu-pop a:hover{background:var(--or-soft);color:var(--or2)}
@@ -284,6 +285,44 @@ html body div#ccGlobalChatFab button#ccChatFabBtn.cc-chat-fab-btn:hover {
 .cc-compose-preview{width:100%;max-height:200px;object-fit:contain;border-radius:12px;border:1px solid var(--line);margin-top:8px;display:none}
 html[data-theme="light"] .post-menu-pop{background:#fff}
 html[data-theme="light"] .cc-compose-ta,html[data-theme="light"] .cc-compose-inp{background:#f6f4f1;color:#171412}
+
+/* ---------- Full comments, notifications, bookmarks & moderation ---------- */
+.notif-wrap{position:relative}
+.bell-dot{position:absolute;top:7px;right:8px;width:9px;height:9px;border-radius:50%;background:var(--or);border:2px solid var(--card);display:none}
+.bell-dot.show{display:block}
+.notif-pop{position:absolute;right:0;top:52px;z-index:85;width:min(360px,calc(100vw - 24px));max-height:70vh;overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:10px;box-shadow:0 22px 54px rgba(0,0,0,.65);display:none}
+.notif-pop.open{display:block}
+.notif-head{display:flex;align-items:center;justify-content:space-between;padding:6px 8px 10px;border-bottom:1px solid var(--line);margin-bottom:6px}
+.notif-head b{font-family:Archivo,sans-serif;font-size:15px}
+.notif-head span{font-size:12px;color:var(--mut)}
+.notif-item{width:100%;display:flex;align-items:flex-start;gap:10px;padding:9px 8px;border:0;background:transparent;color:var(--ink);text-align:left;border-radius:12px;text-decoration:none}
+.notif-item:hover{background:var(--or-soft)}
+.notif-item img{width:40px;height:40px;border-radius:10px;object-fit:cover;flex:0 0 40px;border:1px solid var(--line)}
+.notif-item-txt{min-width:0;flex:1}
+.notif-item-txt b{display:block;font-size:13.5px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.notif-item-txt small{display:block;color:var(--mut);font-size:12px;margin-top:2px}
+.notif-empty{padding:18px 10px;text-align:center;color:var(--mut);font-size:13.5px}
+.post-menu-pop button.danger{color:#ff5b5b}
+.post-menu-pop button.danger:hover{background:rgba(255,91,91,.12);color:#ff7a7a}
+.comment{align-items:flex-start}
+.comment .avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.comment-bubble{flex:1;min-width:0;background:var(--card2);border-radius:14px;padding:9px 13px;font-size:14px;line-height:1.5;word-wrap:break-word}
+.comment-meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:2px}
+.comment-meta b{font-size:13px}
+.comment-meta span{font-size:11.5px;color:var(--mut2)}
+.comment-text{margin:0;white-space:pre-wrap;color:inherit}
+.comment-actions{display:flex;gap:12px;margin-top:5px}
+.comment-actions button{background:none;border:0;padding:0;font-size:11.5px;font-weight:700;color:var(--mut);min-height:24px}
+.comment-actions button:hover{color:var(--or2)}
+.comment-actions button.danger:hover{color:#ff5b5b}
+.comment-empty,.comment-loading{color:var(--mut);font-size:13px;padding:4px 2px 10px}
+.post.post-highlight{outline:2px solid var(--or);outline-offset:2px}
+.chip.saved-on-dot::after{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--or)}
+html[data-theme="light"] .notif-pop{background:#fff}
+html[data-theme="light"] .comment-bubble{background:#f1ede8;color:#171412}
+@media(max-width:900px){
+  .notif-pop{position:fixed;top:62px;right:12px;left:12px;width:auto}
+}
 /* ---------- end Lumina plugin ---------- */
 
 /* ---------- end FB UX ---------- */
@@ -372,7 +411,7 @@ html[data-theme="light"] .cc-compose-ta,html[data-theme="light"] .cc-compose-inp
 
 /* ---------- posts ---------- */
 .posts{display:flex;flex-direction:column;gap:22px;margin-top:16px}
-.post{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:var(--shadow);animation:rise .6s ease both}
+.post{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:visible;box-shadow:var(--shadow);animation:rise .6s ease both}
 @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 .post-head{display:flex;align-items:center;gap:11px;padding:15px 17px 12px}
 .avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(145deg,#262628,#111);border:2px solid var(--or);display:grid;place-items:center;flex:0 0 44px}
@@ -382,7 +421,7 @@ html[data-theme="light"] .cc-compose-ta,html[data-theme="light"] .cc-compose-inp
 .badge.live{background:var(--red);color:#fff;display:inline-flex;gap:6px;align-items:center}
 .badge.live i{width:7px;height:7px;border-radius:50%;background:#fff;animation:pulse 1.4s infinite}
 .badge.orange{background:var(--or);color:#fff}
-.media{position:relative}
+.media{position:relative;min-height:180px;background:#0b0b0c;overflow:hidden}
 .media img{width:100%;height:auto;object-fit:contain}
 .media::after{content:"";position:absolute;inset:auto 0 0;height:55%;background:linear-gradient(180deg,transparent,rgba(0,0,0,.82));pointer-events:none}
 .media-title{position:absolute;left:18px;right:18px;bottom:16px;z-index:2}
@@ -402,7 +441,7 @@ html[data-theme="light"] .cc-compose-ta,html[data-theme="light"] .cc-compose-inp
 .act.amen-on{color:var(--or);background:var(--or-soft)}
 .act.share{color:#fff}
 .act.share:hover{background:var(--or);color:#fff}
-.comments{display:none;border-top:1px solid var(--line);padding:14px 17px 17px;background:var(--bg2)}
+.comments{display:none;border-top:1px solid var(--line);padding:14px 17px 17px;background:var(--bg2);border-bottom-left-radius:23px;border-bottom-right-radius:23px}
 .comments.open{display:block}
 .comment{display:flex;gap:10px;margin-bottom:12px}
 .comment .avatar{width:34px;height:34px;flex-basis:34px;border-width:1px;font-size:12px;font-weight:900}
@@ -485,7 +524,7 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
   .side{display:none}
 }
 @media(max-width:900px){
-  .layout{grid-template-columns:minmax(0,680px);padding-top:16px}
+  .layout{grid-template-columns:minmax(0,100%);padding-top:16px}
   .rail{display:none}
   .topnav{display:none}
   .topbar-in{padding:9px 12px;gap:9px}
@@ -519,8 +558,17 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
   .bottomnav a,.bottomnav button{flex:1;background:none;border:0;color:var(--mut);text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 0 7px;font-size:11.5px;font-weight:800;min-height:58px}
   .bottomnav .on{color:var(--or)}
   footer{padding-bottom:190px}
-  .act{font-size:12.5px;gap:5px;padding:0 2px}
-  .act svg{width:18px;height:18px;flex:0 0 auto}
+  .act{flex-direction:column;font-size:10.5px;line-height:1.15;gap:3px;padding:6px 2px;min-height:48px;min-width:0;position:relative}
+  .act svg{width:19px;height:19px;flex:0 0 auto}
+  .act .act-cnt{position:static;font-size:10px;margin-left:0;line-height:1}
+  .actions{gap:2px;padding:8px 6px 9px}
+  .post-head{padding:12px 12px 10px;gap:8px}
+  .post-head > div:nth-child(2){min-width:0;flex:1}
+  .post-head .who{font-size:14px;flex-wrap:wrap}
+  .post-head .meta{font-size:12px;overflow-wrap:anywhere}
+  .post-head .badge{font-size:9.5px;padding:5px 7px;letter-spacing:.04em}
+  .post-more-btn{width:32px;height:32px;flex:0 0 32px}
+  .post-head-right{flex:0 0 auto;gap:4px}
   .filters{flex-wrap:wrap;gap:8px}
   .chip{padding:0 14px;height:42px;font-size:14px}
   .view-toggle{margin-left:0}
@@ -557,7 +605,10 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
     <div class="top-actions">
       <button class="icon-btn theme-btn" id="themeBtn" aria-label="Przełącz jasny lub ciemny tryb" aria-pressed="false" title="Jasny / ciemny tryb">☀️</button>
       <button class="icon-btn" id="searchBtn" aria-label="Szukaj na tablicy"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4.6-4.6"/></svg></button>
-      <button class="icon-btn" id="bellBtn" aria-label="Powiadomienia"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.6 3.2H4.4z"/><path d="M10 21a2.2 2.2 0 0 0 4 0"/></svg></button>
+      <div class="notif-wrap">
+        <button class="icon-btn" id="bellBtn" aria-label="Powiadomienia" aria-expanded="false" aria-controls="notifPop"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.6 3.2H4.4z"/><path d="M10 21a2.2 2.2 0 0 0 4 0"/></svg><span class="bell-dot" id="bellDot" aria-hidden="true"></span></button>
+        <div class="notif-pop" id="notifPop" role="region" aria-label="Powiadomienia Tablicy"></div>
+      </div>
       <a class="join" href="https://polskieradio.cc/fundacja" target="_blank" rel="noopener"><span class="join-long">Dołącz / </span>Wspieraj</a>
     </div>
   </div>
@@ -635,6 +686,7 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
       <button class="chip" data-filter="biblia">Biblia Audio</button>
       <button class="chip" data-filter="swiadectwa">Świadectwa</button>
       <button class="chip" data-filter="akademia">Akademia</button>
+      <button class="chip" data-filter="zapisane">Zapisane</button>
       <div class="view-toggle" aria-label="Widok">
         <button id="viewFeed" class="on">Tablica</button>
         <button id="viewRolki">Rolki</button>
@@ -803,7 +855,7 @@ var ICONS = {
   play: '<svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>'
 };
 
-var FALLBACK_POSTS = [{"id":"post-podziekowania","cat":"swiadectwa","sourceCategory":"swiadectwa","badge":"PRZYPIĘTY POST","badgeVariant":"orange","pinned":true,"preserved":true,"meta":"Podziękowania · błogosławieństwo","author":"Christian Culture","authorSlug":"radiocc","share":"https://polskieradio.cc/Tablica","sourceUrl":"https://polskieradio.cc/Tablica","publishedAt":"2026-12-19T12:00:00.000Z","media":{"img":"https://polskieradio.cc/images/cc-globe-flame-logo.png","alt":"Oficjalne logo Christian Culture — złoty glob z płomieniem","title":"Dziękujemy za każde wsparcie misji","sub":"Błogosławieństwo Boże dla wszystkich darczyńców Christian Culture"},"body":"Z całego serca dziękujemy wszystkim darczyńcom i przyjaciołom, którzy w każdej formie wspierają misję Christian Culture — modlitwą, czasem, talentem, udostępnieniem i ofiarą. Niech PAN błogosławi Wam i strzeże Was, niech rozjaśni nad Wami swoje oblicze i obdarzy Was pokojem. Dzięki Wam Ewangelia dociera dalej — bez barier, do ludzi, którzy jej potrzebują.","tags":["#wspieramTO","#udostępniamTO"],"cta":{"label":"WspieramTO — dołącz do misji","href":"https://polskieradio.cc/fundacja","orange":true}},{"id":"post-radio","cat":"live","sourceCategory":"live","badge":"NA ŻYWO","badgeVariant":"live","pinned":false,"preserved":true,"meta":"Radio · transmisja 24/7","author":"Christian Culture","authorSlug":"radiocc","share":"https://polskieradio.cc/player","sourceUrl":"https://polskieradio.cc/player","publishedAt":"2026-12-19T11:59:00.000Z","media":{"img":"/images/tablica/post-radio.webp","alt":"Studio radiowe — mikrofon i słuchawki na konsolecie","title":"Radio Christian Culture — Słuchaj 24/7","sub":"Biblia Audio · uwielbienie · nauczanie · polskieradio.cc","play":"https://polskieradio.cc/"},"body":"Dzień i noc: Słowo, muzyka i dobre słowo na dziś. Włącz radio i zostaw je włączone — niech gra w domu, w pracy i w drodze.","tags":["#MediaBliżejBoga"],"cta":{"label":"Słuchaj na żywo","href":"https://polskieradio.cc/player","orange":true}},{"id":"post-wigilia","cat":"swiadectwa","sourceCategory":"swiadectwa","badge":"WIGILIA","badgeVariant":"orange","pinned":false,"preserved":true,"meta":"Kampania wigilijna · 19–24 grudnia","author":"Christian Culture","authorSlug":"radiocc","share":"https://polskieradio.cc/wigilia","sourceUrl":"https://polskieradio.cc/wigilia","publishedAt":"2026-12-19T11:58:00.000Z","media":{"img":"/images/tablica/post-wigilia.webp","alt":"Wigilijny stół przy świecy z jednym pustym miejscem","title":"Na Wigilię zaproś Jezusa","sub":"Jedno puste miejsce. Jeden człowiek."},"body":"Zostaw przy wigilijnym stole jedno puste miejsce i zaproś do niego jedną osobę — albo wyślij jej kartkę z błogosławieństwem. Łańcuszek pustego miejsca ruszył dziś na 29 kanałach ekosystemu.","tags":["#NiosęTO"],"cta":{"label":"Zobacz stronę Wigilia","href":"https://polskieradio.cc/wigilia"}},{"id":"post-biblia","cat":"biblia","sourceCategory":"biblia","badge":"BIBLIA AUDIO CC","badgeVariant":"orange","pinned":false,"preserved":true,"meta":"Biblia Christian Culture · Psalmy","author":"Christian Culture","authorSlug":"radiocc","share":"https://polskieradio.cc/biblia-christian-culture/psalmy","sourceUrl":"https://polskieradio.cc/biblia-christian-culture/psalmy","publishedAt":"2026-12-19T11:57:00.000Z","media":{"img":"/images/tablica/post-biblia.webp","alt":"Wschód słońca nad doliną górską we mgle","title":"Psalmy pierwszy–siedemdziesiąty drugi","sub":"Nowy przekład z hebrajskiego · wersje robocze"},"audio":true,"body":"Biblia Christian Culture powstaje z języków oryginalnych, z poszanowaniem kontekstu i całego przesłania Pisma. Pierwszych trzynaście Psalmów jest już opublikowanych jako wersje robocze — czytaj, słuchaj i módl się Słowem.","tags":["#BibliaChristianCulture"],"cta":{"label":"Czytaj Psalmy","href":"https://polskieradio.cc/biblia-christian-culture/psalmy"}},{"id":"post-zdrowie","cat":"akademia","sourceCategory":"akademia","badge":"ZDROWIE","badgeVariant":"default","pinned":false,"preserved":true,"meta":"Akademia · zdrowie i życie","author":"Christian Culture","authorSlug":"radiocc","share":"https://polskieradio.cc/news/kolejka-po-raka-i-cukrzyce","sourceUrl":"https://polskieradio.cc/news/kolejka-po-raka-i-cukrzyce","publishedAt":"2026-12-19T11:56:00.000Z","media":{"img":"/images/tablica/post-zdrowie.webp","alt":"Poranny spacer leśną ścieżką w promieniach słońca","title":"Poranek, który leczy","sub":"Ruch, światło, sen i wdzięczność"},"body":"Ciało jest świątynią — dbaj o nie mądrze. Krótki spacer o świcie, światło dnia, regularny sen i serce pełne wdzięczności to proste kroki, od których zaczyna się zdrowie.","tags":["#Zdrowie"],"cta":{"label":"Czytaj artykuł","href":"https://polskieradio.cc/news/kolejka-po-raka-i-cukrzyce"}},{"id":"post-nioseto","cat":"swiadectwa","sourceCategory":"swiadectwa","badge":"AKCJA","badgeVariant":"default","pinned":false,"preserved":true,"meta":"Sztafeta Miast · łańcuszek zaproszeń","author":"Christian Culture","authorSlug":"radiocc","share":"https://polskieradio.cc/wigilia","sourceUrl":"https://polskieradio.cc/wigilia","publishedAt":"2026-12-19T11:55:00.000Z","media":{"img":"/images/tablica/post-nioseto.webp","alt":"Jedno puste miejsce. Jeden człowiek. #NiosęTO","title":"Jedno puste miejsce. Jeden człowiek. #NiosęTO","sub":"Oryginalna grafika Christian Culture"},"body":"Każdy zaprasza co najmniej jedną osobę i przesyła symboliczne puste miejsce dalej. Kto będzie pierwszym niosącym ?","tags":["#NiosęTO"],"cta":{"label":"NiosęTO — zapraszam jedną osobę","action":"nioseto","orange":true}},{"id":"post-rozrywka","cat":"akademia","sourceCategory":"akademia","badge":"ROZRYWKA","badgeVariant":"orange","pinned":false,"preserved":true,"meta":"Rozrywka · gra biblijna","author":"Christian Culture","authorSlug":"radiocc","share":"https://polskieradio.cc/rozrywka","sourceUrl":"https://polskieradio.cc/rozrywka","publishedAt":"2026-12-19T11:54:00.000Z","media":{"img":"/images/tablica/post-rozrywka.webp","alt":"Biblionerzy poziom trzeci","title":"Biblionerzy poziom trzeci","sub":"Oryginalna grafika Christian Culture"},"body":"Rozrywka, która uczy: pytania z Pisma, poziomy co tydzień i dobra zabawa dla całej rodziny.","tags":["#Biblionerzy"],"cta":{"label":"Zagraj w Biblionerów","href":"https://polskieradio.cc/rozrywka"}},{"id":"post-kartki","cat":"swiadectwa","sourceCategory":"swiadectwa","badge":"KARTKI","badgeVariant":"default","pinned":false,"preserved":true,"meta":"Kartki z błogosławieństwem · urodziny","author":"Christian Culture","authorSlug":"radiocc","share":"https://polskieradio.cc/kartki","sourceUrl":"https://polskieradio.cc/kartki","publishedAt":"2026-12-19T11:53:00.000Z","media":{"img":"/images/tablica/post-kartki.webp","alt":"Kartka urodzinowa Radia Christian Culture","title":"Kartka urodzinowa Radia Christian Culture","sub":"Oryginalna grafika Christian Culture"},"body":"Codziennie wysyłamy imienne kartki solenizantom. Dziś Twoja kolej: wybierz osobę i powiedz jej .","tags":["#DobrzeŻeJesteś"],"cta":{"label":"Wyślij kartkę","href":"https://polskieradio.cc/kartki"}},{"id":"post-fundacja","cat":"wszystko","sourceCategory":"wszystko","badge":"FUNDACJA","badgeVariant":"orange","pinned":false,"preserved":true,"meta":"Fundacja Christian Culture · zbiórka","author":"Christian Culture","authorSlug":"radiocc","share":"https://polskieradio.cc/fundacja","sourceUrl":"https://polskieradio.cc/fundacja","publishedAt":"2026-12-19T11:52:00.000Z","media":{"img":"/images/tablica/post-fundacja.webp","alt":"Fabryka Nadziei — Sztafeta Miast","title":"Fabryka Nadziei — Sztafeta Miast","sub":"Oryginalna grafika Christian Culture"},"body":"Od lat prowadzimy radio i media jako osoby prywatne. Fundacja pozwoli oficjalnie przyjmować wsparcie i rozwijać misję bez opierania wszystkiego na jednej osobie.","tags":["#wspieramTO"],"cta":{"label":"Dołóż cegiełkę","href":"https://polskieradio.cc/fundacja","orange":true}},{"id":"post-akademia","cat":"akademia","sourceCategory":"akademia","badge":"AKADEMIA CC","badgeVariant":"default","pinned":false,"preserved":true,"meta":"Akademia Biblijna · Kurs Codzienny","author":"Christian Culture","authorSlug":"radiocc","share":"https://polskieradio.cc/akademia","sourceUrl":"https://polskieradio.cc/akademia","publishedAt":"2026-12-19T11:51:00.000Z","graphic":{"cls":"g-akademia","kicker":"Akademia Biblijna CC","title":"Jak rozumieć\nApokalipsę?","text":"Księga Objawienia to księga nadziei, nie strachu. Uczymy się czytać Pismo w kontekście historycznym i w świetle całego przesłania Biblii."},"body":"Kurs Codzienny i Akademia Biblijna: krótkie lekcje, które prowadzą krok po kroku przez Słowo — dla początkujących i dla tych, którzy chcą głębiej.","tags":["#AkademiaBiblijna"],"cta":{"label":"Rozpocznij lekcję","href":"https://polskieradio.cc/akademia"}},{"id":"post-swiadectwo","cat":"swiadectwa","sourceCategory":"swiadectwa","badge":"ŚWIADECTWA","badgeVariant":"orange","pinned":false,"preserved":true,"meta":"Świadectwa wiary · Twoja historia","author":"Christian Culture","authorSlug":"radiocc","share":"https://polskieradio.cc/swiadectwa","sourceUrl":"https://polskieradio.cc/swiadectwa","publishedAt":"2026-12-19T11:50:00.000Z","graphic":{"cls":"g-swiadectwo","kicker":"Jedna historia. Jedna nadzieja.","title":"Twoja historia może\ndać komuś nadzieję","text":"Bóg działa w zwyczajnych życiach. Opowiedz, co zrobił w Twoim — krótkie świadectwo potrafi dotrzeć tam, gdzie nie dociera żadne kazanie."},"body":"Zbieramy świadectwa ludzi, których życie zmienił Jezus. Napisz do nas: kontakt@polskieradio.cc","tags":["#Świadectwo"],"cta":{"label":"Napisz świadectwo","href":"mailto:kontakt@polskieradio.cc"}}];
+var FALLBACK_POSTS = [{"id":"post-podziekowania","cat":"swiadectwa","sourceCategory":"swiadectwa","badge":"PRZYPIĘTY POST","badgeVariant":"orange","pinned":true,"preserved":true,"meta":"Podziękowania · błogosławieństwo","author":"Christian Culture","authorSlug":"radiocc","share":"https://polskieradio.cc/Tablica","sourceUrl":"https://polskieradio.cc/Tablica","publishedAt":"2026-12-19T12:00:00.000Z","media":{"img":"/images/cc-globe-flame-logo.png","alt":"Oficjalne logo Christian Culture — złoty glob z płomieniem","title":"Dziękujemy za każde wsparcie misji","sub":"Błogosławieństwo Boże dla wszystkich darczyńców Christian Culture"},"body":"Z całego serca dziękujemy wszystkim darczyńcom i przyjaciołom, którzy w każdej formie wspierają misję Christian Culture — modlitwą, czasem, talentem, udostępnieniem i ofiarą. Niech PAN błogosławi Wam i strzeże Was, niech rozjaśni nad Wami swoje oblicze i obdarzy Was pokojem. Dzięki Wam Ewangelia dociera dalej — bez barier, do ludzi, którzy jej potrzebują.","tags":["#wspieramTO","#udostępniamTO"],"cta":{"label":"WspieramTO — dołącz do misji","href":"https://polskieradio.cc/fundacja","orange":true}},{"id":"post-radio","cat":"live","sourceCategory":"live","badge":"NA ŻYWO","badgeVariant":"live","pinned":false,"preserved":true,"meta":"Radio · transmisja 24/7","author":"Christian Culture","authorSlug":"radiocc","share":"https://polskieradio.cc/player","sourceUrl":"https://polskieradio.cc/player","publishedAt":"2026-12-19T11:59:00.000Z","media":{"img":"/images/tablica/post-radio.webp","alt":"Studio radiowe — mikrofon i słuchawki na konsolecie","title":"Radio Christian Culture — Słuchaj 24/7","sub":"Biblia Audio · uwielbienie · nauczanie · polskieradio.cc","play":"https://polskieradio.cc/"},"body":"Dzień i noc: Słowo, muzyka i dobre słowo na dziś. Włącz radio i zostaw je włączone — niech gra w domu, w pracy i w drodze.","tags":["#MediaBliżejBoga"],"cta":{"label":"Słuchaj na żywo","href":"https://polskieradio.cc/player","orange":true}},{"id":"post-wigilia","cat":"swiadectwa","sourceCategory":"swiadectwa","badge":"WIGILIA","badgeVariant":"orange","pinned":false,"preserved":true,"meta":"Kampania wigilijna · 19–24 grudnia","author":"Christian Culture","authorSlug":"radiocc","share":"https://polskieradio.cc/wigilia","sourceUrl":"https://polskieradio.cc/wigilia","publishedAt":"2026-12-19T11:58:00.000Z","media":{"img":"/images/tablica/post-wigilia.webp","alt":"Wigilijny stół przy świecy z jednym pustym miejscem","title":"Na Wigilię zaproś Jezusa","sub":"Jedno puste miejsce. Jeden człowiek."},"body":"Zostaw przy wigilijnym stole jedno puste miejsce i zaproś do niego jedną osobę — albo wyślij jej kartkę z błogosławieństwem. Łańcuszek pustego miejsca ruszył dziś na 29 kanałach ekosystemu.","tags":["#NiosęTO"],"cta":{"label":"Zobacz stronę Wigilia","href":"https://polskieradio.cc/wigilia"}},{"id":"post-biblia","cat":"biblia","sourceCategory":"biblia","badge":"BIBLIA AUDIO CC","badgeVariant":"orange","pinned":false,"preserved":true,"meta":"Biblia Christian Culture · Psalmy","author":"Christian Culture","authorSlug":"radiocc","share":"https://polskieradio.cc/biblia-christian-culture/psalmy","sourceUrl":"https://polskieradio.cc/biblia-christian-culture/psalmy","publishedAt":"2026-12-19T11:57:00.000Z","media":{"img":"/images/tablica/post-biblia.webp","alt":"Wschód słońca nad doliną górską we mgle","title":"Psalmy pierwszy–siedemdziesiąty drugi","sub":"Nowy przekład z hebrajskiego · wersje robocze"},"audio":true,"body":"Biblia Christian Culture powstaje z języków oryginalnych, z poszanowaniem kontekstu i całego przesłania Pisma. Pierwszych trzynaście Psalmów jest już opublikowanych jako wersje robocze — czytaj, słuchaj i módl się Słowem.","tags":["#BibliaChristianCulture"],"cta":{"label":"Czytaj Psalmy","href":"https://polskieradio.cc/biblia-christian-culture/psalmy"}},{"id":"post-zdrowie","cat":"akademia","sourceCategory":"akademia","badge":"ZDROWIE","badgeVariant":"default","pinned":false,"preserved":true,"meta":"Akademia · zdrowie i życie","author":"Christian Culture","authorSlug":"radiocc","share":"https://polskieradio.cc/news/kolejka-po-raka-i-cukrzyce","sourceUrl":"https://polskieradio.cc/news/kolejka-po-raka-i-cukrzyce","publishedAt":"2026-12-19T11:56:00.000Z","media":{"img":"/images/tablica/post-zdrowie.webp","alt":"Poranny spacer leśną ścieżką w promieniach słońca","title":"Poranek, który leczy","sub":"Ruch, światło, sen i wdzięczność"},"body":"Ciało jest świątynią — dbaj o nie mądrze. Krótki spacer o świcie, światło dnia, regularny sen i serce pełne wdzięczności to proste kroki, od których zaczyna się zdrowie.","tags":["#Zdrowie"],"cta":{"label":"Czytaj artykuł","href":"https://polskieradio.cc/news/kolejka-po-raka-i-cukrzyce"}},{"id":"post-nioseto","cat":"swiadectwa","sourceCategory":"swiadectwa","badge":"AKCJA","badgeVariant":"default","pinned":false,"preserved":true,"meta":"Sztafeta Miast · łańcuszek zaproszeń","author":"Christian Culture","authorSlug":"radiocc","share":"https://polskieradio.cc/wigilia","sourceUrl":"https://polskieradio.cc/wigilia","publishedAt":"2026-12-19T11:55:00.000Z","media":{"img":"/images/tablica/post-nioseto.webp","alt":"Jedno puste miejsce. Jeden człowiek. #NiosęTO","title":"Jedno puste miejsce. Jeden człowiek. #NiosęTO","sub":"Oryginalna grafika Christian Culture"},"body":"Każdy zaprasza co najmniej jedną osobę i przesyła symboliczne puste miejsce dalej. Kto będzie pierwszym niosącym ?","tags":["#NiosęTO"],"cta":{"label":"NiosęTO — zapraszam jedną osobę","action":"nioseto","orange":true}},{"id":"post-rozrywka","cat":"akademia","sourceCategory":"akademia","badge":"ROZRYWKA","badgeVariant":"orange","pinned":false,"preserved":true,"meta":"Rozrywka · gra biblijna","author":"Christian Culture","authorSlug":"radiocc","share":"https://polskieradio.cc/rozrywka","sourceUrl":"https://polskieradio.cc/rozrywka","publishedAt":"2026-12-19T11:54:00.000Z","media":{"img":"/images/tablica/post-rozrywka.webp","alt":"Biblionerzy poziom trzeci","title":"Biblionerzy poziom trzeci","sub":"Oryginalna grafika Christian Culture"},"body":"Rozrywka, która uczy: pytania z Pisma, poziomy co tydzień i dobra zabawa dla całej rodziny.","tags":["#Biblionerzy"],"cta":{"label":"Zagraj w Biblionerów","href":"https://polskieradio.cc/rozrywka"}},{"id":"post-kartki","cat":"swiadectwa","sourceCategory":"swiadectwa","badge":"KARTKI","badgeVariant":"default","pinned":false,"preserved":true,"meta":"Kartki z błogosławieństwem · urodziny","author":"Christian Culture","authorSlug":"radiocc","share":"https://polskieradio.cc/kartki","sourceUrl":"https://polskieradio.cc/kartki","publishedAt":"2026-12-19T11:53:00.000Z","media":{"img":"/images/tablica/post-kartki.webp","alt":"Kartka urodzinowa Radia Christian Culture","title":"Kartka urodzinowa Radia Christian Culture","sub":"Oryginalna grafika Christian Culture"},"body":"Codziennie wysyłamy imienne kartki solenizantom. Dziś Twoja kolej: wybierz osobę i powiedz jej .","tags":["#DobrzeŻeJesteś"],"cta":{"label":"Wyślij kartkę","href":"https://polskieradio.cc/kartki"}},{"id":"post-fundacja","cat":"wszystko","sourceCategory":"wszystko","badge":"FUNDACJA","badgeVariant":"orange","pinned":false,"preserved":true,"meta":"Fundacja Christian Culture · zbiórka","author":"Christian Culture","authorSlug":"radiocc","share":"https://polskieradio.cc/fundacja","sourceUrl":"https://polskieradio.cc/fundacja","publishedAt":"2026-12-19T11:52:00.000Z","media":{"img":"/images/tablica/post-fundacja.webp","alt":"Fabryka Nadziei — Sztafeta Miast","title":"Fabryka Nadziei — Sztafeta Miast","sub":"Oryginalna grafika Christian Culture"},"body":"Od lat prowadzimy radio i media jako osoby prywatne. Fundacja pozwoli oficjalnie przyjmować wsparcie i rozwijać misję bez opierania wszystkiego na jednej osobie.","tags":["#wspieramTO"],"cta":{"label":"Dołóż cegiełkę","href":"https://polskieradio.cc/fundacja","orange":true}},{"id":"post-akademia","cat":"akademia","sourceCategory":"akademia","badge":"AKADEMIA CC","badgeVariant":"default","pinned":false,"preserved":true,"meta":"Akademia Biblijna · Kurs Codzienny","author":"Christian Culture","authorSlug":"radiocc","share":"https://polskieradio.cc/akademia","sourceUrl":"https://polskieradio.cc/akademia","publishedAt":"2026-12-19T11:51:00.000Z","graphic":{"cls":"g-akademia","kicker":"Akademia Biblijna CC","title":"Jak rozumieć\nApokalipsę?","text":"Księga Objawienia to księga nadziei, nie strachu. Uczymy się czytać Pismo w kontekście historycznym i w świetle całego przesłania Biblii."},"body":"Kurs Codzienny i Akademia Biblijna: krótkie lekcje, które prowadzą krok po kroku przez Słowo — dla początkujących i dla tych, którzy chcą głębiej.","tags":["#AkademiaBiblijna"],"cta":{"label":"Rozpocznij lekcję","href":"https://polskieradio.cc/akademia"}},{"id":"post-swiadectwo","cat":"swiadectwa","sourceCategory":"swiadectwa","badge":"ŚWIADECTWA","badgeVariant":"orange","pinned":false,"preserved":true,"meta":"Świadectwa wiary · Twoja historia","author":"Christian Culture","authorSlug":"radiocc","share":"https://polskieradio.cc/swiadectwa","sourceUrl":"https://polskieradio.cc/swiadectwa","publishedAt":"2026-12-19T11:50:00.000Z","graphic":{"cls":"g-swiadectwo","kicker":"Jedna historia. Jedna nadzieja.","title":"Twoja historia może\ndać komuś nadzieję","text":"Bóg działa w zwyczajnych życiach. Opowiedz, co zrobił w Twoim — krótkie świadectwo potrafi dotrzeć tam, gdzie nie dociera żadne kazanie."},"body":"Zbieramy świadectwa ludzi, których życie zmienił Jezus. Napisz do nas: kontakt@polskieradio.cc","tags":["#Świadectwo"],"cta":{"label":"Napisz świadectwo","href":"mailto:kontakt@polskieradio.cc"}}];
 
 function escapeHtml(value){
   return String(value == null ? '' : value)
@@ -961,21 +1013,32 @@ function postHTML(p, idx){
     Array.isArray(p.tags) ? p.tags.join(' ') : ''
   ].join(' ').replace(/\s+/g, ' ').toLowerCase();
 
-  return '<article class="post" id="'+escapeHtml(id)+'" data-cat="'+escapeHtml(cat)+'" data-search="'+escapeHtml(searchText)+'">'
+  var isSaved = Boolean(window.__ccTablicaBookmarks && window.__ccTablicaBookmarks.has(id));
+  var curUid = window.__ccTablicaCurrentUid || '';
+  var isOwner = Boolean(p.isCloud && curUid && p.authorUid && p.authorUid === curUid);
+  var menuItems = '<button type="button" data-pm="bookmark">'+(isSaved ? 'Usuń z ulubionych' : 'Zapisz w ulubionych')+'</button>'
+    + '<button type="button" data-pm="copy">Kopiuj link</button>'
+    + '<button type="button" data-pm="hide">Ukryj wpis</button>'
+    + (p.isCloud ? '<a href="/lumina-tablica?postId='+encodeURIComponent(p.cloudId||'')+'">Otwórz w Luminie</a>' : '')
+    + (isOwner ? '<button type="button" class="danger" data-pm="delete">Usuń mój wpis</button>' : '')
+    + (p.isCloud && !isOwner ? '<button type="button" data-pm="report">Zgłoś treść</button><button type="button" class="danger" data-pm="block">Zablokuj autora</button>' : '');
+  var cachedCount = (window.__ccTablicaCommentCounts && typeof window.__ccTablicaCommentCounts[id] === 'number') ? window.__ccTablicaCommentCounts[id] : 0;
+
+  return '<article class="post" id="'+escapeHtml(id)+'" data-cat="'+escapeHtml(cat)+'" data-saved="'+(isSaved?'1':'0')+'" data-author-slug="'+escapeHtml(p.authorSlug||'')+'" data-author-uid="'+escapeHtml(p.authorUid||'')+'" data-author-name="'+escapeHtml(author)+'" data-cloud-id="'+escapeHtml(p.cloudId||'')+'" data-search="'+escapeHtml(searchText)+'">'
     + '<div class="post-head"><span class="avatar"><img src="'+escapeHtml(safeUrl(p.authorAvatar || '/images/cc-globe-flame-logo.png', false) || '/images/cc-globe-flame-logo.png')+'" alt="'+escapeHtml(author)+'" width="44" height="44" loading="lazy"></span>'
     + '<div><div class="who">'+escapeHtml(author)+' '+ICONS.check+(p.isCloud ? '<span class="lumina-badge-tag">LUMINA</span>' : '')+'</div><div class="meta">'+escapeHtml(meta)+(relTime ? '<span class="meta-sep">·</span><span class="post-time">'+escapeHtml(relTime)+'</span>' : '')+'</div></div>'
-    + '<div class="post-head-right">'+badgeHTML(p)+'<div class="post-menu"><button type="button" class="post-more-btn" aria-label="Więcej opcji">⋯</button><div class="post-menu-pop"><button type="button" data-pm="copy">Kopiuj link</button><button type="button" data-pm="hide">Ukryj wpis</button>'+(p.isCloud ? '<a href="/lumina-tablica?postId='+encodeURIComponent(p.cloudId||'')+'">Otwórz w Luminie</a><button type="button" data-pm="report">Zgłoś treść</button>' : '')+'</div></div></div></div>'
+    + '<div class="post-head-right">'+badgeHTML(p)+'<div class="post-menu"><button type="button" class="post-more-btn" aria-label="Więcej opcji">⋯</button><div class="post-menu-pop">'+menuItems+'</div></div></div></div>'
     + media + audio
     + '<div class="post-body"><p class="post-text'+(isLongBody?' clamped':'')+'">'+bodyHTML(p)+'</p>'+(isLongBody?'<button type="button" class="read-more-btn">Czytaj więcej</button>':'')+cta+'</div>'
     + '<div class="actions">'
     +   '<button class="act like-btn" aria-pressed="false">'+ICONS.like+'<span>Lubię</span>'+(typeof p.likesCount==='number'&&p.likesCount>0?'<span class="act-cnt">'+p.likesCount+'</span>':'<span class="act-cnt"></span>')+'</button>'
     +   '<button class="act amen" aria-pressed="false">'+ICONS.amen+'<span>Amen</span>'+(typeof p.amenCount==='number'&&p.amenCount>0?'<span class="act-cnt">'+p.amenCount+'</span>':'<span class="act-cnt"></span>')+'</button>'
-    +   '<button class="act comment-btn" aria-expanded="false">'+ICONS.comment+'<span>Komentarz</span></button>'
+    +   '<button class="act comment-btn" aria-expanded="false">'+ICONS.comment+'<span>Komentarz</span><span class="act-cnt comment-cnt">'+(cachedCount>0?cachedCount:'')+'</span></button>'
     +   '<button class="act share" data-share="'+escapeHtml(shareHref)+'">'+ICONS.share+'<span>udostępniamTO</span></button>'
     + '</div>'
-    + '<div class="comments"><div class="comment-list"></div>'
-    +   '<form class="comment-form"><input type="text" placeholder="Napisz komentarz…" aria-label="Twój komentarz" maxlength="280"><button type="submit">Dodaj</button></form>'
-    +   '<small>'+(p.isCloud ? 'Odpowiedz na żywo w <a href="/lumina-tablica?postId='+encodeURIComponent(p.cloudId||'')+'" style="color:var(--or2);font-weight:700">Luminie</a> lub w czacie <b>LUMI Mess</b>.' : 'Napisz swoją myśl przez przycisk <b>O czym myślisz?</b> u góry lub w czacie <b>LUMI Mess</b>.')+'</small></div>'
+    + '<div class="comments" data-post-id="'+escapeHtml(id)+'"><div class="comment-list"></div>'
+    +   '<form class="comment-form"><input type="text" placeholder="Napisz komentarz…" aria-label="Twój komentarz" maxlength="1000"><button type="submit">Dodaj</button></form>'
+    +   '<small>Komentarze zapisują się w chmurze Christian Culture · wymagane logowanie Google / Lumina.</small></div>'
     + '</article>';
 }
 
@@ -1018,7 +1081,9 @@ var loadMoreWrap = document.getElementById('loadMoreWrap'), loadMoreBtn = docume
 function applyFilter(){
   var matched = 0, shown = 0;
   document.querySelectorAll('.post').forEach(function(post){
-    var okCat = activeFilter === 'wszystko' || post.dataset.cat === activeFilter;
+    var okCat = activeFilter === 'wszystko'
+      ? true
+      : (activeFilter === 'zapisane' ? post.dataset.saved === '1' : post.dataset.cat === activeFilter);
     var okQ = !query || post.dataset.search.indexOf(query) !== -1;
     var isMatch = okCat && okQ;
     if(isMatch){
@@ -1037,7 +1102,12 @@ function applyFilter(){
   }
   countEl.textContent = query
     ? 'Wyniki dla „' + query + '”: ' + matched
-    : (activeFilter === 'wszystko' ? 'Cały ekosystem w jednym miejscu · ' + matched + ' wpisów' : 'Widoczne wpisy: ' + matched);
+    : (activeFilter === 'zapisane'
+      ? 'Zapisane w ulubionych: ' + matched
+      : (activeFilter === 'wszystko' ? 'Cały ekosystem w jednym miejscu · ' + matched + ' wpisów' : 'Widoczne wpisy: ' + matched));
+  emptyEl.textContent = activeFilter === 'zapisane'
+    ? 'Nie masz jeszcze zapisanych wpisów. Kliknij ⋯ przy dowolnym wpisie i wybierz „Zapisz w ulubionych”.'
+    : 'Nic tu jeszcze nie ma dla tego filtra. Spróbuj „Wszystko”.';
   emptyEl.classList.toggle('show', matched === 0);
 }
 if(loadMoreBtn){
@@ -1045,6 +1115,17 @@ if(loadMoreBtn){
 }
 document.querySelectorAll('.chip').forEach(function(chip){
   chip.addEventListener('click', function(){
+    if(chip.dataset.filter === 'zapisane'){
+      var cu = null;
+      try{ cu = JSON.parse(localStorage.getItem('lumina_current_user') || 'null'); }catch(e){}
+      if(!cu || !cu.uid || cu.isAnonymous){
+        var am = document.getElementById('ccAuthModal');
+        var at = document.getElementById('ccAuthTitle');
+        if(at) at.textContent = 'Zapisane wpisy';
+        if(am){ am.classList.add('open'); document.body.style.overflow = 'hidden'; }
+        return;
+      }
+    }
     document.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('on'); });
     chip.classList.add('on');
     activeFilter = chip.dataset.filter;
@@ -1098,10 +1179,15 @@ postsEl.addEventListener('click', function(e){
   }
   var cbtn = e.target.closest('.comment-btn');
   if(cbtn){
-    var panel = cbtn.closest('.post').querySelector('.comments');
+    var art = cbtn.closest('.post');
+    var panel = art.querySelector('.comments');
     var open = panel.classList.toggle('open');
     cbtn.setAttribute('aria-expanded', open);
-    if(open) panel.querySelector('input').focus();
+    if(open){
+      if(typeof window.__ccLoadPostComments === 'function') window.__ccLoadPostComments(art.id, panel);
+      var inp = panel.querySelector('input');
+      if(inp) inp.focus();
+    }
     return;
   }
   var share = e.target.closest('.share');
@@ -1122,27 +1208,6 @@ postsEl.addEventListener('click', function(e){
     nioseto.textContent = 'NiosęTO ✓ Zapraszam jedną osobę';
     toast('Brawo! Teraz zaproś jedną osobę i udostępnijTO dalej.');
   }
-});
-postsEl.addEventListener('submit', function(e){
-  e.preventDefault();
-  var input = e.target.querySelector('input');
-  var text = input.value.trim();
-  if(!text) return;
-  var list = e.target.closest('.comments').querySelector('.comment-list');
-  var div = document.createElement('div');
-  div.className = 'comment';
-  var av = document.createElement('span'); av.className = 'avatar'; av.textContent = 'TY';
-  var box = document.createElement('div');
-  var b = document.createElement('b'); b.textContent = 'Gość';
-  box.appendChild(b); box.appendChild(document.createTextNode(text));
-  div.appendChild(av); div.appendChild(box);
-  list.appendChild(div);
-  input.value = '';
-  toast('Dziękujemy! Komentarze otworzymy w kolejnym etapie.');
-});
-
-document.getElementById('bellBtn').addEventListener('click', function(){
-  toast('Powiadomienia włączymy w etapie wspólnoty — po zalogowaniu.');
 });
 document.getElementById('mpClose').addEventListener('click', function(){
   document.getElementById('miniplayer').style.display = 'none'; document.body.classList.add('mp-closed');
@@ -1309,7 +1374,9 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
   window.renderStories = function(items){
     if(!trackEl) return;
     STORIES = (Array.isArray(items) ? items : []).filter(function(p){
-      return p && p.media && p.media.img && p.id !== 'post-podziekowania';
+      if(!p || !p.media || !p.media.img || p.id === 'post-podziekowania') return false;
+      if(p.isStory && p.storyExpiresAt && isFinite(Date.parse(p.storyExpiresAt)) && Date.parse(p.storyExpiresAt) < Date.now()) return false;
+      return true;
     }).slice(0, 12);
     var createHtml = '<button type="button" class="story-card story-create" id="storyCreateBtn" aria-label="Utwórz relację 24 h">'
       + '<div class="story-create-top"><img src="/images/cc-globe-flame-logo.png" alt="Christian Culture"></div>'
@@ -1479,7 +1546,7 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
   var luminaModPromise = null;
   function loadLuminaDb(){
     if(!luminaModPromise){
-      luminaModPromise = import('/lumina-db.js?v=20261013_notifsafe1').catch(function(){ luminaModPromise = null; return null; });
+      luminaModPromise = import('/lumina-db.js?v=20261219_tablicafull').catch(function(){ luminaModPromise = null; return null; });
     }
     return luminaModPromise;
   }
@@ -1526,6 +1593,7 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
       if(res && res.isRedirecting) return;
       if(res && res.user){
         applyUserUi(res.user, res.profile);
+        window.dispatchEvent(new Event('lumina-auth-state'));
         if(typeof toast === 'function') toast('Zalogowano na Tablicy Christian Culture!');
       }
     }catch(err){
@@ -1540,8 +1608,8 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
     if(btn.id === 'composerLoginLink' && btn.dataset.loggedIn === '1'){
       loadLuminaDb().then(function(mod){
         var logoutFn = (mod && (mod.logoutUser || mod.signOutUser)) || (window.LuminaDB && window.LuminaDB.logoutUser);
-        if(typeof logoutFn === 'function') logoutFn().then(function(){ applyUserUi(null, null); if(typeof toast === 'function') toast('Wylogowano.'); });
-        else { try{ localStorage.removeItem('lumina_current_user'); localStorage.removeItem('lumina_current_user_profile'); }catch(_){} applyUserUi(null, null); }
+        if(typeof logoutFn === 'function') logoutFn().then(function(){ applyUserUi(null, null); window.dispatchEvent(new Event('lumina-auth-state')); if(typeof toast === 'function') toast('Wylogowano.'); });
+        else { try{ localStorage.removeItem('lumina_current_user'); localStorage.removeItem('lumina_current_user_profile'); }catch(_){} applyUserUi(null, null); window.dispatchEvent(new Event('lumina-auth-state')); }
       });
       return;
     }
@@ -1559,12 +1627,33 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
   var luminaModPromise = null;
   var activeComposeMode = 'post';
   var selectedImageDataUrl = null;
-  var myReactions = {};
+  var myReactions = new Set();
   var CLOUD_POSTS = [];
+
+  function getCachedMember(){
+    try{
+      var cu = JSON.parse(localStorage.getItem('lumina_current_user') || 'null');
+      return (cu && cu.uid && !cu.isAnonymous) ? cu : null;
+    }catch(e){ return null; }
+  }
+  function getActiveUid(){
+    var u = window.firebaseAuth && window.firebaseAuth.currentUser;
+    if(u && u.uid && !u.isAnonymous) return u.uid;
+    var cu = getCachedMember();
+    return cu ? cu.uid : '';
+  }
+  window.__ccTablicaCurrentUid = getActiveUid();
+
+  function isStoryExpired(p){
+    return typeof window.__ccTablicaIsStoryExpired === 'function' ? window.__ccTablicaIsStoryExpired(p) : Boolean(p && p.isStory && p.storyExpiresAt && isFinite(Date.parse(p.storyExpiresAt)) && Date.parse(p.storyExpiresAt) < Date.now());
+  }
+  function isAuthorBlocked(p){
+    return typeof window.__ccTablicaIsAuthorBlocked === 'function' ? window.__ccTablicaIsAuthorBlocked(p) : false;
+  }
 
   function loadLumina(){
     if(!luminaModPromise){
-      luminaModPromise = import('/lumina-db.js?v=20261013_notifsafe1').catch(function(){ luminaModPromise = null; return null; });
+      luminaModPromise = import('/lumina-db.js?v=20261219_tablicafull').catch(function(){ luminaModPromise = null; return null; });
     }
     return luminaModPromise;
   }
@@ -1605,6 +1694,8 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
       cloudId: lp.id,
       isCloud: true,
       isStory: Boolean(lp.isStory),
+      storyExpiresAt: lp.storyExpiresAt || null,
+      authorUid: lp.authorUid || '',
       cat: mapLuminaCat(lp.category),
       sourceCategory: lp.category || 'community',
       badge: badgeLabel,
@@ -1629,6 +1720,7 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
   }
 
   function mergeAndRender(){
+    window.__ccTablicaCurrentUid = getActiveUid();
     var curated = Array.isArray(window.__ccCuratedTablicaPosts) ? window.__ccCuratedTablicaPosts : POSTS.filter(function(x){ return !x.isCloud; });
     var seen = Object.create(null);
     curated.forEach(function(x){
@@ -1638,6 +1730,7 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
     });
     var fresh = CLOUD_POSTS.filter(function(cp){
       if(!cp || seen[cp.id]) return false;
+      if(isStoryExpired(cp) || isAuthorBlocked(cp)) return false;
       var n = normUrl(cp.sourceUrl);
       if(n && n !== 'https://polskieradio.cc/' && seen[n]) return false;
       seen[cp.id] = true;
@@ -1649,23 +1742,27 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
     POSTS = pinned.concat(fresh, restCurated);
     postsEl.innerHTML = POSTS.map(postHTML).join('');
     applyReactionHighlights();
+    if(typeof window.__ccApplyBookmarkHighlights === 'function') window.__ccApplyBookmarkHighlights();
     if(typeof renderStories === 'function') renderStories(POSTS);
+    if(typeof window.__ccRenderNotifications === 'function') window.__ccRenderNotifications(POSTS);
     if(typeof applyFilter === 'function') applyFilter();
   }
+  window.__ccMergeTablicaFeed = mergeAndRender;
+  window.__ccRemoveCloudPost = function(cid){
+    CLOUD_POSTS = CLOUD_POSTS.filter(function(x){ return x.cloudId !== cid; });
+    mergeAndRender();
+  };
 
   function applyReactionHighlights(){
-    Object.keys(myReactions || {}).forEach(function(postId){
-      var art = document.getElementById('lumina-' + postId);
-      if(!art) return;
-      var r = myReactions[postId] || {};
-      if(r.likes){
-        var lb = art.querySelector('.like-btn');
-        if(lb){ lb.classList.add('like-on'); lb.setAttribute('aria-pressed', 'true'); }
-      }
-      if(r.amen){
-        var ab = art.querySelector('.amen');
-        if(ab){ ab.classList.add('amen-on'); ab.setAttribute('aria-pressed', 'true'); }
-      }
+    if(!myReactions || typeof myReactions.forEach !== 'function') return;
+    document.querySelectorAll('.post[id^="lumina-"]').forEach(function(art){
+      var postId = art.id.slice('lumina-'.length);
+      var lb = art.querySelector('.like-btn');
+      var ab = art.querySelector('.amen');
+      var hasLike = myReactions.has(postId + '|likes');
+      var hasAmen = myReactions.has(postId + '|amen');
+      if(lb){ lb.classList.toggle('like-on', hasLike); lb.setAttribute('aria-pressed', hasLike ? 'true' : 'false'); }
+      if(ab){ ab.classList.toggle('amen-on', hasAmen); ab.setAttribute('aria-pressed', hasAmen ? 'true' : 'false'); }
     });
   }
 
@@ -1683,29 +1780,21 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
       .catch(function(){});
   }
 
-  // Load user's reactions if already logged in
-  function syncMyReactions(){
+  // Load user's reactions if already logged in (bookmarks handled by tablica-full-features.js)
+  function syncMyUserState(){
+    window.__ccTablicaCurrentUid = getActiveUid();
     loadLumina().then(function(mod){
-      if(!mod || typeof mod.getMyLuminaPostReactions !== 'function') return;
-      mod.getMyLuminaPostReactions().then(function(map){
-        if(map && typeof map === 'object'){
-          myReactions = map;
-          applyReactionHighlights();
-        }
-      }).catch(function(){});
+      if(mod && typeof mod.getMyLuminaPostReactions === 'function'){
+        mod.getMyLuminaPostReactions().then(function(set){
+          if(set && typeof set.has === 'function'){
+            myReactions = set;
+            applyReactionHighlights();
+          }
+        }).catch(function(){});
+      }
     });
   }
-  try{
-    var cu = JSON.parse(localStorage.getItem('lumina_current_user') || 'null');
-    if(cu && cu.uid && !cu.isAnonymous) syncMyReactions();
-  }catch(e){}
-
-  function getCachedMember(){
-    try{
-      var cu = JSON.parse(localStorage.getItem('lumina_current_user') || 'null');
-      return (cu && cu.uid && !cu.isAnonymous) ? cu : null;
-    }catch(e){ return null; }
-  }
+  if(getCachedMember()) syncMyUserState();
 
   function openComposerModal(mode){
     activeComposeMode = mode === 'story' ? 'story' : 'post';
@@ -1873,7 +1962,11 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
         var url = (sh && sh.dataset.share) || 'https://polskieradio.cc/Tablica';
         if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(function(){ if(typeof toast === 'function') toast('Skopiowano link!'); });
       } else if(action === 'report' && art){
-        if(!getCachedMember()){ document.getElementById('ccAuthModal').classList.add('open'); return; }
+        if(!getCachedMember()){
+          var amRp = document.getElementById('ccAuthModal');
+          if(amRp){ amRp.classList.add('open'); document.body.style.overflow = 'hidden'; }
+          return;
+        }
         var cid = art.id.replace(/^lumina-/, '');
         var mod = await loadLumina();
         if(mod && typeof mod.reportContent === 'function'){
@@ -1910,18 +2003,31 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
       var res = await mod.toggleLuminaPostReaction(cloudId, rType);
       if(res && typeof res.active === 'boolean'){
         reactBtn.classList.toggle(likeBtn ? 'like-on' : 'amen-on', res.active);
-        reactBtn.setAttribute('aria-pressed', res.active);
+        reactBtn.setAttribute('aria-pressed', res.active ? 'true' : 'false');
+        var key = cloudId + '|' + rType;
+        if(res.active) myReactions.add(key); else myReactions.delete(key);
         var cntEl = reactBtn.querySelector('.act-cnt');
-        if(cntEl && typeof res.count === 'number') cntEl.textContent = res.count > 0 ? String(res.count) : '';
+        if(cntEl){
+          var prevVal = parseInt(cntEl.textContent || '0', 10) || 0;
+          var nextVal = Math.max(0, prevVal + (typeof res.delta === 'number' ? res.delta : 0));
+          cntEl.textContent = nextVal > 0 ? String(nextVal) : '';
+          CLOUD_POSTS.forEach(function(cp){
+            if(cp.cloudId === cloudId){
+              if(rType === 'likes') cp.likesCount = nextVal;
+              else cp.amenCount = nextVal;
+            }
+          });
+        }
       }
     }catch(err){
       if(typeof toast === 'function') toast('Nie udało się zapisać reakcji.');
     }
   }, true);
 
-  window.addEventListener('lumina-auth-state', function(){ syncMyReactions(); });
+  window.addEventListener('lumina-auth-state', function(){ syncMyUserState(); });
 })();
 </script>
+<script src="/js/tablica-full-features.js?v=20261219_tablicafull" defer></script>
 <script src="/components/cc-global-chat-button.js?v=20261218_perf3" defer></script>
 <script>
 (function(){

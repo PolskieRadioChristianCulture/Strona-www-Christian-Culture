@@ -305,6 +305,20 @@
       ]
     },
     {
+      "collectionGroup": "lumina_post_comments",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "postId",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "createdAtMs",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
       "collectionGroup": "lumina_profiles",
       "queryScope": "COLLECTION",
       "fields": [

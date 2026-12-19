@@ -853,6 +853,32 @@ service cloud.firestore {
         pairedReactionCounter(resource.data, -1));
     }
 
+    match /lumina_post_comments/{commentId} {
+      function isValidLuminaPostComment(d) {
+        return d.keys().hasAll(['postId', 'authorUid', 'authorName', 'text', 'createdAtMs']) &&
+          d.keys().hasOnly(['postId', 'authorUid', 'authorName', 'authorAvatar', 'text', 'createdAt', 'createdAtMs']) &&
+          d.authorUid == request.auth.uid &&
+          d.postId is string && d.postId.size() >= 1 && d.postId.size() <= 160 &&
+          d.authorName is string && d.authorName.size() >= 1 && d.authorName.size() <= 80 &&
+          !(d.authorName in ['Cezary Rogowski', 'Jezus Chrystus', 'Jezus Chrystus — Wiadomości z nieba']) &&
+          (!('authorAvatar' in d) || (d.authorAvatar is string && d.authorAvatar.size() <= 500)) &&
+          d.text is string && d.text.size() >= 1 && d.text.size() <= 1000 &&
+          d.text.matches('(?s).*\\S.*') &&
+          d.createdAtMs is int && d.createdAtMs > 0 &&
+          (!('createdAt' in d) || d.createdAt is timestamp);
+      }
+
+      allow read: if true;
+      allow create: if isMasterAdmin() || (
+        isMember() && notKidsChild() &&
+        isValidLuminaPostComment(request.resource.data)
+      );
+      allow update: if false;
+      allow delete: if isMasterAdmin() || (
+        isMember() && resource.data.authorUid == request.auth.uid
+      );
+    }
+
     match /lumina_campaigns/{campaignId} {
       allow read: if true;
       allow write: if isMasterAdmin();

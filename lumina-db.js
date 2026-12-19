@@ -7856,11 +7856,12 @@ window.LuminaGuard = Object.freeze({
 // ═══════════════════════════════════════════════════════════════════════════
 const LUMINA_REACTION_TYPES = ['likes', 'amen'];
 let _myReactionsCache = null;
+let _myReactionsCacheUid = null;
 
 export async function getMyLuminaPostReactions() {
     const user = currentUserState;
     if (!user || user.isAnonymous) return new Set();
-    if (_myReactionsCache) return _myReactionsCache;
+    if (_myReactionsCache && _myReactionsCacheUid === user.uid) return _myReactionsCache;
     if (!db) { try { await ensureDbReady(); } catch(e) {} }
     const set = new Set();
     try {
@@ -7870,6 +7871,7 @@ export async function getMyLuminaPostReactions() {
         console.warn('[LUMINA] Odczyt reakcji nieudany:', e && e.code);
     }
     _myReactionsCache = set;
+    _myReactionsCacheUid = user.uid;
     return set;
 }
 
@@ -7898,7 +7900,183 @@ export async function toggleLuminaPostReaction(postId, type) {
     return { active: !active, delta: active ? -1 : 1 };
 }
 
-window.LuminaDB = Object.assign(window.LuminaDB || {}, { getMyLuminaPostReactions, toggleLuminaPostReaction });
+// ═══════════════════════════════════════════════════════════════════════════
+// 💬🔖 PRAWDZIWE KOMENTARZE, ZAPISANE (ULUBIONE) I USUWANIE WŁASNYCH WPISÓW
+// ═══════════════════════════════════════════════════════════════════════════
+const TABLICA_RESERVED_COMMENT_NAMES = [
+    'Cezary Rogowski',
+    'Jezus Chrystus',
+    'Jezus Chrystus — Wiadomości z nieba'
+];
+let _myBookmarksCache = null;
+let _myBookmarksCacheUid = null;
+
+function sanitizeTablicaFavId(postId) {
+    const clean = String(postId || '').replace(/[^a-zA-Z0-9_-]/g, '_').slice(0, 120);
+    return 'tablica_' + clean;
+}
+
+export async function getPostComments(postId, limitCount = 100) {
+    const pid = String(postId || '').trim().slice(0, 160);
+    if (!pid) return [];
+    if (!db) { try { await ensureDbReady(); } catch(e) {} }
+    if (!db) return [];
+    try {
+        const cap = Math.max(1, Math.min(200, Number(limitCount) || 100));
+        // Query on postId only + client-side sort by createdAtMs asc (no composite index delay).
+        const snap = await getDocs(query(collection(db, 'lumina_post_comments'), where('postId', '==', pid), limit(cap)));
+        const rows = [];
+        snap.forEach(d => {
+            const data = d.data() || {};
+            rows.push({
+                id: d.id,
+                postId: data.postId || pid,
+                authorUid: data.authorUid || '',
+                authorName: data.authorName || 'Członek Społeczności',
+                authorAvatar: data.authorAvatar || '',
+                text: data.text || '',
+                createdAtMs: Number(data.createdAtMs || 0)
+            });
+        });
+        rows.sort((a, b) => a.createdAtMs - b.createdAtMs);
+        return rows;
+    } catch(e) {
+        console.warn('[LUMINA] Odczyt komentarzy nieudany:', e && e.code);
+        return [];
+    }
+}
+
+export async function addPostComment(postId, text) {
+    const user = currentUserState;
+    if (!user || user.isAnonymous || !user.uid) {
+        const e = new Error('Zaloguj się, aby dodać komentarz.');
+        e.code = 'auth';
+        throw e;
+    }
+    const pid = String(postId || '').trim().slice(0, 160);
+    const body = String(text || '').trim().slice(0, 1000);
+    if (!pid || !body) {
+        throw new Error('Wpisz treść komentarza.');
+    }
+    if (!db) await ensureDbReady();
+    let authorName = String(currentProfileState?.name || user.displayName || 'Członek Społeczności').trim().slice(0, 80) || 'Członek Społeczności';
+    if (TABLICA_RESERVED_COMMENT_NAMES.includes(authorName) && !isLuminaMasterAdmin(user)) {
+        authorName = 'Członek Społeczności';
+    }
+    const rawAvatar = String(currentProfileState?.avatar || user.photoURL || '').trim();
+    const nowMs = Date.now();
+    const payload = {
+        postId: pid,
+        authorUid: user.uid,
+        authorName,
+        text: body,
+        createdAt: serverTimestamp(),
+        createdAtMs: nowMs
+    };
+    if (rawAvatar && rawAvatar.length <= 500) {
+        payload.authorAvatar = rawAvatar;
+    }
+    const ref = await addDoc(collection(db, 'lumina_post_comments'), payload);
+    return {
+        id: ref.id,
+        postId: pid,
+        authorUid: user.uid,
+        authorName,
+        authorAvatar: payload.authorAvatar || '',
+        text: body,
+        createdAtMs: nowMs
+    };
+}
+
+export async function deletePostComment(commentId) {
+    const user = currentUserState;
+    if (!user || user.isAnonymous || !user.uid) {
+        const e = new Error('Zaloguj się, aby usunąć komentarz.');
+        e.code = 'auth';
+        throw e;
+    }
+    const cid = String(commentId || '').trim();
+    if (!cid || /[\/]/.test(cid)) throw new Error('Nieprawidłowy identyfikator komentarza.');
+    if (!db) await ensureDbReady();
+    await deleteDoc(doc(db, 'lumina_post_comments', cid));
+    return true;
+}
+
+export async function deleteOwnLuminaPost(postId) {
+    const user = currentUserState;
+    if (!user || user.isAnonymous || !user.uid) {
+        const e = new Error('Zaloguj się, aby usunąć wpis.');
+        e.code = 'auth';
+        throw e;
+    }
+    const pid = String(postId || '').trim();
+    if (!pid || /[\/]/.test(pid)) throw new Error('Nieprawidłowy wpis.');
+    if (!db) await ensureDbReady();
+    await deleteDoc(doc(db, 'lumina_posts', pid));
+    return true;
+}
+
+export async function getMyPostBookmarks() {
+    const user = currentUserState;
+    if (!user || user.isAnonymous || !user.uid) return new Set();
+    if (_myBookmarksCache && _myBookmarksCacheUid === user.uid) return _myBookmarksCache;
+    if (!db) { try { await ensureDbReady(); } catch(e) {} }
+    const set = new Set();
+    try {
+        const snap = await getDocs(collection(db, 'users', user.uid, 'favorites'));
+        snap.forEach(d => {
+            if (d.id && d.id.startsWith('tablica_')) {
+                const data = d.data() || {};
+                set.add(data.postId || d.id.slice('tablica_'.length));
+            }
+        });
+    } catch(e) {
+        console.warn('[LUMINA] Odczyt zapisanych wpisów nieudany:', e && e.code);
+    }
+    _myBookmarksCache = set;
+    _myBookmarksCacheUid = user.uid;
+    return set;
+}
+
+export async function togglePostBookmark(postId, meta = {}) {
+    const user = currentUserState;
+    if (!user || user.isAnonymous || !user.uid) {
+        const e = new Error('Zaloguj się, aby zapisać wpis w ulubionych.');
+        e.code = 'auth';
+        throw e;
+    }
+    const pid = String(postId || '').trim();
+    if (!pid) throw new Error('Nieprawidłowy wpis.');
+    if (!db) await ensureDbReady();
+    const mine = await getMyPostBookmarks();
+    const favRef = doc(db, 'users', user.uid, 'favorites', sanitizeTablicaFavId(pid));
+    if (mine.has(pid)) {
+        await deleteDoc(favRef);
+        mine.delete(pid);
+        return { saved: false };
+    }
+    await setDoc(favRef, {
+        type: 'tablica_post',
+        postId: pid,
+        title: String(meta.title || '').slice(0, 160),
+        url: String(meta.url || 'https://polskieradio.cc/Tablica').slice(0, 500),
+        savedAt: serverTimestamp(),
+        savedAtMs: Date.now()
+    });
+    mine.add(pid);
+    return { saved: true };
+}
+
+window.LuminaDB = Object.assign(window.LuminaDB || {}, {
+    getMyLuminaPostReactions,
+    toggleLuminaPostReaction,
+    getPostComments,
+    addPostComment,
+    deletePostComment,
+    deleteOwnLuminaPost,
+    getMyPostBookmarks,
+    togglePostBookmark
+});
 
 
 // Wire facade dependencies into extracted submodules
