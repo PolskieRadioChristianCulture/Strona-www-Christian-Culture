@@ -1,0 +1,388 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 32",
+  "chapter": 32,
+  "chapterTitle": "Psalm 32",
+  "expectedVerseCount": 11,
+  "edition": "bcc-pl",
+  "revision": "0.7.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-010"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.7.0 (Księga I Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-010, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dawida. Maskil.",
+    "hebrewFocus": "לְדָוִד מַשְׂכִּיל",
+    "transliteration": "lədāwid maśkîl",
+    "literalGloss": "do Dawid · maskil (pieśń pouczająca)",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Szczęście człowieka, któremu przebaczono grzech",
+      "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Boże schronienie, prowadzenie i radość prawych",
+      "startVerse": 6,
+      "endVerse": 11
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.32.1",
+      "number": 1,
+      "text": "Szczęśliwy ten, któremu darowano występek, któremu zakryto grzech!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.32.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa32.three_sins"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.32.1-11"
+      ],
+      "pericope": "Szczęście człowieka, któremu przebaczono grzech",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.32.2",
+      "number": 2,
+      "text": "Szczęśliwy człowiek, któremu PAN nie poczytuje winy i w którego duchu nie ma podstępu!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.32.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa32.three_sins"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.32.1-11"
+      ],
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.32.3",
+      "number": 3,
+      "text": "Gdy milczałem, niszczały moje kości wśród mojego jęku przez cały dzień.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.32.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.32.1-11"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.32.4",
+      "number": 4,
+      "text": "Bo dniem i nocą ciążyła nade mną Twoja ręka; moje siły żywotne uschły jak w letniej spiekocie. Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.32.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.32.1-11"
+      ]
+    },
+    {
+      "id": "PSA.32.5",
+      "number": 5,
+      "text": "Mój grzech dałem Ci poznać i mojej winy nie zakryłem; powiedziałem: „Wyznam PANU moje występki” — a Ty darowałeś winę mojego grzechu! Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.32.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa32.three_sins"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.32.1-11"
+      ]
+    },
+    {
+      "id": "PSA.32.6",
+      "number": 6,
+      "text": "Dlatego niech się modli do Ciebie każdy wierny w czasie, gdy można Cię znaleźć; wtedy nawet wezbrane wody wielkie do niego nie dosięgną.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.32.6"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.32.1-11"
+      ],
+      "pericope": "Boże schronienie, prowadzenie i radość prawych",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.32.7",
+      "number": 7,
+      "text": "Ty jesteś dla mnie ukryciem, przed uciskiem mnie strzeżesz; otaczasz mnie okrzykami ocalenia! Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.32.7"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.32.1-11"
+      ]
+    },
+    {
+      "id": "PSA.32.8",
+      "number": 8,
+      "text": "„Pouczę cię i wskażę ci drogę, którą masz iść; będę ci radził, mając oko moje na tobie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.32.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa32.maskil"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.32.1-11"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.32.9",
+      "number": 9,
+      "text": "Nie bądźcie jak koń albo muł, które nie mają rozumu — trzeba ich uzdą i wędzidłem kiełznać, bo inaczej nie podejdą do ciebie.”",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.32.9"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.32.1-11"
+      ]
+    },
+    {
+      "id": "PSA.32.10",
+      "number": 10,
+      "text": "Wiele boleści spotyka niegodziwego, lecz tego, kto ufa PANU, otacza wierna miłość.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.32.10"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.32.1-11"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.32.11",
+      "number": 11,
+      "text": "Radujcie się w PANU i weselcie, sprawiedliwi! Wykrzykujcie z radości, wszyscy prawego serca!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.32.11"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.32.1-11"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.32.0",
+      "verseId": "PSA.32.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לְדָוִד מַשְׂכִּיל",
+      "transliteration": "lədāwid maśkîl",
+      "literalGloss": "do Dawid · maskil (pieśń pouczająca)",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.32.1",
+      "verseId": "PSA.32.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַשְׁרֵי נְשׂוּי פֶּשַׁע כְּסוּי חֲטָאָה",
+      "transliteration": "’ašrê nəśûy peša‘ kəsûy ḥăṭā’â",
+      "literalGloss": "szczęśliwy/błogosławiony · nieść/podnosić · występek · okryć · grzech",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.32.2",
+      "verseId": "PSA.32.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַשְׁרֵי אָדָם לֹא יַחְשֹׁב יְהוָה לוֹ עָוֺן וְאֵין בְּרוּחוֹ רְמִיָּה",
+      "transliteration": "’ašrê ’ādām lō yaḥšōv YHWH lô ‘āwōn wə’ên bərûḥô rəmiyâ",
+      "literalGloss": "szczęśliwy/błogosławiony · człowiek (Adam) · nie · myśleć/zaliczyć · JHWH (PAN) · do · nieprawość/wina · i nie ma · w duch/wiatr · podstęp/fałsz",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.32.3",
+      "verseId": "PSA.32.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי הֶחֱרַשְׁתִּי בָּלוּ עֲצָמָי בְּשַׁאֲגָתִי כָּל הַיּוֹם",
+      "transliteration": "kî heḥĕraštî bālû ‘ăṣāmāy bəša’ăgātî kāl hayôm",
+      "literalGloss": "bo/że/gdy · milczeć/być głuchym · zniszczyć się/zestarzeć · kość · w jęk/ryk · wszystko/każdy · dzień",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.32.4",
+      "verseId": "PSA.32.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי יוֹמָם וָלַיְלָה תִּכְבַּד עָלַי יָדֶךָ נֶהְפַּךְ לְשַׁדִּי בְּחַרְבֹנֵי קַיִץ סֶלָה",
+      "transliteration": "kî yômām wālaylâ tiḵbad ‘ālay yādeḵā nehpaḵ ləšadî bəḥarvōnê qayiṣ selâ",
+      "literalGloss": "bo/że/gdy · za dnia/dniem · i noc · szanować/czcić/być ciężkim · na/nad · ręka · obrócić · wilgoć/siły żywotne · w posucha/spiekota · lato · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.32.5",
+      "verseId": "PSA.32.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "חַטָּאתִי אוֹדִיעֲךָ וַעֲוֺנִי לֹא כִסִּיתִי אָמַרְתִּי אוֹדֶה עֲלֵי פְשָׁעַי לַיהוָה וְאַתָּה נָשָׂאתָ עֲוֺן חַטָּאתִי סֶלָה",
+      "transliteration": "ḥaṭātî ’ôdî‘ăḵā wa‘ăwōnî lō ḵisîtî ’āmartî ’ôdeh ‘ălê fəšā‘ay la-YHWH wə’atâ nāśātā ‘ăwōn ḥaṭātî selâ",
+      "literalGloss": "grzech · wiedzieć/poznać · i nieprawość/wina · nie · okryć · mówić/rzec · dziękować/wysławiać · na/nad · występek · do JHWH (PAN) · i ty · nieść/podnosić · nieprawość/wina · grzech · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.32.6",
+      "verseId": "PSA.32.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עַל זֹאת יִתְפַּלֵּל כָּל חָסִיד אֵלֶיךָ לְעֵת מְצֹא רַק לְשֵׁטֶף מַיִם רַבִּים אֵלָיו לֹא יַגִּיעוּ",
+      "transliteration": "‘al zōt yitpalēl kāl ḥāsîd ’ēlêḵā lə‘ēt məṣō raq ləšēṭef mayim rabîm ’ēlāyw lō yagî‘û",
+      "literalGloss": "na/nad · ta/to · modlić się · wszystko/każdy · wierny/pobożny · do/ku · do czas · znaleźć · tylko · do powódź/wezbranie · woda · wielu/wielki · do/ku · nie · dotknąć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.32.7",
+      "verseId": "PSA.32.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַתָּה סֵתֶר לִי מִצַּר תִּצְּרֵנִי רָנֵּי פַלֵּט תְּסוֹבְבֵנִי סֶלָה",
+      "transliteration": "’atâ sēter lî miṣar tiṣərēnî rānê falēṭ təsôvəvēnî selâ",
+      "literalGloss": "ty · ukrycie/zasłona · do · z ucisk/przeciwnik · strzec/zachować · okrzyk radości · ocalenie/wybawienie · obrócić się · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.32.8",
+      "verseId": "PSA.32.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַשְׂכִּילְךָ וְאוֹרְךָ בְּדֶרֶךְ זוּ תֵלֵךְ אִיעֲצָה עָלֶיךָ עֵינִי",
+      "transliteration": "’aśkîləḵā wəôrəḵā bədereḵ zû tēlēḵ ’î‘ăṣâ ‘ālêḵā ‘ênî",
+      "literalGloss": "być rozumnym/zważać · i strzelać/pouczać · w droga · który/ten · iść/chodzić · radzić/doradzać · na/nad · oko",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.32.9",
+      "verseId": "PSA.32.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַל תִּהְיוּ כְּסוּס כְּפֶרֶד אֵין הָבִין בְּמֶתֶג וָרֶסֶן עֶדְיוֹ לִבְלוֹם בַּל קְרֹב אֵלֶיךָ",
+      "transliteration": "’al tihyû kəsûs kəfered ’ên hāvîn bəmeteg wāresen ‘edyô livlôm bal qərōv ’ēlêḵā",
+      "literalGloss": "nie (zakaz) · być/stać się · jak koń · jak muł · nie ma · rozumieć · w wędzidło · i uzda · uprząż/ozdoba · do okiełznać/powściągnąć · nie/oby nie · zbliżyć/przynieść · do/ku",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.32.10",
+      "verseId": "PSA.32.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "רַבִּים מַכְאוֹבִים לָרָשָׁע וְהַבּוֹטֵחַ בַּיהוָה חֶסֶד יְסוֹבְבֶנּוּ",
+      "transliteration": "rabîm maḵôvîm lārāšā‘ wəhabôṭēaḥ ba-YHWH ḥesed yəsôvəvenû",
+      "literalGloss": "wielu/wielki · ból/cierpienie · do bezbożny · i ufać · w JHWH (PAN) · łaska/miłosierdzie · obrócić się",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.32.11",
+      "verseId": "PSA.32.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שִׂמְחוּ בַיהוָה וְגִילוּ צַדִּיקִים וְהַרְנִינוּ כָּל יִשְׁרֵי לֵב",
+      "transliteration": "śimḥû ba-YHWH wəgîlû ṣadîqîm wəharnînû kāl yišrê lēv",
+      "literalGloss": "radować się/cieszyć · w JHWH (PAN) · i weselić się/radować · sprawiedliwy · i śpiewać radośnie · wszystko/każdy · prawy · serce",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa32.three_sins",
+      "term": "פֶּשַׁע · חֲטָאָה · עָוֺן (peša‘ · ḥăṭā’â · ‘āwōn)",
+      "verseRefs": [
+        "PSA.32.1",
+        "PSA.32.2",
+        "PSA.32.5"
+      ],
+      "summary": "Psalm 32 zestawia trzy główne biblijne określenia grzechu: bunt/występek (peša‘), chybienie celu (ḥăṭā’â) oraz skrzywienie/winę (’āwōn) — i odpowiada na nie trzema aktami łaski: podniesieniem/zdjęciem ciężaru (nāśā’), zakryciem (kāsâ) i niepoczytaniem (lō’ yaḥšōv).",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "study.psa32.maskil",
+      "term": "מַשְׂכִּיל (maśkîl)",
+      "verseRefs": [
+        "PSA.32.8"
+      ],
+      "summary": "Tytułowy rdzeń śkl powraca w Bożej obietnicy z w. 8: אַשְׂכִּילְךָ („pouczę cię / dam ci zrozumienie”). Prawdziwa mądrość płynie z pojednania i wrażliwości na spojrzenie Boga.",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "variants": [],
+  "reflections": [
+    {
+      "id": "refl.PSA.32.1-11",
+      "verseRange": "1–11",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy nie nosisz w ciszy jakiegoś ciężaru winy, który wysusza serce, zamiast wyznać go w prawdzie PANU i przyjąć wolność przebaczenia?",
+      "guidance": "Psalm 32 pokazuje uzdrawiającą szczerość przed Bogiem: milczenie spala siły, a jedno uczciwe wyznanie otwiera drogę do pokoju, schronienia i prowadzenia pełnego łaski.",
+      "prayerFocus": "PANIE, nie chcę niczego ukrywać przed Tobą. Oczyść moje serce z podstępu, przebacz moje winy i prowadź mnie pod Twoim spojrzeniem."
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.32.1",
+      "text": "Nagłówek masorecki: „Dawida. Maskil” (hebr. מַשְׂכִּיל — pieśń pouczająca lub kunsztowna). Pierwszy z wielkich psalmów pokutnych."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "verseId": "PSA.32.2",
+      "text": "Wersety 1–2 przytacza apostoł Paweł w Rz 4,7–8 jako kluczowe świadectwo usprawiedliwienia przez łaskę. Sela (w. 4, 5, 7) to wskazówka muzyczna lub pauza do namysłu."
+    }
+  ]
+}

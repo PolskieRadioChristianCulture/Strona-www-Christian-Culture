@@ -169,6 +169,10 @@ function resolveExportStatusLabel(chapters) {
   return 'Wersja robocza, bez niezależnej recenzji';
 }
 
+function getChapterUnitLabel(book, chNum) {
+  return book && book.bookId === 'PSA' ? `Psalm ${chNum}` : `Rozdział ${chNum}`;
+}
+
 export function buildTxtContent({ book, chapters, profile, scopeLabel, canonicalUrl }) {
   const lines = [
     'BIBLIA CHRISTIAN CULTURE (BCC)',
@@ -183,7 +187,10 @@ export function buildTxtContent({ book, chapters, profile, scopeLabel, canonical
   ];
 
   for (const ch of chapters) {
-    lines.push(`${book.name}, Rozdział ${ch.chapter} (wersety ${ch.verses[0].number}–${ch.verses[ch.verses.length - 1].number} z ${ch.expectedVerseCount})`);
+    lines.push(`${book.name}, ${getChapterUnitLabel(book, ch.chapter)} (wersety ${ch.verses[0].number}–${ch.verses[ch.verses.length - 1].number} z ${ch.expectedVerseCount})`);
+    if (ch.superscription && ch.superscription.text) {
+      lines.push(`Nagłówek: ${ch.superscription.text}`);
+    }
     lines.push('');
     for (const v of ch.verses) {
       if (v.pericope) {
@@ -275,31 +282,49 @@ function renderChapterBodyHtml(book, ch, profile) {
       ? `<p class="muted-note">Wersety ${ch.verses.length + 1}–${ch.expectedVerseCount} są w przygotowaniu redakcyjnym.</p>`
       : '';
 
+  const supHtml = ch.superscription && ch.superscription.text
+    ? `<p class="muted-note" style="font-style:italic;margin:4px 0 10px;">${esc(ch.superscription.text)}</p>`
+    : '';
+  const chHeading = `${esc(book.name)} — ${esc(getChapterUnitLabel(book, ch.chapter))}`;
+
   if (profile === 'czytelnicze') {
     return `<section class="chapter-block">
-      <h2>${esc(book.name)} — Rozdział ${ch.chapter}</h2>
+      <h2>${chHeading}</h2>
       <p class="meta-line">Zakres: wersety ${ch.verses[0].number}–${ch.verses[ch.verses.length - 1].number} z ${ch.expectedVerseCount}</p>
+      ${supHtml}
       ${versesHtml}
       ${footnotesHtml}
       ${partialNote}
     </section>`;
   }
 
-  const origHtml = (ch.verses || [])
-    .map((v) => {
-      const o = origById.get(v.sourceRefs?.[0]);
-      if (!o) return '';
+  const origEntries = [];
+  const supOrig = origById.get(`original.${ch.bookId}.${ch.chapter}.0`);
+  if (supOrig) {
+    origEntries.push({ ref: `${ch.bookId}.${ch.chapter}.0 (nagłówek)`, o: supOrig });
+  }
+  for (const v of ch.verses || []) {
+    const o = origById.get(v.sourceRefs?.[0]);
+    if (o) origEntries.push({ ref: v.id, o });
+  }
+
+  const origHtml = origEntries
+    .map(({ ref, o }) => {
       const origText = o.greekFocus || o.hebrewFocus || '';
       const dir = o.direction === 'rtl' ? 'rtl' : 'ltr';
       const cls = o.language === 'he' ? 'hebrew-text' : 'greek-text';
       return `<div class="study-card">
-        <p class="ref-tag">${esc(v.id)} · ${esc(o.verificationStatus || 'do weryfikacji')}</p>
+        <p class="ref-tag">${esc(ref)} · ${esc(o.verificationStatus || 'do weryfikacji')}</p>
         <p class="${cls}" dir="${dir}" lang="${esc(o.language || 'grc')}">${esc(origText)}</p>
         ${o.transliteration ? `<p class="translit"><em>${esc(o.transliteration)}</em></p>` : ''}
-        ${o.literalGloss ? `<p class="gloss"><strong>Glos dosłowny:</strong> ${esc(o.literalGloss)}</p>` : ''}
+        ${o.literalGloss ? `<p class="gloss"><strong>Glosa dosłowna:</strong> ${esc(o.literalGloss)}</p>` : ''}
       </div>`;
     })
     .join('\n');
+
+  const origHeading = ch.sourceEditionId === 'wlc-oshb'
+    ? 'Warstwa oryginału (WLC / OSHB)'
+    : 'Warstwa oryginału (SBLGNT / STEPBible)';
 
   const studyHtml = (ch.studyNotes || [])
     .map(
@@ -331,12 +356,13 @@ function renderChapterBodyHtml(book, ch, profile) {
     .join('\n');
 
   return `<section class="chapter-block">
-    <h2>${esc(book.name)} — Rozdział ${ch.chapter}</h2>
+    <h2>${chHeading}</h2>
     <p class="meta-line">Zakres: wersety ${ch.verses[0].number}–${ch.verses[ch.verses.length - 1].number} z ${ch.expectedVerseCount}</p>
+    ${supHtml}
     ${versesHtml}
     ${footnotesHtml}
     ${partialNote}
-    ${origHtml ? `<h3>Warstwa oryginału (SBLGNT / STEPBible)</h3>${origHtml}` : ''}
+    ${origHtml ? `<h3>${origHeading}</h3>${origHtml}` : ''}
     ${studyHtml ? `<h3>Studium, etymologia i gramatyka</h3>${studyHtml}` : ''}
     ${variantHtml ? `<h3>Warianty i przypisy tekstualne</h3>${variantHtml}` : ''}
     ${reflHtml ? `<h3>Rozważanie osobiste (odrębne od przekładu)</h3>${reflHtml}` : ''}
@@ -798,7 +824,7 @@ h1,h2,h3{font-family:Georgia,serif;color:#111;}
 .v-num{font-family:sans-serif;font-size:0.72em;font-weight:bold;color:#7A5828;vertical-align:super;margin-right:0.25em;}
 .verse-line{margin:0 0 0.65em;text-align:left;}
 .study-card{border:1px solid #d5cebf;padding:0.65em 0.8em;margin:0 0 0.7em;border-radius:4px;}
-.hebrew-text{text-align:right;}
+.hebrew-text{text-align:right;font-size:1.15em;line-height:1.85;}
 .bcc-front-wrap{background-color:#0B0B0A;color:#EFE8D8;border:2px solid #C9A45C;padding:1.2em;text-align:center;}
 .bcc-front-inner{border:1px solid #8A6D3B;padding:1.2em 1em;}
 .bcc-front-kicker{font-family:sans-serif;font-size:0.78em;letter-spacing:0.2em;text-transform:uppercase;color:#D3B16B;margin:0 0 0.5em;}
@@ -856,7 +882,7 @@ h1,h2,h3{font-family:Georgia,serif;color:#111;}
     zipEntries.push({ name: `OEBPS/${fname}`, data: xhtml });
     manifestItems.push(`<item id="${id}" href="${fname}" media-type="application/xhtml+xml"/>`);
     spineItems.push(`<itemref idref="${id}"/>`);
-    navLinks.push(`<li><a href="${fname}">${esc(book.name)} — Rozdział ${ch.chapter}</a></li>`);
+    navLinks.push(`<li><a href="${fname}">${esc(book.name)} — ${esc(getChapterUnitLabel(book, ch.chapter))}</a></li>`);
   }
 
   const navXhtml = `<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" xml:lang="pl" lang="pl"><head><meta charset="utf-8"/><title>Spis treści</title><link rel="stylesheet" type="text/css" href="style.css"/></head><body><nav epub:type="toc" id="toc"><h1>Spis treści</h1><ol>${navLinks.join('\n')}</ol></nav></body></html>\n`;
@@ -1048,7 +1074,7 @@ export async function exportChaptersSet({
 export async function buildAllOfficialExports() {
   const val = runBccValidation();
   if (!val.ok) throw new Error('Validation failed: ' + val.errors.join('\n'));
-  const { booksCatalog, chapters } = loadBccData();
+  const { booksCatalog, chapters, changelog } = loadBccData();
   const jhnBook = booksCatalog.books.find((b) => b.bookId === 'JHN');
   const jhnChapters = chapters.filter((c) => c.bookId === 'JHN').sort((a, b) => a.chapter - b.chapter);
   const jhn1 = jhnChapters[0];
@@ -1072,13 +1098,15 @@ export async function buildAllOfficialExports() {
     const ch1 = bookChapters[0];
     const shortPrefix = (ch1.shortRef || `${book.bookId} 1`).replace(/\s+\d+$/, '');
     const bookPrefix = book.bookId === 'JHN' ? '' : `${book.name} — `;
+    const unitSingle = book.bookId === 'PSA' ? 'Psalm 1' : 'Rozdział 1';
+    const unitPlural = book.bookId === 'PSA' ? 'psalmów' : 'rozdziałów';
 
     allFiles.push(
       ...(await exportChaptersSet({
         book,
         chapters: [ch1],
         scopeSlug: `${book.slug}-01`,
-        scopeLabel: `${bookPrefix}Rozdział 1 (wersety 1–${ch1.verses.length} z ${ch1.expectedVerseCount})`,
+        scopeLabel: `${bookPrefix}${unitSingle} (wersety 1–${ch1.verses.length} z ${ch1.expectedVerseCount})`,
         canonicalUrl: `${CANON_BASE}/${book.slug}/1/`
       }))
     );
@@ -1091,8 +1119,8 @@ export async function buildAllOfficialExports() {
       ? `${book.slug}-zakres-01-${padMax}-z-${padCount}`
       : `${book.slug}-zakres-01-z-${padCount}`;
     const rangeLabel = maxCh.chapter > 1
-      ? `${bookPrefix}Zakres 1–${maxCh.chapter} z ${book.chapterCount} rozdziałów (${shortPrefix} 1–${maxCh.chapter} · ${totalBookVerses} wersetów)`
-      : `${bookPrefix}Zakres 1 z ${book.chapterCount} rozdziałów (${shortPrefix} 1:1–${ch1.verses.length})`;
+      ? `${bookPrefix}Zakres 1–${maxCh.chapter} z ${book.chapterCount} ${unitPlural} (${shortPrefix} 1–${maxCh.chapter} · ${totalBookVerses} wersetów)`
+      : `${bookPrefix}Zakres 1 z ${book.chapterCount} ${unitPlural} (${shortPrefix} 1:1–${ch1.verses.length})`;
 
     allFiles.push(
       ...(await exportChaptersSet({
@@ -1111,7 +1139,7 @@ export async function buildAllOfficialExports() {
     schemaVersion: '1.0.0',
     generatedAt: new Date().toISOString(),
     edition: 'bcc-pl',
-    revision: jhn1.revision,
+    revision: (changelog && changelog.latestRevision) || jhn1.revision,
     status: allPublishedChapters.every((c) => c.status === 'published') ? 'published' : 'draft',
     reviewStatus: allPublishedChapters.every((c) => c.reviewStatus === 'verified') ? 'verified' : 'pending',
     filesCount: allFiles.length,

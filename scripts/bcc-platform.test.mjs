@@ -58,11 +58,11 @@ function startStaticServer(rootDir) {
   });
 }
 
-test('BCC Data v0.5.0 & Workflow Gate: 879 verses (JHN 1-21 complete), 7 pericopes in J1, study layers preserved, published via L0 decision BCC-DEC-006', () => {
+test('BCC Data v0.7.0 & Workflow Gate: 67 published chapters (JHN 1-21 + 1JN 1-5 + PSA 1-41), study layers preserved, published via BCC-DEC-006/009/010', () => {
   const val = runBccValidation();
   assert.equal(val.ok, true, val.errors.join('; '));
   assert.equal(val.stats.booksCount, 66);
-  assert.equal(val.stats.publishedChapters, 26);
+  assert.equal(val.stats.publishedChapters, 67);
 
   const { chapters, changelog } = loadBccData();
   const jhn1 = chapters.find((c) => c.bookId === 'JHN' && c.chapter === 1);
@@ -90,6 +90,12 @@ test('BCC Data v0.5.0 & Workflow Gate: 879 verses (JHN 1-21 complete), 7 pericop
   assert.equal(fs.existsSync(path.join(BCC_DIR, '1-jana', 'index.html')), true);
   assert.equal(fs.existsSync(path.join(BCC_DIR, '1-jana', '1', 'index.html')), true);
   assert.equal(fs.existsSync(path.join(BCC_DIR, '1-jana', '5', 'index.html')), true);
+  assert.equal(fs.existsSync(path.join(BCC_DIR, 'psalmy', 'index.html')), true);
+  assert.equal(fs.existsSync(path.join(BCC_DIR, 'psalmy', '1', 'index.html')), true);
+  assert.equal(fs.existsSync(path.join(BCC_DIR, 'psalmy', '14', 'index.html')), true);
+  assert.equal(fs.existsSync(path.join(BCC_DIR, 'psalmy', '23', 'index.html')), true);
+  assert.equal(fs.existsSync(path.join(BCC_DIR, 'psalmy', '31', 'index.html')), true);
+  assert.equal(fs.existsSync(path.join(BCC_DIR, 'psalmy', '41', 'index.html')), true);
 });
 
 test('BCC Public HTML & Security Invariants: indexable + unreviewed label per pkt 25, canonical CC-ONE & GA4, zero Mission Control leak', () => {
@@ -106,6 +112,15 @@ test('BCC Public HTML & Security Invariants: indexable + unreviewed label per pk
     '1-jana/1/index.html',
     '1-jana/5/index.html',
     '1-jana/1/tekst/index.html',
+    'psalmy/index.html',
+    'psalmy/1/index.html',
+    'psalmy/14/index.html',
+    'psalmy/22/index.html',
+    'psalmy/23/index.html',
+    'psalmy/31/index.html',
+    'psalmy/41/index.html',
+    'psalmy/1/tekst/index.html',
+    'psalmy/41/tekst/index.html',
     'metodologia/index.html',
     'postepy/index.html',
     'historia-zmian/index.html',
@@ -126,7 +141,7 @@ test('BCC Public HTML & Security Invariants: indexable + unreviewed label per pk
     }
   }
 
-  for (const rel of ['index.html', 'jana/index.html', 'jana/1/index.html', 'jana/5/index.html', 'jana/10/index.html', 'jana/15/index.html', 'jana/21/index.html', 'jana/1/tekst/index.html', '1-jana/index.html', '1-jana/1/index.html', '1-jana/5/index.html', '1-jana/1/tekst/index.html']) {
+  for (const rel of ['index.html', 'jana/index.html', 'jana/1/index.html', 'jana/5/index.html', 'jana/10/index.html', 'jana/15/index.html', 'jana/21/index.html', 'jana/1/tekst/index.html', '1-jana/index.html', '1-jana/1/index.html', '1-jana/5/index.html', '1-jana/1/tekst/index.html', 'psalmy/index.html', 'psalmy/1/index.html', 'psalmy/14/index.html', 'psalmy/22/index.html', 'psalmy/23/index.html', 'psalmy/31/index.html', 'psalmy/41/index.html', 'psalmy/1/tekst/index.html', 'psalmy/41/tekst/index.html']) {
     const html = fs.readFileSync(path.join(BCC_DIR, rel), 'utf8');
     assert.doesNotMatch(html, /Wersja robocza, bez niezależnej recenzji/, `Unexpected technical draft banner in ${rel}`);
     assert.doesNotMatch(html, /Wersja v\d+\.\d+\.\d+/, `Unexpected technical version badge in ${rel}`);
@@ -137,9 +152,11 @@ test('BCC Public HTML & Security Invariants: indexable + unreviewed label per pk
   assert.match(szukaj, /biblia-christian-culture/);
   assert.match(fs.readFileSync(path.join(ROOT, 'sitemaps', 'bcc.xml'), 'utf8'), /\/biblia-christian-culture\/jana\/21\//);
   assert.match(fs.readFileSync(path.join(ROOT, 'sitemaps', 'bcc.xml'), 'utf8'), /\/biblia-christian-culture\/1-jana\/5\//);
+  assert.match(fs.readFileSync(path.join(ROOT, 'sitemaps', 'bcc.xml'), 'utf8'), /\/biblia-christian-culture\/psalmy\/41\//);
   assert.match(fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8'), /sitemaps\/bcc\.xml/);
   assert.match(fs.readFileSync(path.join(BCC_DIR, 'llms.txt'), 'utf8'), /879 wersetów/);
   assert.match(fs.readFileSync(path.join(BCC_DIR, 'llms.txt'), 'utf8'), /105 wersetów/);
+  assert.match(fs.readFileSync(path.join(BCC_DIR, 'llms.txt'), 'utf8'), /616 wersetów/);
   assert.match(fs.readFileSync(path.join(ROOT, 'llms.txt'), 'utf8'), /biblia-christian-culture\/llms\.txt/);
 });
 
@@ -148,9 +165,9 @@ test('BCC Export Manifest & Cross-Format Snapshot Parity: all 51 verses + 7 peri
   const jhn1 = chapters.find((c) => c.bookId === 'JHN' && c.chapter === 1);
   const manifestPath = path.join(BCC_DIR, 'exports', 'manifest.json');
   const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
-  assert.equal(manifest.revision, '0.5.0');
+  assert.equal(manifest.revision, '0.7.0');
   assert.equal(manifest.status, 'published');
-  assert.ok(manifest.files.length >= 16);
+  assert.equal(manifest.files.length, 48);
 
   for (const f of manifest.files) {
     const full = path.join(BCC_DIR, 'exports', f.filename);
@@ -249,8 +266,8 @@ test('BCC Playwright Etap 3 Artistic Mastering Audit (1440, 1920, 1024, 768, 390
     assert.equal(landingChecks.cormorantLoaded, true, 'Cormorant Garamond failed to load');
     assert.match(landingChecks.primaryCtaText, /Otwórz Biblię/);
     assert.equal(landingChecks.hasDuplicateContinue, false, 'Duplicate continue button must not exist');
-    assert.equal(landingChecks.disclosureOpenByDefault, false, '64 untranslated books must be collapsed by default');
-    assert.equal(landingChecks.plannedBooksCount, 64, 'Must list all 64 planned books inside disclosure');
+    assert.equal(landingChecks.disclosureOpenByDefault, false, '63 untranslated books must be collapsed by default');
+    assert.equal(landingChecks.plannedBooksCount, 63, 'Must list all 63 planned books inside disclosure');
 
     await page.goto(`${baseUrl}/biblia-christian-culture/jana/1/`, { waitUntil: 'networkidle' });
     await page.evaluate(() => document.fonts.ready);
@@ -992,6 +1009,131 @@ test('BCC 1 List Jana (1JN v0.2.0): full 4 layers (105/105 SBLGNT), Comma Johann
     assert.deepEqual(consoleErrors, [], `Console errors on 1JN: ${consoleErrors.join(' | ')}`);
     assert.deepEqual(badResponses, [], `Bad HTTP responses on 1JN: ${badResponses.join(' | ')}`);
 
+    await ctx.close();
+  } finally {
+    await browser.close();
+    server.close();
+  }
+});
+
+test('BCC Księga Psalmów 1–41 (PSA v0.7.0, Księga I Psałterza): 616 verses, 100% Polish WLC RTL, Ketiv/Qere resolved, 16 official exports & Playwright mobile/desktop', async () => {
+  const { chapters, changelog } = loadBccData();
+  const psaChapters = chapters
+    .filter((c) => c.bookId === 'PSA')
+    .sort((a, b) => a.chapter - b.chapter);
+  assert.equal(psaChapters.length, 41, 'Must have 41 published Psalms (Book I)');
+  const totalVerses = psaChapters.reduce((sum, c) => sum + c.verses.length, 0);
+  assert.equal(totalVerses, 616, 'Psalms 1-41 must have 616 canonical verses');
+  assert.ok(changelog.entries.some((e) => e.revision === '0.7.0' && e.status === 'published'), 'v0.7.0 changelog entry for PSA 1-41 required');
+
+  for (const ch of psaChapters) {
+    assert.equal(ch.revision, '0.7.0', `PSA ${ch.chapter} must be v0.7.0`);
+    assert.equal(ch.slug, 'psalmy', `PSA ${ch.chapter} must use live slug psalmy`);
+    assert.equal(ch.status, 'published', `PSA ${ch.chapter} must be published`);
+    assert.equal(ch.approval?.decisionId, 'BCC-DEC-010', `PSA ${ch.chapter} must reference BCC-DEC-010`);
+    assert.equal(ch.ketivQereAuditStatus, 'VERIFIED_OFFICIAL_WLC_MORPHHB');
+    assert.ok(ch.originalLayer.length >= ch.verses.length, `PSA ${ch.chapter} must have full WLC originalLayer`);
+    assert.ok(ch.reflections.length >= 1, `PSA ${ch.chapter} must have Warstwa IV reflection`);
+    for (const v of ch.verses) {
+      assert.doesNotMatch(v.text, /do weryfikacji|BLOCKED|\[…/, `Unresolved placeholder in ${v.id}`);
+    }
+    for (const o of ch.originalLayer) {
+      assert.equal(o.language, 'he');
+      assert.equal(o.direction, 'rtl');
+      assert.ok(o.hebrewFocus && o.hebrewFocus.length > 0, `Empty hebrewFocus in ${o.id}`);
+      assert.doesNotMatch(o.literalGloss, /\b(the|of|and|with|from|his|her|their|your|they|who|which|into|upon|will be)\b/i, `English gloss leak in ${o.id}: ${o.literalGloss}`);
+    }
+  }
+
+  // Spot-check resolved Ketiv/Qere, Ps 22:16, Ps 40:6, Ps 41:13 Book I doxology
+  const ps17 = psaChapters.find((c) => c.chapter === 17);
+  const ps22 = psaChapters.find((c) => c.chapter === 22);
+  const ps30 = psaChapters.find((c) => c.chapter === 30);
+  const ps40 = psaChapters.find((c) => c.chapter === 40);
+  const ps41 = psaChapters.find((c) => c.chapter === 41);
+  assert.match(ps17.verses.find((v) => v.number === 11).text, /otoczyli/);
+  assert.match(ps17.verses.find((v) => v.number === 14).text, /skarbem/);
+  assert.match(ps22.verses.find((v) => v.number === 16).text, /przebili moje ręce i moje stopy/);
+  assert.ok(ps22.variants.some((va) => /כָּאֲרִי/.test(va.title) && /5\/6ḤevPs/.test(va.title)));
+  assert.match(ps30.verses.find((v) => v.number === 3).text, /abym nie zstąpił do dołu/);
+  assert.match(ps40.verses.find((v) => v.number === 6).text, /uszy mi otworzyłeś/);
+  assert.ok(ps40.variants.some((va) => /Hbr 10,5/.test(va.title)));
+  assert.match(ps41.verses.find((v) => v.number === 13).text, /Błogosławiony niech będzie PAN, Bóg Izraela.*Amen i Amen/);
+
+  // 16 official PSA exports (all EPUBCheck PASS) + cross-format parity
+  const manifest = JSON.parse(fs.readFileSync(path.join(BCC_DIR, 'exports', 'manifest.json'), 'utf8'));
+  const psaExports = manifest.files.filter((f) => f.bookId === 'PSA');
+  assert.equal(psaExports.length, 16, 'Expected 16 official export files for PSA 1-41');
+  for (const f of psaExports) {
+    if (f.format === 'EPUB') assert.equal(f.epubcheck, 'PASS', `EPUBCheck must pass for ${f.filename}`);
+  }
+  const psaTxt = fs.readFileSync(path.join(BCC_DIR, 'exports', 'bcc-psalmy-zakres-01-41-z-150-pl-czytelnicze-v0.7.0.txt'), 'utf8');
+  assert.ok(psaTxt.includes('PAN jest moim Pasterzem'), 'PSA range TXT missing Psalm 23:1');
+  assert.ok(psaTxt.includes('W Twoje ręce powierzam mojego ducha'), 'PSA range TXT missing Psalm 31:5');
+  assert.ok(psaTxt.includes('Amen i Amen!'), 'PSA range TXT missing Psalm 41:13');
+  assert.doesNotMatch(psaTxt, /Wersja robocza|bez niezależnej recenzji|decyzji L0|NOTICE/);
+
+  const psaPdfBuf = fs.readFileSync(path.join(BCC_DIR, 'exports', 'bcc-psalmy-01-pl-czytelnicze-v0.7.0.pdf'));
+  const psaParser = new PDFParse({ data: psaPdfBuf });
+  const psaParsedPdf = await psaParser.getText();
+  await psaParser.destroy();
+  const normPsaPdf = psaParsedPdf.text.replace(/\s+/g, ' ');
+  assert.ok(normPsaPdf.includes('Szczęśliwy człowiek'), 'PSA 1 PDF missing Psalm 1:1');
+
+  // Search catalog parity for Psalms 1-41
+  const szukaj = fs.readFileSync(path.join(ROOT, 'szukaj', 'catalog.json'), 'utf8');
+  assert.match(szukaj, /\/biblia-christian-culture\/psalmy\//);
+  assert.match(szukaj, /Księga Psalmów 1–41/);
+
+  // Playwright mobile (390x844) verification across key Psalms
+  const { server, baseUrl } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+  try {
+    const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+    const page = await ctx.newPage();
+    const consoleErrors = [];
+    const badResponses = [];
+    page.on('console', (msg) => { if (msg.type() === 'error') consoleErrors.push(msg.text()); });
+    page.on('response', (res) => { if (res.url().startsWith(baseUrl) && res.status() >= 400) badResponses.push(`${res.status()} ${res.url()}`); });
+
+    await page.goto(`${baseUrl}/biblia-christian-culture/psalmy/`, { waitUntil: 'networkidle' });
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth), false, '/psalmy/ overflow on 390px');
+
+    for (const chNum of [1, 14, 22, 23, 31, 41]) {
+      const padCh = String(chNum).padStart(2, '0');
+      await page.goto(`${baseUrl}/biblia-christian-culture/psalmy/${chNum}/`, { waitUntil: 'networkidle' });
+      const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
+      assert.equal(overflow, false, `psalmy/${chNum} overflow on 390px`);
+      await page.click('#bccShareOpenBtn');
+      await page.waitForSelector('#bccShareModal:not([hidden])');
+      const waHref = await page.getAttribute('#bccShareWaLink', 'href');
+      const waText = new URL(waHref).searchParams.get('text') || '';
+      assert.ok(waText.includes(`— Ps ${chNum},1 (Biblia Christian Culture)`), `Live WA text missing Ps ${chNum},1`);
+      assert.ok(waText.includes(`utm_content=psa_${padCh}`), `Live WA URL missing utm_content=psa_${padCh}`);
+      await page.click('#bccShareModal [data-close-modal="bccShareModal"]');
+    }
+
+    // Check Hebrew RTL layer, scoped exports, and LAST_READ_KEY on psalmy/41/
+    await page.click('#tab-oryginal');
+    const rtCheck = await page.evaluate(() => {
+      const heEl = document.querySelector('#panel-oryginal .bcc-hebrew');
+      const exportsLinks = Array.from(document.querySelectorAll('#bccExportsModalList a')).map((a) => a.getAttribute('href') || '');
+      const saved = JSON.parse(localStorage.getItem('bcc_last_read_v1') || 'null');
+      return {
+        heDir: heEl?.getAttribute('dir'),
+        heLang: heEl?.getAttribute('lang'),
+        heText: heEl?.textContent?.trim() || '',
+        exportsAllPsa: exportsLinks.length > 0 && exportsLinks.every((h) => h.includes('bcc-psalmy-')),
+        savedLabel: saved?.label
+      };
+    });
+    assert.equal(rtCheck.heDir, 'rtl', 'Warstwa II in PSA must be RTL');
+    assert.equal(rtCheck.heLang, 'he', 'Warstwa II in PSA must be lang=he');
+    assert.ok(/[\u05D0-\u05EA]/.test(rtCheck.heText), 'Warstwa II must contain pointed Hebrew');
+    assert.equal(rtCheck.exportsAllPsa, true, 'Exports modal on PSA must scope to PSA exports');
+    assert.equal(rtCheck.savedLabel, 'Księga Psalmów 41', 'LAST_READ_KEY must save Księga Psalmów 41');
+    assert.deepEqual(consoleErrors, [], `Console errors on PSA: ${consoleErrors.join(' | ')}`);
+    assert.deepEqual(badResponses, [], `Bad HTTP responses on PSA: ${badResponses.join(' | ')}`);
     await ctx.close();
   } finally {
     await browser.close();

@@ -1,40 +1,54 @@
 {
   "schemaVersion": "1.0.0",
   "bookId": "PSA",
-  "slug": "psalmow",
+  "slug": "psalmy",
   "bookName": "Księga Psalmów",
   "shortRef": "Ps 30",
   "chapter": 30,
   "chapterTitle": "Psalm 30",
   "expectedVerseCount": 12,
   "edition": "bcc-pl",
-  "revision": "0.6.0",
-  "status": "draft",
+  "revision": "0.7.0",
+  "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
-  "previewAllowed": false,
-  "allowUnreviewedPreview": false,
-  "allowUnreviewedPublication": false,
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-010"
+  },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-17",
-  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów). Uwaga: zawiera werset(y) PSA.30.3 z brakiem tokenu Ketiv/Qere w lokalnym data/bible/PSA (status BLOCKED przed in_review).",
-  "ketivQereAuditStatus": "BLOCKED_MISSING_LOCAL_KQ_TOKEN",
-  "blockedVerses": [
-    "PSA.30.3"
-  ],
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.7.0 (Księga I Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-010, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i pełnym rozwiązaniem zapisów Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
   "superscription": {
     "text": "Psalm. Pieśń poświęcenia domu. Dawida.",
-    "hebrewFocus": "מִזְמ֡וֹר שִׁיר־ חֲנֻכַּ֖ת הַבַּ֣יִת לְדָוִֽד",
-    "transliteration": "miz.Mor shir- cha.nu.Kat ha.Ba.yit le.da.Vid",
-    "literalGloss": "a psalm the song of the dedication of [ten/ta/to] of",
-    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_30.json)."
+    "hebrewFocus": "מִזְמוֹר שִׁיר חֲנֻכַּת הַבַּיִת לְדָוִד",
+    "transliteration": "mizmôr šîr ḥănukat habayit lədāwid",
+    "literalGloss": "psalm/pieśń · pieśń · poświęcenie · dom · do Dawid",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
   },
+  "pericopes": [
+    {
+      "title": "Wywyższenie PANA za uzdrowienie i wyprowadzenie z Szeolu",
+      "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Od zachwiania w spokoju do przemiany płaczu w taniec",
+      "startVerse": 6,
+      "endVerse": 12
+    }
+  ],
   "verses": [
     {
       "id": "PSA.30.1",
       "number": 1,
       "text": "Będę Cię wywyższał, PANIE, bo wydobyłeś mnie z głębiny i nie pozwoliłeś moim wrogom cieszyć się ze mnie.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.30.1"
       ],
@@ -50,7 +64,7 @@
       "id": "PSA.30.2",
       "number": 2,
       "text": "PANIE, mój Boże, wołałem do Ciebie o pomoc — i uzdrowiłeś mnie!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.30.2"
       ],
@@ -63,13 +77,13 @@
     {
       "id": "PSA.30.3",
       "number": 3,
-      "text": "PANIE, wyprowadziłeś moją duszę z Szeolu, zachowałeś mnie przy życiu, [… — do weryfikacji WLC Ketiv/Qere] dołu.",
-      "status": "blocked_kq",
+      "text": "PANIE, wyprowadziłeś moją duszę z Szeolu, zachowałeś mnie przy życiu, abym nie zstąpił do dołu.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.30.3"
       ],
       "variants": [
-        "variant.PSA.30.3.kq"
+        "variant.PSA.30.3.ketiv_qere"
       ],
       "studyRefs": [],
       "reflectionRefs": [
@@ -81,7 +95,7 @@
       "id": "PSA.30.4",
       "number": 4,
       "text": "Śpiewajcie psalmy PANU, Jego wierni, i dziękujcie, wspominając Jego świętość!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.30.4"
       ],
@@ -96,7 +110,7 @@
       "id": "PSA.30.5",
       "number": 5,
       "text": "Bo tylko chwilę trwa Jego gniew, a całe życie Jego przychylność; wieczorem gości płacz, a o poranku rozlega się okrzyk radości.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.30.5"
       ],
@@ -112,7 +126,7 @@
       "id": "PSA.30.6",
       "number": 6,
       "text": "Ja zaś mówiłem w mojej beztrosce: „Nie zachwieję się na wieki!”.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.30.6"
       ],
@@ -128,7 +142,7 @@
       "id": "PSA.30.7",
       "number": 7,
       "text": "PANIE, w Twojej przychylności umocniłeś moją górę mocą; zakryłeś Swoje oblicze — i ogarnęła mnie trwoga.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.30.7"
       ],
@@ -142,7 +156,7 @@
       "id": "PSA.30.8",
       "number": 8,
       "text": "Do Ciebie, PANIE, wołałem, i do Pana błagałem o łaskę:",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.30.8"
       ],
@@ -158,7 +172,7 @@
       "id": "PSA.30.9",
       "number": 9,
       "text": "„Jakiż pożytek z mojej krwi, gdy zstąpię do grobu? Czy proch będzie Ci dziękował? Czy ogłosi Twoją wierność?",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.30.9"
       ],
@@ -172,7 +186,7 @@
       "id": "PSA.30.10",
       "number": 10,
       "text": "Usłysz, PANIE, i zmiłuj się nade mną! PANIE, bądź dla mnie pomocą!”.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.30.10"
       ],
@@ -186,7 +200,7 @@
       "id": "PSA.30.11",
       "number": 11,
       "text": "Zamieniłeś mój lament w taniec dla mnie, rozwiązałeś mój wór żałobny i przepasałeś mnie radością,",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.30.11"
       ],
@@ -201,7 +215,7 @@
       "id": "PSA.30.12",
       "number": 12,
       "text": "aby moja chwała śpiewała Tobie psalmy i nie zamilkła! PANIE, mój Boże, na wieki będę Ci dziękował!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.30.12"
       ],
@@ -219,130 +233,130 @@
       "verseId": "PSA.30.0",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "מִזְמ֡וֹר שִׁיר־ חֲנֻכַּ֖ת הַבַּ֣יִת לְדָוִֽד",
-      "transliteration": "miz.Mor shir- cha.nu.Kat ha.Ba.yit le.da.Vid",
-      "literalGloss": "a psalm the song of the dedication of [ten/ta/to] of",
-      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "מִזְמוֹר שִׁיר חֲנֻכַּת הַבַּיִת לְדָוִד",
+      "transliteration": "mizmôr šîr ḥănukat habayit lədāwid",
+      "literalGloss": "psalm/pieśń · pieśń · poświęcenie · dom · do Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.30.1",
       "verseId": "PSA.30.1",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "אֲרוֹמִמְךָ֣ יְ֭הוָה כִּ֣י דִלִּיתָ֑נִי וְלֹא־ שִׂמַּ֖חְתָּ אֹיְבַ֣י לִֽי",
-      "transliteration": "'a.ro.mi.Kha Yah.weh ki di.li.Ta.ni ve.lo'- si.Mach.ta 'o.ye.Vai Li",
-      "literalGloss": "I will exalt O Yahweh for you have drawn up not you have allowed to rejoice enemies to",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "אֲרוֹמִמְךָ יְהוָה כִּי דִלִּיתָנִי וְלֹא שִׂמַּחְתָּ אֹיְבַי לִי",
+      "transliteration": "’ărômimḵā YHWH kî dilîtānî wəlō śimaḥtā ’ōyəvay lî",
+      "literalGloss": "wywyższyć · JHWH (PAN) · bo/że/gdy · wydobyć/wyciągnąć · i nie · radować się/cieszyć · wróg · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.30.2",
       "verseId": "PSA.30.2",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יְהוָ֥ה אֱלֹהָ֑י שִׁוַּ֥עְתִּי אֵ֝לֶ֗יךָ וַתִּרְפָּאֵֽנִי",
-      "transliteration": "Yah.weh 'e.lo.Hai shi.Va'.ti 'e.Lei.kha va.tir.pa.'E.ni",
-      "literalGloss": "O Yahweh God I cried for help to you healed",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יְהוָה אֱלֹהָי שִׁוַּעְתִּי אֵלֶיךָ וַתִּרְפָּאֵנִי",
+      "transliteration": "YHWH ’ĕlōhāy šiwa‘tî ’ēlêḵā watirpā’ēnî",
+      "literalGloss": "JHWH (PAN) · Bóg · wołać o pomoc · do/ku · i uzdrowić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.30.3",
       "verseId": "PSA.30.3",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יְֽהוָ֗ה הֶֽעֱלִ֣יתָ מִן־ שְׁא֣וֹל נַפְשִׁ֑י חִ֝יִּיתַ֗נִי בֽוֹר",
-      "transliteration": "Yah.weh he.'e.Li.ta min- she.'ol naf.Shi chi.yi.Ta.ni vor",
-      "literalGloss": "O Yahweh you brought up from Sheol życie you preserved alive the pit",
-      "verificationStatus": "BLOCKED — częściowy: w lokalnym data/bible/PSA brak 1 tokenu Ketiv/Qere (wymaga uzupełnienia z pełnego WLC/OSHB)"
+      "hebrewFocus": "יְהוָה הֶעֱלִיתָ מִן שְׁאוֹל נַפְשִׁי חִיִּיתַנִי מִיָּרְדִי בוֹר",
+      "transliteration": "YHWH he‘ĕlîtā min šəôl nafšî ḥiyîtanî miyārədî vôr",
+      "literalGloss": "JHWH (PAN) · wstępować · z/od · Szeol (kraina umarłych) · dusza/życie · żyć · z zstępować · dół/cysterna",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb; Ketiv מיורדי / Qere מִיָּרְדִי)"
     },
     {
       "id": "original.PSA.30.4",
       "verseId": "PSA.30.4",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "זַמְּר֣וּ לַיהוָ֣ה חֲסִידָ֑יו וְ֝הוֹד֗וּ לְזֵ֣כֶר קָדְשֽׁוֹ",
-      "transliteration": "za.me.Ru la.Yah.weh cha.si.Dav ve.ho.Du le.Ze.kher ka.de.Sho",
-      "literalGloss": "sing praises to O faithful people give thanks to holiness",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "זַמְּרוּ לַיהוָה חֲסִידָיו וְהוֹדוּ לְזֵכֶר קָדְשׁוֹ",
+      "transliteration": "zamərû la-YHWH ḥăsîdāyw wəhôdû ləzēḵer qādəšô",
+      "literalGloss": "śpiewać psalmy/grać · do JHWH (PAN) · wierny/pobożny · i dziękować/wysławiać · do pamięć/wspomnienie · świętość",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.30.5",
       "verseId": "PSA.30.5",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "כִּ֤י רֶ֨גַע׀ בְּאַפּוֹ֮ חַיִּ֪ים בִּרְצ֫וֹנ֥וֹ בָּ֭עֶרֶב יָלִ֥ין בֶּ֗כִי וְלַבֹּ֥קֶר רִנָּֽה",
-      "transliteration": "ki Re.ga' be.'a.Po chai.Yim bir.Tzo.No Ba.'e.rev ya.Lin Be.khi ve.la.Bo.ker ri.Nah",
-      "literalGloss": "for a moment is in życie is in in the it passes the night weeping to the a shout of joy",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "כִּי רֶגַע בְּאַפּוֹ חַיִּים בִּרְצוֹנוֹ בָּעֶרֶב יָלִין בֶּכִי וְלַבֹּקֶר רִנָּה",
+      "transliteration": "kî rega‘ bə’apô ḥayîm birṣônô bā‘erev yālîn beḵî wəlabōqer rinâ",
+      "literalGloss": "bo/że/gdy · chwila/moment · w nozdrza/gniew · żywy/życie · w upodobanie · w wieczór · nocować/gościć/spocząć · płacz · i do poranek · okrzyk",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.30.6",
       "verseId": "PSA.30.6",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "וַ֭אֲנִי אָמַ֣רְתִּי בְשַׁלְוִ֑י בַּל־ אֶמּ֥וֹט לְעוֹלָֽם",
-      "transliteration": "Va.'a.ni 'a.Mar.ti ve.shal.Vi bal- 'e.Mot le.'o.Lam",
-      "literalGloss": "I I said w not I will be shaken for",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "וַאֲנִי אָמַרְתִּי בְשַׁלְוִי בַּל אֶמּוֹט לְעוֹלָם",
+      "transliteration": "wa’ănî ’āmartî vəšalwî bal ’emôṭ lə‘ôlām",
+      "literalGloss": "i ja · mówić/rzec · w beztroska/pomyślność · nie/oby nie · zachwiać się · do wieczność/na wieki",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.30.7",
       "verseId": "PSA.30.7",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יְֽהוָ֗ה בִּרְצוֹנְךָ֮ הֶעֱמַ֪דְתָּה לְֽהַרְרִ֫י עֹ֥ז הִסְתַּ֥רְתָּ פָנֶ֗יךָ הָיִ֥יתִי נִבְהָֽל",
-      "transliteration": "Yah.weh bir.tzon.Kha he.'e.Mad.tah le.ha.Ri 'oz his.Tar.ta fa.Nei.kha ha.Yi.ti niv.Hal",
-      "literalGloss": "O Yahweh w you made stand to strength you hid face I was disturbed",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יְהוָה בִּרְצוֹנְךָ הֶעֱמַדְתָּה לְהַרְרִי עֹז הִסְתַּרְתָּ פָנֶיךָ הָיִיתִי נִבְהָל",
+      "transliteration": "YHWH birṣônəḵā he‘ĕmadtâ ləharrî ‘ōz histartā fānêḵā hāyîtî nivhāl",
+      "literalGloss": "JHWH (PAN) · w upodobanie · stać · do góra · moc/siła · ukryć · oblicze/przed · być/stać się · przerazić/zatrwożyć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.30.8",
       "verseId": "PSA.30.8",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "אֵלֶ֣יךָ יְהוָ֣ה אֶקְרָ֑א וְאֶל־ אֲ֝דֹנָ֗י אֶתְחַנָּֽן",
-      "transliteration": "'e.Lei.kha Yah.weh 'ek.Ra' ve.'el- 'a.do.Nai 'et.cha.Nan",
-      "literalGloss": "to O Yahweh I called out to the Lord I sought favor",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "אֵלֶיךָ יְהוָה אֶקְרָא וְאֶל אֲדֹנָי אֶתְחַנָּן",
+      "transliteration": "’ēlêḵā YHWH ’eqrā wə’el ’ădōnāy ’etḥanān",
+      "literalGloss": "do/ku · JHWH (PAN) · wołać/nazywać · i do/ku · Pan · okazać łaskę",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.30.9",
       "verseId": "PSA.30.9",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "מַה־ בֶּ֥צַע בְּדָמִי֮ בְּרִדְתִּ֪י אֶ֫ל־ שָׁ֥חַת הֲיוֹדְךָ֥ עָפָ֑ר הֲיַגִּ֥יד אֲמִתֶּֽךָ",
-      "transliteration": "mah- Be.tza' be.da.Mi be.rid.Ti 'El- Sha.chat ha.yod.Kha 'a.Far ha.ya.Gid 'a.mi.Te.kha",
-      "literalGloss": "what? is the profit w w to the pit ¿ dust ¿ faithfulness",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "מַה בֶּצַע בְּדָמִי בְּרִדְתִּי אֶל שָׁחַת הֲיוֹדְךָ עָפָר הֲיַגִּיד אֲמִתֶּךָ",
+      "transliteration": "ma beṣa‘ bədāmî bəridtî ’el šāḥat hăyôdəḵā ‘āfār hăyagîd ’ămiteḵā",
+      "literalGloss": "co? · zysk/pożytek · w krew · w zstępować · do/ku · dół/zepsucie · dziękować/wysławiać · proch/pył · oznajmić · prawda/wierność",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.30.10",
       "verseId": "PSA.30.10",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "שְׁמַע־ יְהוָ֥ה וְחָנֵּ֑נִי יְ֝הוָה הֱֽיֵה־ עֹזֵ֥ר לִֽי",
-      "transliteration": "she.ma'- Yah.weh ve.cho.Ne.ni Yah.weh heyeh- 'o.Zer Li",
-      "literalGloss": "hear O Yahweh show favor to O Yahweh be a helper of",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "שְׁמַע יְהוָה וְחָנֵּנִי יְהוָה הֱיֵה עֹזֵר לִי",
+      "transliteration": "šəma‘ YHWH wəḥānēnî YHWH hĕyēh ‘ōzēr lî",
+      "literalGloss": "słuchać/słyszeć · JHWH (PAN) · i okazać łaskę · JHWH (PAN) · być/stać się · pomagać · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.30.11",
       "verseId": "PSA.30.11",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "הָפַ֣כְתָּ מִסְפְּדִי֮ לְמָח֪וֹל לִ֥י פִּתַּ֥חְתָּ שַׂקִּ֑י וַֽתְּאַזְּרֵ֥נִי שִׂמְחָֽה",
-      "transliteration": "ha.Fakh.ta mis.pe.Di le.ma.Chol li pi.Tach.ta sa.Ki va.te.'a.ze.Re.ni sim.Chah",
-      "literalGloss": "you turned wailing into to you loosened sackcloth you girded radość",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "הָפַכְתָּ מִסְפְּדִי לְמָחוֹל לִי פִּתַּחְתָּ שַׂקִּי וַתְּאַזְּרֵנִי שִׂמְחָה",
+      "transliteration": "hāfaḵtā mispədî ləmāḥôl lî pitaḥtā śaqî watə’azərēnî śimḥâ",
+      "literalGloss": "obrócić · lament/żałoba · do taniec · do · otworzyć · wór żałobny · i przepasać · radość",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.30.12",
       "verseId": "PSA.30.12",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "לְמַ֤עַן׀ יְזַמֶּרְךָ֣ כָ֭בוֹד וְלֹ֣א יִדֹּ֑ם יְהוָ֥ה אֱ֝לֹהַ֗י לְעוֹלָ֥ם אוֹדֶֽךָּ",
-      "transliteration": "le.Ma.'an ye.za.mer.Kha Kha.Vod ve.Lo' yi.Dom Yah.weh 'e.lo.Hai le.'o.Lam 'o.De.ka",
-      "literalGloss": "so that it may sing praises to honor not it may be silent O Yahweh God for I will give thanks to",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "לְמַעַן יְזַמֶּרְךָ כָבוֹד וְלֹא יִדֹּם יְהוָה אֱלֹהַי לְעוֹלָם אוֹדֶךָּ",
+      "transliteration": "ləma‘an yəzamerḵā ḵāvôd wəlō yidōm YHWH ’ĕlōhay lə‘ôlām ’ôdekā",
+      "literalGloss": "aby/ze względu na · śpiewać psalmy/grać · chwała · i nie · zamilknąć/uciszyć się · JHWH (PAN) · Bóg · do wieczność/na wieki · dziękować/wysławiać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     }
   ],
   "studyNotes": [
@@ -352,7 +366,7 @@
       "verseRefs": [
         "PSA.30.5"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
       "summary": "Uderzający kontrast czasowy: gniew trwa „chwilę” (regaʿ), podczas gdy przychylność PANA obejmuje „życie” (ḥayyîm); wieczorny płacz jest tylko gościem na jedną noc."
     },
     {
@@ -361,16 +375,16 @@
       "verseRefs": [
         "PSA.30.8"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
       "summary": "Zgodnie z BCC-DEC-004 tetragram יְהוָה oddano jako PAN, zaś אֲדֹנָי jako Pan."
     }
   ],
   "variants": [
     {
-      "id": "variant.PSA.30.3.kq",
+      "id": "variant.PSA.30.3.ketiv_qere",
       "verseId": "PSA.30.3",
-      "title": "BLOCKED — brak tokenu Ketiv/Qere w lokalnym data/bible/PSA_30.json (w. 3)",
-      "note": "W lokalnym pliku interlinearnym pominięto token Ketiv/Qere pomiędzy חִיִּיתַנִי a בוֹר. Status BLOCKED do czasu weryfikacji WLC/OSHB."
+      "title": "Ps 30,3 (MT 30,4): WLC Ketiv מיורדי vs Qere מִיָּרְדִי",
+      "note": "Zweryfikowano w oficjalnym korpusie openscriptures/morphhb WLC: Ketiv מיורדי („spośród zstępujących do dołu”) i Qere מִיָּרְדִי („abym nie zstąpił do dołu”). Przekład podąża za Qere."
     }
   ],
   "reflections": [
@@ -383,22 +397,12 @@
       "prayerFocus": "PANIE, mój Boże, gdy nocą gości we mnie płacz, daj mi wytrwać do Twojego poranka radości."
     }
   ],
-  "pericopes": [
-    {
-      "verseNumber": 1,
-      "title": "Wywyższenie PANA za uzdrowienie i wyprowadzenie z Szeolu"
-    },
-    {
-      "verseNumber": 6,
-      "title": "Od zachwiania w spokoju do przemiany płaczu w taniec"
-    }
-  ],
   "footnotes": [
     {
       "id": "fn.1",
       "number": 1,
       "verseId": "PSA.30.3",
-      "text": "Miejsce wymagające weryfikacji WLC Ketiv/Qere: w lokalnym źródle interlinearnym pominięto wyraz pomiędzy „חִיִּיתַנִי” a „בוֹר”."
+      "text": "W oficjalnym WLC (openscriptures/morphhb) występuje tu Ketiv/Qere: Ketiv מיורדי („spośród zstępujących do dołu”) vs Qere מִיָּרְדִי („abym nie zstąpił do dołu”). Przekład podąża za Qere."
     },
     {
       "id": "fn.2",

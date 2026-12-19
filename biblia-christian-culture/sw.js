@@ -1,5 +1,5 @@
 /* Biblia Christian Culture — Offline PWA Service Worker (wersjonowany cache treści publicznych) */
-const BCC_CACHE_NAME = 'bcc-platform-v0.5.4';
+const BCC_CACHE_NAME = 'bcc-platform-v0.7.0';
 const CORE_ASSETS = [
   '/biblia-christian-culture/',
   '/biblia-christian-culture/jana/',
@@ -8,6 +8,10 @@ const CORE_ASSETS = [
   '/biblia-christian-culture/1-jana/',
   '/biblia-christian-culture/1-jana/1/',
   '/biblia-christian-culture/1-jana/1/tekst/',
+  '/biblia-christian-culture/psalmy/',
+  '/biblia-christian-culture/psalmy/1/',
+  '/biblia-christian-culture/psalmy/1/tekst/',
+  '/biblia-christian-culture/psalmy/23/',
   '/biblia-christian-culture/css/bcc.css?v=20261210_8',
   '/biblia-christian-culture/js/bcc-reader.js?v=20261213_1',
   '/biblia-christian-culture/assets/fonts/fonts.css?v=20261209_5',
@@ -20,7 +24,8 @@ const CORE_ASSETS = [
   '/biblia-christian-culture/data/community-proposals.json',
   '/data/bcc/books.json',
   '/data/bcc/chapters/JHN/001.json',
-  '/data/bcc/chapters/1JN/001.json'
+  '/data/bcc/chapters/1JN/001.json',
+  '/data/bcc/chapters/PSA/001.json'
 ];
 
 self.addEventListener('install', (event) => {

@@ -1,37 +1,59 @@
 {
   "schemaVersion": "1.0.0",
   "bookId": "PSA",
-  "slug": "psalmow",
+  "slug": "psalmy",
   "bookName": "Księga Psalmów",
   "shortRef": "Ps 29",
   "chapter": 29,
   "chapterTitle": "Psalm 29",
   "expectedVerseCount": 11,
   "edition": "bcc-pl",
-  "revision": "0.6.0",
-  "status": "draft",
+  "revision": "0.7.0",
+  "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
-  "previewAllowed": false,
-  "allowUnreviewedPreview": false,
-  "allowUnreviewedPublication": false,
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-010"
+  },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-17",
-  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów), bezpośredni przekład z hebrajskiego WLC / OSHB (BCC-DEC-002, BCC-DEC-004, BCC-DEC-005), oczekuje na przegląd L0 i niezależną recenzję.",
-  "ketivQereAuditStatus": "COMPLETE_LOCAL_WLC",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.7.0 (Księga I Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-010, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i pełnym rozwiązaniem zapisów Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
   "superscription": {
     "text": "Psalm Dawida.",
-    "hebrewFocus": "מִזְמ֗וֹר לְדָ֫וִ֥ד",
-    "transliteration": "miz.Mor le.Da.Vid",
-    "literalGloss": "a psalm of",
-    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_29.json)."
+    "hebrewFocus": "מִזְמוֹר לְדָוִד",
+    "transliteration": "mizmôr lədāwid",
+    "literalGloss": "psalm/pieśń · do Dawid",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
   },
+  "pericopes": [
+    {
+      "title": "Wezwanie synów niebieskich do oddania chwały PANU",
+      "startVerse": 1,
+      "endVerse": 2
+    },
+    {
+      "title": "Siedmiokrotny głos PANA nad wodami i pustynią",
+      "startVerse": 3,
+      "endVerse": 9
+    },
+    {
+      "title": "Król na wieki błogosławi Swój lud pokojem",
+      "startVerse": 10,
+      "endVerse": 11
+    }
+  ],
   "verses": [
     {
       "id": "PSA.29.1",
       "number": 1,
       "text": "Oddajcie PANU, synowie istot niebieskich, oddajcie PANU chwałę i moc!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.29.1"
       ],
@@ -48,7 +70,7 @@
       "id": "PSA.29.2",
       "number": 2,
       "text": "Oddajcie PANU chwałę Jego imienia, pokłońcie się PANU w świętej okazałości!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.29.2"
       ],
@@ -62,7 +84,7 @@
       "id": "PSA.29.3",
       "number": 3,
       "text": "Głos PANA nad wodami! Bóg chwały zagrzmiał — PAN nad wielkimi wodami!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.29.3"
       ],
@@ -80,7 +102,7 @@
       "id": "PSA.29.4",
       "number": 4,
       "text": "Głos PANA w mocy! Głos PANA w majestacie!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.29.4"
       ],
@@ -96,7 +118,7 @@
       "id": "PSA.29.5",
       "number": 5,
       "text": "Głos PANA łamie cedry — tak, PAN druzgocze cedry Libanu!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.29.5"
       ],
@@ -112,7 +134,7 @@
       "id": "PSA.29.6",
       "number": 6,
       "text": "Sprawia, że skaczą jak cielę — Liban i Sirion jak młody bawół!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.29.6"
       ],
@@ -126,7 +148,7 @@
       "id": "PSA.29.7",
       "number": 7,
       "text": "Głos PANA roznieca płomienie ognia!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.29.7"
       ],
@@ -142,7 +164,7 @@
       "id": "PSA.29.8",
       "number": 8,
       "text": "Głos PANA wstrząsa pustynią — PAN wstrząsa pustynią Kadesz!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.29.8"
       ],
@@ -158,7 +180,7 @@
       "id": "PSA.29.9",
       "number": 9,
       "text": "Głos PANA przyprawia łanie o poród i ogołaca lasy, a w Jego świątyni wszystko woła: „Chwała!”.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.29.9"
       ],
@@ -177,7 +199,7 @@
       "id": "PSA.29.10",
       "number": 10,
       "text": "PAN zasiadł na tronie nad potopem — i zasiada PAN jako Król na wieki!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.29.10"
       ],
@@ -193,7 +215,7 @@
       "id": "PSA.29.11",
       "number": 11,
       "text": "PAN da moc Swojemu ludowi; PAN pobłogosławi Swój lud pokojem!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.29.11"
       ],
@@ -212,120 +234,120 @@
       "verseId": "PSA.29.0",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "מִזְמ֗וֹר לְדָ֫וִ֥ד",
-      "transliteration": "miz.Mor le.Da.Vid",
-      "literalGloss": "a psalm of",
-      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "מִזְמוֹר לְדָוִד",
+      "transliteration": "mizmôr lədāwid",
+      "literalGloss": "psalm/pieśń · do Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.29.1",
       "verseId": "PSA.29.1",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "הָב֣וּ לַֽ֭יהוָה בְּנֵ֣י אֵלִ֑ים הָב֥וּ לַ֝יהוָ֗ה כָּב֥וֹד וָעֹֽז",
-      "transliteration": "ha.Vu la.Yah.weh be.Nei 'e.Lim ha.Vu la.Yah.weh ka.Vod va.'Oz",
-      "literalGloss": "ascribe to O sons of gods ascribe to chwała strength",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "הָבוּ לַיהוָה בְּנֵי אֵלִים הָבוּ לַיהוָה כָּבוֹד וָעֹז",
+      "transliteration": "hāvû la-YHWH bənê ’ēlîm hāvû la-YHWH kāvôd wā‘ōz",
+      "literalGloss": "oddać/dać · do JHWH (PAN) · syn · Bóg/bóg · oddać/dać · do JHWH (PAN) · chwała · i moc/siła",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.29.2",
       "verseId": "PSA.29.2",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "הָב֣וּ לַֽ֭יהוָה כְּב֣וֹד שְׁמ֑וֹ הִשְׁתַּחֲו֥וּ לַ֝יהוָ֗ה בְּהַדְרַת־ קֹֽדֶשׁ",
-      "transliteration": "ha.Vu la.Yah.weh ke.Vod she.Mo hish.ta.cha.Vu la.Yah.weh be.had.rat- Ko.desh",
-      "literalGloss": "ascribe to the glory of imię bow down to w holiness",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "הָבוּ לַיהוָה כְּבוֹד שְׁמוֹ הִשְׁתַּחֲווּ לַיהוָה בְּהַדְרַת קֹדֶשׁ",
+      "transliteration": "hāvû la-YHWH kəvôd šəmô hištaḥăwû la-YHWH bəhadrat qōdeš",
+      "literalGloss": "oddać/dać · do JHWH (PAN) · chwała · imię · pokłonić się · do JHWH (PAN) · w okazałość/blask · świętość",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.29.3",
       "verseId": "PSA.29.3",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "ק֥וֹל יְהוָ֗ה עַל־ הַ֫מָּ֥יִם אֵֽל־ הַכָּב֥וֹד הִרְעִ֑ים יְ֝הוָ֗ה עַל־ מַ֥יִם רַבִּֽים",
-      "transliteration": "Kol Yah.weh 'al- ha.Ma.yim 'el- ha.ka.Vod hir.'Im Yah.weh 'al- Ma.yim ra.Bim",
-      "literalGloss": "the voice of Yahweh is over [ten/ta/to] the God of [ten/ta/to] he thunders Yahweh is over waters many",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "קוֹל יְהוָה עַל הַמָּיִם אֵל הַכָּבוֹד הִרְעִים יְהוָה עַל מַיִם רַבִּים",
+      "transliteration": "qôl YHWH ‘al hamāyim ’ēl hakāvôd hir‘îm YHWH ‘al mayim rabîm",
+      "literalGloss": "głos · JHWH (PAN) · na/nad · woda · Bóg/bóg · chwała · zagrzmieć · JHWH (PAN) · na/nad · woda · wielu/wielki",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.29.4",
       "verseId": "PSA.29.4",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "קוֹל־ יְהוָ֥ה בַּכֹּ֑חַ ק֥וֹל יְ֝הוָ֗ה בֶּהָדָֽר",
-      "transliteration": "kol- Yah.weh ba.Ko.ach Kol Yah.weh be.ha.Dar",
-      "literalGloss": "the voice of Yahweh is with the the voice of Yahweh is with the",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "קוֹל יְהוָה בַּכֹּחַ קוֹל יְהוָה בֶּהָדָר",
+      "transliteration": "qôl YHWH bakōaḥ qôl YHWH behādār",
+      "literalGloss": "głos · JHWH (PAN) · w siła/moc · głos · JHWH (PAN) · w chwała/majestat",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.29.5",
       "verseId": "PSA.29.5",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "ק֣וֹל יְ֭הוָה שֹׁבֵ֣ר אֲרָזִ֑ים וַיְשַׁבֵּ֥ר יְ֝הוָ֗ה אֶת־ אַרְזֵ֥י הַלְּבָנֽוֹן",
-      "transliteration": "Kol Yah.weh sho.Ver 'a.ra.Zim vay.sha.Ber Yah.weh 'et- 'ar.Zei ha.le.va.Non",
-      "literalGloss": "the voice of Yahweh is breaking cedars he broke in pieces Yahweh obj. the cedars of [ten/ta/to]",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "קוֹל יְהוָה שֹׁבֵר אֲרָזִים וַיְשַׁבֵּר יְהוָה אֶת אַרְזֵי הַלְּבָנוֹן",
+      "transliteration": "qôl YHWH šōvēr ’ărāzîm wayšabēr YHWH ’et ’arzê haləvānôn",
+      "literalGloss": "głos · JHWH (PAN) · łamać · cedr · i łamać · JHWH (PAN) · (dopełnienie) · cedr · Liban",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.29.6",
       "verseId": "PSA.29.6",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "וַיַּרְקִידֵ֥ם כְּמוֹ־ עֵ֑גֶל לְבָנ֥וֹן וְ֝שִׂרְיֹ֗ן כְּמ֣וֹ בֶן־ רְאֵמִֽים",
-      "transliteration": "vai.yar.ki.Dem ke.mov- 'E.gel le.va.Non ve.sir.Yon ke.Mo ven- re.'e.Mim",
-      "literalGloss": "he made skip like a calf Lebanon Sirion like a young one of wild oxen",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "וַיַּרְקִידֵם כְּמוֹ עֵגֶל לְבָנוֹן וְשִׂרְיֹן כְּמוֹ בֶן רְאֵמִים",
+      "transliteration": "wayarqîdēm kəmô ‘ēgel ləvānôn wəśiryōn kəmô ven rə’ēmîm",
+      "literalGloss": "i skakać/podskakiwać · jak · cielę · Liban · i Sirion (Hermon) · jak · syn · dziki bawół/tur",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.29.7",
       "verseId": "PSA.29.7",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "קוֹל־ יְהוָ֥ה חֹצֵ֗ב לַהֲב֥וֹת אֵֽשׁ",
-      "transliteration": "kol- Yah.weh cho.Tzev la.ha.Vot 'Esh",
-      "literalGloss": "the voice of Yahweh is striking flames of fire",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "קוֹל יְהוָה חֹצֵב לַהֲבוֹת אֵשׁ",
+      "transliteration": "qôl YHWH ḥōṣēv lahăvôt ’ēš",
+      "literalGloss": "głos · JHWH (PAN) · krzesać/wykuwać · płomień · ogień",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.29.8",
       "verseId": "PSA.29.8",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "ק֣וֹל יְ֭הוָה יָחִ֣יל מִדְבָּ֑ר יָחִ֥יל יְ֝הוָ֗ה מִדְבַּ֥ר קָדֵֽשׁ",
-      "transliteration": "Kol Yah.weh ya.Chil mid.Bar ya.Chil Yah.weh mid.Bar ka.Desh",
-      "literalGloss": "the voice of Yahweh it causes to tremble the wilderness he causes to tremble Yahweh the wilderness of Kadesh",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "קוֹל יְהוָה יָחִיל מִדְבָּר יָחִיל יְהוָה מִדְבַּר קָדֵשׁ",
+      "transliteration": "qôl YHWH yāḥîl midbār yāḥîl YHWH midbar qādēš",
+      "literalGloss": "głos · JHWH (PAN) · drżeć/wić się/trwać · pustynia · drżeć/wić się/trwać · JHWH (PAN) · pustynia · Kadesz",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.29.9",
       "verseId": "PSA.29.9",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "ק֤וֹל יְהוָ֨ה׀ יְחוֹלֵ֣ל אַיָּלוֹת֮ וַֽיֶּחֱשֹׂ֪ף יְעָ֫ר֥וֹת וּבְהֵיכָל֑וֹ כֻּ֝לּ֗וֹ אֹמֵ֥ר כָּבֽוֹד",
-      "transliteration": "Kol Yah.weh ye.cho.Lel 'ai.ya.lOt vai.ye.che.Sof ye.'A.Rot u.ve.hei.kha.Lo ku.Lo 'o.Mer ka.Vod",
-      "literalGloss": "the voice of Yahweh it causes labor pains to does it stripped bare forests w all of is saying chwała",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "קוֹל יְהוָה יְחוֹלֵל אַיָּלוֹת וַיֶּחֱשֹׂף יְעָרוֹת וּבְהֵיכָלוֹ כֻּלּוֹ אֹמֵר כָּבוֹד",
+      "transliteration": "qôl YHWH yəḥôlēl ’ayālôt wayeḥĕśōf yə‘ārôt ûvəhêḵālô kulô ’ōmēr kāvôd",
+      "literalGloss": "głos · JHWH (PAN) · drżeć/wić się/trwać · łania · i ogołocić/odsłonić · las · i w świątynia/pałac · wszystko/każdy · mówić/rzec · chwała",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.29.10",
       "verseId": "PSA.29.10",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יְ֭הוָה לַמַּבּ֣וּל יָשָׁ֑ב וַיֵּ֥שֶׁב יְ֝הוָ֗ה מֶ֣לֶךְ לְעוֹלָֽם",
-      "transliteration": "Yah.weh la.ma.Bul ya.Shav vai.Ye.shev Yah.weh Me.lekh le.'o.Lam",
-      "literalGloss": "Yahweh to the he sat he sat Yahweh król for",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יְהוָה לַמַּבּוּל יָשָׁב וַיֵּשֶׁב יְהוָה מֶלֶךְ לְעוֹלָם",
+      "transliteration": "YHWH lamabûl yāšāv wayēšev YHWH meleḵ lə‘ôlām",
+      "literalGloss": "JHWH (PAN) · do potop · mieszkać/siedzieć · i mieszkać/siedzieć · JHWH (PAN) · król · do wieczność/na wieki",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.29.11",
       "verseId": "PSA.29.11",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יְֽהוָ֗ה עֹ֭ז לְעַמּ֣וֹ יִתֵּ֑ן יְהוָ֓ה׀ יְבָרֵ֖ךְ אֶת־ עַמּ֣וֹ בַשָּׁלֽוֹם",
-      "transliteration": "Yah.weh 'oz le.'a.Mo yi.Ten Yah.weh ye.va.Rekh 'et- a.Mo va.sha.Lom",
-      "literalGloss": "Yahweh strength to he will give Yahweh he will bless obj. lud/ludzie with the",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יְהוָה עֹז לְעַמּוֹ יִתֵּן יְהוָה יְבָרֵךְ אֶת עַמּוֹ בַשָּׁלוֹם",
+      "transliteration": "YHWH ‘ōz lə‘amô yitēn YHWH yəvārēḵ ’et ‘amô vašālôm",
+      "literalGloss": "JHWH (PAN) · moc/siła · do lud · dawać · JHWH (PAN) · błogosławić · (dopełnienie) · lud · w pokój",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     }
   ],
   "studyNotes": [
@@ -340,7 +362,7 @@
         "PSA.29.8",
         "PSA.29.9"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
       "summary": "Wyrażenie „Głos PANA” rozbrzmiewa siedem razy przez całą burzę z północy (Liban) na południe (pustynia Kadesz), aż cichnie w uroczystym darze pokoju (שָׁלוֹם) w w. 11."
     },
     {
@@ -349,7 +371,7 @@
       "verseRefs": [
         "PSA.29.11"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
       "summary": "W kontraście do gromów burzy ostatnie słowo psalmu to šālôm — pełnia pokoju i bezpieczeństwa dla ludu Boga."
     }
   ],
@@ -369,20 +391,6 @@
       "question": "Czy wobec żywiołów i burz świata pamiętam, że nad każdym potopem króluje mój Bóg?",
       "guidance": "Ten sam potężny Głos PANA, który wstrząsa górami i pustynią, kończy swoją pieśń cichym błogosławieństwem mocy i pokoju dla Jego ludu.",
       "prayerFocus": "Królu na wieki, ukaż mi Swoją chwałę pośród burzy i obdarz moje serce Twoim pokojem."
-    }
-  ],
-  "pericopes": [
-    {
-      "verseNumber": 1,
-      "title": "Wezwanie synów niebieskich do oddania chwały PANU"
-    },
-    {
-      "verseNumber": 3,
-      "title": "Siedmiokrotny głos PANA nad wodami i pustynią"
-    },
-    {
-      "verseNumber": 10,
-      "title": "Król na wieki błogosławi Swój lud pokojem"
     }
   ],
   "footnotes": [

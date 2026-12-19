@@ -1,0 +1,655 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 34",
+  "chapter": 34,
+  "chapterTitle": "Psalm 34",
+  "expectedVerseCount": 22,
+  "edition": "bcc-pl",
+  "revision": "0.7.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-010"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.7.0 (Księga I Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-010, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dawida, gdy udał obłąkanie przed Abimelechem, a ten go odpędził i odszedł.",
+    "hebrewFocus": "לְדָוִד בְּשַׁנּוֹתוֹ אֶת טַעְמוֹ לִפְנֵי אֲבִימֶלֶךְ וַיְגָרֲשֵׁהוּ וַיֵּלַךְ",
+    "transliteration": "lədāwid bəšanôtô ’et ṭa‘mô lifnê ’ăvîmeleḵ waygārăšēhû wayēlaḵ",
+    "literalGloss": "do Dawid · w zmienić/udawać · (dopełnienie) · rozsądek/zachowanie · do oblicze/przed · Achimelek · i wypędzić/wyznać · i iść/chodzić",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Skosztujcie i zobaczcie, że dobry jest PAN",
+      "startVerse": 1,
+      "endVerse": 10
+    },
+    {
+      "title": "Bojaźń PANA i bliskość ze złamanymi na sercu",
+      "startVerse": 11,
+      "endVerse": 22
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.34.1",
+      "number": 1,
+      "text": "Będę błogosławił PANA w każdym czasie; Jego chwała będzie nieustannie na moich ustach.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.34.1"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.34.1-22"
+      ],
+      "pericope": "Skosztujcie i zobaczcie, że dobry jest PAN",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.34.2",
+      "number": 2,
+      "text": "W PANU będzie się chlubić moja dusza — niech usłyszą pokorni i rozradują się!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.34.2"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.34.1-22"
+      ]
+    },
+    {
+      "id": "PSA.34.3",
+      "number": 3,
+      "text": "Wywyższajcie PANA razem ze mną i wspólnie uwielbiajmy Jego imię!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.34.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.34.1-22"
+      ]
+    },
+    {
+      "id": "PSA.34.4",
+      "number": 4,
+      "text": "Szukałem PANA, a On mi odpowiedział i ze wszystkich moich lęków mnie wyrwał.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.34.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.34.1-22"
+      ]
+    },
+    {
+      "id": "PSA.34.5",
+      "number": 5,
+      "text": "Spojrzeli ku Niemu i rozpromienili się, a ich twarze nie zaznają wstydu.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.34.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.34.1-22"
+      ]
+    },
+    {
+      "id": "PSA.34.6",
+      "number": 6,
+      "text": "Ten ubogi zawołał, a PAN usłyszał i ze wszystkich jego udręk go wybawił.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.34.6"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.34.1-22"
+      ]
+    },
+    {
+      "id": "PSA.34.7",
+      "number": 7,
+      "text": "Anioł PANA rozkłada obóz wokół tych, którzy się Go boją, i ocala ich.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.34.7"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.34.1-22"
+      ]
+    },
+    {
+      "id": "PSA.34.8",
+      "number": 8,
+      "text": "Skosztujcie i zobaczcie, że dobry jest PAN! Szczęśliwy człowiek, który w Nim szuka schronienia!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.34.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa34.taamu"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.34.1-22"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.34.9",
+      "number": 9,
+      "text": "Bójcie się PANA, Jego święci, bo niczego nie brakuje tym, którzy się Go boją!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.34.9"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.34.1-22"
+      ]
+    },
+    {
+      "id": "PSA.34.10",
+      "number": 10,
+      "text": "Młode lwy cierpią niedostatek i głodują, lecz szukającym PANA nie zabraknie żadnego dobra.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.34.10"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.34.1-22"
+      ]
+    },
+    {
+      "id": "PSA.34.11",
+      "number": 11,
+      "text": "Chodźcie, dzieci, posłuchajcie mnie — bojaźni PANA was nauczę!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.34.11"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.34.1-22"
+      ],
+      "pericope": "Bojaźń PANA i bliskość ze złamanymi na sercu",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.34.12",
+      "number": 12,
+      "text": "Któż jest człowiekiem, który pragnie życia i kocha dni, aby oglądać dobro?",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.34.12"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.34.1-22"
+      ],
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.34.13",
+      "number": 13,
+      "text": "Strzeż swojego języka od zła, a swoich warg od mówienia podstępu!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.34.13"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.34.1-22"
+      ]
+    },
+    {
+      "id": "PSA.34.14",
+      "number": 14,
+      "text": "Odwróć się od zła i czyń dobro; szukaj pokoju i dąż za nim!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.34.14"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.34.1-22"
+      ]
+    },
+    {
+      "id": "PSA.34.15",
+      "number": 15,
+      "text": "Oczy PANA zwrócone są na sprawiedliwych, a Jego uszy na ich wołanie o pomoc.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.34.15"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.34.1-22"
+      ]
+    },
+    {
+      "id": "PSA.34.16",
+      "number": 16,
+      "text": "Oblicze PANA jest przeciwko czyniącym zło, aby wykorzenić z ziemi pamięć o nich.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.34.16"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.34.1-22"
+      ]
+    },
+    {
+      "id": "PSA.34.17",
+      "number": 17,
+      "text": "Zawołali, a PAN usłyszał i ze wszystkich ich udręk ich wyrwał.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.34.17"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.34.1-22"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.34.18",
+      "number": 18,
+      "text": "Bliski jest PAN złamanym na sercu i wybawia skruszonych w duchu.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.34.18"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa34.nishberei_lev"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.34.1-22"
+      ]
+    },
+    {
+      "id": "PSA.34.19",
+      "number": 19,
+      "text": "Liczne są nieszczęścia sprawiedliwego, lecz ze wszystkich wyrwie go PAN.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.34.19"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.34.1-22"
+      ]
+    },
+    {
+      "id": "PSA.34.20",
+      "number": 20,
+      "text": "Strzeże wszystkich jego kości — ani jedna z nich nie zostanie złamana.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.34.20"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa34.nishberei_lev"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.34.1-22"
+      ],
+      "footnoteRef": 3
+    },
+    {
+      "id": "PSA.34.21",
+      "number": 21,
+      "text": "Zło uśmierci niegodziwego, a ci, którzy nienawidzą sprawiedliwego, poniosą winę.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.34.21"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.34.1-22"
+      ]
+    },
+    {
+      "id": "PSA.34.22",
+      "number": 22,
+      "text": "PAN odkupuje życie Swoich sług i nikt z szukających schronienia w Nim nie poniesie winy!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.34.22"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.34.1-22"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.34.0",
+      "verseId": "PSA.34.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לְדָוִד בְּשַׁנּוֹתוֹ אֶת טַעְמוֹ לִפְנֵי אֲבִימֶלֶךְ וַיְגָרֲשֵׁהוּ וַיֵּלַךְ",
+      "transliteration": "lədāwid bəšanôtô ’et ṭa‘mô lifnê ’ăvîmeleḵ waygārăšēhû wayēlaḵ",
+      "literalGloss": "do Dawid · w zmienić/udawać · (dopełnienie) · rozsądek/zachowanie · do oblicze/przed · Achimelek · i wypędzić/wyznać · i iść/chodzić",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.34.1",
+      "verseId": "PSA.34.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֲבָרֲכָה אֶת יְהוָה בְּכָל עֵת תָּמִיד תְּהִלָּתוֹ בְּפִי",
+      "transliteration": "’ăvārăḵâ ’et YHWH bəḵāl ‘ēt tāmîd təhilātô bəfî",
+      "literalGloss": "błogosławić · (dopełnienie) · JHWH (PAN) · w wszystko/każdy · czas · nieustannie · chwała/pieśń chwały · w usta",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.34.2",
+      "verseId": "PSA.34.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בַּיהוָה תִּתְהַלֵּל נַפְשִׁי יִשְׁמְעוּ עֲנָוִים וְיִשְׂמָחוּ",
+      "transliteration": "ba-YHWH tithalēl nafšî yišmə‘û ‘ănāwîm wəyiśmāḥû",
+      "literalGloss": "w JHWH (PAN) · chwalić · dusza/życie · słuchać/słyszeć · pokorny/cichy · i radować się/cieszyć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.34.3",
+      "verseId": "PSA.34.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "גַּדְּלוּ לַיהוָה אִתִּי וּנְרוֹמְמָה שְׁמוֹ יַחְדָּו",
+      "transliteration": "gadəlû la-YHWH ’itî ûnərôməmâ šəmô yaḥdāw",
+      "literalGloss": "wywyższać/uwielbiać · do JHWH (PAN) · z/u · i wywyższyć · imię · razem",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.34.4",
+      "verseId": "PSA.34.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "דָּרַשְׁתִּי אֶת יְהוָה וְעָנָנִי וּמִכָּל מְגוּרוֹתַי הִצִּילָנִי",
+      "transliteration": "dāraštî ’et YHWH wə‘ānānî ûmikāl məgûrôtay hiṣîlānî",
+      "literalGloss": "szukać · (dopełnienie) · JHWH (PAN) · i odpowiadać · i z wszystko/każdy · lęk/obawa · ratować",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.34.5",
+      "verseId": "PSA.34.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הִבִּיטוּ אֵלָיו וְנָהָרוּ וּפְנֵיהֶם אַל יֶחְפָּרוּ",
+      "transliteration": "hibîṭû ’ēlāyw wənāhārû ûfənêhem ’al yeḥpārû",
+      "literalGloss": "spojrzeć/przyglądać się · do/ku · i zajaśnieć/rozpromienić się · i oblicze/przed · nie (zakaz) · zostać pohańbionym",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.34.6",
+      "verseId": "PSA.34.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "זֶה עָנִי קָרָא וַיהוָה שָׁמֵעַ וּמִכָּל צָרוֹתָיו הוֹשִׁיעוֹ",
+      "transliteration": "zeh ‘ānî qārā wa-YHWH šāmēa‘ ûmikāl ṣārôtāyw hôšî‘ô",
+      "literalGloss": "ten · ubogi/uciśniony · wołać/nazywać · i JHWH (PAN) · słuchać/słyszeć · i z wszystko/każdy · ucisk · wybawić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.34.7",
+      "verseId": "PSA.34.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "חֹנֶה מַלְאַךְ יְהוָה סָבִיב לִירֵאָיו וַיְחַלְּצֵם",
+      "transliteration": "ḥōneh mal’aḵ YHWH sāvîv lîrē’āyw wayḥaləṣēm",
+      "literalGloss": "rozłożyć obóz · anioł/posłaniec · JHWH (PAN) · wokół · do bojący się · i wyrwać/ocalić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.34.8",
+      "verseId": "PSA.34.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "טַעֲמוּ וּרְאוּ כִּי טוֹב יְהוָה אַשְׁרֵי הַגֶּבֶר יֶחֱסֶה בּוֹ",
+      "transliteration": "ṭa‘ămû ûrəû kî ṭôv YHWH ’ašrê hagever yeḥĕseh bô",
+      "literalGloss": "skosztować · i widzieć · bo/że/gdy · dobry · JHWH (PAN) · szczęśliwy/błogosławiony · mąż/człowiek · szukać schronienia · w",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.34.9",
+      "verseId": "PSA.34.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְראוּ אֶת יְהוָה קְדֹשָׁיו כִּי אֵין מַחְסוֹר לִירֵאָיו",
+      "transliteration": "yərû ’et YHWH qədōšāyw kî ’ên maḥsôr lîrē’āyw",
+      "literalGloss": "bać się · (dopełnienie) · JHWH (PAN) · święty · bo/że/gdy · nie ma · niedostatek/brak · do bojący się",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.34.10",
+      "verseId": "PSA.34.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כְּפִירִים רָשׁוּ וְרָעֵבוּ וְדֹרְשֵׁי יְהוָה לֹא יַחְסְרוּ כָל טוֹב",
+      "transliteration": "kəfîrîm rāšû wərā‘ēvû wədōrəšê YHWH lō yaḥsərû ḵāl ṭôv",
+      "literalGloss": "młody lew · cierpieć niedostatek · i łaknąć/być głodnym · i szukać · JHWH (PAN) · nie · pomniejszyć/brakować · wszystko/każdy · dobry",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.34.11",
+      "verseId": "PSA.34.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לְכוּ בָנִים שִׁמְעוּ לִי יִרְאַת יְהוָה אֲלַמֶּדְכֶם",
+      "transliteration": "ləḵû vānîm šim‘û lî yir’at YHWH ’ălamedḵem",
+      "literalGloss": "iść/chodzić · syn · słuchać/słyszeć · do · bojaźń · JHWH (PAN) · uczyć się",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.34.12",
+      "verseId": "PSA.34.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִי הָאִישׁ הֶחָפֵץ חַיִּים אֹהֵב יָמִים לִרְאוֹת טוֹב",
+      "transliteration": "mî hā’îš heḥāfēṣ ḥayîm ’ōhēv yāmîm lirôt ṭôv",
+      "literalGloss": "kto? · mąż/człowiek · mający upodobanie · żywy/życie · kochać · dzień · do widzieć · dobry",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.34.13",
+      "verseId": "PSA.34.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "נְצֹר לְשׁוֹנְךָ מֵרָע וּשְׂפָתֶיךָ מִדַּבֵּר מִרְמָה",
+      "transliteration": "nəṣōr ləšônəḵā mērā‘ ûśəfātêḵā midabēr mirmâ",
+      "literalGloss": "strzec/zachować · język · z zło/zły · i warga/mowa · z mówić · podstęp",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.34.14",
+      "verseId": "PSA.34.14",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "סוּר מֵרָע וַעֲשֵׂה טוֹב בַּקֵּשׁ שָׁלוֹם וְרָדְפֵהוּ",
+      "transliteration": "sûr mērā‘ wa‘ăśēh ṭôv baqēš šālôm wərādəfēhû",
+      "literalGloss": "odstąpić · z zło/zły · i czynić/robić · dobry · szukać · pokój · i ścigać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.34.15",
+      "verseId": "PSA.34.15",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עֵינֵי יְהוָה אֶל צַדִּיקִים וְאָזְנָיו אֶל שַׁוְעָתָם",
+      "transliteration": "‘ênê YHWH ’el ṣadîqîm wə’āzənāyw ’el šaw‘ātām",
+      "literalGloss": "oko · JHWH (PAN) · do/ku · sprawiedliwy · i ucho · do/ku · krzyk o pomoc",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.34.16",
+      "verseId": "PSA.34.16",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "פְּנֵי יְהוָה בְּעֹשֵׂי רָע לְהַכְרִית מֵאֶרֶץ זִכְרָם",
+      "transliteration": "pənê YHWH bə‘ōśê rā‘ ləhaḵrît mē’ereṣ ziḵrām",
+      "literalGloss": "oblicze/przed · JHWH (PAN) · w czynić/robić · zło/zły · do odciąć/zawrzeć (przymierze) · z ziemia/kraj · pamięć/wspomnienie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.34.17",
+      "verseId": "PSA.34.17",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "צָעֲקוּ וַיהוָה שָׁמֵעַ וּמִכָּל צָרוֹתָם הִצִּילָם",
+      "transliteration": "ṣā‘ăqû wa-YHWH šāmēa‘ ûmikāl ṣārôtām hiṣîlām",
+      "literalGloss": "wołać · i JHWH (PAN) · słuchać/słyszeć · i z wszystko/każdy · ucisk · ratować",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.34.18",
+      "verseId": "PSA.34.18",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "קָרוֹב יְהוָה לְנִשְׁבְּרֵי לֵב וְאֶת דַּכְּאֵי רוּחַ יוֹשִׁיעַ",
+      "transliteration": "qārôv YHWH lənišbərê lēv wə’et dakə’ê rûaḥ yôšîa‘",
+      "literalGloss": "bliski/krewny · JHWH (PAN) · do łamać · serce · i (dopełnienie) · skruszony/zgnębiony · duch/wiatr · wybawić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.34.19",
+      "verseId": "PSA.34.19",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "רַבּוֹת רָעוֹת צַדִּיק וּמִכֻּלָּם יַצִּילֶנּוּ יְהוָה",
+      "transliteration": "rabôt rā‘ôt ṣadîq ûmikulām yaṣîlenû YHWH",
+      "literalGloss": "wielu/wielki · zło/zły · sprawiedliwy · i z wszystko/każdy · ratować · JHWH (PAN)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.34.20",
+      "verseId": "PSA.34.20",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שֹׁמֵר כָּל עַצְמוֹתָיו אַחַת מֵהֵנָּה לֹא נִשְׁבָּרָה",
+      "transliteration": "šōmēr kāl ‘aṣmôtāyw ’aḥat mēhēnâ lō nišbārâ",
+      "literalGloss": "strzec · wszystko/każdy · kość · jeden · z one · nie · łamać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.34.21",
+      "verseId": "PSA.34.21",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תְּמוֹתֵת רָשָׁע רָעָה וְשֹׂנְאֵי צַדִּיק יֶאְשָׁמוּ",
+      "transliteration": "təmôtēt rāšā‘ rā‘â wəśōnə’ê ṣadîq ye’šāmû",
+      "literalGloss": "umrzeć · bezbożny · zło/zły · i nienawidzić · sprawiedliwy · uznać za winnego",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.34.22",
+      "verseId": "PSA.34.22",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "פּוֹדֶה יְהוָה נֶפֶשׁ עֲבָדָיו וְלֹא יֶאְשְׁמוּ כָּל הַחֹסִים בּוֹ",
+      "transliteration": "pôdeh YHWH nefeš ‘ăvādāyw wəlō ye’šəmû kāl haḥōsîm bô",
+      "literalGloss": "wykupić · JHWH (PAN) · dusza/życie · sługa · i nie · uznać za winnego · wszystko/każdy · szukać schronienia · w",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa34.taamu",
+      "term": "טַעֲמוּ וּרְאוּ (ṭa‘ămû ûr’û)",
+      "verseRefs": [
+        "PSA.34.8"
+      ],
+      "summary": "Czasownik טָעַם („skosztować”) zaprasza nie do abstrakcyjnej teorii o Bogu, lecz do osobistego doświadczenia Jego dobroci — także pośród realnego zagrożenia (por. nagłówek psalmu).",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "study.psa34.nishberei_lev",
+      "term": "קָרוֹב יְהוָה לְנִשְׁבְּרֵי־לֵב (qārôv YHWH lənišbərê-lēv)",
+      "verseRefs": [
+        "PSA.34.18",
+        "PSA.34.20"
+      ],
+      "summary": "Psalm 34 zestawia bliskość Boga wobec „złamanych na sercu” (w. 18) z obietnicą zachowania kości sprawiedliwego (w. 20), co w Nowym Testamencie znajduje mesjańskie wypełnienie w męce Chrystusa (J 19,36).",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "variants": [],
+  "reflections": [
+    {
+      "id": "refl.PSA.34.1-22",
+      "verseRange": "1–22",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Jak możesz dziś świadomie „skosztować dobroci PANA” i jednocześnie strzec swojego języka od zła, szukając pokoju?",
+      "guidance": "Psalm 34 łączy żarliwe uwielbienie z codzienną etyką serca i mowy. Zapewnia, że Bóg nie odwraca się od słabych, lecz jest najbliżej tych, których serce zostało złamane.",
+      "prayerFocus": "PANIE, dziękuję Ci, że jesteś blisko złamanych na sercu. Uwolnij mnie od lęków i naucz mnie każdego dnia szukać pokoju i błogosławić Twoje imię."
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.34.1",
+      "text": "Nagłówek nawiązuje do ucieczki Dawida do Gat (1 Sm 21,11–16; „Abimelech” to dynastyczny tytuł króla filistyńskiego Akisza). Psalm 34 ma budowę akrostyczną (22 wersety odpowiadające kolejnym literom alfabetu hebrajskiego, podobnie jak Ps 25 — bez Waw i z końcowym wersetem na literę Pe)."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "verseId": "PSA.34.12",
+      "text": "Wersety 12–16 przytacza apostoł Piotr w 1 P 3,10–12 (a wcześniej w 1 P 2,3 nawiązuje do w. 8: „skosztowaliście, że dobry jest Pan”)."
+    },
+    {
+      "id": "fn.3",
+      "number": 3,
+      "verseId": "PSA.34.20",
+      "text": "Werset 20 odnosi Ewangelia Jana (J 19,36) do Jezusa na krzyżu — żadna z Jego kości nie została złamana."
+    }
+  ]
+}

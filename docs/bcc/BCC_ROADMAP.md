@@ -11,13 +11,13 @@
 | Faza | Zakres ksiąg | Kody w `books.json` | Ksiąg | Rozdziałów | Wersetów | Status bieżący |
 |---|---|---|---:|---:|---:|---|
 | **Faza 1** | Ewangelia według Jana (rozdz. 1–21) | `JHN` | 1 | 21 *(21 opublikowanych)* | 879 | **Ukończona i opublikowana (`v0.5.0`, `BCC-DEC-006`)** |
-| **Faza 2** | Księga Psalmów | `PSA` | 1 | 150 *(30 w `draft` / 120 do zrobienia)* | 2 461 *(392 w `draft`)* | **W toku (`BCC-DEC-002` zatwierdzone):** `PSA 1–30` w `draft` (`PSA_001_015_REVIEW.md`, `PSA_016_030_REVIEW.md`; 12 luk Ketiv/Qere `BLOCKED`) |
+| **Faza 2** | Księga Psalmów | `PSA` | 1 | 150 *(41 opublikowanych / 109 do zrobienia)* | 2 461 *(616 opublikowanych)* | **Księga I Psałterza (Ps 1–41) ukończona i opublikowana (`v0.7.0`, `BCC-DEC-010`, 100% WLC/OSHB bez luk Ketiv/Qere); dalej: Księga II (`PSA 42–72`)** |
 | **Faza 3** | Reszta Ewangelii (Mateusz, Marek, Łukasz) | `MAT`, `MRK`, `LUK` | 3 | 68 | 2 900 | Oczekuje (`BCC-DEC-003` zatwierdzone) |
 | **Faza 4** | Apokalipsa św. Jana | `REV` | 1 | 22 | 404 | Oczekuje |
 | **Faza 5** | Księga Izajasza | `ISA` | 1 | 66 | 1 292 | Oczekuje |
-| **Faza 6** | Reszta Nowego Testamentu | `ACT`, `ROM`–`JUD` | 22 | 149 | 3 774 | Oczekuje |
+| **Faza 6** | Reszta Nowego Testamentu | `ACT`, `ROM`–`JUD` | 22 | 149 *(5 opublikowanych: `1JN 1–5`)* | 3 774 *(105 opublikowanych)* | `1JN 1–5` ukończone (`v0.2.0`, `BCC-DEC-009`); pozostałe 21 ksiąg oczekuje |
 | **Faza 7** | Reszta Starego Testamentu | `GEN`–`EST`, `JOB`, `PRO`–`SNG`, `JER`–`MAL` | 37 | 713 | 19 392 | Oczekuje |
-| **RAZEM** | **Całe Pismo Święte** | **66 ksiąg** | **66** | **1 189** | **31 102** | **26 opublikowanych (984 w.: JHN 1–21 + 1JN 1–5) / 30 szkiców (392 w.: PSA 1–30)** |
+| **RAZEM** | **Całe Pismo Święte** | **66 ksiąg** | **66** | **1 189** | **31 102** | **67 opublikowanych rozdziałów (1 600 wersetów: `JHN 1–21` + `1JN 1–5` + `PSA 1–41`) / 0 nieopublikowanych szkiców** |
 
 *(Podsumowanie cząstkowe: Nowy Testament = Fazy 1, 3, 4, 6 → 27 ksiąg, 260 rozdziałów, 7 957 wersetów. Stary Testament = Fazy 2, 5, 7 → 39 ksiąg, 929 rozdziałów, 23 145 wersetów.)*
 

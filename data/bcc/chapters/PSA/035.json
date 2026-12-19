@@ -1,0 +1,813 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 35",
+  "chapter": 35,
+  "chapterTitle": "Psalm 35",
+  "expectedVerseCount": 28,
+  "edition": "bcc-pl",
+  "revision": "0.7.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-010"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.7.0 (Księga I Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-010, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dawida.",
+    "hebrewFocus": "לְדָוִד",
+    "transliteration": "lədāwid",
+    "literalGloss": "do Dawid",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Obroń moją sprawę i powiedz mojej duszy: Ja jestem twoim zbawieniem",
+      "startVerse": 1,
+      "endVerse": 10
+    },
+    {
+      "title": "Odpłata złem za dobro pośród fałszywych świadków",
+      "startVerse": 11,
+      "endVerse": 18
+    },
+    {
+      "title": "Powstań na mój sąd, PANIE, a mój język będzie głosił Twoją sprawiedliwość",
+      "startVerse": 19,
+      "endVerse": 28
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.35.1",
+      "number": 1,
+      "text": "Spieraj się, PANIE, z tymi, którzy wiodą ze mną spór; walcz z tymi, którzy ze mną walczą!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.1"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ],
+      "pericope": "Obroń moją sprawę i powiedz mojej duszy: Ja jestem twoim zbawieniem",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.35.2",
+      "number": 2,
+      "text": "Chwyć tarczę i puklerz, i powstań mi na pomoc!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.2"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ]
+    },
+    {
+      "id": "PSA.35.3",
+      "number": 3,
+      "text": "Wydobądź włócznię i zagrodź drogę moim prześladowcom! Powiedz mojej duszy: „Ja jestem twoim zbawieniem!”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.3"
+      ],
+      "variants": [
+        "variant.PSA.35.3.segor"
+      ],
+      "studyRefs": [
+        "study.psa35.yeshuatech"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ],
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.35.4",
+      "number": 4,
+      "text": "Niech doznają wstydu i pohańbienia ci, którzy czyhają na moje życie; niech cofną się wstecz i okryją rumieńcem ci, którzy obmyślają moją zgubę!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ]
+    },
+    {
+      "id": "PSA.35.5",
+      "number": 5,
+      "text": "Niech staną się jak plewa na wietrze, a Anioł PANA niech ich pędzi!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ]
+    },
+    {
+      "id": "PSA.35.6",
+      "number": 6,
+      "text": "Niech ich droga będzie ciemnością i śliską ścieżką, a Anioł PANA niech ich ściga!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.6"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ]
+    },
+    {
+      "id": "PSA.35.7",
+      "number": 7,
+      "text": "Bo bez powodu ukryli na mnie dół ze swoją siecią, bez powodu wykopali jamę na moje życie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa35.chinnam"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ]
+    },
+    {
+      "id": "PSA.35.8",
+      "number": 8,
+      "text": "Niech przyjdzie na niego zagłada, zanim się spostrzeże, a sieć, którą ukrył, niech jego samego schwyta — niech wpadnie w tę zagładę!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.8"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ]
+    },
+    {
+      "id": "PSA.35.9",
+      "number": 9,
+      "text": "Moja zaś dusza rozraduje się w PANU i rozweseli się Jego zbawieniem.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.9"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ]
+    },
+    {
+      "id": "PSA.35.10",
+      "number": 10,
+      "text": "Wszystkie moje kości powiedzą: „PANIE, któż jest podobny do Ciebie, który wyrywasz ubogiego od silniejszego od niego — ubogiego i potrzebującego od tego, kto go łupi?”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.10"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ]
+    },
+    {
+      "id": "PSA.35.11",
+      "number": 11,
+      "text": "Powstają świadkowie przemocy; wypytują mnie o rzeczy, o których nie wiem.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.11"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ],
+      "pericope": "Odpłata złem za dobro pośród fałszywych świadków",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.35.12",
+      "number": 12,
+      "text": "Odpłacają mi złem za dobro — to osierocenie dla mojej duszy!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.12"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ]
+    },
+    {
+      "id": "PSA.35.13",
+      "number": 13,
+      "text": "Ja zaś, gdy oni chorowali, ubierałem wór żałobny, uniżałem postem swoją duszę, a moja modlitwa wracała na moje łono.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.13"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ]
+    },
+    {
+      "id": "PSA.35.14",
+      "number": 14,
+      "text": "Chodziłem jak po przyjacielu, jak po własnym bracie; pochylony w żałobie uginałem się jak ktoś opłakujący matkę.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.14"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ]
+    },
+    {
+      "id": "PSA.35.15",
+      "number": 15,
+      "text": "A oni ucieszyli się z mojego potknięcia i zbiegli się; zebrali się przeciwko mnie nikczemnicy, których nie znałem — szarpali mnie bez ustanku!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.15"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ]
+    },
+    {
+      "id": "PSA.35.16",
+      "number": 16,
+      "text": "Z bezbożnymi szydercami przy uczcie zgrzytali na mnie swoimi zębami.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.16"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ]
+    },
+    {
+      "id": "PSA.35.17",
+      "number": 17,
+      "text": "Panie, jak długo będziesz na to patrzył? Wybaw moje życie od ich napaści, od młodych lwów moje jedyne życie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.17"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ]
+    },
+    {
+      "id": "PSA.35.18",
+      "number": 18,
+      "text": "Będę Ci dziękował w wielkim zgromadzeniu, wśród licznego ludu będę Cię chwalił!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.18"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ]
+    },
+    {
+      "id": "PSA.35.19",
+      "number": 19,
+      "text": "Niech nie cieszą się ze mnie moi podstępni wrogowie, niech nie mrugają oczami ci, którzy bez powodu mnie nienawidzą!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.19"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa35.chinnam"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ],
+      "pericope": "Powstań na mój sąd, PANIE, a mój język będzie głosił Twoją sprawiedliwość",
+      "paragraphStart": true,
+      "footnoteRef": 3
+    },
+    {
+      "id": "PSA.35.20",
+      "number": 20,
+      "text": "Bo nie o pokoju mówią, lecz przeciwko spokojnym ludziom kraju obmyślają podstępne słowa.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.20"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ]
+    },
+    {
+      "id": "PSA.35.21",
+      "number": 21,
+      "text": "Szeroko rozwarli na mnie swoje usta i wołali: „Aha! Aha! Nasze oczy to widziały!”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.21"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ]
+    },
+    {
+      "id": "PSA.35.22",
+      "number": 22,
+      "text": "Widziałeś to, PANIE — nie milcz! Panie, nie oddalaj się ode mnie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.22"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ]
+    },
+    {
+      "id": "PSA.35.23",
+      "number": 23,
+      "text": "Obudź się i powstań do mojego sądu, mój Boże i mój Panie, w mojej sprawie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.23"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ]
+    },
+    {
+      "id": "PSA.35.24",
+      "number": 24,
+      "text": "Osądź mnie według Twojej sprawiedliwości, PANIE, mój Boże, i niech nie cieszą się ze mnie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.24"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ]
+    },
+    {
+      "id": "PSA.35.25",
+      "number": 25,
+      "text": "Niech nie mówią w swoim sercu: „Aha! Tego pragnęliśmy!”. Niech nie mówią: „Pochłonęliśmy go!”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.25"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ]
+    },
+    {
+      "id": "PSA.35.26",
+      "number": 26,
+      "text": "Niech doznają wstydu i pohańbienia razem wszyscy, którzy cieszą się z mojego nieszczęścia; niech okryją się wstydem i hańbą ci, którzy wynoszą się nade mnie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.26"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ]
+    },
+    {
+      "id": "PSA.35.27",
+      "number": 27,
+      "text": "Niech krzyczą z radości i weselą się ci, którzy pragną mojej sprawiedliwości, i niech mówią nieustannie: „Wielki niech będzie PAN, który ma upodobanie w pokoju Swojego sługi!”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.27"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ]
+    },
+    {
+      "id": "PSA.35.28",
+      "number": 28,
+      "text": "A mój język będzie opowiadał Twoją sprawiedliwość i przez cały dzień Twoją chwałę!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.35.28"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.35.1-28"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.35.0",
+      "verseId": "PSA.35.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לְדָוִד",
+      "transliteration": "lədāwid",
+      "literalGloss": "do Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.1",
+      "verseId": "PSA.35.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "רִיבָה יְהוָה אֶת יְרִיבַי לְחַם אֶת לֹחֲמָי",
+      "transliteration": "rîvâ YHWH ’et yərîvay ləḥam ’et lōḥămāy",
+      "literalGloss": "spierać się/bronić sprawy · JHWH (PAN) · (dopełnienie) · przeciwnik/oskarżyciel · walczyć · (dopełnienie) · walczyć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.2",
+      "verseId": "PSA.35.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הַחֲזֵק מָגֵן וְצִנָּה וְקוּמָה בְּעֶזְרָתִי",
+      "transliteration": "haḥăzēq māgēn wəṣinâ wəqûmâ bə‘ezrātî",
+      "literalGloss": "umacniać · tarcza · i wielka tarcza · i wstać · w pomoc/ratunek",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.3",
+      "verseId": "PSA.35.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְהָרֵק חֲנִית וּסְגֹר לִקְרַאת רֹדְפָי אֱמֹר לְנַפְשִׁי יְשֻׁעָתֵךְ אָנִי",
+      "transliteration": "wəhārēq ḥănît ûsəgōr liqrat rōdəfāy ’ĕmōr lənafšî yəšu‘ātēḵ ’ānî",
+      "literalGloss": "i wyrzucić/wydobyć · włócznia · i zamknąć/wydać · do naprzeciw/spotkać · ścigać · mówić/rzec · do dusza/życie · zbawienie/wybawienie · ja",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.4",
+      "verseId": "PSA.35.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יֵבֹשׁוּ וְיִכָּלְמוּ מְבַקְשֵׁי נַפְשִׁי יִסֹּגוּ אָחוֹר וְיַחְפְּרוּ חֹשְׁבֵי רָעָתִי",
+      "transliteration": "yēvōšû wəyikāləmû məvaqšê nafšî yisōgû ’āḥôr wəyaḥpərû ḥōšəvê rā‘ātî",
+      "literalGloss": "zawstydzić się · i zostać zawstydzonym · szukać · dusza/życie · cofnąć się/odstąpić · wstecz/tył · i zostać pohańbionym · myśleć/zaliczyć · zło/zły",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.5",
+      "verseId": "PSA.35.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִהְיוּ כְּמֹץ לִפְנֵי רוּחַ וּמַלְאַךְ יְהוָה דּוֹחֶה",
+      "transliteration": "yihyû kəmōṣ lifnê rûaḥ ûmal’aḵ YHWH dôḥeh",
+      "literalGloss": "być/stać się · jak plewa · do oblicze/przed · duch/wiatr · i anioł/posłaniec · JHWH (PAN) · popychać/powalać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.6",
+      "verseId": "PSA.35.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהִי דַרְכָּם חֹשֶׁךְ וַחֲלַקְלַקּוֹת וּמַלְאַךְ יְהוָה רֹדְפָם",
+      "transliteration": "yəhî darkām ḥōšeḵ waḥălaqlaqôt ûmal’aḵ YHWH rōdəfām",
+      "literalGloss": "być/stać się · droga · ciemność · i śliskie miejsce · i anioł/posłaniec · JHWH (PAN) · ścigać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.7",
+      "verseId": "PSA.35.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי חִנָּם טָמְנוּ לִי שַׁחַת רִשְׁתָּם חִנָּם חָפְרוּ לְנַפְשִׁי",
+      "transliteration": "kî ḥinām ṭāmənû lî šaḥat rištām ḥinām ḥāfərû lənafšî",
+      "literalGloss": "bo/że/gdy · bez powodu/darmo · ukryć/zastawić · do · dół/zepsucie · sieć · bez powodu/darmo · wykopać · do dusza/życie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.8",
+      "verseId": "PSA.35.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תְּבוֹאֵהוּ שׁוֹאָה לֹא יֵדָע וְרִשְׁתּוֹ אֲשֶׁר טָמַן תִּלְכְּדוֹ בְּשׁוֹאָה יִפָּל בָּהּ",
+      "transliteration": "təvô’ēhû šô’â lō yēdā‘ wərištô ’ăšer ṭāman tilkədô bəšô’â yipāl bāh",
+      "literalGloss": "wchodzić/przychodzić · zagłada/burza · nie · wiedzieć/poznać · i sieć · który/że · ukryć/zastawić · zdobyć · w zagłada/burza · upaść · w",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.9",
+      "verseId": "PSA.35.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְנַפְשִׁי תָּגִיל בַּיהוָה תָּשִׂישׂ בִּישׁוּעָתוֹ",
+      "transliteration": "wənafšî tāgîl ba-YHWH tāśîś bîšû‘ātô",
+      "literalGloss": "i dusza/życie · weselić się/radować · w JHWH (PAN) · radować się · w zbawienie/wybawienie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.10",
+      "verseId": "PSA.35.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כָּל עַצְמוֹתַי תֹּאמַרְנָה יְהוָה מִי כָמוֹךָ מַצִּיל עָנִי מֵחָזָק מִמֶּנּוּ וְעָנִי וְאֶבְיוֹן מִגֹּזְלוֹ",
+      "transliteration": "kāl ‘aṣmôtay tōmarnâ YHWH mî ḵāmôḵā maṣîl ‘ānî mēḥāzāq mimenû wə‘ānî wə’evyôn migōzəlô",
+      "literalGloss": "wszystko/każdy · kość · mówić/rzec · JHWH (PAN) · kto? · jak · ratować · ubogi/uciśniony · z mocny/silny · z/od · i ubogi/uciśniony · i ubogi/potrzebujący · z rabować/łupić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.11",
+      "verseId": "PSA.35.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְקוּמוּן עֵדֵי חָמָס אֲשֶׁר לֹא יָדַעְתִּי יִשְׁאָלוּנִי",
+      "transliteration": "yəqûmûn ‘ēdê ḥāmās ’ăšer lō yāda‘tî yiš’ālûnî",
+      "literalGloss": "wstać · świadek · przemoc/bezprawie · który/że · nie · wiedzieć/poznać · pytać/prosić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.12",
+      "verseId": "PSA.35.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְשַׁלְּמוּנִי רָעָה תַּחַת טוֹבָה שְׁכוֹל לְנַפְשִׁי",
+      "transliteration": "yəšaləmûnî rā‘â taḥat ṭôvâ šəḵôl lənafšî",
+      "literalGloss": "oddać/zapłacić · zło/zły · pod/zamiast · dobry · osierocenie/strata · do dusza/życie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.13",
+      "verseId": "PSA.35.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַאֲנִי בַּחֲלוֹתָם לְבוּשִׁי שָׂק עִנֵּיתִי בַצּוֹם נַפְשִׁי וּתְפִלָּתִי עַל חֵיקִי תָשׁוּב",
+      "transliteration": "wa’ănî baḥălôtām ləvûšî śāq ‘inêtî vaṣôm nafšî ûtəfilātî ‘al ḥêqî tāšûv",
+      "literalGloss": "i ja · w chorować · odzienie/szata · wór żałobny · gnębić/upokorzyć · w post · dusza/życie · i modlitwa · na/nad · łono/pierś · wracać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.14",
+      "verseId": "PSA.35.14",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כְּרֵעַ כְּאָח לִי הִתְהַלָּכְתִּי כַּאֲבֶל אֵם קֹדֵר שַׁחוֹתִי",
+      "transliteration": "kərēa‘ kə’āḥ lî hithalāḵətî ka’ăvel ’ēm qōdēr šaḥôtî",
+      "literalGloss": "jak bliźni · jak brat · do · iść/chodzić · jak żałobnik/płaczący · matka · chodzić w żałobie · pochylić się/uniżyć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.15",
+      "verseId": "PSA.35.15",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וּבְצַלְעִי שָׂמְחוּ וְנֶאֱסָפוּ נֶאֶסְפוּ עָלַי נֵכִים וְלֹא יָדַעְתִּי קָרְעוּ וְלֹא דָמּוּ",
+      "transliteration": "ûvəṣal‘î śāməḥû wəne’ĕsāfû ne’esfû ‘ālay nēḵîm wəlō yāda‘tî qārə‘û wəlō dāmû",
+      "literalGloss": "i w upadek/potknięcie · radować się/cieszyć · i zebrać/zabrać · zebrać/zabrać · na/nad · nikczemny/szyderca · i nie · wiedzieć/poznać · rozdzierać · i nie · zamilknąć/uciszyć się",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.16",
+      "verseId": "PSA.35.16",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בְּחַנְפֵי לַעֲגֵי מָעוֹג חָרֹק עָלַי שִׁנֵּימוֹ",
+      "transliteration": "bəḥanfê la‘ăgê mā‘ôg ḥārōq ‘ālay šinêmô",
+      "literalGloss": "w bezbożny/obłudny · szyderca/drwiący · placek/uczta · zgrzytać zębami · na/nad · ząb",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.17",
+      "verseId": "PSA.35.17",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֲדֹנָי כַּמָּה תִּרְאֶה הָשִׁיבָה נַפְשִׁי מִשֹּׁאֵיהֶם מִכְּפִירִים יְחִידָתִי",
+      "transliteration": "’ădōnāy kamâ tir’eh hāšîvâ nafšî mišō’êhem mikəfîrîm yəḥîdātî",
+      "literalGloss": "Pan · jak co? · widzieć · wracać · dusza/życie · z zagłada/burza · z młody lew · jedyny/samotny",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.18",
+      "verseId": "PSA.35.18",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אוֹדְךָ בְּקָהָל רָב בְּעַם עָצוּם אֲהַלְלֶךָּ",
+      "transliteration": "’ôdəḵā bəqāhāl rāv bə‘am ‘āṣûm ’ăhallekā",
+      "literalGloss": "dziękować/wysławiać · w zgromadzenie · wielu/wielki · w lud · silny/szpon · chwalić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.19",
+      "verseId": "PSA.35.19",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַל יִשְׂמְחוּ לִי אֹיְבַי שֶׁקֶר שֹׂנְאַי חִנָּם יִקְרְצוּ עָיִן",
+      "transliteration": "’al yiśməḥû lî ’ōyəvay šeqer śōnə’ay ḥinām yiqrəṣû ‘āyin",
+      "literalGloss": "nie (zakaz) · radować się/cieszyć · do · wróg · kłamstwo · nienawidzić · bez powodu/darmo · mrugać oczami · oko",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.20",
+      "verseId": "PSA.35.20",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי לֹא שָׁלוֹם יְדַבֵּרוּ וְעַל רִגְעֵי אֶרֶץ דִּבְרֵי מִרְמוֹת יַחֲשֹׁבוּן",
+      "transliteration": "kî lō šālôm yədabērû wə‘al rig‘ê ’ereṣ divrê mirmôt yaḥăšōvûn",
+      "literalGloss": "bo/że/gdy · nie · pokój · mówić · i na/nad · spokojny/cichy · ziemia/kraj · słowo/sprawa · podstęp · myśleć/zaliczyć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.21",
+      "verseId": "PSA.35.21",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַיַּרְחִיבוּ עָלַי פִּיהֶם אָמְרוּ הֶאָח הֶאָח רָאֲתָה עֵינֵינוּ",
+      "transliteration": "wayarḥîvû ‘ālay pîhem ’āmərû he’āḥ he’āḥ rā’ătâ ‘ênênû",
+      "literalGloss": "i rozszerzyć/otworzyć szeroko · na/nad · usta · mówić/rzec · aha!/hej! · aha!/hej! · widzieć · oko",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.22",
+      "verseId": "PSA.35.22",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "רָאִיתָה יְהוָה אַל תֶּחֱרַשׁ אֲדֹנָי אֲל תִּרְחַק מִמֶּנִּי",
+      "transliteration": "rā’îtâ YHWH ’al teḥĕraš ’ădōnāy ’ăl tirḥaq mimenî",
+      "literalGloss": "widzieć · JHWH (PAN) · nie (zakaz) · milczeć/być głuchym · Pan · nie (zakaz) · oddalić się · z/od",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.23",
+      "verseId": "PSA.35.23",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הָעִירָה וְהָקִיצָה לְמִשְׁפָּטִי אֱלֹהַי וַאדֹנָי לְרִיבִי",
+      "transliteration": "hā‘îrâ wəhāqîṣâ ləmišpāṭî ’ĕlōhay wadōnāy lərîvî",
+      "literalGloss": "pobudzić · i obudzić się · do sąd/prawo · Bóg · i Pan · do spór/proces",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.24",
+      "verseId": "PSA.35.24",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שָׁפְטֵנִי כְצִדְקְךָ יְהוָה אֱלֹהָי וְאַל יִשְׂמְחוּ לִי",
+      "transliteration": "šāfəṭēnî ḵəṣidqəḵā YHWH ’ĕlōhāy wə’al yiśməḥû lî",
+      "literalGloss": "sądzić · jak sprawiedliwość · JHWH (PAN) · Bóg · i nie (zakaz) · radować się/cieszyć · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.25",
+      "verseId": "PSA.35.25",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַל יֹאמְרוּ בְלִבָּם הֶאָח נַפְשֵׁנוּ אַל יֹאמְרוּ בִּלַּעֲנוּהוּ",
+      "transliteration": "’al yōmərû vəlibām he’āḥ nafšēnû ’al yōmərû bila‘ănûhû",
+      "literalGloss": "nie (zakaz) · mówić/rzec · w serce · aha!/hej! · dusza/życie · nie (zakaz) · mówić/rzec · pochłonąć/połknąć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.26",
+      "verseId": "PSA.35.26",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יֵבֹשׁוּ וְיַחְפְּרוּ יַחְדָּו שְׂמֵחֵי רָעָתִי יִלְבְּשׁוּ בֹשֶׁת וּכְלִמָּה הַמַּגְדִּילִים עָלָי",
+      "transliteration": "yēvōšû wəyaḥpərû yaḥdāw śəmēḥê rā‘ātî yilbəšû vōšet ûḵəlimâ hamagdîlîm ‘ālāy",
+      "literalGloss": "zawstydzić się · i zostać pohańbionym · razem · radujący się · zło/zły · ubrać · wstyd/hańba · i hańba/zniewaga · wywyższać/uwielbiać · na/nad",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.27",
+      "verseId": "PSA.35.27",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יָרֹנּוּ וְיִשְׂמְחוּ חֲפֵצֵי צִדְקִי וְיֹאמְרוּ תָמִיד יִגְדַּל יְהוָה הֶחָפֵץ שְׁלוֹם עַבְדּוֹ",
+      "transliteration": "yārōnû wəyiśməḥû ḥăfēṣê ṣidqî wəyōmərû tāmîd yigdal YHWH heḥāfēṣ šəlôm ‘avdô",
+      "literalGloss": "śpiewać radośnie · i radować się/cieszyć · mający upodobanie · sprawiedliwość · i mówić/rzec · nieustannie · wywyższać/uwielbiać · JHWH (PAN) · mający upodobanie · pokój · sługa",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.35.28",
+      "verseId": "PSA.35.28",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וּלְשׁוֹנִי תֶּהְגֶּה צִדְקֶךָ כָּל הַיּוֹם תְּהִלָּתֶךָ",
+      "transliteration": "ûləšônî tehgeh ṣidqeḵā kāl hayôm təhilāteḵā",
+      "literalGloss": "i język · rozmyślać/wypowiadać · sprawiedliwość · wszystko/każdy · dzień · chwała/pieśń chwały",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa35.yeshuatech",
+      "term": "אֱמֹר לְנַפְשִׁי יְשֻׁעָתֵךְ אָנִי (’ĕmōr lənafšî yəšu‘ātēḵ ’ānî)",
+      "verseRefs": [
+        "PSA.35.3"
+      ],
+      "summary": "Po dramatycznych obrazach tarczy i włóczni centrum prośby okazuje się osobiste słowo Boga skierowane wprost do duszy: „Ja jestem twoim zbawieniem” — pewność relacji, nie własnej zemsty.",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "study.psa35.chinnam",
+      "term": "חִנָּם (ḥinnām — bez powodu)",
+      "verseRefs": [
+        "PSA.35.7",
+        "PSA.35.19"
+      ],
+      "summary": "Dwukrotne użycie „bez powodu” w w. 7 i „nienawidzą mnie bez powodu” w w. 19 odsłania bezsensowność zła wymierzonego przeciw niewinnemu, co Ewangelia Jana (J 15,25) odczytuje w świetle odrzucenia Mesjasza.",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.35.3.segor",
+      "verseId": "PSA.35.3",
+      "title": "Ps 35,3: WLC וּסְגֹר — czasownik „zagrodź drogę” vs rzeczownik „topór bojowy / oszczep”",
+      "note": "Tradycja masorecka i LXX (σύγκλεισον) rozumieją וּסְגֹר jako tryb rozkazujący od סָגַר („zamknij / zagrodź drogę”); część współczesnych leksykografów rozważa nazwę broni (səgōr)."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.35.1-28",
+      "verseRange": "1–28",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Gdy doświadczasz niesprawiedliwości lub niewdzięczności, czy oddajesz sąd w ręce PANA, zamiast samemu sięgać po odwet?",
+      "guidance": "Psalm 35 uczy, że wolno przynieść Bogu cały ból krzywdy i zdrady — właśnie po to, by nie brać zemsty w swoje ręce, lecz zaufać Temu, który ma upodobanie w pokoju Swojego sługi.",
+      "prayerFocus": "PANIE, Ty widzisz każdą niesprawiedliwość. Powiedz dziś mojej duszy: „Ja jestem twoim zbawieniem”, i zachowaj moje serce od goryczy."
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.35.1",
+      "text": "Nagłówek masorecki: „Dawida”. Psalm łączy język sali sądowej („spieraj się”, „świadkowie”, „sąd”) z wołaniem o Bożą obronę."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "verseId": "PSA.35.3",
+      "text": "Hebrajskie וּסְגֹר może oznaczać czasownik „zagrodź drogę / zamknij przejście” (od סָגַר) albo nazwę broni (topór bojowy / oszczep, por. gr. σάγαρις)."
+    },
+    {
+      "id": "fn.3",
+      "number": 3,
+      "verseId": "PSA.35.19",
+      "text": "Słowa „nienawidzą mnie bez powodu” (שֹׂנְאַי חִנָּם) odnosi do Siebie Jezus w J 15,25 (por. także Ps 69,5)."
+    }
+  ]
+}

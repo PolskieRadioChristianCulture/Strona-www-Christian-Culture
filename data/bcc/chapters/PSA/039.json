@@ -1,0 +1,433 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 39",
+  "chapter": 39,
+  "chapterTitle": "Psalm 39",
+  "expectedVerseCount": 13,
+  "edition": "bcc-pl",
+  "revision": "0.7.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-010"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.7.0 (Księga I Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-010, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór, dla Jedutuna. Psalm Dawida.",
+    "hebrewFocus": "לַמְנַצֵּחַ לִידוּתוּן מִזְמוֹר לְדָוִד",
+    "transliteration": "lamnaṣēaḥ lîdûtûn mizmôr lədāwid",
+    "literalGloss": "do prowadzący chór · do Jedutun · psalm/pieśń · do Dawid",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb; Ketiv לידיתון / Qere לִידוּתוּן)."
+  },
+  "pericopes": [
+    {
+      "title": "Walka o milczenie i kruchość ludzkich dni",
+      "startVerse": 1,
+      "endVerse": 6
+    },
+    {
+      "title": "Moja nadzieja jest w Tobie — modlitwa przybysza",
+      "startVerse": 7,
+      "endVerse": 13
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.39.1",
+      "number": 1,
+      "text": "Powiedziałem sobie: „Będę strzegł moich dróg, abym nie zgrzeszył językiem; nałożę wędzidło na moje usta, dopóki niegodziwy jest przede mną”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.39.1"
+      ],
+      "variants": [
+        "variant.PSA.39.0.jeduthun"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.39.1-13"
+      ],
+      "pericope": "Walka o milczenie i kruchość ludzkich dni",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.39.2",
+      "number": 2,
+      "text": "Zamilkłem w zupełnej ciszy, powstrzymywałem się nawet od słów dobrych — a mój ból się wzburzył.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.39.2"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.39.1-13"
+      ]
+    },
+    {
+      "id": "PSA.39.3",
+      "number": 3,
+      "text": "Rozgrzało się moje serce w moim wnętrzu; w moim rozmyślaniu zapłonął ogień i przemówiłem moim językiem:",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.39.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.39.1-13"
+      ]
+    },
+    {
+      "id": "PSA.39.4",
+      "number": 4,
+      "text": "„PANIE, daj mi poznać mój kres i jaka jest miara moich dni — niech wiem, jak bardzo jestem przemijający!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.39.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.39.1-13"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.39.5",
+      "number": 5,
+      "text": "Oto na szerokość kilku dłoni wymierzyłeś moje dni, a długość mojego życia jest jak nic przed Tobą! Zaprawdę, tylko tchnieniem marności jest każdy człowiek, choćby stał mocno! Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.39.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa39.hevel_tochalet"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.39.1-13"
+      ],
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.39.6",
+      "number": 6,
+      "text": "Zaprawdę, jak cień przechodzi człowiek; zaprawdę, na próżno się niepokoją — gromadzi skarby, a nie wie, kto je zbierze!”",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.39.6"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.39.1-13"
+      ]
+    },
+    {
+      "id": "PSA.39.7",
+      "number": 7,
+      "text": "A teraz — czego wyczekuję, Panie? Moja nadzieja jest w Tobie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.39.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa39.hevel_tochalet"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.39.1-13"
+      ],
+      "pericope": "Moja nadzieja jest w Tobie — modlitwa przybysza",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.39.8",
+      "number": 8,
+      "text": "Wyrwij mnie ze wszystkich moich występków, nie czyń mnie pośmiewiskiem głupca!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.39.8"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.39.1-13"
+      ]
+    },
+    {
+      "id": "PSA.39.9",
+      "number": 9,
+      "text": "Zamilkłem, nie otwieram moich ust, bo to Ty uczyniłeś.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.39.9"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.39.1-13"
+      ]
+    },
+    {
+      "id": "PSA.39.10",
+      "number": 10,
+      "text": "Zdejmij ze mnie Twój cios — ginę od uderzenia Twojej ręki!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.39.10"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.39.1-13"
+      ]
+    },
+    {
+      "id": "PSA.39.11",
+      "number": 11,
+      "text": "Napomnieniami za winę karcisz człowieka i jak mól niszczysz to, co w nim cenne; zaprawdę, tylko tchnieniem marności jest każdy człowiek! Sela.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.39.11"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.39.1-13"
+      ]
+    },
+    {
+      "id": "PSA.39.12",
+      "number": 12,
+      "text": "Wysłuchaj mojej modlitwy, PANIE, i nakłoń ucha na mój krzyk o pomoc; nie milcz wobec moich łez! Bo jestem u Ciebie przybyszem, osiedleńcem jak wszyscy moi ojcowie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.39.12"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa39.hevel_tochalet"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.39.1-13"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.39.13",
+      "number": 13,
+      "text": "Odwróć ode mnie surowe spojrzenie, abym odetchnął, zanim odejdę i już mnie nie będzie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.39.13"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.39.1-13"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.39.0",
+      "verseId": "PSA.39.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ לִידוּתוּן מִזְמוֹר לְדָוִד",
+      "transliteration": "lamnaṣēaḥ lîdûtûn mizmôr lədāwid",
+      "literalGloss": "do prowadzący chór · do Jedutun · psalm/pieśń · do Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.39.1",
+      "verseId": "PSA.39.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אָמַרְתִּי אֶשְׁמְרָה דְרָכַי מֵחֲטוֹא בִלְשׁוֹנִי אֶשְׁמְרָה לְפִי מַחְסוֹם בְּעֹד רָשָׁע לְנֶגְדִּי",
+      "transliteration": "’āmartî ’ešmərâ dərāḵay mēḥăṭô vilšônî ’ešmərâ ləfî maḥsôm bə‘ōd rāšā‘ lənegdî",
+      "literalGloss": "mówić/rzec · strzec · droga · z grzeszyć · w język · strzec · do usta · wędzidło/kaganiec · w aż do · bezbożny · do przed",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.39.2",
+      "verseId": "PSA.39.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "נֶאֱלַמְתִּי דוּמִיָּה הֶחֱשֵׁיתִי מִטּוֹב וּכְאֵבִי נֶעְכָּר",
+      "transliteration": "ne’ĕlamtî dûmiyâ heḥĕšêtî miṭôv ûḵə’ēvî ne‘kār",
+      "literalGloss": "zamilknąć/oniemieć · cisza/ukojenie · milczeć/uciszyć się · z dobry · i ból/cierpienie · wzburzyć się/zmącić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.39.3",
+      "verseId": "PSA.39.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "חַם לִבִּי בְּקִרְבִּי בַּהֲגִיגִי תִבְעַר אֵשׁ דִּבַּרְתִּי בִּלְשׁוֹנִי",
+      "transliteration": "ḥam libî bəqirbî bahăgîgî tiv‘ar ’ēš dibartî bilšônî",
+      "literalGloss": "rozgrzać się/zapłonąć · serce · w wnętrze · w westchnienie/szept · płonąć/zapalić się · ogień · mówić · w język",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.39.4",
+      "verseId": "PSA.39.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הוֹדִיעֵנִי יְהוָה קִצִּי וּמִדַּת יָמַי מַה הִיא אֵדְעָה מֶה חָדֵל אָנִי",
+      "transliteration": "hôdî‘ēnî YHWH qiṣî ûmidat yāmay ma hî ’ēdə‘â meh ḥādēl ’ānî",
+      "literalGloss": "wiedzieć/poznać · JHWH (PAN) · kres/koniec · i miara · dzień · co? · on/ona/to · wiedzieć/poznać · co? · przemijający/kruchy · ja",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.39.5",
+      "verseId": "PSA.39.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הִנֵּה טְפָחוֹת נָתַתָּה יָמַי וְחֶלְדִּי כְאַיִן נֶגְדֶּךָ אַךְ כָּל הֶבֶל כָּל אָדָם נִצָּב סֶלָה",
+      "transliteration": "hinēh ṭəfāḥôt nātatâ yāmay wəḥeldî ḵə’ayin negdeḵā ’aḵ kāl hevel kāl ’ādām niṣāv selâ",
+      "literalGloss": "oto · dłoń (miara) · dawać · dzień · i przemijający świat/wiek · jak nie ma · przed · zaiste/tylko · wszystko/każdy · marność/tchnienie · wszystko/każdy · człowiek (Adam) · stać · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.39.6",
+      "verseId": "PSA.39.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַךְ בְּצֶלֶם יִתְהַלֶּךְ אִישׁ אַךְ הֶבֶל יֶהֱמָיוּן יִצְבֹּר וְלֹא יֵדַע מִי אֹסְפָם",
+      "transliteration": "’aḵ bəṣelem yithaleḵ ’îš ’aḵ hevel yehĕmāyûn yiṣbōr wəlō yēda‘ mî ’ōsəfām",
+      "literalGloss": "zaiste/tylko · w obraz · iść/chodzić · mąż/człowiek · zaiste/tylko · marność/tchnienie · burzyć się/szumieć · gromadzić · i nie · wiedzieć/poznać · kto? · zebrać/zabrać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.39.7",
+      "verseId": "PSA.39.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְעַתָּה מַה קִּוִּיתִי אֲדֹנָי תּוֹחַלְתִּי לְךָ הִיא",
+      "transliteration": "wə‘atâ ma qiwîtî ’ădōnāy tôḥaltî ləḵā hî",
+      "literalGloss": "i teraz · co? · czekać · Pan · nadzieja · do · on/ona/to",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.39.8",
+      "verseId": "PSA.39.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִכָּל פְּשָׁעַי הַצִּילֵנִי חֶרְפַּת נָבָל אַל תְּשִׂימֵנִי",
+      "transliteration": "mikāl pəšā‘ay haṣîlēnî ḥerpat nāvāl ’al təśîmēnî",
+      "literalGloss": "z wszystko/każdy · występek · ratować · zniewaga/hańba · głupiec · nie (zakaz) · kłaść/ustanowić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.39.9",
+      "verseId": "PSA.39.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "נֶאֱלַמְתִּי לֹא אֶפְתַּח פִּי כִּי אַתָּה עָשִׂיתָ",
+      "transliteration": "ne’ĕlamtî lō ’eftaḥ pî kî ’atâ ‘āśîtā",
+      "literalGloss": "zamilknąć/oniemieć · nie · otworzyć · usta · bo/że/gdy · ty · czynić/robić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.39.10",
+      "verseId": "PSA.39.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הָסֵר מֵעָלַי נִגְעֶךָ מִתִּגְרַת יָדְךָ אֲנִי כָלִיתִי",
+      "transliteration": "hāsēr mē‘ālay nig‘eḵā mitigrat yādəḵā ’ănî ḵālîtî",
+      "literalGloss": "odstąpić · z na/nad · cios/plaga · z cios/uderzenie · ręka · ja · dokończyć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.39.11",
+      "verseId": "PSA.39.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בְּתוֹכָחוֹת עַל עָוֺן יִסַּרְתָּ אִישׁ וַתֶּמֶס כָּעָשׁ חֲמוּדוֹ אַךְ הֶבֶל כָּל אָדָם סֶלָה",
+      "transliteration": "bətôḵāḥôt ‘al ‘āwōn yisartā ’îš watemes kā‘āš ḥămûdô ’aḵ hevel kāl ’ādām selâ",
+      "literalGloss": "w napomnienie/kara · na/nad · nieprawość/wina · pouczyć/skarcić · mąż/człowiek · i roztopić/rozpuścić · jak mól · pożądać/cenić · zaiste/tylko · marność/tchnienie · wszystko/każdy · człowiek (Adam) · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.39.12",
+      "verseId": "PSA.39.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שִׁמְעָה תְפִלָּתִי יְהוָה וְשַׁוְעָתִי הַאֲזִינָה אֶל דִּמְעָתִי אַל תֶּחֱרַשׁ כִּי גֵר אָנֹכִי עִמָּךְ תּוֹשָׁב כְּכָל אֲבוֹתָי",
+      "transliteration": "šim‘â təfilātî YHWH wəšaw‘ātî ha’ăzînâ ’el dim‘ātî ’al teḥĕraš kî gēr ’ānōḵî ‘imāḵ tôšāv kəḵāl ’ăvôtāy",
+      "literalGloss": "słuchać/słyszeć · modlitwa · JHWH (PAN) · i krzyk o pomoc · nakłonić ucha · do/ku · łza · nie (zakaz) · milczeć/być głuchym · bo/że/gdy · przybysz · ja · z/u · przybysz/osiedleniec · jak wszystko/każdy · ojciec",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.39.13",
+      "verseId": "PSA.39.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הָשַׁע מִמֶּנִּי וְאַבְלִיגָה בְּטֶרֶם אֵלֵךְ וְאֵינֶנִּי",
+      "transliteration": "hāša‘ mimenî wə’avlîgâ bəṭerem ’ēlēḵ wə’ênenî",
+      "literalGloss": "odwrócić wzrok · z/od · i rozjaśnić się/odetchnąć · w zanim · iść/chodzić · i nie ma",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa39.hevel_tochalet",
+      "term": "הֶבֶל · תּוֹחַלְתִּי לְךָ הִיא (hevel · tôḥaltî ləḵā hî’)",
+      "verseRefs": [
+        "PSA.39.5",
+        "PSA.39.7",
+        "PSA.39.12"
+      ],
+      "summary": "Świadomość przemijania (hevel) nie prowadzi psalmisty do cynizmu, lecz oczyszcza serce z pogoni za gromadzeniem (w. 6) i kieruje wzrok ku jedynemu stałemu punktowi: „Moja nadzieja jest w Tobie” (w. 7).",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.39.0.jeduthun",
+      "verseId": "PSA.39.1",
+      "title": "Nagłówek Ps 39 (MT 39,1): WLC Ketiv לידיתון vs Qere לִידוּתוּן",
+      "note": "W oficjalnym korpusie openscriptures/morphhb WLC nagłówek ma Ketiv לידיתון („Jeditun”) oraz Qere לִידוּתוּן („Jedutun”); forma Qere odpowiada pisowni imienia w 1 Krn 25,1 i Ps 62,1; 77,1."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.39.1-13",
+      "verseRange": "1–13",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Gdy pamiętasz o kruchości ludzkich dni, co dziś naprawdę ma wartość — i w kim pokładasz swoją nadzieję?",
+      "guidance": "Psalm 39 uczy uczciwej pokory wobec czasu: jesteśmy na ziemi gośćmi i pielgrzymami u Boga. Ta prawda nie odbiera sensu życiu, lecz uwalnia od gonitwy za tym, co przemija.",
+      "prayerFocus": "Panie, moja nadzieja jest w Tobie. Usłysz mój głos, nie milcz wobec moich łez i naucz mnie mądrze przeżywać każdy dany mi dzień."
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.39.1",
+      "text": "Nagłówek masorecki zawiera zapis Ketiv/Qere: Ketiv לידיתון vs Qere לִידוּתוּן („dla Jedutuna” — jednego z głównych lewickich kierowników muzycznych za czasów Dawida, por. 1 Krn 16,41; 25,1)."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "verseId": "PSA.39.5",
+      "text": "Hebrajskie הֶבֶל (hevel — „para, tchnienie, ulotna marność”, znane też z Księgi Kaznodziei) powraca w Psalmie 39 trzykrotnie (w. 5, 6, 11), uwydatniając kruchość ludzkiego życia wobec wieczności Boga."
+    }
+  ]
+}

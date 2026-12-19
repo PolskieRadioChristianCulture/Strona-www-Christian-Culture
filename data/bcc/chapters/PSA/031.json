@@ -1,0 +1,717 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 31",
+  "chapter": 31,
+  "chapterTitle": "Psalm 31",
+  "expectedVerseCount": 24,
+  "edition": "bcc-pl",
+  "revision": "0.7.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-010"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.7.0 (Księga I Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-010, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Psalm Dawida.",
+    "hebrewFocus": "לַמְנַצֵּחַ מִזְמוֹר לְדָוִד",
+    "transliteration": "lamnaṣēaḥ mizmôr lədāwid",
+    "literalGloss": "do prowadzący chór · psalm/pieśń · do Dawid",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "W Twoje ręce powierzam mojego ducha",
+      "startVerse": 1,
+      "endVerse": 8
+    },
+    {
+      "title": "Skarga pośród udręki i ufność w Boży czas",
+      "startVerse": 9,
+      "endVerse": 18
+    },
+    {
+      "title": "Wielka dobroć PANA i wezwanie do męstwa",
+      "startVerse": 19,
+      "endVerse": 24
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.31.1",
+      "number": 1,
+      "text": "W Tobie, PANIE, szukam schronienia — niech nigdy nie doznam wstydu! W Twojej sprawiedliwości ocal mnie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.31.1"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.31.1-24"
+      ],
+      "pericope": "W Twoje ręce powierzam mojego ducha",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.31.2",
+      "number": 2,
+      "text": "Nakłoń ku mnie Swojego ucha, pośpiesznie mnie wyrwij! Bądź dla mnie skałą ucieczki, domem warownym, aby mnie wybawić!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.31.2"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.31.1-24"
+      ]
+    },
+    {
+      "id": "PSA.31.3",
+      "number": 3,
+      "text": "Bo Ty jesteś moją skałą i moją twierdzą; ze względu na Twoje imię prowadź mnie i kieruj mną!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.31.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.31.1-24"
+      ]
+    },
+    {
+      "id": "PSA.31.4",
+      "number": 4,
+      "text": "Wyprowadź mnie z sieci, którą ukryli przeciwko mnie, bo Ty jesteś moją ucieczką!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.31.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.31.1-24"
+      ]
+    },
+    {
+      "id": "PSA.31.5",
+      "number": 5,
+      "text": "W Twoje ręce powierzam mojego ducha — odkupiłeś mnie, PANIE, Boże prawdy!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.31.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa31.afqid_ruchi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.31.1-24"
+      ],
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.31.6",
+      "number": 6,
+      "text": "Znienawidziłem tych, którzy trzymają się marnych złudzeń; ja zaś zaufałem PANU.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.31.6"
+      ],
+      "variants": [
+        "variant.PSA.31.6.sane"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.31.1-24"
+      ]
+    },
+    {
+      "id": "PSA.31.7",
+      "number": 7,
+      "text": "Będę się weselił i radował z Twojej wiernej miłości, bo wejrzałeś na moją niedolę i poznałeś udręki mojej duszy.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.31.7"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.31.1-24"
+      ]
+    },
+    {
+      "id": "PSA.31.8",
+      "number": 8,
+      "text": "Nie wydałeś mnie w rękę wroga, lecz postawiłeś moje stopy na szerokiej przestrzeni.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.31.8"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.31.1-24"
+      ]
+    },
+    {
+      "id": "PSA.31.9",
+      "number": 9,
+      "text": "Zmiłuj się nade mną, PANIE, bo ogarnia mnie ucisk! Zmętniało od zgryzoty moje oko, moja dusza i moje wnętrze.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.31.9"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.31.1-24"
+      ],
+      "pericope": "Skarga pośród udręki i ufność w Boży czas",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.31.10",
+      "number": 10,
+      "text": "Bo w smutku trawią się moje dni, a moje lata we wzdychaniu; załamała się moja siła przez moją winę i wyschły moje kości.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.31.10"
+      ],
+      "variants": [
+        "variant.PSA.31.10.awoni"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.31.1-24"
+      ]
+    },
+    {
+      "id": "PSA.31.11",
+      "number": 11,
+      "text": "Wobec wszystkich moich przeciwników stałem się pośmiewiskiem, a najbardziej dla moich sąsiadów, i postrachem dla znajomych; ci, którzy widzą mnie na ulicy, uciekają przede mną.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.31.11"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.31.1-24"
+      ]
+    },
+    {
+      "id": "PSA.31.12",
+      "number": 12,
+      "text": "Zostałem zapomniany jak zmarły, wykreślony z serca; stałem się jak rozbite naczynie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.31.12"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.31.1-24"
+      ]
+    },
+    {
+      "id": "PSA.31.13",
+      "number": 13,
+      "text": "Bo słyszę pomówienia wielu — groza dokoła! Gdy naradzają się razem przeciwko mnie, knują, jak zabrać moje życie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.31.13"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.31.1-24"
+      ]
+    },
+    {
+      "id": "PSA.31.14",
+      "number": 14,
+      "text": "Ja zaś Tobie zaufałem, PANIE; powiedziałem: „Ty jesteś moim Bogiem!”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.31.14"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.31.1-24"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.31.15",
+      "number": 15,
+      "text": "W Twoim ręku są moje czasy — wyrwij mnie z ręki moich wrogów i od tych, którzy mnie ścigają!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.31.15"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa31.ittotai"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.31.1-24"
+      ]
+    },
+    {
+      "id": "PSA.31.16",
+      "number": 16,
+      "text": "Rozjaśnij Swoje oblicze nad Twoim sługą; wybaw mnie w Twojej wiernej miłości!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.31.16"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.31.1-24"
+      ]
+    },
+    {
+      "id": "PSA.31.17",
+      "number": 17,
+      "text": "PANIE, niech nie doznam wstydu, bo Ciebie wzywam! Niech doznają wstydu niegodziwi, niech zamilkną w Szeolu!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.31.17"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.31.1-24"
+      ]
+    },
+    {
+      "id": "PSA.31.18",
+      "number": 18,
+      "text": "Niech oniemieją wargi kłamliwe, które mówią zuchwale przeciw sprawiedliwemu, z pychą i pogardą!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.31.18"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.31.1-24"
+      ]
+    },
+    {
+      "id": "PSA.31.19",
+      "number": 19,
+      "text": "Jakże wielka jest Twoja dobroć, którą zachowałeś dla bojących się Ciebie i okazałeś szukającym schronienia w Tobie na oczach synów ludzkich!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.31.19"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.31.1-24"
+      ],
+      "pericope": "Wielka dobroć PANA i wezwanie do męstwa",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.31.20",
+      "number": 20,
+      "text": "Ukrywasz ich w osłonie Swojego oblicza przed zmowami ludzi; chowasz ich w szałasie przed sporem języków.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.31.20"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.31.1-24"
+      ]
+    },
+    {
+      "id": "PSA.31.21",
+      "number": 21,
+      "text": "Błogosławiony niech będzie PAN, bo przedziwnie okazał mi Swoją wierną miłość w oblężonym mieście!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.31.21"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.31.1-24"
+      ]
+    },
+    {
+      "id": "PSA.31.22",
+      "number": 22,
+      "text": "Ja zaś powiedziałem w mojej trwodze: „Zostałem odcięty sprzed Twoich oczu!”. A jednak usłyszałeś głos moich błagań, gdy wołałem do Ciebie o pomoc.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.31.22"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.31.1-24"
+      ]
+    },
+    {
+      "id": "PSA.31.23",
+      "number": 23,
+      "text": "Miłujcie PANA, wszyscy Jego wierni! PAN strzeże wiernych, a z nawiązką odpłaca temu, kto postępuje wyniośle.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.31.23"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.31.1-24"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.31.24",
+      "number": 24,
+      "text": "Bądźcie mocni i niech umocni się wasze serce — wszyscy, którzy pokładacie nadzieję w PANU!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.31.24"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.31.1-24"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.31.0",
+      "verseId": "PSA.31.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ מִזְמוֹר לְדָוִד",
+      "transliteration": "lamnaṣēaḥ mizmôr lədāwid",
+      "literalGloss": "do prowadzący chór · psalm/pieśń · do Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.31.1",
+      "verseId": "PSA.31.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בְּךָ יְהוָה חָסִיתִי אַל אֵבוֹשָׁה לְעוֹלָם בְּצִדְקָתְךָ פַלְּטֵנִי",
+      "transliteration": "bəḵā YHWH ḥāsîtî ’al ’ēvôšâ lə‘ôlām bəṣidqātəḵā faləṭēnî",
+      "literalGloss": "w · JHWH (PAN) · szukać schronienia · nie (zakaz) · zawstydzić się · do wieczność/na wieki · w sprawiedliwość · wyrwać/ocalić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.31.2",
+      "verseId": "PSA.31.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הַטֵּה אֵלַי אָזְנְךָ מְהֵרָה הַצִּילֵנִי הֱיֵה לִי לְצוּר מָעוֹז לְבֵית מְצוּדוֹת לְהוֹשִׁיעֵנִי",
+      "transliteration": "haṭēh ’ēlay ’āzənəḵā məhērâ haṣîlēnî hĕyēh lî ləṣûr mā‘ôz ləvêt məṣûdôt ləhôšî‘ēnî",
+      "literalGloss": "wyciągnąć · do/ku · ucho · szybko/spiesznie · ratować · być/stać się · do · do skała · twierdza/warownia · do dom · twierdza/warownia · do wybawić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.31.3",
+      "verseId": "PSA.31.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי סַלְעִי וּמְצוּדָתִי אָתָּה וּלְמַעַן שִׁמְךָ תַּנְחֵנִי וּתְנַהֲלֵנִי",
+      "transliteration": "kî sal‘î ûməṣûdātî ’ātâ ûləma‘an šimḵā tanḥēnî ûtənahălēnî",
+      "literalGloss": "bo/że/gdy · skała · i twierdza/warownia · ty · i aby/ze względu na · imię · prowadzić · i prowadzić/kierować",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.31.4",
+      "verseId": "PSA.31.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תּוֹצִיאֵנִי מֵרֶשֶׁת זוּ טָמְנוּ לִי כִּי אַתָּה מָעוּזִּי",
+      "transliteration": "tôṣî’ēnî mērešet zû ṭāmənû lî kî ’atâ mā‘ûzî",
+      "literalGloss": "wychodzić · z sieć · który/ten · ukryć/zastawić · do · bo/że/gdy · ty · twierdza/warownia",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.31.5",
+      "verseId": "PSA.31.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בְּיָדְךָ אַפְקִיד רוּחִי פָּדִיתָה אוֹתִי יְהוָה אֵל אֱמֶת",
+      "transliteration": "bəyādəḵā ’afqîd rûḥî pādîtâ ’ôtî YHWH ’ēl ’ĕmet",
+      "literalGloss": "w ręka · nawiedzić/wyznaczyć · duch/wiatr · wykupić · (dopełnienie) · JHWH (PAN) · Bóg/bóg · prawda/wierność",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.31.6",
+      "verseId": "PSA.31.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שָׂנֵאתִי הַשֹּׁמְרִים הַבְלֵי שָׁוְא וַאֲנִי אֶל יְהוָה בָּטָחְתִּי",
+      "transliteration": "śānētî hašōmərîm havlê šāwə wa’ănî ’el YHWH bāṭāḥətî",
+      "literalGloss": "nienawidzić · strzec · marność/tchnienie · fałsz/marność · i ja · do/ku · JHWH (PAN) · ufać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.31.7",
+      "verseId": "PSA.31.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אָגִילָה וְאֶשְׂמְחָה בְּחַסְדֶּךָ אֲשֶׁר רָאִיתָ אֶת עָנְיִי יָדַעְתָּ בְּצָרוֹת נַפְשִׁי",
+      "transliteration": "’āgîlâ wə’eśməḥâ bəḥasdeḵā ’ăšer rā’îtā ’et ‘ānəyî yāda‘tā bəṣārôt nafšî",
+      "literalGloss": "weselić się/radować · i radować się/cieszyć · w łaska/miłosierdzie · który/że · widzieć · (dopełnienie) · niedola/utrapienie · wiedzieć/poznać · w ucisk · dusza/życie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.31.8",
+      "verseId": "PSA.31.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְלֹא הִסְגַּרְתַּנִי בְּיַד אוֹיֵב הֶעֱמַדְתָּ בַמֶּרְחָב רַגְלָי",
+      "transliteration": "wəlō hisgartanî bəyad ’ôyēv he‘ĕmadtā vamerḥāv raglāy",
+      "literalGloss": "i nie · zamknąć/wydać · w ręka · wróg · stać · w szeroka przestrzeń · noga",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.31.9",
+      "verseId": "PSA.31.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "חָנֵּנִי יְהוָה כִּי צַר לִי עָשְׁשָׁה בְכַעַס עֵינִי נַפְשִׁי וּבִטְנִי",
+      "transliteration": "ḥānēnî YHWH kî ṣar lî ‘āšəšâ vəḵa‘as ‘ênî nafšî ûviṭnî",
+      "literalGloss": "okazać łaskę · JHWH (PAN) · bo/że/gdy · ciemiężyć · do · zmętnieć/słabnąć · w zgryzota/gniew · oko · dusza/życie · i łono/brzuch",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.31.10",
+      "verseId": "PSA.31.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי כָלוּ בְיָגוֹן חַיַּי וּשְׁנוֹתַי בַּאֲנָחָה כָּשַׁל בַּעֲוֺנִי כֹחִי וַעֲצָמַי עָשֵׁשׁוּ",
+      "transliteration": "kî ḵālû vəyāgôn ḥayay ûšənôtay ba’ănāḥâ kāšal ba‘ăwōnî ḵōḥî wa‘ăṣāmay ‘āšēšû",
+      "literalGloss": "bo/że/gdy · dokończyć · w smutek/zgryzota · żywy/życie · i rok · w westchnienie/jęk · potknąć się/upaść · w nieprawość/wina · siła/moc · i kość · zmętnieć/słabnąć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.31.11",
+      "verseId": "PSA.31.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִכָּל צֹרְרַי הָיִיתִי חֶרְפָּה וְלִשֲׁכֵנַי מְאֹד וּפַחַד לִמְיֻדָּעָי רֹאַי בַּחוּץ נָדְדוּ מִמֶּנִּי",
+      "transliteration": "mikāl ṣōrəray hāyîtî ḥerpâ wəlišăḵēnay mə’ōd ûfaḥad limyudā‘āy rō’ay baḥûṣ nādədû mimenî",
+      "literalGloss": "z wszystko/każdy · ciemiężyć · być/stać się · zniewaga/hańba · i do sąsiad · bardzo · i lęk/groza · do wiedzieć/poznać · widzieć · w na zewnątrz · uciekać/pierchać · z/od",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.31.12",
+      "verseId": "PSA.31.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "נִשְׁכַּחְתִּי כְּמֵת מִלֵּב הָיִיתִי כִּכְלִי אֹבֵד",
+      "transliteration": "niškaḥtî kəmēt milēv hāyîtî kiḵlî ’ōvēd",
+      "literalGloss": "zapomnieć · jak umrzeć · z serce · być/stać się · jak naczynie/sprzęt · ginąć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.31.13",
+      "verseId": "PSA.31.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי שָׁמַעְתִּי דִּבַּת רַבִּים מָגוֹר מִסָּבִיב בְּהִוָּסְדָם יַחַד עָלַי לָקַחַת נַפְשִׁי זָמָמוּ",
+      "transliteration": "kî šāma‘tî dibat rabîm māgôr misāvîv bəhiwāsədām yaḥad ‘ālay lāqaḥat nafšî zāmāmû",
+      "literalGloss": "bo/że/gdy · słuchać/słyszeć · oszczerstwo/pomówienie · wielu/wielki · groza/trwoga · z wokół · w ugruntować/naradzać się · razem · na/nad · do brać · dusza/życie · zamierzyć/postanowić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.31.14",
+      "verseId": "PSA.31.14",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַאֲנִי עָלֶיךָ בָטַחְתִּי יְהוָה אָמַרְתִּי אֱלֹהַי אָתָּה",
+      "transliteration": "wa’ănî ‘ālêḵā vāṭaḥtî YHWH ’āmartî ’ĕlōhay ’ātâ",
+      "literalGloss": "i ja · na/nad · ufać · JHWH (PAN) · mówić/rzec · Bóg · ty",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.31.15",
+      "verseId": "PSA.31.15",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בְּיָדְךָ עִתֹּתָי הַצִּילֵנִי מִיַּד אוֹיְבַי וּמֵרֹדְפָי",
+      "transliteration": "bəyādəḵā ‘itōtāy haṣîlēnî miyad ’ôyəvay ûmērōdəfāy",
+      "literalGloss": "w ręka · czas · ratować · z ręka · wróg · i z ścigać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.31.16",
+      "verseId": "PSA.31.16",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הָאִירָה פָנֶיךָ עַל עַבְדֶּךָ הוֹשִׁיעֵנִי בְחַסְדֶּךָ",
+      "transliteration": "hā’îrâ fānêḵā ‘al ‘avdeḵā hôšî‘ēnî vəḥasdeḵā",
+      "literalGloss": "świecić · oblicze/przed · na/nad · sługa · wybawić · w łaska/miłosierdzie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.31.17",
+      "verseId": "PSA.31.17",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהוָה אַל אֵבוֹשָׁה כִּי קְרָאתִיךָ יֵבֹשׁוּ רְשָׁעִים יִדְּמוּ לִשְׁאוֹל",
+      "transliteration": "YHWH ’al ’ēvôšâ kî qərātîḵā yēvōšû rəšā‘îm yidəmû lišôl",
+      "literalGloss": "JHWH (PAN) · nie (zakaz) · zawstydzić się · bo/że/gdy · wołać/nazywać · zawstydzić się · bezbożny · zamilknąć/uciszyć się · do Szeol (kraina umarłych)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.31.18",
+      "verseId": "PSA.31.18",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תֵּאָלַמְנָה שִׂפְתֵי שָׁקֶר הַדֹּבְרוֹת עַל צַדִּיק עָתָק בְּגַאֲוָה וָבוּז",
+      "transliteration": "tē’ālamnâ śiftê šāqer hadōvərôt ‘al ṣadîq ‘ātāq bəga’ăwâ wāvûz",
+      "literalGloss": "zamilknąć/oniemieć · warga/mowa · kłamstwo · mówić · na/nad · sprawiedliwy · zuchwałość/bezczelność · w pycha/wyniosłość · i pogarda",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.31.19",
+      "verseId": "PSA.31.19",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מָה רַב טוּבְךָ אֲשֶׁר צָפַנְתָּ לִּירֵאֶיךָ פָּעַלְתָּ לַחֹסִים בָּךְ נֶגֶד בְּנֵי אָדָם",
+      "transliteration": "mâ rav ṭûvəḵā ’ăšer ṣāfantā lîrē’êḵā pā‘altā laḥōsîm bāḵ neged bənê ’ādām",
+      "literalGloss": "co? · wielu/wielki · dobro · który/że · ukryć/zachować/skarb · do bojący się · czynić/działać · do szukać schronienia · w · przed · syn · człowiek (Adam)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.31.20",
+      "verseId": "PSA.31.20",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תַּסְתִּירֵם בְּסֵתֶר פָּנֶיךָ מֵרֻכְסֵי אִישׁ תִּצְפְּנֵם בְּסֻכָּה מֵרִיב לְשֹׁנוֹת",
+      "transliteration": "tastîrēm bəsēter pānêḵā mēruḵsê ’îš tiṣpənēm bəsukâ mērîv ləšōnôt",
+      "literalGloss": "ukryć · w ukrycie/zasłona · oblicze/przed · z spisek/zmowa · mąż/człowiek · ukryć/zachować/skarb · w szałas/namiot · z spór/proces · język",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.31.21",
+      "verseId": "PSA.31.21",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בָּרוּךְ יְהוָה כִּי הִפְלִיא חַסְדּוֹ לִי בְּעִיר מָצוֹר",
+      "transliteration": "bārûḵ YHWH kî hiflî ḥasdô lî bə‘îr māṣôr",
+      "literalGloss": "błogosławić · JHWH (PAN) · bo/że/gdy · czynić cuda/cudowny · łaska/miłosierdzie · do · w miasto · oblężenie/twierdza",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.31.22",
+      "verseId": "PSA.31.22",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַאֲנִי אָמַרְתִּי בְחָפְזִי נִגְרַזְתִּי מִנֶּגֶד עֵינֶיךָ אָכֵן שָׁמַעְתָּ קוֹל תַּחֲנוּנַי בְּשַׁוְּעִי אֵלֶיךָ",
+      "transliteration": "wa’ănî ’āmartî vəḥāfəzî nigraztî mineged ‘ênêḵā ’āḵēn šāma‘tā qôl taḥănûnay bəšawə‘î ’ēlêḵā",
+      "literalGloss": "i ja · mówić/rzec · w trwożyć się/śpieszyć · zostać odciętym · z przed · oko · zaprawdę/jednak · słuchać/słyszeć · głos · błaganie · w wołać o pomoc · do/ku",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.31.23",
+      "verseId": "PSA.31.23",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֶהֱבוּ אֶת יְהוָה כָּל חֲסִידָיו אֱמוּנִים נֹצֵר יְהוָה וּמְשַׁלֵּם עַל יֶתֶר עֹשֵׂה גַאֲוָה",
+      "transliteration": "’ehĕvû ’et YHWH kāl ḥăsîdāyw ’ĕmûnîm nōṣēr YHWH ûməšalēm ‘al yeter ‘ōśēh ga’ăwâ",
+      "literalGloss": "kochać · (dopełnienie) · JHWH (PAN) · wszystko/każdy · wierny/pobożny · wierzyć/być wiernym · strzec/zachować · JHWH (PAN) · i oddać/zapłacić · na/nad · reszta · czynić/robić · pycha/wyniosłość",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.31.24",
+      "verseId": "PSA.31.24",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "חִזְקוּ וְיַאֲמֵץ לְבַבְכֶם כָּל הַמְיַחֲלִים לַיהוָה",
+      "transliteration": "ḥizqû wəya’ămēṣ ləvavḵem kāl hamyaḥălîm la-YHWH",
+      "literalGloss": "umacniać · i umacniać · serce · wszystko/każdy · pokładać nadzieję/czekać · do JHWH (PAN)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa31.afqid_ruchi",
+      "term": "בְּיָדְךָ אַפְקִיד רוּחִי (bəyāḏḵā ’afqîḏ rûḥî)",
+      "verseRefs": [
+        "PSA.31.5"
+      ],
+      "summary": "Czasownik פָּקַד (pāqaḏ) w pniu hifil oznacza złożenie najcenniejszego depozytu w godne zaufania ręce. W Psalmie 31,5 Dawid oddaje swoje życie Bogu wierności; w Łk 23,46 te same słowa stają się ostatnią modlitwą Jezusa na krzyżu.",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "study.psa31.ittotai",
+      "term": "בְּיָדְךָ עִתֹּתָי (bəyāḏḵā ‘ittōṯāy)",
+      "verseRefs": [
+        "PSA.31.15"
+      ],
+      "summary": "Rzeczownik עֵת (‘ēṯ) w liczbie mnogiej oznacza „moje czasy / losy / kolejne chwile i zwroty życia”. Wyznanie w. 15 stawia osobistą historię człowieka w dłoniach Boga przymierza.",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.31.6.sane",
+      "verseId": "PSA.31.6",
+      "title": "Ps 31,6: WLC שָׂנֵאתִי („znienawidziłem”) vs LXX/Peszitta („znienawidziłeś”)",
+      "note": "Tekst masorecki WLC czyta 1. osobę l. poj. שָׂנֵאתִי („znienawidziłem”, kontrastując z „ja zaś zaufałem PANU”); Septuaginta (ἐμίσησας), Peszitta i Wulgata czytają 2. osobę „znienawidziłeś”."
+    },
+    {
+      "id": "variant.PSA.31.10.awoni",
+      "verseId": "PSA.31.10",
+      "title": "Ps 31,10: WLC בַּעֲוֺנִי („przez moją winę”) vs LXX/Peszitta („w ubóstwie / niedoli”)",
+      "note": "WLC czyta עָוֺן („wina/nieprawość”); LXX (ἐν πτωχείᾳ) i Peszitta oddają prawdopodobnie rdzeń עֳנִי („ubóstwo/niedola”). Przekład BCC zachowuje brzmienie hebrajskiego WLC."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.31.1-24",
+      "verseRange": "1–24",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Jaką sprawę lub lęk o przyszłość potrzebujesz dziś złożyć świadomie w ręce Boga, wyznając: „W Twoim ręku są moje czasy”?",
+      "guidance": "Psalm 31 nie udaje, że cierpienie i samotność nie bolą. Przechodzi uczciwie przez łzy, osamotnienie i trwogę, by w samym środku burzy postawić mocny punkt oparcia: „Ty jesteś moim Bogiem, w Twoim ręku są moje czasy”.",
+      "prayerFocus": "PANIE, Boże prawdy, w Twoje ręce powierzam mojego ducha i wszystkie moje czasy. Umocnij moje serce, gdy czekam na Ciebie."
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.31.1",
+      "text": "Nagłówek masorecki (w. 1 w numeracji hebrajskiej): „Dla prowadzącego chór. Psalm Dawida”."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "verseId": "PSA.31.5",
+      "text": "Słowa „W Twoje ręce powierzam mojego ducha” wypowiedział Jezus na krzyżu (Łk 23,46). Hebrajskie אֵל אֱמֶת oznacza „Boga prawdy i niezawodnej wierności”."
+    }
+  ]
+}

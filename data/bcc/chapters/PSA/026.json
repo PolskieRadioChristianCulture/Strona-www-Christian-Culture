@@ -1,40 +1,54 @@
 {
   "schemaVersion": "1.0.0",
   "bookId": "PSA",
-  "slug": "psalmow",
+  "slug": "psalmy",
   "bookName": "Księga Psalmów",
   "shortRef": "Ps 26",
   "chapter": 26,
   "chapterTitle": "Psalm 26",
   "expectedVerseCount": 12,
   "edition": "bcc-pl",
-  "revision": "0.6.0",
-  "status": "draft",
+  "revision": "0.7.0",
+  "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
-  "previewAllowed": false,
-  "allowUnreviewedPreview": false,
-  "allowUnreviewedPublication": false,
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-010"
+  },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-17",
-  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów). Uwaga: zawiera werset(y) PSA.26.2 z brakiem tokenu Ketiv/Qere w lokalnym data/bible/PSA (status BLOCKED przed in_review).",
-  "ketivQereAuditStatus": "BLOCKED_MISSING_LOCAL_KQ_TOKEN",
-  "blockedVerses": [
-    "PSA.26.2"
-  ],
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.7.0 (Księga I Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-010, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i pełnym rozwiązaniem zapisów Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
   "superscription": {
     "text": "Dawida.",
-    "hebrewFocus": "לְדָוִ֨ד׀",
-    "transliteration": "le.da.Vid",
-    "literalGloss": "of",
-    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_26.json)."
+    "hebrewFocus": "לְדָוִד",
+    "transliteration": "lədāwid",
+    "literalGloss": "do Dawid",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
   },
+  "pericopes": [
+    {
+      "title": "Modlitwa o próbę serca i trwanie w wiernej miłości",
+      "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Miłość do domu PANA i modlitwa o ocalenie",
+      "startVerse": 6,
+      "endVerse": 12
+    }
+  ],
   "verses": [
     {
       "id": "PSA.26.1",
       "number": 1,
       "text": "Osądź mnie, PANIE, bo ja postępowałem w mojej prawości i w PANU pokładałem ufność — nie zachwieję się!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.26.1"
       ],
@@ -49,13 +63,13 @@
     {
       "id": "PSA.26.2",
       "number": 2,
-      "text": "Zbadaj mnie, PANIE, i wypróbuj mnie, [… — do weryfikacji WLC Ketiv/Qere] moje nerki i moje serce.",
-      "status": "blocked_kq",
+      "text": "Zbadaj mnie, PANIE, i wypróbuj mnie, oczyść w ogniu moje nerki i moje serce.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.26.2"
       ],
       "variants": [
-        "variant.PSA.26.2.kq"
+        "variant.PSA.26.2.ketiv_qere"
       ],
       "studyRefs": [],
       "reflectionRefs": [
@@ -67,7 +81,7 @@
       "id": "PSA.26.3",
       "number": 3,
       "text": "Bo Twoja wierna miłość jest przed moimi oczami i chodzę w Twojej prawdzie.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.26.3"
       ],
@@ -83,7 +97,7 @@
       "id": "PSA.26.4",
       "number": 4,
       "text": "Nie zasiadałem z ludźmi fałszu i nie zadaję się z obłudnikami.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.26.4"
       ],
@@ -97,7 +111,7 @@
       "id": "PSA.26.5",
       "number": 5,
       "text": "Znienawidziłem zgromadzenie złoczyńców i z niegodziwymi nie zasiądę.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.26.5"
       ],
@@ -111,7 +125,7 @@
       "id": "PSA.26.6",
       "number": 6,
       "text": "Obmyję w niewinności moje dłonie i obejdę Twój ołtarz, PANIE,",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.26.6"
       ],
@@ -127,7 +141,7 @@
       "id": "PSA.26.7",
       "number": 7,
       "text": "aby rozbrzmiewać głosem dziękczynienia i opowiadać o wszystkich Twoich cudach.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.26.7"
       ],
@@ -141,7 +155,7 @@
       "id": "PSA.26.8",
       "number": 8,
       "text": "PANIE, ukochałem przybytek Twojego domu i miejsce mieszkania Twojej chwały.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.26.8"
       ],
@@ -158,7 +172,7 @@
       "id": "PSA.26.9",
       "number": 9,
       "text": "Nie zabieraj z grzesznikami mojej duszy ani z ludźmi krwi mojego życia,",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.26.9"
       ],
@@ -173,7 +187,7 @@
       "id": "PSA.26.10",
       "number": 10,
       "text": "w których rękach jest niegodziwy zamysł, a ich prawica pełna jest łapówki!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.26.10"
       ],
@@ -187,7 +201,7 @@
       "id": "PSA.26.11",
       "number": 11,
       "text": "Ja zaś będę postępował w mojej prawości — odkup mnie i zmiłuj się nade mną!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.26.11"
       ],
@@ -201,7 +215,7 @@
       "id": "PSA.26.12",
       "number": 12,
       "text": "Moja noga stanęła na równym gruncie; w zgromadzeniach będę błogosławił PANA.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.26.12"
       ],
@@ -218,130 +232,130 @@
       "verseId": "PSA.26.0",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "לְדָוִ֨ד׀",
-      "transliteration": "le.da.Vid",
-      "literalGloss": "of",
-      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "לְדָוִד",
+      "transliteration": "lədāwid",
+      "literalGloss": "do Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.26.1",
       "verseId": "PSA.26.1",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "שָׁפְטֵ֤נִי יְהוָ֗ה כִּֽי־ אֲ֭נִי בְּתֻמִּ֣י הָלַ֑כְתִּי וּבַיהוָ֥ה בָּ֝טַ֗חְתִּי לֹ֣א אֶמְעָֽד",
-      "transliteration": "sha.fe.Te.ni Yah.weh ki- 'A.ni be.tu.Mi ha.Lakh.ti vu.ba.Yah.weh ba.Tach.ti lo' 'em.'Ad",
-      "literalGloss": "vindicate O Yahweh for I w I have walked w I have trusted not I will slip",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "שָׁפְטֵנִי יְהוָה כִּי אֲנִי בְּתֻמִּי הָלַכְתִּי וּבַיהוָה בָּטַחְתִּי לֹא אֶמְעָד",
+      "transliteration": "šāfəṭēnî YHWH kî ’ănî bətumî hālaḵtî uva-YHWH bāṭaḥtî lō ’em‘ād",
+      "literalGloss": "sądzić · JHWH (PAN) · bo/że/gdy · ja · w prawość/nieskazitelność · iść/chodzić · i w JHWH (PAN) · ufać · nie · zachwiać się/poślizgnąć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.26.2",
       "verseId": "PSA.26.2",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "בְּחָנֵ֣נִי יְהוָ֣ה וְנַסֵּ֑נִי כִלְיוֹתַ֣י וְלִבִּֽי",
-      "transliteration": "be.cha.Ne.ni Yah.weh ve.na.Se.ni khil.yo.Tai ve.li.Bi",
-      "literalGloss": "test O Yahweh put to the test kidneys serce",
-      "verificationStatus": "BLOCKED — częściowy: w lokalnym data/bible/PSA brak 1 tokenu Ketiv/Qere (wymaga uzupełnienia z pełnego WLC/OSHB)"
+      "hebrewFocus": "בְּחָנֵנִי יְהוָה וְנַסֵּנִי צָרְפָה כִלְיוֹתַי וְלִבִּי",
+      "transliteration": "bəḥānēnî YHWH wənasēnî ṣārəfâ ḵilyôtay wəlibî",
+      "literalGloss": "badać/doświadczać · JHWH (PAN) · i wypróbować/doświadczyć · przetopić/oczyścić w ogniu · nerki · i serce",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb; Ketiv צרופה / Qere צָרְפָה)"
     },
     {
       "id": "original.PSA.26.3",
       "verseId": "PSA.26.3",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "כִּֽי־ חַ֭סְדְּךָ לְנֶ֣גֶד עֵינָ֑י וְ֝הִתְהַלַּ֗כְתִּי בַּאֲמִתֶּֽךָ",
-      "transliteration": "ki- Chas.de.kha le.Ne.ged 'ei.Nai ve.hit.ha.Lakh.ti ba.'a.mi.Te.kha",
-      "literalGloss": "for covenant loyalty is to eyes I walk about w",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "כִּי חַסְדְּךָ לְנֶגֶד עֵינָי וְהִתְהַלַּכְתִּי בַּאֲמִתֶּךָ",
+      "transliteration": "kî ḥasdəḵā ləneged ‘ênāy wəhithalaḵtî ba’ămiteḵā",
+      "literalGloss": "bo/że/gdy · łaska/miłosierdzie · do przed · oko · i iść/chodzić · w prawda/wierność",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.26.4",
       "verseId": "PSA.26.4",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "לֹא־ יָ֭שַׁבְתִּי עִם־ מְתֵי־ שָׁ֑וְא וְעִ֥ם נַ֝עֲלָמִ֗ים לֹ֣א אָבֽוֹא",
-      "transliteration": "lo'- Ya.shav.ti 'im- me.tei- Shav' ve.'Im na.'a.la.Mim lo' 'a.Vo'",
-      "literalGloss": "not I sit u/z men of falsehood u/z those who conceal themselves not I go",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "לֹא יָשַׁבְתִּי עִם מְתֵי שָׁוְא וְעִם נַעֲלָמִים לֹא אָבוֹא",
+      "transliteration": "lō yāšavtî ‘im mətê šāwə wə‘im na‘ălāmîm lō ’āvô",
+      "literalGloss": "nie · mieszkać/siedzieć · z/u · ludzie/mężowie · fałsz/marność · i z/u · ukryć się · nie · wchodzić/przychodzić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.26.5",
       "verseId": "PSA.26.5",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "שָׂ֭נֵאתִי קְהַ֣ל מְרֵעִ֑ים וְעִם־ רְ֝שָׁעִ֗ים לֹ֣א אֵשֵֽׁב",
-      "transliteration": "Sa.ne.ti ke.Hal me.re.'Im ve.'im- re.sha.'Im lo' 'e.Shev",
-      "literalGloss": "I hate the assembly of evil-doers u/z wicked people not I sit",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "שָׂנֵאתִי קְהַל מְרֵעִים וְעִם רְשָׁעִים לֹא אֵשֵׁב",
+      "transliteration": "śānētî qəhal mərē‘îm wə‘im rəšā‘îm lō ’ēšēv",
+      "literalGloss": "nienawidzić · zgromadzenie · być złym · i z/u · bezbożny · nie · mieszkać/siedzieć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.26.6",
       "verseId": "PSA.26.6",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "אֶרְחַ֣ץ בְּנִקָּי֣וֹן כַּפָּ֑י וַאֲסֹבְבָ֖ה אֶת־ מִזְבַּחֲךָ֣ יְהוָֽה",
-      "transliteration": "'er.Chatz be.ni.ka.Yon ka.Pai va.'a.soe.Vah 'et- miz.ba.cha.Kha Yah.weh",
-      "literalGloss": "I wash w hands I go around obj. altar O Yahweh",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "אֶרְחַץ בְּנִקָּיוֹן כַּפָּי וַאֲסֹבְבָה אֶת מִזְבַּחֲךָ יְהוָה",
+      "transliteration": "’erḥaṣ bəniqāyôn kapāy wa’ăsōvəvâ ’et mizbaḥăḵā YHWH",
+      "literalGloss": "myć · w niewinność/czystość · dłoń · i obrócić się · (dopełnienie) · ołtarz · JHWH (PAN)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.26.7",
       "verseId": "PSA.26.7",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "לַ֭שְׁמִעַ בְּק֣וֹל תּוֹדָ֑ה וּ֝לְסַפֵּ֗ר כָּל־ נִפְלְאוֹתֶֽיךָ",
-      "transliteration": "Lash.mi.a' be.Kol to.Dah u.le.sa.Per kol- nif.le.'o.Tei.kha",
-      "literalGloss": "to w thanksgiving to all wonders",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "לַשְׁמִעַ בְּקוֹל תּוֹדָה וּלְסַפֵּר כָּל נִפְלְאוֹתֶיךָ",
+      "transliteration": "lašmia‘ bəqôl tôdâ ûləsapēr kāl nifləôtêḵā",
+      "literalGloss": "do słuchać/słyszeć · w głos · dziękczynienie · i do pisarz · wszystko/każdy · czynić cuda/cudowny",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.26.8",
       "verseId": "PSA.26.8",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יְֽהוָ֗ה אָ֭הַבְתִּי מְע֣וֹן בֵּיתֶ֑ךָ וּ֝מְק֗וֹם מִשְׁכַּ֥ן כְּבוֹדֶֽךָ",
-      "transliteration": "Yah.weh 'A.hav.ti me.'on bei.Te.kha u.me.Kom mish.Kan ke.vo.De.kha",
-      "literalGloss": "O Yahweh I love the habitation of house the place of the dwelling of chwała",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יְהוָה אָהַבְתִּי מְעוֹן בֵּיתֶךָ וּמְקוֹם מִשְׁכַּן כְּבוֹדֶךָ",
+      "transliteration": "YHWH ’āhavtî mə‘ôn bêteḵā ûməqôm miškan kəvôdeḵā",
+      "literalGloss": "JHWH (PAN) · kochać · przybytek/mieszkanie · dom · i miejsce · przybytek/mieszkanie · chwała",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.26.9",
       "verseId": "PSA.26.9",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "אַל־ תֶּאֱסֹ֣ף עִם־ חַטָּאִ֣ים נַפְשִׁ֑י וְעִם־ אַנְשֵׁ֖י דָמִ֣ים חַיָּֽי",
-      "transliteration": "'al- te.'e.Sof 'im- cha.ta.'Im naf.Shi ve.'im- 'an.Shei da.Mim chai.Yai",
-      "literalGloss": "may not you remove u/z sinners życie u/z people of bloods życie",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "אַל תֶּאֱסֹף עִם חַטָּאִים נַפְשִׁי וְעִם אַנְשֵׁי דָמִים חַיָּי",
+      "transliteration": "’al te’ĕsōf ‘im ḥaṭā’îm nafšî wə‘im ’anšê dāmîm ḥayāy",
+      "literalGloss": "nie (zakaz) · zebrać/zabrać · z/u · grzesznik · dusza/życie · i z/u · mąż/człowiek · krew · żywy/życie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.26.10",
       "verseId": "PSA.26.10",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "אֲשֶׁר־ בִּידֵיהֶ֥ם זִמָּ֑ה וִֽ֝ימִינָ֗ם מָ֣לְאָה שֹּֽׁחַד",
-      "transliteration": "'a.Sher- bi.dei.Hem zi.Mah vi.mi.Nam Mal.'ah Sho.chad",
-      "literalGloss": "those whom is in wickedness right hand it is full a bribe",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "אֲשֶׁר בִּידֵיהֶם זִמָּה וִימִינָם מָלְאָה שֹּׁחַד",
+      "transliteration": "’ăšer bîdêhem zimâ wîmînām mālə’â šōḥad",
+      "literalGloss": "który/że · w ręka · niegodziwy zamysł · i prawica · napełnić · łapówka/dar",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.26.11",
       "verseId": "PSA.26.11",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "וַ֭אֲנִי בְּתֻמִּ֥י אֵלֵ֗ךְ פְּדֵ֣נִי וְחָנֵּֽנִי",
-      "transliteration": "Va.'a.ni be.tu.Mi 'e.Lekh pe.De.ni ve.cho.Ne.ni",
-      "literalGloss": "I w I will walk redeem show favor to",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "וַאֲנִי בְּתֻמִּי אֵלֵךְ פְּדֵנִי וְחָנֵּנִי",
+      "transliteration": "wa’ănî bətumî ’ēlēḵ pədēnî wəḥānēnî",
+      "literalGloss": "i ja · w prawość/nieskazitelność · iść/chodzić · wykupić · i okazać łaskę",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.26.12",
       "verseId": "PSA.26.12",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "רַ֭גְלִי עָֽמְדָ֣ה בְמִישׁ֑וֹר בְּ֝מַקְהֵלִ֗ים אֲבָרֵ֥ךְ יְהוָֽה",
-      "transliteration": "Rag.li 'a.me.Dah ve.mi.Shor be.mak.he.Lim 'a.va.Rekh Yah.weh",
-      "literalGloss": "noga it has stood on w I will bless Yahweh",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "רַגְלִי עָמְדָה בְמִישׁוֹר בְּמַקְהֵלִים אֲבָרֵךְ יְהוָה",
+      "transliteration": "raglî ‘āmədâ vəmîšôr bəmaqhēlîm ’ăvārēḵ YHWH",
+      "literalGloss": "noga · stać · w równy grunt/równina · w zgromadzenie · błogosławić · JHWH (PAN)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     }
   ],
   "studyNotes": [
@@ -351,7 +365,7 @@
       "verseRefs": [
         "PSA.26.3"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
       "summary": "Odwaga do proszenia o Bożą próbę serca płynie z faktu, że wierna miłość (ḥesed) i prawda (ʾĕmet) PANA stoją przed oczami psalmisty."
     },
     {
@@ -360,16 +374,16 @@
       "verseRefs": [
         "PSA.26.8"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
       "summary": "Użycie czasownika ʾāhēv („kochać”) wyraża pragnienie bliskości z mieszkaniem chwały PANA (por. Ps 27,4)."
     }
   ],
   "variants": [
     {
-      "id": "variant.PSA.26.2.kq",
+      "id": "variant.PSA.26.2.ketiv_qere",
       "verseId": "PSA.26.2",
-      "title": "BLOCKED — brak tokenu Ketiv/Qere w lokalnym data/bible/PSA_26.json (w. 2)",
-      "note": "W lokalnym pliku interlinearnym pominięto czasownik Ketiv/Qere pomiędzy וְנַסֵּנִי a כִלְיוֹתַי. Status BLOCKED do czasu weryfikacji WLC/OSHB."
+      "title": "Ps 26,2: WLC Ketiv צרופה vs Qere צָרְפָה",
+      "note": "Zweryfikowano w oficjalnym korpusie openscriptures/morphhb WLC: Ketiv צרופה i Qere צָרְפָה (rozkaznik od צָרַף: „wytop, oczyść w ogniu”). Przekład podąża za Qere."
     }
   ],
   "reflections": [
@@ -382,22 +396,12 @@
       "prayerFocus": "PANIE, zachowaj moje kroki na równym gruncie i napełnij moje serce miłością do Twojego domu."
     }
   ],
-  "pericopes": [
-    {
-      "verseNumber": 1,
-      "title": "Modlitwa o próbę serca i trwanie w wiernej miłości"
-    },
-    {
-      "verseNumber": 6,
-      "title": "Miłość do domu PANA i modlitwa o ocalenie"
-    }
-  ],
   "footnotes": [
     {
       "id": "fn.1",
       "number": 1,
       "verseId": "PSA.26.2",
-      "text": "Miejsce wymagające weryfikacji WLC Ketiv/Qere: w lokalnym źródle interlinearnym pominięto czasownik pomiędzy „וְנַסֵּנִי” a „כִלְיוֹתַי”."
+      "text": "W oficjalnym WLC (openscriptures/morphhb) występuje tu Ketiv/Qere: Ketiv צרופה vs Qere צָרְפָה (rozkaznik od צָרַף, „wytop / oczyść w ogniu jak srebro”). Przekład podąża za Qere."
     },
     {
       "id": "fn.2",

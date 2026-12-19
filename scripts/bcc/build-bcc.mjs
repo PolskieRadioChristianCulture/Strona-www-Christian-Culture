@@ -123,7 +123,7 @@ function makeBccFaqJsonLd() {
         name: 'Z jakich źródeł oryginalnych powstaje przekład BCC?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Nowy Testament tłumaczony jest bezpośrednio z greckiego wydania SBLGNT z aparatem morfologicznym STEPBible (CC BY 4.0), bez przerabiania innych polskich lub angielskich przekładów.'
+          text: 'Stary Testament tłumaczony jest bezpośrednio z tekstu hebrajskiego WLC / OSHB (openscriptures/morphhb, CC BY 4.0), a Nowy Testament z greckiego wydania SBLGNT z aparatem morfologicznym STEPBible (CC BY 4.0), bez przerabiania innych polskich lub angielskich przekładów.'
         }
       },
       {
@@ -131,7 +131,7 @@ function makeBccFaqJsonLd() {
         name: 'Jakie warstwy zawiera każdy rozdział w Biblii Christian Culture?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Każdy rozdział ma cztery wyraźnie oddzielone warstwy: Przekład (czysty tekst Pisma Świętego), Oryginał (greka, transliteracja, glos), Głębia (analiza słownictwa i warianty tekstualne) oraz Osobiście (oddzielna refleksja i modlitwa).'
+          text: 'Każdy rozdział ma cztery wyraźnie oddzielone warstwy: Przekład (czysty tekst Pisma Świętego), Oryginał (hebrajski RTL lub greka LTR, transliteracja i glosa dosłowna), Głębia (analiza słownictwa i warianty tekstualne) oraz Osobiście (oddzielna refleksja i modlitwa).'
         }
       },
       {
@@ -225,14 +225,17 @@ function renderBookDrawer({ booksCatalog, publishedBooks = [] }) {
         <strong>${esc(fullName)} — ${esc(c.chapterTitle || `Rozdział ${c.chapter}`)}</strong>
         <span class="bcc-toc-meta">1–${c.verses.length} →</span>
       </a>`).join('\n');
+    const isPsalms = book.bookId === 'PSA';
+    const unitPlural = isPsalms ? 'psalmów' : 'rozdziałów';
+    const unitSingle = isPsalms ? 'Psalm' : 'Rozdział';
     const upcomingCh = [];
     for (let i = maxReady + 1; i <= book.chapterCount; i++) {
-      upcomingCh.push(`<span>Rozdział ${i}</span>`);
+      upcomingCh.push(`<span>${unitSingle} ${i}</span>`);
     }
-    return `      <p class="bcc-status-note" style="margin:14px 0 8px;"><strong><a href="/biblia-christian-culture/${esc(book.slug)}/">${esc(fullName)}</a></strong> (${bookChapters.length}/${book.chapterCount} rozdziałów)</p>
+    return `      <p class="bcc-status-note" style="margin:14px 0 8px;"><strong><a href="/biblia-christian-culture/${esc(book.slug)}/">${esc(fullName)}</a></strong> (${bookChapters.length}/${book.chapterCount} ${unitPlural})</p>
 ${rows}${upcomingCh.length ? `
       <details class="bcc-toc-disclosure">
-        <summary>Pozostałe rozdziały (${maxReady + 1}–${book.chapterCount}) w przygotowaniu</summary>
+        <summary>Pozostałe ${isPsalms ? 'psalmy' : 'rozdziały'} (${maxReady + 1}–${book.chapterCount}) w przygotowaniu</summary>
         <div class="bcc-toc-planned-list">
           ${upcomingCh.join('\n          ')}
         </div>
@@ -259,6 +262,7 @@ function renderMenuDrawer() {
       </div>
       <nav aria-label="Nawigacja projektu" style="display:grid;gap:8px;margin-bottom:20px;">
         <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/">Strona główna BCC</a>
+        <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/psalmy/">Księga Psalmów (1–41)</a>
         <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/jana/">Ewangelia według Jana (1–21)</a>
         <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/1-jana/">Pierwszy List Jana (1–5)</a>
         <a class="bcc-btn" style="justify-content:flex-start;" href="/biblia-christian-culture/jana/1/tekst/">Czysty HTML do czytników</a>
@@ -356,6 +360,7 @@ function renderMissionAndModals({ bookId, bookName, fullBookName, chapterNum, sl
   <footer class="bcc-footer">
     <div class="bcc-footer-links">
       <a href="/biblia-christian-culture/">Start</a>
+      <a href="/biblia-christian-culture/psalmy/">Księga Psalmów</a>
       <a href="/biblia-christian-culture/jana/1/">Ewangelia Jana 1</a>
       <a href="/biblia-christian-culture/1-jana/1/">1 List Jana 1</a>
       <a href="/biblia-christian-culture/metodologia/">Metodologia</a>
@@ -379,7 +384,7 @@ function renderMissionAndModals({ bookId, bookName, fullBookName, chapterNum, sl
       <div style="display:grid;gap:12px;">
         <label style="font-size:13px;">Zakres
           <select id="bccPatronScope" class="bcc-select" style="margin-top:4px;">
-            <option value="chapter">${esc(resolvedBookLabel)} — Rozdział ${resolvedChapter}</option>
+            <option value="chapter">${esc(resolvedBookLabel)} — ${resolvedBookId === 'PSA' ? `Psalm ${resolvedChapter}` : `Rozdział ${resolvedChapter}`}</option>
             <option value="book">${esc(resolvedFullBookName)}</option>
             <option value="project">Cały projekt Biblia Christian Culture</option>
           </select>
@@ -459,7 +464,7 @@ function renderMissionAndModals({ bookId, bookName, fullBookName, chapterNum, sl
         <h3 id="bccExportsTitle">Wydania do pobrania<span style="display:block;font-family:var(--sans);font-size:13px;font-weight:500;color:var(--gold);margin-top:4px;letter-spacing:0.04em;">(PDF, EPUB 3, TXT)</span></h3>
         <button type="button" class="bcc-btn" data-close-modal="bccExportsModal">Zamknij</button>
       </div>
-      <p class="bcc-status-note" style="margin-bottom:12px;">Wszystkie pliki generowane z jednego źródła. Wydania studyjne zawierają tekst grecki, glosy i przypisy.</p>
+      <p class="bcc-status-note" style="margin-bottom:12px;">Wszystkie pliki generowane z jednego źródła. Wydania studyjne zawierają tekst oryginalny (hebrajski lub grecki), glosy i przypisy.</p>
       <div class="bcc-export-tabs" role="tablist" aria-label="Profil wydania">
         <button type="button" class="bcc-export-tab" role="tab" id="bccExportTabReader" data-export-tab="czytelnicze" aria-selected="true">Czytelnicze</button>
         <button type="button" class="bcc-export-tab" role="tab" id="bccExportTabStudy" data-export-tab="studyjne" aria-selected="false">Studyjne</button>
@@ -573,10 +578,31 @@ function buildLandingPage({ booksCatalog, publishedBooks, jhn1, manifestFiles, r
   );
   const tocRowsHtml = publishedBooks.map(({ book, chapters, firstChapter }) => {
     const fullName = getBookFullName(book, firstChapter);
+    const isPsalms = book.bookId === 'PSA';
+    const unitMeta = isPsalms ? 'psalmów' : 'rozdz.';
     const introRow = `<a class="bcc-toc-row" href="/biblia-christian-culture/${esc(book.slug)}/">
         <strong>${esc(fullName)} — Spis księgi</strong>
-        <span class="bcc-toc-meta">${chapters.length}/${book.chapterCount} rozdz. →</span>
+        <span class="bcc-toc-meta">${chapters.length}/${book.chapterCount} ${unitMeta} →</span>
       </a>`;
+    if (isPsalms && chapters.length > 21) {
+      const highlightNums = [1, 23, 41].filter((n) => chapters.some((c) => c.chapter === n));
+      const highlightRows = highlightNums
+        .map((n) => chapters.find((c) => c.chapter === n))
+        .map((c) => `<a class="bcc-toc-row" href="/biblia-christian-culture/${esc(book.slug)}/${c.chapter}/">
+        <strong>${esc(fullName)} — ${esc(c.chapterTitle || `Psalm ${c.chapter}`)}</strong>
+        <span class="bcc-toc-meta">Wersety 1–${c.verses.length} →</span>
+      </a>`).join('\n      ');
+      const allLinks = chapters.map((c) => `<a class="bcc-toc-row" href="/biblia-christian-culture/${esc(book.slug)}/${c.chapter}/">
+        <strong>${esc(fullName)} — ${esc(c.chapterTitle || `Psalm ${c.chapter}`)}</strong>
+        <span class="bcc-toc-meta">Wersety 1–${c.verses.length} →</span>
+      </a>`).join('\n        ');
+      return `${introRow}\n      ${highlightRows}\n      <details class="bcc-toc-book-disclosure" style="margin:8px 0 18px;">
+        <summary style="cursor:pointer;color:var(--gold);font-size:14px;padding:10px 0;">Rozwiń wszystkie dostępne psalmy (1–${chapters.length} · Księga I Psałterza)</summary>
+        <div style="margin-top:8px;">
+        ${allLinks}
+        </div>
+      </details>`;
+    }
     const chRows = chapters.map((c) => `<a class="bcc-toc-row" href="/biblia-christian-culture/${esc(book.slug)}/${c.chapter}/">
         <strong>${esc(fullName)} — ${esc(c.chapterTitle || `Rozdział ${c.chapter}`)}</strong>
         <span class="bcc-toc-meta">Wersety 1–${c.verses.length} →</span>
@@ -591,7 +617,7 @@ function buildLandingPage({ booksCatalog, publishedBooks, jhn1, manifestFiles, r
         '@type': 'CreativeWork',
         name: 'Biblia Christian Culture (BCC)',
         alternateName: 'List miłości. Słowo prawdy. Wezwanie do życia.',
-        description: `${heroSentence} Osobisty przekład Pisma Świętego z języków oryginalnych (SBLGNT / STEPBible) — Ewangelia według Jana 1–21 i Pierwszy List Jana 1–5.`,
+        description: `${heroSentence} Osobisty przekład Pisma Świętego z języków oryginalnych (WLC / OSHB oraz SBLGNT / STEPBible) — Księga Psalmów 1–41, Ewangelia według Jana 1–21 i Pierwszy List Jana 1–5.`,
         inLanguage: 'pl',
         isAccessibleForFree: true,
         url: `${CANON_BASE}/`,
@@ -609,7 +635,7 @@ function buildLandingPage({ booksCatalog, publishedBooks, jhn1, manifestFiles, r
 
   return `${renderHead({
     title: 'Biblia Christian Culture (BCC) — Osobisty przekład Pisma Świętego',
-    description: `${heroSentence} Osobisty przekład Pisma Świętego z języków oryginalnych — Ewangelia według Jana i Pierwszy List Jana.`,
+    description: `${heroSentence} Osobisty przekład Pisma Świętego z języków oryginalnych — Księga Psalmów (1–41), Ewangelia według Jana i Pierwszy List Jana.`,
     canonicalPath: '/',
     robots,
     jsonLd
@@ -719,14 +745,17 @@ function buildBookPage({ booksCatalog, book, bookChapters, firstChapter, publish
     ]
   };
 
+  const isPsalms = book.bookId === 'PSA';
+  const unitSingle = isPsalms ? 'Psalm' : 'Rozdział';
+  const unitPlural = isPsalms ? 'psalmów' : 'rozdziałów';
   const upcomingChapters = [];
   for (let i = maxReady + 1; i <= book.chapterCount; i++) {
-    upcomingChapters.push(`<span>Rozdział ${i}</span>`);
+    upcomingChapters.push(`<span>${unitSingle} ${i}</span>`);
   }
 
   return `${renderHead({
     title: `${fullBookName} — Biblia Christian Culture (BCC)`,
-    description: `Spis rozdziałów, status przekładu i czytanie księgi: ${fullBookName} w Biblii Christian Culture.`,
+    description: `Spis ${unitPlural}, status przekładu i czytanie księgi: ${fullBookName} w Biblii Christian Culture.`,
     canonicalPath: `/${book.slug}/`,
     robots,
     jsonLd
@@ -742,24 +771,24 @@ ${renderQuietTopbar({ bookLabel: book.name || fullBookName, isReader: false, rev
       <div style="flex:1 1 280px;">
         <div class="bcc-eyebrow">${book.testament === 'ot' ? 'Stary Testament' : 'Nowy Testament'}</div>
         <h1>${esc(fullBookName)}</h1>
-        <p class="bcc-status-note">Dostępny zakres: <strong>Rozdziały 1–${maxReady} (${totalReadyVerses} wersetów)</strong>.</p>
+        <p class="bcc-status-note">Dostępny zakres: <strong>${isPsalms ? `Psalmy 1–${maxReady} — Księga I Psałterza` : `Rozdziały 1–${maxReady}`} (${totalReadyVerses} wersetów)</strong>.</p>
         <div style="margin:20px 0 0;display:flex;flex-wrap:wrap;gap:10px;">
-          <a class="bcc-btn bcc-btn-primary" href="/biblia-christian-culture/${esc(book.slug)}/1/">Czytaj Rozdział pierwszy →</a>
-          <a class="bcc-btn" href="/biblia-christian-culture/${esc(book.slug)}/${maxReady}/">Najnowszy: Rozdział ${maxReady} →</a>
+          <a class="bcc-btn bcc-btn-primary" href="/biblia-christian-culture/${esc(book.slug)}/1/">Czytaj ${isPsalms ? 'Psalm 1' : 'Rozdział pierwszy'} →</a>
+          <a class="bcc-btn" href="/biblia-christian-culture/${esc(book.slug)}/${maxReady}/">Najnowszy: ${unitSingle} ${maxReady} →</a>
         </div>
       </div>
     </div>
-    <h2>Rozdziały księgi</h2>
+    <h2>${isPsalms ? 'Psalmy księgi' : 'Rozdziały księgi'}</h2>
     ${bookChapters.map((c) => `<a class="bcc-toc-row" href="/biblia-christian-culture/${esc(book.slug)}/${c.chapter}/">
-      <strong>${esc(c.chapterTitle || `Rozdział ${c.chapter}`)}</strong>
+      <strong>${esc(c.chapterTitle || `${unitSingle} ${c.chapter}`)}</strong>
       <span class="bcc-toc-meta">Wersety 1–${c.verses.length} →</span>
     </a>`).join('\n    ')}
     ${remainingCount > 0 ? `<details class="bcc-toc-disclosure">
-      <summary>Pozostałe ${remainingCount} rozdziałów ${esc(fullBookName)} (${maxReady + 1}–${book.chapterCount} w przygotowaniu)</summary>
+      <summary>Pozostałe ${remainingCount} ${unitPlural} ${esc(fullBookName)} (${maxReady + 1}–${book.chapterCount} w przygotowaniu)</summary>
       <div class="bcc-toc-planned-list">
         ${upcomingChapters.join('\n        ')}
       </div>
-    </details>` : `<p class="bcc-status-note" style="margin-top:16px;"><strong>${esc(fullBookName)} (${book.chapterCount}/${book.chapterCount} rozdziałów · ${totalReadyVerses} wersetów).</strong>${manifestFiles.some((f) => f.bookId === book.bookId) ? ' Możesz pobrać całą księgę jako EPUB 3, PDF A5/A4 lub TXT poniżej.' : ''}</p>`}
+    </details>` : `<p class="bcc-status-note" style="margin-top:16px;"><strong>${esc(fullBookName)} (${book.chapterCount}/${book.chapterCount} ${unitPlural} · ${totalReadyVerses} wersetów).</strong>${manifestFiles.some((f) => f.bookId === book.bookId) ? ' Możesz pobrać całą księgę jako EPUB 3, PDF A5/A4 lub TXT poniżej.' : ''}</p>`}
   </main>
 ${renderMissionAndModals({
   bookId: book.bookId,
@@ -810,11 +839,20 @@ function buildChapterPage({ booksCatalog, publishedBooks, book, ch, prevCh, next
     ]
   };
 
+  const isHebrew = ch.sourceEditionId === 'wlc-oshb' || book.testament === 'ot';
+  const isPsalms = book.bookId === 'PSA';
+  const unitSingle = isPsalms ? 'Psalm' : 'Rozdział';
+  const supHtml = ch.superscription && ch.superscription.text
+    ? `<p class="bcc-status-note bcc-superscription" style="margin:0 0 18px;font-style:italic;">${esc(ch.superscription.text)}</p>`
+    : '';
   const blocks = groupVersesIntoParagraphs(ch.verses);
+  let supInserted = false;
   const proseHtml = blocks
     .map((blk) => {
       if (blk.type === 'pericope') {
-        return `<h3 class="bcc-pericope">${esc(blk.title)}</h3>`;
+        const out = `<h3 class="bcc-pericope">${esc(blk.title)}</h3>${!supInserted && supHtml ? `\n          ${supHtml}` : ''}`;
+        supInserted = true;
+        return out;
       }
       const spans = blk.verses
         .map((v) => {
@@ -822,7 +860,9 @@ function buildChapterPage({ booksCatalog, publishedBooks, book, ch, prevCh, next
           return `<span class="bcc-v" id="w${v.number}" tabindex="0" role="button" aria-label="Werset ${v.number}: opcje wersetu" data-verse-id="${esc(v.id)}" data-verse-num="${v.number}" data-verse-text="${esc(v.text)}"><sup class="bcc-vnum">${v.number}</sup>${esc(v.text)}${fn}<span class="bcc-verse-mark" data-verse-badge="${esc(v.id)}"></span></span>`;
         })
         .join(' ');
-      return `<p class="bcc-para">${spans}</p>`;
+      const prefix = !supInserted && supHtml ? `${supHtml}\n          ` : '';
+      supInserted = true;
+      return `${prefix}<p class="bcc-para">${spans}</p>`;
     })
     .join('\n          ');
 
@@ -830,22 +870,33 @@ function buildChapterPage({ booksCatalog, publishedBooks, book, ch, prevCh, next
     .map((f) => `<p id="fn${f.number}" style="margin:0 0 6px;"><strong>[${f.number}]</strong> ${esc(f.text)}</p>`)
     .join('\n          ');
 
+  const origIntro = isHebrew
+    ? 'Tekst hebrajski (RTL), transliteracja i glosa dosłowna ze zweryfikowanego korpusu WLC / OSHB (openscriptures/morphhb).'
+    : 'Tekst grecki (LTR), transliteracja i glos dosłowny ze zweryfikowanego korpusu SBLGNT / STEPBible.';
+
   const origHtml = ch.originalLayer.length
     ? ch.originalLayer
-      .map(
-        (o) => `<article class="bcc-entry-block" id="orig-${esc(o.verseId)}">
+      .map((o) => {
+        const isHe = o.language === 'he' || Boolean(o.hebrewFocus);
+        const origText = isHe ? (o.hebrewFocus || '') : (o.greekFocus || '');
+        const origPara = isHe
+          ? `<p class="bcc-hebrew" lang="he" dir="rtl" style="direction:rtl;text-align:right;font-family:var(--hebrew);font-size:1.25em;line-height:2;margin:0 0 8px;">${esc(origText)}</p>`
+          : `<p class="bcc-greek" lang="grc" dir="ltr" style="margin:0 0 8px;">${esc(origText)}</p>`;
+        const refLabel = o.verseId && o.verseId.endsWith('.0') ? `${o.verseId} (nagłówek)` : o.verseId;
+        return `<article class="bcc-entry-block" id="orig-${esc(o.verseId)}">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
-        <strong>${esc(o.verseId)}</strong>
+        <strong>${esc(refLabel)}</strong>
         <span class="bcc-tag">${esc(o.verificationStatus)}</span>
       </div>
-      <p class="bcc-greek" lang="grc" dir="ltr" style="margin:0 0 8px;">${esc(o.greekFocus)}</p>
+      ${origPara}
       <p style="margin:0 0 6px;color:var(--gold);font-size:14px;"><em>${esc(o.transliteration)}</em></p>
-      <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glos dosłowny:</strong> ${esc(o.literalGloss)}</p>
-    </article>`
-      )
+      <p style="margin:0;color:var(--muted);font-size:14.5px;"><strong>Glosa dosłowna:</strong> ${esc(o.literalGloss)}</p>
+    </article>`;
+      })
       .join('\n          ')
-    : '<p class="bcc-status-note">Warstwa oryginału greckiego dla tego rozdziału jest w przygotowaniu.</p>';
+    : `<p class="bcc-status-note">Warstwa oryginału dla tego ${isPsalms ? 'psalmu' : 'rozdziału'} jest w przygotowaniu.</p>`;
 
+  const studyLang = isHebrew ? 'he' : 'grc';
   const studyHtml = `
     <p class="bcc-status-note" style="margin-bottom:18px;">Warstwa badawcza i warianty dla kluczowych pojęć (wyraźnie oddzielone od tekstu przekładu).</p>
     ${ch.studyNotes.length
@@ -853,7 +904,7 @@ function buildChapterPage({ booksCatalog, publishedBooks, book, ch, prevCh, next
         .map(
           (s) => `<article class="bcc-entry-block">
       <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
-        <strong lang="grc" style="font-family:var(--serif);font-size:18px;">${esc(s.term)}</strong>
+        <strong lang="${studyLang}" style="font-family:var(--serif);font-size:18px;">${esc(s.term)}</strong>
         <span class="bcc-tag">${esc(s.status)}</span>
       </div>
       <p style="margin:0 0 6px;">${esc(s.summary)}</p>
@@ -872,7 +923,7 @@ function buildChapterPage({ booksCatalog, publishedBooks, book, ch, prevCh, next
     </article>`
         )
         .join('\n    ')
-      : '<p class="bcc-status-note">Warianty tekstualne dla tego rozdziału są w przygotowaniu.</p>'}`;
+      : '<p class="bcc-status-note">W tym rozdziale nie odnotowano rozbieżności wpływających na główny sens tekstu.</p>'}`;
 
   const personalHtml = `
     <p class="bcc-status-note" style="margin-bottom:18px;">Rozważanie osobiste i modlitwa są odrębne od tekstu biblijnego i nie mają statusu natchnionego Pisma.</p>
@@ -890,13 +941,13 @@ function buildChapterPage({ booksCatalog, publishedBooks, book, ch, prevCh, next
       : '<p class="bcc-status-note">Rozważanie osobiste dla tego rozdziału jest w przygotowaniu.</p>'}`;
 
   const prevHtml = prevCh
-    ? `<a class="bcc-btn" href="/biblia-christian-culture/${esc(ch.slug)}/${prevCh.chapter}/">← Rozdział ${prevCh.chapter}</a>`
-    : `<a class="bcc-btn" href="/biblia-christian-culture/${esc(ch.slug)}/">← Spis rozdziałów</a>`;
+    ? `<a class="bcc-btn" href="/biblia-christian-culture/${esc(ch.slug)}/${prevCh.chapter}/">← ${unitSingle} ${prevCh.chapter}</a>`
+    : `<a class="bcc-btn" href="/biblia-christian-culture/${esc(ch.slug)}/">← Spis ${isPsalms ? 'psalmów' : 'rozdziałów'}</a>`;
   const nextHtml = nextCh
-    ? `<a class="bcc-btn bcc-btn-primary" href="/biblia-christian-culture/${esc(ch.slug)}/${nextCh.chapter}/">Rozdział ${nextCh.chapter} →</a>`
+    ? `<a class="bcc-btn bcc-btn-primary" href="/biblia-christian-culture/${esc(ch.slug)}/${nextCh.chapter}/">${unitSingle} ${nextCh.chapter} →</a>`
     : ch.chapter >= book.chapterCount
-      ? `<a class="bcc-btn" href="/biblia-christian-culture/${esc(ch.slug)}/">Spis rozdziałów →</a>`
-      : `<span>Rozdział ${ch.chapter + 1}: w przygotowaniu</span>`;
+      ? `<a class="bcc-btn" href="/biblia-christian-culture/${esc(ch.slug)}/">Spis ${isPsalms ? 'psalmów' : 'rozdziałów'} →</a>`
+      : `<span>${unitSingle} ${ch.chapter + 1}: w przygotowaniu</span>`;
 
   const prevHref = prevCh ? `/biblia-christian-culture/${ch.slug}/${prevCh.chapter}/` : '';
   const nextHref = nextCh ? `/biblia-christian-culture/${ch.slug}/${nextCh.chapter}/` : '';
@@ -1035,7 +1086,7 @@ ${renderQuietTopbar({ bookLabel: `${shortBookLabel} / ${ch.chapter}`, isReader: 
       </section>
 
       <section id="panel-oryginal" class="bcc-layer-flow" role="tabpanel" aria-labelledby="tab-oryginal" hidden>
-        <p class="bcc-status-note" style="margin-bottom:16px;">Tekst grecki (LTR), transliteracja i glos dosłowny ze zweryfikowanego korpusu SBLGNT / STEPBible.</p>
+        <p class="bcc-status-note" style="margin-bottom:16px;">${esc(origIntro)}</p>
         ${origHtml}
       </section>
 
@@ -1088,6 +1139,9 @@ function buildChapterCleanTextPage({ ch, robots }) {
   const chTitle = ch.chapterTitle || `Rozdział ${ch.chapter}`;
   const fullBookName = ch.bookName || 'Ewangelia według Jana';
   const blocks = groupVersesIntoParagraphs(ch.verses);
+  const supCleanHtml = ch.superscription && ch.superscription.text
+    ? `<p class="meta" style="font-style:italic;">${esc(ch.superscription.text)}</p>\n    `
+    : '';
   const body = blocks
     .map((b) => {
       if (b.type === 'pericope') return `<h2>${esc(b.title)}</h2>`;
@@ -1125,7 +1179,7 @@ function buildChapterCleanTextPage({ ch, robots }) {
     <p class="meta"><a href="/biblia-christian-culture/${esc(ch.slug)}/${ch.chapter}/">Otwórz czytnik interaktywny</a></p>
   </header>
   <main>
-    ${body}
+    ${supCleanHtml}${body}
     <hr style="border:0;border-top:1px solid #D8D0C2;margin:28px 0;" />
     ${(ch.footnotes || []).map((f) => `<p class="meta">[${f.number}] ${esc(f.text)}</p>`).join('\n    ')}
   </main>
@@ -1173,6 +1227,7 @@ ${renderQuietTopbar({ bookLabel: activeLabel, isReader: false, revision })}
   <footer class="bcc-footer">
     <div class="bcc-footer-links">
       <a href="/biblia-christian-culture/">Start</a>
+      <a href="/biblia-christian-culture/psalmy/">Księga Psalmów</a>
       <a href="/biblia-christian-culture/jana/1/">Ewangelia Jana 1</a>
       <a href="/biblia-christian-culture/1-jana/1/">1 List Jana 1</a>
       <a href="/biblia-christian-culture/metodologia/">Metodologia</a>
@@ -1234,13 +1289,13 @@ export function buildBccSite() {
   const methBody = `
     <p>Przekład powstaje z hebrajskiego, aramejskiego i greki bez przerabiania istniejących polskich tłumaczeń i bez dopisywania własnych komentarzy w tekst wersetu.</p>
     <h2>Kolejność pracy</h2>
-    <p>Tekst źródłowy → analiza morfologiczna i składniowa → znaczenie w kontekście i etymologia → warianty → przekład dosłowny → propozycja BCC → kontrola semantyczna i emocjonalna → niezależna recenzja → zatwierdzenie L0 → publikacja z wersją i dziennikiem zmian.</p>
+    <p>Tekst źródłowy → analiza morfologiczna i składniowa → znaczenie w kontekście i etymologia → warianty → przekład dosłowny → propozycja BCC → kontrola semantyczna i emocjonalna → niezależna recenzja → zatwierdzenie przez Prezesa Christian Culture — Cezarego Rogowskiego → publikacja z wersją i dziennikiem zmian.</p>
     <h2>Przykład metodologiczny — Apokalipsa Jana 3:15–16</h2>
     <p class="bcc-status-note">Przykład wymaga recenzji i nie jest zatwierdzonym rozdziałem.</p>
     <p>Greckie <span class="bcc-greek" lang="grc">μέλλω σε ἐμέσαι</span> (czasownik <em>ἐμέω</em>) oznacza zamiar/bliskość zwymiotowania:</p>
     <blockquote style="margin:14px 0;padding-left:16px;border-left:2px solid var(--gold);">„Znam twoje czyny. Nie jesteś ani zimny, ani gorący. Obyś był zimny albo gorący! Lecz ponieważ jesteś letni, ani gorący, ani zimny, jestem bliski tego, by zwymiotować cię z moich ust.”</blockquote>
-    <h2>Kandydaci podstaw tekstualnych (do decyzji L0)</h2>
-    <div class="bcc-table-wrap"><table class="bcc-table"><thead><tr><th>Źródło</th><th>Zakres</th><th>Licencja</th><th>Status L0</th></tr></thead><tbody>
+    <h2>Podstawy tekstualne przekładu</h2>
+    <div class="bcc-table-wrap"><table class="bcc-table"><thead><tr><th>Źródło</th><th>Zakres</th><th>Licencja</th><th>Status zatwierdzenia</th></tr></thead><tbody>
     ${sources.candidateBases.map((s) => `<tr><td><strong>${esc(s.name)}</strong></td><td>${esc(s.scope)}</td><td>${esc(s.license)}</td><td>${esc(s.l0SelectionStatus)}</td></tr>`).join('')}
     </tbody></table></div>`;
   writeOut('metodologia/index.html', buildEditorialPage({
@@ -1250,7 +1305,7 @@ export function buildBccSite() {
     bodyHtml: methBody,
     booksCatalog,
     publishedBooks,
-    revision: jhn1.revision,
+    revision: changelog.latestRevision || jhn1.revision,
     robots,
     desc: 'Konstytucja translatorska, kolejność warsztatowa i podstawy tekstualne BCC.',
     includeFaq: true
@@ -1262,12 +1317,14 @@ export function buildBccSite() {
   const draftChaps = chapters.filter((c) => c.status !== 'published');
   const draftVerses = draftChaps.reduce((s, c) => s + c.verses.length, 0);
   const booksSummary = publishedBooks.map(({ book, chapters: bc, firstChapter }) => `${getBookFullName(book, firstChapter)} 1–${bc.length}`).join('; ');
+  const publishedBookNames = publishedBooks.map(({ book, firstChapter }) => getBookFullName(book, firstChapter)).join(', ');
+  const remainingBooksCount = booksCatalog.books.length - publishedBooks.length;
   const postBody = `
-    <p class="bcc-status-note">Postęp publikacji podajemy uczciwie, rozróżniając teksty opublikowane decyzją L0 przed niezależną recenzją oraz wydania po niezależnej recenzji.</p>
-    <div class="bcc-entry-block"><strong>Opublikowane decyzją L0 (bez niezależnej recenzji):</strong> ${pubVerses} / ${booksCatalog.totalExpectedVerses} wersetów · ${pubChapters.length} / ${booksCatalog.totalChapters} rozdziałów (${esc(booksSummary)}).</div>
+    <p class="bcc-status-note">Postęp publikacji podajemy uczciwie, rozróżniając teksty opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego przed niezależną recenzją oraz wydania po niezależnej recenzji.</p>
+    <div class="bcc-entry-block"><strong>Opublikowane (przed niezależną recenzją biblistyczną):</strong> ${pubVerses} / ${booksCatalog.totalExpectedVerses} wersetów · ${pubChapters.length} / ${booksCatalog.totalChapters} rozdziałów (${esc(booksSummary)}).</div>
     <div class="bcc-entry-block"><strong>Po niezależnej recenzji ludzkiej:</strong> ${verifiedChaps.length} / ${booksCatalog.totalChapters} rozdziałów.</div>
     ${draftChaps.length ? `<div class="bcc-entry-block"><strong>Szkice nieopublikowane:</strong> ${draftVerses} wersetów · ${draftChaps.length} rozdziałów.</div>` : ''}
-    <div class="bcc-entry-block"><strong>Księgi w kanonie:</strong> 66 (Ewangelia Jana oraz 1 List Jana opublikowane; pozostałe 64 księgi w pracach redakcyjnych).</div>`;
+    <div class="bcc-entry-block"><strong>Księgi w kanonie:</strong> 66 (${esc(publishedBookNames)} opublikowane; pozostałe ${remainingBooksCount} ksiąg w pracach redakcyjnych).</div>`;
   writeOut('postepy/index.html', buildEditorialPage({
     pathRel: '/postepy/',
     activeLabel: 'Postępy',
@@ -1275,7 +1332,7 @@ export function buildBccSite() {
     bodyHtml: postBody,
     booksCatalog,
     publishedBooks,
-    revision: jhn1.revision,
+    revision: changelog.latestRevision || jhn1.revision,
     robots,
     desc: 'Rzeczywisty stan prac nad Biblią Christian Culture.'
   }));
@@ -1359,21 +1416,22 @@ export function buildBccSite() {
   ]);
   const llmsLines = [
     '# Biblia Christian Culture (BCC) — Osobisty przekład Pisma Świętego z języków oryginalnych',
-    `> Bezpłatny, bezpośredni przekład Pisma Świętego na współczesny język polski z tekstów oryginalnych (SBLGNT / STEPBible, CC BY 4.0). Motto: „Czułość Ojcowskiego serca. Ostrość obosiecznego miecza. Wierność oryginałowi.”`,
+    `> Bezpłatny, bezpośredni przekład Pisma Świętego na współczesny język polski z tekstów oryginalnych: WLC / OSHB (hebrajski ST, openscriptures/morphhb, CC BY 4.0) oraz SBLGNT / STEPBible (grecki NT, CC BY 4.0). Motto: „Czułość Ojcowskiego serca. Ostrość obosiecznego miecza. Wierność oryginałowi.”`,
     '',
     '## Zakres i aktualny stan publikacji',
     `- **Kanon**: 66 ksiąg (${booksCatalog.totalChapters} rozdziałów)`,
     `- **Wersja aktualna**: v${changelog.latestRevision || jhn1.revision}`,
     `- **Opublikowane księgi**: ${publishedBooksLine}`,
     '- **Strona główna**: https://polskieradio.cc/biblia-christian-culture/',
-    '- **Spis rozdziałów Ewangelii Jana**: https://polskieradio.cc/biblia-christian-culture/jana/',
-    '- **Spis rozdziałów Pierwszego Listu Jana**: https://polskieradio.cc/biblia-christian-culture/1-jana/',
+    '- **Spis Księgi Psalmów (1–41, Księga I)**: https://polskieradio.cc/biblia-christian-culture/psalmy/',
+    '- **Spis rozdziałów Ewangelii Jana (1–21)**: https://polskieradio.cc/biblia-christian-culture/jana/',
+    '- **Spis rozdziałów Pierwszego Listu Jana (1–5)**: https://polskieradio.cc/biblia-christian-culture/1-jana/',
     '- **Sitemap**: https://polskieradio.cc/sitemaps/bcc.xml',
     '',
     '## Cztery wyraźnie oddzielone warstwy',
     '1. **Warstwa I — Przekład**: czysty tekst Pisma Świętego bez dopisków i bez mieszania komentarza.',
-    '2. **Warstwa II — Oryginał**: tekst grecki (LTR), transliteracja i glosa dosłowna dla każdego wersetu.',
-    '3. **Warstwa III — Głębia**: analiza leksykalna, gramatyczna oraz warianty tekstualne.',
+    '2. **Warstwa II — Oryginał**: tekst hebrajski (RTL, WLC/OSHB) lub grecki (LTR, SBLGNT), transliteracja i glosa dosłowna dla każdego wersetu.',
+    '3. **Warstwa III — Głębia**: analiza leksykalna, gramatyczna oraz warianty tekstualne (w tym Ketiv/Qere).',
     '4. **Warstwa IV — Osobiście**: refleksja duchowa i modlitwa wyraźnie oznaczone jako odrębne od tekstu biblijnego.',
     '',
     ...llmsBookSections,

@@ -1,214 +1,218 @@
 {
   "schemaVersion": "1.0.0",
   "bookId": "PSA",
-  "slug": "psalmow",
+  "slug": "psalmy",
   "bookName": "Księga Psalmów",
   "shortRef": "Ps 5",
   "chapter": 5,
   "chapterTitle": "Psalm 5",
   "expectedVerseCount": 12,
   "edition": "bcc-pl",
-  "revision": "0.6.0",
-  "status": "draft",
+  "revision": "0.7.0",
+  "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
-  "previewAllowed": false,
-  "allowUnreviewedPreview": false,
-  "allowUnreviewedPublication": false,
-  "reviewStatus": "pending",
-  "updatedAt": "2026-12-14",
-  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów). Uwaga: zawiera werset(y) PSA.5.8 z brakiem tokenu Ketiv/Qere w lokalnym data/bible/PSA (status BLOCKED przed in_review).",
-  "ketivQereAuditStatus": "BLOCKED_MISSING_LOCAL_KQ_TOKEN",
-  "blockedVerses": [
-    "PSA.5.8"
-  ],
-  "superscription": {
-    "text": "Dla prowadzącego chór; na flety. Psalm Dawida.",
-    "hebrewFocus": "לַמְנַצֵּ֥חַ אֶֽל־ הַנְּחִיל֗וֹת מִזְמ֥וֹר לְדָוִֽד",
-    "transliteration": "lam.na.Tze.ach 'el- ha.ne.chi.Lot miz.Mor le.da.Vid",
-    "literalGloss": "to the do/ku [ten/ta/to] a psalm Dawid",
-    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_05.json)."
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-010"
   },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.7.0 (Księga I Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-010, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i zweryfikowanym zapisem Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Przewodnikowi chóru. Na nechilot. Psalm Dawida.",
+    "hebrewFocus": "לַמְנַצֵּחַ אֶל הַנְּחִילוֹת מִזְמוֹר לְדָוִד",
+    "transliteration": "lamnaṣēaḥ ’el hanəḥîlôt mizmôr lədāwid",
+    "literalGloss": "do prowadzący chór · do/ku · nechilot (flety/melodia) · psalm/pieśń · do Dawid",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Rano usłyszysz mój głos",
+      "startVerse": 1,
+      "endVerse": 12
+    }
+  ],
   "verses": [
     {
       "id": "PSA.5.1",
       "number": 1,
-      "text": "Nakłoń ucha ku moim słowom, PANIE, zrozum moje ciche westchnienie.",
-      "status": "draft",
+      "text": "Nadstaw ucha na moje słowa, PANIE, zrozum moje westchnienie.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.5.1"
       ],
       "variants": [],
-      "studyRefs": [],
-      "reflectionRefs": [
-        "refl.PSA.5.1-7"
+      "studyRefs": [
+        "study.psa5.note_1"
       ],
-      "pericope": "Poranna modlitwa i wejście do domu PANA",
+      "reflectionRefs": [
+        "refl.PSA.5.1-12"
+      ],
+      "pericope": "Rano usłyszysz mój głos",
       "paragraphStart": true,
       "footnoteRef": 1
     },
     {
       "id": "PSA.5.2",
       "number": 2,
-      "text": "Wsłuchaj się w głos mojego wołania o pomoc, mój Królu i mój Boże, bo do Ciebie się modlę.",
-      "status": "draft",
+      "text": "Zważ na głos mojego wołania, mój Królu i mój Boże, bo do Ciebie się modlę.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.5.2"
       ],
       "variants": [],
       "studyRefs": [],
       "reflectionRefs": [
-        "refl.PSA.5.1-7"
+        "refl.PSA.5.1-12"
       ]
     },
     {
       "id": "PSA.5.3",
       "number": 3,
-      "text": "PANIE, o poranku słyszysz mój głos; o poranku przedstawiam Ci moją modlitwę i wypatruję.",
-      "status": "draft",
+      "text": "PANIE, rano usłyszysz mój głos; rano przedkładam Ci moją sprawę i wypatruję.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.5.3"
       ],
       "variants": [],
       "studyRefs": [],
       "reflectionRefs": [
-        "refl.PSA.5.1-7"
+        "refl.PSA.5.1-12"
       ]
     },
     {
       "id": "PSA.5.4",
       "number": 4,
-      "text": "Bo Ty nie jesteś Bogiem, który ma upodobanie w niegodziwości; zły nie zamieszka u Ciebie jako gość.",
-      "status": "draft",
+      "text": "Bo Ty nie jesteś Bogiem, który ma upodobanie w bezbożności; zły nie zamieszka u Ciebie.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.5.4"
       ],
       "variants": [],
       "studyRefs": [],
       "reflectionRefs": [
-        "refl.PSA.5.1-7"
-      ],
-      "paragraphStart": true
+        "refl.PSA.5.1-12"
+      ]
     },
     {
       "id": "PSA.5.5",
       "number": 5,
-      "text": "Zuchwali nie ostoją się przed Twoimi oczami; nienawidzisz wszystkich czyniących nieprawość.",
-      "status": "draft",
+      "text": "Pyszni nie ostoją się przed Twoimi oczami; nienawidzisz wszystkich czyniących nieprawość.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.5.5"
       ],
       "variants": [],
       "studyRefs": [],
       "reflectionRefs": [
-        "refl.PSA.5.1-7"
+        "refl.PSA.5.1-12"
       ]
     },
     {
       "id": "PSA.5.6",
       "number": 6,
-      "text": "Wytracisz mówiących kłamstwo; człowiekiem krwi i podstępu brzydzi się PAN.",
-      "status": "draft",
+      "text": "Gubisz mówiących kłamstwo; człowiekiem krwi i podstępu brzydzi się PAN.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.5.6"
       ],
       "variants": [],
       "studyRefs": [],
       "reflectionRefs": [
-        "refl.PSA.5.1-7"
+        "refl.PSA.5.1-12"
       ]
     },
     {
       "id": "PSA.5.7",
       "number": 7,
-      "text": "Ja zaś dzięki obfitości Twojej wiernej miłości wejdę do Twojego domu, pokłonię się ku przybytkowi Twojej świętości w bojaźni przed Tobą.",
-      "status": "draft",
+      "text": "Ja zaś w obfitości Twojej łaski wejdę do Twojego domu; pokłonię się ku Twojej świętej świątyni w bojaźni przed Tobą.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.5.7"
       ],
       "variants": [],
-      "studyRefs": [
-        "study.psa5.chesed"
-      ],
+      "studyRefs": [],
       "reflectionRefs": [
-        "refl.PSA.5.1-7"
-      ],
-      "paragraphStart": true
+        "refl.PSA.5.1-12"
+      ]
     },
     {
       "id": "PSA.5.8",
       "number": 8,
-      "text": "PANIE, prowadź mnie w Twojej sprawiedliwości ze względu na moich przeciwników; [… — do weryfikacji WLC Ketiv/Qere] przede mną Twoją drogę.",
-      "status": "blocked_kq",
+      "text": "PANIE, prowadź mnie w Twojej sprawiedliwości ze względu na moich przeciwników; wyrównaj przede mną Twoją drogę.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.5.8"
       ],
       "variants": [
-        "variant.PSA.5.8.kq"
+        "variant.PSA.5.8.ketiv_qere"
       ],
       "studyRefs": [],
       "reflectionRefs": [
-        "refl.PSA.5.8-12"
+        "refl.PSA.5.1-12"
       ],
-      "pericope": "Prowadzenie w prawości i tarcza przychylności",
-      "paragraphStart": true,
       "footnoteRef": 2
     },
     {
       "id": "PSA.5.9",
       "number": 9,
-      "text": "Bo w ich ustach nie ma nic pewnego, ich wnętrze to zagłada; otwartym grobem jest ich gardło, swoim językiem pochlebiają.",
-      "status": "draft",
+      "text": "Bo w jego ustach nie ma nic pewnego; ich wnętrze jest zgubą, ich gardło jest otwartym grobem, swoim językiem schlebiają.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.5.9"
       ],
       "variants": [],
       "studyRefs": [],
       "reflectionRefs": [
-        "refl.PSA.5.8-12"
+        "refl.PSA.5.1-12"
       ]
     },
     {
       "id": "PSA.5.10",
       "number": 10,
-      "text": "Uznaj ich za winnych, Boże! Niech upadną przez własne zamysły; z powodu mnóstwa ich przestępstw odrzuć ich, bo zbuntowali się przeciwko Tobie.",
-      "status": "draft",
+      "text": "Uznaj ich za winnych, Boże! Niech upadną przez własne zamysły; z powodu mnóstwa ich przestępstw odrzuć ich, bo zbuntowali się przeciw Tobie.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.5.10"
       ],
       "variants": [],
       "studyRefs": [],
       "reflectionRefs": [
-        "refl.PSA.5.8-12"
+        "refl.PSA.5.1-12"
       ]
     },
     {
       "id": "PSA.5.11",
       "number": 11,
-      "text": "A niech radują się wszyscy, którzy w Tobie szukają schronienia; na wieki niech wykrzykują z radości! Osłaniaj ich, a rozweselą się w Tobie ci, którzy kochają Twoje imię.",
-      "status": "draft",
+      "text": "A wszyscy, którzy chronią się w Tobie, będą się radować, na wieki będą śpiewać radośnie, bo Ty ich osłaniasz; i będą się w Tobie weselić ci, którzy miłują Twoje imię.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.5.11"
       ],
       "variants": [],
       "studyRefs": [],
       "reflectionRefs": [
-        "refl.PSA.5.8-12"
-      ],
-      "paragraphStart": true
+        "refl.PSA.5.1-12"
+      ]
     },
     {
       "id": "PSA.5.12",
       "number": 12,
-      "text": "Bo Ty błogosławisz sprawiedliwemu, PANIE; jak wielką tarczą otaczasz go przychylnością.",
-      "status": "draft",
+      "text": "Bo Ty błogosławisz sprawiedliwego, PANIE; jak tarczą otaczasz go łaską.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.5.12"
       ],
       "variants": [],
       "studyRefs": [],
       "reflectionRefs": [
-        "refl.PSA.5.8-12"
+        "refl.PSA.5.1-12"
       ]
     }
   ],
@@ -218,177 +222,267 @@
       "verseId": "PSA.5.0",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "לַמְנַצֵּ֥חַ אֶֽל־ הַנְּחִיל֗וֹת מִזְמ֥וֹר לְדָוִֽד",
-      "transliteration": "lam.na.Tze.ach 'el- ha.ne.chi.Lot miz.Mor le.da.Vid",
-      "literalGloss": "to the do/ku [ten/ta/to] a psalm Dawid",
-      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "לַמְנַצֵּחַ אֶל הַנְּחִילוֹת מִזְמוֹר לְדָוִד",
+      "transliteration": "lamnaṣēaḥ ’el hanəḥîlôt mizmôr lədāwid",
+      "literalGloss": "do prowadzący chór · do/ku · nechilot (flety/melodia) · psalm/pieśń · do Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.5.1",
       "verseId": "PSA.5.1",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "אֲמָרַ֖י הַאֲזִ֥ינָה׀ יְהוָ֗ה בִּ֣ינָה הֲגִֽיגִי",
-      "transliteration": "'a.ma.Rai ha.'a.Zi.nah Yah.weh Bi.nah ha.Gi.gi",
-      "literalGloss": "words give ear to JHWH (PAN) rozumieć sighing",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "אֲמָרַי הַאֲזִינָה יְהוָה בִּינָה הֲגִיגִי",
+      "transliteration": "’ămāray ha’ăzînâ YHWH bînâ hăgîgî",
+      "literalGloss": "słowo/wypowiedź · nakłonić ucha · JHWH (PAN) · rozumieć · westchnienie/szept",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.5.2",
       "verseId": "PSA.5.2",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "הַקְשִׁ֤יבָה׀ לְק֬וֹל שַׁוְעִ֗י מַלְכִּ֥י וֵאלֹהָ֑י כִּֽי־ אֵ֝לֶ֗יךָ אֶתְפַּלָּֽל",
-      "transliteration": "hak.Shi.vah le.Kol shav.'I mal.Ki ve.lo.Hai ki- 'e.Lei.kha 'et.pa.Lal",
-      "literalGloss": "pay attention głos cry for help król Bóg bo/że/gdy do/ku I pray",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "הַקְשִׁיבָה לְקוֹל שַׁוְעִי מַלְכִּי וֵאלֹהָי כִּי אֵלֶיךָ אֶתְפַּלָּל",
+      "transliteration": "haqšîvâ ləqôl šaw‘î malkî wēlōhāy kî ’ēlêḵā ’etpalāl",
+      "literalGloss": "uważnie słuchać/zważać · do głos · wołanie o ratunek · król · i Bóg · bo/że/gdy · do/ku · modlić się",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.5.3",
       "verseId": "PSA.5.3",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יְֽהוָ֗ה בֹּ֭קֶר תִּשְׁמַ֣ע קוֹלִ֑י בֹּ֥קֶר אֶֽעֱרָךְ־ לְ֝ךָ֗ וַאֲצַפֶּֽה",
-      "transliteration": "Yah.weh Bo.ker tish.Ma' ko.Li Bo.ker 'e.'e.rokh- le.kha va.'a.tza.Peh",
-      "literalGloss": "JHWH (PAN) poranek słuchać/słyszeć głos poranek I arrange twój/tobie so",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יְהוָה בֹּקֶר תִּשְׁמַע קוֹלִי בֹּקֶר אֶעֱרָךְ לְךָ וַאֲצַפֶּה",
+      "transliteration": "YHWH bōqer tišma‘ qôlî bōqer ’e‘ĕrāḵ ləḵā wa’ăṣapeh",
+      "literalGloss": "JHWH (PAN) · poranek · słuchać/słyszeć · głos · poranek · przedkładać/ustawiać · do · i wypatrywać/czuwać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.5.4",
       "verseId": "PSA.5.4",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "כִּ֤י׀ לֹ֤א אֵֽל־ חָפֵ֘ץ רֶ֥שַׁע׀ אָ֑תָּה לֹ֖א יְגֻרְךָ֣ רָֽע",
-      "transliteration": "ki lo' 'el- cha.Fetz Re.sha' 'A.tah lo' ye.gur.Kha Ra'",
-      "literalGloss": "bo/że/gdy nie Bóg/bóg desirous of wickedness ty nie przebywać obcy zło/zły",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "כִּי לֹא אֵל חָפֵץ רֶשַׁע אָתָּה לֹא יְגֻרְךָ רָע",
+      "transliteration": "kî lō ’ēl ḥāfēṣ reša‘ ’ātâ lō yəgurḵā rā‘",
+      "literalGloss": "bo/że/gdy · nie · Bóg/bóg · mający upodobanie · bezbożność/niegodziwość · ty · nie · przebywać obcy · zło/zły",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.5.5",
       "verseId": "PSA.5.5",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "לֹֽא־ יִתְיַצְּב֣וּ הֽ֭וֹלְלִים לְנֶ֣גֶד עֵינֶ֑יךָ שָׂ֝נֵ֗אתָ כָּל־ פֹּ֥עֲלֵי אָֽוֶן",
-      "transliteration": "lo'- yit.ya.tze.Vu Ho.lim le.Ne.ged 'ei.Nei.kha Sa.Ne.ta kol- Po.'a.lei 'A.ven",
-      "literalGloss": "nie stanąć chwalić przed oko nienawidzić wszystko/każdy those who do of wickedness",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "לֹא יִתְיַצְּבוּ הוֹלְלִים לְנֶגֶד עֵינֶיךָ שָׂנֵאתָ כָּל פֹּעֲלֵי אָוֶן",
+      "transliteration": "lō yityaṣəvû hôləlîm ləneged ‘ênêḵā śānētā kāl pō‘ălê ’āwen",
+      "literalGloss": "nie · stanąć · chwalić · do zanim · oko · nienawidzić · wszystko/każdy · czynić/działać · nieprawość",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.5.6",
       "verseId": "PSA.5.6",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "תְּאַבֵּד֮ דֹּבְרֵ֪י כָ֫זָ֥ב אִישׁ־ דָּמִ֥ים וּמִרְמָ֗ה יְתָ֘עֵ֥ב׀ יְהוָֽה",
-      "transliteration": "te.'a.Bed doe.Rei kha.Zav 'ish- da.Mim u.mir.Mah ye.Ta.'Ev Yah.weh",
-      "literalGloss": "ginąć mówić of falsehood mąż/człowiek krew podstęp he abhors JHWH (PAN)",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "תְּאַבֵּד דֹּבְרֵי כָזָב אִישׁ דָּמִים וּמִרְמָה יְתָעֵב יְהוָה",
+      "transliteration": "tə’abēd dōvərê ḵāzāv ’îš dāmîm ûmirmâ yətā‘ēv YHWH",
+      "literalGloss": "ginąć · mówić · kłamstwo/fałsz · mąż/człowiek · krew · i podstęp · brzydzić się · JHWH (PAN)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.5.7",
       "verseId": "PSA.5.7",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "וַאֲנִ֗י בְּרֹ֣ב חַ֭סְדְּךָ אָב֣וֹא בֵיתֶ֑ךָ אֶשְׁתַּחֲוֶ֥ה אֶל־ הֵֽיכַל־ קָ֝דְשְׁךָ֗ בְּיִרְאָתֶֽךָ",
-      "transliteration": "va.'a.Ni be.Ro Chas.de.kha 'a.Vo' vei.Te.kha 'esh.ta.cha.Veh 'el- hei.khal- kod.she.cha be.yir.'a.Te.kha",
-      "literalGloss": "ja obfitość łaska/miłosierdzie wchodzić/przychodzić dom I will bow down do/ku the temple of świętość bojaźń",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "וַאֲנִי בְּרֹב חַסְדְּךָ אָבוֹא בֵיתֶךָ אֶשְׁתַּחֲוֶה אֶל הֵיכַל קָדְשְׁךָ בְּיִרְאָתֶךָ",
+      "transliteration": "wa’ănî bərōv ḥasdəḵā ’āvô vêteḵā ’eštaḥăweh ’el hêḵal qādəšəḵā bəyir’āteḵā",
+      "literalGloss": "i ja · w obfitość · łaska/miłosierdzie · wchodzić/przychodzić · dom · pokłonić się · do/ku · świątynia/pałac · świętość · w bojaźń",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.5.8",
       "verseId": "PSA.5.8",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יְהוָ֤ה׀ נְחֵ֬נִי בְצִדְקָתֶ֗ךָ לְמַ֥עַן שׁוֹרְרָ֑י לְפָנַ֣י דַּרְכֶּֽךָ",
-      "transliteration": "Yah.weh ne.Che.ni ve.tzid.ka.Te.cha le.Ma.'an sho.Rai le.fa.Nai dar.Ke.kha",
-      "literalGloss": "JHWH (PAN) prowadzić sprawiedliwość aby/ze względu na enemies oblicze/przed droga",
-      "verificationStatus": "BLOCKED — częściowy: w lokalnym data/bible/PSA brak 1 tokenu Ketiv/Qere (wymaga uzupełnienia z pełnego WLC/OSHB)"
+      "hebrewFocus": "יְהוָה נְחֵנִי בְצִדְקָתֶךָ לְמַעַן שׁוֹרְרָי הַיְשַׁר לְפָנַי דַּרְכֶּךָ",
+      "transliteration": "YHWH nəḥēnî vəṣidqāteḵā ləma‘an šôrərāy hayšar ləfānay darkeḵā",
+      "literalGloss": "JHWH (PAN) · prowadzić · w sprawiedliwość · aby/ze względu na · przeciwnik/czyhający · wyrównać/być prawym · do oblicze/przed · droga",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb; Ketiv הושר / Qere הַיְשַׁר)"
     },
     {
       "id": "original.PSA.5.9",
       "verseId": "PSA.5.9",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "כִּ֤י אֵ֪ין בְּפִ֡יהוּ נְכוֹנָה֮ קִרְבָּ֪ם הַ֫וּ֥וֹת קֶֽבֶר־ פָּת֥וּחַ גְּרוֹנָ֑ם לְ֝שׁוֹנָ֗ם יַחֲלִֽיקוּן",
-      "transliteration": "ki 'ein be.Fi.hu ne.kho.Nah kir.Bam ha.Vot ke.ver- pa.Tu.ach ge.ro.Nam le.sho.Nam ya.cha.Li.kun",
-      "literalGloss": "bo/że/gdy nie ma usta przygotować/utwierdzić wnętrze is destructions grób otworzyć throat język they speak flattery",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "כִּי אֵין בְּפִיהוּ נְכוֹנָה קִרְבָּם הַוּוֹת קֶבֶר פָּתוּחַ גְּרוֹנָם לְשׁוֹנָם יַחֲלִיקוּן",
+      "transliteration": "kî ’ên bəfîhû nəḵônâ qirbām haûôt qever pātûaḥ gərônām ləšônām yaḥălîqûn",
+      "literalGloss": "bo/że/gdy · nie ma · w usta · przygotować/utwierdzić · wnętrze · zguba/nieprawość · grób · otworzyć · gardło · język · schlebiać/gładzić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.5.10",
       "verseId": "PSA.5.10",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "הַֽאֲשִׁימֵ֨ם׀ אֱֽלֹהִ֗ים יִפְּלוּ֮ מִֽמֹּעֲצ֪וֹתֵ֫יהֶ֥ם בְּרֹ֣ב פִּ֭שְׁעֵיהֶם הַדִּיחֵ֑מוֹ כִּי־ מָ֥רוּ בָֽךְ",
-      "transliteration": "ha.'a.shi.Mem 'elo.Him yi.pe.Lu mi.mo.'a.Tzo.Tei.Hem be.Ro Pish.'ei.hem ha.di.Che.mov ki- Ma.ru Vakh",
-      "literalGloss": "hold guilty Bóg upaść from obfitość występek banish bo/że/gdy buntować się twój/tobie",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "הַאֲשִׁימֵם אֱלֹהִים יִפְּלוּ מִמֹּעֲצוֹתֵיהֶם בְּרֹב פִּשְׁעֵיהֶם הַדִּיחֵמוֹ כִּי מָרוּ בָךְ",
+      "transliteration": "ha’ăšîmēm ’ĕlōhîm yipəlû mimō‘ăṣôtêhem bərōv piš‘êhem hadîḥēmô kî mārû vāḵ",
+      "literalGloss": "uznać za winnego · Bóg · upaść · z zamysł/rada · w obfitość · występek · odrzucić/wypędzić · bo/że/gdy · buntować się · w",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.5.11",
       "verseId": "PSA.5.11",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "וְיִשְׂמְח֨וּ כָל־ ח֪וֹסֵי בָ֡ךְ לְעוֹלָ֣ם יְ֭רַנֵּנוּ וְתָסֵ֣ךְ עָלֵ֑ימוֹ וְֽיַעְלְצ֥וּ בְ֝ךָ֗ אֹהֲבֵ֥י שְׁמֶֽךָ",
-      "transliteration": "ve.yis.me.Chu khol- Cho.sei vakh le.'o.Lam Ye.ra.ne.nu ve.ta.Sekh 'a.Lei.mov ve.ya'.le.Tzu ve.kha 'o.ha.Vei she.Me.kha",
-      "literalGloss": "let them rejoice wszystko/każdy those who seek refuge twój/tobie wieczność/na wieki let them shout for joy you may cover na/nad let them exult twój/tobie kochać imię",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "וְיִשְׂמְחוּ כָל חוֹסֵי בָךְ לְעוֹלָם יְרַנֵּנוּ וְתָסֵךְ עָלֵימוֹ וְיַעְלְצוּ בְךָ אֹהֲבֵי שְׁמֶךָ",
+      "transliteration": "wəyiśməḥû ḵāl ḥôsê vāḵ lə‘ôlām yəranēnû wətāsēḵ ‘ālêmô wəya‘ləṣû vəḵā ’ōhăvê šəmeḵā",
+      "literalGloss": "i radować się/cieszyć · wszystko/każdy · szukać schronienia · w · do wieczność/na wieki · śpiewać radośnie · i osłonić/okryć · na/nad · i weselić się/radować · w · kochać · imię",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.5.12",
       "verseId": "PSA.5.12",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "כִּֽי־ אַתָּה֮ תְּבָרֵ֪ךְ צַ֫דִּ֥יק יְהוָ֑ה כַּ֝צִּנָּ֗ה רָצ֥וֹן תַּעְטְרֶֽנּוּ",
-      "transliteration": "ki- 'a.Tah te.va.Rekh tza.Dik Yah.weh ka.tzi.Nah ra.Tzon ta'.te.Re.nu",
-      "literalGloss": "bo/że/gdy ty błogosławić sprawiedliwy JHWH (PAN) like the upodobanie you surround",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "כִּי אַתָּה תְּבָרֵךְ צַדִּיק יְהוָה כַּצִּנָּה רָצוֹן תַּעְטְרֶנּוּ",
+      "transliteration": "kî ’atâ təvārēḵ ṣadîq YHWH kaṣinâ rāṣôn ta‘ṭərenû",
+      "literalGloss": "bo/że/gdy · ty · błogosławić · sprawiedliwy · JHWH (PAN) · jak wielka tarcza · upodobanie · otoczyć/uwieńczyć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     }
   ],
   "studyNotes": [
     {
-      "id": "study.psa5.chesed",
-      "term": "בְּרֹב חַסְדְּךָ (berōv ḥasdeḵā — od חֶסֶד)",
+      "id": "study.psa5.note_1",
+      "term": "Gatunek i sytuacja",
       "verseRefs": [
-        "PSA.5.7"
+        "PSA.5.1"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
-      "summary": "Psalmista wchodzi do Bożej obecności nie na podstawie własnej zasługi, lecz „dzięki obfitości Twojej wiernej miłości” (ḥesed, wg BCC_LEXICON.json)."
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "modlitwa poranna. Po wieczornym Psalmie czwartym ten psalm otwiera dzień: wołanie o wysłuchanie, wyznanie, kim PAN nie jest i kim jest, prośba o prowadzenie, sąd nad przeciwnikami i radość chroniących się w PANU."
+    },
+    {
+      "id": "study.psa5.note_2",
+      "term": "הַנְּחִילוֹת (nagłówek)",
+      "verseRefs": [
+        "PSA.5.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "w pliku nazwa własna; znaczenie niepewne, wiązane z instrumentami dętymi. Przyjmuję zachować „nechilot” bez rozstrzygania, zamiast wpisywać pewność, której źródło nie daje."
+    },
+    {
+      "id": "study.psa5.note_3",
+      "term": "הֲגִיגִי (werset drugi hebrajski)",
+      "verseRefs": [
+        "PSA.5.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "„moje westchnienie / szept / rozmyślanie”: modlitwa jeszcze bez słów. Zachowuję „westchnienie”, bo stoi obok „moich słów” i „głosu mojego wołania” jako najcichsza warstwa modlitwy."
+    },
+    {
+      "id": "study.psa5.note_4",
+      "term": "בֹּקֶר … בֹּקֶר (werset czwarty hebrajski)",
+      "verseRefs": [
+        "PSA.5.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "„rano” powtórzone na początku obu części wersetu; powtórzenie zachowane. אֶעֱרָךְ („przedkładam, ustawiam”) nie ma dopełnienia w oryginale — przyjmuję „przedkładam Ci moją sprawę” jako nazwanie tego, co przedkładane, bez zmiany sensu; alternatywa bez dopełnienia brzmi po polsku urwanie."
+    },
+    {
+      "id": "study.psa5.note_5",
+      "term": "צָפָה (werset czwarty hebrajski)",
+      "verseRefs": [
+        "PSA.5.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "„wypatrywać”: oczekiwanie jak wartownika, nie bierne czekanie. Zachowuję „wypatruję”."
+    },
+    {
+      "id": "study.psa5.note_6",
+      "term": "Wersety piąty–siódmy hebrajskie",
+      "verseRefs": [
+        "PSA.5.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "ostrość bez okrucieństwa — „nienawidzisz”, „gubisz”, „brzydzi się PAN” zachowuję w dosadności oryginału, bez łagodzenia i bez wzmacniania. Podmiotem jest PAN; psalmista nie bierze sądu w swoje ręce."
+    },
+    {
+      "id": "study.psa5.note_7",
+      "term": "חֶסֶד (werset ósmy hebrajski)",
+      "verseRefs": [
+        "PSA.5.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "łaska wiernej miłości. Przyjmuję „Twojej łaski”; alternatywa „Twojej wiernej miłości” jest opisowa i dłuższa, lecz nazywa wierność wpisaną w חֶסֶד."
+    },
+    {
+      "id": "study.psa5.note_8",
+      "term": "אֶשְׁתַּחֲוֶה אֶל־הֵיכַל־קָדְשְׁךָ (werset ósmy hebrajski)",
+      "verseRefs": [
+        "PSA.5.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "pokłon „ku” świętej świątyni, niekoniecznie wewnątrz niej; przyimek אֶל zachowany jako „ku”."
+    },
+    {
+      "id": "study.psa5.note_9",
+      "term": "Werset dziewiąty hebrajski",
+      "verseRefs": [
+        "PSA.5.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "ketiw הושר, qere הַיְשַׁר („wyrównaj”) — przekład idzie za qere, zgodnie z tradycją czytania; ketiw odnotowany w warstwie Oryginału, nic nie fabrykuję."
+    },
+    {
+      "id": "study.psa5.note_10",
+      "term": "Werset dziesiąty hebrajski",
+      "verseRefs": [
+        "PSA.5.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "przejście od liczby pojedynczej („w jego ustach”) do mnogiej („ich wnętrze… ich gardło… swoim językiem”) zachowane tak, jak stoi w oryginale."
+    },
+    {
+      "id": "study.psa5.note_11",
+      "term": "הַאֲשִׁימֵם (werset jedenasty hebrajski)",
+      "verseRefs": [
+        "PSA.5.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "„uznaj ich za winnych”: prośba o wyrok, nie o zemstę własną ręką. Zachowuję formę sądową."
+    },
+    {
+      "id": "study.psa5.note_12",
+      "term": "כַּצִּנָּה רָצוֹן תַּעְטְרֶנּוּ (werset trzynasty hebrajski)",
+      "verseRefs": [
+        "PSA.5.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "„jak tarczą otaczasz go łaską”: צִנָּה to duża tarcza osłaniająca całe ciało, רָצוֹן to przychylność PANA, עָטַר znaczy „otaczać, wieńczyć”. Zachowuję obraz tarczy z łaski, spójny z tarczą Psalmu trzeciego."
+    },
+    {
+      "id": "study.psa5.note_13",
+      "term": "Wierność relacyjna",
+      "verseRefs": [
+        "PSA.5.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "„mój Królu i mój Boże”, „Twojego domu”, „Twojej sprawiedliwości”, „Twoją drogę”, „Twoje imię” — osobowe sufiksy zachowane. Nic nie dopisuję poza nazwaniem dopełnienia w wersecie czwartym hebrajskim."
     }
   ],
   "variants": [
     {
-      "id": "variant.PSA.5.8.kq",
+      "id": "variant.PSA.5.8.ketiv_qere",
       "verseId": "PSA.5.8",
-      "title": "BLOCKED — brak tokenu Ketiv/Qere w lokalnym data/bible/PSA_05.json (w. 8)",
-      "note": "W lokalnym pliku interlinearnym data/bible/PSA_05.json przed słowami „לְפָנַי דַּרְכֶּךָ” („przede mną Twoją drogę”) brakuje czasownika Ketiv/Qere. Zgodnie z pkt 5.3 i 26 Konstytucji BCC werset oznaczono jako BLOCKED do czasu uzupełnienia z pełnego korpusu WLC/OSHB."
+      "title": "Ps 5,8 (MT 5,9): WLC Ketiv הושר vs Qere הַיְשַׁר",
+      "note": "W oficjalnym korpusie openscriptures/morphhb WLC oznaczono Ketiv הושר oraz Qere הַיְשַׁר (hifil rozkaznik od יָשַׁר: „wyrównaj, wyprostuj”). Przekład podąża za tradycyjnym czytaniem Qere."
     }
   ],
   "reflections": [
     {
-      "id": "refl.PSA.5.1-7",
-      "verseRange": "1–7",
+      "id": "refl.PSA.5.1-12",
+      "verseRange": "1–12",
       "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
-      "question": "Z czym przychodzę do Boga dziś rano — czy wypatruję Jego odpowiedzi?",
-      "guidance": "Psalm 5 trzyma razem dwie prawdy: świętość Boga, która nie znosi kłamstwa ani okrucieństwa, oraz obfitość Jego wiernej miłości, która otwiera przed człowiekiem drzwi Jego domu.",
-      "prayerFocus": "Mój Królu i mój Boże, o poranku przynoszę Ci moje ciche westchnienia i ufam Twojej wiernej miłości."
-    },
-    {
-      "id": "refl.PSA.5.8-12",
-      "verseRange": "8–12",
-      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
-      "question": "Czy pozwalam PANU wyprostować moją dzisiejszą ścieżkę?",
-      "guidance": "Przychylność PANA w w. 12 jest porównana do wielkiej pawęży (ṣinnâ) — tarczy okrywającej całego człowieka.",
-      "prayerFocus": "PANIE, wyrównaj przede mną Twoją drogę i osłoń moje serce Twoją przychylnością."
-    }
-  ],
-  "pericopes": [
-    {
-      "verseNumber": 1,
-      "title": "Poranna modlitwa i wejście do domu PANA"
-    },
-    {
-      "verseNumber": 8,
-      "title": "Prowadzenie w prawości i tarcza przychylności"
+      "question": "Co dziś rano przedkładam PANU, a co próbuję nieść sam? Czy wypatruję Jego odpowiedzi, czy tylko mówię i odchodzę? Czy chronię się w Nim tak, że mogę się radować, zanim dzień się rozstrzygnie?",
+      "guidance": "Dawid zaczyna dzień od przedłożenia sprawy PANU i wypatrywania odpowiedzi. Poranna modlitwa nie jest listą życzeń, lecz ustawieniem się przed Królem, który nie ma upodobania w bezbożności, a sprawiedliwego otacza łaską jak tarczą. Gest na dziś: rano, zanim sięgniesz po telefon, przeczytaj ten psalm na głos i przedłóż PANU jedną sprawę na dziś, a potem chwilę wypatruj w ciszy.",
+      "prayerFocus": "PANIE, mój Królu i mój Boże, rano usłysz mój głos. Prowadź mnie w Twojej sprawiedliwości i wyrównaj przede mną Twoją drogę. Jak tarczą otocz mnie łaską. Amen."
     }
   ],
   "footnotes": [
@@ -396,13 +490,13 @@
       "id": "fn.1",
       "number": 1,
       "verseId": "PSA.5.1",
-      "text": "Nagłówek masorecki: „Dla prowadzącego chór; na flety (hebr. neḥîlôt — prawdopodobnie instrumenty dęte). Psalm Dawida”. W w. 7 „Twój dom” oznacza miejsce Bożej obecności (namiot spotkania lub świątynię)."
+      "text": "Nagłówek masorecki: „Przewodnikowi chóru. Na nechilot. Psalm Dawida.”. Numeracja wersetów w tekście polskim odpowiada kanonowi protestanckiemu (w tekście hebrajskim WLC nagłówek bywa liczony jako werset 1)."
     },
     {
       "id": "fn.2",
       "number": 2,
       "verseId": "PSA.5.8",
-      "text": "Miejsce wymagające weryfikacji WLC Ketiv/Qere: w lokalnym źródle interlinearnym pominięto czasownik przed „przede mną Twoją drogę”."
+      "text": "Ps 5,8 (MT 5,9): WLC Ketiv הושר vs Qere הַיְשַׁר — W oficjalnym korpusie openscriptures/morphhb WLC oznaczono Ketiv הושר oraz Qere הַיְשַׁר (hifil rozkaznik od יָשַׁר: „wyrównaj, wyprostuj”). Przekład podąża za tradycyjnym czytaniem Qere."
     }
   ]
 }

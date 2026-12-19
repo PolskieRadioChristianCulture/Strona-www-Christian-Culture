@@ -1,0 +1,461 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 41",
+  "chapter": 41,
+  "chapterTitle": "Psalm 41",
+  "expectedVerseCount": 13,
+  "edition": "bcc-pl",
+  "revision": "0.7.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-010"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.7.0 (Księga I Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-010, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Psalm Dawida.",
+    "hebrewFocus": "לַמְנַצֵּחַ מִזְמוֹר לְדָוִד",
+    "transliteration": "lamnaṣēaḥ mizmôr lədāwid",
+    "literalGloss": "do prowadzący chór · psalm/pieśń · do Dawid",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Błogosławieństwo dla wrażliwego na słabego",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Zdrada bliskiego przyjaciela i ufność w podniesienie przez PANA",
+      "startVerse": 5,
+      "endVerse": 12
+    },
+    {
+      "title": "Doksologia zamykająca Księgę Pierwszą Psałterza",
+      "startVerse": 13,
+      "endVerse": 13
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.41.1",
+      "number": 1,
+      "text": "Szczęśliwy, kto zważa na słabego i ubogiego — w dniu nieszczęścia wybawi go PAN!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.41.1"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa41.book1_doxology"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.41.1-13"
+      ],
+      "pericope": "Błogosławieństwo dla wrażliwego na słabego",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.41.2",
+      "number": 2,
+      "text": "PAN go strzeże i zachowuje przy życiu; będzie błogosławiony na ziemi i nie wydasz go na pastwę żądzy jego wrogów.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.41.2"
+      ],
+      "variants": [
+        "variant.PSA.41.2.ketiv_qere"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.41.1-13"
+      ],
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.41.3",
+      "number": 3,
+      "text": "PAN wesprze go na łożu choroby — całe jego posłanie odmieniasz w jego niemocy.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.41.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.41.1-13"
+      ]
+    },
+    {
+      "id": "PSA.41.4",
+      "number": 4,
+      "text": "Ja zaś powiedziałem: „PANIE, zmiłuj się nade mną! Uzdrów moją duszę, bo zgrzeszyłem przeciwko Tobie!”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.41.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.41.1-13"
+      ]
+    },
+    {
+      "id": "PSA.41.5",
+      "number": 5,
+      "text": "Moi wrogowie mówią o mnie złośliwie: „Kiedyż umrze i zaginie jego imię?”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.41.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.41.1-13"
+      ],
+      "pericope": "Zdrada bliskiego przyjaciela i ufność w podniesienie przez PANA",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.41.6",
+      "number": 6,
+      "text": "A gdy ktoś przychodzi mnie odwiedzić, mówi fałszywe słowa; jego serce gromadzi w sobie nieprawość, a wyszedłszy na zewnątrz — rozpowiada ją.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.41.6"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.41.1-13"
+      ]
+    },
+    {
+      "id": "PSA.41.7",
+      "number": 7,
+      "text": "Razem szepczą przeciwko mnie wszyscy, którzy mnie nienawidzą; obmyślają przeciwko mnie nieszczęście:",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.41.7"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.41.1-13"
+      ]
+    },
+    {
+      "id": "PSA.41.8",
+      "number": 8,
+      "text": "„Złowroga zaraza przylgnęła do niego — a kto się położył, już nie powstanie!”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.41.8"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.41.1-13"
+      ]
+    },
+    {
+      "id": "PSA.41.9",
+      "number": 9,
+      "text": "Nawet mój bliski przyjaciel, któremu zaufałem, który jadł mój chleb, podniósł przeciwko mnie piętę!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.41.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa41.ish_shelomi"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.41.1-13"
+      ],
+      "footnoteRef": 3
+    },
+    {
+      "id": "PSA.41.10",
+      "number": 10,
+      "text": "Lecz Ty, PANIE, zmiłuj się nade mną i podnieś mnie, abym im odpłacił!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.41.10"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.41.1-13"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.41.11",
+      "number": 11,
+      "text": "Po tym poznaję, że masz we mnie upodobanie: że mój wróg nie będzie tryumfował nade mną.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.41.11"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.41.1-13"
+      ]
+    },
+    {
+      "id": "PSA.41.12",
+      "number": 12,
+      "text": "A mnie w mojej prawości podtrzymujesz i stawiasz mnie przed Twoim obliczem na wieki.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.41.12"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.41.1-13"
+      ]
+    },
+    {
+      "id": "PSA.41.13",
+      "number": 13,
+      "text": "Błogosławiony niech będzie PAN, Bóg Izraela, od wieczności aż na wieczność! Amen i Amen!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.41.13"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa41.book1_doxology"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.41.1-13"
+      ],
+      "pericope": "Doksologia zamykająca Księgę Pierwszą Psałterza",
+      "paragraphStart": true,
+      "footnoteRef": 4
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.41.0",
+      "verseId": "PSA.41.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ מִזְמוֹר לְדָוִד",
+      "transliteration": "lamnaṣēaḥ mizmôr lədāwid",
+      "literalGloss": "do prowadzący chór · psalm/pieśń · do Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.41.1",
+      "verseId": "PSA.41.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַשְׁרֵי מַשְׂכִּיל אֶל דָּל בְּיוֹם רָעָה יְמַלְּטֵהוּ יְהוָה",
+      "transliteration": "’ašrê maśkîl ’el dāl bəyôm rā‘â yəmaləṭēhû YHWH",
+      "literalGloss": "szczęśliwy/błogosławiony · być rozumnym/zważać · do/ku · ubogi · w dzień · zło/zły · ujść/ocalić · JHWH (PAN)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.41.2",
+      "verseId": "PSA.41.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהוָה יִשְׁמְרֵהוּ וִיחַיֵּהוּ וְאֻשַּׁר בָּאָרֶץ וְאַל תִּתְּנֵהוּ בְּנֶפֶשׁ אֹיְבָיו",
+      "transliteration": "YHWH yišmərēhû wîḥayēhû wə’ušar bā’āreṣ wə’al titənēhû bənefeš ’ōyəvāyw",
+      "literalGloss": "JHWH (PAN) · strzec · i żyć · błogosławić/iść prosto · w ziemia/kraj · i nie (zakaz) · dawać · w dusza/życie · wróg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb; Ketiv יאשר / Qere וְאֻשַּׁר)"
+    },
+    {
+      "id": "original.PSA.41.3",
+      "verseId": "PSA.41.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהוָה יִסְעָדֶנּוּ עַל עֶרֶשׂ דְּוָי כָּל מִשְׁכָּבוֹ הָפַכְתָּ בְחָלְיוֹ",
+      "transliteration": "YHWH yis‘ādenû ‘al ‘ereś dəwāy kāl miškāvô hāfaḵtā vəḥāləyô",
+      "literalGloss": "JHWH (PAN) · wesprzeć/podtrzymać · na/nad · łoże/posłanie · choroba/niemoc · wszystko/każdy · posłanie/łoże · obrócić · w choroba",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.41.4",
+      "verseId": "PSA.41.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֲנִי אָמַרְתִּי יְהוָה חָנֵּנִי רְפָאָה נַפְשִׁי כִּי חָטָאתִי לָךְ",
+      "transliteration": "’ănî ’āmartî YHWH ḥānēnî rəfā’â nafšî kî ḥāṭātî lāḵ",
+      "literalGloss": "ja · mówić/rzec · JHWH (PAN) · okazać łaskę · uzdrowić · dusza/życie · bo/że/gdy · grzeszyć · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.41.5",
+      "verseId": "PSA.41.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אוֹיְבַי יֹאמְרוּ רַע לִי מָתַי יָמוּת וְאָבַד שְׁמוֹ",
+      "transliteration": "’ôyəvay yōmərû ra‘ lî mātay yāmût wə’āvad šəmô",
+      "literalGloss": "wróg · mówić/rzec · zło/zły · do · kiedy · umrzeć · i ginąć · imię",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.41.6",
+      "verseId": "PSA.41.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְאִם בָּא לִרְאוֹת שָׁוְא יְדַבֵּר לִבּוֹ יִקְבָּץ אָוֶן לוֹ יֵצֵא לַחוּץ יְדַבֵּר",
+      "transliteration": "wə’im bā lirôt šāwə yədabēr libô yiqbāṣ ’āwen lô yēṣē laḥûṣ yədabēr",
+      "literalGloss": "i jeśli · wchodzić/przychodzić · do widzieć · fałsz/marność · mówić · serce · zgromadzić · nieprawość · do · wychodzić · do na zewnątrz · mówić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.41.7",
+      "verseId": "PSA.41.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יַחַד עָלַי יִתְלַחֲשׁוּ כָּל שֹׂנְאָי עָלַי יַחְשְׁבוּ רָעָה לִי",
+      "transliteration": "yaḥad ‘ālay yitlaḥăšû kāl śōnə’āy ‘ālay yaḥšəvû rā‘â lî",
+      "literalGloss": "razem · na/nad · szeptać · wszystko/każdy · nienawidzić · na/nad · myśleć/zaliczyć · zło/zły · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.41.8",
+      "verseId": "PSA.41.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "דְּבַר בְּלִיַּעַל יָצוּק בּוֹ וַאֲשֶׁר שָׁכַב לֹא יוֹסִיף לָקוּם",
+      "transliteration": "dəvar bəliya‘al yāṣûq bô wa’ăšer šāḵav lō yôsîf lāqûm",
+      "literalGloss": "słowo/sprawa · niegodziwość/zguba · wylać/odlać · w · i który/że · leżeć · nie · dodać · do wstać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.41.9",
+      "verseId": "PSA.41.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "גַּם אִישׁ שְׁלוֹמִי אֲשֶׁר בָּטַחְתִּי בוֹ אוֹכֵל לַחְמִי הִגְדִּיל עָלַי עָקֵב",
+      "transliteration": "gam ’îš šəlômî ’ăšer bāṭaḥtî vô ’ôḵēl laḥmî higdîl ‘ālay ‘āqēv",
+      "literalGloss": "także · mąż/człowiek · pokój · który/że · ufać · w · jeść · chleb/pokarm · wywyższać/uwielbiać · na/nad · pięta",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.41.10",
+      "verseId": "PSA.41.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְאַתָּה יְהוָה חָנֵּנִי וַהֲקִימֵנִי וַאֲשַׁלְּמָה לָהֶם",
+      "transliteration": "wə’atâ YHWH ḥānēnî wahăqîmēnî wa’ăšaləmâ lāhem",
+      "literalGloss": "i ty · JHWH (PAN) · okazać łaskę · i wstać · i oddać/zapłacić · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.41.11",
+      "verseId": "PSA.41.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בְּזֹאת יָדַעְתִּי כִּי חָפַצְתָּ בִּי כִּי לֹא יָרִיעַ אֹיְבִי עָלָי",
+      "transliteration": "bəzōt yāda‘tî kî ḥāfaṣtā bî kî lō yārîa‘ ’ōyəvî ‘ālāy",
+      "literalGloss": "w ta/to · wiedzieć/poznać · bo/że/gdy · mieć upodobanie · w · bo/że/gdy · nie · wznosić okrzyk radości · wróg · na/nad",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.41.12",
+      "verseId": "PSA.41.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַאֲנִי בְּתֻמִּי תָּמַכְתָּ בִּי וַתַּצִּיבֵנִי לְפָנֶיךָ לְעוֹלָם",
+      "transliteration": "wa’ănî bətumî tāmaḵtā bî wataṣîvēnî ləfānêḵā lə‘ôlām",
+      "literalGloss": "i ja · w prawość/nieskazitelność · podtrzymywać · w · i stać · do oblicze/przed · do wieczność/na wieki",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.41.13",
+      "verseId": "PSA.41.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בָּרוּךְ יְהוָה אֱלֹהֵי יִשְׂרָאֵל מֵהָעוֹלָם וְעַד הָעוֹלָם אָמֵן וְאָמֵן",
+      "transliteration": "bārûḵ YHWH ’ĕlōhê yiśrā’ēl mēhā‘ôlām wə‘ad hā‘ôlām ’āmēn wə’āmēn",
+      "literalGloss": "błogosławić · JHWH (PAN) · Bóg · Izrael · z wieczność/na wieki · i aż do · wieczność/na wieki · amen/zaprawdę · i amen/zaprawdę",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa41.ish_shelomi",
+      "term": "אִישׁ שְׁלוֹמִי · אוֹכֵל לַחְמִי (’îš šəlômî · ’ôḵēl laḥmî)",
+      "verseRefs": [
+        "PSA.41.9"
+      ],
+      "summary": "Na starożytnym Bliskim Wschodzie wspólny posiłek był świętym znakiem przymierza i lojalności. Zdrada „męża mojego pokoju” staje się w J 13,18 zapowiedzią zdrady Judasza przy stole Wieczerzy.",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "study.psa41.book1_doxology",
+      "term": "בָּרוּךְ יְהוָה אֱלֹהֵי יִשְׂרָאֵל … אָמֵן וְאָמֵן",
+      "verseRefs": [
+        "PSA.41.1",
+        "PSA.41.13"
+      ],
+      "summary": "Psalm 41 zamyka pierwszą z pięciu ksiąg Psałterza (Psalmy 1–41). Błogosławieństwo אַשְׁרֵי („szczęśliwy”) z w. 1 odpowiada otwarciu Psalmu 1,1, a podwójne „Amen i Amen” w w. 13 pieczętuje całą Księgę Pierwszą uwielbieniem Boga Izraela.",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.41.2.ketiv_qere",
+      "verseId": "PSA.41.2",
+      "title": "Ps 41,2 (MT 41,3): WLC Ketiv יאשר vs Qere וְאֻשַּׁר",
+      "note": "W openscriptures/morphhb WLC oznaczono Ketiv יאשר (niedokonana forma pasywna „będzie uznawany za szczęśliwego”) i Qere וְאֻשַּׁר (forma dokonana ze spójnikiem waw: „i będzie błogosławiony na ziemi”). Przekład oddaje Qere."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.41.1-13",
+      "verseRange": "1–13",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy dostrzegasz dziś wokół siebie człowieka słabego i potrzebującego — i czy nawet w obliczu zawodu ze strony bliskich potrafisz zamknąć dzień uwielbieniem: „Błogosławiony niech będzie PAN”?",
+      "guidance": "Psalm 41 wieńczy Księgę Pierwszą Psałterza niezwykle ludzkim obrazem: wrażliwość na ubogiego, ból choroby i zdrady przyjaciela, a ponad wszystkim wierna dłoń Boga, który stawia człowieka przed Swoim obliczem na wieki.",
+      "prayerFocus": "PANIE, Boże Izraela, uzdrów moją duszę, otwórz moje oczy na słabych i postaw mnie przed Twoim obliczem na wieki. Błogosławiony bądź na wieczność! Amen i Amen."
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.41.1",
+      "text": "Nagłówek masorecki: „Dla prowadzącego chór. Psalm Dawida”. Psalm 41 zamyka Księgę Pierwszą Psałterza (Psalmy 1–41), spinając ją klamrą słowa אַשְׁרֵי („szczęśliwy”, Ps 1,1 i Ps 41,1)."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "verseId": "PSA.41.2",
+      "text": "W tekście masoreckim WLC występuje tu Ketiv/Qere: Ketiv יאשר („będzie uznany za szczęśliwego”) vs Qere וְאֻשַּׁר („i będzie błogosławiony / uznany za szczęśliwego”); przekład podąża za Qere."
+    },
+    {
+      "id": "fn.3",
+      "number": 3,
+      "verseId": "PSA.41.9",
+      "text": "Dosłownie „mąż mojego pokoju” (אִישׁ שְׁלוֹמִי) — zaufany przyjaciel, z którym dzieli się posiłek. Słowa „ten, który jadł mój chleb, podniósł przeciwko mnie piętę” cytuje Jezus podczas Ostatniej Wieczerzy (J 13,18)."
+    },
+    {
+      "id": "fn.4",
+      "number": 4,
+      "verseId": "PSA.41.13",
+      "text": "Uroczysta doksologia kończąca Pierwszą Księgę Psalmów (Ps 1–41; podobne doksologie zamykają pozostałe księgi Psałterza: Ps 72,18–19; 89,53; 106,48 oraz Ps 150)."
+    }
+  ]
+}

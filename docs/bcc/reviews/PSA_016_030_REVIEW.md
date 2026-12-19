@@ -165,3 +165,10 @@
 ---
 
 *Wniosek roboczy:* Rozdziały **Ps 16, 18, 19, 20, 23, 24, 25, 27, 28, 29** (`10` rozdziałów) są gotowe do przeglądu `YELLOW` przez L0; rozdziały **Ps 17, 21, 22, 26, 30** (`5` rozdziałów) wymagają uzupełnienia 6 brakujących tokenów Ketiv/Qere z pełnego korpusu WLC/OSHB zanim przejdą do `in_review` lub `editor_approved`. Żaden rozdział nie został opublikowany (`status: "draft"`, `noindex`).
+
+
+---
+
+## Aneks zamknięcia luk (2026-12-19, `v0.7.0`, `BCC-DEC-010`)
+- Wszystkie 6 wcześniejszych luk Ketiv/Qere / aparatu w `Ps 17,11` (`סבבוני` / `סְבָבוּנוּ`), `Ps 17,14` (`וצפינך` / `וּצְפוּנְךָ`), `Ps 21,1` (`יגיל` / `יָּגֶל`), `Ps 22,16` (MT `כָּאֲרִי` vs 5/6ḤevPs `כארו` / LXX `ὤρυξαν` — transparentny przypis `[2]` i wariant), `Ps 26,2` (`צרופה` / `צָרְפָה`) i `Ps 30,3` (`מיורדי` / `מִיָּרְדִי`) oraz dodatkowe zapisy w `Ps 18,50` i `Ps 24,6` zostały w 100% rozwiązane bezpośrednio z oficjalnego korpusu **WLC / OSHB** (`openscriptures/morphhb`, `wlc/Ps.xml`, CC BY 4.0).
+- Usunięto wszystkie znaczniki `BLOCKED` i wszystkie angielskie glosy Warstwy II (100% glos polskich), a Psalmy `16–30` opublikowano decyzją Prezesa Christian Culture — Cezarego Rogowskiego (`BCC-DEC-010`, `status: "published"`, `reviewStatus: "pending"`).

@@ -1,37 +1,54 @@
 {
   "schemaVersion": "1.0.0",
   "bookId": "PSA",
-  "slug": "psalmow",
+  "slug": "psalmy",
   "bookName": "Księga Psalmów",
   "shortRef": "Ps 20",
   "chapter": 20,
   "chapterTitle": "Psalm 20",
   "expectedVerseCount": 9,
   "edition": "bcc-pl",
-  "revision": "0.6.0",
-  "status": "draft",
+  "revision": "0.7.0",
+  "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
-  "previewAllowed": false,
-  "allowUnreviewedPreview": false,
-  "allowUnreviewedPublication": false,
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-010"
+  },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-17",
-  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów), bezpośredni przekład z hebrajskiego WLC / OSHB (BCC-DEC-002, BCC-DEC-004, BCC-DEC-005), oczekuje na przegląd L0 i niezależną recenzję.",
-  "ketivQereAuditStatus": "COMPLETE_LOCAL_WLC",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.7.0 (Księga I Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-010, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i pełnym rozwiązaniem zapisów Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
   "superscription": {
     "text": "Dla prowadzącego chór. Psalm Dawida.",
-    "hebrewFocus": "לַמְנַצֵּ֗חַ מִזְמ֥וֹר לְדָוִֽד",
-    "transliteration": "lam.na.Tze.ach miz.Mor le.da.Vid",
-    "literalGloss": "to the a psalm of",
-    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_20.json)."
+    "hebrewFocus": "לַמְנַצֵּחַ מִזְמוֹר לְדָוִד",
+    "transliteration": "lamnaṣēaḥ mizmôr lədāwid",
+    "literalGloss": "do prowadzący chór · psalm/pieśń · do Dawid",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
   },
+  "pericopes": [
+    {
+      "title": "Błogosławieństwo dla króla przed bitwą",
+      "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Ufność w imieniu PANA zamiast rydwanów",
+      "startVerse": 6,
+      "endVerse": 9
+    }
+  ],
   "verses": [
     {
       "id": "PSA.20.1",
       "number": 1,
       "text": "Niech PAN odpowie ci w dniu udręki, niech osłoni cię wysoko imię Boga Jakuba!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.20.1"
       ],
@@ -47,7 +64,7 @@
       "id": "PSA.20.2",
       "number": 2,
       "text": "Niech ześle ci pomoc ze świątyni i z Syjonu niech cię wesprze!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.20.2"
       ],
@@ -61,7 +78,7 @@
       "id": "PSA.20.3",
       "number": 3,
       "text": "Niech wspomni wszystkie twoje ofiary pokarmowe i twoje całopalenie niech przyjmie jako tłuste! Sela.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.20.3"
       ],
@@ -76,7 +93,7 @@
       "id": "PSA.20.4",
       "number": 4,
       "text": "Niech da ci według pragnień twojego serca i każdy twój zamysł niech wypełni!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.20.4"
       ],
@@ -90,7 +107,7 @@
       "id": "PSA.20.5",
       "number": 5,
       "text": "Będziemy wznosić okrzyki radości z twojego wybawienia i w imię naszego Boga rozwiniemy sztandary; niech PAN spełni wszystkie twoje prośby!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.20.5"
       ],
@@ -104,7 +121,7 @@
       "id": "PSA.20.6",
       "number": 6,
       "text": "Teraz wiem, że PAN wybawił Swojego pomazańca; odpowie mu ze Swoich świętych niebios zbawczą potęgą Swojej prawicy.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.20.6"
       ],
@@ -122,7 +139,7 @@
       "id": "PSA.20.7",
       "number": 7,
       "text": "Jedni w rydwanach, inni w koniach — my zaś wspominamy imię PANA, naszego Boga.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.20.7"
       ],
@@ -138,7 +155,7 @@
       "id": "PSA.20.8",
       "number": 8,
       "text": "Tamci ugięli się i padli, a my wstaliśmy i trwamy mocno.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.20.8"
       ],
@@ -152,7 +169,7 @@
       "id": "PSA.20.9",
       "number": 9,
       "text": "PANIE, wybaw! Niech Król odpowie nam w dniu naszego wołania!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.20.9"
       ],
@@ -172,100 +189,100 @@
       "verseId": "PSA.20.0",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "לַמְנַצֵּ֗חַ מִזְמ֥וֹר לְדָוִֽד",
-      "transliteration": "lam.na.Tze.ach miz.Mor le.da.Vid",
-      "literalGloss": "to the a psalm of",
-      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "לַמְנַצֵּחַ מִזְמוֹר לְדָוִד",
+      "transliteration": "lamnaṣēaḥ mizmôr lədāwid",
+      "literalGloss": "do prowadzący chór · psalm/pieśń · do Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.20.1",
       "verseId": "PSA.20.1",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יַֽעַנְךָ֣ יְ֭הוָה בְּי֣וֹם צָרָ֑ה יְ֝שַׂגֶּבְךָ֗ שֵׁ֤ם׀ אֱלֹהֵ֬י יַעֲקֹֽב",
-      "transliteration": "ya.'an.Kha Yah.weh be.Yom tza.Rah ye.sa.gev.kha shem 'e.lo.Hei ya.'a.Ko",
-      "literalGloss": "may he answer Yahweh w trouble may it set on high the name of the God of Jacob",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יַעַנְךָ יְהוָה בְּיוֹם צָרָה יְשַׂגֶּבְךָ שֵׁם אֱלֹהֵי יַעֲקֹב",
+      "transliteration": "ya‘anḵā YHWH bəyôm ṣārâ yəśagevḵā šēm ’ĕlōhê ya‘ăqōv",
+      "literalGloss": "odpowiadać · JHWH (PAN) · w dzień · ucisk · osłonić wysoko/wywyższyć · imię · Bóg · Jakub",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.20.2",
       "verseId": "PSA.20.2",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יִשְׁלַֽח־ עֶזְרְךָ֥ מִקֹּ֑דֶשׁ וּ֝מִצִּיּ֗וֹן יִסְעָדֶֽךָּ",
-      "transliteration": "yish.lach- 'ez.re.Kha mi.Ko.desh u.mi.tzi.Yon yis.'a.De.ka",
-      "literalGloss": "may he send help from from may he support",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יִשְׁלַח עֶזְרְךָ מִקֹּדֶשׁ וּמִצִּיּוֹן יִסְעָדֶךָּ",
+      "transliteration": "yišlaḥ ‘ezrəḵā miqōdeš ûmiṣiyôn yis‘ādekā",
+      "literalGloss": "posyłać · pomoc · z świętość · i z Syjon · wesprzeć/podtrzymać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.20.3",
       "verseId": "PSA.20.3",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יִזְכֹּ֥ר כָּל־ מִנְחֹתֶ֑ךָ וְעוֹלָתְךָ֖ יְדַשְּׁנֶ֣ה סֶֽלָה",
-      "transliteration": "yiz.Kor kol- min.cho.Te.kha ve.'o.la.te.Kha ye.da.she.Neh Se.lah",
-      "literalGloss": "may he remember all offerings burnt offering may he accept Selah",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יִזְכֹּר כָּל מִנְחֹתֶךָ וְעוֹלָתְךָ יְדַשְּׁנֶה סֶלָה",
+      "transliteration": "yizkōr kāl minḥōteḵā wə‘ôlātəḵā yədašəneh selâ",
+      "literalGloss": "pamiętać · wszystko/każdy · ofiara pokarmowa · i ofiara całopalna · tłuścić · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.20.4",
       "verseId": "PSA.20.4",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יִֽתֶּן־ לְךָ֥ כִלְבָבֶ֑ךָ וְֽכָל־ עֲצָתְךָ֥ יְמַלֵּֽא",
-      "transliteration": "yi.ten- le.Kha khil.va.Ve.kha ve.khol 'a.tza.te.Kha ye.ma.Le'",
-      "literalGloss": "may he give to according to every plan may he fulfill",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יִתֶּן לְךָ כִלְבָבֶךָ וְכָל עֲצָתְךָ יְמַלֵּא",
+      "transliteration": "yiten ləḵā ḵilvāveḵā wəḵāl ‘ăṣātəḵā yəmalē",
+      "literalGloss": "dawać · do · jak serce · i wszystko/każdy · rada/zamysł · napełnić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.20.5",
       "verseId": "PSA.20.5",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "נְרַנְּנָ֤ה׀ בִּ֘ישׁ֤וּעָתֶ֗ךָ וּבְשֵֽׁם־ אֱלֹהֵ֥ינוּ נִדְגֹּ֑ל יְמַלֵּ֥א יְ֝הוָ֗ה כָּל־ מִשְׁאֲלוֹתֶֽיךָ",
-      "transliteration": "ne.ra.ne.Nah bi.Shu.'a.Te.kha u.ve.shem- 'e.lo.Hei.nu nid.Gol ye.ma.Le' Yah.weh kol- mish.'a.lo.Tei.kha",
-      "literalGloss": "we will shout for joy at w God we will raise a banner may he fulfill Yahweh all requests",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "נְרַנְּנָה בִּישׁוּעָתֶךָ וּבְשֵׁם אֱלֹהֵינוּ נִדְגֹּל יְמַלֵּא יְהוָה כָּל מִשְׁאֲלוֹתֶיךָ",
+      "transliteration": "nəranənâ bîšû‘āteḵā ûvəšēm ’ĕlōhênû nidgōl yəmalē YHWH kāl miš’ălôtêḵā",
+      "literalGloss": "śpiewać radośnie · w zbawienie/wybawienie · i w imię · Bóg · rozwinąć sztandar · napełnić · JHWH (PAN) · wszystko/każdy · prośba/pragnienie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.20.6",
       "verseId": "PSA.20.6",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "עַתָּ֤ה יָדַ֗עְתִּי כִּ֤י הוֹשִׁ֥יעַ׀ יְהוָ֗ה מְשִׁ֫יח֥וֹ יַ֭עֲנֵהוּ מִשְּׁמֵ֣י קָדְשׁ֑וֹ בִּ֝גְבֻר֗וֹת יֵ֣שַׁע יְמִינֽוֹ",
-      "transliteration": "'a.Tah ya.Da'.ti ki ho.Shi.a' Yah.weh me.Shi.Cho Ya.'a.ne.hu mi.she.Mei ka.de.Sho big.vu.Rot Ye.sha' ye.mi.No",
-      "literalGloss": "now I know that he delivers Yahweh anointed he answers from holiness u/z the salvation of right hand",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "עַתָּה יָדַעְתִּי כִּי הוֹשִׁיעַ יְהוָה מְשִׁיחוֹ יַעֲנֵהוּ מִשְּׁמֵי קָדְשׁוֹ בִּגְבֻרוֹת יֵשַׁע יְמִינוֹ",
+      "transliteration": "‘atâ yāda‘tî kî hôšîa‘ YHWH məšîḥô ya‘ănēhû mišəmê qādəšô bigvurôt yēša‘ yəmînô",
+      "literalGloss": "teraz · wiedzieć/poznać · bo/że/gdy · wybawić · JHWH (PAN) · pomazaniec/Mesjasz · odpowiadać · z niebo · świętość · w potęga/moc · zbawienie/ratunek · prawica",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.20.7",
       "verseId": "PSA.20.7",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "אֵ֣לֶּה בָ֭רֶכֶב וְאֵ֣לֶּה בַסּוּסִ֑ים וַאֲנַ֓חְנוּ׀ בְּשֵׁם־ יְהוָ֖ה אֱלֹהֵ֣ינוּ נַזְכִּֽיר",
-      "transliteration": "'E.leh Va.re.khev ve.'E.leh va.su.Sim va.'a.Nach.nu be.shem- Yah.weh 'e.lo.Hei.nu naz.Kir",
-      "literalGloss": "these in the these in the we w Yahweh God we bring to remembrance",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "אֵלֶּה בָרֶכֶב וְאֵלֶּה בַסּוּסִים וַאֲנַחְנוּ בְּשֵׁם יְהוָה אֱלֹהֵינוּ נַזְכִּיר",
+      "transliteration": "’ēleh vāreḵev wə’ēleh vasûsîm wa’ănaḥnû bəšēm YHWH ’ĕlōhênû nazkîr",
+      "literalGloss": "ci/te · w rydwan · i ci/te · w koń · i my · w imię · JHWH (PAN) · Bóg · pamiętać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.20.8",
       "verseId": "PSA.20.8",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "הֵ֭מָּה כָּרְע֣וּ וְנָפָ֑לוּ וַאֲנַ֥חְנוּ קַּ֝֗מְנוּ וַנִּתְעוֹדָֽד",
-      "transliteration": "He.mah ka.re.'U ve.na.Fa.lu va.'a.Nach.nu Kam.nu va.nit.'o.Dad",
-      "literalGloss": "they they bow down they fall we we arise we have kept upright",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "הֵמָּה כָּרְעוּ וְנָפָלוּ וַאֲנַחְנוּ קַּמְנוּ וַנִּתְעוֹדָד",
+      "transliteration": "hēmâ kārə‘û wənāfālû wa’ănaḥnû qamnû wanit‘ôdād",
+      "literalGloss": "oni · powalić/zgiąć kolana · i upaść · i my · wstać · i świadczyć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.20.9",
       "verseId": "PSA.20.9",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יְהוָ֥ה הוֹשִׁ֑יעָה הַ֝מֶּ֗לֶךְ יַעֲנֵ֥נוּ בְיוֹם־ קָרְאֵֽנוּ",
-      "transliteration": "Yah.weh ho.Shi.'ah ha.Me.lekh ya.'a.Ne.nu ve.yom- ka.re.'E.nu",
-      "literalGloss": "O Yahweh save [ten/ta/to] may he answer on call out",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יְהוָה הוֹשִׁיעָה הַמֶּלֶךְ יַעֲנֵנוּ בְיוֹם קָרְאֵנוּ",
+      "transliteration": "YHWH hôšî‘â hameleḵ ya‘ănēnû vəyôm qārə’ēnû",
+      "literalGloss": "JHWH (PAN) · wybawić · król · odpowiadać · w dzień · wołać/nazywać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     }
   ],
   "studyNotes": [
@@ -275,7 +292,7 @@
       "verseRefs": [
         "PSA.20.6"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
       "summary": "W Ps 20 modlitwa wspólnoty o ratunek dla namaszczonego króla przechodzi w pewność, że to PAN jest prawdziwym Królem odpowiadającym z niebios."
     },
     {
@@ -284,7 +301,7 @@
       "verseRefs": [
         "PSA.20.7"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
       "summary": "Czasownik zāḵar w Hiphil oznacza przyzywanie, chlubienie się i głośne wspominanie imienia PANA jako jedynego oparcia."
     }
   ],
@@ -304,16 +321,6 @@
       "question": "Na czym naprawdę opieram poczucie bezpieczeństwa w dniu próby?",
       "guidance": "Kontrast rydwanów i imienia PANA przypomina, że trwała moc rodzi się z zaufania żywemu Bogu.",
       "prayerFocus": "PANIE, nasz Boże, niech w dniu trudności naszym jedynym sztandarem będzie Twoje imię."
-    }
-  ],
-  "pericopes": [
-    {
-      "verseNumber": 1,
-      "title": "Błogosławieństwo dla króla przed bitwą"
-    },
-    {
-      "verseNumber": 6,
-      "title": "Ufność w imieniu PANA zamiast rydwanów"
     }
   ],
   "footnotes": [

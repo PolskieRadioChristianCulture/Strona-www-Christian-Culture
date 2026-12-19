@@ -1,61 +1,73 @@
 {
   "schemaVersion": "1.0.0",
   "bookId": "PSA",
-  "slug": "psalmow",
+  "slug": "psalmy",
   "bookName": "Księga Psalmów",
   "shortRef": "Ps 12",
   "chapter": 12,
   "chapterTitle": "Psalm 12",
   "expectedVerseCount": 8,
   "edition": "bcc-pl",
-  "revision": "0.6.0",
-  "status": "draft",
+  "revision": "0.7.0",
+  "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
-  "previewAllowed": false,
-  "allowUnreviewedPreview": false,
-  "allowUnreviewedPublication": false,
-  "reviewStatus": "pending",
-  "updatedAt": "2026-12-14",
-  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów), bezpośredni przekład z hebrajskiego WLC / OSHB (BCC-DEC-002, BCC-DEC-004, BCC-DEC-005), oczekuje na przegląd L0 i niezależną recenzję.",
-  "ketivQereAuditStatus": "COMPLETE_LOCAL_WLC",
-  "superscription": {
-    "text": "Dla prowadzącego chór; na oktawę. Psalm Dawida.",
-    "hebrewFocus": "לַמְנַצֵּ֥חַ עַֽל־ הַשְּׁמִינִ֗ית מִזְמ֥וֹר לְדָוִֽד",
-    "transliteration": "lam.na.Tze.ach 'al- ha.she.mi.Nit miz.Mor le.da.Vid",
-    "literalGloss": "to the na/nad [ten/ta/to] a psalm Dawid",
-    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_12.json)."
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-010"
   },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.7.0 (Księga I Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-010, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i zweryfikowanym zapisem Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Przewodnikowi chóru, na Szeminit. Psalm Dawida.",
+    "hebrewFocus": "לַמְנַצֵּחַ עַל הַשְּׁמִינִית מִזְמוֹר לְדָוִד",
+    "transliteration": "lamnaṣēaḥ ‘al hašəmînît mizmôr lədāwid",
+    "literalGloss": "do prowadzący chór · na/nad · szeminit (ósmy ton/oktawa) · psalm/pieśń · do Dawid",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Ratuj, PANIE, bo skończył się pobożny",
+      "startVerse": 1,
+      "endVerse": 8
+    }
+  ],
   "verses": [
     {
       "id": "PSA.12.1",
       "number": 1,
-      "text": "Wybaw, PANIE, bo zabrakło wiernego, bo zniknęli prawi spośród synów ludzkich!",
-      "status": "draft",
+      "text": "Ratuj, PANIE, bo skończył się pobożny, bo zniknęli wierni spośród synów ludzkich.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.12.1"
       ],
       "variants": [],
-      "studyRefs": [],
+      "studyRefs": [
+        "study.psa12.note_1"
+      ],
       "reflectionRefs": [
         "refl.PSA.12.1-8"
       ],
-      "pericope": "Fałsz ludzkich warg i czyste słowa PANA",
+      "pericope": "Ratuj, PANIE, bo skończył się pobożny",
       "paragraphStart": true,
       "footnoteRef": 1
     },
     {
       "id": "PSA.12.2",
       "number": 2,
-      "text": "Kłamstwo mówią jeden do drugiego; gładkimi wargami, z sercem i sercem przemawiają.",
-      "status": "draft",
+      "text": "Mówią fałsz, każdy do swojego bliźniego; wargami pochlebstwa, z rozdwojonym sercem mówią.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.12.2"
       ],
       "variants": [],
-      "studyRefs": [
-        "study.psa12.lev_valev"
-      ],
+      "studyRefs": [],
       "reflectionRefs": [
         "refl.PSA.12.1-8"
       ]
@@ -63,8 +75,8 @@
     {
       "id": "PSA.12.3",
       "number": 3,
-      "text": "Niech wytnie PAN wszystkie gładkie wargi, język mówiący zuchwałe rzeczy,",
-      "status": "draft",
+      "text": "Niech PAN wytępi wszystkie wargi pochlebstwa, język mówiący wielkie rzeczy,",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.12.3"
       ],
@@ -77,8 +89,8 @@
     {
       "id": "PSA.12.4",
       "number": 4,
-      "text": "tych, którzy powiedzieli: „Naszym językiem zwyciężymy, nasze wargi są z nami — któż jest panem nad nami?”.",
-      "status": "draft",
+      "text": "tych, którzy mówią: „Naszym językiem przeważymy; nasze wargi są z nami — kto jest naszym panem?”.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.12.4"
       ],
@@ -91,8 +103,8 @@
     {
       "id": "PSA.12.5",
       "number": 5,
-      "text": "„Z powodu ucisku udręczonych, z powodu jęku ubogich teraz powstanę — mówi PAN — postawię w zbawieniu tego, ku któremu dyszą wrogością”.",
-      "status": "draft",
+      "text": "„Z powodu ucisku ubogich, z powodu jęku nędzarzy teraz powstanę — mówi PAN — dam bezpieczeństwo temu, który za nim wzdycha”.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.12.5"
       ],
@@ -100,32 +112,27 @@
       "studyRefs": [],
       "reflectionRefs": [
         "refl.PSA.12.1-8"
-      ],
-      "paragraphStart": true
+      ]
     },
     {
       "id": "PSA.12.6",
       "number": 6,
-      "text": "Słowa PANA są słowami czystymi — jak srebro wytopione w tyglu z ziemi, siedmiokrotnie oczyszczone.",
-      "status": "draft",
+      "text": "Słowa PANA to słowa czyste, srebro oczyszczone w tyglu na ziemi, siedmiokrotnie przefiltrowane.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.12.6"
       ],
-      "variants": [
-        "variant.PSA.12.6.baalil"
-      ],
+      "variants": [],
       "studyRefs": [],
       "reflectionRefs": [
         "refl.PSA.12.1-8"
-      ],
-      "paragraphStart": true,
-      "footnoteRef": 2
+      ]
     },
     {
       "id": "PSA.12.7",
       "number": 7,
-      "text": "Ty, PANIE, ustrzeżesz ich, zachowasz każdego z nich od tego pokolenia na wieki.",
-      "status": "draft",
+      "text": "Ty, PANIE, będziesz ich strzegł, zachowasz go od tego pokolenia na wieki.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.12.7"
       ],
@@ -138,8 +145,8 @@
     {
       "id": "PSA.12.8",
       "number": 8,
-      "text": "Wokoło przechadzają się niegodziwi, gdy wśród synów ludzkich wywyższona zostaje podłość.",
-      "status": "draft",
+      "text": "Wokół chodzą bezbożni, gdy podłość jest wywyższona wśród synów ludzkich.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.12.8"
       ],
@@ -156,125 +163,193 @@
       "verseId": "PSA.12.0",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "לַמְנַצֵּ֥חַ עַֽל־ הַשְּׁמִינִ֗ית מִזְמ֥וֹר לְדָוִֽד",
-      "transliteration": "lam.na.Tze.ach 'al- ha.she.mi.Nit miz.Mor le.da.Vid",
-      "literalGloss": "to the na/nad [ten/ta/to] a psalm Dawid",
-      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "לַמְנַצֵּחַ עַל הַשְּׁמִינִית מִזְמוֹר לְדָוִד",
+      "transliteration": "lamnaṣēaḥ ‘al hašəmînît mizmôr lədāwid",
+      "literalGloss": "do prowadzący chór · na/nad · szeminit (ósmy ton/oktawa) · psalm/pieśń · do Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.12.1",
       "verseId": "PSA.12.1",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "הוֹשִׁ֣יעָה יְ֭הוָה כִּי־ גָמַ֣ר חָסִ֑יד כִּי־ פַ֥סּוּ אֱ֝מוּנִ֗ים מִבְּנֵ֥י אָדָֽם",
-      "transliteration": "ho.Shi.'ah Yah.weh ki- ga.Mar cha.Sid ki- Fa.su 'e.mu.Nim mi.be.Nei 'a.Dam",
-      "literalGloss": "wybawić JHWH (PAN) bo/że/gdy he has come to an end the faithful bo/że/gdy they have vanished faithful people syn człowiek (Adam)",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "הוֹשִׁיעָה יְהוָה כִּי גָמַר חָסִיד כִּי פַסּוּ אֱמוּנִים מִבְּנֵי אָדָם",
+      "transliteration": "hôšî‘â YHWH kî gāmar ḥāsîd kî fasû ’ĕmûnîm mibənê ’ādām",
+      "literalGloss": "wybawić · JHWH (PAN) · bo/że/gdy · położyć kres/dopełnić · wierny/pobożny · bo/że/gdy · zniknąć/ustać · wierzyć/być wiernym · z syn · człowiek (Adam)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.12.2",
       "verseId": "PSA.12.2",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "שָׁ֤וְא׀ יְֽדַבְּרוּ֮ אִ֤ישׁ אֶת־ רֵ֫עֵ֥הוּ שְׂפַ֥ת חֲלָק֑וֹת בְּלֵ֖ב וָלֵ֣ב יְדַבֵּֽרוּ",
-      "transliteration": "shav' ye.da.be.Ru 'ish 'et- re.'E.hu se.Fat cha.la.Kot be.Lev va.Lev ye.da.Be.ru",
-      "literalGloss": "falsehood mówić mąż/człowiek z/u bliźni warga/mowa flatteries serce serce mówić",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "שָׁוְא יְדַבְּרוּ אִישׁ אֶת רֵעֵהוּ שְׂפַת חֲלָקוֹת בְּלֵב וָלֵב יְדַבֵּרוּ",
+      "transliteration": "šāwə yədabərû ’îš ’et rē‘ēhû śəfat ḥălāqôt bəlēv wālēv yədabērû",
+      "literalGloss": "fałsz/marność · mówić · mąż/człowiek · z/u · bliźni · warga/mowa · pochlebstwo/dział · w serce · i serce · mówić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.12.3",
       "verseId": "PSA.12.3",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יַכְרֵ֣ת יְ֭הוָה כָּל־ שִׂפְתֵ֣י חֲלָק֑וֹת לָ֝שׁ֗וֹן מְדַבֶּ֥רֶת גְּדֹלֽוֹת",
-      "transliteration": "yakh.Ret Yah.weh kol- sif.Tei cha.la.Kot la.Shon me.da.Be.ret ge.do.Lot",
-      "literalGloss": "odciąć/zawrzeć (przymierze) JHWH (PAN) wszystko/każdy warga/mowa flatteries język mówić wielki",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יַכְרֵת יְהוָה כָּל שִׂפְתֵי חֲלָקוֹת לָשׁוֹן מְדַבֶּרֶת גְּדֹלוֹת",
+      "transliteration": "yaḵrēt YHWH kāl śiftê ḥălāqôt lāšôn mədaberet gədōlôt",
+      "literalGloss": "odciąć/zawrzeć (przymierze) · JHWH (PAN) · wszystko/każdy · warga/mowa · pochlebstwo/dział · język · mówić · wielki",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.12.4",
       "verseId": "PSA.12.4",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "אֲשֶׁ֤ר אָֽמְר֨וּ׀ לִלְשֹׁנֵ֣נוּ נַ֭גְבִּיר שְׂפָתֵ֣ינוּ אִתָּ֑נוּ מִ֖י אָד֣וֹן לָֽנוּ",
-      "transliteration": "'a.Sher 'a.me.Ru lil.sho.Ne.nu Nag.bir se.fa.Tei.nu 'i.Ta.nu mi 'a.Don La.nu",
-      "literalGloss": "który/że mówić/rzec język we will make strong warga/mowa z/u kto? pan nasz/nam",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "אֲשֶׁר אָמְרוּ לִלְשֹׁנֵנוּ נַגְבִּיר שְׂפָתֵינוּ אִתָּנוּ מִי אָדוֹן לָנוּ",
+      "transliteration": "’ăšer ’āmərû lilšōnēnû nagbîr śəfātênû ’itānû mî ’ādôn lānû",
+      "literalGloss": "który/że · mówić/rzec · do język · umocnić/zwyciężyć · warga/mowa · z/u · kto? · pan · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.12.5",
       "verseId": "PSA.12.5",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "מִשֹּׁ֥ד עֲנִיִּים֮ מֵאַנְקַ֪ת אֶבְי֫וֹנִ֥ים עַתָּ֣ה אָ֭קוּם יֹאמַ֣ר יְהוָ֑ה אָשִׁ֥ית בְּ֝יֵ֗שַׁע יָפִ֥יחַֽ לֽוֹ",
-      "transliteration": "mi.Shod 'a.ni.Yim me.'an.Kat 'ev.Yo.Nim 'a.Tah 'A.kum yo.Mar Yah.weh 'a.Shit be.Ye.sha' ya.Fi.ach lo",
-      "literalGloss": "from afflicted people from needy people teraz wstać mówić/rzec JHWH (PAN) położyć/ustanowić w one who he pants jego/mu",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "מִשֹּׁד עֲנִיִּים מֵאַנְקַת אֶבְיוֹנִים עַתָּה אָקוּם יֹאמַר יְהוָה אָשִׁית בְּיֵשַׁע יָפִיחַ לוֹ",
+      "transliteration": "mišōd ‘ăniyîm mē’anqat ’evyônîm ‘atâ ’āqûm yōmar YHWH ’āšît bəyēša‘ yāfîaḥ lô",
+      "literalGloss": "z ucisk/spustoszenie · ubogi/uciśniony · z jęk/westchnienie · ubogi/potrzebujący · teraz · wstać · mówić/rzec · JHWH (PAN) · położyć/ustanowić · w zbawienie/ratunek · dyszeć/dmuchać · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.12.6",
       "verseId": "PSA.12.6",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "אִֽמֲר֣וֹת יְהוָה֮ אֲמָר֪וֹת טְהֹ֫ר֥וֹת כֶּ֣סֶף צָ֭רוּף בַּעֲלִ֣יל לָאָ֑רֶץ מְ֝זֻקָּ֗ק שִׁבְעָתָֽיִם",
-      "transliteration": "'i.ma.Rot Yah.weh 'a.ma.Rot te.Ho.Rot Ke.sef Tza.ruf ba.'a.Lil la.'A.retz me.zu.Kak shiv.'a.Ta.yim",
-      "literalGloss": "the words of JHWH (PAN) are words pure srebro refined w ziemia/kraj purified sevenfold",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "אִמֲרוֹת יְהוָה אֲמָרוֹת טְהֹרוֹת כֶּסֶף צָרוּף בַּעֲלִיל לָאָרֶץ מְזֻקָּק שִׁבְעָתָיִם",
+      "transliteration": "’imărôt YHWH ’ămārôt ṭəhōrôt kesef ṣārûf ba‘ălîl lā’āreṣ məzuqāq šiv‘ātāyim",
+      "literalGloss": "słowo/wyrocznia · JHWH (PAN) · słowo/wyrocznia · czysty · srebro · przetopić/oczyścić w ogniu · w tygiel/piec · do ziemia/kraj · oczyścić/przetopić · siedmiokrotnie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.12.7",
       "verseId": "PSA.12.7",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "אַתָּֽה־ יְהוָ֥ה תִּשְׁמְרֵ֑ם תִּצְּרֶ֓נּוּ׀ מִן־ הַדּ֖וֹר ז֣וּ לְעוֹלָֽם",
-      "transliteration": "'a.tah- Yah.weh tish.me.Rem ti.tze.Re.nu min- ha.Dor zu le.'o.Lam",
-      "literalGloss": "ty JHWH (PAN) strzec you will guard z/od pokolenie this wieczność/na wieki",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "אַתָּה יְהוָה תִּשְׁמְרֵם תִּצְּרֶנּוּ מִן הַדּוֹר זוּ לְעוֹלָם",
+      "transliteration": "’atâ YHWH tišmərēm tiṣərenû min hadôr zû lə‘ôlām",
+      "literalGloss": "ty · JHWH (PAN) · strzec · strzec/zachować · z/od · pokolenie · który/ten · do wieczność/na wieki",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.12.8",
       "verseId": "PSA.12.8",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "סָבִ֗יב רְשָׁעִ֥ים יִתְהַלָּכ֑וּן כְּרֻ֥ם זֻ֝לּ֗וּת לִבְנֵ֥י אָדָֽם",
-      "transliteration": "sa.Viv re.sha.'Im yit.ha.la.Khun ke.Rum zu.Lut liv.Nei 'a.Dam",
-      "literalGloss": "wokół bezbożny iść/chodzić wywyższyć vileness syn człowiek (Adam)",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "סָבִיב רְשָׁעִים יִתְהַלָּכוּן כְּרֻם זֻלּוּת לִבְנֵי אָדָם",
+      "transliteration": "sāvîv rəšā‘îm yithalāḵûn kərum zulût livnê ’ādām",
+      "literalGloss": "wokół · bezbożny · iść/chodzić · jak wywyższyć · podłość/nikczemność · do syn · człowiek (Adam)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     }
   ],
   "studyNotes": [
     {
-      "id": "study.psa12.lev_valev",
-      "term": "בְּלֵב וָלֵב (belēv wālēv)",
+      "id": "study.psa12.note_1",
+      "term": "Gatunek i sytuacja",
       "verseRefs": [
-        "PSA.12.2"
+        "PSA.12.1"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
-      "summary": "Hebrajski idiom „z sercem i sercem” (podwójne serce) wyraża dwulicowość — coś innego na ustach, coś innego w ukrytych zamiarach."
-    }
-  ],
-  "variants": [
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "lament wspólnotowy nad zanikiem wierności i panowaniem kłamstwa. Psalm nie opisuje bitwy, lecz chorobę mowy: wargi pochlebstwa, język mówiący wielkie rzeczy i serce rozdwojone."
+    },
     {
-      "id": "variant.PSA.12.6.baalil",
-      "verseId": "PSA.12.6",
-      "title": "Znaczenie rzadkiego rzeczownika בַּעֲלִיל לָאָרֶץ w w. 6",
-      "note": "Hapax legomenon baʿălîl oznacza najprawdopodobniej piec/tygiel hutniczy (z gliny/ziemi) lub wyraźne/jawne wypróbowanie „na oczach ziemi” (LXX: δοκίμιον τῇ γῇ)."
+      "id": "study.psa12.note_2",
+      "term": "Łuk psalmu",
+      "verseRefs": [
+        "PSA.12.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "wołanie o ratunek (werset drugi) → opis fałszywej mowy (wersety trzeci–piąty) → odpowiedź PANA: „teraz powstanę” (werset szósty) → czyste słowa PANA jak srebro siedmiokrotnie oczyszczone (werset siódmy) → strzeżenie wiernych (werset ósmy) → trzeźwe zakończenie: bezbożni nadal chodzą wokół (werset dziewiąty). Psalm nie udaje, że zło już zniknęło; ufność stoi obok rzeczywistości."
+    },
+    {
+      "id": "study.psa12.note_3",
+      "term": "חָסִיד i אֱמוּנִים w wersecie drugim",
+      "verseRefs": [
+        "PSA.12.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "„pobożny” i „wierni” to dwa różne słowa hebrajskie, dlatego zachowuję dwa różne odpowiedniki polskie. Zanik wiernych „spośród synów ludzkich” wraca w ostatnim wersecie, gdzie podłość jest wywyższona „wśród synów ludzkich” — klamra psalmu."
+    },
+    {
+      "id": "study.psa12.note_4",
+      "term": "בְּלֵב וָלֵב",
+      "verseRefs": [
+        "PSA.12.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "dosłownie „sercem i sercem”. Polskie „z rozdwojonym sercem” oddaje sens: inne serce na ustach, inne w środku. Dosłowność zachowana w warstwie Oryginału."
+    },
+    {
+      "id": "study.psa12.note_5",
+      "term": "Studium Ps 12 (5)",
+      "verseRefs": [
+        "PSA.12.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "אָדוֹן w wersecie piątym piszę małą literą („kto jest naszym panem?”), bo pyszni odrzucają wszelkiego pana nad sobą; wielkie litery rezerwuję dla PANA i Jego tytułów zgodnie z BCC-DEC-005."
+    },
+    {
+      "id": "study.psa12.note_6",
+      "term": "יָפִיחַ לוֹ w wersecie szóstym to najtrudniejsze miejsce psalmu",
+      "verseRefs": [
+        "PSA.12.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "czasownik znaczy „dyszeć, wzdychać”. Czytam: PAN daje bezpieczeństwo temu, który wzdycha za ratunkiem. Możliwa jest też lektura o prześladowcy, który dyszy przeciw ubogiemu."
+    },
+    {
+      "id": "study.psa12.note_7",
+      "term": "Studium Ps 12 (7)",
+      "verseRefs": [
+        "PSA.12.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "בַּעֲלִיל w wersecie siódmym to wyraz bardzo rzadki; z kontekstu srebra i oczyszczania przyjmuję „w tyglu”. Niepewność odnotowuję uczciwie zamiast ją ukrywać."
+    },
+    {
+      "id": "study.psa12.note_8",
+      "term": "Sufiksy wersetu ósmego są różne",
+      "verseRefs": [
+        "PSA.12.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "„ich” przy strzeżeniu i „go” przy zachowaniu. Zachowuję obie formy bez ujednolicania."
+    },
+    {
+      "id": "study.psa12.note_9",
+      "term": "Wierność relacyjna",
+      "verseRefs": [
+        "PSA.12.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "„naszym językiem”, „nasze wargi są z nami”, „Ty, PANIE” — osobowe sufiksy i zaimki zachowane. Nic nie dopisuję."
+    },
+    {
+      "id": "study.psa12.note_10",
+      "term": "Ostrość bez okrucieństwa",
+      "verseRefs": [
+        "PSA.12.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "„niech PAN wytępi” zachowuję bez łagodzenia; sąd zostaje w rękach PANA, nie człowieka."
     }
   ],
+  "variants": [],
   "reflections": [
     {
       "id": "refl.PSA.12.1-8",
       "verseRange": "1–8",
       "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
-      "question": "Czym różni się mowa ludzi pochlebiających od czystego Słowa PANA?",
-      "guidance": "W świecie pełnym manipulacji słowem i pustych obietnic, słowa PANA są czyste jak siedmiokrotnie oczyszczone srebro — nie zawierają domieszki fałszu ani podstępu.",
-      "prayerFocus": "PANIE, oczyść moje wargi z wszelkiej dwulicowości i zakotwicz mnie w czystości Twojego Słowa."
-    }
-  ],
-  "pericopes": [
-    {
-      "verseNumber": 1,
-      "title": "Fałsz ludzkich warg i czyste słowa PANA"
+      "question": "Czy moje słowa są takie same w oczy i za plecami? Czy nie mówię „wielkich rzeczy” językiem, który chce przeważyć innych? Komu dziś mogę zanieść czyste, prawdziwe słowo zamiast pochlebstwa?",
+      "guidance": "Ten psalm boli, bo opisuje świat znany z każdego dnia: pochlebstwo, rozdwojone serce, wielkie słowa bez pokrycia. Na tle ludzkich słów stoją słowa PANA — czyste jak srebro oczyszczone siedmiokrotnie. Gest na dziś: powiedz jednej osobie jedno prawdziwe, dobre słowo — bez przesady i bez ukrytego celu.",
+      "prayerFocus": "PANIE, ratuj, gdy wierność znika wokół. Daj mi serce jedno, nie rozdwojone, i usta czyste jak Twoje słowa. Ty strzeżesz swoich na wieki. Amen."
     }
   ],
   "footnotes": [
@@ -282,13 +357,7 @@
       "id": "fn.1",
       "number": 1,
       "verseId": "PSA.12.1",
-      "text": "Nagłówek masorecki: „Dla prowadzącego chór; na oktawę. Psalm Dawida”. Wyrażenie „z sercem i sercem” w w. 2 to hebrajski obraz dwulicowości."
-    },
-    {
-      "id": "fn.2",
-      "number": 2,
-      "verseId": "PSA.12.6",
-      "text": "Wyraz hebrajski baʿălîl występuje w Biblii tylko tutaj — oddaje się go jako „w tyglu / piecu hutniczym z ziemi” albo „wypróbowane wobec ziemi”."
+      "text": "Nagłówek masorecki: „Przewodnikowi chóru, na Szeminit. Psalm Dawida.”. Numeracja wersetów w tekście polskim odpowiada kanonowi protestanckiemu (w tekście hebrajskim WLC nagłówek bywa liczony jako werset 1)."
     }
   ]
 }

@@ -1,0 +1,1102 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 37",
+  "chapter": 37,
+  "chapterTitle": "Psalm 37",
+  "expectedVerseCount": 40,
+  "edition": "bcc-pl",
+  "revision": "0.7.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-010"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.7.0 (Księga I Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-010, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dawida.",
+    "hebrewFocus": "לְדָוִד",
+    "transliteration": "lədāwid",
+    "literalGloss": "do Dawid",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Zaufaj PANU i rozkoszuj się Nim",
+      "startVerse": 1,
+      "endVerse": 11
+    },
+    {
+      "title": "Krótka duma niegodziwych a trwałe dziedzictwo prawych",
+      "startVerse": 12,
+      "endVerse": 26
+    },
+    {
+      "title": "Przyszłość człowieka pokoju i wybawienie z rąk PANA",
+      "startVerse": 27,
+      "endVerse": 40
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.37.1",
+      "number": 1,
+      "text": "Nie oburzaj się z powodu złoczyńców, nie zazdrość czyniącym nieprawość!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.1"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ],
+      "pericope": "Zaufaj PANU i rozkoszuj się Nim",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.37.2",
+      "number": 2,
+      "text": "Bo jak trawa szybko uschną i jak zielone zioło zwiędną.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.2"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.3",
+      "number": 3,
+      "text": "Zaufaj PANU i czyń dobro; mieszkaj na ziemi i paś się wiernością!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.4",
+      "number": 4,
+      "text": "Rozkoszuj się PANEM, a da ci pragnienia twojego serca!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.4"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa37.gol_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.5",
+      "number": 5,
+      "text": "Powierz PANU swoją drogę i zaufaj Mu, a On sam zadziała.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa37.gol_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.6",
+      "number": 6,
+      "text": "Wyprowadzi jak światło twoją sprawiedliwość, a twoje prawo jak południe.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.6"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.7",
+      "number": 7,
+      "text": "Zamilknij przed PANEM i czekaj na Niego z ufnością! Nie oburzaj się na tego, któremu się powodzi na jego drodze, na człowieka knującego podstępne zamysły.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa37.gol_al_yhwh"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.8",
+      "number": 8,
+      "text": "Odstąp od gniewu i porzuć zapalczywość; nie oburzaj się — to prowadzi tylko do zła!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.8"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.9",
+      "number": 9,
+      "text": "Bo złoczyńcy zostaną wykorzenieni, a ci, którzy wyczekują PANA, odziedziczą ziemię.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.9"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.10",
+      "number": 10,
+      "text": "Jeszcze tylko chwila, a nie będzie niegodziwego; spojrzysz uważnie na jego miejsce — i już go nie ma!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.10"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.11",
+      "number": 11,
+      "text": "Pokorni zaś odziedziczą ziemię i będą się rozkoszować pełnią pokoju.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.11"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa37.acharit"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ],
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.37.12",
+      "number": 12,
+      "text": "Niegodziwy knuje przeciw sprawiedliwemu i zgrzyta na niego swoimi zębami.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.12"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ],
+      "pericope": "Krótka duma niegodziwych a trwałe dziedzictwo prawych",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.37.13",
+      "number": 13,
+      "text": "Pan śmieje się z niego, bo widzi, że nadchodzi jego dzień.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.13"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.14",
+      "number": 14,
+      "text": "Niegodziwi dobyli miecza i napięli swój łuk, aby powalić ubogiego i potrzebującego, aby pozabijać idących prawą drogą.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.14"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.15",
+      "number": 15,
+      "text": "Ich miecz przeszyje ich własne serce, a ich łuki zostaną połamane.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.15"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.16",
+      "number": 16,
+      "text": "Lepsze jest to niewiele, co ma sprawiedliwy, niż obfitość wielu niegodziwych;",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.16"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.17",
+      "number": 17,
+      "text": "bo ramiona niegodziwych zostaną złamane, a sprawiedliwych podtrzymuje PAN.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.17"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.18",
+      "number": 18,
+      "text": "PAN zna dni ludzi nienagannych, a ich dziedzictwo trwać będzie na wieki.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.18"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.19",
+      "number": 19,
+      "text": "Nie doznają wstydu w czasie niedoli, a w dniach głodu będą nasyceni.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.19"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.20",
+      "number": 20,
+      "text": "Bo niegodziwi zginą, a wrogowie PANA przeminą jak ozdoba pastwisk — znikną, jak dym znikną!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.20"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.21",
+      "number": 21,
+      "text": "Niegodziwy pożycza i nie oddaje, a sprawiedliwy okazuje łaskę i rozdaje.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.21"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.22",
+      "number": 22,
+      "text": "Bo ci, którym On błogosławi, odziedziczą ziemię, a ci, których przeklina, zostaną wykorzenieni.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.22"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.23",
+      "number": 23,
+      "text": "PAN utwierdza kroki człowieka i ma upodobanie w jego drodze.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.23"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.37.24",
+      "number": 24,
+      "text": "Choćby się potknął, nie upadnie na ziemię, bo PAN podtrzymuje jego rękę.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.24"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.25",
+      "number": 25,
+      "text": "Byłem młody, a teraz się zestarzałem — i nie widziałem sprawiedliwego opuszczonego ani jego potomstwa żebrzącego o chleb.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.25"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.26",
+      "number": 26,
+      "text": "Przez cały dzień okazuje łaskę i pożycza, a jego potomstwo staje się błogosławieństwem.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.26"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.27",
+      "number": 27,
+      "text": "Odwróć się od zła i czyń dobro, a będziesz mieszkał na wieki!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.27"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ],
+      "pericope": "Przyszłość człowieka pokoju i wybawienie z rąk PANA",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.37.28",
+      "number": 28,
+      "text": "Bo PAN miłuje prawo i nie opuszcza Swoich wiernych — na wieki będą strzeżeni, lecz potomstwo niegodziwych zostanie wykorzenione.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.28"
+      ],
+      "variants": [
+        "variant.PSA.37.28.leolam"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.29",
+      "number": 29,
+      "text": "Sprawiedliwi odziedziczą ziemię i będą mieszkać na niej na zawsze.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.29"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.30",
+      "number": 30,
+      "text": "Usta sprawiedliwego wypowiadają mądrość, a jego język głosi prawość.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.30"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.31",
+      "number": 31,
+      "text": "Prawo jego Boga jest w jego sercu — nie zachwieją się jego kroki.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.31"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.32",
+      "number": 32,
+      "text": "Niegodziwy czyha na sprawiedliwego i szuka sposobności, by go zabić;",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.32"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.33",
+      "number": 33,
+      "text": "PAN nie zostawi go w jego ręku ani nie pozwoli go potępić, gdy stanie przed sądem.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.33"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.34",
+      "number": 34,
+      "text": "Wyczekuj PANA i strzeż Jego drogi, a wywyższy cię, abyś odziedziczył ziemię; gdy wykorzenieni zostaną niegodziwi, ujrzysz to.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.34"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.35",
+      "number": 35,
+      "text": "Widziałem niegodziwego gwałtownika, jak rozpościerał się niczym bujne rodzime drzewo —",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.35"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.37.36",
+      "number": 36,
+      "text": "lecz przeminął i oto już go nie ma; szukałem go, a nie został znaleziony.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.36"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.37",
+      "number": 37,
+      "text": "Zważaj na nienagannego i patrz na prawego, bo przyszłość należy do człowieka pokoju!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.37"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa37.acharit"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.38",
+      "number": 38,
+      "text": "Przestępcy zaś zostaną razem zgładzeni, przyszłość niegodziwych będzie odcięta.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.38"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.39",
+      "number": 39,
+      "text": "Zbawienie sprawiedliwych pochodzi od PANA — On jest ich twierdzą w czasie ucisku.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.39"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    },
+    {
+      "id": "PSA.37.40",
+      "number": 40,
+      "text": "PAN wspomaga ich i ocala; ocala ich od niegodziwych i wybawia ich, bo w Nim znaleźli schronienie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.37.40"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.37.1-40"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.37.0",
+      "verseId": "PSA.37.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לְדָוִד",
+      "transliteration": "lədāwid",
+      "literalGloss": "do Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.1",
+      "verseId": "PSA.37.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַל תִּתְחַר בַּמְּרֵעִים אַל תְּקַנֵּא בְּעֹשֵׂי עַוְלָה",
+      "transliteration": "’al titḥar bamərē‘îm ’al təqanē bə‘ōśê ‘awlâ",
+      "literalGloss": "nie (zakaz) · zapłonąć gniewem · w być złym · nie (zakaz) · zazdrościć · w czynić/robić · nieprawość/krzywda",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.2",
+      "verseId": "PSA.37.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי כֶחָצִיר מְהֵרָה יִמָּלוּ וּכְיֶרֶק דֶּשֶׁא יִבּוֹלוּן",
+      "transliteration": "kî ḵeḥāṣîr məhērâ yimālû ûḵəyereq deše yibôlûn",
+      "literalGloss": "bo/że/gdy · jak trawa · szybko/spiesznie · uschnąć/zwiędnąć · i jak zieleń / zioło zielone · trawa · więdnąć/usychać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.3",
+      "verseId": "PSA.37.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בְּטַח בַּיהוָה וַעֲשֵׂה טוֹב שְׁכָן אֶרֶץ וּרְעֵה אֱמוּנָה",
+      "transliteration": "bəṭaḥ ba-YHWH wa‘ăśēh ṭôv šəḵān ’ereṣ ûrə‘ēh ’ĕmûnâ",
+      "literalGloss": "ufać · w JHWH (PAN) · i czynić/robić · dobry · mieszkać · ziemia/kraj · i paść/pasterz · wierność",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.4",
+      "verseId": "PSA.37.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְהִתְעַנַּג עַל יְהוָה וְיִתֶּן לְךָ מִשְׁאֲלֹת לִבֶּךָ",
+      "transliteration": "wəhit‘anag ‘al YHWH wəyiten ləḵā miš’ălōt libeḵā",
+      "literalGloss": "i rozkoszować się · na/nad · JHWH (PAN) · i dawać · do · prośba/pragnienie · serce",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.5",
+      "verseId": "PSA.37.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "גּוֹל עַל יְהוָה דַּרְכֶּךָ וּבְטַח עָלָיו וְהוּא יַעֲשֶׂה",
+      "transliteration": "gôl ‘al YHWH darkeḵā ûvəṭaḥ ‘ālāyw wəhû ya‘ăśeh",
+      "literalGloss": "powierzyć/stoczyć · na/nad · JHWH (PAN) · droga · i ufać · na/nad · i on/ona/to · czynić/robić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.6",
+      "verseId": "PSA.37.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְהוֹצִיא כָאוֹר צִדְקֶךָ וּמִשְׁפָּטֶךָ כַּצָּהֳרָיִם",
+      "transliteration": "wəhôṣî ḵāôr ṣidqeḵā ûmišpāṭeḵā kaṣāhŏrāyim",
+      "literalGloss": "i wychodzić · jak światło · sprawiedliwość · i sąd/prawo · jak południe",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.7",
+      "verseId": "PSA.37.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "דּוֹם לַיהוָה וְהִתְחוֹלֵל לוֹ אַל תִּתְחַר בְּמַצְלִיחַ דַּרְכּוֹ בְּאִישׁ עֹשֶׂה מְזִמּוֹת",
+      "transliteration": "dôm la-YHWH wəhitḥôlēl lô ’al titḥar bəmaṣlîaḥ darkô bə’îš ‘ōśeh məzimôt",
+      "literalGloss": "zamilknąć/uciszyć się · do JHWH (PAN) · i drżeć/wić się/trwać · do · nie (zakaz) · zapłonąć gniewem · w powodzić się · droga · w mąż/człowiek · czynić/robić · podstępny zamysł",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.8",
+      "verseId": "PSA.37.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הֶרֶף מֵאַף וַעֲזֹב חֵמָה אַל תִּתְחַר אַךְ לְהָרֵעַ",
+      "transliteration": "heref mē’af wa‘ăzōv ḥēmâ ’al titḥar ’aḵ ləhārēa‘",
+      "literalGloss": "osłabnąć/zaniechać · z nozdrza/gniew · i opuścić · zapalczywość/gniew · nie (zakaz) · zapłonąć gniewem · zaiste/tylko · do być złym",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.9",
+      "verseId": "PSA.37.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי מְרֵעִים יִכָּרֵתוּן וְקֹוֵי יְהוָה הֵמָּה יִירְשׁוּ אָרֶץ",
+      "transliteration": "kî mərē‘îm yikārētûn wəqōwê YHWH hēmâ yîrəšû ’āreṣ",
+      "literalGloss": "bo/że/gdy · być złym · odciąć/zawrzeć (przymierze) · i czekać · JHWH (PAN) · oni · posiąść · ziemia/kraj",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.10",
+      "verseId": "PSA.37.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְעוֹד מְעַט וְאֵין רָשָׁע וְהִתְבּוֹנַנְתָּ עַל מְקוֹמוֹ וְאֵינֶנּוּ",
+      "transliteration": "wə‘ôd mə‘aṭ wə’ên rāšā‘ wəhitbônantā ‘al məqômô wə’ênenû",
+      "literalGloss": "i jeszcze · mało · i nie ma · bezbożny · i rozumieć · na/nad · miejsce · i nie ma",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.11",
+      "verseId": "PSA.37.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַעֲנָוִים יִירְשׁוּ אָרֶץ וְהִתְעַנְּגוּ עַל רֹב שָׁלוֹם",
+      "transliteration": "wa‘ănāwîm yîrəšû ’āreṣ wəhit‘anəgû ‘al rōv šālôm",
+      "literalGloss": "i pokorny/cichy · posiąść · ziemia/kraj · i rozkoszować się · na/nad · obfitość · pokój",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.12",
+      "verseId": "PSA.37.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "זֹמֵם רָשָׁע לַצַּדִּיק וְחֹרֵק עָלָיו שִׁנָּיו",
+      "transliteration": "zōmēm rāšā‘ laṣadîq wəḥōrēq ‘ālāyw šināyw",
+      "literalGloss": "zamierzyć/postanowić · bezbożny · do sprawiedliwy · i zgrzytać zębami · na/nad · ząb",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.13",
+      "verseId": "PSA.37.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֲדֹנָי יִשְׂחַק לוֹ כִּי רָאָה כִּי יָבֹא יוֹמוֹ",
+      "transliteration": "’ădōnāy yiśḥaq lô kî rā’â kî yāvō yômô",
+      "literalGloss": "Pan · śmiać się · do · bo/że/gdy · widzieć · bo/że/gdy · wchodzić/przychodzić · dzień",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.14",
+      "verseId": "PSA.37.14",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "חֶרֶב פָּתְחוּ רְשָׁעִים וְדָרְכוּ קַשְׁתָּם לְהַפִּיל עָנִי וְאֶבְיוֹן לִטְבוֹחַ יִשְׁרֵי דָרֶךְ",
+      "transliteration": "ḥerev pātəḥû rəšā‘îm wədārəḵû qaštām ləhapîl ‘ānî wə’evyôn liṭvôaḥ yišrê dāreḵ",
+      "literalGloss": "miecz · otworzyć · bezbożny · i deptać · łuk · do upaść · ubogi/uciśniony · i ubogi/potrzebujący · do zarżnąć/zabić · prawy · droga",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.15",
+      "verseId": "PSA.37.15",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "חַרְבָּם תָּבוֹא בְלִבָּם וְקַשְּׁתוֹתָם תִּשָּׁבַרְנָה",
+      "transliteration": "ḥarbām tāvô vəlibām wəqašətôtām tišāvarnâ",
+      "literalGloss": "miecz · wchodzić/przychodzić · w serce · i łuk · łamać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.16",
+      "verseId": "PSA.37.16",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "טוֹב מְעַט לַצַּדִּיק מֵהֲמוֹן רְשָׁעִים רַבִּים",
+      "transliteration": "ṭôv mə‘aṭ laṣadîq mēhămôn rəšā‘îm rabîm",
+      "literalGloss": "dobry · mało · do sprawiedliwy · z tłum/obfitość · bezbożny · wielu/wielki",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.17",
+      "verseId": "PSA.37.17",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי זְרוֹעוֹת רְשָׁעִים תִּשָּׁבַרְנָה וְסוֹמֵךְ צַדִּיקִים יְהוָה",
+      "transliteration": "kî zərô‘ôt rəšā‘îm tišāvarnâ wəsômēḵ ṣadîqîm YHWH",
+      "literalGloss": "bo/że/gdy · ramię · bezbożny · łamać · i podeprzeć · sprawiedliwy · JHWH (PAN)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.18",
+      "verseId": "PSA.37.18",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יוֹדֵעַ יְהוָה יְמֵי תְמִימִם וְנַחֲלָתָם לְעוֹלָם תִּהְיֶה",
+      "transliteration": "yôdēa‘ YHWH yəmê təmîmim wənaḥălātām lə‘ôlām tihyeh",
+      "literalGloss": "wiedzieć/poznać · JHWH (PAN) · dzień · nieskazitelny · i dziedzictwo · do wieczność/na wieki · być/stać się",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.19",
+      "verseId": "PSA.37.19",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לֹא יֵבֹשׁוּ בְּעֵת רָעָה וּבִימֵי רְעָבוֹן יִשְׂבָּעוּ",
+      "transliteration": "lō yēvōšû bə‘ēt rā‘â ûvîmê rə‘āvôn yiśbā‘û",
+      "literalGloss": "nie · zawstydzić się · w czas · zło/zły · i w dzień · głód · nasycić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.20",
+      "verseId": "PSA.37.20",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי רְשָׁעִים יֹאבֵדוּ וְאֹיְבֵי יְהוָה כִּיקַר כָּרִים כָּלוּ בֶעָשָׁן כָּלוּ",
+      "transliteration": "kî rəšā‘îm yōvēdû wə’ōyəvê YHWH kîqar kārîm kālû ve‘āšān kālû",
+      "literalGloss": "bo/że/gdy · bezbożny · ginąć · i wróg · JHWH (PAN) · jak cenny/drogocenny · pastwisko/łąka · dokończyć · w dym · dokończyć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.21",
+      "verseId": "PSA.37.21",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לֹוֶה רָשָׁע וְלֹא יְשַׁלֵּם וְצַדִּיק חוֹנֵן וְנוֹתֵן",
+      "transliteration": "lōweh rāšā‘ wəlō yəšalēm wəṣadîq ḥônēn wənôtēn",
+      "literalGloss": "pożyczać · bezbożny · i nie · oddać/zapłacić · i sprawiedliwy · okazać łaskę · i dawać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.22",
+      "verseId": "PSA.37.22",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי מְבֹרָכָיו יִירְשׁוּ אָרֶץ וּמְקֻלָּלָיו יִכָּרֵתוּ",
+      "transliteration": "kî məvōrāḵāyw yîrəšû ’āreṣ ûməqulālāyw yikārētû",
+      "literalGloss": "bo/że/gdy · błogosławić · posiąść · ziemia/kraj · i przeklinać · odciąć/zawrzeć (przymierze)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.23",
+      "verseId": "PSA.37.23",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מֵיְהוָה מִצְעֲדֵי גֶבֶר כּוֹנָנוּ וְדַרְכּוֹ יֶחְפָּץ",
+      "transliteration": "me-YHWH miṣ‘ădê gever kônānû wədarkô yeḥpāṣ",
+      "literalGloss": "z JHWH (PAN) · krok · mąż/człowiek · przygotować/utwierdzić · i droga · mieć upodobanie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.24",
+      "verseId": "PSA.37.24",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי יִפֹּל לֹא יוּטָל כִּי יְהוָה סוֹמֵךְ יָדוֹ",
+      "transliteration": "kî yipōl lō yûṭāl kî YHWH sômēḵ yādô",
+      "literalGloss": "bo/że/gdy · upaść · nie · powalić/rzucić · bo/że/gdy · JHWH (PAN) · podeprzeć · ręka",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.25",
+      "verseId": "PSA.37.25",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "נַעַר הָיִיתִי גַּם זָקַנְתִּי וְלֹא רָאִיתִי צַדִּיק נֶעֱזָב וְזַרְעוֹ מְבַקֶּשׁ לָחֶם",
+      "transliteration": "na‘ar hāyîtî gam zāqantî wəlō rā’îtî ṣadîq ne‘ĕzāv wəzar‘ô məvaqeš lāḥem",
+      "literalGloss": "młodzieniec · być/stać się · także · zestarzeć się · i nie · widzieć · sprawiedliwy · opuścić · i nasienie/potomstwo · szukać · chleb/pokarm",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.26",
+      "verseId": "PSA.37.26",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כָּל הַיּוֹם חוֹנֵן וּמַלְוֶה וְזַרְעוֹ לִבְרָכָה",
+      "transliteration": "kāl hayôm ḥônēn ûmalweh wəzar‘ô livrāḵâ",
+      "literalGloss": "wszystko/każdy · dzień · okazać łaskę · i pożyczać · i nasienie/potomstwo · do błogosławieństwo",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.27",
+      "verseId": "PSA.37.27",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "סוּר מֵרָע וַעֲשֵׂה טוֹב וּשְׁכֹן לְעוֹלָם",
+      "transliteration": "sûr mērā‘ wa‘ăśēh ṭôv ûšəḵōn lə‘ôlām",
+      "literalGloss": "odstąpić · z zło/zły · i czynić/robić · dobry · i mieszkać · do wieczność/na wieki",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.28",
+      "verseId": "PSA.37.28",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי יְהוָה אֹהֵב מִשְׁפָּט וְלֹא יַעֲזֹב אֶת חֲסִידָיו לְעוֹלָם נִשְׁמָרוּ וְזֶרַע רְשָׁעִים נִכְרָת",
+      "transliteration": "kî YHWH ’ōhēv mišpāṭ wəlō ya‘ăzōv ’et ḥăsîdāyw lə‘ôlām nišmārû wəzera‘ rəšā‘îm niḵrāt",
+      "literalGloss": "bo/że/gdy · JHWH (PAN) · kochać · sąd/prawo · i nie · opuścić · (dopełnienie) · wierny/pobożny · do wieczność/na wieki · strzec · i nasienie/potomstwo · bezbożny · odciąć/zawrzeć (przymierze)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.29",
+      "verseId": "PSA.37.29",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "צַדִּיקִים יִירְשׁוּ אָרֶץ וְיִשְׁכְּנוּ לָעַד עָלֶיהָ",
+      "transliteration": "ṣadîqîm yîrəšû ’āreṣ wəyiškənû lā‘ad ‘ālêhā",
+      "literalGloss": "sprawiedliwy · posiąść · ziemia/kraj · i mieszkać · do wieczność/na zawsze · na/nad",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.30",
+      "verseId": "PSA.37.30",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "פִּי צַדִּיק יֶהְגֶּה חָכְמָה וּלְשׁוֹנוֹ תְּדַבֵּר מִשְׁפָּט",
+      "transliteration": "pî ṣadîq yehgeh ḥāḵəmâ ûləšônô tədabēr mišpāṭ",
+      "literalGloss": "usta · sprawiedliwy · rozmyślać/wypowiadać · mądrość · i język · mówić · sąd/prawo",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.31",
+      "verseId": "PSA.37.31",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "תּוֹרַת אֱלֹהָיו בְּלִבּוֹ לֹא תִמְעַד אֲשֻׁרָיו",
+      "transliteration": "tôrat ’ĕlōhāyw bəlibô lō tim‘ad ’ăšurāyw",
+      "literalGloss": "Prawo (Tora) · Bóg · w serce · nie · zachwiać się/poślizgnąć · krok/ślad",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.32",
+      "verseId": "PSA.37.32",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "צוֹפֶה רָשָׁע לַצַּדִּיק וּמְבַקֵּשׁ לַהֲמִיתוֹ",
+      "transliteration": "ṣôfeh rāšā‘ laṣadîq ûməvaqēš lahămîtô",
+      "literalGloss": "wypatrywać/czuwać · bezbożny · do sprawiedliwy · i szukać · do umrzeć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.33",
+      "verseId": "PSA.37.33",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהוָה לֹא יַעַזְבֶנּוּ בְיָדוֹ וְלֹא יַרְשִׁיעֶנּוּ בְּהִשָּׁפְטוֹ",
+      "transliteration": "YHWH lō ya‘azvenû vəyādô wəlō yaršî‘enû bəhišāfəṭô",
+      "literalGloss": "JHWH (PAN) · nie · opuścić · w ręka · i nie · postępować niegodziwie · w sądzić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.34",
+      "verseId": "PSA.37.34",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "קַוֵּה אֶל יְהוָה וּשְׁמֹר דַּרְכּוֹ וִירוֹמִמְךָ לָרֶשֶׁת אָרֶץ בְּהִכָּרֵת רְשָׁעִים תִּרְאֶה",
+      "transliteration": "qawēh ’el YHWH ûšəmōr darkô wîrômimḵā lārešet ’āreṣ bəhikārēt rəšā‘îm tir’eh",
+      "literalGloss": "czekać · do/ku · JHWH (PAN) · i strzec · droga · i wywyższyć · do posiąść · ziemia/kraj · w odciąć/zawrzeć (przymierze) · bezbożny · widzieć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.35",
+      "verseId": "PSA.37.35",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "רָאִיתִי רָשָׁע עָרִיץ וּמִתְעָרֶה כְּאֶזְרָח רַעֲנָן",
+      "transliteration": "rā’îtî rāšā‘ ‘ārîṣ ûmit‘āreh kə’ezrāḥ ra‘ănān",
+      "literalGloss": "widzieć · bezbożny · okrutny · i rozpościerać się · jak rodowity/drzewo rodzime · zielony/bujny",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.36",
+      "verseId": "PSA.37.36",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַיַּעֲבֹר וְהִנֵּה אֵינֶנּוּ וָאֲבַקְשֵׁהוּ וְלֹא נִמְצָא",
+      "transliteration": "waya‘ăvōr wəhinēh ’ênenû wā’ăvaqšēhû wəlō nimṣā",
+      "literalGloss": "i przechodzić · i oto · nie ma · i szukać · i nie · znaleźć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.37",
+      "verseId": "PSA.37.37",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שְׁמָר תָּם וּרְאֵה יָשָׁר כִּי אַחֲרִית לְאִישׁ שָׁלוֹם",
+      "transliteration": "šəmār tām ûrə’ēh yāšār kî ’aḥărît lə’îš šālôm",
+      "literalGloss": "strzec · nienaganny/prawy · i widzieć · prawy · bo/że/gdy · koniec · do mąż/człowiek · pokój",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.38",
+      "verseId": "PSA.37.38",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וּפֹשְׁעִים נִשְׁמְדוּ יַחְדָּו אַחֲרִית רְשָׁעִים נִכְרָתָה",
+      "transliteration": "ûfōšə‘îm nišmədû yaḥdāw ’aḥărît rəšā‘îm niḵrātâ",
+      "literalGloss": "i buntownik/przestępca · wytępić · razem · koniec · bezbożny · odciąć/zawrzeć (przymierze)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.39",
+      "verseId": "PSA.37.39",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וּתְשׁוּעַת צַדִּיקִים מֵיְהוָה מָעוּזָּם בְּעֵת צָרָה",
+      "transliteration": "ûtəšû‘at ṣadîqîm me-YHWH mā‘ûzām bə‘ēt ṣārâ",
+      "literalGloss": "i wybawienie/zbawienie · sprawiedliwy · z JHWH (PAN) · twierdza/warownia · w czas · ucisk",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.37.40",
+      "verseId": "PSA.37.40",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַיַּעְזְרֵם יְהוָה וַיְפַלְּטֵם יְפַלְּטֵם מֵרְשָׁעִים וְיוֹשִׁיעֵם כִּי חָסוּ בוֹ",
+      "transliteration": "waya‘zərēm YHWH wayfaləṭēm yəfaləṭēm mērəšā‘îm wəyôšî‘ēm kî ḥāsû vô",
+      "literalGloss": "i pomagać · JHWH (PAN) · i wyrwać/ocalić · wyrwać/ocalić · z bezbożny · i wybawić · bo/że/gdy · szukać schronienia · w",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa37.gol_al_yhwh",
+      "term": "גּוֹל עַל־יְהוָה דַּרְכֶּךָ (gôl ‘al-YHWH darkeḵā)",
+      "verseRefs": [
+        "PSA.37.4",
+        "PSA.37.5",
+        "PSA.37.7"
+      ],
+      "summary": "Psalm 37 daje cztery kolejne postawy leczące niepokój i zazdrość: zaufaj (bəṭaḥ, w. 3), rozkoszuj się PANEM (hiṯ‘annag, w. 4), złóż/stocz na Niego swoją drogę (gôl, w. 5) i ucisz się przed Nim (dôm, w. 7).",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "study.psa37.acharit",
+      "term": "אַחֲרִית לְאִישׁ שָׁלוֹם (’aḥărîṯ lə’îš šālôm)",
+      "verseRefs": [
+        "PSA.37.11",
+        "PSA.37.37"
+      ],
+      "summary": "Hebrajskie אַחֲרִית oznacza nie tylko „koniec”, lecz „przyszłość, trwały owoc i dziedzictwo”. Psalm przeciwstawia chwilowy rozkwit bezprawia (w. 35–36) trwałej przyszłości człowieka pokoju (šālôm).",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.37.28.leolam",
+      "verseId": "PSA.37.28",
+      "title": "Ps 37,28: WLC לְעוֹלָם נִשְׁמָרוּ vs LXX (litera Ajin akrostychu)",
+      "note": "W strukturze akrostychu w. 28 odpowiada literze Ajin (ע); LXX wprowadza tu paralelę „niesprawiedliwi zostaną wygnani” (עַוָּלִים נִשְׁמָדוּ). Tekst masorecki WLC czyta לְעוֹלָם נִשְׁמָרוּ („na wieki będą strzeżeni”), co wiernie zachowuje przekład BCC."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.37.1-40",
+      "verseRange": "1–40",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Co dziś najbardziej wzbudza w Tobie nerwowość albo zazdrość — i co się zmienia, gdy świadomie „składasz swoją drogę na PANA” i uciszysz przed Nim serce?",
+      "guidance": "Psalm 37 jest lekarstwem na pośpiech i rozgoryczenie niesprawiedliwością świata. Zaprasza, by nie spalać się w gniewie, lecz karmić się wiernością Boga, który widzi dalej niż dzisiejszy dzień.",
+      "prayerFocus": "PANIE, ucisz moje serce przed Tobą. Powierzam Ci moją drogę i pragnę rozkoszować się Tobą bardziej niż jakimkolwiek ziemskim powodzeniem."
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.37.1",
+      "text": "Nagłówek masorecki: „Dawida”. Psalm 37 jest rozbudowanym akrostychem alfabetycznym — kolejne strofy (najczęściej dwuwiersze) rozpoczynają się od kolejnych liter alfabetu hebrajskiego. W w. 5 czasownik גּוֹל (gôl) znaczy dosłownie „stocz / złóż ciężar swojej drogi na PANA”."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "verseId": "PSA.37.11",
+      "text": "Słowa „Pokorni odziedziczą ziemię” (וַעֲנָוִים יִירְשׁוּ־אָרֶץ) przytacza Jezus w Kazaniu na Górze (Mt 5,5: „Błogosławieni cisi, albowiem oni odziedziczą ziemię”)."
+    }
+  ]
+}

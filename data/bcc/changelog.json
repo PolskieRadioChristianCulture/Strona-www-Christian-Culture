@@ -1,8 +1,19 @@
 {
   "schemaVersion": "1.0.0",
   "project": "Biblia Christian Culture (BCC)",
-  "latestRevision": "0.5.1",
+  "latestRevision": "0.7.0",
   "entries": [
+    {
+      "revision": "0.7.0",
+      "date": "2026-12-19",
+      "scope": "Księga Pierwsza Psałterza — Psalmy 1–41 (PSA v0.7.0: 41 psalmów, 616 wersetów, w tym 28 nowo opublikowanych Psalmów 14–41 i 11 nowo przełożonych Psalmów 31–41 z oficjalnego WLC/OSHB, 100% polskie glosy, pełne wsparcie ST w generatorze i 16 eksportów PDF/EPUB 3/TXT)",
+      "status": "published",
+      "reviewStatus": "pending",
+      "previousReading": "Wersja 0.5.1 (Ewangelia Jana 1–21 + 1 List Jana 1–5 = 26 rozdziałów, 984 wersety) + nieujednolicone szkice Ps 1–30 i statyczne strony Ps 1–13",
+      "newReading": "Na polecenie Prezesa Christian Culture — Cezarego Rogowskiego (BCC-DEC-010) ukończono i opublikowano całą Księgę Pierwszą Psałterza (Psalmy 1–41, 616 wersetów; łącznie w BCC 3 księgi, 67/1189 rozdziałów, 1 600 wersetów). Zunifikowano Psalmy 1–13 pod kanoniczny pipeline (slug psalmy, naprawa UTM/JSON-LD/nawigacji i usunięcie banerów roboczych wg BCC-DEC-008), rozwiązano wszystkie 12 luk Ketiv/Qere w Ps 1–30 bezpośrednio z oficjalnego openscriptures/morphhb WLC XML (w tym pełny przypis i wariant Ps 22,16), przetłumaczono od podstaw Psalmy 31–41 (224 wersety, w tym Ps 38,20; 39,0; 40,6; 41,2; 41,9; 41,13), wymieniono 100% glos na polskie, wdrożono natywne wsparcie hebrajskiego RTL w build-bcc.mjs i export-bcc.mjs oraz wygenerowano 16 oficjalnych eksportów PDF A5/A4, EPUB 3 (EPUBCheck PASS) i TXT dla Księgi Psalmów.",
+      "reason": "Realizacja Fazy 2 planu BCC (Księga Psalmów — ukończenie Księgi I Psałterza) na polecenie Prezesa Christian Culture — Cezarego Rogowskiego (BCC-DEC-010, 19.12.2026).",
+      "approvedBy": "Prezes Christian Culture — Cezary Rogowski"
+    },
     {
       "revision": "0.5.1",
       "date": "2026-12-13",

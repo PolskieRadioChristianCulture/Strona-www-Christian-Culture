@@ -1,0 +1,555 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 40",
+  "chapter": 40,
+  "chapterTitle": "Psalm 40",
+  "expectedVerseCount": 17,
+  "edition": "bcc-pl",
+  "revision": "0.7.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-010"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.7.0 (Księga I Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-010, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Psalm Dawida.",
+    "hebrewFocus": "לַמְנַצֵּחַ לְדָוִד מִזְמוֹר",
+    "transliteration": "lamnaṣēaḥ lədāwid mizmôr",
+    "literalGloss": "do prowadzący chór · do Dawid · psalm/pieśń",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Nowa pieśń po wyciągnięciu z grzęzawiska",
+      "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Oto przychodzę, aby pełnić Twoją wolę",
+      "startVerse": 6,
+      "endVerse": 10
+    },
+    {
+      "title": "Wołanie ubogiego o szybki ratunek",
+      "startVerse": 11,
+      "endVerse": 17
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.40.1",
+      "number": 1,
+      "text": "Cierpliwie wyczekiwałem PANA, a On pochylił się nade mną i wysłuchał mojego wołania o pomoc.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.40.1"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.40.1-17"
+      ],
+      "pericope": "Nowa pieśń po wyciągnięciu z grzęzawiska",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.40.2",
+      "number": 2,
+      "text": "Wyciągnął mnie z dołu zagłady, z błotnistego grzęzawiska, postawił na skale moje stopy i umocnił moje kroki.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.40.2"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa40.shir_chadash"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.40.1-17"
+      ]
+    },
+    {
+      "id": "PSA.40.3",
+      "number": 3,
+      "text": "Włożył w moje usta pieśń nową — pieśń chwały dla naszego Boga! Wielu to zobaczy, przejmie się bojaźnią i zaufa PANU.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.40.3"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa40.shir_chadash"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.40.1-17"
+      ]
+    },
+    {
+      "id": "PSA.40.4",
+      "number": 4,
+      "text": "Szczęśliwy człowiek, który uczynił PANA swoją ufnością i nie zwrócił się ku pysznym ani ku zbaczającym na drogę kłamstwa!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.40.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.40.1-17"
+      ]
+    },
+    {
+      "id": "PSA.40.5",
+      "number": 5,
+      "text": "Wiele cudów uczyniłeś Ty, PANIE, mój Boże, i wiele jest Twoich myśli o nas — nikt nie może równać się z Tobą! Chciałbym je ogłaszać i o nich mówić, lecz jest ich zbyt wiele, by je zliczyć.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.40.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.40.1-17"
+      ]
+    },
+    {
+      "id": "PSA.40.6",
+      "number": 6,
+      "text": "Ofiary krwawej ani daru pokarmowego nie zapragnąłeś — uszy mi otworzyłeś; całopalenia ani ofiary za grzech nie zażądałeś.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.40.6"
+      ],
+      "variants": [
+        "variant.PSA.40.6.ears_body"
+      ],
+      "studyRefs": [
+        "study.psa40.oznayim_karita"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.40.1-17"
+      ],
+      "pericope": "Oto przychodzę, aby pełnić Twoją wolę",
+      "paragraphStart": true,
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.40.7",
+      "number": 7,
+      "text": "Wtedy powiedziałem: „Oto przychodzę — w zwoju księgi napisano o mnie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.40.7"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa40.oznayim_karita"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.40.1-17"
+      ]
+    },
+    {
+      "id": "PSA.40.8",
+      "number": 8,
+      "text": "Pełnić Twoją wolę, mój Boże, mam upodobanie, a Twoje Prawo jest w głębi mojego wnętrza”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.40.8"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa40.oznayim_karita"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.40.1-17"
+      ]
+    },
+    {
+      "id": "PSA.40.9",
+      "number": 9,
+      "text": "Głosiłem dobrą nowinę o sprawiedliwości w wielkim zgromadzeniu; oto moich warg nie powstrzymuję — PANIE, Ty to wiesz!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.40.9"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.40.1-17"
+      ]
+    },
+    {
+      "id": "PSA.40.10",
+      "number": 10,
+      "text": "Twojej sprawiedliwości nie skryłem w głębi mojego serca; opowiadałem o Twojej wierności i Twoim zbawieniu, nie zataiłem Twojej wiernej miłości ani Twojej prawdy przed wielkim zgromadzeniem.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.40.10"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.40.1-17"
+      ]
+    },
+    {
+      "id": "PSA.40.11",
+      "number": 11,
+      "text": "Ty, PANIE, nie powstrzymuj ode mnie Twojego miłosierdzia; Twoja wierna miłość i Twoja prawda niech mnie nieustannie strzegą!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.40.11"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.40.1-17"
+      ],
+      "pericope": "Wołanie ubogiego o szybki ratunek",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.40.12",
+      "number": 12,
+      "text": "Bo otoczyły mnie nieszczęścia bez liczby; dopadły mnie moje winy tak, że nie mogę patrzeć — liczniejsze są niż włosy na mojej głowie, i opuściło mnie serce.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.40.12"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.40.1-17"
+      ]
+    },
+    {
+      "id": "PSA.40.13",
+      "number": 13,
+      "text": "Zechciej, PANIE, mnie wyrwać! PANIE, pośpiesz mi z pomocą!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.40.13"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.40.1-17"
+      ],
+      "footnoteRef": 3
+    },
+    {
+      "id": "PSA.40.14",
+      "number": 14,
+      "text": "Niech doznają wstydu i razem okryją się rumieńcem ci, którzy czyhają na moje życie, aby je zgładzić; niech cofną się wstecz i zaznają pohańbienia ci, którzy pragną mojego nieszczęścia!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.40.14"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.40.1-17"
+      ]
+    },
+    {
+      "id": "PSA.40.15",
+      "number": 15,
+      "text": "Niech osłupieją z powodu własnej hańby ci, którzy mówią do mnie: „Aha! Aha!”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.40.15"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.40.1-17"
+      ]
+    },
+    {
+      "id": "PSA.40.16",
+      "number": 16,
+      "text": "Niech weselą się i radują w Tobie wszyscy, którzy Ciebie szukają; niech mówią nieustannie miłujący Twoje zbawienie: „Wielki jest PAN!”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.40.16"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.40.1-17"
+      ]
+    },
+    {
+      "id": "PSA.40.17",
+      "number": 17,
+      "text": "Ja zaś jestem ubogi i potrzebujący — niech Pan myśli o mnie! Ty jesteś moją pomocą i moim wybawcą; mój Boże, nie zwlekaj!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.40.17"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.40.1-17"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.40.0",
+      "verseId": "PSA.40.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ לְדָוִד מִזְמוֹר",
+      "transliteration": "lamnaṣēaḥ lədāwid mizmôr",
+      "literalGloss": "do prowadzący chór · do Dawid · psalm/pieśń",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.40.1",
+      "verseId": "PSA.40.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "קַוֺּה קִוִּיתִי יְהוָה וַיֵּט אֵלַי וַיִּשְׁמַע שַׁוְעָתִי",
+      "transliteration": "qawōh qiwîtî YHWH wayēṭ ’ēlay wayišma‘ šaw‘ātî",
+      "literalGloss": "czekać · czekać · JHWH (PAN) · i wyciągnąć · do/ku · i słuchać/słyszeć · krzyk o pomoc",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.40.2",
+      "verseId": "PSA.40.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַיַּעֲלֵנִי מִבּוֹר שָׁאוֹן מִטִּיט הַיָּוֵן וַיָּקֶם עַל סֶלַע רַגְלַי כּוֹנֵן אֲשֻׁרָי",
+      "transliteration": "waya‘ălēnî mibôr šāôn miṭîṭ hayāwēn wayāqem ‘al sela‘ raglay kônēn ’ăšurāy",
+      "literalGloss": "i wstępować · z dół/cysterna · zgiełk/huk · z błoto/glina · grzęzawisko/błoto · i wstać · na/nad · skała · noga · przygotować/utwierdzić · krok/ślad",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.40.3",
+      "verseId": "PSA.40.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַיִּתֵּן בְּפִי שִׁיר חָדָשׁ תְּהִלָּה לֵאלֹהֵינוּ יִרְאוּ רַבִּים וְיִירָאוּ וְיִבְטְחוּ בַּיהוָה",
+      "transliteration": "wayitēn bəfî šîr ḥādāš təhilâ lēlōhênû yirû rabîm wəyîrāû wəyivṭəḥû ba-YHWH",
+      "literalGloss": "i dawać · w usta · pieśń · nowy · chwała/pieśń chwały · do Bóg · widzieć · wielu/wielki · i bać się · i ufać · w JHWH (PAN)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.40.4",
+      "verseId": "PSA.40.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַשְׁרֵי הַגֶּבֶר אֲשֶׁר שָׂם יְהֹוָה מִבְטַחוֹ וְלֹא פָנָה אֶל רְהָבִים וְשָׂטֵי כָזָב",
+      "transliteration": "’ašrê hagever ’ăšer śām YHWH mivṭaḥô wəlō fānâ ’el rəhāvîm wəśāṭê ḵāzāv",
+      "literalGloss": "szczęśliwy/błogosławiony · mąż/człowiek · który/że · kłaść/ustanowić · JHWH (PAN) · ufność/oparcie · i nie · zwrócić się · do/ku · pyszny/butny · i odstępca/zbaczający · kłamstwo/fałsz",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.40.5",
+      "verseId": "PSA.40.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "רַבּוֹת עָשִׂיתָ אַתָּה יְהוָה אֱלֹהַי נִפְלְאֹתֶיךָ וּמַחְשְׁבֹתֶיךָ אֵלֵינוּ אֵין עֲרֹךְ אֵלֶיךָ אַגִּידָה וַאֲדַבֵּרָה עָצְמוּ מִסַּפֵּר",
+      "transliteration": "rabôt ‘āśîtā ’atâ YHWH ’ĕlōhay niflə’ōtêḵā ûmaḥšəvōtêḵā ’ēlênû ’ên ‘ărōḵ ’ēlêḵā ’agîdâ wa’ădabērâ ‘āṣəmû misapēr",
+      "literalGloss": "wielu/wielki · czynić/robić · ty · JHWH (PAN) · Bóg · czynić cuda/cudowny · i myśl/zamiar · do/ku · nie ma · przedkładać/ustawiać · do/ku · oznajmić · i mówić · być licznym/silnym · z pisarz",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.40.6",
+      "verseId": "PSA.40.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "זֶבַח וּמִנְחָה לֹא חָפַצְתָּ אָזְנַיִם כָּרִיתָ לִּי עוֹלָה וַחֲטָאָה לֹא שָׁאָלְתָּ",
+      "transliteration": "zevaḥ ûminḥâ lō ḥāfaṣtā ’āzənayim kārîtā lî ‘ôlâ waḥăṭā’â lō šā’ālətā",
+      "literalGloss": "ofiara · i ofiara pokarmowa · nie · mieć upodobanie · ucho · kopać/przebić/wyżłobić · do · ofiara całopalna · i grzech · nie · pytać/prosić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.40.7",
+      "verseId": "PSA.40.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אָז אָמַרְתִּי הִנֵּה בָאתִי בִּמְגִלַּת סֵפֶר כָּתוּב עָלָי",
+      "transliteration": "’āz ’āmartî hinēh vātî bimgilat sēfer kātûv ‘ālāy",
+      "literalGloss": "wtedy · mówić/rzec · oto · wchodzić/przychodzić · w zwój · księga/zwój · pisać · na/nad",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.40.8",
+      "verseId": "PSA.40.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַעֲשׂוֹת רְצוֹנְךָ אֱלֹהַי חָפָצְתִּי וְתוֹרָתְךָ בְּתוֹךְ מֵעָי",
+      "transliteration": "la‘ăśôt rəṣônəḵā ’ĕlōhay ḥāfāṣətî wətôrātəḵā bətôḵ mē‘āy",
+      "literalGloss": "do czynić/robić · upodobanie · Bóg · mieć upodobanie · i Prawo (Tora) · w środek · wnętrze/wnętrzności",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.40.9",
+      "verseId": "PSA.40.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בִּשַּׂרְתִּי צֶדֶק בְּקָהָל רָב הִנֵּה שְׂפָתַי לֹא אֶכְלָא יְהוָה אַתָּה יָדָעְתָּ",
+      "transliteration": "biśartî ṣedeq bəqāhāl rāv hinēh śəfātay lō ’eḵlā YHWH ’atâ yādā‘ətā",
+      "literalGloss": "głosić dobrą nowinę · sprawiedliwość · w zgromadzenie · wielu/wielki · oto · warga/mowa · nie · powstrzymać/zamknąć · JHWH (PAN) · ty · wiedzieć/poznać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.40.10",
+      "verseId": "PSA.40.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "צִדְקָתְךָ לֹא כִסִּיתִי בְּתוֹךְ לִבִּי אֱמוּנָתְךָ וּתְשׁוּעָתְךָ אָמָרְתִּי לֹא כִחַדְתִּי חַסְדְּךָ וַאֲמִתְּךָ לְקָהָל רָב",
+      "transliteration": "ṣidqātəḵā lō ḵisîtî bətôḵ libî ’ĕmûnātəḵā ûtəšû‘ātəḵā ’āmārətî lō ḵiḥadtî ḥasdəḵā wa’ămitəḵā ləqāhāl rāv",
+      "literalGloss": "sprawiedliwość · nie · okryć · w środek · serce · wierność · i wybawienie/zbawienie · mówić/rzec · nie · ukryć/zataić · łaska/miłosierdzie · i prawda/wierność · do zgromadzenie · wielu/wielki",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.40.11",
+      "verseId": "PSA.40.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַתָּה יְהוָה לֹא תִכְלָא רַחֲמֶיךָ מִמֶּנִּי חַסְדְּךָ וַאֲמִתְּךָ תָּמִיד יִצְּרוּנִי",
+      "transliteration": "’atâ YHWH lō tiḵlā raḥămêḵā mimenî ḥasdəḵā wa’ămitəḵā tāmîd yiṣərûnî",
+      "literalGloss": "ty · JHWH (PAN) · nie · powstrzymać/zamknąć · miłosierdzie/litość · z/od · łaska/miłosierdzie · i prawda/wierność · nieustannie · strzec/zachować",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.40.12",
+      "verseId": "PSA.40.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי אָפְפוּ עָלַי רָעוֹת עַד אֵין מִסְפָּר הִשִּׂיגוּנִי עֲוֺנֹתַי וְלֹא יָכֹלְתִּי לִרְאוֹת עָצְמוּ מִשַּׂעֲרוֹת רֹאשִׁי וְלִבִּי עֲזָבָנִי",
+      "transliteration": "kî ’āfəfû ‘ālay rā‘ôt ‘ad ’ên mispār hiśîgûnî ‘ăwōnōtay wəlō yāḵōlətî lirôt ‘āṣəmû miśa‘ărôt rōšî wəlibî ‘ăzāvānî",
+      "literalGloss": "bo/że/gdy · otoczyć/opasać · na/nad · zło/zły · aż do · nie ma · liczba · dopędzić/dosięgnąć · nieprawość/wina · i nie · móc · do widzieć · być licznym/silnym · z włos · głowa · i serce · opuścić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.40.13",
+      "verseId": "PSA.40.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "רְצֵה יְהוָה לְהַצִּילֵנִי יְהוָה לְעֶזְרָתִי חוּשָׁה",
+      "transliteration": "rəṣēh YHWH ləhaṣîlēnî YHWH lə‘ezrātî ḥûšâ",
+      "literalGloss": "upodobać sobie/zechcieć · JHWH (PAN) · do ratować · JHWH (PAN) · do pomoc/ratunek · pośpieszyć się",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.40.14",
+      "verseId": "PSA.40.14",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יֵבֹשׁוּ וְיַחְפְּרוּ יַחַד מְבַקְשֵׁי נַפְשִׁי לִסְפּוֹתָהּ יִסֹּגוּ אָחוֹר וְיִכָּלְמוּ חֲפֵצֵי רָעָתִי",
+      "transliteration": "yēvōšû wəyaḥpərû yaḥad məvaqšê nafšî lispôtāh yisōgû ’āḥôr wəyikāləmû ḥăfēṣê rā‘ātî",
+      "literalGloss": "zawstydzić się · i zostać pohańbionym · razem · szukać · dusza/życie · do zgładzić/zmieść · cofnąć się/odstąpić · wstecz/tył · i zostać zawstydzonym · mający upodobanie · zło/zły",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.40.15",
+      "verseId": "PSA.40.15",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יָשֹׁמּוּ עַל עֵקֶב בָּשְׁתָּם הָאֹמְרִים לִי הֶאָח הֶאָח",
+      "transliteration": "yāšōmû ‘al ‘ēqev bāšətām hā’ōmərîm lî he’āḥ he’āḥ",
+      "literalGloss": "zdumieć się/przerazić · na/nad · nagroda/koniec · wstyd/hańba · mówić/rzec · do · aha!/hej! · aha!/hej!",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.40.16",
+      "verseId": "PSA.40.16",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יָשִׂישׂוּ וְיִשְׂמְחוּ בְּךָ כָּל מְבַקְשֶׁיךָ יֹאמְרוּ תָמִיד יִגְדַּל יְהוָה אֹהֲבֵי תְּשׁוּעָתֶךָ",
+      "transliteration": "yāśîśû wəyiśməḥû bəḵā kāl məvaqšêḵā yōmərû tāmîd yigdal YHWH ’ōhăvê təšû‘āteḵā",
+      "literalGloss": "radować się · i radować się/cieszyć · w · wszystko/każdy · szukać · mówić/rzec · nieustannie · wywyższać/uwielbiać · JHWH (PAN) · kochać · wybawienie/zbawienie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.40.17",
+      "verseId": "PSA.40.17",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַאֲנִי עָנִי וְאֶבְיוֹן אֲדֹנָי יַחֲשָׁב לִי עֶזְרָתִי וּמְפַלְטִי אַתָּה אֱלֹהַי אַל תְּאַחַר",
+      "transliteration": "wa’ănî ‘ānî wə’evyôn ’ădōnāy yaḥăšāv lî ‘ezrātî ûməfalṭî ’atâ ’ĕlōhay ’al tə’aḥar",
+      "literalGloss": "i ja · ubogi/uciśniony · i ubogi/potrzebujący · Pan · myśleć/zaliczyć · do · pomoc/ratunek · i wyrwać/ocalić · ty · Bóg · nie (zakaz) · zwlekać/opóźniać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa40.oznayim_karita",
+      "term": "אָזְנַיִם כָּרִיתָ לִּי (’oznāyim kārîṯā lî)",
+      "verseRefs": [
+        "PSA.40.6",
+        "PSA.40.7",
+        "PSA.40.8"
+      ],
+      "summary": "Werset 6 mówi o pierwszeństwie posłusznego serca nad zewnętrznym rytuałem (por. 1 Sm 15,22; Ps 51,18–19). List do Hebrajczyków (Hbr 10,5–7) cytuje w. 6–8 za Septuagintą, ukazując w tych słowach doskonałe posłuszeństwo Chrystusa przychodzącego na świat.",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "study.psa40.shir_chadash",
+      "term": "שִׁיר חָדָשׁ (šîr ḥāḏāš — pieśń nowa)",
+      "verseRefs": [
+        "PSA.40.2",
+        "PSA.40.3"
+      ],
+      "summary": "„Pieśń nowa” w Psałterzu oznacza uwielbienie zrodzone z realnego, świeżego aktu Bożego ocalenia — wyciągnięcia z błotnistego dołu i postawienia stóp na skale.",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.40.6.ears_body",
+      "verseId": "PSA.40.6",
+      "title": "Ps 40,6 (MT 40,7): WLC אָזְנַיִם כָּרִיתָ לִּי („uszy mi otworzyłeś”) vs LXX/Hbr 10,5 („ciało mi przygotowałeś”)",
+      "note": "Wszystkie znane świadectwa hebrajskie (WLC, 4QPs) czytają אָזְנַיִם כָּרִיתָ לִּי („wyżłobiłeś/otworzyłeś mi uszy”); Septuaginta (σῶμα δὲ κατηρτίσω μοι) i cytat w Hbr 10,5 oddają sens dynamicznie jako „ciało mi przygotowałeś”. Przekład BCC wiernie zachowuje tekst hebrajski WLC z pełnym objaśnieniem tradycji LXX/NT."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.40.1-17",
+      "verseRange": "1–17",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy pamiętasz konkretny moment, gdy Bóg wyciągnął Cię z „grzęzawiska” i postawił na skale — i jak ta pamięć umacnia Cię w dzisiejszym wołaniu o pomoc?",
+      "guidance": "Psalm 40 uczciwie łączy dziękczynienie za już otrzymane ocalenie (w. 1–10) z pokornym wołaniem pośród bieżących trudności (w. 11–17). Dojrzała wiara nie czeka, aż znikną wszystkie problemy, by wielbić PANA.",
+      "prayerFocus": "PANIE, mój Boże, otwórz moje uszy na Twój głos i spraw, by pełnienie Twojej woli było moim upodobaniem. Ty jesteś moją pomocą i wybawcą — nie zwlekaj!"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.40.1",
+      "text": "Nagłówek masorecki: „Dla prowadzącego chór. Psalm Dawida”. Początkowe קַוֺּה קִוִּיתִי (infinitivus absolutus + czasownik) wyraża głęboką wytrwałość: „z wielką wytrwałością wyczekiwałem PANA”."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "verseId": "PSA.40.6",
+      "text": "W tekście hebrajskim WLC brzmi to dosłownie „uszy wyżłobiłeś / otworzyłeś dla mnie” (אָזְנַיִם כָּרִיתָ לִּי — znak gotowości do posłusznego słuchania); Septuaginta oraz List do Hebrajczyków (Hbr 10,5–7) oddają tę frazę jako „ciało mi przygotowałeś” (σῶμα δὲ κατηρτίσω μοι)."
+    },
+    {
+      "id": "fn.3",
+      "number": 3,
+      "verseId": "PSA.40.13",
+      "text": "Wersety 13–17 tworzą niemal dosłowną paralelę z osobnym Psalmem 70."
+    }
+  ]
+}

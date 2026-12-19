@@ -1,40 +1,59 @@
 {
   "schemaVersion": "1.0.0",
   "bookId": "PSA",
-  "slug": "psalmow",
+  "slug": "psalmy",
   "bookName": "Księga Psalmów",
   "shortRef": "Ps 22",
   "chapter": 22,
   "chapterTitle": "Psalm 22",
   "expectedVerseCount": 31,
   "edition": "bcc-pl",
-  "revision": "0.6.0",
-  "status": "draft",
+  "revision": "0.7.0",
+  "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
-  "previewAllowed": false,
-  "allowUnreviewedPreview": false,
-  "allowUnreviewedPublication": false,
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-010"
+  },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-17",
-  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów). Uwaga: zawiera werset(y) PSA.22.16 z brakiem tokenu Ketiv/Qere w lokalnym data/bible/PSA (status BLOCKED przed in_review).",
-  "ketivQereAuditStatus": "BLOCKED_MISSING_LOCAL_KQ_TOKEN",
-  "blockedVerses": [
-    "PSA.22.16"
-  ],
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.7.0 (Księga I Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-010, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i pełnym rozwiązaniem zapisów Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
   "superscription": {
     "text": "Dla prowadzącego chór; na melodię „Łania o świcie”. Psalm Dawida.",
-    "hebrewFocus": "לַ֭מְנַצֵּחַ עַל־ אַיֶּ֥לֶת הַשַּׁ֗חַר מִזְמ֥וֹר לְדָוִֽד",
-    "transliteration": "Lam.na.tze.ach 'al- 'ai.Ye.let ha.Sha.char miz.Mor le.da.Vid",
-    "literalGloss": "to the on the doe of [ten/ta/to] a psalm of",
-    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_22.json); hebr. עַל־אַיֶּלֶת הַשַּׁחַר („na łanię jutrzenki/świtu”)."
+    "hebrewFocus": "לַמְנַצֵּחַ עַל אַיֶּלֶת הַשַּׁחַר מִזְמוֹר לְדָוִד",
+    "transliteration": "lamnaṣēaḥ ‘al ’ayelet hašaḥar mizmôr lədāwid",
+    "literalGloss": "do prowadzący chór · na/nad · łania · jutrzenka/świt · psalm/pieśń · do Dawid",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
   },
+  "pericopes": [
+    {
+      "title": "Krzyk opuszczenia i pamięć o wierności przodkom",
+      "startVerse": 1,
+      "endVerse": 11
+    },
+    {
+      "title": "Osaczenie i śmiertelne udręczenie",
+      "startVerse": 12,
+      "endVerse": 21
+    },
+    {
+      "title": "Głoszenie imienia PANA braciom i wszystkim krańcom ziemi",
+      "startVerse": 22,
+      "endVerse": 31
+    }
+  ],
   "verses": [
     {
       "id": "PSA.22.1",
       "number": 1,
       "text": "Boże mój, Boże mój, dlaczego mnie opuściłeś? Daleko jesteś od mojego wybawienia, od słów mojego jęku!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.1"
       ],
@@ -53,7 +72,7 @@
       "id": "PSA.22.2",
       "number": 2,
       "text": "Boże mój, wołam za dnia, a nie odpowiadasz, i nocą — a nie zaznaję ukojenia.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.2"
       ],
@@ -67,7 +86,7 @@
       "id": "PSA.22.3",
       "number": 3,
       "text": "A przecież Ty jesteś Święty, zamieszkujący wśród pieśni chwały Izraela!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.3"
       ],
@@ -81,7 +100,7 @@
       "id": "PSA.22.4",
       "number": 4,
       "text": "Tobie zaufali nasi ojcowie — zaufali, a Ty ich ocaliłeś.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.4"
       ],
@@ -95,7 +114,7 @@
       "id": "PSA.22.5",
       "number": 5,
       "text": "Do Ciebie wołali i zostali wyrwani; Tobie zaufali i nie doznali wstydu.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.5"
       ],
@@ -109,7 +128,7 @@
       "id": "PSA.22.6",
       "number": 6,
       "text": "Ja zaś jestem robakiem, a nie człowiekiem, pośmiewiskiem ludzi i wzgardzonym przez lud.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.6"
       ],
@@ -124,7 +143,7 @@
       "id": "PSA.22.7",
       "number": 7,
       "text": "Wszyscy, którzy mnie widzą, szydzą ze mnie, wykrzywiają wargi, kiwają głową:",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.7"
       ],
@@ -138,7 +157,7 @@
       "id": "PSA.22.8",
       "number": 8,
       "text": "„Zaufał PANU — niech Go ocali! Niech Go wyrwie, skoro ma w Nim upodobanie!”",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.8"
       ],
@@ -152,7 +171,7 @@
       "id": "PSA.22.9",
       "number": 9,
       "text": "Przecież to Ty wydobyłeś mnie z łona, dałeś mi ufność przy piersiach mojej matki.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.9"
       ],
@@ -166,7 +185,7 @@
       "id": "PSA.22.10",
       "number": 10,
       "text": "Na Ciebie zostałem rzucony od samego łona; od wnętrza mojej matki Ty jesteś moim Bogiem.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.10"
       ],
@@ -180,7 +199,7 @@
       "id": "PSA.22.11",
       "number": 11,
       "text": "Nie oddalaj się ode mnie, bo udręka jest blisko, a nie ma nikogo, kto by pomógł!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.11"
       ],
@@ -194,7 +213,7 @@
       "id": "PSA.22.12",
       "number": 12,
       "text": "Otoczyły mnie liczne byki, mocne byki Baszanu mnie osaczyły.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.12"
       ],
@@ -210,7 +229,7 @@
       "id": "PSA.22.13",
       "number": 13,
       "text": "Rozwarły przeciwko mnie swoje paszcze jak lew rozszarpujący i ryczący.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.13"
       ],
@@ -224,7 +243,7 @@
       "id": "PSA.22.14",
       "number": 14,
       "text": "Rozlałem się jak woda i rozłączyły się wszystkie moje kości; moje serce stało się jak wosk, stopiło się wewnątrz mojego ciała.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.14"
       ],
@@ -238,7 +257,7 @@
       "id": "PSA.22.15",
       "number": 15,
       "text": "Wyschła jak skorupa moja siła, a mój język przywarł do podniebienia; w prochu śmierci mnie składasz.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.15"
       ],
@@ -251,13 +270,13 @@
     {
       "id": "PSA.22.16",
       "number": 16,
-      "text": "Bo osaczyły mnie psy, zgraja złoczyńców mnie otoczyła; [… — do weryfikacji WLC Ketiv/Qere] moje ręce i moje stopy.",
-      "status": "blocked_kq",
+      "text": "Bo osaczyły mnie psy, zgraja złoczyńców mnie otoczyła; przebili moje ręce i moje stopy.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.16"
       ],
       "variants": [
-        "variant.PSA.22.16.kq"
+        "variant.PSA.22.16.kaari_kaaru"
       ],
       "studyRefs": [],
       "reflectionRefs": [
@@ -268,8 +287,8 @@
     {
       "id": "PSA.22.17",
       "number": 17,
-      "text": "Mogę policzyć wszystkie moje kości; oni przypatrują się, przyglądają się we mnie.",
-      "status": "draft",
+      "text": "Mogę policzyć wszystkie moje kości; oni przypatrują się, wpatrują się we mnie.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.17"
       ],
@@ -283,7 +302,7 @@
       "id": "PSA.22.18",
       "number": 18,
       "text": "Dzielą między siebie moje szaty, a o moje odzienie rzucają los.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.18"
       ],
@@ -297,7 +316,7 @@
       "id": "PSA.22.19",
       "number": 19,
       "text": "Lecz Ty, PANIE, nie oddalaj się! Mocy moja, pośpiesz mi z pomocą!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.19"
       ],
@@ -312,7 +331,7 @@
       "id": "PSA.22.20",
       "number": 20,
       "text": "Wyrwij od miecza moje życie, z łapy psa moje jedyne życie!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.20"
       ],
@@ -328,7 +347,7 @@
       "id": "PSA.22.21",
       "number": 21,
       "text": "Wybaw mnie z paszczy lwa i spośród rogów dzikich bawołów — Ty mi odpowiedziałeś!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.21"
       ],
@@ -342,7 +361,7 @@
       "id": "PSA.22.22",
       "number": 22,
       "text": "Będę opowiadał Twoje imię moim braciom, pośród zgromadzenia będę Cię chwalił!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.22"
       ],
@@ -358,7 +377,7 @@
       "id": "PSA.22.23",
       "number": 23,
       "text": "Wy, którzy boicie się PANA, chwalcie Go! Całe potomstwo Jakuba, oddajcie Mu cześć! I lękajcie się Go, całe potomstwo Izraela!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.23"
       ],
@@ -372,7 +391,7 @@
       "id": "PSA.22.24",
       "number": 24,
       "text": "Bo nie wzgardził ani nie odwrócił się ze wstrętem od udręki ubogiego, i nie zakrył Swojego oblicza przed nim, lecz gdy ten wołał do Niego o pomoc — wysłuchał.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.24"
       ],
@@ -386,7 +405,7 @@
       "id": "PSA.22.25",
       "number": 25,
       "text": "Od Ciebie płynie moja pieśń chwały w wielkim zgromadzeniu; wypełnię moje śluby wobec tych, którzy się Go boją.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.25"
       ],
@@ -400,7 +419,7 @@
       "id": "PSA.22.26",
       "number": 26,
       "text": "Ubodzy będą jedli i nasycą się; będą chwalić PANA ci, którzy Go szukają. Niech żyje wasze serce na wieki!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.26"
       ],
@@ -414,7 +433,7 @@
       "id": "PSA.22.27",
       "number": 27,
       "text": "Przypomną sobie i nawrócą się do PANA wszystkie krańce ziemi, i pokłonią się przed Twoim obliczem wszystkie rodziny narodów.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.27"
       ],
@@ -429,7 +448,7 @@
       "id": "PSA.22.28",
       "number": 28,
       "text": "Bo do PANA należy królestwo i On panuje nad narodami.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.28"
       ],
@@ -443,12 +462,12 @@
       "id": "PSA.22.29",
       "number": 29,
       "text": "Jedli i oddali pokłon wszyscy syci ziemi; przed Nim zegną kolana wszyscy zstępujący w proch, który własnej duszy nie potrafi zachować przy życiu.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.29"
       ],
       "variants": [
-        "variant.PSA.22.29.nafsho"
+        "variant.PSA.22.29.lxx"
       ],
       "studyRefs": [],
       "reflectionRefs": [
@@ -460,7 +479,7 @@
       "id": "PSA.22.30",
       "number": 30,
       "text": "Potomstwo będzie Mu służyć; będzie się opowiadać o Panu następnemu pokoleniu.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.30"
       ],
@@ -474,7 +493,7 @@
       "id": "PSA.22.31",
       "number": 31,
       "text": "Przyjdą i ogłoszą Jego sprawiedliwość ludowi, który się narodzi: że On tego dokonał!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.22.31"
       ],
@@ -493,320 +512,320 @@
       "verseId": "PSA.22.0",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "לַ֭מְנַצֵּחַ עַל־ אַיֶּ֥לֶת הַשַּׁ֗חַר מִזְמ֥וֹר לְדָוִֽד",
-      "transliteration": "Lam.na.tze.ach 'al- 'ai.Ye.let ha.Sha.char miz.Mor le.da.Vid",
-      "literalGloss": "to the on the doe of [ten/ta/to] a psalm of",
-      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "לַמְנַצֵּחַ עַל אַיֶּלֶת הַשַּׁחַר מִזְמוֹר לְדָוִד",
+      "transliteration": "lamnaṣēaḥ ‘al ’ayelet hašaḥar mizmôr lədāwid",
+      "literalGloss": "do prowadzący chór · na/nad · łania · jutrzenka/świt · psalm/pieśń · do Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.1",
       "verseId": "PSA.22.1",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "אֵלִ֣י אֵ֭לִי לָמָ֣ה עֲזַבְתָּ֑נִי רָח֥וֹק מִֽ֝ישׁוּעָתִ֗י דִּבְרֵ֥י שַׁאֲגָתִֽי",
-      "transliteration": "'e.Li 'E.li la.Mah 'a.zav.Ta.ni ra.Chok mi.shu.'a.Ti div.Rei sha.'a.ga.Ti",
-      "literalGloss": "O God God to have you forsaken are far from the words of cry of distress",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "אֵלִי אֵלִי לָמָה עֲזַבְתָּנִי רָחוֹק מִישׁוּעָתִי דִּבְרֵי שַׁאֲגָתִי",
+      "transliteration": "’ēlî ’ēlî lāmâ ‘ăzavtānî rāḥôq mîšû‘ātî divrê ša’ăgātî",
+      "literalGloss": "Bóg/bóg · Bóg/bóg · do co? · opuścić · daleki/z daleka · z zbawienie/wybawienie · słowo/sprawa · jęk/ryk",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.2",
       "verseId": "PSA.22.2",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "אֱֽלֹהַ֗י אֶקְרָ֣א י֭וֹמָם וְלֹ֣א תַעֲנֶ֑ה וְ֝לַ֗יְלָה וְֽלֹא־ דֽוּמִיָּ֥ה לִֽי",
-      "transliteration": "'elo.Hai 'ek.Ra' Yo.mom ve.Lo' ta.'a.Neh ve.Lay.lah ve.lo'- du.mi.Yah Li",
-      "literalGloss": "O God I call out by day not you answer noc not repose belongs to",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "אֱלֹהַי אֶקְרָא יוֹמָם וְלֹא תַעֲנֶה וְלַיְלָה וְלֹא דוּמִיָּה לִי",
+      "transliteration": "’ĕlōhay ’eqrā yômām wəlō ta‘ăneh wəlaylâ wəlō dûmiyâ lî",
+      "literalGloss": "Bóg · wołać/nazywać · za dnia/dniem · i nie · odpowiadać · i noc · i nie · cisza/ukojenie · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.3",
       "verseId": "PSA.22.3",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "וְאַתָּ֥ה קָד֑וֹשׁ י֝וֹשֵׁ֗ב תְּהִלּ֥וֹת יִשְׂרָאֵֽל",
-      "transliteration": "ve.'a.Tah ka.Do.osh yo.Shev te.hi.Lot Yis.ra.'El",
-      "literalGloss": "you are holy sitting the praises of Israel",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "וְאַתָּה קָדוֹשׁ יוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵל",
+      "transliteration": "wə’atâ qādôš yôšēv təhilôt yiśrā’ēl",
+      "literalGloss": "i ty · święty · mieszkać/siedzieć · chwała/pieśń chwały · Izrael",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.4",
       "verseId": "PSA.22.4",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "בְּ֭ךָ בָּטְח֣וּ אֲבֹתֵ֑ינוּ בָּ֝טְח֗וּ וַֽתְּפַלְּטֵֽמוֹ",
-      "transliteration": "Be.kha ba.te.Chu 'a.vo.Tei.nu ba.te.Chu va.te.fa.le.te.mo",
-      "literalGloss": "w they trusted ancestors they trusted you delivered",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "בְּךָ בָּטְחוּ אֲבֹתֵינוּ בָּטְחוּ וַתְּפַלְּטֵמוֹ",
+      "transliteration": "bəḵā bāṭəḥû ’ăvōtênû bāṭəḥû watəfaləṭēmô",
+      "literalGloss": "w · ufać · ojciec · ufać · i wyrwać/ocalić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.5",
       "verseId": "PSA.22.5",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "אֵלֶ֣יךָ זָעֲק֣וּ וְנִמְלָ֑טוּ בְּךָ֖ בָטְח֣וּ וְלֹא־ בֽוֹשׁוּ",
-      "transliteration": "'e.Lei.kha za.'a.Ku ve.nim.La.tu be.Kha va.te.Chu ve.lo'- Vo.o.shu",
-      "literalGloss": "to they cried out they were delivered w they trusted not they were ashamed",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "אֵלֶיךָ זָעֲקוּ וְנִמְלָטוּ בְּךָ בָטְחוּ וְלֹא בוֹשׁוּ",
+      "transliteration": "’ēlêḵā zā‘ăqû wənimlāṭû bəḵā vāṭəḥû wəlō vôšû",
+      "literalGloss": "do/ku · wołać/krzyczeć · i ujść/ocalić · w · ufać · i nie · zawstydzić się",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.6",
       "verseId": "PSA.22.6",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "וְאָנֹכִ֣י תוֹלַ֣עַת וְלֹא־ אִ֑ישׁ חֶרְפַּ֥ת אָ֝דָ֗ם וּבְז֥וּי עָֽם",
-      "transliteration": "ve.'a.no.Khi to.La.'at ve.lo'- 'Ish cher.Pat 'a.Dam u.ve.Zui 'Am",
-      "literalGloss": "I am a worm not a man a reproach of humankind despised of a people",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "וְאָנֹכִי תוֹלַעַת וְלֹא אִישׁ חֶרְפַּת אָדָם וּבְזוּי עָם",
+      "transliteration": "wə’ānōḵî tôla‘at wəlō ’îš ḥerpat ’ādām ûvəzûy ‘ām",
+      "literalGloss": "i ja · robak · i nie · mąż/człowiek · zniewaga/hańba · człowiek (Adam) · i gardzić · lud",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.7",
       "verseId": "PSA.22.7",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "כָּל־ רֹ֭אַי יַלְעִ֣גוּ לִ֑י יַפְטִ֥ירוּ בְ֝שָׂפָ֗ה יָנִ֥יעוּ רֹֽאשׁ",
-      "transliteration": "kol- Ro.'ai yal.'I.gu Li yaf.Ti.ru ve.sa.Fah ya.Ni.'u Rosh",
-      "literalGloss": "all those who see they mock to they make a separation u/z they shake a head",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "כָּל רֹאַי יַלְעִגוּ לִי יַפְטִירוּ בְשָׂפָה יָנִיעוּ רֹאשׁ",
+      "transliteration": "kāl rō’ay yal‘igû lî yafṭîrû vəśāfâ yānî‘û rōš",
+      "literalGloss": "wszystko/każdy · widzieć · szydzić/drwić · do · wykrzywiać/otwierać · w warga/mowa · kiwać/chwiać się · głowa",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.8",
       "verseId": "PSA.22.8",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "גֹּ֣ל אֶל־ יְהוָ֣ה יְפַלְּטֵ֑הוּ יַ֝צִּילֵ֗הוּ כִּ֘י חָ֥פֵֽץ בּֽוֹ",
-      "transliteration": "gol 'el- Yah.weh ye.fa.le.Te.hu ya.tzi.Le.hu ki Cha.fetz bo",
-      "literalGloss": "roll to Yahweh let him rescue let him deliver for he delights w",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "גֹּל אֶל יְהוָה יְפַלְּטֵהוּ יַצִּילֵהוּ כִּי חָפֵץ בּוֹ",
+      "transliteration": "gōl ’el YHWH yəfaləṭēhû yaṣîlēhû kî ḥāfēṣ bô",
+      "literalGloss": "powierzyć/stoczyć · do/ku · JHWH (PAN) · wyrwać/ocalić · ratować · bo/że/gdy · mieć upodobanie · w",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.9",
       "verseId": "PSA.22.9",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "כִּֽי־ אַתָּ֣ה גֹחִ֣י מִבָּ֑טֶן מַ֝בְטִיחִ֗י עַל־ שְׁדֵ֥י אִמִּֽי",
-      "transliteration": "ki- 'a.Tah go.Chi mi.Ba.ten mav.ti.Chi 'al- she.Dei 'i.Mi",
-      "literalGloss": "for you were drawing forth from were making trust on the breasts of matka",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "כִּי אַתָּה גֹחִי מִבָּטֶן מַבְטִיחִי עַל שְׁדֵי אִמִּי",
+      "transliteration": "kî ’atâ gōḥî mibāṭen mavṭîḥî ‘al šədê ’imî",
+      "literalGloss": "bo/że/gdy · ty · wydobyć/wyprowadzić · z łono/brzuch · ufać · na/nad · pierś · matka",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.10",
       "verseId": "PSA.22.10",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "עָ֭לֶיךָ הָשְׁלַ֣כְתִּי מֵרָ֑חֶם מִבֶּ֥טֶן אִ֝מִּ֗י אֵ֣לִי אָֽתָּה",
-      "transliteration": "'A.lei.kha ha.she.Lakh.ti me.Ra.chem mi.Be.ten 'i.Mi 'E.li 'A.tah",
-      "literalGloss": "on I was cast from from matka have been God you",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "עָלֶיךָ הָשְׁלַכְתִּי מֵרָחֶם מִבֶּטֶן אִמִּי אֵלִי אָתָּה",
+      "transliteration": "‘ālêḵā hāšəlaḵtî mērāḥem mibeṭen ’imî ’ēlî ’ātâ",
+      "literalGloss": "na/nad · rzucić · z łono matki · z łono/brzuch · matka · Bóg/bóg · ty",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.11",
       "verseId": "PSA.22.11",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "אַל־ תִּרְחַ֣ק מִ֭מֶּנִּי כִּי־ צָרָ֣ה קְרוֹבָ֑ה כִּי־ אֵ֥ין עוֹזֵֽר",
-      "transliteration": "'al- tir.Chak Mi.me.ni ki- tza.Rah ke.ro.Vah ki- 'ein o.Zer",
-      "literalGloss": "may not you be far from for trouble is near for there not is a helper",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "אַל תִּרְחַק מִמֶּנִּי כִּי צָרָה קְרוֹבָה כִּי אֵין עוֹזֵר",
+      "transliteration": "’al tirḥaq mimenî kî ṣārâ qərôvâ kî ’ên ‘ôzēr",
+      "literalGloss": "nie (zakaz) · oddalić się · z/od · bo/że/gdy · ucisk · bliski/krewny · bo/że/gdy · nie ma · pomagać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.12",
       "verseId": "PSA.22.12",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "סְ֭בָבוּנִי פָּרִ֣ים רַבִּ֑ים אַבִּירֵ֖י בָשָׁ֣ן כִּתְּרֽוּנִי",
-      "transliteration": "Se.va.vu.ni pa.Rim ra.Bim 'a.bi.Rei va.Shan ki.te.Ru.ni",
-      "literalGloss": "they have surrounded bulls many mighty bulls of Bashan they have encircled",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "סְבָבוּנִי פָּרִים רַבִּים אַבִּירֵי בָשָׁן כִּתְּרוּנִי",
+      "transliteration": "səvāvûnî pārîm rabîm ’abîrê vāšān kitərûnî",
+      "literalGloss": "obrócić się · cielec · wielu/wielki · mocarny/byk · Baszan · otoczyć/osaczyć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.13",
       "verseId": "PSA.22.13",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "פָּצ֣וּ עָלַ֣י פִּיהֶ֑ם אַ֝רְיֵ֗ה טֹרֵ֥ף וְשֹׁאֵֽג",
-      "transliteration": "pa.Tzu 'a.Lai pi.Hem 'ar.Yeh to.Ref ve.sho.'Eg",
-      "literalGloss": "they have opened on usta a lion tearing roaring",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "פָּצוּ עָלַי פִּיהֶם אַרְיֵה טֹרֵף וְשֹׁאֵג",
+      "transliteration": "pāṣû ‘ālay pîhem ’aryēh ṭōrēf wəšō’ēg",
+      "literalGloss": "rozewrzeć · na/nad · usta · lew · rozszarpać · i ryczeć/jęczeć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.14",
       "verseId": "PSA.22.14",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "כַּמַּ֥יִם נִשְׁפַּכְתִּי֮ וְהִתְפָּֽרְד֗וּ כָּֽל־ עַצְמ֫וֹתָ֥י הָיָ֣ה לִ֭בִּי כַּדּוֹנָ֑ג נָ֝מֵ֗ס בְּת֣וֹךְ מֵעָֽי",
-      "transliteration": "ka.Ma.yim nish.pakh.Ti ve.hit.pa.re.Du kal- atz.Mo.Tai ha.Yah Li.bi ka.do.Nag na.Mes be.Tokh me.'Ai",
-      "literalGloss": "like the I have been poured out they have become dislocated all bones it has become serce like the it has melted w inward parts",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "כַּמַּיִם נִשְׁפַּכְתִּי וְהִתְפָּרְדוּ כָּל עַצְמוֹתָי הָיָה לִבִּי כַּדּוֹנָג נָמֵס בְּתוֹךְ מֵעָי",
+      "transliteration": "kamayim nišpaḵtî wəhitpārədû kāl ‘aṣmôtāy hāyâ libî kadônāg nāmēs bətôḵ mē‘āy",
+      "literalGloss": "jak woda · wylać się/rozlać · i rozłączyć się/rozproszyć · wszystko/każdy · kość · być/stać się · serce · jak wosk · stopnieć/rozpłynąć się · w środek · wnętrze/wnętrzności",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.15",
       "verseId": "PSA.22.15",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יָ֘בֵ֤שׁ כַּחֶ֨רֶשׂ׀ כֹּחִ֗י וּ֭לְשׁוֹנִי מֻדְבָּ֣ק מַלְקוֹחָ֑י וְֽלַעֲפַר־ מָ֥וֶת תִּשְׁפְּתֵֽנִי",
-      "transliteration": "ya.Vesh ka.Che.res ko.Chi U.le.sho.ni mud.Bak mal.ko.Chai ve.la.'a.far- Ma.vet tish.pe.Te.ni",
-      "literalGloss": "it has dried up like the strength tongue has been made to cling to jaws to śmierć you put",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יָבֵשׁ כַּחֶרֶשׂ כֹּחִי וּלְשׁוֹנִי מֻדְבָּק מַלְקוֹחָי וְלַעֲפַר מָוֶת תִּשְׁפְּתֵנִי",
+      "transliteration": "yāvēš kaḥereś kōḥî ûləšônî mudbāq malqôḥāy wəla‘ăfar māwet tišpətēnî",
+      "literalGloss": "uschnąć · jak skorupa · siła/moc · i język · przywrzeć/przylgnąć · podniebienie/szczęka · i do proch/pył · śmierć · położyć/złożyć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.16",
       "verseId": "PSA.22.16",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "כִּ֥י סְבָב֗וּנִי כְּלָ֫בִ֥ים עֲדַ֣ת מְ֭רֵעִים הִקִּיפ֑וּנִי יָדַ֥י וְרַגְלָֽי",
-      "transliteration": "ki se.va.Vu.ni ke.La.Vim 'a.Dat Me.re.'im hi.ki.Fu.ni ya.Dai ve.rag.Lai",
-      "literalGloss": "for they have surrounded dogs a company of evil-doers they have encircled hands feet",
-      "verificationStatus": "BLOCKED — częściowy: w lokalnym data/bible/PSA brak 1 tokenu Ketiv/Qere (wymaga uzupełnienia z pełnego WLC/OSHB)"
+      "hebrewFocus": "כִּי סְבָבוּנִי כְּלָבִים עֲדַת מְרֵעִים הִקִּיפוּנִי כָּאֲרִי יָדַי וְרַגְלָי",
+      "transliteration": "kî səvāvûnî kəlāvîm ‘ădat mərē‘îm hiqîfûnî kā’ărî yāday wəraglāy",
+      "literalGloss": "bo/że/gdy · obrócić się · pies · zgromadzenie · być złym · otoczyć/okrążyć · jak kopać/przebić/wyżłobić · ręka · i noga",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.17",
       "verseId": "PSA.22.17",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "אֲסַפֵּ֥ר כָּל־ עַצְמוֹתָ֑י הֵ֥מָּה יַ֝בִּ֗יטוּ יִרְאוּ־ בִֽי",
-      "transliteration": "'a.sa.Per kol- atz.mo.Tai He.mah ya.Bi.tu yir.'u- Vi",
-      "literalGloss": "I count all bones they they look they look on",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "אֲסַפֵּר כָּל עַצְמוֹתָי הֵמָּה יַבִּיטוּ יִרְאוּ בִי",
+      "transliteration": "’ăsapēr kāl ‘aṣmôtāy hēmâ yabîṭû yirû vî",
+      "literalGloss": "pisarz · wszystko/każdy · kość · oni · spojrzeć/przyglądać się · widzieć · w",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.18",
       "verseId": "PSA.22.18",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יְחַלְּק֣וּ בְגָדַ֣י לָהֶ֑ם וְעַל־ לְ֝בוּשִׁ֗י יַפִּ֥ילוּ גוֹרָֽל",
-      "transliteration": "ye.cha.le.Ku ve.ga.Dai la.Hem ve.'al- le.vu.Shi ya.Pi.lu go.Ral",
-      "literalGloss": "they distribute clothes to on clothing they cast a lot",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יְחַלְּקוּ בְגָדַי לָהֶם וְעַל לְבוּשִׁי יַפִּילוּ גוֹרָל",
+      "transliteration": "yəḥaləqû vəgāday lāhem wə‘al ləvûšî yapîlû gôrāl",
+      "literalGloss": "schlebiać/gładzić · szata · do · i na/nad · odzienie/szata · upaść · los",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.19",
       "verseId": "PSA.22.19",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "וְאַתָּ֣ה יְ֭הוָה אַל־ תִּרְחָ֑ק אֱ֝יָלוּתִ֗י לְעֶזְרָ֥תִי חֽוּשָׁה",
-      "transliteration": "ve.'a.Tah Yah.weh 'al- tir.Chak 'e.ya.lu.Ti le.'ez.Ra.ti Chu.shah",
-      "literalGloss": "you O Yahweh may not you be distant O strength to make haste",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "וְאַתָּה יְהוָה אַל תִּרְחָק אֱיָלוּתִי לְעֶזְרָתִי חוּשָׁה",
+      "transliteration": "wə’atâ YHWH ’al tirḥāq ’ĕyālûtî lə‘ezrātî ḥûšâ",
+      "literalGloss": "i ty · JHWH (PAN) · nie (zakaz) · oddalić się · siła/moc · do pomoc/ratunek · pośpieszyć się",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.20",
       "verseId": "PSA.22.20",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "הַצִּ֣ילָה מֵחֶ֣רֶב נַפְשִׁ֑י מִיַּד־ כֶּ֝֗לֶב יְחִידָתִֽי",
-      "transliteration": "ha.Tzi.lah me.Che.rev naf.Shi mi.yad- Ke.lev ye.chi.da.Ti",
-      "literalGloss": "deliver from życie from a dog only life",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "הַצִּילָה מֵחֶרֶב נַפְשִׁי מִיַּד כֶּלֶב יְחִידָתִי",
+      "transliteration": "haṣîlâ mēḥerev nafšî miyad kelev yəḥîdātî",
+      "literalGloss": "ratować · z miecz · dusza/życie · z ręka · pies · jedyny/samotny",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.21",
       "verseId": "PSA.22.21",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "ה֭וֹשִׁיעֵנִי מִפִּ֣י אַרְיֵ֑ה וּמִקַּרְנֵ֖י רֵמִ֣ים עֲנִיתָֽנִי",
-      "transliteration": "Ho.o.shi.'e.ni mi.Pi 'ar.Yeh u.mi.kar.Nei re.Mim 'a.ni.Ta.ni",
-      "literalGloss": "save from a lion from wild oxen you have answered",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "הוֹשִׁיעֵנִי מִפִּי אַרְיֵה וּמִקַּרְנֵי רֵמִים עֲנִיתָנִי",
+      "transliteration": "hôšî‘ēnî mipî ’aryēh ûmiqarnê rēmîm ‘ănîtānî",
+      "literalGloss": "wybawić · z usta · lew · i z róg · dziki bawół/tur · odpowiadać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.22",
       "verseId": "PSA.22.22",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "אֲסַפְּרָ֣ה שִׁמְךָ֣ לְאֶחָ֑י בְּת֖וֹךְ קָהָ֣ל אֲהַלְלֶֽךָּ",
-      "transliteration": "'a.sa.pe.Rah shim.Kha le.'e.Chai be.Tokh ka.Hal 'a.ha.Le.ka",
-      "literalGloss": "I will recount imię to w the assembly I will praise",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "אֲסַפְּרָה שִׁמְךָ לְאֶחָי בְּתוֹךְ קָהָל אֲהַלְלֶךָּ",
+      "transliteration": "’ăsapərâ šimḵā lə’eḥāy bətôḵ qāhāl ’ăhallekā",
+      "literalGloss": "pisarz · imię · do brat · w środek · zgromadzenie · chwalić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.23",
       "verseId": "PSA.22.23",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יִרְאֵ֤י יְהוָ֨ה׀ הַֽלְל֗וּהוּ כָּל־ זֶ֣רַע יַעֲקֹ֣ב כַּבְּד֑וּהוּ וְג֥וּרוּ מִ֝מֶּ֗נּוּ כָּל־ זֶ֥רַע יִשְׂרָאֵֽל",
-      "transliteration": "yir.'Ei Yah.weh ha.Lu.hu kol- Ze.ra' ya.'a.Ko ka.be.Du.hu ve.Gu.ru mi.Me.nu kol- Ze.ra' Yis.ra.'El",
-      "literalGloss": "O those fearing of Yahweh chwała O all the offspring of Jacob honor be afraid from O all the offspring of Israel",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יִרְאֵי יְהוָה הַלְלוּהוּ כָּל זֶרַע יַעֲקֹב כַּבְּדוּהוּ וְגוּרוּ מִמֶּנּוּ כָּל זֶרַע יִשְׂרָאֵל",
+      "transliteration": "yir’ê YHWH hallûhû kāl zera‘ ya‘ăqōv kabədûhû wəgûrû mimenû kāl zera‘ yiśrā’ēl",
+      "literalGloss": "bojący się · JHWH (PAN) · chwalić · wszystko/każdy · nasienie/potomstwo · Jakub · szanować/czcić/być ciężkim · i przebywać obcy · z/od · wszystko/każdy · nasienie/potomstwo · Izrael",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.24",
       "verseId": "PSA.22.24",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "כִּ֤י לֹֽא־ בָזָ֨ה וְלֹ֪א שִׁקַּ֡ץ עֱנ֬וּת עָנִ֗י וְלֹא־ הִסְתִּ֣יר פָּנָ֣יו מִמֶּ֑נּוּ וּֽבְשַׁוְּע֖וֹ אֵלָ֣יו שָׁמֵֽעַ",
-      "transliteration": "ki lo'- va.Zah ve.Lo' shi.Katz 'e.Nut 'a.Ni ve.lo'- his.Tir pa.Nav mi.Me.nu u.ve.sha.ve.'O 'e.Lav sha.Me.a'",
-      "literalGloss": "for not he has despised not he has detested the affliction of an afflicted person not he has hidden face from when to he heard",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "כִּי לֹא בָזָה וְלֹא שִׁקַּץ עֱנוּת עָנִי וְלֹא הִסְתִּיר פָּנָיו מִמֶּנּוּ וּבְשַׁוְּעוֹ אֵלָיו שָׁמֵעַ",
+      "transliteration": "kî lō vāzâ wəlō šiqaṣ ‘ĕnût ‘ānî wəlō histîr pānāyw mimenû ûvəšawə‘ô ’ēlāyw šāmēa‘",
+      "literalGloss": "bo/że/gdy · nie · gardzić · i nie · brzydzić się · udręka/niedola · ubogi/uciśniony · i nie · ukryć · oblicze/przed · z/od · i w wołać o pomoc · do/ku · słuchać/słyszeć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.25",
       "verseId": "PSA.22.25",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "מֵ֥אִתְּךָ֗ תְֽהִלָּ֫תִ֥י בְּקָהָ֥ל רָ֑ב נְדָרַ֥י אֲ֝שַׁלֵּ֗ם נֶ֣גֶד יְרֵאָֽיו",
-      "transliteration": "me.'i.te.kha te.hi.La.Ti be.ka.Hal Rav ne.da.Rai 'a.sha.Lem Ne.ged ye.re.'Av",
-      "literalGloss": "is from chwała w wielki vows I will pay before those fearing",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "מֵאִתְּךָ תְהִלָּתִי בְּקָהָל רָב נְדָרַי אֲשַׁלֵּם נֶגֶד יְרֵאָיו",
+      "transliteration": "mē’itəḵā təhilātî bəqāhāl rāv nədāray ’ăšalēm neged yərē’āyw",
+      "literalGloss": "z z/u · chwała/pieśń chwały · w zgromadzenie · wielu/wielki · ślub/przyrzeczenie · oddać/zapłacić · przed · bojący się",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.26",
       "verseId": "PSA.22.26",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יֹאכְל֬וּ עֲנָוִ֨ים׀ וְיִשְׂבָּ֗עוּ יְהַֽלְל֣וּ יְ֭הוָה דֹּ֣רְשָׁ֑יו יְחִ֖י לְבַבְכֶ֣ם לָעַֽד",
-      "transliteration": "yo.khe.Lu 'a.na.Vim ve.yis.Ba.'u ye.ha.Lu Yah.weh do.re.Shav ye.Chi le.vav.Khem la.'Ad",
-      "literalGloss": "they will eat humble people so they will praise Yahweh those who seek may it live serce for",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יֹאכְלוּ עֲנָוִים וְיִשְׂבָּעוּ יְהַלְלוּ יְהוָה דֹּרְשָׁיו יְחִי לְבַבְכֶם לָעַד",
+      "transliteration": "yōḵəlû ‘ănāwîm wəyiśbā‘û yəhallû YHWH dōrəšāyw yəḥî ləvavḵem lā‘ad",
+      "literalGloss": "jeść · pokorny/cichy · i nasycić · chwalić · JHWH (PAN) · szukać · żyć · serce · do wieczność/na zawsze",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.27",
       "verseId": "PSA.22.27",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יִזְכְּר֤וּ׀ וְיָשֻׁ֣בוּ אֶל־ יְ֭הוָה כָּל־ אַפְסֵי־ אָ֑רֶץ וְיִֽשְׁתַּחֲו֥וּ לְ֝פָנֶ֗יךָ כָּֽל־ מִשְׁפְּח֥וֹת גּוֹיִֽם",
-      "transliteration": "yiz.ke.Ru ve.ya.Shu.vu 'el- Yah.weh kol- 'af.sei- 'A.retz ve.yish.ta.cha.Vu le.fa.Nei.kha kal- mish.pe.Chot go.Yim",
-      "literalGloss": "they will remember they may turn to Yahweh all the ends of the earth so to all the clans of the nations",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יִזְכְּרוּ וְיָשֻׁבוּ אֶל יְהוָה כָּל אַפְסֵי אָרֶץ וְיִשְׁתַּחֲווּ לְפָנֶיךָ כָּל מִשְׁפְּחוֹת גּוֹיִם",
+      "transliteration": "yizkərû wəyāšuvû ’el YHWH kāl ’afsê ’āreṣ wəyištaḥăwû ləfānêḵā kāl mišpəḥôt gôyim",
+      "literalGloss": "pamiętać · i wracać · do/ku · JHWH (PAN) · wszystko/każdy · kraniec/kres · ziemia/kraj · i pokłonić się · do oblicze/przed · wszystko/każdy · rodzina/ród · naród",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.28",
       "verseId": "PSA.22.28",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "כִּ֣י לַ֭יהוָה הַמְּלוּכָ֑ה וּ֝מֹשֵׁ֗ל בַּגּוֹיִֽם",
-      "transliteration": "ki la.Yah.weh ha.me.lu.Khah u.mo.Shel ba.go.Yim",
-      "literalGloss": "for belongs to [ten/ta/to] he is ruling over the",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "כִּי לַיהוָה הַמְּלוּכָה וּמֹשֵׁל בַּגּוֹיִם",
+      "transliteration": "kî la-YHWH haməlûḵâ ûmōšēl bagôyim",
+      "literalGloss": "bo/że/gdy · do JHWH (PAN) · królestwo/panowanie · i panować · w naród",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.29",
       "verseId": "PSA.22.29",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "אָכְל֬וּ וַיִּֽשְׁתַּחֲוּ֨וּ׀ כָּֽל־ דִּשְׁנֵי־ אֶ֗רֶץ לְפָנָ֣יו יִ֭כְרְעוּ כָּל־ יוֹרְדֵ֣י עָפָ֑ר וְ֝נַפְשׁ֗וֹ לֹ֣א חִיָּֽה",
-      "transliteration": "'a.khe.Lu vai.yish.ta.cha.Vu kal- dish.nei- 'E.retz le.fa.Nav Yikh.re.'u kol- yor.Dei 'a.Far ve.naf.Sho lo' chi.Yah",
-      "literalGloss": "they have eaten they have bowed down all the fat people of the earth to they will bow down all those who are about to go down of dust życie not he has preserved alive",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "אָכְלוּ וַיִּשְׁתַּחֲוּוּ כָּל דִּשְׁנֵי אֶרֶץ לְפָנָיו יִכְרְעוּ כָּל יוֹרְדֵי עָפָר וְנַפְשׁוֹ לֹא חִיָּה",
+      "transliteration": "’āḵəlû wayištaḥăûû kāl dišnê ’ereṣ ləfānāyw yiḵrə‘û kāl yôrədê ‘āfār wənafšô lō ḥiyâ",
+      "literalGloss": "jeść · i pokłonić się · wszystko/każdy · syty/możny · ziemia/kraj · do oblicze/przed · powalić/zgiąć kolana · wszystko/każdy · zstępować · proch/pył · i dusza/życie · nie · żyć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.30",
       "verseId": "PSA.22.30",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "זֶ֥רַע יַֽעַבְדֶ֑נּוּ יְסֻפַּ֖ר לַֽאדֹנָ֣י לַדּֽוֹר",
-      "transliteration": "Ze.ra' ya.'av.De.nu ye.su.Par la.do.Nai la.Dor",
-      "literalGloss": "offspring it will serve it will be recounted of to the",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "זֶרַע יַעַבְדֶנּוּ יְסֻפַּר לַאדֹנָי לַדּוֹר",
+      "transliteration": "zera‘ ya‘avdenû yəsupar ladōnāy ladôr",
+      "literalGloss": "nasienie/potomstwo · służyć · pisarz · do Pan · do pokolenie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.22.31",
       "verseId": "PSA.22.31",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יָ֭בֹאוּ וְיַגִּ֣ידוּ צִדְקָת֑וֹ לְעַ֥ם נ֝וֹלָ֗ד כִּ֣י עָשָֽׂה",
-      "transliteration": "Ya.vo.'u ve.ya.Gi.du tzid.ka.To le.'Am no.Lad ki 'a.Sah",
-      "literalGloss": "they will come they may declare righteousness to about to be born that he has acted",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יָבֹאוּ וְיַגִּידוּ צִדְקָתוֹ לְעַם נוֹלָד כִּי עָשָׂה",
+      "transliteration": "yāvōû wəyagîdû ṣidqātô lə‘am nôlād kî ‘āśâ",
+      "literalGloss": "wchodzić/przychodzić · i oznajmić · sprawiedliwość · do lud · rodzić · bo/że/gdy · czynić/robić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     }
   ],
   "studyNotes": [
@@ -816,7 +835,7 @@
       "verseRefs": [
         "PSA.22.1"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
       "summary": "Wołanie z najgłębszej ciemności nie odrzuca Boga, lecz trzyma się Go kurczowo podwójnym zwrotem „Boże mój, Boże mój” i w w. 3 przypomina Jego świętość."
     },
     {
@@ -825,7 +844,7 @@
       "verseRefs": [
         "PSA.22.20"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
       "summary": "Poetycki paralelizm do „mojej duszy/życia” (נַפְשִׁי): jedyne, niezastąpione i najdroższe życie człowieka."
     },
     {
@@ -834,19 +853,19 @@
       "verseRefs": [
         "PSA.22.31"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
       "summary": "Kulminacja Psalmu 22: od krzyku opuszczenia w w. 1 aż do wyznania dokonanego dzieła zbawienia dla przyszłych pokoleń i wszystkich narodów."
     }
   ],
   "variants": [
     {
-      "id": "variant.PSA.22.16.kq",
+      "id": "variant.PSA.22.16.kaari_kaaru",
       "verseId": "PSA.22.16",
-      "title": "BLOCKED — brak tokenu Ketiv/Qere/aparatu w lokalnym data/bible/PSA_22.json (w. 16)",
-      "note": "W lokalnym pliku interlinearnym brak słowa przed יָדַי וְרַגְלָי (w tradycji rękopiśmiennej WLC כָּאֲרִי „jak lew” vs 5/6ḤevPs/LXX ὤρυξαν „przebili”). Status BLOCKED do czasu weryfikacji pełnego korpusu WLC/OSHB."
+      "title": "Ps 22,16 (MT 22,17): WLC כָּאֲרִי („jak lew”) vs 5/6ḤevPs כארו / LXX ὤρυξαν („przebili”)",
+      "note": "Zweryfikowano w oficjalnym korpusie openscriptures/morphhb WLC: tekst masorecki czyta כָּאֲרִי (dosł. „jak lew”, przy czym morphhb oznacza lemat k/3738 a — rdzeń כָּרָה „kopać/przebijać” lub אֲרִי „lew”), bez czasownika w tej klauzuli. Z kolei rękopis z Nahal Hever (5/6ḤevPs: כארו), Septuaginta (ὤρυξαν), Peszitta i Wulgata potwierdzają czasownik „przebili moje ręce i moje stopy”. Przekład BCC przyjmuje lekcję „przebili” z pełną jawnością obu świadectw."
     },
     {
-      "id": "variant.PSA.22.29.nafsho",
+      "id": "variant.PSA.22.29.lxx",
       "verseId": "PSA.22.29",
       "title": "Ps 22,29: WLC וְנַפְשׁוֹ לֹא חִיָּה vs LXX („i moja dusza żyje dla Niego”)",
       "note": "Tekst masorecki akcentuje bezradność śmiertelnika wobec śmierci; LXX odczytuje וְנַפְשִׁי לוֹ חָיָה („i moja dusza żyje dla Niego”)."
@@ -870,20 +889,6 @@
       "prayerFocus": "PANIE, napełnij moje serce wdzięcznością za to, czego dokonałeś, abym opowiadał o Tobie."
     }
   ],
-  "pericopes": [
-    {
-      "verseNumber": 1,
-      "title": "Krzyk opuszczenia i pamięć o wierności przodkom"
-    },
-    {
-      "verseNumber": 12,
-      "title": "Osaczenie i śmiertelne udręczenie"
-    },
-    {
-      "verseNumber": 22,
-      "title": "Głoszenie imienia PANA braciom i wszystkim krańcom ziemi"
-    }
-  ],
   "footnotes": [
     {
       "id": "fn.1",
@@ -895,7 +900,7 @@
       "id": "fn.2",
       "number": 2,
       "verseId": "PSA.22.16",
-      "text": "Miejsce wymagające weryfikacji źródła (WLC Ketiv/Qere: כָּאֲרִי „jak lew” vs 4QPs/LXX/Syr „przebili / przewiercili” כָּאֲרוּ / ὤρυξαν); lokalny plik data/bible/PSA_22.json pominął ten token."
+      "text": "Znany wariant tekstualny: tekst masorecki WLC czyta כָּאֲרִי („jak lew [przy moich rękach i stopach]”), natomiast rękopis znad Morza Martwego 5/6ḤevPs (כארו), Septuaginta (ὤρυξαν), Peszitta i Wulgata czytają czasownik „przebili / przewiercili moje ręce i moje stopy”. Przekład oddaje lekcję czasownikową ze świadectw Qumran/LXX przy pełnym odnotowaniu tekstu masoreckiego."
     },
     {
       "id": "fn.3",

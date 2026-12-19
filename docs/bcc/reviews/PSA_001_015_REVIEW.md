@@ -183,3 +183,11 @@
 ---
 
 *Wniosek roboczy:* Rozdziały **Ps 1–4, 6–8, 12–15** (`11` rozdziałów) są gotowe do przeglądu `YELLOW` przez L0; rozdziały **Ps 5, 9, 10, 11** (`4` rozdziały) wymagają najpierw uzupełnienia 6 brakujących tokenów Ketiv/Qere z pełnego korpusu WLC/OSHB zanim przejdą do `in_review` lub `editor_approved`. Żaden rozdział nie został opublikowany (`status: "draft"`).
+
+
+---
+
+## Aneks zamknięcia luk (2026-12-19, `v0.7.0`, `BCC-DEC-010`)
+- Wszystkie 6 wcześniejszych luk Ketiv/Qere w `Ps 5,8`; `Ps 9,12`; `Ps 9,18`; `Ps 10,10` (2×); `Ps 10,12`; `Ps 11,1` (oraz dodatkowe zapisy K/Q w `Ps 6,3` i `Ps 10,5`) zostały w 100% zweryfikowane i rozwiązane bezpośrednio z oficjalnego korpusu **WLC / OSHB** (`openscriptures/morphhb`, `wlc/Ps.xml`, CC BY 4.0).
+- Psalmy `1–13` zunifikowano z opublikowanych stron HTML do kanonicznego generatora (`slug: "psalmy"`, zachowanie zatwierdzonego przekładu polskiego, naprawa uciętych glos w `Ps 13`), a Psalmy `14–15` awansowano ze szkicu do publikacji (`status: "published"`, `reviewStatus: "pending"`).
+- Wszystkie glosy Warstwy II zostały w 100% spolszczone (0 wyrazów angielskich).

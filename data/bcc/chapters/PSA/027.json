@@ -1,37 +1,59 @@
 {
   "schemaVersion": "1.0.0",
   "bookId": "PSA",
-  "slug": "psalmow",
+  "slug": "psalmy",
   "bookName": "Księga Psalmów",
   "shortRef": "Ps 27",
   "chapter": 27,
   "chapterTitle": "Psalm 27",
   "expectedVerseCount": 14,
   "edition": "bcc-pl",
-  "revision": "0.6.0",
-  "status": "draft",
+  "revision": "0.7.0",
+  "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
-  "previewAllowed": false,
-  "allowUnreviewedPreview": false,
-  "allowUnreviewedPublication": false,
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-010"
+  },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-17",
-  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów), bezpośredni przekład z hebrajskiego WLC / OSHB (BCC-DEC-002, BCC-DEC-004, BCC-DEC-005), oczekuje na przegląd L0 i niezależną recenzję.",
-  "ketivQereAuditStatus": "COMPLETE_LOCAL_WLC",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.7.0 (Księga I Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-010, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i pełnym rozwiązaniem zapisów Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
   "superscription": {
     "text": "Dawida.",
-    "hebrewFocus": "לְדָוִ֨ד׀",
-    "transliteration": "le.da.Vid",
-    "literalGloss": "of",
-    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_27.json)."
+    "hebrewFocus": "לְדָוִד",
+    "transliteration": "lədāwid",
+    "literalGloss": "do Dawid",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
   },
+  "pericopes": [
+    {
+      "title": "PAN moją światłością i jedno pragnienie serca",
+      "startVerse": 1,
+      "endVerse": 6
+    },
+    {
+      "title": "Wołanie o bliskość Ojca i szukanie Jego oblicza",
+      "startVerse": 7,
+      "endVerse": 12
+    },
+    {
+      "title": "Pewność wiary w ziemi żyjących",
+      "startVerse": 13,
+      "endVerse": 14
+    }
+  ],
   "verses": [
     {
       "id": "PSA.27.1",
       "number": 1,
       "text": "PAN jest moją światłością i moim wybawieniem — kogóż miałbym się bać? PAN jest twierdzą mojego życia — przed kim miałbym drżeć?",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.27.1"
       ],
@@ -47,7 +69,7 @@
       "id": "PSA.27.2",
       "number": 2,
       "text": "Gdy zbliżali się przeciwko mnie złoczyńcy, aby pożreć moje ciało — moi dręczyciele i moi wrogowie — sami potknęli się i upadli.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.27.2"
       ],
@@ -61,7 +83,7 @@
       "id": "PSA.27.3",
       "number": 3,
       "text": "Choćby rozłożyło się przeciwko mnie wojsko obozem, nie ulęknie się moje serce; choćby wybuchła przeciwko mnie wojna — nawet wtedy zachowuję ufność!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.27.3"
       ],
@@ -75,7 +97,7 @@
       "id": "PSA.27.4",
       "number": 4,
       "text": "O jedno prosiłem PANA i tego będę szukał: abym mieszkał w domu PANA po wszystkie dni mojego życia, aby wpatrywać się w piękno PANA i rozmyślać w Jego świątyni.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.27.4"
       ],
@@ -93,7 +115,7 @@
       "id": "PSA.27.5",
       "number": 5,
       "text": "Bo ukryje mnie w Swoim szałasie w dniu niedoli, schowa mnie w ukryciu Swojego namiotu, na skałę mnie wyniesie!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.27.5"
       ],
@@ -107,7 +129,7 @@
       "id": "PSA.27.6",
       "number": 6,
       "text": "A teraz uniesie się moja głowa ponad moich wrogów wokół mnie, i złożę w Jego namiocie ofiary okrzyków radości; będę śpiewał i grał psalmy PANU!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.27.6"
       ],
@@ -121,7 +143,7 @@
       "id": "PSA.27.7",
       "number": 7,
       "text": "Usłysz, PANIE, mój głos, gdy wołam; zmiłuj się nade mną i odpowiedz mi!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.27.7"
       ],
@@ -137,7 +159,7 @@
       "id": "PSA.27.8",
       "number": 8,
       "text": "O Tobie powiedziało moje serce: „Szukajcie Mojego oblicza!”. Twojego oblicza, PANIE, będę szukał.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.27.8"
       ],
@@ -151,7 +173,7 @@
       "id": "PSA.27.9",
       "number": 9,
       "text": "Nie zakrywaj przede mną Swojego oblicza, nie odtrącaj w gniewie Swojego sługi! Ty byłeś moją pomocą — nie porzucaj mnie i nie opuszczaj mnie, Boże mojego zbawienia!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.27.9"
       ],
@@ -165,7 +187,7 @@
       "id": "PSA.27.10",
       "number": 10,
       "text": "Choćby mój ojciec i moja matka mnie opuścili, to PAN mnie przygarnie!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.27.10"
       ],
@@ -181,7 +203,7 @@
       "id": "PSA.27.11",
       "number": 11,
       "text": "Naucz mnie, PANIE, Twojej drogi i prowadź mnie równą ścieżką ze względu na moich przeciwników!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.27.11"
       ],
@@ -195,7 +217,7 @@
       "id": "PSA.27.12",
       "number": 12,
       "text": "Nie wydawaj mnie na pastwę moich wrogów, bo powstali przeciwko mnie fałszywi świadkowie i ten, kto dyszy przemocą.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.27.12"
       ],
@@ -209,7 +231,7 @@
       "id": "PSA.27.13",
       "number": 13,
       "text": "Gdybym nie wierzył, że ujrzę dobroć PANA w ziemi żyjących…",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.27.13"
       ],
@@ -230,7 +252,7 @@
       "id": "PSA.27.14",
       "number": 14,
       "text": "Wyczekuj PANA! Bądź mężny i niech umocni się twoje serce — tak, wyczekuj PANA!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.27.14"
       ],
@@ -247,150 +269,150 @@
       "verseId": "PSA.27.0",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "לְדָוִ֨ד׀",
-      "transliteration": "le.da.Vid",
-      "literalGloss": "of",
-      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "לְדָוִד",
+      "transliteration": "lədāwid",
+      "literalGloss": "do Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.27.1",
       "verseId": "PSA.27.1",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יְהוָ֤ה׀ אוֹרִ֣י וְ֭יִשְׁעִי מִמִּ֣י אִירָ֑א יְהוָ֥ה מָֽעוֹז־ חַ֝יַּ֗י מִמִּ֥י אֶפְחָֽד",
-      "transliteration": "Yah.weh 'o.Ri Ve.yish.'i mi.Mi 'i.Ra' Yah.weh ma.'oz- chai.Yai mi.Mi 'ef.Chad",
-      "literalGloss": "Yahweh is light zbawienie from will I be afraid Yahweh is the refuge of życie from will I be in dread",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יְהוָה אוֹרִי וְיִשְׁעִי מִמִּי אִירָא יְהוָה מָעוֹז חַיַּי מִמִּי אֶפְחָד",
+      "transliteration": "YHWH ’ôrî wəyiš‘î mimî ’îrā YHWH mā‘ôz ḥayay mimî ’efḥād",
+      "literalGloss": "JHWH (PAN) · światło · i zbawienie/ratunek · z kto? · bać się · JHWH (PAN) · twierdza/warownia · żywy/życie · z kto? · drżeć/lękać się",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.27.2",
       "verseId": "PSA.27.2",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "בִּקְרֹ֤ב עָלַ֨י׀ מְרֵעִים֮ לֶאֱכֹ֪ל אֶת־ בְּשָׂ֫רִ֥י צָרַ֣י וְאֹיְבַ֣י לִ֑י הֵ֖מָּה כָשְׁל֣וּ וְנָפָֽלוּ",
-      "transliteration": "bik.Ro 'a.Lai me.re.'Im le.'e.Khol 'et- be.Sa.Ri tza.Rai ve.'o.ye.Vai Li He.mah kha.she.Lu ve.na.Fa.lu",
-      "literalGloss": "when on evil-doers to obj. flesh opponents enemies to the they they stumbled they fell",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "בִּקְרֹב עָלַי מְרֵעִים לֶאֱכֹל אֶת בְּשָׂרִי צָרַי וְאֹיְבַי לִי הֵמָּה כָשְׁלוּ וְנָפָלוּ",
+      "transliteration": "biqrōv ‘ālay mərē‘îm le’ĕḵōl ’et bəśārî ṣāray wə’ōyəvay lî hēmâ ḵāšəlû wənāfālû",
+      "literalGloss": "w zbliżyć/przynieść · na/nad · być złym · do jeść · (dopełnienie) · ciało · ucisk/przeciwnik · i wróg · do · oni · potknąć się/upaść · i upaść",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.27.3",
       "verseId": "PSA.27.3",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "אִם־ תַּחֲנֶ֬ה עָלַ֨י׀ מַחֲנֶה֮ לֹֽא־ יִירָ֪א לִ֫בִּ֥י אִם־ תָּק֣וּם עָ֭לַי מִלְחָמָ֑ה בְּ֝זֹ֗את אֲנִ֣י בוֹטֵֽחַ",
-      "transliteration": "'im- ta.cha.Neh 'a.Lai ma.cha.Neh lo'- yi.Ra' li.Bi 'im- ta.Kum 'A.lai mil.cha.Mah be.Zot 'a.Ni vo.Te.ach",
-      "literalGloss": "though it will encamp on a camp not it will fear serce though it will arise on warfare w I will be trusting",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "אִם תַּחֲנֶה עָלַי מַחֲנֶה לֹא יִירָא לִבִּי אִם תָּקוּם עָלַי מִלְחָמָה בְּזֹאת אֲנִי בוֹטֵחַ",
+      "transliteration": "’im taḥăneh ‘ālay maḥăneh lō yîrā libî ’im tāqûm ‘ālay milḥāmâ bəzōt ’ănî vôṭēaḥ",
+      "literalGloss": "jeśli · rozłożyć obóz · na/nad · obóz · nie · bać się · serce · jeśli · wstać · na/nad · bitwa/wojna · w ta/to · ja · ufać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.27.4",
       "verseId": "PSA.27.4",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "אַחַ֤ת׀ שָׁאַ֣לְתִּי מֵֽאֵת־ יְהוָה֮ אוֹתָ֪הּ אֲבַ֫קֵּ֥שׁ שִׁבְתִּ֣י בְּבֵית־ יְ֭הוָה כָּל־ יְמֵ֣י חַיַּ֑י לַחֲז֥וֹת בְּנֹֽעַם־ יְ֝הוָ֗ה וּלְבַקֵּ֥ר בְּהֵיכָלֽוֹ",
-      "transliteration": "'a.Chat sha.'Al.ti me.'et- Yah.weh 'o.Tah 'a.Va.Kesh shiv.Ti be.veit- Yah.weh kol- ye.Mei chai.Yai la.cha.Zot be.no.'am- Yah.weh u.le.va.Ker be.hei.kha.Lo",
-      "literalGloss": "one thing I have asked from Yahweh obj. I will seek to dwell w Yahweh all the days of życie to on Yahweh to w",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "אַחַת שָׁאַלְתִּי מֵאֵת יְהוָה אוֹתָהּ אֲבַקֵּשׁ שִׁבְתִּי בְּבֵית יְהוָה כָּל יְמֵי חַיַּי לַחֲזוֹת בְּנֹעַם יְהוָה וּלְבַקֵּר בְּהֵיכָלוֹ",
+      "transliteration": "’aḥat šā’altî mē’ēt YHWH ’ôtāh ’ăvaqēš šivtî bəvêt YHWH kāl yəmê ḥayay laḥăzôt bənō‘am YHWH ûləvaqēr bəhêḵālô",
+      "literalGloss": "jeden · pytać/prosić · z z/u · JHWH (PAN) · (dopełnienie) · szukać · mieszkać/siedzieć · w dom · JHWH (PAN) · wszystko/każdy · dzień · żywy/życie · do oglądać/patrzeć · w piękno/łaskawość · JHWH (PAN) · i do rozważać/badać · w świątynia/pałac",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.27.5",
       "verseId": "PSA.27.5",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "כִּ֤י יִצְפְּנֵ֨נִי׀ בְּסֻכֹּה֮ בְּי֪וֹם רָ֫עָ֥ה יַ֭סְתִּרֵנִי בְּסֵ֣תֶר אָהֳל֑וֹ בְּ֝צ֗וּר יְרוֹמְמֵֽנִי",
-      "transliteration": "ki yitz.pe.Ne.ni be.su.Koh be.Yom ra.'Ah Yas.ti.re.ni be.Se.ter 'o.ho.Lo be.Tzur ye.ro.Me.ni",
-      "literalGloss": "for he will conceal w w trouble he will hide w tent on he will raise up",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "כִּי יִצְפְּנֵנִי בְּסֻכֹּה בְּיוֹם רָעָה יַסְתִּרֵנִי בְּסֵתֶר אָהֳלוֹ בְּצוּר יְרוֹמְמֵנִי",
+      "transliteration": "kî yiṣpənēnî bəsukōh bəyôm rā‘â yastirēnî bəsēter ’āhŏlô bəṣûr yərôməmēnî",
+      "literalGloss": "bo/że/gdy · ukryć/zachować/skarb · w szałas/kryjówka · w dzień · zło/zły · ukryć · w ukrycie/zasłona · namiot · w skała · wywyższyć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.27.6",
       "verseId": "PSA.27.6",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "וְעַתָּ֨ה יָר֪וּם רֹאשִׁ֡י עַ֤ל אֹֽיְבַ֬י סְֽבִיבוֹתַ֗י וְאֶזְבְּחָ֣ה בְ֭אָהֳלוֹ זִבְחֵ֣י תְרוּעָ֑ה אָשִׁ֥ירָה וַ֝אֲזַמְּרָ֗ה לַיהוָֽה",
-      "transliteration": "ve.'a.Tah ya.Rum ro.Shi 'al 'o.ye.Vai se.vi.vo.Tai ve.'ez.be.Chah ve.'o.ho.lo ziv.Chei te.ru.'Ah 'a.Shi.rah va.'a.za.me.Rah la.Yah.weh",
-      "literalGloss": "now it will rise głowa above enemies around I will sacrifice w sacrifices of a shout of joy I will sing I will sing praises to",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "וְעַתָּה יָרוּם רֹאשִׁי עַל אֹיְבַי סְבִיבוֹתַי וְאֶזְבְּחָה בְאָהֳלוֹ זִבְחֵי תְרוּעָה אָשִׁירָה וַאֲזַמְּרָה לַיהוָה",
+      "transliteration": "wə‘atâ yārûm rōšî ‘al ’ōyəvay səvîvôtay wə’ezbəḥâ və’āhŏlô zivḥê tərû‘â ’āšîrâ wa’ăzamərâ la-YHWH",
+      "literalGloss": "i teraz · wywyższyć · głowa · na/nad · wróg · wokół · i składać ofiarę · w namiot · ofiara · okrzyk radości · śpiewać · i śpiewać psalmy/grać · do JHWH (PAN)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.27.7",
       "verseId": "PSA.27.7",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "שְׁמַע־ יְהוָ֖ה קוֹלִ֥י אֶקְרָ֗א וְחָנֵּ֥נִי וַעֲנֵֽנִי",
-      "transliteration": "she.ma'- Yah.weh ko.Li 'ek.Ra' ve.cho.Ne.ni va.'a.Ne.ni",
-      "literalGloss": "hear O Yahweh voice I call out show favor to answer",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "שְׁמַע יְהוָה קוֹלִי אֶקְרָא וְחָנֵּנִי וַעֲנֵנִי",
+      "transliteration": "šəma‘ YHWH qôlî ’eqrā wəḥānēnî wa‘ănēnî",
+      "literalGloss": "słuchać/słyszeć · JHWH (PAN) · głos · wołać/nazywać · i okazać łaskę · i odpowiadać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.27.8",
       "verseId": "PSA.27.8",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "לְךָ֤׀ אָמַ֣ר לִ֭בִּי בַּקְּשׁ֣וּ פָנָ֑י אֶת־ פָּנֶ֖יךָ יְהוָ֣ה אֲבַקֵּֽשׁ",
-      "transliteration": "le.Kha 'a.Mar Li.bi ba.ke.Shu fa.Nai 'et- pa.Nei.kha Yah.weh 'a.va.Kesh",
-      "literalGloss": "of the it has said serce seek face obj. face O Yahweh I will seek",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "לְךָ אָמַר לִבִּי בַּקְּשׁוּ פָנָי אֶת פָּנֶיךָ יְהוָה אֲבַקֵּשׁ",
+      "transliteration": "ləḵā ’āmar libî baqəšû fānāy ’et pānêḵā YHWH ’ăvaqēš",
+      "literalGloss": "do · mówić/rzec · serce · szukać · oblicze/przed · (dopełnienie) · oblicze/przed · JHWH (PAN) · szukać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.27.9",
       "verseId": "PSA.27.9",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "אַל־ תַּסְתֵּ֬ר פָּנֶ֨יךָ׀ מִמֶּנִּי֮ אַֽל־ תַּט־ בְּאַ֗ף עַ֫בְדֶּ֥ךָ עֶזְרָתִ֥י הָיִ֑יתָ אַֽל־ תִּטְּשֵׁ֥נִי וְאַל־ תַּֽ֝עַזְבֵ֗נִי אֱלֹהֵ֥י יִשְׁעִֽי",
-      "transliteration": "'al- tas.Ter pa.Nei.kha mi.me.Ni 'al- tat- be.'Af 'av.De.kha 'ez.ra.Ti ha.Yi.ta 'al- ti.te.She.ni ve.'al- ta.'az.Ve.ni 'e.lo.Hei yish.'I",
-      "literalGloss": "may not you hide face from may not you turn aside w sługa help you have been may not you abandon may not you forsake O God of zbawienie",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "אַל תַּסְתֵּר פָּנֶיךָ מִמֶּנִּי אַל תַּט בְּאַף עַבְדֶּךָ עֶזְרָתִי הָיִיתָ אַל תִּטְּשֵׁנִי וְאַל תַּעַזְבֵנִי אֱלֹהֵי יִשְׁעִי",
+      "transliteration": "’al tastēr pānêḵā mimenî ’al taṭ bə’af ‘avdeḵā ‘ezrātî hāyîtā ’al tiṭəšēnî wə’al ta‘azvēnî ’ĕlōhê yiš‘î",
+      "literalGloss": "nie (zakaz) · ukryć · oblicze/przed · z/od · nie (zakaz) · wyciągnąć · w nozdrza/gniew · sługa · pomoc/ratunek · być/stać się · nie (zakaz) · porzucić/opuścić · i nie (zakaz) · opuścić · Bóg · zbawienie/ratunek",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.27.10",
       "verseId": "PSA.27.10",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "כִּי־ אָבִ֣י וְאִמִּ֣י עֲזָב֑וּנִי וַֽיהוָ֣ה יַֽאַסְפֵֽנִי",
-      "transliteration": "ki- 'a.Vi ve.'i.Mi 'a.za.Vu.ni va.Yah.weh Ya.'as.Fe.ni",
-      "literalGloss": "for ojciec matka they have forsaken Yahweh he will receive",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "כִּי אָבִי וְאִמִּי עֲזָבוּנִי וַיהוָה יַאַסְפֵנִי",
+      "transliteration": "kî ’āvî wə’imî ‘ăzāvûnî wa-YHWH ya’asfēnî",
+      "literalGloss": "bo/że/gdy · ojciec · i matka · opuścić · i JHWH (PAN) · zebrać/zabrać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.27.11",
       "verseId": "PSA.27.11",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "ה֤וֹרֵ֥נִי יְהוָ֗ה דַּ֫רְכֶּ֥ךָ וּ֭נְחֵנִי בְּאֹ֣רַח מִישׁ֑וֹר לְ֝מַ֗עַן שׁוֹרְרָֽי",
-      "transliteration": "ho.Re.ni Yah.weh dar.Ke.kha U.ne.che.ni be.'O.rach mi.Shor le.Ma.'an sho.Rai",
-      "literalGloss": "teach O Yahweh droga lead w level ground on account of enemies",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "הוֹרֵנִי יְהוָה דַּרְכֶּךָ וּנְחֵנִי בְּאֹרַח מִישׁוֹר לְמַעַן שׁוֹרְרָי",
+      "transliteration": "hôrēnî YHWH darkeḵā ûnəḥēnî bə’ōraḥ mîšôr ləma‘an šôrərāy",
+      "literalGloss": "strzelać/pouczać · JHWH (PAN) · droga · i prowadzić · w ścieżka/szlak · równy grunt/równina · aby/ze względu na · przeciwnik/czyhający",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.27.12",
       "verseId": "PSA.27.12",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "אַֽל־ תִּ֭תְּנֵנִי בְּנֶ֣פֶשׁ צָרָ֑י כִּ֥י קָֽמוּ־ בִ֥י עֵֽדֵי־ שֶׁ֝֗קֶר וִיפֵ֥חַ חָמָֽס",
-      "transliteration": "'al- Ti.te.ne.ni be.Ne.fesh tza.Rai ki ka.mu- vi 'e.dei- She.ker vi.Fe.ach cha.Mas",
-      "literalGloss": "may not you give w opponents for they have arisen on the witnesses of falsehood a witness of violence",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "אַל תִּתְּנֵנִי בְּנֶפֶשׁ צָרָי כִּי קָמוּ בִי עֵדֵי שֶׁקֶר וִיפֵחַ חָמָס",
+      "transliteration": "’al titənēnî bənefeš ṣārāy kî qāmû vî ‘ēdê šeqer wîfēaḥ ḥāmās",
+      "literalGloss": "nie (zakaz) · dawać · w dusza/życie · ucisk/przeciwnik · bo/że/gdy · wstać · w · świadek · kłamstwo · i dyszący (przemocą) · przemoc/bezprawie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.27.13",
       "verseId": "PSA.27.13",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "לׅׄוּלֵׅׄ֗אׅׄ הֶ֭אֱמַנְתִּי לִרְא֥וֹת בְּֽטוּב־ יְהוָ֗ה בְּאֶ֣רֶץ חַיִּֽים",
-      "transliteration": "lu.Le' He.'e.man.ti lir.'ot be.tuv- Yah.weh be.'E.retz chai.Yim",
-      "literalGloss": "if not I had believed to on Yahweh w living people",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "לוּלֵא הֶאֱמַנְתִּי לִרְאוֹת בְּטוּב יְהוָה בְּאֶרֶץ חַיִּים",
+      "transliteration": "lûlē he’ĕmantî lirôt bəṭûv YHWH bə’ereṣ ḥayîm",
+      "literalGloss": "gdyby nie · wierzyć/być wiernym · do widzieć · w dobro · JHWH (PAN) · w ziemia/kraj · żywy/życie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.27.14",
       "verseId": "PSA.27.14",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "קַוֵּ֗ה אֶל־ יְה֫וָ֥ה חֲ֭זַק וְיַאֲמֵ֣ץ לִבֶּ֑ךָ וְ֝קַוֵּ֗ה אֶל־ יְהוָֽה",
-      "transliteration": "ka.Veh 'el- Yah.weh Cha.zak ve.ya.'a.Metz li.Be.kha ve.ka.Veh 'el- Yah.weh",
-      "literalGloss": "wait to Yahweh be strong so serce wait to Yahweh",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "קַוֵּה אֶל יְהוָה חֲזַק וְיַאֲמֵץ לִבֶּךָ וְקַוֵּה אֶל יְהוָה",
+      "transliteration": "qawēh ’el YHWH ḥăzaq wəya’ămēṣ libeḵā wəqawēh ’el YHWH",
+      "literalGloss": "czekać · do/ku · JHWH (PAN) · umacniać · i umacniać · serce · i czekać · do/ku · JHWH (PAN)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     }
   ],
   "studyNotes": [
@@ -400,7 +422,7 @@
       "verseRefs": [
         "PSA.27.4"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
       "summary": "Dosłownie „piękno / łagodna słodycz PANA” — zachwyt obecnością Boga przewyższa wszelką udrękę dnia złego."
     },
     {
@@ -409,7 +431,7 @@
       "verseRefs": [
         "PSA.27.10"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
       "summary": "Czasownik אָסַף oznacza serdeczne przygarnięcie, zebranie do siebie i przyjęcie pod dach jak członka rodziny."
     },
     {
@@ -418,7 +440,7 @@
       "verseRefs": [
         "PSA.27.13"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
       "summary": "Masoreckie puncta extraordinaria wskazują na starożytną dyskusję wokół obecności lub brzmienia partykuły lûlēʾ („gdybym nie”); niedopowiedziane zdanie wyraża głębię przeżycia przed odpowiedzią w w. 14."
     }
   ],
@@ -446,20 +468,6 @@
       "question": "Czy wierzę, że dobroć PANA czeka na mnie już tu — w ziemi żyjących?",
       "guidance": "Gdyby nawet zawiodły najbliższe ziemskie więzi, PAN przygarnia swoje dziecko i umacnia serce cierpliwie Go wyczekujące.",
       "prayerFocus": "Ojcze, naucz moje serce wyczekiwać Ciebie z odwagą i nie tracić nadziei na Twoją dobroć."
-    }
-  ],
-  "pericopes": [
-    {
-      "verseNumber": 1,
-      "title": "PAN moją światłością i jedno pragnienie serca"
-    },
-    {
-      "verseNumber": 7,
-      "title": "Wołanie o bliskość Ojca i szukanie Jego oblicza"
-    },
-    {
-      "verseNumber": 13,
-      "title": "Pewność wiary w ziemi żyjących"
     }
   ],
   "footnotes": [

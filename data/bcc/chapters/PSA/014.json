@@ -1,37 +1,49 @@
 {
   "schemaVersion": "1.0.0",
   "bookId": "PSA",
-  "slug": "psalmow",
+  "slug": "psalmy",
   "bookName": "Księga Psalmów",
   "shortRef": "Ps 14",
   "chapter": 14,
   "chapterTitle": "Psalm 14",
   "expectedVerseCount": 7,
   "edition": "bcc-pl",
-  "revision": "0.6.0",
-  "status": "draft",
+  "revision": "0.7.0",
+  "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
-  "previewAllowed": false,
-  "allowUnreviewedPreview": false,
-  "allowUnreviewedPublication": false,
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-010"
+  },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-14",
-  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów), bezpośredni przekład z hebrajskiego WLC / OSHB (BCC-DEC-002, BCC-DEC-004, BCC-DEC-005), oczekuje na przegląd L0 i niezależną recenzję.",
-  "ketivQereAuditStatus": "COMPLETE_LOCAL_WLC",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.7.0 (Księga I Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-010, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i pełnym rozwiązaniem zapisów Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
   "superscription": {
     "text": "Dla prowadzącego chór. Psalm Dawida.",
-    "hebrewFocus": "לַמְנַצֵּ֗חַ לְדָ֫וִ֥ד",
-    "transliteration": "lam.na.Tze.ach le.Da.Vid",
-    "literalGloss": "to the Dawid",
-    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_14.json)."
+    "hebrewFocus": "לַמְנַצֵּחַ לְדָוִד",
+    "transliteration": "lamnaṣēaḥ lədāwid",
+    "literalGloss": "do prowadzący chór · do Dawid",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
   },
+  "pericopes": [
+    {
+      "title": "Ślepota serca i tęsknota za ocaleniem z Syjonu",
+      "startVerse": 1,
+      "endVerse": 7
+    }
+  ],
   "verses": [
     {
       "id": "PSA.14.1",
       "number": 1,
       "text": "Powiedział głupiec w swoim sercu: „Nie ma Boga”. Zepsuli się, obrzydliwymi uczynili swoje czyny; nie ma nikogo, kto czyni dobro.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.14.1"
       ],
@@ -50,7 +62,7 @@
       "id": "PSA.14.2",
       "number": 2,
       "text": "PAN z niebios spojrzał na synów ludzkich, aby zobaczyć, czy jest ktokolwiek rozumny, szukający Boga.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.14.2"
       ],
@@ -64,7 +76,7 @@
       "id": "PSA.14.3",
       "number": 3,
       "text": "Wszyscy zboczyli z drogi, razem stali się zepsuci; nie ma nikogo, kto czyni dobro, nie ma ani jednego.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.14.3"
       ],
@@ -81,7 +93,7 @@
       "id": "PSA.14.4",
       "number": 4,
       "text": "Czyż nie poznali tego wszyscy czyniący nieprawość, którzy pożerają mój lud, jak jedzą chleb, a PANA nie wzywają?",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.14.4"
       ],
@@ -96,7 +108,7 @@
       "id": "PSA.14.5",
       "number": 5,
       "text": "Tam ogarnął ich wielki lęk, bo Bóg jest pośród pokolenia sprawiedliwego!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.14.5"
       ],
@@ -110,7 +122,7 @@
       "id": "PSA.14.6",
       "number": 6,
       "text": "Plany uciśnionego chcecie wystawić na wstyd, lecz PAN jest jego schronieniem.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.14.6"
       ],
@@ -124,7 +136,7 @@
       "id": "PSA.14.7",
       "number": 7,
       "text": "Oby przyszło z Syjonu wybawienie Izraela! Gdy PAN odwróci niewolę Swojego ludu, rozraduje się Jakub, rozweseli się Izrael!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.14.7"
       ],
@@ -142,80 +154,80 @@
       "verseId": "PSA.14.0",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "לַמְנַצֵּ֗חַ לְדָ֫וִ֥ד",
-      "transliteration": "lam.na.Tze.ach le.Da.Vid",
-      "literalGloss": "to the Dawid",
-      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "לַמְנַצֵּחַ לְדָוִד",
+      "transliteration": "lamnaṣēaḥ lədāwid",
+      "literalGloss": "do prowadzący chór · do Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.14.1",
       "verseId": "PSA.14.1",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "אָ֘מַ֤ר נָבָ֣ל בְּ֭לִבּוֹ אֵ֣ין אֱלֹהִ֑ים הִֽשְׁחִ֗יתוּ הִֽתְעִ֥יבוּ עֲלִילָ֗ה אֵ֣ין עֹֽשֵׂה־ טֽוֹב",
-      "transliteration": "'a.Mar na.Val be.li.bo 'ein 'E.lo.Him hish.Chi.tu hit.'I.vu 'a.li.Lah 'ein 'o.seh- Tov",
-      "literalGloss": "mówić/rzec a fool serce nie ma Bóg niszczyć they do abominably deeds nie ma czynić/robić dobry",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "אָמַר נָבָל בְּלִבּוֹ אֵין אֱלֹהִים הִשְׁחִיתוּ הִתְעִיבוּ עֲלִילָה אֵין עֹשֵׂה טוֹב",
+      "transliteration": "’āmar nāvāl bəlibô ’ên ’ĕlōhîm hišḥîtû hit‘îvû ‘ălîlâ ’ên ‘ōśēh ṭôv",
+      "literalGloss": "mówić/rzec · głupiec · w serce · nie ma · Bóg · niszczyć · brzydzić się · uczynek/dzieło · nie ma · czynić/robić · dobry",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.14.2",
       "verseId": "PSA.14.2",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יְֽהוָ֗ה מִשָּׁמַיִם֮ הִשְׁקִ֪יף עַֽל־ בְּנֵי־ אָ֫דָ֥ם לִ֭רְאוֹת הֲיֵ֣שׁ מַשְׂכִּ֑יל דֹּ֝רֵשׁ אֶת־ אֱלֹהִֽים",
-      "transliteration": "Yah.weh mi.sha.ma.Yim hish.Kif 'al- be.nei- 'a.Dam Lir.'ot ha.Yesh mas.Kil Do.resh 'et- 'E.lo.Him",
-      "literalGloss": "JHWH (PAN) niebo he looks down na/nad syn człowiek (Adam) widzieć jest one who acts prudently szukać (dopełnienie) Bóg",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יְהוָה מִשָּׁמַיִם הִשְׁקִיף עַל בְּנֵי אָדָם לִרְאוֹת הֲיֵשׁ מַשְׂכִּיל דֹּרֵשׁ אֶת אֱלֹהִים",
+      "transliteration": "YHWH mišāmayim hišqîf ‘al bənê ’ādām lirôt hăyēš maśkîl dōrēš ’et ’ĕlōhîm",
+      "literalGloss": "JHWH (PAN) · z niebo · spojrzeć z góry · na/nad · syn · człowiek (Adam) · do widzieć · jest · być rozumnym/zważać · szukać · (dopełnienie) · Bóg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.14.3",
       "verseId": "PSA.14.3",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "הַכֹּ֥ל סָר֮ יַחְדָּ֪ו נֶ֫אֱלָ֥חוּ אֵ֤ין עֹֽשֵׂה־ ט֑וֹב אֵ֝֗ין גַּם־ אֶחָֽד",
-      "transliteration": "ha.Kol sar yach.Dav ne.'e.La.chu 'ein 'o.seh- Tov 'Ein gam- 'e.Chad",
-      "literalGloss": "wszystko/każdy odstąpić razem they are corrupt nie ma czynić/robić dobry nie ma także jeden",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "הַכֹּל סָר יַחְדָּו נֶאֱלָחוּ אֵין עֹשֵׂה טוֹב אֵין גַּם אֶחָד",
+      "transliteration": "hakōl sār yaḥdāw ne’ĕlāḥû ’ên ‘ōśēh ṭôv ’ên gam ’eḥād",
+      "literalGloss": "wszystko/każdy · odstąpić · razem · zepsuć się · nie ma · czynić/robić · dobry · nie ma · także · jeden",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.14.4",
       "verseId": "PSA.14.4",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "הֲלֹ֥א יָדְעוּ֮ כָּל־ פֹּ֪עֲלֵ֫י אָ֥וֶן אֹכְלֵ֣י עַ֭מִּי אָ֣כְלוּ לֶ֑חֶם יְ֝הוָ֗ה לֹ֣א קָרָֽאוּ",
-      "transliteration": "ha.Lo' ya.de.'U kol- po.'a.Lei 'A.ven 'o.khe.Lei 'A.mi 'A.khe.lu Le.chem Yah.weh lo' ka.Ra.'u",
-      "literalGloss": "nie wiedzieć/poznać wszystko/każdy those who do of wickedness jeść lud jeść chleb/pokarm JHWH (PAN) nie wołać/nazywać",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "הֲלֹא יָדְעוּ כָּל פֹּעֲלֵי אָוֶן אֹכְלֵי עַמִּי אָכְלוּ לֶחֶם יְהוָה לֹא קָרָאוּ",
+      "transliteration": "hălō yādə‘û kāl pō‘ălê ’āwen ’ōḵəlê ‘amî ’āḵəlû leḥem YHWH lō qārāû",
+      "literalGloss": "nie · wiedzieć/poznać · wszystko/każdy · czynić/działać · nieprawość · jeść · lud · jeść · chleb/pokarm · JHWH (PAN) · nie · wołać/nazywać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.14.5",
       "verseId": "PSA.14.5",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "שָׁ֤ם׀ פָּ֣חֲדוּ פָ֑חַד כִּֽי־ אֱ֝לֹהִ֗ים בְּד֣וֹר צַדִּֽיק",
-      "transliteration": "sham Pa.cha.du Fa.chad ki- 'E.lo.Him be.Dor tza.Dik",
-      "literalGloss": "tam they fear a fear bo/że/gdy Bóg pokolenie sprawiedliwy",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "שָׁם פָּחֲדוּ פָחַד כִּי אֱלֹהִים בְּדוֹר צַדִּיק",
+      "transliteration": "šām pāḥădû fāḥad kî ’ĕlōhîm bədôr ṣadîq",
+      "literalGloss": "tam · drżeć/lękać się · lęk/groza · bo/że/gdy · Bóg · w pokolenie · sprawiedliwy",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.14.6",
       "verseId": "PSA.14.6",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "עֲצַת־ עָנִ֥י תָבִ֑ישׁוּ כִּ֖י יְהוָ֣ה מַחְסֵֽהוּ",
-      "transliteration": "'a.tzat- 'a.Ni ta.Vi.shu ki Yah.weh mach.Se.hu",
-      "literalGloss": "the plan of the poor you will put to shame bo/że/gdy JHWH (PAN) is refuge",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "עֲצַת עָנִי תָבִישׁוּ כִּי יְהוָה מַחְסֵהוּ",
+      "transliteration": "‘ăṣat ‘ānî tāvîšû kî YHWH maḥsēhû",
+      "literalGloss": "rada/zamysł · ubogi/uciśniony · zawstydzić się · bo/że/gdy · JHWH (PAN) · schronienie/ucieczka",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.14.7",
       "verseId": "PSA.14.7",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "מִ֥י יִתֵּ֣ן מִצִּיּוֹן֮ יְשׁוּעַ֪ת יִשְׂרָ֫אֵ֥ל בְּשׁ֣וּב יְ֭הוָה שְׁב֣וּת עַמּ֑וֹ יָגֵ֥ל יַ֝עֲקֹ֗ב יִשְׂמַ֥ח יִשְׂרָֽאֵל",
-      "transliteration": "mi yi.Ten mi.tzi.yOn ye.shu.'At yis.Ra.'El be.Shuv Yah.weh she.Vut a.Mo ya.Gel ya.'a.Ko yis.Mach yis.Ra.'el",
-      "literalGloss": "kto? dawać will be from the deliverance of Izrael wracać JHWH (PAN) the captivity of lud let him rejoice Jakub let him be glad Izrael",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "מִי יִתֵּן מִצִּיּוֹן יְשׁוּעַת יִשְׂרָאֵל בְּשׁוּב יְהוָה שְׁבוּת עַמּוֹ יָגֵל יַעֲקֹב יִשְׂמַח יִשְׂרָאֵל",
+      "transliteration": "mî yitēn miṣiyôn yəšû‘at yiśrā’ēl bəšûv YHWH šəvût ‘amô yāgēl ya‘ăqōv yiśmaḥ yiśrā’ēl",
+      "literalGloss": "kto? · dawać · z Syjon · zbawienie/wybawienie · Izrael · w wracać · JHWH (PAN) · niewola/los · lud · weselić się/radować · Jakub · radować się/cieszyć · Izrael",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     }
   ],
   "studyNotes": [
@@ -225,7 +237,7 @@
       "verseRefs": [
         "PSA.14.1"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
       "summary": "W Biblii hebrajskiej nāvāl oznacza nie brak inteligencji, lecz moralną i duchową głupotę serca żyjącego tak, jakby Bóg nie widział ani nie istniał."
     }
   ],
@@ -245,12 +257,6 @@
       "question": "Czy moje codzienne decyzje wyrastają z żywej świadomości, że Bóg patrzy i szuka tych, którzy Go szukają?",
       "guidance": "Psalm 14 uczy, że praktyczny ateizm zaczyna się w sercu, zanim pojawi się na ustach — a ratunek przychodzi nie z ludzkiej doskonałości, lecz z Syjonu, od samego PANA.",
       "prayerFocus": "PANIE, uczyń mnie człowiekiem rozumnym, który każdego dnia naprawdę szuka Ciebie."
-    }
-  ],
-  "pericopes": [
-    {
-      "verseNumber": 1,
-      "title": "Ślepota serca i tęsknota za ocaleniem z Syjonu"
     }
   ],
   "footnotes": [

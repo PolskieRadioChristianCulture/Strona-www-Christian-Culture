@@ -1,0 +1,640 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 33",
+  "chapter": 33,
+  "chapterTitle": "Psalm 33",
+  "expectedVerseCount": 22,
+  "edition": "bcc-pl",
+  "revision": "0.7.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-010"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.7.0 (Księga I Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-010, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "pericopes": [
+    {
+      "title": "Nowa pieśń chwały za Słowo Stwórcy",
+      "startVerse": 1,
+      "endVerse": 9
+    },
+    {
+      "title": "Rada PANA trwa na wieki — oko Boga nad bojącymi się Go",
+      "startVerse": 10,
+      "endVerse": 22
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.33.1",
+      "number": 1,
+      "text": "Wykrzykujcie radośnie, sprawiedliwi, w PANU! Prawym przystoi pieśń chwały!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.33.1"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.33.1-22"
+      ],
+      "pericope": "Nowa pieśń chwały za Słowo Stwórcy",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.33.2",
+      "number": 2,
+      "text": "Dziękujcie PANU przy dźwięku harfy, na dziesięciostrunnej lutni śpiewajcie Mu psalmy!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.33.2"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.33.1-22"
+      ]
+    },
+    {
+      "id": "PSA.33.3",
+      "number": 3,
+      "text": "Zaśpiewajcie Mu pieśń nową, pięknie grajcie z okrzykiem radości!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.33.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.33.1-22"
+      ]
+    },
+    {
+      "id": "PSA.33.4",
+      "number": 4,
+      "text": "Bo słowo PANA jest prawe, a każde Jego dzieło pełne wierności.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.33.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.33.1-22"
+      ]
+    },
+    {
+      "id": "PSA.33.5",
+      "number": 5,
+      "text": "On miłuje sprawiedliwość i prawo; wiernej miłości PANA pełna jest ziemia.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.33.5"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa33.chesed"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.33.1-22"
+      ]
+    },
+    {
+      "id": "PSA.33.6",
+      "number": 6,
+      "text": "Przez słowo PANA powstały niebiosa, a przez tchnienie Jego ust całe ich wojsko.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.33.6"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa33.davar_ruach"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.33.1-22"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.33.7",
+      "number": 7,
+      "text": "Jak w jeden wał gromadzi wody morza, jak w skarbcach składa głębiny.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.33.7"
+      ],
+      "variants": [
+        "variant.PSA.33.7.kaned"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.33.1-22"
+      ]
+    },
+    {
+      "id": "PSA.33.8",
+      "number": 8,
+      "text": "Niech boi się PANA cała ziemia, niech drżą przed Nim wszyscy mieszkańcy świata!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.33.8"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.33.1-22"
+      ]
+    },
+    {
+      "id": "PSA.33.9",
+      "number": 9,
+      "text": "Bo On powiedział — i się stało; On rozkazał — i stanęło.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.33.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa33.davar_ruach"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.33.1-22"
+      ]
+    },
+    {
+      "id": "PSA.33.10",
+      "number": 10,
+      "text": "PAN niweczy zamysł narodów, udaremnia plany ludów.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.33.10"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.33.1-22"
+      ],
+      "pericope": "Rada PANA trwa na wieki — oko Boga nad bojącymi się Go",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.33.11",
+      "number": 11,
+      "text": "Zamysł PANA trwa na wieki, plany Jego serca z pokolenia na pokolenie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.33.11"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.33.1-22"
+      ]
+    },
+    {
+      "id": "PSA.33.12",
+      "number": 12,
+      "text": "Szczęśliwy naród, którego Bogiem jest PAN — lud, który wybrał Sobie na dziedzictwo!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.33.12"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.33.1-22"
+      ]
+    },
+    {
+      "id": "PSA.33.13",
+      "number": 13,
+      "text": "Z niebios patrzy PAN i widzi wszystkich synów ludzkich;",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.33.13"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.33.1-22"
+      ]
+    },
+    {
+      "id": "PSA.33.14",
+      "number": 14,
+      "text": "z miejsca Swojego zamieszkania spogląda na wszystkich mieszkańców ziemi —",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.33.14"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.33.1-22"
+      ]
+    },
+    {
+      "id": "PSA.33.15",
+      "number": 15,
+      "text": "Ten, który razem ukształtował ich serca i przenika wszystkie ich czyny.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.33.15"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.33.1-22"
+      ]
+    },
+    {
+      "id": "PSA.33.16",
+      "number": 16,
+      "text": "Nie ocali króla wielkie wojsko, nie uratuje wojownika wielka siła.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.33.16"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.33.1-22"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.33.17",
+      "number": 17,
+      "text": "Zawodny jest koń dla wybawienia i wielkością swojej mocy nie ocali.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.33.17"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.33.1-22"
+      ]
+    },
+    {
+      "id": "PSA.33.18",
+      "number": 18,
+      "text": "Oto oko PANA spoczywa na tych, którzy się Go boją — na pokładających nadzieję w Jego wiernej miłości,",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.33.18"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa33.chesed"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.33.1-22"
+      ]
+    },
+    {
+      "id": "PSA.33.19",
+      "number": 19,
+      "text": "aby wyrwać od śmierci ich duszę i zachować ich przy życiu w czasie głodu.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.33.19"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.33.1-22"
+      ]
+    },
+    {
+      "id": "PSA.33.20",
+      "number": 20,
+      "text": "Nasza dusza wyczekuje PANA — On jest naszą pomocą i naszą tarczą!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.33.20"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.33.1-22"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.33.21",
+      "number": 21,
+      "text": "Bo w Nim raduje się nasze serce, ponieważ Jego świętemu imieniu zaufaliśmy.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.33.21"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.33.1-22"
+      ]
+    },
+    {
+      "id": "PSA.33.22",
+      "number": 22,
+      "text": "Niech Twoja wierna miłość, PANIE, będzie nad nami tak, jak w Tobie złożyliśmy nadzieję!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.33.22"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa33.chesed"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.33.1-22"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.33.1",
+      "verseId": "PSA.33.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "רַנְּנוּ צַדִּיקִים בַּיהוָה לַיְשָׁרִים נָאוָה תְהִלָּה",
+      "transliteration": "ranənû ṣadîqîm ba-YHWH layšārîm nāwâ təhilâ",
+      "literalGloss": "śpiewać radośnie · sprawiedliwy · w JHWH (PAN) · do prawy · stosowny/piękny · chwała/pieśń chwały",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.33.2",
+      "verseId": "PSA.33.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הוֹדוּ לַיהוָה בְּכִנּוֹר בְּנֵבֶל עָשׂוֹר זַמְּרוּ לוֹ",
+      "transliteration": "hôdû la-YHWH bəḵinôr bənēvel ‘āśôr zamərû lô",
+      "literalGloss": "dziękować/wysławiać · do JHWH (PAN) · w harfa/cytra · w lutnia/harfa · dziesięciostrunny · śpiewać psalmy/grać · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.33.3",
+      "verseId": "PSA.33.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שִׁירוּ לוֹ שִׁיר חָדָשׁ הֵיטִיבוּ נַגֵּן בִּתְרוּעָה",
+      "transliteration": "šîrû lô šîr ḥādāš hêṭîvû nagēn bitrû‘â",
+      "literalGloss": "śpiewać · do · pieśń · nowy · czynić dobrze · grać na strunach · w okrzyk radości",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.33.4",
+      "verseId": "PSA.33.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי יָשָׁר דְּבַר יְהוָה וְכָל מַעֲשֵׂהוּ בֶּאֱמוּנָה",
+      "transliteration": "kî yāšār dəvar YHWH wəḵāl ma‘ăśēhû be’ĕmûnâ",
+      "literalGloss": "bo/że/gdy · prawy · słowo/sprawa · JHWH (PAN) · i wszystko/każdy · dzieło · w wierność",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.33.5",
+      "verseId": "PSA.33.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֹהֵב צְדָקָה וּמִשְׁפָּט חֶסֶד יְהוָה מָלְאָה הָאָרֶץ",
+      "transliteration": "’ōhēv ṣədāqâ ûmišpāṭ ḥesed YHWH mālə’â hā’āreṣ",
+      "literalGloss": "kochać · sprawiedliwość · i sąd/prawo · łaska/miłosierdzie · JHWH (PAN) · napełnić · ziemia/kraj",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.33.6",
+      "verseId": "PSA.33.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "בִּדְבַר יְהוָה שָׁמַיִם נַעֲשׂוּ וּבְרוּחַ פִּיו כָּל צְבָאָם",
+      "transliteration": "bidvar YHWH šāmayim na‘ăśû ûvərûaḥ pîw kāl ṣəvā’ām",
+      "literalGloss": "w słowo/sprawa · JHWH (PAN) · niebo · czynić/robić · i w duch/wiatr · usta · wszystko/każdy · zastęp/wojsko",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.33.7",
+      "verseId": "PSA.33.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כֹּנֵס כַּנֵּד מֵי הַיָּם נֹתֵן בְּאֹצָרוֹת תְּהוֹמוֹת",
+      "transliteration": "kōnēs kanēd mê hayām nōtēn bə’ōṣārôt təhômôt",
+      "literalGloss": "zgromadzić/zebrać · jak wał/sterta · woda · morze · dawać · w skarb · otchłań/głębia",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.33.8",
+      "verseId": "PSA.33.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִירְאוּ מֵיְהוָה כָּל הָאָרֶץ מִמֶּנּוּ יָגוּרוּ כָּל יֹשְׁבֵי תֵבֵל",
+      "transliteration": "yîrəû me-YHWH kāl hā’āreṣ mimenû yāgûrû kāl yōšəvê tēvēl",
+      "literalGloss": "bać się · z JHWH (PAN) · wszystko/każdy · ziemia/kraj · z/od · przebywać obcy · wszystko/każdy · mieszkać/siedzieć · świat/okrąg ziemi",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.33.9",
+      "verseId": "PSA.33.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי הוּא אָמַר וַיֶּהִי הוּא צִוָּה וַיַּעֲמֹד",
+      "transliteration": "kî hû ’āmar wayehî hû ṣiwâ waya‘ămōd",
+      "literalGloss": "bo/że/gdy · on/ona/to · mówić/rzec · i być/stać się · on/ona/to · nakazać · i stać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.33.10",
+      "verseId": "PSA.33.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהוָה הֵפִיר עֲצַת גּוֹיִם הֵנִיא מַחְשְׁבוֹת עַמִּים",
+      "transliteration": "YHWH hēfîr ‘ăṣat gôyim hēnî maḥšəvôt ‘amîm",
+      "literalGloss": "JHWH (PAN) · zniweczyć/udaremnić · rada/zamysł · naród · udaremnić/zniweczyć · myśl/zamiar · lud",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.33.11",
+      "verseId": "PSA.33.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "עֲצַת יְהוָה לְעוֹלָם תַּעֲמֹד מַחְשְׁבוֹת לִבּוֹ לְדֹר וָדֹר",
+      "transliteration": "‘ăṣat YHWH lə‘ôlām ta‘ămōd maḥšəvôt libô lədōr wādōr",
+      "literalGloss": "rada/zamysł · JHWH (PAN) · do wieczność/na wieki · stać · myśl/zamiar · serce · do pokolenie · i pokolenie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.33.12",
+      "verseId": "PSA.33.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַשְׁרֵי הַגּוֹי אֲשֶׁר יְהוָה אֱלֹהָיו הָעָם בָּחַר לְנַחֲלָה לוֹ",
+      "transliteration": "’ašrê hagôy ’ăšer YHWH ’ĕlōhāyw hā‘ām bāḥar lənaḥălâ lô",
+      "literalGloss": "szczęśliwy/błogosławiony · naród · który/że · JHWH (PAN) · Bóg · lud · wybrać · do dziedzictwo · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.33.13",
+      "verseId": "PSA.33.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִשָּׁמַיִם הִבִּיט יְהוָה רָאָה אֶת כָּל בְּנֵי הָאָדָם",
+      "transliteration": "mišāmayim hibîṭ YHWH rā’â ’et kāl bənê hā’ādām",
+      "literalGloss": "z niebo · spojrzeć/przyglądać się · JHWH (PAN) · widzieć · (dopełnienie) · wszystko/każdy · syn · człowiek (Adam)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.33.14",
+      "verseId": "PSA.33.14",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִמְּכוֹן שִׁבְתּוֹ הִשְׁגִּיחַ אֶל כָּל יֹשְׁבֵי הָאָרֶץ",
+      "transliteration": "miməḵôn šivtô hišgîaḥ ’el kāl yōšəvê hā’āreṣ",
+      "literalGloss": "z miejsce zamieszkania · mieszkać/siedzieć · spojrzeć z wysoka · do/ku · wszystko/każdy · mieszkać/siedzieć · ziemia/kraj",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.33.15",
+      "verseId": "PSA.33.15",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הַיֹּצֵר יַחַד לִבָּם הַמֵּבִין אֶל כָּל מַעֲשֵׂיהֶם",
+      "transliteration": "hayōṣēr yaḥad libām hamēvîn ’el kāl ma‘ăśêhem",
+      "literalGloss": "garncarz/kształtować · razem · serce · rozumieć · do/ku · wszystko/każdy · dzieło",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.33.16",
+      "verseId": "PSA.33.16",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֵין הַמֶּלֶךְ נוֹשָׁע בְּרָב חָיִל גִּבּוֹר לֹא יִנָּצֵל בְּרָב כֹּחַ",
+      "transliteration": "’ên hameleḵ nôšā‘ bərāv ḥāyil gibôr lō yināṣēl bərāv kōaḥ",
+      "literalGloss": "nie ma · król · wybawić · w obfitość · moc/wojsko · mocarz · nie · ratować · w obfitość · siła/moc",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.33.17",
+      "verseId": "PSA.33.17",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שֶׁקֶר הַסּוּס לִתְשׁוּעָה וּבְרֹב חֵילוֹ לֹא יְמַלֵּט",
+      "transliteration": "šeqer hasûs litšû‘â ûvərōv ḥêlô lō yəmalēṭ",
+      "literalGloss": "kłamstwo · koń · do wybawienie/zbawienie · i w obfitość · moc/wojsko · nie · ujść/ocalić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.33.18",
+      "verseId": "PSA.33.18",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הִנֵּה עֵין יְהוָה אֶל יְרֵאָיו לַמְיַחֲלִים לְחַסְדּוֹ",
+      "transliteration": "hinēh ‘ên YHWH ’el yərē’āyw lamyaḥălîm ləḥasdô",
+      "literalGloss": "oto · oko · JHWH (PAN) · do/ku · bojący się · do pokładać nadzieję/czekać · do łaska/miłosierdzie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.33.19",
+      "verseId": "PSA.33.19",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לְהַצִּיל מִמָּוֶת נַפְשָׁם וּלְחַיּוֹתָם בָּרָעָב",
+      "transliteration": "ləhaṣîl mimāwet nafšām ûləḥayôtām bārā‘āv",
+      "literalGloss": "do ratować · z śmierć · dusza/życie · i do żyć · w głód",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.33.20",
+      "verseId": "PSA.33.20",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "נַפְשֵׁנוּ חִכְּתָה לַיהוָה עֶזְרֵנוּ וּמָגִנֵּנוּ הוּא",
+      "transliteration": "nafšēnû ḥikətâ la-YHWH ‘ezrēnû ûmāginēnû hû",
+      "literalGloss": "dusza/życie · wyczekiwać/ufać · do JHWH (PAN) · pomoc · i tarcza · on/ona/to",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.33.21",
+      "verseId": "PSA.33.21",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי בוֹ יִשְׂמַח לִבֵּנוּ כִּי בְשֵׁם קָדְשׁוֹ בָטָחְנוּ",
+      "transliteration": "kî vô yiśmaḥ libēnû kî vəšēm qādəšô vāṭāḥənû",
+      "literalGloss": "bo/że/gdy · w · radować się/cieszyć · serce · bo/że/gdy · w imię · świętość · ufać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.33.22",
+      "verseId": "PSA.33.22",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהִי חַסְדְּךָ יְהוָה עָלֵינוּ כַּאֲשֶׁר יִחַלְנוּ לָךְ",
+      "transliteration": "yəhî ḥasdəḵā YHWH ‘ālênû ka’ăšer yiḥalnû lāḵ",
+      "literalGloss": "być/stać się · łaska/miłosierdzie · JHWH (PAN) · na/nad · jak który/że · pokładać nadzieję/czekać · do",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa33.davar_ruach",
+      "term": "בִּדְבַר יְהוָה … וּבְרוּחַ פִּיו (biḏvar YHWH … ûvrûaḥ pîw)",
+      "verseRefs": [
+        "PSA.33.6",
+        "PSA.33.9"
+      ],
+      "summary": "Werset 6 łączy słowo (dāvār) i tchnienie/Ducha (rûaḥ) stwórczego aktu Boga, nawiązując bezpośrednio do opisu stworzenia z Rdz 1. Słowo PANA stwarza rzeczywistość i podtrzymuje dzieje narodów.",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "study.psa33.chesed",
+      "term": "חֶסֶד יְהוָה (ḥeseḏ YHWH)",
+      "verseRefs": [
+        "PSA.33.5",
+        "PSA.33.18",
+        "PSA.33.22"
+      ],
+      "summary": "Wierna miłość przymierza (ḥeseḏ) otwiera, podtrzymuje i zamyka psalm: napełnia ziemię (w. 5), przyciąga wzrok Boga ku ufającym (w. 18) i staje się treścią końcowej modlitwy wspólnoty (w. 22).",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.33.7.kaned",
+      "verseId": "PSA.33.7",
+      "title": "Ps 33,7: WLC כַּנֵּד („jak w wał/stertę”) vs LXX/Peszitta („jak w bukłak”)",
+      "note": "Wokalizacja masorecka כַּנֵּד (nēḏ) oznacza „wał / piętrzącą się ścianę wód” (por. Wj 15,8; Joz 3,13); Septuaginta (ὡς ἀσκόν) i Peszitta czytają odmienną wokalizację כַּנֹּאד („jak w bukłak”)."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.33.1-22",
+      "verseRange": "1–22",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Na czym dziś opierasz poczucie bezpieczeństwa — na ludzkich zasobach, czy na wiernej miłości Tego, który słowem powołał niebiosa?",
+      "guidance": "Psalm 33 uwalnia od lęku przed historią i ludzką siłą: plany narodów przemijają, lecz zamysł Bożego serca trwa na wieki, a Jego oko czuwa nad tymi, którzy Mu ufają.",
+      "prayerFocus": "PANIE, Ty jesteś naszą pomocą i tarczą. Niech Twoja wierna miłość spoczywa nad nami tak, jak w Tobie złożyliśmy nadzieję."
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.33.1",
+      "text": "Psalm 33 nie ma w tekście hebrajskim WLC nagłówka (w LXX przypisano go Dawidowi). Liczy 22 wersety — tyle, ile liter ma alfabet hebrajski."
+    }
+  ]
+}

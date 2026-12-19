@@ -1,45 +1,59 @@
 {
   "schemaVersion": "1.0.0",
   "bookId": "PSA",
-  "slug": "psalmow",
+  "slug": "psalmy",
   "bookName": "Księga Psalmów",
   "shortRef": "Ps 21",
   "chapter": 21,
   "chapterTitle": "Psalm 21",
   "expectedVerseCount": 13,
   "edition": "bcc-pl",
-  "revision": "0.6.0",
-  "status": "draft",
+  "revision": "0.7.0",
+  "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
-  "previewAllowed": false,
-  "allowUnreviewedPreview": false,
-  "allowUnreviewedPublication": false,
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-010"
+  },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-17",
-  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów). Uwaga: zawiera werset(y) PSA.21.1 z brakiem tokenu Ketiv/Qere w lokalnym data/bible/PSA (status BLOCKED przed in_review).",
-  "ketivQereAuditStatus": "BLOCKED_MISSING_LOCAL_KQ_TOKEN",
-  "blockedVerses": [
-    "PSA.21.1"
-  ],
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.7.0 (Księga I Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-010, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i pełnym rozwiązaniem zapisów Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
   "superscription": {
     "text": "Dla prowadzącego chór. Psalm Dawida.",
-    "hebrewFocus": "לַמְנַצֵּ֗חַ מִזְמ֥וֹר לְדָוִֽד",
-    "transliteration": "lam.na.Tze.ach miz.Mor le.da.Vid",
-    "literalGloss": "to the a psalm of",
-    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_21.json)."
+    "hebrewFocus": "לַמְנַצֵּחַ מִזְמוֹר לְדָוִד",
+    "transliteration": "lamnaṣēaḥ mizmôr lədāwid",
+    "literalGloss": "do prowadzący chór · psalm/pieśń · do Dawid",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
   },
+  "pericopes": [
+    {
+      "title": "Radość króla w mocy i zbawieniu PANA",
+      "startVerse": 1,
+      "endVerse": 7
+    },
+    {
+      "title": "Zwycięstwo nad wrogami i chwała potęgi PANA",
+      "startVerse": 8,
+      "endVerse": 13
+    }
+  ],
   "verses": [
     {
       "id": "PSA.21.1",
       "number": 1,
-      "text": "PANIE, w Twojej mocy raduje się król, a z Twojego wybawienia jakże bardzo [… — do weryfikacji WLC Ketiv/Qere]!",
-      "status": "blocked_kq",
+      "text": "PANIE, w Twojej mocy raduje się król, a z Twojego wybawienia jakże bardzo się weseli!",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.21.1"
       ],
       "variants": [
-        "variant.PSA.21.1.kq"
+        "variant.PSA.21.1.ketiv_qere"
       ],
       "studyRefs": [],
       "reflectionRefs": [
@@ -53,7 +67,7 @@
       "id": "PSA.21.2",
       "number": 2,
       "text": "Dałeś mu pragnienie jego serca, a życzenia jego warg nie odmówiłeś. Sela.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.21.2"
       ],
@@ -68,7 +82,7 @@
       "id": "PSA.21.3",
       "number": 3,
       "text": "Bo wyszedłeś mu naprzeciw z błogosławieństwami dobra, włożyłeś na jego głowę koronę ze szczerego złota.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.21.3"
       ],
@@ -82,7 +96,7 @@
       "id": "PSA.21.4",
       "number": 4,
       "text": "O życie prosił Ciebie — dałeś mu długość dni na wieki i na zawsze.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.21.4"
       ],
@@ -96,7 +110,7 @@
       "id": "PSA.21.5",
       "number": 5,
       "text": "Wielka jest jego chwała dzięki Twojemu wybawieniu; majestatem i dostojeństwem go przyozdabiasz.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.21.5"
       ],
@@ -110,7 +124,7 @@
       "id": "PSA.21.6",
       "number": 6,
       "text": "Bo czynisz go błogosławieństwem na wieki, napełniasz go weselem radości przed Twoim obliczem.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.21.6"
       ],
@@ -124,7 +138,7 @@
       "id": "PSA.21.7",
       "number": 7,
       "text": "Bo król pokłada ufność w PANU, a dzięki wiernej miłości Najwyższego nie zachwieje się.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.21.7"
       ],
@@ -140,7 +154,7 @@
       "id": "PSA.21.8",
       "number": 8,
       "text": "Twoja ręka dosięgnie wszystkich Twoich wrogów, Twoja prawica odnajdzie tych, którzy Cię nienawidzą.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.21.8"
       ],
@@ -156,7 +170,7 @@
       "id": "PSA.21.9",
       "number": 9,
       "text": "Uczynisz ich jak piec ognisty w czasie Twojego oblicza; PAN w Swoim gniewie pochłonie ich i pożre ich ogień.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.21.9"
       ],
@@ -170,7 +184,7 @@
       "id": "PSA.21.10",
       "number": 10,
       "text": "Ich potomstwo wytracisz z ziemi, a ich ród spośród synów ludzkich.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.21.10"
       ],
@@ -184,7 +198,7 @@
       "id": "PSA.21.11",
       "number": 11,
       "text": "Choć skierowali przeciwko Tobie zło i obmyślili podstępny zamysł — nic nie wskórają!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.21.11"
       ],
@@ -198,7 +212,7 @@
       "id": "PSA.21.12",
       "number": 12,
       "text": "Bo sprawisz, że odwrócą się plecami; ze Swoich cięciw wycelujesz w ich twarze.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.21.12"
       ],
@@ -214,7 +228,7 @@
       "id": "PSA.21.13",
       "number": 13,
       "text": "Powstań w wysokości, PANIE, w Twojej mocy! Będziemy śpiewać i opiewać psalmami Twoją potęgę!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.21.13"
       ],
@@ -232,140 +246,140 @@
       "verseId": "PSA.21.0",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "לַמְנַצֵּ֗חַ מִזְמ֥וֹר לְדָוִֽד",
-      "transliteration": "lam.na.Tze.ach miz.Mor le.da.Vid",
-      "literalGloss": "to the a psalm of",
-      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "לַמְנַצֵּחַ מִזְמוֹר לְדָוִד",
+      "transliteration": "lamnaṣēaḥ mizmôr lədāwid",
+      "literalGloss": "do prowadzący chór · psalm/pieśń · do Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.21.1",
       "verseId": "PSA.21.1",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יְֽהוָ֗ה בְּעָזְּךָ֥ יִשְׂמַח־ מֶ֑לֶךְ וּ֝בִישׁ֥וּעָתְךָ֗ מַה־ מְאֹֽד",
-      "transliteration": "Yah.weh be.'a.ze.Kha yis.mach- Me.lekh u.vi.Shu.'a.te.kha mah- me.'Od",
-      "literalGloss": "O Yahweh w he rejoices the king w how! exceedingly",
-      "verificationStatus": "BLOCKED — częściowy: w lokalnym data/bible/PSA brak 1 tokenu Ketiv/Qere (wymaga uzupełnienia z pełnego WLC/OSHB)"
+      "hebrewFocus": "יְהוָה בְּעָזְּךָ יִשְׂמַח מֶלֶךְ וּבִישׁוּעָתְךָ מַה יָּגֶל מְאֹד",
+      "transliteration": "YHWH bə‘āzəḵā yiśmaḥ meleḵ ûvîšû‘ātəḵā ma yāgel mə’ōd",
+      "literalGloss": "JHWH (PAN) · w moc/siła · radować się/cieszyć · król · i w zbawienie/wybawienie · co? · weselić się/radować · bardzo",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb; Ketiv יגיל / Qere יָּגֶל)"
     },
     {
       "id": "original.PSA.21.2",
       "verseId": "PSA.21.2",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "תַּאֲוַ֣ת לִ֭בּוֹ נָתַ֣תָּה לּ֑וֹ וַאֲרֶ֥שֶׁת שְׂ֝פָתָ֗יו בַּל־ מָנַ֥עְתָּ סֶּֽלָה",
-      "transliteration": "ta.'a.Vat li.bo na.Ta.tah lo va.'a.Re.shet Se.fa.Tav bal- ma.Na'.ta Se.lah",
-      "literalGloss": "the desire of serce you have given to the request of lips not you have withheld Selah",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "תַּאֲוַת לִבּוֹ נָתַתָּה לּוֹ וַאֲרֶשֶׁת שְׂפָתָיו בַּל מָנַעְתָּ סֶּלָה",
+      "transliteration": "ta’ăwat libô nātatâ lô wa’ărešet śəfātāyw bal māna‘tā selâ",
+      "literalGloss": "pragnienie · serce · dawać · do · i pragnienie/prośba · warga/mowa · nie/oby nie · odmówić/powstrzymać · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.21.3",
       "verseId": "PSA.21.3",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "כִּֽי־ תְ֭קַדְּמֶנּוּ בִּרְכ֣וֹת ט֑וֹב תָּשִׁ֥ית לְ֝רֹאשׁ֗וֹ עֲטֶ֣רֶת פָּֽז",
-      "transliteration": "ki- Te.kad.de.me.nu bir.Khot Tov ta.Shit le.ro.Sho 'a.Te.ret Paz",
-      "literalGloss": "for you meet blessings of good things you set to a crown of pure gold",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "כִּי תְקַדְּמֶנּוּ בִּרְכוֹת טוֹב תָּשִׁית לְרֹאשׁוֹ עֲטֶרֶת פָּז",
+      "transliteration": "kî təqadəmenû birḵôt ṭôv tāšît lərōšô ‘ăṭeret pāz",
+      "literalGloss": "bo/że/gdy · wyjść naprzeciw/uprzedzić · błogosławieństwo · dobry · położyć/ustanowić · do głowa · korona/wieniec · szczere złoto",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.21.4",
       "verseId": "PSA.21.4",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "חַיִּ֤ים׀ שָׁאַ֣ל מִ֭מְּךָ נָתַ֣תָּה לּ֑וֹ אֹ֥רֶךְ יָ֝מִ֗ים עוֹלָ֥ם וָעֶֽד",
-      "transliteration": "chai.Yim sha.'Al Mi.me.kha na.Ta.tah lo 'O.rekh ya.Mim o.Lam va.'Ed",
-      "literalGloss": "życie he asked from you gave it to length of days forever ever",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "חַיִּים שָׁאַל מִמְּךָ נָתַתָּה לּוֹ אֹרֶךְ יָמִים עוֹלָם וָעֶד",
+      "transliteration": "ḥayîm šā’al miməḵā nātatâ lô ’ōreḵ yāmîm ‘ôlām wā‘ed",
+      "literalGloss": "żywy/życie · pytać/prosić · z/od · dawać · do · długość · dzień · wieczność/na wieki · i wieczność/na zawsze",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.21.5",
       "verseId": "PSA.21.5",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "גָּד֣וֹל כְּ֭בוֹדוֹ בִּישׁוּעָתֶ֑ךָ ה֥וֹד וְ֝הָדָר תְּשַׁוֶּ֥ה עָלָֽיו",
-      "transliteration": "ga.Dol ke.vo.do bi.shu.'a.Te.kha Hod Ve.ha.dor te.sha.Veh 'a.Lav",
-      "literalGloss": "is great honor by splendor majesty you place on",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "גָּדוֹל כְּבוֹדוֹ בִּישׁוּעָתֶךָ הוֹד וְהָדָר תְּשַׁוֶּה עָלָיו",
+      "transliteration": "gādôl kəvôdô bîšû‘āteḵā hôd wəhādār təšaweh ‘ālāyw",
+      "literalGloss": "wielki · chwała · w zbawienie/wybawienie · majestat/chwała · i chwała/majestat · stawiać/zrównać · na/nad",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.21.6",
       "verseId": "PSA.21.6",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "כִּֽי־ תְשִׁיתֵ֣הוּ בְרָכ֣וֹת לָעַ֑ד תְּחַדֵּ֥הוּ בְ֝שִׂמְחָ֗ה אֶת־ פָּנֶֽיךָ",
-      "transliteration": "ki- te.shi.Te.hu ve.ra.Khot la.'Ad te.cha.De.hu ve.sim.Chah 'et- pa.Nei.kha",
-      "literalGloss": "for you give blessings for you make rejoice u/z u/z presence",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "כִּי תְשִׁיתֵהוּ בְרָכוֹת לָעַד תְּחַדֵּהוּ בְשִׂמְחָה אֶת פָּנֶיךָ",
+      "transliteration": "kî təšîtēhû vərāḵôt lā‘ad təḥadēhû vəśimḥâ ’et pānêḵā",
+      "literalGloss": "bo/że/gdy · położyć/ustanowić · błogosławieństwo · do wieczność/na zawsze · rozradować · w radość · z/u · oblicze/przed",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.21.7",
       "verseId": "PSA.21.7",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "כִּֽי־ הַ֭מֶּלֶךְ בֹּטֵ֣חַ בַּיהוָ֑ה וּבְחֶ֥סֶד עֶ֝לְי֗וֹן בַּל־ יִמּֽוֹט",
-      "transliteration": "ki- Ha.Me.lekh bo.Te.ach ba.Yah.weh u.ve.Che.sed el.Yon bal- yi.Mot",
-      "literalGloss": "for [ten/ta/to] is trusting w w the Most High not he will be shaken",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "כִּי הַמֶּלֶךְ בֹּטֵחַ בַּיהוָה וּבְחֶסֶד עֶלְיוֹן בַּל יִמּוֹט",
+      "transliteration": "kî hameleḵ bōṭēaḥ ba-YHWH ûvəḥesed ‘elyôn bal yimôṭ",
+      "literalGloss": "bo/że/gdy · król · ufać · w JHWH (PAN) · i w łaska/miłosierdzie · Najwyższy · nie/oby nie · zachwiać się",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.21.8",
       "verseId": "PSA.21.8",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "תִּמְצָ֣א יָ֭דְךָ לְכָל־ אֹיְבֶ֑יךָ יְ֝מִֽינְךָ תִּמְצָ֥א שֹׂנְאֶֽיךָ",
-      "transliteration": "tim.Tza' Ya.de.kha le.khol 'o.ye.Vei.kha Ye.mi.ne.kha tim.Tza' so.ne.'Ei.kha",
-      "literalGloss": "it will find ręka to enemies right hand it will find those who hate",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "תִּמְצָא יָדְךָ לְכָל אֹיְבֶיךָ יְמִינְךָ תִּמְצָא שֹׂנְאֶיךָ",
+      "transliteration": "timṣā yādəḵā ləḵāl ’ōyəvêḵā yəmînəḵā timṣā śōnə’êḵā",
+      "literalGloss": "znaleźć · ręka · do wszystko/każdy · wróg · prawica · znaleźć · nienawidzić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.21.9",
       "verseId": "PSA.21.9",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "תְּשִׁיתֵ֤מוֹ׀ כְּתַנּ֥וּר אֵשׁ֮ לְעֵ֪ת פָּ֫נֶ֥יךָ יְ֭הוָה בְּאַפּ֣וֹ יְבַלְּעֵ֑ם וְֽתֹאכְלֵ֥ם אֵֽשׁ",
-      "transliteration": "te.shi.Te.mov ke.ta.Nur 'esh le.'Et pa.Nei.kha Yah.weh be.'a.Po ye.va.le.'Em ve.to.khe.Lem 'Esh",
-      "literalGloss": "you will make like fire to presence Yahweh w he will swallow up it will consume fire",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "תְּשִׁיתֵמוֹ כְּתַנּוּר אֵשׁ לְעֵת פָּנֶיךָ יְהוָה בְּאַפּוֹ יְבַלְּעֵם וְתֹאכְלֵם אֵשׁ",
+      "transliteration": "təšîtēmô kətanûr ’ēš lə‘ēt pānêḵā YHWH bə’apô yəvalə‘ēm wətōḵəlēm ’ēš",
+      "literalGloss": "położyć/ustanowić · jak piec · ogień · do czas · oblicze/przed · JHWH (PAN) · w nozdrza/gniew · pochłonąć/połknąć · i jeść · ogień",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.21.10",
       "verseId": "PSA.21.10",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "פִּ֭רְיָמוֹ מֵאֶ֣רֶץ תְּאַבֵּ֑ד וְ֝זַרְעָ֗ם מִבְּנֵ֥י אָדָֽם",
-      "transliteration": "pir.ya.mo me.'E.retz te.'a.Bed ve.zar.'Am mi.be.Nei 'a.Dam",
-      "literalGloss": "descendants from you will destroy offspring from humankind",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "פִּרְיָמוֹ מֵאֶרֶץ תְּאַבֵּד וְזַרְעָם מִבְּנֵי אָדָם",
+      "transliteration": "piryāmô mē’ereṣ tə’abēd wəzar‘ām mibənê ’ādām",
+      "literalGloss": "owoc · z ziemia/kraj · ginąć · i nasienie/potomstwo · z syn · człowiek (Adam)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.21.11",
       "verseId": "PSA.21.11",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "כִּי־ נָט֣וּ עָלֶ֣יךָ רָעָ֑ה חָֽשְׁב֥וּ מְ֝זִמָּ֗ה בַּל־ יוּכָֽלוּ",
-      "transliteration": "ki- na.Tu 'a.Lei.kha ra.'Ah cha.she.Vu me.zi.Mah bal- yu.Kha.lu",
-      "literalGloss": "for they have extended on harm they have planned a scheme not they will succeed",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "כִּי נָטוּ עָלֶיךָ רָעָה חָשְׁבוּ מְזִמָּה בַּל יוּכָלוּ",
+      "transliteration": "kî nāṭû ‘ālêḵā rā‘â ḥāšəvû məzimâ bal yûḵālû",
+      "literalGloss": "bo/że/gdy · wyciągnąć · na/nad · zło/zły · myśleć/zaliczyć · podstępny zamysł · nie/oby nie · móc",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.21.12",
       "verseId": "PSA.21.12",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "כִּ֭י תְּשִׁיתֵ֣מוֹ שֶׁ֑כֶם בְּ֝מֵֽיתָרֶ֗יךָ תְּכוֹנֵ֥ן עַל־ פְּנֵיהֶֽם",
-      "transliteration": "ki te.shi.Te.mov She.khem be.mei.ta.Rei.kha te.kho.Nen 'al- pe.nei.Hem",
-      "literalGloss": "for you will make a shoulder on you will prepare on faces",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "כִּי תְּשִׁיתֵמוֹ שֶׁכֶם בְּמֵיתָרֶיךָ תְּכוֹנֵן עַל פְּנֵיהֶם",
+      "transliteration": "kî təšîtēmô šeḵem bəmêtārêḵā təḵônēn ‘al pənêhem",
+      "literalGloss": "bo/że/gdy · położyć/ustanowić · bark/plecy · w cięciwa · przygotować/utwierdzić · na/nad · oblicze/przed",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.21.13",
       "verseId": "PSA.21.13",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "ר֣וּמָה יְהוָ֣ה נָשִׁ֥ירָה וּֽ֝נְזַמְּרָה גְּבוּרָתֶֽךָ",
-      "transliteration": "Ru.mah Yah.weh na.Shi.rah U.ne.za.me.rah ge.vu.ra.Te.kha",
-      "literalGloss": "rise up O Yahweh we will sing we will sing praises might",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "רוּמָה יְהוָה בְּעֻזֶּךָ נָשִׁירָה וּנְזַמְּרָה גְּבוּרָתֶךָ",
+      "transliteration": "rûmâ YHWH bə‘uzeḵā nāšîrâ ûnəzamərâ gəvûrāteḵā",
+      "literalGloss": "wywyższyć · JHWH (PAN) · w moc/siła · śpiewać · i śpiewać psalmy/grać · potęga/moc",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     }
   ],
   "studyNotes": [
@@ -375,7 +389,7 @@
       "verseRefs": [
         "PSA.21.7"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
       "summary": "Trwałość króla nie opiera się na sile tronu, lecz na wiernej miłości (ḥesed) Najwyższego i wzajemnym zaufaniu."
     },
     {
@@ -384,16 +398,16 @@
       "verseRefs": [
         "PSA.21.12"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
       "summary": "Dosłownie „uczynisz ich ramieniem/barkiem” — hebrajski idiom oznaczający zmuszenie wrogów do odwrotu i ucieczki."
     }
   ],
   "variants": [
     {
-      "id": "variant.PSA.21.1.kq",
+      "id": "variant.PSA.21.1.ketiv_qere",
       "verseId": "PSA.21.1",
-      "title": "BLOCKED — brak tokenu Ketiv/Qere w lokalnym data/bible/PSA_21.json (w. 1)",
-      "note": "W lokalnym pliku interlinearnym pominięto token Ketiv/Qere pomiędzy מַה־ a מְאֹד. Status BLOCKED do czasu weryfikacji WLC/OSHB."
+      "title": "Ps 21,1 (MT 21,2): WLC Ketiv יגיל vs Qere יָּגֶל",
+      "note": "Zweryfikowano w oficjalnym korpusie openscriptures/morphhb WLC: Ketiv יגיל (forma dłuższa) i Qere יָּגֶל (forma skrócona tego samego czasownika גִּיל, „weseli się”). Oba zapisy mają to samo znaczenie."
     }
   ],
   "reflections": [
@@ -414,22 +428,12 @@
       "prayerFocus": "Powstań, PANIE, w Twojej mocy, a nasze usta będą śpiewać Twoją chwałę."
     }
   ],
-  "pericopes": [
-    {
-      "verseNumber": 1,
-      "title": "Radość króla w mocy i zbawieniu PANA"
-    },
-    {
-      "verseNumber": 8,
-      "title": "Zwycięstwo nad wrogami i chwała potęgi PANA"
-    }
-  ],
   "footnotes": [
     {
       "id": "fn.1",
       "number": 1,
       "verseId": "PSA.21.1",
-      "text": "Miejsce wymagające weryfikacji WLC Ketiv/Qere: w lokalnym źródle interlinearnym pominięto czasownik pomiędzy „מַה־” a „מְאֹד”."
+      "text": "W oficjalnym WLC (openscriptures/morphhb) występuje tu Ketiv/Qere: Ketiv יגיל vs Qere יָּגֶל (od גִּיל, „weseli się / raduje się”). Przekład podąża za Qere."
     },
     {
       "id": "fn.2",

@@ -1,37 +1,59 @@
 {
   "schemaVersion": "1.0.0",
   "bookId": "PSA",
-  "slug": "psalmow",
+  "slug": "psalmy",
   "bookName": "Księga Psalmów",
   "shortRef": "Ps 19",
   "chapter": 19,
   "chapterTitle": "Psalm 19",
   "expectedVerseCount": 14,
   "edition": "bcc-pl",
-  "revision": "0.6.0",
-  "status": "draft",
+  "revision": "0.7.0",
+  "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
-  "previewAllowed": false,
-  "allowUnreviewedPreview": false,
-  "allowUnreviewedPublication": false,
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-010"
+  },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-17",
-  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów), bezpośredni przekład z hebrajskiego WLC / OSHB (BCC-DEC-002, BCC-DEC-004, BCC-DEC-005), oczekuje na przegląd L0 i niezależną recenzję.",
-  "ketivQereAuditStatus": "COMPLETE_LOCAL_WLC",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.7.0 (Księga I Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-010, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i pełnym rozwiązaniem zapisów Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
   "superscription": {
     "text": "Dla prowadzącego chór. Psalm Dawida.",
-    "hebrewFocus": "לַמְנַצֵּ֗חַ מִזְמ֥וֹר לְדָוִֽד",
-    "transliteration": "lam.na.Tze.ach miz.Mor le.da.Vid",
-    "literalGloss": "to the a psalm of",
-    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_19.json)."
+    "hebrewFocus": "לַמְנַצֵּחַ מִזְמוֹר לְדָוִד",
+    "transliteration": "lamnaṣēaḥ mizmôr lədāwid",
+    "literalGloss": "do prowadzący chór · psalm/pieśń · do Dawid",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
   },
+  "pericopes": [
+    {
+      "title": "Chwała Stwórcy w niebiosach i biegu słońca",
+      "startVerse": 1,
+      "endVerse": 6
+    },
+    {
+      "title": "Doskonałość Prawa PANA",
+      "startVerse": 7,
+      "endVerse": 11
+    },
+    {
+      "title": "Modlitwa o oczyszczenie z ukrytych błędów",
+      "startVerse": 12,
+      "endVerse": 14
+    }
+  ],
   "verses": [
     {
       "id": "PSA.19.1",
       "number": 1,
       "text": "Niebiosa opowiadają chwałę Boga, a dzieło Jego rąk ogłasza sklepienie.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.19.1"
       ],
@@ -47,7 +69,7 @@
       "id": "PSA.19.2",
       "number": 2,
       "text": "Dzień dniowi przekazuje mowę, a noc nocy objawia wiedzę.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.19.2"
       ],
@@ -61,7 +83,7 @@
       "id": "PSA.19.3",
       "number": 3,
       "text": "Nie ma mowy i nie ma słów, których głosu nie byłoby słychać:",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.19.3"
       ],
@@ -75,7 +97,7 @@
       "id": "PSA.19.4",
       "number": 4,
       "text": "po całej ziemi rozchodzi się ich miara, a aż po krańce świata ich słowa. Tam rozbił namiot dla słońca,",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.19.4"
       ],
@@ -92,7 +114,7 @@
       "id": "PSA.19.5",
       "number": 5,
       "text": "a ono jest jak oblubieniec wychodzący ze swojej komnaty, raduje się jak mocarz, by biec swoją ścieżką.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.19.5"
       ],
@@ -106,7 +128,7 @@
       "id": "PSA.19.6",
       "number": 6,
       "text": "Z jednego krańca niebios jest jego wyjście, a jego obieg aż do ich krańców; i nic nie jest ukryte przed jego żarem.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.19.6"
       ],
@@ -120,7 +142,7 @@
       "id": "PSA.19.7",
       "number": 7,
       "text": "Prawo PANA jest doskonałe, pokrzepia duszę; świadectwo PANA jest niezawodne, czyni mądrym prostego.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.19.7"
       ],
@@ -138,7 +160,7 @@
       "id": "PSA.19.8",
       "number": 8,
       "text": "Zasady PANA są prawe, radują serce; przykazanie PANA jest czyste, rozświetla oczy.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.19.8"
       ],
@@ -154,7 +176,7 @@
       "id": "PSA.19.9",
       "number": 9,
       "text": "Bojaźń przed PANEM jest czysta, trwa na wieki; wyroki PANA są prawdą, wszystkie razem są sprawiedliwe.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.19.9"
       ],
@@ -170,7 +192,7 @@
       "id": "PSA.19.10",
       "number": 10,
       "text": "Bardziej godne pożądania niż złoto, niż mnóstwo czystego złota, i słodsze niż miód, nawet niż patoka z plastrów.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.19.10"
       ],
@@ -184,7 +206,7 @@
       "id": "PSA.19.11",
       "number": 11,
       "text": "Również Twój sługa jest przez nie przestrzegany; w ich strzeżeniu jest wielka nagroda.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.19.11"
       ],
@@ -198,7 +220,7 @@
       "id": "PSA.19.12",
       "number": 12,
       "text": "Któż rozpozna własne błędy? Oczyść mnie z tych, które są ukryte!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.19.12"
       ],
@@ -214,7 +236,7 @@
       "id": "PSA.19.13",
       "number": 13,
       "text": "Także od zuchwałych grzechów powstrzymaj Twojego sługę, niech nie panują nade mną; wtedy będę nienaganny i oczyszczony z wielkiego przestępstwa.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.19.13"
       ],
@@ -228,7 +250,7 @@
       "id": "PSA.19.14",
       "number": 14,
       "text": "Niech będą miłe słowa moich ust i rozmyślanie mojego serca przed Twoim obliczem, PANIE, moja Skało i mój Odkupicielu!",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.19.14"
       ],
@@ -248,150 +270,150 @@
       "verseId": "PSA.19.0",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "לַמְנַצֵּ֗חַ מִזְמ֥וֹר לְדָוִֽד",
-      "transliteration": "lam.na.Tze.ach miz.Mor le.da.Vid",
-      "literalGloss": "to the a psalm of",
-      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "לַמְנַצֵּחַ מִזְמוֹר לְדָוִד",
+      "transliteration": "lamnaṣēaḥ mizmôr lədāwid",
+      "literalGloss": "do prowadzący chór · psalm/pieśń · do Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.19.1",
       "verseId": "PSA.19.1",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "הַשָּׁמַ֗יִם מְֽסַפְּרִ֥ים כְּבֽוֹד־ אֵ֑ל וּֽמַעֲשֵׂ֥ה יָ֝דָ֗יו מַגִּ֥יד הָרָקִֽיעַ",
-      "transliteration": "ha.sha.Ma.yim me.sa.pe.Rim ke.Vod- 'El u.ma.'a.Seh ya.Dav ma.Gid ha.ra.Ki.a'",
-      "literalGloss": "[ten/ta/to] are recounting the glory of God the work of hands is telling [ten/ta/to]",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "הַשָּׁמַיִם מְסַפְּרִים כְּבוֹד אֵל וּמַעֲשֵׂה יָדָיו מַגִּיד הָרָקִיעַ",
+      "transliteration": "hašāmayim məsapərîm kəvôd ’ēl ûma‘ăśēh yādāyw magîd hārāqîa‘",
+      "literalGloss": "niebo · pisarz · chwała · Bóg/bóg · i dzieło · ręka · oznajmić · sklepienie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.19.2",
       "verseId": "PSA.19.2",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "י֣וֹם לְ֭יוֹם יַבִּ֣יעַֽ אֹ֑מֶר וְלַ֥יְלָה לְּ֝לַ֗יְלָה יְחַוֶּה־ דָּֽעַת",
-      "transliteration": "Yom Le.yom ya.Bi.a' 'O.mer ve.Lay.lah le.Lay.lah ye.cha.veh- Da.'at",
-      "literalGloss": "dzień to it pours forth speech noc to it shows forth knowledge",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יוֹם לְיוֹם יַבִּיעַ אֹמֶר וְלַיְלָה לְּלַיְלָה יְחַוֶּה דָּעַת",
+      "transliteration": "yôm ləyôm yabîa‘ ’ōmer wəlaylâ ləlaylâ yəḥaweh dā‘at",
+      "literalGloss": "dzień · do dzień · wylewać/przekazywać · mowa/słowo · i noc · do noc · objawiać/głosić · poznanie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.19.3",
       "verseId": "PSA.19.3",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "אֵֽין־ אֹ֭מֶר וְאֵ֣ין דְּבָרִ֑ים בְּ֝לִ֗י נִשְׁמָ֥ע קוֹלָֽם",
-      "transliteration": "'ein- 'O.mer ve.'Ein de.va.Rim be.Li nish.Ma' ko.Lam",
-      "literalGloss": "there not is speech there not are words not is heard voice",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "אֵין אֹמֶר וְאֵין דְּבָרִים בְּלִי נִשְׁמָע קוֹלָם",
+      "transliteration": "’ên ’ōmer wə’ên dəvārîm bəlî nišmā‘ qôlām",
+      "literalGloss": "nie ma · mowa/słowo · i nie ma · słowo/sprawa · bez/nie · słuchać/słyszeć · głos",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.19.4",
       "verseId": "PSA.19.4",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "בְּכָל־ הָאָ֨רֶץ׀ יָ֘צָ֤א קַוָּ֗ם וּבִקְצֵ֣ה תֵ֭בֵל מִלֵּיהֶ֑ם לַ֝שֶּׁ֗מֶשׁ שָֽׂם־ אֹ֥הֶל בָּהֶֽם",
-      "transliteration": "be.khol ha.'A.retz ya.Tza' ka.Vam u.vik.Tzeh Te.vel mi.lei.Hem la.She.mesh sam- 'O.hel ba.Hem",
-      "literalGloss": "w [ten/ta/to] it has gone out line at the world words for the he has put a tent w",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "בְּכָל הָאָרֶץ יָצָא קַוָּם וּבִקְצֵה תֵבֵל מִלֵּיהֶם לַשֶּׁמֶשׁ שָׂם אֹהֶל בָּהֶם",
+      "transliteration": "bəḵāl hā’āreṣ yāṣā qawām ûviqṣēh tēvēl milêhem lašemeš śām ’ōhel bāhem",
+      "literalGloss": "w wszystko/każdy · ziemia/kraj · wychodzić · miara/sznur mierniczy · i w kraniec · świat/okrąg ziemi · słowo · do słońce · kłaść/ustanowić · namiot · w",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.19.5",
       "verseId": "PSA.19.5",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "וְה֗וּא כְּ֭חָתָן יֹצֵ֣א מֵחֻפָּת֑וֹ יָשִׂ֥ישׂ כְּ֝גִבּ֗וֹר לָר֥וּץ אֹֽרַח",
-      "transliteration": "ve.Hu' Ke.cha.ton yo.Tze' me.chu.pa.To ya.Sis ke.gi.Bor la.Rutz 'O.rach",
-      "literalGloss": "it is like going forth from it rejoices like to a path",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "וְהוּא כְּחָתָן יֹצֵא מֵחֻפָּתוֹ יָשִׂישׂ כְּגִבּוֹר לָרוּץ אֹרַח",
+      "transliteration": "wəhû kəḥātān yōṣē mēḥupātô yāśîś kəgibôr lārûṣ ’ōraḥ",
+      "literalGloss": "i on/ona/to · jak oblubieniec · wychodzić · z komnata/baldachim · radować się · jak mocarz · do biec · ścieżka/szlak",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.19.6",
       "verseId": "PSA.19.6",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "מִקְצֵ֤ה הַשָּׁמַ֨יִם׀ מֽוֹצָא֗וֹ וּתְקוּפָת֥וֹ עַל־ קְצוֹתָ֑ם וְאֵ֥ין נִ֝סְתָּ֗ר מֵֽחַמָּתוֹ",
-      "transliteration": "mik.Tzeh ha.sha.Ma.yim mo.tza.'O u.te.ku.fa.To 'al- ke.tzo.Tam ve.'Ein nis.Tar me.cha.ma.to",
-      "literalGloss": "is from [ten/ta/to] going forth circuit is to ends there not is a thing hidden from",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "מִקְצֵה הַשָּׁמַיִם מוֹצָאוֹ וּתְקוּפָתוֹ עַל קְצוֹתָם וְאֵין נִסְתָּר מֵחַמָּתוֹ",
+      "transliteration": "miqṣēh hašāmayim môṣāô ûtəqûfātô ‘al qəṣôtām wə’ên nistār mēḥamātô",
+      "literalGloss": "z kraniec · niebo · wyjście/wschód · i obieg/krążenie · na/nad · kraniec · i nie ma · ukryć · z żar/słońce",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.19.7",
       "verseId": "PSA.19.7",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "תּ֘וֹרַ֤ת יְהוָ֣ה תְּ֭מִימָה מְשִׁ֣יבַת נָ֑פֶשׁ עֵד֥וּת יְהוָ֥ה נֶ֝אֱמָנָ֗ה מַחְכִּ֥ימַת פֶּֽתִי",
-      "transliteration": "to.Rat Yah.weh Te.mi.mah me.Shi.vat Na.fesh 'e.Dut Yah.weh ne.'e.ma.Nah mach.Ki.mat Pe.ti",
-      "literalGloss": "the instruction of Yahweh is perfect restoring of life the testimony of Yahweh is reliable making wise of a simple person",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "תּוֹרַת יְהוָה תְּמִימָה מְשִׁיבַת נָפֶשׁ עֵדוּת יְהוָה נֶאֱמָנָה מַחְכִּימַת פֶּתִי",
+      "transliteration": "tôrat YHWH təmîmâ məšîvat nāfeš ‘ēdût YHWH ne’ĕmānâ maḥkîmat petî",
+      "literalGloss": "Prawo (Tora) · JHWH (PAN) · nieskazitelny · wracać · dusza/życie · świadectwo · JHWH (PAN) · wierzyć/być wiernym · uczynić mądrym · prosty/niedoświadczony",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.19.8",
       "verseId": "PSA.19.8",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "פִּקּ֘וּדֵ֤י יְהוָ֣ה יְ֭שָׁרִים מְשַׂמְּחֵי־ לֵ֑ב מִצְוַ֥ת יְהוָ֥ה בָּ֝רָ֗ה מְאִירַ֥ת עֵינָֽיִם",
-      "transliteration": "pi.Ku.Dei Yah.weh Ye.sha.rim me.sa.me.chei- Lev mitz.Vat Yah.weh ba.Rah me.'i.Rat 'ei.Na.yim",
-      "literalGloss": "the precepts of Yahweh are upright making glad of the heart the commandment of Yahweh is clean enlightening of eyes",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "פִּקּוּדֵי יְהוָה יְשָׁרִים מְשַׂמְּחֵי לֵב מִצְוַת יְהוָה בָּרָה מְאִירַת עֵינָיִם",
+      "transliteration": "piqûdê YHWH yəšārîm məśaməḥê lēv miṣwat YHWH bārâ mə’îrat ‘ênāyim",
+      "literalGloss": "zasada/nakaz · JHWH (PAN) · prawy · radować się/cieszyć · serce · przykazanie · JHWH (PAN) · czysty · świecić · oko",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.19.9",
       "verseId": "PSA.19.9",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יִרְאַ֤ת יְהוָ֨ה׀ טְהוֹרָה֮ עוֹמֶ֪דֶת לָ֫עַ֥ד מִֽשְׁפְּטֵי־ יְהוָ֥ה אֱמֶ֑ת צָֽדְק֥וּ יַחְדָּֽו",
-      "transliteration": "yir.'At Yah.weh te.ho.Rah o.Me.det la.'Ad mish.pe.tei- Yah.weh 'e.Met tza.de.Ku yach.Dav",
-      "literalGloss": "the fear of Yahweh is pure enduring for the judgments of Yahweh are truth they are righteous altogether",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יִרְאַת יְהוָה טְהוֹרָה עוֹמֶדֶת לָעַד מִשְׁפְּטֵי יְהוָה אֱמֶת צָדְקוּ יַחְדָּו",
+      "transliteration": "yir’at YHWH ṭəhôrâ ‘ômedet lā‘ad mišpəṭê YHWH ’ĕmet ṣādəqû yaḥdāw",
+      "literalGloss": "bojaźń · JHWH (PAN) · czysty · stać · do wieczność/na zawsze · sąd/prawo · JHWH (PAN) · prawda/wierność · być sprawiedliwym · razem",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.19.10",
       "verseId": "PSA.19.10",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "הַֽנֶּחֱמָדִ֗ים מִ֭זָּהָב וּמִפַּ֣ז רָ֑ב וּמְתוּקִ֥ים מִ֝דְּבַ֗שׁ וְנֹ֣פֶת צוּפִֽים",
-      "transliteration": "ha.ne.che.ma.Dim mi.za.ho u.mi.Paz Rav u.me.tu.Kim mi.de.Vash ve.No.fet tzu.Fim",
-      "literalGloss": "those more than more than much sweet more than the honey of honeycombs",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "הַנֶּחֱמָדִים מִזָּהָב וּמִפַּז רָב וּמְתוּקִים מִדְּבַשׁ וְנֹפֶת צוּפִים",
+      "transliteration": "haneḥĕmādîm mizāhāv ûmipaz rāv ûmətûqîm midəvaš wənōfet ṣûfîm",
+      "literalGloss": "pożądać/cenić · z złoto · i z szczere złoto · wielu/wielki · i słodki · z miód · i patoka/miód płynący · plaster miodu",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.19.11",
       "verseId": "PSA.19.11",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "גַּֽם־ עַ֭בְדְּךָ נִזְהָ֣ר בָּהֶ֑ם בְּ֝שָׁמְרָ֗ם עֵ֣קֶב רָֽב",
-      "transliteration": "gam- 'Av.de.kha niz.Har ba.Hem be.sha.me.Ram 'E.kev Rav",
-      "literalGloss": "also sługa is warned by is in consequence wielki",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "גַּם עַבְדְּךָ נִזְהָר בָּהֶם בְּשָׁמְרָם עֵקֶב רָב",
+      "transliteration": "gam ‘avdəḵā nizhār bāhem bəšāmərām ‘ēqev rāv",
+      "literalGloss": "także · sługa · ostrzegać/przestrzegać · w · w strzec · nagroda/koniec · wielu/wielki",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.19.12",
       "verseId": "PSA.19.12",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "שְׁגִיא֥וֹת מִֽי־ יָבִ֑ין מִֽנִּסְתָּר֥וֹת נַקֵּֽנִי",
-      "transliteration": "she.gi.'ot mi- ya.Vin mi.nis.ta.Rot na.Ke.ni",
-      "literalGloss": "errors who? will he discern from acquit",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "שְׁגִיאוֹת מִי יָבִין מִנִּסְתָּרוֹת נַקֵּנִי",
+      "transliteration": "šəgîôt mî yāvîn ministārôt naqēnî",
+      "literalGloss": "błąd/nieumyślne uchybienie · kto? · rozumieć · z ukryć · uniewinnić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.19.13",
       "verseId": "PSA.19.13",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "גַּ֤ם מִזֵּדִ֨ים׀ חֲשֹׂ֬ךְ עַבְדֶּ֗ךָ אַֽל־ יִמְשְׁלוּ־ בִ֣י אָ֣ז אֵיתָ֑ם וְ֝נִקֵּ֗יתִי מִפֶּ֥שַֽׁע רָֽב",
-      "transliteration": "gam mi.ze.Dim cha.Sokh 'av.De.kha 'al- yim.she.lu- vi 'az 'ei.Tam ve.ni.Kei.ti mi.Pe.sha' Rav",
-      "literalGloss": "also from keep back sługa may not they rule over then I will be blameless I will be acquitted from wielki",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "גַּם מִזֵּדִים חֲשֹׂךְ עַבְדֶּךָ אַל יִמְשְׁלוּ בִי אָז אֵיתָם וְנִקֵּיתִי מִפֶּשַׁע רָב",
+      "transliteration": "gam mizēdîm ḥăśōḵ ‘avdeḵā ’al yimšəlû vî ’āz ’êtām wəniqêtî mipeša‘ rāv",
+      "literalGloss": "także · z zuchwały · powstrzymać · sługa · nie (zakaz) · panować · w · wtedy · dokończyć · i uniewinnić · z występek · wielu/wielki",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.19.14",
       "verseId": "PSA.19.14",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יִֽהְי֥וּ לְרָצ֨וֹן׀ אִמְרֵי־ פִ֡י וְהֶגְי֣וֹן לִבִּ֣י לְפָנֶ֑יךָ יְ֝הוָ֗ה צוּרִ֥י וְגֹאֲלִֽי",
-      "transliteration": "yih.Yu le.ra.Tzon 'im.rei- fi ve.heg.Yon li.Bi le.fa.Nei.kha Yah.weh tzu.Ri ve.go.'a.Li",
-      "literalGloss": "let them be for the words of usta the meditation of serce to O Yahweh rock redeemer",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יִהְיוּ לְרָצוֹן אִמְרֵי פִי וְהֶגְיוֹן לִבִּי לְפָנֶיךָ יְהוָה צוּרִי וְגֹאֲלִי",
+      "transliteration": "yihyû lərāṣôn ’imrê fî wəhegyôn libî ləfānêḵā YHWH ṣûrî wəgō’ălî",
+      "literalGloss": "być/stać się · do upodobanie · słowo/wypowiedź · usta · i rozmyślanie/higgajon · serce · do oblicze/przed · JHWH (PAN) · skała · i odkupić/wybawić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     }
   ],
   "studyNotes": [
@@ -403,7 +425,7 @@
         "PSA.19.8",
         "PSA.19.9"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
       "summary": "Sześć równoległych określeń objawionego Słowa: Tora (pouczenie/Prawo), świadectwo, zasady, przykazanie, bojaźń PANA oraz wyroki."
     },
     {
@@ -412,7 +434,7 @@
       "verseRefs": [
         "PSA.19.14"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
       "summary": "Termin rodzinnego wybawcy (gōʾēl) łączy majestat Stwórcy niebios z osobistą bliskością Odkupiciela."
     }
   ],
@@ -440,20 +462,6 @@
       "question": "Czy Słowo PANA jest dla mnie słodsze niż miód i cenniejsze niż złoto?",
       "guidance": "Modlitwa z w. 14 uczy oddawać Bogu nie tylko wypowiedziane słowa, lecz i ukryte rozmyślania serca.",
       "prayerFocus": "PANIE, moja Skało i Odkupicielu, oczyść mnie z ukrytych błędów i zachowaj przed zuchwalstwem."
-    }
-  ],
-  "pericopes": [
-    {
-      "verseNumber": 1,
-      "title": "Chwała Stwórcy w niebiosach i biegu słońca"
-    },
-    {
-      "verseNumber": 7,
-      "title": "Doskonałość Prawa PANA"
-    },
-    {
-      "verseNumber": 12,
-      "title": "Modlitwa o oczyszczenie z ukrytych błędów"
     }
   ],
   "footnotes": [

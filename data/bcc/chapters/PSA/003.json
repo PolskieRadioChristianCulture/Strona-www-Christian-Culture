@@ -1,61 +1,73 @@
 {
   "schemaVersion": "1.0.0",
   "bookId": "PSA",
-  "slug": "psalmow",
+  "slug": "psalmy",
   "bookName": "Księga Psalmów",
   "shortRef": "Ps 3",
   "chapter": 3,
   "chapterTitle": "Psalm 3",
   "expectedVerseCount": 8,
   "edition": "bcc-pl",
-  "revision": "0.6.0",
-  "status": "draft",
+  "revision": "0.7.0",
+  "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
-  "previewAllowed": false,
-  "allowUnreviewedPreview": false,
-  "allowUnreviewedPublication": false,
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-010"
+  },
   "reviewStatus": "pending",
-  "updatedAt": "2026-12-14",
-  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów), bezpośredni przekład z hebrajskiego WLC / OSHB (BCC-DEC-002, BCC-DEC-004, BCC-DEC-005), oczekuje na przegląd L0 i niezależną recenzję.",
-  "ketivQereAuditStatus": "COMPLETE_LOCAL_WLC",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.7.0 (Księga I Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-010, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i zweryfikowanym zapisem Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
   "superscription": {
     "text": "Psalm Dawida, gdy uciekał przed swoim synem Absalomem.",
-    "hebrewFocus": "מִזְמ֥וֹר לְדָוִ֑ד בְּ֝בָרְח֗וֹ מִפְּנֵ֤י׀ אַבְשָׁל֬וֹם בְּנֽוֹ",
-    "transliteration": "miz.Mor le.da.Vid be.va.re.Cho mi.pe.Nei 'av.sha.Lom be.No",
-    "literalGloss": "a psalm Dawid uciekać oblicze/przed Absalom syn",
-    "note": "Nagłówek masorecki obecny jako w. 1 w hebrajskim tekście WLC/OSHB (verse: 0 w data/bible/PSA_03.json); nie wliczany do 8 wersetów kanonu protestanckiego w books.json."
+    "hebrewFocus": "מִזְמוֹר לְדָוִד בְּבָרְחוֹ מִפְּנֵי אַבְשָׁלוֹם בְּנוֹ",
+    "transliteration": "mizmôr lədāwid bəvārəḥô mipənê ’avšālôm bənô",
+    "literalGloss": "psalm/pieśń · do Dawid · w uciekać · z oblicze/przed · Absalom · syn",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
   },
+  "pericopes": [
+    {
+      "title": "PANIE, jak wielu jest moich przeciwników",
+      "startVerse": 1,
+      "endVerse": 8
+    }
+  ],
   "verses": [
     {
       "id": "PSA.3.1",
       "number": 1,
-      "text": "PANIE, jakże liczni są moi dręczyciele! Wielu powstaje przeciwko mnie!",
-      "status": "draft",
+      "text": "PANIE, jak wielu jest moich przeciwników! Wielu powstaje przeciw mnie.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.3.1"
       ],
       "variants": [],
-      "studyRefs": [],
+      "studyRefs": [
+        "study.psa3.note_1"
+      ],
       "reflectionRefs": [
         "refl.PSA.3.1-8"
       ],
-      "pericope": "Spokojny sen pośród osaczenia",
+      "pericope": "PANIE, jak wielu jest moich przeciwników",
       "paragraphStart": true,
       "footnoteRef": 1
     },
     {
       "id": "PSA.3.2",
       "number": 2,
-      "text": "Wielu mówi o mojej duszy: „Nie ma dla niego ratunku w Bogu!”. Sela.",
-      "status": "draft",
+      "text": "Wielu mówi o mojej duszy: „Nie ma dla niego ratunku u Boga”. Sela.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.3.2"
       ],
       "variants": [],
-      "studyRefs": [
-        "study.psa3.nefesh_selah"
-      ],
+      "studyRefs": [],
       "reflectionRefs": [
         "refl.PSA.3.1-8"
       ]
@@ -64,24 +76,21 @@
       "id": "PSA.3.3",
       "number": 3,
       "text": "Lecz Ty, PANIE, jesteś tarczą wokół mnie, moją chwałą i Tym, który podnosi moją głowę.",
-      "status": "draft",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.3.3"
       ],
       "variants": [],
-      "studyRefs": [
-        "study.psa3.magen"
-      ],
+      "studyRefs": [],
       "reflectionRefs": [
         "refl.PSA.3.1-8"
-      ],
-      "paragraphStart": true
+      ]
     },
     {
       "id": "PSA.3.4",
       "number": 4,
-      "text": "Moim głosem wołam do PANA, a On odpowiada mi ze Swojej świętej góry. Sela.",
-      "status": "draft",
+      "text": "Głosem moim wołam do PANA, a On odpowiada mi ze swojej świętej góry. Sela.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.3.4"
       ],
@@ -94,8 +103,8 @@
     {
       "id": "PSA.3.5",
       "number": 5,
-      "text": "Ja położyłem się i zasnąłem; obudziłem się, bo PAN mnie podtrzymuje.",
-      "status": "draft",
+      "text": "Kładę się i zasypiam; budzę się, bo PAN mnie podtrzymuje.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.3.5"
       ],
@@ -103,14 +112,13 @@
       "studyRefs": [],
       "reflectionRefs": [
         "refl.PSA.3.1-8"
-      ],
-      "paragraphStart": true
+      ]
     },
     {
       "id": "PSA.3.6",
       "number": 6,
-      "text": "Nie ulęknę się dziesiątków tysięcy ludu, które dokoła ustawiły się przeciwko mnie.",
-      "status": "draft",
+      "text": "Nie boję się dziesiątków tysięcy ludzi, którzy zewsząd ustawili się przeciw mnie.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.3.6"
       ],
@@ -123,8 +131,8 @@
     {
       "id": "PSA.3.7",
       "number": 7,
-      "text": "Powstań, PANIE! Wybaw mnie, mój Boże! Bo uderzyłeś wszystkich moich wrogów w policzek, zęby niegodziwych połamałeś.",
-      "status": "draft",
+      "text": "Powstań, PANIE! Ratuj mnie, mój Boże! Bo uderzyłeś w szczękę wszystkich moich wrogów, połamałeś zęby bezbożnych.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.3.7"
       ],
@@ -132,14 +140,13 @@
       "studyRefs": [],
       "reflectionRefs": [
         "refl.PSA.3.1-8"
-      ],
-      "paragraphStart": true
+      ]
     },
     {
       "id": "PSA.3.8",
       "number": 8,
-      "text": "Do PANA należy ratunek! Nad Twoim ludem niech będzie Twoje błogosławieństwo! Sela.",
-      "status": "draft",
+      "text": "U PANA jest ratunek. Nad Twoim ludem — Twoje błogosławieństwo. Sela.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.3.8"
       ],
@@ -156,136 +163,184 @@
       "verseId": "PSA.3.0",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "מִזְמ֥וֹר לְדָוִ֑ד בְּ֝בָרְח֗וֹ מִפְּנֵ֤י׀ אַבְשָׁל֬וֹם בְּנֽוֹ",
-      "transliteration": "miz.Mor le.da.Vid be.va.re.Cho mi.pe.Nei 'av.sha.Lom be.No",
-      "literalGloss": "a psalm Dawid uciekać oblicze/przed Absalom syn",
-      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "מִזְמוֹר לְדָוִד בְּבָרְחוֹ מִפְּנֵי אַבְשָׁלוֹם בְּנוֹ",
+      "transliteration": "mizmôr lədāwid bəvārəḥô mipənê ’avšālôm bənô",
+      "literalGloss": "psalm/pieśń · do Dawid · w uciekać · z oblicze/przed · Absalom · syn",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.3.1",
       "verseId": "PSA.3.1",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יְ֭הוָה מָֽה־ רַבּ֣וּ צָרָ֑י רַ֝בִּ֗ים קָמִ֥ים עָלָֽי",
-      "transliteration": "Yah.weh mah- ra.Bu tza.Rai ra.Bim ka.Mim 'a.Lai",
-      "literalGloss": "JHWH (PAN) co? they are many opponents wielu/wielki wstać na/nad",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יְהוָה מָה רַבּוּ צָרָי רַבִּים קָמִים עָלָי",
+      "transliteration": "YHWH mâ rabû ṣārāy rabîm qāmîm ‘ālāy",
+      "literalGloss": "JHWH (PAN) · co? · być licznym · ucisk/przeciwnik · wielu/wielki · wstać · na/nad",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.3.2",
       "verseId": "PSA.3.2",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "רַבִּים֮ אֹמְרִ֪ים לְנַ֫פְשִׁ֥י אֵ֤ין יְֽשׁוּעָ֓תָה לּ֬וֹ בֵֽאלֹהִ֬ים סֶֽלָה",
-      "transliteration": "ra.Bim 'o.me.Rim le.Naf.Shi 'ein ye.shu.'A.tah lo ve.lo.Him Se.lah",
-      "literalGloss": "wielu/wielki mówić/rzec dusza/życie nie ma is deliverance jego/mu Bóg Selah",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "רַבִּים אֹמְרִים לְנַפְשִׁי אֵין יְשׁוּעָתָה לּוֹ בֵאלֹהִים סֶלָה",
+      "transliteration": "rabîm ’ōmərîm lənafšî ’ên yəšû‘ātâ lô vēlōhîm selâ",
+      "literalGloss": "wielu/wielki · mówić/rzec · do dusza/życie · nie ma · zbawienie/wybawienie · do · w Bóg · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.3.3",
       "verseId": "PSA.3.3",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "וְאַתָּ֣ה יְ֭הוָה מָגֵ֣ן בַּעֲדִ֑י כְּ֝בוֹדִ֗י וּמֵרִ֥ים רֹאשִֽׁי",
-      "transliteration": "ve.'a.Tah Yah.weh ma.Gen ba.'a.Di ke.vo.Di u.me.Rim ro.Shi",
-      "literalGloss": "ty JHWH (PAN) are a shield behind chwała wywyższyć głowa",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "וְאַתָּה יְהוָה מָגֵן בַּעֲדִי כְּבוֹדִי וּמֵרִים רֹאשִׁי",
+      "transliteration": "wə’atâ YHWH māgēn ba‘ădî kəvôdî ûmērîm rōšî",
+      "literalGloss": "i ty · JHWH (PAN) · tarcza · wokół/za · chwała · i wywyższyć · głowa",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.3.4",
       "verseId": "PSA.3.4",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "ק֭וֹלִי אֶל־ יְהוָ֣ה אֶקְרָ֑א וַיַּֽעֲנֵ֨נִי מֵהַ֖ר קָדְשׁ֣וֹ סֶֽלָה",
-      "transliteration": "Ko.li 'el- Yah.weh 'ek.Ra' vai.ya.'a.Ne.ni me.Har ka.de.Sho Se.lah",
-      "literalGloss": "głos do/ku JHWH (PAN) wołać/nazywać odpowiadać góra świętość Selah",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "קוֹלִי אֶל יְהוָה אֶקְרָא וַיַּעֲנֵנִי מֵהַר קָדְשׁוֹ סֶלָה",
+      "transliteration": "qôlî ’el YHWH ’eqrā waya‘ănēnî mēhar qādəšô selâ",
+      "literalGloss": "głos · do/ku · JHWH (PAN) · wołać/nazywać · i odpowiadać · z góra · świętość · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.3.5",
       "verseId": "PSA.3.5",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "אֲנִ֥י שָׁכַ֗בְתִּי וָֽאִ֫ישָׁ֥נָה הֱקִיצ֑וֹתִי כִּ֖י יְהוָ֣ה יִסְמְכֵֽנִי",
-      "transliteration": "'a.Ni sha.Khav.ti va.'I.Sha.nah he.ki.Tzo.ti ki Yah.weh yis.me.Khe.ni",
-      "literalGloss": "ja leżeć I slept I awoke bo/że/gdy JHWH (PAN) podeprzeć",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "אֲנִי שָׁכַבְתִּי וָאִישָׁנָה הֱקִיצוֹתִי כִּי יְהוָה יִסְמְכֵנִי",
+      "transliteration": "’ănî šāḵavtî wā’îšānâ hĕqîṣôtî kî YHWH yisməḵēnî",
+      "literalGloss": "ja · leżeć · i spać/zasnąć · obudzić się · bo/że/gdy · JHWH (PAN) · podeprzeć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.3.6",
       "verseId": "PSA.3.6",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "לֹֽא־ אִ֭ירָא מֵרִבְב֥וֹת עָ֑ם אֲשֶׁ֥ר סָ֝בִ֗יב שָׁ֣תוּ עָלָֽי",
-      "transliteration": "lo'- 'I.ra' me.ri.Vot 'Am 'a.Sher sa.Viv Sha.tu 'a.Lai",
-      "literalGloss": "nie bać się from lud który/że wokół położyć/ustanowić na/nad",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "לֹא אִירָא מֵרִבְבוֹת עָם אֲשֶׁר סָבִיב שָׁתוּ עָלָי",
+      "transliteration": "lō ’îrā mērivvôt ‘ām ’ăšer sāvîv šātû ‘ālāy",
+      "literalGloss": "nie · bać się · z dziesiątki tysięcy/miriady · lud · który/że · wokół · położyć/ustanowić · na/nad",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.3.7",
       "verseId": "PSA.3.7",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "ק֘וּמָ֤ה יְהוָ֨ה׀ הוֹשִׁ֘יעֵ֤נִי אֱלֹהַ֗י כִּֽי־ הִכִּ֣יתָ אֶת־ כָּל־ אֹיְבַ֣י לֶ֑חִי שִׁנֵּ֖י רְשָׁעִ֣ים שִׁבַּֽרְתָּ",
-      "transliteration": "ku.Mah Yah.weh ho.Shi.'E.ni 'e.lo.Hai ki- hi.Ki.ta 'et- kol- 'o.ye.Vai Le.chi shi.Nei re.sha.'Im shi.Bar.ta",
-      "literalGloss": "wstać JHWH (PAN) wybawić Bóg bo/że/gdy uderzyć/pobić (dopełnienie) wszystko/każdy wróg jaw the teeth of bezbożny łamać",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "קוּמָה יְהוָה הוֹשִׁיעֵנִי אֱלֹהַי כִּי הִכִּיתָ אֶת כָּל אֹיְבַי לֶחִי שִׁנֵּי רְשָׁעִים שִׁבַּרְתָּ",
+      "transliteration": "qûmâ YHWH hôšî‘ēnî ’ĕlōhay kî hikîtā ’et kāl ’ōyəvay leḥî šinê rəšā‘îm šibartā",
+      "literalGloss": "wstać · JHWH (PAN) · wybawić · Bóg · bo/że/gdy · uderzyć/pobić · (dopełnienie) · wszystko/każdy · wróg · policzek/szczęka · ząb · bezbożny · łamać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.3.8",
       "verseId": "PSA.3.8",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "לַיהוָ֥ה הַיְשׁוּעָ֑ה עַֽל־ עַמְּךָ֖ בִרְכָתֶ֣ךָ סֶּֽלָה",
-      "transliteration": "la.Yah.weh hay.shu.'Ah 'al- 'a.me.Kha vir.kha.Te.kha Se.lah",
-      "literalGloss": "JHWH (PAN) [ten/ta/to] na/nad lud błogosławieństwo Selah",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "לַיהוָה הַיְשׁוּעָה עַל עַמְּךָ בִרְכָתֶךָ סֶּלָה",
+      "transliteration": "la-YHWH hayšû‘â ‘al ‘aməḵā virḵāteḵā selâ",
+      "literalGloss": "do JHWH (PAN) · zbawienie/wybawienie · na/nad · lud · błogosławieństwo · Sela (pauza muzyczna)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     }
   ],
   "studyNotes": [
     {
-      "id": "study.psa3.nefesh_selah",
-      "term": "נַפְשִׁי (nafšî — od נֶפֶשׁ) i סֶלָה (selâ)",
+      "id": "study.psa3.note_1",
+      "term": "Gatunek i sytuacja",
       "verseRefs": [
-        "PSA.3.2",
-        "PSA.3.4",
-        "PSA.3.8"
+        "PSA.3.1"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
-      "summary": "Nefesz oznacza tu całą osobę/życie psalmisty („o mnie / o mojej duszy”). Sela (סֶלָה) jest starożytną wskazówką muzyczno-liturgiczną (prawdopodobnie pauza na namysł lub podniesienie głosu/instrumentów); w przekładzie roboczym pozostawiona nieprzetłumaczona do decyzji L0."
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "lament ufności z nagłówkiem historycznym (ucieczka Dawida przed Absalomem; por. Druga Księga Samuela, rozdziały piętnasty–osiemnasty). Nagłówek jest częścią tekstu hebrajskiego (werset pierwszy), stąd różnica numeracji wobec przekładów polskich."
     },
     {
-      "id": "study.psa3.magen",
-      "term": "מָגֵן בַּעֲדִי (māgēn baʿădî)",
+      "id": "study.psa3.note_2",
+      "term": "Łuk psalmu",
       "verseRefs": [
-        "PSA.3.3"
+        "PSA.3.1"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
-      "summary": "Przyimek baʿad oznacza nie tylko tarczę z przodu, lecz osłonę „wokół / za” psalmistą — pełną ochronę ze wszystkich stron."
-    }
-  ],
-  "variants": [
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "wielu przeciwników (wersety drugi–trzeci) → „Lecz Ty” (werset czwarty) → sen i przebudzenie pod opieką PANA (werset szósty) → brak lęku (werset siódmy) → wołanie o ratunek (werset ósmy) → wyznanie końcowe (werset dziewiąty). Słowo יְשׁוּעָה („ratunek”) spina psalm: przeciwnicy mówią „nie ma ratunku”, psalm kończy się „U PANA jest ratunek”."
+    },
     {
-      "id": "variant.PSA.3.0.superscription",
-      "verseId": "PSA.3.1",
-      "title": "Numeracja nagłówka masoreckiego Ps 3 (WLC w. 1 vs numeracja kanoniczna)",
-      "note": "W hebrajskim tekście masoreckim (WLC) zdanie „Psalm Dawida, gdy uciekał przed swoim synem Absalomem” stanowi werset 1 (razem 9 wersetów). Zgodnie z numeracją books.json (8 wersetów) nagłówek wyodrębniono jako superscription do decyzji prezentacyjnej L0."
+      "id": "study.psa3.note_3",
+      "term": "מָגֵן בַּעֲדִי",
+      "verseRefs": [
+        "PSA.3.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "„tarcza wokół mnie”: przyimek בְּעַד znaczy „wokół, za, w obronie”; obraz tarczy osłaniającej ze wszystkich stron, nie tylko z przodu. Alternatywa „tarczą moją” traci „wokół”."
+    },
+    {
+      "id": "study.psa3.note_4",
+      "term": "נֶפֶשׁ w wersecie trzecim",
+      "verseRefs": [
+        "PSA.3.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "„mówią o mojej duszy / do mojej duszy”. Zachowuję „o mojej duszy”, bo przeciwnicy mówią o Dawidzie w trzeciej osobie („nie ma dla niego ratunku”). נֶפֶשׁ to życie/osoba, nie tylko „dusza” w sensie późniejszym — w Głębi odnotowane, w Przekładzie „dusza” jako utrwalony odpowiednik."
+    },
+    {
+      "id": "study.psa3.note_5",
+      "term": "Studium Ps 3 (5)",
+      "verseRefs": [
+        "PSA.3.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "Sela (סֶלָה) występuje trzykrotnie (wersety trzeci, piąty, dziewiąty). Znaczenie niepewne (znak muzyczny/pauza); zachowuję formę „Sela” bez tłumaczenia, jak w tradycji przekładów."
+    },
+    {
+      "id": "study.psa3.note_6",
+      "term": "Studium Ps 3 (6)",
+      "verseRefs": [
+        "PSA.3.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "Czasowniki wersetu ósmego są w formie dokonanej („uderzyłeś… połamałeś”) mimo wołania o ratunek — ufność wyrażona jak o czynie już dokonanym. Zachowuję czas przeszły; alternatywa przyszła („uderzysz… połamiesz”) osłabia tę ufność."
+    },
+    {
+      "id": "study.psa3.note_7",
+      "term": "לֶחִי",
+      "verseRefs": [
+        "PSA.3.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "„szczęka/policzek”: uderzenie w szczękę to obraz upokorzenia i unieszkodliwienia wroga (jak zwierzęcia, któremu łamie się zęby). Zachowuję konkret obrazu."
+    },
+    {
+      "id": "study.psa3.note_8",
+      "term": "Wierność relacyjna",
+      "verseRefs": [
+        "PSA.3.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "„mój Boże” (אֱלֹהַי), „Twoim ludem”, „Twoje błogosławieństwo” — osobowe sufiksy zachowane. Nic nie dopisuję."
+    },
+    {
+      "id": "study.psa3.note_9",
+      "term": "Ostrość bez okrucieństwa",
+      "verseRefs": [
+        "PSA.3.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "werset ósmy zachowuje dosadność oryginału; nie łagodzę jej ani nie wzmacniam."
     }
   ],
+  "variants": [],
   "reflections": [
     {
       "id": "refl.PSA.3.1-8",
       "verseRange": "1–8",
       "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
-      "question": "Co pozwala mi dziś spokojnie zamknąć oczy mimo trudnych okoliczności?",
-      "guidance": "Największym cudem Psalmu 3 nie jest natychmiastowe zniknięcie wrogów, ale zdanie z w. 5: „Ja położyłem się i zasnąłem; obudziłem się, bo PAN mnie podtrzymuje”.",
-      "prayerFocus": "PANIE, Ty jesteś tarczą wokół mnie i Tym, który podnosi moją głowę. Daj mi dziś głęboki pokój i odpoczynek w Twojej opiece."
-    }
-  ],
-  "pericopes": [
-    {
-      "verseNumber": 1,
-      "title": "Spokojny sen pośród osaczenia"
+      "question": "Co dziś mówi do mojej duszy „nie ma dla ciebie ratunku”? Czy potrafię położyć się spać, oddając noc PANU? Kto w moim otoczeniu potrzebuje usłyszeć: „U PANA jest ratunek”?",
+      "guidance": "Dawid zasypia, gdy wokół są wrogowie — nie dlatego, że niebezpieczeństwo zniknęło, lecz dlatego, że PAN go podtrzymuje. Sen w tym psalmie jest wyznaniem wiary. Gest na dziś: przed snem przeczytaj ten psalm na głos i oddaj PANU jedną sprawę, której nie możesz rozwiązać sam.",
+      "prayerFocus": "PANIE, jesteś tarczą wokół mnie i Tym, który podnosi moją głowę. U Ciebie jest ratunek. Nad Twoim ludem niech będzie Twoje błogosławieństwo. Amen."
     }
   ],
   "footnotes": [
@@ -293,7 +348,7 @@
       "id": "fn.1",
       "number": 1,
       "verseId": "PSA.3.1",
-      "text": "Nagłówek masorecki (w Biblii hebrajskiej oznaczany jako w. 1): „Psalm Dawida, gdy uciekał przed swoim synem Absalomem” (por. 2 Sm 15)."
+      "text": "Nagłówek masorecki: „Psalm Dawida, gdy uciekał przed swoim synem Absalomem.”. Numeracja wersetów w tekście polskim odpowiada kanonowi protestanckiemu (w tekście hebrajskim WLC nagłówek bywa liczony jako werset 1)."
     }
   ]
 }

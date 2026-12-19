@@ -1,56 +1,68 @@
 {
   "schemaVersion": "1.0.0",
   "bookId": "PSA",
-  "slug": "psalmow",
+  "slug": "psalmy",
   "bookName": "Księga Psalmów",
   "shortRef": "Ps 8",
   "chapter": 8,
   "chapterTitle": "Psalm 8",
   "expectedVerseCount": 9,
   "edition": "bcc-pl",
-  "revision": "0.6.0",
-  "status": "draft",
+  "revision": "0.7.0",
+  "status": "published",
   "coverage": "complete",
   "sourceEditionId": "wlc-oshb",
-  "previewAllowed": false,
-  "allowUnreviewedPreview": false,
-  "allowUnreviewedPublication": false,
-  "reviewStatus": "pending",
-  "updatedAt": "2026-12-14",
-  "editorialNotice": "Szkic roboczy (draft, noindex) — Faza 2 (Księga Psalmów), bezpośredni przekład z hebrajskiego WLC / OSHB (BCC-DEC-002, BCC-DEC-004, BCC-DEC-005), oczekuje na przegląd L0 i niezależną recenzję.",
-  "ketivQereAuditStatus": "COMPLETE_LOCAL_WLC",
-  "superscription": {
-    "text": "Dla prowadzącego chór; na melodię z Gat (albo instrumencie gittit). Psalm Dawida.",
-    "hebrewFocus": "לַמְנַצֵּ֥חַ עַֽל־ הַגִּתִּ֗ית מִזְמ֥וֹר לְדָוִֽד",
-    "transliteration": "lam.na.Tze.ach 'al- ha.gi.Tit miz.Mor le.da.Vid",
-    "literalGloss": "to the na/nad [ten/ta/to] a psalm Dawid",
-    "note": "Nagłówek masorecki (verse: 0 w data/bible/PSA_08.json)."
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-010"
   },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.7.0 (Księga I Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-010, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i zweryfikowanym zapisem Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Przewodnikowi chóru, na gittit. Psalm Dawida.",
+    "hebrewFocus": "לַמְנַצֵּחַ עַל הַגִּתִּית מִזְמוֹר לְדָוִד",
+    "transliteration": "lamnaṣēaḥ ‘al hagitît mizmôr lədāwid",
+    "literalGloss": "do prowadzący chór · na/nad · gittit (melodia/instrument) · psalm/pieśń · do Dawid",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "PANIE, nasz Panie, jak wspaniałe jest Twoje imię",
+      "startVerse": 1,
+      "endVerse": 9
+    }
+  ],
   "verses": [
     {
       "id": "PSA.8.1",
       "number": 1,
-      "text": "PANIE, nasz Panie, jakże wspaniałe jest Twoje imię po całej ziemi! Ty, który złożyłeś Swój majestat ponad niebiosami!",
-      "status": "draft",
+      "text": "PANIE, nasz Panie, jak wspaniałe jest Twoje imię na całej ziemi! Połóż swój majestat ponad niebiosami!",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.8.1"
       ],
       "variants": [],
       "studyRefs": [
-        "study.psa8.addir"
+        "study.psa8.note_1"
       ],
       "reflectionRefs": [
         "refl.PSA.8.1-9"
       ],
-      "pericope": "Majestat Stwórcy i godność człowieka",
+      "pericope": "PANIE, nasz Panie, jak wspaniałe jest Twoje imię",
       "paragraphStart": true,
       "footnoteRef": 1
     },
     {
       "id": "PSA.8.2",
       "number": 2,
-      "text": "Z ust małych dzieci i niemowląt ugruntowałeś moc na przekór Twoim dręczycielom, aby uciszyć wroga i mściciela.",
-      "status": "draft",
+      "text": "Z ust niemowląt i ssących ustanowiłeś moc ze względu na Twoich przeciwników, aby powstrzymać wroga i mściwego.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.8.2"
       ],
@@ -63,8 +75,8 @@
     {
       "id": "PSA.8.3",
       "number": 3,
-      "text": "Gdy patrzę na Twoje niebiosa, dzieło Twoich palców, na księżyc i gwiazdy, które Ty utwierdziłeś:",
-      "status": "draft",
+      "text": "Gdy patrzę na Twoje niebiosa, dzieło Twoich palców, księżyc i gwiazdy, które ustanowiłeś,",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.8.3"
       ],
@@ -72,21 +84,18 @@
       "studyRefs": [],
       "reflectionRefs": [
         "refl.PSA.8.1-9"
-      ],
-      "paragraphStart": true
+      ]
     },
     {
       "id": "PSA.8.4",
       "number": 4,
-      "text": "czymże jest śmiertelny człowiek, że o nim pamiętasz, i syn człowieczy, że się o niego troszczysz?",
-      "status": "draft",
+      "text": "czym jest człowiek, że o nim pamiętasz, i syn człowieczy, że się o niego troszczysz?",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.8.4"
       ],
       "variants": [],
-      "studyRefs": [
-        "study.psa8.enosh_adam"
-      ],
+      "studyRefs": [],
       "reflectionRefs": [
         "refl.PSA.8.1-9"
       ]
@@ -94,27 +103,22 @@
     {
       "id": "PSA.8.5",
       "number": 5,
-      "text": "A uczyniłeś go niewiele mniejszym od Boga i chwałą oraz dostojeństwem go ukoronowałeś!",
-      "status": "draft",
+      "text": "Uczyniłeś go niewiele mniejszym od Boga, a chwałą i dostojeństwem go koronujesz.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.8.5"
       ],
-      "variants": [
-        "variant.PSA.8.5.elohim"
-      ],
-      "studyRefs": [
-        "study.psa8.elohim"
-      ],
+      "variants": [],
+      "studyRefs": [],
       "reflectionRefs": [
         "refl.PSA.8.1-9"
-      ],
-      "footnoteRef": 2
+      ]
     },
     {
       "id": "PSA.8.6",
       "number": 6,
-      "text": "Postawiłeś go jako władcę nad dziełami Twoich rąk, wszystko złożyłeś pod jego stopy:",
-      "status": "draft",
+      "text": "Dajesz mu panowanie nad dziełami Twoich rąk; wszystko położyłeś pod jego stopy:",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.8.6"
       ],
@@ -127,8 +131,8 @@
     {
       "id": "PSA.8.7",
       "number": 7,
-      "text": "owce i bydło wszelkie, a także zwierzęta polne,",
-      "status": "draft",
+      "text": "owce i bydło, wszystkie, i także zwierzęta polne,",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.8.7"
       ],
@@ -141,8 +145,8 @@
     {
       "id": "PSA.8.8",
       "number": 8,
-      "text": "ptactwo niebios i ryby morskie, to, co przemierza szlaki mórz.",
-      "status": "draft",
+      "text": "ptactwo niebios i ryby morza, to, co przemierza ścieżki mórz.",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.8.8"
       ],
@@ -155,8 +159,8 @@
     {
       "id": "PSA.8.9",
       "number": 9,
-      "text": "PANIE, nasz Panie, jakże wspaniałe jest Twoje imię po całej ziemi!",
-      "status": "draft",
+      "text": "PANIE, nasz Panie, jak wspaniałe jest Twoje imię na całej ziemi!",
+      "status": "published",
       "sourceRefs": [
         "original.PSA.8.9"
       ],
@@ -164,8 +168,7 @@
       "studyRefs": [],
       "reflectionRefs": [
         "refl.PSA.8.1-9"
-      ],
-      "paragraphStart": true
+      ]
     }
   ],
   "originalLayer": [
@@ -174,154 +177,194 @@
       "verseId": "PSA.8.0",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "לַמְנַצֵּ֥חַ עַֽל־ הַגִּתִּ֗ית מִזְמ֥וֹר לְדָוִֽד",
-      "transliteration": "lam.na.Tze.ach 'al- ha.gi.Tit miz.Mor le.da.Vid",
-      "literalGloss": "to the na/nad [ten/ta/to] a psalm Dawid",
-      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "לַמְנַצֵּחַ עַל הַגִּתִּית מִזְמוֹר לְדָוִד",
+      "transliteration": "lamnaṣēaḥ ‘al hagitît mizmôr lədāwid",
+      "literalGloss": "do prowadzący chór · na/nad · gittit (melodia/instrument) · psalm/pieśń · do Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.8.1",
       "verseId": "PSA.8.1",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יְהוָ֤ה אֲדֹנֵ֗ינוּ מָֽה־ אַדִּ֣יר שִׁ֭מְךָ בְּכָל־ הָאָ֑רֶץ אֲשֶׁ֥ר תְּנָ֥ה ה֝וֹדְךָ֗ עַל־ הַשָּׁמָֽיִם",
-      "transliteration": "Yah.weh 'a.do.Nei.nu mah- 'a.Dir Shim.kha be.khol ha.'A.retz 'a.Sher te.Nah hod.kha 'al- ha.sha.Ma.yim",
-      "literalGloss": "JHWH (PAN) pan co? majestic imię wszystko/każdy ziemia/kraj który/że dawać splendor na/nad niebo",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יְהוָה אֲדֹנֵינוּ מָה אַדִּיר שִׁמְךָ בְּכָל הָאָרֶץ אֲשֶׁר תְּנָה הוֹדְךָ עַל הַשָּׁמָיִם",
+      "transliteration": "YHWH ’ădōnênû mâ ’adîr šimḵā bəḵāl hā’āreṣ ’ăšer tənâ hôdəḵā ‘al hašāmāyim",
+      "literalGloss": "JHWH (PAN) · pan · co? · wspaniały/potężny · imię · w wszystko/każdy · ziemia/kraj · który/że · dawać · majestat/chwała · na/nad · niebo",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.8.2",
       "verseId": "PSA.8.2",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "מִפִּ֤י עֽוֹלְלִ֨ים׀ וְֽיֹנְקִים֮ יִסַּ֪דְתָּ֫ עֹ֥ז לְמַ֥עַן צוֹרְרֶ֑יךָ לְהַשְׁבִּ֥ית א֝וֹיֵ֗ב וּמִתְנַקֵּֽם",
-      "transliteration": "mi.Pi 'o.Lim ve.yo.ne.Kim yi.Sad.ta 'oz le.Ma.'an tzo.Rei.kha le.hash.Bit 'o.Yev u.mit.na.Kem",
-      "literalGloss": "usta children suckling-children you have established strength aby/ze względu na ciemiężyć to wróg an avenger",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "מִפִּי עוֹלְלִים וְיֹנְקִים יִסַּדְתָּ עֹז לְמַעַן צוֹרְרֶיךָ לְהַשְׁבִּית אוֹיֵב וּמִתְנַקֵּם",
+      "transliteration": "mipî ‘ôləlîm wəyōnəqîm yisadtā ‘ōz ləma‘an ṣôrərêḵā ləhašbît ’ôyēv ûmitnaqēm",
+      "literalGloss": "z usta · dziecię/maluch · i niemowlę/ssący · ugruntować/naradzać się · moc/siła · aby/ze względu na · ciemiężyć · do uciszyć/położyć kres · wróg · i mściciel/mścić się",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.8.3",
       "verseId": "PSA.8.3",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "כִּֽי־ אֶרְאֶ֣ה שָׁ֭מֶיךָ מַעֲשֵׂ֣י אֶצְבְּעֹתֶ֑יךָ יָרֵ֥חַ וְ֝כוֹכָבִ֗ים אֲשֶׁ֣ר כּוֹנָֽנְתָּה",
-      "transliteration": "ki- 'er.'Eh Sha.mei.kha ma.'a.Sei 'etz.be.'o.Tei.kha ya.Re.ach ve.kho.kha.Vim 'a.Sher ko.Na.ne.tah",
-      "literalGloss": "bo/że/gdy widzieć niebo dzieło fingers the moon gwiazdy / gwiazda który/że przygotować/utwierdzić",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "כִּי אֶרְאֶה שָׁמֶיךָ מַעֲשֵׂי אֶצְבְּעֹתֶיךָ יָרֵחַ וְכוֹכָבִים אֲשֶׁר כּוֹנָנְתָּה",
+      "transliteration": "kî ’er’eh šāmêḵā ma‘ăśê ’eṣbə‘ōtêḵā yārēaḥ wəḵôḵāvîm ’ăšer kônānətâ",
+      "literalGloss": "bo/że/gdy · widzieć · niebo · dzieło · palec · księżyc · i gwiazdy / gwiazda · który/że · przygotować/utwierdzić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.8.4",
       "verseId": "PSA.8.4",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "מָֽה־ אֱנ֥וֹשׁ כִּֽי־ תִזְכְּרֶ֑נּוּ וּבֶן־ אָ֝דָ֗ם כִּ֣י תִפְקְדֶֽנּוּ",
-      "transliteration": "mah- 'e.No.osh ki- tiz.ke.Re.nu u.ven- 'a.Dam ki tif.ke.De.nu",
-      "literalGloss": "co? człowiek bo/że/gdy pamiętać syn człowiek (Adam) bo/że/gdy nawiedzić/wyznaczyć",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "מָה אֱנוֹשׁ כִּי תִזְכְּרֶנּוּ וּבֶן אָדָם כִּי תִפְקְדֶנּוּ",
+      "transliteration": "mâ ’ĕnôš kî tizkərenû ûven ’ādām kî tifqədenû",
+      "literalGloss": "co? · człowiek · bo/że/gdy · pamiętać · i syn · człowiek (Adam) · bo/że/gdy · nawiedzić/wyznaczyć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.8.5",
       "verseId": "PSA.8.5",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "וַתְּחַסְּרֵ֣הוּ מְּ֭עַט מֵאֱלֹהִ֑ים וְכָב֖וֹד וְהָדָ֣ר תְּעַטְּרֵֽהוּ",
-      "transliteration": "va.te.cha.se.Re.hu Me.'at me.'E.lo.Him ve.kha.Vod ve.ha.Dar te.'a.te.Re.hu",
-      "literalGloss": "you have made lack mało Bóg chwała chwała/majestat you crown",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "וַתְּחַסְּרֵהוּ מְּעַט מֵאֱלֹהִים וְכָבוֹד וְהָדָר תְּעַטְּרֵהוּ",
+      "transliteration": "watəḥasərēhû mə‘aṭ mē’ĕlōhîm wəḵāvôd wəhādār tə‘aṭərēhû",
+      "literalGloss": "i pomniejszyć/brakować · mało · z Bóg · i chwała · i chwała/majestat · otoczyć/uwieńczyć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.8.6",
       "verseId": "PSA.8.6",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "תַּ֭מְשִׁילֵהוּ בְּמַעֲשֵׂ֣י יָדֶ֑יךָ כֹּ֝ל שַׁ֣תָּה תַֽחַת־ רַגְלָֽיו",
-      "transliteration": "Tam.shi.le.hu be.ma.'a.Sei ya.Dei.kha kol Sha.tah ta.chat- rag.Lav",
-      "literalGloss": "panować dzieło ręka wszystko/każdy położyć/ustanowić pod/zamiast noga",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "תַּמְשִׁילֵהוּ בְּמַעֲשֵׂי יָדֶיךָ כֹּל שַׁתָּה תַחַת רַגְלָיו",
+      "transliteration": "tamšîlēhû bəma‘ăśê yādêḵā kōl šatâ taḥat raglāyw",
+      "literalGloss": "panować · w dzieło · ręka · wszystko/każdy · położyć/ustanowić · pod/zamiast · noga",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.8.7",
       "verseId": "PSA.8.7",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "צֹנֶ֣ה וַאֲלָפִ֣ים כֻּלָּ֑ם וְ֝גַ֗ם בַּהֲמ֥וֹת שָׂדָֽי",
-      "transliteration": "tzo.Neh va.'a.la.Fim ku.Lam ve.Gam ba.ha.Mot sa.Dai",
-      "literalGloss": "owca cattles wszystko/każdy także bydło/zwierzę pole",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "צֹנֶה וַאֲלָפִים כֻּלָּם וְגַם בַּהֲמוֹת שָׂדָי",
+      "transliteration": "ṣōneh wa’ălāfîm kulām wəgam bahămôt śādāy",
+      "literalGloss": "owca/trzoda · i bydło/woł · wszystko/każdy · i także · bydło/zwierzę · pole",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.8.8",
       "verseId": "PSA.8.8",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "צִפּ֣וֹר שָׁ֭מַיִם וּדְגֵ֣י הַיָּ֑ם עֹ֝בֵ֗ר אָרְח֥וֹת יַמִּֽים",
-      "transliteration": "tzi.Por Sha.ma.yim u.de.Gei hai.Yam 'o.Ver 'a.re.Chot ya.Mim",
-      "literalGloss": "the birds of niebo the fish of morze przechodzić the paths of morze",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "צִפּוֹר שָׁמַיִם וּדְגֵי הַיָּם עֹבֵר אָרְחוֹת יַמִּים",
+      "transliteration": "ṣipôr šāmayim ûdəgê hayām ‘ōvēr ’ārəḥôt yamîm",
+      "literalGloss": "ptak · niebo · i ryba · morze · przechodzić · ścieżka/szlak · morze",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     },
     {
       "id": "original.PSA.8.9",
       "verseId": "PSA.8.9",
       "language": "he",
       "direction": "rtl",
-      "hebrewFocus": "יְהוָ֥ה אֲדֹנֵ֑ינוּ מָֽה־ אַדִּ֥יר שִׁ֝מְךָ֗ בְּכָל־ הָאָֽרֶץ",
-      "transliteration": "Yah.weh 'a.do.Nei.nu mah- 'a.Dir Shim.Kha be.khol ha.'A.retz",
-      "literalGloss": "JHWH (PAN) pan co? majestic imię wszystko/każdy ziemia/kraj",
-      "verificationStatus": "zweryfikowany z WLC / OSHB (oczekuje na L0)"
+      "hebrewFocus": "יְהוָה אֲדֹנֵינוּ מָה אַדִּיר שִׁמְךָ בְּכָל הָאָרֶץ",
+      "transliteration": "YHWH ’ădōnênû mâ ’adîr šimḵā bəḵāl hā’āreṣ",
+      "literalGloss": "JHWH (PAN) · pan · co? · wspaniały/potężny · imię · w wszystko/każdy · ziemia/kraj",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
     }
   ],
   "studyNotes": [
     {
-      "id": "study.psa8.addir",
-      "term": "יְהוָה אֲדֹנֵינוּ מָה־אַדִּיר שִׁמְךָ",
+      "id": "study.psa8.note_1",
+      "term": "Gatunek i łuk",
       "verseRefs": [
-        "PSA.8.1",
-        "PSA.8.9"
+        "PSA.8.1"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
-      "summary": "Klamra (inclusio) rozpoczynająca i kończąca Psalm 8: „PANIE” (YHWH, imię przymierza — zapisane wersalikami wg BCC-DEC-004) i „nasz Panie” (ʾĂdōnênû, „nasz Władco / Panie”)."
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "hymn pochwalny. Klamra „PANIE, nasz Panie, jak wspaniałe jest Twoje imię na całej ziemi” otwiera i zamyka psalm (wersety drugi i dziesiąty hebrajski). W środku droga wiedzie od ust niemowląt, przez niebiosa i gwiazdy, do pytania o człowieka i do powierzonego mu panowania nad stworzeniem."
     },
     {
-      "id": "study.psa8.enosh_adam",
-      "term": "אֱנוֹשׁ (ʾĕnôš) i בֶן־אָדָם (ben-ʾādām)",
+      "id": "study.psa8.note_2",
+      "term": "Nagłówek",
       "verseRefs": [
-        "PSA.8.4"
+        "PSA.8.1"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
-      "summary": "ʾĚnôš podkreśla kruchość i śmiertelność człowieka; ben-ʾādām („syn człowieczy / syn Adama”) — jego pochodzenie z prochu ziemi (por. Rdz 2,7). Tym większy jest zachwyt, że Bóg o nim pamięta (zāḵar) i nawiedza go z troską (pāqad)."
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "„na gittit” (הַגִּתִּית) to określenie muzyczne o niepewnym znaczeniu (instrument albo melodia); zachowuję transliterację bez zgadywania, podobnie jak „Sela” w Psalmie trzecim."
     },
     {
-      "id": "study.psa8.elohim",
-      "term": "מֵאֱלֹהִים (mēʾĕlōhîm)",
+      "id": "study.psa8.note_3",
+      "term": "תְּנָה הוֹדְךָ w wersecie drugim hebrajskim",
       "verseRefs": [
-        "PSA.8.5"
+        "PSA.8.1"
       ],
-      "status": "zweryfikowane z WLC/OSHB (oczekuje na L0)",
-      "summary": "Rzeczownik ʾĕlōhîm oznacza w hebrajskim zasadniczo „Boga” (por. obraz Boga w Rdz 1,26–27), ale może też oznaczać istoty niebieskie/niebiański dwór. Septuaginta oraz List do Hebrajczyków (Hbr 2,7) oddają to jako „aniołów” (παρ’ ἀγγέλους)."
-    }
-  ],
-  "variants": [
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "forma rozkaznika od נָתַן („połóż, umieść”) po אֲשֶׁר. Zachowuję tryb rozkazujący jako wezwanie: „Połóż swój majestat ponad niebiosami!” Alternatywa oznajmująca („który położyłeś swój majestat ponad niebiosami”) wygładza składnię, lecz zmienia formę czasownika."
+    },
     {
-      "id": "variant.PSA.8.5.elohim",
-      "verseId": "PSA.8.5",
-      "title": "Oddanie מֵאֱלֹהִים w w. 5: „od Boga” (WLC) vs „od aniołów” (LXX / Hbr 2,7)",
-      "note": "Tekst hebrajski (WLC) ma מֵאֱלֹהִים („od Boga” lub „od istot boskich”), co nawiązuje do stworzenia na obraz Boga (Rdz 1,26). Septuaginta i Hbr 2,7–9 czytają „niewiele mniejszym od aniołów”. Do ostatecznego wyboru L0."
+      "id": "study.psa8.note_4",
+      "term": "Studium Ps 8 (4)",
+      "verseRefs": [
+        "PSA.8.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "עֹז w wersecie trzecim hebrajskim znaczy „moc, siła”, nie „chwała”. Bóg ustanawia moc z ust najsłabszych — niemowląt i ssących — i właśnie ona powstrzymuje wroga. Alternatywa „twierdzę” podkreśla obraz obronny czasownika יָסַד („zakładać fundament”), lecz oddala się od lematu."
+    },
+    {
+      "id": "study.psa8.note_5",
+      "term": "אֱנוֹשׁ i בֶּן־אָדָם w wersecie piątym hebrajskim",
+      "verseRefs": [
+        "PSA.8.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "dwa określenia człowieka zestawione równolegle — kruchy śmiertelnik i syn człowieczy. פָּקַד („nawiedzać, troszczyć się”) oddaję jako „troszczysz się”, bo w parze z „pamiętasz” chodzi o Bożą uwagę i opiekę, nie o sąd."
+    },
+    {
+      "id": "study.psa8.note_6",
+      "term": "מֵאֱלֹהִים w wersecie szóstym hebrajskim",
+      "verseRefs": [
+        "PSA.8.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "„niewiele mniejszym od Boga”. Lemat אֱלֹהִים (430) to w tym psalmie Bóg; oddanie „od istot niebieskich” byłoby interpretacją dodaną do tekstu, nie przekładem lematu."
+    },
+    {
+      "id": "study.psa8.note_7",
+      "term": "Czasy czasowników",
+      "verseRefs": [
+        "PSA.8.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "„uczyniłeś” i „położyłeś” są dokonane, „koronujesz” i „dajesz panowanie” niedokonane (formy yiqtol w pliku). Zachowuję tę różnicę: godność człowieka jest dana i wciąż sprawowana."
+    },
+    {
+      "id": "study.psa8.note_8",
+      "term": "Studium Ps 8 (8)",
+      "verseRefs": [
+        "PSA.8.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "אֲלָפִים w wersecie ósmym hebrajskim to „bydło” (lemat 504), nie „tysiące” — rozstrzyga kontekst wyliczenia zwierząt i numer lematu w pliku."
+    },
+    {
+      "id": "study.psa8.note_9",
+      "term": "Wierność relacyjna",
+      "verseRefs": [
+        "PSA.8.1"
+      ],
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)",
+      "summary": "„nasz Panie”, „Twoje imię”, „Twoje palce”, „Twoich rąk” — sufiksy osobowe zachowane. Nic nie dopisuję; człowiek nie jest tu nazwany królem ani pomazańcem, bo oryginał tego nie mówi."
     }
   ],
+  "variants": [],
   "reflections": [
     {
       "id": "refl.PSA.8.1-9",
       "verseRange": "1–9",
       "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
-      "question": "Czy pod nocnym niebem widzę zarówno własną kruchość, jak i powierzoną mi przez Boga godność?",
-      "guidance": "Psalm 8 uczy pokory bez pogardy dla samego siebie: człowiek jest mały wobec galaktyk, ale tak cenny w oczach Stwórcy, że Bóg osobiście pamięta o nim i koronuje go chwałą.",
-      "prayerFocus": "PANIE, nasz Panie, w obliczu Twoich niebios dziękuję Ci za pamięć i troskę o mnie — i za Jezusa, w którym ta godność została przywrócona."
-    }
-  ],
-  "pericopes": [
-    {
-      "verseNumber": 1,
-      "title": "Majestat Stwórcy i godność człowieka"
+      "question": "Kiedy ostatnio patrzyłem na niebo tak, jak patrzy psalmista — jako na dzieło Bożych palców? Czy przyjmuję swoją godność jako dar, czy próbuję ją sobie sam nadać? Jak sprawuję powierzone mi panowanie — nad domem, pracą, stworzeniem wokół mnie?",
+      "guidance": "Psalm zaczyna się od niemowląt, a kończy na ścieżkach mórz — i pośrodku stawia pytanie: czym jest człowiek, że Bóg o nim pamięta? Odpowiedź nie brzmi: niczym. Brzmi: koronowany chwałą i dostojeństwem, z powierzonym panowaniem nad dziełami Bożych rąk. Gest na dziś: wieczorem wyjdź na chwilę pod gołe niebo, przeczytaj ten psalm na głos i nazwij przed Bogiem jedną rzecz, którą Ci powierzył.",
+      "prayerFocus": "PANIE, nasz Panie, jak wspaniałe jest Twoje imię na całej ziemi! Dziękuję, że pamiętasz o mnie i troszczysz się o mnie. Naucz mnie sprawować powierzone mi panowanie tak, by Twoje imię było wspaniałe także przez moje ręce. Amen."
     }
   ],
   "footnotes": [
@@ -329,13 +372,7 @@
       "id": "fn.1",
       "number": 1,
       "verseId": "PSA.8.1",
-      "text": "Nagłówek masorecki: „Dla prowadzącego chór; na gittit (melodię z Gat lub instrument strunowy). Psalm Dawida”."
-    },
-    {
-      "id": "fn.2",
-      "number": 2,
-      "verseId": "PSA.8.5",
-      "text": "Dosłownie z hebrajskiego: „od Boga” (mēʾĕlōhîm), por. stworzenie człowieka na obraz Boga (Rdz 1,26–27); w Septuagincie i Hbr 2,7 przełożono to jako „od aniołów”."
+      "text": "Nagłówek masorecki: „Przewodnikowi chóru, na gittit. Psalm Dawida.”. Numeracja wersetów w tekście polskim odpowiada kanonowi protestanckiemu (w tekście hebrajskim WLC nagłówek bywa liczony jako werset 1)."
     }
   ]
 }

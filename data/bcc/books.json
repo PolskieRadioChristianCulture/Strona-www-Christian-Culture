@@ -189,12 +189,14 @@
     {
       "order": 19,
       "bookId": "PSA",
-      "slug": "psalmow",
+      "slug": "psalmy",
       "name": "Księga Psalmów",
       "testament": "ot",
       "chapterCount": 150,
       "expectedVerseCount": 2461,
-      "status": "planned"
+      "status": "published",
+      "availableChapters": 41,
+      "availableVerses": 616
     },
     {
       "order": 20,

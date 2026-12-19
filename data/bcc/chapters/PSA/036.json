@@ -1,0 +1,402 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 36",
+  "chapter": 36,
+  "chapterTitle": "Psalm 36",
+  "expectedVerseCount": 12,
+  "edition": "bcc-pl",
+  "revision": "0.7.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-010"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.7.0 (Księga I Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-010, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Dla prowadzącego chór. Sługi PANA, Dawida.",
+    "hebrewFocus": "לַמְנַצֵּחַ לְעֶבֶד יְהוָה לְדָוִד",
+    "transliteration": "lamnaṣēaḥ lə‘eved YHWH lədāwid",
+    "literalGloss": "do prowadzący chór · do sługa · JHWH (PAN) · do Dawid",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Ciemność serca bez bojaźni Bożej",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Bezmiar wiernej miłości i źródło życia u PANA",
+      "startVerse": 5,
+      "endVerse": 12
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.36.1",
+      "number": 1,
+      "text": "Szept występku mówi do niegodziwego w głębi jego serca: „Nie ma bojaźni Bożej przed jego oczami!”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.36.1"
+      ],
+      "variants": [
+        "variant.PSA.36.1.libbi_libbo"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.36.1-12"
+      ],
+      "pericope": "Ciemność serca bez bojaźni Bożej",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.36.2",
+      "number": 2,
+      "text": "Bo pochlebia samemu sobie we własnych oczach, że nie odkryje swojej winy ani jej nie znienawidzi.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.36.2"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.36.1-12"
+      ]
+    },
+    {
+      "id": "PSA.36.3",
+      "number": 3,
+      "text": "Słowa jego ust to nieprawość i podstęp; przestał być rozumnym i czynić dobro.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.36.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.36.1-12"
+      ]
+    },
+    {
+      "id": "PSA.36.4",
+      "number": 4,
+      "text": "Na swoim posłaniu obmyśla nieprawość; staje na drodze, która nie jest dobra, złem się nie brzydzi.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.36.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.36.1-12"
+      ]
+    },
+    {
+      "id": "PSA.36.5",
+      "number": 5,
+      "text": "PANIE, aż do niebios sięga Twoja wierna miłość, Twoja wierność aż pod obłoki!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.36.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.36.1-12"
+      ],
+      "pericope": "Bezmiar wiernej miłości i źródło życia u PANA",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.36.6",
+      "number": 6,
+      "text": "Twoja sprawiedliwość jak góry Boże, Twoje wyroki jak wielka głębia! Ludzi i zwierzęta zachowujesz przy życiu, PANIE.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.36.6"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.36.1-12"
+      ]
+    },
+    {
+      "id": "PSA.36.7",
+      "number": 7,
+      "text": "Jakże cenna jest Twoja wierna miłość, Boże! Synowie ludzcy chronią się w cieniu Twoich skrzydeł.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.36.7"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.36.1-12"
+      ]
+    },
+    {
+      "id": "PSA.36.8",
+      "number": 8,
+      "text": "Nasycą się obfitością Twojego domu, a ze strumienia Twoich rozkoszy dasz im pić!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.36.8"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.36.1-12"
+      ]
+    },
+    {
+      "id": "PSA.36.9",
+      "number": 9,
+      "text": "Bo u Ciebie jest źródło życia; w Twojej światłości oglądamy światło!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.36.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa36.meqor_chayyim"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.36.1-12"
+      ],
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.36.10",
+      "number": 10,
+      "text": "Przedłuż Swoją wierną miłość dla tych, którzy Cię znają, a Swoją sprawiedliwość dla ludzi prawego serca!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.36.10"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.36.1-12"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.36.11",
+      "number": 11,
+      "text": "Niech nie dosięgnie mnie stopa pychy i niech ręka niegodziwych nie zmusi mnie do tułaczki!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.36.11"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.36.1-12"
+      ]
+    },
+    {
+      "id": "PSA.36.12",
+      "number": 12,
+      "text": "Tam upadli czyniący nieprawość — zostali powaleni i nie zdołają powstać!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.36.12"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.36.1-12"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.36.0",
+      "verseId": "PSA.36.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לַמְנַצֵּחַ לְעֶבֶד יְהוָה לְדָוִד",
+      "transliteration": "lamnaṣēaḥ lə‘eved YHWH lədāwid",
+      "literalGloss": "do prowadzący chór · do sługa · JHWH (PAN) · do Dawid",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.36.1",
+      "verseId": "PSA.36.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "נְאֻם פֶּשַׁע לָרָשָׁע בְּקֶרֶב לִבִּי אֵין פַּחַד אֱלֹהִים לְנֶגֶד עֵינָיו",
+      "transliteration": "nə’um peša‘ lārāšā‘ bəqerev libî ’ên paḥad ’ĕlōhîm ləneged ‘ênāyw",
+      "literalGloss": "wyrocznia · występek · do bezbożny · w wnętrze · serce · nie ma · lęk/groza · Bóg · do przed · oko",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.36.2",
+      "verseId": "PSA.36.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי הֶחֱלִיק אֵלָיו בְּעֵינָיו לִמְצֹא עֲוֺנוֹ לִשְׂנֹא",
+      "transliteration": "kî heḥĕlîq ’ēlāyw bə‘ênāyw limṣō ‘ăwōnô liśnō",
+      "literalGloss": "bo/że/gdy · schlebiać/gładzić · do/ku · w oko · do znaleźć · nieprawość/wina · do nienawidzić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.36.3",
+      "verseId": "PSA.36.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "דִּבְרֵי פִיו אָוֶן וּמִרְמָה חָדַל לְהַשְׂכִּיל לְהֵיטִיב",
+      "transliteration": "divrê fîw ’āwen ûmirmâ ḥādal ləhaśkîl ləhêṭîv",
+      "literalGloss": "słowo/sprawa · usta · nieprawość · i podstęp · przestać/ustawać · do być rozumnym/zważać · do czynić dobrze",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.36.4",
+      "verseId": "PSA.36.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אָוֶן יַחְשֹׁב עַל מִשְׁכָּבוֹ יִתְיַצֵּב עַל דֶּרֶךְ לֹא טוֹב רָע לֹא יִמְאָס",
+      "transliteration": "’āwen yaḥšōv ‘al miškāvô yityaṣēv ‘al dereḵ lō ṭôv rā‘ lō yim’ās",
+      "literalGloss": "nieprawość · myśleć/zaliczyć · na/nad · posłanie/łoże · stanąć · na/nad · droga · nie · dobry · zło/zły · nie · odrzucić/gardzić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.36.5",
+      "verseId": "PSA.36.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהוָה בְּהַשָּׁמַיִם חַסְדֶּךָ אֱמוּנָתְךָ עַד שְׁחָקִים",
+      "transliteration": "YHWH bəhašāmayim ḥasdeḵā ’ĕmûnātəḵā ‘ad šəḥāqîm",
+      "literalGloss": "JHWH (PAN) · w niebo · łaska/miłosierdzie · wierność · aż do · obłok/niebo",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.36.6",
+      "verseId": "PSA.36.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "צִדְקָתְךָ כְּהַרְרֵי אֵל מִשְׁפָּטֶךָ תְּהוֹם רַבָּה אָדָם וּבְהֵמָה תוֹשִׁיעַ יְהוָה",
+      "transliteration": "ṣidqātəḵā kəharrê ’ēl mišpāṭeḵā təhôm rabâ ’ādām ûvəhēmâ tôšîa‘ YHWH",
+      "literalGloss": "sprawiedliwość · jak góra · Bóg/bóg · sąd/prawo · otchłań/głębia · wielu/wielki · człowiek (Adam) · i bydło/zwierzę · wybawić · JHWH (PAN)",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.36.7",
+      "verseId": "PSA.36.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מַה יָּקָר חַסְדְּךָ אֱלֹהִים וּבְנֵי אָדָם בְּצֵל כְּנָפֶיךָ יֶחֱסָיוּן",
+      "transliteration": "ma yāqār ḥasdəḵā ’ĕlōhîm ûvənê ’ādām bəṣēl kənāfêḵā yeḥĕsāyûn",
+      "literalGloss": "co? · cenny/drogocenny · łaska/miłosierdzie · Bóg · i syn · człowiek (Adam) · w cień · skrzydło · szukać schronienia",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.36.8",
+      "verseId": "PSA.36.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יִרְוְיֻן מִדֶּשֶׁן בֵּיתֶךָ וְנַחַל עֲדָנֶיךָ תַשְׁקֵם",
+      "transliteration": "yirwəyun midešen bêteḵā wənaḥal ‘ădānêḵā tašqēm",
+      "literalGloss": "nasycić się/napoić · z tłustość/obfitość · dom · i potok/dolina · rozkosz/słodycz · napoić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.36.9",
+      "verseId": "PSA.36.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי עִמְּךָ מְקוֹר חַיִּים בְּאוֹרְךָ נִרְאֶה אוֹר",
+      "transliteration": "kî ‘iməḵā məqôr ḥayîm bəôrəḵā nir’eh ’ôr",
+      "literalGloss": "bo/że/gdy · z/u · źródło · żywy/życie · w światło · widzieć · światło",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.36.10",
+      "verseId": "PSA.36.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מְשֹׁךְ חַסְדְּךָ לְיֹדְעֶיךָ וְצִדְקָתְךָ לְיִשְׁרֵי לֵב",
+      "transliteration": "məšōḵ ḥasdəḵā ləyōdə‘êḵā wəṣidqātəḵā ləyišrê lēv",
+      "literalGloss": "ciągnąć/przedłużać · łaska/miłosierdzie · do wiedzieć/poznać · i sprawiedliwość · do prawy · serce",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.36.11",
+      "verseId": "PSA.36.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַל תְּבוֹאֵנִי רֶגֶל גַּאֲוָה וְיַד רְשָׁעִים אַל תְּנִדֵנִי",
+      "transliteration": "’al təvô’ēnî regel ga’ăwâ wəyad rəšā‘îm ’al tənidēnî",
+      "literalGloss": "nie (zakaz) · wchodzić/przychodzić · noga · pycha/wyniosłość · i ręka · bezbożny · nie (zakaz) · uciekać/tułać się",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.36.12",
+      "verseId": "PSA.36.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "שָׁם נָפְלוּ פֹּעֲלֵי אָוֶן דֹּחוּ וְלֹא יָכְלוּ קוּם",
+      "transliteration": "šām nāfəlû pō‘ălê ’āwen dōḥû wəlō yāḵəlû qûm",
+      "literalGloss": "tam · upaść · czynić/działać · nieprawość · popychać/powalać · i nie · móc · wstać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa36.meqor_chayyim",
+      "term": "מְקוֹר חַיִּים · בְּאוֹרְךָ נִרְאֶה־אוֹר (məqôr ḥayyîm · bə’ôrḵā nir’eh-’ôr)",
+      "verseRefs": [
+        "PSA.36.9"
+      ],
+      "summary": "Psalm 36 zestawia klaustrofobiczną ciemność samooszukiwania się (w. 1–4) z kosmiczną przestrzenią Bożego ḥeseḏ (w. 5–9). U Boga bije „źródło życia”, a dopiero „w Jego świetle oglądamy światło” — co później rozwija Ewangelia Jana (J 1,4; 8,12).",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.36.1.libbi_libbo",
+      "verseId": "PSA.36.1",
+      "title": "Ps 36,1: WLC בְּקֶרֶב לִבִּי („w głębi mojego serca”) vs kilka rkp. hebr./LXX/Syr לִבּוֹ („jego serca”)",
+      "note": "Tekst masorecki WLC czyta לִבִּי („w głębi mojego serca”, tzn. „w sercu moim brzmi diagnoza o występku niegodziwego”); dwa rękopisy hebrajskie, Septuaginta (ἐν ἑαυτῷ), Peszitta i Wulgata czytają לִבּוֹ („w głębi jego serca”)."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.36.1-12",
+      "verseRange": "1–12",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy szukasz dziś światła we własnych ocenach, czy wchodzisz w cień Bożych skrzydeł, aby w Jego świetle zobaczyć prawdę o sobie i świecie?",
+      "guidance": "Kontrast Psalmu 36 jest porażająco prosty: człowiek bez bojaźni Bożej pochlebia samemu sobie i karleje, a człowiek chroniący się w Bożej wiernej miłości pije ze źródła życia.",
+      "prayerFocus": "Boże, u Ciebie jest źródło życia. W Twojej światłości pozwól mi dziś oglądać światło i strzeż mnie przed pychą."
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.36.1",
+      "text": "Nagłówek masorecki: „Dla prowadzącego chór. Sługi PANA, Dawida”. W w. 1 WLC czyta לִבִּי („mojego serca”); część rękopisów hebrajskich, LXX, Peszitta i Wulgata czytają לִבּוֹ („jego serca”). Drugą połowę w. 1 cytuje Paweł w Rz 3,18."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "verseId": "PSA.36.9",
+      "text": "Hebrajskie כִּי־עִמְּךָ מְקוֹר חַיִּים בְּאוֹרְךָ נִרְאֶה־אוֹר stanowi jedno z najgłębszych wyznań teologicznych Psałterza — światło ludzkiego poznania istnieje tylko w świetle samego Boga."
+    }
+  ]
+}

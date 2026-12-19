@@ -1,0 +1,650 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 38",
+  "chapter": 38,
+  "chapterTitle": "Psalm 38",
+  "expectedVerseCount": 22,
+  "edition": "bcc-pl",
+  "revision": "0.7.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-19",
+    "decisionId": "BCC-DEC-010"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-19",
+  "editorialNotice": "Wydanie v0.7.0 (Księga I Psałterza, opublikowane decyzją Prezesa Christian Culture — Cezarego Rogowskiego, BCC-DEC-010, 19 grudnia 2026 r.). Bezpośredni przekład z hebrajskiego oryginału WLC / OSHB (openscriptures/morphhb, CC BY 4.0) z kompletnymi Warstwami II–IV i weryfikacją Ketiv/Qere; oczekuje na niezależną recenzję biblistyczną.",
+  "ketivQereAuditStatus": "VERIFIED_OFFICIAL_WLC_MORPHHB",
+  "superscription": {
+    "text": "Psalm Dawida. Na przypomnienie.",
+    "hebrewFocus": "מִזְמוֹר לְדָוִד לְהַזְכִּיר",
+    "transliteration": "mizmôr lədāwid ləhazkîr",
+    "literalGloss": "psalm/pieśń · do Dawid · do pamiętać",
+    "note": "Nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)."
+  },
+  "pericopes": [
+    {
+      "title": "Ciężar winy i rany pod dotknięciem Bożej ręki",
+      "startVerse": 1,
+      "endVerse": 10
+    },
+    {
+      "title": "Samotność, milczenie i wyznanie grzechu przed PANEM",
+      "startVerse": 11,
+      "endVerse": 22
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.38.1",
+      "number": 1,
+      "text": "PANIE, nie karć mnie w Twoim gniewie i nie karz mnie w Twojej zapalczywości!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.38.1"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.38.1-22"
+      ],
+      "pericope": "Ciężar winy i rany pod dotknięciem Bożej ręki",
+      "paragraphStart": true,
+      "footnoteRef": 1
+    },
+    {
+      "id": "PSA.38.2",
+      "number": 2,
+      "text": "Bo Twoje strzały utkwiły we mnie, a Twoja ręka opadła na mnie ciężko.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.38.2"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.38.1-22"
+      ]
+    },
+    {
+      "id": "PSA.38.3",
+      "number": 3,
+      "text": "Nie ma zdrowego miejsca w moim ciele z powodu Twojego oburzenia, nie ma pokoju w moich kościach z powodu mojego grzechu.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.38.3"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.38.1-22"
+      ]
+    },
+    {
+      "id": "PSA.38.4",
+      "number": 4,
+      "text": "Bo moje winy przerosły moją głowę; jak ciężkie brzemię przygniatają mnie ponad siły.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.38.4"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.38.1-22"
+      ]
+    },
+    {
+      "id": "PSA.38.5",
+      "number": 5,
+      "text": "Cuchną i ropieją moje rany z powodu mojej głupoty.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.38.5"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.38.1-22"
+      ]
+    },
+    {
+      "id": "PSA.38.6",
+      "number": 6,
+      "text": "Jestem zgarbiony i pochylony aż nad miarę; przez cały dzień chodzę w żałobie.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.38.6"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.38.1-22"
+      ]
+    },
+    {
+      "id": "PSA.38.7",
+      "number": 7,
+      "text": "Bo moje lędźwie pełne są palącego żaru i nie ma zdrowego miejsca w moim ciele.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.38.7"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.38.1-22"
+      ]
+    },
+    {
+      "id": "PSA.38.8",
+      "number": 8,
+      "text": "Zdrętwiałem i zostałem zgnębiony aż nad miarę; krzyczę głośno z jęku mojego serca.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.38.8"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.38.1-22"
+      ]
+    },
+    {
+      "id": "PSA.38.9",
+      "number": 9,
+      "text": "Panie, przed Tobą jest całe moje pragnienie i moje westchnienie nie jest ukryte przed Tobą.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.38.9"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa38.negdecha"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.38.1-22"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.38.10",
+      "number": 10,
+      "text": "Moje serce kołacze, opuściła mnie siła, a nawet światło moich oczu — i ono nie jest już ze mną.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.38.10"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.38.1-22"
+      ]
+    },
+    {
+      "id": "PSA.38.11",
+      "number": 11,
+      "text": "Moi przyjaciele i bliscy trzymają się z dala od mojej rany, a moi krewni stanęli daleko.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.38.11"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.38.1-22"
+      ],
+      "pericope": "Samotność, milczenie i wyznanie grzechu przed PANEM",
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.38.12",
+      "number": 12,
+      "text": "Zastawiają sidła ci, którzy czyhają na moje życie, a szukający mojego nieszczęścia mówią o zgubie i przez cały dzień obmyślają podstępy.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.38.12"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.38.1-22"
+      ]
+    },
+    {
+      "id": "PSA.38.13",
+      "number": 13,
+      "text": "Ja zaś jestem jak głuchy — nie słyszę, i jak niemy, który nie otwiera swoich ust;",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.38.13"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.38.1-22"
+      ]
+    },
+    {
+      "id": "PSA.38.14",
+      "number": 14,
+      "text": "stałem się jak człowiek, który nie słyszy i w którego ustach nie ma odpowiedzi.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.38.14"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.38.1-22"
+      ]
+    },
+    {
+      "id": "PSA.38.15",
+      "number": 15,
+      "text": "Bo w Tobie, PANIE, złożyłem nadzieję — Ty sam odpowiesz, Panie, mój Boże!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.38.15"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa38.negdecha"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.38.1-22"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.38.16",
+      "number": 16,
+      "text": "Powiedziałem bowiem: „Niech się ze mnie nie cieszą; gdy zachwieje się moja noga, wynoszą się nade mnie!”.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.38.16"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.38.1-22"
+      ]
+    },
+    {
+      "id": "PSA.38.17",
+      "number": 17,
+      "text": "Bo jestem bliski upadku, a mój ból jest nieustannie przede mną.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.38.17"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.38.1-22"
+      ]
+    },
+    {
+      "id": "PSA.38.18",
+      "number": 18,
+      "text": "Wyznaję bowiem moją winę, trwożę się z powodu mojego grzechu.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.38.18"
+      ],
+      "variants": [],
+      "studyRefs": [
+        "study.psa38.negdecha"
+      ],
+      "reflectionRefs": [
+        "refl.PSA.38.1-22"
+      ]
+    },
+    {
+      "id": "PSA.38.19",
+      "number": 19,
+      "text": "A moi wrogowie są pełni życia i potężni; rozmnożyli się ci, którzy kłamliwie mnie nienawidzą.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.38.19"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.38.1-22"
+      ]
+    },
+    {
+      "id": "PSA.38.20",
+      "number": 20,
+      "text": "Ci, którzy odpłacają złem za dobro, oskarżają mnie dlatego, że dążę do dobra.",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.38.20"
+      ],
+      "variants": [
+        "variant.PSA.38.20.ketiv_qere"
+      ],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.38.1-22"
+      ],
+      "footnoteRef": 2
+    },
+    {
+      "id": "PSA.38.21",
+      "number": 21,
+      "text": "Nie opuszczaj mnie, PANIE! Mój Boże, nie oddalaj się ode mnie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.38.21"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.38.1-22"
+      ],
+      "paragraphStart": true
+    },
+    {
+      "id": "PSA.38.22",
+      "number": 22,
+      "text": "Pośpiesz mi z pomocą, Panie, moje zbawienie!",
+      "status": "published",
+      "sourceRefs": [
+        "original.PSA.38.22"
+      ],
+      "variants": [],
+      "studyRefs": [],
+      "reflectionRefs": [
+        "refl.PSA.38.1-22"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "original.PSA.38.0",
+      "verseId": "PSA.38.0",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "מִזְמוֹר לְדָוִד לְהַזְכִּיר",
+      "transliteration": "mizmôr lədāwid ləhazkîr",
+      "literalGloss": "psalm/pieśń · do Dawid · do pamiętać",
+      "verificationStatus": "nagłówek masorecki zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.38.1",
+      "verseId": "PSA.38.1",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "יְהוָה אַל בְּקֶצְפְּךָ תוֹכִיחֵנִי וּבַחֲמָתְךָ תְיַסְּרֵנִי",
+      "transliteration": "YHWH ’al bəqeṣpəḵā tôḵîḥēnî ûvaḥămātəḵā təyasərēnî",
+      "literalGloss": "JHWH (PAN) · nie (zakaz) · w gniew/oburzenie · karcić · i w zapalczywość/gniew · pouczyć/skarcić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.38.2",
+      "verseId": "PSA.38.2",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי חִצֶּיךָ נִחֲתוּ בִי וַתִּנְחַת עָלַי יָדֶךָ",
+      "transliteration": "kî ḥiṣêḵā niḥătû vî watinḥat ‘ālay yādeḵā",
+      "literalGloss": "bo/że/gdy · strzała · napinać/zstępować · w · i napinać/zstępować · na/nad · ręka",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.38.3",
+      "verseId": "PSA.38.3",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֵין מְתֹם בִּבְשָׂרִי מִפְּנֵי זַעְמֶךָ אֵין שָׁלוֹם בַּעֲצָמַי מִפְּנֵי חַטָּאתִי",
+      "transliteration": "’ên mətōm bivśārî mipənê za‘meḵā ’ên šālôm ba‘ăṣāmay mipənê ḥaṭātî",
+      "literalGloss": "nie ma · zdrowe miejsce/całość · w ciało · z oblicze/przed · oburzenie/gniew · nie ma · pokój · w kość · z oblicze/przed · grzech",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.38.4",
+      "verseId": "PSA.38.4",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי עֲוֺנֹתַי עָבְרוּ רֹאשִׁי כְּמַשָּׂא כָבֵד יִכְבְּדוּ מִמֶּנִּי",
+      "transliteration": "kî ‘ăwōnōtay ‘āvərû rōšî kəmaśā ḵāvēd yiḵbədû mimenî",
+      "literalGloss": "bo/że/gdy · nieprawość/wina · przechodzić · głowa · jak ciężar/brzemię · ciężki · szanować/czcić/być ciężkim · z/od",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.38.5",
+      "verseId": "PSA.38.5",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "הִבְאִישׁוּ נָמַקּוּ חַבּוּרֹתָי מִפְּנֵי אִוַּלְתִּי",
+      "transliteration": "hiv’îšû nāmaqû ḥabûrōtāy mipənê ’iwaltî",
+      "literalGloss": "cuchnąć/zropieć · ropieć/gnić · rana/siniak · z oblicze/przed · głupota",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.38.6",
+      "verseId": "PSA.38.6",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "נַעֲוֵיתִי שַׁחֹתִי עַד מְאֹד כָּל הַיּוֹם קֹדֵר הִלָּכְתִּי",
+      "transliteration": "na‘ăwêtî šaḥōtî ‘ad mə’ōd kāl hayôm qōdēr hilāḵətî",
+      "literalGloss": "zgarbić się/zgiąć · pochylić się/uniżyć · aż do · bardzo · wszystko/każdy · dzień · chodzić w żałobie · iść/chodzić",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.38.7",
+      "verseId": "PSA.38.7",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי כְסָלַי מָלְאוּ נִקְלֶה וְאֵין מְתֹם בִּבְשָׂרִי",
+      "transliteration": "kî ḵəsālay māləû niqleh wə’ên mətōm bivśārî",
+      "literalGloss": "bo/że/gdy · lędźwie/biodra · napełnić · palący ból/ogień · i nie ma · zdrowe miejsce/całość · w ciało",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.38.8",
+      "verseId": "PSA.38.8",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "נְפוּגוֹתִי וְנִדְכֵּיתִי עַד מְאֹד שָׁאַגְתִּי מִנַּהֲמַת לִבִּי",
+      "transliteration": "nəfûgôtî wənidkêtî ‘ad mə’ōd šā’agtî minahămat libî",
+      "literalGloss": "zdrętwieć/osłabnąć · i zgnębić/skruszyć · aż do · bardzo · ryczeć/jęczeć · z jęk/ryczenie · serce",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.38.9",
+      "verseId": "PSA.38.9",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֲדֹנָי נֶגְדְּךָ כָל תַּאֲוָתִי וְאַנְחָתִי מִמְּךָ לֹא נִסְתָּרָה",
+      "transliteration": "’ădōnāy negdəḵā ḵāl ta’ăwātî wə’anḥātî miməḵā lō nistārâ",
+      "literalGloss": "Pan · przed · wszystko/każdy · pragnienie · i westchnienie/jęk · z/od · nie · ukryć",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.38.10",
+      "verseId": "PSA.38.10",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "לִבִּי סְחַרְחַר עֲזָבַנִי כֹחִי וְאוֹר עֵינַי גַּם הֵם אֵין אִתִּי",
+      "transliteration": "libî səḥarḥar ‘ăzāvanî ḵōḥî wəôr ‘ênay gam hēm ’ên ’itî",
+      "literalGloss": "serce · kołatać/krążyć · opuścić · siła/moc · i światło · oko · także · oni · nie ma · z/u",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.38.11",
+      "verseId": "PSA.38.11",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אֹהֲבַי וְרֵעַי מִנֶּגֶד נִגְעִי יַעֲמֹדוּ וּקְרוֹבַי מֵרָחֹק עָמָדוּ",
+      "transliteration": "’ōhăvay wərē‘ay mineged nig‘î ya‘ămōdû ûqərôvay mērāḥōq ‘āmādû",
+      "literalGloss": "kochać · i bliźni · z przed · cios/plaga · stać · i bliski/krewny · z daleki/z daleka · stać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.38.12",
+      "verseId": "PSA.38.12",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַיְנַקְשׁוּ מְבַקְשֵׁי נַפְשִׁי וְדֹרְשֵׁי רָעָתִי דִּבְּרוּ הַוּוֹת וּמִרְמוֹת כָּל הַיּוֹם יֶהְגּוּ",
+      "transliteration": "waynaqšû məvaqšê nafšî wədōrəšê rā‘ātî dibərû haûôt ûmirmôt kāl hayôm yehgû",
+      "literalGloss": "i usidlić/zastawić sidła · szukać · dusza/życie · i szukać · zło/zły · mówić · zguba/nieprawość · i podstęp · wszystko/każdy · dzień · rozmyślać/wypowiadać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.38.13",
+      "verseId": "PSA.38.13",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וַאֲנִי כְחֵרֵשׁ לֹא אֶשְׁמָע וּכְאִלֵּם לֹא יִפְתַּח פִּיו",
+      "transliteration": "wa’ănî ḵəḥērēš lō ’ešmā‘ ûḵə’ilēm lō yiftaḥ pîw",
+      "literalGloss": "i ja · jak głuchy · nie · słuchać/słyszeć · i jak niemy · nie · otworzyć · usta",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.38.14",
+      "verseId": "PSA.38.14",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וָאֱהִי כְּאִישׁ אֲשֶׁר לֹא שֹׁמֵעַ וְאֵין בְּפִיו תּוֹכָחוֹת",
+      "transliteration": "wā’ĕhî kə’îš ’ăšer lō šōmēa‘ wə’ên bəfîw tôḵāḥôt",
+      "literalGloss": "i być/stać się · jak mąż/człowiek · który/że · nie · słuchać/słyszeć · i nie ma · w usta · napomnienie/kara",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.38.15",
+      "verseId": "PSA.38.15",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי לְךָ יְהוָה הוֹחָלְתִּי אַתָּה תַעֲנֶה אֲדֹנָי אֱלֹהָי",
+      "transliteration": "kî ləḵā YHWH hôḥālətî ’atâ ta‘ăneh ’ădōnāy ’ĕlōhāy",
+      "literalGloss": "bo/że/gdy · do · JHWH (PAN) · pokładać nadzieję/czekać · ty · odpowiadać · Pan · Bóg",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.38.16",
+      "verseId": "PSA.38.16",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי אָמַרְתִּי פֶּן יִשְׂמְחוּ לִי בְּמוֹט רַגְלִי עָלַי הִגְדִּילוּ",
+      "transliteration": "kî ’āmartî pen yiśməḥû lî bəmôṭ raglî ‘ālay higdîlû",
+      "literalGloss": "bo/że/gdy · mówić/rzec · aby nie · radować się/cieszyć · do · w zachwiać się · noga · na/nad · wywyższać/uwielbiać",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.38.17",
+      "verseId": "PSA.38.17",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי אֲנִי לְצֶלַע נָכוֹן וּמַכְאוֹבִי נֶגְדִּי תָמִיד",
+      "transliteration": "kî ’ănî ləṣela‘ nāḵôn ûmaḵôvî negdî tāmîd",
+      "literalGloss": "bo/że/gdy · ja · do upadek/potknięcie · przygotować/utwierdzić · i ból/cierpienie · przed · nieustannie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.38.18",
+      "verseId": "PSA.38.18",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "כִּי עֲוֺנִי אַגִּיד אֶדְאַג מֵחַטָּאתִי",
+      "transliteration": "kî ‘ăwōnî ’agîd ’ed’ag mēḥaṭātî",
+      "literalGloss": "bo/że/gdy · nieprawość/wina · oznajmić · trwożyć się/martwić · z grzech",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.38.19",
+      "verseId": "PSA.38.19",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וְאֹיְבַי חַיִּים עָצֵמוּ וְרַבּוּ שֹׂנְאַי שָׁקֶר",
+      "transliteration": "wə’ōyəvay ḥayîm ‘āṣēmû wərabû śōnə’ay šāqer",
+      "literalGloss": "i wróg · żywy/życie · być licznym/silnym · i być licznym · nienawidzić · kłamstwo",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.38.20",
+      "verseId": "PSA.38.20",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "וּמְשַׁלְּמֵי רָעָה תַּחַת טוֹבָה יִשְׂטְנוּנִי תַּחַת רָדְפִי טוֹב",
+      "transliteration": "ûməšaləmê rā‘â taḥat ṭôvâ yiśṭənûnî taḥat rādəfî ṭôv",
+      "literalGloss": "i oddać/zapłacić · zło/zły · pod/zamiast · dobry · oskarżać/być przeciwnikiem · pod/zamiast · ścigać · dobry",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb; Ketiv רדופי / Qere רָדְפִי)"
+    },
+    {
+      "id": "original.PSA.38.21",
+      "verseId": "PSA.38.21",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "אַל תַּעַזְבֵנִי יְהוָה אֱלֹהַי אַל תִּרְחַק מִמֶּנִּי",
+      "transliteration": "’al ta‘azvēnî YHWH ’ĕlōhay ’al tirḥaq mimenî",
+      "literalGloss": "nie (zakaz) · opuścić · JHWH (PAN) · Bóg · nie (zakaz) · oddalić się · z/od",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    },
+    {
+      "id": "original.PSA.38.22",
+      "verseId": "PSA.38.22",
+      "language": "he",
+      "direction": "rtl",
+      "hebrewFocus": "חוּשָׁה לְעֶזְרָתִי אֲדֹנָי תְּשׁוּעָתִי",
+      "transliteration": "ḥûšâ lə‘ezrātî ’ădōnāy təšû‘ātî",
+      "literalGloss": "pośpieszyć się · do pomoc/ratunek · Pan · wybawienie/zbawienie",
+      "verificationStatus": "zweryfikowany z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.psa38.negdecha",
+      "term": "אֲדֹנָי נֶגְדְּךָ כָל־תַּאֲוָתִי (’Ăḏōnāy negdəḵā ḵol-ta’ăwāṯî)",
+      "verseRefs": [
+        "PSA.38.9",
+        "PSA.38.15",
+        "PSA.38.18"
+      ],
+      "summary": "Psalm 38 używa wszystkich trzech imion Bożych: PAN (YHWH, w. 1, 15, 21), Pan (Adonai, w. 9, 15, 22) i Bóg (Elohim, w. 15, 21). Wśród fizycznego cierpienia i winy psalmista nie broni się przed ludźmi (w. 13–14), lecz powierza swoją sprawę i wyznanie Bogu.",
+      "status": "zweryfikowane z WLC / OSHB (openscriptures/morphhb)"
+    }
+  ],
+  "variants": [
+    {
+      "id": "variant.PSA.38.20.ketiv_qere",
+      "verseId": "PSA.38.20",
+      "title": "Ps 38,20 (MT 38,21): WLC Ketiv רדופי vs Qere רָדְפִי",
+      "note": "W openscriptures/morphhb WLC oznaczono Ketiv רדופי (z pełnym zapisem waw) i Qere רָדְפִי (bezokolicznik konstrukcyjny z zaimkiem 1. os.: „ponieważ dążę do dobra”). Oba zapisy prowadzą do tego samego sensu; przekład podąża za Qere."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.38.1-22",
+      "verseRange": "1–22",
+      "label": "Rozważanie osobiste (odrębne od tekstu natchnionego)",
+      "question": "Czy w chwilach słabości i wstydu pamiętasz, że zanim zdążysz wypowiedzieć wszystkie słowa, „przed Panem jest całe Twoje pragnienie i westchnienie”?",
+      "guidance": "Psalm 38 uczy głębokiej pokory: nie usprawiedliwia grzechu, nie zamyka się też w rozpaczy, lecz woła wprost do Boga, który jest ratunkiem i zbawieniem.",
+      "prayerFocus": "PANIE, mój Boże, przed Tobą jest każde moje westchnienie. Przebacz moją winę, nie oddalaj się ode mnie i pośpiesz mi z pomocą."
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn.1",
+      "number": 1,
+      "verseId": "PSA.38.1",
+      "text": "Nagłówek masorecki: „Psalm Dawida. Na przypomnienie” (hebr. לְהַזְכִּיר — przypomnienie przed Bogiem w ofierze lub modlitwie błagalnej; por. Ps 70,1). Trzeci z tradycyjnych psalmów pokutnych."
+    },
+    {
+      "id": "fn.2",
+      "number": 2,
+      "verseId": "PSA.38.20",
+      "text": "W tekście masoreckim WLC występuje tu Ketiv/Qere: Ketiv רדופי vs Qere רָדְפִי (rāḏəfî, „moje dążenie / ponieważ dążę do dobra”); przekład oddaje formę Qere."
+    }
+  ]
+}

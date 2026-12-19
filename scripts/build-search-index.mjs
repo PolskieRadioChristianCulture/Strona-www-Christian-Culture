@@ -514,8 +514,8 @@ const CORE_PROJECTS = [
     title: "Biblia Christian Culture (BCC) — Osobisty przekład Pisma Świętego",
     category: "Biblia i formacja",
     url: "https://polskieradio.cc/biblia-christian-culture/",
-    description: "Nowy, czytelny przekład Pisma Świętego z języków oryginalnych (SBLGNT) z czterema warstwami lektury: Przekład, Oryginał grecki, Głębia (przypisy i warianty tekstowe) oraz Osobiście, a także darmowe wydania PDF, EPUB i TXT.",
-    tags: ["biblia christian culture", "bcc", "przekład biblii", "nowy testament", "sblgnt", "greka", "ewangelia jana", "1 list jana", "epub", "pdf", "pismo święte", "czytnik biblii"],
+    description: "Nowy, czytelny przekład Pisma Świętego z języków oryginalnych (hebrajski WLC/OSHB oraz grecki SBLGNT) z czterema warstwami lektury: Przekład, Oryginał, Głębia (przypisy i warianty tekstowe) oraz Osobiście, a także darmowe wydania PDF, EPUB 3 i TXT.",
+    tags: ["biblia christian culture", "bcc", "przekład biblii", "stary testament", "nowy testament", "wlc", "hebrajski", "sblgnt", "greka", "księga psalmów", "psalmy 1-41", "ewangelia jana", "1 list jana", "epub", "pdf", "pismo święte", "czytnik biblii"],
     featured: true
   },
   {
@@ -535,11 +535,19 @@ const CORE_PROJECTS = [
     featured: true
   },
   {
-    title: "Księga Psalmów 1–13 — Biblia Christian Culture",
+    title: "Księga Psalmów 1–41 (Księga I Psałterza) — Biblia Christian Culture",
     category: "Biblia i formacja",
     url: "https://polskieradio.cc/biblia-christian-culture/psalmy/",
-    description: "Nowy przekład Psalmów 1–13 w Biblii Christian Culture z oryginalnym tekstem hebrajskim, przypisami filologicznymi, kontekstem historycznym i warstwą modlitewną (dostępne także pod skrótem /CzytamBiblię).",
-    tags: ["księga psalmów", "psalmy", "psalm 1", "psalm 2", "psalm 3", "psalm 4", "psalm 5", "psalm 6", "psalm 7", "psalm 8", "psalm 9", "psalm 10", "psalm 11", "psalm 12", "psalm 13", "biblia christian culture", "bcc", "czytambiblię", "stary testament", "hebrajski"],
+    description: "Pełna Księga Pierwsza Psałterza (Psalmy 1–41, 616 wersetów) w przekładzie Biblia Christian Culture z oficjalnego hebrajskiego WLC/OSHB (RTL), 100% polskimi glosami, aparatem Ketiv/Qere, przypisami, warstwą modlitewną oraz darmowymi wydaniami PDF, EPUB 3 i TXT.",
+    tags: [
+      "księga psalmów", "psalmy", "psalmy 1-41", "księga pierwsza psałterza", "psałterz",
+      "psalm 1", "psalm 2", "psalm 8", "psalm 14", "psalm 16", "psalm 18", "psalm 19",
+      "psalm 22", "psalm 23", "psalm 24", "psalm 25", "psalm 27", "psalm 29", "psalm 30",
+      "psalm 31", "psalm 32", "psalm 33", "psalm 34", "psalm 35", "psalm 36", "psalm 37",
+      "psalm 38", "psalm 39", "psalm 40", "psalm 41",
+      "pan jest moim pasterzem", "biblia christian culture", "bcc", "czytambiblię",
+      "stary testament", "hebrajski", "wlc", "epub", "pdf"
+    ],
     featured: true
   },
   {
@@ -1704,7 +1712,7 @@ function loadEcosystemRecentUpdates() {
       category: 'Biblia i formacja',
       url: 'https://polskieradio.cc/biblia-christian-culture/',
       description: 'Współczesny polski przekład Pisma Świętego z hebrajskiego i greckiego z czterema warstwami lektury, oryginałem i wydaniami PDF/EPUB/TXT.',
-      tags: ['biblia christian culture', 'bcc', 'ewangelia jana', '1 list jana', 'przekład', 'epub', 'pdf'],
+      tags: ['biblia christian culture', 'bcc', 'księga psalmów', 'psalmy 1-41', 'ewangelia jana', '1 list jana', 'przekład', 'epub', 'pdf'],
       featured: true
     },
     {
