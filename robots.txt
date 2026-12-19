@@ -1,11 +1,14 @@
 # 🤖 ROBOTS.TXT — CHRISTIAN CULTURE & LUMINA ECOSYSTEM
 # Standard: CCN Global SEO & AI Search 2026 v1.0
 # Primary Host: https://polskieradio.cc
-# LUMINA: kanoniczny adres /lumina jest dozwolony; /mess i /randka przekierowują 301 do /lumina, /tablica 301 do /lumina-tablica (nie blokować przekierowań).
+# LUMINA: kanoniczny adres /lumina jest dozwolony; /mess i /randka przekierowują 301 do /lumina (nie blokować przekierowań).
+# TABLICA: kanoniczny adres /Tablica (Tablica Christian Culture, cały ekosystem w jednym miejscu) jest jawnie dozwolony;
+# /tablica przekierowuje do /Tablica, a dawne linki /tablica?post=... do /lumina-tablica (nie blokować przekierowań).
 
 User-agent: *
 Allow: /
 Allow: /lumina
+Allow: /Tablica
 Disallow: /admin/
 Disallow: /mission-control/
 Disallow: /config/
@@ -27,6 +30,7 @@ Disallow: /*?query=*
 # OAI-SearchBot i boty wyszukujące traktowane odrębnie od botów treningowych (Sekcja 6)
 User-agent: OAI-SearchBot
 Allow: /
+Allow: /Tablica
 Disallow: /admin/
 Disallow: /mission-control/
 Disallow: /api/organizer/
@@ -36,6 +40,7 @@ Disallow: /lumina-profile
 
 User-agent: ChatGPT-User
 Allow: /
+Allow: /Tablica
 Disallow: /admin/
 Disallow: /mission-control/
 Disallow: /api/organizer/
@@ -43,6 +48,7 @@ Disallow: /organizer/private-assets/
 
 User-agent: PerplexityBot
 Allow: /
+Allow: /Tablica
 Disallow: /admin/
 Disallow: /mission-control/
 Disallow: /api/organizer/
@@ -50,6 +56,7 @@ Disallow: /organizer/private-assets/
 
 User-agent: Perplexity-User
 Allow: /
+Allow: /Tablica
 Disallow: /admin/
 Disallow: /mission-control/
 Disallow: /api/organizer/
@@ -57,6 +64,7 @@ Disallow: /organizer/private-assets/
 
 User-agent: Claude-SearchBot
 Allow: /
+Allow: /Tablica
 Disallow: /admin/
 Disallow: /mission-control/
 Disallow: /api/organizer/
@@ -64,6 +72,7 @@ Disallow: /organizer/private-assets/
 
 User-agent: Claude-User
 Allow: /
+Allow: /Tablica
 Disallow: /admin/
 Disallow: /mission-control/
 Disallow: /api/organizer/
@@ -71,6 +80,7 @@ Disallow: /organizer/private-assets/
 
 User-agent: DuckAssistBot
 Allow: /
+Allow: /Tablica
 Disallow: /admin/
 Disallow: /mission-control/
 Disallow: /api/organizer/
@@ -78,6 +88,7 @@ Disallow: /organizer/private-assets/
 
 User-agent: MistralAI-User
 Allow: /
+Allow: /Tablica
 Disallow: /admin/
 Disallow: /mission-control/
 Disallow: /api/organizer/
@@ -85,6 +96,7 @@ Disallow: /organizer/private-assets/
 
 User-agent: Meta-ExternalAgent
 Allow: /
+Allow: /Tablica
 Disallow: /admin/
 Disallow: /mission-control/
 Disallow: /api/organizer/
@@ -92,6 +104,7 @@ Disallow: /organizer/private-assets/
 
 User-agent: Applebot
 Allow: /
+Allow: /Tablica
 Disallow: /admin/
 Disallow: /api/organizer/
 Disallow: /organizer/private-assets/
@@ -99,6 +112,7 @@ Disallow: /organizer/private-assets/
 User-agent: Googlebot
 Allow: /
 Allow: /lumina
+Allow: /Tablica
 Disallow: /admin/
 Disallow: /api/organizer/
 Disallow: /organizer/private-assets/
@@ -110,6 +124,7 @@ Allow: /sitemaps/news-google.xml
 User-agent: Bingbot
 Allow: /
 Allow: /lumina
+Allow: /Tablica
 Disallow: /admin/
 Disallow: /api/organizer/
 Disallow: /organizer/private-assets/
@@ -159,6 +174,7 @@ Sitemap: https://polskieradio.cc/sitemaps/bcc.xml
 Sitemap: https://polskieradio.cc/sitemaps/muzyka.xml
 Sitemap: https://polskieradio.cc/sitemaps/video.xml
 Sitemap: https://polskieradio.cc/sitemaps/pages.xml
+Sitemap: https://polskieradio.cc/sitemaps/tablica.xml
 Sitemap: https://polskieradio.cc/sitemaps/en.xml
 Sitemap: https://polskieradio.cc/sitemaps/sklep.xml
 
