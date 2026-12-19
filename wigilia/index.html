@@ -41,16 +41,17 @@
   ::selection{background:var(--orange);color:#000}
 
   /* ---------- hero: czyste, puste, bez napisów; pełne 16:9 bez ucinania ---------- */
-  .hero{position:relative;background:var(--bg);overflow:hidden;line-height:0}
+  .hero{position:relative;background:#000;overflow:hidden;line-height:0;margin-bottom:-1px}
   .hero img{
     width:100%;height:auto;aspect-ratio:16/9;
     object-fit:contain;object-position:center;background:#000;
   }
   /* miękkie przejście dolnej krawędzi grafiki w czerń strony, bez twardej linii */
+  /* przejście odwrócone: czerń grafiki przechodzi w czystą czerń tła, bez szwu i bez pomarańczowego pasa */
   .hero::after{
-    content:"";position:absolute;left:0;right:0;bottom:0;height:18%;
+    content:"";position:absolute;left:0;right:0;bottom:-1px;height:24%;
     pointer-events:none;
-    background:linear-gradient(to bottom,rgba(5,5,5,0) 0%,rgba(5,5,5,.55) 58%,var(--bg) 100%);
+    background:linear-gradient(to bottom,rgba(0,0,0,0) 0%,rgba(0,0,0,.65) 62%,#000 100%);
   }
   @media (min-width:900px){.hero img{max-height:82vh}}
 
@@ -58,11 +59,14 @@
   .wrap-wide{max-width:1120px;margin:0 auto;padding:0 20px}
 
   /* ---------- nagłówek pod hero ---------- */
-  .intro{position:relative;text-align:center;padding:34px 0 8px;overflow:hidden}
+    .intro{position:relative;text-align:center;padding:34px 0 8px;overflow:hidden;
+    /* tło zaczyna się czystą czernią grafiki, dopiero niżej miękka pomarańczowa poświata i powrót w czerń */
+    background:linear-gradient(to bottom,#000 0,#000 300px,rgba(255,122,0,.07) 560px,rgba(255,122,0,.03) 760px,var(--bg) 1040px);
+  }
   .intro::before{
     content:"";position:absolute;inset:0;pointer-events:none;
     background:
-      radial-gradient(560px 300px at 50% -60px,rgba(255,122,0,.22),transparent 70%),
+      radial-gradient(640px 340px at 50% 560px,rgba(255,122,0,.16),transparent 70%),
       radial-gradient(2px 2px at 12% 22%,rgba(255,196,120,.9),transparent 100%),
       radial-gradient(1.6px 1.6px at 86% 16%,rgba(255,196,120,.8),transparent 100%),
       radial-gradient(1.8px 1.8px at 72% 62%,rgba(255,170,80,.7),transparent 100%),
@@ -95,12 +99,15 @@
     font-family:"Archivo",system-ui,sans-serif;font-weight:800;
     font-size:clamp(22px,5.4vw,34px);margin-top:26px;line-height:1.25;
   }
-  .slogan .o{color:var(--orange)}
+  .slogan .o{color:var(--orange);display:block}
+  .slogan .w{display:block}
   .hook{
     margin:34px auto 0;max-width:700px;
     font-size:clamp(20px,4.6vw,27px);font-weight:700;line-height:1.4;
   }
-  .hook .o{color:var(--orange2)}
+  .hook .o{color:var(--orange2);display:block}
+  .hook .w{display:block}
+  .subhook .w{display:block}
   .subhook{
     margin:16px auto 0;max-width:680px;color:var(--muted);
     font-size:clamp(17px,4vw,20px);
@@ -414,10 +421,10 @@
   <div class="wrap">
     <p class="brand">Christian Culture</p>
     <h1>Na Wigilię zaproś <span class="glow">Jezusa</span></h1>
-    <p class="slogan">Urodziny bez Solenizanta <span class="o">są do bani</span></p>
+    <p class="slogan"><span class="w">Urodziny bez Solenizanta</span> <span class="o">są do bani</span></p>
 
-    <p class="hook">Zostawiłeś puste miejsce przy stole. <span class="o">A co z Twoim życiem?</span></p>
-    <p class="subhook"><strong>Jezus nie wpadł na jedną kolację — On przyszedł po Ciebie.</strong></p>
+    <p class="hook"><span class="w">Zostawiłeś puste miejsce przy stole.</span> <span class="o">A co z Twoim życiem?</span></p>
+    <p class="subhook"><strong><span class="w">Jezus nie wpadł na jedną kolację —</span> <span class="w">On przyszedł po Ciebie.</span></strong></p>
     <p class="lead">Jezus nie urodził się po to, by wpaść raz w roku na kolację. Przyszedł na świat, umarł za Twoje grzechy i zmartwychwstał, by stać się Twoim Panem i Zbawicielem każdego dnia.</p>
 
     <figure class="verse">
