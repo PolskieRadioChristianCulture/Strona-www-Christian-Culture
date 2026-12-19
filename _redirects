@@ -373,8 +373,9 @@
 /filmy /vod 200
 /login /lumina-login 200
 /zaloguj /lumina-login 200
-/tablica /lumina-tablica 301
-/tablica/ /lumina-tablica 301
+/tablica /Tablica 301
+/tablica/ /Tablica 301
+/Tablica/ /Tablica 301
 /rolki /lumina-shorts 200
 /shorts /lumina-shorts 200
 /profil /lumina-profile 200
