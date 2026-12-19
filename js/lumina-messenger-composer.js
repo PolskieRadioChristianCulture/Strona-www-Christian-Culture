@@ -776,7 +776,7 @@
                 if (previewBox) previewBox.style.display = 'block';
 
                 if (parsed.mode === 'image') {
-                    if (iframe) { iframe.style.display = 'none'; iframe.src = ''; }
+                    if (iframe) { iframe.style.display = 'none'; iframe.src = 'about:blank'; }
                     if (img) { img.style.display = 'block'; img.src = parsed.directImgUrl; }
                 } else {
                     if (img) { img.style.display = 'none'; img.src = ''; }

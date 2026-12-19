@@ -7572,7 +7572,7 @@
                 if (previewBox) previewBox.style.display = 'block';
 
                 if (gdrivePublishMode === 'image') {
-                    if (iframe) { iframe.style.display = 'none'; iframe.src = ''; }
+                    if (iframe) { iframe.style.display = 'none'; iframe.src = 'about:blank'; }
                     if (img) { img.style.display = 'block'; img.src = parsed.directImgUrl; }
                 } else {
                     if (img) { img.style.display = 'none'; img.src = ''; }
@@ -11849,7 +11849,7 @@ window.addEventListener('lumina-auth-state', (e) => {
             </div>
             
             <div style="position:relative; width:100%; aspect-ratio:16/9; max-height:220px; background:#000;">
-                <iframe id="gdrivePreviewIframe" src="" title="Podgląd pliku" style="width:100%; height:100%; border:none; display:none;"></iframe>
+                <iframe id="gdrivePreviewIframe" src="about:blank" title="Podgląd pliku" style="width:100%; height:100%; border:none; display:none;"></iframe>
                 <img id="gdrivePreviewImg" src="" alt="Podgląd grafiki" style="width:100%; height:100%; object-fit:contain; display:none;">
             </div>
 
