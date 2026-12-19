@@ -183,6 +183,21 @@
   };
 
   function bindAll() {
+    // Fallback logo dla brakujących / wygasłych miniatur (powiadomienia, awatary, relacje, posty)
+    var FALLBACK_LOGO = '/images/cc-globe-flame-logo.png';
+    function applyImgFallback(img) {
+      if (!img || img.tagName !== 'IMG' || img.dataset.ccFallback === '1') return;
+      if (!img.closest('.notif-pop, .post .avatar, .composer-avatar, .story-card, .post .media, .comment .avatar')) return;
+      img.dataset.ccFallback = '1';
+      img.src = FALLBACK_LOGO;
+    }
+    document.addEventListener('error', function (e) {
+      if (e && e.target && e.target.tagName === 'IMG') applyImgFallback(e.target);
+    }, true);
+    document.querySelectorAll('.notif-pop img, .post .avatar img, .story-card img, .post .media img').forEach(function (img) {
+      if (img.complete && img.naturalWidth === 0) applyImgFallback(img);
+    });
+
     var postsEl = document.getElementById('posts');
     var bellBtn = document.getElementById('bellBtn');
     var notifPop = document.getElementById('notifPop');

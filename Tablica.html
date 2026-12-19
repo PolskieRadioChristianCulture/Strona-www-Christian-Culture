@@ -2018,39 +2018,71 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
   window.addEventListener('lumina-auth-state', function(){ syncMyUserState(); });
 })();
 </script>
-<script src="/js/tablica-full-features.js?v=20261219_tablicafull" defer></script>
+<script src="/js/tablica-full-features.js?v=20261219_tablicapolish" defer></script>
 <script src="/components/cc-global-chat-button.js?v=20261218_perf3" defer></script>
 <script>
 (function(){
   var setting = false;
+  var rafId = 0;
   function posFab(){
-    var w = document.getElementById('ccGlobalChatFab');
-    if(!w || setting) return;
+    if(setting) return;
     setting = true;
     try{
-      if(window.innerWidth <= 900){
-        var b = document.body.classList.contains('mp-closed') ? '74px' : '162px';
-        w.style.setProperty('bottom', b, 'important');
-        w.style.setProperty('right', '12px', 'important');
-        w.style.setProperty('left', 'auto', 'important');
-        w.style.setProperty('top', 'auto', 'important');
-      } else {
-        w.style.setProperty('bottom', '22px', 'important');
-        w.style.setProperty('right', '22px', 'important');
+      var isMob = window.innerWidth <= 900;
+      var closed = document.body.classList.contains('mp-closed');
+      var w = document.getElementById('ccGlobalChatFab');
+      if(w){
+        if(isMob){
+          w.style.setProperty('bottom', closed ? '74px' : '162px', 'important');
+          w.style.setProperty('right', '12px', 'important');
+          w.style.setProperty('left', 'auto', 'important');
+          w.style.setProperty('top', 'auto', 'important');
+        } else {
+          w.style.setProperty('bottom', '22px', 'important');
+          w.style.setProperty('right', '22px', 'important');
+        }
+      }
+      var btt = document.getElementById('backToTopBtn');
+      if(btt){
+        if(isMob){
+          btt.style.setProperty('bottom', closed ? '136px' : '224px', 'important');
+          btt.style.setProperty('right', '13px', 'important');
+          btt.style.setProperty('left', 'auto', 'important');
+          btt.style.setProperty('top', 'auto', 'important');
+        } else {
+          btt.style.setProperty('bottom', '90px', 'important');
+          btt.style.setProperty('right', '26px', 'important');
+        }
+      }
+      var edge = document.getElementById('ccEdgePlusBtn');
+      if(edge && isMob){
+        edge.style.setProperty('bottom', closed ? '74px' : '162px', 'important');
       }
     } finally {
       setTimeout(function(){ setting = false; }, 0);
     }
   }
-  window.addEventListener('resize', posFab, {passive:true});
+  function schedulePos(){
+    if(rafId) return;
+    rafId = requestAnimationFrame(function(){ rafId = 0; posFab(); });
+  }
+  window.addEventListener('resize', schedulePos, {passive:true});
+  window.addEventListener('scroll', schedulePos, {passive:true});
   window.addEventListener('load', posFab, {passive:true});
-  var attrObs = new MutationObserver(posFab);
+  var attrObs = new MutationObserver(schedulePos);
+  var watched = new WeakSet();
+  function watchEl(el){
+    if(!el || watched.has(el)) return;
+    watched.add(el);
+    attrObs.observe(el, { attributes: true, attributeFilter: ['style', 'class'] });
+  }
   var bodyObs = new MutationObserver(function(){
     var w = document.getElementById('ccGlobalChatFab');
-    if(w){
+    var btt = document.getElementById('backToTopBtn');
+    var edge = document.getElementById('ccEdgePlusBtn');
+    if(w || btt || edge){
       posFab();
-      attrObs.observe(w, { attributes: true, attributeFilter: ['style', 'class'] });
-      bodyObs.disconnect();
+      watchEl(w); watchEl(btt); watchEl(edge);
     }
   });
   bodyObs.observe(document.body, { childList: true });
@@ -2058,6 +2090,7 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
   if(mpClose) mpClose.addEventListener('click', function(){ setTimeout(posFab, 10); });
   setTimeout(posFab, 250);
   setTimeout(posFab, 900);
+  setTimeout(posFab, 1800);
 })();
 </script>
 </body>
