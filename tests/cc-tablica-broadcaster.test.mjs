@@ -14,7 +14,10 @@ import {
   resolveTablicaImageUrl,
   formatTablicaPost,
   publishEcosystemItemToTablica,
-  saveTablicaState
+  saveTablicaState,
+  appendItemToTablicaFeed,
+  loadTablicaFeed,
+  mapBroadcasterCategoryToTablicaFilter
 } from '../scripts/publish-ecosystem-to-tablica.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -197,5 +200,87 @@ test('Tablica LUMINA: blokada przyszłych dat (Date-Lock) oraz bezpieczny tryb d
     if (fs.existsSync(tempStatePath)) {
       fs.unlinkSync(tempStatePath);
     }
+  }
+});
+
+test('Tablica /Tablica: dynamiczny feed data/tablica-feed.json, zachowanie 11 wpisów i brak base64 w Tablica.html', async () => {
+  const html = fs.readFileSync(path.join(ROOT_CC, 'Tablica.html'), 'utf8');
+  assert.equal(/data:image\/[a-zA-Z0-9+.-]+;base64,/.test(html), false, 'Tablica.html nie może zawierać grafik base64');
+  assert.ok(html.includes('/data/tablica-feed.json'), 'Tablica.html musi ładować /data/tablica-feed.json');
+  assert.ok(Buffer.byteLength(html, 'utf8') < 100 * 1024, 'Tablica.html musi być lekki (<100 KB)');
+
+  const liveFeed = loadTablicaFeed(path.join(ROOT_CC, 'data', 'tablica-feed.json'));
+  assert.equal(liveFeed.items.length, 11, 'data/tablica-feed.json musi zachować wszystkie 11 obecnych wpisów');
+  assert.equal(liveFeed.items[0].id, 'post-podziekowania');
+  assert.equal(liveFeed.items[0].pinned, true);
+
+  for (const item of liveFeed.items) {
+    assert.equal(item.preserved, true, `Wpis ${item.id} powinien mieć flagę preserved`);
+    if (item.media && typeof item.media.img === 'string' && item.media.img.startsWith('/images/tablica/')) {
+      const assetPath = path.join(ROOT_CC, item.media.img.replace(/^\//, ''));
+      assert.equal(fs.existsSync(assetPath), true, `Brak pliku grafiki: ${item.media.img}`);
+    }
+  }
+
+  assert.equal(mapBroadcasterCategoryToTablicaFilter('verse', {}), 'biblia');
+  assert.equal(mapBroadcasterCategoryToTablicaFilter('vod', {}), 'live');
+  assert.equal(mapBroadcasterCategoryToTablicaFilter('news', {}), 'akademia');
+  assert.equal(mapBroadcasterCategoryToTablicaFilter('profile', {}), 'swiadectwa');
+
+  const tempFeedPath = path.join(os.tmpdir(), `cc_tablica_feed_test_${Date.now()}.json`);
+  const tempStatePath = path.join(os.tmpdir(), `cc_tablica_state_feed_${Date.now()}.json`);
+  try {
+    fs.copyFileSync(path.join(ROOT_CC, 'data', 'tablica-feed.json'), tempFeedPath);
+
+    const dryFeed = appendItemToTablicaFeed(
+      {
+        title: 'Testowy news dry-run',
+        url: 'https://polskieradio.cc/news/test-dry-run/',
+        category: 'news',
+        summary: '<b>Krótki opis</b> testowy.'
+      },
+      { feedPath: tempFeedPath, dryRun: true, voice: TABLICA_VOICES[0] }
+    );
+    assert.equal(dryFeed.ok, true);
+    assert.equal(dryFeed.dryRun, true);
+    assert.equal(loadTablicaFeed(tempFeedPath).items.length, 11, 'dryRun nie może zapisywać feedu');
+
+    const added = await publishEcosystemItemToTablica(
+      {
+        title: 'Nowy artykuł testowy',
+        url: 'https://polskieradio.cc/news/nowy-artykul-testowy/?utm_source=test',
+        category: 'news',
+        summary: 'Opis bez HTML.'
+      },
+      {
+        feedOnly: true,
+        feedPath: tempFeedPath,
+        statePath: tempStatePath,
+        imagePath: path.join(ROOT_CC, 'avatar_christian_culture_hq_2026.jpg')
+      }
+    );
+    assert.equal(added.ok, true);
+    assert.equal(added.feedOnly, true);
+
+    const updated = loadTablicaFeed(tempFeedPath);
+    assert.equal(updated.items.length, 12);
+    assert.equal(updated.items[0].id, 'post-podziekowania', 'Przypięty post musi pozostać pierwszy');
+    assert.equal(updated.items[1].sourceUrl, 'https://polskieradio.cc/news/nowy-artykul-testowy?utm_source=test', 'Brak ukośnika przed ?');
+    assert.equal(updated.items[1].body.includes('<'), false, 'Treść feedu powinna być czystym tekstem');
+
+    const dup = appendItemToTablicaFeed(
+      {
+        title: 'Ten sam artykuł ponownie',
+        url: 'https://polskieradio.cc/news/nowy-artykul-testowy?utm_source=test',
+        category: 'news'
+      },
+      { feedPath: tempFeedPath, voice: TABLICA_VOICES[1] }
+    );
+    assert.equal(dup.skipped, true);
+    assert.equal(dup.reason, 'duplicate_feed_item');
+    assert.equal(loadTablicaFeed(tempFeedPath).items.length, 12);
+  } finally {
+    if (fs.existsSync(tempFeedPath)) fs.unlinkSync(tempFeedPath);
+    if (fs.existsSync(tempStatePath)) fs.unlinkSync(tempStatePath);
   }
 });

@@ -27,7 +27,9 @@ const __dirname = path.dirname(__filename);
 const ROOT_CC = path.resolve(__dirname, '..');
 const WEKTOR_ROOT = path.resolve(ROOT_CC, '..', 'Wektor1_VideoFactory');
 const DEFAULT_STATE_PATH = path.join(WEKTOR_ROOT, 'data', 'tablica_broadcaster_state.json');
+const DEFAULT_FEED_PATH = path.join(ROOT_CC, 'data', 'tablica-feed.json');
 const DEFAULT_DEDUP_HOURS = 12;
+const DEFAULT_MAX_FEED_ITEMS = 200;
 
 export const TABLICA_VOICES = Object.freeze([
   Object.freeze({
@@ -478,6 +480,222 @@ async function isRecentlyPublishedInFirestore(db, normalizedUrl, dedupHours) {
   return false;
 }
 
+export function mapBroadcasterCategoryToTablicaFilter(sourceCategory, item = {}) {
+  const cat = normalizeCategory(sourceCategory);
+  const haystack = `${item.title || ''} ${item.url || ''} ${item.category || ''}`.toLowerCase();
+  if (cat === 'verse') return 'biblia';
+  if (cat === 'music' && /biblia|psalm|ewangel|nowy-testament|stary-testament/.test(haystack)) return 'biblia';
+  if (cat === 'book' && /biblia|psalm|ewangel/.test(haystack)) return 'biblia';
+  if (cat === 'vod' || cat === 'music') return 'live';
+  if (cat === 'profile') return 'swiadectwa';
+  if (cat === 'course' || cat === 'help' || cat === 'news' || cat === 'book') return 'akademia';
+  return 'wszystko';
+}
+
+function getBadgeForSourceCategory(sourceCategory) {
+  switch (normalizeCategory(sourceCategory)) {
+    case 'news': return { badge: 'CCN NEWS', badgeVariant: 'orange' };
+    case 'verse': return { badge: 'WERSET DNIA', badgeVariant: 'orange' };
+    case 'book': return { badge: 'BIBLIOTEKA', badgeVariant: 'default' };
+    case 'music': return { badge: 'AUDIO CC', badgeVariant: 'live' };
+    case 'course': return { badge: 'AKADEMIA CC', badgeVariant: 'default' };
+    case 'vod': return { badge: 'KINO VOD', badgeVariant: 'orange' };
+    case 'help': return { badge: 'CC POMOC', badgeVariant: 'default' };
+    case 'profile': return { badge: 'SPOŁECZNOŚĆ', badgeVariant: 'orange' };
+    default: return { badge: 'NOWOŚĆ CC', badgeVariant: 'default' };
+  }
+}
+
+function slugifyFeedId(raw) {
+  const base = String(raw || '')
+    .toLowerCase()
+    .replace(/^https?:\/\/[^/]+/i, '')
+    .replace(/[?#].*$/, '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 64);
+  return base ? `post-${base}` : `post-${Date.now()}`;
+}
+
+export function cleanCanonicalUrlForTablica(rawUrl) {
+  if (!rawUrl || typeof rawUrl !== 'string') return 'https://polskieradio.cc/Tablica';
+  const trimmed = rawUrl.trim();
+  const abs = trimmed.startsWith('/') ? `https://polskieradio.cc${trimmed}` : trimmed;
+  try {
+    const parsed = new URL(abs);
+    parsed.hash = '';
+    const cleanPath = parsed.pathname.replace(/\/+$/, '') || '/';
+    return `${parsed.origin}${cleanPath}${parsed.search}`;
+  } catch {
+    return abs.replace(/\/+(\?|$)/, '$1');
+  }
+}
+
+export function buildTablicaFeedItem(item = {}, voice = TABLICA_VOICES[0], imageUrl = null, nowIso = new Date().toISOString()) {
+  const sourceCategory = normalizeCategory(item.type || item.category);
+  const filterCat = mapBroadcasterCategoryToTablicaFilter(sourceCategory, item);
+  const { badge, badgeVariant } = getBadgeForSourceCategory(sourceCategory);
+  const title = String(item.title || 'Nowość w ekosystemie Christian Culture').trim();
+  const cleanUrl = cleanCanonicalUrlForTablica(item.url || 'https://polskieradio.cc/Tablica');
+  const rawSummary = cleanHumanSummary(item.summary || item.lead || item.excerpt || item.subtitle || item.description || '');
+  const sds = isSdsItem(item);
+  const voiceIntros = VOICE_INTROS[voice.slug] || VOICE_INTROS.radiocc;
+  const intro = voiceIntros[sourceCategory] || voiceIntros.module;
+  const body = sds
+    ? `${intro} Gospodarz: Mariusz Adamczyk · Produkcja: Studio Dobrego Słowa.`
+    : (rawSummary && rawSummary.toLowerCase() !== title.toLowerCase() ? rawSummary : intro);
+  const tags = (CATEGORY_HASHTAGS[sourceCategory] || CATEGORY_HASHTAGS.module)
+    .split(/\s+/)
+    .filter((t) => t.startsWith('#'));
+
+  const feedItem = {
+    id: item.id ? slugifyFeedId(String(item.id).replace(/^post-/i, '')) : slugifyFeedId(item.slug || cleanUrl || title),
+    cat: filterCat,
+    sourceCategory,
+    badge,
+    badgeVariant,
+    pinned: Boolean(item.pinned),
+    preserved: Boolean(item.preserved),
+    meta: String(item.meta || `${badge} · ${voice.author}`).trim(),
+    author: voice.author,
+    authorSlug: voice.slug,
+    share: cleanUrl,
+    sourceUrl: cleanUrl,
+    publishedAt: item.publishedAt || nowIso,
+    body,
+    tags,
+    cta: {
+      label: sourceCategory === 'music' || sourceCategory === 'vod' ? 'Słuchaj / Oglądaj' : 'Zobacz więcej',
+      href: cleanUrl,
+      orange: sourceCategory === 'news' || sourceCategory === 'verse' || sourceCategory === 'vod'
+    }
+  };
+
+  if (imageUrl) {
+    feedItem.media = {
+      img: imageUrl,
+      alt: title,
+      title,
+      sub: item.subtitle ? cleanHumanSummary(item.subtitle, 100) : voice.authorRole
+    };
+  } else {
+    feedItem.graphic = {
+      cls: filterCat === 'swiadectwa' ? 'g-swiadectwo' : 'g-akademia',
+      kicker: badge,
+      title,
+      text: body.slice(0, 180)
+    };
+  }
+
+  return feedItem;
+}
+
+export function loadTablicaFeed(feedPath = DEFAULT_FEED_PATH) {
+  const base = {
+    version: 1,
+    updatedAt: null,
+    source: 'Christian Culture Ecosystem Feed',
+    canonicalUrl: 'https://polskieradio.cc/Tablica',
+    items: []
+  };
+  try {
+    if (!fs.existsSync(feedPath)) return base;
+    const parsed = JSON.parse(fs.readFileSync(feedPath, 'utf8'));
+    if (!parsed || !Array.isArray(parsed.items)) return base;
+    return { ...base, ...parsed, items: parsed.items.slice() };
+  } catch {
+    return base;
+  }
+}
+
+export function appendItemToTablicaFeed(item, options = {}) {
+  const {
+    voice = TABLICA_VOICES[0],
+    imageUrl = null,
+    feedPath = process.env.TABLICA_FEED_PATH || path.join(options.rootDir || ROOT_CC, 'data', 'tablica-feed.json'),
+    dryRun = false,
+    force = false,
+    maxItems = DEFAULT_MAX_FEED_ITEMS,
+    nowIso = new Date().toISOString()
+  } = options;
+
+  const entry = buildTablicaFeedItem(item, voice, imageUrl, nowIso);
+  const feed = loadTablicaFeed(feedPath);
+  const normUrl = normalizeItemUrl(entry.sourceUrl);
+  const isRootPlaceholder = normUrl === 'https://polskieradio.cc/' || normUrl === 'https://polskieradio.cc';
+
+  const existingIdx = feed.items.findIndex((existing) => {
+    if (!existing) return false;
+    if (existing.id === entry.id) return true;
+    if (!isRootPlaceholder && normUrl) {
+      const exNorm = normalizeItemUrl(existing.sourceUrl || existing.share || '');
+      if (exNorm && exNorm === normUrl) return true;
+    }
+    return false;
+  });
+
+  if (existingIdx !== -1 && !force) {
+    return {
+      ok: true,
+      skipped: true,
+      reason: 'duplicate_feed_item',
+      id: feed.items[existingIdx].id,
+      feedPath
+    };
+  }
+
+  const nextItems = feed.items.slice();
+  if (existingIdx !== -1) {
+    const prev = nextItems[existingIdx];
+    nextItems[existingIdx] = {
+      ...prev,
+      ...entry,
+      pinned: prev.pinned || entry.pinned,
+      preserved: prev.preserved || entry.preserved
+    };
+  } else {
+    nextItems.unshift(entry);
+  }
+
+  // Zawsze zachowuj przypięte i oryginalne 11 wpisów; nowe wpisy trafiają zaraz pod przypiętymi.
+  const pinned = nextItems.filter((x) => x && x.pinned);
+  const regular = nextItems.filter((x) => x && !x.pinned);
+  const kept = [];
+  let dynamicCount = 0;
+  for (const x of regular) {
+    if (x.preserved) {
+      kept.push(x);
+    } else if (dynamicCount < maxItems) {
+      kept.push(x);
+      dynamicCount += 1;
+    }
+  }
+
+  const updatedFeed = {
+    ...feed,
+    version: feed.version || 1,
+    updatedAt: nowIso,
+    canonicalUrl: 'https://polskieradio.cc/Tablica',
+    items: pinned.concat(kept)
+  };
+
+  if (!dryRun) {
+    ensureDirForFile(feedPath);
+    fs.writeFileSync(feedPath, `${JSON.stringify(updatedFeed, null, 2)}\n`, 'utf8');
+  }
+
+  return {
+    ok: true,
+    skipped: false,
+    dryRun,
+    id: entry.id,
+    feedCount: updatedFeed.items.length,
+    feedPath
+  };
+}
+
 export async function publishEcosystemItemToTablica(item, options = {}) {
   const {
     imagePath = null,
@@ -486,7 +704,10 @@ export async function publishEcosystemItemToTablica(item, options = {}) {
     voiceSlug = null,
     dedupHours = DEFAULT_DEDUP_HOURS,
     rootDir = ROOT_CC,
-    statePath = process.env.TABLICA_STATE_PATH || DEFAULT_STATE_PATH
+    statePath = process.env.TABLICA_STATE_PATH || DEFAULT_STATE_PATH,
+    feedPath = process.env.TABLICA_FEED_PATH || path.join(rootDir, 'data', 'tablica-feed.json'),
+    syncFeed = true,
+    feedOnly = false
   } = options;
 
   if (!item || !item.title || !item.url) {
@@ -518,13 +739,41 @@ export async function publishEcosystemItemToTablica(item, options = {}) {
   const payload = formatTablicaPost(item, voice, imageUrl);
 
   if (dryRun) {
+    const feedPreview = syncFeed
+      ? appendItemToTablicaFeed(item, { voice, imageUrl, feedPath, rootDir, dryRun: true, force })
+      : null;
     return {
       ok: true,
       dryRun: true,
       voice: voice.slug,
       author: voice.author,
       imageUrl: imageUrl || null,
+      feedPreview,
       payload
+    };
+  }
+
+  const nowIso = new Date().toISOString();
+
+  if (feedOnly) {
+    const feedRes = appendItemToTablicaFeed(item, {
+      voice,
+      imageUrl,
+      feedPath,
+      rootDir,
+      dryRun: false,
+      force,
+      nowIso
+    });
+    return {
+      ok: true,
+      feedOnly: true,
+      voice: voice.slug,
+      author: voice.author,
+      title: payload.title,
+      sourceUrl: payload.sourceUrl,
+      imageUrl: payload.image || null,
+      feed: feedRes
     };
   }
 
@@ -537,12 +786,28 @@ export async function publishEcosystemItemToTablica(item, options = {}) {
     }
   }
 
-  const nowIso = new Date().toISOString();
   const docRef = await db.collection('lumina_posts').add({
     ...payload,
     createdAtTimestamp: admin.firestore.FieldValue.serverTimestamp(),
     publishedAt: nowIso
   });
+
+  let feedRes = null;
+  if (syncFeed) {
+    try {
+      feedRes = appendItemToTablicaFeed(item, {
+        voice,
+        imageUrl,
+        feedPath,
+        rootDir,
+        dryRun: false,
+        force,
+        nowIso
+      });
+    } catch (feedErr) {
+      feedRes = { ok: false, error: feedErr.message };
+    }
+  }
 
   state.lastVoiceSlug = voice.slug;
   state.voiceCounts[voice.slug] = Number(state.voiceCounts[voice.slug] || 0) + 1;
@@ -560,7 +825,8 @@ export async function publishEcosystemItemToTablica(item, options = {}) {
     author: voice.author,
     title: payload.title,
     sourceUrl: payload.sourceUrl,
-    imageUrl: payload.image || null
+    imageUrl: payload.image || null,
+    feed: feedRes
   };
 }
 
@@ -603,6 +869,7 @@ async function runCli() {
 
   const dryRun = args.includes('--dry-run');
   const force = args.includes('--force');
+  const feedOnly = args.includes('--feed-only');
   const voiceIdx = args.indexOf('--voice');
   const voiceSlug = voiceIdx !== -1 ? args[voiceIdx + 1] : null;
   const fromLatest = args.includes('--from-latest') || args.includes('--latest');
@@ -621,6 +888,7 @@ async function runCli() {
         imagePath: entry.image || null,
         dryRun,
         force,
+        feedOnly,
         voiceSlug
       });
       console.log(JSON.stringify(res));
