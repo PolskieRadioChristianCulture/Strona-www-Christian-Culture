@@ -81,6 +81,124 @@ html[data-theme="light"] .miniplayer{background:rgba(255,255,255,.95);border-col
 html[data-theme="light"] .bottomnav{background:rgba(255,255,255,.95)}
 .theme-btn{font-size:19px;line-height:1}
 
+
+/* ---------- Facebook-style Composer & Stories 24h ---------- */
+.composer-card{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px 16px 12px;box-shadow:var(--shadow)}
+.composer-row{display:flex;align-items:center;gap:11px}
+.composer-avatar{width:42px;height:42px;border-radius:50%;overflow:hidden;border:2px solid var(--or);background:#000;flex:0 0 42px;display:block}
+.composer-avatar img{width:100%;height:100%;object-fit:cover}
+.composer-trigger{flex:1;min-width:0;height:44px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--mut);text-align:left;padding:0 18px;font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.composer-trigger:hover{border-color:var(--or);color:var(--ink)}
+.composer-icons{display:flex;align-items:center;gap:4px;flex:0 0 auto}
+.composer-ico{width:42px;height:42px;border-radius:50%;border:0;background:transparent;display:grid;place-items:center;color:var(--or2)}
+.composer-ico:hover{background:var(--card2)}
+.composer-ico.live-ico{color:#ff4b4b}
+.composer-ico.photo-ico{color:#45bd62}
+.composer-ico.reel-ico{color:#ff6a00}
+.composer-note{margin:10px 4px 0;padding-top:9px;border-top:1px solid var(--line);color:var(--mut2);font-size:12px;line-height:1.45;display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between}
+.composer-note a{color:var(--or2);text-decoration:none;font-weight:700}
+.composer-note a:hover{text-decoration:underline}
+
+.stories-wrap{position:relative;margin-top:14px}
+.stories-track{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;padding:2px 2px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.stories-track::-webkit-scrollbar{display:none}
+.story-card{position:relative;flex:0 0 116px;height:196px;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--card);padding:0;text-align:left;scroll-snap-align:start;color:#fff;box-shadow:0 10px 24px rgba(0,0,0,.35);transition:transform .2s ease}
+.story-card:hover{transform:translateY(-2px);border-color:var(--or)}
+.story-card img.story-bg{width:100%;height:100%;object-fit:cover;display:block}
+.story-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.18) 0%,transparent 42%,rgba(0,0,0,.86) 100%);pointer-events:none}
+.story-ring{position:absolute;top:10px;left:10px;z-index:2;width:36px;height:36px;border-radius:50%;padding:2px;background:linear-gradient(135deg,#ff6a00,#ffb25e);overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.45)}
+.story-ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:2px solid #0b0b0c}
+.story-label{position:absolute;left:9px;right:9px;bottom:10px;z-index:2;font-size:12.5px;line-height:1.22;font-weight:800;color:#fff;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;text-shadow:0 1px 8px rgba(0,0,0,.7)}
+.story-create{display:flex;flex-direction:column;background:var(--card)}
+.story-create::after{display:none}
+.story-create-top{position:relative;flex:1;overflow:hidden;background:#09090a}
+.story-create-top img{width:100%;height:100%;object-fit:cover;opacity:.9}
+.story-create-plus{position:absolute;left:50%;bottom:36px;transform:translateX(-50%);z-index:3;width:38px;height:38px;border-radius:50%;background:var(--or);color:#fff;border:3px solid var(--card);display:grid;place-items:center;font-size:24px;font-weight:800;line-height:1;box-shadow:0 6px 16px rgba(255,106,0,.45)}
+.story-create-foot{height:52px;padding:18px 8px 6px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:12px;font-weight:800;color:var(--ink)}
+.stories-next{position:absolute;right:-6px;top:50%;transform:translateY(-50%);z-index:4;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:rgba(20,20,21,.92);color:#fff;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.45)}
+.stories-next:hover{background:var(--or);border-color:var(--or)}
+
+/* ---------- UX polish on posts ---------- */
+.post{scroll-margin-top:88px}
+.avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
+.media{cursor:zoom-in}
+.media-title a{color:inherit;text-decoration:none}
+.media-title a:hover{text-decoration:underline}
+.media .big-play{top:38%;transform:translate(-50%,-50%)}
+.post-text.clamped{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.read-more-btn{background:none;border:0;color:var(--or2);font-weight:800;font-size:14px;padding:4px 0 0;min-height:32px;display:inline-block}
+.read-more-btn:hover{text-decoration:underline}
+.load-more-wrap{display:flex;justify-content:center;margin:20px 0 4px}
+.load-more-btn{background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:0 24px;height:46px;font-weight:800;font-size:14.5px}
+.load-more-btn:hover{border-color:var(--or);color:var(--or2)}
+.posts.rolki .media{cursor:pointer}
+.posts.rolki .graphic{cursor:pointer}
+.post-time{color:var(--mut2)}
+.meta-sep{opacity:.65;margin:0 4px}
+.login-chip{background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:0 14px;height:40px;font-weight:700;font-size:13.5px;text-decoration:none;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.login-chip:hover{border-color:var(--or);color:var(--or2)}
+
+/* ---------- Lightweight modals (Story, Lightbox, Share, Login) ---------- */
+.cc-modal{position:fixed;inset:0;z-index:120;background:rgba(0,0,0,.84);backdrop-filter:blur(10px);display:none;align-items:center;justify-content:center;padding:18px}
+.cc-modal.open{display:flex}
+.cc-modal-card{position:relative;width:min(460px,100%);max-height:92vh;overflow:auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 24px 70px rgba(0,0,0,.7)}
+.cc-modal-close{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--bg2);color:var(--ink);display:grid;place-items:center;font-size:20px;line-height:1}
+.cc-modal-close:hover{background:var(--or);border-color:var(--or);color:#fff}
+.cc-modal h3{margin:0 44px 8px 0;font-family:Archivo,sans-serif;font-size:22px;line-height:1.2}
+.cc-modal p{margin:0 0 14px;color:var(--mut);font-size:14.5px;line-height:1.58}
+.cc-modal-actions{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.cc-btn-pri{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 18px;border-radius:999px;border:0;background:var(--or);color:#fff;font-weight:800;font-size:15px;text-decoration:none}
+.cc-btn-pri:hover{background:var(--or2)}
+.cc-btn-sec{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-weight:700;font-size:14.5px;text-decoration:none}
+.cc-btn-sec:hover{border-color:var(--or);color:var(--or2)}
+.share-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.share-grid a,.share-grid button{height:46px;border-radius:14px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-weight:800;font-size:14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.share-grid a:hover,.share-grid button:hover{border-color:var(--or);color:var(--or2)}
+.lightbox-card{position:relative;max-width:min(960px,100%);max-height:92vh;display:flex;flex-direction:column;align-items:center;gap:10px}
+.lightbox-card img{max-width:100%;max-height:78vh;border-radius:16px;object-fit:contain;box-shadow:0 24px 60px rgba(0,0,0,.7)}
+.lightbox-cap{color:#e6e6ea;font-size:14px;text-align:center;max-width:64ch;line-height:1.45}
+.story-viewer-card{position:relative;width:min(400px,100%);height:min(710px,90vh);border-radius:22px;overflow:hidden;background:#0a0a0b;border:1px solid #333;box-shadow:0 28px 80px rgba(0,0,0,.8);display:flex;flex-direction:column}
+.story-viewer-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.story-viewer-scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.62) 0%,transparent 28%,transparent 48%,rgba(0,0,0,.92) 100%)}
+.story-progress{position:relative;z-index:2;height:3px;background:rgba(255,255,255,.28);margin:12px 12px 0;border-radius:9px;overflow:hidden}
+.story-progress i{display:block;height:100%;width:100%;background:var(--or)}
+.story-v-head{position:relative;z-index:2;display:flex;align-items:center;gap:10px;padding:12px 14px;color:#fff}
+.story-v-head img{width:36px;height:36px;border-radius:50%;border:2px solid var(--or);object-fit:cover}
+.story-v-head b{font-size:14px;display:block}
+.story-v-head small{font-size:12px;color:#d6d6dc}
+.story-v-foot{position:relative;z-index:2;margin-top:auto;padding:18px;color:#fff}
+.story-v-foot h3{margin:0 0 8px;font-family:Archivo,sans-serif;font-size:24px;line-height:1.14}
+.story-v-foot p{margin:0 0 14px;color:#e4e4ea;font-size:14px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.story-v-btns{display:flex;gap:10px}
+.story-v-btns a,.story-v-btns button{flex:1;height:44px;border-radius:999px;font-weight:800;font-size:14px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.story-v-btns .pri{background:var(--or);color:#fff;border:0}
+.story-v-btns .sec{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.32)}
+.story-nav-btn{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.55);color:#fff;display:grid;place-items:center;font-size:22px}
+.story-nav-btn.prev{left:10px}
+.story-nav-btn.next{right:10px}
+
+html[data-theme="light"] .composer-card{background:#fff;border-color:var(--line)}
+html[data-theme="light"] .composer-trigger{background:#f3efe9;color:#5d564f}
+html[data-theme="light"] .story-card{border-color:var(--line)}
+html[data-theme="light"] .story-create-foot{color:#171412}
+html[data-theme="light"] .stories-next{background:#fff;color:#171412}
+html[data-theme="light"] .cc-modal-card{background:#fff;color:#171412}
+html[data-theme="light"] .cc-btn-sec,html[data-theme="light"] .share-grid a,html[data-theme="light"] .share-grid button{background:#f6f4f1;color:#171412}
+html[data-theme="light"] .login-chip{background:#fff;color:#171412}
+@media(max-width:900px){
+  .composer-card{padding:12px 12px 10px}
+  .composer-trigger{padding:0 13px;font-size:14px}
+  .composer-ico{width:38px;height:38px}
+  .story-card{flex:0 0 104px;height:176px}
+  .stories-next{display:none}
+  .media .big-play{width:54px;height:54px;top:21%}
+  .media .big-play svg{width:20px;height:20px}
+}
+@media(max-width:440px){
+  .composer-ico.live-ico{display:none}
+}
+/* ---------- end FB UX ---------- */
+
 /* ---------- top bar ---------- */
 .topbar{position:sticky;top:0;z-index:60;background:rgba(7,7,7,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
 .topbar-in{max-width:1440px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:14px}
@@ -181,7 +299,7 @@ html[data-theme="light"] .bottomnav{background:rgba(255,255,255,.95)}
 .media-title{position:absolute;left:18px;right:18px;bottom:16px;z-index:2}
 .media-title h3{font-family:Archivo,sans-serif;font-size:clamp(21px,3.6vw,29px);line-height:1.12;letter-spacing:-.02em;margin:0;font-weight:800;text-shadow:0 2px 18px rgba(0,0,0,.6)}
 .media-title p{margin:6px 0 0;color:#e3e3e7;font-size:14.5px;font-weight:600}
-.media .big-play{position:absolute;z-index:3;top:50%;left:50%;transform:translate(-50%,-58%);width:72px;height:72px;border-radius:50%;background:rgba(255,106,0,.95);display:grid;place-items:center;color:#fff;text-decoration:none;box-shadow:0 16px 40px rgba(0,0,0,.5),0 0 0 10px rgba(255,106,0,.22)}
+.media .big-play{position:absolute;z-index:3;top:38%;left:50%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;background:rgba(255,106,0,.95);display:grid;place-items:center;color:#fff;text-decoration:none;box-shadow:0 16px 40px rgba(0,0,0,.5),0 0 0 10px rgba(255,106,0,.22)}
 .post-body{padding:15px 17px 6px}
 .post-body p{margin:0;color:#dcdce0;line-height:1.62;font-size:15.5px}
 .post-body .hash{color:var(--or2);font-weight:800}
@@ -296,6 +414,8 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
   .hero-stats{gap:7px;margin-top:14px}
   .hero-stats span{padding:7px 11px;font-size:12px}
   .hero-stats b{font-size:14px}
+  .media .big-play{width:54px;height:54px;top:24%;transform:translate(-50%,-50%)}
+  .media .big-play svg{width:20px;height:20px}
   .miniplayer{padding:8px 10px;gap:10px}
   .miniplayer .mp-ico{width:40px;height:40px;flex-basis:40px}
   .miniplayer .play{width:44px;height:44px;flex-basis:44px}
@@ -335,7 +455,7 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
 <header class="topbar">
   <div class="topbar-in">
     <a class="brand" href="https://polskieradio.cc/Tablica" aria-label="Tablica Christian Culture">
-      <span class="logo"><img src="https://polskieradio.cc/images/cc-globe-flame-logo.png" alt="Oficjalne logo Christian Culture" width="46" height="46"></span>
+      <span class="logo"><img src="/images/cc-globe-flame-logo.png" alt="Oficjalne logo Christian Culture" width="46" height="46"></span>
       <h1>Tablica Christian Culture<small>polskieradio.cc/Tablica</small></h1>
     </a>
     <nav class="topnav" aria-label="Główna">
@@ -390,6 +510,36 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
       </div>
     </section>
 
+
+    <section class="composer-card" id="ccComposer" aria-label="Dodaj wpis">
+      <div class="composer-row">
+        <a class="composer-avatar" href="https://polskieradio.cc/lumina" aria-label="Profil Lumina">
+          <img id="composerAvatarImg" src="/images/cc-globe-flame-logo.png" alt="Christian Culture" width="42" height="42">
+        </a>
+        <button type="button" class="composer-trigger" id="composerTrigger">O czym myślisz?</button>
+        <div class="composer-icons">
+          <button type="button" class="composer-ico live-ico" id="composerLiveBtn" aria-label="Włącz Radio Christian Culture na żywo" title="Radio na żywo">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+          </button>
+          <button type="button" class="composer-ico photo-ico" id="composerPhotoBtn" aria-label="Dodaj zdjęcie lub wpis" title="Zdjęcie / wpis">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+          </button>
+          <button type="button" class="composer-ico reel-ico" id="composerReelBtn" aria-label="Przejdź do Rolek" title="Rolki">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 4l3 5M14 4l3 5"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="composer-note">
+        <span>Zasady wspólnoty: szacunek i bez danych osób trzecich · Gospodarz: <b>Geniuszek (AI)</b></span>
+        <a href="https://polskieradio.cc/lumina" id="composerLoginLink">Zaloguj Google / Lumina →</a>
+      </div>
+    </section>
+
+    <section class="stories-wrap" id="ccStories" aria-label="Relacje 24 h">
+      <div class="stories-track" id="storiesTrack"></div>
+      <button type="button" class="stories-next" id="storiesNextBtn" aria-label="Następne relacje">›</button>
+    </section>
+
     <div class="filters" role="tablist" aria-label="Filtry tablicy">
       <button class="chip on" data-filter="wszystko">Wszystko</button>
       <button class="chip" data-filter="live"><span class="dot"></span>Na Żywo</button>
@@ -404,6 +554,7 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
     <p class="feed-count" id="feedCount"></p>
 
     <div class="posts" id="posts"></div>
+    <div class="load-more-wrap" id="loadMoreWrap" style="display:none"><button type="button" class="load-more-btn" id="loadMoreBtn">Pokaż więcej wpisów</button></div>
     <div class="empty" id="empty">Nic tu jeszcze nie ma dla tego filtra. Spróbuj „Wszystko”.</div>
 
   </main>
@@ -416,7 +567,7 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
       <p class="now">Radio Christian Culture — Słuchaj 24/7</p>
       <p class="sub">Biblia Audio · uwielbienie · nauczanie</p>
       <div class="play-row">
-        <a class="play" href="https://polskieradio.cc/" target="_blank" rel="noopener" aria-label="Słuchaj radia"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></a>
+        <button type="button" class="play" data-play-radio aria-label="Słuchaj radia na żywo"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></button>
         <span class="sub">Media Bliżej Boga<br>polskieradio.cc</span>
       </div>
     </div>
@@ -466,6 +617,65 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
   <a href="#post-biblia"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h13a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5z"/><path d="M5 3v18M12 8v6M9.5 10.5h5"/></svg>Biblia</a>
   <a href="https://polskieradio.cc/lumina"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="3.6"/><path d="M5 20.5c.8-3.8 3.6-5.8 7-5.8s6.2 2 7 5.8"/></svg>Profil</a>
 </nav>
+
+
+<div class="cc-modal" id="ccAuthModal" role="dialog" aria-modal="true" aria-labelledby="ccAuthTitle">
+  <div class="cc-modal-card">
+    <button type="button" class="cc-modal-close" data-close-modal aria-label="Zamknij">×</button>
+    <h3 id="ccAuthTitle">Dołącz do wspólnoty</h3>
+    <p id="ccAuthDesc">Publikowanie wpisów, relacji 24 h oraz komentarzy jest dostępne po zalogowaniu jednym kontem Google / Lumina. Przeglądanie Tablicy pozostaje otwarte dla wszystkich bez logowania.</p>
+    <p style="font-size:12.5px;margin-top:-6px"><b>Zasady wspólnoty:</b> wzajemny szacunek, zakaz danych osobowych osób trzecich i treści wprowadzających w błąd. Gospodarzem moderacji jest <b>Geniuszek (AI)</b>.</p>
+    <div class="cc-modal-actions">
+      <a class="cc-btn-pri" href="https://polskieradio.cc/lumina?login=1&amp;return=%2FTablica">Zaloguj przez Google / Lumina →</a>
+      <button type="button" class="cc-btn-sec" data-close-modal>Wróć do przeglądania Tablicy</button>
+    </div>
+  </div>
+</div>
+
+<div class="cc-modal" id="ccShareModal" role="dialog" aria-modal="true" aria-labelledby="ccShareTitle">
+  <div class="cc-modal-card">
+    <button type="button" class="cc-modal-close" data-close-modal aria-label="Zamknij">×</button>
+    <h3 id="ccShareTitle">udostępniamTO</h3>
+    <p id="ccSharePreview" style="word-break:break-word"></p>
+    <div class="share-grid">
+      <a id="shareWhatsApp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      <a id="shareFacebook" href="#" target="_blank" rel="noopener">Facebook</a>
+      <a id="shareX" href="#" target="_blank" rel="noopener">X (Twitter)</a>
+      <button type="button" id="shareCopyBtn">Kopiuj link</button>
+    </div>
+  </div>
+</div>
+
+<div class="cc-modal" id="ccLightboxModal" role="dialog" aria-modal="true" aria-label="Podgląd grafiki">
+  <div class="lightbox-card">
+    <button type="button" class="cc-modal-close" data-close-modal aria-label="Zamknij podgląd">×</button>
+    <img id="lightboxImg" src="" alt="">
+    <div class="lightbox-cap" id="lightboxCap"></div>
+  </div>
+</div>
+
+<div class="cc-modal" id="ccStoryModal" role="dialog" aria-modal="true" aria-label="Podgląd relacji">
+  <div class="story-viewer-card">
+    <img class="story-viewer-bg" id="storyViewerBg" src="" alt="">
+    <div class="story-viewer-scrim"></div>
+    <div class="story-progress"><i></i></div>
+    <div class="story-v-head">
+      <img src="/images/cc-globe-flame-logo.png" alt="Christian Culture">
+      <div><b id="storyViewerAuthor">Christian Culture</b><small id="storyViewerTime">Relacja 24 h</small></div>
+      <button type="button" class="cc-modal-close" data-close-modal aria-label="Zamknij relację" style="position:relative;top:auto;right:auto;margin-left:auto">×</button>
+    </div>
+    <button type="button" class="story-nav-btn prev" id="storyPrevBtn" aria-label="Poprzednia relacja">‹</button>
+    <button type="button" class="story-nav-btn next" id="storyNextBtn" aria-label="Następna relacja">›</button>
+    <div class="story-v-foot">
+      <h3 id="storyViewerTitle"></h3>
+      <p id="storyViewerBody"></p>
+      <div class="story-v-btns">
+        <a class="pri" id="storyViewerLink" href="https://polskieradio.cc/Tablica" target="_blank" rel="noopener">Zobacz więcej →</a>
+        <button type="button" class="sec" id="storyViewerShare">udostępniamTO</button>
+      </div>
+    </div>
+  </div>
+</div>
 
 <div class="toast" id="toast" role="status"></div>
 
@@ -576,12 +786,28 @@ function waveHTML(n){
 }
 document.querySelectorAll('[data-wave]').forEach(function(el){ el.innerHTML = waveHTML(+el.dataset.wave); });
 
+function formatRelativeTime(iso){
+  if(!iso) return '';
+  var ts = Date.parse(iso);
+  if(!isFinite(ts)) return '';
+  var diffMin = Math.floor((Date.now() - ts) / 60000);
+  if(diffMin < 1) return 'przed chwilą';
+  if(diffMin < 60) return diffMin + ' min temu';
+  var diffH = Math.floor(diffMin / 60);
+  if(diffH < 24) return diffH + ' godz. temu';
+  var diffD = Math.floor(diffH / 24);
+  if(diffD === 1) return 'wczoraj';
+  try{ return new Intl.DateTimeFormat('pl-PL',{day:'numeric',month:'short',year:'numeric'}).format(new Date(ts)); }catch(e){ return ''; }
+}
 function postHTML(p, idx){
   var id = safeClassToken(p.id || ('post-' + idx));
+  var relTime = formatRelativeTime(p.publishedAt);
   var cat = safeClassToken(p.cat || 'wszystko') || 'wszystko';
   var author = String(p.author || 'Christian Culture').trim() || 'Christian Culture';
   var meta = String(p.meta || '').trim();
   var shareHref = safeUrl(p.share || p.sourceUrl || 'https://polskieradio.cc/Tablica', false) || 'https://polskieradio.cc/Tablica';
+  var ctaHrefLink = (p.cta && p.cta.href) ? safeUrl(p.cta.href, true) : '';
+  var isLongBody = String(p.body || '').length > 230;
   var media = '';
   var loadingAttr = idx < 2 ? 'loading="eager" decoding="async"' : 'loading="lazy" decoding="async"';
   if(p.media && safeUrl(p.media.img, false)){
@@ -589,7 +815,7 @@ function postHTML(p, idx){
     var playHref = safeUrl(p.media.play, false);
     media = '<div class="media"><img src="'+escapeHtml(imgSrc)+'" alt="'+escapeHtml(p.media.alt || p.media.title || author)+'" '+loadingAttr+'>'
       + (playHref ? '<a class="big-play" href="'+escapeHtml(playHref)+'" target="_blank" rel="noopener" aria-label="Odtwórz na żywo">'+ICONS.play+'</a>' : '')
-      + '<div class="media-title"><h3>'+escapeHtml(p.media.title || '')+'</h3><p>'+escapeHtml(p.media.sub || '')+'</p></div></div>';
+      + '<div class="media-title"><h3>'+(ctaHrefLink ? '<a href="'+escapeHtml(ctaHrefLink)+'"'+(ctaHrefLink.indexOf('http')===0?' target="_blank" rel="noopener"':'')+'>'+escapeHtml(p.media.title || '')+'</a>' : escapeHtml(p.media.title || ''))+'</h3><p>'+escapeHtml(p.media.sub || '')+'</p></div></div>';
   } else if(p.graphic){
     var gCls = safeClassToken(p.graphic.cls || 'g-akademia') || 'g-akademia';
     var gTitle = escapeHtml(p.graphic.title || '').replace(/\r?\n/g, '<br>');
@@ -597,7 +823,7 @@ function postHTML(p, idx){
       + '<span class="g-kicker">'+escapeHtml(p.graphic.kicker || '')+'</span><h3>'+gTitle+'</h3><p>'+escapeHtml(p.graphic.text || '')+'</p></div>';
   }
   var audio = p.audio
-    ? '<div class="audio-strip"><a class="play" href="https://polskieradio.cc/" target="_blank" rel="noopener" aria-label="Słuchaj Biblii Audio">'+ICONS.play+'</a><div class="wave">'+waveHTML(30)+'</div></div>'
+    ? '<div class="audio-strip"><button type="button" class="play" data-play-radio aria-label="Słuchaj radia i Biblii Audio">'+ICONS.play+'</button><div class="wave">'+waveHTML(30)+'</div></div>'
     : '';
   var cta = '';
   if(p.cta && p.cta.label){
@@ -622,11 +848,11 @@ function postHTML(p, idx){
   ].join(' ').replace(/\s+/g, ' ').toLowerCase();
 
   return '<article class="post" id="'+escapeHtml(id)+'" data-cat="'+escapeHtml(cat)+'" data-search="'+escapeHtml(searchText)+'">'
-    + '<div class="post-head"><span class="avatar">'+ICONS.cross+'</span>'
-    + '<div><div class="who">'+escapeHtml(author)+' '+ICONS.check+'</div><div class="meta">'+escapeHtml(meta)+'</div></div>'
+    + '<div class="post-head"><span class="avatar"><img src="/images/cc-globe-flame-logo.png" alt="Christian Culture" width="44" height="44" loading="lazy"></span>'
+    + '<div><div class="who">'+escapeHtml(author)+' '+ICONS.check+'</div><div class="meta">'+escapeHtml(meta)+(relTime ? '<span class="meta-sep">·</span><span class="post-time">'+escapeHtml(relTime)+'</span>' : '')+'</div></div>'
     + badgeHTML(p) + '</div>'
     + media + audio
-    + '<div class="post-body"><p>'+bodyHTML(p)+'</p>'+cta+'</div>'
+    + '<div class="post-body"><p class="post-text'+(isLongBody?' clamped':'')+'">'+bodyHTML(p)+'</p>'+(isLongBody?'<button type="button" class="read-more-btn">Czytaj więcej</button>':'')+cta+'</div>'
     + '<div class="actions">'
     +   '<button class="act amen" aria-pressed="false">'+ICONS.amen+'<span>Amen</span></button>'
     +   '<button class="act comment-btn" aria-expanded="false">'+ICONS.comment+'<span>Komentarze</span></button>'
@@ -662,6 +888,7 @@ window.__ccTablicaFeedMeta = { source: 'fallback', count: POSTS.length };
       POSTS = incoming;
       renderedSig = nextSig;
       postsEl.innerHTML = POSTS.map(postHTML).join('');
+      if(typeof renderStories === 'function') renderStories(POSTS);
       if(typeof applyFilter === 'function') applyFilter();
     })
     .catch(function(){
@@ -670,21 +897,36 @@ window.__ccTablicaFeedMeta = { source: 'fallback', count: POSTS.length };
 })();
 
 /* filtry + wyszukiwarka */
-var activeFilter = 'wszystko', query = '';
+var activeFilter = 'wszystko', query = '', visibleLimit = 10;
 var countEl = document.getElementById('feedCount'), emptyEl = document.getElementById('empty');
+var loadMoreWrap = document.getElementById('loadMoreWrap'), loadMoreBtn = document.getElementById('loadMoreBtn');
 function applyFilter(){
-  var visible = 0;
+  var matched = 0, shown = 0;
   document.querySelectorAll('.post').forEach(function(post){
     var okCat = activeFilter === 'wszystko' || post.dataset.cat === activeFilter;
     var okQ = !query || post.dataset.search.indexOf(query) !== -1;
-    var show = okCat && okQ;
-    post.style.display = show ? '' : 'none';
-    if(show) visible++;
+    var isMatch = okCat && okQ;
+    if(isMatch){
+      matched++;
+      var allow = query ? true : (shown < visibleLimit);
+      post.style.display = allow ? '' : 'none';
+      if(allow) shown++;
+    } else {
+      post.style.display = 'none';
+    }
   });
+  if(loadMoreWrap){
+    var remaining = matched - shown;
+    loadMoreWrap.style.display = remaining > 0 ? 'flex' : 'none';
+    if(loadMoreBtn && remaining > 0) loadMoreBtn.textContent = 'Pokaż więcej wpisów (' + remaining + ')';
+  }
   countEl.textContent = query
-    ? 'Wyniki dla „' + query + '”: ' + visible
-    : (activeFilter === 'wszystko' ? 'Cały ekosystem w jednym miejscu · ' + visible + ' wpisów' : 'Widoczne wpisy: ' + visible);
-  emptyEl.classList.toggle('show', visible === 0);
+    ? 'Wyniki dla „' + query + '”: ' + matched
+    : (activeFilter === 'wszystko' ? 'Cały ekosystem w jednym miejscu · ' + matched + ' wpisów' : 'Widoczne wpisy: ' + matched);
+  emptyEl.classList.toggle('show', matched === 0);
+}
+if(loadMoreBtn){
+  loadMoreBtn.addEventListener('click', function(){ visibleLimit += 10; applyFilter(); });
 }
 document.querySelectorAll('.chip').forEach(function(chip){
   chip.addEventListener('click', function(){
@@ -903,6 +1145,213 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
   if(typeof ResizeObserver === 'function'){
     try{ new ResizeObserver(align).observe(feed); }catch(e){}
   }
+})();
+</script>
+<script>
+(function(){
+  var STORIES = [];
+  var storyIdx = 0;
+  var trackEl = document.getElementById('storiesTrack');
+  var storyModal = document.getElementById('ccStoryModal');
+  var authModal = document.getElementById('ccAuthModal');
+  var shareModal = document.getElementById('ccShareModal');
+  var lightboxModal = document.getElementById('ccLightboxModal');
+  var currentShareUrl = 'https://polskieradio.cc/Tablica';
+
+  function trackEv(name, params){
+    try{
+      var p = params || {};
+      p.page_path = '/Tablica';
+      p.content_group = 'Tablica Christian Culture';
+      if(typeof window.gtag === 'function') window.gtag('event', name, p);
+      else { window.dataLayer = window.dataLayer || []; window.dataLayer.push(Object.assign({event:name}, p)); }
+    }catch(e){}
+  }
+
+  function openModal(el){ if(el){ el.classList.add('open'); document.body.style.overflow='hidden'; } }
+  function closeAllModals(){
+    [storyModal, authModal, shareModal, lightboxModal].forEach(function(m){ if(m) m.classList.remove('open'); });
+    document.body.style.overflow = '';
+  }
+  document.addEventListener('click', function(e){
+    if(e.target.closest('[data-close-modal]') || e.target.classList.contains('cc-modal')) closeAllModals();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeAllModals();
+    if(storyModal && storyModal.classList.contains('open')){
+      if(e.key === 'ArrowRight') showStory(storyIdx + 1);
+      if(e.key === 'ArrowLeft') showStory(storyIdx - 1);
+    }
+  });
+
+  function openAuthPrompt(reason){
+    var titleEl = document.getElementById('ccAuthTitle');
+    if(titleEl) titleEl.textContent = reason === 'story' ? 'Utwórz relację 24 h' : 'Napisz na Tablicy';
+    openModal(authModal);
+    trackEv('tablica_composer_open', { action: reason || 'post' });
+  }
+
+  window.renderStories = function(items){
+    if(!trackEl) return;
+    STORIES = (Array.isArray(items) ? items : []).filter(function(p){
+      return p && p.media && p.media.img && p.id !== 'post-podziekowania';
+    }).slice(0, 12);
+    var createHtml = '<button type="button" class="story-card story-create" id="storyCreateBtn" aria-label="Utwórz relację 24 h">'
+      + '<div class="story-create-top"><img src="/images/cc-globe-flame-logo.png" alt="Christian Culture"></div>'
+      + '<span class="story-create-plus" aria-hidden="true">+</span>'
+      + '<span class="story-create-foot">Utwórz relację</span></button>';
+    var cardsHtml = STORIES.map(function(p, i){
+      var label = String((p.media && p.media.title) || p.meta || 'Relacja CC').trim();
+      var img = String(p.media.img || '').replace(/"/g, '&quot;');
+      return '<button type="button" class="story-card" data-story-idx="'+i+'" aria-label="Otwórz relację: '+escapeHtml(label)+'">'
+        + '<img class="story-bg" src="'+img+'" alt="'+escapeHtml(label)+'" loading="lazy" decoding="async">'
+        + '<span class="story-ring"><img src="/images/cc-globe-flame-logo.png" alt=""></span>'
+        + '<span class="story-label">'+escapeHtml(label)+'</span></button>';
+    }).join('');
+    trackEl.innerHTML = createHtml + cardsHtml;
+  };
+  if(typeof POSTS !== 'undefined') window.renderStories(POSTS);
+
+  function showStory(i){
+    if(!STORIES.length || !storyModal) return;
+    storyIdx = (i + STORIES.length) % STORIES.length;
+    var p = STORIES[storyIdx];
+    document.getElementById('storyViewerBg').src = p.media.img;
+    document.getElementById('storyViewerTitle').textContent = (p.media && p.media.title) || p.meta || 'Christian Culture';
+    document.getElementById('storyViewerBody').textContent = String(p.body || '').replace(/<[^>]+>/g, '');
+    document.getElementById('storyViewerAuthor').textContent = p.author || 'Christian Culture';
+    document.getElementById('storyViewerTime').textContent = (typeof formatRelativeTime === 'function' ? formatRelativeTime(p.publishedAt) : '') || 'Relacja 24 h';
+    var href = (p.cta && p.cta.href) || p.share || p.sourceUrl || 'https://polskieradio.cc/Tablica';
+    document.getElementById('storyViewerLink').href = href;
+    openModal(storyModal);
+    trackEv('tablica_story_open', { post_id: p.id || '' });
+  }
+
+  document.getElementById('storiesTrack').addEventListener('click', function(e){
+    if(e.target.closest('#storyCreateBtn')){ openAuthPrompt('story'); return; }
+    var card = e.target.closest('[data-story-idx]');
+    if(card) showStory(Number(card.dataset.storyIdx));
+  });
+  var nextScrollBtn = document.getElementById('storiesNextBtn');
+  if(nextScrollBtn){
+    nextScrollBtn.addEventListener('click', function(){
+      trackEl.scrollBy({ left: 260, behavior: 'smooth' });
+    });
+  }
+  document.getElementById('storyPrevBtn').addEventListener('click', function(e){ e.stopPropagation(); showStory(storyIdx - 1); });
+  document.getElementById('storyNextBtn').addEventListener('click', function(e){ e.stopPropagation(); showStory(storyIdx + 1); });
+  document.getElementById('storyViewerShare').addEventListener('click', function(e){
+    e.stopPropagation();
+    var p = STORIES[storyIdx];
+    if(p) openShare(p.share || p.sourceUrl || 'https://polskieradio.cc/Tablica', (p.media && p.media.title) || 'Tablica Christian Culture');
+  });
+
+  // Composer buttons
+  var ct = document.getElementById('composerTrigger');
+  if(ct) ct.addEventListener('click', function(){ openAuthPrompt('post'); });
+  var cp = document.getElementById('composerPhotoBtn');
+  if(cp) cp.addEventListener('click', function(){ openAuthPrompt('photo'); });
+  var cr = document.getElementById('composerReelBtn');
+  if(cr) cr.addEventListener('click', function(){ if(typeof setView === 'function') setView(true); document.getElementById('feed').scrollIntoView({behavior:'smooth'}); });
+  var cl = document.getElementById('composerLiveBtn');
+  if(cl) cl.addEventListener('click', function(){ var b = document.getElementById('radioPlay'); if(b) b.click(); });
+
+  // All [data-play-radio] triggers play the centered miniplayer locally
+  document.addEventListener('click', function(e){
+    var playBtn = e.target.closest('[data-play-radio]');
+    if(playBtn){
+      e.preventDefault();
+      var mp = document.getElementById('miniplayer');
+      if(mp && mp.style.display === 'none') mp.style.display = 'flex';
+      var b = document.getElementById('radioPlay');
+      if(b) b.click();
+    }
+  });
+
+  // Share modal + native share
+  function cleanShareUrl(raw){
+    try{
+      var u = new URL(raw, 'https://polskieradio.cc');
+      u.pathname = u.pathname.replace(/\/+$/, '') || '/';
+      return u.toString();
+    }catch(e){ return String(raw || 'https://polskieradio.cc/Tablica'); }
+  }
+  function openShare(url, title){
+    var clean = cleanShareUrl(url);
+    currentShareUrl = clean;
+    var text = (title ? title + ' — ' : '') + clean;
+    if(navigator.share){
+      navigator.share({ title: title || 'Tablica Christian Culture', text: title || 'Tablica Christian Culture', url: clean })
+        .catch(function(){ /* użytkownik anulował */ });
+      return;
+    }
+    document.getElementById('ccSharePreview').textContent = text;
+    document.getElementById('shareWhatsApp').href = 'https://wa.me/?text=' + encodeURIComponent(text);
+    document.getElementById('shareFacebook').href = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(clean);
+    document.getElementById('shareX').href = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(title || 'Christian Culture') + '&url=' + encodeURIComponent(clean);
+    openModal(shareModal);
+  }
+  document.getElementById('shareCopyBtn').addEventListener('click', function(){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(currentShareUrl).then(function(){
+        toast('Skopiowano link: ' + currentShareUrl);
+        closeAllModals();
+      }, function(){ toast('Link: ' + currentShareUrl); });
+    } else toast('Link: ' + currentShareUrl);
+  });
+
+  // Intercept share button, lightbox image click, read-more clamp, and Rolki card click
+  document.getElementById('posts').addEventListener('click', function(e){
+    var moreBtn = e.target.closest('.read-more-btn');
+    if(moreBtn){
+      var txt = moreBtn.previousElementSibling;
+      if(txt){
+        var clamped = txt.classList.toggle('clamped');
+        moreBtn.textContent = clamped ? 'Czytaj więcej' : 'Zwiń';
+      }
+      return;
+    }
+    var shareBtn = e.target.closest('.share');
+    if(shareBtn){
+      e.stopImmediatePropagation();
+      var art = shareBtn.closest('.post');
+      var t = art && art.querySelector('h3') ? art.querySelector('h3').textContent.trim() : 'Tablica Christian Culture';
+      openShare(shareBtn.dataset.share || 'https://polskieradio.cc/Tablica', t);
+      trackEv('tablica_share', { method: 'udostępniamTO', post_id: art ? art.id : '', link_url: (shareBtn.dataset.share || '').slice(0,200) });
+      return;
+    }
+    if(document.getElementById('posts').classList.contains('rolki')){
+      if(e.target.closest('.act') || e.target.closest('.big-play')) return;
+      var card = e.target.closest('.post');
+      if(card && typeof setView === 'function'){
+        setView(false);
+        setTimeout(function(){ card.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60);
+      }
+      return;
+    }
+    var mediaEl = e.target.closest('.media');
+    if(mediaEl && !e.target.closest('a') && !e.target.closest('button')){
+      var img = mediaEl.querySelector('img');
+      if(img && img.src){
+        document.getElementById('lightboxImg').src = img.src;
+        document.getElementById('lightboxImg').alt = img.alt || '';
+        document.getElementById('lightboxCap').textContent = img.alt || '';
+        openModal(lightboxModal);
+        trackEv('tablica_lightbox_open', { src: img.src.slice(0,180) });
+      }
+    }
+  }, true);
+
+  // Smooth scroll-to-top when clicking "Tablica" / "Moja Tablica"
+  document.querySelectorAll('a[href="#"], a[href="#feed"]').forEach(function(a){
+    if(a.hasAttribute('data-goto-rolki')) return;
+    a.addEventListener('click', function(e){
+      if(window.scrollY > 120 && (a.getAttribute('href') === '#' || a.classList.contains('on'))){
+        e.preventDefault();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    });
+  });
 })();
 </script>
 </body>
