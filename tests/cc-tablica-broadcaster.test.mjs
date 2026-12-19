@@ -207,7 +207,10 @@ test('Tablica /Tablica: dynamiczny feed data/tablica-feed.json, zachowanie 11 wp
   const html = fs.readFileSync(path.join(ROOT_CC, 'Tablica.html'), 'utf8');
   assert.equal(/data:image\/[a-zA-Z0-9+.-]+;base64,/.test(html), false, 'Tablica.html nie może zawierać grafik base64');
   assert.ok(html.includes('/data/tablica-feed.json'), 'Tablica.html musi ładować /data/tablica-feed.json');
-  assert.ok(Buffer.byteLength(html, 'utf8') < 120 * 1024, 'Tablica.html musi być lekki (<120 KB)');
+  assert.ok(Buffer.byteLength(html, 'utf8') < 140 * 1024, 'Tablica.html musi być lekki (<140 KB)');
+  assert.equal(/geniuszek/i.test(html), false, 'Tablica.html nie może zawierać etykiety Geniuszek');
+  assert.ok(html.includes('/components/cc-global-chat-button.js'), 'Tablica.html musi ładować przycisk LUMI Mess');
+  assert.ok(html.includes('/api/lumina/feed'), 'Tablica.html musi łączyć feed z wtyczką Luminy');
 
   const liveFeed = loadTablicaFeed(path.join(ROOT_CC, 'data', 'tablica-feed.json'));
   assert.equal(liveFeed.items.length, 11, 'data/tablica-feed.json musi zachować wszystkie 11 obecnych wpisów');
