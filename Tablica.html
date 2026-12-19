@@ -739,7 +739,7 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
   <button class="mp-close" id="mpClose" aria-label="Zamknij odtwarzacz"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
 </div>
 
-<nav class="bottomnav" aria-label="Nawigacja dolna">
+<nav class="bottomnav" data-floating-bottom-bar aria-label="Nawigacja dolna">
   <a href="#feed" class="on"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>Tablica</a>
   <button data-goto-rolki><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 4l3 5M14 4l3 5"/></svg>Rolki</button>
   <a href="#post-radio"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="2.2" fill="currentColor"/><path d="M7.5 7.5a6.4 6.4 0 0 0 0 9M16.5 7.5a6.4 6.4 0 0 1 0 9"/></svg>Na Żywo</a>
@@ -2022,75 +2022,81 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
 <script src="/components/cc-global-chat-button.js?v=20261218_perf3" defer></script>
 <script>
 (function(){
-  var setting = false;
-  var rafId = 0;
+  function setImp(el, prop, val){
+    if(!el) return;
+    var cur = (el.style.getPropertyValue(prop) || '').replace(/\s+/g, '');
+    if(cur === val.replace(/\s+/g, '') && el.style.getPropertyPriority(prop) === 'important') return;
+    el.style.setProperty(prop, val, 'important');
+  }
+  function isMiniClosed(){
+    if(document.body.classList.contains('mp-closed')) return true;
+    var mp = document.getElementById('miniplayer');
+    if(!mp) return true;
+    if(mp.style.display === 'none') return true;
+    return mp.getBoundingClientRect().height === 0;
+  }
   function posFab(){
-    if(setting) return;
-    setting = true;
-    try{
-      var isMob = window.innerWidth <= 900;
-      var closed = document.body.classList.contains('mp-closed');
-      var w = document.getElementById('ccGlobalChatFab');
-      if(w){
-        if(isMob){
-          w.style.setProperty('bottom', closed ? '74px' : '162px', 'important');
-          w.style.setProperty('right', '12px', 'important');
-          w.style.setProperty('left', 'auto', 'important');
-          w.style.setProperty('top', 'auto', 'important');
-        } else {
-          w.style.setProperty('bottom', '22px', 'important');
-          w.style.setProperty('right', '22px', 'important');
-        }
+    var isMob = window.innerWidth <= 900;
+    var closed = isMiniClosed();
+    var safe = 'max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))';
+    var w = document.getElementById('ccGlobalChatFab');
+    if(w){
+      if(isMob){
+        setImp(w, 'bottom', 'calc(' + (closed ? 74 : 162) + 'px + ' + safe + ')');
+        setImp(w, 'right', '12px');
+        setImp(w, 'left', 'auto');
+        setImp(w, 'top', 'auto');
+      } else {
+        setImp(w, 'bottom', '22px');
+        setImp(w, 'right', '22px');
       }
-      var btt = document.getElementById('backToTopBtn');
-      if(btt){
-        if(isMob){
-          btt.style.setProperty('bottom', closed ? '136px' : '224px', 'important');
-          btt.style.setProperty('right', '13px', 'important');
-          btt.style.setProperty('left', 'auto', 'important');
-          btt.style.setProperty('top', 'auto', 'important');
-        } else {
-          btt.style.setProperty('bottom', '90px', 'important');
-          btt.style.setProperty('right', '26px', 'important');
-        }
+    }
+    var btt = document.getElementById('backToTopBtn');
+    if(btt){
+      if(isMob){
+        setImp(btt, 'bottom', 'calc(' + (closed ? 136 : 224) + 'px + ' + safe + ')');
+        setImp(btt, 'right', '13px');
+        setImp(btt, 'left', 'auto');
+        setImp(btt, 'top', 'auto');
+      } else {
+        setImp(btt, 'bottom', '90px');
+        setImp(btt, 'right', '26px');
       }
-      var edge = document.getElementById('ccEdgePlusBtn');
-      if(edge && isMob){
-        edge.style.setProperty('bottom', closed ? '74px' : '162px', 'important');
-      }
-    } finally {
-      setTimeout(function(){ setting = false; }, 0);
+    }
+    var edge = document.getElementById('ccEdgePlusBtn');
+    if(edge && isMob){
+      setImp(edge, 'bottom', 'calc(' + (closed ? 74 : 162) + 'px + ' + safe + ')');
+      setImp(edge, 'left', '14px');
+      setImp(edge, 'right', 'auto');
+      setImp(edge, 'top', 'auto');
     }
   }
-  function schedulePos(){
-    if(rafId) return;
-    rafId = requestAnimationFrame(function(){ rafId = 0; posFab(); });
-  }
-  window.addEventListener('resize', schedulePos, {passive:true});
-  window.addEventListener('scroll', schedulePos, {passive:true});
-  window.addEventListener('load', posFab, {passive:true});
-  var attrObs = new MutationObserver(schedulePos);
+  var attrObs = new MutationObserver(posFab);
   var watched = new WeakSet();
   function watchEl(el){
     if(!el || watched.has(el)) return;
     watched.add(el);
     attrObs.observe(el, { attributes: true, attributeFilter: ['style', 'class'] });
   }
-  var bodyObs = new MutationObserver(function(){
-    var w = document.getElementById('ccGlobalChatFab');
-    var btt = document.getElementById('backToTopBtn');
-    var edge = document.getElementById('ccEdgePlusBtn');
-    if(w || btt || edge){
-      posFab();
-      watchEl(w); watchEl(btt); watchEl(edge);
-    }
-  });
+  function scanAndLock(){
+    watchEl(document.body);
+    watchEl(document.getElementById('miniplayer'));
+    watchEl(document.getElementById('ccGlobalChatFab'));
+    watchEl(document.getElementById('backToTopBtn'));
+    watchEl(document.getElementById('ccEdgePlusBtn'));
+    posFab();
+  }
+  window.addEventListener('resize', posFab, {passive:true});
+  window.addEventListener('scroll', posFab, {passive:true});
+  window.addEventListener('load', scanAndLock, {passive:true});
+  var bodyObs = new MutationObserver(scanAndLock);
   bodyObs.observe(document.body, { childList: true });
   var mpClose = document.getElementById('mpClose');
-  if(mpClose) mpClose.addEventListener('click', function(){ setTimeout(posFab, 10); });
-  setTimeout(posFab, 250);
-  setTimeout(posFab, 900);
-  setTimeout(posFab, 1800);
+  if(mpClose) mpClose.addEventListener('click', function(){ setTimeout(scanAndLock, 0); setTimeout(scanAndLock, 120); });
+  scanAndLock();
+  setTimeout(scanAndLock, 250);
+  setTimeout(scanAndLock, 900);
+  setTimeout(scanAndLock, 1800);
 })();
 </script>
 </body>
