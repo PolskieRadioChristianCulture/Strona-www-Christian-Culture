@@ -85,8 +85,8 @@ html[data-theme="light"] .bottomnav{background:rgba(255,255,255,.95)}
 /* ---------- Facebook-style Composer & Stories 24h ---------- */
 .composer-card{margin-top:0;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px 16px 12px;box-shadow:var(--shadow)}
 .composer-row{display:flex;align-items:center;gap:11px}
-.composer-avatar{width:42px;height:42px;border-radius:50%;overflow:hidden;border:2px solid var(--or);background:#000;flex:0 0 42px;display:block}
-.composer-avatar img{width:100%;height:100%;object-fit:cover}
+.composer-avatar{width:42px;height:42px;aspect-ratio:1/1;border-radius:50%;overflow:hidden;border:2px solid var(--or);background:#000;flex:0 0 42px;display:block}
+.composer-avatar img{width:100%;height:100%;object-fit:cover;object-position:center top}
 .composer-trigger{flex:1;min-width:0;height:44px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--mut);text-align:left;padding:0 18px;font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .composer-trigger:hover{border-color:var(--or);color:var(--ink)}
 .composer-icons{display:flex;align-items:center;gap:4px;flex:0 0 auto}
@@ -120,7 +120,7 @@ html[data-theme="light"] .bottomnav{background:rgba(255,255,255,.95)}
 
 /* ---------- UX polish on posts ---------- */
 .post{scroll-margin-top:88px}
-.avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
+.avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center top;display:block}
 .media{cursor:zoom-in}
 .media-title a{color:inherit;text-decoration:none}
 .media-title a:hover{text-decoration:underline}
@@ -305,7 +305,7 @@ html[data-theme="light"] .cc-compose-ta,html[data-theme="light"] .cc-compose-inp
 .post-menu-pop button.danger{color:#ff5b5b}
 .post-menu-pop button.danger:hover{background:rgba(255,91,91,.12);color:#ff7a7a}
 .comment{align-items:flex-start}
-.comment .avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.comment .avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center top}
 .comment-bubble{flex:1;min-width:0;background:var(--card2);border-radius:14px;padding:9px 13px;font-size:14px;line-height:1.5;word-wrap:break-word}
 .comment-meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:2px}
 .comment-meta b{font-size:13px}
@@ -414,7 +414,7 @@ html[data-theme="light"] .comment-bubble{background:#f1ede8;color:#171412}
 .post{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:visible;box-shadow:var(--shadow);animation:rise .6s ease both}
 @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 .post-head{display:flex;align-items:center;gap:11px;padding:15px 17px 12px}
-.avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(145deg,#262628,#111);border:2px solid var(--or);display:grid;place-items:center;flex:0 0 44px}
+.avatar{width:44px;height:44px;aspect-ratio:1/1;border-radius:50%;overflow:hidden;background:linear-gradient(145deg,#262628,#111);border:2px solid var(--or);display:block;flex:0 0 44px}
 .post-head .who{font-weight:800;display:flex;align-items:center;gap:6px;font-size:15px}
 .post-head .meta{color:var(--mut);font-size:13px;font-weight:600}
 .badge{margin-left:auto;font-size:11px;font-weight:900;letter-spacing:.1em;padding:7px 10px;border-radius:8px;background:#fff;color:#000;white-space:nowrap}
@@ -443,7 +443,7 @@ html[data-theme="light"] .comment-bubble{background:#f1ede8;color:#171412}
 .comments{display:none;border-top:1px solid var(--line);padding:14px 17px 17px;background:var(--bg2);border-bottom-left-radius:23px;border-bottom-right-radius:23px}
 .comments.open{display:block}
 .comment{display:flex;gap:10px;margin-bottom:12px}
-.comment .avatar{width:34px;height:34px;flex-basis:34px;border-width:1px;font-size:12px;font-weight:900}
+.comment .avatar{width:34px;height:34px;aspect-ratio:1/1;flex:0 0 34px;border-width:1px;font-size:12px;font-weight:900;display:grid;place-items:center;overflow:hidden}
 .comment div{background:var(--card2);border-radius:14px;padding:9px 13px;font-size:14px;line-height:1.5}
 .comment b{display:block;font-size:13px}
 .comment-form{display:flex;gap:9px}
