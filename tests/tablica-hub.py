@@ -5,7 +5,7 @@ import sys
 from playwright.sync_api import sync_playwright
 
 live = '--live' in sys.argv
-assets = {'/js/cc-radio-catalog.js','/data/cc-channels.json','/data/wizytowki-katalog.json','/data/tablica-katalog.json','/Tablica','/data/tablica-feed.json','/js/cc-ramowka.js','/api/milion/count',
+assets = {'/images/tablica/live-2026-12-20-pozioma.svg','/images/tablica/live-2026-12-20-pionowa.svg','/js/cc-radio-catalog.js','/data/cc-channels.json','/data/wizytowki-katalog.json','/data/tablica-katalog.json','/Tablica','/data/tablica-feed.json','/js/cc-ramowka.js','/api/milion/count',
           '/data/werset_dnia_365_bcc.json','/fundacja/data/zbiorka.json','/data/tablica-ranking.json',
           '/data/shorts/shorts_feed.json','/css/cc-mobile-edge.css','/js/tablica-full-features.js'}
 def route(r):
@@ -124,5 +124,20 @@ with sync_playwright() as pw:
         p.locator('.ds-viewer button').click()
         p.wait_for_selector('.ds-viewer iframe',state='detached')
     print('Katalog OK')
+    # A portrait slide must not stretch a landscape broadcast.
+    p.evaluate("""() => {
+        const sample = {id:'ratio-live',cat:'live',sourceCategory:'live',badgeVariant:'live',
+            media:{img:'/images/tablica/live-2026-12-20-pozioma.svg',
+                   gallery:[{img:'/images/tablica/live-2026-12-20-pionowa.svg'}]}};
+        document.querySelector('#posts').insertAdjacentHTML('afterbegin',postHTML(sample,0));
+    }""")
+    sample=p.locator('#ratio-live .media')
+    sample.scroll_into_view_if_needed()
+    sample.evaluate('el=>Promise.all([...el.querySelectorAll("img")].map(img=>{img.loading="eager";return img.decode()}))')
+    for w in [320,390,768,1440,1920]:
+        p.set_viewport_size(dict(width=w,height=940))
+        dims=sample.evaluate("""el=>[el,...el.querySelectorAll('.media-gallery,img')].map(e=>[e.clientWidth,e.clientHeight])""")
+        assert len(dims)==4 and all(x>0 and abs(x*9/16-y)<=1 for x,y in dims), (w,dims)
+    print('LIVE 16:9 OK')
     assert not errors,errors
     browser.close()

@@ -566,6 +566,7 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
 <link rel="stylesheet" href="/css/tablica-discover.css?v=1">
 <script defer src="/js/cc-radio-catalog.js"></script>
 <script defer src="/js/tablica-discover.js?v=1"></script>
+<link rel="stylesheet" href="/css/tablica-live.css?v=1">
 </head>
 <body>
 
@@ -1055,7 +1056,7 @@ function postHTML(p, idx){
   try{ heartOn = (JSON.parse(localStorage.getItem('cc-tablica-hearts') || '[]') || []).indexOf(id) !== -1; }catch(e){}
   var cachedCount = (window.__ccTablicaCommentCounts && typeof window.__ccTablicaCommentCounts[id] === 'number') ? window.__ccTablicaCommentCounts[id] : 0;
 
-  return '<article class="post" id="'+escapeHtml(id)+'" data-cat="'+escapeHtml(cat)+'" data-saved="'+(isSaved?'1':'0')+'" data-author-slug="'+escapeHtml(p.authorSlug||'')+'" data-author-uid="'+escapeHtml(p.authorUid||'')+'" data-author-name="'+escapeHtml(author)+'" data-cloud-id="'+escapeHtml(p.cloudId||'')+'" data-search="'+escapeHtml(searchText)+'">'
+  return '<article class="post" id="'+escapeHtml(id)+'" data-cat="'+escapeHtml(cat)+'"'+(p.badgeVariant==='live'||p.sourceCategory==='live'||(!p.sourceCategory&&cat==='live')?' data-live':'')+' data-saved="'+(isSaved?'1':'0')+'" data-author-slug="'+escapeHtml(p.authorSlug||'')+'" data-author-uid="'+escapeHtml(p.authorUid||'')+'" data-author-name="'+escapeHtml(author)+'" data-cloud-id="'+escapeHtml(p.cloudId||'')+'" data-search="'+escapeHtml(searchText)+'">'
     + '<div class="post-head"><span class="avatar"><img src="'+escapeHtml(safeUrl(p.authorAvatar || '/images/cc-globe-flame-logo.png', false) || '/images/cc-globe-flame-logo.png')+'" alt="'+escapeHtml(author)+'" width="44" height="44" loading="lazy"></span>'
     + '<div><div class="who">'+escapeHtml(author)+' '+ICONS.check+(p.isCloud ? '<span class="lumina-badge-tag">LUMINA</span>' : '')+'</div><div class="meta">'+escapeHtml(meta)+(relTime ? '<span class="meta-sep">·</span><span class="post-time">'+escapeHtml(relTime)+'</span>' : '')+'</div></div>'
     + '<div class="post-head-right">'+badgeHTML(p)+'<div class="post-menu"><button type="button" class="post-more-btn" aria-label="Więcej opcji">⋯</button><div class="post-menu-pop">'+menuItems+'</div></div></div></div>'
