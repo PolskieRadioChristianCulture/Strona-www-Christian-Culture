@@ -1102,8 +1102,13 @@ window.__ccTablicaFeedMeta = { source: 'fallback', count: POSTS.length };
         updatedAt: data.updatedAt || null
       };
       if(nextSig === renderedSig) return;
-      POSTS = incoming;
+      window.__ccCuratedTablicaPosts = incoming.slice();
       renderedSig = nextSig;
+      if(typeof window.__ccMergeTablicaFeed === 'function'){
+        window.__ccMergeTablicaFeed();
+        return;
+      }
+      POSTS = incoming;
       postsEl.innerHTML = POSTS.map(postHTML).join(''); if(window.positionSupport) positionSupport();
       if(typeof renderStories === 'function') renderStories(POSTS);
       if(typeof applyFilter === 'function') applyFilter();
