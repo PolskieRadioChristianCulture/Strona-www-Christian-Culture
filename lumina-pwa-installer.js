@@ -532,6 +532,9 @@
         if (deferredInstallPrompt) {
             deferredInstallPrompt.prompt();
             deferredInstallPrompt.userChoice.then((choiceResult) => {
+                if (window.CCAnalyticsMC && typeof window.CCAnalyticsMC.trackAppInstallOutcome === 'function') {
+                    window.CCAnalyticsMC.trackAppInstallOutcome(choiceResult && choiceResult.outcome, 'lumina');
+                }
                 if (choiceResult.outcome === 'accepted') {
                     console.log('[LUMINA PWA] Użytkownik zaakceptował instalację aplikacji.');
                 }

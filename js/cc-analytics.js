@@ -599,6 +599,132 @@
   var SHARE_RE = /facebook\.com\/sharer|twitter\.com\/intent|x\.com\/intent|wa\.me\/\?text|api\.whatsapp\.com\/send\?text|linkedin\.com\/share|t\.me\/share/i;
   var FILE_DOWNLOAD_RE = /\.(pdf|epub|mobi|mp3|wav|m4a|zip|docx)(\?|$|#)/i;
   var BOOK_PAGE_RE = /\/(jak-sie-narobic-i-nie-zarobic|jak-znalezc-czas-na-wszystko|pokonac-goliata|kod|u-boku-diabla|bog-jest-miloscia|prawda-bez-filtra|wioletta\/pardon-czy-to-milosc|biblioteka-pionierow|ksiazki-autora|the-journal)(\b|\/|$|\.html)/i;
+  var PLAY_STORE_RE = /play\.google\.com\/store\/apps\//i;
+
+  function detectAppInfoFromUrl(rawUrl) {
+    var s = String(rawUrl || '').toLowerCase();
+    var appName = 'cc_app';
+    if (/lumi[-_]?mess/.test(s)) appName = 'lumi_mess';
+    else if (/biblia[-_]?audio/.test(s)) appName = 'biblia_audio_cc';
+    else if (/mojabiblia/.test(s)) appName = 'mojabiblia_cc';
+    else if (/dobrze[-_]?ze[-_]?jestes/.test(s)) appName = 'dobrze_ze_jestes';
+    else if (/holos/.test(s)) appName = 'holos_life_os';
+    else if (/organizer|blizej[-_]?boga/.test(s)) appName = 'blizej_boga_organizer';
+    else if (/player[-_]?radio|\/aplikacje\/player/.test(s)) appName = 'player_radio_cc';
+    else if (/wyszukiwarka[-_]?windows/.test(s)) appName = 'wyszukiwarka_windows';
+    else if (/pl\.cclite\.app|cclite/.test(s)) appName = 'cc_lite';
+    else if (/\/lumina\b|lumina-\d/.test(s)) appName = 'lumina';
+
+    var verMatch = String(rawUrl || '').match(/[-_](\d+\.\d+(?:\.\d+)?)\.(?:apk|exe|msi|zip)(?:\?|#|$)/i);
+    var appVersion = verMatch ? verMatch[1] : '';
+    var platform = 'android';
+    if (/\.(exe|msi)(\?|$)/i.test(s) || /wyszukiwarka[-_]?windows/.test(s)) platform = 'windows';
+    else if (/cclite\.pl|\/cclite\//.test(s) && !/play\.google\.com/.test(s)) platform = 'pwa';
+
+    return { appName: appName, appVersion: appVersion, platform: platform };
+  }
+
+  function detectInstalledAppContext() {
+    var qs = (typeof location !== 'undefined' && location.search) ? location.search : '';
+    var p = String((typeof location !== 'undefined' && location.pathname) || '/').toLowerCase();
+    var ref = (typeof document !== 'undefined' && document.referrer) ? document.referrer : '';
+    var isStandalone = false;
+    try {
+      if (typeof window !== 'undefined' && typeof window.matchMedia === 'function') {
+        isStandalone = window.matchMedia('(display-mode: standalone)').matches === true;
+      }
+      if (!isStandalone && typeof navigator !== 'undefined' && navigator.standalone === true) {
+        isStandalone = true;
+      }
+    } catch (_) {}
+
+    var isLumiAndroid = /[?&]source=lumi_android\b/i.test(qs) || /cc\.polskieradio\.lumimess/i.test(ref);
+    var isLumiPwa = /[?&]source=lumi_app\b/i.test(qs);
+    var isAndroidTwa = isLumiAndroid || /^android-app:\/\//i.test(ref);
+    var verMatch = qs.match(/[?&]app_v=([a-zA-Z0-9._-]{1,20})/);
+    var appVersion = verMatch ? verMatch[1] : '';
+    var isMessSurface = /^\/(mess|czat|lumi|messenger|lumimess)(\/|$)/i.test(p) ||
+      isLumiAndroid || isLumiPwa ||
+      (typeof document !== 'undefined' && document.documentElement &&
+        document.documentElement.classList &&
+        typeof document.documentElement.classList.contains === 'function' &&
+        document.documentElement.classList.contains('lumi-mess-page'));
+
+    var appName = isMessSurface ? 'lumi_mess' : (detectServiceGroup(p) || 'cc_app');
+    var launchMode = isAndroidTwa ? 'android_twa' : ((isStandalone || isLumiPwa) ? 'pwa_standalone' : 'web_browser');
+    var platform = isAndroidTwa ? 'android' : ((isStandalone || isLumiPwa) ? 'pwa' : 'web');
+
+    return {
+      isInstalled: isAndroidTwa || isStandalone || isLumiPwa,
+      isMessSurface: isMessSurface,
+      appName: appName,
+      appPlatform: platform,
+      launchMode: launchMode,
+      appVersion: appVersion
+    };
+  }
+
+  // Automatyczne wykrycie uruchomienia zainstalowanej aplikacji (Android TWA / PWA) i LUMI MESS
+  function trackInstalledAppSession() {
+    try {
+      var ctx = detectInstalledAppContext();
+      var ssKeyOpen = 'cc_ga_app_open_' + ctx.appName + '_' + ctx.launchMode;
+      var alreadyOpen = false;
+      try {
+        alreadyOpen = (typeof sessionStorage !== 'undefined' && sessionStorage.getItem(ssKeyOpen) === '1');
+      } catch (_) {}
+
+      if (ctx.isInstalled && !alreadyOpen) {
+        try { if (typeof sessionStorage !== 'undefined') sessionStorage.setItem(ssKeyOpen, '1'); } catch (_) {}
+        ccTrack('app_open_installed', {
+          app_name: ctx.appName,
+          app_platform: ctx.appPlatform,
+          app_launch_mode: ctx.launchMode,
+          app_version: ctx.appVersion || 'unknown'
+        });
+      }
+
+      if (ctx.isMessSurface) {
+        var ssKeyMess = 'cc_ga_lumi_mess_open_' + ctx.launchMode;
+        var alreadyMess = false;
+        try {
+          alreadyMess = (typeof sessionStorage !== 'undefined' && sessionStorage.getItem(ssKeyMess) === '1');
+        } catch (_) {}
+        if (!alreadyMess) {
+          try { if (typeof sessionStorage !== 'undefined') sessionStorage.setItem(ssKeyMess, '1'); } catch (_) {}
+          var qsMess = (typeof location !== 'undefined' && location.search) ? location.search : '';
+          var roomType = /[?&]room=public\b/i.test(qsMess) ? 'public' : (/[?&]room=tv_/i.test(qsMess) ? 'tv_room' : 'default');
+          ccTrack('lumi_mess_open', {
+            app_name: 'lumi_mess',
+            app_platform: ctx.appPlatform,
+            app_launch_mode: ctx.launchMode,
+            app_version: ctx.appVersion || 'unknown',
+            room_type: roomType
+          });
+        }
+      }
+    } catch (_) {}
+  }
+
+  trackInstalledAppSession();
+
+  if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') {
+    window.addEventListener('beforeinstallprompt', function () {
+      var ctx = detectInstalledAppContext();
+      ccTrack('pwa_install_prompt_available', {
+        app_name: ctx.appName,
+        app_platform: 'pwa'
+      });
+    });
+    window.addEventListener('appinstalled', function () {
+      var ctx = detectInstalledAppContext();
+      ccTrack('pwa_app_installed', {
+        app_name: ctx.appName,
+        app_platform: 'pwa',
+        download_channel: 'pwa_install'
+      });
+    });
+  }
 
   function detectDownloadCategory(fileName, ext) {
     var fn = String(fileName || '').toLowerCase();
@@ -663,12 +789,47 @@
     var hasDownloadAttr = typeof a.hasAttribute === 'function' ? a.hasAttribute('download') : false;
     var giftAlbum = (a.dataset && a.dataset.giftAlbum) || '';
 
-    if (/\.apk(\?|$)/i.test(href)) {
+    if (/\.apk(\?|$|#)/i.test(href)) {
+      var apkInfo = detectAppInfoFromUrl(href);
+      var apkVersion = (a.dataset && a.dataset.version) || apkInfo.appVersion || 'unknown';
       ccTrack('app_apk_download', {
         app_platform: 'android',
-        app_name: /lumi-mess/i.test(href) ? 'lumi_mess' : 'cc_app',
+        app_name: apkInfo.appName,
+        app_version: apkVersion,
+        download_channel: 'apk',
         link_url: a.href,
         place: place || 'download_link'
+      });
+      ccTrack('app_download_click', {
+        app_platform: 'android',
+        app_name: apkInfo.appName,
+        app_version: apkVersion,
+        download_channel: 'apk',
+        link_url: a.href,
+        link_text: linkText,
+        place: place || 'download_link'
+      });
+    } else if (/\.(exe|msi)(\?|$|#)/i.test(href)) {
+      var winInfo = detectAppInfoFromUrl(href);
+      var winVersion = (a.dataset && a.dataset.version) || winInfo.appVersion || 'unknown';
+      ccTrack('app_download_click', {
+        app_platform: 'windows',
+        app_name: winInfo.appName,
+        app_version: winVersion,
+        download_channel: 'windows_installer',
+        link_url: a.href,
+        link_text: linkText,
+        place: place || 'download_link'
+      });
+    } else if (PLAY_STORE_RE.test(href)) {
+      var playInfo = detectAppInfoFromUrl(href);
+      ccTrack('app_download_click', {
+        app_platform: 'android',
+        app_name: playInfo.appName,
+        download_channel: 'google_play',
+        link_url: a.href,
+        link_text: linkText,
+        place: place || 'play_store_link'
       });
     } else if (FILE_DOWNLOAD_RE.test(href) || hasDownloadAttr) {
       var extMatch = href.match(/\.([a-z0-9]{2,5})(?:\?|#|$)/i);
@@ -984,6 +1145,35 @@
         verified_payment: true,
         method: String(verifiedConfirmation.method || 'online').slice(0, 40)
       });
+    },
+
+    // B6. Pobieranie aplikacji, instalacje PWA i użycie LUMI MESS
+    trackAppDownloadClick: function (params) {
+      return ccTrack('app_download_click', {
+        app_name: String((params && params.app_name) || 'cc_app').slice(0, 60),
+        app_platform: String((params && params.app_platform) || 'android').slice(0, 30),
+        app_version: String((params && params.app_version) || 'unknown').slice(0, 30),
+        download_channel: String((params && params.download_channel) || 'apk').slice(0, 40),
+        place: String((params && params.place) || 'app_cta').slice(0, 60)
+      });
+    },
+    trackAppInstallOutcome: function (outcome, appName) {
+      var ev = outcome === 'accepted' ? 'pwa_install_prompt_accepted' : 'pwa_install_prompt_dismissed';
+      var ctx = detectInstalledAppContext();
+      return ccTrack(ev, {
+        app_name: String(appName || ctx.appName || 'cc_app').slice(0, 60),
+        app_platform: 'pwa',
+        download_channel: 'pwa_install'
+      });
+    },
+    trackLumiMessEvent: function (eventName, params) {
+      var ctx = detectInstalledAppContext();
+      return ccTrack(String(eventName || 'lumi_mess_interaction'), Object.assign({
+        app_name: 'lumi_mess',
+        app_platform: ctx.appPlatform,
+        app_launch_mode: ctx.launchMode,
+        app_version: ctx.appVersion || 'unknown'
+      }, params || {}));
     },
 
     // Wewnętrzny pomocnik do symulacji kroku czasu zaangażowania w testach

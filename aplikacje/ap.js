@@ -114,7 +114,10 @@
     pwaInstallBtn.addEventListener('click', function () {
       if (!deferredInstall) return;
       deferredInstall.prompt();
-      deferredInstall.userChoice.then(function () {
+      deferredInstall.userChoice.then(function (choice) {
+        if (window.CCAnalyticsMC && typeof window.CCAnalyticsMC.trackAppInstallOutcome === 'function') {
+          window.CCAnalyticsMC.trackAppInstallOutcome(choice && choice.outcome, 'aplikacje_hub');
+        }
         deferredInstall = null;
         pwaInstallBtn.hidden = true;
       }).catch(function () {});

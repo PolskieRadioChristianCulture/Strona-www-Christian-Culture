@@ -8,6 +8,7 @@ function createTelemetrySandbox(pathname = '/', opts = {}) {
   const listeners = {};
   const winListeners = {};
   const store = { ...(opts.localStorage || {}) };
+  const sStore = { ...(opts.sessionStorage || {}) };
 
   class HTMLMediaElement {
     constructor() {
@@ -30,6 +31,11 @@ function createTelemetrySandbox(pathname = '/', opts = {}) {
     getItem: (k) => (k in store ? store[k] : null),
     setItem: (k, v) => { store[k] = String(v); },
     removeItem: (k) => { delete store[k]; }
+  };
+  const sessionStorage = {
+    getItem: (k) => (k in sStore ? sStore[k] : null),
+    setItem: (k, v) => { sStore[k] = String(v); },
+    removeItem: (k) => { delete sStore[k]; }
   };
 
   const win = {
@@ -55,6 +61,7 @@ function createTelemetrySandbox(pathname = '/', opts = {}) {
     Intl,
     WeakMap,
     localStorage,
+    sessionStorage,
     location: {
       pathname,
       search: opts.search || '',
@@ -90,7 +97,7 @@ function createTelemetrySandbox(pathname = '/', opts = {}) {
       }
     }));
   };
-  return { events, win, clickLink, clickCopyAccount };
+  return { events, win, winListeners, clickLink, clickCopyAccount };
 }
 
 test('Domknięcie luk GA4: kluczowe powierzchnie mają G-Y4EFTVBPE3 i cc-analytics.js z zachowaniem zgody LUMINA', () => {
@@ -247,4 +254,44 @@ test('Globalne śledzenie pobrań książek (PDF/EPUB), kliknięć książek, al
 
   const fundacjaClick = events.find((e) => e.name === 'donate_click' && e.params.support_method === 'fundacja');
   assert.ok(fundacjaClick, 'Brak zdarzenia donate_click dla /fundacja');
+});
+
+test('Pobieranie aplikacji (APK, Google Play, Windows), instalacja PWA i użycie LUMI MESS (Android TWA / PWA)', () => {
+  const hub = createTelemetrySandbox('/aplikacje/');
+  hub.clickLink('/aplikacje/lumi-mess/LUMI-MESS-1.1.2.apk', 'download');
+  hub.clickLink('/aplikacje/player/Player-Radio-CC-2.0.0.apk', 'btnInstallAndroid');
+  hub.clickLink('https://play.google.com/store/apps/details?id=pl.cclite.app&hl=pl', 'hero');
+  hub.clickLink('/aplikacje/wyszukiwarka-windows/CC-Wyszukiwarka-1.0.0.exe', 'winDl');
+
+  const dls = hub.events.filter((e) => e.name === 'app_download_click');
+  assert.equal(dls.length, 4, 'Wszystkie 4 kliknięcia pobierania muszą wywołać app_download_click');
+  assert.equal(dls[0].params.app_name, 'lumi_mess');
+  assert.equal(dls[0].params.app_version, '1.1.2');
+  assert.equal(dls[0].params.download_channel, 'apk');
+  assert.equal(dls[1].params.app_name, 'player_radio_cc');
+  assert.equal(dls[1].params.app_version, '2.0.0');
+  assert.equal(dls[2].params.app_name, 'cc_lite');
+  assert.equal(dls[2].params.download_channel, 'google_play');
+  assert.equal(dls[3].params.app_name, 'wyszukiwarka_windows');
+  assert.equal(dls[3].params.app_platform, 'windows');
+
+  // Instalacja PWA
+  (hub.winListeners.beforeinstallprompt || []).forEach((fn) => fn({}));
+  hub.win.CCAnalyticsMC.trackAppInstallOutcome('accepted', 'lumi_mess');
+  (hub.winListeners.appinstalled || []).forEach((fn) => fn({}));
+  assert.ok(hub.events.some((e) => e.name === 'pwa_install_prompt_available'));
+  assert.ok(hub.events.some((e) => e.name === 'pwa_install_prompt_accepted' && e.params.app_name === 'lumi_mess'));
+  assert.ok(hub.events.some((e) => e.name === 'pwa_app_installed'));
+
+  // Otwarcie natywnej aplikacji Android LUMI MESS (TWA)
+  const twa = createTelemetrySandbox('/mess', { search: '?room=public&source=lumi_android&app_v=6' });
+  const appOpen = twa.events.find((e) => e.name === 'app_open_installed');
+  const messOpen = twa.events.find((e) => e.name === 'lumi_mess_open');
+  assert.ok(appOpen, 'Brak app_open_installed dla LUMI MESS Android TWA');
+  assert.equal(appOpen.params.app_name, 'lumi_mess');
+  assert.equal(appOpen.params.app_platform, 'android');
+  assert.equal(appOpen.params.app_launch_mode, 'android_twa');
+  assert.equal(appOpen.params.app_version, '6');
+  assert.ok(messOpen, 'Brak lumi_mess_open dla LUMI MESS Android TWA');
+  assert.equal(messOpen.params.room_type, 'public');
 });
