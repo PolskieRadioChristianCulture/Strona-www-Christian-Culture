@@ -6,7 +6,7 @@ alwaysApply: true
 # CHRISTIAN CULTURE — PROTOKÓŁ WERYFIKACJI BIBLIJNEJ
 ## Instrukcja operacyjna dla @001 (Antigravity), @150 i wszystkich agentów EkoCC
 **Wersja:** 2.0 — 20.12.2026 *(zastępuje wersję 1.0 z 20.10.2026; decyzja Prezesa Christian Culture — Cezarego Rogowskiego, `JOMA-STD-CYTOWANIE-BCC-20261220` / `BCC-DEC-012`)*  
-**Status:** standard redakcyjny obowiązujący w procedurach wykonawczych i CI  
+**Status:** standard redakcyjny zapisany w `@Joma` i `@ICC` — **pełne przełączenie cytowania ekosystemu z UBG na BCC nastąpi dopiero po przetłumaczeniu całej Biblii Christian Culture (66/66 ksiąg, 1 189 rozdziałów)** (doprecyzowanie Prezesa Christian Culture z `2026-12-20 10:36 CET`)  
 **Nadrzędna reguła:** @777 — zbiór wspólnych zasad, NIE agent  
 **Właściciel publikacji:** @001 | **Niezależny recenzent:** @150 | **Decyzja doktrynalna:** Prezes Christian Culture — Cezary Rogowski
 
@@ -16,8 +16,8 @@ Każda treść przedstawiająca Boga, Jezusa Chrystusa, Ducha Świętego, charak
 Model AI jest narzędziem pomocniczym, nie autorytetem nad tekstem źródłowym. Nie dopisywać Bożych obietnic nieobecnych w Biblii, nie stawiać sensacyjnych tez o datach wydarzeń eschatologicznych, nie uzależniać łaski Bożej od finansowego wsparcia misji, nie obiecywać automatycznych uzdrowień, sukcesu materialnego lub uwolnienia od uzależnienia. Świadectwo osobiste przedstawia się jako relację konkretnego człowieka, nie jako powszechną gwarancję wyniku.
 
 ## 2. Źródła i hierarchia ich wykorzystania (Aktualizacja 2026-12-20)
-1. **Podstawowy i jedyny domyślny przekład do cytowania: Biblia Christian Culture (BCC)** — https://polskieradio.cc/biblia-christian-culture/ (kanoniczne zasoby w repozytorium: `data/bcc/chapters/<BOOK>/<NNN>.json`, opublikowane rozdziały `biblia-christian-culture/<ksiega>/<rozdzial>/tekst/index.html`, `biblia-christian-culture/llms.txt` oraz `data/werset_dnia_365_bcc.json`). **Od 20.12.2026 nie używamy już domyślnie UBG (Uwspółcześnionej Biblii Gdańskiej) ani Biblii Gdańskiej.** Bez weryfikacji dosłownego brzmienia w kanonicznych plikach BCC nie wolno oznaczać tekstu jako cytat `BCC`.
-2. **Zasada dla ksiąg jeszcze nieopublikowanych w BCC:** pełna procedura przejściowa w `Misja CC/JOMA_SHARED_MEMORY/konstytucja/JOMA_STANDARD_CYTOWANIE_BIBLIA_CHRISTIAN_CULTURE_2026-12-20.md` (Priorytet 1: wybór wersetów z już opublikowanych ksiąg BCC → Priorytet 2: najpierw przekład brakującego rozdziału z `WLC/SBLGNT` wg Konstytucji BCC → Priorytet 3: w pilnej ciągłości jawnie oznaczony przekład roboczy z oryginału, nigdy ciche podstawienie UBG pod etykietą `BCC`).
+1. **Docelowy podstawowy i jedyny domyślny przekład do cytowania: Biblia Christian Culture (BCC)** — https://polskieradio.cc/biblia-christian-culture/ (kanoniczne zasoby w repozytorium: `data/bcc/chapters/<BOOK>/<NNN>.json`, opublikowane rozdziały `biblia-christian-culture/<ksiega>/<rozdzial>/tekst/index.html`, `biblia-christian-culture/llms.txt` oraz `data/werset_dnia_365_bcc.json`). **Warunek wejścia w życie (`2026-12-20 10:36 CET`):** pełne przełączenie ekosystemu i automatów z UBG / Biblii Gdańskiej na **BCC** nastąpi **dopiero po przetłumaczeniu całej Biblii Christian Culture (66/66 ksiąg, 1 189 rozdziałów)**. Do tego czasu nie przełączamy przedwcześnie działających automatów UBG. Bez weryfikacji dosłownego brzmienia w kanonicznych plikach BCC nie wolno oznaczać tekstu jako cytat `BCC`.
+2. **Etap do ukończenia 66/66 ksiąg BCC:** szczegóły w `Misja CC/JOMA_SHARED_MEMORY/konstytucja/JOMA_STANDARD_CYTOWANIE_BIBLIA_CHRISTIAN_CULTURE_2026-12-20.md` — priorytetem jest ukończenie brakujących 36 ksiąg ST, a pełna migracja ekosystemu na BCC nastąpi jednorazowo po zamknięciu całego kanonu 66/66 ksiąg.
 3. **MojaBiblia CC (narzędzie interlinearne i porównawcze):** https://polskieradio.cc/mojabiblia — narzędzie badania kontekstu, analizy leksykalnej, morfologii, kodów Stronga oraz porównań przekładów historycznych; nie zastępuje BCC jako podstawowego źródła cytatów.
 4. Interlinia, hebrajski/greka (`WLC / OSHB`, `SBLGNT`), morfologia i leksykon Stronga wspierają analizę znaczeń, ale **numer Stronga ani pojedyncze hasło słownika nie rozstrzygają automatycznie doktryny**. Podawać kontekst, gramatykę i zakres znaczeń.
 5. Dodatkowe komentarze i opracowania to źródła wtórne; wymagają atrybucji i odróżnienia od tekstu natchnionego. Nie zastępują Biblii.
@@ -50,7 +50,7 @@ Model AI jest narzędziem pomocniczym, nie autorytetem nad tekstem źródłowym.
 ## 4. Czerwone flagi — nie przepuszczać bez korekty
 - „Biblia mówi...” bez możliwego do potwierdzenia fragmentu albo ze zmianą jego sensu.
 - Zmiana cytatu, wymyślenie z pamięci albo ciche podstawienie UBG i podszycie się pod dosłowną `BCC`.
-- Domyślne cytowanie UBG / Biblii Gdańskiej zamiast `BCC` tam, gdzie rozdział jest już opublikowany w `BCC` (lub bez udokumentowanego wyjątku przejściowego).
+- Po pełnym przełączeniu (po ukończeniu 66/66 ksiąg BCC): domyślne cytowanie UBG / Biblii Gdańskiej zamiast `BCC` bez wyraźnego wyjątku porównawczego.
 - Przemilczenie sąsiednich wersetów zmieniających wniosek.
 - „Bóg gwarantuje Ci...” dla korzyści doczesnej, zdrowia, majątku albo skutku modlitwy — bez solidnej podstawy i właściwego kontekstu.
 - Utożsamienie publicznego wydarzenia z konkretnym proroctwem jako stwierdzony fakt bez wykazania podstaw interpretacji.

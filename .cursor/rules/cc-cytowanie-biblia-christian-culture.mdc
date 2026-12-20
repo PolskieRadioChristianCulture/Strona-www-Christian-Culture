@@ -1,26 +1,25 @@
 ---
-description: Obowiązkowy standard cytowania Biblii Christian Culture (BCC) zamiast Biblii Gdańskiej / UBG w całym ekosystemie Christian Culture (JOMA-STD-CYTOWANIE-BCC-20261220)
+description: Docelowy standard cytowania Biblii Christian Culture (BCC) zamiast Biblii Gdańskiej / UBG — aktywacja pełnego przełączenia po przetłumaczeniu całych 66/66 ksiąg BCC (JOMA-STD-CYTOWANIE-BCC-20261220)
 alwaysApply: true
 ---
 
-# OBOWIĄZKOWY STANDARD — CYTOWANIE BIBLII CHRISTIAN CULTURE (BCC) ZAMIAST BIBLII GDAŃSKIEJ / UBG
+# OBOWIĄZUJĄCY STANDARD DOCELOWY — CYTOWANIE BIBLII CHRISTIAN CULTURE (BCC) ZAMIAST BIBLII GDAŃSKIEJ / UBG
 
 - **Identyfikator:** `JOMA-STD-CYTOWANIE-BCC-20261220` (`BCC-DEC-012`)
-- **Decyzja:** Prezes Christian Culture — Cezary Rogowski (`2026-12-20`)
+- **Decyzja:** Prezes Christian Culture — Cezary Rogowski (`2026-12-20`, warunek aktywacji doprecyzowany `2026-12-20 10:36 CET`)
 - **Dokument normatywny:** `Misja CC/JOMA_SHARED_MEMORY/konstytucja/JOMA_STANDARD_CYTOWANIE_BIBLIA_CHRISTIAN_CULTURE_2026-12-20.md`
 
 ## Zasady bezwzględne dla wszystkich agentów (`@Joma` / `@ICC` / `@777`)
 
-1. **Jedynie Biblia Christian Culture (BCC) jako domyślny przekład do cytowania:**
-   - W całym ekosystemie Christian Culture przechodzimy z cytowania Biblii Gdańskiej / UBG (Uwspółcześnionej Biblii Gdańskiej) na nasz własny przekład **Biblia Christian Culture (BCC)** (`https://polskieradio.cc/biblia-christian-culture/`).
-   - Źródło kanoniczne w repozytorium: `data/bcc/chapters/<BOOK>/<NNN>.json` (Warstwa I — Przekład), opublikowane rozdziały `biblia-christian-culture/<ksiega>/<rozdzial>/tekst/index.html` (na 2026-12-20 już **30 ksiąg i 526 rozdziałów**: cały NT 27/27 + 1 Mojżeszowa + Psalmy 1–150 + Izajasza 1–66) oraz `data/werset_dnia_365_bcc.json`.
-   - Dosłowne cytaty oznaczamy **`(BCC)`** lub **`Biblia Christian Culture`** i linkujemy do kanonicznego rozdziału BCC.
-2. **Zakaz domyślnego używania UBG / Biblii Gdańskiej oraz zakaz zmyślania cytatów:**
-   - Nie cytujemy już domyślnie UBG w nowych artykułach, grafikach, wersetach dnia, postach social media, lekcjach, kazaniach, scenariuszach Shorts/audio ani odpowiedziach.
-   - **Czerwona flaga:** zakaz generowania cytatu z pamięci albo podstawiania tekstu UBG z etykietą `BCC`. Każdy cytat `BCC` weryfikuj znak po znaku z `data/bcc/chapters/`.
-3. **Księgi jeszcze nieprzetłumaczone w BCC (etap przejściowy):**
-   - W publikacjach o swobodnym doborze wersetu **wybieraj wersety wyłącznie z już opublikowanych ksiąg BCC** (`biblia-christian-culture/` / `data/werset_dnia_365_bcc.json`; na 2026-12-20: cały Nowy Testament 27/27 ksiąg + 1 Mojżeszowa 1–50 + Psalmy 1–150 + Izajasza 1–66).
-   - Gdy konkretny materiał wymaga rozdziału jeszcze nieobecnego w BCC: najpierw przetłumacz brakujący rozdział z oficjalnego oryginału (`WLC / OSHB` lub `SBLGNT`) zgodnie z Konstytucją BCC v1.0, a w pilnym trybie ciągłości użyj jawnie oznaczonego przekładu roboczego z oryginału (nigdy nie podpisuj go jako `BCC` bez przejścia standardu BCC).
-4. **Bezpieczna migracja i ochrona historii:**
-   - Nie nadpisuj masowo historycznych logów/archiwów ani zamrożonych kanałów LIVE (`cctv24-worship.html`, `stream-scene.html` itd.).
-   - Nie usuwaj plików `data/bible/*.json` (wspierają interlinearne narzędzie porównawcze `/mojabiblia` i słowniki BCC). Istniejące automaty produkcyjne oparte na UBG (`Werset Dnia`, `Kazania z Pasją`, `Biblia Audio`, `Kurs Codzienny`, `Rut`) migruj na `data/bcc/` w przetestowanych krokach Zero-QA.
+1. **Docelowy jedyny przekład cytowany w ekosystemie — Biblia Christian Culture (BCC):**
+   - Cały ekosystem Christian Culture przechodzi z cytowania Biblii Gdańskiej / UBG (Uwspółcześnionej Biblii Gdańskiej) na nasz własny przekład **Biblia Christian Culture (BCC)** (`https://polskieradio.cc/biblia-christian-culture/`).
+   - Źródło kanoniczne w repozytorium: `data/bcc/chapters/<BOOK>/<NNN>.json` (Warstwa I — Przekład), opublikowane rozdziały `biblia-christian-culture/<ksiega>/<rozdzial>/tekst/index.html` oraz `data/werset_dnia_365_bcc.json`.
+2. **WARUNEK WEJŚCIA W ŻYCIE PRZEŁĄCZENIA (`2026-12-20 10:36 CET`):**
+   - **Przełączenie cytowania w całym ekosystemie i w automatach produkcyjnych nastąpi DOPIERO WTEDY, gdy Biblia Christian Culture będzie przetłumaczona w całości (wszystkie 66 ksiąg / 1 189 rozdziałów).**
+   - **Do czasu ukończenia 66/66 ksiąg BCC (na 2026-12-20 opublikowano 30/66 ksiąg / 526 rozdziałów; brakuje 36 ksiąg ST / 663 rozdziałów):** nie przełączaj przedwcześnie istniejących automatów produkcyjnych opartych na UBG (`Kazania z Pasją`, `Kurs Codzienny`, `Biblia Audio`, `Werset Dnia`, `Rut`). Priorytetem jest dokończenie tłumaczenia pozostałych ksiąg ST.
+   - Dedykowane powierzchnie samej BCC (`/biblia-christian-culture/` oraz wcześniej zatwierdzone moduły BCC, jak karty BCC na `/Tablica`) korzystają wyłącznie z kanonicznego tekstu BCC.
+3. **Zakaz zmyślania cytatów i mieszania etykiet:**
+   - **Czerwona flaga:** bezwzględny zakaz generowania cytatu z pamięci albo podpisywania tekstu UBG etykietą `BCC`. Każdy cytat `BCC` weryfikuj znak po znaku względem kanonicznych plików BCC.
+4. **Bezpieczna migracja po ukończeniu 66/66 ksiąg i ochrona historii:**
+   - Po ukończeniu tłumaczenia całych 66 ksiąg BCC i potwierdzeniu Prezesa Christian Culture wykonujemy pełną, jednolitą migrację automatów z UBG na BCC w przetestowanych krokach Zero-QA.
+   - Nie nadpisuj masowo historycznych logów/archiwów ani zamrożonych kanałów LIVE (`cctv24-worship.html`, `stream-scene.html` itd.) i nie usuwaj `data/bible/*.json` (baza interlinearna `/mojabiblia` i słowniki BCC).
