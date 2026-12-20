@@ -659,6 +659,14 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
         document.getElementById('bellBtn').click();
       });
     </script>
+    <style>
+      .daily-note{display:none}
+      @media(max-width:900px){
+        .daily-note{display:block;color:var(--ink);font-size:13px;line-height:1.5;text-align:center;margin:0 6px 16px}
+        .feed:has(#composerLoginLink[data-logged-in="1"]) .daily-note{display:none}
+      }
+    </style>
+    <p class="daily-note">Czytaj i oglądaj bez konta. Zaloguj się, jeśli chcesz komentować.</p>
     <section class="composer-card" id="ccComposer" aria-label="Dodaj wpis">
       <div class="composer-row">
         <a class="composer-avatar" href="https://polskieradio.cc/lumina" aria-label="Profil Lumina">
