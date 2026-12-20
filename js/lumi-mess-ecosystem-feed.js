@@ -117,7 +117,10 @@
     var body = String(item.body || '').replace(/\n+/g, ' ').replace(/\s+/g, ' ').trim();
     var src = body || sub;
     if (!src) return '';
-    return src.length > 160 ? src.slice(0, 157).trim() + '…' : src;
+    if (src.length <= 160) return src;
+    var cut = src.slice(0, 157);
+    var sp = cut.lastIndexOf(' ');
+    return (sp > 100 ? cut.slice(0, sp) : cut).trim() + '…';
   }
 
   function getImage(item) {
@@ -139,6 +142,7 @@
 
   var state = {
     loaded: false,
+    loadedAt: 0,
     loading: false,
     items: [],
     activeCat: 'all'
@@ -195,8 +199,8 @@
       '.lumi-eco-body{flex:1 1 auto;min-height:0;display:block!important;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:14px 16px calc(28px + env(safe-area-inset-bottom,0px));background:#F1F5F9}',
       '.lumi-eco-card{display:block!important;flex:0 0 auto!important;width:100%!important;height:auto!important;min-height:0!important;margin:0 0 16px 0!important;background:#FFFFFF;border:1px solid #E2E8F0;border-radius:18px;overflow:hidden;box-shadow:0 3px 12px rgba(15,23,42,.06);box-sizing:border-box}',
       '.lumi-eco-card:last-child{margin-bottom:0!important}',
-      '.lumi-eco-thumb-link{display:block!important;width:100%!important;background:#0F172A;overflow:hidden}',
-      '.lumi-eco-thumb{display:block!important;width:100%!important;height:auto!important;aspect-ratio:16/9!important;object-fit:cover!important;object-position:center!important;background:#0F172A}',
+      '.lumi-eco-thumb-link{display:block!important;width:100%!important;background:#F8FAFC;overflow:hidden}',
+      '.lumi-eco-thumb{display:block!important;width:100%!important;height:auto!important;aspect-ratio:auto!important;object-fit:contain!important;max-height:none!important;background:#F8FAFC}',
       '.lumi-eco-card-in{padding:14px 16px 16px;display:block}',
       '.lumi-eco-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 8px;font-size:.76rem;color:#64748B}',
       '.lumi-eco-badge{background:#FFF7ED;color:#C2410C;border:1px solid #FED7AA;padding:3px 9px;border-radius:999px;font-weight:750;font-size:.72rem}',
@@ -352,22 +356,26 @@
   }
 
   function loadFeedIfNeeded() {
-    if (state.loaded || state.loading) return;
+    if (state.loading) return;
+    if (state.loaded && (Date.now() - state.loadedAt < 60000)) return;
     state.loading = true;
-    fetch(FEED_URL, { cache: 'no-cache', credentials: 'omit' })
+    fetch(FEED_URL + '?t=' + Math.floor(Date.now() / 60000), { cache: 'no-cache', credentials: 'omit' })
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (data) {
         var raw = Array.isArray(data) ? data : (data && Array.isArray(data.items) ? data.items : []);
         state.items = filterItems(raw);
         state.loaded = true;
+        state.loadedAt = Date.now();
         state.loading = false;
         renderFilters();
         renderList();
       })
       .catch(function () {
         state.loading = false;
-        var body = document.getElementById('lumiEcoBody');
-        if (body) body.innerHTML = '<div class="lumi-eco-state">Nie udało się wczytać Tablicy CC. Spróbuj ponownie za chwilę.</div>';
+        if (!state.loaded) {
+          var body = document.getElementById('lumiEcoBody');
+          if (body) body.innerHTML = '<div class="lumi-eco-state">Nie udało się wczytać Tablicy CC. Spróbuj ponownie za chwilę.</div>';
+        }
       });
   }
 

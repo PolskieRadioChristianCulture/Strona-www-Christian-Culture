@@ -6,7 +6,11 @@ import { renderLumiPage } from './lumi-page.mjs';
 
 test('LUMI MESS Aktualności CC: skrypt wpięty w /mess przez lumi-page.mjs', () => {
   const html = renderLumiPage(fs.readFileSync('lumina.html', 'utf8'));
-  assert.match(html, /\/js\/lumi-mess-ecosystem-feed\.js\?v=20261220_3/);
+  assert.match(html, /\/js\/lumi-mess-ecosystem-feed\.js\?v=20261220_4/);
+  const js = fs.readFileSync('js/lumi-mess-ecosystem-feed.js', 'utf8');
+  assert.match(js, /aspect-ratio:auto!important/);
+  assert.match(js, /object-fit:contain!important/);
+  assert.match(js, /height:auto!important/);
 });
 
 test('LUMI MESS Aktualności CC: filtruje Wiadomości z Nieba i rozważania dnia na realnym tablica-feed.json', () => {
