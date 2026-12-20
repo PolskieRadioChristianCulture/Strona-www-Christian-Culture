@@ -1879,10 +1879,10 @@
     <link rel="stylesheet" href="live-window-manager.css">
 
     <script>
-        // Force default to Autumn studio backgrounds loop
-        if (localStorage.getItem('dzj_stream_image_forced_autumn_v1') !== 'true') {
-            localStorage.setItem('dzj_stream_image', 'loop_jesien');
-            localStorage.setItem('dzj_stream_image_forced_autumn_v1', 'true');
+        // Force default to Winter studio backgrounds loop (2026-12-20)
+        if (localStorage.getItem('dzj_stream_image_forced_winter_v1') !== 'true') {
+            localStorage.setItem('dzj_stream_image', 'loop_zima');
+            localStorage.setItem('dzj_stream_image_forced_winter_v1', 'true');
         }
         if (localStorage.getItem('dzj_reflection_pos_right_v2') !== 'true') {
             localStorage.removeItem('live_win_cfg_reflection-canvas-card');
@@ -1897,7 +1897,7 @@
     <div id="app-container">
 
         <!-- Background Image -->
-        <img id="bg-img-active" class="bg-layer bg-image zoom-forward" style="opacity: 1; transition: opacity 3s ease-in-out;" src="tlo_studio_jesien_1.jpg" alt="Breakfast Studio">
+        <img id="bg-img-active" class="bg-layer bg-image zoom-forward" style="opacity: 1; transition: opacity 3s ease-in-out;" src="tlo_studio_zima_1.jpg?v=20261220_zima" alt="Winter Studio">
           <img id="bg-img-next" class="bg-layer bg-image" style="opacity: 0; transition: opacity 3s ease-in-out;" src="" alt="">
         
         <video id="bg-video-1" class="bg-layer bg-video" style="opacity: 0;" muted playsinline></video>
@@ -2222,14 +2222,15 @@
         </div>
         
         <div class="control-group">
-            <label for="bgImageSelect">Obraz Tła (Domyślnie: Pętla Jesień 1-5)</label>
+            <label for="bgImageSelect">Obraz Tła (Domyślnie: Pętla Zima 1-6)</label>
             <select id="bgImageSelect">
-                <option value="loop_jesien" selected>🍂 Pętla Jesienna (Tła 1-5 z zoomem naprzemiennym)</option>
-                <option value="tlo_studio_jesien_1.jpg">Jesień Studio 1</option>
-                <option value="tlo_studio_jesien_2.jpg">Jesień Studio 2</option>
-                <option value="tlo_studio_jesien_3.jpg">Jesień Studio 3</option>
-                <option value="tlo_studio_jesien_4.jpg">Jesień Studio 4</option>
-                <option value="tlo_studio_jesien_5.jpg">Jesień Studio 5</option>
+                <option value="loop_zima" selected>❄️ Pętla Zimowa (Tła 1-6 z zoomem naprzemiennym)</option>
+                <option value="tlo_studio_zima_1.jpg?v=20261220_zima">Zima Studio 1</option>
+                <option value="tlo_studio_zima_2.jpg?v=20261220_zima">Zima Studio 2</option>
+                <option value="tlo_studio_zima_3.jpg?v=20261220_zima">Zima Studio 3</option>
+                <option value="tlo_studio_zima_4.jpg?v=20261220_zima">Zima Studio 4</option>
+                <option value="tlo_studio_zima_5.jpg?v=20261220_zima">Zima Studio 5</option>
+                <option value="tlo_studio_zima_6.jpg?v=20261220_zima">Zima Studio 6</option>
                 <option value="tlo_live_1.png">Studio Panorama Miasta 1</option>
                 <option value="tlo_live_2.png">Studio Panorama Miasta 2</option>
             </select>
@@ -2624,14 +2625,16 @@
 
             // DOM elements
             
-              // Autumn Studio Backgrounds Loop with Alternating Zoom Forward / Backward
-            const AUTUMN_STUDIO_BGS = [
-                "tlo_studio_jesien_1.jpg",
-                "tlo_studio_jesien_2.jpg",
-                "tlo_studio_jesien_3.jpg",
-                "tlo_studio_jesien_4.jpg",
-                "tlo_studio_jesien_5.jpg"
+              // Winter Studio Backgrounds Loop (1-6) with Alternating Zoom Forward / Backward
+            const WINTER_STUDIO_BGS = [
+                "tlo_studio_zima_1.jpg?v=20261220_zima",
+                "tlo_studio_zima_2.jpg?v=20261220_zima",
+                "tlo_studio_zima_3.jpg?v=20261220_zima",
+                "tlo_studio_zima_4.jpg?v=20261220_zima",
+                "tlo_studio_zima_5.jpg?v=20261220_zima",
+                "tlo_studio_zima_6.jpg?v=20261220_zima"
             ];
+            const AUTUMN_STUDIO_BGS = WINTER_STUDIO_BGS;
             let autumnBgIdx = 0;
             let autumnZoomForward = true;
 
@@ -2676,16 +2679,17 @@
             }
 
             function rotateAutumnBackground() {
-                if (customImgSrc && customImgSrc !== "loop_jesien" && !customImgSrc.includes("tlo_studio_jesien")) {
+                if (customImgSrc && customImgSrc !== "loop_zima" && customImgSrc !== "loop_jesien" && !customImgSrc.includes("tlo_studio_zima") && !customImgSrc.includes("tlo_studio_jesien")) {
                     return;
                 }
-                autumnBgIdx = (autumnBgIdx + 1) % AUTUMN_STUDIO_BGS.length;
+                autumnBgIdx = (autumnBgIdx + 1) % WINTER_STUDIO_BGS.length;
                 autumnZoomForward = !autumnZoomForward; // Alternates direction every transition: true -> false -> true -> false
-                crossfadeBackground(AUTUMN_STUDIO_BGS[autumnBgIdx], autumnZoomForward);
+                crossfadeBackground(WINTER_STUDIO_BGS[autumnBgIdx], autumnZoomForward);
             }
             setInterval(rotateAutumnBackground, 24000);
             window.rotateAutumnBackground = rotateAutumnBackground;
-            window.AUTUMN_STUDIO_BGS = AUTUMN_STUDIO_BGS;
+            window.AUTUMN_STUDIO_BGS = WINTER_STUDIO_BGS;
+            window.WINTER_STUDIO_BGS = WINTER_STUDIO_BGS;
 
             const opPanel = document.getElementById("operatorPanel");
             const panelTriggerBtn = document.getElementById("panelTriggerBtn");
@@ -2966,10 +2970,10 @@
 
                         // Helper to get dynamic background based on time of day and calendar date
             function getDynamicBackground(imagePath) {
-                if (imagePath && imagePath !== "loop_jesien" && imagePath !== "SOBOTA.jpg" && !imagePath.includes("breakfast_presenters") && !imagePath.includes("tlo_live") && !imagePath.includes("tlo_poranne")) {
+                if (imagePath && imagePath !== "loop_zima" && imagePath !== "loop_jesien" && !imagePath.includes("tlo_studio_jesien") && imagePath !== "SOBOTA.jpg" && !imagePath.includes("breakfast_presenters") && !imagePath.includes("tlo_live") && !imagePath.includes("tlo_poranne")) {
                     return imagePath;
                 }
-                return AUTUMN_STUDIO_BGS[autumnBgIdx];
+                return WINTER_STUDIO_BGS[autumnBgIdx];
             }
 
             // Real-time weather data cache and city coordinates
@@ -3215,14 +3219,14 @@ function getWeatherPreset(city) {
 
                         if (safeStorage.getItem("dzj_stream_image")) {
                 customImgSrc = safeStorage.getItem("dzj_stream_image");
-                if (customImgSrc.includes("tlo_live_") || customImgSrc.includes("breakfast_presenters") || customImgSrc.includes("tlo_poranne")) {
-                    customImgSrc = "loop_jesien";
+                if (customImgSrc === "loop_jesien" || customImgSrc.includes("tlo_studio_jesien") || customImgSrc.includes("tlo_live_") || customImgSrc.includes("breakfast_presenters") || customImgSrc.includes("tlo_poranne")) {
+                    customImgSrc = "loop_zima";
                     safeStorage.setItem("dzj_stream_image", customImgSrc);
                 }
                 if (bgImageSelect) bgImageSelect.value = customImgSrc;
                 crossfadeBackground(getDynamicBackground(customImgSrc), true);
             } else {
-                customImgSrc = "loop_jesien";
+                customImgSrc = "loop_zima";
                 crossfadeBackground(getDynamicBackground(customImgSrc), true);
             }
             if (safeStorage.getItem("dzj_stream_video")) {
