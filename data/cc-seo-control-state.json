@@ -1,14 +1,14 @@
 {
   "standardVersion": "CCN Global SEO & AI Search 2026 v1.0",
-  "generatedAt": "2026-12-18T05:04:04.276Z",
+  "generatedAt": "2026-12-20T05:02:25.542Z",
   "zeroFakeDataPolicy": true,
   "counts": {
-    "totalValidatedUrls": 131,
-    "validUrls": 131,
+    "totalValidatedUrls": 133,
+    "validUrls": 133,
     "invalidUrls": 0,
-    "newsArticlesCount": 125,
-    "googleNews48hCount": 79,
-    "akademiaUrlsCount": 110,
+    "newsArticlesCount": 127,
+    "googleNews48hCount": 81,
+    "akademiaUrlsCount": 112,
     "bibliaUrlsCount": 7,
     "muzykaUrlsCount": 9,
     "videoUrlsCount": 12,
@@ -25,37 +25,37 @@
     {
       "path": "/sitemap.xml",
       "exists": true,
-      "sizeBytes": 1755,
+      "sizeBytes": 1878,
       "status": "OK"
     },
     {
       "path": "/feed.xml",
       "exists": true,
-      "sizeBytes": 30058,
+      "sizeBytes": 30618,
       "status": "OK"
     },
     {
       "path": "/news/feed.xml",
       "exists": true,
-      "sizeBytes": 37469,
+      "sizeBytes": 37997,
       "status": "OK"
     },
     {
       "path": "/sitemaps/news.xml",
       "exists": true,
-      "sizeBytes": 59094,
+      "sizeBytes": 60176,
       "status": "OK"
     },
     {
       "path": "/sitemaps/news-google.xml",
       "exists": true,
-      "sizeBytes": 62083,
+      "sizeBytes": 63723,
       "status": "OK"
     },
     {
       "path": "/sitemaps/akademia.xml",
       "exists": true,
-      "sizeBytes": 20806,
+      "sizeBytes": 21184,
       "status": "OK"
     },
     {
@@ -92,9 +92,9 @@
   "indexNow": {
     "keyConfigured": true,
     "keyNote": "Skonfigurowany (cc77...8e)",
-    "totalQueued": 86,
+    "totalQueued": 88,
     "pendingCount": 0,
-    "submittedCount": 86,
+    "submittedCount": 88,
     "failedCount": 0,
     "recentItems": [
       {
@@ -291,7 +291,7 @@
         "url": "https://polskieradio.cc/edukacja/tragedia-szkola-wyszkow-przemoc-biblia",
         "section": "edukacja",
         "publishedAt": "2026-10-17T08:15:00Z",
-        "queuedAt": "2026-12-18T05:04:04.269Z",
+        "queuedAt": "2026-12-20T05:02:24.640Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -310,7 +310,7 @@
         "url": "https://polskieradio.cc/rodzina/tragedia-szkola-wyszkow-przemoc-biblia",
         "section": "rodzina",
         "publishedAt": "2026-10-17T08:15:00Z",
-        "queuedAt": "2026-12-18T05:04:04.269Z",
+        "queuedAt": "2026-12-20T05:02:24.640Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -329,7 +329,7 @@
         "url": "https://polskieradio.cc/misje/wojna-ukraina-jezus-pokoj-znaki-czasow",
         "section": "misje",
         "publishedAt": "2026-10-17T08:00:00Z",
-        "queuedAt": "2026-12-18T05:04:04.269Z",
+        "queuedAt": "2026-12-20T05:02:24.640Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -348,7 +348,7 @@
         "url": "https://polskieradio.cc/spoleczenstwo/wojna-ukraina-jezus-pokoj-znaki-czasow",
         "section": "spoleczenstwo",
         "publishedAt": "2026-10-17T08:00:00Z",
-        "queuedAt": "2026-12-18T05:04:04.269Z",
+        "queuedAt": "2026-12-20T05:02:24.640Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -367,7 +367,7 @@
         "url": "https://polskieradio.cc/akademia/dzien-17",
         "section": "akademia",
         "publishedAt": "2026-10-17T04:00:00Z",
-        "queuedAt": "2026-12-18T05:04:04.269Z",
+        "queuedAt": "2026-12-20T05:02:24.640Z",
         "attempts": 1,
         "maxRetries": 3,
         "lastAttemptAt": "2026-11-26T06:52:44.421Z",
@@ -384,9 +384,9 @@
       }
     ],
     "keyMasked": "cc777b...c28e",
-    "totalIndexedUrls": 632,
-    "lastSubmittedCount": 632,
-    "lastSubmittedAt": "2026-12-18T05:04:05.963Z"
+    "totalIndexedUrls": 782,
+    "lastSubmittedCount": 782,
+    "lastSubmittedAt": "2026-12-20T05:02:27.568Z"
   },
   "externalWebmasterTools": {
     "googleSearchConsole": {
@@ -402,6 +402,22 @@
   },
   "alerts": [],
   "sampleValidatedPages": [
+    {
+      "file": "news/nowy-rok-stary-czlowiek-dlaczego-postanowienia-nie-wystarcza-bez-przemiany-serca.html",
+      "canonicalUrl": "https://polskieradio.cc/news/nowy-rok-stary-czlowiek-dlaczego-postanowienia-nie-wystarcza-bez-przemiany-serca",
+      "section": "news",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "news/drogie-swieta-tanie-relacje-dlaczego-latwiej-kupic-prezent-niz-przeprosic.html",
+      "canonicalUrl": "https://polskieradio.cc/news/drogie-swieta-tanie-relacje-dlaczego-latwiej-kupic-prezent-niz-przeprosic",
+      "section": "news",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
     {
       "file": "news/ile-kosztuje-grudniowa-perfekcja-budzet-emocjonalny-rodziny.html",
       "canonicalUrl": "https://polskieradio.cc/finanse/ile-kosztuje-grudniowa-perfekcja-budzet-emocjonalny-rodziny",
@@ -585,23 +601,7 @@
       "valid": true,
       "errors": [],
       "warnings": []
-    },
-    {
-      "file": "news/co-na-to-bog-chrzescijan-jan-pawel-ii-koran.html",
-      "canonicalUrl": "https://polskieradio.cc/news/co-na-to-bog-chrzescijan-jan-pawel-ii-koran",
-      "section": "news",
-      "valid": true,
-      "errors": [],
-      "warnings": []
-    },
-    {
-      "file": "news/czy-katolik-powinien-uznawac-niedziele-handlowa.html",
-      "canonicalUrl": "https://polskieradio.cc/news/czy-katolik-powinien-uznawac-niedziele-handlowa",
-      "section": "news",
-      "valid": true,
-      "errors": [],
-      "warnings": []
     }
   ],
-  "lastInstantIndexingAt": "2026-12-18T05:04:05.963Z"
+  "lastInstantIndexingAt": "2026-12-20T05:02:27.568Z"
 }
