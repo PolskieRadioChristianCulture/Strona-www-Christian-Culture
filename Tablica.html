@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pl" data-shortcuts="on" data-guest-note="on" data-support-order="on" data-article-dates="on">
+<html lang="pl" data-reels="on" data-shortcuts="on" data-guest-note="on" data-support-order="on" data-article-dates="on">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -816,7 +816,7 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="/js/tablica-start.js"></script>
+<script src="/js/tablica-start.js?v=reels1"></script>
 <script src="/js/tablica-dates.js"></script>
 <script>
 var ICONS = {
@@ -1199,16 +1199,11 @@ document.querySelectorAll('[data-tag]').forEach(function(btn){
 
 /* widok tablica / rolki */
 var viewFeed = document.getElementById('viewFeed'), viewRolki = document.getElementById('viewRolki');
-function setView(rolki){
-  postsEl.classList.toggle('rolki', rolki);
-  viewFeed.classList.toggle('on', !rolki);
-  viewRolki.classList.toggle('on', rolki);
-  toast(rolki ? 'Widok rolek — pionowe karty ekosystemu' : 'Widok tablicy');
-}
 viewFeed.addEventListener('click', function(){ setView(false); });
 viewRolki.addEventListener('click', function(){ setView(true); });
 document.querySelectorAll('[data-goto-rolki]').forEach(function(el){
-  el.addEventListener('click', function(){ setView(true); });
+  if(realReels && el.tagName === 'A') el.href = '/rolki';
+  else el.addEventListener('click', function(){ setView(true); });
 });
 
 /* akcje postów */
@@ -1432,7 +1427,7 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
   window.renderStories = function(items){
     if(!trackEl) return;
     STORIES = (Array.isArray(items) ? items : []).filter(function(p){
-      if(!p || !p.media || !p.media.img || p.id === 'post-podziekowania') return false;
+      if(!p || (realReels && !p.isStory) || !p.media || !p.media.img || p.id === 'post-podziekowania') return false;
       if(p.isStory && p.storyExpiresAt && isFinite(Date.parse(p.storyExpiresAt)) && Date.parse(p.storyExpiresAt) < Date.now()) return false;
       return true;
     }).slice(0, 12);
@@ -1448,7 +1443,7 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
         + '<span class="story-ring"><img src="/images/cc-globe-flame-logo.png" alt=""></span>'
         + '<span class="story-label">'+escapeHtml(label)+'</span></button>';
     }).join('');
-    trackEl.innerHTML = createHtml + cardsHtml;
+    trackEl.innerHTML = createHtml + reelCards + cardsHtml;
   };
   if(typeof POSTS !== 'undefined') window.renderStories(POSTS);
 

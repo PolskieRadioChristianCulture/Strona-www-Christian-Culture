@@ -11,6 +11,12 @@ def route(request):
     path = urlparse(request.request.url).path
     if path == '/Tablica':
         request.fulfill(body=page_html, content_type='text/html')
+    elif path == '/data/shorts/shorts_feed.json':
+        request.fulfill(json=[
+            dict(id='live',videoType='live_iframe',videoSrc='live'),
+            dict(id='short_test',title='Test',videoType='youtube',videoSrc='R4tEkn8EdVY'),
+            dict(id='short_mp4',title='Film',videoType='mp4',videoSrc='film.mp4',poster='cover.jpg')
+        ])
     elif path in ['/css/tablica-start.css', '/js/tablica-start.js', '/js/tablica-dates.js',
                   '/js/tablica-full-features.js', '/data/tablica-feed.json', '/css/cc-mobile-edge.css']:
         request.fulfill(path=path[1:])
@@ -30,6 +36,10 @@ with sync_playwright() as pw:
                 page_html = page_html.replace(f'data-{flag}="on"',f'data-{flag}="off"')
         p.goto('https://polskieradio.cc/Tablica')
         p.wait_for_load_state('networkidle')
+        assert p.locator('#storiesTrack a[href^="/rolki#"]').count() == 2
+        assert p.locator('#storiesTrack a').first.get_attribute('href') == '/rolki#short_test'
+        assert p.locator('#storiesTrack [data-story-idx]').count() == 0
+        assert p.locator('#storyCreateBtn').is_visible()
         assert p.evaluate('document.body.scrollWidth') <= 320
         assert p.locator('.daily-links').is_visible() == shortcuts
         assert p.locator('.daily-note').is_visible() == guest
@@ -56,4 +66,9 @@ with sync_playwright() as pw:
         assert not p.locator('.daily-links').is_visible()
         p.set_viewport_size({'width':320,'height':750})
         print(combination, 'OK')
+    page_html = html.replace('data-reels="on"','data-reels="off"')
+    p.goto('https://polskieradio.cc/Tablica',wait_until='networkidle')
+    assert p.locator('#storiesTrack [data-story-idx]').count() > 0
+    assert not p.locator('#storiesTrack a').count()
+    print('Reels rollback OK')
     browser.close()
