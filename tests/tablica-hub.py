@@ -1,0 +1,70 @@
+"""Public and isolated smoke tests. Run from repository root with Python Playwright."""
+from pathlib import Path
+from urllib.parse import urlparse
+import sys
+from playwright.sync_api import sync_playwright
+
+live = '--live' in sys.argv
+assets = {'/Tablica','/data/tablica-feed.json','/js/cc-ramowka.js','/api/milion/count',
+          '/data/werset_dnia_365_ubg.json','/fundacja/data/zbiorka.json','/data/tablica-ranking.json',
+          '/data/shorts/shorts_feed.json','/css/cc-mobile-edge.css','/js/tablica-full-features.js'}
+def route(r):
+    url = urlparse(r.request.url)
+    path = url.path
+    if url.hostname != 'polskieradio.cc' or (path not in assets and not path.startswith(('/css/tablica-','/js/tablica-'))):
+        return r.abort()
+    if live:
+        return r.continue_()
+    if path == '/api/milion/count':
+        return r.fulfill(json={'success':True,'source':'d1','count':549})
+    file = Path('Tablica.html' if path=='/Tablica' else path[1:])
+    if not file.is_file():
+        return r.abort()
+    r.fulfill(path=file)
+
+with sync_playwright() as pw:
+    browser=pw.chromium.launch(executable_path='/usr/bin/chromium')
+    p=browser.new_page(viewport={'width':1440,'height':940},ignore_https_errors=True)
+    p.route('**/*',route)
+    errors=[]
+    p.on('pageerror',lambda e: errors.append(str(e)))
+    p.goto('https://polskieradio.cc/Tablica',wait_until='networkidle')
+    p.set_default_timeout(6000)
+    print('Errors',errors,flush=True)
+    assert p.locator('.hub-menu>details').count()==7
+    assert p.locator('.hub-card').count()==14
+    assert p.locator('.rail>.hub-card').count()==6
+    assert p.locator('.hub-verse blockquote').inner_text()
+    assert p.locator('.hub-tv .hub-time').inner_text()
+    assert p.locator('.hub-fund progress').count()==1
+    print(p.locator('.hub-verse h3').inner_text(),p.locator('.hub-total').text_content(),p.locator('.hub-tv p').first.inner_text())
+    p.locator('.hub-more>summary').click()
+    assert p.locator('.hub-rest .hub-card:visible').count()==8
+    for theme in ['light','dark']:
+        p.evaluate("t=>document.documentElement.dataset.theme=t",theme)
+        for width in [1440,1181,1024,901,768,390,320]:
+            p.set_viewport_size(dict(width=width,height=820))
+            p.wait_for_timeout(140)
+            assert p.evaluate('document.documentElement.scrollWidth')<=width,(theme,width)
+            if width<=900:
+                assert p.locator('.bottomnav>*').count()==5
+                assert p.locator('.bottomnav').is_visible()
+                assert p.locator('#feed>.hub-help').is_visible()
+                assert p.evaluate('miniplayer.getBoundingClientRect().bottom<=document.querySelector(".bottomnav").getBoundingClientRect().top')
+                p.locator('.bottomnav button').last.click()
+            elif width<=1180:
+                p.locator('.hub-open').click()
+            assert p.locator('.hub-menu').is_visible()
+            if width<=1180:
+                assert p.locator('.hub-drawer a[href="/profil"]').count()==1
+                p.keyboard.press('Escape')
+            print(theme,width,'OK',flush=True)
+    p.locator('.hub-help summary').click()
+    assert 'redakcji' in p.locator('.hub-help details').inner_text()
+    p.locator('.bottomnav button').last.click()
+    p.locator('.hub-quick button').click()
+    assert not p.locator('dialog.hub-drawer').is_visible()
+    assert p.evaluate("window.dataLayer.some(x=>x[1]==='cc_hub_click')")
+    assert not p.evaluate("JSON.stringify(window.dataLayer).includes('kontakt@')")
+    assert not errors,errors
+    browser.close()

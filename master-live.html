@@ -2524,6 +2524,7 @@
         });
 
         // Listen for control & completion signals (from LUMINA feed parent or sub-channels)
+        let tablicaPlayReported = false;
         window.addEventListener('message', (event) => {
             if (!event || !event.data) return;
             let type = '';
@@ -2551,6 +2552,11 @@
                 return;
             }
             if (type === 'YT_PLAYER_PLAYING' || type === 'YT_PLAYER_READY') {
+                if (type === 'YT_PLAYER_PLAYING' && !tablicaPlayReported && event.origin === location.origin
+                    && event.source === getActiveFrame()?.contentWindow && new URLSearchParams(location.search).get('from') === 'tablica') {
+                    tablicaPlayReported = true;
+                    window.gtag?.('event', 'cc_hub_program_play', {module_id: 'tv'});
+                }
                 if (!isMutedDefault && !isSwitchingWithBumper) {
                     unmuteFrame(getActiveFrame());
                 }
