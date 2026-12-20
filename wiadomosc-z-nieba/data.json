@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T13:16:13.354Z",
+  "generatedAt": "2026-12-20T10:45:00.276Z",
   "environment": "PRODUCTION",
   "mode": "PRODUCTION_LIVE",
   "autoPublishEnabled": true,
@@ -44,104 +44,6 @@
   "tenDays": [
     {
       "dayIndex": 1,
-      "runDate": "2026-12-10",
-      "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-12-10",
-      "idempotencyKey": "wzn:2026-12-10:day:344",
-      "verse": {
-        "day": 344,
-        "reference": "Księga Izajasza 61:1",
-        "referencePl": "Księga Izajasza 61,1",
-        "text": "Duch Pana BOGA jest nade mną, bo PAN mnie namaścił, abym głosił dobrą nowinę cichym, posłał mnie, abym opatrzył rany skruszonym w sercu, abym zwiastował uwięzionym wyzwolenie, a związanym otworzenie więzienia;",
-        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
-        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
-        "canonicalVerified": true,
-        "sha256": "394fde103fc26d4fb473ea450d3d1188052b905552c486b5835671f8af80eff2"
-      },
-      "themeId": "zmeczenie",
-      "themeLabel": "Zmęczenie — odpoczynek w Chrystusie",
-      "sections": {
-        "hook": "💬 Jeśli brakuje Ci dziś sił, zatrzymaj się przy tym zdaniu.",
-        "verseBlock": "📖 „Duch Pana BOGA jest nade mną, bo PAN mnie namaścił, abym głosił dobrą nowinę cichym, posłał mnie, abym opatrzył rany skruszonym w sercu, abym zwiastował uwięzionym wyzwolenie, a związanym otworzenie więzienia;”\nKsięga Izajasza 61,1 — przekład UBG-2025.",
-        "reflection": "Zmęczenie nie zawsze bierze się tylko z pracy — często wynika z długiego noszenia trosk w ciszy. Przesłanie Biblii zaprasza, by nie udawać silniejszego, niż się jest, lecz przyjść z prawdziwym stanem serca do Chrystusa. Zrób dziś krótką przerwę i pozwól Bogu odnowić Twoje siły.",
-        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Przeczytaj dzisiaj fragment Biblii.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.",
-        "signature": "❤️ Wiadomości z nieba | Christian Culture"
-      },
-      "bodyText": "💬 Jeśli brakuje Ci dziś sił, zatrzymaj się przy tym zdaniu.\n\n📖 „Duch Pana BOGA jest nade mną, bo PAN mnie namaścił, abym głosił dobrą nowinę cichym, posłał mnie, abym opatrzył rany skruszonym w sercu, abym zwiastował uwięzionym wyzwolenie, a związanym otworzenie więzienia;”\nKsięga Izajasza 61,1 — przekład UBG-2025.\n\nZmęczenie nie zawsze bierze się tylko z pracy — często wynika z długiego noszenia trosk w ciszy. Przesłanie Biblii zaprasza, by nie udawać silniejszego, niż się jest, lecz przyjść z prawdziwym stanem serca do Chrystusa. Zrób dziś krótką przerwę i pozwól Bogu odnowić Twoje siły.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Przeczytaj dzisiaj fragment Biblii.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/werset-dnia/generated/werset-day-344-ksiega-izajasza-61-1.jpg",
-      "actionUrl": "https://polskieradio.cc/werset-dnia",
-      "theology": {
-        "ok": true,
-        "passedCount": 10,
-        "totalCount": 10,
-        "checks": [
-          {
-            "id": "source_verified",
-            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
-            "passed": true,
-            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
-          },
-          {
-            "id": "verbatim_quote_preserved",
-            "label": "Dosłowny cytat biblijny zachowany w 100%",
-            "passed": true,
-            "detail": "Księga Izajasza 61,1"
-          },
-          {
-            "id": "five_elements_present",
-            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
-            "passed": true,
-            "detail": "zdania refleksji: 3, długość: 278 zn."
-          },
-          {
-            "id": "publisher_disclosed",
-            "label": "Jawne oznaczenie wydawcy Christian Culture",
-            "passed": true,
-            "detail": "wydawca: Christian Culture"
-          },
-          {
-            "id": "no_supernatural_impersonation",
-            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_prosperity_or_guilt_manipulation",
-            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_unbiblical_jesus_quotes",
-            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_nonbiblical_traditions",
-            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_internal_jargon",
-            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "link_integrity",
-            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
-            "passed": true,
-            "detail": "https://polskieradio.cc/werset-dnia"
-          }
-        ]
-      }
-    },
-    {
-      "dayIndex": 2,
       "runDate": "2026-12-11",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-11",
@@ -239,7 +141,7 @@
       }
     },
     {
-      "dayIndex": 3,
+      "dayIndex": 2,
       "runDate": "2026-12-12",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-12",
@@ -337,7 +239,7 @@
       }
     },
     {
-      "dayIndex": 4,
+      "dayIndex": 3,
       "runDate": "2026-12-13",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-13",
@@ -435,7 +337,7 @@
       }
     },
     {
-      "dayIndex": 5,
+      "dayIndex": 4,
       "runDate": "2026-12-14",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-14",
@@ -533,7 +435,7 @@
       }
     },
     {
-      "dayIndex": 6,
+      "dayIndex": 5,
       "runDate": "2026-12-15",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-15",
@@ -631,7 +533,7 @@
       }
     },
     {
-      "dayIndex": 7,
+      "dayIndex": 6,
       "runDate": "2026-12-16",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-16",
@@ -729,7 +631,7 @@
       }
     },
     {
-      "dayIndex": 8,
+      "dayIndex": 7,
       "runDate": "2026-12-17",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-17",
@@ -827,7 +729,7 @@
       }
     },
     {
-      "dayIndex": 9,
+      "dayIndex": 8,
       "runDate": "2026-12-18",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-18",
@@ -925,7 +827,7 @@
       }
     },
     {
-      "dayIndex": 10,
+      "dayIndex": 9,
       "runDate": "2026-12-19",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-19",
@@ -976,6 +878,104 @@
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
             "detail": "zdania refleksji: 3, długość: 269 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 10,
+      "runDate": "2026-12-20",
+      "status": "PUBLISHED_LIVE",
+      "postId": "wzn_post_2026-12-20",
+      "idempotencyKey": "wzn:2026-12-20:day:354",
+      "verse": {
+        "day": 354,
+        "reference": "Księga Habakuka 2:4",
+        "referencePl": "Księga Habakuka 2,4",
+        "text": "Oto dusza tego, który się wywyższa, nie jest w nim prawa. Ale sprawiedliwy będzie żył ze swojej wiary.",
+        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
+        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
+        "canonicalVerified": true,
+        "sha256": "a515f7d1a44abba270d43db353e01e66671a8b5defbdf0281d20647280a2378e"
+      },
+      "themeId": "strach",
+      "themeLabel": "Strach — odwaga i Boża obecność",
+      "sections": {
+        "hook": "💬 Może właśnie tych słów potrzebujesz przed trudną rozmową lub decyzją.",
+        "verseBlock": "📖 „Oto dusza tego, który się wywyższa, nie jest w nim prawa. Ale sprawiedliwy będzie żył ze swojej wiary.”\nKsięga Habakuka 2,4 — przekład UBG-2025.",
+        "reflection": "Strach często podpowiada najczarniejsze scenariusze, zanim jeszcze zrobimy pierwszy krok. Ten werset przypomina, że źródłem wewnętrznego spokoju jest zaufanie Bogu, który pozostaje wierny niezależnie od okoliczności. Kiedy dziś pojawi się obawa, wróć do tej obietnicy i przypomnij sobie, komu ufasz.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Zatrzymaj się na chwilę modlitwy.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "💬 Może właśnie tych słów potrzebujesz przed trudną rozmową lub decyzją.\n\n📖 „Oto dusza tego, który się wywyższa, nie jest w nim prawa. Ale sprawiedliwy będzie żył ze swojej wiary.”\nKsięga Habakuka 2,4 — przekład UBG-2025.\n\nStrach często podpowiada najczarniejsze scenariusze, zanim jeszcze zrobimy pierwszy krok. Ten werset przypomina, że źródłem wewnętrznego spokoju jest zaufanie Bogu, który pozostaje wierny niezależnie od okoliczności. Kiedy dziś pojawi się obawa, wróć do tej obietnicy i przypomnij sobie, komu ufasz.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Zatrzymaj się na chwilę modlitwy.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/werset-dnia/generated/werset-day-354-ksiega-habakuka-2-4.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "Księga Habakuka 2,4"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 299 zn."
           },
           {
             "id": "publisher_disclosed",
