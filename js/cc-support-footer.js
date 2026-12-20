@@ -595,11 +595,17 @@
   outline-offset: 2px;
   border-radius: 12px;
 }
+body:has(#radioPlayerBar) #ccShopGiftSticker {
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 114px);
+}
 @media (max-width: 768px) {
   #ccShopGiftSticker {
     left: 10px;
     bottom: calc(env(safe-area-inset-bottom, 0px) + 86px);
     width: 76px;
+  }
+  body:has(#radioPlayerBar) #ccShopGiftSticker {
+    bottom: calc(env(safe-area-inset-bottom, 0px) + 132px);
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -807,6 +813,26 @@ html.reduce-motion #ccShopGiftSticker a {
       </a>
     `;
     document.body.appendChild(wrap);
+
+    function syncShopStickerBottomOffset() {
+      if (!wrap.isConnected) return;
+      const isMobile = window.innerWidth <= 768;
+      let minBottom = isMobile ? 86 : 22;
+      const barSelectors = ['#radioPlayerBar', '.radio-player-bar', '#globalAudioBar', '.player-bottom-bar'];
+      for (const sel of barSelectors) {
+        const barEl = document.querySelector(sel);
+        if (!barEl) continue;
+        const rect = barEl.getBoundingClientRect();
+        if (rect.height > 0 && rect.top < window.innerHeight && rect.bottom >= window.innerHeight - 10) {
+          const barHeight = Math.round(window.innerHeight - rect.top);
+          minBottom = Math.max(minBottom, barHeight + (isMobile ? 12 : 14));
+        }
+      }
+      wrap.style.bottom = `calc(env(safe-area-inset-bottom, 0px) + ${minBottom}px)`;
+    }
+    syncShopStickerBottomOffset();
+    window.addEventListener('resize', syncShopStickerBottomOffset, { passive: true });
+    window.addEventListener('load', syncShopStickerBottomOffset, { once: true });
 
     const linkEl = wrap.querySelector('#ccShopGiftStickerLink');
     const closeBtn = wrap.querySelector('#ccShopGiftStickerClose');

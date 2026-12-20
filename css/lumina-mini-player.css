@@ -34,7 +34,7 @@ body:has(#messageModal.open) :is(#luminaMiniPlayerContainer, #luminaFloatingRadi
     transform: translateX(-50%);
     width: calc(100% - 28px);
     max-width: 440px;
-    height: 54px;
+    height: 58px;
     background: var(--lmp-bg);
     backdrop-filter: var(--lmp-blur);
     -webkit-backdrop-filter: var(--lmp-blur);
@@ -206,8 +206,10 @@ body:has(#messageModal.open) :is(#luminaMiniPlayerContainer, #luminaFloatingRadi
 
 /* Przycisk zmiany stacji */
 .lmp-btn-stations {
-    width: 32px;
-    height: 32px;
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
     border-radius: 50%;
     background: rgba(255, 255, 255, 0.08);
     border: 1px solid rgba(255, 255, 255, 0.15);
@@ -217,6 +219,7 @@ body:has(#messageModal.open) :is(#luminaMiniPlayerContainer, #luminaFloatingRadi
     align-items: center;
     justify-content: center;
     cursor: pointer;
+    touch-action: manipulation;
     transition: all 0.2s ease;
     padding: 0;
 }
@@ -230,8 +233,10 @@ body:has(#messageModal.open) :is(#luminaMiniPlayerContainer, #luminaFloatingRadi
 
 /* Główny przycisk Play/Pause (JOMA-D052 Klasyczny Pomarańczowy CTA) */
 .lmp-btn-play {
-    width: 38px;
-    height: 38px;
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
     border-radius: 50%;
     background: #FF7A00;
     border: none;
@@ -241,6 +246,7 @@ body:has(#messageModal.open) :is(#luminaMiniPlayerContainer, #luminaFloatingRadi
     align-items: center;
     justify-content: center;
     cursor: pointer;
+    touch-action: manipulation;
     box-shadow: 0 4px 14px rgba(255, 122, 0, 0.4);
     transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
     padding: 0;
@@ -267,17 +273,20 @@ body:has(#messageModal.open) :is(#luminaMiniPlayerContainer, #luminaFloatingRadi
 
 /* Przycisk Zwiń / Zamknij */
 .lmp-btn-minimize {
-    width: 28px;
-    height: 28px;
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
     border-radius: 50%;
     background: transparent;
     border: none;
     color: #737373;
-    font-size: 0.78rem;
+    font-size: 0.85rem;
     display: inline-flex;
     align-items: center;
     justify-content: center;
     cursor: pointer;
+    touch-action: manipulation;
     transition: all 0.2s ease;
     padding: 0;
 }
@@ -480,7 +489,7 @@ body:has(#messageModal.open) :is(#luminaMiniPlayerContainer, #luminaFloatingRadi
         bottom: calc(68px + env(safe-area-inset-bottom, 8px));
         width: calc(100% - 20px);
         max-width: 390px;
-        height: 50px;
+        height: 54px;
         padding: 0 6px 0 8px;
     }
 
@@ -513,15 +522,19 @@ body:has(#messageModal.open) :is(#luminaMiniPlayerContainer, #luminaFloatingRadi
     }
 
     .lmp-btn-play {
-        width: 34px;
-        height: 34px;
-        font-size: 0.88rem;
+        width: 44px;
+        height: 44px;
+        min-width: 44px;
+        min-height: 44px;
+        font-size: 0.92rem;
     }
 
     .lmp-btn-stations {
-        width: 30px;
-        height: 30px;
-        font-size: 0.78rem;
+        width: 44px;
+        height: 44px;
+        min-width: 44px;
+        min-height: 44px;
+        font-size: 0.82rem;
     }
 
     .lmp-stations-popup {

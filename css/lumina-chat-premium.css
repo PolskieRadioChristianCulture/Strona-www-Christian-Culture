@@ -1426,11 +1426,13 @@ div#directMessagesModal .lumina-messenger-modal-card.is-fullscreen,
   #btnSyncLoungeStopAll,
   .sync-lounge-stop-all-btn {
     padding: 0 !important;
-    width: 32px !important;
-    height: 32px !important;
-    min-width: 32px !important;
-    border-radius: 8px !important;
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+    min-height: 44px !important;
+    border-radius: 10px !important;
     justify-content: center !important;
+    touch-action: manipulation;
   }
 }
 
