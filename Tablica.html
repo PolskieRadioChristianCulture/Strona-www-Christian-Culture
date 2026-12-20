@@ -558,6 +558,8 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
   .join{padding:0 10px;height:34px;font-size:12.5px}
 }
 </style>
+<script defer src="/js/tablica-search.js" data-enabled="on"></script>
+<link rel="stylesheet" href="/css/tablica-search.css">
 </head>
 <body>
 
@@ -1184,6 +1186,7 @@ document.getElementById('searchBtn').addEventListener('click', function(){
   if(searchbar.classList.contains('open')) searchInput.focus();
 });
 searchInput.addEventListener('input', function(){
+  if(window.boardSearchEnabled) return;
   query = searchInput.value.trim().toLowerCase();
   applyFilter();
 });
@@ -1491,7 +1494,7 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
   var cl = document.getElementById('composerLiveBtn');
   if(cl) cl.addEventListener('click', function(){ var b = document.getElementById('radioPlay'); if(b) b.click(); });
 
-  // All [data-play-radio] triggers play the centered miniplayer locally
+
   document.addEventListener('click', function(e){
     var playBtn = e.target.closest('[data-play-radio]');
     if(playBtn){
@@ -1503,7 +1506,7 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
     }
   });
 
-  // Share modal + native share
+
   function cleanShareUrl(raw){
     try{
       var u = new URL(raw, 'https://polskieradio.cc');
@@ -1582,7 +1585,7 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
     }
   }, true);
 
-  // Smooth scroll-to-top when clicking "Tablica" / "Moja Tablica"
+
   document.querySelectorAll('a[href="#"], a[href="#feed"]').forEach(function(a){
     if(a.hasAttribute('data-goto-rolki')) return;
     a.addEventListener('click', function(e){
