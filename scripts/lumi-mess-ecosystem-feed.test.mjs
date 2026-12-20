@@ -6,7 +6,7 @@ import { renderLumiPage } from './lumi-page.mjs';
 
 test('LUMI MESS Aktualności CC: skrypt wpięty w /mess przez lumi-page.mjs', () => {
   const html = renderLumiPage(fs.readFileSync('lumina.html', 'utf8'));
-  assert.match(html, /\/js\/lumi-mess-ecosystem-feed\.js\?v=20261220_2/);
+  assert.match(html, /\/js\/lumi-mess-ecosystem-feed\.js\?v=20261220_3/);
 });
 
 test('LUMI MESS Aktualności CC: filtruje Wiadomości z Nieba i rozważania dnia na realnym tablica-feed.json', () => {
