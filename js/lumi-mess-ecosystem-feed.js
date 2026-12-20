@@ -157,7 +157,12 @@
       '.lumi-eco-entry-txt strong{display:block;font-size:.95rem;font-weight:750;color:#0F172A;line-height:1.2}',
       '.lumi-eco-entry-txt span{display:block;font-size:.78rem;color:#64748B;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}',
       '.lumi-eco-entry-go{flex-shrink:0;font-size:.78rem;font-weight:700;color:#FF7A00;background:#FFF7ED;border:1px solid #FED7AA;border-radius:999px;padding:6px 11px}',
-      '#lumiEcoNewsPanel{position:fixed;inset:0;z-index:2147483600;background:rgba(15,23,42,.48);display:flex;align-items:flex-end;justify-content:center;padding:0}',
+      '#btnLumiEcoNewsHeader{width:40px;height:40px;min-width:40px;min-height:40px;border-radius:12px;border:1px solid #FED7AA;background:#FFF7ED;color:#C2410C;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;padding:0}',
+      '#btnLumiEcoNewsHeader:hover{background:#FF7A00;border-color:#FF7A00;color:#FFFFFF}',
+      '#btnLumiEcoNewsHeader svg{width:19px;height:19px}',
+      '.lumi-eco-more-btn{display:flex;align-items:center;gap:10px;width:100%;min-height:48px;padding:10px 14px;border-radius:14px;border:1px solid #FED7AA;background:#FFF7ED;color:#0F172A;font:inherit;font-size:.92rem;font-weight:700;cursor:pointer;text-align:left}',
+      '.lumi-eco-more-btn svg{width:19px;height:19px;color:#FF7A00;flex-shrink:0}',
+      '#lumiEcoNewsPanel{position:fixed;inset:0;z-index:2147483645;background:rgba(15,23,42,.48);display:flex;align-items:flex-end;justify-content:center;padding:0}',
       '#lumiEcoNewsPanel[hidden]{display:none!important}',
       '.lumi-eco-sheet{background:#FFFFFF;color:#0F172A;width:100%;max-width:720px;max-height:92vh;height:92vh;border-radius:22px 22px 0 0;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 -12px 40px rgba(15,23,42,.22)}',
       '@media(min-width:760px){#lumiEcoNewsPanel{align-items:center;padding:20px}.lumi-eco-sheet{height:84vh;border-radius:22px}}',
@@ -337,26 +342,76 @@
     if (panel) panel.hidden = true;
   }
 
-  function mountEntryButton() {
-    if (document.getElementById('lumiEcoNewsEntry')) return;
-    var dir = document.querySelector('#lumiLanding .lumi-directory');
-    if (!dir) return;
+  var NEWS_ICON_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg>';
+
+  function mountHeaderButton() {
+    if (document.getElementById('btnLumiEcoNewsHeader')) return;
+    var actions = document.querySelector('#directMessagesModal .chat-header-actions');
+    if (!actions) return;
     injectStyles();
     var btn = document.createElement('button');
     btn.type = 'button';
-    btn.id = 'lumiEcoNewsEntry';
-    btn.className = 'lumi-eco-entry';
+    btn.id = 'btnLumiEcoNewsHeader';
+    btn.setAttribute('aria-label', 'Aktualności CC');
+    btn.setAttribute('title', 'Aktualności CC');
     btn.setAttribute('aria-haspopup', 'dialog');
     btn.setAttribute('aria-controls', 'lumiEcoNewsPanel');
-    btn.innerHTML = [
-      '<span class="lumi-eco-entry-left">',
-      '  <span class="lumi-eco-entry-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg></span>',
-      '  <span class="lumi-eco-entry-txt"><strong>Aktualności CC</strong><span>Nowości, projekty, Biblia i media</span></span>',
-      '</span>',
-      '<span class="lumi-eco-entry-go">Otwórz</span>'
-    ].join('');
+    btn.innerHTML = NEWS_ICON_SVG;
     btn.addEventListener('click', openPanel);
-    dir.insertBefore(btn, dir.firstChild);
+    actions.insertBefore(btn, actions.firstChild);
+  }
+
+  function mountMoreSheetButton() {
+    if (document.getElementById('btnLumiEcoNewsMore')) return;
+    var list = document.querySelector('#lumiMoreRooms .lumi-more-items');
+    if (!list) return;
+    injectStyles();
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.id = 'btnLumiEcoNewsMore';
+    btn.className = 'lumi-eco-more-btn';
+    btn.setAttribute('aria-haspopup', 'dialog');
+    btn.setAttribute('aria-controls', 'lumiEcoNewsPanel');
+    btn.innerHTML = NEWS_ICON_SVG + '<span>Aktualności CC</span>';
+    btn.addEventListener('click', function () {
+      var sheet = document.getElementById('lumiMoreRooms');
+      if (sheet && typeof sheet.close === 'function' && sheet.open) sheet.close();
+      openPanel();
+    });
+    list.insertBefore(btn, list.firstChild);
+  }
+
+  function mountEntryButton() {
+    injectStyles();
+    mountHeaderButton();
+    mountMoreSheetButton();
+    if (!document.getElementById('lumiEcoNewsEntry')) {
+      var dir = document.querySelector('#lumiLanding .lumi-directory');
+      if (dir) {
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.id = 'lumiEcoNewsEntry';
+        btn.className = 'lumi-eco-entry';
+        btn.setAttribute('aria-haspopup', 'dialog');
+        btn.setAttribute('aria-controls', 'lumiEcoNewsPanel');
+        btn.innerHTML = [
+          '<span class="lumi-eco-entry-left">',
+          '  <span class="lumi-eco-entry-ico" aria-hidden="true">' + NEWS_ICON_SVG + '</span>',
+          '  <span class="lumi-eco-entry-txt"><strong>Aktualności CC</strong><span>Nowości, projekty, Biblia i media</span></span>',
+          '</span>',
+          '<span class="lumi-eco-entry-go">Otwórz</span>'
+        ].join('');
+        btn.addEventListener('click', openPanel);
+        dir.insertBefore(btn, dir.firstChild);
+      }
+    }
+    if (typeof MutationObserver === 'function' && document.body && !window._lumiEcoObs) {
+      window._lumiEcoObs = new MutationObserver(function () {
+        mountHeaderButton();
+        mountMoreSheetButton();
+      });
+      window._lumiEcoObs.observe(document.body, { childList: true, subtree: true });
+    }
   }
 
   if (typeof document !== 'undefined') {
