@@ -66,6 +66,21 @@ with sync_playwright() as pw:
         assert not p.locator('.daily-links').is_visible()
         p.set_viewport_size({'width':320,'height':750})
         print(combination, 'OK')
+    page_html = html
+    p.set_viewport_size({'width':1440,'height':900})
+    p.goto('https://polskieradio.cc/Tablica',wait_until='networkidle')
+    p.evaluate("document.documentElement.dataset.theme='light'")
+    for selector in ['.rail-card:last-child .sub','.rail-card:last-child b','.rail-link','.tags button','.side a','.composer-note a']:
+        color = p.locator(selector).first.evaluate('el=>getComputedStyle(el).color')
+        rgb = [int(x)/255 for x in color[4:-1].split(',')]
+        luminance = sum(w*(x/12.92 if x<=0.04045 else ((x+0.055)/1.055)**2.4) for w,x in zip([0.2126,0.7152,0.0722],rgb))
+        assert 1.05/(luminance+0.05) >= 4.5, (selector,color)
+    paths = ['/Tablica','/rolki','/player','/biblia-christian-culture/psalmy/','/akademia','/swiadectwa/','/rozrywka/','/kartki/','/fundacja/','/lumina']
+    for i,link in enumerate(p.locator('.side nav a').all()):
+        assert urlparse(link.evaluate('el=>el.href')).path == paths[i]
+        link.click(trial=True)
+    assert p.locator('.side nav a').count() == len(paths)
+    print('Light theme and navigation OK')
     page_html = html.replace('data-reels="on"','data-reels="off"')
     p.goto('https://polskieradio.cc/Tablica',wait_until='networkidle')
     assert p.locator('#storiesTrack [data-story-idx]').count() > 0

@@ -51,8 +51,8 @@ html[data-theme="light"] .comment-bubble{background:#f1ede8;color:#171412}
 
 .rail-card .sub b { color:var(--ink) }
 html[data-theme="light"] .rail-card .sub { color:#453e37 }
-html[data-theme="light"] :is(.rail-link,.post-body .hash,.composer-foot a,.side a.on svg,.topnav a.on,.bottomnav a.on) { color:#943700 }
+html[data-theme="light"] :is(.rail-link,.post-body .hash,.composer-note a,.read-more-btn,.lumina-badge-tag,.side a.on svg,.topnav a.on,.bottomnav a.on) { color:#943700 }
 html[data-theme="light"] :is(.rail-link,.side a):focus-visible { outline:3px solid #943700; outline-offset:2px }
 html[data-theme="light"] :is(.act:hover,.view-toggle button,.tags button:hover) { color:var(--ink) }
 html[data-theme="light"] :is(.view-toggle button.on,.chip.on,.cta,.act.share:hover,.rail .play) { background:#a43d00; color:white }
-html[data-theme="light"] .post-time { color:#5d564f }
+html[data-theme="light"] .post-time,html[data-theme="light"] .composer-note,html[data-theme="light"] .feed-count { color:#5d564f }
