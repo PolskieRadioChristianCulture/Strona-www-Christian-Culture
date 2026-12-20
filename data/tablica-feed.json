@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T05:49:31.630Z",
+  "updatedAt": "2026-12-20T06:08:02.000Z",
   "source": "Christian Culture Ecosystem Feed",
   "canonicalUrl": "https://polskieradio.cc/Tablica",
   "items": [
@@ -36,6 +36,47 @@
       }
     },
     {
+      "id": "post-mamy-misje-2026-12-20",
+      "cat": "misja",
+      "sourceCategory": "misja",
+      "badge": "MISJA CC",
+      "badgeVariant": "orange",
+      "pinned": false,
+      "preserved": false,
+      "meta": "Christian Culture · Wolontariat i misja",
+      "author": "Christian Culture",
+      "authorSlug": "radiocc",
+      "share": "https://polskieradio.cc/Tablica#post-mamy-misje-2026-12-20",
+      "sourceUrl": "https://polskieradio.cc/Tablica#post-mamy-misje-2026-12-20",
+      "publishedAt": "2026-12-20T06:08:02.000Z",
+      "newUntil": "2026-12-21T06:08:02.000Z",
+      "media": {
+        "img": "/images/tablica/mamy-misje-meska-2026-12-20.jpg",
+        "alt": "Masz chwilę? Mamy misję! Wybierz swoją misję i dołącz do Christian Culture — pomagaj online, działaj na miejscu (wersja męska)",
+        "title": "Masz chwilę? Mamy misję!",
+        "sub": "Pomagaj online lub działaj na miejscu — małe gesty, wielkie zmiany.",
+        "gallery": [
+          {
+            "img": "/images/tablica/mamy-misje-zenska-2026-12-20.jpg",
+            "alt": "Masz chwilę? Mamy misję! Wybierz swoją misję i dołącz do Christian Culture — pomagaj online, działaj na miejscu (wersja żeńska)"
+          }
+        ]
+      },
+      "body": "Masz chwilę? Mamy misję! Wybierz swoją misję i dołącz do Christian Culture jako wolontariusz. Możesz pomagać online — z domu, w wolnej chwili — albo działać na miejscu, wśród ludzi. Nawet mały gest potrafi zrobić wielką zmianę. Napisz do nas: kontakt@polskieradio.cc",
+      "tags": [
+        "#ChristianCulture",
+        "#MamyMisję",
+        "#PomagajOnline",
+        "#DziałajNaMiejscu",
+        "#MałeGestyWielkieZmiany"
+      ],
+      "cta": {
+        "label": "Dołącz do misji — napisz do nas",
+        "href": "mailto:kontakt@polskieradio.cc?subject=Masz%20chwil%C4%99%3F%20Mamy%20misj%C4%99!%20Chc%C4%99%20pom%C3%B3c",
+        "orange": true
+      }
+    },
+    {
       "id": "post-lp47-dlaczego-swieta-bola-samotnych-jak-przezyc-grudzien-bez-udawania-szczescia",
       "cat": "wiara",
       "sourceCategory": "news",
@@ -66,74 +107,6 @@
       "cta": {
         "label": "Czytaj cały artykuł →",
         "href": "https://polskieradio.cc/news/dlaczego-swieta-bola-samotnych-jak-przezyc-grudzien-bez-udawania-szczescia",
-        "orange": true
-      }
-    },
-    {
-      "id": "post-mamy-misje-2026-12-20-m",
-      "cat": "misja",
-      "sourceCategory": "misja",
-      "badge": "MISJA CC",
-      "badgeVariant": "orange",
-      "pinned": false,
-      "preserved": false,
-      "meta": "Christian Culture · Wolontariat & Misja",
-      "author": "Christian Culture",
-      "authorSlug": "radiocc",
-      "share": "https://polskieradio.cc/Tablica",
-      "sourceUrl": "https://polskieradio.cc/Tablica",
-      "publishedAt": "2026-12-20T05:38:00.000Z",
-      "newUntil": "2026-12-21T05:38:00.000Z",
-      "media": {
-        "img": "/images/tablica/mamy-misje-meska-2026-12-20.jpg",
-        "alt": "Masz chwilę? Mamy misje! Wybierz swoją misję i dołącz do Christian Culture (wersja męska)",
-        "title": "Masz chwilę? Mamy misje!",
-        "sub": "Pomagaj online lub działaj na miejscu — małe gesty, wielkie zmiany."
-      },
-      "body": "Masz chwilę? Mamy misje! Wybierz swoją misję i dołącz do Christian Culture! Możesz pomagać online albo działać na miejscu — nawet mały gest potrafi zrobić wielką zmianę.",
-      "tags": [
-        "#ChristianCulture",
-        "#MamyMisje",
-        "#PomagajOnline",
-        "#MałeGestyWielkieZmiany"
-      ],
-      "cta": {
-        "label": "Dołącz do misji Christian Culture",
-        "href": "https://polskieradio.cc/Tablica",
-        "orange": true
-      }
-    },
-    {
-      "id": "post-mamy-misje-2026-12-20-k",
-      "cat": "misja",
-      "sourceCategory": "misja",
-      "badge": "MISJA CC",
-      "badgeVariant": "orange",
-      "pinned": false,
-      "preserved": false,
-      "meta": "Christian Culture · Wolontariat & Misja",
-      "author": "Christian Culture",
-      "authorSlug": "radiocc",
-      "share": "https://polskieradio.cc/Tablica",
-      "sourceUrl": "https://polskieradio.cc/Tablica",
-      "publishedAt": "2026-12-20T05:38:00.000Z",
-      "newUntil": "2026-12-21T05:38:00.000Z",
-      "media": {
-        "img": "/images/tablica/mamy-misje-zenska-2026-12-20.jpg",
-        "alt": "Masz chwilę? Mamy misje! Wybierz swoją misję i dołącz do Christian Culture (wersja żeńska)",
-        "title": "Masz chwilę? Mamy misje!",
-        "sub": "Pomagaj online lub działaj na miejscu — razem niesiemy dobro dalej."
-      },
-      "body": "Masz chwilę? Mamy misje! Wybierz swoją misję i dołącz do Christian Culture! Możesz wspierać online albo działać na miejscu — razem niesiemy dobro, nadzieję i Słowo Boże dalej.",
-      "tags": [
-        "#ChristianCulture",
-        "#MamyMisje",
-        "#DziałajNaMiejscu",
-        "#MałeGestyWielkieZmiany"
-      ],
-      "cta": {
-        "label": "Wybierz swoją misję",
-        "href": "https://polskieradio.cc/Tablica",
         "orange": true
       }
     },

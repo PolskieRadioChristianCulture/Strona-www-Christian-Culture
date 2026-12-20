@@ -440,6 +440,12 @@ html[data-theme="light"] .comment-bubble{background:#f1ede8;color:#171412}
 .act.amen-on{color:var(--or);background:var(--or-soft)}
 .act.share{color:#fff}
 .act.share:hover{background:var(--or);color:#fff}
+.act.heart-on{color:#ff2e63;background:rgba(255,46,99,.12)}
+.media-gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.media-gallery::-webkit-scrollbar{display:none}
+.media-gallery img{flex:0 0 100%;width:100%;height:auto;object-fit:contain;scroll-snap-align:start}
+.gallery-hint{position:absolute;right:12px;bottom:12px;z-index:4;background:rgba(0,0,0,.72);color:#fff;font-size:12px;font-weight:800;padding:6px 10px;border-radius:999px;pointer-events:none}
+@media(max-width:560px){.actions{flex-wrap:wrap}.act{flex:1 1 31%;font-size:13px;gap:5px;padding:0 4px}}
 .comments{display:none;border-top:1px solid var(--line);padding:14px 17px 17px;background:var(--bg2);border-bottom-left-radius:23px;border-bottom-right-radius:23px}
 .comments.open{display:block}
 .comment{display:flex;gap:10px;margin-bottom:12px}
@@ -850,6 +856,7 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
 <script>
 var ICONS = {
   like: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14z"/></svg>',
+  heart: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>',
   amen: '<svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.1 2.2c.5-.5 1.3-.5 1.8 0l.1.1v8.1c0 .6-.9.8-1.2.3L9.6 6.9c-.3-.5-.2-1.1.2-1.5l1.3-3.2z"/><path d="M8.7 7.6c.5-.3 1.1-.1 1.4.4l2 3.4c.3.6-.2 1.2-.8 1.1-1.9-.3-3.4-1.6-4.1-3.4-.2-.6.4-1.2 1-1.1l.5-.4z" opacity=".0"/><path d="M12 22c-2.9-1.7-4.8-4.3-5.3-7.5-.3-2 .1-4.1 1-6L9.2 4c.3-.8 1.5-.8 1.8 0l1 2.7V3.2c0-.7 1-1 1.4-.4.6.9.9 2 1 3.2.1-1 .4-2 .9-2.9.4-.7 1.4-.5 1.6.3.8 3.3.9 6.8.2 10.1-.6 3-2.5 5.6-5.1 7.5z"/><path d="M4.6 14.2c.5-.5 1.3-.4 1.7.2l1.6 2.4c.4.6.1 1.4-.6 1.6l-2 .5c-.7.2-1.3-.3-1.3-1l.1-2.6c0-.4.2-.8.5-1.1zM19.4 14.2c-.5-.5-1.3-.4-1.7.2l-1.6 2.4c-.4.6-.1 1.4.6 1.6l2 .5c.7.2 1.3-.3 1.3-1l-.1-2.6c0-.4-.2-.8-.5-1.1z"/></svg>',
   comment: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-8 8H4l2.3-2.9A8 8 0 1 1 21 12z"/></svg>',
   share: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 5.5 20 12l-7 6.5v-4C7.5 14.5 4.8 16.3 3 19c-.3-6 3-10.6 10-11z"/></svg>',
@@ -890,6 +897,13 @@ function orderTablicaItems(items){
     seenIds[id] = true;
     if(item.pinned) pinned.push(item);
     else regular.push(item);
+  });
+  regular.sort(function(a, b){
+    var ta = a && a.publishedAt ? new Date(a.publishedAt).getTime() : 0;
+    var tb = b && b.publishedAt ? new Date(b.publishedAt).getTime() : 0;
+    if(isNaN(ta)) ta = 0;
+    if(isNaN(tb)) tb = 0;
+    return tb - ta;
   });
   return pinned.concat(regular);
 }
@@ -961,6 +975,8 @@ function feedSignature(items){
       p.publishedAt || '',
       p.meta || '',
       p.media && p.media.img ? p.media.img : '',
+      p.media && Array.isArray(p.media.gallery) ? p.media.gallery.map(function(g){return g && g.img ? g.img : '';}).join(',') : '',
+      p.newUntil || '',
       p.body || ''
     ].join('|');
   }).join('\n');
@@ -1021,9 +1037,21 @@ function postHTML(p, idx){
     var playHref = safeUrl(p.media.play, false);
     var mTitle = String(p.media.title || '').trim();
     var mSub = String(p.media.sub || '').trim();
-    media = '<div class="media"><img src="'+escapeHtml(imgSrc)+'" alt="'+escapeHtml(p.media.alt || mTitle || author)+'" '+loadingAttr+'>'
-      + (playHref ? '<a class="big-play" href="'+escapeHtml(playHref)+'" target="_blank" rel="noopener" aria-label="Odtwórz na żywo">'+ICONS.play+'</a>' : '')
-      + '</div>'
+    var galleryImgs = [{img: imgSrc, alt: p.media.alt || mTitle || author}];
+    if(Array.isArray(p.media.gallery)){
+      p.media.gallery.forEach(function(g){
+        if(g && safeUrl(g.img, false)) galleryImgs.push({img: safeUrl(g.img, false), alt: g.alt || mTitle || author});
+      });
+    }
+    if(galleryImgs.length > 1){
+      media = '<div class="media"><div class="media-gallery" aria-label="Galeria grafik wpisu">'
+        + galleryImgs.map(function(g, gi){ return '<img src="'+escapeHtml(g.img)+'" alt="'+escapeHtml(g.alt)+'" '+(gi === 0 ? loadingAttr : 'loading="lazy" decoding="async"')+'>'; }).join('')
+        + '</div><span class="gallery-hint">1/'+galleryImgs.length+' · przesuń, aby zobaczyć kolejną grafikę →</span></div>';
+    } else {
+      media = '<div class="media"><img src="'+escapeHtml(imgSrc)+'" alt="'+escapeHtml(p.media.alt || mTitle || author)+'" '+loadingAttr+'>'
+        + (playHref ? '<a class="big-play" href="'+escapeHtml(playHref)+'" target="_blank" rel="noopener" aria-label="Odtwórz na żywo">'+ICONS.play+'</a>' : '')
+        + '</div>';
+    }
       + ((mTitle || mSub) ? '<div class="media-title">'+(mTitle ? '<h3>'+(ctaHrefLink ? '<a href="'+escapeHtml(ctaHrefLink)+'"'+(ctaHrefLink.indexOf('http')===0?' target="_blank" rel="noopener"':'')+'>'+escapeHtml(mTitle)+'</a>' : escapeHtml(mTitle))+'</h3>' : '')+(mSub ? '<p>'+escapeHtml(mSub)+'</p>' : '')+'</div>' : '');
   } else if(p.graphic){
     var gCls = safeClassToken(p.graphic.cls || 'g-akademia') || 'g-akademia';
@@ -1065,6 +1093,8 @@ function postHTML(p, idx){
     + (p.isCloud ? '<a href="/lumina-tablica?postId='+encodeURIComponent(p.cloudId||'')+'">Otwórz w Luminie</a>' : '')
     + (isOwner ? '<button type="button" class="danger" data-pm="delete">Usuń mój wpis</button>' : '')
     + (p.isCloud && !isOwner ? '<button type="button" data-pm="report">Zgłoś treść</button><button type="button" class="danger" data-pm="block">Zablokuj autora</button>' : '');
+  var heartOn = false;
+  try{ heartOn = (JSON.parse(localStorage.getItem('cc-tablica-hearts') || '[]') || []).indexOf(id) !== -1; }catch(e){}
   var cachedCount = (window.__ccTablicaCommentCounts && typeof window.__ccTablicaCommentCounts[id] === 'number') ? window.__ccTablicaCommentCounts[id] : 0;
 
   return '<article class="post" id="'+escapeHtml(id)+'" data-cat="'+escapeHtml(cat)+'" data-saved="'+(isSaved?'1':'0')+'" data-author-slug="'+escapeHtml(p.authorSlug||'')+'" data-author-uid="'+escapeHtml(p.authorUid||'')+'" data-author-name="'+escapeHtml(author)+'" data-cloud-id="'+escapeHtml(p.cloudId||'')+'" data-search="'+escapeHtml(searchText)+'">'
@@ -1075,6 +1105,7 @@ function postHTML(p, idx){
     + '<div class="post-body"><p class="post-text'+(isLongBody?' clamped':'')+'">'+bodyHTML(p)+'</p>'+(isLongBody?'<button type="button" class="read-more-btn">Czytaj więcej</button>':'')+cta+'</div>'
     + '<div class="actions">'
     +   '<button class="act like-btn" aria-pressed="false">'+ICONS.like+'<span>Lubię</span>'+(typeof p.likesCount==='number'&&p.likesCount>0?'<span class="act-cnt">'+p.likesCount+'</span>':'<span class="act-cnt"></span>')+'</button>'
+    +   '<button class="act heart-btn'+(heartOn?' heart-on':'')+'" aria-pressed="'+(heartOn?'true':'false')+'" aria-label="Serduszko">'+ICONS.heart+'<span>Serduszko</span></button>'
     +   '<button class="act amen" aria-pressed="false">'+ICONS.amen+'<span>Amen</span>'+(typeof p.amenCount==='number'&&p.amenCount>0?'<span class="act-cnt">'+p.amenCount+'</span>':'<span class="act-cnt"></span>')+'</button>'
     +   '<button class="act comment-btn" aria-expanded="false">'+ICONS.comment+'<span>Komentarz</span><span class="act-cnt comment-cnt">'+(cachedCount>0?cachedCount:'')+'</span></button>'
     +   '<button class="act share" data-share="'+escapeHtml(shareHref)+'">'+ICONS.share+'<span>udostępniamTO</span></button>'
@@ -1212,6 +1243,20 @@ document.querySelectorAll('[data-goto-rolki]').forEach(function(el){
 
 /* akcje postów */
 postsEl.addEventListener('click', function(e){
+  var heart = e.target.closest('.heart-btn');
+  if(heart){
+    var hon = heart.classList.toggle('heart-on');
+    heart.setAttribute('aria-pressed', hon);
+    var hart = heart.closest('.post');
+    try{
+      var hearts = JSON.parse(localStorage.getItem('cc-tablica-hearts') || '[]') || [];
+      if(hart && hon && hearts.indexOf(hart.id) === -1) hearts.push(hart.id);
+      if(hart && !hon) hearts = hearts.filter(function(x){ return x !== hart.id; });
+      localStorage.setItem('cc-tablica-hearts', JSON.stringify(hearts));
+    }catch(err){}
+    if(hon) toast('Serduszko dodane. Dziękujemy!');
+    return;
+  }
   var amen = e.target.closest('.amen');
   if(amen){
     var on = amen.classList.toggle('amen-on');
