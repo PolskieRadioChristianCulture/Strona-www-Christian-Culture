@@ -1073,8 +1073,19 @@ function postHTML(p, idx){
     + '</article>';
 }
 
+// Move only the fundraiser. Preserve the order of other pinned posts.
+var phoneLayout = matchMedia('(max-width:900px)');
+function positionSupport(){
+  var support = document.getElementById('post-podziekowania');
+  if(!support || support.parentNode !== postsEl) return;
+  var first = POSTS.find(function(p){return !p.pinned && !p.isStory && p.id !== 'post-radio';});
+  var anchor = first && document.getElementById(safeClassToken(first.id));
+  if(phoneLayout.matches && anchor && anchor.parentNode === postsEl) anchor.after(support);
+  else postsEl.prepend(support);
+}
+phoneLayout.addEventListener('change', positionSupport);
 var renderedSig = feedSignature(POSTS);
-postsEl.innerHTML = POSTS.map(postHTML).join('');
+postsEl.innerHTML = POSTS.map(postHTML).join(''); positionSupport();
 window.__ccTablicaFeedMeta = { source: 'fallback', count: POSTS.length };
 
 (function loadDynamicTablicaFeed(){
@@ -1096,7 +1107,7 @@ window.__ccTablicaFeedMeta = { source: 'fallback', count: POSTS.length };
       if(nextSig === renderedSig) return;
       POSTS = incoming;
       renderedSig = nextSig;
-      postsEl.innerHTML = POSTS.map(postHTML).join('');
+      postsEl.innerHTML = POSTS.map(postHTML).join(''); positionSupport();
       if(typeof renderStories === 'function') renderStories(POSTS);
       if(typeof applyFilter === 'function') applyFilter();
     })
@@ -1771,7 +1782,7 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
     var pinned = curated.filter(function(x){ return x.pinned; });
     var restCurated = curated.filter(function(x){ return !x.pinned; });
     POSTS = pinned.concat(fresh, restCurated);
-    postsEl.innerHTML = POSTS.map(postHTML).join('');
+    postsEl.innerHTML = POSTS.map(postHTML).join(''); positionSupport();
     applyReactionHighlights();
     if(typeof window.__ccApplyBookmarkHighlights === 'function') window.__ccApplyBookmarkHighlights();
     if(typeof renderStories === 'function') renderStories(POSTS);
