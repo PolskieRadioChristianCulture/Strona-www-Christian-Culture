@@ -3,6 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <script>
+    // Self-heal stale browser 301 cache (/mess -> /lumina from 2026-12-19) for Android TWA & PWA users.
+    (function () {
+        try {
+            var p = new URLSearchParams(window.location.search || '');
+            var src = p.get('source') || '';
+            var fromMess = (src === 'lumi_android' || src === 'lumi_app' || p.get('room') === 'public');
+            if (fromMess && !p.has('_cb')) {
+                p.set('_cb', '20261220');
+                window.location.replace('/mess?' + p.toString() + (window.location.hash || ''));
+            }
+        } catch (e) {}
+    })();
+    </script>
     <!-- RSS Auto-Discovery (Apple Podcasts, Spotify, Feed Readers) -->
     <link rel="alternate" type="application/rss+xml" title="Polskie Radio Christian Culture • Podcast RSS" href="https://polskieradio.cc/podcast.xml">
     <link rel="alternate" type="application/rss+xml" title="LUMINA • Tablica Społeczności i Rozważania RSS" href="https://polskieradio.cc/tablica.xml">
