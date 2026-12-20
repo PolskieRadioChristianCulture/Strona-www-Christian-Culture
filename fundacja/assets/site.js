@@ -440,7 +440,7 @@
   if (copyPostBtn) {
     copyPostBtn.addEventListener('click', async () => {
       const status = $('#copy-fundacja-status');
-      const raisedText = ($('#fund-raised') || {}).textContent || '310 zł';
+      const raisedText = ($('#fund-raised') || {}).textContent || '600 zł';
       const postText = [
         'Pomóżmy razem założyć Fundację Christian Culture.',
         '',
