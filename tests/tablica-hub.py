@@ -5,7 +5,7 @@ import sys
 from playwright.sync_api import sync_playwright
 
 live = '--live' in sys.argv
-assets = {'/Tablica','/data/tablica-feed.json','/js/cc-ramowka.js','/api/milion/count',
+assets = {'/js/cc-radio-catalog.js','/data/cc-channels.json','/data/wizytowki-katalog.json','/data/tablica-katalog.json','/Tablica','/data/tablica-feed.json','/js/cc-ramowka.js','/api/milion/count',
           '/data/werset_dnia_365_bcc.json','/fundacja/data/zbiorka.json','/data/tablica-ranking.json',
           '/data/shorts/shorts_feed.json','/css/cc-mobile-edge.css','/js/tablica-full-features.js'}
 def route(r):
@@ -102,5 +102,27 @@ with sync_playwright() as pw:
     assert fixture.locator('.post-lead').inner_text()=='Dobra wiadomość'
     assert fixture.locator('a').get_attribute('href')=='https://example.org/cel'
     assert fixture.locator('img').count()==0
+    for width in [320,390,1440]:
+        p.set_viewport_size(dict(width=width,height=820))
+        for index in range(4):
+            p.locator('.ds-tabs button').nth(index).click()
+            assert p.locator('.ds-rail .ds-item').count()>0
+            p.locator('.ds-all').click()
+            assert p.locator('.cc-index[open]').evaluate('el=>el.scrollWidth<=el.clientWidth+1')
+            size=p.locator('.ds-list .ds-item').count()
+            assert size>=[8,37,26,138][index], (index,size)
+            if index==2:
+                p.locator('.ds-tools input').fill('osobowosc')
+                assert p.locator('.ds-list [href="/lumina.osobowoscplus"]').count()==1
+            if index==3:
+                p.locator('.ds-tools input').fill('hip hop')
+                assert p.locator('.ds-list a[href*="youtube.com"]').count()>0
+            p.locator('.cc-index[open] .ds-top button').click()
+        p.locator('.ds-tabs button').first.click()
+        p.locator('.ds-rail a').nth(1).click()
+        assert 'station=global&' in p.locator('.ds-viewer iframe').get_attribute('src')
+        p.locator('.ds-viewer button').click()
+        p.wait_for_selector('.ds-viewer iframe',state='detached')
+    print('Katalog OK')
     assert not errors,errors
     browser.close()

@@ -158,8 +158,9 @@
       } catch { ready = false; }
     }
     const seen = new Set();
-    const ordered = [...rows.slice(0,3),...global.slice(0,3),...reels.slice(0,2),
-      ...rows.slice(3),...global.slice(3),...reels.slice(2)];
+    const directory = scope==='all' ? (window.ccBoardDirectory || []).filter(r=>matches(r.terms)) : [];
+    const ordered = [...rows.slice(0,3),...directory.slice(0,3),...global.slice(0,3),...reels.slice(0,2),
+      ...rows.slice(3),...global.slice(3),...reels.slice(2),...directory.slice(3)];
     for (const row of ordered) {
       const url = safeLink(row.url);
       const key = row.post || url;
@@ -196,6 +197,7 @@
     clearTimeout(timer);
     timer = setTimeout(render,220);
   }
+  window.addEventListener('cc-directory-ready',refresh);
   input.addEventListener('focus',() => { load(); if (panel.hidden) render(); });
   input.addEventListener('click',() => { if(panel.hidden) render(); });
   input.addEventListener('input',e => {
