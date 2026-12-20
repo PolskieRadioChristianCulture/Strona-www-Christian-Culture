@@ -213,12 +213,18 @@ test('Tablica /Tablica: dynamiczny feed data/tablica-feed.json, zachowanie 11 wp
   assert.ok(html.includes('/api/lumina/feed'), 'Tablica.html musi łączyć feed z wtyczką Luminy');
 
   const liveFeed = loadTablicaFeed(path.join(ROOT_CC, 'data', 'tablica-feed.json'));
-  assert.equal(liveFeed.items.length, 11, 'data/tablica-feed.json musi zachować wszystkie 11 obecnych wpisów');
+  // Dynamic posts may be added alongside the original eleven.
+  const preserved = liveFeed.items.filter(item => item.preserved === true);
+  assert.deepEqual(preserved.map(item => item.id).sort(), [
+    'post-akademia','post-biblia','post-fundacja','post-kartki','post-nioseto',
+    'post-podziekowania','post-radio','post-rozrywka','post-swiadectwo','post-wigilia','post-zdrowie'
+  ]);
+  assert.equal(new Set(liveFeed.items.map(item => item.id)).size, liveFeed.items.length);
   assert.equal(liveFeed.items[0].id, 'post-podziekowania');
   assert.equal(liveFeed.items[0].pinned, true);
 
   for (const item of liveFeed.items) {
-    assert.equal(item.preserved, true, `Wpis ${item.id} powinien mieć flagę preserved`);
+
     if (item.media && typeof item.media.img === 'string' && item.media.img.startsWith('/images/tablica/')) {
       const assetPath = path.join(ROOT_CC, item.media.img.replace(/^\//, ''));
       assert.equal(fs.existsSync(assetPath), true, `Brak pliku grafiki: ${item.media.img}`);
@@ -246,7 +252,7 @@ test('Tablica /Tablica: dynamiczny feed data/tablica-feed.json, zachowanie 11 wp
     );
     assert.equal(dryFeed.ok, true);
     assert.equal(dryFeed.dryRun, true);
-    assert.equal(loadTablicaFeed(tempFeedPath).items.length, 11, 'dryRun nie może zapisywać feedu');
+    assert.equal(loadTablicaFeed(tempFeedPath).items.length, liveFeed.items.length, 'dryRun nie może zapisywać feedu');
 
     const added = await publishEcosystemItemToTablica(
       {
@@ -266,7 +272,7 @@ test('Tablica /Tablica: dynamiczny feed data/tablica-feed.json, zachowanie 11 wp
     assert.equal(added.feedOnly, true);
 
     const updated = loadTablicaFeed(tempFeedPath);
-    assert.equal(updated.items.length, 12);
+    assert.equal(updated.items.length, liveFeed.items.length + 1);
     assert.equal(updated.items[0].id, 'post-podziekowania', 'Przypięty post musi pozostać pierwszy');
     assert.equal(updated.items[1].sourceUrl, 'https://polskieradio.cc/news/nowy-artykul-testowy?utm_source=test', 'Brak ukośnika przed ?');
     assert.equal(updated.items[1].body.includes('<'), false, 'Treść feedu powinna być czystym tekstem');
@@ -281,7 +287,7 @@ test('Tablica /Tablica: dynamiczny feed data/tablica-feed.json, zachowanie 11 wp
     );
     assert.equal(dup.skipped, true);
     assert.equal(dup.reason, 'duplicate_feed_item');
-    assert.equal(loadTablicaFeed(tempFeedPath).items.length, 12);
+    assert.equal(loadTablicaFeed(tempFeedPath).items.length, liveFeed.items.length + 1);
   } finally {
     if (fs.existsSync(tempFeedPath)) fs.unlinkSync(tempFeedPath);
     if (fs.existsSync(tempStatePath)) fs.unlinkSync(tempStatePath);
