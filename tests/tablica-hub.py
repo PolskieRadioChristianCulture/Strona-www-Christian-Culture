@@ -55,6 +55,18 @@ with sync_playwright() as pw:
             elif width<=1180:
                 p.locator('.hub-open').click()
             assert p.locator('.hub-menu').is_visible()
+            # Measure text itself, since a flex item can contain multiple lines.
+            broken = p.evaluate("""() => {
+                const labels = [...document.querySelectorAll('.hub-menu summary span, .hub-actions > *')];
+                if (labels.length !== 9) throw Error('Missing panel labels');
+                return labels.filter(el => {
+                    const range = document.createRange();
+                    range.selectNodeContents(el);
+                    return range.getClientRects().length !== 1 || el.scrollWidth > el.clientWidth + 1
+                        || el.parentElement.scrollWidth > el.parentElement.clientWidth + 1;
+                }).map(el => el.textContent);
+            }""")
+            assert not broken, (theme, width, broken)
             if width<=1180:
                 assert p.locator('.hub-drawer a[href="/profil"]').count()==1
                 p.keyboard.press('Escape')

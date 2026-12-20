@@ -19,7 +19,7 @@ html[data-theme=light] .hub-on{--hub-accent:#903b0a;--hub-soft:#fff1e5;--hub-but
 .hub-on summary::-webkit-details-marker{display:none}
 .hub-on :is(.hub-menu,.hub-more,.hub-card) summary::after{content:"";margin:0 6px 3px auto;border:solid currentColor;border-width:0 1.8px 1.8px 0;width:7px;height:7px;transform:rotate(45deg);flex:none}
 .hub-on details[open]>summary::after{transform:rotate(225deg);margin-bottom:-3px}
-.hub-menu summary span{color:var(--hub-accent);font:800 12px Archivo,system-ui}
+.hub-menu summary span{flex:none;min-width:2ch;white-space:nowrap;color:var(--hub-accent);font:800 12px Archivo,system-ui;font-variant-numeric:tabular-nums}
 .hub-on .hub-menu details[open]>summary,.hub-on .hub-directory :is(a,button){color:var(--hub-accent)}
 .hub-on .hub-menu details :is(a,button){padding-left:28px;font-weight:600}
 .hub-directory{border-top:1px solid var(--line);padding-top:6px}
@@ -40,8 +40,10 @@ html[data-theme=light] .hub-on{--hub-accent:#903b0a;--hub-soft:#fff1e5;--hub-but
 .hub-card .hub-kicker{display:flex;align-items:center;gap:7px;color:var(--hub-accent);font-size:11px;letter-spacing:.11em;text-transform:uppercase;font-weight:850}
 .hub-on .hub-card .hub-primary,.hub-on .hub-help summary{display:flex;justify-content:center;background:var(--hub-button);color:#281402;padding:10px 14px;margin:9px 0;font-weight:850}
 .hub-on .hub-card .hub-primary:hover,.hub-on .hub-help summary:hover{background:#ffad67;color:#281402}
-.hub-actions{display:flex;align-items:center;gap:16px}
-.hub-on .hub-actions .hub-link{width:auto}
+.hub-actions{display:flex;align-items:center;flex-wrap:wrap;gap:0 16px}
+.hub-on .hub-actions .hub-primary,.hub-on .hub-actions .hub-link{width:auto;white-space:nowrap}
+.hub-on .hub-actions .hub-primary{flex:1 0 auto}
+.hub-on .hub-actions .hub-link{flex:none}
 .hub-card .hub-time,.hub-total{display:block;font-variant-numeric:tabular-nums;color:var(--ink)}
 .hub-total{font-size:21px}
 .hub-help{background:linear-gradient(130deg,var(--hub-soft),var(--card) 90%);scroll-margin-top:100px}
