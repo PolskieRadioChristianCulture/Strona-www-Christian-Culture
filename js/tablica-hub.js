@@ -209,7 +209,7 @@
   window.addEventListener('pageshow',metadata);
   const verse=card('verse','Werset dnia','Słowo na dziś');
   const scripture=node(verse,'blockquote');
-  const chapter=link(verse,'Czytaj Biblię','/mojabiblia');
+  const chapter=link(verse,'Czytaj Biblię',bible);
   const help=card('help','Dobrze, że jesteś','Pomoc i wspólnota');
   node(help,'p','Niezależnie od tego, przez co teraz przechodzisz, jesteś dla Boga ważny.');
   const contact=node(help,'details');
@@ -217,8 +217,8 @@
   node(contact,'p','Otworzysz własną pocztę. Wiadomość trafi do redakcji Christian Culture na kontakt@polskieradio.cc. Nie pojawi się na Tablicy. Nie możemy zagwarantować odpowiedzi. Pomiń dane wrażliwe.');
   button(contact,'Napisz do redakcji',mail);
   button(help,'Napisz do nas',mail);
-  link(help,'Znajdź słowo nadziei','/mojabiblia?book=ROM&chapter=15&verse=13');
-  link(help,'Chcę poznać Jezusa','/mojabiblia?book=JHN&chapter=1');
+  link(help,'Znajdź słowo nadziei','/biblia-christian-culture/rzymian/15/#w13');
+  link(help,'Chcę poznać Jezusa','/biblia-christian-culture/jana/1/');
   const tv=card('tv','Telewizja Christian Culture','Na żywo · TV 24/7');
   const preview=node(tv,'img','','hub-screen');
   preview.loading='lazy';preview.alt='';preview.src='/tv24_master_live.webp';
@@ -229,7 +229,7 @@
   link(tv,'Pełna ramówka','/program');
   const archive=link(tv,'Archiwum audycji','/podcasty');
   const picks=card('picks','Polecamy','Warto poznać');
-  const recommendations=[['Pamiętnik na 90 dni dla młodzieży','/the-journal'],['Ewangelia Jana','/mojabiblia?book=JHN&chapter=1'],['Świadectwa wiary','/swiadectwa/']];
+  const recommendations=[['Pamiętnik na 90 dni dla młodzieży','/the-journal'],['Ewangelia Jana','/biblia-christian-culture/jana/1/'],['Świadectwa wiary','/swiadectwa/']];
   recommendations.forEach(([name,url])=>link(picks,name,url));
   const fund=card('fund','Fundacja CC','Wspólny cel');
   const fundStatus=node(fund,'p','Uruchomienie Fundacji Christian Culture');
@@ -352,17 +352,32 @@
     const [label,url]=games[number%games.length];
     gameName.textContent=label;gameLink.href=url;
     showFund(d);
-    json('/data/werset_dnia_365_ubg.json').then(data=>{
+    const shortcuts=document.querySelectorAll('.hub-menu a[href="/werset-dnia"], #feed a[href="/werset-dnia"], [data-bcc-daily]');
+    const setChapter=url=>{
+      chapter.href=url;
+      shortcuts.forEach(a=>{a.dataset.bccDaily='';a.href=url;});
+    };
+    json('/data/werset_dnia_365_bcc.json').then(data=>{
+      if(currentDay!==dayKey(d)) return;
       const v=data.verses[number%data.verses.length];
-      if(!v?.reference || !v.text || !v.bookCode || !v.chapter) return;
+      if(data.edition!=='Biblia Christian Culture' || !v?.reference || !v.text ||
+         !v.url?.startsWith('/biblia-christian-culture/')) throw Error('BCC');
       $('h3',verse).textContent=v.reference;
       scripture.textContent=v.text;
       chapter.textContent='Czytaj cały rozdział';
-      chapter.href='/mojabiblia?book='+encodeURIComponent(v.bookCode)+'&chapter='+v.chapter;
+      setChapter(v.url);
       verse.querySelectorAll('button,small').forEach(el=>el.remove());
-      node(verse,'small','UBG-2025 · '+v.license);
-      button(verse,'Udostępnij',e=>share(e.currentTarget,v.reference,chapter.href,v.text+' — '+v.reference+' (UBG-2025, '+v.license+')'));
-    }).catch(()=>{scripture.textContent='Otwórz dzisiejsze rozważanie.';chapter.href='/werset-dnia';chapter.textContent='Słowo na dziś';});
+      const source=data.edition+(v.pending?' · oczekuje na recenzję':'');
+      node(verse,'small',source);
+      button(verse,'Udostępnij',e=>share(e.currentTarget,v.reference,v.url,v.text+' — '+v.reference+' ('+source+')'));
+    }).catch(()=>{
+      if(currentDay!==dayKey(d)) return;
+      verse.querySelectorAll('button,small').forEach(el=>el.remove());
+      $('h3',verse).textContent='Biblia Christian Culture';
+      scripture.textContent='Otwórz Księgę Psalmów.';
+      setChapter(bible);
+      chapter.textContent='Czytaj Psalmy';
+    });
   }
   function schedule(d){
     const key=dayKey(d)+'-'+d.getHours()+'-'+d.getMinutes();

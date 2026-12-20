@@ -6,7 +6,7 @@ from playwright.sync_api import sync_playwright
 
 live = '--live' in sys.argv
 assets = {'/Tablica','/data/tablica-feed.json','/js/cc-ramowka.js','/api/milion/count',
-          '/data/werset_dnia_365_ubg.json','/fundacja/data/zbiorka.json','/data/tablica-ranking.json',
+          '/data/werset_dnia_365_bcc.json','/fundacja/data/zbiorka.json','/data/tablica-ranking.json',
           '/data/shorts/shorts_feed.json','/css/cc-mobile-edge.css','/js/tablica-full-features.js'}
 def route(r):
     url = urlparse(r.request.url)
@@ -35,6 +35,15 @@ with sync_playwright() as pw:
     assert p.locator('.hub-card').count()==14
     assert p.locator('.rail>.hub-card').count()==6
     assert p.locator('.hub-verse blockquote').inner_text()
+    assert 'Biblia Christian Culture' in p.locator('.hub-verse small').inner_text()
+    url = p.locator('.hub-verse a').get_attribute('href')
+    assert url.startswith('/biblia-christian-culture/') and '#w' in url
+    assert p.locator('.hub-menu a[data-bcc-daily]').get_attribute('href') == url
+    p.evaluate("navigator.share = payload => { window.sharedVerse = payload }")
+    p.locator('.hub-verse button').click()
+    shared = p.evaluate('window.sharedVerse')
+    assert shared['url'].endswith(url) and 'Biblia Christian Culture' in shared['text']
+    assert p.locator('.hub-verse blockquote').inner_text() in shared['text']
     assert p.locator('.hub-tv .hub-time').inner_text()
     assert p.locator('.hub-fund progress').count()==1
     print(p.locator('.hub-verse h3').inner_text(),p.locator('.hub-total').text_content(),p.locator('.hub-tv p').first.inner_text())
