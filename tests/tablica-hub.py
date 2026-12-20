@@ -87,5 +87,20 @@ with sync_playwright() as pw:
     assert not p.locator('dialog.hub-drawer').is_visible()
     assert p.evaluate("window.dataLayer.some(x=>x[1]==='cc_hub_click')")
     assert not p.evaluate("JSON.stringify(window.dataLayer).includes('kontakt@')")
+    markup = p.evaluate("""() => postCopy({
+        body:['Witaj!', 'Dobra wiadomość', '* Pierwszy', '* Drugi', '👉 Link: https://example.org/cel', '<img src=x>'].join(String.fromCharCode(10)),
+        postTitle:'Dobra wiadomość'
+    }, true)""")
+    p.evaluate("""html => {
+        const fixture = document.createElement('div');
+        fixture.id = 'post-format-test';
+        fixture.innerHTML = html;
+        document.body.append(fixture);
+    }""", markup)
+    fixture = p.locator('#post-format-test')
+    assert fixture.locator('li').count()==2
+    assert fixture.locator('.post-lead').inner_text()=='Dobra wiadomość'
+    assert fixture.locator('a').get_attribute('href')=='https://example.org/cel'
+    assert fixture.locator('img').count()==0
     assert not errors,errors
     browser.close()

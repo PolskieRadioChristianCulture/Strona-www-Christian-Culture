@@ -562,6 +562,7 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
 <link rel="stylesheet" href="/css/tablica-search.css">
 <link rel="stylesheet" href="/css/tablica-hub.css?v=ab34883f">
 <script defer src="/js/tablica-hub.js?v=7ace79e4" data-hub="on"></script>
+<link rel="stylesheet" href="/css/tablica-posts.css?v=1">
 </head>
 <body>
 
@@ -819,6 +820,7 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
 <div class="toast" id="toast" role="status"></div>
 
 <script src="/js/tablica-start.js?v=reels1"></script>
+<script src="/js/tablica-posts.js?v=1"></script>
 <script src="/js/tablica-dates.js"></script>
 <script>
 var ICONS = {
@@ -916,24 +918,10 @@ function badgeHTML(p){
     if(text.toUpperCase() === 'NOWOŚĆ') text = '';
   }
   var newBadge = isNew24h ? '<span class="badge new-24h" style="background:#ef4444;color:#fff;font-weight:800;letter-spacing:.04em;margin-right:6px;">NOWOŚĆ</span>' : '';
-  if(!text || (isNew24h && text.toUpperCase() === 'NOWOŚĆ')) return newBadge;
+  if(!text || (p.isCloud && text==="LUMINA") || (isNew24h && text.toUpperCase() === 'NOWOŚĆ')) return newBadge;
   if(variant === 'live') return newBadge + '<span class="badge live"><i></i>' + escapeHtml(text) + '</span>';
   if(variant === 'orange') return newBadge + '<span class="badge orange">' + escapeHtml(text) + '</span>';
   return newBadge + '<span class="badge">' + escapeHtml(text) + '</span>';
-}
-function bodyHTML(p){
-  var rawBody = String(p.body || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
-  var out = escapeHtml(rawBody).replace(/kontakt@polskieradio\.cc/g, '<b>kontakt@polskieradio.cc</b>');
-  var tags = Array.isArray(p.tags) ? p.tags : [];
-  if(tags.length){
-    out += ' ' + tags.map(function(t){
-      var label = String(t || '').trim();
-      if(!label) return '';
-      if(label.charAt(0) !== '#') label = '#' + label;
-      return '<span class="hash">' + escapeHtml(label) + '</span>';
-    }).filter(Boolean).join(' ');
-  }
-  return out;
 }
 function feedSignature(items){
   return orderTablicaItems(items).map(function(p){
@@ -1069,7 +1057,7 @@ function postHTML(p, idx){
     + '<div><div class="who">'+escapeHtml(author)+' '+ICONS.check+(p.isCloud ? '<span class="lumina-badge-tag">LUMINA</span>' : '')+'</div><div class="meta">'+escapeHtml(meta)+(relTime ? '<span class="meta-sep">·</span><span class="post-time">'+escapeHtml(relTime)+'</span>' : '')+'</div></div>'
     + '<div class="post-head-right">'+badgeHTML(p)+'<div class="post-menu"><button type="button" class="post-more-btn" aria-label="Więcej opcji">⋯</button><div class="post-menu-pop">'+menuItems+'</div></div></div></div>'
     + media + audio
-    + '<div class="post-body"><p class="post-text'+(isLongBody?' clamped':'')+'">'+bodyHTML(p)+'</p>'+(isLongBody?'<button type="button" class="read-more-btn">Czytaj więcej</button>':'')+cta+'</div>'
+    + '<div class="post-body"><div class="post-text'+(isLongBody?' clamped':'')+'">'+(window.postCopy?postCopy(p,isLongBody):escapeHtml(p.body||''))+'</div>'+(isLongBody?'<button type="button" class="read-more-btn" aria-expanded="false">Czytaj więcej</button>':'')+cta+'</div>'
     + '<div class="actions">'
     +   '<button class="act like-btn" aria-pressed="false">'+ICONS.like+'<span>Lubię</span>'+(typeof p.likesCount==='number'&&p.likesCount>0?'<span class="act-cnt">'+p.likesCount+'</span>':'<span class="act-cnt"></span>')+'</button>'
     +   '<button class="act heart-btn'+(heartOn?' heart-on':'')+'" aria-pressed="'+(heartOn?'true':'false')+'" aria-label="Serduszko">'+ICONS.heart+'<span>Serduszko</span></button>'
@@ -1550,6 +1538,7 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
       var txt = moreBtn.previousElementSibling;
       if(txt){
         var clamped = txt.classList.toggle('clamped');
+        moreBtn.setAttribute('aria-expanded',String(!clamped));
         moreBtn.textContent = clamped ? 'Czytaj więcej' : 'Zwiń';
       }
       return;
@@ -1741,7 +1730,7 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
   function convertCloudPost(lp){
     if(!lp || !lp.id) return null;
     var url = lp.sourceUrl || lp.actionUrl || ('https://polskieradio.cc/lumina-tablica?postId=' + encodeURIComponent(lp.id));
-    var rawText = String(lp.text || '').replace(/https?:\/\/\S+/gi, '').trim();
+    var rawText = String(lp.text || '').trim();
     var title = String(lp.title || '').trim();
     var img = lp.imageUrl || lp.image || '';
     var badgeLabel = lp.isStory ? 'RELACJA 24H' : (lp.category === 'vod' ? 'KINO VOD' : (lp.category === 'course' ? 'AKADEMIA CC' : (lp.category === 'verse' ? 'WERSET DNIA' : 'LUMINA')));
@@ -1765,10 +1754,10 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
       sourceUrl: url,
       originalPublishedAt: lp.originalPublishedAt,
       publishedAt: lp.publishedAt || lp.createdAtDateStr || (lp.createdAtTimestamp ? new Date(lp.createdAtTimestamp).toISOString() : ''),
-      body: rawText || title,
+      body: rawText || title, postTitle: title,
       likesCount: Number(lp.likes || 0),
       amenCount: Number(lp.amen || 0),
-      cta: { label: 'Zobacz więcej', href: url, orange: lp.category === 'vod' || lp.category === 'verse' }
+      cta: { label: lp.sourceUrl || lp.actionUrl ? 'Otwórz odnośnik' : 'Otwórz w Luminie', href: url, orange: lp.category === 'vod' || lp.category === 'verse' }
     };
     if(img){
       out.media = { img: img, alt: title || out.author, title: title || out.author, sub: out.meta };

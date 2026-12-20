@@ -1,0 +1,32 @@
+.post .post-head{padding:18px 22px 14px;align-items:flex-start}
+.post-head>div:nth-child(2){min-width:0;flex:1}
+.post .post-head .who{flex-wrap:wrap;line-height:1.35;overflow-wrap:anywhere}
+.post .post-head .meta{margin-top:3px;line-height:1.4}
+.post .post-head-right{flex-wrap:wrap;justify-content:flex-end;max-width:42%}
+.post .badge.new-24h{background:var(--or-soft)!important;color:var(--or2)!important;border-radius:20px;padding:5px 9px;font-size:10px}
+html[data-theme=light] .post .badge.new-24h{color:#903b0a!important}
+.post .post-body{padding:16px 22px 10px}
+.post .post-head+.post-body{padding-top:2px}
+.post .post-text,.post .post-text p{font:450 16px/1.62 Manrope,system-ui,sans-serif;color:var(--ink);overflow-wrap:anywhere}
+.post .post-text p{margin:0}
+.post-full>*+*{margin-top:.8em!important}
+.post .post-text .post-lead{font-weight:800;font-size:1.12em;line-height:1.38;text-wrap:balance}
+.post-full ul{padding-left:1.3em;margin-bottom:0}
+.post-full li+li{margin-top:.45em}
+.post-full li::marker{color:var(--or)}
+.post-full .post-detail{padding:8px 12px;background:var(--card2);border-left:3px solid var(--or);font-variant-numeric:tabular-nums}
+.post-full .post-detail+.post-detail{margin-top:2px!important}
+.post-text a{color:var(--or2);font-weight:750;text-decoration:underline;text-underline-offset:3px}
+html[data-theme=light] .post-text a{color:#903b0a}
+.post-text.clamped{display:block;overflow:visible}
+.post-preview,.clamped .post-full{display:none}
+.clamped .post-preview{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;white-space:pre-line}
+.post-preview strong{font-weight:800}
+.post .read-more-btn{min-height:40px;padding:5px 0}
+@media(max-width:600px){
+  .post .post-head{padding:14px 15px 12px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px 10px}
+  .post .post-head-right{display:contents}
+  .post-head-right .post-menu{grid-column:3;grid-row:1}
+  .post-head-right .badge{grid-column:2/4;justify-self:start;margin:0;white-space:normal}
+  .post .post-body{padding:14px 15px 8px}
+}
