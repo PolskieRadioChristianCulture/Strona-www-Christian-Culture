@@ -62,6 +62,7 @@ ${assistantScript.replace(/cc-assistant\.js[^"]*/, 'cc-assistant.js?v=20261129_m
 <script defer src="/js/lumi-standalone.js?v=20261203_public_shortcut"></script>
 <script defer src="/js/lumi-dashboard.js?v=20261130_commander_only"></script>
 <script defer src="/js/lumi-public-hub.js?v=20261218_2"></script>
+<script defer src="/js/lumi-mess-ecosystem-feed.js?v=20261220_1"></script>
 <script defer src="/components/lumi-app-promo.js?v=20261130_2"></script>
 <script defer src="/components/lumi-native-push.js?v=20261130_1"></script>
 <script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@type':'WebApplication',name:'LUMI MESS',url:'https://polskieradio.cc/mess',applicationCategory:'CommunicationApplication',description,inLanguage:'pl'})}</script>
