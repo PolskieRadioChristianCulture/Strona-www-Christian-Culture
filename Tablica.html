@@ -860,6 +860,7 @@ footer{max-width:1440px;margin:0 auto;padding:0 18px 130px;color:var(--mut2);fon
 
 <div class="toast" id="toast" role="status"></div>
 
+<script src="/js/tablica-dates.js"></script>
 <script>
 var ICONS = {
   like: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14z"/></svg>',
@@ -906,7 +907,20 @@ function orderTablicaItems(items){
   });
   return pinned.concat(regular);
 }
+function articleInfo(p){
+  var url;
+  try { url = new URL(p.sourceUrl || p.share || (p.cta && p.cta.href), location.href); }
+  catch(e){ return null; }
+  if(!['polskieradio.cc','www.polskieradio.cc',location.hostname].includes(url.hostname)) return null;
+  var match = url.pathname.match(/^\/news\/([\w-]+)(?:\.html|\/index\.html|\/)?$/i);
+  if(!match) return null;
+  var original = Date.parse(p.originalPublishedAt || (window.tablicaDates || {})[match[1]]);
+  var posted = Date.parse(p.publishedAt);
+  return {original:original, repeat:posted-original >= 86400000};
+}
 function badgeHTML(p){
+  var article = articleInfo(p);
+  if(article && article.repeat) return '<span class="badge orange" style="white-space:normal;max-width:9em;text-align:center">Polecamy ponownie</span>';
   var text = '';
   var variant = 'default';
   if(typeof p.badge === 'string' && p.badge.indexOf('<') !== -1){
@@ -927,6 +941,11 @@ function badgeHTML(p){
       var ageMs = Date.now() - pubMs;
       if(ageMs >= -300000 && ageMs < 24 * 3600 * 1000) isNew24h = true;
     }
+  }
+  if(article){
+    var age = Date.now() - article.original;
+    isNew24h = age >= 0 && age < 86400000;
+    if(text.toUpperCase() === 'NOWOŚĆ') text = '';
   }
   var newBadge = isNew24h ? '<span class="badge new-24h" style="background:#ef4444;color:#fff;font-weight:800;letter-spacing:.04em;margin-right:6px;">NOWOŚĆ</span>' : '';
   if(!text || (isNew24h && text.toUpperCase() === 'NOWOŚĆ')) return newBadge;
@@ -996,6 +1015,12 @@ function formatRelativeTime(iso){
 function postHTML(p, idx){
   var id = safeClassToken(p.id || ('post-' + idx));
   var relTime = formatRelativeTime(p.publishedAt);
+  var article = articleInfo(p);
+  if(article && article.repeat){
+    relTime = 'Artykuł z ' + new Date(article.original).toLocaleDateString('pl-PL', {
+      day:'numeric', month:'long', year:'numeric', timeZone:'Europe/Warsaw'
+    });
+  } else if(article && relTime) relTime = 'Na Tablicy ' + relTime;
   var cat = safeClassToken(p.cat || 'wszystko') || 'wszystko';
   var author = String(p.author || 'Christian Culture').trim() || 'Christian Culture';
   var meta = String(p.meta || '').trim();
@@ -1749,6 +1774,7 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
       authorAvatar: resolveAvatar(lp.authorAvatar),
       share: url,
       sourceUrl: url,
+      originalPublishedAt: lp.originalPublishedAt,
       publishedAt: lp.publishedAt || lp.createdAtDateStr || (lp.createdAtTimestamp ? new Date(lp.createdAtTimestamp).toISOString() : ''),
       body: rawText || title,
       likesCount: Number(lp.likes || 0),
