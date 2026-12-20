@@ -564,6 +564,8 @@ export function buildTablicaFeedItem(item = {}, voice = TABLICA_VOICES[0], image
     share: cleanUrl,
     sourceUrl: cleanUrl,
     publishedAt: item.publishedAt || nowIso,
+    // Stała zasada (2026-12-20): każdy post na Tablicy ma naklejkę „NOWOŚĆ” przez 24 godziny od publikacji.
+    newUntil: new Date(new Date(item.publishedAt || nowIso).getTime() + 24 * 3600 * 1000).toISOString(),
     body,
     tags,
     cta: {
