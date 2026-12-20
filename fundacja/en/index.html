@@ -76,6 +76,26 @@
 .js [data-reveal]{opacity:1!important;transform:none!important}
 .kw [data-kw-reveal]{opacity:1!important;transform:none!important}
 .ring-wrap .seg{stroke-dasharray:calc(var(--len) - 22) 2550}
+html[data-theme="light"] .mark-dark,html:not([data-theme="dark"]) .mark-dark{display:none!important}
+html[data-theme="dark"] .mark-light{display:none!important}
+.hero-inner{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(240px,.8fr);grid-template-areas:"eyebrow emblem" "title emblem" "lead emblem" "actions emblem" "triad emblem";align-items:center;column-gap:40px;row-gap:16px;padding-block:48px}
+.hero-inner .eyebrow{grid-area:eyebrow;margin:0}
+.hero-inner h1{grid-area:title;margin:0;font-size:clamp(2.2rem,4.6vw,4.1rem);line-height:1.05}
+.hero-inner .lead{grid-area:lead;margin:0;max-width:52ch}
+.hero-inner .actions{grid-area:actions;margin:8px 0 0}
+.hero-inner .triad{grid-area:triad;margin:8px 0 0}
+.hero-inner .emblem-stage{grid-area:emblem;position:relative!important;display:flex;align-items:center;justify-content:center;width:100%;max-width:340px;margin:0 auto;inset:auto!important;transform:none!important}
+.hero-inner .emblem-img{position:relative!important;width:100%!important;max-width:300px;height:auto!important;inset:auto!important;transform:none!important}
+@media(max-width:900px){
+  .hero-inner{grid-template-columns:1fr;grid-template-areas:"emblem" "eyebrow" "title" "lead" "actions" "triad";text-align:center;justify-items:center;padding-block:28px;row-gap:14px}
+  .hero-inner .emblem-stage{max-width:210px}
+  .hero-inner .emblem-img{max-width:190px}
+  .hero-inner .actions{justify-content:center}
+  .hero-inner .brand-text{min-width:0}
+  .nav{gap:8px!important}
+  .brand-text small{display:none!important}
+  .lang-switch{padding:2px 6px!important;font-size:.75rem!important}
+}
 </style>
 </head>
 <body>
