@@ -889,10 +889,22 @@ function badgeHTML(p){
     text = String(p.badge || '').trim();
     variant = p.badgeVariant === 'live' ? 'live' : (p.badgeVariant === 'orange' ? 'orange' : 'default');
   }
-  if(!text) return '';
-  if(variant === 'live') return '<span class="badge live"><i></i>' + escapeHtml(text) + '</span>';
-  if(variant === 'orange') return '<span class="badge orange">' + escapeHtml(text) + '</span>';
-  return '<span class="badge">' + escapeHtml(text) + '</span>';
+  var isNew24h = false;
+  if(p.newUntil){
+    var untilMs = new Date(p.newUntil).getTime();
+    if(!isNaN(untilMs) && Date.now() < untilMs) isNew24h = true;
+  } else if(p.publishedAt && p.id !== 'post-podziekowania' && p.id !== 'post-radio'){
+    var pubMs = new Date(p.publishedAt).getTime();
+    if(!isNaN(pubMs)){
+      var ageMs = Date.now() - pubMs;
+      if(ageMs >= -300000 && ageMs < 24 * 3600 * 1000) isNew24h = true;
+    }
+  }
+  var newBadge = isNew24h ? '<span class="badge new-24h" style="background:#ef4444;color:#fff;font-weight:800;letter-spacing:.04em;margin-right:6px;">NOWOŚĆ</span>' : '';
+  if(!text || (isNew24h && text.toUpperCase() === 'NOWOŚĆ')) return newBadge;
+  if(variant === 'live') return newBadge + '<span class="badge live"><i></i>' + escapeHtml(text) + '</span>';
+  if(variant === 'orange') return newBadge + '<span class="badge orange">' + escapeHtml(text) + '</span>';
+  return newBadge + '<span class="badge">' + escapeHtml(text) + '</span>';
 }
 function bodyHTML(p){
   var rawBody = String(p.body || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
