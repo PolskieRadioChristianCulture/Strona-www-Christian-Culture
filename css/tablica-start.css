@@ -56,3 +56,9 @@ html[data-theme="light"] :is(.rail-link,.side a):focus-visible { outline:3px sol
 html[data-theme="light"] :is(.act:hover,.view-toggle button,.tags button:hover) { color:var(--ink) }
 html[data-theme="light"] :is(.view-toggle button.on,.chip.on,.cta,.act.share:hover,.rail .play) { background:#a43d00; color:white }
 html[data-theme="light"] .post-time,html[data-theme="light"] .composer-note,html[data-theme="light"] .feed-count { color:#5d564f }
+
+
+/* Wydajność etap 1 (2026-12-20, odwracalne): wpisy poza ekranem nie obciążają słabszych urządzeń.
+   Wygląd i animacje bez zmian; cofnięcie = usunięcie tego bloku. */
+.post{content-visibility:auto;contain-intrinsic-size:auto 720px}
+.media img,.media-gallery img{content-visibility:auto}

@@ -568,3 +568,12 @@
   Cache-Control: no-cache, no-store, must-revalidate
   X-Robots-Tag: noindex, nofollow
 
+
+
+# Wydajność etap 1 (2026-12-20, odwracalne): grafiki w podkatalogach — 1 dzień + odświeżanie w tle,
+# ta sama zasada co dla grafik w katalogu głównym. Cofnięcie = usunięcie tych reguł.
+/images/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/og/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
