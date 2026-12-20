@@ -1787,7 +1787,7 @@ document.querySelectorAll('.big-play').forEach(function(x){x.addEventListener('c
     });
     var pinned = curated.filter(function(x){ return x.pinned; });
     var restCurated = curated.filter(function(x){ return !x.pinned; });
-    POSTS = pinned.concat(fresh, restCurated);
+    POSTS = orderTablicaItems(pinned.concat(fresh, restCurated));
     postsEl.innerHTML = POSTS.map(postHTML).join('');
     applyReactionHighlights();
     if(typeof window.__ccApplyBookmarkHighlights === 'function') window.__ccApplyBookmarkHighlights();
