@@ -1,0 +1,196 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "ISA",
+  "slug": "izajasza",
+  "bookName": "Księga Izajasza",
+  "shortRef": "Iz 50",
+  "chapter": 50,
+  "chapterTitle": "Księga Izajasza — Rozdział 50",
+  "expectedVerseCount": 11,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/50/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Język uczniów",
+      "startVerse": 1,
+      "endVerse": 11
+    }
+  ],
+  "verses": [
+    {
+      "id": "ISA.50.1",
+      "number": 1,
+      "text": "Tak mówi PAN: Gdzie jest list rozwodowy waszej matki, którym ją odprawiłem? Albo który z Moich wierzycieli jest tym, któremu was sprzedałem? Oto z powodu waszych win zostaliście sprzedani i z powodu waszych przestępstw wasza matka została odprawiona.",
+      "sourceRefs": [
+        "orig.ISA.50.1"
+      ]
+    },
+    {
+      "id": "ISA.50.2",
+      "number": 2,
+      "text": "Dlaczego, gdy przyszedłem, nie było nikogo? Gdy wołałem, nikt nie odpowiadał? Czy Moja ręka jest za krótka, aby wykupić? Albo czy nie mam siły, aby wybawić? Oto Moim napomnieniem osuszam morze, rzeki czynię pustynią; ich ryby śmierdzą z braku wody i giną z pragnienia.",
+      "sourceRefs": [
+        "orig.ISA.50.2"
+      ]
+    },
+    {
+      "id": "ISA.50.3",
+      "number": 3,
+      "text": "Przyodziewam niebiosa w czerń i wór czynię ich okryciem.",
+      "sourceRefs": [
+        "orig.ISA.50.3"
+      ]
+    },
+    {
+      "id": "ISA.50.4",
+      "number": 4,
+      "text": "Mój Pan, PAN, dał mi język uczniów, abym wiedział, jak słowem pokrzepić zmęczonego; budzi co rano, budzi moje ucho, abym słuchał jak uczniowie.",
+      "sourceRefs": [
+        "orig.ISA.50.4"
+      ]
+    },
+    {
+      "id": "ISA.50.5",
+      "number": 5,
+      "text": "Mój Pan, PAN, otworzył moje ucho, a ja nie byłem oporny ani się nie cofnąłem.",
+      "sourceRefs": [
+        "orig.ISA.50.5"
+      ]
+    },
+    {
+      "id": "ISA.50.6",
+      "number": 6,
+      "text": "Plecy moje oddałem bijącym, a moje policzki wyrywającym włosy; mojej twarzy nie ukryłem przed zniewagą i pluciem.",
+      "sourceRefs": [
+        "orig.ISA.50.6"
+      ]
+    },
+    {
+      "id": "ISA.50.7",
+      "number": 7,
+      "text": "Lecz mój Pan, PAN, pomaga mi, dlatego nie zostałem zawstydzony; dlatego uczyniłem moją twarz jak krzemień i wiem, że nie będę zawstydzony.",
+      "sourceRefs": [
+        "orig.ISA.50.7"
+      ]
+    },
+    {
+      "id": "ISA.50.8",
+      "number": 8,
+      "text": "Blisko jest Ten, który mnie usprawiedliwia; kto będzie się ze mną spierał? Stańmy razem; kto jest moim przeciwnikiem w sądzie? Niech zbliży się do mnie.",
+      "sourceRefs": [
+        "orig.ISA.50.8"
+      ]
+    },
+    {
+      "id": "ISA.50.9",
+      "number": 9,
+      "text": "Oto mój Pan, PAN, pomaga mi; kto mnie potępi? Oto wszyscy oni zużyją się jak szata; mól ich zje.",
+      "sourceRefs": [
+        "orig.ISA.50.9"
+      ]
+    },
+    {
+      "id": "ISA.50.10",
+      "number": 10,
+      "text": "Kto spośród was boi się PANA, słucha głosu Jego sługi, chodzi w ciemności i nie ma światła? Niech ufa imieniu PANA i opiera się na swoim Bogu.",
+      "sourceRefs": [
+        "orig.ISA.50.10"
+      ]
+    },
+    {
+      "id": "ISA.50.11",
+      "number": 11,
+      "text": "Oto wy wszyscy rozpalacie ogień, opasujecie się iskrami; chodźcie w świetle swojego ognia i wśród iskier, które rozpaliliście. Z Mojej ręki to na was przyjdzie; w boleści będziecie leżeć.",
+      "sourceRefs": [
+        "orig.ISA.50.11"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.ISA.50.1",
+      "verseNumber": 1,
+      "text": "כֹּה אָמַר יְהוָה אֵי זֶה סֵפֶר כְּרִיתוּת אִמְּכֶם אֲשֶׁר שִׁלַּחְתִּיהָ אוֹ מִי מִנּוֹשַׁי אֲשֶׁר מָכַרְתִּי אֶתְכֶם לוֹ הֵן בַּעֲוֺנֹתֵיכֶם נִמְכַּרְתֶּם וּבְפִשְׁעֵיכֶם שֻׁלְּחָה אִמְּכֶם ׃"
+    },
+    {
+      "id": "orig.ISA.50.2",
+      "verseNumber": 2,
+      "text": "מַדּוּעַ בָּאתִי וְאֵין אִישׁ קָרָאתִי וְאֵין עוֹנֶה הֲקָצוֹר קָצְרָה יָדִי מִפְּדוּת וְאִם אֵין בִּי כֹחַ לְהַצִּיל הֵן בְּגַעֲרָתִי אַחֲרִיב יָם אָשִׂים נְהָרוֹת מִדְבָּר תִּבְאַשׁ דְּגָתָם מֵאֵין מַיִם וְתָמֹת בַּצָּמָא ׃"
+    },
+    {
+      "id": "orig.ISA.50.3",
+      "verseNumber": 3,
+      "text": "אַלְבִּישׁ שָׁמַיִם קַדְרוּת וְשַׂק אָשִׂים כְּסוּתָם ׃"
+    },
+    {
+      "id": "orig.ISA.50.4",
+      "verseNumber": 4,
+      "text": "אֲדֹנָי יְהֹוִה נָתַן לִי לְשׁוֹן לִמּוּדִים לָדַעַת לָעוּת אֶת יָעֵף דָּבָר יָעִיר בַּבֹּקֶר בַּבֹּקֶר יָעִיר לִי אֹזֶן לִשְׁמֹעַ כַּלִּמּוּדִים ׃"
+    },
+    {
+      "id": "orig.ISA.50.5",
+      "verseNumber": 5,
+      "text": "אֲדֹנָי יְהוִה פָּתַח לִי אֹזֶן וְאָנֹכִי לֹא מָרִיתִי אָחוֹר לֹא נְסוּגֹתִי ׃"
+    },
+    {
+      "id": "orig.ISA.50.6",
+      "verseNumber": 6,
+      "text": "גֵּוִי נָתַתִּי לְמַכִּים וּלְחָיַי לְמֹרְטִים פָּנַי לֹא הִסְתַּרְתִּי מִכְּלִמּוֹת וָרֹק ׃"
+    },
+    {
+      "id": "orig.ISA.50.7",
+      "verseNumber": 7,
+      "text": "וַאדֹנָי יְהוִה יַעֲזָר לִי עַל כֵּן לֹא נִכְלָמְתִּי עַל כֵּן שַׂמְתִּי פָנַי כַּחַלָּמִישׁ וָאֵדַע כִּי לֹא אֵבוֹשׁ ׃"
+    },
+    {
+      "id": "orig.ISA.50.8",
+      "verseNumber": 8,
+      "text": "קָרוֹב מַצְדִּיקִי מִי יָרִיב אִתִּי נַעַמְדָה יָּחַד מִי בַעַל מִשְׁפָּטִי יִגַּשׁ אֵלָי ׃"
+    },
+    {
+      "id": "orig.ISA.50.9",
+      "verseNumber": 9,
+      "text": "הֵן אֲדֹנָי יְהוִה יַעֲזָר לִי מִי הוּא יַרְשִׁיעֵנִי הֵן כֻּלָּם כַּבֶּגֶד יִבְלוּ עָשׁ יֹאכְלֵם ׃"
+    },
+    {
+      "id": "orig.ISA.50.10",
+      "verseNumber": 10,
+      "text": "מִי בָכֶם יְרֵא יְהוָה שֹׁמֵעַ בְּקוֹל עַבְדּוֹ אֲשֶׁר הָלַךְ חֲשֵׁכִים וְאֵין נֹגַהּ לוֹ יִבְטַח בְּשֵׁם יְהוָה וְיִשָּׁעֵן בֵּאלֹהָיו ׃"
+    },
+    {
+      "id": "orig.ISA.50.11",
+      "verseNumber": 11,
+      "text": "הֵן כֻּלְּכֶם קֹדְחֵי אֵשׁ מְאַזְּרֵי זִיקוֹת לְכוּ בְּאוּר אֶשְׁכֶם וּבְזִיקוֹת בִּעַרְתֶּם מִיָּדִי הָיְתָה זֹּאת לָכֶם לְמַעֲצֵבָה תִּשְׁכָּבוּן ׃"
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.ISA.50.1",
+      "title": "Warstwa Głębia",
+      "text": "Brak listu rozwodowego i wierzyciela pokazuje, że oddzielenie nie jest ostateczne. Sługa słucha co rano jak uczeń, oddaje plecy bijącym i ufa w ciemności; własny ogień iskier kończy się boleścią. חֶסֶד: nie występuje w tym rozdziale (weryfikacja lematu w pliku źródłowym). Wierność relacyjna: podmiot, adresat, negacje, pytania i powtórzenia zachowane; nie dopisuję tożsamości ani wyjaśnień doktrynalnych do tekstu Przekładu. Karty decyzji לְשׁוֹן לִמּוּדִים (werset czwarty). A) „język uczniów” (rekomenduję; dosłownie) czy B) „język wyćwiczony” (swobodniej)? Status: YELLOW. לָעוּת (werset czwarty). A) „pokrzepić słowem” (rekomenduję) czy B) „wspomóc w porę” (inny odcień trudnego słowa)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 11; wersety Przekładu: 11; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.ISA.50.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. „Budzi co rano moje ucho.” Pytanie: Czy słucham co rano jak uczeń, zanim zacznę mówić? Gest na dziś: Zacznij dzień od słuchania Słowa. Modlitwa: Otwórz moje ucho i daj mi język uczniów. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

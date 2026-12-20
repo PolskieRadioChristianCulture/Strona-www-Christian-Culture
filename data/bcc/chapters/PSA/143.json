@@ -1,0 +1,212 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 143",
+  "chapter": 143,
+  "chapterTitle": "Księga Psalmów — Rozdział 143",
+  "expectedVerseCount": 12,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/143/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Psalm Dawida."
+  },
+  "pericopes": [
+    {
+      "title": "PANIE, wysłuchaj mojej modlitwy",
+      "startVerse": 1,
+      "endVerse": 12
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.143.1",
+      "number": 1,
+      "text": "PANIE, wysłuchaj mojej modlitwy, nakłoń ucha ku moim błaganiom; w swojej wierności odpowiedz mi, w swojej sprawiedliwości.",
+      "sourceRefs": [
+        "orig.PSA.143.1"
+      ]
+    },
+    {
+      "id": "PSA.143.2",
+      "number": 2,
+      "text": "Nie wchodź w sąd ze swoim sługą, bo żaden żyjący nie okaże się sprawiedliwy przed Tobą.",
+      "sourceRefs": [
+        "orig.PSA.143.2"
+      ]
+    },
+    {
+      "id": "PSA.143.3",
+      "number": 3,
+      "text": "Bo wróg prześladuje moją duszę, zmiażdżył do ziemi moje życie; kazał mi mieszkać w ciemnościach jak dawno umarłym.",
+      "sourceRefs": [
+        "orig.PSA.143.3"
+      ]
+    },
+    {
+      "id": "PSA.143.4",
+      "number": 4,
+      "text": "Mój duch omdlewa we mnie, moje serce drętwieje we mnie.",
+      "sourceRefs": [
+        "orig.PSA.143.4"
+      ]
+    },
+    {
+      "id": "PSA.143.5",
+      "number": 5,
+      "text": "Wspominam dawne dni, rozmyślam o wszystkich Twoich dziełach, rozważam dzieło Twoich rąk.",
+      "sourceRefs": [
+        "orig.PSA.143.5"
+      ]
+    },
+    {
+      "id": "PSA.143.6",
+      "number": 6,
+      "text": "Wyciągam do Ciebie moje ręce; moja dusza pragnie Ciebie jak spragniona ziemia. Sela.",
+      "sourceRefs": [
+        "orig.PSA.143.6"
+      ]
+    },
+    {
+      "id": "PSA.143.7",
+      "number": 7,
+      "text": "Pospiesznie odpowiedz mi, PANIE, mój duch ustaje; nie ukrywaj przede mną swojego oblicza, bym nie stał się podobny do schodzących do dołu.",
+      "sourceRefs": [
+        "orig.PSA.143.7"
+      ]
+    },
+    {
+      "id": "PSA.143.8",
+      "number": 8,
+      "text": "Daj mi rano usłyszeć Twoją wierną miłość, bo Tobie ufam; pokaż mi drogę, którą mam iść, bo ku Tobie wznoszę moją duszę.",
+      "sourceRefs": [
+        "orig.PSA.143.8"
+      ]
+    },
+    {
+      "id": "PSA.143.9",
+      "number": 9,
+      "text": "Wybaw mnie od moich wrogów, PANIE; u Ciebie szukam schronienia.",
+      "sourceRefs": [
+        "orig.PSA.143.9"
+      ]
+    },
+    {
+      "id": "PSA.143.10",
+      "number": 10,
+      "text": "Naucz mnie czynić Twoją wolę, bo Ty jesteś moim Bogiem; Twój dobry duch niech prowadzi mnie po równej ziemi.",
+      "sourceRefs": [
+        "orig.PSA.143.10"
+      ]
+    },
+    {
+      "id": "PSA.143.11",
+      "number": 11,
+      "text": "Ze względu na swoje imię, PANIE, zachowaj mnie przy życiu; w swojej sprawiedliwości wyprowadź moją duszę z ucisku.",
+      "sourceRefs": [
+        "orig.PSA.143.11"
+      ]
+    },
+    {
+      "id": "PSA.143.12",
+      "number": 12,
+      "text": "W swojej wiernej miłości wytęp moich wrogów i zgładź wszystkich gnębicieli mojej duszy, bo jestem Twoim sługą.",
+      "sourceRefs": [
+        "orig.PSA.143.12"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.143.1",
+      "verseNumber": 1,
+      "text": "מִזְמוֹר לְדָוִד יְהוָה ׀ שְׁמַע תְּפִלָּתִי הַאֲזִינָה אֶל־תַּחֲנוּנַי בֶּאֱמֻנָתְךָ עֲנֵנִי בְּצִדְקָתֶֽךָ ׃ mizmôr ləDāwîd. YHWH, šəma‘ təpillātî, ha’ăzînâ ’el-taḥănûnāy; be’ĕmunāṯəḵā ‘ănēnî, bəṣidqāṯeḵā. Lematy: מִזְמוֹר (4210, „psalm”); לְדָוִד (1732, „Dawid”); יְהוָה (3068, „PAN (JHWH)”); שְׁמַע (8085, „słuchać”); תְּפִלָּתִי (8605, „modlitwa”); הַאֲזִינָה (238, „nakłaniać ucho”); אֶל (413, „do”); תַּחֲנוּנַי (8469, „błaganie”); בֶּאֱמֻנָתְךָ (530, „wierność”); עֲנֵנִי (6030, „odpowiadać/śpiewać”); בְּצִדְקָתֶֽךָ (6666, „sprawiedliwość”)."
+    },
+    {
+      "id": "orig.PSA.143.2",
+      "verseNumber": 2,
+      "text": "וְאַל־תָּבוֹא בְמִשְׁפָּט אֶת־עַבְדֶּךָ כִּי לֹֽא־יִצְדַּק לְפָנֶיךָ כָל־חָֽי ׃ wə’al-tāḇô’ bəmišpāṭ ’eṯ-‘aḇdeḵā, kî lō’-yiṣdaq ləpāneyḵā kol-ḥāy. Lematy: וְאַל (408, „nie”); תָּבוֹא (935, „wejść”); בְמִשְׁפָּט (4941, „sprawiedliwość”); אֶת (854, „z”); עַבְדֶּךָ (5650, „sługa”); כִּי (3588, „bo/gdy”); לֹֽא (3808, „nie”); יִצְדַּק (6663, „być sprawiedliwym”); לְפָנֶיךָ (6440, „oblicze/przed”); כָל (3605, „wszystko/cały”); חָֽי (2416, „żyjący”)."
+    },
+    {
+      "id": "orig.PSA.143.3",
+      "verseNumber": 3,
+      "text": "כִּי רָדַף אוֹיֵב ׀ נַפְשִׁי דִּכָּא לָאָרֶץ חַיָּתִי הוֹשִׁיבַנִי בְמַחֲשַׁכִּים כְּמֵתֵי עוֹלָֽם ׃ kî rādap ’ôyēḇ nap̄šî, dikkā’ lā’āreṣ ḥayyāṯî; hôšîḇanî bəmaḥăšakkîm kəmēṯê ‘ôlām. Lematy: כִּי (3588, „bo/gdy”); רָדַף (7291, „prześladować”); אוֹיֵב (341, „wróg”); נַפְשִׁי (5315, „dusza”); דִּכָּא (1792, „miażdżyć”); לָאָרֶץ (776, „ziemia”); חַיָּתִי (2416, „zwierzę”); הוֹשִׁיבַנִי (3427, „mieszkać”); בְמַחֲשַׁכִּים (4285, „ciemność”); כְּמֵתֵי (4191, „umarły”); עוֹלָֽם (5769, „wiek/na wieki”)."
+    },
+    {
+      "id": "orig.PSA.143.4",
+      "verseNumber": 4,
+      "text": "וַתִּתְעַטֵּף עָלַי רוּחִי בְּתוֹכִי יִשְׁתּוֹמֵם לִבִּֽי ׃ wəṯiṯ‘aṭṭēp̄ ‘ālay rûḥî; bəṯôḵî yištômēm libbî. Lematy: וַתִּתְעַטֵּף (5848, „omdlewać”); עָלַי (5921, „na/przeciw”); רוּחִי (7307, „duch/wiatr”); בְּתוֹכִי (8432, „wnętrze”); יִשְׁתּוֹמֵם (8074, „drętwieć”); לִבִּֽי (3820, „serce”)."
+    },
+    {
+      "id": "orig.PSA.143.5",
+      "verseNumber": 5,
+      "text": "זָכַרְתִּי יָמִים ׀ מִקֶּדֶם הָגִיתִי בְכָל־פָּעֳלֶךָ בְּֽמַעֲשֵׂה יָדֶיךָ אֲשׂוֹחֵֽחַ ׃ zāḵartî yāmîm miqqedem, hāgîṯî bəḵol-pā‘ŏleḵā, bəma‘ăśēh yādeyḵā ’ăśôḥēaḥ. Lematy: זָכַרְתִּי (2142, „wspominać”); יָמִים (3117, „dzień”); מִקֶּדֶם (6924, „dawny”); הָגִיתִי (1897, „rozmyślać”); בְכָל (3605, „wszystko/cały”); פָּעֳלֶךָ (6467, „dzieło”); בְּֽמַעֲשֵׂה (4639, „dzieło”); יָדֶיךָ (3027, „ręka”); אֲשׂוֹחֵֽחַ (7878, „rozważać”)."
+    },
+    {
+      "id": "orig.PSA.143.6",
+      "verseNumber": 6,
+      "text": "פֵּרַשְׂתִּי יָדַי אֵלֶיךָ נַפְשִׁי ׀ כְּאֶֽרֶץ־עֲיֵפָה לְךָ סֶֽלָה ׃ pēraśtî yāday ’ēleyḵā; nap̄šî kə’ereṣ-‘ăyēp̄â ləḵā. Selâ. Lematy: פֵּרַשְׂתִּי (6566, „wyciągać”); יָדַי (3027, „ręka”); אֵלֶיךָ (413, „do”); נַפְשִׁי (5315, „dusza”); כְּאֶֽרֶץ (776, „ziemia”); עֲיֵפָה (5889, „spragniony”); סֶֽלָה (5542, „Sela”)."
+    },
+    {
+      "id": "orig.PSA.143.7",
+      "verseNumber": 7,
+      "text": "מַהֵר עֲנֵנִי ׀ יְהוָה כָּלְתָה רוּחִי אַל־תַּסְתֵּר פָּנֶיךָ מִמֶּנִּי וְנִמְשַׁלְתִּי עִם־יֹרְדֵי בֽוֹר ׃ mahēr ‘ănēnî YHWH, kālṯâ rûḥî; ’al-tastēr pāneyḵā mimmennî, wənimšaltî ‘im-yōrəḏê ḇôr. Lematy: מַהֵר (4118, „pospieszać”); עֲנֵנִי (6030, „odpowiadać/śpiewać”); יְהוָה (3068, „PAN (JHWH)”); כָּלְתָה (3615, „ustawać”); רוּחִי (7307, „duch/wiatr”); אַל (408, „nie”); תַּסְתֵּר (5641, „ukrywać”); פָּנֶיךָ (6440, „oblicze/przed”); מִמֶּנִּי (4480, „od”); וְנִמְשַׁלְתִּי (4911, „stać się podobnym”); עִם (5973, „z”); יֹרְדֵי (3381, „schodzić”); בֽוֹר (953, „dół”)."
+    },
+    {
+      "id": "orig.PSA.143.8",
+      "verseNumber": 8,
+      "text": "הַשְׁמִיעֵנִי בַבֹּקֶר ׀ חַסְדֶּךָ כִּֽי־בְךָ בָטָחְתִּי הוֹדִיעֵנִי דֶּֽרֶךְ־זוּ אֵלֵךְ כִּֽי־אֵלֶיךָ נָשָׂאתִי נַפְשִֽׁי ׃ hašmî‘ēnî ḇabbōqer ḥasdeḵā, kî-ḇəḵā ḇāṭāḥtî; hôḏî‘ēnî dereḵ-zû ’ēlēḵ, kî-’ēleyḵā nāśā’ṯî nap̄šî. Lematy: הַשְׁמִיעֵנִי (8085, „słuchać”); בַבֹּקֶר (1242, „rano”); חַסְדֶּךָ (2617, „חֶסֶד — wierna miłość (karta obowiązkowa)”); כִּֽי (3588, „bo/gdy”); בָטָחְתִּי (982, „ufać”); הוֹדִיעֵנִי (3045, „wiedzieć/poznać”); דֶּֽרֶךְ (1870, „droga”); זוּ (2098, „który”); אֵלֵךְ (3212, „iść”); אֵלֶיךָ (413, „do”); נָשָׂאתִי (5375, „wznosić”); נַפְשִֽׁי (5315, „dusza”)."
+    },
+    {
+      "id": "orig.PSA.143.9",
+      "verseNumber": 9,
+      "text": "הַצִּילֵנִי מֵאֹיְבַי ׀ יְהוָה אֵלֶיךָ כִסִּֽתִי ׃ haṣṣîlēnî mē’ôyəḇay YHWH; ’ēleyḵā ḵissîṯî. Lematy: הַצִּילֵנִי (5337, „wybawiać”); מֵאֹיְבַי (341, „wróg”); יְהוָה (3068, „PAN (JHWH)”); אֵלֶיךָ (413, „do”); כִסִּֽתִי (3680, „ukrywać się”)."
+    },
+    {
+      "id": "orig.PSA.143.10",
+      "verseNumber": 10,
+      "text": "לַמְּדֵנִי ׀ לַֽעֲשׂוֹת רְצוֹנֶךָ כִּֽי־אַתָּה אֱלוֹהָי רוּחֲךָ טוֹבָה תַּנְחֵנִי בְּאֶרֶץ מִישֽׁוֹר ׃ lamməḏēnî la‘ăśôṯ rəṣôneḵā, kî-’attâ ’ĕlôhāy; rûḥăḵā ṭôḇâ tanḥēnî bə’ereṣ mîšôr. Lematy: לַמְּדֵנִי (3925, „uczyć”); לַֽעֲשׂוֹת (6213, „czynić”); רְצוֹנֶךָ (7522, „wola”); כִּֽי (3588, „bo/gdy”); אַתָּה (859, „Ty”); אֱלוֹהָי (433, „Bóg”); רוּחֲךָ (7307, „duch/wiatr”); טוֹבָה (2896, „dobry”); תַּנְחֵנִי (5148, „prowadzić”); בְּאֶרֶץ (776, „ziemia”); מִישֽׁוֹר (4334, „równy”)."
+    },
+    {
+      "id": "orig.PSA.143.11",
+      "verseNumber": 11,
+      "text": "לְמַֽעַן־שִׁמְךָ יְהוָה תְּחַיֵּנִי בְּצִדְקָתְךָ ׀ תוֹצִיא מִצָּרָה נַפְשִֽׁי ׃ ləma‘an šimḵā YHWH təḥayyēnî; bəṣidqāṯəḵā tôṣî’ miṣṣārâ nap̄šî. Lematy: לְמַֽעַן (4616, „ze względu na”); שִׁמְךָ (8034, „imię”); יְהוָה (3068, „PAN (JHWH)”); תְּחַיֵּנִי (2421, „zachować przy życiu”); בְּצִדְקָתְךָ (6666, „sprawiedliwość”); תוֹצִיא (3318, „wyprowadzić”); מִצָּרָה (6869, „ucisk”); נַפְשִֽׁי (5315, „dusza”)."
+    },
+    {
+      "id": "orig.PSA.143.12",
+      "verseNumber": 12,
+      "text": "וּֽבְחַסְדְּךָ תַּצְמִית אֹיְבָי וְֽהַאֲבַדְתָּ כָּל־צֹרֲרֵי נַפְשִׁי כִּי אֲנִי עַבְדֶּֽךָ ׃ ûḇəḥasdəḵā taṣmîṯ ’ôyəḇāy, wəha’ăḇadtā kol-ṣōrərê nap̄šî, kî ’ănî ‘aḇdeḵā. Lematy: וּֽבְחַסְדְּךָ (2617, „חֶסֶד — wierna miłość (karta obowiązkowa)”); תַּצְמִית (6789, „wytępiać”); אֹיְבָי (341, „wróg”); וְֽהַאֲבַדְתָּ (6, „zginąć”); כָּל (3605, „wszystko/cały”); צֹרֲרֵי (6887, „gnębiciel”); נַפְשִׁי (5315, „dusza”); כִּי (3588, „bo/gdy”); אֲנִי (589, „ja”); עַבְדֶּֽךָ (5650, „sługa”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.143.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: psalm błagalny Dawida; modlitwa człowieka prześladowanego, który nie broni własnej sprawiedliwości, lecz odwołuje się do wierności i sprawiedliwości PANA. Łuk psalmu: wysłuchaj modlitwy → nie wchodź w sąd ze sługą → wróg miażdży życie do ziemi → duch omdlewa → wspomnienie dawnych dni i dzieł PANA → ręce wyciągnięte jak spragniona ziemia → pospiesznie odpowiedz, nie ukrywaj oblicza → rano wierna miłość i droga do chodzenia → wybawienie od wrogów → naucz mnie czynić Twoją wolę → zachowaj przy życiu ze względu na imię → wytęp wrogów, bo jestem Twoim sługą. חֶסֶד występuje dwukrotnie: rano psalmista chce ją usłyszeć, a na końcu w niej Bóg ma wytępić wrogów. Każde wystąpienie ma własną kartę decyzji obowiązkową; odpowiednik nieujednolicony do decyzji Prezesa. Żaden żyjący sprawiedliwy przed Tobą — psalmista nie żąda uniewinnienia z własnej zasługi; prosi o odpowiedź w wierności i sprawiedliwości Boga. Spragniona ziemia — dusza nie jest tu opisana abstrakcyjnie, lecz obrazem suchej ziemi oczekującej wody; ręce wyciągnięte ku Bogu. Twój dobry duch — prowadzenie po równej ziemi jest darem Boga, a nauka czynienia Jego woli poprzedza prośbę o wybawienie. Karty decyzji חֶסֶד — חַסְדֶּךָ (werset ósmy), karta obowiązkowa. A) „wierna miłość” w brzmieniu przyjętym w Przekładzie tego wersetu: „Daj mi rano usłyszeć Twoją wierną miłość” (rekomenduję dla tego miejsca; oddaje wierność przymierzu) czy B) „łaska” (krócej i śpiewniej) czy C) „dobroć” (najprostsze, lecz najsłabiej oddaje wierność przymierzu)? Ostateczne ujednolicenie odpowiednika חֶסֶד w całej BCC należy do Prezesa; do jego decyzji odpowiednik pozostaje nieujednolicony. Status: YELLOW. חֶסֶד — וּבְחַסְדְּךָ (werset dwunasty), karta obowiązkowa. A) „wierna miłość” w brzmieniu przyjętym w Przekładzie tego wersetu: „W swojej wiernej miłości wytęp moich wrogów” (rekomenduję dla tego miejsca; oddaje wierność przymierzu) czy B) „łaska” (krócej i śpiewniej) czy C) „dobroć” (najprostsze, lecz najsłabiej oddaje wierność przymierzu)? Ostateczne ujednolicenie odpowiednika חֶסֶד w całej BCC należy do Prezesa; do jego decyzji odpowiednik pozostaje nieujednolicony. Status: YELLOW. כִּסִּיתִי (werset dziewiąty). A) „u Ciebie szukam schronienia” (rekomenduję; czasownik ukrycia się oddany relacyjnie) czy B) „u Ciebie się ukryłem” (dosłowniej, w czasie przeszłym)? Status: YELLOW. רוּחֲךָ טוֹבָה (werset dziesiąty). A) „Twój dobry duch” małą literą (rekomenduję; bez dopisywania doktryny do tekstu) czy B) „Twój dobry Duch” wielką literą (decyzja Prezesa o zapisie)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 12; wersety Przekładu: 12 (nagłówek bez numeru, połączony z wersetem pierwszym); wystąpienia חֶסֶד: 2; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.143.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy modlitwy bez udawania: nie staję przed Bogiem z własną sprawiedliwością, lecz z wyciągniętymi rękami jak spragniona ziemia, prosząc rano o Jego wierną miłość i o naukę czynienia Jego woli. Pytania: Czy proszę Boga o sąd według mojej zasługi, czy o odpowiedź według Jego wierności? Czyją wolę chcę czynić dziś? Czy rano słucham Jego wiernej miłości, zanim zacznę dzień? Gest na dziś: Rano, przed telefonem, wyciągnij ręce i powiedz: „Naucz mnie czynić Twoją wolę”. Modlitwa: PANIE, wysłuchaj mojej modlitwy i nie ukrywaj przede mną swojego oblicza. Daj mi rano usłyszeć Twoją wierną miłość i prowadź mnie swoim dobrym duchem po równej ziemi. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

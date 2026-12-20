@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 113",
+  "chapter": 113,
+  "chapterTitle": "Księga Psalmów — Rozdział 113",
+  "expectedVerseCount": 9,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/113/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Chwalcie PANA, słudzy PANA",
+      "startVerse": 1,
+      "endVerse": 9
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.113.1",
+      "number": 1,
+      "text": "Chwalcie Jah! Chwalcie, słudzy PANA, chwalcie imię PANA!",
+      "sourceRefs": [
+        "orig.PSA.113.1"
+      ]
+    },
+    {
+      "id": "PSA.113.2",
+      "number": 2,
+      "text": "Niech imię PANA będzie błogosławione od teraz aż na wieki!",
+      "sourceRefs": [
+        "orig.PSA.113.2"
+      ]
+    },
+    {
+      "id": "PSA.113.3",
+      "number": 3,
+      "text": "Od wschodu słońca aż do jego zachodu niech będzie chwalone imię PANA!",
+      "sourceRefs": [
+        "orig.PSA.113.3"
+      ]
+    },
+    {
+      "id": "PSA.113.4",
+      "number": 4,
+      "text": "PAN jest wywyższony nad wszystkie narody, nad niebiosa Jego chwała.",
+      "sourceRefs": [
+        "orig.PSA.113.4"
+      ]
+    },
+    {
+      "id": "PSA.113.5",
+      "number": 5,
+      "text": "Kto jest jak PAN, nasz Bóg, który zasiada na wysokości,",
+      "sourceRefs": [
+        "orig.PSA.113.5"
+      ]
+    },
+    {
+      "id": "PSA.113.6",
+      "number": 6,
+      "text": "który schyla się, aby patrzeć na niebo i na ziemię?",
+      "sourceRefs": [
+        "orig.PSA.113.6"
+      ]
+    },
+    {
+      "id": "PSA.113.7",
+      "number": 7,
+      "text": "Podnosi biednego z prochu, z popiołu wywyższa ubogiego,",
+      "sourceRefs": [
+        "orig.PSA.113.7"
+      ]
+    },
+    {
+      "id": "PSA.113.8",
+      "number": 8,
+      "text": "aby posadzić go z dostojnymi, z dostojnymi swojego ludu.",
+      "sourceRefs": [
+        "orig.PSA.113.8"
+      ]
+    },
+    {
+      "id": "PSA.113.9",
+      "number": 9,
+      "text": "Niepłodną w domu osadza jako radosną matkę dzieci. Chwalcie Jah!",
+      "sourceRefs": [
+        "orig.PSA.113.9"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.113.1",
+      "verseNumber": 1,
+      "text": "הַלְלוּ יָהּ הַלְלוּ עַבְדֵי יְהוָה הַֽלְלוּ אֶת שֵׁם יְהוָֽה ׃ haləlû yāh haləlû ‘aḇəḏê YHWH haləlû ’eṯ šēm YHWH. Lematy: הַלְלוּ (1984, „chwalić”); יָהּ (3050, „Jah (skrócone imię PANA)”); עַבְדֵי (5650, „sługa”); יְהוָה (3068, „PAN (JHWH)”); הַֽלְלוּ (1984, „chwalić”); אֶת (853, „(wskaźnik dopełnienia)”); שֵׁם (8034, „imię”); יְהוָֽה (3068, „PAN (JHWH)”)."
+    },
+    {
+      "id": "orig.PSA.113.2",
+      "verseNumber": 2,
+      "text": "יְהִי שֵׁם יְהוָה מְבֹרָךְ מֵֽעַתָּה וְעַד עוֹלָֽם ׃ yəhî šēm YHWH məḇōrāḵə mē‘atāh wə‘aḏ ‘ôlām. Lematy: יְהִי (1961, „być”); שֵׁם (8034, „imię”); יְהוָה (3068, „PAN (JHWH)”); מְבֹרָךְ (1288, „błogosławić”); מֵֽעַתָּה (6258, „teraz”); וְעַד (5704, „aż do”); עוֹלָֽם (5769, „wiek/na wieki”)."
+    },
+    {
+      "id": "orig.PSA.113.3",
+      "verseNumber": 3,
+      "text": "מִמִּזְרַח שֶׁמֶשׁ עַד מְבוֹאוֹ מְהֻלָּל שֵׁם יְהוָֽה ׃ mimmizəraḥ šemeš ‘aḏ məḇô’ô məhullāl šēm YHWH. Lematy: מִמִּזְרַח (4217, „wschód”); שֶׁמֶשׁ (8121, „słońce”); עַד (5704, „aż do”); מְבוֹאוֹ (3996, „zachód/wejście”); מְהֻלָּל (1984, „chwalić”); שֵׁם (8034, „imię”); יְהוָֽה (3068, „PAN (JHWH)”)."
+    },
+    {
+      "id": "orig.PSA.113.4",
+      "verseNumber": 4,
+      "text": "רָם עַל כָּל גּוֹיִם יְהוָה עַל הַשָּׁמַיִם כְּבוֹדֽוֹ ׃ rām ‘al kāl gôyim YHWH ‘al haššāmayim kəḇôḏô. Lematy: רָם (7311, „podnieść/wywyższyć”); עַל (5921, „na/przeciw”); כָּל (3605, „wszystko/cały”); גּוֹיִם (1471, „naród”); יְהוָה (3068, „PAN (JHWH)”); הַשָּׁמַיִם (8064, „niebo”); כְּבוֹדֽוֹ (3519, „chwała”)."
+    },
+    {
+      "id": "orig.PSA.113.5",
+      "verseNumber": 5,
+      "text": "מִי כַּיהוָה אֱלֹהֵינוּ הַֽמַּגְבִּיהִי לָשָֽׁבֶת ׃ mî kayhwāh ’ĕlōhênû hammagəbîhî lāšāḇeṯ. Lematy: מִי (4310, „kto”); כַּיהוָה (3068, „PAN (JHWH)”); אֱלֹהֵינוּ (430, „Bóg”); הַֽמַּגְבִּיהִי (1361, „wywyższyć”); לָשָֽׁבֶת (3427, „mieszkać/siadać”)."
+    },
+    {
+      "id": "orig.PSA.113.6",
+      "verseNumber": 6,
+      "text": "הַֽמַּשְׁפִּילִי לִרְאוֹת בַּשָּׁמַיִם וּבָאָֽרֶץ ׃ hammašəpîlî lirə’ôṯ baššāmayim ûḇā’āreṣ. Lematy: הַֽמַּשְׁפִּילִי (8213, „poniżyć/zniżyć się”); לִרְאוֹת (7200, „widzieć”); בַּשָּׁמַיִם (8064, „niebo”); וּבָאָֽרֶץ (776, „ziemia”)."
+    },
+    {
+      "id": "orig.PSA.113.7",
+      "verseNumber": 7,
+      "text": "מְקִֽימִי מֵעָפָר דָּל מֵֽאַשְׁפֹּת יָרִים אֶבְיֽוֹן ׃ məqîmî mē‘āpār dāl mē’ašəpōṯ yārîm ’eḇəyôn. Lematy: מְקִֽימִי (6965, „powstać”); מֵעָפָר (6083, „proch”); דָּל (1800, „biedny”); מֵֽאַשְׁפֹּת (830, „popiół/gnój”); יָרִים (7311, „podnieść/wywyższyć”); אֶבְיֽוֹן (34, „ubogi”)."
+    },
+    {
+      "id": "orig.PSA.113.8",
+      "verseNumber": 8,
+      "text": "לְהוֹשִׁיבִי עִם נְדִיבִים עִם נְדִיבֵי עַמּֽוֹ ׃ ləhôšîḇî ‘im nəḏîḇîm ‘im nəḏîḇê ‘ammô. Lematy: לְהוֹשִׁיבִי (3427, „mieszkać/siadać”); עִם (5973, „z/przy”); נְדִיבִים (5081, „szlachetny/dostojny”); נְדִיבֵי (5081, „szlachetny/dostojny”); עַמּֽוֹ (5971, „lud”)."
+    },
+    {
+      "id": "orig.PSA.113.9",
+      "verseNumber": 9,
+      "text": "מֽוֹשִׁיבִי עֲקֶרֶת הַבַּיִת אֵֽם הַבָּנִים שְׂמֵחָה הַֽלְלוּ יָֽהּ ׃ môšîḇî ‘ăqereṯ habayiṯ ’ēm habānîm śəmēḥāh haləlû yāh. Lematy: מֽוֹשִׁיבִי (3427, „mieszkać/siadać”); עֲקֶרֶת (6135, „niepłodna”); הַבַּיִת (1004, „dom”); אֵֽם (517, „matka”); הַבָּנִים (1121, „syn”); שְׂמֵחָה (8056, „radosna”); הַֽלְלוּ (1984, „chwalić”); יָֽהּ (3050, „Jah (skrócone imię PANA)”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.113.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: psalm pochwalny z grupy Hallelu; otwiera i zamyka go wezwanie „Chwalcie Jah!”. Łuk psalmu: wezwanie sług PANA → imię błogosławione od teraz na wieki → od wschodu do zachodu słońca → PAN wywyższony nad narodami i niebiosami → kto jest jak PAN, zasiadający na wysokości → schyla się, by patrzeć na niebo i ziemię → biedny podniesiony z prochu → posadzony z dostojnymi → niepłodna radosną matką dzieci. Wysokość i schylenie: sedno psalmu to zestawienie: Bóg zasiada na wysokości, a jednak schyla się, by patrzeć — i działa w dole: proch, popiół, dom niepłodnej. Imię PANA powraca w trzech pierwszych wersetach; chwała zaczyna się od imienia, nie od ludzkich dokonań. Karty decyzji נְדִיבִים (werset ósmy). A) „dostojni” (rekomenduję; oddaje rangę bez zawężania do książąt) czy B) „książęta” (konkretniej, lecz zawęża)? Status: YELLOW. עֲקֶרֶת הַבַּיִת (werset dziewiąty). A) „Niepłodną w domu osadza jako radosną matkę dzieci” (rekomenduję; zachowuje obraz domu) czy B) „Niepłodnej daje dom jako radosnej matce dzieci” (bliższe wielu przekładom, słabiej oddaje czasownik osadzania)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 9; wersety Przekładu: 9; wystąpienia חֶסֶד: 0; karty YELLOW: 2; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.113.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy chwalić Boga, który jest wysoko, a jednak schyla się nisko: do biednego w prochu i do pustego domu. Pytania: Czy chwalę PANA tylko za wielkość, czy także za to, że schyla się ku mnie? Kogo z „prochu” mogę dziś zauważyć? Gest na dziś: Wypowiedz rano i wieczorem: „Niech imię PANA będzie błogosławione” — i zrób jeden cichy gest wobec kogoś poniżonego. Modlitwa: Chwalę Cię, PANIE, wywyższony nad narodami. Schyl się ku mnie i podnieś mnie z prochu, abym siedział przy Twoim stole. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

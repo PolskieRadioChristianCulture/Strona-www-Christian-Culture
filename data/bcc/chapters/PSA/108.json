@@ -1,0 +1,230 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 108",
+  "chapter": 108,
+  "chapterTitle": "Księga Psalmów — Rozdział 108",
+  "expectedVerseCount": 13,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/108/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Pieśń. Psalm Dawida."
+  },
+  "pericopes": [
+    {
+      "title": "Mocne jest moje serce, Boże",
+      "startVerse": 1,
+      "endVerse": 13
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.108.1",
+      "number": 1,
+      "text": "Mocne jest moje serce, Boże; będę śpiewał i grał, także moja chwała.",
+      "sourceRefs": [
+        "orig.PSA.108.1"
+      ]
+    },
+    {
+      "id": "PSA.108.2",
+      "number": 2,
+      "text": "Zbudźcie się, harfo i liro; obudzę jutrzenkę.",
+      "sourceRefs": [
+        "orig.PSA.108.2"
+      ]
+    },
+    {
+      "id": "PSA.108.3",
+      "number": 3,
+      "text": "Będę Ci dziękował wśród ludów, PANIE, będę Ci grał wśród narodów.",
+      "sourceRefs": [
+        "orig.PSA.108.3"
+      ]
+    },
+    {
+      "id": "PSA.108.4",
+      "number": 4,
+      "text": "Bo wielka ponad niebiosa jest Twoja wierna miłość, aż do obłoków Twoja prawda.",
+      "sourceRefs": [
+        "orig.PSA.108.4"
+      ]
+    },
+    {
+      "id": "PSA.108.5",
+      "number": 5,
+      "text": "Wywyższ się ponad niebiosa, Boże, nad całą ziemię Twoja chwała.",
+      "sourceRefs": [
+        "orig.PSA.108.5"
+      ]
+    },
+    {
+      "id": "PSA.108.6",
+      "number": 6,
+      "text": "Aby Twoi umiłowani zostali ocaleni, zbaw swoją prawicą i odpowiedz mi.",
+      "sourceRefs": [
+        "orig.PSA.108.6"
+      ]
+    },
+    {
+      "id": "PSA.108.7",
+      "number": 7,
+      "text": "Bóg przemówił w swojej świętości: Będę się radował, podzielę Sychem, wymierzę dolinę Sukkot.",
+      "sourceRefs": [
+        "orig.PSA.108.7"
+      ]
+    },
+    {
+      "id": "PSA.108.8",
+      "number": 8,
+      "text": "Mój jest Gilead, mój Manasses, Efraim jest hełmem mojej głowy, Juda moim berłem.",
+      "sourceRefs": [
+        "orig.PSA.108.8"
+      ]
+    },
+    {
+      "id": "PSA.108.9",
+      "number": 9,
+      "text": "Moab jest misą mojego obmycia, na Edom rzucę mój sandał, nad Filisteą wzniosę okrzyk.",
+      "sourceRefs": [
+        "orig.PSA.108.9"
+      ]
+    },
+    {
+      "id": "PSA.108.10",
+      "number": 10,
+      "text": "Kto wprowadzi mnie do miasta warownego, kto poprowadzi mnie aż do Edomu?",
+      "sourceRefs": [
+        "orig.PSA.108.10"
+      ]
+    },
+    {
+      "id": "PSA.108.11",
+      "number": 11,
+      "text": "Czy nie Ty, Boże, który nas odrzuciłeś i nie wychodzisz, Boże, z naszymi zastępami?",
+      "sourceRefs": [
+        "orig.PSA.108.11"
+      ]
+    },
+    {
+      "id": "PSA.108.12",
+      "number": 12,
+      "text": "Daj nam pomoc przeciw przeciwnikowi, bo daremna jest pomoc człowieka.",
+      "sourceRefs": [
+        "orig.PSA.108.12"
+      ]
+    },
+    {
+      "id": "PSA.108.13",
+      "number": 13,
+      "text": "Z Bogiem dokonamy potężnych czynów, On podepcze naszych przeciwników.",
+      "sourceRefs": [
+        "orig.PSA.108.13"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.108.1",
+      "verseNumber": 1,
+      "text": "שִׁיר מִזְמוֹר לְדָוִֽד ׃ šir mizəmôr ləḏāwiḏ. Lematy: שִׁיר (7892, „pieśń”); מִזְמוֹר (4210, „psalm”); לְדָוִֽד (1732, „Dawid”)."
+    },
+    {
+      "id": "orig.PSA.108.2",
+      "verseNumber": 2,
+      "text": "נָכוֹן לִבִּי אֱלֹהִים אָשִׁירָה וַאֲזַמְּרָה אַף כְּבוֹדִֽי ׃ nāḵôn libi ’ĕlōhim ’āširā wa’ăzamərā ’ap̄ kəḇôḏi. Lematy: נָכוֹן (3559); לִבִּי (3820, „serce”); אֱלֹהִים (430, „Bóg”); אָשִׁירָה (7891, „śpiewać”); וַאֲזַמְּרָה (2167, „śpiewać psalm”); אַף (637); כְּבוֹדִֽי (3519, „chwała”)."
+    },
+    {
+      "id": "orig.PSA.108.3",
+      "verseNumber": 3,
+      "text": "עוּרָֽה הַנֵּבֶל וְכִנּוֹר אָעִירָה שָּֽׁחַר ׃ ‘ûrā hanēḇel wəḵinôr ’ā‘irā šāḥar. Lematy: עוּרָֽה (5782); הַנֵּבֶל (5035); וְכִנּוֹר (3658); אָעִירָה (5782); שָּֽׁחַר (7837)."
+    },
+    {
+      "id": "orig.PSA.108.4",
+      "verseNumber": 4,
+      "text": "אוֹדְךָ בָעַמִּים יְהוָה וַאֲזַמֶּרְךָ בַּל אֻמִּֽים ׃ ’ôḏəḵā ḇā‘amim YHWH wa’ăzamerəḵā bal ’umim. Lematy: אוֹדְךָ (3034, „dziękować”); בָעַמִּים (5971, „lud”); יְהוָה (3068, „PAN (JHWH)”); וַאֲזַמֶּרְךָ (2167, „śpiewać psalm”); בַּל (1077); אֻמִּֽים (3816)."
+    },
+    {
+      "id": "orig.PSA.108.5",
+      "verseNumber": 5,
+      "text": "כִּֽי גָדוֹל מֵֽעַל שָׁמַיִם חַסְדֶּךָ וְֽעַד שְׁחָקִים אֲמִתֶּֽךָ ׃ ki gāḏôl mē‘al šāmayim ḥasədeḵā wə‘aḏ šəḥāqim ’ămiteḵā. Lematy: כִּֽי (3588, „bo/gdy”); גָדוֹל (1419); מֵֽעַל (5921, „na/przeciw”); שָׁמַיִם (8064, „niebo”); חַסְדֶּךָ (2617, „חֶסֶד — wierna miłość (karta obowiązkowa)”); וְֽעַד (5704); שְׁחָקִים (7834); אֲמִתֶּֽךָ (571)."
+    },
+    {
+      "id": "orig.PSA.108.6",
+      "verseNumber": 6,
+      "text": "רוּמָה עַל שָׁמַיִם אֱלֹהִים וְעַל כָּל הָאָרֶץ כְּבוֹדֶֽךָ ׃ rûmā ‘al šāmayim ’ĕlōhim wə‘al kāl hā’āreṣ kəḇôḏeḵā. Lematy: רוּמָה (7311); עַל (5921, „na/przeciw”); שָׁמַיִם (8064, „niebo”); אֱלֹהִים (430, „Bóg”); וְעַל (5921, „na/przeciw”); כָּל (3605, „wszystko/cały”); הָאָרֶץ (776, „ziemia”); כְּבוֹדֶֽךָ (3519, „chwała”)."
+    },
+    {
+      "id": "orig.PSA.108.7",
+      "verseNumber": 7,
+      "text": "לְמַעַן יֵחָלְצוּן יְדִידֶיךָ הוֹשִׁיעָה יְמִֽינְךָ וַעֲנֵֽנִי ׃ ləma‘an yēḥāləṣûn yəḏiḏeḵā hôši‘ā yəminəḵā wa‘ănēni. Lematy: לְמַעַן (4616); יֵחָלְצוּן (2502); יְדִידֶיךָ (3039); הוֹשִׁיעָה (3467, „zbawić”); יְמִֽינְךָ (3225); וַעֲנֵֽנִי (6030, „odpowiedzieć”)."
+    },
+    {
+      "id": "orig.PSA.108.8",
+      "verseNumber": 8,
+      "text": "אֱלֹהִים דִּבֶּר בְּקָדְשׁוֹ אֶעְלֹזָה אֲחַלְּקָה שְׁכֶם וְעֵמֶק סֻכּוֹת אֲמַדֵּֽד ׃ ’ĕlōhim diber bəqāḏəšô ’e‘əlōzā ’ăḥaləqā šəḵem wə‘ēmeq sukôṯ ’ămadēḏ. Lematy: אֱלֹהִים (430, „Bóg”); דִּבֶּר (1696, „mówić”); בְּקָדְשׁוֹ (6944, „świętość”); אֶעְלֹזָה (5937); אֲחַלְּקָה (2505); שְׁכֶם (7927); וְעֵמֶק (6010); סֻכּוֹת (5523); אֲמַדֵּֽד (4058)."
+    },
+    {
+      "id": "orig.PSA.108.9",
+      "verseNumber": 9,
+      "text": "לִי גִלְעָד לִי מְנַשֶּׁה וְאֶפְרַיִם מָעוֹז רֹאשִׁי יְהוּדָה מְחֹקְקִֽי ׃ li gilə‘āḏ li mənaše w’ep̄ərayim mā‘ôz rō’ši yəhûḏā məḥōqəqi. Lematy: גִלְעָד (1568); מְנַשֶּׁה (4519); וְאֶפְרַיִם (669); מָעוֹז (4581); רֹאשִׁי (7218); יְהוּדָה (3063); מְחֹקְקִֽי (2710)."
+    },
+    {
+      "id": "orig.PSA.108.10",
+      "verseNumber": 10,
+      "text": "מוֹאָב סִיר רַחְצִי עַל אֱדוֹם אַשְׁלִיךְ נַעֲלִי עֲלֵֽי פְלֶשֶׁת אֶתְרוֹעָֽע ׃ mô’āḇ sir raḥəṣi ‘al ’ĕḏôm ’ašəliḵə na‘ăli ‘ălē p̄əlešeṯ ’eṯərô‘ā‘. Lematy: מוֹאָב (4124); סִיר (5518); רַחְצִי (7366); עַל (5921, „na/przeciw”); אֱדוֹם (123); אַשְׁלִיךְ (7993); נַעֲלִי (5275); עֲלֵֽי (5921, „na/przeciw”); פְלֶשֶׁת (6429); אֶתְרוֹעָֽע (7321)."
+    },
+    {
+      "id": "orig.PSA.108.11",
+      "verseNumber": 11,
+      "text": "מִי יֹבִלֵנִי עִיר מִבְצָר מִי נָחַנִי עַד אֱדֽוֹם ׃ mi yōḇilēni ‘ir miḇəṣār mi nāḥani ‘aḏ ’ĕḏôm. Lematy: מִי (4310); יֹבִלֵנִי (2986); עִיר (5892, „miasto”); מִבְצָר (4013); מִי (4310); נָחַנִי (5148); עַד (5704); אֱדֽוֹם (123)."
+    },
+    {
+      "id": "orig.PSA.108.12",
+      "verseNumber": 12,
+      "text": "הֲלֹֽא אֱלֹהִים זְנַחְתָּנוּ וְֽלֹא תֵצֵא אֱלֹהִים בְּצִבְאֹתֵֽינוּ ׃ hălō’ ’ĕlōhim zənaḥətānû wəlō’ ṯēṣē’ ’ĕlōhim bəṣiḇ’ōṯēnû. Lematy: הֲלֹֽא (3808, „nie”); אֱלֹהִים (430, „Bóg”); זְנַחְתָּנוּ (2186); וְֽלֹא (3808, „nie”); תֵצֵא (3318, „wyjść/wyprowadzić”); אֱלֹהִים (430, „Bóg”); בְּצִבְאֹתֵֽינוּ (6635)."
+    },
+    {
+      "id": "orig.PSA.108.13",
+      "verseNumber": 13,
+      "text": "הָֽבָה לָּנוּ עֶזְרָת מִצָּר וְשָׁוְא תְּשׁוּעַת אָדָֽם ׃ hāḇā lānû ‘ezərāṯ miṣār wəšāw’ təšû‘aṯ ’āḏām. Lematy: הָֽבָה (3051); עֶזְרָת (5833); מִצָּר (6862, „przeciwnik/ucisk”); וְשָׁוְא (7723); תְּשׁוּעַת (8668); אָדָֽם (120, „człowiek”)."
+    },
+    {
+      "id": "orig.PSA.108.14",
+      "verseNumber": 14,
+      "text": "בֵּֽאלֹהִים נַעֲשֶׂה חָיִל וְהוּא יָבוּס צָרֵֽינוּ ׃ bē’lōhim na‘ăśe ḥāyil wəhû’ yāḇûs ṣārēnû. Lematy: בֵּֽאלֹהִים (430, „Bóg”); נַעֲשֶׂה (6213, „czynić”); חָיִל (2428); וְהוּא (1931); יָבוּס (947); צָרֵֽינוּ (6862, „przeciwnik/ucisk”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.108.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: psalm Dawida, którego pierwsza część odpowiada zakończeniu psalmu pięćdziesiątego siódmego, a druga zakończeniu psalmu sześćdziesiątego — śpiew o świcie połączony z prośbą o pomoc w walce. Łuk psalmu: mocne serce i śpiew → harfa i lira budzą jutrzenkę → dziękczynienie wśród ludów → wierna miłość ponad niebiosa → wywyższenie Boga nad całą ziemię → zbaw prawicą → Bóg przemówił w świętości: Sychem, Sukkot, Gilead, Manasses, Efraim, Juda → Moab, Edom i Filistea → kto wprowadzi do miasta warownego → czy nie Ty, który nas odrzuciłeś → daremna pomoc człowieka → z Bogiem potężne czyny. חֶסֶד występuje raz, w wyznaniu wielkości ponad niebiosa. Karta decyzji obowiązkowa; odpowiednik nieujednolicony do decyzji Prezesa. „Obudzę jutrzenkę” — śpiew nie czeka na świt, lecz go budzi; uwielbienie wyprzedza okoliczności, także przed bitwą. Pytanie bez łagodzenia: „Czy nie Ty, Boże, który nas odrzuciłeś i nie wychodzisz z naszymi zastępami?” stoi obok pewności „z Bogiem dokonamy potężnych czynów”. Pomoc człowieka jest nazwana daremną, lecz prośba jest konkretna: „Daj nam pomoc przeciw przeciwnikowi”. Karty decyzji חֶסֶד — חַסְדֶּךָ (polski werset 4), karta obowiązkowa. A) „wierna miłość” w brzmieniu przyjętym w Przekładzie tego wersetu (rekomenduję dla tego miejsca; oddaje wierność przymierzu) czy B) „łaska” (krócej i śpiewniej) czy C) „dobroć” (najprostsze, lecz najsłabiej oddaje wierność przymierzu)? Ostateczne ujednolicenie odpowiednika חֶסֶד w całej BCC należy do Prezesa; do jego decyzji odpowiednik pozostaje nieujednolicony. Status: YELLOW. יְהוּדָה מְחֹקְקִי (hebrajski werset dziewiąty). A) „Juda moim berłem” w brzmieniu przyjętym w Przekładzie (rekomenduję; obraz władzy) czy B) „Juda moim prawodawcą” (dosłowniej wobec rdzenia prawa)? Status: YELLOW. אַף כְּבוֹדִי (hebrajski werset drugi). A) „także moja chwała” (rekomenduję; dosłownie) czy B) „całą moją istotą” (wykładnia)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 14; wersety Przekładu: 13 (nagłówek bez numeru); wystąpienia חֶסֶד: 1; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.108.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy śpiewu przed świtem i przed bitwą: serce mocne w Bogu budzi jutrzenkę, bo Jego wierna miłość jest wielka ponad niebiosa. Pytania: Czy moje serce jest mocne, zanim przyjdą okoliczności? Czy budzę jutrzenkę śpiewem, czy czekam na nastrój? Na czyją pomoc liczę przeciw przeciwnikowi? Gest na dziś: zaśpiewaj albo wypowiedz uwielbienie rano, przed pierwszą wiadomością dnia. Modlitwa: Mocne jest moje serce, Boże; będę śpiewał i grał. Wielka ponad niebiosa jest Twoja wierna miłość. Daj nam pomoc przeciw przeciwnikowi, bo daremna jest pomoc człowieka. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

@@ -1,0 +1,456 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "GEN",
+  "slug": "rodzaju",
+  "bookName": "Księga Rodzaju",
+  "shortRef": "Rdz 1",
+  "chapter": 1,
+  "chapterTitle": "Księga Rodzaju — Rozdział 1",
+  "expectedVerseCount": 31,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/1-mojzeszowa/1/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Na początku Bóg stworzył niebo i ziemię",
+      "startVerse": 1,
+      "endVerse": 31
+    }
+  ],
+  "verses": [
+    {
+      "id": "GEN.1.1",
+      "number": 1,
+      "text": "Na początku Bóg stworzył niebo i ziemię.",
+      "sourceRefs": [
+        "orig.GEN.1.1"
+      ]
+    },
+    {
+      "id": "GEN.1.2",
+      "number": 2,
+      "text": "A ziemia była pustkowiem i chaosem; ciemność była nad powierzchnią otchłani, a Duch Boga unosił się nad powierzchnią wód.",
+      "sourceRefs": [
+        "orig.GEN.1.2"
+      ]
+    },
+    {
+      "id": "GEN.1.3",
+      "number": 3,
+      "text": "Bóg rzekł: „Niech stanie się światłość”. I stała się światłość.",
+      "sourceRefs": [
+        "orig.GEN.1.3"
+      ]
+    },
+    {
+      "id": "GEN.1.4",
+      "number": 4,
+      "text": "Bóg zobaczył, że światłość jest dobra, i oddzielił Bóg światłość od ciemności.",
+      "sourceRefs": [
+        "orig.GEN.1.4"
+      ]
+    },
+    {
+      "id": "GEN.1.5",
+      "number": 5,
+      "text": "Bóg nazwał światłość dniem, a ciemność nazwał nocą. I był wieczór, i był poranek — dzień pierwszy.",
+      "sourceRefs": [
+        "orig.GEN.1.5"
+      ]
+    },
+    {
+      "id": "GEN.1.6",
+      "number": 6,
+      "text": "Bóg rzekł: „Niech stanie się sklepienie pośrodku wód i niech oddziela wody od wód”.",
+      "sourceRefs": [
+        "orig.GEN.1.6"
+      ]
+    },
+    {
+      "id": "GEN.1.7",
+      "number": 7,
+      "text": "Bóg uczynił sklepienie i oddzielił wody, które były pod sklepieniem, od wód, które były nad sklepieniem. I tak się stało.",
+      "sourceRefs": [
+        "orig.GEN.1.7"
+      ]
+    },
+    {
+      "id": "GEN.1.8",
+      "number": 8,
+      "text": "Bóg nazwał sklepienie niebem. I był wieczór, i był poranek — dzień drugi.",
+      "sourceRefs": [
+        "orig.GEN.1.8"
+      ]
+    },
+    {
+      "id": "GEN.1.9",
+      "number": 9,
+      "text": "Bóg rzekł: „Niech wody pod niebem zbiorą się w jedno miejsce i niech ukaże się suchy ląd”. I tak się stało.",
+      "sourceRefs": [
+        "orig.GEN.1.9"
+      ]
+    },
+    {
+      "id": "GEN.1.10",
+      "number": 10,
+      "text": "Bóg nazwał suchy ląd ziemią, a zbiorowisko wód nazwał morzami. I zobaczył Bóg, że to jest dobre.",
+      "sourceRefs": [
+        "orig.GEN.1.10"
+      ]
+    },
+    {
+      "id": "GEN.1.11",
+      "number": 11,
+      "text": "Bóg rzekł: „Niech ziemia wyda zieleń: rośliny wydające nasienie, drzewa owocowe rodzące owoc według swego rodzaju, w którym jest ich nasienie, na ziemi”. I tak się stało.",
+      "sourceRefs": [
+        "orig.GEN.1.11"
+      ]
+    },
+    {
+      "id": "GEN.1.12",
+      "number": 12,
+      "text": "Ziemia wydała zieleń: rośliny wydające nasienie według swego rodzaju i drzewa rodzące owoc, w którym jest ich nasienie, według swego rodzaju. I zobaczył Bóg, że to jest dobre.",
+      "sourceRefs": [
+        "orig.GEN.1.12"
+      ]
+    },
+    {
+      "id": "GEN.1.13",
+      "number": 13,
+      "text": "I był wieczór, i był poranek — dzień trzeci.",
+      "sourceRefs": [
+        "orig.GEN.1.13"
+      ]
+    },
+    {
+      "id": "GEN.1.14",
+      "number": 14,
+      "text": "Bóg rzekł: „Niech staną się światła na sklepieniu nieba, aby oddzielały dzień od nocy, i niech będą znakami oraz dla pór wyznaczonych, dla dni i lat.",
+      "sourceRefs": [
+        "orig.GEN.1.14"
+      ]
+    },
+    {
+      "id": "GEN.1.15",
+      "number": 15,
+      "text": "I niech będą światłami na sklepieniu nieba, aby świeciły nad ziemią”. I tak się stało.",
+      "sourceRefs": [
+        "orig.GEN.1.15"
+      ]
+    },
+    {
+      "id": "GEN.1.16",
+      "number": 16,
+      "text": "Bóg uczynił dwa wielkie światła: światło większe, aby panowało nad dniem, i światło mniejsze, aby panowało nad nocą, oraz gwiazdy.",
+      "sourceRefs": [
+        "orig.GEN.1.16"
+      ]
+    },
+    {
+      "id": "GEN.1.17",
+      "number": 17,
+      "text": "Bóg umieścił je na sklepieniu nieba, aby świeciły nad ziemią,",
+      "sourceRefs": [
+        "orig.GEN.1.17"
+      ]
+    },
+    {
+      "id": "GEN.1.18",
+      "number": 18,
+      "text": "panowały nad dniem i nad nocą oraz oddzielały światłość od ciemności. I zobaczył Bóg, że to jest dobre.",
+      "sourceRefs": [
+        "orig.GEN.1.18"
+      ]
+    },
+    {
+      "id": "GEN.1.19",
+      "number": 19,
+      "text": "I był wieczór, i był poranek — dzień czwarty.",
+      "sourceRefs": [
+        "orig.GEN.1.19"
+      ]
+    },
+    {
+      "id": "GEN.1.20",
+      "number": 20,
+      "text": "Bóg rzekł: „Niech wody zaroją się rojem istot żywych, a ptactwo niech lata nad ziemią, przed sklepieniem nieba”.",
+      "sourceRefs": [
+        "orig.GEN.1.20"
+      ]
+    },
+    {
+      "id": "GEN.1.21",
+      "number": 21,
+      "text": "Bóg stworzył wielkie potwory morskie i wszelkie istoty żywe pełzające, którymi zaroiły się wody, według ich rodzajów, oraz wszelkie ptactwo skrzydlate według jego rodzaju. I zobaczył Bóg, że to jest dobre.",
+      "sourceRefs": [
+        "orig.GEN.1.21"
+      ]
+    },
+    {
+      "id": "GEN.1.22",
+      "number": 22,
+      "text": "Bóg im pobłogosławił, mówiąc: „Bądźcie płodne i rozmnażajcie się, i napełniajcie wody w morzach, a ptactwo niech rozmnaża się na ziemi”.",
+      "sourceRefs": [
+        "orig.GEN.1.22"
+      ]
+    },
+    {
+      "id": "GEN.1.23",
+      "number": 23,
+      "text": "I był wieczór, i był poranek — dzień piąty.",
+      "sourceRefs": [
+        "orig.GEN.1.23"
+      ]
+    },
+    {
+      "id": "GEN.1.24",
+      "number": 24,
+      "text": "Bóg rzekł: „Niech ziemia wyda istoty żywe według ich rodzajów: bydło, istoty pełzające i zwierzęta ziemi według ich rodzajów”. I tak się stało.",
+      "sourceRefs": [
+        "orig.GEN.1.24"
+      ]
+    },
+    {
+      "id": "GEN.1.25",
+      "number": 25,
+      "text": "Bóg uczynił zwierzęta ziemi według ich rodzajów, bydło według jego rodzaju i wszelkie istoty pełzające po ziemi według ich rodzajów. I zobaczył Bóg, że to jest dobre.",
+      "sourceRefs": [
+        "orig.GEN.1.25"
+      ]
+    },
+    {
+      "id": "GEN.1.26",
+      "number": 26,
+      "text": "Bóg rzekł: „Uczyńmy człowieka na Nasz obraz, według Naszego podobieństwa, i niech panują nad rybami morza, nad ptactwem nieba, nad bydłem, nad całą ziemią i nad wszelką istotą pełzającą po ziemi”.",
+      "sourceRefs": [
+        "orig.GEN.1.26"
+      ]
+    },
+    {
+      "id": "GEN.1.27",
+      "number": 27,
+      "text": "Bóg stworzył człowieka na Swój obraz; na obraz Boga go stworzył; jako mężczyznę i kobietę ich stworzył.",
+      "sourceRefs": [
+        "orig.GEN.1.27"
+      ]
+    },
+    {
+      "id": "GEN.1.28",
+      "number": 28,
+      "text": "Bóg im pobłogosławił i rzekł do nich Bóg: „Bądźcie płodni i rozmnażajcie się, i napełniajcie ziemię, i poddawajcie ją sobie, i panujcie nad rybami morza, nad ptactwem nieba i nad wszelką istotą żywą pełzającą po ziemi”.",
+      "sourceRefs": [
+        "orig.GEN.1.28"
+      ]
+    },
+    {
+      "id": "GEN.1.29",
+      "number": 29,
+      "text": "Bóg rzekł: „Oto dałem wam wszelkie rośliny wydające nasienie, które są na powierzchni całej ziemi, i wszelkie drzewa, na których jest owoc drzewa wydający nasienie; będą dla was pokarmem.",
+      "sourceRefs": [
+        "orig.GEN.1.29"
+      ]
+    },
+    {
+      "id": "GEN.1.30",
+      "number": 30,
+      "text": "A wszelkim zwierzętom ziemi, wszelkiemu ptactwu nieba i wszelkiej istocie pełzającej po ziemi, w której jest życie, dałem wszelką zieloną roślinę na pokarm”. I tak się stało.",
+      "sourceRefs": [
+        "orig.GEN.1.30"
+      ]
+    },
+    {
+      "id": "GEN.1.31",
+      "number": 31,
+      "text": "Bóg zobaczył wszystko, co uczynił, a oto było bardzo dobre. I był wieczór, i był poranek — dzień szósty.",
+      "sourceRefs": [
+        "orig.GEN.1.31"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.GEN.1.1",
+      "verseNumber": 1,
+      "text": "בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָֽרֶץ ׃ Lematy: בְּרֵאשִׁית (7225); בָּרָא (1254); אֱלֹהִים (430); אֵת (853); הַשָּׁמַיִם (8064); וְאֵת (853); הָאָֽרֶץ (776)."
+    },
+    {
+      "id": "orig.GEN.1.2",
+      "verseNumber": 2,
+      "text": "וְהָאָרֶץ הָיְתָה תֹהוּ וָבֹהוּ וְחֹשֶׁךְ עַל־פְּנֵי תְהוֹם וְרוּחַ אֱלֹהִים מְרַחֶפֶת עַל־פְּנֵי הַמָּֽיִם ׃ Lematy: וְהָאָרֶץ (776); הָיְתָה (1961); תֹהוּ (8414); וָבֹהוּ (922); וְחֹשֶׁךְ (2822); עַל (5921); פְּנֵי (6440); תְהוֹם (8415); וְרוּחַ (7307); אֱלֹהִים (430); מְרַחֶפֶת (7363); עַל (5921); פְּנֵי (6440); הַמָּֽיִם (4325)."
+    },
+    {
+      "id": "orig.GEN.1.3",
+      "verseNumber": 3,
+      "text": "וַיֹּאמֶר אֱלֹהִים יְהִי אוֹר וַֽיְהִי־אֽוֹר ׃ Lematy: וַיֹּאמֶר (559); אֱלֹהִים (430); יְהִי (1961); אוֹר (216); וַֽיְהִי (1961); אֽוֹר (216)."
+    },
+    {
+      "id": "orig.GEN.1.4",
+      "verseNumber": 4,
+      "text": "וַיַּרְא אֱלֹהִים אֶת־הָאוֹר כִּי־טוֹב וַיַּבְדֵּל אֱלֹהִים בֵּין הָאוֹר וּבֵין הַחֹֽשֶׁךְ ׃ Lematy: וַיַּרְא (7200); אֱלֹהִים (430); אֶת (853); הָאוֹר (216); כִּי (3588); טוֹב (2896); וַיַּבְדֵּל (914); אֱלֹהִים (430); בֵּין (996); הָאוֹר (216); וּבֵין (996); הַחֹֽשֶׁךְ (2822)."
+    },
+    {
+      "id": "orig.GEN.1.5",
+      "verseNumber": 5,
+      "text": "וַיִּקְרָא אֱלֹהִים לָאוֹר יוֹם וְלַחֹשֶׁךְ קָרָא לָיְלָה וַֽיְהִי־עֶרֶב וַֽיְהִי־בֹקֶר יוֹם אֶחָֽד ׃ Lematy: וַיִּקְרָא (7121); אֱלֹהִים (430); לָאוֹר (216); יוֹם (3117); וְלַחֹשֶׁךְ (2822); קָרָא (7121); לָיְלָה (3915); וַֽיְהִי (1961); עֶרֶב (6153); וַֽיְהִי (1961); בֹקֶר (1242); יוֹם (3117); אֶחָֽד (259)."
+    },
+    {
+      "id": "orig.GEN.1.6",
+      "verseNumber": 6,
+      "text": "וַיֹּאמֶר אֱלֹהִים יְהִי רָקִיעַ בְּתוֹךְ הַמָּיִם וִיהִי מַבְדִּיל בֵּין מַיִם לָמָֽיִם ׃ Lematy: וַיֹּאמֶר (559); אֱלֹהִים (430); יְהִי (1961); רָקִיעַ (7549); בְּתוֹךְ (8432); הַמָּיִם (4325); וִיהִי (1961); מַבְדִּיל (914); בֵּין (996); מַיִם (4325); לָמָֽיִם (4325)."
+    },
+    {
+      "id": "orig.GEN.1.7",
+      "verseNumber": 7,
+      "text": "וַיַּעַשׂ אֱלֹהִים אֶת־הָרָקִיעַ וַיַּבְדֵּל בֵּין הַמַּיִם אֲשֶׁר מִתַּחַת לָרָקִיעַ וּבֵין הַמַּיִם אֲשֶׁר מֵעַל לָרָקִיעַ וַֽיְהִי־כֵֽן ׃ Lematy: וַיַּעַשׂ (6213); אֱלֹהִים (430); אֶת (853); הָרָקִיעַ (7549); וַיַּבְדֵּל (914); בֵּין (996); הַמַּיִם (4325); אֲשֶׁר (834); מִתַּחַת (8478); לָרָקִיעַ (7549); וּבֵין (996); הַמַּיִם (4325); אֲשֶׁר (834); מֵעַל (5921); לָרָקִיעַ (7549); וַֽיְהִי (1961); כֵֽן (3651)."
+    },
+    {
+      "id": "orig.GEN.1.8",
+      "verseNumber": 8,
+      "text": "וַיִּקְרָא אֱלֹהִים לָֽרָקִיעַ שָׁמָיִם וַֽיְהִי־עֶרֶב וַֽיְהִי־בֹקֶר יוֹם שֵׁנִֽי ׃ Lematy: וַיִּקְרָא (7121); אֱלֹהִים (430); לָֽרָקִיעַ (7549); שָׁמָיִם (8064); וַֽיְהִי (1961); עֶרֶב (6153); וַֽיְהִי (1961); בֹקֶר (1242); יוֹם (3117); שֵׁנִֽי (8145)."
+    },
+    {
+      "id": "orig.GEN.1.9",
+      "verseNumber": 9,
+      "text": "וַיֹּאמֶר אֱלֹהִים יִקָּווּ הַמַּיִם מִתַּחַת הַשָּׁמַיִם אֶל־מָקוֹם אֶחָד וְתֵרָאֶה הַיַּבָּשָׁה וַֽיְהִי־כֵֽן ׃ Lematy: וַיֹּאמֶר (559); אֱלֹהִים (430); יִקָּווּ (6960); הַמַּיִם (4325); מִתַּחַת (8478); הַשָּׁמַיִם (8064); אֶל (413); מָקוֹם (4725); אֶחָד (259); וְתֵרָאֶה (7200); הַיַּבָּשָׁה (3004); וַֽיְהִי (1961); כֵֽן (3651)."
+    },
+    {
+      "id": "orig.GEN.1.10",
+      "verseNumber": 10,
+      "text": "וַיִּקְרָא אֱלֹהִים לַיַּבָּשָׁה אֶרֶץ וּלְמִקְוֵה הַמַּיִם קָרָא יַמִּים וַיַּרְא אֱלֹהִים כִּי־טֽוֹב ׃ Lematy: וַיִּקְרָא (7121); אֱלֹהִים (430); לַיַּבָּשָׁה (3004); אֶרֶץ (776); וּלְמִקְוֵה (4723); הַמַּיִם (4325); קָרָא (7121); יַמִּים (3220); וַיַּרְא (7200); אֱלֹהִים (430); כִּי (3588); טֽוֹב (2896)."
+    },
+    {
+      "id": "orig.GEN.1.11",
+      "verseNumber": 11,
+      "text": "וַיֹּאמֶר אֱלֹהִים תַּֽדְשֵׁא הָאָרֶץ דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע עֵץ פְּרִי עֹשֶׂה פְּרִי לְמִינוֹ אֲשֶׁר זַרְעוֹ־בוֹ עַל־הָאָרֶץ וַֽיְהִי־כֵֽן ׃ Lematy: וַיֹּאמֶר (559); אֱלֹהִים (430); תַּֽדְשֵׁא (1876); הָאָרֶץ (776); דֶּשֶׁא (1877); עֵשֶׂב (6212); מַזְרִיעַ (2232); זֶרַע (2233); עֵץ (6086); פְּרִי (6529); עֹשֶׂה (6213); פְּרִי (6529); לְמִינוֹ (4327); אֲשֶׁר (834); זַרְעוֹ (2233); עַל (5921); הָאָרֶץ (776); וַֽיְהִי (1961); כֵֽן (3651)."
+    },
+    {
+      "id": "orig.GEN.1.12",
+      "verseNumber": 12,
+      "text": "וַתּוֹצֵא הָאָרֶץ דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע לְמִינֵהוּ וְעֵץ עֹֽשֶׂה־פְּרִי אֲשֶׁר זַרְעוֹ־בוֹ לְמִינֵהוּ וַיַּרְא אֱלֹהִים כִּי־טֽוֹב ׃ Lematy: וַתּוֹצֵא (3318); הָאָרֶץ (776); דֶּשֶׁא (1877); עֵשֶׂב (6212); מַזְרִיעַ (2232); זֶרַע (2233); לְמִינֵהוּ (4327); וְעֵץ (6086); עֹֽשֶׂה (6213); פְּרִי (6529); אֲשֶׁר (834); זַרְעוֹ (2233); לְמִינֵהוּ (4327); וַיַּרְא (7200); אֱלֹהִים (430); כִּי (3588); טֽוֹב (2896)."
+    },
+    {
+      "id": "orig.GEN.1.13",
+      "verseNumber": 13,
+      "text": "וַֽיְהִי־עֶרֶב וַֽיְהִי־בֹקֶר יוֹם שְׁלִישִֽׁי ׃ Lematy: וַֽיְהִי (1961); עֶרֶב (6153); וַֽיְהִי (1961); בֹקֶר (1242); יוֹם (3117); שְׁלִישִֽׁי (7992)."
+    },
+    {
+      "id": "orig.GEN.1.14",
+      "verseNumber": 14,
+      "text": "וַיֹּאמֶר אֱלֹהִים יְהִי מְאֹרֹת בִּרְקִיעַ הַשָּׁמַיִם לְהַבְדִּיל בֵּין הַיּוֹם וּבֵין הַלָּיְלָה וְהָיוּ לְאֹתֹת וּלְמוֹעֲדִים וּלְיָמִים וְשָׁנִֽים ׃ Lematy: וַיֹּאמֶר (559); אֱלֹהִים (430); יְהִי (1961); מְאֹרֹת (3974); בִּרְקִיעַ (7549); הַשָּׁמַיִם (8064); לְהַבְדִּיל (914); בֵּין (996); הַיּוֹם (3117); וּבֵין (996); הַלָּיְלָה (3915); וְהָיוּ (1961); לְאֹתֹת (226); וּלְמוֹעֲדִים (4150); וּלְיָמִים (3117); וְשָׁנִֽים (8141)."
+    },
+    {
+      "id": "orig.GEN.1.15",
+      "verseNumber": 15,
+      "text": "וְהָיוּ לִמְאוֹרֹת בִּרְקִיעַ הַשָּׁמַיִם לְהָאִיר עַל־הָאָרֶץ וַֽיְהִי־כֵֽן ׃ Lematy: וְהָיוּ (1961); לִמְאוֹרֹת (3974); בִּרְקִיעַ (7549); הַשָּׁמַיִם (8064); לְהָאִיר (215); עַל (5921); הָאָרֶץ (776); וַֽיְהִי (1961); כֵֽן (3651)."
+    },
+    {
+      "id": "orig.GEN.1.16",
+      "verseNumber": 16,
+      "text": "וַיַּעַשׂ אֱלֹהִים אֶת־שְׁנֵי הַמְּאֹרֹת הַגְּדֹלִים אֶת־הַמָּאוֹר הַגָּדֹל לְמֶמְשֶׁלֶת הַיּוֹם וְאֶת־הַמָּאוֹר הַקָּטֹן לְמֶמְשֶׁלֶת הַלַּיְלָה וְאֵת הַכּוֹכָבִֽים ׃ Lematy: וַיַּעַשׂ (6213); אֱלֹהִים (430); אֶת (853); שְׁנֵי (8147); הַמְּאֹרֹת (3974); הַגְּדֹלִים (1419); אֶת (853); הַמָּאוֹר (3974); הַגָּדֹל (1419); לְמֶמְשֶׁלֶת (4475); הַיּוֹם (3117); וְאֶת (853); הַמָּאוֹר (3974); הַקָּטֹן (6996); לְמֶמְשֶׁלֶת (4475); הַלַּיְלָה (3915); וְאֵת (853); הַכּוֹכָבִֽים (3556)."
+    },
+    {
+      "id": "orig.GEN.1.17",
+      "verseNumber": 17,
+      "text": "וַיִּתֵּן אֹתָם אֱלֹהִים בִּרְקִיעַ הַשָּׁמָיִם לְהָאִיר עַל־הָאָֽרֶץ ׃ Lematy: וַיִּתֵּן (5414); אֹתָם (853); אֱלֹהִים (430); בִּרְקִיעַ (7549); הַשָּׁמָיִם (8064); לְהָאִיר (215); עַל (5921); הָאָֽרֶץ (776)."
+    },
+    {
+      "id": "orig.GEN.1.18",
+      "verseNumber": 18,
+      "text": "וְלִמְשֹׁל בַּיּוֹם וּבַלַּיְלָה וּֽלֲהַבְדִּיל בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ וַיַּרְא אֱלֹהִים כִּי־טֽוֹב ׃ Lematy: וְלִמְשֹׁל (4910); בַּיּוֹם (3117); וּבַלַּיְלָה (3915); וּֽלֲהַבְדִּיל (914); בֵּין (996); הָאוֹר (216); וּבֵין (996); הַחֹשֶׁךְ (2822); וַיַּרְא (7200); אֱלֹהִים (430); כִּי (3588); טֽוֹב (2896)."
+    },
+    {
+      "id": "orig.GEN.1.19",
+      "verseNumber": 19,
+      "text": "וַֽיְהִי־עֶרֶב וַֽיְהִי־בֹקֶר יוֹם רְבִיעִֽי ׃ Lematy: וַֽיְהִי (1961); עֶרֶב (6153); וַֽיְהִי (1961); בֹקֶר (1242); יוֹם (3117); רְבִיעִֽי (7243)."
+    },
+    {
+      "id": "orig.GEN.1.20",
+      "verseNumber": 20,
+      "text": "וַיֹּאמֶר אֱלֹהִים יִשְׁרְצוּ הַמַּיִם שֶׁרֶץ נֶפֶשׁ חַיָּה וְעוֹף יְעוֹפֵף עַל־הָאָרֶץ עַל־פְּנֵי רְקִיעַ הַשָּׁמָֽיִם ׃ Lematy: וַיֹּאמֶר (559); אֱלֹהִים (430); יִשְׁרְצוּ (8317); הַמַּיִם (4325); שֶׁרֶץ (8318); נֶפֶשׁ (5315); חַיָּה (2416); וְעוֹף (5775); יְעוֹפֵף (5774); עַל (5921); הָאָרֶץ (776); עַל (5921); פְּנֵי (6440); רְקִיעַ (7549); הַשָּׁמָֽיִם (8064)."
+    },
+    {
+      "id": "orig.GEN.1.21",
+      "verseNumber": 21,
+      "text": "וַיִּבְרָא אֱלֹהִים אֶת־הַתַּנִּינִם הַגְּדֹלִים וְאֵת כָּל־נֶפֶשׁ הַֽחַיָּה הָֽרֹמֶשֶׂת אֲשֶׁר שָׁרְצוּ הַמַּיִם לְמִֽינֵהֶם וְאֵת כָּל־עוֹף כָּנָף לְמִינֵהוּ וַיַּרְא אֱלֹהִים כִּי־טֽוֹב ׃ Lematy: וַיִּבְרָא (1254); אֱלֹהִים (430); אֶת (853); הַתַּנִּינִם (8577); הַגְּדֹלִים (1419); וְאֵת (853); כָּל (3605); נֶפֶשׁ (5315); הַֽחַיָּה (2416); הָֽרֹמֶשֶׂת (7430); אֲשֶׁר (834); שָׁרְצוּ (8317); הַמַּיִם (4325); לְמִֽינֵהֶם (4327); וְאֵת (853); כָּל (3605); עוֹף (5775); כָּנָף (3671); לְמִינֵהוּ (4327); וַיַּרְא (7200); אֱלֹהִים (430); כִּי (3588); טֽוֹב (2896)."
+    },
+    {
+      "id": "orig.GEN.1.22",
+      "verseNumber": 22,
+      "text": "וַיְבָרֶךְ אֹתָם אֱלֹהִים לֵאמֹר פְּרוּ וּרְבוּ וּמִלְאוּ אֶת־הַמַּיִם בַּיַּמִּים וְהָעוֹף יִרֶב בָּאָֽרֶץ ׃ Lematy: וַיְבָרֶךְ (1288); אֹתָם (853); אֱלֹהִים (430); לֵאמֹר (559); פְּרוּ (6509); וּרְבוּ (7235); וּמִלְאוּ (4390); אֶת (853); הַמַּיִם (4325); בַּיַּמִּים (3220); וְהָעוֹף (5775); יִרֶב (7235); בָּאָֽרֶץ (776)."
+    },
+    {
+      "id": "orig.GEN.1.23",
+      "verseNumber": 23,
+      "text": "וַֽיְהִי־עֶרֶב וַֽיְהִי־בֹקֶר יוֹם חֲמִישִֽׁי ׃ Lematy: וַֽיְהִי (1961); עֶרֶב (6153); וַֽיְהִי (1961); בֹקֶר (1242); יוֹם (3117); חֲמִישִֽׁי (2549)."
+    },
+    {
+      "id": "orig.GEN.1.24",
+      "verseNumber": 24,
+      "text": "וַיֹּאמֶר אֱלֹהִים תּוֹצֵא הָאָרֶץ נֶפֶשׁ חַיָּה לְמִינָהּ בְּהֵמָה וָרֶמֶשׂ וְחַֽיְתוֹ־אֶרֶץ לְמִינָהּ וַֽיְהִי־כֵֽן ׃ Lematy: וַיֹּאמֶר (559); אֱלֹהִים (430); תּוֹצֵא (3318); הָאָרֶץ (776); נֶפֶשׁ (5315); חַיָּה (2416); לְמִינָהּ (4327); בְּהֵמָה (929); וָרֶמֶשׂ (7431); וְחַֽיְתוֹ (2416); אֶרֶץ (776); לְמִינָהּ (4327); וַֽיְהִי (1961); כֵֽן (3651)."
+    },
+    {
+      "id": "orig.GEN.1.25",
+      "verseNumber": 25,
+      "text": "וַיַּעַשׂ אֱלֹהִים אֶת־חַיַּת הָאָרֶץ לְמִינָהּ וְאֶת־הַבְּהֵמָה לְמִינָהּ וְאֵת כָּל־רֶמֶשׂ הָֽאֲדָמָה לְמִינֵהוּ וַיַּרְא אֱלֹהִים כִּי־טֽוֹב ׃ Lematy: וַיַּעַשׂ (6213); אֱלֹהִים (430); אֶת (853); חַיַּת (2416); הָאָרֶץ (776); לְמִינָהּ (4327); וְאֶת (853); הַבְּהֵמָה (929); לְמִינָהּ (4327); וְאֵת (853); כָּל (3605); רֶמֶשׂ (7431); הָֽאֲדָמָה (127); לְמִינֵהוּ (4327); וַיַּרְא (7200); אֱלֹהִים (430); כִּי (3588); טֽוֹב (2896)."
+    },
+    {
+      "id": "orig.GEN.1.26",
+      "verseNumber": 26,
+      "text": "וַיֹּאמֶר אֱלֹהִים נַֽעֲשֶׂה אָדָם בְּצַלְמֵנוּ כִּדְמוּתֵנוּ וְיִרְדּוּ בִדְגַת הַיָּם וּבְעוֹף הַשָּׁמַיִם וּבַבְּהֵמָה וּבְכָל־הָאָרֶץ וּבְכָל־הָרֶמֶשׂ הָֽרֹמֵשׂ עַל־הָאָֽרֶץ ׃ Lematy: וַיֹּאמֶר (559); אֱלֹהִים (430); נַֽעֲשֶׂה (6213); אָדָם (120); בְּצַלְמֵנוּ (6754); כִּדְמוּתֵנוּ (1823); וְיִרְדּוּ (7287); בִדְגַת (1710); הַיָּם (3220); וּבְעוֹף (5775); הַשָּׁמַיִם (8064); וּבַבְּהֵמָה (929); וּבְכָל (3605); הָאָרֶץ (776); וּבְכָל (3605); הָרֶמֶשׂ (7431); הָֽרֹמֵשׂ (7430); עַל (5921); הָאָֽרֶץ (776)."
+    },
+    {
+      "id": "orig.GEN.1.27",
+      "verseNumber": 27,
+      "text": "וַיִּבְרָא אֱלֹהִים אֶת־הָֽאָדָם בְּצַלְמוֹ בְּצֶלֶם אֱלֹהִים בָּרָא אֹתוֹ זָכָר וּנְקֵבָה בָּרָא אֹתָֽם ׃ Lematy: וַיִּבְרָא (1254); אֱלֹהִים (430); אֶת (853); הָֽאָדָם (120); בְּצַלְמוֹ (6754); בְּצֶלֶם (6754); אֱלֹהִים (430); בָּרָא (1254); אֹתוֹ (853); זָכָר (2145); וּנְקֵבָה (5347); בָּרָא (1254); אֹתָֽם (853)."
+    },
+    {
+      "id": "orig.GEN.1.28",
+      "verseNumber": 28,
+      "text": "וַיְבָרֶךְ אֹתָם אֱלֹהִים וַיֹּאמֶר לָהֶם אֱלֹהִים פְּרוּ וּרְבוּ וּמִלְאוּ אֶת־הָאָרֶץ וְכִבְשֻׁהָ וּרְדוּ בִּדְגַת הַיָּם וּבְעוֹף הַשָּׁמַיִם וּבְכָל־חַיָּה הָֽרֹמֶשֶׂת עַל־הָאָֽרֶץ ׃ Lematy: וַיְבָרֶךְ (1288); אֹתָם (853); אֱלֹהִים (430); וַיֹּאמֶר (559); אֱלֹהִים (430); פְּרוּ (6509); וּרְבוּ (7235); וּמִלְאוּ (4390); אֶת (853); הָאָרֶץ (776); וְכִבְשֻׁהָ (3533); וּרְדוּ (7287); בִּדְגַת (1710); הַיָּם (3220); וּבְעוֹף (5775); הַשָּׁמַיִם (8064); וּבְכָל (3605); חַיָּה (2416); הָֽרֹמֶשֶׂת (7430); עַל (5921); הָאָֽרֶץ (776)."
+    },
+    {
+      "id": "orig.GEN.1.29",
+      "verseNumber": 29,
+      "text": "וַיֹּאמֶר אֱלֹהִים הִנֵּה נָתַתִּי לָכֶם אֶת־כָּל־עֵשֶׂב זֹרֵעַ זֶרַע אֲשֶׁר עַל־פְּנֵי כָל־הָאָרֶץ וְאֶת־כָּל־הָעֵץ אֲשֶׁר־בּוֹ פְרִי־עֵץ זֹרֵעַ זָרַע לָכֶם יִֽהְיֶה לְאָכְלָֽה ׃ Lematy: וַיֹּאמֶר (559); אֱלֹהִים (430); הִנֵּה (2009); נָתַתִּי (5414); אֶת (853); כָּל (3605); עֵשֶׂב (6212); זֹרֵעַ (2232); זֶרַע (2233); אֲשֶׁר (834); עַל (5921); פְּנֵי (6440); כָל (3605); הָאָרֶץ (776); וְאֶת (853); כָּל (3605); הָעֵץ (6086); אֲשֶׁר (834); פְרִי (6529); עֵץ (6086); זֹרֵעַ (2232); זָרַע (2233); יִֽהְיֶה (1961); לְאָכְלָֽה (402)."
+    },
+    {
+      "id": "orig.GEN.1.30",
+      "verseNumber": 30,
+      "text": "וּֽלְכָל־חַיַּת הָאָרֶץ וּלְכָל־עוֹף הַשָּׁמַיִם וּלְכֹל רוֹמֵשׂ עַל־הָאָרֶץ אֲשֶׁר־בּוֹ נֶפֶשׁ חַיָּה אֶת־כָּל־יֶרֶק עֵשֶׂב לְאָכְלָה וַֽיְהִי־כֵֽן ׃ Lematy: וּֽלְכָל (3605); חַיַּת (2416); הָאָרֶץ (776); וּלְכָל (3605); עוֹף (5775); הַשָּׁמַיִם (8064); וּלְכֹל (3605); רוֹמֵשׂ (7430); עַל (5921); הָאָרֶץ (776); אֲשֶׁר (834); נֶפֶשׁ (5315); חַיָּה (2416); אֶת (853); כָּל (3605); יֶרֶק (3418); עֵשֶׂב (6212); לְאָכְלָה (402); וַֽיְהִי (1961); כֵֽן (3651)."
+    },
+    {
+      "id": "orig.GEN.1.31",
+      "verseNumber": 31,
+      "text": "וַיַּרְא אֱלֹהִים אֶת־כָּל־אֲשֶׁר עָשָׂה וְהִנֵּה־טוֹב מְאֹד וַֽיְהִי־עֶרֶב וַֽיְהִי־בֹקֶר יוֹם הַשִּׁשִּֽׁי ׃ Lematy: וַיַּרְא (7200); אֱלֹהִים (430); אֶת (853); כָּל (3605); אֲשֶׁר (834); עָשָׂה (6213); וְהִנֵּה (2009); טוֹב (2896); מְאֹד (3966); וַֽיְהִי (1961); עֶרֶב (6153); וַֽיְהִי (1961); בֹקֶר (1242); יוֹם (3117); הַשִּׁשִּֽׁי (8345)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.GEN.1.1",
+      "title": "Warstwa Głębia",
+      "text": "Porządek rozdziału: początek → pustkowie i ciemność → światłość → sklepienie → ląd i morza → rośliny → światła → istoty wodne i ptaki → zwierzęta lądowe → człowiek na obraz Boga → błogosławieństwo, panowanie i pokarm → „bardzo dobre”. בְּרֵאשִׁית — „na początku”; בָּרָא — „stworzył”, w tym rozdziale podmiotem jest Bóg. Przekład nie dopisuje wyjaśnienia kosmologicznego. תֹהוּ וָבֹהוּ oddano jako „pustkowie i chaos”; karta decyzji, bo zakres obu słów jest przedmiotem dyskusji. רוּחַ אֱלֹהִים oddano jako „Duch Boga”, z wielkiej litery zgodnie ze standardem BCC; hebrajskie רוּחַ znaczy także „wiatr/tchnienie” — karta decyzji. רָקִיעַ oddano jako „sklepienie”, bez dopisywania współczesnego modelu nieba. „Według swego rodzaju” zachowuje powtarzalny hebrajski zwrot לְמִינוֹ/לְמִינָהּ. Obraz i podobieństwo: צֶלֶם i דְּמוּת zachowane osobno; „Uczyńmy” zachowuje liczbę mnogą czasownika i zaimków, bez doktrynalnego dopowiedzenia. Mężczyzna i kobieta: זָכָר וּנְקֵבָה to dosłownie „samiec i samica”; w odniesieniu do ludzi przyjęto „mężczyzna i kobieta” — karta decyzji. חֶסֶד nie występuje w tym rozdziale; אַשְׁרֵי również nie występuje. Karty decyzji בְּרֵאשִׁית בָּרָא (werset pierwszy). A) „Na początku Bóg stworzył” (rekomenduję; tradycyjne i gramatycznie dopuszczalne) czy B) „Gdy Bóg zaczął stwarzać…” (konstrukcja zależna, zdanie główne później)? Status: YELLOW. תֹהוּ וָבֹהוּ (werset drugi). A) „pustkowie i chaos” (rekomenduję) czy B) „bezład i pustkowie” czy C) transkrypcja „tohu wa-bohu” z objaśnieniem? Status: YELLOW. רוּחַ אֱלֹהִים (werset drugi). A) „Duch Boga” (rekomenduję; wielka litera według standardu BCC) czy B) „tchnienie Boga” czy C) „wiatr Boga”? Status: YELLOW. רָקִיעַ (wersety szósty–ósmy i dalsze). A) „sklepienie” (rekomenduję) czy B) „przestwór” czy C) „firmament” (archaiczne)? Status: YELLOW. זָכָר וּנְקֵבָה (werset dwudziesty siódmy). A) „jako mężczyznę i kobietę” (rekomenduję) czy B) dosłownie „jako samca i samicę”? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Gen.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 31; wersety Przekładu: 31; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.GEN.1.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Rozdział pierwszy uczy patrzeć na świat jako na dar uporządkowany słowem Boga: światłość oddzielona od ciemności, życie według rodzajów, człowiek na obraz Boga i wszystko nazwane dobrym, a na końcu bardzo dobrym. Pytania: Czy widzę w stworzeniu dobro Boga? Czy moje panowanie nad ziemią jest opieką, czy tylko używaniem? Czy pamiętam, że każdy człowiek nosi obraz Boga? Gest na dziś: podziękuj Bogu za jedną konkretną rzecz stworzoną i zadbaj o nią. Modlitwa: Boże, który na początku stworzyłeś niebo i ziemię, naucz mnie widzieć Twoje dobro i żyć jako człowiek na Twój obraz. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

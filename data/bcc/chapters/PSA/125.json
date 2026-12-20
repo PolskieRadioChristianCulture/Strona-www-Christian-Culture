@@ -1,0 +1,121 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 125",
+  "chapter": 125,
+  "chapterTitle": "Księga Psalmów — Rozdział 125",
+  "expectedVerseCount": 5,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/125/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Pieśń wstępowań."
+  },
+  "pericopes": [
+    {
+      "title": "Jak góra Syjon",
+      "startVerse": 1,
+      "endVerse": 5
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.125.1",
+      "number": 1,
+      "text": "Ci, którzy ufają PANU, są jak góra Syjon, która się nie chwieje, trwa na wieki.",
+      "sourceRefs": [
+        "orig.PSA.125.1"
+      ]
+    },
+    {
+      "id": "PSA.125.2",
+      "number": 2,
+      "text": "Jerozolima — góry wokół niej, a PAN wokół swojego ludu, odtąd i na wieki.",
+      "sourceRefs": [
+        "orig.PSA.125.2"
+      ]
+    },
+    {
+      "id": "PSA.125.3",
+      "number": 3,
+      "text": "Bo berło bezbożności nie spocznie nad losem sprawiedliwych, aby sprawiedliwi nie wyciągnęli rąk ku nieprawości.",
+      "sourceRefs": [
+        "orig.PSA.125.3"
+      ]
+    },
+    {
+      "id": "PSA.125.4",
+      "number": 4,
+      "text": "Czyń dobrze, PANIE, dobrym i prawym w sercach.",
+      "sourceRefs": [
+        "orig.PSA.125.4"
+      ]
+    },
+    {
+      "id": "PSA.125.5",
+      "number": 5,
+      "text": "A tych, którzy zbaczają na swoje kręte drogi, PAN odprowadzi z czyniącymi nieprawość. Pokój nad Izraelem!",
+      "sourceRefs": [
+        "orig.PSA.125.5"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.125.1",
+      "verseNumber": 1,
+      "text": "שִׁיר הַֽמַּעֲלוֹת הַבֹּטְחִים בַּיהוָה כְּֽהַר צִיּוֹן לֹא יִמּוֹט לְעוֹלָם יֵשֵֽׁב ׃ šîr hamma‘ălôṯ. habbōṭəḥîm baYHWH kəhar-Ṣiyyôn, lō’-yimmôṭ, lə‘ôlām yēšēḇ. Lematy: שִׁיר (7892, „pieśń”); הַֽמַּעֲלוֹת (4609, „wstępowanie/stopień”); הַבֹּטְחִים (982, „ufać”); בַּיהוָה (3068, „PAN (JHWH)”); כְּֽהַר (2022, „góra”); צִיּוֹן (6726, „Syjon”); לֹא (3808, „nie”); יִמּוֹט (4131, „chwiać się”); לְעוֹלָם (5769, „wiek/na wieki”); יֵשֵֽׁב (3427, „mieszkać/zasiadać”)."
+    },
+    {
+      "id": "orig.PSA.125.2",
+      "verseNumber": 2,
+      "text": "יְֽרוּשָׁלִַם הָרִים סָבִיב לָהּ וַיהוָה סָבִיב לְעַמּוֹ מֵעַתָּה וְעַד עוֹלָֽם ׃ Yərûšālayim hārîm sāḇîḇ lāh, waYHWH sāḇîḇ lə‘ammô, mē‘attâ wə‘aḏ-‘ôlām. Lematy: יְֽרוּשָׁלִַם (3389, „Jerozolima”); הָרִים (2022, „góra”); סָבִיב (5439, „wokół”); וַיהוָה (3068, „PAN (JHWH)”); סָבִיב (5439, „wokół”); לְעַמּוֹ (5971, „lud”); מֵעַתָּה (6258); וְעַד (5704); עוֹלָֽם (5769, „wiek/na wieki”)."
+    },
+    {
+      "id": "orig.PSA.125.3",
+      "verseNumber": 3,
+      "text": "כִּי לֹא יָנוּחַ שֵׁבֶט הָרֶשַׁע עַל גּוֹרַל הַֽצַּדִּיקִים לְמַעַן לֹא יִשְׁלְחוּ הַצַּדִּיקִים בְּעַוְלָתָה יְדֵיהֶֽם ׃ kî lō’ yānûaḥ šēḇeṭ hāreša‘ ‘al-gôrāl haṣṣaddîqîm, ləma‘an lō’-yišləḥû haṣṣaddîqîm bə‘awlāṯâ yəḏêhem. Lematy: כִּי (3588, „bo/gdy”); לֹא (3808, „nie”); יָנוּחַ (5117); שֵׁבֶט (7626, „berło”); הָרֶשַׁע (7562, „bezbożność”); עַל (5921); גּוֹרַל (1486, „los”); הַֽצַּדִּיקִים (6662, „sprawiedliwy”); לְמַעַן (4616); לֹא (3808, „nie”); יִשְׁלְחוּ (7971); הַצַּדִּיקִים (6662, „sprawiedliwy”); בְּעַוְלָתָה (5766); יְדֵיהֶֽם (3027, „ręka”)."
+    },
+    {
+      "id": "orig.PSA.125.4",
+      "verseNumber": 4,
+      "text": "הֵיטִיבָה יְהוָה לַטּוֹבִים וְלִֽישָׁרִים בְּלִבּוֹתָֽם ׃ hêṭîḇâ YHWH laṭṭôḇîm wəlîšārîm bəlibbôṯām. Lematy: הֵיטִיבָה (2895); יְהוָה (3068, „PAN (JHWH)”); לַטּוֹבִים (2896, „dobry”); וְלִֽישָׁרִים (3477, „prawy”); בְּלִבּוֹתָֽם (3826, „serce”)."
+    },
+    {
+      "id": "orig.PSA.125.5",
+      "verseNumber": 5,
+      "text": "וְהַמַּטִּים עַֽקַלְקַלּוֹתָם יוֹלִיכֵם יְהוָה אֶת פֹּעֲלֵי הָאָוֶן שָׁלוֹם עַל יִשְׂרָאֵֽל ׃ wəhammāṭîm ‘ăqalqallôṯām yôlîḵēm YHWH ’eṯ-pō‘ălê hā’āwen. šālôm ‘al-Yiśrā’ēl. Lematy: וְהַמַּטִּים (5186, „zbaczać”); עַֽקַלְקַלּוֹתָם (6128, „kręte drogi”); יוֹלִיכֵם (3212); יְהוָה (3068, „PAN (JHWH)”); אֶת (854); פֹּעֲלֵי (6466); הָאָוֶן (205, „nieprawość”); שָׁלוֹם (7965, „pokój”); עַל (5921); יִשְׂרָאֵֽל (3478, „Izrael”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.125.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: Pieśń wstępowań i pieśń ufności wspólnoty. Bezpieczeństwo nie wynika z murów Jerozolimy, lecz z PANA otaczającego swój lud. Łuk psalmu: ufający jak góra Syjon → góry wokół Jerozolimy, PAN wokół ludu → berło bezbożności nie spocznie nad losem sprawiedliwych → prośba o dobro dla dobrych i prawych → kręte drogi odprowadzone z czyniącymi nieprawość → pokój nad Izraelem. Góra i góry: jedna góra Syjon jest obrazem niewzruszoności ufających; wiele gór wokół Jerozolimy ustępuje miejsca osobowej obecności PANA wokół ludu. Berło bezbożności ma granice czasu i celu: ucisk nie trwa tak długo, by sprawiedliwi sami sięgnęli po nieprawość. Psalm łączy pocieszenie z troską o ręce sprawiedliwych. Dwie drogi w zakończeniu: prawe serca i kręte drogi. Pokój nad Izraelem nie zaciera tego rozróżnienia. Karty decyzji שִׁיר הַמַּעֲלוֹת (nagłówek). A) „Pieśń wstępowań” (rekomenduję; spójnie z całą serią) czy B) „Pieśń stopni” (dosłowniej, mniej zrozumiale)? Status: YELLOW. לְעוֹלָם יֵשֵׁב (werset pierwszy). A) „trwa na wieki” (rekomenduję; o górze i ufających) czy B) „zasiada na wieki” (dosłowniej wobec czasownika mieszkania/zasiadania)? Status: YELLOW. שֵׁבֶט הָרֶשַׁע (werset trzeci). A) „berło bezbożności” (rekomenduję; władza ucisku) czy B) „laska bezbożności” (bliżej narzędzia kary)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 5; wersety Przekładu: 5 (nagłówek bez numeru, połączony z wersetem pierwszym); wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.125.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy ufności jak góra: stać niewzruszenie, bo PAN jest wokół swojego ludu, i strzec rąk przed nieprawością w czasie ucisku. Pytania: Czy moja ufność jest zakorzeniona jak góra, czy chwiejna jak nastrój dnia? Czy ucisk nie popycha moich rąk ku temu, co sam potępiam? Gest na dziś: Wypowiedz dziś nad swoim domem: „PAN wokół swojego ludu, odtąd i na wieki. Pokój nad Izraelem!” Modlitwa: PANIE, uczyń mnie niewzruszonym jak góra Syjon przez ufność Tobie. Bądź wokół swojego ludu i strzeż moich rąk przed nieprawością. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

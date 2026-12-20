@@ -1,0 +1,160 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 138",
+  "chapter": 138,
+  "chapterTitle": "Księga Psalmów — Rozdział 138",
+  "expectedVerseCount": 8,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/138/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Dawidowy."
+  },
+  "pericopes": [
+    {
+      "title": "Dziękuję Ci całym moim sercem",
+      "startVerse": 1,
+      "endVerse": 8
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.138.1",
+      "number": 1,
+      "text": "Dziękuję Ci całym moim sercem; wobec bogów śpiewam Ci psalm.",
+      "sourceRefs": [
+        "orig.PSA.138.1"
+      ]
+    },
+    {
+      "id": "PSA.138.2",
+      "number": 2,
+      "text": "Kłaniam się ku Twojej świętej świątyni i dziękuję Twojemu imieniu za Twoją wierną miłość i za Twoją prawdę, bo ponad całe Twoje imię wywyższyłeś Twoją wypowiedź.",
+      "sourceRefs": [
+        "orig.PSA.138.2"
+      ]
+    },
+    {
+      "id": "PSA.138.3",
+      "number": 3,
+      "text": "W dniu, gdy wołałem, odpowiedziałeś mi; uczyniłeś mnie śmiałym, w mojej duszy siła.",
+      "sourceRefs": [
+        "orig.PSA.138.3"
+      ]
+    },
+    {
+      "id": "PSA.138.4",
+      "number": 4,
+      "text": "Dziękować Ci będą, PANIE, wszyscy królowie ziemi, gdy usłyszą wypowiedzi Twoich ust.",
+      "sourceRefs": [
+        "orig.PSA.138.4"
+      ]
+    },
+    {
+      "id": "PSA.138.5",
+      "number": 5,
+      "text": "I będą śpiewać o drogach PANA, bo wielka jest chwała PANA.",
+      "sourceRefs": [
+        "orig.PSA.138.5"
+      ]
+    },
+    {
+      "id": "PSA.138.6",
+      "number": 6,
+      "text": "Bo PAN jest wysoki, a widzi uniżonego, a wyniosłego poznaje z daleka.",
+      "sourceRefs": [
+        "orig.PSA.138.6"
+      ]
+    },
+    {
+      "id": "PSA.138.7",
+      "number": 7,
+      "text": "Jeśli pójdę pośród ucisku, ożywisz mnie; przeciw gniewowi moich wrogów wyciągniesz rękę, a Twoja prawica mnie zbawi.",
+      "sourceRefs": [
+        "orig.PSA.138.7"
+      ]
+    },
+    {
+      "id": "PSA.138.8",
+      "number": 8,
+      "text": "PAN dokona za mnie; PANIE, Twoja wierna miłość trwa na wieki; dzieł Twoich rąk nie porzucaj!",
+      "sourceRefs": [
+        "orig.PSA.138.8"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.138.1",
+      "verseNumber": 1,
+      "text": "לְדָוִד אוֹדְךָ בְכָל־לִבִּי נֶגֶד אֱלֹהִים אֲזַמְּרֶךָּ ׃ ləDāwîḏ. ’ôḏəḵā bəḵol-libbî; negeḏ ’ĕlōhîm ’ăzamməreḵā. Lematy: לְדָוִד (1732, „Dawid”); אוֹדְךָ (3034, „dziękować”); בְכָל (3605, „wszystko/cały”); לִבִּי (3820, „serce”); נֶגֶד (5048, „wobec”); אֱלֹהִים (430, „Bóg”); אֲזַמְּרֶךָּ (2167, „śpiewać psalm”)."
+    },
+    {
+      "id": "orig.PSA.138.2",
+      "verseNumber": 2,
+      "text": "אֶשְׁתַּחֲוֶה אֶל־הֵיכַל קָדְשְׁךָ וְאוֹדֶה אֶת־שְׁמֶךָ עַל־חַסְדְּךָ וְעַל־אֲמִתֶּךָ כִּי־הִגְדַּלְתָּ עַל־כָּל־שִׁמְךָ אִמְרָתֶךָ ׃ ’eštaḥăweh ’el-hêḵal qodšəḵā, wə’ôḏeh ’eṯ-šəmeḵā ‘al-ḥasdәḵā wə‘al-’ămittәḵā, kî-hiḡdalta ‘al-kol-šimḵā ’imrāṯeḵā. Lematy: אֶשְׁתַּחֲוֶה (7812, „kłaniać się”); אֶל (413, „do/ku”); הֵיכַל (1964, „świątynia”); קָדְשְׁךָ (6944, „świętość”); וְאוֹדֶה (3034, „dziękować”); אֶת (853, „znacznik dopełnienia”); שְׁמֶךָ (8034, „imię”); עַל (5921, „na/przeciw”); חַסְדְּךָ (2617, „חֶסֶד — wierna miłość (karta obowiązkowa)”); וְעַל (5921, „na/przeciw”); אֲמִתֶּךָ (571, „prawda”); כִּי (3588, „bo/gdy”); הִגְדַּלְתָּ (1431, „być wielkim/wywyższać”); עַל (5921, „na/przeciw”); כָּל (3605, „wszystko/cały”); שִׁמְךָ (8034, „imię”); אִמְרָתֶךָ (565, „wypowiedź”)."
+    },
+    {
+      "id": "orig.PSA.138.3",
+      "verseNumber": 3,
+      "text": "בְּיוֹם קָרָאתִי וַתַּעֲנֵנִי תַּרְהִבֵנִי בְנַפְשִׁי עֹז ׃ bəyôm qārā’ṯî wattə‘ănēnî; tarhîḇēnî bənap̄šî ‘ōz. Lematy: בְּיוֹם (3117, „dzień”); קָרָאתִי (7121, „wołać”); וַתַּעֲנֵנִי (6030, „odpowiadać”); תַּרְהִבֵנִי (7292, „czynić śmiałym”); בְנַפְשִׁי (5315, „dusza”); עֹז (5797, „siła”)."
+    },
+    {
+      "id": "orig.PSA.138.4",
+      "verseNumber": 4,
+      "text": "יוֹדוּךָ יְהוָה כָּל־מַלְכֵי־אָרֶץ כִּי שָׁמְעוּ אִמְרֵי־פִיךָ ׃ yôḏûḵā YHWH kol-malkê-’āreṣ, kî šāma‘û ’imrê-p̄îḵā. Lematy: יוֹדוּךָ (3034, „dziękować”); יְהוָה (3068, „PAN (JHWH)”); כָּל (3605, „wszystko/cały”); מַלְכֵי (4428, „król”); אָרֶץ (776, „ziemia”); כִּי (3588, „bo/gdy”); שָׁמְעוּ (8085, „słuchać”); אִמְרֵי (561, „wypowiedź”); פִיךָ (6310, „usta”)."
+    },
+    {
+      "id": "orig.PSA.138.5",
+      "verseNumber": 5,
+      "text": "וְיָשִׁירוּ בְּדַרְכֵי יְהוָה כִּי גָדוֹל כְּבוֹד יְהוָה ׃ wəyāšîrû bəḏarḵê YHWH, kî ḡāḏôl kəḇôḏ YHWH. Lematy: וְיָשִׁירוּ (7891, „śpiewać”); בְּדַרְכֵי (1870, „droga”); יְהוָה (3068, „PAN (JHWH)”); כִּי (3588, „bo/gdy”); גָדוֹל (1419, „wielki”); כְּבוֹד (3519, „chwała”); יְהוָה (3068, „PAN (JHWH)”)."
+    },
+    {
+      "id": "orig.PSA.138.6",
+      "verseNumber": 6,
+      "text": "כִּי־רָם יְהוָה וְשָׁפָל יִרְאֶה וְגָבֹהַּ מִמֶּרְחָק יְיֵדָע ׃ kî-rām YHWH wəšāp̄āl yir’eh, wəḡāḇōah mimmerḥāq yəyēḏā‘. Lematy: כִּי (3588, „bo/gdy”); רָם (7311, „podnosić/wywyższać”); יְהוָה (3068, „PAN (JHWH)”); וְשָׁפָל (8217, „uniżony”); יִרְאֶה (7200, „widzieć”); וְגָבֹהַּ (1364, „wyniosły”); מִמֶּרְחָק (4801, „dal”); יְיֵדָע (3045, „wiedzieć/poznać”)."
+    },
+    {
+      "id": "orig.PSA.138.7",
+      "verseNumber": 7,
+      "text": "אִם־אֵלֵךְ בְּקֶרֶב צָרָה תְּחַיֵּנִי עַל אַף אֹיְבַי תִּשְׁלַח יָדֶךָ וְתוֹשִׁיעֵנִי יְמִינֶךָ ׃ ’im-’ēlēḵ bəqereḇ ṣārâ təḥayyēnî; ‘al ’ap̄ ’ōyəḇay tišlaḥ yāḏeḵā, wəṯôšî‘ēnî yəmîneḵā. Lematy: אִם (518, „jeśli”); אֵלֵךְ (3212, „iść/prowadzić”); בְּקֶרֶב (7130, „środek”); צָרָה (6869, „ucisk”); תְּחַיֵּנִי (2421, „ożywiać”); עַל (5921, „na/przeciw”); אַף (639, „gniew”); אֹיְבַי (341, „wróg”); תִּשְׁלַח (7971, „posyłać”); יָדֶךָ (3027, „ręka”); וְתוֹשִׁיעֵנִי (3467, „zbawiać”); יְמִינֶךָ (3225, „prawica/prawo”)."
+    },
+    {
+      "id": "orig.PSA.138.8",
+      "verseNumber": 8,
+      "text": "יְהוָה יִגְמֹר בַּעֲדִי יְהוָה חַסְדְּךָ לְעוֹלָם מַעֲשֵׂי יָדֶיךָ אַל־תֶּרֶף ׃ YHWH yiḡmōr ba‘ăḏî; YHWH ḥasdәḵā lə‘ôlām; ma‘ăśê yāḏeyḵā ’al-tereph. Lematy: יְהוָה (3068, „PAN (JHWH)”); יִגְמֹר (1584, „dokonać”); בַּעֲדִי (1157, „za/przez”); יְהוָה (3068, „PAN (JHWH)”); חַסְדְּךָ (2617, „חֶסֶד — wierna miłość (karta obowiązkowa)”); לְעוֹלָם (5769, „wiek/na wieki”); מַעֲשֵׂי (4639, „dzieło”); יָדֶיךָ (3027, „ręka”); אַל (408, „nie”); תֶּרֶף (7503, „porzucać”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.138.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: osobiste dziękczynienie Dawida, które poszerza się na królów ziemi i kończy prośbą o dokończenie dzieła PANA. Łuk psalmu: dziękuję całym sercem, wobec bogów śpiewam psalm → pokłon ku świątyni za wierną miłość i prawdę, wypowiedź wywyższona ponad imię → w dniu wołania odpowiedziałeś, siła w duszy → królowie ziemi dziękują i śpiewają o drogach PANA → PAN wysoki widzi uniżonego → pośród ucisku ożywisz, prawica zbawi → PAN dokona za mnie, wierna miłość na wieki, dzieł rąk nie porzucaj. חֶסֶד występuje dwa razy: w dziękczynieniu za wierną miłość i prawdę oraz w wyznaniu, że wierna miłość trwa na wieki. Każde wystąpienie ma własną obowiązkową kartę decyzji; odpowiednik nieujednolicony do decyzji Prezesa. Wysoki, a widzi uniżonego — wielkość PANA nie oddala Go od niskich; wyniosłego poznaje z daleka. „PAN dokona za mnie” — psalmista nie dokańcza siebie sam; prosi, by PAN nie porzucał dzieł swoich rąk. Karty decyzji חֶסֶד — חַסְדֶּךָ (werset drugi), karta obowiązkowa. A) „za Twoją wierną miłość” w brzmieniu przyjętym w Przekładzie tego wersetu (rekomenduję dla tego miejsca; w parze z prawdą) czy B) „za Twoją łaskę” (krócej i śpiewniej) czy C) „za Twoją dobroć” (najprostsze, lecz najsłabiej oddaje wierność przymierzu)? Ostateczne ujednolicenie odpowiednika חֶסֶד w całej BCC należy do Prezesa; do jego decyzji odpowiednik pozostaje nieujednolicony. Status: YELLOW. חֶסֶד — חַסְדֶּךָ (werset ósmy), karta obowiązkowa. A) „Twoja wierna miłość trwa na wieki” w brzmieniu przyjętym w Przekładzie tego wersetu (rekomenduję dla tego miejsca; jak w refrenie Psalmu sto trzydziestego szóstego) czy B) „Twoja łaska trwa na wieki” (krócej i śpiewniej) czy C) „Twoja dobroć trwa na wieki” (najprostsze, lecz najsłabiej oddaje wierność przymierzu)? Ostateczne ujednolicenie odpowiednika חֶסֶד w całej BCC należy do Prezesa; do jego decyzji odpowiednik pozostaje nieujednolicony. Status: YELLOW. נֶגֶד אֱלֹהִים (werset pierwszy). A) „wobec bogów” (rekomenduję; dosłownie, bez rozstrzygania, kim są) czy B) „wobec aniołów” (interpretacja, której tekst wprost nie podaje)? Status: YELLOW. הִגְדַּלְתָּ עַל־כָּל־שִׁמְךָ אִמְרָתֶךָ (werset drugi). A) „ponad całe Twoje imię wywyższyłeś Twoją wypowiedź” (rekomenduję; dosłownie) czy B) „wywyższyłeś swoją wypowiedź ponad wszystko, co głosi Twoje imię” (jaśniej, lecz opisowo)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 8; wersety Przekładu: 8 (nagłówek bez numeru); wystąpienia חֶסֶד: 2; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.138.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy dziękować całym sercem za wierną miłość i prawdę oraz ufać, że PAN dokona za mnie tego, czego sam nie dokończę. Pytania: Czy dziękuję całym sercem, czy tylko ustami? Czy w ucisku wierzę, że Jego prawica mnie zbawi? Które dzieło Jego rąk we mnie proszę, by dokończył? Gest na dziś: podziękuj Bogu za jedną odpowiedź w dniu wołania i powiedz: „dokończ za mnie”. Modlitwa: Dziękuję Ci, PANIE, całym sercem za Twoją wierną miłość i prawdę. Dzieł Twoich rąk nie porzucaj. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

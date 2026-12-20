@@ -1,0 +1,495 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "MAT",
+  "slug": "mateusza",
+  "bookName": "Ewangelia Mateusza",
+  "shortRef": "Mt 18",
+  "chapter": 18,
+  "chapterTitle": "Ewangelia Mateusza — Rozdział 18",
+  "expectedVerseCount": 34,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "sblgnt",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/mateusza/18/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Największy w królestwie",
+      "startVerse": 1,
+      "endVerse": 35
+    }
+  ],
+  "verses": [
+    {
+      "id": "MAT.18.1",
+      "number": 1,
+      "text": "W tej godzinie uczniowie przystąpili do Jezusa, mówiąc: Kto więc jest największy w królestwie niebios?",
+      "sourceRefs": [
+        "orig.MAT.18.1"
+      ]
+    },
+    {
+      "id": "MAT.18.2",
+      "number": 2,
+      "text": "A przywoławszy dziecko, postawił je pośród nich",
+      "sourceRefs": [
+        "orig.MAT.18.2"
+      ]
+    },
+    {
+      "id": "MAT.18.3",
+      "number": 3,
+      "text": "i rzekł: Zaprawdę mówię wam: jeśli się nie odwrócicie i nie staniecie jak dzieci, nie wejdziecie do królestwa niebios.",
+      "sourceRefs": [
+        "orig.MAT.18.3"
+      ]
+    },
+    {
+      "id": "MAT.18.4",
+      "number": 4,
+      "text": "Ktokolwiek więc uniży się jak to dziecko, ten jest największy w królestwie niebios;",
+      "sourceRefs": [
+        "orig.MAT.18.4"
+      ]
+    },
+    {
+      "id": "MAT.18.5",
+      "number": 5,
+      "text": "a kto przyjmie jedno takie dziecko w moim imieniu, Mnie przyjmuje.",
+      "sourceRefs": [
+        "orig.MAT.18.5"
+      ]
+    },
+    {
+      "id": "MAT.18.6",
+      "number": 6,
+      "text": "Kto zaś zgorszy jednego z tych małych, którzy wierzą we Mnie, temu lepiej byłoby zawiesić kamień młyński na szyi i utonąć w głębinie morza.",
+      "sourceRefs": [
+        "orig.MAT.18.6"
+      ]
+    },
+    {
+      "id": "MAT.18.7",
+      "number": 7,
+      "text": "Biada światu z powodu zgorszeń; zgorszenia bowiem muszą przyjść, lecz biada człowiekowi, przez którego zgorszenie przychodzi.",
+      "sourceRefs": [
+        "orig.MAT.18.7"
+      ]
+    },
+    {
+      "id": "MAT.18.8",
+      "number": 8,
+      "text": "Jeśli zaś twoja ręka albo twoja noga cię gorszy, odetnij ją i odrzuć od siebie; lepiej ci wejść do życia kalekim albo chromym, niż mając dwie ręce albo dwie nogi, zostać wrzuconym w ogień wieczny.",
+      "sourceRefs": [
+        "orig.MAT.18.8"
+      ]
+    },
+    {
+      "id": "MAT.18.9",
+      "number": 9,
+      "text": "A jeśli twoje oko cię gorszy, wyłup je i odrzuć od siebie; lepiej ci z jednym okiem wejść do życia, niż mając dwoje oczu, zostać wrzuconym do Gehenny ognia.",
+      "sourceRefs": [
+        "orig.MAT.18.9"
+      ]
+    },
+    {
+      "id": "MAT.18.10",
+      "number": 10,
+      "text": "Uważajcie, abyście nie gardzili jednym z tych małych; mówię bowiem wam, że ich aniołowie w niebiosach zawsze widzą oblicze mojego Ojca, który jest w niebiosach.",
+      "sourceRefs": [
+        "orig.MAT.18.10"
+      ]
+    },
+    {
+      "id": "MAT.18.12",
+      "number": 12,
+      "text": "Jak wam się zdaje? Jeśli człowiek ma sto owiec i jedna z nich zabłądzi, czyż nie zostawi dziewięćdziesięciu dziewięciu na górach i nie pójdzie szukać zabłąkanej?",
+      "sourceRefs": [
+        "orig.MAT.18.12"
+      ]
+    },
+    {
+      "id": "MAT.18.13",
+      "number": 13,
+      "text": "A jeśli zdarzy mu się ją znaleźć, zaprawdę mówię wam, że raduje się nią bardziej niż dziewięćdziesięcioma dziewięcioma, które nie zabłądziły.",
+      "sourceRefs": [
+        "orig.MAT.18.13"
+      ]
+    },
+    {
+      "id": "MAT.18.14",
+      "number": 14,
+      "text": "Tak nie jest wolą waszego Ojca, który jest w niebiosach, aby zginął jeden z tych małych.",
+      "sourceRefs": [
+        "orig.MAT.18.14"
+      ]
+    },
+    {
+      "id": "MAT.18.15",
+      "number": 15,
+      "text": "Jeśli zaś twój brat zgrzeszy przeciw tobie, idź i upomnij go między tobą a nim samym. Jeśli cię posłucha, pozyskałeś swojego brata;",
+      "sourceRefs": [
+        "orig.MAT.18.15"
+      ]
+    },
+    {
+      "id": "MAT.18.16",
+      "number": 16,
+      "text": "jeśli zaś nie posłucha, weź ze sobą jeszcze jednego albo dwóch, aby na ustach dwóch albo trzech świadków opierała się każda sprawa;",
+      "sourceRefs": [
+        "orig.MAT.18.16"
+      ]
+    },
+    {
+      "id": "MAT.18.17",
+      "number": 17,
+      "text": "jeśli zaś ich nie posłucha, powiedz wspólnocie; jeśli zaś i wspólnoty nie posłucha, niech ci będzie jak poganin i celnik.",
+      "sourceRefs": [
+        "orig.MAT.18.17"
+      ]
+    },
+    {
+      "id": "MAT.18.18",
+      "number": 18,
+      "text": "Zaprawdę mówię wam: cokolwiek zwiążecie na ziemi, będzie związane w niebie, a cokolwiek rozwiążecie na ziemi, będzie rozwiązane w niebie.",
+      "sourceRefs": [
+        "orig.MAT.18.18"
+      ]
+    },
+    {
+      "id": "MAT.18.19",
+      "number": 19,
+      "text": "Znowu zaprawdę mówię wam, że jeśli dwóch z was na ziemi zgodnie poprosi o jakąkolwiek rzecz, stanie się im to od mojego Ojca, który jest w niebiosach.",
+      "sourceRefs": [
+        "orig.MAT.18.19"
+      ]
+    },
+    {
+      "id": "MAT.18.20",
+      "number": 20,
+      "text": "Bo gdzie są dwaj albo trzej zgromadzeni w moje imię, tam jestem pośród nich.",
+      "sourceRefs": [
+        "orig.MAT.18.20"
+      ]
+    },
+    {
+      "id": "MAT.18.21",
+      "number": 21,
+      "text": "Wtedy Piotr, przystąpiwszy do Niego, rzekł: Panie, ile razy mój brat zgrzeszy przeciw mnie, a ja mu przebaczę? Czy aż siedem razy?",
+      "sourceRefs": [
+        "orig.MAT.18.21"
+      ]
+    },
+    {
+      "id": "MAT.18.22",
+      "number": 22,
+      "text": "Jezus mówi mu: Nie mówię ci: aż siedem razy, lecz aż siedemdziesiąt siedem razy.",
+      "sourceRefs": [
+        "orig.MAT.18.22"
+      ]
+    },
+    {
+      "id": "MAT.18.23",
+      "number": 23,
+      "text": "Dlatego królestwo niebios upodobniło się do człowieka króla, który chciał rozliczyć się ze swoimi sługami.",
+      "sourceRefs": [
+        "orig.MAT.18.23"
+      ]
+    },
+    {
+      "id": "MAT.18.24",
+      "number": 24,
+      "text": "A gdy zaczął się rozliczać, przyprowadzono mu jednego dłużnika dziesięciu tysięcy talentów.",
+      "sourceRefs": [
+        "orig.MAT.18.24"
+      ]
+    },
+    {
+      "id": "MAT.18.25",
+      "number": 25,
+      "text": "A gdy nie miał z czego oddać, pan kazał go sprzedać wraz z żoną, dziećmi i wszystkim, co ma, i oddać dług.",
+      "sourceRefs": [
+        "orig.MAT.18.25"
+      ]
+    },
+    {
+      "id": "MAT.18.26",
+      "number": 26,
+      "text": "Sługa więc, upadłszy, oddał mu pokłon, mówiąc: Bądź cierpliwy wobec mnie, a wszystko ci oddam.",
+      "sourceRefs": [
+        "orig.MAT.18.26"
+      ]
+    },
+    {
+      "id": "MAT.18.27",
+      "number": 27,
+      "text": "A pan tego sługi, ulitowawszy się, uwolnił go i darował mu dług.",
+      "sourceRefs": [
+        "orig.MAT.18.27"
+      ]
+    },
+    {
+      "id": "MAT.18.28",
+      "number": 28,
+      "text": "A ten sługa, wyszedłszy, znalazł jednego ze swoich współsług, który był mu winien sto denarów, i chwyciwszy go, dusił, mówiąc: Oddaj, coś winien.",
+      "sourceRefs": [
+        "orig.MAT.18.28"
+      ]
+    },
+    {
+      "id": "MAT.18.29",
+      "number": 29,
+      "text": "Współsługa więc, upadłszy, prosił go, mówiąc: Bądź cierpliwy wobec mnie, a oddam ci.",
+      "sourceRefs": [
+        "orig.MAT.18.29"
+      ]
+    },
+    {
+      "id": "MAT.18.30",
+      "number": 30,
+      "text": "On zaś nie chciał, lecz odszedł i wtrącił go do więzienia, aż odda dług.",
+      "sourceRefs": [
+        "orig.MAT.18.30"
+      ]
+    },
+    {
+      "id": "MAT.18.31",
+      "number": 31,
+      "text": "A jego współsłudzy, widząc, co się stało, bardzo się zasmucili i przyszedłszy, opowiedzieli swojemu panu wszystko, co się stało.",
+      "sourceRefs": [
+        "orig.MAT.18.31"
+      ]
+    },
+    {
+      "id": "MAT.18.32",
+      "number": 32,
+      "text": "Wtedy jego pan, przywoławszy go, mówi mu: Sługo zły, cały ów dług darowałem ci, bo mnie prosiłeś;",
+      "sourceRefs": [
+        "orig.MAT.18.32"
+      ]
+    },
+    {
+      "id": "MAT.18.33",
+      "number": 33,
+      "text": "czyż i ty nie powinieneś był zmiłować się nad swoim współsługą, jak i ja zmiłowałem się nad tobą?",
+      "sourceRefs": [
+        "orig.MAT.18.33"
+      ]
+    },
+    {
+      "id": "MAT.18.34",
+      "number": 34,
+      "text": "A jego pan, rozgniewawszy się, wydał go oprawcom, aż odda cały dług.",
+      "sourceRefs": [
+        "orig.MAT.18.34"
+      ]
+    },
+    {
+      "id": "MAT.18.35",
+      "number": 35,
+      "text": "Tak i mój Ojciec niebieski uczyni wam, jeśli każdy z was nie przebaczy swojemu bratu z waszych serc.",
+      "sourceRefs": [
+        "orig.MAT.18.35"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.MAT.18.1",
+      "verseNumber": 1,
+      "text": "Ἐν ἐκείνῃ τῇ ὥρᾳ προσῆλθον οἱ μαθηταὶ τῷ Ἰησοῦ λέγοντες· Τίς ἄρα μείζων ἐστὶν ἐν τῇ βασιλείᾳ τῶν οὐρανῶν; en ekeinē tē hōra prosēlthon hoi mathētai tō iēsou legontes· tis ara meizōn estin en tē basileia tōn ouranōn; Lematy: ἐν, ἐκεῖνος, ὁ, ὥρα, προσέρχομαι, ὁ, μαθητής, ὁ, Ἰησοῦς, λέγω, τίς, ἄρα, μέγας, εἰμί, ἐν, ὁ, βασιλεία, ὁ, οὐρανός."
+    },
+    {
+      "id": "orig.MAT.18.2",
+      "verseNumber": 2,
+      "text": "καὶ ⸀προσκαλεσάμενος παιδίον ἔστησεν αὐτὸ ἐν μέσῳ αὐτῶν kai proskalesamenos paidion estēsen auto en mesō autōn Lematy: καί, προσκαλέομαι, παιδίον, ἵστημι, αὐτός, ἐν, μέσος, αὐτός."
+    },
+    {
+      "id": "orig.MAT.18.3",
+      "verseNumber": 3,
+      "text": "καὶ εἶπεν· Ἀμὴν λέγω ὑμῖν, ἐὰν μὴ στραφῆτε καὶ γένησθε ὡς τὰ παιδία, οὐ μὴ εἰσέλθητε εἰς τὴν βασιλείαν τῶν οὐρανῶν. kai eipen· amēn legō hymin, ean mē straphēte kai genēsthe hōs ta paidia, ou mē eiselthēte eis tēn basileian tōn ouranōn. Lematy: καί, λέγω, ἀμήν, λέγω, σύ, ἐάν, μή, στρέφω, καί, γίνομαι, ὡς, ὁ, παιδίον, οὐ, μή, εἰσέρχομαι, εἰς, ὁ, βασιλεία, ὁ, οὐρανός."
+    },
+    {
+      "id": "orig.MAT.18.4",
+      "verseNumber": 4,
+      "text": "ὅστις οὖν ταπεινώσει ἑαυτὸν ὡς τὸ παιδίον τοῦτο, οὗτός ἐστιν ὁ μείζων ἐν τῇ βασιλείᾳ τῶν οὐρανῶν· hostis oun tapeinōsei heauton hōs to paidion touto, houtos estin ho meizōn en tē basileia tōn ouranōn· Lematy: ὅστις, οὖν, ταπεινόω, ἑαυτοῦ, ὡς, ὁ, παιδίον, οὗτος, οὗτος, εἰμί, ὁ, μέγας, ἐν, ὁ, βασιλεία, ὁ, οὐρανός."
+    },
+    {
+      "id": "orig.MAT.18.5",
+      "verseNumber": 5,
+      "text": "καὶ ὃς ⸀ἐὰν δέξηται ⸂ἓν παιδίον τοιοῦτο⸃ ἐπὶ τῷ ὀνόματί μου, ἐμὲ δέχεται. kai hos ean dexētai hen paidion toiouto epi tō onomati mou, eme dechetai. Lematy: καί, ὅς, ἐάν, δέχομαι, εἷς, παιδίον, τοιοῦτος, ἐπί, ὁ, ὄνομα, ἐγώ, ἐγώ, δέχομαι."
+    },
+    {
+      "id": "orig.MAT.18.6",
+      "verseNumber": 6,
+      "text": "Ὃς δ’ ἂν σκανδαλίσῃ ἕνα τῶν μικρῶν τούτων τῶν πιστευόντων εἰς ἐμέ, συμφέρει αὐτῷ ἵνα κρεμασθῇ μύλος ὀνικὸς ⸀εἰς τὸν τράχηλον αὐτοῦ καὶ καταποντισθῇ ἐν τῷ πελάγει τῆς θαλάσσης. hos d’ an skandalisē hena tōn mikrōn toutōn tōn pisteuontōn eis eme, sympherei autō hina kremasthē mylos onikos eis ton trachēlon autou kai katapontisthē en tō pelagei tēs thalassēs. Lematy: ὅς, δέ, ἄν, σκανδαλίζω, εἷς, ὁ, μικρός, οὗτος, ὁ, πιστεύω, εἰς, ἐγώ, συμφέρω, αὐτός, ἵνα, κρεμάννυμι, μύλος, ὀνικός, εἰς, ὁ, τράχηλος, αὐτός, καί, καταποντίζομαι, ἐν, ὁ, πέλαγος, ὁ, θάλασσα."
+    },
+    {
+      "id": "orig.MAT.18.7",
+      "verseNumber": 7,
+      "text": "οὐαὶ τῷ κόσμῳ ἀπὸ τῶν σκανδάλων· ἀνάγκη ⸀γὰρ ἐλθεῖν τὰ σκάνδαλα, πλὴν οὐαὶ τῷ ⸀ἀνθρώπῳ δι’ οὗ τὸ σκάνδαλον ἔρχεται. ouai tō kosmō apo tōn skandalōn· anankē gar elthein ta skandala, plēn ouai tō anthrōpō di’ hou to skandalon erchetai. Lematy: οὐαί, ὁ, κόσμος, ἀπό, ὁ, σκάνδαλον, ἀνάγκη, γάρ, ἔρχομαι, ὁ, σκάνδαλον, πλήν, οὐαί, ὁ, ἄνθρωπος, διά, ὅς, ὁ, σκάνδαλον, ἔρχομαι."
+    },
+    {
+      "id": "orig.MAT.18.8",
+      "verseNumber": 8,
+      "text": "Εἰ δὲ ἡ χείρ σου ἢ ὁ πούς σου σκανδαλίζει σε, ἔκκοψον ⸀αὐτὸν καὶ βάλε ἀπὸ σοῦ· καλόν σοί ἐστιν εἰσελθεῖν εἰς τὴν ζωὴν ⸂κυλλὸν ἢ χωλόν⸃, ἢ δύο χεῖρας ἢ δύο πόδας ἔχοντα βληθῆναι εἰς τὸ πῦρ τὸ αἰώνιον. ei de hē cheir sou ē ho pous sou skandalizei se, ekkopson auton kai bale apo sou· kalon soi estin eiselthein eis tēn zōēn kyllon ē chōlon, ē dyo cheiras ē dyo podas echonta blēthēnai eis to pyr to aiōnion. Lematy: εἰ, δέ, ὁ, χείρ, σύ, ἤ, ὁ, πούς, σύ, σκανδαλίζω, σύ, ἐκκόπτω, αὐτός, καί, βάλλω, ἀπό, σύ, καλός, σύ, εἰμί, εἰσέρχομαι, εἰς, ὁ, ζωή, κυλλός, ἤ, χωλός, ἤ, δύο, χείρ, ἤ, δύο, πούς, ἔχω, βάλλω, εἰς, ὁ, πῦρ, ὁ, αἰώνιος."
+    },
+    {
+      "id": "orig.MAT.18.9",
+      "verseNumber": 9,
+      "text": "καὶ εἰ ὁ ὀφθαλμός σου σκανδαλίζει σε, ἔξελε αὐτὸν καὶ βάλε ἀπὸ σοῦ· καλόν σοί ἐστιν μονόφθαλμον εἰς τὴν ζωὴν εἰσελθεῖν, ἢ δύο ὀφθαλμοὺς ἔχοντα βληθῆναι εἰς τὴν γέενναν τοῦ πυρός. kai ei ho ophthalmos sou skandalizei se, exele auton kai bale apo sou· kalon soi estin monophthalmon eis tēn zōēn eiselthein, ē dyo ophthalmous echonta blēthēnai eis tēn geennan tou pyros. Lematy: καί, εἰ, ὁ, ὀφθαλμός, σύ, σκανδαλίζω, σύ, ἐξαιρέω, αὐτός, καί, βάλλω, ἀπό, σύ, καλός, σύ, εἰμί, μονόφθαλμος, εἰς, ὁ, ζωή, εἰσέρχομαι, ἤ, δύο, ὀφθαλμός, ἔχω, βάλλω, εἰς, ὁ, γέεννα, ὁ, πῦρ."
+    },
+    {
+      "id": "orig.MAT.18.10",
+      "verseNumber": 10,
+      "text": "Ὁρᾶτε μὴ καταφρονήσητε ἑνὸς τῶν μικρῶν τούτων, λέγω γὰρ ὑμῖν ὅτι οἱ ἄγγελοι αὐτῶν ἐν οὐρανοῖς διὰ παντὸς βλέπουσι τὸ πρόσωπον τοῦ πατρός μου τοῦ ἐν ⸀οὐρανοῖς. horate mē kataphronēsēte henos tōn mikrōn toutōn, legō gar hymin hoti hoi angeloi autōn en ouranois dia pantos blepousi to prosōpon tou patros mou tou en ouranois. Lematy: ὁράω, μή, καταφρονέω, εἷς, ὁ, μικρός, οὗτος, λέγω, γάρ, σύ, ὅτι, ὁ, ἄγγελος, αὐτός, ἐν, οὐρανός, διά, πᾶς, βλέπω, ὁ, πρόσωπον, ὁ, πατήρ, ἐγώ, ὁ, ἐν, οὐρανός."
+    },
+    {
+      "id": "orig.MAT.18.12",
+      "verseNumber": 12,
+      "text": "τί ὑμῖν δοκεῖ; ἐὰν γένηταί τινι ἀνθρώπῳ ἑκατὸν πρόβατα καὶ πλανηθῇ ἓν ἐξ αὐτῶν, οὐχὶ ⸀ἀφήσει τὰ ἐνενήκοντα ἐννέα ἐπὶ τὰ ὄρη ⸀καὶ πορευθεὶς ζητεῖ τὸ πλανώμενον; ti hymin dokei; ean genētai tini anthrōpō hekaton probata kai planēthē hen ex autōn, ouchi aphēsei ta enenēkonta ennea epi ta orē kai poreutheis zētei to planōmenon; Lematy: τίς, σύ, δοκέω, ἐάν, γίνομαι, τις, ἄνθρωπος, ἑκατόν, πρόβατον, καί, πλανάω, εἷς, ἐκ, αὐτός, οὐχί, ἀφίημι, ὁ, ἐνενήκοντα, ἐννέα, ἐπί, ὁ, ὄρος, καί, πορεύομαι, ζητέω, ὁ, πλανάω."
+    },
+    {
+      "id": "orig.MAT.18.13",
+      "verseNumber": 13,
+      "text": "καὶ ἐὰν γένηται εὑρεῖν αὐτό, ἀμὴν λέγω ὑμῖν ὅτι χαίρει ἐπ’ αὐτῷ μᾶλλον ἢ ἐπὶ τοῖς ἐνενήκοντα ἐννέα τοῖς μὴ πεπλανημένοις. kai ean genētai heurein auto, amēn legō hymin hoti chairei ep’ autō mallon ē epi tois enenēkonta ennea tois mē peplanēmenois. Lematy: καί, ἐάν, γίνομαι, εὑρίσκω, αὐτός, ἀμήν, λέγω, σύ, ὅτι, χαίρω, ἐπί, αὐτός, μᾶλλον, ἤ, ἐπί, ὁ, ἐνενήκοντα, ἐννέα, ὁ, μή, πλανάω."
+    },
+    {
+      "id": "orig.MAT.18.14",
+      "verseNumber": 14,
+      "text": "οὕτως οὐκ ἔστιν θέλημα ⸀ἔμπροσθεν τοῦ πατρὸς ⸀ὑμῶν τοῦ ἐν οὐρανοῖς ἵνα ἀπόληται ⸀ἓν τῶν μικρῶν τούτων. houtōs ouk estin thelēma emprosthen tou patros hymōn tou en ouranois hina apolētai hen tōn mikrōn toutōn. Lematy: οὕτω(ς), οὐ, εἰμί, θέλημα, ἔμπροσθεν, ὁ, πατήρ, σύ, ὁ, ἐν, οὐρανός, ἵνα, ἀπόλλυμι, εἷς, ὁ, μικρός, οὗτος."
+    },
+    {
+      "id": "orig.MAT.18.15",
+      "verseNumber": 15,
+      "text": "Ἐὰν δὲ ἁμαρτήσῃ ⸂εἰς σὲ⸃ ὁ ἀδελφός σου, ⸀ὕπαγε ἔλεγξον αὐτὸν μεταξὺ σοῦ καὶ αὐτοῦ μόνου. ἐάν σου ἀκούσῃ, ἐκέρδησας τὸν ἀδελφόν σου· ean de hamartēsē eis se ho adelphos sou, hypage elegxon auton metaxy sou kai autou monou. ean sou akousē, ekerdēsas ton adelphon sou· Lematy: ἐάν, δέ, ἁμαρτάνω, εἰς, σύ, ὁ, ἀδελφός, σύ, ὑπάγω, ἐλέγχω, αὐτός, μεταξύ, σύ, καί, αὐτός, μόνος, ἐάν, σύ, ἀκούω, κερδαίνω, ὁ, ἀδελφός, σύ."
+    },
+    {
+      "id": "orig.MAT.18.16",
+      "verseNumber": 16,
+      "text": "ἐὰν δὲ μὴ ἀκούσῃ, παράλαβε μετὰ σοῦ ἔτι ἕνα ἢ δύο, ἵνα ἐπὶ στόματος δύο μαρτύρων ἢ τριῶν σταθῇ πᾶν ῥῆμα· ean de mē akousē, paralabe meta sou eti hena ē dyo, hina epi stomatos dyo martyrōn ē triōn stathē pan rhēma· Lematy: ἐάν, δέ, μή, ἀκούω, παραλαμβάνω, μετά, σύ, ἔτι, εἷς, ἤ, δύο, ἵνα, ἐπί, στόμα, δύο, μάρτυς, ἤ, τρεῖς, ἵστημι, πᾶς, ῥῆμα."
+    },
+    {
+      "id": "orig.MAT.18.17",
+      "verseNumber": 17,
+      "text": "ἐὰν δὲ παρακούσῃ αὐτῶν, εἰπὸν τῇ ἐκκλησίᾳ· ἐὰν δὲ καὶ τῆς ἐκκλησίας παρακούσῃ, ἔστω σοι ὥσπερ ὁ ἐθνικὸς καὶ ὁ τελώνης. ean de parakousē autōn, eipon tē ekklēsia· ean de kai tēs ekklēsias parakousē, estō soi hōsper ho ethnikos kai ho telōnēs. Lematy: ἐάν, δέ, παρακούω, αὐτός, λέγω, ὁ, ἐκκλησία, ἐάν, δέ, καί, ὁ, ἐκκλησία, παρακούω, εἰμί, σύ, ὥσπερ, ὁ, ἐθνικός, καί, ὁ, τελώνης."
+    },
+    {
+      "id": "orig.MAT.18.18",
+      "verseNumber": 18,
+      "text": "ἀμὴν λέγω ὑμῖν, ὅσα ⸀ἐὰν δήσητε ἐπὶ τῆς γῆς ἔσται δεδεμένα ⸀ἐν οὐρανῷ καὶ ὅσα ἐὰν λύσητε ἐπὶ τῆς γῆς ἔσται λελυμένα ⸁ἐν οὐρανῷ. amēn legō hymin, hosa ean dēsēte epi tēs gēs estai dedemena en ouranō kai hosa ean lysēte epi tēs gēs estai lelymena en ouranō. Lematy: ἀμήν, λέγω, σύ, ὅσος, ἐάν, δέω, ἐπί, ὁ, γῆ, εἰμί, δέω, ἐν, οὐρανός, καί, ὅσος, ἐάν, λύω, ἐπί, ὁ, γῆ, εἰμί, λύω, ἐν, οὐρανός."
+    },
+    {
+      "id": "orig.MAT.18.19",
+      "verseNumber": 19,
+      "text": "Πάλιν ⸀ἀμὴν λέγω ὑμῖν ὅτι ἐὰν δύο ⸂συμφωνήσωσιν ἐξ ὑμῶν⸃ ἐπὶ τῆς γῆς περὶ παντὸς πράγματος οὗ ἐὰν αἰτήσωνται, γενήσεται αὐτοῖς παρὰ τοῦ πατρός μου τοῦ ἐν οὐρανοῖς. palin amēn legō hymin hoti ean dyo symphōnēsōsin ex hymōn epi tēs gēs peri pantos pragmatos hou ean aitēsōntai, genēsetai autois para tou patros mou tou en ouranois. Lematy: πάλιν, ἀμήν, λέγω, σύ, ὅτι, ἐάν, δύο, συμφωνέω, ἐκ, σύ, ἐπί, ὁ, γῆ, περί, πᾶς, πρᾶγμα, ὅς, ἐάν, αἰτέω, γίνομαι, αὐτός, παρά, ὁ, πατήρ, ἐγώ, ὁ, ἐν, οὐρανός."
+    },
+    {
+      "id": "orig.MAT.18.20",
+      "verseNumber": 20,
+      "text": "οὗ γάρ εἰσιν δύο ἢ τρεῖς συνηγμένοι εἰς τὸ ἐμὸν ὄνομα, ἐκεῖ εἰμι ἐν μέσῳ αὐτῶν. hou gar eisin dyo ē treis synēgmenoi eis to emon onoma, ekei eimi en mesō autōn. Lematy: οὗ, γάρ, εἰμί, δύο, ἤ, τρεῖς, συνάγω, εἰς, ὁ, ἐμός, ὄνομα, ἐκεῖ, εἰμί, ἐν, μέσος, αὐτός."
+    },
+    {
+      "id": "orig.MAT.18.21",
+      "verseNumber": 21,
+      "text": "Τότε προσελθὼν ⸂αὐτῷ ὁ Πέτρος εἶπεν⸃· Κύριε, ποσάκις ἁμαρτήσει εἰς ἐμὲ ὁ ἀδελφός μου καὶ ἀφήσω αὐτῷ; ἕως ἑπτάκις; tote proselthōn autō ho petros eipen· kyrie, posakis hamartēsei eis eme ho adelphos mou kai aphēsō autō; heōs heptakis; Lematy: τότε, προσέρχομαι, αὐτός, ὁ, Πέτρος, λέγω, κύριος, ποσάκις, ἁμαρτάνω, εἰς, ἐγώ, ὁ, ἀδελφός, ἐγώ, καί, ἀφίημι, αὐτός, ἕως, ἑπτάκις."
+    },
+    {
+      "id": "orig.MAT.18.22",
+      "verseNumber": 22,
+      "text": "λέγει αὐτῷ ὁ Ἰησοῦς· Οὐ λέγω σοι ἕως ἑπτάκις ἀλλὰ ἕως ἑβδομηκοντάκις ἑπτά. legei autō ho iēsous· ou legō soi heōs heptakis alla heōs hebdomēkontakis hepta. Lematy: λέγω, αὐτός, ὁ, Ἰησοῦς, οὐ, λέγω, σύ, ἕως, ἑπτάκις, ἀλλά, ἕως, ἑβδομηκοντάκις, ἑπτά."
+    },
+    {
+      "id": "orig.MAT.18.23",
+      "verseNumber": 23,
+      "text": "Διὰ τοῦτο ὡμοιώθη ἡ βασιλεία τῶν οὐρανῶν ἀνθρώπῳ βασιλεῖ ὃς ἠθέλησεν συνᾶραι λόγον μετὰ τῶν δούλων αὐτοῦ· dia touto hōmoiōthē hē basileia tōn ouranōn anthrōpō basilei hos ēthelēsen synarai logon meta tōn doulōn autou· Lematy: διά, οὗτος, ὁμοιόω, ὁ, βασιλεία, ὁ, οὐρανός, ἄνθρωπος, βασιλεύς, ὅς, θέλω, συναίρω, λόγος, μετά, ὁ, δοῦλος, αὐτός."
+    },
+    {
+      "id": "orig.MAT.18.24",
+      "verseNumber": 24,
+      "text": "ἀρξαμένου δὲ αὐτοῦ συναίρειν ⸀προσηνέχθη ⸂αὐτῷ εἷς⸃ ὀφειλέτης μυρίων ταλάντων. arxamenou de autou synairein prosēnechthē autō heis opheiletēs myriōn talantōn. Lematy: ἄρχω, δέ, αὐτός, συναίρω, προσφέρω, αὐτός, εἷς, ὀφειλέτης, μύριοι, τάλαντον."
+    },
+    {
+      "id": "orig.MAT.18.25",
+      "verseNumber": 25,
+      "text": "μὴ ἔχοντος δὲ αὐτοῦ ἀποδοῦναι ἐκέλευσεν αὐτὸν ὁ ⸀κύριος πραθῆναι καὶ τὴν ⸀γυναῖκα καὶ τὰ τέκνα καὶ πάντα ὅσα ⸀ἔχει καὶ ἀποδοθῆναι. mē echontos de autou apodounai ekeleusen auton ho kyrios prathēnai kai tēn gynaika kai ta tekna kai panta hosa echei kai apodothēnai. Lematy: μή, ἔχω, δέ, αὐτός, ἀποδίδωμι, κελεύω, αὐτός, ὁ, κύριος, πιπράσκω, καί, ὁ, γυνή, καί, ὁ, τέκνον, καί, πᾶς, ὅσος, ἔχω, καί, ἀποδίδωμι."
+    },
+    {
+      "id": "orig.MAT.18.26",
+      "verseNumber": 26,
+      "text": "πεσὼν οὖν ὁ δοῦλος προσεκύνει αὐτῷ λέγων· ⸀Μακροθύμησον ἐπ’ ⸀ἐμοί, καὶ πάντα ⸂ἀποδώσω σοι⸃. pesōn oun ho doulos prosekynei autō legōn· makrothymēson ep’ emoi, kai panta apodōsō soi. Lematy: πίπτω, οὖν, ὁ, δοῦλος, προσκυνέω, αὐτός, λέγω, μακροθυμέω, ἐπί, ἐγώ, καί, πᾶς, ἀποδίδωμι, σύ."
+    },
+    {
+      "id": "orig.MAT.18.27",
+      "verseNumber": 27,
+      "text": "σπλαγχνισθεὶς δὲ ὁ κύριος τοῦ δούλου ἐκείνου ἀπέλυσεν αὐτόν, καὶ τὸ δάνειον ἀφῆκεν αὐτῷ. splanchnistheis de ho kyrios tou doulou ekeinou apelysen auton, kai to daneion aphēken autō. Lematy: σπλαγχνίζομαι, δέ, ὁ, κύριος, ὁ, δοῦλος, ἐκεῖνος, ἀπολύω, αὐτός, καί, ὁ, δάνειον, ἀφίημι, αὐτός."
+    },
+    {
+      "id": "orig.MAT.18.28",
+      "verseNumber": 28,
+      "text": "ἐξελθὼν δὲ ὁ δοῦλος ἐκεῖνος εὗρεν ἕνα τῶν συνδούλων αὐτοῦ ὃς ὤφειλεν αὐτῷ ἑκατὸν δηνάρια, καὶ κρατήσας αὐτὸν ἔπνιγεν λέγων· ⸀Ἀπόδος εἴ τι ὀφείλεις. exelthōn de ho doulos ekeinos heuren hena tōn syndoulōn autou hos ōpheilen autō hekaton dēnaria, kai kratēsas auton epnigen legōn· apodos ei ti opheileis. Lematy: ἐξέρχομαι, δέ, ὁ, δοῦλος, ἐκεῖνος, εὑρίσκω, εἷς, ὁ, σύνδουλος, αὐτός, ὅς, ὀφείλω, αὐτός, ἑκατόν, δηνάριον, καί, κρατέω, αὐτός, πνίγω, λέγω, ἀποδίδωμι, εἰ, τις, ὀφείλω."
+    },
+    {
+      "id": "orig.MAT.18.29",
+      "verseNumber": 29,
+      "text": "πεσὼν οὖν ὁ σύνδουλος ⸀αὐτοῦ παρεκάλει αὐτὸν λέγων· Μακροθύμησον ἐπ’ ⸀ἐμοί, καὶ ἀποδώσω σοι. pesōn oun ho syndoulos autou parekalei auton legōn· makrothymēson ep’ emoi, kai apodōsō soi. Lematy: πίπτω, οὖν, ὁ, σύνδουλος, αὐτός, παρακαλέω, αὐτός, λέγω, μακροθυμέω, ἐπί, ἐγώ, καί, ἀποδίδωμι, σύ."
+    },
+    {
+      "id": "orig.MAT.18.30",
+      "verseNumber": 30,
+      "text": "ὁ δὲ οὐκ ἤθελεν, ἀλλὰ ἀπελθὼν ἔβαλεν αὐτὸν εἰς φυλακὴν ἕως ⸀οὗ ἀποδῷ τὸ ὀφειλόμενον. ho de ouk ēthelen, alla apelthōn ebalen auton eis phylakēn heōs hou apodō to opheilomenon. Lematy: ὁ, δέ, οὐ, θέλω, ἀλλά, ἀπέρχομαι, βάλλω, αὐτός, εἰς, φυλακή, ἕως, ὅς, ἀποδίδωμι, ὁ, ὀφείλω."
+    },
+    {
+      "id": "orig.MAT.18.31",
+      "verseNumber": 31,
+      "text": "ἰδόντες ⸀οὖν οἱ σύνδουλοι αὐτοῦ τὰ γενόμενα ἐλυπήθησαν σφόδρα, καὶ ἐλθόντες διεσάφησαν τῷ κυρίῳ ἑαυτῶν πάντα τὰ γενόμενα. idontes oun hoi syndouloi autou ta genomena elypēthēsan sphodra, kai elthontes diesaphēsan tō kyriō heautōn panta ta genomena. Lematy: ὁράω, οὖν, ὁ, σύνδουλος, αὐτός, ὁ, γίνομαι, λυπέω, σφόδρα, καί, ἔρχομαι, διασαφέω, ὁ, κύριος, ἑαυτοῦ, πᾶς, ὁ, γίνομαι."
+    },
+    {
+      "id": "orig.MAT.18.32",
+      "verseNumber": 32,
+      "text": "τότε προσκαλεσάμενος αὐτὸν ὁ κύριος αὐτοῦ λέγει αὐτῷ· Δοῦλε πονηρέ, πᾶσαν τὴν ὀφειλὴν ἐκείνην ἀφῆκά σοι, ἐπεὶ παρεκάλεσάς με· tote proskalesamenos auton ho kyrios autou legei autō· doule ponēre, pasan tēn opheilēn ekeinēn aphēka soi, epei parekalesas me· Lematy: τότε, προσκαλέομαι, αὐτός, ὁ, κύριος, αὐτός, λέγω, αὐτός, δοῦλος, πονηρός, πᾶς, ὁ, ὀφειλή, ἐκεῖνος, ἀφίημι, σύ, ἐπεί, παρακαλέω, ἐγώ."
+    },
+    {
+      "id": "orig.MAT.18.33",
+      "verseNumber": 33,
+      "text": "οὐκ ἔδει καὶ σὲ ἐλεῆσαι τὸν σύνδουλόν σου, ὡς κἀγὼ σὲ ἠλέησα; ouk edei kai se eleēsai ton syndoulon sou, hōs kagō se ēleēsa; Lematy: οὐ, δέω, καί, σύ, ἐλεάω, ὁ, σύνδουλος, σύ, ὡς, κἀγώ, σύ, ἐλεάω."
+    },
+    {
+      "id": "orig.MAT.18.34",
+      "verseNumber": 34,
+      "text": "καὶ ὀργισθεὶς ὁ κύριος αὐτοῦ παρέδωκεν αὐτὸν τοῖς βασανισταῖς ἕως οὗ ἀποδῷ πᾶν τὸ ⸀ὀφειλόμενον. kai orgistheis ho kyrios autou paredōken auton tois basanistais heōs hou apodō pan to opheilomenon. Lematy: καί, ὀργίζομαι, ὁ, κύριος, αὐτός, παραδίδωμι, αὐτός, ὁ, βασανιστής, ἕως, ὅς, ἀποδίδωμι, πᾶς, ὁ, ὀφείλω."
+    },
+    {
+      "id": "orig.MAT.18.35",
+      "verseNumber": 35,
+      "text": "Οὕτως καὶ ὁ πατήρ μου ὁ ⸀οὐράνιος ποιήσει ὑμῖν ἐὰν μὴ ἀφῆτε ἕκαστος τῷ ἀδελφῷ αὐτοῦ ἀπὸ τῶν καρδιῶν ⸀ὑμῶν. houtōs kai ho patēr mou ho ouranios poiēsei hymin ean mē aphēte hekastos tō adelphō autou apo tōn kardiōn hymōn. Lematy: οὕτω(ς), καί, ὁ, πατήρ, ἐγώ, ὁ, οὐράνιος, ποιέω, σύ, ἐάν, μή, ἀφίημι, ἕκαστος, ὁ, ἀδελφός, αὐτός, ἀπό, ὁ, καρδία, σύ."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.MAT.18.1",
+      "title": "Warstwa Głębia",
+      "text": "Dziecko pośród uczniów — wielkość przez uniżenie; przyjęcie dziecka w imieniu Jezusa jest przyjęciem Jego. Zgorszenie małych (σκανδαλίζω) — kamień młyński, odcięta ręka, wyłupione oko: ostrość zachowana bez łagodzenia i bez dosłownego nakazu okaleczania w Głębi jako doktryny; obraz ceny zgorszenia. Werset jedenasty nie występuje w SBLGNT; przekład idzie za podstawą tekstualną i nie dopisuje wersetu. Upomnienie brata — najpierw sam na sam, potem świadkowie, potem wspólnota (ἐκκλησία jak w rozdziale szesnastym); cel: pozyskać brata. Siedemdziesiąt siedem razy — ἑβδομηκοντάκις ἑπτά; karta decyzji poniżej. Dziesięć tysięcy talentów a sto denarów — dług nie do spłacenia przeciw drobnemu; przebaczenie z serca jako warunek w ustach Jezusa, bez łagodzenia końca przypowieści. Karty decyzji ἑβδομηκοντάκις ἑπτά (werset dwudziesty drugi). A) „siedemdziesiąt siedem razy” w brzmieniu przyjętym w Przekładzie (rekomenduję; tak czyta się grekę) czy B) „siedemdziesiąt razy siedem” (mocniejsza liczba, inna gramatyka)? Status: YELLOW. γέενναν τοῦ πυρός (werset dziewiąty). A) „Gehenny ognia” (rekomenduję; nazwa własna zachowana) czy B) „piekła ognistego” (zrozumiałe, lecz nazwa znika)? Status: YELLOW. βασανισταῖς (werset trzydziesty czwarty). A) „oprawcom” (rekomenduję) czy B) „katom” (mocniej)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli SBLGNT/MorphGNT, lokalny plik źródłowy 61-Mt-morphgnt.txt — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety greckie: 34; wersety Przekładu: 34; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.MAT.18.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Wielki jest ten, kto uniża się jak dziecko. Ojciec szuka jednej owcy, a sługa, któremu darowano wszystko, dusi współsługę za sto denarów. Rozdział łączy czułość do małych z ostrością wobec niemiłosierdzia. Pytania: Czy gardzę którymś z małych? Czy upominam brata, aby go pozyskać, czy aby wygrać? Komu nie przebaczyłem z serca? Gest na dziś: przebacz konkretnie jednej osobie i, jeśli trzeba, idź do niej najpierw sam na sam. Modlitwa: Ojcze niebieski, uczyń mnie małym jak dziecko i miłosiernym jak Ty. Naucz mnie przebaczać bratu z serca. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

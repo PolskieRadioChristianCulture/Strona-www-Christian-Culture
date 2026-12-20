@@ -1,0 +1,638 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 105",
+  "chapter": 105,
+  "chapterTitle": "Księga Psalmów — Rozdział 105",
+  "expectedVerseCount": 45,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/105/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Dziękujcie PANU, wzywajcie Jego imienia",
+      "startVerse": 1,
+      "endVerse": 45
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.105.1",
+      "number": 1,
+      "text": "Dziękujcie PANU, wzywajcie Jego imienia, głoście wśród ludów Jego dzieła.",
+      "sourceRefs": [
+        "orig.PSA.105.1"
+      ]
+    },
+    {
+      "id": "PSA.105.2",
+      "number": 2,
+      "text": "Śpiewajcie Mu, grajcie Mu, opowiadajcie o wszystkich Jego cudach.",
+      "sourceRefs": [
+        "orig.PSA.105.2"
+      ]
+    },
+    {
+      "id": "PSA.105.3",
+      "number": 3,
+      "text": "Chlubcie się Jego świętym imieniem; niech się raduje serce szukających PANA.",
+      "sourceRefs": [
+        "orig.PSA.105.3"
+      ]
+    },
+    {
+      "id": "PSA.105.4",
+      "number": 4,
+      "text": "Szukajcie PANA i Jego mocy, szukajcie zawsze Jego oblicza.",
+      "sourceRefs": [
+        "orig.PSA.105.4"
+      ]
+    },
+    {
+      "id": "PSA.105.5",
+      "number": 5,
+      "text": "Pamiętajcie o Jego cudach, których dokonał, o Jego znakach i wyrokach Jego ust,",
+      "sourceRefs": [
+        "orig.PSA.105.5"
+      ]
+    },
+    {
+      "id": "PSA.105.6",
+      "number": 6,
+      "text": "potomstwo Abrahama, Jego sługi, synowie Jakuba, Jego wybrańcy.",
+      "sourceRefs": [
+        "orig.PSA.105.6"
+      ]
+    },
+    {
+      "id": "PSA.105.7",
+      "number": 7,
+      "text": "On, PAN, jest naszym Bogiem; na całej ziemi Jego sądy.",
+      "sourceRefs": [
+        "orig.PSA.105.7"
+      ]
+    },
+    {
+      "id": "PSA.105.8",
+      "number": 8,
+      "text": "Pamięta na wieki o swoim przymierzu, o słowie, które nakazał tysiącu pokoleń,",
+      "sourceRefs": [
+        "orig.PSA.105.8"
+      ]
+    },
+    {
+      "id": "PSA.105.9",
+      "number": 9,
+      "text": "które zawarł z Abrahamem i o przysiędze danej Izaakowi.",
+      "sourceRefs": [
+        "orig.PSA.105.9"
+      ]
+    },
+    {
+      "id": "PSA.105.10",
+      "number": 10,
+      "text": "Ustanowił je Jakubowi jako prawo, Izraelowi jako przymierze wieczne,",
+      "sourceRefs": [
+        "orig.PSA.105.10"
+      ]
+    },
+    {
+      "id": "PSA.105.11",
+      "number": 11,
+      "text": "mówiąc: Tobie dam ziemię Kanaan jako dział waszego dziedzictwa.",
+      "sourceRefs": [
+        "orig.PSA.105.11"
+      ]
+    },
+    {
+      "id": "PSA.105.12",
+      "number": 12,
+      "text": "Gdy byli nieliczni, garstką i przybyszami w niej,",
+      "sourceRefs": [
+        "orig.PSA.105.12"
+      ]
+    },
+    {
+      "id": "PSA.105.13",
+      "number": 13,
+      "text": "i wędrowali od narodu do narodu, od królestwa do innego ludu,",
+      "sourceRefs": [
+        "orig.PSA.105.13"
+      ]
+    },
+    {
+      "id": "PSA.105.14",
+      "number": 14,
+      "text": "nie pozwolił nikomu ich uciskać i karcił z ich powodu królów:",
+      "sourceRefs": [
+        "orig.PSA.105.14"
+      ]
+    },
+    {
+      "id": "PSA.105.15",
+      "number": 15,
+      "text": "Nie dotykajcie moich pomazańców i moim prorokom nie czyńcie krzywdy.",
+      "sourceRefs": [
+        "orig.PSA.105.15"
+      ]
+    },
+    {
+      "id": "PSA.105.16",
+      "number": 16,
+      "text": "Przywołał głód na ziemię, złamał wszelką podporę chleba.",
+      "sourceRefs": [
+        "orig.PSA.105.16"
+      ]
+    },
+    {
+      "id": "PSA.105.17",
+      "number": 17,
+      "text": "Posłał przed nimi człowieka: Józefa sprzedano jako niewolnika.",
+      "sourceRefs": [
+        "orig.PSA.105.17"
+      ]
+    },
+    {
+      "id": "PSA.105.18",
+      "number": 18,
+      "text": "Skuli jego nogi kajdanami, jego szyja weszła w żelazo.",
+      "sourceRefs": [
+        "orig.PSA.105.18"
+      ]
+    },
+    {
+      "id": "PSA.105.19",
+      "number": 19,
+      "text": "Aż do czasu, gdy spełniło się jego słowo, słowo PANA go wypróbowało.",
+      "sourceRefs": [
+        "orig.PSA.105.19"
+      ]
+    },
+    {
+      "id": "PSA.105.20",
+      "number": 20,
+      "text": "Król posłał i uwolnił go, władca ludów wypuścił go na wolność.",
+      "sourceRefs": [
+        "orig.PSA.105.20"
+      ]
+    },
+    {
+      "id": "PSA.105.21",
+      "number": 21,
+      "text": "Ustanowił go panem swojego domu i władcą całego swojego majątku,",
+      "sourceRefs": [
+        "orig.PSA.105.21"
+      ]
+    },
+    {
+      "id": "PSA.105.22",
+      "number": 22,
+      "text": "aby wiązał jego książąt według swojej woli i uczył mądrości jego starców.",
+      "sourceRefs": [
+        "orig.PSA.105.22"
+      ]
+    },
+    {
+      "id": "PSA.105.23",
+      "number": 23,
+      "text": "I przyszedł Izrael do Egiptu, Jakub zamieszkał jako przybysz w ziemi Chama.",
+      "sourceRefs": [
+        "orig.PSA.105.23"
+      ]
+    },
+    {
+      "id": "PSA.105.24",
+      "number": 24,
+      "text": "Rozmnożył bardzo swój lud i uczynił go mocniejszym od jego przeciwników.",
+      "sourceRefs": [
+        "orig.PSA.105.24"
+      ]
+    },
+    {
+      "id": "PSA.105.25",
+      "number": 25,
+      "text": "Odmienił ich serce, by nienawidzili Jego ludu, by podstępnie postępowali z Jego sługami.",
+      "sourceRefs": [
+        "orig.PSA.105.25"
+      ]
+    },
+    {
+      "id": "PSA.105.26",
+      "number": 26,
+      "text": "Posłał Mojżesza, swojego sługę, Aarona, którego wybrał.",
+      "sourceRefs": [
+        "orig.PSA.105.26"
+      ]
+    },
+    {
+      "id": "PSA.105.27",
+      "number": 27,
+      "text": "Uczynili wśród nich Jego znaki i cuda w ziemi Chama.",
+      "sourceRefs": [
+        "orig.PSA.105.27"
+      ]
+    },
+    {
+      "id": "PSA.105.28",
+      "number": 28,
+      "text": "Posłał ciemność i sprowadził mrok; a nie sprzeciwili się Jego słowom.",
+      "sourceRefs": [
+        "orig.PSA.105.28"
+      ]
+    },
+    {
+      "id": "PSA.105.29",
+      "number": 29,
+      "text": "Zamienił ich wody w krew i uśmiercił ich ryby.",
+      "sourceRefs": [
+        "orig.PSA.105.29"
+      ]
+    },
+    {
+      "id": "PSA.105.30",
+      "number": 30,
+      "text": "Ich ziemia zaroiła się żabami aż w komnatach ich królów.",
+      "sourceRefs": [
+        "orig.PSA.105.30"
+      ]
+    },
+    {
+      "id": "PSA.105.31",
+      "number": 31,
+      "text": "Powiedział i przyszły muchy, komary w całej ich krainie.",
+      "sourceRefs": [
+        "orig.PSA.105.31"
+      ]
+    },
+    {
+      "id": "PSA.105.32",
+      "number": 32,
+      "text": "Dał im grad zamiast deszczu, ogień płomieni w ich ziemi.",
+      "sourceRefs": [
+        "orig.PSA.105.32"
+      ]
+    },
+    {
+      "id": "PSA.105.33",
+      "number": 33,
+      "text": "Pobił ich winorośle i figowce, połamał drzewa w ich krainie.",
+      "sourceRefs": [
+        "orig.PSA.105.33"
+      ]
+    },
+    {
+      "id": "PSA.105.34",
+      "number": 34,
+      "text": "Powiedział i przyszła szarańcza, larwy bez liczby,",
+      "sourceRefs": [
+        "orig.PSA.105.34"
+      ]
+    },
+    {
+      "id": "PSA.105.35",
+      "number": 35,
+      "text": "zjadły wszelką roślinę w ich ziemi, zjadły owoc ich gleby.",
+      "sourceRefs": [
+        "orig.PSA.105.35"
+      ]
+    },
+    {
+      "id": "PSA.105.36",
+      "number": 36,
+      "text": "Pobił wszystkich pierworodnych w ich ziemi, pierwociny całej ich siły.",
+      "sourceRefs": [
+        "orig.PSA.105.36"
+      ]
+    },
+    {
+      "id": "PSA.105.37",
+      "number": 37,
+      "text": "Wyprowadził ich ze srebrem i złotem, a w Jego plemionach nie było potykającego się.",
+      "sourceRefs": [
+        "orig.PSA.105.37"
+      ]
+    },
+    {
+      "id": "PSA.105.38",
+      "number": 38,
+      "text": "Egipt radował się, gdy wychodzili, bo padł na nich strach przed nimi.",
+      "sourceRefs": [
+        "orig.PSA.105.38"
+      ]
+    },
+    {
+      "id": "PSA.105.39",
+      "number": 39,
+      "text": "Rozpostarł obłok jako osłonę i ogień, by świecił nocą.",
+      "sourceRefs": [
+        "orig.PSA.105.39"
+      ]
+    },
+    {
+      "id": "PSA.105.40",
+      "number": 40,
+      "text": "Prosili i sprowadził przepiórki, chlebem z nieba nasycił ich.",
+      "sourceRefs": [
+        "orig.PSA.105.40"
+      ]
+    },
+    {
+      "id": "PSA.105.41",
+      "number": 41,
+      "text": "Otworzył skałę i popłynęły wody, płynęły po suchych miejscach jak rzeka.",
+      "sourceRefs": [
+        "orig.PSA.105.41"
+      ]
+    },
+    {
+      "id": "PSA.105.42",
+      "number": 42,
+      "text": "Bo pamiętał o swoim świętym słowie do Abrahama, swojego sługi.",
+      "sourceRefs": [
+        "orig.PSA.105.42"
+      ]
+    },
+    {
+      "id": "PSA.105.43",
+      "number": 43,
+      "text": "Wyprowadził swój lud w radości, swoich wybrańców wśród śpiewu.",
+      "sourceRefs": [
+        "orig.PSA.105.43"
+      ]
+    },
+    {
+      "id": "PSA.105.44",
+      "number": 44,
+      "text": "Dał im ziemie narodów, odziedziczyli trud ludów,",
+      "sourceRefs": [
+        "orig.PSA.105.44"
+      ]
+    },
+    {
+      "id": "PSA.105.45",
+      "number": 45,
+      "text": "aby strzegli Jego ustaw i zachowywali Jego prawa. Alleluja!",
+      "sourceRefs": [
+        "orig.PSA.105.45"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.105.1",
+      "verseNumber": 1,
+      "text": "הוֹדוּ לַיהוָה קִרְאוּ בִּשְׁמוֹ הוֹדִיעוּ בָעַמִּים עֲלִילוֹתָֽיו ׃ hôḏû laYHWH qir’û bišəmô hôḏi‘û ḇā‘amim ‘ălilôṯāyw. Lematy: הוֹדוּ (3034, „dziękować”); לַיהוָה (3068, „PAN (JHWH)”); קִרְאוּ (7121, „wołać”); בִּשְׁמוֹ (8034, „imię”); הוֹדִיעוּ (3045, „wiedzieć/poznać”); בָעַמִּים (5971, „lud”); עֲלִילוֹתָֽיו (5949)."
+    },
+    {
+      "id": "orig.PSA.105.2",
+      "verseNumber": 2,
+      "text": "שִֽׁירוּ לוֹ זַמְּרוּ לוֹ שִׂיחוּ בְּכָל נִפְלְאוֹתָֽיו ׃ širû lô zamərû lô śiḥû bəḵāl nip̄əl’ôṯāyw. Lematy: שִֽׁירוּ (7891, „śpiewać”); זַמְּרוּ (2167, „śpiewać psalm”); שִׂיחוּ (7878); בְּכָל (3605, „wszystko/cały”); נִפְלְאוֹתָֽיו (6381)."
+    },
+    {
+      "id": "orig.PSA.105.3",
+      "verseNumber": 3,
+      "text": "הִֽתְהַלְלוּ בְּשֵׁם קָדְשׁוֹ יִשְׂמַח לֵב מְבַקְשֵׁי יְהוָֽה ׃ hiṯəhaləlû bəšēm qāḏəšô yiśəmaḥ lēḇ məḇaqəšē YHWH. Lematy: הִֽתְהַלְלוּ (1984, „chwalić”); בְּשֵׁם (8034, „imię”); קָדְשׁוֹ (6944, „świętość”); יִשְׂמַח (8055, „radować się”); לֵב (3820, „serce”); מְבַקְשֵׁי (1245, „szukać”); יְהוָֽה (3068, „PAN (JHWH)”)."
+    },
+    {
+      "id": "orig.PSA.105.4",
+      "verseNumber": 4,
+      "text": "דִּרְשׁוּ יְהוָה וְעֻזּוֹ בַּקְּשׁוּ פָנָיו תָּמִֽיד ׃ dirəšû YHWH wə‘uzô baqəšû p̄ānāyw tāmiḏ. Lematy: דִּרְשׁוּ (1875, „szukać”); יְהוָה (3068, „PAN (JHWH)”); וְעֻזּוֹ (5797); בַּקְּשׁוּ (1245, „szukać”); פָנָיו (6440); תָּמִֽיד (8548)."
+    },
+    {
+      "id": "orig.PSA.105.5",
+      "verseNumber": 5,
+      "text": "זִכְרוּ נִפְלְאוֹתָיו אֲשֶׁר עָשָׂה מֹפְתָיו וּמִשְׁפְּטֵי פִֽיו ׃ ziḵərû nip̄əl’ôṯāyw ’ăšer ‘āśā mōp̄əṯāyw ûmišəpəṭē p̄iw. Lematy: זִכְרוּ (2142, „pamiętać”); נִפְלְאוֹתָיו (6381); אֲשֶׁר (834, „który”); עָשָׂה (6213, „czynić”); מֹפְתָיו (4159); וּמִשְׁפְּטֵי (4941, „prawo/sąd”); פִֽיו (6310, „usta”)."
+    },
+    {
+      "id": "orig.PSA.105.6",
+      "verseNumber": 6,
+      "text": "זֶרַע אַבְרָהָם עַבְדּוֹ בְּנֵי יַעֲקֹב בְּחִירָֽיו ׃ zera‘ ’aḇərāhām ‘aḇədô bənē ya‘ăqōḇ bəḥirāyw. Lematy: זֶרַע (2233, „potomstwo/nasienie”); אַבְרָהָם (85, „Abraham”); עַבְדּוֹ (5650, „sługa”); בְּנֵי (1121, „syn”); יַעֲקֹב (3290, „Jakub”); בְּחִירָֽיו (972)."
+    },
+    {
+      "id": "orig.PSA.105.7",
+      "verseNumber": 7,
+      "text": "הוּא יְהוָה אֱלֹהֵינוּ בְּכָל הָאָרֶץ מִשְׁפָּטָֽיו ׃ hû’ YHWH ’ĕlōhēnû bəḵāl hā’āreṣ mišəpāṭāyw. Lematy: הוּא (1931); יְהוָה (3068, „PAN (JHWH)”); אֱלֹהֵינוּ (430, „Bóg”); בְּכָל (3605, „wszystko/cały”); הָאָרֶץ (776, „ziemia”); מִשְׁפָּטָֽיו (4941, „prawo/sąd”)."
+    },
+    {
+      "id": "orig.PSA.105.8",
+      "verseNumber": 8,
+      "text": "זָכַר לְעוֹלָם בְּרִיתוֹ דָּבָר צִוָּה לְאֶלֶף דּֽוֹר ׃ zāḵar lə‘ôlām bəriṯô dāḇār ṣiwā l’elep̄ dôr. Lematy: זָכַר (2142, „pamiętać”); לְעוֹלָם (5769, „wiek/na wieki”); בְּרִיתוֹ (1285, „przymierze”); דָּבָר (1697, „słowo”); צִוָּה (6680); לְאֶלֶף (505); דּֽוֹר (1755, „pokolenie”)."
+    },
+    {
+      "id": "orig.PSA.105.9",
+      "verseNumber": 9,
+      "text": "אֲשֶׁר כָּרַת אֶת אַבְרָהָם וּשְׁבוּעָתוֹ לְיִשְׂחָֽק ׃ ’ăšer kāraṯ ’eṯ ’aḇərāhām ûšəḇû‘āṯô ləyiśəḥāq. Lematy: אֲשֶׁר (834, „który”); כָּרַת (3772); אֶת (854); אַבְרָהָם (85, „Abraham”); וּשְׁבוּעָתוֹ (7621); לְיִשְׂחָֽק (3446)."
+    },
+    {
+      "id": "orig.PSA.105.10",
+      "verseNumber": 10,
+      "text": "וַיַּֽעֲמִידֶהָ לְיַעֲקֹב לְחֹק לְיִשְׂרָאֵל בְּרִית עוֹלָֽם ׃ waya‘ămiḏehā ləya‘ăqōḇ ləḥōq ləyiśərā’ēl bəriṯ ‘ôlām. Lematy: וַיַּֽעֲמִידֶהָ (5975); לְיַעֲקֹב (3290, „Jakub”); לְחֹק (2706, „ustawa”); לְיִשְׂרָאֵל (3478, „Izrael”); בְּרִית (1285, „przymierze”); עוֹלָֽם (5769, „wiek/na wieki”)."
+    },
+    {
+      "id": "orig.PSA.105.11",
+      "verseNumber": 11,
+      "text": "לֵאמֹר לְךָ אֶתֵּן אֶת אֶֽרֶץ כְּנָעַן חֶבֶל נַחֲלַתְכֶֽם ׃ lē’mōr ləḵā ’etēn ’eṯ ’ereṣ kənā‘an ḥeḇel naḥălaṯəḵem. Lematy: לֵאמֹר (559, „powiedzieć”); אֶתֵּן (5414, „dać”); אֶֽרֶץ (776, „ziemia”); כְּנָעַן (3667); חֶבֶל (2256); נַחֲלַתְכֶֽם (5159)."
+    },
+    {
+      "id": "orig.PSA.105.12",
+      "verseNumber": 12,
+      "text": "בִּֽהְיוֹתָם מְתֵי מִסְפָּר כִּמְעַט וְגָרִים בָּֽהּ ׃ bihəyôṯām məṯē misəpār kimə‘aṭ wəgārim bāh. Lematy: בִּֽהְיוֹתָם (1961); מְתֵי (4962); מִסְפָּר (4557); כִּמְעַט (4592); וְגָרִים (1481)."
+    },
+    {
+      "id": "orig.PSA.105.13",
+      "verseNumber": 13,
+      "text": "וַֽיִּתְהַלְּכוּ מִגּוֹי אֶל גּוֹי מִמַּמְלָכָה אֶל עַם אַחֵֽר ׃ wayiṯəhaləḵû migôy ’el gôy mimaməlāḵā ’el ‘am ’aḥēr. Lematy: וַֽיִּתְהַלְּכוּ (1980); מִגּוֹי (1471, „naród”); אֶל (413, „do”); גּוֹי (1471, „naród”); מִמַּמְלָכָה (4467); אֶל (413, „do”); עַם (5971, „lud”); אַחֵֽר (312)."
+    },
+    {
+      "id": "orig.PSA.105.14",
+      "verseNumber": 14,
+      "text": "לֹֽא הִנִּיחַ אָדָם לְעָשְׁקָם וַיּוֹכַח עֲלֵיהֶם מְלָכִֽים ׃ lō’ hiniaḥ ’āḏām lə‘āšəqām wayôḵaḥ ‘ălēhem məlāḵim. Lematy: לֹֽא (3808, „nie”); הִנִּיחַ (3240); אָדָם (120, „człowiek”); לְעָשְׁקָם (6231); וַיּוֹכַח (3198); עֲלֵיהֶם (5921, „na/przeciw”); מְלָכִֽים (4428, „król”)."
+    },
+    {
+      "id": "orig.PSA.105.15",
+      "verseNumber": 15,
+      "text": "אַֽל תִּגְּעוּ בִמְשִׁיחָי וְלִנְבִיאַי אַל תָּרֵֽעוּ ׃ ’al tigə‘û ḇiməšiḥāy wəlinəḇi’ay ’al tārē‘û. Lematy: אַֽל (408); תִּגְּעוּ (5060); בִמְשִׁיחָי (4899); וְלִנְבִיאַי (5030); אַל (408); תָּרֵֽעוּ (7489)."
+    },
+    {
+      "id": "orig.PSA.105.16",
+      "verseNumber": 16,
+      "text": "וַיִּקְרָא רָעָב עַל הָאָרֶץ כָּֽל מַטֵּה לֶחֶם שָׁבָֽר ׃ wayiqərā’ rā‘āḇ ‘al hā’āreṣ kāl maṭē leḥem šāḇār. Lematy: וַיִּקְרָא (7121, „wołać”); רָעָב (7458); עַל (5921, „na/przeciw”); הָאָרֶץ (776, „ziemia”); כָּֽל (3605, „wszystko/cały”); מַטֵּה (4294); לֶחֶם (3899, „chleb”); שָׁבָֽר (7665)."
+    },
+    {
+      "id": "orig.PSA.105.17",
+      "verseNumber": 17,
+      "text": "שָׁלַח לִפְנֵיהֶם אִישׁ לְעֶבֶד נִמְכַּר יוֹסֵֽף ׃ šālaḥ lip̄ənēhem ’iš lə‘eḇeḏ niməkar yôsēp̄. Lematy: שָׁלַח (7971); לִפְנֵיהֶם (6440); אִישׁ (376, „mężczyzna/człowiek”); לְעֶבֶד (5650, „sługa”); נִמְכַּר (4376); יוֹסֵֽף (3130)."
+    },
+    {
+      "id": "orig.PSA.105.18",
+      "verseNumber": 18,
+      "text": "עִנּוּ בַכֶּבֶל רגליו רַגְלוֹ בַּרְזֶל בָּאָה נַפְשֽׁוֹ ׃ ‘inû ḇakeḇel rglyw ragəlô barəzel bā’ā nap̄əšô. Lematy: עִנּוּ (6031); בַכֶּבֶל (3525); רגליו (7272); רַגְלוֹ (7272); בַּרְזֶל (1270); בָּאָה (935, „przyjść”); נַפְשֽׁוֹ (5315, „dusza”)."
+    },
+    {
+      "id": "orig.PSA.105.19",
+      "verseNumber": 19,
+      "text": "עַד עֵת בֹּֽא דְבָרוֹ אִמְרַת יְהוָה צְרָפָֽתְהוּ ׃ ‘aḏ ‘ēṯ bō’ ḏəḇārô ’iməraṯ YHWH ṣərāp̄āṯəhû. Lematy: עַד (5704); עֵת (6256); בֹּֽא (935, „przyjść”); דְבָרוֹ (1697, „słowo”); אִמְרַת (565); יְהוָה (3068, „PAN (JHWH)”); צְרָפָֽתְהוּ (6884)."
+    },
+    {
+      "id": "orig.PSA.105.20",
+      "verseNumber": 20,
+      "text": "שָׁלַח מֶלֶךְ וַיַּתִּירֵהוּ מֹשֵׁל עַמִּים וַֽיְפַתְּחֵֽהוּ ׃ šālaḥ meleḵə wayatirēhû mōšēl ‘amim wayəp̄atəḥēhû. Lematy: שָׁלַח (7971); מֶלֶךְ (4428, „król”); וַיַּתִּירֵהוּ (5425); מֹשֵׁל (4910); עַמִּים (5971, „lud”); וַֽיְפַתְּחֵֽהוּ (6605)."
+    },
+    {
+      "id": "orig.PSA.105.21",
+      "verseNumber": 21,
+      "text": "שָׂמוֹ אָדוֹן לְבֵיתוֹ וּמֹשֵׁל בְּכָל קִנְיָנֽוֹ ׃ śāmô ’āḏôn ləḇēṯô ûmōšēl bəḵāl qinəyānô. Lematy: שָׂמוֹ (7760, „kłaść”); אָדוֹן (113, „Pan”); לְבֵיתוֹ (1004, „dom”); וּמֹשֵׁל (4910); בְּכָל (3605, „wszystko/cały”); קִנְיָנֽוֹ (7075)."
+    },
+    {
+      "id": "orig.PSA.105.22",
+      "verseNumber": 22,
+      "text": "לֶאְסֹר שָׂרָיו בְּנַפְשׁוֹ וּזְקֵנָיו יְחַכֵּֽם ׃ le’sōr śārāyw bənap̄əšô ûzəqēnāyw yəḥakēm. Lematy: לֶאְסֹר (631); שָׂרָיו (8269); בְּנַפְשׁוֹ (5315, „dusza”); וּזְקֵנָיו (2205); יְחַכֵּֽם (2449)."
+    },
+    {
+      "id": "orig.PSA.105.23",
+      "verseNumber": 23,
+      "text": "וַיָּבֹא יִשְׂרָאֵל מִצְרָיִם וְיַעֲקֹב גָּר בְּאֶֽרֶץ חָֽם ׃ wayāḇō’ yiśərā’ēl miṣərāyim wəya‘ăqōḇ gār b’ereṣ ḥām. Lematy: וַיָּבֹא (935, „przyjść”); יִשְׂרָאֵל (3478, „Izrael”); מִצְרָיִם (4714, „Egipt”); וְיַעֲקֹב (3290, „Jakub”); גָּר (1481); בְּאֶֽרֶץ (776, „ziemia”); חָֽם (2526)."
+    },
+    {
+      "id": "orig.PSA.105.24",
+      "verseNumber": 24,
+      "text": "וַיֶּפֶר אֶת עַמּוֹ מְאֹד וַיַּֽעֲצִמֵהוּ מִצָּרָֽיו ׃ wayep̄er ’eṯ ‘amô m’ōḏ waya‘ăṣimēhû miṣārāyw. Lematy: וַיֶּפֶר (6509, „owoc”); עַמּוֹ (5971, „lud”); מְאֹד (3966); וַיַּֽעֲצִמֵהוּ (6105); מִצָּרָֽיו (6862, „przeciwnik/ucisk”)."
+    },
+    {
+      "id": "orig.PSA.105.25",
+      "verseNumber": 25,
+      "text": "הָפַךְ לִבָּם לִשְׂנֹא עַמּוֹ לְהִתְנַכֵּל בַּעֲבָדָֽיו ׃ hāp̄aḵə libām liśənō’ ‘amô ləhiṯənakēl ba‘ăḇāḏāyw. Lematy: הָפַךְ (2015); לִבָּם (3820, „serce”); לִשְׂנֹא (8130); עַמּוֹ (5971, „lud”); לְהִתְנַכֵּל (5230); בַּעֲבָדָֽיו (5650, „sługa”)."
+    },
+    {
+      "id": "orig.PSA.105.26",
+      "verseNumber": 26,
+      "text": "שָׁלַח מֹשֶׁה עַבְדּוֹ אַהֲרֹן אֲשֶׁר בָּֽחַר בּֽוֹ ׃ šālaḥ mōše ‘aḇədô ’ahărōn ’ăšer bāḥar bô. Lematy: שָׁלַח (7971); מֹשֶׁה (4872, „Mojżesz”); עַבְדּוֹ (5650, „sługa”); אַהֲרֹן (175); אֲשֶׁר (834, „który”); בָּֽחַר (977)."
+    },
+    {
+      "id": "orig.PSA.105.27",
+      "verseNumber": 27,
+      "text": "שָֽׂמוּ בָם דִּבְרֵי אֹתוֹתָיו וּמֹפְתִים בְּאֶרֶץ חָֽם ׃ śāmû ḇām diḇərē ’ōṯôṯāyw ûmōp̄əṯim b’ereṣ ḥām. Lematy: שָֽׂמוּ (7760, „kłaść”); דִּבְרֵי (1697, „słowo”); אֹתוֹתָיו (226); וּמֹפְתִים (4159); בְּאֶרֶץ (776, „ziemia”); חָֽם (2526)."
+    },
+    {
+      "id": "orig.PSA.105.28",
+      "verseNumber": 28,
+      "text": "שָׁלַֽח חֹשֶׁךְ וַיַּחְשִׁךְ וְלֹֽא מָרוּ אֶת דברוו דְּבָרֽוֹ ׃ šālaḥ ḥōšeḵə wayaḥəšiḵə wəlō’ mārû ’eṯ ḏḇrww dəḇārô. Lematy: שָׁלַֽח (7971); חֹשֶׁךְ (2822); וַיַּחְשִׁךְ (2821); וְלֹֽא (3808, „nie”); מָרוּ (4784); דברוו (1697, „słowo”); דְּבָרֽוֹ (1697, „słowo”)."
+    },
+    {
+      "id": "orig.PSA.105.29",
+      "verseNumber": 29,
+      "text": "הָפַךְ אֶת מֵימֵיהֶם לְדָם וַיָּמֶת אֶת דְּגָתָֽם ׃ hāp̄aḵə ’eṯ mēmēhem ləḏām wayāmeṯ ’eṯ dəgāṯām. Lematy: הָפַךְ (2015); מֵימֵיהֶם (4325, „woda”); לְדָם (1818); וַיָּמֶת (4191, „śmierć”); דְּגָתָֽם (1710)."
+    },
+    {
+      "id": "orig.PSA.105.30",
+      "verseNumber": 30,
+      "text": "שָׁרַץ אַרְצָם צְפַרְדְּעִים בְּחַדְרֵי מַלְכֵיהֶֽם ׃ šāraṣ ’arəṣām ṣəp̄arədə‘im bəḥaḏərē maləḵēhem. Lematy: שָׁרַץ (8317); אַרְצָם (776, „ziemia”); צְפַרְדְּעִים (6854); בְּחַדְרֵי (2315); מַלְכֵיהֶֽם (4428, „król”)."
+    },
+    {
+      "id": "orig.PSA.105.31",
+      "verseNumber": 31,
+      "text": "אָמַר וַיָּבֹא עָרֹב כִּנִּים בְּכָל גְּבוּלָֽם ׃ ’āmar wayāḇō’ ‘ārōḇ kinim bəḵāl gəḇûlām. Lematy: אָמַר (559, „powiedzieć”); וַיָּבֹא (935, „przyjść”); עָרֹב (6157); כִּנִּים (3654); בְּכָל (3605, „wszystko/cały”); גְּבוּלָֽם (1366)."
+    },
+    {
+      "id": "orig.PSA.105.32",
+      "verseNumber": 32,
+      "text": "נָתַן גִּשְׁמֵיהֶם בָּרָד אֵשׁ לֶהָבוֹת בְּאַרְצָֽם ׃ nāṯan gišəmēhem bārāḏ ’ēš lehāḇôṯ b’arəṣām. Lematy: נָתַן (5414, „dać”); גִּשְׁמֵיהֶם (1653); בָּרָד (1259); אֵשׁ (784, „ogień”); לֶהָבוֹת (3852); בְּאַרְצָֽם (776, „ziemia”)."
+    },
+    {
+      "id": "orig.PSA.105.33",
+      "verseNumber": 33,
+      "text": "וַיַּךְ גַּפְנָם וּתְאֵנָתָם וַיְשַׁבֵּר עֵץ גְּבוּלָֽם ׃ wayaḵə gap̄ənām ûṯ’ēnāṯām wayəšabēr ‘ēṣ gəḇûlām. Lematy: וַיַּךְ (5221); גַּפְנָם (1612); וּתְאֵנָתָם (8384); וַיְשַׁבֵּר (7665); עֵץ (6086, „drzewo”); גְּבוּלָֽם (1366)."
+    },
+    {
+      "id": "orig.PSA.105.34",
+      "verseNumber": 34,
+      "text": "אָמַר וַיָּבֹא אַרְבֶּה וְיֶלֶק וְאֵין מִסְפָּֽר ׃ ’āmar wayāḇō’ ’arəbe wəyeleq w’ēn misəpār. Lematy: אָמַר (559, „powiedzieć”); וַיָּבֹא (935, „przyjść”); אַרְבֶּה (697); וְיֶלֶק (3218); וְאֵין (369); מִסְפָּֽר (4557)."
+    },
+    {
+      "id": "orig.PSA.105.35",
+      "verseNumber": 35,
+      "text": "וַיֹּאכַל כָּל עֵשֶׂב בְּאַרְצָם וַיֹּאכַל פְּרִי אַדְמָתָֽם ׃ wayō’ḵal kāl ‘ēśeḇ b’arəṣām wayō’ḵal pəri ’aḏəmāṯām. Lematy: וַיֹּאכַל (398); כָּל (3605, „wszystko/cały”); עֵשֶׂב (6212); בְּאַרְצָם (776, „ziemia”); וַיֹּאכַל (398); פְּרִי (6529); אַדְמָתָֽם (127)."
+    },
+    {
+      "id": "orig.PSA.105.36",
+      "verseNumber": 36,
+      "text": "וַיַּךְ כָּל בְּכוֹר בְּאַרְצָם רֵאשִׁית לְכָל אוֹנָֽם ׃ wayaḵə kāl bəḵôr b’arəṣām rē’šiṯ ləḵāl ’ônām. Lematy: וַיַּךְ (5221); כָּל (3605, „wszystko/cały”); בְּכוֹר (1060); בְּאַרְצָם (776, „ziemia”); רֵאשִׁית (7225); לְכָל (3605, „wszystko/cały”); אוֹנָֽם (202)."
+    },
+    {
+      "id": "orig.PSA.105.37",
+      "verseNumber": 37,
+      "text": "וַֽיּוֹצִיאֵם בְּכֶסֶף וְזָהָב וְאֵין בִּשְׁבָטָיו כּוֹשֵֽׁל ׃ wayôṣi’ēm bəḵesep̄ wəzāhāḇ w’ēn bišəḇāṭāyw kôšēl. Lematy: וַֽיּוֹצִיאֵם (3318, „wyjść/wyprowadzić”); בְּכֶסֶף (3701); וְזָהָב (2091); וְאֵין (369); בִּשְׁבָטָיו (7626); כּוֹשֵֽׁל (3782)."
+    },
+    {
+      "id": "orig.PSA.105.38",
+      "verseNumber": 38,
+      "text": "שָׂמַח מִצְרַיִם בְּצֵאתָם כִּֽי נָפַל פַּחְדָּם עֲלֵיהֶֽם ׃ śāmaḥ miṣərayim bəṣē’ṯām ki nāp̄al paḥədām ‘ălēhem. Lematy: שָׂמַח (8055, „radować się”); מִצְרַיִם (4714, „Egipt”); בְּצֵאתָם (3318, „wyjść/wyprowadzić”); כִּֽי (3588, „bo/gdy”); נָפַל (5307, „upaść”); פַּחְדָּם (6343); עֲלֵיהֶֽם (5921, „na/przeciw”)."
+    },
+    {
+      "id": "orig.PSA.105.39",
+      "verseNumber": 39,
+      "text": "פָּרַשׂ עָנָן לְמָסָךְ וְאֵשׁ לְהָאִיר לָֽיְלָה ׃ pāraś ‘ānān ləmāsāḵə w’ēš ləhā’ir lāyəlā. Lematy: פָּרַשׂ (6566); עָנָן (6051); לְמָסָךְ (4539); וְאֵשׁ (784, „ogień”); לְהָאִיר (215); לָֽיְלָה (3915)."
+    },
+    {
+      "id": "orig.PSA.105.40",
+      "verseNumber": 40,
+      "text": "שָׁאַל וַיָּבֵא שְׂלָו וְלֶחֶם שָׁמַיִם יַשְׂבִּיעֵֽם ׃ šā’al wayāḇē’ śəlāw wəleḥem šāmayim yaśəbi‘ēm. Lematy: שָׁאַל (7592); וַיָּבֵא (935, „przyjść”); שְׂלָו (7958); וְלֶחֶם (3899, „chleb”); שָׁמַיִם (8064, „niebo”); יַשְׂבִּיעֵֽם (7646)."
+    },
+    {
+      "id": "orig.PSA.105.41",
+      "verseNumber": 41,
+      "text": "פָּתַח צוּר וַיָּזוּבוּ מָיִם הָלְכוּ בַּצִּיּוֹת נָהָֽר ׃ pāṯaḥ ṣûr wayāzûḇû māyim hāləḵû baṣiôṯ nāhār. Lematy: פָּתַח (6605); צוּר (6697, „skała”); וַיָּזוּבוּ (2100); מָיִם (4325, „woda”); הָלְכוּ (1980); בַּצִּיּוֹת (6723); נָהָֽר (5104)."
+    },
+    {
+      "id": "orig.PSA.105.42",
+      "verseNumber": 42,
+      "text": "כִּֽי זָכַר אֶת דְּבַר קָדְשׁוֹ אֶֽת אַבְרָהָם עַבְדּֽוֹ ׃ ki zāḵar ’eṯ dəḇar qāḏəšô ’eṯ ’aḇərāhām ‘aḇədô. Lematy: כִּֽי (3588, „bo/gdy”); זָכַר (2142, „pamiętać”); דְּבַר (1697, „słowo”); קָדְשׁוֹ (6944, „świętość”); אַבְרָהָם (85, „Abraham”); עַבְדּֽוֹ (5650, „sługa”)."
+    },
+    {
+      "id": "orig.PSA.105.43",
+      "verseNumber": 43,
+      "text": "וַיּוֹצִא עַמּוֹ בְשָׂשׂוֹן בְּרִנָּה אֶת בְּחִירָֽיו ׃ wayôṣi’ ‘amô ḇəśāśôn bərinā ’eṯ bəḥirāyw. Lematy: וַיּוֹצִא (3318, „wyjść/wyprowadzić”); עַמּוֹ (5971, „lud”); בְשָׂשׂוֹן (8342, „szczęśliwy”); בְּרִנָּה (7440); בְּחִירָֽיו (972)."
+    },
+    {
+      "id": "orig.PSA.105.44",
+      "verseNumber": 44,
+      "text": "וַיִּתֵּן לָהֶם אַרְצוֹת גּוֹיִם וַעֲמַל לְאֻמִּים יִירָֽשׁוּ ׃ wayitēn lāhem ’arəṣôṯ gôyim wa‘ămal l’umim yirāšû. Lematy: וַיִּתֵּן (5414, „dać”); אַרְצוֹת (776, „ziemia”); גּוֹיִם (1471, „naród”); וַעֲמַל (5999); לְאֻמִּים (3816); יִירָֽשׁוּ (3423)."
+    },
+    {
+      "id": "orig.PSA.105.45",
+      "verseNumber": 45,
+      "text": "בַּעֲבוּר יִשְׁמְרוּ חֻקָּיו וְתוֹרֹתָיו יִנְצֹרוּ הַֽלְלוּ יָֽהּ ׃ ba‘ăḇûr yišəmərû ḥuqāyw wəṯôrōṯāyw yinəṣōrû haləlû yāh. Lematy: בַּעֲבוּר (5668); יִשְׁמְרוּ (8104); חֻקָּיו (2706, „ustawa”); וְתוֹרֹתָיו (8451, „prawo/nauka”); יִנְצֹרוּ (5341); הַֽלְלוּ (1984, „chwalić”); יָֽהּ (3050)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.105.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: psalm historyczny i dziękczynny. Historia Izraela od Abrahama do daru ziemi jest opowiedziana jako dzieje wierności PANA wobec przymierza, bez wyliczania buntów ludu — te opowie następny psalm. Łuk psalmu: dziękujcie i głoście → szukajcie PANA i Jego oblicza → pamiętajcie cuda → przymierze na tysiąc pokoleń → ziemia Kanaan garstce przybyszów → nie dotykajcie moich pomazańców → głód i Józef sprzedany → kajdany i wypróbowanie słowem → pan domu faraona → Izrael w Egipcie → serce Egipcjan odmienione → Mojżesz i Aaron → znaki: ciemność, krew, żaby, muchy, grad, szarańcza, pierworodni → wyjście ze srebrem i złotem → obłok, ogień, przepiórki, woda ze skały → radość i śpiew → ziemie narodów, aby strzegli ustaw. חֶסֶד w tym psalmie nie występuje; wierność Boga jest tu nazwana pamięcią o przymierzu i o świętym słowie danym Abrahamowi. „Posłał przed nimi człowieka” — Józef sprzedany jako niewolnik jest w psalmie posłanym przez PANA; głód też jest przywołany przez Niego. Psalm nie łagodzi tych zdań. Cel daru ziemi jest wypowiedziany na końcu: „aby strzegli Jego ustaw i zachowywali Jego prawa” — dar prowadzi do posłuszeństwa, nie do samozadowolenia. Zapis ketiv i qere występuje w wersetach osiemnastym i dwudziestym ósmym; w Oryginale zachowano oba zapisy ze źródła, a wybór w Przekładzie ma kartę decyzji. Karty decyzji רַגְלָיו / רַגְלוֹ oraz נַפְשׁוֹ (werset osiemnasty, ketiv i qere). A) „Skuli jego nogi kajdanami, jego szyja weszła w żelazo” w brzmieniu przyjętym w Przekładzie (rekomenduję; obraz więźnia) czy B) „jego dusza weszła w żelazo” (dosłowniej wobec נֶפֶשׁ)? Status: YELLOW. עָרֹב (werset trzydziesty pierwszy). A) „muchy” w brzmieniu przyjętym w Przekładzie (rekomenduję; plaga owadów) czy B) „rojowisko” (ogólniej, bez nazywania gatunku)? Status: YELLOW. דְּבָרָו / דְּבָרוֹ (werset dwudziesty ósmy, ketiv i qere). A) „a nie sprzeciwili się Jego słowom” (rekomenduję; podmiot: Mojżesz i Aaron) czy B) „a nie sprzeciwili się Jego słowu” (liczba pojedyncza według qere)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 45; wersety Przekładu: 45; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.105.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy, że historia ludu Bożego jest historią Jego pamięci: PAN pamięta o przymierzu na tysiąc pokoleń, posyła człowieka przed głodem i wyprowadza swój lud w radości. Pytania: Czy pamiętam cuda PANA, czy tylko bieżące braki? Czy szukam zawsze Jego oblicza? Czy dar, który otrzymałem, prowadzi mnie do strzeżenia Jego ustaw? Gest na dziś: opowiedz komuś jedno dzieło PANA z historii swojego życia. Modlitwa: Dziękuję Ci, PANIE, i wzywam Twojego imienia. Pamiętasz o swoim przymierzu na wieki. Naucz mnie strzec Twoich ustaw i zachowywać Twoje prawa. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 122",
+  "chapter": 122,
+  "chapterTitle": "Księga Psalmów — Rozdział 122",
+  "expectedVerseCount": 9,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/122/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Pieśń wstępowań. Dawida."
+  },
+  "pericopes": [
+    {
+      "title": "Uradowałem się, gdy mi powiedziano",
+      "startVerse": 1,
+      "endVerse": 9
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.122.1",
+      "number": 1,
+      "text": "Uradowałem się, gdy mi powiedziano: „Pójdziemy do domu PANA!”",
+      "sourceRefs": [
+        "orig.PSA.122.1"
+      ]
+    },
+    {
+      "id": "PSA.122.2",
+      "number": 2,
+      "text": "Nasze nogi stały w twoich bramach, Jerozolimo!",
+      "sourceRefs": [
+        "orig.PSA.122.2"
+      ]
+    },
+    {
+      "id": "PSA.122.3",
+      "number": 3,
+      "text": "Jerozolima zbudowana jak miasto zwarte w jedności,",
+      "sourceRefs": [
+        "orig.PSA.122.3"
+      ]
+    },
+    {
+      "id": "PSA.122.4",
+      "number": 4,
+      "text": "dokąd wstępowały plemiona, plemiona Jah — świadectwo dla Izraela — aby dziękować imieniu PANA.",
+      "sourceRefs": [
+        "orig.PSA.122.4"
+      ]
+    },
+    {
+      "id": "PSA.122.5",
+      "number": 5,
+      "text": "Bo tam zasiadały trony sądu, trony domu Dawida.",
+      "sourceRefs": [
+        "orig.PSA.122.5"
+      ]
+    },
+    {
+      "id": "PSA.122.6",
+      "number": 6,
+      "text": "Proście o pokój dla Jerozolimy: „Niech mają powodzenie ci, którzy cię miłują!",
+      "sourceRefs": [
+        "orig.PSA.122.6"
+      ]
+    },
+    {
+      "id": "PSA.122.7",
+      "number": 7,
+      "text": "Niech będzie pokój w twoich murach, spokój w twoich pałacach!”",
+      "sourceRefs": [
+        "orig.PSA.122.7"
+      ]
+    },
+    {
+      "id": "PSA.122.8",
+      "number": 8,
+      "text": "Ze względu na moich braci i przyjaciół powiem: „Pokój w tobie!”",
+      "sourceRefs": [
+        "orig.PSA.122.8"
+      ]
+    },
+    {
+      "id": "PSA.122.9",
+      "number": 9,
+      "text": "Ze względu na dom PANA, naszego Boga, będę szukał twojego dobra.",
+      "sourceRefs": [
+        "orig.PSA.122.9"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.122.1",
+      "verseNumber": 1,
+      "text": "שִׁיר הַֽמַּעֲלוֹת לְדָוִד שָׂמַחְתִּי בְּאֹמְרִים לִי בֵּית יְהוָה נֵלֵֽךְ ׃ šîr hamma‘ălôṯ ləḏāwiḏ śāmaḥətî bə’ōmərîm lî bêṯ YHWH nēlēḵə. Lematy: שִׁיר (7892, „pieśń”); הַֽמַּעֲלוֹת (4609, „wstępowanie/stopień”); לְדָוִד (1732, „Dawid”); שָׂמַחְתִּי (8055, „radować się”); בְּאֹמְרִים (559, „mówić”); בֵּית (1004, „dom”); יְהוָה (3068, „PAN (JHWH)”); נֵלֵֽךְ (3212, „iść”)."
+    },
+    {
+      "id": "orig.PSA.122.2",
+      "verseNumber": 2,
+      "text": "עֹמְדוֹת הָיוּ רַגְלֵינוּ בִּשְׁעָרַיִךְ יְרוּשָׁלִָֽם ׃ ‘ōməḏôṯ hāû ragəlênû bišə‘ārayiḵə yərûšālāim. Lematy: עֹמְדוֹת (5975, „stać”); הָיוּ (1961, „być”); רַגְלֵינוּ (7272, „noga”); בִּשְׁעָרַיִךְ (8179, „brama”); יְרוּשָׁלִָֽם (3389, „Jerozolima”)."
+    },
+    {
+      "id": "orig.PSA.122.3",
+      "verseNumber": 3,
+      "text": "יְרוּשָׁלִַם הַבְּנוּיָה כְּעִיר שֶׁחֻבְּרָה לָּהּ יַחְדָּֽו ׃ yərûšālaim habənûyāh kə‘îr šeḥubərāh lāh yaḥədāw. Lematy: יְרוּשָׁלִַם (3389, „Jerozolima”); הַבְּנוּיָה (1129, „budować”); כְּעִיר (5892, „miasto”); שֶׁחֻבְּרָה (2266, „łączyć”); יַחְדָּֽו (3162, „razem”)."
+    },
+    {
+      "id": "orig.PSA.122.4",
+      "verseNumber": 4,
+      "text": "שֶׁשָּׁם עָלוּ שְׁבָטִים שִׁבְטֵי יָהּ עֵדוּת לְיִשְׂרָאֵל לְהֹדוֹת לְשֵׁם יְהוָֽה ׃ šeššām ‘ālû šəḇāṭîm šiḇəṭê yāh ‘ēḏûṯ ləyiśərā’ēl ləhōḏôṯ ləšēm YHWH. Lematy: שֶׁשָּׁם (8033, „tam”); עָלוּ (5927, „wstępować”); שְׁבָטִים (7626, „plemię/berło”); שִׁבְטֵי (7626, „plemię/berło”); יָהּ (3050, „Jah (skrócone imię PANA)”); עֵדוּת (5715, „świadectwo”); לְיִשְׂרָאֵל (3478, „Izrael”); לְהֹדוֹת (3034, „dziękować/wyznawać”); לְשֵׁם (8034, „imię”); יְהוָֽה (3068, „PAN (JHWH)”)."
+    },
+    {
+      "id": "orig.PSA.122.5",
+      "verseNumber": 5,
+      "text": "כִּי שָׁמָּה יָשְׁבוּ כִסְאוֹת לְמִשְׁפָּט כִּסְאוֹת לְבֵית דָּוִֽיד ׃ kî šāmmāh yāšəḇû ḵisə’ôṯ ləmišəpāṭ kisə’ôṯ ləḇêṯ dāwîḏ. Lematy: כִּי (3588, „bo/gdy”); שָׁמָּה (8033, „tam”); יָשְׁבוּ (3427, „mieszkać/siadać”); כִסְאוֹת (3678, „tron”); לְמִשְׁפָּט (4941, „wyrok/prawo”); כִּסְאוֹת (3678, „tron”); לְבֵית (1004, „dom”); דָּוִֽיד (1732, „Dawid”)."
+    },
+    {
+      "id": "orig.PSA.122.6",
+      "verseNumber": 6,
+      "text": "שַׁאֲלוּ שְׁלוֹם יְרוּשָׁלִָם יִשְׁלָיוּ אֹהֲבָֽיִךְ ׃ ša’ălû šəlôm yərûšālāim yišəlāû ’ōhăḇāyiḵə. Lematy: שַׁאֲלוּ (7592, „prosić/pytać o pokój”); שְׁלוֹם (7965, „pokój”); יְרוּשָׁלִָם (3389, „Jerozolima”); יִשְׁלָיוּ (7951, „mieć pokój/powodzenie”); אֹהֲבָֽיִךְ (157, „kochać”)."
+    },
+    {
+      "id": "orig.PSA.122.7",
+      "verseNumber": 7,
+      "text": "יְהִֽי שָׁלוֹם בְּחֵילֵךְ שַׁלְוָה בְּאַרְמְנוֹתָֽיִךְ ׃ yəhî šālôm bəḥêlēḵə šalôāh bə’arəmənôṯāyiḵə. Lematy: יְהִֽי (1961, „być”); שָׁלוֹם (7965, „pokój”); בְּחֵילֵךְ (2426, „mur/wojsko”); שַׁלְוָה (7962, „spokój”); בְּאַרְמְנוֹתָֽיִךְ (759, „pałac”)."
+    },
+    {
+      "id": "orig.PSA.122.8",
+      "verseNumber": 8,
+      "text": "לְמַעַן אַחַי וְרֵעָי אֲדַבְּרָה נָּא שָׁלוֹם בָּֽךְ ׃ ləma‘an ’aḥay wərē‘ā ’ăḏabərāh nā’ šālôm bāḵə. Lematy: לְמַעַן (4616, „ze względu na”); אַחַי (251, „brat”); וְרֵעָי (7453, „przyjaciel/bliźni”); אֲדַבְּרָה (1696, „mówić”); נָּא (4994, „proszę”); שָׁלוֹם (7965, „pokój”)."
+    },
+    {
+      "id": "orig.PSA.122.9",
+      "verseNumber": 9,
+      "text": "לְמַעַן בֵּית יְהוָה אֱלֹהֵינוּ אֲבַקְשָׁה טוֹב לָֽךְ ׃ ləma‘an bêṯ YHWH ’ĕlōhênû ’ăḇaqəšāh ṭôḇ lāḵə. Lematy: לְמַעַן (4616, „ze względu na”); בֵּית (1004, „dom”); יְהוָה (3068, „PAN (JHWH)”); אֱלֹהֵינוּ (430, „Bóg”); אֲבַקְשָׁה (1245, „szukać”); טוֹב (2896, „dobry/dobro”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.122.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: psalm wstępowań Dawida — radość pielgrzyma u bram Jerozolimy i modlitwa o pokój miasta. Łuk psalmu: uradowałem się: pójdziemy do domu PANA → nogi w bramach Jerozolimy → miasto zwarte w jedności → plemiona wstępują, aby dziękować imieniu PANA → trony sądu domu Dawida → proście o pokój dla Jerozolimy → pokój w murach, spokój w pałacach → ze względu na braci i przyjaciół: pokój w tobie → ze względu na dom PANA szukam twojego dobra. Pokój (שָׁלוֹם) powraca w drugiej połowie psalmu jak refren: prośba, życzenie i postanowienie. Dwa powody szukania dobra miasta: bracia i przyjaciele oraz dom PANA — ludzie i Bóg razem, bez rozdzielania. Karty decyzji שִׁיר הַמַּעֲלוֹת לְדָוִד (nagłówek). A) „Pieśń wstępowań. Dawida” (rekomenduję; przyimek לְ bez rozstrzygania autorstwa) czy B) „Pieśń wstępowań Dawida” (jednym ciągiem, sugeruje autorstwo)? Status: YELLOW. בְּחֵילֵךְ (werset siódmy). A) „w twoich murach” (rekomenduję; חֵיל jako mur obronny w zestawieniu z pałacami) czy B) „w twoim wojsku” (drugie znaczenie חֵיל)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 9; wersety Przekładu: 9 (nagłówek bez numeru); wystąpienia חֶסֶד: 0; karty YELLOW: 2; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.122.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy radości ze wspólnego pójścia do domu PANA i modlitwy o pokój miejsca, w którym żyjemy. Pytania: Czy cieszę się, gdy słyszę „pójdziemy do domu PANA”? Czy proszę o pokój dla swojego miasta i szukam jego dobra? Gest na dziś: Pomódl się dziś o pokój dla swojego miasta i powiedz komuś bliskiemu: „Pokój tobie!” Modlitwa: PANIE, uradowałem się, gdy powiedziano: pójdziemy do Twojego domu. Daj pokój mojemu miastu; ze względu na braci i Twój dom szukam jego dobra. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

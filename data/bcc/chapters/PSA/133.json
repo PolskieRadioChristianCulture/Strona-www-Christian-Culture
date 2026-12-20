@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 133",
+  "chapter": 133,
+  "chapterTitle": "Księga Psalmów — Rozdział 133",
+  "expectedVerseCount": 3,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/133/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Pieśń wstępowań. Dawidowy."
+  },
+  "pericopes": [
+    {
+      "title": "Jak dobrze i jak miło",
+      "startVerse": 1,
+      "endVerse": 3
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.133.1",
+      "number": 1,
+      "text": "Oto jak dobrze i jak miło, gdy bracia mieszkają razem!",
+      "sourceRefs": [
+        "orig.PSA.133.1"
+      ]
+    },
+    {
+      "id": "PSA.133.2",
+      "number": 2,
+      "text": "Jak dobry olej na głowie, spływający na brodę, brodę Aarona, spływający na brzeg jego szat.",
+      "sourceRefs": [
+        "orig.PSA.133.2"
+      ]
+    },
+    {
+      "id": "PSA.133.3",
+      "number": 3,
+      "text": "Jak rosa Hermonu, spływająca na góry Syjonu; bo tam PAN nakazał błogosławieństwo: życie na wieki.",
+      "sourceRefs": [
+        "orig.PSA.133.3"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.133.1",
+      "verseNumber": 1,
+      "text": "שִׁיר הַמַּעֲלוֹת לְדָוִד הִנֵּה מַה־טּוֹב וּמַה־נָּעִים שֶׁבֶת אַחִים גַּם־יָחַד ׃ šîr hamma‘ălôṯ ləDāwîḏ. hinnēh mah-ṭôḇ ûmah-nā‘îm, šebeṯ ’aḥîm gam-yāḥaḏ. Lematy: שִׁיר (7892, „pieśń”); הַמַּעֲלוֹת (4609, „wstępowanie/stopień”); לְדָוִד (1732, „Dawid”); הִנֵּה (2009, „oto”); מַה (4100, „jak/co”); טּוֹב (2896, „dobry”); וּמַה (4100, „jak/co”); נָּעִים (5273, „miły”); שֶׁבֶת (3427, „mieszkać/siedzieć”); אַחִים (251, „brat”); גַּם (1571, „także”); יָחַד (3162, „razem”)."
+    },
+    {
+      "id": "orig.PSA.133.2",
+      "verseNumber": 2,
+      "text": "כַּשֶּׁמֶן הַטּוֹב עַל־הָרֹאשׁ יֹרֵד עַל־הַזָּקָן זְקַן־אַהֲרֹן שֶׁיֹּרֵד עַל־פִּי מִדּוֹתָיו ׃ kaššemen haṭṭôḇ ‘al-hārō’š, yōrēḏ ‘al-hazzāqān, zəqan-’Ahărōn, šeyyōrēḏ ‘al-pî middôṯāyw. Lematy: כַּשֶּׁמֶן (8081, „olej”); הַטּוֹב (2896, „dobry”); עַל (5921, „na/przeciw”); הָרֹאשׁ (7218, „głowa/szczyt”); יֹרֵד (3381, „schodzić/spływać”); עַל (5921, „na/przeciw”); הַזָּקָן (2206, „broda”); זְקַן (2206, „broda”); אַהֲרֹן (175, „Aaron”); שֶׁיֹּרֵד (3381, „schodzić/spływać”); עַל (5921, „na/przeciw”); פִּי (6310, „usta”); מִדּוֹתָיו (4060, „szata”)."
+    },
+    {
+      "id": "orig.PSA.133.3",
+      "verseNumber": 3,
+      "text": "כְּטַל־חֶרְמוֹן שֶׁיֹּרֵד עַל־הַרְרֵי צִיּוֹן כִּי שָׁם צִוָּה יְהוָה אֶת־הַבְּרָכָה חַיִּים עַד־הָעוֹלָם ׃ kəṭal-Ḥermôn, šeyyōrēḏ ‘al-harərê Ṣiyyôn; kî šām ṣiwwâ YHWH ’eṯ-habbərāḵâ, ḥayyîm ‘aḏ-hā‘ôlām. Lematy: כְּטַל (2919, „rosa”); חֶרְמוֹן (2768, „Hermon”); שֶׁיֹּרֵד (3381, „schodzić/spływać”); עַל (5921, „na/przeciw”); הַרְרֵי (2042, „góra”); צִיּוֹן (6726, „Syjon”); כִּי (3588, „bo/gdy”); שָׁם (8033, „tam”); צִוָּה (6680, „nakazywać”); יְהוָה (3068, „PAN (JHWH)”); אֶת (853, „znacznik dopełnienia”); הַבְּרָכָה (1293, „błogosławieństwo”); חַיִּים (2416, „życie”); עַד (5704, „aż do/na”); הָעוֹלָם (5769, „wiek/na wieki”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.133.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: krótka Pieśń wstępowań o jedności braci; dwa obrazy spływania — olej i rosa — prowadzą do błogosławieństwa nakazanego przez PANA na Syjonie. Łuk psalmu: jak dobrze i jak miło, gdy bracia mieszkają razem → dobry olej na głowie, spływający na brodę Aarona i brzeg jego szat → rosa Hermonu spływająca na góry Syjonu → tam PAN nakazał błogosławieństwo: życie na wieki. „Razem” (גַּם־יָחַד) wzmacnia wspólne mieszkanie braci; nie chodzi o samo przebywanie obok siebie, lecz o wspólnotę. Spływanie powtarza się trzykrotnie (olej dwa razy, rosa raz): jedność jest darem, który schodzi z góry, jak olej z głowy i rosa z Hermonu. Błogosławieństwo jest nakazane (צִוָּה) przez PANA, nie wytworzone przez braci; jego treścią jest życie na wieki. Karty decyzji מִדּוֹתָיו (werset drugi). A) „brzeg jego szat” (rekomenduję; פִּי מִדּוֹתָיו jako otwór/brzeg szaty, na który spływa olej) czy B) „kołnierz jego szaty” (węziej, bliżej szyi)? Status: YELLOW. שֶׁבֶת אַחִים גַּם־יָחַד (werset pierwszy). A) „gdy bracia mieszkają razem” (rekomenduję; czasownik mieszkania) czy B) „gdy bracia zasiadają razem” (obraz wspólnego stołu, lecz węższy)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 3; wersety Przekładu: 3 (nagłówek bez numeru); wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.133.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy, że jedność braci jest dobra i miła jak olej i rosa — dar spływający z góry, a błogosławieństwo życia nakazuje sam PAN. Pytania: Czy mieszkam z braćmi razem, czy tylko obok nich? Czy przyjmuję jedność jako dar, czy próbuję ją wytworzyć? Gdzie dziś mogę być rosą dla czyjegoś Syjonu? Gest na dziś: powiedz jednemu bratu lub siostrze dobre słowo, które spłynie jak rosa — cicho i ożywczo. Modlitwa: PANIE, nakazałeś na Syjonie błogosławieństwo życia. Uczyń moje mieszkanie z braćmi dobrym i miłym. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

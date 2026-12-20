@@ -1,0 +1,160 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 130",
+  "chapter": 130,
+  "chapterTitle": "Księga Psalmów — Rozdział 130",
+  "expectedVerseCount": 8,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/130/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Pieśń wstępowań."
+  },
+  "pericopes": [
+    {
+      "title": "Z głębokości wołam do Ciebie",
+      "startVerse": 1,
+      "endVerse": 8
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.130.1",
+      "number": 1,
+      "text": "Z głębokości wołam do Ciebie, PANIE.",
+      "sourceRefs": [
+        "orig.PSA.130.1"
+      ]
+    },
+    {
+      "id": "PSA.130.2",
+      "number": 2,
+      "text": "Panie, usłysz mój głos; niech Twoje uszy będą uważne na głos moich błagań.",
+      "sourceRefs": [
+        "orig.PSA.130.2"
+      ]
+    },
+    {
+      "id": "PSA.130.3",
+      "number": 3,
+      "text": "Jeśli będziesz pamiętał winy, PANIE, Panie, kto się ostoi?",
+      "sourceRefs": [
+        "orig.PSA.130.3"
+      ]
+    },
+    {
+      "id": "PSA.130.4",
+      "number": 4,
+      "text": "Lecz u Ciebie jest przebaczenie, aby się Ciebie bano.",
+      "sourceRefs": [
+        "orig.PSA.130.4"
+      ]
+    },
+    {
+      "id": "PSA.130.5",
+      "number": 5,
+      "text": "Oczekuję PANA, moja dusza oczekuje, a w Jego słowie pokładam nadzieję.",
+      "sourceRefs": [
+        "orig.PSA.130.5"
+      ]
+    },
+    {
+      "id": "PSA.130.6",
+      "number": 6,
+      "text": "Moja dusza ku Panu bardziej niż strażnicy ku porankowi, strażnicy ku porankowi.",
+      "sourceRefs": [
+        "orig.PSA.130.6"
+      ]
+    },
+    {
+      "id": "PSA.130.7",
+      "number": 7,
+      "text": "Izraelu, pokładaj nadzieję w PANU, bo u PANA jest wierna miłość, a u Niego obfite odkupienie.",
+      "sourceRefs": [
+        "orig.PSA.130.7"
+      ]
+    },
+    {
+      "id": "PSA.130.8",
+      "number": 8,
+      "text": "On odkupi Izraela od wszystkich jego win.",
+      "sourceRefs": [
+        "orig.PSA.130.8"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.130.1",
+      "verseNumber": 1,
+      "text": "שִׁיר הַֽמַּעֲלוֹת מִמַּעֲמַקִּים קְרָאתִיךָ יְהוָֽה ׃ šîr hamma‘ălôṯ. mimma‘ămaqqîm qərā’ṯîḵā YHWH. Lematy: שִׁיר (7892, „pieśń”); הַֽמַּעֲלוֹת (4609, „wstępowanie/stopień”); מִמַּעֲמַקִּים (4615, „głębokość”); קְרָאתִיךָ (7121, „wołać”); יְהוָֽה (3068, „PAN (JHWH)”)."
+    },
+    {
+      "id": "orig.PSA.130.2",
+      "verseNumber": 2,
+      "text": "אֲדֹנָי שִׁמְעָה בְקוֹלִי תִּהְיֶינָה אָזְנֶיךָ קַשֻּׁבוֹת לְקוֹל תַּחֲנוּנָֽי ׃ ’ăḏōnāy šim‘â ḇəqôlî; tihyênâ ’oznêḵā qaššūḇôṯ ləqôl taḥănûnāy. Lematy: אֲדֹנָי (136, „Pan”); שִׁמְעָה (8085, „słuchać”); בְקוֹלִי (6963, „głos”); תִּהְיֶינָה (1961); אָזְנֶיךָ (241, „ucho”); קַשֻּׁבוֹת (7183, „uważny”); לְקוֹל (6963, „głos”); תַּחֲנוּנָֽי (8469, „błaganie”)."
+    },
+    {
+      "id": "orig.PSA.130.3",
+      "verseNumber": 3,
+      "text": "אִם עֲוֺנוֹת תִּשְׁמָר יָהּ אֲדֹנָי מִי יַעֲמֹֽד ׃ ’im-‘ăwōnôṯ tišmār-Yāh, ’ăḏōnāy mî ya‘ămōḏ. Lematy: אִם (518, „jeżeli”); עֲוֺנוֹת (5771, „wina”); תִּשְׁמָר (8104, „strzec”); יָהּ (3050, „Jah”); אֲדֹנָי (136, „Pan”); מִי (4310); יַעֲמֹֽד (5975, „stać/ostoić się”)."
+    },
+    {
+      "id": "orig.PSA.130.4",
+      "verseNumber": 4,
+      "text": "כִּֽי עִמְּךָ הַסְּלִיחָה לְמַעַן תִּוָּרֵֽא ׃ kî-‘imməḵā hassəlîḥâ, ləma‘an tiwwārē’. Lematy: כִּֽי (3588, „bo/gdy”); עִמְּךָ (5973); הַסְּלִיחָה (5547, „przebaczenie”); לְמַעַן (4616); תִּוָּרֵֽא (3372, „bać się”)."
+    },
+    {
+      "id": "orig.PSA.130.5",
+      "verseNumber": 5,
+      "text": "קִוִּיתִי יְהוָה קִוְּתָה נַפְשִׁי וְֽלִדְבָרוֹ הוֹחָֽלְתִּי ׃ qiwwîṯî YHWH, qiwwəṯâ nap̄šî, wəlîḏḇārô hôḥāltî. Lematy: קִוִּיתִי (6960, „oczekiwać”); יְהוָה (3068, „PAN (JHWH)”); קִוְּתָה (6960, „oczekiwać”); נַפְשִׁי (5315, „dusza”); וְֽלִדְבָרוֹ (1697, „słowo”); הוֹחָֽלְתִּי (3176, „oczekiwać/pokładać nadzieję”)."
+    },
+    {
+      "id": "orig.PSA.130.6",
+      "verseNumber": 6,
+      "text": "נַפְשִׁי לַֽאדֹנָי מִשֹּׁמְרִים לַבֹּקֶר שֹׁמְרִים לַבֹּֽקֶר ׃ nap̄šî la’ḏōnāy miššōmərîm labbōqer, šōmərîm labbōqer. Lematy: נַפְשִׁי (5315, „dusza”); לַֽאדֹנָי (136, „Pan”); מִשֹּׁמְרִים (8104, „strzec”); לַבֹּקֶר (1242, „poranek”); שֹׁמְרִים (8104, „strzec”); לַבֹּֽקֶר (1242, „poranek”)."
+    },
+    {
+      "id": "orig.PSA.130.7",
+      "verseNumber": 7,
+      "text": "יַחֵל יִשְׂרָאֵל אֶל יְהוָה כִּֽי עִם יְהוָה הַחֶסֶד וְהַרְבֵּה עִמּוֹ פְדֽוּת ׃ yaḥēl Yiśrā’ēl ’el-YHWH, kî-‘im-YHWH haḥeseḏ, wəharbēh ‘immô pəḏûṯ. Lematy: יַחֵל (3176, „oczekiwać/pokładać nadzieję”); יִשְׂרָאֵל (3478, „Izrael”); אֶל (413); יְהוָה (3068, „PAN (JHWH)”); כִּֽי (3588, „bo/gdy”); עִם (5973); יְהוָה (3068, „PAN (JHWH)”); הַחֶסֶד (2617, „חֶסֶד — wierna miłość (karta obowiązkowa)”); וְהַרְבֵּה (7235); עִמּוֹ (5973); פְדֽוּת (6304, „odkupienie”)."
+    },
+    {
+      "id": "orig.PSA.130.8",
+      "verseNumber": 8,
+      "text": "וְהוּא יִפְדֶּה אֶת יִשְׂרָאֵל מִכֹּל עֲוֺנֹתָֽיו ׃ wəhû’ yip̄deh ’eṯ-Yiśrā’ēl mikkol ‘ăwōnōṯāyw. Lematy: וְהוּא (1931); יִפְדֶּה (6299, „odkupić”); אֶת (853); יִשְׂרָאֵל (3478, „Izrael”); מִכֹּל (3605, „wszystko/cały”); עֲוֺנֹתָֽיו (5771, „wina”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.130.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: Pieśń wstępowań i psalm pokutny. Głębokość nie jest nazwana ani wyjaśniona; jest miejscem, z którego woła się do PANA. Łuk psalmu: wołanie z głębokości → usłysz mój głos → jeśli będziesz pamiętał winy, kto się ostoi → u Ciebie przebaczenie → oczekiwanie duszy i nadzieja w słowie → strażnicy ku porankowi → nadzieja Izraela, wierna miłość i obfite odkupienie → On odkupi Izraela od wszystkich win. חֶסֶד występuje raz, z rodzajnikiem: הַחֶסֶד — „wierna miłość” u PANA jako podstawa nadziei Izraela. Karta decyzji obowiązkowa; odpowiednik nieujednolicony do decyzji Prezesa. Przebaczenie rodzi bojaźń: „aby się Ciebie bano” — przebaczenie nie usuwa czci, lecz ją pogłębia. Przekład zachowuje ten kierunek bez dopowiedzeń. Strażnicy poranka powtarzają się jak bicie serca nocy: oczekiwanie duszy jest czujne, nie bierne, a poranek pewny, choć jeszcze nieobecny. Karty decyzji חֶסֶד — הַחֶסֶד (werset siódmy), karta obowiązkowa. A) „wierna miłość” w brzmieniu przyjętym w Przekładzie tego wersetu (rekomenduję dla tego miejsca; u PANA jako podstawa nadziei Izraela) czy B) „łaska” (krócej i śpiewniej) czy C) „dobroć” (najprostsze, lecz najsłabiej oddaje wierność przymierzu)? Ostateczne ujednolicenie odpowiednika חֶסֶד w całej BCC należy do Prezesa; do jego decyzji odpowiednik pozostaje nieujednolicony. Status: YELLOW. אִם־עֲוֹנוֹת תִּשְׁמָר־יָהּ (werset trzeci). A) „Jeśli będziesz pamiętał winy, PANIE” (rekomenduję; יָהּ jako skrócona forma imienia oddana jak PAN) czy B) „Jeśli będziesz pamiętał winy, Jah” (zachowuje formę יָהּ, wymaga objaśnienia)? Status: YELLOW. מִשֹּׁמְרִים לַבֹּקֶר (werset szósty). A) „bardziej niż strażnicy ku porankowi” (rekomenduję; porównanie wynikające z przyimka) czy B) „od strażników ku porankowi” (dosłowniej, mniej czytelnie)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 8; wersety Przekładu: 8 (nagłówek bez numeru, połączony z wersetem pierwszym); wystąpienia חֶסֶד: 1; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.130.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy wołać z głębokości i czekać jak strażnik poranka: u PANA jest przebaczenie, wierna miłość i obfite odkupienie. Pytania: Z jakiej głębokości wołam dziś do PANA? Czy moje oczekiwanie jest czujne jak strażników, czy już zrezygnowane? Gest na dziś: Wypowiedz dziś powoli: „Z głębokości wołam do Ciebie, PANIE” i poczekaj w ciszy jak strażnik poranka. Modlitwa: Z głębokości wołam do Ciebie, PANIE. U Ciebie jest przebaczenie, wierna miłość i obfite odkupienie; odkup mnie od wszystkich win. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

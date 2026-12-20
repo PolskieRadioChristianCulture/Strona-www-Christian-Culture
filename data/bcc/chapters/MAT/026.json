@@ -1,0 +1,1028 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "MAT",
+  "slug": "mateusza",
+  "bookName": "Ewangelia Mateusza",
+  "shortRef": "Mt 26",
+  "chapter": 26,
+  "chapterTitle": "Ewangelia Mateusza — Rozdział 26",
+  "expectedVerseCount": 75,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "sblgnt",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/mateusza/26/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Za dwa dni Pascha",
+      "startVerse": 1,
+      "endVerse": 75
+    }
+  ],
+  "verses": [
+    {
+      "id": "MAT.26.1",
+      "number": 1,
+      "text": "A gdy Jezus dokończył wszystkie te słowa, powiedział swoim uczniom:",
+      "sourceRefs": [
+        "orig.MAT.26.1"
+      ]
+    },
+    {
+      "id": "MAT.26.2",
+      "number": 2,
+      "text": "Wiecie, że za dwa dni będzie Pascha, a Syn Człowieczy zostanie wydany na ukrzyżowanie.",
+      "sourceRefs": [
+        "orig.MAT.26.2"
+      ]
+    },
+    {
+      "id": "MAT.26.3",
+      "number": 3,
+      "text": "Wtedy arcykapłani i starsi ludu zgromadzili się na dziedzińcu arcykapłana zwanego Kajfaszem",
+      "sourceRefs": [
+        "orig.MAT.26.3"
+      ]
+    },
+    {
+      "id": "MAT.26.4",
+      "number": 4,
+      "text": "i naradzali się, aby Jezusa podstępnie schwytać i zabić.",
+      "sourceRefs": [
+        "orig.MAT.26.4"
+      ]
+    },
+    {
+      "id": "MAT.26.5",
+      "number": 5,
+      "text": "Mówili zaś: Nie w święto, aby nie powstało zamieszanie wśród ludu.",
+      "sourceRefs": [
+        "orig.MAT.26.5"
+      ]
+    },
+    {
+      "id": "MAT.26.6",
+      "number": 6,
+      "text": "A gdy Jezus był w Betanii, w domu Szymona Trędowatego,",
+      "sourceRefs": [
+        "orig.MAT.26.6"
+      ]
+    },
+    {
+      "id": "MAT.26.7",
+      "number": 7,
+      "text": "podeszła do Niego kobieta z alabastrowym naczyniem drogocennego olejku i wylała go na Jego głowę, gdy leżał przy stole.",
+      "sourceRefs": [
+        "orig.MAT.26.7"
+      ]
+    },
+    {
+      "id": "MAT.26.8",
+      "number": 8,
+      "text": "A uczniowie, widząc to, oburzyli się i mówili: Po co ta strata?",
+      "sourceRefs": [
+        "orig.MAT.26.8"
+      ]
+    },
+    {
+      "id": "MAT.26.9",
+      "number": 9,
+      "text": "Można było bowiem drogo to sprzedać i dać ubogim.",
+      "sourceRefs": [
+        "orig.MAT.26.9"
+      ]
+    },
+    {
+      "id": "MAT.26.10",
+      "number": 10,
+      "text": "Jezus zaś, poznawszy to, powiedział im: Dlaczego sprawiacie kobiecie przykrość? Dobry bowiem czyn spełniła wobec Mnie.",
+      "sourceRefs": [
+        "orig.MAT.26.10"
+      ]
+    },
+    {
+      "id": "MAT.26.11",
+      "number": 11,
+      "text": "Ubogich bowiem zawsze macie ze sobą, Mnie zaś nie zawsze macie.",
+      "sourceRefs": [
+        "orig.MAT.26.11"
+      ]
+    },
+    {
+      "id": "MAT.26.12",
+      "number": 12,
+      "text": "Wylewając bowiem ten olejek na Moje ciało, uczyniła to na Mój pogrzeb.",
+      "sourceRefs": [
+        "orig.MAT.26.12"
+      ]
+    },
+    {
+      "id": "MAT.26.13",
+      "number": 13,
+      "text": "Amen, mówię wam: gdziekolwiek na całym świecie będzie głoszona ta dobra nowina, będzie się też opowiadać o tym, co ona uczyniła, na jej pamiątkę.",
+      "sourceRefs": [
+        "orig.MAT.26.13"
+      ]
+    },
+    {
+      "id": "MAT.26.14",
+      "number": 14,
+      "text": "Wtedy jeden z dwunastu, zwany Judaszem Iskariotą, poszedł do arcykapłanów",
+      "sourceRefs": [
+        "orig.MAT.26.14"
+      ]
+    },
+    {
+      "id": "MAT.26.15",
+      "number": 15,
+      "text": "i powiedział: Co chcecie mi dać, a ja wam Go wydam? Oni zaś wyznaczyli mu trzydzieści srebrników.",
+      "sourceRefs": [
+        "orig.MAT.26.15"
+      ]
+    },
+    {
+      "id": "MAT.26.16",
+      "number": 16,
+      "text": "I odtąd szukał sposobności, aby Go wydać.",
+      "sourceRefs": [
+        "orig.MAT.26.16"
+      ]
+    },
+    {
+      "id": "MAT.26.17",
+      "number": 17,
+      "text": "A w pierwszy dzień Przaśników uczniowie podeszli do Jezusa, mówiąc: Gdzie chcesz, abyśmy Ci przygotowali spożycie Paschy?",
+      "sourceRefs": [
+        "orig.MAT.26.17"
+      ]
+    },
+    {
+      "id": "MAT.26.18",
+      "number": 18,
+      "text": "On zaś powiedział: Idźcie do miasta do pewnego człowieka i powiedzcie mu: Nauczyciel mówi: Mój czas jest bliski; u ciebie spożyję Paschę z Moimi uczniami.",
+      "sourceRefs": [
+        "orig.MAT.26.18"
+      ]
+    },
+    {
+      "id": "MAT.26.19",
+      "number": 19,
+      "text": "I uczniowie uczynili tak, jak nakazał im Jezus, i przygotowali Paschę.",
+      "sourceRefs": [
+        "orig.MAT.26.19"
+      ]
+    },
+    {
+      "id": "MAT.26.20",
+      "number": 20,
+      "text": "A gdy nastał wieczór, leżał przy stole z dwunastoma uczniami.",
+      "sourceRefs": [
+        "orig.MAT.26.20"
+      ]
+    },
+    {
+      "id": "MAT.26.21",
+      "number": 21,
+      "text": "A gdy jedli, powiedział: Amen, mówię wam, że jeden z was Mnie wyda.",
+      "sourceRefs": [
+        "orig.MAT.26.21"
+      ]
+    },
+    {
+      "id": "MAT.26.22",
+      "number": 22,
+      "text": "A oni, bardzo zasmuceni, zaczęli mówić Mu jeden po drugim: Czy to ja, Panie?",
+      "sourceRefs": [
+        "orig.MAT.26.22"
+      ]
+    },
+    {
+      "id": "MAT.26.23",
+      "number": 23,
+      "text": "On zaś odpowiedział: Ten, który zanurzył ze Mną rękę w misie, ten Mnie wyda.",
+      "sourceRefs": [
+        "orig.MAT.26.23"
+      ]
+    },
+    {
+      "id": "MAT.26.24",
+      "number": 24,
+      "text": "Syn Człowieczy wprawdzie odchodzi, jak napisano o Nim, biada jednak temu człowiekowi, przez którego Syn Człowieczy jest wydawany; dobrze byłoby dla niego, gdyby ten człowiek się nie narodził.",
+      "sourceRefs": [
+        "orig.MAT.26.24"
+      ]
+    },
+    {
+      "id": "MAT.26.25",
+      "number": 25,
+      "text": "Judasz zaś, który Go wydawał, odpowiedział: Czy to ja, Rabbi? Mówi mu: Ty powiedziałeś.",
+      "sourceRefs": [
+        "orig.MAT.26.25"
+      ]
+    },
+    {
+      "id": "MAT.26.26",
+      "number": 26,
+      "text": "A gdy jedli, Jezus wziął chleb, pobłogosławił, połamał i dawszy uczniom, powiedział: Bierzcie, jedzcie, to jest Moje ciało.",
+      "sourceRefs": [
+        "orig.MAT.26.26"
+      ]
+    },
+    {
+      "id": "MAT.26.27",
+      "number": 27,
+      "text": "I wziąwszy kielich i podziękowawszy, dał im, mówiąc: Pijcie z niego wszyscy,",
+      "sourceRefs": [
+        "orig.MAT.26.27"
+      ]
+    },
+    {
+      "id": "MAT.26.28",
+      "number": 28,
+      "text": "to bowiem jest Moja krew przymierza, wylana za wielu na odpuszczenie grzechów.",
+      "sourceRefs": [
+        "orig.MAT.26.28"
+      ]
+    },
+    {
+      "id": "MAT.26.29",
+      "number": 29,
+      "text": "Mówię wam zaś: odtąd nie będę pił z tego owocu winorośli aż do tego dnia, gdy będę go pił z wami nowy w Królestwie mojego Ojca.",
+      "sourceRefs": [
+        "orig.MAT.26.29"
+      ]
+    },
+    {
+      "id": "MAT.26.30",
+      "number": 30,
+      "text": "A zaśpiewawszy hymn, wyszli na Górę Oliwną.",
+      "sourceRefs": [
+        "orig.MAT.26.30"
+      ]
+    },
+    {
+      "id": "MAT.26.31",
+      "number": 31,
+      "text": "Wtedy Jezus mówi im: Wy wszyscy zgorszycie się Mną tej nocy, napisano bowiem: Uderzę pasterza, a owce stada się rozproszą.",
+      "sourceRefs": [
+        "orig.MAT.26.31"
+      ]
+    },
+    {
+      "id": "MAT.26.32",
+      "number": 32,
+      "text": "Po moim zmartwychwstaniu zaś poprzedzę was do Galilei.",
+      "sourceRefs": [
+        "orig.MAT.26.32"
+      ]
+    },
+    {
+      "id": "MAT.26.33",
+      "number": 33,
+      "text": "Piotr zaś odpowiedział Mu: Choćby wszyscy zgorszyli się Tobą, ja nigdy się nie zgorszę.",
+      "sourceRefs": [
+        "orig.MAT.26.33"
+      ]
+    },
+    {
+      "id": "MAT.26.34",
+      "number": 34,
+      "text": "Jezus powiedział mu: Amen, mówię ci, że tej nocy, zanim kogut zapieje, trzy razy się Mnie wyprzesz.",
+      "sourceRefs": [
+        "orig.MAT.26.34"
+      ]
+    },
+    {
+      "id": "MAT.26.35",
+      "number": 35,
+      "text": "Piotr mówi Mu: Choćbym miał z Tobą umrzeć, nie wyprę się Ciebie. Podobnie powiedzieli wszyscy uczniowie.",
+      "sourceRefs": [
+        "orig.MAT.26.35"
+      ]
+    },
+    {
+      "id": "MAT.26.36",
+      "number": 36,
+      "text": "Wtedy Jezus przychodzi z nimi do miejsca zwanego Getsemani i mówi uczniom: Usiądźcie tutaj, aż odejdę tam i się pomodlę.",
+      "sourceRefs": [
+        "orig.MAT.26.36"
+      ]
+    },
+    {
+      "id": "MAT.26.37",
+      "number": 37,
+      "text": "I wziąwszy Piotra oraz dwóch synów Zebedeusza, zaczął się smucić i trwożyć.",
+      "sourceRefs": [
+        "orig.MAT.26.37"
+      ]
+    },
+    {
+      "id": "MAT.26.38",
+      "number": 38,
+      "text": "Wtedy mówi im: Moja dusza jest smutna aż do śmierci; zostańcie tu i czuwajcie ze Mną.",
+      "sourceRefs": [
+        "orig.MAT.26.38"
+      ]
+    },
+    {
+      "id": "MAT.26.39",
+      "number": 39,
+      "text": "I poszedłszy nieco dalej, upadł na twarz, modląc się i mówiąc: Mój Ojcze, jeśli to możliwe, niech ten kielich Mnie ominie; jednak nie jak Ja chcę, lecz jak Ty.",
+      "sourceRefs": [
+        "orig.MAT.26.39"
+      ]
+    },
+    {
+      "id": "MAT.26.40",
+      "number": 40,
+      "text": "I przychodzi do uczniów i znajduje ich śpiących, i mówi Piotrowi: Tak więc nie mogliście jednej godziny czuwać ze Mną?",
+      "sourceRefs": [
+        "orig.MAT.26.40"
+      ]
+    },
+    {
+      "id": "MAT.26.41",
+      "number": 41,
+      "text": "Czuwajcie i módlcie się, abyście nie weszli w pokusę; duch wprawdzie jest ochotny, ciało zaś słabe.",
+      "sourceRefs": [
+        "orig.MAT.26.41"
+      ]
+    },
+    {
+      "id": "MAT.26.42",
+      "number": 42,
+      "text": "Znów, po raz drugi, odszedł i modlił się, mówiąc: Mój Ojcze, jeśli to nie może przeminąć, żebym tego nie pił, niech się stanie Twoja wola.",
+      "sourceRefs": [
+        "orig.MAT.26.42"
+      ]
+    },
+    {
+      "id": "MAT.26.43",
+      "number": 43,
+      "text": "I przyszedłszy, znów znalazł ich śpiących, bo ich oczy były obciążone.",
+      "sourceRefs": [
+        "orig.MAT.26.43"
+      ]
+    },
+    {
+      "id": "MAT.26.44",
+      "number": 44,
+      "text": "I zostawiwszy ich, znów odszedł i modlił się po raz trzeci, wypowiadając znów to samo słowo.",
+      "sourceRefs": [
+        "orig.MAT.26.44"
+      ]
+    },
+    {
+      "id": "MAT.26.45",
+      "number": 45,
+      "text": "Wtedy przychodzi do uczniów i mówi im: Śpijcie dalej i odpoczywajcie; oto zbliżyła się godzina i Syn Człowieczy jest wydawany w ręce grzeszników.",
+      "sourceRefs": [
+        "orig.MAT.26.45"
+      ]
+    },
+    {
+      "id": "MAT.26.46",
+      "number": 46,
+      "text": "Wstawajcie, chodźmy; oto zbliżył się ten, który Mnie wydaje.",
+      "sourceRefs": [
+        "orig.MAT.26.46"
+      ]
+    },
+    {
+      "id": "MAT.26.47",
+      "number": 47,
+      "text": "A gdy On jeszcze mówił, oto Judasz, jeden z dwunastu, przyszedł, a z nim wielki tłum z mieczami i kijami, od arcykapłanów i starszych ludu.",
+      "sourceRefs": [
+        "orig.MAT.26.47"
+      ]
+    },
+    {
+      "id": "MAT.26.48",
+      "number": 48,
+      "text": "Ten zaś, który Go wydawał, dał im znak, mówiąc: Kogo pocałuję, ten jest; schwytajcie Go.",
+      "sourceRefs": [
+        "orig.MAT.26.48"
+      ]
+    },
+    {
+      "id": "MAT.26.49",
+      "number": 49,
+      "text": "I zaraz podszedł do Jezusa i powiedział: Witaj, Rabbi — i pocałował Go.",
+      "sourceRefs": [
+        "orig.MAT.26.49"
+      ]
+    },
+    {
+      "id": "MAT.26.50",
+      "number": 50,
+      "text": "Jezus zaś powiedział mu: Przyjacielu, po co tu jesteś? Wtedy podeszli, położyli ręce na Jezusa i schwytali Go.",
+      "sourceRefs": [
+        "orig.MAT.26.50"
+      ]
+    },
+    {
+      "id": "MAT.26.51",
+      "number": 51,
+      "text": "A oto jeden z tych, którzy byli z Jezusem, wyciągnął rękę, dobył swojego miecza, uderzył sługę arcykapłana i odciął mu ucho.",
+      "sourceRefs": [
+        "orig.MAT.26.51"
+      ]
+    },
+    {
+      "id": "MAT.26.52",
+      "number": 52,
+      "text": "Wtedy Jezus mówi mu: Włóż swój miecz na jego miejsce, wszyscy bowiem, którzy biorą miecz, od miecza zginą.",
+      "sourceRefs": [
+        "orig.MAT.26.52"
+      ]
+    },
+    {
+      "id": "MAT.26.53",
+      "number": 53,
+      "text": "Czy sądzisz, że nie mogę poprosić mojego Ojca, a On wystawi Mi teraz więcej niż dwanaście legionów aniołów?",
+      "sourceRefs": [
+        "orig.MAT.26.53"
+      ]
+    },
+    {
+      "id": "MAT.26.54",
+      "number": 54,
+      "text": "Jakże więc wypełniłyby się Pisma, że tak musi się stać?",
+      "sourceRefs": [
+        "orig.MAT.26.54"
+      ]
+    },
+    {
+      "id": "MAT.26.55",
+      "number": 55,
+      "text": "W tej godzinie Jezus powiedział tłumom: Jak na zbójcę wyszliście z mieczami i kijami, aby Mnie schwytać? Codziennie siedziałem w świątyni, nauczając, a nie schwytaliście Mnie.",
+      "sourceRefs": [
+        "orig.MAT.26.55"
+      ]
+    },
+    {
+      "id": "MAT.26.56",
+      "number": 56,
+      "text": "To wszystko zaś stało się, aby wypełniły się Pisma proroków. Wtedy wszyscy uczniowie, zostawiwszy Go, uciekli.",
+      "sourceRefs": [
+        "orig.MAT.26.56"
+      ]
+    },
+    {
+      "id": "MAT.26.57",
+      "number": 57,
+      "text": "Ci zaś, którzy schwytali Jezusa, poprowadzili Go do Kajfasza, arcykapłana, gdzie zgromadzili się uczeni w Piśmie i starsi.",
+      "sourceRefs": [
+        "orig.MAT.26.57"
+      ]
+    },
+    {
+      "id": "MAT.26.58",
+      "number": 58,
+      "text": "Piotr zaś szedł za Nim z daleka aż do dziedzińca arcykapłana, a wszedłszy do środka, usiadł ze służbą, aby zobaczyć koniec.",
+      "sourceRefs": [
+        "orig.MAT.26.58"
+      ]
+    },
+    {
+      "id": "MAT.26.59",
+      "number": 59,
+      "text": "Arcykapłani zaś i cała Rada szukali fałszywego świadectwa przeciw Jezusowi, aby Go zgładzić,",
+      "sourceRefs": [
+        "orig.MAT.26.59"
+      ]
+    },
+    {
+      "id": "MAT.26.60",
+      "number": 60,
+      "text": "lecz nie znaleźli, choć podchodziło wielu fałszywych świadków. W końcu zaś podeszło dwóch",
+      "sourceRefs": [
+        "orig.MAT.26.60"
+      ]
+    },
+    {
+      "id": "MAT.26.61",
+      "number": 61,
+      "text": "i powiedzieli: Ten powiedział: Mogę zburzyć przybytek Boga i w trzy dni go odbudować.",
+      "sourceRefs": [
+        "orig.MAT.26.61"
+      ]
+    },
+    {
+      "id": "MAT.26.62",
+      "number": 62,
+      "text": "A arcykapłan wstał i powiedział Mu: Nic nie odpowiadasz? Co ci przeciw Tobie świadczą?",
+      "sourceRefs": [
+        "orig.MAT.26.62"
+      ]
+    },
+    {
+      "id": "MAT.26.63",
+      "number": 63,
+      "text": "Jezus zaś milczał. A arcykapłan powiedział Mu: Zaklinam Cię na Boga żywego, abyś nam powiedział, czy Ty jesteś Mesjaszem, Synem Boga.",
+      "sourceRefs": [
+        "orig.MAT.26.63"
+      ]
+    },
+    {
+      "id": "MAT.26.64",
+      "number": 64,
+      "text": "Jezus mówi mu: Ty powiedziałeś. Jednak mówię wam: odtąd ujrzycie Syna Człowieczego siedzącego po prawicy Mocy i przychodzącego na obłokach nieba.",
+      "sourceRefs": [
+        "orig.MAT.26.64"
+      ]
+    },
+    {
+      "id": "MAT.26.65",
+      "number": 65,
+      "text": "Wtedy arcykapłan rozdarł swoje szaty, mówiąc: Zbluźnił! Po co nam jeszcze świadkowie? Oto teraz usłyszeliście bluźnierstwo.",
+      "sourceRefs": [
+        "orig.MAT.26.65"
+      ]
+    },
+    {
+      "id": "MAT.26.66",
+      "number": 66,
+      "text": "Jak wam się wydaje? Oni zaś odpowiedzieli: Winien jest śmierci.",
+      "sourceRefs": [
+        "orig.MAT.26.66"
+      ]
+    },
+    {
+      "id": "MAT.26.67",
+      "number": 67,
+      "text": "Wtedy pluli Mu w twarz i bili Go pięściami, inni zaś policzkowali,",
+      "sourceRefs": [
+        "orig.MAT.26.67"
+      ]
+    },
+    {
+      "id": "MAT.26.68",
+      "number": 68,
+      "text": "mówiąc: Prorokuj nam, Mesjaszu, kto jest tym, który Cię uderzył?",
+      "sourceRefs": [
+        "orig.MAT.26.68"
+      ]
+    },
+    {
+      "id": "MAT.26.69",
+      "number": 69,
+      "text": "Piotr zaś siedział na zewnątrz na dziedzińcu; i podeszła do niego pewna służąca, mówiąc: I ty byłeś z Jezusem Galilejczykiem.",
+      "sourceRefs": [
+        "orig.MAT.26.69"
+      ]
+    },
+    {
+      "id": "MAT.26.70",
+      "number": 70,
+      "text": "On zaś zaprzeczył przed wszystkimi, mówiąc: Nie wiem, co mówisz.",
+      "sourceRefs": [
+        "orig.MAT.26.70"
+      ]
+    },
+    {
+      "id": "MAT.26.71",
+      "number": 71,
+      "text": "A gdy wyszedł do bramy, zobaczyła go inna i mówi tym, którzy tam byli: Ten był z Jezusem Nazarejczykiem.",
+      "sourceRefs": [
+        "orig.MAT.26.71"
+      ]
+    },
+    {
+      "id": "MAT.26.72",
+      "number": 72,
+      "text": "I znów zaprzeczył pod przysięgą: Nie znam tego człowieka.",
+      "sourceRefs": [
+        "orig.MAT.26.72"
+      ]
+    },
+    {
+      "id": "MAT.26.73",
+      "number": 73,
+      "text": "Po chwili zaś ci, którzy tam stali, podeszli i powiedzieli Piotrowi: Prawdziwie i ty jesteś z nich, bo i twoja mowa cię zdradza.",
+      "sourceRefs": [
+        "orig.MAT.26.73"
+      ]
+    },
+    {
+      "id": "MAT.26.74",
+      "number": 74,
+      "text": "Wtedy zaczął się zaklinać i przysięgać: Nie znam tego człowieka. I zaraz kogut zapiał.",
+      "sourceRefs": [
+        "orig.MAT.26.74"
+      ]
+    },
+    {
+      "id": "MAT.26.75",
+      "number": 75,
+      "text": "I Piotr przypomniał sobie słowo Jezusa, który powiedział: Zanim kogut zapieje, trzy razy się Mnie wyprzesz. I wyszedł na zewnątrz, i gorzko zapłakał.",
+      "sourceRefs": [
+        "orig.MAT.26.75"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.MAT.26.1",
+      "verseNumber": 1,
+      "text": "Καὶ ἐγένετο ὅτε ἐτέλεσεν ὁ Ἰησοῦς πάντας τοὺς λόγους τούτους, εἶπεν τοῖς μαθηταῖς αὐτοῦ· Kai egeneto ote etelesen o Iēsoys pantas toys logoys toytoys, eipen tois mathētais aytoy· Lematy: γίνομαι, τελέω, Ἰησοῦς, πᾶς, λόγος, λέγω, μαθητής."
+    },
+    {
+      "id": "orig.MAT.26.2",
+      "verseNumber": 2,
+      "text": "Οἴδατε ὅτι μετὰ δύο ἡμέρας τὸ πάσχα γίνεται, καὶ ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοται εἰς τὸ σταυρωθῆναι. Oidate oti meta dyo ēmeras to pascha ginetai, kai o yios toy anthrōpoy paradidotai eis to stayrōthēnai. Lematy: οἶδα, δύο, ἡμέρα, πάσχα, γίνομαι, υἱός, ἄνθρωπος, παραδίδωμι, σταυρόω."
+    },
+    {
+      "id": "orig.MAT.26.3",
+      "verseNumber": 3,
+      "text": "Τότε συνήχθησαν οἱ ἀρχιερεῖς καὶ οἱ πρεσβύτεροι τοῦ λαοῦ εἰς τὴν αὐλὴν τοῦ ἀρχιερέως τοῦ λεγομένου Καϊάφα, Tote synēchthēsan oi archiereis kai oi presbyteroi toy laoy eis tēn aylēn toy archiereōs toy legomenoy Kaiapha, Lematy: συνάγω, ἀρχιερεύς, πρεσβύτερος, λαός, αὐλή, λέγω, Καϊάφας."
+    },
+    {
+      "id": "orig.MAT.26.4",
+      "verseNumber": 4,
+      "text": "καὶ συνεβουλεύσαντο ἵνα τὸν Ἰησοῦν δόλῳ κρατήσωσιν καὶ ἀποκτείνωσιν· kai syneboyleysanto ina ton Iēsoyn dolō kratēsōsin kai apokteinōsin· Lematy: συμβουλεύω, Ἰησοῦς, δόλος, κρατέω, ἀποκτείνω."
+    },
+    {
+      "id": "orig.MAT.26.5",
+      "verseNumber": 5,
+      "text": "ἔλεγον δέ· Μὴ ἐν τῇ ἑορτῇ, ἵνα μὴ θόρυβος γένηται ἐν τῷ λαῷ. elegon de· Mē en tē eortē, ina mē thorybos genētai en tō laō. Lematy: λέγω, ἑορτή, θόρυβος, γίνομαι, λαός."
+    },
+    {
+      "id": "orig.MAT.26.6",
+      "verseNumber": 6,
+      "text": "Τοῦ δὲ Ἰησοῦ γενομένου ἐν Βηθανίᾳ ἐν οἰκίᾳ Σίμωνος τοῦ λεπροῦ, Toy de Iēsoy genomenoy en Bēthania en oikia Simōnos toy leproy, Lematy: Ἰησοῦς, γίνομαι, Βηθανία, οἰκία, Σίμων, λεπρός."
+    },
+    {
+      "id": "orig.MAT.26.7",
+      "verseNumber": 7,
+      "text": "προσῆλθεν αὐτῷ γυνὴ ἔχουσα ἀλάβαστρον μύρου βαρυτίμου καὶ κατέχεεν ἐπὶ τῆς κεφαλῆς αὐτοῦ ἀνακειμένου. prosēlthen aytō gynē echoysa alabastron myroy barytimoy kai katecheen epi tēs kephalēs aytoy anakeimenoy. Lematy: προσέρχομαι, γυνή, ἔχω, ἀλάβαστρον, μύρον, βαρύτιμος, καταχέω, κεφαλή, ἀνάκειμαι."
+    },
+    {
+      "id": "orig.MAT.26.8",
+      "verseNumber": 8,
+      "text": "ἰδόντες δὲ οἱ μαθηταὶ ἠγανάκτησαν λέγοντες· Εἰς τί ἡ ἀπώλεια αὕτη; idontes de oi mathētai ēganaktēsan legontes· Eis ti ē apōleia aytē; Lematy: ὁράω, μαθητής, ἀγανακτέω, λέγω, ἀπώλεια."
+    },
+    {
+      "id": "orig.MAT.26.9",
+      "verseNumber": 9,
+      "text": "ἐδύνατο γὰρ τοῦτο πραθῆναι πολλοῦ καὶ δοθῆναι πτωχοῖς. edynato gar toyto prathēnai polloy kai dothēnai ptōchois. Lematy: δύναμαι, πιπράσκω, πολύς, δίδωμι, πτωχός."
+    },
+    {
+      "id": "orig.MAT.26.10",
+      "verseNumber": 10,
+      "text": "γνοὺς δὲ ὁ Ἰησοῦς εἶπεν αὐτοῖς· Τί κόπους παρέχετε τῇ γυναικί; ἔργον γὰρ καλὸν ἠργάσατο εἰς ἐμέ· gnoys de o Iēsoys eipen aytois· Ti kopoys parechete tē gynaiki; ergon gar kalon ērgasato eis eme· Lematy: γινώσκω, Ἰησοῦς, λέγω, κόπος, παρέχω, γυνή, ἔργον, καλός, ἐργάζομαι."
+    },
+    {
+      "id": "orig.MAT.26.11",
+      "verseNumber": 11,
+      "text": "πάντοτε γὰρ τοὺς πτωχοὺς ἔχετε μεθ’ ἑαυτῶν, ἐμὲ δὲ οὐ πάντοτε ἔχετε· pantote gar toys ptōchoys echete meth’ eaytōn, eme de oy pantote echete· Lematy: πτωχός, ἔχω."
+    },
+    {
+      "id": "orig.MAT.26.12",
+      "verseNumber": 12,
+      "text": "βαλοῦσα γὰρ αὕτη τὸ μύρον τοῦτο ἐπὶ τοῦ σώματός μου πρὸς τὸ ἐνταφιάσαι με ἐποίησεν. baloysa gar aytē to myron toyto epi toy sōmatos moy pros to entaphiasai me epoiēsen. Lematy: βάλλω, μύρον, σῶμα, ἐνταφιάζω, ποιέω."
+    },
+    {
+      "id": "orig.MAT.26.13",
+      "verseNumber": 13,
+      "text": "ἀμὴν λέγω ὑμῖν, ὅπου ἐὰν κηρυχθῇ τὸ εὐαγγέλιον τοῦτο ἐν ὅλῳ τῷ κόσμῳ, λαληθήσεται καὶ ὃ ἐποίησεν αὕτη εἰς μνημόσυνον αὐτῆς. amēn legō ymin, opoy ean kērychthē to eyaggelion toyto en olō tō kosmō, lalēthēsetai kai o epoiēsen aytē eis mnēmosynon aytēs. Lematy: λέγω, κηρύσσω, εὐαγγέλιον, ὅλος, κόσμος, λαλέω, ποιέω, μνημόσυνον."
+    },
+    {
+      "id": "orig.MAT.26.14",
+      "verseNumber": 14,
+      "text": "Τότε πορευθεὶς εἷς τῶν δώδεκα, ὁ λεγόμενος Ἰούδας Ἰσκαριώτης, πρὸς τοὺς ἀρχιερεῖς Tote poreytheis eis tōn dōdeka, o legomenos Ioydas Iskariōtēs, pros toys archiereis Lematy: πορεύομαι, εἷς, δώδεκα, λέγω, Ἰούδας, Ἰσκαριώτης, ἀρχιερεύς."
+    },
+    {
+      "id": "orig.MAT.26.15",
+      "verseNumber": 15,
+      "text": "εἶπεν· Τί θέλετέ μοι δοῦναι κἀγὼ ὑμῖν παραδώσω αὐτόν; οἱ δὲ ἔστησαν αὐτῷ τριάκοντα ἀργύρια. eipen· Ti thelete moi doynai kagō ymin paradōsō ayton; oi de estēsan aytō triakonta argyria. Lematy: λέγω, θέλω, δίδωμι, παραδίδωμι, ἵστημι, τριάκοντα, ἀργύριον."
+    },
+    {
+      "id": "orig.MAT.26.16",
+      "verseNumber": 16,
+      "text": "καὶ ἀπὸ τότε ἐζήτει εὐκαιρίαν ἵνα αὐτὸν παραδῷ. kai apo tote ezētei eykairian ina ayton paradō. Lematy: ζητέω, εὐκαιρία, παραδίδωμι."
+    },
+    {
+      "id": "orig.MAT.26.17",
+      "verseNumber": 17,
+      "text": "Τῇ δὲ πρώτῃ τῶν ἀζύμων προσῆλθον οἱ μαθηταὶ τῷ Ἰησοῦ λέγοντες· Ποῦ θέλεις ἑτοιμάσωμέν σοι φαγεῖν τὸ πάσχα; Tē de prōtē tōn azymōn prosēlthon oi mathētai tō Iēsoy legontes· Poy theleis etoimasōmen soi phagein to pascha; Lematy: πρῶτος, ἄζυμος, προσέρχομαι, μαθητής, Ἰησοῦς, λέγω, θέλω, ἑτοιμάζω, ἐσθίω, πάσχα."
+    },
+    {
+      "id": "orig.MAT.26.18",
+      "verseNumber": 18,
+      "text": "ὁ δὲ εἶπεν· Ὑπάγετε εἰς τὴν πόλιν πρὸς τὸν δεῖνα καὶ εἴπατε αὐτῷ· Ὁ διδάσκαλος λέγει· Ὁ καιρός μου ἐγγύς ἐστιν· πρὸς σὲ ποιῶ τὸ πάσχα μετὰ τῶν μαθητῶν μου. o de eipen· Ypagete eis tēn polin pros ton deina kai eipate aytō· O didaskalos legei· O kairos moy eggys estin· pros se poiō to pascha meta tōn mathētōn moy. Lematy: λέγω, ὑπάγω, πόλις, δεῖνα, διδάσκαλος, καιρός, εἰμί, ποιέω, πάσχα, μαθητής."
+    },
+    {
+      "id": "orig.MAT.26.19",
+      "verseNumber": 19,
+      "text": "καὶ ἐποίησαν οἱ μαθηταὶ ὡς συνέταξεν αὐτοῖς ὁ Ἰησοῦς, καὶ ἡτοίμασαν τὸ πάσχα. kai epoiēsan oi mathētai ōs synetaxen aytois o Iēsoys, kai ētoimasan to pascha. Lematy: ποιέω, μαθητής, συντάσσω, Ἰησοῦς, ἑτοιμάζω, πάσχα."
+    },
+    {
+      "id": "orig.MAT.26.20",
+      "verseNumber": 20,
+      "text": "Ὀψίας δὲ γενομένης ἀνέκειτο μετὰ τῶν δώδεκα μαθητῶν Opsias de genomenēs anekeito meta tōn dōdeka mathētōn Lematy: ὀψία, γίνομαι, ἀνάκειμαι, δώδεκα, μαθητής."
+    },
+    {
+      "id": "orig.MAT.26.21",
+      "verseNumber": 21,
+      "text": "καὶ ἐσθιόντων αὐτῶν εἶπεν· Ἀμὴν λέγω ὑμῖν ὅτι εἷς ἐξ ὑμῶν παραδώσει με. kai esthiontōn aytōn eipen· Amēn legō ymin oti eis ex ymōn paradōsei me. Lematy: ἐσθίω, λέγω, εἷς, παραδίδωμι."
+    },
+    {
+      "id": "orig.MAT.26.22",
+      "verseNumber": 22,
+      "text": "καὶ λυπούμενοι σφόδρα ἤρξαντο λέγειν αὐτῷ εἷς ἕκαστος· Μήτι ἐγώ εἰμι, κύριε; kai lypoymenoi sphodra ērxanto legein aytō eis ekastos· Mēti egō eimi, kyrie; Lematy: λυπέω, ἄρχω, λέγω, εἷς, ἕκαστος, εἰμί, κύριος."
+    },
+    {
+      "id": "orig.MAT.26.23",
+      "verseNumber": 23,
+      "text": "ὁ δὲ ἀποκριθεὶς εἶπεν· Ὁ ἐμβάψας μετ’ ἐμοῦ τὴν χεῖρα ἐν τῷ τρυβλίῳ οὗτός με παραδώσει· o de apokritheis eipen· O embapsas met’ emoy tēn cheira en tō trybliō oytos me paradōsei· Lematy: ἀποκρίνομαι, λέγω, ἐμβάπτω, χείρ, τρύβλιον, παραδίδωμι."
+    },
+    {
+      "id": "orig.MAT.26.24",
+      "verseNumber": 24,
+      "text": "ὁ μὲν υἱὸς τοῦ ἀνθρώπου ὑπάγει καθὼς γέγραπται περὶ αὐτοῦ, οὐαὶ δὲ τῷ ἀνθρώπῳ ἐκείνῳ δι’ οὗ ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοται· καλὸν ἦν αὐτῷ εἰ οὐκ ἐγεννήθη ὁ ἄνθρωπος ἐκεῖνος. o men yios toy anthrōpoy ypagei kathōs gegraptai peri aytoy, oyai de tō anthrōpō ekeinō di’ oy o yios toy anthrōpoy paradidotai· kalon ēn aytō ei oyk egennēthē o anthrōpos ekeinos. Lematy: υἱός, ἄνθρωπος, ὑπάγω, γράφω, παραδίδωμι, καλός, εἰμί, γεννάω."
+    },
+    {
+      "id": "orig.MAT.26.25",
+      "verseNumber": 25,
+      "text": "ἀποκριθεὶς δὲ Ἰούδας ὁ παραδιδοὺς αὐτὸν εἶπεν· Μήτι ἐγώ εἰμι, ῥαββί; λέγει αὐτῷ· Σὺ εἶπας. apokritheis de Ioydas o paradidoys ayton eipen· Mēti egō eimi, rabbi; legei aytō· Sy eipas. Lematy: ἀποκρίνομαι, Ἰούδας, παραδίδωμι, λέγω, εἰμί, ῥαββί."
+    },
+    {
+      "id": "orig.MAT.26.26",
+      "verseNumber": 26,
+      "text": "Ἐσθιόντων δὲ αὐτῶν λαβὼν ὁ Ἰησοῦς ἄρτον καὶ εὐλογήσας ἔκλασεν καὶ δοὺς τοῖς μαθηταῖς εἶπεν· Λάβετε φάγετε, τοῦτό ἐστιν τὸ σῶμά μου. Esthiontōn de aytōn labōn o Iēsoys arton kai eylogēsas eklasen kai doys tois mathētais eipen· Labete phagete, toyto estin to sōma moy. Lematy: ἐσθίω, λαμβάνω, Ἰησοῦς, ἄρτος, εὐλογέω, κλάω, δίδωμι, μαθητής, λέγω, εἰμί, σῶμα."
+    },
+    {
+      "id": "orig.MAT.26.27",
+      "verseNumber": 27,
+      "text": "καὶ λαβὼν ποτήριον καὶ εὐχαριστήσας ἔδωκεν αὐτοῖς λέγων· Πίετε ἐξ αὐτοῦ πάντες, kai labōn potērion kai eycharistēsas edōken aytois legōn· Piete ex aytoy pantes, Lematy: λαμβάνω, ποτήριον, εὐχαριστέω, δίδωμι, λέγω, πίνω, πᾶς."
+    },
+    {
+      "id": "orig.MAT.26.28",
+      "verseNumber": 28,
+      "text": "τοῦτο γάρ ἐστιν τὸ αἷμά μου τῆς διαθήκης τὸ περὶ πολλῶν ἐκχυννόμενον εἰς ἄφεσιν ἁμαρτιῶν· toyto gar estin to aima moy tēs diathēkēs to peri pollōn ekchynnomenon eis aphesin amartiōn· Lematy: εἰμί, αἷμα, διαθήκη, πολύς, ἐκχέω, ἄφεσις, ἁμαρτία."
+    },
+    {
+      "id": "orig.MAT.26.29",
+      "verseNumber": 29,
+      "text": "λέγω δὲ ὑμῖν, οὐ μὴ πίω ἀπ’ ἄρτι ἐκ τούτου τοῦ γενήματος τῆς ἀμπέλου ἕως τῆς ἡμέρας ἐκείνης ὅταν αὐτὸ πίνω μεθ’ ὑμῶν καινὸν ἐν τῇ βασιλείᾳ τοῦ πατρός μου. legō de ymin, oy mē piō ap’ arti ek toytoy toy genēmatos tēs ampeloy eōs tēs ēmeras ekeinēs otan ayto pinō meth’ ymōn kainon en tē basileia toy patros moy. Lematy: λέγω, πίνω, γένημα, ἄμπελος, ἡμέρα, καινός, βασιλεία, πατήρ."
+    },
+    {
+      "id": "orig.MAT.26.30",
+      "verseNumber": 30,
+      "text": "καὶ ὑμνήσαντες ἐξῆλθον εἰς τὸ Ὄρος τῶν Ἐλαιῶν. kai ymnēsantes exēlthon eis to Oros tōn Elaiōn. Lematy: ὑμνέω, ἐξέρχομαι, ὄρος, ἐλαία."
+    },
+    {
+      "id": "orig.MAT.26.31",
+      "verseNumber": 31,
+      "text": "Τότε λέγει αὐτοῖς ὁ Ἰησοῦς· Πάντες ὑμεῖς σκανδαλισθήσεσθε ἐν ἐμοὶ ἐν τῇ νυκτὶ ταύτῃ, γέγραπται γάρ· Πατάξω τὸν ποιμένα, καὶ διασκορπισθήσονται τὰ πρόβατα τῆς ποίμνης· Tote legei aytois o Iēsoys· Pantes ymeis skandalisthēsesthe en emoi en tē nykti taytē, gegraptai gar· Pataxō ton poimena, kai diaskorpisthēsontai ta probata tēs poimnēs· Lematy: λέγω, Ἰησοῦς, πᾶς, σκανδαλίζω, νύξ, γράφω, πατάσσω, ποιμήν, διασκορπίζω, πρόβατον, ποίμνη."
+    },
+    {
+      "id": "orig.MAT.26.32",
+      "verseNumber": 32,
+      "text": "μετὰ δὲ τὸ ἐγερθῆναί με προάξω ὑμᾶς εἰς τὴν Γαλιλαίαν. meta de to egerthēnai me proaxō ymas eis tēn Galilaian. Lematy: ἐγείρω, προάγω, Γαλιλαία."
+    },
+    {
+      "id": "orig.MAT.26.33",
+      "verseNumber": 33,
+      "text": "ἀποκριθεὶς δὲ ὁ Πέτρος εἶπεν αὐτῷ· Εἰ πάντες σκανδαλισθήσονται ἐν σοί, ἐγὼ οὐδέποτε σκανδαλισθήσομαι. apokritheis de o Petros eipen aytō· Ei pantes skandalisthēsontai en soi, egō oydepote skandalisthēsomai. Lematy: ἀποκρίνομαι, Πέτρος, λέγω, πᾶς, σκανδαλίζω."
+    },
+    {
+      "id": "orig.MAT.26.34",
+      "verseNumber": 34,
+      "text": "ἔφη αὐτῷ ὁ Ἰησοῦς· Ἀμὴν λέγω σοι ὅτι ἐν ταύτῃ τῇ νυκτὶ πρὶν ἀλέκτορα φωνῆσαι τρὶς ἀπαρνήσῃ με. ephē aytō o Iēsoys· Amēn legō soi oti en taytē tē nykti prin alektora phōnēsai tris aparnēsē me. Lematy: φημί, Ἰησοῦς, λέγω, νύξ, ἀλέκτωρ, φωνέω, ἀπαρνέομαι."
+    },
+    {
+      "id": "orig.MAT.26.35",
+      "verseNumber": 35,
+      "text": "λέγει αὐτῷ ὁ Πέτρος· Κἂν δέῃ με σὺν σοὶ ἀποθανεῖν, οὐ μή σε ἀπαρνήσομαι. ὁμοίως καὶ πάντες οἱ μαθηταὶ εἶπαν. legei aytō o Petros· Kan deē me syn soi apothanein, oy mē se aparnēsomai. omoiōs kai pantes oi mathētai eipan. Lematy: λέγω, Πέτρος, δέω, ἀποθνῄσκω, ἀπαρνέομαι, πᾶς, μαθητής."
+    },
+    {
+      "id": "orig.MAT.26.36",
+      "verseNumber": 36,
+      "text": "Τότε ἔρχεται μετ’ αὐτῶν ὁ Ἰησοῦς εἰς χωρίον λεγόμενον Γεθσημανί, καὶ λέγει τοῖς μαθηταῖς· Καθίσατε αὐτοῦ ἕως οὗ ἀπελθὼν ἐκεῖ προσεύξωμαι. Tote erchetai met’ aytōn o Iēsoys eis chōrion legomenon Gethsēmani, kai legei tois mathētais· Kathisate aytoy eōs oy apelthōn ekei proseyxōmai. Lematy: ἔρχομαι, Ἰησοῦς, χωρίον, λέγω, Γεθσημανί, μαθητής, καθίζω, ἀπέρχομαι, προσεύχομαι."
+    },
+    {
+      "id": "orig.MAT.26.37",
+      "verseNumber": 37,
+      "text": "καὶ παραλαβὼν τὸν Πέτρον καὶ τοὺς δύο υἱοὺς Ζεβεδαίου ἤρξατο λυπεῖσθαι καὶ ἀδημονεῖν. kai paralabōn ton Petron kai toys dyo yioys Zebedaioy ērxato lypeisthai kai adēmonein. Lematy: παραλαμβάνω, Πέτρος, δύο, υἱός, Ζεβεδαῖος, ἄρχω, λυπέω, ἀδημονέω."
+    },
+    {
+      "id": "orig.MAT.26.38",
+      "verseNumber": 38,
+      "text": "τότε λέγει αὐτοῖς· Περίλυπός ἐστιν ἡ ψυχή μου ἕως θανάτου· μείνατε ὧδε καὶ γρηγορεῖτε μετ’ ἐμοῦ. tote legei aytois· Perilypos estin ē psychē moy eōs thanatoy· meinate ōde kai grēgoreite met’ emoy. Lematy: λέγω, περίλυπος, εἰμί, ψυχή, θάνατος, μένω, γρηγορέω."
+    },
+    {
+      "id": "orig.MAT.26.39",
+      "verseNumber": 39,
+      "text": "καὶ προελθὼν μικρὸν ἔπεσεν ἐπὶ πρόσωπον αὐτοῦ προσευχόμενος καὶ λέγων· Πάτερ μου, εἰ δυνατόν ἐστιν, παρελθάτω ἀπ’ ἐμοῦ τὸ ποτήριον τοῦτο· πλὴν οὐχ ὡς ἐγὼ θέλω ἀλλ’ ὡς σύ. kai proelthōn mikron epesen epi prosōpon aytoy proseychomenos kai legōn· Pater moy, ei dynaton estin, parelthatō ap’ emoy to potērion toyto· plēn oych ōs egō thelō all’ ōs sy. Lematy: προέρχομαι, μικρός, πίπτω, πρόσωπον, προσεύχομαι, λέγω, πατήρ, δυνατός, εἰμί, παρέρχομαι, ποτήριον, θέλω."
+    },
+    {
+      "id": "orig.MAT.26.40",
+      "verseNumber": 40,
+      "text": "καὶ ἔρχεται πρὸς τοὺς μαθητὰς καὶ εὑρίσκει αὐτοὺς καθεύδοντας, καὶ λέγει τῷ Πέτρῳ· Οὕτως οὐκ ἰσχύσατε μίαν ὥραν γρηγορῆσαι μετ’ ἐμοῦ; kai erchetai pros toys mathētas kai eyriskei aytoys katheydontas, kai legei tō Petrō· Oytōs oyk ischysate mian ōran grēgorēsai met’ emoy; Lematy: ἔρχομαι, μαθητής, εὑρίσκω, καθεύδω, λέγω, Πέτρος, ἰσχύω, εἷς, ὥρα, γρηγορέω."
+    },
+    {
+      "id": "orig.MAT.26.41",
+      "verseNumber": 41,
+      "text": "γρηγορεῖτε καὶ προσεύχεσθε, ἵνα μὴ εἰσέλθητε εἰς πειρασμόν· τὸ μὲν πνεῦμα πρόθυμον ἡ δὲ σὰρξ ἀσθενής. grēgoreite kai proseychesthe, ina mē eiselthēte eis peirasmon· to men pneyma prothymon ē de sarx asthenēs. Lematy: γρηγορέω, προσεύχομαι, εἰσέρχομαι, πειρασμός, πνεῦμα, πρόθυμος, σάρξ, ἀσθενής."
+    },
+    {
+      "id": "orig.MAT.26.42",
+      "verseNumber": 42,
+      "text": "πάλιν ἐκ δευτέρου ἀπελθὼν προσηύξατο λέγων· Πάτερ μου, εἰ οὐ δύναται τοῦτο παρελθεῖν ἐὰν μὴ αὐτὸ πίω, γενηθήτω τὸ θέλημά σου. palin ek deyteroy apelthōn prosēyxato legōn· Pater moy, ei oy dynatai toyto parelthein ean mē ayto piō, genēthētō to thelēma soy. Lematy: δεύτερος, ἀπέρχομαι, προσεύχομαι, λέγω, πατήρ, δύναμαι, παρέρχομαι, πίνω, γίνομαι, θέλημα."
+    },
+    {
+      "id": "orig.MAT.26.43",
+      "verseNumber": 43,
+      "text": "καὶ ἐλθὼν πάλιν εὗρεν αὐτοὺς καθεύδοντας, ἦσαν γὰρ αὐτῶν οἱ ὀφθαλμοὶ βεβαρημένοι. kai elthōn palin eyren aytoys katheydontas, ēsan gar aytōn oi ophthalmoi bebarēmenoi. Lematy: ἔρχομαι, εὑρίσκω, καθεύδω, εἰμί, ὀφθαλμός, βαρέω."
+    },
+    {
+      "id": "orig.MAT.26.44",
+      "verseNumber": 44,
+      "text": "καὶ ἀφεὶς αὐτοὺς πάλιν ἀπελθὼν προσηύξατο ἐκ τρίτου τὸν αὐτὸν λόγον εἰπὼν πάλιν. kai apheis aytoys palin apelthōn prosēyxato ek tritoy ton ayton logon eipōn palin. Lematy: ἀφίημι, ἀπέρχομαι, προσεύχομαι, τρίτος, αὐτός, λόγος, λέγω."
+    },
+    {
+      "id": "orig.MAT.26.45",
+      "verseNumber": 45,
+      "text": "τότε ἔρχεται πρὸς τοὺς μαθητὰς καὶ λέγει αὐτοῖς· Καθεύδετε τὸ λοιπὸν καὶ ἀναπαύεσθε· ἰδοὺ ἤγγικεν ἡ ὥρα καὶ ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοται εἰς χεῖρας ἁμαρτωλῶν. tote erchetai pros toys mathētas kai legei aytois· Katheydete to loipon kai anapayesthe· idoy ēggiken ē ōra kai o yios toy anthrōpoy paradidotai eis cheiras amartōlōn. Lematy: ἔρχομαι, μαθητής, λέγω, καθεύδω, λοιπός, ἀναπαύω, ἐγγίζω, ὥρα, υἱός, ἄνθρωπος, παραδίδωμι, χείρ, ἁμαρτωλός."
+    },
+    {
+      "id": "orig.MAT.26.46",
+      "verseNumber": 46,
+      "text": "ἐγείρεσθε ἄγωμεν· ἰδοὺ ἤγγικεν ὁ παραδιδούς με. egeiresthe agōmen· idoy ēggiken o paradidoys me. Lematy: ἐγείρω, ἄγω, ἐγγίζω, παραδίδωμι."
+    },
+    {
+      "id": "orig.MAT.26.47",
+      "verseNumber": 47,
+      "text": "Καὶ ἔτι αὐτοῦ λαλοῦντος ἰδοὺ Ἰούδας εἷς τῶν δώδεκα ἦλθεν καὶ μετ’ αὐτοῦ ὄχλος πολὺς μετὰ μαχαιρῶν καὶ ξύλων ἀπὸ τῶν ἀρχιερέων καὶ πρεσβυτέρων τοῦ λαοῦ. Kai eti aytoy laloyntos idoy Ioydas eis tōn dōdeka ēlthen kai met’ aytoy ochlos polys meta machairōn kai xylōn apo tōn archiereōn kai presbyterōn toy laoy. Lematy: λαλέω, Ἰούδας, εἷς, δώδεκα, ἔρχομαι, ὄχλος, πολύς, μάχαιρα, ξύλον, ἀρχιερεύς, πρεσβύτερος, λαός."
+    },
+    {
+      "id": "orig.MAT.26.48",
+      "verseNumber": 48,
+      "text": "ὁ δὲ παραδιδοὺς αὐτὸν ἔδωκεν αὐτοῖς σημεῖον λέγων· Ὃν ἂν φιλήσω αὐτός ἐστιν· κρατήσατε αὐτόν. o de paradidoys ayton edōken aytois sēmeion legōn· On an philēsō aytos estin· kratēsate ayton. Lematy: παραδίδωμι, δίδωμι, σημεῖον, λέγω, φιλέω, εἰμί, κρατέω."
+    },
+    {
+      "id": "orig.MAT.26.49",
+      "verseNumber": 49,
+      "text": "καὶ εὐθέως προσελθὼν τῷ Ἰησοῦ εἶπεν· Χαῖρε, ῥαββί· καὶ κατεφίλησεν αὐτόν. kai eytheōs proselthōn tō Iēsoy eipen· Chaire, rabbi· kai katephilēsen ayton. Lematy: προσέρχομαι, Ἰησοῦς, λέγω, χαίρω, ῥαββί, καταφιλέω."
+    },
+    {
+      "id": "orig.MAT.26.50",
+      "verseNumber": 50,
+      "text": "ὁ δὲ Ἰησοῦς εἶπεν αὐτῷ· Ἑταῖρε, ἐφ’ ὃ πάρει. τότε προσελθόντες ἐπέβαλον τὰς χεῖρας ἐπὶ τὸν Ἰησοῦν καὶ ἐκράτησαν αὐτόν. o de Iēsoys eipen aytō· Etaire, eph’ o parei. tote proselthontes epebalon tas cheiras epi ton Iēsoyn kai ekratēsan ayton. Lematy: Ἰησοῦς, λέγω, ἑταῖρος, πάρειμι, προσέρχομαι, ἐπιβάλλω, χείρ, κρατέω."
+    },
+    {
+      "id": "orig.MAT.26.51",
+      "verseNumber": 51,
+      "text": "καὶ ἰδοὺ εἷς τῶν μετὰ Ἰησοῦ ἐκτείνας τὴν χεῖρα ἀπέσπασεν τὴν μάχαιραν αὐτοῦ καὶ πατάξας τὸν δοῦλον τοῦ ἀρχιερέως ἀφεῖλεν αὐτοῦ τὸ ὠτίον. kai idoy eis tōn meta Iēsoy ekteinas tēn cheira apespasen tēn machairan aytoy kai pataxas ton doylon toy archiereōs apheilen aytoy to ōtion. Lematy: εἷς, Ἰησοῦς, ἐκτείνω, χείρ, ἀποσπάω, μάχαιρα, πατάσσω, δοῦλος, ἀρχιερεύς, ἀφαιρέω, ὠτίον."
+    },
+    {
+      "id": "orig.MAT.26.52",
+      "verseNumber": 52,
+      "text": "τότε λέγει αὐτῷ ὁ Ἰησοῦς· Ἀπόστρεψον τὴν μάχαιράν σου εἰς τὸν τόπον αὐτῆς, πάντες γὰρ οἱ λαβόντες μάχαιραν ἐν μαχαίρῃ ἀπολοῦνται· tote legei aytō o Iēsoys· Apostrepson tēn machairan soy eis ton topon aytēs, pantes gar oi labontes machairan en machairē apoloyntai· Lematy: λέγω, Ἰησοῦς, ἀποστρέφω, μάχαιρα, τόπος, πᾶς, λαμβάνω, ἀπόλλυμι."
+    },
+    {
+      "id": "orig.MAT.26.53",
+      "verseNumber": 53,
+      "text": "ἢ δοκεῖς ὅτι οὐ δύναμαι παρακαλέσαι τὸν πατέρα μου, καὶ παραστήσει μοι ἄρτι πλείω δώδεκα λεγιῶνας ἀγγέλων; ē dokeis oti oy dynamai parakalesai ton patera moy, kai parastēsei moi arti pleiō dōdeka legiōnas aggelōn; Lematy: δοκέω, δύναμαι, παρακαλέω, πατήρ, παρίστημι, πολύς, δώδεκα, λεγιών, ἄγγελος."
+    },
+    {
+      "id": "orig.MAT.26.54",
+      "verseNumber": 54,
+      "text": "πῶς οὖν πληρωθῶσιν αἱ γραφαὶ ὅτι οὕτως δεῖ γενέσθαι; pōs oyn plērōthōsin ai graphai oti oytōs dei genesthai; Lematy: πληρόω, γραφή, δέω, γίνομαι."
+    },
+    {
+      "id": "orig.MAT.26.55",
+      "verseNumber": 55,
+      "text": "ἐν ἐκείνῃ τῇ ὥρᾳ εἶπεν ὁ Ἰησοῦς τοῖς ὄχλοις· Ὡς ἐπὶ λῃστὴν ἐξήλθατε μετὰ μαχαιρῶν καὶ ξύλων συλλαβεῖν με; καθ’ ἡμέραν ἐν τῷ ἱερῷ ἐκαθεζόμην διδάσκων καὶ οὐκ ἐκρατήσατέ με. en ekeinē tē ōra eipen o Iēsoys tois ochlois· Ōs epi lēstēn exēlthate meta machairōn kai xylōn syllabein me; kath’ ēmeran en tō ierō ekathezomēn didaskōn kai oyk ekratēsate me. Lematy: ὥρα, λέγω, Ἰησοῦς, ὄχλος, λῃστής, ἐξέρχομαι, μάχαιρα, ξύλον, συλλαμβάνω, ἡμέρα, ἱερός, καθέζομαι, διδάσκω, κρατέω."
+    },
+    {
+      "id": "orig.MAT.26.56",
+      "verseNumber": 56,
+      "text": "τοῦτο δὲ ὅλον γέγονεν ἵνα πληρωθῶσιν αἱ γραφαὶ τῶν προφητῶν. τότε οἱ μαθηταὶ πάντες ἀφέντες αὐτὸν ἔφυγον. toyto de olon gegonen ina plērōthōsin ai graphai tōn prophētōn. tote oi mathētai pantes aphentes ayton ephygon. Lematy: ὅλος, γίνομαι, πληρόω, γραφή, προφήτης, μαθητής, πᾶς, ἀφίημι, φεύγω."
+    },
+    {
+      "id": "orig.MAT.26.57",
+      "verseNumber": 57,
+      "text": "Οἱ δὲ κρατήσαντες τὸν Ἰησοῦν ἀπήγαγον πρὸς Καϊάφαν τὸν ἀρχιερέα, ὅπου οἱ γραμματεῖς καὶ οἱ πρεσβύτεροι συνήχθησαν. Oi de kratēsantes ton Iēsoyn apēgagon pros Kaiaphan ton archierea, opoy oi grammateis kai oi presbyteroi synēchthēsan. Lematy: κρατέω, Ἰησοῦς, ἀπάγω, Καϊάφας, ἀρχιερεύς, γραμματεύς, πρεσβύτερος, συνάγω."
+    },
+    {
+      "id": "orig.MAT.26.58",
+      "verseNumber": 58,
+      "text": "ὁ δὲ Πέτρος ἠκολούθει αὐτῷ ἀπὸ μακρόθεν ἕως τῆς αὐλῆς τοῦ ἀρχιερέως, καὶ εἰσελθὼν ἔσω ἐκάθητο μετὰ τῶν ὑπηρετῶν ἰδεῖν τὸ τέλος. o de Petros ēkoloythei aytō apo makrothen eōs tēs aylēs toy archiereōs, kai eiselthōn esō ekathēto meta tōn ypēretōn idein to telos. Lematy: Πέτρος, ἀκολουθέω, αὐλή, ἀρχιερεύς, εἰσέρχομαι, κάθημαι, ὑπηρέτης, ὁράω, τέλος."
+    },
+    {
+      "id": "orig.MAT.26.59",
+      "verseNumber": 59,
+      "text": "οἱ δὲ ἀρχιερεῖς καὶ τὸ συνέδριον ὅλον ἐζήτουν ψευδομαρτυρίαν κατὰ τοῦ Ἰησοῦ ὅπως αὐτὸν θανατώσωσιν, oi de archiereis kai to synedrion olon ezētoyn pseydomartyrian kata toy Iēsoy opōs ayton thanatōsōsin, Lematy: ἀρχιερεύς, συνέδριον, ὅλος, ζητέω, ψευδομαρτυρία, Ἰησοῦς, θανατόω."
+    },
+    {
+      "id": "orig.MAT.26.60",
+      "verseNumber": 60,
+      "text": "καὶ οὐχ εὗρον πολλῶν προσελθόντων ψευδομαρτύρων. ὕστερον δὲ προσελθόντες δύο kai oych eyron pollōn proselthontōn pseydomartyrōn. ysteron de proselthontes dyo Lematy: εὑρίσκω, πολύς, προσέρχομαι, ψευδόμαρτυς, ὕστερος, δύο."
+    },
+    {
+      "id": "orig.MAT.26.61",
+      "verseNumber": 61,
+      "text": "εἶπαν· Οὗτος ἔφη· Δύναμαι καταλῦσαι τὸν ναὸν τοῦ θεοῦ καὶ διὰ τριῶν ἡμερῶν οἰκοδομῆσαι. eipan· Oytos ephē· Dynamai katalysai ton naon toy theoy kai dia triōn ēmerōn oikodomēsai. Lematy: λέγω, φημί, δύναμαι, καταλύω, ναός, θεός, τρεῖς, ἡμέρα, οἰκοδομέω."
+    },
+    {
+      "id": "orig.MAT.26.62",
+      "verseNumber": 62,
+      "text": "καὶ ἀναστὰς ὁ ἀρχιερεὺς εἶπεν αὐτῷ· Οὐδὲν ἀποκρίνῃ; τί οὗτοί σου καταμαρτυροῦσιν; kai anastas o archiereys eipen aytō· Oyden apokrinē; ti oytoi soy katamartyroysin; Lematy: ἀνίστημι, ἀρχιερεύς, λέγω, οὐδείς, ἀποκρίνομαι, καταμαρτυρέω."
+    },
+    {
+      "id": "orig.MAT.26.63",
+      "verseNumber": 63,
+      "text": "ὁ δὲ Ἰησοῦς ἐσιώπα. καὶ ὁ ἀρχιερεὺς εἶπεν αὐτῷ· Ἐξορκίζω σε κατὰ τοῦ θεοῦ τοῦ ζῶντος ἵνα ἡμῖν εἴπῃς εἰ σὺ εἶ ὁ χριστὸς ὁ υἱὸς τοῦ θεοῦ. o de Iēsoys esiōpa. kai o archiereys eipen aytō· Exorkizō se kata toy theoy toy zōntos ina ēmin eipēs ei sy ei o christos o yios toy theoy. Lematy: Ἰησοῦς, σιωπάω, ἀρχιερεύς, λέγω, ἐξορκίζω, θεός, ζάω, εἰμί, Χριστός, υἱός."
+    },
+    {
+      "id": "orig.MAT.26.64",
+      "verseNumber": 64,
+      "text": "λέγει αὐτῷ ὁ Ἰησοῦς· Σὺ εἶπας· πλὴν λέγω ὑμῖν, ἀπ’ ἄρτι ὄψεσθε τὸν υἱὸν τοῦ ἀνθρώπου καθήμενον ἐκ δεξιῶν τῆς δυνάμεως καὶ ἐρχόμενον ἐπὶ τῶν νεφελῶν τοῦ οὐρανοῦ. legei aytō o Iēsoys· Sy eipas· plēn legō ymin, ap’ arti opsesthe ton yion toy anthrōpoy kathēmenon ek dexiōn tēs dynameōs kai erchomenon epi tōn nephelōn toy oyranoy. Lematy: λέγω, Ἰησοῦς, ὁράω, υἱός, ἄνθρωπος, κάθημαι, δεξιός, δύναμις, ἔρχομαι, νεφέλη, οὐρανός."
+    },
+    {
+      "id": "orig.MAT.26.65",
+      "verseNumber": 65,
+      "text": "τότε ὁ ἀρχιερεὺς διέρρηξεν τὰ ἱμάτια αὐτοῦ λέγων· Ἐβλασφήμησεν· τί ἔτι χρείαν ἔχομεν μαρτύρων; ἴδε νῦν ἠκούσατε τὴν βλασφημίαν· tote o archiereys dierrēxen ta imatia aytoy legōn· Eblasphēmēsen· ti eti chreian echomen martyrōn; ide nyn ēkoysate tēn blasphēmian· Lematy: ἀρχιερεύς, διαρρήγνυμι, ἱμάτιον, λέγω, βλασφημέω, χρεία, ἔχω, μάρτυς, ἀκούω, βλασφημία."
+    },
+    {
+      "id": "orig.MAT.26.66",
+      "verseNumber": 66,
+      "text": "τί ὑμῖν δοκεῖ; οἱ δὲ ἀποκριθέντες εἶπαν· Ἔνοχος θανάτου ἐστίν. ti ymin dokei; oi de apokrithentes eipan· Enochos thanatoy estin. Lematy: δοκέω, ἀποκρίνομαι, λέγω, ἔνοχος, θάνατος, εἰμί."
+    },
+    {
+      "id": "orig.MAT.26.67",
+      "verseNumber": 67,
+      "text": "τότε ἐνέπτυσαν εἰς τὸ πρόσωπον αὐτοῦ καὶ ἐκολάφισαν αὐτόν, οἱ δὲ ἐράπισαν tote eneptysan eis to prosōpon aytoy kai ekolaphisan ayton, oi de erapisan Lematy: ἐμπτύω, πρόσωπον, κολαφίζω, ῥαπίζω."
+    },
+    {
+      "id": "orig.MAT.26.68",
+      "verseNumber": 68,
+      "text": "λέγοντες· Προφήτευσον ἡμῖν, χριστέ, τίς ἐστιν ὁ παίσας σε; legontes· Prophēteyson ēmin, christe, tis estin o paisas se; Lematy: λέγω, προφητεύω, Χριστός, εἰμί, παίω."
+    },
+    {
+      "id": "orig.MAT.26.69",
+      "verseNumber": 69,
+      "text": "Ὁ δὲ Πέτρος ἐκάθητο ἔξω ἐν τῇ αὐλῇ· καὶ προσῆλθεν αὐτῷ μία παιδίσκη λέγουσα· Καὶ σὺ ἦσθα μετὰ Ἰησοῦ τοῦ Γαλιλαίου· O de Petros ekathēto exō en tē aylē· kai prosēlthen aytō mia paidiskē legoysa· Kai sy ēstha meta Iēsoy toy Galilaioy· Lematy: Πέτρος, κάθημαι, αὐλή, προσέρχομαι, εἷς, παιδίσκη, λέγω, εἰμί, Ἰησοῦς, Γαλιλαῖος."
+    },
+    {
+      "id": "orig.MAT.26.70",
+      "verseNumber": 70,
+      "text": "ὁ δὲ ἠρνήσατο ἔμπροσθεν πάντων λέγων· Οὐκ οἶδα τί λέγεις. o de ērnēsato emprosthen pantōn legōn· Oyk oida ti legeis. Lematy: ἀρνέομαι, πᾶς, λέγω, οἶδα."
+    },
+    {
+      "id": "orig.MAT.26.71",
+      "verseNumber": 71,
+      "text": "ἐξελθόντα δὲ εἰς τὸν πυλῶνα εἶδεν αὐτὸν ἄλλη καὶ λέγει τοῖς ἐκεῖ· Οὗτος ἦν μετὰ Ἰησοῦ τοῦ Ναζωραίου· exelthonta de eis ton pylōna eiden ayton allē kai legei tois ekei· Oytos ēn meta Iēsoy toy Nazōraioy· Lematy: ἐξέρχομαι, πυλών, ὁράω, ἄλλος, λέγω, εἰμί, Ἰησοῦς, Ναζωραῖος."
+    },
+    {
+      "id": "orig.MAT.26.72",
+      "verseNumber": 72,
+      "text": "καὶ πάλιν ἠρνήσατο μετὰ ὅρκου ὅτι Οὐκ οἶδα τὸν ἄνθρωπον. kai palin ērnēsato meta orkoy oti Oyk oida ton anthrōpon. Lematy: ἀρνέομαι, ὅρκος, οἶδα, ἄνθρωπος."
+    },
+    {
+      "id": "orig.MAT.26.73",
+      "verseNumber": 73,
+      "text": "μετὰ μικρὸν δὲ προσελθόντες οἱ ἑστῶτες εἶπον τῷ Πέτρῳ· Ἀληθῶς καὶ σὺ ἐξ αὐτῶν εἶ, καὶ γὰρ ἡ λαλιά σου δῆλόν σε ποιεῖ· meta mikron de proselthontes oi estōtes eipon tō Petrō· Alēthōs kai sy ex aytōn ei, kai gar ē lalia soy dēlon se poiei· Lematy: μικρός, προσέρχομαι, ἵστημι, λέγω, Πέτρος, εἰμί, λαλιά, δῆλος, ποιέω."
+    },
+    {
+      "id": "orig.MAT.26.74",
+      "verseNumber": 74,
+      "text": "τότε ἤρξατο καταθεματίζειν καὶ ὀμνύειν ὅτι Οὐκ οἶδα τὸν ἄνθρωπον. καὶ εὐθέως ἀλέκτωρ ἐφώνησεν· tote ērxato katathematizein kai omnyein oti Oyk oida ton anthrōpon. kai eytheōs alektōr ephōnēsen· Lematy: ἄρχω, καταθεματίζω, ὀμνύω, οἶδα, ἄνθρωπος, ἀλέκτωρ, φωνέω."
+    },
+    {
+      "id": "orig.MAT.26.75",
+      "verseNumber": 75,
+      "text": "καὶ ἐμνήσθη ὁ Πέτρος τοῦ ῥήματος Ἰησοῦ εἰρηκότος ὅτι Πρὶν ἀλέκτορα φωνῆσαι τρὶς ἀπαρνήσῃ με, καὶ ἐξελθὼν ἔξω ἔκλαυσεν πικρῶς. kai emnēsthē o Petros toy rēmatos Iēsoy eirēkotos oti Prin alektora phōnēsai tris aparnēsē me, kai exelthōn exō eklaysen pikrōs. Lematy: μιμνῄσκομαι, Πέτρος, ῥῆμα, Ἰησοῦς, λέγω, ἀλέκτωρ, φωνέω, ἀπαρνέομαι, ἐξέρχομαι, κλαίω."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.MAT.26.1",
+      "title": "Warstwa Głębia",
+      "text": "Łuk rozdziału: Pascha za dwa dni i spisek → olejek na głowę i pamiątka kobiety → trzydzieści srebrników → przygotowanie Paschy → jeden z was Mnie wyda → chleb: Moje ciało; kielich: Moja krew przymierza za wielu na odpuszczenie grzechów → hymn i Góra Oliwna → zgorszenie wszystkich i zapowiedź Piotrowego zaparcia → Getsemani: kielich i wola Ojca, śpiący uczniowie → pocałunek Judasza, miecz i dwanaście legionów aniołów → ucieczka uczniów → fałszywi świadkowie, zaklęcie arcykapłana, Syn Człowieczy po prawicy Mocy → bluźnierstwo i wyrok → Piotr: trzy zaparcia i gorzki płacz. „Ty powiedziałeś” (wersety dwudziesty piąty i sześćdziesiąty czwarty) zachowane dosłownie, bez wygładzania na „tak”. Krew przymierza bez „nowe” w SBLGNT; przekład nie dopisuje przymiotnika znanego z innych przekazów. Czuwanie z rozdziału dwudziestego czwartego staje się tu próbą: duch ochotny, ciało słabe. Karty decyzji τὸ αἷμά μου τῆς διαθήκης (werset dwudziesty ósmy). A) „Moja krew przymierza” bez dopisku (rekomenduję wierność SBLGNT) czy B) przypis w Głębi o brzmieniu innych przekazów? Status: YELLOW. Ἑταῖρε (werset pięćdziesiąty). A) „Przyjacielu” (rekomenduję) czy B) „Towarzyszu”? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli SBLGNT/MorphGNT, lokalny plik źródłowy 61-Mt-morphgnt.txt — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; STEPBible jako pomoc leksykalna; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety greckie: 75; wersety Przekładu: 75; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.MAT.26.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Kobieta z olejkiem, Judasz ze srebrnikami i Piotr ze łzami stoją obok siebie. Pytania: Czy czuwam z Jezusem jedną godzinę? Czy mój pocałunek jest szczery? Gest na dziś: czuwaj na modlitwie za kogoś w trwodze. Modlitwa: Ojcze, nie jak ja chcę, lecz jak Ty. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

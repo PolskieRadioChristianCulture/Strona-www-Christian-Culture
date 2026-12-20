@@ -1,0 +1,183 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 146",
+  "chapter": 146,
+  "chapterTitle": "Księga Psalmów — Rozdział 146",
+  "expectedVerseCount": 10,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/146/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Chwal, moja duszo, PANA",
+      "startVerse": 1,
+      "endVerse": 10
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.146.1",
+      "number": 1,
+      "text": "Chwalcie Jah! Chwal, moja duszo, PANA.",
+      "sourceRefs": [
+        "orig.PSA.146.1"
+      ]
+    },
+    {
+      "id": "PSA.146.2",
+      "number": 2,
+      "text": "Będę chwalił PANA, póki żyję, śpiewał psalm mojemu Bogu, póki istnieję.",
+      "sourceRefs": [
+        "orig.PSA.146.2"
+      ]
+    },
+    {
+      "id": "PSA.146.3",
+      "number": 3,
+      "text": "Nie ufajcie dostojnikom ani synowi człowieczemu, u którego nie ma wybawienia.",
+      "sourceRefs": [
+        "orig.PSA.146.3"
+      ]
+    },
+    {
+      "id": "PSA.146.4",
+      "number": 4,
+      "text": "Gdy jego duch wyjdzie, wróci do swojej ziemi; tego dnia zginą jego zamysły.",
+      "sourceRefs": [
+        "orig.PSA.146.4"
+      ]
+    },
+    {
+      "id": "PSA.146.5",
+      "number": 5,
+      "text": "Szczęśliwy ten, którego pomocą jest Bóg Jakuba, którego nadzieja jest w PANU, jego Bogu,",
+      "sourceRefs": [
+        "orig.PSA.146.5"
+      ]
+    },
+    {
+      "id": "PSA.146.6",
+      "number": 6,
+      "text": "który uczynił niebo i ziemię, morze i wszystko, co w nich jest, który na wieki strzeże prawdy,",
+      "sourceRefs": [
+        "orig.PSA.146.6"
+      ]
+    },
+    {
+      "id": "PSA.146.7",
+      "number": 7,
+      "text": "który wymierza sprawiedliwość uciśnionym, daje chleb głodnym. PAN uwalnia więźniów,",
+      "sourceRefs": [
+        "orig.PSA.146.7"
+      ]
+    },
+    {
+      "id": "PSA.146.8",
+      "number": 8,
+      "text": "PAN otwiera oczy ślepym, PAN podnosi zgiętych, PAN miłuje sprawiedliwych,",
+      "sourceRefs": [
+        "orig.PSA.146.8"
+      ]
+    },
+    {
+      "id": "PSA.146.9",
+      "number": 9,
+      "text": "PAN strzeże przybyszów, wspiera sierotę i wdowę, a drogę bezbożnych wykrzywia.",
+      "sourceRefs": [
+        "orig.PSA.146.9"
+      ]
+    },
+    {
+      "id": "PSA.146.10",
+      "number": 10,
+      "text": "PAN będzie królował na wieki, twój Bóg, Syjonie, przez wszystkie pokolenia. Chwalcie Jah!",
+      "sourceRefs": [
+        "orig.PSA.146.10"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.146.1",
+      "verseNumber": 1,
+      "text": "הַֽלְלוּ־יָהּ הַלְלִי נַפְשִׁי אֶת־יְהוָֽה ׃ haləlû-Yāh. haləlî nap̄šî ’eṯ-YHWH. Lematy: הַֽלְלוּ (1984, „chwalić”); יָהּ (3050, „Jah”); הַלְלִי (1984, „chwalić”); נַפְשִׁי (5315, „dusza”); אֶת (853, „(znak dopełnienia)”); יְהוָֽה (3068, „PAN (JHWH)”)."
+    },
+    {
+      "id": "orig.PSA.146.2",
+      "verseNumber": 2,
+      "text": "אֲהַלְלָה יְהוָה בְּחַיָּי אֲזַמְּרָה לֵֽאלֹהַי בְּעוֹדִֽי ׃ ’ăhalləlâ YHWH bəḥayyāy, ’ăzammərâ lē’lōhay bə‘ôḏî. Lematy: אֲהַלְלָה (1984, „chwalić”); יְהוָה (3068, „PAN (JHWH)”); בְּחַיָּי (2416, „zwierzę”); אֲזַמְּרָה (2167, „śpiewać psalm”); לֵֽאלֹהַי (430, „Bóg”); בְּעוֹדִֽי (5750, „jeszcze”)."
+    },
+    {
+      "id": "orig.PSA.146.3",
+      "verseNumber": 3,
+      "text": "אַל־תִּבְטְחוּ בִנְדִיבִים בְּבֶן־אָדָם ׀ שֶׁאֵֽין לוֹ תְשׁוּעָֽה ׃ ’al-tiḇṭəḥû ḇinḏîḇîm, bəḇen-’āḏām še’ên lô ṯəšû‘â. Lematy: אַל (408, „nie”); תִּבְטְחוּ (982, „ufać”); בִנְדִיבִים (5081, „dostojnik”); בְּבֶן (1121, „syn”); אָדָם (120, „człowiek”); שֶׁאֵֽין (369, „nie ma”); תְשׁוּעָֽה (8668, „wybawienie”)."
+    },
+    {
+      "id": "orig.PSA.146.4",
+      "verseNumber": 4,
+      "text": "תֵּצֵא רוּחוֹ יָשֻׁב לְאַדְמָתוֹ בַּיּוֹם הַהוּא אָבְדוּ עֶשְׁתֹּנֹתָֽיו ׃ tēṣē’ rûḥô yāšuḇ lə’aḏmāṯô; bayyôm hahû’ ’āḇəḏû ‘eštōnōṯāyw. Lematy: תֵּצֵא (3318, „wyprowadzić”); רוּחוֹ (7307, „duch/wiatr”); יָשֻׁב (7725, „wracać”); לְאַדְמָתוֹ (127, „ziemia”); בַּיּוֹם (3117, „dzień”); הַהוּא (1931, „on”); אָבְדוּ (6, „zginąć”); עֶשְׁתֹּנֹתָֽיו (6250, „zamysł”)."
+    },
+    {
+      "id": "orig.PSA.146.5",
+      "verseNumber": 5,
+      "text": "אַשְׁרֵי שֶׁאֵל יַעֲקֹב בְּעֶזְרוֹ שִׂבְרוֹ עַל־יְהוָה אֱלֹהָֽיו ׃ ’ašrê še’ēl Ya‘ăqōḇ bə‘ezrô, śiḇrô ‘al-YHWH ’ĕlōhāyw. Lematy: אַשְׁרֵי (835, „szczęśliwy”); שֶׁאֵל (410, „Bóg”); יַעֲקֹב (3290, „Jakub”); בְּעֶזְרוֹ (5828, „pomoc”); שִׂבְרוֹ (7664, „nadzieja”); עַל (5921, „na/przeciw”); יְהוָה (3068, „PAN (JHWH)”); אֱלֹהָֽיו (430, „Bóg”)."
+    },
+    {
+      "id": "orig.PSA.146.6",
+      "verseNumber": 6,
+      "text": "עֹשֶׂה ׀ שָׁמַיִם וָאָרֶץ אֶת־הַיָּם וְאֶת־כָּל־אֲשֶׁר־בָּם הַשֹּׁמֵר אֱמֶת לְעוֹלָֽם ׃ ‘ōśeh šāmayim wā’āreṣ, ’eṯ-hayyām wə’eṯ-kol-’ăšer-bām; haššōmēr ’ĕmeṯ lə‘ôlām. Lematy: עֹשֶׂה (6213, „czynić”); שָׁמַיִם (8064, „niebo”); וָאָרֶץ (776, „ziemia”); אֶת (853, „(znak dopełnienia)”); הַיָּם (3220, „morze”); וְאֶת (853, „(znak dopełnienia)”); כָּל (3605, „wszystko/cały”); אֲשֶׁר (834, „który”); הַשֹּׁמֵר (8104, „strzec”); אֱמֶת (571, „prawda”); לְעוֹלָֽם (5769, „wiek/na wieki”)."
+    },
+    {
+      "id": "orig.PSA.146.7",
+      "verseNumber": 7,
+      "text": "עֹשֶׂה מִשְׁפָּט ׀ לָעֲשׁוּקִים נֹתֵן לֶחֶם לָרְעֵבִים יְהוָה מַתִּיר אֲסוּרִֽים ׃ ‘ōśeh mišpāṭ lā‘ăšûqîm, nôṯēn leḥem lārə‘ēḇîm; YHWH mattîr ’ăsûrîm. Lematy: עֹשֶׂה (6213, „czynić”); מִשְׁפָּט (4941, „sprawiedliwość”); לָעֲשׁוּקִים (6231, „uciśniony”); נֹתֵן (5414, „dawać”); לֶחֶם (3899, „chleb”); לָרְעֵבִים (7457, „głodny”); יְהוָה (3068, „PAN (JHWH)”); מַתִּיר (5425, „uwalniać”); אֲסוּרִֽים (631, „więzień”)."
+    },
+    {
+      "id": "orig.PSA.146.8",
+      "verseNumber": 8,
+      "text": "יְהוָה ׀ פֹּקֵחַ עִוְרִים יְהוָה זֹקֵף כְּפוּפִים יְהוָה אֹהֵב צַדִּיקִֽים ׃ YHWH pōqēaḥ ‘iwrîm, YHWH zôqēp̄ kəp̄ûp̄îm, YHWH ’ōhēḇ ṣaddîqîm. Lematy: יְהוָה (3068, „PAN (JHWH)”); פֹּקֵחַ (6491, „otwierać oczy”); עִוְרִים (5787, „ślepy”); זֹקֵף (2210, „podnosić”); כְּפוּפִים (3721, „zgięty”); אֹהֵב (157, „miłować”); צַדִּיקִֽים (6662, „sprawiedliwy”)."
+    },
+    {
+      "id": "orig.PSA.146.9",
+      "verseNumber": 9,
+      "text": "יְהוָה ׀ שֹׁמֵר אֶת־גֵּרִים יָתוֹם וְאַלְמָנָה יְעוֹדֵד וְדֶרֶךְ רְשָׁעִים יְעַוֵּֽת ׃ YHWH šōmēr ’eṯ-gērîm, yāṯôm wə’almānâ yə‘ôḏēḏ, wəḏereḵ rəšā‘îm yə‘awwēṯ. Lematy: יְהוָה (3068, „PAN (JHWH)”); שֹׁמֵר (8104, „strzec”); אֶת (853, „(znak dopełnienia)”); גֵּרִים (1616, „przybysz”); יָתוֹם (3490, „sierota”); וְאַלְמָנָה (490, „wdowa”); יְעוֹדֵד (5749, „wspierać”); וְדֶרֶךְ (1870, „droga”); רְשָׁעִים (7563, „bezbożny”); יְעַוֵּֽת (5791, „wykrzywiać”)."
+    },
+    {
+      "id": "orig.PSA.146.10",
+      "verseNumber": 10,
+      "text": "יִמְלֹךְ יְהוָה ׀ לְעוֹלָם אֱלֹהַיִךְ צִיּוֹן לְדֹר וָדֹר הַֽלְלוּ־יָֽהּ ׃ yimlōḵ YHWH lə‘ôlām, ’ĕlōhayiḵ Ṣiyyôn ləḏōr wāḏōr. haləlû-Yāh. Lematy: יִמְלֹךְ (4427, „królować”); יְהוָה (3068, „PAN (JHWH)”); לְעוֹלָם (5769, „wiek/na wieki”); אֱלֹהַיִךְ (430, „Bóg”); צִיּוֹן (6726, „Syjon”); לְדֹר (1755, „pokolenie”); וָדֹר (1755, „pokolenie”); הַֽלְלוּ (1984, „chwalić”); יָֽהּ (3050, „Jah”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.146.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: psalm pochwalny z końcowej grupy Hallelu; zaczyna się od duszy psalmisty, a kończy królowaniem PANA nad Syjonem przez wszystkie pokolenia. Łuk psalmu: chwal, moja duszo → będę chwalił, póki żyję → nie ufajcie dostojnikom → duch człowieka wychodzi, zamysły giną → szczęśliwy, którego pomocą Bóg Jakuba → Stwórca nieba, ziemi i morza strzeże prawdy → sprawiedliwość uciśnionym, chleb głodnym, wolność więźniom → oczy ślepym, podniesienie zgiętych, miłość sprawiedliwych → strzeże przybyszów, wspiera sierotę i wdowę → PAN króluje na wieki. חֶסֶד nie występuje w tym psalmie. אַשְׁרֵי — „Szczęśliwy ten, którego pomocą jest Bóg Jakuba”; szczęście jest tu nadzieją złożoną w PANU, nie w dostojnikach. Seria „PAN…” w wersetach siódmym, ósmym i dziewiątym nazywa Boga po czynach wobec słabych: uciśnionych, głodnych, więźniów, ślepych, zgiętych, przybyszów, sieroty i wdowy. Droga bezbożnych wykrzywiona — ostatni czyn przed królowaniem PANA pokazuje, że Jego panowanie nie jest obojętne wobec zła. Karty decyzji הַלְלוּ־יָהּ (wersety pierwszy i dziesiąty). A) „Chwalcie Jah!” jak w dotychczasowych psalmach Hallelu (rekomenduję; spójność BCC) czy B) „Alleluja!” jako utrwalone zapożyczenie liturgiczne? Status: YELLOW. יְעַוֵּת (werset dziewiąty). A) „drogę bezbożnych wykrzywia” (rekomenduję; dosłowny obraz drogi) czy B) „drogę bezbożnych obraca wniwecz” (wyjaśnia skutek, mniej obrazowo)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 10; wersety Przekładu: 10 (brak nagłówka); wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.146.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm przestawia zaufanie: nie w dostojnikach, których zamysły giną w jeden dzień, lecz w PANU, który uczynił niebo i ziemię i wspiera sierotę i wdowę. Moja dusza ma chwalić Go, póki żyję. Pytania: W kim pokładam nadzieję, gdy ludzie zawodzą? Czy widzę Boga w Jego czynach wobec słabych? Czy moja dusza chwali Go dziś, póki istnieję? Gest na dziś: Zrób dziś jedną konkretną rzecz dla osoby słabszej — głodnej, samotnej albo przybysza — i podziękuj za to Bogu. Modlitwa: Chwal, moja duszo, PANA. Będę Cię chwalił, póki żyję, bo Ty wymierzasz sprawiedliwość uciśnionym i będziesz królował na wieki. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

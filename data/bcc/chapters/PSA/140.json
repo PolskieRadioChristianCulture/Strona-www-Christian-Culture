@@ -1,0 +1,230 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 140",
+  "chapter": 140,
+  "chapterTitle": "Księga Psalmów — Rozdział 140",
+  "expectedVerseCount": 13,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/140/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Przewodnikowi chóru. Psalm Dawidowy."
+  },
+  "pericopes": [
+    {
+      "title": "Wybaw mnie od złego człowieka",
+      "startVerse": 1,
+      "endVerse": 13
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.140.1",
+      "number": 1,
+      "text": "Wybaw mnie, PANIE, od złego człowieka; od człowieka przemocy strzeż mnie,",
+      "sourceRefs": [
+        "orig.PSA.140.1"
+      ]
+    },
+    {
+      "id": "PSA.140.2",
+      "number": 2,
+      "text": "którzy zamyślają zło w sercu, każdego dnia wzniecają wojny.",
+      "sourceRefs": [
+        "orig.PSA.140.2"
+      ]
+    },
+    {
+      "id": "PSA.140.3",
+      "number": 3,
+      "text": "Zaostrzyli swój język jak wąż; jad żmii pod ich wargami. Sela.",
+      "sourceRefs": [
+        "orig.PSA.140.3"
+      ]
+    },
+    {
+      "id": "PSA.140.4",
+      "number": 4,
+      "text": "Strzeż mnie, PANIE, od rąk bezbożnego; od człowieka przemocy strzeż mnie, którzy zamyślają potknąć moje kroki.",
+      "sourceRefs": [
+        "orig.PSA.140.4"
+      ]
+    },
+    {
+      "id": "PSA.140.5",
+      "number": 5,
+      "text": "Pyszni zastawili na mnie sidła i powrozy, rozciągnęli sieć przy ścieżce, zastawili na mnie pułapki. Sela.",
+      "sourceRefs": [
+        "orig.PSA.140.5"
+      ]
+    },
+    {
+      "id": "PSA.140.6",
+      "number": 6,
+      "text": "Powiedziałem PANU: „Ty jesteś moim Bogiem; wysłuchaj, PANIE, głosu moich błagań!",
+      "sourceRefs": [
+        "orig.PSA.140.6"
+      ]
+    },
+    {
+      "id": "PSA.140.7",
+      "number": 7,
+      "text": "PANIE, mój Panie, mocy mojego zbawienia, osłoniłeś moją głowę w dniu bitwy.",
+      "sourceRefs": [
+        "orig.PSA.140.7"
+      ]
+    },
+    {
+      "id": "PSA.140.8",
+      "number": 8,
+      "text": "Nie daj, PANIE, pragnień bezbożnego; nie daj powodzenia jego zamysłowi, by się nie wywyższyli. Sela.",
+      "sourceRefs": [
+        "orig.PSA.140.8"
+      ]
+    },
+    {
+      "id": "PSA.140.9",
+      "number": 9,
+      "text": "Głowy tych, którzy mnie otaczają — trud ich warg niech ich okryje.",
+      "sourceRefs": [
+        "orig.PSA.140.9"
+      ]
+    },
+    {
+      "id": "PSA.140.10",
+      "number": 10,
+      "text": "Niech spadną na nich węgle; niech zostaną strąceni w ogień, w doły, by nie powstali.",
+      "sourceRefs": [
+        "orig.PSA.140.10"
+      ]
+    },
+    {
+      "id": "PSA.140.11",
+      "number": 11,
+      "text": "Człowiek języka niech nie ostoi się na ziemi; człowieka przemocy zło niech ściga ku upadkowi.",
+      "sourceRefs": [
+        "orig.PSA.140.11"
+      ]
+    },
+    {
+      "id": "PSA.140.12",
+      "number": 12,
+      "text": "Wiem, że PAN będzie prowadził sprawę ubogiego, sąd potrzebujących.",
+      "sourceRefs": [
+        "orig.PSA.140.12"
+      ]
+    },
+    {
+      "id": "PSA.140.13",
+      "number": 13,
+      "text": "Zaprawdę sprawiedliwi będą dziękować Twojemu imieniu; prawi będą mieszkać przed Twoim obliczem.",
+      "sourceRefs": [
+        "orig.PSA.140.13"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.140.1",
+      "verseNumber": 1,
+      "text": "לַמְנַצֵּחַ מִזְמוֹר לְדָוִד ׃ lamnaṣṣēaḥ mizmôr ləDāwîḏ. Lematy: לַמְנַצֵּחַ (5329, „przewodnik chóru”); מִזְמוֹר (4210, „psalm”); לְדָוִד (1732, „Dawid”)."
+    },
+    {
+      "id": "orig.PSA.140.2",
+      "verseNumber": 2,
+      "text": "חַלְּצֵנִי יְהוָה מֵאָדָם רָע מֵאִישׁ חֲמָסִים תִּנְצְרֵנִי ׃ ḥalləṣēnî YHWH mē’āḏām rā‘; mē’îš ḥămāsîm tinṣərēnî. Lematy: חַלְּצֵנִי (2502, „wybawić”); יְהוָה (3068, „PAN (JHWH)”); מֵאָדָם (120, „człowiek”); רָע (7451, „zły”); מֵאִישׁ (376, „człowiek”); חֲמָסִים (2555, „przemoc”); תִּנְצְרֵנִי (5341, „strzec”)."
+    },
+    {
+      "id": "orig.PSA.140.3",
+      "verseNumber": 3,
+      "text": "אֲשֶׁר חָשְׁבוּ רָעוֹת בְּלֵב כָּל־יוֹם יָגוּרוּ מִלְחָמוֹת ׃ ’ăšer ḥāšəḇû rā‘ôṯ bəḇēḇ; kol-yôm yāḡûrû milḥāmôṯ. Lematy: אֲשֶׁר (834, „który”); חָשְׁבוּ (2803, „zamyślać”); רָעוֹת (7451, „zły”); בְּלֵב (3820, „serce”); כָּל (3605, „wszystko/cały”); יוֹם (3117, „dzień”); יָגוּרוּ (1481, „wzniecać/mieszkać”); מִלְחָמוֹת (4421, „wojna”)."
+    },
+    {
+      "id": "orig.PSA.140.4",
+      "verseNumber": 4,
+      "text": "שָׁנֲנוּ לְשׁוֹנָם כְּמוֹ־נָחָשׁ חֲמַת עַכְשׁוּב תַּחַת שְׂפָתֵימוֹ סֶלָה ׃ šānănû ləšônām kəmô-nāḥāš; ḥămaṯ ‘aḵšûḇ taḥaṯ śəp̄āṯêmô. selâ. Lematy: שָׁנֲנוּ (8150, „zaostrzać”); לְשׁוֹנָם (3956, „język”); כְּמוֹ (3644, „jak”); נָחָשׁ (5175, „wąż”); חֲמַת (2534, „zmiażdżyć”); עַכְשׁוּב (5919, „żmija”); תַּחַת (8478, „pod”); שְׂפָתֵימוֹ (8193, „warga”); סֶלָה (5542, „Sela”)."
+    },
+    {
+      "id": "orig.PSA.140.5",
+      "verseNumber": 5,
+      "text": "שָׁמְרֵנִי יְהוָה מִידֵי רָשָׁע מֵאִישׁ חֲמָסִים תִּנְצְרֵנִי אֲשֶׁר חָשְׁבוּ לִדְחוֹת פְּעָמָי ׃ šomrēnî YHWH mîḏê rāšā‘; mē’îš ḥămāsîm tinṣərēnî, ’ăšer ḥāšəḇû liḏḥôṯ pə‘āmāy. Lematy: שָׁמְרֵנִי (8104, „strzec”); יְהוָה (3068, „PAN (JHWH)”); מִידֵי (3027, „ręka”); רָשָׁע (7563, „bezbożny”); מֵאִישׁ (376, „człowiek”); חֲמָסִים (2555, „przemoc”); תִּנְצְרֵנִי (5341, „strzec”); אֲשֶׁר (834, „który”); חָשְׁבוּ (2803, „zamyślać”); לִדְחוֹת (1760, „potknąć”); פְּעָמָי (6471, „krok”)."
+    },
+    {
+      "id": "orig.PSA.140.6",
+      "verseNumber": 6,
+      "text": "טָמְנוּ־גֵאִים פַּח לִי וַחֲבָלִים פָּרְשׂוּ רֶשֶׁת לְיַד־מַעְגָּל מֹקְשִׁים שָׁתוּ־לִי סֶלָה ׃ ṭāmənû-ḡē’îm paḥ lî, waḥăḇālîm pārəśû rešeṯ ləyaḏ-ma‘gāl; môqəšîm šāṯû-lî. selâ. Lematy: טָמְנוּ (2934, „zastawiać sidła”); גֵאִים (1343, „pyszny”); פַּח (6341, „sidło”); וַחֲבָלִים (2256, „powróz”); פָּרְשׂוּ (6566, „rozciągać”); רֶשֶׁת (7568, „sieć”); לְיַד (3027, „ręka”); מַעְגָּל (4570, „ścieżka”); מֹקְשִׁים (4170, „pułapka”); שָׁתוּ (7896, „ustanawiać/kłaść”); סֶלָה (5542, „Sela”)."
+    },
+    {
+      "id": "orig.PSA.140.7",
+      "verseNumber": 7,
+      "text": "אָמַרְתִּי לַיהוָה אֵלִי אָתָּה הַאֲזִינָה יְהוָה קוֹל תַּחֲנוּנָי ׃ ’āmartî laYHWH: ’Ēlî ’āttâ; ha’ăzînâ YHWH qôl taḥănûnāy. Lematy: אָמַרְתִּי (559, „mówić”); לַיהוָה (3068, „PAN (JHWH)”); אֵלִי (410, „Bóg”); אָתָּה (859, „Ty”); הַאֲזִינָה (238, „słuchać”); יְהוָה (3068, „PAN (JHWH)”); קוֹל (6963, „głos”); תַּחֲנוּנָי (8469, „błaganie”)."
+    },
+    {
+      "id": "orig.PSA.140.8",
+      "verseNumber": 8,
+      "text": "יְהֹוִה אֲדֹנָי עֹז יְשׁוּעָתִי סַכֹּתָה לְרֹאשִׁי בְּיוֹם נָשֶׁק ׃ YHWH ’ăḏōnāy ‘ōz yəšû‘āṯî, sakkōṯâ lərō’šî bəyôm nāšeq. Lematy: יְהֹוִה (3069, „PAN (forma Adonai)”); אֲדֹנָי (136, „Pan”); עֹז (5797, „siła”); יְשׁוּעָתִי (3444, „zbawienie”); סַכֹּתָה (5526, „osłaniać/utkać”); לְרֹאשִׁי (7218, „głowa/szczyt”); בְּיוֹם (3117, „dzień”); נָשֶׁק (5402, „bitwa”)."
+    },
+    {
+      "id": "orig.PSA.140.9",
+      "verseNumber": 9,
+      "text": "אַל־תִּתֵּן יְהוָה מַאֲוַיֵּי רָשָׁע זְמָמוֹ אַל־תָּפֵק יָרוּמוּ סֶלָה ׃ ’al-tittēn YHWH ma’ăwayyê rāšā‘; zəmāmô ’al-tāp̄ēq, yārûmû. selâ. Lematy: אַל (408, „nie”); תִּתֵּן (5414, „dawać”); יְהוָה (3068, „PAN (JHWH)”); מַאֲוַיֵּי (3970, „pragnienie”); רָשָׁע (7563, „bezbożny”); זְמָמוֹ (2162, „zamysł”); אַל (408, „nie”); תָּפֵק (6329, „dawać powodzenie”); יָרוּמוּ (7311, „podnosić/wywyższać”); סֶלָה (5542, „Sela”)."
+    },
+    {
+      "id": "orig.PSA.140.10",
+      "verseNumber": 10,
+      "text": "רֹאשׁ מְסִבָּי עֲמַל שְׂפָתֵימוֹ יכסומו יְכַסֵּמוֹ ׃ rō’š məsibbāy, ‘ămal śəp̄āṯêmô yəḵassēmô. Lematy: רֹאשׁ (7218, „głowa/szczyt”); מְסִבָּי (4524, „otaczający”); עֲמַל (5999, „trud”); שְׂפָתֵימוֹ (8193, „warga”); יכסומו (3680, „okrywać”); יְכַסֵּמוֹ (3680, „okrywać”)."
+    },
+    {
+      "id": "orig.PSA.140.11",
+      "verseNumber": 11,
+      "text": "ימיטו יִמּוֹטוּ עֲלֵיהֶם גֶּחָלִים בָּאֵשׁ יַפִּלֵם בְּמַהֲמֹרוֹת בַּל־יָקוּמוּ ׃ yimmôṭû ‘ălêhem geḥālîm; bā’ēš yappîlēm, bəmahămōrôṯ bal-yāqûmû. Lematy: ימיטו (4131, „spadać/chwiać się”); יִמּוֹטוּ (4131, „spadać/chwiać się”); עֲלֵיהֶם (5921, „na/przeciw”); גֶּחָלִים (1513, „węgiel”); בָּאֵשׁ (784, „ogień”); יַפִּלֵם (5307, „padać/strącać”); בְּמַהֲמֹרוֹת (4113, „dół”); בַּל (1077, „nie”); יָקוּמוּ (6965, „wstawać”)."
+    },
+    {
+      "id": "orig.PSA.140.12",
+      "verseNumber": 12,
+      "text": "אִישׁ לָשׁוֹן בַּל־יִכּוֹן בָּאָרֶץ אִישׁ־חָמָס רָע יְצוּדֶנּוּ לְמַדְחֵפֹת ׃ ’îš lāšôn bal-yikkôn bā’āreṣ; ’îš-ḥāmās rā‘ yəṣûḏennû ləmaḏḥēp̄ôṯ. Lematy: אִישׁ (376, „człowiek”); לָשׁוֹן (3956, „język”); בַּל (1077, „nie”); יִכּוֹן (3559, „stać/ostoić się”); בָּאָרֶץ (776, „ziemia”); אִישׁ (376, „człowiek”); חָמָס (2555, „przemoc”); רָע (7451, „zły”); יְצוּדֶנּוּ (6679, „ścigać”); לְמַדְחֵפֹת (4073, „upadek”)."
+    },
+    {
+      "id": "orig.PSA.140.13",
+      "verseNumber": 13,
+      "text": "ידעת יָדַעְתִּי כִּי־יַעֲשֶׂה יְהוָה דִּין עָנִי מִשְׁפַּט אֶבְיֹנִים ׃ yāḏa‘tî kî-ya‘ăśeh YHWH dîn ‘ānî, mišpaṭ ’eḇyônîm. Lematy: ידעת (3045, „wiedzieć/poznać”); יָדַעְתִּי (3045, „wiedzieć/poznać”); כִּי (3588, „bo/gdy”); יַעֲשֶׂה (6213, „czynić”); יְהוָה (3068, „PAN (JHWH)”); דִּין (1779, „sprawa/sąd”); עָנִי (6041, „ubogi”); מִשְׁפַּט (4941, „sąd”); אֶבְיֹנִים (34, „potrzebujący”)."
+    },
+    {
+      "id": "orig.PSA.140.14",
+      "verseNumber": 14,
+      "text": "אַךְ צַדִּיקִים יוֹדוּ לִשְׁמֶךָ יֵשְׁבוּ יְשָׁרִים אֶת־פָּנֶיךָ ׃ ’aḵ ṣaddîqîm yôḏû lišmeḵā; yēšəḇû yəšārîm ’eṯ-pāneyḵā. Lematy: אַךְ (389, „zaprawdę/tylko”); צַדִּיקִים (6662, „sprawiedliwy”); יוֹדוּ (3034, „dziękować”); לִשְׁמֶךָ (8034, „imię”); יֵשְׁבוּ (3427, „mieszkać/siedzieć”); יְשָׁרִים (3477, „prawy”); אֶת (854, „z/przy”); פָּנֶיךָ (6440, „oblicze”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.140.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: lament i prośba o ochronę przed ludźmi przemocy; trzy razy „Sela” dzieli psalm na części. Łuk psalmu: wybaw mnie od złego człowieka i człowieka przemocy → zamyślają zło, wzniecają wojny → język jak wąż, jad żmii, Sela → strzeż od rąk bezbożnego, zamyślają potknąć kroki → pyszni zastawili sidła, sieć i pułapki, Sela → Ty jesteś moim Bogiem, wysłuchaj błagań → mocy mojego zbawienia, osłoniłeś głowę w dniu bitwy → nie daj pragnień bezbożnego, Sela → trud warg niech okryje otaczających → węgle, ogień i doły → człowiek języka nie ostoi się, zło ściga człowieka przemocy → PAN prowadzi sprawę ubogiego → sprawiedliwi dziękują, prawi mieszkają przed obliczem. Człowiek przemocy powraca trzy razy; psalm nazywa zło po imieniu, ale odpłatę oddaje Bogu. Sela występuje trzykrotnie (wersety czwarty, szósty i dziewiąty hebrajskie); zachowuję formę „Sela” bez tłumaczenia, jak we wcześniejszych psalmach. Osłonięta głowa w dniu bitwy — Bóg nie usuwa bitwy, lecz osłania w niej głowę swojego sługi. Karty decyzji יָגוּרוּ מִלְחָמוֹת (hebrajski werset trzeci). A) „wzniecają wojny” (rekomenduję; czynne wzniecanie konfliktu) czy B) „zbierają się na wojny” (obraz gromadzenia się)? Status: YELLOW. יְהֹוִה אֲדֹנָי (hebrajski werset ósmy). A) „PANIE, mój Panie” (rekomenduję; rozróżnia imię i tytuł) czy B) „PANIE, PANIE” (jednoliciej, lecz zaciera rozróżnienie)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 14; wersety Przekładu: 13 (nagłówek bez numeru); wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.140.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy wołać o ochronę przed przemocą i językiem jak wąż, powierzając sąd Bogu, który prowadzi sprawę ubogiego. Pytania: Czyje słowa ranią mnie jak jad? Czy oddaję odpłatę Bogu, czy sam chcę ją wymierzyć? Czy wierzę, że prawi będą mieszkać przed Jego obliczem? Gest na dziś: pomódl się za jedną osobę doświadczającą przemocy słownej i powstrzymaj własny język od jadu. Modlitwa: Wybaw mnie, PANIE, od złego człowieka i osłoń moją głowę w dniu bitwy. Ty jesteś moim Bogiem. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

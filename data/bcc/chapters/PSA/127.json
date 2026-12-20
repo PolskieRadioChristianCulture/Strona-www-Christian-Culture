@@ -1,0 +1,121 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 127",
+  "chapter": 127,
+  "chapterTitle": "Księga Psalmów — Rozdział 127",
+  "expectedVerseCount": 5,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/127/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Pieśń wstępowań. Salomona."
+  },
+  "pericopes": [
+    {
+      "title": "Jeśli PAN nie zbuduje domu",
+      "startVerse": 1,
+      "endVerse": 5
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.127.1",
+      "number": 1,
+      "text": "Jeśli PAN nie zbuduje domu, na próżno trudzą się jego budowniczowie; jeśli PAN nie strzeże miasta, na próżno czuwa strażnik.",
+      "sourceRefs": [
+        "orig.PSA.127.1"
+      ]
+    },
+    {
+      "id": "PSA.127.2",
+      "number": 2,
+      "text": "Na próżno wstajecie wcześnie, późno siadacie, jedząc chleb boleści; tak swojemu umiłowanemu daje sen.",
+      "sourceRefs": [
+        "orig.PSA.127.2"
+      ]
+    },
+    {
+      "id": "PSA.127.3",
+      "number": 3,
+      "text": "Oto dziedzictwo PANA — synowie; nagrodą owoc łona.",
+      "sourceRefs": [
+        "orig.PSA.127.3"
+      ]
+    },
+    {
+      "id": "PSA.127.4",
+      "number": 4,
+      "text": "Jak strzały w ręku mocarza, tak synowie młodości.",
+      "sourceRefs": [
+        "orig.PSA.127.4"
+      ]
+    },
+    {
+      "id": "PSA.127.5",
+      "number": 5,
+      "text": "Szczęśliwy mąż, który napełnił nimi swój kołczan; nie zawstydzą się, gdy będą mówić z wrogami w bramie.",
+      "sourceRefs": [
+        "orig.PSA.127.5"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.127.1",
+      "verseNumber": 1,
+      "text": "שִׁיר הַֽמַּֽעֲלוֹת לִשְׁלֹמֹה אִם יְהוָה לֹא יִבְנֶה בַיִת שָׁוְא עָמְלוּ בוֹנָיו בּוֹ אִם יְהוָה לֹֽא יִשְׁמָר עִיר שָׁוְא שָׁקַד שׁוֹמֵֽר ׃ šîr hamma‘ălôṯ liŠlōmōh. ’im-YHWH lō’-yiḇneh ḇayiṯ, šāw’ ‘āməlû ḇônāyw bô; ’im-YHWH lō’-yišmār-‘îr, šāw’ šāqaḏ šômēr. Lematy: שִׁיר (7892, „pieśń”); הַֽמַּֽעֲלוֹת (4609, „wstępowanie/stopień”); לִשְׁלֹמֹה (8010, „Salomon”); אִם (518, „jeżeli”); יְהוָה (3068, „PAN (JHWH)”); לֹא (3808, „nie”); יִבְנֶה (1129, „budować”); בַיִת (1004, „dom”); שָׁוְא (7723, „próżność”); עָמְלוּ (5998, „trudzić się”); בוֹנָיו (1129, „budować”); אִם (518, „jeżeli”); יְהוָה (3068, „PAN (JHWH)”); לֹֽא (3808, „nie”); יִשְׁמָר (8104, „strzec”); עִיר (5892, „miasto”); שָׁוְא (7723, „próżność”); שָׁקַד (8245, „czuwać”); שׁוֹמֵֽר (8104, „strzec”)."
+    },
+    {
+      "id": "orig.PSA.127.2",
+      "verseNumber": 2,
+      "text": "שָׁוְא לָכֶם מַשְׁכִּימֵי קוּם מְאַֽחֲרֵי שֶׁבֶת אֹכְלֵי לֶחֶם הָעֲצָבִים כֵּן יִתֵּן לִֽידִידוֹ שֵׁנָֽא ׃ šāw’ lāḵem maškîmê qûm, mə’aḥărê-šeḇeṯ, ’ōḵəlê leḥem hā‘ăṣāḇîm; kēn yiṯtēn lîḏîḏô šēnā’. Lematy: שָׁוְא (7723, „próżność”); מַשְׁכִּימֵי (7925, „wcześnie wstawać”); קוּם (6965, „powstać”); מְאַֽחֲרֵי (309); שֶׁבֶת (3427, „mieszkać/zasiadać”); אֹכְלֵי (398); לֶחֶם (3899, „chleb”); הָעֲצָבִים (6089, „boleść”); כֵּן (3651); יִתֵּן (5414); לִֽידִידוֹ (3039, „umiłowany”); שֵׁנָֽא (8142, „sen”)."
+    },
+    {
+      "id": "orig.PSA.127.3",
+      "verseNumber": 3,
+      "text": "הִנֵּה נַחֲלַת יְהוָה בָּנִים שָׂכָר פְּרִי הַבָּֽטֶן ׃ hinnēh naḥălaṯ YHWH bānîm; śāḵār pərî habbāṭen. Lematy: הִנֵּה (2009, „oto”); נַחֲלַת (5159, „dziedzictwo”); יְהוָה (3068, „PAN (JHWH)”); בָּנִים (1121, „syn”); שָׂכָר (7939, „nagroda”); פְּרִי (6529, „owoc”); הַבָּֽטֶן (990, „łono”)."
+    },
+    {
+      "id": "orig.PSA.127.4",
+      "verseNumber": 4,
+      "text": "כְּחִצִּים בְּיַד גִּבּוֹר כֵּן בְּנֵי הַנְּעוּרִֽים ׃ kəḥiṣṣîm bəyaḏ-gibbôr, kēn bənê hannə‘ûrîm. Lematy: כְּחִצִּים (2671, „strzała”); בְּיַד (3027, „ręka”); גִּבּוֹר (1368); כֵּן (3651); בְּנֵי (1121, „syn”); הַנְּעוּרִֽים (5271, „młodość”)."
+    },
+    {
+      "id": "orig.PSA.127.5",
+      "verseNumber": 5,
+      "text": "אַשְׁרֵי הַגֶּבֶר אֲשֶׁר מִלֵּא אֶת אַשְׁפָּתוֹ מֵהֶם לֹֽא יֵבֹשׁוּ כִּֽי יְדַבְּרוּ אֶת אוֹיְבִים בַּשָּֽׁעַר ׃ ’ašrê haggeḇer ’ăšer millē’ ’eṯ-’ašpāṯô mēhem; lō’-yēḇōšû kî-yəḏabbərû ’eṯ-’ôyəḇîm baššā‘ar. Lematy: אַשְׁרֵי (835, „szczęśliwy”); הַגֶּבֶר (1397, „mąż”); אֲשֶׁר (834); מִלֵּא (4390); אֶת (853); אַשְׁפָּתוֹ (827, „kołczan”); לֹֽא (3808, „nie”); יֵבֹשׁוּ (954, „zawstydzić się”); כִּֽי (3588, „bo/gdy”); יְדַבְּרוּ (1696); אֶת (854); אוֹיְבִים (341, „wróg”); בַּשָּֽׁעַר (8179, „brama”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.127.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: Pieśń wstępowań i psalm mądrościowy o domu, mieście, pracy i dzieciach. Nie potępia budowania ani czuwania, lecz ich samodzielność bez PANA. Łuk psalmu: dom i miasto bez PANA na próżno → wczesne wstawanie, późne siadanie, chleb boleści → sen umiłowanego → synowie dziedzictwem PANA → strzały w ręku mocarza → szczęśliwy mąż, brama bez zawstydzenia. „Na próżno” powtarza się trzy razy: budowniczowie, strażnik i pracujący od rana do nocy. Przeciwieństwem nie jest lenistwo, lecz dar snu dla umiłowanego. אַשְׁרֵי w wersecie piątym oddano jako „Szczęśliwy” zgodnie z decyzją zastosowaną w BCC. Synowie jako dziedzictwo i strzały: dzieci są darem PANA, nie własnością ani zabezpieczeniem człowieka; obraz strzał mówi o sile w bramie, miejscu sądu i sporu. Karty decyzji לִשְׁלֹמֹה (nagłówek). A) „Salomona” (rekomenduję; bez rozstrzygania autorstwa, dedykacji czy przynależności) czy B) „dla Salomona” czy C) „o Salomonie”? Status: YELLOW. כֵּן יִתֵּן לִידִידוֹ שֵׁנָא (werset drugi). A) „tak swojemu umiłowanemu daje sen” (rekomenduję; sen jako dar) czy B) „tymczasem swojemu umiłowanemu daje sen” (mocniej kontrast z chlebem boleści) czy C) „swojemu umiłowanemu daje sen nawet we śnie” (odczyt znany z części tradycji, dopowiada)? Status: YELLOW. בְּנֵי הַנְּעוּרִים (werset czwarty). A) „synowie młodości” (rekomenduję; synowie zrodzeni w młodości ojca) czy B) „młodzi synowie” (prościej)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 5; wersety Przekładu: 5 (nagłówek bez numeru, połączony z wersetem pierwszym); wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.127.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy budować z PANEM i odpoczywać bez lęku: dom, miasto, praca i dzieci są darem, a sen umiłowanego nie jest stratą. Pytania: Co buduję tak, jakby wszystko zależało ode mnie? Czy przyjmuję sen jako dar PANA, czy jako zagrożenie dla moich planów? Gest na dziś: Zakończ dziś pracę o porze i powierz PANU dom oraz miasto przed snem. Modlitwa: PANIE, jeśli Ty nie zbudujesz domu, na próżno się trudzę. Buduj, strzeż i daj mi sen umiłowanego; dzieci przyjmuję jako Twoje dziedzictwo. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

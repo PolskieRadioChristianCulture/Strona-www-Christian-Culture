@@ -1,0 +1,508 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 104",
+  "chapter": 104,
+  "chapterTitle": "Księga Psalmów — Rozdział 104",
+  "expectedVerseCount": 35,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/104/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Błogosław, duszo moja, PANU",
+      "startVerse": 1,
+      "endVerse": 35
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.104.1",
+      "number": 1,
+      "text": "Błogosław, duszo moja, PANU! PANIE, mój Boże, jesteś bardzo wielki; przyodziałeś się w majestat i chwałę.",
+      "sourceRefs": [
+        "orig.PSA.104.1"
+      ]
+    },
+    {
+      "id": "PSA.104.2",
+      "number": 2,
+      "text": "Okrywasz się światłem jak szatą, rozciągasz niebo jak namiot.",
+      "sourceRefs": [
+        "orig.PSA.104.2"
+      ]
+    },
+    {
+      "id": "PSA.104.3",
+      "number": 3,
+      "text": "Budujesz swoje komnaty na wodach, czynisz obłoki swoim rydwanem, chodzisz na skrzydłach wiatru.",
+      "sourceRefs": [
+        "orig.PSA.104.3"
+      ]
+    },
+    {
+      "id": "PSA.104.4",
+      "number": 4,
+      "text": "Czynisz swoich aniołów wiatrami, swoich sług ogniem płonącym.",
+      "sourceRefs": [
+        "orig.PSA.104.4"
+      ]
+    },
+    {
+      "id": "PSA.104.5",
+      "number": 5,
+      "text": "Ugruntowałeś ziemię na jej podstawach, nie zachwieje się na wieki wieków.",
+      "sourceRefs": [
+        "orig.PSA.104.5"
+      ]
+    },
+    {
+      "id": "PSA.104.6",
+      "number": 6,
+      "text": "Okryłeś ją głębią jak szatą; wody stanęły nad górami.",
+      "sourceRefs": [
+        "orig.PSA.104.6"
+      ]
+    },
+    {
+      "id": "PSA.104.7",
+      "number": 7,
+      "text": "Przed Twoją groźbą uciekły, przed głosem Twojego grzmotu pierzchły w popłochu.",
+      "sourceRefs": [
+        "orig.PSA.104.7"
+      ]
+    },
+    {
+      "id": "PSA.104.8",
+      "number": 8,
+      "text": "Góry się podniosły, doliny opadły na miejsce, które im wyznaczyłeś.",
+      "sourceRefs": [
+        "orig.PSA.104.8"
+      ]
+    },
+    {
+      "id": "PSA.104.9",
+      "number": 9,
+      "text": "Wyznaczyłeś granicę, której nie przekroczą, nie wrócą, by okryć ziemię.",
+      "sourceRefs": [
+        "orig.PSA.104.9"
+      ]
+    },
+    {
+      "id": "PSA.104.10",
+      "number": 10,
+      "text": "Posyłasz źródła do dolin, płyną między górami.",
+      "sourceRefs": [
+        "orig.PSA.104.10"
+      ]
+    },
+    {
+      "id": "PSA.104.11",
+      "number": 11,
+      "text": "Poją wszystkie zwierzęta polne; dzikie osły gaszą swoje pragnienie.",
+      "sourceRefs": [
+        "orig.PSA.104.11"
+      ]
+    },
+    {
+      "id": "PSA.104.12",
+      "number": 12,
+      "text": "Nad nimi gnieżdżą się ptaki niebieskie, spośród gałęzi wydają głos.",
+      "sourceRefs": [
+        "orig.PSA.104.12"
+      ]
+    },
+    {
+      "id": "PSA.104.13",
+      "number": 13,
+      "text": "Zraszasz góry ze swoich komnat; ziemia nasyca się owocem Twoich dzieł.",
+      "sourceRefs": [
+        "orig.PSA.104.13"
+      ]
+    },
+    {
+      "id": "PSA.104.14",
+      "number": 14,
+      "text": "Sprawiasz, że rośnie trawa dla bydła i ziele dla pracy człowieka, aby wydobywał chleb z ziemi,",
+      "sourceRefs": [
+        "orig.PSA.104.14"
+      ]
+    },
+    {
+      "id": "PSA.104.15",
+      "number": 15,
+      "text": "i wino, które rozwesela serce człowieka, oliwę, by rozjaśniała twarz, i chleb, który krzepi serce człowieka.",
+      "sourceRefs": [
+        "orig.PSA.104.15"
+      ]
+    },
+    {
+      "id": "PSA.104.16",
+      "number": 16,
+      "text": "Drzewa PANA są nasycone, cedry Libanu, które zasadził,",
+      "sourceRefs": [
+        "orig.PSA.104.16"
+      ]
+    },
+    {
+      "id": "PSA.104.17",
+      "number": 17,
+      "text": "gdzie ptaki zakładają gniazda; bocian — cyprysy są jego domem.",
+      "sourceRefs": [
+        "orig.PSA.104.17"
+      ]
+    },
+    {
+      "id": "PSA.104.18",
+      "number": 18,
+      "text": "Wysokie góry dla koziorożców, skały schronieniem dla góralków.",
+      "sourceRefs": [
+        "orig.PSA.104.18"
+      ]
+    },
+    {
+      "id": "PSA.104.19",
+      "number": 19,
+      "text": "Uczyniłeś księżyc dla wyznaczania czasów; słońce zna swój zachód.",
+      "sourceRefs": [
+        "orig.PSA.104.19"
+      ]
+    },
+    {
+      "id": "PSA.104.20",
+      "number": 20,
+      "text": "Sprowadzasz ciemność i nastaje noc, w której poruszają się wszystkie zwierzęta leśne.",
+      "sourceRefs": [
+        "orig.PSA.104.20"
+      ]
+    },
+    {
+      "id": "PSA.104.21",
+      "number": 21,
+      "text": "Lwiątka ryczą za łupem i szukają pokarmu u Boga.",
+      "sourceRefs": [
+        "orig.PSA.104.21"
+      ]
+    },
+    {
+      "id": "PSA.104.22",
+      "number": 22,
+      "text": "Gdy słońce wschodzi, zbierają się i kładą się w swoich legowiskach.",
+      "sourceRefs": [
+        "orig.PSA.104.22"
+      ]
+    },
+    {
+      "id": "PSA.104.23",
+      "number": 23,
+      "text": "Człowiek wychodzi do swojej pracy i do swojego trudu aż do wieczora.",
+      "sourceRefs": [
+        "orig.PSA.104.23"
+      ]
+    },
+    {
+      "id": "PSA.104.24",
+      "number": 24,
+      "text": "Jak liczne są Twoje dzieła, PANIE! Wszystkie uczyniłeś w mądrości; ziemia jest pełna Twoich stworzeń.",
+      "sourceRefs": [
+        "orig.PSA.104.24"
+      ]
+    },
+    {
+      "id": "PSA.104.25",
+      "number": 25,
+      "text": "Oto morze, wielkie i rozległe: tam roi się bez liczby, zwierzęta małe i wielkie.",
+      "sourceRefs": [
+        "orig.PSA.104.25"
+      ]
+    },
+    {
+      "id": "PSA.104.26",
+      "number": 26,
+      "text": "Tam płyną okręty, Lewiatan, którego stworzyłeś, by się w nim bawił.",
+      "sourceRefs": [
+        "orig.PSA.104.26"
+      ]
+    },
+    {
+      "id": "PSA.104.27",
+      "number": 27,
+      "text": "Wszystkie na Ciebie czekają, abyś dał im pokarm w swoim czasie.",
+      "sourceRefs": [
+        "orig.PSA.104.27"
+      ]
+    },
+    {
+      "id": "PSA.104.28",
+      "number": 28,
+      "text": "Dajesz im, zbierają; otwierasz rękę, nasycają się dobrem.",
+      "sourceRefs": [
+        "orig.PSA.104.28"
+      ]
+    },
+    {
+      "id": "PSA.104.29",
+      "number": 29,
+      "text": "Zakrywasz twarz, trwożą się; zabierasz ich tchnienie, giną i wracają do swojego prochu.",
+      "sourceRefs": [
+        "orig.PSA.104.29"
+      ]
+    },
+    {
+      "id": "PSA.104.30",
+      "number": 30,
+      "text": "Posyłasz swoje tchnienie, zostają stworzone i odnawiasz oblicze ziemi.",
+      "sourceRefs": [
+        "orig.PSA.104.30"
+      ]
+    },
+    {
+      "id": "PSA.104.31",
+      "number": 31,
+      "text": "Niech chwała PANA trwa na wieki; niech PAN raduje się swoimi dziełami.",
+      "sourceRefs": [
+        "orig.PSA.104.31"
+      ]
+    },
+    {
+      "id": "PSA.104.32",
+      "number": 32,
+      "text": "On spogląda na ziemię, a ona drży; dotyka gór, a one dymią.",
+      "sourceRefs": [
+        "orig.PSA.104.32"
+      ]
+    },
+    {
+      "id": "PSA.104.33",
+      "number": 33,
+      "text": "Będę śpiewał PANU, póki żyję, będę grał mojemu Bogu, póki jestem.",
+      "sourceRefs": [
+        "orig.PSA.104.33"
+      ]
+    },
+    {
+      "id": "PSA.104.34",
+      "number": 34,
+      "text": "Niech moja pieśń będzie Mu miła; ja będę się radował w PANU.",
+      "sourceRefs": [
+        "orig.PSA.104.34"
+      ]
+    },
+    {
+      "id": "PSA.104.35",
+      "number": 35,
+      "text": "Niech grzesznicy znikną z ziemi i nie będzie już bezbożnych. Błogosław, duszo moja, PANU! Alleluja!",
+      "sourceRefs": [
+        "orig.PSA.104.35"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.104.1",
+      "verseNumber": 1,
+      "text": "בָּרֲכִי נַפְשִׁי אֶת יְהוָה יְהוָה אֱלֹהַי גָּדַלְתָּ מְּאֹד הוֹד וְהָדָר לָבָֽשְׁתָּ ׃ bārăḵi nap̄əši ’eṯ YHWH YHWH ’ĕlōhay gāḏalətā m’ōḏ hôḏ wəhāḏār lāḇāšətā. Lematy: בָּרֲכִי (1288, „błogosławić”); נַפְשִׁי (5315, „dusza”); יְהוָה (3068, „PAN (JHWH)”); יְהוָה (3068, „PAN (JHWH)”); אֱלֹהַי (430, „Bóg”); גָּדַלְתָּ (1431); מְּאֹד (3966); הוֹד (1935); וְהָדָר (1926); לָבָֽשְׁתָּ (3847)."
+    },
+    {
+      "id": "orig.PSA.104.2",
+      "verseNumber": 2,
+      "text": "עֹֽטֶה אוֹר כַּשַּׂלְמָה נוֹטֶה שָׁמַיִם כַּיְרִיעָֽה ׃ ‘ōṭe ’ôr kaśaləmā nôṭe šāmayim kayəri‘ā. Lematy: עֹֽטֶה (5844); אוֹר (216); כַּשַּׂלְמָה (8008); נוֹטֶה (5186); שָׁמַיִם (8064, „niebo”); כַּיְרִיעָֽה (3407)."
+    },
+    {
+      "id": "orig.PSA.104.3",
+      "verseNumber": 3,
+      "text": "הַמְקָרֶֽה בַמַּיִם עֲֽלִיּוֹתָיו הַשָּׂם עָבִים רְכוּבוֹ הַֽמְהַלֵּךְ עַל כַּנְפֵי רֽוּחַ ׃ haməqāre ḇamayim ‘ăliôṯāyw haśām ‘āḇim rəḵûḇô haməhalēḵə ‘al kanəp̄ē rûaḥ. Lematy: הַמְקָרֶֽה (7136); בַמַּיִם (4325, „woda”); עֲֽלִיּוֹתָיו (5944); הַשָּׂם (7760, „kłaść”); עָבִים (5645); רְכוּבוֹ (7398); הַֽמְהַלֵּךְ (1980); עַל (5921, „na/przeciw”); כַּנְפֵי (3671); רֽוּחַ (7307, „wiatr/tchnienie/duch”)."
+    },
+    {
+      "id": "orig.PSA.104.4",
+      "verseNumber": 4,
+      "text": "עֹשֶׂה מַלְאָכָיו רוּחוֹת מְשָׁרְתָיו אֵשׁ לֹהֵֽט ׃ ‘ōśe mal’āḵāyw rûḥôṯ məšārəṯāyw ’ēš lōhēṭ. Lematy: עֹשֶׂה (6213, „czynić”); מַלְאָכָיו (4397, „anioł/posłaniec”); רוּחוֹת (7307, „wiatr/tchnienie/duch”); מְשָׁרְתָיו (8334); אֵשׁ (784, „ogień”); לֹהֵֽט (3857)."
+    },
+    {
+      "id": "orig.PSA.104.5",
+      "verseNumber": 5,
+      "text": "יָֽסַד אֶרֶץ עַל מְכוֹנֶיהָ בַּל תִּמּוֹט עוֹלָם וָעֶֽד ׃ yāsaḏ ’ereṣ ‘al məḵônehā bal timôṭ ‘ôlām wā‘eḏ. Lematy: יָֽסַד (3245); אֶרֶץ (776, „ziemia”); עַל (5921, „na/przeciw”); מְכוֹנֶיהָ (4349); בַּל (1077); תִּמּוֹט (4131); עוֹלָם (5769, „wiek/na wieki”); וָעֶֽד (5703)."
+    },
+    {
+      "id": "orig.PSA.104.6",
+      "verseNumber": 6,
+      "text": "תְּהוֹם כַּלְּבוּשׁ כִּסִּיתוֹ עַל הָרִים יַֽעַמְדוּ מָֽיִם ׃ təhôm kaləḇûš kisiṯô ‘al hārim ya‘aməḏû māyim. Lematy: תְּהוֹם (8415); כַּלְּבוּשׁ (3830); כִּסִּיתוֹ (3680); עַל (5921, „na/przeciw”); הָרִים (2022, „góra”); יַֽעַמְדוּ (5975); מָֽיִם (4325, „woda”)."
+    },
+    {
+      "id": "orig.PSA.104.7",
+      "verseNumber": 7,
+      "text": "מִן גַּעֲרָתְךָ יְנוּסוּן מִן קוֹל רַֽעַמְךָ יֵחָפֵזֽוּן ׃ min ga‘ărāṯəḵā yənûsûn min qôl ra‘aməḵā yēḥāp̄ēzûn. Lematy: מִן (4480, „z/od”); גַּעֲרָתְךָ (1606); יְנוּסוּן (5127); מִן (4480, „z/od”); קוֹל (6963, „głos”); רַֽעַמְךָ (7482); יֵחָפֵזֽוּן (2648)."
+    },
+    {
+      "id": "orig.PSA.104.8",
+      "verseNumber": 8,
+      "text": "יַעֲלוּ הָרִים יֵרְדוּ בְקָעוֹת אֶל מְקוֹם זֶה יָסַדְתָּ לָהֶֽם ׃ ya‘ălû hārim yērəḏû ḇəqā‘ôṯ ’el məqôm ze yāsaḏətā lāhem. Lematy: יַעֲלוּ (5927); הָרִים (2022, „góra”); יֵרְדוּ (3381); בְקָעוֹת (1237); אֶל (413, „do”); מְקוֹם (4725); זֶה (2088); יָסַדְתָּ (3245)."
+    },
+    {
+      "id": "orig.PSA.104.9",
+      "verseNumber": 9,
+      "text": "גְּֽבוּל שַׂמְתָּ בַּל יַֽעֲבֹרוּן בַּל יְשׁוּבוּן לְכַסּוֹת הָאָֽרֶץ ׃ gəḇûl śamətā bal ya‘ăḇōrûn bal yəšûḇûn ləḵasôṯ hā’āreṣ. Lematy: גְּֽבוּל (1366); שַׂמְתָּ (7760, „kłaść”); בַּל (1077); יַֽעֲבֹרוּן (5674, „przejść”); בַּל (1077); יְשׁוּבוּן (7725, „wrócić”); לְכַסּוֹת (3680); הָאָֽרֶץ (776, „ziemia”)."
+    },
+    {
+      "id": "orig.PSA.104.10",
+      "verseNumber": 10,
+      "text": "הַֽמְשַׁלֵּחַ מַעְיָנִים בַּנְּחָלִים בֵּין הָרִים יְהַלֵּכֽוּן ׃ haməšalēaḥ ma‘əyānim banəḥālim bēn hārim yəhalēḵûn. Lematy: הַֽמְשַׁלֵּחַ (7971); מַעְיָנִים (4599); בַּנְּחָלִים (5158); בֵּין (996); הָרִים (2022, „góra”); יְהַלֵּכֽוּן (1980)."
+    },
+    {
+      "id": "orig.PSA.104.11",
+      "verseNumber": 11,
+      "text": "יַשְׁקוּ כָּל חַיְתוֹ שָׂדָי יִשְׁבְּרוּ פְרָאִים צְמָאָֽם ׃ yašəqû kāl ḥayəṯô śāḏāy yišəbərû p̄ərā’im ṣəmā’ām. Lematy: יַשְׁקוּ (8248); כָּל (3605, „wszystko/cały”); חַיְתוֹ (2416, „życie”); שָׂדָי (7704, „pole”); יִשְׁבְּרוּ (7665); פְרָאִים (6501); צְמָאָֽם (6772)."
+    },
+    {
+      "id": "orig.PSA.104.12",
+      "verseNumber": 12,
+      "text": "עֲלֵיהֶם עוֹף הַשָּׁמַיִם יִשְׁכּוֹן מִבֵּין עֳפָאיִם יִתְּנוּ קֽוֹל ׃ ‘ălēhem ‘ôp̄ hašāmayim yišəkôn mibēn ‘ŏp̄ā’yim yitənû qôl. Lematy: עֲלֵיהֶם (5921, „na/przeciw”); עוֹף (5775, „ptak”); הַשָּׁמַיִם (8064, „niebo”); יִשְׁכּוֹן (7931); מִבֵּין (996); עֳפָאיִם (6073); יִתְּנוּ (5414, „dać”); קֽוֹל (6963, „głos”)."
+    },
+    {
+      "id": "orig.PSA.104.13",
+      "verseNumber": 13,
+      "text": "מַשְׁקֶה הָרִים מֵעֲלִיּוֹתָיו מִפְּרִי מַעֲשֶׂיךָ תִּשְׂבַּע הָאָֽרֶץ ׃ mašəqe hārim mē‘ăliôṯāyw mipəri ma‘ăśeḵā tiśəba‘ hā’āreṣ. Lematy: מַשְׁקֶה (8248); הָרִים (2022, „góra”); מֵעֲלִיּוֹתָיו (5944); מִפְּרִי (6529); מַעֲשֶׂיךָ (4639); תִּשְׂבַּע (7646); הָאָֽרֶץ (776, „ziemia”)."
+    },
+    {
+      "id": "orig.PSA.104.14",
+      "verseNumber": 14,
+      "text": "מַצְמִיחַ חָצִיר לַבְּהֵמָה וְעֵשֶׂב לַעֲבֹדַת הָאָדָם לְהוֹצִיא לֶחֶם מִן הָאָֽרֶץ ׃ maṣəmiaḥ ḥāṣir labəhēmā wə‘ēśeḇ la‘ăḇōḏaṯ hā’āḏām ləhôṣi’ leḥem min hā’āreṣ. Lematy: מַצְמִיחַ (6779); חָצִיר (2682, „trawa”); לַבְּהֵמָה (929, „bydło”); וְעֵשֶׂב (6212); לַעֲבֹדַת (5656); הָאָדָם (120, „człowiek”); לְהוֹצִיא (3318, „wyjść/wyprowadzić”); לֶחֶם (3899, „chleb”); מִן (4480, „z/od”); הָאָֽרֶץ (776, „ziemia”)."
+    },
+    {
+      "id": "orig.PSA.104.15",
+      "verseNumber": 15,
+      "text": "וְיַיִן יְשַׂמַּח לְֽבַב אֱנוֹשׁ לְהַצְהִיל פָּנִים מִשָּׁמֶן וְלֶחֶם לְֽבַב אֱנוֹשׁ יִסְעָֽד ׃ wəyayin yəśamaḥ ləḇaḇ ’ĕnôš ləhaṣəhil pānim mišāmen wəleḥem ləḇaḇ ’ĕnôš yisə‘āḏ. Lematy: וְיַיִן (3196, „wino”); יְשַׂמַּח (8055, „radować się”); לְֽבַב (3824, „serce”); אֱנוֹשׁ (582, „człowiek”); לְהַצְהִיל (6670); פָּנִים (6440); מִשָּׁמֶן (8081, „olej”); וְלֶחֶם (3899, „chleb”); לְֽבַב (3824, „serce”); אֱנוֹשׁ (582, „człowiek”); יִסְעָֽד (5582)."
+    },
+    {
+      "id": "orig.PSA.104.16",
+      "verseNumber": 16,
+      "text": "יִשְׂבְּעוּ עֲצֵי יְהוָה אַֽרְזֵי לְבָנוֹן אֲשֶׁר נָטָֽע ׃ yiśəbə‘û ‘ăṣē YHWH ’arəzē ləḇānôn ’ăšer nāṭā‘. Lematy: יִשְׂבְּעוּ (7646); עֲצֵי (6086, „drzewo”); יְהוָה (3068, „PAN (JHWH)”); אַֽרְזֵי (730, „cedr”); לְבָנוֹן (3844, „Liban”); אֲשֶׁר (834, „który”); נָטָֽע (5193)."
+    },
+    {
+      "id": "orig.PSA.104.17",
+      "verseNumber": 17,
+      "text": "אֲשֶׁר שָׁם צִפֳּרִים יְקַנֵּנוּ חֲסִידָה בְּרוֹשִׁים בֵּיתָֽהּ ׃ ’ăšer šām ṣipŏrim yəqanēnû ḥăsiḏā bərôšim bēṯāh. Lematy: אֲשֶׁר (834, „który”); שָׁם (8033); צִפֳּרִים (6833); יְקַנֵּנוּ (7077); חֲסִידָה (2624); בְּרוֹשִׁים (1265); בֵּיתָֽהּ (1004, „dom”)."
+    },
+    {
+      "id": "orig.PSA.104.18",
+      "verseNumber": 18,
+      "text": "הָרִים הַגְּבֹהִים לַיְּעֵלִים סְלָעִים מַחְסֶה לַֽשְׁפַנִּֽים ׃ hārim hagəḇōhim layə‘ēlim səlā‘im maḥəse lašəp̄anim. Lematy: הָרִים (2022, „góra”); הַגְּבֹהִים (1364); לַיְּעֵלִים (3277); סְלָעִים (5553, „skała”); מַחְסֶה (4268); לַֽשְׁפַנִּֽים (8227)."
+    },
+    {
+      "id": "orig.PSA.104.19",
+      "verseNumber": 19,
+      "text": "עָשָׂה יָרֵחַ לְמוֹעֲדִים שֶׁמֶשׁ יָדַע מְבוֹאֽוֹ ׃ ‘āśā yārēaḥ ləmô‘ăḏim šemeš yāḏa‘ məḇô’ô. Lematy: עָשָׂה (6213, „czynić”); יָרֵחַ (3394); לְמוֹעֲדִים (4150); שֶׁמֶשׁ (8121); יָדַע (3045, „wiedzieć/poznać”); מְבוֹאֽוֹ (3996)."
+    },
+    {
+      "id": "orig.PSA.104.20",
+      "verseNumber": 20,
+      "text": "תָּֽשֶׁת חֹשֶׁךְ וִיהִי לָיְלָה בּֽוֹ תִרְמֹשׂ כָּל חַיְתוֹ יָֽעַר ׃ tāšeṯ ḥōšeḵə wihi lāyəlā bô ṯirəmōś kāl ḥayəṯô yā‘ar. Lematy: תָּֽשֶׁת (7896); חֹשֶׁךְ (2822); וִיהִי (1961); לָיְלָה (3915); תִרְמֹשׂ (7430); כָּל (3605, „wszystko/cały”); חַיְתוֹ (2416, „życie”); יָֽעַר (3293)."
+    },
+    {
+      "id": "orig.PSA.104.21",
+      "verseNumber": 21,
+      "text": "הַכְּפִירִים שֹׁאֲגִים לַטָּרֶף וּלְבַקֵּשׁ מֵאֵל אָכְלָֽם ׃ hakəp̄irim šō’ăgim laṭārep̄ ûləḇaqēš mē’ēl ’āḵəlām. Lematy: הַכְּפִירִים (3715); שֹׁאֲגִים (7580); לַטָּרֶף (2964); וּלְבַקֵּשׁ (1245, „szukać”); מֵאֵל (410, „Bóg”); אָכְלָֽם (400)."
+    },
+    {
+      "id": "orig.PSA.104.22",
+      "verseNumber": 22,
+      "text": "תִּזְרַח הַשֶּׁמֶשׁ יֵאָסֵפוּן וְאֶל מְעוֹנֹתָם יִרְבָּצֽוּן ׃ tizəraḥ hašemeš yē’āsēp̄ûn w’el mə‘ônōṯām yirəbāṣûn. Lematy: תִּזְרַח (2224); הַשֶּׁמֶשׁ (8121); יֵאָסֵפוּן (622); וְאֶל (413, „do”); מְעוֹנֹתָם (4585); יִרְבָּצֽוּן (7257)."
+    },
+    {
+      "id": "orig.PSA.104.23",
+      "verseNumber": 23,
+      "text": "יֵצֵא אָדָם לְפָעֳלוֹ וְֽלַעֲבֹדָתוֹ עֲדֵי עָֽרֶב ׃ yēṣē’ ’āḏām ləp̄ā‘ŏlô wəla‘ăḇōḏāṯô ‘ăḏē ‘āreḇ. Lematy: יֵצֵא (3318, „wyjść/wyprowadzić”); אָדָם (120, „człowiek”); לְפָעֳלוֹ (6467); וְֽלַעֲבֹדָתוֹ (5656); עֲדֵי (5704); עָֽרֶב (6153)."
+    },
+    {
+      "id": "orig.PSA.104.24",
+      "verseNumber": 24,
+      "text": "מָֽה רַבּוּ מַעֲשֶׂיךָ יְֽהוָה כֻּלָּם בְּחָכְמָה עָשִׂיתָ מָלְאָה הָאָרֶץ קִנְיָנֶֽךָ ׃ mā rabû ma‘ăśeḵā YHWH kulām bəḥāḵəmā ‘āśiṯā māl’ā hā’āreṣ qinəyāneḵā. Lematy: מָֽה (4100); רַבּוּ (7231); מַעֲשֶׂיךָ (4639); יְֽהוָה (3068, „PAN (JHWH)”); כֻּלָּם (3605, „wszystko/cały”); בְּחָכְמָה (2451, „mądrość”); עָשִׂיתָ (6213, „czynić”); מָלְאָה (4390); הָאָרֶץ (776, „ziemia”); קִנְיָנֶֽךָ (7075)."
+    },
+    {
+      "id": "orig.PSA.104.25",
+      "verseNumber": 25,
+      "text": "זֶה הַיָּם גָּדוֹל וּרְחַב יָדָיִם שָֽׁם רֶמֶשׂ וְאֵין מִסְפָּר חַיּוֹת קְטַנּוֹת עִם גְּדֹלֽוֹת ׃ ze hayām gāḏôl ûrəḥaḇ yāḏāyim šām remeś w’ēn misəpār ḥayôṯ qəṭanôṯ ‘im gəḏōlôṯ. Lematy: זֶה (2088); הַיָּם (3220, „morze”); גָּדוֹל (1419); וּרְחַב (7342); יָדָיִם (3027, „ręka”); שָֽׁם (8033); רֶמֶשׂ (7431); וְאֵין (369); מִסְפָּר (4557); חַיּוֹת (2416, „życie”); קְטַנּוֹת (6996); עִם (5973, „z”); גְּדֹלֽוֹת (1419)."
+    },
+    {
+      "id": "orig.PSA.104.26",
+      "verseNumber": 26,
+      "text": "שָׁם אֳנִיּוֹת יְהַלֵּכוּן לִוְיָתָן זֶֽה יָצַרְתָּ לְשַֽׂחֶק בּֽוֹ ׃ šām ’ŏniôṯ yəhalēḵûn liwəyāṯān ze yāṣarətā ləśaḥeq bô. Lematy: שָׁם (8033); אֳנִיּוֹת (591); יְהַלֵּכוּן (1980); לִוְיָתָן (3882); זֶֽה (2088); יָצַרְתָּ (3335); לְשַֽׂחֶק (7832)."
+    },
+    {
+      "id": "orig.PSA.104.27",
+      "verseNumber": 27,
+      "text": "כֻּלָּם אֵלֶיךָ יְשַׂבֵּרוּן לָתֵת אָכְלָם בְּעִתּֽוֹ ׃ kulām ’ēleḵā yəśabērûn lāṯēṯ ’āḵəlām bə‘itô. Lematy: כֻּלָּם (3605, „wszystko/cały”); אֵלֶיךָ (413, „do”); יְשַׂבֵּרוּן (7663); לָתֵת (5414, „dać”); אָכְלָם (400); בְּעִתּֽוֹ (6256)."
+    },
+    {
+      "id": "orig.PSA.104.28",
+      "verseNumber": 28,
+      "text": "תִּתֵּן לָהֶם יִלְקֹטוּן תִּפְתַּח יָֽדְךָ יִשְׂבְּעוּן טֽוֹב ׃ titēn lāhem yiləqōṭûn tip̄ətaḥ yāḏəḵā yiśəbə‘ûn ṭôḇ. Lematy: תִּתֵּן (5414, „dać”); יִלְקֹטוּן (3950); תִּפְתַּח (6605); יָֽדְךָ (3027, „ręka”); יִשְׂבְּעוּן (7646); טֽוֹב (2896, „dobry”)."
+    },
+    {
+      "id": "orig.PSA.104.29",
+      "verseNumber": 29,
+      "text": "תַּסְתִּיר פָּנֶיךָ יִֽבָּהֵלוּן תֹּסֵף רוּחָם יִגְוָעוּן וְֽאֶל עֲפָרָם יְשׁוּבֽוּן ׃ tasətir pāneḵā yibāhēlûn tōsēp̄ rûḥām yigəwā‘ûn w’el ‘ăp̄ārām yəšûḇûn. Lematy: תַּסְתִּיר (5641); פָּנֶיךָ (6440); יִֽבָּהֵלוּן (926); תֹּסֵף (622); רוּחָם (7307, „wiatr/tchnienie/duch”); יִגְוָעוּן (1478); וְֽאֶל (413, „do”); עֲפָרָם (6083, „proch”); יְשׁוּבֽוּן (7725, „wrócić”)."
+    },
+    {
+      "id": "orig.PSA.104.30",
+      "verseNumber": 30,
+      "text": "תְּשַׁלַּח רוּחֲךָ יִבָּרֵאוּן וּתְחַדֵּשׁ פְּנֵי אֲדָמָֽה ׃ təšalaḥ rûḥăḵā yibārē’ûn ûṯəḥadēš pənē ’ăḏāmā. Lematy: תְּשַׁלַּח (7971); רוּחֲךָ (7307, „wiatr/tchnienie/duch”); יִבָּרֵאוּן (1254); וּתְחַדֵּשׁ (2318); פְּנֵי (6440); אֲדָמָֽה (127)."
+    },
+    {
+      "id": "orig.PSA.104.31",
+      "verseNumber": 31,
+      "text": "יְהִי כְבוֹד יְהוָה לְעוֹלָם יִשְׂמַח יְהוָה בְּמַעֲשָֽׂיו ׃ yəhi ḵəḇôḏ YHWH lə‘ôlām yiśəmaḥ YHWH bəma‘ăśāyw. Lematy: יְהִי (1961); כְבוֹד (3519, „chwała”); יְהוָה (3068, „PAN (JHWH)”); לְעוֹלָם (5769, „wiek/na wieki”); יִשְׂמַח (8055, „radować się”); יְהוָה (3068, „PAN (JHWH)”); בְּמַעֲשָֽׂיו (4639)."
+    },
+    {
+      "id": "orig.PSA.104.32",
+      "verseNumber": 32,
+      "text": "הַמַּבִּיט לָאָרֶץ וַתִּרְעָד יִגַּע בֶּהָרִים וְֽיֶעֱשָֽׁנוּ ׃ hamabiṭ lā’āreṣ watirə‘āḏ yiga‘ behārim wəye‘ĕšānû. Lematy: הַמַּבִּיט (5027); לָאָרֶץ (776, „ziemia”); וַתִּרְעָד (7460); יִגַּע (5060); בֶּהָרִים (2022, „góra”); וְֽיֶעֱשָֽׁנוּ (6225)."
+    },
+    {
+      "id": "orig.PSA.104.33",
+      "verseNumber": 33,
+      "text": "אָשִׁירָה לַיהוָה בְּחַיָּי אֲזַמְּרָה לֵאלֹהַי בְּעוֹדִֽי ׃ ’āširā laYHWH bəḥayāy ’ăzamərā lē’lōhay bə‘ôḏi. Lematy: אָשִׁירָה (7891, „śpiewać”); לַיהוָה (3068, „PAN (JHWH)”); בְּחַיָּי (2416, „życie”); אֲזַמְּרָה (2167, „śpiewać psalm”); לֵאלֹהַי (430, „Bóg”); בְּעוֹדִֽי (5750)."
+    },
+    {
+      "id": "orig.PSA.104.34",
+      "verseNumber": 34,
+      "text": "יֶעֱרַב עָלָיו שִׂיחִי אָנֹכִי אֶשְׂמַח בַּיהוָֽה ׃ ye‘ĕraḇ ‘ālāyw śiḥi ’ānōḵi ’eśəmaḥ ḇYHWH. Lematy: יֶעֱרַב (6149); עָלָיו (5921, „na/przeciw”); שִׂיחִי (7879); אָנֹכִי (595); אֶשְׂמַח (8055, „radować się”); בַּיהוָֽה (3068, „PAN (JHWH)”)."
+    },
+    {
+      "id": "orig.PSA.104.35",
+      "verseNumber": 35,
+      "text": "יִתַּמּוּ חַטָּאִים מִן הָאָרֶץ וּרְשָׁעִים עוֹד אֵינָם בָּרֲכִי נַפְשִׁי אֶת יְהוָה הַֽלְלוּ יָֽהּ ׃ yitamû ḥaṭā’im min hā’āreṣ ûrəšā‘im ‘ôḏ ’ēnām bārăḵi nap̄əši ’eṯ YHWH haləlû yāh. Lematy: יִתַּמּוּ (8552); חַטָּאִים (2400); מִן (4480, „z/od”); הָאָרֶץ (776, „ziemia”); וּרְשָׁעִים (7563, „bezbożny”); עוֹד (5750); אֵינָם (369); בָּרֲכִי (1288, „błogosławić”); נַפְשִׁי (5315, „dusza”); יְהוָה (3068, „PAN (JHWH)”); הַֽלְלוּ (1984, „chwalić”); יָֽהּ (3050)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.104.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: hymn o stworzeniu, odpowiednik opisu stworzenia w Pierwszej Księdze Mojżeszowej, ujęty jako uwielbienie: światło, niebo, wody, ziemia, zwierzęta, człowiek, morze i Lewiatan. Łuk psalmu: błogosław, duszo moja → majestat i światło jak szata → komnaty na wodach i skrzydła wiatru → ziemia ugruntowana → wody uciekają przed groźbą → granica wodom → źródła, zwierzęta i ptaki → trawa, chleb, wino i oliwa → cedry, bocian, koziorożce i góralki → księżyc, słońce, noc i lwiątka → człowiek do pracy → liczne dzieła w mądrości → morze i Lewiatan → wszystkie czekają na pokarm → tchnienie zabrane i posłane → śpiew póki żyję → błogosław, duszo moja, Alleluja. חֶסֶד w tym psalmie nie występuje; dobroć Boga jest tu opisana dziełami: pokarmem w swoim czasie, otwartą ręką i odnowieniem oblicza ziemi. „Wszystkie na Ciebie czekają” — stworzenie nie jest samowystarczalne: pokarm, tchnienie i odnowienie pochodzą z ręki PANA. Zakrycie twarzy i posłanie tchnienia stoją obok siebie bez łagodzenia. Lewiatan nie jest tu wrogiem do pokonania, lecz stworzeniem, które PAN uczynił, by się bawiło w morzu — obraz panowania Boga nad tym, co człowiekowi wydaje się groźne. Praca człowieka ma swoje miejsce w rytmie dnia ustanowionym przez słońce i księżyc, obok lwiątek szukających pokarmu u Boga. Karty decyzji מַלְאָכָיו רוּחוֹת (werset czwarty). A) „Czynisz swoich aniołów wiatrami, swoich sług ogniem płonącym” w brzmieniu przyjętym w Przekładzie (rekomenduję; zachowuje kolejność hebrajską) czy B) „Czynisz wiatry swoimi posłańcami, ogień płonący swoimi sługami” (odwraca podmiot i orzeczenie)? Status: YELLOW. יַעֲלוּ הָרִים יֵרְדוּ בְקָעוֹת (werset ósmy). A) „Góry się podniosły, doliny opadły” (rekomenduję; dosłowny podmiot hebrajski) czy B) „Wody wzniosły się na góry, opadły w doliny” (podmiot z kontekstu wód)? Status: YELLOW. לְשַׂחֶק בּוֹ (werset dwudziesty szósty). A) „by się w nim bawił” (rekomenduję; Lewiatan bawi się w morzu) czy B) „byś się nim bawił” (PAN bawi się Lewiatanem)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 35; wersety Przekładu: 35; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.104.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy patrzenia na świat jak na dom PANA: źródła, ptaki, chleb, wino, morze i Lewiatan są Jego dziełami, a wszystko czeka na pokarm z Jego ręki. Pytania: Czy widzę w codziennym chlebie dar PANA? Czy czekam na Jego pokarm w Jego czasie? Czy moja pieśń jest Mu miła? Gest na dziś: podziękuj PANU za jeden dar stworzenia, który zwykle traktujesz jak oczywistość. Modlitwa: Błogosławię Tobie, PANIE, mój Boże, jesteś bardzo wielki. Jak liczne są Twoje dzieła, wszystkie uczyniłeś w mądrości. Będę Ci śpiewał, póki żyję. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 93",
+  "chapter": 93,
+  "chapterTitle": "Księga Psalmów — Rozdział 93",
+  "expectedVerseCount": 5,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/93/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "PAN króluje",
+      "startVerse": 1,
+      "endVerse": 5
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.93.1",
+      "number": 1,
+      "text": "PAN króluje, majestat przyodział; przyodział się PAN, mocą się przepasał. Także świat jest utwierdzony, nie zachwieje się.",
+      "sourceRefs": [
+        "orig.PSA.93.1"
+      ]
+    },
+    {
+      "id": "PSA.93.2",
+      "number": 2,
+      "text": "Twój tron jest utwierdzony od dawna; od wieków Ty jesteś.",
+      "sourceRefs": [
+        "orig.PSA.93.2"
+      ]
+    },
+    {
+      "id": "PSA.93.3",
+      "number": 3,
+      "text": "Rzeki podniosły, PANIE, rzeki podniosły swój głos, rzeki podnoszą swój huk.",
+      "sourceRefs": [
+        "orig.PSA.93.3"
+      ]
+    },
+    {
+      "id": "PSA.93.4",
+      "number": 4,
+      "text": "Ponad głosy wód wielkich, potężnych fal morza, potężny jest na wysokości PAN.",
+      "sourceRefs": [
+        "orig.PSA.93.4"
+      ]
+    },
+    {
+      "id": "PSA.93.5",
+      "number": 5,
+      "text": "Twoje świadectwa są bardzo wierne; Twojemu domowi przystoi świętość, PANIE, na długość dni.",
+      "sourceRefs": [
+        "orig.PSA.93.5"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.93.1",
+      "verseNumber": 1,
+      "text": "יְהוָה מָלָךְ גֵּאוּת לָבֵשׁ לָבֵשׁ יְהוָה עֹז הִתְאַזָּר אַף־ תִּכּוֹן תֵּבֵל בַּל־ תִּמּוֹט YHWH mālak, gē’ûṯ lāḇēš; lāḇēš YHWH, ‘ōz hiṯ’azzār; ’ap-tikkôn tēḇēl bal-timmôṭ. Lematy: יְהוָה (3068, „PAN (JHWH)”); מָלָךְ (4427); גֵּאוּת (1348); לָבֵשׁ (3847); לָבֵשׁ (3847); יְהוָה (3068, „PAN (JHWH)”); עֹז (5797); הִתְאַזָּר (247); אַף (637); תִּכּוֹן (3559); תֵּבֵל (8398, „świat”); בַּל (1077); תִּמּוֹט (4131)."
+    },
+    {
+      "id": "orig.PSA.93.2",
+      "verseNumber": 2,
+      "text": "נָכוֹן כִּסְאֲךָ מֵאָז מֵעוֹלָם אָתָּה nāḵôn kis’ăḵā mē’āz; mē‘ôlām ’āttâ. Lematy: נָכוֹן (3559); כִּסְאֲךָ (3678); מֵאָז (227); מֵעוֹלָם (5769, „wiek/na wieki”); אָתָּה (859)."
+    },
+    {
+      "id": "orig.PSA.93.3",
+      "verseNumber": 3,
+      "text": "נָשְׂאוּ נְהָרוֹת יְהוָה נָשְׂאוּ נְהָרוֹת קוֹלָם יִשְׂאוּ נְהָרוֹת דָּכְיָם nāśə’û nəhārôṯ YHWH, nāśə’û nəhārôṯ qôlām; yiśə’û nəhārôṯ dāḵyām. Lematy: נָשְׂאוּ (5375); נְהָרוֹת (5104, „rzeka”); יְהוָה (3068, „PAN (JHWH)”); נָשְׂאוּ (5375); נְהָרוֹת (5104, „rzeka”); קוֹלָם (6963); יִשְׂאוּ (5375); נְהָרוֹת (5104, „rzeka”); דָּכְיָם (1796)."
+    },
+    {
+      "id": "orig.PSA.93.4",
+      "verseNumber": 4,
+      "text": "מִקֹּלוֹת מַיִם רַבִּים אַדִּירִים מִשְׁבְּרֵי־ יָם אַדִּיר בַּמָּרוֹם יְהוָה miqqōlôṯ mayim rabbîm, ’addîrîm mišbərê-yām; ’addîr bammārôm YHWH. Lematy: מִקֹּלוֹת (6963); מַיִם (4325); רַבִּים (7227); אַדִּירִים (117); מִשְׁבְּרֵי (4867); יָם (3220, „morze”); אַדִּיר (117); בַּמָּרוֹם (4791); יְהוָה (3068, „PAN (JHWH)”)."
+    },
+    {
+      "id": "orig.PSA.93.5",
+      "verseNumber": 5,
+      "text": "עֵדֹתֶיךָ נֶאֶמְנוּ מְאֹד לְבֵיתְךָ נַאֲוָה־ קֹדֶשׁ יְהוָה לְאֹרֶךְ יָמִים ‘ēḏōṯeyḵā ne’emnû mə’ōḏ; ləḇêṯəḵā na’ăwâ-qōḏeš YHWH, lə’ōreḵ yāmîm. Lematy: עֵדֹתֶיךָ (5713); נֶאֶמְנוּ (539); מְאֹד (3966); לְבֵיתְךָ (1004, „dom”); נַאֲוָה (4998); קֹדֶשׁ (6944, „świętość”); יְהוָה (3068, „PAN (JHWH)”); לְאֹרֶךְ (753); יָמִים (3117, „dzień”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.93.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: hymn o królowaniu PANA. Nie prośba, lecz wyznanie: PAN króluje, a świat stoi utwierdzony. Łuk psalmu: PAN króluje przyodziany w majestat i moc → tron od wieków → rzeki podnoszą głos → potężniejszy od wód jest PAN na wysokości → wierne świadectwa i świętość Jego domu. Powtórzenie rzek: trzykrotne „rzeki podniosły” buduje narastający huk, który ostatni werset przewyższa potęgą PANA. Świętość domu: psalm kończy się nie hukiem wód, lecz świętością przystojną domowi PANA na długość dni. Karty decyzji מָלָךְ (werset pierwszy). A) „PAN króluje” (rekomenduję; czasownik hebrajski ogłasza objęcie i trwanie królowania) czy B) „PAN został królem” (akcent na początek panowania)? Status: YELLOW. דָּכְיָם (werset trzeci). A) „swój huk” (rekomenduję; obraz fal bijących o brzeg) czy B) „swoje fale” (obrazowo bliżej wody, słabiej oddaje głos rzek)? Status: YELLOW. נַאֲוָה־קֹדֶשׁ (werset piąty). A) „przystoi świętość” (rekomenduję; świętość jako ozdoba domu) czy B) „należy się świętość” (bardziej prawnie)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 5; wersety Przekładu: 5; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.93.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm stawia króla nad hukiem: wody mogą podnosić głos, ale tron PANA stoi od wieków. Pytania: Czyj głos jest dziś głośniejszy w moim życiu — rzek, czy Króla? Czy świętość przystoi także mojemu domowi? Gest na dziś: nazwij jedną „rzekę”, która huczy, i wypowiedz nad nią: PAN króluje. Modlitwa: PANIE, Ty królujesz przyodziany w majestat. Utwierdź moje serce, aby się nie zachwiało, i uczyń mój dom miejscem Twojej świętości. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

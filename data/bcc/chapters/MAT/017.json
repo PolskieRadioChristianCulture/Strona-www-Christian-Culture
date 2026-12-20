@@ -1,0 +1,391 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "MAT",
+  "slug": "mateusza",
+  "bookName": "Ewangelia Mateusza",
+  "shortRef": "Mt 17",
+  "chapter": 17,
+  "chapterTitle": "Ewangelia Mateusza — Rozdział 17",
+  "expectedVerseCount": 26,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "sblgnt",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/mateusza/17/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Przemienienie",
+      "startVerse": 1,
+      "endVerse": 27
+    }
+  ],
+  "verses": [
+    {
+      "id": "MAT.17.1",
+      "number": 1,
+      "text": "A po sześciu dniach Jezus wziął Piotra, Jakuba i Jana, jego brata, i wprowadził ich na wysoką górę, osobno.",
+      "sourceRefs": [
+        "orig.MAT.17.1"
+      ]
+    },
+    {
+      "id": "MAT.17.2",
+      "number": 2,
+      "text": "I został przemieniony przed nimi: Jego oblicze zajaśniało jak słońce, a Jego szaty stały się białe jak światło.",
+      "sourceRefs": [
+        "orig.MAT.17.2"
+      ]
+    },
+    {
+      "id": "MAT.17.3",
+      "number": 3,
+      "text": "A oto ukazali się im Mojżesz i Eliasz, rozmawiając z Nim.",
+      "sourceRefs": [
+        "orig.MAT.17.3"
+      ]
+    },
+    {
+      "id": "MAT.17.4",
+      "number": 4,
+      "text": "A Piotr, odpowiadając, rzekł Jezusowi: Panie, dobrze nam tu być; jeśli chcesz, postawię tu trzy namioty: Tobie jeden, Mojżeszowi jeden i Eliaszowi jeden.",
+      "sourceRefs": [
+        "orig.MAT.17.4"
+      ]
+    },
+    {
+      "id": "MAT.17.5",
+      "number": 5,
+      "text": "Gdy on jeszcze mówił, oto jasny obłok osłonił ich, a oto głos z obłoku, mówiący: To jest mój Syn umiłowany, w którym mam upodobanie; Jego słuchajcie.",
+      "sourceRefs": [
+        "orig.MAT.17.5"
+      ]
+    },
+    {
+      "id": "MAT.17.6",
+      "number": 6,
+      "text": "A uczniowie, usłyszawszy, upadli na twarz i bardzo się przestraszyli.",
+      "sourceRefs": [
+        "orig.MAT.17.6"
+      ]
+    },
+    {
+      "id": "MAT.17.7",
+      "number": 7,
+      "text": "A Jezus, przystąpiwszy i dotknąwszy ich, rzekł: Wstańcie i nie bójcie się.",
+      "sourceRefs": [
+        "orig.MAT.17.7"
+      ]
+    },
+    {
+      "id": "MAT.17.8",
+      "number": 8,
+      "text": "A podniósłszy oczy, nikogo nie zobaczyli, tylko samego Jezusa.",
+      "sourceRefs": [
+        "orig.MAT.17.8"
+      ]
+    },
+    {
+      "id": "MAT.17.9",
+      "number": 9,
+      "text": "A gdy schodzili z góry, Jezus przykazał im, mówiąc: Nikomu nie mówcie o widzeniu, aż Syn Człowieka powstanie z martwych.",
+      "sourceRefs": [
+        "orig.MAT.17.9"
+      ]
+    },
+    {
+      "id": "MAT.17.10",
+      "number": 10,
+      "text": "A uczniowie zapytali Go, mówiąc: Dlaczego więc uczeni w Piśmie mówią, że Eliasz musi najpierw przyjść?",
+      "sourceRefs": [
+        "orig.MAT.17.10"
+      ]
+    },
+    {
+      "id": "MAT.17.11",
+      "number": 11,
+      "text": "A On, odpowiadając, rzekł: Eliasz wprawdzie przychodzi i wszystko odnowi;",
+      "sourceRefs": [
+        "orig.MAT.17.11"
+      ]
+    },
+    {
+      "id": "MAT.17.12",
+      "number": 12,
+      "text": "mówię zaś wam, że Eliasz już przyszedł, a nie poznali go, lecz zrobili z nim, co chcieli. Tak i Syn Człowieka ma od nich cierpieć.",
+      "sourceRefs": [
+        "orig.MAT.17.12"
+      ]
+    },
+    {
+      "id": "MAT.17.13",
+      "number": 13,
+      "text": "Wtedy uczniowie zrozumieli, że mówił im o Janie Chrzcicielu.",
+      "sourceRefs": [
+        "orig.MAT.17.13"
+      ]
+    },
+    {
+      "id": "MAT.17.14",
+      "number": 14,
+      "text": "A gdy przyszli do tłumu, przystąpił do Niego człowiek, klękając przed Nim",
+      "sourceRefs": [
+        "orig.MAT.17.14"
+      ]
+    },
+    {
+      "id": "MAT.17.15",
+      "number": 15,
+      "text": "i mówiąc: Panie, zmiłuj się nad moim synem, bo jest lunatykiem i ciężko cierpi; często bowiem wpada w ogień i często w wodę.",
+      "sourceRefs": [
+        "orig.MAT.17.15"
+      ]
+    },
+    {
+      "id": "MAT.17.16",
+      "number": 16,
+      "text": "A przyprowadziłem go do Twoich uczniów, lecz nie mogli go uzdrowić.",
+      "sourceRefs": [
+        "orig.MAT.17.16"
+      ]
+    },
+    {
+      "id": "MAT.17.17",
+      "number": 17,
+      "text": "A Jezus, odpowiadając, rzekł: O pokolenie niewierne i przewrotne, jak długo będę z wami? Jak długo będę was znosił? Przynieście Mi go tu.",
+      "sourceRefs": [
+        "orig.MAT.17.17"
+      ]
+    },
+    {
+      "id": "MAT.17.18",
+      "number": 18,
+      "text": "I zgromił go Jezus, a demon wyszedł z niego; i chłopiec został uzdrowiony od tej godziny.",
+      "sourceRefs": [
+        "orig.MAT.17.18"
+      ]
+    },
+    {
+      "id": "MAT.17.19",
+      "number": 19,
+      "text": "Wtedy uczniowie, przystąpiwszy do Jezusa osobno, rzekli: Dlaczego my nie mogliśmy go wyrzucić?",
+      "sourceRefs": [
+        "orig.MAT.17.19"
+      ]
+    },
+    {
+      "id": "MAT.17.20",
+      "number": 20,
+      "text": "A On mówi im: Z powodu waszej małej wiary. Zaprawdę bowiem mówię wam: jeśli będziecie mieli wiarę jak ziarnko gorczycy, powiecie tej górze: Przenieś się stąd tam, a przeniesie się; i nic nie będzie dla was niemożliwe.",
+      "sourceRefs": [
+        "orig.MAT.17.20"
+      ]
+    },
+    {
+      "id": "MAT.17.22",
+      "number": 22,
+      "text": "A gdy przebywali w Galilei, Jezus rzekł im: Syn Człowieka ma być wydany w ręce ludzi",
+      "sourceRefs": [
+        "orig.MAT.17.22"
+      ]
+    },
+    {
+      "id": "MAT.17.23",
+      "number": 23,
+      "text": "i zabiją Go, a trzeciego dnia powstanie. I bardzo się zasmucili.",
+      "sourceRefs": [
+        "orig.MAT.17.23"
+      ]
+    },
+    {
+      "id": "MAT.17.24",
+      "number": 24,
+      "text": "A gdy przyszli do Kafarnaum, przystąpili do Piotra pobierający dwudrachmę i rzekli: Czy wasz Nauczyciel nie płaci dwudrachmy?",
+      "sourceRefs": [
+        "orig.MAT.17.24"
+      ]
+    },
+    {
+      "id": "MAT.17.25",
+      "number": 25,
+      "text": "Mówi: Tak. A gdy wszedł do domu, Jezus uprzedził go, mówiąc: Jak ci się zdaje, Szymonie? Królowie ziemi od kogo pobierają cła albo podatek: od swoich synów czy od obcych?",
+      "sourceRefs": [
+        "orig.MAT.17.25"
+      ]
+    },
+    {
+      "id": "MAT.17.26",
+      "number": 26,
+      "text": "A gdy rzekł: Od obcych, Jezus powiedział mu: Zatem synowie są wolni.",
+      "sourceRefs": [
+        "orig.MAT.17.26"
+      ]
+    },
+    {
+      "id": "MAT.17.27",
+      "number": 27,
+      "text": "Lecz aby ich nie zgorszyć, idź nad morze, zarzuć haczyk i weź pierwszą rybę, która wypłynie; a otworzywszy jej usta, znajdziesz statera. Wziąwszy go, daj im za Mnie i za siebie.",
+      "sourceRefs": [
+        "orig.MAT.17.27"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.MAT.17.1",
+      "verseNumber": 1,
+      "text": "Καὶ μεθ’ ἡμέρας ἓξ παραλαμβάνει ὁ Ἰησοῦς τὸν Πέτρον καὶ Ἰάκωβον καὶ Ἰωάννην τὸν ἀδελφὸν αὐτοῦ, καὶ ἀναφέρει αὐτοὺς εἰς ὄρος ὑψηλὸν κατ’ ἰδίαν. kai meth’ hēmeras hex paralambanei ho iēsous ton petron kai iakōbon kai iōannēn ton adelphon autou, kai anapherei autous eis oros hypsēlon kat’ idian. Lematy: καί, μετά, ἡμέρα, ἕξ, παραλαμβάνω, ὁ, Ἰησοῦς, ὁ, Πέτρος, καί, Ἰάκωβος, καί, Ἰωάννης, ὁ, ἀδελφός, αὐτός, καί, ἀναφέρω, αὐτός, εἰς, ὄρος, ὑψηλός, κατά, ἴδιος."
+    },
+    {
+      "id": "orig.MAT.17.2",
+      "verseNumber": 2,
+      "text": "καὶ μετεμορφώθη ἔμπροσθεν αὐτῶν, καὶ ἔλαμψεν τὸ πρόσωπον αὐτοῦ ὡς ὁ ἥλιος, τὰ δὲ ἱμάτια αὐτοῦ ⸀ἐγένετο λευκὰ ὡς τὸ φῶς. kai metemorphōthē emprosthen autōn, kai elampsen to prosōpon autou hōs ho hēlios, ta de himatia autou egeneto leuka hōs to phōs. Lematy: καί, μεταμορφόομαι, ἔμπροσθεν, αὐτός, καί, λάμπω, ὁ, πρόσωπον, αὐτός, ὡς, ὁ, ἥλιος, ὁ, δέ, ἱμάτιον, αὐτός, γίνομαι, λευκός, ὡς, ὁ, φῶς."
+    },
+    {
+      "id": "orig.MAT.17.3",
+      "verseNumber": 3,
+      "text": "καὶ ἰδοὺ ⸀ὤφθη αὐτοῖς Μωϋσῆς καὶ Ἠλίας ⸂συλλαλοῦντες μετ’ αὐτοῦ⸃. kai idou ōphthē autois mōysēs kai ēlias syllalountes met’ autou. Lematy: καί, ἰδού, ὁράω, αὐτός, Μωϋσῆς, καί, Ἠλίας, συλλαλέω, μετά, αὐτός."
+    },
+    {
+      "id": "orig.MAT.17.4",
+      "verseNumber": 4,
+      "text": "ἀποκριθεὶς δὲ ὁ Πέτρος εἶπεν τῷ Ἰησοῦ· Κύριε, καλόν ἐστιν ἡμᾶς ὧδε εἶναι· εἰ θέλεις, ⸀ποιήσω ὧδε τρεῖς σκηνάς, σοὶ μίαν καὶ Μωϋσεῖ μίαν καὶ ⸂Ἠλίᾳ μίαν⸃. apokritheis de ho petros eipen tō iēsou· kyrie, kalon estin hēmas hōde einai· ei theleis, poiēsō hōde treis skēnas, soi mian kai mōysei mian kai ēlia mian. Lematy: ἀποκρίνομαι, δέ, ὁ, Πέτρος, λέγω, ὁ, Ἰησοῦς, κύριος, καλός, εἰμί, ἐγώ, ὧδε, εἰμί, εἰ, θέλω, ποιέω, ὧδε, τρεῖς, σκηνή, σύ, εἷς, καί, Μωϋσῆς, εἷς, καί, Ἠλίας, εἷς."
+    },
+    {
+      "id": "orig.MAT.17.5",
+      "verseNumber": 5,
+      "text": "ἔτι αὐτοῦ λαλοῦντος ἰδοὺ νεφέλη φωτεινὴ ἐπεσκίασεν αὐτούς, καὶ ἰδοὺ φωνὴ ἐκ τῆς νεφέλης λέγουσα· Οὗτός ἐστιν ὁ υἱός μου ὁ ἀγαπητός, ἐν ᾧ εὐδόκησα· ⸂ἀκούετε αὐτοῦ⸃. eti autou lalountos idou nephelē phōteinē epeskiasen autous, kai idou phōnē ek tēs nephelēs legousa· houtos estin ho hyios mou ho agapētos, en hō eudokēsa· akouete autou. Lematy: ἔτι, αὐτός, λαλέω, ἰδού, νεφέλη, φωτεινός, ἐπισκιάζω, αὐτός, καί, ἰδού, φωνή, ἐκ, ὁ, νεφέλη, λέγω, οὗτος, εἰμί, ὁ, υἱός, ἐγώ, ὁ, ἀγαπητός, ἐν, ὅς, εὐδοκέω, ἀκούω, αὐτός."
+    },
+    {
+      "id": "orig.MAT.17.6",
+      "verseNumber": 6,
+      "text": "καὶ ἀκούσαντες οἱ μαθηταὶ ἔπεσαν ἐπὶ πρόσωπον αὐτῶν καὶ ἐφοβήθησαν σφόδρα. kai akousantes hoi mathētai epesan epi prosōpon autōn kai ephobēthēsan sphodra. Lematy: καί, ἀκούω, ὁ, μαθητής, πίπτω, ἐπί, πρόσωπον, αὐτός, καί, φοβέομαι, σφόδρα."
+    },
+    {
+      "id": "orig.MAT.17.7",
+      "verseNumber": 7,
+      "text": "καὶ ⸂προσῆλθεν ὁ Ἰησοῦς καὶ ἁψάμενος αὐτῶν⸃ εἶπεν· Ἐγέρθητε καὶ μὴ φοβεῖσθε. kai prosēlthen ho iēsous kai hapsamenos autōn eipen· egerthēte kai mē phobeisthe. Lematy: καί, προσέρχομαι, ὁ, Ἰησοῦς, καί, ἅπτω, αὐτός, λέγω, ἐγείρω, καί, μή, φοβέομαι."
+    },
+    {
+      "id": "orig.MAT.17.8",
+      "verseNumber": 8,
+      "text": "ἐπάραντες δὲ τοὺς ὀφθαλμοὺς αὐτῶν οὐδένα εἶδον εἰ μὴ ⸀αὐτὸν Ἰησοῦν μόνον. eparantes de tous ophthalmous autōn oudena eidon ei mē auton iēsoun monon. Lematy: ἐπαίρω, δέ, ὁ, ὀφθαλμός, αὐτός, οὐδείς, ὁράω, εἰ, μή, αὐτός, Ἰησοῦς, μόνος."
+    },
+    {
+      "id": "orig.MAT.17.9",
+      "verseNumber": 9,
+      "text": "Καὶ καταβαινόντων αὐτῶν ἐκ τοῦ ὄρους ἐνετείλατο αὐτοῖς ὁ Ἰησοῦς λέγων· Μηδενὶ εἴπητε τὸ ὅραμα ἕως οὗ ὁ υἱὸς τοῦ ἀνθρώπου ἐκ νεκρῶν ⸀ἐγερθῇ. kai katabainontōn autōn ek tou orous eneteilato autois ho iēsous legōn· mēdeni eipēte to horama heōs hou ho hyios tou anthrōpou ek nekrōn egerthē. Lematy: καί, καταβαίνω, αὐτός, ἐκ, ὁ, ὄρος, ἐντέλλομαι, αὐτός, ὁ, Ἰησοῦς, λέγω, μηδείς, λέγω, ὁ, ὅραμα, ἕως, ὅς, ὁ, υἱός, ὁ, ἄνθρωπος, ἐκ, νεκρός, ἐγείρω."
+    },
+    {
+      "id": "orig.MAT.17.10",
+      "verseNumber": 10,
+      "text": "καὶ ἐπηρώτησαν αὐτὸν οἱ ⸀μαθηταὶ λέγοντες· Τί οὖν οἱ γραμματεῖς λέγουσιν ὅτι Ἠλίαν δεῖ ἐλθεῖν πρῶτον; kai epērōtēsan auton hoi mathētai legontes· ti oun hoi grammateis legousin hoti ēlian dei elthein prōton; Lematy: καί, ἐπερωτάω, αὐτός, ὁ, μαθητής, λέγω, τίς, οὖν, ὁ, γραμματεύς, λέγω, ὅτι, Ἠλίας, δέω, ἔρχομαι, πρῶτος."
+    },
+    {
+      "id": "orig.MAT.17.11",
+      "verseNumber": 11,
+      "text": "ὁ ⸀δὲ ἀποκριθεὶς ⸀εἶπεν· Ἠλίας μὲν ⸀ἔρχεται καὶ ἀποκαταστήσει πάντα· ho de apokritheis eipen· ēlias men erchetai kai apokatastēsei panta· Lematy: ὁ, δέ, ἀποκρίνομαι, λέγω, Ἠλίας, μέν, ἔρχομαι, καί, ἀποκαθίστημι, πᾶς."
+    },
+    {
+      "id": "orig.MAT.17.12",
+      "verseNumber": 12,
+      "text": "λέγω δὲ ὑμῖν ὅτι Ἠλίας ἤδη ἦλθεν, καὶ οὐκ ἐπέγνωσαν αὐτὸν ἀλλὰ ἐποίησαν ἐν αὐτῷ ὅσα ἠθέλησαν· οὕτως καὶ ὁ υἱὸς τοῦ ἀνθρώπου μέλλει πάσχειν ὑπ’ αὐτῶν. legō de hymin hoti ēlias ēdē ēlthen, kai ouk epegnōsan auton alla epoiēsan en autō hosa ēthelēsan· houtōs kai ho hyios tou anthrōpou mellei paschein hyp’ autōn. Lematy: λέγω, δέ, σύ, ὅτι, Ἠλίας, ἤδη, ἔρχομαι, καί, οὐ, ἐπιγινώσκω, αὐτός, ἀλλά, ποιέω, ἐν, αὐτός, ὅσος, θέλω, οὕτω(ς), καί, ὁ, υἱός, ὁ, ἄνθρωπος, μέλλω, πάσχω, ὑπό, αὐτός."
+    },
+    {
+      "id": "orig.MAT.17.13",
+      "verseNumber": 13,
+      "text": "τότε συνῆκαν οἱ μαθηταὶ ὅτι περὶ Ἰωάννου τοῦ βαπτιστοῦ εἶπεν αὐτοῖς. tote synēkan hoi mathētai hoti peri iōannou tou baptistou eipen autois. Lematy: τότε, συνίημι, ὁ, μαθητής, ὅτι, περί, Ἰωάννης, ὁ, βαπτιστής, λέγω, αὐτός."
+    },
+    {
+      "id": "orig.MAT.17.14",
+      "verseNumber": 14,
+      "text": "Καὶ ⸀ἐλθόντων πρὸς τὸν ὄχλον προσῆλθεν αὐτῷ ἄνθρωπος γονυπετῶν αὐτὸν kai elthontōn pros ton ochlon prosēlthen autō anthrōpos gonypetōn auton Lematy: καί, ἔρχομαι, πρός, ὁ, ὄχλος, προσέρχομαι, αὐτός, ἄνθρωπος, γονυπετέω, αὐτός."
+    },
+    {
+      "id": "orig.MAT.17.15",
+      "verseNumber": 15,
+      "text": "καὶ λέγων· Κύριε, ἐλέησόν μου τὸν υἱόν, ὅτι σεληνιάζεται καὶ κακῶς ⸀πάσχει, πολλάκις γὰρ πίπτει εἰς τὸ πῦρ καὶ πολλάκις εἰς τὸ ὕδωρ. kai legōn· kyrie, eleēson mou ton hyion, hoti selēniazetai kai kakōs paschei, pollakis gar piptei eis to pyr kai pollakis eis to hydōr. Lematy: καί, λέγω, κύριος, ἐλεάω, ἐγώ, ὁ, υἱός, ὅτι, σεληνιάζομαι, καί, κακῶς, πάσχω, πολλάκις, γάρ, πίπτω, εἰς, ὁ, πῦρ, καί, πολλάκις, εἰς, ὁ, ὕδωρ."
+    },
+    {
+      "id": "orig.MAT.17.16",
+      "verseNumber": 16,
+      "text": "καὶ προσήνεγκα αὐτὸν τοῖς μαθηταῖς σου, καὶ οὐκ ἠδυνήθησαν αὐτὸν θεραπεῦσαι. kai prosēnenka auton tois mathētais sou, kai ouk ēdynēthēsan auton therapeusai. Lematy: καί, προσφέρω, αὐτός, ὁ, μαθητής, σύ, καί, οὐ, δύναμαι, αὐτός, θεραπεύω."
+    },
+    {
+      "id": "orig.MAT.17.17",
+      "verseNumber": 17,
+      "text": "ἀποκριθεὶς δὲ ὁ Ἰησοῦς εἶπεν· Ὦ γενεὰ ἄπιστος καὶ διεστραμμένη, ἕως πότε ⸂μεθ’ ὑμῶν ἔσομαι⸃; ἕως πότε ἀνέξομαι ὑμῶν; φέρετέ μοι αὐτὸν ὧδε. apokritheis de ho iēsous eipen· ō genea apistos kai diestrammenē, heōs pote meth’ hymōn esomai; heōs pote anexomai hymōn; pherete moi auton hōde. Lematy: ἀποκρίνομαι, δέ, ὁ, Ἰησοῦς, λέγω, ὦ, γενεά, ἄπιστος, καί, διαστρέφω, ἕως, πότε, μετά, σύ, εἰμί, ἕως, πότε, ἀνέχομαι, σύ, φέρω, ἐγώ, αὐτός, ὧδε."
+    },
+    {
+      "id": "orig.MAT.17.18",
+      "verseNumber": 18,
+      "text": "καὶ ἐπετίμησεν αὐτῷ ὁ Ἰησοῦς, καὶ ἐξῆλθεν ἀπ’ αὐτοῦ τὸ δαιμόνιον· καὶ ἐθεραπεύθη ὁ παῖς ἀπὸ τῆς ὥρας ἐκείνης. kai epetimēsen autō ho iēsous, kai exēlthen ap’ autou to daimonion· kai etherapeuthē ho pais apo tēs hōras ekeinēs. Lematy: καί, ἐπιτιμάω, αὐτός, ὁ, Ἰησοῦς, καί, ἐξέρχομαι, ἀπό, αὐτός, ὁ, δαιμόνιον, καί, θεραπεύω, ὁ, παῖς, ἀπό, ὁ, ὥρα, ἐκεῖνος."
+    },
+    {
+      "id": "orig.MAT.17.19",
+      "verseNumber": 19,
+      "text": "Τότε προσελθόντες οἱ μαθηταὶ τῷ Ἰησοῦ κατ’ ἰδίαν εἶπον· Διὰ τί ἡμεῖς οὐκ ἠδυνήθημεν ἐκβαλεῖν αὐτό; tote proselthontes hoi mathētai tō iēsou kat’ idian eipon· dia ti hēmeis ouk ēdynēthēmen ekbalein auto; Lematy: τότε, προσέρχομαι, ὁ, μαθητής, ὁ, Ἰησοῦς, κατά, ἴδιος, λέγω, διά, τίς, ἐγώ, οὐ, δύναμαι, ἐκβάλλω, αὐτός."
+    },
+    {
+      "id": "orig.MAT.17.20",
+      "verseNumber": 20,
+      "text": "ὁ δὲ ⸀λέγει αὐτοῖς· Διὰ τὴν ⸀ὀλιγοπιστίαν ὑμῶν· ἀμὴν γὰρ λέγω ὑμῖν, ἐὰν ἔχητε πίστιν ὡς κόκκον σινάπεως, ἐρεῖτε τῷ ὄρει τούτῳ· ⸂Μετάβα ἔνθεν⸃ ἐκεῖ, καὶ μεταβήσεται, καὶ οὐδὲν ἀδυνατήσει ⸀ὑμῖν. ho de legei autois· dia tēn oligopistian hymōn· amēn gar legō hymin, ean echēte pistin hōs kokkon sinapeōs, ereite tō orei toutō· metaba enthen ekei, kai metabēsetai, kai ouden adynatēsei hymin. Lematy: ὁ, δέ, λέγω, αὐτός, διά, ὁ, ὀλιγοπιστία, σύ, ἀμήν, γάρ, λέγω, σύ, ἐάν, ἔχω, πίστις, ὡς, κόκκος, σίναπι, λέγω, ὁ, ὄρος, οὗτος, μεταβαίνω, ἔνθεν, ἐκεῖ, καί, μεταβαίνω, καί, οὐδείς, ἀδυνατέω, σύ."
+    },
+    {
+      "id": "orig.MAT.17.22",
+      "verseNumber": 22,
+      "text": "⸀Συστρεφομένων δὲ αὐτῶν ἐν τῇ Γαλιλαίᾳ εἶπεν αὐτοῖς ὁ Ἰησοῦς· Μέλλει ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοσθαι εἰς χεῖρας ἀνθρώπων, systrephomenōn de autōn en tē galilaia eipen autois ho iēsous· mellei ho hyios tou anthrōpou paradidosthai eis cheiras anthrōpōn, Lematy: συστρέφω, δέ, αὐτός, ἐν, ὁ, Γαλιλαία, λέγω, αὐτός, ὁ, Ἰησοῦς, μέλλω, ὁ, υἱός, ὁ, ἄνθρωπος, παραδίδωμι, εἰς, χείρ, ἄνθρωπος."
+    },
+    {
+      "id": "orig.MAT.17.23",
+      "verseNumber": 23,
+      "text": "καὶ ἀποκτενοῦσιν αὐτόν, καὶ τῇ τρίτῃ ἡμέρᾳ ἐγερθήσεται. καὶ ἐλυπήθησαν σφόδρα. kai apoktenousin auton, kai tē tritē hēmera egerthēsetai. kai elypēthēsan sphodra. Lematy: καί, ἀποκτείνω, αὐτός, καί, ὁ, τρίτος, ἡμέρα, ἐγείρω, καί, λυπέω, σφόδρα."
+    },
+    {
+      "id": "orig.MAT.17.24",
+      "verseNumber": 24,
+      "text": "Ἐλθόντων δὲ αὐτῶν εἰς Καφαρναοὺμ προσῆλθον οἱ τὰ δίδραχμα λαμβάνοντες τῷ Πέτρῳ καὶ εἶπαν· Ὁ διδάσκαλος ὑμῶν οὐ τελεῖ τὰ δίδραχμα; elthontōn de autōn eis kapharnaoum prosēlthon hoi ta didrachma lambanontes tō petrō kai eipan· ho didaskalos hymōn ou telei ta didrachma; Lematy: ἔρχομαι, δέ, αὐτός, εἰς, Καφαρναούμ, προσέρχομαι, ὁ, ὁ, δίδραχμον, λαμβάνω, ὁ, Πέτρος, καί, λέγω, ὁ, διδάσκαλος, σύ, οὐ, τελέω, ὁ, δίδραχμον."
+    },
+    {
+      "id": "orig.MAT.17.25",
+      "verseNumber": 25,
+      "text": "λέγει· Ναί. καὶ ⸀ἐλθόντα εἰς τὴν οἰκίαν προέφθασεν αὐτὸν ὁ Ἰησοῦς λέγων· Τί σοι δοκεῖ, Σίμων; οἱ βασιλεῖς τῆς γῆς ἀπὸ τίνων λαμβάνουσιν τέλη ἢ κῆνσον; ἀπὸ τῶν υἱῶν αὐτῶν ἢ ἀπὸ τῶν ἀλλοτρίων; legei· nai. kai elthonta eis tēn oikian proephthasen auton ho iēsous legōn· ti soi dokei, simōn; hoi basileis tēs gēs apo tinōn lambanousin telē ē kēnson; apo tōn hyiōn autōn ē apo tōn allotriōn; Lematy: λέγω, ναί, καί, ἔρχομαι, εἰς, ὁ, οἰκία, προφθάνω, αὐτός, ὁ, Ἰησοῦς, λέγω, τίς, σύ, δοκέω, Σίμων, ὁ, βασιλεύς, ὁ, γῆ, ἀπό, τίς, λαμβάνω, τέλος, ἤ, κῆνσος, ἀπό, ὁ, υἱός, αὐτός, ἤ, ἀπό, ὁ, ἀλλότριος."
+    },
+    {
+      "id": "orig.MAT.17.26",
+      "verseNumber": 26,
+      "text": "⸂εἰπόντος δέ⸃· Ἀπὸ τῶν ἀλλοτρίων, ἔφη αὐτῷ ὁ Ἰησοῦς· Ἄρα γε ἐλεύθεροί εἰσιν οἱ υἱοί. eipontos de· apo tōn allotriōn, ephē autō ho iēsous· ara ge eleutheroi eisin hoi hyioi. Lematy: λέγω, δέ, ἀπό, ὁ, ἀλλότριος, φημί, αὐτός, ὁ, Ἰησοῦς, ἄρα, γέ, ἐλεύθερος, εἰμί, ὁ, υἱός."
+    },
+    {
+      "id": "orig.MAT.17.27",
+      "verseNumber": 27,
+      "text": "ἵνα δὲ μὴ σκανδαλίσωμεν αὐτούς, πορευθεὶς ⸀εἰς θάλασσαν βάλε ἄγκιστρον καὶ τὸν ⸀ἀναβάντα πρῶτον ἰχθὺν ἆρον, καὶ ἀνοίξας τὸ στόμα αὐτοῦ εὑρήσεις στατῆρα· ἐκεῖνον λαβὼν δὸς αὐτοῖς ἀντὶ ἐμοῦ καὶ σοῦ. hina de mē skandalisōmen autous, poreutheis eis thalassan bale ankistron kai ton anabanta prōton ichthyn aron, kai anoixas to stoma autou heurēseis statēra· ekeinon labōn dos autois anti emou kai sou. Lematy: ἵνα, δέ, μή, σκανδαλίζω, αὐτός, πορεύομαι, εἰς, θάλασσα, βάλλω, ἄγκιστρον, καί, ὁ, ἀναβαίνω, πρῶτος, ἰχθύς, αἴρω, καί, ἀνοίγω, ὁ, στόμα, αὐτός, εὑρίσκω, στατήρ, ἐκεῖνος, λαμβάνω, δίδωμι, αὐτός, ἀντί, ἐγώ, καί, σύ."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.MAT.17.1",
+      "title": "Warstwa Głębia",
+      "text": "Przemienienie (μετεμορφώθη) — oblicze jak słońce, szaty jak światło; Mojżesz i Eliasz rozmawiają z Jezusem, głos Ojca wskazuje Syna umiłowanego: „Jego słuchajcie”. Trzy namioty (σκηναί) — propozycja Piotra przerwana obłokiem; zostaje sam Jezus. Eliasz już przyszedł — uczniowie rozumieją, że mowa o Janie Chrzcicielu; cierpienie Eliasza zapowiada cierpienie Syna Człowieka. Lunatyk (σεληνιάζεται) — dosłownie „jest pod wpływem księżyca”; karta decyzji poniżej. Demon wyrzucony słowem Jezusa. Werset dwudziesty pierwszy nie występuje w SBLGNT (rozdział przechodzi z wersetu dwudziestego do dwudziestego drugiego); przekład idzie za podstawą tekstualną i nie dopisuje wersetu. Synowie są wolni — podatek świątynny (δίδραχμα) i stater w ustach ryby; Jezus płaci, aby nie gorszyć, choć synowie są wolni. Karty decyzji σεληνιάζεται (werset piętnasty). A) „jest lunatykiem” w brzmieniu przyjętym w Przekładzie (rekomenduję; dosłownie wobec greki) czy B) „cierpi na padaczkę” (współczesna diagnoza, której tekst nie stawia)? Status: YELLOW. σκηνάς (werset czwarty). A) „trzy namioty” (rekomenduję) czy B) „trzy szałasy” (bliżej Święta Namiotów, mniej zrozumiałe)? Status: YELLOW. ὀλιγοπιστίαν (werset dwudziesty). A) „małej wiary” (rekomenduję; spójnie z ὀλιγόπιστε) czy B) „niedowiarstwa” (mocniej, bliżej niewiary)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli SBLGNT/MorphGNT, lokalny plik źródłowy 61-Mt-morphgnt.txt — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety greckie: 26; wersety Przekładu: 26; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.MAT.17.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Na górze chwała, pod górą chłopiec w ogniu i wodzie. Jezus schodzi z przemienienia do cierpienia ludzi i dotyka przerażonych uczniów: Wstańcie i nie bójcie się. Pytania: Czy słucham Syna umiłowanego, czy stawiam własne namioty? Czy moja wiara jest choć jak ziarnko gorczycy? Czy żyję wolnością syna, nie gorsząc innych? Gest na dziś: przyprowadź do Jezusa w modlitwie jedno cierpiące dziecko albo młodego człowieka po imieniu. Modlitwa: Panie Jezu, Synu umiłowany Ojca, daj mi Ciebie słuchać. Dotknij mnie w strachu i pomnóż moją małą wiarę. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

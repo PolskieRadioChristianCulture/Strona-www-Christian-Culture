@@ -1,0 +1,807 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "MAT",
+  "slug": "mateusza",
+  "bookName": "Ewangelia Mateusza",
+  "shortRef": "Mt 13",
+  "chapter": 13,
+  "chapterTitle": "Ewangelia Mateusza — Rozdział 13",
+  "expectedVerseCount": 58,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "sblgnt",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/mateusza/13/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Przypowieść o siewcy",
+      "startVerse": 1,
+      "endVerse": 58
+    }
+  ],
+  "verses": [
+    {
+      "id": "MAT.13.1",
+      "number": 1,
+      "text": "W owym dniu Jezus wyszedł z domu i usiadł nad morzem.",
+      "sourceRefs": [
+        "orig.MAT.13.1"
+      ]
+    },
+    {
+      "id": "MAT.13.2",
+      "number": 2,
+      "text": "A zebrały się przy Nim wielkie tłumy, tak że wszedł do łodzi i usiadł, a cały tłum stał na brzegu.",
+      "sourceRefs": [
+        "orig.MAT.13.2"
+      ]
+    },
+    {
+      "id": "MAT.13.3",
+      "number": 3,
+      "text": "I mówił im wiele w przypowieściach, mówiąc: Oto wyszedł siewca, aby siać.",
+      "sourceRefs": [
+        "orig.MAT.13.3"
+      ]
+    },
+    {
+      "id": "MAT.13.4",
+      "number": 4,
+      "text": "A gdy siał, niektóre padły przy drodze i przyleciały ptaki, i zjadły je.",
+      "sourceRefs": [
+        "orig.MAT.13.4"
+      ]
+    },
+    {
+      "id": "MAT.13.5",
+      "number": 5,
+      "text": "Inne zaś padły na miejsca skaliste, gdzie nie miały wiele ziemi, i zaraz wzeszły, bo nie miały głębi ziemi;",
+      "sourceRefs": [
+        "orig.MAT.13.5"
+      ]
+    },
+    {
+      "id": "MAT.13.6",
+      "number": 6,
+      "text": "lecz gdy wzeszło słońce, zostały spalone i uschły, bo nie miały korzenia.",
+      "sourceRefs": [
+        "orig.MAT.13.6"
+      ]
+    },
+    {
+      "id": "MAT.13.7",
+      "number": 7,
+      "text": "Inne zaś padły między ciernie, a ciernie wyrosły i zagłuszyły je.",
+      "sourceRefs": [
+        "orig.MAT.13.7"
+      ]
+    },
+    {
+      "id": "MAT.13.8",
+      "number": 8,
+      "text": "Inne zaś padły na dobrą ziemię i wydawały owoc: jedne sto, drugie sześćdziesiąt, inne trzydzieści.",
+      "sourceRefs": [
+        "orig.MAT.13.8"
+      ]
+    },
+    {
+      "id": "MAT.13.9",
+      "number": 9,
+      "text": "Kto ma uszy, niech słucha.",
+      "sourceRefs": [
+        "orig.MAT.13.9"
+      ]
+    },
+    {
+      "id": "MAT.13.10",
+      "number": 10,
+      "text": "A uczniowie, przystąpiwszy, rzekli Mu: Dlaczego mówisz do nich w przypowieściach?",
+      "sourceRefs": [
+        "orig.MAT.13.10"
+      ]
+    },
+    {
+      "id": "MAT.13.11",
+      "number": 11,
+      "text": "A On, odpowiadając, rzekł im: Bo wam dane jest poznać tajemnice królestwa niebios, a im nie jest dane.",
+      "sourceRefs": [
+        "orig.MAT.13.11"
+      ]
+    },
+    {
+      "id": "MAT.13.12",
+      "number": 12,
+      "text": "Bo kto ma, temu będzie dane i będzie miał nadmiar; kto zaś nie ma, temu zabiorą i to, co ma.",
+      "sourceRefs": [
+        "orig.MAT.13.12"
+      ]
+    },
+    {
+      "id": "MAT.13.13",
+      "number": 13,
+      "text": "Dlatego mówię do nich w przypowieściach, bo patrząc, nie widzą, i słuchając, nie słyszą ani nie rozumieją.",
+      "sourceRefs": [
+        "orig.MAT.13.13"
+      ]
+    },
+    {
+      "id": "MAT.13.14",
+      "number": 14,
+      "text": "I spełnia się na nich proroctwo Izajasza, mówiące: Słuchając, będziecie słuchać, a nie zrozumiecie, i patrząc, będziecie patrzeć, a nie zobaczycie.",
+      "sourceRefs": [
+        "orig.MAT.13.14"
+      ]
+    },
+    {
+      "id": "MAT.13.15",
+      "number": 15,
+      "text": "Bo stwardniało serce tego ludu i uszami ciężko słuchali, a oczy swoje zamknęli, aby czasem nie zobaczyli oczami i uszami nie usłyszeli, i sercem nie zrozumieli, i nie nawrócili się, a Ja ich uzdrowię.",
+      "sourceRefs": [
+        "orig.MAT.13.15"
+      ]
+    },
+    {
+      "id": "MAT.13.16",
+      "number": 16,
+      "text": "Wasze zaś oczy są szczęśliwe, bo widzą, i wasze uszy, bo słyszą.",
+      "sourceRefs": [
+        "orig.MAT.13.16"
+      ]
+    },
+    {
+      "id": "MAT.13.17",
+      "number": 17,
+      "text": "Zaprawdę bowiem mówię wam, że wielu proroków i sprawiedliwych pragnęło zobaczyć to, co wy widzicie, a nie zobaczyli, i usłyszeć to, co wy słyszycie, a nie usłyszeli.",
+      "sourceRefs": [
+        "orig.MAT.13.17"
+      ]
+    },
+    {
+      "id": "MAT.13.18",
+      "number": 18,
+      "text": "Wy więc słuchajcie przypowieści o siewcy.",
+      "sourceRefs": [
+        "orig.MAT.13.18"
+      ]
+    },
+    {
+      "id": "MAT.13.19",
+      "number": 19,
+      "text": "Do każdego, kto słucha słowa o królestwie i nie rozumie, przychodzi Zły i porywa to, co zasiane w jego sercu. To jest ten posiany przy drodze.",
+      "sourceRefs": [
+        "orig.MAT.13.19"
+      ]
+    },
+    {
+      "id": "MAT.13.20",
+      "number": 20,
+      "text": "A posiany na miejscach skalistych to ten, kto słucha słowa i zaraz z radością je przyjmuje,",
+      "sourceRefs": [
+        "orig.MAT.13.20"
+      ]
+    },
+    {
+      "id": "MAT.13.21",
+      "number": 21,
+      "text": "lecz nie ma w sobie korzenia, ale jest chwilowy; a gdy nastaje ucisk albo prześladowanie z powodu słowa, zaraz się gorszy.",
+      "sourceRefs": [
+        "orig.MAT.13.21"
+      ]
+    },
+    {
+      "id": "MAT.13.22",
+      "number": 22,
+      "text": "A posiany między ciernie to ten, kto słucha słowa, lecz troska tego wieku i zwodniczość bogactwa zagłuszają słowo i staje się bezowocny.",
+      "sourceRefs": [
+        "orig.MAT.13.22"
+      ]
+    },
+    {
+      "id": "MAT.13.23",
+      "number": 23,
+      "text": "A posiany na dobrej ziemi to ten, kto słucha słowa i rozumie, który też owocuje i wydaje: jeden sto, drugi sześćdziesiąt, inny trzydzieści.",
+      "sourceRefs": [
+        "orig.MAT.13.23"
+      ]
+    },
+    {
+      "id": "MAT.13.24",
+      "number": 24,
+      "text": "Inną przypowieść przedstawił im, mówiąc: Królestwo niebios upodobniło się do człowieka, który posiał dobre ziarno na swoim polu.",
+      "sourceRefs": [
+        "orig.MAT.13.24"
+      ]
+    },
+    {
+      "id": "MAT.13.25",
+      "number": 25,
+      "text": "Lecz gdy ludzie spali, przyszedł jego nieprzyjaciel, nasiał chwastu między pszenicę i odszedł.",
+      "sourceRefs": [
+        "orig.MAT.13.25"
+      ]
+    },
+    {
+      "id": "MAT.13.26",
+      "number": 26,
+      "text": "A gdy zboże wyrosło i wydało owoc, wtedy pokazał się i chwast.",
+      "sourceRefs": [
+        "orig.MAT.13.26"
+      ]
+    },
+    {
+      "id": "MAT.13.27",
+      "number": 27,
+      "text": "A słudzy gospodarza, przystąpiwszy, rzekli mu: Panie, czyż nie posiałeś dobrego ziarna na swoim polu? Skąd więc ma chwast?",
+      "sourceRefs": [
+        "orig.MAT.13.27"
+      ]
+    },
+    {
+      "id": "MAT.13.28",
+      "number": 28,
+      "text": "A on rzekł im: Człowiek nieprzyjazny to zrobił. Słudzy zaś mówią mu: Czy chcesz więc, abyśmy poszli i zebrali go?",
+      "sourceRefs": [
+        "orig.MAT.13.28"
+      ]
+    },
+    {
+      "id": "MAT.13.29",
+      "number": 29,
+      "text": "A on mówi: Nie, abyście, zbierając chwast, nie wykorzenili wraz z nim pszenicy.",
+      "sourceRefs": [
+        "orig.MAT.13.29"
+      ]
+    },
+    {
+      "id": "MAT.13.30",
+      "number": 30,
+      "text": "Pozwólcie obojgu rosnąć razem aż do żniwa; a w czasie żniwa powiem żniwiarzom: Zbierzcie najpierw chwast i zwiążcie go w snopy, aby go spalić, pszenicę zaś zgromadźcie do mojej stodoły.",
+      "sourceRefs": [
+        "orig.MAT.13.30"
+      ]
+    },
+    {
+      "id": "MAT.13.31",
+      "number": 31,
+      "text": "Inną przypowieść przedstawił im, mówiąc: Królestwo niebios podobne jest do ziarnka gorczycy, które człowiek wziął i posiał na swoim polu.",
+      "sourceRefs": [
+        "orig.MAT.13.31"
+      ]
+    },
+    {
+      "id": "MAT.13.32",
+      "number": 32,
+      "text": "Jest ono mniejsze od wszystkich ziaren, lecz gdy urośnie, jest większe od jarzyn i staje się drzewem, tak że ptaki nieba przylatują i gnieżdżą się na jego gałęziach.",
+      "sourceRefs": [
+        "orig.MAT.13.32"
+      ]
+    },
+    {
+      "id": "MAT.13.33",
+      "number": 33,
+      "text": "Inną przypowieść powiedział im: Królestwo niebios podobne jest do zaczynu, który kobieta wzięła i ukryła w trzech miarach mąki, aż wszystko się zakwasiło.",
+      "sourceRefs": [
+        "orig.MAT.13.33"
+      ]
+    },
+    {
+      "id": "MAT.13.34",
+      "number": 34,
+      "text": "To wszystko mówił Jezus tłumom w przypowieściach i bez przypowieści nic do nich nie mówił,",
+      "sourceRefs": [
+        "orig.MAT.13.34"
+      ]
+    },
+    {
+      "id": "MAT.13.35",
+      "number": 35,
+      "text": "aby wypełniło się to, co powiedziano przez proroka, mówiącego: Otworzę w przypowieściach moje usta, wypowiem rzeczy ukryte od założenia świata.",
+      "sourceRefs": [
+        "orig.MAT.13.35"
+      ]
+    },
+    {
+      "id": "MAT.13.36",
+      "number": 36,
+      "text": "Wtedy, odesławszy tłumy, przyszedł do domu. A uczniowie Jego przystąpili do Niego, mówiąc: Wyjaśnij nam przypowieść o chwaście na polu.",
+      "sourceRefs": [
+        "orig.MAT.13.36"
+      ]
+    },
+    {
+      "id": "MAT.13.37",
+      "number": 37,
+      "text": "A On, odpowiadając, rzekł: Ten, który sieje dobre ziarno, jest Synem Człowieka;",
+      "sourceRefs": [
+        "orig.MAT.13.37"
+      ]
+    },
+    {
+      "id": "MAT.13.38",
+      "number": 38,
+      "text": "a pole jest światem; dobre zaś ziarno to synowie królestwa, chwast zaś to synowie Złego,",
+      "sourceRefs": [
+        "orig.MAT.13.38"
+      ]
+    },
+    {
+      "id": "MAT.13.39",
+      "number": 39,
+      "text": "a nieprzyjaciel, który go posiał, jest diabłem; żniwo zaś jest końcem wieku, a żniwiarzami są aniołowie.",
+      "sourceRefs": [
+        "orig.MAT.13.39"
+      ]
+    },
+    {
+      "id": "MAT.13.40",
+      "number": 40,
+      "text": "Jak więc zbiera się chwast i pali w ogniu, tak będzie przy końcu wieku.",
+      "sourceRefs": [
+        "orig.MAT.13.40"
+      ]
+    },
+    {
+      "id": "MAT.13.41",
+      "number": 41,
+      "text": "Syn Człowieka pośle swoich aniołów, a oni zbiorą z Jego królestwa wszystkie zgorszenia i tych, którzy czynią bezprawie,",
+      "sourceRefs": [
+        "orig.MAT.13.41"
+      ]
+    },
+    {
+      "id": "MAT.13.42",
+      "number": 42,
+      "text": "i wrzucą ich do pieca ognistego; tam będzie płacz i zgrzytanie zębów.",
+      "sourceRefs": [
+        "orig.MAT.13.42"
+      ]
+    },
+    {
+      "id": "MAT.13.43",
+      "number": 43,
+      "text": "Wtedy sprawiedliwi zajaśnieją jak słońce w królestwie ich Ojca. Kto ma uszy, niech słucha.",
+      "sourceRefs": [
+        "orig.MAT.13.43"
+      ]
+    },
+    {
+      "id": "MAT.13.44",
+      "number": 44,
+      "text": "Królestwo niebios podobne jest do skarbu ukrytego w polu, który człowiek znalazł i ukrył, a z radości idzie, sprzedaje wszystko, co ma, i kupuje owo pole.",
+      "sourceRefs": [
+        "orig.MAT.13.44"
+      ]
+    },
+    {
+      "id": "MAT.13.45",
+      "number": 45,
+      "text": "Znowu królestwo niebios podobne jest do człowieka kupca szukającego pięknych pereł;",
+      "sourceRefs": [
+        "orig.MAT.13.45"
+      ]
+    },
+    {
+      "id": "MAT.13.46",
+      "number": 46,
+      "text": "a znalazłszy jedną drogocenną perłę, odszedł, sprzedał wszystko, co miał, i kupił ją.",
+      "sourceRefs": [
+        "orig.MAT.13.46"
+      ]
+    },
+    {
+      "id": "MAT.13.47",
+      "number": 47,
+      "text": "Znowu królestwo niebios podobne jest do sieci zarzuconej w morze i zagarniającej wszelkiego rodzaju ryby;",
+      "sourceRefs": [
+        "orig.MAT.13.47"
+      ]
+    },
+    {
+      "id": "MAT.13.48",
+      "number": 48,
+      "text": "a gdy się napełniła, wyciągnęli ją na brzeg, usiedli i zebrali dobre do naczyń, złe zaś wyrzucili.",
+      "sourceRefs": [
+        "orig.MAT.13.48"
+      ]
+    },
+    {
+      "id": "MAT.13.49",
+      "number": 49,
+      "text": "Tak będzie przy końcu wieku: wyjdą aniołowie i oddzielą złych spośród sprawiedliwych",
+      "sourceRefs": [
+        "orig.MAT.13.49"
+      ]
+    },
+    {
+      "id": "MAT.13.50",
+      "number": 50,
+      "text": "i wrzucą ich do pieca ognistego; tam będzie płacz i zgrzytanie zębów.",
+      "sourceRefs": [
+        "orig.MAT.13.50"
+      ]
+    },
+    {
+      "id": "MAT.13.51",
+      "number": 51,
+      "text": "Czy zrozumieliście to wszystko? Mówią Mu: Tak.",
+      "sourceRefs": [
+        "orig.MAT.13.51"
+      ]
+    },
+    {
+      "id": "MAT.13.52",
+      "number": 52,
+      "text": "A On rzekł im: Dlatego każdy uczony w Piśmie, który stał się uczniem królestwa niebios, podobny jest do człowieka gospodarza, który wydobywa ze swojego skarbca nowe i stare rzeczy.",
+      "sourceRefs": [
+        "orig.MAT.13.52"
+      ]
+    },
+    {
+      "id": "MAT.13.53",
+      "number": 53,
+      "text": "I stało się, gdy Jezus skończył te przypowieści, odszedł stamtąd.",
+      "sourceRefs": [
+        "orig.MAT.13.53"
+      ]
+    },
+    {
+      "id": "MAT.13.54",
+      "number": 54,
+      "text": "A przyszedłszy do swojej ojczyzny, nauczał ich w ich synagodze, tak że zdumiewali się i mówili: Skąd u Niego ta mądrość i mocne czyny?",
+      "sourceRefs": [
+        "orig.MAT.13.54"
+      ]
+    },
+    {
+      "id": "MAT.13.55",
+      "number": 55,
+      "text": "Czyż nie jest On synem cieśli? Czyż Jego matce nie na imię Maria, a Jego braciom: Jakub, Józef, Szymon i Juda?",
+      "sourceRefs": [
+        "orig.MAT.13.55"
+      ]
+    },
+    {
+      "id": "MAT.13.56",
+      "number": 56,
+      "text": "A Jego siostry, czyż wszystkie nie są u nas? Skąd więc u Niego to wszystko?",
+      "sourceRefs": [
+        "orig.MAT.13.56"
+      ]
+    },
+    {
+      "id": "MAT.13.57",
+      "number": 57,
+      "text": "I gorszyli się Nim. A Jezus rzekł im: Prorok nie jest pozbawiony czci, chyba tylko w swojej ojczyźnie i w swoim domu.",
+      "sourceRefs": [
+        "orig.MAT.13.57"
+      ]
+    },
+    {
+      "id": "MAT.13.58",
+      "number": 58,
+      "text": "I nie uczynił tam wielu mocnych czynów z powodu ich niewiary.",
+      "sourceRefs": [
+        "orig.MAT.13.58"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.MAT.13.1",
+      "verseNumber": 1,
+      "text": "⸀Ἐν τῇ ἡμέρᾳ ἐκείνῃ ἐξελθὼν ὁ Ἰησοῦς ⸀τῆς οἰκίας ἐκάθητο παρὰ τὴν θάλασσαν· en tē hēmera ekeinē exelthōn ho iēsous tēs oikias ekathēto para tēn thalassan· Lematy: ἐν, ὁ, ἡμέρα, ἐκεῖνος, ἐξέρχομαι, ὁ, Ἰησοῦς, ὁ, οἰκία, κάθημαι, παρά, ὁ, θάλασσα."
+    },
+    {
+      "id": "orig.MAT.13.2",
+      "verseNumber": 2,
+      "text": "καὶ συνήχθησαν πρὸς αὐτὸν ὄχλοι πολλοί, ὥστε αὐτὸν ⸀εἰς πλοῖον ἐμβάντα καθῆσθαι, καὶ πᾶς ὁ ὄχλος ἐπὶ τὸν αἰγιαλὸν εἱστήκει. kai synēchthēsan pros auton ochloi polloi, hōste auton eis ploion embanta kathēsthai, kai pas ho ochlos epi ton aigialon heistēkei. Lematy: καί, συνάγω, πρός, αὐτός, ὄχλος, πολύς, ὥστε, αὐτός, εἰς, πλοῖον, ἐμβαίνω, κάθημαι, καί, πᾶς, ὁ, ὄχλος, ἐπί, ὁ, αἰγιαλός, ἵστημι."
+    },
+    {
+      "id": "orig.MAT.13.3",
+      "verseNumber": 3,
+      "text": "καὶ ἐλάλησεν αὐτοῖς πολλὰ ἐν παραβολαῖς λέγων· Ἰδοὺ ἐξῆλθεν ὁ σπείρων τοῦ σπείρειν. kai elalēsen autois polla en parabolais legōn· idou exēlthen ho speirōn tou speirein. Lematy: καί, λαλέω, αὐτός, πολύς, ἐν, παραβολή, λέγω, ἰδού, ἐξέρχομαι, ὁ, σπείρω, ὁ, σπείρω."
+    },
+    {
+      "id": "orig.MAT.13.4",
+      "verseNumber": 4,
+      "text": "καὶ ἐν τῷ σπείρειν αὐτὸν ἃ μὲν ἔπεσεν παρὰ τὴν ὁδόν, καὶ ⸂ἐλθόντα τὰ πετεινὰ⸃ κατέφαγεν αὐτά. kai en tō speirein auton ha men epesen para tēn hodon, kai elthonta ta peteina katephagen auta. Lematy: καί, ἐν, ὁ, σπείρω, αὐτός, ὅς, μέν, πίπτω, παρά, ὁ, ὁδός, καί, ἔρχομαι, ὁ, πετεινόν, κατεσθίω, αὐτός."
+    },
+    {
+      "id": "orig.MAT.13.5",
+      "verseNumber": 5,
+      "text": "ἄλλα δὲ ἔπεσεν ἐπὶ τὰ πετρώδη ὅπου οὐκ εἶχεν γῆν πολλήν, καὶ εὐθέως ἐξανέτειλεν διὰ τὸ μὴ ἔχειν βάθος γῆς, alla de epesen epi ta petrōdē hopou ouk eichen gēn pollēn, kai eutheōs exaneteilen dia to mē echein bathos gēs, Lematy: ἄλλος, δέ, πίπτω, ἐπί, ὁ, πετρῶδες, ὅπου, οὐ, ἔχω, γῆ, πολύς, καί, εὐθέως, ἐξανατέλλω, διά, ὁ, μή, ἔχω, βάθος, γῆ."
+    },
+    {
+      "id": "orig.MAT.13.6",
+      "verseNumber": 6,
+      "text": "ἡλίου δὲ ἀνατείλαντος ἐκαυματίσθη καὶ διὰ τὸ μὴ ἔχειν ῥίζαν ἐξηράνθη. hēliou de anateilantos ekaumatisthē kai dia to mē echein rhizan exēranthē. Lematy: ἥλιος, δέ, ἀνατέλλω, καυματίζω, καί, διά, ὁ, μή, ἔχω, ῥίζα, ξηραίνω."
+    },
+    {
+      "id": "orig.MAT.13.7",
+      "verseNumber": 7,
+      "text": "ἄλλα δὲ ἔπεσεν ἐπὶ τὰς ἀκάνθας, καὶ ἀνέβησαν αἱ ἄκανθαι καὶ ⸀ἔπνιξαν αὐτά. alla de epesen epi tas akanthas, kai anebēsan hai akanthai kai epnixan auta. Lematy: ἄλλος, δέ, πίπτω, ἐπί, ὁ, ἄκανθα, καί, ἀναβαίνω, ὁ, ἄκανθα, καί, πνίγω, αὐτός."
+    },
+    {
+      "id": "orig.MAT.13.8",
+      "verseNumber": 8,
+      "text": "ἄλλα δὲ ἔπεσεν ἐπὶ τὴν γῆν τὴν καλὴν καὶ ἐδίδου καρπόν, ὃ μὲν ἑκατὸν ὃ δὲ ἑξήκοντα ὃ δὲ τριάκοντα. alla de epesen epi tēn gēn tēn kalēn kai edidou karpon, ho men hekaton ho de hexēkonta ho de triakonta. Lematy: ἄλλος, δέ, πίπτω, ἐπί, ὁ, γῆ, ὁ, καλός, καί, δίδωμι, καρπός, ὅς, μέν, ἑκατόν, ὅς, δέ, ἑξήκοντα, ὅς, δέ, τριάκοντα."
+    },
+    {
+      "id": "orig.MAT.13.9",
+      "verseNumber": 9,
+      "text": "ὁ ἔχων ⸀ὦτα ἀκουέτω. ho echōn ōta akouetō. Lematy: ὁ, ἔχω, οὖς, ἀκούω."
+    },
+    {
+      "id": "orig.MAT.13.10",
+      "verseNumber": 10,
+      "text": "Καὶ προσελθόντες οἱ μαθηταὶ εἶπαν αὐτῷ· Διὰ τί ἐν παραβολαῖς λαλεῖς αὐτοῖς; kai proselthontes hoi mathētai eipan autō· dia ti en parabolais laleis autois; Lematy: καί, προσέρχομαι, ὁ, μαθητής, λέγω, αὐτός, διά, τίς, ἐν, παραβολή, λαλέω, αὐτός."
+    },
+    {
+      "id": "orig.MAT.13.11",
+      "verseNumber": 11,
+      "text": "ὁ δὲ ἀποκριθεὶς εἶπεν ⸀αὐτοῖς· Ὅτι ὑμῖν δέδοται γνῶναι τὰ μυστήρια τῆς βασιλείας τῶν οὐρανῶν, ἐκείνοις δὲ οὐ δέδοται. ho de apokritheis eipen autois· hoti hymin dedotai gnōnai ta mystēria tēs basileias tōn ouranōn, ekeinois de ou dedotai. Lematy: ὁ, δέ, ἀποκρίνομαι, λέγω, αὐτός, ὅτι, σύ, δίδωμι, γινώσκω, ὁ, μυστήριον, ὁ, βασιλεία, ὁ, οὐρανός, ἐκεῖνος, δέ, οὐ, δίδωμι."
+    },
+    {
+      "id": "orig.MAT.13.12",
+      "verseNumber": 12,
+      "text": "ὅστις γὰρ ἔχει, δοθήσεται αὐτῷ καὶ περισσευθήσεται· ὅστις δὲ οὐκ ἔχει, καὶ ὃ ἔχει ἀρθήσεται ἀπ’ αὐτοῦ. hostis gar echei, dothēsetai autō kai perisseuthēsetai· hostis de ouk echei, kai ho echei arthēsetai ap’ autou. Lematy: ὅστις, γάρ, ἔχω, δίδωμι, αὐτός, καί, περισσεύω, ὅστις, δέ, οὐ, ἔχω, καί, ὅς, ἔχω, αἴρω, ἀπό, αὐτός."
+    },
+    {
+      "id": "orig.MAT.13.13",
+      "verseNumber": 13,
+      "text": "διὰ τοῦτο ἐν παραβολαῖς αὐτοῖς λαλῶ, ὅτι βλέποντες οὐ βλέπουσιν καὶ ἀκούοντες οὐκ ἀκούουσιν οὐδὲ συνίουσιν· dia touto en parabolais autois lalō, hoti blepontes ou blepousin kai akouontes ouk akouousin oude syniousin· Lematy: διά, οὗτος, ἐν, παραβολή, αὐτός, λαλέω, ὅτι, βλέπω, οὐ, βλέπω, καί, ἀκούω, οὐ, ἀκούω, οὐδέ, συνίημι."
+    },
+    {
+      "id": "orig.MAT.13.14",
+      "verseNumber": 14,
+      "text": "καὶ ἀναπληροῦται αὐτοῖς ἡ προφητεία Ἠσαΐου ἡ λέγουσα· Ἀκοῇ ἀκούσετε καὶ οὐ μὴ συνῆτε, καὶ βλέποντες βλέψετε καὶ οὐ μὴ ἴδητε. kai anaplēroutai autois hē prophēteia ēsaiou hē legousa· akoē akousete kai ou mē synēte, kai blepontes blepsete kai ou mē idēte. Lematy: καί, ἀναπληρόω, αὐτός, ὁ, προφητεία, Ἠσαΐας, ὁ, λέγω, ἀκοή, ἀκούω, καί, οὐ, μή, συνίημι, καί, βλέπω, βλέπω, καί, οὐ, μή, ὁράω."
+    },
+    {
+      "id": "orig.MAT.13.15",
+      "verseNumber": 15,
+      "text": "ἐπαχύνθη γὰρ ἡ καρδία τοῦ λαοῦ τούτου, καὶ τοῖς ὠσὶν βαρέως ἤκουσαν, καὶ τοὺς ὀφθαλμοὺς αὐτῶν ἐκάμμυσαν· μήποτε ἴδωσιν τοῖς ὀφθαλμοῖς καὶ τοῖς ὠσὶν ἀκούσωσιν καὶ τῇ καρδίᾳ συνῶσιν καὶ ἐπιστρέψωσιν, καὶ ἰάσομαι αὐτούς. epachynthē gar hē kardia tou laou toutou, kai tois ōsin bareōs ēkousan, kai tous ophthalmous autōn ekammysan· mēpote idōsin tois ophthalmois kai tois ōsin akousōsin kai tē kardia synōsin kai epistrepsōsin, kai iasomai autous. Lematy: παχύνομαι, γάρ, ὁ, καρδία, ὁ, λαός, οὗτος, καί, ὁ, οὖς, βαρέως, ἀκούω, καί, ὁ, ὀφθαλμός, αὐτός, καμμύω, μήποτε, ὁράω, ὁ, ὀφθαλμός, καί, ὁ, οὖς, ἀκούω, καί, ὁ, καρδία, συνίημι, καί, ἐπιστρέφω, καί, ἰάομαι, αὐτός."
+    },
+    {
+      "id": "orig.MAT.13.16",
+      "verseNumber": 16,
+      "text": "ὑμῶν δὲ μακάριοι οἱ ὀφθαλμοὶ ὅτι βλέπουσιν, καὶ τὰ ὦτα ὑμῶν ὅτι ⸀ἀκούουσιν. hymōn de makarioi hoi ophthalmoi hoti blepousin, kai ta ōta hymōn hoti akouousin. Lematy: σύ, δέ, μακάριος, ὁ, ὀφθαλμός, ὅτι, βλέπω, καί, ὁ, οὖς, σύ, ὅτι, ἀκούω."
+    },
+    {
+      "id": "orig.MAT.13.17",
+      "verseNumber": 17,
+      "text": "ἀμὴν γὰρ λέγω ὑμῖν ὅτι πολλοὶ προφῆται καὶ δίκαιοι ἐπεθύμησαν ἰδεῖν ἃ βλέπετε καὶ οὐκ εἶδαν, καὶ ἀκοῦσαι ἃ ἀκούετε καὶ οὐκ ἤκουσαν. amēn gar legō hymin hoti polloi prophētai kai dikaioi epethymēsan idein ha blepete kai ouk eidan, kai akousai ha akouete kai ouk ēkousan. Lematy: ἀμήν, γάρ, λέγω, σύ, ὅτι, πολύς, προφήτης, καί, δίκαιος, ἐπιθυμέω, ὁράω, ὅς, βλέπω, καί, οὐ, ὁράω, καί, ἀκούω, ὅς, ἀκούω, καί, οὐ, ἀκούω."
+    },
+    {
+      "id": "orig.MAT.13.18",
+      "verseNumber": 18,
+      "text": "Ὑμεῖς οὖν ἀκούσατε τὴν παραβολὴν τοῦ ⸀σπείραντος. hymeis oun akousate tēn parabolēn tou speirantos. Lematy: σύ, οὖν, ἀκούω, ὁ, παραβολή, ὁ, σπείρω."
+    },
+    {
+      "id": "orig.MAT.13.19",
+      "verseNumber": 19,
+      "text": "παντὸς ἀκούοντος τὸν λόγον τῆς βασιλείας καὶ μὴ συνιέντος, ἔρχεται ὁ πονηρὸς καὶ ἁρπάζει τὸ ἐσπαρμένον ἐν τῇ καρδίᾳ αὐτοῦ· οὗτός ἐστιν ὁ παρὰ τὴν ὁδὸν σπαρείς. pantos akouontos ton logon tēs basileias kai mē synientos, erchetai ho ponēros kai harpazei to esparmenon en tē kardia autou· houtos estin ho para tēn hodon spareis. Lematy: πᾶς, ἀκούω, ὁ, λόγος, ὁ, βασιλεία, καί, μή, συνίημι, ἔρχομαι, ὁ, πονηρός, καί, ἁρπάζω, ὁ, σπείρω, ἐν, ὁ, καρδία, αὐτός, οὗτος, εἰμί, ὁ, παρά, ὁ, ὁδός, σπείρω."
+    },
+    {
+      "id": "orig.MAT.13.20",
+      "verseNumber": 20,
+      "text": "ὁ δὲ ἐπὶ τὰ πετρώδη σπαρείς, οὗτός ἐστιν ὁ τὸν λόγον ἀκούων καὶ εὐθὺς μετὰ χαρᾶς λαμβάνων αὐτόν, ho de epi ta petrōdē spareis, houtos estin ho ton logon akouōn kai euthys meta charas lambanōn auton, Lematy: ὁ, δέ, ἐπί, ὁ, πετρῶδες, σπείρω, οὗτος, εἰμί, ὁ, ὁ, λόγος, ἀκούω, καί, εὐθύς, μετά, χαρά, λαμβάνω, αὐτός."
+    },
+    {
+      "id": "orig.MAT.13.21",
+      "verseNumber": 21,
+      "text": "οὐκ ἔχει δὲ ῥίζαν ἐν ἑαυτῷ ἀλλὰ πρόσκαιρός ἐστιν, γενομένης δὲ θλίψεως ἢ διωγμοῦ διὰ τὸν λόγον εὐθὺς σκανδαλίζεται. ouk echei de rhizan en heautō alla proskairos estin, genomenēs de thlipseōs ē diōgmou dia ton logon euthys skandalizetai. Lematy: οὐ, ἔχω, δέ, ῥίζα, ἐν, ἑαυτοῦ, ἀλλά, πρόσκαιρος, εἰμί, γίνομαι, δέ, θλῖψις, ἤ, διωγμός, διά, ὁ, λόγος, εὐθύς, σκανδαλίζω."
+    },
+    {
+      "id": "orig.MAT.13.22",
+      "verseNumber": 22,
+      "text": "ὁ δὲ εἰς τὰς ἀκάνθας σπαρείς, οὗτός ἐστιν ὁ τὸν λόγον ἀκούων, καὶ ἡ μέριμνα τοῦ αἰῶνος ⸀τούτου καὶ ἡ ἀπάτη τοῦ πλούτου συμπνίγει τὸν λόγον, καὶ ἄκαρπος γίνεται. ho de eis tas akanthas spareis, houtos estin ho ton logon akouōn, kai hē merimna tou aiōnos toutou kai hē apatē tou ploutou sympnigei ton logon, kai akarpos ginetai. Lematy: ὁ, δέ, εἰς, ὁ, ἄκανθα, σπείρω, οὗτος, εἰμί, ὁ, ὁ, λόγος, ἀκούω, καί, ὁ, μέριμνα, ὁ, αἰών, οὗτος, καί, ὁ, ἀπάτη, ὁ, πλοῦτος, συμπνίγω, ὁ, λόγος, καί, ἄκαρπος, γίνομαι."
+    },
+    {
+      "id": "orig.MAT.13.23",
+      "verseNumber": 23,
+      "text": "ὁ δὲ ἐπὶ τὴν ⸂καλὴν γῆν⸃ σπαρείς, οὗτός ἐστιν ὁ τὸν λόγον ἀκούων καὶ ⸀συνιείς, ὃς δὴ καρποφορεῖ καὶ ποιεῖ ὃ μὲν ἑκατὸν ὃ δὲ ἑξήκοντα ὃ δὲ τριάκοντα. ho de epi tēn kalēn gēn spareis, houtos estin ho ton logon akouōn kai synieis, hos dē karpophorei kai poiei ho men hekaton ho de hexēkonta ho de triakonta. Lematy: ὁ, δέ, ἐπί, ὁ, καλός, γῆ, σπείρω, οὗτος, εἰμί, ὁ, ὁ, λόγος, ἀκούω, καί, συνίημι, ὅς, δή, καρποφορέω, καί, ποιέω, ὅς, μέν, ἑκατόν, ὅς, δέ, ἑξήκοντα, ὅς, δέ, τριάκοντα."
+    },
+    {
+      "id": "orig.MAT.13.24",
+      "verseNumber": 24,
+      "text": "Ἄλλην παραβολὴν παρέθηκεν αὐτοῖς λέγων· Ὡμοιώθη ἡ βασιλεία τῶν οὐρανῶν ἀνθρώπῳ ⸀σπείραντι καλὸν σπέρμα ἐν τῷ ἀγρῷ αὐτοῦ. allēn parabolēn parethēken autois legōn· hōmoiōthē hē basileia tōn ouranōn anthrōpō speiranti kalon sperma en tō agrō autou. Lematy: ἄλλος, παραβολή, παρατίθημι, αὐτός, λέγω, ὁμοιόω, ὁ, βασιλεία, ὁ, οὐρανός, ἄνθρωπος, σπείρω, καλός, σπέρμα, ἐν, ὁ, ἀγρός, αὐτός."
+    },
+    {
+      "id": "orig.MAT.13.25",
+      "verseNumber": 25,
+      "text": "ἐν δὲ τῷ καθεύδειν τοὺς ἀνθρώπους ἦλθεν αὐτοῦ ὁ ἐχθρὸς καὶ ⸀ἐπέσπειρεν ζιζάνια ἀνὰ μέσον τοῦ σίτου καὶ ἀπῆλθεν. en de tō katheudein tous anthrōpous ēlthen autou ho echthros kai epespeiren zizania ana meson tou sitou kai apēlthen. Lematy: ἐν, δέ, ὁ, καθεύδω, ὁ, ἄνθρωπος, ἔρχομαι, αὐτός, ὁ, ἐχθρός, καί, ἐπισπείρω, ζιζάνιον, ἀνά, μέσος, ὁ, σῖτος, καί, ἀπέρχομαι."
+    },
+    {
+      "id": "orig.MAT.13.26",
+      "verseNumber": 26,
+      "text": "ὅτε δὲ ἐβλάστησεν ὁ χόρτος καὶ καρπὸν ἐποίησεν, τότε ἐφάνη καὶ τὰ ζιζάνια. hote de eblastēsen ho chortos kai karpon epoiēsen, tote ephanē kai ta zizania. Lematy: ὅτε, δέ, βλαστάνω, ὁ, χόρτος, καί, καρπός, ποιέω, τότε, φαίνω, καί, ὁ, ζιζάνιον."
+    },
+    {
+      "id": "orig.MAT.13.27",
+      "verseNumber": 27,
+      "text": "προσελθόντες δὲ οἱ δοῦλοι τοῦ οἰκοδεσπότου εἶπον αὐτῷ· Κύριε, οὐχὶ καλὸν σπέρμα ⸀ἔσπειρας ἐν τῷ σῷ ἀγρῷ; πόθεν οὖν ἔχει ζιζάνια; proselthontes de hoi douloi tou oikodespotou eipon autō· kyrie, ouchi kalon sperma espeiras en tō sō agrō; pothen oun echei zizania; Lematy: προσέρχομαι, δέ, ὁ, δοῦλος, ὁ, οἰκοδεσπότης, λέγω, αὐτός, κύριος, οὐχί, καλός, σπέρμα, σπείρω, ἐν, ὁ, σός, ἀγρός, πόθεν, οὖν, ἔχω, ζιζάνιον."
+    },
+    {
+      "id": "orig.MAT.13.28",
+      "verseNumber": 28,
+      "text": "ὁ δὲ ἔφη αὐτοῖς· Ἐχθρὸς ἄνθρωπος τοῦτο ἐποίησεν. οἱ δὲ ⸂δοῦλοι αὐτῷ λέγουσιν⸃· Θέλεις οὖν ἀπελθόντες ⸀συλλέξωμεν αὐτά; ho de ephē autois· echthros anthrōpos touto epoiēsen. hoi de douloi autō legousin· theleis oun apelthontes syllexōmen auta; Lematy: ὁ, δέ, φημί, αὐτός, ἐχθρός, ἄνθρωπος, οὗτος, ποιέω, ὁ, δέ, δοῦλος, αὐτός, λέγω, θέλω, οὖν, ἀπέρχομαι, συλλέγω, αὐτός."
+    },
+    {
+      "id": "orig.MAT.13.29",
+      "verseNumber": 29,
+      "text": "ὁ δέ ⸀φησιν· Οὔ, μήποτε συλλέγοντες τὰ ζιζάνια ἐκριζώσητε ἅμα αὐτοῖς τὸν σῖτον· ho de phēsin· ou, mēpote syllegontes ta zizania ekrizōsēte hama autois ton siton· Lematy: ὁ, δέ, φημί, οὔ, μήποτε, συλλέγω, ὁ, ζιζάνιον, ἐκριζόω, ἅμα, αὐτός, ὁ, σῖτος."
+    },
+    {
+      "id": "orig.MAT.13.30",
+      "verseNumber": 30,
+      "text": "ἄφετε συναυξάνεσθαι ἀμφότερα ⸀μέχρι τοῦ θερισμοῦ· καὶ ἐν καιρῷ τοῦ θερισμοῦ ἐρῶ τοῖς θερισταῖς· Συλλέξατε πρῶτον τὰ ζιζάνια καὶ δήσατε αὐτὰ εἰς δέσμας πρὸς τὸ κατακαῦσαι αὐτά, τὸν δὲ σῖτον ⸀συναγάγετε εἰς τὴν ἀποθήκην μου. aphete synauxanesthai amphotera mechri tou therismou· kai en kairō tou therismou erō tois theristais· syllexate prōton ta zizania kai dēsate auta eis desmas pros to katakausai auta, ton de siton synagagete eis tēn apothēkēn mou. Lematy: ἀφίημι, συναυξάνομαι, ἀμφότεροι, μέχρι(ς), ὁ, θερισμός, καί, ἐν, καιρός, ὁ, θερισμός, λέγω, ὁ, θεριστής, συλλέγω, πρῶτος, ὁ, ζιζάνιον, καί, δέω, αὐτός, εἰς, δέσμη, πρός, ὁ, κατακαίω, αὐτός, ὁ, δέ, σῖτος, συνάγω, εἰς, ὁ, ἀποθήκη, ἐγώ."
+    },
+    {
+      "id": "orig.MAT.13.31",
+      "verseNumber": 31,
+      "text": "Ἄλλην παραβολὴν παρέθηκεν αὐτοῖς λέγων· Ὁμοία ἐστὶν ἡ βασιλεία τῶν οὐρανῶν κόκκῳ σινάπεως, ὃν λαβὼν ἄνθρωπος ἔσπειρεν ἐν τῷ ἀγρῷ αὐτοῦ· allēn parabolēn parethēken autois legōn· homoia estin hē basileia tōn ouranōn kokkō sinapeōs, hon labōn anthrōpos espeiren en tō agrō autou· Lematy: ἄλλος, παραβολή, παρατίθημι, αὐτός, λέγω, ὅμοιος, εἰμί, ὁ, βασιλεία, ὁ, οὐρανός, κόκκος, σίναπι, ὅς, λαμβάνω, ἄνθρωπος, σπείρω, ἐν, ὁ, ἀγρός, αὐτός."
+    },
+    {
+      "id": "orig.MAT.13.32",
+      "verseNumber": 32,
+      "text": "ὃ μικρότερον μέν ἐστιν πάντων τῶν σπερμάτων, ὅταν δὲ αὐξηθῇ μεῖζον τῶν λαχάνων ἐστὶν καὶ γίνεται δένδρον, ὥστε ἐλθεῖν τὰ πετεινὰ τοῦ οὐρανοῦ καὶ κατασκηνοῦν ἐν τοῖς κλάδοις αὐτοῦ. ho mikroteron men estin pantōn tōn spermatōn, hotan de auxēthē meizon tōn lachanōn estin kai ginetai dendron, hōste elthein ta peteina tou ouranou kai kataskēnoun en tois kladois autou. Lematy: ὅς, μικρός, μέν, εἰμί, πᾶς, ὁ, σπέρμα, ὅταν, δέ, αὐξάνω, μέγας, ὁ, λάχανον, εἰμί, καί, γίνομαι, δένδρον, ὥστε, ἔρχομαι, ὁ, πετεινόν, ὁ, οὐρανός, καί, κατασκηνόω, ἐν, ὁ, κλάδος, αὐτός."
+    },
+    {
+      "id": "orig.MAT.13.33",
+      "verseNumber": 33,
+      "text": "Ἄλλην παραβολὴν ἐλάλησεν αὐτοῖς· Ὁμοία ἐστὶν ἡ βασιλεία τῶν οὐρανῶν ζύμῃ, ἣν λαβοῦσα γυνὴ ⸀ἐνέκρυψεν εἰς ἀλεύρου σάτα τρία ἕως οὗ ἐζυμώθη ὅλον. allēn parabolēn elalēsen autois· homoia estin hē basileia tōn ouranōn zymē, hēn labousa gynē enekrypsen eis aleurou sata tria heōs hou ezymōthē holon. Lematy: ἄλλος, παραβολή, λαλέω, αὐτός, ὅμοιος, εἰμί, ὁ, βασιλεία, ὁ, οὐρανός, ζύμη, ὅς, λαμβάνω, γυνή, ἐγκρύπτω, εἰς, ἄλευρον, σάτον, τρεῖς, ἕως, ὅς, ζυμόω, ὅλος."
+    },
+    {
+      "id": "orig.MAT.13.34",
+      "verseNumber": 34,
+      "text": "Ταῦτα πάντα ἐλάλησεν ὁ Ἰησοῦς ἐν παραβολαῖς τοῖς ὄχλοις, καὶ χωρὶς παραβολῆς ⸀οὐδὲν ἐλάλει αὐτοῖς· tauta panta elalēsen ho iēsous en parabolais tois ochlois, kai chōris parabolēs ouden elalei autois· Lematy: οὗτος, πᾶς, λαλέω, ὁ, Ἰησοῦς, ἐν, παραβολή, ὁ, ὄχλος, καί, χωρίς, παραβολή, οὐδείς, λαλέω, αὐτός."
+    },
+    {
+      "id": "orig.MAT.13.35",
+      "verseNumber": 35,
+      "text": "ὅπως πληρωθῇ τὸ ῥηθὲν διὰ τοῦ προφήτου λέγοντος· Ἀνοίξω ἐν παραβολαῖς τὸ στόμα μου, ἐρεύξομαι κεκρυμμένα ἀπὸ ⸀καταβολῆς. hopōs plērōthē to rhēthen dia tou prophētou legontos· anoixō en parabolais to stoma mou, ereuxomai kekrymmena apo katabolēs. Lematy: ὅπως, πληρόω, ὁ, λέγω, διά, ὁ, προφήτης, λέγω, ἀνοίγω, ἐν, παραβολή, ὁ, στόμα, ἐγώ, ἐρεύγομαι, κρύπτω, ἀπό, καταβολή."
+    },
+    {
+      "id": "orig.MAT.13.36",
+      "verseNumber": 36,
+      "text": "Τότε ἀφεὶς τοὺς ὄχλους ἦλθεν εἰς τὴν ⸀οἰκίαν. καὶ προσῆλθον αὐτῷ οἱ μαθηταὶ αὐτοῦ λέγοντες· ⸀Διασάφησον ἡμῖν τὴν παραβολὴν τῶν ζιζανίων τοῦ ἀγροῦ. tote apheis tous ochlous ēlthen eis tēn oikian. kai prosēlthon autō hoi mathētai autou legontes· diasaphēson hēmin tēn parabolēn tōn zizaniōn tou agrou. Lematy: τότε, ἀφίημι, ὁ, ὄχλος, ἔρχομαι, εἰς, ὁ, οἰκία, καί, προσέρχομαι, αὐτός, ὁ, μαθητής, αὐτός, λέγω, διασαφέω, ἐγώ, ὁ, παραβολή, ὁ, ζιζάνιον, ὁ, ἀγρός."
+    },
+    {
+      "id": "orig.MAT.13.37",
+      "verseNumber": 37,
+      "text": "ὁ δὲ ἀποκριθεὶς ⸀εἶπεν· Ὁ σπείρων τὸ καλὸν σπέρμα ἐστὶν ὁ υἱὸς τοῦ ἀνθρώπου· ho de apokritheis eipen· ho speirōn to kalon sperma estin ho hyios tou anthrōpou· Lematy: ὁ, δέ, ἀποκρίνομαι, λέγω, ὁ, σπείρω, ὁ, καλός, σπέρμα, εἰμί, ὁ, υἱός, ὁ, ἄνθρωπος."
+    },
+    {
+      "id": "orig.MAT.13.38",
+      "verseNumber": 38,
+      "text": "ὁ δὲ ἀγρός ἐστιν ὁ κόσμος· τὸ δὲ καλὸν σπέρμα, οὗτοί εἰσιν οἱ υἱοὶ τῆς βασιλείας· τὰ δὲ ζιζάνιά εἰσιν οἱ υἱοὶ τοῦ πονηροῦ, ho de agros estin ho kosmos· to de kalon sperma, houtoi eisin hoi hyioi tēs basileias· ta de zizania eisin hoi hyioi tou ponērou, Lematy: ὁ, δέ, ἀγρός, εἰμί, ὁ, κόσμος, ὁ, δέ, καλός, σπέρμα, οὗτος, εἰμί, ὁ, υἱός, ὁ, βασιλεία, ὁ, δέ, ζιζάνιον, εἰμί, ὁ, υἱός, ὁ, πονηρός."
+    },
+    {
+      "id": "orig.MAT.13.39",
+      "verseNumber": 39,
+      "text": "ὁ δὲ ἐχθρὸς ὁ σπείρας αὐτά ἐστιν ὁ διάβολος· ὁ δὲ θερισμὸς συντέλεια ⸀αἰῶνός ἐστιν, οἱ δὲ θερισταὶ ἄγγελοί εἰσιν. ho de echthros ho speiras auta estin ho diabolos· ho de therismos synteleia aiōnos estin, hoi de theristai angeloi eisin. Lematy: ὁ, δέ, ἐχθρός, ὁ, σπείρω, αὐτός, εἰμί, ὁ, διάβολος, ὁ, δέ, θερισμός, συντέλεια, αἰών, εἰμί, ὁ, δέ, θεριστής, ἄγγελος, εἰμί."
+    },
+    {
+      "id": "orig.MAT.13.40",
+      "verseNumber": 40,
+      "text": "ὥσπερ οὖν συλλέγεται τὰ ζιζάνια καὶ πυρὶ ⸀καίεται, οὕτως ἔσται ἐν τῇ συντελείᾳ τοῦ ⸀αἰῶνος· hōsper oun syllegetai ta zizania kai pyri kaietai, houtōs estai en tē synteleia tou aiōnos· Lematy: ὥσπερ, οὖν, συλλέγω, ὁ, ζιζάνιον, καί, πῦρ, καίω, οὕτω(ς), εἰμί, ἐν, ὁ, συντέλεια, ὁ, αἰών."
+    },
+    {
+      "id": "orig.MAT.13.41",
+      "verseNumber": 41,
+      "text": "ἀποστελεῖ ὁ υἱὸς τοῦ ἀνθρώπου τοὺς ἀγγέλους αὐτοῦ, καὶ συλλέξουσιν ἐκ τῆς βασιλείας αὐτοῦ πάντα τὰ σκάνδαλα καὶ τοὺς ποιοῦντας τὴν ἀνομίαν, apostelei ho hyios tou anthrōpou tous angelous autou, kai syllexousin ek tēs basileias autou panta ta skandala kai tous poiountas tēn anomian, Lematy: ἀποστέλλω, ὁ, υἱός, ὁ, ἄνθρωπος, ὁ, ἄγγελος, αὐτός, καί, συλλέγω, ἐκ, ὁ, βασιλεία, αὐτός, πᾶς, ὁ, σκάνδαλον, καί, ὁ, ποιέω, ὁ, ἀνομία."
+    },
+    {
+      "id": "orig.MAT.13.42",
+      "verseNumber": 42,
+      "text": "καὶ βαλοῦσιν αὐτοὺς εἰς τὴν κάμινον τοῦ πυρός· ἐκεῖ ἔσται ὁ κλαυθμὸς καὶ ὁ βρυγμὸς τῶν ὀδόντων. kai balousin autous eis tēn kaminon tou pyros· ekei estai ho klauthmos kai ho brygmos tōn odontōn. Lematy: καί, βάλλω, αὐτός, εἰς, ὁ, κάμινος, ὁ, πῦρ, ἐκεῖ, εἰμί, ὁ, κλαυθμός, καί, ὁ, βρυγμός, ὁ, ὀδούς."
+    },
+    {
+      "id": "orig.MAT.13.43",
+      "verseNumber": 43,
+      "text": "Τότε οἱ δίκαιοι ἐκλάμψουσιν ὡς ὁ ἥλιος ἐν τῇ βασιλείᾳ τοῦ πατρὸς αὐτῶν. ὁ ἔχων ⸀ὦτα ἀκουέτω. tote hoi dikaioi eklampsousin hōs ho hēlios en tē basileia tou patros autōn. ho echōn ōta akouetō. Lematy: τότε, ὁ, δίκαιος, ἐκλάμπω, ὡς, ὁ, ἥλιος, ἐν, ὁ, βασιλεία, ὁ, πατήρ, αὐτός, ὁ, ἔχω, οὖς, ἀκούω."
+    },
+    {
+      "id": "orig.MAT.13.44",
+      "verseNumber": 44,
+      "text": "⸀Ὁμοία ἐστὶν ἡ βασιλεία τῶν οὐρανῶν θησαυρῷ κεκρυμμένῳ ἐν τῷ ἀγρῷ, ὃν εὑρὼν ἄνθρωπος ἔκρυψεν, καὶ ἀπὸ τῆς χαρᾶς αὐτοῦ ὑπάγει καὶ ⸂πωλεῖ πάντα ὅσα ἔχει⸃ καὶ ἀγοράζει τὸν ἀγρὸν ἐκεῖνον. homoia estin hē basileia tōn ouranōn thēsaurō kekrymmenō en tō agrō, hon heurōn anthrōpos ekrypsen, kai apo tēs charas autou hypagei kai pōlei panta hosa echei kai agorazei ton agron ekeinon. Lematy: ὅμοιος, εἰμί, ὁ, βασιλεία, ὁ, οὐρανός, θησαυρός, κρύπτω, ἐν, ὁ, ἀγρός, ὅς, εὑρίσκω, ἄνθρωπος, κρύπτω, καί, ἀπό, ὁ, χαρά, αὐτός, ὑπάγω, καί, πωλέω, πᾶς, ὅσος, ἔχω, καί, ἀγοράζω, ὁ, ἀγρός, ἐκεῖνος."
+    },
+    {
+      "id": "orig.MAT.13.45",
+      "verseNumber": 45,
+      "text": "Πάλιν ὁμοία ἐστὶν ἡ βασιλεία τῶν οὐρανῶν ⸀ἀνθρώπῳ ἐμπόρῳ ζητοῦντι καλοὺς μαργαρίτας· palin homoia estin hē basileia tōn ouranōn anthrōpō emporō zētounti kalous margaritas· Lematy: πάλιν, ὅμοιος, εἰμί, ὁ, βασιλεία, ὁ, οὐρανός, ἄνθρωπος, ἔμπορος, ζητέω, καλός, μαργαρίτης."
+    },
+    {
+      "id": "orig.MAT.13.46",
+      "verseNumber": 46,
+      "text": "⸂εὑρὼν δὲ⸃ ἕνα πολύτιμον μαργαρίτην ἀπελθὼν πέπρακεν πάντα ὅσα εἶχεν καὶ ἠγόρασεν αὐτόν. heurōn de hena polytimon margaritēn apelthōn pepraken panta hosa eichen kai ēgorasen auton. Lematy: εὑρίσκω, δέ, εἷς, πολύτιμος, μαργαρίτης, ἀπέρχομαι, πιπράσκω, πᾶς, ὅσος, ἔχω, καί, ἀγοράζω, αὐτός."
+    },
+    {
+      "id": "orig.MAT.13.47",
+      "verseNumber": 47,
+      "text": "Πάλιν ὁμοία ἐστὶν ἡ βασιλεία τῶν οὐρανῶν σαγήνῃ βληθείσῃ εἰς τὴν θάλασσαν καὶ ἐκ παντὸς γένους συναγαγούσῃ· palin homoia estin hē basileia tōn ouranōn sagēnē blētheisē eis tēn thalassan kai ek pantos genous synagagousē· Lematy: πάλιν, ὅμοιος, εἰμί, ὁ, βασιλεία, ὁ, οὐρανός, σαγήνη, βάλλω, εἰς, ὁ, θάλασσα, καί, ἐκ, πᾶς, γένος, συνάγω."
+    },
+    {
+      "id": "orig.MAT.13.48",
+      "verseNumber": 48,
+      "text": "ἣν ὅτε ἐπληρώθη ἀναβιβάσαντες ἐπὶ τὸν αἰγιαλὸν καὶ καθίσαντες συνέλεξαν τὰ καλὰ εἰς ⸀ἄγγη, τὰ δὲ σαπρὰ ἔξω ἔβαλον. hēn hote eplērōthē anabibasantes epi ton aigialon kai kathisantes synelexan ta kala eis angē, ta de sapra exō ebalon. Lematy: ὅς, ὅτε, πληρόω, ἀναβιβάζω, ἐπί, ὁ, αἰγιαλός, καί, καθίζω, συλλέγω, ὁ, καλός, εἰς, ἄγγος, ὁ, δέ, σαπρός, ἔξω, βάλλω."
+    },
+    {
+      "id": "orig.MAT.13.49",
+      "verseNumber": 49,
+      "text": "οὕτως ἔσται ἐν τῇ συντελείᾳ τοῦ αἰῶνος· ἐξελεύσονται οἱ ἄγγελοι καὶ ἀφοριοῦσιν τοὺς πονηροὺς ἐκ μέσου τῶν δικαίων houtōs estai en tē synteleia tou aiōnos· exeleusontai hoi angeloi kai aphoriousin tous ponērous ek mesou tōn dikaiōn Lematy: οὕτω(ς), εἰμί, ἐν, ὁ, συντέλεια, ὁ, αἰών, ἐξέρχομαι, ὁ, ἄγγελος, καί, ἀφορίζω, ὁ, πονηρός, ἐκ, μέσος, ὁ, δίκαιος."
+    },
+    {
+      "id": "orig.MAT.13.50",
+      "verseNumber": 50,
+      "text": "καὶ βαλοῦσιν αὐτοὺς εἰς τὴν κάμινον τοῦ πυρός· ἐκεῖ ἔσται ὁ κλαυθμὸς καὶ ὁ βρυγμὸς τῶν ὀδόντων. kai balousin autous eis tēn kaminon tou pyros· ekei estai ho klauthmos kai ho brygmos tōn odontōn. Lematy: καί, βάλλω, αὐτός, εἰς, ὁ, κάμινος, ὁ, πῦρ, ἐκεῖ, εἰμί, ὁ, κλαυθμός, καί, ὁ, βρυγμός, ὁ, ὀδούς."
+    },
+    {
+      "id": "orig.MAT.13.51",
+      "verseNumber": 51,
+      "text": "⸀Συνήκατε ταῦτα πάντα; λέγουσιν αὐτῷ· ⸀Ναί. synēkate tauta panta; legousin autō· nai. Lematy: συνίημι, οὗτος, πᾶς, λέγω, αὐτός, ναί."
+    },
+    {
+      "id": "orig.MAT.13.52",
+      "verseNumber": 52,
+      "text": "ὁ δὲ εἶπεν αὐτοῖς· Διὰ τοῦτο πᾶς γραμματεὺς μαθητευθεὶς ⸂τῇ βασιλείᾳ⸃ τῶν οὐρανῶν ὅμοιός ἐστιν ἀνθρώπῳ οἰκοδεσπότῃ ὅστις ἐκβάλλει ἐκ τοῦ θησαυροῦ αὐτοῦ καινὰ καὶ παλαιά. ho de eipen autois· dia touto pas grammateus mathēteutheis tē basileia tōn ouranōn homoios estin anthrōpō oikodespotē hostis ekballei ek tou thēsaurou autou kaina kai palaia. Lematy: ὁ, δέ, λέγω, αὐτός, διά, οὗτος, πᾶς, γραμματεύς, μαθητεύω, ὁ, βασιλεία, ὁ, οὐρανός, ὅμοιος, εἰμί, ἄνθρωπος, οἰκοδεσπότης, ὅστις, ἐκβάλλω, ἐκ, ὁ, θησαυρός, αὐτός, καινός, καί, παλαιός."
+    },
+    {
+      "id": "orig.MAT.13.53",
+      "verseNumber": 53,
+      "text": "καὶ ἐγένετο ὅτε ἐτέλεσεν ὁ Ἰησοῦς τὰς παραβολὰς ταύτας, μετῆρεν ἐκεῖθεν. kai egeneto hote etelesen ho iēsous tas parabolas tautas, metēren ekeithen. Lematy: καί, γίνομαι, ὅτε, τελέω, ὁ, Ἰησοῦς, ὁ, παραβολή, οὗτος, μεταίρω, ἐκεῖθεν."
+    },
+    {
+      "id": "orig.MAT.13.54",
+      "verseNumber": 54,
+      "text": "καὶ ἐλθὼν εἰς τὴν πατρίδα αὐτοῦ ἐδίδασκεν αὐτοὺς ἐν τῇ συναγωγῇ αὐτῶν, ὥστε ἐκπλήσσεσθαι αὐτοὺς καὶ λέγειν· Πόθεν τούτῳ ἡ σοφία αὕτη καὶ αἱ δυνάμεις; kai elthōn eis tēn patrida autou edidasken autous en tē synagōgē autōn, hōste ekplēssesthai autous kai legein· pothen toutō hē sophia hautē kai hai dynameis; Lematy: καί, ἔρχομαι, εἰς, ὁ, πατρίς, αὐτός, διδάσκω, αὐτός, ἐν, ὁ, συναγωγή, αὐτός, ὥστε, ἐκπλήσσομαι, αὐτός, καί, λέγω, πόθεν, οὗτος, ὁ, σοφία, οὗτος, καί, ὁ, δύναμις."
+    },
+    {
+      "id": "orig.MAT.13.55",
+      "verseNumber": 55,
+      "text": "οὐχ οὗτός ἐστιν ὁ τοῦ τέκτονος υἱός; ⸀οὐχ ἡ μήτηρ αὐτοῦ λέγεται Μαριὰμ καὶ οἱ ἀδελφοὶ αὐτοῦ Ἰάκωβος καὶ ⸀Ἰωσὴφ καὶ Σίμων καὶ Ἰούδας; ouch houtos estin ho tou tektonos hyios; ouch hē mētēr autou legetai mariam kai hoi adelphoi autou iakōbos kai iōsēph kai simōn kai ioudas; Lematy: οὐ, οὗτος, εἰμί, ὁ, ὁ, τέκτων, υἱός, οὐ, ὁ, μήτηρ, αὐτός, λέγω, Μαριάμ, καί, ὁ, ἀδελφός, αὐτός, Ἰάκωβος, καί, Ἰωσήφ, καί, Σίμων, καί, Ἰούδας."
+    },
+    {
+      "id": "orig.MAT.13.56",
+      "verseNumber": 56,
+      "text": "καὶ αἱ ἀδελφαὶ αὐτοῦ οὐχὶ πᾶσαι πρὸς ἡμᾶς εἰσιν; πόθεν οὖν τούτῳ ταῦτα πάντα; kai hai adelphai autou ouchi pasai pros hēmas eisin; pothen oun toutō tauta panta; Lematy: καί, ὁ, ἀδελφή, αὐτός, οὐχί, πᾶς, πρός, ἐγώ, εἰμί, πόθεν, οὖν, οὗτος, οὗτος, πᾶς."
+    },
+    {
+      "id": "orig.MAT.13.57",
+      "verseNumber": 57,
+      "text": "καὶ ἐσκανδαλίζοντο ἐν αὐτῷ. ὁ δὲ Ἰησοῦς εἶπεν αὐτοῖς· Οὐκ ἔστιν προφήτης ἄτιμος εἰ μὴ ἐν τῇ ⸀πατρίδι καὶ ἐν τῇ οἰκίᾳ αὐτοῦ. kai eskandalizonto en autō. ho de iēsous eipen autois· ouk estin prophētēs atimos ei mē en tē patridi kai en tē oikia autou. Lematy: καί, σκανδαλίζω, ἐν, αὐτός, ὁ, δέ, Ἰησοῦς, λέγω, αὐτός, οὐ, εἰμί, προφήτης, ἄτιμος, εἰ, μή, ἐν, ὁ, πατρίς, καί, ἐν, ὁ, οἰκία, αὐτός."
+    },
+    {
+      "id": "orig.MAT.13.58",
+      "verseNumber": 58,
+      "text": "καὶ οὐκ ἐποίησεν ἐκεῖ δυνάμεις πολλὰς διὰ τὴν ἀπιστίαν αὐτῶν. kai ouk epoiēsen ekei dynameis pollas dia tēn apistian autōn. Lematy: καί, οὐ, ποιέω, ἐκεῖ, δύναμις, πολύς, διά, ὁ, ἀπιστία, αὐτός."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.MAT.13.1",
+      "title": "Warstwa Głębia",
+      "text": "Przypowieść (παραβολή) — obraz postawiony obok prawdy; Jezus mówi tłumom w przypowieściach, uczniom wyjaśnia. Tajemnice królestwa (μυστήρια) — dane uczniom; szczęśliwe oczy i uszy wracają do μακάριοι z rozdziału jedenastego. Chwast (ζιζάνια) — roślina podobna do pszenicy; gospodarz zabrania przedwczesnego wyrywania, sąd należy do żniwa i aniołów, nie do sług. Skarb i perła — radość sprzedawania wszystkiego; królestwo warte jest wszystkiego, bez dopisywania ceny łaski. Uczeń królestwa — γραμματεὺς μαθητευθείς: uczony, który sam stał się uczniem, wydobywa nowe i stare. Ojczyzna — znajomość rodziny Jezusa staje się zgorszeniem; niewiara ogranicza mocne czyny w narracji Mateusza, bez wyjaśniania tego doktrynalnie. Karty decyzji ζιζάνια (werset dwudziesty piąty). A) „chwast” w brzmieniu przyjętym w Przekładzie (rekomenduję; zrozumiałe) czy B) „kąkol” (konkretna roślina, utrwalona w polskich przekładach)? Status: YELLOW. σάτα τρία (werset trzydziesty trzeci). A) „trzy miary mąki” (rekomenduję; liczby słownie, miara bez przeliczenia) czy B) „trzy sata mąki” z objaśnieniem w Głębi (wierniej formie)? Status: YELLOW. μαθητευθείς τῇ βασιλείᾳ (werset pięćdziesiąty drugi). A) „który stał się uczniem królestwa niebios” (rekomenduję) czy B) „pouczony o królestwie niebios” (słabiej oddaje stawanie się uczniem)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli SBLGNT/MorphGNT, lokalny plik źródłowy 61-Mt-morphgnt.txt — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety greckie: 58; wersety Przekładu: 58; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.MAT.13.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Siewca sieje wszędzie, gospodarz czeka do żniwa, kobieta ukrywa zaczyn, kupiec sprzedaje wszystko dla jednej perły. Królestwo rośnie cicho, a sąd należy do Boga, nie do gorliwych sług. Pytania: Jaką glebą jestem dla słowa? Czy wyrywam chwast w innych, zamiast rosnąć jako pszenica? Co jest moją perłą, dla której warto sprzedać wszystko? Gest na dziś: przyjmij jedno słowo Jezusa głęboko, z korzeniem — zapisz je i wróć do niego wieczorem. Modlitwa: Panie, uczyń moje serce dobrą ziemią. Daj mi szczęśliwe oczy i uszy, abym słuchał i rozumiał, i owocował. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

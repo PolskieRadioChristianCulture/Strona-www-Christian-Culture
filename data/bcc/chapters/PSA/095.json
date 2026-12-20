@@ -1,0 +1,196 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 95",
+  "chapter": 95,
+  "chapterTitle": "Księga Psalmów — Rozdział 95",
+  "expectedVerseCount": 11,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/95/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Chodźcie, śpiewajmy PANU",
+      "startVerse": 1,
+      "endVerse": 11
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.95.1",
+      "number": 1,
+      "text": "Chodźcie, śpiewajmy radośnie PANU, wznośmy okrzyk Skale naszego zbawienia.",
+      "sourceRefs": [
+        "orig.PSA.95.1"
+      ]
+    },
+    {
+      "id": "PSA.95.2",
+      "number": 2,
+      "text": "Stańmy przed Jego obliczem z dziękczynieniem, w psalmach wznośmy Mu okrzyk.",
+      "sourceRefs": [
+        "orig.PSA.95.2"
+      ]
+    },
+    {
+      "id": "PSA.95.3",
+      "number": 3,
+      "text": "Bo wielkim Bogiem jest PAN i wielkim Królem nad wszystkich bogów.",
+      "sourceRefs": [
+        "orig.PSA.95.3"
+      ]
+    },
+    {
+      "id": "PSA.95.4",
+      "number": 4,
+      "text": "W Jego ręku są głębie ziemi i szczyty gór są Jego.",
+      "sourceRefs": [
+        "orig.PSA.95.4"
+      ]
+    },
+    {
+      "id": "PSA.95.5",
+      "number": 5,
+      "text": "Jego jest morze i On je uczynił, a ląd ukształtowały Jego ręce.",
+      "sourceRefs": [
+        "orig.PSA.95.5"
+      ]
+    },
+    {
+      "id": "PSA.95.6",
+      "number": 6,
+      "text": "Chodźcie, pokłońmy się i padnijmy, klęknijmy przed PANEM, naszym Stwórcą.",
+      "sourceRefs": [
+        "orig.PSA.95.6"
+      ]
+    },
+    {
+      "id": "PSA.95.7",
+      "number": 7,
+      "text": "Bo On jest naszym Bogiem, a my ludem Jego pastwiska i trzodą Jego ręki. Dziś, jeśli Jego głos usłyszycie,",
+      "sourceRefs": [
+        "orig.PSA.95.7"
+      ]
+    },
+    {
+      "id": "PSA.95.8",
+      "number": 8,
+      "text": "nie zatwardzajcie waszych serc jak w Meribie, jak w dniu Massy na pustyni,",
+      "sourceRefs": [
+        "orig.PSA.95.8"
+      ]
+    },
+    {
+      "id": "PSA.95.9",
+      "number": 9,
+      "text": "gdzie kusili Mnie wasi ojcowie, wystawiali Mnie na próbę, choć widzieli Moje dzieło.",
+      "sourceRefs": [
+        "orig.PSA.95.9"
+      ]
+    },
+    {
+      "id": "PSA.95.10",
+      "number": 10,
+      "text": "Czterdzieści lat brzydziłem się tym pokoleniem i rzekłem: „Lud błądzący sercem są oni i nie poznali Moich dróg”.",
+      "sourceRefs": [
+        "orig.PSA.95.10"
+      ]
+    },
+    {
+      "id": "PSA.95.11",
+      "number": 11,
+      "text": "Dlatego przysiągłem w Moim gniewie: „Nie wejdą do Mojego odpoczynku”.",
+      "sourceRefs": [
+        "orig.PSA.95.11"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.95.1",
+      "verseNumber": 1,
+      "text": "לְכוּ נְרַנְּנָה לַיהוָה נָרִיעָה לְצוּר יִשְׁעֵנוּ ləḵû nərannənâ laYHWH, nārî‘â ləṣûr yiš‘ēnû. Lematy: לְכוּ (3212); נְרַנְּנָה (7442); לַיהוָה (3068, „PAN (JHWH)”); נָרִיעָה (7321); לְצוּר (6697); יִשְׁעֵנוּ (3468)."
+    },
+    {
+      "id": "orig.PSA.95.2",
+      "verseNumber": 2,
+      "text": "נְקַדְּמָה פָנָיו בְּתוֹדָה בִּזְמִרוֹת נָרִיעַ לוֹ nəqaddəmâ p̄ānāyw bəṯôḏâ, bizmîrôṯ nārîa‘ lô. Lematy: נְקַדְּמָה (6923); פָנָיו (6440, „oblicze”); בְּתוֹדָה (8426); בִּזְמִרוֹת (2158); נָרִיעַ (7321)."
+    },
+    {
+      "id": "orig.PSA.95.3",
+      "verseNumber": 3,
+      "text": "כִּי אֵל גָּדוֹל יְהוָה וּמֶלֶךְ גָּדוֹל עַל־ כָּל־ אֱלֹהִים kî ’Ēl gāḏôl YHWH, ûmeleḵ gāḏôl ‘al-kol-’ĕlōhîm. Lematy: כִּי (3588, „bo/gdy”); אֵל (410, „Bóg”); גָּדוֹל (1419); יְהוָה (3068, „PAN (JHWH)”); וּמֶלֶךְ (4428, „król”); גָּדוֹל (1419); עַל (5921, „na/przeciw”); כָּל (3605, „wszystko/cały”); אֱלֹהִים (430, „Bóg”)."
+    },
+    {
+      "id": "orig.PSA.95.4",
+      "verseNumber": 4,
+      "text": "אֲשֶׁר בְּיָדוֹ מֶחְקְרֵי־ אָרֶץ וְתוֹעֲפוֹת הָרִים לוֹ ’ăšer bəyāḏô meḥqərê-’āreṣ, wəṯô‘ăp̄ôṯ hārîm lô. Lematy: אֲשֶׁר (834, „który”); בְּיָדוֹ (3027, „ręka”); מֶחְקְרֵי (4278); אָרֶץ (776, „ziemia”); וְתוֹעֲפוֹת (8443); הָרִים (2022, „góra”)."
+    },
+    {
+      "id": "orig.PSA.95.5",
+      "verseNumber": 5,
+      "text": "אֲשֶׁר־ לוֹ הַיָּם וְהוּא עָשָׂהוּ וְיַבֶּשֶׁת יָדָיו יָצָרוּ ’ăšer-lô hayyām wəhû’ ‘āśāhû, wəyabbēšeṯ yāḏāyw yāṣārû. Lematy: אֲשֶׁר (834, „który”); הַיָּם (3220, „morze”); וְהוּא (1931); עָשָׂהוּ (6213); וְיַבֶּשֶׁת (3006); יָדָיו (3027, „ręka”); יָצָרוּ (3335)."
+    },
+    {
+      "id": "orig.PSA.95.6",
+      "verseNumber": 6,
+      "text": "בֹּאוּ נִשְׁתַּחֲוֶה וְנִכְרָעָה נִבְרְכָה לִפְנֵי־ יְהוָה עֹשֵׂנוּ bō’û ništaḥăweh wəniḵrā‘â, niḇrəḵâ lip̄nê-YHWH ‘ōśēnû. Lematy: בֹּאוּ (935); נִשְׁתַּחֲוֶה (7812, „kłaniać się”); וְנִכְרָעָה (3766); נִבְרְכָה (1288, „błogosławić”); לִפְנֵי (6440, „oblicze”); יְהוָה (3068, „PAN (JHWH)”); עֹשֵׂנוּ (6213)."
+    },
+    {
+      "id": "orig.PSA.95.7",
+      "verseNumber": 7,
+      "text": "כִּי הוּא אֱלֹהֵינוּ וַאֲנַחְנוּ עַם מַרְעִיתוֹ וְצֹאן יָדוֹ הַיּוֹם אִם־ בְּקֹלוֹ תִשְׁמָעוּ kî hû’ ’ĕlōhênû, wa’ănaḥnû ‘am mar‘îṯô wəṣō’n yāḏô; hayyôm ’im-bəqōlô tišmā‘û. Lematy: כִּי (3588, „bo/gdy”); הוּא (1931); אֱלֹהֵינוּ (430, „Bóg”); וַאֲנַחְנוּ (587); עַם (5971, „lud”); מַרְעִיתוֹ (4830); וְצֹאן (6629); יָדוֹ (3027, „ręka”); הַיּוֹם (3117, „dzień”); אִם (518); בְּקֹלוֹ (6963); תִשְׁמָעוּ (8085, „słuchać”)."
+    },
+    {
+      "id": "orig.PSA.95.8",
+      "verseNumber": 8,
+      "text": "אַל־ תַּקְשׁוּ לְבַבְכֶם כִּמְרִיבָה כְּיוֹם מַסָּה בַּמִּדְבָּר ’al-taqšû ləḇaḇəḵem kimrîḇâ, kəyôm massâ bammidbār. Lematy: אַל (408); תַּקְשׁוּ (7185); לְבַבְכֶם (3824, „serce”); כִּמְרִיבָה (4808); כְּיוֹם (3117, „dzień”); מַסָּה (4531); בַּמִּדְבָּר (4057)."
+    },
+    {
+      "id": "orig.PSA.95.9",
+      "verseNumber": 9,
+      "text": "אֲשֶׁר נִסּוּנִי אֲבוֹתֵיכֶם בְּחָנוּנִי גַּם־ רָאוּ פָעֳלִי ’ăšer nissûnî ’ăḇôṯêḵem, bəḥānûnî gam-rā’û p̄ā‘ŏlî. Lematy: אֲשֶׁר (834, „który”); נִסּוּנִי (5254); אֲבוֹתֵיכֶם (1); בְּחָנוּנִי (974); גַּם (1571); רָאוּ (7200, „widzieć”); פָעֳלִי (6467)."
+    },
+    {
+      "id": "orig.PSA.95.10",
+      "verseNumber": 10,
+      "text": "אַרְבָּעִים שָׁנָה אָקוּט בְּדוֹר וָאֹמַר עַם תֹּעֵי לֵבָב הֵם וְהֵם לֹא־ יָדְעוּ דְרָכָי ’arbā‘îm šānâ ’āqûṭ bədôr, wā’ōmar: ‘am tō‘ê lēḇāḇ hēm, wəhēm lō’-yāḏə‘û dərāḵāy. Lematy: אַרְבָּעִים (705); שָׁנָה (8141); אָקוּט (6962); בְּדוֹר (1755); וָאֹמַר (559); עַם (5971, „lud”); תֹּעֵי (8582); לֵבָב (3824, „serce”); הֵם (1992); וְהֵם (1992); לֹא (3808, „nie”); יָדְעוּ (3045, „wiedzieć/poznać”); דְרָכָי (1870)."
+    },
+    {
+      "id": "orig.PSA.95.11",
+      "verseNumber": 11,
+      "text": "אֲשֶׁר־ נִשְׁבַּעְתִּי בְאַפִּי אִם־ יְבֹאוּן אֶל־ מְנוּחָתִי ’ăšer nišba‘tî ḇə’appî: ’im-yəḇō’ûn ’el-mənûḥāṯî. Lematy: אֲשֶׁר (834, „który”); נִשְׁבַּעְתִּי (7650); בְאַפִּי (639); אִם (518); יְבֹאוּן (935); אֶל (413, „do”); מְנוּחָתִי (4496)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.95.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: hymn wejścia połączony z prorockim ostrzeżeniem; uwielbienie przechodzi w słuchanie „dziś”. Łuk psalmu: śpiewajmy Skale zbawienia → wielki Król nad bogami → głębie i szczyty, morze i ląd Jego → pokłońmy się Stwórcy → lud pastwiska i trzoda ręki → dziś usłyszcie głos → nie zatwardzajcie serc jak w Meribie → przysięga o odpoczynku. Meriba i Massa: nazwy miejsc zachowane jako nazwy własne; psalm przywołuje kuszenie na pustyni, nie wyjaśniając go na nowo. „Dziś” stoi na granicy hymnu i ostrzeżenia: uwielbienie bez posłuszeństwa serce zatwardza. Karty decyzji צוּר יִשְׁעֵנוּ (werset pierwszy). A) „Skale naszego zbawienia” (rekomenduję; zachowuje obraz skały) czy B) „Opoce naszego zbawienia” (bardziej archaicznie)? Status: YELLOW. מְרִיבָה i מַסָּה (werset ósmy). A) nazwy własne „Meriba” i „Massa” bez tłumaczenia w Przekładzie (rekomenduję; objaśnienie w Głębi) czy B) tłumaczenie znaczeń nazw w tekście (czytelniej, lecz zaciera nazwy miejsc)? Status: YELLOW. אִם־יְבֹאוּן (werset jedenasty). A) „Nie wejdą do Mojego odpoczynku” (rekomenduję; przysięga w formie zaprzeczenia) czy B) dosłowne „Jeśli wejdą…” z dopowiedzeniem w Głębi (wierniej formie, mniej zrozumiale)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 11; wersety Przekładu: 11; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.95.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm zaczyna się śpiewem, a kończy decyzją serca: dziś usłyszeć głos Pasterza. Pytania: Czy moje uwielbienie kończy się na śpiewie, czy prowadzi do słuchania? Gdzie zatwardzam serce mimo widzianych dzieł Boga? Gest na dziś: po modlitwie uwielbienia zapisz jedno zdanie, które dziś usłyszałeś od Boga, i wykonaj je. Modlitwa: PANIE, Skale naszego zbawienia, kłaniam się Tobie, mojemu Stwórcy. Dziś chcę usłyszeć Twój głos i nie zatwardzać serca. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

@@ -1,0 +1,183 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 111",
+  "chapter": 111,
+  "chapterTitle": "Księga Psalmów — Rozdział 111",
+  "expectedVerseCount": 10,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/111/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Będę dziękował PANU z całego serca",
+      "startVerse": 1,
+      "endVerse": 10
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.111.1",
+      "number": 1,
+      "text": "Alleluja! Będę dziękował PANU z całego serca w radzie prawych i w zgromadzeniu.",
+      "sourceRefs": [
+        "orig.PSA.111.1"
+      ]
+    },
+    {
+      "id": "PSA.111.2",
+      "number": 2,
+      "text": "Wielkie są dzieła PANA, rozważane przez wszystkich, którzy się nimi radują.",
+      "sourceRefs": [
+        "orig.PSA.111.2"
+      ]
+    },
+    {
+      "id": "PSA.111.3",
+      "number": 3,
+      "text": "Majestat i chwała jest Jego dziełem, Jego sprawiedliwość trwa na wieki.",
+      "sourceRefs": [
+        "orig.PSA.111.3"
+      ]
+    },
+    {
+      "id": "PSA.111.4",
+      "number": 4,
+      "text": "Uczynił pamiątkę swoich cudów; łaskawy i miłosierny jest PAN.",
+      "sourceRefs": [
+        "orig.PSA.111.4"
+      ]
+    },
+    {
+      "id": "PSA.111.5",
+      "number": 5,
+      "text": "Dał pokarm tym, którzy się Go boją, pamięta na wieki o swoim przymierzu.",
+      "sourceRefs": [
+        "orig.PSA.111.5"
+      ]
+    },
+    {
+      "id": "PSA.111.6",
+      "number": 6,
+      "text": "Objawił swojemu ludowi moc swoich dzieł, aby dać im dziedzictwo narodów.",
+      "sourceRefs": [
+        "orig.PSA.111.6"
+      ]
+    },
+    {
+      "id": "PSA.111.7",
+      "number": 7,
+      "text": "Dzieła Jego rąk to prawda i sprawiedliwość, wiarygodne są wszystkie Jego nakazy,",
+      "sourceRefs": [
+        "orig.PSA.111.7"
+      ]
+    },
+    {
+      "id": "PSA.111.8",
+      "number": 8,
+      "text": "utwierdzone na wieki wieków, uczynione w prawdzie i prawości.",
+      "sourceRefs": [
+        "orig.PSA.111.8"
+      ]
+    },
+    {
+      "id": "PSA.111.9",
+      "number": 9,
+      "text": "Posłał odkupienie swojemu ludowi, ustanowił na wieki swoje przymierze; święte i straszne jest Jego imię.",
+      "sourceRefs": [
+        "orig.PSA.111.9"
+      ]
+    },
+    {
+      "id": "PSA.111.10",
+      "number": 10,
+      "text": "Początkiem mądrości jest bojaźń PANA; dobry rozum mają wszyscy, którzy ją pełnią. Jego chwała trwa na wieki.",
+      "sourceRefs": [
+        "orig.PSA.111.10"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.111.1",
+      "verseNumber": 1,
+      "text": "הַלְלוּ יָהּ אוֹדֶה יְהוָה בְּכָל לֵבָב בְּסוֹד יְשָׁרִים וְעֵדָֽה ׃ haləlû yāh ’ôḏe YHWH bəḵāl lēḇāḇ bəsôḏ yəšārim wə‘ēḏā. Lematy: הַלְלוּ (1984, „chwalić”); יָהּ (3050); אוֹדֶה (3034, „dziękować”); יְהוָה (3068, „PAN (JHWH)”); בְּכָל (3605, „wszystko/cały”); לֵבָב (3824, „serce”); בְּסוֹד (5475); יְשָׁרִים (3477, „prawy/prosty”); וְעֵדָֽה (5712)."
+    },
+    {
+      "id": "orig.PSA.111.2",
+      "verseNumber": 2,
+      "text": "גְּדֹלִים מַעֲשֵׂי יְהוָה דְּרוּשִׁים לְכָל חֶפְצֵיהֶֽם ׃ gəḏōlim ma‘ăśē YHWH dərûšim ləḵāl ḥep̄əṣēhem. Lematy: גְּדֹלִים (1419); מַעֲשֵׂי (4639); יְהוָה (3068, „PAN (JHWH)”); דְּרוּשִׁים (1875, „szukać”); לְכָל (3605, „wszystko/cały”); חֶפְצֵיהֶֽם (2656)."
+    },
+    {
+      "id": "orig.PSA.111.3",
+      "verseNumber": 3,
+      "text": "הוֹד וְהָדָר פָּֽעֳלוֹ וְצִדְקָתוֹ עֹמֶדֶת לָעַֽד ׃ hôḏ wəhāḏār pā‘ŏlô wəṣiḏəqāṯô ‘ōmeḏeṯ lā‘aḏ. Lematy: הוֹד (1935); וְהָדָר (1926); פָּֽעֳלוֹ (6467); וְצִדְקָתוֹ (6666, „sprawiedliwość”); עֹמֶדֶת (5975); לָעַֽד (5703)."
+    },
+    {
+      "id": "orig.PSA.111.4",
+      "verseNumber": 4,
+      "text": "זֵכֶר עָשָׂה לְנִפְלְאֹתָיו חַנּוּן וְרַחוּם יְהוָֽה ׃ zēḵer ‘āśā lənip̄əl’ōṯāyw ḥanûn wəraḥûm YHWH. Lematy: זֵכֶר (2143); עָשָׂה (6213, „czynić”); לְנִפְלְאֹתָיו (6381); חַנּוּן (2587, „łaskawy”); וְרַחוּם (7349, „miłosierny”); יְהוָֽה (3068, „PAN (JHWH)”)."
+    },
+    {
+      "id": "orig.PSA.111.5",
+      "verseNumber": 5,
+      "text": "טֶרֶף נָתַן לִֽירֵאָיו יִזְכֹּר לְעוֹלָם בְּרִיתֽוֹ ׃ ṭerep̄ nāṯan lirē’āyw yizəkōr lə‘ôlām bəriṯô. Lematy: טֶרֶף (2964); נָתַן (5414, „dać”); לִֽירֵאָיו (3373, „bojący się”); יִזְכֹּר (2142, „pamiętać”); לְעוֹלָם (5769, „wiek/na wieki”); בְּרִיתֽוֹ (1285, „przymierze”)."
+    },
+    {
+      "id": "orig.PSA.111.6",
+      "verseNumber": 6,
+      "text": "כֹּחַ מַעֲשָׂיו הִגִּיד לְעַמּוֹ לָתֵת לָהֶם נַחֲלַת גּוֹיִֽם ׃ kōaḥ ma‘ăśāyw higiḏ lə‘amô lāṯēṯ lāhem naḥălaṯ gôyim. Lematy: כֹּחַ (3581); מַעֲשָׂיו (4639); הִגִּיד (5046, „ogłosić”); לְעַמּוֹ (5971, „lud”); לָתֵת (5414, „dać”); נַחֲלַת (5159); גּוֹיִֽם (1471, „naród”)."
+    },
+    {
+      "id": "orig.PSA.111.7",
+      "verseNumber": 7,
+      "text": "מַעֲשֵׂי יָדָיו אֱמֶת וּמִשְׁפָּט נֶאֱמָנִים כָּל פִּקּוּדָֽיו ׃ ma‘ăśē yāḏāyw ’ĕmeṯ ûmišəpāṭ ne’ĕmānim kāl piqûḏāyw. Lematy: מַעֲשֵׂי (4639); יָדָיו (3027, „ręka”); אֱמֶת (571); וּמִשְׁפָּט (4941, „prawo/sąd”); נֶאֱמָנִים (539); כָּל (3605, „wszystko/cały”); פִּקּוּדָֽיו (6490, „nakaz”)."
+    },
+    {
+      "id": "orig.PSA.111.8",
+      "verseNumber": 8,
+      "text": "סְמוּכִים לָעַד לְעוֹלָם עֲשׂוּיִם בֶּאֱמֶת וְיָשָֽׁר ׃ səmûḵim lā‘aḏ lə‘ôlām ‘ăśûyim be’ĕmeṯ wəyāšār. Lematy: סְמוּכִים (5564); לָעַד (5703); לְעוֹלָם (5769, „wiek/na wieki”); עֲשׂוּיִם (6213, „czynić”); בֶּאֱמֶת (571); וְיָשָֽׁר (3477, „prawy/prosty”)."
+    },
+    {
+      "id": "orig.PSA.111.9",
+      "verseNumber": 9,
+      "text": "פְּדוּת שָׁלַח לְעַמּוֹ צִוָּֽה לְעוֹלָם בְּרִיתוֹ קָדוֹשׁ וְנוֹרָא שְׁמֽוֹ ׃ pəḏûṯ šālaḥ lə‘amô ṣiwā lə‘ôlām bəriṯô qāḏôš wənôrā’ šəmô. Lematy: פְּדוּת (6304); שָׁלַח (7971); לְעַמּוֹ (5971, „lud”); צִוָּֽה (6680); לְעוֹלָם (5769, „wiek/na wieki”); בְּרִיתוֹ (1285, „przymierze”); קָדוֹשׁ (6918); וְנוֹרָא (3372, „bać się”); שְׁמֽוֹ (8034, „imię”)."
+    },
+    {
+      "id": "orig.PSA.111.10",
+      "verseNumber": 10,
+      "text": "רֵאשִׁית חָכְמָה יִרְאַת יְהוָה שֵׂכֶל טוֹב לְכָל עֹשֵׂיהֶם תְּהִלָּתוֹ עֹמֶדֶת לָעַֽד ׃ rē’šiṯ ḥāḵəmā yir’aṯ YHWH śēḵel ṭôḇ ləḵāl ‘ōśēhem təhilāṯô ‘ōmeḏeṯ lā‘aḏ. Lematy: רֵאשִׁית (7225); חָכְמָה (2451, „mądrość”); יִרְאַת (3374); יְהוָה (3068, „PAN (JHWH)”); שֵׂכֶל (7922); טוֹב (2896, „dobry”); לְכָל (3605, „wszystko/cały”); עֹשֵׂיהֶם (6213, „czynić”); תְּהִלָּתוֹ (8416); עֹמֶדֶת (5975); לָעַֽד (5703)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.111.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: psalm alfabetyczny i dziękczynny, bliźniaczy wobec następnego: ten mówi o dziełach PANA, następny o człowieku, który się Go boi. Kolejne wersety zaczynają się kolejnymi literami alfabetu hebrajskiego. Łuk psalmu: Alleluja, dziękczynienie z całego serca w zgromadzeniu → wielkie dzieła rozważane z radością → majestat, chwała i sprawiedliwość na wieki → pamiątka cudów, łaskawy i miłosierny → pokarm bojącym się Go i pamięć przymierza → moc dzieł i dziedzictwo narodów → dzieła rąk: prawda i sprawiedliwość → nakazy utwierdzone na wieki → odkupienie, przymierze, święte i straszne imię → początek mądrości: bojaźń PANA. חֶסֶד w tym psalmie nie występuje; dobroć Boga jest nazwana łaskawością, miłosierdziem, pamięcią przymierza i posłanym odkupieniem. Dziękczynienie jest wspólnotowe: „z całego serca” i zarazem „w radzie prawych i w zgromadzeniu” — serce i zgromadzenie nie są przeciwstawione. Nakazy PANA są wiarygodne i utwierdzone na wieki wieków, uczynione w prawdzie i prawości — podobnie jak dzieła Jego rąk. Mądrość zaczyna się od bojaźni PANA, a dobry rozum mają ci, którzy ją pełnią, nie tylko znają. Karty decyzji דְּרוּשִׁים לְכָל חֶפְצֵיהֶם (werset drugi). A) „rozważane przez wszystkich, którzy się nimi radują” w brzmieniu przyjętym w Przekładzie (rekomenduję; dzieła jako przedmiot rozważania) czy B) „poszukiwane przez wszystkich, którzy ich pragną” (bliżej rdzenia szukania)? Status: YELLOW. שֵׂכֶל טוֹב לְכָל עֹשֵׂיהֶם (werset dziesiąty). A) „dobry rozum mają wszyscy, którzy ją pełnią” (rekomenduję; pełnienie bojaźni i nakazów) czy B) „dobry rozum mają wszyscy, którzy je czynią” (dosłowniej wobec zaimka)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 10; wersety Przekładu: 10; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.111.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy dziękczynienia z całego serca w zgromadzeniu prawych oraz mądrości, która zaczyna się od bojaźni PANA i pełnienia Jego nakazów. Pytania: Czy dziękuję PANU z całego serca, czy połowicznie? Czy rozważam Jego wielkie dzieła z radością? Czy bojaźń PANA jest początkiem mojej mądrości? Gest na dziś: podziękuj PANU głośno w gronie bliskich za jedno Jego wielkie dzieło. Modlitwa: Alleluja! Dziękuję Ci, PANIE, z całego serca. Wielkie są Twoje dzieła, łaskawy i miłosierny jesteś. Początkiem mądrości jest bojaźń przed Tobą — naucz mnie jej. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 128",
+  "chapter": 128,
+  "chapterTitle": "Księga Psalmów — Rozdział 128",
+  "expectedVerseCount": 6,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/128/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Pieśń wstępowań."
+  },
+  "pericopes": [
+    {
+      "title": "Szczęśliwy każdy, kto boi się PANA",
+      "startVerse": 1,
+      "endVerse": 6
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.128.1",
+      "number": 1,
+      "text": "Szczęśliwy każdy, kto boi się PANA, kto chodzi Jego drogami.",
+      "sourceRefs": [
+        "orig.PSA.128.1"
+      ]
+    },
+    {
+      "id": "PSA.128.2",
+      "number": 2,
+      "text": "Będziesz jadł z pracy twoich rąk; szczęśliwy jesteś i dobrze ci będzie.",
+      "sourceRefs": [
+        "orig.PSA.128.2"
+      ]
+    },
+    {
+      "id": "PSA.128.3",
+      "number": 3,
+      "text": "Twoja żona jak owocna winorośl wewnątrz twojego domu; twoi synowie jak sadzonki oliwne wokół twojego stołu.",
+      "sourceRefs": [
+        "orig.PSA.128.3"
+      ]
+    },
+    {
+      "id": "PSA.128.4",
+      "number": 4,
+      "text": "Oto tak będzie błogosławiony mąż, który boi się PANA.",
+      "sourceRefs": [
+        "orig.PSA.128.4"
+      ]
+    },
+    {
+      "id": "PSA.128.5",
+      "number": 5,
+      "text": "Niech PAN błogosławi cię z Syjonu, abyś oglądał dobro Jerozolimy przez wszystkie dni twojego życia",
+      "sourceRefs": [
+        "orig.PSA.128.5"
+      ]
+    },
+    {
+      "id": "PSA.128.6",
+      "number": 6,
+      "text": "i oglądał synów swoich synów. Pokój nad Izraelem!",
+      "sourceRefs": [
+        "orig.PSA.128.6"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.128.1",
+      "verseNumber": 1,
+      "text": "שִׁיר הַֽמַּעֲלוֹת אַשְׁרֵי כָּל יְרֵא יְהוָה הַהֹלֵךְ בִּדְרָכָֽיו ׃ šîr hamma‘ălôṯ. ’ašrê kol-yərē’ YHWH, hahōlēḵ biḏrāḵāyw. Lematy: שִׁיר (7892, „pieśń”); הַֽמַּעֲלוֹת (4609, „wstępowanie/stopień”); אַשְׁרֵי (835, „szczęśliwy”); כָּל (3605, „wszystko/cały”); יְרֵא (3373, „bojaźń/bac się”); יְהוָה (3068, „PAN (JHWH)”); הַהֹלֵךְ (1980); בִּדְרָכָֽיו (1870, „droga”)."
+    },
+    {
+      "id": "orig.PSA.128.2",
+      "verseNumber": 2,
+      "text": "יְגִיעַ כַּפֶּיךָ כִּי תֹאכֵל אַשְׁרֶיךָ וְטוֹב לָֽךְ ׃ yəḡîa‘ kappêḵā kî ṯō’ḵēl; ’ašrêḵā wəṭôḇ lāḵ. Lematy: יְגִיעַ (3018, „praca/trud”); כַּפֶּיךָ (3709, „dłoń”); כִּי (3588, „bo/gdy”); תֹאכֵל (398); אַשְׁרֶיךָ (835, „szczęśliwy”); וְטוֹב (2896, „dobry”)."
+    },
+    {
+      "id": "orig.PSA.128.3",
+      "verseNumber": 3,
+      "text": "אֶשְׁתְּךָ כְּגֶפֶן פֹּרִיָּה בְּיַרְכְּתֵי בֵיתֶךָ בָּנֶיךָ כִּשְׁתִלֵי זֵיתִים סָבִיב לְשֻׁלְחָנֶֽךָ ׃ ’eštəḵā kəḡepen pōriyyâ bəyarḵəṯê ḇêṯeḵā; bānêḵā kišṯîlê zêṯîm sāḇîḇ ləšulḥāneḵā. Lematy: אֶשְׁתְּךָ (802, „żona”); כְּגֶפֶן (1612, „winorośl”); פֹּרִיָּה (6509); בְּיַרְכְּתֵי (3411); בֵיתֶךָ (1004, „dom”); בָּנֶיךָ (1121, „syn”); כִּשְׁתִלֵי (8363); זֵיתִים (2132, „oliwka”); סָבִיב (5439, „wokół”); לְשֻׁלְחָנֶֽךָ (7979, „stół”)."
+    },
+    {
+      "id": "orig.PSA.128.4",
+      "verseNumber": 4,
+      "text": "הִנֵּה כִי כֵן יְבֹרַךְ גָּבֶר יְרֵא יְהוָֽה ׃ hinnēh kî-ḵēn yəḇōraḵ gāḇer yərē’ YHWH. Lematy: הִנֵּה (2009, „oto”); כִי (3588, „bo/gdy”); כֵן (3651); יְבֹרַךְ (1288, „błogosławić”); גָּבֶר (1397, „mąż”); יְרֵא (3373, „bojaźń/bac się”); יְהוָֽה (3068, „PAN (JHWH)”)."
+    },
+    {
+      "id": "orig.PSA.128.5",
+      "verseNumber": 5,
+      "text": "יְבָרֶכְךָ יְהוָה מִצִּיּוֹן וּרְאֵה בְּטוּב יְרוּשָׁלִָם כֹּל יְמֵי חַיֶּֽיךָ ׃ yəḇāreḵḵā YHWH miṣṢiyyôn, ûrə’ēh bəṭûḇ Yərûšālāyim kōl yəmê ḥayyêḵā, Lematy: יְבָרֶכְךָ (1288, „błogosławić”); יְהוָה (3068, „PAN (JHWH)”); מִצִּיּוֹן (6726, „Syjon”); וּרְאֵה (7200); בְּטוּב (2898); יְרוּשָׁלִָם (3389, „Jerozolima”); כֹּל (3605, „wszystko/cały”); יְמֵי (3117, „dzień”); חַיֶּֽיךָ (2416)."
+    },
+    {
+      "id": "orig.PSA.128.6",
+      "verseNumber": 6,
+      "text": "וּרְאֵֽה בָנִים לְבָנֶיךָ שָׁלוֹם עַל יִשְׂרָאֵֽל ׃ ûrə’ēh-ḇānîm ləḇānêḵā. šālôm ‘al-Yiśrā’ēl. Lematy: וּרְאֵֽה (7200); בָנִים (1121, „syn”); לְבָנֶיךָ (1121, „syn”); שָׁלוֹם (7965, „pokój”); עַל (5921); יִשְׂרָאֵֽל (3478, „Izrael”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.128.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: Pieśń wstępowań i błogosławieństwo domu. Szczęście zaczyna się od bojaźni PANA i chodzenia Jego drogami, a rozkwita przy stole. Łuk psalmu: szczęśliwy bojący się PANA → praca rąk i dobro → żona jak winorośl, synowie jak sadzonki oliwne → tak błogosławiony mąż → błogosławieństwo z Syjonu, dobro Jerozolimy → synowie synów → pokój nad Izraelem. אַשְׁרֵי występuje dwukrotnie, w wersetach pierwszym i drugim, oddane jako „Szczęśliwy / szczęśliwy jesteś” zgodnie z decyzją zastosowaną w BCC. Winorośl i oliwki: dom jest ogrodem, nie twierdzą; owocność żony i wzrost synów są obrazami życia, nie trofeami męża. Od stołu do miasta: błogosławieństwo domu otwiera się na dobro Jerozolimy i pokój nad Izraelem. Prywatne szczęście nie zamyka się w domu. Karty decyzji שִׁיר הַמַּעֲלוֹת (nagłówek). A) „Pieśń wstępowań” (rekomenduję; spójnie z całą serią) czy B) „Pieśń stopni” (dosłowniej, mniej zrozumiale)? Status: YELLOW. בְּיַרְכְּתֵי בֵיתֶךָ (werset trzeci). A) „wewnątrz twojego domu” (rekomenduję; neutralnie) czy B) „w głębi twojego domu” (dosłowniej wobec zakamarków domu)? Status: YELLOW. וּרְאֵה בְּטוּב יְרוּשָׁלָ‍ִם (werset piąty). A) „abyś oglądał dobro Jerozolimy” (rekomenduję; błogosławieństwo jako cel) czy B) „i oglądaj dobro Jerozolimy” (rozkazująco, dosłowniej wobec formy)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 6; wersety Przekładu: 6 (nagłówek bez numeru, połączony z wersetem pierwszym); wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.128.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy szczęścia zakorzenionego w bojaźni PANA: praca rąk, stół pełen życia i pokój, który wychodzi z domu ku miastu. Pytania: Czy chodzę drogami PANA, czy tylko pragnę owoców Jego błogosławieństwa? Czy mój stół jest miejscem życia dla innych? Gest na dziś: Pobłogosław dziś przy stole domowników i pomódl się o pokój nad Izraelem. Modlitwa: PANIE, szczęśliwy, kto się Ciebie boi i chodzi Twoimi drogami. Błogosław mój dom z Syjonu i daj oglądać dobro Jerozolimy. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

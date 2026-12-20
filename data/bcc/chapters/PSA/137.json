@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 137",
+  "chapter": 137,
+  "chapterTitle": "Księga Psalmów — Rozdział 137",
+  "expectedVerseCount": 9,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/137/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Nad rzekami Babilonu",
+      "startVerse": 1,
+      "endVerse": 9
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.137.1",
+      "number": 1,
+      "text": "Nad rzekami Babilonu, tam siedzieliśmy i płakaliśmy, gdy wspominaliśmy Syjon.",
+      "sourceRefs": [
+        "orig.PSA.137.1"
+      ]
+    },
+    {
+      "id": "PSA.137.2",
+      "number": 2,
+      "text": "Na wierzbach pośród niego zawiesiliśmy nasze liry.",
+      "sourceRefs": [
+        "orig.PSA.137.2"
+      ]
+    },
+    {
+      "id": "PSA.137.3",
+      "number": 3,
+      "text": "Bo tam ci, którzy nas uprowadzili, żądali od nas słów pieśni, a ci, którzy nas dręczyli, radości: „Śpiewajcie nam z pieśni Syjonu!”",
+      "sourceRefs": [
+        "orig.PSA.137.3"
+      ]
+    },
+    {
+      "id": "PSA.137.4",
+      "number": 4,
+      "text": "Jak mamy śpiewać pieśń PANA na obcej ziemi?",
+      "sourceRefs": [
+        "orig.PSA.137.4"
+      ]
+    },
+    {
+      "id": "PSA.137.5",
+      "number": 5,
+      "text": "Jeśli zapomnę cię, Jerozolimo, niech zapomni moja prawica.",
+      "sourceRefs": [
+        "orig.PSA.137.5"
+      ]
+    },
+    {
+      "id": "PSA.137.6",
+      "number": 6,
+      "text": "Niech mój język przylgnie do podniebienia, jeśli nie będę cię pamiętał, jeśli nie wyniosę Jerozolimy ponad szczyt mojej radości.",
+      "sourceRefs": [
+        "orig.PSA.137.6"
+      ]
+    },
+    {
+      "id": "PSA.137.7",
+      "number": 7,
+      "text": "Pamiętaj, PANIE, synom Edomu dzień Jerozolimy, którzy mówili: „Burzyć, burzyć aż do fundamentów w niej!”",
+      "sourceRefs": [
+        "orig.PSA.137.7"
+      ]
+    },
+    {
+      "id": "PSA.137.8",
+      "number": 8,
+      "text": "Córko Babilonu, spustoszona, szczęśliwy, kto ci odpłaci za twój czyn, którym nam uczyniłaś!",
+      "sourceRefs": [
+        "orig.PSA.137.8"
+      ]
+    },
+    {
+      "id": "PSA.137.9",
+      "number": 9,
+      "text": "Szczęśliwy, kto chwyci i rozbije twoje niemowlęta o skałę!",
+      "sourceRefs": [
+        "orig.PSA.137.9"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.137.1",
+      "verseNumber": 1,
+      "text": "עַל נַהֲרוֹת בָּבֶל שָׁם יָשַׁבְנוּ גַּם־בָּכִינוּ בְּזָכְרֵנוּ אֶת־צִיּוֹן ׃ ‘al-nahărôṯ Bāḇel, šām yāšaḇnû gam-bāḵînû, bəzoḵrēnû ’eṯ-Ṣiyyôn. Lematy: עַל (5921, „na/przeciw”); נַהֲרוֹת (5104, „rzeka”); בָּבֶל (894, „Babilon”); שָׁם (8033, „tam”); יָשַׁבְנוּ (3427, „mieszkać/siedzieć”); גַּם (1571, „także”); בָּכִינוּ (1058, „płakać”); בְּזָכְרֵנוּ (2142, „pamiętać”); אֶת (853, „znacznik dopełnienia”); צִיּוֹן (6726, „Syjon”)."
+    },
+    {
+      "id": "orig.PSA.137.2",
+      "verseNumber": 2,
+      "text": "עַל־עֲרָבִים בְּתוֹכָהּ תָּלִינוּ כִּנֹּרוֹתֵינוּ ׃ ‘al-‘ărāḇîm bəṯôḵāh, tālînû kinnōrôṯênû. Lematy: עַל (5921, „na/przeciw”); עֲרָבִים (6155, „wierzba”); בְּתוֹכָהּ (8432, „środek”); תָּלִינוּ (8518, „zawieszać”); כִּנֹּרוֹתֵינוּ (3658, „lira”)."
+    },
+    {
+      "id": "orig.PSA.137.3",
+      "verseNumber": 3,
+      "text": "כִּי שָׁם שְׁאֵלוּנוּ שׁוֹבֵינוּ דִּבְרֵי־שִׁיר וְתוֹלָלֵינוּ שִׂמְחָה שִׁירוּ לָנוּ מִשִּׁיר צִיּוֹן ׃ kî šām šə’ēlûnû šôḇênû diḇrê-šîr, wəṯôlālênû śimḥâ: šîrû lānû miššîr Ṣiyyôn. Lematy: כִּי (3588, „bo/gdy”); שָׁם (8033, „tam”); שְׁאֵלוּנוּ (7592, „żądać/pytać”); שׁוֹבֵינוּ (7617, „uprowadzający”); דִּבְרֵי (1697, „słowo”); שִׁיר (7892, „pieśń”); וְתוֹלָלֵינוּ (8437, „dręczyciel”); שִׂמְחָה (8057, „radość”); שִׁירוּ (7891, „śpiewać”); מִשִּׁיר (7892, „pieśń”); צִיּוֹן (6726, „Syjon”)."
+    },
+    {
+      "id": "orig.PSA.137.4",
+      "verseNumber": 4,
+      "text": "אֵיךְ נָשִׁיר אֶת־שִׁיר־יְהוָה עַל אַדְמַת נֵכָר ׃ ’êḵ nāšîr ’eṯ-šîr YHWH ‘al ’aḏmaṯ nēḵār. Lematy: אֵיךְ (349, „jak”); נָשִׁיר (7891, „śpiewać”); אֶת (853, „znacznik dopełnienia”); שִׁיר (7892, „pieśń”); יְהוָה (3068, „PAN (JHWH)”); עַל (5921, „na/przeciw”); אַדְמַת (127, „ziemia uprawna”); נֵכָר (5236, „obcy”)."
+    },
+    {
+      "id": "orig.PSA.137.5",
+      "verseNumber": 5,
+      "text": "אִם־אֶשְׁכָּחֵךְ יְרוּשָׁלִָם תִּשְׁכַּח יְמִינִי ׃ ’im-’eškāḥēḵ Yərûšālāyim, tiškaḥ yəmînî. Lematy: אִם (518, „jeśli”); אֶשְׁכָּחֵךְ (7911, „zapominać”); יְרוּשָׁלִָם (3389, „Jerozolima”); תִּשְׁכַּח (7911, „zapominać”); יְמִינִי (3225, „prawica/prawo”)."
+    },
+    {
+      "id": "orig.PSA.137.6",
+      "verseNumber": 6,
+      "text": "תִּדְבַּק־לְשׁוֹנִי לְחִכִּי אִם־לֹא אֶזְכְּרֵכִי אִם־לֹא אַעֲלֶה אֶת־יְרוּשָׁלִַם עַל רֹאשׁ שִׂמְחָתִי ׃ tiḏbaq-ləšônî ləḥikkî, ’im-lō’ ’ezkərēḵî, ’im-lō’ ’a‘ăleh ’eṯ-Yərûšālaim ‘al rō’š śimḥāṯî. Lematy: תִּדְבַּק (1692, „przylgnąć”); לְשׁוֹנִי (3956, „język”); לְחִכִּי (2441, „podniebienie”); אִם (518, „jeśli”); לֹא (3808, „nie”); אֶזְכְּרֵכִי (2142, „pamiętać”); אִם (518, „jeśli”); לֹא (3808, „nie”); אַעֲלֶה (5927, „podnosić/wynosić”); אֶת (853, „znacznik dopełnienia”); יְרוּשָׁלִַם (3389, „Jerozolima”); עַל (5921, „na/przeciw”); רֹאשׁ (7218, „głowa/szczyt”); שִׂמְחָתִי (8057, „radość”)."
+    },
+    {
+      "id": "orig.PSA.137.7",
+      "verseNumber": 7,
+      "text": "זְכֹר יְהוָה לִבְנֵי אֱדוֹם אֵת יוֹם יְרוּשָׁלִָם הָאֹמְרִים עָרוּ עָרוּ עַד הַיְסוֹד בָּהּ ׃ zəḵōr YHWH liḇnê ’Ĕḏôm ’ēṯ yôm Yərûšālāyim, hā’ōmərîm: ‘ārû, ‘ārû ‘aḏ hayəsôḏ bāh. Lematy: זְכֹר (2142, „pamiętać”); יְהוָה (3068, „PAN (JHWH)”); לִבְנֵי (1121, „syn”); אֱדוֹם (123, „Edom”); אֵת (853, „znacznik dopełnienia”); יוֹם (3117, „dzień”); יְרוּשָׁלִָם (3389, „Jerozolima”); הָאֹמְרִים (559, „mówić”); עָרוּ (6168, „burzyć/wylewać”); עָרוּ (6168, „burzyć/wylewać”); עַד (5704, „aż do/na”); הַיְסוֹד (3247, „fundament”)."
+    },
+    {
+      "id": "orig.PSA.137.8",
+      "verseNumber": 8,
+      "text": "בַּת־בָּבֶל הַשְּׁדוּדָה אַשְׁרֵי שֶׁיְשַׁלֶּם־לָךְ אֶת־גְּמוּלֵךְ שֶׁגָּמַלְתְּ לָנוּ ׃ baṯ-Bāḇel haššəḏûḏâ, ’ašrê šeyəšallem-lāḵ ’eṯ-gəmûlēḵ šeggāmalt lānû. Lematy: בַּת (1323, „córka”); בָּבֶל (894, „Babilon”); הַשְּׁדוּדָה (7703, „spustoszona”); אַשְׁרֵי (835, „szczęśliwy”); שֶׁיְשַׁלֶּם (7999, „odpłacać”); אֶת (853, „znacznik dopełnienia”); גְּמוּלֵךְ (1576, „odpłata”); שֶׁגָּמַלְתְּ (1580, „odpłacać/czynić dobrze”)."
+    },
+    {
+      "id": "orig.PSA.137.9",
+      "verseNumber": 9,
+      "text": "אַשְׁרֵי שֶׁיֹּאחֵז וְנִפֵּץ אֶת־עֹלָלַיִךְ אֶל־הַסָּלַע ׃ ’ašrê šeyyō’ḥēz wənippēṣ ’eṯ-‘ōlālayiḵ ’el-hassāla‘. Lematy: אַשְׁרֵי (835, „szczęśliwy”); שֶׁיֹּאחֵז (270, „chwytać”); וְנִפֵּץ (5310, „rozbijać”); אֶת (853, „znacznik dopełnienia”); עֹלָלַיִךְ (5768, „niemowlę”); אֶל (413, „do/ku”); הַסָּלַע (5553, „skała”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.137.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: lament wspólnoty na wygnaniu w Babilonie; pamięć Syjonu, odmowa rozrywki dla oprawców i wołanie do PANA o pamięć i odpłatę. Łuk psalmu: nad rzekami Babilonu siedzieliśmy i płakaliśmy, wspominając Syjon → liry na wierzbach → uprowadzający żądają pieśni i radości → jak śpiewać pieśń PANA na obcej ziemi → przysięga: jeśli zapomnę cię, Jerozolimo → język do podniebienia, Jerozolima ponad szczyt radości → pamiętaj, PANIE, Edomowi dzień Jerozolimy → córko Babilonu, szczęśliwy, kto ci odpłaci → szczęśliwy, kto rozbije twoje niemowlęta o skałę. Pamięć i zapomnienie rządzą psalmem: wspominaliśmy Syjon, jeśli zapomnę cię, jeśli nie będę cię pamiętał, pamiętaj, PANIE. Wygnanie nie wymazało pamięci. אַשְׁרֵי występuje dwukrotnie w końcowych wołaniach o odpłatę; oddaję je jako „szczęśliwy” zgodnie z decyzją BCC, bez łagodzenia ostrości tekstu. Ostatnie wersety są wołaniem ofiar o sprawiedliwą odpłatę skierowanym do Boga i ku przyszłości; przekład zachowuje ich brzmienie bez dopisywania komentarza w samym tekście. Karty decyzji תּוֹלָלֵינוּ (werset trzeci). A) „ci, którzy nas dręczyli” (rekomenduję; dręczyciele żądający radości) czy B) „nasi oprawcy” (mocniej, lecz węziej)? Status: YELLOW. תִּשְׁכַּח יְמִינִי (werset piąty). A) „niech zapomni moja prawica” (rekomenduję; dosłownie, równolegle do „jeśli zapomnę cię”) czy B) „niech uschnie moja prawica” (sens domniemany, bez oparcia w rdzeniu)? Status: YELLOW. אַשְׁרֵי w wołaniach o odpłatę (wersety ósmy i dziewiąty). A) „szczęśliwy” zgodnie z decyzją BCC (rekomenduję; bez łagodzenia) czy B) inne oddanie łagodzące ostrość (odradzam; zmieniałoby tekst)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 9; wersety Przekładu: 9; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.137.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy, że płacz i pamięć też są modlitwą, a pieśń PANA nie jest rozrywką na żądanie — i że ból ofiar można przynieść Bogu bez ukrywania go. Pytania: Co wspominam ze łzami? Czy moja radość ma swój szczyt w Bogu i Jego mieście? Czy przynoszę Bogu także gniew i ból, zamiast je tłumić albo samemu wymierzać sprawiedliwość? Gest na dziś: pomódl się za ludzi na wygnaniu i za ofiary wojny, powierzając odpłatę Bogu. Modlitwa: PANIE, pamiętaj o tych, którzy płaczą nad obcymi rzekami. Nie daj mi zapomnieć Twojego miasta i powierzam Tobie wszelką odpłatę. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

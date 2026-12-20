@@ -1,0 +1,573 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "ACT",
+  "slug": "dzieje",
+  "bookName": "Dzieje Apostolskie",
+  "shortRef": "Dz 21",
+  "chapter": 21,
+  "chapterTitle": "Dzieje Apostolskie — Rozdział 21",
+  "expectedVerseCount": 40,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "sblgnt",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/dzieje-apostolskie/21/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Do Jerozolimy: pas Agabosa i pochwycenie",
+      "startVerse": 1,
+      "endVerse": 40
+    }
+  ],
+  "verses": [
+    {
+      "id": "ACT.21.1",
+      "number": 1,
+      "text": "A gdy zdarzyło się, że wypłynęliśmy, oderwawszy się od nich, popłynęliśmy prosto i przybyliśmy do Kos, a następnego dnia do Rodos, a stamtąd do Patary;",
+      "sourceRefs": [
+        "orig.ACT.21.1"
+      ]
+    },
+    {
+      "id": "ACT.21.2",
+      "number": 2,
+      "text": "a znalazłszy statek przeprawiający się do Fenicji, wszedłszy, wypłynęliśmy.",
+      "sourceRefs": [
+        "orig.ACT.21.2"
+      ]
+    },
+    {
+      "id": "ACT.21.3",
+      "number": 3,
+      "text": "Ukazawszy zaś Cypr i zostawiwszy go po lewej stronie, płynęliśmy do Syrii i przybyliśmy do Tyru, tam bowiem statek miał wyładować ładunek.",
+      "sourceRefs": [
+        "orig.ACT.21.3"
+      ]
+    },
+    {
+      "id": "ACT.21.4",
+      "number": 4,
+      "text": "Odnalazłszy zaś uczniów, pozostaliśmy tam siedem dni; oni mówili Pawłowi przez Ducha, aby nie wstępował do Jerozolimy.",
+      "sourceRefs": [
+        "orig.ACT.21.4"
+      ]
+    },
+    {
+      "id": "ACT.21.5",
+      "number": 5,
+      "text": "A gdy zdarzyło się, że dopełniliśmy dni, wyszedłszy, szliśmy, a wszyscy z żonami i dziećmi odprowadzali nas aż za miasto, a ukląkłszy na brzegu, pomodliwszy się,",
+      "sourceRefs": [
+        "orig.ACT.21.5"
+      ]
+    },
+    {
+      "id": "ACT.21.6",
+      "number": 6,
+      "text": "pożegnaliśmy się ze sobą i weszliśmy na statek, oni zaś wrócili do swoich domów.",
+      "sourceRefs": [
+        "orig.ACT.21.6"
+      ]
+    },
+    {
+      "id": "ACT.21.7",
+      "number": 7,
+      "text": "My zaś, dopełniwszy żeglugi z Tyru, przybyliśmy do Ptolemaidy, a pozdrowiwszy braci, pozostaliśmy u nich jeden dzień.",
+      "sourceRefs": [
+        "orig.ACT.21.7"
+      ]
+    },
+    {
+      "id": "ACT.21.8",
+      "number": 8,
+      "text": "Następnego dnia zaś, wyszedłszy, przybyliśmy do Cezarei, a wszedłszy do domu Filipa głosiciela dobrej nowiny, który był jednym z siedmiu, pozostaliśmy u niego.",
+      "sourceRefs": [
+        "orig.ACT.21.8"
+      ]
+    },
+    {
+      "id": "ACT.21.9",
+      "number": 9,
+      "text": "On zaś miał cztery córki, dziewice, prorokujące.",
+      "sourceRefs": [
+        "orig.ACT.21.9"
+      ]
+    },
+    {
+      "id": "ACT.21.10",
+      "number": 10,
+      "text": "A gdy pozostawaliśmy wiele dni, zszedł z Judei pewien prorok imieniem Agabos,",
+      "sourceRefs": [
+        "orig.ACT.21.10"
+      ]
+    },
+    {
+      "id": "ACT.21.11",
+      "number": 11,
+      "text": "a przybywszy do nas i wziąwszy pas Pawła, związawszy sobie nogi i ręce, rzekł: „To mówi Duch Święty: Męża, którego jest ten pas, tak zwiążą w Jeruzalem Żydzi i wydadzą w ręce narodów”.",
+      "sourceRefs": [
+        "orig.ACT.21.11"
+      ]
+    },
+    {
+      "id": "ACT.21.12",
+      "number": 12,
+      "text": "A gdy to usłyszeliśmy, prosiliśmy my i miejscowi, aby nie wstępował do Jeruzalem.",
+      "sourceRefs": [
+        "orig.ACT.21.12"
+      ]
+    },
+    {
+      "id": "ACT.21.13",
+      "number": 13,
+      "text": "Wówczas Paweł odpowiedział: „Co czynicie, płacząc i łamiąc moje serce? Ja bowiem jestem gotów nie tylko być związany, lecz także umrzeć w Jeruzalem za imię Pana Jezusa”.",
+      "sourceRefs": [
+        "orig.ACT.21.13"
+      ]
+    },
+    {
+      "id": "ACT.21.14",
+      "number": 14,
+      "text": "A gdy się nie dał przekonać, umilkliśmy, mówiąc: „Niech się stanie wola Pana”.",
+      "sourceRefs": [
+        "orig.ACT.21.14"
+      ]
+    },
+    {
+      "id": "ACT.21.15",
+      "number": 15,
+      "text": "Po tych dniach zaś, przygotowawszy się, wstępowaliśmy do Jerozolimy;",
+      "sourceRefs": [
+        "orig.ACT.21.15"
+      ]
+    },
+    {
+      "id": "ACT.21.16",
+      "number": 16,
+      "text": "poszli też z nami niektórzy uczniowie z Cezarei, prowadząc do Mnasona, pewnego Cypryjczyka, dawnego ucznia, u którego mieliśmy się zatrzymać.",
+      "sourceRefs": [
+        "orig.ACT.21.16"
+      ]
+    },
+    {
+      "id": "ACT.21.17",
+      "number": 17,
+      "text": "A gdy przybyliśmy do Jerozolimy, bracia przyjęli nas radośnie.",
+      "sourceRefs": [
+        "orig.ACT.21.17"
+      ]
+    },
+    {
+      "id": "ACT.21.18",
+      "number": 18,
+      "text": "Następnego dnia zaś Paweł wszedł z nami do Jakuba, a przybyli też wszyscy starsi.",
+      "sourceRefs": [
+        "orig.ACT.21.18"
+      ]
+    },
+    {
+      "id": "ACT.21.19",
+      "number": 19,
+      "text": "A pozdrowiwszy ich, opowiadał szczegółowo, co Bóg uczynił wśród narodów przez jego służbę.",
+      "sourceRefs": [
+        "orig.ACT.21.19"
+      ]
+    },
+    {
+      "id": "ACT.21.20",
+      "number": 20,
+      "text": "Oni zaś, usłyszawszy, wielbili Boga i rzekli do niego: „Widzisz, bracie, ile dziesiątek tysięcy jest wśród Żydów wierzących, a wszyscy są gorliwcami Prawa;",
+      "sourceRefs": [
+        "orig.ACT.21.20"
+      ]
+    },
+    {
+      "id": "ACT.21.21",
+      "number": 21,
+      "text": "doniesiono im zaś o tobie, że nauczasz wszystkich Żydów wśród narodów odstępstwa od Mojżesza, mówiąc, aby nie obrzezywali dzieci ani nie postępowali według zwyczajów.",
+      "sourceRefs": [
+        "orig.ACT.21.21"
+      ]
+    },
+    {
+      "id": "ACT.21.22",
+      "number": 22,
+      "text": "Cóż więc? Z pewnością usłyszą, że przybyłeś.",
+      "sourceRefs": [
+        "orig.ACT.21.22"
+      ]
+    },
+    {
+      "id": "ACT.21.23",
+      "number": 23,
+      "text": "Uczyń więc to, co ci mówimy: mamy czterech mężów mających na sobie ślub;",
+      "sourceRefs": [
+        "orig.ACT.21.23"
+      ]
+    },
+    {
+      "id": "ACT.21.24",
+      "number": 24,
+      "text": "tych wziąwszy, oczyść się z nimi i zapłać za nich, aby ostrzygli głowy, a wszyscy poznają, że to, co o tobie doniesiono, jest niczym, lecz sam postępujesz, strzegąc Prawa.",
+      "sourceRefs": [
+        "orig.ACT.21.24"
+      ]
+    },
+    {
+      "id": "ACT.21.25",
+      "number": 25,
+      "text": "Co do wierzących z narodów zaś, my napisaliśmy, postanowiwszy, aby strzegli się ofiar składanych bożkom, krwi, tego, co uduszone, i nierządu”.",
+      "sourceRefs": [
+        "orig.ACT.21.25"
+      ]
+    },
+    {
+      "id": "ACT.21.26",
+      "number": 26,
+      "text": "Wówczas Paweł, wziąwszy mężów, następnego dnia, oczyściwszy się z nimi, wszedł do świątyni, oznajmiając dopełnienie dni oczyszczenia, aż za każdego z nich zostanie złożona ofiara.",
+      "sourceRefs": [
+        "orig.ACT.21.26"
+      ]
+    },
+    {
+      "id": "ACT.21.27",
+      "number": 27,
+      "text": "A gdy siedem dni miało się dopełnić, Żydzi z Azji, zobaczywszy go w świątyni, poruszyli cały tłum i położyli na nim ręce,",
+      "sourceRefs": [
+        "orig.ACT.21.27"
+      ]
+    },
+    {
+      "id": "ACT.21.28",
+      "number": 28,
+      "text": "wołając: „Mężowie Izraelici, pomagajcie! To jest człowiek, który przeciw ludowi, Prawu i temu miejscu wszystkich wszędzie naucza, a jeszcze i Greków wprowadził do świątyni i skalał to święte miejsce”.",
+      "sourceRefs": [
+        "orig.ACT.21.28"
+      ]
+    },
+    {
+      "id": "ACT.21.29",
+      "number": 29,
+      "text": "Wcześniej bowiem widzieli z nim w mieście Trofima z Efezu, o którym sądzili, że Paweł wprowadził go do świątyni.",
+      "sourceRefs": [
+        "orig.ACT.21.29"
+      ]
+    },
+    {
+      "id": "ACT.21.30",
+      "number": 30,
+      "text": "I poruszyło się całe miasto, i powstało zbiegowisko ludu, a pochwyciwszy Pawła, wlekli go za świątynię i natychmiast zamknięto drzwi.",
+      "sourceRefs": [
+        "orig.ACT.21.30"
+      ]
+    },
+    {
+      "id": "ACT.21.31",
+      "number": 31,
+      "text": "A gdy szukali, aby go zabić, doniesienie doszło do dowódcy oddziału, że cała Jeruzalem jest wzburzona,",
+      "sourceRefs": [
+        "orig.ACT.21.31"
+      ]
+    },
+    {
+      "id": "ACT.21.32",
+      "number": 32,
+      "text": "który natychmiast, wziąwszy żołnierzy i setników, zbiegł do nich; oni zaś, zobaczywszy dowódcę i żołnierzy, przestali bić Pawła.",
+      "sourceRefs": [
+        "orig.ACT.21.32"
+      ]
+    },
+    {
+      "id": "ACT.21.33",
+      "number": 33,
+      "text": "Wówczas dowódca, przystąpiwszy, pochwycił go i kazał związać dwoma łańcuchami, i pytał, kim jest i co uczynił.",
+      "sourceRefs": [
+        "orig.ACT.21.33"
+      ]
+    },
+    {
+      "id": "ACT.21.34",
+      "number": 34,
+      "text": "Inni zaś wołali co innego w tłumie; a gdy nie mógł poznać pewności z powodu rozruchu, kazał prowadzić go do koszar.",
+      "sourceRefs": [
+        "orig.ACT.21.34"
+      ]
+    },
+    {
+      "id": "ACT.21.35",
+      "number": 35,
+      "text": "A gdy znalazł się na schodach, zdarzyło się, że żołnierze nieśli go z powodu przemocy tłumu,",
+      "sourceRefs": [
+        "orig.ACT.21.35"
+      ]
+    },
+    {
+      "id": "ACT.21.36",
+      "number": 36,
+      "text": "szło bowiem za nim mnóstwo ludu, wołając: „Precz z nim!”",
+      "sourceRefs": [
+        "orig.ACT.21.36"
+      ]
+    },
+    {
+      "id": "ACT.21.37",
+      "number": 37,
+      "text": "A gdy miał być wprowadzony do koszar, Paweł mówi do dowódcy: „Czy wolno mi coś do ciebie powiedzieć?” On zaś rzekł: „Znasz grecki?",
+      "sourceRefs": [
+        "orig.ACT.21.37"
+      ]
+    },
+    {
+      "id": "ACT.21.38",
+      "number": 38,
+      "text": "Czy więc nie jesteś Egipcjaninem, który przed tymi dniami wzniecił bunt i wyprowadził na pustynię cztery tysiące mężów sykariuszy?”",
+      "sourceRefs": [
+        "orig.ACT.21.38"
+      ]
+    },
+    {
+      "id": "ACT.21.39",
+      "number": 39,
+      "text": "Paweł zaś rzekł: „Ja jestem człowiekiem Żydem z Tarsu w Cylicji, obywatelem niepospolitego miasta; proszę cię zaś, pozwól mi przemówić do ludu”.",
+      "sourceRefs": [
+        "orig.ACT.21.39"
+      ]
+    },
+    {
+      "id": "ACT.21.40",
+      "number": 40,
+      "text": "A gdy pozwolił, Paweł, stanąwszy na schodach, skinął ręką do ludu, a gdy powstała wielka cisza, przemówił w języku hebrajskim, mówiąc:",
+      "sourceRefs": [
+        "orig.ACT.21.40"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.ACT.21.1",
+      "verseNumber": 1,
+      "text": "Ὡς δὲ ἐγένετο ἀναχθῆναι ἡμᾶς ἀποσπασθέντας ἀπ’ αὐτῶν, εὐθυδρομήσαντες ἤλθομεν εἰς τὴν ⸀Κῶ, τῇ δὲ ἑξῆς εἰς τὴν Ῥόδον, κἀκεῖθεν εἰς Πάταρα· Ōs de egeneto anachthēnai ēmas apospasthentas ap’ aytōn, eythydromēsantes ēlthomen eis tēn ⸀kō, tē de exēs eis tēn Rodon, kakeithen eis Patara· Lematy: ὡς, δέ, γίνομαι, ἀνάγω, ἐγώ, ἀποσπάω, ἀπό, αὐτός, εὐθυδρομέω, ἔρχομαι, εἰς, ὁ, Κώς, ἑξῆς, Ῥόδος, κἀκεῖθεν, Πάταρα."
+    },
+    {
+      "id": "orig.ACT.21.2",
+      "verseNumber": 2,
+      "text": "καὶ εὑρόντες πλοῖον διαπερῶν εἰς Φοινίκην ἐπιβάντες ἀνήχθημεν. kai eyrontes ploion diaperōn eis Phoinikēn epibantes anēchthēmen. Lematy: καί, εὑρίσκω, πλοῖον, διαπεράω, εἰς, Φοινίκη, ἐπιβαίνω, ἀνάγω."
+    },
+    {
+      "id": "orig.ACT.21.3",
+      "verseNumber": 3,
+      "text": "⸀ἀναφάναντες δὲ τὴν Κύπρον καὶ καταλιπόντες αὐτὴν εὐώνυμον ἐπλέομεν εἰς Συρίαν, καὶ ⸀κατήλθομεν εἰς Τύρον, ἐκεῖσε γὰρ ⸂τὸ πλοῖον ἦν⸃ ἀποφορτιζόμενον τὸν γόμον. ⸀anaphanantes de tēn Kypron kai katalipontes aytēn eyōnymon epleomen eis Syrian, kai ⸀katēlthomen eis Tyron, ekeise gar ⸂to ploion ēn⸃ apophortizomenon ton gomon. Lematy: ἀναφαίνω, δέ, ὁ, Κύπρος, καί, καταλείπω, αὐτός, εὐώνυμος, πλέω, εἰς, Συρία, κατέρχομαι, Τύρος, ἐκεῖσε, γάρ, πλοῖον, εἰμί, ἀποφορτίζομαι, γόμος."
+    },
+    {
+      "id": "orig.ACT.21.4",
+      "verseNumber": 4,
+      "text": "⸂ἀνευρόντες δὲ τοὺς⸃ μαθητὰς ἐπεμείναμεν αὐτοῦ ἡμέρας ἑπτά, οἵτινες τῷ Παύλῳ ἔλεγον διὰ τοῦ πνεύματος μὴ ⸀ἐπιβαίνειν εἰς ⸀Ἱεροσόλυμα. ⸂aneyrontes de toys⸃ mathētas epemeinamen aytoy ēmeras epta, oitines tō Paylō elegon dia toy pneymatos mē ⸀epibainein eis ⸀ierosolyma. Lematy: ἀνευρίσκω, δέ, ὁ, μαθητής, ἐπιμένω, αὐτοῦ, ἡμέρα, ἑπτά, ὅστις, Παῦλος, λέγω, διά, πνεῦμα, μή, ἐπιβαίνω, εἰς, Ἱεροσόλυμα."
+    },
+    {
+      "id": "orig.ACT.21.5",
+      "verseNumber": 5,
+      "text": "ὅτε δὲ ἐγένετο ⸂ἐξαρτίσαι ἡμᾶς⸃ τὰς ἡμέρας, ἐξελθόντες ἐπορευόμεθα προπεμπόντων ἡμᾶς πάντων σὺν γυναιξὶ καὶ τέκνοις ἕως ἔξω τῆς πόλεως, καὶ θέντες τὰ γόνατα ἐπὶ τὸν αἰγιαλὸν ⸀προσευξάμενοι ote de egeneto ⸂exartisai ēmas⸃ tas ēmeras, exelthontes eporeyometha propempontōn ēmas pantōn syn gynaixi kai teknois eōs exō tēs poleōs, kai thentes ta gonata epi ton aigialon ⸀proseyxamenoi Lematy: ὅτε, δέ, γίνομαι, ἐξαρτίζω, ἐγώ, ὁ, ἡμέρα, ἐξέρχομαι, πορεύομαι, προπέμπω, πᾶς, σύν, γυνή, καί, τέκνον, ἕως, ἔξω, πόλις, τίθημι, γόνυ, ἐπί, αἰγιαλός, προσεύχομαι."
+    },
+    {
+      "id": "orig.ACT.21.6",
+      "verseNumber": 6,
+      "text": "⸂ἀπησπασάμεθα ἀλλήλους, καὶ⸃ ⸀ἐνέβημεν εἰς τὸ πλοῖον, ἐκεῖνοι δὲ ὑπέστρεψαν εἰς τὰ ἴδια. ⸂apēspasametha allēloys, kai⸃ ⸀enebēmen eis to ploion, ekeinoi de ypestrepsan eis ta idia. Lematy: ἀποσπάω, ἀλλήλων, καί, ἐμβαίνω, εἰς, ὁ, πλοῖον, ἐκεῖνος, δέ, ὑποστρέφω, ἴδιος."
+    },
+    {
+      "id": "orig.ACT.21.7",
+      "verseNumber": 7,
+      "text": "Ἡμεῖς δὲ τὸν πλοῦν διανύσαντες ἀπὸ Τύρου κατηντήσαμεν εἰς Πτολεμαΐδα, καὶ ἀσπασάμενοι τοὺς ἀδελφοὺς ἐμείναμεν ἡμέραν μίαν παρ’ αὐτοῖς. Ēmeis de ton ployn dianysantes apo Tyroy katēntēsamen eis Ptolemaida, kai aspasamenoi toys adelphoys emeinamen ēmeran mian par’ aytois. Lematy: ἐγώ, δέ, ὁ, πλοῦς, διανύω, ἀπό, Τύρος, καταντάω, εἰς, Πτολεμαΐς, καί, ἀσπάζομαι, ἀδελφός, μένω, ἡμέρα, εἷς, παρά, αὐτός."
+    },
+    {
+      "id": "orig.ACT.21.8",
+      "verseNumber": 8,
+      "text": "τῇ δὲ ἐπαύριον ἐξελθόντες ⸀ἤλθομεν εἰς Καισάρειαν, καὶ εἰσελθόντες εἰς τὸν οἶκον Φιλίππου τοῦ εὐαγγελιστοῦ ὄντος ἐκ τῶν ἑπτὰ ἐμείναμεν παρ’ αὐτῷ. tē de epayrion exelthontes ⸀ēlthomen eis Kaisareian, kai eiselthontes eis ton oikon Philippoy toy eyaggelistoy ontos ek tōn epta emeinamen par’ aytō. Lematy: ὁ, δέ, ἐπαύριον, ἐξέρχομαι, ἔρχομαι, εἰς, Καισάρεια, καί, εἰσέρχομαι, οἶκος, Φίλιππος, εὐαγγελιστής, εἰμί, ἐκ, ἑπτά, μένω, παρά, αὐτός."
+    },
+    {
+      "id": "orig.ACT.21.9",
+      "verseNumber": 9,
+      "text": "τούτῳ δὲ ἦσαν θυγατέρες ⸂τέσσαρες παρθένοι⸃ προφητεύουσαι. toytō de ēsan thygateres ⸂tessares parthenoi⸃ prophēteyoysai. Lematy: οὗτος, δέ, εἰμί, θυγάτηρ, τέσσαρες, παρθένος, προφητεύω."
+    },
+    {
+      "id": "orig.ACT.21.10",
+      "verseNumber": 10,
+      "text": "ἐπιμενόντων ⸀δὲ ἡμέρας πλείους κατῆλθέν τις ἀπὸ τῆς Ἰουδαίας προφήτης ὀνόματι Ἅγαβος, epimenontōn ⸀de ēmeras pleioys katēlthen tis apo tēs Ioydaias prophētēs onomati Agabos, Lematy: ἐπιμένω, δέ, ἡμέρα, πολύς, κατέρχομαι, τις, ἀπό, ὁ, Ἰουδαία, προφήτης, ὄνομα, Ἅγαβος."
+    },
+    {
+      "id": "orig.ACT.21.11",
+      "verseNumber": 11,
+      "text": "καὶ ἐλθὼν πρὸς ἡμᾶς καὶ ἄρας τὴν ζώνην τοῦ Παύλου δήσας ⸀ἑαυτοῦ τοὺς πόδας καὶ τὰς χεῖρας εἶπεν· Τάδε λέγει τὸ πνεῦμα τὸ ἅγιον Τὸν ἄνδρα οὗ ἐστιν ἡ ζώνη αὕτη, οὕτως δήσουσιν ἐν Ἰερουσαλὴμ οἱ Ἰουδαῖοι καὶ παραδώσουσιν εἰς χεῖρας ἐθνῶν. kai elthōn pros ēmas kai aras tēn zōnēn toy Payloy dēsas ⸀eaytoy toys podas kai tas cheiras eipen· Tade legei to pneyma to agion Ton andra oy estin ē zōnē aytē, oytōs dēsoysin en Ieroysalēm oi Ioydaioi kai paradōsoysin eis cheiras ethnōn. Lematy: καί, ἔρχομαι, πρός, ἐγώ, αἴρω, ὁ, ζώνη, Παῦλος, δέω, ἑαυτοῦ, πούς, χείρ, λέγω, ὅδε, πνεῦμα, ἅγιος, ἀνήρ, ὅς, εἰμί, οὗτος, οὕτω(ς), ἐν, Ἰερουσαλήμ, Ἰουδαῖος, παραδίδωμι, εἰς, ἔθνος."
+    },
+    {
+      "id": "orig.ACT.21.12",
+      "verseNumber": 12,
+      "text": "ὡς δὲ ἠκούσαμεν ταῦτα, παρεκαλοῦμεν ἡμεῖς τε καὶ οἱ ἐντόπιοι τοῦ μὴ ἀναβαίνειν αὐτὸν εἰς Ἰερουσαλήμ. ōs de ēkoysamen tayta, parekaloymen ēmeis te kai oi entopioi toy mē anabainein ayton eis Ieroysalēm. Lematy: ὡς, δέ, ἀκούω, οὗτος, παρακαλέω, ἐγώ, τέ, καί, ὁ, ἐντόπιος, μή, ἀναβαίνω, αὐτός, εἰς, Ἰερουσαλήμ."
+    },
+    {
+      "id": "orig.ACT.21.13",
+      "verseNumber": 13,
+      "text": "⸂τότε ἀπεκρίθη⸃ ὁ Παῦλος· Τί ποιεῖτε κλαίοντες καὶ συνθρύπτοντές μου τὴν καρδίαν; ἐγὼ γὰρ οὐ μόνον δεθῆναι ἀλλὰ καὶ ἀποθανεῖν εἰς Ἰερουσαλὴμ ἑτοίμως ἔχω ὑπὲρ τοῦ ὀνόματος τοῦ κυρίου Ἰησοῦ. ⸂tote apekrithē⸃ o Paylos· Ti poieite klaiontes kai synthryptontes moy tēn kardian; egō gar oy monon dethēnai alla kai apothanein eis Ieroysalēm etoimōs echō yper toy onomatos toy kyrioy Iēsoy. Lematy: τότε, ἀποκρίνομαι, ὁ, Παῦλος, τίς, ποιέω, κλαίω, καί, συνθρύπτω, ἐγώ, καρδία, γάρ, οὐ, μόνος, δέω, ἀλλά, ἀποθνῄσκω, εἰς, Ἰερουσαλήμ, ἑτοίμως, ἔχω, ὑπέρ, ὄνομα, κύριος, Ἰησοῦς."
+    },
+    {
+      "id": "orig.ACT.21.14",
+      "verseNumber": 14,
+      "text": "μὴ πειθομένου δὲ αὐτοῦ ἡσυχάσαμεν εἰπόντες· ⸂Τοῦ κυρίου τὸ θέλημα⸃ ⸀γινέσθω. mē peithomenoy de aytoy ēsychasamen eipontes· ⸂toy kyrioy to thelēma⸃ ⸀ginesthō. Lematy: μή, πείθω, δέ, αὐτός, ἡσυχάζω, λέγω, ὁ, κύριος, θέλημα, γίνομαι."
+    },
+    {
+      "id": "orig.ACT.21.15",
+      "verseNumber": 15,
+      "text": "Μετὰ δὲ τὰς ἡμέρας ταύτας ἐπισκευασάμενοι ἀνεβαίνομεν εἰς ⸀Ἱεροσόλυμα· Meta de tas ēmeras taytas episkeyasamenoi anebainomen eis ⸀ierosolyma· Lematy: μετά, δέ, ὁ, ἡμέρα, οὗτος, ἐπισκευάζομαι, ἀναβαίνω, εἰς, Ἱεροσόλυμα."
+    },
+    {
+      "id": "orig.ACT.21.16",
+      "verseNumber": 16,
+      "text": "συνῆλθον δὲ καὶ τῶν μαθητῶν ἀπὸ Καισαρείας σὺν ἡμῖν, ἄγοντες παρ’ ᾧ ξενισθῶμεν Μνάσωνί τινι Κυπρίῳ, ἀρχαίῳ μαθητῇ. synēlthon de kai tōn mathētōn apo Kaisareias syn ēmin, agontes par’ ō xenisthōmen Mnasōni tini Kypriō, archaiō mathētē. Lematy: συνέρχομαι, δέ, καί, ὁ, μαθητής, ἀπό, Καισάρεια, σύν, ἐγώ, ἄγω, παρά, ὅς, ξενίζω, Μνάσων, τις, Κύπριος, ἀρχαῖος."
+    },
+    {
+      "id": "orig.ACT.21.17",
+      "verseNumber": 17,
+      "text": "Γενομένων δὲ ἡμῶν εἰς Ἱεροσόλυμα ἀσμένως ⸀ἀπεδέξαντο ἡμᾶς οἱ ἀδελφοί. Genomenōn de ēmōn eis Ierosolyma asmenōs ⸀apedexanto ēmas oi adelphoi. Lematy: γίνομαι, δέ, ἐγώ, εἰς, Ἱεροσόλυμα, ἀσμένως, ἀποδέχομαι, ὁ, ἀδελφός."
+    },
+    {
+      "id": "orig.ACT.21.18",
+      "verseNumber": 18,
+      "text": "τῇ δὲ ἐπιούσῃ εἰσῄει ὁ Παῦλος σὺν ἡμῖν πρὸς Ἰάκωβον, πάντες τε παρεγένοντο οἱ πρεσβύτεροι. tē de epioysē eisēei o Paylos syn ēmin pros Iakōbon, pantes te paregenonto oi presbyteroi. Lematy: ὁ, δέ, ἔπειμι, εἴσειμι, Παῦλος, σύν, ἐγώ, πρός, Ἰάκωβος, πᾶς, τέ, παραγίνομαι, πρεσβύτερος."
+    },
+    {
+      "id": "orig.ACT.21.19",
+      "verseNumber": 19,
+      "text": "καὶ ἀσπασάμενος αὐτοὺς ἐξηγεῖτο καθ’ ἓν ἕκαστον ὧν ἐποίησεν ὁ θεὸς ἐν τοῖς ἔθνεσιν διὰ τῆς διακονίας αὐτοῦ. kai aspasamenos aytoys exēgeito kath’ en ekaston ōn epoiēsen o theos en tois ethnesin dia tēs diakonias aytoy. Lematy: καί, ἀσπάζομαι, αὐτός, ἐξηγέομαι, κατά, εἷς, ἕκαστος, ὅς, ποιέω, ὁ, θεός, ἐν, ἔθνος, διά, διακονία."
+    },
+    {
+      "id": "orig.ACT.21.20",
+      "verseNumber": 20,
+      "text": "οἱ δὲ ἀκούσαντες ἐδόξαζον τὸν ⸀θεόν, ⸂εἶπόν τε⸃ αὐτῷ· Θεωρεῖς, ἀδελφέ, πόσαι μυριάδες εἰσὶν ⸂ἐν τοῖς Ἰουδαίοις⸃ τῶν πεπιστευκότων, καὶ πάντες ζηλωταὶ τοῦ νόμου ὑπάρχουσιν· oi de akoysantes edoxazon ton ⸀theon, ⸂eipon te⸃ aytō· Theōreis, adelphe, posai myriades eisin ⸂en tois Ioydaiois⸃ tōn pepisteykotōn, kai pantes zēlōtai toy nomoy yparchoysin· Lematy: ὁ, δέ, ἀκούω, δοξάζω, θεός, λέγω, τέ, αὐτός, θεωρέω, ἀδελφός, πόσος, μυριάς, εἰμί, ἐν, Ἰουδαῖος, πιστεύω, καί, πᾶς, ζηλωτής, νόμος, ὑπάρχω."
+    },
+    {
+      "id": "orig.ACT.21.21",
+      "verseNumber": 21,
+      "text": "κατηχήθησαν δὲ περὶ σοῦ ὅτι ἀποστασίαν διδάσκεις ἀπὸ Μωϋσέως τοὺς κατὰ τὰ ἔθνη πάντας Ἰουδαίους, λέγων μὴ περιτέμνειν αὐτοὺς τὰ τέκνα μηδὲ τοῖς ἔθεσιν περιπατεῖν. katēchēthēsan de peri soy oti apostasian didaskeis apo Mōyseōs toys kata ta ethnē pantas Ioydaioys, legōn mē peritemnein aytoys ta tekna mēde tois ethesin peripatein. Lematy: κατηχέω, δέ, περί, σύ, ὅτι, ἀποστασία, διδάσκω, ἀπό, Μωϋσῆς, ὁ, κατά, ἔθνος, πᾶς, Ἰουδαῖος, λέγω, μή, περιτέμνω, αὐτός, τέκνον, μηδέ, ἔθος, περιπατέω."
+    },
+    {
+      "id": "orig.ACT.21.22",
+      "verseNumber": 22,
+      "text": "τί οὖν ἐστιν; πάντως ⸀ἀκούσονται ὅτι ἐλήλυθας. ti oyn estin; pantōs ⸀akoysontai oti elēlythas. Lematy: τίς, οὖν, εἰμί, πάντως, ἀκούω, ὅτι, ἔρχομαι."
+    },
+    {
+      "id": "orig.ACT.21.23",
+      "verseNumber": 23,
+      "text": "τοῦτο οὖν ποίησον ὅ σοι λέγομεν· εἰσὶν ἡμῖν ἄνδρες τέσσαρες εὐχὴν ἔχοντες ⸀ἀφ’ ἑαυτῶν. toyto oyn poiēson o soi legomen· eisin ēmin andres tessares eychēn echontes ⸀aph’ eaytōn. Lematy: οὗτος, οὖν, ποιέω, ὅς, σύ, λέγω, εἰμί, ἐγώ, ἀνήρ, τέσσαρες, εὐχή, ἔχω, ἀπό, ἑαυτοῦ."
+    },
+    {
+      "id": "orig.ACT.21.24",
+      "verseNumber": 24,
+      "text": "τούτους παραλαβὼν ἁγνίσθητι σὺν αὐτοῖς καὶ δαπάνησον ἐπ’ αὐτοῖς ἵνα ⸀ξυρήσονται τὴν κεφαλήν, καὶ ⸀γνώσονται πάντες ὅτι ὧν κατήχηνται περὶ σοῦ οὐδέν ἐστιν, ἀλλὰ στοιχεῖς καὶ αὐτὸς ⸂φυλάσσων τὸν νόμον⸃. toytoys paralabōn agnisthēti syn aytois kai dapanēson ep’ aytois ina ⸀xyrēsontai tēn kephalēn, kai ⸀gnōsontai pantes oti ōn katēchēntai peri soy oyden estin, alla stoicheis kai aytos ⸂phylassōn ton nomon⸃. Lematy: οὗτος, παραλαμβάνω, ἁγνίζω, σύν, αὐτός, καί, δαπανάω, ἐπί, ἵνα, ξυράομαι, ὁ, κεφαλή, γινώσκω, πᾶς, ὅτι, ὅς, κατηχέω, περί, σύ, οὐδείς, εἰμί, ἀλλά, στοιχέω, φυλάσσω, νόμος."
+    },
+    {
+      "id": "orig.ACT.21.25",
+      "verseNumber": 25,
+      "text": "περὶ δὲ τῶν πεπιστευκότων ἐθνῶν ἡμεῖς ⸀ἀπεστείλαμεν ⸀κρίναντες φυλάσσεσθαι αὐτοὺς τό τε εἰδωλόθυτον ⸀καὶ αἷμα καὶ πνικτὸν καὶ πορνείαν. peri de tōn pepisteykotōn ethnōn ēmeis ⸀apesteilamen ⸀krinantes phylassesthai aytoys to te eidōlothyton ⸀kai aima kai pnikton kai porneian. Lematy: περί, δέ, ὁ, πιστεύω, ἔθνος, ἐγώ, ἀποστέλλω, κρίνω, φυλάσσω, αὐτός, τέ, εἰδωλόθυτον, καί, αἷμα, πνικτός, πορνεία."
+    },
+    {
+      "id": "orig.ACT.21.26",
+      "verseNumber": 26,
+      "text": "τότε ὁ Παῦλος παραλαβὼν τοὺς ἄνδρας τῇ ἐχομένῃ ἡμέρᾳ σὺν αὐτοῖς ἁγνισθεὶς εἰσῄει εἰς τὸ ἱερόν, διαγγέλλων τὴν ἐκπλήρωσιν τῶν ἡμερῶν τοῦ ἁγνισμοῦ ἕως οὗ προσηνέχθη ὑπὲρ ἑνὸς ἑκάστου αὐτῶν ἡ προσφορά. tote o Paylos paralabōn toys andras tē echomenē ēmera syn aytois agnistheis eisēei eis to ieron, diaggellōn tēn ekplērōsin tōn ēmerōn toy agnismoy eōs oy prosēnechthē yper enos ekastoy aytōn ē prosphora. Lematy: τότε, ὁ, Παῦλος, παραλαμβάνω, ἀνήρ, ἔχω, ἡμέρα, σύν, αὐτός, ἁγνίζω, εἴσειμι, εἰς, ἱερός, διαγγέλλω, ἐκπλήρωσις, ἁγνισμός, ἕως, ὅς, προσφέρω, ὑπέρ, εἷς, ἕκαστος, προσφορά."
+    },
+    {
+      "id": "orig.ACT.21.27",
+      "verseNumber": 27,
+      "text": "Ὡς δὲ ἔμελλον αἱ ἑπτὰ ἡμέραι συντελεῖσθαι, οἱ ἀπὸ τῆς Ἀσίας Ἰουδαῖοι θεασάμενοι αὐτὸν ἐν τῷ ἱερῷ συνέχεον πάντα τὸν ὄχλον καὶ ἐπέβαλον ⸂ἐπ’ αὐτὸν τὰς χεῖρας⸃, Ōs de emellon ai epta ēmerai synteleisthai, oi apo tēs Asias Ioydaioi theasamenoi ayton en tō ierō synecheon panta ton ochlon kai epebalon ⸂ep’ ayton tas cheiras⸃, Lematy: ὡς, δέ, μέλλω, ὁ, ἑπτά, ἡμέρα, συντελέω, ἀπό, Ἀσία, Ἰουδαῖος, θεάομαι, αὐτός, ἐν, ἱερός, συγχέω, πᾶς, ὄχλος, καί, ἐπιβάλλω, ἐπί, χείρ."
+    },
+    {
+      "id": "orig.ACT.21.28",
+      "verseNumber": 28,
+      "text": "κράζοντες· Ἄνδρες Ἰσραηλῖται, βοηθεῖτε· οὗτός ἐστιν ὁ ἄνθρωπος ὁ κατὰ τοῦ λαοῦ καὶ τοῦ νόμου καὶ τοῦ τόπου τούτου πάντας ⸀πανταχῇ διδάσκων, ἔτι τε καὶ Ἕλληνας εἰσήγαγεν εἰς τὸ ἱερὸν καὶ κεκοίνωκεν τὸν ἅγιον τόπον τοῦτον. krazontes· Andres Israēlitai, boētheite· oytos estin o anthrōpos o kata toy laoy kai toy nomoy kai toy topoy toytoy pantas ⸀pantachē didaskōn, eti te kai Ellēnas eisēgagen eis to ieron kai kekoinōken ton agion topon toyton. Lematy: κράζω, ἀνήρ, Ἰσραηλίτης, βοηθέω, οὗτος, εἰμί, ὁ, ἄνθρωπος, κατά, λαός, καί, νόμος, τόπος, πᾶς, πανταχῇ, διδάσκω, ἔτι, τέ, Ἕλλην, εἰσάγω, εἰς, ἱερός, κοινόω, ἅγιος."
+    },
+    {
+      "id": "orig.ACT.21.29",
+      "verseNumber": 29,
+      "text": "ἦσαν γὰρ ⸀προεωρακότες Τρόφιμον τὸν Ἐφέσιον ἐν τῇ πόλει σὺν αὐτῷ, ὃν ἐνόμιζον ὅτι εἰς τὸ ἱερὸν εἰσήγαγεν ὁ Παῦλος. ēsan gar ⸀proeōrakotes Trophimon ton Ephesion en tē polei syn aytō, on enomizon oti eis to ieron eisēgagen o Paylos. Lematy: εἰμί, γάρ, προοράω, Τρόφιμος, ὁ, Ἐφέσιος, ἐν, πόλις, σύν, αὐτός, ὅς, νομίζω, ὅτι, εἰς, ἱερός, εἰσάγω, Παῦλος."
+    },
+    {
+      "id": "orig.ACT.21.30",
+      "verseNumber": 30,
+      "text": "ἐκινήθη τε ἡ πόλις ὅλη καὶ ἐγένετο συνδρομὴ τοῦ λαοῦ, καὶ ἐπιλαβόμενοι τοῦ Παύλου εἷλκον αὐτὸν ἔξω τοῦ ἱεροῦ, καὶ εὐθέως ἐκλείσθησαν αἱ θύραι. ekinēthē te ē polis olē kai egeneto syndromē toy laoy, kai epilabomenoi toy Payloy eilkon ayton exō toy ieroy, kai eytheōs ekleisthēsan ai thyrai. Lematy: κινέω, τέ, ὁ, πόλις, ὅλος, καί, γίνομαι, συνδρομή, λαός, ἐπιλαμβάνομαι, Παῦλος, ἕλκω, αὐτός, ἔξω, ἱερός, εὐθέως, κλείω, θύρα."
+    },
+    {
+      "id": "orig.ACT.21.31",
+      "verseNumber": 31,
+      "text": "ζητούντων ⸀τε αὐτὸν ἀποκτεῖναι ἀνέβη φάσις τῷ χιλιάρχῳ τῆς σπείρης ὅτι ὅλη ⸀συγχύννεται Ἰερουσαλήμ, zētoyntōn ⸀te ayton apokteinai anebē phasis tō chiliarchō tēs speirēs oti olē ⸀sygchynnetai Ieroysalēm, Lematy: ζητέω, τέ, αὐτός, ἀποκτείνω, ἀναβαίνω, φάσις, ὁ, χιλίαρχος, σπεῖρα, ὅτι, ὅλος, συγχέω, Ἰερουσαλήμ."
+    },
+    {
+      "id": "orig.ACT.21.32",
+      "verseNumber": 32,
+      "text": "ὃς ἐξαυτῆς παραλαβὼν στρατιώτας καὶ ἑκατοντάρχας κατέδραμεν ἐπ’ αὐτούς, οἱ δὲ ἰδόντες τὸν χιλίαρχον καὶ τοὺς στρατιώτας ἐπαύσαντο τύπτοντες τὸν Παῦλον. os exaytēs paralabōn stratiōtas kai ekatontarchas katedramen ep’ aytoys, oi de idontes ton chiliarchon kai toys stratiōtas epaysanto typtontes ton Paylon. Lematy: ὅς, ἐξαυτῆς, παραλαμβάνω, στρατιώτης, καί, ἑκατοντάρχης, κατατρέχω, ἐπί, αὐτός, ὁ, δέ, ὁράω, χιλίαρχος, παύω, τύπτω, Παῦλος."
+    },
+    {
+      "id": "orig.ACT.21.33",
+      "verseNumber": 33,
+      "text": "⸂τότε ἐγγίσας⸃ ὁ χιλίαρχος ἐπελάβετο αὐτοῦ καὶ ἐκέλευσε δεθῆναι ἁλύσεσι δυσί, καὶ ἐπυνθάνετο ⸀τίς εἴη καὶ τί ἐστιν πεποιηκώς. ⸂tote eggisas⸃ o chiliarchos epelabeto aytoy kai ekeleyse dethēnai alysesi dysi, kai epynthaneto ⸀tis eiē kai ti estin pepoiēkōs. Lematy: τότε, ἐγγίζω, ὁ, χιλίαρχος, ἐπιλαμβάνομαι, αὐτός, καί, κελεύω, δέω, ἅλυσις, δύο, πυνθάνομαι, τίς, εἰμί, ποιέω."
+    },
+    {
+      "id": "orig.ACT.21.34",
+      "verseNumber": 34,
+      "text": "ἄλλοι δὲ ἄλλο τι ⸀ἐπεφώνουν ἐν τῷ ὄχλῳ· μὴ ⸂δυναμένου δὲ αὐτοῦ⸃ γνῶναι τὸ ἀσφαλὲς διὰ τὸν θόρυβον ἐκέλευσεν ἄγεσθαι αὐτὸν εἰς τὴν παρεμβολήν. alloi de allo ti ⸀epephōnoyn en tō ochlō· mē ⸂dynamenoy de aytoy⸃ gnōnai to asphales dia ton thorybon ekeleysen agesthai ayton eis tēn parembolēn. Lematy: ἄλλος, δέ, τις, ἐπιφωνέω, ἐν, ὁ, ὄχλος, μή, δύναμαι, αὐτός, γινώσκω, ἀσφαλής, διά, θόρυβος, κελεύω, ἄγω, εἰς, παρεμβολή."
+    },
+    {
+      "id": "orig.ACT.21.35",
+      "verseNumber": 35,
+      "text": "ὅτε δὲ ἐγένετο ἐπὶ τοὺς ἀναβαθμούς, συνέβη βαστάζεσθαι αὐτὸν ὑπὸ τῶν στρατιωτῶν διὰ τὴν βίαν τοῦ ὄχλου, ote de egeneto epi toys anabathmoys, synebē bastazesthai ayton ypo tōn stratiōtōn dia tēn bian toy ochloy, Lematy: ὅτε, δέ, γίνομαι, ἐπί, ὁ, ἀναβαθμός, συμβαίνω, βαστάζω, αὐτός, ὑπό, στρατιώτης, διά, βία, ὄχλος."
+    },
+    {
+      "id": "orig.ACT.21.36",
+      "verseNumber": 36,
+      "text": "ἠκολούθει γὰρ τὸ πλῆθος τοῦ λαοῦ ⸀κράζοντες· Αἶρε αὐτόν. ēkoloythei gar to plēthos toy laoy ⸀krazontes· Aire ayton. Lematy: ἀκολουθέω, γάρ, ὁ, πλῆθος, λαός, κράζω, αἴρω, αὐτός."
+    },
+    {
+      "id": "orig.ACT.21.37",
+      "verseNumber": 37,
+      "text": "Μέλλων τε εἰσάγεσθαι εἰς τὴν παρεμβολὴν ὁ Παῦλος λέγει τῷ χιλιάρχῳ· Εἰ ἔξεστίν μοι εἰπεῖν ⸀τι πρὸς σέ; ὁ δὲ ἔφη· Ἑλληνιστὶ γινώσκεις; Mellōn te eisagesthai eis tēn parembolēn o Paylos legei tō chiliarchō· Ei exestin moi eipein ⸀ti pros se; o de ephē· Ellēnisti ginōskeis; Lematy: μέλλω, τέ, εἰσάγω, εἰς, ὁ, παρεμβολή, Παῦλος, λέγω, χιλίαρχος, εἰ, ἔξεστι(ν), ἐγώ, τις, πρός, σύ, δέ, φημί, Ἑλληνιστί, γινώσκω."
+    },
+    {
+      "id": "orig.ACT.21.38",
+      "verseNumber": 38,
+      "text": "οὐκ ἄρα σὺ εἶ ὁ Αἰγύπτιος ὁ πρὸ τούτων τῶν ἡμερῶν ἀναστατώσας καὶ ἐξαγαγὼν εἰς τὴν ἔρημον τοὺς τετρακισχιλίους ἄνδρας τῶν σικαρίων; oyk ara sy ei o Aigyptios o pro toytōn tōn ēmerōn anastatōsas kai exagagōn eis tēn erēmon toys tetrakischilioys andras tōn sikariōn; Lematy: οὐ, ἄρα, σύ, εἰμί, ὁ, Αἰγύπτιος, πρό, οὗτος, ἡμέρα, ἀναστατόω, καί, ἐξάγω, εἰς, ἔρημος, τετρακισχίλιοι, ἀνήρ, σικάριος."
+    },
+    {
+      "id": "orig.ACT.21.39",
+      "verseNumber": 39,
+      "text": "εἶπεν δὲ ὁ Παῦλος· Ἐγὼ ἄνθρωπος μέν εἰμι Ἰουδαῖος, Ταρσεὺς τῆς Κιλικίας, οὐκ ἀσήμου πόλεως πολίτης· δέομαι δέ σου, ἐπίτρεψόν μοι λαλῆσαι πρὸς τὸν λαόν. eipen de o Paylos· Egō anthrōpos men eimi Ioydaios, Tarseys tēs Kilikias, oyk asēmoy poleōs politēs· deomai de soy, epitrepson moi lalēsai pros ton laon. Lematy: λέγω, δέ, ὁ, Παῦλος, ἐγώ, ἄνθρωπος, μέν, εἰμί, Ἰουδαῖος, Ταρσεύς, Κιλικία, οὐ, ἄσημος, πόλις, πολίτης, δέομαι, σύ, ἐπιτρέπω, λαλέω, πρός, λαός."
+    },
+    {
+      "id": "orig.ACT.21.40",
+      "verseNumber": 40,
+      "text": "ἐπιτρέψαντος δὲ αὐτοῦ ὁ Παῦλος ἑστὼς ἐπὶ τῶν ἀναβαθμῶν κατέσεισε τῇ χειρὶ τῷ λαῷ, πολλῆς δὲ σιγῆς γενομένης ⸀προσεφώνησεν τῇ Ἑβραΐδι διαλέκτῳ λέγων epitrepsantos de aytoy o Paylos estōs epi tōn anabathmōn kateseise tē cheiri tō laō, pollēs de sigēs genomenēs ⸀prosephōnēsen tē Ebraidi dialektō legōn Lematy: ἐπιτρέπω, δέ, αὐτός, ὁ, Παῦλος, ἵστημι, ἐπί, ἀναβαθμός, κατασείω, χείρ, λαός, πολύς, σιγή, γίνομαι, προσφωνέω, Ἑβραΐς, διάλεκτος, λέγω."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.ACT.21.1",
+      "title": "Warstwa Głębia",
+      "text": "Rozdział prowadzi Pawła od modlitwy na brzegu w Tyrze do schodów koszar w Jerozolimie; proroctwo Agabosa spełnia się w łańcuchach. εὐαγγελιστής — „głosiciel dobrej nowiny”, spójnie z εὐαγγέλιον jako „dobra nowina”. Karta decyzji. ἁγνισμός — „oczyszczenie” w świątyni; przekład nie nazywa obrzędu nazwą spoza tekstu. χιλίαρχος — „dowódca oddziału” (dosłownie dowódca tysiąca), σπεῖρα — oddział; παρεμβολή — „koszary”. Karta decyzji. σικάριοι — „sykariusze”, ludzie od sztyletów; nazwa zachowana jako nazwa ugrupowania. „Niech się stanie wola Pana” — odpowiedź wspólnoty, gdy Paweł nie daje się przekonać; tekst nie rozstrzyga sporu o posłuszeństwo proroczym ostrzeżeniom. μυριάδες w wersecie dwudziestym — „dziesiątki tysięcy”, liczba słownie i bez dokładnego liczenia wierzących. Karty decyzji εὐαγγελιστής (werset ósmy). A) „głosiciel dobrej nowiny” (rekomenduję; spójnie z „dobra nowina”) czy B) „ewangelista” (utrwalone)? Status: YELLOW. χιλίαρχος i παρεμβολή (wersety trzydziesty pierwszy i trzydziesty czwarty). A) „dowódca oddziału” i „koszary” (rekomenduję; zrozumiale) czy B) „trybun” i „obóz” (rzymskie nazwy)? Status: YELLOW. ἔθνη (wersety jedenasty i dziewiętnasty). A) „narody” (rekomenduję; dosłownie i bez pogardy) czy B) „poganie” (utrwalone, lecz obciążone)? Status: YELLOW. πρεσβύτεροι (werset osiemnasty). A) „starsi” (rekomenduję; dosłownie) czy B) „prezbiterzy” (transkrypcja)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli SBLGNT / MorphGNT, lokalny plik źródłowy 65-Ac-morphgnt.txt — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety greckie w podstawie: 40; pozycje numeracji Przekładu: 40; karty YELLOW: 4; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.ACT.21.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. „Jestem gotów nie tylko być związany, lecz także umrzeć w Jeruzalem za imię Pana Jezusa”. Pytania: Czy płacz bliskich łamie moje serce, czy zatrzymuje posłuszeństwo? Czy mówię: niech się stanie wola Pana? Czy jestem gotów za imię Jezusa? Gest na dziś: Pomódl się na kolanach z kimś, kogo odprowadzasz w trudną drogę. Modlitwa: Panie Jezu, niech się stanie Twoja wola. Daj mi gotowość Pawła i pokój tych, którzy go odprowadzali. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

@@ -1,0 +1,586 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "MRK",
+  "slug": "marka",
+  "bookName": "Ewangelia Marka",
+  "shortRef": "Mk 4",
+  "chapter": 4,
+  "chapterTitle": "Ewangelia Marka — Rozdział 4",
+  "expectedVerseCount": 41,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "sblgnt",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/marka/4/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Przypowieści o słowie i uciszenie burzy",
+      "startVerse": 1,
+      "endVerse": 41
+    }
+  ],
+  "verses": [
+    {
+      "id": "MRK.4.1",
+      "number": 1,
+      "text": "I znów zaczął nauczać nad morzem. I zbiera się do Niego bardzo wielki tłum, tak że wszedłszy do łodzi, siedział na morzu, a cały tłum był przy morzu na lądzie.",
+      "sourceRefs": [
+        "orig.MRK.4.1"
+      ]
+    },
+    {
+      "id": "MRK.4.2",
+      "number": 2,
+      "text": "I nauczał ich wiele w przypowieściach, i mówił do nich w swoim nauczaniu:",
+      "sourceRefs": [
+        "orig.MRK.4.2"
+      ]
+    },
+    {
+      "id": "MRK.4.3",
+      "number": 3,
+      "text": "»Słuchajcie! Oto siewca wyszedł siać.",
+      "sourceRefs": [
+        "orig.MRK.4.3"
+      ]
+    },
+    {
+      "id": "MRK.4.4",
+      "number": 4,
+      "text": "I stało się przy siewie, że jedno padło przy drodze, i przyleciały ptaki, i wydziobały je.",
+      "sourceRefs": [
+        "orig.MRK.4.4"
+      ]
+    },
+    {
+      "id": "MRK.4.5",
+      "number": 5,
+      "text": "A inne padło na grunt skalisty, gdzie nie miało wiele ziemi, i zaraz wzeszło, bo nie miało głębokości ziemi;",
+      "sourceRefs": [
+        "orig.MRK.4.5"
+      ]
+    },
+    {
+      "id": "MRK.4.6",
+      "number": 6,
+      "text": "a gdy wzeszło słońce, zostało przypalone i uschło, bo nie miało korzenia.",
+      "sourceRefs": [
+        "orig.MRK.4.6"
+      ]
+    },
+    {
+      "id": "MRK.4.7",
+      "number": 7,
+      "text": "A inne padło między ciernie, i ciernie wyrosły, i zagłuszyły je, i nie wydało owocu.",
+      "sourceRefs": [
+        "orig.MRK.4.7"
+      ]
+    },
+    {
+      "id": "MRK.4.8",
+      "number": 8,
+      "text": "A inne padły na ziemię dobrą, i wydawały owoc, wschodząc i rosnąc, i przynosiły: jedno trzydziestokrotny, jedno sześćdziesięciokrotny, a jedno stokrotny«.",
+      "sourceRefs": [
+        "orig.MRK.4.8"
+      ]
+    },
+    {
+      "id": "MRK.4.9",
+      "number": 9,
+      "text": "I mówił: »Kto ma uszy do słuchania, niech słucha«.",
+      "sourceRefs": [
+        "orig.MRK.4.9"
+      ]
+    },
+    {
+      "id": "MRK.4.10",
+      "number": 10,
+      "text": "A gdy był sam, ci wokół Niego wraz z dwunastoma pytali Go o przypowieści.",
+      "sourceRefs": [
+        "orig.MRK.4.10"
+      ]
+    },
+    {
+      "id": "MRK.4.11",
+      "number": 11,
+      "text": "I mówił do nich: »Wam dana jest tajemnica królestwa Boga; tamtym zaś, którzy są na zewnątrz, wszystko dzieje się w przypowieściach,",
+      "sourceRefs": [
+        "orig.MRK.4.11"
+      ]
+    },
+    {
+      "id": "MRK.4.12",
+      "number": 12,
+      "text": "aby patrząc, patrzyli, a nie widzieli, i słuchając, słyszeli, a nie rozumieli, żeby się nie nawrócili i nie było im odpuszczone«.",
+      "sourceRefs": [
+        "orig.MRK.4.12"
+      ]
+    },
+    {
+      "id": "MRK.4.13",
+      "number": 13,
+      "text": "I mówi do nich: »Nie znacie tej przypowieści, a jak poznacie wszystkie przypowieści?",
+      "sourceRefs": [
+        "orig.MRK.4.13"
+      ]
+    },
+    {
+      "id": "MRK.4.14",
+      "number": 14,
+      "text": "Siewca sieje słowo.",
+      "sourceRefs": [
+        "orig.MRK.4.14"
+      ]
+    },
+    {
+      "id": "MRK.4.15",
+      "number": 15,
+      "text": "A tymi przy drodze, gdzie sieje się słowo, są ci, którzy gdy usłyszą, zaraz przychodzi szatan i zabiera słowo zasiane w nich.",
+      "sourceRefs": [
+        "orig.MRK.4.15"
+      ]
+    },
+    {
+      "id": "MRK.4.16",
+      "number": 16,
+      "text": "A podobnie tymi, którzy są zasiani na gruntach skalistych, są ci, którzy gdy usłyszą słowo, zaraz z radością je przyjmują,",
+      "sourceRefs": [
+        "orig.MRK.4.16"
+      ]
+    },
+    {
+      "id": "MRK.4.17",
+      "number": 17,
+      "text": "i nie mają w sobie korzenia, lecz są chwilowi; potem, gdy nastaje ucisk albo prześladowanie z powodu słowa, zaraz się gorszą.",
+      "sourceRefs": [
+        "orig.MRK.4.17"
+      ]
+    },
+    {
+      "id": "MRK.4.18",
+      "number": 18,
+      "text": "A inni są tymi zasianymi między ciernie: to ci, którzy usłyszeli słowo,",
+      "sourceRefs": [
+        "orig.MRK.4.18"
+      ]
+    },
+    {
+      "id": "MRK.4.19",
+      "number": 19,
+      "text": "a troski wieku, i zwodniczość bogactwa, i żądze co do pozostałych rzeczy, wchodząc, zagłuszają słowo, i staje się bezowocne.",
+      "sourceRefs": [
+        "orig.MRK.4.19"
+      ]
+    },
+    {
+      "id": "MRK.4.20",
+      "number": 20,
+      "text": "A tamci są tymi zasianymi na ziemię dobrą, którzy słuchają słowa, i przyjmują, i owocują: jedno trzydziestokrotnie, jedno sześćdziesięciokrotnie, a jedno stokrotnie«.",
+      "sourceRefs": [
+        "orig.MRK.4.20"
+      ]
+    },
+    {
+      "id": "MRK.4.21",
+      "number": 21,
+      "text": "I mówił do nich: »Czy lampa przychodzi po to, żeby ją postawiono pod korcem albo pod łóżkiem? Czy nie po to, żeby ją postawiono na świeczniku?",
+      "sourceRefs": [
+        "orig.MRK.4.21"
+      ]
+    },
+    {
+      "id": "MRK.4.22",
+      "number": 22,
+      "text": "Bo nie ma nic ukrytego, chyba że po to, aby zostało ujawnione, ani nie stało się nic tajemnego, lecz po to, aby wyszło na jaw.",
+      "sourceRefs": [
+        "orig.MRK.4.22"
+      ]
+    },
+    {
+      "id": "MRK.4.23",
+      "number": 23,
+      "text": "Jeśli ktoś ma uszy do słuchania, niech słucha«.",
+      "sourceRefs": [
+        "orig.MRK.4.23"
+      ]
+    },
+    {
+      "id": "MRK.4.24",
+      "number": 24,
+      "text": "I mówił do nich: »Uważajcie, czego słuchacie. Jaką miarą mierzycie, taką wam odmierzą i jeszcze wam dołożą.",
+      "sourceRefs": [
+        "orig.MRK.4.24"
+      ]
+    },
+    {
+      "id": "MRK.4.25",
+      "number": 25,
+      "text": "Kto bowiem ma, będzie mu dane; a kto nie ma, i to, co ma, będzie mu zabrane«.",
+      "sourceRefs": [
+        "orig.MRK.4.25"
+      ]
+    },
+    {
+      "id": "MRK.4.26",
+      "number": 26,
+      "text": "I mówił: »Tak jest z królestwem Boga, jak gdyby człowiek rzucił ziarno na ziemię",
+      "sourceRefs": [
+        "orig.MRK.4.26"
+      ]
+    },
+    {
+      "id": "MRK.4.27",
+      "number": 27,
+      "text": "i spał, i wstawał nocą i dniem, a ziarno kiełkuje i rośnie, on sam nie wie jak.",
+      "sourceRefs": [
+        "orig.MRK.4.27"
+      ]
+    },
+    {
+      "id": "MRK.4.28",
+      "number": 28,
+      "text": "Ziemia sama z siebie owocuje: najpierw źdźbło, potem kłos, potem pełne ziarno w kłosie.",
+      "sourceRefs": [
+        "orig.MRK.4.28"
+      ]
+    },
+    {
+      "id": "MRK.4.29",
+      "number": 29,
+      "text": "A gdy owoc dojrzeje, zaraz posyła sierp, bo nadeszło żniwo«.",
+      "sourceRefs": [
+        "orig.MRK.4.29"
+      ]
+    },
+    {
+      "id": "MRK.4.30",
+      "number": 30,
+      "text": "I mówił: »Jak porównamy królestwo Boga albo w jakiej przypowieści je przedstawimy?",
+      "sourceRefs": [
+        "orig.MRK.4.30"
+      ]
+    },
+    {
+      "id": "MRK.4.31",
+      "number": 31,
+      "text": "Jak ziarnko gorczycy, które, gdy zostanie zasiane na ziemi, jest mniejsze od wszystkich nasion na ziemi —",
+      "sourceRefs": [
+        "orig.MRK.4.31"
+      ]
+    },
+    {
+      "id": "MRK.4.32",
+      "number": 32,
+      "text": "a gdy zostanie zasiane, wschodzi i staje się większe od wszystkich warzyw, i wypuszcza wielkie gałęzie, tak że ptaki nieba mogą gnieździć się w jego cieniu«.",
+      "sourceRefs": [
+        "orig.MRK.4.32"
+      ]
+    },
+    {
+      "id": "MRK.4.33",
+      "number": 33,
+      "text": "I w wielu takich przypowieściach mówił do nich słowo, tak jak mogli słuchać;",
+      "sourceRefs": [
+        "orig.MRK.4.33"
+      ]
+    },
+    {
+      "id": "MRK.4.34",
+      "number": 34,
+      "text": "a bez przypowieści nie mówił do nich, osobno zaś swoim uczniom wszystko wyjaśniał.",
+      "sourceRefs": [
+        "orig.MRK.4.34"
+      ]
+    },
+    {
+      "id": "MRK.4.35",
+      "number": 35,
+      "text": "I mówi do nich tego dnia, gdy nastał wieczór: »Przeprawmy się na drugą stronę«.",
+      "sourceRefs": [
+        "orig.MRK.4.35"
+      ]
+    },
+    {
+      "id": "MRK.4.36",
+      "number": 36,
+      "text": "I zostawiwszy tłum, biorą Go, tak jak był, w łodzi, a inne łodzie były z Nim.",
+      "sourceRefs": [
+        "orig.MRK.4.36"
+      ]
+    },
+    {
+      "id": "MRK.4.37",
+      "number": 37,
+      "text": "I zrywa się wielka wichura, a fale biły w łódź, tak że łódź już się napełniała.",
+      "sourceRefs": [
+        "orig.MRK.4.37"
+      ]
+    },
+    {
+      "id": "MRK.4.38",
+      "number": 38,
+      "text": "A On był na rufie, śpiąc na poduszce; i budzą Go, i mówią Mu: »Nauczycielu, nie zależy Ci na tym, że giniemy?«",
+      "sourceRefs": [
+        "orig.MRK.4.38"
+      ]
+    },
+    {
+      "id": "MRK.4.39",
+      "number": 39,
+      "text": "I obudziwszy się, zgromił wiatr i powiedział morzu: »Milcz, ucisz się!« I wiatr ustał, i nastała wielka cisza.",
+      "sourceRefs": [
+        "orig.MRK.4.39"
+      ]
+    },
+    {
+      "id": "MRK.4.40",
+      "number": 40,
+      "text": "I powiedział do nich: »Dlaczego jesteście bojaźliwi? Jeszcze nie macie wiary?«",
+      "sourceRefs": [
+        "orig.MRK.4.40"
+      ]
+    },
+    {
+      "id": "MRK.4.41",
+      "number": 41,
+      "text": "I zlękli się wielkim lękiem, i mówili do siebie nawzajem: »Kim więc On jest, że i wiatr, i morze są Mu posłuszne?«",
+      "sourceRefs": [
+        "orig.MRK.4.41"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.MRK.4.1",
+      "verseNumber": 1,
+      "text": "Καὶ πάλιν ἤρξατο διδάσκειν παρὰ τὴν θάλασσαν. καὶ ⸀συνάγεται πρὸς αὐτὸν ὄχλος ⸀πλεῖστος, ὥστε αὐτὸν ⸂εἰς πλοῖον ἐμβάντα⸃ καθῆσθαι ἐν τῇ θαλάσσῃ, καὶ πᾶς ὁ ὄχλος πρὸς τὴν θάλασσαν ἐπὶ τῆς γῆς ⸀ἦσαν. Kai palin ērxato didaskein para tēn thalassan. kai ⸀synagetai pros ayton ochlos ⸀pleistos, ōste ayton ⸂eis ploion embanta⸃ kathēsthai en tē thalassē, kai pas o ochlos pros tēn thalassan epi tēs gēs ⸀ēsan. Lematy: καί, πάλιν, ἄρχω, διδάσκω, παρά, ὁ, θάλασσα, συνάγω, πρός, αὐτός, ὄχλος, πολύς, ὥστε, εἰς, πλοῖον, ἐμβαίνω, κάθημαι, ἐν, πᾶς, ἐπί, γῆ, εἰμί."
+    },
+    {
+      "id": "orig.MRK.4.2",
+      "verseNumber": 2,
+      "text": "καὶ ἐδίδασκεν αὐτοὺς ἐν παραβολαῖς πολλά καὶ ἔλεγεν αὐτοῖς ἐν τῇ διδαχῇ αὐτοῦ· kai edidasken aytoys en parabolais polla kai elegen aytois en tē didachē aytoy· Lematy: καί, διδάσκω, αὐτός, ἐν, παραβολή, πολύς, λέγω, ὁ, διδαχή."
+    },
+    {
+      "id": "orig.MRK.4.3",
+      "verseNumber": 3,
+      "text": "Ἀκούετε. ἰδοὺ ἐξῆλθεν ὁ ⸀σπείρων σπεῖραι. Akoyete. idoy exēlthen o ⸀speirōn speirai. Lematy: ἀκούω, ἰδού, ἐξέρχομαι, ὁ, σπείρω."
+    },
+    {
+      "id": "orig.MRK.4.4",
+      "verseNumber": 4,
+      "text": "καὶ ἐγένετο ἐν τῷ σπείρειν ὃ μὲν ἔπεσεν παρὰ τὴν ὁδόν, καὶ ἦλθεν τὰ πετεινὰ καὶ κατέφαγεν αὐτό. kai egeneto en tō speirein o men epesen para tēn odon, kai ēlthen ta peteina kai katephagen ayto. Lematy: καί, γίνομαι, ἐν, ὁ, σπείρω, ὅς, μέν, πίπτω, παρά, ὁδός, ἔρχομαι, πετεινόν, κατεσθίω, αὐτός."
+    },
+    {
+      "id": "orig.MRK.4.5",
+      "verseNumber": 5,
+      "text": "⸂καὶ ἄλλο⸃ ἔπεσεν ἐπὶ τὸ πετρῶδες ⸀ὅπου οὐκ εἶχεν γῆν πολλήν, καὶ ⸀εὐθὺς ἐξανέτειλεν διὰ τὸ μὴ ἔχειν βάθος γῆς· ⸂kai allo⸃ epesen epi to petrōdes ⸀opoy oyk eichen gēn pollēn, kai ⸀eythys exaneteilen dia to mē echein bathos gēs· Lematy: καί, ἄλλος, πίπτω, ἐπί, ὁ, πετρῶδες, ὅπου, οὐ, ἔχω, γῆ, πολύς, εὐθύς, ἐξανατέλλω, διά, μή, βάθος."
+    },
+    {
+      "id": "orig.MRK.4.6",
+      "verseNumber": 6,
+      "text": "⸂καὶ ὅτε ἀνέτειλεν ὁ ἥλιος⸃ ⸀ἐκαυματίσθη καὶ διὰ τὸ μὴ ἔχειν ῥίζαν ἐξηράνθη. ⸂kai ote aneteilen o ēlios⸃ ⸀ekaymatisthē kai dia to mē echein rizan exēranthē. Lematy: καί, ὅτε, ἀνατέλλω, ὁ, ἥλιος, καυματίζω, διά, μή, ἔχω, ῥίζα, ξηραίνω."
+    },
+    {
+      "id": "orig.MRK.4.7",
+      "verseNumber": 7,
+      "text": "καὶ ἄλλο ἔπεσεν εἰς τὰς ἀκάνθας, καὶ ἀνέβησαν αἱ ἄκανθαι καὶ συνέπνιξαν αὐτό, καὶ καρπὸν οὐκ ἔδωκεν. kai allo epesen eis tas akanthas, kai anebēsan ai akanthai kai synepnixan ayto, kai karpon oyk edōken. Lematy: καί, ἄλλος, πίπτω, εἰς, ὁ, ἄκανθα, ἀναβαίνω, συμπνίγω, αὐτός, καρπός, οὐ, δίδωμι."
+    },
+    {
+      "id": "orig.MRK.4.8",
+      "verseNumber": 8,
+      "text": "καὶ ⸀ἄλλα ἔπεσεν εἰς τὴν γῆν τὴν καλήν, καὶ ἐδίδου καρπὸν ἀναβαίνοντα καὶ ⸀αὐξανόμενα, καὶ ἔφερεν ⸂ἓν τριάκοντα καὶ ἓν ἑξήκοντα καὶ ἓν⸃ ἑκατόν. kai ⸀alla epesen eis tēn gēn tēn kalēn, kai edidoy karpon anabainonta kai ⸀ayxanomena, kai epheren ⸂en triakonta kai en exēkonta kai en⸃ ekaton. Lematy: καί, ἄλλος, πίπτω, εἰς, ὁ, γῆ, καλός, δίδωμι, καρπός, ἀναβαίνω, αὐξάνω, φέρω, εἷς, τριάκοντα, ἑξήκοντα, ἑκατόν."
+    },
+    {
+      "id": "orig.MRK.4.9",
+      "verseNumber": 9,
+      "text": "καὶ ἔλεγεν· ⸂Ὃς ἔχει⸃ ὦτα ἀκούειν ἀκουέτω. kai elegen· ⸂Os echei⸃ ōta akoyein akoyetō. Lematy: καί, λέγω, ὅς, ἔχω, οὖς, ἀκούω."
+    },
+    {
+      "id": "orig.MRK.4.10",
+      "verseNumber": 10,
+      "text": "⸂Καὶ ὅτε⸃ ἐγένετο κατὰ μόνας, ⸀ἠρώτων αὐτὸν οἱ περὶ αὐτὸν σὺν τοῖς δώδεκα ⸂τὰς παραβολάς⸃. ⸂Kai ote⸃ egeneto kata monas, ⸀ērōtōn ayton oi peri ayton syn tois dōdeka ⸂tas parabolas⸃. Lematy: καί, ὅτε, γίνομαι, κατά, μόνος, ἐρωτάω, αὐτός, ὁ, περί, σύν, δώδεκα, παραβολή."
+    },
+    {
+      "id": "orig.MRK.4.11",
+      "verseNumber": 11,
+      "text": "καὶ ἔλεγεν αὐτοῖς· Ὑμῖν ⸂τὸ μυστήριον δέδοται⸃ τῆς βασιλείας τοῦ θεοῦ· ἐκείνοις δὲ τοῖς ἔξω ἐν παραβολαῖς τὰ πάντα γίνεται, kai elegen aytois· Ymin ⸂to mystērion dedotai⸃ tēs basileias toy theoy· ekeinois de tois exō en parabolais ta panta ginetai, Lematy: καί, λέγω, αὐτός, σύ, ὁ, μυστήριον, δίδωμι, βασιλεία, θεός, ἐκεῖνος, δέ, ἔξω, ἐν, παραβολή, πᾶς, γίνομαι."
+    },
+    {
+      "id": "orig.MRK.4.12",
+      "verseNumber": 12,
+      "text": "ἵνα βλέποντες βλέπωσι καὶ μὴ ἴδωσιν, καὶ ἀκούοντες ἀκούωσι καὶ μὴ συνιῶσιν, μήποτε ἐπιστρέψωσιν καὶ ἀφεθῇ ⸀αὐτοῖς. ina blepontes blepōsi kai mē idōsin, kai akoyontes akoyōsi kai mē syniōsin, mēpote epistrepsōsin kai aphethē ⸀aytois. Lematy: ἵνα, βλέπω, καί, μή, ὁράω, ἀκούω, συνίημι, μήποτε, ἐπιστρέφω, ἀφίημι, αὐτός."
+    },
+    {
+      "id": "orig.MRK.4.13",
+      "verseNumber": 13,
+      "text": "Καὶ λέγει αὐτοῖς· Οὐκ οἴδατε τὴν παραβολὴν ταύτην, καὶ πῶς πάσας τὰς παραβολὰς γνώσεσθε; Kai legei aytois· Oyk oidate tēn parabolēn taytēn, kai pōs pasas tas parabolas gnōsesthe; Lematy: καί, λέγω, αὐτός, οὐ, οἶδα, ὁ, παραβολή, οὗτος, πῶς, πᾶς, γινώσκω."
+    },
+    {
+      "id": "orig.MRK.4.14",
+      "verseNumber": 14,
+      "text": "ὁ σπείρων τὸν λόγον σπείρει. o speirōn ton logon speirei. Lematy: ὁ, σπείρω, λόγος."
+    },
+    {
+      "id": "orig.MRK.4.15",
+      "verseNumber": 15,
+      "text": "οὗτοι δέ εἰσιν οἱ παρὰ τὴν ὁδὸν ὅπου σπείρεται ὁ λόγος, καὶ ὅταν ἀκούσωσιν ⸀εὐθὺς ἔρχεται ὁ Σατανᾶς καὶ αἴρει τὸν λόγον τὸν ἐσπαρμένον ⸂εἰς αὐτούς⸃. oytoi de eisin oi para tēn odon opoy speiretai o logos, kai otan akoysōsin ⸀eythys erchetai o Satanas kai airei ton logon ton esparmenon ⸂eis aytoys⸃. Lematy: οὗτος, δέ, εἰμί, ὁ, παρά, ὁδός, ὅπου, σπείρω, λόγος, καί, ὅταν, ἀκούω, εὐθύς, ἔρχομαι, Σατανᾶς, αἴρω, εἰς, αὐτός."
+    },
+    {
+      "id": "orig.MRK.4.16",
+      "verseNumber": 16,
+      "text": "καὶ οὗτοί εἰσιν ⸀ὁμοίως οἱ ἐπὶ τὰ πετρώδη σπειρόμενοι, οἳ ὅταν ἀκούσωσιν τὸν λόγον ⸀εὐθὺς μετὰ χαρᾶς λαμβάνουσιν αὐτόν, kai oytoi eisin ⸀omoiōs oi epi ta petrōdē speiromenoi, oi otan akoysōsin ton logon ⸀eythys meta charas lambanoysin ayton, Lematy: καί, οὗτος, εἰμί, ὁμοίως, ὁ, ἐπί, πετρῶδες, σπείρω, ὅς, ὅταν, ἀκούω, λόγος, εὐθύς, μετά, χαρά, λαμβάνω, αὐτός."
+    },
+    {
+      "id": "orig.MRK.4.17",
+      "verseNumber": 17,
+      "text": "καὶ οὐκ ἔχουσιν ῥίζαν ἐν ἑαυτοῖς ἀλλὰ πρόσκαιροί εἰσιν, εἶτα γενομένης θλίψεως ἢ διωγμοῦ διὰ τὸν λόγον ⸀εὐθὺς σκανδαλίζονται. kai oyk echoysin rizan en eaytois alla proskairoi eisin, eita genomenēs thlipseōs ē diōgmoy dia ton logon ⸀eythys skandalizontai. Lematy: καί, οὐ, ἔχω, ῥίζα, ἐν, ἑαυτοῦ, ἀλλά, πρόσκαιρος, εἰμί, εἶτα, γίνομαι, θλῖψις, ἤ, διωγμός, διά, ὁ, λόγος, εὐθύς, σκανδαλίζω."
+    },
+    {
+      "id": "orig.MRK.4.18",
+      "verseNumber": 18,
+      "text": "καὶ ⸀ἄλλοι εἰσὶν οἱ εἰς τὰς ἀκάνθας σπειρόμενοι· ⸂οὗτοί εἰσιν⸃ οἱ τὸν λόγον ⸀ἀκούσαντες, kai ⸀alloi eisin oi eis tas akanthas speiromenoi· ⸂oytoi eisin⸃ oi ton logon ⸀akoysantes, Lematy: καί, ἄλλος, εἰμί, ὁ, εἰς, ἄκανθα, σπείρω, οὗτος, λόγος, ἀκούω."
+    },
+    {
+      "id": "orig.MRK.4.19",
+      "verseNumber": 19,
+      "text": "καὶ αἱ μέριμναι τοῦ ⸀αἰῶνος καὶ ἡ ἀπάτη τοῦ πλούτου καὶ αἱ περὶ τὰ λοιπὰ ἐπιθυμίαι εἰσπορευόμεναι συμπνίγουσιν τὸν λόγον, καὶ ἄκαρπος γίνεται. kai ai merimnai toy ⸀aiōnos kai ē apatē toy ploytoy kai ai peri ta loipa epithymiai eisporeyomenai sympnigoysin ton logon, kai akarpos ginetai. Lematy: καί, ὁ, μέριμνα, αἰών, ἀπάτη, πλοῦτος, περί, λοιπός, ἐπιθυμία, εἰσπορεύομαι, συμπνίγω, λόγος, ἄκαρπος, γίνομαι."
+    },
+    {
+      "id": "orig.MRK.4.20",
+      "verseNumber": 20,
+      "text": "καὶ ⸀ἐκεῖνοί εἰσιν οἱ ἐπὶ τὴν γῆν τὴν καλὴν σπαρέντες, οἵτινες ἀκούουσιν τὸν λόγον καὶ παραδέχονται καὶ καρποφοροῦσιν ⸂ἓν τριάκοντα καὶ ἓν ἑξήκοντα καὶ ἓν⸃ ἑκατόν. kai ⸀ekeinoi eisin oi epi tēn gēn tēn kalēn sparentes, oitines akoyoysin ton logon kai paradechontai kai karpophoroysin ⸂en triakonta kai en exēkonta kai en⸃ ekaton. Lematy: καί, ἐκεῖνος, εἰμί, ὁ, ἐπί, γῆ, καλός, σπείρω, ὅστις, ἀκούω, λόγος, παραδέχομαι, καρποφορέω, εἷς, τριάκοντα, ἑξήκοντα, ἑκατόν."
+    },
+    {
+      "id": "orig.MRK.4.21",
+      "verseNumber": 21,
+      "text": "Καὶ ἔλεγεν ⸀αὐτοῖς· Μήτι ⸂ἔρχεται ὁ λύχνος⸃ ἵνα ὑπὸ τὸν μόδιον τεθῇ ἢ ὑπὸ τὴν κλίνην, οὐχ ἵνα ἐπὶ τὴν λυχνίαν ⸀τεθῇ; Kai elegen ⸀aytois· Mēti ⸂erchetai o lychnos⸃ ina ypo ton modion tethē ē ypo tēn klinēn, oych ina epi tēn lychnian ⸀tethē; Lematy: καί, λέγω, αὐτός, μήτι, ἔρχομαι, ὁ, λύχνος, ἵνα, ὑπό, μόδιος, τίθημι, ἤ, κλίνη, οὐ, ἐπί, λυχνία."
+    },
+    {
+      "id": "orig.MRK.4.22",
+      "verseNumber": 22,
+      "text": "οὐ γάρ ἐστιν ⸀κρυπτὸν ἐὰν μὴ ⸀ἵνα φανερωθῇ, οὐδὲ ἐγένετο ἀπόκρυφον ἀλλ’ ἵνα ⸂ἔλθῃ εἰς φανερόν⸃. oy gar estin ⸀krypton ean mē ⸀ina phanerōthē, oyde egeneto apokryphon all’ ina ⸂elthē eis phaneron⸃. Lematy: οὐ, γάρ, εἰμί, κρυπτός, ἐάν, μή, ἵνα, φανερόω, οὐδέ, γίνομαι, ἀπόκρυφος, ἀλλά, ἔρχομαι, εἰς, φανερός."
+    },
+    {
+      "id": "orig.MRK.4.23",
+      "verseNumber": 23,
+      "text": "εἴ τις ἔχει ὦτα ἀκούειν ἀκουέτω. ei tis echei ōta akoyein akoyetō. Lematy: εἰ, τις, ἔχω, οὖς, ἀκούω."
+    },
+    {
+      "id": "orig.MRK.4.24",
+      "verseNumber": 24,
+      "text": "καὶ ἔλεγεν αὐτοῖς· Βλέπετε τί ἀκούετε. ἐν ᾧ μέτρῳ μετρεῖτε μετρηθήσεται ὑμῖν καὶ προστεθήσεται ⸀ὑμῖν. kai elegen aytois· Blepete ti akoyete. en ō metrō metreite metrēthēsetai ymin kai prostethēsetai ⸀ymin. Lematy: καί, λέγω, αὐτός, βλέπω, τίς, ἀκούω, ἐν, ὅς, μέτρον, μετρέω, σύ, προστίθημι."
+    },
+    {
+      "id": "orig.MRK.4.25",
+      "verseNumber": 25,
+      "text": "ὃς γὰρ ⸀ἔχει, δοθήσεται αὐτῷ· καὶ ὃς οὐκ ἔχει, καὶ ⸀ὃ ἔχει ἀρθήσεται ἀπ’ αὐτοῦ. os gar ⸀echei, dothēsetai aytō· kai os oyk echei, kai ⸀o echei arthēsetai ap’ aytoy. Lematy: ὅς, γάρ, ἔχω, δίδωμι, αὐτός, καί, οὐ, αἴρω, ἀπό."
+    },
+    {
+      "id": "orig.MRK.4.26",
+      "verseNumber": 26,
+      "text": "Καὶ ἔλεγεν· Οὕτως ἐστὶν ἡ βασιλεία τοῦ θεοῦ ⸀ὡς ἄνθρωπος βάλῃ τὸν σπόρον ἐπὶ τῆς γῆς Kai elegen· Oytōs estin ē basileia toy theoy ⸀ōs anthrōpos balē ton sporon epi tēs gēs Lematy: καί, λέγω, οὕτω(ς), εἰμί, ὁ, βασιλεία, θεός, ὡς, ἄνθρωπος, βάλλω, σπόρος, ἐπί, γῆ."
+    },
+    {
+      "id": "orig.MRK.4.27",
+      "verseNumber": 27,
+      "text": "καὶ καθεύδῃ καὶ ἐγείρηται νύκτα καὶ ἡμέραν, καὶ ὁ σπόρος ⸀βλαστᾷ καὶ μηκύνηται ὡς οὐκ οἶδεν αὐτός. kai katheydē kai egeirētai nykta kai ēmeran, kai o sporos ⸀blasta kai mēkynētai ōs oyk oiden aytos. Lematy: καί, καθεύδω, ἐγείρω, νύξ, ἡμέρα, ὁ, σπόρος, βλαστάνω, μηκύνομαι, ὡς, οὐ, οἶδα, αὐτός."
+    },
+    {
+      "id": "orig.MRK.4.28",
+      "verseNumber": 28,
+      "text": "⸀αὐτομάτη ἡ γῆ καρποφορεῖ, πρῶτον χόρτον, ⸂εἶτα στάχυν, εἶτα⸃ ⸂πλήρης σῖτον⸃ ἐν τῷ στάχυϊ. ⸀aytomatē ē gē karpophorei, prōton chorton, ⸂eita stachyn, eita⸃ ⸂plērēs siton⸃ en tō stachyi. Lematy: αὐτόματος, ὁ, γῆ, καρποφορέω, πρῶτος, χόρτος, εἶτα, στάχυς, πλήρης, σῖτος, ἐν."
+    },
+    {
+      "id": "orig.MRK.4.29",
+      "verseNumber": 29,
+      "text": "ὅταν δὲ ⸀παραδοῖ ὁ καρπός, ⸀εὐθὺς ἀποστέλλει τὸ δρέπανον, ὅτι παρέστηκεν ὁ θερισμός. otan de ⸀paradoi o karpos, ⸀eythys apostellei to drepanon, oti parestēken o therismos. Lematy: ὅταν, δέ, παραδίδωμι, ὁ, καρπός, εὐθύς, ἀποστέλλω, δρέπανον, ὅτι, παρίστημι, θερισμός."
+    },
+    {
+      "id": "orig.MRK.4.30",
+      "verseNumber": 30,
+      "text": "Καὶ ἔλεγεν· ⸀Πῶς ὁμοιώσωμεν τὴν βασιλείαν τοῦ θεοῦ, ἢ ἐν ⸀τίνι ⸂αὐτὴν παραβολῇ θῶμεν⸃; Kai elegen· ⸀Pōs omoiōsōmen tēn basileian toy theoy, ē en ⸀tini ⸂aytēn parabolē thōmen⸃; Lematy: καί, λέγω, πῶς, ὁμοιόω, ὁ, βασιλεία, θεός, ἤ, ἐν, τίς, αὐτός, παραβολή, τίθημι."
+    },
+    {
+      "id": "orig.MRK.4.31",
+      "verseNumber": 31,
+      "text": "ὡς ⸀κόκκῳ σινάπεως, ὃς ὅταν σπαρῇ ἐπὶ τῆς γῆς, ⸂μικρότερον ὂν⸃ πάντων τῶν ⸀σπερμάτων τῶν ἐπὶ τῆς γῆς— ōs ⸀kokkō sinapeōs, os otan sparē epi tēs gēs, ⸂mikroteron on⸃ pantōn tōn ⸀spermatōn tōn epi tēs gēs— Lematy: ὡς, κόκκος, σίναπι, ὅς, ὅταν, σπείρω, ἐπί, ὁ, γῆ, μικρός, εἰμί, πᾶς, σπέρμα."
+    },
+    {
+      "id": "orig.MRK.4.32",
+      "verseNumber": 32,
+      "text": "καὶ ὅταν σπαρῇ, ἀναβαίνει καὶ γίνεται ⸂μεῖζον πάντων τῶν λαχάνων⸃ καὶ ποιεῖ κλάδους μεγάλους, ὥστε δύνασθαι ὑπὸ τὴν σκιὰν αὐτοῦ τὰ πετεινὰ τοῦ οὐρανοῦ κατασκηνοῦν. kai otan sparē, anabainei kai ginetai ⸂meizon pantōn tōn lachanōn⸃ kai poiei kladoys megaloys, ōste dynasthai ypo tēn skian aytoy ta peteina toy oyranoy kataskēnoyn. Lematy: καί, ὅταν, σπείρω, ἀναβαίνω, γίνομαι, μέγας, πᾶς, ὁ, λάχανον, ποιέω, κλάδος, ὥστε, δύναμαι, ὑπό, σκιά, αὐτός, πετεινόν, οὐρανός, κατασκηνόω."
+    },
+    {
+      "id": "orig.MRK.4.33",
+      "verseNumber": 33,
+      "text": "Καὶ τοιαύταις παραβολαῖς πολλαῖς ἐλάλει αὐτοῖς τὸν λόγον, καθὼς ἠδύναντο ἀκούειν· Kai toiaytais parabolais pollais elalei aytois ton logon, kathōs ēdynanto akoyein· Lematy: καί, τοιοῦτος, παραβολή, πολύς, λαλέω, αὐτός, ὁ, λόγος, καθώς, δύναμαι, ἀκούω."
+    },
+    {
+      "id": "orig.MRK.4.34",
+      "verseNumber": 34,
+      "text": "χωρὶς δὲ παραβολῆς οὐκ ἐλάλει αὐτοῖς, κατ’ ἰδίαν δὲ τοῖς ⸂ἰδίοις μαθηταῖς⸃ ἐπέλυεν πάντα. chōris de parabolēs oyk elalei aytois, kat’ idian de tois ⸂idiois mathētais⸃ epelyen panta. Lematy: χωρίς, δέ, παραβολή, οὐ, λαλέω, αὐτός, κατά, ἴδιος, ὁ, μαθητής, ἐπιλύω, πᾶς."
+    },
+    {
+      "id": "orig.MRK.4.35",
+      "verseNumber": 35,
+      "text": "Καὶ λέγει αὐτοῖς ἐν ἐκείνῃ τῇ ἡμέρᾳ ὀψίας γενομένης· Διέλθωμεν εἰς τὸ πέραν. Kai legei aytois en ekeinē tē ēmera opsias genomenēs· Dielthōmen eis to peran. Lematy: καί, λέγω, αὐτός, ἐν, ἐκεῖνος, ὁ, ἡμέρα, ὀψία, γίνομαι, διέρχομαι, εἰς, πέραν."
+    },
+    {
+      "id": "orig.MRK.4.36",
+      "verseNumber": 36,
+      "text": "καὶ ἀφέντες τὸν ὄχλον παραλαμβάνουσιν αὐτὸν ὡς ἦν ἐν τῷ πλοίῳ, καὶ ἄλλα ⸀πλοῖα ἦν μετ’ αὐτοῦ. kai aphentes ton ochlon paralambanoysin ayton ōs ēn en tō ploiō, kai alla ⸀ploia ēn met’ aytoy. Lematy: καί, ἀφίημι, ὁ, ὄχλος, παραλαμβάνω, αὐτός, ὡς, εἰμί, ἐν, πλοῖον, ἄλλος, μετά."
+    },
+    {
+      "id": "orig.MRK.4.37",
+      "verseNumber": 37,
+      "text": "καὶ γίνεται λαῖλαψ ⸂μεγάλη ἀνέμου⸃, ⸂καὶ τὰ⸃ κύματα ἐπέβαλλεν εἰς τὸ πλοῖον, ὥστε ⸂ἤδη γεμίζεσθαι τὸ πλοῖον⸃. kai ginetai lailaps ⸂megalē anemoy⸃, ⸂kai ta⸃ kymata epeballen eis to ploion, ōste ⸂ēdē gemizesthai to ploion⸃. Lematy: καί, γίνομαι, λαῖλαψ, μέγας, ἄνεμος, ὁ, κῦμα, ἐπιβάλλω, εἰς, πλοῖον, ὥστε, ἤδη, γεμίζω."
+    },
+    {
+      "id": "orig.MRK.4.38",
+      "verseNumber": 38,
+      "text": "καὶ ⸂αὐτὸς ἦν⸃ ⸀ἐν τῇ πρύμνῃ ἐπὶ τὸ προσκεφάλαιον καθεύδων· καὶ ⸀ἐγείρουσιν αὐτὸν καὶ λέγουσιν αὐτῷ· Διδάσκαλε, οὐ μέλει σοι ὅτι ἀπολλύμεθα; kai ⸂aytos ēn⸃ ⸀en tē prymnē epi to proskephalaion katheydōn· kai ⸀egeiroysin ayton kai legoysin aytō· Didaskale, oy melei soi oti apollymetha; Lematy: καί, αὐτός, εἰμί, ἐν, ὁ, πρύμνα, ἐπί, προσκεφάλαιον, καθεύδω, ἐγείρω, λέγω, διδάσκαλος, οὐ, μέλει, σύ, ὅτι, ἀπόλλυμι."
+    },
+    {
+      "id": "orig.MRK.4.39",
+      "verseNumber": 39,
+      "text": "καὶ διεγερθεὶς ἐπετίμησεν τῷ ἀνέμῳ καὶ εἶπεν τῇ θαλάσσῃ· Σιώπα, πεφίμωσο. καὶ ἐκόπασεν ὁ ἄνεμος, καὶ ἐγένετο γαλήνη μεγάλη. kai diegertheis epetimēsen tō anemō kai eipen tē thalassē· Siōpa, pephimōso. kai ekopasen o anemos, kai egeneto galēnē megalē. Lematy: καί, διεγείρω, ἐπιτιμάω, ὁ, ἄνεμος, λέγω, θάλασσα, σιωπάω, φιμόω, κοπάζω, γίνομαι, γαλήνη, μέγας."
+    },
+    {
+      "id": "orig.MRK.4.40",
+      "verseNumber": 40,
+      "text": "καὶ εἶπεν αὐτοῖς· Τί δειλοί ἐστε; ⸀οὔπω ἔχετε πίστιν; kai eipen aytois· Ti deiloi este; ⸀oypō echete pistin; Lematy: καί, λέγω, αὐτός, τίς, δειλός, εἰμί, οὔπω, ἔχω, πίστις."
+    },
+    {
+      "id": "orig.MRK.4.41",
+      "verseNumber": 41,
+      "text": "καὶ ἐφοβήθησαν φόβον μέγαν, καὶ ἔλεγον πρὸς ἀλλήλους· Τίς ἄρα οὗτός ἐστιν ὅτι καὶ ὁ ἄνεμος καὶ ἡ θάλασσα ⸀ὑπακούει αὐτῷ; kai ephobēthēsan phobon megan, kai elegon pros allēloys· Tis ara oytos estin oti kai o anemos kai ē thalassa ⸀ypakoyei aytō; Lematy: καί, φοβέομαι, φόβος, μέγας, λέγω, πρός, ἀλλήλων, τίς, ἄρα, οὗτος, εἰμί, ὅτι, ὁ, ἄνεμος, θάλασσα, ὑπακούω, αὐτός."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.MRK.4.1",
+      "title": "Warstwa Głębia",
+      "text": "Siewca sieje słowo; różnica leży w gruncie: droga, skała, ciernie i ziemia dobra. „Tym, którzy są na zewnątrz” i cytat o patrzeniu bez widzenia zostawione bez łagodzenia; tajemnica królestwa jest dana uczniom. Lampa, miara i rosnące ziarno: słowo ma wyjść na jaw, słuchanie ma miarę, a wzrost dzieje się także, gdy siewca śpi. Ziarnko gorczycy: najmniejsze z nasion, a gałęzie dla ptaków nieba — kontrast zachowany dosłownie. Burza: Jezus śpi na poduszce, a pytanie uczniów o Jego troskę i Jego pytanie o wiarę stoją obok siebie bez dopisywania odpowiedzi. Karty decyzji τὸ μυστήριον (werset jedenasty). A) „tajemnica królestwa Boga” (rekomenduję) czy B) „sekret królestwa Boga” (potoczniej)? Status: YELLOW. μόδιος (werset dwudziesty pierwszy). A) „korzec” (rekomenduję; miara zboża) czy B) „naczynie” (ogólniej)? Status: YELLOW. οὔπω ἔχετε πίστιν (werset czterdziesty). A) „Jeszcze nie macie wiary?” za SBLGNT (rekomenduję) czy B) „Jak to, nie macie wiary?” (łagodniej)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli SBLGNT / MorphGNT, lokalny plik źródłowy 62-Mk-morphgnt.txt — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety greckie: 41; wersety Przekładu: 41; karty YELLOW: 3; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.MRK.4.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Słowo jest siane hojnie, a ziemia dobra słucha, przyjmuje i owocuje. Pytania: Jakim gruntem jestem dla słowa: drogą, skałą, cierniami czy ziemią dobrą? Czy w burzy wierzę, że Jezusowi zależy na mnie? Gest na dziś: Przeczytaj dziś jedno zdanie Jezusa powoli i zapisz, co masz przyjąć, zanim dzień się skończy. Modlitwa: Panie Jezu, uczyń moje serce ziemią dobrą, a w burzy naucz mnie ufać Twojej obecności. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

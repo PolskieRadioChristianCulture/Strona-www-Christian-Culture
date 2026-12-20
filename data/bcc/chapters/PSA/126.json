@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 126",
+  "chapter": 126,
+  "chapterTitle": "Księga Psalmów — Rozdział 126",
+  "expectedVerseCount": 6,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/126/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Pieśń wstępowań."
+  },
+  "pericopes": [
+    {
+      "title": "Byliśmy jak śniący",
+      "startVerse": 1,
+      "endVerse": 6
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.126.1",
+      "number": 1,
+      "text": "Gdy PAN odwrócił los Syjonu, byliśmy jak śniący.",
+      "sourceRefs": [
+        "orig.PSA.126.1"
+      ]
+    },
+    {
+      "id": "PSA.126.2",
+      "number": 2,
+      "text": "Wtedy nasze usta napełniły się śmiechem, a nasz język radosnym wołaniem; wtedy mówiono wśród narodów: „Wielkich rzeczy dokonał PAN dla nich”.",
+      "sourceRefs": [
+        "orig.PSA.126.2"
+      ]
+    },
+    {
+      "id": "PSA.126.3",
+      "number": 3,
+      "text": "Wielkich rzeczy dokonał PAN dla nas; byliśmy radośni.",
+      "sourceRefs": [
+        "orig.PSA.126.3"
+      ]
+    },
+    {
+      "id": "PSA.126.4",
+      "number": 4,
+      "text": "Przywróć, PANIE, nasz los jak strumienie w Negewie.",
+      "sourceRefs": [
+        "orig.PSA.126.4"
+      ]
+    },
+    {
+      "id": "PSA.126.5",
+      "number": 5,
+      "text": "Ci, którzy sieją we łzach, w radosnym wołaniu będą żąć.",
+      "sourceRefs": [
+        "orig.PSA.126.5"
+      ]
+    },
+    {
+      "id": "PSA.126.6",
+      "number": 6,
+      "text": "Idzie i płacze, niosąc worek nasienia; powróci z radosnym wołaniem, niosąc swoje snopy.",
+      "sourceRefs": [
+        "orig.PSA.126.6"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.126.1",
+      "verseNumber": 1,
+      "text": "שִׁיר הַֽמַּעֲלוֹת בְּשׁוּב יְהוָה אֶת שִׁיבַת צִיּוֹן הָיִינוּ כְּחֹלְמִֽים ׃ šîr hamma‘ălôṯ. bəšûḇ YHWH ’eṯ-šîḇaṯ Ṣiyyôn, hāyînû kəḥōləmîm. Lematy: שִׁיר (7892, „pieśń”); הַֽמַּעֲלוֹת (4609, „wstępowanie/stopień”); בְּשׁוּב (7725, „wracać/przywracać”); יְהוָה (3068, „PAN (JHWH)”); אֶת (853); שִׁיבַת (7870, „los/niewola”); צִיּוֹן (6726, „Syjon”); הָיִינוּ (1961); כְּחֹלְמִֽים (2492, „śnić”)."
+    },
+    {
+      "id": "orig.PSA.126.2",
+      "verseNumber": 2,
+      "text": "אָז יִמָּלֵא שְׂחוֹק פִּינוּ וּלְשׁוֹנֵנוּ רִנָּה אָז יֹאמְרוּ בַגּוֹיִם הִגְדִּיל יְהוָה לַעֲשׂוֹת עִם אֵֽלֶּה ׃ ’āz yimmālē’ śəḥôq pînû, ûləšônēnû rinnâ; ’āz yō’mərû ḇaggôyim: hiḡdîl YHWH la‘ăśôṯ ‘im-’ēlleh. Lematy: אָז (227); יִמָּלֵא (4390); שְׂחוֹק (7814, „śmiech”); פִּינוּ (6310, „usta”); וּלְשׁוֹנֵנוּ (3956, „język”); רִנָּה (7440, „radosne wołanie”); אָז (227); יֹאמְרוּ (559); בַגּוֹיִם (1471, „naród”); הִגְדִּיל (1431, „wielkim czynić”); יְהוָה (3068, „PAN (JHWH)”); לַעֲשׂוֹת (6213); עִם (5973); אֵֽלֶּה (428)."
+    },
+    {
+      "id": "orig.PSA.126.3",
+      "verseNumber": 3,
+      "text": "הִגְדִּיל יְהוָה לַעֲשׂוֹת עִמָּנוּ הָיִינוּ שְׂמֵחִֽים ׃ hiḡdîl YHWH la‘ăśôṯ ‘immānû; hāyînû śəmēḥîm. Lematy: הִגְדִּיל (1431, „wielkim czynić”); יְהוָה (3068, „PAN (JHWH)”); לַעֲשׂוֹת (6213); עִמָּנוּ (5973); הָיִינוּ (1961); שְׂמֵחִֽים (8056)."
+    },
+    {
+      "id": "orig.PSA.126.4",
+      "verseNumber": 4,
+      "text": "שׁוּבָה יְהוָה אֶת שבותנו שְׁבִיתֵנוּ כַּאֲפִיקִים בַּנֶּֽגֶב ׃ šûḇâ YHWH ’eṯ-šəḇîṯēnû ka’ăp̄îqîm banneḡeḇ. Lematy: שׁוּבָה (7725, „wracać/przywracać”); יְהוָה (3068, „PAN (JHWH)”); אֶת (853); שבותנו (7622); שְׁבִיתֵנוּ (7622); כַּאֲפִיקִים (650, „strumień/koryto”); בַּנֶּֽגֶב (5045, „Negew”)."
+    },
+    {
+      "id": "orig.PSA.126.5",
+      "verseNumber": 5,
+      "text": "הַזֹּרְעִים בְּדִמְעָה בְּרִנָּה יִקְצֹֽרוּ ׃ hazzōrə‘îm bəḏim‘â, bərinnâ yiqṣōrû. Lematy: הַזֹּרְעִים (2232, „siać”); בְּדִמְעָה (1832, „łza”); בְּרִנָּה (7440, „radosne wołanie”); יִקְצֹֽרוּ (7114, „żąć”)."
+    },
+    {
+      "id": "orig.PSA.126.6",
+      "verseNumber": 6,
+      "text": "הָלוֹךְ יֵלֵךְ וּבָכֹה נֹשֵׂא מֶֽשֶׁךְ הַזָּרַע בֹּֽא יָבוֹא בְרִנָּה נֹשֵׂא אֲלֻמֹּתָֽיו ׃ hālôḵ yēlēḵ ûḇāḵōh, nōśē’ mešeḵ-hazzāra‘; bō’-yāḇô’ ḇərinnâ, nōśē’ ’ălummōṯāyw. Lematy: הָלוֹךְ (1980); יֵלֵךְ (3212); וּבָכֹה (1058); נֹשֵׂא (5375); מֶֽשֶׁךְ (4901); הַזָּרַע (2233); בֹּֽא (935); יָבוֹא (935); בְרִנָּה (7440, „radosne wołanie”); נֹשֵׂא (5375); אֲלֻמֹּתָֽיו (485, „snop”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.126.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: Pieśń wstępowań łącząca wspomnienie odnowy z prośbą o jej dokończenie. Radość przeszłości nie usuwa łez teraźniejszego siewu. Łuk psalmu: odwrócony los Syjonu jak sen → śmiech i radosne wołanie → świadectwo narodów → wielkie rzeczy dla nas → przywróć nasz los jak strumienie w Negewie → siew we łzach, żniwo w radosnym wołaniu → płaczący siewca wraca ze snopami. שִׁיבַת / שְׁבִיתֵנוּ — los, niewola i powrót splatają się w jednym rdzeniu; przekład „los” zachowuje szerokość, karta decyzji zostawia „niewolę” i „powrót”. W wersecie czwartym źródło ma zapis ketiv i odczyt qere o tym samym znaczeniu; odnotowane bez fabrykowania wariantów. Strumienie w Negewie: suche koryta na południu nagle wypełnia woda. Odnowa ma być tak nagła i życiodajna, nie powolnym przeciekaniem. Siew i żniwo: łzy nie są przeciwieństwem wiary; siewca idzie i płacze, a jednak sieje. Radosne wołanie powtarza się trzy razy jako refren przyszłości. Karty decyzji שִׁיבַת צִיּוֹן / שְׁבִיתֵנוּ (wersety pierwszy i czwarty). A) „los Syjonu / nasz los” (rekomenduję; szeroko: niewola, powrót i odmiana) czy B) „niewolę Syjonu / naszą niewolę” (konkretniej historycznie) czy C) „powrót Syjonu / nasz powrót” (mocniej ruch powrotu)? Status: YELLOW. מֶשֶׁךְ־הַזָּרַע (werset szósty). A) „worek nasienia” (rekomenduję; obraz siewcy) czy B) „ziarno do siewu” (prościej, bez naczynia)? Status: YELLOW. הָיִינוּ שְׂמֵחִים (werset trzeci). A) „byliśmy radośni” (rekomenduję; stan wspólnoty) czy B) „staliśmy się radośni” (mocniej przemiana)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 6; wersety Przekładu: 6 (nagłówek bez numeru, połączony z wersetem pierwszym); wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.126.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy siać we łzach: pamiętać wielkie rzeczy PANA, prosić o przywrócenie i nie odkładać siewu do czasu, aż minie płacz. Pytania: Co mam dziś zasiać, choć idę z płaczem? Czy pamięć wielkich rzeczy PANA karmi moją prośbę o to, co jeszcze nieprzywrócone? Gest na dziś: Zasiej dziś jedno dobro — słowo, pomoc, modlitwę — nawet jeśli towarzyszą mu łzy. Modlitwa: PANIE, wielkich rzeczy dokonałeś dla nas. Przywróć nasz los jak strumienie w Negewie i pozwól żąć w radosnym wołaniu to, co siejemy we łzach. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

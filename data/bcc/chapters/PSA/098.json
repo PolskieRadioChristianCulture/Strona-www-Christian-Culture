@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 98",
+  "chapter": 98,
+  "chapterTitle": "Księga Psalmów — Rozdział 98",
+  "expectedVerseCount": 9,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/98/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Psalm."
+  },
+  "pericopes": [
+    {
+      "title": "Śpiewajcie PANU pieśń nową, bo cuda uczynił",
+      "startVerse": 1,
+      "endVerse": 9
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.98.1",
+      "number": 1,
+      "text": "Śpiewajcie PANU pieśń nową, bo cuda uczynił; zbawienie przyniosła Mu Jego prawica i Jego święte ramię.",
+      "sourceRefs": [
+        "orig.PSA.98.1"
+      ]
+    },
+    {
+      "id": "PSA.98.2",
+      "number": 2,
+      "text": "PAN dał poznać swoje zbawienie, przed oczami narodów objawił swoją sprawiedliwość.",
+      "sourceRefs": [
+        "orig.PSA.98.2"
+      ]
+    },
+    {
+      "id": "PSA.98.3",
+      "number": 3,
+      "text": "Pamiętał o swojej wiernej miłości i wierności dla domu Izraela; zobaczyły wszystkie krańce ziemi zbawienie naszego Boga.",
+      "sourceRefs": [
+        "orig.PSA.98.3"
+      ]
+    },
+    {
+      "id": "PSA.98.4",
+      "number": 4,
+      "text": "Wznoście okrzyk PANU, cała ziemio, wybuchajcie, śpiewajcie radośnie i grajcie psalm.",
+      "sourceRefs": [
+        "orig.PSA.98.4"
+      ]
+    },
+    {
+      "id": "PSA.98.5",
+      "number": 5,
+      "text": "Grajcie psalm PANU na lirze, na lirze i głosem pieśni.",
+      "sourceRefs": [
+        "orig.PSA.98.5"
+      ]
+    },
+    {
+      "id": "PSA.98.6",
+      "number": 6,
+      "text": "Na trąbach i głosem rogu wznoście okrzyk przed obliczem Króla, PANA.",
+      "sourceRefs": [
+        "orig.PSA.98.6"
+      ]
+    },
+    {
+      "id": "PSA.98.7",
+      "number": 7,
+      "text": "Niech huczy morze i to, co je napełnia, świat i mieszkający w nim.",
+      "sourceRefs": [
+        "orig.PSA.98.7"
+      ]
+    },
+    {
+      "id": "PSA.98.8",
+      "number": 8,
+      "text": "Rzeki niech klaszczą w dłonie, razem góry niech śpiewają radośnie",
+      "sourceRefs": [
+        "orig.PSA.98.8"
+      ]
+    },
+    {
+      "id": "PSA.98.9",
+      "number": 9,
+      "text": "przed obliczem PANA, bo przychodzi sądzić ziemię; będzie sądził świat w sprawiedliwości, a ludy w prawości.",
+      "sourceRefs": [
+        "orig.PSA.98.9"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.98.1",
+      "verseNumber": 1,
+      "text": "מִזְמוֹר שִׁירוּ לַיהוָה שִׁיר חָדָשׁ כִּי־ נִפְלָאוֹת עָשָׂה הוֹשִׁיעָה־ לּוֹ יְמִינוֹ וּזְרוֹעַ קָדְשׁוֹ mizmôr. šîrû laYHWH šîr ḥāḏāš, kî-niplā’ôṯ ‘āśâ; hôšî‘â-llô yəmînô ûzərôa‘ qoḏšô. Lematy: מִזְמוֹר (4210); שִׁירוּ (7891, „śpiewać”); לַיהוָה (3068, „PAN (JHWH)”); שִׁיר (7892); חָדָשׁ (2319); כִּי (3588, „bo/gdy”); נִפְלָאוֹת (6381); עָשָׂה (6213); הוֹשִׁיעָה (3467); יְמִינוֹ (3225); וּזְרוֹעַ (2220); קָדְשׁוֹ (6944, „świętość”)."
+    },
+    {
+      "id": "orig.PSA.98.2",
+      "verseNumber": 2,
+      "text": "הוֹדִיעַ יְהוָה יְשׁוּעָתוֹ לְעֵינֵי הַגּוֹיִם גִּלָּה צִדְקָתוֹ hôḏîa‘ YHWH yəšû‘āṯô, lə‘ênê haggôyim gillâ ṣiḏqāṯô. Lematy: הוֹדִיעַ (3045, „wiedzieć/poznać”); יְהוָה (3068, „PAN (JHWH)”); יְשׁוּעָתוֹ (3444, „zbawienie”); לְעֵינֵי (5869); הַגּוֹיִם (1471, „naród”); גִּלָּה (1540); צִדְקָתוֹ (6666)."
+    },
+    {
+      "id": "orig.PSA.98.3",
+      "verseNumber": 3,
+      "text": "זָכַר חַסְדּוֹ וֶאֱמוּנָתוֹ לְבֵית יִשְׂרָאֵל רָאוּ כָל־ אַפְסֵי־ אָרֶץ אֵת יְשׁוּעַת אֱלֹהֵינוּ zāḵar ḥasdô we’ĕmûnāṯô ləḇêṯ Yiśrā’ēl; rā’û ḵol-’ap̄sê-’āreṣ ’ēṯ yəšû‘aṯ ’ĕlōhênû. Lematy: זָכַר (2142); חַסְדּוֹ (2617, „חֶסֶד — wierna miłość (karta obowiązkowa)”); וֶאֱמוּנָתוֹ (530, „wierność”); לְבֵית (1004, „dom”); יִשְׂרָאֵל (3478); רָאוּ (7200, „widzieć”); כָל (3605, „wszystko/cały”); אַפְסֵי (657); אָרֶץ (776, „ziemia”); אֵת (853); יְשׁוּעַת (3444, „zbawienie”); אֱלֹהֵינוּ (430, „Bóg”)."
+    },
+    {
+      "id": "orig.PSA.98.4",
+      "verseNumber": 4,
+      "text": "הָרִיעוּ לַיהוָה כָּל־ הָאָרֶץ פִּצְחוּ וְרַנְּנוּ וְזַמֵּרוּ hārî‘û laYHWH kol-hā’āreṣ, piṣḥû wərannənû wəzammērû. Lematy: הָרִיעוּ (7321); לַיהוָה (3068, „PAN (JHWH)”); כָּל (3605, „wszystko/cały”); הָאָרֶץ (776, „ziemia”); פִּצְחוּ (6476); וְרַנְּנוּ (7442); וְזַמֵּרוּ (2167)."
+    },
+    {
+      "id": "orig.PSA.98.5",
+      "verseNumber": 5,
+      "text": "זַמְּרוּ לַיהוָה בְּכִנּוֹר בְּכִנּוֹר וְקוֹל זִמְרָה zammərû laYHWH bəḵinnôr, bəḵinnôr wəqôl zimrâ. Lematy: זַמְּרוּ (2167); לַיהוָה (3068, „PAN (JHWH)”); בְּכִנּוֹר (3658); בְּכִנּוֹר (3658); וְקוֹל (6963); זִמְרָה (2172)."
+    },
+    {
+      "id": "orig.PSA.98.6",
+      "verseNumber": 6,
+      "text": "בַּחֲצֹצְרוֹת וְקוֹל שׁוֹפָר הָרִיעוּ לִפְנֵי הַמֶּלֶךְ יְהוָה baḥăṣōṣərôṯ wəqôl šôp̄ār hārî‘û lip̄nê hammeleḵ YHWH. Lematy: בַּחֲצֹצְרוֹת (2689); וְקוֹל (6963); שׁוֹפָר (7782); הָרִיעוּ (7321); לִפְנֵי (6440, „oblicze”); הַמֶּלֶךְ (4428, „król”); יְהוָה (3068, „PAN (JHWH)”)."
+    },
+    {
+      "id": "orig.PSA.98.7",
+      "verseNumber": 7,
+      "text": "יִרְעַם הַיָּם וּמְלֹאוֹ תֵּבֵל וְיֹשְׁבֵי בָהּ yir‘am hayyām ûməlō’ô, tēḇēl wəyōšəḇê ḇāh. Lematy: יִרְעַם (7481); הַיָּם (3220, „morze”); וּמְלֹאוֹ (4393); תֵּבֵל (8398, „świat”); וְיֹשְׁבֵי (3427)."
+    },
+    {
+      "id": "orig.PSA.98.8",
+      "verseNumber": 8,
+      "text": "נְהָרוֹת יִמְחֲאוּ־ כָף יַחַד הָרִים יְרַנֵּנוּ nəhārôṯ yimḥă’û-ḵāp̄, yaḥaḏ hārîm yərannēnû. Lematy: נְהָרוֹת (5104, „rzeka”); יִמְחֲאוּ (4222); כָף (3709); יַחַד (3162); הָרִים (2022, „góra”); יְרַנֵּנוּ (7442)."
+    },
+    {
+      "id": "orig.PSA.98.9",
+      "verseNumber": 9,
+      "text": "לִפְנֵי־ יְהוָה כִּי בָא לִשְׁפֹּט הָאָרֶץ יִשְׁפֹּט־ תֵּבֵל בְּצֶדֶק וְעַמִּים בְּמֵישָׁרִים lip̄nê-YHWH kî ḇā’ lišpōṭ hā’āreṣ; yišpōṭ-tēḇēl bəṣeḏeq, wə‘ammîm bəmešārîm. Lematy: לִפְנֵי (6440, „oblicze”); יְהוָה (3068, „PAN (JHWH)”); כִּי (3588, „bo/gdy”); בָא (935); לִשְׁפֹּט (8199); הָאָרֶץ (776, „ziemia”); יִשְׁפֹּט (8199); תֵּבֵל (8398, „świat”); בְּצֶדֶק (6664, „sprawiedliwość”); וְעַמִּים (5971, „lud”); בְּמֵישָׁרִים (4339)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.98.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: hymn zwycięstwa i pieśń nowa; zbawienie dokonane przez prawicę PANA ogłaszane jest krańcom ziemi. Łuk psalmu: pieśń nowa za cuda → zbawienie poznane przez narody → pamiętał o wiernej miłości i wierności → okrzyk całej ziemi → lira, trąby i róg przed Królem → morze huczy, rzeki klaszczą, góry śpiewają → przychodzi sądzić w sprawiedliwości i prawości. חֶסֶד występuje raz, w parze z wiernością: „Pamiętał o swojej wiernej miłości i wierności dla domu Izraela”. Karta decyzji obowiązkowa; odpowiednik nieujednolicony do decyzji Prezesa. Prawica i święte ramię: zbawienie nie jest dziełem ludzkiej siły; psalm przypisuje je samemu PANU. Karty decyzji חֶסֶד — חַסְדּוֹ (werset trzeci), karta obowiązkowa. A) „swojej wiernej miłości” w brzmieniu przyjętym w Przekładzie tego wersetu (rekomenduję dla tego miejsca; w parze z wiernością wobec domu Izraela) czy B) „swojej łasce” (krócej) czy C) „swojej dobroci” (najprościej, lecz słabiej oddaje wierność przymierzu)? Ostateczne ujednolicenie odpowiednika חֶסֶד w całej BCC należy do Prezesa; do jego decyzji odpowiednik pozostaje nieujednolicony. Status: YELLOW. יְמִינוֹ וּזְרוֹעַ קָדְשׁוֹ (werset pierwszy). A) „Jego prawica i Jego święte ramię” (rekomenduję; zachowuje oba obrazy) czy B) „Jego potężna prawica” (skrót, gubi równoległość)? Status: YELLOW. שׁוֹפָר (werset szósty). A) „głosem rogu” (rekomenduję; zrozumiale) czy B) „głosem szofaru” (nazwa własna instrumentu z objaśnieniem w Głębi)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 9; wersety Przekładu: 9 (nagłówek bez numeru); wystąpienia חֶסֶד: 1; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.98.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy pamięci: Bóg pamiętał o swojej wiernej miłości, więc ziemia odpowiada okrzykiem i muzyką. Pytania: Czy pamiętam cuda Boga, czy tylko dzisiejsze braki? Czy moja radość ma głos, instrument i świadków? Gest na dziś: zaśpiewaj lub wypowiedz na głos jedną pieśń dziękczynienia za konkretne zbawienie. Modlitwa: PANIE, śpiewam Ci pieśń nową, bo cuda uczyniłeś. Pamiętałeś o swojej wiernej miłości i wierności; niech moje życie huczy radością przed Tobą, Królu. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

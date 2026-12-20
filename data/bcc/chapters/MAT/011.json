@@ -1,0 +1,443 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "MAT",
+  "slug": "mateusza",
+  "bookName": "Ewangelia Mateusza",
+  "shortRef": "Mt 11",
+  "chapter": 11,
+  "chapterTitle": "Ewangelia Mateusza — Rozdział 11",
+  "expectedVerseCount": 30,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "sblgnt",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/mateusza/11/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Pytanie Jana Chrzciciela",
+      "startVerse": 1,
+      "endVerse": 30
+    }
+  ],
+  "verses": [
+    {
+      "id": "MAT.11.1",
+      "number": 1,
+      "text": "I stało się, gdy Jezus skończył dawać wskazania swoim dwunastu uczniom, przeszedł stamtąd, aby nauczać i głosić w ich miastach.",
+      "sourceRefs": [
+        "orig.MAT.11.1"
+      ]
+    },
+    {
+      "id": "MAT.11.2",
+      "number": 2,
+      "text": "Jan zaś, usłyszawszy w więzieniu o czynach Mesjasza, posłał przez swoich uczniów",
+      "sourceRefs": [
+        "orig.MAT.11.2"
+      ]
+    },
+    {
+      "id": "MAT.11.3",
+      "number": 3,
+      "text": "i powiedział Mu: Czy Ty jesteś Tym, który ma przyjść, czy innego mamy oczekiwać?",
+      "sourceRefs": [
+        "orig.MAT.11.3"
+      ]
+    },
+    {
+      "id": "MAT.11.4",
+      "number": 4,
+      "text": "A Jezus, odpowiadając, rzekł im: Idźcie i oznajmijcie Janowi to, co słyszycie i widzicie:",
+      "sourceRefs": [
+        "orig.MAT.11.4"
+      ]
+    },
+    {
+      "id": "MAT.11.5",
+      "number": 5,
+      "text": "niewidomi odzyskują wzrok i chromi chodzą, trędowaci zostają oczyszczeni i głusi słyszą, umarli są wskrzeszani, a ubogim głoszona jest dobra nowina.",
+      "sourceRefs": [
+        "orig.MAT.11.5"
+      ]
+    },
+    {
+      "id": "MAT.11.6",
+      "number": 6,
+      "text": "A szczęśliwy jest ten, kto się we Mnie nie zgorszy.",
+      "sourceRefs": [
+        "orig.MAT.11.6"
+      ]
+    },
+    {
+      "id": "MAT.11.7",
+      "number": 7,
+      "text": "Gdy oni odchodzili, Jezus zaczął mówić do tłumów o Janie: Co wyszliście zobaczyć na pustyni? Trzcinę kołysaną wiatrem?",
+      "sourceRefs": [
+        "orig.MAT.11.7"
+      ]
+    },
+    {
+      "id": "MAT.11.8",
+      "number": 8,
+      "text": "Ale co wyszliście zobaczyć? Człowieka ubranego w miękkie szaty? Oto ci, którzy noszą miękkie szaty, są w domach królewskich.",
+      "sourceRefs": [
+        "orig.MAT.11.8"
+      ]
+    },
+    {
+      "id": "MAT.11.9",
+      "number": 9,
+      "text": "Ale co wyszliście zobaczyć? Proroka? Tak, mówię wam, i więcej niż proroka.",
+      "sourceRefs": [
+        "orig.MAT.11.9"
+      ]
+    },
+    {
+      "id": "MAT.11.10",
+      "number": 10,
+      "text": "To jest ten, o którym napisano: Oto Ja posyłam mojego posłańca przed Twoim obliczem, który przygotuje Twoją drogę przed Tobą.",
+      "sourceRefs": [
+        "orig.MAT.11.10"
+      ]
+    },
+    {
+      "id": "MAT.11.11",
+      "number": 11,
+      "text": "Zaprawdę mówię wam: nie powstał wśród narodzonych z kobiet większy od Jana Chrzciciela; lecz najmniejszy w królestwie niebios jest większy od niego.",
+      "sourceRefs": [
+        "orig.MAT.11.11"
+      ]
+    },
+    {
+      "id": "MAT.11.12",
+      "number": 12,
+      "text": "A od dni Jana Chrzciciela aż dotąd królestwo niebios doznaje gwałtu i gwałtownicy je porywają.",
+      "sourceRefs": [
+        "orig.MAT.11.12"
+      ]
+    },
+    {
+      "id": "MAT.11.13",
+      "number": 13,
+      "text": "Bo wszyscy prorocy i Prawo prorokowali aż do Jana.",
+      "sourceRefs": [
+        "orig.MAT.11.13"
+      ]
+    },
+    {
+      "id": "MAT.11.14",
+      "number": 14,
+      "text": "A jeśli chcecie przyjąć, on jest Eliaszem, który ma przyjść.",
+      "sourceRefs": [
+        "orig.MAT.11.14"
+      ]
+    },
+    {
+      "id": "MAT.11.15",
+      "number": 15,
+      "text": "Kto ma uszy, niech słucha.",
+      "sourceRefs": [
+        "orig.MAT.11.15"
+      ]
+    },
+    {
+      "id": "MAT.11.16",
+      "number": 16,
+      "text": "Do kogo zaś przyrównam to pokolenie? Podobne jest do dzieci siedzących na rynkach, które wołają do innych:",
+      "sourceRefs": [
+        "orig.MAT.11.16"
+      ]
+    },
+    {
+      "id": "MAT.11.17",
+      "number": 17,
+      "text": "Graliśmy wam na flecie, a nie tańczyliście; zawodziliśmy żałobnie, a nie płakaliście.",
+      "sourceRefs": [
+        "orig.MAT.11.17"
+      ]
+    },
+    {
+      "id": "MAT.11.18",
+      "number": 18,
+      "text": "Przyszedł bowiem Jan, ani nie jadł, ani nie pił, a mówią: Ma demona.",
+      "sourceRefs": [
+        "orig.MAT.11.18"
+      ]
+    },
+    {
+      "id": "MAT.11.19",
+      "number": 19,
+      "text": "Przyszedł Syn Człowieka, je i pije, a mówią: Oto człowiek żarłok i pijak wina, przyjaciel celników i grzeszników. A mądrość została usprawiedliwiona przez swoje czyny.",
+      "sourceRefs": [
+        "orig.MAT.11.19"
+      ]
+    },
+    {
+      "id": "MAT.11.20",
+      "number": 20,
+      "text": "Wtedy zaczął wyrzucać miastom, w których dokonała się większość Jego mocnych czynów, że nie pokutowały:",
+      "sourceRefs": [
+        "orig.MAT.11.20"
+      ]
+    },
+    {
+      "id": "MAT.11.21",
+      "number": 21,
+      "text": "Biada tobie, Chorazynie! Biada tobie, Betsaido! Bo gdyby w Tyrze i Sydonie dokonały się mocne czyny, które dokonały się u was, dawno pokutowałyby w worze i popiele.",
+      "sourceRefs": [
+        "orig.MAT.11.21"
+      ]
+    },
+    {
+      "id": "MAT.11.22",
+      "number": 22,
+      "text": "Lecz mówię wam: Tyrowi i Sydonowi lżej będzie w dniu sądu niż wam.",
+      "sourceRefs": [
+        "orig.MAT.11.22"
+      ]
+    },
+    {
+      "id": "MAT.11.23",
+      "number": 23,
+      "text": "A ty, Kafarnaum, czy aż do nieba zostaniesz wywyższone? Aż do Hadesu zstąpisz. Bo gdyby w Sodomie dokonały się mocne czyny, które dokonały się w tobie, pozostałaby aż do dziś.",
+      "sourceRefs": [
+        "orig.MAT.11.23"
+      ]
+    },
+    {
+      "id": "MAT.11.24",
+      "number": 24,
+      "text": "Lecz mówię wam, że ziemi sodomskiej lżej będzie w dniu sądu niż tobie.",
+      "sourceRefs": [
+        "orig.MAT.11.24"
+      ]
+    },
+    {
+      "id": "MAT.11.25",
+      "number": 25,
+      "text": "W tym czasie Jezus, odpowiadając, rzekł: Wysławiam Cię, Ojcze, Panie nieba i ziemi, że ukryłeś te rzeczy przed mądrymi i roztropnymi, a objawiłeś je maluczkim.",
+      "sourceRefs": [
+        "orig.MAT.11.25"
+      ]
+    },
+    {
+      "id": "MAT.11.26",
+      "number": 26,
+      "text": "Tak, Ojcze, bo tak się Tobie upodobało.",
+      "sourceRefs": [
+        "orig.MAT.11.26"
+      ]
+    },
+    {
+      "id": "MAT.11.27",
+      "number": 27,
+      "text": "Wszystko zostało Mi przekazane przez mojego Ojca i nikt nie poznaje Syna, tylko Ojciec, ani Ojca nikt nie poznaje, tylko Syn i ten, komu Syn zechce objawić.",
+      "sourceRefs": [
+        "orig.MAT.11.27"
+      ]
+    },
+    {
+      "id": "MAT.11.28",
+      "number": 28,
+      "text": "Przyjdźcie do Mnie wszyscy utrudzeni i obciążeni, a Ja dam wam odpoczynek.",
+      "sourceRefs": [
+        "orig.MAT.11.28"
+      ]
+    },
+    {
+      "id": "MAT.11.29",
+      "number": 29,
+      "text": "Weźcie na siebie moje jarzmo i uczcie się ode Mnie, bo jestem cichy i pokornego serca, a znajdziecie odpoczynek dla waszych dusz.",
+      "sourceRefs": [
+        "orig.MAT.11.29"
+      ]
+    },
+    {
+      "id": "MAT.11.30",
+      "number": 30,
+      "text": "Bo moje jarzmo jest łagodne, a moje brzemię lekkie.",
+      "sourceRefs": [
+        "orig.MAT.11.30"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.MAT.11.1",
+      "verseNumber": 1,
+      "text": "Καὶ ἐγένετο ὅτε ἐτέλεσεν ὁ Ἰησοῦς διατάσσων τοῖς δώδεκα μαθηταῖς αὐτοῦ, μετέβη ἐκεῖθεν τοῦ διδάσκειν καὶ κηρύσσειν ἐν ταῖς πόλεσιν αὐτῶν. kai egeneto hote etelesen ho iēsous diatassōn tois dōdeka mathētais autou, metebē ekeithen tou didaskein kai kēryssein en tais polesin autōn. Lematy: καί, γίνομαι, ὅτε, τελέω, ὁ, Ἰησοῦς, διατάσσω, ὁ, δώδεκα, μαθητής, αὐτός, μεταβαίνω, ἐκεῖθεν, ὁ, διδάσκω, καί, κηρύσσω, ἐν, ὁ, πόλις, αὐτός."
+    },
+    {
+      "id": "orig.MAT.11.2",
+      "verseNumber": 2,
+      "text": "Ὁ δὲ Ἰωάννης ἀκούσας ἐν τῷ δεσμωτηρίῳ τὰ ἔργα τοῦ χριστοῦ πέμψας ⸀διὰ τῶν μαθητῶν αὐτοῦ ho de iōannēs akousas en tō desmōtēriō ta erga tou christou pempsas dia tōn mathētōn autou Lematy: ὁ, δέ, Ἰωάννης, ἀκούω, ἐν, ὁ, δεσμωτήριον, ὁ, ἔργον, ὁ, Χριστός, πέμπω, διά, ὁ, μαθητής, αὐτός."
+    },
+    {
+      "id": "orig.MAT.11.3",
+      "verseNumber": 3,
+      "text": "εἶπεν αὐτῷ· Σὺ εἶ ὁ ἐρχόμενος ἢ ἕτερον προσδοκῶμεν; eipen autō· sy ei ho erchomenos ē heteron prosdokōmen; Lematy: λέγω, αὐτός, σύ, εἰμί, ὁ, ἔρχομαι, ἤ, ἕτερος, προσδοκάω."
+    },
+    {
+      "id": "orig.MAT.11.4",
+      "verseNumber": 4,
+      "text": "καὶ ἀποκριθεὶς ὁ Ἰησοῦς εἶπεν αὐτοῖς· Πορευθέντες ἀπαγγείλατε Ἰωάννῃ ἃ ἀκούετε καὶ βλέπετε· kai apokritheis ho iēsous eipen autois· poreuthentes apangeilate iōannē ha akouete kai blepete· Lematy: καί, ἀποκρίνομαι, ὁ, Ἰησοῦς, λέγω, αὐτός, πορεύομαι, ἀπαγγέλλω, Ἰωάννης, ὅς, ἀκούω, καί, βλέπω."
+    },
+    {
+      "id": "orig.MAT.11.5",
+      "verseNumber": 5,
+      "text": "τυφλοὶ ἀναβλέπουσιν καὶ χωλοὶ περιπατοῦσιν, λεπροὶ καθαρίζονται καὶ κωφοὶ ἀκούουσιν, ⸀καὶ νεκροὶ ἐγείρονται καὶ πτωχοὶ εὐαγγελίζονται· typhloi anablepousin kai chōloi peripatousin, leproi katharizontai kai kōphoi akouousin, kai nekroi egeirontai kai ptōchoi euangelizontai· Lematy: τυφλός, ἀναβλέπω, καί, χωλός, περιπατέω, λεπρός, καθαρίζω, καί, κωφός, ἀκούω, καί, νεκρός, ἐγείρω, καί, πτωχός, εὐαγγελίζω."
+    },
+    {
+      "id": "orig.MAT.11.6",
+      "verseNumber": 6,
+      "text": "καὶ μακάριός ἐστιν ὃς ⸀ἐὰν μὴ σκανδαλισθῇ ἐν ἐμοί. kai makarios estin hos ean mē skandalisthē en emoi. Lematy: καί, μακάριος, εἰμί, ὅς, ἐάν, μή, σκανδαλίζω, ἐν, ἐγώ."
+    },
+    {
+      "id": "orig.MAT.11.7",
+      "verseNumber": 7,
+      "text": "Τούτων δὲ πορευομένων ἤρξατο ὁ Ἰησοῦς λέγειν τοῖς ὄχλοις περὶ Ἰωάννου· Τί ἐξήλθατε εἰς τὴν ἔρημον θεάσασθαι; κάλαμον ὑπὸ ἀνέμου σαλευόμενον; toutōn de poreuomenōn ērxato ho iēsous legein tois ochlois peri iōannou· ti exēlthate eis tēn erēmon theasasthai; kalamon hypo anemou saleuomenon; Lematy: οὗτος, δέ, πορεύομαι, ἄρχω, ὁ, Ἰησοῦς, λέγω, ὁ, ὄχλος, περί, Ἰωάννης, τίς, ἐξέρχομαι, εἰς, ὁ, ἔρημος, θεάομαι, κάλαμος, ὑπό, ἄνεμος, σαλεύω."
+    },
+    {
+      "id": "orig.MAT.11.8",
+      "verseNumber": 8,
+      "text": "ἀλλὰ τί ἐξήλθατε ἰδεῖν; ἄνθρωπον ἐν ⸀μαλακοῖς ἠμφιεσμένον; ἰδοὺ οἱ τὰ μαλακὰ φοροῦντες ἐν τοῖς οἴκοις τῶν ⸀βασιλέων ⸀εἰσίν. alla ti exēlthate idein; anthrōpon en malakois ēmphiesmenon; idou hoi ta malaka phorountes en tois oikois tōn basileōn eisin. Lematy: ἀλλά, τίς, ἐξέρχομαι, ὁράω, ἄνθρωπος, ἐν, μαλακός, ἀμφιέννυμι, ἰδού, ὁ, ὁ, μαλακός, φορέω, ἐν, ὁ, οἶκος, ὁ, βασιλεύς, εἰμί."
+    },
+    {
+      "id": "orig.MAT.11.9",
+      "verseNumber": 9,
+      "text": "ἀλλὰ τί ἐξήλθατε⸂; προφήτην ἰδεῖν⸃; ναί, λέγω ὑμῖν, καὶ περισσότερον προφήτου. alla ti exēlthate; prophētēn idein; nai, legō hymin, kai perissoteron prophētou. Lematy: ἀλλά, τίς, ἐξέρχομαι, προφήτης, ὁράω, ναί, λέγω, σύ, καί, περισσότερος, προφήτης."
+    },
+    {
+      "id": "orig.MAT.11.10",
+      "verseNumber": 10,
+      "text": "⸀οὗτός ἐστιν περὶ οὗ γέγραπται· Ἰδοὺ ἐγὼ ἀποστέλλω τὸν ἄγγελόν μου πρὸ προσώπου σου, ὃς κατασκευάσει τὴν ὁδόν σου ἔμπροσθέν σου. houtos estin peri hou gegraptai· idou egō apostellō ton angelon mou pro prosōpou sou, hos kataskeuasei tēn hodon sou emprosthen sou. Lematy: οὗτος, εἰμί, περί, ὅς, γράφω, ἰδού, ἐγώ, ἀποστέλλω, ὁ, ἄγγελος, ἐγώ, πρό, πρόσωπον, σύ, ὅς, κατασκευάζω, ὁ, ὁδός, σύ, ἔμπροσθεν, σύ."
+    },
+    {
+      "id": "orig.MAT.11.11",
+      "verseNumber": 11,
+      "text": "ἀμὴν λέγω ὑμῖν, οὐκ ἐγήγερται ἐν γεννητοῖς γυναικῶν μείζων Ἰωάννου τοῦ βαπτιστοῦ· ὁ δὲ μικρότερος ἐν τῇ βασιλείᾳ τῶν οὐρανῶν μείζων αὐτοῦ ἐστιν. amēn legō hymin, ouk egēgertai en gennētois gynaikōn meizōn iōannou tou baptistou· ho de mikroteros en tē basileia tōn ouranōn meizōn autou estin. Lematy: ἀμήν, λέγω, σύ, οὐ, ἐγείρω, ἐν, γεννητός, γυνή, μέγας, Ἰωάννης, ὁ, βαπτιστής, ὁ, δέ, μικρός, ἐν, ὁ, βασιλεία, ὁ, οὐρανός, μέγας, αὐτός, εἰμί."
+    },
+    {
+      "id": "orig.MAT.11.12",
+      "verseNumber": 12,
+      "text": "ἀπὸ δὲ τῶν ἡμερῶν Ἰωάννου τοῦ βαπτιστοῦ ἕως ἄρτι ἡ βασιλεία τῶν οὐρανῶν βιάζεται, καὶ βιασταὶ ἁρπάζουσιν αὐτήν. apo de tōn hēmerōn iōannou tou baptistou heōs arti hē basileia tōn ouranōn biazetai, kai biastai harpazousin autēn. Lematy: ἀπό, δέ, ὁ, ἡμέρα, Ἰωάννης, ὁ, βαπτιστής, ἕως, ἄρτι, ὁ, βασιλεία, ὁ, οὐρανός, βιάζω, καί, βιαστής, ἁρπάζω, αὐτός."
+    },
+    {
+      "id": "orig.MAT.11.13",
+      "verseNumber": 13,
+      "text": "πάντες γὰρ οἱ προφῆται καὶ ὁ νόμος ἕως Ἰωάννου ἐπροφήτευσαν· pantes gar hoi prophētai kai ho nomos heōs iōannou eprophēteusan· Lematy: πᾶς, γάρ, ὁ, προφήτης, καί, ὁ, νόμος, ἕως, Ἰωάννης, προφητεύω."
+    },
+    {
+      "id": "orig.MAT.11.14",
+      "verseNumber": 14,
+      "text": "καὶ εἰ θέλετε δέξασθαι, αὐτός ἐστιν Ἠλίας ὁ μέλλων ἔρχεσθαι. kai ei thelete dexasthai, autos estin ēlias ho mellōn erchesthai. Lematy: καί, εἰ, θέλω, δέχομαι, αὐτός, εἰμί, Ἠλίας, ὁ, μέλλω, ἔρχομαι."
+    },
+    {
+      "id": "orig.MAT.11.15",
+      "verseNumber": 15,
+      "text": "ὁ ἔχων ⸀ὦτα ἀκουέτω. ho echōn ōta akouetō. Lematy: ὁ, ἔχω, οὖς, ἀκούω."
+    },
+    {
+      "id": "orig.MAT.11.16",
+      "verseNumber": 16,
+      "text": "Τίνι δὲ ὁμοιώσω τὴν γενεὰν ταύτην; ὁμοία ἐστὶν παιδίοις ⸂καθημένοις ἐν ταῖς ἀγοραῖς ἃ προσφωνοῦντα τοῖς ἑτέροις⸃ tini de homoiōsō tēn genean tautēn; homoia estin paidiois kathēmenois en tais agorais ha prosphōnounta tois heterois Lematy: τίς, δέ, ὁμοιόω, ὁ, γενεά, οὗτος, ὅμοιος, εἰμί, παιδίον, κάθημαι, ἐν, ὁ, ἀγορά, ὅς, προσφωνέω, ὁ, ἕτερος."
+    },
+    {
+      "id": "orig.MAT.11.17",
+      "verseNumber": 17,
+      "text": "⸀λέγουσιν· Ηὐλήσαμεν ὑμῖν καὶ οὐκ ὠρχήσασθε· ⸀ἐθρηνήσαμεν καὶ οὐκ ἐκόψασθε· legousin· ēylēsamen hymin kai ouk ōrchēsasthe· ethrēnēsamen kai ouk ekopsasthe· Lematy: λέγω, αὐλέω, σύ, καί, οὐ, ὀρχέομαι, θρηνέω, καί, οὐ, κόπτω."
+    },
+    {
+      "id": "orig.MAT.11.18",
+      "verseNumber": 18,
+      "text": "ἦλθεν γὰρ Ἰωάννης μήτε ἐσθίων μήτε πίνων, καὶ λέγουσιν· Δαιμόνιον ἔχει· ēlthen gar iōannēs mēte esthiōn mēte pinōn, kai legousin· daimonion echei· Lematy: ἔρχομαι, γάρ, Ἰωάννης, μήτε, ἐσθίω, μήτε, πίνω, καί, λέγω, δαιμόνιον, ἔχω."
+    },
+    {
+      "id": "orig.MAT.11.19",
+      "verseNumber": 19,
+      "text": "ἦλθεν ὁ υἱὸς τοῦ ἀνθρώπου ἐσθίων καὶ πίνων, καὶ λέγουσιν· Ἰδοὺ ἄνθρωπος φάγος καὶ οἰνοπότης, τελωνῶν φίλος καὶ ἁμαρτωλῶν. καὶ ἐδικαιώθη ἡ σοφία ἀπὸ τῶν ⸀ἔργων αὐτῆς. ēlthen ho hyios tou anthrōpou esthiōn kai pinōn, kai legousin· idou anthrōpos phagos kai oinopotēs, telōnōn philos kai hamartōlōn. kai edikaiōthē hē sophia apo tōn ergōn autēs. Lematy: ἔρχομαι, ὁ, υἱός, ὁ, ἄνθρωπος, ἐσθίω, καί, πίνω, καί, λέγω, ἰδού, ἄνθρωπος, φάγος, καί, οἰνοπότης, τελώνης, φίλος, καί, ἁμαρτωλός, καί, δικαιόω, ὁ, σοφία, ἀπό, ὁ, ἔργον, αὐτός."
+    },
+    {
+      "id": "orig.MAT.11.20",
+      "verseNumber": 20,
+      "text": "Τότε ⸀ἤρξατο ὀνειδίζειν τὰς πόλεις ἐν αἷς ἐγένοντο αἱ πλεῖσται δυνάμεις αὐτοῦ, ὅτι οὐ μετενόησαν· tote ērxato oneidizein tas poleis en hais egenonto hai pleistai dynameis autou, hoti ou metenoēsan· Lematy: τότε, ἄρχω, ὀνειδίζω, ὁ, πόλις, ἐν, ὅς, γίνομαι, ὁ, πολύς, δύναμις, αὐτός, ὅτι, οὐ, μετανοέω."
+    },
+    {
+      "id": "orig.MAT.11.21",
+      "verseNumber": 21,
+      "text": "Οὐαί σοι, Χοραζίν· οὐαί σοι, Βηθσαϊδά· ὅτι εἰ ἐν Τύρῳ καὶ Σιδῶνι ἐγένοντο αἱ δυνάμεις αἱ γενόμεναι ἐν ὑμῖν, πάλαι ἂν ἐν σάκκῳ καὶ σποδῷ μετενόησαν. ouai soi, chorazin· ouai soi, bēthsaida· hoti ei en tyrō kai sidōni egenonto hai dynameis hai genomenai en hymin, palai an en sakkō kai spodō metenoēsan. Lematy: οὐαί, σύ, Χοραζίν, οὐαί, σύ, Βηθσαϊδά, ὅτι, εἰ, ἐν, Τύρος, καί, Σιδών, γίνομαι, ὁ, δύναμις, ὁ, γίνομαι, ἐν, σύ, πάλαι, ἄν, ἐν, σάκκος, καί, σποδός, μετανοέω."
+    },
+    {
+      "id": "orig.MAT.11.22",
+      "verseNumber": 22,
+      "text": "πλὴν λέγω ὑμῖν, Τύρῳ καὶ Σιδῶνι ἀνεκτότερον ἔσται ἐν ἡμέρᾳ κρίσεως ἢ ὑμῖν. plēn legō hymin, tyrō kai sidōni anektoteron estai en hēmera kriseōs ē hymin. Lematy: πλήν, λέγω, σύ, Τύρος, καί, Σιδών, ἀνεκτός, εἰμί, ἐν, ἡμέρα, κρίσις, ἤ, σύ."
+    },
+    {
+      "id": "orig.MAT.11.23",
+      "verseNumber": 23,
+      "text": "καὶ σύ, Καφαρναούμ, ⸂μὴ ἕως οὐρανοῦ ὑψωθήσῃ⸃; ἕως ᾅδου ⸀καταβήσῃ· ὅτι εἰ ἐν Σοδόμοις ⸀ἐγενήθησαν αἱ δυνάμεις αἱ γενόμεναι ἐν σοί, ⸀ἔμεινεν ἂν μέχρι τῆς σήμερον. kai sy, kapharnaoum, mē heōs ouranou hypsōthēsē; heōs hadou katabēsē· hoti ei en sodomois egenēthēsan hai dynameis hai genomenai en soi, emeinen an mechri tēs sēmeron. Lematy: καί, σύ, Καφαρναούμ, μή, ἕως, οὐρανός, ὑψόω, ἕως, ᾅδης, καταβαίνω, ὅτι, εἰ, ἐν, Σόδομα, γίνομαι, ὁ, δύναμις, ὁ, γίνομαι, ἐν, σύ, μένω, ἄν, μέχρι(ς), ὁ, σήμερον."
+    },
+    {
+      "id": "orig.MAT.11.24",
+      "verseNumber": 24,
+      "text": "πλὴν λέγω ὑμῖν ὅτι γῇ Σοδόμων ἀνεκτότερον ἔσται ἐν ἡμέρᾳ κρίσεως ἢ σοί. plēn legō hymin hoti gē sodomōn anektoteron estai en hēmera kriseōs ē soi. Lematy: πλήν, λέγω, σύ, ὅτι, γῆ, Σόδομα, ἀνεκτός, εἰμί, ἐν, ἡμέρα, κρίσις, ἤ, σύ."
+    },
+    {
+      "id": "orig.MAT.11.25",
+      "verseNumber": 25,
+      "text": "Ἐν ἐκείνῳ τῷ καιρῷ ἀποκριθεὶς ὁ Ἰησοῦς εἶπεν· Ἐξομολογοῦμαί σοι, πάτερ κύριε τοῦ οὐρανοῦ καὶ τῆς γῆς, ὅτι ⸀ἔκρυψας ταῦτα ἀπὸ σοφῶν καὶ συνετῶν, καὶ ἀπεκάλυψας αὐτὰ νηπίοις· en ekeinō tō kairō apokritheis ho iēsous eipen· exomologoumai soi, pater kyrie tou ouranou kai tēs gēs, hoti ekrypsas tauta apo sophōn kai synetōn, kai apekalypsas auta nēpiois· Lematy: ἐν, ἐκεῖνος, ὁ, καιρός, ἀποκρίνομαι, ὁ, Ἰησοῦς, λέγω, ἐξομολογέω, σύ, πατήρ, κύριος, ὁ, οὐρανός, καί, ὁ, γῆ, ὅτι, κρύπτω, οὗτος, ἀπό, σοφός, καί, συνετός, καί, ἀποκαλύπτω, αὐτός, νήπιος."
+    },
+    {
+      "id": "orig.MAT.11.26",
+      "verseNumber": 26,
+      "text": "ναί, ὁ πατήρ, ὅτι οὕτως ⸂εὐδοκία ἐγένετο⸃ ἔμπροσθέν σου. nai, ho patēr, hoti houtōs eudokia egeneto emprosthen sou. Lematy: ναί, ὁ, πατήρ, ὅτι, οὕτω(ς), εὐδοκία, γίνομαι, ἔμπροσθεν, σύ."
+    },
+    {
+      "id": "orig.MAT.11.27",
+      "verseNumber": 27,
+      "text": "Πάντα μοι παρεδόθη ὑπὸ τοῦ πατρός μου, καὶ οὐδεὶς ἐπιγινώσκει τὸν υἱὸν εἰ μὴ ὁ πατήρ, οὐδὲ τὸν πατέρα τις ἐπιγινώσκει εἰ μὴ ὁ υἱὸς καὶ ᾧ ἐὰν βούληται ὁ υἱὸς ἀποκαλύψαι. panta moi paredothē hypo tou patros mou, kai oudeis epiginōskei ton hyion ei mē ho patēr, oude ton patera tis epiginōskei ei mē ho hyios kai hō ean boulētai ho hyios apokalypsai. Lematy: πᾶς, ἐγώ, παραδίδωμι, ὑπό, ὁ, πατήρ, ἐγώ, καί, οὐδείς, ἐπιγινώσκω, ὁ, υἱός, εἰ, μή, ὁ, πατήρ, οὐδέ, ὁ, πατήρ, τις, ἐπιγινώσκω, εἰ, μή, ὁ, υἱός, καί, ὅς, ἐάν, βούλομαι, ὁ, υἱός, ἀποκαλύπτω."
+    },
+    {
+      "id": "orig.MAT.11.28",
+      "verseNumber": 28,
+      "text": "Δεῦτε πρός με πάντες οἱ κοπιῶντες καὶ πεφορτισμένοι, κἀγὼ ἀναπαύσω ὑμᾶς. deute pros me pantes hoi kopiōntes kai pephortismenoi, kagō anapausō hymas. Lematy: δεῦτε, πρός, ἐγώ, πᾶς, ὁ, κοπιάω, καί, φορτίζω, κἀγώ, ἀναπαύω, σύ."
+    },
+    {
+      "id": "orig.MAT.11.29",
+      "verseNumber": 29,
+      "text": "ἄρατε τὸν ζυγόν μου ἐφ’ ὑμᾶς καὶ μάθετε ἀπ’ ἐμοῦ, ὅτι πραΰς εἰμι καὶ ταπεινὸς τῇ καρδίᾳ, καὶ εὑρήσετε ἀνάπαυσιν ταῖς ψυχαῖς ὑμῶν· arate ton zygon mou eph’ hymas kai mathete ap’ emou, hoti praus eimi kai tapeinos tē kardia, kai heurēsete anapausin tais psychais hymōn· Lematy: αἴρω, ὁ, ζυγός, ἐγώ, ἐπί, σύ, καί, μανθάνω, ἀπό, ἐγώ, ὅτι, πραΰς, εἰμί, καί, ταπεινός, ὁ, καρδία, καί, εὑρίσκω, ἀνάπαυσις, ὁ, ψυχή, σύ."
+    },
+    {
+      "id": "orig.MAT.11.30",
+      "verseNumber": 30,
+      "text": "ὁ γὰρ ζυγός μου χρηστὸς καὶ τὸ φορτίον μου ἐλαφρόν ἐστιν. ho gar zygos mou chrēstos kai to phortion mou elaphron estin. Lematy: ὁ, γάρ, ζυγός, ἐγώ, χρηστός, καί, ὁ, φορτίον, ἐγώ, ἐλαφρός, εἰμί."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.MAT.11.1",
+      "title": "Warstwa Głębia",
+      "text": "Pytanie Jana nie jest odrzucone; Jezus odpowiada czynami: wzrok, chodzenie, oczyszczenie, słuch, życie umarłych i dobra nowina dla ubogich. σκανδαλισθῇ (werset szósty) — potknięcie i zgorszenie z powodu Jezusa; karta decyzji poniżej. Królestwo i gwałt (werset dwunasty) — βιάζεται może znaczyć „doznaje gwałtu” albo „z mocą się przebija”; forma bierna i βιασταί („gwałtownicy”) zachowane bez rozstrzygania doktrynalnego, karta decyzji poniżej. Mądrość usprawiedliwiona przez czyny — SBLGNT ma ἔργων („czynów”), nie „dzieci”; przekład idzie za podstawą tekstualną. Cichy i pokornego serca — πραΰς i ταπεινὸς τῇ καρδίᾳ: jedyne takie samookreślenie Jezusa w tej Ewangelii; jarzmo łagodne (χρηστός), brzemię lekkie — obraz zachowany bez łagodzenia biada z poprzednich wersetów. Maluczcy (νήπιοι) — objawienie Ojca i Syna dane nie mądrym według świata, lecz maluczkim; zaproszenie utrudzonych następuje bezpośrednio po tym wyznaniu. Karty decyzji ὁ χριστός (werset drugi). A) „Mesjasz” w brzmieniu przyjętym w Przekładzie (rekomenduję; oddaje tytuł, nie tylko imię) czy B) „Chrystus” (utrwalone w polszczyźnie, lecz mniej przejrzyste jako tytuł)? Status: YELLOW. σκανδαλισθῇ ἐν ἐμοί (werset szósty). A) „kto się we Mnie nie zgorszy” (rekomenduję; zachowuje obraz potknięcia) czy B) „kto się na Mnie nie zawiedzie” (jaśniej emocjonalnie, słabiej wobec obrazu)? Status: YELLOW. βιάζεται καὶ βιασταὶ ἁρπάζουσιν (werset dwunasty). A) „królestwo niebios doznaje gwałtu i gwałtownicy je porywają” (rekomenduję; dosłownie wobec formy biernej) czy B) „królestwo niebios z mocą się przebija i ludzie mocni je zdobywają” (sens pozytywny, lecz rozstrzyga sporną gramatykę)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli SBLGNT/MorphGNT, lokalny plik źródłowy 61-Mt-morphgnt.txt — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety greckie: 30; wersety Przekładu: 30; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.MAT.11.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Jan z więzienia pyta wprost, a Jezus nie gani pytania, lecz pokazuje czyny. Ten sam Jezus wypowiada biada nad miastami, które widziały mocne czyny i nie pokutowały, i zaraz potem zaprasza utrudzonych do odpoczynku. Czułość i ostrość stoją obok siebie, bez łagodzenia żadnej z nich. Pytania: Czy moje pytanie do Jezusa jest szczere jak Jana? Czy widzę Jego czyny, a mimo to nie pokutuję? Czy przychodzę do Niego utrudzony, czy tylko podziwiam zaproszenie z daleka? Gest na dziś: nazwij przed Jezusem jedno swoje obciążenie i przyjmij Jego jarzmo zamiast własnego. Modlitwa: Panie Jezu, cichy i pokornego serca, przyciągnij mnie do siebie. Naucz mnie od Ciebie i daj odpoczynek mojej duszy. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

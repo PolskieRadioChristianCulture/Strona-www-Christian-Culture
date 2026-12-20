@@ -1,0 +1,378 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "MAT",
+  "slug": "mateusza",
+  "bookName": "Ewangelia Mateusza",
+  "shortRef": "Mt 1",
+  "chapter": 1,
+  "chapterTitle": "Ewangelia Mateusza — Rozdział 1",
+  "expectedVerseCount": 25,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "sblgnt",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/mateusza/1/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Księga rodowodu Jezusa, syna Dawida, syna Abrahama",
+      "startVerse": 1,
+      "endVerse": 25
+    }
+  ],
+  "verses": [
+    {
+      "id": "MAT.1.1",
+      "number": 1,
+      "text": "Księga rodowodu Jezusa Mesjasza, syna Dawida, syna Abrahama.",
+      "sourceRefs": [
+        "orig.MAT.1.1"
+      ]
+    },
+    {
+      "id": "MAT.1.2",
+      "number": 2,
+      "text": "Abraham zrodził Izaaka, Izaak zrodził Jakuba, a Jakub zrodził Judę i jego braci.",
+      "sourceRefs": [
+        "orig.MAT.1.2"
+      ]
+    },
+    {
+      "id": "MAT.1.3",
+      "number": 3,
+      "text": "Juda zrodził Faresa i Zarę z Tamar, Fares zrodził Esroma, a Esrom zrodził Arama.",
+      "sourceRefs": [
+        "orig.MAT.1.3"
+      ]
+    },
+    {
+      "id": "MAT.1.4",
+      "number": 4,
+      "text": "Aram zrodził Aminadaba, Aminadab zrodził Naassona, a Naasson zrodził Salmona.",
+      "sourceRefs": [
+        "orig.MAT.1.4"
+      ]
+    },
+    {
+      "id": "MAT.1.5",
+      "number": 5,
+      "text": "Salmon zrodził Booza z Rachab, Booz zrodził Obeda z Rut, a Obed zrodził Jessego.",
+      "sourceRefs": [
+        "orig.MAT.1.5"
+      ]
+    },
+    {
+      "id": "MAT.1.6",
+      "number": 6,
+      "text": "Jesse zrodził króla Dawida. Dawid zrodził Salomona z żony Uriasza.",
+      "sourceRefs": [
+        "orig.MAT.1.6"
+      ]
+    },
+    {
+      "id": "MAT.1.7",
+      "number": 7,
+      "text": "Salomon zrodził Roboama, Roboam zrodził Abiasza, a Abiasz zrodził Asafa.",
+      "sourceRefs": [
+        "orig.MAT.1.7"
+      ]
+    },
+    {
+      "id": "MAT.1.8",
+      "number": 8,
+      "text": "Asaf zrodził Jozafata, Jozafat zrodził Jorama, a Joram zrodził Ozjasza.",
+      "sourceRefs": [
+        "orig.MAT.1.8"
+      ]
+    },
+    {
+      "id": "MAT.1.9",
+      "number": 9,
+      "text": "Ozjasz zrodził Joatama, Joatam zrodził Achaza, a Achaz zrodził Ezechiasza.",
+      "sourceRefs": [
+        "orig.MAT.1.9"
+      ]
+    },
+    {
+      "id": "MAT.1.10",
+      "number": 10,
+      "text": "Ezechiasz zrodził Manassesa, Manasses zrodził Amosa, a Amos zrodził Jozjasza.",
+      "sourceRefs": [
+        "orig.MAT.1.10"
+      ]
+    },
+    {
+      "id": "MAT.1.11",
+      "number": 11,
+      "text": "Jozjasz zrodził Jechoniasza i jego braci w czasie przesiedlenia do Babilonu.",
+      "sourceRefs": [
+        "orig.MAT.1.11"
+      ]
+    },
+    {
+      "id": "MAT.1.12",
+      "number": 12,
+      "text": "Po przesiedleniu do Babilonu Jechoniasz zrodził Salatiela, a Salatiel zrodził Zorobabela.",
+      "sourceRefs": [
+        "orig.MAT.1.12"
+      ]
+    },
+    {
+      "id": "MAT.1.13",
+      "number": 13,
+      "text": "Zorobabel zrodził Abiuda, Abiud zrodził Eliakima, a Eliakim zrodził Azora.",
+      "sourceRefs": [
+        "orig.MAT.1.13"
+      ]
+    },
+    {
+      "id": "MAT.1.14",
+      "number": 14,
+      "text": "Azor zrodził Sadoka, Sadok zrodził Achima, a Achim zrodził Eliuda.",
+      "sourceRefs": [
+        "orig.MAT.1.14"
+      ]
+    },
+    {
+      "id": "MAT.1.15",
+      "number": 15,
+      "text": "Eliud zrodził Eleazara, Eleazar zrodził Mattana, a Mattan zrodził Jakuba.",
+      "sourceRefs": [
+        "orig.MAT.1.15"
+      ]
+    },
+    {
+      "id": "MAT.1.16",
+      "number": 16,
+      "text": "Jakub zrodził Józefa, męża Marii, z której narodził się Jezus, zwany Mesjaszem.",
+      "sourceRefs": [
+        "orig.MAT.1.16"
+      ]
+    },
+    {
+      "id": "MAT.1.17",
+      "number": 17,
+      "text": "Tak więc wszystkich pokoleń od Abrahama do Dawida jest czternaście, od Dawida do przesiedlenia do Babilonu czternaście i od przesiedlenia do Babilonu do Mesjasza czternaście.",
+      "sourceRefs": [
+        "orig.MAT.1.17"
+      ]
+    },
+    {
+      "id": "MAT.1.18",
+      "number": 18,
+      "text": "A z narodzeniem Jezusa Mesjasza było tak: Jego matka Maria, zaręczona z Józefem, zanim się zeszli, okazała się brzemienną z Ducha Świętego.",
+      "sourceRefs": [
+        "orig.MAT.1.18"
+      ]
+    },
+    {
+      "id": "MAT.1.19",
+      "number": 19,
+      "text": "Józef, jej mąż, będąc sprawiedliwy i nie chcąc jej zniesławić, postanowił potajemnie ją odprawić.",
+      "sourceRefs": [
+        "orig.MAT.1.19"
+      ]
+    },
+    {
+      "id": "MAT.1.20",
+      "number": 20,
+      "text": "Kiedy nad tym rozmyślał, oto anioł Pana ukazał mu się we śnie, mówiąc: „Józefie, synu Dawida, nie bój się przyjąć Marii, swojej żony, bo to, co się w niej poczęło, jest z Ducha Świętego.",
+      "sourceRefs": [
+        "orig.MAT.1.20"
+      ]
+    },
+    {
+      "id": "MAT.1.21",
+      "number": 21,
+      "text": "Urodzi syna i nadasz Mu imię Jezus, bo On zbawi swój lud od jego grzechów”.",
+      "sourceRefs": [
+        "orig.MAT.1.21"
+      ]
+    },
+    {
+      "id": "MAT.1.22",
+      "number": 22,
+      "text": "A stało się to wszystko, aby się wypełniło słowo wypowiedziane przez Pana za pośrednictwem proroka:",
+      "sourceRefs": [
+        "orig.MAT.1.22"
+      ]
+    },
+    {
+      "id": "MAT.1.23",
+      "number": 23,
+      "text": "„Oto panna pocznie i urodzi syna, i nazwą Go imieniem Emmanuel”, co się tłumaczy: „Bóg z nami”.",
+      "sourceRefs": [
+        "orig.MAT.1.23"
+      ]
+    },
+    {
+      "id": "MAT.1.24",
+      "number": 24,
+      "text": "Józef, obudziwszy się ze snu, uczynił tak, jak mu nakazał anioł Pana, i przyjął swoją żonę.",
+      "sourceRefs": [
+        "orig.MAT.1.24"
+      ]
+    },
+    {
+      "id": "MAT.1.25",
+      "number": 25,
+      "text": "I nie zbliżał się do niej, aż urodziła syna; i nadał Mu imię Jezus.",
+      "sourceRefs": [
+        "orig.MAT.1.25"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.MAT.1.1",
+      "verseNumber": 1,
+      "text": "Βίβλος γενέσεως Ἰησοῦ χριστοῦ υἱοῦ Δαυὶδ υἱοῦ Ἀβραάμ. Biblos geneseōs Iēsoy christoy yioy Dayid yioy Abraam. Lematy: βίβλος, γένεσις, Ἰησοῦς, Χριστός, υἱός, Δαυίδ, Ἀβραάμ."
+    },
+    {
+      "id": "orig.MAT.1.2",
+      "verseNumber": 2,
+      "text": "Ἀβραὰμ ἐγέννησεν τὸν Ἰσαάκ, Ἰσαὰκ δὲ ἐγέννησεν τὸν Ἰακώβ, Ἰακὼβ δὲ ἐγέννησεν τὸν Ἰούδαν καὶ τοὺς ἀδελφοὺς αὐτοῦ, Abraam egennēsen ton Isaak, Isaak de egennēsen ton Iakōb, Iakōb de egennēsen ton Ioydan kai toys adelphoys aytoy, Lematy: Ἀβραάμ, γεννάω, ὁ, Ἰσαάκ, δέ, Ἰακώβ, Ἰούδας, καί, ἀδελφός, αὐτός."
+    },
+    {
+      "id": "orig.MAT.1.3",
+      "verseNumber": 3,
+      "text": "Ἰούδας δὲ ἐγέννησεν τὸν Φαρὲς καὶ τὸν Ζάρα ἐκ τῆς Θαμάρ, Φαρὲς δὲ ἐγέννησεν τὸν Ἑσρώμ, Ἑσρὼμ δὲ ἐγέννησεν τὸν Ἀράμ, Ioydas de egennēsen ton Phares kai ton Zara ek tēs Thamar, Phares de egennēsen ton Esrōm, Esrōm de egennēsen ton Aram, Lematy: Ἰούδας, δέ, γεννάω, ὁ, Φαρές, καί, Ζάρα, ἐκ, Θαμάρ, Ἑσρώμ, Ἀράμ."
+    },
+    {
+      "id": "orig.MAT.1.4",
+      "verseNumber": 4,
+      "text": "Ἀρὰμ δὲ ἐγέννησεν τὸν Ἀμιναδάβ, Ἀμιναδὰβ δὲ ἐγέννησεν τὸν Ναασσών, Ναασσὼν δὲ ἐγέννησεν τὸν Σαλμών, Aram de egennēsen ton Aminadab, Aminadab de egennēsen ton Naassōn, Naassōn de egennēsen ton Salmōn, Lematy: Ἀράμ, δέ, γεννάω, ὁ, Ἀμιναδάβ, Ναασσών, Σαλμών."
+    },
+    {
+      "id": "orig.MAT.1.5",
+      "verseNumber": 5,
+      "text": "Σαλμὼν δὲ ἐγέννησεν τὸν ⸂Βόες ἐκ τῆς Ῥαχάβ, Βόες⸃ δὲ ἐγέννησεν τὸν ⸂Ἰωβὴδ ἐκ τῆς Ῥούθ, Ἰωβὴδ⸃ δὲ ἐγέννησεν τὸν Ἰεσσαί, Salmōn de egennēsen ton Boes ek tēs Rachab, Boes de egennēsen ton Iōbēd ek tēs Royth, Iōbēd de egennēsen ton Iessai, Lematy: Σαλμών, δέ, γεννάω, ὁ, Βόες, ἐκ, Ῥαχάβ, Ἰωβήδ, Ῥούθ, Ἰεσσαί."
+    },
+    {
+      "id": "orig.MAT.1.6",
+      "verseNumber": 6,
+      "text": "Ἰεσσαὶ δὲ ἐγέννησεν τὸν Δαυὶδ τὸν βασιλέα. Δαυὶδ ⸀δὲ ἐγέννησεν τὸν Σολομῶνα ἐκ τῆς τοῦ Οὐρίου, Iessai de egennēsen ton Dayid ton basilea. Dayid de egennēsen ton Solomōna ek tēs toy Oyrioy, Lematy: Ἰεσσαί, δέ, γεννάω, ὁ, Δαυίδ, βασιλεύς, Σολομών, ἐκ, Οὐρίας."
+    },
+    {
+      "id": "orig.MAT.1.7",
+      "verseNumber": 7,
+      "text": "Σολομὼν δὲ ἐγέννησεν τὸν Ῥοβοάμ, Ῥοβοὰμ δὲ ἐγέννησεν τὸν Ἀβιά, Ἀβιὰ δὲ ἐγέννησεν τὸν ⸂Ἀσάφ, Solomōn de egennēsen ton Roboam, Roboam de egennēsen ton Abia, Abia de egennēsen ton Asaph, Lematy: Σολομών, δέ, γεννάω, ὁ, Ῥοβοάμ, Ἀβιά, Ἀσάφ."
+    },
+    {
+      "id": "orig.MAT.1.8",
+      "verseNumber": 8,
+      "text": "Ἀσὰφ⸃ δὲ ἐγέννησεν τὸν Ἰωσαφάτ, Ἰωσαφὰτ δὲ ἐγέννησεν τὸν Ἰωράμ, Ἰωρὰμ δὲ ἐγέννησεν τὸν Ὀζίαν, Asaph de egennēsen ton Iōsaphat, Iōsaphat de egennēsen ton Iōram, Iōram de egennēsen ton Ozian, Lematy: Ἀσάφ, δέ, γεννάω, ὁ, Ἰωσαφάτ, Ἰωράμ, Ὀζίας."
+    },
+    {
+      "id": "orig.MAT.1.9",
+      "verseNumber": 9,
+      "text": "Ὀζίας δὲ ἐγέννησεν τὸν Ἰωαθάμ, Ἰωαθὰμ δὲ ἐγέννησεν τὸν Ἀχάζ, Ἀχὰζ δὲ ἐγέννησεν τὸν Ἑζεκίαν, Ozias de egennēsen ton Iōatham, Iōatham de egennēsen ton Achaz, Achaz de egennēsen ton Ezekian, Lematy: Ὀζίας, δέ, γεννάω, ὁ, Ἰωαθάμ, Ἀχάζ, Ἑζεκίας."
+    },
+    {
+      "id": "orig.MAT.1.10",
+      "verseNumber": 10,
+      "text": "Ἑζεκίας δὲ ἐγέννησεν τὸν Μανασσῆ, Μανασσῆς δὲ ἐγέννησεν τὸν ⸂Ἀμώς, Ἀμὼς⸃ δὲ ἐγέννησεν τὸν Ἰωσίαν, Ezekias de egennēsen ton Manassē, Manassēs de egennēsen ton Amōs, Amōs de egennēsen ton Iōsian, Lematy: Ἑζεκίας, δέ, γεννάω, ὁ, Μανασσῆς, Ἀμώς, Ἰωσίας."
+    },
+    {
+      "id": "orig.MAT.1.11",
+      "verseNumber": 11,
+      "text": "Ἰωσίας δὲ ἐγέννησεν τὸν Ἰεχονίαν καὶ τοὺς ἀδελφοὺς αὐτοῦ ἐπὶ τῆς μετοικεσίας Βαβυλῶνος. Iōsias de egennēsen ton Iechonian kai toys adelphoys aytoy epi tēs metoikesias Babylōnos. Lematy: Ἰωσίας, δέ, γεννάω, ὁ, Ἰεχονίας, καί, ἀδελφός, αὐτός, ἐπί, μετοικεσία, Βαβυλών."
+    },
+    {
+      "id": "orig.MAT.1.12",
+      "verseNumber": 12,
+      "text": "Μετὰ δὲ τὴν μετοικεσίαν Βαβυλῶνος Ἰεχονίας ἐγέννησεν τὸν Σαλαθιήλ, Σαλαθιὴλ δὲ ἐγέννησεν τὸν Ζοροβαβέλ, Meta de tēn metoikesian Babylōnos Iechonias egennēsen ton Salathiēl, Salathiēl de egennēsen ton Zorobabel, Lematy: μετά, δέ, ὁ, μετοικεσία, Βαβυλών, Ἰεχονίας, γεννάω, Σαλαθιήλ, Ζοροβαβέλ."
+    },
+    {
+      "id": "orig.MAT.1.13",
+      "verseNumber": 13,
+      "text": "Ζοροβαβὲλ δὲ ἐγέννησεν τὸν Ἀβιούδ, Ἀβιοὺδ δὲ ἐγέννησεν τὸν Ἐλιακίμ, Ἐλιακὶμ δὲ ἐγέννησεν τὸν Ἀζώρ, Zorobabel de egennēsen ton Abioyd, Abioyd de egennēsen ton Eliakim, Eliakim de egennēsen ton Azōr, Lematy: Ζοροβαβέλ, δέ, γεννάω, ὁ, Ἀβιούδ, Ἐλιακίμ, Ἀζώρ."
+    },
+    {
+      "id": "orig.MAT.1.14",
+      "verseNumber": 14,
+      "text": "Ἀζὼρ δὲ ἐγέννησεν τὸν Σαδώκ, Σαδὼκ δὲ ἐγέννησεν τὸν Ἀχίμ, Ἀχὶμ δὲ ἐγέννησεν τὸν Ἐλιούδ, Azōr de egennēsen ton Sadōk, Sadōk de egennēsen ton Achim, Achim de egennēsen ton Elioyd, Lematy: Ἀζώρ, δέ, γεννάω, ὁ, Σαδώκ, Ἀχίμ, Ἐλιούδ."
+    },
+    {
+      "id": "orig.MAT.1.15",
+      "verseNumber": 15,
+      "text": "Ἐλιοὺδ δὲ ἐγέννησεν τὸν Ἐλεάζαρ, Ἐλεάζαρ δὲ ἐγέννησεν τὸν Ματθάν, Ματθὰν δὲ ἐγέννησεν τὸν Ἰακώβ, Elioyd de egennēsen ton Eleazar, Eleazar de egennēsen ton Matthan, Matthan de egennēsen ton Iakōb, Lematy: Ἐλιούδ, δέ, γεννάω, ὁ, Ἐλεάζαρ, Ματθάν, Ἰακώβ."
+    },
+    {
+      "id": "orig.MAT.1.16",
+      "verseNumber": 16,
+      "text": "Ἰακὼβ δὲ ἐγέννησεν τὸν Ἰωσὴφ τὸν ἄνδρα Μαρίας, ἐξ ἧς ἐγεννήθη Ἰησοῦς ὁ λεγόμενος χριστός. Iakōb de egennēsen ton Iōsēph ton andra Marias, ex ēs egennēthē Iēsoys o legomenos christos. Lematy: Ἰακώβ, δέ, γεννάω, ὁ, Ἰωσήφ, ἀνήρ, Μαρία, ἐκ, ὅς, Ἰησοῦς, λέγω, Χριστός."
+    },
+    {
+      "id": "orig.MAT.1.17",
+      "verseNumber": 17,
+      "text": "Πᾶσαι οὖν αἱ γενεαὶ ἀπὸ Ἀβραὰμ ἕως Δαυὶδ γενεαὶ δεκατέσσαρες, καὶ ἀπὸ Δαυὶδ ἕως τῆς μετοικεσίας Βαβυλῶνος γενεαὶ δεκατέσσαρες, καὶ ἀπὸ τῆς μετοικεσίας Βαβυλῶνος ἕως τοῦ χριστοῦ γενεαὶ δεκατέσσαρες. Pasai oyn ai geneai apo Abraam eōs Dayid geneai dekatessares, kai apo Dayid eōs tēs metoikesias Babylōnos geneai dekatessares, kai apo tēs metoikesias Babylōnos eōs toy christoy geneai dekatessares. Lematy: πᾶς, οὖν, ὁ, γενεά, ἀπό, Ἀβραάμ, ἕως, Δαυίδ, δεκατέσσαρες, καί, μετοικεσία, Βαβυλών, Χριστός."
+    },
+    {
+      "id": "orig.MAT.1.18",
+      "verseNumber": 18,
+      "text": "Τοῦ δὲ ⸀Ἰησοῦ χριστοῦ ἡ ⸀γένεσις οὕτως ἦν. ⸀μνηστευθείσης τῆς μητρὸς αὐτοῦ Μαρίας τῷ Ἰωσήφ, πρὶν ἢ συνελθεῖν αὐτοὺς εὑρέθη ἐν γαστρὶ ἔχουσα ἐκ πνεύματος ἁγίου. Toy de Iēsoy christoy ē genesis oytōs ēn. mnēsteytheisēs tēs mētros aytoy Marias tō Iōsēph, prin ē synelthein aytoys eyrethē en gastri echoysa ek pneymatos agioy. Lematy: ὁ, δέ, Ἰησοῦς, Χριστός, γένεσις, οὕτω(ς), εἰμί, μνηστεύομαι, μήτηρ, αὐτός, Μαρία, Ἰωσήφ, πρίν, ἤ, συνέρχομαι, εὑρίσκω, ἐν, γαστήρ, ἔχω, ἐκ, πνεῦμα, ἅγιος."
+    },
+    {
+      "id": "orig.MAT.1.19",
+      "verseNumber": 19,
+      "text": "Ἰωσὴφ δὲ ὁ ἀνὴρ αὐτῆς, δίκαιος ὢν καὶ μὴ θέλων αὐτὴν ⸀δειγματίσαι, ἐβουλήθη λάθρᾳ ἀπολῦσαι αὐτήν. Iōsēph de o anēr aytēs, dikaios ōn kai mē thelōn aytēn deigmatisai, eboylēthē lathra apolysai aytēn. Lematy: Ἰωσήφ, δέ, ὁ, ἀνήρ, αὐτός, δίκαιος, εἰμί, καί, μή, θέλω, δειγματίζω, βούλομαι, λάθρᾳ, ἀπολύω."
+    },
+    {
+      "id": "orig.MAT.1.20",
+      "verseNumber": 20,
+      "text": "ταῦτα δὲ αὐτοῦ ἐνθυμηθέντος ἰδοὺ ἄγγελος κυρίου κατ’ ὄναρ ἐφάνη αὐτῷ λέγων· Ἰωσὴφ υἱὸς Δαυίδ, μὴ φοβηθῇς παραλαβεῖν ⸀Μαρίαν τὴν γυναῖκά σου, τὸ γὰρ ἐν αὐτῇ γεννηθὲν ἐκ πνεύματός ἐστιν ἁγίου· tayta de aytoy enthymēthentos idoy aggelos kyrioy kat’ onar ephanē aytō legōn· Iōsēph yios Dayid, mē phobēthēs paralabein Marian tēn gynaika soy, to gar en aytē gennēthen ek pneymatos estin agioy· Lematy: οὗτος, δέ, αὐτός, ἐνθυμέομαι, ἰδού, ἄγγελος, κύριος, κατά, ὄναρ, φαίνω, λέγω, Ἰωσήφ, υἱός, Δαυίδ, μή, φοβέομαι, παραλαμβάνω, Μαρία, ὁ, γυνή, σύ, γάρ, ἐν, γεννάω, ἐκ, πνεῦμα, εἰμί, ἅγιος."
+    },
+    {
+      "id": "orig.MAT.1.21",
+      "verseNumber": 21,
+      "text": "τέξεται δὲ υἱὸν καὶ καλέσεις τὸ ὄνομα αὐτοῦ Ἰησοῦν, αὐτὸς γὰρ σώσει τὸν λαὸν αὐτοῦ ἀπὸ τῶν ἁμαρτιῶν αὐτῶν. texetai de yion kai kaleseis to onoma aytoy Iēsoyn, aytos gar sōsei ton laon aytoy apo tōn amartiōn aytōn. Lematy: τίκτω, δέ, υἱός, καί, καλέω, ὁ, ὄνομα, αὐτός, Ἰησοῦς, γάρ, σῴζω, λαός, ἀπό, ἁμαρτία."
+    },
+    {
+      "id": "orig.MAT.1.22",
+      "verseNumber": 22,
+      "text": "τοῦτο δὲ ὅλον γέγονεν ἵνα πληρωθῇ τὸ ῥηθὲν ⸀ὑπὸ κυρίου διὰ τοῦ προφήτου λέγοντος· toyto de olon gegonen ina plērōthē to rēthen ypo kyrioy dia toy prophētoy legontos· Lematy: οὗτος, δέ, ὅλος, γίνομαι, ἵνα, πληρόω, ὁ, λέγω, ὑπό, κύριος, διά, προφήτης."
+    },
+    {
+      "id": "orig.MAT.1.23",
+      "verseNumber": 23,
+      "text": "Ἰδοὺ ἡ παρθένος ἐν γαστρὶ ἕξει καὶ τέξεται υἱόν, καὶ καλέσουσιν τὸ ὄνομα αὐτοῦ Ἐμμανουήλ· ὅ ἐστιν μεθερμηνευόμενον Μεθ’ ἡμῶν ὁ θεός. Idoy ē parthenos en gastri exei kai texetai yion, kai kalesoysin to onoma aytoy Emmanoyēl· o estin methermēneyomenon Meth’ ēmōn o theos. Lematy: ἰδού, ὁ, παρθένος, ἐν, γαστήρ, ἔχω, καί, τίκτω, υἱός, καλέω, ὄνομα, αὐτός, Ἐμμανουήλ, ὅς, εἰμί, μεθερμηνεύω, μετά, ἐγώ, θεός."
+    },
+    {
+      "id": "orig.MAT.1.24",
+      "verseNumber": 24,
+      "text": "⸀ἐγερθεὶς δὲ ὁ Ἰωσὴφ ἀπὸ τοῦ ὕπνου ἐποίησεν ὡς προσέταξεν αὐτῷ ὁ ἄγγελος κυρίου καὶ παρέλαβεν τὴν γυναῖκα αὐτοῦ· egertheis de o Iōsēph apo toy ypnoy epoiēsen ōs prosetaxen aytō o aggelos kyrioy kai parelaben tēn gynaika aytoy· Lematy: ἐγείρω, δέ, ὁ, Ἰωσήφ, ἀπό, ὕπνος, ποιέω, ὡς, προστάσσω, αὐτός, ἄγγελος, κύριος, καί, παραλαμβάνω, γυνή."
+    },
+    {
+      "id": "orig.MAT.1.25",
+      "verseNumber": 25,
+      "text": "καὶ οὐκ ἐγίνωσκεν αὐτὴν ἕως οὗ ἔτεκεν ⸀υἱόν· καὶ ἐκάλεσεν τὸ ὄνομα αὐτοῦ Ἰησοῦν. kai oyk eginōsken aytēn eōs oy eteken yion· kai ekalesen to onoma aytoy Iēsoyn. Lematy: καί, οὐ, γινώσκω, αὐτός, ἕως, ὅς, τίκτω, υἱός, καλέω, ὁ, ὄνομα, Ἰησοῦς."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.MAT.1.1",
+      "title": "Warstwa Głębia",
+      "text": "Rodowód prowadzi od Abrahama przez króla Dawida i przesiedlenie babilońskie do Józefa; w linii pojawiają się Tamar, Rachab, Rut i żona Uriasza — tekst ich nie ukrywa. Trzy razy czternaście pokoleń: Abraham–Dawid, Dawid–przesiedlenie, przesiedlenie–Chrystus. Liczba porządkuje opowieść, nie zastępuje imion. Przełom w wersecie szesnastym: łańcuch „zrodził” urywa się przy Józefie, mężu Marii, „z której narodził się Jezus” — forma bierna i zmiana podmiotu są w grece wyraźne. Imię Jezus wyjaśnione przez zbawienie ludu od grzechów; Emmanuel przetłumaczony w samym tekście: „Bóg z nami”. Józef nazwany sprawiedliwym w chwili, gdy nie chce zniesławić Marii; jego posłuszeństwo po śnie zamyka rozdział. Karty decyzji βίβλος γενέσεως (werset pierwszy). A) „Księga rodowodu” (rekomenduję; γένεσις jako pochodzenie/rodowód) czy B) „Księga narodzin” (bliżej wersetu osiemnastego, gdzie to samo słowo wraca)? Status: YELLOW. χριστός — pisownia i tytuł. A) „Chrystus” wielką literą jako tytuł-imię w całym rozdziale (rekomenduję, zgodnie z późniejszą praktyką) czy B) „Pomazaniec” w wersecie pierwszym i siedemnastym, a „Chrystus” dalej? Status: YELLOW. παρθένος (werset dwudziesty trzeci, cytat). A) „panna” (rekomenduję; tak brzmi greckie słowo Mateusza) czy B) „dziewica” (mocniej podkreśla dziewictwo, lecz zawęża)? Status: YELLOW. Imiona rodowodu: Ἀσάφ i Ἀμώς. Źródło SBLGNT ma formy Asaf i Amos (nie Asa i Amon). A) zachować formy źródła z przypisem w Głębi (rekomenduję; wierność podstawie) czy B) ujednolicić do form znanych z Księgi Królewskiej? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli SBLGNT / MorphGNT, lokalny plik źródłowy 61-Mt-morphgnt.txt — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety greckie: 25; wersety Przekładu: 25; karty YELLOW: 4; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.MAT.1.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten rozdział pokazuje Boga wiernego przez pokolenia i Józefa, który słucha, zanim wszystko rozumie. Pytania: Czy ufam Bogu w historii dłuższej niż moje życie? Czy potrafię przyjąć Jego słowo, gdy burzy moje plany? Gest na dziś: podziękuj Bogu za jedną osobę z twojej rodziny, przez którą przyszło do ciebie dobro. Modlitwa: Emmanuelu, Boże z nami, prowadź mnie jak Józefa — w sprawiedliwości i posłuszeństwie. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

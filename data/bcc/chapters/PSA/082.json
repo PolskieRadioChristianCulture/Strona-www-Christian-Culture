@@ -1,0 +1,160 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 82",
+  "chapter": 82,
+  "chapterTitle": "Księga Psalmów — Rozdział 82",
+  "expectedVerseCount": 8,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/82/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Psalm Asafa."
+  },
+  "pericopes": [
+    {
+      "title": "Powstań, Boże, sądź ziemię",
+      "startVerse": 1,
+      "endVerse": 8
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.82.1",
+      "number": 1,
+      "text": "Bóg staje w zgromadzeniu Bożym, pośród bogów sądzi:",
+      "sourceRefs": [
+        "orig.PSA.82.1"
+      ]
+    },
+    {
+      "id": "PSA.82.2",
+      "number": 2,
+      "text": "„Jak długo będziecie sądzić niesprawiedliwie i sprzyjać bezbożnym? Sela.",
+      "sourceRefs": [
+        "orig.PSA.82.2"
+      ]
+    },
+    {
+      "id": "PSA.82.3",
+      "number": 3,
+      "text": "Sądźcie ubogiego i sierotę, usprawiedliwiajcie uciśnionego i biednego.",
+      "sourceRefs": [
+        "orig.PSA.82.3"
+      ]
+    },
+    {
+      "id": "PSA.82.4",
+      "number": 4,
+      "text": "Uwalniajcie ubogiego i potrzebującego, wyrywajcie ich z ręki bezbożnych”.",
+      "sourceRefs": [
+        "orig.PSA.82.4"
+      ]
+    },
+    {
+      "id": "PSA.82.5",
+      "number": 5,
+      "text": "Nie wiedzą i nie rozumieją, chodzą w ciemności; chwieją się wszystkie fundamenty ziemi.",
+      "sourceRefs": [
+        "orig.PSA.82.5"
+      ]
+    },
+    {
+      "id": "PSA.82.6",
+      "number": 6,
+      "text": "Ja powiedziałem: „Jesteście bogami i wszyscy synami Najwyższego,",
+      "sourceRefs": [
+        "orig.PSA.82.6"
+      ]
+    },
+    {
+      "id": "PSA.82.7",
+      "number": 7,
+      "text": "lecz jak ludzie umrzecie i upadniecie jak jeden z książąt”.",
+      "sourceRefs": [
+        "orig.PSA.82.7"
+      ]
+    },
+    {
+      "id": "PSA.82.8",
+      "number": 8,
+      "text": "Powstań, Boże, sądź ziemię, bo Ty odziedziczysz wszystkie narody.",
+      "sourceRefs": [
+        "orig.PSA.82.8"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.82.1",
+      "verseNumber": 1,
+      "text": "מִזְמוֹר לְאָסָף אֱלֹהִים נִצָּב בַּעֲדַת־אֵל בְּקֶרֶב אֱלֹהִים יִשְׁפֹּט mizmôr lə’Āsāp̄. ’ĕlōhîm niṣṣāḇ ba‘ăḏaṯ-’ēl, bəqereḇ ’ĕlōhîm yišpōṭ. Lematy: מִזְמוֹר (4210, „psalm”), לְאָסָף (623, „Asafa”), אֱלֹהִים (430, „Bóg” oraz „bogowie/bogów” — karta decyzji pierwsza), נִצָּב (5324, nifal, imiesłów: „staje”), עֲדַת־אֵל (5712 i 410, „zgromadzenie Boże” — karta decyzji pierwsza), בְּקֶרֶב (7130, „pośród”), יִשְׁפֹּט (8199, „sądzi”)."
+    },
+    {
+      "id": "orig.PSA.82.2",
+      "verseNumber": 2,
+      "text": "עַד־מָתַי תִּשְׁפְּטוּ־עָוֶל וּפְנֵי רְשָׁעִים תִּשְׂאוּ סֶלָה ‘aḏ-māṯay tišpəṭû-‘āwel, ûp̄ənê rəšā‘îm tiś’û? Selâ. Lematy: עַד־מָתַי (5704 i 4970, „jak długo”), תִּשְׁפְּטוּ (8199, „będziecie sądzić”), עָוֶל (5766, „niesprawiedliwość”), וּפְנֵי (6440, dosłownie „i twarze” — idiom: „sprzyjać”), רְשָׁעִים (7563, „bezbożni”), תִּשְׂאוּ (5375, „podniesiecie” — w idiomie „podnosić twarz”: okazywać względy), סֶלָה (5542, „Sela”)."
+    },
+    {
+      "id": "orig.PSA.82.3",
+      "verseNumber": 3,
+      "text": "שִׁפְטוּ־דַל וְיָתוֹם עָנִי וָרָשׁ הַצְדִּיקוּ šip̄ṭû-ḏal wəyāṯôm; ‘ānî wārāš haṣdîqû. Lematy: שִׁפְטוּ (8199, rozkaznik: „sądźcie”), דַל (1800, „ubogi”), יָתוֹם (3490, „sierota”), עָנִי (6041, „uciśniony”), רָשׁ (7326, „biedny”), הַצְדִּיקוּ (6663, hifil, rozkaznik: „usprawiedliwiajcie” — karta decyzji druga)."
+    },
+    {
+      "id": "orig.PSA.82.4",
+      "verseNumber": 4,
+      "text": "פַּלְּטוּ־דַל וְאֶבְיוֹן מִיַּד רְשָׁעִים הַצִּילוּ palləṭû-ḏal wə’ebəyôn; miyyaḏ rəšā‘îm haṣṣîlû. Lematy: פַּלְּטוּ (6403, piel, rozkaznik: „uwalniajcie”), דַל (1800, „ubogi”), אֶבְיוֹן (34, „potrzebujący”), מִיַּד (3027, „z ręki”), רְשָׁעִים (7563, „bezbożni”), הַצִּילוּ (5337, hifil, rozkaznik: „wyrywajcie, ratujcie”)."
+    },
+    {
+      "id": "orig.PSA.82.5",
+      "verseNumber": 5,
+      "text": "לֹא יָדְעוּ וְלֹא יָבִינוּ בַּחֲשֵׁכָה יִתְהַלָּכוּ יִמּוֹטוּ כָּל־מוֹסְדֵי אָרֶץ lō’ yāḏə‘û wəlō’ yāḇînû; baḥăšēḵâ yiṯhallāḵû; yimmôṭû kol-môsəḏê ’āreṣ. Lematy: יָדְעוּ (3045, „wiedzą”), יָבִינוּ (995, „rozumieją”), חֲשֵׁכָה (2825, „ciemność”), יִתְהַלָּכוּ (1980, hitpael: „chodzą”), יִמּוֹטוּ (4131, nifal: „chwieją się”), מוֹסְדֵי (4144, „fundamenty”), אָרֶץ (776, „ziemia”)."
+    },
+    {
+      "id": "orig.PSA.82.6",
+      "verseNumber": 6,
+      "text": "אֲנִי־אָמַרְתִּי אֱלֹהִים אַתֶּם וּבְנֵי עֶלְיוֹן כֻּלְּכֶם ’ănî-’āmartî: ’ĕlōhîm ’attem, ûḇənê ‘elyôn kulləḵem. Lematy: אֲנִי (589, „Ja”), אָמַרְתִּי (559, „powiedziałem”), אֱלֹהִים (430, „bogami” — karta decyzji pierwsza), אַתֶּם (859, „jesteście”), בְּנֵי (1121, „synami”), עֶלְיוֹן (5945, „Najwyższy”), כֻּלְּכֶם (3605, „wszyscy”)."
+    },
+    {
+      "id": "orig.PSA.82.7",
+      "verseNumber": 7,
+      "text": "אָכֵן כְּאָדָם תְּמוּתוּן וּכְאַחַד הַשָּׂרִים תִּפֹּלוּ ’āḵēn kə’āḏām təmûṯûn, ûḵə’aḥaḏ haśśārîm tippōlû. Lematy: אָכֵן (403, „lecz, zaprawdę”), כְּאָדָם (120, „jak ludzie, jak człowiek”), תְּמוּתוּן (4191, „umrzecie”), אַחַד (259, „jeden”), הַשָּׂרִים (8269, „książęta, władcy”), תִּפֹּלוּ (5307, „upadniecie”)."
+    },
+    {
+      "id": "orig.PSA.82.8",
+      "verseNumber": 8,
+      "text": "קוּמָה אֱלֹהִים שָׁפְטָה הָאָרֶץ כִּי־אַתָּה תִנְחַל בְּכָל־הַגּוֹיִם qûmâ ’ĕlōhîm, šāp̄əṭâ hā’āreṣ; kî-’attâ ṯinḥal bəḵol-haggôyim. Lematy: קוּמָה (6965, rozkaznik: „powstań”), אֱלֹהִים (430, „Boże”), שָׁפְטָה (8199, rozkaznik: „sądź”), הָאָרֶץ (776, „ziemię”), אַתָּה (859, „Ty”), תִנְחַל (5157, „odziedziczysz” — karta decyzji trzecia), הַגּוֹיִם (1471, „narody”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.82.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: krótki psalm Asafa o sądzie: Bóg staje pośród tych, którym powierzono sąd, i stawia ich przed własnym trybunałem. Psalm jest oskarżeniem niesprawiedliwych sędziów i modlitwą o Boży sąd nad ziemią. Łuk psalmu: Bóg staje i sądzi (werset pierwszy) → „Jak długo?” (werset drugi) → rozkazy: sądźcie, usprawiedliwiajcie, uwalniajcie (wersety trzeci i czwarty) → diagnoza: nie wiedzą, chodzą w ciemności, fundamenty ziemi się chwieją (werset piąty) → „Jesteście bogami… lecz jak ludzie umrzecie” (wersety szósty i siódmy) → wołanie: „Powstań, Boże, sądź ziemię” (werset ósmy). אֱלֹהִים — to samo słowo oznacza w tym psalmie Boga (wersety pierwszy i ósmy) oraz tych, do których Bóg mówi: „Jesteście bogami” (werset szósty) i „pośród bogów sądzi” (werset pierwszy). Czy chodzi o ludzkich sędziów nazwanych tak z racji urzędu, czy o istoty niebieskie — psalm sam tego nie rozstrzyga wprost, a przekłady i komentatorzy różnią się. W Przekładzie zachowuję dosłowne „bogami/bogów” małą literą, a warianty przedstawiam uczciwie w karcie decyzji pierwszej, bez rozstrzygania doktrynalnego. עֲדַת־אֵל — „zgromadzenie Boże”: dosłownie zgromadzenie Boga. Zachowuję ten obraz; alternatywa „zgromadzenie bogów” w karcie decyzji pierwszej. „Podnosić twarz” (וּפְנֵי רְשָׁעִים תִּשְׂאוּ) — idiom okazywania względów: sędzia „podnosi twarz” bezbożnego, zamiast sądzić sprawiedliwie. Po polsku oddaję sens: „sprzyjać bezbożnym”, a idiom pokazuję tutaj. דַל, יָתוֹם, עָנִי, רָשׁ, אֶבְיוֹן — ubogi, sierota, uciśniony, biedny, potrzebujący: psalm nazywa słabych pięcioma słowami. Sprawiedliwość mierzy się tym, co dzieje się z najsłabszymi. הַצְדִּיקוּ — hifil od „być sprawiedliwym”: „usprawiedliwiajcie”, czyli przyznawajcie słuszność uciśnionemu, brońcie jego prawa (karta decyzji druga). „Chwieją się wszystkie fundamenty ziemi” — gdy sąd jest niesprawiedliwy, nie cierpi tylko jednostka: chwieje się porządek świata. Obraz zachowuję dosłownie. „Synami Najwyższego” — godność dana tym, którzy sądzą, nie zwalnia z odpowiedzialności: „lecz jak ludzie umrzecie”. Urząd nie czyni nikogo nieśmiertelnym ani bezkarnym. תִנְחַל — „odziedziczysz”: ziemia i narody należą do Boga jak dziedzictwo. Wołanie końcowe nie prosi o nowy porządek, lecz o to, by Bóg objął to, co Jego (karta decyzji trzecia). Wierność relacyjna: psalm mówi do Boga wprost: „Powstań, Boże”, „Ty odziedziczysz”. Nic nie dopisuję. Karty decyzji Prezesa (YELLOW) אֱלֹהִים o sędziach/bogach (wersety pierwszy i szósty) oraz עֲדַת־אֵל. A) Dosłownie: „Bóg staje w zgromadzeniu Bożym, pośród bogów sądzi” i „Jesteście bogami” (rekomenduję; zachowuje hebrajskie słowo i zostawia interpretację czytelnikowi, bez rozstrzygania doktrynalnego) czy B) interpretacyjnie: „pośród sędziów sądzi” i „Jesteście sędziami” (jasne dla czytelnika, lecz rozstrzyga w przekładzie to, czego oryginał wprost nie rozstrzyga)? Status: YELLOW. הַצְדִּיקוּ (werset trzeci). A) „usprawiedliwiajcie uciśnionego i biednego” (rekomenduję; dosłowny hifil: przyznawać słuszność) czy B) „brońcie praw uciśnionego i biednego” (jaśniejszy sens praktyczny, lecz dalej od formy hebrajskiej)? Status: YELLOW. תִנְחַל (werset ósmy). A) „bo Ty odziedziczysz wszystkie narody” (rekomenduję; obraz dziedzictwa zachowany) czy B) „bo do Ciebie należą wszystkie narody” (sens ten sam, lecz obraz dziedziczenia znika)? Status: YELLOW. Numeracja. A) Nagłówek „Psalm Asafa” bez numeru, treść hebrajskiego wersetu pierwszego jako polski werset pierwszy, dalej numeracja zgodna z hebrajską (rekomenduję; tak liczą polskie przekłady i odnośniki czytelników) czy B) polska numeracja = hebrajska minus jeden, jak w Psalmie osiemdziesiątym pierwszym (jednolita zasada, lecz odnośniki do tego psalmu przestałyby się zgadzać)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.82.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm stawia przed sądem samych sędziów. Każda władza — w sądzie, w urzędzie, w domu, w Kościele — jest pożyczona i będzie rozliczona. A miarą sprawiedliwości są ubogi, sierota i uciśniony. Pytania: Czy w sprawach, które ode mnie zależą, sprzyjam silniejszym, czy bronię słabszych? Czy pamiętam, że i ja stanę przed Bogiem, który sądzi sprawiedliwie? Czy potrafię wołać: „Powstań, Boże, sądź ziemię”, zaczynając od własnego serca? Gest na dziś: zrób jedną konkretną rzecz dla kogoś słabszego — ubogiego, samotnego, uciśnionego — bez rozgłosu. Modlitwa: Boże, który stajesz pośród sędziów i sądzisz sprawiedliwie, naucz mnie bronić ubogiego i sieroty. Powstań i sądź ziemię, bo wszystkie narody są Twoim dziedzictwem. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

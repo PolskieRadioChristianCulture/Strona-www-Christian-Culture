@@ -1,0 +1,677 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 106",
+  "chapter": 106,
+  "chapterTitle": "Księga Psalmów — Rozdział 106",
+  "expectedVerseCount": 48,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/106/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Dziękujcie PANU, bo jest dobry",
+      "startVerse": 1,
+      "endVerse": 48
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.106.1",
+      "number": 1,
+      "text": "Alleluja! Dziękujcie PANU, bo jest dobry, bo Jego wierna miłość trwa na wieki.",
+      "sourceRefs": [
+        "orig.PSA.106.1"
+      ]
+    },
+    {
+      "id": "PSA.106.2",
+      "number": 2,
+      "text": "Kto wypowie potężne dzieła PANA, kto ogłosi całą Jego chwałę?",
+      "sourceRefs": [
+        "orig.PSA.106.2"
+      ]
+    },
+    {
+      "id": "PSA.106.3",
+      "number": 3,
+      "text": "Szczęśliwi, którzy strzegą prawa, którzy zawsze czynią sprawiedliwość.",
+      "sourceRefs": [
+        "orig.PSA.106.3"
+      ]
+    },
+    {
+      "id": "PSA.106.4",
+      "number": 4,
+      "text": "Pamiętaj o mnie, PANIE, w życzliwości dla swojego ludu, nawiedź mnie swoim zbawieniem,",
+      "sourceRefs": [
+        "orig.PSA.106.4"
+      ]
+    },
+    {
+      "id": "PSA.106.5",
+      "number": 5,
+      "text": "abym widział dobro Twoich wybrańców, radował się radością Twojego narodu, chlubił się wraz z Twoim dziedzictwem.",
+      "sourceRefs": [
+        "orig.PSA.106.5"
+      ]
+    },
+    {
+      "id": "PSA.106.6",
+      "number": 6,
+      "text": "Zgrzeszyliśmy wraz z naszymi ojcami, postąpiliśmy przewrotnie, czyniliśmy bezbożnie.",
+      "sourceRefs": [
+        "orig.PSA.106.6"
+      ]
+    },
+    {
+      "id": "PSA.106.7",
+      "number": 7,
+      "text": "Nasi ojcowie w Egipcie nie zrozumieli Twoich cudów, nie pamiętali o obfitości Twojej wiernej miłości i zbuntowali się nad morzem, nad Morzem Czerwonym.",
+      "sourceRefs": [
+        "orig.PSA.106.7"
+      ]
+    },
+    {
+      "id": "PSA.106.8",
+      "number": 8,
+      "text": "Lecz On wybawił ich ze względu na swoje imię, aby objawić swoją potęgę.",
+      "sourceRefs": [
+        "orig.PSA.106.8"
+      ]
+    },
+    {
+      "id": "PSA.106.9",
+      "number": 9,
+      "text": "Zgromił Morze Czerwone i wyschło, poprowadził ich przez głębiny jak przez pustynię.",
+      "sourceRefs": [
+        "orig.PSA.106.9"
+      ]
+    },
+    {
+      "id": "PSA.106.10",
+      "number": 10,
+      "text": "Wybawił ich z ręki nienawidzącego, wykupił ich z ręki wroga.",
+      "sourceRefs": [
+        "orig.PSA.106.10"
+      ]
+    },
+    {
+      "id": "PSA.106.11",
+      "number": 11,
+      "text": "Wody okryły ich przeciwników, żaden z nich nie pozostał.",
+      "sourceRefs": [
+        "orig.PSA.106.11"
+      ]
+    },
+    {
+      "id": "PSA.106.12",
+      "number": 12,
+      "text": "Wtedy uwierzyli Jego słowom, śpiewali Jego chwałę.",
+      "sourceRefs": [
+        "orig.PSA.106.12"
+      ]
+    },
+    {
+      "id": "PSA.106.13",
+      "number": 13,
+      "text": "Szybko zapomnieli o Jego dziełach, nie czekali na Jego radę.",
+      "sourceRefs": [
+        "orig.PSA.106.13"
+      ]
+    },
+    {
+      "id": "PSA.106.14",
+      "number": 14,
+      "text": "Zapragnęli pożądliwie na pustyni i wystawiali Boga na próbę na pustkowiu.",
+      "sourceRefs": [
+        "orig.PSA.106.14"
+      ]
+    },
+    {
+      "id": "PSA.106.15",
+      "number": 15,
+      "text": "Dał im, o co prosili, lecz zesłał wyniszczenie na ich dusze.",
+      "sourceRefs": [
+        "orig.PSA.106.15"
+      ]
+    },
+    {
+      "id": "PSA.106.16",
+      "number": 16,
+      "text": "Zazdrościli Mojżeszowi w obozie, Aaronowi, świętemu PANA.",
+      "sourceRefs": [
+        "orig.PSA.106.16"
+      ]
+    },
+    {
+      "id": "PSA.106.17",
+      "number": 17,
+      "text": "Ziemia otworzyła się i pochłonęła Datana, okryła zgromadzenie Abirama.",
+      "sourceRefs": [
+        "orig.PSA.106.17"
+      ]
+    },
+    {
+      "id": "PSA.106.18",
+      "number": 18,
+      "text": "Ogień zapłonął w ich zgromadzeniu, płomień spalił bezbożnych.",
+      "sourceRefs": [
+        "orig.PSA.106.18"
+      ]
+    },
+    {
+      "id": "PSA.106.19",
+      "number": 19,
+      "text": "Uczynili cielca na Horebie i kłaniali się odlanemu posągowi.",
+      "sourceRefs": [
+        "orig.PSA.106.19"
+      ]
+    },
+    {
+      "id": "PSA.106.20",
+      "number": 20,
+      "text": "Zamienili swoją chwałę na podobiznę wołu jedzącego trawę.",
+      "sourceRefs": [
+        "orig.PSA.106.20"
+      ]
+    },
+    {
+      "id": "PSA.106.21",
+      "number": 21,
+      "text": "Zapomnieli o Bogu, swoim Zbawcy, który uczynił wielkie rzeczy w Egipcie,",
+      "sourceRefs": [
+        "orig.PSA.106.21"
+      ]
+    },
+    {
+      "id": "PSA.106.22",
+      "number": 22,
+      "text": "cuda w ziemi Chama, straszne rzeczy nad Morzem Czerwonym.",
+      "sourceRefs": [
+        "orig.PSA.106.22"
+      ]
+    },
+    {
+      "id": "PSA.106.23",
+      "number": 23,
+      "text": "Powiedział, że ich wytępi, gdyby Mojżesz, Jego wybraniec, nie stanął w wyłomie przed Nim, aby odwrócić Jego gniew od zniszczenia.",
+      "sourceRefs": [
+        "orig.PSA.106.23"
+      ]
+    },
+    {
+      "id": "PSA.106.24",
+      "number": 24,
+      "text": "Wzgardzili upragnioną ziemią, nie uwierzyli Jego słowu.",
+      "sourceRefs": [
+        "orig.PSA.106.24"
+      ]
+    },
+    {
+      "id": "PSA.106.25",
+      "number": 25,
+      "text": "Szemrali w swoich namiotach, nie słuchali głosu PANA.",
+      "sourceRefs": [
+        "orig.PSA.106.25"
+      ]
+    },
+    {
+      "id": "PSA.106.26",
+      "number": 26,
+      "text": "Podniósł rękę przeciw nim, że powali ich na pustyni,",
+      "sourceRefs": [
+        "orig.PSA.106.26"
+      ]
+    },
+    {
+      "id": "PSA.106.27",
+      "number": 27,
+      "text": "powali ich potomstwo wśród narodów i rozproszy ich po ziemiach.",
+      "sourceRefs": [
+        "orig.PSA.106.27"
+      ]
+    },
+    {
+      "id": "PSA.106.28",
+      "number": 28,
+      "text": "Przylgnęli do Baal-Peora i jedli ofiary umarłych.",
+      "sourceRefs": [
+        "orig.PSA.106.28"
+      ]
+    },
+    {
+      "id": "PSA.106.29",
+      "number": 29,
+      "text": "Gniewali Go swoimi czynami i wybuchła wśród nich plaga.",
+      "sourceRefs": [
+        "orig.PSA.106.29"
+      ]
+    },
+    {
+      "id": "PSA.106.30",
+      "number": 30,
+      "text": "Powstał Pinchas i dokonał sądu, i plaga została powstrzymana.",
+      "sourceRefs": [
+        "orig.PSA.106.30"
+      ]
+    },
+    {
+      "id": "PSA.106.31",
+      "number": 31,
+      "text": "Poczytano mu to za sprawiedliwość z pokolenia na pokolenie na wieki.",
+      "sourceRefs": [
+        "orig.PSA.106.31"
+      ]
+    },
+    {
+      "id": "PSA.106.32",
+      "number": 32,
+      "text": "Rozgniewali Go przy wodach Meriba i źle się powiodło Mojżeszowi z ich powodu,",
+      "sourceRefs": [
+        "orig.PSA.106.32"
+      ]
+    },
+    {
+      "id": "PSA.106.33",
+      "number": 33,
+      "text": "bo zbuntowali się przeciw Jego duchowi i wypowiedział nierozważne słowa swoimi wargami.",
+      "sourceRefs": [
+        "orig.PSA.106.33"
+      ]
+    },
+    {
+      "id": "PSA.106.34",
+      "number": 34,
+      "text": "Nie wytępili ludów, jak PAN im nakazał,",
+      "sourceRefs": [
+        "orig.PSA.106.34"
+      ]
+    },
+    {
+      "id": "PSA.106.35",
+      "number": 35,
+      "text": "lecz zmieszali się z narodami i nauczyli się ich czynów.",
+      "sourceRefs": [
+        "orig.PSA.106.35"
+      ]
+    },
+    {
+      "id": "PSA.106.36",
+      "number": 36,
+      "text": "Służyli ich bożkom, które stały się dla nich sidłem.",
+      "sourceRefs": [
+        "orig.PSA.106.36"
+      ]
+    },
+    {
+      "id": "PSA.106.37",
+      "number": 37,
+      "text": "Składali w ofierze swoich synów i córki demonom.",
+      "sourceRefs": [
+        "orig.PSA.106.37"
+      ]
+    },
+    {
+      "id": "PSA.106.38",
+      "number": 38,
+      "text": "Przelewali krew niewinną, krew swoich synów i córek, których składali bożkom Kanaanu, a ziemia została skalana krwią.",
+      "sourceRefs": [
+        "orig.PSA.106.38"
+      ]
+    },
+    {
+      "id": "PSA.106.39",
+      "number": 39,
+      "text": "Splamili się swoimi czynami, cudzołożyli swoimi występkami.",
+      "sourceRefs": [
+        "orig.PSA.106.39"
+      ]
+    },
+    {
+      "id": "PSA.106.40",
+      "number": 40,
+      "text": "Zapłonął gniew PANA przeciw Jego ludowi, obrzydził sobie swoje dziedzictwo.",
+      "sourceRefs": [
+        "orig.PSA.106.40"
+      ]
+    },
+    {
+      "id": "PSA.106.41",
+      "number": 41,
+      "text": "Wydał ich w ręce narodów, panowali nad nimi ci, którzy ich nienawidzili.",
+      "sourceRefs": [
+        "orig.PSA.106.41"
+      ]
+    },
+    {
+      "id": "PSA.106.42",
+      "number": 42,
+      "text": "Uciskali ich wrogowie, zostali poniżeni pod ich ręką.",
+      "sourceRefs": [
+        "orig.PSA.106.42"
+      ]
+    },
+    {
+      "id": "PSA.106.43",
+      "number": 43,
+      "text": "Wiele razy ich wybawiał, lecz oni buntowali się w swojej radzie i upadali przez swoją winę.",
+      "sourceRefs": [
+        "orig.PSA.106.43"
+      ]
+    },
+    {
+      "id": "PSA.106.44",
+      "number": 44,
+      "text": "Lecz On spojrzał na ich ucisk, gdy usłyszał ich wołanie.",
+      "sourceRefs": [
+        "orig.PSA.106.44"
+      ]
+    },
+    {
+      "id": "PSA.106.45",
+      "number": 45,
+      "text": "Pamiętał o swoim przymierzu z nimi i ulitował się według obfitości swojej wiernej miłości.",
+      "sourceRefs": [
+        "orig.PSA.106.45"
+      ]
+    },
+    {
+      "id": "PSA.106.46",
+      "number": 46,
+      "text": "Sprawił, że znaleźli miłosierdzie przed wszystkimi, którzy ich uprowadzili.",
+      "sourceRefs": [
+        "orig.PSA.106.46"
+      ]
+    },
+    {
+      "id": "PSA.106.47",
+      "number": 47,
+      "text": "Wybaw nas, PANIE, nasz Boże, i zgromadź nas spośród narodów, abyśmy dziękowali Twojemu świętemu imieniu i chlubili się Twoją chwałą.",
+      "sourceRefs": [
+        "orig.PSA.106.47"
+      ]
+    },
+    {
+      "id": "PSA.106.48",
+      "number": 48,
+      "text": "Błogosławiony PAN, Bóg Izraela, od wieków na wieki! A cały lud niech powie: Amen! Alleluja!",
+      "sourceRefs": [
+        "orig.PSA.106.48"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.106.1",
+      "verseNumber": 1,
+      "text": "הַֽלְלוּ יָהּ הוֹדוּ לַיהוָה כִּי טוֹב כִּי לְעוֹלָם חַסְדּֽוֹ ׃ haləlû yāh hôḏû laYHWH ki ṭôḇ ki lə‘ôlām ḥasədô. Lematy: הַֽלְלוּ (1984, „chwalić”); יָהּ (3050); הוֹדוּ (3034, „dziękować”); לַיהוָה (3068, „PAN (JHWH)”); כִּי (3588, „bo/gdy”); טוֹב (2896, „dobry”); כִּי (3588, „bo/gdy”); לְעוֹלָם (5769, „wiek/na wieki”); חַסְדּֽוֹ (2617, „חֶסֶד — wierna miłość (karta obowiązkowa)”)."
+    },
+    {
+      "id": "orig.PSA.106.2",
+      "verseNumber": 2,
+      "text": "מִי יְמַלֵּל גְּבוּרוֹת יְהוָה יַשְׁמִיעַ כָּל תְּהִלָּתֽוֹ ׃ mi yəmalēl gəḇûrôṯ YHWH yašəmia‘ kāl təhilāṯô. Lematy: מִי (4310); יְמַלֵּל (4448); גְּבוּרוֹת (1369); יְהוָה (3068, „PAN (JHWH)”); יַשְׁמִיעַ (8085, „słuchać”); כָּל (3605, „wszystko/cały”); תְּהִלָּתֽוֹ (8416)."
+    },
+    {
+      "id": "orig.PSA.106.3",
+      "verseNumber": 3,
+      "text": "אַשְׁרֵי שֹׁמְרֵי מִשְׁפָּט עֹשֵׂה צְדָקָה בְכָל עֵֽת ׃ ’ašərē šōmərē mišəpāṭ ‘ōśē ṣəḏāqā ḇəḵāl ‘ēṯ. Lematy: אַשְׁרֵי (835, „szczęśliwy”); שֹׁמְרֵי (8104); מִשְׁפָּט (4941, „prawo/sąd”); עֹשֵׂה (6213, „czynić”); צְדָקָה (6666, „sprawiedliwość”); בְכָל (3605, „wszystko/cały”); עֵֽת (6256)."
+    },
+    {
+      "id": "orig.PSA.106.4",
+      "verseNumber": 4,
+      "text": "זָכְרֵנִי יְהוָה בִּרְצוֹן עַמֶּךָ פָּקְדֵנִי בִּישׁוּעָתֶֽךָ ׃ zāḵərēni YHWH birəṣôn ‘ameḵā pāqəḏēni bišû‘āṯeḵā. Lematy: זָכְרֵנִי (2142, „pamiętać”); יְהוָה (3068, „PAN (JHWH)”); בִּרְצוֹן (7522); עַמֶּךָ (5971, „lud”); פָּקְדֵנִי (6485); בִּישׁוּעָתֶֽךָ (3444, „zbawienie”)."
+    },
+    {
+      "id": "orig.PSA.106.5",
+      "verseNumber": 5,
+      "text": "לִרְאוֹת בְּטוֹבַת בְּחִירֶיךָ לִשְׂמֹחַ בְּשִׂמְחַת גּוֹיֶךָ לְהִתְהַלֵּל עִם נַחֲלָתֶֽךָ ׃ lir’ôṯ bəṭôḇaṯ bəḥireḵā liśəmōaḥ bəśiməḥaṯ gôyeḵā ləhiṯəhalēl ‘im naḥălāṯeḵā. Lematy: לִרְאוֹת (7200, „widzieć”); בְּטוֹבַת (2896, „dobry”); בְּחִירֶיךָ (972); לִשְׂמֹחַ (8055, „radować się”); בְּשִׂמְחַת (8057, „radość”); גּוֹיֶךָ (1471, „naród”); לְהִתְהַלֵּל (1984, „chwalić”); עִם (5973, „z”); נַחֲלָתֶֽךָ (5159)."
+    },
+    {
+      "id": "orig.PSA.106.6",
+      "verseNumber": 6,
+      "text": "חָטָאנוּ עִם אֲבוֹתֵינוּ הֶעֱוִינוּ הִרְשָֽׁעְנוּ ׃ ḥāṭā’nû ‘im ’ăḇôṯēnû he‘ĕwinû hirəšā‘ənû. Lematy: חָטָאנוּ (2398, „grzech”); עִם (5973, „z”); אֲבוֹתֵינוּ (1, „ojciec”); הֶעֱוִינוּ (5753); הִרְשָֽׁעְנוּ (7561)."
+    },
+    {
+      "id": "orig.PSA.106.7",
+      "verseNumber": 7,
+      "text": "אֲבוֹתֵינוּ בְמִצְרַיִם לֹא הִשְׂכִּילוּ נִפְלְאוֹתֶיךָ לֹא זָכְרוּ אֶת רֹב חֲסָדֶיךָ וַיַּמְרוּ עַל יָם בְּיַם סֽוּף ׃ ’ăḇôṯēnû ḇəmiṣərayim lō’ hiśəkilû nip̄əl’ôṯeḵā lō’ zāḵərû ’eṯ rōḇ ḥăsāḏeḵā wayamərû ‘al yām bəyam sûp̄. Lematy: אֲבוֹתֵינוּ (1, „ojciec”); בְמִצְרַיִם (4714, „Egipt”); לֹא (3808, „nie”); הִשְׂכִּילוּ (7919); נִפְלְאוֹתֶיךָ (6381); לֹא (3808, „nie”); זָכְרוּ (2142, „pamiętać”); רֹב (7230); חֲסָדֶיךָ (2617, „חֶסֶד — wierna miłość (karta obowiązkowa)”); וַיַּמְרוּ (4784); עַל (5921, „na/przeciw”); יָם (3220, „morze”); בְּיַם (3220, „morze”); סֽוּף (5488)."
+    },
+    {
+      "id": "orig.PSA.106.8",
+      "verseNumber": 8,
+      "text": "וַֽיּוֹשִׁיעֵם לְמַעַן שְׁמוֹ לְהוֹדִיעַ אֶת גְּבוּרָתֽוֹ ׃ wayôši‘ēm ləma‘an šəmô ləhôḏia‘ ’eṯ gəḇûrāṯô. Lematy: וַֽיּוֹשִׁיעֵם (3467, „zbawić”); לְמַעַן (4616); שְׁמוֹ (8034, „imię”); לְהוֹדִיעַ (3045, „wiedzieć/poznać”); גְּבוּרָתֽוֹ (1369)."
+    },
+    {
+      "id": "orig.PSA.106.9",
+      "verseNumber": 9,
+      "text": "וַיִּגְעַר בְּיַם סוּף וַֽיֶּחֱרָב וַיּוֹלִיכֵם בַּתְּהֹמוֹת כַּמִּדְבָּֽר ׃ wayigə‘ar bəyam sûp̄ wayeḥĕrāḇ wayôliḵēm batəhōmôṯ kamiḏəbār. Lematy: וַיִּגְעַר (1605); בְּיַם (3220, „morze”); סוּף (5488); וַֽיֶּחֱרָב (2717); וַיּוֹלִיכֵם (3212); בַּתְּהֹמוֹת (8415); כַּמִּדְבָּֽר (4057, „pustynia”)."
+    },
+    {
+      "id": "orig.PSA.106.10",
+      "verseNumber": 10,
+      "text": "וַֽיּוֹשִׁיעֵם מִיַּד שׂוֹנֵא וַיִּגְאָלֵם מִיַּד אוֹיֵֽב ׃ wayôši‘ēm miyaḏ śônē’ wayig’ālēm miyaḏ ’ôyēḇ. Lematy: וַֽיּוֹשִׁיעֵם (3467, „zbawić”); מִיַּד (3027, „ręka”); שׂוֹנֵא (8130); וַיִּגְאָלֵם (1350, „wykupić”); מִיַּד (3027, „ręka”); אוֹיֵֽב (341, „wróg”)."
+    },
+    {
+      "id": "orig.PSA.106.11",
+      "verseNumber": 11,
+      "text": "וַיְכַסּוּ מַיִם צָרֵיהֶם אֶחָד מֵהֶם לֹא נוֹתָֽר ׃ wayəḵasû mayim ṣārēhem ’eḥāḏ mēhem lō’ nôṯār. Lematy: וַיְכַסּוּ (3680); מַיִם (4325, „woda”); צָרֵיהֶם (6862, „przeciwnik/ucisk”); אֶחָד (259); לֹא (3808, „nie”); נוֹתָֽר (3498)."
+    },
+    {
+      "id": "orig.PSA.106.12",
+      "verseNumber": 12,
+      "text": "וַיַּאֲמִינוּ בִדְבָרָיו יָשִׁירוּ תְּהִלָּתֽוֹ ׃ waya’ăminû ḇiḏəḇārāyw yāširû təhilāṯô. Lematy: וַיַּאֲמִינוּ (539); בִדְבָרָיו (1697, „słowo”); יָשִׁירוּ (7891, „śpiewać”); תְּהִלָּתֽוֹ (8416)."
+    },
+    {
+      "id": "orig.PSA.106.13",
+      "verseNumber": 13,
+      "text": "מִֽהֲרוּ שָׁכְחוּ מַעֲשָׂיו לֹֽא חִכּוּ לַעֲצָתֽוֹ ׃ mihărû šāḵəḥû ma‘ăśāyw lō’ ḥikû la‘ăṣāṯô. Lematy: מִֽהֲרוּ (4116); שָׁכְחוּ (7911, „zapominać”); מַעֲשָׂיו (4639); לֹֽא (3808, „nie”); חִכּוּ (2442); לַעֲצָתֽוֹ (6098)."
+    },
+    {
+      "id": "orig.PSA.106.14",
+      "verseNumber": 14,
+      "text": "וַיִּתְאַוּוּ תַאֲוָה בַּמִּדְבָּר וַיְנַסּוּ אֵל בִּֽישִׁימֽוֹן ׃ wayiṯ’aûû ṯa’ăwā bamiḏəbār wayənasû ’ēl bišimôn. Lematy: וַיִּתְאַוּוּ (183); תַאֲוָה (8378); בַּמִּדְבָּר (4057, „pustynia”); וַיְנַסּוּ (5254); אֵל (410, „Bóg”); בִּֽישִׁימֽוֹן (3452)."
+    },
+    {
+      "id": "orig.PSA.106.15",
+      "verseNumber": 15,
+      "text": "וַיִּתֵּן לָהֶם שֶׁאֱלָתָם וַיְשַׁלַּח רָזוֹן בְּנַפְשָֽׁם ׃ wayitēn lāhem še’ĕlāṯām wayəšalaḥ rāzôn bənap̄əšām. Lematy: וַיִּתֵּן (5414, „dać”); שֶׁאֱלָתָם (7596); וַיְשַׁלַּח (7971); רָזוֹן (7332); בְּנַפְשָֽׁם (5315, „dusza”)."
+    },
+    {
+      "id": "orig.PSA.106.16",
+      "verseNumber": 16,
+      "text": "וַיְקַנְאוּ לְמֹשֶׁה בַּֽמַּחֲנֶה לְאַהֲרֹן קְדוֹשׁ יְהוָֽה ׃ wayəqan’û ləmōše bamaḥăne l’ahărōn qəḏôš YHWH. Lematy: וַיְקַנְאוּ (7065); לְמֹשֶׁה (4872, „Mojżesz”); בַּֽמַּחֲנֶה (4264); לְאַהֲרֹן (175); קְדוֹשׁ (6918); יְהוָֽה (3068, „PAN (JHWH)”)."
+    },
+    {
+      "id": "orig.PSA.106.17",
+      "verseNumber": 17,
+      "text": "תִּפְתַּח אֶרֶץ וַתִּבְלַע דָּתָן וַתְּכַס עַל עֲדַת אֲבִירָֽם ׃ tip̄ətaḥ ’ereṣ watiḇəla‘ dāṯān watəḵas ‘al ‘ăḏaṯ ’ăḇirām. Lematy: תִּפְתַּח (6605); אֶרֶץ (776, „ziemia”); וַתִּבְלַע (1104); דָּתָן (1885); וַתְּכַס (3680); עַל (5921, „na/przeciw”); עֲדַת (5712); אֲבִירָֽם (48)."
+    },
+    {
+      "id": "orig.PSA.106.18",
+      "verseNumber": 18,
+      "text": "וַתִּבְעַר אֵשׁ בַּעֲדָתָם לֶהָבָה תְּלַהֵט רְשָׁעִֽים ׃ watiḇə‘ar ’ēš ba‘ăḏāṯām lehāḇā təlahēṭ rəšā‘im. Lematy: וַתִּבְעַר (1197); אֵשׁ (784, „ogień”); בַּעֲדָתָם (5712); לֶהָבָה (3852); תְּלַהֵט (3857); רְשָׁעִֽים (7563, „bezbożny”)."
+    },
+    {
+      "id": "orig.PSA.106.19",
+      "verseNumber": 19,
+      "text": "יַעֲשׂוּ עֵגֶל בְּחֹרֵב וַיִּשְׁתַּחֲווּ לְמַסֵּכָֽה ׃ ya‘ăśû ‘ēgel bəḥōrēḇ wayišətaḥăwû ləmasēḵā. Lematy: יַעֲשׂוּ (6213, „czynić”); עֵגֶל (5695); בְּחֹרֵב (2722); וַיִּשְׁתַּחֲווּ (7812); לְמַסֵּכָֽה (4541)."
+    },
+    {
+      "id": "orig.PSA.106.20",
+      "verseNumber": 20,
+      "text": "וַיָּמִירוּ אֶת כְּבוֹדָם בְּתַבְנִית שׁוֹר אֹכֵל עֵֽשֶׂב ׃ wayāmirû ’eṯ kəḇôḏām bəṯaḇəniṯ šôr ’ōḵēl ‘ēśeḇ. Lematy: וַיָּמִירוּ (4171); כְּבוֹדָם (3519, „chwała”); בְּתַבְנִית (8403); שׁוֹר (7794); אֹכֵל (398); עֵֽשֶׂב (6212)."
+    },
+    {
+      "id": "orig.PSA.106.21",
+      "verseNumber": 21,
+      "text": "שָׁכְחוּ אֵל מוֹשִׁיעָם עֹשֶׂה גְדֹלוֹת בְּמִצְרָֽיִם ׃ šāḵəḥû ’ēl môši‘ām ‘ōśe gəḏōlôṯ bəmiṣərāyim. Lematy: שָׁכְחוּ (7911, „zapominać”); אֵל (410, „Bóg”); מוֹשִׁיעָם (3467, „zbawić”); עֹשֶׂה (6213, „czynić”); גְדֹלוֹת (1419); בְּמִצְרָֽיִם (4714, „Egipt”)."
+    },
+    {
+      "id": "orig.PSA.106.22",
+      "verseNumber": 22,
+      "text": "נִפְלָאוֹת בְּאֶרֶץ חָם נוֹרָאוֹת עַל יַם סֽוּף ׃ nip̄əlā’ôṯ b’ereṣ ḥām nôrā’ôṯ ‘al yam sûp̄. Lematy: נִפְלָאוֹת (6381); בְּאֶרֶץ (776, „ziemia”); חָם (2526); נוֹרָאוֹת (3372, „bać się”); עַל (5921, „na/przeciw”); יַם (3220, „morze”); סֽוּף (5488)."
+    },
+    {
+      "id": "orig.PSA.106.23",
+      "verseNumber": 23,
+      "text": "וַיֹּאמֶר לְֽהַשְׁמִידָם לוּלֵי מֹשֶׁה בְחִירוֹ עָמַד בַּפֶּרֶץ לְפָנָיו לְהָשִׁיב חֲמָתוֹ מֵֽהַשְׁחִֽית ׃ wayō’mer ləhašəmiḏām lûlē mōše ḇəḥirô ‘āmaḏ bapereṣ ləp̄ānāyw ləhāšiḇ ḥămāṯô mēhašəḥiṯ. Lematy: וַיֹּאמֶר (559, „powiedzieć”); לְֽהַשְׁמִידָם (8045); לוּלֵי (3884); מֹשֶׁה (4872, „Mojżesz”); בְחִירוֹ (972); עָמַד (5975); בַּפֶּרֶץ (6556); לְפָנָיו (6440); לְהָשִׁיב (7725, „wrócić”); חֲמָתוֹ (2534); מֵֽהַשְׁחִֽית (7843)."
+    },
+    {
+      "id": "orig.PSA.106.24",
+      "verseNumber": 24,
+      "text": "וַֽיִּמְאֲסוּ בְּאֶרֶץ חֶמְדָּה לֹֽא הֶאֱמִינוּ לִדְבָרֽוֹ ׃ wayim’ăsû b’ereṣ ḥemədā lō’ he’ĕminû liḏəḇārô. Lematy: וַֽיִּמְאֲסוּ (3988); בְּאֶרֶץ (776, „ziemia”); חֶמְדָּה (2532); לֹֽא (3808, „nie”); הֶאֱמִינוּ (539); לִדְבָרֽוֹ (1697, „słowo”)."
+    },
+    {
+      "id": "orig.PSA.106.25",
+      "verseNumber": 25,
+      "text": "וַיֵּרָגְנוּ בְאָהֳלֵיהֶם לֹא שָׁמְעוּ בְּקוֹל יְהוָֽה ׃ wayērāgənû ḇ’āhŏlēhem lō’ šāmə‘û bəqôl YHWH. Lematy: וַיֵּרָגְנוּ (7279); בְאָהֳלֵיהֶם (168, „namiot”); לֹא (3808, „nie”); שָׁמְעוּ (8085, „słuchać”); בְּקוֹל (6963, „głos”); יְהוָֽה (3068, „PAN (JHWH)”)."
+    },
+    {
+      "id": "orig.PSA.106.26",
+      "verseNumber": 26,
+      "text": "וַיִּשָּׂא יָדוֹ לָהֶם לְהַפִּיל אוֹתָם בַּמִּדְבָּֽר ׃ wayiśā’ yāḏô lāhem ləhapil ’ôṯām bamiḏəbār. Lematy: וַיִּשָּׂא (5375); יָדוֹ (3027, „ręka”); לְהַפִּיל (5307, „upaść”); בַּמִּדְבָּֽר (4057, „pustynia”)."
+    },
+    {
+      "id": "orig.PSA.106.27",
+      "verseNumber": 27,
+      "text": "וּלְהַפִּיל זַרְעָם בַּגּוֹיִם וּלְזָרוֹתָם בָּאֲרָצֽוֹת ׃ ûləhapil zarə‘ām bagôyim ûləzārôṯām bā’ărāṣôṯ. Lematy: וּלְהַפִּיל (5307, „upaść”); זַרְעָם (2233, „potomstwo/nasienie”); בַּגּוֹיִם (1471, „naród”); וּלְזָרוֹתָם (2219); בָּאֲרָצֽוֹת (776, „ziemia”)."
+    },
+    {
+      "id": "orig.PSA.106.28",
+      "verseNumber": 28,
+      "text": "וַיִּצָּמְדוּ לְבַעַל פְּעוֹר וַיֹּאכְלוּ זִבְחֵי מֵתִֽים ׃ wayiṣāməḏû ləḇa‘al pə‘ôr wayō’ḵəlû ziḇəḥē mēṯim. Lematy: וַיִּצָּמְדוּ (6775); לְבַעַל (1187); פְּעוֹר (1187); וַיֹּאכְלוּ (398); זִבְחֵי (2077); מֵתִֽים (4191, „śmierć”)."
+    },
+    {
+      "id": "orig.PSA.106.29",
+      "verseNumber": 29,
+      "text": "וַיַּכְעִיסוּ בְּמַֽעַלְלֵיהֶם וַתִּפְרָץ בָּם מַגֵּפָֽה ׃ wayaḵə‘isû bəma‘aləlēhem watip̄ərāṣ bām magēp̄ā. Lematy: וַיַּכְעִיסוּ (3707); בְּמַֽעַלְלֵיהֶם (4611); וַתִּפְרָץ (6555); מַגֵּפָֽה (4046)."
+    },
+    {
+      "id": "orig.PSA.106.30",
+      "verseNumber": 30,
+      "text": "וַיַּעֲמֹד פִּֽינְחָס וַיְפַלֵּל וַתֵּעָצַר הַמַּגֵּפָֽה ׃ waya‘ămōḏ pinəḥās wayəp̄alēl watē‘āṣar hamagēp̄ā. Lematy: וַיַּעֲמֹד (5975); פִּֽינְחָס (6372); וַיְפַלֵּל (6419); וַתֵּעָצַר (6113); הַמַּגֵּפָֽה (4046)."
+    },
+    {
+      "id": "orig.PSA.106.31",
+      "verseNumber": 31,
+      "text": "וַתֵּחָשֶׁב לוֹ לִצְדָקָה לְדֹר וָדֹר עַד עוֹלָֽם ׃ watēḥāšeḇ lô liṣəḏāqā ləḏōr wāḏōr ‘aḏ ‘ôlām. Lematy: וַתֵּחָשֶׁב (2803); לִצְדָקָה (6666, „sprawiedliwość”); לְדֹר (1755, „pokolenie”); וָדֹר (1755, „pokolenie”); עַד (5704); עוֹלָֽם (5769, „wiek/na wieki”)."
+    },
+    {
+      "id": "orig.PSA.106.32",
+      "verseNumber": 32,
+      "text": "וַיַּקְצִיפוּ עַל מֵי מְרִיבָה וַיֵּרַע לְמֹשֶׁה בַּעֲבוּרָֽם ׃ wayaqəṣip̄û ‘al mē məriḇā wayēra‘ ləmōše ba‘ăḇûrām. Lematy: וַיַּקְצִיפוּ (7107); עַל (5921, „na/przeciw”); מֵי (4325, „woda”); מְרִיבָה (4808); וַיֵּרַע (7489); לְמֹשֶׁה (4872, „Mojżesz”); בַּעֲבוּרָֽם (5668)."
+    },
+    {
+      "id": "orig.PSA.106.33",
+      "verseNumber": 33,
+      "text": "כִּֽי הִמְרוּ אֶת רוּחוֹ וַיְבַטֵּא בִּשְׂפָתָֽיו ׃ ki himərû ’eṯ rûḥô wayəḇaṭē’ biśəp̄āṯāyw. Lematy: כִּֽי (3588, „bo/gdy”); הִמְרוּ (4784); רוּחוֹ (7307, „wiatr/tchnienie/duch”); וַיְבַטֵּא (981); בִּשְׂפָתָֽיו (8193)."
+    },
+    {
+      "id": "orig.PSA.106.34",
+      "verseNumber": 34,
+      "text": "לֹֽא הִשְׁמִידוּ אֶת הָֽעַמִּים אֲשֶׁר אָמַר יְהוָה לָהֶֽם ׃ lō’ hišəmiḏû ’eṯ hā‘amim ’ăšer ’āmar YHWH lāhem. Lematy: לֹֽא (3808, „nie”); הִשְׁמִידוּ (8045); הָֽעַמִּים (5971, „lud”); אֲשֶׁר (834, „który”); אָמַר (559, „powiedzieć”); יְהוָה (3068, „PAN (JHWH)”)."
+    },
+    {
+      "id": "orig.PSA.106.35",
+      "verseNumber": 35,
+      "text": "וַיִּתְעָרְבוּ בַגּוֹיִם וַֽיִּלְמְדוּ מַֽעֲשֵׂיהֶֽם ׃ wayiṯə‘ārəḇû ḇagôyim wayiləməḏû ma‘ăśēhem. Lematy: וַיִּתְעָרְבוּ (6148); בַגּוֹיִם (1471, „naród”); וַֽיִּלְמְדוּ (3925); מַֽעֲשֵׂיהֶֽם (4639)."
+    },
+    {
+      "id": "orig.PSA.106.36",
+      "verseNumber": 36,
+      "text": "וַיַּעַבְדוּ אֶת עֲצַבֵּיהֶם וַיִּהְיוּ לָהֶם לְמוֹקֵֽשׁ ׃ waya‘aḇəḏû ’eṯ ‘ăṣabēhem wayihəyû lāhem ləmôqēš. Lematy: וַיַּעַבְדוּ (5647); עֲצַבֵּיהֶם (6091); וַיִּהְיוּ (1961); לְמוֹקֵֽשׁ (4170)."
+    },
+    {
+      "id": "orig.PSA.106.37",
+      "verseNumber": 37,
+      "text": "וַיִּזְבְּחוּ אֶת בְּנֵיהֶם וְאֶת בְּנֽוֹתֵיהֶם לַשֵּֽׁדִים ׃ wayizəbəḥû ’eṯ bənēhem w’eṯ bənôṯēhem lašēḏim. Lematy: וַיִּזְבְּחוּ (2076); בְּנֵיהֶם (1121, „syn”); בְּנֽוֹתֵיהֶם (1323); לַשֵּֽׁדִים (7700)."
+    },
+    {
+      "id": "orig.PSA.106.38",
+      "verseNumber": 38,
+      "text": "וַיִּֽשְׁפְּכוּ דָם נָקִי דַּם בְּנֵיהֶם וּֽבְנוֹתֵיהֶם אֲשֶׁר זִבְּחוּ לַעֲצַבֵּי כְנָעַן וַתֶּחֱנַף הָאָרֶץ בַּדָּמִֽים ׃ wayišəpəḵû ḏām nāqi dam bənēhem ûḇənôṯēhem ’ăšer zibəḥû la‘ăṣabē ḵənā‘an wateḥĕnap̄ hā’āreṣ badāmim. Lematy: וַיִּֽשְׁפְּכוּ (8210); דָם (1818); נָקִי (5355); דַּם (1818); בְּנֵיהֶם (1121, „syn”); וּֽבְנוֹתֵיהֶם (1323); אֲשֶׁר (834, „który”); זִבְּחוּ (2076); לַעֲצַבֵּי (6091); כְנָעַן (3667); וַתֶּחֱנַף (2610); הָאָרֶץ (776, „ziemia”); בַּדָּמִֽים (1818)."
+    },
+    {
+      "id": "orig.PSA.106.39",
+      "verseNumber": 39,
+      "text": "וַיִּטְמְאוּ בְמַעֲשֵׂיהֶם וַיִּזְנוּ בְּמַֽעַלְלֵיהֶֽם ׃ wayiṭəm’û ḇəma‘ăśēhem wayizənû bəma‘aləlēhem. Lematy: וַיִּטְמְאוּ (2930); בְמַעֲשֵׂיהֶם (4639); וַיִּזְנוּ (2181); בְּמַֽעַלְלֵיהֶֽם (4611)."
+    },
+    {
+      "id": "orig.PSA.106.40",
+      "verseNumber": 40,
+      "text": "וַיִּֽחַר אַף יְהוָה בְּעַמּוֹ וַיְתָעֵב אֶת נַחֲלָתֽוֹ ׃ wayiḥar ’ap̄ YHWH bə‘amô wayəṯā‘ēḇ ’eṯ naḥălāṯô. Lematy: וַיִּֽחַר (2734); אַף (639, „gniew/nos”); יְהוָה (3068, „PAN (JHWH)”); בְּעַמּוֹ (5971, „lud”); וַיְתָעֵב (8581); נַחֲלָתֽוֹ (5159)."
+    },
+    {
+      "id": "orig.PSA.106.41",
+      "verseNumber": 41,
+      "text": "וַיִּתְּנֵם בְּיַד גּוֹיִם וַֽיִּמְשְׁלוּ בָהֶם שֹׂנְאֵיהֶֽם ׃ wayitənēm bəyaḏ gôyim wayiməšəlû ḇāhem śōn’ēhem. Lematy: וַיִּתְּנֵם (5414, „dać”); בְּיַד (3027, „ręka”); גּוֹיִם (1471, „naród”); וַֽיִּמְשְׁלוּ (4910); שֹׂנְאֵיהֶֽם (8130)."
+    },
+    {
+      "id": "orig.PSA.106.42",
+      "verseNumber": 42,
+      "text": "וַיִּלְחָצוּם אוֹיְבֵיהֶם וַיִּכָּנְעוּ תַּחַת יָדָֽם ׃ wayiləḥāṣûm ’ôyəḇēhem wayikānə‘û taḥaṯ yāḏām. Lematy: וַיִּלְחָצוּם (3905); אוֹיְבֵיהֶם (341, „wróg”); וַיִּכָּנְעוּ (3665); תַּחַת (8478); יָדָֽם (3027, „ręka”)."
+    },
+    {
+      "id": "orig.PSA.106.43",
+      "verseNumber": 43,
+      "text": "פְּעָמִים רַבּוֹת יַצִּילֵם וְהֵמָּה יַמְרוּ בַעֲצָתָם וַיָּמֹכּוּ בַּעֲוֺנָֽם ׃ pə‘āmim rabôṯ yaṣilēm wəhēmā yamərû ḇa‘ăṣāṯām wayāmōkû ba‘ăônām. Lematy: פְּעָמִים (6471); רַבּוֹת (7227, „wielki/liczny”); יַצִּילֵם (5337); וְהֵמָּה (1992); יַמְרוּ (4784); בַעֲצָתָם (6098); וַיָּמֹכּוּ (4355); בַּעֲוֺנָֽם (5771, „wina”)."
+    },
+    {
+      "id": "orig.PSA.106.44",
+      "verseNumber": 44,
+      "text": "וַיַּרְא בַּצַּר לָהֶם בְּשָׁמְעוֹ אֶת רִנָּתָֽם ׃ wayar’ baṣar lāhem bəšāmə‘ô ’eṯ rināṯām. Lematy: וַיַּרְא (7200, „widzieć”); בַּצַּר (6862, „przeciwnik/ucisk”); בְּשָׁמְעוֹ (8085, „słuchać”); רִנָּתָֽם (7440)."
+    },
+    {
+      "id": "orig.PSA.106.45",
+      "verseNumber": 45,
+      "text": "וַיִּזְכֹּר לָהֶם בְּרִיתוֹ וַיִּנָּחֵם כְּרֹב חסדו חֲסָדָֽיו ׃ wayizəkōr lāhem bəriṯô wayināḥēm kərōḇ ḥsḏw ḥăsāḏāyw. Lematy: וַיִּזְכֹּר (2142, „pamiętać”); בְּרִיתוֹ (1285, „przymierze”); וַיִּנָּחֵם (5162); כְּרֹב (7230); חסדו (2617, „חֶסֶד — wierna miłość (karta obowiązkowa)”); חֲסָדָֽיו (2617, „חֶסֶד — wierna miłość (karta obowiązkowa)”)."
+    },
+    {
+      "id": "orig.PSA.106.46",
+      "verseNumber": 46,
+      "text": "וַיִּתֵּן אוֹתָם לְרַחֲמִים לִפְנֵי כָּל שׁוֹבֵיהֶֽם ׃ wayitēn ’ôṯām ləraḥămim lip̄ənē kāl šôḇēhem. Lematy: וַיִּתֵּן (5414, „dać”); לְרַחֲמִים (7356, „miłosierdzie”); לִפְנֵי (6440); כָּל (3605, „wszystko/cały”); שׁוֹבֵיהֶֽם (7617)."
+    },
+    {
+      "id": "orig.PSA.106.47",
+      "verseNumber": 47,
+      "text": "הוֹשִׁיעֵנוּ יְהוָה אֱלֹהֵינוּ וְקַבְּצֵנוּ מִֽן הַגּוֹיִם לְהֹדוֹת לְשֵׁם קָדְשֶׁךָ לְהִשְׁתַּבֵּחַ בִּתְהִלָּתֶֽךָ ׃ hôši‘ēnû YHWH ’ĕlōhēnû wəqabəṣēnû min hagôyim ləhōḏôṯ ləšēm qāḏəšeḵā ləhišətabēaḥ biṯəhilāṯeḵā. Lematy: הוֹשִׁיעֵנוּ (3467, „zbawić”); יְהוָה (3068, „PAN (JHWH)”); אֱלֹהֵינוּ (430, „Bóg”); וְקַבְּצֵנוּ (6908); מִֽן (4480, „z/od”); הַגּוֹיִם (1471, „naród”); לְהֹדוֹת (3034, „dziękować”); לְשֵׁם (8034, „imię”); קָדְשֶׁךָ (6944, „świętość”); לְהִשְׁתַּבֵּחַ (7623); בִּתְהִלָּתֶֽךָ (8416)."
+    },
+    {
+      "id": "orig.PSA.106.48",
+      "verseNumber": 48,
+      "text": "בָּרוּךְ יְהוָה אֱלֹהֵי יִשְׂרָאֵל מִן הָעוֹלָם וְעַד הָעוֹלָם וְאָמַר כָּל הָעָם אָמֵן הַֽלְלוּ יָֽהּ ׃ bārûḵə YHWH ’ĕlōhē yiśərā’ēl min hā‘ôlām wə‘aḏ hā‘ôlām w’āmar kāl hā‘ām ’āmēn haləlû yāh. Lematy: בָּרוּךְ (1288, „błogosławić”); יְהוָה (3068, „PAN (JHWH)”); אֱלֹהֵי (430, „Bóg”); יִשְׂרָאֵל (3478, „Izrael”); מִן (4480, „z/od”); הָעוֹלָם (5769, „wiek/na wieki”); וְעַד (5704); הָעוֹלָם (5769, „wiek/na wieki”); וְאָמַר (559, „powiedzieć”); כָּל (3605, „wszystko/cały”); הָעָם (5971, „lud”); אָמֵן (543); הַֽלְלוּ (1984, „chwalić”); יָֽהּ (3050)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.106.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: psalm pokutny i historyczny, bliźniaczy wobec poprzedniego: tam dzieje wierności PANA, tu dzieje niewierności ludu, wyznane w pierwszej osobie liczby mnogiej — „zgrzeszyliśmy wraz z naszymi ojcami”. Łuk psalmu: dziękujcie, bo dobry → szczęśliwi strzegący prawa → pamiętaj o mnie → zgrzeszyliśmy → bunt nad Morzem Czerwonym i wybawienie ze względu na imię → szybkie zapomnienie → pożądanie i wyniszczenie → zazdrość, Datan i Abiram → cielec na Horebie → Mojżesz w wyłomie → wzgardzona ziemia i szemranie → Baal-Peor i Pinchas → Meriba → zmieszanie z narodami i ofiary z dzieci → gniew i wydanie narodom → wiele razy wybawiał → spojrzał na ucisk i pamiętał o przymierzu → wybaw nas i zgromadź → błogosławiony PAN, Amen, Alleluja. חֶסֶד występuje cztery razy licząc oba zapisy ketiv i qere w wersecie czterdziestym piątym: na otwarcie, w zapomnieniu obfitości wiernej miłości i w ulitowaniu się według jej obfitości. Każde wystąpienie ma osobną kartę decyzji obowiązkową; odpowiednik nieujednolicony do decyzji Prezesa. „Ze względu na swoje imię” — wybawienie nad Morzem Czerwonym nie jest zapłatą za wiarę ludu, który właśnie się zbuntował; psalm mówi to wprost. Zamiana chwały na podobiznę wołu jedzącego trawę jest nazwana bez łagodzenia, podobnie ofiary z synów i córek składane demonom i bożkom Kanaanu. Koniec czwartej księgi Psalmów: doksologia „Błogosławiony PAN, Bóg Izraela, od wieków na wieki” zamyka księgę, a lud odpowiada: Amen. Karty decyzji חֶסֶד — חַסְדּֽוֹ (polski werset 1), karta obowiązkowa. A) „wierna miłość” w brzmieniu przyjętym w Przekładzie tego wersetu (rekomenduję dla tego miejsca; oddaje wierność przymierzu) czy B) „łaska” (krócej i śpiewniej) czy C) „dobroć” (najprostsze, lecz najsłabiej oddaje wierność przymierzu)? Ostateczne ujednolicenie odpowiednika חֶסֶד w całej BCC należy do Prezesa; do jego decyzji odpowiednik pozostaje nieujednolicony. Status: YELLOW. חֶסֶד — חֲסָדֶיךָ (polski werset 7), karta obowiązkowa. A) „wierna miłość” w brzmieniu przyjętym w Przekładzie tego wersetu (rekomenduję dla tego miejsca; oddaje wierność przymierzu) czy B) „łaska” (krócej i śpiewniej) czy C) „dobroć” (najprostsze, lecz najsłabiej oddaje wierność przymierzu)? Ostateczne ujednolicenie odpowiednika חֶסֶד w całej BCC należy do Prezesa; do jego decyzji odpowiednik pozostaje nieujednolicony. Status: YELLOW. חֶסֶד — חסדו (polski werset 45), karta obowiązkowa. A) „wierna miłość” w brzmieniu przyjętym w Przekładzie tego wersetu (rekomenduję dla tego miejsca; oddaje wierność przymierzu) czy B) „łaska” (krócej i śpiewniej) czy C) „dobroć” (najprostsze, lecz najsłabiej oddaje wierność przymierzu)? Ostateczne ujednolicenie odpowiednika חֶסֶד w całej BCC należy do Prezesa; do jego decyzji odpowiednik pozostaje nieujednolicony. Status: YELLOW. חֶסֶד — חֲסָדָֽיו (polski werset 45), karta obowiązkowa. A) „wierna miłość” w brzmieniu przyjętym w Przekładzie tego wersetu (rekomenduję dla tego miejsca; oddaje wierność przymierzu) czy B) „łaska” (krócej i śpiewniej) czy C) „dobroć” (najprostsze, lecz najsłabiej oddaje wierność przymierzu)? Ostateczne ujednolicenie odpowiednika חֶסֶד w całej BCC należy do Prezesa; do jego decyzji odpowiednik pozostaje nieujednolicony. Status: YELLOW. וַיְפַלֵּל (werset trzydziesty). A) „Powstał Pinchas i dokonał sądu” w brzmieniu przyjętym w Przekładzie (rekomenduję; kontekst plagi i sądu) czy B) „Powstał Pinchas i modlił się” (inne znaczenie tego samego rdzenia)? Status: YELLOW. הִמְרוּ אֶת רוּחוֹ (werset trzydziesty trzeci). A) „zbuntowali się przeciw Jego duchowi” (rekomenduję; zaimek odnosi się do PANA) czy B) „rozgoryczyli ducha Mojżesza” (zaimek odnosi się do Mojżesza)? Status: YELLOW. חַסְדּוֹ / חֲסָדָיו (werset czterdziesty piąty, ketiv i qere) — oba zapisy mają osobne karty obowiązkowe חֶסֶד poniżej; wybór liczby pojedynczej albo mnogiej w Przekładzie należy do Prezesa. Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 48; wersety Przekładu: 48; wystąpienia חֶסֶד: 4; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.106.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy wyznania bez wymówek: „zgrzeszyliśmy wraz z naszymi ojcami”, a zarazem nadziei, że PAN patrzy na ucisk, słyszy wołanie i pamięta o przymierzu. Pytania: Czy wyznaję grzech wprost, czy tylko opisuję cudzy? Czy szybko zapominam o dziełach PANA? Czy proszę Go, by zgromadził rozproszonych? Gest na dziś: wyznaj PANU jeden konkretny grzech i poproś o Jego miłosierdzie. Modlitwa: Dziękuję Ci, PANIE, bo jesteś dobry, a Twoja wierna miłość trwa na wieki. Zgrzeszyłem wraz z moimi ojcami. Pamiętaj o mnie w życzliwości dla swojego ludu i nawiedź mnie swoim zbawieniem. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

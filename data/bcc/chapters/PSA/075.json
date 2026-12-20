@@ -1,0 +1,191 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 75",
+  "chapter": 75,
+  "chapterTitle": "Księga Psalmów — Rozdział 75",
+  "expectedVerseCount": 10,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/75/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Przewodnikowi chóru. Nie niszcz. Psalm Asafa. Pieśń."
+  },
+  "pericopes": [
+    {
+      "title": "Dziękujemy Ci, Boże, dziękujemy",
+      "startVerse": 1,
+      "endVerse": 10
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.75.1",
+      "number": 1,
+      "text": "Dziękujemy Ci, Boże, dziękujemy; Twoje imię jest blisko, opowiadają Twoje cuda.",
+      "sourceRefs": [
+        "orig.PSA.75.1"
+      ]
+    },
+    {
+      "id": "PSA.75.2",
+      "number": 2,
+      "text": "„Gdy wyznaczę czas, Ja osądzę sprawiedliwie.",
+      "sourceRefs": [
+        "orig.PSA.75.2"
+      ]
+    },
+    {
+      "id": "PSA.75.3",
+      "number": 3,
+      "text": "Ziemia i wszyscy jej mieszkańcy topnieją; Ja umocniłem jej filary”. Sela.",
+      "sourceRefs": [
+        "orig.PSA.75.3"
+      ]
+    },
+    {
+      "id": "PSA.75.4",
+      "number": 4,
+      "text": "Powiedziałem chełpliwym: „Nie chełpcie się”, a bezbożnym: „Nie podnoście rogu.",
+      "sourceRefs": [
+        "orig.PSA.75.4"
+      ]
+    },
+    {
+      "id": "PSA.75.5",
+      "number": 5,
+      "text": "Nie podnoście waszego rogu ku górze, nie mówcie z wyniosłą szyją.",
+      "sourceRefs": [
+        "orig.PSA.75.5"
+      ]
+    },
+    {
+      "id": "PSA.75.6",
+      "number": 6,
+      "text": "Bo wywyższenie nie przychodzi ani ze wschodu, ani z zachodu, ani z pustyni gór.",
+      "sourceRefs": [
+        "orig.PSA.75.6"
+      ]
+    },
+    {
+      "id": "PSA.75.7",
+      "number": 7,
+      "text": "Bo Bóg jest sędzią: tego poniża, a tamtego wywyższa”.",
+      "sourceRefs": [
+        "orig.PSA.75.7"
+      ]
+    },
+    {
+      "id": "PSA.75.8",
+      "number": 8,
+      "text": "Bo w ręku PANA jest kielich, a wino pieni się, pełne domieszki; On nalewa z niego, a jego osad aż do dna wypiją wszyscy bezbożni ziemi.",
+      "sourceRefs": [
+        "orig.PSA.75.8"
+      ]
+    },
+    {
+      "id": "PSA.75.9",
+      "number": 9,
+      "text": "Ja zaś będę głosił na wieki, będę śpiewał Bogu Jakuba.",
+      "sourceRefs": [
+        "orig.PSA.75.9"
+      ]
+    },
+    {
+      "id": "PSA.75.10",
+      "number": 10,
+      "text": "„Wszystkie rogi bezbożnych odetnę, a rogi sprawiedliwego będą wywyższone”.",
+      "sourceRefs": [
+        "orig.PSA.75.10"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.75.1",
+      "verseNumber": 1,
+      "text": "לַמְנַצֵּחַ אַל תַּשְׁחֵת מִזְמוֹר לְאָסָף שִׁיר lamnaṣṣēaḥ. ’al tašḥēṯ. mizmôr lə’Āsāp̄. šîr. Lematy: לַמְנַצֵּחַ (5329, „przewodnikowi chóru”), אַל תַּשְׁחֵת (516, „nie niszcz”), מִזְמוֹר (4210, „psalm”), אָסָף (623, Asaf), שִׁיר (7892, „pieśń”) — karta decyzji pierwsza."
+    },
+    {
+      "id": "orig.PSA.75.2",
+      "verseNumber": 2,
+      "text": "הוֹדִינוּ לְךָ אֱלֹהִים הוֹדִינוּ וְקָרוֹב שְׁמֶךָ סִפְּרוּ נִפְלְאוֹתֶיךָ hôḏînû ləḵā ’ĕlōhîm, hôḏînû; wəqārôḇ šəmeḵā, sippərû niplə’ôṯeyḵā. Lematy: הוֹדִינוּ (3034, hifil: „dziękujemy, wyznajemy”), אֱלֹהִים (430, Bóg), קָרוֹב (7138, „blisko”), שִׁמְךָ (8034, „Twoje imię”), סִפְּרוּ (5608, piel: „opowiadają” — trzecia osoba liczby mnogiej), נִפְלְאוֹתֶיךָ (6381, „Twoje cuda”) — karta decyzji druga."
+    },
+    {
+      "id": "orig.PSA.75.3",
+      "verseNumber": 3,
+      "text": "כִּי אֶקַּח מוֹעֵד אֲנִי מֵישָׁרִים אֶשְׁפֹּט kî ’eqqaḥ mô‘ēḏ, ’ănî mêšārîm ’ešpōṭ. Lematy: כִּי (3588, „gdy, bo”), אֶקַּח (3947, „wezmę, wyznaczę”), מוֹעֵד (4150, „wyznaczony czas”), אֲנִי (589, „Ja” — nacisk), מֵישָׁרִים (4339, „sprawiedliwie, prosto”), אֶשְׁפֹּט (8199, „osądzę”)."
+    },
+    {
+      "id": "orig.PSA.75.4",
+      "verseNumber": 4,
+      "text": "נְמֹגִים אֶרֶץ וְכָל יֹשְׁבֶיהָ אָנֹכִי תִכַּנְתִּי עַמּוּדֶיהָ סֶלָה nəmōḡîm ’ereṣ wəḵōl yōšəḇeyhā; ’ānōḵî ṯikkantî ‘ammûḏeyhā. selâ. Lematy: נְמֹגִים (4127, nifal: „topnieją, rozpływają się”), אֶרֶץ (776, „ziemia”), יֹשְׁבֶיהָ (3427, „jej mieszkańcy”), אָנֹכִי (595, „Ja”), תִכַּנְתִּי (8505, piel: „umocniłem, ustawiłem”), עַמּוּדֶיהָ (5982, „jej filary”), סֶלָה (5542, Sela)."
+    },
+    {
+      "id": "orig.PSA.75.5",
+      "verseNumber": 5,
+      "text": "אָמַרְתִּי לַהוֹלְלִים אַל תָּהֹלּוּ וְלָרְשָׁעִים אַל תָּרִימוּ קָרֶן ’āmartî lahôləlîm: ’al tāhōllû; wəlārəšā‘îm: ’al tārîmû qāren. Lematy: אָמַרְתִּי (559, „powiedziałem”), הוֹלְלִים (1984, „chełpliwi, szaleni”), אַל תָּהֹלּוּ (1984, „nie chełpcie się”), רְשָׁעִים (7563, „bezbożni”), אַל תָּרִימוּ (7311, hifil: „nie podnoście”), קֶרֶן (7161, „róg”)."
+    },
+    {
+      "id": "orig.PSA.75.6",
+      "verseNumber": 6,
+      "text": "אַל תָּרִימוּ לַמָּרוֹם קַרְנְכֶם תְּדַבְּרוּ בְּצַוָּאר עָתָק ’al tārîmû lammārôm qarnəḵem, təḏabbərû ḇəṣawwā’r ‘āṯāq. Lematy: מָרוֹם (4791, „wysokość, góra”), קַרְנְכֶם (7161, „wasz róg”), תְּדַבְּרוּ (1696, piel: „mówicie”), צַוָּאר (6677, „szyja”), עָתָק (6277, „wyniosły, zuchwały”)."
+    },
+    {
+      "id": "orig.PSA.75.7",
+      "verseNumber": 7,
+      "text": "כִּי לֹא מִמּוֹצָא וּמִמַּעֲרָב וְלֹא מִמִּדְבַּר הָרִים kî lō’ mimmôṣā’ ûmimma‘ărāḇ, wəlō’ mimmidbar hārîm. Lematy: לֹא (3808, „nie”), מוֹצָא (4161, „wschód, miejsce wyjścia”), מַעֲרָב (4628, „zachód”), מִדְבַּר (4057, „pustynia”), הָרִים (7311, forma od „podnosić, wywyższać” — w pliku źródłowym lemat czasownika, nie rzeczownika „góry”) — karta decyzji trzecia."
+    },
+    {
+      "id": "orig.PSA.75.8",
+      "verseNumber": 8,
+      "text": "כִּי אֱלֹהִים שֹׁפֵט זֶה יַשְׁפִּיל וְזֶה יָרִים kî ’ĕlōhîm šōpēṭ; zeh yašpîl wəzeh yārîm. Lematy: שֹׁפֵט (8199, „sędzia, sądzący”), זֶה (2088, „ten”), יַשְׁפִּיל (8213, hifil: „poniża”), יָרִים (7311, hifil: „wywyższa”)."
+    },
+    {
+      "id": "orig.PSA.75.9",
+      "verseNumber": 9,
+      "text": "כִּי כוֹס בְּיַד יְהוָה וְיַיִן חָמַר מָלֵא מֶסֶךְ וַיַּגֵּר מִזֶּה אַךְ שְׁמָרֶיהָ יִמְצוּ יִשְׁתּוּ כֹּל רִשְׁעֵי אָרֶץ kî ḵôs bəyaḏ YHWH, wəyayin ḥāmar mālē’ meseḵ; wayyaggēr mizzeh, ’aḵ šəmāreyhā yimṣû yištû kōl riš‘ê ’āreṣ. Lematy: כּוֹס (3563, „kielich”), יַד (3027, „ręka”), יְהוָה (3068, PAN), יַיִן (3196, „wino”), חָמַר (2560, „pieni się, burzy się”), מָלֵא (4392, „pełne”), מֶסֶךְ (4538, „domieszka”), וַיַּגֵּר (5064, hifil: „nalewa, wylewa”), שְׁמָרִים (8105, „osad, męty”), יִמְצוּ (4680, „wypiją do dna, wyssą”), יִשְׁתּוּ (8354, „będą pić”), רִשְׁעֵי אָרֶץ (7563 i 776, „bezbożni ziemi”)."
+    },
+    {
+      "id": "orig.PSA.75.10",
+      "verseNumber": 10,
+      "text": "וַאֲנִי אַגִּיד לְעֹלָם אֲזַמְּרָה לֵאלֹהֵי יַעֲקֹב wa’ănî ’aggîḏ lə‘ōlām, ’ăzammərâ lē’lōhê Ya‘ăqōḇ. Lematy: וַאֲנִי (589, „ja zaś”), אַגִּיד (5046, hifil: „będę głosił”), עוֹלָם (5769, „wieki, na wieki”), אֲזַמְּרָה (2167, piel, forma życzeniowa: „będę śpiewał”), אֱלֹהֵי יַעֲקֹב (430 i 3290, „Bóg Jakuba”)."
+    },
+    {
+      "id": "orig.PSA.75.11",
+      "verseNumber": 11,
+      "text": "וְכָל קַרְנֵי רְשָׁעִים אֲגַדֵּעַ תְּרוֹמַמְנָה קַרְנוֹת צַדִּיק wəḵōl qarnê rəšā‘îm ’ăḡaddēa‘; tərômamnâ qarnôṯ ṣaddîq. Lematy: קַרְנֵי (7161, „rogi”), רְשָׁעִים (7563, „bezbożni”), אֲגַדֵּעַ (1438, piel: „odetnę, złamię” — pierwsza osoba liczby pojedynczej), תְּרוֹמַמְנָה (7311, „będą wywyższone”), קַרְנוֹת צַדִּיק (7161 i 6662, „rogi sprawiedliwego”) — karta decyzji czwarta."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.75.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: pieśń dziękczynna wspólnoty, w której Bóg sam zabiera głos. Psalm zaczyna się od powtórzonego „dziękujemy”, a potem oddaje mowę Temu, który wyznacza czas sądu. Łuk psalmu: dziękczynienie i bliskość imienia (werset pierwszy) → Boże „gdy wyznaczę czas” i filary ziemi (wersety drugi i trzeci) → ostrzeżenie chełpliwych i bezbożnych (wersety czwarty–szósty) → Bóg sędzia, który poniża i wywyższa (werset siódmy) → kielich w ręku PANA (werset ósmy) → śpiew psalmisty i odcięte rogi (wersety dziewiąty i dziesiąty). „Twoje imię jest blisko”: dziękczynienie nie opiera się na odległości, lecz na bliskości. Cuda są opowiadane, bo imię jest blisko. Wyznaczony czas: מוֹעֵד to czas ustalony przez Boga, nie przez ludzi. Sąd nie jest spóźniony ani przypadkowy; jego godzina należy do Sędziego. Topniejąca ziemia i jej filary: gdy wszystko się rozpływa, Bóg mówi: „Ja umocniłem jej filary”. Stabilność świata nie zależy od chełpliwych. Róg: obraz siły i godności. Bezbożni podnoszą róg sami; sprawiedliwy ma rogi wywyższone — nie przez siebie. Ten sam obraz otwiera ostrzeżenie i zamyka psalm. Wschód, zachód i pustynia: wywyższenie nie przychodzi z żadnej strony świata ani z ludzkich układów. Werset szósty jest w hebrajskim urwany; brakujący sens dopowiadam w przekładzie słowami „wywyższenie nie przychodzi” — karta decyzji trzecia. Kielich: wino pieni się i jest pełne domieszki; bezbożni wypiją nawet osad. Obraz zachowuję dosłownie, bez łagodzenia i bez dopisywania wyjaśnień. „Ja zaś”: psalmista odpowiada śpiewem na wieki. Dziękczynienie z pierwszego wersetu wraca na końcu jako postanowienie. Wierność relacyjna: „Dziękujemy Ci”, „Twoje imię”, „Twoje cuda”, „Bogu Jakuba” — sufiksy i imiona zachowane. Nic nie dopisuję. Karty decyzji Prezesa (YELLOW) Nagłówek — אַל תַּשְׁחֵת. A) „Nie niszcz” jako osobny element nagłówka (rekomenduję; tak stoi w tekście hebrajskim, bez dopisywania wyjaśnienia) czy B) „Na melodię «Nie niszcz»” (wyjaśnia funkcję, lecz dopisuje słowo „melodia”, którego w oryginale nie ma)? Status: YELLOW. Werset pierwszy — „opowiadają Twoje cuda”. A) Zachować trzecią osobę liczby mnogiej „opowiadają” (rekomenduję; tak jest w hebrajskim, podmiotem są ludzie opowiadający cuda) czy B) ujednolicić do „opowiadamy Twoje cuda” (gładziej po polsku, lecz zmienia podmiot)? Status: YELLOW. Werset szósty — urwane zdanie hebrajskie. A) „Bo wywyższenie nie przychodzi ani ze wschodu, ani z zachodu, ani z pustyni gór” (rekomenduję; dopowiedziany sens zaznaczam w warstwie trzeciej, a lemat הָרִים w pliku pochodzi od czasownika „wywyższać”) czy B) zostawić urwanie dosłownie: „Bo nie ze wschodu ani z zachodu, ani z pustyni gór” (wierniejsze formie, lecz niezrozumiałe)? Status: YELLOW. Werset dziesiąty — kto mówi „odetnę”? A) Ująć werset jako słowa Boga w cudzysłowie (rekomenduję; pierwsza osoba liczby pojedynczej i kontekst Bożej mowy z wersetów drugiego–siódmego) czy B) zostawić bez cudzysłowu jako słowa psalmisty (możliwe gramatycznie, lecz słabsze w kontekście)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.75.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy dziękować, zanim sąd się dokona. Chełpliwi podnoszą róg sami; wierzący mówi: „Dziękujemy Ci, Boże, dziękujemy”, bo Jego imię jest blisko, a czas należy do Niego. Pytania: Czy próbuję sam podnosić swój róg? Czy wierzę, że Bóg wyznaczył czas i osądzi sprawiedliwie? Za co dziś mogę powiedzieć: „Dziękujemy Ci”, zanim okoliczności się zmienią? Gest na dziś: przeczytaj ten psalm na głos i dwukrotnie powtórz pierwszy werset jako własną modlitwę dziękczynną. Modlitwa: Dziękujemy Ci, Boże, dziękujemy. Twoje imię jest blisko. Ty jesteś sędzią: tego poniżasz, a tamtego wywyższasz. Ja będę głosił na wieki i śpiewał Bogu Jakuba. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

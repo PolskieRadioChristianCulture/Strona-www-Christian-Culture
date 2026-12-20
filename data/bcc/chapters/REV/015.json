@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "REV",
+  "slug": "apokalipsa",
+  "bookName": "Apokalipsa św. Jana",
+  "shortRef": "Obj 15",
+  "chapter": 15,
+  "chapterTitle": "Apokalipsa św. Jana — Rozdział 15",
+  "expectedVerseCount": 8,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "sblgnt",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/objawienie/15/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Pieśń Mojżesza i pieśń Baranka",
+      "startVerse": 1,
+      "endVerse": 8
+    }
+  ],
+  "verses": [
+    {
+      "id": "REV.15.1",
+      "number": 1,
+      "text": "I ujrzałem inny znak w niebie, wielki i zadziwiający: siedmiu aniołów mających siedem plag, ostatnich, ponieważ w nich dopełniła się zapalczywość Boga.",
+      "sourceRefs": [
+        "orig.REV.15.1"
+      ]
+    },
+    {
+      "id": "REV.15.2",
+      "number": 2,
+      "text": "I ujrzałem jakby morze szklane zmieszane z ogniem, i zwycięzców nad zwierzęciem i nad jego obrazem i nad liczbą jego imienia, stojących nad szklanym morzem, mających harfy Boga.",
+      "sourceRefs": [
+        "orig.REV.15.2"
+      ]
+    },
+    {
+      "id": "REV.15.3",
+      "number": 3,
+      "text": "I śpiewają pieśń Mojżesza, sługi Boga, i pieśń Baranka, mówiąc: Wielkie i zadziwiające są Twoje dzieła, Panie, Boże Wszechmogący; sprawiedliwe i prawdziwe są Twoje drogi, Królu wieków;",
+      "sourceRefs": [
+        "orig.REV.15.3"
+      ]
+    },
+    {
+      "id": "REV.15.4",
+      "number": 4,
+      "text": "któż by się nie bał, Panie, i nie uwielbił Twojego imienia? Ponieważ Ty jedynie jesteś święty. Ponieważ wszystkie narody przyjdą i pokłonią się przed Tobą, ponieważ Twoje sprawiedliwe wyroki zostały objawione.",
+      "sourceRefs": [
+        "orig.REV.15.4"
+      ]
+    },
+    {
+      "id": "REV.15.5",
+      "number": 5,
+      "text": "I potem ujrzałem, i otworzyła się świątynia przybytku świadectwa w niebie,",
+      "sourceRefs": [
+        "orig.REV.15.5"
+      ]
+    },
+    {
+      "id": "REV.15.6",
+      "number": 6,
+      "text": "i wyszło siedmiu aniołów mających siedem plag ze świątyni, ubranych w czyste, lśniące płótno i przepasanych na piersiach złotymi pasami.",
+      "sourceRefs": [
+        "orig.REV.15.6"
+      ]
+    },
+    {
+      "id": "REV.15.7",
+      "number": 7,
+      "text": "I jedna z czterech istot żywych dała siedmiu aniołom siedem złotych czasz pełnych zapalczywości Boga żyjącego na wieki wieków.",
+      "sourceRefs": [
+        "orig.REV.15.7"
+      ]
+    },
+    {
+      "id": "REV.15.8",
+      "number": 8,
+      "text": "I świątynia napełniła się dymem od chwały Boga i od Jego mocy, i nikt nie mógł wejść do świątyni, aż dopełni się siedem plag siedmiu aniołów.",
+      "sourceRefs": [
+        "orig.REV.15.8"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.REV.15.1",
+      "verseNumber": 1,
+      "text": "Καὶ εἶδον ἄλλο σημεῖον ἐν τῷ οὐρανῷ μέγα καὶ θαυμαστόν, ἀγγέλους ἑπτὰ ἔχοντας πληγὰς ἑπτὰ τὰς ἐσχάτας, ὅτι ἐν αὐταῖς ἐτελέσθη ὁ θυμὸς τοῦ θεοῦ. Lematy: καί; ὁράω; ἄλλος; σημεῖον; ἐν; ὁ; οὐρανός; μέγας; θαυμαστός; ἄγγελος; ἑπτά; ἔχω; πληγή; ἔσχατος; ὅτι; αὐτός; τελέω; θυμός; θεός."
+    },
+    {
+      "id": "orig.REV.15.2",
+      "verseNumber": 2,
+      "text": "Καὶ εἶδον ὡς θάλασσαν ὑαλίνην μεμιγμένην πυρί, καὶ τοὺς νικῶντας ἐκ τοῦ θηρίου καὶ ἐκ τῆς εἰκόνος αὐτοῦ καὶ ἐκ τοῦ ἀριθμοῦ τοῦ ὀνόματος αὐτοῦ ἑστῶτας ἐπὶ τὴν θάλασσαν τὴν ὑαλίνην, ἔχοντας κιθάρας τοῦ θεοῦ. Lematy: καί; ὁράω; ὡς; θάλασσα; ὑάλινος; μίγνυμι; πῦρ; ὁ; νικάω; ἐκ; θηρίον; εἰκών; αὐτός; ἀριθμός; ὄνομα; ἵστημι; ἐπί; ἔχω; κιθάρα; θεός."
+    },
+    {
+      "id": "orig.REV.15.3",
+      "verseNumber": 3,
+      "text": "καὶ ᾄδουσιν τὴν ᾠδὴν Μωϋσέως τοῦ δούλου τοῦ θεοῦ καὶ τὴν ᾠδὴν τοῦ ἀρνίου λέγοντες· Μεγάλα καὶ θαυμαστὰ τὰ ἔργα σου, κύριε, ὁ θεός, ὁ παντοκράτωρ· δίκαιαι καὶ ἀληθιναὶ αἱ ὁδοί σου, ὁ βασιλεὺς τῶν αἰώνων· Lematy: καί; ᾄδω; ὁ; ᾠδή; Μωϋσῆς; δοῦλος; θεός; ἀρνίον; λέγω; μέγας; θαυμαστός; ἔργον; σύ; κύριος; παντοκράτωρ; δίκαιος; ἀληθινός; ὁδός; βασιλεύς; αἰών."
+    },
+    {
+      "id": "orig.REV.15.4",
+      "verseNumber": 4,
+      "text": "τίς οὐ μὴ φοβηθῇ, κύριε, καὶ δοξάσει τὸ ὄνομά σου, ὅτι μόνος ὅσιος; ὅτι πάντα τὰ ἔθνη ἥξουσιν καὶ προσκυνήσουσιν ἐνώπιόν σου, ὅτι τὰ δικαιώματά σου ἐφανερώθησαν. Lematy: τίς; οὐ; μή; φοβέομαι; κύριος; καί; δοξάζω; ὁ; ὄνομα; σύ; ὅτι; μόνος; ὅσιος; πᾶς; ἔθνος; ἥκω; προσκυνέω; ἐνώπιον; δικαίωμα; φανερόω."
+    },
+    {
+      "id": "orig.REV.15.5",
+      "verseNumber": 5,
+      "text": "Καὶ μετὰ ταῦτα εἶδον, καὶ ἠνοίγη ὁ ναὸς τῆς σκηνῆς τοῦ μαρτυρίου ἐν τῷ οὐρανῷ, Lematy: καί; μετά; οὗτος; ὁράω; ἀνοίγω; ὁ; ναός; σκηνή; μαρτύριον; ἐν; οὐρανός."
+    },
+    {
+      "id": "orig.REV.15.6",
+      "verseNumber": 6,
+      "text": "καὶ ἐξῆλθον οἱ ἑπτὰ ἄγγελοι οἱ ἔχοντες τὰς ἑπτὰ πληγὰς ἐκ τοῦ ναοῦ, ἐνδεδυμένοι λίνον καθαρὸν λαμπρὸν καὶ περιεζωσμένοι περὶ τὰ στήθη ζώνας χρυσᾶς. Lematy: καί; ἐξέρχομαι; ὁ; ἑπτά; ἄγγελος; ἔχω; πληγή; ἐκ; ναός; ἐνδύω; λίνον; καθαρός; λαμπρός; περιζώννυμι; περί; στῆθος; ζώνη; χρυσοῦς."
+    },
+    {
+      "id": "orig.REV.15.7",
+      "verseNumber": 7,
+      "text": "καὶ ἓν ἐκ τῶν τεσσάρων ζῴων ἔδωκεν τοῖς ἑπτὰ ἀγγέλοις ἑπτὰ φιάλας χρυσᾶς γεμούσας τοῦ θυμοῦ τοῦ θεοῦ τοῦ ζῶντος εἰς τοὺς αἰῶνας τῶν αἰώνων. Lematy: καί; εἷς; ἐκ; ὁ; τέσσαρες; ζῷον; δίδωμι; ἑπτά; ἄγγελος; φιάλη; χρυσοῦς; γέμω; θυμός; θεός; ζάω; εἰς; αἰών."
+    },
+    {
+      "id": "orig.REV.15.8",
+      "verseNumber": 8,
+      "text": "καὶ ἐγεμίσθη ὁ ναὸς καπνοῦ ἐκ τῆς δόξης τοῦ θεοῦ καὶ ἐκ τῆς δυνάμεως αὐτοῦ, καὶ οὐδεὶς ἐδύνατο εἰσελθεῖν εἰς τὸν ναὸν ἄχρι τελεσθῶσιν αἱ ἑπτὰ πληγαὶ τῶν ἑπτὰ ἀγγέλων. Lematy: καί; γεμίζω; ὁ; ναός; καπνός; ἐκ; δόξα; θεός; δύναμις; αὐτός; οὐδείς; δύναμαι; εἰσέρχομαι; εἰς; ἄχρι; τελέω; ἑπτά; πληγή; ἄγγελος."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.REV.15.1",
+      "title": "Warstwa Głębia",
+      "text": "Krótki rozdział jest progiem: zwycięzcy śpiewają, zanim czasze zostaną wylane; sąd poprzedza uwielbienie sprawiedliwych dróg Boga. Pieśń łączy Mojżesza, sługę Boga, i Baranka w jednym śpiewie; przekład nie dopisuje wyjaśnienia tej relacji. Świątynia przybytku świadectwa otwiera się, lecz nikt nie może do niej wejść, aż dopełnią się plagi; bliskość i niedostępność występują razem. Karty decyzji παντοκράτωρ w wersecie trzecim. A) „Wszechmogący” (rekomenduję; utrwalone w polszczyźnie biblijnej) czy B) „Wszechwładny” (bliższe władzy κρατεῖν, mniej znane)? Status: YELLOW. οἱ νικῶντες ἐκ w wersecie drugim. A) „zwycięzcy nad” (rekomenduję dla czytelności) czy B) „wychodzący zwycięsko od” (bliższe przyimkowi ἐκ, cięższe stylistycznie)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli SBLGNT / MorphGNT, lokalny plik źródłowy 87-Re-morphgnt.txt — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety greckie: 8; wersety Przekładu: 8; wystąpienia μακάριος/μακάριοι: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.REV.15.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Rozdział prowadzi przez obraz: siedem ostatnich plag i szklane morze. Nie zatrzymuje się na grozie ani na chwale samej w sobie, lecz stawia czytelnika wobec wyboru pokłonu, wytrwałości i zaufania Barankowi. Pytania: Czy potrafię śpiewać o sprawiedliwych drogach Boga, zanim zobaczę koniec? Czy moje zwycięstwo ma harfę, czy tylko ulgę? Gest na dziś: przeczytaj ten rozdział powoli na głos, zatrzymaj się przy jednym zdaniu o Baranku i wypowiedz je jako własną modlitwę. Modlitwa: Panie Jezu, Baranku Boży, strzeż mojego serca przed pokłonem temu, co nie jest Bogiem, i ucz mnie wytrwałości świętych. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

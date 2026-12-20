@@ -1,0 +1,495 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "GEN",
+  "slug": "rodzaju",
+  "bookName": "Księga Rodzaju",
+  "shortRef": "Rdz 46",
+  "chapter": 46,
+  "chapterTitle": "Księga Rodzaju — Rozdział 46",
+  "expectedVerseCount": 34,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/1-mojzeszowa/46/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Jakub schodzi do Egiptu; spis domu",
+      "startVerse": 1,
+      "endVerse": 34
+    }
+  ],
+  "verses": [
+    {
+      "id": "GEN.46.1",
+      "number": 1,
+      "text": "Izrael wyruszył ze wszystkim, co miał, przybył do Beer-Szeby i złożył ofiary Bogu swojego ojca Izaaka.",
+      "sourceRefs": [
+        "orig.GEN.46.1"
+      ]
+    },
+    {
+      "id": "GEN.46.2",
+      "number": 2,
+      "text": "Bóg rzekł do Izraela w widzeniach nocnych: „Jakubie, Jakubie!” Odpowiedział: „Oto jestem”.",
+      "sourceRefs": [
+        "orig.GEN.46.2"
+      ]
+    },
+    {
+      "id": "GEN.46.3",
+      "number": 3,
+      "text": "Rzekł: „Ja jestem Bóg, Bóg twojego ojca; nie bój się zejść do Egiptu, bo tam uczynię cię wielkim narodem.",
+      "sourceRefs": [
+        "orig.GEN.46.3"
+      ]
+    },
+    {
+      "id": "GEN.46.4",
+      "number": 4,
+      "text": "Ja zejdę z tobą do Egiptu i Ja też cię wyprowadzę; a Józef położy rękę na twoje oczy”.",
+      "sourceRefs": [
+        "orig.GEN.46.4"
+      ]
+    },
+    {
+      "id": "GEN.46.5",
+      "number": 5,
+      "text": "Jakub wstał z Beer-Szeby; synowie Izraela zabrali Jakuba, swojego ojca, swoje dzieci i żony na wozach, które faraon posłał, aby go zabrać.",
+      "sourceRefs": [
+        "orig.GEN.46.5"
+      ]
+    },
+    {
+      "id": "GEN.46.6",
+      "number": 6,
+      "text": "Wzięli swoje bydło i majątek, który zdobyli w ziemi Kanaan, i przybyli do Egiptu — Jakub i całe jego potomstwo z nim.",
+      "sourceRefs": [
+        "orig.GEN.46.6"
+      ]
+    },
+    {
+      "id": "GEN.46.7",
+      "number": 7,
+      "text": "Synów i synów synów z sobą, córki i córki synów, i całe swoje potomstwo sprowadził z sobą do Egiptu.",
+      "sourceRefs": [
+        "orig.GEN.46.7"
+      ]
+    },
+    {
+      "id": "GEN.46.8",
+      "number": 8,
+      "text": "Oto imiona synów Izraela przybywających do Egiptu: Jakub i jego synowie; pierworodny Jakuba Ruben.",
+      "sourceRefs": [
+        "orig.GEN.46.8"
+      ]
+    },
+    {
+      "id": "GEN.46.9",
+      "number": 9,
+      "text": "Synowie Rubena: Henoch, Pallu, Chesron i Karmi.",
+      "sourceRefs": [
+        "orig.GEN.46.9"
+      ]
+    },
+    {
+      "id": "GEN.46.10",
+      "number": 10,
+      "text": "Synowie Symeona: Jemuel, Jamin, Ohad, Jakin, Sochar i Szaul, syn Kananejki.",
+      "sourceRefs": [
+        "orig.GEN.46.10"
+      ]
+    },
+    {
+      "id": "GEN.46.11",
+      "number": 11,
+      "text": "Synowie Lewiego: Gerszon, Kehat i Merari.",
+      "sourceRefs": [
+        "orig.GEN.46.11"
+      ]
+    },
+    {
+      "id": "GEN.46.12",
+      "number": 12,
+      "text": "Synowie Judy: Er, Onan, Szela, Peres i Zerach; Er i Onan umarli w ziemi Kanaan. Synowie Peresa: Chesron i Chamul.",
+      "sourceRefs": [
+        "orig.GEN.46.12"
+      ]
+    },
+    {
+      "id": "GEN.46.13",
+      "number": 13,
+      "text": "Synowie Issachara: Tola, Puwa, Job i Szimron.",
+      "sourceRefs": [
+        "orig.GEN.46.13"
+      ]
+    },
+    {
+      "id": "GEN.46.14",
+      "number": 14,
+      "text": "Synowie Zabulona: Sered, Elon i Jachleel.",
+      "sourceRefs": [
+        "orig.GEN.46.14"
+      ]
+    },
+    {
+      "id": "GEN.46.15",
+      "number": 15,
+      "text": "To synowie Lei, których urodziła Jakubowi w Paddan-Aram, oraz Dina, jego córka; wszystkich osób, synów i córek, trzydzieści trzy.",
+      "sourceRefs": [
+        "orig.GEN.46.15"
+      ]
+    },
+    {
+      "id": "GEN.46.16",
+      "number": 16,
+      "text": "Synowie Gada: Sifjon, Chaggi, Szuni, Esbon, Eri, Arodi i Areli.",
+      "sourceRefs": [
+        "orig.GEN.46.16"
+      ]
+    },
+    {
+      "id": "GEN.46.17",
+      "number": 17,
+      "text": "Synowie Asera: Jimna, Jiszwa, Jiszwi i Beria oraz Serach, ich siostra. Synowie Berii: Cheber i Malkiel.",
+      "sourceRefs": [
+        "orig.GEN.46.17"
+      ]
+    },
+    {
+      "id": "GEN.46.18",
+      "number": 18,
+      "text": "To synowie Zilpy, którą Laban dał Lei, swojej córce; urodziła ich Jakubowi — szesnaście osób.",
+      "sourceRefs": [
+        "orig.GEN.46.18"
+      ]
+    },
+    {
+      "id": "GEN.46.19",
+      "number": 19,
+      "text": "Synowie Racheli, żony Jakuba: Józef i Beniamin.",
+      "sourceRefs": [
+        "orig.GEN.46.19"
+      ]
+    },
+    {
+      "id": "GEN.46.20",
+      "number": 20,
+      "text": "Józefowi w ziemi egipskiej urodziła Asenat, córka Potifera, kapłana z On, Manassesa i Efraima.",
+      "sourceRefs": [
+        "orig.GEN.46.20"
+      ]
+    },
+    {
+      "id": "GEN.46.21",
+      "number": 21,
+      "text": "Synowie Beniamina: Bela, Beker, Aszbel, Gera, Naaman, Echi, Rosz, Muppim, Chuppim i Ard.",
+      "sourceRefs": [
+        "orig.GEN.46.21"
+      ]
+    },
+    {
+      "id": "GEN.46.22",
+      "number": 22,
+      "text": "To synowie Racheli, którzy urodzili się Jakubowi — wszystkich osób czternaście.",
+      "sourceRefs": [
+        "orig.GEN.46.22"
+      ]
+    },
+    {
+      "id": "GEN.46.23",
+      "number": 23,
+      "text": "Syn Dana: Chuszim.",
+      "sourceRefs": [
+        "orig.GEN.46.23"
+      ]
+    },
+    {
+      "id": "GEN.46.24",
+      "number": 24,
+      "text": "Synowie Naftalego: Jachseel, Guni, Jeser i Szillem.",
+      "sourceRefs": [
+        "orig.GEN.46.24"
+      ]
+    },
+    {
+      "id": "GEN.46.25",
+      "number": 25,
+      "text": "To synowie Bilhy, którą Laban dał Racheli, swojej córce; urodziła ich Jakubowi — wszystkich osób siedem.",
+      "sourceRefs": [
+        "orig.GEN.46.25"
+      ]
+    },
+    {
+      "id": "GEN.46.26",
+      "number": 26,
+      "text": "Wszystkich osób przybywających z Jakubem do Egiptu, wyszłych z jego lędźwi, oprócz żon synów Jakuba, wszystkich osób sześćdziesiąt sześć.",
+      "sourceRefs": [
+        "orig.GEN.46.26"
+      ]
+    },
+    {
+      "id": "GEN.46.27",
+      "number": 27,
+      "text": "Synowie Józefa, którzy urodzili mu się w Egipcie, dwie osoby; wszystkich osób domu Jakuba przybywających do Egiptu siedemdziesiąt.",
+      "sourceRefs": [
+        "orig.GEN.46.27"
+      ]
+    },
+    {
+      "id": "GEN.46.28",
+      "number": 28,
+      "text": "Judę posłał przed sobą do Józefa, aby wskazał drogę przed nim do Goszen; przybyli do ziemi Goszen.",
+      "sourceRefs": [
+        "orig.GEN.46.28"
+      ]
+    },
+    {
+      "id": "GEN.46.29",
+      "number": 29,
+      "text": "Józef zaprzągł swój rydwan i wyjechał na spotkanie Izraela, swojego ojca, do Goszen; ukazał mu się, padł mu na szyję i długo płakał na jego szyi.",
+      "sourceRefs": [
+        "orig.GEN.46.29"
+      ]
+    },
+    {
+      "id": "GEN.46.30",
+      "number": 30,
+      "text": "Izrael rzekł do Józefa: „Teraz mogę umrzeć, gdy zobaczyłem twoją twarz, że jeszcze żyjesz”.",
+      "sourceRefs": [
+        "orig.GEN.46.30"
+      ]
+    },
+    {
+      "id": "GEN.46.31",
+      "number": 31,
+      "text": "Józef rzekł do braci i domu ojca: „Pójdę i oznajmię faraonowi: Moi bracia i dom mojego ojca, którzy byli w ziemi Kanaan, przybyli do mnie.",
+      "sourceRefs": [
+        "orig.GEN.46.31"
+      ]
+    },
+    {
+      "id": "GEN.46.32",
+      "number": 32,
+      "text": "Ludzie ci są pasterzami trzód, bo są hodowcami bydła; przyprowadzili swoje trzody, bydło i wszystko, co mają.",
+      "sourceRefs": [
+        "orig.GEN.46.32"
+      ]
+    },
+    {
+      "id": "GEN.46.33",
+      "number": 33,
+      "text": "Gdy faraon was wezwie i powie: Jakie jest wasze zajęcie?",
+      "sourceRefs": [
+        "orig.GEN.46.33"
+      ]
+    },
+    {
+      "id": "GEN.46.34",
+      "number": 34,
+      "text": "powiecie: Twoi słudzy są hodowcami bydła od młodości aż dotąd, i my, i nasi ojcowie — abyście zamieszkali w ziemi Goszen, bo każdy pasterz trzód jest obrzydliwością dla Egipcjan”.",
+      "sourceRefs": [
+        "orig.GEN.46.34"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.GEN.46.1",
+      "verseNumber": 1,
+      "text": "וַיִּסַּע יִשְׂרָאֵל וְכָל־אֲשֶׁר־לוֹ וַיָּבֹא בְּאֵרָה שָּׁבַע וַיִּזְבַּח זְבָחִים לֵאלֹהֵי אָבִיו יִצְחָֽק ׃ Lematy: וַיִּסַּע (5265); יִשְׂרָאֵל (3478); וְכָל (3605); אֲשֶׁר (834); לוֹ (l); וַיָּבֹא (935); בְּאֵרָה (884); שָּׁבַע (884); וַיִּזְבַּח (2076); זְבָחִים (2077); לֵאלֹהֵי (430); אָבִיו (1); יִצְחָֽק (3327)."
+    },
+    {
+      "id": "orig.GEN.46.2",
+      "verseNumber": 2,
+      "text": "וַיֹּאמֶר אֱלֹהִים ׀ לְיִשְׂרָאֵל בְּמַרְאֹת הַלַּיְלָה וַיֹּאמֶר יַעֲקֹב ׀ יַעֲקֹב וַיֹּאמֶר הִנֵּֽנִי ׃ Lematy: וַיֹּאמֶר (559); אֱלֹהִים (430); לְיִשְׂרָאֵל (3478); בְּמַרְאֹת (4759); הַלַּיְלָה (3915); וַיֹּאמֶר (559); יַעֲקֹב (3290); יַעֲקֹב (3290); וַיֹּאמֶר (559); הִנֵּֽנִי (2009)."
+    },
+    {
+      "id": "orig.GEN.46.3",
+      "verseNumber": 3,
+      "text": "וַיֹּאמֶר אָנֹכִי הָאֵל אֱלֹהֵי אָבִיךָ אַל־תִּירָא מֵרְדָה מִצְרַיְמָה כִּֽי־לְגוֹי גָּדוֹל אֲשִֽׂימְךָ שָֽׁם ׃ Lematy: וַיֹּאמֶר (559); אָנֹכִי (595); הָאֵל (410); אֱלֹהֵי (430); אָבִיךָ (1); אַל (408); תִּירָא (3372); מֵרְדָה (3381); מִצְרַיְמָה (4714); כִּֽי (3588); לְגוֹי (1471); גָּדוֹל (1419); אֲשִֽׂימְךָ (7760); שָֽׁם (8033)."
+    },
+    {
+      "id": "orig.GEN.46.4",
+      "verseNumber": 4,
+      "text": "אָנֹכִי אֵרֵד עִמְּךָ מִצְרַיְמָה וְאָנֹכִי אַֽעַלְךָ גַם־עָלֹה וְיוֹסֵף יָשִׁית יָדוֹ עַל־עֵינֶֽיךָ ׃ Lematy: אָנֹכִי (595); אֵרֵד (3381); עִמְּךָ (5973); מִצְרַיְמָה (4714); וְאָנֹכִי (595); אַֽעַלְךָ (5927); גַם (1571); עָלֹה (5927); וְיוֹסֵף (3130); יָשִׁית (7896); יָדוֹ (3027); עַל (5921); עֵינֶֽיךָ (5869)."
+    },
+    {
+      "id": "orig.GEN.46.5",
+      "verseNumber": 5,
+      "text": "וַיָּקָם יַעֲקֹב מִבְּאֵר שָׁבַע וַיִּשְׂאוּ בְנֵֽי־יִשְׂרָאֵל אֶת־יַעֲקֹב אֲבִיהֶם וְאֶת־טַפָּם וְאֶת־נְשֵׁיהֶם בָּעֲגָלוֹת אֲשֶׁר־שָׁלַח פַּרְעֹה לָשֵׂאת אֹתֽוֹ ׃ Lematy: וַיָּקָם (6965); יַעֲקֹב (3290); מִבְּאֵר (884); שָׁבַע (884); וַיִּשְׂאוּ (5375); בְנֵֽי (1121); יִשְׂרָאֵל (3478); אֶת (853); יַעֲקֹב (3290); אֲבִיהֶם (1); וְאֶת (853); טַפָּם (2945); וְאֶת (853); נְשֵׁיהֶם (802); בָּעֲגָלוֹת (5699); אֲשֶׁר (834); שָׁלַח (7971); פַּרְעֹה (6547); לָשֵׂאת (5375); אֹתֽוֹ (853)."
+    },
+    {
+      "id": "orig.GEN.46.6",
+      "verseNumber": 6,
+      "text": "וַיִּקְחוּ אֶת־מִקְנֵיהֶם וְאֶת־רְכוּשָׁם אֲשֶׁר רָֽכְשׁוּ בְּאֶרֶץ כְּנַעַן וַיָּבֹאוּ מִצְרָיְמָה יַעֲקֹב וְכָל־זַרְעוֹ אִתּֽוֹ ׃ Lematy: וַיִּקְחוּ (3947); אֶת (853); מִקְנֵיהֶם (4735); וְאֶת (853); רְכוּשָׁם (7399); אֲשֶׁר (834); רָֽכְשׁוּ (7408); בְּאֶרֶץ (776); כְּנַעַן (3667); וַיָּבֹאוּ (935); מִצְרָיְמָה (4714); יַעֲקֹב (3290); וְכָל (3605); זַרְעוֹ (2233); אִתּֽוֹ (854)."
+    },
+    {
+      "id": "orig.GEN.46.7",
+      "verseNumber": 7,
+      "text": "בָּנָיו וּבְנֵי בָנָיו אִתּוֹ בְּנֹתָיו וּבְנוֹת בָּנָיו וְכָל־זַרְעוֹ הֵבִיא אִתּוֹ מִצְרָֽיְמָה ׃ [KH] Lematy: בָּנָיו (1121); וּבְנֵי (1121); בָנָיו (1121); אִתּוֹ (854); בְּנֹתָיו (1323); וּבְנוֹת (1323); בָּנָיו (1121); וְכָל (3605); זַרְעוֹ (2233); הֵבִיא (935); אִתּוֹ (854); מִצְרָֽיְמָה (4714)."
+    },
+    {
+      "id": "orig.GEN.46.8",
+      "verseNumber": 8,
+      "text": "וְאֵלֶּה שְׁמוֹת בְּנֵֽי־יִשְׂרָאֵל הַבָּאִים מִצְרַיְמָה יַעֲקֹב וּבָנָיו בְּכֹר יַעֲקֹב רְאוּבֵֽן ׃ Lematy: וְאֵלֶּה (428); שְׁמוֹת (8034); בְּנֵֽי (1121); יִשְׂרָאֵל (3478); הַבָּאִים (935); מִצְרַיְמָה (4714); יַעֲקֹב (3290); וּבָנָיו (1121); בְּכֹר (1060); יַעֲקֹב (3290); רְאוּבֵֽן (7205)."
+    },
+    {
+      "id": "orig.GEN.46.9",
+      "verseNumber": 9,
+      "text": "וּבְנֵי רְאוּבֵן חֲנוֹךְ וּפַלּוּא וְחֶצְרוֹן וְכַרְמִֽי ׃ Lematy: וּבְנֵי (1121); רְאוּבֵן (7205); חֲנוֹךְ (2585); וּפַלּוּא (6396); וְחֶצְרוֹן (2696); וְכַרְמִֽי (3756)."
+    },
+    {
+      "id": "orig.GEN.46.10",
+      "verseNumber": 10,
+      "text": "וּבְנֵי שִׁמְעוֹן יְמוּאֵל וְיָמִין וְאֹהַד וְיָכִין וְצֹחַר וְשָׁאוּל בֶּן־הַֽכְּנַעֲנִֽית ׃ Lematy: וּבְנֵי (1121); שִׁמְעוֹן (8095); יְמוּאֵל (3223); וְיָמִין (3226); וְאֹהַד (161); וְיָכִין (3199); וְצֹחַר (6714); וְשָׁאוּל (7586); בֶּן (1121); הַֽכְּנַעֲנִֽית (3669)."
+    },
+    {
+      "id": "orig.GEN.46.11",
+      "verseNumber": 11,
+      "text": "וּבְנֵי לֵוִי גֵּרְשׁוֹן קְהָת וּמְרָרִֽי ׃ Lematy: וּבְנֵי (1121); לֵוִי (3878); גֵּרְשׁוֹן (1648); קְהָת (6955); וּמְרָרִֽי (4847)."
+    },
+    {
+      "id": "orig.GEN.46.12",
+      "verseNumber": 12,
+      "text": "וּבְנֵי יְהוּדָה עֵר וְאוֹנָן וְשֵׁלָה וָפֶרֶץ וָזָרַח וַיָּמָת עֵר וְאוֹנָן בְּאֶרֶץ כְּנַעַן וַיִּהְיוּ בְנֵי־פֶרֶץ חֶצְרוֹן וְחָמֽוּל ׃ Lematy: וּבְנֵי (1121); יְהוּדָה (3063); עֵר (6147); וְאוֹנָן (209); וְשֵׁלָה (7956); וָפֶרֶץ (6557); וָזָרַח (2226); וַיָּמָת (4191); עֵר (6147); וְאוֹנָן (209); בְּאֶרֶץ (776); כְּנַעַן (3667); וַיִּהְיוּ (1961); בְנֵי (1121); פֶרֶץ (6557); חֶצְרוֹן (2696); וְחָמֽוּל (2538)."
+    },
+    {
+      "id": "orig.GEN.46.13",
+      "verseNumber": 13,
+      "text": "וּבְנֵי יִשָׂשכָר תּוֹלָע וּפֻוָּה וְיוֹב וְשִׁמְרֽוֹן ׃ Lematy: וּבְנֵי (1121); יִשָׂשכָר (3485); תּוֹלָע (8439); וּפֻוָּה (6312); וְיוֹב (3102); וְשִׁמְרֽוֹן (8110)."
+    },
+    {
+      "id": "orig.GEN.46.14",
+      "verseNumber": 14,
+      "text": "וּבְנֵי זְבוּלֻן סֶרֶד וְאֵלוֹן וְיַחְלְאֵֽל ׃ Lematy: וּבְנֵי (1121); זְבוּלֻן (2074); סֶרֶד (5624); וְאֵלוֹן (356); וְיַחְלְאֵֽל (3177)."
+    },
+    {
+      "id": "orig.GEN.46.15",
+      "verseNumber": 15,
+      "text": "אֵלֶּה ׀ בְּנֵי לֵאָה אֲשֶׁר יָֽלְדָה לְיַעֲקֹב בְּפַדַּן אֲרָם וְאֵת דִּינָה בִתּוֹ כָּל־נֶפֶשׁ בָּנָיו וּבְנוֹתָיו שְׁלֹשִׁים וְשָׁלֹֽשׁ ׃ Lematy: אֵלֶּה (428); בְּנֵי (1121); לֵאָה (3812); אֲשֶׁר (834); יָֽלְדָה (3205); לְיַעֲקֹב (3290); בְּפַדַּן (6307); אֲרָם (6307); וְאֵת (853); דִּינָה (1783); בִתּוֹ (1323); כָּל (3605); נֶפֶשׁ (5315); בָּנָיו (1121); וּבְנוֹתָיו (1323); שְׁלֹשִׁים (7970); וְשָׁלֹֽשׁ (7969)."
+    },
+    {
+      "id": "orig.GEN.46.16",
+      "verseNumber": 16,
+      "text": "וּבְנֵי גָד צִפְיוֹן וְחַגִּי שׁוּנִי וְאֶצְבֹּן עֵרִי וַֽאֲרוֹדִי וְאַרְאֵלִֽי ׃ Lematy: וּבְנֵי (1121); גָד (1410); צִפְיוֹן (6837); וְחַגִּי (2291); שׁוּנִי (7764); וְאֶצְבֹּן (675); עֵרִי (6179); וַֽאֲרוֹדִי (722); וְאַרְאֵלִֽי (692)."
+    },
+    {
+      "id": "orig.GEN.46.17",
+      "verseNumber": 17,
+      "text": "וּבְנֵי אָשֵׁר יִמְנָה וְיִשְׁוָה וְיִשְׁוִי וּבְרִיעָה וְשֶׂרַח אֲחֹתָם וּבְנֵי בְרִיעָה חֶבֶר וּמַלְכִּיאֵֽל ׃ Lematy: וּבְנֵי (1121); אָשֵׁר (836); יִמְנָה (3232); וְיִשְׁוָה (3438); וְיִשְׁוִי (3440); וּבְרִיעָה (1283); וְשֶׂרַח (8294); אֲחֹתָם (269); וּבְנֵי (1121); בְרִיעָה (1283); חֶבֶר (2268); וּמַלְכִּיאֵֽל (4439)."
+    },
+    {
+      "id": "orig.GEN.46.18",
+      "verseNumber": 18,
+      "text": "אֵלֶּה בְּנֵי זִלְפָּה אֲשֶׁר־נָתַן לָבָן לְלֵאָה בִתּוֹ וַתֵּלֶד אֶת־אֵלֶּה לְיַעֲקֹב שֵׁשׁ עֶשְׂרֵה נָֽפֶשׁ ׃ Lematy: אֵלֶּה (428); בְּנֵי (1121); זִלְפָּה (2153); אֲשֶׁר (834); נָתַן (5414); לָבָן (3837); לְלֵאָה (3812); בִתּוֹ (1323); וַתֵּלֶד (3205); אֶת (853); אֵלֶּה (428); לְיַעֲקֹב (3290); שֵׁשׁ (8337); עֶשְׂרֵה (6240); נָֽפֶשׁ (5315)."
+    },
+    {
+      "id": "orig.GEN.46.19",
+      "verseNumber": 19,
+      "text": "בְּנֵי רָחֵל אֵשֶׁת יַֽעֲקֹב יוֹסֵף וּבִנְיָמִֽן ׃ Lematy: בְּנֵי (1121); רָחֵל (7354); אֵשֶׁת (802); יַֽעֲקֹב (3290); יוֹסֵף (3130); וּבִנְיָמִֽן (1144)."
+    },
+    {
+      "id": "orig.GEN.46.20",
+      "verseNumber": 20,
+      "text": "וַיִּוָּלֵד לְיוֹסֵף בְּאֶרֶץ מִצְרַיִם אֲשֶׁר יָֽלְדָה־לּוֹ אָֽסְנַת בַּת־פּוֹטִי פֶרַע כֹּהֵן אֹן אֶת־מְנַשֶּׁה וְאֶת־אֶפְרָֽיִם ׃ Lematy: וַיִּוָּלֵד (3205); לְיוֹסֵף (3130); בְּאֶרֶץ (776); מִצְרַיִם (4714); אֲשֶׁר (834); יָֽלְדָה (3205); לּוֹ (l); אָֽסְנַת (621); בַּת (1323); פּוֹטִי (6319); פֶרַע (6319); כֹּהֵן (3548); אֹן (204); אֶת (853); מְנַשֶּׁה (4519); וְאֶת (853); אֶפְרָֽיִם (669)."
+    },
+    {
+      "id": "orig.GEN.46.21",
+      "verseNumber": 21,
+      "text": "וּבְנֵי בִנְיָמִן בֶּלַע וָבֶכֶר וְאַשְׁבֵּל גֵּרָא וְנַעֲמָן אֵחִי וָרֹאשׁ מֻפִּים וְחֻפִּים וָאָֽרְדְּ ׃ Lematy: וּבְנֵי (1121); בִנְיָמִן (1144); בֶּלַע (1106); וָבֶכֶר (1071); וְאַשְׁבֵּל (788); גֵּרָא (1617); וְנַעֲמָן (5283); אֵחִי (278); וָרֹאשׁ (7220); מֻפִּים (4649); וְחֻפִּים (2650); וָאָֽרְדְּ (714)."
+    },
+    {
+      "id": "orig.GEN.46.22",
+      "verseNumber": 22,
+      "text": "אֵלֶּה בְּנֵי רָחֵל אֲשֶׁר יֻלַּד לְיַעֲקֹב כָּל־נֶפֶשׁ אַרְבָּעָה עָשָֽׂר ׃ Lematy: אֵלֶּה (428); בְּנֵי (1121); רָחֵל (7354); אֲשֶׁר (834); יֻלַּד (3205); לְיַעֲקֹב (3290); כָּל (3605); נֶפֶשׁ (5315); אַרְבָּעָה (702); עָשָֽׂר (6240)."
+    },
+    {
+      "id": "orig.GEN.46.23",
+      "verseNumber": 23,
+      "text": "וּבְנֵי־דָן חֻשִֽׁים ׃ Lematy: וּבְנֵי (1121); דָן (1835); חֻשִֽׁים (2366)."
+    },
+    {
+      "id": "orig.GEN.46.24",
+      "verseNumber": 24,
+      "text": "וּבְנֵי נַפְתָּלִי יַחְצְאֵל וְגוּנִי וְיֵצֶר וְשִׁלֵּֽם ׃ Lematy: וּבְנֵי (1121); נַפְתָּלִי (5321); יַחְצְאֵל (3183); וְגוּנִי (1476); וְיֵצֶר (3337); וְשִׁלֵּֽם (8006)."
+    },
+    {
+      "id": "orig.GEN.46.25",
+      "verseNumber": 25,
+      "text": "אֵלֶּה בְּנֵי בִלְהָה אֲשֶׁר־נָתַן לָבָן לְרָחֵל בִּתּוֹ וַתֵּלֶד אֶת־אֵלֶּה לְיַעֲקֹב כָּל־נֶפֶשׁ שִׁבְעָֽה ׃ Lematy: אֵלֶּה (428); בְּנֵי (1121); בִלְהָה (1090); אֲשֶׁר (834); נָתַן (5414); לָבָן (3837); לְרָחֵל (7354); בִּתּוֹ (1323); וַתֵּלֶד (3205); אֶת (853); אֵלֶּה (428); לְיַעֲקֹב (3290); כָּל (3605); נֶפֶשׁ (5315); שִׁבְעָֽה (7651)."
+    },
+    {
+      "id": "orig.GEN.46.26",
+      "verseNumber": 26,
+      "text": "כָּל־הַנֶּפֶשׁ הַבָּאָה לְיַעֲקֹב מִצְרַיְמָה יֹצְאֵי יְרֵכוֹ מִלְּבַד נְשֵׁי בְנֵי־יַעֲקֹב כָּל־נֶפֶשׁ שִׁשִּׁים וָשֵֽׁשׁ ׃ Lematy: כָּל (3605); הַנֶּפֶשׁ (5315); הַבָּאָה (935); לְיַעֲקֹב (3290); מִצְרַיְמָה (4714); יֹצְאֵי (3318); יְרֵכוֹ (3409); מִלְּבַד (905); נְשֵׁי (802); בְנֵי (1121); יַעֲקֹב (3290); כָּל (3605); נֶפֶשׁ (5315); שִׁשִּׁים (8346); וָשֵֽׁשׁ (8337)."
+    },
+    {
+      "id": "orig.GEN.46.27",
+      "verseNumber": 27,
+      "text": "וּבְנֵי יוֹסֵף אֲשֶׁר־יֻלַּד־לוֹ בְמִצְרַיִם נֶפֶשׁ שְׁנָיִם כָּל־הַנֶּפֶשׁ לְבֵֽית־יַעֲקֹב הַבָּאָה מִצְרַיְמָה שִׁבְעִֽים ׃ [PE] Lematy: וּבְנֵי (1121); יוֹסֵף (3130); אֲשֶׁר (834); יֻלַּד (3205); לוֹ (l); בְמִצְרַיִם (4714); נֶפֶשׁ (5315); שְׁנָיִם (8147); כָּל (3605); הַנֶּפֶשׁ (5315); לְבֵֽית (1004); יַעֲקֹב (3290); הַבָּאָה (935); מִצְרַיְמָה (4714); שִׁבְעִֽים (7657)."
+    },
+    {
+      "id": "orig.GEN.46.28",
+      "verseNumber": 28,
+      "text": "וְאֶת־יְהוּדָה שָׁלַח לְפָנָיו אֶל־יוֹסֵף לְהוֹרֹת לְפָנָיו גֹּשְׁנָה וַיָּבֹאוּ אַרְצָה גֹּֽשֶׁן ׃ Lematy: וְאֶת (853); יְהוּדָה (3063); שָׁלַח (7971); לְפָנָיו (6440); אֶל (413); יוֹסֵף (3130); לְהוֹרֹת (3384); לְפָנָיו (6440); גֹּשְׁנָה (1657); וַיָּבֹאוּ (935); אַרְצָה (776); גֹּֽשֶׁן (1657)."
+    },
+    {
+      "id": "orig.GEN.46.29",
+      "verseNumber": 29,
+      "text": "וַיֶּאְסֹר יוֹסֵף מֶרְכַּבְתּוֹ וַיַּעַל לִקְרַֽאת־יִשְׂרָאֵל אָבִיו גֹּשְׁנָה וַיֵּרָא אֵלָיו וַיִּפֹּל עַל־צַוָּארָיו וַיֵּבְךְּ עַל־צַוָּארָיו עֽוֹד ׃ Lematy: וַיֶּאְסֹר (631); יוֹסֵף (3130); מֶרְכַּבְתּוֹ (4818); וַיַּעַל (5927); לִקְרַֽאת (7125); יִשְׂרָאֵל (3478); אָבִיו (1); גֹּשְׁנָה (1657); וַיֵּרָא (7200); אֵלָיו (413); וַיִּפֹּל (5307); עַל (5921); צַוָּארָיו (6677); וַיֵּבְךְּ (1058); עַל (5921); צַוָּארָיו (6677); עֽוֹד (5750)."
+    },
+    {
+      "id": "orig.GEN.46.30",
+      "verseNumber": 30,
+      "text": "וַיֹּאמֶר יִשְׂרָאֵל אֶל־יוֹסֵף אָמוּתָה הַפָּעַם אַחֲרֵי רְאוֹתִי אֶת־פָּנֶיךָ כִּי עוֹדְךָ חָֽי ׃ Lematy: וַיֹּאמֶר (559); יִשְׂרָאֵל (3478); אֶל (413); יוֹסֵף (3130); אָמוּתָה (4191); הַפָּעַם (6471); אַחֲרֵי (310); רְאוֹתִי (7200); אֶת (853); פָּנֶיךָ (6440); כִּי (3588); עוֹדְךָ (5750); חָֽי (2416)."
+    },
+    {
+      "id": "orig.GEN.46.31",
+      "verseNumber": 31,
+      "text": "וַיֹּאמֶר יוֹסֵף אֶל־אֶחָיו וְאֶל־בֵּית אָבִיו אֶעֱלֶה וְאַגִּידָה לְפַרְעֹה וְאֹֽמְרָה אֵלָיו אַחַי וּבֵית־אָבִי אֲשֶׁר בְּאֶֽרֶץ־כְּנַעַן בָּאוּ אֵלָֽי ׃ Lematy: וַיֹּאמֶר (559); יוֹסֵף (3130); אֶל (413); אֶחָיו (251); וְאֶל (413); בֵּית (1004); אָבִיו (1); אֶעֱלֶה (5927); וְאַגִּידָה (5046); לְפַרְעֹה (6547); וְאֹֽמְרָה (559); אֵלָיו (413); אַחַי (251); וּבֵית (1004); אָבִי (1); אֲשֶׁר (834); בְּאֶֽרֶץ (776); כְּנַעַן (3667); בָּאוּ (935); אֵלָֽי (413)."
+    },
+    {
+      "id": "orig.GEN.46.32",
+      "verseNumber": 32,
+      "text": "וְהָאֲנָשִׁים רֹעֵי צֹאן כִּֽי־אַנְשֵׁי מִקְנֶה הָיוּ וְצֹאנָם וּבְקָרָם וְכָל־אֲשֶׁר לָהֶם הֵבִֽיאוּ ׃ Lematy: וְהָאֲנָשִׁים (376); רֹעֵי (7462); צֹאן (6629); כִּֽי (3588); אַנְשֵׁי (376); מִקְנֶה (4735); הָיוּ (1961); וְצֹאנָם (6629); וּבְקָרָם (1241); וְכָל (3605); אֲשֶׁר (834); לָהֶם (l); הֵבִֽיאוּ (935)."
+    },
+    {
+      "id": "orig.GEN.46.33",
+      "verseNumber": 33,
+      "text": "וְהָיָה כִּֽי־יִקְרָא לָכֶם פַּרְעֹה וְאָמַר מַה־מַּעֲשֵׂיכֶֽם ׃ Lematy: וְהָיָה (1961); כִּֽי (3588); יִקְרָא (7121); לָכֶם (l); פַּרְעֹה (6547); וְאָמַר (559); מַה (4100); מַּעֲשֵׂיכֶֽם (4639)."
+    },
+    {
+      "id": "orig.GEN.46.34",
+      "verseNumber": 34,
+      "text": "וַאֲמַרְתֶּם אַנְשֵׁי מִקְנֶה הָיוּ עֲבָדֶיךָ מִנְּעוּרֵינוּ וְעַד־עַתָּה גַּם־אֲנַחְנוּ גַּם־אֲבֹתֵינוּ בַּעֲבוּר תֵּשְׁבוּ בְּאֶרֶץ גֹּשֶׁן כִּֽי־תוֹעֲבַת מִצְרַיִם כָּל־רֹעֵה צֹֽאן ׃ Lematy: וַאֲמַרְתֶּם (559); אַנְשֵׁי (376); מִקְנֶה (4735); הָיוּ (1961); עֲבָדֶיךָ (5650); מִנְּעוּרֵינוּ (5271); וְעַד (5704); עַתָּה (6258); גַּם (1571); אֲנַחְנוּ (587); גַּם (1571); אֲבֹתֵינוּ (1); בַּעֲבוּר (5668); תֵּשְׁבוּ (3427); בְּאֶרֶץ (776); גֹּשֶׁן (1657); כִּֽי (3588); תוֹעֲבַת (8441); מִצְרַיִם (4713); כָּל (3605); רֹעֵה (7462); צֹֽאן (6629)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.GEN.46.1",
+      "title": "Warstwa Głębia",
+      "text": "Łuk rozdziału: ofiary w Beer-Szebie → „nie bój się zejść” → wozy faraona → spis domu według matek → sześćdziesiąt sześć i siedemdziesiąt → Juda przed Józefem → spotkanie i płacz → przygotowanie odpowiedzi dla faraona. Obietnica zejścia i wyprowadzenia (werset czwarty): Bóg schodzi z Jakubem do Egiptu i zapowiada wyprowadzenie; przekład zachowuje oba kierunki. Rachunek osób zachowano jak w tekście: sześćdziesiąt sześć przybywających z Jakubem, dwaj synowie Józefa w Egipcie, razem siedemdziesiąt domu Jakuba — bez wygładzania rachunku. Imiona podano w polskiej transkrypcji; formy hebrajskie i lematy są w warstwie Oryginału. חֶסֶד nie występuje w tym rozdziale; אַשְׁרֵי również nie występuje. Karty decyzji Rachunek sześćdziesiąt sześć / siedemdziesiąt (wersety dwudziesty szósty i dwudziesty siódmy). A) zachować liczby tekstu bez komentarza w Przekładzie (rekomenduję) czy B) dodać przypis wyjaśniający skład rachunku? Status: YELLOW. יֹצְאֵי יְרֵכוֹ (werset dwudziesty szósty). A) „wyszłych z jego lędźwi” (rekomenduję; obraz hebrajski) czy B) „jego potomków”? Status: YELLOW. Transkrypcja imion spisu. A) polskie formy utrwalone, gdzie istnieją, pozostałe fonetycznie (rekomenduję) czy B) jednolita transkrypcja naukowa? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Gen.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 34; wersety Przekładu: 34; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.GEN.46.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Bóg nie zatrzymuje Jakuba przed Egiptem, lecz obiecuje: zejdę z tobą i wyprowadzę cię. Pytania: Czy boję się zejść tam, dokąd prowadzi mnie Bóg, choć droga wygląda jak wygnanie? Gest na dziś: Wypowiedz dziś nad swoją drogą: „Nie bój się; Ja zejdę z tobą”. Modlitwa: Boże mojego ojca, schodź ze mną w trudne miejsca i prowadź mnie z powrotem. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

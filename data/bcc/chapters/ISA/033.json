@@ -1,0 +1,365 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "ISA",
+  "slug": "izajasza",
+  "bookName": "Księga Izajasza",
+  "shortRef": "Iz 33",
+  "chapter": 33,
+  "chapterTitle": "Księga Izajasza — Rozdział 33",
+  "expectedVerseCount": 24,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/33/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "PANIE, bądź nam łaskawy",
+      "startVerse": 1,
+      "endVerse": 24
+    }
+  ],
+  "verses": [
+    {
+      "id": "ISA.33.1",
+      "number": 1,
+      "text": "Biada tobie, niszczycielu, choć sam nie byłeś niszczony, i zdrajco, choć ciebie nie zdradzono! Gdy skończysz niszczyć, zostaniesz zniszczony; gdy przestaniesz zdradzać, zdradzą ciebie.",
+      "sourceRefs": [
+        "orig.ISA.33.1"
+      ]
+    },
+    {
+      "id": "ISA.33.2",
+      "number": 2,
+      "text": "PANIE, bądź nam łaskawy; na Ciebie czekamy. Bądź ich ramieniem każdego ranka, a naszym zbawieniem w czasie ucisku.",
+      "sourceRefs": [
+        "orig.ISA.33.2"
+      ]
+    },
+    {
+      "id": "ISA.33.3",
+      "number": 3,
+      "text": "Od głosu wrzawy uciekły ludy; gdy się podnosisz, rozpraszają się narody.",
+      "sourceRefs": [
+        "orig.ISA.33.3"
+      ]
+    },
+    {
+      "id": "ISA.33.4",
+      "number": 4,
+      "text": "I zbierze się wasz łup, jak zbiera się szarańcza; jak skacze szarańcza, tak skaczą na niego.",
+      "sourceRefs": [
+        "orig.ISA.33.4"
+      ]
+    },
+    {
+      "id": "ISA.33.5",
+      "number": 5,
+      "text": "Wywyższony jest PAN, bo mieszka na wysokości; napełnił Syjon prawem i sprawiedliwością.",
+      "sourceRefs": [
+        "orig.ISA.33.5"
+      ]
+    },
+    {
+      "id": "ISA.33.6",
+      "number": 6,
+      "text": "I będzie pewność twoich czasów: obfitość zbawienia, mądrości i poznania; bojaźń PANA — to jego skarb.",
+      "sourceRefs": [
+        "orig.ISA.33.6"
+      ]
+    },
+    {
+      "id": "ISA.33.7",
+      "number": 7,
+      "text": "Oto ich bohaterowie wołają na zewnątrz, posłańcy pokoju gorzko płaczą.",
+      "sourceRefs": [
+        "orig.ISA.33.7"
+      ]
+    },
+    {
+      "id": "ISA.33.8",
+      "number": 8,
+      "text": "Drogi opustoszały, ustał przechodzień na ścieżce; złamano przymierze, wzgardzono miastami, nie liczono się z człowiekiem.",
+      "sourceRefs": [
+        "orig.ISA.33.8"
+      ]
+    },
+    {
+      "id": "ISA.33.9",
+      "number": 9,
+      "text": "Ziemia płacze i więdnie; Liban zawstydzony i zwiędły; Saron stał się jak pustynia, Baszan i Karmel opadły z liści.",
+      "sourceRefs": [
+        "orig.ISA.33.9"
+      ]
+    },
+    {
+      "id": "ISA.33.10",
+      "number": 10,
+      "text": "Teraz powstanę — mówi PAN — teraz się wywyższę, teraz się podniosę.",
+      "sourceRefs": [
+        "orig.ISA.33.10"
+      ]
+    },
+    {
+      "id": "ISA.33.11",
+      "number": 11,
+      "text": "Poczęliście siano, urodzicie ściernisko; wasz oddech jest ogniem, który was pożre.",
+      "sourceRefs": [
+        "orig.ISA.33.11"
+      ]
+    },
+    {
+      "id": "ISA.33.12",
+      "number": 12,
+      "text": "Ludy będą jak wypalane wapno, jak ścięte ciernie spłoną w ogniu.",
+      "sourceRefs": [
+        "orig.ISA.33.12"
+      ]
+    },
+    {
+      "id": "ISA.33.13",
+      "number": 13,
+      "text": "Słuchajcie, dalecy, co uczyniłem, i poznajcie, bliscy, moją moc.",
+      "sourceRefs": [
+        "orig.ISA.33.13"
+      ]
+    },
+    {
+      "id": "ISA.33.14",
+      "number": 14,
+      "text": "Zlękli się grzesznicy na Syjonie, drżenie ogarnęło bezbożnych: Kto z nas zamieszka przy ogniu pochłaniającym? Kto z nas zamieszka przy wiecznych płomieniach?",
+      "sourceRefs": [
+        "orig.ISA.33.14"
+      ]
+    },
+    {
+      "id": "ISA.33.15",
+      "number": 15,
+      "text": "Ten, kto chodzi sprawiedliwie i mówi prosto, kto gardzi zyskiem z ucisku, kto otrząsa ręce, aby nie brać łapówki, kto zatyka ucho, aby nie słuchać o krwi, i zamyka oczy, aby nie patrzeć na zło —",
+      "sourceRefs": [
+        "orig.ISA.33.15"
+      ]
+    },
+    {
+      "id": "ISA.33.16",
+      "number": 16,
+      "text": "ten zamieszka na wysokościach; twierdze skał będą jego warownią; chleb będzie mu dany, wody mu nie zabraknie.",
+      "sourceRefs": [
+        "orig.ISA.33.16"
+      ]
+    },
+    {
+      "id": "ISA.33.17",
+      "number": 17,
+      "text": "Twoje oczy ujrzą króla w jego pięknie, zobaczą ziemię daleką.",
+      "sourceRefs": [
+        "orig.ISA.33.17"
+      ]
+    },
+    {
+      "id": "ISA.33.18",
+      "number": 18,
+      "text": "Twoje serce będzie rozważać grozę: Gdzie jest pisarz? Gdzie ważący? Gdzie liczący wieże?",
+      "sourceRefs": [
+        "orig.ISA.33.18"
+      ]
+    },
+    {
+      "id": "ISA.33.19",
+      "number": 19,
+      "text": "Nie zobaczysz już ludu zuchwałego, ludu o mowie zbyt głębokiej, by ją zrozumieć, o jąkającym się języku, bez zrozumienia.",
+      "sourceRefs": [
+        "orig.ISA.33.19"
+      ]
+    },
+    {
+      "id": "ISA.33.20",
+      "number": 20,
+      "text": "Spójrz na Syjon, miasto naszych świąt; twoje oczy zobaczą Jerozolimę, spokojną siedzibę, namiot, którego nie zwiną, którego kołków nigdy nie wyrwą i którego żadna lina się nie zerwie.",
+      "sourceRefs": [
+        "orig.ISA.33.20"
+      ]
+    },
+    {
+      "id": "ISA.33.21",
+      "number": 21,
+      "text": "Bo tam PAN jest dla nas potężny — miejsce rzek i szerokich strumieni, po których nie popłynie okręt wiosłowy i których nie przejdzie potężny statek.",
+      "sourceRefs": [
+        "orig.ISA.33.21"
+      ]
+    },
+    {
+      "id": "ISA.33.22",
+      "number": 22,
+      "text": "Bo PAN jest naszym sędzią, PAN naszym prawodawcą, PAN naszym królem; On nas zbawi.",
+      "sourceRefs": [
+        "orig.ISA.33.22"
+      ]
+    },
+    {
+      "id": "ISA.33.23",
+      "number": 23,
+      "text": "Twoje liny osłabły, nie utrzymają masztu ani nie rozwiną żagla. Wtedy podzielą wielki łup; nawet chromi zagarną zdobycz.",
+      "sourceRefs": [
+        "orig.ISA.33.23"
+      ]
+    },
+    {
+      "id": "ISA.33.24",
+      "number": 24,
+      "text": "I żaden mieszkaniec nie powie: Jestem chory. Lud, który w niej mieszka, ma odpuszczoną winę.",
+      "sourceRefs": [
+        "orig.ISA.33.24"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.ISA.33.1",
+      "verseNumber": 1,
+      "text": "הוֹי שׁוֹדֵד וְאַתָּה לֹא שָׁדוּד וּבוֹגֵד וְלֹא ־ בָגְדוּ בוֹ כַּהֲתִֽמְךָ שׁוֹדֵד תּוּשַּׁד כַּנְּלֹתְךָ לִבְגֹּד יִבְגְּדוּ ־ בָֽךְ ׃ hwōy šwōdēd wə’atāh lō’ šādwd wbwōgēd wəlō’ - bāgədw bwō kahătiməkā šwōdēd twšad kanəlōtəkā libəgōd yibəgədw - bākə . Lematy: הוֹי (1945); שׁוֹדֵד (7703); וְאַתָּה (859 a); לֹא (3808); שָׁדוּד (7703); וּבוֹגֵד (898); וְלֹא (3808); בָגְדוּ (898); בוֹ (b); כַּהֲתִֽמְךָ (8552); שׁוֹדֵד (7703); תּוּשַּׁד (7703); כַּנְּלֹתְךָ (5239); לִבְגֹּד (898); יִבְגְּדוּ (898); בָֽךְ (b)."
+    },
+    {
+      "id": "orig.ISA.33.2",
+      "verseNumber": 2,
+      "text": "יְהוָה חָנֵּנוּ לְךָ קִוִּינוּ הֱיֵה זְרֹעָם לַבְּקָרִים אַף ־ יְשׁוּעָתֵנוּ בְּעֵת צָרָֽה ׃ yəhwāh ḥānēnw ləkā qiwiynw hĕyēh zərō‘ām labəqāriym ’ap - yəšw‘ātēnw bə‘ēt ṣārāh . Lematy: יְהוָה (3068); חָנֵּנוּ (2603 a); לְךָ (l); קִוִּינוּ (6960 a); הֱיֵה (1961); זְרֹעָם (2220); לַבְּקָרִים (1242); אַף (637); יְשׁוּעָתֵנוּ (3444); בְּעֵת (6256); צָרָֽה (6869 b)."
+    },
+    {
+      "id": "orig.ISA.33.3",
+      "verseNumber": 3,
+      "text": "מִקּוֹל הָמוֹן נָדְדוּ עַמִּים מֵרוֹמְמֻתֶךָ נָפְצוּ גּוֹיִֽם ׃ miqwōl hāmwōn nādədw ‘amiym mērwōməmutekā nāpəṣw gwōyim . Lematy: מִקּוֹל (6963 a); הָמוֹן (1995 a); נָדְדוּ (5074); עַמִּים (5971 a); מֵרוֹמְמֻתֶךָ (7427); נָפְצוּ (5310 b); גּוֹיִֽם (1471 a)."
+    },
+    {
+      "id": "orig.ISA.33.4",
+      "verseNumber": 4,
+      "text": "וְאֻסַּף שְׁלַלְכֶם אֹסֶף הֶֽחָסִיל כְּמַשַּׁק גֵּבִים שׁוֹקֵק בּֽוֹ ׃ wə’usap šəlaləkem ’ōsep heḥāsiyl kəmašaq gēbiym šwōqēq bwō . Lematy: וְאֻסַּף (622); שְׁלַלְכֶם (7998); אֹסֶף (625); הֶֽחָסִיל (2625); כְּמַשַּׁק (4944); גֵּבִים (1357); שׁוֹקֵק (8264); בּֽוֹ (b)."
+    },
+    {
+      "id": "orig.ISA.33.5",
+      "verseNumber": 5,
+      "text": "נִשְׂגָּב יְהוָה כִּי שֹׁכֵן מָרוֹם מִלֵּא צִיּוֹן מִשְׁפָּט וּצְדָקָֽה ׃ nišəgāb yəhwāh kiy šōkēn mārwōm milē’ ṣiywōn mišəpāṭ wṣədāqāh . Lematy: נִשְׂגָּב (7682); יְהוָה (3068); כִּי (3588 a); שֹׁכֵן (7931); מָרוֹם (4791); מִלֵּא (4390); צִיּוֹן (6726); מִשְׁפָּט (4941); וּצְדָקָֽה (6666)."
+    },
+    {
+      "id": "orig.ISA.33.6",
+      "verseNumber": 6,
+      "text": "וְהָיָה אֱמוּנַת עִתֶּיךָ חֹסֶן יְשׁוּעֹת חָכְמַת וָדָעַת יִרְאַת יְהוָה הִיא אוֹצָרֽוֹ ׃ wəhāyāh ’ĕmwnat ‘iteykā ḥōsen yəšw‘ōt ḥākəmat wādā‘at yirə’at yəhwāh hiy’ ’wōṣārwō . Lematy: וְהָיָה (1961); אֱמוּנַת (530); עִתֶּיךָ (6256); חֹסֶן (2633); יְשׁוּעֹת (3444); חָכְמַת (2451); וָדָעַת (1847); יִרְאַת (3374); יְהוָה (3068); הִיא (1931); אוֹצָרֽוֹ (214)."
+    },
+    {
+      "id": "orig.ISA.33.7",
+      "verseNumber": 7,
+      "text": "הֵן אֶרְאֶלָּם צָעֲקוּ חֻצָה מַלְאֲכֵי שָׁלוֹם מַר יִבְכָּיֽוּן ׃ hēn ’erə’elām ṣā‘ăqw ḥuṣāh malə’ăkēy šālwōm mar yibəkāywn . Lematy: הֵן (2005); אֶרְאֶלָּם (691); צָעֲקוּ (6817); חֻצָה (2351); מַלְאֲכֵי (4397); שָׁלוֹם (7965); מַר (4751); יִבְכָּיֽוּן (1058)."
+    },
+    {
+      "id": "orig.ISA.33.8",
+      "verseNumber": 8,
+      "text": "נָשַׁמּוּ מְסִלּוֹת שָׁבַת עֹבֵר אֹרַח הֵפֵר בְּרִית מָאַס עָרִים לֹא חָשַׁב אֱנֽוֹשׁ ׃ nāšamw məsilwōt šābat ‘ōbēr ’ōraḥ hēpēr bəriyt mā’as ‘āriym lō’ ḥāšab ’ĕnwōš . Lematy: נָשַׁמּוּ (8074); מְסִלּוֹת (4546); שָׁבַת (7673 a); עֹבֵר (5674 a); אֹרַח (734); הֵפֵר (6565 a); בְּרִית (1285); מָאַס (3988 a); עָרִים (5892 b); לֹא (3808); חָשַׁב (2803); אֱנֽוֹשׁ (582)."
+    },
+    {
+      "id": "orig.ISA.33.9",
+      "verseNumber": 9,
+      "text": "אָבַל אֻמְלְלָה אָרֶץ הֶחְפִּיר לְבָנוֹן קָמַל הָיָה הַשָּׁרוֹן כָּֽעֲרָבָה וְנֹעֵר בָּשָׁן וְכַרְמֶֽל ׃ ’ābal ’umələlāh ’āreṣ heḥəpiyr ləbānwōn qāmal hāyāh hašārwōn kā‘ărābāh wənō‘ēr bāšān wəkarəmel . Lematy: אָבַל (56); אֻמְלְלָה (535); אָרֶץ (776); הֶחְפִּיר (2659); לְבָנוֹן (3844); קָמַל (7060); הָיָה (1961); הַשָּׁרוֹן (8289); כָּֽעֲרָבָה (6160); וְנֹעֵר (5287); בָּשָׁן (1316); וְכַרְמֶֽל (3760)."
+    },
+    {
+      "id": "orig.ISA.33.10",
+      "verseNumber": 10,
+      "text": "עַתָּה אָקוּם יֹאמַר יְהוָה עַתָּה אֵֽרוֹמָם עַתָּה אֶנָּשֵֽׂא ׃ ‘atāh ’āqwm yō’mar yəhwāh ‘atāh ’ērwōmām ‘atāh ’enāšē’ . Lematy: עַתָּה (6258); אָקוּם (6965 b); יֹאמַר (559); יְהוָה (3068); עַתָּה (6258); אֵֽרוֹמָם (7311 a); עַתָּה (6258); אֶנָּשֵֽׂא (5375)."
+    },
+    {
+      "id": "orig.ISA.33.11",
+      "verseNumber": 11,
+      "text": "תַּהֲרוּ חֲשַׁשׁ תֵּלְדוּ קַשׁ רוּחֲכֶם אֵשׁ תֹּאכַלְכֶֽם ׃ tahărw ḥăšaš tēlədw qaš rwḥăkem ’ēš tō’kaləkem . Lematy: תַּהֲרוּ (2029); חֲשַׁשׁ (2842); תֵּלְדוּ (3205); קַשׁ (7179); רוּחֲכֶם (7307); אֵשׁ (784); תֹּאכַלְכֶֽם (398)."
+    },
+    {
+      "id": "orig.ISA.33.12",
+      "verseNumber": 12,
+      "text": "וְהָיוּ עַמִּים מִשְׂרְפוֹת שִׂיד קוֹצִים כְּסוּחִים בָּאֵשׁ יִצַּֽתּוּ ׃ wəhāyw ‘amiym mišərəpwōt šiyd qwōṣiym kəswḥiym bā’ēš yiṣatw . Lematy: וְהָיוּ (1961); עַמִּים (5971 a); מִשְׂרְפוֹת (4955); שִׂיד (7875); קוֹצִים (6975); כְּסוּחִים (3683); בָּאֵשׁ (784); יִצַּֽתּוּ (3341)."
+    },
+    {
+      "id": "orig.ISA.33.13",
+      "verseNumber": 13,
+      "text": "שִׁמְעוּ רְחוֹקִים אֲשֶׁר עָשִׂיתִי וּדְעוּ קְרוֹבִים גְּבֻרָתִֽי ׃ šimə‘w rəḥwōqiym ’ăšer ‘āšiytiy wdə‘w qərwōbiym gəburātiy . Lematy: שִׁמְעוּ (8085); רְחוֹקִים (7350); אֲשֶׁר (834 a); עָשִׂיתִי (6213 a); וּדְעוּ (3045); קְרוֹבִים (7138); גְּבֻרָתִֽי (1369)."
+    },
+    {
+      "id": "orig.ISA.33.14",
+      "verseNumber": 14,
+      "text": "פָּחֲדוּ בְצִיּוֹן חַטָּאִים אָחֲזָה רְעָדָה חֲנֵפִים מִי ׀ יָגוּר לָנוּ אֵשׁ אוֹכֵלָה מִי ־ יָגוּר לָנוּ מוֹקְדֵי עוֹלָֽם ׃ pāḥădw bəṣiywōn ḥaṭā’iym ’āḥăzāh rə‘ādāh ḥănēpiym miy yāgwr lānw ’ēš ’wōkēlāh miy - yāgwr lānw mwōqədēy ‘wōlām . Lematy: פָּחֲדוּ (6342); בְצִיּוֹן (6726); חַטָּאִים (2400); אָחֲזָה (270); רְעָדָה (7461 b); חֲנֵפִים (2611); מִי (4310); יָגוּר (1481 a); לָנוּ (l); אֵשׁ (784); אוֹכֵלָה (398); מִי (4310); יָגוּר (1481 a); לָנוּ (l); מוֹקְדֵי (4168); עוֹלָֽם (5769)."
+    },
+    {
+      "id": "orig.ISA.33.15",
+      "verseNumber": 15,
+      "text": "הֹלֵךְ צְדָקוֹת וְדֹבֵר מֵֽישָׁרִים מֹאֵס בְּבֶצַע מַעֲשַׁקּוֹת נֹעֵר כַּפָּיו מִתְּמֹךְ בַּשֹּׁחַד אֹטֵם אָזְנוֹ מִשְּׁמֹעַ דָּמִים וְעֹצֵם עֵינָיו מֵרְאוֹת בְּרָֽע ׃ hōlēkə ṣədāqwōt wədōbēr mēyšāriym mō’ēs bəbeṣa‘ ma‘ăšaqwōt nō‘ēr kapāyw mitəmōkə bašōḥad ’ōṭēm ’āzənwō mišəmō‘a dāmiym wə‘ōṣēm ‘ēynāyw mērə’wōt bərā‘ . Lematy: הֹלֵךְ (1980); צְדָקוֹת (6666); וְדֹבֵר (1696); מֵֽישָׁרִים (4339); מֹאֵס (3988 a); בְּבֶצַע (1215); מַעֲשַׁקּוֹת (4642); נֹעֵר (5287); כַּפָּיו (3709); מִתְּמֹךְ (8551); בַּשֹּׁחַד (7810); אֹטֵם (331); אָזְנוֹ (241); מִשְּׁמֹעַ (8085); דָּמִים (1818); וְעֹצֵם (6105 b); עֵינָיו (5869 a); מֵרְאוֹת (7200); בְּרָֽע (7451 b)."
+    },
+    {
+      "id": "orig.ISA.33.16",
+      "verseNumber": 16,
+      "text": "הוּא מְרוֹמִים יִשְׁכֹּן מְצָדוֹת סְלָעִים מִשְׂגַּבּוֹ לַחְמוֹ נִתָּן מֵימָיו נֶאֱמָנִֽים ׃ hw’ mərwōmiym yišəkōn məṣādwōt səlā‘iym mišəgabwō laḥəmwō nitān mēymāyw ne’ĕmāniym . Lematy: הוּא (1931); מְרוֹמִים (4791); יִשְׁכֹּן (7931); מְצָדוֹת (4679); סְלָעִים (5553); מִשְׂגַּבּוֹ (4869 a); לַחְמוֹ (3899); נִתָּן (5414); מֵימָיו (4325); נֶאֱמָנִֽים (539)."
+    },
+    {
+      "id": "orig.ISA.33.17",
+      "verseNumber": 17,
+      "text": "מֶלֶךְ בְּיָפְיוֹ תֶּחֱזֶינָה עֵינֶיךָ תִּרְאֶינָה אֶרֶץ מַרְחַקִּֽים ׃ melekə bəyāpəywō teḥĕzeynāh ‘ēyneykā tirə’eynāh ’ereṣ marəḥaqiym . Lematy: מֶלֶךְ (4428); בְּיָפְיוֹ (3308); תֶּחֱזֶינָה (2372); עֵינֶיךָ (5869 a); תִּרְאֶינָה (7200); אֶרֶץ (776); מַרְחַקִּֽים (4801)."
+    },
+    {
+      "id": "orig.ISA.33.18",
+      "verseNumber": 18,
+      "text": "לִבְּךָ יֶהְגֶּה אֵימָה אַיֵּה סֹפֵר אַיֵּה שֹׁקֵל אַיֵּה סֹפֵר אֶת ־ הַמִּגְדָּלִֽים ׃ libəkā yehəgeh ’ēymāh ’ayēh sōpēr ’ayēh šōqēl ’ayēh sōpēr ’et - hamigədāliym . Lematy: לִבְּךָ (3820 a); יֶהְגֶּה (1897); אֵימָה (367); אַיֵּה (346); סֹפֵר (5608 a); אַיֵּה (346); שֹׁקֵל (8254); אַיֵּה (346); סֹפֵר (5608 a); אֶת (853); הַמִּגְדָּלִֽים (4026)."
+    },
+    {
+      "id": "orig.ISA.33.19",
+      "verseNumber": 19,
+      "text": "אֶת ־ עַם נוֹעָז לֹא תִרְאֶה עַם עִמְקֵי שָׂפָה מִשְּׁמוֹעַ נִלְעַג לָשׁוֹן אֵין בִּינָֽה ׃ ’et - ‘am nwō‘āz lō’ tirə’eh ‘am ‘iməqēy šāpāh mišəmwō‘a nilə‘ag lāšwōn ’ēyn biynāh . Lematy: אֶת (853); עַם (5971 a); נוֹעָז (3267); לֹא (3808); תִרְאֶה (7200); עַם (5971 a); עִמְקֵי (6012); שָׂפָה (8193); מִשְּׁמוֹעַ (8085); נִלְעַג (3932); לָשׁוֹן (3956); אֵין (369); בִּינָֽה (998)."
+    },
+    {
+      "id": "orig.ISA.33.20",
+      "verseNumber": 20,
+      "text": "חֲזֵה צִיּוֹן קִרְיַת מֽוֹעֲדֵנוּ עֵינֶיךָ תִרְאֶינָה יְרוּשָׁלִַם נָוֶה שַׁאֲנָן אֹהֶל בַּל ־ יִצְעָן בַּל ־ יִסַּע יְתֵֽדֹתָיו לָנֶצַח וְכָל ־ חֲבָלָיו בַּל ־ יִנָּתֵֽקוּ ׃ ḥăzēh ṣiywōn qirəyat mwō‘ădēnw ‘ēyneykā tirə’eynāh yərwšālaim nāweh ša’ănān ’ōhel bal - yiṣə‘ān bal - yisa‘ yətēdōtāyw lāneṣaḥ wəkāl - ḥăbālāyw bal - yinātēqw . Lematy: חֲזֵה (2372); צִיּוֹן (6726); קִרְיַת (7151); מֽוֹעֲדֵנוּ (4150); עֵינֶיךָ (5869 a); תִרְאֶינָה (7200); יְרוּשָׁלִַם (3389); נָוֶה (5116 a); שַׁאֲנָן (7600); אֹהֶל (168); בַּל (1077); יִצְעָן (6813); בַּל (1077); יִסַּע (5265); יְתֵֽדֹתָיו (3489); לָנֶצַח (5331); וְכָל (3605); חֲבָלָיו (2256 a); בַּל (1077); יִנָּתֵֽקוּ (5423)."
+    },
+    {
+      "id": "orig.ISA.33.21",
+      "verseNumber": 21,
+      "text": "כִּי אִם ־ שָׁם אַדִּיר יְהוָה לָנוּ מְקוֹם ־ נְהָרִים יְאֹרִים רַחֲבֵי יָדָיִם בַּל ־ תֵּלֶךְ בּוֹ אֳנִי ־ שַׁיִט וְצִי אַדִּיר לֹא יַעַבְרֶֽנּוּ ׃ kiy ’im - šām ’adiyr yəhwāh lānw məqwōm - nəhāriym yə’ōriym raḥăbēy yādāyim bal - tēlekə bwō ’ŏniy - šayiṭ wəṣiy ’adiyr lō’ ya‘abərenw . Lematy: כִּי (3588 b); אִם (518 b); שָׁם (8033); אַדִּיר (117); יְהוָה (3068); לָנוּ (l); מְקוֹם (4725); נְהָרִים (5104); יְאֹרִים (2975); רַחֲבֵי (7342); יָדָיִם (3027); בַּל (1077); תֵּלֶךְ (3212); בּוֹ (b); אֳנִי (590); שַׁיִט (7885); וְצִי (6716); אַדִּיר (117); לֹא (3808); יַעַבְרֶֽנּוּ (5674 a)."
+    },
+    {
+      "id": "orig.ISA.33.22",
+      "verseNumber": 22,
+      "text": "כִּי יְהוָה שֹׁפְטֵנוּ יְהוָה מְחֹקְקֵנוּ יְהוָה מַלְכֵּנוּ הוּא יוֹשִׁיעֵֽנוּ ׃ kiy yəhwāh šōpəṭēnw yəhwāh məḥōqəqēnw yəhwāh maləkēnw hw’ ywōšiy‘ēnw . Lematy: כִּי (3588 a); יְהוָה (3068); שֹׁפְטֵנוּ (8199); יְהוָה (3068); מְחֹקְקֵנוּ (2710); יְהוָה (3068); מַלְכֵּנוּ (4428); הוּא (1931); יוֹשִׁיעֵֽנוּ (3467)."
+    },
+    {
+      "id": "orig.ISA.33.23",
+      "verseNumber": 23,
+      "text": "נִטְּשׁוּ חֲבָלָיִךְ בַּל ־ יְחַזְּקוּ כֵן ־ תָּרְנָם בַּל ־ פָּרְשׂוּ נֵס אָז חֻלַּק עַֽד ־ שָׁלָל מַרְבֶּה פִּסְחִים בָּזְזוּ בַֽז ׃ niṭəšw ḥăbālāyikə bal - yəḥazəqw kēn - tārənām bal - pārəšw nēs ’āz ḥulaq ‘ad - šālāl marəbeh pisəḥiym bāzəzw baz . Lematy: נִטְּשׁוּ (5203); חֲבָלָיִךְ (2256 a); בַּל (1077); יְחַזְּקוּ (2388); כֵן (3653); תָּרְנָם (8650); בַּל (1077); פָּרְשׂוּ (6566); נֵס (5251); אָז (227 a); חֻלַּק (2505 a); עַֽד (5706); שָׁלָל (7998); מַרְבֶּה (4766); פִּסְחִים (6455); בָּזְזוּ (962); בַֽז (957)."
+    },
+    {
+      "id": "orig.ISA.33.24",
+      "verseNumber": 24,
+      "text": "וּבַל ־ יֹאמַר שָׁכֵן חָלִיתִי הָעָם הַיֹּשֵׁב בָּהּ נְשֻׂא עָוֺֽן ׃ wbal - yō’mar šākēn ḥāliytiy hā‘ām hayōšēb bāh nəšu’ ‘āwōn . Lematy: וּבַל (1077); יֹאמַר (559); שָׁכֵן (7934); חָלִיתִי (2470 a); הָעָם (5971 a); הַיֹּשֵׁב (3427); בָּהּ (b); נְשֻׂא (5375); עָוֺֽן (5771)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.ISA.33.1",
+      "title": "Warstwa Głębia",
+      "text": "Łuk rozdziału: biada niszczycielowi → modlitwa o ramię co rano → ludy uciekają → Syjon napełniony prawem → bojaźń PANA skarbem → płacz posłańców pokoju → ziemia więdnie → „teraz powstanę” → ogień pochłaniający i kto przy nim zamieszka → król w pięknie → Jerozolima namiotem nie do zwinięcia → PAN sędzią, prawodawcą i królem → lud z odpuszczoną winą. „Bądź ich ramieniem każdego ranka” — tekst hebrajski ma „ich ramieniem” (זְרֹעָם), choć modlitwa jest „nasza”; zachowałem brzmienie źródła, zobacz kartę. Kto zamieszka przy ogniu — odpowiedź nie jest rytualna, lecz etyczna: sprawiedliwy chód, prosta mowa, ręce bez łapówki, ucho i oczy zamknięte na zło. PAN sędzią, prawodawcą i królem (werset dwudziesty drugi) — trzy urzędy w jednym wersecie, powtórzenie imienia zachowane. Ostatnie słowo rozdziału to nie zdrowie, lecz odpuszczenie winy: „lud, który w niej mieszka, ma odpuszczoną winę”. Karty decyzji הֱיֵה זְרֹעָם (werset drugi). A) „Bądź ich ramieniem każdego ranka” (rekomenduję; wierność zaimkowi źródła) czy B) „Bądź naszym ramieniem każdego ranka” (zgodnie z kontekstem modlitwy „naszym zbawieniem”)? Status: YELLOW. אֶרְאֶלָּם (werset siódmy). A) „ich bohaterowie wołają na zewnątrz” (rekomenduję) czy B) „ich posłańcy wołają na zewnątrz” (bliżej następnego członu o posłańcach pokoju)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 24; wersety Przekładu: 24; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.ISA.33.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Modlitwa tego rozdziału jest prosta: bądź nam łaskawy, bądź ramieniem każdego ranka. A odpowiedź na ogień pochłaniający też jest prosta: chodzić sprawiedliwie i mówić prosto. Pytania: Czy czekam na PANA, czy tylko na zmianę okoliczności? Czy moje ręce są czyste od łapówki i ucisku? Czy bojaźń PANA jest moim skarbem? Gest na dziś: rano powierz PANU jeden ucisk i poproś, by był twoim ramieniem dziś. Modlitwa: PANIE, bądź nam łaskawy; na Ciebie czekamy. Bądź naszym ramieniem każdego ranka i naszym zbawieniem w czasie ucisku. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

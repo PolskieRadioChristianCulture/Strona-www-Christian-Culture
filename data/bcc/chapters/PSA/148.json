@@ -1,0 +1,235 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 148",
+  "chapter": 148,
+  "chapterTitle": "Księga Psalmów — Rozdział 148",
+  "expectedVerseCount": 14,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/148/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Chwalcie PANA z niebios i z ziemi",
+      "startVerse": 1,
+      "endVerse": 14
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.148.1",
+      "number": 1,
+      "text": "Chwalcie Jah! Chwalcie PANA z niebios, chwalcie Go na wysokościach!",
+      "sourceRefs": [
+        "orig.PSA.148.1"
+      ]
+    },
+    {
+      "id": "PSA.148.2",
+      "number": 2,
+      "text": "Chwalcie Go, wszyscy Jego aniołowie, chwalcie Go, wszystkie Jego zastępy!",
+      "sourceRefs": [
+        "orig.PSA.148.2"
+      ]
+    },
+    {
+      "id": "PSA.148.3",
+      "number": 3,
+      "text": "Chwalcie Go, słońce i księżycu, chwalcie Go, wszystkie gwiazdy świetliste!",
+      "sourceRefs": [
+        "orig.PSA.148.3"
+      ]
+    },
+    {
+      "id": "PSA.148.4",
+      "number": 4,
+      "text": "Chwalcie Go, niebiosa niebios i wody ponad niebiosami!",
+      "sourceRefs": [
+        "orig.PSA.148.4"
+      ]
+    },
+    {
+      "id": "PSA.148.5",
+      "number": 5,
+      "text": "Niech chwalą imię PANA, bo On rozkazał i zostały stworzone.",
+      "sourceRefs": [
+        "orig.PSA.148.5"
+      ]
+    },
+    {
+      "id": "PSA.148.6",
+      "number": 6,
+      "text": "Ustanowił je na wieki wieków, dał ustawę, która nie przeminie.",
+      "sourceRefs": [
+        "orig.PSA.148.6"
+      ]
+    },
+    {
+      "id": "PSA.148.7",
+      "number": 7,
+      "text": "Chwalcie PANA z ziemi, potwory morskie i wszystkie głębiny,",
+      "sourceRefs": [
+        "orig.PSA.148.7"
+      ]
+    },
+    {
+      "id": "PSA.148.8",
+      "number": 8,
+      "text": "ogniu i gradzie, śniegu i dymie, wietrze burzowy, który spełniasz Jego słowo,",
+      "sourceRefs": [
+        "orig.PSA.148.8"
+      ]
+    },
+    {
+      "id": "PSA.148.9",
+      "number": 9,
+      "text": "góry i wszystkie pagórki, drzewa owocowe i wszystkie cedry,",
+      "sourceRefs": [
+        "orig.PSA.148.9"
+      ]
+    },
+    {
+      "id": "PSA.148.10",
+      "number": 10,
+      "text": "zwierzęta dzikie i wszelkie bydło, istoty pełzające i ptactwo skrzydlate,",
+      "sourceRefs": [
+        "orig.PSA.148.10"
+      ]
+    },
+    {
+      "id": "PSA.148.11",
+      "number": 11,
+      "text": "królowie ziemi i wszystkie ludy, książęta i wszyscy sędziowie ziemi,",
+      "sourceRefs": [
+        "orig.PSA.148.11"
+      ]
+    },
+    {
+      "id": "PSA.148.12",
+      "number": 12,
+      "text": "młodzieńcy i także panny, starcy wraz z młodymi!",
+      "sourceRefs": [
+        "orig.PSA.148.12"
+      ]
+    },
+    {
+      "id": "PSA.148.13",
+      "number": 13,
+      "text": "Niech chwalą imię PANA, bo tylko Jego imię jest wywyższone, Jego majestat nad ziemią i niebem.",
+      "sourceRefs": [
+        "orig.PSA.148.13"
+      ]
+    },
+    {
+      "id": "PSA.148.14",
+      "number": 14,
+      "text": "Wywyższył róg swojego ludu, chwałę wszystkich swoich wiernych, synów Izraela, ludu Mu bliskiego. Chwalcie Jah!",
+      "sourceRefs": [
+        "orig.PSA.148.14"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.148.1",
+      "verseNumber": 1,
+      "text": "הַלְלוּ יָהּ ׀ הַֽלְלוּ אֶת־יְהוָה מִן־הַשָּׁמַיִם הַֽלְלוּהוּ בַּמְּרוֹמִֽים ׃ haləlû Yāh. haləlû ’eṯ-YHWH min-haššāmayim, haləlûhû bammərômîm. Lematy: הַלְלוּ (1984, „chwalić”); יָהּ (3050, „Jah”); הַֽלְלוּ (1984, „chwalić”); אֶת (853, „(znak dopełnienia)”); יְהוָה (3068, „PAN (JHWH)”); מִן (4480, „od”); הַשָּׁמַיִם (8064, „niebo”); הַֽלְלוּהוּ (1984, „chwalić”); בַּמְּרוֹמִֽים (4791, „wysokość”)."
+    },
+    {
+      "id": "orig.PSA.148.2",
+      "verseNumber": 2,
+      "text": "הַֽלְלוּהוּ כָל־מַלְאָכָיו הַֽלְלוּהוּ כָּל־צבאו צְבָאָֽיו ׃ haləlûhû ḵol-mal’āḵāyw, haləlûhû kol-ṣəḇā’āyw. Lematy: הַֽלְלוּהוּ (1984, „chwalić”); כָל (3605, „wszystko/cały”); מַלְאָכָיו (4397, „anioł”); הַֽלְלוּהוּ (1984, „chwalić”); כָּל (3605, „wszystko/cały”); צבאו (6635, „zastęp”); צְבָאָֽיו (6635, „zastęp”)."
+    },
+    {
+      "id": "orig.PSA.148.3",
+      "verseNumber": 3,
+      "text": "הַֽלְלוּהוּ שֶׁמֶשׁ וְיָרֵחַ הַלְלוּהוּ כָּל־כּוֹכְבֵי אֽוֹר ׃ haləlûhû šemeš wəyārēaḥ, haləlûhû kol-kôḵəḇê ’ôr. Lematy: הַֽלְלוּהוּ (1984, „chwalić”); שֶׁמֶשׁ (8121, „słońce”); וְיָרֵחַ (3394, „księżyc”); הַלְלוּהוּ (1984, „chwalić”); כָּל (3605, „wszystko/cały”); כּוֹכְבֵי (3556, „gwiazda”); אֽוֹר (216, „światło”)."
+    },
+    {
+      "id": "orig.PSA.148.4",
+      "verseNumber": 4,
+      "text": "הַֽלְלוּהוּ שְׁמֵי הַשָּׁמָיִם וְהַמַּיִם אֲשֶׁר ׀ מֵעַל הַשָּׁמָֽיִם ׃ haləlûhû šəmê haššāmāyim, wəhammayim ’ăšer mē‘al haššāmāyim. Lematy: הַֽלְלוּהוּ (1984, „chwalić”); שְׁמֵי (8064, „niebo”); הַשָּׁמָיִם (8064, „niebo”); וְהַמַּיִם (4325, „woda”); אֲשֶׁר (834, „który”); מֵעַל (5921, „na/przeciw”); הַשָּׁמָֽיִם (8064, „niebo”)."
+    },
+    {
+      "id": "orig.PSA.148.5",
+      "verseNumber": 5,
+      "text": "יְֽהַֽלְלוּ אֶת־שֵׁם יְהוָה כִּי הוּא צִוָּה וְנִבְרָֽאוּ ׃ yəhaləlû ’eṯ-šēm YHWH, kî hû’ ṣiwwâ wəniḇrā’û. Lematy: יְֽהַֽלְלוּ (1984, „chwalić”); אֶת (853, „(znak dopełnienia)”); שֵׁם (8034, „imię”); יְהוָה (3068, „PAN (JHWH)”); כִּי (3588, „bo/gdy”); הוּא (1931, „on”); צִוָּה (6680, „rozkazywać”); וְנִבְרָֽאוּ (1254, „stwarzać”)."
+    },
+    {
+      "id": "orig.PSA.148.6",
+      "verseNumber": 6,
+      "text": "וַיַּעֲמִידֵם לָעַד לְעוֹלָם חָק־נָתַן וְלֹא יַעֲבֽוֹר ׃ wayya‘ămîḏēm lā‘aḏ lə‘ôlām, ḥōq nāṯan wəlō’ ya‘ăḇôr. Lematy: וַיַּעֲמִידֵם (5975, „ustanawiać”); לָעַד (5703, „wieczność”); לְעוֹלָם (5769, „wiek/na wieki”); חָק (2706, „ustawa”); נָתַן (5414, „dawać”); וְלֹא (3808, „nie”); יַעֲבֽוֹר (5674, „przemijać”)."
+    },
+    {
+      "id": "orig.PSA.148.7",
+      "verseNumber": 7,
+      "text": "הַֽלְלוּ אֶת־יְהוָה מִן־הָאָרֶץ תַּנִּינִים וְכָל־תְּהֹמֽוֹת ׃ haləlû ’eṯ-YHWH min-hā’āreṣ, tannînîm wəḵol-təhômôṯ. Lematy: הַֽלְלוּ (1984, „chwalić”); אֶת (853, „(znak dopełnienia)”); יְהוָה (3068, „PAN (JHWH)”); מִן (4480, „od”); הָאָרֶץ (776, „ziemia”); תַּנִּינִים (8577, „potwór morski”); וְכָל (3605, „wszystko/cały”); תְּהֹמֽוֹת (8415, „głębina”)."
+    },
+    {
+      "id": "orig.PSA.148.8",
+      "verseNumber": 8,
+      "text": "אֵשׁ וּבָרָד שֶׁלֶג וְקִיטוֹר רוּחַ סְעָרָה עֹשָׂה דְבָרֽוֹ ׃ ’ēš ûḇārāḏ šeleg wəqîṭôr, rûaḥ sə‘ārâ ‘ōśâ ḏəḇārô. Lematy: אֵשׁ (784, „ogień”); וּבָרָד (1259, „grad”); שֶׁלֶג (7950, „śnieg”); וְקִיטוֹר (7008, „dym”); רוּחַ (7307, „duch/wiatr”); סְעָרָה (5591, „burza”); עֹשָׂה (6213, „czynić”); דְבָרֽוֹ (1697, „słowo”)."
+    },
+    {
+      "id": "orig.PSA.148.9",
+      "verseNumber": 9,
+      "text": "הֶהָרִים וְכָל־גְּבָעוֹת עֵץ פְּרִי וְכָל־אֲרָזִֽים ׃ hehārîm wəḵol-gəḇā‘ôṯ, ‘ēṣ pərî wəḵol-’ărāzîm. Lematy: הֶהָרִים (2022, „góra”); וְכָל (3605, „wszystko/cały”); גְּבָעוֹת (1389, „pagórek”); עֵץ (6086, „drzewo”); פְּרִי (6529, „owoc”); אֲרָזִֽים (730, „cedr”)."
+    },
+    {
+      "id": "orig.PSA.148.10",
+      "verseNumber": 10,
+      "text": "הַֽחַיָּה וְכָל־בְּהֵמָה רֶמֶשׂ וְצִפּוֹר כָּנָֽף ׃ haḥayyâ wəḵol-bəhēmâ, remeś wəṣippôr kānāp̄. Lematy: הַֽחַיָּה (2416, „zwierzę”); וְכָל (3605, „wszystko/cały”); בְּהֵמָה (929, „bydło”); רֶמֶשׂ (7431, „pełzający”); וְצִפּוֹר (6833, „ptak”); כָּנָֽף (3671, „skrzydło”)."
+    },
+    {
+      "id": "orig.PSA.148.11",
+      "verseNumber": 11,
+      "text": "מַלְכֵי־אֶרֶץ וְכָל־לְאֻמִּים שָׂרִים וְכָל־שֹׁפְטֵי אָֽרֶץ ׃ malḵê-’ereṣ wəḵol-lə’ummîm, śārîm wəḵol-šōp̄əṭê ’āreṣ. Lematy: מַלְכֵי (4428, „król”); אֶרֶץ (776, „ziemia”); וְכָל (3605, „wszystko/cały”); לְאֻמִּים (3816, „lud”); שָׂרִים (8269, „książę”); שֹׁפְטֵי (8199, „sędzia”); אָֽרֶץ (776, „ziemia”)."
+    },
+    {
+      "id": "orig.PSA.148.12",
+      "verseNumber": 12,
+      "text": "בַּחוּרִים וְגַם־בְּתוּלוֹת זְקֵנִים עִם־נְעָרִֽים ׃ baḥûrîm wəgam-bəṯûlôṯ, zəqēnîm ‘im-nə‘ārîm. Lematy: בַּחוּרִים (970, „młodzieniec”); וְגַם (1571, „także”); בְּתוּלוֹת (1330, „panna”); זְקֵנִים (2205, „starzec”); עִם (5973, „z”); נְעָרִֽים (5288, „młody”)."
+    },
+    {
+      "id": "orig.PSA.148.13",
+      "verseNumber": 13,
+      "text": "יְהַלְלוּ ׀ אֶת־שֵׁם יְהוָה כִּֽי־נִשְׂגָּב שְׁמוֹ לְבַדּוֹ הוֹדוֹ עַל־אֶרֶץ וְשָׁמָֽיִם ׃ yəhalləlû ’eṯ-šēm YHWH, kî-niśgāḇ šəmô ləḇaddô, hôḏô ‘al-’ereṣ wəšāmāyim. Lematy: יְהַלְלוּ (1984, „chwalić”); אֶת (853, „(znak dopełnienia)”); שֵׁם (8034, „imię”); יְהוָה (3068, „PAN (JHWH)”); כִּֽי (3588, „bo/gdy”); נִשְׂגָּב (7682, „wywyższony”); שְׁמוֹ (8034, „imię”); לְבַדּוֹ (905, „sam”); הוֹדוֹ (1935, „majestat”); עַל (5921, „na/przeciw”); אֶרֶץ (776, „ziemia”); וְשָׁמָֽיִם (8064, „niebo”)."
+    },
+    {
+      "id": "orig.PSA.148.14",
+      "verseNumber": 14,
+      "text": "וַיָּרֶם קֶרֶן ׀ לְעַמּוֹ תְּהִלָּה לְֽכָל־חֲסִידָיו לִבְנֵי יִשְׂרָאֵל עַֽם־קְרֹבוֹ הַֽלְלוּ־יָֽהּ ׃ wayyārem qeren lə‘ammô, təhillâ ləḵol-ḥăsîḏāyw, liḇnê Yiśrā’ēl ‘am-qərōḇô. haləlû-Yāh. Lematy: וַיָּרֶם (7311, „wywyższać”); קֶרֶן (7161, „róg”); לְעַמּוֹ (5971, „lud”); תְּהִלָּה (8416, „chwała”); לְֽכָל (3605, „wszystko/cały”); חֲסִידָיו (2623, „wierny”); לִבְנֵי (1121, „syn”); יִשְׂרָאֵל (3478, „Izrael”); עַֽם (5971, „lud”); קְרֹבוֹ (7138, „bliski”); הַֽלְלוּ (1984, „chwalić”); יָֽהּ (3050, „Jah”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.148.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: kosmiczny psalm pochwalny Hallelu; chwała schodzi z niebios na ziemię i obejmuje wszystko, co stworzone, aż po królów, starców i młodych. Łuk psalmu: chwalcie z niebios → aniołowie i zastępy → słońce, księżyc i gwiazdy → niebiosa niebios i wody ponad nimi → niech chwalą imię, bo rozkazał i zostały stworzone → ustanowione na wieki, ustawa nieprzemijająca → chwalcie z ziemi, potwory morskie i głębiny → ogień, grad, śnieg, dym i wiatr burzowy → góry, pagórki, drzewa i cedry → zwierzęta, bydło, pełzające i ptactwo → królowie, ludy, książęta i sędziowie → młodzieńcy, panny, starcy i młodzi → tylko Jego imię wywyższone → wywyższył róg swojego ludu, bliskiego Mu ludu. חֶסֶד nie występuje w tym psalmie; חֲסִידָיו to „Jego wierni”, nie wystąpienie rzeczownika חֶסֶד. Bo On rozkazał i zostały stworzone — powód chwały niebios jest stworzenie słowem; ustawa dana stworzeniu nie przemija. Wiatr burzowy spełniający słowo — nawet żywioł jest tu posłuszny słowu Boga, nie ślepą siłą. Lud Mu bliski — kosmiczna chwała kończy się bliskością: róg ludu wywyższony, synowie Izraela nazwani ludem bliskim Bogu. Werset drugi w źródle niesie zapis ketiw obok qere dla „Jego zastępów”; idę za qere. Karty decyzji חָק־נָתַן וְלֹא יַעֲבוֹר (werset szósty). A) „dał ustawę, która nie przeminie” (rekomenduję; podmiotem ustawa) czy B) „dał ustawę, której nie przekroczą” (podmiotem stworzenia)? Status: YELLOW. תַּנִּינִים (werset siódmy). A) „potwory morskie” (rekomenduję; obraz wielkich istot głębin) czy B) „smoki” (bardziej baśniowo)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 14; wersety Przekładu: 14 (brak nagłówka); wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.148.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm poszerza chwałę poza mój pokój: aniołowie, gwiazdy, głębiny, grad, cedry, królowie i dzieci mają chwalić imię PANA. Moja chwała dołącza do chóru stworzenia, a Bóg nazywa swój lud ludem Mu bliskim. Pytania: Czy moja chwała jest samotna, czy dołącza do stworzenia? Czy widzę Boga jako Stwórcę, który rozkazał i stało się? Czy żyję jak lud Mu bliski? Gest na dziś: Wyjdź dziś na zewnątrz, popatrz na niebo i ziemię i wypowiedz: „Chwalcie PANA z niebios i z ziemi”. Modlitwa: Chwalcie Jah! Tylko Twoje imię jest wywyższone, a Twój majestat nad ziemią i niebem. Dołącz moją chwałę do chwały całego stworzenia. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

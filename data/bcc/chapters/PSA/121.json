@@ -1,0 +1,160 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 121",
+  "chapter": 121,
+  "chapterTitle": "Księga Psalmów — Rozdział 121",
+  "expectedVerseCount": 8,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/121/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Pieśń wstępowań."
+  },
+  "pericopes": [
+    {
+      "title": "Podnoszę oczy ku górom",
+      "startVerse": 1,
+      "endVerse": 8
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.121.1",
+      "number": 1,
+      "text": "Podnoszę oczy ku górom — skąd przyjdzie mi pomoc?",
+      "sourceRefs": [
+        "orig.PSA.121.1"
+      ]
+    },
+    {
+      "id": "PSA.121.2",
+      "number": 2,
+      "text": "Moja pomoc jest od PANA, Stwórcy nieba i ziemi.",
+      "sourceRefs": [
+        "orig.PSA.121.2"
+      ]
+    },
+    {
+      "id": "PSA.121.3",
+      "number": 3,
+      "text": "Nie da zachwiać się twojej nodze; nie zdrzemnie się twój Stróż.",
+      "sourceRefs": [
+        "orig.PSA.121.3"
+      ]
+    },
+    {
+      "id": "PSA.121.4",
+      "number": 4,
+      "text": "Oto nie drzemie ani nie śpi Stróż Izraela.",
+      "sourceRefs": [
+        "orig.PSA.121.4"
+      ]
+    },
+    {
+      "id": "PSA.121.5",
+      "number": 5,
+      "text": "PAN jest twoim Stróżem, PAN twoim cieniem po twojej prawicy.",
+      "sourceRefs": [
+        "orig.PSA.121.5"
+      ]
+    },
+    {
+      "id": "PSA.121.6",
+      "number": 6,
+      "text": "Za dnia słońce cię nie porazi ani księżyc nocą.",
+      "sourceRefs": [
+        "orig.PSA.121.6"
+      ]
+    },
+    {
+      "id": "PSA.121.7",
+      "number": 7,
+      "text": "PAN będzie cię strzegł od wszelkiego zła; będzie strzegł twojej duszy.",
+      "sourceRefs": [
+        "orig.PSA.121.7"
+      ]
+    },
+    {
+      "id": "PSA.121.8",
+      "number": 8,
+      "text": "PAN będzie strzegł twojego wyjścia i wejścia od teraz aż na wieki.",
+      "sourceRefs": [
+        "orig.PSA.121.8"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.121.1",
+      "verseNumber": 1,
+      "text": "שִׁיר לַֽמַּעֲלוֹת אֶשָּׂא עֵינַי אֶל הֶהָרִים מֵאַיִן יָבֹא עֶזְרִֽי ׃ šîr lamma‘ălôṯ ’eśśā’ ‘ênay ’el hehārîm mē’ayin yāḇō’ ‘ezərî. Lematy: שִׁיר (7892, „pieśń”); לַֽמַּעֲלוֹת (4609, „wstępowanie/stopień”); אֶשָּׂא (5375, „podnieść”); עֵינַי (5869, „oko”); אֶל (413, „do/ku”); הֶהָרִים (2022, „góra”); מֵאַיִן (370, „skąd”); יָבֹא (935, „przyjść”); עֶזְרִֽי (5828, „pomoc”)."
+    },
+    {
+      "id": "orig.PSA.121.2",
+      "verseNumber": 2,
+      "text": "עֶזְרִי מֵעִם יְהוָה עֹשֵׂה שָׁמַיִם וָאָֽרֶץ ׃ ‘ezərî mē‘im YHWH ‘ōśēh šāmayim wā’āreṣ. Lematy: עֶזְרִי (5828, „pomoc”); מֵעִם (5973, „z/przy”); יְהוָה (3068, „PAN (JHWH)”); עֹשֵׂה (6213, „czynić”); שָׁמַיִם (8064, „niebo”); וָאָֽרֶץ (776, „ziemia”)."
+    },
+    {
+      "id": "orig.PSA.121.3",
+      "verseNumber": 3,
+      "text": "אַל יִתֵּן לַמּוֹט רַגְלֶךָ אַל יָנוּם שֹֽׁמְרֶֽךָ ׃ ’al yitēn lammôṭ ragəleḵā ’al yānûm šōməreḵā. Lematy: אַל (408, „nie (zakaz)”); יִתֵּן (5414, „dać”); לַמּוֹט (4132, „chwiać się”); רַגְלֶךָ (7272, „noga”); יָנוּם (5123, „drzemać”); שֹֽׁמְרֶֽךָ (8104, „strzec”)."
+    },
+    {
+      "id": "orig.PSA.121.4",
+      "verseNumber": 4,
+      "text": "הִנֵּה לֹֽא יָנוּם וְלֹא יִישָׁן שׁוֹמֵר יִשְׂרָאֵֽל ׃ hinnēh lō’ yānûm wəlō’ yîšān šômēr yiśərā’ēl. Lematy: הִנֵּה (2009, „oto”); לֹֽא (3808, „nie”); יָנוּם (5123, „drzemać”); וְלֹא (3808, „nie”); יִישָׁן (3462, „spać”); שׁוֹמֵר (8104, „strzec”); יִשְׂרָאֵֽל (3478, „Izrael”)."
+    },
+    {
+      "id": "orig.PSA.121.5",
+      "verseNumber": 5,
+      "text": "יְהוָה שֹׁמְרֶךָ יְהוָה צִלְּךָ עַל יַד יְמִינֶֽךָ ׃ YHWH šōməreḵā YHWH ṣilləḵā ‘al yaḏ yəmîneḵā. Lematy: יְהוָה (3068, „PAN (JHWH)”); שֹׁמְרֶךָ (8104, „strzec”); צִלְּךָ (6738, „cień”); עַל (5921, „na/przeciw”); יַד (3027, „ręka”); יְמִינֶֽךָ (3225, „prawica”)."
+    },
+    {
+      "id": "orig.PSA.121.6",
+      "verseNumber": 6,
+      "text": "יוֹמָם הַשֶּׁמֶשׁ לֹֽא יַכֶּכָּה וְיָרֵחַ בַּלָּֽיְלָה ׃ yômām haššemeš lō’ yakekāh wəyārēḥa ballāyəlāh. Lematy: יוֹמָם (3119, „za dnia”); הַשֶּׁמֶשׁ (8121, „słońce”); לֹֽא (3808, „nie”); יַכֶּכָּה (5221, „uderzyć”); וְיָרֵחַ (3394, „księżyc”); בַּלָּֽיְלָה (3915, „noc”)."
+    },
+    {
+      "id": "orig.PSA.121.7",
+      "verseNumber": 7,
+      "text": "יְֽהוָה יִשְׁמָרְךָ מִכָּל רָע יִשְׁמֹר אֶת נַפְשֶֽׁךָ ׃ YHWH yišəmārəḵā mikāl rā‘ yišəmōr ’eṯ napəšeḵā. Lematy: יְֽהוָה (3068, „PAN (JHWH)”); יִשְׁמָרְךָ (8104, „strzec”); מִכָּל (3605, „wszystko/cały”); רָע (7451, „zły”); יִשְׁמֹר (8104, „strzec”); אֶת (853, „(wskaźnik dopełnienia)”); נַפְשֶֽׁךָ (5315, „dusza/życie”)."
+    },
+    {
+      "id": "orig.PSA.121.8",
+      "verseNumber": 8,
+      "text": "יְֽהוָה יִשְׁמָר צֵאתְךָ וּבוֹאֶךָ מֵֽעַתָּה וְעַד עוֹלָֽם ׃ YHWH yišəmār ṣē’ṯəḵā ûḇô’eḵā mē‘atāh wə‘aḏ ‘ôlām. Lematy: יְֽהוָה (3068, „PAN (JHWH)”); יִשְׁמָר (8104, „strzec”); צֵאתְךָ (3318, „wyjść”); וּבוֹאֶךָ (935, „przyjść”); מֵֽעַתָּה (6258, „teraz”); וְעַד (5704, „aż do”); עוֹלָֽם (5769, „wiek/na wieki”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.121.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: psalm wstępowań i ufności w drodze; od drugiego wersetu głos zwraca się do wędrowca w drugiej osobie — jak błogosławieństwo na drogę. Łuk psalmu: oczy ku górom, skąd pomoc? → pomoc od PANA, Stwórcy nieba i ziemi → noga się nie zachwieje, Stróż się nie zdrzemnie → nie drzemie ani nie śpi Stróż Izraela → PAN Stróżem i cieniem po prawicy → słońce za dnia i księżyc nocą nie porazi → strzeżenie od wszelkiego zła i duszy → wyjście i wejście od teraz na wieki. שֹׁמֵר — Stróż powtarza się w psalmie wielokrotnie; strzeżenie jest tu głównym działaniem Boga wobec wędrowca. Wyjście i wejście obejmuje całą drogę życia: początek i powrót, od teraz aż na wieki. Karty decyzji שִׁיר לַמַּעֲלוֹת (nagłówek). A) „Pieśń wstępowań” (rekomenduję; spójnie z pozostałymi psalmami wstępowań, mimo przyimka לְ) czy B) „Pieśń na wstępowanie” (dosłowniej wobec przyimka)? Status: YELLOW. צִלְּךָ (werset piąty). A) „twoim cieniem” (rekomenduję; obraz osłony przed żarem) czy B) „twoją osłoną” (wyjaśniająco, traci obraz)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 8; wersety Przekładu: 8 (nagłówek bez numeru); wystąpienia חֶסֶד: 0; karty YELLOW: 2; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.121.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy podnosić oczy i przyjmować błogosławieństwo Stróża, który nie drzemie ani nie śpi. Pytania: Skąd naprawdę oczekuję pomocy? Czy powierzam PANU swoje wyjście i wejście — początek i koniec dnia? Gest na dziś: Przed wyjściem z domu wypowiedz: „PAN będzie strzegł mojego wyjścia i wejścia od teraz aż na wieki”. Modlitwa: PANIE, Stwórco nieba i ziemi, bądź moim Stróżem i cieniem po mojej prawicy. Strzeż mojej duszy, mojego wyjścia i wejścia. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

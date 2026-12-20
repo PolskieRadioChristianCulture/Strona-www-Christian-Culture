@@ -1,0 +1,225 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 79",
+  "chapter": 79,
+  "chapterTitle": "Księga Psalmów — Rozdział 79",
+  "expectedVerseCount": 13,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/79/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Psalm Asafa."
+  },
+  "pericopes": [
+    {
+      "title": "Boże, narody weszły do Twojego dziedzictwa",
+      "startVerse": 1,
+      "endVerse": 13
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.79.1",
+      "number": 1,
+      "text": "Boże, narody weszły do Twojego dziedzictwa, splugawiły Twoją świętą świątynię, Jerozolimę obróciły w ruiny.",
+      "sourceRefs": [
+        "orig.PSA.79.1"
+      ]
+    },
+    {
+      "id": "PSA.79.2",
+      "number": 2,
+      "text": "Zwłoki Twoich sług dały na pokarm ptactwu nieba, ciało Twoich wiernych — zwierzętom ziemi.",
+      "sourceRefs": [
+        "orig.PSA.79.2"
+      ]
+    },
+    {
+      "id": "PSA.79.3",
+      "number": 3,
+      "text": "Ich krew wylali jak wodę wokół Jerozolimy i nie było nikogo, kto by pogrzebał.",
+      "sourceRefs": [
+        "orig.PSA.79.3"
+      ]
+    },
+    {
+      "id": "PSA.79.4",
+      "number": 4,
+      "text": "Staliśmy się hańbą dla naszych sąsiadów, szyderstwem i drwiną dla tych, którzy są wokół nas.",
+      "sourceRefs": [
+        "orig.PSA.79.4"
+      ]
+    },
+    {
+      "id": "PSA.79.5",
+      "number": 5,
+      "text": "Jak długo, PANIE? Czy na zawsze będziesz się gniewał? Czy Twoja zazdrość będzie płonąć jak ogień?",
+      "sourceRefs": [
+        "orig.PSA.79.5"
+      ]
+    },
+    {
+      "id": "PSA.79.6",
+      "number": 6,
+      "text": "Wylej swój gniew na narody, które Cię nie znają, i na królestwa, które nie wzywały Twojego imienia.",
+      "sourceRefs": [
+        "orig.PSA.79.6"
+      ]
+    },
+    {
+      "id": "PSA.79.7",
+      "number": 7,
+      "text": "Bo pożarły Jakuba i spustoszyły jego siedzibę.",
+      "sourceRefs": [
+        "orig.PSA.79.7"
+      ]
+    },
+    {
+      "id": "PSA.79.8",
+      "number": 8,
+      "text": "Nie pamiętaj nam win przodków; niech szybko wyjdą nam naprzeciw Twoje miłosierdzia, bo bardzo podupadliśmy.",
+      "sourceRefs": [
+        "orig.PSA.79.8"
+      ]
+    },
+    {
+      "id": "PSA.79.9",
+      "number": 9,
+      "text": "Pomóż nam, Boże naszego zbawienia, ze względu na chwałę Twojego imienia; wybaw nas i dokonaj przebłagania za nasze grzechy ze względu na Twoje imię.",
+      "sourceRefs": [
+        "orig.PSA.79.9"
+      ]
+    },
+    {
+      "id": "PSA.79.10",
+      "number": 10,
+      "text": "Dlaczego narody mają mówić: „Gdzie jest ich Bóg?” Niech wśród narodów, na naszych oczach, stanie się znana pomsta za wylaną krew Twoich sług.",
+      "sourceRefs": [
+        "orig.PSA.79.10"
+      ]
+    },
+    {
+      "id": "PSA.79.11",
+      "number": 11,
+      "text": "Niech jęk więźnia przyjdzie przed Twoje oblicze; według wielkości Twojego ramienia zachowaj przy życiu skazanych na śmierć.",
+      "sourceRefs": [
+        "orig.PSA.79.11"
+      ]
+    },
+    {
+      "id": "PSA.79.12",
+      "number": 12,
+      "text": "I oddaj naszym sąsiadom siedmiokrotnie w ich łono zniewagę, którą Ci urągali, Panie.",
+      "sourceRefs": [
+        "orig.PSA.79.12"
+      ]
+    },
+    {
+      "id": "PSA.79.13",
+      "number": 13,
+      "text": "My zaś, Twój lud i owce Twojego pastwiska, będziemy Ci dziękować na wieki; z pokolenia na pokolenie będziemy opowiadać Twoją chwałę.",
+      "sourceRefs": [
+        "orig.PSA.79.13"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.79.1",
+      "verseNumber": 1,
+      "text": "מִזְמוֹר לְאָסָף אֱלֹהִים בָּאוּ גוֹיִם בְּנַחֲלָתֶךָ טִמְּאוּ אֶת הֵיכַל קָדְשֶׁךָ שָׂמוּ אֶת יְרוּשָׁלִַם לְעִיִּים mizmôr lə’Āsāp̄. ’Ĕlōhîm, bā’û gôyim bənəḥălāṯeḵā; ṭimmə’û ’eṯ hêḵal qāḏəšeḵā; śāmû ’eṯ Yərûšālaim lə‘iyyîm. Lematy: מִזְמוֹר (4210, „psalm”), אָסָף (623, Asaf), אֱלֹהִים (430, „Boże”), בָּאוּ (935, „weszły”), גוֹיִם (1471, „narody”), נַחֲלָתֶךָ (5159, „Twoje dziedzictwo”), טִמְּאוּ (2930, piel: „splugawiły”), הֵיכַל (1964, „świątynia, pałac”), קָדְשֶׁךָ (6944, „Twoja świętość” — „Twoją świętą świątynię”), שָׂמוּ (7760, „uczyniły, obróciły”), עִיִּים (5856, „ruiny, kupy gruzu”)."
+    },
+    {
+      "id": "orig.PSA.79.2",
+      "verseNumber": 2,
+      "text": "נָתְנוּ אֶת נִבְלַת עֲבָדֶיךָ מַאֲכָל לְעוֹף הַשָּׁמָיִם בְּשַׂר חֲסִידֶיךָ לְחַיְתוֹ אָרֶץ nāṯənû ’eṯ niḇlaṯ ‘ăḇāḏeyḵā ma’ăḵāl lə‘ôp̄ haššāmayim; bəśar ḥăsîḏeyḵā ləḥayṯô ’āreṣ. Lematy: נָתְנוּ (5414, „dały, wydały”), נִבְלַת (5038, „zwłoki”), עֲבָדֶיךָ (5650, „Twoi słudzy”), מַאֲכָל (3978, „pokarm”), עוֹף (5775, „ptactwo”), בְּשַׂר (1320, „ciało”), חֲסִידֶיךָ (2623, „Twoi wierni” — karta decyzji pierwsza), חַיְתוֹ אָרֶץ (2416 i 776, „zwierzęta ziemi”)."
+    },
+    {
+      "id": "orig.PSA.79.3",
+      "verseNumber": 3,
+      "text": "שָׁפְכוּ דָמָם כַּמַּיִם סְבִיבוֹת יְרוּשָׁלִָם וְאֵין קוֹבֵר šāp̄əḵû ḏāmām kammayim səḇîḇôṯ Yərûšālāim, wə’ên qôḇēr. Lematy: שָׁפְכוּ (8210, „wylali”), דָמָם (1818, „ich krew”), כַּמַּיִם (4325, „jak wodę”), סְבִיבוֹת (5439, „wokół”), אֵין (369, „nie ma”), קוֹבֵר (6912, imiesłów: „grzebiący”)."
+    },
+    {
+      "id": "orig.PSA.79.4",
+      "verseNumber": 4,
+      "text": "הָיִינוּ חֶרְפָּה לִשְׁכֵנֵינוּ לַעַג וָקֶלֶס לִסְבִיבוֹתֵינוּ hāyînû ḥerpâ lišḵēnênû, la‘aḡ wāqeles lisəḇîḇôṯênû. Lematy: הָיִינוּ (1961, „staliśmy się”), חֶרְפָּה (2781, „hańba, zniewaga”), שְׁכֵנֵינוּ (7934, „nasi sąsiedzi”), לַעַג (3933, „szyderstwo”), קֶלֶס (7047, „drwina”)."
+    },
+    {
+      "id": "orig.PSA.79.5",
+      "verseNumber": 5,
+      "text": "עַד מָה יְהוָה תֶּאֱנַף לָנֶצַח תִּבְעַר כְּמוֹ אֵשׁ קִנְאָתֶךָ ‘aḏ mâ, YHWH, te’ĕnap̄ lāneṣaḥ? tiḇ‘ar kəmô ’ēš qin’āṯeḵā? Lematy: עַד מָה (5704 i 4100, „jak długo”), יְהוָה (3068, PAN), תֶּאֱנַף (599, „będziesz się gniewał”), לָנֶצַח (5331, „na zawsze”), תִּבְעַר (1197, „będzie płonąć”), אֵשׁ (784, „ogień”), קִנְאָתֶךָ (7068, „Twoja zazdrość”)."
+    },
+    {
+      "id": "orig.PSA.79.6",
+      "verseNumber": 6,
+      "text": "שְׁפֹךְ חֲמָתְךָ אֶל הַגּוֹיִם אֲשֶׁר לֹא יְדָעוּךָ וְעַל מַמְלָכוֹת אֲשֶׁר בְּשִׁמְךָ לֹא קָרָאוּ šəp̄ōḵ ḥămāṯəḵā ’el haggôyim ’ăšer lō’ yəḏā‘ûḵā, wə‘al mamlāḵôṯ ’ăšer bəšiməḵā lō’ qārā’û. Lematy: שְׁפֹךְ (8210, rozkaznik: „wylej” — ten sam czasownik, co „wylali krew” w wersecie trzecim), חֲמָתְךָ (2534, „Twój gniew”), יְדָעוּךָ (3045, „poznały Cię”), מַמְלָכוֹת (4467, „królestwa”), בְּשִׁמְךָ (8034, „Twojego imienia”), קָרָאוּ (7121, „wzywały”)."
+    },
+    {
+      "id": "orig.PSA.79.7",
+      "verseNumber": 7,
+      "text": "כִּי אָכַל אֶת יַעֲקֹב וְאֶת נָוֵהוּ הֵשַׁמּוּ kî ’āḵal ’eṯ Ya‘ăqōḇ, wə’eṯ nāwēhû hēšammû. Lematy: אָכַל (398, „pożarł” — liczba pojedyncza), יַעֲקֹב (3290, Jakub), נָוֵהוּ (5116, „jego siedziba, pastwisko”), הֵשַׁמּוּ (8074, hifil: „spustoszyli” — liczba mnoga; karta decyzji druga)."
+    },
+    {
+      "id": "orig.PSA.79.8",
+      "verseNumber": 8,
+      "text": "אַל תִּזְכָּר לָנוּ עֲוֺנֹת רִאשֹׁנִים מַהֵר יְקַדְּמוּנוּ רַחֲמֶיךָ כִּי דַלּוֹנוּ מְאֹד ’al tizkār lānû ‘ăwōnôṯ ri’šōnîm; mahēr yəqaddəmûnû raḥămeyḵā, kî ḏallônû mə’ōḏ. Lematy: אַל תִּזְכָּר (408 i 2142, „nie pamiętaj”), עֲוֺנֹת (5771, „winy”), רִאשֹׁנִים (7223, „dawni, pierwsi” — karta decyzji trzecia), מַהֵר (4118, piel, rozkaznik: „pośpiesz się” — w przekładzie „szybko”), יְקַדְּמוּנוּ (6923, piel: „wyjdą nam naprzeciw”), רַחֲמֶיךָ (7356, „Twoje miłosierdzia”), דַלּוֹנוּ (1809, „podupadliśmy, jesteśmy słabi”), מְאֹד (3966, „bardzo”)."
+    },
+    {
+      "id": "orig.PSA.79.9",
+      "verseNumber": 9,
+      "text": "עָזְרֵנוּ אֱלֹהֵי יִשְׁעֵנוּ עַל דְּבַר כְּבוֹד שְׁמֶךָ וְהַצִּילֵנוּ וְכַפֵּר עַל חַטֹּאתֵינוּ לְמַעַן שְׁמֶךָ ‘āzərēnû, ’Ĕlōhê yiš‘ēnû, ‘al dəḇar kəḇôḏ šəmeḵā; wəhaṣṣîlēnû wəḵappēr ‘al ḥaṭṭō’ṯênû ləma‘an šəmeḵā. Lematy: עָזְרֵנוּ (5826, „pomóż nam”), אֱלֹהֵי יִשְׁעֵנוּ (430 i 3468, „Boże naszego zbawienia”), עַל דְּבַר (1697, „ze względu na, z powodu”), כְּבוֹד שְׁמֶךָ (3519 i 8034, „chwała Twojego imienia”), הַצִּילֵנוּ (5337, hifil: „wybaw nas”), כַפֵּר עַל (3722, piel: „dokonaj przebłagania za” — karta decyzji czwarta), חַטֹּאתֵינוּ (2403, „nasze grzechy”), לְמַעַן שְׁמֶךָ (4616, „ze względu na Twoje imię”)."
+    },
+    {
+      "id": "orig.PSA.79.10",
+      "verseNumber": 10,
+      "text": "לָמָּה יֹאמְרוּ הַגּוֹיִם אַיֵּה אֱלֹהֵיהֶם יִוָּדַע בַּגּוֹיִם לְעֵינֵינוּ נִקְמַת דַּם עֲבָדֶיךָ הַשָּׁפוּךְ lāmmâ yō’mərû haggôyim: ’ayyê ’Ĕlōhêhem? yiwwāḏa‘ baggôyim lə‘ênênû niqmaṯ dam ‘ăḇāḏeyḵā haššāp̄ûḵ. Lematy: לָמָּה (4100, „dlaczego”), יֹאמְרוּ (559, „mają mówić”), אַיֵּה (346, „gdzie jest”), יִוָּדַע (3045, nifal, forma życzeniowa: „niech stanie się znana”), לְעֵינֵינוּ (5869, „na naszych oczach”), נִקְמַת (5360, „pomsta za”), דַּם עֲבָדֶיךָ (1818 i 5650, „krew Twoich sług”), הַשָּׁפוּךְ (8210, „wylana”). Uwaga tekstualna: plik źródłowy zapisuje w tym miejscu zarówno formę pisaną (ב/גיים), jak i czytaną (בַּגּוֹיִם, „wśród narodów”); przekład idzie za formą czytaną, bez dopisywania wariantu."
+    },
+    {
+      "id": "orig.PSA.79.11",
+      "verseNumber": 11,
+      "text": "תָּבוֹא לְפָנֶיךָ אֶנְקַת אָסִיר כְּגֹדֶל זְרוֹעֲךָ הוֹתֵר בְּנֵי תְמוּתָה tāḇô’ ləp̄āneyḵā ’enqaṯ ’āsîr; kəḡōḏel zərô‘ăḵā hôṯēr bənê ṯəmûṯâ. Lematy: תָּבוֹא (935, forma życzeniowa: „niech przyjdzie”), לְפָנֶיךָ (6440, „przed Twoje oblicze”), אֶנְקַת (603, „jęk”), אָסִיר (616, „więzień”), כְּגֹדֶל (1433, „według wielkości”), זְרוֹעֲךָ (2220, „Twoje ramię”), הוֹתֵר (3498, hifil, rozkaznik: „zachowaj, pozostaw przy życiu”), בְּנֵי תְמוּתָה (1121 i 8546, dosłownie „synowie śmierci” — „skazani na śmierć”)."
+    },
+    {
+      "id": "orig.PSA.79.12",
+      "verseNumber": 12,
+      "text": "וְהָשֵׁב לִשְׁכֵנֵינוּ שִׁבְעָתַיִם אֶל חֵיקָם חֶרְפָּתָם אֲשֶׁר חֵרְפוּךָ אֲדֹנָי wəhāšēḇ lišḵēnênû šiḇ‘āṯayim ’el ḥêqām ḥerpāṯām ’ăšer ḥērəp̄ûḵā, ’Ăḏōnāy. Lematy: הָשֵׁב (7725, hifil, rozkaznik: „oddaj, zwróć”), שִׁבְעָתַיִם (7659, „siedmiokrotnie”), חֵיקָם (2436, „ich łono”), חֶרְפָּתָם (2781, „ich zniewaga” — to samo słowo, co „hańba” w wersecie czwartym), חֵרְפוּךָ (2778, piel: „urągali Ci”), אֲדֹנָי (136, „Panie”)."
+    },
+    {
+      "id": "orig.PSA.79.13",
+      "verseNumber": 13,
+      "text": "וַאֲנַחְנוּ עַמְּךָ וְצֹאן מַרְעִיתֶךָ נוֹדֶה לְּךָ לְעוֹלָם לְדֹר וָדֹר נְסַפֵּר תְּהִלָּתֶךָ wa’ănəḥnû ‘amməḵā wəṣō’n mar‘îṯeḵā nôḏeh ləḵā lə‘ôlām; ləḏōr wāḏōr nəsappēr təhillāṯeḵā. Lematy: וַאֲנַחְנוּ (587, „my zaś” — zwrot psalmu), עַמְּךָ (5971, „Twój lud”), צֹאן מַרְעִיתֶךָ (6629 i 4830, „owce Twojego pastwiska”), נוֹדֶה לְּךָ (3034, hifil: „będziemy Ci dziękować, wysławiać Cię”), לְעוֹלָם (5769, „na wieki”), לְדֹר וָדֹר (1755, „z pokolenia na pokolenie”), נְסַפֵּר (5608, piel: „będziemy opowiadać”), תְּהִלָּתֶךָ (8416, „Twoja chwała”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.79.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: lament wspólnoty po katastrofie: świątynia splugawiona, Jerozolima w ruinach, zabici niepogrzebani. Psalm nie opisuje bitwy, lecz hańbę po niej — sąsiedzi szydzą, a narody pytają: „Gdzie jest ich Bóg?”. Łuk psalmu: zniszczenie i hańba (wersety pierwszy–czwarty) → „jak długo?” i prośba o gniew na narody (wersety piąty–siódmy) → wyznanie i prośba o przebaczenie ze względu na imię PANA (wersety ósmy–dziewiąty) → jęk więźnia i oddanie zniewagi (wersety dziesiąty–dwunasty) → ślub dziękczynienia na wieki (werset trzynasty). שָׁפַךְ — „wylać”: krew wylana jak woda (werset trzeci), prośba „wylej swój gniew” (werset szósty) i „wylana krew” (werset dziesiąty). To samo słowo wiąże zbrodnię z odpowiedzią, o którą prosi wspólnota. W Przekładzie zachowuję „wylali / wylej / wylana”. חֶרְפָּה — „hańba, zniewaga”: wspólnota stała się hańbą dla sąsiadów (werset czwarty), a w wersecie dwunastym prosi, by zniewaga wróciła siedmiokrotnie do tych, którzy urągali PANU. Obraz „w ich łono” zachowuję dosłownie. „Ze względu na Twoje imię” powtarza się w wersecie dziewiątym dwukrotnie: ratunek nie opiera się na zasłudze wspólnoty, lecz na chwale imienia Bożego wobec narodów. Nic nie dopisuję; neutralność doktrynalna zachowana. קִנְאָה — „zazdrość” PANA płonąca jak ogień (werset piąty): nie łagodzę obrazu; pytanie brzmi, czy ogień będzie płonął na zawsze. בְּנֵי תְמוּתָה — dosłownie „synowie śmierci”: ludzie już przeznaczeni na śmierć, których tylko wielkie ramię PANA może zachować przy życiu. W Przekładzie „skazani na śmierć”, dosłowność pokazuję tutaj. „My zaś” (werset trzynasty) — zwrot jak w psalmach lamentu: okoliczności się nie zmieniły, lecz wspólnota ślubuje dziękczynienie „na wieki” i opowiadanie chwały z pokolenia na pokolenie. Obraz owiec pastwiska łączy ten psalm z następnym, w którym Bóg jest Pasterzem Izraela. Wierność relacyjna: „Twoje dziedzictwo”, „Twoi słudzy”, „Twój lud”, „owce Twojego pastwiska” — osobowe sufiksy zachowane wszędzie. Karty decyzji Prezesa (YELLOW) חֲסִידֶיךָ (werset drugi). A) „ciało Twoich wiernych” (rekomenduję; słowo pokrewne חֶסֶד — ludzie wierni przymierzu, oddani PANU) czy B) „ciało Twoich świętych” (utrwalone w tradycji, lecz przesuwa sens ku świętości zamiast wierności)? Status: YELLOW. אָכַל / הֵשַׁמּוּ (werset siódmy). Podmiot zmienia liczbę: „pożarł” (liczba pojedyncza) i „spustoszyli” (liczba mnoga). A) „Bo pożarły Jakuba i spustoszyły jego siedzibę” (rekomenduję; po polsku podmiotem są narody i królestwa z wersetu szóstego, zmiana liczby odnotowana w warstwie Oryginału) czy B) zachować liczbę pojedynczą: „Bo pożarł Jakuba…” (wierniej formie, lecz po polsku niejasne, kto pożarł)? Status: YELLOW. עֲוֺנֹת רִאשֹׁנִים (werset ósmy). A) „Nie pamiętaj nam win przodków” (rekomenduję; „dawni” odnosi się do pokoleń, wspólnota wyznaje winę dziedziczoną) czy B) „Nie pamiętaj nam dawnych win” (bliższe dosłowności, bez rozstrzygania, czyje to winy)? Status: YELLOW. כַפֵּר עַל חַטֹּאתֵינוּ (werset dziewiąty). A) „dokonaj przebłagania za nasze grzechy” (rekomenduję; zachowuje kultowy sens czasownika כפר — zakrycie i przebłaganie) czy B) „przebacz nasze grzechy” (prostsze i cieplejsze, lecz gubi obraz przebłagania)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.79.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy modlitwy wspólnoty, która nie ukrywa ani ruin, ani własnej winy. Prosi o ratunek nie dlatego, że jest bez winy, lecz ze względu na imię PANA — i kończy się ślubem dziękczynienia, zanim cokolwiek się zmieniło. Pytania: Czy potrafię w modlitwie nazwać ruinę po imieniu, zamiast ją omijać? Czy proszę o przebaczenie ze względu na imię PANA, a nie na własną zasługę? Czyje jęki powinienem dziś zanieść przed Jego oblicze? Gest na dziś: przeczytaj ten psalm na głos jako modlitwę za wspólnotę, która cierpi i jest wyszydzana — cały, aż do ślubu dziękczynienia. Modlitwa: Boże naszego zbawienia, pomóż nam ze względu na chwałę Twojego imienia. Nie pamiętaj nam win; niech Twoje miłosierdzia wyjdą nam naprzeciw. My zaś, Twój lud i owce Twojego pastwiska, będziemy Ci dziękować na wieki. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

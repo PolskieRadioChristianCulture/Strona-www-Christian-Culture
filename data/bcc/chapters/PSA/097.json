@@ -1,0 +1,209 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 97",
+  "chapter": 97,
+  "chapterTitle": "Księga Psalmów — Rozdział 97",
+  "expectedVerseCount": 12,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/97/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "PAN króluje, niech weseli się ziemia",
+      "startVerse": 1,
+      "endVerse": 12
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.97.1",
+      "number": 1,
+      "text": "PAN króluje, niech weseli się ziemia, niech radują się liczne wyspy.",
+      "sourceRefs": [
+        "orig.PSA.97.1"
+      ]
+    },
+    {
+      "id": "PSA.97.2",
+      "number": 2,
+      "text": "Obłok i ciemność wokół Niego; sprawiedliwość i sąd podstawą Jego tronu.",
+      "sourceRefs": [
+        "orig.PSA.97.2"
+      ]
+    },
+    {
+      "id": "PSA.97.3",
+      "number": 3,
+      "text": "Ogień idzie przed Jego obliczem i pochłania wokół Jego przeciwników.",
+      "sourceRefs": [
+        "orig.PSA.97.3"
+      ]
+    },
+    {
+      "id": "PSA.97.4",
+      "number": 4,
+      "text": "Jego błyskawice oświeciły świat; zobaczyła ziemia i zadrżała.",
+      "sourceRefs": [
+        "orig.PSA.97.4"
+      ]
+    },
+    {
+      "id": "PSA.97.5",
+      "number": 5,
+      "text": "Góry jak wosk stopniały przed obliczem PANA, przed obliczem Pana całej ziemi.",
+      "sourceRefs": [
+        "orig.PSA.97.5"
+      ]
+    },
+    {
+      "id": "PSA.97.6",
+      "number": 6,
+      "text": "Niebiosa ogłosiły Jego sprawiedliwość, a wszystkie ludy zobaczyły Jego chwałę.",
+      "sourceRefs": [
+        "orig.PSA.97.6"
+      ]
+    },
+    {
+      "id": "PSA.97.7",
+      "number": 7,
+      "text": "Zawstydzą się wszyscy czciciele posągów, którzy chlubią się nicościami; kłaniajcie się Mu, wszyscy bogowie.",
+      "sourceRefs": [
+        "orig.PSA.97.7"
+      ]
+    },
+    {
+      "id": "PSA.97.8",
+      "number": 8,
+      "text": "Usłyszał Syjon i uradował się, a córki Judy rozweseliły się z powodu Twoich sądów, PANIE.",
+      "sourceRefs": [
+        "orig.PSA.97.8"
+      ]
+    },
+    {
+      "id": "PSA.97.9",
+      "number": 9,
+      "text": "Bo Ty, PANIE, jesteś Najwyższy nad całą ziemią, bardzo wywyższony nad wszystkich bogów.",
+      "sourceRefs": [
+        "orig.PSA.97.9"
+      ]
+    },
+    {
+      "id": "PSA.97.10",
+      "number": 10,
+      "text": "Miłujący PANA, nienawidźcie zła! On strzeże dusz swoich wiernych, z ręki bezbożnych ich ratuje.",
+      "sourceRefs": [
+        "orig.PSA.97.10"
+      ]
+    },
+    {
+      "id": "PSA.97.11",
+      "number": 11,
+      "text": "Światło jest zasiane dla sprawiedliwego, a radość dla prawych sercem.",
+      "sourceRefs": [
+        "orig.PSA.97.11"
+      ]
+    },
+    {
+      "id": "PSA.97.12",
+      "number": 12,
+      "text": "Radujcie się, sprawiedliwi, w PANU i dziękujcie Jego świętemu imieniu.",
+      "sourceRefs": [
+        "orig.PSA.97.12"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.97.1",
+      "verseNumber": 1,
+      "text": "יְהוָה מָלָךְ תָּגֵל הָאָרֶץ יִשְׂמְחוּ אִיִּים רַבִּים YHWH mālak, tāgēl hā’āreṣ, yiśmәḥû ’iyyîm rabbîm. Lematy: יְהוָה (3068, „PAN (JHWH)”); מָלָךְ (4427); תָּגֵל (1523); הָאָרֶץ (776, „ziemia”); יִשְׂמְחוּ (8055, „radować się”); אִיִּים (339); רַבִּים (7227)."
+    },
+    {
+      "id": "orig.PSA.97.2",
+      "verseNumber": 2,
+      "text": "עָנָן וַעֲרָפֶל סְבִיבָיו צֶדֶק וּמִשְׁפָּט מְכוֹן כִּסְאוֹ ‘ānān wa‘ărāp̄el səḇîḇāyw; ṣeḏeq ûmišpāṭ məḵôn kis’ô. Lematy: עָנָן (6051); וַעֲרָפֶל (6205); סְבִיבָיו (5439); צֶדֶק (6664, „sprawiedliwość”); וּמִשְׁפָּט (4941, „sąd”); מְכוֹן (4349); כִּסְאוֹ (3678)."
+    },
+    {
+      "id": "orig.PSA.97.3",
+      "verseNumber": 3,
+      "text": "אֵשׁ לְפָנָיו תֵּלֵךְ וּתְלַהֵט סָבִיב צָרָיו ’ēš ləp̄ānāyw tēlēḵ, ûṯəlahēṭ sāḇîḇ ṣārāyw. Lematy: אֵשׁ (784); לְפָנָיו (6440, „oblicze”); תֵּלֵךְ (3212); וּתְלַהֵט (3857); סָבִיב (5439); צָרָיו (6862)."
+    },
+    {
+      "id": "orig.PSA.97.4",
+      "verseNumber": 4,
+      "text": "הֵאִירוּ בְרָקָיו תֵּבֵל רָאֲתָה וַתָּחֵל הָאָרֶץ hē’îrû ḇərāqāyw tēḇēl; rā’ăṯâ wattāḥēl hā’āreṣ. Lematy: הֵאִירוּ (215); בְרָקָיו (1300); תֵּבֵל (8398, „świat”); רָאֲתָה (7200, „widzieć”); וַתָּחֵל (2342); הָאָרֶץ (776, „ziemia”)."
+    },
+    {
+      "id": "orig.PSA.97.5",
+      "verseNumber": 5,
+      "text": "הָרִים כַּדּוֹנַג נָמַסּוּ מִלִּפְנֵי יְהוָה מִלִּפְנֵי אֲדוֹן כָּל־ הָאָרֶץ hārîm kaddônag nāmassû millip̄nê YHWH, millip̄nê ’ăḏôn kol-hā’āreṣ. Lematy: הָרִים (2022, „góra”); כַּדּוֹנַג (1749); נָמַסּוּ (4549); מִלִּפְנֵי (6440, „oblicze”); יְהוָה (3068, „PAN (JHWH)”); מִלִּפְנֵי (6440, „oblicze”); אֲדוֹן (113); כָּל (3605, „wszystko/cały”); הָאָרֶץ (776, „ziemia”)."
+    },
+    {
+      "id": "orig.PSA.97.6",
+      "verseNumber": 6,
+      "text": "הִגִּידוּ הַשָּׁמַיִם צִדְקוֹ וְרָאוּ כָל־ הָעַמִּים כְּבוֹדוֹ higgîḏû haššāmayim ṣiḏqô, wərā’û ḵol-hā‘ammîm kəḇôḏô. Lematy: הִגִּידוּ (5046); הַשָּׁמַיִם (8064, „niebo”); צִדְקוֹ (6664, „sprawiedliwość”); וְרָאוּ (7200, „widzieć”); כָל (3605, „wszystko/cały”); הָעַמִּים (5971, „lud”); כְּבוֹדוֹ (3519, „chwała”)."
+    },
+    {
+      "id": "orig.PSA.97.7",
+      "verseNumber": 7,
+      "text": "יֵבֹשׁוּ כָּל־ עֹבְדֵי פֶסֶל הַמִּתְהַלְלִים בָּאֱלִילִים הִשְׁתַּחֲווּ־ לוֹ כָּל־ אֱלֹהִים yēḇōšû kol-‘ōḇəḏê p̄esel, hammiṯhalləlîm bā’ĕlîlîm; hištaḥăwû-lô kol-’ĕlōhîm. Lematy: יֵבֹשׁוּ (954); כָּל (3605, „wszystko/cały”); עֹבְדֵי (5647); פֶסֶל (6459); הַמִּתְהַלְלִים (1984); בָּאֱלִילִים (457); הִשְׁתַּחֲווּ (7812, „kłaniać się”); כָּל (3605, „wszystko/cały”); אֱלֹהִים (430, „Bóg”)."
+    },
+    {
+      "id": "orig.PSA.97.8",
+      "verseNumber": 8,
+      "text": "שָׁמְעָה וַתִּשְׂמַח צִיּוֹן וַתָּגֵלְנָה בְּנוֹת יְהוּדָה לְמַעַן מִשְׁפָּטֶיךָ יְהוָה šāmə‘â wattîśmaḥ Ṣiyyôn, wattāgēlnâ bənôṯ Yəhûḏâ, ləma‘an mišpāṭeyḵā YHWH. Lematy: שָׁמְעָה (8085, „słuchać”); וַתִּשְׂמַח (8055, „radować się”); צִיּוֹן (6726); וַתָּגֵלְנָה (1523); בְּנוֹת (1323); יְהוּדָה (3063); לְמַעַן (4616); מִשְׁפָּטֶיךָ (4941, „sąd”); יְהוָה (3068, „PAN (JHWH)”)."
+    },
+    {
+      "id": "orig.PSA.97.9",
+      "verseNumber": 9,
+      "text": "כִּי־ אַתָּה יְהוָה עֶלְיוֹן עַל־ כָּל־ הָאָרֶץ מְאֹד נַעֲלֵיתָ עַל־ כָּל־ אֱלֹהִים kî-’attâ YHWH ‘elyôn ‘al-kol-hā’āreṣ, mə’ōḏ na‘ălêṯā ‘al-kol-’ĕlōhîm. Lematy: כִּי (3588, „bo/gdy”); אַתָּה (859); יְהוָה (3068, „PAN (JHWH)”); עֶלְיוֹן (5945); עַל (5921, „na/przeciw”); כָּל (3605, „wszystko/cały”); הָאָרֶץ (776, „ziemia”); מְאֹד (3966); נַעֲלֵיתָ (5927); עַל (5921, „na/przeciw”); כָּל (3605, „wszystko/cały”); אֱלֹהִים (430, „Bóg”)."
+    },
+    {
+      "id": "orig.PSA.97.10",
+      "verseNumber": 10,
+      "text": "אֹהֲבֵי יְהוָה שִׂנְאוּ רָע שֹׁמֵר נַפְשׁוֹת חֲסִידָיו מִיַּד רְשָׁעִים יַצִּילֵם ’ōhăḇê YHWH śin’û rā‘; šōmēr nap̄šôṯ ḥăsîḏāyw, miyyaḏ rəšā‘îm yaṣṣîlēm. Lematy: אֹהֲבֵי (157); יְהוָה (3068, „PAN (JHWH)”); שִׂנְאוּ (8130); רָע (7451, „zło”); שֹׁמֵר (8104); נַפְשׁוֹת (5315, „dusza”); חֲסִידָיו (2623); מִיַּד (3027, „ręka”); רְשָׁעִים (7563, „bezbożny”); יַצִּילֵם (5337)."
+    },
+    {
+      "id": "orig.PSA.97.11",
+      "verseNumber": 11,
+      "text": "אוֹר זָרֻעַ לַצַּדִּיק וּלְיִשְׁרֵי־ לֵב שִׂמְחָה ’ôr zārûa‘ laṣṣaddîq, ûləyišrê-lēḇ śimḥâ. Lematy: אוֹר (216); זָרֻעַ (2232); לַצַּדִּיק (6662, „sprawiedliwy”); וּלְיִשְׁרֵי (3477); לֵב (3820, „serce”); שִׂמְחָה (8057)."
+    },
+    {
+      "id": "orig.PSA.97.12",
+      "verseNumber": 12,
+      "text": "שִׂמְחוּ צַדִּיקִים בַּיהוָה וְהוֹדוּ לְזֵכֶר קָדְשׁוֹ śimḥû ṣaddîqîm baYHWH, wəhôḏû ləzēḵer qoḏšô. Lematy: שִׂמְחוּ (8055, „radować się”); צַדִּיקִים (6662, „sprawiedliwy”); בַּיהוָה (3068, „PAN (JHWH)”); וְהוֹדוּ (3034, „dziękować”); לְזֵכֶר (2143); קָדְשׁוֹ (6944, „świętość”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.97.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: hymn o królowaniu PANA w teofanii: obłok, ogień, błyskawice i topniejące góry. Łuk psalmu: PAN króluje, ziemia się weseli → sprawiedliwość podstawą tronu → ogień i błyskawice → góry jak wosk → niebiosa ogłaszają sprawiedliwość → zawstydzeni czciciele posągów → Syjon raduje się z sądów → Najwyższy nad bogami → miłujący PANA nienawidzą zła → światło zasiane sprawiedliwemu → radość i dziękczynienie. חֲסִידָיו („Jego wierni”) pochodzi od tego samego rdzenia co חֶסֶד, lecz nie jest wystąpieniem rzeczownika חֶסֶד; karty obowiązkowej nie wymaga, odnotowane dla przejrzystości. Światło zasiane: radość sprawiedliwego rośnie jak siew, nie spada jak przypadek. Karty decyzji אִיִּים רַבִּים (werset pierwszy). A) „liczne wyspy” (rekomenduję; obraz dalekich wybrzeży) czy B) „liczne krainy nadmorskie” (szerzej geograficznie)? Status: YELLOW. חֲסִידָיו (werset dziesiąty). A) „swoich wiernych” (rekomenduję; osoby związane wierną miłością) czy B) „swoich świętych” (bardziej uroczyście, lecz mniej relacyjnie)? Status: YELLOW. לְזֵכֶר קָדְשׁוֹ (werset dwunasty). A) „Jego świętemu imieniu” (rekomenduję; pamięć o świętości wyrażona imieniem) czy B) „pamięci Jego świętości” (dosłowniej)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 12; wersety Przekładu: 12; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.97.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm łączy grozę i radość: ten sam PAN, przed którym topnieją góry, zasiewa światło dla prawych sercem. Pytania: Czy miłość do PANA widać w mojej nienawiści do zła? Czy czekam na światło zasiane, choć jeszcze go nie widzę? Gest na dziś: odrzuć jedno zło konkretnie i podziękuj za jedno światło, które Bóg już zasiał. Modlitwa: PANIE, Najwyższy nad całą ziemią, strzeż mojej duszy i ratuj mnie z ręki zła. Raduję się w Tobie i dziękuję Twojemu świętemu imieniu. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

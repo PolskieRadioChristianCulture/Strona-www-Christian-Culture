@@ -1,0 +1,290 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 132",
+  "chapter": 132,
+  "chapterTitle": "Księga Psalmów — Rozdział 132",
+  "expectedVerseCount": 18,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/132/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Pieśń wstępowań."
+  },
+  "pericopes": [
+    {
+      "title": "Pamiętaj, PANIE, Dawidowi",
+      "startVerse": 1,
+      "endVerse": 18
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.132.1",
+      "number": 1,
+      "text": "Pamiętaj, PANIE, Dawidowi całą jego udrękę,",
+      "sourceRefs": [
+        "orig.PSA.132.1"
+      ]
+    },
+    {
+      "id": "PSA.132.2",
+      "number": 2,
+      "text": "jak przysiągł PANU, ślubował Mocnemu Jakuba:",
+      "sourceRefs": [
+        "orig.PSA.132.2"
+      ]
+    },
+    {
+      "id": "PSA.132.3",
+      "number": 3,
+      "text": "„Nie wejdę do namiotu mojego domu, nie wstąpię na posłanie mojego łoża;",
+      "sourceRefs": [
+        "orig.PSA.132.3"
+      ]
+    },
+    {
+      "id": "PSA.132.4",
+      "number": 4,
+      "text": "nie dam snu moim oczom ani drzemki moim powiekom,",
+      "sourceRefs": [
+        "orig.PSA.132.4"
+      ]
+    },
+    {
+      "id": "PSA.132.5",
+      "number": 5,
+      "text": "aż znajdę miejsce PANU, mieszkania Mocnemu Jakuba”.",
+      "sourceRefs": [
+        "orig.PSA.132.5"
+      ]
+    },
+    {
+      "id": "PSA.132.6",
+      "number": 6,
+      "text": "Oto usłyszeliśmy o niej w Efrata, znaleźliśmy ją na polach Jaaru.",
+      "sourceRefs": [
+        "orig.PSA.132.6"
+      ]
+    },
+    {
+      "id": "PSA.132.7",
+      "number": 7,
+      "text": "Wejdźmy do Jego mieszkań, pokłońmy się u podnóżka Jego stóp.",
+      "sourceRefs": [
+        "orig.PSA.132.7"
+      ]
+    },
+    {
+      "id": "PSA.132.8",
+      "number": 8,
+      "text": "Powstań, PANIE, ku swojemu odpoczynkowi, Ty i arka Twojej mocy.",
+      "sourceRefs": [
+        "orig.PSA.132.8"
+      ]
+    },
+    {
+      "id": "PSA.132.9",
+      "number": 9,
+      "text": "Twoi kapłani niech się przyodzieją sprawiedliwością, a Twoi wierni niech wołają radośnie.",
+      "sourceRefs": [
+        "orig.PSA.132.9"
+      ]
+    },
+    {
+      "id": "PSA.132.10",
+      "number": 10,
+      "text": "Ze względu na Dawida, Twojego sługę, nie odrzucaj oblicza Twojego pomazańca.",
+      "sourceRefs": [
+        "orig.PSA.132.10"
+      ]
+    },
+    {
+      "id": "PSA.132.11",
+      "number": 11,
+      "text": "PAN przysiągł Dawidowi prawdę, od której się nie odwróci: „Z owocu twojego łona posadzę na twoim tronie.",
+      "sourceRefs": [
+        "orig.PSA.132.11"
+      ]
+    },
+    {
+      "id": "PSA.132.12",
+      "number": 12,
+      "text": "Jeśli twoi synowie będą strzec mojego przymierza i moich świadectw, których ich nauczę, także ich synowie na zawsze będą zasiadać na twoim tronie”.",
+      "sourceRefs": [
+        "orig.PSA.132.12"
+      ]
+    },
+    {
+      "id": "PSA.132.13",
+      "number": 13,
+      "text": "Bo PAN wybrał Syjon, zapragnął go na swoje mieszkanie:",
+      "sourceRefs": [
+        "orig.PSA.132.13"
+      ]
+    },
+    {
+      "id": "PSA.132.14",
+      "number": 14,
+      "text": "„To moje miejsce odpoczynku na zawsze; tu zamieszkam, bo go zapragnąłem.",
+      "sourceRefs": [
+        "orig.PSA.132.14"
+      ]
+    },
+    {
+      "id": "PSA.132.15",
+      "number": 15,
+      "text": "Jego żywność obficie pobłogosławię, jego ubogich nasycę chlebem.",
+      "sourceRefs": [
+        "orig.PSA.132.15"
+      ]
+    },
+    {
+      "id": "PSA.132.16",
+      "number": 16,
+      "text": "Jego kapłanów przyodzieję zbawieniem, a jego wierni będą głośno wołać radośnie.",
+      "sourceRefs": [
+        "orig.PSA.132.16"
+      ]
+    },
+    {
+      "id": "PSA.132.17",
+      "number": 17,
+      "text": "Tam sprawię, że wyrośnie róg Dawidowi; przygotowałem lampę mojemu pomazańcowi.",
+      "sourceRefs": [
+        "orig.PSA.132.17"
+      ]
+    },
+    {
+      "id": "PSA.132.18",
+      "number": 18,
+      "text": "Jego wrogów przyodzieję wstydem, a na nim zakwitnie jego korona”.",
+      "sourceRefs": [
+        "orig.PSA.132.18"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.132.1",
+      "verseNumber": 1,
+      "text": "שִׁיר הַֽמַּעֲלוֹת זְכוֹר יְהוָה לְדָוִד אֵת כָּל עֻנּוֹתֽוֹ ׃ šîr hamma‘ălôṯ. zəḵôr-YHWH ləDāwîḏ ’ēṯ kol-‘unnôṯô; Lematy: שִׁיר (7892, „pieśń”); הַֽמַּעֲלוֹת (4609, „wstępowanie/stopień”); זְכוֹר (2142, „pamiętać”); יְהוָה (3068, „PAN (JHWH)”); לְדָוִד (1732, „Dawid”); אֵת (853); כָּל (3605, „wszystko/cały”); עֻנּוֹתֽוֹ (6031, „udręka”)."
+    },
+    {
+      "id": "orig.PSA.132.2",
+      "verseNumber": 2,
+      "text": "אֲשֶׁר נִשְׁבַּע לַיהוָה נָדַר לַאֲבִיר יַעֲקֹֽב ׃ ’ăšer nišba‘ laYHWH, nāḏar la’ăḇîr Ya‘ăqōḇ: Lematy: אֲשֶׁר (834); נִשְׁבַּע (7650, „przysięgać”); לַיהוָה (3068, „PAN (JHWH)”); נָדַר (5087, „ślubować”); לַאֲבִיר (46, „Mocny”); יַעֲקֹֽב (3290, „Jakub”)."
+    },
+    {
+      "id": "orig.PSA.132.3",
+      "verseNumber": 3,
+      "text": "אִם אָבֹא בְּאֹהֶל בֵּיתִי אִם אֶעֱלֶה עַל עֶרֶשׂ יְצוּעָֽי ׃ ’im-’āḇō’ bə’ōhel bêṯî, ’im-’e‘ĕleh ‘al-‘ereś yəṣû‘āy; Lematy: אִם (518, „jeżeli”); אָבֹא (935); בְּאֹהֶל (168, „namiot”); בֵּיתִי (1004, „dom”); אִם (518, „jeżeli”); אֶעֱלֶה (5927); עַל (5921); עֶרֶשׂ (6210, „posłanie”); יְצוּעָֽי (3326, „łoże”)."
+    },
+    {
+      "id": "orig.PSA.132.4",
+      "verseNumber": 4,
+      "text": "אִם אֶתֵּן שְׁנַת לְעֵינָי לְֽעַפְעַפַּי תְּנוּמָֽה ׃ ’im-’ettēn šənāṯ lə‘ênāy, lə‘ap̄‘appay tənûmâ; Lematy: אִם (518, „jeżeli”); אֶתֵּן (5414); שְׁנַת (8153, „sen”); לְעֵינָי (5869, „oko”); לְֽעַפְעַפַּי (6079, „powieka”); תְּנוּמָֽה (8572, „drzemka”)."
+    },
+    {
+      "id": "orig.PSA.132.5",
+      "verseNumber": 5,
+      "text": "עַד אֶמְצָא מָקוֹם לַיהוָה מִשְׁכָּנוֹת לַאֲבִיר יַעֲקֹֽב ׃ ‘aḏ-’emṣā’ māqôm laYHWH, miškānôṯ la’ăḇîr Ya‘ăqōḇ. Lematy: עַד (5704); אֶמְצָא (4672, „znaleźć”); מָקוֹם (4725, „miejsce”); לַיהוָה (3068, „PAN (JHWH)”); מִשְׁכָּנוֹת (4908, „mieszkanie”); לַאֲבִיר (46, „Mocny”); יַעֲקֹֽב (3290, „Jakub”)."
+    },
+    {
+      "id": "orig.PSA.132.6",
+      "verseNumber": 6,
+      "text": "הִנֵּֽה שְׁמַֽעֲנוּהָ בְאֶפְרָתָה מְצָאנוּהָ בִּשְׂדֵי יָֽעַר ׃ hinnēh-šəma‘nûhā ḇə’Ep̄rāṯâ; məṣā’nûhā biśəḏê-ya‘ar. Lematy: הִנֵּֽה (2009, „oto”); שְׁמַֽעֲנוּהָ (8085, „słuchać”); בְאֶפְרָתָה (672, „Efrata”); מְצָאנוּהָ (4672, „znaleźć”); בִּשְׂדֵי (7704, „pole”); יָֽעַר (3293, „Jaar”)."
+    },
+    {
+      "id": "orig.PSA.132.7",
+      "verseNumber": 7,
+      "text": "נָבוֹאָה לְמִשְׁכְּנוֹתָיו נִשְׁתַּחֲוֶה לַהֲדֹם רַגְלָֽיו ׃ nāḇô’â limškənôṯāyw; ništaḥăweh lahadōm raḡlāyw. Lematy: נָבוֹאָה (935); לְמִשְׁכְּנוֹתָיו (4908, „mieszkanie”); נִשְׁתַּחֲוֶה (7812, „kłaniać się”); לַהֲדֹם (1916, „podnóżek”); רַגְלָֽיו (7272, „stopa”)."
+    },
+    {
+      "id": "orig.PSA.132.8",
+      "verseNumber": 8,
+      "text": "קוּמָה יְהוָה לִמְנוּחָתֶךָ אַתָּה וַאֲרוֹן עֻזֶּֽךָ ׃ qûmâ YHWH limnûḥāṯeḵā, ’attâ wa’ărôn ‘uzzêḵā. Lematy: קוּמָה (6965, „powstać”); יְהוָה (3068, „PAN (JHWH)”); לִמְנוּחָתֶךָ (4496, „odpoczynek”); אַתָּה (859); וַאֲרוֹן (727, „arka”); עֻזֶּֽךָ (5797, „moc”)."
+    },
+    {
+      "id": "orig.PSA.132.9",
+      "verseNumber": 9,
+      "text": "כֹּהֲנֶיךָ יִלְבְּשׁוּ צֶדֶק וַחֲסִידֶיךָ יְרַנֵּֽנוּ ׃ kōhănêḵā yilbəšû-ṣedeq, waḥăsîḏêḵā yərannēnû. Lematy: כֹּהֲנֶיךָ (3548, „kapłan”); יִלְבְּשׁוּ (3847, „przyodziać”); צֶדֶק (6664, „sprawiedliwość”); וַחֲסִידֶיךָ (2623, „wierny”); יְרַנֵּֽנוּ (7442, „wołać radośnie”)."
+    },
+    {
+      "id": "orig.PSA.132.10",
+      "verseNumber": 10,
+      "text": "בַּעֲבוּר דָּוִד עַבְדֶּךָ אַל תָּשֵׁב פְּנֵי מְשִׁיחֶֽךָ ׃ ba‘ăḇûr Dāwîḏ ‘aḇdêḵā, ’al-tāšēḇ pənê məšîḥêḵā. Lematy: בַּעֲבוּר (5668, „ze względu na”); דָּוִד (1732, „Dawid”); עַבְדֶּךָ (5650, „sługa”); אַל (408); תָּשֵׁב (7725, „wracać/przywracać”); פְּנֵי (6440, „oblicze”); מְשִׁיחֶֽךָ (4899, „pomazaniec”)."
+    },
+    {
+      "id": "orig.PSA.132.11",
+      "verseNumber": 11,
+      "text": "נִשְׁבַּֽע יְהוָה לְדָוִד אֱמֶת לֹֽא יָשׁוּב מִמֶּנָּה מִפְּרִי בִטְנְךָ אָשִׁית לְכִסֵּא לָֽךְ ׃ nišba‘-YHWH ləDāwîḏ ’ĕmeṯ, lō’-yāšûḇ mimmennâ: mippərî ḇiṭnəḵā ’āšîṯ ləḵissē’-lāḵ. Lematy: נִשְׁבַּֽע (7650, „przysięgać”); יְהוָה (3068, „PAN (JHWH)”); לְדָוִד (1732, „Dawid”); אֱמֶת (571, „prawda”); לֹֽא (3808, „nie”); יָשׁוּב (7725, „wracać/przywracać”); מִמֶּנָּה (4480); מִפְּרִי (6529, „owoc”); בִטְנְךָ (990, „łono”); אָשִׁית (7896); לְכִסֵּא (3678, „tron”)."
+    },
+    {
+      "id": "orig.PSA.132.12",
+      "verseNumber": 12,
+      "text": "אִֽם יִשְׁמְרוּ בָנֶיךָ בְּרִיתִי וְעֵדֹתִי זוֹ אֲלַמְּדֵם גַּם בְּנֵיהֶם עֲדֵי עַד יֵשְׁבוּ לְכִסֵּא לָֽךְ ׃ ’im-yišmərû ḇānêḵā bərîṯî wə‘ēḏōṯî zô ’ălamməḏēm, gam-bənêhem ‘ăḏê-‘aḏ yēšəḇû ləḵissē’-lāḵ. Lematy: אִֽם (518, „jeżeli”); יִשְׁמְרוּ (8104, „strzec”); בָנֶיךָ (1121, „syn”); בְּרִיתִי (1285, „przymierze”); וְעֵדֹתִי (5713, „świadectwo”); זוֹ (2090); אֲלַמְּדֵם (3925, „uczyć”); גַּם (1571); בְּנֵיהֶם (1121, „syn”); עֲדֵי (5703); עַד (5703); יֵשְׁבוּ (3427, „mieszkać/zasiadać”); לְכִסֵּא (3678, „tron”)."
+    },
+    {
+      "id": "orig.PSA.132.13",
+      "verseNumber": 13,
+      "text": "כִּֽי בָחַר יְהוָה בְּצִיּוֹן אִוָּהּ לְמוֹשָׁב לֽוֹ ׃ kî-ḇāḥar YHWH bəṢiyyôn; ’iwwāh ləmôšāḇ lô: Lematy: כִּֽי (3588, „bo/gdy”); בָחַר (977, „wybrać”); יְהוָה (3068, „PAN (JHWH)”); בְּצִיּוֹן (6726, „Syjon”); אִוָּהּ (183, „zapragnąć”); לְמוֹשָׁב (4186, „mieszkanie”)."
+    },
+    {
+      "id": "orig.PSA.132.14",
+      "verseNumber": 14,
+      "text": "זֹאת מְנוּחָתִי עֲדֵי עַד פֹּֽה אֵשֵׁב כִּי אִוִּתִֽיהָ ׃ zō’ṯ-mənûḥāṯî ‘ăḏê-‘aḏ; pōh-’ēšēḇ kî ’iwwîṯîhā. Lematy: זֹאת (2063); מְנוּחָתִי (4496, „odpoczynek”); עֲדֵי (5703); עַד (5703); פֹּֽה (6311, „tu”); אֵשֵׁב (3427, „mieszkać/zasiadać”); כִּי (3588, „bo/gdy”); אִוִּתִֽיהָ (183, „zapragnąć”)."
+    },
+    {
+      "id": "orig.PSA.132.15",
+      "verseNumber": 15,
+      "text": "צֵידָהּ בָּרֵךְ אֲבָרֵךְ אֶבְיוֹנֶיהָ אַשְׂבִּיעַֽ לָֽחֶם ׃ ṣêḏāh bārēḵ ’ăḇārēḵ; ’eḇyônêhā ’aśbîa‘ lāḥem. Lematy: צֵידָהּ (6718, „żywność”); בָּרֵךְ (1288, „błogosławić”); אֲבָרֵךְ (1288, „błogosławić”); אֶבְיוֹנֶיהָ (34, „ubogi”); אַשְׂבִּיעַֽ (7646, „nasycić”); לָֽחֶם (3899, „chleb”)."
+    },
+    {
+      "id": "orig.PSA.132.16",
+      "verseNumber": 16,
+      "text": "וְֽכֹהֲנֶיהָ אַלְבִּישׁ יֶשַׁע וַחֲסִידֶיהָ רַנֵּן יְרַנֵּֽנוּ ׃ wəḵōhănêhā ’albîš yeša‘, waḥăsîḏêhā rannēn yərannēnû. Lematy: וְֽכֹהֲנֶיהָ (3548, „kapłan”); אַלְבִּישׁ (3847, „przyodziać”); יֶשַׁע (3468, „zbawienie”); וַחֲסִידֶיהָ (2623, „wierny”); רַנֵּן (7444); יְרַנֵּֽנוּ (7442, „wołać radośnie”)."
+    },
+    {
+      "id": "orig.PSA.132.17",
+      "verseNumber": 17,
+      "text": "שָׁם אַצְמִיחַ קֶרֶן לְדָוִד עָרַכְתִּי נֵר לִמְשִׁיחִֽי ׃ šām ’aṣmîaḥ qeren ləDāwîḏ; ‘āraḵtî nēr limšîḥî. Lematy: שָׁם (8033); אַצְמִיחַ (6779, „wyrosnąć”); קֶרֶן (7161, „róg”); לְדָוִד (1732, „Dawid”); עָרַכְתִּי (6186, „przygotować”); נֵר (5216, „lampa”); לִמְשִׁיחִֽי (4899, „pomazaniec”)."
+    },
+    {
+      "id": "orig.PSA.132.18",
+      "verseNumber": 18,
+      "text": "אוֹיְבָיו אַלְבִּישׁ בֹּשֶׁת וְעָלָיו יָצִיץ נִזְרֽוֹ ׃ ’ôyəḇāyw ’albîš bōšeṯ; wə‘ālāyw yāṣîṣ nizrô. Lematy: אוֹיְבָיו (341, „wróg”); אַלְבִּישׁ (3847, „przyodziać”); בֹּשֶׁת (1322, „wstyd”); וְעָלָיו (5921); יָצִיץ (6692, „kwitnąć”); נִזְרֽוֹ (5145, „korona”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.132.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: Pieśń wstępowań i psalm królewsko-świątynny. Dwie przysięgi spotykają się w środku: Dawid przysiągł znaleźć miejsce PANU, PAN przysiągł Dawidowi tron. Łuk psalmu: pamiętaj Dawidowi udrękę → przysięga i ślub Mocnemu Jakuba → bez domu, łoża, snu i drzemki aż do miejsca PANU → usłyszeliśmy w Efrata, znaleźliśmy na polach Jaaru → wejdźmy, pokłońmy się → powstań ku odpoczynkowi, Ty i arka → kapłani i wierni → nie odrzucaj oblicza pomazańca → przysięga PANA i warunek przymierza → Syjon wybrany i zapragniony → odpoczynek na zawsze, żywność, ubodzy nasyceni chlebem → kapłani przyodziani zbawieniem → róg Dawida, lampa pomazańca → wrogowie wstydem, korona kwitnąca. חֲסִידֶיךָ / חֲסִידֶיהָ — „Twoi/jego wierni” w wersetach dziewiątym i szesnastym to przymiotnik od rdzenia חסד, nie wystąpienie rzeczownika חֶסֶד; karty obowiązkowej nie wymaga, odnotowane dla kontroli. „O niej” w wersecie szóstym: zaimek żeński odnosi się do arki/mieszkania z kontekstu; przekład zachowuje zaimek bez dopisywania rzeczownika, karta decyzji zostawia dopowiedzenie. Warunek i obietnica: tron synów Dawida jest związany ze strzeżeniem przymierza i świadectw, a wybór Syjonu — z pragnieniem PANA. Psalm nie usuwa żadnego z tych napięć. Ubodzy nasyceni chlebem stoją w centrum mowy PANA o Syjonie, między żywnością miasta a kapłanami przyodzianymi zbawieniem. Karty decyzji כָּל־עֻנּוֹתוֹ (werset pierwszy). A) „całą jego udrękę” (rekomenduję; trud i poniżenie Dawida) czy B) „całą jego pokorę” (odczyt znany z części tradycji, mocniej cnota niż cierpienie)? Status: YELLOW. שְׁמַעֲנוּהָ / מְצָאנוּהָ (werset szósty). A) „usłyszeliśmy o niej / znaleźliśmy ją” (rekomenduję; zaimek bez dopisywania, jak w oryginale) czy B) „usłyszeliśmy o arce / znaleźliśmy arkę” (jaśniej, dopowiada rzeczownik)? Status: YELLOW. אַל־תָּשֵׁב פְּנֵי מְשִׁיחֶךָ (werset dziesiąty). A) „nie odrzucaj oblicza Twojego pomazańca” (rekomenduję; sens prośby) czy B) „nie odwracaj oblicza Twojego pomazańca” (dosłowniej wobec czasownika zawracania)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 18; wersety Przekładu: 18 (nagłówek bez numeru, połączony z wersetem pierwszym); wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.132.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy gorliwości Dawida i wierności PANA: nie spocząć, aż znajdzie się miejsce dla PANA, i ufać, że On sam wybiera miejsce swojego odpoczynku. Pytania: Czy szukam miejsca dla PANA w moim domu i czasie z gorliwością Dawida? Czy strzegę przymierza, na którym stoi obietnica? Gest na dziś: Przygotuj dziś w domu konkretne miejsce i czas na spotkanie z PANEM — i dotrzymaj ich. Modlitwa: PANIE, pamiętaj Dawidowi jego udrękę i nie odrzucaj oblicza Twojego pomazańca. Powstań ku swojemu odpoczynkowi, Ty i arka Twojej mocy. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

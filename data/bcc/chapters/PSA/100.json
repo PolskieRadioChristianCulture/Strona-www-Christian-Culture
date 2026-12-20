@@ -1,0 +1,121 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 100",
+  "chapter": 100,
+  "chapterTitle": "Księga Psalmów — Rozdział 100",
+  "expectedVerseCount": 5,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/100/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Psalm dziękczynny."
+  },
+  "pericopes": [
+    {
+      "title": "Wznoście okrzyk PANU, cała ziemio",
+      "startVerse": 1,
+      "endVerse": 5
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.100.1",
+      "number": 1,
+      "text": "Wznoście okrzyk PANU, cała ziemio.",
+      "sourceRefs": [
+        "orig.PSA.100.1"
+      ]
+    },
+    {
+      "id": "PSA.100.2",
+      "number": 2,
+      "text": "Służcie PANU z radością, przychodźcie przed Jego oblicze ze śpiewem radości.",
+      "sourceRefs": [
+        "orig.PSA.100.2"
+      ]
+    },
+    {
+      "id": "PSA.100.3",
+      "number": 3,
+      "text": "Wiedzcie, że PAN jest Bogiem; On nas uczynił i do Niego należymy, Jego ludem i trzodą Jego pastwiska.",
+      "sourceRefs": [
+        "orig.PSA.100.3"
+      ]
+    },
+    {
+      "id": "PSA.100.4",
+      "number": 4,
+      "text": "Wchodźcie w Jego bramy z dziękczynieniem, na Jego dziedzińce z chwałą; dziękujcie Mu, błogosławcie Jego imię.",
+      "sourceRefs": [
+        "orig.PSA.100.4"
+      ]
+    },
+    {
+      "id": "PSA.100.5",
+      "number": 5,
+      "text": "Bo dobry jest PAN, na wieki Jego wierna miłość, a z pokolenia na pokolenie Jego wierność.",
+      "sourceRefs": [
+        "orig.PSA.100.5"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.100.1",
+      "verseNumber": 1,
+      "text": "מִזְמוֹר לְתוֹדָה הָרִיעוּ לַיהוָה כָּל־ הָאָרֶץ mizmôr ləṯôḏâ. hārî‘û laYHWH kol-hā’āreṣ. Lematy: מִזְמוֹר (4210); לְתוֹדָה (8426); הָרִיעוּ (7321); לַיהוָה (3068, „PAN (JHWH)”); כָּל (3605, „wszystko/cały”); הָאָרֶץ (776, „ziemia”)."
+    },
+    {
+      "id": "orig.PSA.100.2",
+      "verseNumber": 2,
+      "text": "עִבְדוּ אֶת־ יְהוָה בְּשִׂמְחָה בֹּאוּ לְפָנָיו בִּרְנָנָה ‘iḇəḏû ’eṯ-YHWH bəśimḥâ, bō’û ləp̄ānāyw birnānâ. Lematy: עִבְדוּ (5647); אֶת (853); יְהוָה (3068, „PAN (JHWH)”); בְּשִׂמְחָה (8057); בֹּאוּ (935); לְפָנָיו (6440, „oblicze”); בִּרְנָנָה (7445)."
+    },
+    {
+      "id": "orig.PSA.100.3",
+      "verseNumber": 3,
+      "text": "דְּעוּ כִּי־ יְהוָה הוּא אֱלֹהִים הוּא־ עָשָׂנוּ ולא וְלוֹ אֲנַחְנוּ עַמּוֹ וְצֹאן מַרְעִיתוֹ də‘û kî-YHWH hû’ ’ĕlōhîm; hû’-‘āśānû wəlô ’ănaḥnû, ‘ammô wəṣō’n mar‘îṯô. Lematy: דְּעוּ (3045, „wiedzieć/poznać”); כִּי (3588, „bo/gdy”); יְהוָה (3068, „PAN (JHWH)”); הוּא (1931); אֱלֹהִים (430, „Bóg”); הוּא (1931); עָשָׂנוּ (6213); ולא (3808, „nie”); וְלוֹ (l); אֲנַחְנוּ (587); עַמּוֹ (5971, „lud”); וְצֹאן (6629); מַרְעִיתוֹ (4830)."
+    },
+    {
+      "id": "orig.PSA.100.4",
+      "verseNumber": 4,
+      "text": "בֹּאוּ שְׁעָרָיו בְּתוֹדָה חֲצֵרֹתָיו בִּתְהִלָּה הוֹדוּ־ לוֹ בָּרֲכוּ שְׁמוֹ bō’û šə‘ārāyw bəṯôḏâ, ḥăṣērōṯāyw biṯhillâ; hôḏû-lô, bārăḵû šəmô. Lematy: בֹּאוּ (935); שְׁעָרָיו (8179); בְּתוֹדָה (8426); חֲצֵרֹתָיו (2691, „dziedziniec”); בִּתְהִלָּה (8416); הוֹדוּ (3034, „dziękować”); בָּרֲכוּ (1288, „błogosławić”); שְׁמוֹ (8034, „imię”)."
+    },
+    {
+      "id": "orig.PSA.100.5",
+      "verseNumber": 5,
+      "text": "כִּי־ טוֹב יְהֹוָה לְעוֹלָם חַסְדּוֹ וְעַד־ דֹּר וָדֹר אֱמוּנָתוֹ kî-ṭôḇ YHWH, lə‘ôlām ḥasdô, wə‘aḏ-dōr wāḏôr ’ĕmûnāṯô. Lematy: כִּי (3588, „bo/gdy”); טוֹב (2896); יְהֹוָה (3068, „PAN (JHWH)”); לְעוֹלָם (5769, „wiek/na wieki”); חַסְדּוֹ (2617, „חֶסֶד — wierna miłość (karta obowiązkowa)”); וְעַד (5704); דֹּר (1755); וָדֹר (1755); אֱמוּנָתוֹ (530, „wierność”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.100.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: psalm dziękczynny wejścia przez bramy i dziedzińce; cała ziemia wezwana do okrzyku. Łuk psalmu: okrzyk całej ziemi → służba z radością → PAN jest Bogiem, my Jego ludem → bramy z dziękczynieniem → dobry PAN, wierna miłość na wieki, wierność z pokolenia na pokolenie. חֶסֶד występuje raz, w ostatnim wersecie: „na wieki Jego wierna miłość”. Karta decyzji obowiązkowa; odpowiednik nieujednolicony do decyzji Prezesa. „Do Niego należymy” opiera się na zapisie וְלוֹ („i Jego jesteśmy”) w tekście hebrajskim; wariant zapisu odnotowany w karcie decyzji. Karty decyzji חֶסֶד — חַסְדּוֹ (werset piąty), karta obowiązkowa. A) „Jego wierna miłość” w brzmieniu przyjętym w Przekładzie tego wersetu (rekomenduję dla tego miejsca; trwałość na wieki w parze z wiernością pokoleń) czy B) „Jego łaska” (krócej i śpiewniej) czy C) „Jego dobroć” (najprościej, lecz słabiej oddaje wierność przymierzu)? Ostateczne ujednolicenie odpowiednika חֶסֶד w całej BCC należy do Prezesa; do jego decyzji odpowiednik pozostaje nieujednolicony. Status: YELLOW. וְלוֹ אֲנַחְנוּ (werset trzeci). A) „i do Niego należymy” (rekomenduję; zapis tekstu hebrajskiego) czy B) „a nie my sami siebie” (odczytanie wariantu zapisu, mocny akcent na Stwórcę)? Status: YELLOW. עִבְדוּ (werset drugi). A) „Służcie PANU z radością” (rekomenduję; służba i uwielbienie razem) czy B) „Uwielbiajcie PANA z radością” (wężej kultowo)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 5; wersety Przekładu: 5 (nagłówek bez numeru); wystąpienia חֶסֶד: 1; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.100.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm jest bramą: wchodzi się dziękczynieniem, a nie narzekaniem, bo PAN jest dobry. Pytania: Czy służę PANU z radością? Czy wchodzę w dzień przez bramę dziękczynienia? Gest na dziś: przed pierwszą pracą wypowiedz trzy dziękczynienia na głos. Modlitwa: Dobry jesteś, PANIE, na wieki Twoja wierna miłość. Służę Ci z radością i wchodzę w Twoje bramy z dziękczynieniem. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

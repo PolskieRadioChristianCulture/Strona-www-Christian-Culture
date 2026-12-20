@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 120",
+  "chapter": 120,
+  "chapterTitle": "Księga Psalmów — Rozdział 120",
+  "expectedVerseCount": 7,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/120/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Pieśń wstępowań."
+  },
+  "pericopes": [
+    {
+      "title": "W ucisku wołałem do PANA",
+      "startVerse": 1,
+      "endVerse": 7
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.120.1",
+      "number": 1,
+      "text": "W ucisku wołałem do PANA i odpowiedział mi.",
+      "sourceRefs": [
+        "orig.PSA.120.1"
+      ]
+    },
+    {
+      "id": "PSA.120.2",
+      "number": 2,
+      "text": "PANIE, ocal moją duszę od warg kłamstwa, od podstępnego języka!",
+      "sourceRefs": [
+        "orig.PSA.120.2"
+      ]
+    },
+    {
+      "id": "PSA.120.3",
+      "number": 3,
+      "text": "Cóż ci da i cóż ci doda, podstępny języku?",
+      "sourceRefs": [
+        "orig.PSA.120.3"
+      ]
+    },
+    {
+      "id": "PSA.120.4",
+      "number": 4,
+      "text": "Ostre strzały mocarza wraz z węglami janowca.",
+      "sourceRefs": [
+        "orig.PSA.120.4"
+      ]
+    },
+    {
+      "id": "PSA.120.5",
+      "number": 5,
+      "text": "Biada mi, że przebywałem w Meszeku, mieszkałem przy namiotach Kedaru!",
+      "sourceRefs": [
+        "orig.PSA.120.5"
+      ]
+    },
+    {
+      "id": "PSA.120.6",
+      "number": 6,
+      "text": "Zbyt długo mieszkała moja dusza z nienawidzącym pokoju.",
+      "sourceRefs": [
+        "orig.PSA.120.6"
+      ]
+    },
+    {
+      "id": "PSA.120.7",
+      "number": 7,
+      "text": "Ja jestem za pokojem, lecz gdy mówię, oni są za wojną.",
+      "sourceRefs": [
+        "orig.PSA.120.7"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.120.1",
+      "verseNumber": 1,
+      "text": "שִׁיר הַֽמַּעֲלוֹת אֶל יְהוָה בַּצָּרָתָה לִּי קָרָאתִי וַֽיַּעֲנֵֽנִי ׃ šîr hamma‘ălôṯ ’el YHWH baṣṣārāṯāh lî qārā’ṯî wayya‘ănēnî. Lematy: שִׁיר (7892, „pieśń”); הַֽמַּעֲלוֹת (4609, „wstępowanie/stopień”); אֶל (413, „do/ku”); יְהוָה (3068, „PAN (JHWH)”); בַּצָּרָתָה (6869, „ucisk”); קָרָאתִי (7121, „wołać”); וַֽיַּעֲנֵֽנִי (6030, „odpowiadać”)."
+    },
+    {
+      "id": "orig.PSA.120.2",
+      "verseNumber": 2,
+      "text": "יְֽהוָה הַצִּילָה נַפְשִׁי מִשְּׂפַת שֶׁקֶר מִלָּשׁוֹן רְמִיָּֽה ׃ YHWH haṣṣîlāh napəšî miśśəpaṯ šeqer millāšôn rəmîyāh. Lematy: יְֽהוָה (3068, „PAN (JHWH)”); הַצִּילָה (5337, „wyrwać”); נַפְשִׁי (5315, „dusza/życie”); מִשְּׂפַת (8193, „warga”); שֶׁקֶר (8267, „kłamstwo”); מִלָּשׁוֹן (3956, „język”); רְמִיָּֽה (7423, „podstęp”)."
+    },
+    {
+      "id": "orig.PSA.120.3",
+      "verseNumber": 3,
+      "text": "מַה יִּתֵּן לְךָ וּמַה יֹּסִיף לָךְ לָשׁוֹן רְמִיָּֽה ׃ mah yitēn ləḵā ûmah yōsîp̄ lāḵə lāšôn rəmîyāh. Lematy: מַה (4100, „co/jak”); יִּתֵּן (5414, „dać”); וּמַה (4100, „co/jak”); יֹּסִיף (3254, „dodać”); לָשׁוֹן (3956, „język”); רְמִיָּֽה (7423, „podstęp”)."
+    },
+    {
+      "id": "orig.PSA.120.4",
+      "verseNumber": 4,
+      "text": "חִצֵּי גִבּוֹר שְׁנוּנִים עִם גַּחֲלֵי רְתָמִֽים ׃ ḥiṣṣê gibôr šənûnîm ‘im gaḥălê rəṯāmîm. Lematy: חִצֵּי (2671, „strzała”); גִבּוֹר (1368, „mocarz”); שְׁנוּנִים (8150, „ostry”); עִם (5973, „z/przy”); גַּחֲלֵי (1513, „węgiel”); רְתָמִֽים (7574, „janowiec”)."
+    },
+    {
+      "id": "orig.PSA.120.5",
+      "verseNumber": 5,
+      "text": "אֽוֹיָה לִי כִּי גַרְתִּי מֶשֶׁךְ שָׁכַנְתִּי עִֽם אָהֳלֵי קֵדָֽר ׃ ’ôyāh lî kî garətî mešeḵə šāḵanətî ‘im ’āhŏlê qēḏār. Lematy: אֽוֹיָה (190, „biada”); כִּי (3588, „bo/gdy”); גַרְתִּי (1481, „mieszkać jako obcy”); מֶשֶׁךְ (4902, „Meszek”); שָׁכַנְתִּי (7931, „mieszkać”); עִֽם (5973, „z/przy”); אָהֳלֵי (168, „namiot”); קֵדָֽר (6938, „Kedar”)."
+    },
+    {
+      "id": "orig.PSA.120.6",
+      "verseNumber": 6,
+      "text": "רַבַּת שָֽׁכְנָה לָּהּ נַפְשִׁי עִם שׂוֹנֵא שָׁלֽוֹם ׃ rabaṯ šāḵənāh lāh napəšî ‘im śônē’ šālôm. Lematy: רַבַּת (7227, „liczny/wielki”); שָֽׁכְנָה (7931, „mieszkać”); נַפְשִׁי (5315, „dusza/życie”); עִם (5973, „z/przy”); שׂוֹנֵא (8130, „nienawidzić”); שָׁלֽוֹם (7965, „pokój”)."
+    },
+    {
+      "id": "orig.PSA.120.7",
+      "verseNumber": 7,
+      "text": "אֲֽנִי שָׁלוֹם וְכִי אֲדַבֵּר הֵמָּה לַמִּלְחָמָֽה ׃ ’ănî šālôm wəḵî ’ăḏabēr hēmmāh lammiləḥāmāh. Lematy: אֲֽנִי (589, „ja”); שָׁלוֹם (7965, „pokój”); וְכִי (3588, „bo/gdy”); אֲדַבֵּר (1696, „mówić”); הֵמָּה (1992, „oni”); לַמִּלְחָמָֽה (4421, „wojna”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.120.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: pierwszy z psalmów wstępowań (sto dwudziesty do sto trzydziestego czwartego) — pieśń człowieka żyjącego daleko, wśród obcych i wrogich pokojowi. Łuk psalmu: w ucisku wołałem i odpowiedział → ocal od warg kłamstwa i podstępnego języka → cóż ci da, podstępny języku? → ostre strzały mocarza z węglami janowca → biada mi w Meszeku i przy namiotach Kedaru → zbyt długo z nienawidzącym pokoju → ja za pokojem, oni za wojną. Język jako broń: odpowiedź na podstępny język to strzały i żarzące się węgle — psalm zestawia słowo kłamstwa z sądem Bożym. Meszek i Kedar — dalekie krainy na północy i południu; obraz całkowitego wyobcowania, niekoniecznie dosłownej podróży. Karty decyzji שִׁיר הַמַּעֲלוֹת (nagłówek). A) „Pieśń wstępowań” (rekomenduję; dosłownie, bez dopisywania pielgrzymki) czy B) „Pieśń pielgrzymów” (tradycyjnie, dodaje interpretację)? Status: YELLOW. גַּחֲלֵי רְתָמִים (werset czwarty). A) „węgle janowca” (rekomenduję; janowiec daje długo żarzący się węgiel) czy B) „węgle jałowca” (jak w części przekładów)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 7; wersety Przekładu: 7 (nagłówek bez numeru); wystąpienia חֶסֶד: 0; karty YELLOW: 2; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.120.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy wołać do PANA, gdy otacza nas kłamstwo i ludzie nienawidzący pokoju, i samemu pozostać człowiekiem pokoju. Pytania: Czy odpowiadam kłamstwu kłamstwem, czy wołam do PANA? Czy jestem za pokojem także wtedy, gdy mówię? Gest na dziś: Wypowiedz dziś jedno słowo pokoju do kogoś, z kim trudno się porozumieć — i pomódl się za niego. Modlitwa: PANIE, ocal moją duszę od warg kłamstwa i podstępnego języka. Uczyń mnie człowiekiem pokoju. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

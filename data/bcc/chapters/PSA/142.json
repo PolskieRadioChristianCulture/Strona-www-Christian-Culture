@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 142",
+  "chapter": 142,
+  "chapterTitle": "Księga Psalmów — Rozdział 142",
+  "expectedVerseCount": 7,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/142/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Maskil Dawidowy, gdy był w jaskini. Modlitwa."
+  },
+  "pericopes": [
+    {
+      "title": "Ty jesteś moim schronieniem",
+      "startVerse": 1,
+      "endVerse": 7
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.142.1",
+      "number": 1,
+      "text": "Moim głosem do PANA wołam, moim głosem do PANA błagam.",
+      "sourceRefs": [
+        "orig.PSA.142.1"
+      ]
+    },
+    {
+      "id": "PSA.142.2",
+      "number": 2,
+      "text": "Wylewam przed Nim moją skargę, przed Nim opowiadam mój ucisk.",
+      "sourceRefs": [
+        "orig.PSA.142.2"
+      ]
+    },
+    {
+      "id": "PSA.142.3",
+      "number": 3,
+      "text": "Gdy mój duch omdlewa we mnie, Ty znasz moją ścieżkę; na drodze, którą chodzę, zastawili na mnie sidło.",
+      "sourceRefs": [
+        "orig.PSA.142.3"
+      ]
+    },
+    {
+      "id": "PSA.142.4",
+      "number": 4,
+      "text": "Spójrz w prawo i zobacz: nie ma nikogo, kto by mnie znał; zginęła dla mnie ucieczka, nie ma nikogo, kto troszczyłby się o moją duszę.",
+      "sourceRefs": [
+        "orig.PSA.142.4"
+      ]
+    },
+    {
+      "id": "PSA.142.5",
+      "number": 5,
+      "text": "Wołałem do Ciebie, PANIE; powiedziałem: „Ty jesteś moim schronieniem, moim działem w ziemi żyjących”.",
+      "sourceRefs": [
+        "orig.PSA.142.5"
+      ]
+    },
+    {
+      "id": "PSA.142.6",
+      "number": 6,
+      "text": "Zwróć uwagę na moje wołanie, bo jestem bardzo poniżony; wybaw mnie od moich prześladowców, bo są silniejsi ode mnie.",
+      "sourceRefs": [
+        "orig.PSA.142.6"
+      ]
+    },
+    {
+      "id": "PSA.142.7",
+      "number": 7,
+      "text": "Wyprowadź moją duszę z więzienia, abym dziękował Twojemu imieniu; sprawiedliwi otoczą mnie, bo dobrze mi uczynisz.",
+      "sourceRefs": [
+        "orig.PSA.142.7"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.142.1",
+      "verseNumber": 1,
+      "text": "מַשְׂכִּיל לְדָוִד בִּהְיוֹתוֹ בַמְּעָרָה תְפִלָּה ׃ maśkîl ləDāwîḏ, biḥyôṯô ḇammə‘ārâ təp̄illâ. Lematy: מַשְׂכִּיל (4905, „maskil”); לְדָוִד (1732, „Dawid”); בִּהְיוֹתוֹ (1961, „być”); בַמְּעָרָה (4631, „jaskinia”); תְפִלָּה (8605, „modlitwa”)."
+    },
+    {
+      "id": "orig.PSA.142.2",
+      "verseNumber": 2,
+      "text": "קוֹלִי אֶל־יְהוָה אֶזְעָק קוֹלִי אֶל־יְהוָה אֶתְחַנָּן ׃ qôlî ’el-YHWH ’ez‘āq; qôlî ’el-YHWH ’eṯḥannān. Lematy: קוֹלִי (6963, „głos”); אֶל (413, „do/ku”); יְהוָה (3068, „PAN (JHWH)”); אֶזְעָק (2199, „wołać”); קוֹלִי (6963, „głos”); אֶל (413, „do/ku”); יְהוָה (3068, „PAN (JHWH)”); אֶתְחַנָּן (2603, „błagać”)."
+    },
+    {
+      "id": "orig.PSA.142.3",
+      "verseNumber": 3,
+      "text": "אֶשְׁפֹּךְ לְפָנָיו שִׂיחִי צָרָתִי לְפָנָיו אַגִּיד ׃ ’ešpōḵ ləp̄ānāyw śîḥî; ṣārāṯî ləp̄ānāyw ’aggîḏ. Lematy: אֶשְׁפֹּךְ (8210, „wylewać”); לְפָנָיו (6440, „oblicze”); שִׂיחִי (7879, „skarga”); צָרָתִי (6869, „ucisk”); לְפָנָיו (6440, „oblicze”); אַגִּיד (5046, „opowiadać/głosić”)."
+    },
+    {
+      "id": "orig.PSA.142.4",
+      "verseNumber": 4,
+      "text": "בְּהִתְעַטֵּף עָלַי רוּחִי וְאַתָּה יָדַעְתָּ נְתִיבָתִי בְּאֹרַח־זוּ אֲהַלֵּךְ טָמְנוּ פַח לִי ׃ bəhiṯ‘aṭṭēp̄ ‘ālay rûḥî, wə’attâ yāḏa‘tā nəṯîḇāṯî; bə’ōraḥ-zû ’ăhallēḵ ṭāmənû p̄aḥ lî. Lematy: בְּהִתְעַטֵּף (5848, „omdlewać”); עָלַי (5921, „na/przeciw”); רוּחִי (7307, „duch/wiatr”); וְאַתָּה (859, „Ty”); יָדַעְתָּ (3045, „wiedzieć/poznać”); נְתִיבָתִי (5410, „ścieżka”); בְּאֹרַח (734, „droga”); זוּ (2098, „który”); אֲהַלֵּךְ (1980, „chodzić”); טָמְנוּ (2934, „zastawiać sidła”); פַח (6341, „sidło”)."
+    },
+    {
+      "id": "orig.PSA.142.5",
+      "verseNumber": 5,
+      "text": "הַבֵּיט יָמִין וּרְאֵה וְאֵין־לִי מַכִּיר אָבַד מָנוֹס מִמֶּנִּי אֵין דּוֹרֵשׁ לְנַפְשִׁי ׃ habbēṭ yāmîn ûrə’ēh, wə’ên-lî makkîr; ’āḇaḏ mānôs mimmennî, ’ên dôrēš lənap̄šî. Lematy: הַבֵּיט (5027, „patrzeć”); יָמִין (3225, „prawica/prawo”); וּרְאֵה (7200, „widzieć”); וְאֵין (369, „nie ma”); מַכִּיר (5234, „znać”); אָבַד (6, „zginąć”); מָנוֹס (4498, „ucieczka”); מִמֶּנִּי (4480, „od/z”); אֵין (369, „nie ma”); דּוֹרֵשׁ (1875, „szukać/troszczyć się”); לְנַפְשִׁי (5315, „dusza”)."
+    },
+    {
+      "id": "orig.PSA.142.6",
+      "verseNumber": 6,
+      "text": "זָעַקְתִּי אֵלֶיךָ יְהוָה אָמַרְתִּי אַתָּה מַחְסִי חֶלְקִי בְּאֶרֶץ הַחַיִּים ׃ zā‘aqtî ’ēleyḵā YHWH; ’āmartî: ’attâ maḥsî, ḥelqî bə’ereṣ haḥayyîm. Lematy: זָעַקְתִּי (2199, „wołać”); אֵלֶיךָ (413, „do/ku”); יְהוָה (3068, „PAN (JHWH)”); אָמַרְתִּי (559, „mówić”); אַתָּה (859, „Ty”); מַחְסִי (4268, „schronienie”); חֶלְקִי (2506, „dział”); בְּאֶרֶץ (776, „ziemia”); הַחַיִּים (2416, „życie”)."
+    },
+    {
+      "id": "orig.PSA.142.7",
+      "verseNumber": 7,
+      "text": "הַקְשִׁיבָה אֶל־רִנָּתִי כִּי־דַלּוֹתִי מְאֹד הַצִּילֵנִי מֵרֹדְפַי כִּי אָמְצוּ מִמֶּנִּי ׃ haqšîḇâ ’el-rinnāṯî, kî-ḏallôṯî mə’ōḏ; haṣṣîlēnî mērōḏəp̄ay, kî ’āməṣû mimmennî. Lematy: הַקְשִׁיבָה (7181, „zwracać uwagę”); אֶל (413, „do/ku”); רִנָּתִי (7440, „wołanie”); כִּי (3588, „bo/gdy”); דַלּוֹתִי (1809, „być poniżonym”); מְאֹד (3966, „bardzo”); הַצִּילֵנִי (5337, „wybawić”); מֵרֹדְפַי (7291, „prześladować”); כִּי (3588, „bo/gdy”); אָמְצוּ (553, „być silnym”); מִמֶּנִּי (4480, „od/z”)."
+    },
+    {
+      "id": "orig.PSA.142.8",
+      "verseNumber": 8,
+      "text": "הוֹצִיאָה מִמַּסְגֵּר נַפְשִׁי לְהוֹדוֹת אֶת־שְׁמֶךָ בִּי יַכְתִּרוּ צַדִּיקִים כִּי תִגְמֹל עָלָי ׃ hôṣî’â mimmassəḡēr nap̄šî ləhôḏôṯ ’eṯ-šəmeḵā; bî yaḵtîrû ṣaddîqîm, kî ṯiḡmōl ‘ālay. Lematy: הוֹצִיאָה (3318, „wychodzić/wyprowadzać”); מִמַּסְגֵּר (4525, „więzienie”); נַפְשִׁי (5315, „dusza”); לְהוֹדוֹת (3034, „dziękować”); אֶת (853, „znacznik dopełnienia”); שְׁמֶךָ (8034, „imię”); יַכְתִּרוּ (3803, „otaczać”); צַדִּיקִים (6662, „sprawiedliwy”); כִּי (3588, „bo/gdy”); תִגְמֹל (1580, „odpłacać/czynić dobrze”); עָלָי (5921, „na/przeciw”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.142.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: modlitwa z jaskini; samotność człowieka, którego nikt nie zna i o którego duszę nikt się nie troszczy, a jednak PAN jest schronieniem i działem. Łuk psalmu: głosem do PANA wołam i błagam → wylewam skargę, opowiadam ucisk → duch omdlewa, Ty znasz ścieżkę, sidło na drodze → spójrz w prawo: nie ma znającego, ucieczka zginęła, nikt nie troszczy się o duszę → Ty jesteś moim schronieniem i działem w ziemi żyjących → zwróć uwagę, jestem bardzo poniżony, wybaw od silniejszych prześladowców → wyprowadź duszę z więzienia ku dziękczynieniu, sprawiedliwi otoczą mnie. „Nie ma nikogo” powtarza się dwukrotnie, a naprzeciw stoi wyznanie „Ty jesteś moim schronieniem” — samotność nie jest ostatnim słowem. Dział w ziemi żyjących — PAN sam jest dziedzictwem psalmisty, nie tylko pomocą w ucieczce. Cel wyprowadzenia to dziękczynienie imieniu PANA pośród sprawiedliwych, nie sama ulga. Karty decyzji מַשְׂכִּיל (nagłówek). A) „Maskil” bez tłumaczenia (rekomenduję; określenie gatunku o niepewnym znaczeniu, jak „Sela”) czy B) „pieśń pouczająca” (zrozumialsze, lecz oparte na domniemaniu)? Status: YELLOW. יַכְתִּרוּ צַדִּיקִים (hebrajski werset ósmy). A) „sprawiedliwi otoczą mnie” (rekomenduję; otoczenie jako wspólnota) czy B) „sprawiedliwi uwieńczą mnie” (obraz wieńca, mniej pewny)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 8; wersety Przekładu: 7 (nagłówek bez numeru); wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.142.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy wylewać skargę przed Bogiem, gdy nikt mnie nie zna i nie ma ucieczki, wyznając: Ty jesteś moim schronieniem i działem. Pytania: Czy wylewam skargę przed Bogiem, czy tylko ją w sobie noszę? Kto jest moim działem w ziemi żyjących? Czy proszę o wyprowadzenie ku dziękczynieniu? Gest na dziś: opowiedz Bogu głośno jeden ucisk, a potem powiedz: „Ty jesteś moim schronieniem”. Modlitwa: PANIE, Ty jesteś moim schronieniem i moim działem w ziemi żyjących. Wyprowadź moją duszę z więzienia, abym dziękował Twojemu imieniu. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

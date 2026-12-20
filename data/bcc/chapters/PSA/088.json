@@ -1,0 +1,295 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 88",
+  "chapter": 88,
+  "chapterTitle": "Księga Psalmów — Rozdział 88",
+  "expectedVerseCount": 18,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/88/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Pieśń. Psalm synów Koracha. Przewodnikowi chóru. Na melodię machalat, ku nauce. Maskil Hemana Ezrachity."
+  },
+  "pericopes": [
+    {
+      "title": "Ciemność jest moim znajomym",
+      "startVerse": 1,
+      "endVerse": 18
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.88.1",
+      "number": 1,
+      "text": "PANIE, Boże mojego zbawienia, dniem wołam, nocą jestem przed Tobą.",
+      "sourceRefs": [
+        "orig.PSA.88.1"
+      ]
+    },
+    {
+      "id": "PSA.88.2",
+      "number": 2,
+      "text": "Niech moja modlitwa dojdzie przed Twoje oblicze, nakłoń ucha na moje wołanie.",
+      "sourceRefs": [
+        "orig.PSA.88.2"
+      ]
+    },
+    {
+      "id": "PSA.88.3",
+      "number": 3,
+      "text": "Bo moja dusza jest nasycona nieszczęściami, a moje życie zbliżyło się do otchłani.",
+      "sourceRefs": [
+        "orig.PSA.88.3"
+      ]
+    },
+    {
+      "id": "PSA.88.4",
+      "number": 4,
+      "text": "Zaliczono mnie do tych, którzy schodzą do dołu; jestem jak człowiek bez siły,",
+      "sourceRefs": [
+        "orig.PSA.88.4"
+      ]
+    },
+    {
+      "id": "PSA.88.5",
+      "number": 5,
+      "text": "wolny wśród umarłych, jak zabici leżący w grobie, o których już nie pamiętasz i którzy zostali odcięci od Twojej ręki.",
+      "sourceRefs": [
+        "orig.PSA.88.5"
+      ]
+    },
+    {
+      "id": "PSA.88.6",
+      "number": 6,
+      "text": "Położyłeś mnie w najgłębszym dole, w ciemnościach, w głębinach.",
+      "sourceRefs": [
+        "orig.PSA.88.6"
+      ]
+    },
+    {
+      "id": "PSA.88.7",
+      "number": 7,
+      "text": "Ciąży na mnie Twoja zapalczywość i przygniatasz mnie wszystkimi swoimi falami. Sela.",
+      "sourceRefs": [
+        "orig.PSA.88.7"
+      ]
+    },
+    {
+      "id": "PSA.88.8",
+      "number": 8,
+      "text": "Oddaliłeś ode mnie moich znajomych, uczyniłeś mnie dla nich obrzydliwością; jestem zamknięty i nie mogę wyjść.",
+      "sourceRefs": [
+        "orig.PSA.88.8"
+      ]
+    },
+    {
+      "id": "PSA.88.9",
+      "number": 9,
+      "text": "Moje oko omdlewa od niedoli; wołam do Ciebie, PANIE, każdego dnia, wyciągam do Ciebie dłonie.",
+      "sourceRefs": [
+        "orig.PSA.88.9"
+      ]
+    },
+    {
+      "id": "PSA.88.10",
+      "number": 10,
+      "text": "Czy dla umarłych uczynisz cud? Czy cienie powstaną i będą Cię chwalić? Sela.",
+      "sourceRefs": [
+        "orig.PSA.88.10"
+      ]
+    },
+    {
+      "id": "PSA.88.11",
+      "number": 11,
+      "text": "Czy w grobie opowiada się Twoją wierną miłość, a Twoją wierność w miejscu zagłady?",
+      "sourceRefs": [
+        "orig.PSA.88.11"
+      ]
+    },
+    {
+      "id": "PSA.88.12",
+      "number": 12,
+      "text": "Czy w ciemności poznają Twój cud, a Twoją sprawiedliwość w ziemi zapomnienia?",
+      "sourceRefs": [
+        "orig.PSA.88.12"
+      ]
+    },
+    {
+      "id": "PSA.88.13",
+      "number": 13,
+      "text": "Ja zaś wołam do Ciebie, PANIE, a rano moja modlitwa wychodzi Ci naprzeciw.",
+      "sourceRefs": [
+        "orig.PSA.88.13"
+      ]
+    },
+    {
+      "id": "PSA.88.14",
+      "number": 14,
+      "text": "Dlaczego, PANIE, odrzucasz moją duszę i ukrywasz przede mną swoje oblicze?",
+      "sourceRefs": [
+        "orig.PSA.88.14"
+      ]
+    },
+    {
+      "id": "PSA.88.15",
+      "number": 15,
+      "text": "Jestem ubogi i umierający od młodości; dźwigam Twoje grozy i jestem bezradny.",
+      "sourceRefs": [
+        "orig.PSA.88.15"
+      ]
+    },
+    {
+      "id": "PSA.88.16",
+      "number": 16,
+      "text": "Przeszły nade mną Twoje gniewy, Twoje przerażenia mnie zgładziły.",
+      "sourceRefs": [
+        "orig.PSA.88.16"
+      ]
+    },
+    {
+      "id": "PSA.88.17",
+      "number": 17,
+      "text": "Otaczają mnie jak woda przez cały dzień, razem mnie osaczają.",
+      "sourceRefs": [
+        "orig.PSA.88.17"
+      ]
+    },
+    {
+      "id": "PSA.88.18",
+      "number": 18,
+      "text": "Oddaliłeś ode mnie przyjaciela i towarzysza; ciemność jest moim znajomym.",
+      "sourceRefs": [
+        "orig.PSA.88.18"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.88.1",
+      "verseNumber": 1,
+      "text": "שִׁיר מִזְמוֹר לִבְנֵי קֹרַח לַמְנַצֵּחַ עַל מָחֲלַת לְעַנּוֹת מַשְׂכִּיל לְהֵימָן הָאֶזְרָחִֽי ׃ šîr mizmôr liḇnê-Qōraḥ, lamnaṣṣēaḥ ‘al-māḥălaṯ lə‘annôṯ, maśkîl ləHêmān hā’ezrāḥî. Lematy: שִׁיר (7892, „pieśń”); מִזְמוֹר (4210, „psalm”); לִבְנֵי (1121, „syn”); קֹרַח (7141); לַמְנַצֵּחַ (5329); עַל (5921, „na/przeciw”); מָחֲלַת (4257); לְעַנּוֹת (6031, „przygniatać/uciskać”); מַשְׂכִּיל (4905, „maskil”); לְהֵימָן (1968); הָאֶזְרָחִֽי (250, „Ezrachita”)."
+    },
+    {
+      "id": "orig.PSA.88.2",
+      "verseNumber": 2,
+      "text": "יְהוָה אֱלֹהֵי יְשׁוּעָתִי יוֹם צָעַקְתִּי בַלַּיְלָה נֶגְדֶּֽךָ ׃ YHWH ’ĕlōhê yəšû‘āṯî, yôm-ṣā‘aqtî ḇallaylâ neḡdeḵā. Lematy: יְהוָה (3068, „PAN (JHWH)”); אֱלֹהֵי (430, „Bóg”); יְשׁוּעָתִי (3444, „zbawienie”); יוֹם (3117, „dzień”); צָעַקְתִּי (6817, „wołać”); בַלַּיְלָה (3915, „noc”); נֶגְדֶּֽךָ (5048, „przed oczami/naprzeciw”)."
+    },
+    {
+      "id": "orig.PSA.88.3",
+      "verseNumber": 3,
+      "text": "תָּבוֹא לְפָנֶיךָ תְּפִלָּתִי הַטֵּֽה אָזְנְךָ לְרִנָּתִֽי ׃ tāḇô’ ləp̄āneyḵā təp̄illāṯî; haṭṭēh-’oznəḵā lərinnāṯî. Lematy: תָּבוֹא (935, „przyjść/wejść”); לְפָנֶיךָ (6440, „oblicze/twarz”); תְּפִלָּתִי (8605, „modlitwa”); הַטֵּֽה (5186, „nakłonić”); אָזְנְךָ (241, „ucho”); לְרִנָּתִֽי (7440, „wołanie”)."
+    },
+    {
+      "id": "orig.PSA.88.4",
+      "verseNumber": 4,
+      "text": "כִּֽי שָֽׂבְעָה בְרָעוֹת נַפְשִׁי וְחַיַּי לִשְׁאוֹל הִגִּֽיעוּ ׃ kî-śāḇə‘â ḇərā‘ôṯ nap̄šî, wəḥayyay lišə’ôl hiḡḡî‘û. Lematy: כִּֽי (3588, „bo/gdy”); שָֽׂבְעָה (7646, „nasycić”); בְרָעוֹת (7451, „nieszczęście/zło”); נַפְשִׁי (5315, „dusza”); וְחַיַּי (2416, „żywy/życie”); לִשְׁאוֹל (7585, „otchłań”); הִגִּֽיעוּ (5060, „zbliżyć się/dotknąć”)."
+    },
+    {
+      "id": "orig.PSA.88.5",
+      "verseNumber": 5,
+      "text": "נֶחְשַׁבְתִּי עִם יוֹרְדֵי בוֹר הָיִיתִי כְּגֶבֶר אֵֽין אֱיָֽל ׃ neḥšaḇtî ‘im-yôrəḏê ḇôr; hāyîṯî kəḡeḇer ’ên-’ĕyāl. Lematy: נֶחְשַׁבְתִּי (2803, „zaliczyć”); עִם (5973); יוֹרְדֵי (3381, „schodzić”); בוֹר (953, „dół”); הָיִיתִי (1961, „być”); כְּגֶבֶר (1397, „człowiek”); אֵֽין (369, „nie ma”); אֱיָֽל (353, „siła”)."
+    },
+    {
+      "id": "orig.PSA.88.6",
+      "verseNumber": 6,
+      "text": "בַּמֵּתִים חָפְשִׁי כְּמוֹ חֲלָלִים שֹׁכְבֵי קֶבֶר אֲשֶׁר לֹא זְכַרְתָּם עוֹד וְהֵמָּה מִיָּדְךָ נִגְזָֽרוּ ׃ ba(m)mēṯîm ḥop̄šî, kəmô ḥălālîm šōḵəḇê qeḇer, ’ăšer lō’ zəḵartām ‘ôḏ, wəhēmmâ miyyaḏəḵā niḡzārû. Lematy: בַּמֵּתִים (4191, „umarły”); חָפְשִׁי (2670, „wolny”); כְּמוֹ (3644, „jak”); חֲלָלִים (2491, „zabity”); שֹׁכְבֵי (7901, „leżeć”); קֶבֶר (6913, „grób”); אֲשֶׁר (834); לֹא (3808, „nie”); זְכַרְתָּם (2142, „pamiętać/wspominać”); עוֹד (5750, „jeszcze/więcej”); וְהֵמָּה (1992); מִיָּדְךָ (3027, „ręka”); נִגְזָֽרוּ (1504, „odciąć”)."
+    },
+    {
+      "id": "orig.PSA.88.7",
+      "verseNumber": 7,
+      "text": "שַׁתַּנִי בְּבוֹר תַּחְתִּיּוֹת בְּמַחֲשַׁכִּים בִּמְצֹלֽוֹת ׃ šattanî bəḇôr taḥtîyôṯ, bəmaḥăšakkîm bimṣōlôṯ. Lematy: שַׁתַּנִי (7896, „położyć/uczynić”); בְּבוֹר (953, „dół”); תַּחְתִּיּוֹת (8482, „najgłębszy”); בְּמַחֲשַׁכִּים (4285, „ciemność”); בִּמְצֹלֽוֹת (4688, „głębina”)."
+    },
+    {
+      "id": "orig.PSA.88.8",
+      "verseNumber": 8,
+      "text": "עָלַי סָמְכָה חֲמָתֶךָ וְכָל מִשְׁבָּרֶיךָ עִנִּיתָ סֶּֽלָה ׃ ‘ālay sāḵəḵâ ḥămāṯeḵā, wəḵol-mišbāreyḵā ‘innîṯā. Selâ. Lematy: עָלַי (5921, „na/przeciw”); סָמְכָה (5564, „ciążyć/opierać się”); חֲמָתֶךָ (2534, „zapalczywość”); וְכָל (3605, „wszystko/cały”); מִשְׁבָּרֶיךָ (4867, „fala”); עִנִּיתָ (6031, „przygniatać/uciskać”); סֶּֽלָה (5542, „Sela”)."
+    },
+    {
+      "id": "orig.PSA.88.9",
+      "verseNumber": 9,
+      "text": "הִרְחַקְתָּ מְיֻדָּעַי מִמֶּנִּי שַׁתַּנִי תוֹעֵבוֹת לָמוֹ כָּלֻא וְלֹא אֵצֵֽא ׃ hirḥaqtā məyyudā‘ay mimmennî; šattanî tô‘ēḇôṯ lāmô; kālu’ wəlō’ ’ēṣē’. Lematy: הִרְחַקְתָּ (7368, „oddalić”); מְיֻדָּעַי (3045, „wiedzieć/poznać”); מִמֶּנִּי (4480); שַׁתַּנִי (7896, „położyć/uczynić”); תוֹעֵבוֹת (8441, „obrzydliwość”); כָּלֻא (3607, „zamknięty”); וְלֹא (3808, „nie”); אֵצֵֽא (3318, „wyjść”)."
+    },
+    {
+      "id": "orig.PSA.88.10",
+      "verseNumber": 10,
+      "text": "עֵינִי דָאֲבָה מִנִּי עֹנִי קְרָאתִיךָ יְהוָה בְּכָל יוֹם שִׁטַּחְתִּי אֵלֶיךָ כַפָּֽי ׃ ‘ênî ḏā’ăḇâ minnî ‘ōnî; qərā’ṯîḵā YHWH bəḵol-yôm, šiṭṭaḥtî ’ēleyḵā kappāy. Lematy: עֵינִי (5869, „oko”); דָאֲבָה (1669, „omdlewać”); מִנִּי (4480); עֹנִי (6040, „niedola”); קְרָאתִיךָ (7121, „wołać”); יְהוָה (3068, „PAN (JHWH)”); בְּכָל (3605, „wszystko/cały”); יוֹם (3117, „dzień”); שִׁטַּחְתִּי (7849); אֵלֶיךָ (413); כַפָּֽי (3709, „dłoń”)."
+    },
+    {
+      "id": "orig.PSA.88.11",
+      "verseNumber": 11,
+      "text": "הֲלַמֵּתִים תַּעֲשֶׂה פֶּלֶא אִם רְפָאִים יָקוּמוּ יוֹדוּךָ סֶּֽלָה ׃ hălammēṯîm ta‘ăśeh-p̄ele’? ’im-rəp̄ā’îm yāqûmû yôḏûḵā? Selâ. Lematy: הֲלַמֵּתִים (4191, „umarły”); תַּעֲשֶׂה (6213, „uczynić”); פֶּלֶא (6382, „cud”); אִם (518); רְפָאִים (7496, „cienie (refaim)”); יָקוּמוּ (6965, „powstać”); יוֹדוּךָ (3034, „dziękować”); סֶּֽלָה (5542, „Sela”)."
+    },
+    {
+      "id": "orig.PSA.88.12",
+      "verseNumber": 12,
+      "text": "הַיְסֻפַּר בַּקֶּבֶר חַסְדֶּךָ אֱמֽוּנָתְךָ בָּאֲבַדּֽוֹן ׃ haysuppar baqqeḇer ḥasdeḵā, ’ĕmûnāṯəḵā bā’ăḇaddôn? Lematy: הַיְסֻפַּר (5608, „liczyć/opowiadać”); בַּקֶּבֶר (6913, „grób”); חַסְדֶּךָ (2617, „חֶסֶד — wierna miłość (karta obowiązkowa)”); אֱמֽוּנָתְךָ (530, „wierność”); בָּאֲבַדּֽוֹן (11, „miejsce zagłady”)."
+    },
+    {
+      "id": "orig.PSA.88.13",
+      "verseNumber": 13,
+      "text": "הֲיִוָּדַע בַּחֹשֶׁךְ פִּלְאֶךָ וְצִדְקָתְךָ בְּאֶרֶץ נְשִׁיָּֽה ׃ hăyiwwāda‘ baḥōšeḵ pil’eḵā, wəṣiḏqāṯəḵā bə’ereṣ nəšîyâ? Lematy: הֲיִוָּדַע (3045, „wiedzieć/poznać”); בַּחֹשֶׁךְ (2822, „ciemność”); פִּלְאֶךָ (6382, „cud”); וְצִדְקָתְךָ (6666, „sprawiedliwość”); בְּאֶרֶץ (776, „ziemia”); נְשִׁיָּֽה (5388, „zapomnienie”)."
+    },
+    {
+      "id": "orig.PSA.88.14",
+      "verseNumber": 14,
+      "text": "וַאֲנִי אֵלֶיךָ יְהוָה שִׁוַּעְתִּי וּבַבֹּקֶר תְּֽפִלָּתִי תְקַדְּמֶֽךָּ ׃ wa’ănî ’ēleyḵā YHWH šiwwa‘tî, ûḇabbōqer təp̄illāṯî təqaddəmeḵā. Lematy: וַאֲנִי (589, „ja”); אֵלֶיךָ (413); יְהוָה (3068, „PAN (JHWH)”); שִׁוַּעְתִּי (7768, „wołać o pomoc”); וּבַבֹּקֶר (1242, „rano”); תְּֽפִלָּתִי (8605, „modlitwa”); תְקַדְּמֶֽךָּ (6923, „iść przed/wychodzić naprzeciw”)."
+    },
+    {
+      "id": "orig.PSA.88.15",
+      "verseNumber": 15,
+      "text": "לָמָה יְהוָה תִּזְנַח נַפְשִׁי תַּסְתִּיר פָּנֶיךָ מִמֶּֽנִּי ׃ lāmmâ YHWH tiznaḥ nap̄šî, tastîr pāneyḵā mimmennî? Lematy: לָמָה (4100, „jak/co”); יְהוָה (3068, „PAN (JHWH)”); תִּזְנַח (2186, „odrzucać”); נַפְשִׁי (5315, „dusza”); תַּסְתִּיר (5641, „ukrywać”); פָּנֶיךָ (6440, „oblicze/twarz”); מִמֶּֽנִּי (4480)."
+    },
+    {
+      "id": "orig.PSA.88.16",
+      "verseNumber": 16,
+      "text": "עָנִי אֲנִי וְגֹוֵעַ מִנֹּעַר נָשָׂאתִי אֵמֶיךָ אָפֽוּנָה ׃ ‘ānî ’ănî wəḡôwēa‘ minnō‘ar; nāśā’ṯî ’êmeyḵā ’āp̄ûnâ. Lematy: עָנִי (6041, „ubogi”); אֲנִי (589, „ja”); וְגֹוֵעַ (1478, „umierać”); מִנֹּעַר (5290, „młodość”); נָשָׂאתִי (5375, „dźwigać”); אֵמֶיךָ (367, „groza”); אָפֽוּנָה (6323, „być bezradnym”)."
+    },
+    {
+      "id": "orig.PSA.88.17",
+      "verseNumber": 17,
+      "text": "עָלַי עָבְרוּ חֲרוֹנֶיךָ בִּעוּתֶיךָ צִמְּתוּתֻֽנִי ׃ ‘ālay ‘āḇrû ḥărôneyḵā; bi‘ûteyḵā ṣiməṯûṯûnî. Lematy: עָלַי (5921, „na/przeciw”); עָבְרוּ (5674, „rozgniewać się”); חֲרוֹנֶיךָ (2740, „żar gniewu”); בִּעוּתֶיךָ (1161, „przerażenie”); צִמְּתוּתֻֽנִי (6789, „zgładzić”)."
+    },
+    {
+      "id": "orig.PSA.88.18",
+      "verseNumber": 18,
+      "text": "סַבּוּנִי כַמַּיִם כָּל הַיּוֹם הִקִּיפוּ עָלַי יָֽחַד ׃ saḇḇûnî ḵammayim kol-hayyôm; hiqqîp̄û ‘ālay yāḥaḏ. Lematy: סַבּוּנִי (5437, „otaczać”); כַמַּיִם (4325, „woda”); כָּל (3605, „wszystko/cały”); הַיּוֹם (3117, „dzień”); הִקִּיפוּ (5362, „osaczać”); עָלַי (5921, „na/przeciw”); יָֽחַד (3162, „razem/jednomyślnie”)."
+    },
+    {
+      "id": "orig.PSA.88.19",
+      "verseNumber": 19,
+      "text": "הִרְחַקְתָּ מִמֶּנִּי אֹהֵב וָרֵעַ מְֽיֻדָּעַי מַחְשָֽׁךְ ׃ hirḥaqtā mimmennî ’ōhēḇ wārēa‘; məyyudā‘ay maḥšāḵ. Lematy: הִרְחַקְתָּ (7368, „oddalić”); מִמֶּנִּי (4480); אֹהֵב (157, „miłować”); וָרֵעַ (7453, „towarzysz”); מְֽיֻדָּעַי (3045, „wiedzieć/poznać”); מַחְשָֽׁךְ (4285, „ciemność”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.88.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: lament bez pocieszenia. Psalm nie kończy się chwałą ani odpowiedzią — kończy się ciemnością jako jedynym znajomym. Przekład nie łagodzi tego zakończenia i niczego nie dopisuje. Łuk psalmu: wołanie dniem i nocą → dusza nasycona nieszczęściami → zaliczony do schodzących do dołu → najgłębszy dół, fale zapalczywości → znajomi oddaleni, zamknięty → oko omdlewa, dłonie wyciągnięte → pytania o umarłych, grób i ciemność → „ja zaś wołam” rano → „dlaczego odrzucasz?” → ubogi i umierający od młodości → gniewy i przerażenia → otoczony jak wodą → ciemność moim znajomym. חֶסֶד występuje raz, w pytaniu: „Czy w grobie opowiada się Twoją wierną miłość?” Karta decyzji obowiązkowa; odpowiednik nieujednolicony do decyzji Prezesa. „Boże mojego zbawienia” na początku i ciemność na końcu: psalmista trzyma się tytułu Boga, którego nie doświadcza. To jest wiara tego psalmu — wołanie bez dowodu. Pytania o umarłych (cud, cienie, grób, miejsce zagłady, ziemia zapomnienia) nie otrzymują odpowiedzi w psalmie. Zostawiam je jako pytania. „Ja zaś wołam do Ciebie” — jedyny zwrot psalmu: po pytaniach o grób psalmista wraca do wołania rano. Nie ma tu triumfu, jest wytrwałość. Znajomi, przyjaciel, towarzysz znikają; zostaje ciemność. Psalm nazywa samotność po imieniu i nie udaje, że jest inaczej. Karty decyzji חֶסֶד — חַסְדֶּךָ (polski werset 11), karta obowiązkowa. A) „wierna miłość” w brzmieniu przyjętym w Przekładzie tego wersetu (rekomenduję dla tego miejsca; oddaje wierność przymierzu) czy B) „łaska” (krócej i śpiewniej) czy C) „dobroć” (najprostsze, lecz najsłabiej oddaje wierność przymierzu)? Ostateczne ujednolicenie odpowiednika חֶסֶד w całej BCC należy do Prezesa; do jego decyzji odpowiednik pozostaje nieujednolicony. Status: YELLOW. אָפוּנָה (hebrajski werset szesnasty). A) „i jestem bezradny” (rekomenduję; sens słowa niepewny, oddaję stan psalmisty) czy B) „i jestem odrętwiały” (inny odcień tego samego niepewnego słowa)? Status: YELLOW. מְיֻדָּעַי מַחְשָׁךְ (hebrajski werset dziewiętnasty). A) „ciemność jest moim znajomym” (rekomenduję; dosłowny, wstrząsający obraz zakończenia) czy B) „moi znajomi są w ciemności” (łagodniej, lecz zmienia zakończenie psalmu)? Status: YELLOW. רְפָאִים (hebrajski werset jedenasty). A) „cienie” (rekomenduję; umarli jako cienie) czy B) „zmarli” (jaśniej, lecz gubi obraz cieni)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 19; wersety Przekładu: 18 (nagłówek bez numeru); wystąpienia חֶסֶד: 1; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.88.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm jest dla człowieka, któremu nie pomaga pocieszanie. Bóg umieścił w Piśmie modlitwę bez szczęśliwego zakończenia — i to znaczy, że ciemność też może być wypowiedziana przed Nim. Pytania: Czy potrafię wołać do Boga także wtedy, gdy nie widzę odpowiedzi? Czy jestem przy kimś, dla kogo ciemność jest jedynym znajomym, nie uciekając od jego lamentu? Gest na dziś: bądź obecny przy kimś cierpiącym bez poprawiania jego psalmu — słuchaj i módl się z nim. Modlitwa: PANIE, Boże mojego zbawienia, dniem wołam, nocą jestem przed Tobą. Nakłoń ucha na moje wołanie. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

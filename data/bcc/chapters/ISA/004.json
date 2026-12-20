@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "ISA",
+  "slug": "izajasza",
+  "bookName": "Księga Izajasza",
+  "shortRef": "Iz 4",
+  "chapter": 4,
+  "chapterTitle": "Księga Izajasza — Rozdział 4",
+  "expectedVerseCount": 6,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/4/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Latorośl PANA",
+      "startVerse": 1,
+      "endVerse": 6
+    }
+  ],
+  "verses": [
+    {
+      "id": "ISA.4.1",
+      "number": 1,
+      "text": "I pochwyci siedem kobiet jednego męża w owym dniu, mówiąc: Swój chleb będziemy jeść i swoją odzież nosić; tylko niech twoje imię będzie nad nami wzywane — zdejmij naszą hańbę!",
+      "sourceRefs": [
+        "orig.ISA.4.1"
+      ]
+    },
+    {
+      "id": "ISA.4.2",
+      "number": 2,
+      "text": "W owym dniu latorośl PANA będzie ku ozdobie i chwale, a owoc ziemi ku dumie i ozdobie dla ocalałych Izraela.",
+      "sourceRefs": [
+        "orig.ISA.4.2"
+      ]
+    },
+    {
+      "id": "ISA.4.3",
+      "number": 3,
+      "text": "I stanie się: kto pozostanie na Syjonie i kto zostanie w Jerozolimie, świętym będzie nazwany — każdy zapisany do życia w Jerozolimie —",
+      "sourceRefs": [
+        "orig.ISA.4.3"
+      ]
+    },
+    {
+      "id": "ISA.4.4",
+      "number": 4,
+      "text": "gdy Pan obmyje brud córek Syjonu i zmyje krew Jerozolimy z jej wnętrza duchem sądu i duchem spalenia.",
+      "sourceRefs": [
+        "orig.ISA.4.4"
+      ]
+    },
+    {
+      "id": "ISA.4.5",
+      "number": 5,
+      "text": "I stworzy PAN nad całym miejscem góry Syjon i nad jej zgromadzeniami obłok dymu we dnie i blask ognia płonącego w nocy, bo nad całą chwałą będzie baldachim.",
+      "sourceRefs": [
+        "orig.ISA.4.5"
+      ]
+    },
+    {
+      "id": "ISA.4.6",
+      "number": 6,
+      "text": "I będzie szałas na cień we dnie przed upałem, na schronienie i ukrycie przed burzą i deszczem.",
+      "sourceRefs": [
+        "orig.ISA.4.6"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.ISA.4.1",
+      "verseNumber": 1,
+      "text": "וְהֶחֱזִיקוּ שֶׁבַע נָשִׁים בְּאִישׁ אֶחָד בַּיּוֹם הַהוּא לֵאמֹר לַחְמֵנוּ נֹאכֵל וְשִׂמְלָתֵנוּ נִלְבָּשׁ רַק יִקָּרֵא שִׁמְךָ עָלֵינוּ אֱסֹף חֶרְפָּתֵֽנוּ Lematy (Strong): 2388, 7651, 802, 376, 259, 3117, 1931, 559, 3899, 398, 8071, 3847, 7535, 7121, 8034, 5921, 622, 2781."
+    },
+    {
+      "id": "orig.ISA.4.2",
+      "verseNumber": 2,
+      "text": "בַּיּוֹם הַהוּא יִֽהְיֶה צֶמַח יְהוָה לִצְבִי וּלְכָבוֹד וּפְרִי הָאָרֶץ לְגָאוֹן וּלְתִפְאֶרֶת לִפְלֵיטַת יִשְׂרָאֵֽל Lematy (Strong): 3117, 1931, 1961, 6780, 3068, 6643, 3519, 6529, 776, 1347, 8597, 6413, 3478."
+    },
+    {
+      "id": "orig.ISA.4.3",
+      "verseNumber": 3,
+      "text": "וְהָיָה הַנִּשְׁאָר בְּצִיּוֹן וְהַנּוֹתָר בִּירוּשָׁלִַם קָדוֹשׁ יֵאָמֶר לוֹ כָּל הַכָּתוּב לַחַיִּים בִּירוּשָׁלִָֽם Lematy (Strong): 1961, 7604, 6726, 3498, 3389, 6918, 559, 3605, 3789, 2416, 3389."
+    },
+    {
+      "id": "orig.ISA.4.4",
+      "verseNumber": 4,
+      "text": "אִם רָחַץ אֲדֹנָי אֵת צֹאַת בְּנוֹת צִיּוֹן וְאֶת דְּמֵי יְרוּשָׁלִַם יָדִיחַ מִקִּרְבָּהּ בְּרוּחַ מִשְׁפָּט וּבְרוּחַ בָּעֵֽר Lematy (Strong): 518, 7364, 136, 853, 6675, 1323, 6726, 853, 1818, 3389, 1740, 7130, 7307, 4941, 7307, 1197."
+    },
+    {
+      "id": "orig.ISA.4.5",
+      "verseNumber": 5,
+      "text": "וּבָרָא יְהוָה עַל כָּל מְכוֹן הַר צִיּוֹן וְעַל מִקְרָאֶהָ עָנָן יוֹמָם וְעָשָׁן וְנֹגַהּ אֵשׁ לֶהָבָה לָיְלָה כִּי עַל כָּל כָּבוֹד חֻפָּֽה Lematy (Strong): 1254, 3068, 5921, 3605, 4349, 2022, 6726, 5921, 4744, 6051, 3119, 6227, 5051, 784, 3852, 3915, 3588, 5921, 3605, 3519, 2646."
+    },
+    {
+      "id": "orig.ISA.4.6",
+      "verseNumber": 6,
+      "text": "וְסֻכָּה תִּהְיֶה לְצֵל יוֹמָם מֵחֹרֶב וּלְמַחְסֶה וּלְמִסְתּוֹר מִזֶּרֶם וּמִמָּטָֽר Lematy (Strong): 5521, 1961, 6738, 3119, 2721, 4268, 4563, 2230, 4306."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.ISA.4.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: krótki rozdział przejścia: po sądzie nad córkami Syjonu obraz hańby, a potem latorośl, święta resztka i osłona chwały. Łuk rozdziału: siedem kobiet i jeden mąż → latorośl PANA ku chwale → resztka święta, zapisana do życia → obmycie brudu i krwi duchem sądu i spalenia → obłok we dnie i ogień w nocy → szałas na cień i schronienie. חֶסֶד w tym rozdziale nie występuje; karta obowiązkowa nie powstaje. צֶמַח יְהוָה „latorośl PANA” — obraz wzrostu po spustoszeniu; przekład nie dopisuje utożsamień, zostawia obraz oryginału. Obłok i ogień nawiązują do wędrówki ludu; tu osłaniają górę Syjon i jej zgromadzenia, a baldachim jest nad całą chwałą. Zapisany do życia — resztka nie jest anonimowa; każdy jest zapisany, nazwany świętym. Karty decyzji צֶמַח יְהוָה (werset drugi). A) „latorośl PANA” (rekomenduję; obraz roślinny oryginału, bez dopisywania utożsamień) czy B) „odrośl PANA” (synonim, mniej utrwalony w polszczyźnie biblijnej)? Status: YELLOW. אִם רָחַץ (werset czwarty). A) „gdy Pan obmyje” (rekomenduję; spójnik warunkowo-czasowy w kontekście zapowiedzi) czy B) „jeśli Pan obmyje” (warunek otwarty, słabiej łączy się z poprzednim wersetem)? Status: YELLOW. חֻפָּה (werset piąty). A) „baldachim” (rekomenduję; osłona nad chwałą) czy B) „zasłona ślubna” (dosłowniej wobec zwyczaju, węższy obraz)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 6; wersety Przekładu: 6; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.ISA.4.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Po sądzie Bóg nie zostawia pustki: latorośl rośnie, resztka jest zapisana do życia, a nad chwałą rozciąga się baldachim. Cień szałasu przed upałem to obraz Boga, który osłania swoich."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

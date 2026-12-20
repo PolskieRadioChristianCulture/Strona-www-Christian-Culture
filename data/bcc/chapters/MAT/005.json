@@ -1,0 +1,677 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "MAT",
+  "slug": "mateusza",
+  "bookName": "Ewangelia Mateusza",
+  "shortRef": "Mt 5",
+  "chapter": 5,
+  "chapterTitle": "Ewangelia Mateusza — Rozdział 5",
+  "expectedVerseCount": 48,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "sblgnt",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/mateusza/5/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Kazanie na górze: błogosławieństwa, sól i światło, Prawo wypełnione",
+      "startVerse": 1,
+      "endVerse": 48
+    }
+  ],
+  "verses": [
+    {
+      "id": "MAT.5.1",
+      "number": 1,
+      "text": "Zobaczywszy tłumy, wszedł na górę; a gdy usiadł, przystąpili do Niego Jego uczniowie.",
+      "sourceRefs": [
+        "orig.MAT.5.1"
+      ]
+    },
+    {
+      "id": "MAT.5.2",
+      "number": 2,
+      "text": "I otworzywszy usta, nauczał ich, mówiąc:",
+      "sourceRefs": [
+        "orig.MAT.5.2"
+      ]
+    },
+    {
+      "id": "MAT.5.3",
+      "number": 3,
+      "text": "Szczęśliwi ubodzy w duchu, bo do nich należy królestwo niebios.",
+      "sourceRefs": [
+        "orig.MAT.5.3"
+      ]
+    },
+    {
+      "id": "MAT.5.4",
+      "number": 4,
+      "text": "Szczęśliwi, którzy się smucą, bo oni będą pocieszeni.",
+      "sourceRefs": [
+        "orig.MAT.5.4"
+      ]
+    },
+    {
+      "id": "MAT.5.5",
+      "number": 5,
+      "text": "Szczęśliwi łagodni, bo oni odziedziczą ziemię.",
+      "sourceRefs": [
+        "orig.MAT.5.5"
+      ]
+    },
+    {
+      "id": "MAT.5.6",
+      "number": 6,
+      "text": "Szczęśliwi, którzy łakną i pragną sprawiedliwości, bo oni będą nasyceni.",
+      "sourceRefs": [
+        "orig.MAT.5.6"
+      ]
+    },
+    {
+      "id": "MAT.5.7",
+      "number": 7,
+      "text": "Szczęśliwi miłosierni, bo oni dostąpią miłosierdzia.",
+      "sourceRefs": [
+        "orig.MAT.5.7"
+      ]
+    },
+    {
+      "id": "MAT.5.8",
+      "number": 8,
+      "text": "Szczęśliwi czystego serca, bo oni będą oglądać Boga.",
+      "sourceRefs": [
+        "orig.MAT.5.8"
+      ]
+    },
+    {
+      "id": "MAT.5.9",
+      "number": 9,
+      "text": "Szczęśliwi czyniący pokój, bo oni będą nazwani synami Boga.",
+      "sourceRefs": [
+        "orig.MAT.5.9"
+      ]
+    },
+    {
+      "id": "MAT.5.10",
+      "number": 10,
+      "text": "Szczęśliwi prześladowani z powodu sprawiedliwości, bo do nich należy królestwo niebios.",
+      "sourceRefs": [
+        "orig.MAT.5.10"
+      ]
+    },
+    {
+      "id": "MAT.5.11",
+      "number": 11,
+      "text": "Szczęśliwi jesteście, gdy was znieważają i prześladują, i kłamiąc, mówią wszelkie zło przeciw wam z mojego powodu.",
+      "sourceRefs": [
+        "orig.MAT.5.11"
+      ]
+    },
+    {
+      "id": "MAT.5.12",
+      "number": 12,
+      "text": "Radujcie się i weselcie, bo wielka jest wasza zapłata w niebiosach; tak bowiem prześladowali proroków, którzy byli przed wami.",
+      "sourceRefs": [
+        "orig.MAT.5.12"
+      ]
+    },
+    {
+      "id": "MAT.5.13",
+      "number": 13,
+      "text": "Wy jesteście solą ziemi. Lecz jeśli sól zwietrzeje, czym ją posolą? Do niczego już się nie nadaje, chyba że wyrzucona na zewnątrz, aby była deptana przez ludzi.",
+      "sourceRefs": [
+        "orig.MAT.5.13"
+      ]
+    },
+    {
+      "id": "MAT.5.14",
+      "number": 14,
+      "text": "Wy jesteście światłem świata. Nie może się ukryć miasto położone na górze.",
+      "sourceRefs": [
+        "orig.MAT.5.14"
+      ]
+    },
+    {
+      "id": "MAT.5.15",
+      "number": 15,
+      "text": "I nie zapalają lampy i nie stawiają jej pod korcem, lecz na świeczniku, i świeci wszystkim w domu.",
+      "sourceRefs": [
+        "orig.MAT.5.15"
+      ]
+    },
+    {
+      "id": "MAT.5.16",
+      "number": 16,
+      "text": "Tak niech świeci wasze światło przed ludźmi, aby widzieli wasze dobre czyny i chwalili waszego Ojca, który jest w niebiosach.",
+      "sourceRefs": [
+        "orig.MAT.5.16"
+      ]
+    },
+    {
+      "id": "MAT.5.17",
+      "number": 17,
+      "text": "Nie myślcie, że przyszedłem znieść Prawo albo Proroków; nie przyszedłem znieść, lecz wypełnić.",
+      "sourceRefs": [
+        "orig.MAT.5.17"
+      ]
+    },
+    {
+      "id": "MAT.5.18",
+      "number": 18,
+      "text": "Zaprawdę bowiem mówię wam: dopóki nie przeminą niebo i ziemia, ani jedna jota, ani jedna kreska nie przeminie z Prawa, aż wszystko się stanie.",
+      "sourceRefs": [
+        "orig.MAT.5.18"
+      ]
+    },
+    {
+      "id": "MAT.5.19",
+      "number": 19,
+      "text": "Kto więc zniósłby jedno z tych najmniejszych przykazań i tak nauczał ludzi, będzie nazwany najmniejszym w królestwie niebios; a kto by czynił i nauczał, ten będzie nazwany wielkim w królestwie niebios.",
+      "sourceRefs": [
+        "orig.MAT.5.19"
+      ]
+    },
+    {
+      "id": "MAT.5.20",
+      "number": 20,
+      "text": "Mówię wam bowiem: jeśli wasza sprawiedliwość nie będzie obfitować bardziej niż uczonych w Piśmie i faryzeuszy, na pewno nie wejdziecie do królestwa niebios.",
+      "sourceRefs": [
+        "orig.MAT.5.20"
+      ]
+    },
+    {
+      "id": "MAT.5.21",
+      "number": 21,
+      "text": "Słyszeliście, że powiedziano przodkom: »Nie będziesz zabijał«, a kto by zabił, będzie podlegał sądowi.",
+      "sourceRefs": [
+        "orig.MAT.5.21"
+      ]
+    },
+    {
+      "id": "MAT.5.22",
+      "number": 22,
+      "text": "A Ja wam mówię, że każdy, kto gniewa się na swojego brata, będzie podlegał sądowi; kto by powiedział swojemu bratu: »Raka«, będzie podlegał Wysokiej Radzie; a kto by powiedział: »Głupcze«, będzie podlegał gehennie ognia.",
+      "sourceRefs": [
+        "orig.MAT.5.22"
+      ]
+    },
+    {
+      "id": "MAT.5.23",
+      "number": 23,
+      "text": "Jeśli więc składasz swój dar na ołtarzu i tam przypomnisz sobie, że twój brat ma coś przeciw tobie,",
+      "sourceRefs": [
+        "orig.MAT.5.23"
+      ]
+    },
+    {
+      "id": "MAT.5.24",
+      "number": 24,
+      "text": "zostaw tam swój dar przed ołtarzem i idź najpierw pojednać się ze swoim bratem, a potem przyjdź i złóż swój dar.",
+      "sourceRefs": [
+        "orig.MAT.5.24"
+      ]
+    },
+    {
+      "id": "MAT.5.25",
+      "number": 25,
+      "text": "Bądź życzliwy swojemu przeciwnikowi szybko, dopóki jesteś z nim w drodze, aby przeciwnik nie wydał cię sędziemu, sędzia strażnikowi, a ty nie został wtrącony do więzienia.",
+      "sourceRefs": [
+        "orig.MAT.5.25"
+      ]
+    },
+    {
+      "id": "MAT.5.26",
+      "number": 26,
+      "text": "Zaprawdę mówię ci: na pewno stamtąd nie wyjdziesz, aż oddasz ostatni grosz.",
+      "sourceRefs": [
+        "orig.MAT.5.26"
+      ]
+    },
+    {
+      "id": "MAT.5.27",
+      "number": 27,
+      "text": "Słyszeliście, że powiedziano: »Nie będziesz cudzołożył«.",
+      "sourceRefs": [
+        "orig.MAT.5.27"
+      ]
+    },
+    {
+      "id": "MAT.5.28",
+      "number": 28,
+      "text": "A Ja wam mówię, że każdy, kto patrzy na kobietę, aby jej pożądać, już z nią cudzołożył w swoim sercu.",
+      "sourceRefs": [
+        "orig.MAT.5.28"
+      ]
+    },
+    {
+      "id": "MAT.5.29",
+      "number": 29,
+      "text": "Jeśli więc twoje prawe oko gorszy cię, wyłup je i odrzuć od siebie; lepiej bowiem dla ciebie, aby zginął jeden z twoich członków, niż żeby całe twoje ciało zostało wrzucone do gehenny.",
+      "sourceRefs": [
+        "orig.MAT.5.29"
+      ]
+    },
+    {
+      "id": "MAT.5.30",
+      "number": 30,
+      "text": "I jeśli twoja prawa ręka gorszy cię, odetnij ją i odrzuć od siebie; lepiej bowiem dla ciebie, aby zginął jeden z twoich członków, niż żeby całe twoje ciało odeszło do gehenny.",
+      "sourceRefs": [
+        "orig.MAT.5.30"
+      ]
+    },
+    {
+      "id": "MAT.5.31",
+      "number": 31,
+      "text": "Powiedziano też: »Kto odprawia swoją żonę, niech jej da list rozwodowy«.",
+      "sourceRefs": [
+        "orig.MAT.5.31"
+      ]
+    },
+    {
+      "id": "MAT.5.32",
+      "number": 32,
+      "text": "A Ja wam mówię, że każdy, kto odprawia swoją żonę — poza przyczyną nierządu — sprawia, że ona cudzołoży, a kto poślubia odprawioną, cudzołoży.",
+      "sourceRefs": [
+        "orig.MAT.5.32"
+      ]
+    },
+    {
+      "id": "MAT.5.33",
+      "number": 33,
+      "text": "Znów słyszeliście, że powiedziano przodkom: »Nie będziesz krzywo przysięgał, lecz dotrzymasz Panu swoich przysiąg«.",
+      "sourceRefs": [
+        "orig.MAT.5.33"
+      ]
+    },
+    {
+      "id": "MAT.5.34",
+      "number": 34,
+      "text": "A Ja wam mówię: wcale nie przysięgajcie; ani na niebo, bo jest tronem Boga,",
+      "sourceRefs": [
+        "orig.MAT.5.34"
+      ]
+    },
+    {
+      "id": "MAT.5.35",
+      "number": 35,
+      "text": "ani na ziemię, bo jest podnóżkiem Jego nóg, ani na Jerozolimę, bo jest miastem wielkiego Króla.",
+      "sourceRefs": [
+        "orig.MAT.5.35"
+      ]
+    },
+    {
+      "id": "MAT.5.36",
+      "number": 36,
+      "text": "Nie przysięgaj też na swoją głowę, bo nie możesz ani jednego włosa uczynić białym albo czarnym.",
+      "sourceRefs": [
+        "orig.MAT.5.36"
+      ]
+    },
+    {
+      "id": "MAT.5.37",
+      "number": 37,
+      "text": "Niech wasze słowo będzie: tak, tak; nie, nie; a co ponad to, jest od złego.",
+      "sourceRefs": [
+        "orig.MAT.5.37"
+      ]
+    },
+    {
+      "id": "MAT.5.38",
+      "number": 38,
+      "text": "Słyszeliście, że powiedziano: »Oko za oko i ząb za ząb«.",
+      "sourceRefs": [
+        "orig.MAT.5.38"
+      ]
+    },
+    {
+      "id": "MAT.5.39",
+      "number": 39,
+      "text": "A Ja wam mówię: nie sprzeciwiajcie się złemu; lecz kto cię uderzy w prawy policzek, nadstaw mu i drugi.",
+      "sourceRefs": [
+        "orig.MAT.5.39"
+      ]
+    },
+    {
+      "id": "MAT.5.40",
+      "number": 40,
+      "text": "Temu, kto chce się z tobą sądzić i wziąć twoją tunikę, zostaw i płaszcz.",
+      "sourceRefs": [
+        "orig.MAT.5.40"
+      ]
+    },
+    {
+      "id": "MAT.5.41",
+      "number": 41,
+      "text": "A kto cię zmusza do jednej mili, idź z nim dwie.",
+      "sourceRefs": [
+        "orig.MAT.5.41"
+      ]
+    },
+    {
+      "id": "MAT.5.42",
+      "number": 42,
+      "text": "Temu, kto cię prosi, daj, a od tego, kto chce od ciebie pożyczyć, nie odwracaj się.",
+      "sourceRefs": [
+        "orig.MAT.5.42"
+      ]
+    },
+    {
+      "id": "MAT.5.43",
+      "number": 43,
+      "text": "Słyszeliście, że powiedziano: »Będziesz miłował swojego bliźniego i nienawidził swojego nieprzyjaciela«.",
+      "sourceRefs": [
+        "orig.MAT.5.43"
+      ]
+    },
+    {
+      "id": "MAT.5.44",
+      "number": 44,
+      "text": "A Ja wam mówię: miłujcie swoich nieprzyjaciół i módlcie się za tych, którzy was prześladują,",
+      "sourceRefs": [
+        "orig.MAT.5.44"
+      ]
+    },
+    {
+      "id": "MAT.5.45",
+      "number": 45,
+      "text": "abyście stali się synami waszego Ojca, który jest w niebiosach, bo On sprawia, że Jego słońce wschodzi nad złymi i dobrymi, i spuszcza deszcz na sprawiedliwych i niesprawiedliwych.",
+      "sourceRefs": [
+        "orig.MAT.5.45"
+      ]
+    },
+    {
+      "id": "MAT.5.46",
+      "number": 46,
+      "text": "Jeśli bowiem miłujecie tych, którzy was miłują, jaką macie zapłatę? Czyż i celnicy nie czynią tego samego?",
+      "sourceRefs": [
+        "orig.MAT.5.46"
+      ]
+    },
+    {
+      "id": "MAT.5.47",
+      "number": 47,
+      "text": "I jeśli pozdrawiacie tylko swoich braci, co szczególnego czynicie? Czyż i poganie nie czynią tego samego?",
+      "sourceRefs": [
+        "orig.MAT.5.47"
+      ]
+    },
+    {
+      "id": "MAT.5.48",
+      "number": 48,
+      "text": "Bądźcie więc doskonali, jak doskonały jest wasz Ojciec niebieski.",
+      "sourceRefs": [
+        "orig.MAT.5.48"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.MAT.5.1",
+      "verseNumber": 1,
+      "text": "Ἰδὼν δὲ τοὺς ὄχλους ἀνέβη εἰς τὸ ὄρος· καὶ καθίσαντος αὐτοῦ προσῆλθαν αὐτῷ οἱ μαθηταὶ αὐτοῦ· Idōn de toys ochloys anebē eis to oros· kai kathisantos aytoy prosēlthan aytō oi mathētai aytoy· Lematy: ὁράω, δέ, ὁ, ὄχλος, ἀναβαίνω, εἰς, ὄρος, καί, καθίζω, αὐτός, προσέρχομαι, μαθητής."
+    },
+    {
+      "id": "orig.MAT.5.2",
+      "verseNumber": 2,
+      "text": "καὶ ἀνοίξας τὸ στόμα αὐτοῦ ἐδίδασκεν αὐτοὺς λέγων· kai anoixas to stoma aytoy edidasken aytoys legōn· Lematy: καί, ἀνοίγω, ὁ, στόμα, αὐτός, διδάσκω, λέγω."
+    },
+    {
+      "id": "orig.MAT.5.3",
+      "verseNumber": 3,
+      "text": "Μακάριοι οἱ πτωχοὶ τῷ πνεύματι, ὅτι αὐτῶν ἐστιν ἡ βασιλεία τῶν οὐρανῶν. Makarioi oi ptōchoi tō pneymati, oti aytōn estin ē basileia tōn oyranōn. Lematy: μακάριος, ὁ, πτωχός, πνεῦμα, ὅτι, αὐτός, εἰμί, βασιλεία, οὐρανός."
+    },
+    {
+      "id": "orig.MAT.5.4",
+      "verseNumber": 4,
+      "text": "μακάριοι οἱ πενθοῦντες, ὅτι αὐτοὶ παρακληθήσονται. makarioi oi penthoyntes, oti aytoi paraklēthēsontai. Lematy: μακάριος, ὁ, πενθέω, ὅτι, αὐτός, παρακαλέω."
+    },
+    {
+      "id": "orig.MAT.5.5",
+      "verseNumber": 5,
+      "text": "μακάριοι οἱ πραεῖς, ὅτι αὐτοὶ κληρονομήσουσι τὴν γῆν. makarioi oi praeis, oti aytoi klēronomēsoysi tēn gēn. Lematy: μακάριος, ὁ, πραΰς, ὅτι, αὐτός, κληρονομέω, γῆ."
+    },
+    {
+      "id": "orig.MAT.5.6",
+      "verseNumber": 6,
+      "text": "μακάριοι οἱ πεινῶντες καὶ διψῶντες τὴν δικαιοσύνην, ὅτι αὐτοὶ χορτασθήσονται. makarioi oi peinōntes kai dipsōntes tēn dikaiosynēn, oti aytoi chortasthēsontai. Lematy: μακάριος, ὁ, πεινάω, καί, διψάω, δικαιοσύνη, ὅτι, αὐτός, χορτάζω."
+    },
+    {
+      "id": "orig.MAT.5.7",
+      "verseNumber": 7,
+      "text": "μακάριοι οἱ ἐλεήμονες, ὅτι αὐτοὶ ἐλεηθήσονται. makarioi oi eleēmones, oti aytoi eleēthēsontai. Lematy: μακάριος, ὁ, ἐλεήμων, ὅτι, αὐτός, ἐλεάω."
+    },
+    {
+      "id": "orig.MAT.5.8",
+      "verseNumber": 8,
+      "text": "μακάριοι οἱ καθαροὶ τῇ καρδίᾳ, ὅτι αὐτοὶ τὸν θεὸν ὄψονται. makarioi oi katharoi tē kardia, oti aytoi ton theon opsontai. Lematy: μακάριος, ὁ, καθαρός, καρδία, ὅτι, αὐτός, θεός, ὁράω."
+    },
+    {
+      "id": "orig.MAT.5.9",
+      "verseNumber": 9,
+      "text": "μακάριοι οἱ εἰρηνοποιοί, ὅτι αὐτοὶ υἱοὶ θεοῦ κληθήσονται. makarioi oi eirēnopoioi, oti aytoi yioi theoy klēthēsontai. Lematy: μακάριος, ὁ, εἰρηνοποιός, ὅτι, αὐτός, υἱός, θεός, καλέω."
+    },
+    {
+      "id": "orig.MAT.5.10",
+      "verseNumber": 10,
+      "text": "μακάριοι οἱ δεδιωγμένοι ἕνεκεν δικαιοσύνης, ὅτι αὐτῶν ἐστιν ἡ βασιλεία τῶν οὐρανῶν. makarioi oi dediōgmenoi eneken dikaiosynēs, oti aytōn estin ē basileia tōn oyranōn. Lematy: μακάριος, ὁ, διώκω, ἕνεκεν, δικαιοσύνη, ὅτι, αὐτός, εἰμί, βασιλεία, οὐρανός."
+    },
+    {
+      "id": "orig.MAT.5.11",
+      "verseNumber": 11,
+      "text": "μακάριοί ἐστε ὅταν ὀνειδίσωσιν ὑμᾶς καὶ διώξωσιν καὶ εἴπωσιν πᾶν ⸀πονηρὸν καθ’ ὑμῶν ψευδόμενοι ἕνεκεν ἐμοῦ. makarioi este otan oneidisōsin ymas kai diōxōsin kai eipōsin pan ponēron kath’ ymōn pseydomenoi eneken emoy. Lematy: μακάριος, εἰμί, ὅταν, ὀνειδίζω, σύ, καί, διώκω, λέγω, πᾶς, πονηρός, κατά, ψεύδομαι, ἕνεκεν, ἐγώ."
+    },
+    {
+      "id": "orig.MAT.5.12",
+      "verseNumber": 12,
+      "text": "χαίρετε καὶ ἀγαλλιᾶσθε, ὅτι ὁ μισθὸς ὑμῶν πολὺς ἐν τοῖς οὐρανοῖς· οὕτως γὰρ ἐδίωξαν τοὺς προφήτας τοὺς πρὸ ὑμῶν. chairete kai agalliasthe, oti o misthos ymōn polys en tois oyranois· oytōs gar ediōxan toys prophētas toys pro ymōn. Lematy: χαίρω, καί, ἀγαλλιάω, ὅτι, ὁ, μισθός, σύ, πολύς, ἐν, οὐρανός, οὕτω(ς), γάρ, διώκω, προφήτης, πρό."
+    },
+    {
+      "id": "orig.MAT.5.13",
+      "verseNumber": 13,
+      "text": "Ὑμεῖς ἐστε τὸ ἅλας τῆς γῆς· ἐὰν δὲ τὸ ἅλας μωρανθῇ, ἐν τίνι ἁλισθήσεται; εἰς οὐδὲν ἰσχύει ἔτι εἰ μὴ ⸂βληθὲν ἔξω⸃ καταπατεῖσθαι ὑπὸ τῶν ἀνθρώπων. Ymeis este to alas tēs gēs· ean de to alas mōranthē, en tini alisthēsetai; eis oyden ischyei eti ei mē blēthen exō katapateisthai ypo tōn anthrōpōn. Lematy: σύ, εἰμί, ὁ, ἅλας, γῆ, ἐάν, δέ, μωραίνω, ἐν, τίς, ἁλίζω, εἰς, οὐδείς, ἰσχύω, ἔτι, εἰ, μή, βάλλω, ἔξω, καταπατέω, ὑπό, ἄνθρωπος."
+    },
+    {
+      "id": "orig.MAT.5.14",
+      "verseNumber": 14,
+      "text": "Ὑμεῖς ἐστε τὸ φῶς τοῦ κόσμου. οὐ δύναται πόλις κρυβῆναι ἐπάνω ὄρους κειμένη· Ymeis este to phōs toy kosmoy. oy dynatai polis krybēnai epanō oroys keimenē· Lematy: σύ, εἰμί, ὁ, φῶς, κόσμος, οὐ, δύναμαι, πόλις, κρύπτω, ἐπάνω, ὄρος, κεῖμαι."
+    },
+    {
+      "id": "orig.MAT.5.15",
+      "verseNumber": 15,
+      "text": "οὐδὲ καίουσιν λύχνον καὶ τιθέασιν αὐτὸν ὑπὸ τὸν μόδιον ἀλλ’ ἐπὶ τὴν λυχνίαν, καὶ λάμπει πᾶσιν τοῖς ἐν τῇ οἰκίᾳ. oyde kaioysin lychnon kai titheasin ayton ypo ton modion all’ epi tēn lychnian, kai lampei pasin tois en tē oikia. Lematy: οὐδέ, καίω, λύχνος, καί, τίθημι, αὐτός, ὑπό, ὁ, μόδιος, ἀλλά, ἐπί, λυχνία, λάμπω, πᾶς, ἐν, οἰκία."
+    },
+    {
+      "id": "orig.MAT.5.16",
+      "verseNumber": 16,
+      "text": "οὕτως λαμψάτω τὸ φῶς ὑμῶν ἔμπροσθεν τῶν ἀνθρώπων, ὅπως ἴδωσιν ὑμῶν τὰ καλὰ ἔργα καὶ δοξάσωσιν τὸν πατέρα ὑμῶν τὸν ἐν τοῖς οὐρανοῖς. oytōs lampsatō to phōs ymōn emprosthen tōn anthrōpōn, opōs idōsin ymōn ta kala erga kai doxasōsin ton patera ymōn ton en tois oyranois. Lematy: οὕτω(ς), λάμπω, ὁ, φῶς, σύ, ἔμπροσθεν, ἄνθρωπος, ὅπως, ὁράω, καλός, ἔργον, καί, δοξάζω, πατήρ, ἐν, οὐρανός."
+    },
+    {
+      "id": "orig.MAT.5.17",
+      "verseNumber": 17,
+      "text": "Μὴ νομίσητε ὅτι ἦλθον καταλῦσαι τὸν νόμον ἢ τοὺς προφήτας· οὐκ ἦλθον καταλῦσαι ἀλλὰ πληρῶσαι· Mē nomisēte oti ēlthon katalysai ton nomon ē toys prophētas· oyk ēlthon katalysai alla plērōsai· Lematy: μή, νομίζω, ὅτι, ἔρχομαι, καταλύω, ὁ, νόμος, ἤ, προφήτης, οὐ, ἀλλά, πληρόω."
+    },
+    {
+      "id": "orig.MAT.5.18",
+      "verseNumber": 18,
+      "text": "ἀμὴν γὰρ λέγω ὑμῖν, ἕως ἂν παρέλθῃ ὁ οὐρανὸς καὶ ἡ γῆ, ἰῶτα ἓν ἢ μία κεραία οὐ μὴ παρέλθῃ ἀπὸ τοῦ νόμου, ἕως ἂν πάντα γένηται. amēn gar legō ymin, eōs an parelthē o oyranos kai ē gē, iōta en ē mia keraia oy mē parelthē apo toy nomoy, eōs an panta genētai. Lematy: ἀμήν, γάρ, λέγω, σύ, ἕως, ἄν, παρέρχομαι, ὁ, οὐρανός, καί, γῆ, ἰῶτα, εἷς, ἤ, κεραία, οὐ, μή, ἀπό, νόμος, πᾶς, γίνομαι."
+    },
+    {
+      "id": "orig.MAT.5.19",
+      "verseNumber": 19,
+      "text": "ὃς ἐὰν οὖν λύσῃ μίαν τῶν ἐντολῶν τούτων τῶν ἐλαχίστων καὶ διδάξῃ οὕτως τοὺς ἀνθρώπους, ἐλάχιστος κληθήσεται ἐν τῇ βασιλείᾳ τῶν οὐρανῶν· ὃς δ’ ἂν ποιήσῃ καὶ διδάξῃ, οὗτος μέγας κληθήσεται ἐν τῇ βασιλείᾳ τῶν οὐρανῶν. os ean oyn lysē mian tōn entolōn toytōn tōn elachistōn kai didaxē oytōs toys anthrōpoys, elachistos klēthēsetai en tē basileia tōn oyranōn· os d’ an poiēsē kai didaxē, oytos megas klēthēsetai en tē basileia tōn oyranōn. Lematy: ὅς, ἐάν, οὖν, λύω, εἷς, ὁ, ἐντολή, οὗτος, ἐλάχιστος, καί, διδάσκω, οὕτω(ς), ἄνθρωπος, καλέω, ἐν, βασιλεία, οὐρανός, δέ, ἄν, ποιέω, μέγας."
+    },
+    {
+      "id": "orig.MAT.5.20",
+      "verseNumber": 20,
+      "text": "λέγω γὰρ ὑμῖν ὅτι ἐὰν μὴ περισσεύσῃ ⸂ὑμῶν ἡ δικαιοσύνη⸃ πλεῖον τῶν γραμματέων καὶ Φαρισαίων, οὐ μὴ εἰσέλθητε εἰς τὴν βασιλείαν τῶν οὐρανῶν. legō gar ymin oti ean mē perisseysē ymōn ē dikaiosynē pleion tōn grammateōn kai Pharisaiōn, oy mē eiselthēte eis tēn basileian tōn oyranōn. Lematy: λέγω, γάρ, σύ, ὅτι, ἐάν, μή, περισσεύω, ὁ, δικαιοσύνη, πολύς, γραμματεύς, καί, Φαρισαῖος, οὐ, εἰσέρχομαι, εἰς, βασιλεία, οὐρανός."
+    },
+    {
+      "id": "orig.MAT.5.21",
+      "verseNumber": 21,
+      "text": "Ἠκούσατε ὅτι ἐρρέθη τοῖς ἀρχαίοις· Οὐ φονεύσεις· ὃς δ’ ἂν φονεύσῃ, ἔνοχος ἔσται τῇ κρίσει. Ēkoysate oti errethē tois archaiois· Oy phoneyseis· os d’ an phoneysē, enochos estai tē krisei. Lematy: ἀκούω, ὅτι, λέγω, ὁ, ἀρχαῖος, οὐ, φονεύω, ὅς, δέ, ἄν, ἔνοχος, εἰμί, κρίσις."
+    },
+    {
+      "id": "orig.MAT.5.22",
+      "verseNumber": 22,
+      "text": "ἐγὼ δὲ λέγω ὑμῖν ὅτι πᾶς ὁ ὀργιζόμενος τῷ ἀδελφῷ ⸀αὐτοῦ ἔνοχος ἔσται τῇ κρίσει· ὃς δ’ ἂν εἴπῃ τῷ ἀδελφῷ αὐτοῦ· Ῥακά, ἔνοχος ἔσται τῷ συνεδρίῳ· ὃς δ’ ἂν εἴπῃ· Μωρέ, ἔνοχος ἔσται εἰς τὴν γέενναν τοῦ πυρός. egō de legō ymin oti pas o orgizomenos tō adelphō aytoy enochos estai tē krisei· os d’ an eipē tō adelphō aytoy· Raka, enochos estai tō synedriō· os d’ an eipē· Mōre, enochos estai eis tēn geennan toy pyros. Lematy: ἐγώ, δέ, λέγω, σύ, ὅτι, πᾶς, ὁ, ὀργίζομαι, ἀδελφός, αὐτός, ἔνοχος, εἰμί, κρίσις, ὅς, ἄν, ῥακά, συνέδριον, μωρός, εἰς, γέεννα, πῦρ."
+    },
+    {
+      "id": "orig.MAT.5.23",
+      "verseNumber": 23,
+      "text": "ἐὰν οὖν προσφέρῃς τὸ δῶρόν σου ἐπὶ τὸ θυσιαστήριον κἀκεῖ μνησθῇς ὅτι ὁ ἀδελφός σου ἔχει τι κατὰ σοῦ, ean oyn prospherēs to dōron soy epi to thysiastērion kakei mnēsthēs oti o adelphos soy echei ti kata soy, Lematy: ἐάν, οὖν, προσφέρω, ὁ, δῶρον, σύ, ἐπί, θυσιαστήριον, κἀκεῖ, μιμνῄσκομαι, ὅτι, ἀδελφός, ἔχω, τις, κατά."
+    },
+    {
+      "id": "orig.MAT.5.24",
+      "verseNumber": 24,
+      "text": "ἄφες ἐκεῖ τὸ δῶρόν σου ἔμπροσθεν τοῦ θυσιαστηρίου καὶ ὕπαγε πρῶτον διαλλάγηθι τῷ ἀδελφῷ σου, καὶ τότε ἐλθὼν πρόσφερε τὸ δῶρόν σου. aphes ekei to dōron soy emprosthen toy thysiastērioy kai ypage prōton diallagēthi tō adelphō soy, kai tote elthōn prosphere to dōron soy. Lematy: ἀφίημι, ἐκεῖ, ὁ, δῶρον, σύ, ἔμπροσθεν, θυσιαστήριον, καί, ὑπάγω, πρῶτος, διαλλάσσομαι, ἀδελφός, τότε, ἔρχομαι, προσφέρω."
+    },
+    {
+      "id": "orig.MAT.5.25",
+      "verseNumber": 25,
+      "text": "ἴσθι εὐνοῶν τῷ ἀντιδίκῳ σου ταχὺ ἕως ὅτου εἶ ⸂μετ’ αὐτοῦ ἐν τῇ ὁδῷ⸃, μήποτέ σε παραδῷ ὁ ἀντίδικος τῷ κριτῇ, καὶ ὁ ⸀κριτὴς τῷ ὑπηρέτῃ, καὶ εἰς φυλακὴν βληθήσῃ· isthi eynoōn tō antidikō soy tachy eōs otoy ei met’ aytoy en tē odō, mēpote se paradō o antidikos tō kritē, kai o kritēs tō ypēretē, kai eis phylakēn blēthēsē· Lematy: εἰμί, εὐνοέω, ὁ, ἀντίδικος, σύ, ταχύς, ἕως, ὅστις, μετά, αὐτός, ἐν, ὁδός, μήποτε, παραδίδωμι, κριτής, καί, ὑπηρέτης, εἰς, φυλακή, βάλλω."
+    },
+    {
+      "id": "orig.MAT.5.26",
+      "verseNumber": 26,
+      "text": "ἀμὴν λέγω σοι, οὐ μὴ ἐξέλθῃς ἐκεῖθεν ἕως ἂν ἀποδῷς τὸν ἔσχατον κοδράντην. amēn legō soi, oy mē exelthēs ekeithen eōs an apodōs ton eschaton kodrantēn. Lematy: ἀμήν, λέγω, σύ, οὐ, μή, ἐξέρχομαι, ἐκεῖθεν, ἕως, ἄν, ἀποδίδωμι, ὁ, ἔσχατος, κοδράντης."
+    },
+    {
+      "id": "orig.MAT.5.27",
+      "verseNumber": 27,
+      "text": "Ἠκούσατε ὅτι ἐρρέθη· Οὐ μοιχεύσεις. Ēkoysate oti errethē· Oy moicheyseis. Lematy: ἀκούω, ὅτι, λέγω, οὐ, μοιχεύω."
+    },
+    {
+      "id": "orig.MAT.5.28",
+      "verseNumber": 28,
+      "text": "ἐγὼ δὲ λέγω ὑμῖν ὅτι πᾶς ὁ βλέπων γυναῖκα πρὸς τὸ ἐπιθυμῆσαι αὐτὴν ἤδη ἐμοίχευσεν αὐτὴν ἐν τῇ καρδίᾳ αὐτοῦ. egō de legō ymin oti pas o blepōn gynaika pros to epithymēsai aytēn ēdē emoicheysen aytēn en tē kardia aytoy. Lematy: ἐγώ, δέ, λέγω, σύ, ὅτι, πᾶς, ὁ, βλέπω, γυνή, πρός, ἐπιθυμέω, αὐτός, ἤδη, μοιχεύω, ἐν, καρδία."
+    },
+    {
+      "id": "orig.MAT.5.29",
+      "verseNumber": 29,
+      "text": "εἰ δὲ ὁ ὀφθαλμός σου ὁ δεξιὸς σκανδαλίζει σε, ἔξελε αὐτὸν καὶ βάλε ἀπὸ σοῦ, συμφέρει γάρ σοι ἵνα ἀπόληται ἓν τῶν μελῶν σου καὶ μὴ ὅλον τὸ σῶμά σου βληθῇ εἰς γέενναν. ei de o ophthalmos soy o dexios skandalizei se, exele ayton kai bale apo soy, sympherei gar soi ina apolētai en tōn melōn soy kai mē olon to sōma soy blēthē eis geennan. Lematy: εἰ, δέ, ὁ, ὀφθαλμός, σύ, δεξιός, σκανδαλίζω, ἐξαιρέω, αὐτός, καί, βάλλω, ἀπό, συμφέρω, γάρ, ἵνα, ἀπόλλυμι, εἷς, μέλος, μή, ὅλος, σῶμα, εἰς, γέεννα."
+    },
+    {
+      "id": "orig.MAT.5.30",
+      "verseNumber": 30,
+      "text": "καὶ εἰ ἡ δεξιά σου χεὶρ σκανδαλίζει σε, ἔκκοψον αὐτὴν καὶ βάλε ἀπὸ σοῦ, συμφέρει γάρ σοι ἵνα ἀπόληται ἓν τῶν μελῶν σου καὶ μὴ ὅλον τὸ σῶμά σου ⸂εἰς γέενναν ἀπέλθῃ⸃. kai ei ē dexia soy cheir skandalizei se, ekkopson aytēn kai bale apo soy, sympherei gar soi ina apolētai en tōn melōn soy kai mē olon to sōma soy eis geennan apelthē. Lematy: καί, εἰ, ὁ, δεξιός, σύ, χείρ, σκανδαλίζω, ἐκκόπτω, αὐτός, βάλλω, ἀπό, συμφέρω, γάρ, ἵνα, ἀπόλλυμι, εἷς, μέλος, μή, ὅλος, σῶμα, εἰς, γέεννα, ἀπέρχομαι."
+    },
+    {
+      "id": "orig.MAT.5.31",
+      "verseNumber": 31,
+      "text": "Ἐρρέθη ⸀δέ· Ὃς ἂν ἀπολύσῃ τὴν γυναῖκα αὐτοῦ, δότω αὐτῇ ἀποστάσιον. Errethē de· Os an apolysē tēn gynaika aytoy, dotō aytē apostasion. Lematy: λέγω, δέ, ὅς, ἄν, ἀπολύω, ὁ, γυνή, αὐτός, δίδωμι, ἀποστάσιον."
+    },
+    {
+      "id": "orig.MAT.5.32",
+      "verseNumber": 32,
+      "text": "ἐγὼ δὲ λέγω ὑμῖν ὅτι ⸂πᾶς ὁ ἀπολύων⸃ τὴν γυναῖκα αὐτοῦ παρεκτὸς λόγου πορνείας ποιεῖ αὐτὴν ⸀μοιχευθῆναι, καὶ ὃς ἐὰν ἀπολελυμένην γαμήσῃ μοιχᾶται. egō de legō ymin oti pas o apolyōn tēn gynaika aytoy parektos logoy porneias poiei aytēn moicheythēnai, kai os ean apolelymenēn gamēsē moichatai. Lematy: ἐγώ, δέ, λέγω, σύ, ὅτι, πᾶς, ὁ, ἀπολύω, γυνή, αὐτός, παρεκτός, λόγος, πορνεία, ποιέω, μοιχεύω, καί, ὅς, ἐάν, γαμέω, μοιχάομαι."
+    },
+    {
+      "id": "orig.MAT.5.33",
+      "verseNumber": 33,
+      "text": "Πάλιν ἠκούσατε ὅτι ἐρρέθη τοῖς ἀρχαίοις· Οὐκ ἐπιορκήσεις, ἀποδώσεις δὲ τῷ κυρίῳ τοὺς ὅρκους σου. Palin ēkoysate oti errethē tois archaiois· Oyk epiorkēseis, apodōseis de tō kyriō toys orkoys soy. Lematy: πάλιν, ἀκούω, ὅτι, λέγω, ὁ, ἀρχαῖος, οὐ, ἐπιορκέω, ἀποδίδωμι, δέ, κύριος, ὅρκος, σύ."
+    },
+    {
+      "id": "orig.MAT.5.34",
+      "verseNumber": 34,
+      "text": "ἐγὼ δὲ λέγω ὑμῖν μὴ ὀμόσαι ὅλως· μήτε ἐν τῷ οὐρανῷ, ὅτι θρόνος ἐστὶν τοῦ θεοῦ· egō de legō ymin mē omosai olōs· mēte en tō oyranō, oti thronos estin toy theoy· Lematy: ἐγώ, δέ, λέγω, σύ, μή, ὀμνύω, ὅλως, μήτε, ἐν, ὁ, οὐρανός, ὅτι, θρόνος, εἰμί, θεός."
+    },
+    {
+      "id": "orig.MAT.5.35",
+      "verseNumber": 35,
+      "text": "μήτε ἐν τῇ γῇ, ὅτι ὑποπόδιόν ἐστιν τῶν ποδῶν αὐτοῦ· μήτε εἰς Ἱεροσόλυμα, ὅτι πόλις ἐστὶν τοῦ μεγάλου βασιλέως· mēte en tē gē, oti ypopodion estin tōn podōn aytoy· mēte eis Ierosolyma, oti polis estin toy megaloy basileōs· Lematy: μήτε, ἐν, ὁ, γῆ, ὅτι, ὑποπόδιον, εἰμί, πούς, αὐτός, εἰς, Ἱεροσόλυμα, πόλις, μέγας, βασιλεύς."
+    },
+    {
+      "id": "orig.MAT.5.36",
+      "verseNumber": 36,
+      "text": "μήτε ἐν τῇ κεφαλῇ σου ὀμόσῃς, ὅτι οὐ δύνασαι μίαν τρίχα λευκὴν ⸂ποιῆσαι ἢ μέλαιναν⸃. mēte en tē kephalē soy omosēs, oti oy dynasai mian tricha leykēn poiēsai ē melainan. Lematy: μήτε, ἐν, ὁ, κεφαλή, σύ, ὀμνύω, ὅτι, οὐ, δύναμαι, εἷς, θρίξ, λευκός, ποιέω, ἤ, μέλας."
+    },
+    {
+      "id": "orig.MAT.5.37",
+      "verseNumber": 37,
+      "text": "ἔστω δὲ ὁ λόγος ὑμῶν ναὶ ναί, οὒ οὔ· τὸ δὲ περισσὸν τούτων ἐκ τοῦ πονηροῦ ἐστιν. estō de o logos ymōn nai nai, oy oy· to de perisson toytōn ek toy ponēroy estin. Lematy: εἰμί, δέ, ὁ, λόγος, σύ, ναί, οὔ, περισσός, οὗτος, ἐκ, πονηρός."
+    },
+    {
+      "id": "orig.MAT.5.38",
+      "verseNumber": 38,
+      "text": "Ἠκούσατε ὅτι ἐρρέθη· Ὀφθαλμὸν ἀντὶ ὀφθαλμοῦ καὶ ὀδόντα ἀντὶ ὀδόντος. Ēkoysate oti errethē· Ophthalmon anti ophthalmoy kai odonta anti odontos. Lematy: ἀκούω, ὅτι, λέγω, ὀφθαλμός, ἀντί, καί, ὀδούς."
+    },
+    {
+      "id": "orig.MAT.5.39",
+      "verseNumber": 39,
+      "text": "ἐγὼ δὲ λέγω ὑμῖν μὴ ἀντιστῆναι τῷ πονηρῷ· ἀλλ’ ὅστις σε ⸀ῥαπίζει ⸀εἰς τὴν δεξιὰν ⸀σιαγόνα, στρέψον αὐτῷ καὶ τὴν ἄλλην· egō de legō ymin mē antistēnai tō ponērō· all’ ostis se rapizei eis tēn dexian siagona, strepson aytō kai tēn allēn· Lematy: ἐγώ, δέ, λέγω, σύ, μή, ἀνθίστημι, ὁ, πονηρός, ἀλλά, ὅστις, ῥαπίζω, εἰς, δεξιός, σιαγών, στρέφω, αὐτός, καί, ἄλλος."
+    },
+    {
+      "id": "orig.MAT.5.40",
+      "verseNumber": 40,
+      "text": "καὶ τῷ θέλοντί σοι κριθῆναι καὶ τὸν χιτῶνά σου λαβεῖν, ἄφες αὐτῷ καὶ τὸ ἱμάτιον· kai tō thelonti soi krithēnai kai ton chitōna soy labein, aphes aytō kai to imation· Lematy: καί, ὁ, θέλω, σύ, κρίνω, χιτών, λαμβάνω, ἀφίημι, αὐτός, ἱμάτιον."
+    },
+    {
+      "id": "orig.MAT.5.41",
+      "verseNumber": 41,
+      "text": "καὶ ὅστις σε ἀγγαρεύσει μίλιον ἕν, ὕπαγε μετ’ αὐτοῦ δύο. kai ostis se aggareysei milion en, ypage met’ aytoy dyo. Lematy: καί, ὅστις, σύ, ἀγγαρεύω, μίλιον, εἷς, ὑπάγω, μετά, αὐτός, δύο."
+    },
+    {
+      "id": "orig.MAT.5.42",
+      "verseNumber": 42,
+      "text": "τῷ αἰτοῦντί σε ⸀δός, καὶ τὸν θέλοντα ἀπὸ σοῦ δανίσασθαι μὴ ἀποστραφῇς. tō aitoynti se dos, kai ton thelonta apo soy danisasthai mē apostraphēs. Lematy: ὁ, αἰτέω, σύ, δίδωμι, καί, θέλω, ἀπό, δανείζω, μή, ἀποστρέφω."
+    },
+    {
+      "id": "orig.MAT.5.43",
+      "verseNumber": 43,
+      "text": "Ἠκούσατε ὅτι ἐρρέθη· Ἀγαπήσεις τὸν πλησίον σου καὶ μισήσεις τὸν ἐχθρόν σου. Ēkoysate oti errethē· Agapēseis ton plēsion soy kai misēseis ton echthron soy. Lematy: ἀκούω, ὅτι, λέγω, ἀγαπάω, ὁ, πλησίον, σύ, καί, μισέω, ἐχθρός."
+    },
+    {
+      "id": "orig.MAT.5.44",
+      "verseNumber": 44,
+      "text": "ἐγὼ δὲ λέγω ὑμῖν, ἀγαπᾶτε τοὺς ἐχθροὺς ⸀ὑμῶν καὶ προσεύχεσθε ὑπὲρ ⸀τῶν διωκόντων ὑμᾶς· egō de legō ymin, agapate toys echthroys ymōn kai proseychesthe yper tōn diōkontōn ymas· Lematy: ἐγώ, δέ, λέγω, σύ, ἀγαπάω, ὁ, ἐχθρός, καί, προσεύχομαι, ὑπέρ, διώκω."
+    },
+    {
+      "id": "orig.MAT.5.45",
+      "verseNumber": 45,
+      "text": "ὅπως γένησθε υἱοὶ τοῦ πατρὸς ὑμῶν τοῦ ⸀ἐν οὐρανοῖς, ὅτι τὸν ἥλιον αὐτοῦ ἀνατέλλει ἐπὶ πονηροὺς καὶ ἀγαθοὺς καὶ βρέχει ἐπὶ δικαίους καὶ ἀδίκους. opōs genēsthe yioi toy patros ymōn toy en oyranois, oti ton ēlion aytoy anatellei epi ponēroys kai agathoys kai brechei epi dikaioys kai adikoys. Lematy: ὅπως, γίνομαι, υἱός, ὁ, πατήρ, σύ, ἐν, οὐρανός, ὅτι, ἥλιος, αὐτός, ἀνατέλλω, ἐπί, πονηρός, καί, ἀγαθός, βρέχω, δίκαιος, ἄδικος."
+    },
+    {
+      "id": "orig.MAT.5.46",
+      "verseNumber": 46,
+      "text": "ἐὰν γὰρ ἀγαπήσητε τοὺς ἀγαπῶντας ὑμᾶς, τίνα μισθὸν ἔχετε; οὐχὶ καὶ οἱ τελῶναι ⸂τὸ αὐτὸ⸃ ποιοῦσιν; ean gar agapēsēte toys agapōntas ymas, tina misthon echete; oychi kai oi telōnai to ayto poioysin; Lematy: ἐάν, γάρ, ἀγαπάω, ὁ, σύ, τίς, μισθός, ἔχω, οὐχί, καί, τελώνης, αὐτός, ποιέω."
+    },
+    {
+      "id": "orig.MAT.5.47",
+      "verseNumber": 47,
+      "text": "καὶ ἐὰν ἀσπάσησθε τοὺς ⸀ἀδελφοὺς ὑμῶν μόνον, τί περισσὸν ποιεῖτε; οὐχὶ καὶ οἱ ⸀ἐθνικοὶ ⸂τὸ αὐτὸ⸃ ποιοῦσιν; kai ean aspasēsthe toys adelphoys ymōn monon, ti perisson poieite; oychi kai oi ethnikoi to ayto poioysin; Lematy: καί, ἐάν, ἀσπάζομαι, ὁ, ἀδελφός, σύ, μόνος, τίς, περισσός, ποιέω, οὐχί, ἐθνικός, αὐτός."
+    },
+    {
+      "id": "orig.MAT.5.48",
+      "verseNumber": 48,
+      "text": "Ἔσεσθε οὖν ὑμεῖς τέλειοι ⸀ὡς ὁ πατὴρ ὑμῶν ὁ ⸀οὐράνιος τέλειός ἐστιν. Esesthe oyn ymeis teleioi ōs o patēr ymōn o oyranios teleios estin. Lematy: εἰμί, οὖν, σύ, τέλειος, ὡς, ὁ, πατήρ, οὐράνιος."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.MAT.5.1",
+      "title": "Warstwa Głębia",
+      "text": "μακάριοι — „Szczęśliwi”, zgodnie z przyjętym w BCC odpowiednikiem אַשְׁרֵי w Księdze Psalmów; błogosławieństwa opisują ludzi królestwa, nie technikę szczęścia. Sól i światło są orzeczeniem („wy jesteście”), nie dopiero zadaniem; zadanie brzmi: niech świeci. „Nie znieść, lecz wypełnić” — πληρῶσαι; rozdział nie kasuje Prawa, lecz pokazuje jego głębię w sercu: gniew, pożądanie, słowo, odwet, miłość nieprzyjaciół. Ῥακά i „głupcze” zostawione jako słowa obelgi; gehenna nazwana wprost, bez zamiany na ogólne „piekło” w tekście Przekładu. W podstawie SBLGNT w wersecie dwudziestym drugim nie ma słowa „bez przyczyny”, a w wersecie czterdziestym czwartym nie ma dłuższych dodatków o błogosławieniu przeklinających — przekład idzie za źródłem, bez dopisywania. τέλειοι na końcu: pełni/doskonali na miarę Ojca, który daje słońce i deszcz złym i dobrym. Karty decyzji μακάριοι. A) „Szczęśliwi” (rekomenduję; spójnie z אַשְׁרֵי w Księdze Psalmów) czy B) „Błogosławieni” (utrwalone w polskich przekładach)? Status: YELLOW. γέεννα. A) „gehenna” w Przekładzie z objaśnieniem w Głębi (rekomenduję) czy B) „piekło” (zrozumialsze od razu)? Status: YELLOW. πορνεία (werset trzydziesty drugi). A) „nierząd” (rekomenduję; szeroko) czy B) „rozpusta” albo C) „niewierność małżeńska” (węziej, interpretacyjnie)? Status: YELLOW. τέλειοι (werset czterdziesty ósmy). A) „doskonali” (rekomenduję) czy B) „pełni / dojrzali” (akcent na całość, nie bezbłędność)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli SBLGNT / MorphGNT, lokalny plik źródłowy 61-Mt-morphgnt.txt — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety greckie: 48; wersety Przekładu: 48; karty YELLOW: 4; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.MAT.5.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Jezus nazywa szczęśliwymi ubogich w duchu i czyniących pokój, a miłość posuwa aż do nieprzyjaciół. Pytania: Czy moje światło świeci tak, że ludzie chwalą Ojca, czy mnie? Z kim mam się pojednać, zanim złożę dar? Gest na dziś: pomódl się imiennie za jedną osobę, która jest ci nieprzychylna. Modlitwa: Ojcze niebieski, uczyń mnie solą i światłem oraz człowiekiem pokoju. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

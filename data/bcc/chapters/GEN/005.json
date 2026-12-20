@@ -1,0 +1,469 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "GEN",
+  "slug": "rodzaju",
+  "bookName": "Księga Rodzaju",
+  "shortRef": "Rdz 5",
+  "chapter": 5,
+  "chapterTitle": "Księga Rodzaju — Rozdział 5",
+  "expectedVerseCount": 32,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/1-mojzeszowa/5/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Księga dziejów Adama",
+      "startVerse": 1,
+      "endVerse": 32
+    }
+  ],
+  "verses": [
+    {
+      "id": "GEN.5.1",
+      "number": 1,
+      "text": "To jest księga dziejów Adama. W dniu, w którym Bóg stworzył człowieka, uczynił go na podobieństwo Boga.",
+      "sourceRefs": [
+        "orig.GEN.5.1"
+      ]
+    },
+    {
+      "id": "GEN.5.2",
+      "number": 2,
+      "text": "Jako mężczyznę i kobietę ich stworzył, pobłogosławił im i nazwał ich imieniem „człowiek” w dniu, w którym zostali stworzeni.",
+      "sourceRefs": [
+        "orig.GEN.5.2"
+      ]
+    },
+    {
+      "id": "GEN.5.3",
+      "number": 3,
+      "text": "Adam żył sto trzydzieści lat i spłodził syna na swoje podobieństwo, według swojego obrazu, i nazwał go Setem.",
+      "sourceRefs": [
+        "orig.GEN.5.3"
+      ]
+    },
+    {
+      "id": "GEN.5.4",
+      "number": 4,
+      "text": "Dni Adama po spłodzeniu Seta było osiemset lat i spłodził synów i córki.",
+      "sourceRefs": [
+        "orig.GEN.5.4"
+      ]
+    },
+    {
+      "id": "GEN.5.5",
+      "number": 5,
+      "text": "Wszystkich dni Adama, które przeżył, było dziewięćset trzydzieści lat; i umarł.",
+      "sourceRefs": [
+        "orig.GEN.5.5"
+      ]
+    },
+    {
+      "id": "GEN.5.6",
+      "number": 6,
+      "text": "Set żył sto pięć lat i spłodził Enosza.",
+      "sourceRefs": [
+        "orig.GEN.5.6"
+      ]
+    },
+    {
+      "id": "GEN.5.7",
+      "number": 7,
+      "text": "Set żył po spłodzeniu Enosza osiemset siedem lat i spłodził synów i córki.",
+      "sourceRefs": [
+        "orig.GEN.5.7"
+      ]
+    },
+    {
+      "id": "GEN.5.8",
+      "number": 8,
+      "text": "Wszystkich dni Seta było dziewięćset dwanaście lat; i umarł.",
+      "sourceRefs": [
+        "orig.GEN.5.8"
+      ]
+    },
+    {
+      "id": "GEN.5.9",
+      "number": 9,
+      "text": "Enosz żył dziewięćdziesiąt lat i spłodził Kenana.",
+      "sourceRefs": [
+        "orig.GEN.5.9"
+      ]
+    },
+    {
+      "id": "GEN.5.10",
+      "number": 10,
+      "text": "Enosz żył po spłodzeniu Kenana osiemset piętnaście lat i spłodził synów i córki.",
+      "sourceRefs": [
+        "orig.GEN.5.10"
+      ]
+    },
+    {
+      "id": "GEN.5.11",
+      "number": 11,
+      "text": "Wszystkich dni Enosza było dziewięćset pięć lat; i umarł.",
+      "sourceRefs": [
+        "orig.GEN.5.11"
+      ]
+    },
+    {
+      "id": "GEN.5.12",
+      "number": 12,
+      "text": "Kenan żył siedemdziesiąt lat i spłodził Mahalalela.",
+      "sourceRefs": [
+        "orig.GEN.5.12"
+      ]
+    },
+    {
+      "id": "GEN.5.13",
+      "number": 13,
+      "text": "Kenan żył po spłodzeniu Mahalalela osiemset czterdzieści lat i spłodził synów i córki.",
+      "sourceRefs": [
+        "orig.GEN.5.13"
+      ]
+    },
+    {
+      "id": "GEN.5.14",
+      "number": 14,
+      "text": "Wszystkich dni Kenana było dziewięćset dziesięć lat; i umarł.",
+      "sourceRefs": [
+        "orig.GEN.5.14"
+      ]
+    },
+    {
+      "id": "GEN.5.15",
+      "number": 15,
+      "text": "Mahalalel żył sześćdziesiąt pięć lat i spłodził Jereda.",
+      "sourceRefs": [
+        "orig.GEN.5.15"
+      ]
+    },
+    {
+      "id": "GEN.5.16",
+      "number": 16,
+      "text": "Mahalalel żył po spłodzeniu Jereda osiemset trzydzieści lat i spłodził synów i córki.",
+      "sourceRefs": [
+        "orig.GEN.5.16"
+      ]
+    },
+    {
+      "id": "GEN.5.17",
+      "number": 17,
+      "text": "Wszystkich dni Mahalalela było osiemset dziewięćdziesiąt pięć lat; i umarł.",
+      "sourceRefs": [
+        "orig.GEN.5.17"
+      ]
+    },
+    {
+      "id": "GEN.5.18",
+      "number": 18,
+      "text": "Jered żył sto sześćdziesiąt dwa lata i spłodził Chanocha.",
+      "sourceRefs": [
+        "orig.GEN.5.18"
+      ]
+    },
+    {
+      "id": "GEN.5.19",
+      "number": 19,
+      "text": "Jered żył po spłodzeniu Chanocha osiemset lat i spłodził synów i córki.",
+      "sourceRefs": [
+        "orig.GEN.5.19"
+      ]
+    },
+    {
+      "id": "GEN.5.20",
+      "number": 20,
+      "text": "Wszystkich dni Jereda było dziewięćset sześćdziesiąt dwa lata; i umarł.",
+      "sourceRefs": [
+        "orig.GEN.5.20"
+      ]
+    },
+    {
+      "id": "GEN.5.21",
+      "number": 21,
+      "text": "Chanoch żył sześćdziesiąt pięć lat i spłodził Metuszelacha.",
+      "sourceRefs": [
+        "orig.GEN.5.21"
+      ]
+    },
+    {
+      "id": "GEN.5.22",
+      "number": 22,
+      "text": "Chanoch chodził z Bogiem po spłodzeniu Metuszelacha trzysta lat i spłodził synów i córki.",
+      "sourceRefs": [
+        "orig.GEN.5.22"
+      ]
+    },
+    {
+      "id": "GEN.5.23",
+      "number": 23,
+      "text": "Wszystkich dni Chanocha było trzysta sześćdziesiąt pięć lat.",
+      "sourceRefs": [
+        "orig.GEN.5.23"
+      ]
+    },
+    {
+      "id": "GEN.5.24",
+      "number": 24,
+      "text": "Chanoch chodził z Bogiem i nie było go, bo Bóg go wziął.",
+      "sourceRefs": [
+        "orig.GEN.5.24"
+      ]
+    },
+    {
+      "id": "GEN.5.25",
+      "number": 25,
+      "text": "Metuszelach żył sto osiemdziesiąt siedem lat i spłodził Lameka.",
+      "sourceRefs": [
+        "orig.GEN.5.25"
+      ]
+    },
+    {
+      "id": "GEN.5.26",
+      "number": 26,
+      "text": "Metuszelach żył po spłodzeniu Lameka siedemset osiemdziesiąt dwa lata i spłodził synów i córki.",
+      "sourceRefs": [
+        "orig.GEN.5.26"
+      ]
+    },
+    {
+      "id": "GEN.5.27",
+      "number": 27,
+      "text": "Wszystkich dni Metuszelacha było dziewięćset sześćdziesiąt dziewięć lat; i umarł.",
+      "sourceRefs": [
+        "orig.GEN.5.27"
+      ]
+    },
+    {
+      "id": "GEN.5.28",
+      "number": 28,
+      "text": "Lamek żył sto osiemdziesiąt dwa lata i spłodził syna.",
+      "sourceRefs": [
+        "orig.GEN.5.28"
+      ]
+    },
+    {
+      "id": "GEN.5.29",
+      "number": 29,
+      "text": "Nazwał go Noachem, mówiąc: „Ten pocieszy nas w naszej pracy i w trudzie naszych rąk z powodu ziemi, którą PAN przeklął”.",
+      "sourceRefs": [
+        "orig.GEN.5.29"
+      ]
+    },
+    {
+      "id": "GEN.5.30",
+      "number": 30,
+      "text": "Lamek żył po spłodzeniu Noacha pięćset dziewięćdziesiąt pięć lat i spłodził synów i córki.",
+      "sourceRefs": [
+        "orig.GEN.5.30"
+      ]
+    },
+    {
+      "id": "GEN.5.31",
+      "number": 31,
+      "text": "Wszystkich dni Lameka było siedemset siedemdziesiąt siedem lat; i umarł.",
+      "sourceRefs": [
+        "orig.GEN.5.31"
+      ]
+    },
+    {
+      "id": "GEN.5.32",
+      "number": 32,
+      "text": "Noach miał pięćset lat i spłodził Szema, Chama i Jafeta.",
+      "sourceRefs": [
+        "orig.GEN.5.32"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.GEN.5.1",
+      "verseNumber": 1,
+      "text": "זֶה סֵפֶר תּוֹלְדֹת אָדָם בְּיוֹם בְּרֹא אֱלֹהִים אָדָם בִּדְמוּת אֱלֹהִים עָשָׂה אֹתֽוֹ ׃ Lematy: זֶה (2088); סֵפֶר (5612); תּוֹלְדֹת (8435); אָדָם (121); בְּיוֹם (3117); בְּרֹא (1254); אֱלֹהִים (430); אָדָם (120); בִּדְמוּת (1823); אֱלֹהִים (430); עָשָׂה (6213); אֹתֽוֹ (853)."
+    },
+    {
+      "id": "orig.GEN.5.2",
+      "verseNumber": 2,
+      "text": "זָכָר וּנְקֵבָה בְּרָאָם וַיְבָרֶךְ אֹתָם וַיִּקְרָא אֶת־שְׁמָם אָדָם בְּיוֹם הִבָּֽרְאָֽם ׃ Lematy: זָכָר (2145); וּנְקֵבָה (5347); בְּרָאָם (1254); וַיְבָרֶךְ (1288); אֹתָם (853); וַיִּקְרָא (7121); אֶת (853); שְׁמָם (8034); אָדָם (120); בְּיוֹם (3117); הִבָּֽרְאָֽם (1254)."
+    },
+    {
+      "id": "orig.GEN.5.3",
+      "verseNumber": 3,
+      "text": "וַֽיְחִי אָדָם שְׁלֹשִׁים וּמְאַת שָׁנָה וַיּוֹלֶד בִּדְמוּתוֹ כְּצַלְמוֹ וַיִּקְרָא אֶת־שְׁמוֹ שֵֽׁת ׃ Lematy: וַֽיְחִי (2421); אָדָם (121); שְׁלֹשִׁים (7970); וּמְאַת (3967); שָׁנָה (8141); וַיּוֹלֶד (3205); בִּדְמוּתוֹ (1823); כְּצַלְמוֹ (6754); וַיִּקְרָא (7121); אֶת (853); שְׁמוֹ (8034); שֵֽׁת (8352)."
+    },
+    {
+      "id": "orig.GEN.5.4",
+      "verseNumber": 4,
+      "text": "וַיִּֽהְיוּ יְמֵי־אָדָם אַֽחֲרֵי הוֹלִידוֹ אֶת־שֵׁת שְׁמֹנֶה מֵאֹת שָׁנָה וַיּוֹלֶד בָּנִים וּבָנֽוֹת ׃ Lematy: וַיִּֽהְיוּ (1961); יְמֵי (3117); אָדָם (121); אַֽחֲרֵי (310); הוֹלִידוֹ (3205); אֶת (853); שֵׁת (8352); שְׁמֹנֶה (8083); מֵאֹת (3967); שָׁנָה (8141); וַיּוֹלֶד (3205); בָּנִים (1121); וּבָנֽוֹת (1323)."
+    },
+    {
+      "id": "orig.GEN.5.5",
+      "verseNumber": 5,
+      "text": "וַיִּֽהְיוּ כָּל־יְמֵי אָדָם אֲשֶׁר־חַי תְּשַׁע מֵאוֹת שָׁנָה וּשְׁלֹשִׁים שָׁנָה וַיָּמֹֽת ׃ Lematy: וַיִּֽהְיוּ (1961); כָּל (3605); יְמֵי (3117); אָדָם (121); אֲשֶׁר (834); חַי (2425); תְּשַׁע (8672); מֵאוֹת (3967); שָׁנָה (8141); וּשְׁלֹשִׁים (7970); שָׁנָה (8141); וַיָּמֹֽת (4191)."
+    },
+    {
+      "id": "orig.GEN.5.6",
+      "verseNumber": 6,
+      "text": "וַֽיְחִי־שֵׁת חָמֵשׁ שָׁנִים וּמְאַת שָׁנָה וַיּוֹלֶד אֶת־אֱנֽוֹשׁ ׃ Lematy: וַֽיְחִי (2421); שֵׁת (8352); חָמֵשׁ (2568); שָׁנִים (8141); וּמְאַת (3967); שָׁנָה (8141); וַיּוֹלֶד (3205); אֶת (853); אֱנֽוֹשׁ (583)."
+    },
+    {
+      "id": "orig.GEN.5.7",
+      "verseNumber": 7,
+      "text": "וַֽיְחִי־שֵׁת אַֽחֲרֵי הוֹלִידוֹ אֶת־אֱנוֹשׁ שֶׁבַע שָׁנִים וּשְׁמֹנֶה מֵאוֹת שָׁנָה וַיּוֹלֶד בָּנִים וּבָנֽוֹת ׃ Lematy: וַֽיְחִי (2421); שֵׁת (8352); אַֽחֲרֵי (310); הוֹלִידוֹ (3205); אֶת (853); אֱנוֹשׁ (583); שֶׁבַע (7651); שָׁנִים (8141); וּשְׁמֹנֶה (8083); מֵאוֹת (3967); שָׁנָה (8141); וַיּוֹלֶד (3205); בָּנִים (1121); וּבָנֽוֹת (1323)."
+    },
+    {
+      "id": "orig.GEN.5.8",
+      "verseNumber": 8,
+      "text": "וַיִּֽהְיוּ כָּל־יְמֵי־שֵׁת שְׁתֵּים עֶשְׂרֵה שָׁנָה וּתְשַׁע מֵאוֹת שָׁנָה וַיָּמֹֽת ׃ Lematy: וַיִּֽהְיוּ (1961); כָּל (3605); יְמֵי (3117); שֵׁת (8352); שְׁתֵּים (8147); עֶשְׂרֵה (6240); שָׁנָה (8141); וּתְשַׁע (8672); מֵאוֹת (3967); שָׁנָה (8141); וַיָּמֹֽת (4191)."
+    },
+    {
+      "id": "orig.GEN.5.9",
+      "verseNumber": 9,
+      "text": "וַֽיְחִי אֱנוֹשׁ תִּשְׁעִים שָׁנָה וַיּוֹלֶד אֶת־קֵינָֽן ׃ Lematy: וַֽיְחִי (2421); אֱנוֹשׁ (583); תִּשְׁעִים (8673); שָׁנָה (8141); וַיּוֹלֶד (3205); אֶת (853); קֵינָֽן (7018)."
+    },
+    {
+      "id": "orig.GEN.5.10",
+      "verseNumber": 10,
+      "text": "וַֽיְחִי אֱנוֹשׁ אַֽחֲרֵי הוֹלִידוֹ אֶת־קֵינָן חֲמֵשׁ עֶשְׂרֵה שָׁנָה וּשְׁמֹנֶה מֵאוֹת שָׁנָה וַיּוֹלֶד בָּנִים וּבָנֽוֹת ׃ Lematy: וַֽיְחִי (2421); אֱנוֹשׁ (583); אַֽחֲרֵי (310); הוֹלִידוֹ (3205); אֶת (853); קֵינָן (7018); חֲמֵשׁ (2568); עֶשְׂרֵה (6240); שָׁנָה (8141); וּשְׁמֹנֶה (8083); מֵאוֹת (3967); שָׁנָה (8141); וַיּוֹלֶד (3205); בָּנִים (1121); וּבָנֽוֹת (1323)."
+    },
+    {
+      "id": "orig.GEN.5.11",
+      "verseNumber": 11,
+      "text": "וַיִּֽהְיוּ כָּל־יְמֵי אֱנוֹשׁ חָמֵשׁ שָׁנִים וּתְשַׁע מֵאוֹת שָׁנָה וַיָּמֹֽת ׃ Lematy: וַיִּֽהְיוּ (1961); כָּל (3605); יְמֵי (3117); אֱנוֹשׁ (583); חָמֵשׁ (2568); שָׁנִים (8141); וּתְשַׁע (8672); מֵאוֹת (3967); שָׁנָה (8141); וַיָּמֹֽת (4191)."
+    },
+    {
+      "id": "orig.GEN.5.12",
+      "verseNumber": 12,
+      "text": "וַֽיְחִי קֵינָן שִׁבְעִים שָׁנָה וַיּוֹלֶד אֶת־מַֽהֲלַלְאֵֽל ׃ Lematy: וַֽיְחִי (2421); קֵינָן (7018); שִׁבְעִים (7657); שָׁנָה (8141); וַיּוֹלֶד (3205); אֶת (853); מַֽהֲלַלְאֵֽל (4111)."
+    },
+    {
+      "id": "orig.GEN.5.13",
+      "verseNumber": 13,
+      "text": "וַיְחִי קֵינָן אַחֲרֵי הוֹלִידוֹ אֶת־מַֽהֲלַלְאֵל אַרְבָּעִים שָׁנָה וּשְׁמֹנֶה מֵאוֹת שָׁנָה וַיּוֹלֶד בָּנִים וּבָנֽוֹת ׃ Lematy: וַיְחִי (2421); קֵינָן (7018); אַחֲרֵי (310); הוֹלִידוֹ (3205); אֶת (853); מַֽהֲלַלְאֵל (4111); אַרְבָּעִים (705); שָׁנָה (8141); וּשְׁמֹנֶה (8083); מֵאוֹת (3967); שָׁנָה (8141); וַיּוֹלֶד (3205); בָּנִים (1121); וּבָנֽוֹת (1323)."
+    },
+    {
+      "id": "orig.GEN.5.14",
+      "verseNumber": 14,
+      "text": "וַיִּֽהְיוּ כָּל־יְמֵי קֵינָן עֶשֶׂר שָׁנִים וּתְשַׁע מֵאוֹת שָׁנָה וַיָּמֹֽת ׃ Lematy: וַיִּֽהְיוּ (1961); כָּל (3605); יְמֵי (3117); קֵינָן (7018); עֶשֶׂר (6235); שָׁנִים (8141); וּתְשַׁע (8672); מֵאוֹת (3967); שָׁנָה (8141); וַיָּמֹֽת (4191)."
+    },
+    {
+      "id": "orig.GEN.5.15",
+      "verseNumber": 15,
+      "text": "וַֽיְחִי מַֽהֲלַלְאֵל חָמֵשׁ שָׁנִים וְשִׁשִּׁים שָׁנָה וַיּוֹלֶד אֶת־יָֽרֶד ׃ Lematy: וַֽיְחִי (2421); מַֽהֲלַלְאֵל (4111); חָמֵשׁ (2568); שָׁנִים (8141); וְשִׁשִּׁים (8346); שָׁנָה (8141); וַיּוֹלֶד (3205); אֶת (853); יָֽרֶד (3382)."
+    },
+    {
+      "id": "orig.GEN.5.16",
+      "verseNumber": 16,
+      "text": "וַֽיְחִי מַֽהֲלַלְאֵל אַֽחֲרֵי הוֹלִידוֹ אֶת־יֶרֶד שְׁלֹשִׁים שָׁנָה וּשְׁמֹנֶה מֵאוֹת שָׁנָה וַיּוֹלֶד בָּנִים וּבָנֽוֹת ׃ Lematy: וַֽיְחִי (2421); מַֽהֲלַלְאֵל (4111); אַֽחֲרֵי (310); הוֹלִידוֹ (3205); אֶת (853); יֶרֶד (3382); שְׁלֹשִׁים (7970); שָׁנָה (8141); וּשְׁמֹנֶה (8083); מֵאוֹת (3967); שָׁנָה (8141); וַיּוֹלֶד (3205); בָּנִים (1121); וּבָנֽוֹת (1323)."
+    },
+    {
+      "id": "orig.GEN.5.17",
+      "verseNumber": 17,
+      "text": "וַיִּהְיוּ כָּל־יְמֵי מַהֲלַלְאֵל חָמֵשׁ וְתִשְׁעִים שָׁנָה וּשְׁמֹנֶה מֵאוֹת שָׁנָה וַיָּמֹֽת ׃ Lematy: וַיִּהְיוּ (1961); כָּל (3605); יְמֵי (3117); מַהֲלַלְאֵל (4111); חָמֵשׁ (2568); וְתִשְׁעִים (8673); שָׁנָה (8141); וּשְׁמֹנֶה (8083); מֵאוֹת (3967); שָׁנָה (8141); וַיָּמֹֽת (4191)."
+    },
+    {
+      "id": "orig.GEN.5.18",
+      "verseNumber": 18,
+      "text": "וַֽיְחִי־יֶרֶד שְׁתַּיִם וְשִׁשִּׁים שָׁנָה וּמְאַת שָׁנָה וַיּוֹלֶד אֶת־חֲנֽוֹךְ ׃ Lematy: וַֽיְחִי (2421); יֶרֶד (3382); שְׁתַּיִם (8147); וְשִׁשִּׁים (8346); שָׁנָה (8141); וּמְאַת (3967); שָׁנָה (8141); וַיּוֹלֶד (3205); אֶת (853); חֲנֽוֹךְ (2585)."
+    },
+    {
+      "id": "orig.GEN.5.19",
+      "verseNumber": 19,
+      "text": "וַֽיְחִי־יֶרֶד אַֽחֲרֵי הוֹלִידוֹ אֶת־חֲנוֹךְ שְׁמֹנֶה מֵאוֹת שָׁנָה וַיּוֹלֶד בָּנִים וּבָנֽוֹת ׃ Lematy: וַֽיְחִי (2421); יֶרֶד (3382); אַֽחֲרֵי (310); הוֹלִידוֹ (3205); אֶת (853); חֲנוֹךְ (2585); שְׁמֹנֶה (8083); מֵאוֹת (3967); שָׁנָה (8141); וַיּוֹלֶד (3205); בָּנִים (1121); וּבָנֽוֹת (1323)."
+    },
+    {
+      "id": "orig.GEN.5.20",
+      "verseNumber": 20,
+      "text": "וַיִּֽהְיוּ כָּל־יְמֵי־יֶרֶד שְׁתַּיִם וְשִׁשִּׁים שָׁנָה וּתְשַׁע מֵאוֹת שָׁנָה וַיָּמֹֽת ׃ Lematy: וַיִּֽהְיוּ (1961); כָּל (3605); יְמֵי (3117); יֶרֶד (3382); שְׁתַּיִם (8147); וְשִׁשִּׁים (8346); שָׁנָה (8141); וּתְשַׁע (8672); מֵאוֹת (3967); שָׁנָה (8141); וַיָּמֹֽת (4191)."
+    },
+    {
+      "id": "orig.GEN.5.21",
+      "verseNumber": 21,
+      "text": "וַֽיְחִי חֲנוֹךְ חָמֵשׁ וְשִׁשִּׁים שָׁנָה וַיּוֹלֶד אֶת־מְתוּשָֽׁלַח ׃ Lematy: וַֽיְחִי (2421); חֲנוֹךְ (2585); חָמֵשׁ (2568); וְשִׁשִּׁים (8346); שָׁנָה (8141); וַיּוֹלֶד (3205); אֶת (853); מְתוּשָֽׁלַח (4968)."
+    },
+    {
+      "id": "orig.GEN.5.22",
+      "verseNumber": 22,
+      "text": "וַיִּתְהַלֵּךְ חֲנוֹךְ אֶת־הָֽאֱלֹהִים אַֽחֲרֵי הוֹלִידוֹ אֶת־מְתוּשֶׁלַח שְׁלֹשׁ מֵאוֹת שָׁנָה וַיּוֹלֶד בָּנִים וּבָנֽוֹת ׃ Lematy: וַיִּתְהַלֵּךְ (1980); חֲנוֹךְ (2585); אֶת (854); הָֽאֱלֹהִים (430); אַֽחֲרֵי (310); הוֹלִידוֹ (3205); אֶת (853); מְתוּשֶׁלַח (4968); שְׁלֹשׁ (7969); מֵאוֹת (3967); שָׁנָה (8141); וַיּוֹלֶד (3205); בָּנִים (1121); וּבָנֽוֹת (1323)."
+    },
+    {
+      "id": "orig.GEN.5.23",
+      "verseNumber": 23,
+      "text": "וַיְהִי כָּל־יְמֵי חֲנוֹךְ חָמֵשׁ וְשִׁשִּׁים שָׁנָה וּשְׁלֹשׁ מֵאוֹת שָׁנָֽה ׃ Lematy: וַיְהִי (1961); כָּל (3605); יְמֵי (3117); חֲנוֹךְ (2585); חָמֵשׁ (2568); וְשִׁשִּׁים (8346); שָׁנָה (8141); וּשְׁלֹשׁ (7969); מֵאוֹת (3967); שָׁנָֽה (8141)."
+    },
+    {
+      "id": "orig.GEN.5.24",
+      "verseNumber": 24,
+      "text": "וַיִּתְהַלֵּךְ חֲנוֹךְ אֶת־הָֽאֱלֹהִים וְאֵינֶנּוּ כִּֽי־לָקַח אֹתוֹ אֱלֹהִֽים ׃ Lematy: וַיִּתְהַלֵּךְ (1980); חֲנוֹךְ (2585); אֶת (854); הָֽאֱלֹהִים (430); וְאֵינֶנּוּ (369); כִּֽי (3588); לָקַח (3947); אֹתוֹ (853); אֱלֹהִֽים (430)."
+    },
+    {
+      "id": "orig.GEN.5.25",
+      "verseNumber": 25,
+      "text": "וַיְחִי מְתוּשֶׁלַח שֶׁבַע וּשְׁמֹנִים שָׁנָה וּמְאַת שָׁנָה וַיּוֹלֶד אֶת־לָֽמֶךְ ׃ Lematy: וַיְחִי (2421); מְתוּשֶׁלַח (4968); שֶׁבַע (7651); וּשְׁמֹנִים (8084); שָׁנָה (8141); וּמְאַת (3967); שָׁנָה (8141); וַיּוֹלֶד (3205); אֶת (853); לָֽמֶךְ (3929)."
+    },
+    {
+      "id": "orig.GEN.5.26",
+      "verseNumber": 26,
+      "text": "וַֽיְחִי מְתוּשֶׁלַח אַֽחֲרֵי הוֹלִידוֹ אֶת־לֶמֶךְ שְׁתַּיִם וּשְׁמוֹנִים שָׁנָה וּשְׁבַע מֵאוֹת שָׁנָה וַיּוֹלֶד בָּנִים וּבָנֽוֹת ׃ Lematy: וַֽיְחִי (2421); מְתוּשֶׁלַח (4968); אַֽחֲרֵי (310); הוֹלִידוֹ (3205); אֶת (853); לֶמֶךְ (3929); שְׁתַּיִם (8147); וּשְׁמוֹנִים (8084); שָׁנָה (8141); וּשְׁבַע (7651); מֵאוֹת (3967); שָׁנָה (8141); וַיּוֹלֶד (3205); בָּנִים (1121); וּבָנֽוֹת (1323)."
+    },
+    {
+      "id": "orig.GEN.5.27",
+      "verseNumber": 27,
+      "text": "וַיִּהְיוּ כָּל־יְמֵי מְתוּשֶׁלַח תֵּשַׁע וְשִׁשִּׁים שָׁנָה וּתְשַׁע מֵאוֹת שָׁנָה וַיָּמֹֽת ׃ Lematy: וַיִּהְיוּ (1961); כָּל (3605); יְמֵי (3117); מְתוּשֶׁלַח (4968); תֵּשַׁע (8672); וְשִׁשִּׁים (8346); שָׁנָה (8141); וּתְשַׁע (8672); מֵאוֹת (3967); שָׁנָה (8141); וַיָּמֹֽת (4191)."
+    },
+    {
+      "id": "orig.GEN.5.28",
+      "verseNumber": 28,
+      "text": "וַֽיְחִי־לֶמֶךְ שְׁתַּיִם וּשְׁמֹנִים שָׁנָה וּמְאַת שָׁנָה וַיּוֹלֶד בֵּֽן ׃ Lematy: וַֽיְחִי (2421); לֶמֶךְ (3929); שְׁתַּיִם (8147); וּשְׁמֹנִים (8084); שָׁנָה (8141); וּמְאַת (3967); שָׁנָה (8141); וַיּוֹלֶד (3205); בֵּֽן (1121)."
+    },
+    {
+      "id": "orig.GEN.5.29",
+      "verseNumber": 29,
+      "text": "וַיִּקְרָא אֶת־שְׁמוֹ נֹחַ לֵאמֹר זֶה יְנַחֲמֵנוּ מִֽמַּעֲשֵׂנוּ וּמֵעִצְּבוֹן יָדֵינוּ מִן־הָאֲדָמָה אֲשֶׁר אֵֽרְרָהּ יְהוָֽה ׃ Lematy: וַיִּקְרָא (7121); אֶת (853); שְׁמוֹ (8034); נֹחַ (5146); לֵאמֹר (559); זֶה (2088); יְנַחֲמֵנוּ (5162); מִֽמַּעֲשֵׂנוּ (4639); וּמֵעִצְּבוֹן (6093); יָדֵינוּ (3027); מִן (4480); הָאֲדָמָה (127); אֲשֶׁר (834); אֵֽרְרָהּ (779); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.GEN.5.30",
+      "verseNumber": 30,
+      "text": "וַֽיְחִי־לֶמֶךְ אַֽחֲרֵי הוֹלִידוֹ אֶת־נֹחַ חָמֵשׁ וְתִשְׁעִים שָׁנָה וַחֲמֵשׁ מֵאֹת שָׁנָה וַיּוֹלֶד בָּנִים וּבָנֽוֹת ׃ Lematy: וַֽיְחִי (2421); לֶמֶךְ (3929); אַֽחֲרֵי (310); הוֹלִידוֹ (3205); אֶת (853); נֹחַ (5146); חָמֵשׁ (2568); וְתִשְׁעִים (8673); שָׁנָה (8141); וַחֲמֵשׁ (2568); מֵאֹת (3967); שָׁנָה (8141); וַיּוֹלֶד (3205); בָּנִים (1121); וּבָנֽוֹת (1323)."
+    },
+    {
+      "id": "orig.GEN.5.31",
+      "verseNumber": 31,
+      "text": "וַֽיְהִי כָּל־יְמֵי־לֶמֶךְ שֶׁבַע וְשִׁבְעִים שָׁנָה וּשְׁבַע מֵאוֹת שָׁנָה וַיָּמֹֽת ׃ Lematy: וַֽיְהִי (1961); כָּל (3605); יְמֵי (3117); לֶמֶךְ (3929); שֶׁבַע (7651); וְשִׁבְעִים (7657); שָׁנָה (8141); וּשְׁבַע (7651); מֵאוֹת (3967); שָׁנָה (8141); וַיָּמֹֽת (4191)."
+    },
+    {
+      "id": "orig.GEN.5.32",
+      "verseNumber": 32,
+      "text": "וַֽיְהִי־נֹחַ בֶּן־חֲמֵשׁ מֵאוֹת שָׁנָה וַיּוֹלֶד נֹחַ אֶת־שֵׁם אֶת־חָם וְאֶת־יָֽפֶת ׃ Lematy: וַֽיְהִי (1961); נֹחַ (5146); בֶּן (1121); חֲמֵשׁ (2568); מֵאוֹת (3967); שָׁנָה (8141); וַיּוֹלֶד (3205); נֹחַ (5146); אֶת (853); שֵׁם (8035); אֶת (853); חָם (2526); וְאֶת (853); יָֽפֶת (3315)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.GEN.5.1",
+      "title": "Warstwa Głębia",
+      "text": "Łuk rozdziału: księga dziejów Adama → obraz Boga i błogosławieństwo → kolejne pokolenia z formułą „żył… spłodził… synów i córki… i umarł” → Chanoch chodził z Bogiem i Bóg go wziął → Noach i zapowiedź pocieszenia → Szem, Cham i Jafet. Liczby zapisano słownie zgodnie ze standardem BCC; sumy lat sprawdzono względem składników hebrajskich. Imiona podano w transkrypcji zbliżonej do hebrajskiej: Chanoch, Metuszelach, Noach, Szem, Cham, Jafet — karta decyzji o formie imion w całej księdze. הִתְהַלֵּךְ אֶת־הָאֱלֹהִים oddano jako „chodził z Bogiem”; ten sam zwrot o Noachu w rozdziale szóstym. „I nie było go, bo Bóg go wziął” zachowano bez dopisywania wyjaśnienia. נֹחַ / יְנַחֲמֵנוּ — gra słów imienia Noach i „pocieszy nas” odnotowana. חֶסֶד nie występuje w tym rozdziale; אַשְׁרֵי również nie występuje. Karty decyzji Forma imion własnych (cała księga). A) transkrypcja hebrajska: Chanoch, Metuszelach, Noach, Szem, Cham, Jafet (rekomenduję dla wierności oryginałowi) czy B) formy tradycyjne polskie: Henoch, Matuzalem, Noe, Sem, Cham, Jafet? Status: YELLOW. סֵפֶר תּוֹלְדֹת אָדָם (werset pierwszy). A) „księga dziejów Adama” (rekomenduję) czy B) „księga pokoleń Adama” czy C) „księga rodowodu Adama”? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Gen.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 32; wersety Przekładu: 32; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.GEN.5.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Rozdział piąty jest rodowodem życia i śmierci: każde pokolenie rodzi synów i córki i umiera, a pośród nich Chanoch chodzi z Bogiem, a Noach niesie zapowiedź pocieszenia w trudzie. Pytania: Czy moje dni są chodzeniem z Bogiem? Co zostawię następnemu pokoleniu? Czy szukam pocieszenia u Boga? Gest na dziś: podziękuj Bogu za jedno pokolenie przed tobą i pobłogosław jedno po tobie. Modlitwa: Boże pokoleń, naucz mnie chodzić z Tobą przez wszystkie moje dni, jak Chanoch. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

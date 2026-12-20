@@ -1,0 +1,256 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 92",
+  "chapter": 92,
+  "chapterTitle": "Księga Psalmów — Rozdział 92",
+  "expectedVerseCount": 15,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/92/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Psalm. Pieśń na dzień szabatu."
+  },
+  "pericopes": [
+    {
+      "title": "Dobrze jest dziękować PANU",
+      "startVerse": 1,
+      "endVerse": 15
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.92.1",
+      "number": 1,
+      "text": "Dobrze jest dziękować PANU i śpiewać psalm Twojemu imieniu, Najwyższy,",
+      "sourceRefs": [
+        "orig.PSA.92.1"
+      ]
+    },
+    {
+      "id": "PSA.92.2",
+      "number": 2,
+      "text": "głosić rano Twoją wierną miłość, a Twoją wierność nocami,",
+      "sourceRefs": [
+        "orig.PSA.92.2"
+      ]
+    },
+    {
+      "id": "PSA.92.3",
+      "number": 3,
+      "text": "na instrumencie dziesięciostrunowym i na harfie, przy dźwięku liry.",
+      "sourceRefs": [
+        "orig.PSA.92.3"
+      ]
+    },
+    {
+      "id": "PSA.92.4",
+      "number": 4,
+      "text": "Bo rozradowałeś mnie, PANIE, swoim dziełem; wobec dzieł Twoich rąk wołam radośnie.",
+      "sourceRefs": [
+        "orig.PSA.92.4"
+      ]
+    },
+    {
+      "id": "PSA.92.5",
+      "number": 5,
+      "text": "Jak wielkie są Twoje dzieła, PANIE! Bardzo głębokie są Twoje myśli.",
+      "sourceRefs": [
+        "orig.PSA.92.5"
+      ]
+    },
+    {
+      "id": "PSA.92.6",
+      "number": 6,
+      "text": "Człowiek głupi nie wie, a głupiec tego nie rozumie.",
+      "sourceRefs": [
+        "orig.PSA.92.6"
+      ]
+    },
+    {
+      "id": "PSA.92.7",
+      "number": 7,
+      "text": "Gdy bezbożni kwitną jak trawa i rozkwitają wszyscy czyniący nieprawość, to po to, by zostali wytępieni na zawsze.",
+      "sourceRefs": [
+        "orig.PSA.92.7"
+      ]
+    },
+    {
+      "id": "PSA.92.8",
+      "number": 8,
+      "text": "Ty zaś jesteś Najwyższy na wieki, PANIE.",
+      "sourceRefs": [
+        "orig.PSA.92.8"
+      ]
+    },
+    {
+      "id": "PSA.92.9",
+      "number": 9,
+      "text": "Bo oto Twoi wrogowie, PANIE, bo oto Twoi wrogowie zginą; rozproszą się wszyscy czyniący nieprawość.",
+      "sourceRefs": [
+        "orig.PSA.92.9"
+      ]
+    },
+    {
+      "id": "PSA.92.10",
+      "number": 10,
+      "text": "Wywyższyłeś mój róg jak róg dzikiego bawołu; namaszczono mnie świeżym olejem.",
+      "sourceRefs": [
+        "orig.PSA.92.10"
+      ]
+    },
+    {
+      "id": "PSA.92.11",
+      "number": 11,
+      "text": "Moje oko patrzy na moich przeciwników, a moje uszy słyszą o złoczyńcach powstających przeciw mnie.",
+      "sourceRefs": [
+        "orig.PSA.92.11"
+      ]
+    },
+    {
+      "id": "PSA.92.12",
+      "number": 12,
+      "text": "Sprawiedliwy zakwitnie jak palma, wyrośnie jak cedr na Libanie.",
+      "sourceRefs": [
+        "orig.PSA.92.12"
+      ]
+    },
+    {
+      "id": "PSA.92.13",
+      "number": 13,
+      "text": "Zasadzeni w domu PANA, na dziedzińcach naszego Boga rozkwitną.",
+      "sourceRefs": [
+        "orig.PSA.92.13"
+      ]
+    },
+    {
+      "id": "PSA.92.14",
+      "number": 14,
+      "text": "Jeszcze w starości będą owocować, soczysti i świeży będą,",
+      "sourceRefs": [
+        "orig.PSA.92.14"
+      ]
+    },
+    {
+      "id": "PSA.92.15",
+      "number": 15,
+      "text": "aby głosić, że PAN jest prawy — moja Skała, i nie ma w Nim nieprawości.",
+      "sourceRefs": [
+        "orig.PSA.92.15"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.92.1",
+      "verseNumber": 1,
+      "text": "מִזְמוֹר שִׁיר לְיוֹם הַשַּׁבָּֽת ׃ mizmôr šîr ləyôm haššabbāṯ. Lematy: מִזְמוֹר (4210, „psalm”); שִׁיר (7892, „pieśń”); לְיוֹם (3117, „dzień”); הַשַּׁבָּֽת (7676, „szabat”)."
+    },
+    {
+      "id": "orig.PSA.92.2",
+      "verseNumber": 2,
+      "text": "טוֹב לְהֹדוֹת לַיהוָה וּלְזַמֵּר לְשִׁמְךָ עֶלְיֽוֹן ׃ ṭôḇ ləhôḏôṯ laYHWH, ûləzammēr ləšimḵā ‘Elyôn. Lematy: טוֹב (2896, „dobry/dobro”); לְהֹדוֹת (3034, „dziękować”); לַיהוָה (3068, „PAN (JHWH)”); וּלְזַמֵּר (2167, „śpiewać psalm”); לְשִׁמְךָ (8034, „imię”); עֶלְיֽוֹן (5945, „Najwyższy”)."
+    },
+    {
+      "id": "orig.PSA.92.3",
+      "verseNumber": 3,
+      "text": "לְהַגִּיד בַּבֹּקֶר חַסְֽדֶּךָ וֶאֱמֽוּנָתְךָ בַּלֵּילֽוֹת ׃ ləhaggîḏ babbōqer ḥasdeḵā, we’ĕmûnāṯəḵā ballêlôṯ. Lematy: לְהַגִּיד (5046); בַּבֹּקֶר (1242, „rano”); חַסְֽדֶּךָ (2617, „חֶסֶד — wierna miłość (karta obowiązkowa)”); וֶאֱמֽוּנָתְךָ (530, „wierność”); בַּלֵּילֽוֹת (3915, „noc”)."
+    },
+    {
+      "id": "orig.PSA.92.4",
+      "verseNumber": 4,
+      "text": "עֲֽלֵי עָשׂוֹר וַעֲלֵי נָבֶל עֲלֵי הִגָּיוֹן בְּכִנּֽוֹר ׃ ‘ălê-‘āśôr wa‘ălê-nāḇel, ‘ălê higgāyôn bəḵinnôr. Lematy: עֲֽלֵי (5921, „na/przeciw”); עָשׂוֹר (6218, „instrument dziesięciostrunowy”); וַעֲלֵי (5921, „na/przeciw”); נָבֶל (5035, „harfa”); עֲלֵי (5921, „na/przeciw”); הִגָּיוֹן (1902, „dźwięk/medytacja”); בְּכִנּֽוֹר (3658, „lira”)."
+    },
+    {
+      "id": "orig.PSA.92.5",
+      "verseNumber": 5,
+      "text": "כִּי שִׂמַּחְתַּנִי יְהוָה בְּפָעֳלֶךָ בְּֽמַעֲשֵׂי יָדֶיךָ אֲרַנֵּֽן ׃ kî śimmaḥtanî YHWH bəp̄ā‘ŏleḵā; bəma‘ăśê yāḏeyḵā ’ărannēn. Lematy: כִּי (3588, „bo/gdy”); שִׂמַּחְתַּנִי (8055, „radować się”); יְהוָה (3068, „PAN (JHWH)”); בְּפָעֳלֶךָ (6467, „dzieło”); בְּֽמַעֲשֵׂי (4639, „dzieło”); יָדֶיךָ (3027, „ręka”); אֲרַנֵּֽן (7442, „wołać radośnie”)."
+    },
+    {
+      "id": "orig.PSA.92.6",
+      "verseNumber": 6,
+      "text": "מַה גָּדְלוּ מַעֲשֶׂיךָ יְהוָה מְאֹד עָמְקוּ מַחְשְׁבֹתֶֽיךָ ׃ mah-gāḏəlû ma‘ăśeyḵā YHWH; mə’ōḏ ‘āməqû maḥšəḇōṯeyḵā. Lematy: מַה (4100, „jak/co”); גָּדְלוּ (1431); מַעֲשֶׂיךָ (4639, „dzieło”); יְהוָה (3068, „PAN (JHWH)”); מְאֹד (3966); עָמְקוּ (6009); מַחְשְׁבֹתֶֽיךָ (4284, „myśl”)."
+    },
+    {
+      "id": "orig.PSA.92.7",
+      "verseNumber": 7,
+      "text": "אִֽישׁ בַּעַר לֹא יֵדָע וּכְסִיל לֹא יָבִין אֶת זֹֽאת ׃ ’îš-ba‘ar lō’ yēḏā‘, ûḵəsîl lō’-yāḇîn ’eṯ-zō’ṯ. Lematy: אִֽישׁ (376, „mężczyzna/człowiek”); בַּעַר (1198, „głupi”); לֹא (3808, „nie”); יֵדָע (3045, „wiedzieć/poznać”); וּכְסִיל (3684, „głupiec”); יָבִין (995); זֹֽאת (2063)."
+    },
+    {
+      "id": "orig.PSA.92.8",
+      "verseNumber": 8,
+      "text": "בִּפְרֹחַ רְשָׁעִים כְּמוֹ עֵשֶׂב וַיָּצִיצוּ כָּל פֹּעֲלֵי אָוֶן לְהִשָּֽׁמְדָם עֲדֵי עַֽד ׃ biprōaḥ rəšā‘îm kəmô ‘ēśeḇ, wayyāṣîṣû kol-pō‘ălê ’āwen, ləhiššāmeḏām ‘ăḏê-‘aḏ. Lematy: בִּפְרֹחַ (6524, „kwitnąć”); רְשָׁעִים (7563, „bezbożny”); כְּמוֹ (3644, „jak”); עֵשֶׂב (6212, „trawa”); וַיָּצִיצוּ (6692, „kwitnąć”); כָּל (3605, „wszystko/cały”); פֹּעֲלֵי (6466); אָוֶן (205, „nieszczęście”); לְהִשָּֽׁמְדָם (8045, „zginąć/wytępić”); עֲדֵי (5703); עַֽד (5704)."
+    },
+    {
+      "id": "orig.PSA.92.9",
+      "verseNumber": 9,
+      "text": "וְאַתָּה מָרוֹם לְעֹלָם יְהוָֽה ׃ wə’attâ mārôm lə‘ōlām YHWH. Lematy: וְאַתָּה (859, „Ty”); מָרוֹם (4791, „wysokość”); לְעֹלָם (5769, „wiek/na wieki”); יְהוָֽה (3068, „PAN (JHWH)”)."
+    },
+    {
+      "id": "orig.PSA.92.10",
+      "verseNumber": 10,
+      "text": "כִּי הִנֵּה אֹיְבֶיךָ יְֽהוָה כִּֽי הִנֵּה אֹיְבֶיךָ יֹאבֵדוּ יִתְפָּרְדוּ כָּל פֹּעֲלֵי אָֽוֶן ׃ kî hinnēh ’ôyəḇeyḵā YHWH, kî-hinnēh ’ôyəḇeyḵā yō’ḇēḏû; yiṯpārəḏû kol-pō‘ălê ’āwen. Lematy: כִּי (3588, „bo/gdy”); הִנֵּה (2009, „oto”); אֹיְבֶיךָ (341, „wróg”); יְֽהוָה (3068, „PAN (JHWH)”); כִּֽי (3588, „bo/gdy”); יֹאבֵדוּ (6, „zginąć”); יִתְפָּרְדוּ (6504); כָּל (3605, „wszystko/cały”); פֹּעֲלֵי (6466); אָֽוֶן (205, „nieszczęście”)."
+    },
+    {
+      "id": "orig.PSA.92.11",
+      "verseNumber": 11,
+      "text": "וַתָּרֶם כִּרְאֵים קַרְנִי בַּלֹּתִי בְּשֶׁמֶן רַעֲנָֽן ׃ wattārem kir’êm qarnî; ballōṯî bəšemen ra‘ănān. Lematy: וַתָּרֶם (7311, „podnieść”); כִּרְאֵים (7214, „dziki bawół”); קַרְנִי (7161, „róg”); בַּלֹּתִי (1101, „namaścić/zwilżyć”); בְּשֶׁמֶן (8081, „olej”); רַעֲנָֽן (7488, „świeży/zielony”)."
+    },
+    {
+      "id": "orig.PSA.92.12",
+      "verseNumber": 12,
+      "text": "וַתַּבֵּט עֵינִי בְּשׁוּרָי בַּקָּמִים עָלַי מְרֵעִים תִּשְׁמַעְנָה אָזְנָֽי ׃ wattabbēṭ ‘ênî bəšûrāy; baqqāmîm ‘ālay mərē‘îm tišma‘nâ ’oznāy. Lematy: וַתַּבֵּט (5027, „patrzeć”); עֵינִי (5869, „oko”); בְּשׁוּרָי (7790, „przeciwnik”); בַּקָּמִים (6965, „powstać”); עָלַי (5921, „na/przeciw”); מְרֵעִים (7489, „czynić zło”); תִּשְׁמַעְנָה (8085, „słuchać”); אָזְנָֽי (241, „ucho”)."
+    },
+    {
+      "id": "orig.PSA.92.13",
+      "verseNumber": 13,
+      "text": "צַדִּיק כַּתָּמָר יִפְרָח כְּאֶרֶז בַּלְּבָנוֹן יִשְׂגֶּֽה ׃ ṣaddîq kattāmār yiprāḥ; kə’erez balləḇānôn yiśgeh. Lematy: צַדִּיק (6662); כַּתָּמָר (8558, „palma”); יִפְרָח (6524, „kwitnąć”); כְּאֶרֶז (730, „cedr”); בַּלְּבָנוֹן (3844, „Liban”); יִשְׂגֶּֽה (7685)."
+    },
+    {
+      "id": "orig.PSA.92.14",
+      "verseNumber": 14,
+      "text": "שְׁתוּלִים בְּבֵית יְהוָה בְּחַצְרוֹת אֱלֹהֵינוּ יַפְרִֽיחוּ ׃ šəṯûlîm bəḇêṯ YHWH, bəḥaṣrôṯ ’ĕlōhênû yap̄rîḥû. Lematy: שְׁתוּלִים (8362, „zasadzony”); בְּבֵית (1004, „dom”); יְהוָה (3068, „PAN (JHWH)”); בְּחַצְרוֹת (2691, „dziedziniec”); אֱלֹהֵינוּ (430, „Bóg”); יַפְרִֽיחוּ (6524, „kwitnąć”)."
+    },
+    {
+      "id": "orig.PSA.92.15",
+      "verseNumber": 15,
+      "text": "עוֹד יְנוּבוּן בְּשֵׂיבָה דְּשֵׁנִים וְרַֽעֲנַנִּים יִהְיֽוּ ׃ ‘ôḏ yənûḇûn bəśêḇâ; dəšēnîm wəra‘ănannîm yihyû. Lematy: עוֹד (5750, „jeszcze/więcej”); יְנוּבוּן (5107, „owocować”); בְּשֵׂיבָה (7872, „siwizna/starość”); דְּשֵׁנִים (1879, „soczysty”); וְרַֽעֲנַנִּים (7488, „świeży/zielony”); יִהְיֽוּ (1961, „być”)."
+    },
+    {
+      "id": "orig.PSA.92.16",
+      "verseNumber": 16,
+      "text": "לְהַגִּיד כִּֽי יָשָׁר יְהוָה צוּרִי וְֽלֹא עלתה עַוְלָתָה בּֽוֹ ׃ ləhaggîḏ kî-yāšār YHWH, ṣûrî, wəlō’-‘awlāṯâ bô. Lematy: לְהַגִּיד (5046); כִּֽי (3588, „bo/gdy”); יָשָׁר (3477, „prawy/prosty”); יְהוָה (3068, „PAN (JHWH)”); צוּרִי (6697, „skała”); וְֽלֹא (3808, „nie”); עלתה (5766, „nieprawość”); עַוְלָתָה (5766, „nieprawość”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.92.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: psalm szabatowy i dziękczynny. Szabat jest tu czasem głoszenia wiernej miłości rano i wierności nocami, przy instrumentach, wobec wielkich dzieł PANA. Łuk psalmu: dobrze dziękować i śpiewać → wierna miłość rano, wierność nocami → instrumenty → radość z dzieła PANA → wielkie dzieła, głębokie myśli → głupi nie wie → bezbożni jak trawa, ku wytępieniu → Ty zaś Najwyższy na wieki → wrogowie zginą → róg wywyższony, świeży olej → oko i uszy wobec przeciwników → sprawiedliwy jak palma i cedr → zasadzeni w domu PANA → owocowanie w starości → głoszenie: PAN jest prawy, moja Skała. חֶסֶד występuje raz, w głoszeniu porannym: „głosić rano Twoją wierną miłość”. Karta decyzji obowiązkowa; odpowiednik nieujednolicony do decyzji Prezesa. Trawa przeciw palmie i cedrowi: bezbożni kwitną szybko jak trawa; sprawiedliwy rośnie jak palma i cedr, bo jest zasadzony w domu PANA. Różnica nie jest w kwitnieniu, lecz w korzeniu i czasie. „Zasadzeni” — sprawiedliwi nie zasadzili się sami; są zasadzeni w domu PANA i na Jego dziedzińcach. Strona bierna zachowana. Owocowanie w starości: psalm szabatowy kończy się nie emeryturą od służby, lecz soczystością i głoszeniem, że PAN jest prawy. Nie ma w Nim nieprawości — ostatnie słowo psalmu o Bogu jest wyznaniem Jego prawości, nie tylko Jego mocy. Karty decyzji חֶסֶד — חַסְדֶּךָ (polski werset 2), karta obowiązkowa. A) „wierna miłość” w brzmieniu przyjętym w Przekładzie tego wersetu (rekomenduję dla tego miejsca; oddaje wierność przymierzu) czy B) „łaska” (krócej i śpiewniej) czy C) „dobroć” (najprostsze, lecz najsłabiej oddaje wierność przymierzu)? Ostateczne ujednolicenie odpowiednika חֶסֶד w całej BCC należy do Prezesa; do jego decyzji odpowiednik pozostaje nieujednolicony. Status: YELLOW. עָשׂוֹר, נֵבֶל, כִּנּוֹר (hebrajski werset czwarty). A) „na instrumencie dziesięciostrunowym i na harfie, przy dźwięku liry” (rekomenduję; nazwy opisowe, bez udawania pewności co do budowy instrumentów) czy B) transkrypcje „asor, nebel, kinnor” z objaśnieniem w Głębi (wierniej formie, mniej czytelnie w śpiewie)? Status: YELLOW. בַּלֹּתִי בְּשֶׁמֶן רַעֲנָן (hebrajski werset jedenasty). A) „namaszczono mnie świeżym olejem” (rekomenduję; obraz odnowienia) czy B) „zwilżono mnie świeżym olejem” (dosłowniej wobec czasownika, mniej uroczyście)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 16; wersety Przekładu: 15 (nagłówek bez numeru); wystąpienia חֶסֶד: 1; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.92.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy szabatowego rytmu: rano głosić wierną miłość Boga, nocami Jego wierność, a życie zakorzenić w Jego domu jak palma, która owocuje także w starości. Pytania: Czy mój odpoczynek jest dziękczynieniem, czy tylko przerwą w pracy? Czy jestem zasadzony w domu PANA, czy tylko przechodzę obok? Czy moje życie głosi, że PAN jest prawy? Gest na dziś: rano wypowiedz jedną wierną miłość Boga, wieczorem jedną Jego wierność — i podziękuj. Modlitwa: Dobrze jest dziękować Tobie, PANIE, i śpiewać psalm Twojemu imieniu, Najwyższy. Zasadź mnie w swoim domu, abym głosił, że jesteś prawy, moja Skało. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

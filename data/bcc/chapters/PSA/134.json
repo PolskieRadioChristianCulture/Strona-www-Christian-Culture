@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 134",
+  "chapter": 134,
+  "chapterTitle": "Księga Psalmów — Rozdział 134",
+  "expectedVerseCount": 3,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/134/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Pieśń wstępowań."
+  },
+  "pericopes": [
+    {
+      "title": "Błogosławcie PANA nocami",
+      "startVerse": 1,
+      "endVerse": 3
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.134.1",
+      "number": 1,
+      "text": "Oto błogosławcie PANA, wszyscy słudzy PANA, stojący w domu PANA nocami!",
+      "sourceRefs": [
+        "orig.PSA.134.1"
+      ]
+    },
+    {
+      "id": "PSA.134.2",
+      "number": 2,
+      "text": "Podnieście wasze ręce ku świętości i błogosławcie PANA!",
+      "sourceRefs": [
+        "orig.PSA.134.2"
+      ]
+    },
+    {
+      "id": "PSA.134.3",
+      "number": 3,
+      "text": "Niech PAN błogosławi cię z Syjonu, Twórca nieba i ziemi!",
+      "sourceRefs": [
+        "orig.PSA.134.3"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.134.1",
+      "verseNumber": 1,
+      "text": "שִׁיר הַמַּעֲלוֹת הִנֵּה בָּרֲכוּ אֶת־יְהוָה כָּל־עַבְדֵי יְהוָה הָעֹמְדִים בְּבֵית־יְהוָה בַּלֵּילוֹת ׃ šîr hamma‘ălôṯ. hinnēh bārăḵû ’eṯ-YHWH, kol-‘aḇḏê YHWH, hā‘ōməḏîm bəḇêṯ-YHWH ballêlôṯ. Lematy: שִׁיר (7892, „pieśń”); הַמַּעֲלוֹת (4609, „wstępowanie/stopień”); הִנֵּה (2009, „oto”); בָּרֲכוּ (1288, „błogosławić”); אֶת (853, „znacznik dopełnienia”); יְהוָה (3068, „PAN (JHWH)”); כָּל (3605, „wszystko/cały”); עַבְדֵי (5650, „sługa”); יְהוָה (3068, „PAN (JHWH)”); הָעֹמְדִים (5975, „stać”); בְּבֵית (1004, „dom”); יְהוָה (3068, „PAN (JHWH)”); בַּלֵּילוֹת (3915, „noc”)."
+    },
+    {
+      "id": "orig.PSA.134.2",
+      "verseNumber": 2,
+      "text": "שְׂאוּ־יְדֵכֶם קֹדֶשׁ וּבָרֲכוּ אֶת־יְהוָה ׃ śə’û yəḏēḵem qōḏeš, ûḇārăḵû ’eṯ-YHWH. Lematy: שְׂאוּ (5375, „podnosić”); יְדֵכֶם (3027, „ręka”); קֹדֶשׁ (6944, „świętość”); וּבָרֲכוּ (1288, „błogosławić”); אֶת (853, „znacznik dopełnienia”); יְהוָה (3068, „PAN (JHWH)”)."
+    },
+    {
+      "id": "orig.PSA.134.3",
+      "verseNumber": 3,
+      "text": "יְבָרֶכְךָ יְהוָה מִצִּיּוֹן עֹשֵׂה שָׁמַיִם וָאָרֶץ ׃ yəḇāreḵəḵā YHWH miṣṢiyyôn, ‘ōśēh šāmayim wā’āreṣ. Lematy: יְבָרֶכְךָ (1288, „błogosławić”); יְהוָה (3068, „PAN (JHWH)”); מִצִּיּוֹן (6726, „Syjon”); עֹשֵׂה (6213, „czynić”); שָׁמַיִם (8064, „niebo”); וָאָרֶץ (776, „ziemia”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.134.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: ostatnia Pieśń wstępowań; nocna służba w domu PANA i wzajemne błogosławieństwo — słudzy błogosławią PANA, a PAN błogosławi z Syjonu. Łuk psalmu: oto błogosławcie PANA, słudzy stojący nocami w Jego domu → podnieście ręce ku świętości i błogosławcie PANA → niech PAN błogosławi cię z Syjonu, Twórca nieba i ziemi. Błogosławić (בָּרַךְ) występuje w każdym wersecie: dwa razy jako wezwanie do sług i raz jako życzenie błogosławieństwa PANA dla człowieka. Nocami — służba nie kończy się o zachodzie; dom PANA ma swoich stojących także w nocy. Twórca nieba i ziemi zamyka psalm: błogosławieństwo z Syjonu płynie od Stwórcy wszystkiego. Karty decyzji קֹדֶשׁ (werset drugi). A) „ku świętości” (rekomenduję; dosłownie „świętość” jako kierunek podniesionych rąk) czy B) „ku świętemu miejscu” (jaśniej przestrzennie, lecz dopisuje słowo „miejsce”)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 3; wersety Przekładu: 3 (nagłówek bez numeru); wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.134.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy nocnego błogosławienia: gdy inni śpią, słudzy PANA stoją w Jego domu z podniesionymi rękami, a On błogosławi z Syjonu. Pytania: Czy moja noc należy do PANA, czy tylko do zmęczenia? Czy podnoszę ręce ku świętości, czy opuszczam je w bezradności? Kogo dziś pobłogosławię? Gest na dziś: wieczorem podnieś ręce i pobłogosław PANA jednym zdaniem, a potem pobłogosław jedną osobę imiennie. Modlitwa: Błogosławię Cię, PANIE, Twórco nieba i ziemi. Błogosław mi z Syjonu i ucz mnie stać przed Tobą także nocą. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

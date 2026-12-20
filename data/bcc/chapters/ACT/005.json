@@ -1,0 +1,599 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "ACT",
+  "slug": "dzieje",
+  "bookName": "Dzieje Apostolskie",
+  "shortRef": "Dz 5",
+  "chapter": 5,
+  "chapterTitle": "Dzieje Apostolskie — Rozdział 5",
+  "expectedVerseCount": 42,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "sblgnt",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/dzieje-apostolskie/5/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Ananiasz i Safira, posłaniec otwiera więzienie, rada Gamaliela",
+      "startVerse": 1,
+      "endVerse": 42
+    }
+  ],
+  "verses": [
+    {
+      "id": "ACT.5.1",
+      "number": 1,
+      "text": "Pewien zaś mężczyzna imieniem Ananiasz wraz z Safirą, swoją żoną, sprzedał posiadłość",
+      "sourceRefs": [
+        "orig.ACT.5.1"
+      ]
+    },
+    {
+      "id": "ACT.5.2",
+      "number": 2,
+      "text": "i zatrzymał sobie część zapłaty — wiedziała o tym także żona — a przyniósłszy jakąś część, położył ją u stóp apostołów.",
+      "sourceRefs": [
+        "orig.ACT.5.2"
+      ]
+    },
+    {
+      "id": "ACT.5.3",
+      "number": 3,
+      "text": "Piotr zaś powiedział: „Ananiaszu, dlaczego Szatan napełnił twoje serce, abyś okłamał Ducha Świętego i zatrzymał część zapłaty za pole?",
+      "sourceRefs": [
+        "orig.ACT.5.3"
+      ]
+    },
+    {
+      "id": "ACT.5.4",
+      "number": 4,
+      "text": "Czyż pozostając, nie pozostawało twoje, a sprzedane, nie było w twojej władzy? Dlaczego położyłeś w swoim sercu tę sprawę? Nie okłamałeś ludzi, lecz Boga”.",
+      "sourceRefs": [
+        "orig.ACT.5.4"
+      ]
+    },
+    {
+      "id": "ACT.5.5",
+      "number": 5,
+      "text": "A Ananiasz, słuchając tych słów, upadł i wyzionął ducha; i wielki lęk ogarnął wszystkich słuchających.",
+      "sourceRefs": [
+        "orig.ACT.5.5"
+      ]
+    },
+    {
+      "id": "ACT.5.6",
+      "number": 6,
+      "text": "Młodsi zaś wstali, owinęli go, wynieśli i pogrzebali.",
+      "sourceRefs": [
+        "orig.ACT.5.6"
+      ]
+    },
+    {
+      "id": "ACT.5.7",
+      "number": 7,
+      "text": "Po upływie zaś około trzech godzin weszła jego żona, nie wiedząc, co się stało.",
+      "sourceRefs": [
+        "orig.ACT.5.7"
+      ]
+    },
+    {
+      "id": "ACT.5.8",
+      "number": 8,
+      "text": "Piotr zaś odpowiedział jej: „Powiedz mi, czy za tyle sprzedaliście pole?” A ona powiedziała: „Tak, za tyle”.",
+      "sourceRefs": [
+        "orig.ACT.5.8"
+      ]
+    },
+    {
+      "id": "ACT.5.9",
+      "number": 9,
+      "text": "Piotr zaś do niej: „Dlaczego zmówiliście się, aby wystawić na próbę Ducha Pana? Oto stopy tych, którzy pogrzebali twojego męża, są przy drzwiach i wyniosą cię”.",
+      "sourceRefs": [
+        "orig.ACT.5.9"
+      ]
+    },
+    {
+      "id": "ACT.5.10",
+      "number": 10,
+      "text": "Upadła zaś natychmiast u jego stóp i wyzionęła ducha; a młodzieńcy, wszedłszy, znaleźli ją martwą, wynieśli i pogrzebali przy jej mężu.",
+      "sourceRefs": [
+        "orig.ACT.5.10"
+      ]
+    },
+    {
+      "id": "ACT.5.11",
+      "number": 11,
+      "text": "I wielki lęk ogarnął całe zgromadzenie i wszystkich, którzy to słyszeli.",
+      "sourceRefs": [
+        "orig.ACT.5.11"
+      ]
+    },
+    {
+      "id": "ACT.5.12",
+      "number": 12,
+      "text": "Przez ręce zaś apostołów działy się znaki i cuda — liczne wśród ludu; i wszyscy jednomyślnie byli w krużganku Salomona,",
+      "sourceRefs": [
+        "orig.ACT.5.12"
+      ]
+    },
+    {
+      "id": "ACT.5.13",
+      "number": 13,
+      "text": "z pozostałych zaś nikt nie śmiał się do nich przyłączyć, lecz lud ich wywyższał,",
+      "sourceRefs": [
+        "orig.ACT.5.13"
+      ]
+    },
+    {
+      "id": "ACT.5.14",
+      "number": 14,
+      "text": "a tym bardziej przybywało wierzących Panu, tłumy mężczyzn i kobiet;",
+      "sourceRefs": [
+        "orig.ACT.5.14"
+      ]
+    },
+    {
+      "id": "ACT.5.15",
+      "number": 15,
+      "text": "tak że nawet na place wynoszono chorych i kładziono na łóżkach i matach, aby gdy Piotr będzie przechodził, choćby cień padł na kogoś z nich.",
+      "sourceRefs": [
+        "orig.ACT.5.15"
+      ]
+    },
+    {
+      "id": "ACT.5.16",
+      "number": 16,
+      "text": "Zbiegał się też tłum z okolicznych miast Jerozolimy, przynosząc chorych i dręczonych przez duchy nieczyste, którzy wszyscy byli uzdrawiani.",
+      "sourceRefs": [
+        "orig.ACT.5.16"
+      ]
+    },
+    {
+      "id": "ACT.5.17",
+      "number": 17,
+      "text": "Wstał zaś arcykapłan i wszyscy z nim, stronnictwo saduceuszów, i napełnili się zazdrością",
+      "sourceRefs": [
+        "orig.ACT.5.17"
+      ]
+    },
+    {
+      "id": "ACT.5.18",
+      "number": 18,
+      "text": "i położyli ręce na apostołach, i osadzili ich w publicznym więzieniu.",
+      "sourceRefs": [
+        "orig.ACT.5.18"
+      ]
+    },
+    {
+      "id": "ACT.5.19",
+      "number": 19,
+      "text": "Posłaniec zaś Pana nocą otworzył drzwi więzienia, a wyprowadziwszy ich, powiedział:",
+      "sourceRefs": [
+        "orig.ACT.5.19"
+      ]
+    },
+    {
+      "id": "ACT.5.20",
+      "number": 20,
+      "text": "„Idźcie i stanąwszy, mówcie w świątyni do ludu wszystkie słowa tego życia”.",
+      "sourceRefs": [
+        "orig.ACT.5.20"
+      ]
+    },
+    {
+      "id": "ACT.5.21",
+      "number": 21,
+      "text": "Usłyszawszy to, weszli o świcie do świątyni i nauczali. Przybył zaś arcykapłan i ci z nim, zwołali Radę i całą starszyznę synów Izraela i posłali do więzienia, aby ich przyprowadzono.",
+      "sourceRefs": [
+        "orig.ACT.5.21"
+      ]
+    },
+    {
+      "id": "ACT.5.22",
+      "number": 22,
+      "text": "Służący zaś, którzy przybyli, nie znaleźli ich w więzieniu, a wróciwszy, donieśli,",
+      "sourceRefs": [
+        "orig.ACT.5.22"
+      ]
+    },
+    {
+      "id": "ACT.5.23",
+      "number": 23,
+      "text": "mówiąc: „Więzienie znaleźliśmy zamknięte z wszelką pewnością, a strażników stojących przy drzwiach; otworzywszy zaś, wewnątrz nikogo nie znaleźliśmy”.",
+      "sourceRefs": [
+        "orig.ACT.5.23"
+      ]
+    },
+    {
+      "id": "ACT.5.24",
+      "number": 24,
+      "text": "Gdy zaś usłyszeli te słowa dowódca straży świątynnej i arcykapłani, byli w rozterce co do nich, co by to mogło być.",
+      "sourceRefs": [
+        "orig.ACT.5.24"
+      ]
+    },
+    {
+      "id": "ACT.5.25",
+      "number": 25,
+      "text": "Ktoś zaś przybył i doniósł im: „Oto mężczyźni, których osadziliście w więzieniu, są w świątyni, stoją i nauczają lud”.",
+      "sourceRefs": [
+        "orig.ACT.5.25"
+      ]
+    },
+    {
+      "id": "ACT.5.26",
+      "number": 26,
+      "text": "Wtedy dowódca straży poszedł ze służącymi i przyprowadził ich bez przemocy, bali się bowiem ludu, aby ich nie ukamienowano.",
+      "sourceRefs": [
+        "orig.ACT.5.26"
+      ]
+    },
+    {
+      "id": "ACT.5.27",
+      "number": 27,
+      "text": "Przyprowadziwszy ich zaś, postawili ich w Radzie. I zapytał ich arcykapłan,",
+      "sourceRefs": [
+        "orig.ACT.5.27"
+      ]
+    },
+    {
+      "id": "ACT.5.28",
+      "number": 28,
+      "text": "mówiąc: „Surowo nakazaliśmy wam nie nauczać w tym imieniu, a oto napełniliście Jerozolimę swoją nauką i chcecie ściągnąć na nas krew tego człowieka”.",
+      "sourceRefs": [
+        "orig.ACT.5.28"
+      ]
+    },
+    {
+      "id": "ACT.5.29",
+      "number": 29,
+      "text": "Piotr zaś i apostołowie odpowiedzieli: „Bardziej trzeba słuchać Boga niż ludzi.",
+      "sourceRefs": [
+        "orig.ACT.5.29"
+      ]
+    },
+    {
+      "id": "ACT.5.30",
+      "number": 30,
+      "text": "Bóg naszych ojców wzbudził Jezusa, którego wy zgładziliście, zawiesiwszy na drzewie;",
+      "sourceRefs": [
+        "orig.ACT.5.30"
+      ]
+    },
+    {
+      "id": "ACT.5.31",
+      "number": 31,
+      "text": "tego Bóg wywyższył swoją prawicą jako Przywódcę i Zbawcę, aby dać Izraelowi nawrócenie i odpuszczenie grzechów;",
+      "sourceRefs": [
+        "orig.ACT.5.31"
+      ]
+    },
+    {
+      "id": "ACT.5.32",
+      "number": 32,
+      "text": "a my jesteśmy świadkami tych spraw, i Duch Święty, którego Bóg dał tym, którzy Mu są posłuszni”.",
+      "sourceRefs": [
+        "orig.ACT.5.32"
+      ]
+    },
+    {
+      "id": "ACT.5.33",
+      "number": 33,
+      "text": "Oni zaś, usłyszawszy, wściekali się i chcieli ich zgładzić.",
+      "sourceRefs": [
+        "orig.ACT.5.33"
+      ]
+    },
+    {
+      "id": "ACT.5.34",
+      "number": 34,
+      "text": "Wstał zaś w Radzie pewien faryzeusz imieniem Gamaliel, nauczyciel Prawa, szanowany przez cały lud, i kazał na krótko wyprowadzić ludzi na zewnątrz,",
+      "sourceRefs": [
+        "orig.ACT.5.34"
+      ]
+    },
+    {
+      "id": "ACT.5.35",
+      "number": 35,
+      "text": "a do nich powiedział: „Mężowie Izraelici, uważajcie na siebie wobec tych ludzi, co zamierzacie uczynić.",
+      "sourceRefs": [
+        "orig.ACT.5.35"
+      ]
+    },
+    {
+      "id": "ACT.5.36",
+      "number": 36,
+      "text": "Przed tymi dniami bowiem powstał Teudas, mówiąc, że jest kimś, i przyłączyła się do niego liczba mężczyzn, około czterystu; on został zgładzony, a wszyscy, którzy mu byli posłuszni, rozproszyli się i obrócili wniwecz.",
+      "sourceRefs": [
+        "orig.ACT.5.36"
+      ]
+    },
+    {
+      "id": "ACT.5.37",
+      "number": 37,
+      "text": "Po nim powstał Juda Galilejczyk w dniach spisu i pociągnął lud za sobą; i on zginął, a wszyscy, którzy mu byli posłuszni, zostali rozproszeni.",
+      "sourceRefs": [
+        "orig.ACT.5.37"
+      ]
+    },
+    {
+      "id": "ACT.5.38",
+      "number": 38,
+      "text": "A teraz mówię wam: odstąpcie od tych ludzi i zostawcie ich; bo jeśli od ludzi jest ta rada albo to dzieło, zostanie zburzone,",
+      "sourceRefs": [
+        "orig.ACT.5.38"
+      ]
+    },
+    {
+      "id": "ACT.5.39",
+      "number": 39,
+      "text": "jeśli zaś jest z Boga, nie zdołacie ich zburzyć — abyście się nie okazali walczącymi z Bogiem”. I posłuchali go,",
+      "sourceRefs": [
+        "orig.ACT.5.39"
+      ]
+    },
+    {
+      "id": "ACT.5.40",
+      "number": 40,
+      "text": "a przywoławszy apostołów, ubiczowali ich, nakazali nie mówić w imieniu Jezusa i uwolnili.",
+      "sourceRefs": [
+        "orig.ACT.5.40"
+      ]
+    },
+    {
+      "id": "ACT.5.41",
+      "number": 41,
+      "text": "Oni zaś odchodzili sprzed Rady, radując się, że zostali uznani za godnych zniesienia hańby dla tego imienia;",
+      "sourceRefs": [
+        "orig.ACT.5.41"
+      ]
+    },
+    {
+      "id": "ACT.5.42",
+      "number": 42,
+      "text": "i każdego dnia w świątyni i po domach nie przestawali nauczać i głosić dobrej nowiny, że Jezus jest Mesjaszem.",
+      "sourceRefs": [
+        "orig.ACT.5.42"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.ACT.5.1",
+      "verseNumber": 1,
+      "text": "Ἀνὴρ δέ τις Ἁνανίας ὀνόματι σὺν Σαπφίρῃ τῇ γυναικὶ αὐτοῦ ἐπώλησεν κτῆμα Anēr de tis Ananias onomati syn Sapphirē tē gynaiki aytoy epōlēsen ktēma Lematy: ἀνήρ, δέ, τις, Ἁνανίας, ὄνομα, σύν, Σάπφιρα, ὁ, γυνή, αὐτός, πωλέω, κτῆμα."
+    },
+    {
+      "id": "orig.ACT.5.2",
+      "verseNumber": 2,
+      "text": "καὶ ἐνοσφίσατο ἀπὸ τῆς τιμῆς, συνειδυίης καὶ τῆς ⸀γυναικός, καὶ ἐνέγκας μέρος τι παρὰ τοὺς πόδας τῶν ἀποστόλων ἔθηκεν. kai enosphisato apo tēs timēs, syneidyiēs kai tēs gynaikos, kai enegkas meros ti para toys podas tōn apostolōn ethēken. Lematy: καί, νοσφίζομαι, ἀπό, ὁ, τιμή, σύνοιδα, γυνή, φέρω, μέρος, τις, παρά, πούς, ἀπόστολος, τίθημι."
+    },
+    {
+      "id": "orig.ACT.5.3",
+      "verseNumber": 3,
+      "text": "εἶπεν δὲ ⸀ὁ Πέτρος· Ἁνανία, διὰ τί ἐπλήρωσεν ὁ Σατανᾶς τὴν καρδίαν σου, ψεύσασθαί σε τὸ πνεῦμα τὸ ἅγιον καὶ ⸀νοσφίσασθαι ἀπὸ τῆς τιμῆς τοῦ χωρίου; eipen de o Petros· Anania, dia ti eplērōsen o Satanas tēn kardian soy, pseysasthai se to pneyma to agion kai nosphisasthai apo tēs timēs toy chōrioy; Lematy: λέγω, δέ, ὁ, Πέτρος, Ἁνανίας, διά, τίς, πληρόω, Σατανᾶς, καρδία, σύ, ψεύδομαι, πνεῦμα, ἅγιος, καί, νοσφίζομαι, ἀπό, τιμή, χωρίον."
+    },
+    {
+      "id": "orig.ACT.5.4",
+      "verseNumber": 4,
+      "text": "οὐχὶ μένον σοὶ ἔμενεν καὶ πραθὲν ἐν τῇ σῇ ἐξουσίᾳ ὑπῆρχεν; τί ὅτι ἔθου ἐν τῇ καρδίᾳ σου τὸ πρᾶγμα τοῦτο; οὐκ ἐψεύσω ἀνθρώποις ἀλλὰ τῷ θεῷ. oychi menon soi emenen kai prathen en tē sē exoysia ypērchen; ti oti ethoy en tē kardia soy to pragma toyto; oyk epseysō anthrōpois alla tō theō. Lematy: οὐχί, μένω, σύ, καί, πιπράσκω, ἐν, ὁ, σός, ἐξουσία, ὑπάρχω, τίς, ὅτι, τίθημι, καρδία, πρᾶγμα, οὗτος, οὐ, ψεύδομαι, ἄνθρωπος, ἀλλά, θεός."
+    },
+    {
+      "id": "orig.ACT.5.5",
+      "verseNumber": 5,
+      "text": "ἀκούων δὲ ὁ Ἁνανίας τοὺς λόγους τούτους πεσὼν ἐξέψυξεν· καὶ ἐγένετο φόβος μέγας ἐπὶ πάντας τοὺς ⸀ἀκούοντας. akoyōn de o Ananias toys logoys toytoys pesōn exepsyxen· kai egeneto phobos megas epi pantas toys akoyontas. Lematy: ἀκούω, δέ, ὁ, Ἁνανίας, λόγος, οὗτος, πίπτω, ἐκψύχω, καί, γίνομαι, φόβος, μέγας, ἐπί, πᾶς."
+    },
+    {
+      "id": "orig.ACT.5.6",
+      "verseNumber": 6,
+      "text": "ἀναστάντες δὲ οἱ νεώτεροι συνέστειλαν αὐτὸν καὶ ἐξενέγκαντες ἔθαψαν. anastantes de oi neōteroi synesteilan ayton kai exenegkantes ethapsan. Lematy: ἀνίστημι, δέ, ὁ, νέος, συστέλλω, αὐτός, καί, ἐκφέρω, θάπτω."
+    },
+    {
+      "id": "orig.ACT.5.7",
+      "verseNumber": 7,
+      "text": "Ἐγένετο δὲ ὡς ὡρῶν τριῶν διάστημα καὶ ἡ γυνὴ αὐτοῦ μὴ εἰδυῖα τὸ γεγονὸς εἰσῆλθεν. Egeneto de ōs ōrōn triōn diastēma kai ē gynē aytoy mē eidyia to gegonos eisēlthen. Lematy: γίνομαι, δέ, ὡς, ὥρα, τρεῖς, διάστημα, καί, ὁ, γυνή, αὐτός, μή, οἶδα, εἰσέρχομαι."
+    },
+    {
+      "id": "orig.ACT.5.8",
+      "verseNumber": 8,
+      "text": "ἀπεκρίθη δὲ ⸂πρὸς αὐτὴν⸃ ⸀Πέτρος· Εἰπέ μοι, εἰ τοσούτου τὸ χωρίον ἀπέδοσθε; ἡ δὲ εἶπεν· Ναί, τοσούτου. apekrithē de pros aytēn Petros· Eipe moi, ei tosoytoy to chōrion apedosthe; ē de eipen· Nai, tosoytoy. Lematy: ἀποκρίνομαι, δέ, πρός, αὐτός, Πέτρος, λέγω, ἐγώ, εἰ, τοσοῦτος, ὁ, χωρίον, ἀποδίδωμι, ναί."
+    },
+    {
+      "id": "orig.ACT.5.9",
+      "verseNumber": 9,
+      "text": "ὁ δὲ ⸀Πέτρος πρὸς αὐτήν· Τί ὅτι συνεφωνήθη ὑμῖν πειράσαι τὸ πνεῦμα κυρίου; ἰδοὺ οἱ πόδες τῶν θαψάντων τὸν ἄνδρα σου ἐπὶ τῇ θύρᾳ καὶ ἐξοίσουσίν σε. o de Petros pros aytēn· Ti oti synephōnēthē ymin peirasai to pneyma kyrioy; idoy oi podes tōn thapsantōn ton andra soy epi tē thyra kai exoisoysin se. Lematy: ὁ, δέ, Πέτρος, πρός, αὐτός, τίς, ὅτι, συμφωνέω, σύ, πειράζω, πνεῦμα, κύριος, ἰδού, πούς, θάπτω, ἀνήρ, ἐπί, θύρα, καί, ἐκφέρω."
+    },
+    {
+      "id": "orig.ACT.5.10",
+      "verseNumber": 10,
+      "text": "ἔπεσεν δὲ παραχρῆμα ⸀πρὸς τοὺς πόδας αὐτοῦ καὶ ἐξέψυξεν· εἰσελθόντες δὲ οἱ νεανίσκοι εὗρον αὐτὴν νεκράν, καὶ ἐξενέγκαντες ἔθαψαν πρὸς τὸν ἄνδρα αὐτῆς. epesen de parachrēma pros toys podas aytoy kai exepsyxen· eiselthontes de oi neaniskoi eyron aytēn nekran, kai exenegkantes ethapsan pros ton andra aytēs. Lematy: πίπτω, δέ, παραχρῆμα, πρός, ὁ, πούς, αὐτός, καί, ἐκψύχω, εἰσέρχομαι, νεανίσκος, εὑρίσκω, νεκρός, ἐκφέρω, θάπτω, ἀνήρ."
+    },
+    {
+      "id": "orig.ACT.5.11",
+      "verseNumber": 11,
+      "text": "καὶ ἐγένετο φόβος μέγας ἐφ’ ὅλην τὴν ἐκκλησίαν καὶ ἐπὶ πάντας τοὺς ἀκούοντας ταῦτα. kai egeneto phobos megas eph’ olēn tēn ekklēsian kai epi pantas toys akoyontas tayta. Lematy: καί, γίνομαι, φόβος, μέγας, ἐπί, ὅλος, ὁ, ἐκκλησία, πᾶς, ἀκούω, οὗτος."
+    },
+    {
+      "id": "orig.ACT.5.12",
+      "verseNumber": 12,
+      "text": "Διὰ δὲ τῶν χειρῶν τῶν ἀποστόλων ἐγίνετο σημεῖα καὶ τέρατα ⸂πολλὰ ἐν τῷ λαῷ⸃· καὶ ἦσαν ὁμοθυμαδὸν ⸀ἅπαντες ἐν τῇ Στοᾷ Σολομῶντος· Dia de tōn cheirōn tōn apostolōn egineto sēmeia kai terata polla en tō laō· kai ēsan omothymadon apantes en tē Stoa Solomōntos· Lematy: διά, δέ, ὁ, χείρ, ἀπόστολος, γίνομαι, σημεῖον, καί, τέρας, πολύς, ἐν, λαός, εἰμί, ὁμοθυμαδόν, ἅπας, Στοά, Σολομῶν."
+    },
+    {
+      "id": "orig.ACT.5.13",
+      "verseNumber": 13,
+      "text": "τῶν δὲ λοιπῶν οὐδεὶς ἐτόλμα κολλᾶσθαι αὐτοῖς, ἀλλ’ ἐμεγάλυνεν αὐτοὺς ὁ λαός, tōn de loipōn oydeis etolma kollasthai aytois, all’ emegalynen aytoys o laos, Lematy: ὁ, δέ, λοιπός, οὐδείς, τολμάω, κολλάομαι, αὐτός, ἀλλά, μεγαλύνω, λαός."
+    },
+    {
+      "id": "orig.ACT.5.14",
+      "verseNumber": 14,
+      "text": "μᾶλλον δὲ προσετίθεντο πιστεύοντες τῷ κυρίῳ πλήθη ἀνδρῶν τε καὶ γυναικῶν· mallon de prosetithento pisteyontes tō kyriō plēthē andrōn te kai gynaikōn· Lematy: μᾶλλον, δέ, προστίθημι, πιστεύω, ὁ, κύριος, πλῆθος, ἀνήρ, τέ, καί, γυνή."
+    },
+    {
+      "id": "orig.ACT.5.15",
+      "verseNumber": 15,
+      "text": "ὥστε ⸂καὶ εἰς⸃ τὰς πλατείας ἐκφέρειν τοὺς ἀσθενεῖς καὶ τιθέναι ἐπὶ ⸀κλιναρίων καὶ κραβάττων, ἵνα ἐρχομένου Πέτρου κἂν ἡ σκιὰ ⸀ἐπισκιάσῃ τινὶ αὐτῶν. ōste kai eis tas plateias ekpherein toys astheneis kai tithenai epi klinariōn kai krabattōn, ina erchomenoy Petroy kan ē skia episkiasē tini aytōn. Lematy: ὥστε, καί, εἰς, ὁ, πλατεῖα, ἐκφέρω, ἀσθενής, τίθημι, ἐπί, κλινάριον, κράβαττος, ἵνα, ἔρχομαι, Πέτρος, κἄν, σκιά, ἐπισκιάζω, τις, αὐτός."
+    },
+    {
+      "id": "orig.ACT.5.16",
+      "verseNumber": 16,
+      "text": "συνήρχετο δὲ καὶ τὸ πλῆθος τῶν πέριξ ⸀πόλεων Ἰερουσαλήμ, φέροντες ἀσθενεῖς καὶ ὀχλουμένους ὑπὸ πνευμάτων ἀκαθάρτων, οἵτινες ἐθεραπεύοντο ἅπαντες. synērcheto de kai to plēthos tōn perix poleōn Ieroysalēm, pherontes astheneis kai ochloymenoys ypo pneymatōn akathartōn, oitines etherapeyonto apantes. Lematy: συνέρχομαι, δέ, καί, ὁ, πλῆθος, πέριξ, πόλις, Ἰερουσαλήμ, φέρω, ἀσθενής, ὀχλέομαι, ὑπό, πνεῦμα, ἀκάθαρτος, ὅστις, θεραπεύω, ἅπας."
+    },
+    {
+      "id": "orig.ACT.5.17",
+      "verseNumber": 17,
+      "text": "Ἀναστὰς δὲ ὁ ἀρχιερεὺς καὶ πάντες οἱ σὺν αὐτῷ, ἡ οὖσα αἵρεσις τῶν Σαδδουκαίων, ἐπλήσθησαν ζήλου Anastas de o archiereys kai pantes oi syn aytō, ē oysa airesis tōn Saddoykaiōn, eplēsthēsan zēloy Lematy: ἀνίστημι, δέ, ὁ, ἀρχιερεύς, καί, πᾶς, σύν, αὐτός, εἰμί, αἵρεσις, Σαδδουκαῖος, πίμπλημι, ζῆλος."
+    },
+    {
+      "id": "orig.ACT.5.18",
+      "verseNumber": 18,
+      "text": "καὶ ἐπέβαλον τὰς ⸀χεῖρας ἐπὶ τοὺς ἀποστόλους καὶ ἔθεντο αὐτοὺς ἐν τηρήσει δημοσίᾳ. kai epebalon tas cheiras epi toys apostoloys kai ethento aytoys en tērēsei dēmosia. Lematy: καί, ἐπιβάλλω, ὁ, χείρ, ἐπί, ἀπόστολος, τίθημι, αὐτός, ἐν, τήρησις, δημόσιος."
+    },
+    {
+      "id": "orig.ACT.5.19",
+      "verseNumber": 19,
+      "text": "ἄγγελος δὲ κυρίου ⸀διὰ νυκτὸς ⸀ἤνοιξε τὰς θύρας τῆς φυλακῆς ἐξαγαγών τε αὐτοὺς εἶπεν· aggelos de kyrioy dia nyktos ēnoixe tas thyras tēs phylakēs exagagōn te aytoys eipen· Lematy: ἄγγελος, δέ, κύριος, διά, νύξ, ἀνοίγω, ὁ, θύρα, φυλακή, ἐξάγω, τέ, αὐτός, λέγω."
+    },
+    {
+      "id": "orig.ACT.5.20",
+      "verseNumber": 20,
+      "text": "Πορεύεσθε καὶ σταθέντες λαλεῖτε ἐν τῷ ἱερῷ τῷ λαῷ πάντα τὰ ῥήματα τῆς ζωῆς ταύτης. Poreyesthe kai stathentes laleite en tō ierō tō laō panta ta rēmata tēs zōēs taytēs. Lematy: πορεύομαι, καί, ἵστημι, λαλέω, ἐν, ὁ, ἱερός, λαός, πᾶς, ῥῆμα, ζωή, οὗτος."
+    },
+    {
+      "id": "orig.ACT.5.21",
+      "verseNumber": 21,
+      "text": "ἀκούσαντες δὲ εἰσῆλθον ὑπὸ τὸν ὄρθρον εἰς τὸ ἱερὸν καὶ ἐδίδασκον. Παραγενόμενος δὲ ὁ ἀρχιερεὺς καὶ οἱ σὺν αὐτῷ συνεκάλεσαν τὸ συνέδριον καὶ πᾶσαν τὴν γερουσίαν τῶν υἱῶν Ἰσραήλ, καὶ ἀπέστειλαν εἰς τὸ δεσμωτήριον ἀχθῆναι αὐτούς. akoysantes de eisēlthon ypo ton orthron eis to ieron kai edidaskon. Paragenomenos de o archiereys kai oi syn aytō synekalesan to synedrion kai pasan tēn geroysian tōn yiōn Israēl, kai apesteilan eis to desmōtērion achthēnai aytoys. Lematy: ἀκούω, δέ, εἰσέρχομαι, ὑπό, ὁ, ὄρθρος, εἰς, ἱερός, καί, διδάσκω, παραγίνομαι, ἀρχιερεύς, σύν, αὐτός, συγκαλέω, συνέδριον, πᾶς, γερουσία, υἱός, Ἰσραήλ, ἀποστέλλω, δεσμωτήριον, ἄγω."
+    },
+    {
+      "id": "orig.ACT.5.22",
+      "verseNumber": 22,
+      "text": "οἱ δὲ ⸂παραγενόμενοι ὑπηρέται⸃ οὐχ εὗρον αὐτοὺς ἐν τῇ φυλακῇ, ἀναστρέψαντες δὲ ἀπήγγειλαν oi de paragenomenoi ypēretai oych eyron aytoys en tē phylakē, anastrepsantes de apēggeilan Lematy: ὁ, δέ, παραγίνομαι, ὑπηρέτης, οὐ, εὑρίσκω, αὐτός, ἐν, φυλακή, ἀναστρέφω, ἀπαγγέλλω."
+    },
+    {
+      "id": "orig.ACT.5.23",
+      "verseNumber": 23,
+      "text": "λέγοντες ὅτι ⸀Τὸ δεσμωτήριον εὕρομεν κεκλεισμένον ἐν πάσῃ ἀσφαλείᾳ καὶ τοὺς φύλακας ἑστῶτας ⸀ἐπὶ τῶν θυρῶν, ἀνοίξαντες δὲ ἔσω οὐδένα εὕρομεν. legontes oti To desmōtērion eyromen kekleismenon en pasē asphaleia kai toys phylakas estōtas epi tōn thyrōn, anoixantes de esō oydena eyromen. Lematy: λέγω, ὅτι, ὁ, δεσμωτήριον, εὑρίσκω, κλείω, ἐν, πᾶς, ἀσφάλεια, καί, φύλαξ, ἵστημι, ἐπί, θύρα, ἀνοίγω, δέ, ἔσω, οὐδείς."
+    },
+    {
+      "id": "orig.ACT.5.24",
+      "verseNumber": 24,
+      "text": "ὡς δὲ ἤκουσαν τοὺς λόγους τούτους ὅ ⸀τε στρατηγὸς τοῦ ἱεροῦ καὶ οἱ ἀρχιερεῖς, διηπόρουν περὶ αὐτῶν τί ἂν γένοιτο τοῦτο. ōs de ēkoysan toys logoys toytoys o te stratēgos toy ieroy kai oi archiereis, diēporoyn peri aytōn ti an genoito toyto. Lematy: ὡς, δέ, ἀκούω, ὁ, λόγος, οὗτος, τέ, στρατηγός, ἱερός, καί, ἀρχιερεύς, διαπορέω, περί, αὐτός, τίς, ἄν, γίνομαι."
+    },
+    {
+      "id": "orig.ACT.5.25",
+      "verseNumber": 25,
+      "text": "παραγενόμενος δέ τις ἀπήγγειλεν αὐτοῖς ὅτι Ἰδοὺ οἱ ἄνδρες οὓς ἔθεσθε ἐν τῇ φυλακῇ εἰσὶν ἐν τῷ ἱερῷ ἑστῶτες καὶ διδάσκοντες τὸν λαόν. paragenomenos de tis apēggeilen aytois oti Idoy oi andres oys ethesthe en tē phylakē eisin en tō ierō estōtes kai didaskontes ton laon. Lematy: παραγίνομαι, δέ, τις, ἀπαγγέλλω, αὐτός, ὅτι, ἰδού, ὁ, ἀνήρ, ὅς, τίθημι, ἐν, φυλακή, εἰμί, ἱερός, ἵστημι, καί, διδάσκω, λαός."
+    },
+    {
+      "id": "orig.ACT.5.26",
+      "verseNumber": 26,
+      "text": "τότε ἀπελθὼν ὁ στρατηγὸς σὺν τοῖς ὑπηρέταις ⸀ἤγαγεν αὐτούς, οὐ μετὰ βίας, ἐφοβοῦντο γὰρ τὸν λαόν, ⸀μὴ λιθασθῶσιν. tote apelthōn o stratēgos syn tois ypēretais ēgagen aytoys, oy meta bias, ephoboynto gar ton laon, mē lithasthōsin. Lematy: τότε, ἀπέρχομαι, ὁ, στρατηγός, σύν, ὑπηρέτης, ἄγω, αὐτός, οὐ, μετά, βία, φοβέομαι, γάρ, λαός, μή, λιθάζω."
+    },
+    {
+      "id": "orig.ACT.5.27",
+      "verseNumber": 27,
+      "text": "Ἀγαγόντες δὲ αὐτοὺς ἔστησαν ἐν τῷ συνεδρίῳ. καὶ ἐπηρώτησεν αὐτοὺς ὁ ἀρχιερεὺς Agagontes de aytoys estēsan en tō synedriō. kai epērōtēsen aytoys o archiereys Lematy: ἄγω, δέ, αὐτός, ἵστημι, ἐν, ὁ, συνέδριον, καί, ἐπερωτάω, ἀρχιερεύς."
+    },
+    {
+      "id": "orig.ACT.5.28",
+      "verseNumber": 28,
+      "text": "⸀λέγων· Παραγγελίᾳ παρηγγείλαμεν ὑμῖν μὴ διδάσκειν ἐπὶ τῷ ὀνόματι τούτῳ, καὶ ἰδοὺ πεπληρώκατε τὴν Ἰερουσαλὴμ τῆς διδαχῆς ὑμῶν, καὶ βούλεσθε ἐπαγαγεῖν ἐφ’ ἡμᾶς τὸ αἷμα τοῦ ἀνθρώπου τούτου. legōn· Paraggelia parēggeilamen ymin mē didaskein epi tō onomati toytō, kai idoy peplērōkate tēn Ieroysalēm tēs didachēs ymōn, kai boylesthe epagagein eph’ ēmas to aima toy anthrōpoy toytoy. Lematy: λέγω, παραγγελία, παραγγέλλω, σύ, μή, διδάσκω, ἐπί, ὁ, ὄνομα, οὗτος, καί, ἰδού, πληρόω, Ἰερουσαλήμ, διδαχή, βούλομαι, ἐπάγω, ἐγώ, αἷμα, ἄνθρωπος."
+    },
+    {
+      "id": "orig.ACT.5.29",
+      "verseNumber": 29,
+      "text": "ἀποκριθεὶς δὲ Πέτρος καὶ οἱ ἀπόστολοι εἶπαν· Πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις. apokritheis de Petros kai oi apostoloi eipan· Peitharchein dei theō mallon ē anthrōpois. Lematy: ἀποκρίνομαι, δέ, Πέτρος, καί, ὁ, ἀπόστολος, λέγω, πειθαρχέω, δέω, θεός, μᾶλλον, ἤ, ἄνθρωπος."
+    },
+    {
+      "id": "orig.ACT.5.30",
+      "verseNumber": 30,
+      "text": "ὁ θεὸς τῶν πατέρων ἡμῶν ἤγειρεν Ἰησοῦν, ὃν ὑμεῖς διεχειρίσασθε κρεμάσαντες ἐπὶ ξύλου· o theos tōn paterōn ēmōn ēgeiren Iēsoyn, on ymeis diecheirisasthe kremasantes epi xyloy· Lematy: ὁ, θεός, πατήρ, ἐγώ, ἐγείρω, Ἰησοῦς, ὅς, σύ, διαχειρίζομαι, κρεμάννυμι, ἐπί, ξύλον."
+    },
+    {
+      "id": "orig.ACT.5.31",
+      "verseNumber": 31,
+      "text": "τοῦτον ὁ θεὸς ἀρχηγὸν καὶ σωτῆρα ὕψωσεν τῇ δεξιᾷ αὐτοῦ, ⸀τοῦ δοῦναι μετάνοιαν τῷ Ἰσραὴλ καὶ ἄφεσιν ἁμαρτιῶν· toyton o theos archēgon kai sōtēra ypsōsen tē dexia aytoy, toy doynai metanoian tō Israēl kai aphesin amartiōn· Lematy: οὗτος, ὁ, θεός, ἀρχηγός, καί, σωτήρ, ὑψόω, δεξιός, αὐτός, δίδωμι, μετάνοια, Ἰσραήλ, ἄφεσις, ἁμαρτία."
+    },
+    {
+      "id": "orig.ACT.5.32",
+      "verseNumber": 32,
+      "text": "καὶ ἡμεῖς ⸀ἐσμεν μάρτυρες τῶν ῥημάτων τούτων, καὶ τὸ ⸀πνεῦμα τὸ ἅγιον ὃ ἔδωκεν ὁ θεὸς τοῖς πειθαρχοῦσιν αὐτῷ. kai ēmeis esmen martyres tōn rēmatōn toytōn, kai to pneyma to agion o edōken o theos tois peitharchoysin aytō. Lematy: καί, ἐγώ, εἰμί, μάρτυς, ὁ, ῥῆμα, οὗτος, πνεῦμα, ἅγιος, ὅς, δίδωμι, θεός, πειθαρχέω, αὐτός."
+    },
+    {
+      "id": "orig.ACT.5.33",
+      "verseNumber": 33,
+      "text": "Οἱ δὲ ⸀ἀκούσαντες διεπρίοντο καὶ ἐβούλοντο ἀνελεῖν αὐτούς. Oi de akoysantes dieprionto kai eboylonto anelein aytoys. Lematy: ὁ, δέ, ἀκούω, διαπρίομαι, καί, βούλομαι, ἀναιρέω, αὐτός."
+    },
+    {
+      "id": "orig.ACT.5.34",
+      "verseNumber": 34,
+      "text": "ἀναστὰς δέ τις ἐν τῷ συνεδρίῳ Φαρισαῖος ὀνόματι Γαμαλιήλ, νομοδιδάσκαλος τίμιος παντὶ τῷ λαῷ, ἐκέλευσεν ἔξω ⸀βραχὺ τοὺς ⸀ἀνθρώπους ποιῆσαι, anastas de tis en tō synedriō Pharisaios onomati Gamaliēl, nomodidaskalos timios panti tō laō, ekeleysen exō brachy toys anthrōpoys poiēsai, Lematy: ἀνίστημι, δέ, τις, ἐν, ὁ, συνέδριον, Φαρισαῖος, ὄνομα, Γαμαλιήλ, νομοδιδάσκαλος, τίμιος, πᾶς, λαός, κελεύω, ἔξω, βραχύς, ἄνθρωπος, ποιέω."
+    },
+    {
+      "id": "orig.ACT.5.35",
+      "verseNumber": 35,
+      "text": "εἶπέν τε πρὸς αὐτούς· Ἄνδρες Ἰσραηλῖται, προσέχετε ἑαυτοῖς ἐπὶ τοῖς ἀνθρώποις τούτοις τί μέλλετε πράσσειν. eipen te pros aytoys· Andres Israēlitai, prosechete eaytois epi tois anthrōpois toytois ti mellete prassein. Lematy: λέγω, τέ, πρός, αὐτός, ἀνήρ, Ἰσραηλίτης, προσέχω, ἑαυτοῦ, ἐπί, ὁ, ἄνθρωπος, οὗτος, τίς, μέλλω, πράσσω."
+    },
+    {
+      "id": "orig.ACT.5.36",
+      "verseNumber": 36,
+      "text": "πρὸ γὰρ τούτων τῶν ἡμερῶν ἀνέστη Θευδᾶς, λέγων εἶναί τινα ἑαυτόν, ᾧ ⸀προσεκλίθη ⸂ἀνδρῶν ἀριθμὸς ὡς⸃ τετρακοσίων· ὃς ἀνῃρέθη, καὶ πάντες ὅσοι ἐπείθοντο αὐτῷ διελύθησαν καὶ ἐγένοντο εἰς οὐδέν. pro gar toytōn tōn ēmerōn anestē Theydas, legōn einai tina eayton, ō proseklithē andrōn arithmos ōs tetrakosiōn· os anērethē, kai pantes osoi epeithonto aytō dielythēsan kai egenonto eis oyden. Lematy: πρό, γάρ, οὗτος, ὁ, ἡμέρα, ἀνίστημι, Θευδᾶς, λέγω, εἰμί, τις, ἑαυτοῦ, ὅς, προσκλίνομαι, ἀνήρ, ἀριθμός, ὡς, τετρακόσιοι, ἀναιρέω, καί, πᾶς, ὅσος, πείθω, αὐτός, διαλύω, γίνομαι, εἰς, οὐδείς."
+    },
+    {
+      "id": "orig.ACT.5.37",
+      "verseNumber": 37,
+      "text": "μετὰ τοῦτον ἀνέστη Ἰούδας ὁ Γαλιλαῖος ἐν ταῖς ἡμέραις τῆς ἀπογραφῆς καὶ ἀπέστησε ⸀λαὸν ὀπίσω αὐτοῦ· κἀκεῖνος ἀπώλετο καὶ πάντες ὅσοι ἐπείθοντο αὐτῷ διεσκορπίσθησαν. meta toyton anestē Ioydas o Galilaios en tais ēmerais tēs apographēs kai apestēse laon opisō aytoy· kakeinos apōleto kai pantes osoi epeithonto aytō dieskorpisthēsan. Lematy: μετά, οὗτος, ἀνίστημι, Ἰούδας, ὁ, Γαλιλαῖος, ἐν, ἡμέρα, ἀπογραφή, καί, ἀφίσταμαι, λαός, ὀπίσω, αὐτός, κἀκεῖνος, ἀπόλλυμι, πᾶς, ὅσος, πείθω, διασκορπίζω."
+    },
+    {
+      "id": "orig.ACT.5.38",
+      "verseNumber": 38,
+      "text": "καὶ τὰ νῦν λέγω ὑμῖν, ἀπόστητε ἀπὸ τῶν ἀνθρώπων τούτων καὶ ⸀ἄφετε αὐτούς· (ὅτι ἐὰν ᾖ ἐξ ἀνθρώπων ἡ βουλὴ ⸀αὕτη ἢ τὸ ἔργον τοῦτο, καταλυθήσεται, kai ta nyn legō ymin, apostēte apo tōn anthrōpōn toytōn kai aphete aytoys· (oti ean ē ex anthrōpōn ē boylē aytē ē to ergon toyto, katalythēsetai, Lematy: καί, ὁ, νῦν, λέγω, σύ, ἀφίσταμαι, ἀπό, ἄνθρωπος, οὗτος, ἀφίημι, αὐτός, ὅτι, ἐάν, εἰμί, ἐκ, βουλή, ἤ, ἔργον, καταλύω."
+    },
+    {
+      "id": "orig.ACT.5.39",
+      "verseNumber": 39,
+      "text": "εἰ δὲ ἐκ θεοῦ ἐστιν, οὐ ⸀δυνήσεσθε καταλῦσαι ⸀αὐτούς·) μήποτε καὶ θεομάχοι εὑρεθῆτε. ἐπείσθησαν δὲ αὐτῷ, ei de ek theoy estin, oy dynēsesthe katalysai aytoys·) mēpote kai theomachoi eyrethēte. epeisthēsan de aytō, Lematy: εἰ, δέ, ἐκ, θεός, εἰμί, οὐ, δύναμαι, καταλύω, αὐτός, μήποτε, καί, θεομάχος, εὑρίσκω, πείθω."
+    },
+    {
+      "id": "orig.ACT.5.40",
+      "verseNumber": 40,
+      "text": "καὶ προσκαλεσάμενοι τοὺς ἀποστόλους δείραντες παρήγγειλαν μὴ λαλεῖν ἐπὶ τῷ ὀνόματι τοῦ Ἰησοῦ καὶ ⸀ἀπέλυσαν. kai proskalesamenoi toys apostoloys deirantes parēggeilan mē lalein epi tō onomati toy Iēsoy kai apelysan. Lematy: καί, προσκαλέομαι, ὁ, ἀπόστολος, δέρω, παραγγέλλω, μή, λαλέω, ἐπί, ὄνομα, Ἰησοῦς, ἀπολύω."
+    },
+    {
+      "id": "orig.ACT.5.41",
+      "verseNumber": 41,
+      "text": "οἱ μὲν οὖν ἐπορεύοντο χαίροντες ἀπὸ προσώπου τοῦ συνεδρίου ὅτι ⸂κατηξιώθησαν ὑπὲρ τοῦ ὀνόματος⸃ ἀτιμασθῆναι· oi men oyn eporeyonto chairontes apo prosōpoy toy synedrioy oti katēxiōthēsan yper toy onomatos atimasthēnai· Lematy: ὁ, μέν, οὖν, πορεύομαι, χαίρω, ἀπό, πρόσωπον, συνέδριον, ὅτι, καταξιόω, ὑπέρ, ὄνομα, ἀτιμάζω."
+    },
+    {
+      "id": "orig.ACT.5.42",
+      "verseNumber": 42,
+      "text": "πᾶσάν τε ἡμέραν ἐν τῷ ἱερῷ καὶ κατ’ οἶκον οὐκ ἐπαύοντο διδάσκοντες καὶ εὐαγγελιζόμενοι ⸂τὸν χριστὸν Ἰησοῦν⸃. pasan te ēmeran en tō ierō kai kat’ oikon oyk epayonto didaskontes kai eyaggelizomenoi ton christon Iēsoyn. Lematy: πᾶς, τέ, ἡμέρα, ἐν, ὁ, ἱερός, καί, κατά, οἶκος, οὐ, παύω, διδάσκω, εὐαγγελίζω, Χριστός, Ἰησοῦς."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.ACT.5.1",
+      "title": "Warstwa Głębia",
+      "text": "Łuk: kłamstwo w zgromadzeniu i lęk → znaki i wzrost → zazdrość saduceuszów i więzienie → posłaniec otwiera drzwi → nauczanie o świcie → Rada → „bardziej trzeba słuchać Boga niż ludzi” → Gamaliel → biczowanie i radość → codziennie w świątyni i po domach. Okłamać Ducha Świętego nazwane jest okłamaniem Boga, nie ludzi; pole i zapłata były we władzy Ananiasza — grzechem jest kłamstwo, nie zatrzymanie części. πνεῦμα κυρίου w wersecie dziewiątym oddane „Duch Pana”; wystawianie na próbę (πειράσαι) zachowane bez łagodzenia. Rada Gamaliela zostawiona jako jego argument z przykładami Teudasa i Judy Galilejczyka, bez rozstrzygania historycznego w Przekładzie. Radość po biczowaniu: uznani za godnych hańby dla imienia; rozdział kończy się nauczaniem i głoszeniem dobrej nowiny, że Jezus jest Mesjaszem. Karty decyzji ἐνοσφίσατο / νοσφίσασθαι (wersety drugi–trzeci). A) „zatrzymał sobie / zatrzymał” (rekomenduję; zrozumiałe, bez dopowiadania kradzieży) czy B) „przywłaszczył sobie” (ostrzejsze)? Status: YELLOW. αἵρεσις τῶν Σαδδουκαίων (werset siedemnasty). A) „stronnictwo saduceuszów” (rekomenduję; neutralnie) czy B) „sekta saduceuszów” (późniejsze zabarwienie)? Status: YELLOW. θεομάχοι (werset trzydziesty dziewiąty). A) „walczącymi z Bogiem” (rekomenduję; wiernie złożeniu) czy B) „bogoburcami” (krócej, archaicznie)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli SBLGNT / MorphGNT, lokalny plik źródłowy 65-Ac-morphgnt.txt — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety greckie: 42; wersety Przekładu: 42; karty YELLOW: 3; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.ACT.5.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Bóg widzi serce, a Jego słowo nie daje się zamknąć w więzieniu; posłuszeństwo Bogu stoi wyżej niż lęk przed ludźmi. Pytania: Czy mówię Bogu i ludziom prawdę o tym, co daję i co zatrzymuję? Czy bardziej słucham Boga niż ludzi? Gest na dziś: Powiedz dziś jedną trudną prawdę wprost i bez upiększania. Modlitwa: Panie, strzeż mojego serca przed kłamstwem i daj mi słuchać Ciebie bardziej niż ludzi. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

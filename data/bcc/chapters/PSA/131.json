@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 131",
+  "chapter": 131,
+  "chapterTitle": "Księga Psalmów — Rozdział 131",
+  "expectedVerseCount": 3,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/131/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Pieśń wstępowań. Dawida."
+  },
+  "pericopes": [
+    {
+      "title": "Moje serce nie jest pyszne",
+      "startVerse": 1,
+      "endVerse": 3
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.131.1",
+      "number": 1,
+      "text": "PANIE, moje serce nie jest pyszne i moje oczy nie są wyniosłe; nie chodzę za rzeczami wielkimi ani za cudownymi, przekraczającymi mnie.",
+      "sourceRefs": [
+        "orig.PSA.131.1"
+      ]
+    },
+    {
+      "id": "PSA.131.2",
+      "number": 2,
+      "text": "Zaprawdę uciszyłem i uspokoiłem moją duszę jak odstawione od piersi dziecko przy swojej matce; jak odstawione dziecko jest we mnie moja dusza.",
+      "sourceRefs": [
+        "orig.PSA.131.2"
+      ]
+    },
+    {
+      "id": "PSA.131.3",
+      "number": 3,
+      "text": "Izraelu, pokładaj nadzieję w PANU odtąd i na wieki.",
+      "sourceRefs": [
+        "orig.PSA.131.3"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.131.1",
+      "verseNumber": 1,
+      "text": "שִׁיר הַֽמַּֽעֲלוֹת לְדָוִד יְהוָה לֹא גָבַהּ לִבִּי וְלֹא רָמוּ עֵינַי וְלֹֽא הִלַּכְתִּי בִּגְדֹלוֹת וּבְנִפְלָאוֹת מִמֶּֽנִּי ׃ šîr hamma‘ălôṯ ləDāwîḏ. YHWH lō’-ḡāḇah libbî wəlō’-rāmû ‘ênāy; wəlō’-hillāḵtî biḡəḏōlôṯ ûḇəniplā’ôṯ mimmennî. Lematy: שִׁיר (7892, „pieśń”); הַֽמַּֽעֲלוֹת (4609, „wstępowanie/stopień”); לְדָוִד (1732, „Dawid”); יְהוָה (3068, „PAN (JHWH)”); לֹא (3808, „nie”); גָבַהּ (1361, „pyszny”); לִבִּי (3820, „serce”); וְלֹא (3808, „nie”); רָמוּ (7311, „wyniosły/podnieść”); עֵינַי (5869, „oko”); וְלֹֽא (3808, „nie”); הִלַּכְתִּי (1980); בִּגְדֹלוֹת (1419, „wielki”); וּבְנִפְלָאוֹת (6381, „cudowny”); מִמֶּֽנִּי (4480)."
+    },
+    {
+      "id": "orig.PSA.131.2",
+      "verseNumber": 2,
+      "text": "אִם לֹא שִׁוִּיתִי וְדוֹמַמְתִּי נַפְשִׁי כְּגָמֻל עֲלֵי אִמּוֹ כַּגָּמֻל עָלַי נַפְשִֽׁי ׃ ’im-lō’ šiwwîṯî wəḏômamtî nap̄šî kəḡāmul ‘ălê ’immô; kəḡāmul ‘ālay nap̄šî. Lematy: אִם (518, „jeżeli”); לֹא (3808, „nie”); שִׁוִּיתִי (7737, „uciszyć”); וְדוֹמַמְתִּי (1826, „uspokoić”); נַפְשִׁי (5315, „dusza”); כְּגָמֻל (1580, „odstawione dziecko”); עֲלֵי (5921); אִמּוֹ (517, „matka”); כַּגָּמֻל (1580, „odstawione dziecko”); עָלַי (5921); נַפְשִֽׁי (5315, „dusza”)."
+    },
+    {
+      "id": "orig.PSA.131.3",
+      "verseNumber": 3,
+      "text": "יַחֵל יִשְׂרָאֵל אֶל יְהוָה מֵֽעַתָּה וְעַד עוֹלָֽם ׃ yaḥēl Yiśrā’ēl ’el-YHWH mē‘attâ wə‘aḏ-‘ôlām. Lematy: יַחֵל (3176, „oczekiwać/pokładać nadzieję”); יִשְׂרָאֵל (3478, „Izrael”); אֶל (413); יְהוָה (3068, „PAN (JHWH)”); מֵֽעַתָּה (6258); וְעַד (5704); עוֹלָֽם (5769, „wiek/na wieki”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.131.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: Pieśń wstępowań i psalm ufności, najkrótszy z tej partii. Pokora nie jest tu samoponiżeniem, lecz uciszeniem duszy przy PANU. Łuk psalmu: serce niepyszne, oczy niewyniosłe → nie chodzę za rzeczami wielkimi ani cudownymi → dusza uciszona jak odstawione dziecko przy matce → Izrael pokłada nadzieję w PANU odtąd i na wieki. Trzy negacje otwierają psalm: nie pyszne serce, nie wyniosłe oczy, nie chodzenie za tym, co przekracza. Przekład zachowuje wszystkie trzy bez łagodzenia. Odstawione dziecko nie domaga się już piersi, a jednak jest przy matce: obraz dojrzałej ciszy, nie rezygnacji z bliskości. Od „ja” do Izraela: osobiste uciszenie staje się wezwaniem wspólnoty, jak w poprzednim psalmie nadzieja jednostki otwiera się na Izraela. Karty decyzji לְדָוִד (nagłówek). A) „Dawida” (rekomenduję; bez rozstrzygania autorstwa, dedykacji czy przynależności) czy B) „dla Dawida” czy C) „o Dawidzie”? Status: YELLOW. אִם־לֹא שִׁוִּיתִי (werset drugi). A) „Zaprawdę uciszyłem” (rekomenduję; formuła przysięgi oddana jako wzmocnienie) czy B) „Jeśli nie uciszyłem…” z domknięciem przysięgi w Głębi (dosłowniej, urywa zdanie)? Status: YELLOW. כְּגָמֻל עָלַי נַפְשִׁי (werset drugi). A) „jak odstawione dziecko jest we mnie moja dusza” (rekomenduję; czytelnie) czy B) „jak odstawione dziecko na mnie — moja dusza” (dosłowniej wobec przyimka, mniej zrozumiale)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 3; wersety Przekładu: 3 (nagłówek bez numeru, połączony z wersetem pierwszym); wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.131.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy ciszy odstawionego dziecka: nie gonić za rzeczami przekraczającymi mnie, lecz spocząć przy PANU i pokładać w Nim nadzieję. Pytania: Za jakimi „wielkimi i cudownymi” rzeczami chodzę kosztem ciszy duszy? Czy potrafię być przy PANU bez domagania się? Gest na dziś: Usiądź dziś w ciszy przed PANEM na kilka minut bez próśb — jak dziecko przy matce. Modlitwa: PANIE, moje serce nie jest pyszne i moje oczy nie są wyniosłe. Ucisz moją duszę przy Tobie i naucz mnie pokładać w Tobie nadzieję odtąd i na wieki. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

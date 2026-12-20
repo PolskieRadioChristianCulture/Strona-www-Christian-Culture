@@ -1,0 +1,160 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 129",
+  "chapter": 129,
+  "chapterTitle": "Księga Psalmów — Rozdział 129",
+  "expectedVerseCount": 8,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/129/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Pieśń wstępowań."
+  },
+  "pericopes": [
+    {
+      "title": "Bardzo mnie uciskali od mojej młodości",
+      "startVerse": 1,
+      "endVerse": 8
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.129.1",
+      "number": 1,
+      "text": "Bardzo mnie uciskali od mojej młodości — niech powie Izrael —",
+      "sourceRefs": [
+        "orig.PSA.129.1"
+      ]
+    },
+    {
+      "id": "PSA.129.2",
+      "number": 2,
+      "text": "bardzo mnie uciskali od mojej młodości, lecz mnie nie przemogli.",
+      "sourceRefs": [
+        "orig.PSA.129.2"
+      ]
+    },
+    {
+      "id": "PSA.129.3",
+      "number": 3,
+      "text": "Na moich plecach orali oracze, wydłużyli swoje bruzdy.",
+      "sourceRefs": [
+        "orig.PSA.129.3"
+      ]
+    },
+    {
+      "id": "PSA.129.4",
+      "number": 4,
+      "text": "PAN jest sprawiedliwy; przeciął więzy bezbożnych.",
+      "sourceRefs": [
+        "orig.PSA.129.4"
+      ]
+    },
+    {
+      "id": "PSA.129.5",
+      "number": 5,
+      "text": "Niech zawstydzą się i cofną wszyscy nienawidzący Syjonu;",
+      "sourceRefs": [
+        "orig.PSA.129.5"
+      ]
+    },
+    {
+      "id": "PSA.129.6",
+      "number": 6,
+      "text": "niech będą jak trawa na dachach, która usycha, zanim wyrośnie,",
+      "sourceRefs": [
+        "orig.PSA.129.6"
+      ]
+    },
+    {
+      "id": "PSA.129.7",
+      "number": 7,
+      "text": "którą żniwiarz nie napełnia swojej dłoni ani wiążący snopy swojego ramienia;",
+      "sourceRefs": [
+        "orig.PSA.129.7"
+      ]
+    },
+    {
+      "id": "PSA.129.8",
+      "number": 8,
+      "text": "a przechodnie nie mówią: „Błogosławieństwo PANA nad wami! Błogosławimy wam w imieniu PANA”.",
+      "sourceRefs": [
+        "orig.PSA.129.8"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.129.1",
+      "verseNumber": 1,
+      "text": "שִׁיר הַֽמַּעֲלוֹת רַבַּת צְרָרוּנִי מִנְּעוּרַי יֹֽאמַר נָא יִשְׂרָאֵֽל ׃ šîr hamma‘ălôṯ. rabbaṯ ṣərārûnî minnə‘ûrāy, yō’mar-nā’ Yiśrā’ēl; Lematy: שִׁיר (7892, „pieśń”); הַֽמַּעֲלוֹת (4609, „wstępowanie/stopień”); רַבַּת (7227); צְרָרוּנִי (6887, „uciskać”); מִנְּעוּרַי (5271, „młodość”); יֹֽאמַר (559); נָא (4994); יִשְׂרָאֵֽל (3478, „Izrael”)."
+    },
+    {
+      "id": "orig.PSA.129.2",
+      "verseNumber": 2,
+      "text": "רַבַּת צְרָרוּנִי מִנְּעוּרָי גַּם לֹא יָכְלוּ לִֽי ׃ rabbaṯ ṣərārûnî minnə‘ûrāy, gam lō’-yāḵəlû lî. Lematy: רַבַּת (7227); צְרָרוּנִי (6887, „uciskać”); מִנְּעוּרָי (5271, „młodość”); גַּם (1571); לֹא (3808, „nie”); יָכְלוּ (3201, „przemóc/móc”)."
+    },
+    {
+      "id": "orig.PSA.129.3",
+      "verseNumber": 3,
+      "text": "עַל גַּבִּי חָרְשׁוּ חֹרְשִׁים הֶאֱרִיכוּ למענותם לְמַעֲנִיתָֽם ׃ ‘al-gabbî ḥārəšû ḥōrəšîm, he’ĕrîḵû ləma‘ănîṯām. Lematy: עַל (5921); גַּבִּי (1354, „plecy”); חָרְשׁוּ (2790, „orać/oracz”); חֹרְשִׁים (2790, „orać/oracz”); הֶאֱרִיכוּ (748); למענותם (4618, „bruzda”); לְמַעֲנִיתָֽם (4618, „bruzda”)."
+    },
+    {
+      "id": "orig.PSA.129.4",
+      "verseNumber": 4,
+      "text": "יְהוָה צַדִּיק קִצֵּץ עֲבוֹת רְשָׁעִֽים ׃ YHWH ṣaddîq; qiṣṣēṣ ‘ăḇôṯ rəšā‘îm. Lematy: יְהוָה (3068, „PAN (JHWH)”); צַדִּיק (6662, „sprawiedliwy”); קִצֵּץ (7112, „przeciąć”); עֲבוֹת (5688, „więzy”); רְשָׁעִֽים (7563, „bezbożny”)."
+    },
+    {
+      "id": "orig.PSA.129.5",
+      "verseNumber": 5,
+      "text": "יֵבֹשׁוּ וְיִסֹּגוּ אָחוֹר כֹּל שֹׂנְאֵי צִיּֽוֹן ׃ yēḇōšû wəyissōḡû ’āḥôr kōl śōnə’ê Ṣiyyôn; Lematy: יֵבֹשׁוּ (954, „zawstydzić się”); וְיִסֹּגוּ (5472); אָחוֹר (268); כֹּל (3605, „wszystko/cały”); שֹׂנְאֵי (8130, „nienawidzić”); צִיּֽוֹן (6726, „Syjon”)."
+    },
+    {
+      "id": "orig.PSA.129.6",
+      "verseNumber": 6,
+      "text": "יִהְיוּ כַּחֲצִיר גַּגּוֹת שֶׁקַּדְמַת שָׁלַף יָבֵֽשׁ ׃ yihyû kaḥăṣîr gaggôṯ, šeqqaḏmaṯ šālap̄ yāḇēš; Lematy: יִהְיוּ (1961); כַּחֲצִיר (2682, „trawa”); גַּגּוֹת (1406, „dach”); שֶׁקַּדְמַת (6927); שָׁלַף (8025); יָבֵֽשׁ (3001, „uschnąć”)."
+    },
+    {
+      "id": "orig.PSA.129.7",
+      "verseNumber": 7,
+      "text": "שֶׁלֹּא מִלֵּא כַפּוֹ קוֹצֵר וְחִצְנוֹ מְעַמֵּֽר ׃ šellō’ millē’ ḵappô qôṣēr, wəḥiṣnô mə‘ammēr; Lematy: שֶׁלֹּא (3808, „nie”); מִלֵּא (4390); כַפּוֹ (3709, „dłoń”); קוֹצֵר (7114, „żąć”); וְחִצְנוֹ (2683); מְעַמֵּֽר (6014)."
+    },
+    {
+      "id": "orig.PSA.129.8",
+      "verseNumber": 8,
+      "text": "וְלֹא אָֽמְרוּ הָעֹבְרִים בִּרְכַּֽת יְהוָה אֲלֵיכֶם בֵּרַכְנוּ אֶתְכֶם בְּשֵׁם יְהוָֽה ׃ wəlō’ ’āmərû hā‘ōḇərîm: birkaṯ-YHWH ’ălêḵem; bēraḵnû ’eṯḵem bəšēm YHWH. Lematy: וְלֹא (3808, „nie”); אָֽמְרוּ (559); הָעֹבְרִים (5674, „przechodzić”); בִּרְכַּֽת (1293, „błogosławieństwo”); יְהוָה (3068, „PAN (JHWH)”); אֲלֵיכֶם (413); בֵּרַכְנוּ (1288, „błogosławić”); אֶתְכֶם (853); בְּשֵׁם (8034, „imię”); יְהוָֽה (3068, „PAN (JHWH)”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.129.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: Pieśń wstępowań i wyznanie Izraela o długim ucisku. Historia wspólnoty jest opowiedziana jako życie jednej osoby: „od mojej młodości”. Łuk psalmu: ucisk od młodości, niech powie Izrael → ucisk bez przemożenia → oracze i długie bruzdy na plecach → PAN sprawiedliwy przeciął więzy → zawstydzenie nienawidzących Syjonu → trawa na dachach → puste dłonie żniwiarza → brak błogosławieństwa przechodniów. Plecy jak pole: ucisk zostawia bruzdy; obraz jest cielesny i długotrwały, nie jednorazowy. Przecięcie więzów przez PANA przerywa orkę. Trawa na dachach nie ma korzenia ani żniwa: nienawiść Syjonu kończy się bezowocnie, bez dłoni żniwiarza i bez błogosławieństwa przechodniów. Błogosławieństwo, którego nie ma: ostatnie wersety cytują słowa zwyczajowo wypowiadane przy żniwach tylko po to, by pokazać ich brak. Przekład zachowuje cudzysłów i negację. Karty decyzji שִׁיר הַמַּעֲלוֹת (nagłówek). A) „Pieśń wstępowań” (rekomenduję; spójnie z całą serią) czy B) „Pieśń stopni” (dosłowniej, mniej zrozumiale)? Status: YELLOW. גַּם לֹא־יָכְלוּ לִי (werset drugi). A) „lecz mnie nie przemogli” (rekomenduję; sens w kontekście ucisku) czy B) „a jednak nie zdołali mi nic uczynić” (dosłowniej, dłużej)? Status: YELLOW. וְחִצְנוֹ (werset siódmy). A) „swojego ramienia” (rekomenduję; czytelnie) czy B) „swojego zanadrza” (dosłowniej wobec fałdy szaty, w którą zbierano kłosy)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 8; wersety Przekładu: 8 (nagłówek bez numeru, połączony z wersetem pierwszym); wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.129.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy pamiętać ucisk bez oddawania mu ostatniego słowa: PAN sprawiedliwy przecina więzy, a nienawiść usycha jak trawa na dachu. Pytania: Jakie bruzdy noszę od młodości i czy wierzę, że PAN może przeciąć więzy, które je żłobiły? Czy nie błogosławię tego, co niszczy? Gest na dziś: Nazwij dziś przed PANEM jedną starą bruzdę i poproś, by przeciął więzy, które ją utrwalają. Modlitwa: PANIE, bardzo mnie uciskali od mojej młodości, lecz mnie nie przemogli. Jesteś sprawiedliwy; przetnij więzy bezbożnych. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

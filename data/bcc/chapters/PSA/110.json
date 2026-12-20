@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 110",
+  "chapter": 110,
+  "chapterTitle": "Księga Psalmów — Rozdział 110",
+  "expectedVerseCount": 7,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/110/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Psalm Dawida."
+  },
+  "pericopes": [
+    {
+      "title": "Siadaj po mojej prawicy",
+      "startVerse": 1,
+      "endVerse": 7
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.110.1",
+      "number": 1,
+      "text": "Wyrocznia PANA do mojego Pana: Siadaj po mojej prawicy, aż położę Twoich wrogów jako podnóżek pod Twoje stopy.",
+      "sourceRefs": [
+        "orig.PSA.110.1"
+      ]
+    },
+    {
+      "id": "PSA.110.2",
+      "number": 2,
+      "text": "Berło Twojej mocy pośle PAN z Syjonu: Panuj pośród Twoich wrogów.",
+      "sourceRefs": [
+        "orig.PSA.110.2"
+      ]
+    },
+    {
+      "id": "PSA.110.3",
+      "number": 3,
+      "text": "Twój lud będzie dobrowolny w dniu Twojej potęgi, w świętej ozdobie; z łona jutrzenki rosa Twojej młodości będzie Twoja.",
+      "sourceRefs": [
+        "orig.PSA.110.3"
+      ]
+    },
+    {
+      "id": "PSA.110.4",
+      "number": 4,
+      "text": "PAN przysiągł i nie będzie żałował: Ty jesteś kapłanem na wieki na sposób Melchizedeka.",
+      "sourceRefs": [
+        "orig.PSA.110.4"
+      ]
+    },
+    {
+      "id": "PSA.110.5",
+      "number": 5,
+      "text": "Pan po Twojej prawicy zmiażdży królów w dniu swojego gniewu.",
+      "sourceRefs": [
+        "orig.PSA.110.5"
+      ]
+    },
+    {
+      "id": "PSA.110.6",
+      "number": 6,
+      "text": "Będzie sądził narody, napełni ziemię trupami, zmiażdży głowę nad rozległą ziemią.",
+      "sourceRefs": [
+        "orig.PSA.110.6"
+      ]
+    },
+    {
+      "id": "PSA.110.7",
+      "number": 7,
+      "text": "Ze strumienia przy drodze będzie pił, dlatego podniesie głowę.",
+      "sourceRefs": [
+        "orig.PSA.110.7"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.110.1",
+      "verseNumber": 1,
+      "text": "לְדָוִד מִזְמוֹר נְאֻם יְהוָה לַֽאדֹנִי שֵׁב לִֽימִינִי עַד אָשִׁית אֹיְבֶיךָ הֲדֹם לְרַגְלֶֽיךָ ׃ ləḏāwiḏ mizəmôr n’um YHWH la’ḏōni šēḇ limini ‘aḏ ’āšiṯ ’ōyəḇeḵā hăḏōm ləragəleḵā. Lematy: לְדָוִד (1732, „Dawid”); מִזְמוֹר (4210, „psalm”); נְאֻם (5002); יְהוָה (3068, „PAN (JHWH)”); לַֽאדֹנִי (113, „Pan”); שֵׁב (3427, „mieszkać”); לִֽימִינִי (3225); עַד (5704); אָשִׁית (7896); אֹיְבֶיךָ (341, „wróg”); הֲדֹם (1916); לְרַגְלֶֽיךָ (7272)."
+    },
+    {
+      "id": "orig.PSA.110.2",
+      "verseNumber": 2,
+      "text": "מַטֵּֽה עֻזְּךָ יִשְׁלַח יְהוָה מִצִּיּוֹן רְדֵה בְּקֶרֶב אֹיְבֶֽיךָ ׃ maṭē ‘uzəḵā yišəlaḥ YHWH miṣiôn rəḏē bəqereḇ ’ōyəḇeḵā. Lematy: מַטֵּֽה (4294); עֻזְּךָ (5797); יִשְׁלַח (7971); יְהוָה (3068, „PAN (JHWH)”); מִצִּיּוֹן (6726, „Syjon”); רְדֵה (7287); בְּקֶרֶב (7130); אֹיְבֶֽיךָ (341, „wróg”)."
+    },
+    {
+      "id": "orig.PSA.110.3",
+      "verseNumber": 3,
+      "text": "עַמְּךָ נְדָבֹת בְּיוֹם חֵילֶךָ בְּֽהַדְרֵי קֹדֶשׁ מֵרֶחֶם מִשְׁחָר לְךָ טַל יַלְדֻתֶֽיךָ ׃ ‘aməḵā nəḏāḇōṯ bəyôm ḥēleḵā bəhaḏərē qōḏeš mēreḥem mišəḥār ləḵā ṭal yaləḏuṯeḵā. Lematy: עַמְּךָ (5971, „lud”); נְדָבֹת (5071); בְּיוֹם (3117, „dzień”); חֵילֶךָ (2428); בְּֽהַדְרֵי (1926); קֹדֶשׁ (6944, „świętość”); מֵרֶחֶם (7358); מִשְׁחָר (4891); טַל (2919); יַלְדֻתֶֽיךָ (3208)."
+    },
+    {
+      "id": "orig.PSA.110.4",
+      "verseNumber": 4,
+      "text": "נִשְׁבַּע יְהוָה וְלֹא יִנָּחֵם אַתָּֽה כֹהֵן לְעוֹלָם עַל דִּבְרָתִי מַלְכִּי צֶֽדֶק ׃ nišəba‘ YHWH wəlō’ yināḥēm ’atā ḵōhēn lə‘ôlām ‘al diḇərāṯi maləki ṣeḏeq. Lematy: נִשְׁבַּע (7650); יְהוָה (3068, „PAN (JHWH)”); וְלֹא (3808, „nie”); יִנָּחֵם (5162); אַתָּֽה (859); כֹהֵן (3548, „kapłan”); לְעוֹלָם (5769, „wiek/na wieki”); עַל (5921, „na/przeciw”); דִּבְרָתִי (1700); מַלְכִּי (4442, „Melchizedek”); צֶֽדֶק (4442, „Melchizedek”)."
+    },
+    {
+      "id": "orig.PSA.110.5",
+      "verseNumber": 5,
+      "text": "אֲדֹנָי עַל יְמִֽינְךָ מָחַץ בְּיוֹם אַפּוֹ מְלָכִֽים ׃ ’ăḏōnāy ‘al yəminəḵā māḥaṣ bəyôm ’apô məlāḵim. Lematy: אֲדֹנָי (136, „Pan”); עַל (5921, „na/przeciw”); יְמִֽינְךָ (3225); מָחַץ (4272); בְּיוֹם (3117, „dzień”); אַפּוֹ (639, „gniew/nos”); מְלָכִֽים (4428, „król”)."
+    },
+    {
+      "id": "orig.PSA.110.6",
+      "verseNumber": 6,
+      "text": "יָדִין בַּגּוֹיִם מָלֵא גְוִיּוֹת מָחַץ רֹאשׁ עַל אֶרֶץ רַבָּֽה ׃ yāḏin bagôyim mālē’ gəwiôṯ māḥaṣ rō’š ‘al ’ereṣ rabā. Lematy: יָדִין (1777); בַּגּוֹיִם (1471, „naród”); מָלֵא (4390); גְוִיּוֹת (1472); מָחַץ (4272); רֹאשׁ (7218); עַל (5921, „na/przeciw”); אֶרֶץ (776, „ziemia”); רַבָּֽה (7227, „wielki/liczny”)."
+    },
+    {
+      "id": "orig.PSA.110.7",
+      "verseNumber": 7,
+      "text": "מִנַּחַל בַּדֶּרֶךְ יִשְׁתֶּה עַל כֵּן יָרִים רֹֽאשׁ ׃ minaḥal badereḵə yišəte ‘al kēn yārim rō’š. Lematy: מִנַּחַל (5158); בַּדֶּרֶךְ (1870, „droga”); יִשְׁתֶּה (8354); עַל (5921, „na/przeciw”); כֵּן (3651); יָרִים (7311); רֹֽאשׁ (7218)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.110.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: krótki psalm królewski i kapłański. PAN przemawia wyrocznią do Pana Dawida, posyła berło mocy z Syjonu i przysięga o kapłaństwie na wieki na sposób Melchizedeka. Łuk psalmu: wyrocznia PANA: siadaj po mojej prawicy → wrogowie podnóżkiem → berło mocy z Syjonu, panuj pośród wrogów → lud dobrowolny, święta ozdoba, rosa młodości z łona jutrzenki → przysięga bez żalu: kapłan na wieki na sposób Melchizedeka → Pan po prawicy miażdży królów → sąd narodów i zmiażdżona głowa → picie ze strumienia i podniesiona głowa. חֶסֶד w tym psalmie nie występuje; wierność Boga jest tu wyrażona przysięgą, której PAN nie będzie żałował. „Do mojego Pana” — Dawid nazywa adresata wyroczni swoim Panem; zapis wielką literą i jego wykładnia mają kartę decyzji, bez dopisywania treści doktrynalnej do Przekładu. Król i kapłan w jednej osobie: berło mocy i kapłaństwo na wieki stoją obok siebie, a wzorem jest Melchizedek, nie ród Aarona. Ostatni obraz jest cichy po sądzie: picie ze strumienia przy drodze i podniesiona głowa. Karty decyzji לַאדֹנִי (werset pierwszy). A) „do mojego Pana” wielką literą w brzmieniu przyjętym w Przekładzie (rekomenduję; Dawid nazywa Go swoim Panem) czy B) „do mojego pana” małą literą (neutralniej wobec adresata)? Status: YELLOW. עַםְּךָ נְדָבֹת בְּיוֹם חֵילֶךָ בְּהַדְרֵי קֹדֶשׁ מֵרֶחֶם מִשְׁחָר לְךָ טַל יַלְדֻתֶיךָ (werset trzeci). A) „Twój lud będzie dobrowolny w dniu Twojej potęgi, w świętej ozdobie; z łona jutrzenki rosa Twojej młodości będzie Twoja” (rekomenduję; zachowuje obrazy oryginału) czy B) gładka parafraza o ochotnikach i rosie młodości (czytelniej, dalej od formy)? Status: YELLOW. עַל דִּבְרָתִי מַלְכִּי צֶדֶק (werset czwarty). A) „na sposób Melchizedeka” (rekomenduję; imię własne w jednym słowie) czy B) „według porządku Melchizedeka” (bliżej tradycji przekładowej)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 7; wersety Przekładu: 7 (nagłówek bez numeru); wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.110.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm pokazuje PANA, który sam sadza swojego Pomazańca po swojej prawicy, posyła berło mocy z Syjonu i przysięga bez żalu o kapłaństwie na wieki. Pytania: Czy ufam przysiędze PANA, której On nie żałuje? Czy jestem dobrowolny w dniu Jego potęgi? Czy oddaję Mu sąd nad wrogami, zamiast samemu ich miażdżyć? Gest na dziś: oddaj PANU w modlitwie jednego „wroga”, którego zwykle zwalczasz własną siłą. Modlitwa: PANIE, Ty przysiągłeś i nie będziesz żałował. Poślij berło swojej mocy z Syjonu i uczyń mnie dobrowolnym w dniu Twojej potęgi, w świętej ozdobie. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

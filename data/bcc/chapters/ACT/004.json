@@ -1,0 +1,534 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "ACT",
+  "slug": "dzieje",
+  "bookName": "Dzieje Apostolskie",
+  "shortRef": "Dz 4",
+  "chapter": 4,
+  "chapterTitle": "Dzieje Apostolskie — Rozdział 4",
+  "expectedVerseCount": 37,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "sblgnt",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/dzieje-apostolskie/4/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Piotr i Jan przed radą, modlitwa wspólnoty i jedno serce",
+      "startVerse": 1,
+      "endVerse": 37
+    }
+  ],
+  "verses": [
+    {
+      "id": "ACT.4.1",
+      "number": 1,
+      "text": "Gdy mówili do ludu, przystąpili do nich kapłani, dowódca świątyni i saduceusze,",
+      "sourceRefs": [
+        "orig.ACT.4.1"
+      ]
+    },
+    {
+      "id": "ACT.4.2",
+      "number": 2,
+      "text": "oburzeni, że nauczają lud i głoszą w Jezusie zmartwychwstanie z martwych.",
+      "sourceRefs": [
+        "orig.ACT.4.2"
+      ]
+    },
+    {
+      "id": "ACT.4.3",
+      "number": 3,
+      "text": "Położyli na nich ręce i zatrzymali ich do następnego dnia, bo był już wieczór.",
+      "sourceRefs": [
+        "orig.ACT.4.3"
+      ]
+    },
+    {
+      "id": "ACT.4.4",
+      "number": 4,
+      "text": "Wielu z tych, którzy słuchali słowa, uwierzyło, a liczba mężów była około pięciu tysięcy.",
+      "sourceRefs": [
+        "orig.ACT.4.4"
+      ]
+    },
+    {
+      "id": "ACT.4.5",
+      "number": 5,
+      "text": "Następnego dnia zebrali się w Jerozolimie ich przełożeni, starsi i uczeni w Piśmie,",
+      "sourceRefs": [
+        "orig.ACT.4.5"
+      ]
+    },
+    {
+      "id": "ACT.4.6",
+      "number": 6,
+      "text": "oraz Annasz, arcykapłan, Kajfasz, Jan i Aleksander, i wszyscy z rodu arcykapłańskiego.",
+      "sourceRefs": [
+        "orig.ACT.4.6"
+      ]
+    },
+    {
+      "id": "ACT.4.7",
+      "number": 7,
+      "text": "Postawiwszy ich pośrodku, pytali: Jaką mocą albo w jakim imieniu to uczyniliście?",
+      "sourceRefs": [
+        "orig.ACT.4.7"
+      ]
+    },
+    {
+      "id": "ACT.4.8",
+      "number": 8,
+      "text": "Wtedy Piotr, napełniony Duchem Świętym, powiedział do nich: Przełożeni ludu i starsi,",
+      "sourceRefs": [
+        "orig.ACT.4.8"
+      ]
+    },
+    {
+      "id": "ACT.4.9",
+      "number": 9,
+      "text": "jeśli my dziś jesteśmy przesłuchiwani z powodu dobrodziejstwa dla chorego człowieka, w czym ten został zbawiony,",
+      "sourceRefs": [
+        "orig.ACT.4.9"
+      ]
+    },
+    {
+      "id": "ACT.4.10",
+      "number": 10,
+      "text": "niech będzie wiadome wam wszystkim i całemu ludowi Izraela, że w imię Jezusa Mesjasza Nazarejczyka, którego wy ukrzyżowaliście, którego Bóg wskrzesił z martwych, w tym imieniu ten stoi przed wami zdrowy.",
+      "sourceRefs": [
+        "orig.ACT.4.10"
+      ]
+    },
+    {
+      "id": "ACT.4.11",
+      "number": 11,
+      "text": "On jest kamieniem odrzuconym przez was, budowniczych, który stał się głową narożnika.",
+      "sourceRefs": [
+        "orig.ACT.4.11"
+      ]
+    },
+    {
+      "id": "ACT.4.12",
+      "number": 12,
+      "text": "W nikim innym nie ma zbawienia, bo nie ma pod niebem innego imienia danego ludziom, w którym mamy być zbawieni.",
+      "sourceRefs": [
+        "orig.ACT.4.12"
+      ]
+    },
+    {
+      "id": "ACT.4.13",
+      "number": 13,
+      "text": "Widząc śmiałość Piotra i Jana i poznawszy, że są ludźmi nieuczonymi i prostymi, dziwili się; poznawali też, że byli z Jezusem.",
+      "sourceRefs": [
+        "orig.ACT.4.13"
+      ]
+    },
+    {
+      "id": "ACT.4.14",
+      "number": 14,
+      "text": "Widząc zaś człowieka uzdrowionego stojącego z nimi, nie mieli nic do powiedzenia przeciw temu.",
+      "sourceRefs": [
+        "orig.ACT.4.14"
+      ]
+    },
+    {
+      "id": "ACT.4.15",
+      "number": 15,
+      "text": "Nakazawszy im wyjść poza radę, naradzali się między sobą,",
+      "sourceRefs": [
+        "orig.ACT.4.15"
+      ]
+    },
+    {
+      "id": "ACT.4.16",
+      "number": 16,
+      "text": "mówiąc: Co uczynimy tym ludziom? Bo wiadomy znak dokonał się przez nich, jawny wszystkim mieszkańcom Jerozolimy, i nie możemy zaprzeczyć.",
+      "sourceRefs": [
+        "orig.ACT.4.16"
+      ]
+    },
+    {
+      "id": "ACT.4.17",
+      "number": 17,
+      "text": "Lecz aby się bardziej nie szerzyło wśród ludu, zagroźmy im, aby już nie mówili w tym imieniu do żadnego człowieka.",
+      "sourceRefs": [
+        "orig.ACT.4.17"
+      ]
+    },
+    {
+      "id": "ACT.4.18",
+      "number": 18,
+      "text": "Przywoławszy ich, nakazali im w ogóle nie wypowiadać się ani nie nauczać w imię Jezusa.",
+      "sourceRefs": [
+        "orig.ACT.4.18"
+      ]
+    },
+    {
+      "id": "ACT.4.19",
+      "number": 19,
+      "text": "Piotr i Jan, odpowiadając, powiedzieli do nich: Czy sprawiedliwe jest przed Bogiem słuchać was bardziej niż Boga, osądźcie;",
+      "sourceRefs": [
+        "orig.ACT.4.19"
+      ]
+    },
+    {
+      "id": "ACT.4.20",
+      "number": 20,
+      "text": "my bowiem nie możemy nie mówić tego, co widzieliśmy i słyszeliśmy.",
+      "sourceRefs": [
+        "orig.ACT.4.20"
+      ]
+    },
+    {
+      "id": "ACT.4.21",
+      "number": 21,
+      "text": "Oni, dodatkowo zagroziwszy, uwolnili ich, nie znajdując sposobu, jak ich ukarać, ze względu na lud, bo wszyscy chwalili Boga za to, co się stało;",
+      "sourceRefs": [
+        "orig.ACT.4.21"
+      ]
+    },
+    {
+      "id": "ACT.4.22",
+      "number": 22,
+      "text": "człowiek bowiem, na którym dokonał się ten znak uzdrowienia, miał więcej niż czterdzieści lat.",
+      "sourceRefs": [
+        "orig.ACT.4.22"
+      ]
+    },
+    {
+      "id": "ACT.4.23",
+      "number": 23,
+      "text": "Uwolnieni, przyszli do swoich i opowiedzieli wszystko, co powiedzieli im arcykapłani i starsi.",
+      "sourceRefs": [
+        "orig.ACT.4.23"
+      ]
+    },
+    {
+      "id": "ACT.4.24",
+      "number": 24,
+      "text": "Oni, usłyszawszy, jednomyślnie podnieśli głos do Boga i powiedzieli: Władco, Ty, który uczyniłeś niebo, ziemię, morze i wszystko, co w nich jest,",
+      "sourceRefs": [
+        "orig.ACT.4.24"
+      ]
+    },
+    {
+      "id": "ACT.4.25",
+      "number": 25,
+      "text": "który przez Ducha Świętego ustami Dawida, swojego sługi, naszego ojca, powiedziałeś: Dlaczego narody się wzburzyły, a ludy rozważały próżne rzeczy?",
+      "sourceRefs": [
+        "orig.ACT.4.25"
+      ]
+    },
+    {
+      "id": "ACT.4.26",
+      "number": 26,
+      "text": "Stanęli królowie ziemi i przełożeni zgromadzili się razem przeciw Panu i przeciw Jego Mesjaszowi.",
+      "sourceRefs": [
+        "orig.ACT.4.26"
+      ]
+    },
+    {
+      "id": "ACT.4.27",
+      "number": 27,
+      "text": "Zgromadzili się bowiem prawdziwie w tym mieście przeciw Twojemu świętemu Słudze Jezusowi, którego namaściłeś, Herod i Poncjusz Piłat z narodami i ludami Izraela,",
+      "sourceRefs": [
+        "orig.ACT.4.27"
+      ]
+    },
+    {
+      "id": "ACT.4.28",
+      "number": 28,
+      "text": "aby uczynić to, co Twoja ręka i postanowienie z góry określiły, aby się stało.",
+      "sourceRefs": [
+        "orig.ACT.4.28"
+      ]
+    },
+    {
+      "id": "ACT.4.29",
+      "number": 29,
+      "text": "A teraz, Panie, spójrz na ich groźby i daj swoim sługom z całą śmiałością mówić Twoje słowo,",
+      "sourceRefs": [
+        "orig.ACT.4.29"
+      ]
+    },
+    {
+      "id": "ACT.4.30",
+      "number": 30,
+      "text": "gdy wyciągasz swoją rękę ku uzdrawianiu i gdy znaki oraz cuda dzieją się przez imię Twojego świętego Sługi Jezusa.",
+      "sourceRefs": [
+        "orig.ACT.4.30"
+      ]
+    },
+    {
+      "id": "ACT.4.31",
+      "number": 31,
+      "text": "Gdy się modlili, zatrzęsło się miejsce, w którym byli zgromadzeni, wszyscy zostali napełnieni Duchem Świętym i mówili słowo Boga ze śmiałością.",
+      "sourceRefs": [
+        "orig.ACT.4.31"
+      ]
+    },
+    {
+      "id": "ACT.4.32",
+      "number": 32,
+      "text": "Mnogi tłum wierzących miał jedno serce i jedną duszę; nikt nie mówił, że coś z jego majątku jest jego własne, lecz wszystko mieli wspólne.",
+      "sourceRefs": [
+        "orig.ACT.4.32"
+      ]
+    },
+    {
+      "id": "ACT.4.33",
+      "number": 33,
+      "text": "Apostołowie z wielką mocą składali świadectwo o zmartwychwstaniu Pana Jezusa, a wielka łaska była nad nimi wszystkimi.",
+      "sourceRefs": [
+        "orig.ACT.4.33"
+      ]
+    },
+    {
+      "id": "ACT.4.34",
+      "number": 34,
+      "text": "Nikt bowiem nie był wśród nich w potrzebie; wszyscy posiadacze pól lub domów sprzedawali je i przynosili ceny sprzedanych rzeczy",
+      "sourceRefs": [
+        "orig.ACT.4.34"
+      ]
+    },
+    {
+      "id": "ACT.4.35",
+      "number": 35,
+      "text": "oraz kładli u stóp apostołów; rozdzielano zaś każdemu według tego, jak ktoś miał potrzebę.",
+      "sourceRefs": [
+        "orig.ACT.4.35"
+      ]
+    },
+    {
+      "id": "ACT.4.36",
+      "number": 36,
+      "text": "Józef, nazwany przez apostołów Barnabą, co tłumaczy się Syn Pocieszenia, lewita rodem z Cypru,",
+      "sourceRefs": [
+        "orig.ACT.4.36"
+      ]
+    },
+    {
+      "id": "ACT.4.37",
+      "number": 37,
+      "text": "mając pole, sprzedał je, przyniósł pieniądze i położył u stóp apostołów.",
+      "sourceRefs": [
+        "orig.ACT.4.37"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.ACT.4.1",
+      "verseNumber": 1,
+      "text": "Λαλούντων δὲ αὐτῶν πρὸς τὸν λαὸν ἐπέστησαν αὐτοῖς οἱ ⸀ἱερεῖς καὶ ὁ στρατηγὸς τοῦ ἱεροῦ καὶ οἱ Σαδδουκαῖοι, Laloyntōn de aytōn pros ton laon epestēsan aytois oi ⸀iereis kai o stratēgos toy ieroy kai oi Saddoykaioi, Lematy: λαλέω, δέ, αὐτός, πρός, ὁ, λαός, ἐφίστημι, ἱερεύς, καί, στρατηγός, ἱερός, Σαδδουκαῖος."
+    },
+    {
+      "id": "orig.ACT.4.2",
+      "verseNumber": 2,
+      "text": "διαπονούμενοι διὰ τὸ διδάσκειν αὐτοὺς τὸν λαὸν καὶ καταγγέλλειν ἐν τῷ Ἰησοῦ τὴν ἀνάστασιν ⸂τὴν ἐκ⸃ νεκρῶν, diaponoymenoi dia to didaskein aytoys ton laon kai kataggellein en tō Iēsoy tēn anastasin ⸂tēn ek⸃ nekrōn, Lematy: διαπονέομαι, διά, ὁ, διδάσκω, αὐτός, λαός, καί, καταγγέλλω, ἐν, Ἰησοῦς, ἀνάστασις, ἐκ, νεκρός."
+    },
+    {
+      "id": "orig.ACT.4.3",
+      "verseNumber": 3,
+      "text": "καὶ ἐπέβαλον αὐτοῖς τὰς χεῖρας καὶ ἔθεντο εἰς τήρησιν εἰς τὴν αὔριον, ἦν γὰρ ἑσπέρα ἤδη. kai epebalon aytois tas cheiras kai ethento eis tērēsin eis tēn ayrion, ēn gar espera ēdē. Lematy: καί, ἐπιβάλλω, αὐτός, ὁ, χείρ, τίθημι, εἰς, τήρησις, αὔριον, εἰμί, γάρ, ἑσπέρα, ἤδη."
+    },
+    {
+      "id": "orig.ACT.4.4",
+      "verseNumber": 4,
+      "text": "πολλοὶ δὲ τῶν ἀκουσάντων τὸν λόγον ἐπίστευσαν, καὶ ἐγενήθη ⸀ὁ ἀριθμὸς τῶν ἀνδρῶν ⸀ὡς χιλιάδες πέντε. polloi de tōn akoysantōn ton logon episteysan, kai egenēthē ⸀o arithmos tōn andrōn ⸀ōs chiliades pente. Lematy: πολύς, δέ, ὁ, ἀκούω, λόγος, πιστεύω, καί, γίνομαι, ἀριθμός, ἀνήρ, ὡς, χιλιάς, πέντε."
+    },
+    {
+      "id": "orig.ACT.4.5",
+      "verseNumber": 5,
+      "text": "Ἐγένετο δὲ ἐπὶ τὴν αὔριον συναχθῆναι αὐτῶν τοὺς ἄρχοντας καὶ ⸀τοὺς πρεσβυτέρους καὶ ⸁τοὺς γραμματεῖς ⸀ἐν Ἰερουσαλήμ Egeneto de epi tēn ayrion synachthēnai aytōn toys archontas kai ⸀toys presbyteroys kai ⸁toys grammateis ⸀en Ieroysalēm Lematy: γίνομαι, δέ, ἐπί, ὁ, αὔριον, συνάγω, αὐτός, ἄρχων, καί, πρεσβύτερος, γραμματεύς, ἐν, Ἰερουσαλήμ."
+    },
+    {
+      "id": "orig.ACT.4.6",
+      "verseNumber": 6,
+      "text": "(καὶ ⸂Ἅννας ὁ ἀρχιερεὺς καὶ Καϊάφας καὶ Ἰωάννης καὶ Ἀλέξανδρος⸃ καὶ ὅσοι ἦσαν ἐκ γένους ἀρχιερατικοῦ), (kai ⸂Annas o archiereys kai Kaiaphas kai Iōannēs kai Alexandros⸃ kai osoi ēsan ek genoys archieratikoy), Lematy: καί, Ἅννας, ὁ, ἀρχιερεύς, Καϊάφας, Ἰωάννης, Ἀλέξανδρος, ὅσος, εἰμί, ἐκ, γένος, ἀρχιερατικός."
+    },
+    {
+      "id": "orig.ACT.4.7",
+      "verseNumber": 7,
+      "text": "καὶ στήσαντες αὐτοὺς ἐν ⸀τῷ μέσῳ ἐπυνθάνοντο· Ἐν ποίᾳ δυνάμει ἢ ἐν ποίῳ ὀνόματι ἐποιήσατε τοῦτο ὑμεῖς; kai stēsantes aytoys en ⸀tō mesō epynthanonto· En poia dynamei ē en poiō onomati epoiēsate toyto ymeis; Lematy: καί, ἵστημι, αὐτός, ἐν, ὁ, μέσος, πυνθάνομαι, ποῖος, δύναμις, ἤ, ὄνομα, ποιέω, οὗτος, σύ."
+    },
+    {
+      "id": "orig.ACT.4.8",
+      "verseNumber": 8,
+      "text": "τότε Πέτρος πλησθεὶς πνεύματος ἁγίου εἶπεν πρὸς αὐτούς· Ἄρχοντες τοῦ λαοῦ καὶ ⸀πρεσβύτεροι, tote Petros plēstheis pneymatos agioy eipen pros aytoys· Archontes toy laoy kai ⸀presbyteroi, Lematy: τότε, Πέτρος, πίμπλημι, πνεῦμα, ἅγιος, λέγω, πρός, αὐτός, ἄρχων, ὁ, λαός, καί, πρεσβύτερος."
+    },
+    {
+      "id": "orig.ACT.4.9",
+      "verseNumber": 9,
+      "text": "εἰ ἡμεῖς σήμερον ἀνακρινόμεθα ἐπὶ εὐεργεσίᾳ ἀνθρώπου ἀσθενοῦς, ἐν τίνι οὗτος ⸀σέσωσται, ei ēmeis sēmeron anakrinometha epi eyergesia anthrōpoy asthenoys, en tini oytos ⸀sesōstai, Lematy: εἰ, ἐγώ, σήμερον, ἀνακρίνω, ἐπί, εὐεργεσία, ἄνθρωπος, ἀσθενής, ἐν, τίς, οὗτος, σῴζω."
+    },
+    {
+      "id": "orig.ACT.4.10",
+      "verseNumber": 10,
+      "text": "γνωστὸν ἔστω πᾶσιν ὑμῖν καὶ παντὶ τῷ λαῷ Ἰσραὴλ ὅτι ἐν τῷ ὀνόματι Ἰησοῦ Χριστοῦ τοῦ Ναζωραίου, ὃν ὑμεῖς ἐσταυρώσατε, ὃν ὁ θεὸς ἤγειρεν ἐκ νεκρῶν, ἐν τούτῳ οὗτος παρέστηκεν ἐνώπιον ὑμῶν ὑγιής. gnōston estō pasin ymin kai panti tō laō Israēl oti en tō onomati Iēsoy Christoy toy Nazōraioy, on ymeis estayrōsate, on o theos ēgeiren ek nekrōn, en toytō oytos parestēken enōpion ymōn ygiēs. Lematy: γνωστός, εἰμί, πᾶς, σύ, καί, ὁ, λαός, Ἰσραήλ, ὅτι, ἐν, ὄνομα, Ἰησοῦς, Χριστός, Ναζωραῖος, ὅς, σταυρόω, θεός, ἐγείρω, ἐκ, νεκρός, οὗτος, παρίστημι, ἐνώπιον, ὑγιής."
+    },
+    {
+      "id": "orig.ACT.4.11",
+      "verseNumber": 11,
+      "text": "οὗτός ἐστιν ὁ λίθος ὁ ἐξουθενηθεὶς ὑφ’ ὑμῶν τῶν ⸀οἰκοδόμων, ὁ γενόμενος εἰς κεφαλὴν γωνίας. oytos estin o lithos o exoythenētheis yph’ ymōn tōn ⸀oikodomōn, o genomenos eis kephalēn gōnias. Lematy: οὗτος, εἰμί, ὁ, λίθος, ἐξουθενέω, ὑπό, σύ, οἰκοδόμος, γίνομαι, εἰς, κεφαλή, γωνία."
+    },
+    {
+      "id": "orig.ACT.4.12",
+      "verseNumber": 12,
+      "text": "καὶ οὐκ ἔστιν ἐν ἄλλῳ οὐδενὶ ἡ σωτηρία, ⸀οὐδὲ γὰρ ὄνομά ἐστιν ἕτερον ⸂ὑπὸ τὸν οὐρανὸν⸃ τὸ δεδομένον ἐν ἀνθρώποις ἐν ᾧ δεῖ σωθῆναι ἡμᾶς. kai oyk estin en allō oydeni ē sōtēria, ⸀oyde gar onoma estin eteron ⸂ypo ton oyranon⸃ to dedomenon en anthrōpois en ō dei sōthēnai ēmas. Lematy: καί, οὐ, εἰμί, ἐν, ἄλλος, οὐδείς, ὁ, σωτηρία, οὐδέ, γάρ, ὄνομα, ἕτερος, ὑπό, οὐρανός, δίδωμι, ἄνθρωπος, ὅς, δέω, σῴζω, ἐγώ."
+    },
+    {
+      "id": "orig.ACT.4.13",
+      "verseNumber": 13,
+      "text": "Θεωροῦντες δὲ τὴν τοῦ Πέτρου παρρησίαν καὶ Ἰωάννου καὶ καταλαβόμενοι ὅτι ἄνθρωποι ἀγράμματοί εἰσιν καὶ ἰδιῶται, ἐθαύμαζον, ἐπεγίνωσκόν τε αὐτοὺς ὅτι σὺν τῷ Ἰησοῦ ἦσαν, Theōroyntes de tēn toy Petroy parrēsian kai Iōannoy kai katalabomenoi oti anthrōpoi agrammatoi eisin kai idiōtai, ethaymazon, epeginōskon te aytoys oti syn tō Iēsoy ēsan, Lematy: θεωρέω, δέ, ὁ, Πέτρος, παρρησία, καί, Ἰωάννης, καταλαμβάνω, ὅτι, ἄνθρωπος, ἀγράμματος, εἰμί, ἰδιώτης, θαυμάζω, ἐπιγινώσκω, τέ, αὐτός, σύν, Ἰησοῦς."
+    },
+    {
+      "id": "orig.ACT.4.14",
+      "verseNumber": 14,
+      "text": "τόν ⸀τε ἄνθρωπον βλέποντες σὺν αὐτοῖς ἑστῶτα τὸν τεθεραπευμένον οὐδὲν εἶχον ἀντειπεῖν. ton ⸀te anthrōpon blepontes syn aytois estōta ton tetherapeymenon oyden eichon anteipein. Lematy: ὁ, τέ, ἄνθρωπος, βλέπω, σύν, αὐτός, ἵστημι, θεραπεύω, οὐδείς, ἔχω, ἀντιλέγω."
+    },
+    {
+      "id": "orig.ACT.4.15",
+      "verseNumber": 15,
+      "text": "κελεύσαντες δὲ αὐτοὺς ἔξω τοῦ συνεδρίου ἀπελθεῖν συνέβαλλον πρὸς ἀλλήλους keleysantes de aytoys exō toy synedrioy apelthein syneballon pros allēloys Lematy: κελεύω, δέ, αὐτός, ἔξω, ὁ, συνέδριον, ἀπέρχομαι, συμβάλλω, πρός, ἀλλήλων."
+    },
+    {
+      "id": "orig.ACT.4.16",
+      "verseNumber": 16,
+      "text": "λέγοντες· Τί ⸀ποιήσωμεν τοῖς ἀνθρώποις τούτοις; ὅτι μὲν γὰρ γνωστὸν σημεῖον γέγονεν δι’ αὐτῶν πᾶσιν τοῖς κατοικοῦσιν Ἰερουσαλὴμ φανερόν, καὶ οὐ δυνάμεθα ⸀ἀρνεῖσθαι· legontes· Ti ⸀poiēsōmen tois anthrōpois toytois; oti men gar gnōston sēmeion gegonen di’ aytōn pasin tois katoikoysin Ieroysalēm phaneron, kai oy dynametha ⸀arneisthai· Lematy: λέγω, τίς, ποιέω, ὁ, ἄνθρωπος, οὗτος, ὅτι, μέν, γάρ, γνωστός, σημεῖον, γίνομαι, διά, αὐτός, πᾶς, κατοικέω, Ἰερουσαλήμ, φανερός, καί, οὐ, δύναμαι, ἀρνέομαι."
+    },
+    {
+      "id": "orig.ACT.4.17",
+      "verseNumber": 17,
+      "text": "ἀλλ’ ἵνα μὴ ἐπὶ πλεῖον διανεμηθῇ εἰς τὸν λαόν, ⸀ἀπειλησώμεθα αὐτοῖς μηκέτι λαλεῖν ἐπὶ τῷ ὀνόματι τούτῳ μηδενὶ ἀνθρώπων. all’ ina mē epi pleion dianemēthē eis ton laon, ⸀apeilēsōmetha aytois mēketi lalein epi tō onomati toytō mēdeni anthrōpōn. Lematy: ἀλλά, ἵνα, μή, ἐπί, πολύς, διανέμω, εἰς, ὁ, λαός, ἀπειλέω, αὐτός, μηκέτι, λαλέω, ὄνομα, οὗτος, μηδείς, ἄνθρωπος."
+    },
+    {
+      "id": "orig.ACT.4.18",
+      "verseNumber": 18,
+      "text": "καὶ καλέσαντες αὐτοὺς παρήγγειλαν ⸀τὸ καθόλου μὴ φθέγγεσθαι μηδὲ διδάσκειν ἐπὶ τῷ ὀνόματι τοῦ Ἰησοῦ. kai kalesantes aytoys parēggeilan ⸀to katholoy mē phtheggesthai mēde didaskein epi tō onomati toy Iēsoy. Lematy: καί, καλέω, αὐτός, παραγγέλλω, ὁ, καθόλου, μή, φθέγγομαι, μηδέ, διδάσκω, ἐπί, ὄνομα, Ἰησοῦς."
+    },
+    {
+      "id": "orig.ACT.4.19",
+      "verseNumber": 19,
+      "text": "ὁ δὲ Πέτρος καὶ Ἰωάννης ἀποκριθέντες ⸂εἶπον πρὸς αὐτούς⸃· Εἰ δίκαιόν ἐστιν ἐνώπιον τοῦ θεοῦ ὑμῶν ἀκούειν μᾶλλον ἢ τοῦ θεοῦ, κρίνατε, o de Petros kai Iōannēs apokrithentes ⸂eipon pros aytoys⸃· Ei dikaion estin enōpion toy theoy ymōn akoyein mallon ē toy theoy, krinate, Lematy: ὁ, δέ, Πέτρος, καί, Ἰωάννης, ἀποκρίνομαι, λέγω, πρός, αὐτός, εἰ, δίκαιος, εἰμί, ἐνώπιον, θεός, σύ, ἀκούω, μᾶλλον, ἤ, κρίνω."
+    },
+    {
+      "id": "orig.ACT.4.20",
+      "verseNumber": 20,
+      "text": "οὐ δυνάμεθα γὰρ ἡμεῖς ἃ εἴδαμεν καὶ ἠκούσαμεν μὴ λαλεῖν. oy dynametha gar ēmeis a eidamen kai ēkoysamen mē lalein. Lematy: οὐ, δύναμαι, γάρ, ἐγώ, ὅς, ὁράω, καί, ἀκούω, μή, λαλέω."
+    },
+    {
+      "id": "orig.ACT.4.21",
+      "verseNumber": 21,
+      "text": "οἱ δὲ προσαπειλησάμενοι ἀπέλυσαν αὐτούς, μηδὲν εὑρίσκοντες τὸ πῶς ⸀κολάσωνται αὐτούς, διὰ τὸν λαόν, ὅτι πάντες ἐδόξαζον τὸν θεὸν ἐπὶ τῷ γεγονότι· oi de prosapeilēsamenoi apelysan aytoys, mēden eyriskontes to pōs ⸀kolasōntai aytoys, dia ton laon, oti pantes edoxazon ton theon epi tō gegonoti· Lematy: ὁ, δέ, προσαπειλέομαι, ἀπολύω, αὐτός, μηδείς, εὑρίσκω, πῶς, κολάζω, διά, λαός, ὅτι, πᾶς, δοξάζω, θεός, ἐπί, γίνομαι."
+    },
+    {
+      "id": "orig.ACT.4.22",
+      "verseNumber": 22,
+      "text": "ἐτῶν γὰρ ἦν πλειόνων τεσσεράκοντα ὁ ἄνθρωπος ἐφ’ ὃν ⸀γεγόνει τὸ σημεῖον τοῦτο τῆς ἰάσεως. etōn gar ēn pleionōn tesserakonta o anthrōpos eph’ on ⸀gegonei to sēmeion toyto tēs iaseōs. Lematy: ἔτος, γάρ, εἰμί, πολύς, τεσσεράκοντα, ὁ, ἄνθρωπος, ἐπί, ὅς, γίνομαι, σημεῖον, οὗτος, ἴασις."
+    },
+    {
+      "id": "orig.ACT.4.23",
+      "verseNumber": 23,
+      "text": "Ἀπολυθέντες δὲ ἦλθον πρὸς τοὺς ἰδίους καὶ ἀπήγγειλαν ὅσα πρὸς αὐτοὺς οἱ ἀρχιερεῖς καὶ οἱ πρεσβύτεροι εἶπαν. Apolythentes de ēlthon pros toys idioys kai apēggeilan osa pros aytoys oi archiereis kai oi presbyteroi eipan. Lematy: ἀπολύω, δέ, ἔρχομαι, πρός, ὁ, ἴδιος, καί, ἀπαγγέλλω, ὅσος, αὐτός, ἀρχιερεύς, πρεσβύτερος, λέγω."
+    },
+    {
+      "id": "orig.ACT.4.24",
+      "verseNumber": 24,
+      "text": "οἱ δὲ ἀκούσαντες ὁμοθυμαδὸν ἦραν φωνὴν πρὸς τὸν θεὸν καὶ εἶπαν· Δέσποτα, ⸀σὺ ὁ ποιήσας τὸν οὐρανὸν καὶ τὴν γῆν καὶ τὴν θάλασσαν καὶ πάντα τὰ ἐν αὐτοῖς, oi de akoysantes omothymadon ēran phōnēn pros ton theon kai eipan· Despota, ⸀sy o poiēsas ton oyranon kai tēn gēn kai tēn thalassan kai panta ta en aytois, Lematy: ὁ, δέ, ἀκούω, ὁμοθυμαδόν, αἴρω, φωνή, πρός, θεός, καί, λέγω, δεσπότης, σύ, ποιέω, οὐρανός, γῆ, θάλασσα, πᾶς, ἐν, αὐτός."
+    },
+    {
+      "id": "orig.ACT.4.25",
+      "verseNumber": 25,
+      "text": "ὁ ⸂τοῦ πατρὸς ἡμῶν⸃ διὰ ⸂πνεύματος ἁγίου⸃ στόματος Δαυὶδ παιδός σου εἰπών· Ἱνατί ἐφρύαξαν ἔθνη καὶ λαοὶ ἐμελέτησαν κενά; o ⸂toy patros ēmōn⸃ dia ⸂pneymatos agioy⸃ stomatos Dayid paidos soy eipōn· Inati ephryaxan ethnē kai laoi emeletēsan kena; Lematy: ὁ, πατήρ, ἐγώ, διά, πνεῦμα, ἅγιος, στόμα, Δαυίδ, παῖς, σύ, λέγω, ἱνατί, φρυάσσω, ἔθνος, καί, λαός, μελετάω, κενός."
+    },
+    {
+      "id": "orig.ACT.4.26",
+      "verseNumber": 26,
+      "text": "παρέστησαν οἱ βασιλεῖς τῆς γῆς καὶ οἱ ἄρχοντες συνήχθησαν ἐπὶ τὸ αὐτὸ κατὰ τοῦ κυρίου καὶ κατὰ τοῦ χριστοῦ αὐτοῦ. parestēsan oi basileis tēs gēs kai oi archontes synēchthēsan epi to ayto kata toy kyrioy kai kata toy christoy aytoy. Lematy: παρίστημι, ὁ, βασιλεύς, γῆ, καί, ἄρχων, συνάγω, ἐπί, αὐτός, κατά, κύριος, Χριστός."
+    },
+    {
+      "id": "orig.ACT.4.27",
+      "verseNumber": 27,
+      "text": "συνήχθησαν γὰρ ἐπ’ ἀληθείας ⸂ἐν τῇ πόλει ταύτῃ⸃ ἐπὶ τὸν ἅγιον παῖδά σου Ἰησοῦν, ὃν ἔχρισας, Ἡρῴδης τε καὶ Πόντιος Πιλᾶτος σὺν ἔθνεσιν καὶ λαοῖς Ἰσραήλ, synēchthēsan gar ep’ alētheias ⸂en tē polei taytē⸃ epi ton agion paida soy Iēsoyn, on echrisas, Ērōdēs te kai Pontios Pilatos syn ethnesin kai laois Israēl, Lematy: συνάγω, γάρ, ἐπί, ἀλήθεια, ἐν, ὁ, πόλις, οὗτος, ἅγιος, παῖς, σύ, Ἰησοῦς, ὅς, χρίω, Ἡρῴδης, τέ, καί, Πόντιος, Πιλᾶτος, σύν, ἔθνος, λαός, Ἰσραήλ."
+    },
+    {
+      "id": "orig.ACT.4.28",
+      "verseNumber": 28,
+      "text": "ποιῆσαι ὅσα ἡ χείρ σου καὶ ἡ ⸀βουλὴ προώρισεν γενέσθαι. poiēsai osa ē cheir soy kai ē ⸀boylē proōrisen genesthai. Lematy: ποιέω, ὅσος, ὁ, χείρ, σύ, καί, βουλή, προορίζω, γίνομαι."
+    },
+    {
+      "id": "orig.ACT.4.29",
+      "verseNumber": 29,
+      "text": "καὶ τὰ νῦν, κύριε, ἔπιδε ἐπὶ τὰς ἀπειλὰς αὐτῶν καὶ δὸς τοῖς δούλοις σου μετὰ παρρησίας πάσης λαλεῖν τὸν λόγον σου, kai ta nyn, kyrie, epide epi tas apeilas aytōn kai dos tois doylois soy meta parrēsias pasēs lalein ton logon soy, Lematy: καί, ὁ, νῦν, κύριος, ἐφοράω, ἐπί, ἀπειλή, αὐτός, δίδωμι, δοῦλος, σύ, μετά, παρρησία, πᾶς, λαλέω, λόγος."
+    },
+    {
+      "id": "orig.ACT.4.30",
+      "verseNumber": 30,
+      "text": "ἐν τῷ τὴν χεῖρά ⸀σου ἐκτείνειν σε εἰς ἴασιν καὶ σημεῖα καὶ τέρατα γίνεσθαι διὰ τοῦ ὀνόματος τοῦ ἁγίου παιδός σου Ἰησοῦ. en tō tēn cheira ⸀soy ekteinein se eis iasin kai sēmeia kai terata ginesthai dia toy onomatos toy agioy paidos soy Iēsoy. Lematy: ἐν, ὁ, χείρ, σύ, ἐκτείνω, εἰς, ἴασις, καί, σημεῖον, τέρας, γίνομαι, διά, ὄνομα, ἅγιος, παῖς, Ἰησοῦς."
+    },
+    {
+      "id": "orig.ACT.4.31",
+      "verseNumber": 31,
+      "text": "καὶ δεηθέντων αὐτῶν ἐσαλεύθη ὁ τόπος ἐν ᾧ ἦσαν συνηγμένοι, καὶ ἐπλήσθησαν ἅπαντες ⸂τοῦ ἁγίου πνεύματος⸃, καὶ ἐλάλουν τὸν λόγον τοῦ θεοῦ μετὰ παρρησίας. kai deēthentōn aytōn esaleythē o topos en ō ēsan synēgmenoi, kai eplēsthēsan apantes ⸂toy agioy pneymatos⸃, kai elaloyn ton logon toy theoy meta parrēsias. Lematy: καί, δέομαι, αὐτός, σαλεύω, ὁ, τόπος, ἐν, ὅς, εἰμί, συνάγω, πίμπλημι, ἅπας, ἅγιος, πνεῦμα, λαλέω, λόγος, θεός, μετά, παρρησία."
+    },
+    {
+      "id": "orig.ACT.4.32",
+      "verseNumber": 32,
+      "text": "Τοῦ δὲ πλήθους τῶν πιστευσάντων ἦν ⸀καρδία καὶ ⸀ψυχὴ μία, καὶ οὐδὲ εἷς τι τῶν ὑπαρχόντων ⸀αὐτῷ ἔλεγεν ἴδιον εἶναι, ἀλλ’ ἦν αὐτοῖς ⸀πάντα κοινά. Toy de plēthoys tōn pisteysantōn ēn ⸀kardia kai ⸀psychē mia, kai oyde eis ti tōn yparchontōn ⸀aytō elegen idion einai, all’ ēn aytois ⸀panta koina. Lematy: ὁ, δέ, πλῆθος, πιστεύω, εἰμί, καρδία, καί, ψυχή, εἷς, οὐδέ, τις, ὑπάρχω, αὐτός, λέγω, ἴδιος, ἀλλά, πᾶς, κοινός."
+    },
+    {
+      "id": "orig.ACT.4.33",
+      "verseNumber": 33,
+      "text": "καὶ ⸂δυνάμει μεγάλῃ⸃ ἀπεδίδουν τὸ μαρτύριον οἱ ἀπόστολοι ⸂τῆς ἀναστάσεως τοῦ κυρίου Ἰησοῦ⸃, χάρις τε μεγάλη ἦν ἐπὶ πάντας αὐτούς. kai ⸂dynamei megalē⸃ apedidoyn to martyrion oi apostoloi ⸂tēs anastaseōs toy kyrioy Iēsoy⸃, charis te megalē ēn epi pantas aytoys. Lematy: καί, δύναμις, μέγας, ἀποδίδωμι, ὁ, μαρτύριον, ἀπόστολος, ἀνάστασις, κύριος, Ἰησοῦς, χάρις, τέ, εἰμί, ἐπί, πᾶς, αὐτός."
+    },
+    {
+      "id": "orig.ACT.4.34",
+      "verseNumber": 34,
+      "text": "οὐδὲ γὰρ ἐνδεής τις ⸀ἦν ἐν αὐτοῖς· ὅσοι γὰρ κτήτορες χωρίων ἢ οἰκιῶν ὑπῆρχον, πωλοῦντες ἔφερον τὰς τιμὰς τῶν πιπρασκομένων oyde gar endeēs tis ⸀ēn en aytois· osoi gar ktētores chōriōn ē oikiōn ypērchon, pōloyntes epheron tas timas tōn pipraskomenōn Lematy: οὐδέ, γάρ, ἐνδεής, τις, εἰμί, ἐν, αὐτός, ὅσος, κτήτωρ, χωρίον, ἤ, οἰκία, ὑπάρχω, πωλέω, φέρω, ὁ, τιμή, πιπράσκω."
+    },
+    {
+      "id": "orig.ACT.4.35",
+      "verseNumber": 35,
+      "text": "καὶ ἐτίθουν παρὰ τοὺς πόδας τῶν ἀποστόλων· διεδίδετο δὲ ἑκάστῳ καθότι ἄν τις χρείαν εἶχεν. kai etithoyn para toys podas tōn apostolōn· diedideto de ekastō kathoti an tis chreian eichen. Lematy: καί, τίθημι, παρά, ὁ, πούς, ἀπόστολος, διαδίδωμι, δέ, ἕκαστος, καθότι, ἄν, τις, χρεία, ἔχω."
+    },
+    {
+      "id": "orig.ACT.4.36",
+      "verseNumber": 36,
+      "text": "⸀Ἰωσὴφ δὲ ὁ ἐπικληθεὶς Βαρναβᾶς ἀπὸ τῶν ἀποστόλων, ὅ ἐστιν μεθερμηνευόμενον υἱὸς παρακλήσεως, Λευίτης, Κύπριος τῷ γένει, ⸀Iōsēph de o epiklētheis Barnabas apo tōn apostolōn, o estin methermēneyomenon yios paraklēseōs, Leyitēs, Kyprios tō genei, Lematy: Ἰωσήφ, δέ, ὁ, ἐπικαλέω, Βαρναβᾶς, ἀπό, ἀπόστολος, ὅς, εἰμί, μεθερμηνεύω, υἱός, παράκλησις, Λευίτης, Κύπριος, γένος."
+    },
+    {
+      "id": "orig.ACT.4.37",
+      "verseNumber": 37,
+      "text": "ὑπάρχοντος αὐτῷ ἀγροῦ πωλήσας ἤνεγκεν τὸ χρῆμα καὶ ἔθηκεν ⸀παρὰ τοὺς πόδας τῶν ἀποστόλων. yparchontos aytō agroy pōlēsas ēnegken to chrēma kai ethēken ⸀para toys podas tōn apostolōn. Lematy: ὑπάρχω, αὐτός, ἀγρός, πωλέω, φέρω, ὁ, χρῆμα, καί, τίθημι, παρά, πούς, ἀπόστολος."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.ACT.4.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: konfrontacja z radą, wyznanie imienia Jezusa, modlitwa o śmiałość i opis wspólnoty dóbr. Rozdział łączy prześladowanie z napełnieniem Duchem Świętym. Łuk rozdziału: kapłani, dowódca świątyni i saduceusze → zmartwychwstanie w Jezusie → zatrzymanie do następnego dnia → około pięciu tysięcy mężów → przełożeni, starsi, uczeni i ród arcykapłański → jaką mocą, w jakim imieniu → Piotr napełniony Duchem Świętym → imię Jezusa Chrystusa Nazarejczyka → kamień odrzucony i głowa narożnika → nie ma innego imienia → śmiałość nieuczonych i prostych → uzdrowiony stojący z nimi → zakaz mówienia w imię Jezusa → słuchać Boga bardziej niż ludzi → nie możemy nie mówić → uwolnienie ze względu na lud → więcej niż czterdzieści lat → modlitwa jednomyślna → Władca nieba, ziemi i morza → narody przeciw Panu i Chrystusowi → Herod, Piłat, narody i ludy Izraela → ręka i postanowienie Boga → daj śmiałość → zatrzęsione miejsce i napełnienie Duchem → jedno serce i jedna dusza → świadectwo zmartwychwstania i wielka łaska → nikt w potrzebie → Barnaba, Syn Pocieszenia. Imię jest osią przesłuchania i zakazu: moc, zbawienie, uzdrowienie i nauczanie są związane z imieniem Jezusa. Śmiałość (παρρησία) pojawia się przed radą, w modlitwie i po napełnieniu Duchem Świętym. παῖς w odniesieniu do Jezusa oddano jako „Sługa”, zgodnie z kartą z poprzedniego rozdziału; decyzja należy do Prezesa. μακάριοι nie występuje w tym rozdziale. Karty decyzji παῖς w odniesieniu do Jezusa (wersety dwudziesty siódmy i trzydziesty). A) „święty Sługa” (rekomenduję; spójnie z rozdziałem trzecim) czy B) „święty Syn” czy C) „święte Dziecko”? Status: YELLOW. Δέσποτα (werset dwudziesty czwarty). A) „Władco” (rekomenduję) czy B) „Panie” (jak κύριε w wersecie dwudziestym dziewiątym) czy C) „Suwerenny Panie”? Status: YELLOW. κεφαλὴ γωνίας (werset jedenasty). A) „głowa narożnika” (rekomenduję; dosłownie) czy B) „kamień węgielny” (utrwalone określenie)? Status: YELLOW. ἀγράμματοι καὶ ἰδιῶται (werset trzynasty). A) „nieuczeni i prości” (rekomenduję; bez pogardy) czy B) „niepiśmienni i laicy”? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli SBLGNT/MorphGNT, lokalny plik źródłowy 65-Ac-morphgnt.txt — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety greckie: 37; wersety Przekładu: 37; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.ACT.4.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Wspólnota po groźbach nie prosi najpierw o bezpieczeństwo, lecz o śmiałość mówienia słowa Boga, a potem dzieli się tak, że nikt nie jest w potrzebie. Pytania: Czy słucham Boga bardziej niż ludzi, gdy kosztuje to śmiałość? Czy moje dobra służą potrzebom wspólnoty? Gest na dziś: pomódl się o śmiałość dla jednej osoby głoszącej słowo i połóż konkretną pomoc „u stóp” potrzebującego. Modlitwa: Władco, spójrz na groźby i daj swoim sługom z całą śmiałością mówić Twoje słowo. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

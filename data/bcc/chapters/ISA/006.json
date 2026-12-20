@@ -1,0 +1,222 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "ISA",
+  "slug": "izajasza",
+  "bookName": "Księga Izajasza",
+  "shortRef": "Iz 6",
+  "chapter": 6,
+  "chapterTitle": "Księga Izajasza — Rozdział 6",
+  "expectedVerseCount": 13,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/6/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Święty, święty, święty",
+      "startVerse": 1,
+      "endVerse": 13
+    }
+  ],
+  "verses": [
+    {
+      "id": "ISA.6.1",
+      "number": 1,
+      "text": "W roku śmierci króla Uzjasza widziałem Pana siedzącego na tronie wysokim i wyniosłym, a Jego szaty wypełniały świątynię.",
+      "sourceRefs": [
+        "orig.ISA.6.1"
+      ]
+    },
+    {
+      "id": "ISA.6.2",
+      "number": 2,
+      "text": "Serafini stali nad Nim; każdy miał sześć skrzydeł: dwoma zakrywał swoją twarz, dwoma zakrywał swoje nogi, a dwoma latał.",
+      "sourceRefs": [
+        "orig.ISA.6.2"
+      ]
+    },
+    {
+      "id": "ISA.6.3",
+      "number": 3,
+      "text": "I wołał jeden do drugiego, mówiąc: Święty, święty, święty PAN Zastępów; cała ziemia pełna jest Jego chwały!",
+      "sourceRefs": [
+        "orig.ISA.6.3"
+      ]
+    },
+    {
+      "id": "ISA.6.4",
+      "number": 4,
+      "text": "I zadrżały podstawy progów od głosu wołającego, a dom napełnił się dymem.",
+      "sourceRefs": [
+        "orig.ISA.6.4"
+      ]
+    },
+    {
+      "id": "ISA.6.5",
+      "number": 5,
+      "text": "I rzekłem: Biada mi! Jestem zgubiony, bo człowiekiem nieczystych warg jestem i pośrodku ludu nieczystych warg mieszkam, a moje oczy widziały Króla, PANA Zastępów!",
+      "sourceRefs": [
+        "orig.ISA.6.5"
+      ]
+    },
+    {
+      "id": "ISA.6.6",
+      "number": 6,
+      "text": "I przyleciał do mnie jeden z serafinów, mając w ręku rozżarzony węgiel, który szczypcami wziął z ołtarza.",
+      "sourceRefs": [
+        "orig.ISA.6.6"
+      ]
+    },
+    {
+      "id": "ISA.6.7",
+      "number": 7,
+      "text": "I dotknął moich ust, i rzekł: Oto dotknęło to twoich warg; twoja wina jest usunięta, a twój grzech oczyszczony.",
+      "sourceRefs": [
+        "orig.ISA.6.7"
+      ]
+    },
+    {
+      "id": "ISA.6.8",
+      "number": 8,
+      "text": "I usłyszałem głos Pana mówiącego: Kogo poślę i kto pójdzie dla nas? I rzekłem: Oto jestem, poślij mnie!",
+      "sourceRefs": [
+        "orig.ISA.6.8"
+      ]
+    },
+    {
+      "id": "ISA.6.9",
+      "number": 9,
+      "text": "I rzekł: Idź i powiedz temu ludowi: Słuchajcie słuchając, a nie rozumiejcie; patrzcie patrząc, a nie poznawajcie.",
+      "sourceRefs": [
+        "orig.ISA.6.9"
+      ]
+    },
+    {
+      "id": "ISA.6.10",
+      "number": 10,
+      "text": "Uczyń tłustym serce tego ludu, jego uszy obciąż i jego oczy zalep, aby oczami nie widział, uszami nie słyszał, sercem nie rozumiał, nie nawrócił się i nie był uzdrowiony.",
+      "sourceRefs": [
+        "orig.ISA.6.10"
+      ]
+    },
+    {
+      "id": "ISA.6.11",
+      "number": 11,
+      "text": "I rzekłem: Jak długo, Panie? I rzekł: Aż miasta będą spustoszone bez mieszkańca i domy bez człowieka, a ziemia będzie pustkowiem spustoszoną,",
+      "sourceRefs": [
+        "orig.ISA.6.11"
+      ]
+    },
+    {
+      "id": "ISA.6.12",
+      "number": 12,
+      "text": "i PAN oddali człowieka, a wielkie opuszczenie będzie pośrodku ziemi.",
+      "sourceRefs": [
+        "orig.ISA.6.12"
+      ]
+    },
+    {
+      "id": "ISA.6.13",
+      "number": 13,
+      "text": "I choć jeszcze dziesiąta część w niej zostanie, znów będzie na spalenie; jak dąb i jak terebint, które po ścięciu mają pień — świętym nasieniem jest jej pień.",
+      "sourceRefs": [
+        "orig.ISA.6.13"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.ISA.6.1",
+      "verseNumber": 1,
+      "text": "בִּשְׁנַת מוֹת הַמֶּלֶךְ עֻזִּיָּהוּ וָאֶרְאֶה אֶת אֲדֹנָי יֹשֵׁב עַל כִּסֵּא רָם וְנִשָּׂא וְשׁוּלָיו מְלֵאִים אֶת הַהֵיכָֽל Lematy (Strong): 8141, 4194, 4428, 5818, 7200, 853, 136, 3427, 5921, 3678, 7311, 5375, 7757, 4390, 853, 1964."
+    },
+    {
+      "id": "orig.ISA.6.2",
+      "verseNumber": 2,
+      "text": "שְׂרָפִים עֹמְדִים מִמַּעַל לוֹ שֵׁשׁ כְּנָפַיִם שֵׁשׁ כְּנָפַיִם לְאֶחָד בִּשְׁתַּיִם יְכַסֶּה פָנָיו וּבִשְׁתַּיִם יְכַסֶּה רַגְלָיו וּבִשְׁתַּיִם יְעוֹפֵֽף Lematy (Strong): 8314, 5975, 4605, 8337, 3671, 8337, 3671, 259, 8147, 3680, 6440, 8147, 3680, 7272, 8147, 5774."
+    },
+    {
+      "id": "orig.ISA.6.3",
+      "verseNumber": 3,
+      "text": "וְקָרָא זֶה אֶל זֶה וְאָמַר קָדוֹשׁ קָדוֹשׁ קָדוֹשׁ יְהוָה צְבָאוֹת מְלֹא כָל הָאָרֶץ כְּבוֹדֽוֹ Lematy (Strong): 7121, 2088, 413, 2088, 559, 6918, 6918, 6918, 3068, 6635, 4393, 3605, 776, 3519."
+    },
+    {
+      "id": "orig.ISA.6.4",
+      "verseNumber": 4,
+      "text": "וַיָּנֻעוּ אַמּוֹת הַסִּפִּים מִקּוֹל הַקּוֹרֵא וְהַבַּיִת יִמָּלֵא עָשָֽׁן Lematy (Strong): 5128, 520, 5592, 6963, 7121, 1004, 4390, 6227."
+    },
+    {
+      "id": "orig.ISA.6.5",
+      "verseNumber": 5,
+      "text": "וָאֹמַר אֽוֹי לִי כִֽי נִדְמֵיתִי כִּי אִישׁ טְמֵֽא שְׂפָתַיִם אָנֹכִי וּבְתוֹךְ עַם טְמֵא שְׂפָתַיִם אָנֹכִי יוֹשֵׁב כִּי אֶת הַמֶּלֶךְ יְהוָה צְבָאוֹת רָאוּ עֵינָֽי Lematy (Strong): 559, 188, 3588, 1820, 3588, 376, 2931, 8193, 595, 8432, 5971, 2931, 8193, 595, 3427, 3588, 853, 4428, 3068, 6635, 7200, 5869."
+    },
+    {
+      "id": "orig.ISA.6.6",
+      "verseNumber": 6,
+      "text": "וַיָּעָף אֵלַי אֶחָד מִן הַשְּׂרָפִים וּבְיָדוֹ רִצְפָּה בְּמֶלְקַחַיִם לָקַח מֵעַל הַמִּזְבֵּֽחַ Lematy (Strong): 5774, 413, 259, 4480, 8314, 3027, 7531, 4457, 3947, 5921, 4196."
+    },
+    {
+      "id": "orig.ISA.6.7",
+      "verseNumber": 7,
+      "text": "וַיַּגַּע עַל פִּי וַיֹּאמֶר הִנֵּה נָגַע זֶה עַל שְׂפָתֶיךָ וְסָר עֲוֺנֶךָ וְחַטָּאתְךָ תְּכֻפָּֽר Lematy (Strong): 5060, 5921, 6310, 559, 2009, 5060, 2088, 5921, 8193, 5493, 5771, 2403, 3722."
+    },
+    {
+      "id": "orig.ISA.6.8",
+      "verseNumber": 8,
+      "text": "וָאֶשְׁמַע אֶת קוֹל אֲדֹנָי אֹמֵר אֶת מִי אֶשְׁלַח וּמִי יֵֽלֶךְ לָנוּ וָאֹמַר הִנְנִי שְׁלָחֵֽנִי Lematy (Strong): 8085, 853, 6963, 136, 559, 853, 4310, 7971, 4310, 3212, 559, 2005, 7971."
+    },
+    {
+      "id": "orig.ISA.6.9",
+      "verseNumber": 9,
+      "text": "וַיֹּאמֶר לֵךְ וְאָמַרְתָּ לָעָם הַזֶּה שִׁמְעוּ שָׁמוֹעַ וְאַל תָּבִינוּ וּרְאוּ רָאוֹ וְאַל תֵּדָֽעוּ Lematy (Strong): 559, 3212, 559, 5971, 2088, 8085, 8085, 408, 995, 7200, 7200, 408, 3045."
+    },
+    {
+      "id": "orig.ISA.6.10",
+      "verseNumber": 10,
+      "text": "הַשְׁמֵן לֵב הָעָם הַזֶּה וְאָזְנָיו הַכְבֵּד וְעֵינָיו הָשַׁע פֶּן יִרְאֶה בְעֵינָיו וּבְאָזְנָיו יִשְׁמָע וּלְבָבוֹ יָבִין וָשָׁב וְרָפָא לֽוֹ Lematy (Strong): 8080, 3820, 5971, 2088, 241, 3513, 5869, 8173, 6435, 7200, 5869, 241, 8085, 3824, 995, 7725, 7495."
+    },
+    {
+      "id": "orig.ISA.6.11",
+      "verseNumber": 11,
+      "text": "וָאֹמַר עַד מָתַי אֲדֹנָי וַיֹּאמֶר עַד אֲשֶׁר אִם שָׁאוּ עָרִים מֵאֵין יוֹשֵׁב וּבָתִּים מֵאֵין אָדָם וְהָאֲדָמָה תִּשָּׁאֶה שְׁמָמָֽה Lematy (Strong): 559, 5704, 4970, 136, 559, 5704, 834, 518, 7582, 5892, 369, 3427, 1004, 369, 120, 127, 7582, 8077."
+    },
+    {
+      "id": "orig.ISA.6.12",
+      "verseNumber": 12,
+      "text": "וְרִחַק יְהוָה אֶת הָאָדָם וְרַבָּה הָעֲזוּבָה בְּקֶרֶב הָאָֽרֶץ Lematy (Strong): 7368, 3068, 853, 120, 7227, 5805, 7130, 776."
+    },
+    {
+      "id": "orig.ISA.6.13",
+      "verseNumber": 13,
+      "text": "וְעוֹד בָּהּ עֲשִׂרִיָּה וְשָׁבָה וְהָיְתָה לְבָעֵר כָּאֵלָה וְכָאַלּוֹן אֲשֶׁר בְּשַׁלֶּכֶת מַצֶּבֶת בָּם זֶרַע קֹדֶשׁ מַצַּבְתָּֽהּ Lematy (Strong): 5750, 6224, 7725, 1961, 1197, 424, 437, 834, 7995, 4678, 2233, 6944, 4678."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.ISA.6.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: relacja powołania proroka w świątyni; widzenie Pana, oczyszczenie warg i trudne posłanie. Łuk rozdziału: rok śmierci Uzjasza → Pan na wysokim tronie, szaty wypełniają świątynię → serafini o sześciu skrzydłach → święty, święty, święty → progi drżą, dom pełen dymu → biada mi, nieczyste wargi → węgiel z ołtarza dotyka ust → oto jestem, poślij mnie → słuchajcie, a nie rozumiejcie → jak długo, Panie? → miasta spustoszone → dziesiąta część na spalenie → święte nasienie pnia. חֶסֶד w tym rozdziale nie występuje; karta obowiązkowa nie powstaje. אֲדֹנָי „Pan” i יְהוָה „PAN” rozróżniono w przekładzie: Izajasz widzi Pana, a serafini wołają o PANU Zastępów; Królem jest PAN Zastępów. Oczyszczenie warg poprzedza posłanie: prorok nie posyła sam siebie, a jego „oto jestem” pada dopiero po usunięciu winy. Twarde słowo o zatwardzeniu zachowano bez łagodzenia; rozdział kończy się jednak nie pustką, lecz świętym nasieniem w pniu ściętego drzewa. Karty decyzji שְׂרָפִים (werset drugi). A) „serafini” (rekomenduję; nazwa istot z oryginału, bez dopisywania opisu spoza tekstu) czy B) „płonący” (dosłownie wobec rdzenia, traci nazwę)? Status: YELLOW. נִדְמֵיתִי (werset piąty). A) „Jestem zgubiony” (rekomenduję; sens zagłady/zamilknięcia przed świętością) czy B) „Zamilkłem” (akcent na wargi, węższy)? Status: YELLOW. הַשְׁמֵן לֵב (werset dziesiąty). A) „Uczyń tłustym serce tego ludu” (rekomenduję; obraz oryginału zachowany, bez łagodzenia) czy B) „Zatwardź serce tego ludu” (interpretacyjnie, traci obraz)? Status: YELLOW. מַצֶּבֶת (werset trzynasty). A) „pień” (rekomenduję; to, co zostaje po ścięciu dębu i terebintu) czy B) „kolumna” (dosłowniej wobec innego użycia słowa, nie pasuje do obrazu drzewa)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 13; wersety Przekładu: 13; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.ISA.6.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Izajasz zaczyna od „biada mi”, a kończy na „poślij mnie” — między nimi jest węgiel z ołtarza. Świętość Boga nie miażdży go, lecz oczyszcza wargi do służby, nawet gdy posłanie jest trudne."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

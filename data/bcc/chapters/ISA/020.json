@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "ISA",
+  "slug": "izajasza",
+  "bookName": "Księga Izajasza",
+  "shortRef": "Iz 20",
+  "chapter": 20,
+  "chapterTitle": "Księga Izajasza — Rozdział 20",
+  "expectedVerseCount": 6,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/20/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Znak nagiego proroka",
+      "startVerse": 1,
+      "endVerse": 6
+    }
+  ],
+  "verses": [
+    {
+      "id": "ISA.20.1",
+      "number": 1,
+      "text": "W roku, gdy Tartan przyszedł do Aszdodu, gdy Sargon, król Asyrii, posłał go, walczył przeciw Aszdodowi i zdobył go,",
+      "sourceRefs": [
+        "orig.ISA.20.1"
+      ]
+    },
+    {
+      "id": "ISA.20.2",
+      "number": 2,
+      "text": "w tym czasie PAN przemówił przez Izajasza, syna Amosa: Idź, rozwiąż wór z bioder i zdejmij sandał z nóg. I uczynił tak, chodząc nago i boso.",
+      "sourceRefs": [
+        "orig.ISA.20.2"
+      ]
+    },
+    {
+      "id": "ISA.20.3",
+      "number": 3,
+      "text": "PAN powiedział: Jak mój sługa Izajasz chodził nago i boso przez trzy lata jako znak i zapowiedź przeciw Egiptowi i Kusz,",
+      "sourceRefs": [
+        "orig.ISA.20.3"
+      ]
+    },
+    {
+      "id": "ISA.20.4",
+      "number": 4,
+      "text": "tak król Asyrii poprowadzi jeńców Egiptu i wygnańców Kusz, młodych i starych, nagich i bosych, z odsłoniętymi pośladkami, na hańbę Egiptu.",
+      "sourceRefs": [
+        "orig.ISA.20.4"
+      ]
+    },
+    {
+      "id": "ISA.20.5",
+      "number": 5,
+      "text": "Przestraszą się i zawstydzą z powodu Kusz, ich nadziei, i Egiptu, ich chwały.",
+      "sourceRefs": [
+        "orig.ISA.20.5"
+      ]
+    },
+    {
+      "id": "ISA.20.6",
+      "number": 6,
+      "text": "Mieszkaniec tego wybrzeża powie w owym dniu: Oto tak jest z naszą nadzieją, do której uciekaliśmy po pomoc, aby ocalić się przed królem Asyrii; jakże my się uratujemy?",
+      "sourceRefs": [
+        "orig.ISA.20.6"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.ISA.20.1",
+      "verseNumber": 1,
+      "text": "בִּשְׁנַת בֹּא תַרְתָּן אַשְׁדּוֹדָה בִּשְׁלֹח אֹתוֹ סַֽרְגוֹן מֶלֶךְ אַשּׁוּר וַיִּלָּחֶם בְּאַשְׁדּוֹד וַֽיִּלְכְּדָֽהּ ׃ Lematy: בִּשְׁנַת (8141); בֹּא (935); תַרְתָּן (8661); אַשְׁדּוֹדָה (795); בִּשְׁלֹח (7971); אֹתוֹ (853); סַֽרְגוֹן (5623); מֶלֶךְ (4428); אַשּׁוּר (804); וַיִּלָּחֶם (3898); בְּאַשְׁדּוֹד (795); וַֽיִּלְכְּדָֽהּ (3920)."
+    },
+    {
+      "id": "orig.ISA.20.2",
+      "verseNumber": 2,
+      "text": "בָּעֵת הַהִיא דִּבֶּר יְהוָה בְּיַד יְשַׁעְיָהוּ בֶן אָמוֹץ לֵאמֹר לֵךְ וּפִתַּחְתָּ הַשַּׂק מֵעַל מָתְנֶיךָ וְנַעַלְךָ תַחֲלֹץ מֵעַל רַגְלֶיךָ וַיַּעַשׂ כֵּן הָלֹךְ עָרוֹם וְיָחֵֽף ׃ Lematy: בָּעֵת (6256); הַהִיא (1931); דִּבֶּר (1696); יְהוָה (3068); בְּיַד (3027); יְשַׁעְיָהוּ (3470); בֶן (1121); אָמוֹץ (531); לֵאמֹר (559); לֵךְ (3212); וּפִתַּחְתָּ (6605); הַשַּׂק (8242); מֵעַל (5921); מָתְנֶיךָ (4975); וְנַעַלְךָ (5275); תַחֲלֹץ (2502); מֵעַל (5921); רַגְלֶיךָ (7272); וַיַּעַשׂ (6213); כֵּן (3651); הָלֹךְ (1980); עָרוֹם (6174); וְיָחֵֽף (3182)."
+    },
+    {
+      "id": "orig.ISA.20.3",
+      "verseNumber": 3,
+      "text": "וַיֹּאמֶר יְהוָה כַּאֲשֶׁר הָלַךְ עַבְדִּי יְשַׁעְיָהוּ עָרוֹם וְיָחֵף שָׁלֹשׁ שָׁנִים אוֹת וּמוֹפֵת עַל מִצְרַיִם וְעַל כּֽוּשׁ ׃ Lematy: וַיֹּאמֶר (559); יְהוָה (3068); כַּאֲשֶׁר (834); הָלַךְ (1980); עַבְדִּי (5650); יְשַׁעְיָהוּ (3470); עָרוֹם (6174); וְיָחֵף (3182); שָׁלֹשׁ (7969); שָׁנִים (8141); אוֹת (226); וּמוֹפֵת (4159); עַל (5921); מִצְרַיִם (4714); וְעַל (5921); כּֽוּשׁ (3568)."
+    },
+    {
+      "id": "orig.ISA.20.4",
+      "verseNumber": 4,
+      "text": "כֵּן יִנְהַג מֶֽלֶךְ אַשּׁוּר אֶת שְׁבִי מִצְרַיִם וְאֶת גָּלוּת כּוּשׁ נְעָרִים וּזְקֵנִים עָרוֹם וְיָחֵף וַחֲשׂוּפַי שֵׁת עֶרְוַת מִצְרָֽיִם ׃ Lematy: כֵּן (3651); יִנְהַג (5090); מֶֽלֶךְ (4428); אַשּׁוּר (804); אֶת (853); שְׁבִי (7628); מִצְרַיִם (4714); וְאֶת (853); גָּלוּת (1546); כּוּשׁ (3568); נְעָרִים (5288); וּזְקֵנִים (2205); עָרוֹם (6174); וְיָחֵף (3182); וַחֲשׂוּפַי (2834); שֵׁת (8357); עֶרְוַת (6172); מִצְרָֽיִם (4714)."
+    },
+    {
+      "id": "orig.ISA.20.5",
+      "verseNumber": 5,
+      "text": "וְחַתּוּ וָבֹשׁוּ מִכּוּשׁ מַבָּטָם וּמִן מִצְרַיִם תִּפְאַרְתָּֽם ׃ Lematy: וְחַתּוּ (2865); וָבֹשׁוּ (954); מִכּוּשׁ (3568); מַבָּטָם (4007); וּמִן (4480); מִצְרַיִם (4714); תִּפְאַרְתָּֽם (8597)."
+    },
+    {
+      "id": "orig.ISA.20.6",
+      "verseNumber": 6,
+      "text": "וְאָמַר יֹשֵׁב הָאִי הַזֶּה בַּיּוֹם הַהוּא הִנֵּה כֹה מַבָּטֵנוּ אֲשֶׁר נַסְנוּ שָׁם לְעֶזְרָה לְהִנָּצֵל מִפְּנֵי מֶלֶךְ אַשּׁוּר וְאֵיךְ נִמָּלֵט אֲנָֽחְנוּ ׃ Lematy: וְאָמַר (559); יֹשֵׁב (3427); הָאִי (339); הַזֶּה (2088); בַּיּוֹם (3117); הַהוּא (1931); הִנֵּה (2009); כֹה (3541); מַבָּטֵנוּ (4007); אֲשֶׁר (834); נַסְנוּ (5127); שָׁם (8033); לְעֶזְרָה (5833); לְהִנָּצֵל (5337); מִפְּנֵי (6440); מֶלֶךְ (4428); אַשּׁוּר (804); וְאֵיךְ (349); נִמָּלֵט (4422); אֲנָֽחְנוּ (587)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.ISA.20.1",
+      "title": "Warstwa Głębia",
+      "text": "Znak jest ciałem proroka: trzy lata nago i boso. Egipt i Kusz, nadzieja wybrzeża, sami idą w niewolę. Ostatnie słowo to pytanie: „jakże my się uratujemy?” Karty decyzji עָרוֹם וְיָחֵף (wersety drugi, trzeci i czwarty). A) „nago i boso” (rekomenduję) czy B) „w samej bieliźnie i boso”? Status: YELLOW. יֹשֵׁב הָאִי הַזֶּה (werset szósty). A) „mieszkaniec tego wybrzeża” (rekomenduję) czy B) „mieszkaniec tej wyspy”? Status: YELLOW. תַּרְתָּן (werset pierwszy). A) „Tartan” jako tytuł dowódcy (rekomenduję) czy B) „dowódca wojsk”? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 6; wersety Przekładu: 6; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.ISA.20.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Pytania: Na kim opieram nadzieję: na Egiptach tego świata czy na PANU? Modlitwa: PANIE, Ty bądź moją nadzieją i chwałą. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

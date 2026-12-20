@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 87",
+  "chapter": 87,
+  "chapterTitle": "Księga Psalmów — Rozdział 87",
+  "expectedVerseCount": 7,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/87/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Psalm synów Koracha. Pieśń."
+  },
+  "pericopes": [
+    {
+      "title": "Wszystkie moje źródła są w tobie",
+      "startVerse": 1,
+      "endVerse": 7
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.87.1",
+      "number": 1,
+      "text": "Jego fundament jest na świętych górach.",
+      "sourceRefs": [
+        "orig.PSA.87.1"
+      ]
+    },
+    {
+      "id": "PSA.87.2",
+      "number": 2,
+      "text": "PAN miłuje bramy Syjonu bardziej niż wszystkie przybytki Jakuba.",
+      "sourceRefs": [
+        "orig.PSA.87.2"
+      ]
+    },
+    {
+      "id": "PSA.87.3",
+      "number": 3,
+      "text": "Wspaniałe rzeczy mówi się o tobie, miasto Boże. Sela.",
+      "sourceRefs": [
+        "orig.PSA.87.3"
+      ]
+    },
+    {
+      "id": "PSA.87.4",
+      "number": 4,
+      "text": "Wymienię Rahab i Babilon wśród tych, którzy Mnie znają; oto Filistea, Tyr i Kusz: „Ten urodził się tam”.",
+      "sourceRefs": [
+        "orig.PSA.87.4"
+      ]
+    },
+    {
+      "id": "PSA.87.5",
+      "number": 5,
+      "text": "A o Syjonie powie się: „Ten i tamten urodził się w nim”, a On sam, Najwyższy, go utwierdzi.",
+      "sourceRefs": [
+        "orig.PSA.87.5"
+      ]
+    },
+    {
+      "id": "PSA.87.6",
+      "number": 6,
+      "text": "PAN, spisując ludy, zapisze: „Ten urodził się tam”. Sela.",
+      "sourceRefs": [
+        "orig.PSA.87.6"
+      ]
+    },
+    {
+      "id": "PSA.87.7",
+      "number": 7,
+      "text": "A śpiewacy i tancerze: „Wszystkie moje źródła są w tobie”.",
+      "sourceRefs": [
+        "orig.PSA.87.7"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.87.1",
+      "verseNumber": 1,
+      "text": "לִבְנֵי קֹרַח מִזְמוֹר שִׁיר יְסוּדָתוֹ בְּהַרְרֵי קֹֽדֶשׁ ׃ liḇnê-Qōraḥ mizmôr šîr. yəsûḏāṯô bəharərê-qōḏeš. Lematy: לִבְנֵי (1121, „syn”); קֹרַח (7141); מִזְמוֹר (4210, „psalm”); שִׁיר (7892, „pieśń”); יְסוּדָתוֹ (3248, „fundament”); בְּהַרְרֵי (2042); קֹֽדֶשׁ (6944, „świętość”)."
+    },
+    {
+      "id": "orig.PSA.87.2",
+      "verseNumber": 2,
+      "text": "אֹהֵב יְהוָה שַׁעֲרֵי צִיּוֹן מִכֹּל מִשְׁכְּנוֹת יַעֲקֹֽב ׃ ’ōhēḇ YHWH ša‘ărê Ṣiyyôn mikkol miškənôṯ Ya‘ăqōḇ. Lematy: אֹהֵב (157, „miłować”); יְהוָה (3068, „PAN (JHWH)”); שַׁעֲרֵי (8179, „brama”); צִיּוֹן (6726, „Syjon”); מִכֹּל (3605, „wszystko/cały”); מִשְׁכְּנוֹת (4908, „przybytek”); יַעֲקֹֽב (3290, „Jakub”)."
+    },
+    {
+      "id": "orig.PSA.87.3",
+      "verseNumber": 3,
+      "text": "נִכְבָּדוֹת מְדֻבָּר בָּךְ עִיר הָאֱלֹהִים סֶֽלָה ׃ niḵbāḏôṯ məḏubbar bāḵ, ‘îr hā’ĕlōhîm. Selâ. Lematy: נִכְבָּדוֹת (3513, „oddawać chwałę”); מְדֻבָּר (1696, „mówić”); עִיר (5892, „miasto”); הָאֱלֹהִים (430, „Bóg”); סֶֽלָה (5542, „Sela”)."
+    },
+    {
+      "id": "orig.PSA.87.4",
+      "verseNumber": 4,
+      "text": "אַזְכִּיר רַהַב וּבָבֶל לְֽיֹדְעָי הִנֵּה פְלֶשֶׁת וְצוֹר עִם כּוּשׁ זֶה יֻלַּד שָֽׁם ׃ ’azkîr Rahab ûḆāḇel ləyōḏə‘āy; hinnēh Pəlešeṯ wəṢôr ‘im-Kûš: zeh yullad-šām. Lematy: אַזְכִּיר (2142, „pamiętać/wspominać”); רַהַב (7294, „Rahab”); וּבָבֶל (894, „Babilon”); לְֽיֹדְעָי (3045, „wiedzieć/poznać”); הִנֵּה (2009, „oto”); פְלֶשֶׁת (6429, „Filistea”); וְצוֹר (6865, „Tyr”); עִם (5973); כּוּשׁ (3568, „Kusz”); זֶה (2088, „ten”); יֻלַּד (3205, „urodzić się”); שָֽׁם (8033, „tam”)."
+    },
+    {
+      "id": "orig.PSA.87.5",
+      "verseNumber": 5,
+      "text": "וּֽלֲצִיּוֹן יֵאָמַר אִישׁ וְאִישׁ יֻלַּד בָּהּ וְהוּא יְכוֹנְנֶהָ עֶלְיֽוֹן ׃ ûləṢiyyôn yē’āmar: ’îš wə’îš yullad-bāh, wəhû’ yəḵônənehā ‘Elyôn. Lematy: וּֽלֲצִיּוֹן (6726, „Syjon”); יֵאָמַר (559, „mówić”); אִישׁ (376, „mężczyzna/człowiek”); וְאִישׁ (376, „mężczyzna/człowiek”); יֻלַּד (3205, „urodzić się”); וְהוּא (1931, „on”); יְכוֹנְנֶהָ (3559, „utwierdzić”); עֶלְיֽוֹן (5945, „Najwyższy”)."
+    },
+    {
+      "id": "orig.PSA.87.6",
+      "verseNumber": 6,
+      "text": "יְֽהוָה יִסְפֹּר בִּכְתוֹב עַמִּים זֶה יֻלַּד שָׁם סֶֽלָה ׃ YHWH yispōr biḵṯôḇ ‘ammîm: zeh yullad-šām. Selâ. Lematy: יְֽהוָה (3068, „PAN (JHWH)”); יִסְפֹּר (5608, „liczyć/opowiadać”); בִּכְתוֹב (3789, „pisać”); עַמִּים (5971, „lud”); זֶה (2088, „ten”); יֻלַּד (3205, „urodzić się”); שָׁם (8033, „tam”); סֶֽלָה (5542, „Sela”)."
+    },
+    {
+      "id": "orig.PSA.87.7",
+      "verseNumber": 7,
+      "text": "וְשָׁרִים כְּחֹלְלִים כָּֽל מַעְיָנַי בָּֽךְ ׃ wəšārîm kəḥōləlîm: kol-ma‘yānay bāḵ. Lematy: וְשָׁרִים (7891, „śpiewać”); כְּחֹלְלִים (2490, „profanować”); כָּֽל (3605, „wszystko/cały”); מַעְיָנַי (4599, „źródło”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.87.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: pieśń o Syjonie, najkrótsza z tej dziesiątki. Nie opisuje murów ani świątyni, lecz urodzenie: ludzie z narodów rodzą się w mieście Bożym. Łuk psalmu: fundament na świętych górach → PAN miłuje bramy Syjonu → wspaniałe rzeczy o mieście Bożym → Rahab, Babilon, Filistea, Tyr i Kusz: „ten urodził się tam” → o Syjonie: „ten i tamten urodził się w nim”, Najwyższy go utwierdza → PAN zapisuje w księdze ludów → śpiewacy i tancerze: „wszystkie moje źródła są w tobie”. „Ten urodził się tam” powtarza się jak wpis do księgi. Tożsamość w tym psalmie nie jest zdobyta, lecz nadana przez urodzenie i zapis PANA. Rahab to poetycka nazwa Egiptu; w tekście zostawiam nazwę własną bez zastępowania jej objaśnieniem, a informację podaję tutaj. Bramy Syjonu miłowane bardziej niż przybytki Jakuba: Bóg kocha wejście, przez które wchodzą ludzie z narodów. Nic nie dopisuję. Źródła na końcu: miasto jest źródłem życia dla śpiewających. Psalm kończy się nie murem, lecz źródłem. Karty decyzji וְשָׁרִים כְּחֹלְלִים (werset siódmy). A) „A śpiewacy i tancerze” (rekomenduję; obraz święta z tańcem) czy B) „A śpiewacy i grający na fletach” (drugie znaczenie rdzenia; obraz muzyków zamiast tancerzy)? Status: YELLOW. רַהַב (werset czwarty). A) „Rahab” jako nazwa własna w tekście, z objaśnieniem w Głębi (rekomenduję; wierność oryginałowi) czy B) „Egipt” w tekście (od razu jasne, lecz znika poetycka nazwa hebrajska)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 7; wersety Przekładu: 7 (nagłówek bez numeru); wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.87.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm mówi, że przynależność do miasta Bożego jest darem urodzenia i zapisu PANA, nie trofeum. Ludzie z dalekich narodów słyszą: „ten urodził się tam”. Pytania: Czy cieszę się, że Bóg zapisuje ludzi z narodów, także tych, których ja bym nie wpisał? Czy moje źródła są w Nim, czy szukam ich gdzie indziej? Gest na dziś: przywitaj w społeczności kogoś z zewnątrz tak, jak domownika, nie gościa. Modlitwa: PANIE, który miłujesz bramy Syjonu, zapisz mnie w księdze Twoich ludów. Wszystkie moje źródła są w Tobie. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

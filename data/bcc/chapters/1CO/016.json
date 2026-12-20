@@ -1,0 +1,365 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "1CO",
+  "slug": "1-koryntian",
+  "bookName": "1 List do Koryntian",
+  "shortRef": "1 Kor 16",
+  "chapter": 16,
+  "chapterTitle": "1 List do Koryntian — Rozdział 16",
+  "expectedVerseCount": 24,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "sblgnt",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/1-koryntian/16/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Zbiórka, plany podróży i pozdrowienia",
+      "startVerse": 1,
+      "endVerse": 24
+    }
+  ],
+  "verses": [
+    {
+      "id": "1CO.16.1",
+      "number": 1,
+      "text": "A co do zbiórki dla świętych: jak zarządziłem zgromadzeniom Galacji, tak i wy czyńcie.",
+      "sourceRefs": [
+        "orig.1CO.16.1"
+      ]
+    },
+    {
+      "id": "1CO.16.2",
+      "number": 2,
+      "text": "Każdego pierwszego dnia tygodnia każdy z was niech odkłada u siebie, zbierając, ile mu się powiedzie, aby zbiórki nie odbywały się dopiero, gdy przyjdę.",
+      "sourceRefs": [
+        "orig.1CO.16.2"
+      ]
+    },
+    {
+      "id": "1CO.16.3",
+      "number": 3,
+      "text": "Gdy zaś przybędę, tych, których uznacie za godnych, poślę z listami, aby zanieśli wasz dar łaski do Jerozolimy;",
+      "sourceRefs": [
+        "orig.1CO.16.3"
+      ]
+    },
+    {
+      "id": "1CO.16.4",
+      "number": 4,
+      "text": "jeżeli zaś warto będzie, abym i ja poszedł, pójdą ze mną.",
+      "sourceRefs": [
+        "orig.1CO.16.4"
+      ]
+    },
+    {
+      "id": "1CO.16.5",
+      "number": 5,
+      "text": "Przyjdę zaś do was, gdy przejdę Macedonię; Macedonię bowiem przechodzę,",
+      "sourceRefs": [
+        "orig.1CO.16.5"
+      ]
+    },
+    {
+      "id": "1CO.16.6",
+      "number": 6,
+      "text": "u was zaś może zostanę albo i przezimuję, abyście wy mnie wyprawili, dokądkolwiek pójdę.",
+      "sourceRefs": [
+        "orig.1CO.16.6"
+      ]
+    },
+    {
+      "id": "1CO.16.7",
+      "number": 7,
+      "text": "Nie chcę bowiem teraz widzieć was w przejeździe; mam nadzieję zostać u was jakiś czas, jeżeli Pan pozwoli.",
+      "sourceRefs": [
+        "orig.1CO.16.7"
+      ]
+    },
+    {
+      "id": "1CO.16.8",
+      "number": 8,
+      "text": "Zostanę zaś w Efezie aż do Pięćdziesiątnicy;",
+      "sourceRefs": [
+        "orig.1CO.16.8"
+      ]
+    },
+    {
+      "id": "1CO.16.9",
+      "number": 9,
+      "text": "otworzyły się bowiem przede mną wielkie i skuteczne drzwi, a przeciwników jest wielu.",
+      "sourceRefs": [
+        "orig.1CO.16.9"
+      ]
+    },
+    {
+      "id": "1CO.16.10",
+      "number": 10,
+      "text": "Jeżeli zaś przyjdzie Tymoteusz, patrzcie, aby był u was bez lęku; dzieło Pana bowiem wykonuje jak i ja;",
+      "sourceRefs": [
+        "orig.1CO.16.10"
+      ]
+    },
+    {
+      "id": "1CO.16.11",
+      "number": 11,
+      "text": "niech więc nikt go nie lekceważy. Wyprawcie go zaś w pokoju, aby przyszedł do mnie; oczekuję go bowiem z braćmi.",
+      "sourceRefs": [
+        "orig.1CO.16.11"
+      ]
+    },
+    {
+      "id": "1CO.16.12",
+      "number": 12,
+      "text": "A co do Apollosa, brata: bardzo go prosiłem, aby przyszedł do was z braćmi; lecz wcale nie było woli, aby teraz przyszedł; przyjdzie zaś, gdy będzie miał sposobność.",
+      "sourceRefs": [
+        "orig.1CO.16.12"
+      ]
+    },
+    {
+      "id": "1CO.16.13",
+      "number": 13,
+      "text": "Czuwajcie, stójcie w wierze, bądźcie mężni, umacniajcie się.",
+      "sourceRefs": [
+        "orig.1CO.16.13"
+      ]
+    },
+    {
+      "id": "1CO.16.14",
+      "number": 14,
+      "text": "Wszystko wasze niech się dzieje w miłości.",
+      "sourceRefs": [
+        "orig.1CO.16.14"
+      ]
+    },
+    {
+      "id": "1CO.16.15",
+      "number": 15,
+      "text": "Proszę was zaś, bracia: znacie dom Stefana, że jest pierwociną Achai i że oddali się służbie świętym;",
+      "sourceRefs": [
+        "orig.1CO.16.15"
+      ]
+    },
+    {
+      "id": "1CO.16.16",
+      "number": 16,
+      "text": "abyście i wy poddawali się takim i każdemu współpracującemu i trudzącemu się.",
+      "sourceRefs": [
+        "orig.1CO.16.16"
+      ]
+    },
+    {
+      "id": "1CO.16.17",
+      "number": 17,
+      "text": "Raduję się zaś z przybycia Stefana, Fortunata i Achaika, bo oni uzupełnili wasz brak;",
+      "sourceRefs": [
+        "orig.1CO.16.17"
+      ]
+    },
+    {
+      "id": "1CO.16.18",
+      "number": 18,
+      "text": "odświeżyli bowiem mojego ducha i waszego. Uznawajcie więc takich.",
+      "sourceRefs": [
+        "orig.1CO.16.18"
+      ]
+    },
+    {
+      "id": "1CO.16.19",
+      "number": 19,
+      "text": "Pozdrawiają was zgromadzenia Azji. Pozdrawiają was bardzo w Panu Akwila i Pryska wraz ze zgromadzeniem w ich domu.",
+      "sourceRefs": [
+        "orig.1CO.16.19"
+      ]
+    },
+    {
+      "id": "1CO.16.20",
+      "number": 20,
+      "text": "Pozdrawiają was wszyscy bracia. Pozdrówcie się nawzajem pocałunkiem świętym.",
+      "sourceRefs": [
+        "orig.1CO.16.20"
+      ]
+    },
+    {
+      "id": "1CO.16.21",
+      "number": 21,
+      "text": "Pozdrowienie moją ręką, Pawła.",
+      "sourceRefs": [
+        "orig.1CO.16.21"
+      ]
+    },
+    {
+      "id": "1CO.16.22",
+      "number": 22,
+      "text": "Jeżeli ktoś nie miłuje Pana, niech będzie przeklęty. Marana tha.",
+      "sourceRefs": [
+        "orig.1CO.16.22"
+      ]
+    },
+    {
+      "id": "1CO.16.23",
+      "number": 23,
+      "text": "Łaska Pana Jezusa z wami.",
+      "sourceRefs": [
+        "orig.1CO.16.23"
+      ]
+    },
+    {
+      "id": "1CO.16.24",
+      "number": 24,
+      "text": "Moja miłość z wami wszystkimi w Mesjaszu Jezusie.",
+      "sourceRefs": [
+        "orig.1CO.16.24"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.1CO.16.1",
+      "verseNumber": 1,
+      "text": "Περὶ δὲ τῆς λογείας τῆς εἰς τοὺς ἁγίους, ὥσπερ διέταξα ταῖς ἐκκλησίαις τῆς Γαλατίας, οὕτως καὶ ὑμεῖς ποιήσατε. Peri de tēs logeias tēs eis toys agioys, ōsper dietaxa tais ekklēsiais tēs Galatias, oytōs kai ymeis poiēsate. Lematy: περί, δέ, ὁ, λογεία, εἰς, ἅγιος, ὥσπερ, διατάσσω, ἐκκλησία, Γαλατία, οὕτω(ς), καί, σύ, ποιέω."
+    },
+    {
+      "id": "orig.1CO.16.2",
+      "verseNumber": 2,
+      "text": "κατὰ μίαν ⸀σαββάτου ἕκαστος ὑμῶν παρ’ ἑαυτῷ τιθέτω θησαυρίζων ὅ τι ⸀ἐὰν εὐοδῶται, ἵνα μὴ ὅταν ἔλθω τότε λογεῖαι γίνωνται. kata mian sabbatoy ekastos ymōn par’ eaytō tithetō thēsayrizōn o ti ean eyodōtai, ina mē otan elthō tote logeiai ginōntai. Lematy: κατά, εἷς, σάββατον, ἕκαστος, σύ, παρά, ἑαυτοῦ, τίθημι, θησαυρίζω, ὅς, τις, ἐάν, εὐοδόομαι, ἵνα, μή, ὅταν, ἔρχομαι, τότε, λογεία, γίνομαι."
+    },
+    {
+      "id": "orig.1CO.16.3",
+      "verseNumber": 3,
+      "text": "ὅταν δὲ παραγένωμαι, οὓς ⸀ἐὰν δοκιμάσητε δι’ ἐπιστολῶν, τούτους πέμψω ἀπενεγκεῖν τὴν χάριν ὑμῶν εἰς Ἰερουσαλήμ· otan de paragenōmai, oys ean dokimasēte di’ epistolōn, toytoys pempsō apenenkein tēn charin ymōn eis Ieroysalēm· Lematy: ὅταν, δέ, παραγίνομαι, ὅς, ἐάν, δοκιμάζω, διά, ἐπιστολή, οὗτος, πέμπω, ἀποφέρω, ὁ, χάρις, σύ, εἰς, Ἰερουσαλήμ."
+    },
+    {
+      "id": "orig.1CO.16.4",
+      "verseNumber": 4,
+      "text": "ἐὰν δὲ ⸂ἄξιον ᾖ⸃ τοῦ κἀμὲ πορεύεσθαι, σὺν ἐμοὶ πορεύσονται. ean de axion ē toy kame poreyesthai, syn emoi poreysontai. Lematy: ἐάν, δέ, ἄξιος, εἰμί, ὁ, κἀγώ, πορεύομαι, σύν, ἐγώ."
+    },
+    {
+      "id": "orig.1CO.16.5",
+      "verseNumber": 5,
+      "text": "Ἐλεύσομαι δὲ πρὸς ὑμᾶς ὅταν Μακεδονίαν διέλθω, Μακεδονίαν γὰρ διέρχομαι, Eleysomai de pros ymas otan Makedonian dielthō, Makedonian gar dierchomai, Lematy: ἔρχομαι, δέ, πρός, σύ, ὅταν, Μακεδονία, διέρχομαι, γάρ."
+    },
+    {
+      "id": "orig.1CO.16.6",
+      "verseNumber": 6,
+      "text": "πρὸς ὑμᾶς δὲ τυχὸν ⸀παραμενῶ ἢ ⸀καὶ παραχειμάσω, ἵνα ὑμεῖς με προπέμψητε οὗ ἐὰν πορεύωμαι. pros ymas de tychon paramenō ē kai paracheimasō, ina ymeis me propempsēte oy ean poreyōmai. Lematy: πρός, σύ, δέ, τυγχάνω, παραμένω, ἤ, καί, παραχειμάζω, ἵνα, ἐγώ, προπέμπω, οὗ, ἐάν, πορεύομαι."
+    },
+    {
+      "id": "orig.1CO.16.7",
+      "verseNumber": 7,
+      "text": "οὐ θέλω γὰρ ὑμᾶς ἄρτι ἐν παρόδῳ ἰδεῖν, ἐλπίζω ⸀γὰρ χρόνον τινὰ ἐπιμεῖναι πρὸς ὑμᾶς, ἐὰν ὁ κύριος ⸀ἐπιτρέψῃ. oy thelō gar ymas arti en parodō idein, elpizō gar chronon tina epimeinai pros ymas, ean o kyrios epitrepsē. Lematy: οὐ, θέλω, γάρ, σύ, ἄρτι, ἐν, πάροδος, ὁράω, ἐλπίζω, χρόνος, τις, ἐπιμένω, πρός, ἐάν, ὁ, κύριος, ἐπιτρέπω."
+    },
+    {
+      "id": "orig.1CO.16.8",
+      "verseNumber": 8,
+      "text": "⸀ἐπιμενῶ δὲ ἐν Ἐφέσῳ ἕως τῆς πεντηκοστῆς· epimenō de en Ephesō eōs tēs pentēkostēs· Lematy: ἐπιμένω, δέ, ἐν, Ἔφεσος, ἕως, ὁ, πεντηκοστή."
+    },
+    {
+      "id": "orig.1CO.16.9",
+      "verseNumber": 9,
+      "text": "θύρα γάρ μοι ἀνέῳγεν μεγάλη καὶ ἐνεργής, καὶ ἀντικείμενοι πολλοί. thyra gar moi aneōgen megalē kai energēs, kai antikeimenoi polloi. Lematy: θύρα, γάρ, ἐγώ, ἀνοίγω, μέγας, καί, ἐνεργής, ἀντίκειμαι, πολύς."
+    },
+    {
+      "id": "orig.1CO.16.10",
+      "verseNumber": 10,
+      "text": "Ἐὰν δὲ ἔλθῃ Τιμόθεος, βλέπετε ἵνα ἀφόβως γένηται πρὸς ὑμᾶς, τὸ γὰρ ἔργον κυρίου ἐργάζεται ὡς ⸀κἀγώ· Ean de elthē Timotheos, blepete ina aphobōs genētai pros ymas, to gar ergon kyrioy ergazetai ōs kagō· Lematy: ἐάν, δέ, ἔρχομαι, Τιμόθεος, βλέπω, ἵνα, ἀφόβως, γίνομαι, πρός, σύ, ὁ, γάρ, ἔργον, κύριος, ἐργάζομαι, ὡς, κἀγώ."
+    },
+    {
+      "id": "orig.1CO.16.11",
+      "verseNumber": 11,
+      "text": "μή τις οὖν αὐτὸν ἐξουθενήσῃ. προπέμψατε δὲ αὐτὸν ἐν εἰρήνῃ, ἵνα ἔλθῃ πρός ⸀με, ἐκδέχομαι γὰρ αὐτὸν μετὰ τῶν ἀδελφῶν. mē tis oyn ayton exoythenēsē. propempsate de ayton en eirēnē, ina elthē pros me, ekdechomai gar ayton meta tōn adelphōn. Lematy: μή, τις, οὖν, αὐτός, ἐξουθενέω, προπέμπω, δέ, ἐν, εἰρήνη, ἵνα, ἔρχομαι, πρός, ἐγώ, ἐκδέχομαι, γάρ, μετά, ὁ, ἀδελφός."
+    },
+    {
+      "id": "orig.1CO.16.12",
+      "verseNumber": 12,
+      "text": "Περὶ δὲ Ἀπολλῶ τοῦ ἀδελφοῦ, πολλὰ παρεκάλεσα αὐτὸν ἵνα ἔλθῃ πρὸς ὑμᾶς μετὰ τῶν ἀδελφῶν· καὶ πάντως οὐκ ἦν θέλημα ἵνα νῦν ἔλθῃ, ἐλεύσεται δὲ ὅταν εὐκαιρήσῃ. Peri de Apollō toy adelphoy, polla parekalesa ayton ina elthē pros ymas meta tōn adelphōn· kai pantōs oyk ēn thelēma ina nyn elthē, eleysetai de otan eykairēsē. Lematy: περί, δέ, Ἀπολλῶς, ὁ, ἀδελφός, πολύς, παρακαλέω, αὐτός, ἵνα, ἔρχομαι, πρός, σύ, μετά, καί, πάντως, οὐ, εἰμί, θέλημα, νῦν, ὅταν, εὐκαιρέω."
+    },
+    {
+      "id": "orig.1CO.16.13",
+      "verseNumber": 13,
+      "text": "Γρηγορεῖτε, στήκετε ἐν τῇ πίστει, ἀνδρίζεσθε, κραταιοῦσθε. Grēgoreite, stēkete en tē pistei, andrizesthe, krataioysthe. Lematy: γρηγορέω, στήκω, ἐν, ὁ, πίστις, ἀνδρίζομαι, κραταιόομαι."
+    },
+    {
+      "id": "orig.1CO.16.14",
+      "verseNumber": 14,
+      "text": "πάντα ὑμῶν ἐν ἀγάπῃ γινέσθω. panta ymōn en agapē ginesthō. Lematy: πᾶς, σύ, ἐν, ἀγάπη, γίνομαι."
+    },
+    {
+      "id": "orig.1CO.16.15",
+      "verseNumber": 15,
+      "text": "Παρακαλῶ δὲ ὑμᾶς, ἀδελφοί· οἴδατε τὴν οἰκίαν Στεφανᾶ, ὅτι ἐστὶν ἀπαρχὴ τῆς Ἀχαΐας καὶ εἰς διακονίαν τοῖς ἁγίοις ἔταξαν ἑαυτούς· Parakalō de ymas, adelphoi· oidate tēn oikian Stephana, oti estin aparchē tēs Achaias kai eis diakonian tois agiois etaxan eaytoys· Lematy: παρακαλέω, δέ, σύ, ἀδελφός, οἶδα, ὁ, οἰκία, Στεφανᾶς, ὅτι, εἰμί, ἀπαρχή, Ἀχαΐα, καί, εἰς, διακονία, ἅγιος, τάσσω, ἑαυτοῦ."
+    },
+    {
+      "id": "orig.1CO.16.16",
+      "verseNumber": 16,
+      "text": "ἵνα καὶ ὑμεῖς ὑποτάσσησθε τοῖς τοιούτοις καὶ παντὶ τῷ συνεργοῦντι καὶ κοπιῶντι. ina kai ymeis ypotassēsthe tois toioytois kai panti tō synergoynti kai kopiōnti. Lematy: ἵνα, καί, σύ, ὑποτάσσω, ὁ, τοιοῦτος, πᾶς, συνεργέω, κοπιάω."
+    },
+    {
+      "id": "orig.1CO.16.17",
+      "verseNumber": 17,
+      "text": "χαίρω δὲ ἐπὶ τῇ παρουσίᾳ Στεφανᾶ καὶ Φορτουνάτου καὶ Ἀχαϊκοῦ, ὅτι τὸ ⸀ὑμέτερον ὑστέρημα οὗτοι ἀνεπλήρωσαν, chairō de epi tē paroysia Stephana kai Phortoynatoy kai Achaikoy, oti to ymeteron ysterēma oytoi aneplērōsan, Lematy: χαίρω, δέ, ἐπί, ὁ, παρουσία, Στεφανᾶς, καί, Φορτουνᾶτος, Ἀχαϊκός, ὅτι, ὑμέτερος, ὑστέρημα, οὗτος, ἀναπληρόω."
+    },
+    {
+      "id": "orig.1CO.16.18",
+      "verseNumber": 18,
+      "text": "ἀνέπαυσαν γὰρ τὸ ἐμὸν πνεῦμα καὶ τὸ ὑμῶν. ἐπιγινώσκετε οὖν τοὺς τοιούτους. anepaysan gar to emon pneyma kai to ymōn. epiginōskete oyn toys toioytoys. Lematy: ἀναπαύω, γάρ, ὁ, ἐμός, πνεῦμα, καί, σύ, ἐπιγινώσκω, οὖν, τοιοῦτος."
+    },
+    {
+      "id": "orig.1CO.16.19",
+      "verseNumber": 19,
+      "text": "Ἀσπάζονται ὑμᾶς αἱ ἐκκλησίαι τῆς Ἀσίας. ⸀ἀσπάζεται ὑμᾶς ἐν κυρίῳ πολλὰ Ἀκύλας καὶ ⸀Πρίσκα σὺν τῇ κατ’ οἶκον αὐτῶν ἐκκλησίᾳ. Aspazontai ymas ai ekklēsiai tēs Asias. aspazetai ymas en kyriō polla Akylas kai Priska syn tē kat’ oikon aytōn ekklēsia. Lematy: ἀσπάζομαι, σύ, ὁ, ἐκκλησία, Ἀσία, ἐν, κύριος, πολύς, Ἀκύλας, καί, Πρίσκα, σύν, κατά, οἶκος, αὐτός."
+    },
+    {
+      "id": "orig.1CO.16.20",
+      "verseNumber": 20,
+      "text": "ἀσπάζονται ὑμᾶς οἱ ἀδελφοὶ πάντες. ἀσπάσασθε ἀλλήλους ἐν φιλήματι ἁγίῳ. aspazontai ymas oi adelphoi pantes. aspasasthe allēloys en philēmati agiō. Lematy: ἀσπάζομαι, σύ, ὁ, ἀδελφός, πᾶς, ἀλλήλων, ἐν, φίλημα, ἅγιος."
+    },
+    {
+      "id": "orig.1CO.16.21",
+      "verseNumber": 21,
+      "text": "Ὁ ἀσπασμὸς τῇ ἐμῇ χειρὶ Παύλου. O aspasmos tē emē cheiri Payloy. Lematy: ὁ, ἀσπασμός, ἐμός, χείρ, Παῦλος."
+    },
+    {
+      "id": "orig.1CO.16.22",
+      "verseNumber": 22,
+      "text": "εἴ τις οὐ φιλεῖ τὸν ⸀κύριον, ἤτω ἀνάθεμα. ⸂Μαράνα θά⸃. ei tis oy philei ton kyrion, ētō anathema. Marana tha. Lematy: εἰ, τις, οὐ, φιλέω, ὁ, κύριος, εἰμί, ἀνάθεμα, μαράνα, θά."
+    },
+    {
+      "id": "orig.1CO.16.23",
+      "verseNumber": 23,
+      "text": "ἡ χάρις τοῦ κυρίου ⸀Ἰησοῦ μεθ’ ὑμῶν. ē charis toy kyrioy Iēsoy meth’ ymōn. Lematy: ὁ, χάρις, κύριος, Ἰησοῦς, μετά, σύ."
+    },
+    {
+      "id": "orig.1CO.16.24",
+      "verseNumber": 24,
+      "text": "ἡ ἀγάπη μου μετὰ πάντων ὑμῶν ἐν Χριστῷ ⸀Ἰησοῦ. ē agapē moy meta pantōn ymōn en Christō Iēsoy. Lematy: ὁ, ἀγάπη, ἐγώ, μετά, πᾶς, σύ, ἐν, Χριστός, Ἰησοῦς."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.1CO.16.1",
+      "title": "Warstwa Głębia",
+      "text": "Łuk rozdziału: zbiórka dla świętych jak w Galacji → odkładanie każdego pierwszego dnia tygodnia → posłańcy z listami do Jerozolimy → Macedonia, przezimowanie, wyprawienie → Efez aż do Pięćdziesiątnicy, wielkie drzwi i wielu przeciwników → Tymoteusz bez lęku, wyprawiony w pokoju → Apollos przyjdzie, gdy będzie miał sposobność → czujność, wiara, męstwo, miłość → dom Stefana, pierwocina Achai → Stefan, Fortunat i Achaik odświeżyli ducha → pozdrowienia Azji, Akwili i Pryski → pocałunek święty → ręka Pawła → Marana tha → łaska i miłość w Mesjaszu Jezusie. κατὰ μίαν σαββάτου oddano „każdego pierwszego dnia tygodnia” (dosłownie: pierwszego po szabacie); karta YELLOW — tydzień biblijny niedziela–szabat zachowany w sensie. λογεία jako „zbiórka”, χάρις w wersecie trzecim jako „dar łaski”, aby nie mylić z błogosławieństwem końcowym. Μαράνα θά zachowano w transkrypcji, bez tłumaczenia w Przekładzie; objaśnienie należy do Głębi i decyzji Prezesa. Karty decyzji κατὰ μίαν σαββάτου (werset drugi). A) „każdego pierwszego dnia tygodnia” (rekomenduję; jasne i zgodne z tygodniem niedziela–szabat) czy B) „każdego pierwszego dnia po szabacie” (dosłowniej, dłuższe)? Status: YELLOW. ἡ χάρις ὑμῶν (werset trzeci). A) „wasz dar łaski” (rekomenduję; χάρις jako dar) czy B) „waszą ofiarę” (tradycyjnie, lecz dopisuje kultowy odcień)? Status: YELLOW. Μαράνα θά (werset dwudziesty drugi). A) transkrypcja „Marana tha” bez tłumaczenia w Przekładzie (rekomenduję; jak zachowano w grece) czy B) „Marana tha — przyjdź, Panie!” z objaśnieniem w tekście? Status: YELLOW. φίλημα ἅγιον (werset dwudziesty). A) „pocałunek święty” (rekomenduję; dosłownie) czy B) „święte pozdrowienie” (łagodzi formę, gubi obraz)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli SBLGNT/MorphGNT, lokalny plik źródłowy 67-1Co-morphgnt.txt — wersety tego rozdziału odczytane bezpośrednio wraz z lematami i morfologią; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety greckie: dwadzieścia cztery; wersety Przekładu: dwadzieścia cztery; wystąpienia μακάριος: zero; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.1CO.16.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Koniec listu jest bardzo praktyczny: odkładaj regularnie, przyjmij Tymoteusza bez lęku, uznawaj trudzących się. Pytania: Czy moja hojność jest zaplanowana, czy przypadkowa? Czy wszystko moje dzieje się w miłości? Gest na dziś: odłóż coś dla potrzebującego i podziękuj komuś, kto odświeża ducha wspólnoty. Modlitwa: Panie Jezu, Twoja łaska niech będzie z nami, a moja miłość niech rośnie w Tobie. Marana tha. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

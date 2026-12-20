@@ -1,0 +1,625 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "LUK",
+  "slug": "lukasza",
+  "bookName": "Ewangelia Łukasza",
+  "shortRef": "Łk 4",
+  "chapter": 4,
+  "chapterTitle": "Ewangelia Łukasza — Rozdział 4",
+  "expectedVerseCount": 44,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "sblgnt",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/lukasza/4/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Kuszenie, Nazaret i Kafarnaum",
+      "startVerse": 1,
+      "endVerse": 44
+    }
+  ],
+  "verses": [
+    {
+      "id": "LUK.4.1",
+      "number": 1,
+      "text": "Jezus, pełny Ducha Świętego, wrócił znad Jordanu i był prowadzony w Duchu na pustkowiu",
+      "sourceRefs": [
+        "orig.LUK.4.1"
+      ]
+    },
+    {
+      "id": "LUK.4.2",
+      "number": 2,
+      "text": "przez czterdzieści dni, kuszony przez diabła. Nic nie jadł w owe dni, a gdy się skończyły, zgłodniał.",
+      "sourceRefs": [
+        "orig.LUK.4.2"
+      ]
+    },
+    {
+      "id": "LUK.4.3",
+      "number": 3,
+      "text": "Diabeł powiedział do Niego: Jeśli jesteś Synem Boga, powiedz temu kamieniowi, aby stał się chlebem.",
+      "sourceRefs": [
+        "orig.LUK.4.3"
+      ]
+    },
+    {
+      "id": "LUK.4.4",
+      "number": 4,
+      "text": "Jezus odpowiedział do niego: Napisano, że nie samym chlebem człowiek żyć będzie.",
+      "sourceRefs": [
+        "orig.LUK.4.4"
+      ]
+    },
+    {
+      "id": "LUK.4.5",
+      "number": 5,
+      "text": "I wyprowadziwszy Go, pokazał Mu w jednej chwili wszystkie królestwa zamieszkanego świata;",
+      "sourceRefs": [
+        "orig.LUK.4.5"
+      ]
+    },
+    {
+      "id": "LUK.4.6",
+      "number": 6,
+      "text": "i diabeł powiedział do Niego: Tobie dam całą tę władzę i ich chwałę, bo mnie została przekazana i daję ją, komu chcę;",
+      "sourceRefs": [
+        "orig.LUK.4.6"
+      ]
+    },
+    {
+      "id": "LUK.4.7",
+      "number": 7,
+      "text": "jeśli więc oddasz mi pokłon, cała będzie Twoja.",
+      "sourceRefs": [
+        "orig.LUK.4.7"
+      ]
+    },
+    {
+      "id": "LUK.4.8",
+      "number": 8,
+      "text": "Jezus, odpowiadając, powiedział do niego: Napisano: Panu, swojemu Bogu, będziesz oddawał pokłon i Jemu samemu będziesz służył.",
+      "sourceRefs": [
+        "orig.LUK.4.8"
+      ]
+    },
+    {
+      "id": "LUK.4.9",
+      "number": 9,
+      "text": "Zaprowadził Go też do Jerozolimy, postawił na szczycie świątyni i powiedział do Niego: Jeśli jesteś Synem Boga, rzuć się stąd w dół;",
+      "sourceRefs": [
+        "orig.LUK.4.9"
+      ]
+    },
+    {
+      "id": "LUK.4.10",
+      "number": 10,
+      "text": "napisano bowiem, że swoim aniołom rozkaże o Tobie, aby Cię strzegli,",
+      "sourceRefs": [
+        "orig.LUK.4.10"
+      ]
+    },
+    {
+      "id": "LUK.4.11",
+      "number": 11,
+      "text": "i że na rękach będą Cię nosić, abyś nie uraził nogi o kamień.",
+      "sourceRefs": [
+        "orig.LUK.4.11"
+      ]
+    },
+    {
+      "id": "LUK.4.12",
+      "number": 12,
+      "text": "Jezus, odpowiadając, powiedział do niego: Powiedziano: Nie będziesz wystawiał na próbę Pana, swojego Boga.",
+      "sourceRefs": [
+        "orig.LUK.4.12"
+      ]
+    },
+    {
+      "id": "LUK.4.13",
+      "number": 13,
+      "text": "Diabeł, dokończywszy wszelkiego kuszenia, odstąpił od Niego do czasu.",
+      "sourceRefs": [
+        "orig.LUK.4.13"
+      ]
+    },
+    {
+      "id": "LUK.4.14",
+      "number": 14,
+      "text": "Jezus wrócił w mocy Ducha do Galilei, a wieść o Nim rozeszła się po całej okolicy.",
+      "sourceRefs": [
+        "orig.LUK.4.14"
+      ]
+    },
+    {
+      "id": "LUK.4.15",
+      "number": 15,
+      "text": "On zaś nauczał w ich synagogach, wielbiony przez wszystkich.",
+      "sourceRefs": [
+        "orig.LUK.4.15"
+      ]
+    },
+    {
+      "id": "LUK.4.16",
+      "number": 16,
+      "text": "I przyszedł do Nazaretu, gdzie się wychował, i wszedł według swojego zwyczaju w dzień szabatu do synagogi, i wstał, aby czytać.",
+      "sourceRefs": [
+        "orig.LUK.4.16"
+      ]
+    },
+    {
+      "id": "LUK.4.17",
+      "number": 17,
+      "text": "Podano Mu księgę proroka Izajasza, a rozwinąwszy księgę, znalazł miejsce, gdzie było napisane:",
+      "sourceRefs": [
+        "orig.LUK.4.17"
+      ]
+    },
+    {
+      "id": "LUK.4.18",
+      "number": 18,
+      "text": "Duch Pana nade Mną, bo namaścił Mnie, abym zwiastował dobrą nowinę ubogim; posłał Mnie, abym głosił jeńcom wyzwolenie i ślepym przejrzenie, abym wypuścił uciśnionych na wolność,",
+      "sourceRefs": [
+        "orig.LUK.4.18"
+      ]
+    },
+    {
+      "id": "LUK.4.19",
+      "number": 19,
+      "text": "abym głosił rok łaski Pana.",
+      "sourceRefs": [
+        "orig.LUK.4.19"
+      ]
+    },
+    {
+      "id": "LUK.4.20",
+      "number": 20,
+      "text": "Zwinąwszy księgę, oddał ją słudze i usiadł; a oczy wszystkich w synagodze były w Niego wpatrzone.",
+      "sourceRefs": [
+        "orig.LUK.4.20"
+      ]
+    },
+    {
+      "id": "LUK.4.21",
+      "number": 21,
+      "text": "Zaczął zaś mówić do nich: Dziś wypełniło się to Pismo w waszych uszach.",
+      "sourceRefs": [
+        "orig.LUK.4.21"
+      ]
+    },
+    {
+      "id": "LUK.4.22",
+      "number": 22,
+      "text": "Wszyscy przyświadczali Mu i dziwili się słowom łaski wychodzącym z Jego ust, i mówili: Czy to nie syn Józefa?",
+      "sourceRefs": [
+        "orig.LUK.4.22"
+      ]
+    },
+    {
+      "id": "LUK.4.23",
+      "number": 23,
+      "text": "On powiedział do nich: Zapewne powiecie mi to przysłowie: Lekarzu, ulecz siebie samego; to, co słyszeliśmy, że stało się w Kafarnaum, uczyń i tu, w swojej ojczyźnie.",
+      "sourceRefs": [
+        "orig.LUK.4.23"
+      ]
+    },
+    {
+      "id": "LUK.4.24",
+      "number": 24,
+      "text": "Powiedział zaś: Zaprawdę mówię wam, że żaden prorok nie jest przyjmowany w swojej ojczyźnie.",
+      "sourceRefs": [
+        "orig.LUK.4.24"
+      ]
+    },
+    {
+      "id": "LUK.4.25",
+      "number": 25,
+      "text": "Prawdziwie mówię wam: wiele wdów było w Izraelu za dni Eliasza, gdy niebo było zamknięte przez trzy lata i sześć miesięcy, tak że wielki głód był na całej ziemi,",
+      "sourceRefs": [
+        "orig.LUK.4.25"
+      ]
+    },
+    {
+      "id": "LUK.4.26",
+      "number": 26,
+      "text": "a do żadnej z nich Eliasz nie został posłany, tylko do Sarepty sydońskiej, do kobiety wdowy.",
+      "sourceRefs": [
+        "orig.LUK.4.26"
+      ]
+    },
+    {
+      "id": "LUK.4.27",
+      "number": 27,
+      "text": "I wielu trędowatych było w Izraelu za proroka Elizeusza, a żaden z nich nie został oczyszczony, tylko Naaman Syryjczyk.",
+      "sourceRefs": [
+        "orig.LUK.4.27"
+      ]
+    },
+    {
+      "id": "LUK.4.28",
+      "number": 28,
+      "text": "Wszyscy w synagodze, słysząc to, napełnili się gniewem,",
+      "sourceRefs": [
+        "orig.LUK.4.28"
+      ]
+    },
+    {
+      "id": "LUK.4.29",
+      "number": 29,
+      "text": "i wstawszy, wyrzucili Go poza miasto i zaprowadzili Go aż na krawędź góry, na której ich miasto było zbudowane, aby Go strącić;",
+      "sourceRefs": [
+        "orig.LUK.4.29"
+      ]
+    },
+    {
+      "id": "LUK.4.30",
+      "number": 30,
+      "text": "On zaś, przeszedłszy pośród nich, odchodził.",
+      "sourceRefs": [
+        "orig.LUK.4.30"
+      ]
+    },
+    {
+      "id": "LUK.4.31",
+      "number": 31,
+      "text": "I zszedł do Kafarnaum, miasta w Galilei, i nauczał ich w szabaty;",
+      "sourceRefs": [
+        "orig.LUK.4.31"
+      ]
+    },
+    {
+      "id": "LUK.4.32",
+      "number": 32,
+      "text": "i zdumiewali się Jego nauką, bo Jego słowo było z władzą.",
+      "sourceRefs": [
+        "orig.LUK.4.32"
+      ]
+    },
+    {
+      "id": "LUK.4.33",
+      "number": 33,
+      "text": "W synagodze był człowiek mający ducha nieczystego demona i zawołał wielkim głosem:",
+      "sourceRefs": [
+        "orig.LUK.4.33"
+      ]
+    },
+    {
+      "id": "LUK.4.34",
+      "number": 34,
+      "text": "Ach, co nam i Tobie, Jezusie Nazarejczyku? Przyszedłeś nas zgubić? Wiem, kim jesteś: Święty Boga.",
+      "sourceRefs": [
+        "orig.LUK.4.34"
+      ]
+    },
+    {
+      "id": "LUK.4.35",
+      "number": 35,
+      "text": "Jezus zgromił go, mówiąc: Zamilcz i wyjdź z niego. A demon, rzuciwszy go na środek, wyszedł z niego, nie wyrządziwszy mu szkody.",
+      "sourceRefs": [
+        "orig.LUK.4.35"
+      ]
+    },
+    {
+      "id": "LUK.4.36",
+      "number": 36,
+      "text": "Zdumienie ogarnęło wszystkich i mówili między sobą: Cóż to za słowo, że z władzą i mocą rozkazuje nieczystym duchom, a one wychodzą?",
+      "sourceRefs": [
+        "orig.LUK.4.36"
+      ]
+    },
+    {
+      "id": "LUK.4.37",
+      "number": 37,
+      "text": "I rozchodziła się o Nim wieść po każdym miejscu okolicy.",
+      "sourceRefs": [
+        "orig.LUK.4.37"
+      ]
+    },
+    {
+      "id": "LUK.4.38",
+      "number": 38,
+      "text": "Wstawszy z synagogi, wszedł do domu Szymona. Teściowa Szymona była trapiona wielką gorączką i prosili Go o nią.",
+      "sourceRefs": [
+        "orig.LUK.4.38"
+      ]
+    },
+    {
+      "id": "LUK.4.39",
+      "number": 39,
+      "text": "Stanąwszy nad nią, zgromił gorączkę i opuściła ją; natychmiast zaś wstawszy, służyła im.",
+      "sourceRefs": [
+        "orig.LUK.4.39"
+      ]
+    },
+    {
+      "id": "LUK.4.40",
+      "number": 40,
+      "text": "Gdy słońce zachodziło, wszyscy, którzy mieli chorych na różne choroby, przyprowadzili ich do Niego; On zaś, kładąc ręce na każdego z nich, uzdrawiał ich.",
+      "sourceRefs": [
+        "orig.LUK.4.40"
+      ]
+    },
+    {
+      "id": "LUK.4.41",
+      "number": 41,
+      "text": "Wychodziły też demony z wielu, krzycząc i mówiąc: Ty jesteś Synem Boga. A On, gromiąc, nie pozwalał im mówić, bo wiedziały, że On jest Mesjaszem.",
+      "sourceRefs": [
+        "orig.LUK.4.41"
+      ]
+    },
+    {
+      "id": "LUK.4.42",
+      "number": 42,
+      "text": "Gdy nastał dzień, wyszedłszy, udał się na miejsce pustynne; tłumy zaś szukały Go, przyszły aż do Niego i zatrzymywały Go, aby od nich nie odchodził.",
+      "sourceRefs": [
+        "orig.LUK.4.42"
+      ]
+    },
+    {
+      "id": "LUK.4.43",
+      "number": 43,
+      "text": "On zaś powiedział do nich: Także innym miastom muszę zwiastować dobrą nowinę o królestwie Boga, bo po to zostałem posłany.",
+      "sourceRefs": [
+        "orig.LUK.4.43"
+      ]
+    },
+    {
+      "id": "LUK.4.44",
+      "number": 44,
+      "text": "I głosił w synagogach Judei.",
+      "sourceRefs": [
+        "orig.LUK.4.44"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.LUK.4.1",
+      "verseNumber": 1,
+      "text": "Ἰησοῦς δὲ ⸂πλήρης πνεύματος ἁγίου⸃ ὑπέστρεψεν ἀπὸ τοῦ Ἰορδάνου, καὶ ἤγετο ἐν τῷ πνεύματι ⸂ἐν τῇ ἐρήμῳ⸃ Iēsoys de plērēs pneymatos agioy ypestrepsen apo toy Iordanoy, kai ēgeto en tō pneymati en tē erēmō Lematy: Ἰησοῦς, δέ, πλήρης, πνεῦμα, ἅγιος, ὑποστρέφω, ἀπό, ὁ, Ἰορδάνης, καί, ἄγω, ἐν, ἔρημος."
+    },
+    {
+      "id": "orig.LUK.4.2",
+      "verseNumber": 2,
+      "text": "ἡμέρας τεσσεράκοντα πειραζόμενος ὑπὸ τοῦ διαβόλου. καὶ οὐκ ἔφαγεν οὐδὲν ἐν ταῖς ἡμέραις ἐκείναις, καὶ συντελεσθεισῶν ⸀αὐτῶν ἐπείνασεν. ēmeras tesserakonta peirazomenos ypo toy diaboloy. kai oyk ephagen oyden en tais ēmerais ekeinais, kai syntelestheisōn aytōn epeinasen. Lematy: ἡμέρα, τεσσεράκοντα, πειράζω, ὑπό, ὁ, διάβολος, καί, οὐ, ἐσθίω, οὐδείς, ἐν, ἐκεῖνος, συντελέω, αὐτός, πεινάω."
+    },
+    {
+      "id": "orig.LUK.4.3",
+      "verseNumber": 3,
+      "text": "⸂εἶπεν δὲ⸃ αὐτῷ ὁ διάβολος· Εἰ υἱὸς εἶ τοῦ θεοῦ, εἰπὲ τῷ λίθῳ τούτῳ ἵνα γένηται ἄρτος. eipen de aytō o diabolos· Ei yios ei toy theoy, eipe tō lithō toytō ina genētai artos. Lematy: λέγω, δέ, αὐτός, ὁ, διάβολος, εἰ, υἱός, εἰμί, θεός, λίθος, οὗτος, ἵνα, γίνομαι, ἄρτος."
+    },
+    {
+      "id": "orig.LUK.4.4",
+      "verseNumber": 4,
+      "text": "καὶ ἀπεκρίθη ⸂πρὸς αὐτὸν ὁ Ἰησοῦς⸃· Γέγραπται ὅτι Οὐκ ἐπ’ ἄρτῳ μόνῳ ζήσεται ⸀ὁ ⸀ἄνθρωπος. kai apekrithē pros ayton o Iēsoys· Gegraptai oti Oyk ep’ artō monō zēsetai o anthrōpos. Lematy: καί, ἀποκρίνομαι, πρός, αὐτός, ὁ, Ἰησοῦς, γράφω, ὅτι, οὐ, ἐπί, ἄρτος, μόνος, ζάω, ἄνθρωπος."
+    },
+    {
+      "id": "orig.LUK.4.5",
+      "verseNumber": 5,
+      "text": "Καὶ ἀναγαγὼν ⸀αὐτὸν ἔδειξεν αὐτῷ πάσας τὰς βασιλείας τῆς οἰκουμένης ἐν στιγμῇ χρόνου· Kai anagagōn ayton edeixen aytō pasas tas basileias tēs oikoymenēs en stigmē chronoy· Lematy: καί, ἀνάγω, αὐτός, δείκνυμι, πᾶς, ὁ, βασιλεία, οἰκουμένη, ἐν, στιγμή, χρόνος."
+    },
+    {
+      "id": "orig.LUK.4.6",
+      "verseNumber": 6,
+      "text": "καὶ εἶπεν αὐτῷ ὁ διάβολος· Σοὶ δώσω τὴν ἐξουσίαν ταύτην ἅπασαν καὶ τὴν δόξαν αὐτῶν, ὅτι ἐμοὶ παραδέδοται καὶ ᾧ ⸀ἂν θέλω δίδωμι αὐτήν· kai eipen aytō o diabolos· Soi dōsō tēn exoysian taytēn apasan kai tēn doxan aytōn, oti emoi paradedotai kai ō an thelō didōmi aytēn· Lematy: καί, λέγω, αὐτός, ὁ, διάβολος, σύ, δίδωμι, ἐξουσία, οὗτος, ἅπας, δόξα, ὅτι, ἐγώ, παραδίδωμι, ὅς, ἄν, θέλω."
+    },
+    {
+      "id": "orig.LUK.4.7",
+      "verseNumber": 7,
+      "text": "σὺ οὖν ἐὰν προσκυνήσῃς ἐνώπιον ἐμοῦ, ἔσται σοῦ πᾶσα. sy oyn ean proskynēsēs enōpion emoy, estai soy pasa. Lematy: σύ, οὖν, ἐάν, προσκυνέω, ἐνώπιον, ἐγώ, εἰμί, πᾶς."
+    },
+    {
+      "id": "orig.LUK.4.8",
+      "verseNumber": 8,
+      "text": "καὶ ἀποκριθεὶς ⸂ὁ Ἰησοῦς εἶπεν αὐτῷ⸃· Γέγραπται· ⸂Κύριον τὸν θεόν σου προσκυνήσεις⸃ καὶ αὐτῷ μόνῳ λατρεύσεις. kai apokritheis o Iēsoys eipen aytō· Gegraptai· Kyrion ton theon soy proskynēseis kai aytō monō latreyseis. Lematy: καί, ἀποκρίνομαι, ὁ, Ἰησοῦς, λέγω, αὐτός, γράφω, κύριος, θεός, σύ, προσκυνέω, μόνος, λατρεύω."
+    },
+    {
+      "id": "orig.LUK.4.9",
+      "verseNumber": 9,
+      "text": "⸂Ἤγαγεν δὲ⸃ αὐτὸν εἰς Ἰερουσαλὴμ καὶ ⸀ἔστησεν ἐπὶ τὸ πτερύγιον τοῦ ἱεροῦ, καὶ εἶπεν αὐτῷ· Εἰ υἱὸς εἶ τοῦ θεοῦ, βάλε σεαυτὸν ἐντεῦθεν κάτω· Ēgagen de ayton eis Ieroysalēm kai estēsen epi to pterygion toy ieroy, kai eipen aytō· Ei yios ei toy theoy, bale seayton enteythen katō· Lematy: ἄγω, δέ, αὐτός, εἰς, Ἰερουσαλήμ, καί, ἵστημι, ἐπί, ὁ, πτερύγιον, ἱερός, λέγω, εἰ, υἱός, εἰμί, θεός, βάλλω, σεαυτοῦ, ἐντεῦθεν, κάτω."
+    },
+    {
+      "id": "orig.LUK.4.10",
+      "verseNumber": 10,
+      "text": "γέγραπται γὰρ ὅτι Τοῖς ἀγγέλοις αὐτοῦ ἐντελεῖται περὶ σοῦ τοῦ διαφυλάξαι σε, gegraptai gar oti Tois angelois aytoy enteleitai peri soy toy diaphylaxai se, Lematy: γράφω, γάρ, ὅτι, ὁ, ἄγγελος, αὐτός, ἐντέλλομαι, περί, σύ, διαφυλάσσω."
+    },
+    {
+      "id": "orig.LUK.4.11",
+      "verseNumber": 11,
+      "text": "καὶ ⸀ὅτι Ἐπὶ χειρῶν ἀροῦσίν σε μήποτε προσκόψῃς πρὸς λίθον τὸν πόδα σου. kai oti Epi cheirōn aroysin se mēpote proskopsēs pros lithon ton poda soy. Lematy: καί, ὅτι, ἐπί, χείρ, αἴρω, σύ, μήποτε, προσκόπτω, πρός, λίθος, ὁ, πούς."
+    },
+    {
+      "id": "orig.LUK.4.12",
+      "verseNumber": 12,
+      "text": "καὶ ἀποκριθεὶς εἶπεν αὐτῷ ὁ Ἰησοῦς ὅτι Εἴρηται· Οὐκ ἐκπειράσεις κύριον τὸν θεόν σου. kai apokritheis eipen aytō o Iēsoys oti Eirētai· Oyk ekpeiraseis kyrion ton theon soy. Lematy: καί, ἀποκρίνομαι, λέγω, αὐτός, ὁ, Ἰησοῦς, ὅτι, οὐ, ἐκπειράζω, κύριος, θεός, σύ."
+    },
+    {
+      "id": "orig.LUK.4.13",
+      "verseNumber": 13,
+      "text": "καὶ συντελέσας πάντα πειρασμὸν ὁ διάβολος ἀπέστη ἀπ’ αὐτοῦ ἄχρι καιροῦ. kai syntelesas panta peirasmon o diabolos apestē ap’ aytoy achri kairoy. Lematy: καί, συντελέω, πᾶς, πειρασμός, ὁ, διάβολος, ἀφίσταμαι, ἀπό, αὐτός, ἄχρι, καιρός."
+    },
+    {
+      "id": "orig.LUK.4.14",
+      "verseNumber": 14,
+      "text": "Καὶ ὑπέστρεψεν ὁ Ἰησοῦς ἐν τῇ δυνάμει τοῦ πνεύματος εἰς τὴν Γαλιλαίαν. καὶ φήμη ἐξῆλθεν καθ’ ὅλης τῆς περιχώρου περὶ αὐτοῦ. Kai ypestrepsen o Iēsoys en tē dynamei toy pneymatos eis tēn Galilaian. kai phēmē exēlthen kath’ olēs tēs perichōroy peri aytoy. Lematy: καί, ὑποστρέφω, ὁ, Ἰησοῦς, ἐν, δύναμις, πνεῦμα, εἰς, Γαλιλαία, φήμη, ἐξέρχομαι, κατά, ὅλος, περίχωρος, περί, αὐτός."
+    },
+    {
+      "id": "orig.LUK.4.15",
+      "verseNumber": 15,
+      "text": "καὶ αὐτὸς ἐδίδασκεν ἐν ταῖς συναγωγαῖς αὐτῶν, δοξαζόμενος ὑπὸ πάντων. kai aytos edidasken en tais synagōgais aytōn, doxazomenos ypo pantōn. Lematy: καί, αὐτός, διδάσκω, ἐν, ὁ, συναγωγή, δοξάζω, ὑπό, πᾶς."
+    },
+    {
+      "id": "orig.LUK.4.16",
+      "verseNumber": 16,
+      "text": "Καὶ ἦλθεν ⸀εἰς Ναζαρά, οὗ ἦν τεθραμμένος, καὶ εἰσῆλθεν κατὰ τὸ εἰωθὸς αὐτῷ ἐν τῇ ἡμέρᾳ τῶν σαββάτων εἰς τὴν συναγωγήν, καὶ ἀνέστη ἀναγνῶναι. Kai ēlthen eis Nazara, oy ēn tethrammenos, kai eisēlthen kata to eiōthos aytō en tē ēmera tōn sabbatōn eis tēn synagōgēn, kai anestē anagnōnai. Lematy: καί, ἔρχομαι, εἰς, Ναζαρά, οὗ, εἰμί, τρέφω, εἰσέρχομαι, κατά, ὁ, εἴωθα, αὐτός, ἐν, ἡμέρα, σάββατον, συναγωγή, ἀνίστημι, ἀναγινώσκω."
+    },
+    {
+      "id": "orig.LUK.4.17",
+      "verseNumber": 17,
+      "text": "καὶ ἐπεδόθη αὐτῷ βιβλίον ⸂τοῦ προφήτου Ἠσαΐου⸃ καὶ ⸀ἀναπτύξας τὸ βιβλίον εὗρεν τὸν τόπον οὗ ἦν γεγραμμένον· kai epedothē aytō biblion toy prophētoy Ēsaioy kai anaptyxas to biblion eyren ton topon oy ēn gegrammenon· Lematy: καί, ἐπιδίδωμι, αὐτός, βιβλίον, ὁ, προφήτης, Ἠσαΐας, ἀναπτύσσω, εὑρίσκω, τόπος, οὗ, εἰμί, γράφω."
+    },
+    {
+      "id": "orig.LUK.4.18",
+      "verseNumber": 18,
+      "text": "Πνεῦμα κυρίου ἐπ’ ἐμέ, οὗ εἵνεκεν ἔχρισέν με εὐαγγελίσασθαι πτωχοῖς, ἀπέσταλκέν ⸀με κηρύξαι αἰχμαλώτοις ἄφεσιν καὶ τυφλοῖς ἀνάβλεψιν, ἀποστεῖλαι τεθραυσμένους ἐν ἀφέσει, Pneyma kyrioy ep’ eme, oy eineken echrisen me eyangelisasthai ptōchois, apestalken me kēryxai aichmalōtois aphesin kai typhlois anablepsin, aposteilai tethraysmenoys en aphesei, Lematy: πνεῦμα, κύριος, ἐπί, ἐγώ, ὅς, εἵνεκεν, χρίω, εὐαγγελίζω, πτωχός, ἀποστέλλω, κηρύσσω, αἰχμάλωτος, ἄφεσις, καί, τυφλός, ἀνάβλεψις, θραύω, ἐν."
+    },
+    {
+      "id": "orig.LUK.4.19",
+      "verseNumber": 19,
+      "text": "κηρύξαι ἐνιαυτὸν κυρίου δεκτόν. kēryxai eniayton kyrioy dekton. Lematy: κηρύσσω, ἐνιαυτός, κύριος, δεκτός."
+    },
+    {
+      "id": "orig.LUK.4.20",
+      "verseNumber": 20,
+      "text": "καὶ πτύξας τὸ βιβλίον ἀποδοὺς τῷ ὑπηρέτῃ ἐκάθισεν· καὶ πάντων ⸂οἱ ὀφθαλμοὶ ἐν τῇ συναγωγῇ⸃ ἦσαν ἀτενίζοντες αὐτῷ. kai ptyxas to biblion apodoys tō ypēretē ekathisen· kai pantōn oi ophthalmoi en tē synagōgē ēsan atenizontes aytō. Lematy: καί, πτύσσω, ὁ, βιβλίον, ἀποδίδωμι, ὑπηρέτης, καθίζω, πᾶς, ὀφθαλμός, ἐν, συναγωγή, εἰμί, ἀτενίζω, αὐτός."
+    },
+    {
+      "id": "orig.LUK.4.21",
+      "verseNumber": 21,
+      "text": "ἤρξατο δὲ λέγειν πρὸς αὐτοὺς ὅτι Σήμερον πεπλήρωται ἡ γραφὴ αὕτη ἐν τοῖς ὠσὶν ὑμῶν. ērxato de legein pros aytoys oti Sēmeron peplērōtai ē graphē aytē en tois ōsin ymōn. Lematy: ἄρχω, δέ, λέγω, πρός, αὐτός, ὅτι, σήμερον, πληρόω, ὁ, γραφή, οὗτος, ἐν, οὖς, σύ."
+    },
+    {
+      "id": "orig.LUK.4.22",
+      "verseNumber": 22,
+      "text": "καὶ πάντες ἐμαρτύρουν αὐτῷ καὶ ἐθαύμαζον ἐπὶ τοῖς λόγοις τῆς χάριτος τοῖς ἐκπορευομένοις ἐκ τοῦ στόματος αὐτοῦ, καὶ ἔλεγον· ⸂Οὐχὶ υἱός ἐστιν Ἰωσὴφ οὗτος⸃; kai pantes emartyroyn aytō kai ethaymazon epi tois logois tēs charitos tois ekporeyomenois ek toy stomatos aytoy, kai elegon· Oychi yios estin Iōsēph oytos; Lematy: καί, πᾶς, μαρτυρέω, αὐτός, θαυμάζω, ἐπί, ὁ, λόγος, χάρις, ἐκπορεύομαι, ἐκ, στόμα, λέγω, οὐχί, υἱός, εἰμί, Ἰωσήφ, οὗτος."
+    },
+    {
+      "id": "orig.LUK.4.23",
+      "verseNumber": 23,
+      "text": "καὶ εἶπεν πρὸς αὐτούς· Πάντως ἐρεῖτέ μοι τὴν παραβολὴν ταύτην· Ἰατρέ, θεράπευσον σεαυτόν· ὅσα ἠκούσαμεν γενόμενα ⸂εἰς τὴν Καφαρναοὺμ⸃ ποίησον καὶ ὧδε ἐν τῇ πατρίδι σου. kai eipen pros aytoys· Pantōs ereite moi tēn parabolēn taytēn· Iatre, therapeyson seayton· osa ēkoysamen genomena eis tēn Kapharnaoym poiēson kai ōde en tē patridi soy. Lematy: καί, λέγω, πρός, αὐτός, πάντως, ἐγώ, ὁ, παραβολή, οὗτος, ἰατρός, θεραπεύω, σεαυτοῦ, ὅσος, ἀκούω, γίνομαι, εἰς, Καφαρναούμ, ποιέω, ὧδε, ἐν, πατρίς, σύ."
+    },
+    {
+      "id": "orig.LUK.4.24",
+      "verseNumber": 24,
+      "text": "εἶπεν δέ· Ἀμὴν λέγω ὑμῖν ὅτι οὐδεὶς προφήτης δεκτός ἐστιν ἐν τῇ πατρίδι αὐτοῦ. eipen de· Amēn legō ymin oti oydeis prophētēs dektos estin en tē patridi aytoy. Lematy: λέγω, δέ, ἀμήν, σύ, ὅτι, οὐδείς, προφήτης, δεκτός, εἰμί, ἐν, ὁ, πατρίς, αὐτός."
+    },
+    {
+      "id": "orig.LUK.4.25",
+      "verseNumber": 25,
+      "text": "ἐπ’ ἀληθείας δὲ λέγω ὑμῖν, πολλαὶ χῆραι ἦσαν ἐν ταῖς ἡμέραις Ἠλίου ἐν τῷ Ἰσραήλ, ὅτε ἐκλείσθη ὁ οὐρανὸς ⸀ἐπὶ ἔτη τρία καὶ μῆνας ἕξ, ὡς ἐγένετο λιμὸς μέγας ἐπὶ πᾶσαν τὴν γῆν, ep’ alētheias de legō ymin, pollai chērai ēsan en tais ēmerais Ēlioy en tō Israēl, ote ekleisthē o oyranos epi etē tria kai mēnas ex, ōs egeneto limos megas epi pasan tēn gēn, Lematy: ἐπί, ἀλήθεια, δέ, λέγω, σύ, πολύς, χήρα, εἰμί, ἐν, ὁ, ἡμέρα, Ἠλίας, Ἰσραήλ, ὅτε, κλείω, οὐρανός, ἔτος, τρεῖς, καί, μήν, ἕξ, ὡς, γίνομαι, λιμός, μέγας, πᾶς, γῆ."
+    },
+    {
+      "id": "orig.LUK.4.26",
+      "verseNumber": 26,
+      "text": "καὶ πρὸς οὐδεμίαν αὐτῶν ἐπέμφθη Ἠλίας εἰ μὴ εἰς Σάρεπτα τῆς ⸀Σιδωνίας πρὸς γυναῖκα χήραν. kai pros oydemian aytōn epemphthē Ēlias ei mē eis Sarepta tēs Sidōnias pros gynaika chēran. Lematy: καί, πρός, οὐδείς, αὐτός, πέμπω, Ἠλίας, εἰ, μή, εἰς, Σάρεπτα, ὁ, Σιδώνιος, γυνή, χήρα."
+    },
+    {
+      "id": "orig.LUK.4.27",
+      "verseNumber": 27,
+      "text": "καὶ πολλοὶ λεπροὶ ἦσαν ⸂ἐν τῷ Ἰσραὴλ ἐπὶ Ἐλισαίου τοῦ προφήτου⸃, καὶ οὐδεὶς αὐτῶν ἐκαθαρίσθη, εἰ μὴ Ναιμὰν ὁ Σύρος. kai polloi leproi ēsan en tō Israēl epi Elisaioy toy prophētoy, kai oydeis aytōn ekatharisthē, ei mē Naiman o Syros. Lematy: καί, πολύς, λεπρός, εἰμί, ἐν, ὁ, Ἰσραήλ, ἐπί, Ἐλισαῖος, προφήτης, οὐδείς, αὐτός, καθαρίζω, εἰ, μή, Ναιμάν, Σύρος."
+    },
+    {
+      "id": "orig.LUK.4.28",
+      "verseNumber": 28,
+      "text": "καὶ ἐπλήσθησαν πάντες θυμοῦ ἐν τῇ συναγωγῇ ἀκούοντες ταῦτα, kai eplēsthēsan pantes thymoy en tē synagōgē akoyontes tayta, Lematy: καί, πίμπλημι, πᾶς, θυμός, ἐν, ὁ, συναγωγή, ἀκούω, οὗτος."
+    },
+    {
+      "id": "orig.LUK.4.29",
+      "verseNumber": 29,
+      "text": "καὶ ἀναστάντες ἐξέβαλον αὐτὸν ἔξω τῆς πόλεως, καὶ ἤγαγον αὐτὸν ἕως ὀφρύος τοῦ ὄρους ἐφ’ οὗ ἡ πόλις ⸂ᾠκοδόμητο αὐτῶν, ὥστε⸃ κατακρημνίσαι αὐτόν· kai anastantes exebalon ayton exō tēs poleōs, kai ēgagon ayton eōs ophryos toy oroys eph’ oy ē polis ōkodomēto aytōn, ōste katakrēmnisai ayton· Lematy: καί, ἀνίστημι, ἐκβάλλω, αὐτός, ἔξω, ὁ, πόλις, ἄγω, ἕως, ὀφρῦς, ὄρος, ἐπί, ὅς, οἰκοδομέω, ὥστε, κατακρημνίζω."
+    },
+    {
+      "id": "orig.LUK.4.30",
+      "verseNumber": 30,
+      "text": "αὐτὸς δὲ διελθὼν διὰ μέσου αὐτῶν ἐπορεύετο. aytos de dielthōn dia mesoy aytōn eporeyeto. Lematy: αὐτός, δέ, διέρχομαι, διά, μέσος, πορεύομαι."
+    },
+    {
+      "id": "orig.LUK.4.31",
+      "verseNumber": 31,
+      "text": "Καὶ κατῆλθεν εἰς Καφαρναοὺμ πόλιν τῆς Γαλιλαίας. καὶ ἦν διδάσκων αὐτοὺς ἐν τοῖς σάββασιν· Kai katēlthen eis Kapharnaoym polin tēs Galilaias. kai ēn didaskōn aytoys en tois sabbasin· Lematy: καί, κατέρχομαι, εἰς, Καφαρναούμ, πόλις, ὁ, Γαλιλαία, εἰμί, διδάσκω, αὐτός, ἐν, σάββατον."
+    },
+    {
+      "id": "orig.LUK.4.32",
+      "verseNumber": 32,
+      "text": "καὶ ἐξεπλήσσοντο ἐπὶ τῇ διδαχῇ αὐτοῦ, ὅτι ἐν ἐξουσίᾳ ἦν ὁ λόγος αὐτοῦ. kai exeplēssonto epi tē didachē aytoy, oti en exoysia ēn o logos aytoy. Lematy: καί, ἐκπλήσσομαι, ἐπί, ὁ, διδαχή, αὐτός, ὅτι, ἐν, ἐξουσία, εἰμί, λόγος."
+    },
+    {
+      "id": "orig.LUK.4.33",
+      "verseNumber": 33,
+      "text": "καὶ ἐν τῇ συναγωγῇ ἦν ἄνθρωπος ἔχων πνεῦμα δαιμονίου ἀκαθάρτου, καὶ ἀνέκραξεν φωνῇ μεγάλῃ· kai en tē synagōgē ēn anthrōpos echōn pneyma daimonioy akathartoy, kai anekraxen phōnē megalē· Lematy: καί, ἐν, ὁ, συναγωγή, εἰμί, ἄνθρωπος, ἔχω, πνεῦμα, δαιμόνιον, ἀκάθαρτος, ἀνακράζω, φωνή, μέγας."
+    },
+    {
+      "id": "orig.LUK.4.34",
+      "verseNumber": 34,
+      "text": "⸀Ἔα, τί ἡμῖν καὶ σοί, Ἰησοῦ Ναζαρηνέ; ἦλθες ἀπολέσαι ἡμᾶς; οἶδά σε τίς εἶ, ὁ ἅγιος τοῦ θεοῦ. Ea, ti ēmin kai soi, Iēsoy Nazarēne; ēlthes apolesai ēmas; oida se tis ei, o agios toy theoy. Lematy: ἔα, τίς, ἐγώ, καί, σύ, Ἰησοῦς, Ναζαρηνός, ἔρχομαι, ἀπόλλυμι, οἶδα, εἰμί, ὁ, ἅγιος, θεός."
+    },
+    {
+      "id": "orig.LUK.4.35",
+      "verseNumber": 35,
+      "text": "καὶ ἐπετίμησεν αὐτῷ ὁ Ἰησοῦς λέγων· Φιμώθητι καὶ ἔξελθε ⸀ἀπ’ αὐτοῦ. καὶ ῥίψαν αὐτὸν τὸ δαιμόνιον εἰς ⸀τὸ μέσον ἐξῆλθεν ἀπ’ αὐτοῦ μηδὲν βλάψαν αὐτόν. kai epetimēsen aytō o Iēsoys legōn· Phimōthēti kai exelthe ap’ aytoy. kai ripsan ayton to daimonion eis to meson exēlthen ap’ aytoy mēden blapsan ayton. Lematy: καί, ἐπιτιμάω, αὐτός, ὁ, Ἰησοῦς, λέγω, φιμόω, ἐξέρχομαι, ἀπό, ῥίπτω, δαιμόνιον, εἰς, μέσος, μηδείς, βλάπτω."
+    },
+    {
+      "id": "orig.LUK.4.36",
+      "verseNumber": 36,
+      "text": "καὶ ἐγένετο θάμβος ἐπὶ πάντας, καὶ συνελάλουν πρὸς ἀλλήλους λέγοντες· Τίς ὁ λόγος οὗτος ὅτι ἐν ἐξουσίᾳ καὶ δυνάμει ἐπιτάσσει τοῖς ἀκαθάρτοις πνεύμασιν, καὶ ἐξέρχονται; kai egeneto thambos epi pantas, kai synelaloyn pros allēloys legontes· Tis o logos oytos oti en exoysia kai dynamei epitassei tois akathartois pneymasin, kai exerchontai; Lematy: καί, γίνομαι, θάμβος, ἐπί, πᾶς, συλλαλέω, πρός, ἀλλήλων, λέγω, τίς, ὁ, λόγος, οὗτος, ὅτι, ἐν, ἐξουσία, δύναμις, ἐπιτάσσω, ἀκάθαρτος, πνεῦμα, ἐξέρχομαι."
+    },
+    {
+      "id": "orig.LUK.4.37",
+      "verseNumber": 37,
+      "text": "καὶ ἐξεπορεύετο ἦχος περὶ αὐτοῦ εἰς πάντα τόπον τῆς περιχώρου. kai exeporeyeto ēchos peri aytoy eis panta topon tēs perichōroy. Lematy: καί, ἐκπορεύομαι, ἦχος, περί, αὐτός, εἰς, πᾶς, τόπος, ὁ, περίχωρος."
+    },
+    {
+      "id": "orig.LUK.4.38",
+      "verseNumber": 38,
+      "text": "Ἀναστὰς δὲ ⸀ἀπὸ τῆς συναγωγῆς εἰσῆλθεν εἰς τὴν οἰκίαν Σίμωνος. πενθερὰ δὲ τοῦ Σίμωνος ἦν συνεχομένη πυρετῷ μεγάλῳ, καὶ ἠρώτησαν αὐτὸν περὶ αὐτῆς. Anastas de apo tēs synagōgēs eisēlthen eis tēn oikian Simōnos. penthera de toy Simōnos ēn synechomenē pyretō megalō, kai ērōtēsan ayton peri aytēs. Lematy: ἀνίστημι, δέ, ἀπό, ὁ, συναγωγή, εἰσέρχομαι, εἰς, οἰκία, Σίμων, πενθερά, εἰμί, συνέχω, πυρετός, μέγας, καί, ἐρωτάω, αὐτός, περί."
+    },
+    {
+      "id": "orig.LUK.4.39",
+      "verseNumber": 39,
+      "text": "καὶ ἐπιστὰς ἐπάνω αὐτῆς ἐπετίμησεν τῷ πυρετῷ, καὶ ἀφῆκεν αὐτήν· παραχρῆμα δὲ ἀναστᾶσα διηκόνει αὐτοῖς. kai epistas epanō aytēs epetimēsen tō pyretō, kai aphēken aytēn· parachrēma de anastasa diēkonei aytois. Lematy: καί, ἐφίστημι, ἐπάνω, αὐτός, ἐπιτιμάω, ὁ, πυρετός, ἀφίημι, παραχρῆμα, δέ, ἀνίστημι, διακονέω."
+    },
+    {
+      "id": "orig.LUK.4.40",
+      "verseNumber": 40,
+      "text": "Δύνοντος δὲ τοῦ ἡλίου ⸀ἅπαντες ὅσοι εἶχον ἀσθενοῦντας νόσοις ποικίλαις ἤγαγον αὐτοὺς πρὸς αὐτόν· ὁ δὲ ἑνὶ ἑκάστῳ αὐτῶν τὰς χεῖρας ⸂ἐπιτιθεὶς ἐθεράπευεν⸃ αὐτούς. Dynontos de toy ēlioy apantes osoi eichon asthenoyntas nosois poikilais ēgagon aytoys pros ayton· o de eni ekastō aytōn tas cheiras epititheis etherapeyen aytoys. Lematy: δύνω, δέ, ὁ, ἥλιος, ἅπας, ὅσος, ἔχω, ἀσθενέω, νόσος, ποικίλος, ἄγω, αὐτός, πρός, εἷς, ἕκαστος, χείρ, ἐπιτίθημι, θεραπεύω."
+    },
+    {
+      "id": "orig.LUK.4.41",
+      "verseNumber": 41,
+      "text": "ἐξήρχετο δὲ καὶ δαιμόνια ἀπὸ πολλῶν ⸀κραυγάζοντα καὶ λέγοντα ὅτι Σὺ ⸀εἶ ὁ υἱὸς τοῦ θεοῦ. καὶ ἐπιτιμῶν οὐκ εἴα αὐτὰ λαλεῖν, ὅτι ᾔδεισαν τὸν χριστὸν αὐτὸν εἶναι. exērcheto de kai daimonia apo pollōn kraygazonta kai legonta oti Sy ei o yios toy theoy. kai epitimōn oyk eia ayta lalein, oti ēdeisan ton christon ayton einai. Lematy: ἐξέρχομαι, δέ, καί, δαιμόνιον, ἀπό, πολύς, κραυγάζω, λέγω, ὅτι, σύ, εἰμί, ὁ, υἱός, θεός, ἐπιτιμάω, οὐ, ἐάω, αὐτός, λαλέω, οἶδα, Χριστός."
+    },
+    {
+      "id": "orig.LUK.4.42",
+      "verseNumber": 42,
+      "text": "Γενομένης δὲ ἡμέρας ἐξελθὼν ἐπορεύθη εἰς ἔρημον τόπον· καὶ οἱ ὄχλοι ἐπεζήτουν αὐτόν, καὶ ἦλθον ἕως αὐτοῦ, καὶ κατεῖχον αὐτὸν τοῦ μὴ πορεύεσθαι ἀπ’ αὐτῶν. Genomenēs de ēmeras exelthōn eporeythē eis erēmon topon· kai oi ochloi epezētoyn ayton, kai ēlthon eōs aytoy, kai kateichon ayton toy mē poreyesthai ap’ aytōn. Lematy: γίνομαι, δέ, ἡμέρα, ἐξέρχομαι, πορεύομαι, εἰς, ἔρημος, τόπος, καί, ὁ, ὄχλος, ἐπιζητέω, αὐτός, ἔρχομαι, ἕως, κατέχω, μή, ἀπό."
+    },
+    {
+      "id": "orig.LUK.4.43",
+      "verseNumber": 43,
+      "text": "ὁ δὲ εἶπεν πρὸς αὐτοὺς ὅτι Καὶ ταῖς ἑτέραις πόλεσιν εὐαγγελίσασθαί με δεῖ τὴν βασιλείαν τοῦ θεοῦ, ὅτι ⸀ἐπὶ τοῦτο ⸀ἀπεστάλην. o de eipen pros aytoys oti Kai tais eterais polesin eyangelisasthai me dei tēn basileian toy theoy, oti epi toyto apestalēn. Lematy: ὁ, δέ, λέγω, πρός, αὐτός, ὅτι, καί, ἕτερος, πόλις, εὐαγγελίζω, ἐγώ, δέω, βασιλεία, θεός, ἐπί, οὗτος, ἀποστέλλω."
+    },
+    {
+      "id": "orig.LUK.4.44",
+      "verseNumber": 44,
+      "text": "καὶ ἦν κηρύσσων ⸂εἰς τὰς συναγωγὰς⸃ τῆς ⸀Ἰουδαίας. kai ēn kēryssōn eis tas synagōgas tēs Ioydaias. Lematy: καί, εἰμί, κηρύσσω, εἰς, ὁ, συναγωγή, Ἰουδαία."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.LUK.4.1",
+      "title": "Warstwa Głębia",
+      "text": "Łuk rozdziału: pełny Ducha Świętego, czterdzieści dni kuszenia → kamień i chleb, królestwa świata, szczyt świątyni → trzy odpowiedzi z Pisma → diabeł odstępuje do czasu → powrót w mocy Ducha → Nazaret w szabat, księga proroka Izajasza → Duch Pana nade Mną, rok łaski Pana → dziś wypełniło się Pismo → syn Józefa, lekarzu, ulecz siebie → wdowa z Sarepty i Naaman Syryjczyk → gniew, krawędź góry, przejście pośród nich → Kafarnaum: słowo z władzą, demon zamilczony → teściowa Szymona wstaje i służy → zachód słońca, ręce na każdego chorego → demony wyznają Syna Boga i milczą → także innym miastom muszę zwiastować królestwo Boga. Kolejność kuszeń u Łukasza kończy się na świątyni w Jerozolimie; zachowana bez harmonizowania z Ewangelią według Mateusza. Cytat z proroka Izajasza podany tak, jak stoi u Łukasza, z „wypuścić uciśnionych na wolność” i bez dopisywania dalszych słów proroctwa. ἐνιαυτὸν κυρίου δεκτόν — „rok łaski Pana”, dosłownie rok przyjęty/łaskawy. „Zgromił gorączkę” — to samo słowo ἐπιτιμάω co przy demonie; gorączka traktowana jak przeciwnik, który ma odejść. Werset czterdziesty czwarty mówi o synagogach Judei według SBLGNT, choć kontekst jest galilejski; Przekład idzie za źródłem. Karty decyzji ἐνιαυτὸν κυρίου δεκτόν (werset dziewiętnasty). A) „rok łaski Pana” (rekomenduję; zrozumiale) czy B) „rok przyjęty przez Pana” (dosłowniej wobec δεκτός)? Status: YELLOW. τεθραυσμένους (werset osiemnasty). A) „uciśnionych” (rekomenduję) czy B) „złamanych / pokruszonych” (dosłowniej wobec θραύω, obraz zachowany)? Status: YELLOW. εἰς τὰς συναγωγὰς τῆς Ἰουδαίας (werset czterdziesty czwarty). A) „w synagogach Judei” według SBLGNT (rekomenduję; źródło rozstrzyga) czy B) „w synagogach Galilei” według kontekstu (harmonizujące)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli SBLGNT / MorphGNT, lokalny plik źródłowy 63-Lk-morphgnt.txt — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety greckie: 44; wersety Przekładu: 44; karty YELLOW: 3; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.LUK.4.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Jezus zwycięża kuszenie Słowem, ogłasza rok łaski Pana w swoim mieście i nie daje się zatrzymać przez tłum, bo także innym miastom musi zwiastować królestwo Boga. Pytania: Czym odpowiadam na kuszenie: apetyt, władza czy wystawianie Boga na próbę? Czy przyjmuję proroka we własnym domu? Czy pozwalam Jezusowi iść dalej, czy chcę Go zatrzymać dla siebie? Gest na dziś: naucz się na pamięć jednej odpowiedzi Jezusa z pustkowia i użyj jej w pokusie. Modlitwa: Duchu Pana, namaść mnie do dobrej nowiny ubogim. Naucz mnie odpowiadać pokusie Słowem i służyć jak teściowa Szymona. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

@@ -1,0 +1,430 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "COL",
+  "slug": "kolosan",
+  "bookName": "List do Kolosan",
+  "shortRef": "Kol 1",
+  "chapter": 1,
+  "chapterTitle": "List do Kolosan — Rozdział 1",
+  "expectedVerseCount": 29,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "sblgnt",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/kolosan/1/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Mesjasz w was, nadzieja chwały",
+      "startVerse": 1,
+      "endVerse": 29
+    }
+  ],
+  "verses": [
+    {
+      "id": "COL.1.1",
+      "number": 1,
+      "text": "Paweł, apostoł Mesjasza Jezusa z woli Boga, i Tymoteusz, brat,",
+      "sourceRefs": [
+        "orig.COL.1.1"
+      ]
+    },
+    {
+      "id": "COL.1.2",
+      "number": 2,
+      "text": "świętym i wiernym braciom w Mesjaszu, którzy są w Kolosach: łaska wam i pokój od Boga, naszego Ojca.",
+      "sourceRefs": [
+        "orig.COL.1.2"
+      ]
+    },
+    {
+      "id": "COL.1.3",
+      "number": 3,
+      "text": "Dziękujemy Bogu, Ojcu naszego Pana Jezusa Mesjasza, zawsze modląc się za was,",
+      "sourceRefs": [
+        "orig.COL.1.3"
+      ]
+    },
+    {
+      "id": "COL.1.4",
+      "number": 4,
+      "text": "usłyszawszy o waszej wierze w Mesjaszu Jezusie i o miłości, jaką macie do wszystkich świętych,",
+      "sourceRefs": [
+        "orig.COL.1.4"
+      ]
+    },
+    {
+      "id": "COL.1.5",
+      "number": 5,
+      "text": "ze względu na nadzieję odłożoną dla was w niebiosach, o której wcześniej usłyszeliście w słowie prawdy dobrej nowiny,",
+      "sourceRefs": [
+        "orig.COL.1.5"
+      ]
+    },
+    {
+      "id": "COL.1.6",
+      "number": 6,
+      "text": "która przyszła do was, jak i na całym świecie owocuje i rośnie, jak i wśród was, od dnia, gdy usłyszeliście i poznaliście łaskę Boga w prawdzie;",
+      "sourceRefs": [
+        "orig.COL.1.6"
+      ]
+    },
+    {
+      "id": "COL.1.7",
+      "number": 7,
+      "text": "jak nauczyliście się od Epafrasa, naszego umiłowanego współsługi, który jest wiernym sługą Mesjasza za nas,",
+      "sourceRefs": [
+        "orig.COL.1.7"
+      ]
+    },
+    {
+      "id": "COL.1.8",
+      "number": 8,
+      "text": "który też oznajmił nam waszą miłość w Duchu.",
+      "sourceRefs": [
+        "orig.COL.1.8"
+      ]
+    },
+    {
+      "id": "COL.1.9",
+      "number": 9,
+      "text": "Dlatego i my, od dnia, gdy usłyszeliśmy, nie przestajemy modlić się za was i prosić, abyście byli napełnieni poznaniem Jego woli we wszelkiej mądrości i duchowym zrozumieniu,",
+      "sourceRefs": [
+        "orig.COL.1.9"
+      ]
+    },
+    {
+      "id": "COL.1.10",
+      "number": 10,
+      "text": "abyście postępowali godnie Pana ku wszelkiemu upodobaniu, owocując we wszelkim dobrym dziele i rosnąc w poznaniu Boga,",
+      "sourceRefs": [
+        "orig.COL.1.10"
+      ]
+    },
+    {
+      "id": "COL.1.11",
+      "number": 11,
+      "text": "wzmacniani wszelką mocą według potęgi Jego chwały ku wszelkiej wytrwałości i cierpliwości z radością,",
+      "sourceRefs": [
+        "orig.COL.1.11"
+      ]
+    },
+    {
+      "id": "COL.1.12",
+      "number": 12,
+      "text": "dziękując Ojcu, który uzdolnił was do udziału w dziedzictwie świętych w światłości,",
+      "sourceRefs": [
+        "orig.COL.1.12"
+      ]
+    },
+    {
+      "id": "COL.1.13",
+      "number": 13,
+      "text": "który wyrwał nas z władzy ciemności i przeniósł do królestwa Syna swojej miłości,",
+      "sourceRefs": [
+        "orig.COL.1.13"
+      ]
+    },
+    {
+      "id": "COL.1.14",
+      "number": 14,
+      "text": "w którym mamy odkupienie, przebaczenie grzechów.",
+      "sourceRefs": [
+        "orig.COL.1.14"
+      ]
+    },
+    {
+      "id": "COL.1.15",
+      "number": 15,
+      "text": "On jest obrazem Boga niewidzialnego, pierworodnym wszelkiego stworzenia,",
+      "sourceRefs": [
+        "orig.COL.1.15"
+      ]
+    },
+    {
+      "id": "COL.1.16",
+      "number": 16,
+      "text": "ponieważ w Nim zostało stworzone wszystko w niebiosach i na ziemi, widzialne i niewidzialne, czy trony, czy panowania, czy zwierzchności, czy władze; wszystko przez Niego i dla Niego zostało stworzone.",
+      "sourceRefs": [
+        "orig.COL.1.16"
+      ]
+    },
+    {
+      "id": "COL.1.17",
+      "number": 17,
+      "text": "I On jest przed wszystkim, i wszystko w Nim trwa razem.",
+      "sourceRefs": [
+        "orig.COL.1.17"
+      ]
+    },
+    {
+      "id": "COL.1.18",
+      "number": 18,
+      "text": "I On jest Głową ciała, kościoła; On jest początkiem, pierworodnym z umarłych, aby we wszystkim On był pierwszy,",
+      "sourceRefs": [
+        "orig.COL.1.18"
+      ]
+    },
+    {
+      "id": "COL.1.19",
+      "number": 19,
+      "text": "ponieważ upodobało się, aby w Nim zamieszkała cała pełnia",
+      "sourceRefs": [
+        "orig.COL.1.19"
+      ]
+    },
+    {
+      "id": "COL.1.20",
+      "number": 20,
+      "text": "i aby przez Niego pojednać wszystko ze sobą, uczyniwszy pokój przez krew Jego krzyża, przez Niego — czy to, co na ziemi, czy to, co w niebiosach.",
+      "sourceRefs": [
+        "orig.COL.1.20"
+      ]
+    },
+    {
+      "id": "COL.1.21",
+      "number": 21,
+      "text": "I was, którzy niegdyś byliście obcy i wrogowie umysłem w złych dziełach,",
+      "sourceRefs": [
+        "orig.COL.1.21"
+      ]
+    },
+    {
+      "id": "COL.1.22",
+      "number": 22,
+      "text": "teraz zaś pojednał w ciele Jego ciała przez śmierć, aby postawić was świętych, bez skazy i bez zarzutu przed sobą,",
+      "sourceRefs": [
+        "orig.COL.1.22"
+      ]
+    },
+    {
+      "id": "COL.1.23",
+      "number": 23,
+      "text": "jeśli tylko trwacie w wierze ugruntowani i stali, i nie dajecie się odwieść od nadziei dobrej nowiny, którą usłyszeliście, głoszonej wszelkiemu stworzeniu pod niebem, której ja, Paweł, stałem się sługą.",
+      "sourceRefs": [
+        "orig.COL.1.23"
+      ]
+    },
+    {
+      "id": "COL.1.24",
+      "number": 24,
+      "text": "Teraz raduję się w cierpieniach za was i dopełniam w moim ciele braki ucisków Mesjasza za Jego ciało, którym jest kościół,",
+      "sourceRefs": [
+        "orig.COL.1.24"
+      ]
+    },
+    {
+      "id": "COL.1.25",
+      "number": 25,
+      "text": "którego stałem się sługą według zarządzania Boga, danego mi dla was, aby wypełnić słowo Boga,",
+      "sourceRefs": [
+        "orig.COL.1.25"
+      ]
+    },
+    {
+      "id": "COL.1.26",
+      "number": 26,
+      "text": "tajemnicę ukrytą od wieków i od pokoleń, teraz zaś objawioną Jego świętym,",
+      "sourceRefs": [
+        "orig.COL.1.26"
+      ]
+    },
+    {
+      "id": "COL.1.27",
+      "number": 27,
+      "text": "którym Bóg zechciał oznajmić, czym jest bogactwo chwały tej tajemnicy wśród narodów: Mesjasz w was, nadzieja chwały.",
+      "sourceRefs": [
+        "orig.COL.1.27"
+      ]
+    },
+    {
+      "id": "COL.1.28",
+      "number": 28,
+      "text": "Jego my głosimy, napominając każdego człowieka i nauczając każdego człowieka we wszelkiej mądrości, aby postawić każdego człowieka doskonałego w Mesjaszu,",
+      "sourceRefs": [
+        "orig.COL.1.28"
+      ]
+    },
+    {
+      "id": "COL.1.29",
+      "number": 29,
+      "text": "ku czemu i trudzę się, walcząc według Jego działania, które działa we mnie w mocy.",
+      "sourceRefs": [
+        "orig.COL.1.29"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.COL.1.1",
+      "verseNumber": 1,
+      "text": "Παῦλος ἀπόστολος ⸂Χριστοῦ Ἰησοῦ⸃ διὰ θελήματος θεοῦ καὶ Τιμόθεος ὁ ἀδελφὸς Lematy: Παῦλος, ἀπόστολος, Χριστός, Ἰησοῦς, διά, θέλημα, θεός, καί, Τιμόθεος, ὁ, ἀδελφός."
+    },
+    {
+      "id": "orig.COL.1.2",
+      "verseNumber": 2,
+      "text": "τοῖς ἐν ⸀Κολοσσαῖς ἁγίοις καὶ πιστοῖς ἀδελφοῖς ἐν Χριστῷ· χάρις ὑμῖν καὶ εἰρήνη ἀπὸ θεοῦ πατρὸς ⸀ἡμῶν. Lematy: ὁ, ἐν, Κολοσσαί, ἅγιος, καί, πιστός, ἀδελφός, Χριστός, χάρις, σύ, εἰρήνη, ἀπό, θεός, πατήρ, ἐγώ."
+    },
+    {
+      "id": "orig.COL.1.3",
+      "verseNumber": 3,
+      "text": "Εὐχαριστοῦμεν τῷ ⸀θεῷ πατρὶ τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ πάντοτε ⸀περὶ ὑμῶν προσευχόμενοι, Lematy: εὐχαριστέω, ὁ, θεός, πατήρ, κύριος, ἐγώ, Ἰησοῦς, Χριστός, πάντοτε, περί, σύ, προσεύχομαι."
+    },
+    {
+      "id": "orig.COL.1.4",
+      "verseNumber": 4,
+      "text": "ἀκούσαντες τὴν πίστιν ὑμῶν ἐν Χριστῷ Ἰησοῦ καὶ τὴν ἀγάπην ⸂ἣν ἔχετε⸃ εἰς πάντας τοὺς ἁγίους Lematy: ἀκούω, ὁ, πίστις, σύ, ἐν, Χριστός, Ἰησοῦς, καί, ἀγάπη, ὅς, ἔχω, εἰς, πᾶς, ἅγιος."
+    },
+    {
+      "id": "orig.COL.1.5",
+      "verseNumber": 5,
+      "text": "διὰ τὴν ἐλπίδα τὴν ἀποκειμένην ὑμῖν ἐν τοῖς οὐρανοῖς, ἣν προηκούσατε ἐν τῷ λόγῳ τῆς ἀληθείας τοῦ εὐαγγελίου Lematy: διά, ὁ, ἐλπίς, ἀπόκειμαι, σύ, ἐν, οὐρανός, ὅς, προακούω, λόγος, ἀλήθεια, εὐαγγέλιον."
+    },
+    {
+      "id": "orig.COL.1.6",
+      "verseNumber": 6,
+      "text": "τοῦ παρόντος εἰς ὑμᾶς, καθὼς καὶ ἐν παντὶ τῷ ⸀κόσμῳ ἐστὶν καρποφορούμενον καὶ αὐξανόμενον καθὼς καὶ ἐν ὑμῖν, ἀφ’ ἧς ἡμέρας ἠκούσατε καὶ ἐπέγνωτε τὴν χάριν τοῦ θεοῦ ἐν ἀληθείᾳ· Lematy: ὁ, πάρειμι, εἰς, σύ, καθώς, καί, ἐν, πᾶς, κόσμος, εἰμί, καρποφορέω, αὐξάνω, ἀπό, ὅς, ἡμέρα, ἀκούω, ἐπιγινώσκω, χάρις, θεός, ἀλήθεια."
+    },
+    {
+      "id": "orig.COL.1.7",
+      "verseNumber": 7,
+      "text": "⸀καθὼς ἐμάθετε ἀπὸ Ἐπαφρᾶ τοῦ ἀγαπητοῦ συνδούλου ἡμῶν, ὅς ἐστιν πιστὸς ὑπὲρ ⸀ἡμῶν διάκονος τοῦ Χριστοῦ, Lematy: καθώς, μανθάνω, ἀπό, Ἐπαφρᾶς, ὁ, ἀγαπητός, σύνδουλος, ἐγώ, ὅς, εἰμί, πιστός, ὑπέρ, διάκονος, Χριστός."
+    },
+    {
+      "id": "orig.COL.1.8",
+      "verseNumber": 8,
+      "text": "ὁ καὶ δηλώσας ἡμῖν τὴν ὑμῶν ἀγάπην ἐν πνεύματι. Lematy: ὁ, καί, δηλόω, ἐγώ, σύ, ἀγάπη, ἐν, πνεῦμα."
+    },
+    {
+      "id": "orig.COL.1.9",
+      "verseNumber": 9,
+      "text": "Διὰ τοῦτο καὶ ἡμεῖς, ἀφ’ ἧς ἡμέρας ἠκούσαμεν, οὐ παυόμεθα ὑπὲρ ὑμῶν προσευχόμενοι καὶ αἰτούμενοι ἵνα πληρωθῆτε τὴν ἐπίγνωσιν τοῦ θελήματος αὐτοῦ ἐν πάσῃ σοφίᾳ καὶ συνέσει πνευματικῇ, Lematy: διά, οὗτος, καί, ἐγώ, ἀπό, ὅς, ἡμέρα, ἀκούω, οὐ, παύω, ὑπέρ, σύ, προσεύχομαι, αἰτέω, ἵνα, πληρόω, ὁ, ἐπίγνωσις, θέλημα, αὐτός, ἐν, πᾶς, σοφία, σύνεσις, πνευματικός."
+    },
+    {
+      "id": "orig.COL.1.10",
+      "verseNumber": 10,
+      "text": "⸀περιπατῆσαι ἀξίως τοῦ κυρίου εἰς πᾶσαν ἀρεσκείαν ἐν παντὶ ἔργῳ ἀγαθῷ καρποφοροῦντες καὶ αὐξανόμενοι ⸂τῇ ἐπιγνώσει⸃ τοῦ θεοῦ, Lematy: περιπατέω, ἀξίως, ὁ, κύριος, εἰς, πᾶς, ἀρεσκεία, ἐν, ἔργον, ἀγαθός, καρποφορέω, καί, αὐξάνω, ἐπίγνωσις, θεός."
+    },
+    {
+      "id": "orig.COL.1.11",
+      "verseNumber": 11,
+      "text": "ἐν πάσῃ δυνάμει δυναμούμενοι κατὰ τὸ κράτος τῆς δόξης αὐτοῦ εἰς πᾶσαν ὑπομονὴν καὶ μακροθυμίαν μετὰ χαρᾶς, Lematy: ἐν, πᾶς, δύναμις, δυναμόω, κατά, ὁ, κράτος, δόξα, αὐτός, εἰς, ὑπομονή, καί, μακροθυμία, μετά, χαρά."
+    },
+    {
+      "id": "orig.COL.1.12",
+      "verseNumber": 12,
+      "text": "εὐχαριστοῦντες τῷ πατρὶ τῷ ἱκανώσαντι ⸀ὑμᾶς εἰς τὴν μερίδα τοῦ κλήρου τῶν ἁγίων ἐν τῷ φωτί, Lematy: εὐχαριστέω, ὁ, πατήρ, ἱκανόω, σύ, εἰς, μερίς, κλῆρος, ἅγιος, ἐν, φῶς."
+    },
+    {
+      "id": "orig.COL.1.13",
+      "verseNumber": 13,
+      "text": "ὃς ἐρρύσατο ἡμᾶς ἐκ τῆς ἐξουσίας τοῦ σκότους καὶ μετέστησεν εἰς τὴν βασιλείαν τοῦ υἱοῦ τῆς ἀγάπης αὐτοῦ, Lematy: ὅς, ῥύομαι, ἐγώ, ἐκ, ὁ, ἐξουσία, σκότος, καί, μεθίστημι, εἰς, βασιλεία, υἱός, ἀγάπη, αὐτός."
+    },
+    {
+      "id": "orig.COL.1.14",
+      "verseNumber": 14,
+      "text": "ἐν ᾧ ἔχομεν τὴν ἀπολύτρωσιν, τὴν ἄφεσιν τῶν ἁμαρτιῶν· Lematy: ἐν, ὅς, ἔχω, ὁ, ἀπολύτρωσις, ἄφεσις, ἁμαρτία."
+    },
+    {
+      "id": "orig.COL.1.15",
+      "verseNumber": 15,
+      "text": "ὅς ἐστιν εἰκὼν τοῦ θεοῦ τοῦ ἀοράτου, πρωτότοκος πάσης κτίσεως, Lematy: ὅς, εἰμί, εἰκών, ὁ, θεός, ἀόρατος, πρωτότοκος, πᾶς, κτίσις."
+    },
+    {
+      "id": "orig.COL.1.16",
+      "verseNumber": 16,
+      "text": "ὅτι ἐν αὐτῷ ἐκτίσθη τὰ ⸀πάντα ἐν τοῖς οὐρανοῖς ⸀καὶ ἐπὶ τῆς γῆς, τὰ ὁρατὰ καὶ τὰ ἀόρατα, εἴτε θρόνοι εἴτε κυριότητες εἴτε ἀρχαὶ εἴτε ἐξουσίαι· τὰ πάντα δι’ αὐτοῦ καὶ εἰς αὐτὸν ἔκτισται· Lematy: ὅτι, ἐν, αὐτός, κτίζω, ὁ, πᾶς, οὐρανός, καί, ἐπί, γῆ, ὁρατός, ἀόρατος, εἴτε, θρόνος, κυριότης, ἀρχή, ἐξουσία, διά, εἰς."
+    },
+    {
+      "id": "orig.COL.1.17",
+      "verseNumber": 17,
+      "text": "καὶ αὐτός ἐστιν πρὸ πάντων καὶ τὰ πάντα ἐν αὐτῷ συνέστηκεν, Lematy: καί, αὐτός, εἰμί, πρό, πᾶς, ὁ, ἐν, συνίστημι."
+    },
+    {
+      "id": "orig.COL.1.18",
+      "verseNumber": 18,
+      "text": "καὶ αὐτός ἐστιν ἡ κεφαλὴ τοῦ σώματος τῆς ἐκκλησίας· ὅς ⸀ἐστιν ἀρχή, πρωτότοκος ἐκ τῶν νεκρῶν, ἵνα γένηται ἐν πᾶσιν αὐτὸς πρωτεύων, Lematy: καί, αὐτός, εἰμί, ὁ, κεφαλή, σῶμα, ἐκκλησία, ὅς, ἀρχή, πρωτότοκος, ἐκ, νεκρός, ἵνα, γίνομαι, ἐν, πᾶς, πρωτεύω."
+    },
+    {
+      "id": "orig.COL.1.19",
+      "verseNumber": 19,
+      "text": "ὅτι ἐν αὐτῷ εὐδόκησεν πᾶν τὸ πλήρωμα κατοικῆσαι Lematy: ὅτι, ἐν, αὐτός, εὐδοκέω, πᾶς, ὁ, πλήρωμα, κατοικέω."
+    },
+    {
+      "id": "orig.COL.1.20",
+      "verseNumber": 20,
+      "text": "καὶ δι’ αὐτοῦ ἀποκαταλλάξαι τὰ πάντα εἰς αὐτόν, εἰρηνοποιήσας διὰ τοῦ αἵματος τοῦ σταυροῦ αὐτοῦ, ⸂[δι’ αὐτοῦ]⸃ εἴτε τὰ ἐπὶ τῆς γῆς εἴτε τὰ ⸀ἐν τοῖς οὐρανοῖς· Lematy: καί, διά, αὐτός, ἀποκαταλλάσσω, ὁ, πᾶς, εἰς, εἰρηνοποιέω, αἷμα, σταυρός, εἴτε, ἐπί, γῆ, ἐν, οὐρανός."
+    },
+    {
+      "id": "orig.COL.1.21",
+      "verseNumber": 21,
+      "text": "καὶ ὑμᾶς ποτε ὄντας ἀπηλλοτριωμένους καὶ ἐχθροὺς τῇ διανοίᾳ ἐν τοῖς ἔργοις τοῖς πονηροῖς— Lematy: καί, σύ, ποτέ, εἰμί, ἀπαλλοτριόομαι, ἐχθρός, ὁ, διάνοια, ἐν, ἔργον, πονηρός."
+    },
+    {
+      "id": "orig.COL.1.22",
+      "verseNumber": 22,
+      "text": "νυνὶ δὲ ⸀ἀποκατηλλάγητε ἐν τῷ σώματι τῆς σαρκὸς αὐτοῦ διὰ τοῦ θανάτου— παραστῆσαι ὑμᾶς ἁγίους καὶ ἀμώμους καὶ ἀνεγκλήτους κατενώπιον αὐτοῦ, Lematy: νυνί, δέ, ἀποκαταλλάσσω, ἐν, ὁ, σῶμα, σάρξ, αὐτός, διά, θάνατος, παρίστημι, σύ, ἅγιος, καί, ἄμωμος, ἀνέγκλητος, κατενώπιον."
+    },
+    {
+      "id": "orig.COL.1.23",
+      "verseNumber": 23,
+      "text": "εἴ γε ἐπιμένετε τῇ πίστει τεθεμελιωμένοι καὶ ἑδραῖοι καὶ μὴ μετακινούμενοι ἀπὸ τῆς ἐλπίδος τοῦ εὐαγγελίου οὗ ἠκούσατε, τοῦ κηρυχθέντος ἐν ⸀πάσῃ κτίσει τῇ ὑπὸ τὸν οὐρανόν, οὗ ἐγενόμην ἐγὼ Παῦλος διάκονος. Lematy: εἰ, γέ, ἐπιμένω, ὁ, πίστις, θεμελιόω, καί, ἑδραῖος, μή, μετακινέω, ἀπό, ἐλπίς, εὐαγγέλιον, ὅς, ἀκούω, κηρύσσω, ἐν, πᾶς, κτίσις, ὑπό, οὐρανός, γίνομαι, ἐγώ, Παῦλος, διάκονος."
+    },
+    {
+      "id": "orig.COL.1.24",
+      "verseNumber": 24,
+      "text": "Νῦν χαίρω ἐν τοῖς παθήμασιν ὑπὲρ ὑμῶν, καὶ ἀνταναπληρῶ τὰ ὑστερήματα τῶν θλίψεων τοῦ Χριστοῦ ἐν τῇ σαρκί μου ὑπὲρ τοῦ σώματος αὐτοῦ, ὅ ἐστιν ἡ ἐκκλησία, Lematy: νῦν, χαίρω, ἐν, ὁ, πάθημα, ὑπέρ, σύ, καί, ἀνταναπληρόω, ὑστέρημα, θλῖψις, Χριστός, σάρξ, ἐγώ, σῶμα, αὐτός, ὅς, εἰμί, ἐκκλησία."
+    },
+    {
+      "id": "orig.COL.1.25",
+      "verseNumber": 25,
+      "text": "ἧς ἐγενόμην ἐγὼ διάκονος κατὰ τὴν οἰκονομίαν τοῦ θεοῦ τὴν δοθεῖσάν μοι εἰς ὑμᾶς πληρῶσαι τὸν λόγον τοῦ θεοῦ, Lematy: ὅς, γίνομαι, ἐγώ, διάκονος, κατά, ὁ, οἰκονομία, θεός, δίδωμι, εἰς, σύ, πληρόω, λόγος."
+    },
+    {
+      "id": "orig.COL.1.26",
+      "verseNumber": 26,
+      "text": "τὸ μυστήριον τὸ ἀποκεκρυμμένον ἀπὸ τῶν αἰώνων καὶ ἀπὸ τῶν γενεῶν,— ⸀νῦν δὲ ἐφανερώθη τοῖς ἁγίοις αὐτοῦ, Lematy: ὁ, μυστήριον, ἀποκρύπτω, ἀπό, αἰών, καί, γενεά, νῦν, δέ, φανερόω, ἅγιος, αὐτός."
+    },
+    {
+      "id": "orig.COL.1.27",
+      "verseNumber": 27,
+      "text": "οἷς ἠθέλησεν ὁ θεὸς γνωρίσαι τί τὸ πλοῦτος τῆς δόξης τοῦ μυστηρίου τούτου ἐν τοῖς ἔθνεσιν, ⸀ὅ ἐστιν Χριστὸς ἐν ὑμῖν, ἡ ἐλπὶς τῆς δόξης· Lematy: ὅς, θέλω, ὁ, θεός, γνωρίζω, τίς, πλοῦτος, δόξα, μυστήριον, οὗτος, ἐν, ἔθνος, εἰμί, Χριστός, σύ, ἐλπίς."
+    },
+    {
+      "id": "orig.COL.1.28",
+      "verseNumber": 28,
+      "text": "ὃν ἡμεῖς καταγγέλλομεν νουθετοῦντες πάντα ἄνθρωπον καὶ διδάσκοντες πάντα ἄνθρωπον ἐν πάσῃ σοφίᾳ, ἵνα παραστήσωμεν πάντα ἄνθρωπον τέλειον ἐν ⸀Χριστῷ· Lematy: ὅς, ἐγώ, καταγγέλλω, νουθετέω, πᾶς, ἄνθρωπος, καί, διδάσκω, ἐν, σοφία, ἵνα, παρίστημι, τέλειος, Χριστός."
+    },
+    {
+      "id": "orig.COL.1.29",
+      "verseNumber": 29,
+      "text": "εἰς ὃ καὶ κοπιῶ ἀγωνιζόμενος κατὰ τὴν ἐνέργειαν αὐτοῦ τὴν ἐνεργουμένην ἐν ἐμοὶ ἐν δυνάμει. Lematy: εἰς, ὅς, καί, κοπιάω, ἀγωνίζομαι, κατά, ὁ, ἐνέργεια, αὐτός, ἐνεργέω, ἐν, ἐγώ, δύναμις."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.COL.1.1",
+      "title": "Warstwa Głębia",
+      "text": "Łuk rozdziału: pozdrowienie Kolosan → dziękczynienie za wiarę, miłość i nadzieję → dobra nowina owocuje na całym świecie → Epafras → modlitwa o poznanie woli Boga → godne postępowanie, owocowanie, wzmacnianie → Ojciec uzdolnił do dziedzictwa w światłości → wyrwani z ciemności do królestwa Syna → odkupienie i przebaczenie → obraz Boga niewidzialnego, pierworodny → wszystko w Nim stworzone i trwa → Głowa ciała, początek, pierworodny z umarłych → cała pełnia, pojednanie przez krew krzyża → niegdyś obcy, teraz pojednani → trwać w wierze → Paweł dopełnia braki ucisków → tajemnica objawiona: Mesjasz w was → głosić każdego człowieka doskonałego w Mesjaszu. εἰκὼν τοῦ θεοῦ τοῦ ἀοράτου — „obrazem Boga niewidzialnego”; napięcie widzialnego obrazu i niewidzialnego Boga zachowane. πρωτότοκος — „pierworodny” dwukrotnie: wszelkiego stworzenia i z umarłych; bez rozstrzygania doktrynalnego, karta YELLOW. πλήρωμα — „cała pełnia” zamieszkała w Nim; podmiotem upodobania tekst nie nazywa wprost, przekład zachowuje tę oszczędność. „Mesjasz w was, nadzieja chwały” — środek tajemnicy wśród narodów, zdanie nominalne zachowane. Karty decyzji πρωτότοκος (wersety piętnasty i osiemnasty). A) „pierworodny” (rekomenduję; dosłownie, neutralnie) czy B) „pierworodny / mający pierwszeństwo” z objaśnieniem w Głębi (rozstrzyga odcień)? Status: YELLOW. ἀνταναπληρῶ τὰ ὑστερήματα (werset dwudziesty czwarty). A) „dopełniam braki ucisków Mesjasza” (rekomenduję; dosłownie) czy B) „uzupełniam to, czego brakuje uciskom Mesjasza” (jaśniej, dłużej)? Status: YELLOW. οἰκονομία (werset dwudziesty piąty). A) „zarządzanie Boga” (rekomenduję) czy B) „szafarstwo/ekonomię Boga” (utrwalone zapożyczenie)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli SBLGNT/MorphGNT, lokalny plik źródłowy 72-Col-morphgnt.txt — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety greckie: 29; wersety Przekładu: 29; wystąpienia μακάριοι: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.COL.1.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Rozdział zaczyna się dziękczynieniem za wiarę, miłość i nadzieję, a prowadzi do Mesjasza, w którym wszystko trwa i który mieszka w wierzących. Pytania: Czy rosnę w poznaniu Boga i owocuję w dobrym dziele? Czy trwam ugruntowany w nadziei dobrej nowiny? Czy Mesjasz we mnie jest moją nadzieją chwały? Gest na dziś: podziękuj Ojcu za udział w dziedzictwie świętych w światłości i pomódl się o poznanie Jego woli. Modlitwa: Ojcze, dziękuję Ci, że wyrwałeś mnie z ciemności do królestwa Syna Twojej miłości. Napełnij mnie poznaniem Twojej woli. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 150",
+  "chapter": 150,
+  "chapterTitle": "Księga Psalmów — Rozdział 150",
+  "expectedVerseCount": 6,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/150/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Wszystko, co oddycha, niech chwali Jah",
+      "startVerse": 1,
+      "endVerse": 6
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.150.1",
+      "number": 1,
+      "text": "Chwalcie Jah! Chwalcie Boga w Jego świątyni, chwalcie Go na sklepieniu Jego mocy!",
+      "sourceRefs": [
+        "orig.PSA.150.1"
+      ]
+    },
+    {
+      "id": "PSA.150.2",
+      "number": 2,
+      "text": "Chwalcie Go za Jego potężne czyny, chwalcie Go według wielkiej Jego wielkości!",
+      "sourceRefs": [
+        "orig.PSA.150.2"
+      ]
+    },
+    {
+      "id": "PSA.150.3",
+      "number": 3,
+      "text": "Chwalcie Go dźwiękiem rogu, chwalcie Go na harfie i lirze!",
+      "sourceRefs": [
+        "orig.PSA.150.3"
+      ]
+    },
+    {
+      "id": "PSA.150.4",
+      "number": 4,
+      "text": "Chwalcie Go na bębnie i tańcem, chwalcie Go na strunach i flecie!",
+      "sourceRefs": [
+        "orig.PSA.150.4"
+      ]
+    },
+    {
+      "id": "PSA.150.5",
+      "number": 5,
+      "text": "Chwalcie Go na cymbałach dźwięcznych, chwalcie Go na cymbałach donośnych!",
+      "sourceRefs": [
+        "orig.PSA.150.5"
+      ]
+    },
+    {
+      "id": "PSA.150.6",
+      "number": 6,
+      "text": "Wszystko, co oddycha, niech chwali Jah! Chwalcie Jah!",
+      "sourceRefs": [
+        "orig.PSA.150.6"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.150.1",
+      "verseNumber": 1,
+      "text": "הַלְלוּ יָהּ ׀ הַֽלְלוּ־אֵל בְּקָדְשׁוֹ הַֽלְלוּהוּ בִּרְקִיעַ עֻזּֽוֹ ׃ haləlû Yāh. haləlû-’Ēl bəqodšô, haləlûhû birqîa‘ ‘uzzô. Lematy: הַלְלוּ (1984, „chwalić”); יָהּ (3050, „Jah”); הַֽלְלוּ (1984, „chwalić”); אֵל (410, „Bóg”); בְּקָדְשׁוֹ (6944, „świętość”); הַֽלְלוּהוּ (1984, „chwalić”); בִּרְקִיעַ (7549, „sklepienie”); עֻזּֽוֹ (5797, „moc”)."
+    },
+    {
+      "id": "orig.PSA.150.2",
+      "verseNumber": 2,
+      "text": "הַֽלְלוּהוּ בִגְבוּרֹתָיו הַֽלְלוּהוּ כְּרֹב גֻּדְלֽוֹ ׃ haləlûhû ḇigḇûrōṯāyw, haləlûhû kərōḇ guddəlô. Lematy: הַֽלְלוּהוּ (1984, „chwalić”); בִגְבוּרֹתָיו (1369, „potęga”); הַֽלְלוּהוּ (1984, „chwalić”); כְּרֹב (7230, „wielkość”); גֻּדְלֽוֹ (1433, „wielkość”)."
+    },
+    {
+      "id": "orig.PSA.150.3",
+      "verseNumber": 3,
+      "text": "הַֽלְלוּהוּ בְּתֵקַע שׁוֹפָר הַֽלְלוּהוּ בְּנֵבֶל וְכִנּֽוֹר ׃ haləlûhû bəṯēqa‘ šôp̄ār, haləlûhû bənēḇel wəḵinnôr. Lematy: הַֽלְלוּהוּ (1984, „chwalić”); בְּתֵקַע (8629, „dźwięk”); שׁוֹפָר (7782, „róg (szofar)”); בְּנֵבֶל (5035, „harfa”); וְכִנּֽוֹר (3658, „lira”)."
+    },
+    {
+      "id": "orig.PSA.150.4",
+      "verseNumber": 4,
+      "text": "הַֽלְלוּהוּ בְתֹף וּמָחוֹל הַֽלְלוּהוּ בְּמִנִּים וְעוּגָֽב ׃ haləlûhû bəṯōp̄ ûmāḥôl, haləlûhû bəminnîm wə‘ûḡāḇ. Lematy: הַֽלְלוּהוּ (1984, „chwalić”); בְתֹף (8596, „bęben”); וּמָחוֹל (4234, „taniec”); בְּמִנִּים (4482, „struny”); וְעוּגָֽב (5748, „flet”)."
+    },
+    {
+      "id": "orig.PSA.150.5",
+      "verseNumber": 5,
+      "text": "הַֽלְלוּהוּ בְצִלְצְלֵי־שָׁמַע הַֽלְלוּהוּ בְּֽצִלְצְלֵי תְרוּעָֽה ׃ haləlûhû bəṣilṣəlê-šāma‘, haləlûhû bəṣilṣəlê ṯərû‘â. Lematy: הַֽלְלוּהוּ (1984, „chwalić”); בְצִלְצְלֵי (6767, „cymbały”); שָׁמַע (8088, „dźwięk”); בְּֽצִלְצְלֵי (6767, „cymbały”); תְרוּעָֽה (8643, „okrzyk”)."
+    },
+    {
+      "id": "orig.PSA.150.6",
+      "verseNumber": 6,
+      "text": "כֹּל הַנְּשָׁמָה תְּהַלֵּל יָהּ הַֽלְלוּ־יָֽהּ ׃ kōl hannəšāmâ təhallēl Yāh. haləlû-Yāh. Lematy: כֹּל (3605, „wszystko/cały”); הַנְּשָׁמָה (5397, „oddech”); תְּהַלֵּל (1984, „chwalić”); יָהּ (3050, „Jah”); הַֽלְלוּ (1984, „chwalić”); יָֽהּ (3050, „Jah”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.150.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: ostatni psalm Psałterza i finał Hallelu; cały psalm jest wezwaniem do chwały, bez prośby i bez skargi. Łuk psalmu: chwalcie Boga w świątyni i na sklepieniu mocy → za potężne czyny i według wielkiej wielkości → róg, harfa i lira → bęben, taniec, struny i flet → cymbały dźwięczne i donośne → wszystko, co oddycha, niech chwali Jah. חֶסֶד nie występuje w tym psalmie. Gdzie i za co — psalm odpowiada najpierw gdzie chwalić: w świątyni i na sklepieniu mocy, potem za co: za potężne czyny i wielką wielkość, a dopiero potem czym: instrumentami i tańcem. Wszystko, co oddycha — ostatnie zdanie Psałterza poszerza chwałę do każdego oddechu; oddech dany przez Boga wraca do Niego jako chwała. Instrumenty — nazwy oddaję opisowo, bez udawania pewności co do dokładnej budowy każdego instrumentu; karta decyzji poniżej. Karty decyzji Instrumenty (wersety trzeci, czwarty i piąty). A) nazwy opisowe „róg, harfa, lira, bęben, struny, flet, cymbały” (rekomenduję; czytelnie w śpiewie, bez udawania pewności co do budowy) czy B) transkrypcje „szofar, nebel, kinnor, tof, minim, ugaw, cilcelim” z objaśnieniem w Głębi? Status: YELLOW. בְּקָדְשׁוֹ (werset pierwszy). A) „w Jego świątyni” (rekomenduję; miejsce święte jako świątynia) czy B) „w Jego świętości” (dosłowniej wobec rzeczownika, mniej miejscowo)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 6; wersety Przekładu: 6 (brak nagłówka); wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.150.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Psałterz kończy się oddechem zamienionym w chwałę. Nie muszę mieć wszystkich instrumentów; mam oddech, a wszystko, co oddycha, ma chwalić Jah. Pytania: Czy mój oddech dziś chwali Boga? Czy chwalę Go za Jego czyny i wielkość, czy tylko proszę? Czym z tego, co mam, mogę Go dziś uwielbić? Gest na dziś: Weź dziś jeden świadomy, głęboki oddech i wypowiedz na wydechu: „Chwalcie Jah!”. Modlitwa: Chwalcie Jah! Chwalę Cię, Boże, za Twoje potężne czyny i według wielkiej Twojej wielkości. Niech wszystko, co oddycha, chwali Jah. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

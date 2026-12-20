@@ -1,0 +1,217 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 76",
+  "chapter": 76,
+  "chapterTitle": "Księga Psalmów — Rozdział 76",
+  "expectedVerseCount": 12,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/76/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Przewodnikowi chóru. Przy instrumentach strunowych. Psalm Asafa. Pieśń."
+  },
+  "pericopes": [
+    {
+      "title": "Znany jest Bóg w Judzie",
+      "startVerse": 1,
+      "endVerse": 12
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.76.1",
+      "number": 1,
+      "text": "Znany jest Bóg w Judzie, w Izraelu wielkie jest Jego imię.",
+      "sourceRefs": [
+        "orig.PSA.76.1"
+      ]
+    },
+    {
+      "id": "PSA.76.2",
+      "number": 2,
+      "text": "W Szalem jest Jego namiot, a Jego mieszkanie na Syjonie.",
+      "sourceRefs": [
+        "orig.PSA.76.2"
+      ]
+    },
+    {
+      "id": "PSA.76.3",
+      "number": 3,
+      "text": "Tam połamał ogniste strzały łuku, tarczę i miecz, i wojnę. Sela.",
+      "sourceRefs": [
+        "orig.PSA.76.3"
+      ]
+    },
+    {
+      "id": "PSA.76.4",
+      "number": 4,
+      "text": "Pełen blasku jesteś Ty, potężniejszy niż góry łupu.",
+      "sourceRefs": [
+        "orig.PSA.76.4"
+      ]
+    },
+    {
+      "id": "PSA.76.5",
+      "number": 5,
+      "text": "Złupieni zostali mocni sercem, zapadli w swój sen; i wszyscy mężowie siły nie mogli ruszyć rękami.",
+      "sourceRefs": [
+        "orig.PSA.76.5"
+      ]
+    },
+    {
+      "id": "PSA.76.6",
+      "number": 6,
+      "text": "Od Twojego groźnego okrzyku, Boże Jakuba, zapadł w głęboki sen i rydwan, i koń.",
+      "sourceRefs": [
+        "orig.PSA.76.6"
+      ]
+    },
+    {
+      "id": "PSA.76.7",
+      "number": 7,
+      "text": "Ty, budzący grozę, Ty! I kto ostoi się przed Tobą, gdy wzbiera Twój gniew?",
+      "sourceRefs": [
+        "orig.PSA.76.7"
+      ]
+    },
+    {
+      "id": "PSA.76.8",
+      "number": 8,
+      "text": "Z nieba ogłosiłeś sąd; ziemia zlękła się i ucichła,",
+      "sourceRefs": [
+        "orig.PSA.76.8"
+      ]
+    },
+    {
+      "id": "PSA.76.9",
+      "number": 9,
+      "text": "gdy Bóg powstaje na sąd, aby ratować wszystkich pokornych ziemi. Sela.",
+      "sourceRefs": [
+        "orig.PSA.76.9"
+      ]
+    },
+    {
+      "id": "PSA.76.10",
+      "number": 10,
+      "text": "Bo gniew człowieka będzie Cię wysławiał; resztką gniewów się przepaszesz.",
+      "sourceRefs": [
+        "orig.PSA.76.10"
+      ]
+    },
+    {
+      "id": "PSA.76.11",
+      "number": 11,
+      "text": "Składajcie śluby i wypełniajcie je PANU, waszemu Bogu; wszyscy wokół Niego niech przynoszą dar Temu, który budzi grozę.",
+      "sourceRefs": [
+        "orig.PSA.76.11"
+      ]
+    },
+    {
+      "id": "PSA.76.12",
+      "number": 12,
+      "text": "Ukraca On ducha władców; budzi grozę u królów ziemi.",
+      "sourceRefs": [
+        "orig.PSA.76.12"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.76.1",
+      "verseNumber": 1,
+      "text": "לַמְנַצֵּחַ בִּנְגִינוֹת מִזְמוֹר לְאָסָף שִׁיר lamnaṣṣēaḥ bingînôt, mizmôr lə’Āsāp̄, šîr. Lematy: לַמְנַצֵּחַ (5329, imiesłów piel z przyimkiem: „przewodnikowi chóru”), בִּנְגִינוֹת (5058, „przy instrumentach strunowych” — liczba mnoga), מִזְמוֹר (4210, „psalm”), לְאָסָף (623, „Asafa”), שִׁיר (7892, „pieśń”)."
+    },
+    {
+      "id": "orig.PSA.76.2",
+      "verseNumber": 2,
+      "text": "נוֹדָע בִּיהוּדָה אֱלֹהִים בְּיִשְׂרָאֵל גָּדוֹל שְׁמוֹ nôdā‘ bîhûdâ ’ĕlōhîm, bəyiśrā’ēl gādôl šəmô. Lematy: נוֹדָע (3045, nifal: „znany jest”), בִּיהוּדָה (3063, „w Judzie”), אֱלֹהִים (430, „Bóg”), בְּיִשְׂרָאֵל (3478, „w Izraelu”), גָּדוֹל (1419, „wielkie”), שְׁמוֹ (8034, „Jego imię”)."
+    },
+    {
+      "id": "orig.PSA.76.3",
+      "verseNumber": 3,
+      "text": "וַיְהִי בְשָׁלֵם סֻכּוֹ וּמְעוֹנָתוֹ בְצִיּוֹן wayhî bəŠālēm sukkô, ûmə‘ônātô bəṢiyyôn. Lematy: וַיְהִי (1961, „i jest / stał się”), בְשָׁלֵם (8004, nazwa własna Szalem — karta decyzji pierwsza), סֻכּוֹ (5520, „Jego namiot, szałas”), וּמְעוֹנָתוֹ (4585, „a Jego mieszkanie”), בְצִיּוֹן (6726, „na Syjonie”)."
+    },
+    {
+      "id": "orig.PSA.76.4",
+      "verseNumber": 4,
+      "text": "שָׁמָּה שִׁבַּר רִשְׁפֵי־קָשֶׁת מָגֵן וְחֶרֶב וּמִלְחָמָה סֶלָה šāmmâ šibbar rišpê-qāšet, māgēn wəḥereb ûmilḥāmâ. selâ. Lematy: שָׁמָּה (8033, „tam”), שִׁבַּר (7665, piel: „połamał”), רִשְׁפֵי (7565, „płomienie, błyskawice, ogniste pociski” — karta decyzji druga), קָשֶׁת (7198, „łuku”), מָגֵן (4043, „tarczę”), וְחֶרֶב (2719, „i miecz”), וּמִלְחָמָה (4421, „i wojnę”), סֶלָה (5542, „Sela”)."
+    },
+    {
+      "id": "orig.PSA.76.5",
+      "verseNumber": 5,
+      "text": "נָאוֹר אַתָּה אַדִּיר מֵהַרְרֵי־טָרֶף nā’ôr ’attâ, ’addîr mêharrərê-ṭārep̄. Lematy: נָאוֹר (215, nifal: „jaśniejący, pełen blasku”), אַתָּה (859, „Ty” — zaimek z naciskiem), אַדִּיר (117, „potężny”), מֵהַרְרֵי (2042, „niż góry” — przyimek porównania), טָרֶף (2964, „łupu, zdobyczy”)."
+    },
+    {
+      "id": "orig.PSA.76.6",
+      "verseNumber": 6,
+      "text": "אֶשְׁתּוֹלְלוּ אַבִּירֵי לֵב נָמוּ שְׁנָתָם וְלֹא־מָצְאוּ כָל־אַנְשֵׁי־חַיִל יְדֵיהֶם ’eštôləlû ’abbîrê lēb, nāmû šənātām; wəlō’-māṣə’û kol-’anšê-ḥayil yədêhem. Lematy: אֶשְׁתּוֹלְלוּ (7997, forma zwrotna: „zostali złupieni, pozbawieni łupu”), אַבִּירֵי לֵב (47 i 3820, „mocni sercem”), נָמוּ (5123, „zapadli w sen”), שְׁנָתָם (8142, „swój sen”), וְלֹא־מָצְאוּ (3808 i 4672, „i nie znaleźli”), כָל־אַנְשֵׁי־חַיִל (3605, 376 i 2428, „wszyscy mężowie siły”), יְדֵיהֶם (3027, „swoich rąk” — idiom bezsilności: nie mogli ruszyć rękami)."
+    },
+    {
+      "id": "orig.PSA.76.7",
+      "verseNumber": 7,
+      "text": "מִגַּעֲרָתְךָ אֱלֹהֵי יַעֲקֹב נִרְדָּם וְרֶכֶב וָסוּס migga‘ăratəkā, ’ĕlōhê Ya‘ăqōb, nirdām wərekeb wāsûs. Lematy: מִגַּעֲרָתְךָ (1606, „od Twojego groźnego okrzyku, upomnienia”), אֱלֹהֵי יַעֲקֹב (430 i 3290, „Boże Jakuba”), נִרְדָּם (7290, nifal: „zapadł w głęboki sen”), וְרֶכֶב (7393, „i rydwan”), וָסוּס (5483, „i koń”)."
+    },
+    {
+      "id": "orig.PSA.76.8",
+      "verseNumber": 8,
+      "text": "אַתָּה נוֹרָא אָתָּה וּמִי־יַעֲמֹד לְפָנֶיךָ מֵאָז אַפֶּךָ ’attâ nôrā’ ’attâ, ûmî-ya‘ămōd ləpāneykā mê’āz ’appeḵā? Lematy: אַתָּה (859, „Ty” — powtórzone dla nacisku), נוֹרָא (3372, nifal: „budzący grozę”), וּמִי (4310, „i kto”), יַעֲמֹד (5975, „ostoi się, stanie”), לְפָנֶיךָ (6440, „przed Tobą”), מֵאָז (227, „od czasu, gdy”), אַפֶּךָ (639, „Twój gniew”)."
+    },
+    {
+      "id": "orig.PSA.76.9",
+      "verseNumber": 9,
+      "text": "מִשָּׁמַיִם הִשְׁמַעְתָּ דִּין אֶרֶץ יָרְאָה וְשָׁקָטָה miššāmayim hišma‘tā dîn; ’ereṣ yārə’â wəšāqāṭâ. Lematy: מִשָּׁמַיִם (8064, „z nieba”), הִשְׁמַעְתָּ (8085, hifil: „ogłosiłeś, dałeś usłyszeć”), דִּין (1779, „sąd, wyrok”), אֶרֶץ (776, „ziemia”), יָרְאָה (3372, „zlękła się” — ten sam rdzeń co „budzący grozę”), וְשָׁקָטָה (8252, „i ucichła, zamarła w ciszy”)."
+    },
+    {
+      "id": "orig.PSA.76.10",
+      "verseNumber": 10,
+      "text": "בְּקוּם־לַמִּשְׁפָּט אֱלֹהִים לְהוֹשִׁיעַ כָּל־עַנְוֵי־אֶרֶץ סֶלָה bəqûm-lammišpāṭ ’ĕlōhîm, ləhôšîa‘ kol-‘anwê-’ereṣ. selâ. Lematy: בְּקוּם (6965, bezokolicznik z przyimkiem: „gdy powstaje”), לַמִּשְׁפָּט (4941, „na sąd”), אֱלֹהִים (430, „Bóg”), לְהוֹשִׁיעַ (3467, hifil: „aby ratować”), כָּל־עַנְוֵי־אֶרֶץ (3605, 6035 i 776, „wszystkich pokornych ziemi” — עַנְוֵי: pokorni, ubodzy, poniżeni; karta decyzji trzecia), סֶלָה (5542, „Sela”)."
+    },
+    {
+      "id": "orig.PSA.76.11",
+      "verseNumber": 11,
+      "text": "כִּי־חֲמַת אָדָם תּוֹדֶךָּ שְׁאֵרִית חֵמוֹת תַּחְגֹּר kî-ḥămat ’ādām tôdeḵā; šə’ērît ḥēmôt taḥgōr. Lematy: כִּי (3588, „bo”), חֲמַת אָדָם (2534 i 120, „gniew człowieka”), תּוֹדֶךָּ (3034, hifil z sufiksem: „będzie Cię wysławiał”), שְׁאֵרִית חֵמוֹת (7611 i 2534, „resztką gniewów”), תַּחְגֹּר (2296, „przepaszesz się” — karta decyzji czwarta)."
+    },
+    {
+      "id": "orig.PSA.76.12",
+      "verseNumber": 12,
+      "text": "נִדֲרוּ וְשַׁלְּמוּ לַיהוָה אֱלֹהֵיכֶם כָּל־סְבִיבָיו יוֹבִילוּ שַׁי לַמּוֹרָא nidărû wəšalləmû laYHWH ’ĕlōhêkem; kol-səbîbāyw yôbîlû šay lammôrā’. Lematy: נִדֲרוּ (5087, rozkaznik: „składajcie śluby”), וְשַׁלְּמוּ (7999, piel, rozkaznik: „i wypełniajcie je”), לַיהוָה (3068, „PANU” wg zasady JHWH = PAN), אֱלֹהֵיכֶם (430, „waszemu Bogu”), כָּל־סְבִיבָיו (3605 i 5439, „wszyscy wokół Niego”), יוֹבִילוּ (2986, hifil: „niech przynoszą”), שַׁי (7862, „dar”), לַמּוֹרָא (4172, „Temu, który budzi grozę”)."
+    },
+    {
+      "id": "orig.PSA.76.13",
+      "verseNumber": 13,
+      "text": "יִבְצֹר רוּחַ נְגִידִים נוֹרָא לְמַלְכֵי־אָרֶץ yibṣōr rûaḥ nəgîdîm, nôrā’ ləmalkê-’āreṣ. Lematy: יִבְצֹר (1219, „odcina, ukraca” — jak obcina się winne grona), רוּחַ נְגִידִים (7307 i 5057, „ducha władców, książąt”), נוֹרָא (3372, „budzący grozę” — trzecie wystąpienie tego rdzenia w psalmie), לְמַלְכֵי־אָרֶץ (4428 i 776, „u królów ziemi”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.76.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: hymn syjoński — Bóg znany w Judzie, Jego namiot w Szalem, mieszkanie na Syjonie. Psalm nie opowiada bitwy, lecz jej koniec: broń połamana, wojownicy uśpieni, rydwan i koń bez ruchu. Pokój nie pochodzi z siły człowieka, lecz z sądu Bożego. Łuk psalmu: Bóg znany i wielki (wersety drugi–trzeci hebrajskie) → połamana broń i uśpieni mocarze (wersety czwarty–siódmy) → „Ty, budzący grozę” i sąd z nieba (wersety ósmy–dziesiąty) → gniew człowieka obrócony w wysławianie (werset jedenasty) → wezwanie do ślubów i darów oraz ukrócenie władców (wersety dwunasty–trzynasty). שָׁלֵם (Szalem) — nazwa własna, dawna nazwa Jerozolimy, brzmiąca jak שָׁלוֹם (pokój). W Przekładzie zostawiam „Szalem”, aby nie zamieniać nazwy w komentarz; związek z pokojem pokazuję tutaj — karta decyzji pierwsza. סֻכּוֹ — dosłownie „Jego szałas, namiot”: obraz prosty i bliski, nie pałac. Zestawiony z „mieszkaniem” na Syjonie mówi o Bogu, który mieszka pośród swego ludu. רִשְׁפֵי־קָשֶׁת — „płomienie łuku”: ogniste pociski. „Ogniste strzały łuku” zachowują obraz broni; alternatywa „błyskawice łuku” jest bardziej poetycka, lecz mniej dosłowna — karta decyzji druga. „Nie mogli ruszyć rękami” — dosłownie „nie znaleźli swoich rąk”: idiom całkowitej bezsilności. W Przekładzie oddaję sens idiomu, a dosłowność pokazuję w warstwie Oryginału. Sen mocarzy: mocni sercem zapadają w sen, rydwan i koń w sen głęboki — od jednego groźnego okrzyku Boga Jakuba. Siła militarna gaśnie bez walki. נוֹרָא i יָרְאָה — ten sam rdzeń grozy i bojaźni wraca trzy razy: Bóg budzi grozę, ziemia się lęka, królowie ziemi odczuwają grozę. W Przekładzie zachowuję „budzący grozę” jako stały odpowiednik, aby związek był słyszalny. Sąd, który ratuje: Bóg powstaje na sąd nie po to, by zniszczyć ziemię, lecz „aby ratować wszystkich pokornych ziemi”. Ziemia lęka się i cichnie — cisza po sądzie jest ciszą pokoju. עַנְוֵי to pokorni, ubodzy i poniżeni zarazem — karta decyzji trzecia. Gniew człowieka (werset jedenasty hebrajski) — najtrudniejszy werset psalmu: nawet ludzki gniew ostatecznie wysławia Boga, a jego resztką Bóg się przepasuje, jak pasem. Obraz zostawiam dosłowny, bez dopisywania wyjaśnienia do Przekładu — karta decyzji czwarta. Śluby i dar: odpowiedź człowieka na sąd Boży to nie lęk ucieczki, lecz ślub wypełniony i dar przyniesiony Temu, który budzi grozę. Wierność relacyjna: „Boże Jakuba”, „Twojego groźnego okrzyku”, „przed Tobą”, „waszemu Bogu” — osobowe sufiksy zachowane. Nic nie dopisuję. Karty decyzji Prezesa (YELLOW) שָׁלֵם (werset trzeci hebrajski). A) „W Szalem jest Jego namiot” (rekomenduję; nazwa własna zachowana, związek z pokojem wyjaśniony w warstwie Głębia) czy B) „W Salem jest Jego namiot” (forma utrwalona w części polskich przekładów, lecz mniej zgodna z hebrajskim brzmieniem)? Status: YELLOW. רִשְׁפֵי־קָשֶׁת (werset czwarty hebrajski). A) „połamał ogniste strzały łuku” (rekomenduję; zachowuje obraz broni palnej łuku) czy B) „połamał błyskawice łuku” (bliższe dosłownemu „płomienie”, bardziej poetyckie, lecz mniej jasne)? Status: YELLOW. עַנְוֵי־אֶרֶץ (werset dziesiąty hebrajski). A) „wszystkich pokornych ziemi” (rekomenduję; pokora jako postawa serca przed Bogiem) czy B) „wszystkich uciśnionych ziemi” (mocniej oddaje poniżenie i ucisk, lecz zawęża do sytuacji społecznej)? Status: YELLOW. שְׁאֵרִית חֵמוֹת תַּחְגֹּר (werset jedenasty hebrajski). A) „resztką gniewów się przepaszesz” (rekomenduję; obraz dosłowny, bez dopisywania sensu) czy B) „resztę gniewów powściągniesz” (jaśniejsze w polszczyźnie, lecz zamienia obraz pasa na wyjaśnienie)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.76.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy, gdzie kończy się wojna: nie przy silniejszym łuku, lecz tam, gdzie Bóg łamie broń i powstaje, aby ratować pokornych. Ziemia po Jego sądzie nie krzyczy — cichnie. Pytania: Czyją siłę uważam dziś za ostateczną — rydwany i konie, czy Boga, od którego okrzyku one zasypiają? Czy należę do pokornych ziemi, których On ratuje, czy do mocnych sercem, którzy nie mogą ruszyć rękami? Jaki ślub złożyłem PANU i czy go wypełniłem? Gest na dziś: nazwij jedną „broń”, na której polegasz zamiast na Bogu, i złóż PANU konkretny ślub wdzięczności — taki, który wypełnisz w tym tygodniu. Modlitwa: Boże Jakuba, Ty budzisz grozę i Ty ratujesz pokornych ziemi. Połamałeś łuk, tarczę i miecz. Ucisz moją ziemię swoim sądem i naucz mnie wypełniać śluby złożone Tobie. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

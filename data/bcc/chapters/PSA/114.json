@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 114",
+  "chapter": 114,
+  "chapterTitle": "Księga Psalmów — Rozdział 114",
+  "expectedVerseCount": 8,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/114/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Gdy Izrael wychodził z Egiptu",
+      "startVerse": 1,
+      "endVerse": 8
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.114.1",
+      "number": 1,
+      "text": "Gdy Izrael wychodził z Egiptu, dom Jakuba od ludu obcej mowy,",
+      "sourceRefs": [
+        "orig.PSA.114.1"
+      ]
+    },
+    {
+      "id": "PSA.114.2",
+      "number": 2,
+      "text": "Juda stał się Jego świętością, Izrael Jego panowaniem.",
+      "sourceRefs": [
+        "orig.PSA.114.2"
+      ]
+    },
+    {
+      "id": "PSA.114.3",
+      "number": 3,
+      "text": "Morze ujrzało i uciekło, Jordan zawrócił wstecz.",
+      "sourceRefs": [
+        "orig.PSA.114.3"
+      ]
+    },
+    {
+      "id": "PSA.114.4",
+      "number": 4,
+      "text": "Góry skakały jak barany, pagórki jak jagnięta trzody.",
+      "sourceRefs": [
+        "orig.PSA.114.4"
+      ]
+    },
+    {
+      "id": "PSA.114.5",
+      "number": 5,
+      "text": "Co ci się stało, morze, że uciekasz? Jordanie, że zawracasz wstecz?",
+      "sourceRefs": [
+        "orig.PSA.114.5"
+      ]
+    },
+    {
+      "id": "PSA.114.6",
+      "number": 6,
+      "text": "Góry, że skaczecie jak barany, pagórki jak jagnięta trzody?",
+      "sourceRefs": [
+        "orig.PSA.114.6"
+      ]
+    },
+    {
+      "id": "PSA.114.7",
+      "number": 7,
+      "text": "Przed obliczem Pana drżyj, ziemio, przed obliczem Boga Jakuba,",
+      "sourceRefs": [
+        "orig.PSA.114.7"
+      ]
+    },
+    {
+      "id": "PSA.114.8",
+      "number": 8,
+      "text": "który przemienia skałę w jezioro wód, krzemień w źródło wód.",
+      "sourceRefs": [
+        "orig.PSA.114.8"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.114.1",
+      "verseNumber": 1,
+      "text": "בְּצֵאת יִשְׂרָאֵל מִמִּצְרָיִם בֵּית יַעֲקֹב מֵעַם לֹעֵֽז ׃ bəṣē’ṯ yiśərā’ēl mimmiṣərāyim bêṯ ya‘ăqōḇ mē‘am lō‘ēz. Lematy: בְּצֵאת (3318, „wyjść”); יִשְׂרָאֵל (3478, „Izrael”); מִמִּצְרָיִם (4714, „Egipt”); בֵּית (1004, „dom”); יַעֲקֹב (3290, „Jakub”); מֵעַם (5971, „lud”); לֹעֵֽז (3937, „mówić obcym językiem”)."
+    },
+    {
+      "id": "orig.PSA.114.2",
+      "verseNumber": 2,
+      "text": "הָיְתָה יְהוּדָה לְקָדְשׁוֹ יִשְׂרָאֵל מַמְשְׁלוֹתָֽיו ׃ hāyəṯāh yəhûḏāh ləqāḏəšô yiśərā’ēl maməšəlôṯāw. Lematy: הָיְתָה (1961, „być”); יְהוּדָה (3063, „Juda”); לְקָדְשׁוֹ (6944, „świętość/świątynia”); יִשְׂרָאֵל (3478, „Izrael”); מַמְשְׁלוֹתָֽיו (4475, „panowanie”)."
+    },
+    {
+      "id": "orig.PSA.114.3",
+      "verseNumber": 3,
+      "text": "הַיָּם רָאָה וַיָּנֹס הַיַּרְדֵּן יִסֹּב לְאָחֽוֹר ׃ hayyām rā’āh wayyānōs hayyarədēn yissōḇ lə’āḥôr. Lematy: הַיָּם (3220, „morze”); רָאָה (7200, „widzieć”); וַיָּנֹס (5127, „uciekać”); הַיַּרְדֵּן (3383, „Jordan”); יִסֹּב (5437, „odwrócić się”); לְאָחֽוֹר (268, „wstecz”)."
+    },
+    {
+      "id": "orig.PSA.114.4",
+      "verseNumber": 4,
+      "text": "הֶֽהָרִים רָקְדוּ כְאֵילִים גְּבָעוֹת כִּבְנֵי צֹֽאן ׃ hehārîm rāqəḏû ḵə’êlîm gəḇā‘ôṯ kiḇənê ṣō’n. Lematy: הֶֽהָרִים (2022, „góra”); רָקְדוּ (7540, „skakać/tańczyć”); כְאֵילִים (352, „baran”); גְּבָעוֹת (1389, „pagórek”); כִּבְנֵי (1121, „syn”); צֹֽאן (6629, „trzoda”)."
+    },
+    {
+      "id": "orig.PSA.114.5",
+      "verseNumber": 5,
+      "text": "מַה לְּךָ הַיָּם כִּי תָנוּס הַיַּרְדֵּן תִּסֹּב לְאָחֽוֹר ׃ mah ləḵā hayyām kî ṯānûs hayyarədēn tissōḇ lə’āḥôr. Lematy: מַה (4100, „co/jak”); הַיָּם (3220, „morze”); כִּי (3588, „bo/gdy”); תָנוּס (5127, „uciekać”); הַיַּרְדֵּן (3383, „Jordan”); תִּסֹּב (5437, „odwrócić się”); לְאָחֽוֹר (268, „wstecz”)."
+    },
+    {
+      "id": "orig.PSA.114.6",
+      "verseNumber": 6,
+      "text": "הֶֽהָרִים תִּרְקְדוּ כְאֵילִים גְּבָעוֹת כִּבְנֵי צֹֽאן ׃ hehārîm tirəqəḏû ḵə’êlîm gəḇā‘ôṯ kiḇənê ṣō’n. Lematy: הֶֽהָרִים (2022, „góra”); תִּרְקְדוּ (7540, „skakać/tańczyć”); כְאֵילִים (352, „baran”); גְּבָעוֹת (1389, „pagórek”); כִּבְנֵי (1121, „syn”); צֹֽאן (6629, „trzoda”)."
+    },
+    {
+      "id": "orig.PSA.114.7",
+      "verseNumber": 7,
+      "text": "מִלִּפְנֵי אָדוֹן חוּלִי אָרֶץ מִלִּפְנֵי אֱלוֹהַּ יַעֲקֹֽב ׃ millipənê ’āḏôn ḥûlî ’āreṣ millipənê ’ĕlôha ya‘ăqōḇ. Lematy: מִלִּפְנֵי (6440, „oblicze”); אָדוֹן (113, „Pan”); חוּלִי (2342, „drżeć/rodzić”); אָרֶץ (776, „ziemia”); אֱלוֹהַּ (433, „Bóg”); יַעֲקֹֽב (3290, „Jakub”)."
+    },
+    {
+      "id": "orig.PSA.114.8",
+      "verseNumber": 8,
+      "text": "הַהֹפְכִי הַצּוּר אֲגַם מָיִם חַלָּמִישׁ לְמַעְיְנוֹ מָֽיִם ׃ hahōpəḵî haṣṣûr ’ăgam māyim ḥallāmîš ləma‘əyənô māyim. Lematy: הַהֹפְכִי (2015, „przemienić”); הַצּוּר (6697, „skała”); אֲגַם (98, „staw/jezioro”); מָיִם (4325, „woda”); חַלָּמִישׁ (2496, „krzemień”); לְמַעְיְנוֹ (4599, „źródło”); מָֽיִם (4325, „woda”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.114.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: psalm historyczny o wyjściu z Egiptu, opowiedziany jak zjawisko, na które reaguje cała przyroda. Łuk psalmu: wyjście Izraela z Egiptu → Juda Jego świętością, Izrael panowaniem → morze ucieka, Jordan zawraca → góry i pagórki skaczą → pytania do morza, Jordanu i gór → odpowiedź: drżyj, ziemio, przed obliczem Pana → skała przemieniona w wodę. Pytania bez odpowiedzi wprost: psalm pyta przyrodę „co ci się stało?”, a odpowiedź daje werset siódmy: obecność Pana, Boga Jakuba. Skała i krzemień — najtwardsze, co zna pustynia, staje się źródłem wody; psalm kończy się zaopatrzeniem, nie tylko ucieczką. Karty decyzji עַם לֹעֵז (werset pierwszy). A) „lud obcej mowy” (rekomenduję; dosłownie wobec czasownika) czy B) „lud barbarzyński” (oceniająco, dodaje treść)? Status: YELLOW. חוּלִי אָרֶץ (werset siódmy). A) „drżyj, ziemio” (rekomenduję; czasownik oznacza drżenie, także bóle rodzenia) czy B) „wij się w bólach, ziemio” (mocniejszy obraz, mniej czytelny)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 8; wersety Przekładu: 8; wystąpienia חֶסֶד: 0; karty YELLOW: 2; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.114.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm przypomina, że Bóg, który wyprowadził Izraela z Egiptu, potrafi przemienić skałę w źródło także na mojej pustyni. Pytania: Które „morze” stoi dziś przede mną? Czy wierzę, że obecność Pana porusza to, co wydaje się nieruchome? Gest na dziś: Nazwij jedną swoją „skałę” i poproś Boga o wodę z niej; podziękuj za jedno dawne wyjście z ucisku. Modlitwa: Panie, Boże Jakuba, przed Twoim obliczem drży ziemia. Przemień moją skałę w źródło wód i prowadź mnie dalej. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

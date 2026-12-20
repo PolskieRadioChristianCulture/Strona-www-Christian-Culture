@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 117",
+  "chapter": 117,
+  "chapterTitle": "Księga Psalmów — Rozdział 117",
+  "expectedVerseCount": 2,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/117/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Chwalcie PANA, wszystkie narody",
+      "startVerse": 1,
+      "endVerse": 2
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.117.1",
+      "number": 1,
+      "text": "Chwalcie PANA, wszystkie narody! Wysławiajcie Go, wszystkie ludy!",
+      "sourceRefs": [
+        "orig.PSA.117.1"
+      ]
+    },
+    {
+      "id": "PSA.117.2",
+      "number": 2,
+      "text": "Bo przemogła nad nami Jego wierna miłość, a prawda PANA trwa na wieki. Chwalcie Jah!",
+      "sourceRefs": [
+        "orig.PSA.117.2"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.117.1",
+      "verseNumber": 1,
+      "text": "הַֽלְלוּ אֶת יְהוָה כָּל גּוֹיִם שַׁבְּחוּהוּ כָּל הָאֻמִּֽים ׃ haləlû ’eṯ YHWH kāl gôyim šabəḥûhû kāl hā’ummîm. Lematy: הַֽלְלוּ (1984, „chwalić”); אֶת (853, „(wskaźnik dopełnienia)”); יְהוָה (3068, „PAN (JHWH)”); כָּל (3605, „wszystko/cały”); גּוֹיִם (1471, „naród”); שַׁבְּחוּהוּ (7623, „chwalić”); הָאֻמִּֽים (523, „lud/naród”)."
+    },
+    {
+      "id": "orig.PSA.117.2",
+      "verseNumber": 2,
+      "text": "כִּי גָבַר עָלֵינוּ חַסְדּוֹ וֶֽאֱמֶת יְהוָה לְעוֹלָם הַֽלְלוּ יָֽהּ ׃ kî gāḇar ‘ālênû ḥasədô we’ĕmeṯ YHWH lə‘ôlām haləlû yāh. Lematy: כִּי (3588, „bo/gdy”); גָבַר (1396, „przemóc”); עָלֵינוּ (5921, „na/przeciw”); חַסְדּוֹ (2617, „חֶסֶד — wierna miłość (karta obowiązkowa)”); וֶֽאֱמֶת (571, „prawda”); יְהוָה (3068, „PAN (JHWH)”); לְעוֹלָם (5769, „wiek/na wieki”); הַֽלְלוּ (1984, „chwalić”); יָֽהּ (3050, „Jah (skrócone imię PANA)”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.117.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: najkrótszy psalm Księgi Psalmów — dwa wersety, a zasięg powszechny: wszystkie narody, wszystkie ludy. Łuk psalmu: wezwanie narodów i ludów → powód: wierna miłość przemogła nad nami → prawda PANA na wieki → Chwalcie Jah! חֶסֶד występuje raz: „przemogła nad nami Jego wierna miłość” — czasownik גָּבַר znaczy być silnym, przemóc. Karta decyzji obowiązkowa. Wierna miłość i prawda idą tu w parze, jak w psalmie sto piętnastym: miłość, która nie zawodzi, i prawda, która nie mija. Karty decyzji חֶסֶד — חַסְדּוֹ (werset 2), karta obowiązkowa. A) „Jego wierna miłość” w brzmieniu przyjętym w Przekładzie tego wersetu (rekomenduję dla tego miejsca; oddaje wierność przymierzu) czy B) „łaska” (krócej i śpiewniej) czy C) „dobroć” (najprostsze, lecz najsłabiej oddaje wierność przymierzu)? Ostateczne ujednolicenie odpowiednika חֶסֶד w całej BCC należy do Prezesa; do jego decyzji odpowiednik pozostaje nieujednolicony. Status: YELLOW. הָאֻמִּים (werset pierwszy). A) „wszystkie ludy” (rekomenduję; odróżnia od „narodów” w pierwszej połowie wersetu) czy B) „wszystkie plemiona” (węziej)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 2; wersety Przekładu: 2; wystąpienia חֶסֶד: 1; karty YELLOW: 2; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.117.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten krótki psalm uczy, że chwała PANA nie jest sprawą jednego ludu: Jego wierna miłość i prawda są dla wszystkich narodów. Pytania: Czy moja chwała zamyka się w moim kręgu? Komu z innego narodu lub środowiska mogę dziś dobrze życzyć w imieniu PANA? Gest na dziś: Pomódl się dziś krótko za jeden inny naród i wypowiedz: „Chwalcie PANA, wszystkie narody!” Modlitwa: Chwalę Cię, PANIE, bo Twoja wierna miłość przemogła nade mną, a Twoja prawda trwa na wieki. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

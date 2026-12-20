@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "ISA",
+  "slug": "izajasza",
+  "bookName": "Księga Izajasza",
+  "shortRef": "Iz 15",
+  "chapter": 15,
+  "chapterTitle": "Księga Izajasza — Rozdział 15",
+  "expectedVerseCount": 9,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/15/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Płacz nad Moabem",
+      "startVerse": 1,
+      "endVerse": 9
+    }
+  ],
+  "verses": [
+    {
+      "id": "ISA.15.1",
+      "number": 1,
+      "text": "Wyrocznia o Moabie: W nocy spustoszono Ar-Moab i uciszono; w nocy spustoszono Kir-Moab i uciszono.",
+      "sourceRefs": [
+        "orig.ISA.15.1"
+      ]
+    },
+    {
+      "id": "ISA.15.2",
+      "number": 2,
+      "text": "Wstąpiono do domu i Dibonu na wyżyny, aby płakać; Moab zawyje nad Nebo i Medebą; na każdej głowie łysina, każda broda obcięta.",
+      "sourceRefs": [
+        "orig.ISA.15.2"
+      ]
+    },
+    {
+      "id": "ISA.15.3",
+      "number": 3,
+      "text": "Na ulicach przepasali się worem; na dachach i placach wszyscy zawodzą, rozpływając się we łzach.",
+      "sourceRefs": [
+        "orig.ISA.15.3"
+      ]
+    },
+    {
+      "id": "ISA.15.4",
+      "number": 4,
+      "text": "Cheszbon i Eleale wołają, ich głos słychać aż do Jahas; dlatego zbrojni Moabu krzyczą, jego dusza drży.",
+      "sourceRefs": [
+        "orig.ISA.15.4"
+      ]
+    },
+    {
+      "id": "ISA.15.5",
+      "number": 5,
+      "text": "Moje serce woła nad Moabem; jego uciekinierzy aż do Soar, do Eglat-Szeliszija. Bo drogą pod górę do Luchit wchodzą z płaczem; drogą do Choronaim podnoszą krzyk zniszczenia.",
+      "sourceRefs": [
+        "orig.ISA.15.5"
+      ]
+    },
+    {
+      "id": "ISA.15.6",
+      "number": 6,
+      "text": "Wody Nimrim staną się pustkowiem; trawa uschnie, zieleń zniknie, nie będzie zieloności.",
+      "sourceRefs": [
+        "orig.ISA.15.6"
+      ]
+    },
+    {
+      "id": "ISA.15.7",
+      "number": 7,
+      "text": "Dlatego resztę dorobku i ich zapasy przeniosą za potok Wierzb.",
+      "sourceRefs": [
+        "orig.ISA.15.7"
+      ]
+    },
+    {
+      "id": "ISA.15.8",
+      "number": 8,
+      "text": "Krzyk obiegł granice Moabu; jego zawodzenie aż do Eglaim, jego zawodzenie aż do Beer-Elim.",
+      "sourceRefs": [
+        "orig.ISA.15.8"
+      ]
+    },
+    {
+      "id": "ISA.15.9",
+      "number": 9,
+      "text": "Wody Dimonu pełne są krwi; sprowadzę na Dimon jeszcze więcej: lwa na uciekinierów Moabu i na resztę ziemi.",
+      "sourceRefs": [
+        "orig.ISA.15.9"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.ISA.15.1",
+      "verseNumber": 1,
+      "text": "מַשָּׂא מוֹאָב כִּי בְּלֵיל שֻׁדַּד עָר מוֹאָב נִדְמָה כִּי בְּלֵיל שֻׁדַּד קִיר מוֹאָב נִדְמָֽה ׃ Lematy: מַשָּׂא (4853); מוֹאָב (4124); כִּי (3588); בְּלֵיל (3915); שֻׁדַּד (7703); עָר (6144); מוֹאָב (4124); נִדְמָה (1820); כִּי (3588); בְּלֵיל (3915); שֻׁדַּד (7703); קִיר (7024); מוֹאָב (4124); נִדְמָֽה (1820)."
+    },
+    {
+      "id": "orig.ISA.15.2",
+      "verseNumber": 2,
+      "text": "עָלָה הַבַּיִת וְדִיבֹן הַבָּמוֹת לְבֶכִי עַל נְבוֹ וְעַל מֵֽידְבָא מוֹאָב יְיֵלִיל בְּכָל רֹאשָׁיו קָרְחָה כָּל זָקָן גְּרוּעָֽה ׃ Lematy: עָלָה (5927); הַבַּיִת (1006); וְדִיבֹן (1769); הַבָּמוֹת (1116); לְבֶכִי (1065); עַל (5921); נְבוֹ (5015); וְעַל (5921); מֵֽידְבָא (4311); מוֹאָב (4124); יְיֵלִיל (3213); בְּכָל (3605); רֹאשָׁיו (7218); קָרְחָה (7144); כָּל (3605); זָקָן (2206); גְּרוּעָֽה (1639)."
+    },
+    {
+      "id": "orig.ISA.15.3",
+      "verseNumber": 3,
+      "text": "בְּחוּצֹתָיו חָגְרוּ שָׂק עַל גַּגּוֹתֶיהָ וּבִרְחֹבֹתֶיהָ כֻּלֹּה יְיֵלִיל יֹרֵד בַּבֶּֽכִי ׃ Lematy: בְּחוּצֹתָיו (2351); חָגְרוּ (2296); שָׂק (8242); עַל (5921); גַּגּוֹתֶיהָ (1406); וּבִרְחֹבֹתֶיהָ (7339); כֻּלֹּה (3605); יְיֵלִיל (3213); יֹרֵד (3381); בַּבֶּֽכִי (1065)."
+    },
+    {
+      "id": "orig.ISA.15.4",
+      "verseNumber": 4,
+      "text": "וַתִּזְעַק חֶשְׁבּוֹן וְאֶלְעָלֵה עַד יַהַץ נִשְׁמַע קוֹלָם עַל כֵּן חֲלֻצֵי מוֹאָב יָרִיעוּ נַפְשׁוֹ יָרְעָה לּֽוֹ ׃ Lematy: וַתִּזְעַק (2199); חֶשְׁבּוֹן (2809); וְאֶלְעָלֵה (500); עַד (5704); יַהַץ (3096); נִשְׁמַע (8085); קוֹלָם (6963); עַל (5921); כֵּן (3651); חֲלֻצֵי (2502); מוֹאָב (4124); יָרִיעוּ (7321); נַפְשׁוֹ (5315); יָרְעָה (3415)."
+    },
+    {
+      "id": "orig.ISA.15.5",
+      "verseNumber": 5,
+      "text": "לִבִּי לְמוֹאָב יִזְעָק בְּרִיחֶהָ עַד צֹעַר עֶגְלַת שְׁלִשִׁיָּה כִּי מַעֲלֵה הַלּוּחִית בִּבְכִי יַֽעֲלֶה בּוֹ כִּי דֶּרֶךְ חוֹרֹנַיִם זַעֲקַת שֶׁבֶר יְעֹעֵֽרוּ ׃ Lematy: לִבִּי (3820); לְמוֹאָב (4124); יִזְעָק (2199); בְּרִיחֶהָ (1280); עַד (5704); צֹעַר (6820); עֶגְלַת (5697); שְׁלִשִׁיָּה (7992); כִּי (3588); מַעֲלֵה (4608); הַלּוּחִית (3872); בִּבְכִי (1065); יַֽעֲלֶה (5927); כִּי (3588); דֶּרֶךְ (1870); חוֹרֹנַיִם (2773); זַעֲקַת (2201); שֶׁבֶר (7667); יְעֹעֵֽרוּ (5782)."
+    },
+    {
+      "id": "orig.ISA.15.6",
+      "verseNumber": 6,
+      "text": "כִּֽי מֵי נִמְרִים מְשַׁמּוֹת יִֽהְיוּ כִּֽי יָבֵשׁ חָצִיר כָּלָה דֶשֶׁא יֶרֶק לֹא הָיָֽה ׃ Lematy: כִּֽי (3588); מֵי (4325); נִמְרִים (5249); מְשַׁמּוֹת (4923); יִֽהְיוּ (1961); כִּֽי (3588); יָבֵשׁ (3001); חָצִיר (2682); כָּלָה (3615); דֶשֶׁא (1877); יֶרֶק (3418); לֹא (3808); הָיָֽה (1961)."
+    },
+    {
+      "id": "orig.ISA.15.7",
+      "verseNumber": 7,
+      "text": "עַל כֵּן יִתְרָה עָשָׂה וּפְקֻדָּתָם עַל נַחַל הָעֲרָבִים יִשָּׂאֽוּם ׃ Lematy: עַל (5921); כֵּן (3651); יִתְרָה (3502); עָשָׂה (6213); וּפְקֻדָּתָם (6486); עַל (5921); נַחַל (5158); הָעֲרָבִים (6155); יִשָּׂאֽוּם (5375)."
+    },
+    {
+      "id": "orig.ISA.15.8",
+      "verseNumber": 8,
+      "text": "כִּֽי הִקִּיפָה הַזְּעָקָה אֶת גְּבוּל מוֹאָב עַד אֶגְלַיִם יִלְלָתָהּ וּבְאֵר אֵילִים יִלְלָתָֽהּ ׃ Lematy: כִּֽי (3588); הִקִּיפָה (5362); הַזְּעָקָה (2201); אֶת (853); גְּבוּל (1366); מוֹאָב (4124); עַד (5704); אֶגְלַיִם (97); יִלְלָתָהּ (3215); וּבְאֵר (879); אֵילִים (879); יִלְלָתָֽהּ (3215)."
+    },
+    {
+      "id": "orig.ISA.15.9",
+      "verseNumber": 9,
+      "text": "כִּי מֵי דִימוֹן מָלְאוּ דָם כִּֽי אָשִׁית עַל דִּימוֹן נוֹסָפוֹת לִפְלֵיטַת מוֹאָב אַרְיֵה וְלִשְׁאֵרִית אֲדָמָֽה ׃ Lematy: כִּי (3588); מֵי (4325); דִימוֹן (1775); מָלְאוּ (4390); דָם (1818); כִּֽי (3588); אָשִׁית (7896); עַל (5921); דִּימוֹן (1775); נוֹסָפוֹת (3254); לִפְלֵיטַת (6413); מוֹאָב (4124); אַרְיֵה (738); וְלִשְׁאֵרִית (7611); אֲדָמָֽה (127)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.ISA.15.1",
+      "title": "Warstwa Głębia",
+      "text": "Wyrocznia jest lamentem: „moje serce woła nad Moabem”. Noc, łysina, wór i łzy — żałoba całego kraju. Woda znika w Nimrim, a w Dimonie jest pełna krwi. Karty decyzji מַשָּׂא מוֹאָב (werset pierwszy). A) „Wyrocznia o Moabie” (rekomenduję) czy B) „Brzemię Moabu”? Status: YELLOW. עֶגְלַת שְׁלִשִׁיָּה (werset piąty). A) nazwa własna „Eglat-Szeliszija” (rekomenduję) czy B) „trzyletnia jałówka”? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 9; wersety Przekładu: 9; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.ISA.15.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Pytania: Czy potrafię płakać nad cudzym upadkiem zamiast się nim cieszyć? Modlitwa: PANIE, daj mi serce, które woła o miłosierdzie, a nie cieszy się z cudzego płaczu. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

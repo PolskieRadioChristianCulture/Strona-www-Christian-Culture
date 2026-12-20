@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 123",
+  "chapter": 123,
+  "chapterTitle": "Księga Psalmów — Rozdział 123",
+  "expectedVerseCount": 4,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/123/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Pieśń wstępowań."
+  },
+  "pericopes": [
+    {
+      "title": "Do Ciebie podnoszę moje oczy",
+      "startVerse": 1,
+      "endVerse": 4
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.123.1",
+      "number": 1,
+      "text": "Do Ciebie podnoszę moje oczy, który mieszkasz w niebiosach.",
+      "sourceRefs": [
+        "orig.PSA.123.1"
+      ]
+    },
+    {
+      "id": "PSA.123.2",
+      "number": 2,
+      "text": "Oto jak oczy sług ku ręce ich panów, jak oczy służebnicy ku ręce jej pani, tak nasze oczy ku PANU, naszemu Bogu, aż się nad nami zmiłuje.",
+      "sourceRefs": [
+        "orig.PSA.123.2"
+      ]
+    },
+    {
+      "id": "PSA.123.3",
+      "number": 3,
+      "text": "Zmiłuj się nad nami, PANIE, zmiłuj się nad nami, bo aż nadto nasyciliśmy się pogardą.",
+      "sourceRefs": [
+        "orig.PSA.123.3"
+      ]
+    },
+    {
+      "id": "PSA.123.4",
+      "number": 4,
+      "text": "Aż nadto nasyciła się nasza dusza szyderstwem beztroskich, pogardą pysznych.",
+      "sourceRefs": [
+        "orig.PSA.123.4"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.123.1",
+      "verseNumber": 1,
+      "text": "שִׁיר הַֽמַּעֲלוֹת אֵלֶיךָ נָשָׂאתִי אֶת עֵינַי הַיֹּשְׁבִי בַּשָּׁמָֽיִם ׃ šîr hamma‘ălôṯ. ’êleyḵā nāśā’ṯî ’eṯ-‘ênāy, hayyōšəḇî baššāmayim. Lematy: שִׁיר (7892, „pieśń”); הַֽמַּעֲלוֹת (4609, „wstępowanie/stopień”); אֵלֶיךָ (413); נָשָׂאתִי (5375); אֶת (853); עֵינַי (5869, „oko”); הַיֹּשְׁבִי (3427, „mieszkać/zasiadać”); בַּשָּׁמָֽיִם (8064, „niebiosa/niebo”)."
+    },
+    {
+      "id": "orig.PSA.123.2",
+      "verseNumber": 2,
+      "text": "הִנֵּה כְעֵינֵי עֲבָדִים אֶל יַד אֲֽדוֹנֵיהֶם כְּעֵינֵי שִׁפְחָה אֶל יַד גְּבִרְתָּהּ כֵּן עֵינֵינוּ אֶל יְהוָה אֱלֹהֵינוּ עַד שֶׁיְּחָנֵּֽנוּ ׃ hinnēh ḵə‘ênê ‘ăḇāḏîm ’el-yaḏ ’ăḏônêhem, kə‘ênê šip̄ḥâ ’el-yaḏ gəḇirtāh; kēn ‘ênênû ’el-YHWH ’ĕlōhênû ‘aḏ šeyəḥānnēnû. Lematy: הִנֵּה (2009, „oto”); כְעֵינֵי (5869, „oko”); עֲבָדִים (5650, „sługa”); אֶל (413); יַד (3027, „ręka”); אֲֽדוֹנֵיהֶם (113, „pan”); כְּעֵינֵי (5869, „oko”); שִׁפְחָה (8198, „służebnica”); אֶל (413); יַד (3027, „ręka”); גְּבִרְתָּהּ (1404, „pani”); כֵּן (3651); עֵינֵינוּ (5869, „oko”); אֶל (413); יְהוָה (3068, „PAN (JHWH)”); אֱלֹהֵינוּ (430, „Bóg”); עַד (5704); שֶׁיְּחָנֵּֽנוּ (2603, „zmiłować się”)."
+    },
+    {
+      "id": "orig.PSA.123.3",
+      "verseNumber": 3,
+      "text": "חָנֵּנוּ יְהוָה חָנֵּנוּ כִּֽי רַב שָׂבַעְנוּ בֽוּז ׃ ḥānnēnû YHWH ḥānnēnû, kî-raḇ śāḇa‘nû ḇûz. Lematy: חָנֵּנוּ (2603, „zmiłować się”); יְהוָה (3068, „PAN (JHWH)”); חָנֵּנוּ (2603, „zmiłować się”); כִּֽי (3588, „bo/gdy”); רַב (7227); שָׂבַעְנוּ (7646, „nasycić”); בֽוּז (937, „pogarda”)."
+    },
+    {
+      "id": "orig.PSA.123.4",
+      "verseNumber": 4,
+      "text": "רַבַּת שָֽׂבְעָה לָּהּ נַפְשֵׁנוּ הַלַּעַג הַשַּׁאֲנַנִּים הַבּוּז לִגְאֵיוֹנִֽים ׃ rabbaṯ śāḇə‘â-lāh nap̄šēnû hallā‘aḡ hašša’ănannîm, habbûz liḡə’êyônîm. Lematy: רַבַּת (7227); שָֽׂבְעָה (7646, „nasycić”); נַפְשֵׁנוּ (5315, „dusza”); הַלַּעַג (3933, „szyderstwo”); הַשַּׁאֲנַנִּים (7600, „beztroski”); הַבּוּז (937, „pogarda”); לִגְאֵיוֹנִֽים (1349, „pyszny”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.123.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: Pieśń wstępowań i lament wspólnoty. Modlący się nie opisuje najpierw wrogów, lecz kierunek spojrzenia: oczy podniesione ku Temu, który mieszka w niebiosach. Łuk psalmu: oczy ku niebiosom → oczy sług i służebnicy ku ręce pana i pani → nasze oczy ku PANU aż do zmiłowania → podwójne „zmiłuj się nad nami” → dusza nasycona pogardą. Obraz ręki: sługa i służebnica patrzą na rękę, bo z ręki pana przychodzi znak, zaopatrzenie i rozstrzygnięcie. Wspólnota przenosi ten obraz na PANA bez nazywania siebie własnością ludzi. „Aż nadto” powtarza się w dwóch ostatnich wersetach: pogarda nie jest drobną przykrością, lecz pokarmem, którym dusza została przesycona. Brak rozstrzygnięcia w psalmie: psalm kończy się prośbą, nie opisem wybawienia. Wierność przekładu zachowuje to zawieszenie. Karty decyzji שִׁיר הַמַּעֲלוֹת (nagłówek). A) „Pieśń wstępowań” (rekomenduję; oddaje ruch wstępowania, tradycyjnie wiązany z pielgrzymką) czy B) „Pieśń stopni” (dosłowniej wobec rzeczownika, lecz mniej zrozumiale) czy C) „Pieśń pielgrzymia” (interpretacyjnie, dopowiada kontekst)? Status: YELLOW. הַיֹּשְׁבִי בַּשָּׁמָיִם (werset pierwszy). A) „który mieszkasz w niebiosach” (rekomenduję; forma archaiczna zachowana jako tytuł) czy B) „Ty, który zasiadasz w niebiosach” (mocniej tronowy obraz)? Status: YELLOW. הַשַּׁאֲנַנִּים (werset czwarty). A) „beztroskich” (rekomenduję; ludzie bezpieczni w swoim spokoju) czy B) „beztrosko żyjących w dostatku” (jaśniej, lecz dłużej)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 4; wersety Przekładu: 4 (nagłówek bez numeru, połączony z wersetem pierwszym); wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.123.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy modlitwy oczami: gdy pogarda ludzi nasyca duszę, spojrzenie wraca ku PANU i czeka na Jego zmiłowanie. Pytania: Czyje ręce wyznaczają dziś kierunek mojego spojrzenia? Czy potrafię czekać „aż” PAN się zmiłuje, bez uciekania w pogardę wobec pogardzających? Gest na dziś: Podnieś dziś oczy i wypowiedz powoli: „Zmiłuj się nad nami, PANIE, zmiłuj się nad nami”. Modlitwa: Do Ciebie podnoszę moje oczy, który mieszkasz w niebiosach. Zmiłuj się nad nami, PANIE, bo aż nadto nasyciliśmy się pogardą. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

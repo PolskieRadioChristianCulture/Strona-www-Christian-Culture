@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "ISA",
+  "slug": "izajasza",
+  "bookName": "Księga Izajasza",
+  "shortRef": "Iz 12",
+  "chapter": 12,
+  "chapterTitle": "Księga Izajasza — Rozdział 12",
+  "expectedVerseCount": 6,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/ksiega-izajasza/12/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Pieśń zbawienia i źródła wody",
+      "startVerse": 1,
+      "endVerse": 6
+    }
+  ],
+  "verses": [
+    {
+      "id": "ISA.12.1",
+      "number": 1,
+      "text": "Powiesz w owym dniu: Dziękuję Ci, PANIE, bo choć gniewałeś się na mnie, Twój gniew odwrócił się i pocieszyłeś mnie.",
+      "sourceRefs": [
+        "orig.ISA.12.1"
+      ]
+    },
+    {
+      "id": "ISA.12.2",
+      "number": 2,
+      "text": "Oto Bóg jest moim zbawieniem; ufam i nie lękam się, bo moją mocą i pieśnią jest Jah, PAN, i stał się moim zbawieniem.",
+      "sourceRefs": [
+        "orig.ISA.12.2"
+      ]
+    },
+    {
+      "id": "ISA.12.3",
+      "number": 3,
+      "text": "Z radością będziecie czerpać wodę ze źródeł zbawienia.",
+      "sourceRefs": [
+        "orig.ISA.12.3"
+      ]
+    },
+    {
+      "id": "ISA.12.4",
+      "number": 4,
+      "text": "I powiecie w owym dniu: Dziękujcie PANU, wzywajcie Jego imienia, ogłaszajcie wśród ludów Jego dzieła, przypominajcie, że Jego imię jest wywyższone.",
+      "sourceRefs": [
+        "orig.ISA.12.4"
+      ]
+    },
+    {
+      "id": "ISA.12.5",
+      "number": 5,
+      "text": "Śpiewajcie PANU, bo uczynił rzeczy wspaniałe; niech to będzie znane na całej ziemi.",
+      "sourceRefs": [
+        "orig.ISA.12.5"
+      ]
+    },
+    {
+      "id": "ISA.12.6",
+      "number": 6,
+      "text": "Wykrzykuj i śpiewaj, mieszkanko Syjonu, bo wielki jest pośród ciebie Święty Izraela.",
+      "sourceRefs": [
+        "orig.ISA.12.6"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.ISA.12.1",
+      "verseNumber": 1,
+      "text": "וְאָֽמַרְתָּ בַּיּוֹם הַהוּא אוֹדְךָ יְהוָה כִּי אָנַפְתָּ בִּי יָשֹׁב אַפְּךָ וּֽתְנַחֲמֵֽנִי ׃ Lematy: וְאָֽמַרְתָּ (559); בַּיּוֹם (3117); הַהוּא (1931); אוֹדְךָ (3034); יְהוָה (3068); כִּי (3588); אָנַפְתָּ (599); יָשֹׁב (7725); אַפְּךָ (639); וּֽתְנַחֲמֵֽנִי (5162)."
+    },
+    {
+      "id": "orig.ISA.12.2",
+      "verseNumber": 2,
+      "text": "הִנֵּה אֵל יְשׁוּעָתִי אֶבְטַח וְלֹא אֶפְחָד כִּֽי עָזִּי וְזִמְרָת יָהּ יְהוָה וַֽיְהִי לִי לִֽישׁוּעָֽה ׃ Lematy: הִנֵּה (2009); אֵל (410); יְשׁוּעָתִי (3444); אֶבְטַח (982); וְלֹא (3808); אֶפְחָד (6342); כִּֽי (3588); עָזִּי (5797); וְזִמְרָת (2176); יָהּ (3050); יְהוָה (3068); וַֽיְהִי (1961); לִֽישׁוּעָֽה (3444)."
+    },
+    {
+      "id": "orig.ISA.12.3",
+      "verseNumber": 3,
+      "text": "וּשְׁאַבְתֶּם מַיִם בְּשָׂשׂוֹן מִמַּעַיְנֵי הַיְשׁוּעָֽה ׃ Lematy: וּשְׁאַבְתֶּם (7579); מַיִם (4325); בְּשָׂשׂוֹן (8342); מִמַּעַיְנֵי (4599); הַיְשׁוּעָֽה (3444)."
+    },
+    {
+      "id": "orig.ISA.12.4",
+      "verseNumber": 4,
+      "text": "וַאֲמַרְתֶּם בַּיּוֹם הַהוּא הוֹדוּ לַֽיהוָה קִרְאוּ בִשְׁמוֹ הוֹדִיעוּ בָֽעַמִּים עֲלִֽילֹתָיו הַזְכִּירוּ כִּי נִשְׂגָּב שְׁמֽוֹ ׃ Lematy: וַאֲמַרְתֶּם (559); בַּיּוֹם (3117); הַהוּא (1931); הוֹדוּ (3034); לַֽיהוָה (3068); קִרְאוּ (7121); בִשְׁמוֹ (8034); הוֹדִיעוּ (3045); בָֽעַמִּים (5971); עֲלִֽילֹתָיו (5949); הַזְכִּירוּ (2142); כִּי (3588); נִשְׂגָּב (7682); שְׁמֽוֹ (8034)."
+    },
+    {
+      "id": "orig.ISA.12.5",
+      "verseNumber": 5,
+      "text": "זַמְּרוּ יְהוָה כִּי גֵאוּת עָשָׂה מידעת מוּדַעַת זֹאת בְּכָל הָאָֽרֶץ ׃ Lematy: זַמְּרוּ (2167); יְהוָה (3068); כִּי (3588); גֵאוּת (1348); עָשָׂה (6213); מידעת (3045); מוּדַעַת (3045); זֹאת (2063); בְּכָל (3605); הָאָֽרֶץ (776)."
+    },
+    {
+      "id": "orig.ISA.12.6",
+      "verseNumber": 6,
+      "text": "צַהֲלִי וָרֹנִּי יוֹשֶׁבֶת צִיּוֹן כִּֽי גָדוֹל בְּקִרְבֵּךְ קְדוֹשׁ יִשְׂרָאֵֽל ׃ Lematy: צַהֲלִי (6670); וָרֹנִּי (7442); יוֹשֶׁבֶת (3427); צִיּוֹן (6726); כִּֽי (3588); גָדוֹל (1419); בְּקִרְבֵּךְ (7130); קְדוֹשׁ (6918); יִשְׂרָאֵֽל (3478)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.ISA.12.1",
+      "title": "Warstwa Głębia",
+      "text": "Dwie pieśni „w owym dniu”: najpierw jednostkowa, potem wspólnotowa. Zbawienie jest osobą i źródłem: „Bóg jest moim zbawieniem”, a potem woda czerpana z radością. Imię PANA ma być znane na całej ziemi — pieśń nie zostaje w świątyni. Karty decyzji כִּי־עָזִּי וְזִמְרָת יָהּ יְהוָה (werset drugi). A) „moją mocą i pieśnią jest Jah, PAN” (rekomenduję) czy B) „PAN jest moją mocą i pieśnią”? Status: YELLOW. מוּדַעַת / מידעת (werset piąty, qere/ketiv). A) „niech to będzie znane na całej ziemi” według qere (rekomenduję) czy B) zaznaczyć ketiv w Głębi? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Isa.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 6; wersety Przekładu: 6; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.ISA.12.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Pytania: Czy potrafię dziękować Bogu także za gniew, który się odwrócił? Czy czerpię z radością? Modlitwa: Boże mojego zbawienia, ufam Tobie i nie lękam się; naucz mnie czerpać z radością ze źródeł zbawienia. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

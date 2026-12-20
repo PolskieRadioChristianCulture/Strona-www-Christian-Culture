@@ -1,0 +1,160 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 124",
+  "chapter": 124,
+  "chapterTitle": "Księga Psalmów — Rozdział 124",
+  "expectedVerseCount": 8,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/124/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Pieśń wstępowań. Dawida."
+  },
+  "pericopes": [
+    {
+      "title": "Gdyby nie PAN, który był przy nas",
+      "startVerse": 1,
+      "endVerse": 8
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.124.1",
+      "number": 1,
+      "text": "Gdyby nie PAN, który był przy nas — niech powie Izrael —",
+      "sourceRefs": [
+        "orig.PSA.124.1"
+      ]
+    },
+    {
+      "id": "PSA.124.2",
+      "number": 2,
+      "text": "gdyby nie PAN, który był przy nas, gdy ludzie powstali przeciw nam,",
+      "sourceRefs": [
+        "orig.PSA.124.2"
+      ]
+    },
+    {
+      "id": "PSA.124.3",
+      "number": 3,
+      "text": "wtedy żywcem by nas połknęli, gdy ich gniew zapłonął przeciw nam;",
+      "sourceRefs": [
+        "orig.PSA.124.3"
+      ]
+    },
+    {
+      "id": "PSA.124.4",
+      "number": 4,
+      "text": "wtedy wody by nas zalały, strumień przeszedłby nad naszą duszą;",
+      "sourceRefs": [
+        "orig.PSA.124.4"
+      ]
+    },
+    {
+      "id": "PSA.124.5",
+      "number": 5,
+      "text": "wtedy przeszłyby nad naszą duszą wody wzburzone.",
+      "sourceRefs": [
+        "orig.PSA.124.5"
+      ]
+    },
+    {
+      "id": "PSA.124.6",
+      "number": 6,
+      "text": "Błogosławiony PAN, który nie wydał nas jako zdobyczy ich zębom.",
+      "sourceRefs": [
+        "orig.PSA.124.6"
+      ]
+    },
+    {
+      "id": "PSA.124.7",
+      "number": 7,
+      "text": "Nasza dusza jak ptak umknęła z sidła łowców; sidło się zerwało, a my umknęliśmy.",
+      "sourceRefs": [
+        "orig.PSA.124.7"
+      ]
+    },
+    {
+      "id": "PSA.124.8",
+      "number": 8,
+      "text": "Nasza pomoc w imieniu PANA, który uczynił niebo i ziemię.",
+      "sourceRefs": [
+        "orig.PSA.124.8"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.124.1",
+      "verseNumber": 1,
+      "text": "שִׁיר הַֽמַּעֲלוֹת לְדָוִד לוּלֵי יְהוָה שֶׁהָיָה לָנוּ יֹֽאמַר נָא יִשְׂרָאֵֽל ׃ šîr hamma‘ălôṯ ləDāwîḏ. lûlê YHWH šehāyâ lānû, yō’mar-nā’ Yiśrā’ēl; Lematy: שִׁיר (7892, „pieśń”); הַֽמַּעֲלוֹת (4609, „wstępowanie/stopień”); לְדָוִד (1732, „Dawid”); לוּלֵי (3884, „gdyby nie”); יְהוָה (3068, „PAN (JHWH)”); שֶׁהָיָה (1961); יֹֽאמַר (559); נָא (4994); יִשְׂרָאֵֽל (3478, „Izrael”)."
+    },
+    {
+      "id": "orig.PSA.124.2",
+      "verseNumber": 2,
+      "text": "לוּלֵי יְהוָה שֶׁהָיָה לָנוּ בְּקוּם עָלֵינוּ אָדָֽם ׃ lûlê YHWH šehāyâ lānû, bəqûm ‘ālênû ’āḏām; Lematy: לוּלֵי (3884, „gdyby nie”); יְהוָה (3068, „PAN (JHWH)”); שֶׁהָיָה (1961); בְּקוּם (6965, „powstać”); עָלֵינוּ (5921); אָדָֽם (120)."
+    },
+    {
+      "id": "orig.PSA.124.3",
+      "verseNumber": 3,
+      "text": "אֲזַי חַיִּים בְּלָעוּנוּ בַּחֲרוֹת אַפָּם בָּֽנוּ ׃ ’ăḏay ḥayyîm bəlā‘ûnû, baḥărôṯ ’appām bānû; Lematy: אֲזַי (233); חַיִּים (2416); בְּלָעוּנוּ (1104); בַּחֲרוֹת (2734); אַפָּם (639)."
+    },
+    {
+      "id": "orig.PSA.124.4",
+      "verseNumber": 4,
+      "text": "אֲזַי הַמַּיִם שְׁטָפוּנוּ נַחְלָה עָבַר עַל נַפְשֵֽׁנוּ ׃ ’ăḏay hammayim šəṭāp̄ûnû, naḥlâ ‘āḇar ‘al-nap̄šēnû; Lematy: אֲזַי (233); הַמַּיִם (4325, „woda”); שְׁטָפוּנוּ (7857); נַחְלָה (5158); עָבַר (5674, „przechodzić”); עַל (5921); נַפְשֵֽׁנוּ (5315, „dusza”)."
+    },
+    {
+      "id": "orig.PSA.124.5",
+      "verseNumber": 5,
+      "text": "אֲזַי עָבַר עַל נַפְשֵׁנוּ הַמַּיִם הַזֵּֽידוֹנִֽים ׃ ’ăḏay ‘āḇar ‘al-nap̄šēnû hammayim hazzêḏônîm. Lematy: אֲזַי (233); עָבַר (5674, „przechodzić”); עַל (5921); נַפְשֵׁנוּ (5315, „dusza”); הַמַּיִם (4325, „woda”); הַזֵּֽידוֹנִֽים (2121)."
+    },
+    {
+      "id": "orig.PSA.124.6",
+      "verseNumber": 6,
+      "text": "בָּרוּךְ יְהוָה שֶׁלֹּא נְתָנָנוּ טֶרֶף לְשִׁנֵּיהֶֽם ׃ bārûḵ YHWH, šellō’ nəṯānānû ṭerep̄ ləšinnêhem. Lematy: בָּרוּךְ (1288, „błogosławić”); יְהוָה (3068, „PAN (JHWH)”); שֶׁלֹּא (3808, „nie”); נְתָנָנוּ (5414); טֶרֶף (2964); לְשִׁנֵּיהֶֽם (8127)."
+    },
+    {
+      "id": "orig.PSA.124.7",
+      "verseNumber": 7,
+      "text": "נַפְשֵׁנוּ כְּצִפּוֹר נִמְלְטָה מִפַּח יוֹקְשִׁים הַפַּח נִשְׁבָּר וַאֲנַחְנוּ נִמְלָֽטְנוּ ׃ nap̄šēnû kəṣippôr nimləṭâ mippah yôqəšîm; happaḥ nišbār, wa’ănaḥnû nimlāṭnû. Lematy: נַפְשֵׁנוּ (5315, „dusza”); כְּצִפּוֹר (6833, „ptak”); נִמְלְטָה (4422); מִפַּח (6341, „sidło”); יוֹקְשִׁים (3369, „łowiec”); הַפַּח (6341, „sidło”); נִשְׁבָּר (7665); וַאֲנַחְנוּ (587); נִמְלָֽטְנוּ (4422)."
+    },
+    {
+      "id": "orig.PSA.124.8",
+      "verseNumber": 8,
+      "text": "עֶזְרֵנוּ בְּשֵׁם יְהוָה עֹשֵׂה שָׁמַיִם וָאָֽרֶץ ׃ ‘ezrēnû bəšēm YHWH, ‘ōśēh šāmayim wā’āreṣ. Lematy: עֶזְרֵנוּ (5828, „pomoc”); בְּשֵׁם (8034, „imię”); יְהוָה (3068, „PAN (JHWH)”); עֹשֵׂה (6213); שָׁמַיִם (8064, „niebiosa/niebo”); וָאָֽרֶץ (776, „ziemia”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.124.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: Pieśń wstępowań i dziękczynienie wspólnoty za ocalenie. Izrael jest wezwany, by sam wypowiedział wyznanie, nie tylko słuchał go od prowadzącego. Łuk psalmu: gdyby nie PAN (dwukrotnie) → połknięcie żywcem → wody i strumień nad duszą → wody wzburzone → błogosławiony PAN → ptak z zerwanego sidła → pomoc w imieniu PANA, Stwórcy nieba i ziemi. Trzy obrazy zagłady: paszcza ludzi, powódź i sidło łowców. Każdy mówi o sile większej niż wspólnota; ocalenie nie jest przypisane jej sprytowi. „Był przy nas” — hebrajskie לָנוּ znaczy dosłownie „dla nas / po naszej stronie”; przekład „przy nas” zachowuje bliskość, karta decyzji zostawia alternatywę. Ostatnie słowo należy do Stwórcy nieba i ziemi: pomoc Izraela ma skalę stworzenia, nie tylko bieżącego zagrożenia. Karty decyzji לְדָוִד (nagłówek). A) „Dawida” (rekomenduję; bez rozstrzygania, czy chodzi o autorstwo, dedykację czy przynależność) czy B) „dla Dawida” czy C) „o Dawidzie”? Status: YELLOW. שֶׁהָיָה לָנוּ (wersety pierwszy i drugi). A) „który był przy nas” (rekomenduję; bliskość i obecność) czy B) „który był po naszej stronie” (dosłowniej wobec לָנוּ, mocniej w sporze z ludźmi)? Status: YELLOW. הַמַּיִם הַזֵּידוֹנִים (werset piąty). A) „wody wzburzone” (rekomenduję; obraz powodzi) czy B) „wody zuchwałe” (dosłowniej wobec rdzenia pychy, personifikacja zachowana)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 8; wersety Przekładu: 8 (nagłówek bez numeru, połączony z wersetem pierwszym); wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.124.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm uczy wdzięcznej pamięci: nazwać wprost, co by się stało „gdyby nie PAN”, i zakończyć wyznaniem pomocy w Jego imieniu. Pytania: Co w moim życiu mogę uczciwie poprzedzić słowami „gdyby nie PAN”? Czy dziękuję Mu tak konkretnie, jak konkretnie pamiętam zagrożenie? Gest na dziś: Wypowiedz dziś jedno zdanie: „Gdyby nie PAN, który był przy mnie…” i dokończ je dziękczynieniem. Modlitwa: Błogosławiony jesteś, PANIE, który nie wydałeś nas jako zdobyczy. Nasza pomoc w Twoim imieniu, który uczyniłeś niebo i ziemię. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

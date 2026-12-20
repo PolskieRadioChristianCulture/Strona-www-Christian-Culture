@@ -1,0 +1,599 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "MAT",
+  "slug": "mateusza",
+  "bookName": "Ewangelia Mateusza",
+  "shortRef": "Mt 10",
+  "chapter": 10,
+  "chapterTitle": "Ewangelia Mateusza — Rozdział 10",
+  "expectedVerseCount": 42,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "sblgnt",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/mateusza/10/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Wysłanie Dwunastu: władza, droga, prześladowanie, wyznanie i krzyż",
+      "startVerse": 1,
+      "endVerse": 42
+    }
+  ],
+  "verses": [
+    {
+      "id": "MAT.10.1",
+      "number": 1,
+      "text": "Przywoławszy swoich dwunastu uczniów, dał im władzę nad nieczystymi duchami, aby je wypędzali i uzdrawiali wszelką chorobę i wszelką niemoc.",
+      "sourceRefs": [
+        "orig.MAT.10.1"
+      ]
+    },
+    {
+      "id": "MAT.10.2",
+      "number": 2,
+      "text": "A imiona dwunastu apostołów są takie: pierwszy Szymon, zwany Piotrem, i Andrzej, jego brat; Jakub, syn Zebedeusza, i Jan, jego brat;",
+      "sourceRefs": [
+        "orig.MAT.10.2"
+      ]
+    },
+    {
+      "id": "MAT.10.3",
+      "number": 3,
+      "text": "Filip i Bartłomiej; Tomasz i Mateusz, celnik; Jakub, syn Alfeusza, i Tadeusz;",
+      "sourceRefs": [
+        "orig.MAT.10.3"
+      ]
+    },
+    {
+      "id": "MAT.10.4",
+      "number": 4,
+      "text": "Szymon Kananejczyk i Judasz Iskariota, który Go wydał.",
+      "sourceRefs": [
+        "orig.MAT.10.4"
+      ]
+    },
+    {
+      "id": "MAT.10.5",
+      "number": 5,
+      "text": "Tych dwunastu Jezus wysłał, nakazując im: „Nie idźcie drogą pogan i nie wchodźcie do miasta Samarytan.",
+      "sourceRefs": [
+        "orig.MAT.10.5"
+      ]
+    },
+    {
+      "id": "MAT.10.6",
+      "number": 6,
+      "text": "Idźcie raczej do zagubionych owiec domu Izraela.",
+      "sourceRefs": [
+        "orig.MAT.10.6"
+      ]
+    },
+    {
+      "id": "MAT.10.7",
+      "number": 7,
+      "text": "Idąc, głoście: »Przybliżyło się królestwo niebios«.",
+      "sourceRefs": [
+        "orig.MAT.10.7"
+      ]
+    },
+    {
+      "id": "MAT.10.8",
+      "number": 8,
+      "text": "Uzdrawiajcie chorych, wskrzeszajcie umarłych, oczyszczajcie trędowatych, wypędzajcie demony. Darmo otrzymaliście, darmo dawajcie.",
+      "sourceRefs": [
+        "orig.MAT.10.8"
+      ]
+    },
+    {
+      "id": "MAT.10.9",
+      "number": 9,
+      "text": "Nie nabywajcie złota, srebra ani miedzi do swoich pasów,",
+      "sourceRefs": [
+        "orig.MAT.10.9"
+      ]
+    },
+    {
+      "id": "MAT.10.10",
+      "number": 10,
+      "text": "ani torby na drogę, ani dwóch tunik, ani sandałów, ani laski; robotnik bowiem godzien jest swojego pokarmu.",
+      "sourceRefs": [
+        "orig.MAT.10.10"
+      ]
+    },
+    {
+      "id": "MAT.10.11",
+      "number": 11,
+      "text": "Do jakiegokolwiek miasta albo wsi wejdziecie, wypytajcie, kto w niej jest godny, i tam pozostańcie, aż wyjdziecie.",
+      "sourceRefs": [
+        "orig.MAT.10.11"
+      ]
+    },
+    {
+      "id": "MAT.10.12",
+      "number": 12,
+      "text": "Wchodząc do domu, pozdrówcie go.",
+      "sourceRefs": [
+        "orig.MAT.10.12"
+      ]
+    },
+    {
+      "id": "MAT.10.13",
+      "number": 13,
+      "text": "Jeśli dom jest godny, niech wasz pokój na nim spocznie; a jeśli nie jest godny, niech wasz pokój wróci do was.",
+      "sourceRefs": [
+        "orig.MAT.10.13"
+      ]
+    },
+    {
+      "id": "MAT.10.14",
+      "number": 14,
+      "text": "A kto was nie przyjmie ani nie wysłucha waszych słów, wychodząc z tego domu albo miasta, otrząśnijcie proch ze swoich nóg.",
+      "sourceRefs": [
+        "orig.MAT.10.14"
+      ]
+    },
+    {
+      "id": "MAT.10.15",
+      "number": 15,
+      "text": "Zaprawdę mówię wam: lżej będzie ziemi Sodomy i Gomory w dniu sądu niż temu miastu.",
+      "sourceRefs": [
+        "orig.MAT.10.15"
+      ]
+    },
+    {
+      "id": "MAT.10.16",
+      "number": 16,
+      "text": "Oto Ja wysyłam was jak owce między wilki; bądźcie więc roztropni jak węże i niewinni jak gołębice.",
+      "sourceRefs": [
+        "orig.MAT.10.16"
+      ]
+    },
+    {
+      "id": "MAT.10.17",
+      "number": 17,
+      "text": "Strzeżcie się ludzi, bo będą was wydawać sądom i biczować w swoich synagogach.",
+      "sourceRefs": [
+        "orig.MAT.10.17"
+      ]
+    },
+    {
+      "id": "MAT.10.18",
+      "number": 18,
+      "text": "Będziecie też prowadzeni przed namiestników i królów z mojego powodu, na świadectwo im i poganom.",
+      "sourceRefs": [
+        "orig.MAT.10.18"
+      ]
+    },
+    {
+      "id": "MAT.10.19",
+      "number": 19,
+      "text": "Kiedy was wydadzą, nie troszczcie się, jak albo co mówić; w tej godzinie bowiem będzie wam dane, co macie mówić.",
+      "sourceRefs": [
+        "orig.MAT.10.19"
+      ]
+    },
+    {
+      "id": "MAT.10.20",
+      "number": 20,
+      "text": "Bo nie wy jesteście mówiącymi, lecz Duch waszego Ojca, który mówi w was.",
+      "sourceRefs": [
+        "orig.MAT.10.20"
+      ]
+    },
+    {
+      "id": "MAT.10.21",
+      "number": 21,
+      "text": "Brat wyda brata na śmierć i ojciec dziecko; dzieci powstaną przeciw rodzicom i będą ich zabijać.",
+      "sourceRefs": [
+        "orig.MAT.10.21"
+      ]
+    },
+    {
+      "id": "MAT.10.22",
+      "number": 22,
+      "text": "Będziecie znienawidzeni przez wszystkich z powodu mojego imienia; lecz kto wytrwa do końca, ten będzie zbawiony.",
+      "sourceRefs": [
+        "orig.MAT.10.22"
+      ]
+    },
+    {
+      "id": "MAT.10.23",
+      "number": 23,
+      "text": "Kiedy was prześladują w tym mieście, uciekajcie do innego. Zaprawdę bowiem mówię wam: nie zdążycie obejść miast Izraela, aż przyjdzie Syn Człowieczy.",
+      "sourceRefs": [
+        "orig.MAT.10.23"
+      ]
+    },
+    {
+      "id": "MAT.10.24",
+      "number": 24,
+      "text": "Uczeń nie jest nad nauczyciela ani niewolnik nad swojego pana.",
+      "sourceRefs": [
+        "orig.MAT.10.24"
+      ]
+    },
+    {
+      "id": "MAT.10.25",
+      "number": 25,
+      "text": "Dosyć uczniowi, aby był jak jego nauczyciel, a niewolnik jak jego pan. Jeśli gospodarza nazwali Belzebulem, o ileż bardziej jego domowników!",
+      "sourceRefs": [
+        "orig.MAT.10.25"
+      ]
+    },
+    {
+      "id": "MAT.10.26",
+      "number": 26,
+      "text": "Nie bójcie się ich więc; nie ma nic ukrytego, co nie będzie objawione, ani tajnego, co nie będzie poznane.",
+      "sourceRefs": [
+        "orig.MAT.10.26"
+      ]
+    },
+    {
+      "id": "MAT.10.27",
+      "number": 27,
+      "text": "Co mówię wam w ciemności, mówcie w świetle, a co słyszycie na ucho, głoście na dachach.",
+      "sourceRefs": [
+        "orig.MAT.10.27"
+      ]
+    },
+    {
+      "id": "MAT.10.28",
+      "number": 28,
+      "text": "Nie bójcie się tych, którzy zabijają ciało, lecz duszy zabić nie mogą; bójcie się raczej Tego, który może i duszę, i ciało zgubić w gehennie.",
+      "sourceRefs": [
+        "orig.MAT.10.28"
+      ]
+    },
+    {
+      "id": "MAT.10.29",
+      "number": 29,
+      "text": "Czy dwóch wróbli nie sprzedaje się za asa? A żaden z nich nie spadnie na ziemię bez waszego Ojca.",
+      "sourceRefs": [
+        "orig.MAT.10.29"
+      ]
+    },
+    {
+      "id": "MAT.10.30",
+      "number": 30,
+      "text": "U was zaś nawet włosy na głowie wszystkie są policzone.",
+      "sourceRefs": [
+        "orig.MAT.10.30"
+      ]
+    },
+    {
+      "id": "MAT.10.31",
+      "number": 31,
+      "text": "Nie bójcie się więc; jesteście ważniejsi niż wiele wróbli.",
+      "sourceRefs": [
+        "orig.MAT.10.31"
+      ]
+    },
+    {
+      "id": "MAT.10.32",
+      "number": 32,
+      "text": "Każdy więc, kto wyzna Mnie przed ludźmi, tego i Ja wyznam przed moim Ojcem, który jest w niebiosach.",
+      "sourceRefs": [
+        "orig.MAT.10.32"
+      ]
+    },
+    {
+      "id": "MAT.10.33",
+      "number": 33,
+      "text": "Kto zaś zaprze się Mnie przed ludźmi, tego i Ja zaprę się przed moim Ojcem, który jest w niebiosach.",
+      "sourceRefs": [
+        "orig.MAT.10.33"
+      ]
+    },
+    {
+      "id": "MAT.10.34",
+      "number": 34,
+      "text": "Nie myślcie, że przyszedłem przynieść pokój na ziemię; nie przyszedłem przynieść pokoju, lecz miecz.",
+      "sourceRefs": [
+        "orig.MAT.10.34"
+      ]
+    },
+    {
+      "id": "MAT.10.35",
+      "number": 35,
+      "text": "Przyszedłem bowiem poróżnić człowieka z jego ojcem, córkę z jej matką i synową z jej teściową;",
+      "sourceRefs": [
+        "orig.MAT.10.35"
+      ]
+    },
+    {
+      "id": "MAT.10.36",
+      "number": 36,
+      "text": "i nieprzyjaciółmi człowieka będą jego domownicy.",
+      "sourceRefs": [
+        "orig.MAT.10.36"
+      ]
+    },
+    {
+      "id": "MAT.10.37",
+      "number": 37,
+      "text": "Kto miłuje ojca albo matkę bardziej niż Mnie, nie jest Mnie godzien; i kto miłuje syna albo córkę bardziej niż Mnie, nie jest Mnie godzien.",
+      "sourceRefs": [
+        "orig.MAT.10.37"
+      ]
+    },
+    {
+      "id": "MAT.10.38",
+      "number": 38,
+      "text": "Kto nie bierze swojego krzyża i nie idzie za Mną, nie jest Mnie godzien.",
+      "sourceRefs": [
+        "orig.MAT.10.38"
+      ]
+    },
+    {
+      "id": "MAT.10.39",
+      "number": 39,
+      "text": "Kto znalazł swoje życie, straci je, a kto stracił swoje życie z mojego powodu, znajdzie je.",
+      "sourceRefs": [
+        "orig.MAT.10.39"
+      ]
+    },
+    {
+      "id": "MAT.10.40",
+      "number": 40,
+      "text": "Kto was przyjmuje, Mnie przyjmuje, a kto Mnie przyjmuje, przyjmuje Tego, który Mnie posłał.",
+      "sourceRefs": [
+        "orig.MAT.10.40"
+      ]
+    },
+    {
+      "id": "MAT.10.41",
+      "number": 41,
+      "text": "Kto przyjmuje proroka jako proroka, otrzyma zapłatę proroka, a kto przyjmuje sprawiedliwego jako sprawiedliwego, otrzyma zapłatę sprawiedliwego.",
+      "sourceRefs": [
+        "orig.MAT.10.41"
+      ]
+    },
+    {
+      "id": "MAT.10.42",
+      "number": 42,
+      "text": "A kto napoi jednego z tych małych tylko kubkiem zimnej wody jako ucznia, zaprawdę mówię wam: nie straci swojej zapłaty”.",
+      "sourceRefs": [
+        "orig.MAT.10.42"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.MAT.10.1",
+      "verseNumber": 1,
+      "text": "Καὶ προσκαλεσάμενος τοὺς δώδεκα μαθητὰς αὐτοῦ ἔδωκεν αὐτοῖς ἐξουσίαν πνευμάτων ἀκαθάρτων ὥστε ἐκβάλλειν αὐτὰ καὶ θεραπεύειν πᾶσαν νόσον καὶ πᾶσαν μαλακίαν. Kai proskalesamenos toys dōdeka mathētas aytoy edōken aytois exoysian pneymatōn akathartōn ōste ekballein ayta kai therapeyein pasan noson kai pasan malakian. Lematy: καί, προσκαλέομαι, ὁ, δώδεκα, μαθητής, αὐτός, δίδωμι, ἐξουσία, πνεῦμα, ἀκάθαρτος, ὥστε, ἐκβάλλω, θεραπεύω, πᾶς, νόσος, μαλακία."
+    },
+    {
+      "id": "orig.MAT.10.2",
+      "verseNumber": 2,
+      "text": "τῶν δὲ δώδεκα ἀποστόλων τὰ ὀνόματά ἐστιν ταῦτα· πρῶτος Σίμων ὁ λεγόμενος Πέτρος καὶ Ἀνδρέας ὁ ἀδελφὸς ⸀αὐτοῦ, Ἰάκωβος ὁ τοῦ Ζεβεδαίου καὶ Ἰωάννης ὁ ἀδελφὸς αὐτοῦ, tōn de dōdeka apostolōn ta onomata estin tayta· prōtos Simōn o legomenos Petros kai Andreas o adelphos aytoy, Iakōbos o toy Zebedaioy kai Iōannēs o adelphos aytoy, Lematy: ὁ, δέ, δώδεκα, ἀπόστολος, ὄνομα, εἰμί, οὗτος, πρῶτος, Σίμων, λέγω, Πέτρος, καί, Ἀνδρέας, ἀδελφός, αὐτός, Ἰάκωβος, Ζεβεδαῖος, Ἰωάννης."
+    },
+    {
+      "id": "orig.MAT.10.3",
+      "verseNumber": 3,
+      "text": "Φίλιππος καὶ Βαρθολομαῖος, Θωμᾶς καὶ Μαθθαῖος ὁ τελώνης, Ἰάκωβος ὁ τοῦ Ἁλφαίου καὶ ⸀Θαδδαῖος, Philippos kai Bartholomaios, Thōmas kai Maththaios o telōnēs, Iakōbos o toy Alphaioy kai Thaddaios, Lematy: Φίλιππος, καί, Βαρθολομαῖος, Θωμᾶς, Μαθθαῖος, ὁ, τελώνης, Ἰάκωβος, Ἁλφαῖος, Θαδδαῖος."
+    },
+    {
+      "id": "orig.MAT.10.4",
+      "verseNumber": 4,
+      "text": "Σίμων ὁ ⸀Καναναῖος καὶ Ἰούδας ⸀ὁ Ἰσκαριώτης ὁ καὶ παραδοὺς αὐτόν. Simōn o Kananaios kai Ioydas o Iskariōtēs o kai paradoys ayton. Lematy: Σίμων, ὁ, Καναναῖος, καί, Ἰούδας, Ἰσκαριώτης, παραδίδωμι, αὐτός."
+    },
+    {
+      "id": "orig.MAT.10.5",
+      "verseNumber": 5,
+      "text": "Τούτους τοὺς δώδεκα ἀπέστειλεν ὁ Ἰησοῦς παραγγείλας αὐτοῖς λέγων· Εἰς ὁδὸν ἐθνῶν μὴ ἀπέλθητε καὶ εἰς πόλιν Σαμαριτῶν μὴ εἰσέλθητε· Toytoys toys dōdeka apesteilen o Iēsoys paraggeilas aytois legōn· Eis odon ethnōn mē apelthēte kai eis polin Samaritōn mē eiselthēte· Lematy: οὗτος, ὁ, δώδεκα, ἀποστέλλω, Ἰησοῦς, παραγγέλλω, αὐτός, λέγω, εἰς, ὁδός, ἔθνος, μή, ἀπέρχομαι, καί, πόλις, Σαμαρίτης, εἰσέρχομαι."
+    },
+    {
+      "id": "orig.MAT.10.6",
+      "verseNumber": 6,
+      "text": "πορεύεσθε δὲ μᾶλλον πρὸς τὰ πρόβατα τὰ ἀπολωλότα οἴκου Ἰσραήλ. poreyesthe de mallon pros ta probata ta apolōlota oikoy Israēl. Lematy: πορεύομαι, δέ, μᾶλλον, πρός, ὁ, πρόβατον, ἀπόλλυμι, οἶκος, Ἰσραήλ."
+    },
+    {
+      "id": "orig.MAT.10.7",
+      "verseNumber": 7,
+      "text": "πορευόμενοι δὲ κηρύσσετε λέγοντες ὅτι Ἤγγικεν ἡ βασιλεία τῶν οὐρανῶν. poreyomenoi de kēryssete legontes oti Ēggiken ē basileia tōn oyranōn. Lematy: πορεύομαι, δέ, κηρύσσω, λέγω, ὅτι, ἐγγίζω, ὁ, βασιλεία, οὐρανός."
+    },
+    {
+      "id": "orig.MAT.10.8",
+      "verseNumber": 8,
+      "text": "ἀσθενοῦντας θεραπεύετε, ⸂νεκροὺς ἐγείρετε⸃, λεπροὺς καθαρίζετε, δαιμόνια ἐκβάλλετε· δωρεὰν ἐλάβετε, δωρεὰν δότε. asthenoyntas therapeyete, nekroys egeirete, leproys katharizete, daimonia ekballete· dōrean elabete, dōrean dote. Lematy: ἀσθενέω, θεραπεύω, νεκρός, ἐγείρω, λεπρός, καθαρίζω, δαιμόνιον, ἐκβάλλω, δωρεάν, λαμβάνω, δίδωμι."
+    },
+    {
+      "id": "orig.MAT.10.9",
+      "verseNumber": 9,
+      "text": "μὴ κτήσησθε χρυσὸν μηδὲ ἄργυρον μηδὲ χαλκὸν εἰς τὰς ζώνας ὑμῶν, mē ktēsēsthe chryson mēde argyron mēde chalkon eis tas zōnas ymōn, Lematy: μή, κτάομαι, χρυσός, μηδέ, ἄργυρος, χαλκός, εἰς, ὁ, ζώνη, σύ."
+    },
+    {
+      "id": "orig.MAT.10.10",
+      "verseNumber": 10,
+      "text": "μὴ πήραν εἰς ὁδὸν μηδὲ δύο χιτῶνας μηδὲ ὑποδήματα μηδὲ ⸀ῥάβδον· ἄξιος γὰρ ὁ ἐργάτης τῆς τροφῆς ⸀αὐτοῦ. mē pēran eis odon mēde dyo chitōnas mēde ypodēmata mēde rabdon· axios gar o ergatēs tēs trophēs aytoy. Lematy: μή, πήρα, εἰς, ὁδός, μηδέ, δύο, χιτών, ὑπόδημα, ῥάβδος, ἄξιος, γάρ, ὁ, ἐργάτης, τροφή, αὐτός."
+    },
+    {
+      "id": "orig.MAT.10.11",
+      "verseNumber": 11,
+      "text": "εἰς ἣν δ’ ἂν πόλιν ἢ κώμην εἰσέλθητε, ἐξετάσατε τίς ἐν αὐτῇ ἄξιός ἐστιν· κἀκεῖ μείνατε ἕως ἂν ἐξέλθητε. eis ēn d’ an polin ē kōmēn eiselthēte, exetasate tis en aytē axios estin· kakei meinate eōs an exelthēte. Lematy: εἰς, ὅς, δέ, ἄν, πόλις, ἤ, κώμη, εἰσέρχομαι, ἐξετάζω, τίς, ἐν, αὐτός, ἄξιος, εἰμί, κἀκεῖ, μένω, ἕως, ἐξέρχομαι."
+    },
+    {
+      "id": "orig.MAT.10.12",
+      "verseNumber": 12,
+      "text": "εἰσερχόμενοι δὲ εἰς τὴν οἰκίαν ἀσπάσασθε αὐτήν· eiserchomenoi de eis tēn oikian aspasasthe aytēn· Lematy: εἰσέρχομαι, δέ, εἰς, ὁ, οἰκία, ἀσπάζομαι, αὐτός."
+    },
+    {
+      "id": "orig.MAT.10.13",
+      "verseNumber": 13,
+      "text": "καὶ ἐὰν μὲν ᾖ ἡ οἰκία ἀξία, ἐλθάτω ἡ εἰρήνη ὑμῶν ἐπ’ αὐτήν· ἐὰν δὲ μὴ ᾖ ἀξία, ἡ εἰρήνη ὑμῶν ⸀πρὸς ὑμᾶς ἐπιστραφήτω. kai ean men ē ē oikia axia, elthatō ē eirēnē ymōn ep’ aytēn· ean de mē ē axia, ē eirēnē ymōn pros ymas epistraphētō. Lematy: καί, ἐάν, μέν, εἰμί, ὁ, οἰκία, ἄξιος, ἔρχομαι, εἰρήνη, σύ, ἐπί, αὐτός, δέ, μή, πρός, ἐπιστρέφω."
+    },
+    {
+      "id": "orig.MAT.10.14",
+      "verseNumber": 14,
+      "text": "καὶ ὃς ⸀ἂν μὴ δέξηται ὑμᾶς μηδὲ ἀκούσῃ τοὺς λόγους ὑμῶν, ἐξερχόμενοι ⸀ἔξω τῆς οἰκίας ἢ τῆς πόλεως ἐκείνης ἐκτινάξατε τὸν κονιορτὸν τῶν ποδῶν ὑμῶν. kai os an mē dexētai ymas mēde akoysē toys logoys ymōn, exerchomenoi exō tēs oikias ē tēs poleōs ekeinēs ektinaxate ton koniorton tōn podōn ymōn. Lematy: καί, ὅς, ἄν, μή, δέχομαι, σύ, μηδέ, ἀκούω, ὁ, λόγος, ἐξέρχομαι, ἔξω, οἰκία, ἤ, πόλις, ἐκεῖνος, ἐκτινάσσω, κονιορτός, πούς."
+    },
+    {
+      "id": "orig.MAT.10.15",
+      "verseNumber": 15,
+      "text": "ἀμὴν λέγω ὑμῖν, ἀνεκτότερον ἔσται γῇ Σοδόμων καὶ Γομόρρων ἐν ἡμέρᾳ κρίσεως ἢ τῇ πόλει ἐκείνῃ. amēn legō ymin, anektoteron estai gē Sodomōn kai Gomorrōn en ēmera kriseōs ē tē polei ekeinē. Lematy: ἀμήν, λέγω, σύ, ἀνεκτός, εἰμί, γῆ, Σόδομα, καί, Γόμορρα, ἐν, ἡμέρα, κρίσις, ἤ, ὁ, πόλις, ἐκεῖνος."
+    },
+    {
+      "id": "orig.MAT.10.16",
+      "verseNumber": 16,
+      "text": "Ἰδοὺ ἐγὼ ἀποστέλλω ὑμᾶς ὡς πρόβατα ἐν μέσῳ λύκων· γίνεσθε οὖν φρόνιμοι ὡς οἱ ὄφεις καὶ ἀκέραιοι ὡς αἱ περιστεραί. Idoy egō apostellō ymas ōs probata en mesō lykōn· ginesthe oyn phronimoi ōs oi opheis kai akeraioi ōs ai peristerai. Lematy: ἰδού, ἐγώ, ἀποστέλλω, σύ, ὡς, πρόβατον, ἐν, μέσος, λύκος, γίνομαι, οὖν, φρόνιμος, ὁ, ὄφις, καί, ἀκέραιος, περιστερά."
+    },
+    {
+      "id": "orig.MAT.10.17",
+      "verseNumber": 17,
+      "text": "προσέχετε δὲ ἀπὸ τῶν ἀνθρώπων· παραδώσουσιν γὰρ ὑμᾶς εἰς συνέδρια, καὶ ἐν ταῖς συναγωγαῖς αὐτῶν μαστιγώσουσιν ὑμᾶς· prosechete de apo tōn anthrōpōn· paradōsoysin gar ymas eis synedria, kai en tais synagōgais aytōn mastigōsoysin ymas· Lematy: προσέχω, δέ, ἀπό, ὁ, ἄνθρωπος, παραδίδωμι, γάρ, σύ, εἰς, συνέδριον, καί, ἐν, συναγωγή, αὐτός, μαστιγόω."
+    },
+    {
+      "id": "orig.MAT.10.18",
+      "verseNumber": 18,
+      "text": "καὶ ἐπὶ ἡγεμόνας δὲ καὶ βασιλεῖς ἀχθήσεσθε ἕνεκεν ἐμοῦ εἰς μαρτύριον αὐτοῖς καὶ τοῖς ἔθνεσιν. kai epi ēgemonas de kai basileis achthēsesthe eneken emoy eis martyrion aytois kai tois ethnesin. Lematy: καί, ἐπί, ἡγεμών, δέ, βασιλεύς, ἄγω, ἕνεκεν, ἐγώ, εἰς, μαρτύριον, αὐτός, ὁ, ἔθνος."
+    },
+    {
+      "id": "orig.MAT.10.19",
+      "verseNumber": 19,
+      "text": "ὅταν δὲ ⸀παραδῶσιν ὑμᾶς, μὴ μεριμνήσητε πῶς ἢ τί λαλήσητε· δοθήσεται γὰρ ὑμῖν ἐν ἐκείνῃ τῇ ὥρᾳ τί ⸀λαλήσητε· otan de paradōsin ymas, mē merimnēsēte pōs ē ti lalēsēte· dothēsetai gar ymin en ekeinē tē ōra ti lalēsēte· Lematy: ὅταν, δέ, παραδίδωμι, σύ, μή, μεριμνάω, πῶς, ἤ, τίς, λαλέω, δίδωμι, γάρ, ἐν, ἐκεῖνος, ὁ, ὥρα."
+    },
+    {
+      "id": "orig.MAT.10.20",
+      "verseNumber": 20,
+      "text": "οὐ γὰρ ὑμεῖς ἐστε οἱ λαλοῦντες ἀλλὰ τὸ πνεῦμα τοῦ πατρὸς ὑμῶν τὸ λαλοῦν ἐν ὑμῖν. oy gar ymeis este oi laloyntes alla to pneyma toy patros ymōn to laloyn en ymin. Lematy: οὐ, γάρ, σύ, εἰμί, ὁ, λαλέω, ἀλλά, πνεῦμα, πατήρ, ἐν."
+    },
+    {
+      "id": "orig.MAT.10.21",
+      "verseNumber": 21,
+      "text": "παραδώσει δὲ ἀδελφὸς ἀδελφὸν εἰς θάνατον καὶ πατὴρ τέκνον, καὶ ἐπαναστήσονται τέκνα ἐπὶ γονεῖς καὶ θανατώσουσιν αὐτούς. paradōsei de adelphos adelphon eis thanaton kai patēr teknon, kai epanastēsontai tekna epi goneis kai thanatōsoysin aytoys. Lematy: παραδίδωμι, δέ, ἀδελφός, εἰς, θάνατος, καί, πατήρ, τέκνον, ἐπανίσταμαι, ἐπί, γονεύς, θανατόω, αὐτός."
+    },
+    {
+      "id": "orig.MAT.10.22",
+      "verseNumber": 22,
+      "text": "καὶ ἔσεσθε μισούμενοι ὑπὸ πάντων διὰ τὸ ὄνομά μου· ὁ δὲ ὑπομείνας εἰς τέλος οὗτος σωθήσεται. kai esesthe misoymenoi ypo pantōn dia to onoma moy· o de ypomeinas eis telos oytos sōthēsetai. Lematy: καί, εἰμί, μισέω, ὑπό, πᾶς, διά, ὁ, ὄνομα, ἐγώ, δέ, ὑπομένω, εἰς, τέλος, οὗτος, σῴζω."
+    },
+    {
+      "id": "orig.MAT.10.23",
+      "verseNumber": 23,
+      "text": "ὅταν δὲ διώκωσιν ὑμᾶς ἐν τῇ πόλει ταύτῃ, φεύγετε εἰς τὴν ⸀ἑτέραν· ἀμὴν γὰρ λέγω ὑμῖν, οὐ μὴ τελέσητε τὰς πόλεις ⸀τοῦ Ἰσραὴλ ἕως ⸀ἂν ἔλθῃ ὁ υἱὸς τοῦ ἀνθρώπου. otan de diōkōsin ymas en tē polei taytē, pheygete eis tēn eteran· amēn gar legō ymin, oy mē telesēte tas poleis toy Israēl eōs an elthē o yios toy anthrōpoy. Lematy: ὅταν, δέ, διώκω, σύ, ἐν, ὁ, πόλις, οὗτος, φεύγω, εἰς, ἕτερος, ἀμήν, γάρ, λέγω, οὐ, μή, τελέω, Ἰσραήλ, ἕως, ἄν, ἔρχομαι, υἱός, ἄνθρωπος."
+    },
+    {
+      "id": "orig.MAT.10.24",
+      "verseNumber": 24,
+      "text": "Οὐκ ἔστιν μαθητὴς ὑπὲρ τὸν διδάσκαλον οὐδὲ δοῦλος ὑπὲρ τὸν κύριον αὐτοῦ. Oyk estin mathētēs yper ton didaskalon oyde doylos yper ton kyrion aytoy. Lematy: οὐ, εἰμί, μαθητής, ὑπέρ, ὁ, διδάσκαλος, οὐδέ, δοῦλος, κύριος, αὐτός."
+    },
+    {
+      "id": "orig.MAT.10.25",
+      "verseNumber": 25,
+      "text": "ἀρκετὸν τῷ μαθητῇ ἵνα γένηται ὡς ὁ διδάσκαλος αὐτοῦ, καὶ ὁ δοῦλος ὡς ὁ κύριος αὐτοῦ. εἰ τὸν οἰκοδεσπότην Βεελζεβοὺλ ⸀ἐπεκάλεσαν, πόσῳ μᾶλλον τοὺς οἰκιακοὺς αὐτοῦ. arketon tō mathētē ina genētai ōs o didaskalos aytoy, kai o doylos ōs o kyrios aytoy. ei ton oikodespotēn Beelzeboyl epekalesan, posō mallon toys oikiakoys aytoy. Lematy: ἀρκετός, ὁ, μαθητής, ἵνα, γίνομαι, ὡς, διδάσκαλος, αὐτός, καί, δοῦλος, κύριος, εἰ, οἰκοδεσπότης, Βεελζεβούλ, ἐπικαλέω, πόσος, μᾶλλον, οἰκιακός."
+    },
+    {
+      "id": "orig.MAT.10.26",
+      "verseNumber": 26,
+      "text": "Μὴ οὖν φοβηθῆτε αὐτούς· οὐδὲν γάρ ἐστιν κεκαλυμμένον ὃ οὐκ ἀποκαλυφθήσεται, καὶ κρυπτὸν ὃ οὐ γνωσθήσεται. Mē oyn phobēthēte aytoys· oyden gar estin kekalymmenon o oyk apokalyphthēsetai, kai krypton o oy gnōsthēsetai. Lematy: μή, οὖν, φοβέομαι, αὐτός, οὐδείς, γάρ, εἰμί, καλύπτω, ὅς, οὐ, ἀποκαλύπτω, καί, κρυπτός, γινώσκω."
+    },
+    {
+      "id": "orig.MAT.10.27",
+      "verseNumber": 27,
+      "text": "ὃ λέγω ὑμῖν ἐν τῇ σκοτίᾳ, εἴπατε ἐν τῷ φωτί· καὶ ὃ εἰς τὸ οὖς ἀκούετε, κηρύξατε ἐπὶ τῶν δωμάτων. o legō ymin en tē skotia, eipate en tō phōti· kai o eis to oys akoyete, kēryxate epi tōn dōmatōn. Lematy: ὅς, λέγω, σύ, ἐν, ὁ, σκοτία, φῶς, καί, εἰς, οὖς, ἀκούω, κηρύσσω, ἐπί, δῶμα."
+    },
+    {
+      "id": "orig.MAT.10.28",
+      "verseNumber": 28,
+      "text": "καὶ μὴ ⸀φοβεῖσθε ἀπὸ τῶν ἀποκτεννόντων τὸ σῶμα τὴν δὲ ψυχὴν μὴ δυναμένων ἀποκτεῖναι· ⸁φοβεῖσθε δὲ μᾶλλον τὸν δυνάμενον ⸀καὶ ψυχὴν ⸁καὶ σῶμα ἀπολέσαι ἐν γεέννῃ. kai mē phobeisthe apo tōn apoktennontōn to sōma tēn de psychēn mē dynamenōn apokteinai· phobeisthe de mallon ton dynamenon kai psychēn kai sōma apolesai en geennē. Lematy: καί, μή, φοβέομαι, ἀπό, ὁ, ἀποκτείνω, σῶμα, δέ, ψυχή, δύναμαι, μᾶλλον, ἀπόλλυμι, ἐν, γέεννα."
+    },
+    {
+      "id": "orig.MAT.10.29",
+      "verseNumber": 29,
+      "text": "οὐχὶ δύο στρουθία ἀσσαρίου πωλεῖται; καὶ ἓν ἐξ αὐτῶν οὐ πεσεῖται ἐπὶ τὴν γῆν ἄνευ τοῦ πατρὸς ὑμῶν. oychi dyo stroythia assarioy pōleitai; kai en ex aytōn oy peseitai epi tēn gēn aney toy patros ymōn. Lematy: οὐχί, δύο, στρουθίον, ἀσσάριον, πωλέω, καί, εἷς, ἐκ, αὐτός, οὐ, πίπτω, ἐπί, ὁ, γῆ, ἄνευ, πατήρ, σύ."
+    },
+    {
+      "id": "orig.MAT.10.30",
+      "verseNumber": 30,
+      "text": "ὑμῶν δὲ καὶ αἱ τρίχες τῆς κεφαλῆς πᾶσαι ἠριθμημέναι εἰσίν. ymōn de kai ai triches tēs kephalēs pasai ērithmēmenai eisin. Lematy: σύ, δέ, καί, ὁ, θρίξ, κεφαλή, πᾶς, ἀριθμέω, εἰμί."
+    },
+    {
+      "id": "orig.MAT.10.31",
+      "verseNumber": 31,
+      "text": "μὴ οὖν ⸀φοβεῖσθε· πολλῶν στρουθίων διαφέρετε ὑμεῖς. mē oyn phobeisthe· pollōn stroythiōn diapherete ymeis. Lematy: μή, οὖν, φοβέομαι, πολύς, στρουθίον, διαφέρω, σύ."
+    },
+    {
+      "id": "orig.MAT.10.32",
+      "verseNumber": 32,
+      "text": "Πᾶς οὖν ὅστις ὁμολογήσει ἐν ἐμοὶ ἔμπροσθεν τῶν ἀνθρώπων, ὁμολογήσω κἀγὼ ἐν αὐτῷ ἔμπροσθεν τοῦ πατρός μου τοῦ ⸀ἐν οὐρανοῖς· Pas oyn ostis omologēsei en emoi emprosthen tōn anthrōpōn, omologēsō kagō en aytō emprosthen toy patros moy toy en oyranois· Lematy: πᾶς, οὖν, ὅστις, ὁμολογέω, ἐν, ἐγώ, ἔμπροσθεν, ὁ, ἄνθρωπος, κἀγώ, αὐτός, πατήρ, οὐρανός."
+    },
+    {
+      "id": "orig.MAT.10.33",
+      "verseNumber": 33,
+      "text": "ὅστις ⸂δ’ ἂν⸃ ἀρνήσηταί με ἔμπροσθεν τῶν ἀνθρώπων, ἀρνήσομαι ⸂κἀγὼ αὐτὸν⸃ ἔμπροσθεν τοῦ πατρός μου τοῦ ⸀ἐν οὐρανοῖς. ostis d’ an arnēsētai me emprosthen tōn anthrōpōn, arnēsomai kagō ayton emprosthen toy patros moy toy en oyranois. Lematy: ὅστις, δέ, ἄν, ἀρνέομαι, ἐγώ, ἔμπροσθεν, ὁ, ἄνθρωπος, κἀγώ, αὐτός, πατήρ, ἐν, οὐρανός."
+    },
+    {
+      "id": "orig.MAT.10.34",
+      "verseNumber": 34,
+      "text": "Μὴ νομίσητε ὅτι ἦλθον βαλεῖν εἰρήνην ἐπὶ τὴν γῆν· οὐκ ἦλθον βαλεῖν εἰρήνην ἀλλὰ μάχαιραν. Mē nomisēte oti ēlthon balein eirēnēn epi tēn gēn· oyk ēlthon balein eirēnēn alla machairan. Lematy: μή, νομίζω, ὅτι, ἔρχομαι, βάλλω, εἰρήνη, ἐπί, ὁ, γῆ, οὐ, ἀλλά, μάχαιρα."
+    },
+    {
+      "id": "orig.MAT.10.35",
+      "verseNumber": 35,
+      "text": "ἦλθον γὰρ διχάσαι ἄνθρωπον κατὰ τοῦ πατρὸς αὐτοῦ καὶ θυγατέρα κατὰ τῆς μητρὸς αὐτῆς καὶ νύμφην κατὰ τῆς πενθερᾶς αὐτῆς, ēlthon gar dichasai anthrōpon kata toy patros aytoy kai thygatera kata tēs mētros aytēs kai nymphēn kata tēs pentheras aytēs, Lematy: ἔρχομαι, γάρ, διχάζω, ἄνθρωπος, κατά, ὁ, πατήρ, αὐτός, καί, θυγάτηρ, μήτηρ, νύμφη, πενθερά."
+    },
+    {
+      "id": "orig.MAT.10.36",
+      "verseNumber": 36,
+      "text": "καὶ ἐχθροὶ τοῦ ἀνθρώπου οἱ οἰκιακοὶ αὐτοῦ. kai echthroi toy anthrōpoy oi oikiakoi aytoy. Lematy: καί, ἐχθρός, ὁ, ἄνθρωπος, οἰκιακός, αὐτός."
+    },
+    {
+      "id": "orig.MAT.10.37",
+      "verseNumber": 37,
+      "text": "ὁ φιλῶν πατέρα ἢ μητέρα ὑπὲρ ἐμὲ οὐκ ἔστιν μου ἄξιος· καὶ ὁ φιλῶν υἱὸν ἢ θυγατέρα ὑπὲρ ἐμὲ οὐκ ἔστιν μου ἄξιος· o philōn patera ē mētera yper eme oyk estin moy axios· kai o philōn yion ē thygatera yper eme oyk estin moy axios· Lematy: ὁ, φιλέω, πατήρ, ἤ, μήτηρ, ὑπέρ, ἐγώ, οὐ, εἰμί, ἄξιος, καί, υἱός, θυγάτηρ."
+    },
+    {
+      "id": "orig.MAT.10.38",
+      "verseNumber": 38,
+      "text": "καὶ ὃς οὐ λαμβάνει τὸν σταυρὸν αὐτοῦ καὶ ἀκολουθεῖ ὀπίσω μου, οὐκ ἔστιν μου ἄξιος. kai os oy lambanei ton stayron aytoy kai akoloythei opisō moy, oyk estin moy axios. Lematy: καί, ὅς, οὐ, λαμβάνω, ὁ, σταυρός, αὐτός, ἀκολουθέω, ὀπίσω, ἐγώ, εἰμί, ἄξιος."
+    },
+    {
+      "id": "orig.MAT.10.39",
+      "verseNumber": 39,
+      "text": "ὁ εὑρὼν τὴν ψυχὴν αὐτοῦ ἀπολέσει αὐτήν, καὶ ὁ ἀπολέσας τὴν ψυχὴν αὐτοῦ ἕνεκεν ἐμοῦ εὑρήσει αὐτήν. o eyrōn tēn psychēn aytoy apolesei aytēn, kai o apolesas tēn psychēn aytoy eneken emoy eyrēsei aytēn. Lematy: ὁ, εὑρίσκω, ψυχή, αὐτός, ἀπόλλυμι, καί, ἕνεκεν, ἐγώ."
+    },
+    {
+      "id": "orig.MAT.10.40",
+      "verseNumber": 40,
+      "text": "Ὁ δεχόμενος ὑμᾶς ἐμὲ δέχεται, καὶ ὁ ἐμὲ δεχόμενος δέχεται τὸν ἀποστείλαντά με. O dechomenos ymas eme dechetai, kai o eme dechomenos dechetai ton aposteilanta me. Lematy: ὁ, δέχομαι, σύ, ἐγώ, καί, ἀποστέλλω."
+    },
+    {
+      "id": "orig.MAT.10.41",
+      "verseNumber": 41,
+      "text": "ὁ δεχόμενος προφήτην εἰς ὄνομα προφήτου μισθὸν προφήτου λήμψεται, καὶ ὁ δεχόμενος δίκαιον εἰς ὄνομα δικαίου μισθὸν δικαίου λήμψεται. o dechomenos prophētēn eis onoma prophētoy misthon prophētoy lēmpsetai, kai o dechomenos dikaion eis onoma dikaioy misthon dikaioy lēmpsetai. Lematy: ὁ, δέχομαι, προφήτης, εἰς, ὄνομα, μισθός, λαμβάνω, καί, δίκαιος."
+    },
+    {
+      "id": "orig.MAT.10.42",
+      "verseNumber": 42,
+      "text": "καὶ ὃς ⸀ἂν ποτίσῃ ἕνα τῶν μικρῶν τούτων ποτήριον ψυχροῦ μόνον εἰς ὄνομα μαθητοῦ, ἀμὴν λέγω ὑμῖν, οὐ μὴ ἀπολέσῃ τὸν μισθὸν αὐτοῦ. kai os an potisē ena tōn mikrōn toytōn potērion psychroy monon eis onoma mathētoy, amēn legō ymin, oy mē apolesē ton misthon aytoy. Lematy: καί, ὅς, ἄν, ποτίζω, εἷς, ὁ, μικρός, οὗτος, ποτήριον, ψυχρός, μόνον, εἰς, ὄνομα, μαθητής, ἀμήν, λέγω, σύ, οὐ, μή, ἀπόλλυμι, μισθός, αὐτός."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.MAT.10.1",
+      "title": "Warstwa Głębia",
+      "text": "Dwunastu nazwanych po imieniu, z Judaszem Iskariotą i dopiskiem „który Go wydał” już przy wysłaniu. Posłanie w tym rozdziale jest do zagubionych owiec domu Izraela, nie drogą pogan ani do miast Samarytan; tekst zachowuję w tej kolejności, bez przenoszenia późniejszych posłań wstecz. „Darmo otrzymaliście, darmo dawajcie” i lekki bagaż: robotnik godzien pokarmu, pokój domu, proch z nóg. Prześladowanie opisane bez złudzeń, a w środku: Duch Ojca mówi, włosy policzone, wróble i Ojciec. Miecz, podział domu, krzyż i utrata życia stoją obok kubka zimnej wody dla jednego z małych — wielkość i małość w jednym posłaniu. Karty decyzji Καναναῖος (werset czwarty). Źródło ma formę Kananejczyk. A) zachować „Kananejczyk” (rekomenduję; wierność podstawie) czy B) „Gorliwy” jako objaśnienie przydomka? Status: YELLOW. ψυχή (wersety dwudziesty ósmy i trzydziesty dziewiąty). A) „dusza” w dwudziestym ósmym i „życie” w trzydziestym dziewiątym (rekomenduję; kontekst) czy B) wszędzie „życie” dla spójności słowa? Status: YELLOW. ἀσσάριον (werset dwudziesty dziewiąty). A) „as” z objaśnieniem w Głębi jako drobna moneta (rekomenduję) czy B) „grosz” współcześnie? Status: YELLOW. εἰς ὄνομα (wersety czterdziesty pierwszy i czterdziesty drugi). A) „jako proroka / jako ucznia” (rekomenduję; sens) czy B) dosłownie „w imieniu proroka / ucznia”? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli SBLGNT / MorphGNT, lokalny plik źródłowy 61-Mt-morphgnt.txt — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety greckie: 42; wersety Przekładu: 42; karty YELLOW: 4; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.MAT.10.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Jezus wysyła owce między wilki i obiecuje Ducha Ojca oraz troskę o każdy włos. Pytania: Czy daję darmo, co darmo otrzymałem? Czy wyznaję Go przed ludźmi i biorę krzyż? Gest na dziś: podaj komuś „kubek zimnej wody” — małą, konkretną pomoc w imię ucznia. Modlitwa: Panie, poślij mnie z pokojem i odwagą; niech Twój Duch mówi przeze mnie. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

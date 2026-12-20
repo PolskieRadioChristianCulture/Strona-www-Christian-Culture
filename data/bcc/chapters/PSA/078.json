@@ -1,0 +1,984 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 78",
+  "chapter": 78,
+  "chapterTitle": "Księga Psalmów — Rozdział 78",
+  "expectedVerseCount": 71,
+  "edition": "bcc-pl",
+  "revision": "0.8.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/78/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Maskil Asafa."
+  },
+  "pericopes": [
+    {
+      "title": "Opowiem przyszłemu pokoleniu",
+      "startVerse": 1,
+      "endVerse": 71
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.78.1",
+      "number": 1,
+      "text": "Otworzę usta w przypowieści, wypowiem zagadki z dawnych dni.",
+      "sourceRefs": [
+        "orig.PSA.78.1"
+      ]
+    },
+    {
+      "id": "PSA.78.2",
+      "number": 2,
+      "text": "Co usłyszeliśmy i poznaliśmy, co ojcowie nam opowiedzieli,",
+      "sourceRefs": [
+        "orig.PSA.78.2"
+      ]
+    },
+    {
+      "id": "PSA.78.3",
+      "number": 3,
+      "text": "nie zataimy przed ich synami, przed przyszłym pokoleniem, opowiadając chwałę PANA, Jego moc i cuda, których dokonał.",
+      "sourceRefs": [
+        "orig.PSA.78.3"
+      ]
+    },
+    {
+      "id": "PSA.78.4",
+      "number": 4,
+      "text": "Ustanowił świadectwo w Jakubie i prawo położył w Izraelu, nakazując naszym ojcom oznajmiać je swoim synom,",
+      "sourceRefs": [
+        "orig.PSA.78.4"
+      ]
+    },
+    {
+      "id": "PSA.78.5",
+      "number": 5,
+      "text": "aby poznało je przyszłe pokolenie, synowie, którzy się urodzą; aby powstali i opowiadali swoim synom,",
+      "sourceRefs": [
+        "orig.PSA.78.5"
+      ]
+    },
+    {
+      "id": "PSA.78.6",
+      "number": 6,
+      "text": "aby w Bogu pokładali swoją ufność, nie zapominali dzieł Boga i strzegli Jego przykazań;",
+      "sourceRefs": [
+        "orig.PSA.78.6"
+      ]
+    },
+    {
+      "id": "PSA.78.7",
+      "number": 7,
+      "text": "aby nie byli jak ich ojcowie, pokolenie krnąbrne i buntownicze, pokolenie, które nie utwierdziło swego serca i którego duch nie był wierny Bogu.",
+      "sourceRefs": [
+        "orig.PSA.78.7"
+      ]
+    },
+    {
+      "id": "PSA.78.8",
+      "number": 8,
+      "text": "Synowie Efraima, uzbrojeni, strzelający z łuku, zawrócili w dniu bitwy.",
+      "sourceRefs": [
+        "orig.PSA.78.8"
+      ]
+    },
+    {
+      "id": "PSA.78.9",
+      "number": 9,
+      "text": "Nie strzegli przymierza Boga i odmówili chodzić według Jego prawa.",
+      "sourceRefs": [
+        "orig.PSA.78.9"
+      ]
+    },
+    {
+      "id": "PSA.78.10",
+      "number": 10,
+      "text": "Zapomnieli o Jego czynach i cudach, które im ukazał.",
+      "sourceRefs": [
+        "orig.PSA.78.10"
+      ]
+    },
+    {
+      "id": "PSA.78.11",
+      "number": 11,
+      "text": "Wobec ich ojców dokonał cudu w ziemi egipskiej, na polu Soan.",
+      "sourceRefs": [
+        "orig.PSA.78.11"
+      ]
+    },
+    {
+      "id": "PSA.78.12",
+      "number": 12,
+      "text": "Rozszczepił morze i przeprowadził ich, a wody postawił jak wał.",
+      "sourceRefs": [
+        "orig.PSA.78.12"
+      ]
+    },
+    {
+      "id": "PSA.78.13",
+      "number": 13,
+      "text": "Za dnia prowadził ich obłokiem, a przez całą noc światłem ognia.",
+      "sourceRefs": [
+        "orig.PSA.78.13"
+      ]
+    },
+    {
+      "id": "PSA.78.14",
+      "number": 14,
+      "text": "Rozszczepił skały na pustyni i napoił ich obficie, jak z wielkich głębin.",
+      "sourceRefs": [
+        "orig.PSA.78.14"
+      ]
+    },
+    {
+      "id": "PSA.78.15",
+      "number": 15,
+      "text": "Wyprowadził strumienie ze skały i sprawił, że wody spłynęły jak rzeki.",
+      "sourceRefs": [
+        "orig.PSA.78.15"
+      ]
+    },
+    {
+      "id": "PSA.78.16",
+      "number": 16,
+      "text": "Lecz nadal grzeszyli przeciw Niemu, buntując się przeciw Najwyższemu na pustkowiu.",
+      "sourceRefs": [
+        "orig.PSA.78.16"
+      ]
+    },
+    {
+      "id": "PSA.78.17",
+      "number": 17,
+      "text": "Kusili Boga w swoim sercu, żądając pokarmu dla siebie.",
+      "sourceRefs": [
+        "orig.PSA.78.17"
+      ]
+    },
+    {
+      "id": "PSA.78.18",
+      "number": 18,
+      "text": "Mówili przeciw Bogu: „Czy Bóg może zastawić stół na pustyni?",
+      "sourceRefs": [
+        "orig.PSA.78.18"
+      ]
+    },
+    {
+      "id": "PSA.78.19",
+      "number": 19,
+      "text": "Oto uderzył skałę, popłynęły wody i wezbrały potoki. Czy może też dać chleb? Czy przygotuje mięso dla swego ludu?”",
+      "sourceRefs": [
+        "orig.PSA.78.19"
+      ]
+    },
+    {
+      "id": "PSA.78.20",
+      "number": 20,
+      "text": "Dlatego PAN usłyszał i rozgniewał się; ogień zapłonął przeciw Jakubowi i gniew wzniósł się przeciw Izraelowi,",
+      "sourceRefs": [
+        "orig.PSA.78.20"
+      ]
+    },
+    {
+      "id": "PSA.78.21",
+      "number": 21,
+      "text": "bo nie uwierzyli Bogu i nie zaufali Jego ratunkowi.",
+      "sourceRefs": [
+        "orig.PSA.78.21"
+      ]
+    },
+    {
+      "id": "PSA.78.22",
+      "number": 22,
+      "text": "Nakazał obłokom w górze i otworzył drzwi niebios.",
+      "sourceRefs": [
+        "orig.PSA.78.22"
+      ]
+    },
+    {
+      "id": "PSA.78.23",
+      "number": 23,
+      "text": "Spuścił na nich mannę jak deszcz do jedzenia i dał im zboże niebios.",
+      "sourceRefs": [
+        "orig.PSA.78.23"
+      ]
+    },
+    {
+      "id": "PSA.78.24",
+      "number": 24,
+      "text": "Człowiek jadł chleb mocarzy; posłał im żywność do syta.",
+      "sourceRefs": [
+        "orig.PSA.78.24"
+      ]
+    },
+    {
+      "id": "PSA.78.25",
+      "number": 25,
+      "text": "Sprawił, że na niebie ruszył wiatr wschodni, i swoją mocą sprowadził wiatr południowy.",
+      "sourceRefs": [
+        "orig.PSA.78.25"
+      ]
+    },
+    {
+      "id": "PSA.78.26",
+      "number": 26,
+      "text": "Spuścił na nich mięso jak deszcz, jak proch, i skrzydlate ptactwo jak piasek morski.",
+      "sourceRefs": [
+        "orig.PSA.78.26"
+      ]
+    },
+    {
+      "id": "PSA.78.27",
+      "number": 27,
+      "text": "Zrzucił je pośrodku ich obozu, wokół ich mieszkań.",
+      "sourceRefs": [
+        "orig.PSA.78.27"
+      ]
+    },
+    {
+      "id": "PSA.78.28",
+      "number": 28,
+      "text": "Jedli i nasycili się bardzo; dał im to, czego pożądali.",
+      "sourceRefs": [
+        "orig.PSA.78.28"
+      ]
+    },
+    {
+      "id": "PSA.78.29",
+      "number": 29,
+      "text": "Nie odstąpili od swego pożądania; jeszcze pokarm był w ich ustach,",
+      "sourceRefs": [
+        "orig.PSA.78.29"
+      ]
+    },
+    {
+      "id": "PSA.78.30",
+      "number": 30,
+      "text": "gdy gniew Boga wzniósł się przeciw nim, zabił najtęższych spośród nich i powalił młodzieńców Izraela.",
+      "sourceRefs": [
+        "orig.PSA.78.30"
+      ]
+    },
+    {
+      "id": "PSA.78.31",
+      "number": 31,
+      "text": "Mimo to nadal grzeszyli i nie wierzyli Jego cudom.",
+      "sourceRefs": [
+        "orig.PSA.78.31"
+      ]
+    },
+    {
+      "id": "PSA.78.32",
+      "number": 32,
+      "text": "Dlatego ich dni zakończył jak tchnienie, a ich lata w trwodze.",
+      "sourceRefs": [
+        "orig.PSA.78.32"
+      ]
+    },
+    {
+      "id": "PSA.78.33",
+      "number": 33,
+      "text": "Gdy ich zabijał, szukali Go; nawracali się i gorliwie szukali Boga.",
+      "sourceRefs": [
+        "orig.PSA.78.33"
+      ]
+    },
+    {
+      "id": "PSA.78.34",
+      "number": 34,
+      "text": "Pamiętali, że Bóg jest ich Skałą, a Bóg Najwyższy ich Odkupicielem.",
+      "sourceRefs": [
+        "orig.PSA.78.34"
+      ]
+    },
+    {
+      "id": "PSA.78.35",
+      "number": 35,
+      "text": "Lecz zwodzili Go ustami i kłamali Mu językiem.",
+      "sourceRefs": [
+        "orig.PSA.78.35"
+      ]
+    },
+    {
+      "id": "PSA.78.36",
+      "number": 36,
+      "text": "Ich serce nie było przy Nim utwierdzone i nie byli wierni Jego przymierzu.",
+      "sourceRefs": [
+        "orig.PSA.78.36"
+      ]
+    },
+    {
+      "id": "PSA.78.37",
+      "number": 37,
+      "text": "On jednak, miłosierny, przebacza winę i nie niszczy; często powściąga swój gniew i nie budzi całej swojej zapalczywości.",
+      "sourceRefs": [
+        "orig.PSA.78.37"
+      ]
+    },
+    {
+      "id": "PSA.78.38",
+      "number": 38,
+      "text": "Pamiętał, że są ciałem, tchnieniem, które odchodzi i nie wraca.",
+      "sourceRefs": [
+        "orig.PSA.78.38"
+      ]
+    },
+    {
+      "id": "PSA.78.39",
+      "number": 39,
+      "text": "Ile razy buntowali się przeciw Niemu na pustyni, zasmucali Go na pustkowiu!",
+      "sourceRefs": [
+        "orig.PSA.78.39"
+      ]
+    },
+    {
+      "id": "PSA.78.40",
+      "number": 40,
+      "text": "Znów kusili Boga i ograniczali Świętego Izraela.",
+      "sourceRefs": [
+        "orig.PSA.78.40"
+      ]
+    },
+    {
+      "id": "PSA.78.41",
+      "number": 41,
+      "text": "Nie pamiętali Jego ręki, dnia, gdy odkupił ich od ciemiężyciela,",
+      "sourceRefs": [
+        "orig.PSA.78.41"
+      ]
+    },
+    {
+      "id": "PSA.78.42",
+      "number": 42,
+      "text": "gdy dokonał w Egipcie swoich znaków i swoich cudów na polu Soan.",
+      "sourceRefs": [
+        "orig.PSA.78.42"
+      ]
+    },
+    {
+      "id": "PSA.78.43",
+      "number": 43,
+      "text": "Zamienił w krew ich rzeki i ich strumienie, aby nie mogli pić.",
+      "sourceRefs": [
+        "orig.PSA.78.43"
+      ]
+    },
+    {
+      "id": "PSA.78.44",
+      "number": 44,
+      "text": "Posłał na nich roje much, które ich pożerały, i żaby, które ich niszczyły.",
+      "sourceRefs": [
+        "orig.PSA.78.44"
+      ]
+    },
+    {
+      "id": "PSA.78.45",
+      "number": 45,
+      "text": "Oddał ich plon szarańczy żarłocznej, a owoc ich pracy szarańczy.",
+      "sourceRefs": [
+        "orig.PSA.78.45"
+      ]
+    },
+    {
+      "id": "PSA.78.46",
+      "number": 46,
+      "text": "Grad zniszczył ich winorośle, a mróz ich sykomory.",
+      "sourceRefs": [
+        "orig.PSA.78.46"
+      ]
+    },
+    {
+      "id": "PSA.78.47",
+      "number": 47,
+      "text": "Ich bydło wydał gradowi, a ich trzody piorunom.",
+      "sourceRefs": [
+        "orig.PSA.78.47"
+      ]
+    },
+    {
+      "id": "PSA.78.48",
+      "number": 48,
+      "text": "Posłał na nich żar swego gniewu: zapalczywość, oburzenie i ucisk, zastęp złych posłańców.",
+      "sourceRefs": [
+        "orig.PSA.78.48"
+      ]
+    },
+    {
+      "id": "PSA.78.49",
+      "number": 49,
+      "text": "Utorował ścieżkę swemu gniewowi; nie oszczędził ich życia od śmierci i ich bydło wydał zarazie.",
+      "sourceRefs": [
+        "orig.PSA.78.49"
+      ]
+    },
+    {
+      "id": "PSA.78.50",
+      "number": 50,
+      "text": "Poraził wszystkich pierworodnych w Egipcie, pierwociny siły w namiotach Chama.",
+      "sourceRefs": [
+        "orig.PSA.78.50"
+      ]
+    },
+    {
+      "id": "PSA.78.51",
+      "number": 51,
+      "text": "Wywiódł swój lud jak owce i prowadził ich jak stado na pustyni.",
+      "sourceRefs": [
+        "orig.PSA.78.51"
+      ]
+    },
+    {
+      "id": "PSA.78.52",
+      "number": 52,
+      "text": "Prowadził ich bezpiecznie, nie lękali się, a morze zakryło ich wrogów.",
+      "sourceRefs": [
+        "orig.PSA.78.52"
+      ]
+    },
+    {
+      "id": "PSA.78.53",
+      "number": 53,
+      "text": "Przyprowadził ich do swojej świętej granicy, na tę górę, którą nabyła Jego prawica.",
+      "sourceRefs": [
+        "orig.PSA.78.53"
+      ]
+    },
+    {
+      "id": "PSA.78.54",
+      "number": 54,
+      "text": "Wypędził przed nimi narody, sznurem wymierzył im dziedzictwo i osiedlił plemiona Izraela w ich namiotach.",
+      "sourceRefs": [
+        "orig.PSA.78.54"
+      ]
+    },
+    {
+      "id": "PSA.78.55",
+      "number": 55,
+      "text": "Lecz kusili i buntowali się przeciw Bogu Najwyższemu i nie strzegli Jego świadectw.",
+      "sourceRefs": [
+        "orig.PSA.78.55"
+      ]
+    },
+    {
+      "id": "PSA.78.56",
+      "number": 56,
+      "text": "Odwrócili się i sprzeniewierzyli jak ich ojcowie; zawiedli jak łuk zwodniczy.",
+      "sourceRefs": [
+        "orig.PSA.78.56"
+      ]
+    },
+    {
+      "id": "PSA.78.57",
+      "number": 57,
+      "text": "Rozgniewali Go swoimi wyżynami i wzniecili Jego zazdrość swoimi rzeźbionymi wizerunkami.",
+      "sourceRefs": [
+        "orig.PSA.78.57"
+      ]
+    },
+    {
+      "id": "PSA.78.58",
+      "number": 58,
+      "text": "Bóg usłyszał i rozgniewał się, i bardzo odrzucił Izraela.",
+      "sourceRefs": [
+        "orig.PSA.78.58"
+      ]
+    },
+    {
+      "id": "PSA.78.59",
+      "number": 59,
+      "text": "Porzucił przybytek w Szilo, namiot, w którym mieszkał wśród ludzi.",
+      "sourceRefs": [
+        "orig.PSA.78.59"
+      ]
+    },
+    {
+      "id": "PSA.78.60",
+      "number": 60,
+      "text": "Wydał w niewolę swoją moc, a swoją chwałę w rękę ciemiężyciela.",
+      "sourceRefs": [
+        "orig.PSA.78.60"
+      ]
+    },
+    {
+      "id": "PSA.78.61",
+      "number": 61,
+      "text": "Swój lud wydał mieczowi i rozgniewał się na swoje dziedzictwo.",
+      "sourceRefs": [
+        "orig.PSA.78.61"
+      ]
+    },
+    {
+      "id": "PSA.78.62",
+      "number": 62,
+      "text": "Ogień pochłonął jego młodzieńców, a jego panny nie doczekały pieśni weselnej.",
+      "sourceRefs": [
+        "orig.PSA.78.62"
+      ]
+    },
+    {
+      "id": "PSA.78.63",
+      "number": 63,
+      "text": "Jego kapłani padli od miecza, a jego wdowy nie płakały.",
+      "sourceRefs": [
+        "orig.PSA.78.63"
+      ]
+    },
+    {
+      "id": "PSA.78.64",
+      "number": 64,
+      "text": "Wtedy Pan przebudził się jak ze snu, jak bohater wykrzykujący po winie.",
+      "sourceRefs": [
+        "orig.PSA.78.64"
+      ]
+    },
+    {
+      "id": "PSA.78.65",
+      "number": 65,
+      "text": "Poraził swoich wrogów od tyłu, okrył ich wieczną hańbą.",
+      "sourceRefs": [
+        "orig.PSA.78.65"
+      ]
+    },
+    {
+      "id": "PSA.78.66",
+      "number": 66,
+      "text": "Odrzucił namiot Józefa i nie wybrał plemienia Efraima.",
+      "sourceRefs": [
+        "orig.PSA.78.66"
+      ]
+    },
+    {
+      "id": "PSA.78.67",
+      "number": 67,
+      "text": "Wybrał plemię Judy, górę Syjon, którą umiłował.",
+      "sourceRefs": [
+        "orig.PSA.78.67"
+      ]
+    },
+    {
+      "id": "PSA.78.68",
+      "number": 68,
+      "text": "Zbudował swoją świątynię jak wysokie niebiosa, jak ziemię, którą ugruntował na wieki.",
+      "sourceRefs": [
+        "orig.PSA.78.68"
+      ]
+    },
+    {
+      "id": "PSA.78.69",
+      "number": 69,
+      "text": "Wybrał Dawida, swojego sługę, i wziął go z zagród owczych.",
+      "sourceRefs": [
+        "orig.PSA.78.69"
+      ]
+    },
+    {
+      "id": "PSA.78.70",
+      "number": 70,
+      "text": "Od karmiących owiec przyprowadził go, aby pasł Jakuba, Jego lud, i Izraela, Jego dziedzictwo.",
+      "sourceRefs": [
+        "orig.PSA.78.70"
+      ]
+    },
+    {
+      "id": "PSA.78.71",
+      "number": 71,
+      "text": "Pasł ich w prawości swego serca i prowadził ich roztropnymi dłońmi.",
+      "sourceRefs": [
+        "orig.PSA.78.71"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.78.1",
+      "verseNumber": 1,
+      "text": "מַשְׂכִּיל לְאָסָף הַאֲזִינָה עַמִּי תּוֹרָתִי הַטּוּ אָזְנְכֶם לְאִמְרֵי פִֽי maśkîl lə’Āsāp̄. ha’ăzînâ ‘ammî tôrāṯî; haṭṭû ’oznəḵem lə’imrê p̄î. Lematy: מַשְׂכִּיל (4905, „maskil” — utwór pouczający, karta decyzji druga), אָסָף (623, Asaf), הַאֲזִינָה (238, hifil, rozkaznik: „słuchaj, nakłoń ucha”), עַמִּי (5971, „mój ludu”), תּוֹרָתִי (8451, „moje pouczenie, moje prawo”), הַטּוּ (5186, „nakłońcie”), אִמְרֵי פִי (561 i 6310, „słowa moich ust”)."
+    },
+    {
+      "id": "orig.PSA.78.2",
+      "verseNumber": 2,
+      "text": "אֶפְתְּחָה בְמָשָׁל פִּי אַבִּיעָה חִידוֹת מִנִּי קֶֽדֶם ’ep̄təḥâ ḇəmāšāl pî; ’abbî‘â ḥîḏôṯ minnî qeḏem. Lematy: מָשָׁל (4912, „przypowieść, podobieństwo”), אַבִּיעָה (5042, hifil: „wypowiem, wyjawię”), חִידוֹת (2420, „zagadki”), קֶדֶם (6924, „dawność, dawne dni”)."
+    },
+    {
+      "id": "orig.PSA.78.3",
+      "verseNumber": 3,
+      "text": "אֲשֶׁר שָׁמַעְנוּ וַנֵּדָעֵם וַאֲבוֹתֵינוּ סִפְּרוּ לָֽנוּ ’ăšer šāma‘nû wannēḏā‘ēm, wa’ăḇôṯênû sippərû lānû. Lematy: שָׁמַעְנוּ (8085, „usłyszeliśmy”), וַנֵּדָעֵם (3045, „i poznaliśmy je”), אֲבוֹתֵינוּ (1, „nasi ojcowie”), סִפְּרוּ (5608, piel: „opowiedzieli”)."
+    },
+    {
+      "id": "orig.PSA.78.4",
+      "verseNumber": 4,
+      "text": "לֹא נְכַחֵד מִבְּנֵיהֶם לְדוֹר אַחֲרוֹן מְֽסַפְּרִים תְּהִלּוֹת יְהוָה וֶעֱזוּזוֹ וְנִפְלְאוֹתָיו אֲשֶׁר עָשָֽׂה lō’ nəḵaḥēḏ mibbənêhem, ləḏôr ’aḥărôn məsappərîm təhillôṯ YHWH, we‘ĕzûzô wənip̄lə’ôṯāyw ’ăšer ‘āśâ. Lematy: נְכַחֵד (3582, piel: „zataimy, ukryjemy”), דּוֹר אַחֲרוֹן (1755 i 314, „przyszłe pokolenie”), תְּהִלּוֹת יְהוָה (8416 i 3068, „chwałę PANA”), עֱזוּזוֹ (5807, „Jego moc”), נִפְלְאוֹתָיו (6381, „Jego cuda”)."
+    },
+    {
+      "id": "orig.PSA.78.5",
+      "verseNumber": 5,
+      "text": "וַיָּקֶם עֵדוּת בְּֽיַעֲקֹב וְתוֹרָה שָׂם בְּיִשְׂרָאֵל אֲשֶׁר צִוָּה אֶת אֲבוֹתֵינוּ לְהוֹדִיעָם לִבְנֵיהֶֽם wayyāqem ‘ēḏûṯ bəYa‘ăqōḇ, wəṯôrâ śām bəYiśrā’ēl, ’ăšer ṣiwwâ ’eṯ-’ăḇôṯênû ləhôḏî‘ām liḇnêhem. Lematy: וַיָּקֶם (6965, hifil: „ustanowił”), עֵדוּת (5715, „świadectwo”), תּוֹרָה (8451, „prawo, pouczenie”), צִוָּה (6680, piel: „nakazał”), לְהוֹדִיעָם (3045, hifil: „oznajmiać je”)."
+    },
+    {
+      "id": "orig.PSA.78.6",
+      "verseNumber": 6,
+      "text": "לְמַעַן יֵדְעוּ דּוֹר אַחֲרוֹן בָּנִים יִוָּלֵדוּ יָקֻמוּ וִֽיסַפְּרוּ לִבְנֵיהֶֽם ləma‘an yēḏə‘û ḏôr ’aḥărôn, bānîm yiwwālēḏû, yāqumû wîsappərû liḇnêhem. Lematy: לְמַעַן (4616, „aby”), יֵדְעוּ (3045, „poznało, wiedziało”), יִוָּלֵדוּ (3205, nifal: „urodzą się”), יְסַפְּרוּ (5608, piel: „opowiadali”)."
+    },
+    {
+      "id": "orig.PSA.78.7",
+      "verseNumber": 7,
+      "text": "וְיָשִׂימוּ בֵֽאלֹהִים כִּסְלָם וְלֹא יִשְׁכְּחוּ מַֽעַלְלֵי אֵל וּמִצְוֺתָיו יִנְצֹֽרוּ wəyāśîmû ḇē’lōhîm kislām, wəlō’ yiškəḥû ma‘alləlê ’Ēl, ûmiṣwōṯāyw yinṣōrû. Lematy: יָשִׂימוּ (7760, „pokładali, kładli”), כִּסְלָם (3689, „swoją ufność”), מַעַלְלֵי אֵל (4611 i 410, „dzieła Boga”), מִצְוֺתָיו (4687, „Jego przykazania”), יִנְצֹרוּ (5341, „strzegli”)."
+    },
+    {
+      "id": "orig.PSA.78.8",
+      "verseNumber": 8,
+      "text": "וְלֹא יִהְיוּ כַּאֲבוֹתָם דּוֹר סוֹרֵר וּמֹרֶה דּוֹר לֹא הֵכִין לִבּוֹ וְלֹא נֶאֶמְנָה אֶת אֵל רוּחֽוֹ wəlō’ yihyû ḵa’ăḇôṯām, dôr sôrēr ûmōreh, dôr lō’-hēḵîn libbô, wəlō’-ne’emnâ ’eṯ-’Ēl rûḥô. Lematy: סוֹרֵר (5637, „krnąbrne, oporne”), מֹרֶה (4784, „buntownicze”), הֵכִין לִבּוֹ (3559 i 3820, „utwierdziło swe serce”), נֶאֶמְנָה (539, nifal: „był wierny”), רוּחוֹ (7307, „jego duch”)."
+    },
+    {
+      "id": "orig.PSA.78.9",
+      "verseNumber": 9,
+      "text": "בְּֽנֵי אֶפְרַיִם נוֹשְׁקֵי רוֹמֵי קָשֶׁת הָפְכוּ בְּיוֹם קְרָֽב bənê ’Ep̄rayim nôšəqê-rômê qāšeṯ, hāp̄əḵû bə-yôm qərāḇ. Lematy: בְּנֵי אֶפְרַיִם (1121 i 669, „synowie Efraima”), נוֹשְׁקֵי (5401, „uzbrojeni” — sens sporny, karta decyzji trzecia), רוֹמֵי קָשֶׁת (7411 i 7198, „strzelający z łuku”), הָפְכוּ (2015, „zawrócili”), קְרָב (7128, „bitwa”)."
+    },
+    {
+      "id": "orig.PSA.78.10",
+      "verseNumber": 10,
+      "text": "לֹא שָׁמְרוּ בְּרִית אֱלֹהִים וּבְתוֹרָתוֹ מֵאֲנוּ לָלֶֽכֶת lō’ šāmərû bərîṯ ’ĕlōhîm, ûḇəṯôrāṯô mē’ănû lāleḵeṯ. Lematy: שָׁמְרוּ (8104, „strzegli”), בְּרִית אֱלֹהִים (1285 i 430, „przymierza Boga”), מֵאֲנוּ (3985, piel: „odmówili”), לָלֶכֶת (3212, „chodzić”)."
+    },
+    {
+      "id": "orig.PSA.78.11",
+      "verseNumber": 11,
+      "text": "וַיִּשְׁכְּחוּ עֲלִילוֹתָיו וְנִפְלְאוֹתָיו אֲשֶׁר הֶרְאָֽם wayyiškəḥû ‘ălîlôṯāyw, wənip̄lə’ôṯāyw ’ăšer her’ām. Lematy: וַיִּשְׁכְּחוּ (7911, „zapomnieli”), עֲלִילוֹתָיו (5949, „Jego czyny”), נִפְלְאוֹתָיו (6381, „Jego cuda”), הֶרְאָם (7200, hifil: „ukazał im”)."
+    },
+    {
+      "id": "orig.PSA.78.12",
+      "verseNumber": 12,
+      "text": "נֶגֶד אֲבוֹתָם עָשָׂה פֶלֶא בְּאֶרֶץ מִצְרַיִם שְׂדֵה צֹֽעַן neḡeḏ ’ăḇôṯām ‘āśâ p̄ele’, bə’ereṣ Miṣrayim, śəḏēh Ṣō‘an. Lematy: נֶגֶד (5048, „wobec, przed”), פֶּלֶא (6382, „cud”), אֶרֶץ מִצְרַיִם (776 i 4714, „ziemia egipska”), שְׂדֵה צֹעַן (7704 i 6814, „pole Soan”)."
+    },
+    {
+      "id": "orig.PSA.78.13",
+      "verseNumber": 13,
+      "text": "בָּקַע יָם וַיַּֽעֲבִירֵם וַֽיַּצֶּב מַיִם כְּמוֹ נֵֽד bāqa‘ yām wayya‘ăḇîrēm, wayyaṣṣeḇ-mayim kəmô nēḏ. Lematy: בָּקַע (1234, „rozszczepił”), יָם (3220, „morze”), וַיַּעֲבִירֵם (5674, hifil: „przeprowadził ich”), וַיַּצֶּב (5324, hifil: „postawił”), נֵד (5067, „wał, mur”)."
+    },
+    {
+      "id": "orig.PSA.78.14",
+      "verseNumber": 14,
+      "text": "וַיַּנְחֵם בֶּעָנָן יוֹמָם וְכָל הַלַּיְלָה בְּאוֹר אֵֽשׁ wayyanḥēm be‘ānān yômām, wəḵol-hallaylâ bə’ôr ’ēš. Lematy: וַיַּנְחֵם (5148, hifil: „prowadził ich”), עָנָן (6051, „obłok”), יוֹמָם (3119, „za dnia”), אוֹר אֵשׁ (216 i 784, „światło ognia”)."
+    },
+    {
+      "id": "orig.PSA.78.15",
+      "verseNumber": 15,
+      "text": "יְבַקַּע צֻרִים בַּמִּדְבָּר וַיַּשְׁקְ כִּתְהֹמוֹת רַבָּֽה yəḇaqqa‘ ṣurîm bammiḏbār, wayyašq kîṯhōmôṯ rabbâ. Lematy: יְבַקַּע (1234, piel: „rozszczepił”), צֻרִים (6697, „skały”), מִדְבָּר (4057, „pustynia”), וַיַּשְׁקְ (8248, hifil: „napoił”), תְּהֹמוֹת רַבָּה (8415 i 7227, „wielkie głębiny”)."
+    },
+    {
+      "id": "orig.PSA.78.16",
+      "verseNumber": 16,
+      "text": "וַיּוֹצִא נוֹזְלִים מִסָּלַע וַיּוֹרֶד כַּנְּהָרוֹת מָֽיִם wayyôṣî’ nôzəlîm missāla‘, wayyôreḏ kannəhārôṯ māyim. Lematy: וַיּוֹצִא (3318, hifil: „wyprowadził”), נוֹזְלִים (5140, „strumienie, wody płynące”), סָלַע (5553, „skała”), נְהָרוֹת (5104, „rzeki”)."
+    },
+    {
+      "id": "orig.PSA.78.17",
+      "verseNumber": 17,
+      "text": "וַיּוֹסִיפוּ עוֹד לַחֲטֹא לוֹ לַֽמְרוֹת עֶלְיוֹן בַּצִּיָּֽה wayyôsîp̄û ‘ôḏ laḥăṭō’ lô, lamrôṯ ‘Elyôn baṣṣiyyâ. Lematy: וַיּוֹסִיפוּ עוֹד (3254 i 5750, „nadal, jeszcze”), לַחֲטֹא (2398, „grzeszyć”), לַמְרוֹת (4784, hifil: „buntować się”), עֶלְיוֹן (5945, „Najwyższy”), צִיָּה (6723, „pustkowie”)."
+    },
+    {
+      "id": "orig.PSA.78.18",
+      "verseNumber": 18,
+      "text": "וַיְנַסּוּ אֵל בִּלְבָבָם לִֽשְׁאָל אֹכֶל לְנַפְשָֽׁם waynasû-’Ēl bilḇāḇām, liš’ol-’ōḵel lənap̄šām. Lematy: וַיְנַסּוּ (5254, piel: „kusili, wystawiali na próbę”), לְבָבָם (3824, „ich serce”), לִשְׁאָל (7592, „żądać, prosić”), אֹכֶל (400, „pokarm”), נַפְשָׁם (5315, „ich dusza, oni sami”)."
+    },
+    {
+      "id": "orig.PSA.78.19",
+      "verseNumber": 19,
+      "text": "וַֽיְדַבְּרוּ בֵּֽאלֹהִים אָמְרוּ הֲיוּכַל אֵל לַעֲרֹךְ שֻׁלְחָן בַּמִּדְבָּֽר wayḏabbərû ḇē’lōhîm, ’āmərû: hăyûḵal ’Ēl la‘ărōḵ šulḥān bammiḏbār? Lematy: וַיְדַבְּרוּ בֵּאלֹהִים (1696 i 430, „mówili przeciw Bogu”), הֲיוּכַל (3201, „czy może”), לַעֲרֹךְ שֻׁלְחָן (6186 i 7979, „zastawić stół”)."
+    },
+    {
+      "id": "orig.PSA.78.20",
+      "verseNumber": 20,
+      "text": "הֵן הִכָּה צוּר וַיָּזוּבוּ מַיִם וּנְחָלִים יִשְׁטֹפוּ הֲגַם לֶחֶם יוּכַל תֵּת אִם יָכִין שְׁאֵר לְעַמּֽוֹ hēn hikkâ ṣûr wayyāzûḇû mayim, ûnəḥālîm yišṭōp̄û; hăḡam leḥem yûḵal tēṯ, ’im-yāḵîn šə’ēr lə‘ammô? Lematy: הִכָּה צוּר (5221 i 6697, „uderzył skałę”), וַיָּזוּבוּ (2100, „popłynęły”), נְחָלִים יִשְׁטֹפוּ (5158 i 7857, „potoki wezbrały”), לֶחֶם (3899, „chleb”), שְׁאֵר (7607, „mięso”)."
+    },
+    {
+      "id": "orig.PSA.78.21",
+      "verseNumber": 21,
+      "text": "לָכֵן שָׁמַע יְהוָה וַֽיִּתְעַבָּר וְאֵשׁ נִשְּׂקָה בְיַעֲקֹב וְגַם אַף עָלָה בְיִשְׂרָאֵֽל lāḵēn šāma‘ YHWH wayyiṯ‘abbār, wə’ēš niśśəqâ ḇəYa‘ăqōḇ, wəḡam-’ap̄ ‘ālâ ḇəYiśrā’ēl. Lematy: לָכֵן (3651, „dlatego”), שָׁמַע יְהוָה (8085 i 3068, „PAN usłyszał”), וַיִּתְעַבָּר (5674, hitpael: „rozgniewał się”), אֵשׁ נִשְּׂקָה (784 i 5400, „ogień zapłonął”), אַף (639, „gniew”)."
+    },
+    {
+      "id": "orig.PSA.78.22",
+      "verseNumber": 22,
+      "text": "כִּי לֹא הֶאֱמִינוּ בֵּאלֹהִים וְלֹא בָטְחוּ בִּֽישׁוּעָתֽוֹ kî lō’ he’ĕmînû ḇē’lōhîm, wəlō’ ḇāṭəḥû bîšû‘āṯô. Lematy: הֶאֱמִינוּ (539, hifil: „uwierzyli”), בָטְחוּ (982, „zaufali”), יְשׁוּעָתוֹ (3444, „Jego ratunek”)."
+    },
+    {
+      "id": "orig.PSA.78.23",
+      "verseNumber": 23,
+      "text": "וַיְצַו שְׁחָקִים מִמָּעַל וְדַלְתֵי שָׁמַיִם פָּתָֽח wayṣaw šəḥāqîm mimmā‘al, wəḏalṯê šāmayim pāṯāḥ. Lematy: וַיְצַו (6680, piel: „nakazał”), שְׁחָקִים (7834, „obłoki”), מִמָּעַל (4605, „w górze, z góry”), דַלְתֵי שָׁמַיִם (1817 i 8064, „drzwi niebios”)."
+    },
+    {
+      "id": "orig.PSA.78.24",
+      "verseNumber": 24,
+      "text": "וַיַּמְטֵר עֲלֵיהֶם מָן לֶאֱכֹל וּדְגַן שָׁמַיִם נָתַן לָֽמוֹ wayyamṭēr ‘ălêhem mān le’ĕḵōl, ûḏəḡan-šāmayim nāṯan lāmô. Lematy: וַיַּמְטֵר (4305, hifil: „spuścił jak deszcz”), מָן (4478, „manna”), דְּגַן שָׁמַיִם (1715 i 8064, „zboże niebios”)."
+    },
+    {
+      "id": "orig.PSA.78.25",
+      "verseNumber": 25,
+      "text": "לֶחֶם אַבִּירִים אָכַל אִישׁ צֵידָה שָׁלַח לָהֶם לָשֹֽׂבַע leḥem ’abbîrîm ’āḵal ’îš; ṣêḏâ šālaḥ lāhem lāśōḇa‘. Lematy: לֶחֶם אַבִּירִים (3899 i 47, „chleb mocarzy” — karta decyzji czwarta), אִישׁ (376, „człowiek”), צֵידָה (6720, „żywność”), לָשֹׂבַע (7648, „do syta”)."
+    },
+    {
+      "id": "orig.PSA.78.26",
+      "verseNumber": 26,
+      "text": "יַסַּע קָדִים בַּשָּׁמָיִם וַיְנַהֵג בְּעֻזּוֹ תֵימָֽן yassa‘ qāḏîm baššāmayim, waynahēḡ bə‘uzzô ṯêmān. Lematy: יַסַּע (5265, hifil: „sprawił, że ruszył”), קָדִים (6921, „wiatr wschodni”), וַיְנַהֵג (5090, piel: „sprowadził, prowadził”), עֻזּוֹ (5797, „Jego moc”), תֵימָן (8486, „wiatr południowy”)."
+    },
+    {
+      "id": "orig.PSA.78.27",
+      "verseNumber": 27,
+      "text": "וַיַּמְטֵר עֲלֵיהֶם כֶּעָפָר שְׁאֵר וּֽכְחוֹל יַמִּים עוֹף כָּנָֽף wayyamṭēr ‘ălêhem ke‘āp̄ār šə’ēr, ûḵəḥôl yammîm ‘ôp̄ kānāp̄. Lematy: כֶּעָפָר (6083, „jak proch”), שְׁאֵר (7607, „mięso”), כְּחוֹל יַמִּים (2344 i 3220, „jak piasek morski”), עוֹף כָּנָף (5775 i 3671, „skrzydlate ptactwo”)."
+    },
+    {
+      "id": "orig.PSA.78.28",
+      "verseNumber": 28,
+      "text": "וַיַּפֵּל בְּקֶרֶב מַחֲנֵהוּ סָבִיב לְמִשְׁכְּנֹתָֽיו wayyappēl bəqereḇ maḥănēhû, sāḇîḇ ləmiškənōṯāyw. Lematy: וַיַּפֵּל (5307, hifil: „zrzucił”), בְּקֶרֶב מַחֲנֵהוּ (7130 i 4264, „pośrodku ich obozu”), מִשְׁכְּנֹתָיו (4908, „ich mieszkania”)."
+    },
+    {
+      "id": "orig.PSA.78.29",
+      "verseNumber": 29,
+      "text": "וַיֹּאכְלוּ וַיִּשְׂבְּעוּ מְאֹד וְתַֽאֲוָתָם יָבִא לָהֶֽם wayyō’ḵəlû wayyiśbə‘û mə’ōḏ, wəṯa’ăwāṯām yāḇî’ lāhem. Lematy: וַיֹּאכְלוּ (398, „jedli”), וַיִּשְׂבְּעוּ מְאֹד (7646 i 3966, „nasycili się bardzo”), תַּאֲוָתָם (8378, „ich pożądanie”), יָבִא (935, hifil: „dał, przyniósł”)."
+    },
+    {
+      "id": "orig.PSA.78.30",
+      "verseNumber": 30,
+      "text": "לֹא זָרוּ מִתַּאֲוָתָם עוֹד אָכְלָם בְּפִיהֶֽם lō’-zārû mitta’ăwāṯām, ‘ôḏ ’oḵlām bəp̄îhem. Lematy: לֹא זָרוּ (2114, „nie odstąpili, nie byli obcy”), תַּאֲוָתָם (8378, „ich pożądanie”), עוֹד (5750, „jeszcze”), אָכְלָם בְּפִיהֶם (400 i 6310, „pokarm w ich ustach”)."
+    },
+    {
+      "id": "orig.PSA.78.31",
+      "verseNumber": 31,
+      "text": "וְאַף אֱלֹהִים עָלָה בָהֶם וַֽיַּהֲרֹג בְּמִשְׁמַנֵּיהֶם וּבַחוּרֵי יִשְׂרָאֵל הִכְרִֽיעַ wə’ap̄-’ĕlōhîm ‘ālâ ḇāhem, wayyahărōḡ bəmišmannêhem, ûḇaḥûrê Yiśrā’ēl hiḵrîa‘. Lematy: אַף אֱלֹהִים (639 i 430, „gniew Boga”), וַיַּהֲרֹג (2026, „zabił”), מִשְׁמַנֵּיהֶם (4924, „najtężsi spośród nich”), בַּחוּרֵי יִשְׂרָאֵל (970 i 3478, „młodzieńcy Izraela”), הִכְרִיעַ (3766, hifil: „powalił”)."
+    },
+    {
+      "id": "orig.PSA.78.32",
+      "verseNumber": 32,
+      "text": "בְּכָל זֹאת חָֽטְאוּ עוֹד וְלֹֽא הֶאֱמִינוּ בְּנִפְלְאוֹתָֽיו bəḵol-zō’ṯ ḥāṭə’û-‘ôḏ, wəlō’ he’ĕmînû bə-nip̄lə’ôṯāyw. Lematy: בְּכָל זֹאת (3605 i 2063, „mimo to, przy tym wszystkim”), חָטְאוּ עוֹד (2398 i 5750, „nadal grzeszyli”), נִפְלְאוֹתָיו (6381, „Jego cuda”)."
+    },
+    {
+      "id": "orig.PSA.78.33",
+      "verseNumber": 33,
+      "text": "וַיְכַל בַּהֶבֶל יְמֵיהֶם וּשְׁנוֹתָם בַּבֶּהָלָֽה wayḵal baheḇel yəmêhem, ûšənôṯām babbəhalâ. Lematy: וַיְכַל (3615, piel: „zakończył”), בַּהֶבֶל (1892, „jak tchnienie, marność”), יְמֵיהֶם (3117, „ich dni”), שְׁנוֹתָם (8141, „ich lata”), בַּבֶּהָלָה (928, „w trwodze”)."
+    },
+    {
+      "id": "orig.PSA.78.34",
+      "verseNumber": 34,
+      "text": "אִם הֲרָגָם וּדְרָשׁוּהוּ וְשָׁבוּ וְשִֽׁחֲרוּ אֵֽל ’im-hărāḡām ûḏərāšûhû, wəšāḇû wəšiḥărû-’Ēl. Lematy: אִם הֲרָגָם (518 i 2026, „gdy ich zabijał”), דְּרָשׁוּהוּ (1875, „szukali Go”), וְשָׁבוּ (7725, „nawracali się”), וְשִׁחֲרוּ (7836, piel: „gorliwie szukali”)."
+    },
+    {
+      "id": "orig.PSA.78.35",
+      "verseNumber": 35,
+      "text": "וַֽיִּזְכְּרוּ כִּֽי אֱלֹהִים צוּרָם וְאֵל עֶלְיוֹן גֹּאֲלָֽם wayyizkərû kî-’ĕlōhîm ṣûrām, wə’Ēl ‘Elyôn gō’ălām. Lematy: וַיִּזְכְּרוּ (2142, „pamiętali”), צוּרָם (6697, „ich Skała”), אֵל עֶלְיוֹן (410 i 5945, „Bóg Najwyższy”), גֹּאֲלָם (1350, „ich Odkupiciel”)."
+    },
+    {
+      "id": "orig.PSA.78.36",
+      "verseNumber": 36,
+      "text": "וַיְפַתּוּהוּ בְּפִיהֶם וּבִלְשׁוֹנָם יְכַזְּבוּ לֽוֹ wayp̄attûhû bəp̄îhem, ûḇilšônām yəḵazzəḇû lô. Lematy: וַיְפַתּוּהוּ (6601, piel: „zwodzili Go”), בְּפִיהֶם (6310, „ustami”), בִּלְשׁוֹנָם (3956, „językiem”), יְכַזְּבוּ (3576, piel: „kłamali”)."
+    },
+    {
+      "id": "orig.PSA.78.37",
+      "verseNumber": 37,
+      "text": "וְלִבָּם לֹא נָכוֹן עִמּוֹ וְלֹא נֶאֶמְנוּ בִּבְרִיתֽוֹ wəlibbām lō’-nāḵôn ‘immô, wəlō’ ne’emnû biḇrîṯô. Lematy: לִבָּם (3820, „ich serce”), נָכוֹן (3559, nifal: „utwierdzone”), עִמּוֹ (5973, „przy Nim”), נֶאֶמְנוּ (539, nifal: „byli wierni”), בְּרִיתוֹ (1285, „Jego przymierze”)."
+    },
+    {
+      "id": "orig.PSA.78.38",
+      "verseNumber": 38,
+      "text": "וְהוּא רַחוּם יְכַפֵּר עָוֺן וְֽלֹא יַשְׁחִית וְהִרְבָּה לְהָשִׁיב אַפּוֹ וְלֹֽא יָעִיר כָּל חֲמָתֽוֹ wəhû’ raḥûm yəḵappēr ‘āwōn wəlō’-yašḥîṯ; wəhirbâ ləhāšîḇ ’appô, wəlō’-yā‘îr kol-ḥămāṯô. Lematy: רַחוּם (7349, „miłosierny”), יְכַפֵּר עָוֺן (3722 i 5771, „przebacza winę”), לֹא יַשְׁחִית (7843, hifil: „nie niszczy”), לְהָשִׁיב אַפּוֹ (7725 i 639, „powściągać gniew”), חֲמָתוֹ (2534, „Jego zapalczywość”)."
+    },
+    {
+      "id": "orig.PSA.78.39",
+      "verseNumber": 39,
+      "text": "וַיִּזְכֹּר כִּי בָשָׂר הֵמָּה רוּחַ הוֹלֵךְ וְלֹא יָשֽׁוּב wayyizkōr kî-ḇāśār hēmmâ, rûaḥ hôlēḵ wəlō’ yāšûḇ. Lematy: וַיִּזְכֹּר (2142, „pamiętał”), בָשָׂר (1320, „ciało”), רוּחַ הוֹלֵךְ (7307 i 1980, „tchnienie, które odchodzi”), לֹא יָשׁוּב (7725, „nie wraca”)."
+    },
+    {
+      "id": "orig.PSA.78.40",
+      "verseNumber": 40,
+      "text": "כַּמָּה יַמְרוּהוּ בַמִּדְבָּר יַעֲצִיבוּהוּ בִּֽישִׁימֽוֹן kammâ yamrûhû ḇammiḏbār, ya‘ăṣîḇûhû bîšîmôn! Lematy: כַּמָּה (4100, „ile razy”), יַמְרוּהוּ (4784, hifil: „buntowali się przeciw Niemu”), יַעֲצִיבוּהוּ (6087, hifil: „zasmucali Go”), יְשִׁימוֹן (3452, „pustkowie”)."
+    },
+    {
+      "id": "orig.PSA.78.41",
+      "verseNumber": 41,
+      "text": "וַיָּשׁוּבוּ וַיְנַסּוּ אֵל וּקְדוֹשׁ יִשְׂרָאֵל הִתְווּ wayyāšûḇû waynasû-’Ēl, ûqəḏôš Yiśrā’ēl hiṯwû. Lematy: וַיָּשׁוּבוּ (7725, „znów”), וַיְנַסּוּ אֵל (5254 i 410, „kusili Boga”), קְדוֹשׁ יִשְׂרָאֵל (6918 i 3478, „Święty Izraela”), הִתְווּ (8428, hifil: „ograniczali, wyznaczali granicę” — karta decyzji piąta)."
+    },
+    {
+      "id": "orig.PSA.78.42",
+      "verseNumber": 42,
+      "text": "לֹא זָכְרוּ אֶת יָדוֹ יוֹם אֲֽשֶׁר פָּדָם מִנִּי צָֽר lō’-zāḵərû ’eṯ-yāḏô, yôm ’ăšer-pāḏām minnî ṣār. Lematy: לֹא זָכְרוּ (2142, „nie pamiętali”), יָדוֹ (3027, „Jego ręka”), פָדָם (6299, „odkupił ich”), צָר (6862, „ciemiężyciel”)."
+    },
+    {
+      "id": "orig.PSA.78.43",
+      "verseNumber": 43,
+      "text": "אֲשֶׁר שָׂם בְּמִצְרַיִם אֹֽתוֹתָיו וּמוֹפְתָיו בִּשְׂדֵה צֹֽעַן ’ăšer-śām bəMiṣrayim ’ōṯôṯāyw, ûmôp̄əṯāyw biśḏēh-Ṣō‘an. Lematy: שָׂם (7760, „dokonał, położył”), אֹתוֹתָיו (226, „Jego znaki”), מוֹפְתָיו (4159, „Jego cuda”), שְׂדֵה צֹעַן (7704 i 6814, „pole Soan”)."
+    },
+    {
+      "id": "orig.PSA.78.44",
+      "verseNumber": 44,
+      "text": "וַיַּהֲפֹךְ לְדָם יְאֹרֵיהֶם וְנֹזְלֵיהֶם בַּל יִשְׁתָּיֽוּן wayyahăp̄ōḵ ləḏām yə’ōrêhem, wənōzəlêhem bal-yištāyûn. Lematy: וַיַּהֲפֹךְ לְדָם (2015 i 1818, „zamienił w krew”), יְאֹרֵיהֶם (2975, „ich rzeki”), נֹזְלֵיהֶם (5140, „ich strumienie”), בַּל יִשְׁתָּיוּן (1077 i 8354, „aby nie mogli pić”)."
+    },
+    {
+      "id": "orig.PSA.78.45",
+      "verseNumber": 45,
+      "text": "יְשַׁלַּח בָּהֶם עָרֹב וַיֹּאכְלֵם וּצְפַרְדֵּעַ וַתַּשְׁחִיתֵֽם yəšallaḥ bāhem ‘ārōḇ wayyō’ḵəlēm, ûṣəp̄arḏēa‘ wattašḥîṯēm. Lematy: יְשַׁלַּח (7971, piel: „posłał”), עָרֹב (6157, „roje much”), וַיֹּאכְלֵם (398, „pożerały ich”), צְפַרְדֵּעַ (6854, „żaby”), וַתַּשְׁחִיתֵם (7843, hifil: „niszczyły ich”)."
+    },
+    {
+      "id": "orig.PSA.78.46",
+      "verseNumber": 46,
+      "text": "וַיִּתֵּן לֶחָסִיל יְבוּלָם וִֽיגִיעָם לָאַרְבֶּֽה wayyittēn leḥāsîl yəḇûlām, wîḡî‘ām lā’arbê. Lematy: לֶחָסִיל (2625, „szarańczy żarłocznej”), יְבוּלָם (2981, „ich plon”), יְגִיעָם (3018, „owoc ich pracy”), לָאַרְבֶּה (697, „szarańczy”)."
+    },
+    {
+      "id": "orig.PSA.78.47",
+      "verseNumber": 47,
+      "text": "יַהֲרֹג בַּבָּרָד גַּפְנָם וְשִׁקְמוֹתָם בַּֽחֲנָמַֽל yahărōḡ babbārāḏ gap̄nām, wəšiqmôṯām baḥănāmal. Lematy: יַהֲרֹג (2026, „zniszczył, zabił”), בַּבָּרָד (1259, „gradem”), גַּפְנָם (1612, „ich winorośle”), שִׁקְמוֹתָם (8256, „ich sykomory”), בַּחֲנָמַל (2602, „mrozem” — sens niepewny, zob. Głębia)."
+    },
+    {
+      "id": "orig.PSA.78.48",
+      "verseNumber": 48,
+      "text": "וַיַּסְגֵּר לַבָּרָד בְּעִירָם וּמִקְנֵיהֶם לָרְשָׁפִֽים wayyasgēr labbārāḏ bə‘îrām, ûmiqnêhem lārəšāp̄îm. Lematy: וַיַּסְגֵּר (5462, hifil: „wydał”), בְּעִירָם (1165, „ich bydło”), מִקְנֵיהֶם (4735, „ich trzody”), לָרְשָׁפִים (7565, „piorunom, błyskawicom”)."
+    },
+    {
+      "id": "orig.PSA.78.49",
+      "verseNumber": 49,
+      "text": "יְשַׁלַּח בָּם חֲרוֹן אַפּוֹ עֶבְרָה וָזַעַם וְצָרָה מִשְׁלַחַת מַלְאֲכֵי רָעִֽים yəšallaḥ-bām ḥărôn ’appô, ‘eḇrâ wāza‘am wəṣārâ, mišlaḥaṯ mal’ăḵê rā‘îm. Lematy: יְשַׁלַּח (7971, piel: „posłał”), חֲרוֹן אַפּוֹ (2740 i 639, „żar swego gniewu”), עֶבְרָה וָזַעַם וְצָרָה (5678, 2195 i 6869, „zapalczywość, oburzenie i ucisk”), מִשְׁלַחַת מַלְאֲכֵי רָעִים (4917, 4397 i 7451, „zastęp złych posłańców”)."
+    },
+    {
+      "id": "orig.PSA.78.50",
+      "verseNumber": 50,
+      "text": "יְפַלֵּס נָתִיב לְאַפּוֹ לֹא חָשַׂךְ מִמָּוֶת נַפְשָׁם וְחַיָּתָם לַדֶּבֶר הִסְגִּֽיר yəp̄allēs nāṯîḇ lə’appô, lō’-ḥāśaḵ mimmāweṯ nap̄šām, wəḥayyāṯām laddāḇer hisgîr. Lematy: יְפַלֵּס נָתִיב (6424 i 5410, „utorował ścieżkę”), לֹא חָשַׂךְ (2820, „nie oszczędził”), נַפְשָׁם (5315, „ich życie”), חַיַּתָם (2416, „ich bydło, ich życie”), לַדֶּבֶר הִסְגִּיר (1698 i 5462, „wydał zarazie”)."
+    },
+    {
+      "id": "orig.PSA.78.51",
+      "verseNumber": 51,
+      "text": "וַיַּךְ כָּל בְּכוֹר בְּמִצְרָיִם רֵאשִׁית אוֹנִים בְּאָהֳלֵי חָֽם wayyaḵ kol-bəḵôr bəMiṣrāyim, rē’šîṯ ’ônîm bə’ohŏlê-Ḥām. Lematy: וַיַּךְ (5221, hifil: „poraził”), כָּל בְּכוֹר (3605 i 1060, „wszystkich pierworodnych”), רֵאשִׁית אוֹנִים (7225 i 202, „pierwociny siły”), אָהֳלֵי חָם (168 i 2526, „namioty Chama”)."
+    },
+    {
+      "id": "orig.PSA.78.52",
+      "verseNumber": 52,
+      "text": "וַיַּסַּע כַּצֹּאן עַמּוֹ וַֽיְנַהֲגֵם כַּעֵדֶר בַּמִּדְבָּֽר wayyassa‘ kaṣṣō’n ‘ammô, waynahăḡēm ka‘ēḏer bammiḏbār. Lematy: וַיַּסַּע (5265, hifil: „wywiódł”), כַּצֹּאן עַמּוֹ (6629 i 5971, „swój lud jak owce”), וַיְנַהֲגֵם כַּעֵדֶר (5090 i 5739, „prowadził ich jak stado”)."
+    },
+    {
+      "id": "orig.PSA.78.53",
+      "verseNumber": 53,
+      "text": "וַיַּנְחֵם לָבֶטַח וְלֹא פָחָדוּ וְאֶת אוֹיְבֵיהֶם כִּסָּה הַיָּֽם wayyanḥēm lāḇeṭaḥ wəlō’ p̄āḥāḏû, wə’eṯ-’ôyəḇêhem kissâ hayyām. Lematy: וַיַּנְחֵם לָבֶטַח (5148 i 983, „prowadził ich bezpiecznie”), לֹא פָחָדוּ (6342, „nie lękali się”), אוֹיְבֵיהֶם (341, „ich wrogowie”), כִּסָּה הַיָּם (3680 i 3220, „morze zakryło”)."
+    },
+    {
+      "id": "orig.PSA.78.54",
+      "verseNumber": 54,
+      "text": "וַיְבִיאֵם אֶל גְּבוּל קָדְשׁוֹ הַר זֶה קָנְתָה יְמִינֽוֹ wayḇî’ēm ’el-gəḇûl qodšô, har-zeh qānəṯâ yəmînô. Lematy: וַיְבִיאֵם (935, hifil: „przyprowadził ich”), גְּבוּל קָדְשׁוֹ (1366 i 6944, „Jego święta granica”), הַר (2022, „góra”), קָנְתָה יְמִינוֹ (7069 i 3225, „nabyła Jego prawica”)."
+    },
+    {
+      "id": "orig.PSA.78.55",
+      "verseNumber": 55,
+      "text": "וַיְגָרֶשׁ מִפְּנֵיהֶם גּוֹיִם וַֽיַּפִּילֵם בְּחֶבֶל נַחֲלָה וַיַּשְׁכֵּן בְּאָהֳלֵיהֶם שִׁבְטֵי יִשְׂרָאֵֽל wayḡārēš mippənêhem gôyim, wayyappîlēm bəḥeḇel naḥălâ, wayyaškēn bə’ohŏlêhem šiḇṭê Yiśrā’ēl. Lematy: וַיְגָרֶשׁ (1644, piel: „wypędził”), גּוֹיִם (1471, „narody”), וַיַּפִּילֵם בְּחֶבֶל נַחֲלָה (5307, 2256 i 5159, „sznurem wymierzył im dziedzictwo”), וַיַּשְׁכֵּן (7931, hifil: „osiedlił”), שִׁבְטֵי יִשְׂרָאֵל (7626 i 3478, „plemiona Izraela”)."
+    },
+    {
+      "id": "orig.PSA.78.56",
+      "verseNumber": 56,
+      "text": "וַיְנַסּוּ וַיַּמְרוּ אֶת אֱלֹהִים עֶלְיוֹן וְעֵדוֹתָיו לֹא שָׁמָֽרוּ waynasû wayyamrû ’eṯ-’ĕlōhîm ‘Elyôn, wə‘ēḏôṯāyw lō’ šāmārû. Lematy: וַיְנַסּוּ (5254, piel: „kusili”), וַיַּמְרוּ (4784, hifil: „buntowali się”), אֱלֹהִים עֶלְיוֹן (430 i 5945, „Bóg Najwyższy”), עֵדוֹתָיו (5713, „Jego świadectwa”), לֹא שָׁמָרוּ (8104, „nie strzegli”)."
+    },
+    {
+      "id": "orig.PSA.78.57",
+      "verseNumber": 57,
+      "text": "וַיִּסֹּגוּ וַֽיִּבְגְּדוּ כַּאֲבוֹתָם נֶהְפְּכוּ כְּקֶשֶׁת רְמִיָּֽה wayyissōḡû wayyiḇḡəḏû ḵa’ăḇôṯām, nehpəḵû kəqešeṯ rəmiyyâ. Lematy: וַיִּסֹּגוּ (5472, nifal: „odwrócili się”), וַיִּבְגְּדוּ (898, „sprzeniewierzyli się”), נֶהְפְּכוּ (2015, nifal: „zawiedli, obrócili się”), כְּקֶשֶׁת רְמִיָּה (7198 i 7423, „jak łuk zwodniczy”)."
+    },
+    {
+      "id": "orig.PSA.78.58",
+      "verseNumber": 58,
+      "text": "וַיַּכְעִיסוּהוּ בְּבָמוֹתָם וּבִפְסִילֵיהֶם יַקְנִיאֽוּהוּ wayyaḵ‘îsûhû bəḇāmôṯām, ûḇip̄sîlêhem yaqnî’ûhû. Lematy: וַיַּכְעִיסוּהוּ (3707, hifil: „rozgniewali Go”), בָּמוֹתָם (1116, „ich wyżyny”), פְּסִילֵיהֶם (6456, „ich rzeźbione wizerunki”), יַקְנִיאוּהוּ (7065, hifil: „wzniecili Jego zazdrość”)."
+    },
+    {
+      "id": "orig.PSA.78.59",
+      "verseNumber": 59,
+      "text": "שָׁמַע אֱלֹהִים וַֽיִּתְעַבָּר וַיִּמְאַס מְאֹד בְּיִשְׂרָאֵֽל šāma‘ ’ĕlōhîm wayyiṯ‘abbār, wayyim’as mə’ōḏ bəYiśrā’ēl. Lematy: שָׁמַע אֱלֹהִים (8085 i 430, „Bóg usłyszał”), וַיִּתְעַבָּר (5674, hitpael: „rozgniewał się”), וַיִּמְאַס מְאֹד (3988 i 3966, „bardzo odrzucił”)."
+    },
+    {
+      "id": "orig.PSA.78.60",
+      "verseNumber": 60,
+      "text": "וַיִּטֹּשׁ מִשְׁכַּן שִׁלוֹ אֹהֶל שִׁכֵּן בָּאָדָֽם wayyiṭṭōš miškan Šîlô, ’ōhel šikkēn bā’āḏām. Lematy: וַיִּטֹּשׁ (5203, „porzucił”), מִשְׁכַּן שִׁלוֹ (4908 i 7887, „przybytek w Szilo”), אֹהֶל (168, „namiot”), שִׁכֵּן בָּאָדָם (7931 i 120, „mieszkał wśród ludzi”)."
+    },
+    {
+      "id": "orig.PSA.78.61",
+      "verseNumber": 61,
+      "text": "וַיִּתֵּן לַשְּׁבִי עֻזּוֹ וְֽתִפְאַרְתּוֹ בְיַד צָֽר wayyittēn laššeḇî ‘uzzô, wəṯip̄’artô bəyaḏ-ṣār. Lematy: וַיִּתֵּן לַשְּׁבִי (5414 i 7628, „wydał w niewolę”), עֻזּוֹ (5797, „Jego moc”), תִּפְאַרְתּוֹ (8597, „Jego chwała”), בְּיַד צָר (3027 i 6862, „w rękę ciemiężyciela”)."
+    },
+    {
+      "id": "orig.PSA.78.62",
+      "verseNumber": 62,
+      "text": "וַיַּסְגֵּר לַחֶרֶב עַמּוֹ וּבְנַחֲלָתוֹ הִתְעַבָּֽר wayyasgēr laḥereḇ ‘ammô, ûḇənaḥălāṯô hiṯ‘abbār. Lematy: וַיַּסְגֵּר לַחֶרֶב (5462 i 2719, „wydał mieczowi”), עַמּוֹ (5971, „Jego lud”), נַחֲלָתוֹ (5159, „Jego dziedzictwo”), הִתְעַבָּר (5674, hitpael: „rozgniewał się”)."
+    },
+    {
+      "id": "orig.PSA.78.63",
+      "verseNumber": 63,
+      "text": "בַּחוּרָיו אָֽכְלָה אֵשׁ וּבְתוּלֹתָיו לֹא הוּלָּֽלוּ baḥûrāyw ’āḵəlâ-’ēš, ûḇəṯûlōṯāyw lō’ hûllālû. Lematy: בַּחוּרָיו (970, „jego młodzieńcy”), אָכְלָה אֵשׁ (398 i 784, „ogień pochłonął”), בְּתוּלֹתָיו (1330, „jego panny”), לֹא הוּלָּלוּ (1984, pual: „nie doczekały pieśni weselnej”)."
+    },
+    {
+      "id": "orig.PSA.78.64",
+      "verseNumber": 64,
+      "text": "כֹּהֲנָיו בַּחֶרֶב נָפָלוּ וְאַלְמְנֹתָיו לֹא תִבְכֶּֽינָה kōhănāyw baḥereḇ nāp̄ālû, wə’almənōṯāyw lō’ ṯiḇkeynâ. Lematy: כֹּהֲנָיו (3548, „jego kapłani”), בַּחֶרֶב נָפָלוּ (2719 i 5307, „padli od miecza”), אַלְמְנֹתָיו (490, „jego wdowy”), לֹא תִבְכֶּינָה (1058, „nie płakały”)."
+    },
+    {
+      "id": "orig.PSA.78.65",
+      "verseNumber": 65,
+      "text": "וַיִּקַץ כְּיָשֵׁן אֲדֹנָי כְּגִבּוֹר מִתְרוֹנֵן מִיָּֽיִן wayyiqaṣ kəyāšēn ’Ăḏōnāy, kəḡibbôr miṯrônēn miyyāyin. Lematy: וַיִּקַץ (3364, „przebudził się”), כְּיָשֵׁן (3463, „jak ze snu, jak śpiący”), אֲדֹנָי (136, „Pan”), כְּגִבּוֹר (1368, „jak bohater”), מִתְרוֹנֵן מִיָּיִן (7442 i 3196, „wykrzykujący po winie”)."
+    },
+    {
+      "id": "orig.PSA.78.66",
+      "verseNumber": 66,
+      "text": "וַיַּךְ צָרָיו אָחוֹר חֶרְפַּת עוֹלָם נָתַן לָֽמוֹ wayyaḵ-ṣārāyw ’āḥôr, ḥerp̄aṯ ‘ôlām nāṯan lāmô. Lematy: וַיַּךְ (5221, hifil: „poraził”), צָרָיו (6862, „Jego wrogowie”), אָחוֹר (268, „od tyłu”), חֶרְפַּת עוֹלָם (2781 i 5769, „wieczna hańba”)."
+    },
+    {
+      "id": "orig.PSA.78.67",
+      "verseNumber": 67,
+      "text": "וַיִּמְאַס בְּאֹהֶל יוֹסֵף וּֽבְשֵׁבֶט אֶפְרַיִם לֹא בָחָֽר wayyim’as bə’ōhel Yôsēp̄, ûḇəšēḇeṭ ’Ep̄rayim lō’ ḇāḥār. Lematy: וַיִּמְאַס (3988, „odrzucił”), אֹהֶל יוֹסֵף (168 i 3130, „namiot Józefa”), שֵׁבֶט אֶפְרַיִם (7626 i 669, „plemię Efraima”), לֹא בָחָר (977, „nie wybrał”)."
+    },
+    {
+      "id": "orig.PSA.78.68",
+      "verseNumber": 68,
+      "text": "וַיִּבְחַר אֶת שֵׁבֶט יְהוּדָה אֶֽת הַר צִיּוֹן אֲשֶׁר אָהֵֽב wayyiḇḥar ’eṯ-šēḇeṭ Yəhûḏâ, ’ēṯ har-Ṣiyyôn ’ăšer ’āhēḇ. Lematy: וַיִּבְחַר (977, „wybrał”), שֵׁבֶט יְהוּדָה (7626 i 3063, „plemię Judy”), הַר צִיּוֹן (2022 i 6726, „góra Syjon”), אֲשֶׁר אָהֵב (157, „którą umiłował”)."
+    },
+    {
+      "id": "orig.PSA.78.69",
+      "verseNumber": 69,
+      "text": "וַיִּבֶן כְּמוֹ רָמִים מִקְדָּשׁוֹ כְּאֶרֶץ יְסָדָהּ לְעוֹלָֽם wayyiḇen kəmô-rāmîm miqdāšô, kə’ereṣ yəsāḏāh lə‘ôlām. Lematy: וַיִּבֶן (1129, „zbudował”), כְּמוֹ רָמִים (3644 i 7311, „jak wysokie”), מִקְדָּשׁוֹ (4720, „Jego świątynia”), כְּאֶרֶץ יְסָדָהּ לְעוֹלָם (776, 3245 i 5769, „jak ziemię ugruntował ją na wieki”)."
+    },
+    {
+      "id": "orig.PSA.78.70",
+      "verseNumber": 70,
+      "text": "וַיִּבְחַר בְּדָוִד עַבְדּוֹ וַיִּקָּחֵהוּ מִֽמִּכְלְאֹת צֹֽאן wayyiḇḥar bəḎāwiḏ ‘aḇdô, wayyiqqāḥēhû mimmiklə’ōṯ ṣō’n. Lematy: וַיִּבְחַר בְּדָוִד עַבְדּוֹ (977, 1732 i 5650, „wybrał Dawida, swojego sługę”), וַיִּקָּחֵהוּ (3947, „wziął go”), מִכְלְאֹת צֹאן (4356 i 6629, „zagrody owcze”)."
+    },
+    {
+      "id": "orig.PSA.78.71",
+      "verseNumber": 71,
+      "text": "מֵאַחַר עָלוֹת הֱבִיאוֹ לִרְעוֹת בְּיַעֲקֹב עַמּוֹ וּבְיִשְׂרָאֵל נַחֲלָתֽוֹ mē’aḥar ‘ālôṯ hĕḇî’ô, lir‘ôṯ bəYa‘ăqōḇ ‘ammô, ûḇəYiśrā’ēl naḥălāṯô. Lematy: מֵאַחַר עָלוֹת (310 i 5763, „od karmiących owiec”), הֱבִיאוֹ (935, hifil: „przyprowadził go”), לִרְעוֹת (7462, „aby pasł”), יַעֲקֹב עַמּוֹ (3290 i 5971, „Jakuba, Jego lud”), נַחֲלָתוֹ (5159, „Jego dziedzictwo”)."
+    },
+    {
+      "id": "orig.PSA.78.72",
+      "verseNumber": 72,
+      "text": "וַיִּרְעֵם כְּתֹם לְבָבוֹ וּבִתְבוּנוֹת כַּפָּיו יַנְחֵֽם wayyir‘ēm kəṯōm ləḇāḇô, ûḇiṯḇûnôṯ kappāyw yanḥēm. Lematy: וַיִּרְעֵם (7462, „pasł ich”), כְּתֹם לְבָבוֹ (8537 i 3824, „w prawości swego serca”), תְּבוּנוֹת כַּפָּיו (8394 i 3709, „roztropne dłonie”), יַנְחֵם (5148, hifil: „prowadził ich”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.78.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i cel: najdłuższy z psalmów historycznych Asafa — lekcja historii jako pouczenie (תּוֹרָה w wersecie pierwszym hebrajskim znaczy tu „pouczenie” psalmisty, a w wersecie piątym „prawo” PANA; ten sam wyraz łączy głos nauczyciela z głosem Boga). Psalmista otwiera usta „w przypowieści” (מָשָׁל) i wypowiada „zagadki z dawnych dni”: historia ma być odczytana, nie tylko wspominana. Łańcuch pokoleń (wersety trzeci–ósmy hebrajskie): ojcowie opowiedzieli nam → my nie zataimy przed synami → przyszłe pokolenie opowie swoim synom. Cel jest potrójny: ufność w Bogu, pamięć o Jego dziełach, strzeżenie przykazań — i negatywny: nie być jak ojcowie, „pokolenie krnąbrne i buntownicze”, którego serce nie było utwierdzone, a duch niewierny. Ten werset ósmy wraca echem w wersecie trzydziestym siódmym („ich serce nie było przy Nim utwierdzone”) i pięćdziesiątym siódmym („jak ich ojcowie”) — psalm jest zbudowany jak koło, które Dawid ma przerwać. Struktura historyczna: (1) wstęp i program (wersety pierwszy–ósmy); (2) zapowiedź upadku Efraima (wersety dziewiąty–jedenasty) — wniosek postawiony przed dowodami; (3) cuda w Egipcie i na pustyni: morze, obłok i ogień, woda ze skały (wersety dwunasty–szesnasty); (4) bunt przy stole: żądanie pokarmu, manna i przepiórki, gniew jeszcze z pokarmem w ustach (wersety siedemnasty–trzydziesty pierwszy); (5) cykl: sąd — szukanie Boga — zwodzenie ustami — miłosierdzie (wersety trzydziesty drugi–trzydziesty dziewiąty), z sercem psalmu w wersecie trzydziestym ósmym: „On jednak, miłosierny, przebacza winę i nie niszczy”; (6) powtórka buntów i plag egipskich opowiedziana drugi raz, szerzej (wersety czterdziesty–pięćdziesiąty pierwszy); (7) wyjście, ziemia i dziedzictwo (wersety pięćdziesiąty drugi–pięćdziesiąty piąty); (8) nowy bunt, wyżyny i wizerunki, porzucenie Szilo i upadek północy (wersety pięćdziesiąty szósty–sześćdziesiąty czwarty); (9) przebudzenie Pana, odrzucenie Józefa i Efraima, wybór Judy, Syjonu i Dawida pasterza (wersety sześćdziesiąty piąty–siedemdziesiąty drugi). Dwa opowiadania o Egipcie: najpierw cuda „wobec ojców” (werset dwunasty), potem — po cyklu buntów — plagi wyliczone szczegółowo (krew, muchy i żaby, szarańcza, grad, zaraza, pierworodni). Psalmista celowo wraca: lud „nie pamiętał Jego ręki” (werset czterdziesty drugi), więc nauczyciel opowiada jeszcze raz, dokładniej. Pamięć jest w tym psalmie lekarstwem, zapomnienie — korzeniem buntu (wersety siódmy, jedenasty, czterdziesty drugi). Pytanie o stół (wersety osiemnasty–dwudziesty): „Czy Bóg może zastawić stół na pustyni?” — grzech nazwany wprost: kuszenie Boga w sercu (werset osiemnasty) i niewiara w Jego ratunek (werset dwudziesty drugi). Odpowiedź Boga jest podwójna: daje chleb mocarzy i mięso jak proch — i zarazem gniew spada jeszcze przy pokarmie w ustach (wersety trzydziesty–trzydziesty pierwszy). Dar nie unieważnia sądu nad pożądliwością. לֶחֶם אַבִּירִים (werset dwudziesty piąty): dosłownie „chleb mocarzy / potężnych”. Czy chodzi o chleb niebian, czy o pokarm godny mocarzy — hebrajski tego nie rozstrzyga; zostawiam obraz dosłowny i oddaję decyzję Prezesowi (karta czwarta). Podobnie חֲנָמַל (werset czterdziesty siódmy) to wyraz rzadki i niepewny („mróz, szron”); w Przekładzie „mróz”, bez dopisywania pewności, której źródło nie daje. הִתְווּ (werset czterdziesty pierwszy): forma od rdzenia „znaczyć, wyznaczać znak/granice” — lud jakby wyznaczał Bogu granice, stawiał Mu kres. „Ograniczali Świętego Izraela” zachowuje tę ostrość (karta piąta). Tytuł „Święty Izraela” występuje tu jedyny raz w psalmie i stoi w miejscu największego zarzutu. Od Szilo do Syjonu: porzucenie przybytku w Szilo, wydanie „mocy” i „chwały” w niewolę (wersety sześćdziesiąty–sześćdziesiąty pierwszy) i obraz Pana budzącego się „jak bohater wykrzykujący po winie” (werset sześćdziesiąty piąty) — język śmiały, antropomorficzny; nie łagodzę go, bo tak mówi oryginał. Wybór Judy i Syjonu „którą umiłował” (werset sześćdziesiąty ósmy) jest sercem teologii psalmu: nie Efraim i nie Józef, lecz Juda i Dawid. Dawid pasterz (wersety siedemdziesiąty–siedemdziesiąty drugi): psalm zaczyna się od ludu, który zawiódł jak łuk zwodniczy, a kończy pasterzem o prawym sercu i roztropnych dłoniach. Bóg, który prowadził lud „jak stado” (werset pięćdziesiąty drugi), daje mu pasterza spośród zagród owczych. Serce Dawida jest przeciwieństwem serca pokolenia z wersetu ósmego. Wierność relacyjna: sufiksy osobowe zachowane („mój ludu”, „Jego lud”, „Jego dziedzictwo”, „swojego sługę”); nic nie dopisuję, kolejności plag ani wydarzeń nie porządkuję według innych ksiąg — psalm opowiada po swojemu i tak zostaje. Karty decyzji Prezesa (YELLOW) Numeracja polska tego psalmu. A) Zostawić numerację przesuniętą o jeden (nagłówek i treść wersetu hebrajskiego pierwszego bez numeru, wersety pierwszy–siedemdziesiąty pierwszy), zgodnie z zasadą przyjętą dla psalmów, których nagłówek jest osobnym wersetem hebrajskim, czy B) dla tego psalmu numerować wersety pierwszy–siedemdziesiąty drugi, z nagłówkiem w wersecie pierwszym — tak, jak liczą polskie przekłady i odnośniki czytelników, bo tu nagłówek dzieli werset hebrajski pierwszy z wezwaniem i przesunięcie zmienia każdy odnośnik (rekomenduję B dla tego psalmu; kompletność tekstu jest w obu wariantach ta sama, zmienia się tylko numeracja)? Status: YELLOW. מַשְׂכִּיל (nagłówek). A) Zostawić „Maskil Asafa” bez tłumaczenia (rekomenduję; termin gatunkowy, objaśniony w Głębi, tak jak w innych psalmach Asafa) czy B) tłumaczyć „Utwór pouczający Asafa” (zrozumialsze od razu, lecz traci nazwę gatunku)? Status: YELLOW. נוֹשְׁקֵי (werset dziewiąty hebrajski). A) „Synowie Efraima, uzbrojeni, strzelający z łuku” (rekomenduję; rdzeń wiązany z uzbrojeniem, obraz spójny z łukiem w drugiej połowie wersetu) czy B) „Synowie Efraima, noszący łuk i strzelający z niego” (bliższe obrazowi noszenia broni, lecz powtarza łuk)? Status: YELLOW. לֶחֶם אַבִּירִים (werset dwudziesty piąty hebrajski). A) „Człowiek jadł chleb mocarzy” (rekomenduję; dosłownie, bez rozstrzygania, kim są mocarze) czy B) „Człowiek jadł chleb niebian” (interpretacja: manna jako pokarm istot niebieskich; piękna, lecz dopowiada to, czego hebrajski wprost nie mówi)? Status: YELLOW. הִתְווּ (werset czterdziesty pierwszy hebrajski). A) „i ograniczali Świętego Izraela” (rekomenduję; zachowuje obraz wyznaczania Bogu granic) czy B) „i ranili Świętego Izraela” (mocniejsze uczuciowo, lecz słabiej oparte na rdzeniu „znaczyć, wyznaczać”)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, wszystkie siedemdziesiąt dwa wersety hebrajskie przełożone. חֶסֶד i אַשְׁרֵי w tym psalmie nie występują."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.78.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm jest lekcją dla rodziców i dziadków: wiara nie przechodzi sama z pokolenia na pokolenie. Trzeba opowiadać — o cudach i o buntach, o mannie i o gniewie, o Szilo i o Syjonie — żeby dzieci nie musiały uczyć się wyłącznie na własnych upadkach. Pytania: Co z historii Bożego działania w moim życiu opowiedziałem już swoim dzieciom lub wnukom, a co zatajam? Czy moje serce jest przy Bogu utwierdzone, czy tylko moje usta mówią o Nim dobrze? Czy nie wyznaczam Bogu granic: „dotąd możesz, dalej nie”? Gest na dziś: opowiedz jednej młodszej osobie jedno konkretne wydarzenie, w którym Bóg cię przeprowadził — tak, jak ojcowie opowiadali synom. Modlitwa: PANIE, nie chcę zapominać Twoich dzieł ani być pokoleniem o nieutwierdzonym sercu. Ty jesteś miłosierny i przebaczasz winę. Utwierdź moje serce przy Tobie i naucz mnie opowiadać przyszłemu pokoleniu Twoją chwałę. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

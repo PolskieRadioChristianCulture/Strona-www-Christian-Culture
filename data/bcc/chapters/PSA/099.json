@@ -1,0 +1,170 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 99",
+  "chapter": 99,
+  "chapterTitle": "Księga Psalmów — Rozdział 99",
+  "expectedVerseCount": 9,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/99/). Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "PAN króluje, drżą ludy",
+      "startVerse": 1,
+      "endVerse": 9
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.99.1",
+      "number": 1,
+      "text": "PAN króluje, drżą ludy; siedzi na cherubach, chwieje się ziemia.",
+      "sourceRefs": [
+        "orig.PSA.99.1"
+      ]
+    },
+    {
+      "id": "PSA.99.2",
+      "number": 2,
+      "text": "PAN na Syjonie jest wielki i wywyższony On nad wszystkie ludy.",
+      "sourceRefs": [
+        "orig.PSA.99.2"
+      ]
+    },
+    {
+      "id": "PSA.99.3",
+      "number": 3,
+      "text": "Niech dziękują Twojemu imieniu, wielkiemu i budzącemu grozę; święty jest On.",
+      "sourceRefs": [
+        "orig.PSA.99.3"
+      ]
+    },
+    {
+      "id": "PSA.99.4",
+      "number": 4,
+      "text": "A moc Króla miłuje sąd; Ty utwierdziłeś prawość, sąd i sprawiedliwość w Jakubie Ty uczyniłeś.",
+      "sourceRefs": [
+        "orig.PSA.99.4"
+      ]
+    },
+    {
+      "id": "PSA.99.5",
+      "number": 5,
+      "text": "Wywyższajcie PANA, naszego Boga, i kłaniajcie się u podnóżka Jego stóp; święty jest On.",
+      "sourceRefs": [
+        "orig.PSA.99.5"
+      ]
+    },
+    {
+      "id": "PSA.99.6",
+      "number": 6,
+      "text": "Mojżesz i Aaron wśród Jego kapłanów, a Samuel wśród wołających Jego imienia; wołali do PANA, a On im odpowiadał.",
+      "sourceRefs": [
+        "orig.PSA.99.6"
+      ]
+    },
+    {
+      "id": "PSA.99.7",
+      "number": 7,
+      "text": "W słupie obłoku mówił do nich; strzegli Jego świadectw i ustawy, którą im dał.",
+      "sourceRefs": [
+        "orig.PSA.99.7"
+      ]
+    },
+    {
+      "id": "PSA.99.8",
+      "number": 8,
+      "text": "PANIE, nasz Boże, Ty im odpowiadałeś; Bogiem przebaczającym byłeś dla nich, a zarazem mszczącym się za ich czyny.",
+      "sourceRefs": [
+        "orig.PSA.99.8"
+      ]
+    },
+    {
+      "id": "PSA.99.9",
+      "number": 9,
+      "text": "Wywyższajcie PANA, naszego Boga, i kłaniajcie się na Jego świętej górze, bo święty jest PAN, nasz Bóg.",
+      "sourceRefs": [
+        "orig.PSA.99.9"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.99.1",
+      "verseNumber": 1,
+      "text": "יְהוָה מָלָךְ יִרְגְּזוּ עַמִּים יֹשֵׁב כְּרוּבִים תָּנוּט הָאָרֶץ YHWH mālak, yirgəzû ‘ammîm; yōšēḇ kərûḇîm, tānûṭ hā’āreṣ. Lematy: יְהוָה (3068, „PAN (JHWH)”); מָלָךְ (4427); יִרְגְּזוּ (7264); עַמִּים (5971, „lud”); יֹשֵׁב (3427); כְּרוּבִים (3742); תָּנוּט (5120); הָאָרֶץ (776, „ziemia”)."
+    },
+    {
+      "id": "orig.PSA.99.2",
+      "verseNumber": 2,
+      "text": "יְהוָה בְּצִיּוֹן גָּדוֹל וְרָם הוּא עַל־ כָּל־ הָעַמִּים YHWH bəṢiyyôn gāḏôl, wərām hû’ ‘al-kol-hā‘ammîm. Lematy: יְהוָה (3068, „PAN (JHWH)”); בְּצִיּוֹן (6726); גָּדוֹל (1419); וְרָם (7311); הוּא (1931); עַל (5921, „na/przeciw”); כָּל (3605, „wszystko/cały”); הָעַמִּים (5971, „lud”)."
+    },
+    {
+      "id": "orig.PSA.99.3",
+      "verseNumber": 3,
+      "text": "יוֹדוּ שִׁמְךָ גָּדוֹל וְנוֹרָא קָדוֹשׁ הוּא yôḏû šimḵā gāḏôl wənôrā’; qāḏôš hû’. Lematy: יוֹדוּ (3034, „dziękować”); שִׁמְךָ (8034, „imię”); גָּדוֹל (1419); וְנוֹרָא (3372); קָדוֹשׁ (6918, „święty”); הוּא (1931)."
+    },
+    {
+      "id": "orig.PSA.99.4",
+      "verseNumber": 4,
+      "text": "וְעֹז מֶלֶךְ מִשְׁפָּט אָהֵב אַתָּה כּוֹנַנְתָּ מֵישָׁרִים מִשְׁפָּט וּצְדָקָה בְּיַעֲקֹב אַתָּה עָשִׂיתָ wə‘ōz meleḵ mišpāṭ ’āhēḇ; ’attâ kônantā mêšārîm, mišpāṭ ûṣəḏāqâ bəYa‘ăqōḇ ’attâ ‘āśîṯā. Lematy: וְעֹז (5797); מֶלֶךְ (4428, „król”); מִשְׁפָּט (4941, „sąd”); אָהֵב (157); אַתָּה (859); כּוֹנַנְתָּ (3559); מֵישָׁרִים (4339); מִשְׁפָּט (4941, „sąd”); וּצְדָקָה (6666); בְּיַעֲקֹב (3290); אַתָּה (859); עָשִׂיתָ (6213)."
+    },
+    {
+      "id": "orig.PSA.99.5",
+      "verseNumber": 5,
+      "text": "רוֹמְמוּ יְהוָה אֱלֹהֵינוּ וְהִשְׁתַּחֲווּ לַהֲדֹם רַגְלָיו קָדוֹשׁ הוּא rôməmû YHWH ’ĕlōhênû, wəhištaḥăwû lahaḏōm raglāyw; qāḏôš hû’. Lematy: רוֹמְמוּ (7311); יְהוָה (3068, „PAN (JHWH)”); אֱלֹהֵינוּ (430, „Bóg”); וְהִשְׁתַּחֲווּ (7812, „kłaniać się”); לַהֲדֹם (1916); רַגְלָיו (7272); קָדוֹשׁ (6918, „święty”); הוּא (1931)."
+    },
+    {
+      "id": "orig.PSA.99.6",
+      "verseNumber": 6,
+      "text": "מֹשֶׁה וְאַהֲרֹן בְּכֹהֲנָיו וּשְׁמוּאֵל בְּקֹרְאֵי שְׁמוֹ קֹרִאים אֶל־ יְהוָה וְהוּא יַעֲנֵם Mōšeh wə’Ahărōn bəḵōhănāyw, ûŠəmû’ēl bəqōrə’ê šəmô; qōrî’îm ’el-YHWH wəhû’ ya‘ănēm. Lematy: מֹשֶׁה (4872); וְאַהֲרֹן (175); בְּכֹהֲנָיו (3548); וּשְׁמוּאֵל (8050); בְּקֹרְאֵי (7121, „wołać”); שְׁמוֹ (8034, „imię”); קֹרִאים (7121, „wołać”); אֶל (413, „do”); יְהוָה (3068, „PAN (JHWH)”); וְהוּא (1931); יַעֲנֵם (6030)."
+    },
+    {
+      "id": "orig.PSA.99.7",
+      "verseNumber": 7,
+      "text": "בְּעַמּוּד עָנָן יְדַבֵּר אֲלֵיהֶם שָׁמְרוּ עֵדֹתָיו וְחֹק נָתַן־ לָמוֹ bə‘ammûḏ ‘ānān yəḏabbēr ’ălêhem; šāmərû ‘ēḏōṯāyw wəḥōq nāṯan-lāmô. Lematy: בְּעַמּוּד (5982); עָנָן (6051); יְדַבֵּר (1696); אֲלֵיהֶם (413, „do”); שָׁמְרוּ (8104); עֵדֹתָיו (5713); וְחֹק (2706); נָתַן (5414)."
+    },
+    {
+      "id": "orig.PSA.99.8",
+      "verseNumber": 8,
+      "text": "יְהוָה אֱלֹהֵינוּ אַתָּה עֲנִיתָם אֵל נֹשֵׂא הָיִיתָ לָהֶם וְנֹקֵם עַל־ עֲלִילוֹתָם YHWH ’ĕlōhênû ’attâ ‘ănîṯām; ’Ēl nōśē’ hāyîṯā lāhem, wənōqēm ‘al-‘ălîlôṯām. Lematy: יְהוָה (3068, „PAN (JHWH)”); אֱלֹהֵינוּ (430, „Bóg”); אַתָּה (859); עֲנִיתָם (6030); אֵל (410, „Bóg”); נֹשֵׂא (5375); הָיִיתָ (1961); וְנֹקֵם (5358); עַל (5921, „na/przeciw”); עֲלִילוֹתָם (5949)."
+    },
+    {
+      "id": "orig.PSA.99.9",
+      "verseNumber": 9,
+      "text": "רוֹמְמוּ יְהוָה אֱלֹהֵינוּ וְהִשְׁתַּחֲווּ לְהַר קָדְשׁוֹ כִּי־ קָדוֹשׁ יְהוָה אֱלֹהֵינוּ rôməmû YHWH ’ĕlōhênû, wəhištaḥăwû ləhar qoḏšô, kî-qāḏôš YHWH ’ĕlōhênû. Lematy: רוֹמְמוּ (7311); יְהוָה (3068, „PAN (JHWH)”); אֱלֹהֵינוּ (430, „Bóg”); וְהִשְׁתַּחֲווּ (7812, „kłaniać się”); לְהַר (2022, „góra”); קָדְשׁוֹ (6944, „świętość”); כִּי (3588, „bo/gdy”); קָדוֹשׁ (6918, „święty”); יְהוָה (3068, „PAN (JHWH)”); אֱלֹהֵינוּ (430, „Bóg”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.99.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: hymn o świętości Króla, trzykrotnie pieczętowany wyznaniem „święty jest On”. Łuk psalmu: PAN króluje, ludy drżą → wielki na Syjonie → święty jest On → Król miłuje sąd → kłaniajcie się u podnóżka → Mojżesz, Aaron i Samuel wołali, On odpowiadał → słup obłoku, świadectwa i ustawa → Bóg przebaczający i mszczący się → święty jest PAN, nasz Bóg. Przebaczenie i pomsta w jednym wersecie: psalm nie wybiera między nimi; Bóg przebacza i nie zostawia czynów bez odpowiedzi. Imiona Mojżesza, Aarona i Samuela łączą pokolenia: wołający do PANA otrzymują odpowiedź. Karty decyzji יֹשֵׁב כְּרוּבִים (werset pierwszy). A) „siedzi na cherubach” (rekomenduję; zachowuje obraz tronu) czy B) „tronuje nad cherubami” (bardziej królewsko)? Status: YELLOW. הֲדֹם רַגְלָיו (werset piąty). A) „u podnóżka Jego stóp” (rekomenduję; dosłowny obraz) czy B) „przed Jego tronem” (wyjaśniająco)? Status: YELLOW. אֵל נֹשֵׂא וְנֹקֵם (werset ósmy). A) „Bogiem przebaczającym… a zarazem mszczącym się” (rekomenduję; napięcie oryginału zachowane) czy B) „Bogiem przebaczającym… lecz karcącym” (łagodniej)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 9; wersety Przekładu: 9; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.99.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm stawia świętość w centrum: Bóg odpowiada wołającym, przebacza i zarazem bierze czyny na serio. Pytania: Czy kłaniam się świętemu Bogu, czy tylko korzystam z Jego przebaczenia? Czy strzegę Jego świadectw jak ci, którym odpowiadał? Gest na dziś: wyznaj Bogu jeden czyn, za który potrzebujesz przebaczenia, i napraw to, co możesz naprawić. Modlitwa: PANIE, nasz Boże, święty jesteś. Wywyższam Cię i kłaniam się na Twojej świętej górze; odpowiadaj mi, gdy wołam, i przebaczaj mi. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

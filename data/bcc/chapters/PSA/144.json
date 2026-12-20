@@ -1,0 +1,251 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "PSA",
+  "slug": "psalmy",
+  "bookName": "Księga Psalmów",
+  "shortRef": "Ps 144",
+  "chapter": 144,
+  "chapterTitle": "Księga Psalmów — Rozdział 144",
+  "expectedVerseCount": 15,
+  "edition": "bcc-pl",
+  "revision": "0.9.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-20",
+    "decisionId": "BCC-BACKFILL-2026-12-20"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-20",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/psalmy/144/). Status recenzji: pending.",
+  "superscription": {
+    "text": "Dawida."
+  },
+  "pericopes": [
+    {
+      "title": "Błogosławiony PAN, moja Skała",
+      "startVerse": 1,
+      "endVerse": 15
+    }
+  ],
+  "verses": [
+    {
+      "id": "PSA.144.1",
+      "number": 1,
+      "text": "Błogosławiony PAN, moja Skała, który uczy moje ręce walki, moje palce wojny;",
+      "sourceRefs": [
+        "orig.PSA.144.1"
+      ]
+    },
+    {
+      "id": "PSA.144.2",
+      "number": 2,
+      "text": "moja wierna miłość i moja twierdza, moja warownia i mój wybawca, moja tarcza — w Nim szukam schronienia — który poddaje mi mój lud.",
+      "sourceRefs": [
+        "orig.PSA.144.2"
+      ]
+    },
+    {
+      "id": "PSA.144.3",
+      "number": 3,
+      "text": "PANIE, czym jest człowiek, że go znasz, syn człowieczy, że o nim myślisz?",
+      "sourceRefs": [
+        "orig.PSA.144.3"
+      ]
+    },
+    {
+      "id": "PSA.144.4",
+      "number": 4,
+      "text": "Człowiek jest podobny do tchnienia, jego dni jak cień przemijający.",
+      "sourceRefs": [
+        "orig.PSA.144.4"
+      ]
+    },
+    {
+      "id": "PSA.144.5",
+      "number": 5,
+      "text": "PANIE, nachyl swoje niebiosa i zstąp; dotknij gór, a zadymią.",
+      "sourceRefs": [
+        "orig.PSA.144.5"
+      ]
+    },
+    {
+      "id": "PSA.144.6",
+      "number": 6,
+      "text": "Błyśnij błyskawicą i rozprosz ich; wypuść swoje strzały i wprowadź ich w zamęt.",
+      "sourceRefs": [
+        "orig.PSA.144.6"
+      ]
+    },
+    {
+      "id": "PSA.144.7",
+      "number": 7,
+      "text": "Wyciągnij swoje ręce z wysoka, ocal mnie i wybaw mnie z wielkich wód, z ręki cudzoziemców,",
+      "sourceRefs": [
+        "orig.PSA.144.7"
+      ]
+    },
+    {
+      "id": "PSA.144.8",
+      "number": 8,
+      "text": "których usta mówią fałsz, a ich prawica jest prawicą kłamstwa.",
+      "sourceRefs": [
+        "orig.PSA.144.8"
+      ]
+    },
+    {
+      "id": "PSA.144.9",
+      "number": 9,
+      "text": "Boże, zaśpiewam Ci pieśń nową, na harfie dziesięciostrunowej zagram Ci psalm.",
+      "sourceRefs": [
+        "orig.PSA.144.9"
+      ]
+    },
+    {
+      "id": "PSA.144.10",
+      "number": 10,
+      "text": "Ty dajesz zwycięstwo królom, Ty ocaliłeś Dawida, swojego sługę, od złego miecza.",
+      "sourceRefs": [
+        "orig.PSA.144.10"
+      ]
+    },
+    {
+      "id": "PSA.144.11",
+      "number": 11,
+      "text": "Ocal mnie i wybaw mnie z ręki cudzoziemców, których usta mówią fałsz, a ich prawica jest prawicą kłamstwa.",
+      "sourceRefs": [
+        "orig.PSA.144.11"
+      ]
+    },
+    {
+      "id": "PSA.144.12",
+      "number": 12,
+      "text": "Niech nasi synowie będą jak rośliny wyrośnięte w młodości, nasze córki jak rzeźbione słupy narożne świątyni;",
+      "sourceRefs": [
+        "orig.PSA.144.12"
+      ]
+    },
+    {
+      "id": "PSA.144.13",
+      "number": 13,
+      "text": "nasze spichlerze pełne, wydające wszelkiego rodzaju płody; nasze trzody mnożą się tysiącami, dziesiątkami tysięcy na naszych ulicach;",
+      "sourceRefs": [
+        "orig.PSA.144.13"
+      ]
+    },
+    {
+      "id": "PSA.144.14",
+      "number": 14,
+      "text": "nasze woły obładowane; nie ma wyłomu ani wyjścia, ani krzyku na naszych placach.",
+      "sourceRefs": [
+        "orig.PSA.144.14"
+      ]
+    },
+    {
+      "id": "PSA.144.15",
+      "number": 15,
+      "text": "Szczęśliwy lud, któremu tak się dzieje; szczęśliwy lud, którego Bogiem jest PAN.",
+      "sourceRefs": [
+        "orig.PSA.144.15"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.PSA.144.1",
+      "verseNumber": 1,
+      "text": "לְדָוִד ׀ בָּרוּךְ יְהוָה ׀ צוּרִי הַֽמְלַמֵּד יָדַי לַקְרָב אֶצְבְּעוֹתַי לַמִּלְחָמָֽה ׃ ləDāwîd. bārûḵ YHWH ṣûrî, hamlammēḏ yāday laqrāḇ, ’eṣbə‘ôṯay lammilḥāmâ. Lematy: לְדָוִד (1732, „Dawid”); בָּרוּךְ (1288, „błogosławić”); יְהוָה (3068, „PAN (JHWH)”); צוּרִי (6697, „skała”); הַֽמְלַמֵּד (3925, „uczyć”); יָדַי (3027, „ręka”); לַקְרָב (7128, „walka”); אֶצְבְּעוֹתַי (676, „palec”); לַמִּלְחָמָֽה (4421, „wojna”)."
+    },
+    {
+      "id": "orig.PSA.144.2",
+      "verseNumber": 2,
+      "text": "חַסְדִּי וּמְצוּדָתִי מִשְׂגַּבִּי וּֽמְפַלְטִי לִי מָגִנִּי וּבוֹ חָסִיתִי הָרוֹדֵד עַמִּי תַחְתָּֽי ׃ ḥasdî ûməṣûḏāṯî, miśgabbî ûməp̄alṭî lî, māginnî ûḇô ḥāsîṯî, hārôḏēḏ ‘ammî ṯaḥtāy. Lematy: חַסְדִּי (2617, „חֶסֶד — wierna miłość (karta obowiązkowa)”); וּמְצוּדָתִי (4686, „twierdza”); מִשְׂגַּבִּי (4869, „warownia”); וּֽמְפַלְטִי (6403, „wybawca”); מָגִנִּי (4043, „tarcza”); חָסִיתִי (2620, „szukać schronienia”); הָרוֹדֵד (7286, „poddawać”); עַמִּי (5971, „lud”); תַחְתָּֽי (8478, „pod”)."
+    },
+    {
+      "id": "orig.PSA.144.3",
+      "verseNumber": 3,
+      "text": "יְֽהוָה מָה־אָדָם וַתֵּדָעֵהוּ בֶּן־אֱנוֹשׁ וַֽתְּחַשְּׁבֵֽהוּ ׃ YHWH, mah-’āḏām wattēḏā‘ēhû, ben-’ĕnôš wattəḥaššəḇēhû. Lematy: יְֽהוָה (3068, „PAN (JHWH)”); מָה (4100, „co/jak”); אָדָם (120, „człowiek”); וַתֵּדָעֵהוּ (3045, „wiedzieć/poznać”); בֶּן (1121, „syn”); אֱנוֹשׁ (582, „człowiek”); וַֽתְּחַשְּׁבֵֽהוּ (2803, „myśleć”)."
+    },
+    {
+      "id": "orig.PSA.144.4",
+      "verseNumber": 4,
+      "text": "אָדָם לַהֶבֶל דָּמָה יָמָיו כְּצֵל עוֹבֵֽר ׃ ’āḏām laheḇel dāmâ; yāmāyw kəṣēl ‘ôḇēr. Lematy: אָדָם (120, „człowiek”); לַהֶבֶל (1892, „tchnienie”); דָּמָה (1819, „być podobnym”); יָמָיו (3117, „dzień”); כְּצֵל (6738, „cień”); עוֹבֵֽר (5674, „przemijać”)."
+    },
+    {
+      "id": "orig.PSA.144.5",
+      "verseNumber": 5,
+      "text": "יְהוָה הַט־שָׁמֶיךָ וְתֵרֵד גַּע בֶּהָרִים וְֽיֶעֱשָֽׁנוּ ׃ YHWH, haṭ-šāmeḵā wəṯērēḏ; ga‘ behārîm wəye‘ĕšānu. Lematy: יְהוָה (3068, „PAN (JHWH)”); הַט (5186, „nachylać”); שָׁמֶיךָ (8064, „niebo”); וְתֵרֵד (3381, „schodzić”); גַּע (5060, „dotykać”); בֶּהָרִים (2022, „góra”); וְֽיֶעֱשָֽׁנוּ (6225, „dymić”)."
+    },
+    {
+      "id": "orig.PSA.144.6",
+      "verseNumber": 6,
+      "text": "בְּרוֹק בָּרָק וּתְפִיצֵם שְׁלַח חִצֶּיךָ וּתְהֻמֵּֽם ׃ bərôq bārāq ûṯəp̄îṣēm; šəlaḥ ḥiṣṣeyḵā ûṯəhummēm. Lematy: בְּרוֹק (1299, „błyskać”); בָּרָק (1300, „błyskawica”); וּתְפִיצֵם (6327, „rozpraszać”); שְׁלַח (7971, „posyłać”); חִצֶּיךָ (2671, „strzała”); וּתְהֻמֵּֽם (2000, „wprowadzać w zamęt”)."
+    },
+    {
+      "id": "orig.PSA.144.7",
+      "verseNumber": 7,
+      "text": "שְׁלַח יָדֶיךָ מִמָּרוֹם פְּצֵנִי וְהַצִּילֵנִי מִמַּיִם רַבִּים מִיַּד בְּנֵי נֵכָֽר ׃ šəlaḥ yādeyḵā mimmārôm, pəṣēnî wəhaṣṣîlēnî mimmayim rabbîm, miyyaḏ bənê nēḵār. Lematy: שְׁלַח (7971, „posyłać”); יָדֶיךָ (3027, „ręka”); מִמָּרוֹם (4791, „wysokość”); פְּצֵנִי (6475, „ocalać”); וְהַצִּילֵנִי (5337, „wybawiać”); מִמַּיִם (4325, „woda”); רַבִּים (7227, „wielki/liczny”); מִיַּד (3027, „ręka”); בְּנֵי (1121, „syn”); נֵכָֽר (5236, „cudzoziemiec”)."
+    },
+    {
+      "id": "orig.PSA.144.8",
+      "verseNumber": 8,
+      "text": "אֲשֶׁר פִּיהֶם דִּבֶּר־שָׁוְא וִֽימִינָם יְמִין שָֽׁקֶר ׃ ’ăšer pîhem dibber-šāw’, wîmînām yəmîn šāqer. Lematy: אֲשֶׁר (834, „który”); פִּיהֶם (6310, „usta”); דִּבֶּר (1696, „mówić”); שָׁוְא (7723, „fałsz”); וִֽימִינָם (3225, „prawica”); יְמִין (3225, „prawica”); שָֽׁקֶר (8267, „kłamstwo”)."
+    },
+    {
+      "id": "orig.PSA.144.9",
+      "verseNumber": 9,
+      "text": "אֱֽלֹהִים שִׁיר חָדָשׁ אָשִׁירָה לָּךְ בְּנֵבֶל עָשׂוֹר אֲזַמְּרָה־לָּֽךְ ׃ ’ĕlōhîm, šîr ḥāḏāš ’āšîrâ lāḵ; bənēḇel ‘āśôr ’ăzammərâ-lāḵ. Lematy: אֱֽלֹהִים (430, „Bóg”); שִׁיר (7892, „pieśń”); חָדָשׁ (2319, „nowy”); אָשִׁירָה (7891, „śpiewać”); בְּנֵבֶל (5035, „harfa”); עָשׂוֹר (6218, „dziesięciostrunowy”); אֲזַמְּרָה (2167, „śpiewać psalm”)."
+    },
+    {
+      "id": "orig.PSA.144.10",
+      "verseNumber": 10,
+      "text": "הַנּוֹתֵן תְּשׁוּעָה לַמְּלָכִים הַפּוֹצֶה אֶת־דָּוִד עַבְדּוֹ מֵחֶרֶב רָעָֽה ׃ hannôṯēn təšû‘â lamməlāḵîm, happôṣeh ’eṯ-Dāwîḏ ‘aḇdô mēḥereḇ rā‘â. Lematy: הַנּוֹתֵן (5414, „dawać”); תְּשׁוּעָה (8668, „wybawienie”); לַמְּלָכִים (4428, „król”); הַפּוֹצֶה (6475, „ocalać”); אֶת (853, „(znak dopełnienia)”); דָּוִד (1732, „Dawid”); עַבְדּוֹ (5650, „sługa”); מֵחֶרֶב (2719, „miecz”); רָעָֽה (7451, „zły”)."
+    },
+    {
+      "id": "orig.PSA.144.11",
+      "verseNumber": 11,
+      "text": "פְּצֵנִי וְהַצִּילֵנִי מִיַּד בְּֽנֵי־נֵכָר אֲשֶׁר פִּיהֶם דִּבֶּר־שָׁוְא וִֽימִינָם יְמִין שָֽׁקֶר ׃ pəṣēnî wəhaṣṣîlēnî miyyaḏ bənê-nēḵār, ’ăšer pîhem dibber-šāw’, wîmînām yəmîn šāqer. Lematy: פְּצֵנִי (6475, „ocalać”); וְהַצִּילֵנִי (5337, „wybawiać”); מִיַּד (3027, „ręka”); בְּֽנֵי (1121, „syn”); נֵכָר (5236, „cudzoziemiec”); אֲשֶׁר (834, „który”); פִּיהֶם (6310, „usta”); דִּבֶּר (1696, „mówić”); שָׁוְא (7723, „fałsz”); וִֽימִינָם (3225, „prawica”); יְמִין (3225, „prawica”); שָֽׁקֶר (8267, „kłamstwo”)."
+    },
+    {
+      "id": "orig.PSA.144.12",
+      "verseNumber": 12,
+      "text": "אֲשֶׁר בָּנֵינוּ ׀ כִּנְטִעִים מְגֻדָּלִים בִּֽנְעוּרֵיהֶם בְּנוֹתֵינוּ כְזָוִיֹּת מְחֻטָּבוֹת תַּבְנִית הֵיכָֽל ׃ ’ăšer bānênû kinṭî‘îm məguddālîm bin‘ûrêhem; bənôṯênû ḵəzāwiyyôṯ məḥuṭṭāḇôṯ taḇnîṯ hêḵāl. Lematy: אֲשֶׁר (834, „który”); בָּנֵינוּ (1121, „syn”); כִּנְטִעִים (5195, „roślina”); מְגֻדָּלִים (1431, „rosnąć/wielki”); בִּֽנְעוּרֵיהֶם (5271, „młodość”); בְּנוֹתֵינוּ (1323, „córka”); כְזָוִיֹּת (2106, „słup narożny”); מְחֻטָּבוֹת (2404, „rzeźbić”); תַּבְנִית (8403, „wzór”); הֵיכָֽל (1964, „świątynia”)."
+    },
+    {
+      "id": "orig.PSA.144.13",
+      "verseNumber": 13,
+      "text": "מְזָוֵינוּ מְלֵאִים מְפִיקִים מִזַּן אֶל־זַן צֹאונֵנוּ מַאֲלִיפוֹת מְרֻבָּבוֹת בְּחוּצוֹתֵֽינוּ ׃ məzāwênû məlē’îm, map̄îqîm mizzan ’el-zān; ṣō’nênû ma’ălîp̄ôṯ, mərubbāḇôṯ bəḥûṣôṯênû. Lematy: מְזָוֵינוּ (4200, „spichlerz”); מְלֵאִים (4392, „pełny”); מְפִיקִים (6329, „wydawać”); מִזַּן (2177, „rodzaj”); אֶל (413, „do”); זַן (2177, „rodzaj”); צֹאונֵנוּ (6629, „trzoda”); מַאֲלִיפוֹת (503, „mnożyć się tysiącami”); מְרֻבָּבוֹת (7231, „mnożyć się dziesiątkami tysięcy”); בְּחוּצוֹתֵֽינוּ (2351, „ulica”)."
+    },
+    {
+      "id": "orig.PSA.144.14",
+      "verseNumber": 14,
+      "text": "אַלּוּפֵינוּ מְֽסֻבָּלִים אֵֽין־פֶּרֶץ וְאֵין יוֹצֵאת וְאֵין צְוָחָה בִּרְחֹבֹתֵֽינוּ ׃ ’allûp̄ênû məsubbālîm; ’ên-pereṣ wə’ên yôṣē’ṯ, wə’ên ṣəwāḥâ birḥōḇōṯênû. Lematy: אַלּוּפֵינוּ (441, „wół/dostojnik”); מְֽסֻבָּלִים (5445, „obładowany”); אֵֽין (369, „nie ma”); פֶּרֶץ (6556, „wyłom”); וְאֵין (369, „nie ma”); יוֹצֵאת (3318, „wyjście”); צְוָחָה (6682, „krzyk”); בִּרְחֹבֹתֵֽינוּ (7339, „plac”)."
+    },
+    {
+      "id": "orig.PSA.144.15",
+      "verseNumber": 15,
+      "text": "אַשְׁרֵי הָעָם שֶׁכָּכָה לּוֹ אַֽשְׁרֵי הָעָם שֶׁיֲהוָה אֱלֹהָֽיו ׃ ’ašrê hā‘ām šekkāḵâ lô; ’ašrê hā‘ām šeYHWH ’ĕlōhāyw. Lematy: אַשְׁרֵי (835, „szczęśliwy”); הָעָם (5971, „lud”); שֶׁכָּכָה (3602, „tak”); אַֽשְׁרֵי (835, „szczęśliwy”); שֶׁיֲהוָה (3068, „PAN (JHWH)”); אֱלֹהָֽיו (430, „Bóg”)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.PSA.144.1",
+      "title": "Warstwa Głębia",
+      "text": "Gatunek i sytuacja: psalm Dawida łączący błogosławieństwo, błaganie o ocalenie i obraz błogosławionego ludu; walka i kruchość człowieka stoją obok siebie. Łuk psalmu: błogosławiony PAN Skała → moja wierna miłość, twierdza i tarcza → czym jest człowiek → człowiek jak tchnienie i cień → nachyl niebiosa i zstąp → błyskawica i strzały → wyciągnij ręce z wysoka, ocal z wielkich wód → usta fałszu i prawica kłamstwa → pieśń nowa na harfie dziesięciostrunowej → zwycięstwo królom i ocalenie Dawida → powtórzona prośba o ocalenie → synowie jak rośliny, córki jak słupy świątyni → pełne spichlerze i liczne trzody → woły obładowane, bez wyłomu i krzyku → szczęśliwy lud, którego Bogiem jest PAN. חֶסֶד występuje raz, jako imię Boga wobec psalmisty: „moja wierna miłość”. Karta decyzji obowiązkowa; odpowiednik nieujednolicony do decyzji Prezesa. אַשְׁרֵי na końcu dwukrotnie: „Szczęśliwy lud” — najpierw lud, któremu tak się dzieje, potem lud, którego Bogiem jest PAN; drugie zdanie jest głębsze od pierwszego. Powtórzenie o cudzoziemcach — werset jedenasty powtarza prośbę i opis ust fałszu; powtórzenie zachowane, nie skrócone. Czym jest człowiek — pytanie nie unieważnia walki z początku psalmu; człowiek kruchy jak cień jest znany i myślany przez Boga. Karty decyzji חֶסֶד — חַסְדִּי (werset drugi), karta obowiązkowa. A) „wierna miłość” w brzmieniu przyjętym w Przekładzie tego wersetu: „moja wierna miłość i moja twierdza” (rekomenduję dla tego miejsca; oddaje wierność przymierzu) czy B) „łaska” (krócej i śpiewniej) czy C) „dobroć” (najprostsze, lecz najsłabiej oddaje wierność przymierzu)? Ostateczne ujednolicenie odpowiednika חֶסֶד w całej BCC należy do Prezesa; do jego decyzji odpowiednik pozostaje nieujednolicony. Status: YELLOW. עַמִּי (werset drugi). A) „mój lud” według tekstu źródłowego (rekomenduję; wierność plikowi WLC/OSHB) czy B) „ludy” jako lekcja znana z innych świadków (wymaga osobnej decyzji Prezesa i udokumentowanego wariantu)? Status: YELLOW. אַלּוּפֵינוּ מְסֻבָּלִים (werset czternasty). A) „nasze woły obładowane” (rekomenduję; obraz dostatku w szeregu spichlerzy i trzód) czy B) „nasze woły silne” (inny odcień tego samego obrazu)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Ps.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 15; wersety Przekładu: 15 (nagłówek bez numeru, połączony z wersetem pierwszym); wystąpienia חֶסֶד: 1; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.PSA.144.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego. Ten psalm trzyma razem dwie prawdy: Bóg uczy ręce walki i jest moją Skałą, a człowiek jest jak tchnienie i przemijający cień. Szczęście ludu nie kończy się na pełnych spichlerzach, lecz na tym, że jego Bogiem jest PAN. Pytania: Czy nazywam Boga moją Skałą także wtedy, gdy czuję się jak cień? Czy moje szczęście kończy się na dostatku, czy na Bogu? Czy śpiewam Mu pieśń nową? Gest na dziś: Wypowiedz dziś jedno zdanie psalmu na głos: „Szczęśliwy lud, którego Bogiem jest PAN”. Modlitwa: Błogosławiony jesteś, PANIE, moja Skało, moja wierna miłości i moja twierdzo. Wyciągnij swoje ręce z wysoka i ocal mnie, a naucz mnie pieśni nowej. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
