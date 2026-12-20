@@ -130,13 +130,21 @@
         <p class="error-desc">
             Adres, którego szukasz, nie istnieje lub został przeniesiony pod nową lokalizację w ekosystemie Christian Culture.
         </p>
-        <a href="index.html" class="btn-home">
+        <a href="/" class="btn-home">
             <i class="fa-solid fa-house"></i> POWRÓT DO STRONY GŁÓWNEJ
         </a>
         <p class="countdown-text" id="countdownText">Automatyczne przekierowanie za <span id="sec">5</span> s...</p>
     </div>
 
     <script>
+        try {
+            var missingPath = String(location.pathname || '/').slice(0, 120);
+            var refHost = '';
+            try { refHost = document.referrer ? new URL(document.referrer).hostname.slice(0, 80) : 'direct'; } catch (e) { refHost = 'invalid'; }
+            if (typeof gtag === 'function') {
+                gtag('event', 'page_not_found', { missing_path: missingPath, ref_host: refHost, transport_type: 'beacon' });
+            }
+        } catch (e) {}
         let seconds = 5;
         const secEl = document.getElementById('sec');
         const timer = setInterval(() => {
