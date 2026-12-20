@@ -9,8 +9,9 @@
         try {
             var p = new URLSearchParams(window.location.search || '');
             var src = p.get('source') || '';
+            var isLuminaPath = /^\/lumina(\.html)?\/?$/i.test(window.location.pathname || '');
             var fromMess = (src === 'lumi_android' || src === 'lumi_app' || p.get('room') === 'public');
-            if (fromMess && !p.has('_cb')) {
+            if (isLuminaPath && fromMess && !p.has('_cb')) {
                 p.set('_cb', '20261220');
                 window.location.replace('/mess?' + p.toString() + (window.location.hash || ''));
             }
