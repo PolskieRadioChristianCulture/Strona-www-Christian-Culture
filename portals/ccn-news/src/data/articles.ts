@@ -41,6 +41,7 @@ export const AUTHORS: Record<string, Author> = {
 };
 
 export const BREAKING_NEWS: string[] = [
+  "NOWY ARTYKUŁ eM (@MCC): Dlaczego święta bolą samotnych? Jak przeżyć grudzień bez udawania szczęścia Zweryfikowane badania (Gross i John 2003, Mauss 2012, Holt-Lunstad 2015, Schneider 2023) i egzegeza UBG (Ps 34:18, Ps 68:6, Hbr 4:15–16) — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/dlaczego-swieta-bola-samotnych-jak-przezyc-grudzien-bez-udawania-szczescia)",
   "NOWY ARTYKUŁ eM (@MCC): Drogie święta, tanie relacje: dlaczego łatwiej kupić prezent niż przeprosić? Zweryfikowane badania (Schumann 2014/2018, Lewicki 2016, Witvliet 2020, Kasser 2002) i egzegeza UBG (Mt 5:23–24, Ps 51:16–17, Ef 2:8–10) — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/drogie-swieta-tanie-relacje-dlaczego-latwiej-kupic-prezent-niz-przeprosic)",
   "NOWY ARTYKUŁ CCN FINANSE: Ile kosztuje grudniowa perfekcja? Budżet emocjonalny rodziny — raport ZBP 2026, dane BIK, badania (APA 2023, Lin i Szczygieł 2021, Kasser 2002) i egzegeza UBG (Łk 14:28, Prz 17:1, Łk 10:41–42) Cezarego Rogowskiego (https://polskieradio.cc/finanse/ile-kosztuje-grudniowa-perfekcja-budzet-emocjonalny-rodziny)",
   "NOWY ARTYKUŁ eM (@MCC): Kiedy dom pachnie ciastem, ale brakuje w nim pokoju? Badania (APA 2023, Kasser 2002, Daminger 2019, van Eldik 2020) i egzegeza UBG (Prz 17:1, Łk 10:40–42, J 14:27) — analiza Cezarego Rogowskiego (https://polskieradio.cc/news/kiedy-dom-pachnie-ciastem-ale-brakuje-w-nim-pokoju)",
@@ -128,6 +129,99 @@ export const BREAKING_NEWS: string[] = [
 ];
 
 export const INITIAL_ARTICLES: Article[] = [
+  {
+    "id": "art-dlaczego-swieta-bola-samotnych-jak-przezyc-grudzien-bez-udawania-szczescia",
+    "title": "Dlaczego święta bolą samotnych? Jak przeżyć grudzień bez udawania szczęścia",
+    "slug": "dlaczego-swieta-bola-samotnych-jak-przezyc-grudzien-bez-udawania-szczescia",
+    "seoTitle": "Dlaczego święta bolą samotnych? Grudzień bez udawania",
+    "metaDescription": "Jak przeżyć grudzień bez maski? Zweryfikowane badania o samotności (Holt-Lunstad 2015, Mauss 2012, Gross 2003) i biblijna pociecha UBG (Ps 34:18).",
+    "excerpt": "Kiedy grudniowe ulice, witryny i media społecznościowe wypełniają się obrazami głośnych, roześmianych spotkań przy suto zastawionym stole, wielu ludzi przeżywa coś zupełnie przeciwnego: ciche poczucie wyobcowania, zmęczenie i wstyd, że nie czują obowiązkowej radości. Samotność w tym czasie dotyka nie tylko osób mieszkających w pojedynkę, lecz także wdowców, chorych, ludzi po rozstaniach oraz tych, którzy siedzą w tłumie krewnych, ale nikt nie pyta, co naprawdę przeżywają. Zweryfikowane badania naukowe (Gross i John, 2003; Mauss i in., 2012; Holt-Lunstad i in., 2015; Schneider i in., 2023) oraz egzegeza Pisma Świętego w przekładzie UBG pokazują, dlaczego przymus uśmiechu pogłębia ból — i jak przeżyć ten czas uczciwie przed Bogiem i ludźmi.",
+    "content": [
+      "Kiedy grudniowe ulice, witryny i media społecznościowe wypełniają się obrazami głośnych, roześmianych spotkań przy suto zastawionym stole, wielu ludzi przeżywa coś zupełnie przeciwnego: ciche poczucie wyobcowania, zmęczenie i wstyd, że nie czują obowiązkowej radości. Samotność w tym czasie dotyka nie tylko osób mieszkających w pojedynkę, lecz także wdowców, chorych, ludzi po rozstaniach oraz tych, którzy siedzą w tłumie krewnych, ale nikt nie pyta, co naprawdę przeżywają. Zweryfikowane badania naukowe (Gross i John, 2003; Mauss i in., 2012; Holt-Lunstad i in., 2015; Schneider i in., 2023) oraz egzegeza Pisma Świętego w przekładzie UBG pokazują, dlaczego przymus uśmiechu pogłębia ból — i jak przeżyć ten czas uczciwie przed Bogiem i ludźmi.",
+      "1. GRUDNIOWY TEATR RADOŚCI: SKĄD BIERZE SIĘ BÓL SAMOTNOŚCI W TŁUMIE ŚWIATEŁ",
+      "Przez większą część roku łatwiej ukryć brak bliskich więzi w codziennym rytmie pracy, obowiązków i spraw do załatwienia. W połowie grudnia znika jednak ten naturalny ekran ochronny: kalendarze zwalniają, sklepy i media powtarzają opowieść o powszechnym cieple rodzinnym, a pytanie „z kim spędzasz święta?” pada niemal w każdej rozmowie. Kontrast między reklamowym scenariuszem a ciszą własnego mieszkania — albo napięciem w rozbitej relacji — sprawia, że zwykły smutek urasta w oczach wielu osób do rangi osobistej porażki.",
+      "Szczególnie bolesne bywa wtedy przekonanie, że z chrześcijańskim spokojem nie wypada być zmęczonym, przygnębionym ani samotnym. Człowiek zaczyna więc zakładać maskę wdzięczności i pogody ducha, aby nie psuć innym nastroju i nie usłyszeć zdawkowego „przesadzasz, przecież są święta”. Aby uczciwie odpowiedzieć na oba pytania z tytułu, rozdzielmy dwie płaszczyzny: najpierw przyjrzyjmy się twardym danym z badań nad samotnością, świętami i tłumieniem emocji, a następnie przejdźmy do wyraźnie wyodrębnionego komentarza biblijnego.",
+      "2. FAKTY NAUKOWE: CO MÓWIĄ BADANIA O SAMOTNOŚCI, ŚWIĘTACH I KOSZTACH UDAWANIA",
+      "Na początek warto oddzielić medialne stereotypy od rzeczywistych danych klinicznych. Zespół Elisabeth Schneider, Timura Liwinskiego, Liny Imfeld, Undine E. Lang i Annette B. Brühl opublikował w czasopiśmie „Frontiers in Psychiatry” (2023; DOI: 10.3389/fpsyt.2022.1049935) systematyczny przegląd 25 badań oraz analizę 26 088 ostrych hospitalizacji psychiatrycznych w Uniwersyteckich Klinikach Psychiatrycznych w Bazylei z lat 2012–2021. Badacze wykazali, że wbrew popularnym hasłom w same święta Bożego Narodzenia liczba ostrych przyjęć szpitalnych i interwencji kryzysowych nie rośnie, lecz spada. Jednocześnie autorzy podkreślili, że to wcale nie unieważnia problemu: okres świąteczny silnie zaostrza subiektywne poczucie samotności, rozczarowanie niespełnionymi oczekiwaniami i napięcia między ludźmi.",
+      "Dlaczego tej subiektywnej samotności nie wolno bagatelizować? Odpowiada na to szeroka metaanaliza Julianne Holt-Lunstad, Timothy’ego B. Smitha, Marka Bakera, Tylera Harrisa i Davida Stephensona na łamach „Perspectives on Psychological Science” (2015, t. 10, nr 2, s. 227–237; DOI: 10.1177/1745691614568352), obejmująca 70 niezależnych badań prospektywnych z udziałem ponad 3,4 miliona osób. Po uwzględnieniu wyjściowego stanu zdrowia badacze stwierdzili, że zarówno obiektywna izolacja społeczna (iloraz szans OR = 1,29) i mieszkanie w pojedynkę (OR = 1,32), jak i subiektywne poczucie samotności (OR = 1,26) istotnie zwiększają ryzyko przedwczesnej śmiertelności. Człowiek został ukształtowany do życia w relacji, dlatego brak więzi rani nie tylko nastrój, lecz całe funkcjonowanie organizmu.",
+      "Co gorsza, współczesna presja na „obowiązkowe szczęście” jeszcze to osamotnienie pogłębia. Iris B. Mauss, Nicole S. Savino, Craig L. Anderson, Max Weisbuch, Maya Tamir i Mark L. Laudenslager w pracy „The Pursuit of Happiness Can Be Lonely” opublikowanej w piśmie „Emotion” (2012, t. 12, nr 5, s. 908–912; DOI: 10.1037/a0025299) zbadali tę zależność zarówno w dwutygodniowym badaniu dzienniczkowym, jak i w eksperymencie. Osoby, które skłaniano do wysokiego wartościowania i gonienia za osobistym poczuciem szczęścia, zgłaszały później większą samotność niż grupa kontrolna, co potwierdził także spadek poziomu progesteronu — hormonu powiązanego z potrzebą bliskości i budowaniem więzi. Kiedy szczęście staje się przymusem i indywidualnym projektem do wykazania przed światem, oddala nas od innych ludzi.",
+      "Podobny koszt niesie ciągłe ukrywanie bólu pod wymuszonym uśmiechem. James J. Gross i Oliver P. John w klasycznej pracy opublikowanej w „Journal of Personality and Social Psychology” (2003, t. 85, nr 2, s. 348–362; DOI: 10.1037/0022-3514.85.2.348) porównali dwie strategie regulacji emocji: poznawcze przewartościowanie sytuacji oraz tłumienie ekspresji (ukrywanie przeżywanych uczuć na zewnątrz). Osoby nawykowo tłumiące swoje emocje doświadczały silniejszego poczucia nieautentyczności, otrzymywały mniej realnego wsparcia społecznego i budowały słabsze relacje, ponieważ otoczenie wyczuwało dystans i brak szczerości. Artykuł ma charakter informacyjno-formacyjny i nie zastępuje konsultacji psychologicznej, lekarskiej ani profesjonalnej pomocy kryzysowej tam, gdzie utrzymuje się głęboki smutek lub poczucie bezradności.",
+      "3. DLACZEGO „PRZETRWAĆ NA SIŁĘ” NIE DZIAŁA? PRAWDZIWY KOSZT MASKI",
+      "Przekładając te obserwacje na zwykłą grudniową rzeczywistość, łatwo zobaczyć pułapkę, w którą wpada wiele wrażliwych osób. Kiedy samotny człowiek próbuje za wszelką cenę dorównać świątecznej narracji z reklam, nakłada na siebie podwójny ciężar: oprócz samego braku bliskości dźwiga jeszcze wstyd z powodu tego, co czuje. Zaczyna wtedy wycofywać się z rozmów ze znajomymi, bo nie chce tłumaczyć się z cichych wieczorów albo przykrywać ich uprzejmym „wszystko u mnie świetnie”.",
+      "Tymczasem udawanie szczęścia działa jak szczelna szyba: nie tylko nie leczy bólu, ale też odbiera innym ludziom szansę, by w ogóle zauważyli naszą potrzebę i wyciągnęli rękę. Przeżycie grudnia bez kłamstwa wobec własnego serca nie oznacza pielęgnowania rozpaczy ani rezygnacji z nadziei. Oznacza zgodę na prostą prawdę: ten okres bywa trudny, a moja wartość nie spada przez to, że nie siedzę na okładce katalogu.",
+      "4. ROZDZIELENIE FAKTÓW OD TEOLOGII: BÓG BLISKI SKRUSZONYM I ZBAWICIEL, KTÓRY PŁAKAŁ (UBG)",
+      "Wyraźnie oddzielając ustalenia psychologii od refleksji wiary, spójrzmy na samotność i smutek w świetle Pisma Świętego (Uwspółcześniona Biblia Gdańska — UBG) oraz 28 Zasad Wiary Kościoła Bożego (Sola Scriptura — Zasada 1, Syn Boży — Zasada 4, zbawienie z łaski przez wiarę — Zasada 10, jedność w Ciele Chrystusa — Zasada 14, życie chrześcijańskie — Zasada 22). Biblia nigdy nie wymaga od wierzącego udawania nastroju, którego nie ma w sercu. Przeciwnie — Księga Psalmów zapisuje najuczciwsze modlitwy ludzi osamotnionych i zmęczonych, a w Psalmie 34 ogłasza jasną obietnicę: „Bliski jest PAN skruszonym w sercu i wybawia złamanych na duchu” (Ps 34:18 UBG). Hebrajski przymiotnik קָרֹב (qarov, Strong H7138) oznacza fizyczną i osobistą bliskość, a czasownik שָׁבַר (shavar, Strong H7665) opisuje serce pęknięte i skruszone pod ciężarem przeżyć. Równie bezpośrednio mówi Psalm 147: „On uzdrawia skruszonych w sercu i opatruje ich rany” (Ps 147:3 UBG), zaś Psalm 68 przypomina, że Bóg widzi dokładnie tych, o których świat zapomina: „Bóg samotnym daje dom, więźniów uwalnia z okowów” (Ps 68:6 UBG; hebr. יָחִיד, yachid, Strong H3173 — osamotniony, jedyny).",
+      "Stary Testament zachowuje też niezwykłą delikatność wobec ludzkiego wyczerpania i rytmu pór życia. Mędrzec w Księdze Kaznodziei uczy trzeźwo: „Jest pora na wszystko i czas na każdą sprawę pod niebem... Czas płaczu i czas śmiechu, czas smutku i czas pląsów” (Kazn 3:1, 4 UBG). Znakomicie widać to w historii proroka Eliasza z 1 Księgi Królewskiej 19. Kiedy po ogromnym napięciu prorok uciekł na pustynię i usiadł samotny pod jałowcem, wołając: „Dosyć już, PANIE. Zabierz moją duszę” (1 Krl 19:4 UBG), Bóg nie zganił go za brak entuzjazmu ani nie kazał mu natychmiast się uśmiechnąć. Najpierw posłał anioła, który dotknął Eliasza, dał mu pospać oraz pożywić się chlebem i wodą, mówiąc łagodnie: „Wstań i jedz, bo masz przed sobą daleką drogę” (1 Krl 19:5, 7–8 UBG).",
+      "W samym centrum chrześcijańskiej nadziei stoi jednak sam Jezus Chrystus, który nie obserwował ludzkiej samotności z daleka, lecz wszedł w nią cieleśnie. Prorok Izajasz zapowiedział Mesjasza jako „męża boleści i doświadczonego cierpieniem” (Iz 53:3 UBG), a Ewangelie pokazują Zbawiciela, który nie wstydził się łez przy grobie przyjaciela Łazarza: „I Jezus zapłakał” (J 11:35 UBG) ani głębokiej udręki w Getsemane, gdy prosił najbliższych uczniów: „Smutna jest moja dusza aż do śmierci. Zostańcie tu i czuwajcie ze mną” (Mt 26:38 UBG). Dlatego List do Hebrajczyków daje wyczerpanemu człowiekowi prawo do pełnej ufności przed Bogiem: „Nie mamy bowiem najwyższego kapłana, który by nie mógł współczuć naszym słabościom, lecz kuszonego we wszystkim podobnie jak my, ale bez grzechu. Przystąpmy więc z ufnością do tronu łaski, abyśmy dostąpili miłosierdzia i znaleźli łaskę ku pomocy w stosownej chwili” (Hbr 4:15–16 UBG; gr. συμπαθέω, sumpatheō, Strong G4834 — głęboko współodczuwać z cierpiącym).",
+      "Ta prawda zmienia także spojrzenie na chrześcijańskie świętowanie i wspólnotę Kościoła. Zbawienie jest czystym darem łaski przez wiarę w Chrystusa, a nie nagrodą za bezbłędny nastrój czy towarzyski sukces (Ef 2:8–10 UBG; gr. χάρις, charis, Strong G5485 i ποίημα, poiēma, Strong G4161). Apostoł Paweł nie wzywa zboru do jednostajnej wesołości na zawołanie, lecz do prawdy współodczuwania: „Radujcie się z tymi, którzy się radują, a płaczcie z tymi, którzy płaczą” (Rz 12:15 UBG) oraz przypomina, że „Ojciec miłosierdzia i Bóg wszelkiej pociechy... pociesza nas w każdym naszym utrapieniu” (2 Kor 1:3–4 UBG; gr. παράκλησις, paraklēsis, Strong G3874 — podniesienie na duchu i obecność u boku).",
+      "5. JAK PRZEŻYĆ GRUDZIEŃ BEZ UDAWANIA SZCZĘŚCIA: PIĘĆ KROKÓW NA TEN TYDZIEŃ (PRZEWODNIK EkoCC)",
+      "Jeśli w tym roku grudzień jest dla Ciebie czasem ciszy, tęsknoty albo zmęczenia, nie musisz udawać, że nic się nie dzieje. Oto pięć prostych, uczciwych kroków, które pomagają przejść przez ten tydzień spokojniej i bez wewnętrznego przymusu:",
+      "1. Zrezygnuj z maski w rozmowie z Bogiem i zaufanym człowiekiem (Ps 42:5; Ps 34:18 UBG; Gross i John, 2003). Zamiast powtarzać na siłę „wszystko w porządku”, nazwij swój stan prosto w modlitwie psalmisty: „Dlaczego się smucisz, moja duszo...? Zaufaj Bogu”. Szczerość zdejmuje ciężar ukrywania bólu i otwiera przestrzeń na prawdziwe wsparcie.",
+      "2. Zdejmij z siebie presję „obowiązkowej świątecznej euforii” (Mauss i in., 2012; Kazn 3:1, 4 UBG). Ogranicz w tym tygodniu przeglądanie wyidealizowanych zdjęć w mediach społecznościowych i porównywanie swojego domu do cudzych kadrów. Masz pełne prawo przeżyć grudzień skromnie, spokojnie i po swojemu.",
+      "3. Zadbaj o ciało i podstawowy rytm dnia, tak jak Bóg zatroszczył się o Eliasza (1 Krl 19:5–8 UBG). Kiedy w duszy jest ciężko, ciało potrzebuje snu, ciepłego, prostego posiłku, porządku wokół i krótkiego wyjścia na dzienne światło — nawet pół godziny spaceru pomaga wyjść z przytłaczającej ciszy czterech ścian.",
+      "4. Zrób jeden mały, realny krok ku ludziom zamiast czekać na wielkie zaproszenia (Holt-Lunstad i in., 2015; Rz 12:15; 2 Kor 1:4 UBG). Zadzwoń do jednej życzliwej osoby, przyjdź na nabożeństwo lub spotkanie wspólnoty bez presji na długie rozmowy, albo odwiedź kogoś jeszcze bardziej samotnego z drobiazgiem czy herbatą — mała obecność często łamie izolację skuteczniej niż tłumne przyjęcie.",
+      "5. Jeśli ciężar nie ustępuje lub pojawiają się myśli rezygnacyjne, sięgnij po fachową pomoc lekarską, psychologiczną albo bezpłatny telefon wsparcia (Hbr 4:16 UBG). Modlitwa i wiara nie zastępują profesjonalnej opieki ani wsparcia kryzysowego — Bóg bardzo często posługuje się mądrością i troską ludzi, którzy potrafią wysłuchać i pomóc w trudnym momencie.",
+      "Dlaczego święta bolą samotnych i jak przeżyć grudzień bez udawania szczęścia? Zestawienie badań naukowych (Schneider i in., 2023; Holt-Lunstad i in., 2015; Mauss i in., 2012; Gross i John, 2003) oraz Pisma Świętego w przekładzie UBG (Ps 34:18; 68:6; Kazn 3:4; 1 Krl 19:4–8; J 11:35; Mt 26:38; Rz 12:15; 2 Kor 1:3–4; Hbr 4:15–16; Ef 2:8–10) daje jasną i wyzwalającą odpowiedź: grudzień boli nie dlatego, że z Twoją wiarą jest coś nie tak, lecz dlatego, że kulturowa presja perfekcji zderza się z realną ludzką potrzebą więzi, a udawanie radości jeszcze tę przepaść pogłębia. Przeżyć ten czas uczciwie to pozwolić Bogu i życzliwym ludziom spotkać Cię dokładnie tam, gdzie naprawdę jesteś — bez teatru, w prostocie, w rytmie małych kroków i w pewności, że bliskość Chrystusa nie zależy od głośności świątecznego stołu.",
+      "Zatrzymaj się dzisiaj na dziesięć minut w spokojnym miejscu, otwórz Psalm 34:18 oraz List do Hebrajczyków 4:15–16 w przekładzie UBG na PolskieRadio.cc w module MojaBiblia (https://polskieradio.cc/mojabiblia) i powiedz Bogu bez upiększeń, co dokładnie nosisz teraz w sercu. Jeśli znasz kogoś, kto w tym tygodniu może czuć się pominięty lub cichy, napisz do tej osoby krótką wiadomość albo zadzwoń z prostym pytaniem: „Jak się naprawdę dziś trzymasz?”. A gdyby ciężar przerastał Twoje siły, nie wahaj się skorzystać z bezpłatnego wsparcia kryzysowego lub rozmowy ze specjalistą i duszpasterzem. Możesz też powierzyć ten czas Bogu w krótkiej modlitwie:\n\n„Panie Jezu, Ty sam poznałeś samotność, smutek i ciężar niezrozumienia, dlatego nie musisz słyszeć ode mnie udawanej radości. Przychodzę do Ciebie taki, jaki jestem dzisiaj — ze swoją ciszą, tęsknotą i zmęczeniem. Bądź blisko mojego skruszonego serca, daj mi mądrość troski o ciało i ducha oraz postaw na mojej drodze choć jedną życzliwą osobę, z którą mogę dzielić prawdę i pokój Twojej łaski. Amen.”"
+    ],
+    "category": "wiara",
+    "categoryLabel": "eM · Motywacja CC",
+    "author": AUTHORS.cezary,
+    "publishedAt": "2026-12-20T06:45:00+01:00",
+    "dateFormatted": "20 grudnia 2026",
+    "imageUrl": "/images/em/art-dlaczego-swieta-bola-samotnych-jak-przezyc-grudzien-bez-udawania-szczescia.jpg",
+    "imageAlt": "Spokojny grudniowy wieczór z ciepłym kubkiem herbaty i otwartą książką przy oszronionym oknie.",
+    "imageCaption": "Ilustracja AI (poglądowa, nieprzedstawiająca konkretnego wydarzenia): Spokojny grudniowy zmierzch w skromnym pokoju — osoba z kubkiem ciepłego napoju siedzi przy oknie z widokiem na ośnieżoną ulicę, a obok na drewnianym stole leży otwarta Biblia i niewielka świeca jako znak uczciwej ciszy przed Bogiem bez przymusu udawania radości.",
+    "readTimeMinutes": 8,
+    "isHero": true,
+    "isPopular": true,
+    "popularRank": 1,
+    "series": "eM · Motywacja Christian Culture",
+    "tags": [
+      "Motywacja eM",
+      "Samotność",
+      "Święta",
+      "Biblia UBG",
+      "Cezary Rogowski",
+      "CCN News"
+    ],
+    "scriptureReference": {
+      "verse": "Ps 34:18; Ps 68:6; Ps 147:3; Hbr 4:15–16",
+      "text": "Bliski jest PAN skruszonym w sercu i wybawia złamanych na duchu."
+    },
+    "sources": [
+      {
+        "label": "Schneider E., Liwinski T., Imfeld L., Lang U. E., Brühl A. B. — „Who is afraid of Christmas? The effect of Christmas and Easter holidays on psychiatric hospitalizations and emergencies—Systematic review and single center experience from 2012 to 2021”, Frontiers in Psychiatry, 2023 (przegląd 25 badań oraz 26 088 ostrych hospitalizacji w Bazylei 2012–2021)",
+        "url": "https://doi.org/10.3389/fpsyt.2022.1049935"
+      },
+      {
+        "label": "Holt-Lunstad J., Smith T. B., Baker M., Harris T., Stephenson D. — „Loneliness and Social Isolation as Risk Factors for Mortality: A Meta-Analytic Review”, Perspectives on Psychological Science, 2015, Vol. 10, Issue 2, s. 227–237 (70 badań prospektywnych, >3,4 mln uczestników)",
+        "url": "https://doi.org/10.1177/1745691614568352"
+      },
+      {
+        "label": "Mauss I. B., Savino N. S., Anderson C. L., Weisbuch M., Tamir M., Laudenslager M. L. — „The pursuit of happiness can be lonely”, Emotion, 2012, Vol. 12, No. 5, s. 908–912",
+        "url": "https://doi.org/10.1037/a0025299"
+      },
+      {
+        "label": "Gross J. J., John O. P. — „Individual differences in two emotion regulation processes: Implications for affect, relationships, and well-being”, Journal of Personality and Social Psychology, 2003, Vol. 85, No. 2, s. 348–362",
+        "url": "https://doi.org/10.1037/0022-3514.85.2.348"
+      },
+      {
+        "label": "Uwspółcześniona Biblia Gdańska (UBG-2025) — 1 Księga Królewska 19:4–8; Księga Psalmów 34:18; 42:5; 68:5–6; 147:3; Księga Kaznodziei 3:1, 4; Księga Izajasza 53:3–4; Ewangelia Mateusza 26:37–38; Ewangelia Jana 11:33, 35; List do Rzymian 12:15; 2 List do Koryntian 1:3–4; List do Efezjan 2:8–10; List do Hebrajczyków 4:15–16",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "Strong’s Hebrew & Greek Concordance (słownik interlinearny MojaBiblia CC na PolskieRadio.cc) — H3173 (yachid — samotny, jedyny), H7138 (qarov — bliski), H7665 (shavar — skruszony, złamany), G3874 (paraklēsis — pociecha, podniesienie na duchu), G4161 (poiēma — dzieło Boże), G4834 (sumpatheō — współczuć), G5485 (charis — łaska)",
+        "url": "https://polskieradio.cc/mojabiblia"
+      },
+      {
+        "label": "28 Zasad Wiary Kościoła Bożego — Zasady 1 (Pismo Święte jedynym autorytetem), 4 (Syn Boży), 10 (Zbawienie z łaski przez wiarę), 14 (Jedność w Ciele Chrystusa) oraz 22 (Życie chrześcijańskie)",
+        "url": "https://polskieradio.cc"
+      }
+    ],
+    "primaryPortalUrl": "https://polskieradio.cc/news/dlaczego-swieta-bola-samotnych-jak-przezyc-grudzien-bez-udawania-szczescia",
+    "primaryPortalLabel": "CCN News"
+  },
   {
     "id": "art-nowy-rok-stary-czlowiek-dlaczego-postanowienia-nie-wystarcza-bez-przemiany-serca",
     "title": "Nowy rok, stary człowiek? Dlaczego postanowienia nie wystarczą bez przemiany serca",
