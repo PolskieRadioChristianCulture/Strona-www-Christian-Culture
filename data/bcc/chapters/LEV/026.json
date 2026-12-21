@@ -1,0 +1,671 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "LEV",
+  "slug": "kaplanska",
+  "bookName": "Trzecia Księga Mojżeszowa",
+  "shortRef": "Kpł 26",
+  "chapter": 26,
+  "chapterTitle": "Trzecia Księga Mojżeszowa — Rozdział 26",
+  "expectedVerseCount": 46,
+  "edition": "bcc-pl",
+  "revision": "0.11.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-LEV11-27-NUM1-3"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/3-mojzeszowa/26/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Bożki, szabaty i miejsce święte",
+      "startVerse": 1,
+      "endVerse": 2
+    },
+    {
+      "title": "Błogosławieństwo posłuszeństwa",
+      "startVerse": 3,
+      "endVerse": 13
+    },
+    {
+      "title": "Nieposłuszeństwo i jego następstwa",
+      "startVerse": 14,
+      "endVerse": 33
+    },
+    {
+      "title": "Ziemia wynagradza szabaty, lęk pozostałych",
+      "startVerse": 34,
+      "endVerse": 39
+    },
+    {
+      "title": "Wyznanie i pamięć przymierza",
+      "startVerse": 40,
+      "endVerse": 46
+    }
+  ],
+  "verses": [
+    {
+      "id": "LEV.26.1",
+      "number": 1,
+      "text": "Nie czyńcie sobie bożków, rzeźbionego posągu ani słupa nie stawiajcie sobie i kamienia z wyobrażeniem nie kładźcie w waszej ziemi, aby kłaniać się przy nim, gdyż Ja jestem PAN, wasz Bóg.",
+      "sourceRefs": [
+        "orig.LEV.26.1"
+      ]
+    },
+    {
+      "id": "LEV.26.2",
+      "number": 2,
+      "text": "Moich szabatów strzeżcie i Moje miejsce święte czcijcie z bojaźnią. Ja jestem PAN.",
+      "sourceRefs": [
+        "orig.LEV.26.2"
+      ]
+    },
+    {
+      "id": "LEV.26.3",
+      "number": 3,
+      "text": "Jeśli będziecie chodzić według Moich ustaw, strzec Moich przykazań i wypełniać je,",
+      "sourceRefs": [
+        "orig.LEV.26.3"
+      ]
+    },
+    {
+      "id": "LEV.26.4",
+      "number": 4,
+      "text": "dam wam deszcz w swoim czasie, ziemia wyda swój plon, a drzewo pola wyda swój owoc.",
+      "sourceRefs": [
+        "orig.LEV.26.4"
+      ]
+    },
+    {
+      "id": "LEV.26.5",
+      "number": 5,
+      "text": "Młocka będzie u was sięgać winobrania, a winobranie będzie sięgać siewu; będziecie jeść swój chleb do sytości i mieszkać bezpiecznie w waszej ziemi.",
+      "sourceRefs": [
+        "orig.LEV.26.5"
+      ]
+    },
+    {
+      "id": "LEV.26.6",
+      "number": 6,
+      "text": "Dam pokój w ziemi, będziecie się kłaść i nikt nie będzie was straszył; usunę dzikie zwierzęta z ziemi i miecz nie przejdzie przez waszą ziemię.",
+      "sourceRefs": [
+        "orig.LEV.26.6"
+      ]
+    },
+    {
+      "id": "LEV.26.7",
+      "number": 7,
+      "text": "Będziecie ścigać swoich nieprzyjaciół, a oni padną przed wami od miecza.",
+      "sourceRefs": [
+        "orig.LEV.26.7"
+      ]
+    },
+    {
+      "id": "LEV.26.8",
+      "number": 8,
+      "text": "Pięciu spośród was będzie ścigać stu, a stu spośród was będzie ścigać dziesięć tysięcy; wasi nieprzyjaciele padną przed wami od miecza.",
+      "sourceRefs": [
+        "orig.LEV.26.8"
+      ]
+    },
+    {
+      "id": "LEV.26.9",
+      "number": 9,
+      "text": "Zwrócę się ku wam, uczynię was płodnymi i rozmnożę was i ustanowię Moje przymierze z wami.",
+      "sourceRefs": [
+        "orig.LEV.26.9"
+      ]
+    },
+    {
+      "id": "LEV.26.10",
+      "number": 10,
+      "text": "Będziecie jeść stare, długo przechowywane, a stare będziecie usuwać przed nowym.",
+      "sourceRefs": [
+        "orig.LEV.26.10"
+      ]
+    },
+    {
+      "id": "LEV.26.11",
+      "number": 11,
+      "text": "Ustanowię Moje mieszkanie pośród was i Moja dusza nie obrzydzi was sobie.",
+      "sourceRefs": [
+        "orig.LEV.26.11"
+      ]
+    },
+    {
+      "id": "LEV.26.12",
+      "number": 12,
+      "text": "Będę chodził pośród was i będę waszym Bogiem, a wy będziecie Moim ludem.",
+      "sourceRefs": [
+        "orig.LEV.26.12"
+      ]
+    },
+    {
+      "id": "LEV.26.13",
+      "number": 13,
+      "text": "Ja jestem PAN, wasz Bóg, który wyprowadziłem was z ziemi Egiptu, abyście nie byli ich niewolnikami; złamałem drągi waszego jarzma i sprawiłem, że chodzicie wyprostowani.",
+      "sourceRefs": [
+        "orig.LEV.26.13"
+      ]
+    },
+    {
+      "id": "LEV.26.14",
+      "number": 14,
+      "text": "Jeśli jednak nie będziecie Mnie słuchać i nie będziecie wypełniać wszystkich tych przykazań,",
+      "sourceRefs": [
+        "orig.LEV.26.14"
+      ]
+    },
+    {
+      "id": "LEV.26.15",
+      "number": 15,
+      "text": "jeśli Moje ustawy odrzucicie i wasza dusza obrzydzi sobie Moje prawa, tak że nie będziecie wypełniać wszystkich Moich przykazań, łamiąc Moje przymierze,",
+      "sourceRefs": [
+        "orig.LEV.26.15"
+      ]
+    },
+    {
+      "id": "LEV.26.16",
+      "number": 16,
+      "text": "to i Ja uczynię wam to: nawiedzę was przerażeniem, wyniszczeniem i gorączką, które niszczą oczy i trapią duszę; będziecie siać swoje ziarno na próżno, a zjedzą je wasi nieprzyjaciele.",
+      "sourceRefs": [
+        "orig.LEV.26.16"
+      ]
+    },
+    {
+      "id": "LEV.26.17",
+      "number": 17,
+      "text": "Zwrócę Moje oblicze przeciw wam i zostaniecie pobici przed swoimi nieprzyjaciółmi; ci, którzy was nienawidzą, będą nad wami panować, a uciekniecie, choć nikt nie będzie was ścigał.",
+      "sourceRefs": [
+        "orig.LEV.26.17"
+      ]
+    },
+    {
+      "id": "LEV.26.18",
+      "number": 18,
+      "text": "Jeśli i po tym nie będziecie Mnie słuchać, będę was karcił siedmiokrotnie za wasze grzechy.",
+      "sourceRefs": [
+        "orig.LEV.26.18"
+      ]
+    },
+    {
+      "id": "LEV.26.19",
+      "number": 19,
+      "text": "Złamię dumę waszej potęgi i uczynię wasze niebo jak żelazo, a waszą ziemię jak brąz.",
+      "sourceRefs": [
+        "orig.LEV.26.19"
+      ]
+    },
+    {
+      "id": "LEV.26.20",
+      "number": 20,
+      "text": "Na próżno zużyje się wasza siła: wasza ziemia nie wyda swojego plonu, a drzewo ziemi nie wyda swojego owocu.",
+      "sourceRefs": [
+        "orig.LEV.26.20"
+      ]
+    },
+    {
+      "id": "LEV.26.21",
+      "number": 21,
+      "text": "Jeśli będziecie postępować wobec Mnie wrogo i nie zechcecie Mnie słuchać, dodam wam plag siedmiokrotnie według waszych grzechów.",
+      "sourceRefs": [
+        "orig.LEV.26.21"
+      ]
+    },
+    {
+      "id": "LEV.26.22",
+      "number": 22,
+      "text": "Poślę przeciw wam dzikie zwierzęta, które pozbawią was dzieci, wytracą wasze bydło i umniejszą was, a wasze drogi opustoszeją.",
+      "sourceRefs": [
+        "orig.LEV.26.22"
+      ]
+    },
+    {
+      "id": "LEV.26.23",
+      "number": 23,
+      "text": "Jeśli i przez to nie dacie się napomnieć i będziecie postępować wobec Mnie wrogo,",
+      "sourceRefs": [
+        "orig.LEV.26.23"
+      ]
+    },
+    {
+      "id": "LEV.26.24",
+      "number": 24,
+      "text": "to i Ja będę postępował wobec was wrogo i uderzę was siedmiokrotnie za wasze grzechy.",
+      "sourceRefs": [
+        "orig.LEV.26.24"
+      ]
+    },
+    {
+      "id": "LEV.26.25",
+      "number": 25,
+      "text": "Sprowadzę na was miecz, który pomści przymierze; zgromadzicie się w swoich miastach, a Ja poślę pośród was zarazę i zostaniecie wydani w rękę nieprzyjaciela.",
+      "sourceRefs": [
+        "orig.LEV.26.25"
+      ]
+    },
+    {
+      "id": "LEV.26.26",
+      "number": 26,
+      "text": "Gdy złamię waszą podporę chleba, dziesięć kobiet będzie piec wasz chleb w jednym piecu i będą oddawać wasz chleb na wagę; będziecie jeść, a nie nasycicie się.",
+      "sourceRefs": [
+        "orig.LEV.26.26"
+      ]
+    },
+    {
+      "id": "LEV.26.27",
+      "number": 27,
+      "text": "Jeśli i po tym nie będziecie Mnie słuchać i będziecie postępować wobec Mnie wrogo,",
+      "sourceRefs": [
+        "orig.LEV.26.27"
+      ]
+    },
+    {
+      "id": "LEV.26.28",
+      "number": 28,
+      "text": "będę postępował wobec was z gniewną wrogością i Ja sam będę was karcił siedmiokrotnie za wasze grzechy.",
+      "sourceRefs": [
+        "orig.LEV.26.28"
+      ]
+    },
+    {
+      "id": "LEV.26.29",
+      "number": 29,
+      "text": "Będziecie jeść ciało swoich synów i ciało swoich córek będziecie jeść.",
+      "sourceRefs": [
+        "orig.LEV.26.29"
+      ]
+    },
+    {
+      "id": "LEV.26.30",
+      "number": 30,
+      "text": "Zniszczę wasze wyżyny, wytnę wasze słupy słoneczne, rzucę wasze zwłoki na zwłoki waszych bożków, a Moja dusza obrzydzi was sobie.",
+      "sourceRefs": [
+        "orig.LEV.26.30"
+      ]
+    },
+    {
+      "id": "LEV.26.31",
+      "number": 31,
+      "text": "Wasze miasta uczynię ruiną, spustoszę wasze miejsca święte i nie będę wąchał miłej woni waszych ofiar.",
+      "sourceRefs": [
+        "orig.LEV.26.31"
+      ]
+    },
+    {
+      "id": "LEV.26.32",
+      "number": 32,
+      "text": "Spustoszę ziemię, a wasi nieprzyjaciele mieszkający na niej będą się dziwić.",
+      "sourceRefs": [
+        "orig.LEV.26.32"
+      ]
+    },
+    {
+      "id": "LEV.26.33",
+      "number": 33,
+      "text": "Was rozproszę między narodami i dobędę za wami miecza; wasza ziemia będzie pustkowiem, a wasze miasta ruiną.",
+      "sourceRefs": [
+        "orig.LEV.26.33"
+      ]
+    },
+    {
+      "id": "LEV.26.34",
+      "number": 34,
+      "text": "Wtedy ziemia wynagrodzi swoje szabaty przez wszystkie dni swojego spustoszenia, gdy wy będziecie w ziemi swoich nieprzyjaciół; wtedy ziemia odpocznie i wynagrodzi swoje szabaty.",
+      "sourceRefs": [
+        "orig.LEV.26.34"
+      ]
+    },
+    {
+      "id": "LEV.26.35",
+      "number": 35,
+      "text": "Przez wszystkie dni swojego spustoszenia będzie odpoczywać za to, czego nie odpoczywała w wasze szabaty, gdy mieszkaliście na niej.",
+      "sourceRefs": [
+        "orig.LEV.26.35"
+      ]
+    },
+    {
+      "id": "LEV.26.36",
+      "number": 36,
+      "text": "Tym, którzy z was pozostaną, włożę lęk w ich serca w ziemiach ich nieprzyjaciół; głos pędzonego liścia będzie ich ścigał, uciekną jak przed mieczem i padną, choć nikt nie będzie ścigał.",
+      "sourceRefs": [
+        "orig.LEV.26.36"
+      ]
+    },
+    {
+      "id": "LEV.26.37",
+      "number": 37,
+      "text": "Będą się potykać jeden o drugiego jak przed mieczem, choć nikt nie będzie ścigał; nie będziecie mieli siły stanąć przed swoimi nieprzyjaciółmi.",
+      "sourceRefs": [
+        "orig.LEV.26.37"
+      ]
+    },
+    {
+      "id": "LEV.26.38",
+      "number": 38,
+      "text": "Zginiecie między narodami i pochłonie was ziemia waszych nieprzyjaciół.",
+      "sourceRefs": [
+        "orig.LEV.26.38"
+      ]
+    },
+    {
+      "id": "LEV.26.39",
+      "number": 39,
+      "text": "Ci, którzy z was pozostaną, będą marnieć za swoją winę w ziemiach swoich nieprzyjaciół; także za winy swoich ojców będą z nimi marnieć.",
+      "sourceRefs": [
+        "orig.LEV.26.39"
+      ]
+    },
+    {
+      "id": "LEV.26.40",
+      "number": 40,
+      "text": "Wyznają swoją winę i winę swoich ojców, ich niewierność, którą byli Mi niewierni, i także to, że postępowali wobec Mnie wrogo.",
+      "sourceRefs": [
+        "orig.LEV.26.40"
+      ]
+    },
+    {
+      "id": "LEV.26.41",
+      "number": 41,
+      "text": "Także Ja postępowałem wobec nich wrogo i wprowadziłem ich do ziemi ich nieprzyjaciół; może wtedy ukorzy się ich nieobrzezane serce i wtedy wynagrodzą swoją winę.",
+      "sourceRefs": [
+        "orig.LEV.26.41"
+      ]
+    },
+    {
+      "id": "LEV.26.42",
+      "number": 42,
+      "text": "Wspomnę Moje przymierze z Jakubem, także Moje przymierze z Izaakiem i także Moje przymierze z Abrahamem wspomnę i ziemię wspomnę.",
+      "sourceRefs": [
+        "orig.LEV.26.42"
+      ]
+    },
+    {
+      "id": "LEV.26.43",
+      "number": 43,
+      "text": "Ziemia zostanie przez nich opuszczona i wynagrodzi swoje szabaty, spustoszała bez nich; oni wynagrodzą swoją winę za to, że Moje prawa odrzucili i ich dusza obrzydziła sobie Moje ustawy.",
+      "sourceRefs": [
+        "orig.LEV.26.43"
+      ]
+    },
+    {
+      "id": "LEV.26.44",
+      "number": 44,
+      "text": "Także pomimo tego, gdy będą w ziemi swoich nieprzyjaciół, nie odrzucę ich i nie obrzydzę ich sobie tak, aby ich zniszczyć i złamać Moje przymierze z nimi, gdyż Ja jestem PAN, ich Bóg.",
+      "sourceRefs": [
+        "orig.LEV.26.44"
+      ]
+    },
+    {
+      "id": "LEV.26.45",
+      "number": 45,
+      "text": "Wspomnę dla nich przymierze z przodkami, których wyprowadziłem z ziemi Egiptu na oczach narodów, aby być ich Bogiem. Ja jestem PAN”.",
+      "sourceRefs": [
+        "orig.LEV.26.45"
+      ]
+    },
+    {
+      "id": "LEV.26.46",
+      "number": 46,
+      "text": "To są ustawy, prawa i nauki, które PAN ustanowił między Sobą a synami Izraela na górze Synaj przez Mojżesza.",
+      "sourceRefs": [
+        "orig.LEV.26.46"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.LEV.26.1",
+      "verseNumber": 1,
+      "text": "לֹֽא־תַעֲשׂוּ לָכֶם אֱלִילִם וּפֶסֶל וּמַצֵּבָה לֹֽא־תָקִימוּ לָכֶם וְאֶבֶן מַשְׂכִּית לֹא תִתְּנוּ בְּאַרְצְכֶם לְהִֽשְׁתַּחֲוֺת עָלֶיהָ כִּי אֲנִי יְהוָה אֱלֹהֵיכֶֽם ׃ Lematy: לֹֽא (3808); תַעֲשׂוּ (6213); לָכֶם (—); אֱלִילִם (457); וּפֶסֶל (6459); וּמַצֵּבָה (4676); לֹֽא (3808); תָקִימוּ (6965); לָכֶם (—); וְאֶבֶן (68); מַשְׂכִּית (4906); לֹא (3808); תִתְּנוּ (5414); בְּאַרְצְכֶם (776); לְהִֽשְׁתַּחֲוֺת (7812); עָלֶיהָ (5921); כִּי (3588); אֲנִי (589); יְהוָה (3068); אֱלֹהֵיכֶֽם (430)."
+    },
+    {
+      "id": "orig.LEV.26.2",
+      "verseNumber": 2,
+      "text": "אֶת־שַׁבְּתֹתַי תִּשְׁמֹרוּ וּמִקְדָּשִׁי תִּירָאוּ אֲנִי יְהוָֽה ׃ ס Lematy: אֶת (853); שַׁבְּתֹתַי (7676); תִּשְׁמֹרוּ (8104); וּמִקְדָּשִׁי (4720); תִּירָאוּ (3372); אֲנִי (589); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.26.3",
+      "verseNumber": 3,
+      "text": "אִם־בְּחֻקֹּתַי תֵּלֵכוּ וְאֶת־מִצְוֺתַי תִּשְׁמְרוּ וַעֲשִׂיתֶם אֹתָֽם ׃ Lematy: אִם (518); בְּחֻקֹּתַי (2708); תֵּלֵכוּ (3212); וְאֶת (853); מִצְוֺתַי (4687); תִּשְׁמְרוּ (8104); וַעֲשִׂיתֶם (6213); אֹתָֽם (853)."
+    },
+    {
+      "id": "orig.LEV.26.4",
+      "verseNumber": 4,
+      "text": "וְנָתַתִּי גִשְׁמֵיכֶם בְּעִתָּם וְנָתְנָה הָאָרֶץ יְבוּלָהּ וְעֵץ הַשָּׂדֶה יִתֵּן פִּרְיֽוֹ ׃ Lematy: וְנָתַתִּי (5414); גִשְׁמֵיכֶם (1653); בְּעִתָּם (6256); וְנָתְנָה (5414); הָאָרֶץ (776); יְבוּלָהּ (2981); וְעֵץ (6086); הַשָּׂדֶה (7704); יִתֵּן (5414); פִּרְיֽוֹ (6529)."
+    },
+    {
+      "id": "orig.LEV.26.5",
+      "verseNumber": 5,
+      "text": "וְהִשִּׂיג לָכֶם דַּיִשׁ אֶת־בָּצִיר וּבָצִיר יַשִּׂיג אֶת־זָרַע וַאֲכַלְתֶּם לַחְמְכֶם לָשֹׂבַע וִֽישַׁבְתֶּם לָבֶטַח בְּאַרְצְכֶֽם ׃ Lematy: וְהִשִּׂיג (5381); לָכֶם (—); דַּיִשׁ (1786); אֶת (853); בָּצִיר (1210); וּבָצִיר (1210); יַשִּׂיג (5381); אֶת (853); זָרַע (2233); וַאֲכַלְתֶּם (398); לַחְמְכֶם (3899); לָשֹׂבַע (7648); וִֽישַׁבְתֶּם (3427); לָבֶטַח (983); בְּאַרְצְכֶֽם (776)."
+    },
+    {
+      "id": "orig.LEV.26.6",
+      "verseNumber": 6,
+      "text": "וְנָתַתִּי שָׁלוֹם בָּאָרֶץ וּשְׁכַבְתֶּם וְאֵין מַחֲרִיד וְהִשְׁבַּתִּי חַיָּה רָעָה מִן־הָאָרֶץ וְחֶרֶב לֹא־תַעֲבֹר בְּאַרְצְכֶֽם ׃ Lematy: וְנָתַתִּי (5414); שָׁלוֹם (7965); בָּאָרֶץ (776); וּשְׁכַבְתֶּם (7901); וְאֵין (369); מַחֲרִיד (2729); וְהִשְׁבַּתִּי (7673); חַיָּה (2416); רָעָה (7451); מִן (4480); הָאָרֶץ (776); וְחֶרֶב (2719); לֹא (3808); תַעֲבֹר (5674); בְּאַרְצְכֶֽם (776)."
+    },
+    {
+      "id": "orig.LEV.26.7",
+      "verseNumber": 7,
+      "text": "וּרְדַפְתֶּם אֶת־אֹיְבֵיכֶם וְנָפְלוּ לִפְנֵיכֶם לֶחָֽרֶב Lematy: וּרְדַפְתֶּם (7291); אֶת (853); אֹיְבֵיכֶם (341); וְנָפְלוּ (5307); לִפְנֵיכֶם (6440); לֶחָֽרֶב (2719)."
+    },
+    {
+      "id": "orig.LEV.26.8",
+      "verseNumber": 8,
+      "text": "וְרָדְפוּ מִכֶּם חֲמִשָּׁה מֵאָה וּמֵאָה מִכֶּם רְבָבָה יִרְדֹּפוּ וְנָפְלוּ אֹיְבֵיכֶם לִפְנֵיכֶם לֶחָֽרֶב ׃ Lematy: וְרָדְפוּ (7291); מִכֶּם (4480); חֲמִשָּׁה (2568); מֵאָה (3967); וּמֵאָה (3967); מִכֶּם (4480); רְבָבָה (7233); יִרְדֹּפוּ (7291); וְנָפְלוּ (5307); אֹיְבֵיכֶם (341); לִפְנֵיכֶם (6440); לֶחָֽרֶב (2719)."
+    },
+    {
+      "id": "orig.LEV.26.9",
+      "verseNumber": 9,
+      "text": "וּפָנִיתִי אֲלֵיכֶם וְהִפְרֵיתִי אֶתְכֶם וְהִרְבֵּיתִי אֶתְכֶם וַהֲקִימֹתִי אֶת־בְּרִיתִי אִתְּכֶֽם ׃ Lematy: וּפָנִיתִי (6437); אֲלֵיכֶם (413); וְהִפְרֵיתִי (6509); אֶתְכֶם (853); וְהִרְבֵּיתִי (7235); אֶתְכֶם (853); וַהֲקִימֹתִי (6965); אֶת (853); בְּרִיתִי (1285); אִתְּכֶֽם (854)."
+    },
+    {
+      "id": "orig.LEV.26.10",
+      "verseNumber": 10,
+      "text": "וַאֲכַלְתֶּם יָשָׁן נוֹשָׁן וְיָשָׁן מִפְּנֵי חָדָשׁ תּוֹצִֽיאוּ ׃ Lematy: וַאֲכַלְתֶּם (398); יָשָׁן (3465); נוֹשָׁן (3462); וְיָשָׁן (3465); מִפְּנֵי (6440); חָדָשׁ (2319); תּוֹצִֽיאוּ (3318)."
+    },
+    {
+      "id": "orig.LEV.26.11",
+      "verseNumber": 11,
+      "text": "וְנָתַתִּי מִשְׁכָּנִי בְּתוֹכְכֶם וְלֹֽא־תִגְעַל נַפְשִׁי אֶתְכֶֽם ׃ Lematy: וְנָתַתִּי (5414); מִשְׁכָּנִי (4908); בְּתוֹכְכֶם (8432); וְלֹֽא (3808); תִגְעַל (1602); נַפְשִׁי (5315); אֶתְכֶֽם (853)."
+    },
+    {
+      "id": "orig.LEV.26.12",
+      "verseNumber": 12,
+      "text": "וְהִתְהַלַּכְתִּי בְּתוֹכְכֶם וְהָיִיתִי לָכֶם לֵֽאלֹהִים וְאַתֶּם תִּהְיוּ־לִי לְעָֽם ׃ Lematy: וְהִתְהַלַּכְתִּי (1980); בְּתוֹכְכֶם (8432); וְהָיִיתִי (1961); לָכֶם (—); לֵֽאלֹהִים (430); וְאַתֶּם (859); תִּהְיוּ (1961); לִי (—); לְעָֽם (5971)."
+    },
+    {
+      "id": "orig.LEV.26.13",
+      "verseNumber": 13,
+      "text": "אֲנִי יְהוָה אֱלֹֽהֵיכֶם אֲשֶׁר הוֹצֵאתִי אֶתְכֶם מֵאֶרֶץ מִצְרַיִם מִֽהְיֹת לָהֶם עֲבָדִים וָאֶשְׁבֹּר מֹטֹת עֻלְּכֶם וָאוֹלֵךְ אֶתְכֶם קֽוֹמְמִיּֽוּת ׃ פ Lematy: אֲנִי (589); יְהוָה (3068); אֱלֹֽהֵיכֶם (430); אֲשֶׁר (834); הוֹצֵאתִי (3318); אֶתְכֶם (853); מֵאֶרֶץ (776); מִצְרַיִם (4714); מִֽהְיֹת (1961); לָהֶם (—); עֲבָדִים (5650); וָאֶשְׁבֹּר (7665); מֹטֹת (4133); עֻלְּכֶם (5923); וָאוֹלֵךְ (3212); אֶתְכֶם (853); קֽוֹמְמִיּֽוּת (6968)."
+    },
+    {
+      "id": "orig.LEV.26.14",
+      "verseNumber": 14,
+      "text": "וְאִם־לֹא תִשְׁמְעוּ לִי וְלֹא תַעֲשׂוּ אֵת כָּל־הַמִּצְוֺת הָאֵֽלֶּה ׃ Lematy: וְאִם (518); לֹא (3808); תִשְׁמְעוּ (8085); לִי (—); וְלֹא (3808); תַעֲשׂוּ (6213); אֵת (853); כָּל (3605); הַמִּצְוֺת (4687); הָאֵֽלֶּה (428)."
+    },
+    {
+      "id": "orig.LEV.26.15",
+      "verseNumber": 15,
+      "text": "וְאִם־בְּחֻקֹּתַי תִּמְאָסוּ וְאִם אֶת־מִשְׁפָּטַי תִּגְעַל נַפְשְׁכֶם לְבִלְתִּי עֲשׂוֹת אֶת־כָּל־מִצְוֺתַי לְהַפְרְכֶם אֶת־בְּרִיתִֽי ׃ Lematy: וְאִם (518); בְּחֻקֹּתַי (2708); תִּמְאָסוּ (3988); וְאִם (518); אֶת (853); מִשְׁפָּטַי (4941); תִּגְעַל (1602); נַפְשְׁכֶם (5315); לְבִלְתִּי (1115); עֲשׂוֹת (6213); אֶת (853); כָּל (3605); מִצְוֺתַי (4687); לְהַפְרְכֶם (6565); אֶת (853); בְּרִיתִֽי (1285)."
+    },
+    {
+      "id": "orig.LEV.26.16",
+      "verseNumber": 16,
+      "text": "אַף־אֲנִי אֶֽעֱשֶׂה־זֹּאת לָכֶם וְהִפְקַדְתִּי עֲלֵיכֶם בֶּֽהָלָה אֶת־הַשַּׁחֶפֶת וְאֶת־הַקַּדַּחַת מְכַלּוֹת עֵינַיִם וּמְדִיבֹת נָפֶשׁ וּזְרַעְתֶּם לָרִיק זַרְעֲכֶם וַאֲכָלֻהוּ אֹיְבֵיכֶֽם ׃ Lematy: אַף (637); אֲנִי (589); אֶֽעֱשֶׂה (6213); זֹּאת (2063); לָכֶם (—); וְהִפְקַדְתִּי (6485); עֲלֵיכֶם (5921); בֶּֽהָלָה (928); אֶת (853); הַשַּׁחֶפֶת (7829); וְאֶת (853); הַקַּדַּחַת (6920); מְכַלּוֹת (3615); עֵינַיִם (5869); וּמְדִיבֹת (1727); נָפֶשׁ (5315); וּזְרַעְתֶּם (2232); לָרִיק (7385); זַרְעֲכֶם (2233); וַאֲכָלֻהוּ (398); אֹיְבֵיכֶֽם (341)."
+    },
+    {
+      "id": "orig.LEV.26.17",
+      "verseNumber": 17,
+      "text": "וְנָתַתִּי פָנַי בָּכֶם וְנִגַּפְתֶּם לִפְנֵי אֹיְבֵיכֶם וְרָדוּ בָכֶם שֹֽׂנְאֵיכֶם וְנַסְתֶּם וְאֵין־רֹדֵף אֶתְכֶֽם ׃ ס Lematy: וְנָתַתִּי (5414); פָנַי (6440); בָּכֶם (—); וְנִגַּפְתֶּם (5062); לִפְנֵי (6440); אֹיְבֵיכֶם (341); וְרָדוּ (7287); בָכֶם (—); שֹֽׂנְאֵיכֶם (8130); וְנַסְתֶּם (5127); וְאֵין (369); רֹדֵף (7291); אֶתְכֶֽם (853)."
+    },
+    {
+      "id": "orig.LEV.26.18",
+      "verseNumber": 18,
+      "text": "וְאִם־עַד־אֵלֶּה לֹא תִשְׁמְעוּ לִי וְיָסַפְתִּי לְיַסְּרָה אֶתְכֶם שֶׁבַע עַל־חַטֹּאתֵיכֶֽם ׃ Lematy: וְאִם (518); עַד (5704); אֵלֶּה (428); לֹא (3808); תִשְׁמְעוּ (8085); לִי (—); וְיָסַפְתִּי (3254); לְיַסְּרָה (3256); אֶתְכֶם (853); שֶׁבַע (7651); עַל (5921); חַטֹּאתֵיכֶֽם (2403)."
+    },
+    {
+      "id": "orig.LEV.26.19",
+      "verseNumber": 19,
+      "text": "וְשָׁבַרְתִּי אֶת־גְּאוֹן עֻזְּכֶם וְנָתַתִּי אֶת־שְׁמֵיכֶם כַּבַּרְזֶל וְאֶֽת־אַרְצְכֶם כַּנְּחֻשָֽׁה ׃ Lematy: וְשָׁבַרְתִּי (7665); אֶת (853); גְּאוֹן (1347); עֻזְּכֶם (5797); וְנָתַתִּי (5414); אֶת (853); שְׁמֵיכֶם (8064); כַּבַּרְזֶל (1270); וְאֶֽת (853); אַרְצְכֶם (776); כַּנְּחֻשָֽׁה (5154)."
+    },
+    {
+      "id": "orig.LEV.26.20",
+      "verseNumber": 20,
+      "text": "וְתַם לָרִיק כֹּחֲכֶם וְלֹֽא־תִתֵּן אַרְצְכֶם אֶת־יְבוּלָהּ וְעֵץ הָאָרֶץ לֹא יִתֵּן פִּרְיֽוֹ ׃ Lematy: וְתַם (8552); לָרִיק (7385); כֹּחֲכֶם (3581); וְלֹֽא (3808); תִתֵּן (5414); אַרְצְכֶם (776); אֶת (853); יְבוּלָהּ (2981); וְעֵץ (6086); הָאָרֶץ (776); לֹא (3808); יִתֵּן (5414); פִּרְיֽוֹ (6529)."
+    },
+    {
+      "id": "orig.LEV.26.21",
+      "verseNumber": 21,
+      "text": "וְאִם־תֵּֽלְכוּ עִמִּי קֶרִי וְלֹא תֹאבוּ לִשְׁמֹעַֽ לִי וְיָסַפְתִּי עֲלֵיכֶם מַכָּה שֶׁבַע כְּחַטֹּאתֵיכֶֽם ׃ Lematy: וְאִם (518); תֵּֽלְכוּ (3212); עִמִּי (5973); קֶרִי (7147); וְלֹא (3808); תֹאבוּ (14); לִשְׁמֹעַֽ (8085); לִי (—); וְיָסַפְתִּי (3254); עֲלֵיכֶם (5921); מַכָּה (4347); שֶׁבַע (7651); כְּחַטֹּאתֵיכֶֽם (2403)."
+    },
+    {
+      "id": "orig.LEV.26.22",
+      "verseNumber": 22,
+      "text": "וְהִשְׁלַחְתִּי בָכֶם אֶת־חַיַּת הַשָּׂדֶה וְשִׁכְּלָה אֶתְכֶם וְהִכְרִיתָה אֶת־בְּהֶמְתְּכֶם וְהִמְעִיטָה אֶתְכֶם וְנָשַׁמּוּ דַּרְכֵיכֶֽם ׃ Lematy: וְהִשְׁלַחְתִּי (7971); בָכֶם (—); אֶת (853); חַיַּת (2416); הַשָּׂדֶה (7704); וְשִׁכְּלָה (7921); אֶתְכֶם (853); וְהִכְרִיתָה (3772); אֶת (853); בְּהֶמְתְּכֶם (929); וְהִמְעִיטָה (4591); אֶתְכֶם (853); וְנָשַׁמּוּ (8074); דַּרְכֵיכֶֽם (1870)."
+    },
+    {
+      "id": "orig.LEV.26.23",
+      "verseNumber": 23,
+      "text": "וְאִם־בְּאֵלֶּה לֹא תִוָּסְרוּ לִי וַהֲלַכְתֶּם עִמִּי קֶֽרִי ׃ Lematy: וְאִם (518); בְּאֵלֶּה (428); לֹא (3808); תִוָּסְרוּ (3256); לִי (—); וַהֲלַכְתֶּם (1980); עִמִּי (5973); קֶֽרִי (7147)."
+    },
+    {
+      "id": "orig.LEV.26.24",
+      "verseNumber": 24,
+      "text": "וְהָלַכְתִּי אַף־אֲנִי עִמָּכֶם בְּקֶרִי וְהִכֵּיתִי אֶתְכֶם גַּם־אָנִי שֶׁבַע עַל־חַטֹּאתֵיכֶֽם ׃ Lematy: וְהָלַכְתִּי (1980); אַף (637); אֲנִי (589); עִמָּכֶם (5973); בְּקֶרִי (7147); וְהִכֵּיתִי (5221); אֶתְכֶם (853); גַּם (1571); אָנִי (589); שֶׁבַע (7651); עַל (5921); חַטֹּאתֵיכֶֽם (2403)."
+    },
+    {
+      "id": "orig.LEV.26.25",
+      "verseNumber": 25,
+      "text": "וְהֵבֵאתִי עֲלֵיכֶם חֶרֶב נֹקֶמֶת נְקַם־בְּרִית וְנֶאֱסַפְתֶּם אֶל־עָרֵיכֶם וְשִׁלַּחְתִּי דֶבֶר בְּתוֹכְכֶם וְנִתַּתֶּם בְּיַד־אוֹיֵֽב ׃ Lematy: וְהֵבֵאתִי (935); עֲלֵיכֶם (5921); חֶרֶב (2719); נֹקֶמֶת (5358); נְקַם (5359); בְּרִית (1285); וְנֶאֱסַפְתֶּם (622); אֶל (413); עָרֵיכֶם (5892); וְשִׁלַּחְתִּי (7971); דֶבֶר (1698); בְּתוֹכְכֶם (8432); וְנִתַּתֶּם (5414); בְּיַד (3027); אוֹיֵֽב (341)."
+    },
+    {
+      "id": "orig.LEV.26.26",
+      "verseNumber": 26,
+      "text": "בְּשִׁבְרִי לָכֶם מַטֵּה־לֶחֶם וְאָפוּ עֶשֶׂר נָשִׁים לַחְמְכֶם בְּתַנּוּר אֶחָד וְהֵשִׁיבוּ לַחְמְכֶם בַּמִּשְׁקָל וַאֲכַלְתֶּם וְלֹא תִשְׂבָּֽעוּ ׃ ס Lematy: בְּשִׁבְרִי (7665); לָכֶם (—); מַטֵּה (4294); לֶחֶם (3899); וְאָפוּ (644); עֶשֶׂר (6235); נָשִׁים (802); לַחְמְכֶם (3899); בְּתַנּוּר (8574); אֶחָד (259); וְהֵשִׁיבוּ (7725); לַחְמְכֶם (3899); בַּמִּשְׁקָל (4948); וַאֲכַלְתֶּם (398); וְלֹא (3808); תִשְׂבָּֽעוּ (7646)."
+    },
+    {
+      "id": "orig.LEV.26.27",
+      "verseNumber": 27,
+      "text": "וְאִם־בְּזֹאת לֹא תִשְׁמְעוּ לִי וַהֲלַכְתֶּם עִמִּי בְּקֶֽרִי ׃ Lematy: וְאִם (518); בְּזֹאת (2063); לֹא (3808); תִשְׁמְעוּ (8085); לִי (—); וַהֲלַכְתֶּם (1980); עִמִּי (5973); בְּקֶֽרִי (7147)."
+    },
+    {
+      "id": "orig.LEV.26.28",
+      "verseNumber": 28,
+      "text": "וְהָלַכְתִּי עִמָּכֶם בַּחֲמַת־קֶרִי וְיִסַּרְתִּי אֶתְכֶם אַף־אָנִי שֶׁבַע עַל־חַטֹּאתֵיכֶם ׃ Lematy: וְהָלַכְתִּי (1980); עִמָּכֶם (5973); בַּחֲמַת (2534); קֶרִי (7147); וְיִסַּרְתִּי (3256); אֶתְכֶם (853); אַף (637); אָנִי (589); שֶׁבַע (7651); עַל (5921); חַטֹּאתֵיכֶם (2403)."
+    },
+    {
+      "id": "orig.LEV.26.29",
+      "verseNumber": 29,
+      "text": "וַאֲכַלְתֶּם בְּשַׂר בְּנֵיכֶם וּבְשַׂר בְּנֹתֵיכֶם תֹּאכֵֽלוּ ׃ Lematy: וַאֲכַלְתֶּם (398); בְּשַׂר (1320); בְּנֵיכֶם (1121); וּבְשַׂר (1320); בְּנֹתֵיכֶם (1323); תֹּאכֵֽלוּ (398)."
+    },
+    {
+      "id": "orig.LEV.26.30",
+      "verseNumber": 30,
+      "text": "וְהִשְׁמַדְתִּי אֶת־בָּמֹֽתֵיכֶם וְהִכְרַתִּי אֶת־חַמָּנֵיכֶם וְנָֽתַתִּי אֶת־פִּגְרֵיכֶם עַל־פִּגְרֵי גִּלּוּלֵיכֶם וְגָעֲלָה נַפְשִׁי אֶתְכֶֽם ׃ Lematy: וְהִשְׁמַדְתִּי (8045); אֶת (853); בָּמֹֽתֵיכֶם (1116); וְהִכְרַתִּי (3772); אֶת (853); חַמָּנֵיכֶם (2553); וְנָֽתַתִּי (5414); אֶת (853); פִּגְרֵיכֶם (6297); עַל (5921); פִּגְרֵי (6297); גִּלּוּלֵיכֶם (1544); וְגָעֲלָה (1602); נַפְשִׁי (5315); אֶתְכֶֽם (853)."
+    },
+    {
+      "id": "orig.LEV.26.31",
+      "verseNumber": 31,
+      "text": "וְנָתַתִּי אֶת־עָֽרֵיכֶם חָרְבָּה וַהֲשִׁמּוֹתִי אֶת־מִקְדְּשֵׁיכֶם וְלֹא אָרִיחַ בְּרֵיחַ נִיחֹֽחֲכֶֽם ׃ Lematy: וְנָתַתִּי (5414); אֶת (853); עָֽרֵיכֶם (5892); חָרְבָּה (2723); וַהֲשִׁמּוֹתִי (8074); אֶת (853); מִקְדְּשֵׁיכֶם (4720); וְלֹא (3808); אָרִיחַ (7306); בְּרֵיחַ (7381); נִיחֹֽחֲכֶֽם (5207)."
+    },
+    {
+      "id": "orig.LEV.26.32",
+      "verseNumber": 32,
+      "text": "וַהֲשִׁמֹּתִי אֲנִי אֶת־הָאָרֶץ וְשָֽׁמְמוּ עָלֶיהָ אֹֽיְבֵיכֶם הַיֹּשְׁבִים בָּֽהּ ׃ Lematy: וַהֲשִׁמֹּתִי (8074); אֲנִי (589); אֶת (853); הָאָרֶץ (776); וְשָֽׁמְמוּ (8074); עָלֶיהָ (5921); אֹֽיְבֵיכֶם (341); הַיֹּשְׁבִים (3427); בָּֽהּ (—)."
+    },
+    {
+      "id": "orig.LEV.26.33",
+      "verseNumber": 33,
+      "text": "וְאֶתְכֶם אֱזָרֶה בַגּוֹיִם וַהֲרִיקֹתִי אַחֲרֵיכֶם חָרֶב וְהָיְתָה אַרְצְכֶם שְׁמָמָה וְעָרֵיכֶם יִהְיוּ חָרְבָּֽה ׃ Lematy: וְאֶתְכֶם (853); אֱזָרֶה (2219); בַגּוֹיִם (1471); וַהֲרִיקֹתִי (7324); אַחֲרֵיכֶם (310); חָרֶב (2719); וְהָיְתָה (1961); אַרְצְכֶם (776); שְׁמָמָה (8077); וְעָרֵיכֶם (5892); יִהְיוּ (1961); חָרְבָּֽה (2723)."
+    },
+    {
+      "id": "orig.LEV.26.34",
+      "verseNumber": 34,
+      "text": "אָז תִּרְצֶה הָאָרֶץ אֶת־שַׁבְּתֹתֶיהָ כֹּל יְמֵי הֳשַׁמָּה וְאַתֶּם בְּאֶרֶץ אֹיְבֵיכֶם אָז תִּשְׁבַּת הָאָרֶץ וְהִרְצָת אֶת־שַׁבְּתֹתֶֽיהָ ׃ Lematy: אָז (227); תִּרְצֶה (7521); הָאָרֶץ (776); אֶת (853); שַׁבְּתֹתֶיהָ (7676); כֹּל (3605); יְמֵי (3117); הֳשַׁמָּה (8074); וְאַתֶּם (859); בְּאֶרֶץ (776); אֹיְבֵיכֶם (341); אָז (227); תִּשְׁבַּת (7673); הָאָרֶץ (776); וְהִרְצָת (7521); אֶת (853); שַׁבְּתֹתֶֽיהָ (7676)."
+    },
+    {
+      "id": "orig.LEV.26.35",
+      "verseNumber": 35,
+      "text": "כָּל־יְמֵי הָשַּׁמָּה תִּשְׁבֹּת אֵת אֲשֶׁר לֹֽא־שָׁבְתָה בְּשַׁבְּתֹתֵיכֶם בְּשִׁבְתְּכֶם עָלֶֽיהָ ׃ Lematy: כָּל (3605); יְמֵי (3117); הָשַּׁמָּה (8074); תִּשְׁבֹּת (7673); אֵת (853); אֲשֶׁר (834); לֹֽא (3808); שָׁבְתָה (7673); בְּשַׁבְּתֹתֵיכֶם (7676); בְּשִׁבְתְּכֶם (3427); עָלֶֽיהָ (5921)."
+    },
+    {
+      "id": "orig.LEV.26.36",
+      "verseNumber": 36,
+      "text": "וְהַנִּשְׁאָרִים בָּכֶם וְהֵבֵאתִי מֹרֶךְ בִּלְבָבָם בְּאַרְצֹת אֹיְבֵיהֶם וְרָדַף אֹתָם קוֹל עָלֶה נִדָּף וְנָסוּ מְנֻֽסַת־חֶרֶב וְנָפְלוּ וְאֵין רֹדֵֽף ׃ Lematy: וְהַנִּשְׁאָרִים (7604); בָּכֶם (—); וְהֵבֵאתִי (935); מֹרֶךְ (4816); בִּלְבָבָם (3824); בְּאַרְצֹת (776); אֹיְבֵיהֶם (341); וְרָדַף (7291); אֹתָם (853); קוֹל (6963); עָלֶה (5929); נִדָּף (5086); וְנָסוּ (5127); מְנֻֽסַת (4499); חֶרֶב (2719); וְנָפְלוּ (5307); וְאֵין (369); רֹדֵֽף (7291)."
+    },
+    {
+      "id": "orig.LEV.26.37",
+      "verseNumber": 37,
+      "text": "וְכָשְׁלוּ אִישׁ־בְּאָחִיו כְּמִפְּנֵי־חֶרֶב וְרֹדֵף אָיִן וְלֹא־תִֽהְיֶה לָכֶם תְּקוּמָה לִפְנֵי אֹֽיְבֵיכֶֽם ׃ Lematy: וְכָשְׁלוּ (3782); אִישׁ (376); בְּאָחִיו (251); כְּמִפְּנֵי (6440); חֶרֶב (2719); וְרֹדֵף (7291); אָיִן (369); וְלֹא (3808); תִֽהְיֶה (1961); לָכֶם (—); תְּקוּמָה (8617); לִפְנֵי (6440); אֹֽיְבֵיכֶֽם (341)."
+    },
+    {
+      "id": "orig.LEV.26.38",
+      "verseNumber": 38,
+      "text": "וַאֲבַדְתֶּם בַּגּוֹיִם וְאָכְלָה אֶתְכֶם אֶרֶץ אֹיְבֵיכֶֽם ׃ Lematy: וַאֲבַדְתֶּם (6); בַּגּוֹיִם (1471); וְאָכְלָה (398); אֶתְכֶם (853); אֶרֶץ (776); אֹיְבֵיכֶֽם (341)."
+    },
+    {
+      "id": "orig.LEV.26.39",
+      "verseNumber": 39,
+      "text": "וְהַנִּשְׁאָרִים בָּכֶם יִמַּקּוּ בַּֽעֲוֺנָם בְּאַרְצֹת אֹיְבֵיכֶם וְאַף בַּעֲוֺנֹת אֲבֹתָם אִתָּם יִמָּֽקּוּ ׃ Lematy: וְהַנִּשְׁאָרִים (7604); בָּכֶם (—); יִמַּקּוּ (4743); בַּֽעֲוֺנָם (5771); בְּאַרְצֹת (776); אֹיְבֵיכֶם (341); וְאַף (637); בַּעֲוֺנֹת (5771); אֲבֹתָם (1); אִתָּם (854); יִמָּֽקּוּ (4743)."
+    },
+    {
+      "id": "orig.LEV.26.40",
+      "verseNumber": 40,
+      "text": "וְהִתְוַדּוּ אֶת־עֲוֺנָם וְאֶת־עֲוֺן אֲבֹתָם בְּמַעֲלָם אֲשֶׁר מָֽעֲלוּ־בִי וְאַף אֲשֶׁר־הָֽלְכוּ עִמִּי בְּקֶֽרִי ׃ Lematy: וְהִתְוַדּוּ (3034); אֶת (853); עֲוֺנָם (5771); וְאֶת (853); עֲוֺן (5771); אֲבֹתָם (1); בְּמַעֲלָם (4604); אֲשֶׁר (834); מָֽעֲלוּ (4603); בִי (—); וְאַף (637); אֲשֶׁר (834); הָֽלְכוּ (1980); עִמִּי (5973); בְּקֶֽרִי (7147)."
+    },
+    {
+      "id": "orig.LEV.26.41",
+      "verseNumber": 41,
+      "text": "אַף־אֲנִי אֵלֵךְ עִמָּם בְּקֶרִי וְהֵבֵאתִי אֹתָם בְּאֶרֶץ אֹיְבֵיהֶם אוֹ־אָז יִכָּנַע לְבָבָם הֶֽעָרֵל וְאָז יִרְצוּ אֶת־עֲוֺנָֽם ׃ Lematy: אַף (637); אֲנִי (589); אֵלֵךְ (3212); עִמָּם (5973); בְּקֶרִי (7147); וְהֵבֵאתִי (935); אֹתָם (853); בְּאֶרֶץ (776); אֹיְבֵיהֶם (341); אוֹ (176); אָז (227); יִכָּנַע (3665); לְבָבָם (3824); הֶֽעָרֵל (6189); וְאָז (227); יִרְצוּ (7521); אֶת (853); עֲוֺנָֽם (5771)."
+    },
+    {
+      "id": "orig.LEV.26.42",
+      "verseNumber": 42,
+      "text": "וְזָכַרְתִּי אֶת־בְּרִיתִי יַעֲקוֹב וְאַף אֶת־בְּרִיתִי יִצְחָק וְאַף אֶת־בְּרִיתִי אַבְרָהָם אֶזְכֹּר וְהָאָרֶץ אֶזְכֹּֽר ׃ Lematy: וְזָכַרְתִּי (2142); אֶת (853); בְּרִיתִי (1285); יַעֲקוֹב (3290); וְאַף (637); אֶת (853); בְּרִיתִי (1285); יִצְחָק (3327); וְאַף (637); אֶת (853); בְּרִיתִי (1285); אַבְרָהָם (85); אֶזְכֹּר (2142); וְהָאָרֶץ (776); אֶזְכֹּֽר (2142)."
+    },
+    {
+      "id": "orig.LEV.26.43",
+      "verseNumber": 43,
+      "text": "וְהָאָרֶץ תֵּעָזֵב מֵהֶם וְתִרֶץ אֶת־שַׁבְּתֹתֶיהָ בָּהְשַׁמָּה מֵהֶם וְהֵם יִרְצוּ אֶת־עֲוֺנָם יַעַן וּבְיַעַן בְּמִשְׁפָּטַי מָאָסוּ וְאֶת־חֻקֹּתַי גָּעֲלָה נַפְשָֽׁם ׃ Lematy: וְהָאָרֶץ (776); תֵּעָזֵב (5800); מֵהֶם (—); וְתִרֶץ (7521); אֶת (853); שַׁבְּתֹתֶיהָ (7676); בָּהְשַׁמָּה (8074); מֵהֶם (—); וְהֵם (1992); יִרְצוּ (7521); אֶת (853); עֲוֺנָם (5771); יַעַן (3282); וּבְיַעַן (3282); בְּמִשְׁפָּטַי (4941); מָאָסוּ (3988); וְאֶת (853); חֻקֹּתַי (2708); גָּעֲלָה (1602); נַפְשָֽׁם (5315)."
+    },
+    {
+      "id": "orig.LEV.26.44",
+      "verseNumber": 44,
+      "text": "וְאַף־גַּם־זֹאת בִּֽהְיוֹתָם בְּאֶרֶץ אֹֽיְבֵיהֶם לֹֽא־מְאַסְתִּים וְלֹֽא־גְעַלְתִּים לְכַלֹּתָם לְהָפֵר בְּרִיתִי אִתָּם כִּי אֲנִי יְהוָה אֱלֹהֵיהֶֽם ׃ Lematy: וְאַף (637); גַּם (1571); זֹאת (2063); בִּֽהְיוֹתָם (1961); בְּאֶרֶץ (776); אֹֽיְבֵיהֶם (341); לֹֽא (3808); מְאַסְתִּים (3988); וְלֹֽא (3808); גְעַלְתִּים (1602); לְכַלֹּתָם (3615); לְהָפֵר (6565); בְּרִיתִי (1285); אִתָּם (854); כִּי (3588); אֲנִי (589); יְהוָה (3068); אֱלֹהֵיהֶֽם (430)."
+    },
+    {
+      "id": "orig.LEV.26.45",
+      "verseNumber": 45,
+      "text": "וְזָכַרְתִּי לָהֶם בְּרִית רִאשֹׁנִים אֲשֶׁר הוֹצֵֽאתִי־אֹתָם מֵאֶרֶץ מִצְרַיִם לְעֵינֵי הַגּוֹיִם לִהְיֹת לָהֶם לֵאלֹהִים אֲנִי יְהוָֽה ׃ Lematy: וְזָכַרְתִּי (2142); לָהֶם (—); בְּרִית (1285); רִאשֹׁנִים (7223); אֲשֶׁר (834); הוֹצֵֽאתִי (3318); אֹתָם (853); מֵאֶרֶץ (776); מִצְרַיִם (4714); לְעֵינֵי (5869); הַגּוֹיִם (1471); לִהְיֹת (1961); לָהֶם (—); לֵאלֹהִים (430); אֲנִי (589); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.26.46",
+      "verseNumber": 46,
+      "text": "אֵלֶּה הַֽחֻקִּים וְהַמִּשְׁפָּטִים וְהַתּוֹרֹת אֲשֶׁר נָתַן יְהוָה בֵּינוֹ וּבֵין בְּנֵי יִשְׂרָאֵל בְּהַר סִינַי בְּיַד־מֹשֶֽׁה ׃ פ Lematy: אֵלֶּה (428); הַֽחֻקִּים (2706); וְהַמִּשְׁפָּטִים (4941); וְהַתּוֹרֹת (8451); אֲשֶׁר (834); נָתַן (5414); יְהוָה (3068); בֵּינוֹ (996); וּבֵין (996); בְּנֵי (1121); יִשְׂרָאֵל (3478); בְּהַר (2022); סִינַי (5514); בְּיַד (3027); מֹשֶֽׁה (4872)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.LEV.26",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: bożki, szabaty i miejsce święte → błogosławieństwo posłuszeństwa → nieposłuszeństwo i rosnące następstwa siedmiokrotne → ziemia wynagradza szabaty → lęk pozostałych → wyznanie → pamięć przymierza → zamknięcie na górze Synaj.\n- אֱלִילִים (werset pierwszy) oddano „bożki”, a גִּלּוּלִים (werset trzydziesty) także „bożki” — karty decyzji o rozróżnieniu obu terminów.\n- אֶבֶן מַשְׂכִּית (werset pierwszy) oddano „kamień z wyobrażeniem” — karta decyzji; מַצֵּבָה — „słup”.\n- שָׁלוֹם (werset szósty) oddano „pokój” — karta decyzji; הִשְׁבִּית חַיָּה רָעָה — „usunę dzikie zwierzęta”.\n- קוֹמְמִיּוּת (werset trzynasty) oddano „wyprostowani” — karta decyzji; מֹטֹת עֹל — „drągi jarzma”.\n- שַׁחֶפֶת i קַדַּחַת (werset szesnasty) oddano „wyniszczenie” i „gorączka”, bez dopisywania współczesnych diagnoz.\n- קֶרִי (wersety dwudziesty pierwszy, dwudziesty trzeci, dwudziesty czwarty, dwudziesty siódmy, dwudziesty ósmy, czterdziesty i czterdziesty pierwszy) oddano „wrogo / wrogość” — karta decyzji.\n- שֶׁבַע w formułach karcenia (wersety osiemnasty, dwudziesty pierwszy, dwudziesty czwarty i dwudziesty ósmy) oddano „siedmiokrotnie” — karta decyzji.\n- מַטֵּה־לֶחֶם (werset dwudziesty szósty) oddano „podpora chleba”, obraz oryginału zachowany.\n- חַמָּנִים (werset trzydziesty) oddano „słupy słoneczne” — karta decyzji; בָּמוֹת — „wyżyny”.\n- רֵיחַ נִיחֹחַ (werset trzydziesty pierwszy) oddano „miła woń” — karta decyzji.\n- רָצָה o ziemi i o winie (wersety trzydziesty czwarty, czterdziesty pierwszy i czterdziesty trzeci) oddano „wynagrodzić” — karta decyzji.\n- מֹרֶךְ (werset trzydziesty szósty) oddano „lęk” (w sercach) — karta decyzji.\n- הִתְוַדּוּ (werset czterdziesty) oddano „wyznają”, a מַעַל — „niewierność” — karta decyzji.\n- לֵבָב הֶעָרֵל (werset czterdziesty pierwszy) oddano dosłownie „nieobrzezane serce” — karta decyzji.\n- בְּרִית רִאשֹׁנִים (werset czterdziesty piąty) oddano „przymierze z przodkami” — karta decyzji.\n- אַשְׁרֵי nie występuje w tym rozdziale; חֶסֶד nie występuje; מַלְאָךְ nie występuje.\n\n---\n\nKarty decyzji\n\n1. אֱלִילִים (werset pierwszy) i גִּלּוּלִים (werset trzydziesty). A) oba „bożki” (rekomenduję) czy B) rozróżnić: „bożki” i „obrzydliwe bożki” czy C) „nicości” i „bożki”? Status: YELLOW.\n2. אֶבֶן מַשְׂכִּית (werset pierwszy). A) „kamień z wyobrażeniem” (rekomenduję) czy B) „rzeźbiony kamień” czy C) „kamień obrazowy”? Status: YELLOW.\n3. שָׁלוֹם (werset szósty). A) „pokój” (rekomenduję) czy B) „bezpieczeństwo” czy C) „dobrobyt”? Status: YELLOW.\n4. קוֹמְמִיּוּת (werset trzynasty). A) „wyprostowani” (rekomenduję) czy B) „z podniesioną głową” czy C) „dumnie”? Status: YELLOW.\n5. קֶרִי (wersety dwudziesty pierwszy, dwudziesty trzeci, dwudziesty czwarty, dwudziesty siódmy, dwudziesty ósmy, czterdziesty i czterdziesty pierwszy). A) „wrogo / wrogość” (rekomenduję) czy B) „na przekór” czy C) „przypadkowo / obojętnie”? Status: YELLOW.\n6. שֶׁבַע w formułach karcenia (wersety osiemnasty, dwudziesty pierwszy, dwudziesty czwarty i dwudziesty ósmy). A) „siedmiokrotnie” (rekomenduję) czy B) „siedem razy” czy C) „siedmiorako”? Status: YELLOW.\n7. חַמָּנִים (werset trzydziesty). A) „słupy słoneczne” (rekomenduję) czy B) „ołtarze kadzielne” czy C) „słupy kultowe”? Status: YELLOW.\n8. רֵיחַ נִיחֹחַ (werset trzydziesty pierwszy). A) „miła woń” (rekomenduję) czy B) „przyjemna woń” czy C) „woń ukojenia”? Status: YELLOW.\n9. רָצָה o ziemi i winie (wersety trzydziesty czwarty, czterdziesty pierwszy i czterdziesty trzeci). A) „wynagrodzić” (rekomenduję) czy B) „odpłacić” czy C) „zadośćuczynić”? Status: YELLOW.\n10. מֹרֶךְ (werset trzydziesty szósty). A) „lęk” (rekomenduję) czy B) „słabość serca” czy C) „trwoga”? Status: YELLOW.\n11. הִתְוַדּוּ i מַעַל (werset czterdziesty). A) „wyznają” i „niewierność” (rekomenduję) czy B) „przyznają się” i „zdrada”? Status: YELLOW.\n12. לֵבָב הֶעָרֵל (werset czterdziesty pierwszy). A) dosłownie „nieobrzezane serce” (rekomenduję) czy B) „zatwardziałe serce”? Status: YELLOW.\n13. בְּרִית רִאשֹׁנִים (werset czterdziesty piąty). A) „przymierze z przodkami” (rekomenduję) czy B) „dawne przymierze” czy C) „przymierze pierwszych”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy Lev.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 46; wersety Przekładu: 46; wersety Oryginału: 46; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.LEV.26",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział dwudziesty szósty jest poważny i pełen nadziei zarazem: pokazuje błogosławieństwo chodzenia z Bogiem, ciężar wrogości wobec Niego, ale na końcu nie zamknięte drzwi, lecz pamięć przymierza: „nie odrzucę ich… gdyż Ja jestem PAN, ich Bóg”. Wyznanie otwiera drogę powrotu.\n\nPytania: Czy chodzę z PANEM, czy postępuję wobec Niego wrogo? Co muszę wyznać, zamiast uciekać na głos pędzonego liścia? Czy wierzę, że Bóg pamięta przymierze także wtedy, gdy ja zawiodłem?\n\nGest na dziś: wyznaj Bogu jedną konkretną rzecz i zrób pierwszy krok powrotu — przeprosiny, naprawienie krzywdy albo powrót do odpoczynku szabatu.\n\nModlitwa: PANIE, który pamiętasz przymierze, ukorz moje serce, przyjmij moje wyznanie i prowadź mnie wyprostowanego. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
