@@ -145,6 +145,83 @@ export function verifyAgainstCanonicalChapter({ verseEntry, bibleChaptersDir }) 
   };
 }
 
+// Biblia Christian Culture (BCC) — wybrane daty (bcc-overrides.json) zatwierdzone przez
+// Prezesa Christian Culture. Każdy tekst sprawdzany dosłownie z data/bcc/chapters.
+export function fetchBccOverrideVerse({ runDate, day, rootDir = DEFAULT_REPO_ROOT, overridesPath = null } = {}) {
+  const file = overridesPath || path.resolve(rootDir, 'wiadomosci-z-nieba', 'bcc-overrides.json');
+  if (!fs.existsSync(file)) return null;
+  let entry;
+  try {
+    const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+    entry = (Array.isArray(data?.entries) ? data.entries : []).find(e => e.runDate === runDate);
+  } catch (err) {
+    return { ok: false, code: 'BCC_OVERRIDES_CORRUPT', reason: `Uszkodzony plik ${file}: ${err.message}`, runDate, day, alertSupervision: true };
+  }
+  if (!entry) return null;
+
+  const chFile = path.resolve(rootDir, 'data', 'bcc', 'chapters', entry.bccBook, `${String(entry.chapter).padStart(3, '0')}.json`);
+  if (!fs.existsSync(chFile)) {
+    return { ok: false, code: 'BCC_CHAPTER_MISSING', reason: `Brak rozdziału BCC: ${chFile}`, runDate, day, alertSupervision: true };
+  }
+  const ch = JSON.parse(fs.readFileSync(chFile, 'utf8'));
+  const list = Array.isArray(ch.verses) ? ch.verses : [];
+  const parts = [];
+  for (const num of entry.verses) {
+    const v = list.find(x => Number(x.number) === Number(num));
+    if (!v || !String(v.text || '').trim()) {
+      return { ok: false, code: 'BCC_VERSE_MISSING', reason: `Brak wersetu BCC ${entry.bccBook} ${entry.chapter}:${num}`, runDate, day, alertSupervision: true };
+    }
+    parts.push(String(v.text).trim());
+  }
+  const canonicalText = parts.join(' ').replace(/\s+/g, ' ').trim();
+  const verseText = String(entry.text || '').replace(/\s+/g, ' ').trim();
+  if (canonicalText !== verseText) {
+    return {
+      ok: false,
+      code: 'BCC_VERSE_INTEGRITY_MISMATCH',
+      reason: `Tekst ${entry.referencePl} nie zgadza się dosłownie z BCC (${chFile}).`,
+      runDate,
+      day,
+      alertSupervision: true,
+    };
+  }
+  const firstNum = Math.min(...entry.verses.map(Number));
+  const lastNum = Math.max(...entry.verses.map(Number));
+  const prev = list.find(x => Number(x.number) === firstNum - 1);
+  const next = list.find(x => Number(x.number) === lastNum + 1);
+  const sha256 = crypto
+    .createHash('sha256')
+    .update(`${entry.bccBook}|${entry.chapter}|${entry.verses.join(',')}|${verseText}|BCC`)
+    .digest('hex');
+  return {
+    ok: true,
+    runDate,
+    verse: {
+      day: Number(day),
+      book: ch.bookName || entry.bccBook,
+      bookCode: entry.bccBook,
+      chapter: Number(entry.chapter),
+      verses: entry.verses.map(Number),
+      reference: entry.referencePl,
+      referencePl: entry.referencePl,
+      text: verseText,
+      sourceTheme: entry.theme || '',
+      translation: 'BCC',
+      license: 'Biblia Christian Culture (BCC) © Christian Culture',
+      canonicalVerified: true,
+      bccVerified: true,
+      imageOverride: entry.image || null,
+      sourceFile: file,
+      canonicalChapterFile: chFile,
+      localContext: {
+        previousVerse: prev ? { verse: prev.number, text: prev.text || '' } : null,
+        nextVerse: next ? { verse: next.number, text: next.text || '' } : null,
+      },
+      sha256,
+    },
+  };
+}
+
 export function fetchVerifiedDailyVerse({
   date = new Date(),
   dayOverride = null,
@@ -158,6 +235,11 @@ export function fetchVerifiedDailyVerse({
   const resolvedBibleDir = bibleChaptersDir || path.resolve(rootDir, cfg.verseSource.bibleChaptersDir);
   const runDate = getWarsawDateParts(date).dateStr;
   const day = dayOverride != null ? Number(dayOverride) : getWarsawDayOfYear(date);
+
+  if (dayOverride == null && !verseSourcePath) {
+    const bcc = fetchBccOverrideVerse({ runDate, day, rootDir });
+    if (bcc) return bcc;
+  }
 
   if (!fs.existsSync(resolvedSource)) {
     return {
