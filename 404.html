@@ -15,7 +15,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Strona nie została znaleziona (404) | Christian Culture</title>
-    <link rel="icon" href="Logo Biblia Audio CC.jpg" type="image/jpeg">
+    <link rel="icon" href="/favicon.ico">
 
     <!-- Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -133,7 +133,7 @@
         <a href="/" class="btn-home">
             <i class="fa-solid fa-house"></i> POWRÓT DO STRONY GŁÓWNEJ
         </a>
-        <p class="countdown-text" id="countdownText">Automatyczne przekierowanie za <span id="sec">5</span> s...</p>
+        <p class="countdown-text">Szukasz czegoś konkretnego? <a href="/wyszukiwarka">Wyszukiwarka</a> · <a href="/Tablica">Tablica</a> · <a href="/player">Radio</a> · <a href="/biblia-audio">Biblia Audio</a> · <a href="/fundacja/">Fundacja</a></p>
     </div>
 
     <script>
@@ -145,18 +145,6 @@
                 gtag('event', 'page_not_found', { missing_path: missingPath, ref_host: refHost, transport_type: 'beacon' });
             }
         } catch (e) {}
-        let seconds = 5;
-        const secEl = document.getElementById('sec');
-        const timer = setInterval(() => {
-            seconds--;
-            if (secEl) secEl.textContent = seconds;
-            if (seconds <= 0) {
-                clearInterval(timer);
-                // Adres bezwzględny: względne 'index.html' w folderze bez strony głównej (np. /akademia/apokalipsa/)
-                // dawało znów 404 i pętlę przeładowań co 5 s (172 odsłony jednej osoby w GA, @007 26.10.2026)
-                window.location.href = '/';
-            }
-        }, 1000);
     </script>
 </body>
 </html>
