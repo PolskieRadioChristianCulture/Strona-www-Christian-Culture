@@ -1,0 +1,434 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "1SA",
+  "slug": "1-samuela",
+  "bookName": "Pierwsza Księga Samuela",
+  "shortRef": "1 Sm 9",
+  "chapter": 9,
+  "chapterTitle": "Pierwsza Księga Samuela — Rozdział 9",
+  "expectedVerseCount": 27,
+  "edition": "bcc-pl",
+  "revision": "0.23.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-1SA5-14"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/1-samuela/9/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Kisz i Saul",
+      "startVerse": 1,
+      "endVerse": 2
+    },
+    {
+      "title": "Zaginione oślice",
+      "startVerse": 3,
+      "endVerse": 10
+    },
+    {
+      "title": "Droga do widzącego",
+      "startVerse": 11,
+      "endVerse": 14
+    },
+    {
+      "title": "PAN odkrywa ucho Samuela",
+      "startVerse": 15,
+      "endVerse": 17
+    },
+    {
+      "title": "Spotkanie przy bramie",
+      "startVerse": 18,
+      "endVerse": 21
+    },
+    {
+      "title": "Uczta na wyżynie",
+      "startVerse": 22,
+      "endVerse": 24
+    },
+    {
+      "title": "Rozmowa na dachu i poranek",
+      "startVerse": 25,
+      "endVerse": 27
+    }
+  ],
+  "verses": [
+    {
+      "id": "1SA.9.1",
+      "number": 1,
+      "text": "Był mąż z Beniamina, imieniem Kisz, syn Abiela, syna Serora, syna Bekorata, syna Afiacha, syna męża Beniaminity, człowiek dzielny.",
+      "sourceRefs": [
+        "orig.1SA.9.1"
+      ]
+    },
+    {
+      "id": "1SA.9.2",
+      "number": 2,
+      "text": "Miał syna imieniem Saul, młodzieńca urodziwego; nie było wśród synów Izraela urodziwszego od niego. Od ramion w górę był wyższy od całego ludu.",
+      "sourceRefs": [
+        "orig.1SA.9.2"
+      ]
+    },
+    {
+      "id": "1SA.9.3",
+      "number": 3,
+      "text": "Oślice Kisza, ojca Saula, zaginęły. Kisz rzekł do Saula, swego syna: Weź proszę ze sobą jednego ze sług i wstań, idź, szukaj oślic.",
+      "sourceRefs": [
+        "orig.1SA.9.3"
+      ]
+    },
+    {
+      "id": "1SA.9.4",
+      "number": 4,
+      "text": "Przeszedł przez góry Efraima i przeszedł przez ziemię Szalisza, lecz nie znaleźli; przeszli przez ziemię Szaalim, a ich nie było; przeszedł przez ziemię Jemini, lecz nie znaleźli.",
+      "sourceRefs": [
+        "orig.1SA.9.4"
+      ]
+    },
+    {
+      "id": "1SA.9.5",
+      "number": 5,
+      "text": "Gdy przyszli do ziemi Zuf, Saul rzekł do sługi, który był z nim: Chodź, wróćmy, aby mój ojciec nie przestał [troszczyć się] o oślice i nie zaczął martwić się o nas.",
+      "sourceRefs": [
+        "orig.1SA.9.5"
+      ]
+    },
+    {
+      "id": "1SA.9.6",
+      "number": 6,
+      "text": "Sługa rzekł mu: Oto proszę, w tym mieście jest mąż Boży, a mąż ten jest szanowany; wszystko, co mówi, z pewnością się spełnia. Teraz chodźmy tam; może oznajmi nam drogę, którą mamy iść.",
+      "sourceRefs": [
+        "orig.1SA.9.6"
+      ]
+    },
+    {
+      "id": "1SA.9.7",
+      "number": 7,
+      "text": "Saul rzekł do sługi: Oto pójdziemy, lecz co przyniesiemy temu mężowi? Chleb bowiem skończył się w naszych torbach i nie ma daru, który moglibyśmy przynieść mężowi Bożemu. Co mamy przy sobie?",
+      "sourceRefs": [
+        "orig.1SA.9.7"
+      ]
+    },
+    {
+      "id": "1SA.9.8",
+      "number": 8,
+      "text": "Sługa znów odpowiedział Saulowi: Oto w mojej ręce znajduje się czwarta część sykla srebra; dam ją mężowi Bożemu i oznajmi nam naszą drogę.",
+      "sourceRefs": [
+        "orig.1SA.9.8"
+      ]
+    },
+    {
+      "id": "1SA.9.9",
+      "number": 9,
+      "text": "Dawniej w Izraelu tak mówił człowiek, gdy szedł pytać Boga: Chodźcie, pójdźmy do widzącego; gdyż proroka dzisiejszego dawniej nazywano widzącym.",
+      "sourceRefs": [
+        "orig.1SA.9.9"
+      ]
+    },
+    {
+      "id": "1SA.9.10",
+      "number": 10,
+      "text": "Saul rzekł do sługi: Dobre jest twoje słowo; chodź, pójdźmy. I poszli do miasta, gdzie był mąż Boży.",
+      "sourceRefs": [
+        "orig.1SA.9.10"
+      ]
+    },
+    {
+      "id": "1SA.9.11",
+      "number": 11,
+      "text": "Gdy wchodzili pod górę do miasta, spotkali dziewczęta wychodzące czerpać wodę i rzekli do nich: Czy jest tu widzący?",
+      "sourceRefs": [
+        "orig.1SA.9.11"
+      ]
+    },
+    {
+      "id": "1SA.9.12",
+      "number": 12,
+      "text": "Odpowiedziały im: Jest; oto przed tobą. Spiesz się teraz, bo dziś przyszedł do miasta, gdyż dziś lud ma ofiarę na wyżynie.",
+      "sourceRefs": [
+        "orig.1SA.9.12"
+      ]
+    },
+    {
+      "id": "1SA.9.13",
+      "number": 13,
+      "text": "Gdy tylko wejdziecie do miasta, znajdziecie go, zanim wejdzie na wyżynę, aby jeść; lud bowiem nie będzie jadł, aż on przyjdzie, bo on błogosławi ofiarę; potem jedzą zaproszeni. Wchodźcie więc teraz, bo dziś go znajdziecie.",
+      "sourceRefs": [
+        "orig.1SA.9.13"
+      ]
+    },
+    {
+      "id": "1SA.9.14",
+      "number": 14,
+      "text": "Weszli do miasta; gdy wchodzili do środka miasta, oto Samuel wychodził naprzeciw nich, aby wejść na wyżynę.",
+      "sourceRefs": [
+        "orig.1SA.9.14"
+      ]
+    },
+    {
+      "id": "1SA.9.15",
+      "number": 15,
+      "text": "A PAN odkrył ucho Samuelowi jeden dzień przed przybyciem Saula, mówiąc:",
+      "sourceRefs": [
+        "orig.1SA.9.15"
+      ]
+    },
+    {
+      "id": "1SA.9.16",
+      "number": 16,
+      "text": "O tej porze jutro poślę do ciebie męża z ziemi Beniamina; namaścisz go na wodza nad moim ludem Izraelem; on wybawi mój lud z ręki Filistynów, bo spojrzałem na mój lud, gdyż jego wołanie doszło do Mnie.",
+      "sourceRefs": [
+        "orig.1SA.9.16"
+      ]
+    },
+    {
+      "id": "1SA.9.17",
+      "number": 17,
+      "text": "Gdy Samuel ujrzał Saula, PAN mu odpowiedział: Oto mąż, o którym ci mówiłem; ten będzie panował nad moim ludem.",
+      "sourceRefs": [
+        "orig.1SA.9.17"
+      ]
+    },
+    {
+      "id": "1SA.9.18",
+      "number": 18,
+      "text": "Saul podszedł do Samuela w bramie i rzekł: Powiedz mi proszę, gdzie jest dom widzącego?",
+      "sourceRefs": [
+        "orig.1SA.9.18"
+      ]
+    },
+    {
+      "id": "1SA.9.19",
+      "number": 19,
+      "text": "Samuel odpowiedział Saulowi: Ja jestem widzący. Wejdź przede mną na wyżynę i jedzcie dziś ze mną; rano cię odprawię i oznajmię ci wszystko, co masz w sercu.",
+      "sourceRefs": [
+        "orig.1SA.9.19"
+      ]
+    },
+    {
+      "id": "1SA.9.20",
+      "number": 20,
+      "text": "A o oślice, które zaginęły ci trzy dni temu, nie przykładaj do nich serca, bo się znalazły. A do kogo należy wszystko, co cenne w Izraelu? Czyż nie do ciebie i całego domu twego ojca?",
+      "sourceRefs": [
+        "orig.1SA.9.20"
+      ]
+    },
+    {
+      "id": "1SA.9.21",
+      "number": 21,
+      "text": "Saul odpowiedział: Czyż nie jestem Beniaminitą, z najmniejszych plemion Izraela, a mój ród najmniejszy ze wszystkich rodów plemienia Beniamina? Dlaczego więc mówisz do mnie takie słowo?",
+      "sourceRefs": [
+        "orig.1SA.9.21"
+      ]
+    },
+    {
+      "id": "1SA.9.22",
+      "number": 22,
+      "text": "Samuel wziął Saula i jego sługę, wprowadził ich do sali i dał im miejsce na czele zaproszonych; było ich około trzydziestu mężów.",
+      "sourceRefs": [
+        "orig.1SA.9.22"
+      ]
+    },
+    {
+      "id": "1SA.9.23",
+      "number": 23,
+      "text": "Samuel rzekł do kucharza: Podaj porcję, którą ci dałem, o której ci powiedziałem: Połóż ją przy sobie.",
+      "sourceRefs": [
+        "orig.1SA.9.23"
+      ]
+    },
+    {
+      "id": "1SA.9.24",
+      "number": 24,
+      "text": "Kucharz podniósł udziec i to, co na nim było, i położył przed Saulem. Samuel rzekł: Oto to, co zostało zachowane; połóż przed sobą i jedz, bo na wyznaczony czas zachowano to dla ciebie, gdy powiedziałem: Zaprosiłem lud. I Saul jadł tego dnia z Samuelem.",
+      "sourceRefs": [
+        "orig.1SA.9.24"
+      ]
+    },
+    {
+      "id": "1SA.9.25",
+      "number": 25,
+      "text": "Zeszli z wyżyny do miasta i rozmawiał z Saulem na dachu.",
+      "sourceRefs": [
+        "orig.1SA.9.25"
+      ]
+    },
+    {
+      "id": "1SA.9.26",
+      "number": 26,
+      "text": "Wstali wcześnie; gdy świt wstawał, Samuel zawołał Saula na dach, mówiąc: Wstań, a odprawię cię. Saul wstał i wyszli obaj, on i Samuel, na zewnątrz.",
+      "sourceRefs": [
+        "orig.1SA.9.26"
+      ]
+    },
+    {
+      "id": "1SA.9.27",
+      "number": 27,
+      "text": "Gdy schodzili na skraj miasta, Samuel rzekł do Saula: Powiedz słudze, aby przeszedł przed nami — i przeszedł; a ty stań teraz, a ogłoszę ci słowo Boże.",
+      "sourceRefs": [
+        "orig.1SA.9.27"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.1SA.9.1",
+      "verseNumber": 1,
+      "text": "וַֽיְהִי־אִ֣ישׁ מבן־ימין וּ֠שְׁמוֹ קִ֣ישׁ בֶּן־אֲבִיאֵ֞ל בֶּן־צְר֧וֹר בֶּן־בְּכוֹרַ֛ת בֶּן־אֲפִ֖יחַ בֶּן־אִ֣ישׁ יְמִינִ֑י גִּבּ֖וֹר חָֽיִל ׃ Lematy: וַֽיְהִי (1961); אִ֣ישׁ (376); מבן (1121); ימין (3225); וּ֠שְׁמוֹ (8034); קִ֣ישׁ (7027); בֶּן (1121); אֲבִיאֵ֞ל (22); בֶּן (1121); צְר֧וֹר (6872); בֶּן (1121); בְּכוֹרַ֛ת (1064); בֶּן (1121); אֲפִ֖יחַ (647); בֶּן (1121); אִ֣ישׁ (376); יְמִינִ֑י (3227); גִּבּ֖וֹר (1368); חָֽיִל (2428)."
+    },
+    {
+      "id": "orig.1SA.9.2",
+      "verseNumber": 2,
+      "text": "וְלוֹ־הָיָ֨ה בֵ֜ן וּשְׁמ֤וֹ שָׁאוּל֙ בָּח֣וּר וָט֔וֹב וְאֵ֥ין אִ֛ישׁ מִבְּנֵ֥י יִשְׂרָאֵ֖ל ט֣וֹב מִמֶּ֑נּוּ מִשִּׁכְמ֣וֹ וָמַ֔עְלָה גָּבֹ֖הַּ מִכָּל־הָעָֽם ׃ Lematy: וְלוֹ (—); הָיָ֨ה (1961); בֵ֜ן (1121); וּשְׁמ֤וֹ (8034); שָׁאוּל֙ (7586); בָּח֣וּר (970); וָט֔וֹב (2896); וְאֵ֥ין (369); אִ֛ישׁ (376); מִבְּנֵ֥י (1121); יִשְׂרָאֵ֖ל (3478); ט֣וֹב (2896); מִמֶּ֑נּוּ (4480); מִשִּׁכְמ֣וֹ (7926); וָמַ֔עְלָה (4605); גָּבֹ֖הַּ (1364); מִכָּל (3605); הָעָֽם (5971)."
+    },
+    {
+      "id": "orig.1SA.9.3",
+      "verseNumber": 3,
+      "text": "וַתֹּאבַ֨דְנָה֙ הָאֲתֹנ֔וֹת לְקִ֖ישׁ אֲבִ֣י שָׁא֑וּל וַיֹּ֨אמֶר קִ֜ישׁ אֶל־שָׁא֣וּל בְּנ֗וֹ קַח־נָ֤א אִתְּךָ֙ אֶת־אַחַ֣ד מֵֽהַנְּעָרִ֔ים וְק֣וּם לֵ֔ךְ בַּקֵּ֖שׁ אֶת־הָאֲתֹנֹֽת ׃ Lematy: וַתֹּאבַ֨דְנָה֙ (6); הָאֲתֹנ֔וֹת (860); לְקִ֖ישׁ (7027); אֲבִ֣י (1); שָׁא֑וּל (7586); וַיֹּ֨אמֶר (559); קִ֜ישׁ (7027); אֶל (413); שָׁא֣וּל (7586); בְּנ֗וֹ (1121); קַח (3947); נָ֤א (4994); אִתְּךָ֙ (854); אֶת (853); אַחַ֣ד (259); מֵֽהַנְּעָרִ֔ים (5288); וְק֣וּם (6965); לֵ֔ךְ (3212); בַּקֵּ֖שׁ (1245); אֶת (853); הָאֲתֹנֹֽת (860)."
+    },
+    {
+      "id": "orig.1SA.9.4",
+      "verseNumber": 4,
+      "text": "וַיַּעֲבֹ֧ר בְּהַר־אֶפְרַ֛יִם וַיַּעֲבֹ֥ר בְּאֶֽרֶץ־שָׁלִ֖שָׁה וְלֹ֣א מָצָ֑אוּ וַיַּעַבְר֤וּ בְאֶֽרֶץ־שַׁעֲלִים֙ וָאַ֔יִן וַיַּעֲבֹ֥ר בְּאֶֽרֶץ־יְמִינִ֖י וְלֹ֥א מָצָֽאוּ ׃ Lematy: וַיַּעֲבֹ֧ר (5674); בְּהַר (2022); אֶפְרַ֛יִם (669); וַיַּעֲבֹ֥ר (5674); בְּאֶֽרֶץ (776); שָׁלִ֖שָׁה (8031); וְלֹ֣א (3808); מָצָ֑אוּ (4672); וַיַּעַבְר֤וּ (5674); בְאֶֽרֶץ (776); שַׁעֲלִים֙ (8171); וָאַ֔יִן (369); וַיַּעֲבֹ֥ר (5674); בְּאֶֽרֶץ (776); יְמִינִ֖י (3227); וְלֹ֥א (3808); מָצָֽאוּ (4672)."
+    },
+    {
+      "id": "orig.1SA.9.5",
+      "verseNumber": 5,
+      "text": "הֵ֗מָּה בָּ֚אוּ בְּאֶ֣רֶץ צ֔וּף וְשָׁא֥וּל אָמַ֛ר לְנַעֲר֥וֹ אֲשֶׁר־עִמּ֖וֹ לְכָ֣ה וְנָשׁ֑וּבָה פֶּן־יֶחְדַּ֥ל אָבִ֛י מִן־הָאֲתֹנ֖וֹת וְדָ֥אַג לָֽנוּ ׃ Lematy: הֵ֗מָּה (1992); בָּ֚אוּ (935); בְּאֶ֣רֶץ (776); צ֔וּף (6689); וְשָׁא֥וּל (7586); אָמַ֛ר (559); לְנַעֲר֥וֹ (5288); אֲשֶׁר (834); עִמּ֖וֹ (5973); לְכָ֣ה (3212); וְנָשׁ֑וּבָה (7725); פֶּן (6435); יֶחְדַּ֥ל (2308); אָבִ֛י (1); מִן (4480); הָאֲתֹנ֖וֹת (860); וְדָ֥אַג (1672); לָֽנוּ (—)."
+    },
+    {
+      "id": "orig.1SA.9.6",
+      "verseNumber": 6,
+      "text": "וַיֹּ֣אמֶר ל֗וֹ הִנֵּה־נָ֤א אִישׁ־אֱלֹהִים֙ בָּעִ֣יר הַזֹּ֔את וְהָאִ֣ישׁ נִכְבָּ֔ד כֹּ֥ל אֲשֶׁר־יְדַבֵּ֖ר בּ֣וֹא יָב֑וֹא עַתָּה֙ נֵ֣לֲכָה שָּׁ֔ם אוּלַי֙ יַגִּ֣יד לָ֔נוּ אֶת־דַּרְכֵּ֖נוּ אֲשֶׁר־הָלַ֥כְנוּ עָלֶֽיהָ ׃ Lematy: וַיֹּ֣אמֶר (559); ל֗וֹ (—); הִנֵּה (2009); נָ֤א (4994); אִישׁ (376); אֱלֹהִים֙ (430); בָּעִ֣יר (5892); הַזֹּ֔את (2063); וְהָאִ֣ישׁ (376); נִכְבָּ֔ד (3513); כֹּ֥ל (3605); אֲשֶׁר (834); יְדַבֵּ֖ר (1696); בּ֣וֹא (935); יָב֑וֹא (935); עַתָּה֙ (6258); נֵ֣לֲכָה (3212); שָּׁ֔ם (8033); אוּלַי֙ (194); יַגִּ֣יד (5046); לָ֔נוּ (—); אֶת (853); דַּרְכֵּ֖נוּ (1870); אֲשֶׁר (834); הָלַ֥כְנוּ (1980); עָלֶֽיהָ (5921)."
+    },
+    {
+      "id": "orig.1SA.9.7",
+      "verseNumber": 7,
+      "text": "וַיֹּ֨אמֶר שָׁא֜וּל לְנַעֲר֗וֹ וְהִנֵּ֣ה נֵלֵךְ֮ וּמַה־נָּבִ֣יא לָאִישׁ֒ כִּ֤י הַלֶּ֨חֶם֙ אָזַ֣ל מִכֵּלֵ֔ינוּ וּתְשׁוּרָ֥ה אֵין־לְהָבִ֖יא לְאִ֣ישׁ הָאֱלֹהִ֑ים מָ֖ה אִתָּֽנוּ ׃ Lematy: וַיֹּ֨אמֶר (559); שָׁא֜וּל (7586); לְנַעֲר֗וֹ (5288); וְהִנֵּ֣ה (2009); נֵלֵךְ֮ (3212); וּמַה (4100); נָּבִ֣יא (935); לָאִישׁ֒ (376); כִּ֤י (3588); הַלֶּ֨חֶם֙ (3899); אָזַ֣ל (235); מִכֵּלֵ֔ינוּ (3627); וּתְשׁוּרָ֥ה (8670); אֵין (369); לְהָבִ֖יא (935); לְאִ֣ישׁ (376); הָאֱלֹהִ֑ים (430); מָ֖ה (4100); אִתָּֽנוּ (854)."
+    },
+    {
+      "id": "orig.1SA.9.8",
+      "verseNumber": 8,
+      "text": "וַיֹּ֤סֶף הַנַּ֨עַר֙ לַעֲנ֣וֹת אֶת־שָׁא֔וּל וַיֹּ֕אמֶר הִנֵּה֙ נִמְצָ֣א בְיָדִ֔י רֶ֖בַע שֶׁ֣קֶל כָּ֑סֶף וְנָֽתַתִּי֙ לְאִ֣ישׁ הָאֱלֹהִ֔ים וְהִגִּ֥יד לָ֖נוּ אֶת־דַּרְכֵּֽנוּ ׃ Lematy: וַיֹּ֤סֶף (3254); הַנַּ֨עַר֙ (5288); לַעֲנ֣וֹת (6030); אֶת (853); שָׁא֔וּל (7586); וַיֹּ֕אמֶר (559); הִנֵּה֙ (2009); נִמְצָ֣א (4672); בְיָדִ֔י (3027); רֶ֖בַע (7253); שֶׁ֣קֶל (8255); כָּ֑סֶף (3701); וְנָֽתַתִּי֙ (5414); לְאִ֣ישׁ (376); הָאֱלֹהִ֔ים (430); וְהִגִּ֥יד (5046); לָ֖נוּ (—); אֶת (853); דַּרְכֵּֽנוּ (1870)."
+    },
+    {
+      "id": "orig.1SA.9.9",
+      "verseNumber": 9,
+      "text": "לְפָנִ֣ים ׀ בְּיִשְׂרָאֵ֗ל כֹּֽה־אָמַ֤ר הָאִישׁ֙ בְּלֶכְתּוֹ֙ לִדְר֣וֹשׁ אֱלֹהִ֔ים לְכ֥וּ וְנֵלְכָ֖ה עַד־הָרֹאֶ֑ה כִּ֤י לַנָּבִיא֙ הַיּ֔וֹם יִקָּרֵ֥א לְפָנִ֖ים הָרֹאֶֽה ׃ Lematy: לְפָנִ֣ים (6440); בְּיִשְׂרָאֵ֗ל (3478); כֹּֽה (3541); אָמַ֤ר (559); הָאִישׁ֙ (376); בְּלֶכְתּוֹ֙ (3212); לִדְר֣וֹשׁ (1875); אֱלֹהִ֔ים (430); לְכ֥וּ (3212); וְנֵלְכָ֖ה (3212); עַד (5704); הָרֹאֶ֑ה (7203); כִּ֤י (3588); לַנָּבִיא֙ (5030); הַיּ֔וֹם (3117); יִקָּרֵ֥א (7121); לְפָנִ֖ים (6440); הָרֹאֶֽה (7203)."
+    },
+    {
+      "id": "orig.1SA.9.10",
+      "verseNumber": 10,
+      "text": "וַיֹּ֨אמֶר שָׁא֧וּל לְנַעֲר֛וֹ ט֥וֹב דְּבָרְךָ֖ לְכָ֣ה ׀ נֵלֵ֑כָה וַיֵּֽלְכוּ֙ אֶל־הָעִ֔יר אֲשֶׁר־שָׁ֖ם אִ֥ישׁ הָאֱלֹהִֽים ׃ Lematy: וַיֹּ֨אמֶר (559); שָׁא֧וּל (7586); לְנַעֲר֛וֹ (5288); ט֥וֹב (2896); דְּבָרְךָ֖ (1697); לְכָ֣ה (3212); נֵלֵ֑כָה (3212); וַיֵּֽלְכוּ֙ (3212); אֶל (413); הָעִ֔יר (5892); אֲשֶׁר (834); שָׁ֖ם (8033); אִ֥ישׁ (376); הָאֱלֹהִֽים (430)."
+    },
+    {
+      "id": "orig.1SA.9.11",
+      "verseNumber": 11,
+      "text": "הֵ֗מָּה עֹלִים֙ בְּמַעֲלֵ֣ה הָעִ֔יר וְהֵ֨מָּה֙ מָצְא֣וּ נְעָר֔וֹת יֹצְא֖וֹת לִשְׁאֹ֣ב מָ֑יִם וַיֹּאמְר֣וּ לָהֶ֔ן הֲיֵ֥שׁ בָּזֶ֖ה הָרֹאֶֽה ׃ Lematy: הֵ֗מָּה (1992); עֹלִים֙ (5927); בְּמַעֲלֵ֣ה (4608); הָעִ֔יר (5892); וְהֵ֨מָּה֙ (1992); מָצְא֣וּ (4672); נְעָר֔וֹת (5291); יֹצְא֖וֹת (3318); לִשְׁאֹ֣ב (7579); מָ֑יִם (4325); וַיֹּאמְר֣וּ (559); לָהֶ֔ן (—); הֲיֵ֥שׁ (3426); בָּזֶ֖ה (2088); הָרֹאֶֽה (7203)."
+    },
+    {
+      "id": "orig.1SA.9.12",
+      "verseNumber": 12,
+      "text": "וַתַּעֲנֶ֧ינָה אוֹתָ֛ם וַתֹּאמַ֥רְנָה יֵּ֖שׁ הִנֵּ֣ה לְפָנֶ֑יךָ מַהֵ֣ר ׀ עַתָּ֗ה כִּ֤י הַיּוֹם֙ בָּ֣א לָעִ֔יר כִּ֣י זֶ֧בַח הַיּ֛וֹם לָעָ֖ם בַּבָּמָֽה ׃ Lematy: וַתַּעֲנֶ֧ינָה (6030); אוֹתָ֛ם (853); וַתֹּאמַ֥רְנָה (559); יֵּ֖שׁ (3426); הִנֵּ֣ה (2009); לְפָנֶ֑יךָ (6440); מַהֵ֣ר (4116); עַתָּ֗ה (6258); כִּ֤י (3588); הַיּוֹם֙ (3117); בָּ֣א (935); לָעִ֔יר (5892); כִּ֣י (3588); זֶ֧בַח (2077); הַיּ֛וֹם (3117); לָעָ֖ם (5971); בַּבָּמָֽה (1116)."
+    },
+    {
+      "id": "orig.1SA.9.13",
+      "verseNumber": 13,
+      "text": "כְּבֹאֲכֶ֣ם הָעִ֣יר כֵּ֣ן תִּמְצְא֣וּן אֹת֡וֹ בְּטֶרֶם֩ יַעֲלֶ֨ה הַבָּמָ֜תָה לֶאֱכֹ֗ל כִּ֠י לֹֽא־יֹאכַ֤ל הָעָם֙ עַד־בֹּא֔וֹ כִּֽי־הוּא֙ יְבָרֵ֣ךְ הַזֶּ֔בַח אַחֲרֵי־כֵ֖ן יֹאכְל֣וּ הַקְּרֻאִ֑ים וְעַתָּ֣ה עֲל֔וּ כִּֽי־אֹת֥וֹ כְהַיּ֖וֹם תִּמְצְא֥וּן אֹתֽוֹ ׃ Lematy: כְּבֹאֲכֶ֣ם (935); הָעִ֣יר (5892); כֵּ֣ן (3651); תִּמְצְא֣וּן (4672); אֹת֡וֹ (853); בְּטֶרֶם֩ (2962); יַעֲלֶ֨ה (5927); הַבָּמָ֜תָה (1116); לֶאֱכֹ֗ל (398); כִּ֠י (3588); לֹֽא (3808); יֹאכַ֤ל (398); הָעָם֙ (5971); עַד (5704); בֹּא֔וֹ (935); כִּֽי (3588); הוּא֙ (1931); יְבָרֵ֣ךְ (1288); הַזֶּ֔בַח (2077); אַחֲרֵי (310); כֵ֖ן (3651); יֹאכְל֣וּ (398); הַקְּרֻאִ֑ים (7121); וְעַתָּ֣ה (6258); עֲל֔וּ (5927); כִּֽי (3588); אֹת֥וֹ (853); כְהַיּ֖וֹם (3117); תִּמְצְא֥וּן (4672); אֹתֽוֹ (853)."
+    },
+    {
+      "id": "orig.1SA.9.14",
+      "verseNumber": 14,
+      "text": "וַֽיַּעֲל֖וּ הָעִ֑יר הֵ֗מָּה בָּאִים֙ בְּת֣וֹךְ הָעִ֔יר וְהִנֵּ֤ה שְׁמוּאֵל֙ יֹצֵ֣א לִקְרָאתָ֔ם לַעֲל֖וֹת הַבָּמָֽה ׃ ס Lematy: וַֽיַּעֲל֖וּ (5927); הָעִ֑יר (5892); הֵ֗מָּה (1992); בָּאִים֙ (935); בְּת֣וֹךְ (8432); הָעִ֔יר (5892); וְהִנֵּ֤ה (2009); שְׁמוּאֵל֙ (8050); יֹצֵ֣א (3318); לִקְרָאתָ֔ם (7122); לַעֲל֖וֹת (5927); הַבָּמָֽה (1116)."
+    },
+    {
+      "id": "orig.1SA.9.15",
+      "verseNumber": 15,
+      "text": "וַֽיהוָ֔ה גָּלָ֖ה אֶת־אֹ֣זֶן שְׁמוּאֵ֑ל י֣וֹם אֶחָ֔ד לִפְנֵ֥י בֽוֹא־שָׁא֖וּל לֵאמֹֽר ׃ Lematy: וַֽיהוָ֔ה (3068); גָּלָ֖ה (1540); אֶת (853); אֹ֣זֶן (241); שְׁמוּאֵ֑ל (8050); י֣וֹם (3117); אֶחָ֔ד (259); לִפְנֵ֥י (6440); בֽוֹא (935); שָׁא֖וּל (7586); לֵאמֹֽר (559)."
+    },
+    {
+      "id": "orig.1SA.9.16",
+      "verseNumber": 16,
+      "text": "כָּעֵ֣ת ׀ מָחָ֡ר אֶשְׁלַח֩ אֵלֶ֨יךָ אִ֜ישׁ מֵאֶ֣רֶץ בִּנְיָמִ֗ן וּמְשַׁחְתּ֤וֹ לְנָגִיד֙ עַל־עַמִּ֣י יִשְׂרָאֵ֔ל וְהוֹשִׁ֥יעַ אֶת־עַמִּ֖י מִיַּ֣ד פְּלִשְׁתִּ֑ים כִּ֤י רָאִ֨יתִי֙ אֶת־עַמִּ֔י כִּ֛י בָּ֥אָה צַעֲקָת֖וֹ אֵלָֽי ׃ Lematy: כָּעֵ֣ת (6256); מָחָ֡ר (4279); אֶשְׁלַח֩ (7971); אֵלֶ֨יךָ (413); אִ֜ישׁ (376); מֵאֶ֣רֶץ (776); בִּנְיָמִ֗ן (1144); וּמְשַׁחְתּ֤וֹ (4886); לְנָגִיד֙ (5057); עַל (5921); עַמִּ֣י (5971); יִשְׂרָאֵ֔ל (3478); וְהוֹשִׁ֥יעַ (3467); אֶת (853); עַמִּ֖י (5971); מִיַּ֣ד (3027); פְּלִשְׁתִּ֑ים (6430); כִּ֤י (3588); רָאִ֨יתִי֙ (7200); אֶת (853); עַמִּ֔י (5971); כִּ֛י (3588); בָּ֥אָה (935); צַעֲקָת֖וֹ (6818); אֵלָֽי (413)."
+    },
+    {
+      "id": "orig.1SA.9.17",
+      "verseNumber": 17,
+      "text": "וּשְׁמוּאֵ֖ל רָאָ֣ה אֶת־שָׁא֑וּל וַיהוָ֣ה עָנָ֔הוּ הִנֵּ֤ה הָאִישׁ֙ אֲשֶׁ֣ר אָמַ֣רְתִּי אֵלֶ֔יךָ זֶ֖ה יַעְצֹ֥ר בְּעַמִּֽי ׃ Lematy: וּשְׁמוּאֵ֖ל (8050); רָאָ֣ה (7200); אֶת (853); שָׁא֑וּל (7586); וַיהוָ֣ה (3068); עָנָ֔הוּ (6030); הִנֵּ֤ה (2009); הָאִישׁ֙ (376); אֲשֶׁ֣ר (834); אָמַ֣רְתִּי (559); אֵלֶ֔יךָ (413); זֶ֖ה (2088); יַעְצֹ֥ר (6113); בְּעַמִּֽי (5971)."
+    },
+    {
+      "id": "orig.1SA.9.18",
+      "verseNumber": 18,
+      "text": "וַיִּגַּ֥שׁ שָׁא֛וּל אֶת־שְׁמוּאֵ֖ל בְּת֣וֹךְ הַשָּׁ֑עַר וַיֹּ֨אמֶר֙ הַגִּֽידָה־נָּ֣א לִ֔י אֵי־זֶ֖ה בֵּ֥ית הָרֹאֶֽה ׃ Lematy: וַיִּגַּ֥שׁ (5066); שָׁא֛וּל (7586); אֶת (853); שְׁמוּאֵ֖ל (8050); בְּת֣וֹךְ (8432); הַשָּׁ֑עַר (8179); וַיֹּ֨אמֶר֙ (559); הַגִּֽידָה (5046); נָּ֣א (4994); לִ֔י (—); אֵי (335); זֶ֖ה (2088); בֵּ֥ית (1004); הָרֹאֶֽה (7203)."
+    },
+    {
+      "id": "orig.1SA.9.19",
+      "verseNumber": 19,
+      "text": "וַיַּ֨עַן שְׁמוּאֵ֜ל אֶת־שָׁא֗וּל וַיֹּ֨אמֶר֙ אָנֹכִ֣י הָרֹאֶ֔ה עֲלֵ֤ה לְפָנַי֙ הַבָּמָ֔ה וַאֲכַלְתֶּ֥ם עִמִּ֖י הַיּ֑וֹם וְשִׁלַּחְתִּ֣יךָ בַבֹּ֔קֶר וְכֹ֛ל אֲשֶׁ֥ר בִּֽלְבָבְךָ֖ אַגִּ֥יד לָֽךְ ׃ Lematy: וַיַּ֨עַן (6030); שְׁמוּאֵ֜ל (8050); אֶת (853); שָׁא֗וּל (7586); וַיֹּ֨אמֶר֙ (559); אָנֹכִ֣י (595); הָרֹאֶ֔ה (7203); עֲלֵ֤ה (5927); לְפָנַי֙ (6440); הַבָּמָ֔ה (1116); וַאֲכַלְתֶּ֥ם (398); עִמִּ֖י (5973); הַיּ֑וֹם (3117); וְשִׁלַּחְתִּ֣יךָ (7971); בַבֹּ֔קֶר (1242); וְכֹ֛ל (3605); אֲשֶׁ֥ר (834); בִּֽלְבָבְךָ֖ (3824); אַגִּ֥יד (5046); לָֽךְ (—)."
+    },
+    {
+      "id": "orig.1SA.9.20",
+      "verseNumber": 20,
+      "text": "וְלָאֲתֹנ֞וֹת הָאֹבְד֣וֹת לְךָ֗ הַיּוֹם֙ שְׁלֹ֣שֶׁת הַיָּמִ֔ים אַל־תָּ֧שֶׂם אֶֽת־לִבְּךָ֛ לָהֶ֖ם כִּ֣י נִמְצָ֑אוּ וּלְמִי֙ כָּל־חֶמְדַּ֣ת יִשְׂרָאֵ֔ל הֲל֣וֹא לְךָ֔ וּלְכֹ֖ל בֵּ֥ית אָבִֽיךָ ׃ ס Lematy: וְלָאֲתֹנ֞וֹת (860); הָאֹבְד֣וֹת (6); לְךָ֗ (—); הַיּוֹם֙ (3117); שְׁלֹ֣שֶׁת (7969); הַיָּמִ֔ים (3117); אַל (408); תָּ֧שֶׂם (7760); אֶֽת (853); לִבְּךָ֛ (3820); לָהֶ֖ם (—); כִּ֣י (3588); נִמְצָ֑אוּ (4672); וּלְמִי֙ (4310); כָּל (3605); חֶמְדַּ֣ת (2532); יִשְׂרָאֵ֔ל (3478); הֲל֣וֹא (3808); לְךָ֔ (—); וּלְכֹ֖ל (3605); בֵּ֥ית (1004); אָבִֽיךָ (1)."
+    },
+    {
+      "id": "orig.1SA.9.21",
+      "verseNumber": 21,
+      "text": "וַיַּ֨עַן שָׁא֜וּל וַיֹּ֗אמֶר הֲל֨וֹא בֶן־יְמִינִ֤י אָ֨נֹכִי֙ מִקַּטַנֵּי֙ שִׁבְטֵ֣י יִשְׂרָאֵ֔ל וּמִשְׁפַּחְתִּי֙ הַצְּעִרָ֔ה מִכָּֽל־מִשְׁפְּח֖וֹת שִׁבְטֵ֣י בִנְיָמִ֑ן וְלָ֨מָּה֙ דִּבַּ֣רְתָּ אֵלַ֔י כַּדָּבָ֖ר הַזֶּֽה ׃ ס Lematy: וַיַּ֨עַן (6030); שָׁא֜וּל (7586); וַיֹּ֗אמֶר (559); הֲל֨וֹא (3808); בֶן (1145); יְמִינִ֤י (1145); אָ֨נֹכִי֙ (595); מִקַּטַנֵּי֙ (6996); שִׁבְטֵ֣י (7626); יִשְׂרָאֵ֔ל (3478); וּמִשְׁפַּחְתִּי֙ (4940); הַצְּעִרָ֔ה (6810); מִכָּֽל (3605); מִשְׁפְּח֖וֹת (4940); שִׁבְטֵ֣י (7626); בִנְיָמִ֑ן (1144); וְלָ֨מָּה֙ (4100); דִּבַּ֣רְתָּ (1696); אֵלַ֔י (413); כַּדָּבָ֖ר (1697); הַזֶּֽה (2088)."
+    },
+    {
+      "id": "orig.1SA.9.22",
+      "verseNumber": 22,
+      "text": "וַיִּקַּ֤ח שְׁמוּאֵל֙ אֶת־שָׁא֣וּל וְאֶֽת־נַעֲר֔וֹ וַיְבִיאֵ֖ם לִשְׁכָּ֑תָה וַיִּתֵּ֨ן לָהֶ֤ם מָקוֹם֙ בְּרֹ֣אשׁ הַקְּרוּאִ֔ים וְהֵ֖מָּה כִּשְׁלֹשִׁ֥ים אִֽישׁ ׃ Lematy: וַיִּקַּ֤ח (3947); שְׁמוּאֵל֙ (8050); אֶת (853); שָׁא֣וּל (7586); וְאֶֽת (853); נַעֲר֔וֹ (5288); וַיְבִיאֵ֖ם (935); לִשְׁכָּ֑תָה (3957); וַיִּתֵּ֨ן (5414); לָהֶ֤ם (—); מָקוֹם֙ (4725); בְּרֹ֣אשׁ (7218); הַקְּרוּאִ֔ים (7121); וְהֵ֖מָּה (1992); כִּשְׁלֹשִׁ֥ים (7970); אִֽישׁ (376)."
+    },
+    {
+      "id": "orig.1SA.9.23",
+      "verseNumber": 23,
+      "text": "וַיֹּ֤אמֶר שְׁמוּאֵל֙ לַטַּבָּ֔ח תְּנָה֙ אֶת־הַמָּנָ֔ה אֲשֶׁ֥ר נָתַ֖תִּי לָ֑ךְ אֲשֶׁר֙ אָמַ֣רְתִּי אֵלֶ֔יךָ שִׂ֥ים אֹתָ֖הּ עִמָּֽךְ ׃ Lematy: וַיֹּ֤אמֶר (559); שְׁמוּאֵל֙ (8050); לַטַּבָּ֔ח (2876); תְּנָה֙ (5414); אֶת (853); הַמָּנָ֔ה (4490); אֲשֶׁ֥ר (834); נָתַ֖תִּי (5414); לָ֑ךְ (—); אֲשֶׁר֙ (834); אָמַ֣רְתִּי (559); אֵלֶ֔יךָ (413); שִׂ֥ים (7760); אֹתָ֖הּ (853); עִמָּֽךְ (5973)."
+    },
+    {
+      "id": "orig.1SA.9.24",
+      "verseNumber": 24,
+      "text": "וַיָּ֣רֶם הַ֠טַּבָּח אֶת־הַשּׁ֨וֹק וְהֶעָלֶ֜יהָ וַיָּ֣שֶׂם ׀ לִפְנֵ֣י שָׁא֗וּל וַיֹּ֨אמֶר֙ הִנֵּ֤ה הַנִּשְׁאָר֙ שִׂים־לְפָנֶ֣יךָ אֱכֹ֔ל כִּ֧י לַמּוֹעֵ֛ד שָֽׁמוּר־לְךָ֥ לֵאמֹ֖ר הָעָ֣ם ׀ קָרָ֑אתִי וַיֹּ֧אכַל שָׁא֛וּל עִם־שְׁמוּאֵ֖ל בַּיּ֥וֹם הַהֽוּא ׃ Lematy: וַיָּ֣רֶם (7311); הַ֠טַּבָּח (2876); אֶת (853); הַשּׁ֨וֹק (7785); וְהֶעָלֶ֜יהָ (5921); וַיָּ֣שֶׂם (7760); לִפְנֵ֣י (6440); שָׁא֗וּל (7586); וַיֹּ֨אמֶר֙ (559); הִנֵּ֤ה (2009); הַנִּשְׁאָר֙ (7604); שִׂים (7760); לְפָנֶ֣יךָ (6440); אֱכֹ֔ל (398); כִּ֧י (3588); לַמּוֹעֵ֛ד (4150); שָֽׁמוּר (8104); לְךָ֥ (—); לֵאמֹ֖ר (559); הָעָ֣ם (5971); קָרָ֑אתִי (7121); וַיֹּ֧אכַל (398); שָׁא֛וּל (7586); עִם (5973); שְׁמוּאֵ֖ל (8050); בַּיּ֥וֹם (3117); הַהֽוּא (1931)."
+    },
+    {
+      "id": "orig.1SA.9.25",
+      "verseNumber": 25,
+      "text": "וַיֵּרְד֥וּ מֵהַבָּמָ֖ה הָעִ֑יר וַיְדַבֵּ֥ר עִם־שָׁא֖וּל עַל־הַגָּֽג ׃ Lematy: וַיֵּרְד֥וּ (3381); מֵהַבָּמָ֖ה (1116); הָעִ֑יר (5892); וַיְדַבֵּ֥ר (1696); עִם (5973); שָׁא֖וּל (7586); עַל (5921); הַגָּֽג (1406)."
+    },
+    {
+      "id": "orig.1SA.9.26",
+      "verseNumber": 26,
+      "text": "וַיַּשְׁכִּ֗מוּ וַיְהִ֞י כַּעֲל֤וֹת הַשַּׁ֨חַר֙ וַיִּקְרָ֨א שְׁמוּאֵ֤ל אֶל־שָׁאוּל֙ הגג לֵאמֹ֔ר ק֖וּמָה וַאֲשַׁלְּחֶ֑ךָּ וַיָּ֣קָם שָׁא֗וּל וַיֵּצְא֧וּ שְׁנֵיהֶ֛ם ה֥וּא וּשְׁמוּאֵ֖ל הַחֽוּצָה ׃ Lematy: וַיַּשְׁכִּ֗מוּ (7925); וַיְהִ֞י (1961); כַּעֲל֤וֹת (5927); הַשַּׁ֨חַר֙ (7837); וַיִּקְרָ֨א (7121); שְׁמוּאֵ֤ל (8050); אֶל (413); שָׁאוּל֙ (7586); הגג (1406); לֵאמֹ֔ר (559); ק֖וּמָה (6965); וַאֲשַׁלְּחֶ֑ךָּ (7971); וַיָּ֣קָם (6965); שָׁא֗וּל (7586); וַיֵּצְא֧וּ (3318); שְׁנֵיהֶ֛ם (8147); ה֥וּא (1931); וּשְׁמוּאֵ֖ל (8050); הַחֽוּצָה (2351)."
+    },
+    {
+      "id": "orig.1SA.9.27",
+      "verseNumber": 27,
+      "text": "הֵ֗מָּה יֽוֹרְדִים֙ בִּקְצֵ֣ה הָעִ֔יר וּשְׁמוּאֵ֞ל אָמַ֣ר אֶל־שָׁא֗וּל אֱמֹ֥ר לַנַּ֛עַר וְיַעֲבֹ֥ר לְפָנֵ֖ינוּ וַֽיַּעֲבֹ֑ר וְאַתָּה֙ עֲמֹ֣ד כַּיּ֔וֹם וְאַשְׁמִיעֲךָ֖ אֶת־דְּבַ֥ר אֱלֹהִֽים ׃ פ Lematy: הֵ֗מָּה (1992); יֽוֹרְדִים֙ (3381); בִּקְצֵ֣ה (7097); הָעִ֔יר (5892); וּשְׁמוּאֵ֞ל (8050); אָמַ֣ר (559); אֶל (413); שָׁא֗וּל (7586); אֱמֹ֥ר (559); לַנַּ֛עַר (5288); וְיַעֲבֹ֥ר (5674); לְפָנֵ֖ינוּ (6440); וַֽיַּעֲבֹ֑ר (5674); וְאַתָּה֙ (859); עֲמֹ֣ד (5975); כַּיּ֔וֹם (3117); וְאַשְׁמִיעֲךָ֖ (8085); אֶת (853); דְּבַ֥ר (1697); אֱלֹהִֽים (430)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.1SA.9",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: Kisz z Beniamina i jego syn Saul, wyższy od całego ludu od ramion w górę → zaginione oślice i bezowocne poszukiwania przez góry Efraima, ziemię Szalisza, Szaalim i Jemini → ziemia Zuf i rada sługi: mąż Boży w mieście → czwarta część sykla srebra → wyjaśnienie o widzącym → dziewczęta przy wodzie i ofiara na wyżynie → Samuel wychodzi naprzeciw → PAN odkrywa ucho Samuelowi dzień wcześniej: namaścić męża z Beniamina na wodza → spotkanie przy bramie, oślice odnalezione, wszystko, co cenne w Izraelu → pokorna odpowiedź Saula → miejsce na czele zaproszonych, zachowana porcja → rozmowa na dachu, poranek i słowo Boże na skraju miasta.\n- גִּבּוֹר חָיִל (werset pierwszy) oddano „człowiek dzielny” — karta decyzji.\n- בָּחוּר וָטוֹב (werset drugi) oddano „młodzieńca urodziwego”; מִשִּׁכְמוֹ וָמַעְלָה גָּבֹהַּ מִכָּל־הָעָם „Od ramion w górę był wyższy od całego ludu”.\n- נַעַר (wersety trzeci i następne) oddano „sługa” — karta decyzji; w wersecie trzecim אַחַד מֵהַנְּעָרִים „jednego ze sług”.\n- Zmiana liczby w wersecie czwartym (וַיַּעֲבֹר / וַיַּעַבְרוּ) zachowana: „Przeszedł… przeszli… przeszedł”.\n- פֶּן־יֶחְדַּל אָבִי מִן־הָאֲתֹנוֹת (werset piąty) oddano „aby mój ojciec nie przestał [troszczyć się] o oślice” — uzupełnienie w nawiasie kwadratowym oznaczone jako dopowiedzenie składniowe.\n- אִישׁ־אֱלֹהִים (werset szósty) oddano „mąż Boży”; נִכְבָּד „szanowany”; בּוֹא יָבוֹא „z pewnością się spełnia” (konstrukcja bezokolicznika absolutnego).\n- כֵּלֵינוּ (werset siódmy) oddano „naszych torbach” — karta decyzji; תְּשׁוּרָה „dar” — karta decyzji.\n- רֶבַע שֶׁקֶל כָּסֶף (werset ósmy) oddano „czwarta część sykla srebra” — liczba słownie.\n- הָרֹאֶה (werset dziewiąty i następne) oddano „widzący” — karta decyzji; לִדְרוֹשׁ אֱלֹהִים „pytać Boga”.\n- בְּמַעֲלֵה הָעִיר (werset jedenasty) oddano „pod górę do miasta” (podejście do miasta).\n- זֶבַח (wersety dwunasty i trzynasty) oddano „ofiara”; בַּבָּמָה „na wyżynie” — karta decyzji o בָּמָה.\n- גָּלָה אֶת־אֹזֶן שְׁמוּאֵל (werset piętnasty) oddano dosłownie „odkrył ucho Samuelowi”.\n- וּמְשַׁחְתּוֹ לְנָגִיד (werset szesnasty) oddano „namaścisz go na wodza” — karta decyzji o נָגִיד; כִּי רָאִיתִי אֶת־עַמִּי „bo spojrzałem na mój lud”.\n- זֶה יַעְצֹר בְּעַמִּי (werset siedemnasty) oddano „ten będzie panował nad moim ludem” — karta decyzji.\n- בְּתוֹךְ הַשָּׁעַר (werset osiemnasty) oddano „w bramie” (dosłownie: pośród bramy).\n- אַל־תָּשֶׂם אֶת־לִבְּךָ לָהֶם (werset dwudziesty) oddano „nie przykładaj do nich serca”; כָּל־חֶמְדַּת יִשְׂרָאֵל „wszystko, co cenne w Izraelu” — karta decyzji; שְׁלֹשֶׁת הַיָּמִים „trzy dni temu” — liczba słownie.\n- מִקַּטַנֵּי שִׁבְטֵי יִשְׂרָאֵל (werset dwudziesty pierwszy) oddano „z najmniejszych plemion Izraela”; מִשְׁפַּחְתִּי הַצְּעִרָה „mój ród najmniejszy” — karta decyzji o מִשְׁפָּחָה.\n- לִשְׁכָּתָה (werset dwudziesty drugi) oddano „do sali” — karta decyzji; כִּשְׁלֹשִׁים אִישׁ „około trzydziestu mężów” — liczba słownie.\n- הַשּׁוֹק וְהֶעָלֶיהָ (werset dwudziesty czwarty) oddano „udziec i to, co na nim było” — karta decyzji; לַמּוֹעֵד שָׁמוּר־לְךָ „na wyznaczony czas zachowano to dla ciebie”.\n- W wersecie dwudziestym piątym podmiot „rozmawiał” domyślny z kontekstu (Samuel); Przekład nie dopisuje imienia.\n- כַּעֲלוֹת הַשַּׁחַר (werset dwudziesty szósty) oddano „gdy świt wstawał”; ketiw/qere הגג / הַגָּגָה — karta decyzji.\n- עֲמֹד כַּיּוֹם (werset dwudziesty siódmy) oddano „stań teraz” — karta decyzji.\n- אַשְׁרֵי nie występuje w tym rozdziale; חֶסֶד nie występuje w tym rozdziale.\n\n---\n\nKarty decyzji\n\n1. Ketiw/qere מבן־ימין / מִבִּנְיָמִין (werset pierwszy). A) za qere: „z Beniamina” (rekomenduję) czy B) za ketiw: „z syna Jaminiego”? Status: YELLOW.\n2. גִּבּוֹר חָיִל (werset pierwszy). A) „człowiek dzielny” (rekomenduję) czy B) „człowiek potężny” czy C) „człowiek zamożny”? Status: YELLOW.\n3. נַעַר (werset trzeci i następne). A) „sługa” (rekomenduję) czy B) „młodzieniec” czy C) „chłopiec”? Status: YELLOW.\n4. תְּשׁוּרָה (werset siódmy). A) „dar” (rekomenduję) czy B) „podarunek” czy C) „zapłata”? Status: YELLOW.\n5. כֵּלִים (werset siódmy). A) „torby” (rekomenduję) czy B) „naczynia” czy C) „rzeczy”? Status: YELLOW.\n6. הָרֹאֶה (werset dziewiąty i następne). A) „widzący” (rekomenduję) czy B) „jasnowidz” czy C) transliteracja „roe”? Status: YELLOW.\n7. בָּמָה (werset dwunasty i następne). A) „wyżyna” (rekomenduję) czy B) „miejsce wyżynne” czy C) transliteracja „bama”? Status: YELLOW.\n8. נָגִיד (werset szesnasty). A) „wódz” (rekomenduję) czy B) „książę” czy C) „przywódca”? Status: YELLOW.\n9. יַעְצֹר בְּעַמִּי (werset siedemnasty). A) „będzie panował nad moim ludem” (rekomenduję) czy B) „będzie powstrzymywał mój lud” czy C) „będzie rządził moim ludem”? Status: YELLOW.\n10. חֶמְדַּת יִשְׂרָאֵל (werset dwudziesty). A) „wszystko, co cenne w Izraelu” (rekomenduję) czy B) „całe pragnienie Izraela” czy C) „wszystko, czego pragnie Izrael”? Status: YELLOW.\n11. מִשְׁפָּחָה (werset dwudziesty pierwszy). A) „ród” (rekomenduję) czy B) „rodzina” czy C) „klan”? Status: YELLOW.\n12. לִשְׁכָּה (werset dwudziesty drugi). A) „sala” (rekomenduję) czy B) „komnata” czy C) „izba”? Status: YELLOW.\n13. הֶעָלֶיהָ (werset dwudziesty czwarty). A) „to, co na nim było” (rekomenduję) czy B) „tłuszcz na nim” czy C) „to, co było nad nim”? Status: YELLOW.\n14. Ketiw/qere הגג / הַגָּגָה (werset dwudziesty szósty). A) za qere: „na dach” (rekomenduję) czy B) za ketiw: „dach”? Status: YELLOW.\n15. כַּיּוֹם (werset dwudziesty siódmy). A) „teraz” (rekomenduję) czy B) „w tej chwili” czy C) „jak dziś”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapisy ketiw/qere w wersetach pierwszym i dwudziestym szóstym odnotowane w warstwach Oryginału i Głębi oraz na kartach decyzji.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy 1Sam.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 27; wersety Przekładu: 27; wersety Oryginału: 27; wystąpienia חֶסֶד: 0; wystąpienia אַשְׁרֵי: 0; ketiw/qere w wersetach pierwszym i dwudziestym szóstym sprawdzone w drugim porównaniu ze źródłem.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.1SA.9",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nSaul wyruszył szukać oślic, a znalazł powołanie. PAN przygotował Samuela dzień wcześniej i prowadził drogę przez pozornie zwyczajne spotkania: sługę, dziewczęta przy wodzie, ucztę na wyżynie.\n\nPytania: Czy dostrzegam Boże prowadzenie w zwyczajnej drodze? Czy słucham rady tych, którzy idą obok mnie?\n\nGest na dziś: podziękuj Bogu za jedną „zwyczajną” drogę, która okazała się Jego prowadzeniem.\n\nModlitwa: PANIE, prowadź mnie także wtedy, gdy szukam czegoś innego, i ucz mnie słuchać Twojego słowa. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
