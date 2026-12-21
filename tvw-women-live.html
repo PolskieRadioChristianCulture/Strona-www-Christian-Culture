@@ -188,6 +188,16 @@
         // (czas odtwarzania rośnie). Bez postępu: 10 s → wznów, 18 s → następny film,
         // 30 s → przeładuj playlistę w innym miejscu, 60 s → przeładuj stronę. Działa też w stanach
         // „nie rozpoczęto”, „buforowanie” i „wskazany”, w których dawny strażnik nic nie robił.
+        // Optymalizacja GA4 2026-12-21: limit przeładowań strażnika w sesji,
+        // żeby pętla odtwarzacza nie zawyżała wyświetleń (26,1/użytkownika).
+        function tvwReload() {
+            try {
+                var n = parseInt(sessionStorage.getItem('tvw_reloads') || '0', 10);
+                if (n >= 3) return;
+                sessionStorage.setItem('tvw_reloads', String(n + 1));
+            } catch (e) {}
+            location.reload();
+        }
         const tvwBoot = Date.now();
         let tvwLastT = -1, tvwLastProgress = Date.now(), tvwStrikes = 0;
         // @007 2026-11-17: w /tvw (OBS) biblioteka YouTube bywa gotowa, zanim zostanie wywołane
@@ -201,7 +211,7 @@
         setInterval(() => {
             tvwEnsurePlayer();
             if (!player || typeof player.getPlayerState !== 'function') {
-                if (Date.now() - tvwBoot > 45000) location.reload(); // API YouTube nie wstało
+                if (Date.now() - tvwBoot > 45000) tvwReload(); // API YouTube nie wstało
                 return;
             }
             try {
@@ -216,7 +226,7 @@
                 if (st === YT.PlayerState.PAUSED) player.playVideo();
                 else if (st === YT.PlayerState.ENDED && player.nextVideo) player.nextVideo();
                 const idle = Date.now() - tvwLastProgress;
-                if (idle > 60000) { location.reload(); return; }
+                if (idle > 60000) { tvwReload(); return; }
                 if (idle > 30000 && tvwStrikes < 3) {
                     tvwStrikes = 3;
                     const n = ((player.getPlaylist && player.getPlaylist()) || []).length || 50;
