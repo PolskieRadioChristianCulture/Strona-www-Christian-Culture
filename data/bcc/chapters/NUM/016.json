@@ -1,0 +1,533 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "NUM",
+  "slug": "liczb",
+  "bookName": "Czwarta Księga Mojżeszowa",
+  "shortRef": "Lb 16",
+  "chapter": 16,
+  "chapterTitle": "Czwarta Księga Mojżeszowa — Rozdział 16",
+  "expectedVerseCount": 35,
+  "edition": "bcc-pl",
+  "revision": "0.12.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-NUM4-23"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/4-mojzeszowa/16/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Bunt Koracha, Datana i Abirama",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Odpowiedź Mojżesza i próba kadzielnic",
+      "startVerse": 5,
+      "endVerse": 11
+    },
+    {
+      "title": "Odmowa Datana i Abirama",
+      "startVerse": 12,
+      "endVerse": 15
+    },
+    {
+      "title": "Kadzielnice przed Namiotem Spotkania",
+      "startVerse": 16,
+      "endVerse": 19
+    },
+    {
+      "title": "Wstawiennictwo Mojżesza i Aarona",
+      "startVerse": 20,
+      "endVerse": 27
+    },
+    {
+      "title": "Ziemia otwiera usta",
+      "startVerse": 28,
+      "endVerse": 35
+    }
+  ],
+  "verses": [
+    {
+      "id": "NUM.16.1",
+      "number": 1,
+      "text": "Korach, syn Jicchara, syna Kehata, syna Lewiego, wziął ze sobą Datana i Abirama, synów Eliaba, oraz Ona, syna Peleta, synów Rubena.",
+      "sourceRefs": [
+        "orig.NUM.16.1"
+      ]
+    },
+    {
+      "id": "NUM.16.2",
+      "number": 2,
+      "text": "Stanęli przed Mojżeszem, wraz z dwustu pięćdziesięcioma mężami spośród synów Izraela, książętami społeczności, powołanymi na zgromadzenie, mężami sławnymi.",
+      "sourceRefs": [
+        "orig.NUM.16.2"
+      ]
+    },
+    {
+      "id": "NUM.16.3",
+      "number": 3,
+      "text": "Zebrali się przeciw Mojżeszowi i przeciw Aaronowi i powiedzieli do nich: „Dość wam! Cała społeczność, wszyscy są święci, a PAN jest pośród nich. Dlaczego więc wynosicie się ponad zgromadzenie PANA?”.",
+      "sourceRefs": [
+        "orig.NUM.16.3"
+      ]
+    },
+    {
+      "id": "NUM.16.4",
+      "number": 4,
+      "text": "Mojżesz usłyszał to i upadł na twarz.",
+      "sourceRefs": [
+        "orig.NUM.16.4"
+      ]
+    },
+    {
+      "id": "NUM.16.5",
+      "number": 5,
+      "text": "Przemówił do Koracha i do całej jego społeczności, mówiąc: „Rano PAN oznajmi, kto jest Jego i kto jest święty, i przybliży go do Siebie; tego, którego wybierze, przybliży do Siebie.",
+      "sourceRefs": [
+        "orig.NUM.16.5"
+      ]
+    },
+    {
+      "id": "NUM.16.6",
+      "number": 6,
+      "text": "Uczyńcie tak: weźcie sobie kadzielnice, Korachu i cała twoja społeczność,",
+      "sourceRefs": [
+        "orig.NUM.16.6"
+      ]
+    },
+    {
+      "id": "NUM.16.7",
+      "number": 7,
+      "text": "włóżcie w nie ogień i połóżcie na nich kadzidło przed PANEM jutro; a mąż, którego PAN wybierze, on jest święty. Dość wam, synowie Lewiego!”.",
+      "sourceRefs": [
+        "orig.NUM.16.7"
+      ]
+    },
+    {
+      "id": "NUM.16.8",
+      "number": 8,
+      "text": "Mojżesz powiedział do Koracha: „Słuchajcie, proszę, synowie Lewiego:",
+      "sourceRefs": [
+        "orig.NUM.16.8"
+      ]
+    },
+    {
+      "id": "NUM.16.9",
+      "number": 9,
+      "text": "czy mało wam, że Bóg Izraela oddzielił was od społeczności Izraela, aby przybliżyć was do Siebie, abyście pełnili służbę przybytku PANA i stali przed społecznością, aby jej służyć?",
+      "sourceRefs": [
+        "orig.NUM.16.9"
+      ]
+    },
+    {
+      "id": "NUM.16.10",
+      "number": 10,
+      "text": "Przybliżył ciebie i wszystkich twoich braci, synów Lewiego, wraz z tobą, a wy domagacie się także kapłaństwa!",
+      "sourceRefs": [
+        "orig.NUM.16.10"
+      ]
+    },
+    {
+      "id": "NUM.16.11",
+      "number": 11,
+      "text": "Dlatego ty i cała twoja społeczność jesteście zgromadzeni przeciw PANU; a Aaron, kim on jest, że szemrzecie przeciw niemu?”.",
+      "sourceRefs": [
+        "orig.NUM.16.11"
+      ]
+    },
+    {
+      "id": "NUM.16.12",
+      "number": 12,
+      "text": "Mojżesz posłał, aby wezwać Datana i Abirama, synów Eliaba, lecz oni powiedzieli: „Nie pójdziemy!",
+      "sourceRefs": [
+        "orig.NUM.16.12"
+      ]
+    },
+    {
+      "id": "NUM.16.13",
+      "number": 13,
+      "text": "Czy mało, że wyprowadziłeś nas z ziemi opływającej mlekiem i miodem, aby nas uśmiercić na pustyni, że jeszcze chcesz panować nad nami jako władca?",
+      "sourceRefs": [
+        "orig.NUM.16.13"
+      ]
+    },
+    {
+      "id": "NUM.16.14",
+      "number": 14,
+      "text": "Nie wprowadziłeś nas także do ziemi opływającej mlekiem i miodem ani nie dałeś nam dziedzictwa pola i winnicy. Czy chcesz wyłupić oczy tym mężom? Nie pójdziemy!”.",
+      "sourceRefs": [
+        "orig.NUM.16.14"
+      ]
+    },
+    {
+      "id": "NUM.16.15",
+      "number": 15,
+      "text": "Mojżesz bardzo się rozgniewał i powiedział do PANA: „Nie zwracaj uwagi na ich dar ofiarny. Nie wziąłem od nich ani jednego osła i żadnemu z nich nie wyrządziłem krzywdy”.",
+      "sourceRefs": [
+        "orig.NUM.16.15"
+      ]
+    },
+    {
+      "id": "NUM.16.16",
+      "number": 16,
+      "text": "Mojżesz powiedział do Koracha: „Ty i cała twoja społeczność bądźcie jutro przed PANEM, ty i oni, i Aaron.",
+      "sourceRefs": [
+        "orig.NUM.16.16"
+      ]
+    },
+    {
+      "id": "NUM.16.17",
+      "number": 17,
+      "text": "Każdy niech weźmie swoją kadzielnicę, włóżcie na nie kadzidło i przynieście przed PANA każdy swoją kadzielnicę, dwieście pięćdziesiąt kadzielnic; także ty i Aaron, każdy swoją kadzielnicę”.",
+      "sourceRefs": [
+        "orig.NUM.16.17"
+      ]
+    },
+    {
+      "id": "NUM.16.18",
+      "number": 18,
+      "text": "Wzięli więc każdy swoją kadzielnicę, włożyli na nie ogień, położyli na nich kadzidło i stanęli u wejścia do Namiotu Spotkania, także Mojżesz i Aaron.",
+      "sourceRefs": [
+        "orig.NUM.16.18"
+      ]
+    },
+    {
+      "id": "NUM.16.19",
+      "number": 19,
+      "text": "Korach zgromadził przeciw nim całą społeczność u wejścia do Namiotu Spotkania i chwała PANA ukazała się całej społeczności.",
+      "sourceRefs": [
+        "orig.NUM.16.19"
+      ]
+    },
+    {
+      "id": "NUM.16.20",
+      "number": 20,
+      "text": "PAN przemówił do Mojżesza i do Aarona, mówiąc:",
+      "sourceRefs": [
+        "orig.NUM.16.20"
+      ]
+    },
+    {
+      "id": "NUM.16.21",
+      "number": 21,
+      "text": "„Oddzielcie się spośród tej społeczności, a zniszczę ich w jednej chwili”.",
+      "sourceRefs": [
+        "orig.NUM.16.21"
+      ]
+    },
+    {
+      "id": "NUM.16.22",
+      "number": 22,
+      "text": "Upadli na twarze i powiedzieli: „Boże, Boże duchów wszelkiego ciała! Czy gdy jeden mąż zgrzeszy, będziesz się gniewał na całą społeczność?”.",
+      "sourceRefs": [
+        "orig.NUM.16.22"
+      ]
+    },
+    {
+      "id": "NUM.16.23",
+      "number": 23,
+      "text": "PAN przemówił do Mojżesza, mówiąc:",
+      "sourceRefs": [
+        "orig.NUM.16.23"
+      ]
+    },
+    {
+      "id": "NUM.16.24",
+      "number": 24,
+      "text": "„Przemów do społeczności i powiedz: Odstąpcie ze wszystkich stron od mieszkania Koracha, Datana i Abirama”.",
+      "sourceRefs": [
+        "orig.NUM.16.24"
+      ]
+    },
+    {
+      "id": "NUM.16.25",
+      "number": 25,
+      "text": "Mojżesz wstał i poszedł do Datana i Abirama, a za nim poszli starsi Izraela.",
+      "sourceRefs": [
+        "orig.NUM.16.25"
+      ]
+    },
+    {
+      "id": "NUM.16.26",
+      "number": 26,
+      "text": "Przemówił do społeczności, mówiąc: „Odstąpcie, proszę, od namiotów tych niegodziwych mężów i nie dotykajcie niczego, co do nich należy, abyście nie zginęli z powodu wszystkich ich grzechów”.",
+      "sourceRefs": [
+        "orig.NUM.16.26"
+      ]
+    },
+    {
+      "id": "NUM.16.27",
+      "number": 27,
+      "text": "Odstąpili więc ze wszystkich stron od mieszkania Koracha, Datana i Abirama; a Datan i Abiram wyszli i stanęli u wejścia do swoich namiotów, wraz ze swoimi żonami, synami i małymi dziećmi.",
+      "sourceRefs": [
+        "orig.NUM.16.27"
+      ]
+    },
+    {
+      "id": "NUM.16.28",
+      "number": 28,
+      "text": "Mojżesz powiedział: „Po tym poznacie, że PAN posłał mnie, abym czynił wszystkie te dzieła, gdyż nie czynię tego z własnego serca.",
+      "sourceRefs": [
+        "orig.NUM.16.28"
+      ]
+    },
+    {
+      "id": "NUM.16.29",
+      "number": 29,
+      "text": "Jeśli umrą śmiercią wszystkich ludzi i spotka ich los wszystkich ludzi, to PAN mnie nie posłał.",
+      "sourceRefs": [
+        "orig.NUM.16.29"
+      ]
+    },
+    {
+      "id": "NUM.16.30",
+      "number": 30,
+      "text": "Lecz jeśli PAN dokona czegoś nowego, a ziemia otworzy swoje usta i pochłonie ich oraz wszystko, co do nich należy, i zstąpią żywi do Szeolu, wtedy poznacie, że ci mężowie wzgardzili PANEM”.",
+      "sourceRefs": [
+        "orig.NUM.16.30"
+      ]
+    },
+    {
+      "id": "NUM.16.31",
+      "number": 31,
+      "text": "Gdy skończył mówić wszystkie te słowa, ziemia pod nimi się rozstąpiła.",
+      "sourceRefs": [
+        "orig.NUM.16.31"
+      ]
+    },
+    {
+      "id": "NUM.16.32",
+      "number": 32,
+      "text": "Ziemia otworzyła swoje usta i pochłonęła ich, ich domy, wszystkich ludzi Koracha i cały dobytek.",
+      "sourceRefs": [
+        "orig.NUM.16.32"
+      ]
+    },
+    {
+      "id": "NUM.16.33",
+      "number": 33,
+      "text": "Zstąpili oni i wszystko, co do nich należało, żywi do Szeolu; ziemia ich przykryła i zginęli spośród zgromadzenia.",
+      "sourceRefs": [
+        "orig.NUM.16.33"
+      ]
+    },
+    {
+      "id": "NUM.16.34",
+      "number": 34,
+      "text": "Cały Izrael, który był wokół nich, uciekł na ich krzyk, gdyż mówili: „Aby ziemia nas nie pochłonęła!”.",
+      "sourceRefs": [
+        "orig.NUM.16.34"
+      ]
+    },
+    {
+      "id": "NUM.16.35",
+      "number": 35,
+      "text": "Ogień wyszedł od PANA i pochłonął dwustu pięćdziesięciu mężów, którzy składali kadzidło.",
+      "sourceRefs": [
+        "orig.NUM.16.35"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.NUM.16.1",
+      "verseNumber": 1,
+      "text": "וַיִּקַּח קֹרַח בֶּן־יִצְהָר בֶּן־קְהָת בֶּן־לֵוִי וְדָתָן וַאֲבִירָם בְּנֵי אֱלִיאָב וְאוֹן בֶּן־פֶּלֶת בְּנֵי רְאוּבֵֽן ׃ Lematy: וַיִּקַּח (3947); קֹרַח (7141); בֶּן־ (1121); יִצְהָר (3324); בֶּן־ (1121); קְהָת (6955); בֶּן־ (1121); לֵוִי (3878); וְדָתָן (1885); וַאֲבִירָם (48); בְּנֵי (1121); אֱלִיאָב (446); וְאוֹן (203); בֶּן־ (1121); פֶּלֶת (6431); בְּנֵי (1121); רְאוּבֵֽן (7205)."
+    },
+    {
+      "id": "orig.NUM.16.2",
+      "verseNumber": 2,
+      "text": "וַיָּקֻמוּ לִפְנֵי מֹשֶׁה וַאֲנָשִׁים מִבְּנֵֽי־יִשְׂרָאֵל חֲמִשִּׁים וּמָאתָיִם נְשִׂיאֵי עֵדָה קְרִאֵי מוֹעֵד אַנְשֵׁי־שֵֽׁם ׃ Lematy: וַיָּקֻמוּ (6965); לִפְנֵי (6440); מֹשֶׁה (4872); וַאֲנָשִׁים (376); מִבְּנֵֽי־ (1121); יִשְׂרָאֵל (3478); חֲמִשִּׁים (2572); וּמָאתָיִם (3967); נְשִׂיאֵי (5387); עֵדָה (5712); קְרִאֵי (7148); מוֹעֵד (4150); אַנְשֵׁי־ (376); שֵֽׁם (8034)."
+    },
+    {
+      "id": "orig.NUM.16.3",
+      "verseNumber": 3,
+      "text": "וַיִּֽקָּהֲלוּ עַל־מֹשֶׁה וְעַֽל־אַהֲרֹן וַיֹּאמְרוּ אֲלֵהֶם רַב־לָכֶם כִּי כָל־הָֽעֵדָה כֻּלָּם קְדֹשִׁים וּבְתוֹכָם יְהוָה וּמַדּוּעַ תִּֽתְנַשְּׂאוּ עַל־קְהַל יְהוָֽה ׃ Lematy: וַיִּֽקָּהֲלוּ (6950); עַל־ (5921); מֹשֶׁה (4872); וְעַֽל־ (5921); אַהֲרֹן (175); וַיֹּאמְרוּ (559); אֲלֵהֶם (413); רַב־ (7227); לָכֶם (—); כִּי (3588); כָל־ (3605); הָֽעֵדָה (5712); כֻּלָּם (3605); קְדֹשִׁים (6918); וּבְתוֹכָם (8432); יְהוָה (3068); וּמַדּוּעַ (4069); תִּֽתְנַשְּׂאוּ (5375); עַל־ (5921); קְהַל (6951); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.NUM.16.4",
+      "verseNumber": 4,
+      "text": "וַיִּשְׁמַע מֹשֶׁה וַיִּפֹּל עַל־פָּנָֽיו ׃ Lematy: וַיִּשְׁמַע (8085); מֹשֶׁה (4872); וַיִּפֹּל (5307); עַל־ (5921); פָּנָֽיו (6440)."
+    },
+    {
+      "id": "orig.NUM.16.5",
+      "verseNumber": 5,
+      "text": "וַיְדַבֵּר אֶל־קֹרַח וְאֶֽל־כָּל־עֲדָתוֹ לֵאמֹר בֹּקֶר וְיֹדַע יְהוָה אֶת־אֲשֶׁר־לוֹ וְאֶת־הַקָּדוֹשׁ וְהִקְרִיב אֵלָיו וְאֵת אֲשֶׁר יִבְחַר־בּוֹ יַקְרִיב אֵלָֽיו ׃ Lematy: וַיְדַבֵּר (1696); אֶל־ (413); קֹרַח (7141); וְאֶֽל־ (413); כָּל־ (3605); עֲדָתוֹ (5712); לֵאמֹר (559); בֹּקֶר (1242); וְיֹדַע (3045); יְהוָה (3068); אֶת־ (853); אֲשֶׁר־ (834); לוֹ (—); וְאֶת־ (853); הַקָּדוֹשׁ (6918); וְהִקְרִיב (7126); אֵלָיו (413); וְאֵת (853); אֲשֶׁר (834); יִבְחַר־ (977); בּוֹ (—); יַקְרִיב (7126); אֵלָֽיו (413)."
+    },
+    {
+      "id": "orig.NUM.16.6",
+      "verseNumber": 6,
+      "text": "זֹאת עֲשׂוּ קְחוּ־לָכֶם מַחְתּוֹת קֹרַח וְכָל־עֲדָתֽוֹ ׃ Lematy: זֹאת (2063); עֲשׂוּ (6213); קְחוּ־ (3947); לָכֶם (—); מַחְתּוֹת (4289); קֹרַח (7141); וְכָל־ (3605); עֲדָתֽוֹ (5712)."
+    },
+    {
+      "id": "orig.NUM.16.7",
+      "verseNumber": 7,
+      "text": "וּתְנוּ בָהֵן ׀ אֵשׁ וְשִׂימוּ עֲלֵיהֶן קְטֹרֶת לִפְנֵי יְהוָה מָחָר וְהָיָה הָאִישׁ אֲשֶׁר־יִבְחַר יְהוָה הוּא הַקָּדוֹשׁ רַב־לָכֶם בְּנֵי לֵוִֽי ׃ Lematy: וּתְנוּ (5414); בָהֵן (2004); אֵשׁ (784); וְשִׂימוּ (7760); עֲלֵיהֶן (5921); קְטֹרֶת (7004); לִפְנֵי (6440); יְהוָה (3068); מָחָר (4279); וְהָיָה (1961); הָאִישׁ (376); אֲשֶׁר־ (834); יִבְחַר (977); יְהוָה (3068); הוּא (1931); הַקָּדוֹשׁ (6918); רַב־ (7227); לָכֶם (—); בְּנֵי (1121); לֵוִֽי (3878)."
+    },
+    {
+      "id": "orig.NUM.16.8",
+      "verseNumber": 8,
+      "text": "וַיֹּאמֶר מֹשֶׁה אֶל־קֹרַח שִׁמְעוּ־נָא בְּנֵי לֵוִֽי ׃ Lematy: וַיֹּאמֶר (559); מֹשֶׁה (4872); אֶל־ (413); קֹרַח (7141); שִׁמְעוּ־ (8085); נָא (4994); בְּנֵי (1121); לֵוִֽי (3878)."
+    },
+    {
+      "id": "orig.NUM.16.9",
+      "verseNumber": 9,
+      "text": "הַמְעַט מִכֶּם כִּֽי־הִבְדִּיל אֱלֹהֵי יִשְׂרָאֵל אֶתְכֶם מֵעֲדַת יִשְׂרָאֵל לְהַקְרִיב אֶתְכֶם אֵלָיו לַעֲבֹד אֶת־עֲבֹדַת מִשְׁכַּן יְהוָה וְלַעֲמֹד לִפְנֵי הָעֵדָה לְשָׁרְתָֽם ׃ Lematy: הַמְעַט (4592); מִכֶּם (4480); כִּֽי־ (3588); הִבְדִּיל (914); אֱלֹהֵי (430); יִשְׂרָאֵל (3478); אֶתְכֶם (853); מֵעֲדַת (5712); יִשְׂרָאֵל (3478); לְהַקְרִיב (7126); אֶתְכֶם (853); אֵלָיו (413); לַעֲבֹד (5647); אֶת־ (853); עֲבֹדַת (5656); מִשְׁכַּן (4908); יְהוָה (3068); וְלַעֲמֹד (5975); לִפְנֵי (6440); הָעֵדָה (5712); לְשָׁרְתָֽם (8334)."
+    },
+    {
+      "id": "orig.NUM.16.10",
+      "verseNumber": 10,
+      "text": "וַיַּקְרֵב אֹֽתְךָ וְאֶת־כָּל־אַחֶיךָ בְנֵי־לֵוִי אִתָּךְ וּבִקַּשְׁתֶּם גַּם־כְּהֻנָּֽה ׃ Lematy: וַיַּקְרֵב (7126); אֹֽתְךָ (853); וְאֶת־ (853); כָּל־ (3605); אַחֶיךָ (251); בְנֵי־ (1121); לֵוִי (3878); אִתָּךְ (854); וּבִקַּשְׁתֶּם (1245); גַּם־ (1571); כְּהֻנָּֽה (3550)."
+    },
+    {
+      "id": "orig.NUM.16.11",
+      "verseNumber": 11,
+      "text": "לָכֵן אַתָּה וְכָל־עֲדָתְךָ הַנֹּעָדִים עַל־יְהוָה וְאַהֲרֹן מַה־הוּא כִּי תלונו עָלָֽיו ׃ Lematy: לָכֵן (3651); אַתָּה (859); וְכָל־ (3605); עֲדָתְךָ (5712); הַנֹּעָדִים (3259); עַל־ (5921); יְהוָה (3068); וְאַהֲרֹן (175); מַה־ (4100); הוּא (1931); כִּי (3588); תלונו (3885); עָלָֽיו (5921)."
+    },
+    {
+      "id": "orig.NUM.16.12",
+      "verseNumber": 12,
+      "text": "וַיִּשְׁלַח מֹשֶׁה לִקְרֹא לְדָתָן וְלַאֲבִירָם בְּנֵי אֱלִיאָב וַיֹּאמְרוּ לֹא נַעֲלֶֽה ׃ Lematy: וַיִּשְׁלַח (7971); מֹשֶׁה (4872); לִקְרֹא (7121); לְדָתָן (1885); וְלַאֲבִירָם (48); בְּנֵי (1121); אֱלִיאָב (446); וַיֹּאמְרוּ (559); לֹא (3808); נַעֲלֶֽה (5927)."
+    },
+    {
+      "id": "orig.NUM.16.13",
+      "verseNumber": 13,
+      "text": "הַמְעַט כִּי הֶֽעֱלִיתָנוּ מֵאֶרֶץ זָבַת חָלָב וּדְבַשׁ לַהֲמִיתֵנוּ בַּמִּדְבָּר כִּֽי־תִשְׂתָּרֵר עָלֵינוּ גַּם־הִשְׂתָּרֵֽר ׃ Lematy: הַמְעַט (4592); כִּי (3588); הֶֽעֱלִיתָנוּ (5927); מֵאֶרֶץ (776); זָבַת (2100); חָלָב (2461); וּדְבַשׁ (1706); לַהֲמִיתֵנוּ (4191); בַּמִּדְבָּר (4057); כִּֽי־ (3588); תִשְׂתָּרֵר (8323); עָלֵינוּ (5921); גַּם־ (1571); הִשְׂתָּרֵֽר (8323)."
+    },
+    {
+      "id": "orig.NUM.16.14",
+      "verseNumber": 14,
+      "text": "אַף לֹא אֶל־אֶרֶץ זָבַת חָלָב וּדְבַשׁ הֲבִיאֹתָנוּ וַתִּתֶּן־לָנוּ נַחֲלַת שָׂדֶה וָכָרֶם הַעֵינֵי הָאֲנָשִׁים הָהֵם תְּנַקֵּר לֹא נַעֲלֶֽה ׃ Lematy: אַף (637); לֹא (3808); אֶל־ (413); אֶרֶץ (776); זָבַת (2100); חָלָב (2461); וּדְבַשׁ (1706); הֲבִיאֹתָנוּ (935); וַתִּתֶּן־ (5414); לָנוּ (—); נַחֲלַת (5159); שָׂדֶה (7704); וָכָרֶם (3754); הַעֵינֵי (5869); הָאֲנָשִׁים (376); הָהֵם (1992); תְּנַקֵּר (5365); לֹא (3808); נַעֲלֶֽה (5927)."
+    },
+    {
+      "id": "orig.NUM.16.15",
+      "verseNumber": 15,
+      "text": "וַיִּחַר לְמֹשֶׁה מְאֹד וַיֹּאמֶר אֶל־יְהוָה אַל־תֵּפֶן אֶל־מִנְחָתָם לֹא חֲמוֹר אֶחָד מֵהֶם נָשָׂאתִי וְלֹא הֲרֵעֹתִי אֶת־אַחַד מֵהֶֽם ׃ Lematy: וַיִּחַר (2734); לְמֹשֶׁה (4872); מְאֹד (3966); וַיֹּאמֶר (559); אֶל־ (413); יְהוָה (3068); אַל־ (408); תֵּפֶן (6437); אֶל־ (413); מִנְחָתָם (4503); לֹא (3808); חֲמוֹר (2543); אֶחָד (259); מֵהֶם (—); נָשָׂאתִי (5375); וְלֹא (3808); הֲרֵעֹתִי (7489); אֶת־ (853); אַחַד (259); מֵהֶֽם (—)."
+    },
+    {
+      "id": "orig.NUM.16.16",
+      "verseNumber": 16,
+      "text": "וַיֹּאמֶר מֹשֶׁה אֶל־קֹרַח אַתָּה וְכָל־עֲדָתְךָ הֱיוּ לִפְנֵי יְהוָה אַתָּה וָהֵם וְאַהֲרֹן מָחָֽר ׃ Lematy: וַיֹּאמֶר (559); מֹשֶׁה (4872); אֶל־ (413); קֹרַח (7141); אַתָּה (859); וְכָל־ (3605); עֲדָתְךָ (5712); הֱיוּ (1961); לִפְנֵי (6440); יְהוָה (3068); אַתָּה (859); וָהֵם (1992); וְאַהֲרֹן (175); מָחָֽר (4279)."
+    },
+    {
+      "id": "orig.NUM.16.17",
+      "verseNumber": 17,
+      "text": "וּקְחוּ ׀ אִישׁ מַחְתָּתוֹ וּנְתַתֶּם עֲלֵיהֶם קְטֹרֶת וְהִקְרַבְתֶּם לִפְנֵי יְהוָה אִישׁ מַחְתָּתוֹ חֲמִשִּׁים וּמָאתַיִם מַחְתֹּת וְאַתָּה וְאַהֲרֹן אִישׁ מַחְתָּתֽוֹ ׃ Lematy: וּקְחוּ (3947); אִישׁ (376); מַחְתָּתוֹ (4289); וּנְתַתֶּם (5414); עֲלֵיהֶם (5921); קְטֹרֶת (7004); וְהִקְרַבְתֶּם (7126); לִפְנֵי (6440); יְהוָה (3068); אִישׁ (376); מַחְתָּתוֹ (4289); חֲמִשִּׁים (2572); וּמָאתַיִם (3967); מַחְתֹּת (4289); וְאַתָּה (859); וְאַהֲרֹן (175); אִישׁ (376); מַחְתָּתֽוֹ (4289)."
+    },
+    {
+      "id": "orig.NUM.16.18",
+      "verseNumber": 18,
+      "text": "וַיִּקְחוּ אִישׁ מַחְתָּתוֹ וַיִּתְּנוּ עֲלֵיהֶם אֵשׁ וַיָּשִׂימוּ עֲלֵיהֶם קְטֹרֶת וַֽיַּעַמְדוּ פֶּתַח אֹהֶל מוֹעֵד וּמֹשֶׁה וְאַהֲרֹֽן ׃ Lematy: וַיִּקְחוּ (3947); אִישׁ (376); מַחְתָּתוֹ (4289); וַיִּתְּנוּ (5414); עֲלֵיהֶם (5921); אֵשׁ (784); וַיָּשִׂימוּ (7760); עֲלֵיהֶם (5921); קְטֹרֶת (7004); וַֽיַּעַמְדוּ (5975); פֶּתַח (6607); אֹהֶל (168); מוֹעֵד (4150); וּמֹשֶׁה (4872); וְאַהֲרֹֽן (175)."
+    },
+    {
+      "id": "orig.NUM.16.19",
+      "verseNumber": 19,
+      "text": "וַיַּקְהֵל עֲלֵיהֶם קֹרַח אֶת־כָּל־הָעֵדָה אֶל־פֶּתַח אֹהֶל מוֹעֵד וַיֵּרָא כְבוֹד־יְהוָה אֶל־כָּל־הָעֵדָֽה ׃ פ Lematy: וַיַּקְהֵל (6950); עֲלֵיהֶם (5921); קֹרַח (7141); אֶת־ (853); כָּל־ (3605); הָעֵדָה (5712); אֶל־ (413); פֶּתַח (6607); אֹהֶל (168); מוֹעֵד (4150); וַיֵּרָא (7200); כְבוֹד־ (3519); יְהוָה (3068); אֶל־ (413); כָּל־ (3605); הָעֵדָֽה (5712)."
+    },
+    {
+      "id": "orig.NUM.16.20",
+      "verseNumber": 20,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה וְאֶֽל־אַהֲרֹן לֵאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל־ (413); מֹשֶׁה (4872); וְאֶֽל־ (413); אַהֲרֹן (175); לֵאמֹֽר (559)."
+    },
+    {
+      "id": "orig.NUM.16.21",
+      "verseNumber": 21,
+      "text": "הִבָּדְלוּ מִתּוֹךְ הָעֵדָה הַזֹּאת וַאַכַלֶּה אֹתָם כְּרָֽגַע ׃ Lematy: הִבָּדְלוּ (914); מִתּוֹךְ (8432); הָעֵדָה (5712); הַזֹּאת (2063); וַאַכַלֶּה (3615); אֹתָם (853); כְּרָֽגַע (7281)."
+    },
+    {
+      "id": "orig.NUM.16.22",
+      "verseNumber": 22,
+      "text": "וַיִּפְּלוּ עַל־פְּנֵיהֶם וַיֹּאמְרוּ אֵל אֱלֹהֵי הָרוּחֹת לְכָל־בָּשָׂר הָאִישׁ אֶחָד יֶחֱטָא וְעַל כָּל־הָעֵדָה תִּקְצֹֽף ׃ פ Lematy: וַיִּפְּלוּ (5307); עַל־ (5921); פְּנֵיהֶם (6440); וַיֹּאמְרוּ (559); אֵל (410); אֱלֹהֵי (430); הָרוּחֹת (7307); לְכָל־ (3605); בָּשָׂר (1320); הָאִישׁ (376); אֶחָד (259); יֶחֱטָא (2398); וְעַל (5921); כָּל־ (3605); הָעֵדָה (5712); תִּקְצֹֽף (7107)."
+    },
+    {
+      "id": "orig.NUM.16.23",
+      "verseNumber": 23,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל־ (413); מֹשֶׁה (4872); לֵּאמֹֽר (559)."
+    },
+    {
+      "id": "orig.NUM.16.24",
+      "verseNumber": 24,
+      "text": "דַּבֵּר אֶל־הָעֵדָה לֵאמֹר הֵֽעָלוּ מִסָּבִיב לְמִשְׁכַּן־קֹרַח דָּתָן וַאֲבִירָֽם ׃ Lematy: דַּבֵּר (1696); אֶל־ (413); הָעֵדָה (5712); לֵאמֹר (559); הֵֽעָלוּ (5927); מִסָּבִיב (5439); לְמִשְׁכַּן־ (4908); קֹרַח (7141); דָּתָן (1885); וַאֲבִירָֽם (48)."
+    },
+    {
+      "id": "orig.NUM.16.25",
+      "verseNumber": 25,
+      "text": "וַיָּקָם מֹשֶׁה וַיֵּלֶךְ אֶל־דָּתָן וַאֲבִירָם וַיֵּלְכוּ אַחֲרָיו זִקְנֵי יִשְׂרָאֵֽל ׃ Lematy: וַיָּקָם (6965); מֹשֶׁה (4872); וַיֵּלֶךְ (3212); אֶל־ (413); דָּתָן (1885); וַאֲבִירָם (48); וַיֵּלְכוּ (3212); אַחֲרָיו (310); זִקְנֵי (2205); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.NUM.16.26",
+      "verseNumber": 26,
+      "text": "וַיְדַבֵּר אֶל־הָעֵדָה לֵאמֹר סוּרוּ נָא מֵעַל אָהֳלֵי הָאֲנָשִׁים הָֽרְשָׁעִים הָאֵלֶּה וְאַֽל־תִּגְּעוּ בְּכָל־אֲשֶׁר לָהֶם פֶּן־תִּסָּפוּ בְּכָל־חַטֹּאתָֽם ׃ Lematy: וַיְדַבֵּר (1696); אֶל־ (413); הָעֵדָה (5712); לֵאמֹר (559); סוּרוּ (5493); נָא (4994); מֵעַל (5921); אָהֳלֵי (168); הָאֲנָשִׁים (376); הָֽרְשָׁעִים (7563); הָאֵלֶּה (428); וְאַֽל־ (408); תִּגְּעוּ (5060); בְּכָל־ (3605); אֲשֶׁר (834); לָהֶם (—); פֶּן־ (6435); תִּסָּפוּ (5595); בְּכָל־ (3605); חַטֹּאתָֽם (2403)."
+    },
+    {
+      "id": "orig.NUM.16.27",
+      "verseNumber": 27,
+      "text": "וַיֵּעָלוּ מֵעַל מִשְׁכַּן־קֹרֶח דָּתָן וַאֲבִירָם מִסָּבִיב וְדָתָן וַאֲבִירָם יָצְאוּ נִצָּבִים פֶּתַח אָֽהֳלֵיהֶם וּנְשֵׁיהֶם וּבְנֵיהֶם וְטַפָּֽם ׃ Lematy: וַיֵּעָלוּ (5927); מֵעַל (5921); מִשְׁכַּן־ (4908); קֹרֶח (7141); דָּתָן (1885); וַאֲבִירָם (48); מִסָּבִיב (5439); וְדָתָן (1885); וַאֲבִירָם (48); יָצְאוּ (3318); נִצָּבִים (5324); פֶּתַח (6607); אָֽהֳלֵיהֶם (168); וּנְשֵׁיהֶם (802); וּבְנֵיהֶם (1121); וְטַפָּֽם (2945)."
+    },
+    {
+      "id": "orig.NUM.16.28",
+      "verseNumber": 28,
+      "text": "וַיֹּאמֶר מֹשֶׁה בְּזֹאת תֵּֽדְעוּן כִּֽי־יְהוָה שְׁלָחַנִי לַעֲשׂוֹת אֵת כָּל־הַֽמַּעֲשִׂים הָאֵלֶּה כִּי־לֹא מִלִּבִּֽי ׃ Lematy: וַיֹּאמֶר (559); מֹשֶׁה (4872); בְּזֹאת (2063); תֵּֽדְעוּן (3045); כִּֽי־ (3588); יְהוָה (3068); שְׁלָחַנִי (7971); לַעֲשׂוֹת (6213); אֵת (853); כָּל־ (3605); הַֽמַּעֲשִׂים (4639); הָאֵלֶּה (428); כִּי־ (3588); לֹא (3808); מִלִּבִּֽי (3820)."
+    },
+    {
+      "id": "orig.NUM.16.29",
+      "verseNumber": 29,
+      "text": "אִם־כְּמוֹת כָּל־הָֽאָדָם יְמֻתוּן אֵלֶּה וּפְקֻדַּת כָּל־הָאָדָם יִפָּקֵד עֲלֵיהֶם לֹא יְהוָה שְׁלָחָֽנִי ׃ Lematy: אִם־ (518); כְּמוֹת (4194); כָּל־ (3605); הָֽאָדָם (120); יְמֻתוּן (4191); אֵלֶּה (428); וּפְקֻדַּת (6486); כָּל־ (3605); הָאָדָם (120); יִפָּקֵד (6485); עֲלֵיהֶם (5921); לֹא (3808); יְהוָה (3068); שְׁלָחָֽנִי (7971)."
+    },
+    {
+      "id": "orig.NUM.16.30",
+      "verseNumber": 30,
+      "text": "וְאִם־בְּרִיאָה יִבְרָא יְהוָה וּפָצְתָה הָאֲדָמָה אֶת־פִּיהָ וּבָלְעָה אֹתָם וְאֶת־כָּל־אֲשֶׁר לָהֶם וְיָרְדוּ חַיִּים שְׁאֹלָה וִֽידַעְתֶּם כִּי נִֽאֲצוּ הָאֲנָשִׁים הָאֵלֶּה אֶת־יְהוָֽה ׃ Lematy: וְאִם־ (518); בְּרִיאָה (1278); יִבְרָא (1254); יְהוָה (3068); וּפָצְתָה (6475); הָאֲדָמָה (127); אֶת־ (853); פִּיהָ (6310); וּבָלְעָה (1104); אֹתָם (853); וְאֶת־ (853); כָּל־ (3605); אֲשֶׁר (834); לָהֶם (—); וְיָרְדוּ (3381); חַיִּים (2416); שְׁאֹלָה (7585); וִֽידַעְתֶּם (3045); כִּי (3588); נִֽאֲצוּ (5006); הָאֲנָשִׁים (376); הָאֵלֶּה (428); אֶת־ (853); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.NUM.16.31",
+      "verseNumber": 31,
+      "text": "וַיְהִי כְּכַלֹּתוֹ לְדַבֵּר אֵת כָּל־הַדְּבָרִים הָאֵלֶּה וַתִּבָּקַע הָאֲדָמָה אֲשֶׁר תַּחְתֵּיהֶֽם ׃ Lematy: וַיְהִי (1961); כְּכַלֹּתוֹ (3615); לְדַבֵּר (1696); אֵת (853); כָּל־ (3605); הַדְּבָרִים (1697); הָאֵלֶּה (428); וַתִּבָּקַע (1234); הָאֲדָמָה (127); אֲשֶׁר (834); תַּחְתֵּיהֶֽם (8478)."
+    },
+    {
+      "id": "orig.NUM.16.32",
+      "verseNumber": 32,
+      "text": "וַתִּפְתַּח הָאָרֶץ אֶת־פִּיהָ וַתִּבְלַע אֹתָם וְאֶת־בָּתֵּיהֶם וְאֵת כָּל־הָאָדָם אֲשֶׁר לְקֹרַח וְאֵת כָּל־הָרֲכֽוּשׁ ׃ Lematy: וַתִּפְתַּח (6605); הָאָרֶץ (776); אֶת־ (853); פִּיהָ (6310); וַתִּבְלַע (1104); אֹתָם (853); וְאֶת־ (853); בָּתֵּיהֶם (1004); וְאֵת (853); כָּל־ (3605); הָאָדָם (120); אֲשֶׁר (834); לְקֹרַח (7141); וְאֵת (853); כָּל־ (3605); הָרֲכֽוּשׁ (7399)."
+    },
+    {
+      "id": "orig.NUM.16.33",
+      "verseNumber": 33,
+      "text": "וַיֵּרְדוּ הֵם וְכָל־אֲשֶׁר לָהֶם חַיִּים שְׁאֹלָה וַתְּכַס עֲלֵיהֶם הָאָרֶץ וַיֹּאבְדוּ מִתּוֹךְ הַקָּהָֽל ׃ Lematy: וַיֵּרְדוּ (3381); הֵם (1992); וְכָל־ (3605); אֲשֶׁר (834); לָהֶם (—); חַיִּים (2416); שְׁאֹלָה (7585); וַתְּכַס (3680); עֲלֵיהֶם (5921); הָאָרֶץ (776); וַיֹּאבְדוּ (6); מִתּוֹךְ (8432); הַקָּהָֽל (6951)."
+    },
+    {
+      "id": "orig.NUM.16.34",
+      "verseNumber": 34,
+      "text": "וְכָל־יִשְׂרָאֵל אֲשֶׁר סְבִיבֹתֵיהֶם נָסוּ לְקֹלָם כִּי אָֽמְרוּ פֶּן־תִּבְלָעֵנוּ הָאָֽרֶץ ׃ Lematy: וְכָל־ (3605); יִשְׂרָאֵל (3478); אֲשֶׁר (834); סְבִיבֹתֵיהֶם (5439); נָסוּ (5127); לְקֹלָם (6963); כִּי (3588); אָֽמְרוּ (559); פֶּן־ (6435); תִּבְלָעֵנוּ (1104); הָאָֽרֶץ (776)."
+    },
+    {
+      "id": "orig.NUM.16.35",
+      "verseNumber": 35,
+      "text": "וְאֵשׁ יָצְאָה מֵאֵת יְהוָה וַתֹּאכַל אֵת הַחֲמִשִּׁים וּמָאתַיִם אִישׁ מַקְרִיבֵי הַקְּטֹֽרֶת ׃ פ Lematy: וְאֵשׁ (784); יָצְאָה (3318); מֵאֵת (854); יְהוָה (3068); וַתֹּאכַל (398); אֵת (853); הַחֲמִשִּׁים (2572); וּמָאתַיִם (3967); אִישׁ (376); מַקְרִיבֵי (7126); הַקְּטֹֽרֶת (7004)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.NUM.16",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: Korach, Datan, Abiram i On oraz dwustu pięćdziesięciu książąt → zarzut „wszyscy są święci” → Mojżesz upada na twarz i zapowiada próbę kadzielnic → synowie Lewiego oddzieleni do służby, lecz domagają się kapłaństwa → odmowa Datana i Abirama → kadzielnice u wejścia do Namiotu Spotkania i chwała PANA → wstawiennictwo za społecznością → odstąpienie od namiotów buntowników → ziemia otwiera usta i pochłania ich żywych do Szeolu → ogień pochłania dwustu pięćdziesięciu składających kadzidło.\n- וַיִּקַּח קֹרַח (werset pierwszy) oddano „Korach wziął ze sobą” — karta decyzji; czasownik stoi bez wyrażonego dopełnienia, a następne imiona mogą być współpodmiotami.\n- אַנְשֵׁי־שֵׁם (werset drugi) oddano „mężowie sławni”, dosłownie „mężowie imienia”; נְשִׂיאֵי עֵדָה קְרִאֵי מוֹעֵד „książęta społeczności, powołani na zgromadzenie”.\n- רַב־לָכֶם (wersety trzeci i siódmy) oddano „Dość wam!” — karta decyzji; כָּל־הָעֵדָה כֻּלָּם קְדֹשִׁים „Cała społeczność, wszyscy są święci”, תִּתְנַשְּׂאוּ „wynosicie się”.\n- הַקָּדוֹשׁ (wersety piąty i siódmy) oddano „święty” o człowieku wybranym i przybliżonym przez PANA; וְהִקְרִיב אֵלָיו „przybliży go do Siebie” — karta decyzji o języku przybliżania.\n- מַחְתּוֹת oddano „kadzielnice”, קְטֹרֶת „kadzidło” — karta decyzji; בֹּקֶר וְיֹדַע יְהוָה (werset piąty) „Rano PAN oznajmi”.\n- הִבְדִּיל אֱלֹהֵי יִשְׂרָאֵל אֶתְכֶם (werset dziewiąty) oddano „Bóg Izraela oddzielił was”; לַעֲבֹד אֶת־עֲבֹדַת מִשְׁכַּן יְהוָה „abyście pełnili służbę przybytku PANA”, לְשָׁרְתָם „aby jej służyć”; וּבִקַּשְׁתֶּם גַּם־כְּהֻנָּה (werset dziesiąty) „a wy domagacie się także kapłaństwa”.\n- הַנֹּעָדִים עַל־יְהוָה (werset jedenasty) oddano „zgromadzeni przeciw PANU”; w źródle ketiw תלונו bez wokalizacji, qere תַלִּינוּ „szemrzecie” — przekład idzie za qere, ketiw zachowano w warstwie Oryginału.\n- לֹא נַעֲלֶה (wersety dwunasty i czternasty) oddano „Nie pójdziemy!”, dosłownie „nie wstąpimy”; זָבַת חָלָב וּדְבַשׁ o Egipcie „opływającej mlekiem i miodem” zachowano bez łagodzenia ironii zarzutu; תִּשְׂתָּרֵר עָלֵינוּ גַּם־הִשְׂתָּרֵר (werset trzynasty) „jeszcze chcesz panować nad nami jako władca” — powtórzenie oddano wzmocnieniem; הַעֵינֵי הָאֲנָשִׁים הָהֵם תְּנַקֵּר (werset czternasty) „Czy chcesz wyłupić oczy tym mężom?”.\n- מִנְחָתָם (werset piętnasty) oddano „ich dar ofiarny” — karta decyzji; לֹא חֲמוֹר אֶחָד מֵהֶם נָשָׂאתִי „Nie wziąłem od nich ani jednego osła”.\n- כְּבוֹד־יְהוָה (werset dziewiętnasty) oddano „chwała PANA”; הִבָּדְלוּ מִתּוֹךְ הָעֵדָה (werset dwudziesty pierwszy) „Oddzielcie się spośród tej społeczności”, וַאֲכַלֶּה אֹתָם כְּרָגַע „a zniszczę ich w jednej chwili”.\n- אֵל אֱלֹהֵי הָרוּחֹת לְכָל־בָּשָׂר (werset dwudziesty drugi) oddano „Boże, Boże duchów wszelkiego ciała!” — karta decyzji; הָאִישׁ אֶחָד יֶחֱטָא „gdy jeden mąż zgrzeszy”.\n- מִשְׁכַּן־קֹרַח דָּתָן וַאֲבִירָם (wersety dwudziesty czwarty i dwudziesty siódmy) oddano „mieszkanie Koracha, Datana i Abirama”, nie „przybytek” — karta decyzji; w wersecie dwudziestym siódmym źródło pisze קֹרֶח z inną wokalizacją, zachowano w Oryginale.\n- הָאֲנָשִׁים הָרְשָׁעִים (werset dwudziesty szósty) oddano „niegodziwi mężowie”; פֶּן־תִּסָּפוּ בְּכָל־חַטֹּאתָם „abyście nie zginęli z powodu wszystkich ich grzechów”; טַפָּם (werset dwudziesty siódmy) „małe dzieci”.\n- כִּי־לֹא מִלִּבִּי (werset dwudziesty ósmy) oddano „gdyż nie czynię tego z własnego serca”, dosłownie „nie z mojego serca”; וּפְקֻדַּת כָּל־הָאָדָם יִפָּקֵד עֲלֵיהֶם (werset dwudziesty dziewiąty) „spotka ich los wszystkich ludzi” — karta decyzji.\n- בְּרִיאָה יִבְרָא יְהוָה (werset trzydziesty) oddano „PAN dokona czegoś nowego” — karta decyzji; וּפָצְתָה הָאֲדָמָה אֶת־פִּיהָ „ziemia otworzy swoje usta”, וְיָרְדוּ חַיִּים שְׁאֹלָה „zstąpią żywi do Szeolu”, נִאֲצוּ „wzgardzili”.\n- שְׁאֹל (wersety trzydziesty i trzydziesty trzeci) oddano „Szeol” bez utożsamiania z późniejszymi wyobrażeniami — karta decyzji; וַתְּכַס עֲלֵיהֶם הָאָרֶץ „ziemia ich przykryła”, וַיֹּאבְדוּ מִתּוֹךְ הַקָּהָל „zginęli spośród zgromadzenia”.\n- מַקְרִיבֵי הַקְּטֹרֶת (werset trzydziesty piąty) oddano „którzy składali kadzidło”; ogień מֵאֵת יְהוָה „od PANA”.\n- Znaki podziału sekcji פ po wersetach dziewiętnastym, dwudziestym drugim i trzydziestym piątym zachowano w warstwie Oryginału.\n- אַשְׁרֵי nie występuje w tym rozdziale; חֶסֶד nie występuje; מַלְאָךְ nie występuje.\n\n---\n\nKarty decyzji\n\n1. וַיִּקַּח (werset pierwszy). A) „Korach wziął ze sobą Datana i Abirama oraz Ona” (rekomenduję) czy B) „Korach, Datan, Abiram i On powstali” czy C) dosłownie „Korach wziął” z urwaną składnią? Status: YELLOW.\n2. אַנְשֵׁי־שֵׁם (werset drugi). A) „mężowie sławni” (rekomenduję) czy B) „mężowie imienia” czy C) „mężowie znamienici”? Status: YELLOW.\n3. רַב־לָכֶם (wersety trzeci i siódmy). A) „Dość wam!” (rekomenduję) czy B) „Za wiele sobie bierzecie!” czy C) „Wystarczy wam!”? Status: YELLOW.\n4. קְדֹשִׁים i הַקָּדוֹשׁ (wersety trzeci, piąty i siódmy). A) „święci” i „święty” (rekomenduję) czy B) „poświęceni” i „poświęcony” czy C) „oddzieleni dla Boga”? Status: YELLOW.\n5. קָרַב w formach przybliżania (wersety piąty, dziewiąty i dziesiąty). A) „przybliży/przybliżyć” (rekomenduję) czy B) „dopuści przed Siebie” czy C) „powoła do Siebie”? Status: YELLOW.\n6. מַחְתָּה (wersety szósty, siedemnasty i osiemnasty). A) „kadzielnica” (rekomenduję) czy B) „naczynie na ogień” czy C) „popielnica”? Status: YELLOW.\n7. מִנְחָה (werset piętnasty). A) „dar ofiarny” (rekomenduję) czy B) „ofiara pokarmowa” czy C) „dar”? Status: YELLOW.\n8. אֱלֹהֵי הָרוּחֹת לְכָל־בָּשָׂר (werset dwudziesty drugi). A) „Boże duchów wszelkiego ciała” (rekomenduję) czy B) „Boże duchów wszelkich istot” czy C) „Boże, który dajesz ducha wszelkiemu ciału”? Status: YELLOW.\n9. מִשְׁכָּן o Korachu, Datanie i Abiramie (wersety dwudziesty czwarty i dwudziesty siódmy). A) „mieszkanie” (rekomenduję) czy B) „namiot” czy C) „przybytek” jak o przybytku PANA? Status: YELLOW.\n10. פְּקֻדָּה (werset dwudziesty dziewiąty). A) „los” (rekomenduję) czy B) „nawiedzenie” czy C) „przeznaczenie”? Status: YELLOW.\n11. בְּרִיאָה יִבְרָא (werset trzydziesty). A) „dokona czegoś nowego” (rekomenduję) czy B) „stworzy coś nowego” czy C) dosłownie „stworzy stworzenie”? Status: YELLOW.\n12. שְׁאֹל (wersety trzydziesty i trzydziesty trzeci). A) „Szeol” bez objaśnienia w tekście (rekomenduję) czy B) „kraina umarłych” czy C) „otchłań”? Status: YELLOW.\n13. נִאֲצוּ (werset trzydziesty). A) „wzgardzili PANEM” (rekomenduję) czy B) „znieważyli PANA” czy C) „odrzucili PANA”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy Num.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 35; wersety Przekładu: 35; wersety Oryginału: 35; wystąpienia חֶסֶד: 0; dwustu pięćdziesięciu mężów i kadzielnic sprawdzono; ketiw i qere w wersecie jedenastym odnotowane; powtórzenia i pytania sprawdzone w drugim porównaniu ze źródłem; podmiot, adresat i negacje sprawdzone.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.NUM.16",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział szesnasty stawia obok siebie dwie postawy wobec świętości: żądanie „wszyscy są święci” użyte przeciw porządkowi PANA oraz Mojżesza i Aarona upadających na twarz w modlitwie za społecznością. Bóg sam oznajmia, kto jest Jego i kogo przybliża do Siebie.\n\nPytania: Czy szukam bliskości Boga drogą, którą On wybrał, czy własną? Czy w sporze upadam najpierw na twarz przed Bogiem, jak Mojżesz?\n\nGest na dziś: pomódl się za kogoś, z kim jesteś w napięciu, zamiast odpowiadać zarzutem.\n\nModlitwa: PANIE, Boże duchów wszelkiego ciała, ucz mnie pokory i zaufania Twojemu wyborowi. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

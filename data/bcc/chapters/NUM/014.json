@@ -1,0 +1,663 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "NUM",
+  "slug": "liczb",
+  "bookName": "Czwarta Księga Mojżeszowa",
+  "shortRef": "Lb 14",
+  "chapter": 14,
+  "chapterTitle": "Czwarta Księga Mojżeszowa — Rozdział 14",
+  "expectedVerseCount": 45,
+  "edition": "bcc-pl",
+  "revision": "0.12.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-NUM4-23"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/4-mojzeszowa/14/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Szemranie ludu",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Jozue i Kaleb",
+      "startVerse": 5,
+      "endVerse": 10
+    },
+    {
+      "title": "Wstawiennictwo Mojżesza i przebaczenie",
+      "startVerse": 11,
+      "endVerse": 25
+    },
+    {
+      "title": "Wyrok: czterdzieści lat na pustyni",
+      "startVerse": 26,
+      "endVerse": 35
+    },
+    {
+      "title": "Śmierć ludzi złej wieści",
+      "startVerse": 36,
+      "endVerse": 38
+    },
+    {
+      "title": "Zuchwała wyprawa",
+      "startVerse": 39,
+      "endVerse": 45
+    }
+  ],
+  "verses": [
+    {
+      "id": "NUM.14.1",
+      "number": 1,
+      "text": "Cała społeczność podniosła głos i wydali swój głos, a lud płakał tamtej nocy.",
+      "sourceRefs": [
+        "orig.NUM.14.1"
+      ]
+    },
+    {
+      "id": "NUM.14.2",
+      "number": 2,
+      "text": "Wszyscy synowie Izraela szemrali przeciw Mojżeszowi i przeciw Aaronowi, a cała społeczność powiedziała do nich: „Obyśmy umarli w ziemi Egiptu albo obyśmy umarli na tej pustyni!",
+      "sourceRefs": [
+        "orig.NUM.14.2"
+      ]
+    },
+    {
+      "id": "NUM.14.3",
+      "number": 3,
+      "text": "Dlaczego PAN przyprowadza nas do tej ziemi, abyśmy padli od miecza? Nasze żony i nasze dzieci staną się łupem. Czy nie lepiej nam wrócić do Egiptu?”",
+      "sourceRefs": [
+        "orig.NUM.14.3"
+      ]
+    },
+    {
+      "id": "NUM.14.4",
+      "number": 4,
+      "text": "I mówili jeden do swego brata: „Ustanówmy głowę i wróćmy do Egiptu”.",
+      "sourceRefs": [
+        "orig.NUM.14.4"
+      ]
+    },
+    {
+      "id": "NUM.14.5",
+      "number": 5,
+      "text": "Mojżesz i Aaron padli na swoje twarze przed całym zgromadzeniem społeczności synów Izraela.",
+      "sourceRefs": [
+        "orig.NUM.14.5"
+      ]
+    },
+    {
+      "id": "NUM.14.6",
+      "number": 6,
+      "text": "Jozue, syn Nuna, i Kaleb, syn Jefunnego, spośród tych, którzy badali ziemię, rozdarli swoje szaty",
+      "sourceRefs": [
+        "orig.NUM.14.6"
+      ]
+    },
+    {
+      "id": "NUM.14.7",
+      "number": 7,
+      "text": "i powiedzieli do całej społeczności synów Izraela: „Ziemia, przez którą przeszliśmy, aby ją zbadać, jest ziemią bardzo, bardzo dobrą.",
+      "sourceRefs": [
+        "orig.NUM.14.7"
+      ]
+    },
+    {
+      "id": "NUM.14.8",
+      "number": 8,
+      "text": "Jeśli PAN ma w nas upodobanie, przyprowadzi nas do tej ziemi i da ją nam — ziemię, która opływa mlekiem i miodem.",
+      "sourceRefs": [
+        "orig.NUM.14.8"
+      ]
+    },
+    {
+      "id": "NUM.14.9",
+      "number": 9,
+      "text": "Tylko nie buntujcie się przeciw PANU i wy nie bójcie się ludu tej ziemi, gdyż są naszym chlebem; ich cień odszedł od nich, a PAN jest z nami. Nie bójcie się ich”.",
+      "sourceRefs": [
+        "orig.NUM.14.9"
+      ]
+    },
+    {
+      "id": "NUM.14.10",
+      "number": 10,
+      "text": "Cała społeczność powiedziała, aby ukamienować ich kamieniami, lecz chwała PANA ukazała się w Namiocie Spotkania wszystkim synom Izraela.",
+      "sourceRefs": [
+        "orig.NUM.14.10"
+      ]
+    },
+    {
+      "id": "NUM.14.11",
+      "number": 11,
+      "text": "PAN powiedział do Mojżesza: „Jak długo ten lud będzie Mną pogardzał? I jak długo nie będą Mi wierzyć wobec wszystkich znaków, które uczyniłem pośród niego?",
+      "sourceRefs": [
+        "orig.NUM.14.11"
+      ]
+    },
+    {
+      "id": "NUM.14.12",
+      "number": 12,
+      "text": "Uderzę go zarazą i wydziedziczę go, a ciebie uczynię narodem większym i potężniejszym od niego”.",
+      "sourceRefs": [
+        "orig.NUM.14.12"
+      ]
+    },
+    {
+      "id": "NUM.14.13",
+      "number": 13,
+      "text": "Mojżesz powiedział do PANA: „Usłyszą o tym Egipcjanie, gdyż swoją mocą wyprowadziłeś ten lud spośród nich,",
+      "sourceRefs": [
+        "orig.NUM.14.13"
+      ]
+    },
+    {
+      "id": "NUM.14.14",
+      "number": 14,
+      "text": "i powiedzą mieszkańcowi tej ziemi. Usłyszeli, że Ty, PANIE, jesteś pośród tego ludu, że oko w oko ukazujesz się Ty, PANIE, i Twój obłok stoi nad nimi, i idziesz przed nimi w słupie obłoku we dnie i w słupie ognia w nocy.",
+      "sourceRefs": [
+        "orig.NUM.14.14"
+      ]
+    },
+    {
+      "id": "NUM.14.15",
+      "number": 15,
+      "text": "Jeśli zabijesz ten lud jak jednego człowieka, narody, które usłyszały wieść o Tobie, powiedzą:",
+      "sourceRefs": [
+        "orig.NUM.14.15"
+      ]
+    },
+    {
+      "id": "NUM.14.16",
+      "number": 16,
+      "text": "»PAN nie mógł przyprowadzić tego ludu do ziemi, którą im przysiągł, dlatego wyrżnął ich na pustyni«.",
+      "sourceRefs": [
+        "orig.NUM.14.16"
+      ]
+    },
+    {
+      "id": "NUM.14.17",
+      "number": 17,
+      "text": "Teraz więc niech się okaże wielka moc Pana, jak powiedziałeś:",
+      "sourceRefs": [
+        "orig.NUM.14.17"
+      ]
+    },
+    {
+      "id": "NUM.14.18",
+      "number": 18,
+      "text": "»PAN jest nieskory do gniewu i wielki w łaskawości, przebaczający winę i przestępstwo, lecz winnego nie pozostawi bez kary; nawiedza winę ojców na synach, na trzecim i na czwartym pokoleniu«.",
+      "sourceRefs": [
+        "orig.NUM.14.18"
+      ]
+    },
+    {
+      "id": "NUM.14.19",
+      "number": 19,
+      "text": "Przebacz, proszę, winę tego ludu według wielkości Twojej łaskawości i tak, jak przebaczałeś temu ludowi od Egiptu aż dotąd”.",
+      "sourceRefs": [
+        "orig.NUM.14.19"
+      ]
+    },
+    {
+      "id": "NUM.14.20",
+      "number": 20,
+      "text": "PAN powiedział: „Przebaczyłem według twojego słowa.",
+      "sourceRefs": [
+        "orig.NUM.14.20"
+      ]
+    },
+    {
+      "id": "NUM.14.21",
+      "number": 21,
+      "text": "Lecz jak żyję Ja i jak chwała PANA napełni całą ziemię,",
+      "sourceRefs": [
+        "orig.NUM.14.21"
+      ]
+    },
+    {
+      "id": "NUM.14.22",
+      "number": 22,
+      "text": "wszyscy ludzie, którzy widzieli Moją chwałę i Moje znaki, które uczyniłem w Egipcie i na pustyni, a wystawiali Mnie na próbę już dziesięć razy i nie słuchali Mojego głosu,",
+      "sourceRefs": [
+        "orig.NUM.14.22"
+      ]
+    },
+    {
+      "id": "NUM.14.23",
+      "number": 23,
+      "text": "nie zobaczą ziemi, którą przysiągłem ich ojcom; wszyscy, którzy Mną pogardzają, nie zobaczą jej.",
+      "sourceRefs": [
+        "orig.NUM.14.23"
+      ]
+    },
+    {
+      "id": "NUM.14.24",
+      "number": 24,
+      "text": "Lecz Mój sługa Kaleb — ponieważ był w nim inny duch i poszedł za Mną w pełni — przyprowadzę go do ziemi, do której wszedł, a jego potomstwo weźmie ją w posiadanie.",
+      "sourceRefs": [
+        "orig.NUM.14.24"
+      ]
+    },
+    {
+      "id": "NUM.14.25",
+      "number": 25,
+      "text": "Amalekici i Kananejczycy mieszkają w dolinie; jutro zawróćcie i wyruszcie na pustynię drogą Morza Czerwonego”.",
+      "sourceRefs": [
+        "orig.NUM.14.25"
+      ]
+    },
+    {
+      "id": "NUM.14.26",
+      "number": 26,
+      "text": "PAN przemówił do Mojżesza i do Aarona, mówiąc:",
+      "sourceRefs": [
+        "orig.NUM.14.26"
+      ]
+    },
+    {
+      "id": "NUM.14.27",
+      "number": 27,
+      "text": "„Jak długo jeszcze ta zła społeczność będzie szemrać przeciw Mnie? Słyszałem szemranie synów Izraela, którymi szemrają przeciw Mnie.",
+      "sourceRefs": [
+        "orig.NUM.14.27"
+      ]
+    },
+    {
+      "id": "NUM.14.28",
+      "number": 28,
+      "text": "Powiedz im: »Jak żyję Ja — wyrocznia PANA — czyż nie tak uczynię wam, jak mówiliście do Moich uszu?",
+      "sourceRefs": [
+        "orig.NUM.14.28"
+      ]
+    },
+    {
+      "id": "NUM.14.29",
+      "number": 29,
+      "text": "Na tej pustyni padną wasze trupy — wszyscy wasi spisani, według całej waszej liczby, od dwudziestu lat wzwyż, którzy szemraliście przeciw Mnie.",
+      "sourceRefs": [
+        "orig.NUM.14.29"
+      ]
+    },
+    {
+      "id": "NUM.14.30",
+      "number": 30,
+      "text": "Nie wejdziecie do ziemi, co do której podniosłem Moją rękę, aby was w niej osiedlić, oprócz Kaleba, syna Jefunnego, i Jozuego, syna Nuna.",
+      "sourceRefs": [
+        "orig.NUM.14.30"
+      ]
+    },
+    {
+      "id": "NUM.14.31",
+      "number": 31,
+      "text": "A wasze dzieci, o których powiedzieliście, że staną się łupem — je przyprowadzę i poznają ziemię, którą wzgardziliście.",
+      "sourceRefs": [
+        "orig.NUM.14.31"
+      ]
+    },
+    {
+      "id": "NUM.14.32",
+      "number": 32,
+      "text": "A wasze trupy, wy — padną na tej pustyni.",
+      "sourceRefs": [
+        "orig.NUM.14.32"
+      ]
+    },
+    {
+      "id": "NUM.14.33",
+      "number": 33,
+      "text": "Wasi synowie będą pasterzami na pustyni czterdzieści lat i poniosą waszą niewierność, aż wasze trupy dopełnią się na pustyni.",
+      "sourceRefs": [
+        "orig.NUM.14.33"
+      ]
+    },
+    {
+      "id": "NUM.14.34",
+      "number": 34,
+      "text": "Według liczby dni, w których badaliście ziemię — czterdzieści dni — dzień za rok, dzień za rok, poniesiecie wasze winy czterdzieści lat i poznacie Moją niechęć.",
+      "sourceRefs": [
+        "orig.NUM.14.34"
+      ]
+    },
+    {
+      "id": "NUM.14.35",
+      "number": 35,
+      "text": "Ja, PAN, powiedziałem: czyż nie to uczynię całej tej złej społeczności, która zgromadziła się przeciw Mnie? Na tej pustyni zostaną wytraceni i tam umrą”.",
+      "sourceRefs": [
+        "orig.NUM.14.35"
+      ]
+    },
+    {
+      "id": "NUM.14.36",
+      "number": 36,
+      "text": "A ludzie, których Mojżesz wysłał, aby zbadali ziemię, wrócili i pobudzili całą społeczność do szemrania przeciw niemu, rozgłaszając złą wieść o ziemi.",
+      "sourceRefs": [
+        "orig.NUM.14.36"
+      ]
+    },
+    {
+      "id": "NUM.14.37",
+      "number": 37,
+      "text": "Ci ludzie, którzy rozgłosili złą wieść o ziemi, umarli od plagi przed PANEM.",
+      "sourceRefs": [
+        "orig.NUM.14.37"
+      ]
+    },
+    {
+      "id": "NUM.14.38",
+      "number": 38,
+      "text": "Jozue, syn Nuna, i Kaleb, syn Jefunnego, pozostali przy życiu spośród tych ludzi, którzy poszli zbadać ziemię.",
+      "sourceRefs": [
+        "orig.NUM.14.38"
+      ]
+    },
+    {
+      "id": "NUM.14.39",
+      "number": 39,
+      "text": "Mojżesz powiedział te słowa do wszystkich synów Izraela, a lud bardzo się smucił.",
+      "sourceRefs": [
+        "orig.NUM.14.39"
+      ]
+    },
+    {
+      "id": "NUM.14.40",
+      "number": 40,
+      "text": "Wstali wcześnie rano i weszli na szczyt góry, mówiąc: „Oto jesteśmy i pójdziemy na miejsce, o którym powiedział PAN, gdyż zgrzeszyliśmy”.",
+      "sourceRefs": [
+        "orig.NUM.14.40"
+      ]
+    },
+    {
+      "id": "NUM.14.41",
+      "number": 41,
+      "text": "Mojżesz powiedział: „Dlaczego przekraczacie słowo PANA? To się nie powiedzie.",
+      "sourceRefs": [
+        "orig.NUM.14.41"
+      ]
+    },
+    {
+      "id": "NUM.14.42",
+      "number": 42,
+      "text": "Nie wchodźcie, gdyż PANA nie ma pośród was, abyście nie zostali pobici przed waszymi wrogami.",
+      "sourceRefs": [
+        "orig.NUM.14.42"
+      ]
+    },
+    {
+      "id": "NUM.14.43",
+      "number": 43,
+      "text": "Amalekici i Kananejczycy są tam przed wami i padniecie od miecza, gdyż odwróciliście się od PANA, a PAN nie będzie z wami”.",
+      "sourceRefs": [
+        "orig.NUM.14.43"
+      ]
+    },
+    {
+      "id": "NUM.14.44",
+      "number": 44,
+      "text": "Lecz oni zuchwale weszli na szczyt góry, a Arka Przymierza PANA i Mojżesz nie ruszyli się spośród obozu.",
+      "sourceRefs": [
+        "orig.NUM.14.44"
+      ]
+    },
+    {
+      "id": "NUM.14.45",
+      "number": 45,
+      "text": "Amalekici i Kananejczycy, mieszkający na tej górze, zeszli, pobili ich i rozgromili ich aż do Chormy.",
+      "sourceRefs": [
+        "orig.NUM.14.45"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.NUM.14.1",
+      "verseNumber": 1,
+      "text": "וַתִּשָּׂא כָּל־הָעֵדָה וַֽיִּתְּנוּ אֶת־קוֹלָם וַיִּבְכּוּ הָעָם בַּלַּיְלָה הַהֽוּא ׃ Lematy: וַתִּשָּׂא (5375); כָּל (3605); הָעֵדָה (5712); וַֽיִּתְּנוּ (5414); אֶת (853); קוֹלָם (6963); וַיִּבְכּוּ (1058); הָעָם (5971); בַּלַּיְלָה (3915); הַהֽוּא (1931)."
+    },
+    {
+      "id": "orig.NUM.14.2",
+      "verseNumber": 2,
+      "text": "וַיִּלֹּנוּ עַל־מֹשֶׁה וְעַֽל־אַהֲרֹן כֹּל בְּנֵי יִשְׂרָאֵל וַֽיֹּאמְרוּ אֲלֵהֶם כָּל־הָעֵדָה לוּ־מַתְנוּ בְּאֶרֶץ מִצְרַיִם אוֹ בַּמִּדְבָּר הַזֶּה לוּ־מָֽתְנוּ ׃ Lematy: וַיִּלֹּנוּ (3885); עַל (5921); מֹשֶׁה (4872); וְעַֽל (5921); אַהֲרֹן (175); כֹּל (3605); בְּנֵי (1121); יִשְׂרָאֵל (3478); וַֽיֹּאמְרוּ (559); אֲלֵהֶם (413); כָּל (3605); הָעֵדָה (5712); לוּ (3863); מַתְנוּ (4191); בְּאֶרֶץ (776); מִצְרַיִם (4714); אוֹ (176); בַּמִּדְבָּר (4057); הַזֶּה (2088); לוּ (3863); מָֽתְנוּ (4191)."
+    },
+    {
+      "id": "orig.NUM.14.3",
+      "verseNumber": 3,
+      "text": "וְלָמָה יְהוָה מֵבִיא אֹתָנוּ אֶל־הָאָרֶץ הַזֹּאת לִנְפֹּל בַּחֶרֶב נָשֵׁינוּ וְטַפֵּנוּ יִהְיוּ לָבַז הֲלוֹא טוֹב לָנוּ שׁוּב מִצְרָֽיְמָה ׃ Lematy: וְלָמָה (4100); יְהוָה (3068); מֵבִיא (935); אֹתָנוּ (853); אֶל (413); הָאָרֶץ (776); הַזֹּאת (2063); לִנְפֹּל (5307); בַּחֶרֶב (2719); נָשֵׁינוּ (802); וְטַפֵּנוּ (2945); יִהְיוּ (1961); לָבַז (957); הֲלוֹא (3808); טוֹב (2896); לָנוּ (—); שׁוּב (7725); מִצְרָֽיְמָה (4714)."
+    },
+    {
+      "id": "orig.NUM.14.4",
+      "verseNumber": 4,
+      "text": "וַיֹּאמְרוּ אִישׁ אֶל־אָחִיו נִתְּנָה רֹאשׁ וְנָשׁוּבָה מִצְרָֽיְמָה ׃ Lematy: וַיֹּאמְרוּ (559); אִישׁ (376); אֶל (413); אָחִיו (251); נִתְּנָה (5414); רֹאשׁ (7218); וְנָשׁוּבָה (7725); מִצְרָֽיְמָה (4714)."
+    },
+    {
+      "id": "orig.NUM.14.5",
+      "verseNumber": 5,
+      "text": "וַיִּפֹּל מֹשֶׁה וְאַהֲרֹן עַל־פְּנֵיהֶם לִפְנֵי כָּל־קְהַל עֲדַת בְּנֵי יִשְׂרָאֵֽל ׃ Lematy: וַיִּפֹּל (5307); מֹשֶׁה (4872); וְאַהֲרֹן (175); עַל (5921); פְּנֵיהֶם (6440); לִפְנֵי (6440); כָּל (3605); קְהַל (6951); עֲדַת (5712); בְּנֵי (1121); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.NUM.14.6",
+      "verseNumber": 6,
+      "text": "וִיהוֹשֻׁעַ בִּן־נוּן וְכָלֵב בֶּן־יְפֻנֶּה מִן־הַתָּרִים אֶת־הָאָרֶץ קָרְעוּ בִּגְדֵיהֶֽם ׃ Lematy: וִיהוֹשֻׁעַ (3091); בִּן (1121); נוּן (5126); וְכָלֵב (3612); בֶּן (1121); יְפֻנֶּה (3312); מִן (4480); הַתָּרִים (8446); אֶת (853); הָאָרֶץ (776); קָרְעוּ (7167); בִּגְדֵיהֶֽם (899)."
+    },
+    {
+      "id": "orig.NUM.14.7",
+      "verseNumber": 7,
+      "text": "וַיֹּאמְרוּ אֶל־כָּל־עֲדַת בְּנֵֽי־יִשְׂרָאֵל לֵאמֹר הָאָרֶץ אֲשֶׁר עָבַרְנוּ בָהּ לָתוּר אֹתָהּ טוֹבָה הָאָרֶץ מְאֹד מְאֹֽד ׃ Lematy: וַיֹּאמְרוּ (559); אֶל (413); כָּל (3605); עֲדַת (5712); בְּנֵֽי (1121); יִשְׂרָאֵל (3478); לֵאמֹר (559); הָאָרֶץ (776); אֲשֶׁר (834); עָבַרְנוּ (5674); בָהּ (—); לָתוּר (8446); אֹתָהּ (853); טוֹבָה (2896); הָאָרֶץ (776); מְאֹד (3966); מְאֹֽד (3966)."
+    },
+    {
+      "id": "orig.NUM.14.8",
+      "verseNumber": 8,
+      "text": "אִם־חָפֵץ בָּנוּ יְהוָה וְהֵבִיא אֹתָנוּ אֶל־הָאָרֶץ הַזֹּאת וּנְתָנָהּ לָנוּ אֶרֶץ אֲשֶׁר־הִוא זָבַת חָלָב וּדְבָֽשׁ ׃ Lematy: אִם (518); חָפֵץ (2654); בָּנוּ (—); יְהוָה (3068); וְהֵבִיא (935); אֹתָנוּ (853); אֶל (413); הָאָרֶץ (776); הַזֹּאת (2063); וּנְתָנָהּ (5414); לָנוּ (—); אֶרֶץ (776); אֲשֶׁר (834); הִוא (1931); זָבַת (2100); חָלָב (2461); וּדְבָֽשׁ (1706)."
+    },
+    {
+      "id": "orig.NUM.14.9",
+      "verseNumber": 9,
+      "text": "אַךְ בַּֽיהוָה אַל־תִּמְרֹדוּ וְאַתֶּם אַל־תִּֽירְאוּ אֶת־עַם הָאָרֶץ כִּי לַחְמֵנוּ הֵם סָר צִלָּם מֵעֲלֵיהֶם וַֽיהוָה אִתָּנוּ אַל־תִּירָאֻֽם ׃ Lematy: אַךְ (389); בַּֽיהוָה (3068); אַל (408); תִּמְרֹדוּ (4775); וְאַתֶּם (859); אַל (408); תִּֽירְאוּ (3372); אֶת (853); עַם (5971); הָאָרֶץ (776); כִּי (3588); לַחְמֵנוּ (3899); הֵם (1992); סָר (5493); צִלָּם (6738); מֵעֲלֵיהֶם (5921); וַֽיהוָה (3068); אִתָּנוּ (854); אַל (408); תִּירָאֻֽם (3372)."
+    },
+    {
+      "id": "orig.NUM.14.10",
+      "verseNumber": 10,
+      "text": "וַיֹּֽאמְרוּ כָּל־הָעֵדָה לִרְגּוֹם אֹתָם בָּאֲבָנִים וּכְבוֹד יְהוָה נִרְאָה בְּאֹהֶל מוֹעֵד אֶֽל־כָּל־בְּנֵי יִשְׂרָאֵֽל ׃ פ Lematy: וַיֹּֽאמְרוּ (559); כָּל (3605); הָעֵדָה (5712); לִרְגּוֹם (7275); אֹתָם (853); בָּאֲבָנִים (68); וּכְבוֹד (3519); יְהוָה (3068); נִרְאָה (7200); בְּאֹהֶל (168); מוֹעֵד (4150); אֶֽל (413); כָּל (3605); בְּנֵי (1121); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.NUM.14.11",
+      "verseNumber": 11,
+      "text": "וַיֹּאמֶר יְהוָה אֶל־מֹשֶׁה עַד־אָנָה יְנַאֲצֻנִי הָעָם הַזֶּה וְעַד־אָנָה לֹא־יַאֲמִינוּ בִי בְּכֹל הָֽאֹתוֹת אֲשֶׁר עָשִׂיתִי בְּקִרְבּֽוֹ ׃ Lematy: וַיֹּאמֶר (559); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); עַד (5704); אָנָה (575); יְנַאֲצֻנִי (5006); הָעָם (5971); הַזֶּה (2088); וְעַד (5704); אָנָה (575); לֹא (3808); יַאֲמִינוּ (539); בִי (—); בְּכֹל (3605); הָֽאֹתוֹת (226); אֲשֶׁר (834); עָשִׂיתִי (6213); בְּקִרְבּֽוֹ (7130)."
+    },
+    {
+      "id": "orig.NUM.14.12",
+      "verseNumber": 12,
+      "text": "אַכֶּנּוּ בַדֶּבֶר וְאוֹרִשֶׁנּוּ וְאֶֽעֱשֶׂה אֹֽתְךָ לְגוֹי־גָּדוֹל וְעָצוּם מִמֶּֽנּוּ ׃ Lematy: אַכֶּנּוּ (5221); בַדֶּבֶר (1698); וְאוֹרִשֶׁנּוּ (3423); וְאֶֽעֱשֶׂה (6213); אֹֽתְךָ (853); לְגוֹי (1471); גָּדוֹל (1419); וְעָצוּם (6099); מִמֶּֽנּוּ (4480)."
+    },
+    {
+      "id": "orig.NUM.14.13",
+      "verseNumber": 13,
+      "text": "וַיֹּאמֶר מֹשֶׁה אֶל־יְהוָה וְשָׁמְעוּ מִצְרַיִם כִּֽי־הֶעֱלִיתָ בְכֹחֲךָ אֶת־הָעָם הַזֶּה מִקִּרְבּֽוֹ ׃ Lematy: וַיֹּאמֶר (559); מֹשֶׁה (4872); אֶל (413); יְהוָה (3068); וְשָׁמְעוּ (8085); מִצְרַיִם (4713); כִּֽי (3588); הֶעֱלִיתָ (5927); בְכֹחֲךָ (3581); אֶת (853); הָעָם (5971); הַזֶּה (2088); מִקִּרְבּֽוֹ (7130)."
+    },
+    {
+      "id": "orig.NUM.14.14",
+      "verseNumber": 14,
+      "text": "וְאָמְרוּ אֶל־יוֹשֵׁב הָאָרֶץ הַזֹּאת שָֽׁמְעוּ כִּֽי־אַתָּה יְהוָה בְּקֶרֶב הָעָם הַזֶּה אֲשֶׁר־עַיִן בְּעַיִן נִרְאָה ׀ אַתָּה יְהוָה וַעֲנָֽנְךָ עֹמֵד עֲלֵהֶם וּבְעַמֻּד עָנָן אַתָּה הֹלֵךְ לִפְנֵיהֶם יוֹמָם וּבְעַמּוּד אֵשׁ לָֽיְלָה ׃ Lematy: וְאָמְרוּ (559); אֶל (413); יוֹשֵׁב (3427); הָאָרֶץ (776); הַזֹּאת (2063); שָֽׁמְעוּ (8085); כִּֽי (3588); אַתָּה (859); יְהוָה (3068); בְּקֶרֶב (7130); הָעָם (5971); הַזֶּה (2088); אֲשֶׁר (834); עַיִן (5869); בְּעַיִן (5869); נִרְאָה (7200); אַתָּה (859); יְהוָה (3068); וַעֲנָֽנְךָ (6051); עֹמֵד (5975); עֲלֵהֶם (5921); וּבְעַמֻּד (5982); עָנָן (6051); אַתָּה (859); הֹלֵךְ (1980); לִפְנֵיהֶם (6440); יוֹמָם (3119); וּבְעַמּוּד (5982); אֵשׁ (784); לָֽיְלָה (3915)."
+    },
+    {
+      "id": "orig.NUM.14.15",
+      "verseNumber": 15,
+      "text": "וְהֵמַתָּה אֶת־הָעָם הַזֶּה כְּאִישׁ אֶחָד וְאָֽמְרוּ הַגּוֹיִם אֲשֶׁר־שָׁמְעוּ אֶֽת־שִׁמְעֲךָ לֵאמֹֽר ׃ Lematy: וְהֵמַתָּה (4191); אֶת (853); הָעָם (5971); הַזֶּה (2088); כְּאִישׁ (376); אֶחָד (259); וְאָֽמְרוּ (559); הַגּוֹיִם (1471); אֲשֶׁר (834); שָׁמְעוּ (8085); אֶֽת (853); שִׁמְעֲךָ (8088); לֵאמֹֽר (559)."
+    },
+    {
+      "id": "orig.NUM.14.16",
+      "verseNumber": 16,
+      "text": "מִבִּלְתִּי יְכֹלֶת יְהוָה לְהָבִיא אֶת־הָעָם הַזֶּה אֶל־הָאָרֶץ אֲשֶׁר־נִשְׁבַּע לָהֶם וַיִּשְׁחָטֵם בַּמִּדְבָּֽר ׃ Lematy: מִבִּלְתִּי (1115); יְכֹלֶת (3201); יְהוָה (3068); לְהָבִיא (935); אֶת (853); הָעָם (5971); הַזֶּה (2088); אֶל (413); הָאָרֶץ (776); אֲשֶׁר (834); נִשְׁבַּע (7650); לָהֶם (—); וַיִּשְׁחָטֵם (7819); בַּמִּדְבָּֽר (4057)."
+    },
+    {
+      "id": "orig.NUM.14.17",
+      "verseNumber": 17,
+      "text": "וְעַתָּה יִגְדַּל־נָא כֹּחַ אֲדֹנָי כַּאֲשֶׁר דִּבַּרְתָּ לֵאמֹֽר ׃ Lematy: וְעַתָּה (6258); יִגְדַּל (1431); נָא (4994); כֹּחַ (3581); אֲדֹנָי (136); כַּאֲשֶׁר (834); דִּבַּרְתָּ (1696); לֵאמֹֽר (559)."
+    },
+    {
+      "id": "orig.NUM.14.18",
+      "verseNumber": 18,
+      "text": "יְהוָה אֶרֶךְ אַפַּיִם וְרַב־חֶסֶד נֹשֵׂא עָוֺן וָפָשַׁע וְנַקֵּה לֹא יְנַקֶּה פֹּקֵד עֲוֺן אָבוֹת עַל־בָּנִים עַל־שִׁלֵּשִׁים וְעַל־רִבֵּעִֽים ׃ Lematy: יְהוָה (3068); אֶרֶךְ (750); אַפַּיִם (639); וְרַב (7227); חֶסֶד (2617); נֹשֵׂא (5375); עָוֺן (5771); וָפָשַׁע (6588); וְנַקֵּה (5352); לֹא (3808); יְנַקֶּה (5352); פֹּקֵד (6485); עֲוֺן (5771); אָבוֹת (1); עַל (5921); בָּנִים (1121); עַל (5921); שִׁלֵּשִׁים (8029); וְעַל (5921); רִבֵּעִֽים (7256)."
+    },
+    {
+      "id": "orig.NUM.14.19",
+      "verseNumber": 19,
+      "text": "סְלַֽח־נָא לַעֲוֺן הָעָם הַזֶּה כְּגֹדֶל חַסְדֶּךָ וְכַאֲשֶׁר נָשָׂאתָה לָעָם הַזֶּה מִמִּצְרַיִם וְעַד־הֵֽנָּה ׃ Lematy: סְלַֽח (5545); נָא (4994); לַעֲוֺן (5771); הָעָם (5971); הַזֶּה (2088); כְּגֹדֶל (1433); חַסְדֶּךָ (2617); וְכַאֲשֶׁר (834); נָשָׂאתָה (5375); לָעָם (5971); הַזֶּה (2088); מִמִּצְרַיִם (4714); וְעַד (5704); הֵֽנָּה (2008)."
+    },
+    {
+      "id": "orig.NUM.14.20",
+      "verseNumber": 20,
+      "text": "וַיֹּאמֶר יְהוָה סָלַחְתִּי כִּדְבָרֶֽךָ ׃ Lematy: וַיֹּאמֶר (559); יְהוָה (3068); סָלַחְתִּי (5545); כִּדְבָרֶֽךָ (1697)."
+    },
+    {
+      "id": "orig.NUM.14.21",
+      "verseNumber": 21,
+      "text": "וְאוּלָם חַי־אָנִי וְיִמָּלֵא כְבוֹד־יְהוָה אֶת־כָּל־הָאָֽרֶץ ׃ Lematy: וְאוּלָם (199); חַי (2416); אָנִי (589); וְיִמָּלֵא (4390); כְבוֹד (3519); יְהוָה (3068); אֶת (853); כָּל (3605); הָאָֽרֶץ (776)."
+    },
+    {
+      "id": "orig.NUM.14.22",
+      "verseNumber": 22,
+      "text": "כִּי כָל־הָאֲנָשִׁים הָרֹאִים אֶת־כְּבֹדִי וְאֶת־אֹתֹתַי אֲשֶׁר־עָשִׂיתִי בְמִצְרַיִם וּבַמִּדְבָּר וַיְנַסּוּ אֹתִי זֶה עֶשֶׂר פְּעָמִים וְלֹא שָׁמְעוּ בְּקוֹלִֽי ׃ Lematy: כִּי (3588); כָל (3605); הָאֲנָשִׁים (376); הָרֹאִים (7200); אֶת (853); כְּבֹדִי (3519); וְאֶת (853); אֹתֹתַי (226); אֲשֶׁר (834); עָשִׂיתִי (6213); בְמִצְרַיִם (4714); וּבַמִּדְבָּר (4057); וַיְנַסּוּ (5254); אֹתִי (853); זֶה (2088); עֶשֶׂר (6235); פְּעָמִים (6471); וְלֹא (3808); שָׁמְעוּ (8085); בְּקוֹלִֽי (6963)."
+    },
+    {
+      "id": "orig.NUM.14.23",
+      "verseNumber": 23,
+      "text": "אִם־יִרְאוּ אֶת־הָאָרֶץ אֲשֶׁר נִשְׁבַּעְתִּי לַאֲבֹתָם וְכָל־מְנַאֲצַי לֹא יִרְאֽוּהָ ׃ Lematy: אִם (518); יִרְאוּ (7200); אֶת (853); הָאָרֶץ (776); אֲשֶׁר (834); נִשְׁבַּעְתִּי (7650); לַאֲבֹתָם (1); וְכָל (3605); מְנַאֲצַי (5006); לֹא (3808); יִרְאֽוּהָ (7200)."
+    },
+    {
+      "id": "orig.NUM.14.24",
+      "verseNumber": 24,
+      "text": "וְעַבְדִּי כָלֵב עֵקֶב הָֽיְתָה רוּחַ אַחֶרֶת עִמּוֹ וַיְמַלֵּא אַחֲרָי וַהֲבִֽיאֹתִיו אֶל־הָאָרֶץ אֲשֶׁר־בָּא שָׁמָּה וְזַרְעוֹ יוֹרִשֶֽׁנָּה ׃ Lematy: וְעַבְדִּי (5650); כָלֵב (3612); עֵקֶב (6118); הָֽיְתָה (1961); רוּחַ (7307); אַחֶרֶת (312); עִמּוֹ (5973); וַיְמַלֵּא (4390); אַחֲרָי (310); וַהֲבִֽיאֹתִיו (935); אֶל (413); הָאָרֶץ (776); אֲשֶׁר (834); בָּא (935); שָׁמָּה (8033); וְזַרְעוֹ (2233); יוֹרִשֶֽׁנָּה (3423)."
+    },
+    {
+      "id": "orig.NUM.14.25",
+      "verseNumber": 25,
+      "text": "וְהָֽעֲמָלֵקִי וְהַֽכְּנַעֲנִי יוֹשֵׁב בָּעֵמֶק מָחָר פְּנוּ וּסְעוּ לָכֶם הַמִּדְבָּר דֶּרֶךְ יַם־סֽוּף ׃ פ Lematy: וְהָֽעֲמָלֵקִי (6003); וְהַֽכְּנַעֲנִי (3669); יוֹשֵׁב (3427); בָּעֵמֶק (6010); מָחָר (4279); פְּנוּ (6437); וּסְעוּ (5265); לָכֶם (—); הַמִּדְבָּר (4057); דֶּרֶךְ (1870); יַם (3220); סֽוּף (5488)."
+    },
+    {
+      "id": "orig.NUM.14.26",
+      "verseNumber": 26,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה וְאֶֽל־אַהֲרֹן לֵאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); וְאֶֽל (413); אַהֲרֹן (175); לֵאמֹֽר (559)."
+    },
+    {
+      "id": "orig.NUM.14.27",
+      "verseNumber": 27,
+      "text": "עַד־מָתַי לָעֵדָה הָֽרָעָה הַזֹּאת אֲשֶׁר הֵמָּה מַלִּינִים עָלָי אֶת־תְּלֻנּוֹת בְּנֵי יִשְׂרָאֵל אֲשֶׁר הֵמָּה מַלִּינִים עָלַי שָׁמָֽעְתִּי ׃ Lematy: עַד (5704); מָתַי (4970); לָעֵדָה (5712); הָֽרָעָה (7451); הַזֹּאת (2063); אֲשֶׁר (834); הֵמָּה (1992); מַלִּינִים (3885); עָלָי (5921); אֶת (853); תְּלֻנּוֹת (8519); בְּנֵי (1121); יִשְׂרָאֵל (3478); אֲשֶׁר (834); הֵמָּה (1992); מַלִּינִים (3885); עָלַי (5921); שָׁמָֽעְתִּי (8085)."
+    },
+    {
+      "id": "orig.NUM.14.28",
+      "verseNumber": 28,
+      "text": "אֱמֹר אֲלֵהֶם חַי־אָנִי נְאֻם־יְהוָה אִם־לֹא כַּאֲשֶׁר דִּבַּרְתֶּם בְּאָזְנָי כֵּן אֶֽעֱשֶׂה לָכֶֽם ׃ Lematy: אֱמֹר (559); אֲלֵהֶם (413); חַי (2416); אָנִי (589); נְאֻם (5002); יְהוָה (3068); אִם (518); לֹא (3808); כַּאֲשֶׁר (834); דִּבַּרְתֶּם (1696); בְּאָזְנָי (241); כֵּן (3651); אֶֽעֱשֶׂה (6213); לָכֶֽם (—)."
+    },
+    {
+      "id": "orig.NUM.14.29",
+      "verseNumber": 29,
+      "text": "בַּמִּדְבָּר הַזֶּה יִפְּלוּ פִגְרֵיכֶם וְכָל־פְּקֻדֵיכֶם לְכָל־מִסְפַּרְכֶם מִבֶּן עֶשְׂרִים שָׁנָה וָמָעְלָה אֲשֶׁר הֲלִֽינֹתֶם עָלָֽי ׃ Lematy: בַּמִּדְבָּר (4057); הַזֶּה (2088); יִפְּלוּ (5307); פִגְרֵיכֶם (6297); וְכָל (3605); פְּקֻדֵיכֶם (6485); לְכָל (3605); מִסְפַּרְכֶם (4557); מִבֶּן (1121); עֶשְׂרִים (6242); שָׁנָה (8141); וָמָעְלָה (4605); אֲשֶׁר (834); הֲלִֽינֹתֶם (3885); עָלָֽי (5921)."
+    },
+    {
+      "id": "orig.NUM.14.30",
+      "verseNumber": 30,
+      "text": "אִם־אַתֶּם תָּבֹאוּ אֶל־הָאָרֶץ אֲשֶׁר נָשָׂאתִי אֶת־יָדִי לְשַׁכֵּן אֶתְכֶם בָּהּ כִּי אִם־כָּלֵב בֶּן־יְפֻנֶּה וִיהוֹשֻׁעַ בִּן־נֽוּן ׃ Lematy: אִם (518); אַתֶּם (859); תָּבֹאוּ (935); אֶל (413); הָאָרֶץ (776); אֲשֶׁר (834); נָשָׂאתִי (5375); אֶת (853); יָדִי (3027); לְשַׁכֵּן (7931); אֶתְכֶם (853); בָּהּ (—); כִּי (3588); אִם (518); כָּלֵב (3612); בֶּן (1121); יְפֻנֶּה (3312); וִיהוֹשֻׁעַ (3091); בִּן (1121); נֽוּן (5126)."
+    },
+    {
+      "id": "orig.NUM.14.31",
+      "verseNumber": 31,
+      "text": "וְטַפְּכֶם אֲשֶׁר אֲמַרְתֶּם לָבַז יִהְיֶה וְהֵבֵיאתִי אֹתָם וְיָֽדְעוּ אֶת־הָאָרֶץ אֲשֶׁר מְאַסְתֶּם בָּֽהּ ׃ Lematy: וְטַפְּכֶם (2945); אֲשֶׁר (834); אֲמַרְתֶּם (559); לָבַז (957); יִהְיֶה (1961); וְהֵבֵיאתִי (935); אֹתָם (853); וְיָֽדְעוּ (3045); אֶת (853); הָאָרֶץ (776); אֲשֶׁר (834); מְאַסְתֶּם (3988); בָּֽהּ (—)."
+    },
+    {
+      "id": "orig.NUM.14.32",
+      "verseNumber": 32,
+      "text": "וּפִגְרֵיכֶם אַתֶּם יִפְּלוּ בַּמִּדְבָּר הַזֶּֽה ׃ Lematy: וּפִגְרֵיכֶם (6297); אַתֶּם (859); יִפְּלוּ (5307); בַּמִּדְבָּר (4057); הַזֶּֽה (2088)."
+    },
+    {
+      "id": "orig.NUM.14.33",
+      "verseNumber": 33,
+      "text": "וּבְנֵיכֶם יִהְיוּ רֹעִים בַּמִּדְבָּר אַרְבָּעִים שָׁנָה וְנָשְׂאוּ אֶת־זְנוּתֵיכֶם עַד־תֹּם פִּגְרֵיכֶם בַּמִּדְבָּֽר ׃ Lematy: וּבְנֵיכֶם (1121); יִהְיוּ (1961); רֹעִים (7462); בַּמִּדְבָּר (4057); אַרְבָּעִים (705); שָׁנָה (8141); וְנָשְׂאוּ (5375); אֶת (853); זְנוּתֵיכֶם (2184); עַד (5704); תֹּם (8552); פִּגְרֵיכֶם (6297); בַּמִּדְבָּֽר (4057)."
+    },
+    {
+      "id": "orig.NUM.14.34",
+      "verseNumber": 34,
+      "text": "בְּמִסְפַּר הַיָּמִים אֲשֶׁר־תַּרְתֶּם אֶת־הָאָרֶץ אַרְבָּעִים יוֹם יוֹם לַשָּׁנָה יוֹם לַשָּׁנָה תִּשְׂאוּ אֶת־עֲוֺנֹתֵיכֶם אַרְבָּעִים שָׁנָה וִֽידַעְתֶּם אֶת־תְּנוּאָתִֽי ׃ Lematy: בְּמִסְפַּר (4557); הַיָּמִים (3117); אֲשֶׁר (834); תַּרְתֶּם (8446); אֶת (853); הָאָרֶץ (776); אַרְבָּעִים (705); יוֹם (3117); יוֹם (3117); לַשָּׁנָה (8141); יוֹם (3117); לַשָּׁנָה (8141); תִּשְׂאוּ (5375); אֶת (853); עֲוֺנֹתֵיכֶם (5771); אַרְבָּעִים (705); שָׁנָה (8141); וִֽידַעְתֶּם (3045); אֶת (853); תְּנוּאָתִֽי (8569)."
+    },
+    {
+      "id": "orig.NUM.14.35",
+      "verseNumber": 35,
+      "text": "אֲנִי יְהוָה דִּבַּרְתִּי אִם־לֹא ׀ זֹאת אֶֽעֱשֶׂה לְכָל־הָעֵדָה הָֽרָעָה הַזֹּאת הַנּוֹעָדִים עָלָי בַּמִּדְבָּר הַזֶּה יִתַּמּוּ וְשָׁם יָמֻֽתוּ ׃ Lematy: אֲנִי (589); יְהוָה (3068); דִּבַּרְתִּי (1696); אִם (518); לֹא (3808); זֹאת (2063); אֶֽעֱשֶׂה (6213); לְכָל (3605); הָעֵדָה (5712); הָֽרָעָה (7451); הַזֹּאת (2063); הַנּוֹעָדִים (3259); עָלָי (5921); בַּמִּדְבָּר (4057); הַזֶּה (2088); יִתַּמּוּ (8552); וְשָׁם (8033); יָמֻֽתוּ (4191)."
+    },
+    {
+      "id": "orig.NUM.14.36",
+      "verseNumber": 36,
+      "text": "וְהָאֲנָשִׁים אֲשֶׁר־שָׁלַח מֹשֶׁה לָתוּר אֶת־הָאָרֶץ וַיָּשֻׁבוּ וַיַּלִּינוּ עָלָיו אֶת־כָּל־הָעֵדָה לְהוֹצִיא דִבָּה עַל־הָאָֽרֶץ ׃ Lematy: וְהָאֲנָשִׁים (376); אֲשֶׁר (834); שָׁלַח (7971); מֹשֶׁה (4872); לָתוּר (8446); אֶת (853); הָאָרֶץ (776); וַיָּשֻׁבוּ (7725); וַיַּלִּינוּ (3885); עָלָיו (5921); אֶת (853); כָּל (3605); הָעֵדָה (5712); לְהוֹצִיא (3318); דִבָּה (1681); עַל (5921); הָאָֽרֶץ (776)."
+    },
+    {
+      "id": "orig.NUM.14.37",
+      "verseNumber": 37,
+      "text": "וַיָּמֻתוּ הָֽאֲנָשִׁים מוֹצִאֵי דִבַּת־הָאָרֶץ רָעָה בַּמַּגֵּפָה לִפְנֵי יְהוָֽה ׃ Lematy: וַיָּמֻתוּ (4191); הָֽאֲנָשִׁים (376); מוֹצִאֵי (3318); דִבַּת (1681); הָאָרֶץ (776); רָעָה (7451); בַּמַּגֵּפָה (4046); לִפְנֵי (6440); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.NUM.14.38",
+      "verseNumber": 38,
+      "text": "וִיהוֹשֻׁעַ בִּן־נוּן וְכָלֵב בֶּן־יְפֻנֶּה חָיוּ מִן־הָאֲנָשִׁים הָהֵם הַֽהֹלְכִים לָתוּר אֶת־הָאָֽרֶץ ׃ Lematy: וִיהוֹשֻׁעַ (3091); בִּן (1121); נוּן (5126); וְכָלֵב (3612); בֶּן (1121); יְפֻנֶּה (3312); חָיוּ (2421); מִן (4480); הָאֲנָשִׁים (376); הָהֵם (1992); הַֽהֹלְכִים (1980); לָתוּר (8446); אֶת (853); הָאָֽרֶץ (776)."
+    },
+    {
+      "id": "orig.NUM.14.39",
+      "verseNumber": 39,
+      "text": "וַיְדַבֵּר מֹשֶׁה אֶת־הַדְּבָרִים הָאֵלֶּה אֶֽל־כָּל־בְּנֵי יִשְׂרָאֵל וַיִּֽתְאַבְּלוּ הָעָם מְאֹֽד ׃ Lematy: וַיְדַבֵּר (1696); מֹשֶׁה (4872); אֶת (853); הַדְּבָרִים (1697); הָאֵלֶּה (428); אֶֽל (413); כָּל (3605); בְּנֵי (1121); יִשְׂרָאֵל (3478); וַיִּֽתְאַבְּלוּ (56); הָעָם (5971); מְאֹֽד (3966)."
+    },
+    {
+      "id": "orig.NUM.14.40",
+      "verseNumber": 40,
+      "text": "וַיַּשְׁכִּמוּ בַבֹּקֶר וַיַּֽעֲלוּ אֶל־רֹאשׁ־הָהָר לֵאמֹר הִנֶּנּוּ וְעָלִינוּ אֶל־הַמָּקוֹם אֲשֶׁר־אָמַר יְהוָה כִּי חָטָֽאנוּ ׃ Lematy: וַיַּשְׁכִּמוּ (7925); בַבֹּקֶר (1242); וַיַּֽעֲלוּ (5927); אֶל (413); רֹאשׁ (7218); הָהָר (2022); לֵאמֹר (559); הִנֶּנּוּ (2005); וְעָלִינוּ (5927); אֶל (413); הַמָּקוֹם (4725); אֲשֶׁר (834); אָמַר (559); יְהוָה (3068); כִּי (3588); חָטָֽאנוּ (2398)."
+    },
+    {
+      "id": "orig.NUM.14.41",
+      "verseNumber": 41,
+      "text": "וַיֹּאמֶר מֹשֶׁה לָמָּה זֶּה אַתֶּם עֹבְרִים אֶת־פִּי יְהוָה וְהִוא לֹא תִצְלָֽח ׃ Lematy: וַיֹּאמֶר (559); מֹשֶׁה (4872); לָמָּה (4100); זֶּה (2088); אַתֶּם (859); עֹבְרִים (5674); אֶת (853); פִּי (6310); יְהוָה (3068); וְהִוא (1931); לֹא (3808); תִצְלָֽח (6743)."
+    },
+    {
+      "id": "orig.NUM.14.42",
+      "verseNumber": 42,
+      "text": "אַֽל־תַּעֲלוּ כִּי אֵין יְהוָה בְּקִרְבְּכֶם וְלֹא תִּנָּגְפוּ לִפְנֵי אֹיְבֵיכֶֽם ׃ Lematy: אַֽל (408); תַּעֲלוּ (5927); כִּי (3588); אֵין (369); יְהוָה (3068); בְּקִרְבְּכֶם (7130); וְלֹא (3808); תִּנָּגְפוּ (5062); לִפְנֵי (6440); אֹיְבֵיכֶֽם (341)."
+    },
+    {
+      "id": "orig.NUM.14.43",
+      "verseNumber": 43,
+      "text": "כִּי הָעֲמָלֵקִי וְהַכְּנַעֲנִי שָׁם לִפְנֵיכֶם וּנְפַלְתֶּם בֶּחָרֶב כִּֽי־עַל־כֵּן שַׁבְתֶּם מֵאַחֲרֵי יְהוָה וְלֹא־יִהְיֶה יְהוָה עִמָּכֶֽם ׃ Lematy: כִּי (3588); הָעֲמָלֵקִי (6003); וְהַכְּנַעֲנִי (3669); שָׁם (8033); לִפְנֵיכֶם (6440); וּנְפַלְתֶּם (5307); בֶּחָרֶב (2719); כִּֽי (3588); עַל (5921); כֵּן (3651); שַׁבְתֶּם (7725); מֵאַחֲרֵי (310); יְהוָה (3068); וְלֹא (3808); יִהְיֶה (1961); יְהוָה (3068); עִמָּכֶֽם (5973)."
+    },
+    {
+      "id": "orig.NUM.14.44",
+      "verseNumber": 44,
+      "text": "וַיַּעְפִּלוּ לַעֲלוֹת אֶל־רֹאשׁ הָהָר וַאֲרוֹן בְּרִית־יְהוָה וּמֹשֶׁה לֹא־מָשׁוּ מִקֶּרֶב הַֽמַּחֲנֶֽה ׃ Lematy: וַיַּעְפִּלוּ (6075); לַעֲלוֹת (5927); אֶל (413); רֹאשׁ (7218); הָהָר (2022); וַאֲרוֹן (727); בְּרִית (1285); יְהוָה (3068); וּמֹשֶׁה (4872); לֹא (3808); מָשׁוּ (4185); מִקֶּרֶב (7130); הַֽמַּחֲנֶֽה (4264)."
+    },
+    {
+      "id": "orig.NUM.14.45",
+      "verseNumber": 45,
+      "text": "וַיֵּרֶד הָעֲמָלֵקִי וְהַֽכְּנַעֲנִי הַיֹּשֵׁב בָּהָר הַהוּא וַיַּכּוּם וַֽיַּכְּתוּם עַד־הַֽחָרְמָֽה ׃ פ Lematy: וַיֵּרֶד (3381); הָעֲמָלֵקִי (6003); וְהַֽכְּנַעֲנִי (3669); הַיֹּשֵׁב (3427); בָּהָר (2022); הַהוּא (1931); וַיַּכּוּם (5221); וַֽיַּכְּתוּם (3807); עַד (5704); הַֽחָרְמָֽה (2767)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.NUM.14",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: noc płaczu i szemranie przeciw Mojżeszowi i Aaronowi → Jozue i Kaleb rozdzierają szaty → groźba ukamienowania i chwała PANA w Namiocie Spotkania → wstawiennictwo Mojżesza odwołujące się do imienia PANA wśród narodów i do Jego łaskawości → przebaczenie i wyrok: pokolenie spisanych nie wejdzie, dzieci wejdą, czterdzieści lat dzień za rok → śmierć ludzi złej wieści → zuchwała wyprawa bez Arki i porażka aż do Chormy.\n- וַתִּשָּׂא כָּל־הָעֵדָה וַיִּתְּנוּ אֶת־קוֹלָם (werset pierwszy) oddano dosłownie „Cała społeczność podniosła głos i wydali swój głos” — karta decyzji; עֵדָה konsekwentnie „społeczność”, קְהַל (werset piąty) „zgromadzenie”.\n- לוּ־מַתְנוּ (werset drugi) oddano „Obyśmy umarli” z zachowaniem powtórzenia; נִתְּנָה רֹאשׁ (werset czwarty) „Ustanówmy głowę” bez dopisywania „wodza”.\n- חָפֵץ בָּנוּ (werset ósmy) oddano „ma w nas upodobanie”; לַחְמֵנוּ הֵם i סָר צִלָּם מֵעֲלֵיהֶם (werset dziewiąty) „są naszym chlebem” i „ich cień odszedł od nich” — obrazy zachowane bez wyjaśniania w Przekładzie.\n- אֹהֶל מוֹעֵד (werset dziesiąty) oddano „Namiot Spotkania” jak we wcześniejszych rozdziałach; כְּבוֹד יְהוָה „chwała PANA”.\n- עַד־אָנָה יְנַאֲצֻנִי (werset jedenasty) oddano „Jak długo ten lud będzie Mną pogardzał?” — karta decyzji; הָאֹתוֹת „znaki”, לֹא־יַאֲמִינוּ בִי „nie będą Mi wierzyć”.\n- אַכֶּנּוּ בַדֶּבֶר וְאוֹרִשֶׁנּוּ (werset dwunasty) oddano „Uderzę go zarazą i wydziedziczę go”; zaimki odnoszące się do ludu zachowano w liczbie pojedynczej jak w źródle.\n- עַיִן בְּעַיִן נִרְאָה (werset czternasty) oddano „oko w oko ukazujesz się”; עַמּוּד עָנָן i עַמּוּד אֵשׁ „słup obłoku” i „słup ognia”; מִצְרַיִם w wersecie trzynastym (lemat o numerze Stronga 4713) to Egipcjanie, nie Egipt.\n- אֲדֹנָי (werset siedemnasty) oddano „Pan” (nie „PAN”), bo to inny wyraz niż JHWH — karta decyzji; יִגְדַּל־נָא כֹּחַ „niech się okaże wielka moc”.\n- אֶרֶךְ אַפַּיִם וְרַב־חֶסֶד (werset osiemnasty) oddano „nieskory do gniewu i wielki w łaskawości” jak w Drugiej Księdze Mojżeszowej, rozdziale trzydziestym czwartym; חֶסֶד ma tu własną kartę YELLOW. נֹשֵׂא עָוֺן וָפָשַׁע „przebaczający winę i przestępstwo”; וְנַקֵּה לֹא יְנַקֶּה „lecz winnego nie pozostawi bez kary” — karta decyzji, bo dosłownie „oczyszczając, nie oczyści”. שִׁלֵּשִׁים וְרִבֵּעִים oddano „na trzecim i na czwartym pokoleniu”, choć wyraz „pokolenie” nie stoi w tekście — karta decyzji.\n- כְּגֹדֶל חַסְדֶּךָ (werset dziewiętnasty) oddano „według wielkości Twojej łaskawości” — drugie wystąpienie חֶסֶד w rozdziale, własna karta YELLOW; נָשָׂאתָה לָעָם „przebaczałeś temu ludowi” (dosłownie „nosiłeś” winę ludu).\n- חַי־אָנִי (wersety dwudziesty pierwszy i dwudziesty ósmy) oddano „jak żyję Ja” jako formułę przysięgi; następujące po niej אִם (wersety dwudziesty trzeci i trzydziesty) oraz אִם־לֹא (wersety dwudziesty ósmy i trzydziesty piąty) to urwana formuła przysięgi, oddana przeczeniem i pytaniem „czyż nie” — karta decyzji.\n- עֶשֶׂר פְּעָמִים (werset dwudziesty drugi) oddano „dziesięć razy”; וַיְנַסּוּ אֹתִי „wystawiali Mnie na próbę”.\n- עַבְדִּי כָלֵב (werset dwudziesty czwarty) oddano „Mój sługa Kaleb” — karta decyzji sługa/niewolnik; רוּחַ אַחֶרֶת „inny duch”, וַיְמַלֵּא אַחֲרָי „poszedł za Mną w pełni” (dosłownie „dopełnił za Mną”) — karta decyzji; זַרְעוֹ יוֹרִשֶׁנָּה „jego potomstwo weźmie ją w posiadanie”.\n- יַם־סוּף (werset dwudziesty piąty) oddano „Morze Czerwone” — karta decyzji; בָּעֵמֶק „w dolinie”.\n- נְאֻם־יְהוָה (werset dwudziesty ósmy) oddano „wyrocznia PANA”; בְּאָזְנָי „do Moich uszu”.\n- פִּגְרֵיכֶם (wersety dwudziesty dziewiąty, trzydziesty drugi i trzydziesty trzeci) oddano „wasze trupy” — karta decyzji; פְּקֻדֵיכֶם „wasi spisani”, מִבֶּן עֶשְׂרִים שָׁנָה וָמָעְלָה „od dwudziestu lat wzwyż”.\n- נָשָׂאתִי אֶת־יָדִי (werset trzydziesty) oddano „podniosłem Moją rękę” jako gest przysięgi, bez zastępowania go samym „przysiągłem”.\n- רֹעִים בַּמִּדְבָּר (werset trzydziesty trzeci) oddano „będą pasterzami na pustyni”; זְנוּתֵיכֶם „waszą niewierność” — karta decyzji; עַד־תֹּם „aż dopełnią się”.\n- יוֹם לַשָּׁנָה יוֹם לַשָּׁנָה (werset trzydziesty czwarty) zachowano jako powtórzone „dzień za rok, dzień za rok”; תְּנוּאָתִי oddano „Moją niechęć” — karta decyzji.\n- הַנּוֹעָדִים עָלָי (werset trzydziesty piąty) oddano „która zgromadziła się przeciw Mnie”; יִתַּמּוּ „zostaną wytraceni”.\n- W wersecie trzydziestym szóstym plik źródłowy ma ketiw וילונו bez punktacji i notę wariantu z qere וַיַּלִּינוּ; w Przekładzie i w warstwie Oryginału idę za qere („pobudzili do szemrania”), odnotowując ketiw tutaj. דִּבָּה oddano „złą wieść” jak w rozdziale trzynastym.\n- בַּמַּגֵּפָה (werset trzydziesty siódmy) oddano „od plagi”; חָיוּ (werset trzydziesty ósmy) „pozostali przy życiu”.\n- וַיִּתְאַבְּלוּ הָעָם (werset trzydziesty dziewiąty) oddano „lud bardzo się smucił”; הִנֶּנּוּ (werset czterdziesty) „Oto jesteśmy”.\n- פִּי יְהוָה (werset czterdziesty pierwszy) oddano „słowo PANA” — karta decyzji, dosłownie „usta PANA”; וְהִוא לֹא תִצְלָח „To się nie powiedzie”.\n- שַׁבְתֶּם מֵאַחֲרֵי יְהוָה (werset czterdziesty trzeci) oddano „odwróciliście się od PANA”; וַיַּעְפִּלוּ (werset czterdziesty czwarty) „zuchwale weszli” — karta decyzji; אֲרוֹן בְּרִית־יְהוָה „Arka Przymierza PANA”, לֹא־מָשׁוּ „nie ruszyli się”.\n- וַיַּכְּתוּם עַד־הַחָרְמָה (werset czterdziesty piąty) oddano „rozgromili ich aż do Chormy”; nazwa miejsca bez wyjaśniania.\n- אַשְׁרֵי nie występuje w tym rozdziale; חֶסֶד występuje dwa razy (wersety osiemnasty i dziewiętnasty), każde z własną kartą YELLOW; מַלְאָךְ nie występuje.\n\n---\n\nKarty decyzji\n\n1. וַתִּשָּׂא ... וַיִּתְּנוּ אֶת־קוֹלָם (werset pierwszy). A) „podniosła głos i wydali swój głos” (rekomenduję, dosłownie) czy B) „podniosła krzyk” czy C) „zaczęła głośno płakać”? Status: YELLOW.\n2. עֵדָה (cały rozdział). A) „społeczność” (rekomenduję, jak w rozdziałach poprzednich) czy B) „zgromadzenie”? Status: YELLOW.\n3. יְנַאֲצֻנִי i מְנַאֲצַי (wersety jedenasty i dwudziesty trzeci). A) „będzie Mną pogardzał / którzy Mną pogardzają” (rekomenduję) czy B) „będzie Mnie odrzucał” czy C) „będzie Mnie znieważał”? Status: YELLOW.\n4. אֲדֹנָי (werset siedemnasty). A) „Pan” (rekomenduję, odróżnienie od JHWH jako PAN) czy B) „PAN” jak JHWH? Status: YELLOW.\n5. חֶסֶד (werset osiemnasty, וְרַב־חֶסֶד) — obowiązkowa karta dla tego wystąpienia. A) „łaskawość” (rekomenduję roboczo, jak w Drugiej Księdze Mojżeszowej, rozdziale trzydziestym czwartym) czy B) „wierna miłość” czy C) „miłosierdzie” czy D) „dobroć przymierza”? Odpowiednik nieujednolicony, decyzja tylko dla tego wystąpienia. Status: YELLOW.\n6. חַסְדֶּךָ (werset dziewiętnasty, כְּגֹדֶל חַסְדֶּךָ) — obowiązkowa karta dla tego wystąpienia. A) „Twojej łaskawości” (rekomenduję roboczo) czy B) „Twojej wiernej miłości” czy C) „Twojego miłosierdzia” czy D) „Twojej dobroci przymierza”? Odpowiednik nieujednolicony, decyzja tylko dla tego wystąpienia. Status: YELLOW.\n7. אֶרֶךְ אַפַּיִם (werset osiemnasty). A) „nieskory do gniewu” (rekomenduję) czy B) dosłownie „długi gniewem”? Status: YELLOW.\n8. וְנַקֵּה לֹא יְנַקֶּה (werset osiemnasty). A) „lecz winnego nie pozostawi bez kary” (rekomenduję) czy B) dosłownie „a oczyszczając, nie oczyści”? Status: YELLOW.\n9. שִׁלֵּשִׁים וְרִבֵּעִים (werset osiemnasty). A) „na trzecim i na czwartym pokoleniu” (rekomenduję, z dopowiedzianym „pokolenie”) czy B) „na trzecich i na czwartych” bez dopowiedzenia? Status: YELLOW.\n10. חַי־אָנִי oraz urwana formuła przysięgi אִם / אִם־לֹא (wersety dwudziesty pierwszy, dwudziesty trzeci, dwudziesty ósmy, trzydziesty i trzydziesty piąty). A) „jak żyję Ja” i przeczenie/pytanie „czyż nie” (rekomenduję) czy B) „przysięgam na Moje życie” z pełnym zdaniem przysięgi? Status: YELLOW.\n11. עַבְדִּי (werset dwudziesty czwarty). A) „Mój sługa” (rekomenduję) czy B) „Mój niewolnik”? Status: YELLOW.\n12. רוּחַ אַחֶרֶת i וַיְמַלֵּא אַחֲרָי (werset dwudziesty czwarty). A) „inny duch” i „poszedł za Mną w pełni” (rekomenduję) czy B) „odmienny duch” i dosłownie „dopełnił za Mną”? Status: YELLOW.\n13. יַם־סוּף (werset dwudziesty piąty). A) „Morze Czerwone” (rekomenduję) czy B) „Morze Sitowia”? Status: YELLOW.\n14. פֶּגֶר (wersety dwudziesty dziewiąty, trzydziesty drugi i trzydziesty trzeci). A) „trupy” (rekomenduję) czy B) „zwłoki” czy C) „ciała”? Status: YELLOW.\n15. זְנוּתֵיכֶם (werset trzydziesty trzeci). A) „waszą niewierność” (rekomenduję) czy B) dosłownie „wasz nierząd”? Status: YELLOW.\n16. תְּנוּאָתִי (werset trzydziesty czwarty). A) „Moją niechęć” (rekomenduję) czy B) „Mój sprzeciw” czy C) „zerwanie ze Mną”? Status: YELLOW.\n17. פִּי יְהוָה (werset czterdziesty pierwszy). A) „słowo PANA” (rekomenduję) czy B) dosłownie „usta PANA” czy C) „rozkaz PANA”? Status: YELLOW.\n18. וַיַּעְפִּלוּ (werset czterdziesty czwarty). A) „zuchwale weszli” (rekomenduję) czy B) „uparcie weszli” czy C) „zarozumiale weszli”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy Num.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 45; wersety Przekładu: 45; wersety Oryginału: 45; wystąpienia חֶסֶד: 2 (wersety osiemnasty i dziewiętnasty, każde z własną kartą YELLOW); dziesięć razy, dwadzieścia lat, czterdzieści dni i czterdzieści lat sprawdzone; ketiw i qere wersetu trzydziestego szóstego odnotowane; podmiot, adresat, negacje, pytania, przysięgi i powtórzenia sprawdzone w drugim porównaniu ze źródłem.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.NUM.14",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział czternasty pokazuje cenę niewiary: lud, który widział znaki PANA, wolał wrócić do Egiptu, a potem — gdy wyrok już zapadł — chciał wejść do ziemi bez PANA. Mojżesz wstawia się nie własną zasługą, lecz imieniem i łaskawością PANA, a PAN przebacza, choć pokolenie ponosi konsekwencje. Kaleb i Jozue zostają przy życiu, bo poszli za PANEM w pełni.\n\nPytania: Czy ufam PANU, gdy droga wygląda na niemożliwą? Czy nie próbuję iść dalej bez Niego, własną zuchwałością?\n\nGest na dziś: nazwij jedną obietnicę PANA, w którą trudno ci uwierzyć, i powiedz Mu o niej wprost, zamiast szemrać.\n\nModlitwa: PANIE, nieskory do gniewu i wielki w łaskawości, przebacz moją niewiarę i daj mi serce Kaleba, które idzie za Tobą w pełni. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

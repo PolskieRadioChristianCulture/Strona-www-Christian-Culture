@@ -1,0 +1,445 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "NUM",
+  "slug": "liczb",
+  "bookName": "Czwarta Księga Mojżeszowa",
+  "shortRef": "Lb 20",
+  "chapter": 20,
+  "chapterTitle": "Czwarta Księga Mojżeszowa — Rozdział 20",
+  "expectedVerseCount": 29,
+  "edition": "bcc-pl",
+  "revision": "0.12.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-NUM4-23"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/4-mojzeszowa/20/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Śmierć Miriam w Kadesz",
+      "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Skała w Meriba",
+      "startVerse": 6,
+      "endVerse": 13
+    },
+    {
+      "title": "Edom odmawia przejścia",
+      "startVerse": 14,
+      "endVerse": 21
+    },
+    {
+      "title": "Śmierć Aarona na górze Hor",
+      "startVerse": 22,
+      "endVerse": 29
+    }
+  ],
+  "verses": [
+    {
+      "id": "NUM.20.1",
+      "number": 1,
+      "text": "Synowie Izraela, cała społeczność, przyszli na pustynię Cin w pierwszym miesiącu, a lud zamieszkał w Kadesz; tam umarła Miriam i tam została pochowana.",
+      "sourceRefs": [
+        "orig.NUM.20.1"
+      ]
+    },
+    {
+      "id": "NUM.20.2",
+      "number": 2,
+      "text": "Społeczność nie miała wody, więc zgromadzili się przeciw Mojżeszowi i przeciw Aaronowi.",
+      "sourceRefs": [
+        "orig.NUM.20.2"
+      ]
+    },
+    {
+      "id": "NUM.20.3",
+      "number": 3,
+      "text": "Lud spierał się z Mojżeszem i mówili: „Obyśmy zginęli, gdy nasi bracia ginęli przed PANEM!",
+      "sourceRefs": [
+        "orig.NUM.20.3"
+      ]
+    },
+    {
+      "id": "NUM.20.4",
+      "number": 4,
+      "text": "Dlaczego przyprowadziliście zgromadzenie PANA na tę pustynię, abyśmy tu pomarli, my i nasze bydło?",
+      "sourceRefs": [
+        "orig.NUM.20.4"
+      ]
+    },
+    {
+      "id": "NUM.20.5",
+      "number": 5,
+      "text": "Dlaczego wyprowadziliście nas z Egiptu, aby przyprowadzić nas na to złe miejsce? Nie jest to miejsce siewu ani figowca, ani winorośli, ani granatu, a wody do picia nie ma”.",
+      "sourceRefs": [
+        "orig.NUM.20.5"
+      ]
+    },
+    {
+      "id": "NUM.20.6",
+      "number": 6,
+      "text": "Mojżesz i Aaron odeszli sprzed zgromadzenia do wejścia namiotu spotkania i upadli na twarze, a chwała PANA ukazała się im.",
+      "sourceRefs": [
+        "orig.NUM.20.6"
+      ]
+    },
+    {
+      "id": "NUM.20.7",
+      "number": 7,
+      "text": "PAN przemówił do Mojżesza, mówiąc:",
+      "sourceRefs": [
+        "orig.NUM.20.7"
+      ]
+    },
+    {
+      "id": "NUM.20.8",
+      "number": 8,
+      "text": "„Weź laskę i zgromadź społeczność, ty i Aaron, twój brat, i mówcie do skały przed ich oczami, a ona da swoją wodę; wydobędziesz dla nich wodę ze skały i napoisz społeczność i ich bydło”.",
+      "sourceRefs": [
+        "orig.NUM.20.8"
+      ]
+    },
+    {
+      "id": "NUM.20.9",
+      "number": 9,
+      "text": "Mojżesz wziął laskę sprzed PANA, jak mu rozkazał.",
+      "sourceRefs": [
+        "orig.NUM.20.9"
+      ]
+    },
+    {
+      "id": "NUM.20.10",
+      "number": 10,
+      "text": "Mojżesz i Aaron zgromadzili zgromadzenie przed skałą i powiedział do nich: „Słuchajcie, proszę, buntownicy! Czy z tej skały mamy wydobyć dla was wodę?”",
+      "sourceRefs": [
+        "orig.NUM.20.10"
+      ]
+    },
+    {
+      "id": "NUM.20.11",
+      "number": 11,
+      "text": "Mojżesz podniósł rękę i uderzył skałę swoją laską dwa razy; wyszło wiele wody, a społeczność piła i ich bydło.",
+      "sourceRefs": [
+        "orig.NUM.20.11"
+      ]
+    },
+    {
+      "id": "NUM.20.12",
+      "number": 12,
+      "text": "PAN powiedział do Mojżesza i do Aarona: „Ponieważ nie uwierzyliście Mi, aby uświęcić Mnie przed oczami synów Izraela, dlatego nie wprowadzicie tego zgromadzenia do ziemi, którą im dałem”.",
+      "sourceRefs": [
+        "orig.NUM.20.12"
+      ]
+    },
+    {
+      "id": "NUM.20.13",
+      "number": 13,
+      "text": "To są wody Meriba, przy których synowie Izraela spierali się z PANEM, a On uświęcił się pośród nich.",
+      "sourceRefs": [
+        "orig.NUM.20.13"
+      ]
+    },
+    {
+      "id": "NUM.20.14",
+      "number": 14,
+      "text": "Mojżesz wysłał posłańców z Kadesz do króla Edomu: „Tak mówi twój brat Izrael: Ty znasz całą udrękę, która nas spotkała:",
+      "sourceRefs": [
+        "orig.NUM.20.14"
+      ]
+    },
+    {
+      "id": "NUM.20.15",
+      "number": 15,
+      "text": "nasi ojcowie zstąpili do Egiptu, mieszkaliśmy w Egipcie wiele dni, a Egipcjanie źle obchodzili się z nami i z naszymi ojcami.",
+      "sourceRefs": [
+        "orig.NUM.20.15"
+      ]
+    },
+    {
+      "id": "NUM.20.16",
+      "number": 16,
+      "text": "Wołaliśmy do PANA, a On usłyszał nasz głos, posłał posłańca i wyprowadził nas z Egiptu; oto jesteśmy w Kadesz, mieście na skraju twojej granicy.",
+      "sourceRefs": [
+        "orig.NUM.20.16"
+      ]
+    },
+    {
+      "id": "NUM.20.17",
+      "number": 17,
+      "text": "Pozwól nam, proszę, przejść przez twoją ziemię; nie przejdziemy przez pole ani przez winnicę, nie będziemy pić wody ze studni; pójdziemy drogą królewską, nie zboczymy w prawo ani w lewo, aż przejdziemy twoją granicę”.",
+      "sourceRefs": [
+        "orig.NUM.20.17"
+      ]
+    },
+    {
+      "id": "NUM.20.18",
+      "number": 18,
+      "text": "Edom powiedział do niego: „Nie przejdziesz przeze mnie, bo wyjdę przeciw tobie z mieczem”.",
+      "sourceRefs": [
+        "orig.NUM.20.18"
+      ]
+    },
+    {
+      "id": "NUM.20.19",
+      "number": 19,
+      "text": "Synowie Izraela powiedzieli do niego: „Pójdziemy gościńcem; a jeśli ja i moje bydło będziemy pić twoją wodę, zapłacę jej cenę; tylko nic więcej — przejdę pieszo”.",
+      "sourceRefs": [
+        "orig.NUM.20.19"
+      ]
+    },
+    {
+      "id": "NUM.20.20",
+      "number": 20,
+      "text": "Powiedział: „Nie przejdziesz”. I Edom wyszedł przeciw niemu z licznym ludem i silną ręką.",
+      "sourceRefs": [
+        "orig.NUM.20.20"
+      ]
+    },
+    {
+      "id": "NUM.20.21",
+      "number": 21,
+      "text": "Edom odmówił Izraelowi przejścia przez swoją granicę, więc Izrael odwrócił się od niego.",
+      "sourceRefs": [
+        "orig.NUM.20.21"
+      ]
+    },
+    {
+      "id": "NUM.20.22",
+      "number": 22,
+      "text": "Wyruszyli z Kadesz i synowie Izraela, cała społeczność, przyszli do góry Hor.",
+      "sourceRefs": [
+        "orig.NUM.20.22"
+      ]
+    },
+    {
+      "id": "NUM.20.23",
+      "number": 23,
+      "text": "PAN powiedział do Mojżesza i do Aarona przy górze Hor, przy granicy ziemi Edomu, mówiąc:",
+      "sourceRefs": [
+        "orig.NUM.20.23"
+      ]
+    },
+    {
+      "id": "NUM.20.24",
+      "number": 24,
+      "text": "„Aaron zostanie przyłączony do swoich ludów, gdyż nie wejdzie do ziemi, którą dałem synom Izraela, ponieważ zbuntowaliście się przeciw Mojżemu słowu przy wodach Meriba.",
+      "sourceRefs": [
+        "orig.NUM.20.24"
+      ]
+    },
+    {
+      "id": "NUM.20.25",
+      "number": 25,
+      "text": "Weź Aarona i Eleazara, jego syna, i wprowadź ich na górę Hor,",
+      "sourceRefs": [
+        "orig.NUM.20.25"
+      ]
+    },
+    {
+      "id": "NUM.20.26",
+      "number": 26,
+      "text": "zdejmij z Aarona jego szaty i włóż je na Eleazara, jego syna; a Aaron zostanie przyłączony i tam umrze”.",
+      "sourceRefs": [
+        "orig.NUM.20.26"
+      ]
+    },
+    {
+      "id": "NUM.20.27",
+      "number": 27,
+      "text": "Mojżesz uczynił, jak rozkazał PAN; weszli na górę Hor przed oczami całej społeczności.",
+      "sourceRefs": [
+        "orig.NUM.20.27"
+      ]
+    },
+    {
+      "id": "NUM.20.28",
+      "number": 28,
+      "text": "Mojżesz zdjął z Aarona jego szaty i włożył je na Eleazara, jego syna; Aaron umarł tam, na szczycie góry, a Mojżesz i Eleazar zeszli z góry.",
+      "sourceRefs": [
+        "orig.NUM.20.28"
+      ]
+    },
+    {
+      "id": "NUM.20.29",
+      "number": 29,
+      "text": "Cała społeczność zobaczyła, że Aaron skonał, i cały dom Izraela opłakiwał Aarona przez trzydzieści dni.",
+      "sourceRefs": [
+        "orig.NUM.20.29"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.NUM.20.1",
+      "verseNumber": 1,
+      "text": "וַיָּבֹאוּ בְנֵֽי־יִשְׂרָאֵל כָּל־הָעֵדָה מִדְבַּר־צִן בַּחֹדֶשׁ הָֽרִאשׁוֹן וַיֵּשֶׁב הָעָם בְּקָדֵשׁ וַתָּמָת שָׁם מִרְיָם וַתִּקָּבֵר שָֽׁם ׃ Lematy: וַיָּבֹאוּ (935); בְנֵֽי (1121); יִשְׂרָאֵל (3478); כָּל (3605); הָעֵדָה (5712); מִדְבַּר (4057); צִן (6790); בַּחֹדֶשׁ (2320); הָֽרִאשׁוֹן (7223); וַיֵּשֶׁב (3427); הָעָם (5971); בְּקָדֵשׁ (6946); וַתָּמָת (4191); שָׁם (8033); מִרְיָם (4813); וַתִּקָּבֵר (6912); שָֽׁם (8033)."
+    },
+    {
+      "id": "orig.NUM.20.2",
+      "verseNumber": 2,
+      "text": "וְלֹא־הָיָה מַיִם לָעֵדָה וַיִּקָּהֲלוּ עַל־מֹשֶׁה וְעַֽל־אַהֲרֹֽן ׃ Lematy: וְלֹא (3808); הָיָה (1961); מַיִם (4325); לָעֵדָה (5712); וַיִּקָּהֲלוּ (6950); עַל (5921); מֹשֶׁה (4872); וְעַֽל (5921); אַהֲרֹֽן (175)."
+    },
+    {
+      "id": "orig.NUM.20.3",
+      "verseNumber": 3,
+      "text": "וַיָּרֶב הָעָם עִם־מֹשֶׁה וַיֹּאמְרוּ לֵאמֹר וְלוּ גָוַעְנוּ בִּגְוַע אַחֵינוּ לִפְנֵי יְהוָֽה ׃ Lematy: וַיָּרֶב (7378); הָעָם (5971); עִם (5973); מֹשֶׁה (4872); וַיֹּאמְרוּ (559); לֵאמֹר (559); וְלוּ (3863); גָוַעְנוּ (1478); בִּגְוַע (1478); אַחֵינוּ (251); לִפְנֵי (6440); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.NUM.20.4",
+      "verseNumber": 4,
+      "text": "וְלָמָה הֲבֵאתֶם אֶת־קְהַל יְהוָה אֶל־הַמִּדְבָּר הַזֶּה לָמוּת שָׁם אֲנַחְנוּ וּבְעִירֵֽנוּ ׃ Lematy: וְלָמָה (4100); הֲבֵאתֶם (935); אֶת (853); קְהַל (6951); יְהוָה (3068); אֶל (413); הַמִּדְבָּר (4057); הַזֶּה (2088); לָמוּת (4191); שָׁם (8033); אֲנַחְנוּ (587); וּבְעִירֵֽנוּ (1165)."
+    },
+    {
+      "id": "orig.NUM.20.5",
+      "verseNumber": 5,
+      "text": "וְלָמָה הֶֽעֱלִיתֻנוּ מִמִּצְרַיִם לְהָבִיא אֹתָנוּ אֶל־הַמָּקוֹם הָרָע הַזֶּה לֹא מְקוֹם זֶרַע וּתְאֵנָה וְגֶפֶן וְרִמּוֹן וּמַיִם אַיִן לִשְׁתּֽוֹת ׃ Lematy: וְלָמָה (4100); הֶֽעֱלִיתֻנוּ (5927); מִמִּצְרַיִם (4714); לְהָבִיא (935); אֹתָנוּ (853); אֶל (413); הַמָּקוֹם (4725); הָרָע (7451); הַזֶּה (2088); לֹא (3808); מְקוֹם (4725); זֶרַע (2233); וּתְאֵנָה (8384); וְגֶפֶן (1612); וְרִמּוֹן (7416); וּמַיִם (4325); אַיִן (369); לִשְׁתּֽוֹת (8354)."
+    },
+    {
+      "id": "orig.NUM.20.6",
+      "verseNumber": 6,
+      "text": "וַיָּבֹא מֹשֶׁה וְאַהֲרֹן מִפְּנֵי הַקָּהָל אֶל־פֶּתַח אֹהֶל מוֹעֵד וַֽיִּפְּלוּ עַל־פְּנֵיהֶם וַיֵּרָא כְבוֹד־יְהוָה אֲלֵיהֶֽם ׃ Lematy: וַיָּבֹא (935); מֹשֶׁה (4872); וְאַהֲרֹן (175); מִפְּנֵי (6440); הַקָּהָל (6951); אֶל (413); פֶּתַח (6607); אֹהֶל (168); מוֹעֵד (4150); וַֽיִּפְּלוּ (5307); עַל (5921); פְּנֵיהֶם (6440); וַיֵּרָא (7200); כְבוֹד (3519); יְהוָה (3068); אֲלֵיהֶֽם (413)."
+    },
+    {
+      "id": "orig.NUM.20.7",
+      "verseNumber": 7,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); לֵּאמֹֽר (559)."
+    },
+    {
+      "id": "orig.NUM.20.8",
+      "verseNumber": 8,
+      "text": "קַח אֶת־הַמַּטֶּה וְהַקְהֵל אֶת־הָעֵדָה אַתָּה וְאַהֲרֹן אָחִיךָ וְדִבַּרְתֶּם אֶל־הַסֶּלַע לְעֵינֵיהֶם וְנָתַן מֵימָיו וְהוֹצֵאתָ לָהֶם מַיִם מִן־הַסֶּלַע וְהִשְׁקִיתָ אֶת־הָעֵדָה וְאֶת־בְּעִירָֽם ׃ Lematy: קַח (3947); אֶת (853); הַמַּטֶּה (4294); וְהַקְהֵל (6950); אֶת (853); הָעֵדָה (5712); אַתָּה (859); וְאַהֲרֹן (175); אָחִיךָ (251); וְדִבַּרְתֶּם (1696); אֶל (413); הַסֶּלַע (5553); לְעֵינֵיהֶם (5869); וְנָתַן (5414); מֵימָיו (4325); וְהוֹצֵאתָ (3318); לָהֶם (—); מַיִם (4325); מִן (4480); הַסֶּלַע (5553); וְהִשְׁקִיתָ (8248); אֶת (853); הָעֵדָה (5712); וְאֶת (853); בְּעִירָֽם (1165)."
+    },
+    {
+      "id": "orig.NUM.20.9",
+      "verseNumber": 9,
+      "text": "וַיִּקַּח מֹשֶׁה אֶת־הַמַּטֶּה מִלִּפְנֵי יְהוָה כַּאֲשֶׁר צִוָּֽהוּ ׃ Lematy: וַיִּקַּח (3947); מֹשֶׁה (4872); אֶת (853); הַמַּטֶּה (4294); מִלִּפְנֵי (6440); יְהוָה (3068); כַּאֲשֶׁר (834); צִוָּֽהוּ (6680)."
+    },
+    {
+      "id": "orig.NUM.20.10",
+      "verseNumber": 10,
+      "text": "וַיַּקְהִלוּ מֹשֶׁה וְאַהֲרֹן אֶת־הַקָּהָל אֶל־פְּנֵי הַסָּלַע וַיֹּאמֶר לָהֶם שִׁמְעוּ־נָא הַמֹּרִים הֲמִן־הַסֶּלַע הַזֶּה נוֹצִיא לָכֶם מָֽיִם ׃ Lematy: וַיַּקְהִלוּ (6950); מֹשֶׁה (4872); וְאַהֲרֹן (175); אֶת (853); הַקָּהָל (6951); אֶל (413); פְּנֵי (6440); הַסָּלַע (5553); וַיֹּאמֶר (559); לָהֶם (—); שִׁמְעוּ (8085); נָא (4994); הַמֹּרִים (4784); הֲמִן (4480); הַסֶּלַע (5553); הַזֶּה (2088); נוֹצִיא (3318); לָכֶם (—); מָֽיִם (4325)."
+    },
+    {
+      "id": "orig.NUM.20.11",
+      "verseNumber": 11,
+      "text": "וַיָּרֶם מֹשֶׁה אֶת־יָדוֹ וַיַּךְ אֶת־הַסֶּלַע בְּמַטֵּהוּ פַּעֲמָיִם וַיֵּצְאוּ מַיִם רַבִּים וַתֵּשְׁתְּ הָעֵדָה וּבְעִירָֽם ׃ Lematy: וַיָּרֶם (7311); מֹשֶׁה (4872); אֶת (853); יָדוֹ (3027); וַיַּךְ (5221); אֶת (853); הַסֶּלַע (5553); בְּמַטֵּהוּ (4294); פַּעֲמָיִם (6471); וַיֵּצְאוּ (3318); מַיִם (4325); רַבִּים (7227); וַתֵּשְׁתְּ (8354); הָעֵדָה (5712); וּבְעִירָֽם (1165)."
+    },
+    {
+      "id": "orig.NUM.20.12",
+      "verseNumber": 12,
+      "text": "וַיֹּאמֶר יְהוָה אֶל־מֹשֶׁה וְאֶֽל־אַהֲרֹן יַעַן לֹא־הֶאֱמַנְתֶּם בִּי לְהַקְדִּישֵׁנִי לְעֵינֵי בְּנֵי יִשְׂרָאֵל לָכֵן לֹא תָבִיאוּ אֶת־הַקָּהָל הַזֶּה אֶל־הָאָרֶץ אֲשֶׁר־נָתַתִּי לָהֶֽם ׃ Lematy: וַיֹּאמֶר (559); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); וְאֶֽל (413); אַהֲרֹן (175); יַעַן (3282); לֹא (3808); הֶאֱמַנְתֶּם (539); בִּי (—); לְהַקְדִּישֵׁנִי (6942); לְעֵינֵי (5869); בְּנֵי (1121); יִשְׂרָאֵל (3478); לָכֵן (3651); לֹא (3808); תָבִיאוּ (935); אֶת (853); הַקָּהָל (6951); הַזֶּה (2088); אֶל (413); הָאָרֶץ (776); אֲשֶׁר (834); נָתַתִּי (5414); לָהֶֽם (—)."
+    },
+    {
+      "id": "orig.NUM.20.13",
+      "verseNumber": 13,
+      "text": "הֵמָּה מֵי מְרִיבָה אֲשֶׁר־רָבוּ בְנֵֽי־יִשְׂרָאֵל אֶת־יְהוָה וַיִּקָּדֵשׁ בָּֽם ׃ Lematy: הֵמָּה (1992); מֵי (4325); מְרִיבָה (4809); אֲשֶׁר (834); רָבוּ (7378); בְנֵֽי (1121); יִשְׂרָאֵל (3478); אֶת (854); יְהוָה (3068); וַיִּקָּדֵשׁ (6942); בָּֽם (—)."
+    },
+    {
+      "id": "orig.NUM.20.14",
+      "verseNumber": 14,
+      "text": "וַיִּשְׁלַח מֹשֶׁה מַלְאָכִים מִקָּדֵשׁ אֶל־מֶלֶךְ אֱדוֹם כֹּה אָמַר אָחִיךָ יִשְׂרָאֵל אַתָּה יָדַעְתָּ אֵת כָּל־הַתְּלָאָה אֲשֶׁר מְצָאָֽתְנוּ ׃ Lematy: וַיִּשְׁלַח (7971); מֹשֶׁה (4872); מַלְאָכִים (4397); מִקָּדֵשׁ (6946); אֶל (413); מֶלֶךְ (4428); אֱדוֹם (123); כֹּה (3541); אָמַר (559); אָחִיךָ (251); יִשְׂרָאֵל (3478); אַתָּה (859); יָדַעְתָּ (3045); אֵת (853); כָּל (3605); הַתְּלָאָה (8513); אֲשֶׁר (834); מְצָאָֽתְנוּ (4672)."
+    },
+    {
+      "id": "orig.NUM.20.15",
+      "verseNumber": 15,
+      "text": "וַיֵּרְדוּ אֲבֹתֵינוּ מִצְרַיְמָה וַנֵּשֶׁב בְּמִצְרַיִם יָמִים רַבִּים וַיָּרֵעוּ לָנוּ מִצְרַיִם וְלַאֲבֹתֵֽינוּ ׃ Lematy: וַיֵּרְדוּ (3381); אֲבֹתֵינוּ (1); מִצְרַיְמָה (4714); וַנֵּשֶׁב (3427); בְּמִצְרַיִם (4714); יָמִים (3117); רַבִּים (7227); וַיָּרֵעוּ (7489); לָנוּ (—); מִצְרַיִם (4713); וְלַאֲבֹתֵֽינוּ (1)."
+    },
+    {
+      "id": "orig.NUM.20.16",
+      "verseNumber": 16,
+      "text": "וַנִּצְעַק אֶל־יְהוָה וַיִּשְׁמַע קֹלֵנוּ וַיִּשְׁלַח מַלְאָךְ וַיֹּצִאֵנוּ מִמִּצְרָיִם וְהִנֵּה אֲנַחְנוּ בְקָדֵשׁ עִיר קְצֵה גְבוּלֶֽךָ ׃ Lematy: וַנִּצְעַק (6817); אֶל (413); יְהוָה (3068); וַיִּשְׁמַע (8085); קֹלֵנוּ (6963); וַיִּשְׁלַח (7971); מַלְאָךְ (4397); וַיֹּצִאֵנוּ (3318); מִמִּצְרָיִם (4714); וְהִנֵּה (2009); אֲנַחְנוּ (587); בְקָדֵשׁ (6946); עִיר (5892); קְצֵה (7097); גְבוּלֶֽךָ (1366)."
+    },
+    {
+      "id": "orig.NUM.20.17",
+      "verseNumber": 17,
+      "text": "נַעְבְּרָה־נָּא בְאַרְצֶךָ לֹא נַעֲבֹר בְּשָׂדֶה וּבְכֶרֶם וְלֹא נִשְׁתֶּה מֵי בְאֵר דֶּרֶךְ הַמֶּלֶךְ נֵלֵךְ לֹא נִטֶּה יָמִין וּשְׂמֹאול עַד אֲשֶֽׁר־נַעֲבֹר גְּבוּלֶֽךָ ׃ Lematy: נַעְבְּרָה (5674); נָּא (4994); בְאַרְצֶךָ (776); לֹא (3808); נַעֲבֹר (5674); בְּשָׂדֶה (7704); וּבְכֶרֶם (3754); וְלֹא (3808); נִשְׁתֶּה (8354); מֵי (4325); בְאֵר (875); דֶּרֶךְ (1870); הַמֶּלֶךְ (4428); נֵלֵךְ (3212); לֹא (3808); נִטֶּה (5186); יָמִין (3225); וּשְׂמֹאול (8040); עַד (5704); אֲשֶֽׁר (834); נַעֲבֹר (5674); גְּבוּלֶֽךָ (1366)."
+    },
+    {
+      "id": "orig.NUM.20.18",
+      "verseNumber": 18,
+      "text": "וַיֹּאמֶר אֵלָיו אֱדוֹם לֹא תַעֲבֹר בִּי פֶּן־בַּחֶרֶב אֵצֵא לִקְרָאתֶֽךָ ׃ Lematy: וַיֹּאמֶר (559); אֵלָיו (413); אֱדוֹם (123); לֹא (3808); תַעֲבֹר (5674); בִּי (—); פֶּן (6435); בַּחֶרֶב (2719); אֵצֵא (3318); לִקְרָאתֶֽךָ (7125)."
+    },
+    {
+      "id": "orig.NUM.20.19",
+      "verseNumber": 19,
+      "text": "וַיֹּאמְרוּ אֵלָיו בְּנֵֽי־יִשְׂרָאֵל בַּֽמְסִלָּה נַעֲלֶה וְאִם־מֵימֶיךָ נִשְׁתֶּה אֲנִי וּמִקְנַי וְנָתַתִּי מִכְרָם רַק אֵין־דָּבָר בְּרַגְלַי אֶֽעֱבֹֽרָה ׃ Lematy: וַיֹּאמְרוּ (559); אֵלָיו (413); בְּנֵֽי (1121); יִשְׂרָאֵל (3478); בַּֽמְסִלָּה (4546); נַעֲלֶה (5927); וְאִם (518); מֵימֶיךָ (4325); נִשְׁתֶּה (8354); אֲנִי (589); וּמִקְנַי (4735); וְנָתַתִּי (5414); מִכְרָם (4377); רַק (7535); אֵין (369); דָּבָר (1697); בְּרַגְלַי (7272); אֶֽעֱבֹֽרָה (5674)."
+    },
+    {
+      "id": "orig.NUM.20.20",
+      "verseNumber": 20,
+      "text": "וַיֹּאמֶר לֹא תַעֲבֹר וַיֵּצֵא אֱדוֹם לִקְרָאתוֹ בְּעַם כָּבֵד וּבְיָד חֲזָקָֽה ׃ Lematy: וַיֹּאמֶר (559); לֹא (3808); תַעֲבֹר (5674); וַיֵּצֵא (3318); אֱדוֹם (123); לִקְרָאתוֹ (7125); בְּעַם (5971); כָּבֵד (3515); וּבְיָד (3027); חֲזָקָֽה (2389)."
+    },
+    {
+      "id": "orig.NUM.20.21",
+      "verseNumber": 21,
+      "text": "וַיְמָאֵן אֱדוֹם נְתֹן אֶת־יִשְׂרָאֵל עֲבֹר בִּגְבֻלוֹ וַיֵּט יִשְׂרָאֵל מֵעָלָֽיו ׃ Lematy: וַיְמָאֵן (3985); אֱדוֹם (123); נְתֹן (5414); אֶת (853); יִשְׂרָאֵל (3478); עֲבֹר (5674); בִּגְבֻלוֹ (1366); וַיֵּט (5186); יִשְׂרָאֵל (3478); מֵעָלָֽיו (5921)."
+    },
+    {
+      "id": "orig.NUM.20.22",
+      "verseNumber": 22,
+      "text": "וַיִּסְעוּ מִקָּדֵשׁ וַיָּבֹאוּ בְנֵֽי־יִשְׂרָאֵל כָּל־הָעֵדָה הֹר הָהָֽר ׃ Lematy: וַיִּסְעוּ (5265); מִקָּדֵשׁ (6946); וַיָּבֹאוּ (935); בְנֵֽי (1121); יִשְׂרָאֵל (3478); כָּל (3605); הָעֵדָה (5712); הֹר (2023); הָהָֽר (2022)."
+    },
+    {
+      "id": "orig.NUM.20.23",
+      "verseNumber": 23,
+      "text": "וַיֹּאמֶר יְהוָה אֶל־מֹשֶׁה וְאֶֽל־אַהֲרֹן בְּהֹר הָהָר עַל־גְּבוּל אֶֽרֶץ־אֱדוֹם לֵאמֹֽר ׃ Lematy: וַיֹּאמֶר (559); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); וְאֶֽל (413); אַהֲרֹן (175); בְּהֹר (2023); הָהָר (2022); עַל (5921); גְּבוּל (1366); אֶֽרֶץ (776); אֱדוֹם (123); לֵאמֹֽר (559)."
+    },
+    {
+      "id": "orig.NUM.20.24",
+      "verseNumber": 24,
+      "text": "יֵאָסֵף אַהֲרֹן אֶל־עַמָּיו כִּי לֹא יָבֹא אֶל־הָאָרֶץ אֲשֶׁר נָתַתִּי לִבְנֵי יִשְׂרָאֵל עַל אֲשֶׁר־מְרִיתֶם אֶת־פִּי לְמֵי מְרִיבָֽה ׃ Lematy: יֵאָסֵף (622); אַהֲרֹן (175); אֶל (413); עַמָּיו (5971); כִּי (3588); לֹא (3808); יָבֹא (935); אֶל (413); הָאָרֶץ (776); אֲשֶׁר (834); נָתַתִּי (5414); לִבְנֵי (1121); יִשְׂרָאֵל (3478); עַל (5921); אֲשֶׁר (834); מְרִיתֶם (4784); אֶת (853); פִּי (6310); לְמֵי (4325); מְרִיבָֽה (4809)."
+    },
+    {
+      "id": "orig.NUM.20.25",
+      "verseNumber": 25,
+      "text": "קַח אֶֽת־אַהֲרֹן וְאֶת־אֶלְעָזָר בְּנוֹ וְהַעַל אֹתָם הֹר הָהָֽר ׃ Lematy: קַח (3947); אֶֽת (853); אַהֲרֹן (175); וְאֶת (853); אֶלְעָזָר (499); בְּנוֹ (1121); וְהַעַל (5927); אֹתָם (853); הֹר (2023); הָהָֽר (2022)."
+    },
+    {
+      "id": "orig.NUM.20.26",
+      "verseNumber": 26,
+      "text": "וְהַפְשֵׁט אֶֽת־אַהֲרֹן אֶת־בְּגָדָיו וְהִלְבַּשְׁתָּם אֶת־אֶלְעָזָר בְּנוֹ וְאַהֲרֹן יֵאָסֵף וּמֵת שָֽׁם ׃ Lematy: וְהַפְשֵׁט (6584); אֶֽת (853); אַהֲרֹן (175); אֶת (853); בְּגָדָיו (899); וְהִלְבַּשְׁתָּם (3847); אֶת (853); אֶלְעָזָר (499); בְּנוֹ (1121); וְאַהֲרֹן (175); יֵאָסֵף (622); וּמֵת (4191); שָֽׁם (8033)."
+    },
+    {
+      "id": "orig.NUM.20.27",
+      "verseNumber": 27,
+      "text": "וַיַּעַשׂ מֹשֶׁה כַּאֲשֶׁר צִוָּה יְהוָה וַֽיַּעֲלוּ אֶל־הֹר הָהָר לְעֵינֵי כָּל־הָעֵדָֽה ׃ Lematy: וַיַּעַשׂ (6213); מֹשֶׁה (4872); כַּאֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); וַֽיַּעֲלוּ (5927); אֶל (413); הֹר (2023); הָהָר (2022); לְעֵינֵי (5869); כָּל (3605); הָעֵדָֽה (5712)."
+    },
+    {
+      "id": "orig.NUM.20.28",
+      "verseNumber": 28,
+      "text": "וַיַּפְשֵׁט מֹשֶׁה אֶֽת־אַהֲרֹן אֶת־בְּגָדָיו וַיַּלְבֵּשׁ אֹתָם אֶת־אֶלְעָזָר בְּנוֹ וַיָּמָת אַהֲרֹן שָׁם בְּרֹאשׁ הָהָר וַיֵּרֶד מֹשֶׁה וְאֶלְעָזָר מִן־הָהָֽר ׃ Lematy: וַיַּפְשֵׁט (6584); מֹשֶׁה (4872); אֶֽת (853); אַהֲרֹן (175); אֶת (853); בְּגָדָיו (899); וַיַּלְבֵּשׁ (3847); אֹתָם (853); אֶת (853); אֶלְעָזָר (499); בְּנוֹ (1121); וַיָּמָת (4191); אַהֲרֹן (175); שָׁם (8033); בְּרֹאשׁ (7218); הָהָר (2022); וַיֵּרֶד (3381); מֹשֶׁה (4872); וְאֶלְעָזָר (499); מִן (4480); הָהָֽר (2022)."
+    },
+    {
+      "id": "orig.NUM.20.29",
+      "verseNumber": 29,
+      "text": "וַיִּרְאוּ כָּל־הָעֵדָה כִּי גָוַע אַהֲרֹן וַיִּבְכּוּ אֶֽת־אַהֲרֹן שְׁלֹשִׁים יוֹם כֹּל בֵּית יִשְׂרָאֵֽל ׃ Lematy: וַיִּרְאוּ (7200); כָּל (3605); הָעֵדָה (5712); כִּי (3588); גָוַע (1478); אַהֲרֹן (175); וַיִּבְכּוּ (1058); אֶֽת (853); אַהֲרֹן (175); שְׁלֹשִׁים (7970); יוֹם (3117); כֹּל (3605); בֵּית (1004); יִשְׂרָאֵֽל (3478)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.NUM.20",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: śmierć Miriam w Kadesz → brak wody i spór ludu → polecenie mówienia do skały → uderzenie skały dwa razy → wyrok nad Mojżeszem i Aaronem → wody Meriba → posłańcy do Edomu i odmowa przejścia → góra Hor, szaty Aarona dla Eleazara → śmierć Aarona i trzydzieści dni żałoby.\n- וַיָּרֶב הָעָם (werset trzeci) oddano „lud spierał się”; וְלוּ גָוַעְנוּ „obyśmy zginęli”, bez dopisywania przyczyny śmierci braci; בִּגְוַע אַחֵינוּ לִפְנֵי יְהוָה „gdy nasi bracia ginęli przed PANEM”.\n- בְעִירֵנוּ (wersety czwarty i dziewiętnasty) oddano „nasze bydło” — karta decyzji, bo wyraz obejmuje zwierzęta domowe i bydło.\n- מְקוֹם זֶרַע וּתְאֵנָה וְגֶפֶן וְרִמּוֹן (werset piąty) oddano „miejsce siewu ani figowca, ani winorośli, ani granatu” — listę zachowano w kolejności źródła.\n- אֹהֶל מוֹעֵד (werset szósty) oddano „namiot spotkania”; וַיִּפְּלוּ עַל־פְּנֵיהֶם „upadli na twarze”; כְּבוֹד יְהוָה „chwała PANA”.\n- וְדִבַּרְתֶּם אֶל־הַסֶּלַע (werset ósmy) oddano dosłownie „mówcie do skały” — karta decyzji o wadze tego polecenia wobec późniejszego uderzenia; לְעֵינֵיהֶם „przed ich oczami”; וְנָתַן מֵימָיו „a ona da swoją wodę” (podmiotem skała, rodzaj męski w hebrajskim).\n- שִׁמְעוּ־נָא הַמֹּרִים (werset dziesiąty) oddano „Słuchajcie, proszę, buntownicy!”; הֲמִן־הַסֶּלַע הַזֶּה נוֹצִיא לָכֶם מָיִם „Czy z tej skały mamy wydobyć dla was wodę?” — pytanie i zaimek „my” zachowane bez rozstrzygania tonu — karta decyzji.\n- פַּעֲמָיִם (werset jedenasty) oddano „dwa razy”; מַיִם רַבִּים „wiele wody”.\n- לֹא הֶאֱמַנְתֶּם בִּי לְהַקְדִּישֵׁנִי (werset dwunasty) oddano „nie uwierzyliście Mi, aby uświęcić Mnie” — karta decyzji; לָכֵן לֹא תָבִיאוּ „dlatego nie wprowadzicie”, wyrok dotyczy Mojżesza i Aarona łącznie.\n- מֵי מְרִיבָה (wersety trzynasty i dwudziesty czwarty) oddano „wody Meriba” jako nazwę własną — karta decyzji; וַיִּקָּדֵשׁ בָּם „a On uświęcił się pośród nich” — karta decyzji co do przyimka.\n- מַלְאָכִים (werset czternasty) oddano „posłańców”, a מַלְאָךְ (werset szesnasty) „posłańca” — ten sam wyraz hebrajski dla posłańców Mojżesza i posłańca PANA, bez przesądzania natury drugiego — karta decyzji.\n- כָּל־הַתְּלָאָה (werset czternasty) oddano „całą udrękę”; וַיָּרֵעוּ לָנוּ מִצְרַיִם (werset piętnasty) „Egipcjanie źle obchodzili się z nami”, przy czym podmiot מִצְרַיִם ma tu lemat o numerze Stronga 4713 (Egipcjanie), odmienny od nazwy kraju.\n- דֶּרֶךְ הַמֶּלֶךְ (werset siedemnasty) oddano „drogą królewską”; לֹא נִטֶּה יָמִין וּשְׂמֹאול „nie zboczymy w prawo ani w lewo”.\n- רַק אֵין דָּבָר בְּרַגְלַי אֶעֱבֹרָה (werset dziewiętnasty) oddano „tylko nic więcej — przejdę pieszo” — karta decyzji, zwrot idiomatyczny; וְנָתַתִּי מִכְרָם „zapłacę jej cenę”.\n- בְּעַם כָּבֵד וּבְיָד חֲזָקָה (werset dwudziesty) oddano „z licznym ludem i silną ręką”; וַיְמָאֵן אֱדוֹם (werset dwudziesty pierwszy) „Edom odmówił”, וַיֵּט יִשְׂרָאֵל מֵעָלָיו „Izrael odwrócił się od niego”.\n- יֵאָסֵף אַהֲרֹן אֶל־עַמָּיו (wersety dwudziesty czwarty i dwudziesty szósty) oddano „Aaron zostanie przyłączony do swoich ludów” — karta decyzji; מְרִיתֶם אֶת־פִּי (werset dwudziesty czwarty) „zbuntowaliście się przeciw Mojżemu słowu”, dosłownie przeciw ustom PANA.\n- וְהַפְשֵׁט (wersety dwudziesty szósty i dwudziesty ósmy) oddano „zdejmij / zdjął” szaty; przekazanie szat Eleazarowi zachowano bez dopisywania obrzędu.\n- כִּי גָוַע אַהֲרֹן (werset dwudziesty dziewiąty) oddano „że Aaron skonał”; שְׁלֹשִׁים יוֹם „trzydzieści dni”, כֹּל בֵּית יִשְׂרָאֵל „cały dom Izraela” — karta decyzji o podmiocie żałoby.\n- אַשְׁרֵי nie występuje w tym rozdziale; חֶסֶד nie występuje.\n\n---\n\nKarty decyzji\n\n1. בְעִיר (wersety czwarty, ósmy, jedenasty i dziewiętnasty). A) „bydło” (rekomenduję) czy B) „zwierzęta” czy C) „dobytek”? Status: YELLOW.\n2. וְדִבַּרְתֶּם אֶל־הַסֶּלַע (werset ósmy). A) „mówcie do skały” dosłownie (rekomenduję) czy B) „przemówcie do skały” czy C) „zwróćcie się do skały”? Status: YELLOW.\n3. הַמֹּרִים i pytanie Mojżesza (werset dziesiąty). A) „buntownicy” i „Czy z tej skały mamy wydobyć dla was wodę?” (rekomenduję) czy B) „oporni” i „Czy z tej skały wydobędziemy dla was wodę?” Status: YELLOW.\n4. לֹא הֶאֱמַנְתֶּם בִּי לְהַקְדִּישֵׁנִי (werset dwunasty). A) „nie uwierzyliście Mi, aby uświęcić Mnie” (rekomenduję) czy B) „nie zaufaliście Mi, aby okazać Moją świętość” czy C) „nie uwierzyliście we Mnie, by Mnie uświęcić”? Status: YELLOW.\n5. מְרִיבָה (wersety trzynasty i dwudziesty czwarty). A) „Meriba” jako nazwa własna (rekomenduję) czy B) „Meriba (spór)” z wyjaśnieniem w tekście? Status: YELLOW.\n6. וַיִּקָּדֵשׁ בָּם (werset trzynasty). A) „uświęcił się pośród nich” (rekomenduję) czy B) „uświęcił się przez nich” czy C) „okazał się świętym wobec nich”? Status: YELLOW.\n7. מַלְאָכִים i מַלְאָךְ (wersety czternasty i szesnasty). A) w obu miejscach „posłańcy / posłaniec” (rekomenduję) czy B) w wersecie szesnastym „anioł”, a w czternastym „posłańcy”? Status: YELLOW.\n8. רַק אֵין דָּבָר בְּרַגְלַי אֶעֱבֹרָה (werset dziewiętnasty). A) „tylko nic więcej — przejdę pieszo” (rekomenduję) czy B) „nic więcej, tylko przejdę na własnych nogach” czy C) dosłownie „tylko nie ma sprawy, nogami przejdę”? Status: YELLOW.\n9. יֵאָסֵף אֶל־עַמָּיו (wersety dwudziesty czwarty i dwudziesty szósty). A) „zostanie przyłączony do swoich ludów” (rekomenduję) czy B) „zostanie zgromadzony do swojego ludu” czy C) „odejdzie do swoich przodków”? Status: YELLOW.\n10. מְרִיתֶם אֶת־פִּי (werset dwudziesty czwarty). A) „zbuntowaliście się przeciw Mojżemu słowu” (rekomenduję) czy B) dosłownie „zbuntowaliście się przeciw Mojżym ustom” czy C) „sprzeciwiliście się Mojżemu rozkazowi”? Status: YELLOW.\n11. Żałoba po Aaronie (werset dwudziesty dziewiąty). A) „cały dom Izraela opłakiwał Aarona przez trzydzieści dni” (rekomenduję) czy B) „cały dom Izraela płakał po Aaronie trzydzieści dni”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy Num.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 29; wersety Przekładu: 29; wersety Oryginału: 29; wystąpienia חֶסֶד: 0; uderzenie skały dwa razy, trzydzieści dni żałoby i odmowa Edomu sprawdzone; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.NUM.20",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział dwudziesty pokazuje, że woda może popłynąć, a mimo to serce może chybić: Mojżesz uderzył skałę, zamiast do niej mówić, i usłyszał wyrok, który zamknął mu drogę do ziemi. Bóg dał ludowi wodę, lecz nie przemilczał niewiary swoich sług. Obok tego Edom zamyka drogę bratu, a Aaron odchodzi w ciszy, oddając szaty synowi.\n\nPytania: Czy słucham Boga dokładnie, czy działam po swojemu, gdy jestem zmęczony sporem ludzi? Czy umiem przyjąć konsekwencje bez zgorzknienia?\n\nGest na dziś: zanim odpowiesz w gniewie, zatrzymaj się i zapytaj Boga, co masz powiedzieć, zamiast uderzać.\n\nModlitwa: PANIE, ucz mnie wierzyć Ci i uświęcać Cię przed ludźmi posłuszeństwem, nie siłą. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
