@@ -1,0 +1,710 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "NUM",
+  "slug": "liczb",
+  "bookName": "Czwarta Księga Mojżeszowa",
+  "shortRef": "Lb 4",
+  "chapter": 4,
+  "chapterTitle": "Czwarta Księga Mojżeszowa — Rozdział 4",
+  "expectedVerseCount": 49,
+  "edition": "bcc-pl",
+  "revision": "0.12.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-NUM4-13"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/4-mojzeszowa/4/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Spis synów Kehata i ich służba",
+      "startVerse": 1,
+      "endVerse": 16
+    },
+    {
+      "title": "Ochrona Kehatytów",
+      "startVerse": 17,
+      "endVerse": 20
+    },
+    {
+      "title": "Spis synów Gerszona i ich służba",
+      "startVerse": 21,
+      "endVerse": 28
+    },
+    {
+      "title": "Spis synów Merariego i ich służba",
+      "startVerse": 29,
+      "endVerse": 33
+    },
+    {
+      "title": "Liczby policzonych Lewitów",
+      "startVerse": 34,
+      "endVerse": 49
+    }
+  ],
+  "verses": [
+    {
+      "id": "NUM.4.1",
+      "number": 1,
+      "text": "PAN przemówił do Mojżesza i do Aarona, mówiąc:",
+      "sourceRefs": [
+        "orig.NUM.4.1"
+      ]
+    },
+    {
+      "id": "NUM.4.2",
+      "number": 2,
+      "text": "„Policz synów Kehata spośród synów Lewiego według ich rodzin, według domu ich ojców,",
+      "sourceRefs": [
+        "orig.NUM.4.2"
+      ]
+    },
+    {
+      "id": "NUM.4.3",
+      "number": 3,
+      "text": "od trzydziestu lat wzwyż aż do pięćdziesięciu lat, każdego, kto przychodzi do zastępu, aby wykonywać pracę w Namiocie Spotkania.",
+      "sourceRefs": [
+        "orig.NUM.4.3"
+      ]
+    },
+    {
+      "id": "NUM.4.4",
+      "number": 4,
+      "text": "Oto służba synów Kehata w Namiocie Spotkania: miejsce najświętsze.",
+      "sourceRefs": [
+        "orig.NUM.4.4"
+      ]
+    },
+    {
+      "id": "NUM.4.5",
+      "number": 5,
+      "text": "Aaron i jego synowie wejdą, gdy obóz będzie wyruszał, zdejmą zasłonę osłaniającą i okryją nią skrzynię świadectwa.",
+      "sourceRefs": [
+        "orig.NUM.4.5"
+      ]
+    },
+    {
+      "id": "NUM.4.6",
+      "number": 6,
+      "text": "Położą na niej przykrycie ze skóry tachasza i rozciągną na wierzchu tkaninę całą z błękitnej purpury, i włożą jej drążki.",
+      "sourceRefs": [
+        "orig.NUM.4.6"
+      ]
+    },
+    {
+      "id": "NUM.4.7",
+      "number": 7,
+      "text": "Na stole oblicza rozciągną tkaninę z błękitnej purpury i położą na nim misy, czasze, dzbany i kubki do ofiary płynnej; a chleb stały będzie na nim.",
+      "sourceRefs": [
+        "orig.NUM.4.7"
+      ]
+    },
+    {
+      "id": "NUM.4.8",
+      "number": 8,
+      "text": "Rozciągną na nich tkaninę z szkarłatnej czerwieni i okryją go przykryciem ze skóry tachasza, i włożą jego drążki.",
+      "sourceRefs": [
+        "orig.NUM.4.8"
+      ]
+    },
+    {
+      "id": "NUM.4.9",
+      "number": 9,
+      "text": "Wezmą tkaninę z błękitnej purpury i okryją świecznik światła, jego lampy, jego szczypce, jego popielnice i wszystkie naczynia jego oliwy, którymi przy nim służą.",
+      "sourceRefs": [
+        "orig.NUM.4.9"
+      ]
+    },
+    {
+      "id": "NUM.4.10",
+      "number": 10,
+      "text": "Włożą go i wszystkie jego sprzęty do przykrycia ze skóry tachasza i położą na noszach.",
+      "sourceRefs": [
+        "orig.NUM.4.10"
+      ]
+    },
+    {
+      "id": "NUM.4.11",
+      "number": 11,
+      "text": "Na złotym ołtarzu rozciągną tkaninę z błękitnej purpury i okryją go przykryciem ze skóry tachasza, i włożą jego drążki.",
+      "sourceRefs": [
+        "orig.NUM.4.11"
+      ]
+    },
+    {
+      "id": "NUM.4.12",
+      "number": 12,
+      "text": "Wezmą wszystkie sprzęty służby, którymi służą w miejscu świętym, włożą je do tkaniny z błękitnej purpury, okryją je przykryciem ze skóry tachasza i położą na noszach.",
+      "sourceRefs": [
+        "orig.NUM.4.12"
+      ]
+    },
+    {
+      "id": "NUM.4.13",
+      "number": 13,
+      "text": "Oczyszczą ołtarz z popiołu i rozciągną na nim tkaninę z purpury czerwonej.",
+      "sourceRefs": [
+        "orig.NUM.4.13"
+      ]
+    },
+    {
+      "id": "NUM.4.14",
+      "number": 14,
+      "text": "Położą na nim wszystkie jego sprzęty, którymi służą przy nim: popielnice, widełki, łopatki i misy, wszystkie sprzęty ołtarza; rozciągną na nim przykrycie ze skóry tachasza i włożą jego drążki.",
+      "sourceRefs": [
+        "orig.NUM.4.14"
+      ]
+    },
+    {
+      "id": "NUM.4.15",
+      "number": 15,
+      "text": "Gdy Aaron i jego synowie skończą okrywać miejsce święte i wszystkie sprzęty miejsca świętego, gdy obóz będzie wyruszał, potem przyjdą synowie Kehata, aby nieść; lecz nie dotkną miejsca świętego, aby nie umarli. Oto ciężar synów Kehata w Namiocie Spotkania.",
+      "sourceRefs": [
+        "orig.NUM.4.15"
+      ]
+    },
+    {
+      "id": "NUM.4.16",
+      "number": 16,
+      "text": "Do nadzoru Eleazara, syna Aarona, kapłana, należy oliwa światła, kadzidło wonności, stała ofiara z pokarmów i oliwa namaszczenia — nadzór nad całym Przybytkiem i wszystkim, co w nim jest, w miejscu świętym i w jego sprzętach”.",
+      "sourceRefs": [
+        "orig.NUM.4.16"
+      ]
+    },
+    {
+      "id": "NUM.4.17",
+      "number": 17,
+      "text": "PAN przemówił do Mojżesza i do Aarona, mówiąc:",
+      "sourceRefs": [
+        "orig.NUM.4.17"
+      ]
+    },
+    {
+      "id": "NUM.4.18",
+      "number": 18,
+      "text": "„Nie wytraćcie plemienia rodzin Kehatytów spośród Lewitów.",
+      "sourceRefs": [
+        "orig.NUM.4.18"
+      ]
+    },
+    {
+      "id": "NUM.4.19",
+      "number": 19,
+      "text": "Uczyńcie im tak, aby żyli i nie umarli, gdy przystępują do miejsca najświętszego: Aaron i jego synowie wejdą i postawią każdego przy jego służbie i przy jego ciężarze.",
+      "sourceRefs": [
+        "orig.NUM.4.19"
+      ]
+    },
+    {
+      "id": "NUM.4.20",
+      "number": 20,
+      "text": "Nie wejdą, aby patrzeć, gdy okrywa się miejsce święte, aby nie umarli”.",
+      "sourceRefs": [
+        "orig.NUM.4.20"
+      ]
+    },
+    {
+      "id": "NUM.4.21",
+      "number": 21,
+      "text": "PAN przemówił do Mojżesza, mówiąc:",
+      "sourceRefs": [
+        "orig.NUM.4.21"
+      ]
+    },
+    {
+      "id": "NUM.4.22",
+      "number": 22,
+      "text": "„Policz także synów Gerszona według domu ich ojców, według ich rodzin.",
+      "sourceRefs": [
+        "orig.NUM.4.22"
+      ]
+    },
+    {
+      "id": "NUM.4.23",
+      "number": 23,
+      "text": "Od trzydziestu lat wzwyż aż do pięćdziesięciu lat policzysz ich, każdego, kto przychodzi, aby pełnić służbę zastępu, aby wykonywać służbę w Namiocie Spotkania.",
+      "sourceRefs": [
+        "orig.NUM.4.23"
+      ]
+    },
+    {
+      "id": "NUM.4.24",
+      "number": 24,
+      "text": "Oto służba rodzin Gerszonitów: służyć i nosić.",
+      "sourceRefs": [
+        "orig.NUM.4.24"
+      ]
+    },
+    {
+      "id": "NUM.4.25",
+      "number": 25,
+      "text": "Będą nosić zasłony Przybytku i Namiot Spotkania, jego przykrycie i przykrycie z tachasza, które jest na nim z wierzchu, oraz zasłonę wejścia do Namiotu Spotkania,",
+      "sourceRefs": [
+        "orig.NUM.4.25"
+      ]
+    },
+    {
+      "id": "NUM.4.26",
+      "number": 26,
+      "text": "zasłony dziedzińca i zasłonę wejścia bramy dziedzińca, który jest dokoła Przybytku i ołtarza, ich sznury i wszystkie sprzęty ich służby; i wszystko, co dla nich ma być wykonane, wykonają.",
+      "sourceRefs": [
+        "orig.NUM.4.26"
+      ]
+    },
+    {
+      "id": "NUM.4.27",
+      "number": 27,
+      "text": "Cała służba synów Gerszonitów, co do całego ich ciężaru i całej ich służby, będzie według słowa Aarona i jego synów; powierzycie im jako powierzone zadanie cały ich ciężar.",
+      "sourceRefs": [
+        "orig.NUM.4.27"
+      ]
+    },
+    {
+      "id": "NUM.4.28",
+      "number": 28,
+      "text": "Oto służba rodzin synów Gerszonitów w Namiocie Spotkania, a ich powierzone zadanie jest w ręku Itamara, syna Aarona, kapłana.",
+      "sourceRefs": [
+        "orig.NUM.4.28"
+      ]
+    },
+    {
+      "id": "NUM.4.29",
+      "number": 29,
+      "text": "Synów Merariego według ich rodzin, według domu ich ojców, policzysz.",
+      "sourceRefs": [
+        "orig.NUM.4.29"
+      ]
+    },
+    {
+      "id": "NUM.4.30",
+      "number": 30,
+      "text": "Od trzydziestu lat wzwyż aż do pięćdziesięciu lat policzysz ich, każdego, kto przychodzi do zastępu, aby wykonywać służbę Namiotu Spotkania.",
+      "sourceRefs": [
+        "orig.NUM.4.30"
+      ]
+    },
+    {
+      "id": "NUM.4.31",
+      "number": 31,
+      "text": "Oto powierzone zadanie ich ciężaru, co do całej ich służby w Namiocie Spotkania: deski Przybytku, jego rygle, jego słupy i jego podstawy,",
+      "sourceRefs": [
+        "orig.NUM.4.31"
+      ]
+    },
+    {
+      "id": "NUM.4.32",
+      "number": 32,
+      "text": "a także słupy dziedzińca dokoła, ich podstawy, ich kołki i ich sznury, ze wszystkimi ich sprzętami i całą ich służbą; z imienia wymienicie sprzęty powierzonego zadania ich ciężaru.",
+      "sourceRefs": [
+        "orig.NUM.4.32"
+      ]
+    },
+    {
+      "id": "NUM.4.33",
+      "number": 33,
+      "text": "Oto służba rodzin synów Merariego, co do całej ich służby w Namiocie Spotkania, w ręku Itamara, syna Aarona, kapłana”.",
+      "sourceRefs": [
+        "orig.NUM.4.33"
+      ]
+    },
+    {
+      "id": "NUM.4.34",
+      "number": 34,
+      "text": "Mojżesz, Aaron i książęta społeczności policzyli synów Kehatytów według ich rodzin i według domu ich ojców,",
+      "sourceRefs": [
+        "orig.NUM.4.34"
+      ]
+    },
+    {
+      "id": "NUM.4.35",
+      "number": 35,
+      "text": "od trzydziestu lat wzwyż aż do pięćdziesięciu lat, każdego, kto przychodzi do zastępu, do służby w Namiocie Spotkania.",
+      "sourceRefs": [
+        "orig.NUM.4.35"
+      ]
+    },
+    {
+      "id": "NUM.4.36",
+      "number": 36,
+      "text": "Policzonych według ich rodzin było dwa tysiące siedemset pięćdziesiąt.",
+      "sourceRefs": [
+        "orig.NUM.4.36"
+      ]
+    },
+    {
+      "id": "NUM.4.37",
+      "number": 37,
+      "text": "Oto policzonych rodzin Kehatytów, każdy służący w Namiocie Spotkania, których Mojżesz i Aaron policzyli według słowa PANA przez Mojżesza.",
+      "sourceRefs": [
+        "orig.NUM.4.37"
+      ]
+    },
+    {
+      "id": "NUM.4.38",
+      "number": 38,
+      "text": "Policzonych synów Gerszona według ich rodzin i według domu ich ojców,",
+      "sourceRefs": [
+        "orig.NUM.4.38"
+      ]
+    },
+    {
+      "id": "NUM.4.39",
+      "number": 39,
+      "text": "od trzydziestu lat wzwyż aż do pięćdziesięciu lat, każdego, kto przychodzi do zastępu, do służby w Namiocie Spotkania —",
+      "sourceRefs": [
+        "orig.NUM.4.39"
+      ]
+    },
+    {
+      "id": "NUM.4.40",
+      "number": 40,
+      "text": "policzonych według ich rodzin, według domu ich ojców, było dwa tysiące sześćset trzydzieści.",
+      "sourceRefs": [
+        "orig.NUM.4.40"
+      ]
+    },
+    {
+      "id": "NUM.4.41",
+      "number": 41,
+      "text": "Oto policzonych rodzin synów Gerszona, każdy służący w Namiocie Spotkania, których Mojżesz i Aaron policzyli według słowa PANA.",
+      "sourceRefs": [
+        "orig.NUM.4.41"
+      ]
+    },
+    {
+      "id": "NUM.4.42",
+      "number": 42,
+      "text": "Policzonych rodzin synów Merariego według ich rodzin i według domu ich ojców,",
+      "sourceRefs": [
+        "orig.NUM.4.42"
+      ]
+    },
+    {
+      "id": "NUM.4.43",
+      "number": 43,
+      "text": "od trzydziestu lat wzwyż aż do pięćdziesięciu lat, każdego, kto przychodzi do zastępu, do służby w Namiocie Spotkania —",
+      "sourceRefs": [
+        "orig.NUM.4.43"
+      ]
+    },
+    {
+      "id": "NUM.4.44",
+      "number": 44,
+      "text": "policzonych według ich rodzin było trzy tysiące dwieście.",
+      "sourceRefs": [
+        "orig.NUM.4.44"
+      ]
+    },
+    {
+      "id": "NUM.4.45",
+      "number": 45,
+      "text": "Oto policzonych rodzin synów Merariego, których Mojżesz i Aaron policzyli według słowa PANA przez Mojżesza.",
+      "sourceRefs": [
+        "orig.NUM.4.45"
+      ]
+    },
+    {
+      "id": "NUM.4.46",
+      "number": 46,
+      "text": "Wszyscy policzoni, których Mojżesz, Aaron i książęta Izraela policzyli spośród Lewitów według ich rodzin i według domu ich ojców,",
+      "sourceRefs": [
+        "orig.NUM.4.46"
+      ]
+    },
+    {
+      "id": "NUM.4.47",
+      "number": 47,
+      "text": "od trzydziestu lat wzwyż aż do pięćdziesięciu lat, każdy, kto przychodzi, aby wykonywać służbę służby i służbę noszenia w Namiocie Spotkania —",
+      "sourceRefs": [
+        "orig.NUM.4.47"
+      ]
+    },
+    {
+      "id": "NUM.4.48",
+      "number": 48,
+      "text": "policzonych było osiem tysięcy pięćset osiemdziesiąt.",
+      "sourceRefs": [
+        "orig.NUM.4.48"
+      ]
+    },
+    {
+      "id": "NUM.4.49",
+      "number": 49,
+      "text": "Według słowa PANA policzył ich przez Mojżesza, każdego przy jego służbie i przy jego ciężarze; i jego policzonych, jak PAN nakazał Mojżeszowi.",
+      "sourceRefs": [
+        "orig.NUM.4.49"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.NUM.4.1",
+      "verseNumber": 1,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה וְאֶֽל־אַהֲרֹן לֵאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); וְאֶֽל (413); אַהֲרֹן (175); לֵאמֹֽר (559)."
+    },
+    {
+      "id": "orig.NUM.4.2",
+      "verseNumber": 2,
+      "text": "נָשֹׂא אֶת־רֹאשׁ בְּנֵי קְהָת מִתּוֹךְ בְּנֵי לֵוִי לְמִשְׁפְּחֹתָם לְבֵית אֲבֹתָֽם ׃ Lematy: נָשֹׂא (5375); אֶת (853); רֹאשׁ (7218); בְּנֵי (1121); קְהָת (6955); מִתּוֹךְ (8432); בְּנֵי (1121); לֵוִי (3878); לְמִשְׁפְּחֹתָם (4940); לְבֵית (1004); אֲבֹתָֽם (1)."
+    },
+    {
+      "id": "orig.NUM.4.3",
+      "verseNumber": 3,
+      "text": "מִבֶּן שְׁלֹשִׁים שָׁנָה וָמַעְלָה וְעַד בֶּן־חֲמִשִּׁים שָׁנָה כָּל־בָּא לַצָּבָא לַעֲשׂוֹת מְלָאכָה בְּאֹהֶל מוֹעֵֽד ׃ Lematy: מִבֶּן (1121); שְׁלֹשִׁים (7970); שָׁנָה (8141); וָמַעְלָה (4605); וְעַד (5704); בֶּן (1121); חֲמִשִּׁים (2572); שָׁנָה (8141); כָּל (3605); בָּא (935); לַצָּבָא (6635); לַעֲשׂוֹת (6213); מְלָאכָה (4399); בְּאֹהֶל (168); מוֹעֵֽד (4150)."
+    },
+    {
+      "id": "orig.NUM.4.4",
+      "verseNumber": 4,
+      "text": "זֹאת עֲבֹדַת בְּנֵי־קְהָת בְּאֹהֶל מוֹעֵד קֹדֶשׁ הַקֳּדָשִֽׁים ׃ Lematy: זֹאת (2063); עֲבֹדַת (5656); בְּנֵי (1121); קְהָת (6955); בְּאֹהֶל (168); מוֹעֵד (4150); קֹדֶשׁ (6944); הַקֳּדָשִֽׁים (6944)."
+    },
+    {
+      "id": "orig.NUM.4.5",
+      "verseNumber": 5,
+      "text": "וּבָא אַהֲרֹן וּבָנָיו בִּנְסֹעַ הַֽמַּחֲנֶה וְהוֹרִדוּ אֵת פָּרֹכֶת הַמָּסָךְ וְכִסּוּ־בָהּ אֵת אֲרֹן הָעֵדֻֽת ׃ Lematy: וּבָא (935); אַהֲרֹן (175); וּבָנָיו (1121); בִּנְסֹעַ (5265); הַֽמַּחֲנֶה (4264); וְהוֹרִדוּ (3381); אֵת (853); פָּרֹכֶת (6532); הַמָּסָךְ (4539); וְכִסּוּ (3680); בָהּ (—); אֵת (853); אֲרֹן (727); הָעֵדֻֽת (5715)."
+    },
+    {
+      "id": "orig.NUM.4.6",
+      "verseNumber": 6,
+      "text": "וְנָתְנוּ עָלָיו כְּסוּי עוֹר תַּחַשׁ וּפָרְשׂוּ בֶֽגֶד־כְּלִיל תְּכֵלֶת מִלְמָעְלָה וְשָׂמוּ בַּדָּֽיו ׃ Lematy: וְנָתְנוּ (5414); עָלָיו (5921); כְּסוּי (3681); עוֹר (5785); תַּחַשׁ (8476); וּפָרְשׂוּ (6566); בֶֽגֶד (899); כְּלִיל (3632); תְּכֵלֶת (8504); מִלְמָעְלָה (4605); וְשָׂמוּ (7760); בַּדָּֽיו (905)."
+    },
+    {
+      "id": "orig.NUM.4.7",
+      "verseNumber": 7,
+      "text": "וְעַל ׀ שֻׁלְחַן הַפָּנִים יִפְרְשׂוּ בֶּגֶד תְּכֵלֶת וְנָתְנוּ עָלָיו אֶת־הַקְּעָרֹת וְאֶת־הַכַּפֹּת וְאֶת־הַמְּנַקִּיֹּת וְאֵת קְשׂוֹת הַנָּסֶךְ וְלֶחֶם הַתָּמִיד עָלָיו יִהְיֶֽה ׃ Lematy: וְעַל (5921); שֻׁלְחַן (7979); הַפָּנִים (6440); יִפְרְשׂוּ (6566); בֶּגֶד (899); תְּכֵלֶת (8504); וְנָתְנוּ (5414); עָלָיו (5921); אֶת (853); הַקְּעָרֹת (7086); וְאֶת (853); הַכַּפֹּת (3709); וְאֶת (853); הַמְּנַקִּיֹּת (4518); וְאֵת (853); קְשׂוֹת (7184); הַנָּסֶךְ (5262); וְלֶחֶם (3899); הַתָּמִיד (8548); עָלָיו (5921); יִהְיֶֽה (1961)."
+    },
+    {
+      "id": "orig.NUM.4.8",
+      "verseNumber": 8,
+      "text": "וּפָרְשׂוּ עֲלֵיהֶם בֶּגֶד תּוֹלַעַת שָׁנִי וְכִסּוּ אֹתוֹ בְּמִכְסֵה עוֹר תָּחַשׁ וְשָׂמוּ אֶת־בַּדָּֽיו ׃ Lematy: וּפָרְשׂוּ (6566); עֲלֵיהֶם (5921); בֶּגֶד (899); תּוֹלַעַת (8438); שָׁנִי (8144); וְכִסּוּ (3680); אֹתוֹ (853); בְּמִכְסֵה (4372); עוֹר (5785); תָּחַשׁ (8476); וְשָׂמוּ (7760); אֶת (853); בַּדָּֽיו (905)."
+    },
+    {
+      "id": "orig.NUM.4.9",
+      "verseNumber": 9,
+      "text": "וְלָקְחוּ ׀ בֶּגֶד תְּכֵלֶת וְכִסּוּ אֶת־מְנֹרַת הַמָּאוֹר וְאֶת־נֵרֹתֶיהָ וְאֶת־מַלְקָחֶיהָ וְאֶת־מַחְתֹּתֶיהָ וְאֵת כָּל־כְּלֵי שַׁמְנָהּ אֲשֶׁר יְשָׁרְתוּ־לָהּ בָּהֶֽם ׃ Lematy: וְלָקְחוּ (3947); בֶּגֶד (899); תְּכֵלֶת (8504); וְכִסּוּ (3680); אֶת (853); מְנֹרַת (4501); הַמָּאוֹר (3974); וְאֶת (853); נֵרֹתֶיהָ (5216); וְאֶת (853); מַלְקָחֶיהָ (4457); וְאֶת (853); מַחְתֹּתֶיהָ (4289); וְאֵת (853); כָּל (3605); כְּלֵי (3627); שַׁמְנָהּ (8081); אֲשֶׁר (834); יְשָׁרְתוּ (8334); לָהּ (—); בָּהֶֽם (—)."
+    },
+    {
+      "id": "orig.NUM.4.10",
+      "verseNumber": 10,
+      "text": "וְנָתְנוּ אֹתָהּ וְאֶת־כָּל־כֵּלֶיהָ אֶל־מִכְסֵה עוֹר תָּחַשׁ וְנָתְנוּ עַל־הַמּֽוֹט ׃ Lematy: וְנָתְנוּ (5414); אֹתָהּ (853); וְאֶת (853); כָּל (3605); כֵּלֶיהָ (3627); אֶל (413); מִכְסֵה (4372); עוֹר (5785); תָּחַשׁ (8476); וְנָתְנוּ (5414); עַל (5921); הַמּֽוֹט (4132)."
+    },
+    {
+      "id": "orig.NUM.4.11",
+      "verseNumber": 11,
+      "text": "וְעַל ׀ מִזְבַּח הַזָּהָב יִפְרְשׂוּ בֶּגֶד תְּכֵלֶת וְכִסּוּ אֹתוֹ בְּמִכְסֵה עוֹר תָּחַשׁ וְשָׂמוּ אֶת־בַּדָּֽיו ׃ Lematy: וְעַל (5921); מִזְבַּח (4196); הַזָּהָב (2091); יִפְרְשׂוּ (6566); בֶּגֶד (899); תְּכֵלֶת (8504); וְכִסּוּ (3680); אֹתוֹ (853); בְּמִכְסֵה (4372); עוֹר (5785); תָּחַשׁ (8476); וְשָׂמוּ (7760); אֶת (853); בַּדָּֽיו (905)."
+    },
+    {
+      "id": "orig.NUM.4.12",
+      "verseNumber": 12,
+      "text": "וְלָקְחוּ אֶת־כָּל־כְּלֵי הַשָּׁרֵת אֲשֶׁר יְשָֽׁרְתוּ־בָם בַּקֹּדֶשׁ וְנָֽתְנוּ אֶל־בֶּגֶד תְּכֵלֶת וְכִסּוּ אוֹתָם בְּמִכְסֵה עוֹר תָּחַשׁ וְנָתְנוּ עַל־הַמּֽוֹט ׃ Lematy: וְלָקְחוּ (3947); אֶת (853); כָּל (3605); כְּלֵי (3627); הַשָּׁרֵת (8335); אֲשֶׁר (834); יְשָֽׁרְתוּ (8334); בָם (—); בַּקֹּדֶשׁ (6944); וְנָֽתְנוּ (5414); אֶל (413); בֶּגֶד (899); תְּכֵלֶת (8504); וְכִסּוּ (3680); אוֹתָם (853); בְּמִכְסֵה (4372); עוֹר (5785); תָּחַשׁ (8476); וְנָתְנוּ (5414); עַל (5921); הַמּֽוֹט (4132)."
+    },
+    {
+      "id": "orig.NUM.4.13",
+      "verseNumber": 13,
+      "text": "וְדִשְּׁנוּ אֶת־הַמִּזְבֵּחַ וּפָרְשׂוּ עָלָיו בֶּגֶד אַרְגָּמָֽן ׃ Lematy: וְדִשְּׁנוּ (1878); אֶת (853); הַמִּזְבֵּחַ (4196); וּפָרְשׂוּ (6566); עָלָיו (5921); בֶּגֶד (899); אַרְגָּמָֽן (713)."
+    },
+    {
+      "id": "orig.NUM.4.14",
+      "verseNumber": 14,
+      "text": "וְנָתְנוּ עָלָיו אֶֽת־כָּל־כֵּלָיו אֲשֶׁר יְֽשָׁרְתוּ עָלָיו בָּהֶם אֶת־הַמַּחְתֹּת אֶת־הַמִּזְלָגֹת וְאֶת־הַיָּעִים וְאֶת־הַמִּזְרָקֹת כֹּל כְּלֵי הַמִּזְבֵּחַ וּפָרְשׂוּ עָלָיו כְּסוּי עוֹר תַּחַשׁ וְשָׂמוּ בַדָּֽיו ׃ Lematy: וְנָתְנוּ (5414); עָלָיו (5921); אֶֽת (853); כָּל (3605); כֵּלָיו (3627); אֲשֶׁר (834); יְֽשָׁרְתוּ (8334); עָלָיו (5921); בָּהֶם (—); אֶת (853); הַמַּחְתֹּת (4289); אֶת (853); הַמִּזְלָגֹת (4207); וְאֶת (853); הַיָּעִים (3257); וְאֶת (853); הַמִּזְרָקֹת (4219); כֹּל (3605); כְּלֵי (3627); הַמִּזְבֵּחַ (4196); וּפָרְשׂוּ (6566); עָלָיו (5921); כְּסוּי (3681); עוֹר (5785); תַּחַשׁ (8476); וְשָׂמוּ (7760); בַדָּֽיו (905)."
+    },
+    {
+      "id": "orig.NUM.4.15",
+      "verseNumber": 15,
+      "text": "וְכִלָּה אַֽהֲרֹן־וּבָנָיו לְכַסֹּת אֶת־הַקֹּדֶשׁ וְאֶת־כָּל־כְּלֵי הַקֹּדֶשׁ בִּנְסֹעַ הַֽמַּחֲנֶה וְאַחֲרֵי־כֵן יָבֹאוּ בְנֵי־קְהָת לָשֵׂאת וְלֹֽא־יִגְּעוּ אֶל־הַקֹּדֶשׁ וָמֵתוּ אֵלֶּה מַשָּׂא בְנֵֽי־קְהָת בְּאֹהֶל מוֹעֵֽד ׃ Lematy: וְכִלָּה (3615); אַֽהֲרֹן (175); וּבָנָיו (1121); לְכַסֹּת (3680); אֶת (853); הַקֹּדֶשׁ (6944); וְאֶת (853); כָּל (3605); כְּלֵי (3627); הַקֹּדֶשׁ (6944); בִּנְסֹעַ (5265); הַֽמַּחֲנֶה (4264); וְאַחֲרֵי (310); כֵן (3651); יָבֹאוּ (935); בְנֵי (1121); קְהָת (6955); לָשֵׂאת (5375); וְלֹֽא (3808); יִגְּעוּ (5060); אֶל (413); הַקֹּדֶשׁ (6944); וָמֵתוּ (4191); אֵלֶּה (428); מַשָּׂא (4853); בְנֵֽי (1121); קְהָת (6955); בְּאֹהֶל (168); מוֹעֵֽד (4150)."
+    },
+    {
+      "id": "orig.NUM.4.16",
+      "verseNumber": 16,
+      "text": "וּפְקֻדַּת אֶלְעָזָר ׀ בֶּן־אַהֲרֹן הַכֹּהֵן שֶׁמֶן הַמָּאוֹר וּקְטֹרֶת הַסַּמִּים וּמִנְחַת הַתָּמִיד וְשֶׁמֶן הַמִּשְׁחָה פְּקֻדַּת כָּל־הַמִּשְׁכָּן וְכָל־אֲשֶׁר־בּוֹ בְּקֹדֶשׁ וּבְכֵלָֽיו ׃ ס Lematy: וּפְקֻדַּת (6486); אֶלְעָזָר (499); בֶּן (1121); אַהֲרֹן (175); הַכֹּהֵן (3548); שֶׁמֶן (8081); הַמָּאוֹר (3974); וּקְטֹרֶת (7004); הַסַּמִּים (5561); וּמִנְחַת (4503); הַתָּמִיד (8548); וְשֶׁמֶן (8081); הַמִּשְׁחָה (4888); פְּקֻדַּת (6486); כָּל (3605); הַמִּשְׁכָּן (4908); וְכָל (3605); אֲשֶׁר (834); בּוֹ (—); בְּקֹדֶשׁ (6944); וּבְכֵלָֽיו (3627)."
+    },
+    {
+      "id": "orig.NUM.4.17",
+      "verseNumber": 17,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה וְאֶֽל־אַהֲרֹן לֵאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); וְאֶֽל (413); אַהֲרֹן (175); לֵאמֹֽר (559)."
+    },
+    {
+      "id": "orig.NUM.4.18",
+      "verseNumber": 18,
+      "text": "אַל־תַּכְרִיתוּ אֶת־שֵׁבֶט מִשְׁפְּחֹת הַקְּהָתִי מִתּוֹךְ הַלְוִיִּֽם ׃ Lematy: אַל (408); תַּכְרִיתוּ (3772); אֶת (853); שֵׁבֶט (7626); מִשְׁפְּחֹת (4940); הַקְּהָתִי (6956); מִתּוֹךְ (8432); הַלְוִיִּֽם (3881)."
+    },
+    {
+      "id": "orig.NUM.4.19",
+      "verseNumber": 19,
+      "text": "וְזֹאת ׀ עֲשׂוּ לָהֶם וְחָיוּ וְלֹא יָמֻתוּ בְּגִשְׁתָּם אֶת־קֹדֶשׁ הַקֳּדָשִׁים אַהֲרֹן וּבָנָיו יָבֹאוּ וְשָׂמוּ אוֹתָם אִישׁ אִישׁ עַל־עֲבֹדָתוֹ וְאֶל־מַשָּׂאֽוֹ ׃ Lematy: וְזֹאת (2063); עֲשׂוּ (6213); לָהֶם (—); וְחָיוּ (2421); וְלֹא (3808); יָמֻתוּ (4191); בְּגִשְׁתָּם (5066); אֶת (853); קֹדֶשׁ (6944); הַקֳּדָשִׁים (6944); אַהֲרֹן (175); וּבָנָיו (1121); יָבֹאוּ (935); וְשָׂמוּ (7760); אוֹתָם (853); אִישׁ (376); אִישׁ (376); עַל (5921); עֲבֹדָתוֹ (5656); וְאֶל (413); מַשָּׂאֽוֹ (4853)."
+    },
+    {
+      "id": "orig.NUM.4.20",
+      "verseNumber": 20,
+      "text": "וְלֹא־יָבֹאוּ לִרְאוֹת כְּבַלַּע אֶת־הַקֹּדֶשׁ וָמֵֽתוּ ׃ פ Lematy: וְלֹא (3808); יָבֹאוּ (935); לִרְאוֹת (7200); כְּבַלַּע (1104); אֶת (853); הַקֹּדֶשׁ (6944); וָמֵֽתוּ (4191)."
+    },
+    {
+      "id": "orig.NUM.4.21",
+      "verseNumber": 21,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); לֵּאמֹֽר (559)."
+    },
+    {
+      "id": "orig.NUM.4.22",
+      "verseNumber": 22,
+      "text": "נָשֹׂא אֶת־רֹאשׁ בְּנֵי גֵרְשׁוֹן גַּם־הֵם לְבֵית אֲבֹתָם לְמִשְׁפְּחֹתָֽם ׃ Lematy: נָשֹׂא (5375); אֶת (853); רֹאשׁ (7218); בְּנֵי (1121); גֵרְשׁוֹן (1648); גַּם (1571); הֵם (1992); לְבֵית (1004); אֲבֹתָם (1); לְמִשְׁפְּחֹתָֽם (4940)."
+    },
+    {
+      "id": "orig.NUM.4.23",
+      "verseNumber": 23,
+      "text": "מִבֶּן שְׁלֹשִׁים שָׁנָה וָמַעְלָה עַד בֶּן־חֲמִשִּׁים שָׁנָה תִּפְקֹד אוֹתָם כָּל־הַבָּא לִצְבֹא צָבָא לַעֲבֹד עֲבֹדָה בְּאֹהֶל מוֹעֵֽד ׃ Lematy: מִבֶּן (1121); שְׁלֹשִׁים (7970); שָׁנָה (8141); וָמַעְלָה (4605); עַד (5704); בֶּן (1121); חֲמִשִּׁים (2572); שָׁנָה (8141); תִּפְקֹד (6485); אוֹתָם (853); כָּל (3605); הַבָּא (935); לִצְבֹא (6633); צָבָא (6635); לַעֲבֹד (5647); עֲבֹדָה (5656); בְּאֹהֶל (168); מוֹעֵֽד (4150)."
+    },
+    {
+      "id": "orig.NUM.4.24",
+      "verseNumber": 24,
+      "text": "זֹאת עֲבֹדַת מִשְׁפְּחֹת הַגֵּרְשֻׁנִּי לַעֲבֹד וּלְמַשָּֽׂא ׃ Lematy: זֹאת (2063); עֲבֹדַת (5656); מִשְׁפְּחֹת (4940); הַגֵּרְשֻׁנִּי (1649); לַעֲבֹד (5647); וּלְמַשָּֽׂא (4853)."
+    },
+    {
+      "id": "orig.NUM.4.25",
+      "verseNumber": 25,
+      "text": "וְנָשְׂאוּ אֶת־יְרִיעֹת הַמִּשְׁכָּן וְאֶת־אֹהֶל מוֹעֵד מִכְסֵהוּ וּמִכְסֵה הַתַּחַשׁ אֲשֶׁר־עָלָיו מִלְמָעְלָה וְאֶת־מָסַךְ פֶּתַח אֹהֶל מוֹעֵֽד ׃ Lematy: וְנָשְׂאוּ (5375); אֶת (853); יְרִיעֹת (3407); הַמִּשְׁכָּן (4908); וְאֶת (853); אֹהֶל (168); מוֹעֵד (4150); מִכְסֵהוּ (4372); וּמִכְסֵה (4372); הַתַּחַשׁ (8476); אֲשֶׁר (834); עָלָיו (5921); מִלְמָעְלָה (4605); וְאֶת (853); מָסַךְ (4539); פֶּתַח (6607); אֹהֶל (168); מוֹעֵֽד (4150)."
+    },
+    {
+      "id": "orig.NUM.4.26",
+      "verseNumber": 26,
+      "text": "וְאֵת קַלְעֵי הֶֽחָצֵר וְאֶת־מָסַךְ ׀ פֶּתַח ׀ שַׁעַר הֶחָצֵר אֲשֶׁר עַל־הַמִּשְׁכָּן וְעַל־הַמִּזְבֵּחַ סָבִיב וְאֵת מֵֽיתְרֵיהֶם וְאֶֽת־כָּל־כְּלֵי עֲבֹדָתָם וְאֵת כָּל־אֲשֶׁר יֵעָשֶׂה לָהֶם וְעָבָֽדוּ ׃ Lematy: וְאֵת (853); קַלְעֵי (7050); הֶֽחָצֵר (2691); וְאֶת (853); מָסַךְ (4539); פֶּתַח (6607); שַׁעַר (8179); הֶחָצֵר (2691); אֲשֶׁר (834); עַל (5921); הַמִּשְׁכָּן (4908); וְעַל (5921); הַמִּזְבֵּחַ (4196); סָבִיב (5439); וְאֵת (853); מֵֽיתְרֵיהֶם (4340); וְאֶֽת (853); כָּל (3605); כְּלֵי (3627); עֲבֹדָתָם (5656); וְאֵת (853); כָּל (3605); אֲשֶׁר (834); יֵעָשֶׂה (6213); לָהֶם (—); וְעָבָֽדוּ (5647)."
+    },
+    {
+      "id": "orig.NUM.4.27",
+      "verseNumber": 27,
+      "text": "עַל־פִּי אַהֲרֹן וּבָנָיו תִּהְיֶה כָּל־עֲבֹדַת בְּנֵי הַגֵּרְשֻׁנִּי לְכָל־מַשָּׂאָם וּלְכֹל עֲבֹדָתָם וּפְקַדְתֶּם עֲלֵהֶם בְּמִשְׁמֶרֶת אֵת כָּל־מַשָּׂאָֽם ׃ Lematy: עַל (5921); פִּי (6310); אַהֲרֹן (175); וּבָנָיו (1121); תִּהְיֶה (1961); כָּל (3605); עֲבֹדַת (5656); בְּנֵי (1121); הַגֵּרְשֻׁנִּי (1649); לְכָל (3605); מַשָּׂאָם (4853); וּלְכֹל (3605); עֲבֹדָתָם (5656); וּפְקַדְתֶּם (6485); עֲלֵהֶם (5921); בְּמִשְׁמֶרֶת (4931); אֵת (853); כָּל (3605); מַשָּׂאָֽם (4853)."
+    },
+    {
+      "id": "orig.NUM.4.28",
+      "verseNumber": 28,
+      "text": "זֹאת עֲבֹדַת מִשְׁפְּחֹת בְּנֵי הַגֵּרְשֻׁנִּי בְּאֹהֶל מוֹעֵד וּמִשְׁמַרְתָּם בְּיַד אִֽיתָמָר בֶּֽן־אַהֲרֹן הַכֹּהֵֽן ׃ פ Lematy: זֹאת (2063); עֲבֹדַת (5656); מִשְׁפְּחֹת (4940); בְּנֵי (1121); הַגֵּרְשֻׁנִּי (1649); בְּאֹהֶל (168); מוֹעֵד (4150); וּמִשְׁמַרְתָּם (4931); בְּיַד (3027); אִֽיתָמָר (385); בֶּֽן (1121); אַהֲרֹן (175); הַכֹּהֵֽן (3548)."
+    },
+    {
+      "id": "orig.NUM.4.29",
+      "verseNumber": 29,
+      "text": "בְּנֵי מְרָרִי לְמִשְׁפְּחֹתָם לְבֵית־אֲבֹתָם תִּפְקֹד אֹתָֽם ׃ Lematy: בְּנֵי (1121); מְרָרִי (4847); לְמִשְׁפְּחֹתָם (4940); לְבֵית (1004); אֲבֹתָם (1); תִּפְקֹד (6485); אֹתָֽם (853)."
+    },
+    {
+      "id": "orig.NUM.4.30",
+      "verseNumber": 30,
+      "text": "מִבֶּן שְׁלֹשִׁים שָׁנָה וָמַעְלָה וְעַד בֶּן־חֲמִשִּׁים שָׁנָה תִּפְקְדֵם כָּל־הַבָּא לַצָּבָא לַעֲבֹד אֶת־עֲבֹדַת אֹהֶל מוֹעֵֽד ׃ Lematy: מִבֶּן (1121); שְׁלֹשִׁים (7970); שָׁנָה (8141); וָמַעְלָה (4605); וְעַד (5704); בֶּן (1121); חֲמִשִּׁים (2572); שָׁנָה (8141); תִּפְקְדֵם (6485); כָּל (3605); הַבָּא (935); לַצָּבָא (6635); לַעֲבֹד (5647); אֶת (853); עֲבֹדַת (5656); אֹהֶל (168); מוֹעֵֽד (4150)."
+    },
+    {
+      "id": "orig.NUM.4.31",
+      "verseNumber": 31,
+      "text": "וְזֹאת מִשְׁמֶרֶת מַשָּׂאָם לְכָל־עֲבֹדָתָם בְּאֹהֶל מוֹעֵד קַרְשֵׁי הַמִּשְׁכָּן וּבְרִיחָיו וְעַמּוּדָיו וַאֲדָנָֽיו ׃ Lematy: וְזֹאת (2063); מִשְׁמֶרֶת (4931); מַשָּׂאָם (4853); לְכָל (3605); עֲבֹדָתָם (5656); בְּאֹהֶל (168); מוֹעֵד (4150); קַרְשֵׁי (7175); הַמִּשְׁכָּן (4908); וּבְרִיחָיו (1280); וְעַמּוּדָיו (5982); וַאֲדָנָֽיו (134)."
+    },
+    {
+      "id": "orig.NUM.4.32",
+      "verseNumber": 32,
+      "text": "וְעַמּוּדֵי הֶחָצֵר סָבִיב וְאַדְנֵיהֶם וִֽיתֵדֹתָם וּמֵיתְרֵיהֶם לְכָל־כְּלֵיהֶם וּלְכֹל עֲבֹדָתָם וּבְשֵׁמֹת תִּפְקְדוּ אֶת־כְּלֵי מִשְׁמֶרֶת מַשָּׂאָֽם ׃ Lematy: וְעַמּוּדֵי (5982); הֶחָצֵר (2691); סָבִיב (5439); וְאַדְנֵיהֶם (134); וִֽיתֵדֹתָם (3489); וּמֵיתְרֵיהֶם (4340); לְכָל (3605); כְּלֵיהֶם (3627); וּלְכֹל (3605); עֲבֹדָתָם (5656); וּבְשֵׁמֹת (8034); תִּפְקְדוּ (6485); אֶת (853); כְּלֵי (3627); מִשְׁמֶרֶת (4931); מַשָּׂאָֽם (4853)."
+    },
+    {
+      "id": "orig.NUM.4.33",
+      "verseNumber": 33,
+      "text": "זֹאת עֲבֹדַת מִשְׁפְּחֹת בְּנֵי מְרָרִי לְכָל־עֲבֹדָתָם בְּאֹהֶל מוֹעֵד בְּיַד אִֽיתָמָר בֶּֽן־אַהֲרֹן הַכֹּהֵֽן ׃ Lematy: זֹאת (2063); עֲבֹדַת (5656); מִשְׁפְּחֹת (4940); בְּנֵי (1121); מְרָרִי (4847); לְכָל (3605); עֲבֹדָתָם (5656); בְּאֹהֶל (168); מוֹעֵד (4150); בְּיַד (3027); אִֽיתָמָר (385); בֶּֽן (1121); אַהֲרֹן (175); הַכֹּהֵֽן (3548)."
+    },
+    {
+      "id": "orig.NUM.4.34",
+      "verseNumber": 34,
+      "text": "וַיִּפְקֹד מֹשֶׁה וְאַהֲרֹן וּנְשִׂיאֵי הָעֵדָה אֶת־בְּנֵי הַקְּהָתִי לְמִשְׁפְּחֹתָם וּלְבֵית אֲבֹתָֽם ׃ Lematy: וַיִּפְקֹד (6485); מֹשֶׁה (4872); וְאַהֲרֹן (175); וּנְשִׂיאֵי (5387); הָעֵדָה (5712); אֶת (853); בְּנֵי (1121); הַקְּהָתִי (6956); לְמִשְׁפְּחֹתָם (4940); וּלְבֵית (1004); אֲבֹתָֽם (1)."
+    },
+    {
+      "id": "orig.NUM.4.35",
+      "verseNumber": 35,
+      "text": "מִבֶּן שְׁלֹשִׁים שָׁנָה וָמַעְלָה וְעַד בֶּן־חֲמִשִּׁים שָׁנָה כָּל־הַבָּא לַצָּבָא לַעֲבֹדָה בְּאֹהֶל מוֹעֵֽד ׃ Lematy: מִבֶּן (1121); שְׁלֹשִׁים (7970); שָׁנָה (8141); וָמַעְלָה (4605); וְעַד (5704); בֶּן (1121); חֲמִשִּׁים (2572); שָׁנָה (8141); כָּל (3605); הַבָּא (935); לַצָּבָא (6635); לַעֲבֹדָה (5656); בְּאֹהֶל (168); מוֹעֵֽד (4150)."
+    },
+    {
+      "id": "orig.NUM.4.36",
+      "verseNumber": 36,
+      "text": "וַיִּהְיוּ פְקֻדֵיהֶם לְמִשְׁפְּחֹתָם אַלְפַּיִם שְׁבַע מֵאוֹת וַחֲמִשִּֽׁים ׃ Lematy: וַיִּהְיוּ (1961); פְקֻדֵיהֶם (6485); לְמִשְׁפְּחֹתָם (4940); אַלְפַּיִם (505); שְׁבַע (7651); מֵאוֹת (3967); וַחֲמִשִּֽׁים (2572)."
+    },
+    {
+      "id": "orig.NUM.4.37",
+      "verseNumber": 37,
+      "text": "אֵלֶּה פְקוּדֵי מִשְׁפְּחֹת הַקְּהָתִי כָּל־הָעֹבֵד בְּאֹהֶל מוֹעֵד אֲשֶׁר פָּקַד מֹשֶׁה וְאַהֲרֹן עַל־פִּי יְהוָה בְּיַד־מֹשֶֽׁה ׃ ס Lematy: אֵלֶּה (428); פְקוּדֵי (6485); מִשְׁפְּחֹת (4940); הַקְּהָתִי (6956); כָּל (3605); הָעֹבֵד (5647); בְּאֹהֶל (168); מוֹעֵד (4150); אֲשֶׁר (834); פָּקַד (6485); מֹשֶׁה (4872); וְאַהֲרֹן (175); עַל (5921); פִּי (6310); יְהוָה (3068); בְּיַד (3027); מֹשֶֽׁה (4872)."
+    },
+    {
+      "id": "orig.NUM.4.38",
+      "verseNumber": 38,
+      "text": "וּפְקוּדֵי בְּנֵי גֵרְשׁוֹן לְמִשְׁפְּחוֹתָם וּלְבֵית אֲבֹתָֽם ׃ Lematy: וּפְקוּדֵי (6485); בְּנֵי (1121); גֵרְשׁוֹן (1648); לְמִשְׁפְּחוֹתָם (4940); וּלְבֵית (1004); אֲבֹתָֽם (1)."
+    },
+    {
+      "id": "orig.NUM.4.39",
+      "verseNumber": 39,
+      "text": "מִבֶּן שְׁלֹשִׁים שָׁנָה וָמַעְלָה וְעַד בֶּן־חֲמִשִּׁים שָׁנָה כָּל־הַבָּא לַצָּבָא לַעֲבֹדָה בְּאֹהֶל מוֹעֵֽד ׃ Lematy: מִבֶּן (1121); שְׁלֹשִׁים (7970); שָׁנָה (8141); וָמַעְלָה (4605); וְעַד (5704); בֶּן (1121); חֲמִשִּׁים (2572); שָׁנָה (8141); כָּל (3605); הַבָּא (935); לַצָּבָא (6635); לַעֲבֹדָה (5656); בְּאֹהֶל (168); מוֹעֵֽד (4150)."
+    },
+    {
+      "id": "orig.NUM.4.40",
+      "verseNumber": 40,
+      "text": "וַיִּֽהְיוּ פְּקֻדֵיהֶם לְמִשְׁפְּחֹתָם לְבֵית אֲבֹתָם אַלְפַּיִם וְשֵׁשׁ מֵאוֹת וּשְׁלֹשִֽׁים ׃ Lematy: וַיִּֽהְיוּ (1961); פְּקֻדֵיהֶם (6485); לְמִשְׁפְּחֹתָם (4940); לְבֵית (1004); אֲבֹתָם (1); אַלְפַּיִם (505); וְשֵׁשׁ (8337); מֵאוֹת (3967); וּשְׁלֹשִֽׁים (7970)."
+    },
+    {
+      "id": "orig.NUM.4.41",
+      "verseNumber": 41,
+      "text": "אֵלֶּה פְקוּדֵי מִשְׁפְּחֹת בְּנֵי גֵרְשׁוֹן כָּל־הָעֹבֵד בְּאֹהֶל מוֹעֵד אֲשֶׁר פָּקַד מֹשֶׁה וְאַהֲרֹן עַל־פִּי יְהוָֽה ׃ Lematy: אֵלֶּה (428); פְקוּדֵי (6485); מִשְׁפְּחֹת (4940); בְּנֵי (1121); גֵרְשׁוֹן (1648); כָּל (3605); הָעֹבֵד (5647); בְּאֹהֶל (168); מוֹעֵד (4150); אֲשֶׁר (834); פָּקַד (6485); מֹשֶׁה (4872); וְאַהֲרֹן (175); עַל (5921); פִּי (6310); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.NUM.4.42",
+      "verseNumber": 42,
+      "text": "וּפְקוּדֵי מִשְׁפְּחֹת בְּנֵי מְרָרִי לְמִשְׁפְּחֹתָם לְבֵית אֲבֹתָֽם ׃ Lematy: וּפְקוּדֵי (6485); מִשְׁפְּחֹת (4940); בְּנֵי (1121); מְרָרִי (4847); לְמִשְׁפְּחֹתָם (4940); לְבֵית (1004); אֲבֹתָֽם (1)."
+    },
+    {
+      "id": "orig.NUM.4.43",
+      "verseNumber": 43,
+      "text": "מִבֶּן שְׁלֹשִׁים שָׁנָה וָמַעְלָה וְעַד בֶּן־חֲמִשִּׁים שָׁנָה כָּל־הַבָּא לַצָּבָא לַעֲבֹדָה בְּאֹהֶל מוֹעֵֽד ׃ Lematy: מִבֶּן (1121); שְׁלֹשִׁים (7970); שָׁנָה (8141); וָמַעְלָה (4605); וְעַד (5704); בֶּן (1121); חֲמִשִּׁים (2572); שָׁנָה (8141); כָּל (3605); הַבָּא (935); לַצָּבָא (6635); לַעֲבֹדָה (5656); בְּאֹהֶל (168); מוֹעֵֽד (4150)."
+    },
+    {
+      "id": "orig.NUM.4.44",
+      "verseNumber": 44,
+      "text": "וַיִּהְיוּ פְקֻדֵיהֶם לְמִשְׁפְּחֹתָם שְׁלֹשֶׁת אֲלָפִים וּמָאתָֽיִם ׃ Lematy: וַיִּהְיוּ (1961); פְקֻדֵיהֶם (6485); לְמִשְׁפְּחֹתָם (4940); שְׁלֹשֶׁת (7969); אֲלָפִים (505); וּמָאתָֽיִם (3967)."
+    },
+    {
+      "id": "orig.NUM.4.45",
+      "verseNumber": 45,
+      "text": "אֵלֶּה פְקוּדֵי מִשְׁפְּחֹת בְּנֵי מְרָרִי אֲשֶׁר פָּקַד מֹשֶׁה וְאַהֲרֹן עַל־פִּי יְהוָה בְּיַד־מֹשֶֽׁה ׃ Lematy: אֵלֶּה (428); פְקוּדֵי (6485); מִשְׁפְּחֹת (4940); בְּנֵי (1121); מְרָרִי (4847); אֲשֶׁר (834); פָּקַד (6485); מֹשֶׁה (4872); וְאַהֲרֹן (175); עַל (5921); פִּי (6310); יְהוָה (3068); בְּיַד (3027); מֹשֶֽׁה (4872)."
+    },
+    {
+      "id": "orig.NUM.4.46",
+      "verseNumber": 46,
+      "text": "כָּֽל־הַפְּקֻדִים אֲשֶׁר פָּקַד מֹשֶׁה וְאַהֲרֹן וּנְשִׂיאֵי יִשְׂרָאֵל אֶת־הַלְוִיִּם לְמִשְׁפְּחֹתָם וּלְבֵית אֲבֹתָֽם ׃ Lematy: כָּֽל (3605); הַפְּקֻדִים (6485); אֲשֶׁר (834); פָּקַד (6485); מֹשֶׁה (4872); וְאַהֲרֹן (175); וּנְשִׂיאֵי (5387); יִשְׂרָאֵל (3478); אֶת (853); הַלְוִיִּם (3881); לְמִשְׁפְּחֹתָם (4940); וּלְבֵית (1004); אֲבֹתָֽם (1)."
+    },
+    {
+      "id": "orig.NUM.4.47",
+      "verseNumber": 47,
+      "text": "מִבֶּן שְׁלֹשִׁים שָׁנָה וָמַעְלָה וְעַד בֶּן־חֲמִשִּׁים שָׁנָה כָּל־הַבָּא לַעֲבֹד עֲבֹדַת עֲבֹדָה וַעֲבֹדַת מַשָּׂא בְּאֹהֶל מוֹעֵֽד ׃ Lematy: מִבֶּן (1121); שְׁלֹשִׁים (7970); שָׁנָה (8141); וָמַעְלָה (4605); וְעַד (5704); בֶּן (1121); חֲמִשִּׁים (2572); שָׁנָה (8141); כָּל (3605); הַבָּא (935); לַעֲבֹד (5647); עֲבֹדַת (5656); עֲבֹדָה (5656); וַעֲבֹדַת (5656); מַשָּׂא (4853); בְּאֹהֶל (168); מוֹעֵֽד (4150)."
+    },
+    {
+      "id": "orig.NUM.4.48",
+      "verseNumber": 48,
+      "text": "וַיִּהְיוּ פְּקֻדֵיהֶם שְׁמֹנַת אֲלָפִים וַחֲמֵשׁ מֵאוֹת וּשְׁמֹנִֽים ׃ Lematy: וַיִּהְיוּ (1961); פְּקֻדֵיהֶם (6485); שְׁמֹנַת (8083); אֲלָפִים (505); וַחֲמֵשׁ (2568); מֵאוֹת (3967); וּשְׁמֹנִֽים (8084)."
+    },
+    {
+      "id": "orig.NUM.4.49",
+      "verseNumber": 49,
+      "text": "עַל־פִּי יְהוָה פָּקַד אוֹתָם בְּיַד־מֹשֶׁה אִישׁ אִישׁ עַל־עֲבֹדָתוֹ וְעַל־מַשָּׂאוֹ וּפְקֻדָיו אֲשֶׁר־צִוָּה יְהוָה אֶת־מֹשֶֽׁה ׃ פ Lematy: עַל (5921); פִּי (6310); יְהוָה (3068); פָּקַד (6485); אוֹתָם (853); בְּיַד (3027); מֹשֶׁה (4872); אִישׁ (376); אִישׁ (376); עַל (5921); עֲבֹדָתוֹ (5656); וְעַל (5921); מַשָּׂאוֹ (4853); וּפְקֻדָיו (6485); אֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); אֶת (853); מֹשֶֽׁה (4872)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.NUM.4",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: spis Kehatytów i okrywanie sprzętów miejsca najświętszego → ochrona Kehatytów przed śmiercią → spis i ciężar Gerszonitów → spis i ciężar Merarytów → liczby policzonych i suma.\n- נָשֹׂא אֶת־רֹאשׁ (wersety drugi i dwudziesty drugi) oddano „policz”, zgodnie z rozdziałem pierwszym — karta decyzji; מִבֶּן שְׁלֹשִׁים שָׁנָה וָמַעְלָה וְעַד בֶּן־חֲמִשִּׁים שָׁנָה jako „od trzydziestu lat wzwyż aż do pięćdziesięciu lat”.\n- צָבָא oddano „zastęp”, עֲבֹדָה „służba”, מְלָאכָה (werset trzeci) „praca”, a מַשָּׂא „ciężar” — karta decyzji o polu znaczeniowym służby i noszenia.\n- קֹדֶשׁ הַקֳּדָשִׁים oddano „miejsce najświętsze”, פָּרֹכֶת הַמָּסָךְ (werset piąty) „zasłona osłaniająca”, אֲרוֹן הָעֵדֻת „skrzynia świadectwa” — karta decyzji.\n- עוֹר תַּחַשׁ oddano „skóra tachasza” bez rozstrzygania, jakie zwierzę oznacza תַּחַשׁ — karta decyzji; przekład nie dopisuje identyfikacji zoologicznej.\n- תְּכֵלֶת oddano „błękitna purpura”, תּוֹלַעַת שָׁנִי „szkarłatna czerwień”, אַרְגָּמָן „purpura czerwona”, בֶּגֶד „tkanina”, כְּלִיל (werset szósty) „cała” — karta decyzji o nazwach barw i tkanin.\n- שֻׁלְחַן הַפָּנִים (werset siódmy) oddano „stół oblicza”, לֶחֶם הַתָּמִיד „chleb stały”, מְנֹרַת הַמָּאוֹר „świecznik światła”, שֶׁמֶן הַמָּאוֹר (werset szesnasty) „oliwa światła” — karta decyzji; dosłowność zachowana bez dopisywania funkcji.\n- Nazwy naczyń: קְעָרֹת „misy”, כַּפֹּת „czasze”, מְנַקִּיּוֹת „dzbany”, קְשׂוֹת הַנָּסֶךְ „kubki do ofiary płynnej”, מַלְקָחַיִם „szczypce”, מַחְתּוֹת „popielnice”, מִזְלָגוֹת „widełki”, יָעִים „łopatki”, מִזְרָקוֹת „misy”, מוֹט „nosze”, בַּדִּים „drążki” — karta decyzji.\n- וְדִשְּׁנוּ (werset trzynasty) oddano „oczyszczą z popiołu”; כְּבַלַּע (werset dwudziesty) „gdy okrywa się” — karta decyzji, bo rdzeń בָּלַע dosłownie znaczy „połykać”.\n- פְּקֻדַּת (werset szesnasty) oddano „nadzór”, zgodnie z rozdziałem trzecim; עַל־פִּי „według słowa”, dosłownie „według ust”.\n- Suma: dwa tysiące siedemset pięćdziesiąt, dwa tysiące sześćset trzydzieści i trzy tysiące dwieście daje osiem tysięcy pięćset osiemdziesiąt, zgodnie z wersetem czterdziestym ósmym; liczby sprawdzono.\n- אַשְׁרֵי nie występuje w tym rozdziale; חֶסֶד nie występuje; מַלְאָךְ nie występuje.\n\n---\n\nKarty decyzji\n\n1. נָשֹׂא אֶת־רֹאשׁ i צָבָא (wersety drugi, trzeci i dwudziesty drugi). A) „policz” i „zastęp” (rekomenduję) czy B) dosłownie „podnieś głowę” i „wojsko”?  Status: YELLOW.\n2. עֲבֹדָה, מְלָאכָה i מַשָּׂא (cały rozdział). A) „służba”, „praca” i „ciężar” (rekomenduję) czy B) „służba”, „dzieło” i „noszenie”? Status: YELLOW.\n3. קֹדֶשׁ הַקֳּדָשִׁים i פָּרֹכֶת הַמָּסָךְ (wersety czwarty, piąty i dziewiętnasty). A) „miejsce najświętsze” i „zasłona osłaniająca” (rekomenduję) czy B) „święte świętych” i „zasłona przykrycia”? Status: YELLOW.\n4. עוֹר תַּחַשׁ (wersety szósty, ósmy, dziesiąty, jedenasty, dwunasty, czternasty i dwudziesty piąty). A) „skóra tachasza” bez identyfikacji zwierzęcia (rekomenduję) czy B) wskazany przez Prezesa odpowiednik zoologiczny? Status: YELLOW.\n5. Nazwy barw i tkanin: תְּכֵלֶת, תּוֹלַעַת שָׁנִי, אַרְגָּמָן (wersety szósty–trzynasty). A) „błękitna purpura”, „szkarłatna czerwień”, „purpura czerwona” (rekomenduję) czy B) „błękit”, „szkarłat”, „purpura”? Status: YELLOW.\n6. שֻׁלְחַן הַפָּנִים, לֶחֶם הַתָּמִיד, מְנֹרַת הַמָּאוֹר (wersety siódmy i dziewiąty). A) dosłownie „stół oblicza”, „chleb stały”, „świecznik światła” (rekomenduję) czy B) „stół pokładny”, „chleb ustawiczny”, „świecznik”? Status: YELLOW.\n7. Nazwy naczyń i sprzętów (wersety siódmy, dziewiąty, dziesiąty, dwunasty i czternasty). A) „misy, czasze, dzbany, kubki, szczypce, popielnice, widełki, łopatki, nosze, drążki” (rekomenduję) czy B) inne odpowiedniki wskazane przez Prezesa? Status: YELLOW.\n8. כְּבַלַּע (werset dwudziesty). A) „gdy okrywa się miejsce święte” (rekomenduję) czy B) dosłownie „gdy pochłania się miejsce święte”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy Num.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 49; wersety Przekładu: 49; wersety Oryginału: 49; wystąpienia חֶסֶד: 0; suma policzonych zgodna z sumą rodzin; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.NUM.4",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział czwarty pokazuje służbę, w której każdy ma swój ciężar: Kehatyci noszą to, czego nie wolno im dotknąć ani oglądać odsłoniętego, Gerszonici tkaniny, Meraryci deski i słupy. Świętość jest tu chroniona porządkiem, a życie sług — tym, że każdy stoi przy powierzonym mu zadaniu.\n\nPytania: Czy znam swój ciężar i nie sięgam po cudzy? Czy pozwalam, by Bóg osłonił to, co święte, zamiast patrzeć z ciekawości?\n\nGest na dziś: wykonaj wiernie jedno powierzone zadanie i nie porównuj go z ciężarem innych.\n\nModlitwa: PANIE, postaw mnie przy mojej służbie i przy moim ciężarze, i chroń moje życie w posłuszeństwie Tobie. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

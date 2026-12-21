@@ -1,0 +1,419 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "NUM",
+  "slug": "liczb",
+  "bookName": "Czwarta Księga Mojżeszowa",
+  "shortRef": "Lb 6",
+  "chapter": 6,
+  "chapterTitle": "Czwarta Księga Mojżeszowa — Rozdział 6",
+  "expectedVerseCount": 27,
+  "edition": "bcc-pl",
+  "revision": "0.12.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-NUM4-13"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/4-mojzeszowa/6/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Ślub nazyrejczyka",
+      "startVerse": 1,
+      "endVerse": 8
+    },
+    {
+      "title": "Gdy ktoś umrze przy nazyrejczyku",
+      "startVerse": 9,
+      "endVerse": 12
+    },
+    {
+      "title": "Zakończenie ślubu",
+      "startVerse": 13,
+      "endVerse": 21
+    },
+    {
+      "title": "Błogosławieństwo kapłańskie",
+      "startVerse": 22,
+      "endVerse": 27
+    }
+  ],
+  "verses": [
+    {
+      "id": "NUM.6.1",
+      "number": 1,
+      "text": "PAN przemówił do Mojżesza, mówiąc:",
+      "sourceRefs": [
+        "orig.NUM.6.1"
+      ]
+    },
+    {
+      "id": "NUM.6.2",
+      "number": 2,
+      "text": "„Przemów do synów Izraela i powiedz im: Gdy mężczyzna albo kobieta złożą szczególny ślub, ślub nazyrejczyka, aby się oddzielić dla PANA,",
+      "sourceRefs": [
+        "orig.NUM.6.2"
+      ]
+    },
+    {
+      "id": "NUM.6.3",
+      "number": 3,
+      "text": "powstrzyma się od wina i napoju odurzającego; octu winnego i octu z napoju odurzającego nie będzie pił, żadnego napoju z winogron nie będzie pił, a winogron świeżych ani suszonych nie będzie jadł.",
+      "sourceRefs": [
+        "orig.NUM.6.3"
+      ]
+    },
+    {
+      "id": "NUM.6.4",
+      "number": 4,
+      "text": "Przez wszystkie dni swojego oddzielenia nie będzie jadł niczego, co się robi z winorośli winnej, od pestek aż do skórki.",
+      "sourceRefs": [
+        "orig.NUM.6.4"
+      ]
+    },
+    {
+      "id": "NUM.6.5",
+      "number": 5,
+      "text": "Przez wszystkie dni ślubu swojego oddzielenia brzytwa nie przejdzie po jego głowie; aż wypełnią się dni, na które oddzielił się dla PANA, będzie święty i zapuści włosy na głowie.",
+      "sourceRefs": [
+        "orig.NUM.6.5"
+      ]
+    },
+    {
+      "id": "NUM.6.6",
+      "number": 6,
+      "text": "Przez wszystkie dni swojego oddzielenia dla PANA nie zbliży się do zmarłego.",
+      "sourceRefs": [
+        "orig.NUM.6.6"
+      ]
+    },
+    {
+      "id": "NUM.6.7",
+      "number": 7,
+      "text": "Nie zanieczyści się przy swoim ojcu, przy swojej matce, przy swoim bracie ani przy swojej siostrze, gdy umrą, gdyż oddzielenie jego Boga jest na jego głowie.",
+      "sourceRefs": [
+        "orig.NUM.6.7"
+      ]
+    },
+    {
+      "id": "NUM.6.8",
+      "number": 8,
+      "text": "Przez wszystkie dni swojego oddzielenia jest święty dla PANA.",
+      "sourceRefs": [
+        "orig.NUM.6.8"
+      ]
+    },
+    {
+      "id": "NUM.6.9",
+      "number": 9,
+      "text": "Jeżeli ktoś umrze przy nim nagle, niespodziewanie, i zanieczyści głowę jego oddzielenia, ogoli swoją głowę w dniu swojego oczyszczenia; siódmego dnia ją ogoli.",
+      "sourceRefs": [
+        "orig.NUM.6.9"
+      ]
+    },
+    {
+      "id": "NUM.6.10",
+      "number": 10,
+      "text": "Ósmego dnia przyniesie dwie synogarlice albo dwa młode gołębie do kapłana, do wejścia Namiotu Spotkania.",
+      "sourceRefs": [
+        "orig.NUM.6.10"
+      ]
+    },
+    {
+      "id": "NUM.6.11",
+      "number": 11,
+      "text": "Kapłan złoży jednego jako ofiarę za grzech, a drugiego jako ofiarę całopalną, i dokona za niego przebłagania za to, że zgrzeszył przy zmarłym, i poświęci jego głowę tego dnia.",
+      "sourceRefs": [
+        "orig.NUM.6.11"
+      ]
+    },
+    {
+      "id": "NUM.6.12",
+      "number": 12,
+      "text": "Oddzieli dla PANA dni swojego oddzielenia i przyniesie rocznego baranka jako ofiarę za winę; a poprzednie dni przepadną, gdyż jego oddzielenie zostało zanieczyszczone.",
+      "sourceRefs": [
+        "orig.NUM.6.12"
+      ]
+    },
+    {
+      "id": "NUM.6.13",
+      "number": 13,
+      "text": "Oto prawo nazyrejczyka: w dniu, gdy wypełnią się dni jego oddzielenia, przyprowadzą go do wejścia Namiotu Spotkania.",
+      "sourceRefs": [
+        "orig.NUM.6.13"
+      ]
+    },
+    {
+      "id": "NUM.6.14",
+      "number": 14,
+      "text": "Przyniesie swoją ofiarę PANU: jednego rocznego baranka bez skazy na ofiarę całopalną, jedną roczną owcę bez skazy na ofiarę za grzech i jednego barana bez skazy na ofiarę pokoju,",
+      "sourceRefs": [
+        "orig.NUM.6.14"
+      ]
+    },
+    {
+      "id": "NUM.6.15",
+      "number": 15,
+      "text": "kosz przaśnych ciast z najczystszej mąki, placków zaczynionych oliwą i przaśnych podpłomyków namaszczonych oliwą, oraz ich ofiarę z pokarmów i ich ofiary płynne.",
+      "sourceRefs": [
+        "orig.NUM.6.15"
+      ]
+    },
+    {
+      "id": "NUM.6.16",
+      "number": 16,
+      "text": "Kapłan przyniesie je przed PANA i złoży jego ofiarę za grzech oraz jego ofiarę całopalną.",
+      "sourceRefs": [
+        "orig.NUM.6.16"
+      ]
+    },
+    {
+      "id": "NUM.6.17",
+      "number": 17,
+      "text": "Barana złoży jako ofiarę pokoju PANU wraz z koszem przaśnych ciast; kapłan złoży też jego ofiarę z pokarmów i jego ofiarę płynną.",
+      "sourceRefs": [
+        "orig.NUM.6.17"
+      ]
+    },
+    {
+      "id": "NUM.6.18",
+      "number": 18,
+      "text": "Nazyrejczyk ogoli przy wejściu Namiotu Spotkania głowę swojego oddzielenia, weźmie włosy głowy swojego oddzielenia i położy je na ogniu, który jest pod ofiarą pokoju.",
+      "sourceRefs": [
+        "orig.NUM.6.18"
+      ]
+    },
+    {
+      "id": "NUM.6.19",
+      "number": 19,
+      "text": "Kapłan weźmie ugotowane ramię barana, jeden przaśny placek z kosza i jeden przaśny podpłomyk, i położy je na dłoniach nazyrejczyka, po ogoleniu jego oddzielenia.",
+      "sourceRefs": [
+        "orig.NUM.6.19"
+      ]
+    },
+    {
+      "id": "NUM.6.20",
+      "number": 20,
+      "text": "Kapłan podniesie je jako ofiarę podniesienia przed PANEM; to jest święte dla kapłana, oprócz piersi ofiary podniesienia i uda ofiary daru. Potem nazyrejczyk może pić wino.",
+      "sourceRefs": [
+        "orig.NUM.6.20"
+      ]
+    },
+    {
+      "id": "NUM.6.21",
+      "number": 21,
+      "text": "Oto prawo nazyrejczyka, który ślubuje swoją ofiarę PANU za swoje oddzielenie, oprócz tego, na co stać jego rękę; według ślubu, który złoży, tak uczyni, oprócz prawa swojego oddzielenia”.",
+      "sourceRefs": [
+        "orig.NUM.6.21"
+      ]
+    },
+    {
+      "id": "NUM.6.22",
+      "number": 22,
+      "text": "PAN przemówił do Mojżesza, mówiąc:",
+      "sourceRefs": [
+        "orig.NUM.6.22"
+      ]
+    },
+    {
+      "id": "NUM.6.23",
+      "number": 23,
+      "text": "„Przemów do Aarona i do jego synów, mówiąc: Tak będziecie błogosławić synów Izraela, mówiąc do nich:",
+      "sourceRefs": [
+        "orig.NUM.6.23"
+      ]
+    },
+    {
+      "id": "NUM.6.24",
+      "number": 24,
+      "text": "„Niech PAN cię błogosławi i cię strzeże;",
+      "sourceRefs": [
+        "orig.NUM.6.24"
+      ]
+    },
+    {
+      "id": "NUM.6.25",
+      "number": 25,
+      "text": "niech PAN rozjaśni nad tobą swoje oblicze i okaże ci łaskę;",
+      "sourceRefs": [
+        "orig.NUM.6.25"
+      ]
+    },
+    {
+      "id": "NUM.6.26",
+      "number": 26,
+      "text": "niech PAN podniesie nad tobą swoje oblicze i da ci pokój”.",
+      "sourceRefs": [
+        "orig.NUM.6.26"
+      ]
+    },
+    {
+      "id": "NUM.6.27",
+      "number": 27,
+      "text": "Tak położą Moje imię na synach Izraela, a Ja ich pobłogosławię”.",
+      "sourceRefs": [
+        "orig.NUM.6.27"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.NUM.6.1",
+      "verseNumber": 1,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); לֵּאמֹֽר (559)."
+    },
+    {
+      "id": "orig.NUM.6.2",
+      "verseNumber": 2,
+      "text": "דַּבֵּר אֶל־בְּנֵי יִשְׂרָאֵל וְאָמַרְתָּ אֲלֵהֶם אִישׁ אֽוֹ־אִשָּׁה כִּי יַפְלִא לִנְדֹּר נֶדֶר נָזִיר לְהַזִּיר לַֽיהוָֽה ׃ Lematy: דַּבֵּר (1696); אֶל (413); בְּנֵי (1121); יִשְׂרָאֵל (3478); וְאָמַרְתָּ (559); אֲלֵהֶם (413); אִישׁ (376); אֽוֹ (176); אִשָּׁה (802); כִּי (3588); יַפְלִא (6381); לִנְדֹּר (5087); נֶדֶר (5088); נָזִיר (5139); לְהַזִּיר (5144); לַֽיהוָֽה (3068)."
+    },
+    {
+      "id": "orig.NUM.6.3",
+      "verseNumber": 3,
+      "text": "מִיַּיִן וְשֵׁכָר יַזִּיר חֹמֶץ יַיִן וְחֹמֶץ שֵׁכָר לֹא יִשְׁתֶּה וְכָל־מִשְׁרַת עֲנָבִים לֹא יִשְׁתֶּה וַעֲנָבִים לַחִים וִיבֵשִׁים לֹא יֹאכֵֽל ׃ Lematy: מִיַּיִן (3196); וְשֵׁכָר (7941); יַזִּיר (5144); חֹמֶץ (2558); יַיִן (3196); וְחֹמֶץ (2558); שֵׁכָר (7941); לֹא (3808); יִשְׁתֶּה (8354); וְכָל (3605); מִשְׁרַת (4952); עֲנָבִים (6025); לֹא (3808); יִשְׁתֶּה (8354); וַעֲנָבִים (6025); לַחִים (3892); וִיבֵשִׁים (3002); לֹא (3808); יֹאכֵֽל (398)."
+    },
+    {
+      "id": "orig.NUM.6.4",
+      "verseNumber": 4,
+      "text": "כֹּל יְמֵי נִזְרוֹ מִכֹּל אֲשֶׁר יֵעָשֶׂה מִגֶּפֶן הַיַּיִן מֵחַרְצַנִּים וְעַד־זָג לֹא יֹאכֵֽל ׃ Lematy: כֹּל (3605); יְמֵי (3117); נִזְרוֹ (5145); מִכֹּל (3605); אֲשֶׁר (834); יֵעָשֶׂה (6213); מִגֶּפֶן (1612); הַיַּיִן (3196); מֵחַרְצַנִּים (2785); וְעַד (5704); זָג (2085); לֹא (3808); יֹאכֵֽל (398)."
+    },
+    {
+      "id": "orig.NUM.6.5",
+      "verseNumber": 5,
+      "text": "כָּל־יְמֵי נֶדֶר נִזְרוֹ תַּעַר לֹא־יַעֲבֹר עַל־רֹאשׁוֹ עַד־מְלֹאת הַיָּמִם אֲשֶׁר־יַזִּיר לַיהוָה קָדֹשׁ יִהְיֶה גַּדֵּל פֶּרַע שְׂעַר רֹאשֽׁוֹ ׃ Lematy: כָּל (3605); יְמֵי (3117); נֶדֶר (5088); נִזְרוֹ (5145); תַּעַר (8593); לֹא (3808); יַעֲבֹר (5674); עַל (5921); רֹאשׁוֹ (7218); עַד (5704); מְלֹאת (4390); הַיָּמִם (3117); אֲשֶׁר (834); יַזִּיר (5144); לַיהוָה (3068); קָדֹשׁ (6918); יִהְיֶה (1961); גַּדֵּל (1431); פֶּרַע (6545); שְׂעַר (8181); רֹאשֽׁוֹ (7218)."
+    },
+    {
+      "id": "orig.NUM.6.6",
+      "verseNumber": 6,
+      "text": "כָּל־יְמֵי הַזִּירוֹ לַיהוָה עַל־נֶפֶשׁ מֵת לֹא יָבֹֽא ׃ Lematy: כָּל (3605); יְמֵי (3117); הַזִּירוֹ (5144); לַיהוָה (3068); עַל (5921); נֶפֶשׁ (5315); מֵת (4191); לֹא (3808); יָבֹֽא (935)."
+    },
+    {
+      "id": "orig.NUM.6.7",
+      "verseNumber": 7,
+      "text": "לְאָבִיו וּלְאִמּוֹ לְאָחִיו וּלְאַחֹתוֹ לֹא־יִטַּמָּא לָהֶם בְּמֹתָם כִּי נֵזֶר אֱלֹהָיו עַל־רֹאשֽׁוֹ ׃ Lematy: לְאָבִיו (1); וּלְאִמּוֹ (517); לְאָחִיו (251); וּלְאַחֹתוֹ (269); לֹא (3808); יִטַּמָּא (2930); לָהֶם (—); בְּמֹתָם (4194); כִּי (3588); נֵזֶר (5145); אֱלֹהָיו (430); עַל (5921); רֹאשֽׁוֹ (7218)."
+    },
+    {
+      "id": "orig.NUM.6.8",
+      "verseNumber": 8,
+      "text": "כֹּל יְמֵי נִזְרוֹ קָדֹשׁ הוּא לַֽיהוָֽה ׃ Lematy: כֹּל (3605); יְמֵי (3117); נִזְרוֹ (5145); קָדֹשׁ (6918); הוּא (1931); לַֽיהוָֽה (3068)."
+    },
+    {
+      "id": "orig.NUM.6.9",
+      "verseNumber": 9,
+      "text": "וְכִֽי־יָמוּת מֵת עָלָיו בְּפֶתַע פִּתְאֹם וְטִמֵּא רֹאשׁ נִזְרוֹ וְגִלַּח רֹאשׁוֹ בְּיוֹם טָהֳרָתוֹ בַּיּוֹם הַשְּׁבִיעִי יְגַלְּחֶֽנּוּ ׃ Lematy: וְכִֽי (3588); יָמוּת (4191); מֵת (4191); עָלָיו (5921); בְּפֶתַע (6621); פִּתְאֹם (6597); וְטִמֵּא (2930); רֹאשׁ (7218); נִזְרוֹ (5145); וְגִלַּח (1548); רֹאשׁוֹ (7218); בְּיוֹם (3117); טָהֳרָתוֹ (2893); בַּיּוֹם (3117); הַשְּׁבִיעִי (7637); יְגַלְּחֶֽנּוּ (1548)."
+    },
+    {
+      "id": "orig.NUM.6.10",
+      "verseNumber": 10,
+      "text": "וּבַיּוֹם הַשְּׁמִינִי יָבִא שְׁתֵּי תֹרִים אוֹ שְׁנֵי בְּנֵי יוֹנָה אֶל־הַכֹּהֵן אֶל־פֶּתַח אֹהֶל מוֹעֵֽד ׃ Lematy: וּבַיּוֹם (3117); הַשְּׁמִינִי (8066); יָבִא (935); שְׁתֵּי (8147); תֹרִים (8449); אוֹ (176); שְׁנֵי (8147); בְּנֵי (1121); יוֹנָה (3123); אֶל (413); הַכֹּהֵן (3548); אֶל (413); פֶּתַח (6607); אֹהֶל (168); מוֹעֵֽד (4150)."
+    },
+    {
+      "id": "orig.NUM.6.11",
+      "verseNumber": 11,
+      "text": "וְעָשָׂה הַכֹּהֵן אֶחָד לְחַטָּאת וְאֶחָד לְעֹלָה וְכִפֶּר עָלָיו מֵאֲשֶׁר חָטָא עַל־הַנָּפֶשׁ וְקִדַּשׁ אֶת־רֹאשׁוֹ בַּיּוֹם הַהֽוּא ׃ Lematy: וְעָשָׂה (6213); הַכֹּהֵן (3548); אֶחָד (259); לְחַטָּאת (2403); וְאֶחָד (259); לְעֹלָה (5930); וְכִפֶּר (3722); עָלָיו (5921); מֵאֲשֶׁר (834); חָטָא (2398); עַל (5921); הַנָּפֶשׁ (5315); וְקִדַּשׁ (6942); אֶת (853); רֹאשׁוֹ (7218); בַּיּוֹם (3117); הַהֽוּא (1931)."
+    },
+    {
+      "id": "orig.NUM.6.12",
+      "verseNumber": 12,
+      "text": "וְהִזִּיר לַֽיהוָה אֶת־יְמֵי נִזְרוֹ וְהֵבִיא כֶּבֶשׂ בֶּן־שְׁנָתוֹ לְאָשָׁם וְהַיָּמִים הָרִאשֹׁנִים יִפְּלוּ כִּי טָמֵא נִזְרֽוֹ ׃ Lematy: וְהִזִּיר (5144); לַֽיהוָה (3068); אֶת (853); יְמֵי (3117); נִזְרוֹ (5145); וְהֵבִיא (935); כֶּבֶשׂ (3532); בֶּן (1121); שְׁנָתוֹ (8141); לְאָשָׁם (817); וְהַיָּמִים (3117); הָרִאשֹׁנִים (7223); יִפְּלוּ (5307); כִּי (3588); טָמֵא (2930); נִזְרֽוֹ (5145)."
+    },
+    {
+      "id": "orig.NUM.6.13",
+      "verseNumber": 13,
+      "text": "וְזֹאת תּוֹרַת הַנָּזִיר בְּיוֹם מְלֹאת יְמֵי נִזְרוֹ יָבִיא אֹתוֹ אֶל־פֶּתַח אֹהֶל מוֹעֵֽד ׃ Lematy: וְזֹאת (2063); תּוֹרַת (8451); הַנָּזִיר (5139); בְּיוֹם (3117); מְלֹאת (4390); יְמֵי (3117); נִזְרוֹ (5145); יָבִיא (935); אֹתוֹ (853); אֶל (413); פֶּתַח (6607); אֹהֶל (168); מוֹעֵֽד (4150)."
+    },
+    {
+      "id": "orig.NUM.6.14",
+      "verseNumber": 14,
+      "text": "וְהִקְרִיב אֶת־קָרְבָּנוֹ לַיהוָה כֶּבֶשׂ בֶּן־שְׁנָתוֹ תָמִים אֶחָד לְעֹלָה וְכַבְשָׂה אַחַת בַּת־שְׁנָתָהּ תְּמִימָה לְחַטָּאת וְאַֽיִל־אֶחָד תָּמִים לִשְׁלָמִֽים ׃ Lematy: וְהִקְרִיב (7126); אֶת (853); קָרְבָּנוֹ (7133); לַיהוָה (3068); כֶּבֶשׂ (3532); בֶּן (1121); שְׁנָתוֹ (8141); תָמִים (8549); אֶחָד (259); לְעֹלָה (5930); וְכַבְשָׂה (3535); אַחַת (259); בַּת (1323); שְׁנָתָהּ (8141); תְּמִימָה (8549); לְחַטָּאת (2403); וְאַֽיִל (352); אֶחָד (259); תָּמִים (8549); לִשְׁלָמִֽים (8002)."
+    },
+    {
+      "id": "orig.NUM.6.15",
+      "verseNumber": 15,
+      "text": "וְסַל מַצּוֹת סֹלֶת חַלֹּת בְּלוּלֹת בַּשֶּׁמֶן וּרְקִיקֵי מַצּוֹת מְשֻׁחִים בַּשָּׁמֶן וּמִנְחָתָם וְנִסְכֵּיהֶֽם ׃ Lematy: וְסַל (5536); מַצּוֹת (4682); סֹלֶת (5560); חַלֹּת (2471); בְּלוּלֹת (1101); בַּשֶּׁמֶן (8081); וּרְקִיקֵי (7550); מַצּוֹת (4682); מְשֻׁחִים (4886); בַּשָּׁמֶן (8081); וּמִנְחָתָם (4503); וְנִסְכֵּיהֶֽם (5262)."
+    },
+    {
+      "id": "orig.NUM.6.16",
+      "verseNumber": 16,
+      "text": "וְהִקְרִיב הַכֹּהֵן לִפְנֵי יְהוָה וְעָשָׂה אֶת־חַטָּאתוֹ וְאֶת־עֹלָתֽוֹ ׃ Lematy: וְהִקְרִיב (7126); הַכֹּהֵן (3548); לִפְנֵי (6440); יְהוָה (3068); וְעָשָׂה (6213); אֶת (853); חַטָּאתוֹ (2403); וְאֶת (853); עֹלָתֽוֹ (5930)."
+    },
+    {
+      "id": "orig.NUM.6.17",
+      "verseNumber": 17,
+      "text": "וְאֶת־הָאַיִל יַעֲשֶׂה זֶבַח שְׁלָמִים לַֽיהוָה עַל סַל הַמַּצּוֹת וְעָשָׂה הַכֹּהֵן אֶת־מִנְחָתוֹ וְאֶת־נִסְכּֽוֹ ׃ Lematy: וְאֶת (853); הָאַיִל (352); יַעֲשֶׂה (6213); זֶבַח (2077); שְׁלָמִים (8002); לַֽיהוָה (3068); עַל (5921); סַל (5536); הַמַּצּוֹת (4682); וְעָשָׂה (6213); הַכֹּהֵן (3548); אֶת (853); מִנְחָתוֹ (4503); וְאֶת (853); נִסְכּֽוֹ (5262)."
+    },
+    {
+      "id": "orig.NUM.6.18",
+      "verseNumber": 18,
+      "text": "וְגִלַּח הַנָּזִיר פֶּתַח אֹהֶל מוֹעֵד אֶת־רֹאשׁ נִזְרוֹ וְלָקַח אֶת־שְׂעַר רֹאשׁ נִזְרוֹ וְנָתַן עַל־הָאֵשׁ אֲשֶׁר־תַּחַת זֶבַח הַשְּׁלָמִֽים ׃ Lematy: וְגִלַּח (1548); הַנָּזִיר (5139); פֶּתַח (6607); אֹהֶל (168); מוֹעֵד (4150); אֶת (853); רֹאשׁ (7218); נִזְרוֹ (5145); וְלָקַח (3947); אֶת (853); שְׂעַר (8181); רֹאשׁ (7218); נִזְרוֹ (5145); וְנָתַן (5414); עַל (5921); הָאֵשׁ (784); אֲשֶׁר (834); תַּחַת (8478); זֶבַח (2077); הַשְּׁלָמִֽים (8002)."
+    },
+    {
+      "id": "orig.NUM.6.19",
+      "verseNumber": 19,
+      "text": "וְלָקַח הַכֹּהֵן אֶת־הַזְּרֹעַ בְּשֵׁלָה מִן־הָאַיִל וְֽחַלַּת מַצָּה אַחַת מִן־הַסַּל וּרְקִיק מַצָּה אֶחָד וְנָתַן עַל־כַּפֵּי הַנָּזִיר אַחַר הִֽתְגַּלְּחוֹ אֶת־נִזְרֽוֹ ׃ Lematy: וְלָקַח (3947); הַכֹּהֵן (3548); אֶת (853); הַזְּרֹעַ (2220); בְּשֵׁלָה (1311); מִן (4480); הָאַיִל (352); וְֽחַלַּת (2471); מַצָּה (4682); אַחַת (259); מִן (4480); הַסַּל (5536); וּרְקִיק (7550); מַצָּה (4682); אֶחָד (259); וְנָתַן (5414); עַל (5921); כַּפֵּי (3709); הַנָּזִיר (5139); אַחַר (310); הִֽתְגַּלְּחוֹ (1548); אֶת (853); נִזְרֽוֹ (5145)."
+    },
+    {
+      "id": "orig.NUM.6.20",
+      "verseNumber": 20,
+      "text": "וְהֵנִיף אוֹתָם הַכֹּהֵן ׀ תְּנוּפָה לִפְנֵי יְהוָה קֹדֶשׁ הוּא לַכֹּהֵן עַל חֲזֵה הַתְּנוּפָה וְעַל שׁוֹק הַתְּרוּמָה וְאַחַר יִשְׁתֶּה הַנָּזִיר יָֽיִן ׃ Lematy: וְהֵנִיף (5130); אוֹתָם (853); הַכֹּהֵן (3548); תְּנוּפָה (8573); לִפְנֵי (6440); יְהוָה (3068); קֹדֶשׁ (6944); הוּא (1931); לַכֹּהֵן (3548); עַל (5921); חֲזֵה (2373); הַתְּנוּפָה (8573); וְעַל (5921); שׁוֹק (7785); הַתְּרוּמָה (8641); וְאַחַר (310); יִשְׁתֶּה (8354); הַנָּזִיר (5139); יָֽיִן (3196)."
+    },
+    {
+      "id": "orig.NUM.6.21",
+      "verseNumber": 21,
+      "text": "זֹאת תּוֹרַת הַנָּזִיר אֲשֶׁר יִדֹּר קָרְבָּנוֹ לַֽיהוָה עַל־נִזְרוֹ מִלְּבַד אֲשֶׁר־תַּשִּׂיג יָדוֹ כְּפִי נִדְרוֹ אֲשֶׁר יִדֹּר כֵּן יַעֲשֶׂה עַל תּוֹרַת נִזְרֽוֹ ׃ פ Lematy: זֹאת (2063); תּוֹרַת (8451); הַנָּזִיר (5139); אֲשֶׁר (834); יִדֹּר (5087); קָרְבָּנוֹ (7133); לַֽיהוָה (3068); עַל (5921); נִזְרוֹ (5145); מִלְּבַד (905); אֲשֶׁר (834); תַּשִּׂיג (5381); יָדוֹ (3027); כְּפִי (6310); נִדְרוֹ (5088); אֲשֶׁר (834); יִדֹּר (5087); כֵּן (3651); יַעֲשֶׂה (6213); עַל (5921); תּוֹרַת (8451); נִזְרֽוֹ (5145)."
+    },
+    {
+      "id": "orig.NUM.6.22",
+      "verseNumber": 22,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); לֵּאמֹֽר (559)."
+    },
+    {
+      "id": "orig.NUM.6.23",
+      "verseNumber": 23,
+      "text": "דַּבֵּר אֶֽל־אַהֲרֹן וְאֶל־בָּנָיו לֵאמֹר כֹּה תְבָרֲכוּ אֶת־בְּנֵי יִשְׂרָאֵל אָמוֹר לָהֶֽם ׃ ס Lematy: דַּבֵּר (1696); אֶֽל (413); אַהֲרֹן (175); וְאֶל (413); בָּנָיו (1121); לֵאמֹר (559); כֹּה (3541); תְבָרֲכוּ (1288); אֶת (853); בְּנֵי (1121); יִשְׂרָאֵל (3478); אָמוֹר (559); לָהֶֽם (—)."
+    },
+    {
+      "id": "orig.NUM.6.24",
+      "verseNumber": 24,
+      "text": "יְבָרֶכְךָ יְהוָה וְיִשְׁמְרֶֽךָ ׃ ס Lematy: יְבָרֶכְךָ (1288); יְהוָה (3068); וְיִשְׁמְרֶֽךָ (8104)."
+    },
+    {
+      "id": "orig.NUM.6.25",
+      "verseNumber": 25,
+      "text": "יָאֵר יְהוָה ׀ פָּנָיו אֵלֶיךָ וִֽיחֻנֶּֽךָּ ׃ ס Lematy: יָאֵר (215); יְהוָה (3068); פָּנָיו (6440); אֵלֶיךָ (413); וִֽיחֻנֶּֽךָּ (2603)."
+    },
+    {
+      "id": "orig.NUM.6.26",
+      "verseNumber": 26,
+      "text": "יִשָּׂא יְהוָה ׀ פָּנָיו אֵלֶיךָ וְיָשֵׂם לְךָ שָׁלֽוֹם ׃ ס Lematy: יִשָּׂא (5375); יְהוָה (3068); פָּנָיו (6440); אֵלֶיךָ (413); וְיָשֵׂם (7760); לְךָ (—); שָׁלֽוֹם (7965)."
+    },
+    {
+      "id": "orig.NUM.6.27",
+      "verseNumber": 27,
+      "text": "וְשָׂמוּ אֶת־שְׁמִי עַל־בְּנֵי יִשְׂרָאֵל וַאֲנִי אֲבָרֲכֵֽם ׃ פ Lematy: וְשָׂמוּ (7760); אֶת (853); שְׁמִי (8034); עַל (5921); בְּנֵי (1121); יִשְׂרָאֵל (3478); וַאֲנִי (589); אֲבָרֲכֵֽם (1288)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.NUM.6",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: ślub nazyrejczyka mężczyzny albo kobiety → powstrzymanie od winorośli, brzytwa i zmarły → nagła śmierć i oczyszczenie → ofiary zakończenia i ogolenie głowy → błogosławieństwo kapłańskie i położenie imienia PANA na Izraelu.\n- נָזִיר oddano „nazyrejczyk”, נֶדֶר נָזִיר „ślub nazyrejczyka”, לְהַזִּיר לַיהוָה „aby się oddzielić dla PANA”, נֵזֶר (werset siódmy) „oddzielenie” — karta decyzji o polu znaczeniowym נזר.\n- יַפְלִא לִנְדֹּר (werset drugi) oddano „złożą szczególny ślub” — karta decyzji; dosłownie „uczyni cudownym, ślubując”.\n- שֵׁכָר (werset trzeci) oddano „napój odurzający” — karta decyzji; חֹמֶץ „ocet”, מִשְׁרַת עֲנָבִים „napój z winogron”, חַרְצַנִּים „pestki”, זָג „skórka”.\n- פֶּרַע שְׂעַר רֹאשׁוֹ (werset piąty) oddano „zapuści włosy na głowie”; תַּעַר „brzytwa”.\n- עַל־נֶפֶשׁ מֵת (werset szósty) oddano „do zmarłego”, בְּפֶתַע פִּתְאֹם (werset dziewiąty) „nagle, niespodziewanie” — powtórzenie źródła zachowano.\n- חַטָּאת oddano „ofiara za grzech”, עֹלָה „ofiara całopalna”, אָשָׁם „ofiara za winę”, שְׁלָמִים „ofiara pokoju” — karta decyzji o nazwach ofiar, spójna z wcześniejszymi księgami.\n- תָּמִים oddano „bez skazy”, סֹלֶת „najczystsza mąka”, חַלּוֹת „placki”, רְקִיקִים „podpłomyki”, מַצּוֹת „przaśne” — karta decyzji.\n- תְּנוּפָה (werset dwudziesty) oddano „ofiara podniesienia”, תְּרוּמָה „ofiara daru”, חֲזֵה „pierś”, שׁוֹק „udo”, זְרֹעַ בְּשֵׁלָה „ugotowane ramię” — karta decyzji.\n- אֲשֶׁר־תַּשִּׂיג יָדוֹ (werset dwudziesty pierwszy) oddano „na co stać jego rękę”, dosłownie „co osiągnie jego ręka”.\n- יְבָרֶכְךָ יְהוָה וְיִשְׁמְרֶךָ oddano „Niech PAN cię błogosławi i cię strzeże”; יָאֵר פָּנָיו „rozjaśni swoje oblicze”, וִיחֻנֶּךָּ „i okaże ci łaskę”, יִשָּׂא פָּנָיו „podniesie swoje oblicze”, שָׁלוֹם „pokój” — karta decyzji o błogosławieństwie; forma liczby pojedynczej adresata zachowana.\n- וְשָׂמוּ אֶת־שְׁמִי עַל (werset dwudziesty siódmy) oddano „położą Moje imię na” — dosłowność zachowana bez dopisywania wyjaśnienia.\n- אַשְׁרֵי nie występuje w tym rozdziale; חֶסֶד nie występuje; מַלְאָךְ nie występuje.\n\n---\n\nKarty decyzji\n\n1. נָזִיר i נֵזֶר (cały rozdział). A) „nazyrejczyk” i „oddzielenie” (rekomenduję) czy B) „oddzielony” i „wieniec oddzielenia”? Status: YELLOW.\n2. יַפְלִא לִנְדֹּר (werset drugi). A) „złożą szczególny ślub” (rekomenduję) czy B) dosłownie „uczyni cudownym, ślubując”? Status: YELLOW.\n3. שֵׁכָר (werset trzeci). A) „napój odurzający” (rekomenduję) czy B) „mocny napój” czy C) „piwo”? Status: YELLOW.\n4. Nazwy ofiar: חַטָּאת, עֹלָה, אָשָׁם, שְׁלָמִים (wersety jedenasty, dwunasty, czternasty i siedemnasty). A) „ofiara za grzech, całopalna, za winę, pokoju” (rekomenduję) czy B) inne odpowiedniki wskazane przez Prezesa? Status: YELLOW.\n5. תְּנוּפָה i תְּרוּמָה (werset dwudziesty). A) „ofiara podniesienia” i „ofiara daru” (rekomenduję) czy B) „ofiara kołysania” i „ofiara podniesienia”? Status: YELLOW.\n6. Błogosławieństwo kapłańskie (wersety dwudziesty czwarty–dwudziesty szósty). A) „Niech PAN cię błogosławi i cię strzeże; niech PAN rozjaśni nad tobą swoje oblicze i okaże ci łaskę; niech PAN podniesie nad tobą swoje oblicze i da ci pokój” (rekomenduję) czy B) inna forma wskazana przez Prezesa? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy Num.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 27; wersety Przekładu: 27; wersety Oryginału: 27; wystąpienia חֶסֶד: 0; trzy człony błogosławieństwa i powtórzenia formuł ślubu zachowane; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.NUM.6",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział szósty pokazuje dobrowolne oddzielenie dla PANA, otwarte dla mężczyzny i kobiety, oraz błogosławieństwo, w którym PAN sam kładzie swoje imię na swoim ludzie. Świętość nie jest tu ucieczką od ludzi, lecz życiem pod rozjaśnionym obliczem Boga, który strzeże i daje pokój.\n\nPytania: Co dobrowolnie oddzielam dla PANA? Czy przyjmuję Jego błogosławieństwo jako dar, a nie własną zasługę?\n\nGest na dziś: pobłogosław jedną osobę słowami tego błogosławieństwa, z imienia.\n\nModlitwa: PANIE, rozjaśnij nade mną swoje oblicze, okaż mi łaskę i daj mi pokój. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
