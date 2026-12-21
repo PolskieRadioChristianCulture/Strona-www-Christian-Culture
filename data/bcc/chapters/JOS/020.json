@@ -1,0 +1,175 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "JOS",
+  "slug": "jozuego",
+  "bookName": "Księga Jozuego",
+  "shortRef": "Joz 20",
+  "chapter": 20,
+  "chapterTitle": "Księga Jozuego — Rozdział 20",
+  "expectedVerseCount": 9,
+  "edition": "bcc-pl",
+  "revision": "0.19.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-JOS14-23"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/jozuego/20/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Miasta schronienia",
+      "startVerse": 1,
+      "endVerse": 6
+    },
+    {
+      "title": "Sześć miast po obu stronach Jordanu",
+      "startVerse": 7,
+      "endVerse": 9
+    }
+  ],
+  "verses": [
+    {
+      "id": "JOS.20.1",
+      "number": 1,
+      "text": "I PAN przemówił do Jozuego, mówiąc:",
+      "sourceRefs": [
+        "orig.JOS.20.1"
+      ]
+    },
+    {
+      "id": "JOS.20.2",
+      "number": 2,
+      "text": "Przemów do synów Izraela, mówiąc: Wyznaczcie sobie miasta schronienia, o których mówiłem do was przez Mojżesza,",
+      "sourceRefs": [
+        "orig.JOS.20.2"
+      ]
+    },
+    {
+      "id": "JOS.20.3",
+      "number": 3,
+      "text": "aby uciekł tam zabójca, który zabił człowieka nieumyślnie, bez wiedzy; i będą dla was schronieniem przed mścicielem krwi.",
+      "sourceRefs": [
+        "orig.JOS.20.3"
+      ]
+    },
+    {
+      "id": "JOS.20.4",
+      "number": 4,
+      "text": "Ucieknie do jednego z tych miast, stanie u wejścia do bramy miasta i wypowie do uszu starszych tego miasta swoje słowa; a oni przyjmą go do miasta, do siebie, dadzą mu miejsce i będzie mieszkał z nimi.",
+      "sourceRefs": [
+        "orig.JOS.20.4"
+      ]
+    },
+    {
+      "id": "JOS.20.5",
+      "number": 5,
+      "text": "A jeśli mściciel krwi będzie go ścigał, nie wydadzą zabójcy w jego rękę, gdyż bez wiedzy zabił swego bliźniego i wcześniej nie był jego wrogiem.",
+      "sourceRefs": [
+        "orig.JOS.20.5"
+      ]
+    },
+    {
+      "id": "JOS.20.6",
+      "number": 6,
+      "text": "Będzie mieszkał w tym mieście, aż stanie przed zgromadzeniem na sąd, aż do śmierci arcykapłana, który będzie w tych dniach; wtedy zabójca wróci i przyjdzie do swojego miasta i do swojego domu, do miasta, z którego uciekł.",
+      "sourceRefs": [
+        "orig.JOS.20.6"
+      ]
+    },
+    {
+      "id": "JOS.20.7",
+      "number": 7,
+      "text": "I poświęcili Kedesz w Galilei, na pogórzu Neftalego, Sychem na pogórzu Efraima i Kiriat-Arbę, to jest Hebron, na pogórzu Judy.",
+      "sourceRefs": [
+        "orig.JOS.20.7"
+      ]
+    },
+    {
+      "id": "JOS.20.8",
+      "number": 8,
+      "text": "A za Jordanem, na wschód od Jerycha, dali Becer na pustyni, na płaskowyżu, z plemienia Rubena, Ramot w Gileadzie z plemienia Gada i Golan w Baszanie z plemienia Manassesa.",
+      "sourceRefs": [
+        "orig.JOS.20.8"
+      ]
+    },
+    {
+      "id": "JOS.20.9",
+      "number": 9,
+      "text": "Te były wyznaczonymi miastami dla wszystkich synów Izraela i dla przybysza, który przebywał pośród nich, aby uciekł tam każdy, kto zabił człowieka nieumyślnie, i nie zginął z ręki mściciela krwi, aż stanie przed zgromadzeniem.",
+      "sourceRefs": [
+        "orig.JOS.20.9"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.JOS.20.1",
+      "verseNumber": 1,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־יְהוֹשֻׁעַ לֵאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); יְהוֹשֻׁעַ (3091); לֵאמֹֽר (559)."
+    },
+    {
+      "id": "orig.JOS.20.2",
+      "verseNumber": 2,
+      "text": "דַּבֵּר אֶל־בְּנֵי יִשְׂרָאֵל לֵאמֹר תְּנוּ לָכֶם אֶת־עָרֵי הַמִּקְלָט אֲשֶׁר־דִּבַּרְתִּי אֲלֵיכֶם בְּיַד־מֹשֶֽׁה ׃ Lematy: דַּבֵּר (1696); אֶל (413); בְּנֵי (1121); יִשְׂרָאֵל (3478); לֵאמֹר (559); תְּנוּ (5414); לָכֶם (—); אֶת (853); עָרֵי (5892); הַמִּקְלָט (4733); אֲשֶׁר (834); דִּבַּרְתִּי (1696); אֲלֵיכֶם (413); בְּיַד (3027); מֹשֶֽׁה (4872)."
+    },
+    {
+      "id": "orig.JOS.20.3",
+      "verseNumber": 3,
+      "text": "לָנוּס שָׁמָּה רוֹצֵחַ מַכֵּה־נֶפֶשׁ בִּשְׁגָגָה בִּבְלִי־דָעַת וְהָיוּ לָכֶם לְמִקְלָט מִגֹּאֵל הַדָּֽם ׃ Lematy: לָנוּס (5127); שָׁמָּה (8033); רוֹצֵחַ (7523); מַכֵּה (5221); נֶפֶשׁ (5315); בִּשְׁגָגָה (7684); בִּבְלִי (1097); דָעַת (1847); וְהָיוּ (1961); לָכֶם (—); לְמִקְלָט (4733); מִגֹּאֵל (1350); הַדָּֽם (1818)."
+    },
+    {
+      "id": "orig.JOS.20.4",
+      "verseNumber": 4,
+      "text": "וְנָס אֶל־אַחַת ׀ מֵהֶעָרִים הָאֵלֶּה וְעָמַד פֶּתַח שַׁעַר הָעִיר וְדִבֶּר בְּאָזְנֵי זִקְנֵי־הָעִֽיר הַהִיא אֶת־דְּבָרָיו וְאָסְפוּ אֹתוֹ הָעִירָה אֲלֵיהֶם וְנָתְנוּ־לוֹ מָקוֹם וְיָשַׁב עִמָּֽם ׃ Lematy: וְנָס (5127); אֶל (413); אַחַת (259); מֵהֶעָרִים (5892); הָאֵלֶּה (428); וְעָמַד (5975); פֶּתַח (6607); שַׁעַר (8179); הָעִיר (5892); וְדִבֶּר (1696); בְּאָזְנֵי (241); זִקְנֵי (2205); הָעִֽיר (5892); הַהִיא (1931); אֶת (853); דְּבָרָיו (1697); וְאָסְפוּ (622); אֹתוֹ (853); הָעִירָה (5892); אֲלֵיהֶם (413); וְנָתְנוּ (5414); לוֹ (—); מָקוֹם (4725); וְיָשַׁב (3427); עִמָּֽם (5973)."
+    },
+    {
+      "id": "orig.JOS.20.5",
+      "verseNumber": 5,
+      "text": "וְכִי יִרְדֹּף גֹּאֵל הַדָּם אַֽחֲרָיו וְלֹֽא־יַסְגִּרוּ אֶת־הָרֹצֵחַ בְּיָדוֹ כִּי בִבְלִי־דַעַת הִכָּה אֶת־רֵעֵהוּ וְלֹֽא־שֹׂנֵא הוּא לוֹ מִתְּמוֹל שִׁלְשֽׁוֹם ׃ Lematy: וְכִי (3588); יִרְדֹּף (7291); גֹּאֵל (1350); הַדָּם (1818); אַֽחֲרָיו (310); וְלֹֽא (3808); יַסְגִּרוּ (5462); אֶת (853); הָרֹצֵחַ (7523); בְּיָדוֹ (3027); כִּי (3588); בִבְלִי (1097); דַעַת (1847); הִכָּה (5221); אֶת (853); רֵעֵהוּ (7453); וְלֹֽא (3808); שֹׂנֵא (8130); הוּא (1931); לוֹ (—); מִתְּמוֹל (8543); שִׁלְשֽׁוֹם (8032)."
+    },
+    {
+      "id": "orig.JOS.20.6",
+      "verseNumber": 6,
+      "text": "וְיָשַׁב ׀ בָּעִיר הַהִיא עַד־עָמְדוֹ לִפְנֵי הָֽעֵדָה לַמִּשְׁפָּט עַד־מוֹת הַכֹּהֵן הַגָּדוֹל אֲשֶׁר יִהְיֶה בַּיָּמִים הָהֵם אָז ׀ יָשׁוּב הָרוֹצֵחַ וּבָא אֶל־עִירוֹ וְאֶל־בֵּיתוֹ אֶל־הָעִיר אֲשֶׁר־נָס מִשָּֽׁם ׃ Lematy: וְיָשַׁב (3427); בָּעִיר (5892); הַהִיא (1931); עַד (5704); עָמְדוֹ (5975); לִפְנֵי (6440); הָֽעֵדָה (5712); לַמִּשְׁפָּט (4941); עַד (5704); מוֹת (4194); הַכֹּהֵן (3548); הַגָּדוֹל (1419); אֲשֶׁר (834); יִהְיֶה (1961); בַּיָּמִים (3117); הָהֵם (1992); אָז (227); יָשׁוּב (7725); הָרוֹצֵחַ (7523); וּבָא (935); אֶל (413); עִירוֹ (5892); וְאֶל (413); בֵּיתוֹ (1004); אֶל (413); הָעִיר (5892); אֲשֶׁר (834); נָס (5127); מִשָּֽׁם (8033)."
+    },
+    {
+      "id": "orig.JOS.20.7",
+      "verseNumber": 7,
+      "text": "וַיַּקְדִּשׁוּ אֶת־קֶדֶשׁ בַּגָּלִיל בְּהַר נַפְתָּלִי וְאֶת־שְׁכֶם בְּהַר אֶפְרָיִם וְאֶת־קִרְיַת אַרְבַּע הִיא חֶבְרוֹן בְּהַר יְהוּדָֽה ׃ Lematy: וַיַּקְדִּשׁוּ (6942); אֶת (853); קֶדֶשׁ (6943); בַּגָּלִיל (1551); בְּהַר (2022); נַפְתָּלִי (5321); וְאֶת (853); שְׁכֶם (7927); בְּהַר (2022); אֶפְרָיִם (669); וְאֶת (853); קִרְיַת (7153); אַרְבַּע (7153); הִיא (1931); חֶבְרוֹן (2275); בְּהַר (2022); יְהוּדָֽה (3063)."
+    },
+    {
+      "id": "orig.JOS.20.8",
+      "verseNumber": 8,
+      "text": "וּמֵעֵבֶר לְיַרְדֵּן יְרִיחוֹ מִזְרָחָה נָתְנוּ אֶת־בֶּצֶר בַּמִּדְבָּר בַּמִּישֹׁר מִמַּטֵּה רְאוּבֵן וְאֶת־רָאמֹת בַּגִּלְעָד מִמַּטֵּה־גָד וְאֶת־גּוֹלָן בַּבָּשָׁן מִמַּטֵּה מְנַשֶּֽׁה ׃ Lematy: וּמֵעֵבֶר (5676); לְיַרְדֵּן (3383); יְרִיחוֹ (3405); מִזְרָחָה (4217); נָתְנוּ (5414); אֶת (853); בֶּצֶר (1221); בַּמִּדְבָּר (4057); בַּמִּישֹׁר (4334); מִמַּטֵּה (4294); רְאוּבֵן (7205); וְאֶת (853); רָאמֹת (7216); בַּגִּלְעָד (1568); מִמַּטֵּה (4294); גָד (1410); וְאֶת (853); גּוֹלָן (1474); בַּבָּשָׁן (1316); מִמַּטֵּה (4294); מְנַשֶּֽׁה (4519)."
+    },
+    {
+      "id": "orig.JOS.20.9",
+      "verseNumber": 9,
+      "text": "אֵלֶּה הָיוּ עָרֵי הַמּֽוּעָדָה לְכֹל ׀ בְּנֵי יִשְׂרָאֵל וְלַגֵּר הַגָּר בְּתוֹכָם לָנוּס שָׁמָּה כָּל־מַכֵּה־נֶפֶשׁ בִּשְׁגָגָה וְלֹא יָמוּת בְּיַד גֹּאֵל הַדָּם עַד־עָמְדוֹ לִפְנֵי הָעֵדָֽה ׃ פ Lematy: אֵלֶּה (428); הָיוּ (1961); עָרֵי (5892); הַמּֽוּעָדָה (4152); לְכֹל (3605); בְּנֵי (1121); יִשְׂרָאֵל (3478); וְלַגֵּר (1616); הַגָּר (1481); בְּתוֹכָם (8432); לָנוּס (5127); שָׁמָּה (8033); כָּל (3605); מַכֵּה (5221); נֶפֶשׁ (5315); בִּשְׁגָגָה (7684); וְלֹא (3808); יָמוּת (4191); בְּיַד (3027); גֹּאֵל (1350); הַדָּם (1818); עַד (5704); עָמְדוֹ (5975); לִפְנֵי (6440); הָעֵדָֽה (5712)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.JOS.20",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: PAN mówi do Jozuego → wyznaczenie miast schronienia zapowiedzianych przez Mojżesza → ucieczka zabójcy, który zabił nieumyślnie i bez wiedzy → brama miasta, słowa do uszu starszych, przyjęcie i miejsce zamieszkania → zakaz wydania ściganego mścicielowi krwi → mieszkanie aż do sądu przed zgromadzeniem i śmierci arcykapłana, potem powrót do domu → Kedesz, Sychem i Kiriat-Arba, to jest Hebron, na zachód od Jordanu → Becer, Ramot i Golan za Jordanem, na wschód od Jerycha → miasta także dla przybysza pośród Izraela.\n- עָרֵי הַמִּקְלָט (werset drugi) oddano „miasta schronienia” — karta decyzji o מִקְלָט; אֲשֶׁר דִּבַּרְתִּי אֲלֵיכֶם בְּיַד־מֹשֶׁה „o których mówiłem do was przez Mojżesza” (dosłownie: ręką Mojżesza).\n- רוֹצֵחַ מַכֵּה־נֶפֶשׁ בִּשְׁגָגָה בִּבְלִי־דָעַת (werset trzeci) oddano „zabójca, który zabił człowieka nieumyślnie, bez wiedzy” — karty decyzji o רוֹצֵחַ, נֶפֶשׁ oraz בִּשְׁגָגָה בִּבְלִי־דָעַת; גֹּאֵל הַדָּם „mściciel krwi” — karta decyzji.\n- וְעָמַד פֶּתַח שַׁעַר הָעִיר (werset czwarty) oddano „stanie u wejścia do bramy miasta”; וְדִבֶּר בְּאָזְנֵי זִקְנֵי־הָעִיר „wypowie do uszu starszych tego miasta” — zachowano obraz hebrajski; וְאָסְפוּ אֹתוֹ הָעִירָה אֲלֵיהֶם „przyjmą go do miasta, do siebie”.\n- וְלֹא־יַסְגִּירוּ אֶת־הָרֹצֵחַ בְּיָדוֹ (werset piąty) oddano „nie wydadzą zabójcy w jego rękę”; וְלֹא־שֹׂנֵא הוּא לוֹ מִתְּמוֹל שִׁלְשׁוֹם „i wcześniej nie był jego wrogiem” — karta decyzji o idiomie „od wczoraj, przedwczoraj”.\n- עַד־עָמְדוֹ לִפְנֵי הָעֵדָה לַמִּשְׁפָּט (werset szósty) oddano „aż stanie przed zgromadzeniem na sąd” — karta decyzji o עֵדָה; הַכֹּהֵן הַגָּדוֹל „arcykapłan” — karta decyzji; powrót „do swojego miasta i do swojego domu, do miasta, z którego uciekł” zachowano w pełnym powtórzeniu oryginału.\n- וַיַּקְדִּשׁוּ (werset siódmy) oddano „I poświęcili” — karta decyzji; nazwy: Kedesz w Galilei na pogórzu Neftalego, Sychem na pogórzu Efraima, Kiriat-Arba, to jest Hebron, na pogórzu Judy. הַר oddano „pogórze”, nie pojedyncza „góra”.\n- וּמֵעֵבֶר לְיַרְדֵּן יְרִיחוֹ מִזְרָחָה (werset ósmy) oddano „A za Jordanem, na wschód od Jerycha”; Becer „na pustyni, na płaskowyżu” z plemienia Rubena, Ramot w Gileadzie z plemienia Gada i Golan w Baszanie z plemienia Manassesa. Ketiw גלון / qere גּוֹלָן: Przekład „Golan” za qere — karta decyzji. Zapis רָאמֹת w tym wersecie różni się od רָמֹת w rozdziale dwudziestym pierwszym; w Przekładzie ujednolicono nazwę „Ramot”, bez zmiany tekstu hebrajskiego.\n- עָרֵי הַמּוּעָדָה (werset dziewiąty) oddano „wyznaczonymi miastami” — karta decyzji; וְלַגֵּר הַגָּר בְּתוֹכָם „i dla przybysza, który przebywał pośród nich” — karta decyzji o גֵּר; ochrona kończy się w tym wersecie na stanięciu przed zgromadzeniem, bez dopisywania dalszego rozstrzygnięcia.\n- אַשְׁרֵי nie występuje w tym rozdziale; חֶסֶד nie występuje w tym rozdziale.\n\n---\n\nKarty decyzji\n\n1. מִקְלָט (wersety drugi, trzeci i szósty w złożeniach). A) „schronienie / miasta schronienia” (rekomenduję) czy B) „ucieczka / miasta ucieczki” czy C) „azyl / miasta azylu”? Status: YELLOW.\n2. רוֹצֵחַ (wersety trzeci, piąty i szósty). A) „zabójca” (rekomenduję) czy B) „morderca” czy C) „zabójca nieumyślny” z doprecyzowaniem w każdym miejscu? Status: YELLOW.\n3. מַכֵּה־נֶפֶשׁ (wersety trzeci i dziewiąty). A) „który zabił człowieka” (rekomenduję) czy B) „który uderzył duszę” dosłownie czy C) „który pozbawił życia”? Status: YELLOW.\n4. בִּשְׁגָגָה בִּבְלִי־דָעַת (werset trzeci). A) „nieumyślnie, bez wiedzy” (rekomenduję) czy B) „przez pomyłkę, nieświadomie” czy C) „niechcący, bez zamiaru”? Status: YELLOW.\n5. גֹּאֵל הַדָּם (wersety trzeci, piąty i dziewiąty). A) „mściciel krwi” (rekomenduję) czy B) „odkupiciel krwi” czy C) „krewny mszczący krew”? Status: YELLOW.\n6. מִתְּמוֹל שִׁלְשׁוֹם (werset piąty). A) „wcześniej” (rekomenduję) czy B) „od wczoraj i przedwczoraj” dosłownie czy C) „przedtem”? Status: YELLOW.\n7. עֵדָה (wersety szósty i dziewiąty). A) „zgromadzenie” (rekomenduję) czy B) „społeczność” czy C) „zbór”? Status: YELLOW.\n8. הַכֹּהֵן הַגָּדוֹל (werset szósty). A) „arcykapłan” (rekomenduję) czy B) „wielki kapłan” czy C) „najwyższy kapłan”? Status: YELLOW.\n9. וַיַּקְדִּשׁוּ (werset siódmy). A) „poświęcili” (rekomenduję) czy B) „wyznaczyli” czy C) „oddzielili jako święte”? Status: YELLOW.\n10. Ketiw/qere גלון / גּוֹלָן (werset ósmy). A) za qere: „Golan” (rekomenduję) czy B) transliteracja ketiw bez samogłosek w przypisie warstwy Głębi? Status: YELLOW.\n11. עָרֵי הַמּוּעָדָה (werset dziewiąty). A) „wyznaczone miasta” (rekomenduję) czy B) „miasta ustanowione” czy C) „miasta przeznaczone”? Status: YELLOW.\n12. גֵּר הַגָּר (werset dziewiąty). A) „przybysz, który przebywał” (rekomenduję) czy B) „cudzoziemiec mieszkający” czy C) „osiedleniec”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapis ketiw/qere w wersecie ósmym odnotowany w warstwach Oryginału i Głębi oraz na karcie decyzji.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy Josh.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 9; wersety Przekładu: 9; wersety Oryginału: 9; wystąpienia חֶסֶד: 0; wystąpienia אַשְׁרֵי: 0; ketiw/qere w wersecie ósmym sprawdzony w drugim porównaniu ze źródłem; sześć miast schronienia policzono: trzy w wersecie siódmym i trzy w wersecie ósmym.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.JOS.20",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział dwudziesty chroni życie człowieka, który zabił bez zamiaru: najpierw schronienie i wysłuchanie przy bramie, dopiero potem sąd przed zgromadzeniem. Zemsta nie ma ostatniego słowa, a przybysz pośród Izraela korzysta z tej samej ochrony.\n\nPytania: Czy potrafię zatrzymać odwet, zanim poznam całą prawdę? Komu mogę dać bezpieczne miejsce i cierpliwe wysłuchanie?\n\nGest na dziś: wysłuchaj do końca jedną osobę, zanim wydasz o niej sąd.\n\nModlitwa: PANIE, naucz mnie chronić życie, szukać prawdy i nie oddawać nikogo pochopnej zemście. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
