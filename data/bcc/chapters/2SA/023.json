@@ -1,0 +1,580 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "2SA",
+  "slug": "2-samuela",
+  "bookName": "Druga Księga Samuela",
+  "shortRef": "2 Sm 23",
+  "chapter": 23,
+  "chapterTitle": "Druga Księga Samuela — Rozdział 23",
+  "expectedVerseCount": 39,
+  "edition": "bcc-pl",
+  "revision": "0.27.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-2SA14-23"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/2-samuela/23/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Ostatnie słowa Dawida",
+      "startVerse": 1,
+      "endVerse": 7
+    },
+    {
+      "title": "Trzej bohaterowie",
+      "startVerse": 8,
+      "endVerse": 12
+    },
+    {
+      "title": "Woda ze studni betlejemskiej",
+      "startVerse": 13,
+      "endVerse": 17
+    },
+    {
+      "title": "Abiszaj i Benajasz",
+      "startVerse": 18,
+      "endVerse": 23
+    },
+    {
+      "title": "Spis trzydziestu",
+      "startVerse": 24,
+      "endVerse": 39
+    }
+  ],
+  "verses": [
+    {
+      "id": "2SA.23.1",
+      "number": 1,
+      "text": "A oto ostatnie słowa Dawida: Wyrocznia Dawida, syna Jessego, i wyrocznia męża wyniesionego wysoko, pomazańca Boga Jakuba i słodkiego śpiewaka Izraela.",
+      "sourceRefs": [
+        "orig.2SA.23.1"
+      ]
+    },
+    {
+      "id": "2SA.23.2",
+      "number": 2,
+      "text": "Duch PANA przemówił przeze mnie, a Jego słowo jest na moim języku.",
+      "sourceRefs": [
+        "orig.2SA.23.2"
+      ]
+    },
+    {
+      "id": "2SA.23.3",
+      "number": 3,
+      "text": "Bóg Izraela rzekł, Skała Izraela przemówiła do mnie: Kto panuje nad ludźmi sprawiedliwie, kto panuje w bojaźni Bożej,",
+      "sourceRefs": [
+        "orig.2SA.23.3"
+      ]
+    },
+    {
+      "id": "2SA.23.4",
+      "number": 4,
+      "text": "jest jak światło poranka, gdy wschodzi słońce, poranka bez chmur; od blasku, po deszczu, trawa wyrasta z ziemi.",
+      "sourceRefs": [
+        "orig.2SA.23.4"
+      ]
+    },
+    {
+      "id": "2SA.23.5",
+      "number": 5,
+      "text": "Czyż nie tak jest mój dom u Boga? Gdyż zawarł ze mną przymierze wieczne, we wszystkim uporządkowane i strzeżone; gdyż to całe moje zbawienie i całe upodobanie — czyż nie sprawi, że wyrośnie?",
+      "sourceRefs": [
+        "orig.2SA.23.5"
+      ]
+    },
+    {
+      "id": "2SA.23.6",
+      "number": 6,
+      "text": "A nikczemnicy są wszyscy jak ciernie odrzucane, gdyż nie bierze się ich ręką.",
+      "sourceRefs": [
+        "orig.2SA.23.6"
+      ]
+    },
+    {
+      "id": "2SA.23.7",
+      "number": 7,
+      "text": "Mąż, który ich dotyka, uzbraja się w żelazo i drzewce włóczni, a ogniem zostaną spalone na miejscu.",
+      "sourceRefs": [
+        "orig.2SA.23.7"
+      ]
+    },
+    {
+      "id": "2SA.23.8",
+      "number": 8,
+      "text": "Oto imiona bohaterów Dawida: Joszeb-Baszebet Tachkemonita, głowa trójki; on to Adino Haecni, przeciw ośmiuset zabitym za jednym razem.",
+      "sourceRefs": [
+        "orig.2SA.23.8"
+      ]
+    },
+    {
+      "id": "2SA.23.9",
+      "number": 9,
+      "text": "Po nim Eleazar, syn Doda, syn Achochity, wśród trzech bohaterów z Dawidem, gdy urągali Filistynom zgromadzonym tam do walki, a mężowie Izraela wycofali się.",
+      "sourceRefs": [
+        "orig.2SA.23.9"
+      ]
+    },
+    {
+      "id": "2SA.23.10",
+      "number": 10,
+      "text": "On powstał i bił Filistynów, aż jego ręka zmęczyła się i przylgnęła do miecza; PAN dokonał wielkiego zwycięstwa tego dnia, a lud wracał za nim tylko, aby ograbić poległych.",
+      "sourceRefs": [
+        "orig.2SA.23.10"
+      ]
+    },
+    {
+      "id": "2SA.23.11",
+      "number": 11,
+      "text": "Po nim Szamma, syn Agego, Hararyta. Filistyni zgromadzili się w zastęp; było tam pole pełne soczewicy, a lud uciekał przed Filistynami.",
+      "sourceRefs": [
+        "orig.2SA.23.11"
+      ]
+    },
+    {
+      "id": "2SA.23.12",
+      "number": 12,
+      "text": "Stanął pośrodku pola, obronił je i bił Filistynów; PAN dokonał wielkiego zwycięstwa.",
+      "sourceRefs": [
+        "orig.2SA.23.12"
+      ]
+    },
+    {
+      "id": "2SA.23.13",
+      "number": 13,
+      "text": "Trzech z trzydziestu dowódców zeszło i przyszło w czasie żniw do Dawida, do jaskini Adullam, a zastęp Filistynów obozował w dolinie Refaim.",
+      "sourceRefs": [
+        "orig.2SA.23.13"
+      ]
+    },
+    {
+      "id": "2SA.23.14",
+      "number": 14,
+      "text": "Dawid był wtedy w twierdzy, a załoga Filistynów była wtedy w Betlejem.",
+      "sourceRefs": [
+        "orig.2SA.23.14"
+      ]
+    },
+    {
+      "id": "2SA.23.15",
+      "number": 15,
+      "text": "Dawid zapragnął i rzekł: Kto napoi mnie wodą ze studni betlejemskiej, która jest przy bramie?",
+      "sourceRefs": [
+        "orig.2SA.23.15"
+      ]
+    },
+    {
+      "id": "2SA.23.16",
+      "number": 16,
+      "text": "Trzej bohaterowie przedarli się przez obóz Filistynów, zaczerpnęli wody ze studni betlejemskiej, która była przy bramie, ponieśli ją i przynieśli Dawidowi. Lecz on nie chciał jej pić i wylał ją jako ofiarę dla PANA.",
+      "sourceRefs": [
+        "orig.2SA.23.16"
+      ]
+    },
+    {
+      "id": "2SA.23.17",
+      "number": 17,
+      "text": "Rzekł: Uchowaj mnie, PANIE, abym to uczynił. Czyż to nie krew mężów, którzy poszli, narażając życie? I nie chciał jej pić. To uczynili trzej bohaterowie.",
+      "sourceRefs": [
+        "orig.2SA.23.17"
+      ]
+    },
+    {
+      "id": "2SA.23.18",
+      "number": 18,
+      "text": "Abiszaj, brat Joaba, syn Cerui, był głową trójki; wymachiwał swoją włócznią przeciw trzystu zabitym i miał imię wśród trzech.",
+      "sourceRefs": [
+        "orig.2SA.23.18"
+      ]
+    },
+    {
+      "id": "2SA.23.19",
+      "number": 19,
+      "text": "Czyż nie był najsławniejszy wśród trzech? Był ich dowódcą, lecz do trójki nie doszedł.",
+      "sourceRefs": [
+        "orig.2SA.23.19"
+      ]
+    },
+    {
+      "id": "2SA.23.20",
+      "number": 20,
+      "text": "Benajasz, syn Jehojady, syn męża dzielnego, wielkich czynów, z Kabceela; zabił dwóch bohaterów Moabu; zszedł i zabił lwa w środku studni w dzień śnieżny.",
+      "sourceRefs": [
+        "orig.2SA.23.20"
+      ]
+    },
+    {
+      "id": "2SA.23.21",
+      "number": 21,
+      "text": "Zabił męża egipskiego, męża o pięknym wyglądzie; w ręku Egipcjanina była włócznia, a on zszedł do niego z kijem, wyrwał włócznię z ręki Egipcjanina i zabił go jego włócznią.",
+      "sourceRefs": [
+        "orig.2SA.23.21"
+      ]
+    },
+    {
+      "id": "2SA.23.22",
+      "number": 22,
+      "text": "To uczynił Benajasz, syn Jehojady, i miał imię wśród trzech bohaterów.",
+      "sourceRefs": [
+        "orig.2SA.23.22"
+      ]
+    },
+    {
+      "id": "2SA.23.23",
+      "number": 23,
+      "text": "Był sławniejszy od trzydziestu, lecz do trójki nie doszedł; Dawid ustanowił go nad swoją strażą przyboczną.",
+      "sourceRefs": [
+        "orig.2SA.23.23"
+      ]
+    },
+    {
+      "id": "2SA.23.24",
+      "number": 24,
+      "text": "Asael, brat Joaba, był wśród trzydziestu; Elchanan, syn Doda, z Betlejem;",
+      "sourceRefs": [
+        "orig.2SA.23.24"
+      ]
+    },
+    {
+      "id": "2SA.23.25",
+      "number": 25,
+      "text": "Szamma Harodyta, Elika Harodyta;",
+      "sourceRefs": [
+        "orig.2SA.23.25"
+      ]
+    },
+    {
+      "id": "2SA.23.26",
+      "number": 26,
+      "text": "Chelec Paltyta, Ira, syn Ikkesza, Tekoita;",
+      "sourceRefs": [
+        "orig.2SA.23.26"
+      ]
+    },
+    {
+      "id": "2SA.23.27",
+      "number": 27,
+      "text": "Abiezer Anatotyta, Mebunnaj Chuszatyta;",
+      "sourceRefs": [
+        "orig.2SA.23.27"
+      ]
+    },
+    {
+      "id": "2SA.23.28",
+      "number": 28,
+      "text": "Calmon Achochita, Mahraj Netofatyta;",
+      "sourceRefs": [
+        "orig.2SA.23.28"
+      ]
+    },
+    {
+      "id": "2SA.23.29",
+      "number": 29,
+      "text": "Cheleb, syn Baany, Netofatyta; Ittaj, syn Ribaja, z Gibei synów Beniamina;",
+      "sourceRefs": [
+        "orig.2SA.23.29"
+      ]
+    },
+    {
+      "id": "2SA.23.30",
+      "number": 30,
+      "text": "Benajasz Piratonyta, Hiddaj z potoków Gaasz;",
+      "sourceRefs": [
+        "orig.2SA.23.30"
+      ]
+    },
+    {
+      "id": "2SA.23.31",
+      "number": 31,
+      "text": "Abi-Albon Arbatyta, Azmawet Barchumita;",
+      "sourceRefs": [
+        "orig.2SA.23.31"
+      ]
+    },
+    {
+      "id": "2SA.23.32",
+      "number": 32,
+      "text": "Eljachba Szaalbonyta; Jonatan z synów Jaszana;",
+      "sourceRefs": [
+        "orig.2SA.23.32"
+      ]
+    },
+    {
+      "id": "2SA.23.33",
+      "number": 33,
+      "text": "Szamma Hararyta, Achiam, syn Szarara, Araryta;",
+      "sourceRefs": [
+        "orig.2SA.23.33"
+      ]
+    },
+    {
+      "id": "2SA.23.34",
+      "number": 34,
+      "text": "Elifelet, syn Achasbaja, syna Maakatyty; Eliam, syn Achitofela, Gilonita;",
+      "sourceRefs": [
+        "orig.2SA.23.34"
+      ]
+    },
+    {
+      "id": "2SA.23.35",
+      "number": 35,
+      "text": "Checraj Karmelita, Paaraj Arbita;",
+      "sourceRefs": [
+        "orig.2SA.23.35"
+      ]
+    },
+    {
+      "id": "2SA.23.36",
+      "number": 36,
+      "text": "Jigal, syn Natana, z Coby; Bani Gadyta;",
+      "sourceRefs": [
+        "orig.2SA.23.36"
+      ]
+    },
+    {
+      "id": "2SA.23.37",
+      "number": 37,
+      "text": "Celek Ammonita; Nachraj Beerotyta, noszący broń Joaba, syna Cerui;",
+      "sourceRefs": [
+        "orig.2SA.23.37"
+      ]
+    },
+    {
+      "id": "2SA.23.38",
+      "number": 38,
+      "text": "Ira Jetryta, Gareb Jetryta;",
+      "sourceRefs": [
+        "orig.2SA.23.38"
+      ]
+    },
+    {
+      "id": "2SA.23.39",
+      "number": 39,
+      "text": "Uriasz Chetyta; razem trzydziestu siedmiu.",
+      "sourceRefs": [
+        "orig.2SA.23.39"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.2SA.23.1",
+      "verseNumber": 1,
+      "text": "וְאֵ֛לֶּה דִּבְרֵ֥י דָוִ֖ד הָאַֽחֲרֹנִ֑ים נְאֻ֧ם דָּוִ֣ד בֶּן־יִשַׁ֗י וּנְאֻ֤ם הַגֶּ֨בֶר֙ הֻ֣קַם עָ֔ל מְשִׁ֨יחַ֙ אֱלֹהֵ֣י יַֽעֲקֹ֔ב וּנְעִ֖ים זְמִר֥וֹת יִשְׂרָאֵֽל ׃ Lematy: וְאֵ֛לֶּה (428); דִּבְרֵ֥י (1697); דָוִ֖ד (1732); הָאַֽחֲרֹנִ֑ים (314); נְאֻ֧ם (5002); דָּוִ֣ד (1732); בֶּן (1121); יִשַׁ֗י (3448); וּנְאֻ֤ם (5002); הַגֶּ֨בֶר֙ (1397); הֻ֣קַם (6965); עָ֔ל (5920); מְשִׁ֨יחַ֙ (4899); אֱלֹהֵ֣י (430); יַֽעֲקֹ֔ב (3290); וּנְעִ֖ים (5273); זְמִר֥וֹת (2158); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.2SA.23.2",
+      "verseNumber": 2,
+      "text": "ר֥וּחַ יְהוָ֖ה דִּבֶּר־בִּ֑י וּמִלָּת֖וֹ עַל־לְשׁוֹנִֽי ׃ Lematy: ר֥וּחַ (7307); יְהוָ֖ה (3068); דִּבֶּר (1696); בִּ֑י (—); וּמִלָּת֖וֹ (4405); עַל (5921); לְשׁוֹנִֽי (3956)."
+    },
+    {
+      "id": "orig.2SA.23.3",
+      "verseNumber": 3,
+      "text": "אָמַר֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל לִ֥י דִבֶּ֖ר צ֣וּר יִשְׂרָאֵ֑ל מוֹשֵׁל֙ בָּאָדָ֔ם צַדִּ֕יק מוֹשֵׁ֖ל יִרְאַ֥ת אֱלֹהִֽים ׃ Lematy: אָמַר֙ (559); אֱלֹהֵ֣י (430); יִשְׂרָאֵ֔ל (3478); לִ֥י (—); דִבֶּ֖ר (1696); צ֣וּר (6697); יִשְׂרָאֵ֑ל (3478); מוֹשֵׁל֙ (4910); בָּאָדָ֔ם (120); צַדִּ֕יק (6662); מוֹשֵׁ֖ל (4910); יִרְאַ֥ת (3374); אֱלֹהִֽים (430)."
+    },
+    {
+      "id": "orig.2SA.23.4",
+      "verseNumber": 4,
+      "text": "וּכְא֥וֹר בֹּ֖קֶר יִזְרַח־שָׁ֑מֶשׁ בֹּ֚קֶר לֹ֣א עָב֔וֹת מִנֹּ֥גַהּ מִמָּטָ֖ר דֶּ֥שֶׁא מֵאָֽרֶץ ׃ Lematy: וּכְא֥וֹר (216); בֹּ֖קֶר (1242); יִזְרַח (2224); שָׁ֑מֶשׁ (8121); בֹּ֚קֶר (1242); לֹ֣א (3808); עָב֔וֹת (5645); מִנֹּ֥גַהּ (5051); מִמָּטָ֖ר (4306); דֶּ֥שֶׁא (1877); מֵאָֽרֶץ (776)."
+    },
+    {
+      "id": "orig.2SA.23.5",
+      "verseNumber": 5,
+      "text": "כִּֽי־לֹא־כֵ֥ן בֵּיתִ֖י עִם־אֵ֑ל כִּי֩ בְרִ֨ית עוֹלָ֜ם שָׂ֣ם לִ֗י עֲרוּכָ֤ה בַכֹּל֙ וּשְׁמֻרָ֔ה כִּֽי־כָל־יִשְׁעִ֥י וְכָל־חֵ֖פֶץ כִּֽי־לֹ֥א יַצְמִֽיחַ ׃ Lematy: כִּֽי (3588); לֹא (3808); כֵ֥ן (3651); בֵּיתִ֖י (1004); עִם (5973); אֵ֑ל (410); כִּי֩ (3588); בְרִ֨ית (1285); עוֹלָ֜ם (5769); שָׂ֣ם (7760); לִ֗י (—); עֲרוּכָ֤ה (6186); בַכֹּל֙ (3605); וּשְׁמֻרָ֔ה (8104); כִּֽי (3588); כָל (3605); יִשְׁעִ֥י (3468); וְכָל (3605); חֵ֖פֶץ (2656); כִּֽי (3588); לֹ֥א (3808); יַצְמִֽיחַ (6779)."
+    },
+    {
+      "id": "orig.2SA.23.6",
+      "verseNumber": 6,
+      "text": "וּבְלִיַּ֕עַל כְּק֥וֹץ מֻנָ֖ד כֻּלָּ֑הַם כִּֽי־לֹ֥א בְיָ֖ד יִקָּֽחוּ ׃ Lematy: וּבְלִיַּ֕עַל (1100); כְּק֥וֹץ (6975); מֻנָ֖ד (5074); כֻּלָּ֑הַם (3605); כִּֽי (3588); לֹ֥א (3808); בְיָ֖ד (3027); יִקָּֽחוּ (3947)."
+    },
+    {
+      "id": "orig.2SA.23.7",
+      "verseNumber": 7,
+      "text": "וְאִישׁ֙ יִגַּ֣ע בָּהֶ֔ם יִמָּלֵ֥א בַרְזֶ֖ל וְעֵ֣ץ חֲנִ֑ית וּבָאֵ֕שׁ שָׂר֥וֹף יִשָּׂרְפ֖וּ בַּשָּֽׁבֶת ׃ פ Lematy: וְאִישׁ֙ (376); יִגַּ֣ע (5060); בָּהֶ֔ם (—); יִמָּלֵ֥א (4390); בַרְזֶ֖ל (1270); וְעֵ֣ץ (6086); חֲנִ֑ית (2595); וּבָאֵ֕שׁ (784); שָׂר֥וֹף (8313); יִשָּׂרְפ֖וּ (8313); בַּשָּֽׁבֶת (7675)."
+    },
+    {
+      "id": "orig.2SA.23.8",
+      "verseNumber": 8,
+      "text": "אֵ֛לֶּה שְׁמ֥וֹת הַגִּבֹּרִ֖ים אֲשֶׁ֣ר לְדָוִ֑ד יֹשֵׁ֨ב בַּשֶּׁ֜בֶת תַּחְכְּמֹנִ֣י ׀ רֹ֣אשׁ הַשָּׁלִשִׁ֗י ה֚וּא עֲדִינ֣וֹ העצנו עַל־שְׁמֹנֶ֥ה מֵא֛וֹת חָלָ֖ל בְּפַ֥עַם אחד ׃ ס Lematy: אֵ֛לֶּה (428); שְׁמ֥וֹת (8034); הַגִּבֹּרִ֖ים (1368); אֲשֶׁ֣ר (834); לְדָוִ֑ד (1732); יֹשֵׁ֨ב (3429); בַּשֶּׁ֜בֶת (3429); תַּחְכְּמֹנִ֣י (8461); רֹ֣אשׁ (7218); הַשָּׁלִשִׁ֗י (7991); ה֚וּא (1931); עֲדִינ֣וֹ (5722); העצנו (6112); עַל (5921); שְׁמֹנֶ֥ה (8083); מֵא֛וֹת (3967); חָלָ֖ל (2491); בְּפַ֥עַם (6471); אחד (259)."
+    },
+    {
+      "id": "orig.2SA.23.9",
+      "verseNumber": 9,
+      "text": "ואחרו אֶלְעָזָ֥ר בֶּן־דדי בֶּן־אֲחֹחִ֑י בִּשְׁלֹשָׁ֨ה גברים עִם־דָּוִ֗ד בְּחָֽרְפָ֤ם בַּפְּלִשְׁתִּים נֶאֶסְפוּ־שָׁ֣ם לַמִּלְחָמָ֔ה וַֽיַּעֲל֖וּ אִ֥ישׁ יִשְׂרָאֵֽל ׃ Lematy: ואחרו (310); אֶלְעָזָ֥ר (499); בֶּן (1121); דדי (1734); בֶּן (1121); אֲחֹחִ֑י (266); בִּשְׁלֹשָׁ֨ה (7969); גברים (1368); עִם (5973); דָּוִ֗ד (1732); בְּחָֽרְפָ֤ם (2778); בַּפְּלִשְׁתִּים (6430); נֶאֶסְפוּ (622); שָׁ֣ם (8033); לַמִּלְחָמָ֔ה (4421); וַֽיַּעֲל֖וּ (5927); אִ֥ישׁ (376); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.2SA.23.10",
+      "verseNumber": 10,
+      "text": "ה֣וּא קָם֩ וַיַּ֨ךְ בַּפְּלִשְׁתִּ֜ים עַ֣ד ׀ כִּֽי־יָגְעָ֣ה יָד֗וֹ וַתִּדְבַּ֤ק יָדוֹ֙ אֶל־הַחֶ֔רֶב וַיַּ֧עַשׂ יְהוָ֛ה תְּשׁוּעָ֥ה גְדוֹלָ֖ה בַּיּ֣וֹם הַה֑וּא וְהָעָ֛ם יָשֻׁ֥בוּ אַחֲרָ֖יו אַךְ־לְפַשֵּֽׁט ׃ ס Lematy: ה֣וּא (1931); קָם֩ (6965); וַיַּ֨ךְ (5221); בַּפְּלִשְׁתִּ֜ים (6430); עַ֣ד (5704); כִּֽי (3588); יָגְעָ֣ה (3021); יָד֗וֹ (3027); וַתִּדְבַּ֤ק (1692); יָדוֹ֙ (3027); אֶל (413); הַחֶ֔רֶב (2719); וַיַּ֧עַשׂ (6213); יְהוָ֛ה (3068); תְּשׁוּעָ֥ה (8668); גְדוֹלָ֖ה (1419); בַּיּ֣וֹם (3117); הַה֑וּא (1931); וְהָעָ֛ם (5971); יָשֻׁ֥בוּ (7725); אַחֲרָ֖יו (310); אַךְ (389); לְפַשֵּֽׁט (6584)."
+    },
+    {
+      "id": "orig.2SA.23.11",
+      "verseNumber": 11,
+      "text": "וְאַחֲרָ֛יו שַׁמָּ֥א בֶן־אָגֵ֖א הָרָרִ֑י וַיֵּאָסְפ֨וּ פְלִשְׁתִּ֜ים לַחַיָּ֗ה וַתְּהִי־שָׁ֞ם חֶלְקַ֤ת הַשָּׂדֶה֙ מְלֵאָ֣ה עֲדָשִׁ֔ים וְהָעָ֥ם נָ֖ס מִפְּנֵ֥י פְלִשְׁתִּֽים ׃ Lematy: וְאַחֲרָ֛יו (310); שַׁמָּ֥א (8037); בֶן (1121); אָגֵ֖א (89); הָרָרִ֑י (2043); וַיֵּאָסְפ֨וּ (622); פְלִשְׁתִּ֜ים (6430); לַחַיָּ֗ה (2416); וַתְּהִי (1961); שָׁ֞ם (8033); חֶלְקַ֤ת (2513); הַשָּׂדֶה֙ (7704); מְלֵאָ֣ה (4395); עֲדָשִׁ֔ים (5742); וְהָעָ֥ם (5971); נָ֖ס (5127); מִפְּנֵ֥י (6440); פְלִשְׁתִּֽים (6430)."
+    },
+    {
+      "id": "orig.2SA.23.12",
+      "verseNumber": 12,
+      "text": "וַיִּתְיַצֵּ֤ב בְּתוֹךְ־הַֽחֶלְקָה֙ וַיַּצִּילֶ֔הָ וַיַּ֖ךְ אֶת־פְּלִשְׁתִּ֑ים וַיַּ֥עַשׂ יְהוָ֖ה תְּשׁוּעָ֥ה גְדוֹלָֽה ׃ ס Lematy: וַיִּתְיַצֵּ֤ב (3320); בְּתוֹךְ (8432); הַֽחֶלְקָה֙ (2513); וַיַּצִּילֶ֔הָ (5337); וַיַּ֖ךְ (5221); אֶת (853); פְּלִשְׁתִּ֑ים (6430); וַיַּ֥עַשׂ (6213); יְהוָ֖ה (3068); תְּשׁוּעָ֥ה (8668); גְדוֹלָֽה (1419)."
+    },
+    {
+      "id": "orig.2SA.23.13",
+      "verseNumber": 13,
+      "text": "וַיֵּרְד֨וּ שלשים מֵהַשְּׁלֹשִׁ֣ים רֹ֗אשׁ וַיָּבֹ֤אוּ אֶל־קָצִיר֙ אֶל־דָּוִ֔ד אֶל־מְעָרַ֖ת עֲדֻלָּ֑ם וְחַיַּ֣ת פְּלִשְׁתִּ֔ים חֹנָ֖ה בְּעֵ֥מֶק רְפָאִֽים ׃ Lematy: וַיֵּרְד֨וּ (3381); שלשים (7970); מֵהַשְּׁלֹשִׁ֣ים (7970); רֹ֗אשׁ (7218); וַיָּבֹ֤אוּ (935); אֶל (413); קָצִיר֙ (7105); אֶל (413); דָּוִ֔ד (1732); אֶל (413); מְעָרַ֖ת (4631); עֲדֻלָּ֑ם (5725); וְחַיַּ֣ת (2416); פְּלִשְׁתִּ֔ים (6430); חֹנָ֖ה (2583); בְּעֵ֥מֶק (6010); רְפָאִֽים (7497)."
+    },
+    {
+      "id": "orig.2SA.23.14",
+      "verseNumber": 14,
+      "text": "וְדָוִ֖ד אָ֣ז בַּמְּצוּדָ֑ה וּמַצַּ֣ב פְּלִשְׁתִּ֔ים אָ֖ז בֵּ֥ית לָֽחֶם ׃ Lematy: וְדָוִ֖ד (1732); אָ֣ז (227); בַּמְּצוּדָ֑ה (4686); וּמַצַּ֣ב (4673); פְּלִשְׁתִּ֔ים (6430); אָ֖ז (227); בֵּ֥ית (1035); לָֽחֶם (1035)."
+    },
+    {
+      "id": "orig.2SA.23.15",
+      "verseNumber": 15,
+      "text": "וַיִּתְאַוֶּ֥ה דָוִ֖ד וַיֹּאמַ֑ר מִ֚י יַשְׁקֵ֣נִי מַ֔יִם מִבֹּ֥אר בֵּֽית־לֶ֖חֶם אֲשֶׁ֥ר בַּשָּֽׁעַר ׃ Lematy: וַיִּתְאַוֶּ֥ה (183); דָוִ֖ד (1732); וַיֹּאמַ֑ר (559); מִ֚י (4310); יַשְׁקֵ֣נִי (8248); מַ֔יִם (4325); מִבֹּ֥אר (877); בֵּֽית (1035); לֶ֖חֶם (1035); אֲשֶׁ֥ר (834); בַּשָּֽׁעַר (8179)."
+    },
+    {
+      "id": "orig.2SA.23.16",
+      "verseNumber": 16,
+      "text": "וַיִּבְקְעוּ֩ שְׁלֹ֨שֶׁת הַגִּבֹּרִ֜ים בְּמַחֲנֵ֣ה פְלִשְׁתִּ֗ים וַיִּֽשְׁאֲבוּ־מַ֨יִם֙ מִבֹּ֤אר בֵּֽית־לֶ֨חֶם֙ אֲשֶׁ֣ר בַּשַּׁ֔עַר וַיִּשְׂא֖וּ וַיָּבִ֣אוּ אֶל־דָּוִ֑ד וְלֹ֤א אָבָה֙ לִשְׁתּוֹתָ֔ם וַיַּסֵּ֥ךְ אֹתָ֖ם לַֽיהוָֽה ׃ Lematy: וַיִּבְקְעוּ֩ (1234); שְׁלֹ֨שֶׁת (7969); הַגִּבֹּרִ֜ים (1368); בְּמַחֲנֵ֣ה (4264); פְלִשְׁתִּ֗ים (6430); וַיִּֽשְׁאֲבוּ (7579); מַ֨יִם֙ (4325); מִבֹּ֤אר (877); בֵּֽית (1035); לֶ֨חֶם֙ (1035); אֲשֶׁ֣ר (834); בַּשַּׁ֔עַר (8179); וַיִּשְׂא֖וּ (5375); וַיָּבִ֣אוּ (935); אֶל (413); דָּוִ֑ד (1732); וְלֹ֤א (3808); אָבָה֙ (14); לִשְׁתּוֹתָ֔ם (8354); וַיַּסֵּ֥ךְ (5258); אֹתָ֖ם (853); לַֽיהוָֽה (3068)."
+    },
+    {
+      "id": "orig.2SA.23.17",
+      "verseNumber": 17,
+      "text": "וַיֹּ֡אמֶר חָלִילָה֩ לִּ֨י יְהוָ֜ה מֵעֲשֹׂ֣תִי זֹ֗את הֲדַ֤ם הָֽאֲנָשִׁים֙ הַהֹלְכִ֣ים בְּנַפְשׁוֹתָ֔ם וְלֹ֥א אָבָ֖ה לִשְׁתּוֹתָ֑ם אֵ֣לֶּה עָשׂ֔וּ שְׁלֹ֖שֶׁת הַגִּבֹּרִֽים ׃ ס Lematy: וַיֹּ֡אמֶר (559); חָלִילָה֩ (2486); לִּ֨י (—); יְהוָ֜ה (3068); מֵעֲשֹׂ֣תִי (6213); זֹ֗את (2063); הֲדַ֤ם (1818); הָֽאֲנָשִׁים֙ (376); הַהֹלְכִ֣ים (1980); בְּנַפְשׁוֹתָ֔ם (5315); וְלֹ֥א (3808); אָבָ֖ה (14); לִשְׁתּוֹתָ֑ם (8354); אֵ֣לֶּה (428); עָשׂ֔וּ (6213); שְׁלֹ֖שֶׁת (7969); הַגִּבֹּרִֽים (1368)."
+    },
+    {
+      "id": "orig.2SA.23.18",
+      "verseNumber": 18,
+      "text": "וַאֲבִישַׁ֞י אֲחִ֣י ׀ יוֹאָ֣ב בֶּן־צְרוּיָ֗ה ה֚וּא רֹ֣אשׁ השלשי וְהוּא֙ עוֹרֵ֣ר אֶת־חֲנִית֔וֹ עַל־שְׁלֹ֥שׁ מֵא֖וֹת חָלָ֑ל וְלוֹ־שֵׁ֖ם בַּשְּׁלֹשָֽׁה ׃ Lematy: וַאֲבִישַׁ֞י (52); אֲחִ֣י (251); יוֹאָ֣ב (3097); בֶּן (1121); צְרוּיָ֗ה (6870); ה֚וּא (1931); רֹ֣אשׁ (7218); השלשי (7992); וְהוּא֙ (1931); עוֹרֵ֣ר (5782); אֶת (853); חֲנִית֔וֹ (2595); עַל (5921); שְׁלֹ֥שׁ (7969); מֵא֖וֹת (3967); חָלָ֑ל (2491); וְלוֹ (—); שֵׁ֖ם (8034); בַּשְּׁלֹשָֽׁה (7969)."
+    },
+    {
+      "id": "orig.2SA.23.19",
+      "verseNumber": 19,
+      "text": "מִן־הַשְּׁלֹשָׁה֙ הֲכִ֣י נִכְבָּ֔ד וַיְהִ֥י לָהֶ֖ם לְשָׂ֑ר וְעַד־הַשְּׁלֹשָׁ֖ה לֹא־בָֽא ׃ ס Lematy: מִן (4480); הַשְּׁלֹשָׁה֙ (7969); הֲכִ֣י (3588); נִכְבָּ֔ד (3513); וַיְהִ֥י (1961); לָהֶ֖ם (—); לְשָׂ֑ר (8269); וְעַד (5704); הַשְּׁלֹשָׁ֖ה (7969); לֹא (3808); בָֽא (935)."
+    },
+    {
+      "id": "orig.2SA.23.20",
+      "verseNumber": 20,
+      "text": "וּבְנָיָ֨הוּ בֶן־יְהוֹיָדָ֧ע בֶּן־אִֽישׁ־חי רַב־פְּעָלִ֖ים מִֽקַּבְצְאֵ֑ל ה֣וּא הִכָּ֗ה אֵ֣ת שְׁנֵ֤י אֲרִאֵל֙ מוֹאָ֔ב וְ֠הוּא יָרַ֞ד וְהִכָּ֧ה אֶֽת־האריה בְּת֥וֹךְ הַבֹּ֖אר בְּי֥וֹם הַשָּֽׁלֶג ׃ Lematy: וּבְנָיָ֨הוּ (1141); בֶן (1121); יְהוֹיָדָ֧ע (3077); בֶּן (1121); אִֽישׁ (376); חי (2416); רַב (7227); פְּעָלִ֖ים (6467); מִֽקַּבְצְאֵ֑ל (6909); ה֣וּא (1931); הִכָּ֗ה (5221); אֵ֣ת (853); שְׁנֵ֤י (8147); אֲרִאֵל֙ (739); מוֹאָ֔ב (4124); וְ֠הוּא (1931); יָרַ֞ד (3381); וְהִכָּ֧ה (5221); אֶֽת (853); האריה (738); בְּת֥וֹךְ (8432); הַבֹּ֖אר (953); בְּי֥וֹם (3117); הַשָּֽׁלֶג (7950)."
+    },
+    {
+      "id": "orig.2SA.23.21",
+      "verseNumber": 21,
+      "text": "וְהוּא־הִכָּה֩ אֶת־אִ֨ישׁ מִצְרִ֜י אשר מַרְאֶ֗ה וּבְיַ֤ד הַמִּצְרִי֙ חֲנִ֔ית וַיֵּ֥רֶד אֵלָ֖יו בַּשָּׁ֑בֶט וַיִּגְזֹ֤ל אֶֽת־הַחֲנִית֙ מִיַּ֣ד הַמִּצְרִ֔י וַיַּהַרְגֵ֖הוּ בַּחֲנִיתֽוֹ ׃ Lematy: וְהוּא (1931); הִכָּה֩ (5221); אֶת (853); אִ֨ישׁ (376); מִצְרִ֜י (4713); אשר (834); מַרְאֶ֗ה (4758); וּבְיַ֤ד (3027); הַמִּצְרִי֙ (4713); חֲנִ֔ית (2595); וַיֵּ֥רֶד (3381); אֵלָ֖יו (413); בַּשָּׁ֑בֶט (7626); וַיִּגְזֹ֤ל (1497); אֶֽת (853); הַחֲנִית֙ (2595); מִיַּ֣ד (3027); הַמִּצְרִ֔י (4713); וַיַּהַרְגֵ֖הוּ (2026); בַּחֲנִיתֽוֹ (2595)."
+    },
+    {
+      "id": "orig.2SA.23.22",
+      "verseNumber": 22,
+      "text": "אֵ֣לֶּה עָשָׂ֔ה בְּנָיָ֖הוּ בֶּן־יְהוֹיָדָ֑ע וְלוֹ־שֵׁ֖ם בִּשְׁלֹשָׁ֥ה הַגִּבֹּרִֽים ׃ Lematy: אֵ֣לֶּה (428); עָשָׂ֔ה (6213); בְּנָיָ֖הוּ (1141); בֶּן (1121); יְהוֹיָדָ֑ע (3077); וְלוֹ (—); שֵׁ֖ם (8034); בִּשְׁלֹשָׁ֥ה (7969); הַגִּבֹּרִֽים (1368)."
+    },
+    {
+      "id": "orig.2SA.23.23",
+      "verseNumber": 23,
+      "text": "מִן־הַשְּׁלֹשִׁ֣ים נִכְבָּ֔ד וְאֶל־הַשְּׁלֹשָׁ֖ה לֹא־בָ֑א וַיְשִׂמֵ֥הוּ דָוִ֖ד אֶל־מִשְׁמַעְתּֽוֹ ׃ ס Lematy: מִן (4480); הַשְּׁלֹשִׁ֣ים (7970); נִכְבָּ֔ד (3513); וְאֶל (413); הַשְּׁלֹשָׁ֖ה (7969); לֹא (3808); בָ֑א (935); וַיְשִׂמֵ֥הוּ (7760); דָוִ֖ד (1732); אֶל (413); מִשְׁמַעְתּֽוֹ (4928)."
+    },
+    {
+      "id": "orig.2SA.23.24",
+      "verseNumber": 24,
+      "text": "עֲשָׂה־אֵ֥ל אֲחִֽי־יוֹאָ֖ב בַּשְּׁלֹשִׁ֑ים אֶלְחָנָ֥ן בֶּן־דֹּד֖וֹ בֵּ֥ית לָֽחֶם ׃ Lematy: עֲשָׂה (6214); אֵ֥ל (6214); אֲחִֽי (251); יוֹאָ֖ב (3097); בַּשְּׁלֹשִׁ֑ים (7970); אֶלְחָנָ֥ן (445); בֶּן (1121); דֹּד֖וֹ (1734); בֵּ֥ית (1035); לָֽחֶם (1035)."
+    },
+    {
+      "id": "orig.2SA.23.25",
+      "verseNumber": 25,
+      "text": "שַׁמָּה֙ הַֽחֲרֹדִ֔י אֱלִיקָ֖א הַחֲרֹדִֽי ׃ ס Lematy: שַׁמָּה֙ (8048); הַֽחֲרֹדִ֔י (2733); אֱלִיקָ֖א (470); הַחֲרֹדִֽי (2733)."
+    },
+    {
+      "id": "orig.2SA.23.26",
+      "verseNumber": 26,
+      "text": "חֶ֚לֶץ הַפַּלְטִ֔י עִירָ֥א בֶן־עִקֵּ֖שׁ הַתְּקוֹעִֽי ׃ ס Lematy: חֶ֚לֶץ (2503); הַפַּלְטִ֔י (6407); עִירָ֥א (5896); בֶן (1121); עִקֵּ֖שׁ (6142); הַתְּקוֹעִֽי (8621)."
+    },
+    {
+      "id": "orig.2SA.23.27",
+      "verseNumber": 27,
+      "text": "אֲבִיעֶ֨זֶר֙ הָֽעַנְּתֹתִ֔י מְבֻנַּ֖י הַחֻשָׁתִֽי ׃ ס Lematy: אֲבִיעֶ֨זֶר֙ (44); הָֽעַנְּתֹתִ֔י (6069); מְבֻנַּ֖י (4012); הַחֻשָׁתִֽי (2843)."
+    },
+    {
+      "id": "orig.2SA.23.28",
+      "verseNumber": 28,
+      "text": "צַלְמוֹן֙ הָֽאֲחֹחִ֔י מַהְרַ֖י הַנְּטֹפָתִֽי ׃ ס Lematy: צַלְמוֹן֙ (6756); הָֽאֲחֹחִ֔י (266); מַהְרַ֖י (4121); הַנְּטֹפָתִֽי (5200)."
+    },
+    {
+      "id": "orig.2SA.23.29",
+      "verseNumber": 29,
+      "text": "חֵ֥לֶב בֶּֽן־בַּעֲנָ֖ה הַנְּטֹפָתִ֑י ס אִתַּי֙ בֶּן־רִיבַ֔י מִגִּבְעַ֖ת בְּנֵ֥י בִנְיָמִֽן ׃ ס Lematy: חֵ֥לֶב (2460); בֶּֽן (1121); בַּעֲנָ֖ה (1196); הַנְּטֹפָתִ֑י (5200); אִתַּי֙ (863); בֶּן (1121); רִיבַ֔י (7380); מִגִּבְעַ֖ת (1390); בְּנֵ֥י (1121); בִנְיָמִֽן (1144)."
+    },
+    {
+      "id": "orig.2SA.23.30",
+      "verseNumber": 30,
+      "text": "בְּנָיָ֨הוּ֙ פִּרְעָ֣תֹנִ֔י הִדַּ֖י מִנַּ֥חֲלֵי גָֽעַשׁ ׃ ס Lematy: בְּנָיָ֨הוּ֙ (1141); פִּרְעָ֣תֹנִ֔י (6553); הִדַּ֖י (1914); מִנַּ֥חֲלֵי (5158); גָֽעַשׁ (1608)."
+    },
+    {
+      "id": "orig.2SA.23.31",
+      "verseNumber": 31,
+      "text": "אֲבִֽי־עַלְבוֹן֙ הָֽעַרְבָתִ֔י עַזְמָ֖וֶת הַבַּרְחֻמִֽי ׃ ס Lematy: אֲבִֽי (45); עַלְבוֹן֙ (45); הָֽעַרְבָתִ֔י (6164); עַזְמָ֖וֶת (5820); הַבַּרְחֻמִֽי (1273)."
+    },
+    {
+      "id": "orig.2SA.23.32",
+      "verseNumber": 32,
+      "text": "אֶלְיַחְבָּא֙ הַשַּׁ֣עַלְבֹנִ֔י בְּנֵ֥י יָשֵׁ֖ן יְהוֹנָתָֽן ׃ ס Lematy: אֶלְיַחְבָּא֙ (455); הַשַּׁ֣עַלְבֹנִ֔י (8170); בְּנֵ֥י (1121); יָשֵׁ֖ן (3464); יְהוֹנָתָֽן (3083)."
+    },
+    {
+      "id": "orig.2SA.23.33",
+      "verseNumber": 33,
+      "text": "שַׁמָּה֙ הַֽהֲרָרִ֔י אֲחִיאָ֥ם בֶּן־שָׁרָ֖ר הָארָרִֽי ׃ ס Lematy: שַׁמָּה֙ (8048); הַֽהֲרָרִ֔י (2043); אֲחִיאָ֥ם (279); בֶּן (1121); שָׁרָ֖ר (8325); הָארָרִֽי (2043)."
+    },
+    {
+      "id": "orig.2SA.23.34",
+      "verseNumber": 34,
+      "text": "אֱלִיפֶ֥לֶט בֶּן־אֲחַסְבַּ֖י בֶּן־הַמַּֽעֲכָתִ֑י ס אֱלִיעָ֥ם בֶּן־אֲחִיתֹ֖פֶל הַגִּלֹנִֽי ׃ ס Lematy: אֱלִיפֶ֥לֶט (467); בֶּן (1121); אֲחַסְבַּ֖י (308); בֶּן (1121); הַמַּֽעֲכָתִ֑י (4602); אֱלִיעָ֥ם (463); בֶּן (1121); אֲחִיתֹ֖פֶל (302); הַגִּלֹנִֽי (1526)."
+    },
+    {
+      "id": "orig.2SA.23.35",
+      "verseNumber": 35,
+      "text": "חצרו הַֽכַּרְמְלִ֔י פַּעֲרַ֖י הָאַרְבִּֽי ׃ ס Lematy: חצרו (2695); הַֽכַּרְמְלִ֔י (3761); פַּעֲרַ֖י (6474); הָאַרְבִּֽי (701)."
+    },
+    {
+      "id": "orig.2SA.23.36",
+      "verseNumber": 36,
+      "text": "יִגְאָ֤ל בֶּן־נָתָן֙ מִצֹּבָ֔ה ס בָּנִ֖י הַגָּדִֽי ׃ ס Lematy: יִגְאָ֤ל (3008); בֶּן (1121); נָתָן֙ (5416); מִצֹּבָ֔ה (6678); בָּנִ֖י (1137); הַגָּדִֽי (1425)."
+    },
+    {
+      "id": "orig.2SA.23.37",
+      "verseNumber": 37,
+      "text": "צֶ֖לֶק הָעַמֹּנִ֑י ס נַחְרַי֙ הַבְּאֵ֣רֹתִ֔י נשאי כְּלֵ֖י יוֹאָ֥ב בֶּן־צְרֻיָֽה ׃ ס Lematy: צֶ֖לֶק (6768); הָעַמֹּנִ֑י (5984); נַחְרַי֙ (5171); הַבְּאֵ֣רֹתִ֔י (886); נשאי (5375); כְּלֵ֖י (3627); יוֹאָ֥ב (3097); בֶּן (1121); צְרֻיָֽה (6870)."
+    },
+    {
+      "id": "orig.2SA.23.38",
+      "verseNumber": 38,
+      "text": "עִירָא֙ הַיִּתְרִ֔י גָּרֵ֖ב הַיִּתְרִֽי ׃ ס Lematy: עִירָא֙ (5896); הַיִּתְרִ֔י (3505); גָּרֵ֖ב (1619); הַיִּתְרִֽי (3505)."
+    },
+    {
+      "id": "orig.2SA.23.39",
+      "verseNumber": 39,
+      "text": "אֽוּרִיָּה֙ הַֽחִתִּ֔י כֹּ֖ל שְׁלֹשִׁ֥ים וְשִׁבְעָֽה ׃ פ Lematy: אֽוּרִיָּה֙ (223); הַֽחִתִּ֔י (2850); כֹּ֖ל (3605); שְׁלֹשִׁ֥ים (7970); וְשִׁבְעָֽה (7651)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.2SA.23",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: ostatnie słowa Dawida i wyrocznia pomazańca Boga Jakuba → Duch PANA i słowo na języku → sprawiedliwe panowanie w bojaźni Bożej jak światło poranka → dom u Boga i przymierze wieczne → nikczemnicy jak ciernie odrzucane, żelazo i ogień → imiona bohaterów: Joszeb-Baszebet przeciw ośmiuset, Eleazar i ręka przylgnięta do miecza, Szamma i pole soczewicy → trzej z trzydziestu w jaskini Adullam, pragnienie wody z Betlejem, przedarcie się przez obóz, wylana ofiara i krew mężów → Abiszaj głową trójki, Benajasz, bohaterowie Moabu, lew w studni w dzień śnieżny i Egipcjanin z włócznią → spis trzydziestu aż do Uriasza Chetyty, razem trzydziestu siedmiu.\n- נְאֻם (werset pierwszy) oddano „Wyrocznia”; הַגֶּבֶר הֻקַם עָל oddano „męża wyniesionego wysoko”; מְשִׁיחַ אֱלֹהֵי יַעֲקֹב oddano „pomazańca Boga Jakuba”; וּנְעִים זְמִרוֹת יִשְׂרָאֵל oddano „i słodkiego śpiewaka Izraela” — karty decyzji.\n- רוּחַ יְהוָה דִּבֶּר־בִּי וּמִלָּתוֹ עַל־לְשׁוֹנִי (werset drugi) oddano „Duch PANA przemówił przeze mnie, a Jego słowo jest na moim języku” — karta decyzji.\n- מוֹשֵׁל בָּאָדָם צַדִּיק מוֹשֵׁל יִרְאַת אֱלֹהִים (werset trzeci) oddano „Kto panuje nad ludźmi sprawiedliwie, kto panuje w bojaźni Bożej” — karta decyzji.\n- וּכְאוֹר בֹּקֶר יִזְרַח־שָׁמֶשׁ i מִנֹּגַהּ מִמָּטָר דֶּשֶׁא מֵאָרֶץ (werset czwarty) oddano „jak światło poranka, gdy wschodzi słońce” i „od blasku, po deszczu, trawa wyrasta z ziemi” — karta decyzji.\n- כִּי־לֹא־כֵן בֵּיתִי עִם־אֵל (werset piąty) oddano „Czyż nie tak jest mój dom u Boga?”; בְּרִית עוֹלָם… עֲרוּכָה בַכֹּל וּשְׁמֻרָה oddano „przymierze wieczne, we wszystkim uporządkowane i strzeżone”; כִּי־לֹא יַצְמִיחַ oddano „czyż nie sprawi, że wyrośnie?” — karty decyzji.\n- וּבְלִיַּעַל כְּקוֹץ מֻנָד (werset szósty) oddano „A nikczemnicy są wszyscy jak ciernie odrzucane” — karta decyzji.\n- יִמָּלֵא בַרְזֶל וְעֵץ חֲנִית i בַּשָּׁבֶת (werset siódmy) oddano „uzbraja się w żelazo i drzewce włóczni” i „na miejscu” — karty decyzji.\n- Ketiw/qere w wersecie ósmym: ketiw העצנו, qere הָעֶצְנִי („Haecni”), oraz ketiw אחד, qere אַחַת („jednym”); Przekład za qere — karty decyzji. רֹאשׁ הַשָּׁלִשִׁי oddano „głowa trójki” — karta decyzji.\n- Ketiw/qere w wersecie dziewiątym: ketiw ואחרו, qere וְאַחֲרָיו („po nim”), ketiw דדי, qere דֹּדוֹ („Doda”), oraz ketiw גברים, qere הַגִּבֹּרִים („bohaterów”); Przekład za qere — karty decyzji. בְּחָרְפָם בַּפְּלִשְׁתִּים i וַיַּעֲלוּ אִישׁ יִשְׂרָאֵל oddano „gdy urągali Filistynom” i „a mężowie Izraela wycofali się” — karta decyzji.\n- וַתִּדְבַּק יָדוֹ אֶל־הַחֶרֶב i אַךְ־לְפַשֵּׁט (werset dziesiąty) oddano „i przylgnęła do miecza” i „tylko, aby ograbić poległych” — karta decyzji.\n- לַחַיָּה i חֶלְקַת הַשָּׂדֶה מְלֵאָה עֲדָשִׁים (werset jedenasty) oddano „w zastęp” i „pole pełne soczewicy” — karta decyzji.\n- Ketiw/qere w wersecie trzynastym: ketiw שלשים, qere שְׁלֹשָׁה („trzech”); Przekład za qere — karta decyzji. אֶל־קָצִיר oddano „w czasie żniw” — karta decyzji.\n- בַּמְּצוּדָה i מַצַּב פְּלִשְׁתִּים (werset czternasty) oddano „w twierdzy” i „załoga Filistynów” — karta decyzji.\n- וַיִּתְאַוֶּה דָוִד i מִבֹּאר בֵּית־לֶחֶם אֲשֶׁר בַּשָּׁעַר (werset piętnasty) oddano „Dawid zapragnął” i „ze studni betlejemskiej, która jest przy bramie” — karta decyzji.\n- וַיִּבְקְעוּ i וַיַּסֵּךְ אֹתָם לַיהוָה (werset szesnasty) oddano „przedarli się” i „wylał ją jako ofiarę dla PANA” — karta decyzji.\n- חָלִילָה לִּי יְהוָה i הֲדַם הָאֲנָשִׁים הַהֹלְכִים בְּנַפְשׁוֹתָם (werset siedemnasty) oddano „Uchowaj mnie, PANIE” i „Czyż to nie krew mężów, którzy poszli, narażając życie?” — karta decyzji.\n- Ketiw/qere w wersecie osiemnastym: ketiw השלשי, qere הַשְּׁלֹשָׁה („trójki”); Przekład za qere — karta decyzji. עוֹרֵר אֶת־חֲנִיתוֹ i וְלוֹ־שֵׁם בַּשְּׁלֹשָׁה oddano „wymachiwał swoją włócznią” i „i miał imię wśród trzech” — karta decyzji.\n- מִן־הַשְּׁלֹשָׁה הֲכִי נִכְבָּד… וְעַד־הַשְּׁלֹשָׁה לֹא־בָא (werset dziewiętnasty; podobnie werset dwudziesty trzeci) oddano „Czyż nie był najsławniejszy wśród trzech?… lecz do trójki nie doszedł” — karta decyzji.\n- Ketiw/qere w wersecie dwudziestym: ketiw חי, qere חַיִל („dzielnego”), oraz ketiw האריה, qere הָאֲרִי („lwa”); Przekład za qere — karty decyzji. שְׁנֵי אֲרִאֵל מוֹאָב i בְּיוֹם הַשָּׁלֶג oddano „dwóch bohaterów Moabu” i „w dzień śnieżny” — karta decyzji.\n- Ketiw/qere w wersecie dwudziestym pierwszym: ketiw אשר, qere אִישׁ („męża”); Przekład za qere — karta decyzji. אִישׁ מַרְאֶה oddano „męża o pięknym wyglądzie” — karta decyzji.\n- אֶל־מִשְׁמַעְתּוֹ (werset dwudziesty trzeci) oddano „nad swoją strażą przyboczną” — karta decyzji.\n- Ketiw/qere w wersecie trzydziestym piątym: ketiw חצרו, qere חֶצְרַי („Checraj”); Przekład za qere — karta decyzji.\n- Ketiw/qere w wersecie trzydziestym siódmym: ketiw נשאי, qere נֹשֵׂא („noszący”); Przekład za qere — karta decyzji.\n- בְּנֵי יָשֵׁן יְהוֹנָתָן (werset trzydziesty drugi) oddano „Jonatan z synów Jaszana” — karta decyzji.\n- כֹּל שְׁלֹשִׁים וְשִׁבְעָה (werset trzydziesty dziewiąty) oddano „razem trzydziestu siedmiu”; spis zawiera też imiona spoza liczby trzydziestu w nagłówku spisu — karta decyzji.\n- חֶסֶד i אַשְׁרֵי nie występują w tym rozdziale.\n\n---\n\nKarty decyzji\n\n1. נְאֻם דָּוִד / הַגֶּבֶר הֻקַם עָל (werset pierwszy). A) „Wyrocznia Dawida… wyrocznia męża wyniesionego wysoko” (rekomenduję) czy B) „Słowo Dawida… słowo męża wysoko postawionego” czy C) „Oświadczenie Dawida… oświadczenie męża wyniesionego na wysokość”? Status: YELLOW.\n2. מְשִׁיחַ אֱלֹהֵי יַעֲקֹב (werset pierwszy). A) „pomazańca Boga Jakuba” (rekomenduję) czy B) „Mesjasza Boga Jakuba” czy C) „namaszczonego przez Boga Jakuba”? Status: YELLOW.\n3. וּנְעִים זְמִרוֹת יִשְׂרָאֵל (werset pierwszy). A) „i słodkiego śpiewaka Izraela” (rekomenduję) czy B) „i miłego w pieśniach Izraela” czy C) „i ulubionego pieśniarza Izraela”? Status: YELLOW.\n4. רוּחַ יְהוָה דִּבֶּר־בִּי (werset drugi). A) „Duch PANA przemówił przeze mnie” (rekomenduję) czy B) „Duch PANA mówił we mnie” czy C) „Duch PANA przemówił we mnie”? Status: YELLOW.\n5. מוֹשֵׁל בָּאָדָם צַדִּיק מוֹשֵׁל יִרְאַת אֱלֹהִים (werset trzeci). A) „Kto panuje nad ludźmi sprawiedliwie, kto panuje w bojaźni Bożej” (rekomenduję) czy B) „Panujący nad ludźmi sprawiedliwy, panujący w bojaźni Bożej” czy C) „Kto rządzi ludźmi sprawiedliwie, kto rządzi w bojaźni Bożej”? Status: YELLOW.\n6. וּכְאוֹר בֹּקֶר… מִנֹּגַהּ מִמָּטָר דֶּשֶׁא מֵאָרֶץ (werset czwarty). A) „jak światło poranka… od blasku, po deszczu, trawa wyrasta z ziemi” (rekomenduję) czy B) „jak światło poranka… blask po deszczu sprawia, że trawa wyrasta z ziemi” czy C) „jak świt… po deszczu zieleń wschodzi z ziemi”? Status: YELLOW.\n7. כִּי־לֹא־כֵן בֵּיתִי עִם־אֵל (werset piąty). A) „Czyż nie tak jest mój dom u Boga?” (rekomenduję) czy B) „Choć nie tak jest mój dom u Boga” czy C) „Czyż mój dom nie jest tak u Boga?” Status: YELLOW.\n8. עֲרוּכָה בַכֹּל וּשְׁמֻרָה / כִּי־לֹא יַצְמִיחַ (werset piąty). A) „we wszystkim uporządkowane i strzeżone… czyż nie sprawi, że wyrośnie?” (rekomenduję) czy B) „we wszystkim ustanowione i zachowane… czyż nie sprawi wzrostu?” czy C) „we wszystkim przygotowane i strzeżone… nie sprawi, że wyrośnie”? Status: YELLOW.\n9. וּבְלִיַּעַל כְּקוֹץ מֻנָד (werset szósty). A) „A nikczemnicy są wszyscy jak ciernie odrzucane” (rekomenduję) czy B) „A ludzie nikczemni są jak ciernie odrzucane” czy C) „A nikczemność jest jak ciernie odrzucane”? Status: YELLOW.\n10. יִמָּלֵא בַרְזֶל וְעֵץ חֲנִית / בַּשָּׁבֶת (werset siódmy). A) „uzbraja się w żelazo i drzewce włóczni… zostaną spalone na miejscu” (rekomenduję) czy B) „napełnia rękę żelazem i drzewcem włóczni… zostaną spalone w siedzibie” czy C) „bierze żelazo i drzewce włóczni… zostaną spalone tam, gdzie są”? Status: YELLOW.\n11. רֹאשׁ הַשָּׁלִשִׁי (werset ósmy). A) „głowa trójki” (rekomenduję) czy B) „głowa oficerów” czy C) „pierwszy z trójki”? Status: YELLOW.\n12. Ketiw/qere העצנו / הָעֶצְנִי (werset ósmy). A) za qere: „on to Adino Haecni” (rekomenduję) czy B) za ketiw: „on to Adino Haecno”? Status: YELLOW.\n13. Ketiw/qere אחד / אַחַת (werset ósmy). A) za qere: „przeciw ośmiuset zabitym za jednym razem” (rekomenduję) czy B) za ketiw: „za jednym razem” w formie męskiej? Status: YELLOW.\n14. Ketiw/qere ואחרו / וְאַחֲרָיו (werset dziewiąty). A) za qere: „Po nim Eleazar” (rekomenduję) czy B) za ketiw: „A po nim Eleazar” w formie skróconej? Status: YELLOW.\n15. Ketiw/qere דדי / דֹּדוֹ (werset dziewiąty). A) za qere: „Eleazar, syn Doda” (rekomenduję) czy B) za ketiw: „Eleazar, syn Dodiego”? Status: YELLOW.\n16. Ketiw/qere גברים / הַגִּבֹּרִים (werset dziewiąty). A) za qere: „wśród trzech bohaterów z Dawidem” (rekomenduję) czy B) za ketiw: „wśród trzech mężów z Dawidem”? Status: YELLOW.\n17. בְּחָרְפָם בַּפְּלִשְׁתִּים / וַיַּעֲלוּ אִישׁ יִשְׂרָאֵל (werset dziewiąty). A) „gdy urągali Filistynom… a mężowie Izraela wycofali się” (rekomenduję) czy B) „gdy wyzywali Filistynów… a mężowie Izraela odeszli” czy C) „gdy znieważali Filistynów… a Izraelici poszli w górę”? Status: YELLOW.\n18. וַתִּדְבַּק יָדוֹ אֶל־הַחֶרֶב / אַךְ־לְפַשֵּׁט (werset dziesiąty). A) „jego ręka przylgnęła do miecza… tylko, aby ograbić poległych” (rekomenduję) czy B) „jego ręka przywarła do miecza… tylko, aby zebrać łup” czy C) „jego ręka zesztywniała na mieczu… tylko, aby odzierać poległych”? Status: YELLOW.\n19. לַחַיָּה (werset jedenasty). A) „Filistyni zgromadzili się w zastęp” (rekomenduję) czy B) „Filistyni zgromadzili się w Lechi” czy C) „Filistyni zgromadzili się w oddział”? Status: YELLOW.\n20. Ketiw/qere שלשים / שְׁלֹשָׁה (werset trzynasty). A) za qere: „Trzech z trzydziestu dowódców zeszło” (rekomenduję) czy B) za ketiw: „Trzydziestu z trzydziestu dowódców zeszło”? Status: YELLOW.\n21. אֶל־קָצִיר (werset trzynasty). A) „przyszło w czasie żniw do Dawida” (rekomenduję) czy B) „przyszło na żniwa do Dawida” czy C) „przyszło do Dawida w porze zbiorów”? Status: YELLOW.\n22. וַיַּסֵּךְ אֹתָם לַיהוָה (werset szesnasty). A) „wylał ją jako ofiarę dla PANA” (rekomenduję) czy B) „wylał ją PANU” czy C) „złożył ją jako ofiarę płynną PANU”? Status: YELLOW.\n23. חָלִילָה לִּי יְהוָה / הֲדַם הָאֲנָשִׁים הַהֹלְכִים בְּנַפְשׁוֹתָם (werset siedemnasty). A) „Uchowaj mnie, PANIE… Czyż to nie krew mężów, którzy poszli, narażając życie?” (rekomenduję) czy B) „Dalekie to ode mnie, PANIE… Czy mam pić krew mężów, którzy poszli z narażeniem życia?” czy C) „Niech mnie PAN uchowa… Czyż to nie krew mężów, którzy poszli kosztem życia?” Status: YELLOW.\n24. Ketiw/qere השלשי / הַשְּׁלֹשָׁה (werset osiemnasty). A) za qere: „był głową trójki” (rekomenduję) czy B) za ketiw: „był głową oficerów”? Status: YELLOW.\n25. עוֹרֵר אֶת־חֲנִיתוֹ / וְלוֹ־שֵׁם בַּשְּׁלֹשָׁה (werset osiemnasty). A) „wymachiwał swoją włócznią… i miał imię wśród trzech” (rekomenduję) czy B) „wzniósł swoją włócznię… i był sławny wśród trzech” czy C) „poruszał swoją włócznią… i miał sławę wśród trzech”? Status: YELLOW.\n26. מִן־הַשְּׁלֹשָׁה הֲכִי נִכְבָּד… וְעַד־הַשְּׁלֹשָׁה לֹא־בָא (wersety dziewiętnasty i dwudziesty trzeci). A) „Czyż nie był najsławniejszy wśród trzech?… lecz do trójki nie doszedł” (rekomenduję) czy B) „Był sławniejszy od trzech, lecz do trzech nie doszedł” czy C) „Wśród trzech był najbardziej czczony, lecz nie należał do trójki”? Status: YELLOW.\n27. Ketiw/qere חי / חַיִל (werset dwudziesty). A) za qere: „syn męża dzielnego, wielkich czynów” (rekomenduję) czy B) za ketiw: „syn męża żywego, wielkich czynów”? Status: YELLOW.\n28. שְׁנֵי אֲרִאֵל מוֹאָב (werset dwudziesty). A) „zabił dwóch bohaterów Moabu” (rekomenduję) czy B) „zabił dwóch Arielów Moabu” czy C) „zabił dwóch lwów Bożych Moabu”? Status: YELLOW.\n29. Ketiw/qere האריה / הָאֲרִי (werset dwudziesty). A) za qere: „zabił lwa w środku studni” (rekomenduję) czy B) za ketiw: „zabił lwicę w środku studni”? Status: YELLOW.\n30. Ketiw/qere אשר / אִישׁ (werset dwudziesty pierwszy). A) za qere: „Zabił męża egipskiego, męża o pięknym wyglądzie” (rekomenduję) czy B) za ketiw: „Zabił Egipcjanina, który miał piękny wygląd”? Status: YELLOW.\n31. אִישׁ מַרְאֶה (werset dwudziesty pierwszy). A) „męża o pięknym wyglądzie” (rekomenduję) czy B) „męża okazałego wyglądu” czy C) „męża o groźnym wyglądzie”? Status: YELLOW.\n32. אֶל־מִשְׁמַעְתּוֹ (werset dwudziesty trzeci). A) „Dawid ustanowił go nad swoją strażą przyboczną” (rekomenduję) czy B) „Dawid ustanowił go nad swoją gwardią” czy C) „Dawid przyjął go do swojej rady”? Status: YELLOW.\n33. בְּנֵי יָשֵׁן יְהוֹנָתָן (werset trzydziesty drugi). A) „Jonatan z synów Jaszana” (rekomenduję) czy B) „synowie Jaszana, Jonatan” czy C) „Jonatan, syn Jaszana”? Status: YELLOW.\n34. Ketiw/qere חצרו / חֶצְרַי (werset trzydziesty piąty). A) za qere: „Checraj Karmelita” (rekomenduję) czy B) za ketiw: „Checro Karmelita”? Status: YELLOW.\n35. Ketiw/qere נשאי / נֹשֵׂא (werset trzydziesty siódmy). A) za qere: „Nachraj Beerotyta, noszący broń Joaba” (rekomenduję) czy B) za ketiw: „noszący broń Joaba” w liczbie mnogiej? Status: YELLOW.\n36. כֹּל שְׁלֹשִׁים וְשִׁבְעָה (werset trzydziesty dziewiąty). A) „razem trzydziestu siedmiu” (rekomenduję) czy B) „wszystkich trzydziestu siedmiu” czy C) „razem trzydziestu i siedmiu”? Status: YELLOW.\n37. Zapis imion i przydomków w spisie (wersety ósmy i od dwudziestego czwartego do trzydziestego dziewiątego). A) zapis polski z przydomkami miejscowymi, jak w Przekładzie (rekomenduję) czy B) zapis bliższy transliteracji hebrajskiej czy C) zapis tradycyjny polski tam, gdzie istnieje? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapisy ketiw/qere odnotowane w warstwach Oryginału i Głębi oraz na kartach decyzji.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy 2Sam.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 39; wersety Przekładu: 39; wersety Oryginału: 39; wystąpienia חֶסֶד (lemat Strong 2617): 0; wystąpienia אַשְׁרֵי (lemat Strong 835): 0; zapisy ketiw/qere: 12; karty YELLOW: 37.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.2SA.23",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nOstatnie słowa Dawida mówią o panowaniu jak światło poranka, a spis bohaterów kończy się imieniem Uriasza. Woda przyniesiona z narażeniem życia nie staje się napojem króla, lecz ofiarą dla PANA. Wielkość mierzy się tu także tym, czego się nie bierze dla siebie.\n\nPytania: Czy moje panowanie nad małym zakresem jest sprawiedliwe jak poranek? Czego nie powinienem brać, choć przyniesiono mi to z trudem?\n\nGest na dziś: oddaj komuś zasługę, którą mógłbyś zatrzymać dla siebie.\n\nModlitwa: PANIE, naucz mnie panować sprawiedliwie i w bojaźni Bożej, jak światło poranka. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
