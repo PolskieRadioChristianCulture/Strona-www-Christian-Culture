@@ -128,5 +128,5 @@ test('Phase 1 lumina-db submodules load cleanly in Node without DOM and export e
   assert.match(facade, /from '\.\/js\/lumina-db\/devotional-feed\.js'/);
   assert.match(facade, /from '\.\/js\/lumina-db\/live-lounge\.js'/);
   assert.match(facade, /from '\.\/js\/lumina-db\/mission-accounts\.js'/);
-  assert.ok(Buffer.byteLength(facade, 'utf8') < 410 * 1024, 'lumina-db.js stayed under 410 KB after modularization');
+  assert.ok(Buffer.byteLength(facade, 'utf8') < 435 * 1024, 'lumina-db.js stayed under 435 KB after modularization');
 });

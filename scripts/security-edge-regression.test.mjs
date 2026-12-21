@@ -29,10 +29,13 @@ for (const path of [
 }
 
 test('edge serves public portal routes through the asset binding', async () => {
-  for (const path of ['/', '/lumina', '/tablica', '/rolki', '/firebase-messaging-sw.js']) {
+  for (const path of ['/', '/lumina', '/Tablica', '/rolki', '/firebase-messaging-sw.js']) {
     const response = await worker.fetch(new Request(`https://polskieradio.cc${path}`), env);
-    assert.equal(response.status, 200);
+    assert.equal(response.status, 200, path);
   }
+  const canonicalTablica = await worker.fetch(new Request('https://polskieradio.cc/tablica'), env);
+  assert.equal(canonicalTablica.status, 301);
+  assert.equal(canonicalTablica.headers.get('location'), 'https://polskieradio.cc/Tablica');
 });
 
 test('private release paths are denied for GET and HEAD before any old cached asset is read', async () => {

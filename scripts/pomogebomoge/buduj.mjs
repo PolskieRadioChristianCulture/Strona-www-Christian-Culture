@@ -245,7 +245,7 @@ ${CSS}
 <script>window.PBM = ${JSON.stringify(T).replace(/</g, '\\u003c')};</script>
 <script>
 ${fs.readFileSync(path.join(ROOT, 'scripts/pomogebomoge/strona.js'), 'utf8')}
-</script>
+</script>${j === 'pl' ? '\n<div style="background:#000;color:#fff;border-top:3px solid #ff8c1a;padding:22px 18px;text-align:center;font-family:system-ui,sans-serif"><strong>Nagła potrzeba? Interwencja Christian Culture</strong><br><a href="https://polskieradio.cc/Interwencja_Christian_Cultura" style="color:#ffb25e;font-weight:800">polskieradio.cc/Interwencja_Christian_Cultura</a> · Infolinia NADZIEJA +48 730 958 583 · zagrożenie życia: 112</div>' : ''}
 </body>
 </html>
 `;

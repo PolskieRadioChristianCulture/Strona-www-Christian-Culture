@@ -26,15 +26,7 @@
         window.gtag = gtag;
         gtag('js', new Date());
         gtag('config', 'G-1C7PDETN0G');
-        gtag('config', 'G-Y4EFTVBPE3', (function(){
-          try {
-            var s = location.search, k = 'cc_team';
-            if (/[?&]cc_team=1/.test(s)) localStorage.setItem(k, '1');
-            if (/[?&]cc_team=0/.test(s)) localStorage.removeItem(k);
-            if (localStorage.getItem(k) === '1' || /[?&]in_mcr=1/.test(s) || window.obsstudio) return { traffic_type: 'internal' };
-          } catch(e) {}
-          return {};
-        })());
+        gtag('config','G-Y4EFTVBPE3',(function(){try{var s=location.search,k='cc_team';if(/[?&]cc_team=1/.test(s))localStorage.setItem(k,'1');if(/[?&]cc_team=0/.test(s))localStorage.removeItem(k);if(localStorage.getItem(k)==='1'||/[?&]in_mcr=1/.test(s)||window.obsstudio)return{traffic_type:'internal'}}catch(e){}return{}})());
       }
 
       if ('requestIdleCallback' in window) {
@@ -42,7 +34,7 @@
       } else {
         setTimeout(loadExternalScripts, 1500);
       }
-    </script>
+    </script><script src="/js/cc-analytics.js?v=20261026_1" defer></script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#000000">

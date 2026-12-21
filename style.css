@@ -1390,6 +1390,7 @@ body.cc-audio-playing .station-waves-icon .wave-outer {
     padding: 0.5rem;
     z-index: 1010;
     opacity: 0;
+    visibility: hidden;
     pointer-events: none;
     transform: translateY(10px);
     transition: var(--transition-smooth);
@@ -1398,6 +1399,7 @@ body.cc-audio-playing .station-waves-icon .wave-outer {
 
 .station-dropdown-menu.active {
     opacity: 1;
+    visibility: visible;
     pointer-events: auto;
     transform: translateY(0);
 }
@@ -1601,12 +1603,14 @@ body.cc-audio-playing #playerTrackTitle {
     align-items: center;
     justify-content: center;
     opacity: 0;
+    visibility: hidden;
     pointer-events: none;
     transition: var(--transition-smooth);
 }
 
 .modal-overlay.active {
     opacity: 1;
+    visibility: visible;
     pointer-events: auto;
 }
 
@@ -3786,6 +3790,7 @@ html {
     display: flex !important;
     flex-direction: column !important;
     opacity: 0;
+    visibility: hidden;
     pointer-events: none;
     transform: scale(0.985);
     transition: opacity 0.28s ease, transform 0.28s cubic-bezier(0.16, 1, 0.3, 1) !important;
@@ -3795,6 +3800,7 @@ html {
 
 #actionsList.open {
     opacity: 1 !important;
+    visibility: visible !important;
     pointer-events: auto !important;
     transform: scale(1) !important;
 }

@@ -62,7 +62,7 @@ test('Standard Biel i Kinowa Czerń (Fala 1): obecne bazowe kolory kinowe (#0A0A
   assert.match(player, /#C4A35A/i);
 
   const home = readFileSync('index.html', 'utf8');
-  assert.match(home, /style\.css\?v=58/);
+  assert.match(home, /style\.css\?v=(?:58|59)/);
   assert.match(home, /<meta name="theme-color" content="#FFFFFF">/);
   assert.match(home, /#4285F4/i, 'Zachowano oryginalny znak Google w przycisku logowania');
 

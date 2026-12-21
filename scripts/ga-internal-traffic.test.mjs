@@ -138,9 +138,9 @@ test('/wyszukiwarka ma kanoniczny fragment GA i cc-analytics.js', () => {
   }
 });
 
-test('404 przekierowuje na adres bezwzględny (koniec pętli w podfolderach)', () => {
+test('404 kieruje na adres bezwzględny (koniec pętli w podfolderach)', () => {
   const html = readFileSync('404.html', 'utf8');
-  assert.match(html, /window\.location\.href = '\/';/);
+  assert.match(html, /href="\/"/);
   assert.doesNotMatch(html, /location\.href = 'index\.html'/);
 });
 

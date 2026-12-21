@@ -82,7 +82,7 @@ test('sekcja /wspieramto#prezent udostępnia darmowy album bez rejestracji, a GA
   }
 
   const vod = read('vod.html');
-  assert.equal(vod.includes('<title>Filmy VOD za darmo z lektorem PL (Całe Filmy HD) | Kino CC</title>'), true);
+  assert.equal(vod.includes('<title>Filmy chrześcijańskie VOD za darmo z lektorem PL | Kino CC</title>'), true);
 });
 
 test('TOP 6 stron z realnym ruchem ładują cc-wspieramto-modal.js i mają widoczny wyzwalacz data-cc-wspieramto', () => {

@@ -70,9 +70,9 @@
 
     var style = document.createElement('style');
     style.textContent = [
-      '.cc-hvb-wrap{position:fixed;left:18px;top:calc(50% - 16px);bottom:auto;z-index:9200;width:clamp(192px,calc((100vh - 400px) * 0.5625),228px);max-width:calc(100vw - 24px);transform:translateY(calc(-50% + 18px)) scale(.96);opacity:0;pointer-events:none;transition:transform .45s cubic-bezier(.2,.75,.2,1),opacity .4s ease;font-family:Inter,Manrope,system-ui,-apple-system,sans-serif;}',
+      '.cc-hvb-wrap{position:fixed;left:18px;top:calc(50% - 16px);bottom:auto;z-index:9200;width:clamp(180px,calc((100vh - 460px) * 0.5625),214px);max-width:calc(100vw - 24px);transform:translateY(calc(-50% + 18px)) scale(.96);opacity:0;pointer-events:none;transition:transform .45s cubic-bezier(.2,.75,.2,1),opacity .4s ease;font-family:Inter,Manrope,system-ui,-apple-system,sans-serif;}',
       '.cc-hvb-wrap.is-open{transform:translateY(-50%) scale(1);opacity:1;pointer-events:auto;}',
-      'body.cc-hvb-open #ccShopGiftSticker{opacity:0 !important;pointer-events:none !important;transition:opacity .25s ease;}',
+      'body.cc-hvb-open #ccShopGiftSticker,body.cc-hvb-open .cc-warm-welcome-host{opacity:0 !important;pointer-events:none !important;transition:opacity .25s ease;}',
       '.cc-hvb-shell{position:relative;border-radius:22px;padding:2px;overflow:hidden;background:linear-gradient(135deg,#c4a35a 0%,#ff7a00 48%,#ebd69f 100%);box-shadow:0 24px 60px rgba(0,0,0,.68);}',
       '.cc-hvb-orbit{display:none;}',
       '.cc-hvb-card{position:relative;z-index:2;background:#081224;border-radius:20px;overflow:hidden;color:#f3f6fb;}',
@@ -82,7 +82,7 @@
       '.cc-hvb-ctrls{display:flex;align-items:center;gap:0;flex:0 0 auto;}',
       '.cc-hvb-ico{min-width:44px;min-height:44px;border:0;border-radius:12px;background:transparent;color:#e4ebf5;font-size:16px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:background .2s;}',
       '.cc-hvb-ico:hover{background:rgba(255,255,255,.12);color:#fff;}',
-      '.cc-hvb-media{position:relative;width:100%;aspect-ratio:9/16;max-height:calc(100vh - 395px);background:#040812;overflow:hidden;cursor:pointer;}',
+      '.cc-hvb-media{position:relative;width:100%;aspect-ratio:9/16;max-height:calc(100vh - 460px);background:#040812;overflow:hidden;cursor:pointer;}',
       '.cc-hvb-media video{position:absolute;inset:0;width:100% !important;height:100% !important;max-width:none !important;max-height:none !important;object-fit:cover !important;display:block;}',
       '.cc-hvb-sound-pill{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(5,9,20,.94);color:#fff;font-size:12.5px;font-weight:800;white-space:nowrap;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.55);transition:opacity .25s,transform .25s;}',
       '.cc-hvb-sound-pill.is-hidden{opacity:0;pointer-events:none;transform:translateX(-50%) translateY(8px);}',
@@ -96,7 +96,7 @@
       '.cc-hvb-gift:active{transform:scale(.98);}',
       '.cc-hvb-sub{text-align:center;font-size:11.5px;color:#aebcd0;}',
       '.cc-hvb-sub a{color:#ebd69f;text-decoration:underline;}',
-      '@media (max-width:640px){.cc-hvb-wrap{left:12px;top:calc(50% - 26px);width:206px;}.cc-hvb-media{max-height:calc(100vh - 405px);}.cc-hvb-sound-pill{font-size:11.5px;padding:0 11px;}.cc-hvb-gift{font-size:11.5px;padding:5px 8px;}}',
+      '@media (max-width:640px){.cc-hvb-wrap{left:12px;top:calc(50% - 26px);width:196px;}.cc-hvb-media{max-height:calc(100vh - 455px);}.cc-hvb-sound-pill{font-size:11.5px;padding:0 11px;}.cc-hvb-gift{font-size:11.5px;padding:5px 8px;}}',
       '@media (prefers-reduced-motion:reduce){.cc-hvb-orbit{animation-duration:22s;}}',
     ].join('');
     document.head.appendChild(style);
@@ -210,10 +210,41 @@
       vid.play().then(syncAudioUI).catch(syncAudioUI);
     }
 
+    function syncHvbClearance() {
+      if (!wrap.isConnected) return;
+      var topFloor = 74;
+      var ribbon = document.getElementById('ccFundacjaRibbon');
+      if (ribbon) {
+        var rr = ribbon.getBoundingClientRect();
+        if (rr.height > 0 && rr.bottom > topFloor) topFloor = Math.round(rr.bottom) + 10;
+      }
+      var header = document.getElementById('mainHeader');
+      if (header) {
+        var hr = header.getBoundingClientRect();
+        if (hr.height > 0 && hr.bottom > topFloor) topFloor = Math.round(hr.bottom) + 10;
+      }
+      var bottomCeil = window.innerHeight - 16;
+      var player = document.getElementById('radioPlayerBar');
+      if (player) {
+        var pr = player.getBoundingClientRect();
+        if (pr.height > 0 && pr.top < bottomCeil) bottomCeil = Math.round(pr.top) - 12;
+      }
+      var h = wrap.getBoundingClientRect().height || 0;
+      var avail = Math.max(240, bottomCeil - topFloor);
+      if (h > avail && mediaBox) {
+        var over = h - avail;
+        var mh = mediaBox.getBoundingClientRect().height || 300;
+        mediaBox.style.maxHeight = Math.max(140, Math.round(mh - over - 8)) + 'px';
+      }
+      wrap.style.top = Math.round((topFloor + bottomCeil) / 2) + 'px';
+    }
+    window.addEventListener('resize', syncHvbClearance, { passive: true });
+
     function closeBanner(trigger) {
       var watchedSec = vid ? Math.round(vid.currentTime || 0) : 0;
       trackBanner('home_video_banner_close', { trigger: trigger || 'button', watched_sec: watchedSec });
       if (vid) { try { vid.pause(); } catch (e) {} }
+      window.removeEventListener('resize', syncHvbClearance);
       wrap.classList.remove('is-open');
       document.body.classList.remove('cc-hvb-open');
       setTimeout(function () { if (wrap.parentNode) wrap.parentNode.removeChild(wrap); }, 420);
@@ -286,8 +317,10 @@
     }
 
     // Płynny wjazd + autostart z dźwiękiem (lub natychmiastowy fallback muted + 1-tap dźwięk)
+    syncHvbClearance();
     requestAnimationFrame(function () {
       requestAnimationFrame(function () {
+        syncHvbClearance();
         wrap.classList.add('is-open');
         document.body.classList.add('cc-hvb-open');
         if (!vid) {
@@ -336,9 +369,9 @@
     try {
       var gift = document.getElementById('ccGiftOrg');
       if (gift && gift.classList.contains('cc-on')) return true;
-      var modals = document.querySelectorAll('dialog[open], [aria-modal="true"]');
-      for (var i = 0; i < modals.length; i++) {
-        var cs = getComputedStyle(modals[i]);
+      var blockers = document.querySelectorAll('dialog[open], [aria-modal="true"], .cc-warm-welcome-host, #lumina-cookie-banner, #luminaCookieConsentBanner');
+      for (var i = 0; i < blockers.length; i++) {
+        var cs = getComputedStyle(blockers[i]);
         if (cs.display !== 'none' && cs.visibility !== 'hidden' && Number(cs.opacity) > 0.05) return true;
       }
     } catch (e) {}
