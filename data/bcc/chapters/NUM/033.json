@@ -1,0 +1,806 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "NUM",
+  "slug": "liczb",
+  "bookName": "Czwarta Księga Mojżeszowa",
+  "shortRef": "Lb 33",
+  "chapter": 33,
+  "chapterTitle": "Czwarta Księga Mojżeszowa — Rozdział 33",
+  "expectedVerseCount": 56,
+  "edition": "bcc-pl",
+  "revision": "0.13.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-NUM24-33"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/4-mojzeszowa/33/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Spis etapów wędrówki",
+      "startVerse": 1,
+      "endVerse": 2
+    },
+    {
+      "title": "Od Ramzes do Synaju",
+      "startVerse": 3,
+      "endVerse": 15
+    },
+    {
+      "title": "Od Synaju do Kadesz",
+      "startVerse": 16,
+      "endVerse": 36
+    },
+    {
+      "title": "Góra Hor i śmierć Aarona",
+      "startVerse": 37,
+      "endVerse": 40
+    },
+    {
+      "title": "Do równin Moabu",
+      "startVerse": 41,
+      "endVerse": 49
+    },
+    {
+      "title": "Polecenie przed wejściem do Kanaanu",
+      "startVerse": 50,
+      "endVerse": 56
+    }
+  ],
+  "verses": [
+    {
+      "id": "NUM.33.1",
+      "number": 1,
+      "text": "Oto etapy wędrówki synów Izraela, którzy wyszli z ziemi Egiptu według swoich zastępów pod ręką Mojżesza i Aarona.",
+      "sourceRefs": [
+        "orig.NUM.33.1"
+      ]
+    },
+    {
+      "id": "NUM.33.2",
+      "number": 2,
+      "text": "Mojżesz spisał ich wyjścia według etapów wędrówki na polecenie PANA; a oto ich etapy wędrówki według wyjść:",
+      "sourceRefs": [
+        "orig.NUM.33.2"
+      ]
+    },
+    {
+      "id": "NUM.33.3",
+      "number": 3,
+      "text": "Wyruszyli z Ramzes w pierwszym miesiącu, piętnastego dnia pierwszego miesiąca; nazajutrz po Passze synowie Izraela wyszli ręką podniesioną na oczach wszystkich Egipcjan,",
+      "sourceRefs": [
+        "orig.NUM.33.3"
+      ]
+    },
+    {
+      "id": "NUM.33.4",
+      "number": 4,
+      "text": "gdy Egipcjanie grzebali tych, których PAN pobił wśród nich, każdego pierworodnego; a nad ich bogami PAN dokonał sądów.",
+      "sourceRefs": [
+        "orig.NUM.33.4"
+      ]
+    },
+    {
+      "id": "NUM.33.5",
+      "number": 5,
+      "text": "Wyruszyli synowie Izraela z Ramzes i rozbili obóz w Sukkot.",
+      "sourceRefs": [
+        "orig.NUM.33.5"
+      ]
+    },
+    {
+      "id": "NUM.33.6",
+      "number": 6,
+      "text": "Wyruszyli z Sukkot i rozbili obóz w Etam, które jest na krańcu pustyni.",
+      "sourceRefs": [
+        "orig.NUM.33.6"
+      ]
+    },
+    {
+      "id": "NUM.33.7",
+      "number": 7,
+      "text": "Wyruszyli z Etam i zawrócili ku Pi-Hachirot, które jest naprzeciw Baal-Sefon, i rozbili obóz przed Migdol.",
+      "sourceRefs": [
+        "orig.NUM.33.7"
+      ]
+    },
+    {
+      "id": "NUM.33.8",
+      "number": 8,
+      "text": "Wyruszyli sprzed Hachirot i przeszli środkiem morza na pustynię, szli trzy dni drogi pustynią Etam i rozbili obóz w Mara.",
+      "sourceRefs": [
+        "orig.NUM.33.8"
+      ]
+    },
+    {
+      "id": "NUM.33.9",
+      "number": 9,
+      "text": "Wyruszyli z Mara i przyszli do Elim; w Elim było dwanaście źródeł wody i siedemdziesiąt palm, i rozbili tam obóz.",
+      "sourceRefs": [
+        "orig.NUM.33.9"
+      ]
+    },
+    {
+      "id": "NUM.33.10",
+      "number": 10,
+      "text": "Wyruszyli z Elim i rozbili obóz nad Morzem Sitowia.",
+      "sourceRefs": [
+        "orig.NUM.33.10"
+      ]
+    },
+    {
+      "id": "NUM.33.11",
+      "number": 11,
+      "text": "Wyruszyli znad Morza Sitowia i rozbili obóz na pustyni Sin.",
+      "sourceRefs": [
+        "orig.NUM.33.11"
+      ]
+    },
+    {
+      "id": "NUM.33.12",
+      "number": 12,
+      "text": "Wyruszyli z pustyni Sin i rozbili obóz w Dafce.",
+      "sourceRefs": [
+        "orig.NUM.33.12"
+      ]
+    },
+    {
+      "id": "NUM.33.13",
+      "number": 13,
+      "text": "Wyruszyli z Dafki i rozbili obóz w Alusz.",
+      "sourceRefs": [
+        "orig.NUM.33.13"
+      ]
+    },
+    {
+      "id": "NUM.33.14",
+      "number": 14,
+      "text": "Wyruszyli z Alusz i rozbili obóz w Refidim, a nie było tam wody dla ludu do picia.",
+      "sourceRefs": [
+        "orig.NUM.33.14"
+      ]
+    },
+    {
+      "id": "NUM.33.15",
+      "number": 15,
+      "text": "Wyruszyli z Refidim i rozbili obóz na pustyni Synaj.",
+      "sourceRefs": [
+        "orig.NUM.33.15"
+      ]
+    },
+    {
+      "id": "NUM.33.16",
+      "number": 16,
+      "text": "Wyruszyli z pustyni Synaj i rozbili obóz w Kibrot-Hattaawa.",
+      "sourceRefs": [
+        "orig.NUM.33.16"
+      ]
+    },
+    {
+      "id": "NUM.33.17",
+      "number": 17,
+      "text": "Wyruszyli z Kibrot-Hattaawa i rozbili obóz w Chacerot.",
+      "sourceRefs": [
+        "orig.NUM.33.17"
+      ]
+    },
+    {
+      "id": "NUM.33.18",
+      "number": 18,
+      "text": "Wyruszyli z Chacerot i rozbili obóz w Ritmie.",
+      "sourceRefs": [
+        "orig.NUM.33.18"
+      ]
+    },
+    {
+      "id": "NUM.33.19",
+      "number": 19,
+      "text": "Wyruszyli z Ritmy i rozbili obóz w Rimmon-Perec.",
+      "sourceRefs": [
+        "orig.NUM.33.19"
+      ]
+    },
+    {
+      "id": "NUM.33.20",
+      "number": 20,
+      "text": "Wyruszyli z Rimmon-Perec i rozbili obóz w Libnie.",
+      "sourceRefs": [
+        "orig.NUM.33.20"
+      ]
+    },
+    {
+      "id": "NUM.33.21",
+      "number": 21,
+      "text": "Wyruszyli z Libny i rozbili obóz w Rissie.",
+      "sourceRefs": [
+        "orig.NUM.33.21"
+      ]
+    },
+    {
+      "id": "NUM.33.22",
+      "number": 22,
+      "text": "Wyruszyli z Rissy i rozbili obóz w Kehelacie.",
+      "sourceRefs": [
+        "orig.NUM.33.22"
+      ]
+    },
+    {
+      "id": "NUM.33.23",
+      "number": 23,
+      "text": "Wyruszyli z Kehelaty i rozbili obóz na górze Szefer.",
+      "sourceRefs": [
+        "orig.NUM.33.23"
+      ]
+    },
+    {
+      "id": "NUM.33.24",
+      "number": 24,
+      "text": "Wyruszyli z góry Szefer i rozbili obóz w Charadzie.",
+      "sourceRefs": [
+        "orig.NUM.33.24"
+      ]
+    },
+    {
+      "id": "NUM.33.25",
+      "number": 25,
+      "text": "Wyruszyli z Charady i rozbili obóz w Makhelot.",
+      "sourceRefs": [
+        "orig.NUM.33.25"
+      ]
+    },
+    {
+      "id": "NUM.33.26",
+      "number": 26,
+      "text": "Wyruszyli z Makhelot i rozbili obóz w Tachat.",
+      "sourceRefs": [
+        "orig.NUM.33.26"
+      ]
+    },
+    {
+      "id": "NUM.33.27",
+      "number": 27,
+      "text": "Wyruszyli z Tachat i rozbili obóz w Tarach.",
+      "sourceRefs": [
+        "orig.NUM.33.27"
+      ]
+    },
+    {
+      "id": "NUM.33.28",
+      "number": 28,
+      "text": "Wyruszyli z Tarach i rozbili obóz w Mitce.",
+      "sourceRefs": [
+        "orig.NUM.33.28"
+      ]
+    },
+    {
+      "id": "NUM.33.29",
+      "number": 29,
+      "text": "Wyruszyli z Mitki i rozbili obóz w Chaszmonie.",
+      "sourceRefs": [
+        "orig.NUM.33.29"
+      ]
+    },
+    {
+      "id": "NUM.33.30",
+      "number": 30,
+      "text": "Wyruszyli z Chaszmony i rozbili obóz w Moserot.",
+      "sourceRefs": [
+        "orig.NUM.33.30"
+      ]
+    },
+    {
+      "id": "NUM.33.31",
+      "number": 31,
+      "text": "Wyruszyli z Moserot i rozbili obóz w Bene-Jaakan.",
+      "sourceRefs": [
+        "orig.NUM.33.31"
+      ]
+    },
+    {
+      "id": "NUM.33.32",
+      "number": 32,
+      "text": "Wyruszyli z Bene-Jaakan i rozbili obóz w Chor-Haggidgad.",
+      "sourceRefs": [
+        "orig.NUM.33.32"
+      ]
+    },
+    {
+      "id": "NUM.33.33",
+      "number": 33,
+      "text": "Wyruszyli z Chor-Haggidgad i rozbili obóz w Jotbacie.",
+      "sourceRefs": [
+        "orig.NUM.33.33"
+      ]
+    },
+    {
+      "id": "NUM.33.34",
+      "number": 34,
+      "text": "Wyruszyli z Jotbaty i rozbili obóz w Abronie.",
+      "sourceRefs": [
+        "orig.NUM.33.34"
+      ]
+    },
+    {
+      "id": "NUM.33.35",
+      "number": 35,
+      "text": "Wyruszyli z Abrony i rozbili obóz w Ecjon-Geber.",
+      "sourceRefs": [
+        "orig.NUM.33.35"
+      ]
+    },
+    {
+      "id": "NUM.33.36",
+      "number": 36,
+      "text": "Wyruszyli z Ecjon-Geber i rozbili obóz na pustyni Cin, to jest w Kadesz.",
+      "sourceRefs": [
+        "orig.NUM.33.36"
+      ]
+    },
+    {
+      "id": "NUM.33.37",
+      "number": 37,
+      "text": "Wyruszyli z Kadesz i rozbili obóz na górze Hor, na krańcu ziemi Edomu.",
+      "sourceRefs": [
+        "orig.NUM.33.37"
+      ]
+    },
+    {
+      "id": "NUM.33.38",
+      "number": 38,
+      "text": "Aaron kapłan wstąpił na górę Hor na polecenie PANA i umarł tam w czterdziestym roku od wyjścia synów Izraela z ziemi Egiptu, w piątym miesiącu, pierwszego dnia miesiąca.",
+      "sourceRefs": [
+        "orig.NUM.33.38"
+      ]
+    },
+    {
+      "id": "NUM.33.39",
+      "number": 39,
+      "text": "Aaron miał sto dwadzieścia trzy lata, gdy umarł na górze Hor.",
+      "sourceRefs": [
+        "orig.NUM.33.39"
+      ]
+    },
+    {
+      "id": "NUM.33.40",
+      "number": 40,
+      "text": "Kananejczyk, król Aradu, który mieszkał w Negebie w ziemi Kanaan, usłyszał o przyjściu synów Izraela.",
+      "sourceRefs": [
+        "orig.NUM.33.40"
+      ]
+    },
+    {
+      "id": "NUM.33.41",
+      "number": 41,
+      "text": "Wyruszyli z góry Hor i rozbili obóz w Calmonie.",
+      "sourceRefs": [
+        "orig.NUM.33.41"
+      ]
+    },
+    {
+      "id": "NUM.33.42",
+      "number": 42,
+      "text": "Wyruszyli z Calmony i rozbili obóz w Punon.",
+      "sourceRefs": [
+        "orig.NUM.33.42"
+      ]
+    },
+    {
+      "id": "NUM.33.43",
+      "number": 43,
+      "text": "Wyruszyli z Punon i rozbili obóz w Obot.",
+      "sourceRefs": [
+        "orig.NUM.33.43"
+      ]
+    },
+    {
+      "id": "NUM.33.44",
+      "number": 44,
+      "text": "Wyruszyli z Obot i rozbili obóz w Ijje-Haabarim, na granicy Moabu.",
+      "sourceRefs": [
+        "orig.NUM.33.44"
+      ]
+    },
+    {
+      "id": "NUM.33.45",
+      "number": 45,
+      "text": "Wyruszyli z Ijjim i rozbili obóz w Dibon-Gad.",
+      "sourceRefs": [
+        "orig.NUM.33.45"
+      ]
+    },
+    {
+      "id": "NUM.33.46",
+      "number": 46,
+      "text": "Wyruszyli z Dibon-Gad i rozbili obóz w Almon-Diblataim.",
+      "sourceRefs": [
+        "orig.NUM.33.46"
+      ]
+    },
+    {
+      "id": "NUM.33.47",
+      "number": 47,
+      "text": "Wyruszyli z Almon-Diblataim i rozbili obóz w górach Abarim przed Nebo.",
+      "sourceRefs": [
+        "orig.NUM.33.47"
+      ]
+    },
+    {
+      "id": "NUM.33.48",
+      "number": 48,
+      "text": "Wyruszyli z gór Abarim i rozbili obóz na równinach Moabu nad Jordanem naprzeciw Jerycha.",
+      "sourceRefs": [
+        "orig.NUM.33.48"
+      ]
+    },
+    {
+      "id": "NUM.33.49",
+      "number": 49,
+      "text": "Rozbili obóz nad Jordanem od Bet-Hajeszimot aż do Abel-Haszittim na równinach Moabu.",
+      "sourceRefs": [
+        "orig.NUM.33.49"
+      ]
+    },
+    {
+      "id": "NUM.33.50",
+      "number": 50,
+      "text": "PAN rzekł do Mojżesza na równinach Moabu nad Jordanem naprzeciw Jerycha, mówiąc:",
+      "sourceRefs": [
+        "orig.NUM.33.50"
+      ]
+    },
+    {
+      "id": "NUM.33.51",
+      "number": 51,
+      "text": "„Mów do synów Izraela i powiedz im: Gdy przejdziecie Jordan do ziemi Kanaan,",
+      "sourceRefs": [
+        "orig.NUM.33.51"
+      ]
+    },
+    {
+      "id": "NUM.33.52",
+      "number": 52,
+      "text": "wypędzicie wszystkich mieszkańców ziemi sprzed siebie, zniszczycie wszystkie ich kamienie rzeźbione i zniszczycie wszystkie ich odlewane posągi, i spustoszycie wszystkie ich wyżyny.",
+      "sourceRefs": [
+        "orig.NUM.33.52"
+      ]
+    },
+    {
+      "id": "NUM.33.53",
+      "number": 53,
+      "text": "Obejmiecie ziemię i będziecie w niej mieszkać, bo wam dałem ziemię, abyście ją odziedziczyli.",
+      "sourceRefs": [
+        "orig.NUM.33.53"
+      ]
+    },
+    {
+      "id": "NUM.33.54",
+      "number": 54,
+      "text": "Rozdzielicie ziemię losem według waszych rodzin: liczniejszemu pomnożycie jego dziedzictwo, a mniej licznemu pomniejszycie jego dziedzictwo; gdzie los padnie dla kogoś, tam będzie jego; według plemion waszych ojców odziedziczycie.",
+      "sourceRefs": [
+        "orig.NUM.33.54"
+      ]
+    },
+    {
+      "id": "NUM.33.55",
+      "number": 55,
+      "text": "Jeśli jednak nie wypędzicie mieszkańców ziemi sprzed siebie, ci, których z nich pozostawicie, będą cierniami w waszych oczach i kolcami w waszych bokach i będą was uciskać w ziemi, w której mieszkacie.",
+      "sourceRefs": [
+        "orig.NUM.33.55"
+      ]
+    },
+    {
+      "id": "NUM.33.56",
+      "number": 56,
+      "text": "I stanie się: jak zamierzyłem uczynić im, uczynię wam”.",
+      "sourceRefs": [
+        "orig.NUM.33.56"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.NUM.33.1",
+      "verseNumber": 1,
+      "text": "אֵלֶּה מַסְעֵי בְנֵֽי־יִשְׂרָאֵל אֲשֶׁר יָצְאוּ מֵאֶרֶץ מִצְרַיִם לְצִבְאֹתָם בְּיַד־מֹשֶׁה וְאַהֲרֹֽן ׃ Lematy: אֵלֶּה (428); מַסְעֵי (4550); בְנֵֽי (1121); יִשְׂרָאֵל (3478); אֲשֶׁר (834); יָצְאוּ (3318); מֵאֶרֶץ (776); מִצְרַיִם (4714); לְצִבְאֹתָם (6635); בְּיַד (3027); מֹשֶׁה (4872); וְאַהֲרֹֽן (175)."
+    },
+    {
+      "id": "orig.NUM.33.2",
+      "verseNumber": 2,
+      "text": "וַיִּכְתֹּב מֹשֶׁה אֶת־מוֹצָאֵיהֶם לְמַסְעֵיהֶם עַל־פִּי יְהוָה וְאֵלֶּה מַסְעֵיהֶם לְמוֹצָאֵיהֶֽם ׃ Lematy: וַיִּכְתֹּב (3789); מֹשֶׁה (4872); אֶת (853); מוֹצָאֵיהֶם (4161); לְמַסְעֵיהֶם (4550); עַל (5921); פִּי (6310); יְהוָה (3068); וְאֵלֶּה (428); מַסְעֵיהֶם (4550); לְמוֹצָאֵיהֶֽם (4161)."
+    },
+    {
+      "id": "orig.NUM.33.3",
+      "verseNumber": 3,
+      "text": "וַיִּסְעוּ מֵֽרַעְמְסֵס בַּחֹדֶשׁ הָֽרִאשׁוֹן בַּחֲמִשָּׁה עָשָׂר יוֹם לַחֹדֶשׁ הָרִאשׁוֹן מִֽמָּחֳרַת הַפֶּסַח יָצְאוּ בְנֵֽי־יִשְׂרָאֵל בְּיָד רָמָה לְעֵינֵי כָּל־מִצְרָֽיִם ׃ Lematy: וַיִּסְעוּ (5265); מֵֽרַעְמְסֵס (7486); בַּחֹדֶשׁ (2320); הָֽרִאשׁוֹן (7223); בַּחֲמִשָּׁה (2568); עָשָׂר (6240); יוֹם (3117); לַחֹדֶשׁ (2320); הָרִאשׁוֹן (7223); מִֽמָּחֳרַת (4283); הַפֶּסַח (6453); יָצְאוּ (3318); בְנֵֽי (1121); יִשְׂרָאֵל (3478); בְּיָד (3027); רָמָה (7311); לְעֵינֵי (5869); כָּל (3605); מִצְרָֽיִם (4713)."
+    },
+    {
+      "id": "orig.NUM.33.4",
+      "verseNumber": 4,
+      "text": "וּמִצְרַיִם מְקַבְּרִים אֵת אֲשֶׁר הִכָּה יְהוָה בָּהֶם כָּל־בְּכוֹר וּבֵאלֹהֵיהֶם עָשָׂה יְהוָה שְׁפָטִֽים ׃ Lematy: וּמִצְרַיִם (4713); מְקַבְּרִים (6912); אֵת (853); אֲשֶׁר (834); הִכָּה (5221); יְהוָה (3068); בָּהֶם (—); כָּל (3605); בְּכוֹר (1060); וּבֵאלֹהֵיהֶם (430); עָשָׂה (6213); יְהוָה (3068); שְׁפָטִֽים (8201)."
+    },
+    {
+      "id": "orig.NUM.33.5",
+      "verseNumber": 5,
+      "text": "וַיִּסְעוּ בְנֵֽי־יִשְׂרָאֵל מֵרַעְמְסֵס וַֽיַּחֲנוּ בְּסֻכֹּֽת ׃ Lematy: וַיִּסְעוּ (5265); בְנֵֽי (1121); יִשְׂרָאֵל (3478); מֵרַעְמְסֵס (7486); וַֽיַּחֲנוּ (2583); בְּסֻכֹּֽת (5523)."
+    },
+    {
+      "id": "orig.NUM.33.6",
+      "verseNumber": 6,
+      "text": "וַיִּסְעוּ מִסֻּכֹּת וַיַּחֲנוּ בְאֵתָם אֲשֶׁר בִּקְצֵה הַמִּדְבָּֽר ׃ Lematy: וַיִּסְעוּ (5265); מִסֻּכֹּת (5523); וַיַּחֲנוּ (2583); בְאֵתָם (864); אֲשֶׁר (834); בִּקְצֵה (7097); הַמִּדְבָּֽר (4057)."
+    },
+    {
+      "id": "orig.NUM.33.7",
+      "verseNumber": 7,
+      "text": "וַיִּסְעוּ מֵֽאֵתָם וַיָּשָׁב עַל־פִּי הַחִירֹת אֲשֶׁר עַל־פְּנֵי בַּעַל צְפוֹן וַֽיַּחֲנוּ לִפְנֵי מִגְדֹּֽל ׃ Lematy: וַיִּסְעוּ (5265); מֵֽאֵתָם (864); וַיָּשָׁב (7725); עַל (5921); פִּי (6367); הַחִירֹת (6367); אֲשֶׁר (834); עַל (5921); פְּנֵי (6440); בַּעַל (1189); צְפוֹן (1189); וַֽיַּחֲנוּ (2583); לִפְנֵי (6440); מִגְדֹּֽל (4024)."
+    },
+    {
+      "id": "orig.NUM.33.8",
+      "verseNumber": 8,
+      "text": "וַיִּסְעוּ מִפְּנֵי הַֽחִירֹת וַיַּֽעַבְרוּ בְתוֹךְ־הַיָּם הַמִּדְבָּרָה וַיֵּלְכוּ דֶּרֶךְ שְׁלֹשֶׁת יָמִים בְּמִדְבַּר אֵתָם וַֽיַּחֲנוּ בְּמָרָֽה ׃ Lematy: וַיִּסְעוּ (5265); מִפְּנֵי (6440); הַֽחִירֹת (6367); וַיַּֽעַבְרוּ (5674); בְתוֹךְ (8432); הַיָּם (3220); הַמִּדְבָּרָה (4057); וַיֵּלְכוּ (3212); דֶּרֶךְ (1870); שְׁלֹשֶׁת (7969); יָמִים (3117); בְּמִדְבַּר (4057); אֵתָם (864); וַֽיַּחֲנוּ (2583); בְּמָרָֽה (4785)."
+    },
+    {
+      "id": "orig.NUM.33.9",
+      "verseNumber": 9,
+      "text": "וַיִּסְעוּ מִמָּרָה וַיָּבֹאוּ אֵילִמָה וּבְאֵילִם שְׁתֵּים עֶשְׂרֵה עֵינֹת מַיִם וְשִׁבְעִים תְּמָרִים וַיַּחֲנוּ־שָֽׁם ׃ Lematy: וַיִּסְעוּ (5265); מִמָּרָה (4785); וַיָּבֹאוּ (935); אֵילִמָה (362); וּבְאֵילִם (362); שְׁתֵּים (8147); עֶשְׂרֵה (6240); עֵינֹת (5869); מַיִם (4325); וְשִׁבְעִים (7657); תְּמָרִים (8558); וַיַּחֲנוּ (2583); שָֽׁם (8033)."
+    },
+    {
+      "id": "orig.NUM.33.10",
+      "verseNumber": 10,
+      "text": "וַיִּסְעוּ מֵאֵילִם וַֽיַּחֲנוּ עַל־יַם־סֽוּף ׃ Lematy: וַיִּסְעוּ (5265); מֵאֵילִם (362); וַֽיַּחֲנוּ (2583); עַל (5921); יַם (3220); סֽוּף (5488)."
+    },
+    {
+      "id": "orig.NUM.33.11",
+      "verseNumber": 11,
+      "text": "וַיִּסְעוּ מִיַּם־סוּף וַֽיַּחֲנוּ בְּמִדְבַּר־סִֽין ׃ Lematy: וַיִּסְעוּ (5265); מִיַּם (3220); סוּף (5488); וַֽיַּחֲנוּ (2583); בְּמִדְבַּר (4057); סִֽין (5512)."
+    },
+    {
+      "id": "orig.NUM.33.12",
+      "verseNumber": 12,
+      "text": "וַיִּסְעוּ מִמִּדְבַּר־סִין וַֽיַּחֲנוּ בְּדָפְקָֽה ׃ Lematy: וַיִּסְעוּ (5265); מִמִּדְבַּר (4057); סִין (5512); וַֽיַּחֲנוּ (2583); בְּדָפְקָֽה (1850)."
+    },
+    {
+      "id": "orig.NUM.33.13",
+      "verseNumber": 13,
+      "text": "וַיִּסְעוּ מִדָּפְקָה וַֽיַּחֲנוּ בְּאָלֽוּשׁ ׃ Lematy: וַיִּסְעוּ (5265); מִדָּפְקָה (1850); וַֽיַּחֲנוּ (2583); בְּאָלֽוּשׁ (442)."
+    },
+    {
+      "id": "orig.NUM.33.14",
+      "verseNumber": 14,
+      "text": "וַיִּסְעוּ מֵאָלוּשׁ וַֽיַּחֲנוּ בִּרְפִידִם וְלֹא־הָיָה שָׁם מַיִם לָעָם לִשְׁתּֽוֹת ׃ Lematy: וַיִּסְעוּ (5265); מֵאָלוּשׁ (442); וַֽיַּחֲנוּ (2583); בִּרְפִידִם (7508); וְלֹא (3808); הָיָה (1961); שָׁם (8033); מַיִם (4325); לָעָם (5971); לִשְׁתּֽוֹת (8354)."
+    },
+    {
+      "id": "orig.NUM.33.15",
+      "verseNumber": 15,
+      "text": "וַיִּסְעוּ מֵרְפִידִם וַֽיַּחֲנוּ בְּמִדְבַּר סִינָֽי ׃ Lematy: וַיִּסְעוּ (5265); מֵרְפִידִם (7508); וַֽיַּחֲנוּ (2583); בְּמִדְבַּר (4057); סִינָֽי (5514)."
+    },
+    {
+      "id": "orig.NUM.33.16",
+      "verseNumber": 16,
+      "text": "וַיִּסְעוּ מִמִּדְבַּר סִינָי וַֽיַּחֲנוּ בְּקִבְרֹת הַֽתַּאֲוָֽה ׃ Lematy: וַיִּסְעוּ (5265); מִמִּדְבַּר (4057); סִינָי (5514); וַֽיַּחֲנוּ (2583); בְּקִבְרֹת (6914); הַֽתַּאֲוָֽה (6914)."
+    },
+    {
+      "id": "orig.NUM.33.17",
+      "verseNumber": 17,
+      "text": "וַיִּסְעוּ מִקִּבְרֹת הַֽתַּאֲוָה וַֽיַּחֲנוּ בַּחֲצֵרֹֽת ׃ Lematy: וַיִּסְעוּ (5265); מִקִּבְרֹת (6914); הַֽתַּאֲוָה (6914); וַֽיַּחֲנוּ (2583); בַּחֲצֵרֹֽת (2698)."
+    },
+    {
+      "id": "orig.NUM.33.18",
+      "verseNumber": 18,
+      "text": "וַיִּסְעוּ מֵחֲצֵרֹת וַֽיַּחֲנוּ בְּרִתְמָֽה ׃ Lematy: וַיִּסְעוּ (5265); מֵחֲצֵרֹת (2698); וַֽיַּחֲנוּ (2583); בְּרִתְמָֽה (7575)."
+    },
+    {
+      "id": "orig.NUM.33.19",
+      "verseNumber": 19,
+      "text": "וַיִּסְעוּ מֵרִתְמָה וַֽיַּחֲנוּ בְּרִמֹּן פָּֽרֶץ ׃ Lematy: וַיִּסְעוּ (5265); מֵרִתְמָה (7575); וַֽיַּחֲנוּ (2583); בְּרִמֹּן (7428); פָּֽרֶץ (7428)."
+    },
+    {
+      "id": "orig.NUM.33.20",
+      "verseNumber": 20,
+      "text": "וַיִּסְעוּ מֵרִמֹּן פָּרֶץ וַֽיַּחֲנוּ בְּלִבְנָֽה ׃ Lematy: וַיִּסְעוּ (5265); מֵרִמֹּן (7428); פָּרֶץ (7428); וַֽיַּחֲנוּ (2583); בְּלִבְנָֽה (3841)."
+    },
+    {
+      "id": "orig.NUM.33.21",
+      "verseNumber": 21,
+      "text": "וַיִּסְעוּ מִלִּבְנָה וַֽיַּחֲנוּ בְּרִסָּֽה ׃ Lematy: וַיִּסְעוּ (5265); מִלִּבְנָה (3841); וַֽיַּחֲנוּ (2583); בְּרִסָּֽה (7446)."
+    },
+    {
+      "id": "orig.NUM.33.22",
+      "verseNumber": 22,
+      "text": "וַיִּסְעוּ מֵרִסָּה וַֽיַּחֲנוּ בִּקְהֵלָֽתָה ׃ Lematy: וַיִּסְעוּ (5265); מֵרִסָּה (7446); וַֽיַּחֲנוּ (2583); בִּקְהֵלָֽתָה (6954)."
+    },
+    {
+      "id": "orig.NUM.33.23",
+      "verseNumber": 23,
+      "text": "וַיִּסְעוּ מִקְּהֵלָתָה וַֽיַּחֲנוּ בְּהַר־שָֽׁפֶר ׃ Lematy: וַיִּסְעוּ (5265); מִקְּהֵלָתָה (6954); וַֽיַּחֲנוּ (2583); בְּהַר (2022); שָֽׁפֶר (8234)."
+    },
+    {
+      "id": "orig.NUM.33.24",
+      "verseNumber": 24,
+      "text": "וַיִּסְעוּ מֵֽהַר־שָׁפֶר וַֽיַּחֲנוּ בַּחֲרָדָֽה ׃ Lematy: וַיִּסְעוּ (5265); מֵֽהַר (2022); שָׁפֶר (8234); וַֽיַּחֲנוּ (2583); בַּחֲרָדָֽה (2732)."
+    },
+    {
+      "id": "orig.NUM.33.25",
+      "verseNumber": 25,
+      "text": "וַיִּסְעוּ מֵחֲרָדָה וַֽיַּחֲנוּ בְּמַקְהֵלֹֽת ׃ Lematy: וַיִּסְעוּ (5265); מֵחֲרָדָה (2732); וַֽיַּחֲנוּ (2583); בְּמַקְהֵלֹֽת (4722)."
+    },
+    {
+      "id": "orig.NUM.33.26",
+      "verseNumber": 26,
+      "text": "וַיִּסְעוּ מִמַּקְהֵלֹת וַֽיַּחֲנוּ בְּתָֽחַת ׃ Lematy: וַיִּסְעוּ (5265); מִמַּקְהֵלֹת (4722); וַֽיַּחֲנוּ (2583); בְּתָֽחַת (8480)."
+    },
+    {
+      "id": "orig.NUM.33.27",
+      "verseNumber": 27,
+      "text": "וַיִּסְעוּ מִתָּחַת וַֽיַּחֲנוּ בְּתָֽרַח ׃ Lematy: וַיִּסְעוּ (5265); מִתָּחַת (8480); וַֽיַּחֲנוּ (2583); בְּתָֽרַח (8646)."
+    },
+    {
+      "id": "orig.NUM.33.28",
+      "verseNumber": 28,
+      "text": "וַיִּסְעוּ מִתָּרַח וַֽיַּחֲנוּ בְּמִתְקָֽה ׃ Lematy: וַיִּסְעוּ (5265); מִתָּרַח (8646); וַֽיַּחֲנוּ (2583); בְּמִתְקָֽה (4989)."
+    },
+    {
+      "id": "orig.NUM.33.29",
+      "verseNumber": 29,
+      "text": "וַיִּסְעוּ מִמִּתְקָה וַֽיַּחֲנוּ בְּחַשְׁמֹנָֽה ׃ Lematy: וַיִּסְעוּ (5265); מִמִּתְקָה (4989); וַֽיַּחֲנוּ (2583); בְּחַשְׁמֹנָֽה (2832)."
+    },
+    {
+      "id": "orig.NUM.33.30",
+      "verseNumber": 30,
+      "text": "וַיִּסְעוּ מֵֽחַשְׁמֹנָה וַֽיַּחֲנוּ בְּמֹסֵרֽוֹת ׃ Lematy: וַיִּסְעוּ (5265); מֵֽחַשְׁמֹנָה (2832); וַֽיַּחֲנוּ (2583); בְּמֹסֵרֽוֹת (4149)."
+    },
+    {
+      "id": "orig.NUM.33.31",
+      "verseNumber": 31,
+      "text": "וַיִּסְעוּ מִמֹּסֵרוֹת וַֽיַּחֲנוּ בִּבְנֵי יַעֲקָֽן ׃ Lematy: וַיִּסְעוּ (5265); מִמֹּסֵרוֹת (4149); וַֽיַּחֲנוּ (2583); בִּבְנֵי (1142); יַעֲקָֽן (1142)."
+    },
+    {
+      "id": "orig.NUM.33.32",
+      "verseNumber": 32,
+      "text": "וַיִּסְעוּ מִבְּנֵי יַעֲקָן וַֽיַּחֲנוּ בְּחֹר הַגִּדְגָּֽד ׃ Lematy: וַיִּסְעוּ (5265); מִבְּנֵי (1142); יַעֲקָן (1142); וַֽיַּחֲנוּ (2583); בְּחֹר (2735); הַגִּדְגָּֽד (2735)."
+    },
+    {
+      "id": "orig.NUM.33.33",
+      "verseNumber": 33,
+      "text": "וַיִּסְעוּ מֵחֹר הַגִּדְגָּד וַֽיַּחֲנוּ בְּיָטְבָֽתָה ׃ Lematy: וַיִּסְעוּ (5265); מֵחֹר (2735); הַגִּדְגָּד (2735); וַֽיַּחֲנוּ (2583); בְּיָטְבָֽתָה (3193)."
+    },
+    {
+      "id": "orig.NUM.33.34",
+      "verseNumber": 34,
+      "text": "וַיִּסְעוּ מִיָּטְבָתָה וַֽיַּחֲנוּ בְּעַבְרֹנָֽה ׃ Lematy: וַיִּסְעוּ (5265); מִיָּטְבָתָה (3193); וַֽיַּחֲנוּ (2583); בְּעַבְרֹנָֽה (5684)."
+    },
+    {
+      "id": "orig.NUM.33.35",
+      "verseNumber": 35,
+      "text": "וַיִּסְעוּ מֵֽעַבְרֹנָה וַֽיַּחֲנוּ בְּעֶצְיוֹן גָּֽבֶר ׃ Lematy: וַיִּסְעוּ (5265); מֵֽעַבְרֹנָה (5684); וַֽיַּחֲנוּ (2583); בְּעֶצְיוֹן (6100); גָּֽבֶר (6100)."
+    },
+    {
+      "id": "orig.NUM.33.36",
+      "verseNumber": 36,
+      "text": "וַיִּסְעוּ מֵעֶצְיוֹן גָּבֶר וַיַּחֲנוּ בְמִדְבַּר־צִן הִוא קָדֵֽשׁ ׃ Lematy: וַיִּסְעוּ (5265); מֵעֶצְיוֹן (6100); גָּבֶר (6100); וַיַּחֲנוּ (2583); בְמִדְבַּר (4057); צִן (6790); הִוא (1931); קָדֵֽשׁ (6946)."
+    },
+    {
+      "id": "orig.NUM.33.37",
+      "verseNumber": 37,
+      "text": "וַיִּסְעוּ מִקָּדֵשׁ וַֽיַּחֲנוּ בְּהֹר הָהָר בִּקְצֵה אֶרֶץ אֱדֽוֹם ׃ Lematy: וַיִּסְעוּ (5265); מִקָּדֵשׁ (6946); וַֽיַּחֲנוּ (2583); בְּהֹר (2023); הָהָר (2022); בִּקְצֵה (7097); אֶרֶץ (776); אֱדֽוֹם (123)."
+    },
+    {
+      "id": "orig.NUM.33.38",
+      "verseNumber": 38,
+      "text": "וַיַּעַל אַהֲרֹן הַכֹּהֵן אֶל־הֹר הָהָר עַל־פִּי יְהוָה וַיָּמָת שָׁם בִּשְׁנַת הָֽאַרְבָּעִים לְצֵאת בְּנֵֽי־יִשְׂרָאֵל מֵאֶרֶץ מִצְרַיִם בַּחֹדֶשׁ הַחֲמִישִׁי בְּאֶחָד לַחֹֽדֶשׁ ׃ Lematy: וַיַּעַל (5927); אַהֲרֹן (175); הַכֹּהֵן (3548); אֶל (413); הֹר (2023); הָהָר (2022); עַל (5921); פִּי (6310); יְהוָה (3068); וַיָּמָת (4191); שָׁם (8033); בִּשְׁנַת (8141); הָֽאַרְבָּעִים (705); לְצֵאת (3318); בְּנֵֽי (1121); יִשְׂרָאֵל (3478); מֵאֶרֶץ (776); מִצְרַיִם (4714); בַּחֹדֶשׁ (2320); הַחֲמִישִׁי (2549); בְּאֶחָד (259); לַחֹֽדֶשׁ (2320)."
+    },
+    {
+      "id": "orig.NUM.33.39",
+      "verseNumber": 39,
+      "text": "וְאַהֲרֹן בֶּן־שָׁלֹשׁ וְעֶשְׂרִים וּמְאַת שָׁנָה בְּמֹתוֹ בְּהֹר הָהָֽר ׃ Lematy: וְאַהֲרֹן (175); בֶּן (1121); שָׁלֹשׁ (7969); וְעֶשְׂרִים (6242); וּמְאַת (3967); שָׁנָה (8141); בְּמֹתוֹ (4194); בְּהֹר (2023); הָהָֽר (2022)."
+    },
+    {
+      "id": "orig.NUM.33.40",
+      "verseNumber": 40,
+      "text": "וַיִּשְׁמַע הַֽכְּנַעֲנִי מֶלֶךְ עֲרָד וְהֽוּא־יֹשֵׁב בַּנֶּגֶב בְּאֶרֶץ כְּנָעַן בְּבֹא בְּנֵי יִשְׂרָאֵֽל ׃ Lematy: וַיִּשְׁמַע (8085); הַֽכְּנַעֲנִי (3669); מֶלֶךְ (4428); עֲרָד (6166); וְהֽוּא (1931); יֹשֵׁב (3427); בַּנֶּגֶב (5045); בְּאֶרֶץ (776); כְּנָעַן (3667); בְּבֹא (935); בְּנֵי (1121); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.NUM.33.41",
+      "verseNumber": 41,
+      "text": "וַיִּסְעוּ מֵהֹר הָהָר וַֽיַּחֲנוּ בְּצַלְמֹנָֽה ׃ Lematy: וַיִּסְעוּ (5265); מֵהֹר (2023); הָהָר (2022); וַֽיַּחֲנוּ (2583); בְּצַלְמֹנָֽה (6758)."
+    },
+    {
+      "id": "orig.NUM.33.42",
+      "verseNumber": 42,
+      "text": "וַיִּסְעוּ מִצַּלְמֹנָה וַֽיַּחֲנוּ בְּפוּנֹֽן ׃ Lematy: וַיִּסְעוּ (5265); מִצַּלְמֹנָה (6758); וַֽיַּחֲנוּ (2583); בְּפוּנֹֽן (6325)."
+    },
+    {
+      "id": "orig.NUM.33.43",
+      "verseNumber": 43,
+      "text": "וַיִּסְעוּ מִפּוּנֹן וַֽיַּחֲנוּ בְּאֹבֹֽת ׃ Lematy: וַיִּסְעוּ (5265); מִפּוּנֹן (6325); וַֽיַּחֲנוּ (2583); בְּאֹבֹֽת (88)."
+    },
+    {
+      "id": "orig.NUM.33.44",
+      "verseNumber": 44,
+      "text": "וַיִּסְעוּ מֵאֹבֹת וַֽיַּחֲנוּ בְּעִיֵּי הָעֲבָרִים בִּגְבוּל מוֹאָֽב ׃ Lematy: וַיִּסְעוּ (5265); מֵאֹבֹת (88); וַֽיַּחֲנוּ (2583); בְּעִיֵּי (5863); הָעֲבָרִים (5863); בִּגְבוּל (1366); מוֹאָֽב (4124)."
+    },
+    {
+      "id": "orig.NUM.33.45",
+      "verseNumber": 45,
+      "text": "וַיִּסְעוּ מֵעִיִּים וַֽיַּחֲנוּ בְּדִיבֹן גָּֽד ׃ Lematy: וַיִּסְעוּ (5265); מֵעִיִּים (5864); וַֽיַּחֲנוּ (2583); בְּדִיבֹן (1769); גָּֽד (1410)."
+    },
+    {
+      "id": "orig.NUM.33.46",
+      "verseNumber": 46,
+      "text": "וַיִּסְעוּ מִדִּיבֹן גָּד וַֽיַּחֲנוּ בְּעַלְמֹן דִּבְלָתָֽיְמָה ׃ Lematy: וַיִּסְעוּ (5265); מִדִּיבֹן (1769); גָּד (1410); וַֽיַּחֲנוּ (2583); בְּעַלְמֹן (5963); דִּבְלָתָֽיְמָה (5963)."
+    },
+    {
+      "id": "orig.NUM.33.47",
+      "verseNumber": 47,
+      "text": "וַיִּסְעוּ מֵעַלְמֹן דִּבְלָתָיְמָה וַֽיַּחֲנוּ בְּהָרֵי הָעֲבָרִים לִפְנֵי נְבֽוֹ ׃ Lematy: וַיִּסְעוּ (5265); מֵעַלְמֹן (5963); דִּבְלָתָיְמָה (5963); וַֽיַּחֲנוּ (2583); בְּהָרֵי (2022); הָעֲבָרִים (5682); לִפְנֵי (6440); נְבֽוֹ (5015)."
+    },
+    {
+      "id": "orig.NUM.33.48",
+      "verseNumber": 48,
+      "text": "וַיִּסְעוּ מֵהָרֵי הָעֲבָרִים וַֽיַּחֲנוּ בְּעַֽרְבֹת מוֹאָב עַל יַרְדֵּן יְרֵחֽוֹ ׃ Lematy: וַיִּסְעוּ (5265); מֵהָרֵי (2022); הָעֲבָרִים (5682); וַֽיַּחֲנוּ (2583); בְּעַֽרְבֹת (6160); מוֹאָב (4124); עַל (5921); יַרְדֵּן (3383); יְרֵחֽוֹ (3405)."
+    },
+    {
+      "id": "orig.NUM.33.49",
+      "verseNumber": 49,
+      "text": "וַיַּחֲנוּ עַל־הַיַּרְדֵּן מִבֵּית הַיְשִׁמֹת עַד אָבֵל הַשִּׁטִּים בְּעַֽרְבֹת מוֹאָֽב ׃ Lematy: וַיַּחֲנוּ (2583); עַל (5921); הַיַּרְדֵּן (3383); מִבֵּית (1020); הַיְשִׁמֹת (1020); עַד (5704); אָבֵל (63); הַשִּׁטִּים (63); בְּעַֽרְבֹת (6160); מוֹאָֽב (4124)."
+    },
+    {
+      "id": "orig.NUM.33.50",
+      "verseNumber": 50,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה בְּעַֽרְבֹת מוֹאָב עַל־יַרְדֵּן יְרֵחוֹ לֵאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); בְּעַֽרְבֹת (6160); מוֹאָב (4124); עַל (5921); יַרְדֵּן (3383); יְרֵחוֹ (3405); לֵאמֹֽר (559)."
+    },
+    {
+      "id": "orig.NUM.33.51",
+      "verseNumber": 51,
+      "text": "דַּבֵּר אֶל־בְּנֵי יִשְׂרָאֵל וְאָמַרְתָּ אֲלֵהֶם כִּי אַתֶּם עֹבְרִים אֶת־הַיַּרְדֵּן אֶל־אֶרֶץ כְּנָֽעַן ׃ Lematy: דַּבֵּר (1696); אֶל (413); בְּנֵי (1121); יִשְׂרָאֵל (3478); וְאָמַרְתָּ (559); אֲלֵהֶם (413); כִּי (3588); אַתֶּם (859); עֹבְרִים (5674); אֶת (853); הַיַּרְדֵּן (3383); אֶל (413); אֶרֶץ (776); כְּנָֽעַן (3667)."
+    },
+    {
+      "id": "orig.NUM.33.52",
+      "verseNumber": 52,
+      "text": "וְהוֹרַשְׁתֶּם אֶת־כָּל־יֹשְׁבֵי הָאָרֶץ מִפְּנֵיכֶם וְאִבַּדְתֶּם אֵת כָּל־מַשְׂכִּיֹּתָם וְאֵת כָּל־צַלְמֵי מַסֵּֽכֹתָם תְּאַבֵּדוּ וְאֵת כָּל־בָּמֹתָם תַּשְׁמִֽידוּ ׃ Lematy: וְהוֹרַשְׁתֶּם (3423); אֶת (853); כָּל (3605); יֹשְׁבֵי (3427); הָאָרֶץ (776); מִפְּנֵיכֶם (6440); וְאִבַּדְתֶּם (6); אֵת (853); כָּל (3605); מַשְׂכִּיֹּתָם (4906); וְאֵת (853); כָּל (3605); צַלְמֵי (6754); מַסֵּֽכֹתָם (4541); תְּאַבֵּדוּ (6); וְאֵת (853); כָּל (3605); בָּמֹתָם (1116); תַּשְׁמִֽידוּ (8045)."
+    },
+    {
+      "id": "orig.NUM.33.53",
+      "verseNumber": 53,
+      "text": "וְהוֹרַשְׁתֶּם אֶת־הָאָרֶץ וִֽישַׁבְתֶּם־בָּהּ כִּי לָכֶם נָתַתִּי אֶת־הָאָרֶץ לָרֶשֶׁת אֹתָֽהּ ׃ Lematy: וְהוֹרַשְׁתֶּם (3423); אֶת (853); הָאָרֶץ (776); וִֽישַׁבְתֶּם (3427); בָּהּ (—); כִּי (3588); לָכֶם (—); נָתַתִּי (5414); אֶת (853); הָאָרֶץ (776); לָרֶשֶׁת (3423); אֹתָֽהּ (853)."
+    },
+    {
+      "id": "orig.NUM.33.54",
+      "verseNumber": 54,
+      "text": "וְהִתְנַחַלְתֶּם אֶת־הָאָרֶץ בְּגוֹרָל לְמִשְׁפְּחֹֽתֵיכֶם לָרַב תַּרְבּוּ אֶת־נַחֲלָתוֹ וְלַמְעַט תַּמְעִיט אֶת־נַחֲלָתוֹ אֶל אֲשֶׁר־יֵצֵא לוֹ שָׁמָּה הַגּוֹרָל לוֹ יִהְיֶה לְמַטּוֹת אֲבֹתֵיכֶם תִּתְנֶחָֽלוּ ׃ Lematy: וְהִתְנַחַלְתֶּם (5157); אֶת (853); הָאָרֶץ (776); בְּגוֹרָל (1486); לְמִשְׁפְּחֹֽתֵיכֶם (4940); לָרַב (7227); תַּרְבּוּ (7235); אֶת (853); נַחֲלָתוֹ (5159); וְלַמְעַט (4592); תַּמְעִיט (4591); אֶת (853); נַחֲלָתוֹ (5159); אֶל (413); אֲשֶׁר (834); יֵצֵא (3318); לוֹ (—); שָׁמָּה (8033); הַגּוֹרָל (1486); לוֹ (—); יִהְיֶה (1961); לְמַטּוֹת (4294); אֲבֹתֵיכֶם (1); תִּתְנֶחָֽלוּ (5157)."
+    },
+    {
+      "id": "orig.NUM.33.55",
+      "verseNumber": 55,
+      "text": "וְאִם־לֹא תוֹרִישׁוּ אֶת־יֹשְׁבֵי הָאָרֶץ מִפְּנֵיכֶם וְהָיָה אֲשֶׁר תּוֹתִירוּ מֵהֶם לְשִׂכִּים בְּעֵינֵיכֶם וְלִצְנִינִם בְּצִדֵּיכֶם וְצָרֲרוּ אֶתְכֶם עַל־הָאָרֶץ אֲשֶׁר אַתֶּם יֹשְׁבִים בָּֽהּ ׃ Lematy: וְאִם (518); לֹא (3808); תוֹרִישׁוּ (3423); אֶת (853); יֹשְׁבֵי (3427); הָאָרֶץ (776); מִפְּנֵיכֶם (6440); וְהָיָה (1961); אֲשֶׁר (834); תּוֹתִירוּ (3498); מֵהֶם (—); לְשִׂכִּים (7899); בְּעֵינֵיכֶם (5869); וְלִצְנִינִם (6796); בְּצִדֵּיכֶם (6654); וְצָרֲרוּ (6887); אֶתְכֶם (853); עַל (5921); הָאָרֶץ (776); אֲשֶׁר (834); אַתֶּם (859); יֹשְׁבִים (3427); בָּֽהּ (—)."
+    },
+    {
+      "id": "orig.NUM.33.56",
+      "verseNumber": 56,
+      "text": "וְהָיָה כַּאֲשֶׁר דִּמִּיתִי לַעֲשׂוֹת לָהֶם אֶֽעֱשֶׂה לָכֶֽם ׃ Lematy: וְהָיָה (1961); כַּאֲשֶׁר (834); דִּמִּיתִי (1819); לַעֲשׂוֹת (6213); לָהֶם (—); אֶֽעֱשֶׂה (6213); לָכֶֽם (—)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.NUM.33",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: spis etapów wędrówki spisany przez Mojżesza na polecenie PANA → wyjście z Ramzes nazajutrz po Passze, ręką podniesioną → stacje przez Sukkot, Etam, Mara, Elim, Morze Sitowia, pustynię Sin, Refidim i Synaj → długi łańcuch stacji aż do Kadesz na pustyni Cin → góra Hor i śmierć Aarona w czterdziestym roku → król Aradu słyszy o przyjściu Izraela → stacje do równin Moabu nad Jordanem naprzeciw Jerycha → polecenie: wypędzić mieszkańców, zniszczyć kamienie rzeźbione, posągi i wyżyny, rozdzielić ziemię losem → przestroga o cierniach w oczach i kolcach w bokach.\n- אֵלֶּה מַסְעֵי בְנֵי־יִשְׂרָאֵל (werset pierwszy) oddano „Oto etapy wędrówki synów Izraela” — karta decyzji; לְצִבְאֹתָם בְּיַד־מֹשֶׁה וְאַהֲרֹן „według swoich zastępów pod ręką Mojżesza i Aarona”.\n- וַיִּכְתֹּב מֹשֶׁה אֶת־מוֹצָאֵיהֶם לְמַסְעֵיהֶם עַל־פִּי יְהוָה (werset drugi) oddano „Mojżesz spisał ich wyjścia według etapów wędrówki na polecenie PANA” — karta decyzji o עַל־פִּי.\n- בַּחֲמִשָּׁה עָשָׂר יוֹם לַחֹדֶשׁ הָרִאשׁוֹן מִמָּחֳרַת הַפֶּסַח (werset trzeci) oddano „piętnastego dnia pierwszego miesiąca; nazajutrz po Passze” — liczby słownie; בְּיָד רָמָה „ręką podniesioną”.\n- וּבֵאלֹהֵיהֶם עָשָׂה יְהוָה שְׁפָטִים (werset czwarty) oddano „a nad ich bogami PAN dokonał sądów” — אֱלֹהִים o bogach Egiptu małą literą.\n- וַיִּסְעוּ… וַיַּחֲנוּ powtarza się przez cały spis stacji i oddano konsekwentnie „Wyruszyli… i rozbili obóz”; nazwy stacji transliterowano konsekwentnie (Ramzes, Sukkot, Etam, Pi-Hachirot, Baal-Sefon, Migdol, Mara, Elim, Dafka, Alusz, Refidim, Kibrot-Hattaawa, Chacerot, Ritma, Rimmon-Perec, Libna, Rissa, Kehelata, Szefer, Charada, Makhelot, Tachat, Tarach, Mitka, Chaszmona, Moserot, Bene-Jaakan, Chor-Haggidgad, Jotbata, Abrona, Ecjon-Geber, Cin, Kadesz, Hor, Calmona, Punon, Obot, Ijje-Haabarim, Dibon-Gad, Almon-Diblataim, Abarim, Nebo, Bet-Hajeszimot, Abel-Haszittim) — karta decyzji o transliteracji.\n- וַיַּעַבְרוּ בְתוֹךְ־הַיָּם הַמִּדְבָּרָה (werset ósmy) oddano „i przeszli środkiem morza na pustynię”; דֶּרֶךְ שְׁלֹשֶׁת יָמִים „trzy dni drogi”.\n- שְׁתֵּים עֶשְׂרֵה עֵינֹת מַיִם וְשִׁבְעִים תְּמָרִים (werset dziewiąty) oddano „dwanaście źródeł wody i siedemdziesiąt palm”.\n- יַם־סוּף (wersety dziesiąty i jedenasty) oddano „Morze Sitowia” — karta decyzji.\n- וְלֹא־הָיָה שָׁם מַיִם לָעָם לִשְׁתּוֹת (werset czternasty) oddano „a nie było tam wody dla ludu do picia”.\n- בְּמִדְבַּר־צִן הִוא קָדֵשׁ (werset trzydziesty szósty) oddano „na pustyni Cin, to jest w Kadesz”.\n- עַל־פִּי יְהוָה (werset trzydziesty ósmy) oddano „na polecenie PANA”, jak w wersecie drugim; בִּשְׁנַת הָאַרְבָּעִים „w czterdziestym roku”, בַּחֹדֶשׁ הַחֲמִישִׁי בְּאֶחָד לַחֹדֶשׁ „w piątym miesiącu, pierwszego dnia miesiąca”.\n- בֶּן־שָׁלֹשׁ וְעֶשְׂרִים וּמְאַת שָׁנָה (werset trzydziesty dziewiąty) oddano „miał sto dwadzieścia trzy lata”.\n- בְּעַרְבֹת מוֹאָב עַל יַרְדֵּן יְרֵחוֹ (wersety czterdziesty ósmy i pięćdziesiąty) oddano „na równinach Moabu nad Jordanem naprzeciw Jerycha” — karta decyzji.\n- וְהוֹרַשְׁתֶּם אֶת־כָּל־יֹשְׁבֵי הָאָרֶץ מִפְּנֵיכֶם (werset pięćdziesiąty drugi) oddano „wypędzicie wszystkich mieszkańców ziemi sprzed siebie” — karta decyzji; כָּל־מַשְׂכִּיֹּתָם „wszystkie ich kamienie rzeźbione”, כָּל־צַלְמֵי מַסֵּכֹתָם „wszystkie ich odlewane posągi”, כָּל־בָּמֹתָם „wszystkie ich wyżyny”.\n- וְהוֹרַשְׁתֶּם אֶת־הָאָרֶץ וִישַׁבְתֶּם־בָּהּ (werset pięćdziesiąty trzeci) oddano „Obejmiecie ziemię i będziecie w niej mieszkać”.\n- וְהִתְנַחַלְתֶּם אֶת־הָאָרֶץ בְּגוֹרָל לְמִשְׁפְּחֹתֵיכֶם (werset pięćdziesiąty czwarty) oddano „Rozdzielicie ziemię losem według waszych rodzin”; לָרַב תַּרְבּוּ אֶת־נַחֲלָתוֹ וְלַמְעַט תַּמְעִיט אֶת־נַחֲלָתוֹ „liczniejszemu pomnożycie jego dziedzictwo, a mniej licznemu pomniejszycie jego dziedzictwo”.\n- לְשִׂכִּים בְּעֵינֵיכֶם וְלִצְנִינִם בְּצִדֵּיכֶם (werset pięćdziesiąty piąty) oddano „będą cierniami w waszych oczach i kolcami w waszych bokach”; וְצָרֲרוּ אֶתְכֶם „i będą was uciskać”.\n- כַּאֲשֶׁר דִּמִּיתִי לַעֲשׂוֹת לָהֶם אֶעֱשֶׂה לָכֶם (werset pięćdziesiąty szósty) oddano „jak zamierzyłem uczynić im, uczynię wam”.\n- אַשְׁרֵי nie występuje w tym rozdziale; חֶסֶד nie występuje.\n\n---\n\nKarty decyzji\n\n1. מַסְעֵי (wersety pierwszy i drugi). A) „etapy wędrówki” (rekomenduję) czy B) „postojów” czy C) „wyruszeń”? Status: YELLOW.\n2. עַל־פִּי יְהוָה (wersety drugi i trzydziesty ósmy). A) „na polecenie PANA” (rekomenduję) czy B) „według ust PANA” dosłownie czy C) „na rozkaz PANA”? Status: YELLOW.\n3. Transliteracja nazw stacji (wersety trzeci–czterdziesty dziewiąty). A) transliteracja konsekwentna przyjęta w Przekładzie, np. Sukkot, Kibrot-Hattaawa, Chor-Haggidgad, Abel-Haszittim (rekomenduję) czy B) formy tradycyjne polskie tam, gdzie istnieją? Status: YELLOW.\n4. יַם־סוּף (wersety dziesiąty i jedenasty). A) „Morze Sitowia” (rekomenduję) czy B) „Morze Czerwone” czy C) nazwa własna „Jam-Suf”? Status: YELLOW.\n5. בְּעַרְבֹת מוֹאָב עַל יַרְדֵּן יְרֵחוֹ (wersety czterdziesty ósmy i pięćdziesiąty). A) „na równinach Moabu nad Jordanem naprzeciw Jerycha” (rekomenduję) czy B) „na stepach Moabu przy Jordanie jerychońskim”? Status: YELLOW.\n6. וְהוֹרַשְׁתֶּם (wersety pięćdziesiąty drugi, pięćdziesiąty trzeci i pięćdziesiąty piąty). A) „wypędzicie / Obejmiecie” zależnie od dopełnienia (rekomenduję) czy B) jednolicie „wydziedziczycie”? Status: YELLOW.\n7. מַשְׂכִּיֹּתָם (werset pięćdziesiąty drugi). A) „kamienie rzeźbione” (rekomenduję) czy B) „wizerunki” czy C) „kamienie obrazowe”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapis ketiw/qere w tym rozdziale nie występuje.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy Num.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 56; wersety Przekładu: 56; wersety Oryginału: 56; wystąpienia חֶסֶד: 0; nazwy stacji, liczby i polecenie końcowe sprawdzone w drugim porównaniu ze źródłem.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.NUM.33",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział trzydziesty trzeci uczy pamięci drogi: Mojżesz spisał każdy etap na polecenie PANA, także stacje bez wody i miejsce śmierci Aarona. Bóg prowadzi krok po kroku, a przed wejściem w nowe miejsce każe usunąć to, co mogłoby stać się cierniem w oczach.\n\nPytania: Czy pamiętam etapy, którymi PAN mnie prowadził? Co powinienem usunąć, zanim wejdzie w moje życie jako cierń?\n\nGest na dziś: zapisz trzy etapy swojej drogi z Bogiem i podziękuj Mu za każdy z nich.\n\nModlitwa: PANIE, dziękuję, że prowadzisz mnie etap po etapie; daj mi serce posłuszne przed kolejnym przejściem. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
