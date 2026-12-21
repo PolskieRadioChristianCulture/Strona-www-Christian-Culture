@@ -1,0 +1,541 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "NUM",
+  "slug": "liczb",
+  "bookName": "Czwarta Księga Mojżeszowa",
+  "shortRef": "Lb 10",
+  "chapter": 10,
+  "chapterTitle": "Czwarta Księga Mojżeszowa — Rozdział 10",
+  "expectedVerseCount": 36,
+  "edition": "bcc-pl",
+  "revision": "0.12.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-NUM4-23"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/4-mojzeszowa/10/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Dwie srebrne trąby",
+      "startVerse": 1,
+      "endVerse": 10
+    },
+    {
+      "title": "Wyruszenie z Synaju",
+      "startVerse": 11,
+      "endVerse": 13
+    },
+    {
+      "title": "Porządek sztandarów",
+      "startVerse": 14,
+      "endVerse": 28
+    },
+    {
+      "title": "Zaproszenie Chobaba",
+      "startVerse": 29,
+      "endVerse": 32
+    },
+    {
+      "title": "Skrzynia i słowa Mojżesza",
+      "startVerse": 33,
+      "endVerse": 36
+    }
+  ],
+  "verses": [
+    {
+      "id": "NUM.10.1",
+      "number": 1,
+      "text": "PAN przemówił do Mojżesza, mówiąc:",
+      "sourceRefs": [
+        "orig.NUM.10.1"
+      ]
+    },
+    {
+      "id": "NUM.10.2",
+      "number": 2,
+      "text": "„Uczyń sobie dwie srebrne trąby; kute je uczynisz i będą ci służyć do zwoływania społeczności i do wyruszania obozów.",
+      "sourceRefs": [
+        "orig.NUM.10.2"
+      ]
+    },
+    {
+      "id": "NUM.10.3",
+      "number": 3,
+      "text": "Gdy zadmą w nie, cała społeczność zgromadzi się do ciebie przy wejściu Namiotu Spotkania.",
+      "sourceRefs": [
+        "orig.NUM.10.3"
+      ]
+    },
+    {
+      "id": "NUM.10.4",
+      "number": 4,
+      "text": "Jeżeli zadmą w jedną, zgromadzą się do ciebie książęta, głowy tysięcy Izraela.",
+      "sourceRefs": [
+        "orig.NUM.10.4"
+      ]
+    },
+    {
+      "id": "NUM.10.5",
+      "number": 5,
+      "text": "Gdy zadmiecie sygnałem alarmu, wyruszą obozy obozujące od wschodu.",
+      "sourceRefs": [
+        "orig.NUM.10.5"
+      ]
+    },
+    {
+      "id": "NUM.10.6",
+      "number": 6,
+      "text": "Gdy zadmiecie sygnałem alarmu drugi raz, wyruszą obozy obozujące od południa; sygnałem alarmu będą dąć na ich wyruszenie.",
+      "sourceRefs": [
+        "orig.NUM.10.6"
+      ]
+    },
+    {
+      "id": "NUM.10.7",
+      "number": 7,
+      "text": "Gdy będziecie zgromadzać zgromadzenie, zadmiecie, lecz nie sygnałem alarmu.",
+      "sourceRefs": [
+        "orig.NUM.10.7"
+      ]
+    },
+    {
+      "id": "NUM.10.8",
+      "number": 8,
+      "text": "Synowie Aarona, kapłani, będą dąć w trąby; będzie to dla was ustawą wieczną dla waszych pokoleń.",
+      "sourceRefs": [
+        "orig.NUM.10.8"
+      ]
+    },
+    {
+      "id": "NUM.10.9",
+      "number": 9,
+      "text": "Gdy pójdziecie na wojnę w waszej ziemi przeciw ciemięzcy, który was uciska, zadmiecie alarm w trąby, a zostaniecie wspomniani przed PANEM, waszym Bogiem, i zostaniecie wybawieni od waszych wrogów.",
+      "sourceRefs": [
+        "orig.NUM.10.9"
+      ]
+    },
+    {
+      "id": "NUM.10.10",
+      "number": 10,
+      "text": "W dniu waszej radości, w wasze wyznaczone święta i na początku waszych miesięcy zadmiecie w trąby przy waszych ofiarach całopalnych i przy waszych ofiarach pokoju, a będą dla was pamięcią przed waszym Bogiem. Ja jestem PAN, wasz Bóg”.",
+      "sourceRefs": [
+        "orig.NUM.10.10"
+      ]
+    },
+    {
+      "id": "NUM.10.11",
+      "number": 11,
+      "text": "W drugim roku, w drugim miesiącu, dwudziestego dnia miesiąca, obłok podniósł się znad Przybytku świadectwa.",
+      "sourceRefs": [
+        "orig.NUM.10.11"
+      ]
+    },
+    {
+      "id": "NUM.10.12",
+      "number": 12,
+      "text": "Synowie Izraela wyruszyli w swoich wędrówkach z pustyni Synaj, a obłok zatrzymał się na pustyni Paran.",
+      "sourceRefs": [
+        "orig.NUM.10.12"
+      ]
+    },
+    {
+      "id": "NUM.10.13",
+      "number": 13,
+      "text": "Wyruszyli po raz pierwszy według słowa PANA przez Mojżesza.",
+      "sourceRefs": [
+        "orig.NUM.10.13"
+      ]
+    },
+    {
+      "id": "NUM.10.14",
+      "number": 14,
+      "text": "Najpierw wyruszył sztandar obozu synów Judy według ich zastępów, a nad jego zastępem był Nachszon, syn Amminadaba.",
+      "sourceRefs": [
+        "orig.NUM.10.14"
+      ]
+    },
+    {
+      "id": "NUM.10.15",
+      "number": 15,
+      "text": "Nad zastępem pokolenia synów Issachara był Netaneel, syn Cuara.",
+      "sourceRefs": [
+        "orig.NUM.10.15"
+      ]
+    },
+    {
+      "id": "NUM.10.16",
+      "number": 16,
+      "text": "Nad zastępem pokolenia synów Zebulona był Eliab, syn Chelona.",
+      "sourceRefs": [
+        "orig.NUM.10.16"
+      ]
+    },
+    {
+      "id": "NUM.10.17",
+      "number": 17,
+      "text": "Rozebrano Przybytek i wyruszyli synowie Gerszona oraz synowie Merariego, niosący Przybytek.",
+      "sourceRefs": [
+        "orig.NUM.10.17"
+      ]
+    },
+    {
+      "id": "NUM.10.18",
+      "number": 18,
+      "text": "Wyruszył sztandar obozu Rubena według ich zastępów, a nad jego zastępem był Elicur, syn Szedeura.",
+      "sourceRefs": [
+        "orig.NUM.10.18"
+      ]
+    },
+    {
+      "id": "NUM.10.19",
+      "number": 19,
+      "text": "Nad zastępem pokolenia synów Symeona był Szelumiel, syn Curiszaddaja.",
+      "sourceRefs": [
+        "orig.NUM.10.19"
+      ]
+    },
+    {
+      "id": "NUM.10.20",
+      "number": 20,
+      "text": "Nad zastępem pokolenia synów Gada był Eliasaf, syn Deuela.",
+      "sourceRefs": [
+        "orig.NUM.10.20"
+      ]
+    },
+    {
+      "id": "NUM.10.21",
+      "number": 21,
+      "text": "Wyruszyli Kehatyci, niosący miejsce święte, a Przybytek stawiano przed ich przybyciem.",
+      "sourceRefs": [
+        "orig.NUM.10.21"
+      ]
+    },
+    {
+      "id": "NUM.10.22",
+      "number": 22,
+      "text": "Wyruszył sztandar obozu synów Efraima według ich zastępów, a nad jego zastępem był Eliszama, syn Ammihuda.",
+      "sourceRefs": [
+        "orig.NUM.10.22"
+      ]
+    },
+    {
+      "id": "NUM.10.23",
+      "number": 23,
+      "text": "Nad zastępem pokolenia synów Manassesa był Gamliel, syn Pedahcura.",
+      "sourceRefs": [
+        "orig.NUM.10.23"
+      ]
+    },
+    {
+      "id": "NUM.10.24",
+      "number": 24,
+      "text": "Nad zastępem pokolenia synów Beniamina był Abidan, syn Gideoniego.",
+      "sourceRefs": [
+        "orig.NUM.10.24"
+      ]
+    },
+    {
+      "id": "NUM.10.25",
+      "number": 25,
+      "text": "Wyruszył sztandar obozu synów Dana, straż tylna wszystkich obozów, według ich zastępów, a nad jego zastępem był Achiezer, syn Ammiszaddaja.",
+      "sourceRefs": [
+        "orig.NUM.10.25"
+      ]
+    },
+    {
+      "id": "NUM.10.26",
+      "number": 26,
+      "text": "Nad zastępem pokolenia synów Aszera był Pagiel, syn Okrana.",
+      "sourceRefs": [
+        "orig.NUM.10.26"
+      ]
+    },
+    {
+      "id": "NUM.10.27",
+      "number": 27,
+      "text": "Nad zastępem pokolenia synów Naftalego był Achira, syn Enana.",
+      "sourceRefs": [
+        "orig.NUM.10.27"
+      ]
+    },
+    {
+      "id": "NUM.10.28",
+      "number": 28,
+      "text": "Oto wędrówki synów Izraela według ich zastępów; i wyruszyli.",
+      "sourceRefs": [
+        "orig.NUM.10.28"
+      ]
+    },
+    {
+      "id": "NUM.10.29",
+      "number": 29,
+      "text": "Mojżesz powiedział do Chobaba, syna Reuela Midianity, teścia Mojżesza: „Wyruszamy do miejsca, o którym PAN powiedział: Dam je wam. Pójdź z nami, a okażemy ci dobro, gdyż PAN zapowiedział dobro Izraelowi”.",
+      "sourceRefs": [
+        "orig.NUM.10.29"
+      ]
+    },
+    {
+      "id": "NUM.10.30",
+      "number": 30,
+      "text": "On powiedział do niego: „Nie pójdę, lecz do mojej ziemi i do mojej rodziny pójdę”.",
+      "sourceRefs": [
+        "orig.NUM.10.30"
+      ]
+    },
+    {
+      "id": "NUM.10.31",
+      "number": 31,
+      "text": "On powiedział: „Nie opuszczaj nas, proszę, gdyż wiesz, gdzie mamy obozować na pustyni, i będziesz dla nas oczami.",
+      "sourceRefs": [
+        "orig.NUM.10.31"
+      ]
+    },
+    {
+      "id": "NUM.10.32",
+      "number": 32,
+      "text": "Jeżeli pójdziesz z nami, dobro, które PAN nam okaże, okażemy tobie”.",
+      "sourceRefs": [
+        "orig.NUM.10.32"
+      ]
+    },
+    {
+      "id": "NUM.10.33",
+      "number": 33,
+      "text": "Wyruszyli od góry PANA w drogę trzech dni, a skrzynia przymierza PANA wyruszała przed nimi w drogę trzech dni, aby wyszukać im miejsce spoczynku.",
+      "sourceRefs": [
+        "orig.NUM.10.33"
+      ]
+    },
+    {
+      "id": "NUM.10.34",
+      "number": 34,
+      "text": "Obłok PANA był nad nimi w dzień, gdy wyruszali z obozu.",
+      "sourceRefs": [
+        "orig.NUM.10.34"
+      ]
+    },
+    {
+      "id": "NUM.10.35",
+      "number": 35,
+      "text": "Gdy skrzynia wyruszała, Mojżesz mówił: „Powstań, PANIE, niech rozproszą się Twoi wrogowie i niech uciekają przed Tobą ci, którzy Cię nienawidzą”.",
+      "sourceRefs": [
+        "orig.NUM.10.35"
+      ]
+    },
+    {
+      "id": "NUM.10.36",
+      "number": 36,
+      "text": "A gdy spoczywała, mówił: „Wróć, PANIE, do niezliczonych tysięcy Izraela”.",
+      "sourceRefs": [
+        "orig.NUM.10.36"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.NUM.10.1",
+      "verseNumber": 1,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); לֵּאמֹֽר (559)."
+    },
+    {
+      "id": "orig.NUM.10.2",
+      "verseNumber": 2,
+      "text": "עֲשֵׂה לְךָ שְׁתֵּי חֲצֽוֹצְרֹת כֶּסֶף מִקְשָׁה תַּעֲשֶׂה אֹתָם וְהָיוּ לְךָ לְמִקְרָא הָֽעֵדָה וּלְמַסַּע אֶת־הַֽמַּחֲנֽוֹת ׃ Lematy: עֲשֵׂה (6213); לְךָ (—); שְׁתֵּי (8147); חֲצֽוֹצְרֹת (2689); כֶּסֶף (3701); מִקְשָׁה (4749); תַּעֲשֶׂה (6213); אֹתָם (853); וְהָיוּ (1961); לְךָ (—); לְמִקְרָא (4744); הָֽעֵדָה (5712); וּלְמַסַּע (4550); אֶת (853); הַֽמַּחֲנֽוֹת (4264)."
+    },
+    {
+      "id": "orig.NUM.10.3",
+      "verseNumber": 3,
+      "text": "וְתָקְעוּ בָּהֵן וְנֽוֹעֲדוּ אֵלֶיךָ כָּל־הָעֵדָה אֶל־פֶּתַח אֹהֶל מוֹעֵֽד ׃ Lematy: וְתָקְעוּ (8628); בָּהֵן (—); וְנֽוֹעֲדוּ (3259); אֵלֶיךָ (413); כָּל (3605); הָעֵדָה (5712); אֶל (413); פֶּתַח (6607); אֹהֶל (168); מוֹעֵֽד (4150)."
+    },
+    {
+      "id": "orig.NUM.10.4",
+      "verseNumber": 4,
+      "text": "וְאִם־בְּאַחַת יִתְקָעוּ וְנוֹעֲדוּ אֵלֶיךָ הַנְּשִׂיאִים רָאשֵׁי אַלְפֵי יִשְׂרָאֵֽל ׃ Lematy: וְאִם (518); בְּאַחַת (259); יִתְקָעוּ (8628); וְנוֹעֲדוּ (3259); אֵלֶיךָ (413); הַנְּשִׂיאִים (5387); רָאשֵׁי (7218); אַלְפֵי (505); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.NUM.10.5",
+      "verseNumber": 5,
+      "text": "וּתְקַעְתֶּם תְּרוּעָה וְנָֽסְעוּ הַֽמַּחֲנוֹת הַחֹנִים קֵֽדְמָה ׃ Lematy: וּתְקַעְתֶּם (8628); תְּרוּעָה (8643); וְנָֽסְעוּ (5265); הַֽמַּחֲנוֹת (4264); הַחֹנִים (2583); קֵֽדְמָה (6924)."
+    },
+    {
+      "id": "orig.NUM.10.6",
+      "verseNumber": 6,
+      "text": "וּתְקַעְתֶּם תְּרוּעָה שֵׁנִית וְנָֽסְעוּ הַֽמַּחֲנוֹת הַחֹנִים תֵּימָנָה תְּרוּעָה יִתְקְעוּ לְמַסְעֵיהֶֽם ׃ Lematy: וּתְקַעְתֶּם (8628); תְּרוּעָה (8643); שֵׁנִית (8145); וְנָֽסְעוּ (5265); הַֽמַּחֲנוֹת (4264); הַחֹנִים (2583); תֵּימָנָה (8486); תְּרוּעָה (8643); יִתְקְעוּ (8628); לְמַסְעֵיהֶֽם (4550)."
+    },
+    {
+      "id": "orig.NUM.10.7",
+      "verseNumber": 7,
+      "text": "וּבְהַקְהִיל אֶת־הַקָּהָל תִּתְקְעוּ וְלֹא תָרִֽיעוּ ׃ Lematy: וּבְהַקְהִיל (6950); אֶת (853); הַקָּהָל (6951); תִּתְקְעוּ (8628); וְלֹא (3808); תָרִֽיעוּ (7321)."
+    },
+    {
+      "id": "orig.NUM.10.8",
+      "verseNumber": 8,
+      "text": "וּבְנֵי אַהֲרֹן הַכֹּהֲנִים יִתְקְעוּ בַּֽחֲצֹצְרוֹת וְהָיוּ לָכֶם לְחֻקַּת עוֹלָם לְדֹרֹתֵיכֶֽם ׃ Lematy: וּבְנֵי (1121); אַהֲרֹן (175); הַכֹּהֲנִים (3548); יִתְקְעוּ (8628); בַּֽחֲצֹצְרוֹת (2689); וְהָיוּ (1961); לָכֶם (—); לְחֻקַּת (2708); עוֹלָם (5769); לְדֹרֹתֵיכֶֽם (1755)."
+    },
+    {
+      "id": "orig.NUM.10.9",
+      "verseNumber": 9,
+      "text": "וְכִֽי־תָבֹאוּ מִלְחָמָה בְּאַרְצְכֶם עַל־הַצַּר הַצֹּרֵר אֶתְכֶם וַהֲרֵעֹתֶם בַּחֲצֹצְרוֹת וֲנִזְכַּרְתֶּם לִפְנֵי יְהוָה אֱלֹֽהֵיכֶם וְנוֹשַׁעְתֶּם מֵאֹיְבֵיכֶֽם ׃ Lematy: וְכִֽי (3588); תָבֹאוּ (935); מִלְחָמָה (4421); בְּאַרְצְכֶם (776); עַל (5921); הַצַּר (6862); הַצֹּרֵר (6887); אֶתְכֶם (853); וַהֲרֵעֹתֶם (7321); בַּחֲצֹצְרוֹת (2689); וֲנִזְכַּרְתֶּם (2142); לִפְנֵי (6440); יְהוָה (3068); אֱלֹֽהֵיכֶם (430); וְנוֹשַׁעְתֶּם (3467); מֵאֹיְבֵיכֶֽם (341)."
+    },
+    {
+      "id": "orig.NUM.10.10",
+      "verseNumber": 10,
+      "text": "וּבְיוֹם שִׂמְחַתְכֶם וּֽבְמוֹעֲדֵיכֶם וּבְרָאשֵׁי חָדְשֵׁיכֶם וּתְקַעְתֶּם בַּחֲצֹֽצְרֹת עַל עֹלֹתֵיכֶם וְעַל זִבְחֵי שַׁלְמֵיכֶם וְהָיוּ לָכֶם לְזִכָּרוֹן לִפְנֵי אֱלֹֽהֵיכֶם אֲנִי יְהוָה אֱלֹהֵיכֶֽם ׃ פ Lematy: וּבְיוֹם (3117); שִׂמְחַתְכֶם (8057); וּֽבְמוֹעֲדֵיכֶם (4150); וּבְרָאשֵׁי (7218); חָדְשֵׁיכֶם (2320); וּתְקַעְתֶּם (8628); בַּחֲצֹֽצְרֹת (2689); עַל (5921); עֹלֹתֵיכֶם (5930); וְעַל (5921); זִבְחֵי (2077); שַׁלְמֵיכֶם (8002); וְהָיוּ (1961); לָכֶם (—); לְזִכָּרוֹן (2146); לִפְנֵי (6440); אֱלֹֽהֵיכֶם (430); אֲנִי (589); יְהוָה (3068); אֱלֹהֵיכֶֽם (430)."
+    },
+    {
+      "id": "orig.NUM.10.11",
+      "verseNumber": 11,
+      "text": "וַיְהִי בַּשָּׁנָה הַשֵּׁנִית בַּחֹדֶשׁ הַשֵּׁנִי בְּעֶשְׂרִים בַּחֹדֶשׁ נַעֲלָה הֶֽעָנָן מֵעַל מִשְׁכַּן הָעֵדֻֽת ׃ Lematy: וַיְהִי (1961); בַּשָּׁנָה (8141); הַשֵּׁנִית (8145); בַּחֹדֶשׁ (2320); הַשֵּׁנִי (8145); בְּעֶשְׂרִים (6242); בַּחֹדֶשׁ (2320); נַעֲלָה (5927); הֶֽעָנָן (6051); מֵעַל (5921); מִשְׁכַּן (4908); הָעֵדֻֽת (5715)."
+    },
+    {
+      "id": "orig.NUM.10.12",
+      "verseNumber": 12,
+      "text": "וַיִּסְעוּ בְנֵֽי־יִשְׂרָאֵל לְמַסְעֵיהֶם מִמִּדְבַּר סִינָי וַיִּשְׁכֹּן הֶעָנָן בְּמִדְבַּר פָּארָֽן ׃ Lematy: וַיִּסְעוּ (5265); בְנֵֽי (1121); יִשְׂרָאֵל (3478); לְמַסְעֵיהֶם (4550); מִמִּדְבַּר (4057); סִינָי (5514); וַיִּשְׁכֹּן (7931); הֶעָנָן (6051); בְּמִדְבַּר (4057); פָּארָֽן (6290)."
+    },
+    {
+      "id": "orig.NUM.10.13",
+      "verseNumber": 13,
+      "text": "וַיִּסְעוּ בָּרִאשֹׁנָה עַל־פִּי יְהוָה בְּיַד־מֹשֶֽׁה ׃ Lematy: וַיִּסְעוּ (5265); בָּרִאשֹׁנָה (7223); עַל (5921); פִּי (6310); יְהוָה (3068); בְּיַד (3027); מֹשֶֽׁה (4872)."
+    },
+    {
+      "id": "orig.NUM.10.14",
+      "verseNumber": 14,
+      "text": "וַיִּסַּע דֶּגֶל מַחֲנֵה בְנֵֽי־יְהוּדָה בָּרִאשֹׁנָה לְצִבְאֹתָם וְעַל־צְבָאוֹ נַחְשׁוֹן בֶּן־עַמִּינָדָֽב ׃ Lematy: וַיִּסַּע (5265); דֶּגֶל (1714); מַחֲנֵה (4264); בְנֵֽי (1121); יְהוּדָה (3063); בָּרִאשֹׁנָה (7223); לְצִבְאֹתָם (6635); וְעַל (5921); צְבָאוֹ (6635); נַחְשׁוֹן (5177); בֶּן (1121); עַמִּינָדָֽב (5992)."
+    },
+    {
+      "id": "orig.NUM.10.15",
+      "verseNumber": 15,
+      "text": "וְעַל־צְבָא מַטֵּה בְּנֵי יִשָׂשכָר נְתַנְאֵל בֶּן־צוּעָֽר ׃ Lematy: וְעַל (5921); צְבָא (6635); מַטֵּה (4294); בְּנֵי (1121); יִשָׂשכָר (3485); נְתַנְאֵל (5417); בֶּן (1121); צוּעָֽר (6686)."
+    },
+    {
+      "id": "orig.NUM.10.16",
+      "verseNumber": 16,
+      "text": "וְעַל־צְבָא מַטֵּה בְּנֵי זְבוּלֻן אֱלִיאָב בֶּן־חֵלֽוֹן ׃ Lematy: וְעַל (5921); צְבָא (6635); מַטֵּה (4294); בְּנֵי (1121); זְבוּלֻן (2074); אֱלִיאָב (446); בֶּן (1121); חֵלֽוֹן (2497)."
+    },
+    {
+      "id": "orig.NUM.10.17",
+      "verseNumber": 17,
+      "text": "וְהוּרַד הַמִּשְׁכָּן וְנָסְעוּ בְנֵֽי־גֵרְשׁוֹן וּבְנֵי מְרָרִי נֹשְׂאֵי הַמִּשְׁכָּֽן ׃ ס Lematy: וְהוּרַד (3381); הַמִּשְׁכָּן (4908); וְנָסְעוּ (5265); בְנֵֽי (1121); גֵרְשׁוֹן (1648); וּבְנֵי (1121); מְרָרִי (4847); נֹשְׂאֵי (5375); הַמִּשְׁכָּֽן (4908)."
+    },
+    {
+      "id": "orig.NUM.10.18",
+      "verseNumber": 18,
+      "text": "וְנָסַע דֶּגֶל מַחֲנֵה רְאוּבֵן לְצִבְאֹתָם וְעַל־צְבָאוֹ אֱלִיצוּר בֶּן־שְׁדֵיאֽוּר ׃ Lematy: וְנָסַע (5265); דֶּגֶל (1714); מַחֲנֵה (4264); רְאוּבֵן (7205); לְצִבְאֹתָם (6635); וְעַל (5921); צְבָאוֹ (6635); אֱלִיצוּר (468); בֶּן (1121); שְׁדֵיאֽוּר (7707)."
+    },
+    {
+      "id": "orig.NUM.10.19",
+      "verseNumber": 19,
+      "text": "וְעַל־צְבָא מַטֵּה בְּנֵי שִׁמְעוֹן שְׁלֻֽמִיאֵל בֶּן־צוּרִֽי שַׁדָּֽי ׃ Lematy: וְעַל (5921); צְבָא (6635); מַטֵּה (4294); בְּנֵי (1121); שִׁמְעוֹן (8095); שְׁלֻֽמִיאֵל (8017); בֶּן (1121); צוּרִֽי (—); שַׁדָּֽי (6701)."
+    },
+    {
+      "id": "orig.NUM.10.20",
+      "verseNumber": 20,
+      "text": "וְעַל־צְבָא מַטֵּה בְנֵי־גָד אֶלְיָסָף בֶּן־דְּעוּאֵֽל ׃ Lematy: וְעַל (5921); צְבָא (6635); מַטֵּה (4294); בְנֵי (1121); גָד (1410); אֶלְיָסָף (460); בֶּן (1121); דְּעוּאֵֽל (1845)."
+    },
+    {
+      "id": "orig.NUM.10.21",
+      "verseNumber": 21,
+      "text": "וְנָסְעוּ הַקְּהָתִים נֹשְׂאֵי הַמִּקְדָּשׁ וְהֵקִימוּ אֶת־הַמִּשְׁכָּן עַד־בֹּאָֽם ׃ ס Lematy: וְנָסְעוּ (5265); הַקְּהָתִים (6956); נֹשְׂאֵי (5375); הַמִּקְדָּשׁ (4720); וְהֵקִימוּ (6965); אֶת (853); הַמִּשְׁכָּן (4908); עַד (5704); בֹּאָֽם (935)."
+    },
+    {
+      "id": "orig.NUM.10.22",
+      "verseNumber": 22,
+      "text": "וְנָסַע דֶּגֶל מַחֲנֵה בְנֵֽי־אֶפְרַיִם לְצִבְאֹתָם וְעַל־צְבָאוֹ אֱלִישָׁמָע בֶּן־עַמִּיהֽוּד ׃ Lematy: וְנָסַע (5265); דֶּגֶל (1714); מַחֲנֵה (4264); בְנֵֽי (1121); אֶפְרַיִם (669); לְצִבְאֹתָם (6635); וְעַל (5921); צְבָאוֹ (6635); אֱלִישָׁמָע (476); בֶּן (1121); עַמִּיהֽוּד (5989)."
+    },
+    {
+      "id": "orig.NUM.10.23",
+      "verseNumber": 23,
+      "text": "וְעַל־צְבָא מַטֵּה בְּנֵי מְנַשֶּׁה גַּמְלִיאֵל בֶּן־פְּדָה־צֽוּר ׃ Lematy: וְעַל (5921); צְבָא (6635); מַטֵּה (4294); בְּנֵי (1121); מְנַשֶּׁה (4519); גַּמְלִיאֵל (1583); בֶּן (1121); פְּדָה (6301); צֽוּר (6301)."
+    },
+    {
+      "id": "orig.NUM.10.24",
+      "verseNumber": 24,
+      "text": "וְעַל־צְבָא מַטֵּה בְּנֵי בִנְיָמִן אֲבִידָן בֶּן־גִּדְעוֹנִֽי ׃ ס Lematy: וְעַל (5921); צְבָא (6635); מַטֵּה (4294); בְּנֵי (1121); בִנְיָמִן (1144); אֲבִידָן (27); בֶּן (1121); גִּדְעוֹנִֽי (1441)."
+    },
+    {
+      "id": "orig.NUM.10.25",
+      "verseNumber": 25,
+      "text": "וְנָסַע דֶּגֶל מַחֲנֵה בְנֵי־דָן מְאַסֵּף לְכָל־הַֽמַּחֲנֹת לְצִבְאֹתָם וְעַל־צְבָאוֹ אֲחִיעֶזֶר בֶּן־עַמִּישַׁדָּֽי ׃ Lematy: וְנָסַע (5265); דֶּגֶל (1714); מַחֲנֵה (4264); בְנֵי (1121); דָן (1835); מְאַסֵּף (622); לְכָל (3605); הַֽמַּחֲנֹת (4264); לְצִבְאֹתָם (6635); וְעַל (5921); צְבָאוֹ (6635); אֲחִיעֶזֶר (295); בֶּן (1121); עַמִּישַׁדָּֽי (5996)."
+    },
+    {
+      "id": "orig.NUM.10.26",
+      "verseNumber": 26,
+      "text": "וְעַל־צְבָא מַטֵּה בְּנֵי אָשֵׁר פַּגְעִיאֵל בֶּן־עָכְרָֽן ׃ Lematy: וְעַל (5921); צְבָא (6635); מַטֵּה (4294); בְּנֵי (1121); אָשֵׁר (836); פַּגְעִיאֵל (6295); בֶּן (1121); עָכְרָֽן (5918)."
+    },
+    {
+      "id": "orig.NUM.10.27",
+      "verseNumber": 27,
+      "text": "וְעַל־צְבָא מַטֵּה בְּנֵי נַפְתָּלִי אֲחִירַע בֶּן־עֵינָֽן ׃ Lematy: וְעַל (5921); צְבָא (6635); מַטֵּה (4294); בְּנֵי (1121); נַפְתָּלִי (5321); אֲחִירַע (299); בֶּן (1121); עֵינָֽן (5881)."
+    },
+    {
+      "id": "orig.NUM.10.28",
+      "verseNumber": 28,
+      "text": "אֵלֶּה מַסְעֵי בְנֵֽי־יִשְׂרָאֵל לְצִבְאֹתָם וַיִּסָּֽעוּ ׃ ס Lematy: אֵלֶּה (428); מַסְעֵי (4550); בְנֵֽי (1121); יִשְׂרָאֵל (3478); לְצִבְאֹתָם (6635); וַיִּסָּֽעוּ (5265)."
+    },
+    {
+      "id": "orig.NUM.10.29",
+      "verseNumber": 29,
+      "text": "וַיֹּאמֶר מֹשֶׁה לְחֹבָב בֶּן־רְעוּאֵל הַמִּדְיָנִי חֹתֵן מֹשֶׁה נֹסְעִים ׀ אֲנַחְנוּ אֶל־הַמָּקוֹם אֲשֶׁר אָמַר יְהוָה אֹתוֹ אֶתֵּן לָכֶם לְכָה אִתָּנוּ וְהֵטַבְנוּ לָךְ כִּֽי־יְהוָה דִּבֶּר־טוֹב עַל־יִשְׂרָאֵֽל ׃ Lematy: וַיֹּאמֶר (559); מֹשֶׁה (4872); לְחֹבָב (2246); בֶּן (1121); רְעוּאֵל (7467); הַמִּדְיָנִי (4084); חֹתֵן (2859); מֹשֶׁה (4872); נֹסְעִים (5265); אֲנַחְנוּ (587); אֶל (413); הַמָּקוֹם (4725); אֲשֶׁר (834); אָמַר (559); יְהוָה (3068); אֹתוֹ (853); אֶתֵּן (5414); לָכֶם (—); לְכָה (3212); אִתָּנוּ (854); וְהֵטַבְנוּ (3190); לָךְ (—); כִּֽי (3588); יְהוָה (3068); דִּבֶּר (1696); טוֹב (2896); עַל (5921); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.NUM.10.30",
+      "verseNumber": 30,
+      "text": "וַיֹּאמֶר אֵלָיו לֹא אֵלֵךְ כִּי אִם־אֶל־אַרְצִי וְאֶל־מוֹלַדְתִּי אֵלֵֽךְ ׃ Lematy: וַיֹּאמֶר (559); אֵלָיו (413); לֹא (3808); אֵלֵךְ (3212); כִּי (3588); אִם (518); אֶל (413); אַרְצִי (776); וְאֶל (413); מוֹלַדְתִּי (4138); אֵלֵֽךְ (3212)."
+    },
+    {
+      "id": "orig.NUM.10.31",
+      "verseNumber": 31,
+      "text": "וַיֹּאמֶר אַל־נָא תַּעֲזֹב אֹתָנוּ כִּי ׀ עַל־כֵּן יָדַעְתָּ חֲנֹתֵנוּ בַּמִּדְבָּר וְהָיִיתָ לָּנוּ לְעֵינָֽיִם ׃ Lematy: וַיֹּאמֶר (559); אַל (408); נָא (4994); תַּעֲזֹב (5800); אֹתָנוּ (853); כִּי (3588); עַל (5921); כֵּן (3651); יָדַעְתָּ (3045); חֲנֹתֵנוּ (2583); בַּמִּדְבָּר (4057); וְהָיִיתָ (1961); לָּנוּ (—); לְעֵינָֽיִם (5869)."
+    },
+    {
+      "id": "orig.NUM.10.32",
+      "verseNumber": 32,
+      "text": "וְהָיָה כִּי־תֵלֵךְ עִמָּנוּ וְהָיָה ׀ הַטּוֹב הַהוּא אֲשֶׁר יֵיטִיב יְהוָה עִמָּנוּ וְהֵטַבְנוּ לָֽךְ ׃ Lematy: וְהָיָה (1961); כִּי (3588); תֵלֵךְ (3212); עִמָּנוּ (5973); וְהָיָה (1961); הַטּוֹב (2896); הַהוּא (1931); אֲשֶׁר (834); יֵיטִיב (3190); יְהוָה (3068); עִמָּנוּ (5973); וְהֵטַבְנוּ (3190); לָֽךְ (—)."
+    },
+    {
+      "id": "orig.NUM.10.33",
+      "verseNumber": 33,
+      "text": "וַיִּסְעוּ מֵהַר יְהוָה דֶּרֶךְ שְׁלֹשֶׁת יָמִים וַאֲרוֹן בְּרִית־יְהוָה נֹסֵעַ לִפְנֵיהֶם דֶּרֶךְ שְׁלֹשֶׁת יָמִים לָתוּר לָהֶם מְנוּחָֽה ׃ Lematy: וַיִּסְעוּ (5265); מֵהַר (2022); יְהוָה (3068); דֶּרֶךְ (1870); שְׁלֹשֶׁת (7969); יָמִים (3117); וַאֲרוֹן (727); בְּרִית (1285); יְהוָה (3068); נֹסֵעַ (5265); לִפְנֵיהֶם (6440); דֶּרֶךְ (1870); שְׁלֹשֶׁת (7969); יָמִים (3117); לָתוּר (8446); לָהֶם (—); מְנוּחָֽה (4496)."
+    },
+    {
+      "id": "orig.NUM.10.34",
+      "verseNumber": 34,
+      "text": "וַעֲנַן יְהוָה עֲלֵיהֶם יוֹמָם בְּנָסְעָם מִן־הַֽמַּחֲנֶֽה ׃ ׆ ס Lematy: וַעֲנַן (6051); יְהוָה (3068); עֲלֵיהֶם (5921); יוֹמָם (3119); בְּנָסְעָם (5265); מִן (4480); הַֽמַּחֲנֶֽה (4264)."
+    },
+    {
+      "id": "orig.NUM.10.35",
+      "verseNumber": 35,
+      "text": "וַיְהִי בִּנְסֹעַ הָאָרֹן וַיֹּאמֶר מֹשֶׁה קוּמָה ׀ יְהוָה וְיָפֻצוּ אֹֽיְבֶיךָ וְיָנֻסוּ מְשַׂנְאֶיךָ מִפָּנֶֽיךָ ׃ Lematy: וַיְהִי (1961); בִּנְסֹעַ (5265); הָאָרֹן (727); וַיֹּאמֶר (559); מֹשֶׁה (4872); קוּמָה (6965); יְהוָה (3068); וְיָפֻצוּ (6327); אֹֽיְבֶיךָ (341); וְיָנֻסוּ (5127); מְשַׂנְאֶיךָ (8130); מִפָּנֶֽיךָ (6440)."
+    },
+    {
+      "id": "orig.NUM.10.36",
+      "verseNumber": 36,
+      "text": "וּבְנֻחֹה יֹאמַר שׁוּבָה יְהוָה רִֽבְבוֹת אַלְפֵי יִשְׂרָאֵֽל ׃ ׆ ס Lematy: וּבְנֻחֹה (5117); יֹאמַר (559); שׁוּבָה (7725); יְהוָה (3068); רִֽבְבוֹת (7233); אַלְפֵי (505); יִשְׂרָאֵֽל (3478)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.NUM.10",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: dwie srebrne trąby i sygnały → wyruszenie z Synaju dwudziestego dnia drugiego miesiąca → porządek sztandarów Judy, Rubena, Efraima i Dana, z Lewitami niosącymi Przybytek i miejsce święte → zaproszenie Chobaba → skrzynia przed ludem, obłok w dzień → słowa Mojżesza przy wyruszaniu i spoczywaniu skrzyni.\n- חֲצֹצְרוֹת כֶּסֶף oddano „srebrne trąby”, מִקְשָׁה „kute”, zgodnie z rozdziałem ósmym; לְמִקְרָא הָעֵדָה „do zwoływania społeczności”, לְמַסַּע „do wyruszania”.\n- תְּרוּעָה oddano „sygnał alarmu” — karta decyzji; odrębnie od zwykłego תִּקְעוּ „zadmiecie” w wersecie siódmym.\n- חֻקַּת עוֹלָם (werset ósmy) oddano „ustawa wieczna”; הַצַּר הַצֹּרֵר (werset dziewiąty) „ciemięzca, który was uciska”; וְנִזְכַּרְתֶּם „zostaniecie wspomniani”, לְזִכָּרוֹן (werset dziesiąty) „pamięcią” — karta decyzji.\n- מַסְעֵיהֶם oddano „ich wędrówki”, דֶּגֶל „sztandar”, צָבָא „zastęp”, zgodnie z rozdziałami pierwszym i czwartym; מְאַסֵּף (werset dwudziesty piąty) „straż tylna”, dosłownie „zbierający” — karta decyzji.\n- וְהוּרַד הַמִּשְׁכָּן (werset siedemnasty) oddano „rozebrano Przybytek”; נֹשְׂאֵי הַמִּקְדָּשׁ (werset dwudziesty pierwszy) „niosący miejsce święte”.\n- חֹבָב בֶּן־רְעוּאֵל הַמִּדְיָנִי חֹתֵן מֹשֶׁה (werset dwudziesty dziewiąty) oddano „Chobab, syn Reuela Midianity, teść Mojżesza” bez rozstrzygania pokrewieństwa poza tekstem — karta decyzji.\n- וְהֵטַבְנוּ לָךְ oddano „okażemy ci dobro”; וְהָיִיתָ לָּנוּ לְעֵינַיִם (werset trzydziesty pierwszy) „będziesz dla nas oczami” — dosłowność zachowana.\n- אֲרוֹן בְּרִית־יְהוָה (werset trzydziesty trzeci) oddano „skrzynia przymierza PANA”; לָתוּר לָהֶם מְנוּחָה „aby wyszukać im miejsce spoczynku”; הַר יְהוָה „góra PANA”.\n- קוּמָה יְהוָה (werset trzydziesty piąty) oddano „Powstań, PANIE”; שׁוּבָה יְהוָה רִבְבוֹת אַלְפֵי יִשְׂרָאֵל (werset trzydziesty szósty) „Wróć, PANIE, do niezliczonych tysięcy Izraela” — karta decyzji, bo רִבְבוֹת dosłownie znaczy „dziesiątki tysięcy”.\n- אַשְׁרֵי nie występuje w tym rozdziale; חֶסֶד nie występuje; מַלְאָךְ nie występuje.\n\n---\n\nKarty decyzji\n\n1. תְּרוּעָה (wersety piąty, szósty i dziewiąty). A) „sygnał alarmu” (rekomenduję) czy B) „dźwięk trwogi” czy C) „okrzyk”? Status: YELLOW.\n2. וְנִזְכַּרְתֶּם i לְזִכָּרוֹן (wersety dziewiąty i dziesiąty). A) „zostaniecie wspomniani” i „pamięcią” (rekomenduję) czy B) „będziecie przypomniani” i „przypomnieniem”? Status: YELLOW.\n3. מְאַסֵּף (werset dwudziesty piąty). A) „straż tylna” (rekomenduję) czy B) dosłownie „zbierający”? Status: YELLOW.\n4. חֹתֵן מֹשֶׁה przy Chobabie (werset dwudziesty dziewiąty). A) „teść Mojżesza” według tekstu (rekomenduję) czy B) „szwagier Mojżesza”? Status: YELLOW.\n5. רִבְבוֹת אַלְפֵי יִשְׂרָאֵל (werset trzydziesty szósty). A) „niezliczone tysiące Izraela” (rekomenduję) czy B) dosłownie „dziesiątki tysięcy tysięcy Izraela”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy Num.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 36; wersety Przekładu: 36; wersety Oryginału: 36; wystąpienia חֶסֶד: 0; kolejność sztandarów i książąt zgodna ze spisami rozdziałów pierwszego i drugiego; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.NUM.10",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział dziesiąty łączy sygnał trąb, porządek sztandarów i skrzynię idącą przed ludem, aby wyszukać miejsce spoczynku. Mojżesz zaprasza Chobaba, by poszedł z nimi i dzielił dobro, które PAN zapowiedział Izraelowi — droga z Bogiem jest otwarta także dla przybysza.\n\nPytania: Czy rozpoznaję sygnał PANA do zgromadzenia i do wyruszenia? Kogo zapraszam, aby poszedł ze mną drogą dobra?\n\nGest na dziś: zaproś jedną osobę do wspólnego dobra i módl się słowami Mojżesza o Boże prowadzenie.\n\nModlitwa: PANIE, powstań i idź przede mną, wyszukaj mi miejsce spoczynku i wróć do swojego ludu. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
