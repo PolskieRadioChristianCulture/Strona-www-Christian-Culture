@@ -1,0 +1,466 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "1CH",
+  "slug": "1-kronik",
+  "bookName": "Pierwsza Księga Kronik",
+  "shortRef": "1 Krn 24",
+  "chapter": 24,
+  "chapterTitle": "Pierwsza Księga Kronik — Rozdział 24",
+  "expectedVerseCount": 31,
+  "edition": "bcc-pl",
+  "revision": "0.35.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-1CH23-2CH3"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-22",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/1-kronik/24/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Oddziały synów Aarona i losy kapłanów",
+      "startVerse": 1,
+      "endVerse": 18
+    },
+    {
+      "title": "Przydział służby i pozostali synowie Lewiego",
+      "startVerse": 19,
+      "endVerse": 30
+    },
+    {
+      "title": "Losy pozostałych Lewitów",
+      "startVerse": 31,
+      "endVerse": 31
+    }
+  ],
+  "verses": [
+    {
+      "id": "1CH.24.1",
+      "number": 1,
+      "text": "Oddziały synów Aarona: synowie Aarona: Nadab, Abihu, Eleazar i Itamar.",
+      "sourceRefs": [
+        "orig.1CH.24.1"
+      ]
+    },
+    {
+      "id": "1CH.24.2",
+      "number": 2,
+      "text": "Nadab i Abihu umarli przed swoim ojcem i nie mieli synów; kapłanami byli Eleazar i Itamar.",
+      "sourceRefs": [
+        "orig.1CH.24.2"
+      ]
+    },
+    {
+      "id": "1CH.24.3",
+      "number": 3,
+      "text": "Podzielili ich Dawid oraz Cadok z synów Eleazara i Achimelek z synów Itamara, według ich przydziału w ich służbie.",
+      "sourceRefs": [
+        "orig.1CH.24.3"
+      ]
+    },
+    {
+      "id": "1CH.24.4",
+      "number": 4,
+      "text": "Synów Eleazara znaleziono liczniejszych co do głów mężów niż synów Itamara; podzielili ich: synowie Eleazara mieli szesnaście głów domów ojców, a synowie Itamara osiem według domu ich ojców.",
+      "sourceRefs": [
+        "orig.1CH.24.4"
+      ]
+    },
+    {
+      "id": "1CH.24.5",
+      "number": 5,
+      "text": "Podzielili ich losami, jednych z drugimi, bo dowódcy świętości i dowódcy Boży byli z synów Eleazara i z synów Itamara.",
+      "sourceRefs": [
+        "orig.1CH.24.5"
+      ]
+    },
+    {
+      "id": "1CH.24.6",
+      "number": 6,
+      "text": "Zapisał ich Szemajah, syn Netanela, pisarz z Lewiego, przed królem, dowódcami, Cadokiem kapłanem, Achimelekiem, synem Abiatara, i głowami ojców kapłanów i Lewitów; jeden dom ojca był wzięty dla Eleazara i jeden wzięty dla Itamara.",
+      "sourceRefs": [
+        "orig.1CH.24.6"
+      ]
+    },
+    {
+      "id": "1CH.24.7",
+      "number": 7,
+      "text": "Pierwszy los wyszedł dla Jehojariba, drugi dla Jedajaha;",
+      "sourceRefs": [
+        "orig.1CH.24.7"
+      ]
+    },
+    {
+      "id": "1CH.24.8",
+      "number": 8,
+      "text": "trzeci dla Charima, czwarty dla Seorima;",
+      "sourceRefs": [
+        "orig.1CH.24.8"
+      ]
+    },
+    {
+      "id": "1CH.24.9",
+      "number": 9,
+      "text": "piąty dla Malkijaha, szósty dla Mijamina;",
+      "sourceRefs": [
+        "orig.1CH.24.9"
+      ]
+    },
+    {
+      "id": "1CH.24.10",
+      "number": 10,
+      "text": "siódmy dla Hakkoca, ósmy dla Abijaha;",
+      "sourceRefs": [
+        "orig.1CH.24.10"
+      ]
+    },
+    {
+      "id": "1CH.24.11",
+      "number": 11,
+      "text": "dziewiąty dla Jeszui, dziesiąty dla Szekanjahu;",
+      "sourceRefs": [
+        "orig.1CH.24.11"
+      ]
+    },
+    {
+      "id": "1CH.24.12",
+      "number": 12,
+      "text": "jedenasty dla Eljasziba, dwunasty dla Jakima;",
+      "sourceRefs": [
+        "orig.1CH.24.12"
+      ]
+    },
+    {
+      "id": "1CH.24.13",
+      "number": 13,
+      "text": "trzynasty dla Chuppy, czternasty dla Jeszebaba;",
+      "sourceRefs": [
+        "orig.1CH.24.13"
+      ]
+    },
+    {
+      "id": "1CH.24.14",
+      "number": 14,
+      "text": "piętnasty dla Bilgi, szesnasty dla Immera;",
+      "sourceRefs": [
+        "orig.1CH.24.14"
+      ]
+    },
+    {
+      "id": "1CH.24.15",
+      "number": 15,
+      "text": "siedemnasty dla Chezira, osiemnasty dla Happicceca;",
+      "sourceRefs": [
+        "orig.1CH.24.15"
+      ]
+    },
+    {
+      "id": "1CH.24.16",
+      "number": 16,
+      "text": "dziewiętnasty dla Petachjaha, dwudziesty dla Jecheskela;",
+      "sourceRefs": [
+        "orig.1CH.24.16"
+      ]
+    },
+    {
+      "id": "1CH.24.17",
+      "number": 17,
+      "text": "dwudziesty pierwszy dla Jakina, dwudziesty drugi dla Gamula;",
+      "sourceRefs": [
+        "orig.1CH.24.17"
+      ]
+    },
+    {
+      "id": "1CH.24.18",
+      "number": 18,
+      "text": "dwudziesty trzeci dla Delajahu, dwudziesty czwarty dla Maazjahu.",
+      "sourceRefs": [
+        "orig.1CH.24.18"
+      ]
+    },
+    {
+      "id": "1CH.24.19",
+      "number": 19,
+      "text": "Taki był ich przydział do ich służby, aby wchodzić do domu PANA według ich przepisu przez Aarona, ich ojca, jak rozkazał mu PAN, Bóg Izraela.",
+      "sourceRefs": [
+        "orig.1CH.24.19"
+      ]
+    },
+    {
+      "id": "1CH.24.20",
+      "number": 20,
+      "text": "Pozostałym synom Lewiego: z synów Amrama Szubael; z synów Szubaela Jechdejah;",
+      "sourceRefs": [
+        "orig.1CH.24.20"
+      ]
+    },
+    {
+      "id": "1CH.24.21",
+      "number": 21,
+      "text": "z Rechabjahu: z synów Rechabjahu głowa Jiszijah;",
+      "sourceRefs": [
+        "orig.1CH.24.21"
+      ]
+    },
+    {
+      "id": "1CH.24.22",
+      "number": 22,
+      "text": "Jicharyta: Szelomot; z synów Szelomota Jachat;",
+      "sourceRefs": [
+        "orig.1CH.24.22"
+      ]
+    },
+    {
+      "id": "1CH.24.23",
+      "number": 23,
+      "text": "synowie Jerijahu: Amarjahu, drugi; Jachazijel, trzeci; Jekameam, czwarty;",
+      "sourceRefs": [
+        "orig.1CH.24.23"
+      ]
+    },
+    {
+      "id": "1CH.24.24",
+      "number": 24,
+      "text": "synowie Uzzijela: Mika; z synów Miki Szamir;",
+      "sourceRefs": [
+        "orig.1CH.24.24"
+      ]
+    },
+    {
+      "id": "1CH.24.25",
+      "number": 25,
+      "text": "brat Miki Jiszijah; z synów Jiszijaha Zacharjah;",
+      "sourceRefs": [
+        "orig.1CH.24.25"
+      ]
+    },
+    {
+      "id": "1CH.24.26",
+      "number": 26,
+      "text": "synowie Merariego: Machli i Muszi; synowie Jaazijahu, jego syna.",
+      "sourceRefs": [
+        "orig.1CH.24.26"
+      ]
+    },
+    {
+      "id": "1CH.24.27",
+      "number": 27,
+      "text": "Synowie Merariego: Jaazijahu, jego syn, oraz Szoham, Zakkur i Ibri;",
+      "sourceRefs": [
+        "orig.1CH.24.27"
+      ]
+    },
+    {
+      "id": "1CH.24.28",
+      "number": 28,
+      "text": "z Machliego Eleazar, który nie miał synów;",
+      "sourceRefs": [
+        "orig.1CH.24.28"
+      ]
+    },
+    {
+      "id": "1CH.24.29",
+      "number": 29,
+      "text": "z Kisza: synowie Kisza Jerachmeel;",
+      "sourceRefs": [
+        "orig.1CH.24.29"
+      ]
+    },
+    {
+      "id": "1CH.24.30",
+      "number": 30,
+      "text": "synowie Musziego: Machli, Eder i Jerimot. Ci byli synami Lewitów według domu ich ojców.",
+      "sourceRefs": [
+        "orig.1CH.24.30"
+      ]
+    },
+    {
+      "id": "1CH.24.31",
+      "number": 31,
+      "text": "Oni także rzucili losy naprzeciw swoich braci, synów Aarona, przed Dawidem królem, Cadokiem, Achimelekiem i głowami ojców kapłanów i Lewitów; ojcowie głowy naprzeciw jego najmniejszego brata.",
+      "sourceRefs": [
+        "orig.1CH.24.31"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.1CH.24.1",
+      "verseNumber": 1,
+      "text": "וְלִבְנֵ֥י אַהֲרֹ֖ן מַחְלְקוֹתָ֑ם בְּנֵ֣י אַהֲרֹ֔ן נָדָב֙ וַאֲבִיה֔וּא אֶלְעָזָ֖ר וְאִיתָמָֽר ׃ Lematy: וְלִבְנֵ֥י (1121); אַהֲרֹ֖ן (175); מַחְלְקוֹתָ֑ם (4256); בְּנֵ֣י (1121); אַהֲרֹ֔ן (175); נָדָב֙ (5070); וַאֲבִיה֔וּא (30); אֶלְעָזָ֖ר (499); וְאִיתָמָֽר (385)."
+    },
+    {
+      "id": "orig.1CH.24.2",
+      "verseNumber": 2,
+      "text": "וַיָּ֨מָת נָדָ֤ב וַאֲבִיהוּא֙ לִפְנֵ֣י אֲבִיהֶ֔ם וּבָנִ֖ים לֹא־ הָי֣וּ לָהֶ֑ם וַֽיְכַהֲנ֔וּ אֶלְעָזָ֖ר וְאִיתָמָֽר ׃ Lematy: וַיָּ֨מָת (4191); נָדָ֤ב (5070); וַאֲבִיהוּא֙ (30); לִפְנֵ֣י (6440); אֲבִיהֶ֔ם (1); וּבָנִ֖ים (1121); לֹא (3808); הָי֣וּ (1961); לָהֶ֑ם (l); וַֽיְכַהֲנ֔וּ (3547); אֶלְעָזָ֖ר (499); וְאִיתָמָֽר (385)."
+    },
+    {
+      "id": "orig.1CH.24.3",
+      "verseNumber": 3,
+      "text": "וַיֶּֽחָלְקֵ֣ם דָּוִ֔יד וְצָדוֹק֙ מִן־ בְּנֵ֣י אֶלְעָזָ֔ר וַאֲחִימֶ֖לֶךְ מִן־ בְּנֵ֣י אִיתָמָ֑ר לִפְקֻדָּתָ֖ם בַּעֲבֹדָתָֽם ׃ Lematy: וַיֶּֽחָלְקֵ֣ם (2505); דָּוִ֔יד (1732); וְצָדוֹק֙ (6659); מִן (4480); בְּנֵ֣י (1121); אֶלְעָזָ֔ר (499); וַאֲחִימֶ֖לֶךְ (288); מִן (4480); בְּנֵ֣י (1121); אִיתָמָ֑ר (385); לִפְקֻדָּתָ֖ם (6486); בַּעֲבֹדָתָֽם (5656)."
+    },
+    {
+      "id": "orig.1CH.24.4",
+      "verseNumber": 4,
+      "text": "וַיִּמָּצְא֣וּ בְֽנֵי־ אֶלְעָזָ֡ר רַבִּ֞ים לְרָאשֵׁ֧י הַגְּבָרִ֛ים מִן־ בְּנֵ֥י אִיתָמָ֖ר וַֽיַּחְלְק֑וּם לִבְנֵ֨י אֶלְעָזָ֜ר רָאשִׁ֤ים לְבֵית־ אָבוֹת֙ שִׁשָּׁ֣ה עָשָׂ֔ר וְלִבְנֵ֧י אִיתָמָ֛ר לְבֵ֥ית אֲבוֹתָ֖ם שְׁמוֹנָֽה ׃ Lematy: וַיִּמָּצְא֣וּ (4672); בְֽנֵי (1121); אֶלְעָזָ֡ר (499); רַבִּ֞ים (7227); לְרָאשֵׁ֧י (7218); הַגְּבָרִ֛ים (1397); מִן (4480); בְּנֵ֥י (1121); אִיתָמָ֖ר (385); וַֽיַּחְלְק֑וּם (2505); לִבְנֵ֨י (1121); אֶלְעָזָ֜ר (499); רָאשִׁ֤ים (7218); לְבֵית (1004); אָבוֹת֙ (1); שִׁשָּׁ֣ה (8337); עָשָׂ֔ר (6240); וְלִבְנֵ֧י (1121); אִיתָמָ֛ר (385); לְבֵ֥ית (1004); אֲבוֹתָ֖ם (1); שְׁמוֹנָֽה (8083)."
+    },
+    {
+      "id": "orig.1CH.24.5",
+      "verseNumber": 5,
+      "text": "וַיַּחְלְק֥וּם בְּגוֹרָל֖וֹת אֵ֣לֶּה עִם־ אֵ֑לֶּה כִּי־ הָי֤וּ שָֽׂרֵי־ קֹ֨דֶשׁ֙ וְשָׂרֵ֣י הָאֱלֹהִ֔ים מִבְּנֵ֥י אֶלְעָזָ֖ר וּבִבְנֵ֥י אִיתָמָֽר ׃ ס Lematy: וַיַּחְלְק֥וּם (2505); בְּגוֹרָל֖וֹת (1486); אֵ֣לֶּה (428); עִם (5973); אֵ֑לֶּה (428); כִּי (3588); הָי֤וּ (1961); שָֽׂרֵי (8269); קֹ֨דֶשׁ֙ (6944); וְשָׂרֵ֣י (8269); הָאֱלֹהִ֔ים (430); מִבְּנֵ֥י (1121); אֶלְעָזָ֖ר (499); וּבִבְנֵ֥י (1121); אִיתָמָֽר (385)."
+    },
+    {
+      "id": "orig.1CH.24.6",
+      "verseNumber": 6,
+      "text": "וַֽיִּכְתְּבֵ֡ם שְֽׁמַֽעְיָה֩ בֶן־ נְתַנְאֵ֨ל הַסּוֹפֵ֜ר מִן־ הַלֵּוִ֗י לִפְנֵ֨י הַמֶּ֤לֶךְ וְהַשָּׂרִים֙ וְצָד֣וֹק הַכֹּהֵ֗ן וַאֲחִימֶ֨לֶךְ֙ בֶּן־ אֶבְיָתָ֔ר וְרָאשֵׁי֙ הָֽאָב֔וֹת לַכֹּהֲנִ֖ים וְלַלְוִיִּ֑ם בֵּֽית־ אָ֣ב אֶחָ֗ד אָחֻז֙ לְאֶלְעָזָ֔ר וְאָחֻ֥ז ׀ אָחֻ֖ז לְאִיתָמָֽר ׃ פ Lematy: וַֽיִּכְתְּבֵ֡ם (3789); שְֽׁמַֽעְיָה֩ (8098); בֶן (1121); נְתַנְאֵ֨ל (5417); הַסּוֹפֵ֜ר (5608); מִן (4480); הַלֵּוִ֗י (3881); לִפְנֵ֨י (6440); הַמֶּ֤לֶךְ (4428); וְהַשָּׂרִים֙ (8269); וְצָד֣וֹק (6659); הַכֹּהֵ֗ן (3548); וַאֲחִימֶ֨לֶךְ֙ (288); בֶּן (1121); אֶבְיָתָ֔ר (54); וְרָאשֵׁי֙ (7218); הָֽאָב֔וֹת (1); לַכֹּהֲנִ֖ים (3548); וְלַלְוִיִּ֑ם (3881); בֵּֽית (1004); אָ֣ב (1); אֶחָ֗ד (259); אָחֻז֙ (270); לְאֶלְעָזָ֔ר (499); וְאָחֻ֥ז (270); אָחֻ֖ז (270); לְאִיתָמָֽר (385)."
+    },
+    {
+      "id": "orig.1CH.24.7",
+      "verseNumber": 7,
+      "text": "וַיֵּצֵ֞א הַגּוֹרָ֤ל הָרִאשׁוֹן֙ לִיה֣וֹיָרִ֔יב לִֽידַעְיָ֖ה הַשֵּׁנִֽי ׃ Lematy: וַיֵּצֵ֞א (3318); הַגּוֹרָ֤ל (1486); הָרִאשׁוֹן֙ (7223); לִיה֣וֹיָרִ֔יב (3080); לִֽידַעְיָ֖ה (3048); הַשֵּׁנִֽי (8145)."
+    },
+    {
+      "id": "orig.1CH.24.8",
+      "verseNumber": 8,
+      "text": "לְחָרִם֙ הַשְּׁלִישִׁ֔י לִשְׂעֹרִ֖ים הָרְבִעִֽי ׃ Lematy: לְחָרִם֙ (2766); הַשְּׁלִישִׁ֔י (7992); לִשְׂעֹרִ֖ים (8188); הָרְבִעִֽי (7243)."
+    },
+    {
+      "id": "orig.1CH.24.9",
+      "verseNumber": 9,
+      "text": "לְמַלְכִּיָּה֙ הַחֲמִישִׁ֔י לְמִיָּמִ֖ן הַשִּׁשִּֽׁי ׃ Lematy: לְמַלְכִּיָּה֙ (4441); הַחֲמִישִׁ֔י (2549); לְמִיָּמִ֖ן (4326); הַשִּׁשִּֽׁי (8345)."
+    },
+    {
+      "id": "orig.1CH.24.10",
+      "verseNumber": 10,
+      "text": "לְהַקּוֹץ֙ הַשְּׁבִעִ֔י לַאֲבִיָּ֖ה הַשְּׁמִינִֽי ׃ Lematy: לְהַקּוֹץ֙ (6976); הַשְּׁבִעִ֔י (7637); לַאֲבִיָּ֖ה (29); הַשְּׁמִינִֽי (8066)."
+    },
+    {
+      "id": "orig.1CH.24.11",
+      "verseNumber": 11,
+      "text": "לְיֵשׁ֨וּעַ֙ הַתְּשִׁעִ֔י לִשְׁכַנְיָ֖הוּ הָעֲשִׂרִֽי ׃ Lematy: לְיֵשׁ֨וּעַ֙ (3442); הַתְּשִׁעִ֔י (8671); לִשְׁכַנְיָ֖הוּ (7935); הָעֲשִׂרִֽי (6224)."
+    },
+    {
+      "id": "orig.1CH.24.12",
+      "verseNumber": 12,
+      "text": "לְאֶלְיָשִׁיב֙ עַשְׁתֵּ֣י עָשָׂ֔ר לְיָקִ֖ים שְׁנֵ֥ים עָשָֽׂר ׃ Lematy: לְאֶלְיָשִׁיב֙ (475); עַשְׁתֵּ֣י (6249); עָשָׂ֔ר (6240); לְיָקִ֖ים (3356); שְׁנֵ֥ים (8147); עָשָֽׂר (6240)."
+    },
+    {
+      "id": "orig.1CH.24.13",
+      "verseNumber": 13,
+      "text": "לְחֻפָּה֙ שְׁלֹשָׁ֣ה עָשָׂ֔ר לְיֶֽשֶׁבְאָ֖ב אַרְבָּעָ֥ה עָשָֽׂר ׃ Lematy: לְחֻפָּה֙ (2647); שְׁלֹשָׁ֣ה (7969); עָשָׂ֔ר (6240); לְיֶֽשֶׁבְאָ֖ב (3428); אַרְבָּעָ֥ה (702); עָשָֽׂר (6240)."
+    },
+    {
+      "id": "orig.1CH.24.14",
+      "verseNumber": 14,
+      "text": "לְבִלְגָּה֙ חֲמִשָּׁ֣ה עָשָׂ֔ר לְאִמֵּ֖ר שִׁשָּׁ֥ה עָשָֽׂר ׃ Lematy: לְבִלְגָּה֙ (1083); חֲמִשָּׁ֣ה (2568); עָשָׂ֔ר (6240); לְאִמֵּ֖ר (564); שִׁשָּׁ֥ה (8337); עָשָֽׂר (6240)."
+    },
+    {
+      "id": "orig.1CH.24.15",
+      "verseNumber": 15,
+      "text": "לְחֵזִיר֙ שִׁבְעָ֣ה עָשָׂ֔ר לְהַפִּצֵּ֖ץ שְׁמוֹנָ֥ה עָשָֽׂר ׃ Lematy: לְחֵזִיר֙ (2387); שִׁבְעָ֣ה (7651); עָשָׂ֔ר (6240); לְהַפִּצֵּ֖ץ (6483); שְׁמוֹנָ֥ה (8083); עָשָֽׂר (6240)."
+    },
+    {
+      "id": "orig.1CH.24.16",
+      "verseNumber": 16,
+      "text": "לִֽפְתַחְיָה֙ תִּשְׁעָ֣ה עָשָׂ֔ר לִֽיחֶזְקֵ֖אל הָעֶשְׂרִֽים ׃ Lematy: לִֽפְתַחְיָה֙ (6611); תִּשְׁעָ֣ה (8672); עָשָׂ֔ר (6240); לִֽיחֶזְקֵ֖אל (3168); הָעֶשְׂרִֽים (6242)."
+    },
+    {
+      "id": "orig.1CH.24.17",
+      "verseNumber": 17,
+      "text": "לְיָכִין֙ אֶחָ֣ד וְעֶשְׂרִ֔ים לְגָמ֖וּל שְׁנַ֥יִם וְעֶשְׂרִֽים ׃ Lematy: לְיָכִין֙ (3199); אֶחָ֣ד (259); וְעֶשְׂרִ֔ים (6242); לְגָמ֖וּל (1577); שְׁנַ֥יִם (8147); וְעֶשְׂרִֽים (6242)."
+    },
+    {
+      "id": "orig.1CH.24.18",
+      "verseNumber": 18,
+      "text": "לִדְלָיָ֨הוּ֙ שְׁלֹשָׁ֣ה וְעֶשְׂרִ֔ים לְמַֽעַזְיָ֖הוּ אַרְבָּעָ֥ה וְעֶשְׂרִֽים ׃ פ Lematy: לִדְלָיָ֨הוּ֙ (1806); שְׁלֹשָׁ֣ה (7969); וְעֶשְׂרִ֔ים (6242); לְמַֽעַזְיָ֖הוּ (4590); אַרְבָּעָ֥ה (702); וְעֶשְׂרִֽים (6242)."
+    },
+    {
+      "id": "orig.1CH.24.19",
+      "verseNumber": 19,
+      "text": "אֵ֣לֶּה פְקֻדָּתָ֞ם לַעֲבֹדָתָ֗ם לָב֤וֹא לְבֵית־ יְהוָה֙ כְּמִשְׁפָּטָ֔ם בְּיַ֖ד אַהֲרֹ֣ן אֲבִיהֶ֑ם כַּאֲשֶׁ֣ר צִוָּ֔הוּ יְהוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל ׃ פ Lematy: אֵ֣לֶּה (428); פְקֻדָּתָ֞ם (6486); לַעֲבֹדָתָ֗ם (5656); לָב֤וֹא (935); לְבֵית (1004); יְהוָה֙ (3068); כְּמִשְׁפָּטָ֔ם (4941); בְּיַ֖ד (3027); אַהֲרֹ֣ן (175); אֲבִיהֶ֑ם (1); כַּאֲשֶׁ֣ר (834); צִוָּ֔הוּ (6680); יְהוָ֖ה (3068); אֱלֹהֵ֥י (430); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.1CH.24.20",
+      "verseNumber": 20,
+      "text": "וְלִבְנֵ֥י לֵוִ֖י הַנּוֹתָרִ֑ים לִבְנֵ֤י עַמְרָם֙ שֽׁוּבָאֵ֔ל לִבְנֵ֥י שׁוּבָאֵ֖ל יֶחְדְּיָֽהוּ ׃ Lematy: וְלִבְנֵ֥י (1121); לֵוִ֖י (3878); הַנּוֹתָרִ֑ים (3498); לִבְנֵ֤י (1121); עַמְרָם֙ (6019); שֽׁוּבָאֵ֔ל (7619); לִבְנֵ֥י (1121); שׁוּבָאֵ֖ל (7619); יֶחְדְּיָֽהוּ (3165)."
+    },
+    {
+      "id": "orig.1CH.24.21",
+      "verseNumber": 21,
+      "text": "לִרְחַבְיָ֑הוּ לִבְנֵ֣י רְחַבְיָ֔הוּ הָרֹ֖אשׁ יִשִּׁיָּֽה ׃ Lematy: לִרְחַבְיָ֑הוּ (7345); לִבְנֵ֣י (1121); רְחַבְיָ֔הוּ (7345); הָרֹ֖אשׁ (7218); יִשִּׁיָּֽה (3449)."
+    },
+    {
+      "id": "orig.1CH.24.22",
+      "verseNumber": 22,
+      "text": "לַיִּצְהָרִ֣י שְׁלֹמ֔וֹת לִבְנֵ֥י שְׁלֹמ֖וֹת יָֽחַת ׃ Lematy: לַיִּצְהָרִ֣י (3325); שְׁלֹמ֔וֹת (8013); לִבְנֵ֥י (1121); שְׁלֹמ֖וֹת (8013); יָֽחַת (3189)."
+    },
+    {
+      "id": "orig.1CH.24.23",
+      "verseNumber": 23,
+      "text": "וּבְנָ֖י יְרִיָּ֑הוּ אֲמַרְיָ֨הוּ֙ הַשֵּׁנִ֔י יַחֲזִיאֵל֙ הַשְּׁלִישִׁ֔י יְקַמְעָ֖ם הָרְבִיעִֽי ׃ Lematy: וּבְנָ֖י (1121); יְרִיָּ֑הוּ (3404); אֲמַרְיָ֨הוּ֙ (568); הַשֵּׁנִ֔י (8145); יַחֲזִיאֵל֙ (3166); הַשְּׁלִישִׁ֔י (7992); יְקַמְעָ֖ם (3360); הָרְבִיעִֽי (7243)."
+    },
+    {
+      "id": "orig.1CH.24.24",
+      "verseNumber": 24,
+      "text": "בְּנֵ֤י עֻזִּיאֵל֙ מִיכָ֔ה לִבְנֵ֥י מִיכָ֖ה שמור ׃ Lematy: בְּנֵ֤י (1121); עֻזִּיאֵל֙ (5816); מִיכָ֔ה (4318); לִבְנֵ֥י (1121); מִיכָ֖ה (4318); שמור (8053)."
+    },
+    {
+      "id": "orig.1CH.24.25",
+      "verseNumber": 25,
+      "text": "אֲחִ֤י מִיכָה֙ יִשִּׁיָּ֔ה לִבְנֵ֥י יִשִּׁיָּ֖ה זְכַרְיָֽהוּ ׃ Lematy: אֲחִ֤י (251); מִיכָה֙ (4318); יִשִּׁיָּ֔ה (3449); לִבְנֵ֥י (1121); יִשִּׁיָּ֖ה (3449); זְכַרְיָֽהוּ (2148)."
+    },
+    {
+      "id": "orig.1CH.24.26",
+      "verseNumber": 26,
+      "text": "בְּנֵ֤י מְרָרִי֙ מַחְלִ֣י וּמוּשִׁ֔י בְּנֵ֖י יַעֲזִיָּ֥הֽוּ בְנֽוֹ ׃ Lematy: בְּנֵ֤י (1121); מְרָרִי֙ (4847); מַחְלִ֣י (4249); וּמוּשִׁ֔י (4187); בְּנֵ֖י (1121); יַעֲזִיָּ֥הֽוּ (3269); בְנֽוֹ (1121)."
+    },
+    {
+      "id": "orig.1CH.24.27",
+      "verseNumber": 27,
+      "text": "בְּנֵ֖י מְרָרִ֑י לְיַֽעֲזִיָּ֣הֽוּ בְנ֔וֹ וְשֹׁ֥הַם וְזַכּ֖וּר וְעִבְרִֽי ׃ Lematy: בְּנֵ֖י (1121); מְרָרִ֑י (4847); לְיַֽעֲזִיָּ֣הֽוּ (3269); בְנ֔וֹ (1121); וְשֹׁ֥הַם (7719); וְזַכּ֖וּר (2139); וְעִבְרִֽי (5681)."
+    },
+    {
+      "id": "orig.1CH.24.28",
+      "verseNumber": 28,
+      "text": "לְמַחְלִי֙ אֶלְעָזָ֔ר וְלֹא־ הָ֥יָה ל֖וֹ בָּנִֽים ׃ Lematy: לְמַחְלִי֙ (4249); אֶלְעָזָ֔ר (499); וְלֹא (3808); הָ֥יָה (1961); ל֖וֹ (l); בָּנִֽים (1121)."
+    },
+    {
+      "id": "orig.1CH.24.29",
+      "verseNumber": 29,
+      "text": "לְקִ֖ישׁ בְּנֵי־ קִ֥ישׁ יְרַחְמְאֵֽל ׃ Lematy: לְקִ֖ישׁ (7027); בְּנֵי (1121); קִ֥ישׁ (7027); יְרַחְמְאֵֽל (3396)."
+    },
+    {
+      "id": "orig.1CH.24.30",
+      "verseNumber": 30,
+      "text": "וּבְנֵ֣י מוּשִׁ֔י מַחְלִ֥י וְעֵ֖דֶר וִירִימ֑וֹת אֵ֛לֶּה בְּנֵ֥י הַלְוִיִּ֖ם לְבֵ֥ית אֲבֹתֵיהֶֽם ׃ Lematy: וּבְנֵ֣י (1121); מוּשִׁ֔י (4187); מַחְלִ֥י (4249); וְעֵ֖דֶר (5740); וִירִימ֑וֹת (3406); אֵ֛לֶּה (428); בְּנֵ֥י (1121); הַלְוִיִּ֖ם (3881); לְבֵ֥ית (1004); אֲבֹתֵיהֶֽם (1)."
+    },
+    {
+      "id": "orig.1CH.24.31",
+      "verseNumber": 31,
+      "text": "וַיַּפִּילוּ֩ גַם־ הֵ֨ם גּוֹרָל֜וֹת לְעֻמַּ֣ת ׀ אֲחֵיהֶ֣ם בְּנֵֽי־ אַהֲרֹ֗ן לִפְנֵ֨י דָוִ֤יד הַמֶּ֨לֶךְ֙ וְצָד֣וֹק וַאֲחִימֶ֔לֶךְ וְרָאשֵׁי֙ הָֽאָב֔וֹת לַכֹּהֲנִ֖ים וְלַלְוִיִּ֑ם אָב֣וֹת הָרֹ֔אשׁ לְעֻמַּ֖ת אָחִ֥יו הַקָּטָֽן ׃ ס Lematy: וַיַּפִּילוּ֩ (5307); גַם (1571); הֵ֨ם (1992); גּוֹרָל֜וֹת (1486); לְעֻמַּ֣ת (5980); אֲחֵיהֶ֣ם (251); בְּנֵֽי (1121); אַהֲרֹ֗ן (175); לִפְנֵ֨י (6440); דָוִ֤יד (1732); הַמֶּ֨לֶךְ֙ (4428); וְצָד֣וֹק (6659); וַאֲחִימֶ֔לֶךְ (288); וְרָאשֵׁי֙ (7218); הָֽאָב֔וֹת (1); לַכֹּהֲנִ֖ים (3548); וְלַלְוִיִּ֑ם (3881); אָב֣וֹת (1); הָרֹ֔אשׁ (7218); לְעֻמַּ֖ת (5980); אָחִ֥יו (251); הַקָּטָֽן (6996)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.1CH.24",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: Oddziały synów Aarona → śmierć Nadaba i Abihu, Eleazar i Itamar kapłanami → podział przez Dawida, Cadoka i Achimeleka → szesnaście głów Eleazara, osiem Itamara → losy jednych z drugimi, dowódcy świętości i dowódcy Boży → zapis Szemajaha przed królem i głowami ojców → losy od Jehojariba do Maazjahu, dwudziesty czwarty → przydział służby według przepisu przez Aarona → pozostali synowie Lewiego: Amram, Rechabjahu, Jichar, Jerijahu, Uzzijel → Merari, Machli, Muszi, Jaazijahu, Kisz → losy naprzeciw synów Aarona, ojcowie głowy naprzeciw najmniejszego brata.\n- וְלִבְנֵי אַהֲרֹן מַחְלְקוֹתָם בְּנֵי אַהֲרֹן נָדָב וַאֲבִיהוּא אֶלְעָזָר וְאִיתָמָר ׃ (werset pierwszy) oddano „Oddziały synów Aarona: synowie Aarona: Nadab, Abihu, Eleazar i Itamar.” — karta decyzji.\n- וַיָּמָת נָדָב וַאֲבִיהוּא לִפְנֵי אֲבִיהֶם וּבָנִים לֹא־ הָיוּ לָהֶם וַיְכַהֲנוּ אֶלְעָזָר וְאִיתָמָר ׃ (werset drugi) oddano „Nadab i Abihu umarli przed swoim ojcem i nie mieli synów; kapłanami byli Eleazar i Itamar.” — karta decyzji.\n- וַיֶּחָלְקֵם דָּוִיד וְצָדוֹק מִן־ בְּנֵי אֶלְעָזָר וַאֲחִימֶלֶךְ מִן־ בְּנֵי אִיתָמָר לִפְקֻדָּתָם בַּעֲבֹדָתָם ׃ (werset trzeci) oddano „Podzielili ich Dawid oraz Cadok z synów Eleazara i Achimelek z synów Itamara, według ich przydziału w ich służbie.” — karta decyzji.\n- וַיִּמָּצְאוּ בְנֵי־ אֶלְעָזָר רַבִּים לְרָאשֵׁי הַגְּבָרִים מִן־ בְּנֵי אִיתָמָר וַיַּחְלְקוּם לִבְנֵי אֶלְעָזָר רָאשִׁים לְבֵית־ אָבוֹת שִׁשָּׁה עָשָׂר וְלִבְנֵי אִיתָמָר לְבֵית אֲבוֹתָם שְׁמוֹנָה ׃ (werset czwarty) oddano „Synów Eleazara znaleziono liczniejszych co do głów mężów niż synów Itamara; podzielili ich: synowie Eleazara mieli szesnaście głów domów ojców, a synowie Itamara osiem według domu ich ojców.” — karta decyzji.\n- וַיַּחְלְקוּם בְּגוֹרָלוֹת אֵלֶּה עִם־ אֵלֶּה כִּי־ הָיוּ שָׂרֵי־ קֹדֶשׁ וְשָׂרֵי הָאֱלֹהִים מִבְּנֵי אֶלְעָזָר וּבִבְנֵי אִיתָמָר ׃ ס (werset piąty) oddano „Podzielili ich losami, jednych z drugimi, bo dowódcy świętości i dowódcy Boży byli z synów Eleazara i z synów Itamara.” — karta decyzji.\n- וַיִּכְתְּבֵם שְׁמַעְיָה בֶן־ נְתַנְאֵל הַסּוֹפֵר מִן־ הַלֵּוִי לִפְנֵי הַמֶּלֶךְ וְהַשָּׂרִים וְצָדוֹק הַכֹּהֵן וַאֲחִימֶלֶךְ בֶּן־ אֶבְיָתָר וְרָאשֵׁי הָאָבוֹת לַכֹּהֲנִים וְלַלְוִיִּם בֵּית־ אָב אֶחָד אָחֻז לְאֶלְעָזָר וְאָחֻז  אָחֻז לְאִיתָמָר ׃ פ (werset szósty) oddano „Zapisał ich Szemajah, syn Netanela, pisarz z Lewiego, przed królem, dowódcami, Cadokiem kapłanem, Achimelekiem, synem Abiatara, i głowami ojców kapłanów i Lewitów; jeden dom ojca był wzięty dla Eleazara i jeden wzięty dla Itamara.” — karta decyzji.\n- וַיֵּצֵא הַגּוֹרָל הָרִאשׁוֹן לִיהוֹיָרִיב לִידַעְיָה הַשֵּׁנִי ׃ (werset siódmy) oddano „Pierwszy los wyszedł dla Jehojariba, drugi dla Jedajaha;” — karta decyzji.\n- לְחָרִם הַשְּׁלִישִׁי לִשְׂעֹרִים הָרְבִעִי ׃ (werset ósmy) oddano „trzeci dla Charima, czwarty dla Seorima;” — karta decyzji.\n- לְמַלְכִּיָּה הַחֲמִישִׁי לְמִיָּמִן הַשִּׁשִּׁי ׃ (werset dziewiąty) oddano „piąty dla Malkijaha, szósty dla Mijamina;” — karta decyzji.\n- לְהַקּוֹץ הַשְּׁבִעִי לַאֲבִיָּה הַשְּׁמִינִי ׃ (werset dziesiąty) oddano „siódmy dla Hakkoca, ósmy dla Abijaha;” — karta decyzji.\n- לְיֵשׁוּעַ הַתְּשִׁעִי לִשְׁכַנְיָהוּ הָעֲשִׂרִי ׃ (werset jedenasty) oddano „dziewiąty dla Jeszui, dziesiąty dla Szekanjahu;” — karta decyzji.\n- לְאֶלְיָשִׁיב עַשְׁתֵּי עָשָׂר לְיָקִים שְׁנֵים עָשָׂר ׃ (werset dwunasty) oddano „jedenasty dla Eljasziba, dwunasty dla Jakima;” — karta decyzji.\n- לְחֻפָּה שְׁלֹשָׁה עָשָׂר לְיֶשֶׁבְאָב אַרְבָּעָה עָשָׂר ׃ (werset trzynasty) oddano „trzynasty dla Chuppy, czternasty dla Jeszebaba;” — karta decyzji.\n- לְבִלְגָּה חֲמִשָּׁה עָשָׂר לְאִמֵּר שִׁשָּׁה עָשָׂר ׃ (werset czternasty) oddano „piętnasty dla Bilgi, szesnasty dla Immera;” — karta decyzji.\n- לְחֵזִיר שִׁבְעָה עָשָׂר לְהַפִּצֵּץ שְׁמוֹנָה עָשָׂר ׃ (werset piętnasty) oddano „siedemnasty dla Chezira, osiemnasty dla Happicceca;” — karta decyzji.\n- לִפְתַחְיָה תִּשְׁעָה עָשָׂר לִיחֶזְקֵאל הָעֶשְׂרִים ׃ (werset szesnasty) oddano „dziewiętnasty dla Petachjaha, dwudziesty dla Jecheskela;” — karta decyzji.\n- לְיָכִין אֶחָד וְעֶשְׂרִים לְגָמוּל שְׁנַיִם וְעֶשְׂרִים ׃ (werset siedemnasty) oddano „dwudziesty pierwszy dla Jakina, dwudziesty drugi dla Gamula;” — karta decyzji.\n- לִדְלָיָהוּ שְׁלֹשָׁה וְעֶשְׂרִים לְמַעַזְיָהוּ אַרְבָּעָה וְעֶשְׂרִים ׃ פ (werset osiemnasty) oddano „dwudziesty trzeci dla Delajahu, dwudziesty czwarty dla Maazjahu.” — karta decyzji.\n- אֵלֶּה פְקֻדָּתָם לַעֲבֹדָתָם לָבוֹא לְבֵית־ יְהוָה כְּמִשְׁפָּטָם בְּיַד אַהֲרֹן אֲבִיהֶם כַּאֲשֶׁר צִוָּהוּ יְהוָה אֱלֹהֵי יִשְׂרָאֵל ׃ פ (werset dziewiętnasty) oddano „Taki był ich przydział do ich służby, aby wchodzić do domu PANA według ich przepisu przez Aarona, ich ojca, jak rozkazał mu PAN, Bóg Izraela.” — karta decyzji.\n- וְלִבְנֵי לֵוִי הַנּוֹתָרִים לִבְנֵי עַמְרָם שׁוּבָאֵל לִבְנֵי שׁוּבָאֵל יֶחְדְּיָהוּ ׃ (werset dwudziesty) oddano „Pozostałym synom Lewiego: z synów Amrama Szubael; z synów Szubaela Jechdejah;” — karta decyzji.\n- לִרְחַבְיָהוּ לִבְנֵי רְחַבְיָהוּ הָרֹאשׁ יִשִּׁיָּה ׃ (werset dwudziesty pierwszy) oddano „z Rechabjahu: z synów Rechabjahu głowa Jiszijah;” — karta decyzji.\n- לַיִּצְהָרִי שְׁלֹמוֹת לִבְנֵי שְׁלֹמוֹת יָחַת ׃ (werset dwudziesty drugi) oddano „Jicharyta: Szelomot; z synów Szelomota Jachat;” — karta decyzji.\n- וּבְנָי יְרִיָּהוּ אֲמַרְיָהוּ הַשֵּׁנִי יַחֲזִיאֵל הַשְּׁלִישִׁי יְקַמְעָם הָרְבִיעִי ׃ (werset dwudziesty trzeci) oddano „synowie Jerijahu: Amarjahu, drugi; Jachazijel, trzeci; Jekameam, czwarty;” — karta decyzji.\n- Ketiw/qere w wersecie dwudziesty czwarty: ketiw שמור, qere שָׁמִֽיר („Szamir”); Przekład za qere — karta decyzji. בְּנֵי עֻזִּיאֵל מִיכָה לִבְנֵי מִיכָה שמור ׃ (werset dwudziesty czwarty) oddano „synowie Uzzijela: Mika; z synów Miki Szamir;” — karta decyzji.\n- אֲחִי מִיכָה יִשִּׁיָּה לִבְנֵי יִשִּׁיָּה זְכַרְיָהוּ ׃ (werset dwudziesty piąty) oddano „brat Miki Jiszijah; z synów Jiszijaha Zacharjah;” — karta decyzji.\n- בְּנֵי מְרָרִי מַחְלִי וּמוּשִׁי בְּנֵי יַעֲזִיָּהוּ בְנוֹ ׃ (werset dwudziesty szósty) oddano „synowie Merariego: Machli i Muszi; synowie Jaazijahu, jego syna.” — karta decyzji.\n- בְּנֵי מְרָרִי לְיַעֲזִיָּהוּ בְנוֹ וְשֹׁהַם וְזַכּוּר וְעִבְרִי ׃ (werset dwudziesty siódmy) oddano „Synowie Merariego: Jaazijahu, jego syn, oraz Szoham, Zakkur i Ibri;” — karta decyzji.\n- לְמַחְלִי אֶלְעָזָר וְלֹא־ הָיָה לוֹ בָּנִים ׃ (werset dwudziesty ósmy) oddano „z Machliego Eleazar, który nie miał synów;” — karta decyzji.\n- לְקִישׁ בְּנֵי־ קִישׁ יְרַחְמְאֵל ׃ (werset dwudziesty dziewiąty) oddano „z Kisza: synowie Kisza Jerachmeel;” — karta decyzji.\n- וּבְנֵי מוּשִׁי מַחְלִי וְעֵדֶר וִירִימוֹת אֵלֶּה בְּנֵי הַלְוִיִּם לְבֵית אֲבֹתֵיהֶם ׃ (werset trzydziesty) oddano „synowie Musziego: Machli, Eder i Jerimot. Ci byli synami Lewitów według domu ich ojców.” — karta decyzji.\n- וַיַּפִּילוּ גַם־ הֵם גּוֹרָלוֹת לְעֻמַּת  אֲחֵיהֶם בְּנֵי־ אַהֲרֹן לִפְנֵי דָוִיד הַמֶּלֶךְ וְצָדוֹק וַאֲחִימֶלֶךְ וְרָאשֵׁי הָאָבוֹת לַכֹּהֲנִים וְלַלְוִיִּם אָבוֹת הָרֹאשׁ לְעֻמַּת אָחִיו הַקָּטָן ׃ ס (werset trzydziesty pierwszy) oddano „Oni także rzucili losy naprzeciw swoich braci, synów Aarona, przed Dawidem królem, Cadokiem, Achimelekiem i głowami ojców kapłanów i Lewitów; ojcowie głowy naprzeciw jego najmniejszego brata.” — karta decyzji.\n- חֶסֶד i אַשְׁרֵי nie występują w tym rozdziale.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Oddziały synów Aarona: synowie Aarona: Nadab,… (werset pierwszy)\nPropozycja: „Oddziały synów Aarona: synowie Aarona: Nadab, Abihu, Eleazar i Itamar.” (rekomenduję). Alternatywa: „Oddziały synów Aarona: potomkowie Aarona: Nadab, Abihu, Eleazar i Itamar.”. Uzasadnienie: וְלִבְנֵי אַהֲרֹן מַחְלְקוֹתָם בְּנֵי אַהֲרֹן נָדָב וַאֲבִיהוּא אֶלְעָזָר וְאִיתָמָר ׃. Status: YELLOW.\n\n### YELLOW 2 — Nadab i Abihu umarli przed swoim ojcem i nie mieli… (werset drugi)\nPropozycja: „Nadab i Abihu umarli przed swoim ojcem i nie mieli synów; kapłanami byli Eleazar i Itamar.” (rekomenduję). Alternatywa: „Nadab i Abihu umarli przed swoim ojcem i nie mieli potomków; kapłanami byli Eleazar i Itamar.”. Uzasadnienie: וַיָּמָת נָדָב וַאֲבִיהוּא לִפְנֵי אֲבִיהֶם וּבָנִים לֹא־ הָיוּ לָהֶם וַיְכַהֲנוּ אֶלְעָזָר וְאִיתָמָר ׃. Status: YELLOW.\n\n### YELLOW 3 — Podzielili ich Dawid oraz Cadok z synów Eleazara i… (werset trzeci)\nPropozycja: „Podzielili ich Dawid oraz Cadok z synów Eleazara i Achimelek z synów Itamara, według ich przydziału w ich służbie.” (rekomenduję). Alternatywa: „Podzielili ich Dawid oraz Cadok z synów Eleazara i Achimelek z synów Itamara, według ich przydziału w ich posłudze.”. Uzasadnienie: וַיֶּחָלְקֵם דָּוִיד וְצָדוֹק מִן־ בְּנֵי אֶלְעָזָר וַאֲחִימֶלֶךְ מִן־ בְּנֵי אִיתָמָר לִפְקֻדָּתָם בַּעֲבֹדָתָם ׃. Status: YELLOW.\n\n### YELLOW 4 — Synów Eleazara znaleziono liczniejszych co do głów… (werset czwarty)\nPropozycja: „Synów Eleazara znaleziono liczniejszych co do głów mężów niż synów Itamara; podzielili ich: synowie Eleazara mieli szesnaście głów domów ojców, a synowie Itamara osiem według domu ich ojców.” (rekomenduję). Alternatywa: „Synów Eleazara znaleziono liczniejszych co do naczelników mężów niż synów Itamara; podzielili ich: synowie Eleazara mieli szesnaście głów domów ojców, a synowie Itamara osiem według domu ich ojców.”. Uzasadnienie: וַיִּמָּצְאוּ בְנֵי־ אֶלְעָזָר רַבִּים לְרָאשֵׁי הַגְּבָרִים מִן־ בְּנֵי אִיתָמָר וַיַּחְלְקוּם לִבְנֵי אֶלְעָזָר רָאשִׁים לְבֵית־ אָבוֹת שִׁשָּׁה עָשָׂר וְלִבְנֵי אִיתָמָר לְבֵית אֲבוֹתָם שְׁמוֹנָה ׃. Status: YELLOW.\n\n### YELLOW 5 — Podzielili ich losami, jednych z drugimi, bo… (werset piąty)\nPropozycja: „Podzielili ich losami, jednych z drugimi, bo dowódcy świętości i dowódcy Boży byli z synów Eleazara i z synów Itamara.” (rekomenduję). Alternatywa: „Podzielili ich losami, jednych z drugimi, bo oficerowie świętości i dowódcy Boży byli z synów Eleazara i z synów Itamara.”. Uzasadnienie: וַיַּחְלְקוּם בְּגוֹרָלוֹת אֵלֶּה עִם־ אֵלֶּה כִּי־ הָיוּ שָׂרֵי־ קֹדֶשׁ וְשָׂרֵי הָאֱלֹהִים מִבְּנֵי אֶלְעָזָר וּבִבְנֵי אִיתָמָר ׃ ס. Status: YELLOW.\n\n### YELLOW 6 — Zapisał ich Szemajah, syn Netanela, pisarz z… (werset szósty)\nPropozycja: „Zapisał ich Szemajah, syn Netanela, pisarz z Lewiego, przed królem, dowódcami, Cadokiem kapłanem, Achimelekiem, synem Abiatara, i głowami ojców kapłanów i Lewitów; jeden dom ojca był wzięty dla Eleazara i jeden wzięty dla Itamara.” (rekomenduję). Alternatywa: „Zapisał ich Szemajah, syn Netanela, pisarz z Lewiego, przed królem, dowódcami, Cadokiem kapłanem, Achimelekiem, synem Abiatara, i naczelnikami ojców kapłanów i Lewitów; jeden dom ojca był wzięty dla Eleazara i jeden wzięty dla Itamara.”. Uzasadnienie: וַיִּכְתְּבֵם שְׁמַעְיָה בֶן־ נְתַנְאֵל הַסּוֹפֵר מִן־ הַלֵּוִי לִפְנֵי הַמֶּלֶךְ וְהַשָּׂרִים וְצָדוֹק הַכֹּהֵן וַאֲחִימֶלֶךְ בֶּן־ אֶבְיָתָר וְרָאשֵׁי הָאָבוֹת לַכֹּהֲנִים וְלַלְוִיִּם בֵּית־ אָב אֶחָד אָחֻז לְאֶלְעָזָר וְאָחֻז  אָחֻז לְאִיתָמָר ׃ פ. Status: YELLOW.\n\n### YELLOW 7 — Pierwszy los wyszedł dla Jehojariba, drugi dla… (werset siódmy)\nPropozycja: „Pierwszy los wyszedł dla Jehojariba, drugi dla Jedajaha;” (rekomenduję). Alternatywa: „Pierwszy dział wyszedł dla Jehojariba, drugi dla Jedajaha;”. Uzasadnienie: וַיֵּצֵא הַגּוֹרָל הָרִאשׁוֹן לִיהוֹיָרִיב לִידַעְיָה הַשֵּׁנִי ׃. Status: YELLOW.\n\n### YELLOW 8 — trzeci dla Charima, czwarty dla Seorima; (werset ósmy)\nPropozycja: „trzeci dla Charima, czwarty dla Seorima;” (rekomenduję). Alternatywa: „trzeci dla Charima, czwarty dla Seorima (tak).”. Uzasadnienie: לְחָרִם הַשְּׁלִישִׁי לִשְׂעֹרִים הָרְבִעִי ׃. Status: YELLOW.\n\n### YELLOW 9 — piąty dla Malkijaha, szósty dla Mijamina; (werset dziewiąty)\nPropozycja: „piąty dla Malkijaha, szósty dla Mijamina;” (rekomenduję). Alternatywa: „piąty dla Malkijaha, szósty dla Mijamina (tak).”. Uzasadnienie: לְמַלְכִּיָּה הַחֲמִישִׁי לְמִיָּמִן הַשִּׁשִּׁי ׃. Status: YELLOW.\n\n### YELLOW 10 — siódmy dla Hakkoca, ósmy dla Abijaha; (werset dziesiąty)\nPropozycja: „siódmy dla Hakkoca, ósmy dla Abijaha;” (rekomenduję). Alternatywa: „siódmy dla Hakkoca, ósmy dla Abijaha (tak).”. Uzasadnienie: לְהַקּוֹץ הַשְּׁבִעִי לַאֲבִיָּה הַשְּׁמִינִי ׃. Status: YELLOW.\n\n### YELLOW 11 — dziewiąty dla Jeszui, dziesiąty dla Szekanjahu; (werset jedenasty)\nPropozycja: „dziewiąty dla Jeszui, dziesiąty dla Szekanjahu;” (rekomenduję). Alternatywa: „dziewiąty dla Jeszui, dziesiąty dla Szekanjahu (tak).”. Uzasadnienie: לְיֵשׁוּעַ הַתְּשִׁעִי לִשְׁכַנְיָהוּ הָעֲשִׂרִי ׃. Status: YELLOW.\n\n### YELLOW 12 — jedenasty dla Eljasziba, dwunasty dla Jakima; (werset dwunasty)\nPropozycja: „jedenasty dla Eljasziba, dwunasty dla Jakima;” (rekomenduję). Alternatywa: „jedenasty dla Eljasziba, dwunasty dla Jakima (tak).”. Uzasadnienie: לְאֶלְיָשִׁיב עַשְׁתֵּי עָשָׂר לְיָקִים שְׁנֵים עָשָׂר ׃. Status: YELLOW.\n\n### YELLOW 13 — trzynasty dla Chuppy, czternasty dla Jeszebaba; (werset trzynasty)\nPropozycja: „trzynasty dla Chuppy, czternasty dla Jeszebaba;” (rekomenduję). Alternatywa: „trzynasty dla Chuppy, czternasty dla Jeszebaba (tak).”. Uzasadnienie: לְחֻפָּה שְׁלֹשָׁה עָשָׂר לְיֶשֶׁבְאָב אַרְבָּעָה עָשָׂר ׃. Status: YELLOW.\n\n### YELLOW 14 — piętnasty dla Bilgi, szesnasty dla Immera; (werset czternasty)\nPropozycja: „piętnasty dla Bilgi, szesnasty dla Immera;” (rekomenduję). Alternatywa: „piętnasty dla Bilgi, szesnasty dla Immera (tak).”. Uzasadnienie: לְבִלְגָּה חֲמִשָּׁה עָשָׂר לְאִמֵּר שִׁשָּׁה עָשָׂר ׃. Status: YELLOW.\n\n### YELLOW 15 — siedemnasty dla Chezira, osiemnasty dla Happicceca; (werset piętnasty)\nPropozycja: „siedemnasty dla Chezira, osiemnasty dla Happicceca;” (rekomenduję). Alternatywa: „siedemnasty dla Chezira, osiemnasty dla Happicceca (tak).”. Uzasadnienie: לְחֵזִיר שִׁבְעָה עָשָׂר לְהַפִּצֵּץ שְׁמוֹנָה עָשָׂר ׃. Status: YELLOW.\n\n### YELLOW 16 — dziewiętnasty dla Petachjaha, dwudziesty dla… (werset szesnasty)\nPropozycja: „dziewiętnasty dla Petachjaha, dwudziesty dla Jecheskela;” (rekomenduję). Alternatywa: „dziewiętnasty dla Petachjaha, dwudziesty dla Jecheskela (tak).”. Uzasadnienie: לִפְתַחְיָה תִּשְׁעָה עָשָׂר לִיחֶזְקֵאל הָעֶשְׂרִים ׃. Status: YELLOW.\n\n### YELLOW 17 — dwudziesty pierwszy dla Jakina, dwudziesty drugi… (werset siedemnasty)\nPropozycja: „dwudziesty pierwszy dla Jakina, dwudziesty drugi dla Gamula;” (rekomenduję). Alternatywa: „dwudziesty pierwsze dla Jakina, dwudziesty drugi dla Gamula;”. Uzasadnienie: לְיָכִין אֶחָד וְעֶשְׂרִים לְגָמוּל שְׁנַיִם וְעֶשְׂרִים ׃. Status: YELLOW.\n\n### YELLOW 18 — dwudziesty trzeci dla Delajahu, dwudziesty czwarty… (werset osiemnasty)\nPropozycja: „dwudziesty trzeci dla Delajahu, dwudziesty czwarty dla Maazjahu.” (rekomenduję). Alternatywa: „dwudziesty trzeci dla Delajahu, dwudziesty czwarty dla Maazjahu (tak).”. Uzasadnienie: לִדְלָיָהוּ שְׁלֹשָׁה וְעֶשְׂרִים לְמַעַזְיָהוּ אַרְבָּעָה וְעֶשְׂרִים ׃ פ. Status: YELLOW.\n\n### YELLOW 19 — Taki był ich przydział do ich służby, aby wchodzić… (werset dziewiętnasty)\nPropozycja: „Taki był ich przydział do ich służby, aby wchodzić do domu PANA według ich przepisu przez Aarona, ich ojca, jak rozkazał mu PAN, Bóg Izraela.” (rekomenduję). Alternatywa: „Taki był ich przydział do ich posługi, aby wchodzić do domu PANA według ich przepisu przez Aarona, ich ojca, jak rozkazał mu PAN, Bóg Izraela.”. Uzasadnienie: אֵלֶּה פְקֻדָּתָם לַעֲבֹדָתָם לָבוֹא לְבֵית־ יְהוָה כְּמִשְׁפָּטָם בְּיַד אַהֲרֹן אֲבִיהֶם כַּאֲשֶׁר צִוָּהוּ יְהוָה אֱלֹהֵי יִשְׂרָאֵל ׃ פ. Status: YELLOW.\n\n### YELLOW 20 — Pozostałym synom Lewiego: z synów Amrama Szubael; z… (werset dwudziesty)\nPropozycja: „Pozostałym synom Lewiego: z synów Amrama Szubael; z synów Szubaela Jechdejah;” (rekomenduję). Alternatywa: „Pozostałym synom Lewiego: z potomków Amrama Szubael; z synów Szubaela Jechdejah;”. Uzasadnienie: וְלִבְנֵי לֵוִי הַנּוֹתָרִים לִבְנֵי עַמְרָם שׁוּבָאֵל לִבְנֵי שׁוּבָאֵל יֶחְדְּיָהוּ ׃. Status: YELLOW.\n\n### YELLOW 21 — z Rechabjahu: z synów Rechabjahu głowa Jiszijah; (werset dwudziesty pierwszy)\nPropozycja: „z Rechabjahu: z synów Rechabjahu głowa Jiszijah;” (rekomenduję). Alternatywa: „z Rechabjahu: z synów Rechabjahu naczelnik Jiszijah;”. Uzasadnienie: לִרְחַבְיָהוּ לִבְנֵי רְחַבְיָהוּ הָרֹאשׁ יִשִּׁיָּה ׃. Status: YELLOW.\n\n### YELLOW 22 — Jicharyta: Szelomot; z synów Szelomota Jachat; (werset dwudziesty drugi)\nPropozycja: „Jicharyta: Szelomot; z synów Szelomota Jachat;” (rekomenduję). Alternatywa: „Jicharyta: Szelomot; z potomków Szelomota Jachat;”. Uzasadnienie: לַיִּצְהָרִי שְׁלֹמוֹת לִבְנֵי שְׁלֹמוֹת יָחַת ׃. Status: YELLOW.\n\n### YELLOW 23 — synowie Jerijahu: Amarjahu, drugi; Jachazijel,… (werset dwudziesty trzeci)\nPropozycja: „synowie Jerijahu: Amarjahu, drugi; Jachazijel, trzeci; Jekameam, czwarty;” (rekomenduję). Alternatywa: „potomkowie Jerijahu: Amarjahu, drugi; Jachazijel, trzeci; Jekameam, czwarty;”. Uzasadnienie: וּבְנָי יְרִיָּהוּ אֲמַרְיָהוּ הַשֵּׁנִי יַחֲזִיאֵל הַשְּׁלִישִׁי יְקַמְעָם הָרְבִיעִי ׃. Status: YELLOW.\n\n### YELLOW 24 — Ketiw/qere שמור / שָׁמִֽיר (werset dwudziesty czwarty)\nPropozycja: za qere „Szamir” (rekomenduję). Alternatywa: za ketiw שמור w zapisie spółgłoskowym bez samogłosek qere. Uzasadnienie: ketiw שמור, qere שָׁמִֽיר; Przekład za qere, ketiw zachowane w warstwie Oryginał. Status: YELLOW.\n\n### YELLOW 25 — synowie Uzzijela: Mika; z synów Miki Szamir; (werset dwudziesty czwarty)\nPropozycja: „synowie Uzzijela: Mika; z synów Miki Szamir;” (rekomenduję). Alternatywa: „potomkowie Uzzijela: Mika; z synów Miki Szamir;”. Uzasadnienie: בְּנֵי עֻזִּיאֵל מִיכָה לִבְנֵי מִיכָה שמור ׃. Status: YELLOW.\n\n### YELLOW 26 — brat Miki Jiszijah; z synów Jiszijaha Zacharjah; (werset dwudziesty piąty)\nPropozycja: „brat Miki Jiszijah; z synów Jiszijaha Zacharjah;” (rekomenduję). Alternatywa: „brat Miki Jiszijah; z potomków Jiszijaha Zacharjah;”. Uzasadnienie: אֲחִי מִיכָה יִשִּׁיָּה לִבְנֵי יִשִּׁיָּה זְכַרְיָהוּ ׃. Status: YELLOW.\n\n### YELLOW 27 — synowie Merariego: Machli i Muszi; synowie… (werset dwudziesty szósty)\nPropozycja: „synowie Merariego: Machli i Muszi; synowie Jaazijahu, jego syna.” (rekomenduję). Alternatywa: „potomkowie Merariego: Machli i Muszi; synowie Jaazijahu, jego syna.”. Uzasadnienie: בְּנֵי מְרָרִי מַחְלִי וּמוּשִׁי בְּנֵי יַעֲזִיָּהוּ בְנוֹ ׃. Status: YELLOW.\n\n### YELLOW 28 — Synowie Merariego: Jaazijahu, jego syn, oraz… (werset dwudziesty siódmy)\nPropozycja: „Synowie Merariego: Jaazijahu, jego syn, oraz Szoham, Zakkur i Ibri;” (rekomenduję). Alternatywa: „Potomkowie Merariego: Jaazijahu, jego syn, oraz Szoham, Zakkur i Ibri;”. Uzasadnienie: בְּנֵי מְרָרִי לְיַעֲזִיָּהוּ בְנוֹ וְשֹׁהַם וְזַכּוּר וְעִבְרִי ׃. Status: YELLOW.\n\n### YELLOW 29 — z Machliego Eleazar, który nie miał synów; (werset dwudziesty ósmy)\nPropozycja: „z Machliego Eleazar, który nie miał synów;” (rekomenduję). Alternatywa: „z Machliego Eleazar, który nie miał potomków;”. Uzasadnienie: לְמַחְלִי אֶלְעָזָר וְלֹא־ הָיָה לוֹ בָּנִים ׃. Status: YELLOW.\n\n### YELLOW 30 — z Kisza: synowie Kisza Jerachmeel; (werset dwudziesty dziewiąty)\nPropozycja: „z Kisza: synowie Kisza Jerachmeel;” (rekomenduję). Alternatywa: „z Kisza: potomkowie Kisza Jerachmeel;”. Uzasadnienie: לְקִישׁ בְּנֵי־ קִישׁ יְרַחְמְאֵל ׃. Status: YELLOW.\n\n### YELLOW 31 — synowie Musziego: Machli, Eder i Jerimot. Ci byli… (werset trzydziesty)\nPropozycja: „synowie Musziego: Machli, Eder i Jerimot. Ci byli synami Lewitów według domu ich ojców.” (rekomenduję). Alternatywa: „potomkowie Musziego: Machli, Eder i Jerimot. Ci byli synami Lewitów według domu ich ojców.”. Uzasadnienie: וּבְנֵי מוּשִׁי מַחְלִי וְעֵדֶר וִירִימוֹת אֵלֶּה בְּנֵי הַלְוִיִּם לְבֵית אֲבֹתֵיהֶם ׃. Status: YELLOW.\n\n### YELLOW 32 — Oni także rzucili losy naprzeciw swoich braci,… (werset trzydziesty pierwszy)\nPropozycja: „Oni także rzucili losy naprzeciw swoich braci, synów Aarona, przed Dawidem królem, Cadokiem, Achimelekiem i głowami ojców kapłanów i Lewitów; ojcowie głowy naprzeciw jego najmniejszego brata.” (rekomenduję). Alternatywa: „Oni także rzucili losy naprzeciw swoich braci, synów Aarona, przed Dawidem królem, Cadokiem, Achimelekiem i naczelnikami ojców kapłanów i Lewitów; ojcowie głowy naprzeciw jego najmniejszego brata.”. Uzasadnienie: וַיַּפִּילוּ גַם־ הֵם גּוֹרָלוֹת לְעֻמַּת  אֲחֵיהֶם בְּנֵי־ אַהֲרֹן לִפְנֵי דָוִיד הַמֶּלֶךְ וְצָדוֹק וַאֲחִימֶלֶךְ וְרָאשֵׁי הָאָבוֹת לַכֹּהֲנִים וְלַלְוִיִּם אָבוֹת הָרֹאשׁ לְעֻמַּת אָחִיו הַקָּטָן ׃ ס. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapisy ketiw/qere odnotowane w warstwach Oryginału i Głębi oraz na kartach decyzji."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.1CH.24",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nLosy porządkują służbę bez walki o pierwszeństwo: szesnaście i osiem domów staje obok siebie przed PANEM, a najmniejszy brat nie znika z zapisu. Porządek Boga chroni także tych, których łatwo przeoczyć.\n\nPytania: Czy przyjmuję miejsce, które Bóg mi wyznacza, bez porównywania się z innymi? Kogo najmniejszego dziś zauważę?\n\nGest na dziś: Podziękuj dziś osobie, której cicha służba zwykle pozostaje niezauważona.\n\nModlitwa: PANIE, ucz mnie pokory w służbie i radości z miejsca, które mi dajesz. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
