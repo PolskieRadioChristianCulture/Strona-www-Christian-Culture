@@ -1,0 +1,770 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "NUM",
+  "slug": "liczb",
+  "bookName": "Czwarta Księga Mojżeszowa",
+  "shortRef": "Lb 1",
+  "chapter": 1,
+  "chapterTitle": "Czwarta Księga Mojżeszowa — Rozdział 1",
+  "expectedVerseCount": 54,
+  "edition": "bcc-pl",
+  "revision": "0.11.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-LEV11-27-NUM1-3"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/4-mojzeszowa/1/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Polecenie spisu",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Przywódcy pokoleń",
+      "startVerse": 5,
+      "endVerse": 19
+    },
+    {
+      "title": "Liczby policzonych",
+      "startVerse": 20,
+      "endVerse": 46
+    },
+    {
+      "title": "Lewici przy przybytku świadectwa",
+      "startVerse": 47,
+      "endVerse": 54
+    }
+  ],
+  "verses": [
+    {
+      "id": "NUM.1.1",
+      "number": 1,
+      "text": "PAN przemówił do Mojżesza na pustyni Synaj, w namiocie spotkania, pierwszego dnia drugiego miesiąca, w drugim roku po ich wyjściu z ziemi egipskiej, mówiąc:",
+      "sourceRefs": [
+        "orig.NUM.1.1"
+      ]
+    },
+    {
+      "id": "NUM.1.2",
+      "number": 2,
+      "text": "„Policzcie całe zgromadzenie synów Izraela według ich rodzin, według domu ich ojców, w liczbie imion, każdego mężczyznę, według ich głów,",
+      "sourceRefs": [
+        "orig.NUM.1.2"
+      ]
+    },
+    {
+      "id": "NUM.1.3",
+      "number": 3,
+      "text": "od dwudziestu lat wzwyż, każdego wychodzącego do wojska w Izraelu; policzcie ich według ich zastępów, ty i Aaron.",
+      "sourceRefs": [
+        "orig.NUM.1.3"
+      ]
+    },
+    {
+      "id": "NUM.1.4",
+      "number": 4,
+      "text": "Z wami będzie po jednym człowieku z każdego pokolenia, człowieku, który jest głową domu swoich ojców.",
+      "sourceRefs": [
+        "orig.NUM.1.4"
+      ]
+    },
+    {
+      "id": "NUM.1.5",
+      "number": 5,
+      "text": "To są imiona ludzi, którzy staną z wami: dla Rubena — Elicur, syn Szedeura;",
+      "sourceRefs": [
+        "orig.NUM.1.5"
+      ]
+    },
+    {
+      "id": "NUM.1.6",
+      "number": 6,
+      "text": "dla Symeona — Szelumiel, syn Curiszaddaja;",
+      "sourceRefs": [
+        "orig.NUM.1.6"
+      ]
+    },
+    {
+      "id": "NUM.1.7",
+      "number": 7,
+      "text": "dla Judy — Nachszon, syn Amminadaba;",
+      "sourceRefs": [
+        "orig.NUM.1.7"
+      ]
+    },
+    {
+      "id": "NUM.1.8",
+      "number": 8,
+      "text": "dla Issachara — Netaneel, syn Cuara;",
+      "sourceRefs": [
+        "orig.NUM.1.8"
+      ]
+    },
+    {
+      "id": "NUM.1.9",
+      "number": 9,
+      "text": "dla Zebulona — Eliab, syn Chelona;",
+      "sourceRefs": [
+        "orig.NUM.1.9"
+      ]
+    },
+    {
+      "id": "NUM.1.10",
+      "number": 10,
+      "text": "dla synów Józefa: dla Efraima — Eliszama, syn Ammihuda; dla Manassesa — Gamliel, syn Pedahcura;",
+      "sourceRefs": [
+        "orig.NUM.1.10"
+      ]
+    },
+    {
+      "id": "NUM.1.11",
+      "number": 11,
+      "text": "dla Beniamina — Abidan, syn Gideoniego;",
+      "sourceRefs": [
+        "orig.NUM.1.11"
+      ]
+    },
+    {
+      "id": "NUM.1.12",
+      "number": 12,
+      "text": "dla Dana — Achiezer, syn Ammiszaddaja;",
+      "sourceRefs": [
+        "orig.NUM.1.12"
+      ]
+    },
+    {
+      "id": "NUM.1.13",
+      "number": 13,
+      "text": "dla Aszera — Pagiel, syn Okrana;",
+      "sourceRefs": [
+        "orig.NUM.1.13"
+      ]
+    },
+    {
+      "id": "NUM.1.14",
+      "number": 14,
+      "text": "dla Gada — Eliasaf, syn Deuela;",
+      "sourceRefs": [
+        "orig.NUM.1.14"
+      ]
+    },
+    {
+      "id": "NUM.1.15",
+      "number": 15,
+      "text": "dla Naftalego — Achira, syn Enana”.",
+      "sourceRefs": [
+        "orig.NUM.1.15"
+      ]
+    },
+    {
+      "id": "NUM.1.16",
+      "number": 16,
+      "text": "Ci są powołani zgromadzenia, książęta pokoleń swoich ojców, głowy tysięcy Izraela.",
+      "sourceRefs": [
+        "orig.NUM.1.16"
+      ]
+    },
+    {
+      "id": "NUM.1.17",
+      "number": 17,
+      "text": "Mojżesz i Aaron wzięli tych ludzi, którzy zostali wymienieni z imienia,",
+      "sourceRefs": [
+        "orig.NUM.1.17"
+      ]
+    },
+    {
+      "id": "NUM.1.18",
+      "number": 18,
+      "text": "i zgromadzili całe zgromadzenie pierwszego dnia drugiego miesiąca; a oni zgłosili swoje rodowody według swoich rodzin, według domu swoich ojców, w liczbie imion, od dwudziestu lat wzwyż, według ich głów,",
+      "sourceRefs": [
+        "orig.NUM.1.18"
+      ]
+    },
+    {
+      "id": "NUM.1.19",
+      "number": 19,
+      "text": "jak PAN nakazał Mojżeszowi; i policzył ich na pustyni Synaj.",
+      "sourceRefs": [
+        "orig.NUM.1.19"
+      ]
+    },
+    {
+      "id": "NUM.1.20",
+      "number": 20,
+      "text": "Synowie Rubena, pierworodnego Izraela, według ich rodowodów, według ich rodzin, według domu ich ojców, w liczbie imion, według ich głów, każdy mężczyzna od dwudziestu lat wzwyż, każdy wychodzący do wojska —",
+      "sourceRefs": [
+        "orig.NUM.1.20"
+      ]
+    },
+    {
+      "id": "NUM.1.21",
+      "number": 21,
+      "text": "policzonych z pokolenia Rubena było czterdzieści sześć tysięcy pięćset.",
+      "sourceRefs": [
+        "orig.NUM.1.21"
+      ]
+    },
+    {
+      "id": "NUM.1.22",
+      "number": 22,
+      "text": "Synowie Symeona, według ich rodowodów, według ich rodzin, według domu ich ojców, jego policzonych, w liczbie imion, według ich głów, każdy mężczyzna od dwudziestu lat wzwyż, każdy wychodzący do wojska —",
+      "sourceRefs": [
+        "orig.NUM.1.22"
+      ]
+    },
+    {
+      "id": "NUM.1.23",
+      "number": 23,
+      "text": "policzonych z pokolenia Symeona było pięćdziesiąt dziewięć tysięcy trzysta.",
+      "sourceRefs": [
+        "orig.NUM.1.23"
+      ]
+    },
+    {
+      "id": "NUM.1.24",
+      "number": 24,
+      "text": "Synowie Gada, według ich rodowodów, według ich rodzin, według domu ich ojców, w liczbie imion, od dwudziestu lat wzwyż, każdy wychodzący do wojska —",
+      "sourceRefs": [
+        "orig.NUM.1.24"
+      ]
+    },
+    {
+      "id": "NUM.1.25",
+      "number": 25,
+      "text": "policzonych z pokolenia Gada było czterdzieści pięć tysięcy sześćset pięćdziesiąt.",
+      "sourceRefs": [
+        "orig.NUM.1.25"
+      ]
+    },
+    {
+      "id": "NUM.1.26",
+      "number": 26,
+      "text": "Synowie Judy, według ich rodowodów, według ich rodzin, według domu ich ojców, w liczbie imion, od dwudziestu lat wzwyż, każdy wychodzący do wojska —",
+      "sourceRefs": [
+        "orig.NUM.1.26"
+      ]
+    },
+    {
+      "id": "NUM.1.27",
+      "number": 27,
+      "text": "policzonych z pokolenia Judy było siedemdziesiąt cztery tysiące sześćset.",
+      "sourceRefs": [
+        "orig.NUM.1.27"
+      ]
+    },
+    {
+      "id": "NUM.1.28",
+      "number": 28,
+      "text": "Synowie Issachara, według ich rodowodów, według ich rodzin, według domu ich ojców, w liczbie imion, od dwudziestu lat wzwyż, każdy wychodzący do wojska —",
+      "sourceRefs": [
+        "orig.NUM.1.28"
+      ]
+    },
+    {
+      "id": "NUM.1.29",
+      "number": 29,
+      "text": "policzonych z pokolenia Issachara było pięćdziesiąt cztery tysiące czterysta.",
+      "sourceRefs": [
+        "orig.NUM.1.29"
+      ]
+    },
+    {
+      "id": "NUM.1.30",
+      "number": 30,
+      "text": "Synowie Zebulona, według ich rodowodów, według ich rodzin, według domu ich ojców, w liczbie imion, od dwudziestu lat wzwyż, każdy wychodzący do wojska —",
+      "sourceRefs": [
+        "orig.NUM.1.30"
+      ]
+    },
+    {
+      "id": "NUM.1.31",
+      "number": 31,
+      "text": "policzonych z pokolenia Zebulona było pięćdziesiąt siedem tysięcy czterysta.",
+      "sourceRefs": [
+        "orig.NUM.1.31"
+      ]
+    },
+    {
+      "id": "NUM.1.32",
+      "number": 32,
+      "text": "Synowie Józefa, synowie Efraima, według ich rodowodów, według ich rodzin, według domu ich ojców, w liczbie imion, od dwudziestu lat wzwyż, każdy wychodzący do wojska —",
+      "sourceRefs": [
+        "orig.NUM.1.32"
+      ]
+    },
+    {
+      "id": "NUM.1.33",
+      "number": 33,
+      "text": "policzonych z pokolenia Efraima było czterdzieści tysięcy pięćset.",
+      "sourceRefs": [
+        "orig.NUM.1.33"
+      ]
+    },
+    {
+      "id": "NUM.1.34",
+      "number": 34,
+      "text": "Synowie Manassesa, według ich rodowodów, według ich rodzin, według domu ich ojców, w liczbie imion, od dwudziestu lat wzwyż, każdy wychodzący do wojska —",
+      "sourceRefs": [
+        "orig.NUM.1.34"
+      ]
+    },
+    {
+      "id": "NUM.1.35",
+      "number": 35,
+      "text": "policzonych z pokolenia Manassesa było trzydzieści dwa tysiące dwieście.",
+      "sourceRefs": [
+        "orig.NUM.1.35"
+      ]
+    },
+    {
+      "id": "NUM.1.36",
+      "number": 36,
+      "text": "Synowie Beniamina, według ich rodowodów, według ich rodzin, według domu ich ojców, w liczbie imion, od dwudziestu lat wzwyż, każdy wychodzący do wojska —",
+      "sourceRefs": [
+        "orig.NUM.1.36"
+      ]
+    },
+    {
+      "id": "NUM.1.37",
+      "number": 37,
+      "text": "policzonych z pokolenia Beniamina było trzydzieści pięć tysięcy czterysta.",
+      "sourceRefs": [
+        "orig.NUM.1.37"
+      ]
+    },
+    {
+      "id": "NUM.1.38",
+      "number": 38,
+      "text": "Synowie Dana, według ich rodowodów, według ich rodzin, według domu ich ojców, w liczbie imion, od dwudziestu lat wzwyż, każdy wychodzący do wojska —",
+      "sourceRefs": [
+        "orig.NUM.1.38"
+      ]
+    },
+    {
+      "id": "NUM.1.39",
+      "number": 39,
+      "text": "policzonych z pokolenia Dana było sześćdziesiąt dwa tysiące siedemset.",
+      "sourceRefs": [
+        "orig.NUM.1.39"
+      ]
+    },
+    {
+      "id": "NUM.1.40",
+      "number": 40,
+      "text": "Synowie Aszera, według ich rodowodów, według ich rodzin, według domu ich ojców, w liczbie imion, od dwudziestu lat wzwyż, każdy wychodzący do wojska —",
+      "sourceRefs": [
+        "orig.NUM.1.40"
+      ]
+    },
+    {
+      "id": "NUM.1.41",
+      "number": 41,
+      "text": "policzonych z pokolenia Aszera było czterdzieści jeden tysięcy pięćset.",
+      "sourceRefs": [
+        "orig.NUM.1.41"
+      ]
+    },
+    {
+      "id": "NUM.1.42",
+      "number": 42,
+      "text": "Synowie Naftalego, według ich rodowodów, według ich rodzin, według domu ich ojców, w liczbie imion, od dwudziestu lat wzwyż, każdy wychodzący do wojska —",
+      "sourceRefs": [
+        "orig.NUM.1.42"
+      ]
+    },
+    {
+      "id": "NUM.1.43",
+      "number": 43,
+      "text": "policzonych z pokolenia Naftalego było pięćdziesiąt trzy tysiące czterysta.",
+      "sourceRefs": [
+        "orig.NUM.1.43"
+      ]
+    },
+    {
+      "id": "NUM.1.44",
+      "number": 44,
+      "text": "Ci są policzonymi, których policzyli Mojżesz i Aaron oraz książęta Izraela, dwunastu ludzi; po jednym człowieku na dom swoich ojców byli.",
+      "sourceRefs": [
+        "orig.NUM.1.44"
+      ]
+    },
+    {
+      "id": "NUM.1.45",
+      "number": 45,
+      "text": "Wszystkich policzonych spośród synów Izraela, według domu ich ojców, od dwudziestu lat wzwyż, każdego wychodzącego do wojska w Izraelu —",
+      "sourceRefs": [
+        "orig.NUM.1.45"
+      ]
+    },
+    {
+      "id": "NUM.1.46",
+      "number": 46,
+      "text": "wszystkich policzonych było sześćset trzy tysiące pięćset pięćdziesiąt.",
+      "sourceRefs": [
+        "orig.NUM.1.46"
+      ]
+    },
+    {
+      "id": "NUM.1.47",
+      "number": 47,
+      "text": "Lewici zaś, według pokolenia swoich ojców, nie zostali policzeni pośród nich.",
+      "sourceRefs": [
+        "orig.NUM.1.47"
+      ]
+    },
+    {
+      "id": "NUM.1.48",
+      "number": 48,
+      "text": "PAN przemówił do Mojżesza, mówiąc:",
+      "sourceRefs": [
+        "orig.NUM.1.48"
+      ]
+    },
+    {
+      "id": "NUM.1.49",
+      "number": 49,
+      "text": "„Tylko pokolenia Lewiego nie licz i nie podnoś ich głowy pośród synów Izraela,",
+      "sourceRefs": [
+        "orig.NUM.1.49"
+      ]
+    },
+    {
+      "id": "NUM.1.50",
+      "number": 50,
+      "text": "lecz ustanów Lewitów nad przybytkiem świadectwa i nad wszystkimi jego sprzętami i nad wszystkim, co do niego należy; oni będą nosić przybytek i wszystkie jego sprzęty, oni będą przy nim służyć i wokół przybytku będą obozować.",
+      "sourceRefs": [
+        "orig.NUM.1.50"
+      ]
+    },
+    {
+      "id": "NUM.1.51",
+      "number": 51,
+      "text": "Gdy przybytek będzie ruszał, Lewici go rozbiorą, a gdy przybytek będzie obozował, Lewici go postawią; obcy zaś, który się zbliży, zostanie uśmiercony.",
+      "sourceRefs": [
+        "orig.NUM.1.51"
+      ]
+    },
+    {
+      "id": "NUM.1.52",
+      "number": 52,
+      "text": "Synowie Izraela będą obozować każdy przy swoim obozie i każdy przy swoim sztandarze, według ich zastępów.",
+      "sourceRefs": [
+        "orig.NUM.1.52"
+      ]
+    },
+    {
+      "id": "NUM.1.53",
+      "number": 53,
+      "text": "Lewici zaś będą obozować wokół przybytku świadectwa, aby nie było gniewu na zgromadzenie synów Izraela; Lewici będą strzec służby przybytku świadectwa”.",
+      "sourceRefs": [
+        "orig.NUM.1.53"
+      ]
+    },
+    {
+      "id": "NUM.1.54",
+      "number": 54,
+      "text": "Synowie Izraela uczynili według wszystkiego, co PAN nakazał Mojżeszowi; tak uczynili.",
+      "sourceRefs": [
+        "orig.NUM.1.54"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.NUM.1.1",
+      "verseNumber": 1,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה בְּמִדְבַּר סִינַי בְּאֹהֶל מוֹעֵד בְּאֶחָד לַחֹדֶשׁ הַשֵּׁנִי בַּשָּׁנָה הַשֵּׁנִית לְצֵאתָם מֵאֶרֶץ מִצְרַיִם לֵאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); בְּמִדְבַּר (4057); סִינַי (5514); בְּאֹהֶל (168); מוֹעֵד (4150); בְּאֶחָד (259); לַחֹדֶשׁ (2320); הַשֵּׁנִי (8145); בַּשָּׁנָה (8141); הַשֵּׁנִית (8145); לְצֵאתָם (3318); מֵאֶרֶץ (776); מִצְרַיִם (4714); לֵאמֹֽר (559)."
+    },
+    {
+      "id": "orig.NUM.1.2",
+      "verseNumber": 2,
+      "text": "שְׂאוּ אֶת־רֹאשׁ כָּל־עֲדַת בְּנֵֽי־יִשְׂרָאֵל לְמִשְׁפְּחֹתָם לְבֵית אֲבֹתָם בְּמִסְפַּר שֵׁמוֹת כָּל־זָכָר לְגֻלְגְּלֹתָֽם ׃ Lematy: שְׂאוּ (5375); אֶת (853); רֹאשׁ (7218); כָּל (3605); עֲדַת (5712); בְּנֵֽי (1121); יִשְׂרָאֵל (3478); לְמִשְׁפְּחֹתָם (4940); לְבֵית (1004); אֲבֹתָם (1); בְּמִסְפַּר (4557); שֵׁמוֹת (8034); כָּל (3605); זָכָר (2145); לְגֻלְגְּלֹתָֽם (1538)."
+    },
+    {
+      "id": "orig.NUM.1.3",
+      "verseNumber": 3,
+      "text": "מִבֶּן עֶשְׂרִים שָׁנָה וָמַעְלָה כָּל־יֹצֵא צָבָא בְּיִשְׂרָאֵל תִּפְקְדוּ אֹתָם לְצִבְאֹתָם אַתָּה וְאַהֲרֹֽן ׃ Lematy: מִבֶּן (1121); עֶשְׂרִים (6242); שָׁנָה (8141); וָמַעְלָה (4605); כָּל (3605); יֹצֵא (3318); צָבָא (6635); בְּיִשְׂרָאֵל (3478); תִּפְקְדוּ (6485); אֹתָם (853); לְצִבְאֹתָם (6635); אַתָּה (859); וְאַהֲרֹֽן (175)."
+    },
+    {
+      "id": "orig.NUM.1.4",
+      "verseNumber": 4,
+      "text": "וְאִתְּכֶם יִהְיוּ אִישׁ אִישׁ לַמַּטֶּה אִישׁ רֹאשׁ לְבֵית־אֲבֹתָיו הֽוּא ׃ Lematy: וְאִתְּכֶם (854); יִהְיוּ (1961); אִישׁ (376); אִישׁ (376); לַמַּטֶּה (4294); אִישׁ (376); רֹאשׁ (7218); לְבֵית (1004); אֲבֹתָיו (1); הֽוּא (1931)."
+    },
+    {
+      "id": "orig.NUM.1.5",
+      "verseNumber": 5,
+      "text": "וְאֵלֶּה שְׁמוֹת הָֽאֲנָשִׁים אֲשֶׁר יַֽעַמְדוּ אִתְּכֶם לִרְאוּבֵן אֱלִיצוּר בֶּן־שְׁדֵיאֽוּר ׃ Lematy: וְאֵלֶּה (428); שְׁמוֹת (8034); הָֽאֲנָשִׁים (376); אֲשֶׁר (834); יַֽעַמְדוּ (5975); אִתְּכֶם (854); לִרְאוּבֵן (7205); אֱלִיצוּר (468); בֶּן (1121); שְׁדֵיאֽוּר (7707)."
+    },
+    {
+      "id": "orig.NUM.1.6",
+      "verseNumber": 6,
+      "text": "לְשִׁמְעוֹן שְׁלֻמִיאֵל בֶּן־צוּרִֽישַׁדָּֽי ׃ Lematy: לְשִׁמְעוֹן (8095); שְׁלֻמִיאֵל (8017); בֶּן (1121); צוּרִֽישַׁדָּֽי (6701)."
+    },
+    {
+      "id": "orig.NUM.1.7",
+      "verseNumber": 7,
+      "text": "לִֽיהוּדָה נַחְשׁוֹן בֶּן־עַמִּינָדָֽב ׃ Lematy: לִֽיהוּדָה (3063); נַחְשׁוֹן (5177); בֶּן (1121); עַמִּינָדָֽב (5992)."
+    },
+    {
+      "id": "orig.NUM.1.8",
+      "verseNumber": 8,
+      "text": "לְיִשָּׂשכָר נְתַנְאֵל בֶּן־צוּעָֽר ׃ Lematy: לְיִשָּׂשכָר (3485); נְתַנְאֵל (5417); בֶּן (1121); צוּעָֽר (6686)."
+    },
+    {
+      "id": "orig.NUM.1.9",
+      "verseNumber": 9,
+      "text": "לִזְבוּלֻן אֱלִיאָב בֶּן־חֵלֹֽן ׃ Lematy: לִזְבוּלֻן (2074); אֱלִיאָב (446); בֶּן (1121); חֵלֹֽן (2497)."
+    },
+    {
+      "id": "orig.NUM.1.10",
+      "verseNumber": 10,
+      "text": "לִבְנֵי יוֹסֵף לְאֶפְרַיִם אֱלִישָׁמָע בֶּן־עַמִּיהוּד לִמְנַשֶּׁה גַּמְלִיאֵל בֶּן־פְּדָהצֽוּר ׃ Lematy: לִבְנֵי (1121); יוֹסֵף (3130); לְאֶפְרַיִם (669); אֱלִישָׁמָע (476); בֶּן (1121); עַמִּיהוּד (5989); לִמְנַשֶּׁה (4519); גַּמְלִיאֵל (1583); בֶּן (1121); פְּדָהצֽוּר (6301)."
+    },
+    {
+      "id": "orig.NUM.1.11",
+      "verseNumber": 11,
+      "text": "לְבִנְיָמִן אֲבִידָן בֶּן־גִּדְעֹנִֽי ׃ Lematy: לְבִנְיָמִן (1144); אֲבִידָן (27); בֶּן (1121); גִּדְעֹנִֽי (1441)."
+    },
+    {
+      "id": "orig.NUM.1.12",
+      "verseNumber": 12,
+      "text": "לְדָן אֲחִיעֶזֶר בֶּן־עַמִּֽישַׁדָּֽי ׃ Lematy: לְדָן (1835); אֲחִיעֶזֶר (295); בֶּן (1121); עַמִּֽישַׁדָּֽי (5996)."
+    },
+    {
+      "id": "orig.NUM.1.13",
+      "verseNumber": 13,
+      "text": "לְאָשֵׁר פַּגְעִיאֵל בֶּן־עָכְרָֽן ׃ Lematy: לְאָשֵׁר (836); פַּגְעִיאֵל (6295); בֶּן (1121); עָכְרָֽן (5918)."
+    },
+    {
+      "id": "orig.NUM.1.14",
+      "verseNumber": 14,
+      "text": "לְגָד אֶלְיָסָף בֶּן־דְּעוּאֵֽל ׃ Lematy: לְגָד (1410); אֶלְיָסָף (460); בֶּן (1121); דְּעוּאֵֽל (1845)."
+    },
+    {
+      "id": "orig.NUM.1.15",
+      "verseNumber": 15,
+      "text": "לְנַפְתָּלִי אֲחִירַע בֶּן־עֵינָֽן ׃ Lematy: לְנַפְתָּלִי (5321); אֲחִירַע (299); בֶּן (1121); עֵינָֽן (5881)."
+    },
+    {
+      "id": "orig.NUM.1.16",
+      "verseNumber": 16,
+      "text": "אֵלֶּה קריאי [qere: קְרוּאֵי] הָעֵדָה נְשִׂיאֵי מַטּוֹת אֲבוֹתָם רָאשֵׁי אַלְפֵי יִשְׂרָאֵל הֵֽם ׃ Lematy: אֵלֶּה (428); קריאי [qere: קְרוּאֵי] (7148; qere 7121); הָעֵדָה (5712); נְשִׂיאֵי (5387); מַטּוֹת (4294); אֲבוֹתָם (1); רָאשֵׁי (7218); אַלְפֵי (505); יִשְׂרָאֵל (3478); הֵֽם (1992)."
+    },
+    {
+      "id": "orig.NUM.1.17",
+      "verseNumber": 17,
+      "text": "וַיִּקַּח מֹשֶׁה וְאַהֲרֹן אֵת הָאֲנָשִׁים הָאֵלֶּה אֲשֶׁר נִקְּבוּ בְּשֵׁמֽוֹת ׃ Lematy: וַיִּקַּח (3947); מֹשֶׁה (4872); וְאַהֲרֹן (175); אֵת (853); הָאֲנָשִׁים (376); הָאֵלֶּה (428); אֲשֶׁר (834); נִקְּבוּ (5344); בְּשֵׁמֽוֹת (8034)."
+    },
+    {
+      "id": "orig.NUM.1.18",
+      "verseNumber": 18,
+      "text": "וְאֵת כָּל־הָעֵדָה הִקְהִילוּ בְּאֶחָד לַחֹדֶשׁ הַשֵּׁנִי וַיִּתְיַֽלְדוּ עַל־מִשְׁפְּחֹתָם לְבֵית אֲבֹתָם בְּמִסְפַּר שֵׁמוֹת מִבֶּן עֶשְׂרִים שָׁנָה וָמַעְלָה לְגֻלְגְּלֹתָֽם ׃ Lematy: וְאֵת (853); כָּל (3605); הָעֵדָה (5712); הִקְהִילוּ (6950); בְּאֶחָד (259); לַחֹדֶשׁ (2320); הַשֵּׁנִי (8145); וַיִּתְיַֽלְדוּ (3205); עַל (5921); מִשְׁפְּחֹתָם (4940); לְבֵית (1004); אֲבֹתָם (1); בְּמִסְפַּר (4557); שֵׁמוֹת (8034); מִבֶּן (1121); עֶשְׂרִים (6242); שָׁנָה (8141); וָמַעְלָה (4605); לְגֻלְגְּלֹתָֽם (1538)."
+    },
+    {
+      "id": "orig.NUM.1.19",
+      "verseNumber": 19,
+      "text": "כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה וַֽיִּפְקְדֵם בְּמִדְבַּר סִינָֽי ׃ פ Lematy: כַּאֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); אֶת (853); מֹשֶׁה (4872); וַֽיִּפְקְדֵם (6485); בְּמִדְבַּר (4057); סִינָֽי (5514)."
+    },
+    {
+      "id": "orig.NUM.1.20",
+      "verseNumber": 20,
+      "text": "וַיִּהְיוּ בְנֵֽי־רְאוּבֵן בְּכֹר יִשְׂרָאֵל תּוֹלְדֹתָם לְמִשְׁפְּחֹתָם לְבֵית אֲבֹתָם בְּמִסְפַּר שֵׁמוֹת לְגֻלְגְּלֹתָם כָּל־זָכָר מִבֶּן עֶשְׂרִים שָׁנָה וָמַעְלָה כֹּל יֹצֵא צָבָֽא ׃ Lematy: וַיִּהְיוּ (1961); בְנֵֽי (1121); רְאוּבֵן (7205); בְּכֹר (1060); יִשְׂרָאֵל (3478); תּוֹלְדֹתָם (8435); לְמִשְׁפְּחֹתָם (4940); לְבֵית (1004); אֲבֹתָם (1); בְּמִסְפַּר (4557); שֵׁמוֹת (8034); לְגֻלְגְּלֹתָם (1538); כָּל (3605); זָכָר (2145); מִבֶּן (1121); עֶשְׂרִים (6242); שָׁנָה (8141); וָמַעְלָה (4605); כֹּל (3605); יֹצֵא (3318); צָבָֽא (6635)."
+    },
+    {
+      "id": "orig.NUM.1.21",
+      "verseNumber": 21,
+      "text": "פְּקֻדֵיהֶם לְמַטֵּה רְאוּבֵן שִׁשָּׁה וְאַרְבָּעִים אֶלֶף וַחֲמֵשׁ מֵאֽוֹת ׃ פ Lematy: פְּקֻדֵיהֶם (6485); לְמַטֵּה (4294); רְאוּבֵן (7205); שִׁשָּׁה (8337); וְאַרְבָּעִים (705); אֶלֶף (505); וַחֲמֵשׁ (2568); מֵאֽוֹת (3967)."
+    },
+    {
+      "id": "orig.NUM.1.22",
+      "verseNumber": 22,
+      "text": "לִבְנֵי שִׁמְעוֹן תּוֹלְדֹתָם לְמִשְׁפְּחֹתָם לְבֵית אֲבֹתָם פְּקֻדָיו בְּמִסְפַּר שֵׁמוֹת לְגֻלְגְּלֹתָם כָּל־זָכָר מִבֶּן עֶשְׂרִים שָׁנָה וָמַעְלָה כֹּל יֹצֵא צָבָֽא ׃ Lematy: לִבְנֵי (1121); שִׁמְעוֹן (8095); תּוֹלְדֹתָם (8435); לְמִשְׁפְּחֹתָם (4940); לְבֵית (1004); אֲבֹתָם (1); פְּקֻדָיו (6485); בְּמִסְפַּר (4557); שֵׁמוֹת (8034); לְגֻלְגְּלֹתָם (1538); כָּל (3605); זָכָר (2145); מִבֶּן (1121); עֶשְׂרִים (6242); שָׁנָה (8141); וָמַעְלָה (4605); כֹּל (3605); יֹצֵא (3318); צָבָֽא (6635)."
+    },
+    {
+      "id": "orig.NUM.1.23",
+      "verseNumber": 23,
+      "text": "פְּקֻדֵיהֶם לְמַטֵּה שִׁמְעוֹן תִּשְׁעָה וַחֲמִשִּׁים אֶלֶף וּשְׁלֹשׁ מֵאֽוֹת ׃ פ Lematy: פְּקֻדֵיהֶם (6485); לְמַטֵּה (4294); שִׁמְעוֹן (8095); תִּשְׁעָה (8672); וַחֲמִשִּׁים (2572); אֶלֶף (505); וּשְׁלֹשׁ (7969); מֵאֽוֹת (3967)."
+    },
+    {
+      "id": "orig.NUM.1.24",
+      "verseNumber": 24,
+      "text": "לִבְנֵי גָד תּוֹלְדֹתָם לְמִשְׁפְּחֹתָם לְבֵית אֲבֹתָם בְּמִסְפַּר שֵׁמוֹת מִבֶּן עֶשְׂרִים שָׁנָה וָמַעְלָה כֹּל יֹצֵא צָבָֽא ׃ Lematy: לִבְנֵי (1121); גָד (1410); תּוֹלְדֹתָם (8435); לְמִשְׁפְּחֹתָם (4940); לְבֵית (1004); אֲבֹתָם (1); בְּמִסְפַּר (4557); שֵׁמוֹת (8034); מִבֶּן (1121); עֶשְׂרִים (6242); שָׁנָה (8141); וָמַעְלָה (4605); כֹּל (3605); יֹצֵא (3318); צָבָֽא (6635)."
+    },
+    {
+      "id": "orig.NUM.1.25",
+      "verseNumber": 25,
+      "text": "פְּקֻדֵיהֶם לְמַטֵּה גָד חֲמִשָּׁה וְאַרְבָּעִים אֶלֶף וְשֵׁשׁ מֵאוֹת וַחֲמִשִּֽׁים ׃ פ Lematy: פְּקֻדֵיהֶם (6485); לְמַטֵּה (4294); גָד (1410); חֲמִשָּׁה (2568); וְאַרְבָּעִים (705); אֶלֶף (505); וְשֵׁשׁ (8337); מֵאוֹת (3967); וַחֲמִשִּֽׁים (2572)."
+    },
+    {
+      "id": "orig.NUM.1.26",
+      "verseNumber": 26,
+      "text": "לִבְנֵי יְהוּדָה תּוֹלְדֹתָם לְמִשְׁפְּחֹתָם לְבֵית אֲבֹתָם בְּמִסְפַּר שֵׁמֹת מִבֶּן עֶשְׂרִים שָׁנָה וָמַעְלָה כֹּל יֹצֵא צָבָֽא ׃ Lematy: לִבְנֵי (1121); יְהוּדָה (3063); תּוֹלְדֹתָם (8435); לְמִשְׁפְּחֹתָם (4940); לְבֵית (1004); אֲבֹתָם (1); בְּמִסְפַּר (4557); שֵׁמֹת (8034); מִבֶּן (1121); עֶשְׂרִים (6242); שָׁנָה (8141); וָמַעְלָה (4605); כֹּל (3605); יֹצֵא (3318); צָבָֽא (6635)."
+    },
+    {
+      "id": "orig.NUM.1.27",
+      "verseNumber": 27,
+      "text": "פְּקֻדֵיהֶם לְמַטֵּה יְהוּדָה אַרְבָּעָה וְשִׁבְעִים אֶלֶף וְשֵׁשׁ מֵאֽוֹת ׃ פ Lematy: פְּקֻדֵיהֶם (6485); לְמַטֵּה (4294); יְהוּדָה (3063); אַרְבָּעָה (702); וְשִׁבְעִים (7657); אֶלֶף (505); וְשֵׁשׁ (8337); מֵאֽוֹת (3967)."
+    },
+    {
+      "id": "orig.NUM.1.28",
+      "verseNumber": 28,
+      "text": "לִבְנֵי יִשָּׂשכָר תּוֹלְדֹתָם לְמִשְׁפְּחֹתָם לְבֵית אֲבֹתָם בְּמִסְפַּר שֵׁמֹת מִבֶּן עֶשְׂרִים שָׁנָה וָמַעְלָה כֹּל יֹצֵא צָבָֽא ׃ Lematy: לִבְנֵי (1121); יִשָּׂשכָר (3485); תּוֹלְדֹתָם (8435); לְמִשְׁפְּחֹתָם (4940); לְבֵית (1004); אֲבֹתָם (1); בְּמִסְפַּר (4557); שֵׁמֹת (8034); מִבֶּן (1121); עֶשְׂרִים (6242); שָׁנָה (8141); וָמַעְלָה (4605); כֹּל (3605); יֹצֵא (3318); צָבָֽא (6635)."
+    },
+    {
+      "id": "orig.NUM.1.29",
+      "verseNumber": 29,
+      "text": "פְּקֻדֵיהֶם לְמַטֵּה יִשָּׂשכָר אַרְבָּעָה וַחֲמִשִּׁים אֶלֶף וְאַרְבַּע מֵאֽוֹת ׃ פ Lematy: פְּקֻדֵיהֶם (6485); לְמַטֵּה (4294); יִשָּׂשכָר (3485); אַרְבָּעָה (702); וַחֲמִשִּׁים (2572); אֶלֶף (505); וְאַרְבַּע (702); מֵאֽוֹת (3967)."
+    },
+    {
+      "id": "orig.NUM.1.30",
+      "verseNumber": 30,
+      "text": "לִבְנֵי זְבוּלֻן תּוֹלְדֹתָם לְמִשְׁפְּחֹתָם לְבֵית אֲבֹתָם בְּמִסְפַּר שֵׁמֹת מִבֶּן עֶשְׂרִים שָׁנָה וָמַעְלָה כֹּל יֹצֵא צָבָֽא ׃ Lematy: לִבְנֵי (1121); זְבוּלֻן (2074); תּוֹלְדֹתָם (8435); לְמִשְׁפְּחֹתָם (4940); לְבֵית (1004); אֲבֹתָם (1); בְּמִסְפַּר (4557); שֵׁמֹת (8034); מִבֶּן (1121); עֶשְׂרִים (6242); שָׁנָה (8141); וָמַעְלָה (4605); כֹּל (3605); יֹצֵא (3318); צָבָֽא (6635)."
+    },
+    {
+      "id": "orig.NUM.1.31",
+      "verseNumber": 31,
+      "text": "פְּקֻדֵיהֶם לְמַטֵּה זְבוּלֻן שִׁבְעָה וַחֲמִשִּׁים אֶלֶף וְאַרְבַּע מֵאֽוֹת ׃ פ Lematy: פְּקֻדֵיהֶם (6485); לְמַטֵּה (4294); זְבוּלֻן (2074); שִׁבְעָה (7651); וַחֲמִשִּׁים (2572); אֶלֶף (505); וְאַרְבַּע (702); מֵאֽוֹת (3967)."
+    },
+    {
+      "id": "orig.NUM.1.32",
+      "verseNumber": 32,
+      "text": "לִבְנֵי יוֹסֵף לִבְנֵי אֶפְרַיִם תּוֹלְדֹתָם לְמִשְׁפְּחֹתָם לְבֵית אֲבֹתָם בְּמִסְפַּר שֵׁמֹת מִבֶּן עֶשְׂרִים שָׁנָה וָמַעְלָה כֹּל יֹצֵא צָבָֽא ׃ Lematy: לִבְנֵי (1121); יוֹסֵף (3130); לִבְנֵי (1121); אֶפְרַיִם (669); תּוֹלְדֹתָם (8435); לְמִשְׁפְּחֹתָם (4940); לְבֵית (1004); אֲבֹתָם (1); בְּמִסְפַּר (4557); שֵׁמֹת (8034); מִבֶּן (1121); עֶשְׂרִים (6242); שָׁנָה (8141); וָמַעְלָה (4605); כֹּל (3605); יֹצֵא (3318); צָבָֽא (6635)."
+    },
+    {
+      "id": "orig.NUM.1.33",
+      "verseNumber": 33,
+      "text": "פְּקֻדֵיהֶם לְמַטֵּה אֶפְרָיִם אַרְבָּעִים אֶלֶף וַחֲמֵשׁ מֵאֽוֹת ׃ פ Lematy: פְּקֻדֵיהֶם (6485); לְמַטֵּה (4294); אֶפְרָיִם (669); אַרְבָּעִים (705); אֶלֶף (505); וַחֲמֵשׁ (2568); מֵאֽוֹת (3967)."
+    },
+    {
+      "id": "orig.NUM.1.34",
+      "verseNumber": 34,
+      "text": "לִבְנֵי מְנַשֶּׁה תּוֹלְדֹתָם לְמִשְׁפְּחֹתָם לְבֵית אֲבֹתָם בְּמִסְפַּר שֵׁמוֹת מִבֶּן עֶשְׂרִים שָׁנָה וָמַעְלָה כֹּל יֹצֵא צָבָֽא ׃ Lematy: לִבְנֵי (1121); מְנַשֶּׁה (4519); תּוֹלְדֹתָם (8435); לְמִשְׁפְּחֹתָם (4940); לְבֵית (1004); אֲבֹתָם (1); בְּמִסְפַּר (4557); שֵׁמוֹת (8034); מִבֶּן (1121); עֶשְׂרִים (6242); שָׁנָה (8141); וָמַעְלָה (4605); כֹּל (3605); יֹצֵא (3318); צָבָֽא (6635)."
+    },
+    {
+      "id": "orig.NUM.1.35",
+      "verseNumber": 35,
+      "text": "פְּקֻדֵיהֶם לְמַטֵּה מְנַשֶּׁה שְׁנַיִם וּשְׁלֹשִׁים אֶלֶף וּמָאתָֽיִם ׃ פ Lematy: פְּקֻדֵיהֶם (6485); לְמַטֵּה (4294); מְנַשֶּׁה (4519); שְׁנַיִם (8147); וּשְׁלֹשִׁים (7970); אֶלֶף (505); וּמָאתָֽיִם (3967)."
+    },
+    {
+      "id": "orig.NUM.1.36",
+      "verseNumber": 36,
+      "text": "לִבְנֵי בִנְיָמִן תּוֹלְדֹתָם לְמִשְׁפְּחֹתָם לְבֵית אֲבֹתָם בְּמִסְפַּר שֵׁמֹת מִבֶּן עֶשְׂרִים שָׁנָה וָמַעְלָה כֹּל יֹצֵא צָבָֽא ׃ Lematy: לִבְנֵי (1121); בִנְיָמִן (1144); תּוֹלְדֹתָם (8435); לְמִשְׁפְּחֹתָם (4940); לְבֵית (1004); אֲבֹתָם (1); בְּמִסְפַּר (4557); שֵׁמֹת (8034); מִבֶּן (1121); עֶשְׂרִים (6242); שָׁנָה (8141); וָמַעְלָה (4605); כֹּל (3605); יֹצֵא (3318); צָבָֽא (6635)."
+    },
+    {
+      "id": "orig.NUM.1.37",
+      "verseNumber": 37,
+      "text": "פְּקֻדֵיהֶם לְמַטֵּה בִנְיָמִן חֲמִשָּׁה וּשְׁלֹשִׁים אֶלֶף וְאַרְבַּע מֵאֽוֹת ׃ פ Lematy: פְּקֻדֵיהֶם (6485); לְמַטֵּה (4294); בִנְיָמִן (1144); חֲמִשָּׁה (2568); וּשְׁלֹשִׁים (7970); אֶלֶף (505); וְאַרְבַּע (702); מֵאֽוֹת (3967)."
+    },
+    {
+      "id": "orig.NUM.1.38",
+      "verseNumber": 38,
+      "text": "לִבְנֵי דָן תּוֹלְדֹתָם לְמִשְׁפְּחֹתָם לְבֵית אֲבֹתָם בְּמִסְפַּר שֵׁמֹת מִבֶּן עֶשְׂרִים שָׁנָה וָמַעְלָה כֹּל יֹצֵא צָבָֽא ׃ Lematy: לִבְנֵי (1121); דָן (1835); תּוֹלְדֹתָם (8435); לְמִשְׁפְּחֹתָם (4940); לְבֵית (1004); אֲבֹתָם (1); בְּמִסְפַּר (4557); שֵׁמֹת (8034); מִבֶּן (1121); עֶשְׂרִים (6242); שָׁנָה (8141); וָמַעְלָה (4605); כֹּל (3605); יֹצֵא (3318); צָבָֽא (6635)."
+    },
+    {
+      "id": "orig.NUM.1.39",
+      "verseNumber": 39,
+      "text": "פְּקֻדֵיהֶם לְמַטֵּה דָן שְׁנַיִם וְשִׁשִּׁים אֶלֶף וּשְׁבַע מֵאֽוֹת ׃ פ Lematy: פְּקֻדֵיהֶם (6485); לְמַטֵּה (4294); דָן (1835); שְׁנַיִם (8147); וְשִׁשִּׁים (8346); אֶלֶף (505); וּשְׁבַע (7651); מֵאֽוֹת (3967)."
+    },
+    {
+      "id": "orig.NUM.1.40",
+      "verseNumber": 40,
+      "text": "לִבְנֵי אָשֵׁר תּוֹלְדֹתָם לְמִשְׁפְּחֹתָם לְבֵית אֲבֹתָם בְּמִסְפַּר שֵׁמֹת מִבֶּן עֶשְׂרִים שָׁנָה וָמַעְלָה כֹּל יֹצֵא צָבָֽא ׃ Lematy: לִבְנֵי (1121); אָשֵׁר (836); תּוֹלְדֹתָם (8435); לְמִשְׁפְּחֹתָם (4940); לְבֵית (1004); אֲבֹתָם (1); בְּמִסְפַּר (4557); שֵׁמֹת (8034); מִבֶּן (1121); עֶשְׂרִים (6242); שָׁנָה (8141); וָמַעְלָה (4605); כֹּל (3605); יֹצֵא (3318); צָבָֽא (6635)."
+    },
+    {
+      "id": "orig.NUM.1.41",
+      "verseNumber": 41,
+      "text": "פְּקֻדֵיהֶם לְמַטֵּה אָשֵׁר אֶחָד וְאַרְבָּעִים אֶלֶף וַחֲמֵשׁ מֵאֽוֹת ׃ פ Lematy: פְּקֻדֵיהֶם (6485); לְמַטֵּה (4294); אָשֵׁר (836); אֶחָד (259); וְאַרְבָּעִים (705); אֶלֶף (505); וַחֲמֵשׁ (2568); מֵאֽוֹת (3967)."
+    },
+    {
+      "id": "orig.NUM.1.42",
+      "verseNumber": 42,
+      "text": "בְּנֵי נַפְתָּלִי תּוֹלְדֹתָם לְמִשְׁפְּחֹתָם לְבֵית אֲבֹתָם בְּמִסְפַּר שֵׁמֹת מִבֶּן עֶשְׂרִים שָׁנָה וָמַעְלָה כֹּל יֹצֵא צָבָֽא ׃ Lematy: בְּנֵי (1121); נַפְתָּלִי (5321); תּוֹלְדֹתָם (8435); לְמִשְׁפְּחֹתָם (4940); לְבֵית (1004); אֲבֹתָם (1); בְּמִסְפַּר (4557); שֵׁמֹת (8034); מִבֶּן (1121); עֶשְׂרִים (6242); שָׁנָה (8141); וָמַעְלָה (4605); כֹּל (3605); יֹצֵא (3318); צָבָֽא (6635)."
+    },
+    {
+      "id": "orig.NUM.1.43",
+      "verseNumber": 43,
+      "text": "פְּקֻדֵיהֶם לְמַטֵּה נַפְתָּלִי שְׁלֹשָׁה וַחֲמִשִּׁים אֶלֶף וְאַרְבַּע מֵאֽוֹת ׃ פ Lematy: פְּקֻדֵיהֶם (6485); לְמַטֵּה (4294); נַפְתָּלִי (5321); שְׁלֹשָׁה (7969); וַחֲמִשִּׁים (2572); אֶלֶף (505); וְאַרְבַּע (702); מֵאֽוֹת (3967)."
+    },
+    {
+      "id": "orig.NUM.1.44",
+      "verseNumber": 44,
+      "text": "אֵלֶּה הַפְּקֻדִים אֲשֶׁר פָּקַד מֹשֶׁה וְאַהֲרֹן וּנְשִׂיאֵי יִשְׂרָאֵל שְׁנֵים עָשָׂר אִישׁ אִישׁ־אֶחָד לְבֵית־אֲבֹתָיו הָיֽוּ ׃ Lematy: אֵלֶּה (428); הַפְּקֻדִים (6485); אֲשֶׁר (834); פָּקַד (6485); מֹשֶׁה (4872); וְאַהֲרֹן (175); וּנְשִׂיאֵי (5387); יִשְׂרָאֵל (3478); שְׁנֵים (8147); עָשָׂר (6240); אִישׁ (376); אִישׁ (376); אֶחָד (259); לְבֵית (1004); אֲבֹתָיו (1); הָיֽוּ (1961)."
+    },
+    {
+      "id": "orig.NUM.1.45",
+      "verseNumber": 45,
+      "text": "וַיִּֽהְיוּ כָּל־פְּקוּדֵי בְנֵֽי־יִשְׂרָאֵל לְבֵית אֲבֹתָם מִבֶּן עֶשְׂרִים שָׁנָה וָמַעְלָה כָּל־יֹצֵא צָבָא בְּיִשְׂרָאֵֽל ׃ Lematy: וַיִּֽהְיוּ (1961); כָּל (3605); פְּקוּדֵי (6485); בְנֵֽי (1121); יִשְׂרָאֵל (3478); לְבֵית (1004); אֲבֹתָם (1); מִבֶּן (1121); עֶשְׂרִים (6242); שָׁנָה (8141); וָמַעְלָה (4605); כָּל (3605); יֹצֵא (3318); צָבָא (6635); בְּיִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.NUM.1.46",
+      "verseNumber": 46,
+      "text": "וַיִּֽהְיוּ כָּל־הַפְּקֻדִים שֵׁשׁ־מֵאוֹת אֶלֶף וּשְׁלֹשֶׁת אֲלָפִים וַחֲמֵשׁ מֵאוֹת וַחֲמִשִּֽׁים ׃ Lematy: וַיִּֽהְיוּ (1961); כָּל (3605); הַפְּקֻדִים (6485); שֵׁשׁ (8337); מֵאוֹת (3967); אֶלֶף (505); וּשְׁלֹשֶׁת (7969); אֲלָפִים (505); וַחֲמֵשׁ (2568); מֵאוֹת (3967); וַחֲמִשִּֽׁים (2572)."
+    },
+    {
+      "id": "orig.NUM.1.47",
+      "verseNumber": 47,
+      "text": "וְהַלְוִיִּם לְמַטֵּה אֲבֹתָם לֹא הָתְפָּקְדוּ בְּתוֹכָֽם ׃ פ Lematy: וְהַלְוִיִּם (3881); לְמַטֵּה (4294); אֲבֹתָם (1); לֹא (3808); הָתְפָּקְדוּ (6485); בְּתוֹכָֽם (8432)."
+    },
+    {
+      "id": "orig.NUM.1.48",
+      "verseNumber": 48,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); לֵּאמֹֽר (559)."
+    },
+    {
+      "id": "orig.NUM.1.49",
+      "verseNumber": 49,
+      "text": "אַךְ אֶת־מַטֵּה לֵוִי לֹא תִפְקֹד וְאֶת־רֹאשָׁם לֹא תִשָּׂא בְּתוֹךְ בְּנֵי יִשְׂרָאֵֽל ׃ Lematy: אַךְ (389); אֶת (853); מַטֵּה (4294); לֵוִי (3878); לֹא (3808); תִפְקֹד (6485); וְאֶת (853); רֹאשָׁם (7218); לֹא (3808); תִשָּׂא (5375); בְּתוֹךְ (8432); בְּנֵי (1121); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.NUM.1.50",
+      "verseNumber": 50,
+      "text": "וְאַתָּה הַפְקֵד אֶת־הַלְוִיִּם עַל־מִשְׁכַּן הָעֵדֻת וְעַל כָּל־כֵּלָיו וְעַל כָּל־אֲשֶׁר־לוֹ הֵמָּה יִשְׂאוּ אֶת־הַמִּשְׁכָּן וְאֶת־כָּל־כֵּלָיו וְהֵם יְשָׁרְתֻהוּ וְסָבִיב לַמִּשְׁכָּן יַחֲנֽוּ ׃ Lematy: וְאַתָּה (859); הַפְקֵד (6485); אֶת (853); הַלְוִיִּם (3881); עַל (5921); מִשְׁכַּן (4908); הָעֵדֻת (5715); וְעַל (5921); כָּל (3605); כֵּלָיו (3627); וְעַל (5921); כָּל (3605); אֲשֶׁר (834); לוֹ (—); הֵמָּה (1992); יִשְׂאוּ (5375); אֶת (853); הַמִּשְׁכָּן (4908); וְאֶת (853); כָּל (3605); כֵּלָיו (3627); וְהֵם (1992); יְשָׁרְתֻהוּ (8334); וְסָבִיב (5439); לַמִּשְׁכָּן (4908); יַחֲנֽוּ (2583)."
+    },
+    {
+      "id": "orig.NUM.1.51",
+      "verseNumber": 51,
+      "text": "וּבִנְסֹעַ הַמִּשְׁכָּן יוֹרִידוּ אֹתוֹ הַלְוִיִּם וּבַחֲנֹת הַמִּשְׁכָּן יָקִימוּ אֹתוֹ הַלְוִיִּם וְהַזָּר הַקָּרֵב יוּמָֽת ׃ Lematy: וּבִנְסֹעַ (5265); הַמִּשְׁכָּן (4908); יוֹרִידוּ (3381); אֹתוֹ (853); הַלְוִיִּם (3881); וּבַחֲנֹת (2583); הַמִּשְׁכָּן (4908); יָקִימוּ (6965); אֹתוֹ (853); הַלְוִיִּם (3881); וְהַזָּר (2114); הַקָּרֵב (7126); יוּמָֽת (4191)."
+    },
+    {
+      "id": "orig.NUM.1.52",
+      "verseNumber": 52,
+      "text": "וְחָנוּ בְּנֵי יִשְׂרָאֵל אִישׁ עַֽל־מַחֲנֵהוּ וְאִישׁ עַל־דִּגְלוֹ לְצִבְאֹתָֽם ׃ Lematy: וְחָנוּ (2583); בְּנֵי (1121); יִשְׂרָאֵל (3478); אִישׁ (376); עַֽל (5921); מַחֲנֵהוּ (4264); וְאִישׁ (376); עַל (5921); דִּגְלוֹ (1714); לְצִבְאֹתָֽם (6635)."
+    },
+    {
+      "id": "orig.NUM.1.53",
+      "verseNumber": 53,
+      "text": "וְהַלְוִיִּם יַחֲנוּ סָבִיב לְמִשְׁכַּן הָעֵדֻת וְלֹֽא־יִהְיֶה קֶצֶף עַל־עֲדַת בְּנֵי יִשְׂרָאֵל וְשָׁמְרוּ הַלְוִיִּם אֶת־מִשְׁמֶרֶת מִשְׁכַּן הָעֵדֽוּת ׃ Lematy: וְהַלְוִיִּם (3881); יַחֲנוּ (2583); סָבִיב (5439); לְמִשְׁכַּן (4908); הָעֵדֻת (5715); וְלֹֽא (3808); יִהְיֶה (1961); קֶצֶף (7110); עַל (5921); עֲדַת (5712); בְּנֵי (1121); יִשְׂרָאֵל (3478); וְשָׁמְרוּ (8104); הַלְוִיִּם (3881); אֶת (853); מִשְׁמֶרֶת (4931); מִשְׁכַּן (4908); הָעֵדֽוּת (5715)."
+    },
+    {
+      "id": "orig.NUM.1.54",
+      "verseNumber": 54,
+      "text": "וַֽיַּעֲשׂוּ בְּנֵי יִשְׂרָאֵל כְּכֹל אֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה כֵּן עָשֽׂוּ ׃ פ Lematy: וַֽיַּעֲשׂוּ (6213); בְּנֵי (1121); יִשְׂרָאֵל (3478); כְּכֹל (3605); אֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); אֶת (853); מֹשֶׁה (4872); כֵּן (3651); עָשֽׂוּ (6213)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.NUM.1",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: słowo PANA na pustyni Synaj → polecenie spisu → przywódcy pokoleń → zgromadzenie i rodowody → liczby dwunastu pokoleń → suma policzonych → Lewici niepoliczeni pośród nich → służba przy przybytku świadectwa → obóz i sztandary → posłuszeństwo synów Izraela.\n- אֹהֶל מוֹעֵד (werset pierwszy) oddano „namiot spotkania” — karta decyzji; עֵדָה — „zgromadzenie”.\n- שְׂאוּ אֶת־רֹאשׁ (werset drugi) oddano „policzcie”, a לְגֻלְגְּלֹתָם — „według ich głów”; w wersecie czterdziestym dziewiątym obraz podnoszenia głowy zachowano dosłownie — karta decyzji.\n- פָּקַד oddano „policzyć”, פְּקֻדִים — „policzonych”, a w wersecie pięćdziesiątym הַפְקֵד — „ustanów” nad przybytkiem — karta decyzji, bo ten sam rdzeń ma tu inny odcień.\n- מַטֶּה oddano „pokolenie” — karta decyzji; נְשִׂיאִים — „książęta”, רָאשֵׁי אַלְפֵי — „głowy tysięcy”.\n- צָבָא oddano „wojsko”, a צְבָאֹתָם — „ich zastępy”; יֹצֵא צָבָא — „wychodzący do wojska”, bez dopisywania zdolności bojowej — karta decyzji.\n- תּוֹלְדֹתָם oddano „według ich rodowodów”, מִשְׁפְּחֹתָם — „według ich rodzin”, לְבֵית אֲבֹתָם — „według domu ich ojców”; drobne różnice formuł między pokoleniami zachowano.\n- וַיִּתְיַלְדוּ (werset osiemnasty) oddano „zgłosili swoje rodowody” — karta decyzji.\n- W wersecie szesnastym ketiv to קריאי, a qere z pliku źródłowego to קְרוּאֵי; przekład idzie za qere: „powołani zgromadzenia” — karta decyzji.\n- Liczby spisowe zapisano słownie i sprawdzono sumę pokoleń z sumą wersetu czterdziestego szóstego.\n- מִשְׁכַּן הָעֵדֻת oddano „przybytek świadectwa” — karta decyzji; כֵּלָיו — „jego sprzęty”, שָׁרַת — „służyć”, מִשְׁמֶרֶת — „służba” powierzona do strzeżenia.\n- הַזָּר הַקָּרֵב (werset pięćdziesiąty pierwszy) oddano „obcy, który się zbliży” — karta decyzji; יוּמָת — „zostanie uśmiercony”.\n- קֶצֶף (werset pięćdziesiąty trzeci) oddano „gniew”; דֶּגֶל — „sztandar”, מַחֲנֶה — „obóz”.\n- אַשְׁרֵי nie występuje w tym rozdziale; חֶסֶד nie występuje; מַלְאָךְ nie występuje.\n\n---\n\nKarty decyzji\n\n1. אֹהֶל מוֹעֵד (werset pierwszy). A) „namiot spotkania” (rekomenduję) czy B) „namiot zgromadzenia” czy C) „namiot świadectwa”? Status: YELLOW.\n2. שְׂאוּ אֶת־רֹאשׁ i לְגֻלְגְּלֹתָם (wersety drugi, osiemnasty, dwudziesty, dwudziesty drugi i czterdziesty dziewiąty). A) „policzcie” i „według ich głów”, w wersecie czterdziestym dziewiątym dosłownie „nie podnoś ich głowy” (rekomenduję) czy B) wszędzie dosłownie „podnieście głowę” czy C) wszędzie „policzcie” bez obrazu głowy? Status: YELLOW.\n3. פָּקַד, פְּקֻדִים i הַפְקֵד (cały rozdział, zwłaszcza werset pięćdziesiąty). A) „policzyć”, „policzonych” i „ustanów” (rekomenduję) czy B) „dokonać przeglądu”, „przejrzanych” i „powierz” czy C) „spisać”, „spisanych” i „ustanów”? Status: YELLOW.\n4. מַטֶּה (cały rozdział). A) „pokolenie” (rekomenduję) czy B) dosłownie „laska” z objaśnieniem w warstwie Głębi czy C) „ród”? Status: YELLOW.\n5. צָבָא i יֹצֵא צָבָא (wersety trzeci i dwudziesty do czterdziestego szóstego). A) „wojsko” i „wychodzący do wojska” (rekomenduję) czy B) „zastęp” i „wychodzący do zastępu” czy C) „służba wojskowa” i „zdolny do służby wojskowej”? Status: YELLOW.\n6. וַיִּתְיַלְדוּ (werset osiemnasty). A) „zgłosili swoje rodowody” (rekomenduję) czy B) „zostali wpisani według rodowodów” czy C) „udowodnili swoje pochodzenie”? Status: YELLOW.\n7. קריאי / קְרוּאֵי (werset szesnasty, ketiv i qere). A) przekład za qere: „powołani zgromadzenia”, ketiv odnotowany w warstwie Oryginału i Głębi (rekomenduję) czy B) przekład za ketiv z przypisem o qere? Status: YELLOW.\n8. מִשְׁכַּן הָעֵדֻת (wersety pięćdziesiąty i pięćdziesiąty trzeci). A) „przybytek świadectwa” (rekomenduję) czy B) „mieszkanie świadectwa” czy C) „przybytek przymierza”? Status: YELLOW.\n9. הַזָּר הַקָּרֵב (werset pięćdziesiąty pierwszy). A) „obcy, który się zbliży” (rekomenduję) czy B) „niepowołany, który się zbliży” czy C) „postronny, który przystąpi”? Status: YELLOW.\n10. נְשִׂיאִים (wersety szesnasty i czterdziesty czwarty). A) „książęta” (rekomenduję) czy B) „naczelnicy” czy C) „przywódcy”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy Num.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami, w tym ketiv i qere wersetu szesnastego; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 54; wersety Przekładu: 54; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem; suma liczb pokoleń zgodna z sumą wersetu czterdziestego szóstego.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.NUM.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział pierwszy Czwartej Księgi Mojżeszowej liczy ludzi imię po imieniu i pokolenie po pokoleniu. Nikt nie jest tylko liczbą: każdy ma dom ojców, rodzinę i miejsce w obozie, a Lewici mają miejsce najbliżej przybytku świadectwa — w służbie, nie w spisie wojska.\n\nPytania: Czy wiem, gdzie jest moje miejsce w Bożym obozie i przy jakim sztandarze stoję? Czy służba, którą mi powierzono, jest strzeżona wiernie, także gdy nikt nie liczy? Czy umiem tak jak synowie Izraela uczynić „według wszystkiego”, co PAN nakazał?\n\nGest na dziś: nazwij po imieniu jedną osobę, którą zwykle mijasz jak liczbę, i okaż jej konkretną życzliwość.\n\nModlitwa: PANIE, który znasz mnie po imieniu, postaw mnie na moim miejscu i naucz wiernej służby przy Tobie. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

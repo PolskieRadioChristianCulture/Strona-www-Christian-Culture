@@ -1,0 +1,699 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "LEV",
+  "slug": "kaplanska",
+  "bookName": "Trzecia Księga Mojżeszowa",
+  "shortRef": "Kpł 11",
+  "chapter": 11,
+  "chapterTitle": "Trzecia Księga Mojżeszowa — Rozdział 11",
+  "expectedVerseCount": 47,
+  "edition": "bcc-pl",
+  "revision": "0.11.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-LEV11-27-NUM1-3"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/3-mojzeszowa/11/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Zwierzęta lądowe: rozdzielone kopyto i przeżuwanie",
+      "startVerse": 1,
+      "endVerse": 8
+    },
+    {
+      "title": "Stworzenia wodne: płetwy i łuski",
+      "startVerse": 9,
+      "endVerse": 12
+    },
+    {
+      "title": "Ptactwo, którego nie wolno jeść",
+      "startVerse": 13,
+      "endVerse": 19
+    },
+    {
+      "title": "Drobne skrzydlate stworzenia i szarańcza",
+      "startVerse": 20,
+      "endVerse": 23
+    },
+    {
+      "title": "Nieczystość od padliny",
+      "startVerse": 24,
+      "endVerse": 28
+    },
+    {
+      "title": "Drobne stworzenia ziemi i to, czego dotkną",
+      "startVerse": 29,
+      "endVerse": 38
+    },
+    {
+      "title": "Padlina bydła jadalnego",
+      "startVerse": 39,
+      "endVerse": 40
+    },
+    {
+      "title": "Nie czyńcie dusz obrzydliwymi: bądźcie święci",
+      "startVerse": 41,
+      "endVerse": 47
+    }
+  ],
+  "verses": [
+    {
+      "id": "LEV.11.1",
+      "number": 1,
+      "text": "PAN przemówił do Mojżesza i do Aarona, mówiąc do nich:",
+      "sourceRefs": [
+        "orig.LEV.11.1"
+      ]
+    },
+    {
+      "id": "LEV.11.2",
+      "number": 2,
+      "text": "„Przemówcie do synów Izraela, mówiąc: To jest zwierzę, które będziecie jeść spośród całego bydła, które jest na ziemi:",
+      "sourceRefs": [
+        "orig.LEV.11.2"
+      ]
+    },
+    {
+      "id": "LEV.11.3",
+      "number": 3,
+      "text": "każde, które ma rozdzielone kopyto i kopyta całkowicie rozdzielone oraz przeżuwa pokarm spośród bydła — to będziecie jeść.",
+      "sourceRefs": [
+        "orig.LEV.11.3"
+      ]
+    },
+    {
+      "id": "LEV.11.4",
+      "number": 4,
+      "text": "Jednak tych nie będziecie jeść spośród przeżuwających pokarm i spośród mających rozdzielone kopyto: wielbłąda, gdyż przeżuwa pokarm, lecz nie ma rozdzielonego kopyta; jest dla was nieczysty.",
+      "sourceRefs": [
+        "orig.LEV.11.4"
+      ]
+    },
+    {
+      "id": "LEV.11.5",
+      "number": 5,
+      "text": "I góralka, gdyż przeżuwa pokarm, lecz nie ma rozdzielonego kopyta; jest dla was nieczysty.",
+      "sourceRefs": [
+        "orig.LEV.11.5"
+      ]
+    },
+    {
+      "id": "LEV.11.6",
+      "number": 6,
+      "text": "I zająca, gdyż przeżuwa pokarm, lecz nie ma rozdzielonego kopyta; jest dla was nieczysta.",
+      "sourceRefs": [
+        "orig.LEV.11.6"
+      ]
+    },
+    {
+      "id": "LEV.11.7",
+      "number": 7,
+      "text": "I świnię, gdyż ma rozdzielone kopyto i kopyto całkowicie rozdzielone, lecz nie przeżuwa pokarmu; jest dla was nieczysta.",
+      "sourceRefs": [
+        "orig.LEV.11.7"
+      ]
+    },
+    {
+      "id": "LEV.11.8",
+      "number": 8,
+      "text": "Ich mięsa nie będziecie jeść i ich padliny nie dotkniecie; są dla was nieczyste.",
+      "sourceRefs": [
+        "orig.LEV.11.8"
+      ]
+    },
+    {
+      "id": "LEV.11.9",
+      "number": 9,
+      "text": "To będziecie jeść spośród wszystkiego, co jest w wodach: wszystko, co ma płetwy i łuski w wodach, w morzach i w rzekach — to będziecie jeść.",
+      "sourceRefs": [
+        "orig.LEV.11.9"
+      ]
+    },
+    {
+      "id": "LEV.11.10",
+      "number": 10,
+      "text": "Wszystko zaś, co nie ma płetw ani łusek w morzach i w rzekach, spośród wszelkiego drobnego stworzenia wodnego i spośród wszelkiej żywej istoty, która jest w wodach, jest dla was obrzydlistwem.",
+      "sourceRefs": [
+        "orig.LEV.11.10"
+      ]
+    },
+    {
+      "id": "LEV.11.11",
+      "number": 11,
+      "text": "I będą dla was obrzydlistwem; ich mięsa nie będziecie jeść, a ich padliną będziecie się brzydzić.",
+      "sourceRefs": [
+        "orig.LEV.11.11"
+      ]
+    },
+    {
+      "id": "LEV.11.12",
+      "number": 12,
+      "text": "Wszystko, co nie ma płetw ani łusek w wodach, jest dla was obrzydlistwem.",
+      "sourceRefs": [
+        "orig.LEV.11.12"
+      ]
+    },
+    {
+      "id": "LEV.11.13",
+      "number": 13,
+      "text": "A tymi będziecie się brzydzić spośród ptactwa; nie będą jedzone, są obrzydlistwem: orzeł, orłosęp i sęp,",
+      "sourceRefs": [
+        "orig.LEV.11.13"
+      ]
+    },
+    {
+      "id": "LEV.11.14",
+      "number": 14,
+      "text": "kania i sokół według jego rodzaju,",
+      "sourceRefs": [
+        "orig.LEV.11.14"
+      ]
+    },
+    {
+      "id": "LEV.11.15",
+      "number": 15,
+      "text": "każdy kruk według jego rodzaju,",
+      "sourceRefs": [
+        "orig.LEV.11.15"
+      ]
+    },
+    {
+      "id": "LEV.11.16",
+      "number": 16,
+      "text": "struś, lelek, mewa i jastrząb według jego rodzaju,",
+      "sourceRefs": [
+        "orig.LEV.11.16"
+      ]
+    },
+    {
+      "id": "LEV.11.17",
+      "number": 17,
+      "text": "pójdźka, kormoran i sowa uszata,",
+      "sourceRefs": [
+        "orig.LEV.11.17"
+      ]
+    },
+    {
+      "id": "LEV.11.18",
+      "number": 18,
+      "text": "płomykówka, pelikan i ścierwnik,",
+      "sourceRefs": [
+        "orig.LEV.11.18"
+      ]
+    },
+    {
+      "id": "LEV.11.19",
+      "number": 19,
+      "text": "bocian, czapla według jej rodzaju, dudek i nietoperz.",
+      "sourceRefs": [
+        "orig.LEV.11.19"
+      ]
+    },
+    {
+      "id": "LEV.11.20",
+      "number": 20,
+      "text": "Wszelkie drobne skrzydlate stworzenie chodzące na czterech nogach jest dla was obrzydlistwem.",
+      "sourceRefs": [
+        "orig.LEV.11.20"
+      ]
+    },
+    {
+      "id": "LEV.11.21",
+      "number": 21,
+      "text": "Jednak to będziecie jeść spośród wszelkiego drobnego skrzydlatego stworzenia chodzącego na czterech nogach: to, które ma golenie powyżej nóg, aby skakać na nich po ziemi.",
+      "sourceRefs": [
+        "orig.LEV.11.21"
+      ]
+    },
+    {
+      "id": "LEV.11.22",
+      "number": 22,
+      "text": "Spośród nich będziecie jeść: szarańczę arbeh według jej rodzaju, szarańczę solam według jej rodzaju, szarańczę chargol według jej rodzaju i szarańczę chagaw według jej rodzaju.",
+      "sourceRefs": [
+        "orig.LEV.11.22"
+      ]
+    },
+    {
+      "id": "LEV.11.23",
+      "number": 23,
+      "text": "Wszelkie zaś inne drobne skrzydlate stworzenie, które ma cztery nogi, jest dla was obrzydlistwem.",
+      "sourceRefs": [
+        "orig.LEV.11.23"
+      ]
+    },
+    {
+      "id": "LEV.11.24",
+      "number": 24,
+      "text": "Przez nie staniecie się nieczyści: każdy, kto dotknie ich padliny, będzie nieczysty aż do wieczora.",
+      "sourceRefs": [
+        "orig.LEV.11.24"
+      ]
+    },
+    {
+      "id": "LEV.11.25",
+      "number": 25,
+      "text": "Każdy, kto będzie niósł coś z ich padliny, wypierze swoje szaty i będzie nieczysty aż do wieczora.",
+      "sourceRefs": [
+        "orig.LEV.11.25"
+      ]
+    },
+    {
+      "id": "LEV.11.26",
+      "number": 26,
+      "text": "Co do wszelkiego bydła, które ma rozdzielone kopyto, lecz nie ma kopyta całkowicie rozdzielonego i nie przeżuwa pokarmu — jest dla was nieczyste; każdy, kto ich dotknie, będzie nieczysty.",
+      "sourceRefs": [
+        "orig.LEV.11.26"
+      ]
+    },
+    {
+      "id": "LEV.11.27",
+      "number": 27,
+      "text": "I wszystko chodzące na łapach spośród wszelkiego zwierzęcia chodzącego na czterech nogach jest dla was nieczyste; każdy, kto dotknie ich padliny, będzie nieczysty aż do wieczora.",
+      "sourceRefs": [
+        "orig.LEV.11.27"
+      ]
+    },
+    {
+      "id": "LEV.11.28",
+      "number": 28,
+      "text": "Kto zaś będzie niósł ich padlinę, wypierze swoje szaty i będzie nieczysty aż do wieczora; są dla was nieczyste.",
+      "sourceRefs": [
+        "orig.LEV.11.28"
+      ]
+    },
+    {
+      "id": "LEV.11.29",
+      "number": 29,
+      "text": "A to jest dla was nieczyste spośród drobnego stworzenia pełzającego po ziemi: łasica, mysz i wielka jaszczurka według jej rodzaju,",
+      "sourceRefs": [
+        "orig.LEV.11.29"
+      ]
+    },
+    {
+      "id": "LEV.11.30",
+      "number": 30,
+      "text": "gekon, waran, jaszczurka, ślimak i kameleon.",
+      "sourceRefs": [
+        "orig.LEV.11.30"
+      ]
+    },
+    {
+      "id": "LEV.11.31",
+      "number": 31,
+      "text": "Te są dla was nieczyste spośród wszelkiego drobnego stworzenia; każdy, kto ich dotknie, gdy są martwe, będzie nieczysty aż do wieczora.",
+      "sourceRefs": [
+        "orig.LEV.11.31"
+      ]
+    },
+    {
+      "id": "LEV.11.32",
+      "number": 32,
+      "text": "Wszystko, na co coś z nich spadnie, gdy będą martwe, stanie się nieczyste: wszelki przedmiot drewniany albo szata, albo skóra, albo wór — wszelki przedmiot, którym wykonuje się pracę — zostanie włożony do wody i będzie nieczysty aż do wieczora, a potem będzie czysty.",
+      "sourceRefs": [
+        "orig.LEV.11.32"
+      ]
+    },
+    {
+      "id": "LEV.11.33",
+      "number": 33,
+      "text": "Wszelkie zaś naczynie gliniane, do którego coś z nich wpadnie — wszystko, co jest w nim, stanie się nieczyste, a je rozbijecie.",
+      "sourceRefs": [
+        "orig.LEV.11.33"
+      ]
+    },
+    {
+      "id": "LEV.11.34",
+      "number": 34,
+      "text": "Wszelki pokarm, który się je, na który dostanie się woda, stanie się nieczysty; i wszelki napój, który się pije, w jakimkolwiek naczyniu stanie się nieczysty.",
+      "sourceRefs": [
+        "orig.LEV.11.34"
+      ]
+    },
+    {
+      "id": "LEV.11.35",
+      "number": 35,
+      "text": "Wszystko, na co spadnie coś z ich padliny, stanie się nieczyste: piec i palenisko zostaną zburzone; są nieczyste i będą dla was nieczyste.",
+      "sourceRefs": [
+        "orig.LEV.11.35"
+      ]
+    },
+    {
+      "id": "LEV.11.36",
+      "number": 36,
+      "text": "Jednak źródło i cysterna, zbiornik wody, będą czyste; kto zaś dotknie ich padliny, będzie nieczysty.",
+      "sourceRefs": [
+        "orig.LEV.11.36"
+      ]
+    },
+    {
+      "id": "LEV.11.37",
+      "number": 37,
+      "text": "Jeśli coś z ich padliny spadnie na jakiekolwiek ziarno przeznaczone do siewu, które ma być zasiane, będzie ono czyste.",
+      "sourceRefs": [
+        "orig.LEV.11.37"
+      ]
+    },
+    {
+      "id": "LEV.11.38",
+      "number": 38,
+      "text": "Jeśli zaś woda została nalana na ziarno i spadnie na nie coś z ich padliny, będzie dla was nieczyste.",
+      "sourceRefs": [
+        "orig.LEV.11.38"
+      ]
+    },
+    {
+      "id": "LEV.11.39",
+      "number": 39,
+      "text": "Jeśli padnie coś z bydła, które jest dla was pokarmem, kto dotknie jego padliny, będzie nieczysty aż do wieczora.",
+      "sourceRefs": [
+        "orig.LEV.11.39"
+      ]
+    },
+    {
+      "id": "LEV.11.40",
+      "number": 40,
+      "text": "Kto zje coś z jego padliny, wypierze swoje szaty i będzie nieczysty aż do wieczora; i kto poniesie jego padlinę, wypierze swoje szaty i będzie nieczysty aż do wieczora.",
+      "sourceRefs": [
+        "orig.LEV.11.40"
+      ]
+    },
+    {
+      "id": "LEV.11.41",
+      "number": 41,
+      "text": "Wszelkie drobne stworzenie pełzające po ziemi jest obrzydlistwem; nie będzie jedzone.",
+      "sourceRefs": [
+        "orig.LEV.11.41"
+      ]
+    },
+    {
+      "id": "LEV.11.42",
+      "number": 42,
+      "text": "Wszystko, co chodzi na brzuchu, i wszystko, co chodzi na czterech nogach, aż po wszystko, co ma wiele nóg, spośród wszelkiego drobnego stworzenia pełzającego po ziemi — nie będziecie ich jeść, gdyż są obrzydlistwem.",
+      "sourceRefs": [
+        "orig.LEV.11.42"
+      ]
+    },
+    {
+      "id": "LEV.11.43",
+      "number": 43,
+      "text": "Nie czyńcie swoich dusz obrzydliwymi przez jakiekolwiek drobne stworzenie pełzające i nie zanieczyszczajcie się nimi, abyście nie stali się przez nie nieczyści.",
+      "sourceRefs": [
+        "orig.LEV.11.43"
+      ]
+    },
+    {
+      "id": "LEV.11.44",
+      "number": 44,
+      "text": "Gdyż Ja jestem PAN, wasz Bóg; uświęćcie się więc i bądźcie święci, gdyż Ja jestem święty. Nie zanieczyszczajcie swoich dusz przez jakiekolwiek drobne stworzenie poruszające się po ziemi.",
+      "sourceRefs": [
+        "orig.LEV.11.44"
+      ]
+    },
+    {
+      "id": "LEV.11.45",
+      "number": 45,
+      "text": "Gdyż Ja jestem PAN, który wyprowadził was z ziemi egipskiej, aby być dla was Bogiem; bądźcie więc święci, gdyż Ja jestem święty.",
+      "sourceRefs": [
+        "orig.LEV.11.45"
+      ]
+    },
+    {
+      "id": "LEV.11.46",
+      "number": 46,
+      "text": "To jest pouczenie o bydle i ptactwie oraz o wszelkiej żywej istocie poruszającej się w wodach i o wszelkiej istocie pełzającej po ziemi,",
+      "sourceRefs": [
+        "orig.LEV.11.46"
+      ]
+    },
+    {
+      "id": "LEV.11.47",
+      "number": 47,
+      "text": "aby rozróżniać między nieczystym a czystym i między zwierzęciem, które może być jedzone, a zwierzęciem, które nie może być jedzone”.",
+      "sourceRefs": [
+        "orig.LEV.11.47"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.LEV.11.1",
+      "verseNumber": 1,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה וְאֶֽל־אַהֲרֹן לֵאמֹר אֲלֵהֶֽם ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); וְאֶֽל (413); אַהֲרֹן (175); לֵאמֹר (559); אֲלֵהֶֽם (413)."
+    },
+    {
+      "id": "orig.LEV.11.2",
+      "verseNumber": 2,
+      "text": "דַּבְּרוּ אֶל־בְּנֵי יִשְׂרָאֵל לֵאמֹר זֹאת הַֽחַיָּה אֲשֶׁר תֹּאכְלוּ מִכָּל־הַבְּהֵמָה אֲשֶׁר עַל־הָאָֽרֶץ ׃ Lematy: דַּבְּרוּ (1696); אֶל (413); בְּנֵי (1121); יִשְׂרָאֵל (3478); לֵאמֹר (559); זֹאת (2063); הַֽחַיָּה (2416); אֲשֶׁר (834); תֹּאכְלוּ (398); מִכָּל (3605); הַבְּהֵמָה (929); אֲשֶׁר (834); עַל (5921); הָאָֽרֶץ (776)."
+    },
+    {
+      "id": "orig.LEV.11.3",
+      "verseNumber": 3,
+      "text": "כֹּל ׀ מַפְרֶסֶת פַּרְסָה וְשֹׁסַעַת שֶׁסַע פְּרָסֹת מַעֲלַת גֵּרָה בַּבְּהֵמָה אֹתָהּ תֹּאכֵֽלוּ ׃ Lematy: כֹּל (3605); מַפְרֶסֶת (6536); פַּרְסָה (6541); וְשֹׁסַעַת (8156); שֶׁסַע (8157); פְּרָסֹת (6541); מַעֲלַת (5927); גֵּרָה (1625); בַּבְּהֵמָה (929); אֹתָהּ (853); תֹּאכֵֽלוּ (398)."
+    },
+    {
+      "id": "orig.LEV.11.4",
+      "verseNumber": 4,
+      "text": "אַךְ אֶת־זֶה לֹא תֹֽאכְלוּ מִֽמַּעֲלֵי הַגֵּרָה וּמִמַּפְרִיסֵי הַפַּרְסָה אֶֽת־הַגָּמָל כִּֽי־מַעֲלֵה גֵרָה הוּא וּפַרְסָה אֵינֶנּוּ מַפְרִיס טָמֵא הוּא לָכֶֽם ׃ Lematy: אַךְ (389); אֶת (853); זֶה (2088); לֹא (3808); תֹֽאכְלוּ (398); מִֽמַּעֲלֵי (5927); הַגֵּרָה (1625); וּמִמַּפְרִיסֵי (6536); הַפַּרְסָה (6541); אֶֽת (853); הַגָּמָל (1581); כִּֽי (3588); מַעֲלֵה (5927); גֵרָה (1625); הוּא (1931); וּפַרְסָה (6541); אֵינֶנּוּ (369); מַפְרִיס (6536); טָמֵא (2931); הוּא (1931)."
+    },
+    {
+      "id": "orig.LEV.11.5",
+      "verseNumber": 5,
+      "text": "וְאֶת־הַשָּׁפָן כִּֽי־מַעֲלֵה גֵרָה הוּא וּפַרְסָה לֹא יַפְרִיס טָמֵא הוּא לָכֶֽם ׃ Lematy: וְאֶת (853); הַשָּׁפָן (8227); כִּֽי (3588); מַעֲלֵה (5927); גֵרָה (1625); הוּא (1931); וּפַרְסָה (6541); לֹא (3808); יַפְרִיס (6536); טָמֵא (2931); הוּא (1931)."
+    },
+    {
+      "id": "orig.LEV.11.6",
+      "verseNumber": 6,
+      "text": "וְאֶת־הָאַרְנֶבֶת כִּֽי־מַעֲלַת גֵּרָה הִוא וּפַרְסָה לֹא הִפְרִיסָה טְמֵאָה הִוא לָכֶֽם ׃ Lematy: וְאֶת (853); הָאַרְנֶבֶת (768); כִּֽי (3588); מַעֲלַת (5927); גֵּרָה (1625); הִוא (1931); וּפַרְסָה (6541); לֹא (3808); הִפְרִיסָה (6536); טְמֵאָה (2931); הִוא (1931)."
+    },
+    {
+      "id": "orig.LEV.11.7",
+      "verseNumber": 7,
+      "text": "וְאֶת־הַחֲזִיר כִּֽי־מַפְרִיס פַּרְסָה הוּא וְשֹׁסַע שֶׁסַע פַּרְסָה וְהוּא גֵּרָה לֹֽא־יִגָּר טָמֵא הוּא לָכֶֽם ׃ Lematy: וְאֶת (853); הַחֲזִיר (2386); כִּֽי (3588); מַפְרִיס (6536); פַּרְסָה (6541); הוּא (1931); וְשֹׁסַע (8156); שֶׁסַע (8157); פַּרְסָה (6541); וְהוּא (1931); גֵּרָה (1625); לֹֽא (3808); יִגָּר (1641); טָמֵא (2931); הוּא (1931)."
+    },
+    {
+      "id": "orig.LEV.11.8",
+      "verseNumber": 8,
+      "text": "מִבְּשָׂרָם לֹא תֹאכֵלוּ וּבְנִבְלָתָם לֹא תִגָּעוּ טְמֵאִים הֵם לָכֶֽם ׃ Lematy: מִבְּשָׂרָם (1320); לֹא (3808); תֹאכֵלוּ (398); וּבְנִבְלָתָם (5038); לֹא (3808); תִגָּעוּ (5060); טְמֵאִים (2931); הֵם (1992)."
+    },
+    {
+      "id": "orig.LEV.11.9",
+      "verseNumber": 9,
+      "text": "אֶת־זֶה תֹּֽאכְלוּ מִכֹּל אֲשֶׁר בַּמָּיִם כֹּל אֲשֶׁר־לוֹ סְנַפִּיר וְקַשְׂקֶשֶׂת בַּמַּיִם בַּיַּמִּים וּבַנְּחָלִים אֹתָם תֹּאכֵֽלוּ ׃ Lematy: אֶת (853); זֶה (2088); תֹּֽאכְלוּ (398); מִכֹּל (3605); אֲשֶׁר (834); בַּמָּיִם (4325); כֹּל (3605); אֲשֶׁר (834); סְנַפִּיר (5579); וְקַשְׂקֶשֶׂת (7193); בַּמַּיִם (4325); בַּיַּמִּים (3220); וּבַנְּחָלִים (5158); אֹתָם (853); תֹּאכֵֽלוּ (398)."
+    },
+    {
+      "id": "orig.LEV.11.10",
+      "verseNumber": 10,
+      "text": "וְכֹל אֲשֶׁר אֵֽין־לוֹ סְנַפִּיר וְקַשְׂקֶשֶׂת בַּיַּמִּים וּבַנְּחָלִים מִכֹּל שֶׁרֶץ הַמַּיִם וּמִכֹּל נֶפֶשׁ הַחַיָּה אֲשֶׁר בַּמָּיִם שֶׁקֶץ הֵם לָכֶֽם ׃ Lematy: וְכֹל (3605); אֲשֶׁר (834); אֵֽין (369); סְנַפִּיר (5579); וְקַשְׂקֶשֶׂת (7193); בַּיַּמִּים (3220); וּבַנְּחָלִים (5158); מִכֹּל (3605); שֶׁרֶץ (8318); הַמַּיִם (4325); וּמִכֹּל (3605); נֶפֶשׁ (5315); הַחַיָּה (2416); אֲשֶׁר (834); בַּמָּיִם (4325); שֶׁקֶץ (8263); הֵם (1992)."
+    },
+    {
+      "id": "orig.LEV.11.11",
+      "verseNumber": 11,
+      "text": "וְשֶׁקֶץ יִהְיוּ לָכֶם מִבְּשָׂרָם לֹא תֹאכֵלוּ וְאֶת־נִבְלָתָם תְּשַׁקֵּֽצוּ ׃ Lematy: וְשֶׁקֶץ (8263); יִהְיוּ (1961); מִבְּשָׂרָם (1320); לֹא (3808); תֹאכֵלוּ (398); וְאֶת (853); נִבְלָתָם (5038); תְּשַׁקֵּֽצוּ (8262)."
+    },
+    {
+      "id": "orig.LEV.11.12",
+      "verseNumber": 12,
+      "text": "כֹּל אֲשֶׁר אֵֽין־לוֹ סְנַפִּיר וְקַשְׂקֶשֶׂת בַּמָּיִם שֶׁקֶץ הוּא לָכֶֽם ׃ Lematy: כֹּל (3605); אֲשֶׁר (834); אֵֽין (369); סְנַפִּיר (5579); וְקַשְׂקֶשֶׂת (7193); בַּמָּיִם (4325); שֶׁקֶץ (8263); הוּא (1931)."
+    },
+    {
+      "id": "orig.LEV.11.13",
+      "verseNumber": 13,
+      "text": "וְאֶת־אֵלֶּה תְּשַׁקְּצוּ מִן־הָעוֹף לֹא יֵאָכְלוּ שֶׁקֶץ הֵם אֶת־הַנֶּשֶׁר וְאֶת־הַפֶּרֶס וְאֵת הָעָזְנִיָּֽה ׃ Lematy: וְאֶת (853); אֵלֶּה (428); תְּשַׁקְּצוּ (8262); מִן (4480); הָעוֹף (5775); לֹא (3808); יֵאָכְלוּ (398); שֶׁקֶץ (8263); הֵם (1992); אֶת (853); הַנֶּשֶׁר (5404); וְאֶת (853); הַפֶּרֶס (6538); וְאֵת (853); הָעָזְנִיָּֽה (5822)."
+    },
+    {
+      "id": "orig.LEV.11.14",
+      "verseNumber": 14,
+      "text": "וְאֶת־הַדָּאָה וְאֶת־הָאַיָּה לְמִינָֽהּ ׃ Lematy: וְאֶת (853); הַדָּאָה (1676); וְאֶת (853); הָאַיָּה (344); לְמִינָֽהּ (4327)."
+    },
+    {
+      "id": "orig.LEV.11.15",
+      "verseNumber": 15,
+      "text": "אֵת כָּל־עֹרֵב לְמִינֽוֹ ׃ Lematy: אֵת (853); כָּל (3605); עֹרֵב (6158); לְמִינֽוֹ (4327)."
+    },
+    {
+      "id": "orig.LEV.11.16",
+      "verseNumber": 16,
+      "text": "וְאֵת בַּת הַֽיַּעֲנָה וְאֶת־הַתַּחְמָס וְאֶת־הַשָּׁחַף וְאֶת־הַנֵּץ לְמִינֵֽהוּ ׃ Lematy: וְאֵת (853); בַּת (1323); הַֽיַּעֲנָה (3284); וְאֶת (853); הַתַּחְמָס (8464); וְאֶת (853); הַשָּׁחַף (7828); וְאֶת (853); הַנֵּץ (5322); לְמִינֵֽהוּ (4327)."
+    },
+    {
+      "id": "orig.LEV.11.17",
+      "verseNumber": 17,
+      "text": "וְאֶת־הַכּוֹס וְאֶת־הַשָּׁלָךְ וְאֶת־הַיַּנְשֽׁוּף ׃ Lematy: וְאֶת (853); הַכּוֹס (3563); וְאֶת (853); הַשָּׁלָךְ (7994); וְאֶת (853); הַיַּנְשֽׁוּף (3244)."
+    },
+    {
+      "id": "orig.LEV.11.18",
+      "verseNumber": 18,
+      "text": "וְאֶת־הַתִּנְשֶׁמֶת וְאֶת־הַקָּאָת וְאֶת־הָרָחָֽם ׃ Lematy: וְאֶת (853); הַתִּנְשֶׁמֶת (8580); וְאֶת (853); הַקָּאָת (6893); וְאֶת (853); הָרָחָֽם (7360)."
+    },
+    {
+      "id": "orig.LEV.11.19",
+      "verseNumber": 19,
+      "text": "וְאֵת הַחֲסִידָה הָאֲנָפָה לְמִינָהּ וְאֶת־הַדּוּכִיפַת וְאֶת־הָעֲטַלֵּֽף ׃ Lematy: וְאֵת (853); הַחֲסִידָה (2624); הָאֲנָפָה (601); לְמִינָהּ (4327); וְאֶת (853); הַדּוּכִיפַת (1744); וְאֶת (853); הָעֲטַלֵּֽף (5847)."
+    },
+    {
+      "id": "orig.LEV.11.20",
+      "verseNumber": 20,
+      "text": "כֹּל שֶׁרֶץ הָעוֹף הַהֹלֵךְ עַל־אַרְבַּע שֶׁקֶץ הוּא לָכֶֽם ׃ ס Lematy: כֹּל (3605); שֶׁרֶץ (8318); הָעוֹף (5775); הַהֹלֵךְ (1980); עַל (5921); אַרְבַּע (702); שֶׁקֶץ (8263); הוּא (1931)."
+    },
+    {
+      "id": "orig.LEV.11.21",
+      "verseNumber": 21,
+      "text": "אַךְ אֶת־זֶה תֹּֽאכְלוּ מִכֹּל שֶׁרֶץ הָעוֹף הַהֹלֵךְ עַל־אַרְבַּע אֲשֶׁר־לא כְרָעַיִם מִמַּעַל לְרַגְלָיו לְנַתֵּר בָּהֵן עַל־הָאָֽרֶץ ׃ Lematy: אַךְ (389); אֶת (853); זֶה (2088); תֹּֽאכְלוּ (398); מִכֹּל (3605); שֶׁרֶץ (8318); הָעוֹף (5775); הַהֹלֵךְ (1980); עַל (5921); אַרְבַּע (702); אֲשֶׁר (834); לא (3808); כְרָעַיִם (3767); מִמַּעַל (4605); לְרַגְלָיו (7272); לְנַתֵּר (5425); בָּהֵן (2004); עַל (5921); הָאָֽרֶץ (776)."
+    },
+    {
+      "id": "orig.LEV.11.22",
+      "verseNumber": 22,
+      "text": "אֶת־אֵלֶּה מֵהֶם תֹּאכֵלוּ אֶת־הָֽאַרְבֶּה לְמִינוֹ וְאֶת־הַסָּלְעָם לְמִינֵהוּ וְאֶת־הַחַרְגֹּל לְמִינֵהוּ וְאֶת־הֶחָגָב לְמִינֵֽהוּ ׃ Lematy: אֶת (853); אֵלֶּה (428); תֹּאכֵלוּ (398); אֶת (853); הָֽאַרְבֶּה (697); לְמִינוֹ (4327); וְאֶת (853); הַסָּלְעָם (5556); לְמִינֵהוּ (4327); וְאֶת (853); הַחַרְגֹּל (2728); לְמִינֵהוּ (4327); וְאֶת (853); הֶחָגָב (2284); לְמִינֵֽהוּ (4327)."
+    },
+    {
+      "id": "orig.LEV.11.23",
+      "verseNumber": 23,
+      "text": "וְכֹל שֶׁרֶץ הָעוֹף אֲשֶׁר־לוֹ אַרְבַּע רַגְלָיִם שֶׁקֶץ הוּא לָכֶֽם ׃ Lematy: וְכֹל (3605); שֶׁרֶץ (8318); הָעוֹף (5775); אֲשֶׁר (834); אַרְבַּע (702); רַגְלָיִם (7272); שֶׁקֶץ (8263); הוּא (1931)."
+    },
+    {
+      "id": "orig.LEV.11.24",
+      "verseNumber": 24,
+      "text": "וּלְאֵלֶּה תִּטַּמָּאוּ כָּל־הַנֹּגֵעַ בְּנִבְלָתָם יִטְמָא עַד־הָעָֽרֶב ׃ Lematy: וּלְאֵלֶּה (428); תִּטַּמָּאוּ (2930); כָּל (3605); הַנֹּגֵעַ (5060); בְּנִבְלָתָם (5038); יִטְמָא (2930); עַד (5704); הָעָֽרֶב (6153)."
+    },
+    {
+      "id": "orig.LEV.11.25",
+      "verseNumber": 25,
+      "text": "וְכָל־הַנֹּשֵׂא מִנִּבְלָתָם יְכַבֵּס בְּגָדָיו וְטָמֵא עַד־הָעָֽרֶב ׃ Lematy: וְכָל (3605); הַנֹּשֵׂא (5375); מִנִּבְלָתָם (5038); יְכַבֵּס (3526); בְּגָדָיו (899); וְטָמֵא (2930); עַד (5704); הָעָֽרֶב (6153)."
+    },
+    {
+      "id": "orig.LEV.11.26",
+      "verseNumber": 26,
+      "text": "לְֽכָל־הַבְּהֵמָה אֲשֶׁר הִוא מַפְרֶסֶת פַּרְסָה וְשֶׁסַע ׀ אֵינֶנָּה שֹׁסַעַת וְגֵרָה אֵינֶנָּה מַעֲלָה טְמֵאִים הֵם לָכֶם כָּל־הַנֹּגֵעַ בָּהֶם יִטְמָֽא ׃ Lematy: לְֽכָל (3605); הַבְּהֵמָה (929); אֲשֶׁר (834); הִוא (1931); מַפְרֶסֶת (6536); פַּרְסָה (6541); וְשֶׁסַע (8156); אֵינֶנָּה (369); שֹׁסַעַת (8157); וְגֵרָה (1625); אֵינֶנָּה (369); מַעֲלָה (5927); טְמֵאִים (2931); הֵם (1992); כָּל (3605); הַנֹּגֵעַ (5060); יִטְמָֽא (2930)."
+    },
+    {
+      "id": "orig.LEV.11.27",
+      "verseNumber": 27,
+      "text": "וְכֹל ׀ הוֹלֵךְ עַל־כַּפָּיו בְּכָל־הַֽחַיָּה הַהֹלֶכֶת עַל־אַרְבַּע טְמֵאִים הֵם לָכֶם כָּל־הַנֹּגֵעַ בְּנִבְלָתָם יִטְמָא עַד־הָעָֽרֶב ׃ Lematy: וְכֹל (3605); הוֹלֵךְ (1980); עַל (5921); כַּפָּיו (3709); בְּכָל (3605); הַֽחַיָּה (2416); הַהֹלֶכֶת (1980); עַל (5921); אַרְבַּע (702); טְמֵאִים (2931); הֵם (1992); כָּל (3605); הַנֹּגֵעַ (5060); בְּנִבְלָתָם (5038); יִטְמָא (2930); עַד (5704); הָעָֽרֶב (6153)."
+    },
+    {
+      "id": "orig.LEV.11.28",
+      "verseNumber": 28,
+      "text": "וְהַנֹּשֵׂא אֶת־נִבְלָתָם יְכַבֵּס בְּגָדָיו וְטָמֵא עַד־הָעָרֶב טְמֵאִים הֵמָּה לָכֶֽם ׃ ס Lematy: וְהַנֹּשֵׂא (5375); אֶת (853); נִבְלָתָם (5038); יְכַבֵּס (3526); בְּגָדָיו (899); וְטָמֵא (2930); עַד (5704); הָעָרֶב (6153); טְמֵאִים (2931); הֵמָּה (1992)."
+    },
+    {
+      "id": "orig.LEV.11.29",
+      "verseNumber": 29,
+      "text": "וְזֶה לָכֶם הַטָּמֵא בַּשֶּׁרֶץ הַשֹּׁרֵץ עַל־הָאָרֶץ הַחֹלֶד וְהָעַכְבָּר וְהַצָּב לְמִינֵֽהוּ ׃ Lematy: וְזֶה (2088); הַטָּמֵא (2931); בַּשֶּׁרֶץ (8318); הַשֹּׁרֵץ (8317); עַל (5921); הָאָרֶץ (776); הַחֹלֶד (2467); וְהָעַכְבָּר (5909); וְהַצָּב (6632); לְמִינֵֽהוּ (4327)."
+    },
+    {
+      "id": "orig.LEV.11.30",
+      "verseNumber": 30,
+      "text": "וְהָאֲנָקָה וְהַכֹּחַ וְהַלְּטָאָה וְהַחֹמֶט וְהַתִּנְשָֽׁמֶת ׃ Lematy: וְהָאֲנָקָה (604); וְהַכֹּחַ (3581); וְהַלְּטָאָה (3911); וְהַחֹמֶט (2546); וְהַתִּנְשָֽׁמֶת (8580)."
+    },
+    {
+      "id": "orig.LEV.11.31",
+      "verseNumber": 31,
+      "text": "אֵלֶּה הַטְּמֵאִים לָכֶם בְּכָל־הַשָּׁרֶץ כָּל־הַנֹּגֵעַ בָּהֶם בְּמֹתָם יִטְמָא עַד־הָעָֽרֶב ׃ Lematy: אֵלֶּה (428); הַטְּמֵאִים (2931); בְּכָל (3605); הַשָּׁרֶץ (8318); כָּל (3605); הַנֹּגֵעַ (5060); בְּמֹתָם (4194); יִטְמָא (2930); עַד (5704); הָעָֽרֶב (6153)."
+    },
+    {
+      "id": "orig.LEV.11.32",
+      "verseNumber": 32,
+      "text": "וְכֹל אֲשֶׁר־יִפֹּל־עָלָיו מֵהֶם ׀ בְּמֹתָם יִטְמָא מִכָּל־כְּלִי־עֵץ אוֹ בֶגֶד אוֹ־עוֹר אוֹ שָׂק כָּל־כְּלִי אֲשֶׁר־יֵעָשֶׂה מְלָאכָה בָּהֶם בַּמַּיִם יוּבָא וְטָמֵא עַד־הָעֶרֶב וְטָהֵֽר ׃ Lematy: וְכֹל (3605); אֲשֶׁר (834); יִפֹּל (5307); עָלָיו (5921); בְּמֹתָם (4194); יִטְמָא (2930); מִכָּל (3605); כְּלִי (3627); עֵץ (6086); אוֹ (176); בֶגֶד (899); אוֹ (176); עוֹר (5785); אוֹ (176); שָׂק (8242); כָּל (3605); כְּלִי (3627); אֲשֶׁר (834); יֵעָשֶׂה (6213); מְלָאכָה (4399); בַּמַּיִם (4325); יוּבָא (935); וְטָמֵא (2930); עַד (5704); הָעֶרֶב (6153); וְטָהֵֽר (2891)."
+    },
+    {
+      "id": "orig.LEV.11.33",
+      "verseNumber": 33,
+      "text": "וְכָל־כְּלִי־חֶרֶשׂ אֲשֶׁר־יִפֹּל מֵהֶם אֶל־תּוֹכוֹ כֹּל אֲשֶׁר בְּתוֹכוֹ יִטְמָא וְאֹתוֹ תִשְׁבֹּֽרוּ ׃ Lematy: וְכָל (3605); כְּלִי (3627); חֶרֶשׂ (2789); אֲשֶׁר (834); יִפֹּל (5307); אֶל (413); תּוֹכוֹ (8432); כֹּל (3605); אֲשֶׁר (834); בְּתוֹכוֹ (8432); יִטְמָא (2930); וְאֹתוֹ (853); תִשְׁבֹּֽרוּ (7665)."
+    },
+    {
+      "id": "orig.LEV.11.34",
+      "verseNumber": 34,
+      "text": "מִכָּל־הָאֹכֶל אֲשֶׁר יֵאָכֵל אֲשֶׁר יָבוֹא עָלָיו מַיִם יִטְמָא וְכָל־מַשְׁקֶה אֲשֶׁר יִשָּׁתֶה בְּכָל־כְּלִי יִטְמָֽא ׃ Lematy: מִכָּל (3605); הָאֹכֶל (400); אֲשֶׁר (834); יֵאָכֵל (398); אֲשֶׁר (834); יָבוֹא (935); עָלָיו (5921); מַיִם (4325); יִטְמָא (2930); וְכָל (3605); מַשְׁקֶה (4945); אֲשֶׁר (834); יִשָּׁתֶה (8354); בְּכָל (3605); כְּלִי (3627); יִטְמָֽא (2930)."
+    },
+    {
+      "id": "orig.LEV.11.35",
+      "verseNumber": 35,
+      "text": "וְכֹל אֲשֶׁר־יִפֹּל מִנִּבְלָתָם ׀ עָלָיו יִטְמָא תַּנּוּר וְכִירַיִם יֻתָּץ טְמֵאִים הֵם וּטְמֵאִים יִהְיוּ לָכֶֽם ׃ Lematy: וְכֹל (3605); אֲשֶׁר (834); יִפֹּל (5307); מִנִּבְלָתָם (5038); עָלָיו (5921); יִטְמָא (2930); תַּנּוּר (8574); וְכִירַיִם (3600); יֻתָּץ (5422); טְמֵאִים (2931); הֵם (1992); וּטְמֵאִים (2931); יִהְיוּ (1961)."
+    },
+    {
+      "id": "orig.LEV.11.36",
+      "verseNumber": 36,
+      "text": "אַךְ מַעְיָן וּבוֹר מִקְוֵה־מַיִם יִהְיֶה טָהוֹר וְנֹגֵעַ בְּנִבְלָתָם יִטְמָֽא ׃ Lematy: אַךְ (389); מַעְיָן (4599); וּבוֹר (953); מִקְוֵה (4723); מַיִם (4325); יִהְיֶה (1961); טָהוֹר (2889); וְנֹגֵעַ (5060); בְּנִבְלָתָם (5038); יִטְמָֽא (2930)."
+    },
+    {
+      "id": "orig.LEV.11.37",
+      "verseNumber": 37,
+      "text": "וְכִי יִפֹּל מִנִּבְלָתָם עַל־כָּל־זֶרַע זֵרוּעַ אֲשֶׁר יִזָּרֵעַ טָהוֹר הֽוּא ׃ Lematy: וְכִי (3588); יִפֹּל (5307); מִנִּבְלָתָם (5038); עַל (5921); כָּל (3605); זֶרַע (2233); זֵרוּעַ (2221); אֲשֶׁר (834); יִזָּרֵעַ (2232); טָהוֹר (2889); הֽוּא (1931)."
+    },
+    {
+      "id": "orig.LEV.11.38",
+      "verseNumber": 38,
+      "text": "וְכִי יֻתַּן־מַיִם עַל־זֶרַע וְנָפַל מִנִּבְלָתָם עָלָיו טָמֵא הוּא לָכֶֽם ׃ ס Lematy: וְכִי (3588); יֻתַּן (5414); מַיִם (4325); עַל (5921); זֶרַע (2233); וְנָפַל (5307); מִנִּבְלָתָם (5038); עָלָיו (5921); טָמֵא (2931); הוּא (1931)."
+    },
+    {
+      "id": "orig.LEV.11.39",
+      "verseNumber": 39,
+      "text": "וְכִי יָמוּת מִן־הַבְּהֵמָה אֲשֶׁר־הִיא לָכֶם לְאָכְלָה הַנֹּגֵעַ בְּנִבְלָתָהּ יִטְמָא עַד־הָעָֽרֶב ׃ Lematy: וְכִי (3588); יָמוּת (4191); מִן (4480); הַבְּהֵמָה (929); אֲשֶׁר (834); הִיא (1931); לְאָכְלָה (402); הַנֹּגֵעַ (5060); בְּנִבְלָתָהּ (5038); יִטְמָא (2930); עַד (5704); הָעָֽרֶב (6153)."
+    },
+    {
+      "id": "orig.LEV.11.40",
+      "verseNumber": 40,
+      "text": "וְהָֽאֹכֵל מִנִּבְלָתָהּ יְכַבֵּס בְּגָדָיו וְטָמֵא עַד־הָעָרֶב וְהַנֹּשֵׂא אֶת־נִבְלָתָהּ יְכַבֵּס בְּגָדָיו וְטָמֵא עַד־הָעָֽרֶב ׃ Lematy: וְהָֽאֹכֵל (398); מִנִּבְלָתָהּ (5038); יְכַבֵּס (3526); בְּגָדָיו (899); וְטָמֵא (2930); עַד (5704); הָעָרֶב (6153); וְהַנֹּשֵׂא (5375); אֶת (853); נִבְלָתָהּ (5038); יְכַבֵּס (3526); בְּגָדָיו (899); וְטָמֵא (2930); עַד (5704); הָעָֽרֶב (6153)."
+    },
+    {
+      "id": "orig.LEV.11.41",
+      "verseNumber": 41,
+      "text": "וְכָל־הַשֶּׁרֶץ הַשֹּׁרֵץ עַל־הָאָרֶץ שֶׁקֶץ הוּא לֹא יֵאָכֵֽל ׃ Lematy: וְכָל (3605); הַשֶּׁרֶץ (8318); הַשֹּׁרֵץ (8317); עַל (5921); הָאָרֶץ (776); שֶׁקֶץ (8263); הוּא (1931); לֹא (3808); יֵאָכֵֽל (398)."
+    },
+    {
+      "id": "orig.LEV.11.42",
+      "verseNumber": 42,
+      "text": "כֹּל הוֹלֵךְ עַל־גָּחוֹן וְכֹל ׀ הוֹלֵךְ עַל־אַרְבַּע עַד כָּל־מַרְבֵּה רַגְלַיִם לְכָל־הַשֶּׁרֶץ הַשֹּׁרֵץ עַל־הָאָרֶץ לֹא תֹאכְלוּם כִּי־שֶׁקֶץ הֵֽם ׃ Lematy: כֹּל (3605); הוֹלֵךְ (1980); עַל (5921); גָּחוֹן (1512); וְכֹל (3605); הוֹלֵךְ (1980); עַל (5921); אַרְבַּע (702); עַד (5704); כָּל (3605); מַרְבֵּה (7235); רַגְלַיִם (7272); לְכָל (3605); הַשֶּׁרֶץ (8318); הַשֹּׁרֵץ (8317); עַל (5921); הָאָרֶץ (776); לֹא (3808); תֹאכְלוּם (398); כִּי (3588); שֶׁקֶץ (8263); הֵֽם (1992)."
+    },
+    {
+      "id": "orig.LEV.11.43",
+      "verseNumber": 43,
+      "text": "אַל־תְּשַׁקְּצוּ אֶת־נַפְשֹׁתֵיכֶם בְּכָל־הַשֶּׁרֶץ הַשֹּׁרֵץ וְלֹא תִֽטַּמְּאוּ בָּהֶם וְנִטְמֵתֶם בָּֽם ׃ Lematy: אַל (408); תְּשַׁקְּצוּ (8262); אֶת (853); נַפְשֹׁתֵיכֶם (5315); בְּכָל (3605); הַשֶּׁרֶץ (8318); הַשֹּׁרֵץ (8317); וְלֹא (3808); תִֽטַּמְּאוּ (2930); וְנִטְמֵתֶם (2930)."
+    },
+    {
+      "id": "orig.LEV.11.44",
+      "verseNumber": 44,
+      "text": "כִּי אֲנִי יְהוָה אֱלֹֽהֵיכֶם וְהִתְקַדִּשְׁתֶּם וִהְיִיתֶם קְדֹשִׁים כִּי קָדוֹשׁ אָנִי וְלֹא תְטַמְּאוּ אֶת־נַפְשֹׁתֵיכֶם בְּכָל־הַשֶּׁרֶץ הָרֹמֵשׂ עַל־הָאָֽרֶץ ׃ Lematy: כִּי (3588); אֲנִי (589); יְהוָה (3068); אֱלֹֽהֵיכֶם (430); וְהִתְקַדִּשְׁתֶּם (6942); וִהְיִיתֶם (1961); קְדֹשִׁים (6918); כִּי (3588); קָדוֹשׁ (6918); אָנִי (589); וְלֹא (3808); תְטַמְּאוּ (2930); אֶת (853); נַפְשֹׁתֵיכֶם (5315); בְּכָל (3605); הַשֶּׁרֶץ (8318); הָרֹמֵשׂ (7430); עַל (5921); הָאָֽרֶץ (776)."
+    },
+    {
+      "id": "orig.LEV.11.45",
+      "verseNumber": 45,
+      "text": "כִּי ׀ אֲנִי יְהוָה הַֽמַּעֲלֶה אֶתְכֶם מֵאֶרֶץ מִצְרַיִם לִהְיֹת לָכֶם לֵאלֹהִים וִהְיִיתֶם קְדֹשִׁים כִּי קָדוֹשׁ אָֽנִי ׃ Lematy: כִּי (3588); אֲנִי (589); יְהוָה (3068); הַֽמַּעֲלֶה (5927); אֶתְכֶם (853); מֵאֶרֶץ (776); מִצְרַיִם (4714); לִהְיֹת (1961); לֵאלֹהִים (430); וִהְיִיתֶם (1961); קְדֹשִׁים (6918); כִּי (3588); קָדוֹשׁ (6918); אָֽנִי (589)."
+    },
+    {
+      "id": "orig.LEV.11.46",
+      "verseNumber": 46,
+      "text": "זֹאת תּוֹרַת הַבְּהֵמָה וְהָעוֹף וְכֹל נֶפֶשׁ הַֽחַיָּה הָרֹמֶשֶׂת בַּמָּיִם וּלְכָל־נֶפֶשׁ הַשֹּׁרֶצֶת עַל־הָאָֽרֶץ ׃ Lematy: זֹאת (2063); תּוֹרַת (8451); הַבְּהֵמָה (929); וְהָעוֹף (5775); וְכֹל (3605); נֶפֶשׁ (5315); הַֽחַיָּה (2416); הָרֹמֶשֶׂת (7430); בַּמָּיִם (4325); וּלְכָל (3605); נֶפֶשׁ (5315); הַשֹּׁרֶצֶת (8317); עַל (5921); הָאָֽרֶץ (776)."
+    },
+    {
+      "id": "orig.LEV.11.47",
+      "verseNumber": 47,
+      "text": "לְהַבְדִּיל בֵּין הַטָּמֵא וּבֵין הַטָּהֹר וּבֵין הַֽחַיָּה הַֽנֶּאֱכֶלֶת וּבֵין הַֽחַיָּה אֲשֶׁר לֹא תֵאָכֵֽל ׃ פ Lematy: לְהַבְדִּיל (914); בֵּין (996); הַטָּמֵא (2931); וּבֵין (996); הַטָּהֹר (2889); וּבֵין (996); הַֽחַיָּה (2416); הַֽנֶּאֱכֶלֶת (398); וּבֵין (996); הַֽחַיָּה (2416); אֲשֶׁר (834); לֹא (3808); תֵאָכֵֽל (398)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.LEV.11",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: zwierzęta lądowe → stworzenia wodne → ptactwo → drobne skrzydlate stworzenia i szarańcza → nieczystość od padliny → drobne stworzenia ziemi i przedmioty, pokarm, woda i ziarno → padlina bydła jadalnego → zakaz czynienia duszy obrzydliwą → „bądźcie święci, gdyż Ja jestem święty” → pouczenie o rozróżnianiu.\n- חַיָּה oddano jako „zwierzę”, בְּהֵמָה jako „bydło”, שֶׁרֶץ jako „drobne stworzenie” (spójnie z rozdziałem piątym), a נֶפֶשׁ הַחַיָּה jako „żywa istota” (wersety dziesiąty i czterdziesty szósty).\n- מַפְרֶסֶת פַּרְסָה וְשֹׁסַעַת שֶׁסַע פְּרָסֹת (werset trzeci) oddano opisowo: „ma rozdzielone kopyto i kopyta całkowicie rozdzielone”; מַעֲלַת גֵּרָה — „przeżuwa pokarm” (dosłownie: „podnosi przeżuty pokarm”).\n- שֶׁקֶץ oddano jako „obrzydlistwo”, a czasownik שָׁקַץ jako „brzydzić się” (spójnie z rozdziałem siódmym) — karta decyzji.\n- שָׁפָן (werset piąty) oddano jako „góralek” — karta decyzji; identyfikacja gatunku nie jest pewna.\n- Nazwy ptaków w wersetach od trzynastego do dziewiętnastego są propozycjami identyfikacji; część z nich jest sporna w badaniach — karta decyzji. Przekład nie twierdzi pewności tam, gdzie oryginał daje tylko nazwę.\n- Werset dwudziesty pierwszy: zapis ketiw to לֹא („nie”), odczyt qere to לוֹ („ma / dla niego”); Przekład idzie za qere — karta decyzji.\n- Cztery nazwy szarańczy w wersecie dwudziestym drugim pozostawiono w transkrypcji (arbeh, solam, chargol, chagaw), aby nie fabrykować polskich identyfikacji gatunków — karta decyzji.\n- Nazwy drobnych stworzeń w wersetach dwudziestym dziewiątym i trzydziestym są propozycjami identyfikacji — karta decyzji.\n- תּוֹרָה (werset czterdziesty szósty) oddano jako „pouczenie”, spójnie z rozdziałami szóstym i siódmym.\n- חֶסֶד nie występuje w tym rozdziale; אַשְׁרֵי również nie występuje; מַלְאָךְ nie występuje.\n\n---\n\nKarty decyzji\n\n1. שָׁפָן (werset piąty). A) „góralek” (rekomenduję) czy B) „świstak” czy C) transkrypcja „szafan” z wyjaśnieniem w Głębi? Status: YELLOW.\n2. שֶׁקֶץ (cały rozdział). A) „obrzydlistwo” (rekomenduję, spójnie z rozdziałem siódmym) czy B) „ohyda”? Status: YELLOW.\n3. Nazwy ptaków (wersety od trzynastego do dziewiętnastego). A) polskie nazwy zaproponowane w Przekładzie (rekomenduję jako propozycję roboczą) czy B) transkrypcje hebrajskie z wyjaśnieniem niepewności identyfikacji w Głębi? Status: YELLOW.\n4. Ketiw/qere (werset dwudziesty pierwszy). A) odczyt qere לוֹ — „które ma golenie” (rekomenduję) czy B) zapis ketiw לֹא z osobnym wyjaśnieniem? Status: YELLOW.\n5. Nazwy szarańczy (werset dwudziesty drugi). A) transkrypcje arbeh, solam, chargol, chagaw (rekomenduję, bez fabrykowania gatunków) czy B) polskie nazwy rodzajów szarańczy i koników polnych? Status: YELLOW.\n6. Nazwy drobnych stworzeń (wersety dwudziesty dziewiąty i trzydziesty). A) polskie nazwy zaproponowane w Przekładzie (rekomenduję jako propozycję roboczą) czy B) transkrypcje hebrajskie z wyjaśnieniem niepewności identyfikacji w Głębi? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy Lev.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 47; wersety Przekładu: 47; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.LEV.11",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział jedenasty uczy rozróżniania przy stole i w codzienności: nie wszystko, co można wziąć do ust, służy życiu, a świętość Boga staje się miarą zwyczajnych wyborów. Zakończenie nie mówi najpierw o zakazach, lecz o Tym, który wyprowadził swój lud z Egiptu.\n\nPytania: Co w moim życiu biorę bez rozróżniania? Czy moje codzienne wybory odzwierciedlają świętość Boga, który mnie wyprowadził? Gdzie potrzebuję zatrzymać się i rozróżnić czyste od nieczystego?\n\nGest na dziś: przed jednym posiłkiem podziękuj Bogu świadomie i zapytaj, czy to, czym karmisz ciało i duszę, służy życiu.\n\nModlitwa: PANIE, który wyprowadziłeś swój lud z ziemi egipskiej, naucz mnie rozróżniać i uświęć mnie, gdyż Ty jesteś święty. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
