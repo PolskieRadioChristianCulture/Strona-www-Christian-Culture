@@ -1,0 +1,489 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "1KI",
+  "slug": "1-krolewska",
+  "bookName": "Pierwsza Księga Królewska",
+  "shortRef": "1 Krl 5",
+  "chapter": 5,
+  "chapterTitle": "Pierwsza Księga Królewska — Rozdział 5",
+  "expectedVerseCount": 32,
+  "edition": "bcc-pl",
+  "revision": "0.28.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-2SA24-1KI9"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/1-krolewska/5/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Panowanie, zaopatrzenie i pokój",
+      "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Konie i zaopatrzenie przez namiestników",
+      "startVerse": 6,
+      "endVerse": 8
+    },
+    {
+      "title": "Mądrość Salomona",
+      "startVerse": 9,
+      "endVerse": 14
+    },
+    {
+      "title": "Chiram i cedry z Libanu",
+      "startVerse": 15,
+      "endVerse": 26
+    },
+    {
+      "title": "Robota przymusowa i przygotowanie budowy",
+      "startVerse": 27,
+      "endVerse": 32
+    }
+  ],
+  "verses": [
+    {
+      "id": "1KI.5.1",
+      "number": 1,
+      "text": "Salomon panował nad wszystkimi królestwami od Rzeki, ziemi Filistynów, aż do granicy Egiptu; przynosili daninę i służyli Salomonowi przez wszystkie dni jego życia.",
+      "sourceRefs": [
+        "orig.1KI.5.1"
+      ]
+    },
+    {
+      "id": "1KI.5.2",
+      "number": 2,
+      "text": "Zaopatrzenie Salomona na jeden dzień: trzydzieści korów wybornej mąki i sześćdziesiąt korów mąki,",
+      "sourceRefs": [
+        "orig.1KI.5.2"
+      ]
+    },
+    {
+      "id": "1KI.5.3",
+      "number": 3,
+      "text": "dziesięć tucznych wołów i dwadzieścia wołów z pastwiska, i sto owiec, oprócz jeleni, gazel, danieli i tucznych ptaków.",
+      "sourceRefs": [
+        "orig.1KI.5.3"
+      ]
+    },
+    {
+      "id": "1KI.5.4",
+      "number": 4,
+      "text": "Bo panował nad całym obszarem za Rzeką, od Tifsach aż do Gazy, nad wszystkimi królami za Rzeką; i miał pokój ze wszystkich stron dokoła.",
+      "sourceRefs": [
+        "orig.1KI.5.4"
+      ]
+    },
+    {
+      "id": "1KI.5.5",
+      "number": 5,
+      "text": "Juda i Izrael mieszkali bezpiecznie, każdy pod swoją winoroślą i pod swoim figowcem, od Dan aż do Beer-Szeby, przez wszystkie dni Salomona.",
+      "sourceRefs": [
+        "orig.1KI.5.5"
+      ]
+    },
+    {
+      "id": "1KI.5.6",
+      "number": 6,
+      "text": "Salomon miał czterdzieści tysięcy stanowisk dla koni do swoich rydwanów i dwanaście tysięcy jeźdźców.",
+      "sourceRefs": [
+        "orig.1KI.5.6"
+      ]
+    },
+    {
+      "id": "1KI.5.7",
+      "number": 7,
+      "text": "Namiestnicy ci zaopatrywali króla Salomona i wszystkich zbliżających się do stołu króla Salomona, każdy w swoim miesiącu; nie dopuszczali, by czegokolwiek brakowało.",
+      "sourceRefs": [
+        "orig.1KI.5.7"
+      ]
+    },
+    {
+      "id": "1KI.5.8",
+      "number": 8,
+      "text": "Jęczmień i słomę dla koni i rumaków przynosili na miejsce, gdzie akurat był, każdy według swego przydziału.",
+      "sourceRefs": [
+        "orig.1KI.5.8"
+      ]
+    },
+    {
+      "id": "1KI.5.9",
+      "number": 9,
+      "text": "Bóg dał Salomonowi mądrość i bardzo wielką roztropność oraz szerokość serca jak piasek na brzegu morza.",
+      "sourceRefs": [
+        "orig.1KI.5.9"
+      ]
+    },
+    {
+      "id": "1KI.5.10",
+      "number": 10,
+      "text": "Mądrość Salomona była większa niż mądrość wszystkich synów Wschodu i niż cała mądrość Egiptu.",
+      "sourceRefs": [
+        "orig.1KI.5.10"
+      ]
+    },
+    {
+      "id": "1KI.5.11",
+      "number": 11,
+      "text": "Był mędrszy niż wszyscy ludzie: niż Etan Ezrachita, Heman, Kalkol i Darda, synowie Machola; jego imię było znane wśród wszystkich narodów dokoła.",
+      "sourceRefs": [
+        "orig.1KI.5.11"
+      ]
+    },
+    {
+      "id": "1KI.5.12",
+      "number": 12,
+      "text": "Wypowiedział trzy tysiące przypowieści, a jego pieśni było tysiąc pięć.",
+      "sourceRefs": [
+        "orig.1KI.5.12"
+      ]
+    },
+    {
+      "id": "1KI.5.13",
+      "number": 13,
+      "text": "Mówił o drzewach, od cedru, który jest w Libanie, aż do hizopu wychodzącego z muru; mówił o zwierzętach, o ptactwie, o zwierzętach pełzających i o rybach.",
+      "sourceRefs": [
+        "orig.1KI.5.13"
+      ]
+    },
+    {
+      "id": "1KI.5.14",
+      "number": 14,
+      "text": "Przychodzili ze wszystkich ludów, aby słuchać mądrości Salomona, od wszystkich królów ziemi, którzy słyszeli o jego mądrości.",
+      "sourceRefs": [
+        "orig.1KI.5.14"
+      ]
+    },
+    {
+      "id": "1KI.5.15",
+      "number": 15,
+      "text": "Chiram, król Tyru, posłał swoich sługi do Salomona, gdyż usłyszał, że namaszczono go na króla w miejsce jego ojca; Chiram bowiem przez wszystkie dni był przyjacielem Dawida.",
+      "sourceRefs": [
+        "orig.1KI.5.15"
+      ]
+    },
+    {
+      "id": "1KI.5.16",
+      "number": 16,
+      "text": "Salomon posłał do Chirama, mówiąc:",
+      "sourceRefs": [
+        "orig.1KI.5.16"
+      ]
+    },
+    {
+      "id": "1KI.5.17",
+      "number": 17,
+      "text": "Ty wiesz o Dawidzie, moim ojcu, że nie mógł zbudować domu dla imienia PANA, swego Boga, z powodu wojny, która go otaczała, aż PAN dał ich pod podeszwy moich stóp.",
+      "sourceRefs": [
+        "orig.1KI.5.17"
+      ]
+    },
+    {
+      "id": "1KI.5.18",
+      "number": 18,
+      "text": "Teraz PAN, mój Bóg, dał mi odpocznienie dokoła; nie ma przeciwnika ani złego zdarzenia.",
+      "sourceRefs": [
+        "orig.1KI.5.18"
+      ]
+    },
+    {
+      "id": "1KI.5.19",
+      "number": 19,
+      "text": "Oto zamierzam zbudować dom dla imienia PANA, mego Boga, jak PAN mówił do Dawida, mego ojca: Twój syn, którego dam po tobie na twój tron, on zbuduje dom dla Mojego imienia.",
+      "sourceRefs": [
+        "orig.1KI.5.19"
+      ]
+    },
+    {
+      "id": "1KI.5.20",
+      "number": 20,
+      "text": "Teraz rozkaż, aby ścięto dla mnie cedry z Libanu; moi słudzy będą z twoimi sługami, a zapłatę twoich sług dam ci według wszystkiego, co powiesz; wiesz bowiem, że nie ma wśród nas nikogo, kto umie ścinać drzewa jak Sydończycy.",
+      "sourceRefs": [
+        "orig.1KI.5.20"
+      ]
+    },
+    {
+      "id": "1KI.5.21",
+      "number": 21,
+      "text": "Gdy Chiram usłyszał słowa Salomona, bardzo się uradował i rzekł: Błogosławiony niech będzie PAN dzisiaj, który dał Dawidowi mądrego syna nad tym licznym ludem.",
+      "sourceRefs": [
+        "orig.1KI.5.21"
+      ]
+    },
+    {
+      "id": "1KI.5.22",
+      "number": 22,
+      "text": "Chiram posłał do Salomona, mówiąc: Usłyszałem to, co do mnie posłałeś. Uczynię wszystko, czego pragniesz, co do drewna cedrowego i drewna cyprysowego.",
+      "sourceRefs": [
+        "orig.1KI.5.22"
+      ]
+    },
+    {
+      "id": "1KI.5.23",
+      "number": 23,
+      "text": "Moi słudzy sprowadzą je z Libanu nad morze, a ja ułożę je w tratwy na morzu aż do miejsca, które mi wskażesz; tam je rozbiorę, a ty je zabierzesz. Ty zaś spełnisz moje pragnienie, dając żywność mojemu domowi.",
+      "sourceRefs": [
+        "orig.1KI.5.23"
+      ]
+    },
+    {
+      "id": "1KI.5.24",
+      "number": 24,
+      "text": "Tak Chiram dawał Salomonowi drewno cedrowe i drewno cyprysowe, według całego jego pragnienia.",
+      "sourceRefs": [
+        "orig.1KI.5.24"
+      ]
+    },
+    {
+      "id": "1KI.5.25",
+      "number": 25,
+      "text": "Salomon dawał Chiramowi dwadzieścia tysięcy korów pszenicy jako żywność dla jego domu i dwadzieścia korów tłoczonej oliwy; tak dawał Salomon Chiramowi rok w rok.",
+      "sourceRefs": [
+        "orig.1KI.5.25"
+      ]
+    },
+    {
+      "id": "1KI.5.26",
+      "number": 26,
+      "text": "PAN dał Salomonowi mądrość, jak mu mówił; był pokój między Chiramem a Salomonem i zawarli obaj przymierze.",
+      "sourceRefs": [
+        "orig.1KI.5.26"
+      ]
+    },
+    {
+      "id": "1KI.5.27",
+      "number": 27,
+      "text": "Król Salomon powołał robotę przymusową z całego Izraela; robota przymusowa liczyła trzydzieści tysięcy mężów.",
+      "sourceRefs": [
+        "orig.1KI.5.27"
+      ]
+    },
+    {
+      "id": "1KI.5.28",
+      "number": 28,
+      "text": "Wysyłał ich do Libanu po dziesięć tysięcy miesięcznie, na zmianę; miesiąc byli w Libanie, dwa miesiące w swoim domu; Adoniram był nad robotą przymusową.",
+      "sourceRefs": [
+        "orig.1KI.5.28"
+      ]
+    },
+    {
+      "id": "1KI.5.29",
+      "number": 29,
+      "text": "Salomon miał siedemdziesiąt tysięcy noszących ciężary i osiemdziesiąt tysięcy kamieniarzy w górach,",
+      "sourceRefs": [
+        "orig.1KI.5.29"
+      ]
+    },
+    {
+      "id": "1KI.5.30",
+      "number": 30,
+      "text": "oprócz przełożonych namiestników Salomona, którzy byli nad robotą: trzech tysięcy trzystu, panujących nad ludem wykonującym robotę.",
+      "sourceRefs": [
+        "orig.1KI.5.30"
+      ]
+    },
+    {
+      "id": "1KI.5.31",
+      "number": 31,
+      "text": "Król rozkazał i wydobywali wielkie kamienie, kamienie kosztowne, aby położyć fundament domu, kamienie ciosane.",
+      "sourceRefs": [
+        "orig.1KI.5.31"
+      ]
+    },
+    {
+      "id": "1KI.5.32",
+      "number": 32,
+      "text": "Budowniczowie Salomona i budowniczowie Chirama oraz Giblijczycy ciosali i przygotowywali drewno i kamienie, aby zbudować dom.",
+      "sourceRefs": [
+        "orig.1KI.5.32"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.1KI.5.1",
+      "verseNumber": 1,
+      "text": "וּשְׁלֹמֹ֗ה הָיָ֤ה מוֹשֵׁל֙ בְּכָל־הַמַּמְלָכ֔וֹת מִן־הַנָּהָר֙ אֶ֣רֶץ פְּלִשְׁתִּ֔ים וְעַ֖ד גְּב֣וּל מִצְרָ֑יִם מַגִּשִׁ֥ים מִנְחָ֛ה וְעֹבְדִ֥ים אֶת־שְׁלֹמֹ֖ה כָּל־יְמֵ֥י חַיָּֽיו ׃ פ Lematy: וּשְׁלֹמֹ֗ה (8010); הָיָ֤ה (1961); מוֹשֵׁל֙ (4910); בְּכָל (3605); הַמַּמְלָכ֔וֹת (4467); מִן (4480); הַנָּהָר֙ (5104); אֶ֣רֶץ (776); פְּלִשְׁתִּ֔ים (6430); וְעַ֖ד (5704); גְּב֣וּל (1366); מִצְרָ֑יִם (4714); מַגִּשִׁ֥ים (5066); מִנְחָ֛ה (4503); וְעֹבְדִ֥ים (5647); אֶת (853); שְׁלֹמֹ֖ה (8010); כָּל (3605); יְמֵ֥י (3117); חַיָּֽיו (2416)."
+    },
+    {
+      "id": "orig.1KI.5.2",
+      "verseNumber": 2,
+      "text": "וַיְהִ֥י לֶֽחֶם־שְׁלֹמֹ֖ה לְי֣וֹם אֶחָ֑ד שְׁלֹשִׁ֥ים כֹּר֙ סֹ֔לֶת וְשִׁשִּׁ֥ים כֹּ֖ר קָֽמַח ׃ Lematy: וַיְהִ֥י (1961); לֶֽחֶם (3899); שְׁלֹמֹ֖ה (8010); לְי֣וֹם (3117); אֶחָ֑ד (259); שְׁלֹשִׁ֥ים (7970); כֹּר֙ (3734); סֹ֔לֶת (5560); וְשִׁשִּׁ֥ים (8346); כֹּ֖ר (3734); קָֽמַח (7058)."
+    },
+    {
+      "id": "orig.1KI.5.3",
+      "verseNumber": 3,
+      "text": "עֲשָׂרָ֨ה בָקָ֜ר בְּרִאִ֗ים וְעֶשְׂרִ֥ים בָּקָ֛ר רְעִ֖י וּמֵ֣אָה צֹ֑אן לְ֠בַד מֵֽאַיָּ֤ל וּצְבִי֙ וְיַחְמ֔וּר וּבַרְבֻּרִ֖ים אֲבוּסִֽים ׃ Lematy: עֲשָׂרָ֨ה (6235); בָקָ֜ר (1241); בְּרִאִ֗ים (1277); וְעֶשְׂרִ֥ים (6242); בָּקָ֛ר (1241); רְעִ֖י (7471); וּמֵ֣אָה (3967); צֹ֑אן (6629); לְ֠בַד (905); מֵֽאַיָּ֤ל (354); וּצְבִי֙ (6643); וְיַחְמ֔וּר (3180); וּבַרְבֻּרִ֖ים (1257); אֲבוּסִֽים (75)."
+    },
+    {
+      "id": "orig.1KI.5.4",
+      "verseNumber": 4,
+      "text": "כִּי־ה֞וּא רֹדֶ֣ה ׀ בְּכָל־עֵ֣בֶר הַנָּהָ֗ר מִתִּפְסַח֙ וְעַד־עַזָּ֔ה בְּכָל־מַלְכֵ֖י עֵ֣בֶר הַנָּהָ֑ר וְשָׁל֗וֹם הָ֥יָה ל֛וֹ מִכָּל־עֲבָרָ֖יו מִסָּבִֽיב ׃ Lematy: כִּי (3588); ה֞וּא (1931); רֹדֶ֣ה (7287); בְּכָל (3605); עֵ֣בֶר (5676); הַנָּהָ֗ר (5104); מִתִּפְסַח֙ (8607); וְעַד (5704); עַזָּ֔ה (5804); בְּכָל (3605); מַלְכֵ֖י (4428); עֵ֣בֶר (5676); הַנָּהָ֑ר (5104); וְשָׁל֗וֹם (7965); הָ֥יָה (1961); ל֛וֹ (—); מִכָּל (3605); עֲבָרָ֖יו (5676); מִסָּבִֽיב (5439)."
+    },
+    {
+      "id": "orig.1KI.5.5",
+      "verseNumber": 5,
+      "text": "וַיֵּשֶׁב֩ יְהוּדָ֨ה וְיִשְׂרָאֵ֜ל לָבֶ֗טַח אִ֣ישׁ תַּ֤חַת גַּפְנוֹ֙ וְתַ֣חַת תְּאֵֽנָת֔וֹ מִדָּ֖ן וְעַד־בְּאֵ֣ר שָׁ֑בַע כֹּ֖ל יְמֵ֥י שְׁלֹמֹֽה ׃ ס Lematy: וַיֵּשֶׁב֩ (3427); יְהוּדָ֨ה (3063); וְיִשְׂרָאֵ֜ל (3478); לָבֶ֗טַח (983); אִ֣ישׁ (376); תַּ֤חַת (8478); גַּפְנוֹ֙ (1612); וְתַ֣חַת (8478); תְּאֵֽנָת֔וֹ (8384); מִדָּ֖ן (1835); וְעַד (5704); בְּאֵ֣ר (884); שָׁ֑בַע (884); כֹּ֖ל (3605); יְמֵ֥י (3117); שְׁלֹמֹֽה (8010)."
+    },
+    {
+      "id": "orig.1KI.5.6",
+      "verseNumber": 6,
+      "text": "וַיְהִ֣י לִשְׁלֹמֹ֗ה אַרְבָּעִ֥ים אֶ֛לֶף אֻרְוֺ֥ת סוּסִ֖ים לְמֶרְכָּב֑וֹ וּשְׁנֵים־עָשָׂ֥ר אֶ֖לֶף פָּרָשִֽׁים ׃ Lematy: וַיְהִ֣י (1961); לִשְׁלֹמֹ֗ה (8010); אַרְבָּעִ֥ים (705); אֶ֛לֶף (505); אֻרְוֺ֥ת (723); סוּסִ֖ים (5483); לְמֶרְכָּב֑וֹ (4817); וּשְׁנֵים (8147); עָשָׂ֥ר (6240); אֶ֖לֶף (505); פָּרָשִֽׁים (6571)."
+    },
+    {
+      "id": "orig.1KI.5.7",
+      "verseNumber": 7,
+      "text": "וְכִלְכְּלוּ֩ הַנִּצָּבִ֨ים הָאֵ֜לֶּה אֶת־הַמֶּ֣לֶךְ שְׁלֹמֹ֗ה וְאֵ֧ת כָּל־הַקָּרֵ֛ב אֶל־שֻׁלְחַ֥ן הַמֶּֽלֶךְ־שְׁלֹמֹ֖ה אִ֣ישׁ חָדְשׁ֑וֹ לֹ֥א יְעַדְּר֖וּ דָּבָֽר ׃ Lematy: וְכִלְכְּלוּ֩ (3557); הַנִּצָּבִ֨ים (5324); הָאֵ֜לֶּה (428); אֶת (853); הַמֶּ֣לֶךְ (4428); שְׁלֹמֹ֗ה (8010); וְאֵ֧ת (853); כָּל (3605); הַקָּרֵ֛ב (7131); אֶל (413); שֻׁלְחַ֥ן (7979); הַמֶּֽלֶךְ (4428); שְׁלֹמֹ֖ה (8010); אִ֣ישׁ (376); חָדְשׁ֑וֹ (2320); לֹ֥א (3808); יְעַדְּר֖וּ (5737); דָּבָֽר (1697)."
+    },
+    {
+      "id": "orig.1KI.5.8",
+      "verseNumber": 8,
+      "text": "וְהַשְּׂעֹרִ֣ים וְהַתֶּ֔בֶן לַסּוּסִ֖ים וְלָרָ֑כֶשׁ יָבִ֗אוּ אֶל־הַמָּקוֹם֙ אֲשֶׁ֣ר יִֽהְיֶה־שָּׁ֔ם אִ֖ישׁ כְּמִשְׁפָּטֽוֹ ׃ ס Lematy: וְהַשְּׂעֹרִ֣ים (8184); וְהַתֶּ֔בֶן (8401); לַסּוּסִ֖ים (5483); וְלָרָ֑כֶשׁ (7409); יָבִ֗אוּ (935); אֶל (413); הַמָּקוֹם֙ (4725); אֲשֶׁ֣ר (834); יִֽהְיֶה (1961); שָּׁ֔ם (8033); אִ֖ישׁ (376); כְּמִשְׁפָּטֽוֹ (4941)."
+    },
+    {
+      "id": "orig.1KI.5.9",
+      "verseNumber": 9,
+      "text": "וַיִּתֵּן֩ אֱלֹהִ֨ים חָכְמָ֧ה לִשְׁלֹמֹ֛ה וּתְבוּנָ֖ה הַרְבֵּ֣ה מְאֹ֑ד וְרֹ֣חַב לֵ֔ב כַּח֕וֹל אֲשֶׁ֖ר עַל־שְׂפַ֥ת הַיָּֽם ׃ Lematy: וַיִּתֵּן֩ (5414); אֱלֹהִ֨ים (430); חָכְמָ֧ה (2451); לִשְׁלֹמֹ֛ה (8010); וּתְבוּנָ֖ה (8394); הַרְבֵּ֣ה (7235); מְאֹ֑ד (3966); וְרֹ֣חַב (7341); לֵ֔ב (3820); כַּח֕וֹל (2344); אֲשֶׁ֖ר (834); עַל (5921); שְׂפַ֥ת (8193); הַיָּֽם (3220)."
+    },
+    {
+      "id": "orig.1KI.5.10",
+      "verseNumber": 10,
+      "text": "וַתֵּ֨רֶב֙ חָכְמַ֣ת שְׁלֹמֹ֔ה מֵֽחָכְמַ֖ת כָּל־בְּנֵי־קֶ֑דֶם וּמִכֹּ֖ל חָכְמַ֥ת מִצְרָֽיִם ׃ Lematy: וַתֵּ֨רֶב֙ (7235); חָכְמַ֣ת (2451); שְׁלֹמֹ֔ה (8010); מֵֽחָכְמַ֖ת (2451); כָּל (3605); בְּנֵי (1121); קֶ֑דֶם (6924); וּמִכֹּ֖ל (3605); חָכְמַ֥ת (2451); מִצְרָֽיִם (4714)."
+    },
+    {
+      "id": "orig.1KI.5.11",
+      "verseNumber": 11,
+      "text": "וַיֶּחְכַּם֮ מִכָּל־הָֽאָדָם֒ מֵאֵיתָ֣ן הָאֶזְרָחִ֗י וְהֵימָ֧ן וְכַלְכֹּ֛ל וְדַרְדַּ֖ע בְּנֵ֣י מָח֑וֹל וַיְהִֽי־שְׁמ֥וֹ בְכָֽל־הַגּוֹיִ֖ם סָבִֽיב ׃ Lematy: וַיֶּחְכַּם֮ (2449); מִכָּל (3605); הָֽאָדָם֒ (120); מֵאֵיתָ֣ן (387); הָאֶזְרָחִ֗י (250); וְהֵימָ֧ן (1968); וְכַלְכֹּ֛ל (3633); וְדַרְדַּ֖ע (1862); בְּנֵ֣י (1121); מָח֑וֹל (4235); וַיְהִֽי (1961); שְׁמ֥וֹ (8034); בְכָֽל (3605); הַגּוֹיִ֖ם (1471); סָבִֽיב (5439)."
+    },
+    {
+      "id": "orig.1KI.5.12",
+      "verseNumber": 12,
+      "text": "וַיְדַבֵּ֕ר שְׁלֹ֥שֶׁת אֲלָפִ֖ים מָשָׁ֑ל וַיְהִ֥י שִׁיר֖וֹ חֲמִשָּׁ֥ה וָאָֽלֶף ׃ Lematy: וַיְדַבֵּ֕ר (1696); שְׁלֹ֥שֶׁת (7969); אֲלָפִ֖ים (505); מָשָׁ֑ל (4912); וַיְהִ֥י (1961); שִׁיר֖וֹ (7892); חֲמִשָּׁ֥ה (2568); וָאָֽלֶף (505)."
+    },
+    {
+      "id": "orig.1KI.5.13",
+      "verseNumber": 13,
+      "text": "וַיְדַבֵּר֮ עַל־הָֽעֵצִים֒ מִן־הָאֶ֨רֶז֙ אֲשֶׁ֣ר בַּלְּבָנ֔וֹן וְעַד֙ הָאֵז֔וֹב אֲשֶׁ֥ר יֹצֵ֖א בַּקִּ֑יר וַיְדַבֵּר֙ עַל־הַבְּהֵמָ֣ה וְעַל־הָע֔וֹף וְעַל־הָרֶ֖מֶשׂ וְעַל־הַדָּגִֽים ׃ Lematy: וַיְדַבֵּר֮ (1696); עַל (5921); הָֽעֵצִים֒ (6086); מִן (4480); הָאֶ֨רֶז֙ (730); אֲשֶׁ֣ר (834); בַּלְּבָנ֔וֹן (3844); וְעַד֙ (5704); הָאֵז֔וֹב (231); אֲשֶׁ֥ר (834); יֹצֵ֖א (3318); בַּקִּ֑יר (7023); וַיְדַבֵּר֙ (1696); עַל (5921); הַבְּהֵמָ֣ה (929); וְעַל (5921); הָע֔וֹף (5775); וְעַל (5921); הָרֶ֖מֶשׂ (7431); וְעַל (5921); הַדָּגִֽים (1709)."
+    },
+    {
+      "id": "orig.1KI.5.14",
+      "verseNumber": 14,
+      "text": "וַיָּבֹ֨אוּ֙ מִכָּל־הָ֣עַמִּ֔ים לִשְׁמֹ֕עַ אֵ֖ת חָכְמַ֣ת שְׁלֹמֹ֑ה מֵאֵת֙ כָּל־מַלְכֵ֣י הָאָ֔רֶץ אֲשֶׁ֥ר שָׁמְע֖וּ אֶת־חָכְמָתֽוֹ ׃ ס Lematy: וַיָּבֹ֨אוּ֙ (935); מִכָּל (3605); הָ֣עַמִּ֔ים (5971); לִשְׁמֹ֕עַ (8085); אֵ֖ת (853); חָכְמַ֣ת (2451); שְׁלֹמֹ֑ה (8010); מֵאֵת֙ (854); כָּל (3605); מַלְכֵ֣י (4428); הָאָ֔רֶץ (776); אֲשֶׁ֥ר (834); שָׁמְע֖וּ (8085); אֶת (853); חָכְמָתֽוֹ (2451)."
+    },
+    {
+      "id": "orig.1KI.5.15",
+      "verseNumber": 15,
+      "text": "וַ֠יִּשְׁלַח חִירָ֨ם מֶֽלֶךְ־צ֤וֹר אֶת־עֲבָדָיו֙ אֶל־שְׁלֹמֹ֔ה כִּ֣י שָׁמַ֔ע כִּ֥י אֹת֛וֹ מָשְׁח֥וּ לְמֶ֖לֶךְ תַּ֣חַת אָבִ֑יהוּ כִּ֣י אֹהֵ֗ב הָיָ֥ה חִירָ֛ם לְדָוִ֖ד כָּל־הַיָּמִֽים ׃ ס Lematy: וַ֠יִּשְׁלַח (7971); חִירָ֨ם (2438); מֶֽלֶךְ (4428); צ֤וֹר (6865); אֶת (853); עֲבָדָיו֙ (5650); אֶל (413); שְׁלֹמֹ֔ה (8010); כִּ֣י (3588); שָׁמַ֔ע (8085); כִּ֥י (3588); אֹת֛וֹ (853); מָשְׁח֥וּ (4886); לְמֶ֖לֶךְ (4428); תַּ֣חַת (8478); אָבִ֑יהוּ (1); כִּ֣י (3588); אֹהֵ֗ב (157); הָיָ֥ה (1961); חִירָ֛ם (2438); לְדָוִ֖ד (1732); כָּל (3605); הַיָּמִֽים (3117)."
+    },
+    {
+      "id": "orig.1KI.5.16",
+      "verseNumber": 16,
+      "text": "וַיִּשְׁלַ֣ח שְׁלֹמֹ֔ה אֶל־חִירָ֖ם לֵאמֹֽר ׃ Lematy: וַיִּשְׁלַ֣ח (7971); שְׁלֹמֹ֔ה (8010); אֶל (413); חִירָ֖ם (2438); לֵאמֹֽר (559)."
+    },
+    {
+      "id": "orig.1KI.5.17",
+      "verseNumber": 17,
+      "text": "אַתָּ֨ה יָדַ֜עְתָּ אֶת־דָּוִ֣ד אָבִ֗י כִּ֣י לֹ֤א יָכֹל֙ לִבְנ֣וֹת בַּ֗יִת לְשֵׁם֙ יְהוָ֣ה אֱלֹהָ֔יו מִפְּנֵ֥י הַמִּלְחָמָ֖ה אֲשֶׁ֣ר סְבָבֻ֑הוּ עַ֤ד תֵּת־יְהוָה֙ אֹתָ֔ם תַּ֖חַת כַּפּ֥וֹת רגלו ׃ Lematy: אַתָּ֨ה (859); יָדַ֜עְתָּ (3045); אֶת (853); דָּוִ֣ד (1732); אָבִ֗י (1); כִּ֣י (3588); לֹ֤א (3808); יָכֹל֙ (3201); לִבְנ֣וֹת (1129); בַּ֗יִת (1004); לְשֵׁם֙ (8034); יְהוָ֣ה (3068); אֱלֹהָ֔יו (430); מִפְּנֵ֥י (6440); הַמִּלְחָמָ֖ה (4421); אֲשֶׁ֣ר (834); סְבָבֻ֑הוּ (5437); עַ֤ד (5704); תֵּת (5414); יְהוָה֙ (3068); אֹתָ֔ם (853); תַּ֖חַת (8478); כַּפּ֥וֹת (3709); רגלו (7272)."
+    },
+    {
+      "id": "orig.1KI.5.18",
+      "verseNumber": 18,
+      "text": "וְעַתָּ֕ה הֵנִ֨יחַ יְהוָ֧ה אֱלֹהַ֛י לִ֖י מִסָּבִ֑יב אֵ֣ין שָׂטָ֔ן וְאֵ֖ין פֶּ֥גַע רָֽע ׃ Lematy: וְעַתָּ֕ה (6258); הֵנִ֨יחַ (5117); יְהוָ֧ה (3068); אֱלֹהַ֛י (430); לִ֖י (—); מִסָּבִ֑יב (5439); אֵ֣ין (369); שָׂטָ֔ן (7854); וְאֵ֖ין (369); פֶּ֥גַע (6294); רָֽע (7451)."
+    },
+    {
+      "id": "orig.1KI.5.19",
+      "verseNumber": 19,
+      "text": "וְהִנְנִ֣י אֹמֵ֔ר לִבְנ֣וֹת בַּ֔יִת לְשֵׁ֖ם יְהוָ֣ה אֱלֹהָ֑י כַּאֲשֶׁ֣ר ׀ דִּבֶּ֣ר יְהוָ֗ה אֶל־דָּוִ֤ד אָבִי֙ לֵאמֹ֔ר בִּנְךָ֗ אֲשֶׁ֨ר אֶתֵּ֤ן תַּחְתֶּ֨יךָ֙ עַל־כִּסְאֶ֔ךָ הֽוּא־יִבְנֶ֥ה הַבַּ֖יִת לִשְׁמִֽי ׃ Lematy: וְהִנְנִ֣י (2005); אֹמֵ֔ר (559); לִבְנ֣וֹת (1129); בַּ֔יִת (1004); לְשֵׁ֖ם (8034); יְהוָ֣ה (3068); אֱלֹהָ֑י (430); כַּאֲשֶׁ֣ר (834); דִּבֶּ֣ר (1696); יְהוָ֗ה (3068); אֶל (413); דָּוִ֤ד (1732); אָבִי֙ (1); לֵאמֹ֔ר (559); בִּנְךָ֗ (1121); אֲשֶׁ֨ר (834); אֶתֵּ֤ן (5414); תַּחְתֶּ֨יךָ֙ (8478); עַל (5921); כִּסְאֶ֔ךָ (3678); הֽוּא (1931); יִבְנֶ֥ה (1129); הַבַּ֖יִת (1004); לִשְׁמִֽי (8034)."
+    },
+    {
+      "id": "orig.1KI.5.20",
+      "verseNumber": 20,
+      "text": "וְעַתָּ֡ה צַוֵּה֩ וְיִכְרְתוּ־לִ֨י אֲרָזִ֜ים מִן־הַלְּבָנ֗וֹן וַֽעֲבָדַי֙ יִהְי֣וּ עִם־עֲבָדֶ֔יךָ וּשְׂכַ֤ר עֲבָדֶ֨יךָ֙ אֶתֵּ֣ן לְךָ֔ כְּכֹ֖ל אֲשֶׁ֣ר תֹּאמֵ֑ר כִּ֣י ׀ אַתָּ֣ה יָדַ֗עְתָּ כִּ֣י אֵ֥ין בָּ֛נוּ אִ֛ישׁ יֹדֵ֥עַ לִכְרָת־עֵצִ֖ים כַּצִּדֹנִֽים ׃ Lematy: וְעַתָּ֡ה (6258); צַוֵּה֩ (6680); וְיִכְרְתוּ (3772); לִ֨י (—); אֲרָזִ֜ים (730); מִן (4480); הַלְּבָנ֗וֹן (3844); וַֽעֲבָדַי֙ (5650); יִהְי֣וּ (1961); עִם (5973); עֲבָדֶ֔יךָ (5650); וּשְׂכַ֤ר (7939); עֲבָדֶ֨יךָ֙ (5650); אֶתֵּ֣ן (5414); לְךָ֔ (—); כְּכֹ֖ל (3605); אֲשֶׁ֣ר (834); תֹּאמֵ֑ר (559); כִּ֣י (3588); אַתָּ֣ה (859); יָדַ֗עְתָּ (3045); כִּ֣י (3588); אֵ֥ין (369); בָּ֛נוּ (—); אִ֛ישׁ (376); יֹדֵ֥עַ (3045); לִכְרָת (3772); עֵצִ֖ים (6086); כַּצִּדֹנִֽים (6722)."
+    },
+    {
+      "id": "orig.1KI.5.21",
+      "verseNumber": 21,
+      "text": "וַיְהִ֞י כִּשְׁמֹ֧עַ חִירָ֛ם אֶת־דִּבְרֵ֥י שְׁלֹמֹ֖ה וַיִּשְׂמַ֣ח מְאֹ֑ד וַיֹּ֗אמֶר בָּר֤וּךְ יְהוָה֙ הַיּ֔וֹם אֲשֶׁ֨ר נָתַ֤ן לְדָוִד֙ בֵּ֣ן חָכָ֔ם עַל־הָעָ֥ם הָרָ֖ב הַזֶּֽה ׃ Lematy: וַיְהִ֞י (1961); כִּשְׁמֹ֧עַ (8085); חִירָ֛ם (2438); אֶת (853); דִּבְרֵ֥י (1697); שְׁלֹמֹ֖ה (8010); וַיִּשְׂמַ֣ח (8055); מְאֹ֑ד (3966); וַיֹּ֗אמֶר (559); בָּר֤וּךְ (1288); יְהוָה֙ (3068); הַיּ֔וֹם (3117); אֲשֶׁ֨ר (834); נָתַ֤ן (5414); לְדָוִד֙ (1732); בֵּ֣ן (1121); חָכָ֔ם (2450); עַל (5921); הָעָ֥ם (5971); הָרָ֖ב (7227); הַזֶּֽה (2088)."
+    },
+    {
+      "id": "orig.1KI.5.22",
+      "verseNumber": 22,
+      "text": "וַיִּשְׁלַ֤ח חִירָם֙ אֶל־שְׁלֹמֹ֣ה לֵאמֹ֔ר שָׁמַ֕עְתִּי אֵ֥ת אֲשֶׁר־שָׁלַ֖חְתָּ אֵלָ֑י אֲנִ֤י אֶֽעֱשֶׂה֙ אֶת־כָּל־חֶפְצְךָ֔ בַּעֲצֵ֥י אֲרָזִ֖ים וּבַעֲצֵ֥י בְרוֹשִֽׁים ׃ Lematy: וַיִּשְׁלַ֤ח (7971); חִירָם֙ (2438); אֶל (413); שְׁלֹמֹ֣ה (8010); לֵאמֹ֔ר (559); שָׁמַ֕עְתִּי (8085); אֵ֥ת (853); אֲשֶׁר (834); שָׁלַ֖חְתָּ (7971); אֵלָ֑י (413); אֲנִ֤י (589); אֶֽעֱשֶׂה֙ (6213); אֶת (853); כָּל (3605); חֶפְצְךָ֔ (2656); בַּעֲצֵ֥י (6086); אֲרָזִ֖ים (730); וּבַעֲצֵ֥י (6086); בְרוֹשִֽׁים (1265)."
+    },
+    {
+      "id": "orig.1KI.5.23",
+      "verseNumber": 23,
+      "text": "עֲ֠בָדַי יֹרִ֨דוּ מִן־הַלְּבָנ֜וֹן יָ֗מָּה וַ֠אֲנִי אֲשִׂימֵ֨ם דֹּבְר֤וֹת בַּיָּם֙ עַֽד־הַמָּק֞וֹם אֲשֶׁר־תִּשְׁלַ֥ח אֵלַ֛י וְנִפַּצְתִּ֥ים שָׁ֖ם וְאַתָּ֣ה תִשָּׂ֑א וְאַתָּה֙ תַּעֲשֶׂ֣ה אֶת־חֶפְצִ֔י לָתֵ֖ת לֶ֥חֶם בֵּיתִֽי ׃ Lematy: עֲ֠בָדַי (5650); יֹרִ֨דוּ (3381); מִן (4480); הַלְּבָנ֜וֹן (3844); יָ֗מָּה (3220); וַ֠אֲנִי (589); אֲשִׂימֵ֨ם (7760); דֹּבְר֤וֹת (1702); בַּיָּם֙ (3220); עַֽד (5704); הַמָּק֞וֹם (4725); אֲשֶׁר (834); תִּשְׁלַ֥ח (7971); אֵלַ֛י (413); וְנִפַּצְתִּ֥ים (5310); שָׁ֖ם (8033); וְאַתָּ֣ה (859); תִשָּׂ֑א (5375); וְאַתָּה֙ (859); תַּעֲשֶׂ֣ה (6213); אֶת (853); חֶפְצִ֔י (2656); לָתֵ֖ת (5414); לֶ֥חֶם (3899); בֵּיתִֽי (1004)."
+    },
+    {
+      "id": "orig.1KI.5.24",
+      "verseNumber": 24,
+      "text": "וַיְהִ֨י חִיר֜וֹם נֹתֵ֣ן לִשְׁלֹמֹ֗ה עֲצֵ֧י אֲרָזִ֛ים וַעֲצֵ֥י בְרוֹשִׁ֖ים כָּל־חֶפְצֽוֹ ׃ Lematy: וַיְהִ֨י (1961); חִיר֜וֹם (2438); נֹתֵ֣ן (5414); לִשְׁלֹמֹ֗ה (8010); עֲצֵ֧י (6086); אֲרָזִ֛ים (730); וַעֲצֵ֥י (6086); בְרוֹשִׁ֖ים (1265); כָּל (3605); חֶפְצֽוֹ (2656)."
+    },
+    {
+      "id": "orig.1KI.5.25",
+      "verseNumber": 25,
+      "text": "וּשְׁלֹמֹה֩ נָתַ֨ן לְחִירָ֜ם עֶשְׂרִים֩ אֶ֨לֶף כֹּ֤ר חִטִּים֙ מַכֹּ֣לֶת לְבֵית֔וֹ וְעֶשְׂרִ֥ים כֹּ֖ר שֶׁ֣מֶן כָּתִ֑ית כֹּֽה־יִתֵּ֧ן שְׁלֹמֹ֛ה לְחִירָ֖ם שָׁנָ֥ה בְשָׁנָֽה ׃ פ Lematy: וּשְׁלֹמֹה֩ (8010); נָתַ֨ן (5414); לְחִירָ֜ם (2438); עֶשְׂרִים֩ (6242); אֶ֨לֶף (505); כֹּ֤ר (3734); חִטִּים֙ (2406); מַכֹּ֣לֶת (4361); לְבֵית֔וֹ (1004); וְעֶשְׂרִ֥ים (6242); כֹּ֖ר (3734); שֶׁ֣מֶן (8081); כָּתִ֑ית (3795); כֹּֽה (3541); יִתֵּ֧ן (5414); שְׁלֹמֹ֛ה (8010); לְחִירָ֖ם (2438); שָׁנָ֥ה (8141); בְשָׁנָֽה (8141)."
+    },
+    {
+      "id": "orig.1KI.5.26",
+      "verseNumber": 26,
+      "text": "וַיהוָ֗ה נָתַ֤ן חָכְמָה֙ לִשְׁלֹמֹ֔ה כַּאֲשֶׁ֖ר דִּבֶּר־ל֑וֹ וַיְהִ֣י שָׁלֹ֗ם בֵּ֤ין חִירָם֙ וּבֵ֣ין שְׁלֹמֹ֔ה וַיִּכְרְת֥וּ בְרִ֖ית שְׁנֵיהֶֽם ׃ Lematy: וַיהוָ֗ה (3068); נָתַ֤ן (5414); חָכְמָה֙ (2451); לִשְׁלֹמֹ֔ה (8010); כַּאֲשֶׁ֖ר (834); דִּבֶּר (1696); ל֑וֹ (—); וַיְהִ֣י (1961); שָׁלֹ֗ם (7965); בֵּ֤ין (996); חִירָם֙ (2438); וּבֵ֣ין (996); שְׁלֹמֹ֔ה (8010); וַיִּכְרְת֥וּ (3772); בְרִ֖ית (1285); שְׁנֵיהֶֽם (8147)."
+    },
+    {
+      "id": "orig.1KI.5.27",
+      "verseNumber": 27,
+      "text": "וַיַּ֨עַל הַמֶּ֧לֶךְ שְׁלֹמֹ֛ה מַ֖ס מִכָּל־יִשְׂרָאֵ֑ל וַיְהִ֣י הַמַּ֔ס שְׁלֹשִׁ֥ים אֶ֖לֶף אִֽישׁ ׃ Lematy: וַיַּ֨עַל (5927); הַמֶּ֧לֶךְ (4428); שְׁלֹמֹ֛ה (8010); מַ֖ס (4522); מִכָּל (3605); יִשְׂרָאֵ֑ל (3478); וַיְהִ֣י (1961); הַמַּ֔ס (4522); שְׁלֹשִׁ֥ים (7970); אֶ֖לֶף (505); אִֽישׁ (376)."
+    },
+    {
+      "id": "orig.1KI.5.28",
+      "verseNumber": 28,
+      "text": "וַיִּשְׁלָחֵ֣ם לְבָנ֗וֹנָה עֲשֶׂ֨רֶת אֲלָפִ֤ים בַּחֹ֨דֶשׁ֙ חֲלִיפ֔וֹת חֹ֚דֶשׁ יִהְי֣וּ בַלְּבָנ֔וֹן שְׁנַ֥יִם חֳדָשִׁ֖ים בְּבֵית֑וֹ וַאֲדֹנִירָ֖ם עַל־הַמַּֽס ׃ ס Lematy: וַיִּשְׁלָחֵ֣ם (7971); לְבָנ֗וֹנָה (3844); עֲשֶׂ֨רֶת (6235); אֲלָפִ֤ים (505); בַּחֹ֨דֶשׁ֙ (2320); חֲלִיפ֔וֹת (2487); חֹ֚דֶשׁ (2320); יִהְי֣וּ (1961); בַלְּבָנ֔וֹן (3844); שְׁנַ֥יִם (8147); חֳדָשִׁ֖ים (2320); בְּבֵית֑וֹ (1004); וַאֲדֹנִירָ֖ם (141); עַל (5921); הַמַּֽס (4522)."
+    },
+    {
+      "id": "orig.1KI.5.29",
+      "verseNumber": 29,
+      "text": "וַיְהִ֧י לִשְׁלֹמֹ֛ה שִׁבְעִ֥ים אֶ֖לֶף נֹשֵׂ֣א סַבָּ֑ל וּשְׁמֹנִ֥ים אֶ֖לֶף חֹצֵ֥ב בָּהָֽר ׃ Lematy: וַיְהִ֧י (1961); לִשְׁלֹמֹ֛ה (8010); שִׁבְעִ֥ים (7657); אֶ֖לֶף (505); נֹשֵׂ֣א (5375); סַבָּ֑ל (5449); וּשְׁמֹנִ֥ים (8084); אֶ֖לֶף (505); חֹצֵ֥ב (2672); בָּהָֽר (2022)."
+    },
+    {
+      "id": "orig.1KI.5.30",
+      "verseNumber": 30,
+      "text": "לְ֠בַד מִשָּׂרֵ֨י הַנִּצָּבִ֤ים לִשְׁלֹמֹה֙ אֲשֶׁ֣ר עַל־הַמְּלָאכָ֔ה שְׁלֹ֥שֶׁת אֲלָפִ֖ים וּשְׁלֹ֣שׁ מֵא֑וֹת הָרֹדִ֣ים בָּעָ֔ם הָעֹשִׂ֖ים בַּמְּלָאכָֽה ׃ Lematy: לְ֠בַד (905); מִשָּׂרֵ֨י (8269); הַנִּצָּבִ֤ים (5324); לִשְׁלֹמֹה֙ (8010); אֲשֶׁ֣ר (834); עַל (5921); הַמְּלָאכָ֔ה (4399); שְׁלֹ֥שֶׁת (7969); אֲלָפִ֖ים (505); וּשְׁלֹ֣שׁ (7969); מֵא֑וֹת (3967); הָרֹדִ֣ים (7287); בָּעָ֔ם (5971); הָעֹשִׂ֖ים (6213); בַּמְּלָאכָֽה (4399)."
+    },
+    {
+      "id": "orig.1KI.5.31",
+      "verseNumber": 31,
+      "text": "וַיְצַ֣ו הַמֶּ֡לֶךְ וַיַּסִּעוּ֩ אֲבָנִ֨ים גְּדֹל֜וֹת אֲבָנִ֧ים יְקָר֛וֹת לְיַסֵּ֥ד הַבָּ֖יִת אַבְנֵ֥י גָזִֽית ׃ Lematy: וַיְצַ֣ו (6680); הַמֶּ֡לֶךְ (4428); וַיַּסִּעוּ֩ (5265); אֲבָנִ֨ים (68); גְּדֹל֜וֹת (1419); אֲבָנִ֧ים (68); יְקָר֛וֹת (3368); לְיַסֵּ֥ד (3245); הַבָּ֖יִת (1004); אַבְנֵ֥י (68); גָזִֽית (1496)."
+    },
+    {
+      "id": "orig.1KI.5.32",
+      "verseNumber": 32,
+      "text": "וַֽיִּפְסְל֞וּ בֹּנֵ֧י שְׁלֹמֹ֛ה וּבֹנֵ֥י חִיר֖וֹם וְהַגִּבְלִ֑ים וַיָּכִ֛ינוּ הָעֵצִ֥ים וְהָאֲבָנִ֖ים לִבְנ֥וֹת הַבָּֽיִת ׃ פ Lematy: וַֽיִּפְסְל֞וּ (6458); בֹּנֵ֧י (1129); שְׁלֹמֹ֛ה (8010); וּבֹנֵ֥י (1129); חִיר֖וֹם (2438); וְהַגִּבְלִ֑ים (1382); וַיָּכִ֛ינוּ (3559); הָעֵצִ֥ים (6086); וְהָאֲבָנִ֖ים (68); לִבְנ֥וֹת (1129); הַבָּֽיִת (1004)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.1KI.5",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: panowanie nad królestwami, danina i służba przez wszystkie dni życia Salomona → codzienne zaopatrzenie: wyborna mąka i mąka, woły i owce, jelenie, gazele, daniele i tuczne ptaki → panowanie za Rzeką i pokój ze wszystkich stron → mieszkanie bezpiecznie pod winoroślą i figowcem od Dan do Beer-Szeby → stanowiska koni i jeźdźcy, zaopatrzenie stołu przez namiestników, jęczmień i słoma → mądrość, roztropność i szerokość serca dana przez Boga, synowie Wschodu i mądrość Egiptu, Etan, Heman, Kalkol i Darda, przypowieści i pieśni, cedr i hizop, zwierzęta, ptactwo, zwierzęta pełzające i ryby, ludy przychodzące słuchać → Chiram król Tyru, wojna otaczająca Dawida i odpocznienie, dom dla imienia PANA, cedry z Libanu, tratwy na morzu, pszenica i tłoczona oliwa rok w rok, pokój i przymierze → robota przymusowa, zmiany w Libanie, noszący ciężary i kamieniarze, przełożeni nad robotą, wielkie i kosztowne kamienie ciosane, budowniczowie Salomona i Chirama oraz Giblijczycy.\n- מִן־הַנָּהָר אֶרֶץ פְּלִשְׁתִּים וְעַד־גְּבוּל מִצְרָיִם (werset pierwszy) oddano „od Rzeki, ziemi Filistynów, aż do granicy Egiptu”; מַגִּשִׁים מִנְחָה וְעֹבְדִים oddano „przynosili daninę i służyli” — karty decyzji.\n- לֶחֶם־שְׁלֹמֹה i סֹלֶת / קֶמַח (werset drugi) oddano „Zaopatrzenie Salomona” oraz „wybornej mąki… mąki”, miarę kor zachowano bez przeliczania — karta decyzji.\n- בָּקָר בְּרִאִים / בָּקָר רְעִי i בַּרְבֻּרִים אֲבוּסִים (werset trzeci) oddano „tucznych wołów… wołów z pastwiska” oraz „tucznych ptaków” — karty decyzji.\n- עֵבֶר הַנָּהָר (werset czwarty) oddano „obszarem za Rzeką… królami za Rzeką”, bez dopisywania nazwy Rzeki; וְשָׁלוֹם הָיָה לוֹ מִכָּל־עֲבָרָיו מִסָּבִיב oddano „i miał pokój ze wszystkich stron dokoła” — karty decyzji.\n- לָבֶטַח אִישׁ תַּחַת גַּפְנוֹ וְתַחַת תְּאֵנָתוֹ (werset piąty) oddano „mieszkali bezpiecznie, każdy pod swoją winoroślą i pod swoim figowcem” — karta decyzji.\n- אַרְבָּעִים אֶלֶף אֻרְוֹת סוּסִים (werset szósty) oddano „czterdzieści tysięcy stanowisk dla koni” — karta decyzji.\n- לֹא יְעַדְּרוּ דָבָר (werset siódmy) oddano „nie dopuszczali, by czegokolwiek brakowało”; אִישׁ כְּמִשְׁפָּטוֹ (werset ósmy) oddano „każdy według swego przydziału” — karty decyzji.\n- חָכְמָה וּתְבוּנָה הַרְבֵּה מְאֹד וְרֹחַב לֵב (werset dziewiąty) oddano „mądrość i bardzo wielką roztropność oraz szerokość serca” — karta decyzji.\n- שְׁלֹשֶׁת אֲלָפִים מָשָׁל i חֲמִשָּׁה וָאָלֶף (werset dwunasty) oddano „trzy tysiące przypowieści” i „tysiąc pięć” — karta decyzji.\n- מִן־הָאֶרֶז… וְעַד הָאֵזוֹב i הָרֶמֶשׂ (werset trzynasty) oddano „od cedru… aż do hizopu” oraz „zwierzętach pełzających” — karta decyzji.\n- אֹהֵב הָיָה חִירָם לְדָוִד (werset piętnasty) oddano „Chiram bowiem przez wszystkie dni był przyjacielem Dawida” — karta decyzji.\n- Ketiw/qere w wersecie siedemnastym: ketiw רגלו („jego stopy”), qere רַגְלָי („moich stóp”); Przekład za qere: „aż PAN dał ich pod podeszwy moich stóp” — karta decyzji.\n- אֵין שָׂטָן וְאֵין פֶּגַע רָע (werset osiemnasty) oddano „nie ma przeciwnika ani złego zdarzenia”, bez zapisu שָׂטָן jako imienia własnego — karta decyzji.\n- וְהִנְנִי אֹמֵר לִבְנוֹת (werset dziewiętnasty) oddano „Oto zamierzam zbudować” — karta decyzji.\n- בָּרוּךְ יְהוָה הַיּוֹם (werset dwudziesty pierwszy) oddano „Błogosławiony niech będzie PAN dzisiaj” — karta decyzji.\n- עֲצֵי בְרוֹשִׁים (wersety dwudziesty drugi i dwudziesty czwarty) oddano „drewna cyprysowego” — karta decyzji.\n- דֹּבְרוֹת בַּיָּם i וְנִפַּצְתִּים שָׁם (werset dwudziesty trzeci) oddano „tratwy na morzu” i „tam je rozbiorę” — karta decyzji.\n- שֶׁמֶן כָּתִית i שָׁנָה בְשָׁנָה (werset dwudziesty piąty) oddano „tłoczonej oliwy” i „rok w rok” — karta decyzji.\n- וַיִּכְרְתוּ בְרִית שְׁנֵיהֶם (werset dwudziesty szósty) oddano „i zawarli obaj przymierze” — karta decyzji.\n- וַיַּעַל הַמֶּלֶךְ שְׁלֹמֹה מַס (werset dwudziesty siódmy) oddano „Król Salomon powołał robotę przymusową” — karta decyzji.\n- חֲלִיפוֹת i שְׁנַיִם חֳדָשִׁים בְּבֵיתוֹ (werset dwudziesty ósmy) oddano „na zmianę” i „dwa miesiące w swoim domu” — karta decyzji.\n- נֹשֵׂא סַבָּל i חֹצֵב בָּהָר (werset dwudziesty dziewiąty) oddano „noszących ciężary” i „kamieniarzy w górach” — karta decyzji.\n- הָרֹדִים בָּעָם (werset trzydziesty) oddano „panujących nad ludem” — karta decyzji.\n- וַיַּסִּעוּ אֲבָנִים i אַבְנֵי גָזִית (werset trzydziesty pierwszy) oddano „wydobywali… kamienie” i „kamienie ciosane”; וַיִּפְסְלוּ (werset trzydziesty drugi) oddano „ciosali” — karty decyzji.\n- חֶסֶד i אַשְׁרֵי nie występują w tym rozdziale.\n\n---\n\nKarty decyzji\n\n1. מִן־הַנָּהָר אֶרֶץ פְּלִשְׁתִּים וְעַד־גְּבוּל מִצְרָיִם (werset pierwszy). A) „od Rzeki, ziemi Filistynów, aż do granicy Egiptu” (rekomenduję) czy B) „od Rzeki i ziemi Filistynów aż do granicy Egiptu” czy C) „od Rzeki aż do ziemi Filistynów i granicy Egiptu”? Status: YELLOW.\n2. מַגִּשִׁים מִנְחָה וְעֹבְדִים אֶת־שְׁלֹמֹה (werset pierwszy). A) „przynosili daninę i służyli Salomonowi” (rekomenduję) czy B) „składali dar i byli poddani Salomonowi” czy C) „przynosili trybut i służyli Salomonowi”? Status: YELLOW.\n3. לֶחֶם־שְׁלֹמֹה / סֹלֶת / קֶמַח / כֹּר (werset drugi). A) „Zaopatrzenie Salomona na jeden dzień: trzydzieści korów wybornej mąki i sześćdziesiąt korów mąki” (rekomenduję) czy B) „Pokarm Salomona na jeden dzień: trzydzieści korów przedniej mąki i sześćdziesiąt korów mąki” czy C) „Chleb Salomona na jeden dzień” z miarą kor przeliczoną na litry? Status: YELLOW.\n4. בָּקָר בְּרִאִים / בָּקָר רְעִי (werset trzeci). A) „dziesięć tucznych wołów i dwadzieścia wołów z pastwiska” (rekomenduję) czy B) „dziesięć tucznych wołów i dwadzieścia wołów pastwiskowych” czy C) „dziesięć wołów tuczonych i dwadzieścia wołów z pola”? Status: YELLOW.\n5. בַּרְבֻּרִים אֲבוּסִים (werset trzeci). A) „i tucznych ptaków” (rekomenduję) czy B) „i tucznych gęsi” czy C) „i tucznego drobiu”? Status: YELLOW.\n6. עֵבֶר הַנָּהָר (werset czwarty). A) „nad całym obszarem za Rzeką… nad wszystkimi królami za Rzeką” bez dopisywania nazwy Rzeki (rekomenduję) czy B) „nad całym obszarem za Eufratem… nad wszystkimi królami za Eufratem” czy C) „nad całym Zarzeczu… nad wszystkimi królami Zarzecza”? Status: YELLOW.\n7. וְשָׁלוֹם הָיָה לוֹ מִכָּל־עֲבָרָיו מִסָּבִיב (werset czwarty). A) „i miał pokój ze wszystkich stron dokoła” (rekomenduję) czy B) „i był pokój dla niego ze wszystkich stron dokoła” czy C) „i panował pokój wokół niego ze wszystkich stron”? Status: YELLOW.\n8. לָבֶטַח אִישׁ תַּחַת גַּפְנוֹ וְתַחַת תְּאֵנָתוֹ (werset piąty). A) „mieszkali bezpiecznie, każdy pod swoją winoroślą i pod swoim figowcem” (rekomenduję) czy B) „mieszkali bezpiecznie, każdy pod swoim szczepem winnym i pod swoją figą” czy C) „żyli w bezpieczeństwie, każdy pod swoją winoroślą i figowcem”? Status: YELLOW.\n9. אַרְבָּעִים אֶלֶף אֻרְוֹת סוּסִים (werset szósty). A) „czterdzieści tysięcy stanowisk dla koni do swoich rydwanów” (rekomenduję) czy B) „czterdzieści tysięcy stajen dla koni do swoich rydwanów” czy C) „czterdzieści tysięcy żłobów dla koni rydwanowych”? Status: YELLOW.\n10. לֹא יְעַדְּרוּ דָבָר (werset siódmy). A) „nie dopuszczali, by czegokolwiek brakowało” (rekomenduję) czy B) „niczego nie brakowało” czy C) „nie pozwalali, by czegoś zabrakło”? Status: YELLOW.\n11. אִישׁ כְּמִשְׁפָּטוֹ (werset ósmy). A) „każdy według swego przydziału” (rekomenduję) czy B) „każdy według swego przepisu” czy C) „każdy według swego obowiązku”? Status: YELLOW.\n12. חָכְמָה וּתְבוּנָה הַרְבֵּה מְאֹד וְרֹחַב לֵב (werset dziewiąty). A) „mądrość i bardzo wielką roztropność oraz szerokość serca” (rekomenduję) czy B) „mądrość i bardzo wielkie zrozumienie oraz szerokie serce” czy C) „mądrość i ogromną roztropność oraz rozległość umysłu”? Status: YELLOW.\n13. חֲמִשָּׁה וָאָלֶף (werset dwunasty). A) „a jego pieśni było tysiąc pięć” (rekomenduję) czy B) „a pieśni jego było pięć i tysiąc” czy C) „a jego pieśni było tysiąc i pięć”? Status: YELLOW.\n14. הָאֵזוֹב אֲשֶׁר יֹצֵא בַּקִּיר / הָרֶמֶשׂ (werset trzynasty). A) „aż do hizopu wychodzącego z muru… o zwierzętach pełzających” (rekomenduję) czy B) „aż do hizopu rosnącego na murze… o płazach” czy C) „aż do hyzopu wychodzącego ze ściany… o gadach”? Status: YELLOW.\n15. וַיָּבֹאוּ מִכָּל־הָעַמִּים… מֵאֵת כָּל־מַלְכֵי הָאָרֶץ (werset czternasty). A) „Przychodzili ze wszystkich ludów, aby słuchać mądrości Salomona, od wszystkich królów ziemi, którzy słyszeli o jego mądrości” (rekomenduję) czy B) „Przychodzili ze wszystkich ludów, aby słuchać mądrości Salomona, posłani przez wszystkich królów ziemi, którzy słyszeli o jego mądrości” czy C) „Ze wszystkich ludów przychodzono słuchać mądrości Salomona, od wszystkich królów ziemi, którzy słyszeli o jego mądrości”? Status: YELLOW.\n16. אֹהֵב הָיָה חִירָם לְדָוִד כָּל־הַיָּמִים (werset piętnasty). A) „Chiram bowiem przez wszystkie dni był przyjacielem Dawida” (rekomenduję) czy B) „Chiram bowiem przez wszystkie dni miłował Dawida” czy C) „Chiram bowiem zawsze był życzliwy Dawidowi”? Status: YELLOW.\n17. Ketiw/qere רגלו / רַגְלָי (werset siedemnasty). A) za qere: „aż PAN dał ich pod podeszwy moich stóp” (rekomenduję) czy B) za ketiw: „aż PAN dał ich pod podeszwy jego stóp”? Status: YELLOW.\n18. אֵין שָׂטָן וְאֵין פֶּגַע רָע (werset osiemnasty). A) „nie ma przeciwnika ani złego zdarzenia” (rekomenduję) czy B) „nie ma szatana ani złego przypadku” czy C) „nie ma wroga ani nieszczęścia”? Status: YELLOW.\n19. וְהִנְנִי אֹמֵר לִבְנוֹת (werset dziewiętnasty). A) „Oto zamierzam zbudować dom dla imienia PANA, mego Boga” (rekomenduję) czy B) „Oto mówię, że zbuduję dom dla imienia PANA, mego Boga” czy C) „Oto postanowiłem zbudować dom dla imienia PANA, mego Boga”? Status: YELLOW.\n20. בָּרוּךְ יְהוָה הַיּוֹם (werset dwudziesty pierwszy). A) „Błogosławiony niech będzie PAN dzisiaj” (rekomenduję) czy B) „Błogosławiony PAN dzisiaj” czy C) „Niech PAN będzie błogosławiony tego dnia”? Status: YELLOW.\n21. עֲצֵי בְרוֹשִׁים (wersety dwudziesty drugi i dwudziesty czwarty). A) „drewna cyprysowego” (rekomenduję) czy B) „drewna jodłowego” czy C) „drewna jałowcowego”? Status: YELLOW.\n22. דֹּבְרוֹת בַּיָּם / וְנִפַּצְתִּים שָׁם (werset dwudziesty trzeci). A) „ułożę je w tratwy na morzu… tam je rozbiorę” (rekomenduję) czy B) „zrobię z nich tratwy na morzu… tam je rozłożę” czy C) „poślę je jako tratwy morzem… tam je rozbiję”? Status: YELLOW.\n23. שֶׁמֶן כָּתִית / שָׁנָה בְשָׁנָה (werset dwudziesty piąty). A) „dwadzieścia korów tłoczonej oliwy; tak dawał Salomon Chiramowi rok w rok” (rekomenduję) czy B) „dwadzieścia korów czystej oliwy; tak dawał Salomon Chiramowi co roku” czy C) „dwadzieścia korów oliwy z pierwszego tłoczenia; tak dawał Salomon Chiramowi każdego roku”? Status: YELLOW.\n24. וַיִּכְרְתוּ בְרִית שְׁנֵיהֶם (werset dwudziesty szósty). A) „i zawarli obaj przymierze” (rekomenduję) czy B) „i obaj zawarli przymierze” czy C) „i ci dwaj zawarli przymierze”? Status: YELLOW.\n25. וַיַּעַל הַמֶּלֶךְ שְׁלֹמֹה מַס מִכָּל־יִשְׂרָאֵל (werset dwudziesty siódmy). A) „Król Salomon powołał robotę przymusową z całego Izraela” (rekomenduję) czy B) „Król Salomon nałożył daninę pracy na całego Izraela” czy C) „Król Salomon zebrał pobór robotników z całego Izraela”? Status: YELLOW.\n26. חֲלִיפוֹת / שְׁנַיִם חֳדָשִׁים בְּבֵיתוֹ (werset dwudziesty ósmy). A) „po dziesięć tysięcy miesięcznie, na zmianę; miesiąc byli w Libanie, dwa miesiące w swoim domu” (rekomenduję) czy B) „po dziesięć tysięcy na miesiąc, kolejno; miesiąc byli w Libanie, dwa miesiące w domu” czy C) „po dziesięć tysięcy miesięcznie, w rotacji; miesiąc w Libanie, dwa miesiące u siebie”? Status: YELLOW.\n27. נֹשֵׂא סַבָּל / חֹצֵב בָּהָר (werset dwudziesty dziewiąty). A) „siedemdziesiąt tysięcy noszących ciężary i osiemdziesiąt tysięcy kamieniarzy w górach” (rekomenduję) czy B) „siedemdziesiąt tysięcy tragarzy i osiemdziesiąt tysięcy ciosających kamień w górach” czy C) „siedemdziesiąt tysięcy dźwigających i osiemdziesiąt tysięcy łamiących kamień w górach”? Status: YELLOW.\n28. הָרֹדִים בָּעָם הָעֹשִׂים בַּמְּלָאכָה (werset trzydziesty). A) „trzech tysięcy trzystu, panujących nad ludem wykonującym robotę” (rekomenduję) czy B) „trzech tysięcy trzystu, rządzących ludem wykonującym robotę” czy C) „trzech tysięcy trzystu nadzorców ludu wykonującego robotę”? Status: YELLOW.\n29. וַיַּסִּעוּ אֲבָנִים גְּדֹלוֹת אֲבָנִים יְקָרוֹת / אַבְנֵי גָזִית (werset trzydziesty pierwszy). A) „wydobywali wielkie kamienie, kamienie kosztowne, aby położyć fundament domu, kamienie ciosane” (rekomenduję) czy B) „przywozili wielkie kamienie, kamienie kosztowne, na fundament domu, kamienie obrobione” czy C) „wyłamywali wielkie kamienie, kamienie drogocenne, aby założyć dom, kamienie ciosane”? Status: YELLOW.\n30. וַיִּפְסְלוּ בֹּנֵי שְׁלֹמֹה וּבֹנֵי חִירוֹם וְהַגִּבְלִים (werset trzydziesty drugi). A) „Budowniczowie Salomona i budowniczowie Chirama oraz Giblijczycy ciosali i przygotowywali drewno i kamienie” (rekomenduję) czy B) „Budowniczowie Salomona i budowniczowie Chirama oraz ludzie z Gebal ciosali i przygotowywali drewno i kamienie” czy C) „Rzemieślnicy Salomona i rzemieślnicy Chirama oraz Giblijczycy obrabiali i przygotowywali drewno i kamienie”? Status: YELLOW.\n31. Zapis imion i nazw miejscowych (wersety pierwszy–trzydziesty drugi). A) zapis polski, jak w Przekładzie (rekomenduję) czy B) zapis bliższy transliteracji hebrajskiej czy C) zapis tradycyjny polski tam, gdzie istnieje? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapis ketiw/qere odnotowany w warstwach Oryginału i Głębi oraz na karcie decyzji.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy 1Kgs.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 32; wersety Przekładu: 32; wersety Oryginału: 32; wystąpienia חֶסֶד (lemat Strong 2617): 0; wystąpienia אַשְׁרֵי (lemat Strong 835): 0; zapisy ketiw/qere: 1; karty YELLOW: 31.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.1KI.5",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nObok obfitości stołu i szerokości serca jak piasek na brzegu morza stoi obraz człowieka pod winoroślą i figowcem. Pokój ma tu smak bezpieczeństwa w małym, własnym miejscu. Mądrość zaczyna się od daru Boga, a budowanie domu od odpocznienia.\n\nPytania: Czy umiem przyjąć pokój jako dar, zanim zacznę budować? Czy moja mądrość służy ludziom dokoła?\n\nGest na dziś: usiądź na chwilę w swoim „miejscu pod figowcem” i podziękuj za pokój.\n\nModlitwa: PANIE, mój Boże, daj mi szerokość serca i odpocznienie dokoła, abym budował dla Twojego imienia. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

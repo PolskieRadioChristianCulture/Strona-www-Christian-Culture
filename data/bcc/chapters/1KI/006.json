@@ -1,0 +1,567 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "1KI",
+  "slug": "1-krolewska",
+  "bookName": "Pierwsza Księga Królewska",
+  "shortRef": "1 Krl 6",
+  "chapter": 6,
+  "chapterTitle": "Pierwsza Księga Królewska — Rozdział 6",
+  "expectedVerseCount": 38,
+  "edition": "bcc-pl",
+  "revision": "0.28.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-2SA24-1KI9"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/1-krolewska/6/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Początek budowy domu PANA",
+      "startVerse": 1,
+      "endVerse": 10
+    },
+    {
+      "title": "Słowo PANA do Salomona",
+      "startVerse": 11,
+      "endVerse": 13
+    },
+    {
+      "title": "Wnętrze domu",
+      "startVerse": 14,
+      "endVerse": 22
+    },
+    {
+      "title": "Cheruby",
+      "startVerse": 23,
+      "endVerse": 30
+    },
+    {
+      "title": "Drzwi i dziedziniec",
+      "startVerse": 31,
+      "endVerse": 38
+    }
+  ],
+  "verses": [
+    {
+      "id": "1KI.6.1",
+      "number": 1,
+      "text": "W osiemdziesiątym i czterechsetnym roku od wyjścia synów Izraela z ziemi Egiptu, w czwartym roku, w miesiącu Ziw — to jest miesiąc drugi — panowania Salomona nad Izraelem, zbudował dom dla PANA.",
+      "sourceRefs": [
+        "orig.1KI.6.1"
+      ]
+    },
+    {
+      "id": "1KI.6.2",
+      "number": 2,
+      "text": "A dom, który król Salomon zbudował dla PANA, miał sześćdziesiąt łokci długości, dwadzieścia łokci szerokości i trzydzieści łokci wysokości.",
+      "sourceRefs": [
+        "orig.1KI.6.2"
+      ]
+    },
+    {
+      "id": "1KI.6.3",
+      "number": 3,
+      "text": "A przedsionek przed Miejscem Świętym domu miał dwadzieścia łokci długości wzdłuż szerokości domu i dziesięć łokci szerokości przed domem.",
+      "sourceRefs": [
+        "orig.1KI.6.3"
+      ]
+    },
+    {
+      "id": "1KI.6.4",
+      "number": 4,
+      "text": "I uczynił dla domu okna zwężające się i zamknięte.",
+      "sourceRefs": [
+        "orig.1KI.6.4"
+      ]
+    },
+    {
+      "id": "1KI.6.5",
+      "number": 5,
+      "text": "I zbudował przy ścianie domu przybudówkę dokoła ścian domu, dokoła Miejsca Świętego i Miejsca Najświętszego, i uczynił boczne komory dokoła.",
+      "sourceRefs": [
+        "orig.1KI.6.5"
+      ]
+    },
+    {
+      "id": "1KI.6.6",
+      "number": 6,
+      "text": "Dolna przybudówka miała pięć łokci szerokości, środkowa sześć łokci szerokości, a trzecia siedem łokci szerokości, gdyż uczynił uskoki w domu dokoła na zewnątrz, aby nie trzymano się ścian domu.",
+      "sourceRefs": [
+        "orig.1KI.6.6"
+      ]
+    },
+    {
+      "id": "1KI.6.7",
+      "number": 7,
+      "text": "A dom, gdy go budowano, budowano z kamienia ociosanego w kamieniołomie; młotów ani siekiery, żadnego narzędzia żelaznego, nie słyszano w domu, gdy go budowano.",
+      "sourceRefs": [
+        "orig.1KI.6.7"
+      ]
+    },
+    {
+      "id": "1KI.6.8",
+      "number": 8,
+      "text": "Wejście do środkowej komory bocznej było po prawej stronie domu, a krętymi schodami wchodzono do środkowej, a ze środkowej do trzeciej.",
+      "sourceRefs": [
+        "orig.1KI.6.8"
+      ]
+    },
+    {
+      "id": "1KI.6.9",
+      "number": 9,
+      "text": "I zbudował dom i ukończył go, i pokrył dom belkami i deskami cedrowymi.",
+      "sourceRefs": [
+        "orig.1KI.6.9"
+      ]
+    },
+    {
+      "id": "1KI.6.10",
+      "number": 10,
+      "text": "I zbudował przybudówkę na całym domu, pięć łokci wysokości, i połączył ją z domem belkami cedrowymi.",
+      "sourceRefs": [
+        "orig.1KI.6.10"
+      ]
+    },
+    {
+      "id": "1KI.6.11",
+      "number": 11,
+      "text": "I stało się słowo PANA do Salomona, mówiąc:",
+      "sourceRefs": [
+        "orig.1KI.6.11"
+      ]
+    },
+    {
+      "id": "1KI.6.12",
+      "number": 12,
+      "text": "Co do tego domu, który budujesz: jeśli będziesz chodził według Moich ustaw, wykonywał Moje sądy i strzegł wszystkich Moich przykazań, aby chodzić według nich, wtedy ustanowię Moje słowo z tobą, które mówiłem do Dawida, twego ojca.",
+      "sourceRefs": [
+        "orig.1KI.6.12"
+      ]
+    },
+    {
+      "id": "1KI.6.13",
+      "number": 13,
+      "text": "I zamieszkam wśród synów Izraela i nie opuszczę Mojego ludu, Izraela.",
+      "sourceRefs": [
+        "orig.1KI.6.13"
+      ]
+    },
+    {
+      "id": "1KI.6.14",
+      "number": 14,
+      "text": "I zbudował Salomon dom i ukończył go.",
+      "sourceRefs": [
+        "orig.1KI.6.14"
+      ]
+    },
+    {
+      "id": "1KI.6.15",
+      "number": 15,
+      "text": "I obłożył ściany domu wewnątrz deskami cedrowymi, od podłogi domu aż do ścian stropu obłożył drewnem wewnątrz, a podłogę domu obłożył deskami cyprysowymi.",
+      "sourceRefs": [
+        "orig.1KI.6.15"
+      ]
+    },
+    {
+      "id": "1KI.6.16",
+      "number": 16,
+      "text": "I obłożył dwadzieścia łokci od tyłu domu deskami cedrowymi, od podłogi aż do ścian, i zbudował je wewnątrz jako Miejsce Najświętsze, jako Święte Świętych.",
+      "sourceRefs": [
+        "orig.1KI.6.16"
+      ]
+    },
+    {
+      "id": "1KI.6.17",
+      "number": 17,
+      "text": "A czterdzieści łokci miał dom, to jest Miejsce Święte przed nim.",
+      "sourceRefs": [
+        "orig.1KI.6.17"
+      ]
+    },
+    {
+      "id": "1KI.6.18",
+      "number": 18,
+      "text": "A cedr wewnątrz domu był rzeźbiony w pąki i rozkwitające kwiaty; wszystko było cedrem, nie było widać kamienia.",
+      "sourceRefs": [
+        "orig.1KI.6.18"
+      ]
+    },
+    {
+      "id": "1KI.6.19",
+      "number": 19,
+      "text": "A Miejsce Najświętsze wewnątrz domu przygotował, aby tam postawić arkę przymierza PANA.",
+      "sourceRefs": [
+        "orig.1KI.6.19"
+      ]
+    },
+    {
+      "id": "1KI.6.20",
+      "number": 20,
+      "text": "A przed Miejscem Najświętszym było dwadzieścia łokci długości, dwadzieścia łokci szerokości i dwadzieścia łokci wysokości, i obłożył je czystym złotem, i obłożył ołtarz cedrowy.",
+      "sourceRefs": [
+        "orig.1KI.6.20"
+      ]
+    },
+    {
+      "id": "1KI.6.21",
+      "number": 21,
+      "text": "I obłożył Salomon dom wewnątrz czystym złotem, i przeciągnął łańcuchy złote przed Miejscem Najświętszym, i obłożył je złotem.",
+      "sourceRefs": [
+        "orig.1KI.6.21"
+      ]
+    },
+    {
+      "id": "1KI.6.22",
+      "number": 22,
+      "text": "I cały dom obłożył złotem aż do ukończenia całego domu, i cały ołtarz, który był przy Miejscu Najświętszym, obłożył złotem.",
+      "sourceRefs": [
+        "orig.1KI.6.22"
+      ]
+    },
+    {
+      "id": "1KI.6.23",
+      "number": 23,
+      "text": "I uczynił w Miejscu Najświętszym dwóch cherubów z drzewa oliwnego, dziesięć łokci wysokości.",
+      "sourceRefs": [
+        "orig.1KI.6.23"
+      ]
+    },
+    {
+      "id": "1KI.6.24",
+      "number": 24,
+      "text": "Pięć łokci miało jedno skrzydło cheruba i pięć łokci drugie skrzydło cheruba; dziesięć łokci było od końca jego skrzydeł do końca jego skrzydeł.",
+      "sourceRefs": [
+        "orig.1KI.6.24"
+      ]
+    },
+    {
+      "id": "1KI.6.25",
+      "number": 25,
+      "text": "A dziesięć łokci miał drugi cherub; jedna miara i jeden kształt były dla obu cherubów.",
+      "sourceRefs": [
+        "orig.1KI.6.25"
+      ]
+    },
+    {
+      "id": "1KI.6.26",
+      "number": 26,
+      "text": "Wysokość jednego cheruba wynosiła dziesięć łokci, i tak samo drugiego cheruba.",
+      "sourceRefs": [
+        "orig.1KI.6.26"
+      ]
+    },
+    {
+      "id": "1KI.6.27",
+      "number": 27,
+      "text": "I postawił cherubów wewnątrz domu wewnętrznego, a cheruby rozpostarły skrzydła: skrzydło jednego dotykało jednej ściany, a skrzydło drugiego cheruba dotykało drugiej ściany, a ich skrzydła ku środkowi domu dotykały się skrzydło do skrzydła.",
+      "sourceRefs": [
+        "orig.1KI.6.27"
+      ]
+    },
+    {
+      "id": "1KI.6.28",
+      "number": 28,
+      "text": "I obłożył cherubów złotem.",
+      "sourceRefs": [
+        "orig.1KI.6.28"
+      ]
+    },
+    {
+      "id": "1KI.6.29",
+      "number": 29,
+      "text": "I wszystkie ściany domu dokoła rzeźbił rzeźbami cherubów, palm i rozkwitających kwiatów, wewnątrz i na zewnątrz.",
+      "sourceRefs": [
+        "orig.1KI.6.29"
+      ]
+    },
+    {
+      "id": "1KI.6.30",
+      "number": 30,
+      "text": "I podłogę domu obłożył złotem wewnątrz i na zewnątrz.",
+      "sourceRefs": [
+        "orig.1KI.6.30"
+      ]
+    },
+    {
+      "id": "1KI.6.31",
+      "number": 31,
+      "text": "A wejściu Miejsca Najświętszego uczynił drzwi z drzewa oliwnego; nadproże i odrzwia stanowiły piątą część.",
+      "sourceRefs": [
+        "orig.1KI.6.31"
+      ]
+    },
+    {
+      "id": "1KI.6.32",
+      "number": 32,
+      "text": "A dwoje drzwi z drzewa oliwnego rzeźbił rzeźbami cherubów, palm i rozkwitających kwiatów, i obłożył je złotem, i rozciągnął złoto na cheruby i na palmy.",
+      "sourceRefs": [
+        "orig.1KI.6.32"
+      ]
+    },
+    {
+      "id": "1KI.6.33",
+      "number": 33,
+      "text": "I tak samo uczynił wejściu Miejsca Świętego odrzwia z drzewa oliwnego, czwartą część.",
+      "sourceRefs": [
+        "orig.1KI.6.33"
+      ]
+    },
+    {
+      "id": "1KI.6.34",
+      "number": 34,
+      "text": "A dwoje drzwi było z drzewa cyprysowego: dwa skrzydła jednych drzwi były składane i dwa skrzydła drugich drzwi były składane.",
+      "sourceRefs": [
+        "orig.1KI.6.34"
+      ]
+    },
+    {
+      "id": "1KI.6.35",
+      "number": 35,
+      "text": "I rzeźbił cheruby, palmy i rozkwitające kwiaty, i obłożył je złotem równomiernie na rzeźbie.",
+      "sourceRefs": [
+        "orig.1KI.6.35"
+      ]
+    },
+    {
+      "id": "1KI.6.36",
+      "number": 36,
+      "text": "I zbudował dziedziniec wewnętrzny z trzech rzędów kamienia ociosanego i rzędu belek cedrowych.",
+      "sourceRefs": [
+        "orig.1KI.6.36"
+      ]
+    },
+    {
+      "id": "1KI.6.37",
+      "number": 37,
+      "text": "W czwartym roku założono fundament domu PANA, w miesiącu Ziw.",
+      "sourceRefs": [
+        "orig.1KI.6.37"
+      ]
+    },
+    {
+      "id": "1KI.6.38",
+      "number": 38,
+      "text": "A w jedenastym roku, w miesiącu Bul — to jest miesiąc ósmy — ukończono dom we wszystkich jego szczegółach i według całego jego planu; budował go siedem lat.",
+      "sourceRefs": [
+        "orig.1KI.6.38"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.1KI.6.1",
+      "verseNumber": 1,
+      "text": "וַיְהִ֣י בִשְׁמוֹנִ֣ים שָׁנָ֣ה וְאַרְבַּ֣ע מֵא֣וֹת שָׁנָ֡ה לְצֵ֣את בְּנֵֽי־יִשְׂרָאֵ֣ל מֵאֶֽרֶץ־מִצְרַיִם֩ בַּשָּׁנָ֨ה הָרְבִיעִ֜ית בְּחֹ֣דֶשׁ זִ֗ו ה֚וּא הַחֹ֣דֶשׁ הַשֵּׁנִ֔י לִמְלֹ֥ךְ שְׁלֹמֹ֖ה עַל־יִשְׂרָאֵ֑ל וַיִּ֥בֶן הַבַּ֖יִת לַיהוָֽה ׃ Lematy: וַיְהִ֣י (1961); בִשְׁמוֹנִ֣ים (8084); שָׁנָ֣ה (8141); וְאַרְבַּ֣ע (702); מֵא֣וֹת (3967); שָׁנָ֡ה (8141); לְצֵ֣את (3318); בְּנֵֽי (1121); יִשְׂרָאֵ֣ל (3478); מֵאֶֽרֶץ (776); מִצְרַיִם֩ (4714); בַּשָּׁנָ֨ה (8141); הָרְבִיעִ֜ית (7243); בְּחֹ֣דֶשׁ (2320); זִ֗ו (2099); ה֚וּא (1931); הַחֹ֣דֶשׁ (2320); הַשֵּׁנִ֔י (8145); לִמְלֹ֥ךְ (4427); שְׁלֹמֹ֖ה (8010); עַל (5921); יִשְׂרָאֵ֑ל (3478); וַיִּ֥בֶן (1129); הַבַּ֖יִת (1004); לַיהוָֽה (3068)."
+    },
+    {
+      "id": "orig.1KI.6.2",
+      "verseNumber": 2,
+      "text": "וְהַבַּ֗יִת אֲשֶׁ֨ר בָּנָ֜ה הַמֶּ֤לֶךְ שְׁלֹמֹה֙ לַֽיהוָ֔ה שִׁשִּֽׁים־אַמָּ֥ה אָרְכּ֖וֹ וְעֶשְׂרִ֤ים רָחְבּ֑וֹ וּשְׁלֹשִׁ֥ים אַמָּ֖ה קוֹמָתֽוֹ ׃ Lematy: וְהַבַּ֗יִת (1004); אֲשֶׁ֨ר (834); בָּנָ֜ה (1129); הַמֶּ֤לֶךְ (4428); שְׁלֹמֹה֙ (8010); לַֽיהוָ֔ה (3068); שִׁשִּֽׁים (8346); אַמָּ֥ה (520); אָרְכּ֖וֹ (753); וְעֶשְׂרִ֤ים (6242); רָחְבּ֑וֹ (7341); וּשְׁלֹשִׁ֥ים (7970); אַמָּ֖ה (520); קוֹמָתֽוֹ (6967)."
+    },
+    {
+      "id": "orig.1KI.6.3",
+      "verseNumber": 3,
+      "text": "וְהָאוּלָ֗ם עַל־פְּנֵי֙ הֵיכַ֣ל הַבַּ֔יִת עֶשְׂרִ֣ים אַמָּה֙ אָרְכּ֔וֹ עַל־פְּנֵ֖י רֹ֣חַב הַבָּ֑יִת עֶ֧שֶׂר בָּאַמָּ֛ה רָחְבּ֖וֹ עַל־פְּנֵ֥י הַבָּֽיִת ׃ Lematy: וְהָאוּלָ֗ם (197); עַל (5921); פְּנֵי֙ (6440); הֵיכַ֣ל (1964); הַבַּ֔יִת (1004); עֶשְׂרִ֣ים (6242); אַמָּה֙ (520); אָרְכּ֔וֹ (753); עַל (5921); פְּנֵ֖י (6440); רֹ֣חַב (7341); הַבָּ֑יִת (1004); עֶ֧שֶׂר (6235); בָּאַמָּ֛ה (520); רָחְבּ֖וֹ (7341); עַל (5921); פְּנֵ֥י (6440); הַבָּֽיִת (1004)."
+    },
+    {
+      "id": "orig.1KI.6.4",
+      "verseNumber": 4,
+      "text": "וַיַּ֣עַשׂ לַבָּ֔יִת חַלּוֹנֵ֖י שְׁקֻפִ֥ים אֲטֻמִֽים ׃ Lematy: וַיַּ֣עַשׂ (6213); לַבָּ֔יִת (1004); חַלּוֹנֵ֖י (2474); שְׁקֻפִ֥ים (8261); אֲטֻמִֽים (331)."
+    },
+    {
+      "id": "orig.1KI.6.5",
+      "verseNumber": 5,
+      "text": "וַיִּבֶן֩ עַל־קִ֨יר הַבַּ֤יִת יצוע סָבִ֔יב אֶת־קִיר֤וֹת הַבַּ֨יִת֙ סָבִ֔יב לַֽהֵיכָ֖ל וְלַדְּבִ֑יר וַיַּ֥עַשׂ צְלָע֖וֹת סָבִֽיב ׃ Lematy: וַיִּבֶן֩ (1129); עַל (5921); קִ֨יר (7023); הַבַּ֤יִת (1004); יצוע (3326); סָבִ֔יב (5439); אֶת (853); קִיר֤וֹת (7023); הַבַּ֨יִת֙ (1004); סָבִ֔יב (5439); לַֽהֵיכָ֖ל (1964); וְלַדְּבִ֑יר (1687); וַיַּ֥עַשׂ (6213); צְלָע֖וֹת (6763); סָבִֽיב (5439)."
+    },
+    {
+      "id": "orig.1KI.6.6",
+      "verseNumber": 6,
+      "text": "היצוע הַתַּחְתֹּנָ֜ה חָמֵ֧שׁ בָּאַמָּ֣ה רָחְבָּ֗הּ וְהַתִּֽיכֹנָה֙ שֵׁ֤שׁ בָּֽאַמָּה֙ רָחְבָּ֔הּ וְהַ֨שְּׁלִישִׁ֔ית שֶׁ֥בַע בָּאַמָּ֖ה רָחְבָּ֑הּ כִּ֡י מִגְרָעוֹת֩ נָתַ֨ן לַבַּ֤יִת סָבִיב֙ ח֔וּצָה לְבִלְתִּ֖י אֲחֹ֥ז בְּקִֽירוֹת־הַבָּֽיִת ׃ Lematy: היצוע (3326); הַתַּחְתֹּנָ֜ה (8481); חָמֵ֧שׁ (2568); בָּאַמָּ֣ה (520); רָחְבָּ֗הּ (7341); וְהַתִּֽיכֹנָה֙ (8484); שֵׁ֤שׁ (8337); בָּֽאַמָּה֙ (520); רָחְבָּ֔הּ (7341); וְהַ֨שְּׁלִישִׁ֔ית (7992); שֶׁ֥בַע (7651); בָּאַמָּ֖ה (520); רָחְבָּ֑הּ (7341); כִּ֡י (3588); מִגְרָעוֹת֩ (4052); נָתַ֨ן (5414); לַבַּ֤יִת (1004); סָבִיב֙ (5439); ח֔וּצָה (2351); לְבִלְתִּ֖י (1115); אֲחֹ֥ז (270); בְּקִֽירוֹת (7023); הַבָּֽיִת (1004)."
+    },
+    {
+      "id": "orig.1KI.6.7",
+      "verseNumber": 7,
+      "text": "וְהַבַּ֨יִת֙ בְּהִבָּ֣נֹת֔וֹ אֶֽבֶן־שְׁלֵמָ֥ה מַסָּ֖ע נִבְנָ֑ה וּמַקָּב֤וֹת וְהַגַּרְזֶן֙ כָּל־כְּלִ֣י בַרְזֶ֔ל לֹֽא־נִשְׁמַ֥ע בַּבַּ֖יִת בְּהִבָּנֹתֽוֹ ׃ Lematy: וְהַבַּ֨יִת֙ (1004); בְּהִבָּ֣נֹת֔וֹ (1129); אֶֽבֶן (68); שְׁלֵמָ֥ה (8003); מַסָּ֖ע (4551); נִבְנָ֑ה (1129); וּמַקָּב֤וֹת (4717); וְהַגַּרְזֶן֙ (1631); כָּל (3605); כְּלִ֣י (3627); בַרְזֶ֔ל (1270); לֹֽא (3808); נִשְׁמַ֥ע (8085); בַּבַּ֖יִת (1004); בְּהִבָּנֹתֽוֹ (1129)."
+    },
+    {
+      "id": "orig.1KI.6.8",
+      "verseNumber": 8,
+      "text": "פֶּ֗תַח הַצֵּלָע֙ הַתִּ֣יכֹנָ֔ה אֶל־כֶּ֥תֶף הַבַּ֖יִת הַיְמָנִ֑ית וּבְלוּלִּ֗ים יַֽעֲלוּ֙ עַל־הַתִּ֣יכֹנָ֔ה וּמִן־הַתִּֽיכֹנָ֖ה אֶל־הַשְּׁלִשִֽׁים ׃ Lematy: פֶּ֗תַח (6607); הַצֵּלָע֙ (6763); הַתִּ֣יכֹנָ֔ה (8484); אֶל (413); כֶּ֥תֶף (3802); הַבַּ֖יִת (1004); הַיְמָנִ֑ית (3233); וּבְלוּלִּ֗ים (3883); יַֽעֲלוּ֙ (5927); עַל (5921); הַתִּ֣יכֹנָ֔ה (8484); וּמִן (4480); הַתִּֽיכֹנָ֖ה (8484); אֶל (413); הַשְּׁלִשִֽׁים (7992)."
+    },
+    {
+      "id": "orig.1KI.6.9",
+      "verseNumber": 9,
+      "text": "וַיִּ֥בֶן אֶת־הַבַּ֖יִת וַיְכַלֵּ֑הוּ וַיִּסְפֹּ֤ן אֶת־הַבַּ֨יִת֙ גֵּבִ֔ים וּשְׂדֵרֹ֖ת בָּאֲרָזִֽים ׃ Lematy: וַיִּ֥בֶן (1129); אֶת (853); הַבַּ֖יִת (1004); וַיְכַלֵּ֑הוּ (3615); וַיִּסְפֹּ֤ן (5603); אֶת (853); הַבַּ֨יִת֙ (1004); גֵּבִ֔ים (1356); וּשְׂדֵרֹ֖ת (7713); בָּאֲרָזִֽים (730)."
+    },
+    {
+      "id": "orig.1KI.6.10",
+      "verseNumber": 10,
+      "text": "וַיִּ֤בֶן אֶת־היצוע עַל־כָּל־הַבַּ֔יִת חָמֵ֥שׁ אַמּ֖וֹת קֽוֹמָת֑וֹ וַיֶּאֱחֹ֥ז אֶת־הַבַּ֖יִת בַּעֲצֵ֥י אֲרָזִֽים ׃ פ Lematy: וַיִּ֤בֶן (1129); אֶת (853); היצוע (3326); עַל (5921); כָּל (3605); הַבַּ֔יִת (1004); חָמֵ֥שׁ (2568); אַמּ֖וֹת (520); קֽוֹמָת֑וֹ (6967); וַיֶּאֱחֹ֥ז (270); אֶת (853); הַבַּ֖יִת (1004); בַּעֲצֵ֥י (6086); אֲרָזִֽים (730)."
+    },
+    {
+      "id": "orig.1KI.6.11",
+      "verseNumber": 11,
+      "text": "וַֽיְהִי֙ דְּבַר־יְהוָ֔ה אֶל־שְׁלֹמֹ֖ה לֵאמֹֽר ׃ Lematy: וַֽיְהִי֙ (1961); דְּבַר (1697); יְהוָ֔ה (3068); אֶל (413); שְׁלֹמֹ֖ה (8010); לֵאמֹֽר (559)."
+    },
+    {
+      "id": "orig.1KI.6.12",
+      "verseNumber": 12,
+      "text": "הַבַּ֨יִת הַזֶּ֜ה אֲשֶׁר־אַתָּ֣ה בֹנֶ֗ה אִם־תֵּלֵ֤ךְ בְּחֻקֹּתַי֙ וְאֶת־מִשְׁפָּטַ֣י תַּֽעֲשֶׂ֔ה וְשָׁמַרְתָּ֥ אֶת־כָּל־מִצְוֺתַ֖י לָלֶ֣כֶת בָּהֶ֑ם וַהֲקִמֹתִ֤י אֶת־דְּבָרִי֙ אִתָּ֔ךְ אֲשֶׁ֥ר דִּבַּ֖רְתִּי אֶל־דָּוִ֥ד אָבִֽיךָ ׃ Lematy: הַבַּ֨יִת (1004); הַזֶּ֜ה (2088); אֲשֶׁר (834); אַתָּ֣ה (859); בֹנֶ֗ה (1129); אִם (518); תֵּלֵ֤ךְ (3212); בְּחֻקֹּתַי֙ (2708); וְאֶת (853); מִשְׁפָּטַ֣י (4941); תַּֽעֲשֶׂ֔ה (6213); וְשָׁמַרְתָּ֥ (8104); אֶת (853); כָּל (3605); מִצְוֺתַ֖י (4687); לָלֶ֣כֶת (3212); בָּהֶ֑ם (—); וַהֲקִמֹתִ֤י (6965); אֶת (853); דְּבָרִי֙ (1697); אִתָּ֔ךְ (854); אֲשֶׁ֥ר (834); דִּבַּ֖רְתִּי (1696); אֶל (413); דָּוִ֥ד (1732); אָבִֽיךָ (1)."
+    },
+    {
+      "id": "orig.1KI.6.13",
+      "verseNumber": 13,
+      "text": "וְשָׁ֣כַנְתִּ֔י בְּת֖וֹךְ בְּנֵ֣י יִשְׂרָאֵ֑ל וְלֹ֥א אֶעֱזֹ֖ב אֶת־עַמִּ֥י יִשְׂרָאֵֽל ׃ ס Lematy: וְשָׁ֣כַנְתִּ֔י (7931); בְּת֖וֹךְ (8432); בְּנֵ֣י (1121); יִשְׂרָאֵ֑ל (3478); וְלֹ֥א (3808); אֶעֱזֹ֖ב (5800); אֶת (853); עַמִּ֥י (5971); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.1KI.6.14",
+      "verseNumber": 14,
+      "text": "וַיִּ֧בֶן שְׁלֹמֹ֛ה אֶת־הַבַּ֖יִת וַיְכַלֵּֽהוּ ׃ Lematy: וַיִּ֧בֶן (1129); שְׁלֹמֹ֛ה (8010); אֶת (853); הַבַּ֖יִת (1004); וַיְכַלֵּֽהוּ (3615)."
+    },
+    {
+      "id": "orig.1KI.6.15",
+      "verseNumber": 15,
+      "text": "וַיִּבֶן֩ אֶת־קִיר֨וֹת הַבַּ֤יִת מִבַּ֨יְתָה֙ בְּצַלְע֣וֹת אֲרָזִ֔ים מִקַּרְקַ֤ע הַבַּ֨יִת֙ עַד־קִיר֣וֹת הַסִּפֻּ֔ן צִפָּ֥ה עֵ֖ץ מִבָּ֑יִת וַיְצַ֛ף אֶת־קַרְקַ֥ע הַבַּ֖יִת בְּצַלְע֥וֹת בְּרוֹשִֽׁים ׃ Lematy: וַיִּבֶן֩ (1129); אֶת (853); קִיר֨וֹת (7023); הַבַּ֤יִת (1004); מִבַּ֨יְתָה֙ (1004); בְּצַלְע֣וֹת (6763); אֲרָזִ֔ים (730); מִקַּרְקַ֤ע (7172); הַבַּ֨יִת֙ (1004); עַד (5704); קִיר֣וֹת (7023); הַסִּפֻּ֔ן (5604); צִפָּ֥ה (6823); עֵ֖ץ (6086); מִבָּ֑יִת (1004); וַיְצַ֛ף (6823); אֶת (853); קַרְקַ֥ע (7172); הַבַּ֖יִת (1004); בְּצַלְע֥וֹת (6763); בְּרוֹשִֽׁים (1265)."
+    },
+    {
+      "id": "orig.1KI.6.16",
+      "verseNumber": 16,
+      "text": "וַיִּבֶן֩ אֶת־עֶשְׂרִ֨ים אַמָּ֜ה מירכותי הַבַּ֨יִת֙ בְּצַלְע֣וֹת אֲרָזִ֔ים מִן־הַקַּרְקַ֖ע עַד־הַקִּיר֑וֹת וַיִּ֤בֶן לוֹ֙ מִבַּ֣יִת לִדְבִ֔יר לְקֹ֖דֶשׁ הַקֳּדָשִֽׁים ׃ Lematy: וַיִּבֶן֩ (1129); אֶת (853); עֶשְׂרִ֨ים (6242); אַמָּ֜ה (520); מירכותי (3411); הַבַּ֨יִת֙ (1004); בְּצַלְע֣וֹת (6763); אֲרָזִ֔ים (730); מִן (4480); הַקַּרְקַ֖ע (7172); עַד (5704); הַקִּיר֑וֹת (7023); וַיִּ֤בֶן (1129); לוֹ֙ (—); מִבַּ֣יִת (1004); לִדְבִ֔יר (1687); לְקֹ֖דֶשׁ (6944); הַקֳּדָשִֽׁים (6944)."
+    },
+    {
+      "id": "orig.1KI.6.17",
+      "verseNumber": 17,
+      "text": "וְאַרְבָּעִ֥ים בָּאַמָּ֖ה הָיָ֣ה הַבָּ֑יִת ה֖וּא הַהֵיכָ֥ל לִפְנָֽי ׃ Lematy: וְאַרְבָּעִ֥ים (705); בָּאַמָּ֖ה (520); הָיָ֣ה (1961); הַבָּ֑יִת (1004); ה֖וּא (1931); הַהֵיכָ֥ל (1964); לִפְנָֽי (3942)."
+    },
+    {
+      "id": "orig.1KI.6.18",
+      "verseNumber": 18,
+      "text": "וְאֶ֤רֶז אֶל־הַבַּ֨יִת֙ פְּנִ֔ימָה מִקְלַ֣עַת פְּקָעִ֔ים וּפְטוּרֵ֖י צִצִּ֑ים הַכֹּ֣ל אֶ֔רֶז אֵ֥ין אֶ֖בֶן נִרְאָֽה ׃ Lematy: וְאֶ֤רֶז (730); אֶל (413); הַבַּ֨יִת֙ (1004); פְּנִ֔ימָה (6441); מִקְלַ֣עַת (4734); פְּקָעִ֔ים (6497); וּפְטוּרֵ֖י (6358); צִצִּ֑ים (6731); הַכֹּ֣ל (3605); אֶ֔רֶז (730); אֵ֥ין (369); אֶ֖בֶן (68); נִרְאָֽה (7200)."
+    },
+    {
+      "id": "orig.1KI.6.19",
+      "verseNumber": 19,
+      "text": "וּדְבִ֧יר בְּתוֹךְ־הַבַּ֛יִת מִפְּנִ֖ימָה הֵכִ֑ין לְתִתֵּ֣ן שָׁ֔ם אֶת־אֲר֖וֹן בְּרִ֥ית יְהוָֽה ׃ Lematy: וּדְבִ֧יר (1687); בְּתוֹךְ (8432); הַבַּ֛יִת (1004); מִפְּנִ֖ימָה (6441); הֵכִ֑ין (3559); לְתִתֵּ֣ן (5414); שָׁ֔ם (8033); אֶת (853); אֲר֖וֹן (727); בְּרִ֥ית (1285); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.1KI.6.20",
+      "verseNumber": 20,
+      "text": "וְלִפְנֵ֣י הַדְּבִ֡יר עֶשְׂרִים֩ אַמָּ֨ה אֹ֜רֶךְ וְעֶשְׂרִ֧ים אַמָּ֣ה רֹ֗חַב וְעֶשְׂרִ֤ים אַמָּה֙ קֽוֹמָת֔וֹ וַיְצַפֵּ֖הוּ זָהָ֣ב סָג֑וּר וַיְצַ֥ף מִזְבֵּ֖חַ אָֽרֶז ׃ Lematy: וְלִפְנֵ֣י (6440); הַדְּבִ֡יר (1687); עֶשְׂרִים֩ (6242); אַמָּ֨ה (520); אֹ֜רֶךְ (753); וְעֶשְׂרִ֧ים (6242); אַמָּ֣ה (520); רֹ֗חַב (7341); וְעֶשְׂרִ֤ים (6242); אַמָּה֙ (520); קֽוֹמָת֔וֹ (6967); וַיְצַפֵּ֖הוּ (6823); זָהָ֣ב (2091); סָג֑וּר (5462); וַיְצַ֥ף (6823); מִזְבֵּ֖חַ (4196); אָֽרֶז (730)."
+    },
+    {
+      "id": "orig.1KI.6.21",
+      "verseNumber": 21,
+      "text": "וַיְצַ֨ף שְׁלֹמֹ֧ה אֶת־הַבַּ֛יִת מִפְּנִ֖ימָה זָהָ֣ב סָג֑וּר וַיְעַבֵּ֞ר ברתיקות זָהָב֙ לִפְנֵ֣י הַדְּבִ֔יר וַיְצַפֵּ֖הוּ זָהָֽב ׃ Lematy: וַיְצַ֨ף (6823); שְׁלֹמֹ֧ה (8010); אֶת (853); הַבַּ֛יִת (1004); מִפְּנִ֖ימָה (6441); זָהָ֣ב (2091); סָג֑וּר (5462); וַיְעַבֵּ֞ר (5674); ברתיקות (7572); זָהָב֙ (2091); לִפְנֵ֣י (6440); הַדְּבִ֔יר (1687); וַיְצַפֵּ֖הוּ (6823); זָהָֽב (2091)."
+    },
+    {
+      "id": "orig.1KI.6.22",
+      "verseNumber": 22,
+      "text": "וְאֶת־כָּל־הַבַּ֛יִת צִפָּ֥ה זָהָ֖ב עַד־תֹּ֣ם כָּל־הַבָּ֑יִת וְכָל־הַמִּזְבֵּ֥חַ אֲֽשֶׁר־לַדְּבִ֖יר צִפָּ֥ה זָהָֽב ׃ Lematy: וְאֶת (853); כָּל (3605); הַבַּ֛יִת (1004); צִפָּ֥ה (6823); זָהָ֖ב (2091); עַד (5704); תֹּ֣ם (8552); כָּל (3605); הַבָּ֑יִת (1004); וְכָל (3605); הַמִּזְבֵּ֥חַ (4196); אֲֽשֶׁר (834); לַדְּבִ֖יר (1687); צִפָּ֥ה (6823); זָהָֽב (2091)."
+    },
+    {
+      "id": "orig.1KI.6.23",
+      "verseNumber": 23,
+      "text": "וַיַּ֣עַשׂ בַּדְּבִ֔יר שְׁנֵ֥י כְרוּבִ֖ים עֲצֵי־שָׁ֑מֶן עֶ֥שֶׂר אַמּ֖וֹת קוֹמָתֽוֹ ׃ Lematy: וַיַּ֣עַשׂ (6213); בַּדְּבִ֔יר (1687); שְׁנֵ֥י (8147); כְרוּבִ֖ים (3742); עֲצֵי (6086); שָׁ֑מֶן (8081); עֶ֥שֶׂר (6235); אַמּ֖וֹת (520); קוֹמָתֽוֹ (6967)."
+    },
+    {
+      "id": "orig.1KI.6.24",
+      "verseNumber": 24,
+      "text": "וְחָמֵ֣שׁ אַמּ֗וֹת כְּנַ֤ף הַכְּרוּב֙ הָֽאֶחָ֔ת וְחָמֵ֣שׁ אַמּ֔וֹת כְּנַ֥ף הַכְּר֖וּב הַשֵּׁנִ֑ית עֶ֣שֶׂר אַמּ֔וֹת מִקְצ֥וֹת כְּנָפָ֖יו וְעַד־קְצ֥וֹת כְּנָפָֽיו ׃ Lematy: וְחָמֵ֣שׁ (2568); אַמּ֗וֹת (520); כְּנַ֤ף (3671); הַכְּרוּב֙ (3742); הָֽאֶחָ֔ת (259); וְחָמֵ֣שׁ (2568); אַמּ֔וֹת (520); כְּנַ֥ף (3671); הַכְּר֖וּב (3742); הַשֵּׁנִ֑ית (8145); עֶ֣שֶׂר (6235); אַמּ֔וֹת (520); מִקְצ֥וֹת (7098); כְּנָפָ֖יו (3671); וְעַד (5704); קְצ֥וֹת (7098); כְּנָפָֽיו (3671)."
+    },
+    {
+      "id": "orig.1KI.6.25",
+      "verseNumber": 25,
+      "text": "וְעֶ֨שֶׂר֙ בָּֽאַמָּ֔ה הַכְּר֖וּב הַשֵּׁנִ֑י מִדָּ֥ה אַחַ֛ת וְקֶ֥צֶב אֶחָ֖ד לִשְׁנֵ֥י הַכְּרֻבִֽים ׃ Lematy: וְעֶ֨שֶׂר֙ (6235); בָּֽאַמָּ֔ה (520); הַכְּר֖וּב (3742); הַשֵּׁנִ֑י (8145); מִדָּ֥ה (4060); אַחַ֛ת (259); וְקֶ֥צֶב (7095); אֶחָ֖ד (259); לִשְׁנֵ֥י (8147); הַכְּרֻבִֽים (3742)."
+    },
+    {
+      "id": "orig.1KI.6.26",
+      "verseNumber": 26,
+      "text": "קוֹמַת֙ הַכְּר֣וּב הָֽאֶחָ֔ד עֶ֖שֶׂר בָּֽאַמָּ֑ה וְכֵ֖ן הַכְּר֥וּב הַשֵּׁנִֽי ׃ Lematy: קוֹמַת֙ (6967); הַכְּר֣וּב (3742); הָֽאֶחָ֔ד (259); עֶ֖שֶׂר (6235); בָּֽאַמָּ֑ה (520); וְכֵ֖ן (3651); הַכְּר֥וּב (3742); הַשֵּׁנִֽי (8145)."
+    },
+    {
+      "id": "orig.1KI.6.27",
+      "verseNumber": 27,
+      "text": "וַיִּתֵּ֨ן אֶת־הַכְּרוּבִ֜ים בְּת֣וֹךְ ׀ הַבַּ֣יִת הַפְּנִימִ֗י וַֽיִּפְרְשׂוּ֮ אֶת־כַּנְפֵ֣י הַכְּרֻבִים֒ וַתִּגַּ֤ע כְּנַף־הָֽאֶחָד֙ בַּקִּ֔יר וּכְנַף֙ הַכְּר֣וּב הַשֵּׁנִ֔י נֹגַ֖עַת בַּקִּ֣יר הַשֵּׁנִ֑י וְכַנְפֵיהֶם֙ אֶל־תּ֣וֹךְ הַבַּ֔יִת נֹגְעֹ֖ת כָּנָ֥ף אֶל־כָּנָֽף ׃ Lematy: וַיִּתֵּ֨ן (5414); אֶת (853); הַכְּרוּבִ֜ים (3742); בְּת֣וֹךְ (8432); הַבַּ֣יִת (1004); הַפְּנִימִ֗י (6442); וַֽיִּפְרְשׂוּ֮ (6566); אֶת (853); כַּנְפֵ֣י (3671); הַכְּרֻבִים֒ (3742); וַתִּגַּ֤ע (5060); כְּנַף (3671); הָֽאֶחָד֙ (259); בַּקִּ֔יר (7023); וּכְנַף֙ (3671); הַכְּר֣וּב (3742); הַשֵּׁנִ֔י (8145); נֹגַ֖עַת (5060); בַּקִּ֣יר (7023); הַשֵּׁנִ֑י (8145); וְכַנְפֵיהֶם֙ (3671); אֶל (413); תּ֣וֹךְ (8432); הַבַּ֔יִת (1004); נֹגְעֹ֖ת (5060); כָּנָ֥ף (3671); אֶל (413); כָּנָֽף (3671)."
+    },
+    {
+      "id": "orig.1KI.6.28",
+      "verseNumber": 28,
+      "text": "וַיְצַ֥ף אֶת־הַכְּרוּבִ֖ים זָהָֽב ׃ Lematy: וַיְצַ֥ף (6823); אֶת (853); הַכְּרוּבִ֖ים (3742); זָהָֽב (2091)."
+    },
+    {
+      "id": "orig.1KI.6.29",
+      "verseNumber": 29,
+      "text": "וְאֵת֩ כָּל־קִיר֨וֹת הַבַּ֜יִת מֵסַ֣ב ׀ קָלַ֗ע פִּתּוּחֵי֙ מִקְלְעוֹת֙ כְּרוּבִ֣ים וְתִֽמֹרֹ֔ת וּפְטוּרֵ֖י צִצִּ֑ים מִלִּפְנִ֖ים וְלַחִיצֽוֹן ׃ Lematy: וְאֵת֩ (853); כָּל (3605); קִיר֨וֹת (7023); הַבַּ֜יִת (1004); מֵסַ֣ב (4524); קָלַ֗ע (7049); פִּתּוּחֵי֙ (6603); מִקְלְעוֹת֙ (4734); כְּרוּבִ֣ים (3742); וְתִֽמֹרֹ֔ת (8561); וּפְטוּרֵ֖י (6358); צִצִּ֑ים (6731); מִלִּפְנִ֖ים (6440); וְלַחִיצֽוֹן (2435)."
+    },
+    {
+      "id": "orig.1KI.6.30",
+      "verseNumber": 30,
+      "text": "וְאֶת־קַרְקַ֥ע הַבַּ֖יִת צִפָּ֣ה זָהָ֑ב לִפְנִ֖ימָה וְלַחִיצֽוֹן ׃ Lematy: וְאֶת (853); קַרְקַ֥ע (7172); הַבַּ֖יִת (1004); צִפָּ֣ה (6823); זָהָ֑ב (2091); לִפְנִ֖ימָה (6441); וְלַחִיצֽוֹן (2435)."
+    },
+    {
+      "id": "orig.1KI.6.31",
+      "verseNumber": 31,
+      "text": "וְאֵת֙ פֶּ֣תַח הַדְּבִ֔יר עָשָׂ֖ה דַּלְת֣וֹת עֲצֵי־שָׁ֑מֶן הָאַ֥יִל מְזוּז֖וֹת חֲמִשִֽׁית ׃ Lematy: וְאֵת֙ (853); פֶּ֣תַח (6607); הַדְּבִ֔יר (1687); עָשָׂ֖ה (6213); דַּלְת֣וֹת (1817); עֲצֵי (6086); שָׁ֑מֶן (8081); הָאַ֥יִל (352); מְזוּז֖וֹת (4201); חֲמִשִֽׁית (2549)."
+    },
+    {
+      "id": "orig.1KI.6.32",
+      "verseNumber": 32,
+      "text": "וּשְׁתֵּי֮ דַּלְת֣וֹת עֲצֵי־שֶׁמֶן֒ וְקָלַ֣ע עֲ֠לֵיהֶם מִקְלְע֨וֹת כְּרוּבִ֧ים וְתִמֹר֛וֹת וּפְטוּרֵ֥י צִצִּ֖ים וְצִפָּ֣ה זָהָ֑ב וַיָּ֛רֶד עַל־הַכְּרוּבִ֥ים וְעַל־הַתִּֽמֹר֖וֹת אֶת־הַזָּהָֽב ׃ Lematy: וּשְׁתֵּי֮ (8147); דַּלְת֣וֹת (1817); עֲצֵי (6086); שֶׁמֶן֒ (8081); וְקָלַ֣ע (7049); עֲ֠לֵיהֶם (5921); מִקְלְע֨וֹת (4734); כְּרוּבִ֧ים (3742); וְתִמֹר֛וֹת (8561); וּפְטוּרֵ֥י (6358); צִצִּ֖ים (6731); וְצִפָּ֣ה (6823); זָהָ֑ב (2091); וַיָּ֛רֶד (7286); עַל (5921); הַכְּרוּבִ֥ים (3742); וְעַל (5921); הַתִּֽמֹר֖וֹת (8561); אֶת (853); הַזָּהָֽב (2091)."
+    },
+    {
+      "id": "orig.1KI.6.33",
+      "verseNumber": 33,
+      "text": "וְכֵ֥ן עָשָׂ֛ה לְפֶ֥תַח הַֽהֵיכָ֖ל מְזוּז֣וֹת עֲצֵי־שָׁ֑מֶן מֵאֵ֖ת רְבִעִֽית ׃ Lematy: וְכֵ֥ן (3651); עָשָׂ֛ה (6213); לְפֶ֥תַח (6607); הַֽהֵיכָ֖ל (1964); מְזוּז֣וֹת (4201); עֲצֵי (6086); שָׁ֑מֶן (8081); מֵאֵ֖ת (854); רְבִעִֽית (7243)."
+    },
+    {
+      "id": "orig.1KI.6.34",
+      "verseNumber": 34,
+      "text": "וּשְׁתֵּ֥י דַלְת֖וֹת עֲצֵ֣י בְרוֹשִׁ֑ים שְׁנֵ֨י צְלָעִ֜ים הַדֶּ֤לֶת הָֽאַחַת֙ גְּלִילִ֔ים וּשְׁנֵ֧י קְלָעִ֛ים הַדֶּ֥לֶת הַשֵּׁנִ֖ית גְּלִילִֽים ׃ Lematy: וּשְׁתֵּ֥י (8147); דַלְת֖וֹת (1817); עֲצֵ֣י (6086); בְרוֹשִׁ֑ים (1265); שְׁנֵ֨י (8147); צְלָעִ֜ים (6763); הַדֶּ֤לֶת (1817); הָֽאַחַת֙ (259); גְּלִילִ֔ים (1550); וּשְׁנֵ֧י (8147); קְלָעִ֛ים (7050); הַדֶּ֥לֶת (1817); הַשֵּׁנִ֖ית (8145); גְּלִילִֽים (1550)."
+    },
+    {
+      "id": "orig.1KI.6.35",
+      "verseNumber": 35,
+      "text": "וְקָלַ֤ע כְּרוּבִים֙ וְתִ֣מֹר֔וֹת וּפְטֻרֵ֖י צִצִּ֑ים וְצִפָּ֣ה זָהָ֔ב מְיֻשָּׁ֖ר עַל־הַמְּחֻקֶּֽה ׃ Lematy: וְקָלַ֤ע (7049); כְּרוּבִים֙ (3742); וְתִ֣מֹר֔וֹת (8561); וּפְטֻרֵ֖י (6358); צִצִּ֑ים (6731); וְצִפָּ֣ה (6823); זָהָ֔ב (2091); מְיֻשָּׁ֖ר (3474); עַל (5921); הַמְּחֻקֶּֽה (2707)."
+    },
+    {
+      "id": "orig.1KI.6.36",
+      "verseNumber": 36,
+      "text": "וַיִּ֨בֶן֙ אֶת־הֶחָצֵ֣ר הַפְּנִימִ֔ית שְׁלֹשָׁ֖ה טוּרֵ֣י גָזִ֑ית וְט֖וּר כְּרֻתֹ֥ת אֲרָזִֽים ׃ Lematy: וַיִּ֨בֶן֙ (1129); אֶת (853); הֶחָצֵ֣ר (2691); הַפְּנִימִ֔ית (6442); שְׁלֹשָׁ֖ה (7969); טוּרֵ֣י (2905); גָזִ֑ית (1496); וְט֖וּר (2905); כְּרֻתֹ֥ת (3773); אֲרָזִֽים (730)."
+    },
+    {
+      "id": "orig.1KI.6.37",
+      "verseNumber": 37,
+      "text": "בַּשָּׁנָה֙ הָֽרְבִיעִ֔ית יֻסַּ֖ד בֵּ֣ית יְהוָ֑ה בְּיֶ֖רַח זִֽו ׃ Lematy: בַּשָּׁנָה֙ (8141); הָֽרְבִיעִ֔ית (7243); יֻסַּ֖ד (3245); בֵּ֣ית (1004); יְהוָ֑ה (3068); בְּיֶ֖רַח (3391); זִֽו (2099)."
+    },
+    {
+      "id": "orig.1KI.6.38",
+      "verseNumber": 38,
+      "text": "וּבַשָּׁנָה֩ הָאַחַ֨ת עֶשְׂרֵ֜ה בְּיֶ֣רַח בּ֗וּל ה֚וּא הַחֹ֣דֶשׁ הַשְּׁמִינִ֔י כָּלָ֣ה הַבַּ֔יִת לְכָל־דְּבָרָ֖יו וּלְכָל־משפטו וַיִּבְנֵ֖הוּ שֶׁ֥בַע שָׁנִֽים ׃ Lematy: וּבַשָּׁנָה֩ (8141); הָאַחַ֨ת (259); עֶשְׂרֵ֜ה (6240); בְּיֶ֣רַח (3391); בּ֗וּל (945); ה֚וּא (1931); הַחֹ֣דֶשׁ (2320); הַשְּׁמִינִ֔י (8066); כָּלָ֣ה (3615); הַבַּ֔יִת (1004); לְכָל (3605); דְּבָרָ֖יו (1697); וּלְכָל (3605); משפטו (4941); וַיִּבְנֵ֖הוּ (1129); שֶׁ֥בַע (7651); שָׁנִֽים (8141)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.1KI.6",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: datowanie początku budowy i miary domu → przedsionek, okna i przybudówka dokoła → kamień ociosany bez dźwięku żelaza → słowo PANA i warunek posłuszeństwa → wnętrze cedrowe i złote → cheruby w Miejscu Najświętszym → rzeźby, drzwi i dziedziniec wewnętrzny → ukończenie po siedmiu latach.\n- בִּשְׁמוֹנִים שָׁנָה וְאַרְבַּע מֵאוֹת שָׁנָה (werset pierwszy) oddano zachowując kolejność hebrajską; miesiąc זִו to miesiąc drugi, a בּוּל w wersecie trzydziestym ósmym to miesiąc ósmy — karty decyzji.\n- הֵיכָל i דְּבִיר rozróżniono jako Miejsce Święte i Miejsce Najświętsze; אֲרוֹן בְּרִית יְהוָה (werset dziewiętnasty) oddano „arka przymierza PANA” — karta decyzji.\n- יָצִיעַ (wersety piąty, szósty i dziesiąty, za qere) oddano „przybudówka”, a צְלָעוֹת „boczne komory”; uskoki muru sprawiają, że belki nie wchodzą w ściany domu — karty decyzji.\n- Cisza budowy (werset siódmy): kamień przygotowany w kamieniołomie, w domu nie słychać żelaznego narzędzia — komentarz filologiczny bez rozstrzygania doktrynalnego.\n- Słowo PANA (wersety jedenasty do trzynastego) łączy budowę z chodzeniem według ustaw, sądów i przykazań oraz obietnicą zamieszkania wśród synów Izraela — karta decyzji.\n- Złoto סָגוּר i łańcuchy za qere w wersecie dwudziestym pierwszym; cheruby z drzewa oliwnego o skrzydłach dotykających ścian i siebie nawzajem — karty decyzji.\n- Motywy rzeźb: cheruby, palmy i rozkwitające kwiaty wewnątrz i na zewnątrz; drzwi z drzewa oliwnego i cyprysowego — karty decyzji.\n\n- חֶסֶד i אַשְׁרֵי nie występują w tym rozdziale.\n\n---\n\nKarty decyzji\n\n### YELLOW 1 — ketiw/qere יצוע / יָצִיעַ (werset 5)\n\nPropozycja: za qere „przybudówkę”. Alternatywa: za ketiw forma bez wokalizacji, ten sam rdzeń. Uzasadnienie: qere יָצִיעַ (Strong 3326) oznacza boczną przybudówkę/komorę. Status: YELLOW.\n\n### YELLOW 2 — ketiw/qere היצוע / הַיָּצִיעַ (werset 6)\n\nPropozycja: za qere „Dolna przybudówka”. Alternatywa: za ketiw zapis skrócony. Uzasadnienie: qere z rodzajnikiem określa dolną kondygnację przybudówki. Status: YELLOW.\n\n### YELLOW 3 — ketiw/qere היצוע / הַיָּצִיעַ (werset 10)\n\nPropozycja: za qere „przybudówkę”. Alternatywa: za ketiw zapis skrócony. Uzasadnienie: jak w wersecie szóstym, Strong 3326. Status: YELLOW.\n\n### YELLOW 4 — ketiw/qere מירכותי / מִיַּרְכְּתֵי (werset 16)\n\nPropozycja: za qere „od tyłu domu”. Alternatywa: za ketiw „od jego tyłów”. Uzasadnienie: qere מִיַּרְכְּתֵי (Strong 3411) znaczy z tylnej części. Status: YELLOW.\n\n### YELLOW 5 — ketiw/qere ברתיקות / בְּרַתּוּקוֹת (werset 21)\n\nPropozycja: za qere „łańcuchy złote”. Alternatywa: za ketiw forma zbliżona, znaczenie niepewne. Uzasadnienie: qere רַתּוּקוֹת (Strong 7572) to łańcuchy. Status: YELLOW.\n\n### YELLOW 6 — ketiw/qere משפטו / מִשְׁפָּטָיו (werset 38)\n\nPropozycja: za qere „według całego jego planu”. Alternatywa: za ketiw „według jego planu” w liczbie pojedynczej; inna alternatywa: „według całego jego rozporządzenia”. Uzasadnienie: qere מִשְׁפָּטָיו (Strong 4941) w liczbie mnogiej, tu w sensie ustalonego porządku/planu budowy. Status: YELLOW.\n\n### YELLOW 7 — chronologia wersetu pierwszego (werset 1)\n\nPropozycja: „W osiemdziesiątym i czterechsetnym roku”. Alternatywa: „W czterysta osiemdziesiątym roku”. Uzasadnienie: hebrajska kolejność שְׁמוֹנִים שָׁנָה וְאַרְבַּע מֵאוֹת שָׁנָה zachowana dosłownie; liczby słownie. Status: YELLOW.\n\n### YELLOW 8 — חֹדֶשׁ זִו (wersety 1 i 37)\n\nPropozycja: „miesiącu Ziw”. Alternatywa: „miesiącu Zif”. Uzasadnienie: זִו (Strong 2099), nazwa miesiąca; zapis polski do decyzji Prezesa. Status: YELLOW.\n\n### YELLOW 9 — הֵיכָל i דְּבִיר (wersety 3, 5, 16–17, 19–23, 31–33)\n\nPropozycja: הֵיכָל jako „Miejsce Święte”, דְּבִיר jako „Miejsce Najświętsze”. Alternatywa: „sala główna” i „sanktuarium wewnętrzne” albo „świątynia” i „miejsce najświętsze”. Uzasadnienie: הֵיכָל (Strong 1964) i דְּבִיר (Strong 1687) to odrębne przestrzenie domu; propozycja rozróżnia je konsekwentnie. Status: YELLOW.\n\n### YELLOW 10 — חַלּוֹנֵי שְׁקֻפִים אֲטֻמִים (werset 4)\n\nPropozycja: „okna zwężające się i zamknięte”. Alternatywa: „okna z kratami, zamknięte” albo „okna wąskie na zewnątrz, zamknięte”. Uzasadnienie: שְׁקֻפִים (Strong 8261) i אֲטֻמִים (Strong 331), znaczenie architektoniczne sporne. Status: YELLOW.\n\n### YELLOW 11 — צְלָעוֹת (wersety 5–6, 8)\n\nPropozycja: „boczne komory”. Alternatywa: „komory boczne” albo dosłownie „żebra/boki”. Uzasadnienie: צֵלָע (Strong 6763) w kontekście budowlanym oznacza komorę boczną. Status: YELLOW.\n\n### YELLOW 12 — מִגְרָעוֹת (werset 6)\n\nPropozycja: „uskoki”. Alternatywa: „odsadzki” albo „zwężenia muru”. Uzasadnienie: מִגְרָעָה (Strong 4052), występ muru tworzący oparcie bez wchodzenia w ścianę. Status: YELLOW.\n\n### YELLOW 13 — אֶבֶן־שְׁלֵמָה מַסָּע (werset 7)\n\nPropozycja: „kamienia ociosanego w kamieniołomie”. Alternatywa: „kamienia całego, przywiezionego z kamieniołomu”. Uzasadnienie: שְׁלֵמָה (Strong 8003) i מַסָּע (Strong 4551); sens: kamień przygotowany przed przywiezieniem. Status: YELLOW.\n\n### YELLOW 14 — לוּלִּים (werset 8)\n\nPropozycja: „krętymi schodami”. Alternatywa: „schodami spiralnymi”. Uzasadnienie: לוּל (Strong 3883), schody kręte. Status: YELLOW.\n\n### YELLOW 15 — גֵּבִים וּשְׂדֵרֹת (werset 9)\n\nPropozycja: „belkami i deskami cedrowymi”. Alternatywa: „krokwiami i deskami cedrowymi”. Uzasadnienie: גֵּב (Strong 1356) i שְׂדֵרָה (Strong 7713), terminy stropowe niepewne. Status: YELLOW.\n\n### YELLOW 16 — warunkowa obietnica (wersety 12–13)\n\nPropozycja: zachować warunek „jeśli będziesz chodził…” bez dopisywania. Alternatywa: stylizacja bardziej uroczysta. Uzasadnienie: אִם־תֵּלֵךְ i następstwo וַהֲקִמֹתִי; neutralność doktrynalna. Status: YELLOW.\n\n### YELLOW 17 — קִירוֹת הַסִּפֻּן (werset 15)\n\nPropozycja: „ścian stropu”. Alternatywa: „belek stropowych”. Uzasadnienie: סִפֻּן (Strong 5604) związane z pokryciem/stropem. Status: YELLOW.\n\n### YELLOW 18 — עֲצֵי־שָׁמֶן (wersety 23, 31–33)\n\nPropozycja: „drzewa oliwnego”. Alternatywa: „drzewa oleistego”. Uzasadnienie: שֶׁמֶן (Strong 8081) w zestawieniu עֲצֵי־שָׁמֶן tradycyjnie oliwka. Status: YELLOW.\n\n### YELLOW 19 — זָהָב סָגוּר (wersety 20–21)\n\nPropozycja: „czystym złotem”. Alternatywa: „złotem szczerym” albo „złotem zamkniętym”. Uzasadnienie: סָגוּר (Strong 5462) w kontekście złota świątynnego. Status: YELLOW.\n\n### YELLOW 20 — מִקְלַעַת פְּקָעִים וּפְטוּרֵי צִצִּים (werset 18)\n\nPropozycja: „rzeźbiony w pąki i rozkwitające kwiaty”. Alternatywa: „rzeźbiony w dynie i otwarte kwiaty”. Uzasadnienie: פְּקָעִים (Strong 6497), פְּטוּרֵי צִצִּים (Strong 6358 i 6731). Status: YELLOW.\n\n### YELLOW 21 — תִּמֹרוֹת (wersety 29, 32, 35)\n\nPropozycja: „palmy”. Alternatywa: „palmy daktylowe”. Uzasadnienie: תִּמֹרָה (Strong 8561), motyw roślinny. Status: YELLOW.\n\n### YELLOW 22 — חֲמִשִׁית i רְבִעִית (wersety 31 i 33)\n\nPropozycja: „stanowiły piątą część” i „czwartą część”. Alternatywa: „były pięciokątne” i „czworokątne”. Uzasadnienie: חֲמִשִׁית (Strong 2549) i רְבִעִית (Strong 7243), sens architektoniczny sporny. Status: YELLOW.\n\n### YELLOW 23 — צְלָעִים / קְלָעִים i גְּלִילִים (werset 34)\n\nPropozycja: „dwa skrzydła… były składane”. Alternatywa: „dwa skrzydła… obracały się”. Uzasadnienie: צֶלַע (Strong 6763), קֶלַע (Strong 7050), גְּלִילִים (Strong 1550). Status: YELLOW.\n\n### YELLOW 24 — מְיֻשָּׁר עַל־הַמְּחֻקֶּה (werset 35)\n\nPropozycja: „równomiernie na rzeźbie”. Alternatywa: „gładko na rzeźbie”. Uzasadnienie: יָשַׁר (Strong 3474) i חָקָה (Strong 2707). Status: YELLOW.\n\n### YELLOW 25 — טוּרֵי גָזִית וְטוּר כְּרֻתֹת אֲרָזִים (werset 36)\n\nPropozycja: „trzech rzędów kamienia ociosanego i rzędu belek cedrowych”. Alternatywa: „trzech warstw ciosów i warstwy belek cedrowych”. Uzasadnienie: טוּר (Strong 2905), גָזִית (Strong 1496), כְּרֻתֹת (Strong 3773). Status: YELLOW.\n\n### YELLOW 26 — יֶרַח בּוּל (werset 38)\n\nPropozycja: „miesiącu Bul”. Alternatywa: zapis „Bul” bez odmiany. Uzasadnienie: בּוּל (Strong 945), nazwa miesiąca. Status: YELLOW.\n\n### YELLOW 27 — miary łokciami (cały rozdział)\n\nPropozycja: zachować „łokieć/łokcie” bez przeliczania na metry. Alternatywa: dodać przeliczenie w Głębi. Uzasadnienie: אַמָּה (Strong 520); wierność bez dopisywania. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapisy ketiw/qere odnotowane w warstwach Oryginału i Głębi oraz na kartach decyzji.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy 1Kgs.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 38; wersety Przekładu: 38; wersety Oryginału: 38; wystąpienia חֶסֶד (lemat Strong 2617): 0; wystąpienia אַשְׁרֵי (lemat Strong 835): 0; zapisy ketiw/qere: 6; karty YELLOW: 27.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.1KI.6",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nDom budowano w ciszy kamienia przygotowanego wcześniej, a słowo PANA przypomina, że zamieszkanie Boga wśród ludu łączy się z chodzeniem według Jego przykazań. Złoto i cedr nie zastępują posłuszeństwa.\n\nPytania: Co w moim życiu buduję w ciszy i przygotowaniu, a co hałasem? Czy słucham słowa PANA w trakcie pracy, czy tylko po jej ukończeniu?\n\nGest na dziś: przygotuj jedną rzecz starannie, zanim pokażesz ją innym.\n\nModlitwa: PANIE, zamieszkaj wśród nas i naucz mnie chodzić według Twoich przykazań. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
