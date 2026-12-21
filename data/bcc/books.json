@@ -85,8 +85,8 @@
       "chapterCount": 21,
       "expectedVerseCount": 618,
       "status": "published",
-      "availableChapters": 19,
-      "availableVerses": 545
+      "availableChapters": 21,
+      "availableVerses": 618
     },
     {
       "order": 8,
@@ -96,17 +96,21 @@
       "testament": "ot",
       "chapterCount": 4,
       "expectedVerseCount": 85,
-      "status": "planned"
+      "status": "published",
+      "availableChapters": 4,
+      "availableVerses": 85
     },
     {
       "order": 9,
       "bookId": "1SA",
       "slug": "1-samuela",
-      "name": "1 Księga Samuela",
+      "name": "Pierwsza Księga Samuela",
       "testament": "ot",
       "chapterCount": 31,
       "expectedVerseCount": 810,
-      "status": "planned"
+      "status": "published",
+      "availableChapters": 4,
+      "availableVerses": 107
     },
     {
       "order": 10,

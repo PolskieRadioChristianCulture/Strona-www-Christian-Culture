@@ -1,0 +1,359 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "RUT",
+  "slug": "rut",
+  "bookName": "Księga Rut",
+  "shortRef": "Rt 1",
+  "chapter": 1,
+  "chapterTitle": "Księga Rut — Rozdział 1",
+  "expectedVerseCount": 22,
+  "edition": "bcc-pl",
+  "revision": "0.22.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-JDG20-21-RUT1-4-1SA1-4"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/rut/1/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Głód, wyjście do Moabu i śmierć w rodzinie",
+      "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Powrót z pól Moabu",
+      "startVerse": 6,
+      "endVerse": 7
+    },
+    {
+      "title": "Noemi odsyła synowe",
+      "startVerse": 8,
+      "endVerse": 15
+    },
+    {
+      "title": "Wyznanie Rut",
+      "startVerse": 16,
+      "endVerse": 18
+    },
+    {
+      "title": "Przybycie do Betlejem: nie Noemi, lecz Mara",
+      "startVerse": 19,
+      "endVerse": 22
+    }
+  ],
+  "verses": [
+    {
+      "id": "RUT.1.1",
+      "number": 1,
+      "text": "W dniach, gdy sędziowie sprawowali sąd, w ziemi nastał głód. Pewien człowiek z Betlejem w Judzie poszedł, aby mieszkać jako przybysz na polach Moabu — on, jego żona i jego dwaj synowie.",
+      "sourceRefs": [
+        "orig.RUT.1.1"
+      ]
+    },
+    {
+      "id": "RUT.1.2",
+      "number": 2,
+      "text": "Temu człowiekowi było na imię Elimelek, jego żonie Noemi, a jego dwóm synom Machlon i Kilion; byli Efratejczykami z Betlejem w Judzie. Przybyli na pola Moabu i tam przebywali.",
+      "sourceRefs": [
+        "orig.RUT.1.2"
+      ]
+    },
+    {
+      "id": "RUT.1.3",
+      "number": 3,
+      "text": "Elimelek, mąż Noemi, umarł, a ona pozostała ze swoimi dwoma synami.",
+      "sourceRefs": [
+        "orig.RUT.1.3"
+      ]
+    },
+    {
+      "id": "RUT.1.4",
+      "number": 4,
+      "text": "Oni pojęli sobie za żony Moabitki: jednej było na imię Orpa, a drugiej Rut. Mieszkali tam około dziesięciu lat.",
+      "sourceRefs": [
+        "orig.RUT.1.4"
+      ]
+    },
+    {
+      "id": "RUT.1.5",
+      "number": 5,
+      "text": "Potem obaj, Machlon i Kilion, także umarli, a kobieta pozostała bez swoich dwóch dzieci i bez męża.",
+      "sourceRefs": [
+        "orig.RUT.1.5"
+      ]
+    },
+    {
+      "id": "RUT.1.6",
+      "number": 6,
+      "text": "Noemi wstała wraz ze swoimi synowymi i wróciła z pól Moabu, gdyż usłyszała na polu Moabu, że PAN nawiedził swój lud, aby dać mu chleb.",
+      "sourceRefs": [
+        "orig.RUT.1.6"
+      ]
+    },
+    {
+      "id": "RUT.1.7",
+      "number": 7,
+      "text": "Wyszła więc z miejsca, w którym przebywała, a obie jej synowe były z nią. Szły drogą, aby wrócić do ziemi Judy.",
+      "sourceRefs": [
+        "orig.RUT.1.7"
+      ]
+    },
+    {
+      "id": "RUT.1.8",
+      "number": 8,
+      "text": "Noemi powiedziała do swoich dwóch synowych: Idźcie, wróćcie każda do domu swojej matki. Niech PAN okaże wam wierną łaskę, tak jak wy okazywałyście ją zmarłym i mnie.",
+      "sourceRefs": [
+        "orig.RUT.1.8"
+      ]
+    },
+    {
+      "id": "RUT.1.9",
+      "number": 9,
+      "text": "Niech PAN da wam, abyście znalazły odpoczynek, każda w domu swojego męża. Pocałowała je, a one podniosły głos i płakały.",
+      "sourceRefs": [
+        "orig.RUT.1.9"
+      ]
+    },
+    {
+      "id": "RUT.1.10",
+      "number": 10,
+      "text": "Powiedziały do niej: Z tobą wrócimy do twojego ludu.",
+      "sourceRefs": [
+        "orig.RUT.1.10"
+      ]
+    },
+    {
+      "id": "RUT.1.11",
+      "number": 11,
+      "text": "Lecz Noemi rzekła: Wracajcie, moje córki. Dlaczego miałybyście iść ze mną? Czy mam jeszcze synów w moim łonie, którzy staliby się waszymi mężami?",
+      "sourceRefs": [
+        "orig.RUT.1.11"
+      ]
+    },
+    {
+      "id": "RUT.1.12",
+      "number": 12,
+      "text": "Wracajcie, moje córki, idźcie, gdyż jestem zbyt stara, aby mieć męża. Gdybym nawet powiedziała, że mam nadzieję, nawet gdybym tej nocy była z mężem i urodziła synów —",
+      "sourceRefs": [
+        "orig.RUT.1.12"
+      ]
+    },
+    {
+      "id": "RUT.1.13",
+      "number": 13,
+      "text": "czy czekałybyście na nich, aż dorosną? Czy dla nich powstrzymywałybyście się od małżeństwa? Nie, moje córki, bo bardzo gorzko jest mi z waszego powodu, gdyż ręka PANA wyszła przeciw mnie.",
+      "sourceRefs": [
+        "orig.RUT.1.13"
+      ]
+    },
+    {
+      "id": "RUT.1.14",
+      "number": 14,
+      "text": "One znów podniosły głos i płakały. Orpa pocałowała swoją teściową, lecz Rut przylgnęła do niej.",
+      "sourceRefs": [
+        "orig.RUT.1.14"
+      ]
+    },
+    {
+      "id": "RUT.1.15",
+      "number": 15,
+      "text": "Noemi powiedziała: Oto twoja bratowa wróciła do swojego ludu i do swoich bogów; wróć za swoją bratową.",
+      "sourceRefs": [
+        "orig.RUT.1.15"
+      ]
+    },
+    {
+      "id": "RUT.1.16",
+      "number": 16,
+      "text": "Lecz Rut rzekła: Nie nalegaj na mnie, abym cię opuściła i wróciła, odwracając się od ciebie. Dokąd ty pójdziesz, ja pójdę, a gdzie ty zamieszkasz, ja zamieszkam. Twój lud będzie moim ludem, a twój Bóg moim Bogiem.",
+      "sourceRefs": [
+        "orig.RUT.1.16"
+      ]
+    },
+    {
+      "id": "RUT.1.17",
+      "number": 17,
+      "text": "Gdzie ty umrzesz, ja umrę i tam zostanę pochowana. Tak niech mi uczyni PAN i tak niech doda: tylko śmierć rozdzieli mnie i ciebie.",
+      "sourceRefs": [
+        "orig.RUT.1.17"
+      ]
+    },
+    {
+      "id": "RUT.1.18",
+      "number": 18,
+      "text": "Kiedy Noemi zobaczyła, że Rut mocno postanowiła iść z nią, przestała do niej mówić.",
+      "sourceRefs": [
+        "orig.RUT.1.18"
+      ]
+    },
+    {
+      "id": "RUT.1.19",
+      "number": 19,
+      "text": "Poszły więc obie, aż przyszły do Betlejem. A gdy przyszły do Betlejem, całe miasto poruszyło się z ich powodu i mówiono: Czy to jest Noemi?",
+      "sourceRefs": [
+        "orig.RUT.1.19"
+      ]
+    },
+    {
+      "id": "RUT.1.20",
+      "number": 20,
+      "text": "Ona powiedziała do nich: Nie nazywajcie mnie Noemi; nazywajcie mnie Mara, gdyż Szaddaj bardzo mnie zgorzknił.",
+      "sourceRefs": [
+        "orig.RUT.1.20"
+      ]
+    },
+    {
+      "id": "RUT.1.21",
+      "number": 21,
+      "text": "Pełna wyszłam, a PAN sprowadził mnie pustą. Dlaczego nazywacie mnie Noemi, skoro PAN wystąpił przeciw mnie, a Szaddaj wyrządził mi zło?",
+      "sourceRefs": [
+        "orig.RUT.1.21"
+      ]
+    },
+    {
+      "id": "RUT.1.22",
+      "number": 22,
+      "text": "Tak wróciła Noemi, a z nią Rut Moabitka, jej synowa, która wróciła z pól Moabu. Przyszły do Betlejem na początku żniw jęczmienia.",
+      "sourceRefs": [
+        "orig.RUT.1.22"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.RUT.1.1",
+      "verseNumber": 1,
+      "text": "וַיְהִי בִּימֵי שְׁפֹט הַשֹּׁפְטִים וַיְהִי רָעָב בָּאָרֶץ וַיֵּלֶךְ אִישׁ מִבֵּית לֶחֶם יְהוּדָה לָגוּר בִּשְׂדֵי מוֹאָב הוּא וְאִשְׁתּוֹ וּשְׁנֵי בָנָֽיו ׃ Lematy: וַיְהִי (1961); בִּימֵי (3117); שְׁפֹט (8199); הַשֹּׁפְטִים (8199); וַיְהִי (1961); רָעָב (7458); בָּאָרֶץ (776); וַיֵּלֶךְ (3212); אִישׁ (376); מִבֵּית (1035); לֶחֶם (1035); יְהוּדָה (3063); לָגוּר (1481); בִּשְׂדֵי (7704); מוֹאָב (4124); הוּא (1931); וְאִשְׁתּוֹ (802); וּשְׁנֵי (8147); בָנָֽיו (1121)."
+    },
+    {
+      "id": "orig.RUT.1.2",
+      "verseNumber": 2,
+      "text": "וְשֵׁם הָאִישׁ אֱֽלִימֶלֶךְ וְשֵׁם אִשְׁתּוֹ נָעֳמִי וְשֵׁם שְׁנֵֽי בָנָיו מַחְלוֹן וְכִלְיוֹן אֶפְרָתִים מִבֵּית לֶחֶם יְהוּדָה וַיָּבֹאוּ שְׂדֵי מוֹאָב וַיִּֽהְיוּ שָֽׁם ׃ Lematy: וְשֵׁם (8034); הָאִישׁ (376); אֱֽלִימֶלֶךְ (458); וְשֵׁם (8034); אִשְׁתּוֹ (802); נָעֳמִי (5281); וְשֵׁם (8034); שְׁנֵֽי (8147); בָנָיו (1121); מַחְלוֹן (4248); וְכִלְיוֹן (3630); אֶפְרָתִים (673); מִבֵּית (1035); לֶחֶם (1035); יְהוּדָה (3063); וַיָּבֹאוּ (935); שְׂדֵי (7704); מוֹאָב (4124); וַיִּֽהְיוּ (1961); שָֽׁם (8033)."
+    },
+    {
+      "id": "orig.RUT.1.3",
+      "verseNumber": 3,
+      "text": "וַיָּמָת אֱלִימֶלֶךְ אִישׁ נָעֳמִי וַתִּשָּׁאֵר הִיא וּשְׁנֵי בָנֶֽיהָ ׃ Lematy: וַיָּמָת (4191); אֱלִימֶלֶךְ (458); אִישׁ (376); נָעֳמִי (5281); וַתִּשָּׁאֵר (7604); הִיא (1931); וּשְׁנֵי (8147); בָנֶֽיהָ (1121)."
+    },
+    {
+      "id": "orig.RUT.1.4",
+      "verseNumber": 4,
+      "text": "וַיִּשְׂאוּ לָהֶם נָשִׁים מֹֽאֲבִיּוֹת שֵׁם הָֽאַחַת עָרְפָּה וְשֵׁם הַשֵּׁנִית רוּת וַיֵּשְׁבוּ שָׁם כְּעֶשֶׂר שָׁנִֽים ׃ Lematy: וַיִּשְׂאוּ (5375); לָהֶם (—); נָשִׁים (802); מֹֽאֲבִיּוֹת (4125); שֵׁם (8034); הָֽאַחַת (259); עָרְפָּה (6204); וְשֵׁם (8034); הַשֵּׁנִית (8145); רוּת (7327); וַיֵּשְׁבוּ (3427); שָׁם (8033); כְּעֶשֶׂר (6235); שָׁנִֽים (8141)."
+    },
+    {
+      "id": "orig.RUT.1.5",
+      "verseNumber": 5,
+      "text": "וַיָּמוּתוּ גַם שְׁנֵיהֶם מַחְלוֹן וְכִלְיוֹן וַתִּשָּׁאֵר הָֽאִשָּׁה מִשְּׁנֵי יְלָדֶיהָ וּמֵאִישָֽׁהּ ׃ Lematy: וַיָּמוּתוּ (4191); גַם (1571); שְׁנֵיהֶם (8147); מַחְלוֹן (4248); וְכִלְיוֹן (3630); וַתִּשָּׁאֵר (7604); הָֽאִשָּׁה (802); מִשְּׁנֵי (8147); יְלָדֶיהָ (3206); וּמֵאִישָֽׁהּ (376)."
+    },
+    {
+      "id": "orig.RUT.1.6",
+      "verseNumber": 6,
+      "text": "וַתָּקָם הִיא וְכַלֹּתֶיהָ וַתָּשָׁב מִשְּׂדֵי מוֹאָב כִּי שָֽׁמְעָה בִּשְׂדֵה מוֹאָב כִּֽי פָקַד יְהוָה אֶת עַמּוֹ לָתֵת לָהֶם לָֽחֶם ׃ Lematy: וַתָּקָם (6965); הִיא (1931); וְכַלֹּתֶיהָ (3618); וַתָּשָׁב (7725); מִשְּׂדֵי (7704); מוֹאָב (4124); כִּי (3588); שָֽׁמְעָה (8085); בִּשְׂדֵה (7704); מוֹאָב (4124); כִּֽי (3588); פָקַד (6485); יְהוָה (3068); אֶת (853); עַמּוֹ (5971); לָתֵת (5414); לָהֶם (—); לָֽחֶם (3899)."
+    },
+    {
+      "id": "orig.RUT.1.7",
+      "verseNumber": 7,
+      "text": "וַתֵּצֵא מִן הַמָּקוֹם אֲשֶׁר הָיְתָה שָׁמָּה וּשְׁתֵּי כַלֹּתֶיהָ עִמָּהּ וַתֵּלַכְנָה בַדֶּרֶךְ לָשׁוּב אֶל אֶרֶץ יְהוּדָֽה ׃ Lematy: וַתֵּצֵא (3318); מִן (4480); הַמָּקוֹם (4725); אֲשֶׁר (834); הָיְתָה (1961); שָׁמָּה (8033); וּשְׁתֵּי (8147); כַלֹּתֶיהָ (3618); עִמָּהּ (5973); וַתֵּלַכְנָה (3212); בַדֶּרֶךְ (1870); לָשׁוּב (7725); אֶל (413); אֶרֶץ (776); יְהוּדָֽה (3063)."
+    },
+    {
+      "id": "orig.RUT.1.8",
+      "verseNumber": 8,
+      "text": "וַתֹּאמֶר נָעֳמִי לִשְׁתֵּי כַלֹּתֶיהָ לֵכְנָה שֹּׁבְנָה אִשָּׁה לְבֵית אִמָּהּ יעשה יַעַשׂ יְהוָה עִמָּכֶם חֶסֶד כַּאֲשֶׁר עֲשִׂיתֶם עִם הַמֵּתִים וְעִמָּדִֽי ׃ Lematy: וַתֹּאמֶר (559); נָעֳמִי (5281); לִשְׁתֵּי (8147); כַלֹּתֶיהָ (3618); לֵכְנָה (3212); שֹּׁבְנָה (7725); אִשָּׁה (802); לְבֵית (1004); אִמָּהּ (517); יעשה (6213); יַעַשׂ (6213); יְהוָה (3068); עִמָּכֶם (5973); חֶסֶד (2617); כַּאֲשֶׁר (834); עֲשִׂיתֶם (6213); עִם (5973); הַמֵּתִים (4191); וְעִמָּדִֽי (5973)."
+    },
+    {
+      "id": "orig.RUT.1.9",
+      "verseNumber": 9,
+      "text": "יִתֵּן יְהוָה לָכֶם וּמְצֶאןָ מְנוּחָה אִשָּׁה בֵּית אִישָׁהּ וַתִּשַּׁק לָהֶן וַתִּשֶּׂאנָה קוֹלָן וַתִּבְכֶּֽינָה ׃ Lematy: יִתֵּן (5414); יְהוָה (3068); לָכֶם (—); וּמְצֶאןָ (4672); מְנוּחָה (4496); אִשָּׁה (802); בֵּית (1004); אִישָׁהּ (376); וַתִּשַּׁק (5401); לָהֶן (—); וַתִּשֶּׂאנָה (5375); קוֹלָן (6963); וַתִּבְכֶּֽינָה (1058)."
+    },
+    {
+      "id": "orig.RUT.1.10",
+      "verseNumber": 10,
+      "text": "וַתֹּאמַרְנָה לָּהּ כִּי אִתָּךְ נָשׁוּב לְעַמֵּֽךְ ׃ Lematy: וַתֹּאמַרְנָה (559); לָּהּ (—); כִּי (3588); אִתָּךְ (854); נָשׁוּב (7725); לְעַמֵּֽךְ (5971)."
+    },
+    {
+      "id": "orig.RUT.1.11",
+      "verseNumber": 11,
+      "text": "וַתֹּאמֶר נָעֳמִי שֹׁבְנָה בְנֹתַי לָמָּה תֵלַכְנָה עִמִּי הַֽעֽוֹד לִי בָנִים בְּֽמֵעַי וְהָיוּ לָכֶם לַאֲנָשִֽׁים ׃ Lematy: וַתֹּאמֶר (559); נָעֳמִי (5281); שֹׁבְנָה (7725); בְנֹתַי (1323); לָמָּה (4100); תֵלַכְנָה (3212); עִמִּי (5973); הַֽעֽוֹד (5750); לִי (—); בָנִים (1121); בְּֽמֵעַי (4578); וְהָיוּ (1961); לָכֶם (—); לַאֲנָשִֽׁים (376)."
+    },
+    {
+      "id": "orig.RUT.1.12",
+      "verseNumber": 12,
+      "text": "שֹׁבְנָה בְנֹתַי לֵכְןָ כִּי זָקַנְתִּי מִהְיוֹת לְאִישׁ כִּי אָמַרְתִּי יֶשׁ לִי תִקְוָה גַּם הָיִיתִי הַלַּיְלָה לְאִישׁ וְגַם יָלַדְתִּי בָנִֽים ׃ Lematy: שֹׁבְנָה (7725); בְנֹתַי (1323); לֵכְןָ (3212); כִּי (3588); זָקַנְתִּי (2204); מִהְיוֹת (1961); לְאִישׁ (376); כִּי (3588); אָמַרְתִּי (559); יֶשׁ (3426); לִי (—); תִקְוָה (8615); גַּם (1571); הָיִיתִי (1961); הַלַּיְלָה (3915); לְאִישׁ (376); וְגַם (1571); יָלַדְתִּי (3205); בָנִֽים (1121)."
+    },
+    {
+      "id": "orig.RUT.1.13",
+      "verseNumber": 13,
+      "text": "הֲלָהֵן תְּשַׂבֵּרְנָה עַד אֲשֶׁר יִגְדָּלוּ הֲלָהֵן תֵּֽעָגֵנָה לְבִלְתִּי הֱיוֹת לְאִישׁ אַל בְּנֹתַי כִּֽי מַר לִי מְאֹד מִכֶּם כִּֽי יָצְאָה בִי יַד יְהוָֽה ׃ Lematy: הֲלָהֵן (3860); תְּשַׂבֵּרְנָה (7663); עַד (5704); אֲשֶׁר (834); יִגְדָּלוּ (1431); הֲלָהֵן (3860); תֵּֽעָגֵנָה (5702); לְבִלְתִּי (1115); הֱיוֹת (1961); לְאִישׁ (376); אַל (408); בְּנֹתַי (1323); כִּֽי (3588); מַר (4843); לִי (—); מְאֹד (3966); מִכֶּם (4480); כִּֽי (3588); יָצְאָה (3318); בִי (—); יַד (3027); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.RUT.1.14",
+      "verseNumber": 14,
+      "text": "וַתִּשֶּׂנָה קוֹלָן וַתִּבְכֶּינָה עוֹד וַתִּשַּׁק עָרְפָּה לַחֲמוֹתָהּ וְרוּת דָּבְקָה בָּֽהּ ׃ Lematy: וַתִּשֶּׂנָה (5375); קוֹלָן (6963); וַתִּבְכֶּינָה (1058); עוֹד (5750); וַתִּשַּׁק (5401); עָרְפָּה (6204); לַחֲמוֹתָהּ (2545); וְרוּת (7327); דָּבְקָה (1692); בָּֽהּ (—)."
+    },
+    {
+      "id": "orig.RUT.1.15",
+      "verseNumber": 15,
+      "text": "וַתֹּאמֶר הִנֵּה שָׁבָה יְבִמְתֵּךְ אֶל עַמָּהּ וְאֶל אֱלֹהֶיהָ שׁוּבִי אַחֲרֵי יְבִמְתֵּֽךְ ׃ Lematy: וַתֹּאמֶר (559); הִנֵּה (2009); שָׁבָה (7725); יְבִמְתֵּךְ (2994); אֶל (413); עַמָּהּ (5971); וְאֶל (413); אֱלֹהֶיהָ (430); שׁוּבִי (7725); אַחֲרֵי (310); יְבִמְתֵּֽךְ (2994)."
+    },
+    {
+      "id": "orig.RUT.1.16",
+      "verseNumber": 16,
+      "text": "וַתֹּאמֶר רוּת אַל תִּפְגְּעִי בִי לְעָזְבֵךְ לָשׁוּב מֵאַחֲרָיִךְ כִּי אֶל אֲשֶׁר תֵּלְכִי אֵלֵךְ וּבַאֲשֶׁר תָּלִינִי אָלִין עַמֵּךְ עַמִּי וֵאלֹהַיִךְ אֱלֹהָֽי ׃ Lematy: וַתֹּאמֶר (559); רוּת (7327); אַל (408); תִּפְגְּעִי (6293); בִי (—); לְעָזְבֵךְ (5800); לָשׁוּב (7725); מֵאַחֲרָיִךְ (310); כִּי (3588); אֶל (413); אֲשֶׁר (834); תֵּלְכִי (3212); אֵלֵךְ (3212); וּבַאֲשֶׁר (834); תָּלִינִי (3885); אָלִין (3885); עַמֵּךְ (5971); עַמִּי (5971); וֵאלֹהַיִךְ (430); אֱלֹהָֽי (430)."
+    },
+    {
+      "id": "orig.RUT.1.17",
+      "verseNumber": 17,
+      "text": "בַּאֲשֶׁר תָּמוּתִי אָמוּת וְשָׁם אֶקָּבֵר כֹּה יַעֲשֶׂה יְהוָה לִי וְכֹה יֹסִיף כִּי הַמָּוֶת יַפְרִיד בֵּינִי וּבֵינֵֽךְ ׃ Lematy: בַּאֲשֶׁר (834); תָּמוּתִי (4191); אָמוּת (4191); וְשָׁם (8033); אֶקָּבֵר (6912); כֹּה (3541); יַעֲשֶׂה (6213); יְהוָה (3068); לִי (—); וְכֹה (3541); יֹסִיף (3254); כִּי (3588); הַמָּוֶת (4194); יַפְרִיד (6504); בֵּינִי (996); וּבֵינֵֽךְ (996)."
+    },
+    {
+      "id": "orig.RUT.1.18",
+      "verseNumber": 18,
+      "text": "וַתֵּרֶא כִּֽי מִתְאַמֶּצֶת הִיא לָלֶכֶת אִתָּהּ וַתֶּחְדַּל לְדַבֵּר אֵלֶֽיהָ ׃ Lematy: וַתֵּרֶא (7200); כִּֽי (3588); מִתְאַמֶּצֶת (553); הִיא (1931); לָלֶכֶת (3212); אִתָּהּ (854); וַתֶּחְדַּל (2308); לְדַבֵּר (1696); אֵלֶֽיהָ (413)."
+    },
+    {
+      "id": "orig.RUT.1.19",
+      "verseNumber": 19,
+      "text": "וַתֵּלַכְנָה שְׁתֵּיהֶם עַד בֹּאָנָה בֵּית לָחֶם וַיְהִי כְּבֹאָנָה בֵּית לֶחֶם וַתֵּהֹם כָּל הָעִיר עֲלֵיהֶן וַתֹּאמַרְנָה הֲזֹאת נָעֳמִֽי ׃ Lematy: וַתֵּלַכְנָה (3212); שְׁתֵּיהֶם (8147); עַד (5704); בֹּאָנָה (935); בֵּית (1035); לָחֶם (1035); וַיְהִי (1961); כְּבֹאָנָה (935); בֵּית (1035); לֶחֶם (1035); וַתֵּהֹם (1949); כָּל (3605); הָעִיר (5892); עֲלֵיהֶן (5921); וַתֹּאמַרְנָה (559); הֲזֹאת (2063); נָעֳמִֽי (5281)."
+    },
+    {
+      "id": "orig.RUT.1.20",
+      "verseNumber": 20,
+      "text": "וַתֹּאמֶר אֲלֵיהֶן אַל תִּקְרֶאנָה לִי נָעֳמִי קְרֶאןָ לִי מָרָא כִּי הֵמַר שַׁדַּי לִי מְאֹֽד ׃ Lematy: וַתֹּאמֶר (559); אֲלֵיהֶן (413); אַל (408); תִּקְרֶאנָה (7121); לִי (—); נָעֳמִי (5281); קְרֶאןָ (7121); לִי (—); מָרָא (4755); כִּי (3588); הֵמַר (4843); שַׁדַּי (7706); לִי (—); מְאֹֽד (3966)."
+    },
+    {
+      "id": "orig.RUT.1.21",
+      "verseNumber": 21,
+      "text": "אֲנִי מְלֵאָה הָלַכְתִּי וְרֵיקָם הֱשִׁיבַנִי יְהוָה לָמָּה תִקְרֶאנָה לִי נָעֳמִי וַֽיהוָה עָנָה בִי וְשַׁדַּי הֵרַֽע לִֽי ׃ Lematy: אֲנִי (589); מְלֵאָה (4392); הָלַכְתִּי (1980); וְרֵיקָם (7387); הֱשִׁיבַנִי (7725); יְהוָה (3068); לָמָּה (4100); תִקְרֶאנָה (7121); לִי (—); נָעֳמִי (5281); וַֽיהוָה (3068); עָנָה (6030); בִי (—); וְשַׁדַּי (7706); הֵרַֽע (7489); לִֽי (—)."
+    },
+    {
+      "id": "orig.RUT.1.22",
+      "verseNumber": 22,
+      "text": "וַתָּשָׁב נָעֳמִי וְרוּת הַמּוֹאֲבִיָּה כַלָּתָהּ עִמָּהּ הַשָּׁבָה מִשְּׂדֵי מוֹאָב וְהֵמָּה בָּאוּ בֵּית לֶחֶם בִּתְחִלַּת קְצִיר שְׂעֹרִֽים ׃ Lematy: וַתָּשָׁב (7725); נָעֳמִי (5281); וְרוּת (7327); הַמּוֹאֲבִיָּה (4125); כַלָּתָהּ (3618); עִמָּהּ (5973); הַשָּׁבָה (7725); מִשְּׂדֵי (7704); מוֹאָב (4124); וְהֵמָּה (1992); בָּאוּ (935); בֵּית (1035); לֶחֶם (1035); בִּתְחִלַּת (8462); קְצִיר (7105); שְׂעֹרִֽים (8184)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.RUT.1",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: głód w dniach sędziów i wyjście z Betlejem na pola Moabu → imiona Elimeleka, Noemi, Machlona i Kiliona → śmierć Elimeleka, małżeństwa synów z Moabitkami Orpą i Rut, około dziesięciu lat pobytu → śmierć obu synów → wieść, że PAN nawiedził swój lud, aby dać mu chleb, i droga powrotu do ziemi Judy → błogosławieństwo Noemi dla synowych i jej argument, że nie ma synów dla nich na mężów → Orpa wraca, Rut przylgnie do teściowej i wyznaje: twój lud moim ludem, twój Bóg moim Bogiem → przybycie do Betlejem, poruszenie miasta, imię Mara zamiast Noemi → początek żniw jęczmienia.\n- בִּימֵי שְׁפֹט הַשֹּׁפְטִים (werset pierwszy) oddano „W dniach, gdy sędziowie sprawowali sąd” — karta decyzji; לָגוּר בִּשְׂדֵי מוֹאָב „aby mieszkać jako przybysz na polach Moabu” — karty decyzji o גּוּר i שָׂדֶה.\n- אֶפְרָתִים (werset drugi) oddano „Efratejczykami” — określenie rodowe/miejscowe przy Betlejem, bez dopisywania wyjaśnienia w Przekładzie.\n- כְּעֶשֶׂר שָׁנִים (werset czwarty) oddano „około dziesięciu lat” — liczba słownie.\n- וַתִּשָּׁאֵר הָאִשָּׁה מִשְּׁנֵי יְלָדֶיהָ וּמֵאִישָׁהּ (werset piąty) oddano „kobieta pozostała bez swoich dwóch dzieci i bez męża” — przyimek מִן w znaczeniu pozbawienia.\n- פָּקַד יְהוָה אֶת־עַמּוֹ לָתֵת לָהֶם לָחֶם (werset szósty) oddano „PAN nawiedził swój lud, aby dać mu chleb” — karta decyzji o פָּקַד.\n- יַעַשׂ יְהוָה עִמָּכֶם חֶסֶד (werset ósmy, qere) oddano „Niech PAN okaże wam wierną łaskę” — osobna karta YELLOW dla tego wystąpienia חֶסֶד; zaimki hebrajskie są tu w formie męskiej (עִמָּכֶם, עֲשִׂיתֶם) mimo zwrotu do dwóch kobiet, czego Przekład nie odtwarza; ketiw יעשה / qere יַעַשׂ — karta decyzji.\n- וּמְצֶאןָ מְנוּחָה (werset dziewiąty) oddano „abyście znalazły odpoczynek” — karta decyzji o מְנוּחָה.\n- כִּי אִתָּךְ נָשׁוּב (werset dziesiąty) oddano „Z tobą wrócimy” — karta decyzji o sile כִּי w tej odpowiedzi.\n- הַעוֹד לִי בָנִים בְּמֵעַי (werset jedenasty) oddano „Czy mam jeszcze synów w moim łonie” — dosłownie „we wnętrznościach”.\n- יֶשׁ־לִי תִקְוָה (werset dwunasty) oddano „mam nadzieję”; zdanie warunkowe o tej nocy i urodzeniu synów oddano jako przypuszczenie, bez dopisywania treści.\n- מַר־לִי מְאֹד מִכֶּם (werset trzynasty) oddano „bardzo gorzko jest mi z waszego powodu” — karta decyzji (możliwe też „bardziej niż wam”); יָצְאָה בִי יַד יְהוָה „ręka PANA wyszła przeciw mnie”.\n- וְרוּת דָּבְקָה בָּהּ (werset czternasty) oddano „lecz Rut przylgnęła do niej” — ten sam czasownik דָּבַק wraca w rozdziale drugim o trzymaniu się ludzi Boaza.\n- יְבִמְתֵּךְ (werset piętnasty) oddano „twoja bratowa” — karta decyzji; אֶל־אֱלֹהֶיהָ „do swoich bogów” (liczba mnoga, bez rozstrzygania w Przekładzie).\n- אַל־תִּפְגְּעִי בִי (werset szesnasty) oddano „Nie nalegaj na mnie” — karta decyzji o פָּגַע; עַמֵּךְ עַמִּי וֵאלֹהַיִךְ אֱלֹהָי „Twój lud będzie moim ludem, a twój Bóg moim Bogiem” — czasownik „będzie” dodany dla składni polskiej, w hebrajskim zdanie nominalne.\n- כֹּה יַעֲשֶׂה יְהוָה לִי וְכֹה יוֹסִיף (werset siedemnasty) oddano „Tak niech mi uczyni PAN i tak niech doda” — formuła przysięgi bez nazwania kary, zachowana bez dopowiedzenia; כִּי הַמָּוֶת יַפְרִיד „tylko śmierć rozdzieli” — karta decyzji.\n- מִתְאַמֶּצֶת הִיא לָלֶכֶת אִתָּהּ (werset osiemnasty) oddano „mocno postanowiła iść z nią”.\n- וַתֵּהֹם כָּל־הָעִיר עֲלֵיהֶן (werset dziewiętnasty) oddano „całe miasto poruszyło się z ich powodu”; podmiot czasownika „mówiono” jest w hebrajskim żeński mnogi bez rzeczownika, Przekład nie dopisuje „kobiety”.\n- מָרָא (werset dwudziesty) oddano „Mara”, a הֵמַר שַׁדַּי לִי מְאֹד „Szaddaj bardzo mnie zgorzknił” — gra słów Noemi/Mara/gorzkość odnotowana tu, nie w Przekładzie; karty decyzji o שַׁדַּי.\n- אֲנִי מְלֵאָה הָלַכְתִּי וְרֵיקָם הֱשִׁיבַנִי יְהוָה (werset dwudziesty pierwszy) oddano „Pełna wyszłam, a PAN sprowadził mnie pustą”; וַיהוָה עָנָה בִי „PAN wystąpił przeciw mnie” — karta decyzji o עָנָה; וְשַׁדַּי הֵרַע לִי „a Szaddaj wyrządził mi zło”.\n- בִּתְחִלַּת קְצִיר שְׂעֹרִים (werset dwudziesty drugi) oddano „na początku żniw jęczmienia” — punkt czasowy łączący rozdział pierwszy z drugim.\n- אַשְׁרֵי nie występuje w tym rozdziale; חֶסֶד występuje jeden raz: werset ósmy.\n\n---\n\nKarty decyzji\n\n1. שְׁפֹט הַשֹּׁפְטִים (werset pierwszy). A) „gdy sędziowie sprawowali sąd” (rekomenduję) czy B) „w dniach sądzenia sędziów” dosłownie czy C) „gdy rządzili sędziowie”? Status: YELLOW.\n2. לָגוּר (werset pierwszy). A) „mieszkać jako przybysz” (rekomenduję) czy B) „przebywać czasowo” czy C) „żyć na obczyźnie”? Status: YELLOW.\n3. שָׂדֶה / שְׂדֵי מוֹאָב (wersety pierwszy, drugi, szósty, dwudziesty drugi). A) „pola Moabu” (rekomenduję; wiernie rzeczownikowi) czy B) „kraj Moabu” (idiomatycznie) czy C) „ziemia Moabu”? Status: YELLOW.\n4. פָּקַד (werset szósty). A) „nawiedził” (rekomenduję) czy B) „zatroszczył się o” czy C) „wejrzał na”? Status: YELLOW.\n5. חֶסֶד (werset ósmy: יַעַשׂ יְהוָה עִמָּכֶם חֶסֶד). A) „wierna łaska” (rekomenduję; propozycja w Przekładzie, odpowiednik nieujednolicony) czy B) „łaskawość” czy C) „miłosierdzie” czy D) „wierna miłość przymierza”? Status: YELLOW.\n6. Ketiw/qere יעשה / יַעַשׂ (werset ósmy). A) za qere: „Niech PAN okaże” (rekomenduję) czy B) za ketiw: „PAN okaże”? Status: YELLOW.\n7. מְנוּחָה (werset dziewiąty). A) „odpoczynek” (rekomenduję) czy B) „spokój” czy C) „bezpieczne miejsce”? Status: YELLOW.\n8. כִּי (werset dziesiąty). A) bez osobnego odpowiednika: „Z tobą wrócimy” (rekomenduję) czy B) „Nie, z tobą wrócimy” czy C) „Zaprawdę, z tobą wrócimy”? Status: YELLOW.\n9. מַר־לִי מְאֹד מִכֶּם (werset trzynasty). A) „bardzo gorzko jest mi z waszego powodu” (rekomenduję) czy B) „bardziej gorzko jest mi niż wam”? Status: YELLOW.\n10. יְבָמָה (werset piętnasty). A) „bratowa” (rekomenduję) czy B) „szwagierka” czy C) „żona brata twego męża” opisowo? Status: YELLOW.\n11. אַל־תִּפְגְּעִי בִי (werset szesnasty). A) „Nie nalegaj na mnie” (rekomenduję) czy B) „Nie nastawaj na mnie” czy C) „Nie sprzeciwiaj mi się”? Status: YELLOW.\n12. כִּי הַמָּוֶת יַפְרִיד (werset siedemnasty). A) „tylko śmierć rozdzieli” (rekomenduję) czy B) „jeśli nie śmierć rozdzieli” czy C) „gdyż śmierć rozdzieli”? Status: YELLOW.\n13. שַׁדַּי (wersety dwudziesty i dwudziesty pierwszy). A) transliteracja „Szaddaj” (rekomenduję) czy B) „Wszechmogący”? Status: YELLOW.\n14. עָנָה בִי (werset dwudziesty pierwszy). A) „wystąpił przeciw mnie” (rekomenduję) czy B) „zaświadczył przeciw mnie” czy C) „poniżył mnie”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapis ketiw/qere w wersecie ósmym odnotowany w warstwach Oryginału i Głębi oraz na karcie decyzji.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy Ruth.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 22; wersety Przekładu: 22; wersety Oryginału: 22; wystąpienia חֶסֶד: 1 (werset ósmy, z osobną kartą YELLOW); ketiw/qere w wersecie ósmym sprawdzony w drugim porównaniu ze źródłem.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.RUT.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział pierwszy prowadzi od głodu i grobów na obcej ziemi do drogi powrotu, na której Rut przylgnie do Noemi słowami o wspólnym ludzie i wspólnym Bogu. Noemi wraca „pusta” i prosi, by nazywać ją Mara, a jednak przybywa do Betlejem na początku żniw jęczmienia.\n\nPytania: Przy kim trwam, gdy droga prowadzi przez stratę? Czy potrafię nazwać swój ból uczciwie przed Bogiem i ludźmi?\n\nGest na dziś: zostań przy jednej osobie w jej trudnym powrocie — obecnością, nie radą.\n\nModlitwa: PANIE, gdy wracam pusty, prowadź mnie drogą, na której znów zaczyna się żniwo. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

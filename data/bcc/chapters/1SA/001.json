@@ -1,0 +1,447 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "1SA",
+  "slug": "1-samuela",
+  "bookName": "Pierwsza Księga Samuela",
+  "shortRef": "1 Sm 1",
+  "chapter": 1,
+  "chapterTitle": "Pierwsza Księga Samuela — Rozdział 1",
+  "expectedVerseCount": 28,
+  "edition": "bcc-pl",
+  "revision": "0.22.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-JDG20-21-RUT1-4-1SA1-4"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/1-samuela/1/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Elkana, Anna i Peninna",
+      "startVerse": 1,
+      "endVerse": 2
+    },
+    {
+      "title": "Coroczna ofiara w Szilo",
+      "startVerse": 3,
+      "endVerse": 8
+    },
+    {
+      "title": "Modlitwa Anny i jej ślub",
+      "startVerse": 9,
+      "endVerse": 11
+    },
+    {
+      "title": "Eli i Anna",
+      "startVerse": 12,
+      "endVerse": 18
+    },
+    {
+      "title": "Narodziny Samuela",
+      "startVerse": 19,
+      "endVerse": 20
+    },
+    {
+      "title": "Anna zostaje z chłopcem",
+      "startVerse": 21,
+      "endVerse": 23
+    },
+    {
+      "title": "Samuel przyprowadzony do Szilo",
+      "startVerse": 24,
+      "endVerse": 28
+    }
+  ],
+  "verses": [
+    {
+      "id": "1SA.1.1",
+      "number": 1,
+      "text": "Był pewien człowiek z Ramataim-Cofim, z gór Efraima, a imię jego Elkana, syn Jerochama, syna Elihu, syna Tochu, syna Sufa, Efratyta.",
+      "sourceRefs": [
+        "orig.1SA.1.1"
+      ]
+    },
+    {
+      "id": "1SA.1.2",
+      "number": 2,
+      "text": "Miał dwie żony: imię jednej Anna, a imię drugiej Peninna. Peninna miała dzieci, a Anna nie miała dzieci.",
+      "sourceRefs": [
+        "orig.1SA.1.2"
+      ]
+    },
+    {
+      "id": "1SA.1.3",
+      "number": 3,
+      "text": "Ten człowiek co roku wchodził ze swojego miasta, aby oddać pokłon i złożyć ofiarę PANU Zastępów w Szilo. Tam dwaj synowie Elego, Chofni i Pinchas, byli kapłanami PANA.",
+      "sourceRefs": [
+        "orig.1SA.1.3"
+      ]
+    },
+    {
+      "id": "1SA.1.4",
+      "number": 4,
+      "text": "A gdy nadszedł dzień, Elkana składał ofiarę i dawał porcje Peninnie, swojej żonie, oraz wszystkim jej synom i córkom;",
+      "sourceRefs": [
+        "orig.1SA.1.4"
+      ]
+    },
+    {
+      "id": "1SA.1.5",
+      "number": 5,
+      "text": "Annie zaś dawał jedną podwójną porcję, gdyż miłował Annę, a PAN zamknął jej łono.",
+      "sourceRefs": [
+        "orig.1SA.1.5"
+      ]
+    },
+    {
+      "id": "1SA.1.6",
+      "number": 6,
+      "text": "A jej rywalka bardzo ją dręczyła, aby ją rozdrażnić, gdyż PAN zamknął jej łono.",
+      "sourceRefs": [
+        "orig.1SA.1.6"
+      ]
+    },
+    {
+      "id": "1SA.1.7",
+      "number": 7,
+      "text": "Tak czynił rok w rok: ilekroć wchodziła do domu PANA, tamta ją dręczyła; ona zaś płakała i nie jadła.",
+      "sourceRefs": [
+        "orig.1SA.1.7"
+      ]
+    },
+    {
+      "id": "1SA.1.8",
+      "number": 8,
+      "text": "Elkana, jej mąż, mówił do niej: Anno, dlaczego płaczesz? Dlaczego nie jesz? Dlaczego twoje serce jest smutne? Czy ja nie jestem dla ciebie lepszy niż dziesięciu synów?",
+      "sourceRefs": [
+        "orig.1SA.1.8"
+      ]
+    },
+    {
+      "id": "1SA.1.9",
+      "number": 9,
+      "text": "Po tym, jak jadła i piła w Szilo, Anna wstała, a Eli, kapłan, siedział na krześle przy odrzwiach świątyni PANA.",
+      "sourceRefs": [
+        "orig.1SA.1.9"
+      ]
+    },
+    {
+      "id": "1SA.1.10",
+      "number": 10,
+      "text": "Ona zaś, z goryczą duszy, modliła się do PANA i gorzko płakała.",
+      "sourceRefs": [
+        "orig.1SA.1.10"
+      ]
+    },
+    {
+      "id": "1SA.1.11",
+      "number": 11,
+      "text": "I złożyła ślub, mówiąc: PANIE Zastępów, jeśli naprawdę spojrzysz na udrękę swojej służebnicy, wspomnisz mnie i nie zapomnisz swojej służebnicy, i dasz swojej służebnicy potomka płci męskiej, to oddam go PANU na wszystkie dni jego życia, a brzytwa nie przejdzie po jego głowie.",
+      "sourceRefs": [
+        "orig.1SA.1.11"
+      ]
+    },
+    {
+      "id": "1SA.1.12",
+      "number": 12,
+      "text": "Gdy długo modliła się przed PANEM, Eli przyglądał się jej ustom.",
+      "sourceRefs": [
+        "orig.1SA.1.12"
+      ]
+    },
+    {
+      "id": "1SA.1.13",
+      "number": 13,
+      "text": "Anna zaś mówiła w swoim sercu; tylko jej wargi się poruszały, a jej głosu nie było słychać, więc Eli uważał ją za pijaną.",
+      "sourceRefs": [
+        "orig.1SA.1.13"
+      ]
+    },
+    {
+      "id": "1SA.1.14",
+      "number": 14,
+      "text": "Eli rzekł do niej: Jak długo będziesz pijana? Odstaw od siebie swoje wino.",
+      "sourceRefs": [
+        "orig.1SA.1.14"
+      ]
+    },
+    {
+      "id": "1SA.1.15",
+      "number": 15,
+      "text": "Anna odpowiedziała: Nie, mój panie; jestem kobietą strapioną na duchu; wina ani mocnego napoju nie piłam, lecz wylałam moją duszę przed PANEM.",
+      "sourceRefs": [
+        "orig.1SA.1.15"
+      ]
+    },
+    {
+      "id": "1SA.1.16",
+      "number": 16,
+      "text": "Nie uważaj swojej służebnicy za córkę Beliala, gdyż z wielkiego zmartwienia i żalu mówiłam aż dotąd.",
+      "sourceRefs": [
+        "orig.1SA.1.16"
+      ]
+    },
+    {
+      "id": "1SA.1.17",
+      "number": 17,
+      "text": "Eli odpowiedział: Idź w pokoju, a Bóg Izraela spełni prośbę, którą do Niego zaniosłaś.",
+      "sourceRefs": [
+        "orig.1SA.1.17"
+      ]
+    },
+    {
+      "id": "1SA.1.18",
+      "number": 18,
+      "text": "Rzekła: Oby twoja służebnica znalazła łaskę w twoich oczach. Potem kobieta odeszła swoją drogą, jadła, a jej twarz nie była już taka jak wcześniej.",
+      "sourceRefs": [
+        "orig.1SA.1.18"
+      ]
+    },
+    {
+      "id": "1SA.1.19",
+      "number": 19,
+      "text": "Wstali wcześnie rano, oddali pokłon przed PANEM, wrócili i przyszli do swojego domu w Ramie. Elkana poznał Annę, swoją żonę, a PAN wspomniał ją.",
+      "sourceRefs": [
+        "orig.1SA.1.19"
+      ]
+    },
+    {
+      "id": "1SA.1.20",
+      "number": 20,
+      "text": "Po upływie czasu Anna poczęła i urodziła syna, i nadała mu imię Samuel, gdyż mówiła: Od PANA go wyprosiłam.",
+      "sourceRefs": [
+        "orig.1SA.1.20"
+      ]
+    },
+    {
+      "id": "1SA.1.21",
+      "number": 21,
+      "text": "Mąż Elkana i cały jego dom poszli złożyć PANU doroczną ofiarę oraz swój ślub.",
+      "sourceRefs": [
+        "orig.1SA.1.21"
+      ]
+    },
+    {
+      "id": "1SA.1.22",
+      "number": 22,
+      "text": "Anna zaś nie poszła, gdyż rzekła swojemu mężowi: Gdy chłopiec zostanie odstawiony od piersi, przyprowadzę go, aby ukazał się przed obliczem PANA i pozostał tam na zawsze.",
+      "sourceRefs": [
+        "orig.1SA.1.22"
+      ]
+    },
+    {
+      "id": "1SA.1.23",
+      "number": 23,
+      "text": "Elkana, jej mąż, rzekł do niej: Czyń, co dobre w twoich oczach; zostań, aż go odstawisz od piersi. Oby tylko PAN spełnił swoje słowo. Kobieta więc została i karmiła swojego syna, aż go odstawiła.",
+      "sourceRefs": [
+        "orig.1SA.1.23"
+      ]
+    },
+    {
+      "id": "1SA.1.24",
+      "number": 24,
+      "text": "Gdy go odstawiła, wzięła go ze sobą, z trzema bykami, jedną efą mąki i bukłakiem wina, i przyprowadziła go do domu PANA w Szilo; a chłopiec był jeszcze mały.",
+      "sourceRefs": [
+        "orig.1SA.1.24"
+      ]
+    },
+    {
+      "id": "1SA.1.25",
+      "number": 25,
+      "text": "Zarżnęli byka i przyprowadzili chłopca do Elego.",
+      "sourceRefs": [
+        "orig.1SA.1.25"
+      ]
+    },
+    {
+      "id": "1SA.1.26",
+      "number": 26,
+      "text": "Rzekła: Ach, mój panie! Na życie twojej duszy, mój panie, ja jestem tą kobietą, która stała tu przy tobie, modląc się do PANA.",
+      "sourceRefs": [
+        "orig.1SA.1.26"
+      ]
+    },
+    {
+      "id": "1SA.1.27",
+      "number": 27,
+      "text": "O tego chłopca się modliłam, a PAN dał mi prośbę, którą do Niego zaniosłam.",
+      "sourceRefs": [
+        "orig.1SA.1.27"
+      ]
+    },
+    {
+      "id": "1SA.1.28",
+      "number": 28,
+      "text": "Ja też oddaję go PANU; przez wszystkie dni, które będzie żył, jest oddany PANU. I oddał tam pokłon PANU.",
+      "sourceRefs": [
+        "orig.1SA.1.28"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.1SA.1.1",
+      "verseNumber": 1,
+      "text": "וַיְהִי אִישׁ אֶחָד מִן־הָרָמָתַיִם צוֹפִים מֵהַר אֶפְרָיִם וּשְׁמוֹ אֶלְקָנָה בֶּן־יְרֹחָם בֶּן־אֱלִיהוּא בֶּן־תֹּחוּ בֶן־צוּף אֶפְרָתִֽי ׃ Lematy: וַיְהִי (1961); אִישׁ (376); אֶחָד (259); מִן (4480); הָרָמָתַיִם (7436); צוֹפִים (7436); מֵהַר (2022); אֶפְרָיִם (669); וּשְׁמוֹ (8034); אֶלְקָנָה (511); בֶּן (1121); יְרֹחָם (3395); בֶּן (1121); אֱלִיהוּא (453); בֶּן (1121); תֹּחוּ (8459); בֶן (1121); צוּף (6689); אֶפְרָתִֽי (673)."
+    },
+    {
+      "id": "orig.1SA.1.2",
+      "verseNumber": 2,
+      "text": "וְלוֹ שְׁתֵּי נָשִׁים שֵׁם אַחַת חַנָּה וְשֵׁם הַשֵּׁנִית פְּנִנָּה וַיְהִי לִפְנִנָּה יְלָדִים וּלְחַנָּה אֵין יְלָדִֽים ׃ Lematy: וְלוֹ (—); שְׁתֵּי (8147); נָשִׁים (802); שֵׁם (8034); אַחַת (259); חַנָּה (2584); וְשֵׁם (8034); הַשֵּׁנִית (8145); פְּנִנָּה (6444); וַיְהִי (1961); לִפְנִנָּה (6444); יְלָדִים (3206); וּלְחַנָּה (2584); אֵין (369); יְלָדִֽים (3206)."
+    },
+    {
+      "id": "orig.1SA.1.3",
+      "verseNumber": 3,
+      "text": "וְעָלָה הָאִישׁ הַהוּא מֵֽעִירוֹ מִיָּמִים ׀ יָמִימָה לְהִֽשְׁתַּחֲוֺת וְלִזְבֹּחַ לַיהוָה צְבָאוֹת בְּשִׁלֹה וְשָׁם שְׁנֵי בְנֵֽי־עֵלִי חָפְנִי וּפִנְחָס כֹּהֲנִים לַיהוָֽה ׃ Lematy: וְעָלָה (5927); הָאִישׁ (376); הַהוּא (1931); מֵֽעִירוֹ (5892); מִיָּמִים (3117); יָמִימָה (3117); לְהִֽשְׁתַּחֲוֺת (7812); וְלִזְבֹּחַ (2076); לַיהוָה (3068); צְבָאוֹת (6635); בְּשִׁלֹה (7887); וְשָׁם (8033); שְׁנֵי (8147); בְנֵֽי (1121); עֵלִי (5941); חָפְנִי (2652); וּפִנְחָס (6372); כֹּהֲנִים (3548); לַיהוָֽה (3068)."
+    },
+    {
+      "id": "orig.1SA.1.4",
+      "verseNumber": 4,
+      "text": "וַיְהִי הַיּוֹם וַיִּזְבַּח אֶלְקָנָה וְנָתַן לִפְנִנָּה אִשְׁתּוֹ וּֽלְכָל־בָּנֶיהָ וּבְנוֹתֶיהָ מָנֽוֹת ׃ Lematy: וַיְהִי (1961); הַיּוֹם (3117); וַיִּזְבַּח (2076); אֶלְקָנָה (511); וְנָתַן (5414); לִפְנִנָּה (6444); אִשְׁתּוֹ (802); וּֽלְכָל (3605); בָּנֶיהָ (1121); וּבְנוֹתֶיהָ (1323); מָנֽוֹת (4490)."
+    },
+    {
+      "id": "orig.1SA.1.5",
+      "verseNumber": 5,
+      "text": "וּלְחַנָּה יִתֵּן מָנָה אַחַת אַפָּיִם כִּי אֶת־חַנָּה אָהֵב וַֽיהוָה סָגַר רַחְמָֽהּ ׃ Lematy: וּלְחַנָּה (2584); יִתֵּן (5414); מָנָה (4490); אַחַת (259); אַפָּיִם (639); כִּי (3588); אֶת (853); חַנָּה (2584); אָהֵב (157); וַֽיהוָה (3068); סָגַר (5462); רַחְמָֽהּ (7358)."
+    },
+    {
+      "id": "orig.1SA.1.6",
+      "verseNumber": 6,
+      "text": "וְכִֽעֲסַתָּה צָֽרָתָהּ גַּם־כַּעַס בַּעֲבוּר הַרְּעִמָהּ כִּֽי־סָגַר יְהוָה בְּעַד רַחְמָֽהּ ׃ Lematy: וְכִֽעֲסַתָּה (3707); צָֽרָתָהּ (6869); גַּם (1571); כַּעַס (3708); בַּעֲבוּר (5668); הַרְּעִמָהּ (7481); כִּֽי (3588); סָגַר (5462); יְהוָה (3068); בְּעַד (1157); רַחְמָֽהּ (7358)."
+    },
+    {
+      "id": "orig.1SA.1.7",
+      "verseNumber": 7,
+      "text": "וְכֵן יַעֲשֶׂה שָׁנָה בְשָׁנָה מִדֵּי עֲלֹתָהּ בְּבֵית יְהוָה כֵּן תַּכְעִסֶנָּה וַתִּבְכֶּה וְלֹא תֹאכַֽל ׃ Lematy: וְכֵן (3651); יַעֲשֶׂה (6213); שָׁנָה (8141); בְשָׁנָה (8141); מִדֵּי (1767); עֲלֹתָהּ (5927); בְּבֵית (1004); יְהוָה (3068); כֵּן (3651); תַּכְעִסֶנָּה (3707); וַתִּבְכֶּה (1058); וְלֹא (3808); תֹאכַֽל (398)."
+    },
+    {
+      "id": "orig.1SA.1.8",
+      "verseNumber": 8,
+      "text": "וַיֹּאמֶר לָהּ אֶלְקָנָה אִישָׁהּ חַנָּה לָמֶה תִבְכִּי וְלָמֶה לֹא תֹֽאכְלִי וְלָמֶה יֵרַע לְבָבֵךְ הֲלוֹא אָֽנֹכִי טוֹב לָךְ מֵעֲשָׂרָה בָּנִֽים ׃ Lematy: וַיֹּאמֶר (559); לָהּ (—); אֶלְקָנָה (511); אִישָׁהּ (376); חַנָּה (2584); לָמֶה (4100); תִבְכִּי (1058); וְלָמֶה (4100); לֹא (3808); תֹֽאכְלִי (398); וְלָמֶה (4100); יֵרַע (3415); לְבָבֵךְ (3824); הֲלוֹא (3808); אָֽנֹכִי (595); טוֹב (2896); לָךְ (—); מֵעֲשָׂרָה (6235); בָּנִֽים (1121)."
+    },
+    {
+      "id": "orig.1SA.1.9",
+      "verseNumber": 9,
+      "text": "וַתָּקָם חַנָּה אַחֲרֵי אָכְלָה בְשִׁלֹה וְאַחֲרֵי שָׁתֹה וְעֵלִי הַכֹּהֵן יֹשֵׁב עַל־הַכִּסֵּא עַל־מְזוּזַת הֵיכַל יְהוָֽה ׃ Lematy: וַתָּקָם (6965); חַנָּה (2584); אַחֲרֵי (310); אָכְלָה (398); בְשִׁלֹה (7887); וְאַחֲרֵי (310); שָׁתֹה (8354); וְעֵלִי (5941); הַכֹּהֵן (3548); יֹשֵׁב (3427); עַל (5921); הַכִּסֵּא (3678); עַל (5921); מְזוּזַת (4201); הֵיכַל (1964); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.1SA.1.10",
+      "verseNumber": 10,
+      "text": "וְהִיא מָרַת נָפֶשׁ וַתִּתְפַּלֵּל עַל־יְהוָה וּבָכֹה תִבְכֶּֽה ׃ Lematy: וְהִיא (1931); מָרַת (4751); נָפֶשׁ (5315); וַתִּתְפַּלֵּל (6419); עַל (5921); יְהוָה (3068); וּבָכֹה (1058); תִבְכֶּֽה (1058)."
+    },
+    {
+      "id": "orig.1SA.1.11",
+      "verseNumber": 11,
+      "text": "וַתִּדֹּר נֶדֶר וַתֹּאמַר יְהוָה צְבָאוֹת אִם־רָאֹה תִרְאֶה ׀ בָּעֳנִי אֲמָתֶךָ וּזְכַרְתַּנִי וְלֹֽא־תִשְׁכַּח אֶת־אֲמָתֶךָ וְנָתַתָּה לַאֲמָתְךָ זֶרַע אֲנָשִׁים וּנְתַתִּיו לַֽיהוָה כָּל־יְמֵי חַיָּיו וּמוֹרָה לֹא־יַעֲלֶה עַל־רֹאשֽׁוֹ ׃ Lematy: וַתִּדֹּר (5087); נֶדֶר (5088); וַתֹּאמַר (559); יְהוָה (3068); צְבָאוֹת (6635); אִם (518); רָאֹה (7200); תִרְאֶה (7200); בָּעֳנִי (6040); אֲמָתֶךָ (519); וּזְכַרְתַּנִי (2142); וְלֹֽא (3808); תִשְׁכַּח (7911); אֶת (853); אֲמָתֶךָ (519); וְנָתַתָּה (5414); לַאֲמָתְךָ (519); זֶרַע (2233); אֲנָשִׁים (376); וּנְתַתִּיו (5414); לַֽיהוָה (3068); כָּל (3605); יְמֵי (3117); חַיָּיו (2416); וּמוֹרָה (4177); לֹא (3808); יַעֲלֶה (5927); עַל (5921); רֹאשֽׁוֹ (7218)."
+    },
+    {
+      "id": "orig.1SA.1.12",
+      "verseNumber": 12,
+      "text": "וְהָיָה כִּי הִרְבְּתָה לְהִתְפַּלֵּל לִפְנֵי יְהוָה וְעֵלִי שֹׁמֵר אֶת־פִּֽיהָ ׃ Lematy: וְהָיָה (1961); כִּי (3588); הִרְבְּתָה (7235); לְהִתְפַּלֵּל (6419); לִפְנֵי (6440); יְהוָה (3068); וְעֵלִי (5941); שֹׁמֵר (8104); אֶת (853); פִּֽיהָ (6310)."
+    },
+    {
+      "id": "orig.1SA.1.13",
+      "verseNumber": 13,
+      "text": "וְחַנָּה הִיא מְדַבֶּרֶת עַל־לִבָּהּ רַק שְׂפָתֶיהָ נָּעוֹת וְקוֹלָהּ לֹא יִשָּׁמֵעַ וַיַּחְשְׁבֶהָ עֵלִי לְשִׁכֹּרָֽה ׃ Lematy: וְחַנָּה (2584); הִיא (1931); מְדַבֶּרֶת (1696); עַל (5921); לִבָּהּ (3820); רַק (7535); שְׂפָתֶיהָ (8193); נָּעוֹת (5128); וְקוֹלָהּ (6963); לֹא (3808); יִשָּׁמֵעַ (8085); וַיַּחְשְׁבֶהָ (2803); עֵלִי (5941); לְשִׁכֹּרָֽה (7910)."
+    },
+    {
+      "id": "orig.1SA.1.14",
+      "verseNumber": 14,
+      "text": "וַיֹּאמֶר אֵלֶיהָ עֵלִי עַד־מָתַי תִּשְׁתַּכָּרִין הָסִירִי אֶת־יֵינֵךְ מֵעָלָֽיִךְ ׃ Lematy: וַיֹּאמֶר (559); אֵלֶיהָ (413); עֵלִי (5941); עַד (5704); מָתַי (4970); תִּשְׁתַּכָּרִין (7937); הָסִירִי (5493); אֶת (853); יֵינֵךְ (3196); מֵעָלָֽיִךְ (5921)."
+    },
+    {
+      "id": "orig.1SA.1.15",
+      "verseNumber": 15,
+      "text": "וַתַּעַן חַנָּה וַתֹּאמֶר לֹא אֲדֹנִי אִשָּׁה קְשַׁת־רוּחַ אָנֹכִי וְיַיִן וְשֵׁכָר לֹא שָׁתִיתִי וָאֶשְׁפֹּךְ אֶת־נַפְשִׁי לִפְנֵי יְהוָֽה ׃ Lematy: וַתַּעַן (6030); חַנָּה (2584); וַתֹּאמֶר (559); לֹא (3808); אֲדֹנִי (113); אִשָּׁה (802); קְשַׁת (7186); רוּחַ (7307); אָנֹכִי (595); וְיַיִן (3196); וְשֵׁכָר (7941); לֹא (3808); שָׁתִיתִי (8354); וָאֶשְׁפֹּךְ (8210); אֶת (853); נַפְשִׁי (5315); לִפְנֵי (6440); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.1SA.1.16",
+      "verseNumber": 16,
+      "text": "אַל־תִּתֵּן אֶת־אֲמָתְךָ לִפְנֵי בַּת־בְּלִיָּעַל כִּֽי־מֵרֹב שִׂיחִי וְכַעְסִי דִּבַּרְתִּי עַד־הֵֽנָּה ׃ Lematy: אַל (408); תִּתֵּן (5414); אֶת (853); אֲמָתְךָ (519); לִפְנֵי (6440); בַּת (1323); בְּלִיָּעַל (1100); כִּֽי (3588); מֵרֹב (7230); שִׂיחִי (7879); וְכַעְסִי (3708); דִּבַּרְתִּי (1696); עַד (5704); הֵֽנָּה (2008)."
+    },
+    {
+      "id": "orig.1SA.1.17",
+      "verseNumber": 17,
+      "text": "וַיַּעַן עֵלִי וַיֹּאמֶר לְכִי לְשָׁלוֹם וֵאלֹהֵי יִשְׂרָאֵל יִתֵּן אֶת־שֵׁלָתֵךְ אֲשֶׁר שָׁאַלְתְּ מֵעִמּֽוֹ ׃ Lematy: וַיַּעַן (6030); עֵלִי (5941); וַיֹּאמֶר (559); לְכִי (3212); לְשָׁלוֹם (7965); וֵאלֹהֵי (430); יִשְׂרָאֵל (3478); יִתֵּן (5414); אֶת (853); שֵׁלָתֵךְ (7596); אֲשֶׁר (834); שָׁאַלְתְּ (7592); מֵעִמּֽוֹ (5973)."
+    },
+    {
+      "id": "orig.1SA.1.18",
+      "verseNumber": 18,
+      "text": "וַתֹּאמֶר תִּמְצָא שִׁפְחָתְךָ חֵן בְּעֵינֶיךָ וַתֵּלֶךְ הָאִשָּׁה לְדַרְכָּהּ וַתֹּאכַל וּפָנֶיהָ לֹא־הָיוּ־לָהּ עֽוֹד ׃ Lematy: וַתֹּאמֶר (559); תִּמְצָא (4672); שִׁפְחָתְךָ (8198); חֵן (2580); בְּעֵינֶיךָ (5869); וַתֵּלֶךְ (3212); הָאִשָּׁה (802); לְדַרְכָּהּ (1870); וַתֹּאכַל (398); וּפָנֶיהָ (6440); לֹא (3808); הָיוּ (1961); לָהּ (—); עֽוֹד (5750)."
+    },
+    {
+      "id": "orig.1SA.1.19",
+      "verseNumber": 19,
+      "text": "וַיַּשְׁכִּמוּ בַבֹּקֶר וַיִּֽשְׁתַּחֲווּ לִפְנֵי יְהוָה וַיָּשֻׁבוּ וַיָּבֹאוּ אֶל־בֵּיתָם הָרָמָתָה וַיֵּדַע אֶלְקָנָה אֶת־חַנָּה אִשְׁתּוֹ וַיִּֽזְכְּרֶהָ יְהוָֽה ׃ Lematy: וַיַּשְׁכִּמוּ (7925); בַבֹּקֶר (1242); וַיִּֽשְׁתַּחֲווּ (7812); לִפְנֵי (6440); יְהוָה (3068); וַיָּשֻׁבוּ (7725); וַיָּבֹאוּ (935); אֶל (413); בֵּיתָם (1004); הָרָמָתָה (7414); וַיֵּדַע (3045); אֶלְקָנָה (511); אֶת (853); חַנָּה (2584); אִשְׁתּוֹ (802); וַיִּֽזְכְּרֶהָ (2142); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.1SA.1.20",
+      "verseNumber": 20,
+      "text": "וַיְהִי לִתְקֻפוֹת הַיָּמִים וַתַּהַר חַנָּה וַתֵּלֶד בֵּן וַתִּקְרָא אֶת־שְׁמוֹ שְׁמוּאֵל כִּי מֵיְהוָה שְׁאִלְתִּֽיו ׃ Lematy: וַיְהִי (1961); לִתְקֻפוֹת (8622); הַיָּמִים (3117); וַתַּהַר (2029); חַנָּה (2584); וַתֵּלֶד (3205); בֵּן (1121); וַתִּקְרָא (7121); אֶת (853); שְׁמוֹ (8034); שְׁמוּאֵל (8050); כִּי (3588); מֵיְהוָה (3068); שְׁאִלְתִּֽיו (7592)."
+    },
+    {
+      "id": "orig.1SA.1.21",
+      "verseNumber": 21,
+      "text": "וַיַּעַל הָאִישׁ אֶלְקָנָה וְכָל־בֵּיתוֹ לִזְבֹּחַ לַֽיהוָה אֶת־זֶבַח הַיָּמִים וְאֶת־נִדְרֽוֹ ׃ Lematy: וַיַּעַל (5927); הָאִישׁ (376); אֶלְקָנָה (511); וְכָל (3605); בֵּיתוֹ (1004); לִזְבֹּחַ (2076); לַֽיהוָה (3068); אֶת (853); זֶבַח (2077); הַיָּמִים (3117); וְאֶת (853); נִדְרֽוֹ (5088)."
+    },
+    {
+      "id": "orig.1SA.1.22",
+      "verseNumber": 22,
+      "text": "וְחַנָּה לֹא עָלָתָה כִּֽי־אָמְרָה לְאִישָׁהּ עַד יִגָּמֵל הַנַּעַר וַהֲבִאֹתִיו וְנִרְאָה אֶת־פְּנֵי יְהוָה וְיָשַׁב שָׁם עַד־עוֹלָֽם ׃ Lematy: וְחַנָּה (2584); לֹא (3808); עָלָתָה (5927); כִּֽי (3588); אָמְרָה (559); לְאִישָׁהּ (376); עַד (5704); יִגָּמֵל (1580); הַנַּעַר (5288); וַהֲבִאֹתִיו (935); וְנִרְאָה (7200); אֶת (854); פְּנֵי (6440); יְהוָה (3068); וְיָשַׁב (3427); שָׁם (8033); עַד (5704); עוֹלָֽם (5769)."
+    },
+    {
+      "id": "orig.1SA.1.23",
+      "verseNumber": 23,
+      "text": "וַיֹּאמֶר לָהּ אֶלְקָנָה אִישָׁהּ עֲשִׂי הַטּוֹב בְּעֵינַיִךְ שְׁבִי עַד־גָּמְלֵךְ אֹתוֹ אַךְ יָקֵם יְהוָה אֶת־דְּבָרוֹ וַתֵּשֶׁב הָֽאִשָּׁה וַתֵּינֶק אֶת־בְּנָהּ עַד־גָּמְלָהּ אֹתֽוֹ ׃ Lematy: וַיֹּאמֶר (559); לָהּ (—); אֶלְקָנָה (511); אִישָׁהּ (376); עֲשִׂי (6213); הַטּוֹב (2896); בְּעֵינַיִךְ (5869); שְׁבִי (3427); עַד (5704); גָּמְלֵךְ (1580); אֹתוֹ (853); אַךְ (389); יָקֵם (6965); יְהוָה (3068); אֶת (853); דְּבָרוֹ (1697); וַתֵּשֶׁב (3427); הָֽאִשָּׁה (802); וַתֵּינֶק (3243); אֶת (853); בְּנָהּ (1121); עַד (5704); גָּמְלָהּ (1580); אֹתֽוֹ (853)."
+    },
+    {
+      "id": "orig.1SA.1.24",
+      "verseNumber": 24,
+      "text": "וַתַּעֲלֵהוּ עִמָּהּ כַּאֲשֶׁר גְּמָלַתּוּ בְּפָרִים שְׁלֹשָׁה וְאֵיפָה אַחַת קֶמַח וְנֵבֶל יַיִן וַתְּבִאֵהוּ בֵית־יְהוָה שִׁלוֹ וְהַנַּעַר נָֽעַר ׃ Lematy: וַתַּעֲלֵהוּ (5927); עִמָּהּ (5973); כַּאֲשֶׁר (834); גְּמָלַתּוּ (1580); בְּפָרִים (6499); שְׁלֹשָׁה (7969); וְאֵיפָה (374); אַחַת (259); קֶמַח (7058); וְנֵבֶל (5035); יַיִן (3196); וַתְּבִאֵהוּ (935); בֵית (1004); יְהוָה (3068); שִׁלוֹ (7887); וְהַנַּעַר (5288); נָֽעַר (5288)."
+    },
+    {
+      "id": "orig.1SA.1.25",
+      "verseNumber": 25,
+      "text": "וַֽיִּשְׁחֲטוּ אֶת־הַפָּר וַיָּבִיאוּ אֶת־הַנַּעַר אֶל־עֵלִֽי ׃ Lematy: וַֽיִּשְׁחֲטוּ (7819); אֶת (853); הַפָּר (6499); וַיָּבִיאוּ (935); אֶת (853); הַנַּעַר (5288); אֶל (413); עֵלִֽי (5941)."
+    },
+    {
+      "id": "orig.1SA.1.26",
+      "verseNumber": 26,
+      "text": "וַתֹּאמֶר בִּי אֲדֹנִי חֵי נַפְשְׁךָ אֲדֹנִי אֲנִי הָאִשָּׁה הַנִּצֶּבֶת עִמְּכָה בָּזֶה לְהִתְפַּלֵּל אֶל־יְהוָֽה ׃ Lematy: וַתֹּאמֶר (559); בִּי (994); אֲדֹנִי (113); חֵי (2416); נַפְשְׁךָ (5315); אֲדֹנִי (113); אֲנִי (589); הָאִשָּׁה (802); הַנִּצֶּבֶת (5324); עִמְּכָה (5973); בָּזֶה (2088); לְהִתְפַּלֵּל (6419); אֶל (413); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.1SA.1.27",
+      "verseNumber": 27,
+      "text": "אֶל־הַנַּעַר הַזֶּה הִתְפַּלָּלְתִּי וַיִּתֵּן יְהוָה לִי אֶת־שְׁאֵלָתִי אֲשֶׁר שָׁאַלְתִּי מֵעִמּֽוֹ ׃ Lematy: אֶל (413); הַנַּעַר (5288); הַזֶּה (2088); הִתְפַּלָּלְתִּי (6419); וַיִּתֵּן (5414); יְהוָה (3068); לִי (—); אֶת (853); שְׁאֵלָתִי (7596); אֲשֶׁר (834); שָׁאַלְתִּי (7592); מֵעִמּֽוֹ (5973)."
+    },
+    {
+      "id": "orig.1SA.1.28",
+      "verseNumber": 28,
+      "text": "וְגַם אָנֹכִי הִשְׁאִלְתִּהוּ לַֽיהוָה כָּל־הַיָּמִים אֲשֶׁר הָיָה הוּא שָׁאוּל לַֽיהוָה וַיִּשְׁתַּחוּ שָׁם לַיהוָֽה ׃ פ Lematy: וְגַם (1571); אָנֹכִי (595); הִשְׁאִלְתִּהוּ (7592); לַֽיהוָה (3068); כָּל (3605); הַיָּמִים (3117); אֲשֶׁר (834); הָיָה (1961); הוּא (1931); שָׁאוּל (7592); לַֽיהוָה (3068); וַיִּשְׁתַּחוּ (7812); שָׁם (8033); לַיהוָֽה (3068)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.1SA.1",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: Elkana z Ramataim-Cofim i dwie żony, Anna bez dzieci i Peninna z dziećmi → coroczne wchodzenie do Szilo, porcje ofiarne i dręczenie Anny przez rywalkę → Anna w goryczy duszy modli się i składa ślub: syn oddany PANU, brzytwa nie przejdzie po jego głowie → Eli uważa ją za pijaną, Anna wyjaśnia i otrzymuje błogosławieństwo pokoju → powrót do Ramy, PAN wspomina Annę, rodzi się Samuel → Anna zostaje z chłopcem do odstawienia od piersi, Elkana zgadza się → przyprowadzenie Samuela do Szilo z trzema bykami, efą mąki i bukłakiem wina → Anna przypomina Elego modlitwę i oddaje chłopca PANU.\n- הָרָמָתַיִם צוֹפִים (werset pierwszy) oddano „Ramataim-Cofim” — karta decyzji o formie nazwy; אֶפְרָתִי „Efratyta”.\n- מִיָּמִים יָמִימָה (werset trzeci) oddano „co roku” (dosłownie: od dni do dni); לַיהוָה צְבָאוֹת „PANU Zastępów” — karta decyzji o צְבָאוֹת; לְהִשְׁתַּחֲוֹת „oddać pokłon”.\n- מָנָה אַחַת אַפָּיִם (werset piąty) oddano „jedną podwójną porcję” — karta decyzji; סָגַר רַחְמָהּ „zamknął jej łono”.\n- צָרָתָהּ (werset szósty) oddano „jej rywalka” — karta decyzji; גַּם־כַּעַס בַּעֲבוּר הַרְעִמָהּ „bardzo ją dręczyła, aby ją rozdrażnić”.\n- וְכֵן יַעֲשֶׂה שָׁנָה בְשָׁנָה (werset siódmy) oddano „Tak czynił rok w rok” — podmiot czasownika w trzeciej osobie liczby pojedynczej; karta decyzji.\n- הֲלוֹא אָנֹכִי טוֹב לָךְ מֵעֲשָׂרָה בָּנִים (werset ósmy) oddano „Czy ja nie jestem dla ciebie lepszy niż dziesięciu synów?” — liczba słownie.\n- אַחֲרֵי אָכְלָה בְשִׁלֹה וְאַחֲרֵי שָׁתֹה (werset dziewiąty) oddano „Po tym, jak jadła i piła w Szilo” — karta decyzji; הֵיכַל יְהוָה „świątyni PANA” — karta decyzji.\n- מָרַת נֶפֶשׁ (werset dziesiąty) oddano „z goryczą duszy”; וּבָכֹה תִבְכֶּה „gorzko płakała” (konstrukcja bezokolicznika absolutnego).\n- אִם־רָאֹה תִרְאֶה בָּעֳנִי אֲמָתֶךָ (werset jedenasty) oddano „jeśli naprawdę spojrzysz na udrękę swojej służebnicy”; זֶרַע אֲנָשִׁים „potomka płci męskiej” — karta decyzji; וּמוֹרָה לֹא־יַעֲלֶה עַל־רֹאשׁוֹ „a brzytwa nie przejdzie po jego głowie”.\n- הִרְבְּתָה לְהִתְפַּלֵּל (werset dwunasty) oddano „długo modliła się”; שֹׁמֵר אֶת־פִּיהָ „przyglądał się jej ustom”.\n- מְדַבֶּרֶת עַל־לִבָּהּ (werset trzynasty) oddano „mówiła w swoim sercu”.\n- קְשַׁת־רוּחַ (werset piętnasty) oddano „strapioną na duchu” — karta decyzji; וָאֶשְׁפֹּךְ אֶת־נַפְשִׁי „wylałam moją duszę”.\n- בַּת־בְּלִיָּעַל (werset szesnasty) oddano „córkę Beliala”; מֵרֹב שִׂיחִי וְכַעְסִי „z wielkiego zmartwienia i żalu” — karta decyzji.\n- יִתֵּן אֶת־שֵׁלָתֵךְ (werset siedemnasty) oddano „spełni prośbę” (dosłownie: da twoją prośbę).\n- וּפָנֶיהָ לֹא־הָיוּ־לָהּ עוֹד (werset osiemnasty) oddano „a jej twarz nie była już taka jak wcześniej” — karta decyzji.\n- וַיֵּדַע אֶלְקָנָה אֶת־חַנָּה (werset dziewiętnasty) oddano „Elkana poznał Annę”; וַיִּזְכְּרֶהָ יְהוָה „a PAN wspomniał ją”.\n- לִתְקֻפוֹת הַיָּמִים (werset dwudziesty) oddano „Po upływie czasu” — karta decyzji; מֵיהוָה שְׁאִלְתִּיו „Od PANA go wyprosiłam” — karta decyzji o grze słów rdzenia שאל.\n- זֶבַח הַיָּמִים (werset dwudziesty pierwszy) oddano „doroczną ofiarę”; וְאֶת־נִדְרוֹ „oraz swój ślub”.\n- עַד יִגָּמֵל הַנַּעַר (werset dwudziesty drugi) oddano „Gdy chłopiec zostanie odstawiony od piersi”; וְיָשַׁב שָׁם עַד־עוֹלָם „i pozostał tam na zawsze”.\n- אַךְ יָקֵם יְהוָה אֶת־דְּבָרוֹ (werset dwudziesty trzeci) oddano „Oby tylko PAN spełnił swoje słowo” — karta decyzji.\n- בְּפָרִים שְׁלֹשָׁה (werset dwudziesty czwarty) oddano „z trzema bykami” — liczba słownie, zgodnie z tekstem masoreckim; karta decyzji; אֵיפָה אַחַת קֶמַח „jedną efą mąki”; וְנֵבֶל יַיִן „i bukłakiem wina”; וְהַנַּעַר נָעַר „a chłopiec był jeszcze mały” — karta decyzji.\n- בִּי אֲדֹנִי חֵי נַפְשְׁךָ (werset dwudziesty szósty) oddano „Ach, mój panie! Na życie twojej duszy, mój panie”.\n- הִשְׁאִלְתִּהוּ לַיהוָה… הוּא שָׁאוּל לַיהוָה (werset dwudziesty ósmy) oddano „oddaję go PANU… jest oddany PANU” — karta decyzji o rdzeniu שאל; וַיִּשְׁתַּחוּ שָׁם „I oddał tam pokłon” — podmiot w liczbie pojedynczej; karta decyzji.\n- אַשְׁרֵי nie występuje w tym rozdziale; חֶסֶד nie występuje w tym rozdziale.\n\n---\n\nKarty decyzji\n\n1. הָרָמָתַיִם צוֹפִים (werset pierwszy). A) „Ramataim-Cofim” (rekomenduję) czy B) „Ramataim-Sofim”? Status: YELLOW.\n2. צְבָאוֹת (wersety trzeci i jedenasty). A) „PAN Zastępów” (rekomenduję) czy B) „PAN Wojsk” czy C) transliteracja „PAN Cebaot”? Status: YELLOW.\n3. מָנָה אַחַת אַפָּיִם (werset piąty). A) „jedną podwójną porcję” (rekomenduję) czy B) „jedną porcję” z pominięciem אַפָּיִם czy C) „porcję na dwoje”? Status: YELLOW.\n4. צָרָתָהּ (werset szósty). A) „jej rywalka” (rekomenduję) czy B) „jej współżona”? Status: YELLOW.\n5. וְכֵן יַעֲשֶׂה (werset siódmy). A) „Tak czynił rok w rok” z Elkaną jako podmiotem (rekomenduję) czy B) „Tak działo się rok w rok” bez wskazania podmiotu? Status: YELLOW.\n6. אַחֲרֵי אָכְלָה וְאַחֲרֵי שָׁתֹה (werset dziewiąty). A) „Po tym, jak jadła i piła w Szilo” (rekomenduję) czy B) „Po jedzeniu i piciu w Szilo” bez podmiotu? Status: YELLOW.\n7. הֵיכַל יְהוָה (werset dziewiąty). A) „świątyni PANA” (rekomenduję) czy B) „przybytku PANA” czy C) „pałacu PANA”? Status: YELLOW.\n8. זֶרַע אֲנָשִׁים (werset jedenasty). A) „potomka płci męskiej” (rekomenduję) czy B) dosłownie „nasienie mężczyzn” czy C) „syna”? Status: YELLOW.\n9. קְשַׁת־רוּחַ (werset piętnasty). A) „strapioną na duchu” (rekomenduję) czy B) dosłownie „twardą na duchu” czy C) „złamaną na duchu”? Status: YELLOW.\n10. מֵרֹב שִׂיחִי וְכַעְסִי (werset szesnasty). A) „z wielkiego zmartwienia i żalu” (rekomenduję) czy B) „z wielkiej skargi i gniewu”? Status: YELLOW.\n11. וּפָנֶיהָ לֹא־הָיוּ־לָהּ עוֹד (werset osiemnasty). A) „a jej twarz nie była już taka jak wcześniej” (rekomenduję) czy B) „a jej twarz nie była już smutna” (dopisanie przymiotnika)? Status: YELLOW.\n12. לִתְקֻפוֹת הַיָּמִים (werset dwudziesty). A) „Po upływie czasu” (rekomenduję) czy B) „Po obiegu dni” dosłownie? Status: YELLOW.\n13. שְׁאִלְתִּיו / הִשְׁאִלְתִּהוּ / שָׁאוּל (wersety dwudziesty i dwudziesty ósmy). A) „wyprosiłam / oddaję / oddany” (rekomenduję) czy B) konsekwentnie „wypożyczyłam / wypożyczam / wypożyczony”, aby zachować grę słów rdzenia שאל? Status: YELLOW.\n14. אַךְ יָקֵם יְהוָה אֶת־דְּבָרוֹ (werset dwudziesty trzeci). A) „Oby tylko PAN spełnił swoje słowo” (rekomenduję) czy B) „Oby tylko PAN ustanowił swoje słowo” dosłownie? Status: YELLOW.\n15. בְּפָרִים שְׁלֹשָׁה (werset dwudziesty czwarty). A) „z trzema bykami” za tekstem masoreckim (rekomenduję) czy B) „z trzyletnim bykiem” (odczytanie spotykane w tradycji przekładowej)? Status: YELLOW.\n16. וְהַנַּעַר נָעַר (werset dwudziesty czwarty). A) „a chłopiec był jeszcze mały” (rekomenduję) czy B) dosłownie „a chłopiec był chłopcem”? Status: YELLOW.\n17. וַיִּשְׁתַּחוּ (werset dwudziesty ósmy). A) „I oddał tam pokłon” w liczbie pojedynczej bez wskazania podmiotu (rekomenduję) czy B) „I oddali tam pokłon” w liczbie mnogiej? Status: YELLOW.\n18. Imiona (cały rozdział). A) „Anna, Peninna, Elkana, Eli, Chofni, Pinchas, Samuel” (rekomenduję) czy B) „Channa, Peninna, Elkana, Heli, Hofni, Fineasz, Samuel”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy 1Sam.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 28; wersety Przekładu: 28; wersety Oryginału: 28; wystąpienia חֶסֶד: 0; wystąpienia אַשְׁרֵי: 0; zapisów ketiw/qere: 0.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.1SA.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział pierwszy pokazuje modlitwę, która nie ukrywa bólu: Anna nie udaje, że jest dobrze, lecz wylewa duszę przed PANEM i zostaje wysłuchana, zanim jeszcze zobaczy odpowiedź — jej twarz zmienia się już po słowie Elego.\n\nPytania: Czy przynoszę Bogu prawdziwy ból, czy tylko poprawne słowa? Czy umiem oddać Mu to, o co Go proszę?\n\nGest na dziś: nazwij przed Bogiem jedną udrękę wprost i podziękuj Mu za odpowiedź, zanim ją zobaczysz.\n\nModlitwa: PANIE Zastępów, spójrz na moją udrękę i wspomnij mnie; uczę się ufać, że słyszysz. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
