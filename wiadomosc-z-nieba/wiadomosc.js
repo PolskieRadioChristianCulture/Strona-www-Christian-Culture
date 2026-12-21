@@ -4,6 +4,9 @@ const TEMPLATE_IMG = '/images/wiadomosc-z-nieba/szablon-1x1.jpg';
 const SITE_URL = 'https://polskieradio.cc/wiadomosc-z-nieba/';
 
 const $ = (id) => document.getElementById(id);
+function translationLabel(day) {
+  return day?.verse?.translation === 'BCC' ? 'Biblia Christian Culture (BCC)' : 'Biblia UBG-2025';
+}
 const MONTHS = ['stycznia', 'lutego', 'marca', 'kwietnia', 'maja', 'czerwca', 'lipca', 'sierpnia', 'września', 'października', 'listopada', 'grudnia'];
 const WEEKDAYS = ['nd', 'pn', 'wt', 'śr', 'cz', 'pt', 'sb'];
 
@@ -54,7 +57,7 @@ function cardMarkup(day) {
   ref.className = 'wzn-card-ref';
   ref.textContent = day.verse.referencePl;
   const small = document.createElement('small');
-  small.textContent = 'Biblia UBG-2025';
+  small.textContent = translationLabel(day);
   ref.append(small);
   card.append(label, verse, ref);
   return card;
@@ -178,7 +181,7 @@ function select(i, fromUser = false) {
   $('msgTheme').textContent = themeShort(day.themeLabel);
   $('msgHook').textContent = stripEmoji(day.sections.hook);
   $('msgVerse').textContent = `„${day.verse.text}”`;
-  $('msgRef').textContent = `${day.verse.referencePl} · UBG-2025`;
+  $('msgRef').textContent = `${day.verse.referencePl} · ${day.verse.translation === 'BCC' ? 'BCC' : 'UBG-2025'}`;
   $('msgReflection').textContent = day.sections.reflection;
   $('actionFeedback').textContent = '';
   renderCard($('mainCard'), day);
@@ -255,7 +258,7 @@ async function renderPng(day) {
   ctx.fillText(day.verse.referencePl, x, y);
   ctx.fillStyle = '#9a9aa3';
   ctx.font = '500 20px "Inter", system-ui, sans-serif';
-  ctx.fillText('Biblia UBG-2025', x, y + 40);
+  ctx.fillText(translationLabel(day), x, y + 40);
   return new Promise((resolve) => canvas.toBlob(resolve, 'image/png'));
 }
 

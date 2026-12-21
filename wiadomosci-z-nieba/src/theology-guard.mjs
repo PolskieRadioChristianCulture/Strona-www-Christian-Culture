@@ -39,8 +39,13 @@ export function validateComposedPublication({ composed, verse, config }) {
     label: 'Autorytatywne źródło Werset Dnia i licencja UBG',
     passed: Boolean(
       verse?.canonicalVerified === true &&
-      String(verse?.translation || '').includes('UBG') &&
-      String(verse?.license || '').includes('CC BY-ND 4.0')
+      (
+        (String(verse?.translation || '').includes('UBG') &&
+          String(verse?.license || '').includes('CC BY-ND 4.0')) ||
+        // Biblia Christian Culture — tylko daty zatwierdzone w bcc-overrides.json,
+        // tekst zweryfikowany dosłownie z data/bcc/chapters.
+        (verse?.translation === 'BCC' && verse?.bccVerified === true)
+      )
     ),
     detail: `${verse?.translation || 'brak'} | ${verse?.license || 'brak'}`,
   });

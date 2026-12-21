@@ -39,7 +39,8 @@ export function composeDailyMessage({
   const publisherName = cfg.profile?.publisher || 'Christian Culture';
 
   const hook = selected.hook;
-  const verseBlock = `📖 „${verse.text}”\n${verse.referencePl} — przekład UBG-2025.`;
+  const translationLabel = verse.translation === 'BCC' ? 'Biblia Christian Culture (BCC)' : 'UBG-2025';
+  const verseBlock = `📖 „${verse.text}”\n${verse.referencePl} — przekład ${translationLabel}.`;
   const reflection = selected.reflection;
   const primaryCta = `📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\n${mainUrl}`;
   const secondaryInvite = `💬 ${selected.secondaryCta}`;
@@ -50,7 +51,7 @@ export function composeDailyMessage({
   const title = `${hook.replace(/^[^\p{L}\p{N}]+/u, '').trim()} (${verse.referencePl})`;
   const postId = `wzn_post_${runDate}`;
   const idempotencyKey = `wzn:${runDate}:day:${verse.day}`;
-  const dedicatedImage = findDedicatedVerseGraphic(verse.day, rootDir);
+  const dedicatedImage = verse.imageOverride || findDedicatedVerseGraphic(verse.day, rootDir);
 
   const luminaPostPayload = {
     id: postId,
@@ -71,7 +72,7 @@ export function composeDailyMessage({
     authorRole: 'Wiadomości z nieba • Oficjalny profil tematyczny Christian Culture',
     title,
     text: bodyText,
-    desc: `${verse.referencePl} (UBG-2025) — codzienna wiadomość ze Słowa Bożego przygotowana przez Christian Culture.`,
+    desc: `${verse.referencePl} (${translationLabel}) — codzienna wiadomość ze Słowa Bożego przygotowana przez Christian Culture.`,
     image: dedicatedImage,
     imageUrl: dedicatedImage,
     actionText: 'Odkryj swój Werset Dnia →',

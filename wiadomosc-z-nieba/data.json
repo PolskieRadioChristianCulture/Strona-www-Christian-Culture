@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T13:21:14.230Z",
+  "generatedAt": "2026-12-21T09:38:08.666Z",
   "environment": "PRODUCTION",
   "mode": "PRODUCTION_LIVE",
   "autoPublishEnabled": true,
@@ -44,104 +44,6 @@
   "tenDays": [
     {
       "dayIndex": 1,
-      "runDate": "2026-12-11",
-      "status": "PUBLISHED_LIVE",
-      "postId": "wzn_post_2026-12-11",
-      "idempotencyKey": "wzn:2026-12-11:day:345",
-      "verse": {
-        "day": 345,
-        "reference": "Księga Jeremiasza 1:5",
-        "referencePl": "Księga Jeremiasza 1,5",
-        "text": "Zanim ukształtowałem cię w łonie, znałem cię, zanim wyszedłeś z łona, uświęciłem cię i ustanowiłem prorokiem dla narodów.",
-        "translation": "UBG-2025 (Uwspółcześniona Biblia Gdańska)",
-        "license": "CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei",
-        "canonicalVerified": true,
-        "sha256": "d0e30502e88eb1803228070d76a26e9559f8c1b6f4b8d880acfbd7b29d4104de"
-      },
-      "themeId": "zmeczenie",
-      "themeLabel": "Zmęczenie — odpoczynek w Chrystusie",
-      "sections": {
-        "hook": "🤍 Nie musisz wszystkiego dźwigać sam.",
-        "verseBlock": "📖 „Zanim ukształtowałem cię w łonie, znałem cię, zanim wyszedłeś z łona, uświęciłem cię i ustanowiłem prorokiem dla narodów.”\nKsięga Jeremiasza 1,5 — przekład UBG-2025.",
-        "reflection": "W świecie, który oczekuje ciągłej wydajności, łatwo zapomnieć o odpoczynku dla duszy. Pismo Święte przypomina, że prawdziwe wytchnienie rodzi się w zaufaniu Bogu, który zna granice naszych możliwości. Ten dzień może być łagodniejszy, gdy przestaniesz nieść wszystko o własnych siłach.",
-        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
-        "secondaryInvite": "💬 Podziel się tym przesłaniem z kimś bliskim.",
-        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.",
-        "signature": "❤️ Wiadomości z nieba | Christian Culture"
-      },
-      "bodyText": "🤍 Nie musisz wszystkiego dźwigać sam.\n\n📖 „Zanim ukształtowałem cię w łonie, znałem cię, zanim wyszedłeś z łona, uświęciłem cię i ustanowiłem prorokiem dla narodów.”\nKsięga Jeremiasza 1,5 — przekład UBG-2025.\n\nW świecie, który oczekuje ciągłej wydajności, łatwo zapomnieć o odpoczynku dla duszy. Pismo Święte przypomina, że prawdziwe wytchnienie rodzi się w zaufaniu Bogu, który zna granice naszych możliwości. Ten dzień może być łagodniejszy, gdy przestaniesz nieść wszystko o własnych siłach.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Podziel się tym przesłaniem z kimś bliskim.\n\n❤️ Wiadomości z nieba | Christian Culture",
-      "dedicatedImage": "/images/werset-dnia/generated/werset-day-345-ksiega-jeremiasza-1-5.jpg",
-      "actionUrl": "https://polskieradio.cc/werset-dnia",
-      "theology": {
-        "ok": true,
-        "passedCount": 10,
-        "totalCount": 10,
-        "checks": [
-          {
-            "id": "source_verified",
-            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
-            "passed": true,
-            "detail": "UBG-2025 (Uwspółcześniona Biblia Gdańska) | CC BY-ND 4.0 / Logos Media / Fundacja Wrota Nadziei"
-          },
-          {
-            "id": "verbatim_quote_preserved",
-            "label": "Dosłowny cytat biblijny zachowany w 100%",
-            "passed": true,
-            "detail": "Księga Jeremiasza 1,5"
-          },
-          {
-            "id": "five_elements_present",
-            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
-            "passed": true,
-            "detail": "zdania refleksji: 3, długość: 284 zn."
-          },
-          {
-            "id": "publisher_disclosed",
-            "label": "Jawne oznaczenie wydawcy Christian Culture",
-            "passed": true,
-            "detail": "wydawca: Christian Culture"
-          },
-          {
-            "id": "no_supernatural_impersonation",
-            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_prosperity_or_guilt_manipulation",
-            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_unbiblical_jesus_quotes",
-            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_nonbiblical_traditions",
-            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "no_internal_jargon",
-            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
-            "passed": true,
-            "detail": "OK"
-          },
-          {
-            "id": "link_integrity",
-            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
-            "passed": true,
-            "detail": "https://polskieradio.cc/werset-dnia"
-          }
-        ]
-      }
-    },
-    {
-      "dayIndex": 2,
       "runDate": "2026-12-12",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-12",
@@ -239,7 +141,7 @@
       }
     },
     {
-      "dayIndex": 3,
+      "dayIndex": 2,
       "runDate": "2026-12-13",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-13",
@@ -337,7 +239,7 @@
       }
     },
     {
-      "dayIndex": 4,
+      "dayIndex": 3,
       "runDate": "2026-12-14",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-14",
@@ -435,7 +337,7 @@
       }
     },
     {
-      "dayIndex": 5,
+      "dayIndex": 4,
       "runDate": "2026-12-15",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-15",
@@ -533,7 +435,7 @@
       }
     },
     {
-      "dayIndex": 6,
+      "dayIndex": 5,
       "runDate": "2026-12-16",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-16",
@@ -631,7 +533,7 @@
       }
     },
     {
-      "dayIndex": 7,
+      "dayIndex": 6,
       "runDate": "2026-12-17",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-17",
@@ -729,7 +631,7 @@
       }
     },
     {
-      "dayIndex": 8,
+      "dayIndex": 7,
       "runDate": "2026-12-18",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-18",
@@ -827,7 +729,7 @@
       }
     },
     {
-      "dayIndex": 9,
+      "dayIndex": 8,
       "runDate": "2026-12-19",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-19",
@@ -925,7 +827,7 @@
       }
     },
     {
-      "dayIndex": 10,
+      "dayIndex": 9,
       "runDate": "2026-12-20",
       "status": "PUBLISHED_LIVE",
       "postId": "wzn_post_2026-12-20",
@@ -976,6 +878,104 @@
             "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
             "passed": true,
             "detail": "zdania refleksji: 3, długość: 299 zn."
+          },
+          {
+            "id": "publisher_disclosed",
+            "label": "Jawne oznaczenie wydawcy Christian Culture",
+            "passed": true,
+            "detail": "wydawca: Christian Culture"
+          },
+          {
+            "id": "no_supernatural_impersonation",
+            "label": "Brak podszywania się pod bezpośrednie nadprzyrodzone autorstwo",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_prosperity_or_guilt_manipulation",
+            "label": "Brak obietnic sukcesu/uzdrowienia za klik i brak szantażu emocjonalnego",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_unbiblical_jesus_quotes",
+            "label": "Brak niebiblijnych cytatów poza zweryfikowanym wersetem",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_nonbiblical_traditions",
+            "label": "Zgodność teologiczna z Biblią (Sola Scriptura)",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "no_internal_jargon",
+            "label": "Czysty język bez nazw wewnętrznego zaplecza i żargonu",
+            "passed": true,
+            "detail": "OK"
+          },
+          {
+            "id": "link_integrity",
+            "label": "Poprawny link główny https://polskieradio.cc/werset-dnia",
+            "passed": true,
+            "detail": "https://polskieradio.cc/werset-dnia"
+          }
+        ]
+      }
+    },
+    {
+      "dayIndex": 10,
+      "runDate": "2026-12-21",
+      "status": "PUBLISHED_LIVE",
+      "postId": "wzn_post_2026-12-21",
+      "idempotencyKey": "wzn:2026-12-21:day:355",
+      "verse": {
+        "day": 355,
+        "reference": "List do Rzymian 15,13",
+        "referencePl": "List do Rzymian 15,13",
+        "text": "Bóg zaś nadziei niech was napełni wszelką radością i pokojem w wierze, abyście obfitowali w nadzieję mocą Ducha Świętego.",
+        "translation": "BCC",
+        "license": "Biblia Christian Culture (BCC) © Christian Culture",
+        "canonicalVerified": true,
+        "sha256": "001aefa112e2c665a1762a0a9ced467f81a714ecc6346c2810335d6023320bf1"
+      },
+      "themeId": "brak_nadziei",
+      "themeLabel": "Brak nadziei — nowy początek",
+      "sections": {
+        "hook": "📩 Wiadomość na trudniejszy poranek: porażka nie ma ostatniego słowa.",
+        "verseBlock": "📖 „Bóg zaś nadziei niech was napełni wszelką radością i pokojem w wierze, abyście obfitowali w nadzieję mocą Ducha Świętego.”\nList do Rzymian 15,13 — przekład Biblia Christian Culture (BCC).",
+        "reflection": "Nadzieja biblijna nie jest naiwnym optymizmem, lecz oparciem w obietnicach Boga, który potrafi wyprowadzić dobro nawet z trudnych doświadczeń. To przypomnienie może zmienić Twój sposób patrzenia na dzisiejszy dzień, bo przywraca sens małym krokom naprzód. Nie rezygnuj z dobra, nawet jeśli idziesz powoli.",
+        "primaryCta": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia",
+        "secondaryInvite": "💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
+        "ctaBlock": "📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.",
+        "signature": "❤️ Wiadomości z nieba | Christian Culture"
+      },
+      "bodyText": "📩 Wiadomość na trudniejszy poranek: porażka nie ma ostatniego słowa.\n\n📖 „Bóg zaś nadziei niech was napełni wszelką radością i pokojem w wierze, abyście obfitowali w nadzieję mocą Ducha Świętego.”\nList do Rzymian 15,13 — przekład Biblia Christian Culture (BCC).\n\nNadzieja biblijna nie jest naiwnym optymizmem, lecz oparciem w obietnicach Boga, który potrafi wyprowadzić dobro nawet z trudnych doświadczeń. To przypomnienie może zmienić Twój sposób patrzenia na dzisiejszy dzień, bo przywraca sens małym krokom naprzód. Nie rezygnuj z dobra, nawet jeśli idziesz powoli.\n\n📖 Odkryj swój dzisiejszy werset i zatrzymaj się na chwilę przy Słowie Bożym:\nhttps://polskieradio.cc/werset-dnia\n\n💬 Napisz w komentarzu „Amen”, jeśli utożsamiasz się z przesłaniem.\n\n❤️ Wiadomości z nieba | Christian Culture",
+      "dedicatedImage": "/images/social/yt-community/wiadomosc_z_nieba_2026-12-21.jpg",
+      "actionUrl": "https://polskieradio.cc/werset-dnia",
+      "theology": {
+        "ok": true,
+        "passedCount": 10,
+        "totalCount": 10,
+        "checks": [
+          {
+            "id": "source_verified",
+            "label": "Autorytatywne źródło Werset Dnia i licencja UBG",
+            "passed": true,
+            "detail": "BCC | Biblia Christian Culture (BCC) © Christian Culture"
+          },
+          {
+            "id": "verbatim_quote_preserved",
+            "label": "Dosłowny cytat biblijny zachowany w 100%",
+            "passed": true,
+            "detail": "List do Rzymian 15,13"
+          },
+          {
+            "id": "five_elements_present",
+            "label": "Kompletność 5 elementów (Hak, Werset, Refleksja 2–3 zdania, CTA, Podpis)",
+            "passed": true,
+            "detail": "zdania refleksji: 3, długość: 305 zn."
           },
           {
             "id": "publisher_disclosed",

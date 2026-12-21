@@ -105,7 +105,7 @@ export async function generateWiadomoscZNiebaCard(targetDate = null, { outPath =
 </body>
 </html>`, { waitUntil: 'networkidle' });
 
-    const renderResult = await page.evaluate(async ({ tplBase64, verseTextRaw, referencePl }) => {
+    const renderResult = await page.evaluate(async ({ tplBase64, verseTextRaw, referencePl, translationLabel }) => {
       await document.fonts.ready;
       // Wymuszenie podzbioru latin-ext (ą ć ę ł ń ó ś ź ż) — bez tego polskie znaki
       // renderują się czcionką zastępczą (grubsze, proste litery w kursywie).
@@ -203,7 +203,7 @@ export async function generateWiadomoscZNiebaCard(targetDate = null, { outPath =
 
       ctx.fillStyle = '#9a9aa3';
       ctx.font = '500 20px "Inter", system-ui, sans-serif';
-      ctx.fillText('Biblia UBG-2025', x, y + 40);
+      ctx.fillText(translationLabel, x, y + 40);
 
       const afterData = ctx.getImageData(boxX, boxY, boxW, boxH).data;
       let changedPixels = 0;
@@ -224,7 +224,8 @@ export async function generateWiadomoscZNiebaCard(targetDate = null, { outPath =
     }, {
       tplBase64,
       verseTextRaw: String(day.verse.text).trim(),
-      referencePl: String(day.verse.referencePl || day.verse.reference).trim()
+      referencePl: String(day.verse.referencePl || day.verse.reference).trim(),
+      translationLabel: day.verse.translation === 'BCC' ? 'Biblia Christian Culture (BCC)' : 'Biblia UBG-2025'
     });
 
     if (!renderResult || renderResult.changedPixels < 2500 || renderResult.lineCount < 1) {
