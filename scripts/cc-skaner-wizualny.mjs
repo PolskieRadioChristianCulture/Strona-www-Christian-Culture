@@ -163,6 +163,8 @@ async function scanPage(browser, vp, p) {
   const origin = new URL(BASE).origin;
   await ctx.route('**/*', (route) => {
     const req = route.request();
+    // Optymalizacja GA4 2026-12-21: skaner nie wysyła hitów analitycznych (ruch techniczny).
+    if (/googletagmanager\.com|google-analytics\.com/.test(req.url())) return route.abort();
     if (req.method() !== 'GET' && req.method() !== 'HEAD' && req.url().startsWith(origin)) return route.abort();
     return route.continue();
   });
