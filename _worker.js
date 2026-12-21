@@ -2085,6 +2085,19 @@ export default {
         : (rest.includes('.') ? `/biblia-christian-culture/psalmy/${rest}` : `/biblia-christian-culture/psalmy/${rest}/`);
       return Response.redirect(bccPsTarget.toString(), 301);
     }
+    // Optymalizacja GA4 etap 1c 2026-12-21: kanonizacja znanych ścieżek (301, query zachowany).
+    const ccCanonical301 = {
+      '/Fundacja': '/fundacja/', '/Fundacja/': '/fundacja/', '/fundacja.html': '/fundacja/',
+      '/fundacja/index.html': '/fundacja/', '/biblia-audio.html': '/biblia-audio',
+      '/biblia-audio/index.html': '/biblia-audio', '/wyszukiwarka.html': '/wyszukiwarka',
+      '/wyszukiwarka/index.html': '/wyszukiwarka', '/tvw-women-live/': '/tvw-women-live',
+      '/master-live/': '/master-live', '/mojabiblia/': '/mojabiblia', '/MojaBiblia': '/mojabiblia',
+    };
+    if (ccCanonical301[url.pathname]) {
+      const ccTarget = new URL(request.url);
+      ccTarget.pathname = ccCanonical301[url.pathname];
+      return Response.redirect(ccTarget.toString(), 301);
+    }
     // Owner-approved THE JOURNAL landing and campaign aliases. /nastolatki remains reserved.
     // Advanced-mode Functions must handle redirects themselves rather than relying on _redirects.
     const journalPath = url.pathname.toLowerCase().replace(/\/$/, '');
