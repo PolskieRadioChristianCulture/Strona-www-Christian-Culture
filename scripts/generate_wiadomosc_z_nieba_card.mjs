@@ -107,11 +107,16 @@ export async function generateWiadomoscZNiebaCard(targetDate = null, { outPath =
 
     const renderResult = await page.evaluate(async ({ tplBase64, verseTextRaw, referencePl }) => {
       await document.fonts.ready;
+      // Wymuszenie podzbioru latin-ext (ą ć ę ł ń ó ś ź ż) — bez tego polskie znaki
+      // renderują się czcionką zastępczą (grubsze, proste litery w kursywie).
+      const PL_GLYPHS = 'ąćęłńóśźżĄĆĘŁŃÓŚŹŻ„”—–AaZz';
       await Promise.all([
-        document.fonts.load('italic 600 48px "Cormorant Garamond"'),
-        document.fonts.load('600 28px "Cinzel"'),
-        document.fonts.load('500 20px "Inter"'),
+        document.fonts.load('italic 600 48px "Cormorant Garamond"', PL_GLYPHS),
+        document.fonts.load('600 28px "Cinzel"', PL_GLYPHS),
+        document.fonts.load('600 22px "Cinzel"', PL_GLYPHS),
+        document.fonts.load('500 20px "Inter"', PL_GLYPHS),
       ]).catch(() => {});
+      await document.fonts.ready;
 
       const img = await new Promise((resolve, reject) => {
         const i = new Image();
