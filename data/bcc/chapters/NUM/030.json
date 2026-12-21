@@ -1,0 +1,294 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "NUM",
+  "slug": "liczb",
+  "bookName": "Czwarta Księga Mojżeszowa",
+  "shortRef": "Lb 30",
+  "chapter": 30,
+  "chapterTitle": "Czwarta Księga Mojżeszowa — Rozdział 30",
+  "expectedVerseCount": 17,
+  "edition": "bcc-pl",
+  "revision": "0.13.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-NUM24-33"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/4-mojzeszowa/30/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Słowo o ślubach mężczyzny",
+      "startVerse": 1,
+      "endVerse": 3
+    },
+    {
+      "title": "Śluby córki w domu ojca",
+      "startVerse": 4,
+      "endVerse": 6
+    },
+    {
+      "title": "Śluby kobiety wychodzącej za mąż, wdowy i rozwiedzionej",
+      "startVerse": 7,
+      "endVerse": 10
+    },
+    {
+      "title": "Śluby żony w domu męża",
+      "startVerse": 11,
+      "endVerse": 16
+    },
+    {
+      "title": "Zamknięcie ustaw",
+      "startVerse": 17,
+      "endVerse": 17
+    }
+  ],
+  "verses": [
+    {
+      "id": "NUM.30.1",
+      "number": 1,
+      "text": "Mojżesz rzekł do synów Izraela wszystko, co PAN nakazał Mojżeszowi.",
+      "sourceRefs": [
+        "orig.NUM.30.1"
+      ]
+    },
+    {
+      "id": "NUM.30.2",
+      "number": 2,
+      "text": "Mojżesz przemówił do naczelników plemion synów Izraela, mówiąc: „Oto słowo, które nakazał PAN:",
+      "sourceRefs": [
+        "orig.NUM.30.2"
+      ]
+    },
+    {
+      "id": "NUM.30.3",
+      "number": 3,
+      "text": "Jeśli mężczyzna złoży ślub PANU albo przysięgnie przysięgę, wiążąc zobowiązaniem swoją duszę, nie złamie swego słowa; uczyni według wszystkiego, co wyszło z jego ust.",
+      "sourceRefs": [
+        "orig.NUM.30.3"
+      ]
+    },
+    {
+      "id": "NUM.30.4",
+      "number": 4,
+      "text": "Jeśli kobieta złoży ślub PANU i zwiąże zobowiązanie w domu swego ojca, w swojej młodości,",
+      "sourceRefs": [
+        "orig.NUM.30.4"
+      ]
+    },
+    {
+      "id": "NUM.30.5",
+      "number": 5,
+      "text": "a jej ojciec usłyszy jej ślub i jej zobowiązanie, którym związała swoją duszę, i jej ojciec zamilczy wobec niej, wtedy wszystkie jej śluby będą ważne, a każde zobowiązanie, którym związała swoją duszę, będzie ważne.",
+      "sourceRefs": [
+        "orig.NUM.30.5"
+      ]
+    },
+    {
+      "id": "NUM.30.6",
+      "number": 6,
+      "text": "Jeśli zaś jej ojciec sprzeciwi się jej w dniu, gdy usłyszy, wszystkie jej śluby i jej zobowiązania, którymi związała swoją duszę, nie będą ważne, a PAN jej przebaczy, ponieważ jej ojciec sprzeciwił się jej.",
+      "sourceRefs": [
+        "orig.NUM.30.6"
+      ]
+    },
+    {
+      "id": "NUM.30.7",
+      "number": 7,
+      "text": "Jeśli wyjdzie za mąż, a jej śluby będą na niej albo nieopatrzna wypowiedź jej warg, którą związała swoją duszę,",
+      "sourceRefs": [
+        "orig.NUM.30.7"
+      ]
+    },
+    {
+      "id": "NUM.30.8",
+      "number": 8,
+      "text": "a jej mąż usłyszy o tym tego dnia, gdy usłyszy, i zamilczy wobec niej, wtedy jej śluby będą ważne, a jej zobowiązania, którymi związała swoją duszę, będą ważne.",
+      "sourceRefs": [
+        "orig.NUM.30.8"
+      ]
+    },
+    {
+      "id": "NUM.30.9",
+      "number": 9,
+      "text": "Jeśli zaś w dniu, gdy jej mąż usłyszy, sprzeciwi się jej, unieważni jej ślub, który jest na niej, i nieopatrzna wypowiedź jej warg, którą związała swoją duszę, a PAN jej przebaczy.",
+      "sourceRefs": [
+        "orig.NUM.30.9"
+      ]
+    },
+    {
+      "id": "NUM.30.10",
+      "number": 10,
+      "text": "Ślub wdowy i rozwiedzionej, wszystko, czym związała swoją duszę, będzie ją obowiązywać.",
+      "sourceRefs": [
+        "orig.NUM.30.10"
+      ]
+    },
+    {
+      "id": "NUM.30.11",
+      "number": 11,
+      "text": "Jeśli zaś w domu swego męża złożyła ślub albo związała zobowiązaniem swoją duszę pod przysięgą,",
+      "sourceRefs": [
+        "orig.NUM.30.11"
+      ]
+    },
+    {
+      "id": "NUM.30.12",
+      "number": 12,
+      "text": "a jej mąż usłyszał i zamilczał wobec niej, nie sprzeciwił się jej, wtedy wszystkie jej śluby będą ważne, a każde zobowiązanie, którym związała swoją duszę, będzie ważne.",
+      "sourceRefs": [
+        "orig.NUM.30.12"
+      ]
+    },
+    {
+      "id": "NUM.30.13",
+      "number": 13,
+      "text": "Jeśli zaś jej mąż naprawdę unieważni je w dniu, gdy usłyszy, wszystko, co wyszło z jej warg co do jej ślubów i zobowiązania jej duszy, nie będzie ważne; jej mąż je unieważnił, a PAN jej przebaczy.",
+      "sourceRefs": [
+        "orig.NUM.30.13"
+      ]
+    },
+    {
+      "id": "NUM.30.14",
+      "number": 14,
+      "text": "Każdy ślub i każda przysięga zobowiązania, aby umartwić duszę, jej mąż może potwierdzić i jej mąż może unieważnić.",
+      "sourceRefs": [
+        "orig.NUM.30.14"
+      ]
+    },
+    {
+      "id": "NUM.30.15",
+      "number": 15,
+      "text": "Jeśli zaś jej mąż będzie wobec niej milczał z dnia na dzień, potwierdzi wszystkie jej śluby albo wszystkie jej zobowiązania, które są na niej; potwierdził je, ponieważ zamilczał wobec niej w dniu, gdy usłyszał.",
+      "sourceRefs": [
+        "orig.NUM.30.15"
+      ]
+    },
+    {
+      "id": "NUM.30.16",
+      "number": 16,
+      "text": "Jeśli zaś naprawdę unieważni je po tym, jak usłyszał, poniesie jej winę.",
+      "sourceRefs": [
+        "orig.NUM.30.16"
+      ]
+    },
+    {
+      "id": "NUM.30.17",
+      "number": 17,
+      "text": "Oto ustawy, które PAN nakazał Mojżeszowi, między mężem a jego żoną, między ojcem a jego córką w jej młodości, w domu jej ojca”.",
+      "sourceRefs": [
+        "orig.NUM.30.17"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.NUM.30.1",
+      "verseNumber": 1,
+      "text": "וַיֹּאמֶר מֹשֶׁה אֶל־בְּנֵי יִשְׂרָאֵל כְּכֹל אֲשֶׁר־צִוָּה יְהוָה אֶת־מֹשֶֽׁה ׃ פ Lematy: וַיֹּאמֶר (559); מֹשֶׁה (4872); אֶל (413); בְּנֵי (1121); יִשְׂרָאֵל (3478); כְּכֹל (3605); אֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); אֶת (853); מֹשֶֽׁה (4872)."
+    },
+    {
+      "id": "orig.NUM.30.2",
+      "verseNumber": 2,
+      "text": "וַיְדַבֵּר מֹשֶׁה אֶל־רָאשֵׁי הַמַּטּוֹת לִבְנֵי יִשְׂרָאֵל לֵאמֹר זֶה הַדָּבָר אֲשֶׁר צִוָּה יְהוָֽה ׃ Lematy: וַיְדַבֵּר (1696); מֹשֶׁה (4872); אֶל (413); רָאשֵׁי (7218); הַמַּטּוֹת (4294); לִבְנֵי (1121); יִשְׂרָאֵל (3478); לֵאמֹר (559); זֶה (2088); הַדָּבָר (1697); אֲשֶׁר (834); צִוָּה (6680); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.NUM.30.3",
+      "verseNumber": 3,
+      "text": "אִישׁ כִּֽי־יִדֹּר נֶדֶר לַֽיהוָה אֽוֹ־הִשָּׁבַע שְׁבֻעָה לֶאְסֹר אִסָּר עַל־נַפְשׁוֹ לֹא יַחֵל דְּבָרוֹ כְּכָל־הַיֹּצֵא מִפִּיו יַעֲשֶֽׂה ׃ Lematy: אִישׁ (376); כִּֽי (3588); יִדֹּר (5087); נֶדֶר (5088); לַֽיהוָה (3068); אֽוֹ (176); הִשָּׁבַע (7650); שְׁבֻעָה (7621); לֶאְסֹר (631); אִסָּר (632); עַל (5921); נַפְשׁוֹ (5315); לֹא (3808); יַחֵל (2490); דְּבָרוֹ (1697); כְּכָל (3605); הַיֹּצֵא (3318); מִפִּיו (6310); יַעֲשֶֽׂה (6213)."
+    },
+    {
+      "id": "orig.NUM.30.4",
+      "verseNumber": 4,
+      "text": "וְאִשָּׁה כִּֽי־תִדֹּר נֶדֶר לַיהוָה וְאָסְרָה אִסָּר בְּבֵית אָבִיהָ בִּנְעֻרֶֽיהָ ׃ Lematy: וְאִשָּׁה (802); כִּֽי (3588); תִדֹּר (5087); נֶדֶר (5088); לַיהוָה (3068); וְאָסְרָה (631); אִסָּר (632); בְּבֵית (1004); אָבִיהָ (1); בִּנְעֻרֶֽיהָ (5271)."
+    },
+    {
+      "id": "orig.NUM.30.5",
+      "verseNumber": 5,
+      "text": "וְשָׁמַע אָבִיהָ אֶת־נִדְרָהּ וֶֽאֱסָרָהּ אֲשֶׁר אָֽסְרָה עַל־נַפְשָׁהּ וְהֶחֱרִישׁ לָהּ אָבִיהָ וְקָמוּ כָּל־נְדָרֶיהָ וְכָל־אִסָּר אֲשֶׁר־אָסְרָה עַל־נַפְשָׁהּ יָקֽוּם ׃ Lematy: וְשָׁמַע (8085); אָבִיהָ (1); אֶת (853); נִדְרָהּ (5088); וֶֽאֱסָרָהּ (632); אֲשֶׁר (834); אָֽסְרָה (631); עַל (5921); נַפְשָׁהּ (5315); וְהֶחֱרִישׁ (2790); לָהּ (—); אָבִיהָ (1); וְקָמוּ (6965); כָּל (3605); נְדָרֶיהָ (5088); וְכָל (3605); אִסָּר (632); אֲשֶׁר (834); אָסְרָה (631); עַל (5921); נַפְשָׁהּ (5315); יָקֽוּם (6965)."
+    },
+    {
+      "id": "orig.NUM.30.6",
+      "verseNumber": 6,
+      "text": "וְאִם־הֵנִיא אָבִיהָ אֹתָהּ בְּיוֹם שָׁמְעוֹ כָּל־נְדָרֶיהָ וֶֽאֱסָרֶיהָ אֲשֶׁר־אָסְרָה עַל־נַפְשָׁהּ לֹא יָקוּם וַֽיהוָה יִֽסְלַח־לָהּ כִּי־הֵנִיא אָבִיהָ אֹתָֽהּ ׃ Lematy: וְאִם (518); הֵנִיא (5106); אָבִיהָ (1); אֹתָהּ (853); בְּיוֹם (3117); שָׁמְעוֹ (8085); כָּל (3605); נְדָרֶיהָ (5088); וֶֽאֱסָרֶיהָ (632); אֲשֶׁר (834); אָסְרָה (631); עַל (5921); נַפְשָׁהּ (5315); לֹא (3808); יָקוּם (6965); וַֽיהוָה (3068); יִֽסְלַח (5545); לָהּ (—); כִּי (3588); הֵנִיא (5106); אָבִיהָ (1); אֹתָֽהּ (853)."
+    },
+    {
+      "id": "orig.NUM.30.7",
+      "verseNumber": 7,
+      "text": "וְאִם־הָיוֹ תִֽהְיֶה לְאִישׁ וּנְדָרֶיהָ עָלֶיהָ אוֹ מִבְטָא שְׂפָתֶיהָ אֲשֶׁר אָסְרָה עַל־נַפְשָֽׁהּ ׃ Lematy: וְאִם (518); הָיוֹ (1961); תִֽהְיֶה (1961); לְאִישׁ (376); וּנְדָרֶיהָ (5088); עָלֶיהָ (5921); אוֹ (176); מִבְטָא (4008); שְׂפָתֶיהָ (8193); אֲשֶׁר (834); אָסְרָה (631); עַל (5921); נַפְשָֽׁהּ (5315)."
+    },
+    {
+      "id": "orig.NUM.30.8",
+      "verseNumber": 8,
+      "text": "וְשָׁמַע אִישָׁהּ בְּיוֹם שָׁמְעוֹ וְהֶחֱרִישׁ לָהּ וְקָמוּ נְדָרֶיהָ וֶֽאֱסָרֶהָ אֲשֶׁר־אָסְרָה עַל־נַפְשָׁהּ יָקֻֽמוּ ׃ Lematy: וְשָׁמַע (8085); אִישָׁהּ (376); בְּיוֹם (3117); שָׁמְעוֹ (8085); וְהֶחֱרִישׁ (2790); לָהּ (—); וְקָמוּ (6965); נְדָרֶיהָ (5088); וֶֽאֱסָרֶהָ (632); אֲשֶׁר (834); אָסְרָה (631); עַל (5921); נַפְשָׁהּ (5315); יָקֻֽמוּ (6965)."
+    },
+    {
+      "id": "orig.NUM.30.9",
+      "verseNumber": 9,
+      "text": "וְאִם בְּיוֹם שְׁמֹעַ אִישָׁהּ יָנִיא אוֹתָהּ וְהֵפֵר אֶת־נִדְרָהּ אֲשֶׁר עָלֶיהָ וְאֵת מִבְטָא שְׂפָתֶיהָ אֲשֶׁר אָסְרָה עַל־נַפְשָׁהּ וַיהוָה יִֽסְלַֽח־לָֽהּ ׃ Lematy: וְאִם (518); בְּיוֹם (3117); שְׁמֹעַ (8085); אִישָׁהּ (376); יָנִיא (5106); אוֹתָהּ (853); וְהֵפֵר (6565); אֶת (853); נִדְרָהּ (5088); אֲשֶׁר (834); עָלֶיהָ (5921); וְאֵת (853); מִבְטָא (4008); שְׂפָתֶיהָ (8193); אֲשֶׁר (834); אָסְרָה (631); עַל (5921); נַפְשָׁהּ (5315); וַיהוָה (3068); יִֽסְלַֽח (5545); לָֽהּ (—)."
+    },
+    {
+      "id": "orig.NUM.30.10",
+      "verseNumber": 10,
+      "text": "וְנֵדֶר אַלְמָנָה וּגְרוּשָׁה כֹּל אֲשֶׁר־אָסְרָה עַל־נַפְשָׁהּ יָקוּם עָלֶֽיהָ ׃ Lematy: וְנֵדֶר (5088); אַלְמָנָה (490); וּגְרוּשָׁה (1644); כֹּל (3605); אֲשֶׁר (834); אָסְרָה (631); עַל (5921); נַפְשָׁהּ (5315); יָקוּם (6965); עָלֶֽיהָ (5921)."
+    },
+    {
+      "id": "orig.NUM.30.11",
+      "verseNumber": 11,
+      "text": "וְאִם־בֵּית אִישָׁהּ נָדָרָה אֽוֹ־אָסְרָה אִסָּר עַל־נַפְשָׁהּ בִּשְׁבֻעָֽה ׃ Lematy: וְאִם (518); בֵּית (1004); אִישָׁהּ (376); נָדָרָה (5087); אֽוֹ (176); אָסְרָה (631); אִסָּר (632); עַל (5921); נַפְשָׁהּ (5315); בִּשְׁבֻעָֽה (7621)."
+    },
+    {
+      "id": "orig.NUM.30.12",
+      "verseNumber": 12,
+      "text": "וְשָׁמַע אִישָׁהּ וְהֶחֱרִשׁ לָהּ לֹא הֵנִיא אֹתָהּ וְקָמוּ כָּל־נְדָרֶיהָ וְכָל־אִסָּר אֲשֶׁר־אָסְרָה עַל־נַפְשָׁהּ יָקֽוּם ׃ Lematy: וְשָׁמַע (8085); אִישָׁהּ (376); וְהֶחֱרִשׁ (2790); לָהּ (—); לֹא (3808); הֵנִיא (5106); אֹתָהּ (853); וְקָמוּ (6965); כָּל (3605); נְדָרֶיהָ (5088); וְכָל (3605); אִסָּר (632); אֲשֶׁר (834); אָסְרָה (631); עַל (5921); נַפְשָׁהּ (5315); יָקֽוּם (6965)."
+    },
+    {
+      "id": "orig.NUM.30.13",
+      "verseNumber": 13,
+      "text": "וְאִם־הָפֵר יָפֵר אֹתָם ׀ אִישָׁהּ בְּיוֹם שָׁמְעוֹ כָּל־מוֹצָא שְׂפָתֶיהָ לִנְדָרֶיהָ וּלְאִסַּר נַפְשָׁהּ לֹא יָקוּם אִישָׁהּ הֲפֵרָם וַיהוָה יִֽסְלַֽח־לָֽהּ ׃ Lematy: וְאִם (518); הָפֵר (6565); יָפֵר (6565); אֹתָם (853); אִישָׁהּ (376); בְּיוֹם (3117); שָׁמְעוֹ (8085); כָּל (3605); מוֹצָא (4161); שְׂפָתֶיהָ (8193); לִנְדָרֶיהָ (5088); וּלְאִסַּר (632); נַפְשָׁהּ (5315); לֹא (3808); יָקוּם (6965); אִישָׁהּ (376); הֲפֵרָם (6565); וַיהוָה (3068); יִֽסְלַֽח (5545); לָֽהּ (—)."
+    },
+    {
+      "id": "orig.NUM.30.14",
+      "verseNumber": 14,
+      "text": "כָּל־נֵדֶר וְכָל־שְׁבֻעַת אִסָּר לְעַנֹּת נָפֶשׁ אִישָׁהּ יְקִימֶנּוּ וְאִישָׁהּ יְפֵרֶֽנּוּ ׃ Lematy: כָּל (3605); נֵדֶר (5088); וְכָל (3605); שְׁבֻעַת (7621); אִסָּר (632); לְעַנֹּת (6031); נָפֶשׁ (5315); אִישָׁהּ (376); יְקִימֶנּוּ (6965); וְאִישָׁהּ (376); יְפֵרֶֽנּוּ (6565)."
+    },
+    {
+      "id": "orig.NUM.30.15",
+      "verseNumber": 15,
+      "text": "וְאִם־הַחֲרֵשׁ יַחֲרִישׁ לָהּ אִישָׁהּ מִיּוֹם אֶל־יוֹם וְהֵקִים אֶת־כָּל־נְדָרֶיהָ אוֹ אֶת־כָּל־אֱסָרֶיהָ אֲשֶׁר עָלֶיהָ הֵקִים אֹתָם כִּי־הֶחֱרִשׁ לָהּ בְּיוֹם שָׁמְעֽוֹ ׃ Lematy: וְאִם (518); הַחֲרֵשׁ (2790); יַחֲרִישׁ (2790); לָהּ (—); אִישָׁהּ (376); מִיּוֹם (3117); אֶל (413); יוֹם (3117); וְהֵקִים (6965); אֶת (853); כָּל (3605); נְדָרֶיהָ (5088); אוֹ (176); אֶת (853); כָּל (3605); אֱסָרֶיהָ (632); אֲשֶׁר (834); עָלֶיהָ (5921); הֵקִים (6965); אֹתָם (853); כִּי (3588); הֶחֱרִשׁ (2790); לָהּ (—); בְּיוֹם (3117); שָׁמְעֽוֹ (8085)."
+    },
+    {
+      "id": "orig.NUM.30.16",
+      "verseNumber": 16,
+      "text": "וְאִם־הָפֵר יָפֵר אֹתָם אַחֲרֵי שָׁמְעוֹ וְנָשָׂא אֶת־עֲוֺנָֽהּ ׃ Lematy: וְאִם (518); הָפֵר (6565); יָפֵר (6565); אֹתָם (853); אַחֲרֵי (310); שָׁמְעוֹ (8085); וְנָשָׂא (5375); אֶת (853); עֲוֺנָֽהּ (5771)."
+    },
+    {
+      "id": "orig.NUM.30.17",
+      "verseNumber": 17,
+      "text": "אֵלֶּה הַֽחֻקִּים אֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה בֵּין אִישׁ לְאִשְׁתּוֹ בֵּֽין־אָב לְבִתּוֹ בִּנְעֻרֶיהָ בֵּית אָבִֽיהָ ׃ פ Lematy: אֵלֶּה (428); הַֽחֻקִּים (2706); אֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); אֶת (853); מֹשֶׁה (4872); בֵּין (996); אִישׁ (376); לְאִשְׁתּוֹ (802); בֵּֽין (996); אָב (1); לְבִתּוֹ (1323); בִּנְעֻרֶיהָ (5271); בֵּית (1004); אָבִֽיהָ (1)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.NUM.30",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: Mojżesz przekazuje słowo PANA naczelnikom plemion → ślub mężczyzny wiąże bez wyjątku → córka w domu ojca: milczenie ojca potwierdza, sprzeciw tego samego dnia unieważnia i PAN przebacza → kobieta wychodząca za mąż: tak samo milczenie albo sprzeciw męża → wdowa i rozwiedziona: ślub obowiązuje ją samą → żona w domu męża: potwierdzenie milczeniem, unieważnienie tego samego dnia, a unieważnienie po czasie obciąża męża winą → zamknięcie: ustawy między mężem a żoną i ojcem a córką.\n- אִישׁ כִּי־יִדֹּר נֶדֶר לַיהוָה (werset trzeci) oddano „Jeśli mężczyzna złoży ślub PANU” — karta decyzji o zakresie słowa אִישׁ w tym rozdziale.\n- לֶאְסֹר אִסָּר עַל־נַפְשׁוֹ (werset trzeci) oddano „wiążąc zobowiązaniem swoją duszę”; rzeczownik אִסָּר i czasownik אָסַר powracają przez cały rozdział jako „zobowiązanie” i „związać” — karta decyzji.\n- לֹא יַחֵל דְּבָרוֹ כְּכָל־הַיֹּצֵא מִפִּיו יַעֲשֶׂה (werset trzeci) oddano „nie złamie swego słowa; uczyni według wszystkiego, co wyszło z jego ust” — karta decyzji.\n- וְהֶחֱרִישׁ לָהּ אָבִיהָ (werset piąty) oddano „i jej ojciec zamilczy wobec niej”; milczenie tego samego dnia działa jako potwierdzenie, co werset piętnasty mówi wprost — karta decyzji.\n- וְאִם־הֵנִיא אָבִיהָ אֹתָהּ בְּיוֹם שָׁמְעוֹ (werset szósty) oddano „Jeśli zaś jej ojciec sprzeciwi się jej w dniu, gdy usłyszy”; וַיהוָה יִסְלַח־לָהּ „a PAN jej przebaczy” — karta decyzji o czasowniku הֵנִיא.\n- וְקָמוּ כָּל־נְדָרֶיהָ… יָקוּם (wersety piąty, ósmy i dwunasty) oddano „wszystkie jej śluby będą ważne… będzie ważne”, a zaprzeczenie לֹא יָקוּם (wersety szósty i trzynasty) „nie będą ważne” — karta decyzji.\n- מִבְטָא שְׂפָתֶיהָ (wersety siódmy i dziewiąty) oddano „nieopatrzna wypowiedź jej warg” — karta decyzji.\n- וְנֵדֶר אַלְמָנָה וּגְרוּשָׁה כֹּל אֲשֶׁר־אָסְרָה עַל־נַפְשָׁהּ יָקוּם עָלֶיהָ (werset dziesiąty) oddano „Ślub wdowy i rozwiedzionej, wszystko, czym związała swoją duszę, będzie ją obowiązywać” — karta decyzji o słowie גְּרוּשָׁה.\n- וְאִם־הָפֵר יָפֵר אֹתָם אִישָׁהּ (wersety trzynasty i szesnasty) oddano „Jeśli zaś jej mąż naprawdę unieważni je”, zachowując wzmocnienie źródła; אִישָׁהּ הֲפֵרָם וַיהוָה יִסְלַח־לָהּ (werset trzynasty) „jej mąż je unieważnił, a PAN jej przebaczy”.\n- כָּל־נֵדֶר וְכָל־שְׁבֻעַת אִסָּר לְעַנֹּת נָפֶשׁ (werset czternasty) oddano „Każdy ślub i każda przysięga zobowiązania, aby umartwić duszę” — karta decyzji.\n- וְאִם־הַחֲרֵשׁ יַחֲרִישׁ לָהּ אִישָׁהּ מִיּוֹם אֶל־יוֹם (werset piętnasty) oddano „Jeśli zaś jej mąż będzie wobec niej milczał z dnia na dzień”; הֵקִים אֹתָם כִּי־הֶחֱרִשׁ לָהּ בְּיוֹם שָׁמְעוֹ „potwierdził je, ponieważ zamilczał wobec niej w dniu, gdy usłyszał”.\n- וְנָשָׂא אֶת־עֲוֹנָהּ (werset szesnasty) oddano „poniesie jej winę” — karta decyzji.\n- אֵלֶּה הַחֻקִּים אֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה בֵּין אִישׁ לְאִשְׁתּוֹ בֵּין־אָב לְבִתּוֹ (werset siedemnasty) oddano „Oto ustawy, które PAN nakazał Mojżeszowi, między mężem a jego żoną, między ojcem a jego córką”.\n- אַשְׁרֵי nie występuje w tym rozdziale; חֶסֶד nie występuje.\n\n---\n\nKarty decyzji\n\n1. אִישׁ (werset trzeci, a potem „jej mąż” w wersetach ósmym i następnych). A) w wersecie trzecim „mężczyzna”, dalej „mąż” według kontekstu (rekomenduję) czy B) wszędzie jednolicie „mąż”? Status: YELLOW.\n2. אִסָּר i אָסַר עַל־נֶפֶשׁ (cały rozdział). A) „zobowiązanie” i „związać swoją duszę” (rekomenduję) czy B) „powstrzymanie” i „nałożyć powstrzymanie na swoją duszę” czy C) „zakaz” i „związać zakazem swoją duszę”? Status: YELLOW.\n3. לֹא יַחֵל דְּבָרוֹ (werset trzeci). A) „nie złamie swego słowa” (rekomenduję) czy B) „nie sprofanuje swego słowa” czy C) „nie unieważni swego słowa”? Status: YELLOW.\n4. הֶחֱרִישׁ (wersety piąty, ósmy, dwunasty i piętnasty). A) „zamilczy wobec niej” z wyjaśnieniem skutku w Głębi (rekomenduję) czy B) „milcząco potwierdzi” w samym Przekładzie? Status: YELLOW.\n5. הֵנִיא (wersety szósty i dziewiąty). A) „sprzeciwi się jej” (rekomenduję) czy B) „powstrzyma ją” czy C) „zabroni jej”? Status: YELLOW.\n6. קוּם o ślubach (wersety piąty, szósty, ósmy, dziesiąty, dwunasty i trzynasty). A) „będzie ważne / nie będą ważne” (rekomenduję) czy B) „ostoi się / nie ostoi się”? Status: YELLOW.\n7. מִבְטָא שְׂפָתֶיהָ (wersety siódmy i dziewiąty). A) „nieopatrzna wypowiedź jej warg” (rekomenduję) czy B) „pochopne wypowiedzenie jej warg” czy C) „wypowiedź jej warg” bez oceny? Status: YELLOW.\n8. גְּרוּשָׁה (werset dziesiąty). A) „rozwiedziona” (rekomenduję) czy B) „oddalona”? Status: YELLOW.\n9. לְעַנֹּת נָפֶשׁ (werset czternasty). A) „aby umartwić duszę” (rekomenduję) czy B) „aby dręczyć duszę” czy C) „aby pościć”? Status: YELLOW.\n10. וְנָשָׂא אֶת־עֲוֹנָהּ (werset szesnasty). A) „poniesie jej winę” (rekomenduję) czy B) „poniesie odpowiedzialność za jej winę” czy C) „weźmie na siebie jej karę”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapisów ketiw/qere w tym rozdziale brak.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy Num.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 17; wersety Przekładu: 17; wersety Oryginału: 17; wystąpienia חֶסֶד: 0 (sprawdzone, brak lematu 2617); podmiot, adresat, negacje, warunki i powtórzenia sprawdzone w drugim porównaniu ze źródłem.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.NUM.30",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział trzydziesty uczy wagi słowa danego Bogu: ślub nie jest lekką obietnicą, a milczenie wobec słowa bliskiej osoby też ma znaczenie. Bóg widzi i słowo, i serce, i przebacza tam, gdzie człowiek został powstrzymany.\n\nPytania: Czy dotrzymuję słowa danego Bogu i ludziom? Czy moje milczenie wobec bliskich jest potwierdzeniem, czy ucieczką od odpowiedzialności?\n\nGest na dziś: przypomnij sobie jedną obietnicę złożoną Bogu albo człowiekowi i zrób dziś pierwszy krok, aby jej dotrzymać.\n\nModlitwa: PANIE, naucz mnie mówić rozważnie i dotrzymywać słowa; dziękuję, że przebaczasz. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

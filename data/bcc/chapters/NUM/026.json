@@ -1,0 +1,938 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "NUM",
+  "slug": "liczb",
+  "bookName": "Czwarta Księga Mojżeszowa",
+  "shortRef": "Lb 26",
+  "chapter": 26,
+  "chapterTitle": "Czwarta Księga Mojżeszowa — Rozdział 26",
+  "expectedVerseCount": 65,
+  "edition": "bcc-pl",
+  "revision": "0.13.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-NUM24-33"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/4-mojzeszowa/26/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Rozkaz spisu na równinach Moabu",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Ruben",
+      "startVerse": 5,
+      "endVerse": 11
+    },
+    {
+      "title": "Symeon i Gad",
+      "startVerse": 12,
+      "endVerse": 18
+    },
+    {
+      "title": "Juda, Issachar i Zabulon",
+      "startVerse": 19,
+      "endVerse": 27
+    },
+    {
+      "title": "Józef: Manasses i Efraim",
+      "startVerse": 28,
+      "endVerse": 37
+    },
+    {
+      "title": "Beniamin, Dan, Aser i Naftali",
+      "startVerse": 38,
+      "endVerse": 50
+    },
+    {
+      "title": "Suma spisu i podział ziemi",
+      "startVerse": 51,
+      "endVerse": 56
+    },
+    {
+      "title": "Lewici",
+      "startVerse": 57,
+      "endVerse": 62
+    },
+    {
+      "title": "Zamknięcie spisu",
+      "startVerse": 63,
+      "endVerse": 65
+    }
+  ],
+  "verses": [
+    {
+      "id": "NUM.26.1",
+      "number": 1,
+      "text": "Po tej pladze PAN rzekł do Mojżesza i do Eleazara, syna Aarona, kapłana:",
+      "sourceRefs": [
+        "orig.NUM.26.1"
+      ]
+    },
+    {
+      "id": "NUM.26.2",
+      "number": 2,
+      "text": "„Policzcie całą społeczność synów Izraela, od dwudziestego roku życia wzwyż, według domów ich ojców, każdego zdolnego do służby wojskowej w Izraelu”.",
+      "sourceRefs": [
+        "orig.NUM.26.2"
+      ]
+    },
+    {
+      "id": "NUM.26.3",
+      "number": 3,
+      "text": "Mojżesz i Eleazar, kapłan, mówili do nich na równinach Moabu nad Jordanem, naprzeciw Jerycha:",
+      "sourceRefs": [
+        "orig.NUM.26.3"
+      ]
+    },
+    {
+      "id": "NUM.26.4",
+      "number": 4,
+      "text": "„Od dwudziestego roku życia wzwyż, jak PAN nakazał Mojżeszowi”. A synowie Izraela, którzy wyszli z ziemi Egiptu, byli ci:",
+      "sourceRefs": [
+        "orig.NUM.26.4"
+      ]
+    },
+    {
+      "id": "NUM.26.5",
+      "number": 5,
+      "text": "Ruben, pierworodny Izraela. Synowie Rubena: Henoch — ród Henochowy; od Pallu ród Palluowy;",
+      "sourceRefs": [
+        "orig.NUM.26.5"
+      ]
+    },
+    {
+      "id": "NUM.26.6",
+      "number": 6,
+      "text": "od Chesrona ród Chesronowy; od Karmiego ród Karmowy.",
+      "sourceRefs": [
+        "orig.NUM.26.6"
+      ]
+    },
+    {
+      "id": "NUM.26.7",
+      "number": 7,
+      "text": "To są rody Rubenowe; policzonych z nich było czterdzieści trzy tysiące siedemset trzydzieści.",
+      "sourceRefs": [
+        "orig.NUM.26.7"
+      ]
+    },
+    {
+      "id": "NUM.26.8",
+      "number": 8,
+      "text": "Synem Pallu był Eliab.",
+      "sourceRefs": [
+        "orig.NUM.26.8"
+      ]
+    },
+    {
+      "id": "NUM.26.9",
+      "number": 9,
+      "text": "Synami Eliaba byli: Nemuel, Datan i Abiram. To ci Datan i Abiram, powołani ze społeczności, którzy sprzeciwili się Mojżeszowi i Aaronowi w zgromadzeniu Koracha, gdy sprzeciwili się PANU.",
+      "sourceRefs": [
+        "orig.NUM.26.9"
+      ]
+    },
+    {
+      "id": "NUM.26.10",
+      "number": 10,
+      "text": "Ziemia otworzyła swoje usta i pochłonęła ich wraz z Korachem, gdy umarło to zgromadzenie, a ogień pochłonął dwustu pięćdziesięciu mężów; stali się znakiem ostrzegawczym.",
+      "sourceRefs": [
+        "orig.NUM.26.10"
+      ]
+    },
+    {
+      "id": "NUM.26.11",
+      "number": 11,
+      "text": "Synowie Koracha jednak nie umarli.",
+      "sourceRefs": [
+        "orig.NUM.26.11"
+      ]
+    },
+    {
+      "id": "NUM.26.12",
+      "number": 12,
+      "text": "Synowie Symeona według swoich rodów: od Nemuela ród Nemuelowy; od Jamina ród Jaminowy; od Jakina ród Jakinowy;",
+      "sourceRefs": [
+        "orig.NUM.26.12"
+      ]
+    },
+    {
+      "id": "NUM.26.13",
+      "number": 13,
+      "text": "od Zeracha ród Zerachowy; od Szaula ród Szaulowy.",
+      "sourceRefs": [
+        "orig.NUM.26.13"
+      ]
+    },
+    {
+      "id": "NUM.26.14",
+      "number": 14,
+      "text": "To są rody Symeonowe: dwadzieścia dwa tysiące dwieście.",
+      "sourceRefs": [
+        "orig.NUM.26.14"
+      ]
+    },
+    {
+      "id": "NUM.26.15",
+      "number": 15,
+      "text": "Synowie Gada według swoich rodów: od Sefona ród Sefonowy; od Chaggiego ród Chaggiowy; od Szuniego ród Szuniowy;",
+      "sourceRefs": [
+        "orig.NUM.26.15"
+      ]
+    },
+    {
+      "id": "NUM.26.16",
+      "number": 16,
+      "text": "od Ozniego ród Ozniowy; od Eriego ród Eriowy;",
+      "sourceRefs": [
+        "orig.NUM.26.16"
+      ]
+    },
+    {
+      "id": "NUM.26.17",
+      "number": 17,
+      "text": "od Aroda ród Arodowy; od Areliego ród Areliowy.",
+      "sourceRefs": [
+        "orig.NUM.26.17"
+      ]
+    },
+    {
+      "id": "NUM.26.18",
+      "number": 18,
+      "text": "To są rody synów Gada według ich policzonych: czterdzieści tysięcy pięćset.",
+      "sourceRefs": [
+        "orig.NUM.26.18"
+      ]
+    },
+    {
+      "id": "NUM.26.19",
+      "number": 19,
+      "text": "Synami Judy byli Er i Onan; Er i Onan umarli w ziemi Kanaan.",
+      "sourceRefs": [
+        "orig.NUM.26.19"
+      ]
+    },
+    {
+      "id": "NUM.26.20",
+      "number": 20,
+      "text": "Synowie Judy według swoich rodów: od Szeli ród Szelanowy; od Peresa ród Peresowy; od Zeracha ród Zerachowy.",
+      "sourceRefs": [
+        "orig.NUM.26.20"
+      ]
+    },
+    {
+      "id": "NUM.26.21",
+      "number": 21,
+      "text": "Synowie Peresa: od Chesrona ród Chesronowy; od Chamula ród Chamulowy.",
+      "sourceRefs": [
+        "orig.NUM.26.21"
+      ]
+    },
+    {
+      "id": "NUM.26.22",
+      "number": 22,
+      "text": "To są rody Judy według ich policzonych: siedemdziesiąt sześć tysięcy pięćset.",
+      "sourceRefs": [
+        "orig.NUM.26.22"
+      ]
+    },
+    {
+      "id": "NUM.26.23",
+      "number": 23,
+      "text": "Synowie Issachara według swoich rodów: Tola — ród Tolowy; od Puwy ród Punowy;",
+      "sourceRefs": [
+        "orig.NUM.26.23"
+      ]
+    },
+    {
+      "id": "NUM.26.24",
+      "number": 24,
+      "text": "od Jaszuba ród Jaszubowy; od Szimrona ród Szimronowy.",
+      "sourceRefs": [
+        "orig.NUM.26.24"
+      ]
+    },
+    {
+      "id": "NUM.26.25",
+      "number": 25,
+      "text": "To są rody Issachara według ich policzonych: sześćdziesiąt cztery tysiące trzysta.",
+      "sourceRefs": [
+        "orig.NUM.26.25"
+      ]
+    },
+    {
+      "id": "NUM.26.26",
+      "number": 26,
+      "text": "Synowie Zabulona według swoich rodów: od Sereda ród Seredowy; od Elona ród Elonowy; od Jachleela ród Jachleelowy.",
+      "sourceRefs": [
+        "orig.NUM.26.26"
+      ]
+    },
+    {
+      "id": "NUM.26.27",
+      "number": 27,
+      "text": "To są rody Zabulonowe według ich policzonych: sześćdziesiąt tysięcy pięćset.",
+      "sourceRefs": [
+        "orig.NUM.26.27"
+      ]
+    },
+    {
+      "id": "NUM.26.28",
+      "number": 28,
+      "text": "Synowie Józefa według swoich rodów: Manasses i Efraim.",
+      "sourceRefs": [
+        "orig.NUM.26.28"
+      ]
+    },
+    {
+      "id": "NUM.26.29",
+      "number": 29,
+      "text": "Synowie Manassesa: od Makira ród Makirrowy; Makir spłodził Gileada; od Gileada ród Gileadowy.",
+      "sourceRefs": [
+        "orig.NUM.26.29"
+      ]
+    },
+    {
+      "id": "NUM.26.30",
+      "number": 30,
+      "text": "To są synowie Gileada: Iezer — ród Iezerowy; od Cheleka ród Chelekowy;",
+      "sourceRefs": [
+        "orig.NUM.26.30"
+      ]
+    },
+    {
+      "id": "NUM.26.31",
+      "number": 31,
+      "text": "Asriel — ród Asrielowy; Sychem — ród Sychemowy;",
+      "sourceRefs": [
+        "orig.NUM.26.31"
+      ]
+    },
+    {
+      "id": "NUM.26.32",
+      "number": 32,
+      "text": "Szemida — ród Szemidowy; Chefer — ród Cheferowy.",
+      "sourceRefs": [
+        "orig.NUM.26.32"
+      ]
+    },
+    {
+      "id": "NUM.26.33",
+      "number": 33,
+      "text": "Selofchad, syn Chefera, nie miał synów, lecz tylko córki; imiona córek Selofchada: Machla, Noa, Chogla, Milka i Tirsa.",
+      "sourceRefs": [
+        "orig.NUM.26.33"
+      ]
+    },
+    {
+      "id": "NUM.26.34",
+      "number": 34,
+      "text": "To są rody Manassesa; ich policzonych było pięćdziesiąt dwa tysiące siedemset.",
+      "sourceRefs": [
+        "orig.NUM.26.34"
+      ]
+    },
+    {
+      "id": "NUM.26.35",
+      "number": 35,
+      "text": "To są synowie Efraima według swoich rodów: od Szutelacha ród Szutelachowy; od Bekera ród Bekerowy; od Tachana ród Tachanowy.",
+      "sourceRefs": [
+        "orig.NUM.26.35"
+      ]
+    },
+    {
+      "id": "NUM.26.36",
+      "number": 36,
+      "text": "To są synowie Szutelacha: od Erana ród Eranowy.",
+      "sourceRefs": [
+        "orig.NUM.26.36"
+      ]
+    },
+    {
+      "id": "NUM.26.37",
+      "number": 37,
+      "text": "To są rody synów Efraima według ich policzonych: trzydzieści dwa tysiące pięćset. To są synowie Józefa według swoich rodów.",
+      "sourceRefs": [
+        "orig.NUM.26.37"
+      ]
+    },
+    {
+      "id": "NUM.26.38",
+      "number": 38,
+      "text": "Synowie Beniamina według swoich rodów: od Beli ród Belowy; od Aszbela ród Aszbelowy; od Achirama ród Achiramowy;",
+      "sourceRefs": [
+        "orig.NUM.26.38"
+      ]
+    },
+    {
+      "id": "NUM.26.39",
+      "number": 39,
+      "text": "od Szefufama ród Szufamowy; od Chufama ród Chufamowy.",
+      "sourceRefs": [
+        "orig.NUM.26.39"
+      ]
+    },
+    {
+      "id": "NUM.26.40",
+      "number": 40,
+      "text": "Synami Beli byli Ard i Naaman: ród Ardowy; od Naamana ród Naamanowy.",
+      "sourceRefs": [
+        "orig.NUM.26.40"
+      ]
+    },
+    {
+      "id": "NUM.26.41",
+      "number": 41,
+      "text": "To są synowie Beniamina według swoich rodów; ich policzonych było czterdzieści pięć tysięcy sześćset.",
+      "sourceRefs": [
+        "orig.NUM.26.41"
+      ]
+    },
+    {
+      "id": "NUM.26.42",
+      "number": 42,
+      "text": "To są synowie Dana według swoich rodów: od Szuchama ród Szuchamowy. To są rody Dana według swoich rodów.",
+      "sourceRefs": [
+        "orig.NUM.26.42"
+      ]
+    },
+    {
+      "id": "NUM.26.43",
+      "number": 43,
+      "text": "Wszystkie rody Szuchamowe według ich policzonych: sześćdziesiąt cztery tysiące czterysta.",
+      "sourceRefs": [
+        "orig.NUM.26.43"
+      ]
+    },
+    {
+      "id": "NUM.26.44",
+      "number": 44,
+      "text": "Synowie Asera według swoich rodów: od Jimny ród Jimnowy; od Jiszwi ród Jiszwiowy; od Berii ród Beriowy.",
+      "sourceRefs": [
+        "orig.NUM.26.44"
+      ]
+    },
+    {
+      "id": "NUM.26.45",
+      "number": 45,
+      "text": "Synowie Berii: od Chebera ród Cheberowy; od Malkiela ród Malkielowy.",
+      "sourceRefs": [
+        "orig.NUM.26.45"
+      ]
+    },
+    {
+      "id": "NUM.26.46",
+      "number": 46,
+      "text": "Imię córki Asera: Serach.",
+      "sourceRefs": [
+        "orig.NUM.26.46"
+      ]
+    },
+    {
+      "id": "NUM.26.47",
+      "number": 47,
+      "text": "To są rody synów Asera według ich policzonych: pięćdziesiąt trzy tysiące czterysta.",
+      "sourceRefs": [
+        "orig.NUM.26.47"
+      ]
+    },
+    {
+      "id": "NUM.26.48",
+      "number": 48,
+      "text": "Synowie Naftalego według swoich rodów: od Jachseela ród Jachseelowy; od Guniego ród Guniowy;",
+      "sourceRefs": [
+        "orig.NUM.26.48"
+      ]
+    },
+    {
+      "id": "NUM.26.49",
+      "number": 49,
+      "text": "od Jesera ród Jeserowy; od Szillema ród Szillemowy.",
+      "sourceRefs": [
+        "orig.NUM.26.49"
+      ]
+    },
+    {
+      "id": "NUM.26.50",
+      "number": 50,
+      "text": "To są rody Naftalego według swoich rodów; ich policzonych było czterdzieści pięć tysięcy czterysta.",
+      "sourceRefs": [
+        "orig.NUM.26.50"
+      ]
+    },
+    {
+      "id": "NUM.26.51",
+      "number": 51,
+      "text": "To są policzni synów Izraela: sześćset jeden tysięcy siedemset trzydzieści.",
+      "sourceRefs": [
+        "orig.NUM.26.51"
+      ]
+    },
+    {
+      "id": "NUM.26.52",
+      "number": 52,
+      "text": "PAN rzekł do Mojżesza:",
+      "sourceRefs": [
+        "orig.NUM.26.52"
+      ]
+    },
+    {
+      "id": "NUM.26.53",
+      "number": 53,
+      "text": "„Im ziemia ma być podzielona w dziedzictwo według liczby imion.",
+      "sourceRefs": [
+        "orig.NUM.26.53"
+      ]
+    },
+    {
+      "id": "NUM.26.54",
+      "number": 54,
+      "text": "Liczniejszemu powiększysz jego dziedzictwo, a mniej licznemu pomniejszysz jego dziedzictwo; każdemu według liczby jego policzonych ma być dane jego dziedzictwo.",
+      "sourceRefs": [
+        "orig.NUM.26.54"
+      ]
+    },
+    {
+      "id": "NUM.26.55",
+      "number": 55,
+      "text": "Jednak ziemia ma być podzielona losem; według imion plemion ich ojców mają otrzymać dziedzictwo.",
+      "sourceRefs": [
+        "orig.NUM.26.55"
+      ]
+    },
+    {
+      "id": "NUM.26.56",
+      "number": 56,
+      "text": "Według rozstrzygnięcia losu ma być podzielone jego dziedzictwo między liczniejszego a mniej licznego”.",
+      "sourceRefs": [
+        "orig.NUM.26.56"
+      ]
+    },
+    {
+      "id": "NUM.26.57",
+      "number": 57,
+      "text": "To są policzni Lewiego według swoich rodów: od Gerszona ród Gerszonowy; od Kehata ród Kehatowy; od Merariego ród Merariowy.",
+      "sourceRefs": [
+        "orig.NUM.26.57"
+      ]
+    },
+    {
+      "id": "NUM.26.58",
+      "number": 58,
+      "text": "To są rody Lewiego: ród Libniowy, ród Chebronowy, ród Machliowy, ród Musziowy, ród Korachowy. Kehat spłodził Amrama.",
+      "sourceRefs": [
+        "orig.NUM.26.58"
+      ]
+    },
+    {
+      "id": "NUM.26.59",
+      "number": 59,
+      "text": "Imię żony Amrama: Jokebed, córka Lewiego, którą matka urodziła Lewiemu w Egipcie; urodziła Amramowi Aarona, Mojżesza i Miriam, ich siostrę.",
+      "sourceRefs": [
+        "orig.NUM.26.59"
+      ]
+    },
+    {
+      "id": "NUM.26.60",
+      "number": 60,
+      "text": "Aaronowi urodzili się Nadab, Abihu, Eleazar i Itamar.",
+      "sourceRefs": [
+        "orig.NUM.26.60"
+      ]
+    },
+    {
+      "id": "NUM.26.61",
+      "number": 61,
+      "text": "Nadab i Abihu umarli, gdy przynieśli obcy ogień przed PANA.",
+      "sourceRefs": [
+        "orig.NUM.26.61"
+      ]
+    },
+    {
+      "id": "NUM.26.62",
+      "number": 62,
+      "text": "Ich policzonych było dwadzieścia trzy tysiące, każdy mężczyzna od pierwszego miesiąca życia wzwyż; nie zostali bowiem policzeni pośród synów Izraela, ponieważ nie dano im dziedzictwa pośród synów Izraela.",
+      "sourceRefs": [
+        "orig.NUM.26.62"
+      ]
+    },
+    {
+      "id": "NUM.26.63",
+      "number": 63,
+      "text": "To są policzni przez Mojżesza i Eleazara, kapłana, którzy policzyli synów Izraela na równinach Moabu nad Jordanem, naprzeciw Jerycha.",
+      "sourceRefs": [
+        "orig.NUM.26.63"
+      ]
+    },
+    {
+      "id": "NUM.26.64",
+      "number": 64,
+      "text": "Wśród nich nie było żadnego z policzonych przez Mojżesza i Aarona, kapłana, którzy policzyli synów Izraela na pustyni Synaj.",
+      "sourceRefs": [
+        "orig.NUM.26.64"
+      ]
+    },
+    {
+      "id": "NUM.26.65",
+      "number": 65,
+      "text": "PAN bowiem powiedział im: „Na pewno umrą na pustyni”. I nie został z nich żaden, oprócz Kaleba, syna Jefunnego, i Jozuego, syna Nuna.",
+      "sourceRefs": [
+        "orig.NUM.26.65"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.NUM.26.1",
+      "verseNumber": 1,
+      "text": "וַיֹּאמֶר יְהוָה אֶל־מֹשֶׁה וְאֶל אֶלְעָזָר בֶּן־אַהֲרֹן הַכֹּהֵן לֵאמֹֽר ׃ Lematy: וַיֹּאמֶר (559); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); וְאֶל (413); אֶלְעָזָר (499); בֶּן (1121); אַהֲרֹן (175); הַכֹּהֵן (3548); לֵאמֹֽר (559)."
+    },
+    {
+      "id": "orig.NUM.26.2",
+      "verseNumber": 2,
+      "text": "שְׂאוּ אֶת־רֹאשׁ כָּל־עֲדַת בְּנֵי־יִשְׂרָאֵל מִבֶּן עֶשְׂרִים שָׁנָה וָמַעְלָה לְבֵית אֲבֹתָם כָּל־יֹצֵא צָבָא בְּיִשְׂרָאֵֽל ׃ Lematy: שְׂאוּ (5375); אֶת (853); רֹאשׁ (7218); כָּל (3605); עֲדַת (5712); בְּנֵי (1121); יִשְׂרָאֵל (3478); מִבֶּן (1121); עֶשְׂרִים (6242); שָׁנָה (8141); וָמַעְלָה (4605); לְבֵית (1004); אֲבֹתָם (1); כָּל (3605); יֹצֵא (3318); צָבָא (6635); בְּיִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.NUM.26.3",
+      "verseNumber": 3,
+      "text": "וַיְדַבֵּר מֹשֶׁה וְאֶלְעָזָר הַכֹּהֵן אֹתָם בְּעַֽרְבֹת מוֹאָב עַל־יַרְדֵּן יְרֵחוֹ לֵאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); מֹשֶׁה (4872); וְאֶלְעָזָר (499); הַכֹּהֵן (3548); אֹתָם (853); בְּעַֽרְבֹת (6160); מוֹאָב (4124); עַל (5921); יַרְדֵּן (3383); יְרֵחוֹ (3405); לֵאמֹֽר (559)."
+    },
+    {
+      "id": "orig.NUM.26.4",
+      "verseNumber": 4,
+      "text": "מִבֶּן עֶשְׂרִים שָׁנָה וָמָעְלָה כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה וּבְנֵי יִשְׂרָאֵל הַיֹּצְאִים מֵאֶרֶץ מִצְרָֽיִם ׃ Lematy: מִבֶּן (1121); עֶשְׂרִים (6242); שָׁנָה (8141); וָמָעְלָה (4605); כַּאֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); אֶת (853); מֹשֶׁה (4872); וּבְנֵי (1121); יִשְׂרָאֵל (3478); הַיֹּצְאִים (3318); מֵאֶרֶץ (776); מִצְרָֽיִם (4714)."
+    },
+    {
+      "id": "orig.NUM.26.5",
+      "verseNumber": 5,
+      "text": "רְאוּבֵן בְּכוֹר יִשְׂרָאֵל בְּנֵי רְאוּבֵן חֲנוֹךְ מִשְׁפַּחַת הַחֲנֹכִי לְפַלּוּא מִשְׁפַּחַת הַפַּלֻּאִֽי ׃ Lematy: רְאוּבֵן (7205); בְּכוֹר (1060); יִשְׂרָאֵל (3478); בְּנֵי (1121); רְאוּבֵן (7205); חֲנוֹךְ (2585); מִשְׁפַּחַת (4940); הַחֲנֹכִי (2599); לְפַלּוּא (6396); מִשְׁפַּחַת (4940); הַפַּלֻּאִֽי (6384)."
+    },
+    {
+      "id": "orig.NUM.26.6",
+      "verseNumber": 6,
+      "text": "לְחֶצְרֹן מִשְׁפַּחַת הַֽחֶצְרוֹנִי לְכַרְמִי מִשְׁפַּחַת הַכַּרְמִֽי ׃ Lematy: לְחֶצְרֹן (2696); מִשְׁפַּחַת (4940); הַֽחֶצְרוֹנִי (2697); לְכַרְמִי (3756); מִשְׁפַּחַת (4940); הַכַּרְמִֽי (3757)."
+    },
+    {
+      "id": "orig.NUM.26.7",
+      "verseNumber": 7,
+      "text": "אֵלֶּה מִשְׁפְּחֹת הָרֻֽאוּבֵנִי וַיִּהְיוּ פְקֻדֵיהֶם שְׁלֹשָׁה וְאַרְבָּעִים אֶלֶף וּשְׁבַע מֵאוֹת וּשְׁלֹשִֽׁים ׃ Lematy: אֵלֶּה (428); מִשְׁפְּחֹת (4940); הָרֻֽאוּבֵנִי (7206); וַיִּהְיוּ (1961); פְקֻדֵיהֶם (6485); שְׁלֹשָׁה (7969); וְאַרְבָּעִים (705); אֶלֶף (505); וּשְׁבַע (7651); מֵאוֹת (3967); וּשְׁלֹשִֽׁים (7970)."
+    },
+    {
+      "id": "orig.NUM.26.8",
+      "verseNumber": 8,
+      "text": "וּבְנֵי פַלּוּא אֱלִיאָֽב ׃ Lematy: וּבְנֵי (1121); פַלּוּא (6396); אֱלִיאָֽב (446)."
+    },
+    {
+      "id": "orig.NUM.26.9",
+      "verseNumber": 9,
+      "text": "וּבְנֵי אֱלִיאָב נְמוּאֵל וְדָתָן וַאֲבִירָם הֽוּא־דָתָן וַאֲבִירָם קרואי קְרִיאֵי הָעֵדָה אֲשֶׁר הִצּוּ עַל־מֹשֶׁה וְעַֽל־אַהֲרֹן בַּעֲדַת־קֹרַח בְּהַצֹּתָם עַל־יְהוָֽה ׃ Lematy: וּבְנֵי (1121); אֱלִיאָב (446); נְמוּאֵל (5241); וְדָתָן (1885); וַאֲבִירָם (48); הֽוּא (1931); דָתָן (1885); וַאֲבִירָם (48); קרואי (7121); קְרִיאֵי (7148); הָעֵדָה (5712); אֲשֶׁר (834); הִצּוּ (5327); עַל (5921); מֹשֶׁה (4872); וְעַֽל (5921); אַהֲרֹן (175); בַּעֲדַת (5712); קֹרַח (7141); בְּהַצֹּתָם (5327); עַל (5921); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.NUM.26.10",
+      "verseNumber": 10,
+      "text": "וַתִּפְתַּח הָאָרֶץ אֶת־פִּיהָ וַתִּבְלַע אֹתָם וְאֶת־קֹרַח בְּמוֹת הָעֵדָה בַּאֲכֹל הָאֵשׁ אֵת חֲמִשִּׁים וּמָאתַיִם אִישׁ וַיִּהְיוּ לְנֵֽס ׃ Lematy: וַתִּפְתַּח (6605); הָאָרֶץ (776); אֶת (853); פִּיהָ (6310); וַתִּבְלַע (1104); אֹתָם (853); וְאֶת (853); קֹרַח (7141); בְּמוֹת (4194); הָעֵדָה (5712); בַּאֲכֹל (398); הָאֵשׁ (784); אֵת (853); חֲמִשִּׁים (2572); וּמָאתַיִם (3967); אִישׁ (376); וַיִּהְיוּ (1961); לְנֵֽס (5251)."
+    },
+    {
+      "id": "orig.NUM.26.11",
+      "verseNumber": 11,
+      "text": "וּבְנֵי־קֹרַח לֹא־מֵֽתוּ ׃ Lematy: וּבְנֵי (1121); קֹרַח (7141); לֹא (3808); מֵֽתוּ (4191)."
+    },
+    {
+      "id": "orig.NUM.26.12",
+      "verseNumber": 12,
+      "text": "בְּנֵי שִׁמְעוֹן לְמִשְׁפְּחֹתָם לִנְמוּאֵל מִשְׁפַּחַת הַנְּמוּאֵלִי לְיָמִין מִשְׁפַּחַת הַיָּמִינִי לְיָכִין מִשְׁפַּחַת הַיָּכִינִֽי ׃ Lematy: בְּנֵי (1121); שִׁמְעוֹן (8095); לְמִשְׁפְּחֹתָם (4940); לִנְמוּאֵל (5241); מִשְׁפַּחַת (4940); הַנְּמוּאֵלִי (5242); לְיָמִין (3226); מִשְׁפַּחַת (4940); הַיָּמִינִי (3228); לְיָכִין (3199); מִשְׁפַּחַת (4940); הַיָּכִינִֽי (3200)."
+    },
+    {
+      "id": "orig.NUM.26.13",
+      "verseNumber": 13,
+      "text": "לְזֶרַח מִשְׁפַּחַת הַזַּרְחִי לְשָׁאוּל מִשְׁפַּחַת הַשָּׁאוּלִֽי ׃ Lematy: לְזֶרַח (2226); מִשְׁפַּחַת (4940); הַזַּרְחִי (2227); לְשָׁאוּל (7586); מִשְׁפַּחַת (4940); הַשָּׁאוּלִֽי (7587)."
+    },
+    {
+      "id": "orig.NUM.26.14",
+      "verseNumber": 14,
+      "text": "אֵלֶּה מִשְׁפְּחֹת הַשִּׁמְעֹנִי שְׁנַיִם וְעֶשְׂרִים אֶלֶף וּמָאתָֽיִם ׃ Lematy: אֵלֶּה (428); מִשְׁפְּחֹת (4940); הַשִּׁמְעֹנִי (8099); שְׁנַיִם (8147); וְעֶשְׂרִים (6242); אֶלֶף (505); וּמָאתָֽיִם (3967)."
+    },
+    {
+      "id": "orig.NUM.26.15",
+      "verseNumber": 15,
+      "text": "בְּנֵי גָד לְמִשְׁפְּחֹתָם לִצְפוֹן מִשְׁפַּחַת הַצְּפוֹנִי לְחַגִּי מִשְׁפַּחַת הַֽחַגִּי לְשׁוּנִי מִשְׁפַּחַת הַשּׁוּנִֽי ׃ Lematy: בְּנֵי (1121); גָד (1410); לְמִשְׁפְּחֹתָם (4940); לִצְפוֹן (6827); מִשְׁפַּחַת (4940); הַצְּפוֹנִי (6831); לְחַגִּי (2291); מִשְׁפַּחַת (4940); הַֽחַגִּי (2291); לְשׁוּנִי (7764); מִשְׁפַּחַת (4940); הַשּׁוּנִֽי (7765)."
+    },
+    {
+      "id": "orig.NUM.26.16",
+      "verseNumber": 16,
+      "text": "לְאָזְנִי מִשְׁפַּחַת הָאָזְנִי לְעֵרִי מִשְׁפַּחַת הָעֵרִֽי ׃ Lematy: לְאָזְנִי (244); מִשְׁפַּחַת (4940); הָאָזְנִי (244); לְעֵרִי (6179); מִשְׁפַּחַת (4940); הָעֵרִֽי (6180)."
+    },
+    {
+      "id": "orig.NUM.26.17",
+      "verseNumber": 17,
+      "text": "לַאֲרוֹד מִשְׁפַּחַת הָאֲרוֹדִי לְאַרְאֵלִי מִשְׁפַּחַת הָאַרְאֵלִֽי ׃ Lematy: לַאֲרוֹד (720); מִשְׁפַּחַת (4940); הָאֲרוֹדִי (722); לְאַרְאֵלִי (692); מִשְׁפַּחַת (4940); הָאַרְאֵלִֽי (692)."
+    },
+    {
+      "id": "orig.NUM.26.18",
+      "verseNumber": 18,
+      "text": "אֵלֶּה מִשְׁפְּחֹת בְּנֵֽי־גָד לִפְקֻדֵיהֶם אַרְבָּעִים אֶלֶף וַחֲמֵשׁ מֵאֽוֹת ׃ Lematy: אֵלֶּה (428); מִשְׁפְּחֹת (4940); בְּנֵֽי (1121); גָד (1410); לִפְקֻדֵיהֶם (6485); אַרְבָּעִים (705); אֶלֶף (505); וַחֲמֵשׁ (2568); מֵאֽוֹת (3967)."
+    },
+    {
+      "id": "orig.NUM.26.19",
+      "verseNumber": 19,
+      "text": "בְּנֵי יְהוּדָה עֵר וְאוֹנָן וַיָּמָת עֵר וְאוֹנָן בְּאֶרֶץ כְּנָֽעַן ׃ Lematy: בְּנֵי (1121); יְהוּדָה (3063); עֵר (6147); וְאוֹנָן (209); וַיָּמָת (4191); עֵר (6147); וְאוֹנָן (209); בְּאֶרֶץ (776); כְּנָֽעַן (3667)."
+    },
+    {
+      "id": "orig.NUM.26.20",
+      "verseNumber": 20,
+      "text": "וַיִּהְיוּ בְנֵי־יְהוּדָה לְמִשְׁפְּחֹתָם לְשֵׁלָה מִשְׁפַּחַת הַשֵּׁלָנִי לְפֶרֶץ מִשְׁפַּחַת הַפַּרְצִי לְזֶרַח מִשְׁפַּחַת הַזַּרְחִֽי ׃ Lematy: וַיִּהְיוּ (1961); בְנֵי (1121); יְהוּדָה (3063); לְמִשְׁפְּחֹתָם (4940); לְשֵׁלָה (7956); מִשְׁפַּחַת (4940); הַשֵּׁלָנִי (8024); לְפֶרֶץ (6557); מִשְׁפַּחַת (4940); הַפַּרְצִי (6558); לְזֶרַח (2226); מִשְׁפַּחַת (4940); הַזַּרְחִֽי (2227)."
+    },
+    {
+      "id": "orig.NUM.26.21",
+      "verseNumber": 21,
+      "text": "וַיִּהְיוּ בְנֵי־פֶרֶץ לְחֶצְרֹן מִשְׁפַּחַת הַֽחֶצְרֹנִי לְחָמוּל מִשְׁפַּחַת הֶחָמוּלִֽי ׃ Lematy: וַיִּהְיוּ (1961); בְנֵי (1121); פֶרֶץ (6557); לְחֶצְרֹן (2696); מִשְׁפַּחַת (4940); הַֽחֶצְרֹנִי (2697); לְחָמוּל (2538); מִשְׁפַּחַת (4940); הֶחָמוּלִֽי (2539)."
+    },
+    {
+      "id": "orig.NUM.26.22",
+      "verseNumber": 22,
+      "text": "אֵלֶּה מִשְׁפְּחֹת יְהוּדָה לִפְקֻדֵיהֶם שִׁשָּׁה וְשִׁבְעִים אֶלֶף וַחֲמֵשׁ מֵאֽוֹת ׃ Lematy: אֵלֶּה (428); מִשְׁפְּחֹת (4940); יְהוּדָה (3063); לִפְקֻדֵיהֶם (6485); שִׁשָּׁה (8337); וְשִׁבְעִים (7657); אֶלֶף (505); וַחֲמֵשׁ (2568); מֵאֽוֹת (3967)."
+    },
+    {
+      "id": "orig.NUM.26.23",
+      "verseNumber": 23,
+      "text": "בְּנֵי יִשָּׂשכָר לְמִשְׁפְּחֹתָם תּוֹלָע מִשְׁפַּחַת הַתּוֹלָעִי לְפֻוָה מִשְׁפַּחַת הַפּוּנִֽי ׃ Lematy: בְּנֵי (1121); יִשָּׂשכָר (3485); לְמִשְׁפְּחֹתָם (4940); תּוֹלָע (8439); מִשְׁפַּחַת (4940); הַתּוֹלָעִי (8440); לְפֻוָה (6312); מִשְׁפַּחַת (4940); הַפּוּנִֽי (6324)."
+    },
+    {
+      "id": "orig.NUM.26.24",
+      "verseNumber": 24,
+      "text": "לְיָשׁוּב מִשְׁפַּחַת הַיָּשׁוּבִי לְשִׁמְרֹן מִשְׁפַּחַת הַשִּׁמְרֹנִֽי ׃ Lematy: לְיָשׁוּב (3437); מִשְׁפַּחַת (4940); הַיָּשׁוּבִי (3432); לְשִׁמְרֹן (8110); מִשְׁפַּחַת (4940); הַשִּׁמְרֹנִֽי (8117)."
+    },
+    {
+      "id": "orig.NUM.26.25",
+      "verseNumber": 25,
+      "text": "אֵלֶּה מִשְׁפְּחֹת יִשָּׂשכָר לִפְקֻדֵיהֶם אַרְבָּעָה וְשִׁשִּׁים אֶלֶף וּשְׁלֹשׁ מֵאֽוֹת ׃ Lematy: אֵלֶּה (428); מִשְׁפְּחֹת (4940); יִשָּׂשכָר (3485); לִפְקֻדֵיהֶם (6485); אַרְבָּעָה (702); וְשִׁשִּׁים (8346); אֶלֶף (505); וּשְׁלֹשׁ (7969); מֵאֽוֹת (3967)."
+    },
+    {
+      "id": "orig.NUM.26.26",
+      "verseNumber": 26,
+      "text": "בְּנֵי זְבוּלֻן לְמִשְׁפְּחֹתָם לְסֶרֶד מִשְׁפַּחַת הַסַּרְדִּי לְאֵלוֹן מִשְׁפַּחַת הָאֵלֹנִי לְיַחְלְאֵל מִשְׁפַּחַת הַיַּחְלְאֵלִֽי ׃ Lematy: בְּנֵי (1121); זְבוּלֻן (2074); לְמִשְׁפְּחֹתָם (4940); לְסֶרֶד (5624); מִשְׁפַּחַת (4940); הַסַּרְדִּי (5625); לְאֵלוֹן (356); מִשְׁפַּחַת (4940); הָאֵלֹנִי (440); לְיַחְלְאֵל (3177); מִשְׁפַּחַת (4940); הַיַּחְלְאֵלִֽי (3178)."
+    },
+    {
+      "id": "orig.NUM.26.27",
+      "verseNumber": 27,
+      "text": "אֵלֶּה מִשְׁפְּחֹת הַזְּבוּלֹנִי לִפְקֻדֵיהֶם שִׁשִּׁים אֶלֶף וַחֲמֵשׁ מֵאֽוֹת ׃ Lematy: אֵלֶּה (428); מִשְׁפְּחֹת (4940); הַזְּבוּלֹנִי (2075); לִפְקֻדֵיהֶם (6485); שִׁשִּׁים (8346); אֶלֶף (505); וַחֲמֵשׁ (2568); מֵאֽוֹת (3967)."
+    },
+    {
+      "id": "orig.NUM.26.28",
+      "verseNumber": 28,
+      "text": "בְּנֵי יוֹסֵף לְמִשְׁפְּחֹתָם מְנַשֶּׁה וְאֶפְרָֽיִם ׃ Lematy: בְּנֵי (1121); יוֹסֵף (3130); לְמִשְׁפְּחֹתָם (4940); מְנַשֶּׁה (4519); וְאֶפְרָֽיִם (669)."
+    },
+    {
+      "id": "orig.NUM.26.29",
+      "verseNumber": 29,
+      "text": "בְּנֵי מְנַשֶּׁה לְמָכִיר מִשְׁפַּחַת הַמָּכִירִי וּמָכִיר הוֹלִיד אֶת־גִּלְעָד לְגִלְעָד מִשְׁפַּחַת הַגִּלְעָדִֽי ׃ Lematy: בְּנֵי (1121); מְנַשֶּׁה (4519); לְמָכִיר (4353); מִשְׁפַּחַת (4940); הַמָּכִירִי (4354); וּמָכִיר (4353); הוֹלִיד (3205); אֶת (853); גִּלְעָד (1568); לְגִלְעָד (1568); מִשְׁפַּחַת (4940); הַגִּלְעָדִֽי (1569)."
+    },
+    {
+      "id": "orig.NUM.26.30",
+      "verseNumber": 30,
+      "text": "אֵלֶּה בְּנֵי גִלְעָד אִיעֶזֶר מִשְׁפַּחַת הָאִֽיעֶזְרִי לְחֵלֶק מִשְׁפַּחַת הַֽחֶלְקִֽי ׃ Lematy: אֵלֶּה (428); בְּנֵי (1121); גִלְעָד (1568); אִיעֶזֶר (372); מִשְׁפַּחַת (4940); הָאִֽיעֶזְרִי (373); לְחֵלֶק (2507); מִשְׁפַּחַת (4940); הַֽחֶלְקִֽי (2516)."
+    },
+    {
+      "id": "orig.NUM.26.31",
+      "verseNumber": 31,
+      "text": "וְאַשְׂרִיאֵל מִשְׁפַּחַת הָֽאַשְׂרִֽאֵלִי וְשֶׁכֶם מִשְׁפַּחַת הַשִּׁכְמִֽי ׃ Lematy: וְאַשְׂרִיאֵל (844); מִשְׁפַּחַת (4940); הָֽאַשְׂרִֽאֵלִי (845); וְשֶׁכֶם (7928); מִשְׁפַּחַת (4940); הַשִּׁכְמִֽי (7930)."
+    },
+    {
+      "id": "orig.NUM.26.32",
+      "verseNumber": 32,
+      "text": "וּשְׁמִידָע מִשְׁפַּחַת הַשְּׁמִידָעִי וְחֵפֶר מִשְׁפַּחַת הַֽחֶפְרִֽי ׃ Lematy: וּשְׁמִידָע (8061); מִשְׁפַּחַת (4940); הַשְּׁמִידָעִי (8062); וְחֵפֶר (2660); מִשְׁפַּחַת (4940); הַֽחֶפְרִֽי (2662)."
+    },
+    {
+      "id": "orig.NUM.26.33",
+      "verseNumber": 33,
+      "text": "וּצְלָפְחָד בֶּן־חֵפֶר לֹא־הָיוּ לוֹ בָּנִים כִּי אִם־בָּנוֹת וְשֵׁם בְּנוֹת צְלָפְחָד מַחְלָה וְנֹעָה חָגְלָה מִלְכָּה וְתִרְצָֽה ׃ Lematy: וּצְלָפְחָד (6765); בֶּן (1121); חֵפֶר (2660); לֹא (3808); הָיוּ (1961); לוֹ (—); בָּנִים (1121); כִּי (3588); אִם (518); בָּנוֹת (1323); וְשֵׁם (8034); בְּנוֹת (1323); צְלָפְחָד (6765); מַחְלָה (4244); וְנֹעָה (5270); חָגְלָה (2295); מִלְכָּה (4435); וְתִרְצָֽה (8656)."
+    },
+    {
+      "id": "orig.NUM.26.34",
+      "verseNumber": 34,
+      "text": "אֵלֶּה מִשְׁפְּחֹת מְנַשֶּׁה וּפְקֻדֵיהֶם שְׁנַיִם וַחֲמִשִּׁים אֶלֶף וּשְׁבַע מֵאֽוֹת ׃ Lematy: אֵלֶּה (428); מִשְׁפְּחֹת (4940); מְנַשֶּׁה (4519); וּפְקֻדֵיהֶם (6485); שְׁנַיִם (8147); וַחֲמִשִּׁים (2572); אֶלֶף (505); וּשְׁבַע (7651); מֵאֽוֹת (3967)."
+    },
+    {
+      "id": "orig.NUM.26.35",
+      "verseNumber": 35,
+      "text": "אֵלֶּה בְנֵי־אֶפְרַיִם לְמִשְׁפְּחֹתָם לְשׁוּתֶלַח מִשְׁפַּחַת הַשֻּׁתַלְחִי לְבֶכֶר מִשְׁפַּחַת הַבַּכְרִי לְתַחַן מִשְׁפַּחַת הַֽתַּחֲנִֽי ׃ Lematy: אֵלֶּה (428); בְנֵי (1121); אֶפְרַיִם (669); לְמִשְׁפְּחֹתָם (4940); לְשׁוּתֶלַח (7803); מִשְׁפַּחַת (4940); הַשֻּׁתַלְחִי (8364); לְבֶכֶר (1071); מִשְׁפַּחַת (4940); הַבַּכְרִי (1076); לְתַחַן (8465); מִשְׁפַּחַת (4940); הַֽתַּחֲנִֽי (8470)."
+    },
+    {
+      "id": "orig.NUM.26.36",
+      "verseNumber": 36,
+      "text": "וְאֵלֶּה בְּנֵי שׁוּתָלַח לְעֵרָן מִשְׁפַּחַת הָעֵרָנִֽי ׃ Lematy: וְאֵלֶּה (428); בְּנֵי (1121); שׁוּתָלַח (7803); לְעֵרָן (6197); מִשְׁפַּחַת (4940); הָעֵרָנִֽי (6198)."
+    },
+    {
+      "id": "orig.NUM.26.37",
+      "verseNumber": 37,
+      "text": "אֵלֶּה מִשְׁפְּחֹת בְּנֵי־אֶפְרַיִם לִפְקֻדֵיהֶם שְׁנַיִם וּשְׁלֹשִׁים אֶלֶף וַחֲמֵשׁ מֵאוֹת אֵלֶּה בְנֵי־יוֹסֵף לְמִשְׁפְּחֹתָֽם ׃ Lematy: אֵלֶּה (428); מִשְׁפְּחֹת (4940); בְּנֵי (1121); אֶפְרַיִם (669); לִפְקֻדֵיהֶם (6485); שְׁנַיִם (8147); וּשְׁלֹשִׁים (7970); אֶלֶף (505); וַחֲמֵשׁ (2568); מֵאוֹת (3967); אֵלֶּה (428); בְנֵי (1121); יוֹסֵף (3130); לְמִשְׁפְּחֹתָֽם (4940)."
+    },
+    {
+      "id": "orig.NUM.26.38",
+      "verseNumber": 38,
+      "text": "בְּנֵי בִנְיָמִן לְמִשְׁפְּחֹתָם לְבֶלַע מִשְׁפַּחַת הַבַּלְעִי לְאַשְׁבֵּל מִשְׁפַּחַת הָֽאַשְׁבֵּלִי לַאֲחִירָם מִשְׁפַּחַת הָאֲחִירָמִֽי ׃ Lematy: בְּנֵי (1121); בִנְיָמִן (1144); לְמִשְׁפְּחֹתָם (4940); לְבֶלַע (1106); מִשְׁפַּחַת (4940); הַבַּלְעִי (1108); לְאַשְׁבֵּל (788); מִשְׁפַּחַת (4940); הָֽאַשְׁבֵּלִי (789); לַאֲחִירָם (297); מִשְׁפַּחַת (4940); הָאֲחִירָמִֽי (298)."
+    },
+    {
+      "id": "orig.NUM.26.39",
+      "verseNumber": 39,
+      "text": "לִשְׁפוּפָם מִשְׁפַּחַת הַשּׁוּפָמִי לְחוּפָם מִשְׁפַּחַת הַחוּפָמִֽי ׃ Lematy: לִשְׁפוּפָם (8197); מִשְׁפַּחַת (4940); הַשּׁוּפָמִי (7781); לְחוּפָם (2349); מִשְׁפַּחַת (4940); הַחוּפָמִֽי (2350)."
+    },
+    {
+      "id": "orig.NUM.26.40",
+      "verseNumber": 40,
+      "text": "וַיִּהְיוּ בְנֵי־בֶלַע אַרְדְּ וְנַעֲמָן מִשְׁפַּחַת הָֽאַרְדִּי לְנַֽעֲמָן מִשְׁפַּחַת הַֽנַּעֲמִֽי ׃ Lematy: וַיִּהְיוּ (1961); בְנֵי (1121); בֶלַע (1106); אַרְדְּ (714); וְנַעֲמָן (5283); מִשְׁפַּחַת (4940); הָֽאַרְדִּי (716); לְנַֽעֲמָן (5283); מִשְׁפַּחַת (4940); הַֽנַּעֲמִֽי (5280)."
+    },
+    {
+      "id": "orig.NUM.26.41",
+      "verseNumber": 41,
+      "text": "אֵלֶּה בְנֵי־בִנְיָמִן לְמִשְׁפְּחֹתָם וּפְקֻדֵיהֶם חֲמִשָּׁה וְאַרְבָּעִים אֶלֶף וְשֵׁשׁ מֵאֽוֹת ׃ Lematy: אֵלֶּה (428); בְנֵי (1121); בִנְיָמִן (1144); לְמִשְׁפְּחֹתָם (4940); וּפְקֻדֵיהֶם (6485); חֲמִשָּׁה (2568); וְאַרְבָּעִים (705); אֶלֶף (505); וְשֵׁשׁ (8337); מֵאֽוֹת (3967)."
+    },
+    {
+      "id": "orig.NUM.26.42",
+      "verseNumber": 42,
+      "text": "אֵלֶּה בְנֵי־דָן לְמִשְׁפְּחֹתָם לְשׁוּחָם מִשְׁפַּחַת הַשּׁוּחָמִי אֵלֶּה מִשְׁפְּחֹת דָּן לְמִשְׁפְּחֹתָֽם ׃ Lematy: אֵלֶּה (428); בְנֵי (1121); דָן (1835); לְמִשְׁפְּחֹתָם (4940); לְשׁוּחָם (7748); מִשְׁפַּחַת (4940); הַשּׁוּחָמִי (7749); אֵלֶּה (428); מִשְׁפְּחֹת (4940); דָּן (1835); לְמִשְׁפְּחֹתָֽם (4940)."
+    },
+    {
+      "id": "orig.NUM.26.43",
+      "verseNumber": 43,
+      "text": "כָּל־מִשְׁפְּחֹת הַשּׁוּחָמִי לִפְקֻדֵיהֶם אַרְבָּעָה וְשִׁשִּׁים אֶלֶף וְאַרְבַּע מֵאֽוֹת ׃ Lematy: כָּל (3605); מִשְׁפְּחֹת (4940); הַשּׁוּחָמִי (7749); לִפְקֻדֵיהֶם (6485); אַרְבָּעָה (702); וְשִׁשִּׁים (8346); אֶלֶף (505); וְאַרְבַּע (702); מֵאֽוֹת (3967)."
+    },
+    {
+      "id": "orig.NUM.26.44",
+      "verseNumber": 44,
+      "text": "בְּנֵי אָשֵׁר לְמִשְׁפְּחֹתָם לְיִמְנָה מִשְׁפַּחַת הַיִּמְנָה לְיִשְׁוִי מִשְׁפַּחַת הַיִּשְׁוִי לִבְרִיעָה מִשְׁפַּחַת הַבְּרִיעִֽי ׃ Lematy: בְּנֵי (1121); אָשֵׁר (836); לְמִשְׁפְּחֹתָם (4940); לְיִמְנָה (3232); מִשְׁפַּחַת (4940); הַיִּמְנָה (3232); לְיִשְׁוִי (3440); מִשְׁפַּחַת (4940); הַיִּשְׁוִי (3441); לִבְרִיעָה (1283); מִשְׁפַּחַת (4940); הַבְּרִיעִֽי (1284)."
+    },
+    {
+      "id": "orig.NUM.26.45",
+      "verseNumber": 45,
+      "text": "לִבְנֵי בְרִיעָה לְחֶבֶר מִשְׁפַּחַת הַֽחֶבְרִי לְמַלְכִּיאֵל מִשְׁפַּחַת הַמַּלְכִּיאֵלִֽי ׃ Lematy: לִבְנֵי (1121); בְרִיעָה (1283); לְחֶבֶר (2268); מִשְׁפַּחַת (4940); הַֽחֶבְרִי (2277); לְמַלְכִּיאֵל (4439); מִשְׁפַּחַת (4940); הַמַּלְכִּיאֵלִֽי (4440)."
+    },
+    {
+      "id": "orig.NUM.26.46",
+      "verseNumber": 46,
+      "text": "וְשֵׁם בַּת־אָשֵׁר שָֽׂרַח ׃ Lematy: וְשֵׁם (8034); בַּת (1323); אָשֵׁר (836); שָֽׂרַח (8294)."
+    },
+    {
+      "id": "orig.NUM.26.47",
+      "verseNumber": 47,
+      "text": "אֵלֶּה מִשְׁפְּחֹת בְּנֵי־אָשֵׁר לִפְקֻדֵיהֶם שְׁלֹשָׁה וַחֲמִשִּׁים אֶלֶף וְאַרְבַּע מֵאֽוֹת ׃ Lematy: אֵלֶּה (428); מִשְׁפְּחֹת (4940); בְּנֵי (1121); אָשֵׁר (836); לִפְקֻדֵיהֶם (6485); שְׁלֹשָׁה (7969); וַחֲמִשִּׁים (2572); אֶלֶף (505); וְאַרְבַּע (702); מֵאֽוֹת (3967)."
+    },
+    {
+      "id": "orig.NUM.26.48",
+      "verseNumber": 48,
+      "text": "בְּנֵי נַפְתָּלִי לְמִשְׁפְּחֹתָם לְיַחְצְאֵל מִשְׁפַּחַת הַיַּחְצְאֵלִי לְגוּנִי מִשְׁפַּחַת הַגּוּנִֽי ׃ Lematy: בְּנֵי (1121); נַפְתָּלִי (5321); לְמִשְׁפְּחֹתָם (4940); לְיַחְצְאֵל (3183); מִשְׁפַּחַת (4940); הַיַּחְצְאֵלִי (3184); לְגוּנִי (1476); מִשְׁפַּחַת (4940); הַגּוּנִֽי (1477)."
+    },
+    {
+      "id": "orig.NUM.26.49",
+      "verseNumber": 49,
+      "text": "לְיֵצֶר מִשְׁפַּחַת הַיִּצְרִי לְשִׁלֵּם מִשְׁפַּחַת הַשִּׁלֵּמִֽי ׃ Lematy: לְיֵצֶר (3337); מִשְׁפַּחַת (4940); הַיִּצְרִי (3340); לְשִׁלֵּם (8006); מִשְׁפַּחַת (4940); הַשִּׁלֵּמִֽי (8016)."
+    },
+    {
+      "id": "orig.NUM.26.50",
+      "verseNumber": 50,
+      "text": "אֵלֶּה מִשְׁפְּחֹת נַפְתָּלִי לְמִשְׁפְּחֹתָם וּפְקֻדֵיהֶם חֲמִשָּׁה וְאַרְבָּעִים אֶלֶף וְאַרְבַּע מֵאֽוֹת ׃ Lematy: אֵלֶּה (428); מִשְׁפְּחֹת (4940); נַפְתָּלִי (5321); לְמִשְׁפְּחֹתָם (4940); וּפְקֻדֵיהֶם (6485); חֲמִשָּׁה (2568); וְאַרְבָּעִים (705); אֶלֶף (505); וְאַרְבַּע (702); מֵאֽוֹת (3967)."
+    },
+    {
+      "id": "orig.NUM.26.51",
+      "verseNumber": 51,
+      "text": "אֵלֶּה פְּקוּדֵי בְּנֵי יִשְׂרָאֵל שֵׁשׁ־מֵאוֹת אֶלֶף וָאָלֶף שְׁבַע מֵאוֹת וּשְׁלֹשִֽׁים ׃ Lematy: אֵלֶּה (428); פְּקוּדֵי (6485); בְּנֵי (1121); יִשְׂרָאֵל (3478); שֵׁשׁ (8337); מֵאוֹת (3967); אֶלֶף (505); וָאָלֶף (505); שְׁבַע (7651); מֵאוֹת (3967); וּשְׁלֹשִֽׁים (7970)."
+    },
+    {
+      "id": "orig.NUM.26.52",
+      "verseNumber": 52,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); לֵּאמֹֽר (559)."
+    },
+    {
+      "id": "orig.NUM.26.53",
+      "verseNumber": 53,
+      "text": "לָאֵלֶּה תֵּחָלֵק הָאָרֶץ בְּנַחֲלָה בְּמִסְפַּר שֵׁמֽוֹת ׃ Lematy: לָאֵלֶּה (428); תֵּחָלֵק (2505); הָאָרֶץ (776); בְּנַחֲלָה (5159); בְּמִסְפַּר (4557); שֵׁמֽוֹת (8034)."
+    },
+    {
+      "id": "orig.NUM.26.54",
+      "verseNumber": 54,
+      "text": "לָרַב תַּרְבֶּה נַחֲלָתוֹ וְלַמְעַט תַּמְעִיט נַחֲלָתוֹ אִישׁ לְפִי פְקֻדָיו יֻתַּן נַחֲלָתֽוֹ ׃ Lematy: לָרַב (7227); תַּרְבֶּה (7235); נַחֲלָתוֹ (5159); וְלַמְעַט (4592); תַּמְעִיט (4591); נַחֲלָתוֹ (5159); אִישׁ (376); לְפִי (6310); פְקֻדָיו (6485); יֻתַּן (5414); נַחֲלָתֽוֹ (5159)."
+    },
+    {
+      "id": "orig.NUM.26.55",
+      "verseNumber": 55,
+      "text": "אַךְ־בְּגוֹרָל יֵחָלֵק אֶת־הָאָרֶץ לִשְׁמוֹת מַטּוֹת־אֲבֹתָם יִנְחָֽלוּ ׃ Lematy: אַךְ (389); בְּגוֹרָל (1486); יֵחָלֵק (2505); אֶת (853); הָאָרֶץ (776); לִשְׁמוֹת (8034); מַטּוֹת (4294); אֲבֹתָם (1); יִנְחָֽלוּ (5157)."
+    },
+    {
+      "id": "orig.NUM.26.56",
+      "verseNumber": 56,
+      "text": "עַל־פִּי הַגּוֹרָל תֵּחָלֵק נַחֲלָתוֹ בֵּין רַב לִמְעָֽט ׃ Lematy: עַל (5921); פִּי (6310); הַגּוֹרָל (1486); תֵּחָלֵק (2505); נַחֲלָתוֹ (5159); בֵּין (996); רַב (7227); לִמְעָֽט (4592)."
+    },
+    {
+      "id": "orig.NUM.26.57",
+      "verseNumber": 57,
+      "text": "וְאֵלֶּה פְקוּדֵי הַלֵּוִי לְמִשְׁפְּחֹתָם לְגֵרְשׁוֹן מִשְׁפַּחַת הַגֵּרְשֻׁנִּי לִקְהָת מִשְׁפַּחַת הַקְּהָתִי לִמְרָרִי מִשְׁפַּחַת הַמְּרָרִֽי ׃ Lematy: וְאֵלֶּה (428); פְקוּדֵי (6485); הַלֵּוִי (3881); לְמִשְׁפְּחֹתָם (4940); לְגֵרְשׁוֹן (1648); מִשְׁפַּחַת (4940); הַגֵּרְשֻׁנִּי (1649); לִקְהָת (6955); מִשְׁפַּחַת (4940); הַקְּהָתִי (6956); לִמְרָרִי (4847); מִשְׁפַּחַת (4940); הַמְּרָרִֽי (4848)."
+    },
+    {
+      "id": "orig.NUM.26.58",
+      "verseNumber": 58,
+      "text": "אֵלֶּה מִשְׁפְּחֹת לֵוִי מִשְׁפַּחַת הַלִּבְנִי מִשְׁפַּחַת הַֽחֶבְרֹנִי מִשְׁפַּחַת הַמַּחְלִי מִשְׁפַּחַת הַמּוּשִׁי מִשְׁפַּחַת הַקָּרְחִי וּקְהָת הוֹלִד אֶת־עַמְרָֽם ׃ Lematy: אֵלֶּה (428); מִשְׁפְּחֹת (4940); לֵוִי (3881); מִשְׁפַּחַת (4940); הַלִּבְנִי (3846); מִשְׁפַּחַת (4940); הַֽחֶבְרֹנִי (2276); מִשְׁפַּחַת (4940); הַמַּחְלִי (4250); מִשְׁפַּחַת (4940); הַמּוּשִׁי (4188); מִשְׁפַּחַת (4940); הַקָּרְחִי (7145); וּקְהָת (6955); הוֹלִד (3205); אֶת (853); עַמְרָֽם (6019)."
+    },
+    {
+      "id": "orig.NUM.26.59",
+      "verseNumber": 59,
+      "text": "וְשֵׁם אֵשֶׁת עַמְרָם יוֹכֶבֶד בַּת־לֵוִי אֲשֶׁר יָלְדָה אֹתָהּ לְלֵוִי בְּמִצְרָיִם וַתֵּלֶד לְעַמְרָם אֶֽת־אַהֲרֹן וְאֶת־מֹשֶׁה וְאֵת מִרְיָם אֲחֹתָֽם ׃ Lematy: וְשֵׁם (8034); אֵשֶׁת (802); עַמְרָם (6019); יוֹכֶבֶד (3115); בַּת (1323); לֵוִי (3878); אֲשֶׁר (834); יָלְדָה (3205); אֹתָהּ (853); לְלֵוִי (3878); בְּמִצְרָיִם (4714); וַתֵּלֶד (3205); לְעַמְרָם (6019); אֶֽת (853); אַהֲרֹן (175); וְאֶת (853); מֹשֶׁה (4872); וְאֵת (853); מִרְיָם (4813); אֲחֹתָֽם (269)."
+    },
+    {
+      "id": "orig.NUM.26.60",
+      "verseNumber": 60,
+      "text": "וַיִּוָּלֵד לְאַהֲרֹן אֶת־נָדָב וְאֶת־אֲבִיהוּא אֶת־אֶלְעָזָר וְאֶת־אִיתָמָֽר ׃ Lematy: וַיִּוָּלֵד (3205); לְאַהֲרֹן (175); אֶת (853); נָדָב (5070); וְאֶת (853); אֲבִיהוּא (30); אֶת (853); אֶלְעָזָר (499); וְאֶת (853); אִיתָמָֽר (385)."
+    },
+    {
+      "id": "orig.NUM.26.61",
+      "verseNumber": 61,
+      "text": "וַיָּמָת נָדָב וַאֲבִיהוּא בְּהַקְרִיבָם אֵשׁ־זָרָה לִפְנֵי יְהוָֽה ׃ Lematy: וַיָּמָת (4191); נָדָב (5070); וַאֲבִיהוּא (30); בְּהַקְרִיבָם (7126); אֵשׁ (784); זָרָה (2114); לִפְנֵי (6440); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.NUM.26.62",
+      "verseNumber": 62,
+      "text": "וַיִּהְיוּ פְקֻדֵיהֶם שְׁלֹשָׁה וְעֶשְׂרִים אֶלֶף כָּל־זָכָר מִבֶּן־חֹדֶשׁ וָמָעְלָה כִּי לֹא הָתְפָּקְדוּ בְּתוֹךְ בְּנֵי יִשְׂרָאֵל כִּי לֹא־נִתַּן לָהֶם נַחֲלָה בְּתוֹךְ בְּנֵי יִשְׂרָאֵֽל ׃ Lematy: וַיִּהְיוּ (1961); פְקֻדֵיהֶם (6485); שְׁלֹשָׁה (7969); וְעֶשְׂרִים (6242); אֶלֶף (505); כָּל (3605); זָכָר (2145); מִבֶּן (1121); חֹדֶשׁ (2320); וָמָעְלָה (4605); כִּי (3588); לֹא (3808); הָתְפָּקְדוּ (6485); בְּתוֹךְ (8432); בְּנֵי (1121); יִשְׂרָאֵל (3478); כִּי (3588); לֹא (3808); נִתַּן (5414); לָהֶם (—); נַחֲלָה (5159); בְּתוֹךְ (8432); בְּנֵי (1121); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.NUM.26.63",
+      "verseNumber": 63,
+      "text": "אֵלֶּה פְּקוּדֵי מֹשֶׁה וְאֶלְעָזָר הַכֹּהֵן אֲשֶׁר פָּֽקְדוּ אֶת־בְּנֵי יִשְׂרָאֵל בְּעַֽרְבֹת מוֹאָב עַל יַרְדֵּן יְרֵחֽוֹ ׃ Lematy: אֵלֶּה (428); פְּקוּדֵי (6485); מֹשֶׁה (4872); וְאֶלְעָזָר (499); הַכֹּהֵן (3548); אֲשֶׁר (834); פָּֽקְדוּ (6485); אֶת (853); בְּנֵי (1121); יִשְׂרָאֵל (3478); בְּעַֽרְבֹת (6160); מוֹאָב (4124); עַל (5921); יַרְדֵּן (3383); יְרֵחֽוֹ (3405)."
+    },
+    {
+      "id": "orig.NUM.26.64",
+      "verseNumber": 64,
+      "text": "וּבְאֵלֶּה לֹא־הָיָה אִישׁ מִפְּקוּדֵי מֹשֶׁה וְאַהֲרֹן הַכֹּהֵן אֲשֶׁר פָּקְדוּ אֶת־בְּנֵי יִשְׂרָאֵל בְּמִדְבַּר סִינָֽי ׃ Lematy: וּבְאֵלֶּה (428); לֹא (3808); הָיָה (1961); אִישׁ (376); מִפְּקוּדֵי (6485); מֹשֶׁה (4872); וְאַהֲרֹן (175); הַכֹּהֵן (3548); אֲשֶׁר (834); פָּקְדוּ (6485); אֶת (853); בְּנֵי (1121); יִשְׂרָאֵל (3478); בְּמִדְבַּר (4057); סִינָֽי (5514)."
+    },
+    {
+      "id": "orig.NUM.26.65",
+      "verseNumber": 65,
+      "text": "כִּֽי־אָמַר יְהוָה לָהֶם מוֹת יָמֻתוּ בַּמִּדְבָּר וְלֹא־נוֹתַר מֵהֶם אִישׁ כִּי אִם־כָּלֵב בֶּן־יְפֻנֶּה וִיהוֹשֻׁעַ בִּן־נֽוּן ׃ Lematy: כִּֽי (3588); אָמַר (559); יְהוָה (3068); לָהֶם (—); מוֹת (4191); יָמֻתוּ (4191); בַּמִּדְבָּר (4057); וְלֹא (3808); נוֹתַר (3498); מֵהֶם (—); אִישׁ (376); כִּי (3588); אִם (518); כָּלֵב (3612); בֶּן (1121); יְפֻנֶּה (3312); וִיהוֹשֻׁעַ (3091); בִּן (1121); נֽוּן (5126)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.NUM.26",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: rozkaz spisu po pladze → Ruben z pamięcią Datana, Abirama i Koracha → Symeon, Gad, Juda, Issachar, Zabulon → Józef: Manasses z córkami Selofchada i Efraim → Beniamin, Dan, Aser z Serach, Naftali → suma i zasada podziału ziemi według liczby i losu → Lewici osobno, bez dziedzictwa → zamknięcie: z pierwszego spisu tylko Kaleb i Jozue.\n- שְׂאוּ אֶת־רֹאשׁ כָּל־עֲדַת בְּנֵי־יִשְׂרָאֵל (werset drugi) oddano „Policzcie całą społeczność synów Izraela” — karta decyzji; מִבֶּן עֶשְׂרִים שָׁנָה וָמַעְלָה „od dwudziestego roku życia wzwyż”, כָּל־יֹצֵא צָבָא „każdego zdolnego do służby wojskowej” — karta decyzji.\n- מִשְׁפָּחָה w całym spisie oddano „ród”, a formy przymiotnikowe nazw rodów (na przykład הַחֲנֹכִי, הַפַּלֻּאִי) polskimi formami „Henochowy”, „Palluowy” — karta decyzji; w wersecie czterdziestym czwartym forma rodu Jimny (הַיִּמְנָה) jest w źródle równa imieniu, oddano „ród Jimnowy”.\n- Liczby spisu zapisano słownie w całości, między innymi שְׁלֹשָׁה וְאַרְבָּעִים אֶלֶף וּשְׁבַע מֵאוֹת וּשְׁלֹשִׁים (werset siódmy) „czterdzieści trzy tysiące siedemset trzydzieści” oraz sumę שֵׁשׁ־מֵאוֹת אֶלֶף וָאָלֶף שְׁבַע מֵאוֹת וּשְׁלֹשִׁים (werset pięćdziesiąty pierwszy) „sześćset jeden tysięcy siedemset trzydzieści”.\n- פְּקֻדֵיהֶם (między innymi wersety siódmy, osiemnasty, dwudziesty drugi) oddano „ich policzonych / policzonych z nich”, a פְּקוּדֵי (wersety pięćdziesiąty pierwszy, pięćdziesiąty siódmy, sześćdziesiąty trzeci) „policzni” — karta decyzji.\n- קְרִיאֵי הָעֵדָה (werset dziewiąty, odczyt qere; ketiw קרואי) oddano „powołani ze społeczności”; אֲשֶׁר הִצּוּ עַל־מֹשֶׁה וְעַל־אַהֲרֹן „którzy sprzeciwili się Mojżeszowi i Aaronowi”, בְּהַצֹּתָם עַל־יְהוָה „gdy sprzeciwili się PANU” — karta decyzji.\n- וַיִּהְיוּ לְנֵס (werset dziesiąty) oddano „stali się znakiem ostrzegawczym” — karta decyzji; וּבְנֵי־קֹרַח לֹא־מֵתוּ (werset jedenasty) „Synowie Koracha jednak nie umarli” — spójnik oddano przeciwstawnie.\n- וּצְלָפְחָד בֶּן־חֵפֶר לֹא־הָיוּ לוֹ בָּנִים כִּי אִם־בָּנוֹת (werset trzydziesty trzeci) oddano „Selofchad, syn Chefera, nie miał synów, lecz tylko córki”, a imiona córek zachowano w kolejności źródła: Machla, Noa, Chogla, Milka i Tirsa; וְשֵׁם בַּת־אָשֵׁר שָׂרַח (werset czterdziesty szósty) „Imię córki Asera: Serach”.\n- לָאֵלֶּה תֵּחָלֵק הָאָרֶץ בְּנַחֲלָה בְּמִסְפַּר שֵׁמוֹת (werset pięćdziesiąty trzeci) oddano „Im ziemia ma być podzielona w dziedzictwo według liczby imion”; לָרַב תַּרְבֶּה נַחֲלָתוֹ וְלַמְעַט תַּמְעִיט נַחֲלָתוֹ (werset pięćdziesiąty czwarty) „Liczniejszemu powiększysz jego dziedzictwo, a mniej licznemu pomniejszysz jego dziedzictwo” — karta decyzji.\n- אַךְ־בְּגוֹרָל יֵחָלֵק אֶת־הָאָרֶץ (werset pięćdziesiąty piąty) oddano „Jednak ziemia ma być podzielona losem”; עַל־פִּי הַגּוֹרָל (werset pięćdziesiąty szósty) „Według rozstrzygnięcia losu” — karta decyzji.\n- כָּל־זָכָר מִבֶּן־חֹדֶשׁ וָמָעְלָה (werset sześćdziesiąty drugi) oddano „każdy mężczyzna od pierwszego miesiąca życia wzwyż”; כִּי לֹא הָתְפָּקְדוּ בְּתוֹךְ בְּנֵי יִשְׂרָאֵל „nie zostali bowiem policzeni pośród synów Izraela”.\n- בְּהַקְרִיבָם אֵשׁ־זָרָה לִפְנֵי יְהוָה (werset sześćdziesiąty pierwszy) oddano „gdy przynieśli obcy ogień przed PANA” — karta decyzji.\n- מוֹת יָמֻתוּ בַּמִּדְבָּר (werset sześćdziesiąty piąty) oddano wzmocnieniem „Na pewno umrą na pustyni”; וְלֹא־נוֹתַר מֵהֶם אִישׁ כִּי אִם־כָּלֵב בֶּן־יְפֻנֶּה וִיהוֹשֻׁעַ בִּן־נוּן „I nie został z nich żaden, oprócz Kaleba, syna Jefunnego, i Jozuego, syna Nuna”.\n- אַשְׁרֵי nie występuje w tym rozdziale; חֶסֶד nie występuje.\n\n---\n\nKarty decyzji\n\n1. שְׂאוּ אֶת־רֹאשׁ (werset drugi). A) „Policzcie całą społeczność” (rekomenduję) czy B) dosłownie „Podnieście głowę całej społeczności” czy C) „Spiszcie całą społeczność”? Status: YELLOW.\n2. כָּל־יֹצֵא צָבָא (werset drugi). A) „każdego zdolnego do służby wojskowej” (rekomenduję) czy B) „każdego wychodzącego do wojska” czy C) „każdego zdatnego do walki”? Status: YELLOW.\n3. מִשְׁפָּחָה i formy rodów w całym spisie. A) „ród” z polskimi formami przymiotnikowymi, na przykład „ród Henochowy” (rekomenduję) czy B) „rodzina” czy C) „klan”? Status: YELLOW.\n4. פְּקֻדֵיהֶם / פְּקוּדֵי (między innymi wersety siódmy, pięćdziesiąty pierwszy, sześćdziesiąty trzeci). A) „ich policzonych / policzni” (rekomenduję) czy B) „spisanych” czy C) „ujętych w spisie”? Status: YELLOW.\n5. קְרִיאֵי הָעֵדָה (werset dziewiąty, qere; ketiw קרואי). A) „powołani ze społeczności” za odczytem qere (rekomenduję) czy B) „sławni w społeczności” czy C) zapis ketiw bez odczytu? Status: YELLOW.\n6. הִצּוּ / בְּהַצֹּתָם עַל (werset dziewiąty). A) „sprzeciwili się” (rekomenduję) czy B) „wszczęli bunt przeciw” czy C) „spierali się z”? Status: YELLOW.\n7. וַיִּהְיוּ לְנֵס (werset dziesiąty). A) „stali się znakiem ostrzegawczym” (rekomenduję) czy B) „stali się znakiem” czy C) „stali się przestrogą”? Status: YELLOW.\n8. לָרַב… וְלַמְעַט (werset pięćdziesiąty czwarty). A) „Liczniejszemu… a mniej licznemu” (rekomenduję) czy B) „Wielkiemu… a małemu” czy C) „Liczniejszemu plemieniu… a mniej licznemu plemieniu” z dopisanym rzeczownikiem? Status: YELLOW.\n9. עַל־פִּי הַגּוֹרָל (werset pięćdziesiąty szósty). A) „Według rozstrzygnięcia losu” (rekomenduję) czy B) dosłownie „Na usta losu” czy C) „Zgodnie z losem”? Status: YELLOW.\n10. אֵשׁ־זָרָה (werset sześćdziesiąty pierwszy). A) „obcy ogień” (rekomenduję) czy B) „nieuprawniony ogień” czy C) „cudzy ogień”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapis ketiw/qere w wersecie dziewiątym odnotowany w Oryginale.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy Num.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 65; wersety Przekładu: 65; wersety Oryginału: 65; wystąpienia חֶסֶד: 0 (sprawdzone, brak lematu 2617); liczby spisu i suma sprawdzone znak po znaku; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.NUM.26",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział dwudziesty szósty liczy nowe pokolenie imię po imieniu: Bóg zna każdego, także córki Selofchada i Serach, a przeszłość buntu nie zamyka przyszłości synów Koracha. Ziemia ma być dzielona sprawiedliwie, według liczby i losu.\n\nPytania: Czy wierzę, że Bóg zna moje imię w tłumie? Czy przyjmuję Jego sprawiedliwy podział bez zazdrości o cudze dziedzictwo?\n\nGest na dziś: wymień przed Bogiem z imienia osoby, za które jesteś wdzięczny, i podziękuj Mu za nowe pokolenie.\n\nModlitwa: PANIE, dziękuję, że znasz mnie po imieniu; naucz mnie ufać Twojej sprawiedliwości. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
