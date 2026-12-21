@@ -1,0 +1,380 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "LEV",
+  "slug": "kaplanska",
+  "bookName": "Trzecia Księga Mojżeszowa",
+  "shortRef": "Kpł 9",
+  "chapter": 9,
+  "chapterTitle": "Trzecia Księga Mojżeszowa — Rozdział 9",
+  "expectedVerseCount": 24,
+  "edition": "bcc-pl",
+  "revision": "0.10.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-EXO-LEV-50"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/3-mojzeszowa/9/) po weryfikacji i rozmieszczeniu śródtytułów. Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Ósmy dzień i polecenie złożenia ofiar",
+      "startVerse": 1,
+      "endVerse": 7
+    },
+    {
+      "title": "Ofiary Aarona za siebie",
+      "startVerse": 8,
+      "endVerse": 14
+    },
+    {
+      "title": "Ofiary za lud",
+      "startVerse": 15,
+      "endVerse": 21
+    },
+    {
+      "title": "Błogosławieństwo i chwała PANA",
+      "startVerse": 22,
+      "endVerse": 24
+    }
+  ],
+  "verses": [
+    {
+      "id": "LEV.9.1",
+      "number": 1,
+      "text": "Ósmego dnia Mojżesz wezwał Aarona, jego synów i starszych Izraela.",
+      "sourceRefs": [
+        "orig.LEV.9.1"
+      ]
+    },
+    {
+      "id": "LEV.9.2",
+      "number": 2,
+      "text": "Rzekł do Aarona: „Weź sobie cielca, młodego byka, na ofiarę za grzech, i barana na ofiarę całopalną, bez skazy, i złóż je przed PANEM.",
+      "sourceRefs": [
+        "orig.LEV.9.2"
+      ]
+    },
+    {
+      "id": "LEV.9.3",
+      "number": 3,
+      "text": "A do synów Izraela przemówisz, mówiąc: Weźcie kozła na ofiarę za grzech oraz cielca i jagnię, roczne, bez skazy, na ofiarę całopalną,",
+      "sourceRefs": [
+        "orig.LEV.9.3"
+      ]
+    },
+    {
+      "id": "LEV.9.4",
+      "number": 4,
+      "text": "oraz wołu i barana na ofiarę wspólnoty, aby złożyć ofiarę przed PANEM, i ofiarę pokarmową zmieszaną z oliwą; gdyż dzisiaj PAN ukaże się wam”.",
+      "sourceRefs": [
+        "orig.LEV.9.4"
+      ]
+    },
+    {
+      "id": "LEV.9.5",
+      "number": 5,
+      "text": "Wzięli to, co Mojżesz nakazał, przed Namiot Spotkania; całe zgromadzenie przystąpiło i stanęło przed PANEM.",
+      "sourceRefs": [
+        "orig.LEV.9.5"
+      ]
+    },
+    {
+      "id": "LEV.9.6",
+      "number": 6,
+      "text": "Mojżesz rzekł: „To jest rzecz, którą PAN nakazał: uczynicie ją, a ukaże się wam chwała PANA”.",
+      "sourceRefs": [
+        "orig.LEV.9.6"
+      ]
+    },
+    {
+      "id": "LEV.9.7",
+      "number": 7,
+      "text": "Mojżesz rzekł do Aarona: „Zbliż się do ołtarza i złóż swoją ofiarę za grzech i swoją ofiarę całopalną, i dokonaj przebłagania za siebie i za lud; złóż też dar ofiarny ludu i dokonaj przebłagania za nich, jak PAN nakazał”.",
+      "sourceRefs": [
+        "orig.LEV.9.7"
+      ]
+    },
+    {
+      "id": "LEV.9.8",
+      "number": 8,
+      "text": "Aaron zbliżył się do ołtarza i zarżnął cielca ofiary za grzech, który był dla niego.",
+      "sourceRefs": [
+        "orig.LEV.9.8"
+      ]
+    },
+    {
+      "id": "LEV.9.9",
+      "number": 9,
+      "text": "Synowie Aarona podali mu krew; umoczył palec we krwi i nałożył ją na rogi ołtarza, a krew wylał u podstawy ołtarza.",
+      "sourceRefs": [
+        "orig.LEV.9.9"
+      ]
+    },
+    {
+      "id": "LEV.9.10",
+      "number": 10,
+      "text": "Tłuszcz, nerki i płat wątroby z ofiary za grzech spalił na ołtarzu, jak PAN nakazał Mojżeszowi.",
+      "sourceRefs": [
+        "orig.LEV.9.10"
+      ]
+    },
+    {
+      "id": "LEV.9.11",
+      "number": 11,
+      "text": "Mięso zaś i skórę spalił w ogniu poza obozem.",
+      "sourceRefs": [
+        "orig.LEV.9.11"
+      ]
+    },
+    {
+      "id": "LEV.9.12",
+      "number": 12,
+      "text": "Zarżnął ofiarę całopalną; synowie Aarona podali mu krew, a on rozprysnął ją na ołtarz dookoła.",
+      "sourceRefs": [
+        "orig.LEV.9.12"
+      ]
+    },
+    {
+      "id": "LEV.9.13",
+      "number": 13,
+      "text": "Podali mu ofiarę całopalną w kawałkach oraz głowę, a on spalił je na ołtarzu.",
+      "sourceRefs": [
+        "orig.LEV.9.13"
+      ]
+    },
+    {
+      "id": "LEV.9.14",
+      "number": 14,
+      "text": "Obmył wnętrzności i dolne części nóg i spalił je na ofierze całopalnej na ołtarzu.",
+      "sourceRefs": [
+        "orig.LEV.9.14"
+      ]
+    },
+    {
+      "id": "LEV.9.15",
+      "number": 15,
+      "text": "Złożył dar ofiarny ludu: wziął kozła ofiary za grzech, który był dla ludu, zarżnął go i złożył go jako ofiarę za grzech, jak poprzednią.",
+      "sourceRefs": [
+        "orig.LEV.9.15"
+      ]
+    },
+    {
+      "id": "LEV.9.16",
+      "number": 16,
+      "text": "Złożył ofiarę całopalną i uczynił ją według przepisu.",
+      "sourceRefs": [
+        "orig.LEV.9.16"
+      ]
+    },
+    {
+      "id": "LEV.9.17",
+      "number": 17,
+      "text": "Złożył ofiarę pokarmową, napełnił nią dłoń i spalił ją na ołtarzu, oprócz ofiary całopalnej porannej.",
+      "sourceRefs": [
+        "orig.LEV.9.17"
+      ]
+    },
+    {
+      "id": "LEV.9.18",
+      "number": 18,
+      "text": "Zarżnął wołu i barana, ofiarę wspólnoty, która była dla ludu; synowie Aarona podali mu krew, a on rozprysnął ją na ołtarz dookoła.",
+      "sourceRefs": [
+        "orig.LEV.9.18"
+      ]
+    },
+    {
+      "id": "LEV.9.19",
+      "number": 19,
+      "text": "Tłuszcze z wołu i barana: ogon tłuszczowy, tłuszcz okrywający, nerki i płat wątroby",
+      "sourceRefs": [
+        "orig.LEV.9.19"
+      ]
+    },
+    {
+      "id": "LEV.9.20",
+      "number": 20,
+      "text": "położyli na mostkach, a on spalił tłuszcze na ołtarzu.",
+      "sourceRefs": [
+        "orig.LEV.9.20"
+      ]
+    },
+    {
+      "id": "LEV.9.21",
+      "number": 21,
+      "text": "Mostki zaś i prawą łopatkę Aaron kołysał jako ofiarę kołysaną przed PANEM, jak Mojżesz nakazał.",
+      "sourceRefs": [
+        "orig.LEV.9.21"
+      ]
+    },
+    {
+      "id": "LEV.9.22",
+      "number": 22,
+      "text": "Aaron podniósł ręce ku ludowi i pobłogosławił ich; zstąpił po złożeniu ofiary za grzech, ofiary całopalnej i ofiary wspólnoty.",
+      "sourceRefs": [
+        "orig.LEV.9.22"
+      ]
+    },
+    {
+      "id": "LEV.9.23",
+      "number": 23,
+      "text": "Mojżesz i Aaron weszli do Namiotu Spotkania; wyszli i pobłogosławili lud, a chwała PANA ukazała się całemu ludowi.",
+      "sourceRefs": [
+        "orig.LEV.9.23"
+      ]
+    },
+    {
+      "id": "LEV.9.24",
+      "number": 24,
+      "text": "Ogień wyszedł sprzed PANA i pochłonął na ołtarzu ofiarę całopalną i tłuszcze. Cały lud zobaczył to, wydał okrzyk radości i upadł na twarz.",
+      "sourceRefs": [
+        "orig.LEV.9.24"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.LEV.9.1",
+      "verseNumber": 1,
+      "text": "וַיְהִי בַּיּוֹם הַשְּׁמִינִי קָרָא מֹשֶׁה לְאַהֲרֹן וּלְבָנָיו וּלְזִקְנֵי יִשְׂרָאֵֽל ׃ Lematy: וַיְהִי (1961); בַּיּוֹם (3117); הַשְּׁמִינִי (8066); קָרָא (7121); מֹשֶׁה (4872); לְאַהֲרֹן (175); וּלְבָנָיו (1121); וּלְזִקְנֵי (2205); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.LEV.9.2",
+      "verseNumber": 2,
+      "text": "וַיֹּאמֶר אֶֽל־אַהֲרֹן קַח־לְךָ עֵגֶל בֶּן־בָּקָר לְחַטָּאת וְאַיִל לְעֹלָה תְּמִימִם וְהַקְרֵב לִפְנֵי יְהוָֽה ׃ Lematy: וַיֹּאמֶר (559); אֶֽל (413); אַהֲרֹן (175); קַח (3947); עֵגֶל (5695); בֶּן (1121); בָּקָר (1241); לְחַטָּאת (2403); וְאַיִל (352); לְעֹלָה (5930); תְּמִימִם (8549); וְהַקְרֵב (7126); לִפְנֵי (6440); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.9.3",
+      "verseNumber": 3,
+      "text": "וְאֶל־בְּנֵי יִשְׂרָאֵל תְּדַבֵּר לֵאמֹר קְחוּ שְׂעִיר־עִזִּים לְחַטָּאת וְעֵגֶל וָכֶבֶשׂ בְּנֵי־שָׁנָה תְּמִימִם לְעֹלָֽה ׃ Lematy: וְאֶל (413); בְּנֵי (1121); יִשְׂרָאֵל (3478); תְּדַבֵּר (1696); לֵאמֹר (559); קְחוּ (3947); שְׂעִיר (8163); עִזִּים (5795); לְחַטָּאת (2403); וְעֵגֶל (5695); וָכֶבֶשׂ (3532); בְּנֵי (1121); שָׁנָה (8141); תְּמִימִם (8549); לְעֹלָֽה (5930)."
+    },
+    {
+      "id": "orig.LEV.9.4",
+      "verseNumber": 4,
+      "text": "וְשׁוֹר וָאַיִל לִשְׁלָמִים לִזְבֹּחַ לִפְנֵי יְהוָה וּמִנְחָה בְּלוּלָה בַשָּׁמֶן כִּי הַיּוֹם יְהוָה נִרְאָה אֲלֵיכֶֽם ׃ Lematy: וְשׁוֹר (7794); וָאַיִל (352); לִשְׁלָמִים (8002); לִזְבֹּחַ (2076); לִפְנֵי (6440); יְהוָה (3068); וּמִנְחָה (4503); בְּלוּלָה (1101); בַשָּׁמֶן (8081); כִּי (3588); הַיּוֹם (3117); יְהוָה (3068); נִרְאָה (7200); אֲלֵיכֶֽם (413)."
+    },
+    {
+      "id": "orig.LEV.9.5",
+      "verseNumber": 5,
+      "text": "וַיִּקְחוּ אֵת אֲשֶׁר צִוָּה מֹשֶׁה אֶל־פְּנֵי אֹהֶל מוֹעֵד וַֽיִּקְרְבוּ כָּל־הָעֵדָה וַיַּֽעַמְדוּ לִפְנֵי יְהוָֽה ׃ Lematy: וַיִּקְחוּ (3947); אֵת (853); אֲשֶׁר (834); צִוָּה (6680); מֹשֶׁה (4872); אֶל (413); פְּנֵי (6440); אֹהֶל (168); מוֹעֵד (4150); וַֽיִּקְרְבוּ (7126); כָּל (3605); הָעֵדָה (5712); וַיַּֽעַמְדוּ (5975); לִפְנֵי (6440); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.9.6",
+      "verseNumber": 6,
+      "text": "וַיֹּאמֶר מֹשֶׁה זֶה הַדָּבָר אֲשֶׁר־צִוָּה יְהוָה תַּעֲשׂוּ וְיֵרָא אֲלֵיכֶם כְּבוֹד יְהוָֽה ׃ Lematy: וַיֹּאמֶר (559); מֹשֶׁה (4872); זֶה (2088); הַדָּבָר (1697); אֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); תַּעֲשׂוּ (6213); וְיֵרָא (7200); אֲלֵיכֶם (413); כְּבוֹד (3519); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.9.7",
+      "verseNumber": 7,
+      "text": "וַיֹּאמֶר מֹשֶׁה אֶֽל־אַהֲרֹן קְרַב אֶל־הַמִּזְבֵּחַ וַעֲשֵׂה אֶת־חַטָּֽאתְךָ וְאֶת־עֹלָתֶךָ וְכַפֵּר בַּֽעַדְךָ וּבְעַד הָעָם וַעֲשֵׂה אֶת־קָרְבַּן הָעָם וְכַפֵּר בַּֽעֲדָם כַּאֲשֶׁר צִוָּה יְהוָֽה ׃ Lematy: וַיֹּאמֶר (559); מֹשֶׁה (4872); אֶֽל (413); אַהֲרֹן (175); קְרַב (7126); אֶל (413); הַמִּזְבֵּחַ (4196); וַעֲשֵׂה (6213); אֶת (853); חַטָּֽאתְךָ (2403); וְאֶת (853); עֹלָתֶךָ (5930); וְכַפֵּר (3722); בַּֽעַדְךָ (1157); וּבְעַד (1157); הָעָם (5971); וַעֲשֵׂה (6213); אֶת (853); קָרְבַּן (7133); הָעָם (5971); וְכַפֵּר (3722); בַּֽעֲדָם (1157); כַּאֲשֶׁר (834); צִוָּה (6680); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.9.8",
+      "verseNumber": 8,
+      "text": "וַיִּקְרַב אַהֲרֹן אֶל־הַמִּזְבֵּחַ וַיִּשְׁחַט אֶת־עֵגֶל הַחַטָּאת אֲשֶׁר־לֽוֹ ׃ Lematy: וַיִּקְרַב (7126); אַהֲרֹן (175); אֶל (413); הַמִּזְבֵּחַ (4196); וַיִּשְׁחַט (7819); אֶת (853); עֵגֶל (5695); הַחַטָּאת (2403); אֲשֶׁר (834)."
+    },
+    {
+      "id": "orig.LEV.9.9",
+      "verseNumber": 9,
+      "text": "וַיַּקְרִבוּ בְּנֵי אַהֲרֹן אֶת־הַדָּם אֵלָיו וַיִּטְבֹּל אֶצְבָּעוֹ בַּדָּם וַיִּתֵּן עַל־קַרְנוֹת הַמִּזְבֵּחַ וְאֶת־הַדָּם יָצַק אֶל־יְסוֹד הַמִּזְבֵּֽחַ ׃ Lematy: וַיַּקְרִבוּ (7126); בְּנֵי (1121); אַהֲרֹן (175); אֶת (853); הַדָּם (1818); אֵלָיו (413); וַיִּטְבֹּל (2881); אֶצְבָּעוֹ (676); בַּדָּם (1818); וַיִּתֵּן (5414); עַל (5921); קַרְנוֹת (7161); הַמִּזְבֵּחַ (4196); וְאֶת (853); הַדָּם (1818); יָצַק (3332); אֶל (413); יְסוֹד (3247); הַמִּזְבֵּֽחַ (4196)."
+    },
+    {
+      "id": "orig.LEV.9.10",
+      "verseNumber": 10,
+      "text": "וְאֶת־הַחֵלֶב וְאֶת־הַכְּלָיֹת וְאֶת־הַיֹּתֶרֶת מִן־הַכָּבֵד מִן־הַחַטָּאת הִקְטִיר הַמִּזְבֵּחָה כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶֽׁה ׃ Lematy: וְאֶת (853); הַחֵלֶב (2459); וְאֶת (853); הַכְּלָיֹת (3629); וְאֶת (853); הַיֹּתֶרֶת (3508); מִן (4480); הַכָּבֵד (3516); מִן (4480); הַחַטָּאת (2403); הִקְטִיר (6999); הַמִּזְבֵּחָה (4196); כַּאֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); אֶת (853); מֹשֶֽׁה (4872)."
+    },
+    {
+      "id": "orig.LEV.9.11",
+      "verseNumber": 11,
+      "text": "וְאֶת־הַבָּשָׂר וְאֶת־הָעוֹר שָׂרַף בָּאֵשׁ מִחוּץ לַֽמַּחֲנֶֽה ׃ Lematy: וְאֶת (853); הַבָּשָׂר (1320); וְאֶת (853); הָעוֹר (5785); שָׂרַף (8313); בָּאֵשׁ (784); מִחוּץ (2351); לַֽמַּחֲנֶֽה (4264)."
+    },
+    {
+      "id": "orig.LEV.9.12",
+      "verseNumber": 12,
+      "text": "וַיִּשְׁחַט אֶת־הָעֹלָה וַיַּמְצִאוּ בְּנֵי אַהֲרֹן אֵלָיו אֶת־הַדָּם וַיִּזְרְקֵהוּ עַל־הַמִּזְבֵּחַ סָבִֽיב ׃ Lematy: וַיִּשְׁחַט (7819); אֶת (853); הָעֹלָה (5930); וַיַּמְצִאוּ (4672); בְּנֵי (1121); אַהֲרֹן (175); אֵלָיו (413); אֶת (853); הַדָּם (1818); וַיִּזְרְקֵהוּ (2236); עַל (5921); הַמִּזְבֵּחַ (4196); סָבִֽיב (5439)."
+    },
+    {
+      "id": "orig.LEV.9.13",
+      "verseNumber": 13,
+      "text": "וְאֶת־הָעֹלָה הִמְצִיאוּ אֵלָיו לִנְתָחֶיהָ וְאֶת־הָרֹאשׁ וַיַּקְטֵר עַל־הַמִּזְבֵּֽחַ ׃ Lematy: וְאֶת (853); הָעֹלָה (5930); הִמְצִיאוּ (4672); אֵלָיו (413); לִנְתָחֶיהָ (5409); וְאֶת (853); הָרֹאשׁ (7218); וַיַּקְטֵר (6999); עַל (5921); הַמִּזְבֵּֽחַ (4196)."
+    },
+    {
+      "id": "orig.LEV.9.14",
+      "verseNumber": 14,
+      "text": "וַיִּרְחַץ אֶת־הַקֶּרֶב וְאֶת־הַכְּרָעָיִם וַיַּקְטֵר עַל־הָעֹלָה הַמִּזְבֵּֽחָה ׃ Lematy: וַיִּרְחַץ (7364); אֶת (853); הַקֶּרֶב (7130); וְאֶת (853); הַכְּרָעָיִם (3767); וַיַּקְטֵר (6999); עַל (5921); הָעֹלָה (5930); הַמִּזְבֵּֽחָה (4196)."
+    },
+    {
+      "id": "orig.LEV.9.15",
+      "verseNumber": 15,
+      "text": "וַיַּקְרֵב אֵת קָרְבַּן הָעָם וַיִּקַּח אֶת־שְׂעִיר הַֽחַטָּאת אֲשֶׁר לָעָם וַיִּשְׁחָטֵהוּ וַֽיְחַטְּאֵהוּ כָּרִאשֽׁוֹן ׃ Lematy: וַיַּקְרֵב (7126); אֵת (853); קָרְבַּן (7133); הָעָם (5971); וַיִּקַּח (3947); אֶת (853); שְׂעִיר (8163); הַֽחַטָּאת (2403); אֲשֶׁר (834); לָעָם (5971); וַיִּשְׁחָטֵהוּ (7819); וַֽיְחַטְּאֵהוּ (2398); כָּרִאשֽׁוֹן (7223)."
+    },
+    {
+      "id": "orig.LEV.9.16",
+      "verseNumber": 16,
+      "text": "וַיַּקְרֵב אֶת־הָעֹלָה וַֽיַּעֲשֶׂהָ כַּמִּשְׁפָּֽט ׃ Lematy: וַיַּקְרֵב (7126); אֶת (853); הָעֹלָה (5930); וַֽיַּעֲשֶׂהָ (6213); כַּמִּשְׁפָּֽט (4941)."
+    },
+    {
+      "id": "orig.LEV.9.17",
+      "verseNumber": 17,
+      "text": "וַיַּקְרֵב אֶת־הַמִּנְחָה וַיְמַלֵּא כַפּוֹ מִמֶּנָּה וַיַּקְטֵר עַל־הַמִּזְבֵּחַ מִלְּבַד עֹלַת הַבֹּֽקֶר ׃ Lematy: וַיַּקְרֵב (7126); אֶת (853); הַמִּנְחָה (4503); וַיְמַלֵּא (4390); כַפּוֹ (3709); מִמֶּנָּה (4480); וַיַּקְטֵר (6999); עַל (5921); הַמִּזְבֵּחַ (4196); מִלְּבַד (905); עֹלַת (5930); הַבֹּֽקֶר (1242)."
+    },
+    {
+      "id": "orig.LEV.9.18",
+      "verseNumber": 18,
+      "text": "וַיִּשְׁחַט אֶת־הַשּׁוֹר וְאֶת־הָאַיִל זֶבַח הַשְּׁלָמִים אֲשֶׁר לָעָם וַיַּמְצִאוּ בְּנֵי אַהֲרֹן אֶת־הַדָּם אֵלָיו וַיִּזְרְקֵהוּ עַל־הַמִּזְבֵּחַ סָבִֽיב ׃ Lematy: וַיִּשְׁחַט (7819); אֶת (853); הַשּׁוֹר (7794); וְאֶת (853); הָאַיִל (352); זֶבַח (2077); הַשְּׁלָמִים (8002); אֲשֶׁר (834); לָעָם (5971); וַיַּמְצִאוּ (4672); בְּנֵי (1121); אַהֲרֹן (175); אֶת (853); הַדָּם (1818); אֵלָיו (413); וַיִּזְרְקֵהוּ (2236); עַל (5921); הַמִּזְבֵּחַ (4196); סָבִֽיב (5439)."
+    },
+    {
+      "id": "orig.LEV.9.19",
+      "verseNumber": 19,
+      "text": "וְאֶת־הַחֲלָבִים מִן־הַשּׁוֹר וּמִן־הָאַיִל הָֽאַלְיָה וְהַֽמְכַסֶּה וְהַכְּלָיֹת וְיֹתֶרֶת הַכָּבֵֽד ׃ Lematy: וְאֶת (853); הַחֲלָבִים (2459); מִן (4480); הַשּׁוֹר (7794); וּמִן (4480); הָאַיִל (352); הָֽאַלְיָה (451); וְהַֽמְכַסֶּה (4374); וְהַכְּלָיֹת (3629); וְיֹתֶרֶת (3508); הַכָּבֵֽד (3516)."
+    },
+    {
+      "id": "orig.LEV.9.20",
+      "verseNumber": 20,
+      "text": "וַיָּשִׂימוּ אֶת־הַחֲלָבִים עַל־הֶחָזוֹת וַיַּקְטֵר הַחֲלָבִים הַמִּזְבֵּֽחָה ׃ Lematy: וַיָּשִׂימוּ (7760); אֶת (853); הַחֲלָבִים (2459); עַל (5921); הֶחָזוֹת (2373); וַיַּקְטֵר (6999); הַחֲלָבִים (2459); הַמִּזְבֵּֽחָה (4196)."
+    },
+    {
+      "id": "orig.LEV.9.21",
+      "verseNumber": 21,
+      "text": "וְאֵת הֶחָזוֹת וְאֵת שׁוֹק הַיָּמִין הֵנִיף אַהֲרֹן תְּנוּפָה לִפְנֵי יְהוָה כַּאֲשֶׁר צִוָּה מֹשֶֽׁה ׃ Lematy: וְאֵת (853); הֶחָזוֹת (2373); וְאֵת (853); שׁוֹק (7785); הַיָּמִין (3225); הֵנִיף (5130); אַהֲרֹן (175); תְּנוּפָה (8573); לִפְנֵי (6440); יְהוָה (3068); כַּאֲשֶׁר (834); צִוָּה (6680); מֹשֶֽׁה (4872)."
+    },
+    {
+      "id": "orig.LEV.9.22",
+      "verseNumber": 22,
+      "text": "וַיִּשָּׂא אַהֲרֹן אֶת־ידו אֶל־הָעָם וַֽיְבָרְכֵם וַיֵּרֶד מֵעֲשֹׂת הַֽחַטָּאת וְהָעֹלָה וְהַשְּׁלָמִֽים ׃ Lematy: וַיִּשָּׂא (5375); אַהֲרֹן (175); אֶת (853); ידו (3027); אֶל (413); הָעָם (5971); וַֽיְבָרְכֵם (1288); וַיֵּרֶד (3381); מֵעֲשֹׂת (6213); הַֽחַטָּאת (2403); וְהָעֹלָה (5930); וְהַשְּׁלָמִֽים (8002)."
+    },
+    {
+      "id": "orig.LEV.9.23",
+      "verseNumber": 23,
+      "text": "וַיָּבֹא מֹשֶׁה וְאַהֲרֹן אֶל־אֹהֶל מוֹעֵד וַיֵּצְאוּ וַֽיְבָרֲכוּ אֶת־הָעָם וַיֵּרָא כְבוֹד־יְהוָה אֶל־כָּל־הָעָֽם ׃ Lematy: וַיָּבֹא (935); מֹשֶׁה (4872); וְאַהֲרֹן (175); אֶל (413); אֹהֶל (168); מוֹעֵד (4150); וַיֵּצְאוּ (3318); וַֽיְבָרֲכוּ (1288); אֶת (853); הָעָם (5971); וַיֵּרָא (7200); כְבוֹד (3519); יְהוָה (3068); אֶל (413); כָּל (3605); הָעָֽם (5971)."
+    },
+    {
+      "id": "orig.LEV.9.24",
+      "verseNumber": 24,
+      "text": "וַתֵּצֵא אֵשׁ מִלִּפְנֵי יְהוָה וַתֹּאכַל עַל־הַמִּזְבֵּחַ אֶת־הָעֹלָה וְאֶת־הַחֲלָבִים וַיַּרְא כָּל־הָעָם וַיָּרֹנּוּ וַֽיִּפְּלוּ עַל־פְּנֵיהֶֽם ׃ Lematy: וַתֵּצֵא (3318); אֵשׁ (784); מִלִּפְנֵי (6440); יְהוָה (3068); וַתֹּאכַל (398); עַל (5921); הַמִּזְבֵּחַ (4196); אֶת (853); הָעֹלָה (5930); וְאֶת (853); הַחֲלָבִים (2459); וַיַּרְא (7200); כָּל (3605); הָעָם (5971); וַיָּרֹנּוּ (7442); וַֽיִּפְּלוּ (5307); עַל (5921); פְּנֵיהֶֽם (6440)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.LEV.9.1",
+      "title": "Warstwa Głębia",
+      "text": "Porządek rozdziału: ósmy dzień → polecenie → ofiary Aarona → ofiary ludu → błogosławieństwo → chwała PANA → ogień i upadnięcie ludu na twarz. אֹהֶל מוֹעֵד oddano jako „Namiot Spotkania”; עֹלָה — „ofiara całopalna”, חַטָּאת — „ofiara za grzech”, מִנְחָה — „ofiara pokarmowa”, זֶבַח שְׁלָמִים — „ofiara wspólnoty”, zgodnie ze wspólnym słownikiem. כַּפֵּר oddano jako „dokonać przebłagania” (werset siódmy, dwukrotnie); przekład nie dopisuje wyjaśnienia mechanizmu przebłagania. הִקְטִיר (wersety dziesiąty, trzynasty, czternasty, siedemnasty, dwudziesty) oddano jako „spalił na ołtarzu”; dosłownie chodzi o spalenie tak, by uniósł się dym — karta decyzji. שָׁחַט — „zarżnąć”, זָרַק דָּם — „rozprysnąć krew”, תְּנוּפָה — „ofiara kołysana”. שׁוֹק (werset dwudziesty pierwszy) oddano jako „łopatka”; zakres anatomiczny jest sporny — karta decyzji. Werset dwudziesty drugi: w źródle zapis spółgłoskowy i czytanie różnią się co do ręki/rąk Aarona — karta decyzji. חֶסֶד nie występuje w tym rozdziale; אַשְׁרֵי również nie występuje; מַלְאָךְ nie występuje. Karty decyzji הִקְטִיר (wersety dziesiąty, trzynasty, czternasty, siedemnasty, dwudziesty). A) „spalił na ołtarzu” (rekomenduję; zrozumiałe) czy B) „puścił z dymem na ołtarzu” (bliższe rdzeniowi kadzenia)? Status: YELLOW. שׁוֹק הַיָּמִין (werset dwudziesty pierwszy). A) „prawą łopatkę” (rekomenduję) czy B) „prawe udo”? Status: YELLOW. הַמְכַסֶּה (werset dziewiętnasty). A) „tłuszcz okrywający” (rekomenduję) czy B) „okrywę tłuszczową” czy C) „błonę okrywającą wnętrzności”? Status: YELLOW. וַיָּרֹנּוּ (werset dwudziesty czwarty). A) „wydał okrzyk radości” (rekomenduję) czy B) „wydał radosny okrzyk” czy C) „zawołał z radości”? Status: YELLOW. Ręka/ręce Aarona (werset dwudziesty drugi). Zapis w źródle i czytanie różnią się. A) „podniósł ręce” według czytania (rekomenduję) czy B) „podniósł rękę” według zapisu spółgłoskowego? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Lev.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 24; wersety Przekładu: 24; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.LEV.9.1",
+      "title": "Osobiście",
+      "text": "Rozważanie osobiste i modlitwa są odrębne od tekstu biblijnego i nie mają statusu natchnionego Pisma. Materiał refleksyjny, nie tekst Pisma Świętego. Rozdział dziewiąty pokazuje porządek: najpierw przebłaganie za siebie, potem za lud; najpierw posłuszeństwo nakazowi, potem błogosławieństwo i chwała. Ogień sprzed PANA przyjmuje ofiarę, a lud odpowiada okrzykiem i upadnięciem na twarz. Pytania: Czy zaczynam służbę od własnego uporządkowania przed Bogiem? Czy błogosławię ludzi po wykonanej pracy, czy tylko mówię o błogosławieństwie? Jak odpowiadam, gdy Bóg ukazuje Swoją chwałę? Gest na dziś: pobłogosław dziś konkretnie jedną osobę słowem i czynem. Modlitwa: PANIE, naucz mnie zbliżać się do Ciebie tak, jak nakazałeś, i błogosławić ludzi, których mi powierzasz. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

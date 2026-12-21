@@ -1,0 +1,549 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "EXO",
+  "slug": "wyjscia",
+  "bookName": "Druga Księga Mojżeszowa",
+  "shortRef": "Wj 21",
+  "chapter": 21,
+  "chapterTitle": "Druga Księga Mojżeszowa — Rozdział 21",
+  "expectedVerseCount": 37,
+  "edition": "bcc-pl",
+  "revision": "0.10.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-EXO-LEV-50"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/2-mojzeszowa/21/) po weryfikacji i rozmieszczeniu śródtytułów. Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Prawa o słudze i służebnicy",
+      "startVerse": 1,
+      "endVerse": 11
+    },
+    {
+      "title": "Zabójstwo, porwanie i uderzenie rodziców",
+      "startVerse": 12,
+      "endVerse": 17
+    },
+    {
+      "title": "Uszkodzenie ciała i miara odwetu",
+      "startVerse": 18,
+      "endVerse": 27
+    },
+    {
+      "title": "Wół, dół i kradzież zwierzęcia",
+      "startVerse": 28,
+      "endVerse": 37
+    }
+  ],
+  "verses": [
+    {
+      "id": "EXO.21.1",
+      "number": 1,
+      "text": "A oto prawa, które przedłożysz im:",
+      "sourceRefs": [
+        "orig.EXO.21.1"
+      ]
+    },
+    {
+      "id": "EXO.21.2",
+      "number": 2,
+      "text": "Jeśli kupisz sługę Hebrajczyka, sześć lat będzie służył, a w siódmym wyjdzie na wolność za darmo.",
+      "sourceRefs": [
+        "orig.EXO.21.2"
+      ]
+    },
+    {
+      "id": "EXO.21.3",
+      "number": 3,
+      "text": "Jeśli przyszedł sam, sam wyjdzie; jeśli jest mężem żony, jego żona wyjdzie z nim.",
+      "sourceRefs": [
+        "orig.EXO.21.3"
+      ]
+    },
+    {
+      "id": "EXO.21.4",
+      "number": 4,
+      "text": "Jeśli jego pan da mu żonę i urodzi mu synów albo córki, żona i jej dzieci będą należeć do jej pana, a on wyjdzie sam.",
+      "sourceRefs": [
+        "orig.EXO.21.4"
+      ]
+    },
+    {
+      "id": "EXO.21.5",
+      "number": 5,
+      "text": "Lecz jeśli sługa wyraźnie powie: „Miłuję mego pana, moją żonę i moich synów; nie wyjdę na wolność”,",
+      "sourceRefs": [
+        "orig.EXO.21.5"
+      ]
+    },
+    {
+      "id": "EXO.21.6",
+      "number": 6,
+      "text": "to jego pan przyprowadzi go do Boga i przyprowadzi go do drzwi albo do odrzwi, i jego pan przekłuje mu ucho szydłem, a on będzie mu służył na zawsze.",
+      "sourceRefs": [
+        "orig.EXO.21.6"
+      ]
+    },
+    {
+      "id": "EXO.21.7",
+      "number": 7,
+      "text": "Jeśli mężczyzna sprzeda swoją córkę jako służebnicę, nie wyjdzie tak, jak wychodzą słudzy.",
+      "sourceRefs": [
+        "orig.EXO.21.7"
+      ]
+    },
+    {
+      "id": "EXO.21.8",
+      "number": 8,
+      "text": "Jeśli nie spodoba się w oczach jej pana, który przeznaczył ją dla siebie, pozwoli ją wykupić; nie będzie miał władzy sprzedać jej ludowi obcemu, ponieważ postąpił wobec niej wiarołomnie.",
+      "sourceRefs": [
+        "orig.EXO.21.8"
+      ]
+    },
+    {
+      "id": "EXO.21.9",
+      "number": 9,
+      "text": "Jeśli przeznaczy ją dla swego syna, postąpi z nią według prawa córek.",
+      "sourceRefs": [
+        "orig.EXO.21.9"
+      ]
+    },
+    {
+      "id": "EXO.21.10",
+      "number": 10,
+      "text": "Jeśli weźmie sobie inną, nie umniejszy jej pożywienia, jej odzienia i jej praw małżeńskich.",
+      "sourceRefs": [
+        "orig.EXO.21.10"
+      ]
+    },
+    {
+      "id": "EXO.21.11",
+      "number": 11,
+      "text": "Jeśli tych trzech rzeczy jej nie uczyni, wyjdzie za darmo, bez pieniędzy.",
+      "sourceRefs": [
+        "orig.EXO.21.11"
+      ]
+    },
+    {
+      "id": "EXO.21.12",
+      "number": 12,
+      "text": "Kto uderzy człowieka tak, że ten umrze, poniesie śmierć.",
+      "sourceRefs": [
+        "orig.EXO.21.12"
+      ]
+    },
+    {
+      "id": "EXO.21.13",
+      "number": 13,
+      "text": "Lecz jeśli nie czyhał, a Bóg sprawił, że trafiło to w jego rękę, wyznaczę ci miejsce, do którego ucieknie.",
+      "sourceRefs": [
+        "orig.EXO.21.13"
+      ]
+    },
+    {
+      "id": "EXO.21.14",
+      "number": 14,
+      "text": "Jeśli mężczyzna zuchwale wystąpi przeciw swemu bliźniemu, aby zabić go podstępem, zabierzesz go sprzed Mojego ołtarza, aby umarł.",
+      "sourceRefs": [
+        "orig.EXO.21.14"
+      ]
+    },
+    {
+      "id": "EXO.21.15",
+      "number": 15,
+      "text": "Kto uderzy swego ojca albo swoją matkę, poniesie śmierć.",
+      "sourceRefs": [
+        "orig.EXO.21.15"
+      ]
+    },
+    {
+      "id": "EXO.21.16",
+      "number": 16,
+      "text": "Kto porwie człowieka i sprzeda go albo znajdzie się on w jego ręku, poniesie śmierć.",
+      "sourceRefs": [
+        "orig.EXO.21.16"
+      ]
+    },
+    {
+      "id": "EXO.21.17",
+      "number": 17,
+      "text": "Kto złorzeczy swemu ojcu albo swojej matce, poniesie śmierć.",
+      "sourceRefs": [
+        "orig.EXO.21.17"
+      ]
+    },
+    {
+      "id": "EXO.21.18",
+      "number": 18,
+      "text": "Jeśli mężczyźni się kłócą i jeden uderzy swego bliźniego kamieniem albo pięścią, a ten nie umrze, lecz padnie na łoże,",
+      "sourceRefs": [
+        "orig.EXO.21.18"
+      ]
+    },
+    {
+      "id": "EXO.21.19",
+      "number": 19,
+      "text": "jeśli wstanie i będzie chodził na zewnątrz, opierając się na swojej lasce, ten, kto uderzył, będzie wolny od winy; tylko zapłaci za czas jego bezczynności i zapewni mu całkowite wyleczenie.",
+      "sourceRefs": [
+        "orig.EXO.21.19"
+      ]
+    },
+    {
+      "id": "EXO.21.20",
+      "number": 20,
+      "text": "Jeśli mężczyzna uderzy swego sługę albo swoją służebnicę kijem tak, że umrze pod jego ręką, będzie pomszczony.",
+      "sourceRefs": [
+        "orig.EXO.21.20"
+      ]
+    },
+    {
+      "id": "EXO.21.21",
+      "number": 21,
+      "text": "Lecz jeśli przetrwa dzień albo dwa dni, nie będzie pomszczony, gdyż jest jego pieniędzmi.",
+      "sourceRefs": [
+        "orig.EXO.21.21"
+      ]
+    },
+    {
+      "id": "EXO.21.22",
+      "number": 22,
+      "text": "Jeśli mężczyźni się biją i uderzą kobietę brzemienną tak, że wyjdą jej dzieci, lecz nie będzie krzywdy, sprawca zapłaci karę, jaką nałoży na niego mąż tej kobiety, i zapłaci według rozstrzygnięcia sędziów.",
+      "sourceRefs": [
+        "orig.EXO.21.22"
+      ]
+    },
+    {
+      "id": "EXO.21.23",
+      "number": 23,
+      "text": "Lecz jeśli będzie krzywda, oddasz życie za życie,",
+      "sourceRefs": [
+        "orig.EXO.21.23"
+      ]
+    },
+    {
+      "id": "EXO.21.24",
+      "number": 24,
+      "text": "oko za oko, ząb za ząb, rękę za rękę, nogę za nogę,",
+      "sourceRefs": [
+        "orig.EXO.21.24"
+      ]
+    },
+    {
+      "id": "EXO.21.25",
+      "number": 25,
+      "text": "oparzenie za oparzenie, ranę za ranę, siniec za siniec.",
+      "sourceRefs": [
+        "orig.EXO.21.25"
+      ]
+    },
+    {
+      "id": "EXO.21.26",
+      "number": 26,
+      "text": "Jeśli mężczyzna uderzy oko swego sługi albo oko swojej służebnicy i zniszczy je, wypuści go na wolność za jego oko.",
+      "sourceRefs": [
+        "orig.EXO.21.26"
+      ]
+    },
+    {
+      "id": "EXO.21.27",
+      "number": 27,
+      "text": "Jeśli wybije ząb swego sługi albo ząb swojej służebnicy, wypuści go na wolność za jego ząb.",
+      "sourceRefs": [
+        "orig.EXO.21.27"
+      ]
+    },
+    {
+      "id": "EXO.21.28",
+      "number": 28,
+      "text": "Jeśli wół pobodzie mężczyznę albo kobietę tak, że umrze, wół zostanie ukamienowany, a jego mięsa nie będzie się jeść; właściciel wołu będzie wolny od winy.",
+      "sourceRefs": [
+        "orig.EXO.21.28"
+      ]
+    },
+    {
+      "id": "EXO.21.29",
+      "number": 29,
+      "text": "Lecz jeśli wół od dawna był bodliwy i ostrzeżono jego właściciela, a on go nie pilnował, i wół zabije mężczyznę albo kobietę, wół zostanie ukamienowany, a także jego właściciel poniesie śmierć.",
+      "sourceRefs": [
+        "orig.EXO.21.29"
+      ]
+    },
+    {
+      "id": "EXO.21.30",
+      "number": 30,
+      "text": "Jeśli nałożą na niego okup, da wykup za swoje życie według wszystkiego, co na niego nałożą.",
+      "sourceRefs": [
+        "orig.EXO.21.30"
+      ]
+    },
+    {
+      "id": "EXO.21.31",
+      "number": 31,
+      "text": "Czy pobodzie syna, czy pobodzie córkę, postąpi się z nim według tego prawa.",
+      "sourceRefs": [
+        "orig.EXO.21.31"
+      ]
+    },
+    {
+      "id": "EXO.21.32",
+      "number": 32,
+      "text": "Jeśli wół pobodzie sługę albo służebnicę, właściciel da jego panu trzydzieści syklów srebra, a wół zostanie ukamienowany.",
+      "sourceRefs": [
+        "orig.EXO.21.32"
+      ]
+    },
+    {
+      "id": "EXO.21.33",
+      "number": 33,
+      "text": "Jeśli mężczyzna otworzy dół albo wykopie dół i go nie przykryje, a wpadnie tam wół albo osioł,",
+      "sourceRefs": [
+        "orig.EXO.21.33"
+      ]
+    },
+    {
+      "id": "EXO.21.34",
+      "number": 34,
+      "text": "właściciel dołu zapłaci; odda pieniądze jego właścicielowi, a martwe zwierzę będzie jego.",
+      "sourceRefs": [
+        "orig.EXO.21.34"
+      ]
+    },
+    {
+      "id": "EXO.21.35",
+      "number": 35,
+      "text": "Jeśli wół mężczyzny pobodzie wołu jego bliźniego tak, że ten umrze, sprzedadzą żywego wołu i podzielą się pieniędzmi za niego, a także martwym się podzielą.",
+      "sourceRefs": [
+        "orig.EXO.21.35"
+      ]
+    },
+    {
+      "id": "EXO.21.36",
+      "number": 36,
+      "text": "Albo jeśli było wiadomo, że wół od dawna był bodliwy, a jego właściciel go nie pilnował, zapłaci wołu za wołu, a martwy będzie jego.",
+      "sourceRefs": [
+        "orig.EXO.21.36"
+      ]
+    },
+    {
+      "id": "EXO.21.37",
+      "number": 37,
+      "text": "Jeśli mężczyzna ukradnie wołu albo owcę i zarżnie go albo sprzeda, zapłaci pięć sztuk bydła za wołu i cztery owce za owcę.",
+      "sourceRefs": [
+        "orig.EXO.21.37"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.EXO.21.1",
+      "verseNumber": 1,
+      "text": "וְאֵלֶּה הַמִּשְׁפָּטִים אֲשֶׁר תָּשִׂים לִפְנֵיהֶֽם ׃ Lematy: וְאֵלֶּה (428); הַמִּשְׁפָּטִים (4941); אֲשֶׁר (834); תָּשִׂים (7760); לִפְנֵיהֶֽם (6440)."
+    },
+    {
+      "id": "orig.EXO.21.2",
+      "verseNumber": 2,
+      "text": "כִּי תִקְנֶה עֶבֶד עִבְרִי שֵׁשׁ שָׁנִים יַעֲבֹד וּבַשְּׁבִעִת יֵצֵא לַֽחָפְשִׁי חִנָּֽם ׃ Lematy: כִּי (3588); תִקְנֶה (7069); עֶבֶד (5650); עִבְרִי (5680); שֵׁשׁ (8337); שָׁנִים (8141); יַעֲבֹד (5647); וּבַשְּׁבִעִת (7637); יֵצֵא (3318); לַֽחָפְשִׁי (2670); חִנָּֽם (2600)."
+    },
+    {
+      "id": "orig.EXO.21.3",
+      "verseNumber": 3,
+      "text": "אִם־בְּגַפּוֹ יָבֹא בְּגַפּוֹ יֵצֵא אִם־בַּעַל אִשָּׁה הוּא וְיָצְאָה אִשְׁתּוֹ עִמּֽוֹ ׃ Lematy: אִם (518); בְּגַפּוֹ (1610); יָבֹא (935); בְּגַפּוֹ (1610); יֵצֵא (3318); אִם (518); בַּעַל (1167); אִשָּׁה (802); הוּא (1931); וְיָצְאָה (3318); אִשְׁתּוֹ (802); עִמּֽוֹ (5973)."
+    },
+    {
+      "id": "orig.EXO.21.4",
+      "verseNumber": 4,
+      "text": "אִם־אֲדֹנָיו יִתֶּן־לוֹ אִשָּׁה וְיָלְדָה־לוֹ בָנִים אוֹ בָנוֹת הָאִשָּׁה וִילָדֶיהָ תִּהְיֶה לַֽאדֹנֶיהָ וְהוּא יֵצֵא בְגַפּֽוֹ ׃ Lematy: אִם (518); אֲדֹנָיו (113); יִתֶּן (5414); אִשָּׁה (802); וְיָלְדָה (3205); בָנִים (1121); אוֹ (176); בָנוֹת (1323); הָאִשָּׁה (802); וִילָדֶיהָ (3206); תִּהְיֶה (1961); לַֽאדֹנֶיהָ (113); וְהוּא (1931); יֵצֵא (3318); בְגַפּֽוֹ (1610)."
+    },
+    {
+      "id": "orig.EXO.21.5",
+      "verseNumber": 5,
+      "text": "וְאִם־אָמֹר יֹאמַר הָעֶבֶד אָהַבְתִּי אֶת־אֲדֹנִי אֶת־אִשְׁתִּי וְאֶת־בָּנָי לֹא אֵצֵא חָפְשִֽׁי ׃ Lematy: וְאִם (518); אָמֹר (559); יֹאמַר (559); הָעֶבֶד (5650); אָהַבְתִּי (157); אֶת (853); אֲדֹנִי (113); אֶת (853); אִשְׁתִּי (802); וְאֶת (853); בָּנָי (1121); לֹא (3808); אֵצֵא (3318); חָפְשִֽׁי (2670)."
+    },
+    {
+      "id": "orig.EXO.21.6",
+      "verseNumber": 6,
+      "text": "וְהִגִּישׁוֹ אֲדֹנָיו אֶל־הָאֱלֹהִים וְהִגִּישׁוֹ אֶל־הַדֶּלֶת אוֹ אֶל־הַמְּזוּזָה וְרָצַע אֲדֹנָיו אֶת־אָזְנוֹ בַּמַּרְצֵעַ וַעֲבָדוֹ לְעֹלָֽם ׃ Lematy: וְהִגִּישׁוֹ (5066); אֲדֹנָיו (113); אֶל (413); הָאֱלֹהִים (430); וְהִגִּישׁוֹ (5066); אֶל (413); הַדֶּלֶת (1817); אוֹ (176); אֶל (413); הַמְּזוּזָה (4201); וְרָצַע (7527); אֲדֹנָיו (113); אֶת (853); אָזְנוֹ (241); בַּמַּרְצֵעַ (4836); וַעֲבָדוֹ (5647); לְעֹלָֽם (5769)."
+    },
+    {
+      "id": "orig.EXO.21.7",
+      "verseNumber": 7,
+      "text": "וְכִֽי־יִמְכֹּר אִישׁ אֶת־בִּתּוֹ לְאָמָה לֹא תֵצֵא כְּצֵאת הָעֲבָדִֽים ׃ Lematy: וְכִֽי (3588); יִמְכֹּר (4376); אִישׁ (376); אֶת (853); בִּתּוֹ (1323); לְאָמָה (519); לֹא (3808); תֵצֵא (3318); כְּצֵאת (3318); הָעֲבָדִֽים (5650)."
+    },
+    {
+      "id": "orig.EXO.21.8",
+      "verseNumber": 8,
+      "text": "אִם־רָעָה בְּעֵינֵי אֲדֹנֶיהָ אֲשֶׁר־לא לוֹ יְעָדָהּ וְהֶפְדָּהּ לְעַם נָכְרִי לֹא־יִמְשֹׁל לְמָכְרָהּ בְּבִגְדוֹ־בָֽהּ ׃ Lematy: אִם (518); רָעָה (7451); בְּעֵינֵי (5869); אֲדֹנֶיהָ (113); אֲשֶׁר (834); לא (3808); יְעָדָהּ (3259); וְהֶפְדָּהּ (6299); לְעַם (5971); נָכְרִי (5237); לֹא (3808); יִמְשֹׁל (4910); לְמָכְרָהּ (4376); בְּבִגְדוֹ (898)."
+    },
+    {
+      "id": "orig.EXO.21.9",
+      "verseNumber": 9,
+      "text": "וְאִם־לִבְנוֹ יִֽיעָדֶנָּה כְּמִשְׁפַּט הַבָּנוֹת יַעֲשֶׂה־לָּֽהּ ׃ Lematy: וְאִם (518); לִבְנוֹ (1121); יִֽיעָדֶנָּה (3259); כְּמִשְׁפַּט (4941); הַבָּנוֹת (1323); יַעֲשֶׂה (6213)."
+    },
+    {
+      "id": "orig.EXO.21.10",
+      "verseNumber": 10,
+      "text": "אִם־אַחֶרֶת יִֽקַּֽח־לוֹ שְׁאֵרָהּ כְּסוּתָהּ וְעֹנָתָהּ לֹא יִגְרָֽע ׃ Lematy: אִם (518); אַחֶרֶת (312); יִֽקַּֽח (3947); שְׁאֵרָהּ (7607); כְּסוּתָהּ (3682); וְעֹנָתָהּ (5772); לֹא (3808); יִגְרָֽע (1639)."
+    },
+    {
+      "id": "orig.EXO.21.11",
+      "verseNumber": 11,
+      "text": "וְאִם־שְׁלָשׁ־אֵלֶּה לֹא יַעֲשֶׂה לָהּ וְיָצְאָה חִנָּם אֵין כָּֽסֶף ׃ Lematy: וְאִם (518); שְׁלָשׁ (7969); אֵלֶּה (428); לֹא (3808); יַעֲשֶׂה (6213); וְיָצְאָה (3318); חִנָּם (2600); אֵין (369); כָּֽסֶף (3701)."
+    },
+    {
+      "id": "orig.EXO.21.12",
+      "verseNumber": 12,
+      "text": "מַכֵּה אִישׁ וָמֵת מוֹת יוּמָֽת ׃ Lematy: מַכֵּה (5221); אִישׁ (376); וָמֵת (4191); מוֹת (4191); יוּמָֽת (4191)."
+    },
+    {
+      "id": "orig.EXO.21.13",
+      "verseNumber": 13,
+      "text": "וַאֲשֶׁר לֹא צָדָה וְהָאֱלֹהִים אִנָּה לְיָדוֹ וְשַׂמְתִּי לְךָ מָקוֹם אֲשֶׁר יָנוּס שָֽׁמָּה ׃ Lematy: וַאֲשֶׁר (834); לֹא (3808); צָדָה (6658); וְהָאֱלֹהִים (430); אִנָּה (579); לְיָדוֹ (3027); וְשַׂמְתִּי (7760); מָקוֹם (4725); אֲשֶׁר (834); יָנוּס (5127); שָֽׁמָּה (8033)."
+    },
+    {
+      "id": "orig.EXO.21.14",
+      "verseNumber": 14,
+      "text": "וְכִֽי־יָזִד אִישׁ עַל־רֵעֵהוּ לְהָרְגוֹ בְעָרְמָה מֵעִם מִזְבְּחִי תִּקָּחֶנּוּ לָמֽוּת ׃ Lematy: וְכִֽי (3588); יָזִד (2102); אִישׁ (376); עַל (5921); רֵעֵהוּ (7453); לְהָרְגוֹ (2026); בְעָרְמָה (6195); מֵעִם (5973); מִזְבְּחִי (4196); תִּקָּחֶנּוּ (3947); לָמֽוּת (4191)."
+    },
+    {
+      "id": "orig.EXO.21.15",
+      "verseNumber": 15,
+      "text": "וּמַכֵּה אָבִיו וְאִמּוֹ מוֹת יוּמָֽת ׃ Lematy: וּמַכֵּה (5221); אָבִיו (1); וְאִמּוֹ (517); מוֹת (4191); יוּמָֽת (4191)."
+    },
+    {
+      "id": "orig.EXO.21.16",
+      "verseNumber": 16,
+      "text": "וְגֹנֵב אִישׁ וּמְכָרוֹ וְנִמְצָא בְיָדוֹ מוֹת יוּמָֽת ׃ Lematy: וְגֹנֵב (1589); אִישׁ (376); וּמְכָרוֹ (4376); וְנִמְצָא (4672); בְיָדוֹ (3027); מוֹת (4191); יוּמָֽת (4191)."
+    },
+    {
+      "id": "orig.EXO.21.17",
+      "verseNumber": 17,
+      "text": "וּמְקַלֵּל אָבִיו וְאִמּוֹ מוֹת יוּמָֽת ׃ Lematy: וּמְקַלֵּל (7043); אָבִיו (1); וְאִמּוֹ (517); מוֹת (4191); יוּמָֽת (4191)."
+    },
+    {
+      "id": "orig.EXO.21.18",
+      "verseNumber": 18,
+      "text": "וְכִֽי־יְרִיבֻן אֲנָשִׁים וְהִכָּה־אִישׁ אֶת־רֵעֵהוּ בְּאֶבֶן אוֹ בְאֶגְרֹף וְלֹא יָמוּת וְנָפַל לְמִשְׁכָּֽב ׃ Lematy: וְכִֽי (3588); יְרִיבֻן (7378); אֲנָשִׁים (376); וְהִכָּה (5221); אִישׁ (376); אֶת (853); רֵעֵהוּ (7453); בְּאֶבֶן (68); אוֹ (176); בְאֶגְרֹף (106); וְלֹא (3808); יָמוּת (4191); וְנָפַל (5307); לְמִשְׁכָּֽב (4904)."
+    },
+    {
+      "id": "orig.EXO.21.19",
+      "verseNumber": 19,
+      "text": "אִם־יָקוּם וְהִתְהַלֵּךְ בַּחוּץ עַל־מִשְׁעַנְתּוֹ וְנִקָּה הַמַּכֶּה רַק שִׁבְתּוֹ יִתֵּן וְרַפֹּא יְרַפֵּֽא ׃ Lematy: אִם (518); יָקוּם (6965); וְהִתְהַלֵּךְ (1980); בַּחוּץ (2351); עַל (5921); מִשְׁעַנְתּוֹ (4938); וְנִקָּה (5352); הַמַּכֶּה (5221); רַק (7535); שִׁבְתּוֹ (7674); יִתֵּן (5414); וְרַפֹּא (7495); יְרַפֵּֽא (7495)."
+    },
+    {
+      "id": "orig.EXO.21.20",
+      "verseNumber": 20,
+      "text": "וְכִֽי־יַכֶּה אִישׁ אֶת־עַבְדּוֹ אוֹ אֶת־אֲמָתוֹ בַּשֵּׁבֶט וּמֵת תַּחַת יָדוֹ נָקֹם יִנָּקֵֽם ׃ Lematy: וְכִֽי (3588); יַכֶּה (5221); אִישׁ (376); אֶת (853); עַבְדּוֹ (5650); אוֹ (176); אֶת (853); אֲמָתוֹ (519); בַּשֵּׁבֶט (7626); וּמֵת (4191); תַּחַת (8478); יָדוֹ (3027); נָקֹם (5358); יִנָּקֵֽם (5358)."
+    },
+    {
+      "id": "orig.EXO.21.21",
+      "verseNumber": 21,
+      "text": "אַךְ אִם־יוֹם אוֹ יוֹמַיִם יַעֲמֹד לֹא יֻקַּם כִּי כַסְפּוֹ הֽוּא ׃ Lematy: אַךְ (389); אִם (518); יוֹם (3117); אוֹ (176); יוֹמַיִם (3117); יַעֲמֹד (5975); לֹא (3808); יֻקַּם (5358); כִּי (3588); כַסְפּוֹ (3701); הֽוּא (1931)."
+    },
+    {
+      "id": "orig.EXO.21.22",
+      "verseNumber": 22,
+      "text": "וְכִֽי־יִנָּצוּ אֲנָשִׁים וְנָגְפוּ אִשָּׁה הָרָה וְיָצְאוּ יְלָדֶיהָ וְלֹא יִהְיֶה אָסוֹן עָנוֹשׁ יֵעָנֵשׁ כַּֽאֲשֶׁר יָשִׁית עָלָיו בַּעַל הָֽאִשָּׁה וְנָתַן בִּפְלִלִֽים ׃ Lematy: וְכִֽי (3588); יִנָּצוּ (5327); אֲנָשִׁים (376); וְנָגְפוּ (5062); אִשָּׁה (802); הָרָה (2030); וְיָצְאוּ (3318); יְלָדֶיהָ (3206); וְלֹא (3808); יִהְיֶה (1961); אָסוֹן (611); עָנוֹשׁ (6064); יֵעָנֵשׁ (6064); כַּֽאֲשֶׁר (834); יָשִׁית (7896); עָלָיו (5921); בַּעַל (1167); הָֽאִשָּׁה (802); וְנָתַן (5414); בִּפְלִלִֽים (6414)."
+    },
+    {
+      "id": "orig.EXO.21.23",
+      "verseNumber": 23,
+      "text": "וְאִם־אָסוֹן יִהְיֶה וְנָתַתָּה נֶפֶשׁ תַּחַת נָֽפֶשׁ ׃ Lematy: וְאִם (518); אָסוֹן (611); יִהְיֶה (1961); וְנָתַתָּה (5414); נֶפֶשׁ (5315); תַּחַת (8478); נָֽפֶשׁ (5315)."
+    },
+    {
+      "id": "orig.EXO.21.24",
+      "verseNumber": 24,
+      "text": "עַיִן תַּחַת עַיִן שֵׁן תַּחַת שֵׁן יָד תַּחַת יָד רֶגֶל תַּחַת רָֽגֶל ׃ Lematy: עַיִן (5869); תַּחַת (8478); עַיִן (5869); שֵׁן (8127); תַּחַת (8478); שֵׁן (8127); יָד (3027); תַּחַת (8478); יָד (3027); רֶגֶל (7272); תַּחַת (8478); רָֽגֶל (7272)."
+    },
+    {
+      "id": "orig.EXO.21.25",
+      "verseNumber": 25,
+      "text": "כְּוִיָּה תַּחַת כְּוִיָּה פֶּצַע תַּחַת פָּצַע חַבּוּרָה תַּחַת חַבּוּרָֽה ׃ Lematy: כְּוִיָּה (3555); תַּחַת (8478); כְּוִיָּה (3555); פֶּצַע (6482); תַּחַת (8478); פָּצַע (6482); חַבּוּרָה (2250); תַּחַת (8478); חַבּוּרָֽה (2250)."
+    },
+    {
+      "id": "orig.EXO.21.26",
+      "verseNumber": 26,
+      "text": "וְכִֽי־יַכֶּה אִישׁ אֶת־עֵין עַבְדּוֹ אֽוֹ־אֶת־עֵין אֲמָתוֹ וְשִֽׁחֲתָהּ לַֽחָפְשִׁי יְשַׁלְּחֶנּוּ תַּחַת עֵינֽוֹ ׃ Lematy: וְכִֽי (3588); יַכֶּה (5221); אִישׁ (376); אֶת (853); עֵין (5869); עַבְדּוֹ (5650); אֽוֹ (176); אֶת (853); עֵין (5869); אֲמָתוֹ (519); וְשִֽׁחֲתָהּ (7843); לַֽחָפְשִׁי (2670); יְשַׁלְּחֶנּוּ (7971); תַּחַת (8478); עֵינֽוֹ (5869)."
+    },
+    {
+      "id": "orig.EXO.21.27",
+      "verseNumber": 27,
+      "text": "וְאִם־שֵׁן עַבְדּוֹ אֽוֹ־שֵׁן אֲמָתוֹ יַפִּיל לַֽחָפְשִׁי יְשַׁלְּחֶנּוּ תַּחַת שִׁנּֽוֹ ׃ Lematy: וְאִם (518); שֵׁן (8127); עַבְדּוֹ (5650); אֽוֹ (176); שֵׁן (8127); אֲמָתוֹ (519); יַפִּיל (5307); לַֽחָפְשִׁי (2670); יְשַׁלְּחֶנּוּ (7971); תַּחַת (8478); שִׁנּֽוֹ (8127)."
+    },
+    {
+      "id": "orig.EXO.21.28",
+      "verseNumber": 28,
+      "text": "וְכִֽי־יִגַּח שׁוֹר אֶת־אִישׁ אוֹ אֶת־אִשָּׁה וָמֵת סָקוֹל יִסָּקֵל הַשּׁוֹר וְלֹא יֵאָכֵל אֶת־בְּשָׂרוֹ וּבַעַל הַשּׁוֹר נָקִֽי ׃ Lematy: וְכִֽי (3588); יִגַּח (5055); שׁוֹר (7794); אֶת (853); אִישׁ (376); אוֹ (176); אֶת (853); אִשָּׁה (802); וָמֵת (4191); סָקוֹל (5619); יִסָּקֵל (5619); הַשּׁוֹר (7794); וְלֹא (3808); יֵאָכֵל (398); אֶת (853); בְּשָׂרוֹ (1320); וּבַעַל (1167); הַשּׁוֹר (7794); נָקִֽי (5355)."
+    },
+    {
+      "id": "orig.EXO.21.29",
+      "verseNumber": 29,
+      "text": "וְאִם שׁוֹר נַגָּח הוּא מִתְּמֹל שִׁלְשֹׁם וְהוּעַד בִּבְעָלָיו וְלֹא יִשְׁמְרֶנּוּ וְהֵמִית אִישׁ אוֹ אִשָּׁה הַשּׁוֹר יִסָּקֵל וְגַם־בְּעָלָיו יוּמָֽת ׃ Lematy: וְאִם (518); שׁוֹר (7794); נַגָּח (5056); הוּא (1931); מִתְּמֹל (8543); שִׁלְשֹׁם (8032); וְהוּעַד (5749); בִּבְעָלָיו (1167); וְלֹא (3808); יִשְׁמְרֶנּוּ (8104); וְהֵמִית (4191); אִישׁ (376); אוֹ (176); אִשָּׁה (802); הַשּׁוֹר (7794); יִסָּקֵל (5619); וְגַם (1571); בְּעָלָיו (1167); יוּמָֽת (4191)."
+    },
+    {
+      "id": "orig.EXO.21.30",
+      "verseNumber": 30,
+      "text": "אִם־כֹּפֶר יוּשַׁת עָלָיו וְנָתַן פִּדְיֹן נַפְשׁוֹ כְּכֹל אֲשֶׁר־יוּשַׁת עָלָֽיו ׃ Lematy: אִם (518); כֹּפֶר (3724); יוּשַׁת (7896); עָלָיו (5921); וְנָתַן (5414); פִּדְיֹן (6306); נַפְשׁוֹ (5315); כְּכֹל (3605); אֲשֶׁר (834); יוּשַׁת (7896); עָלָֽיו (5921)."
+    },
+    {
+      "id": "orig.EXO.21.31",
+      "verseNumber": 31,
+      "text": "אוֹ־בֵן יִגָּח אוֹ־בַת יִגָּח כַּמִּשְׁפָּט הַזֶּה יֵעָשֶׂה לּֽוֹ ׃ Lematy: אוֹ (176); בֵן (1121); יִגָּח (5055); אוֹ (176); בַת (1323); יִגָּח (5055); כַּמִּשְׁפָּט (4941); הַזֶּה (2088); יֵעָשֶׂה (6213)."
+    },
+    {
+      "id": "orig.EXO.21.32",
+      "verseNumber": 32,
+      "text": "אִם־עֶבֶד יִגַּח הַשּׁוֹר אוֹ אָמָה כֶּסֶף ׀ שְׁלֹשִׁים שְׁקָלִים יִתֵּן לַֽאדֹנָיו וְהַשּׁוֹר יִסָּקֵֽל ׃ Lematy: אִם (518); עֶבֶד (5650); יִגַּח (5055); הַשּׁוֹר (7794); אוֹ (176); אָמָה (519); כֶּסֶף (3701); שְׁלֹשִׁים (7970); שְׁקָלִים (8255); יִתֵּן (5414); לַֽאדֹנָיו (113); וְהַשּׁוֹר (7794); יִסָּקֵֽל (5619)."
+    },
+    {
+      "id": "orig.EXO.21.33",
+      "verseNumber": 33,
+      "text": "וְכִֽי־יִפְתַּח אִישׁ בּוֹר אוֹ כִּֽי־יִכְרֶה אִישׁ בֹּר וְלֹא יְכַסֶּנּוּ וְנָֽפַל־שָׁמָּה שּׁוֹר אוֹ חֲמֽוֹר ׃ Lematy: וְכִֽי (3588); יִפְתַּח (6605); אִישׁ (376); בּוֹר (953); אוֹ (176); כִּֽי (3588); יִכְרֶה (3738); אִישׁ (376); בֹּר (953); וְלֹא (3808); יְכַסֶּנּוּ (3680); וְנָֽפַל (5307); שָׁמָּה (8033); שּׁוֹר (7794); אוֹ (176); חֲמֽוֹר (2543)."
+    },
+    {
+      "id": "orig.EXO.21.34",
+      "verseNumber": 34,
+      "text": "בַּעַל הַבּוֹר יְשַׁלֵּם כֶּסֶף יָשִׁיב לִבְעָלָיו וְהַמֵּת יִֽהְיֶה־לּֽוֹ ׃ Lematy: בַּעַל (1167); הַבּוֹר (953); יְשַׁלֵּם (7999); כֶּסֶף (3701); יָשִׁיב (7725); לִבְעָלָיו (1167); וְהַמֵּת (4191); יִֽהְיֶה (1961)."
+    },
+    {
+      "id": "orig.EXO.21.35",
+      "verseNumber": 35,
+      "text": "וְכִֽי־יִגֹּף שֽׁוֹר־אִישׁ אֶת־שׁוֹר רֵעֵהוּ וָמֵת וּמָכְרוּ אֶת־הַשּׁוֹר הַחַי וְחָצוּ אֶת־כַּסְפּוֹ וְגַם אֶת־הַמֵּת יֶֽחֱצֽוּן ׃ Lematy: וְכִֽי (3588); יִגֹּף (5062); שֽׁוֹר (7794); אִישׁ (376); אֶת (853); שׁוֹר (7794); רֵעֵהוּ (7453); וָמֵת (4191); וּמָכְרוּ (4376); אֶת (853); הַשּׁוֹר (7794); הַחַי (2416); וְחָצוּ (2673); אֶת (853); כַּסְפּוֹ (3701); וְגַם (1571); אֶת (853); הַמֵּת (4191); יֶֽחֱצֽוּן (2673)."
+    },
+    {
+      "id": "orig.EXO.21.36",
+      "verseNumber": 36,
+      "text": "אוֹ נוֹדַע כִּי שׁוֹר נַגָּח הוּא מִתְּמוֹל שִׁלְשֹׁם וְלֹא יִשְׁמְרֶנּוּ בְּעָלָיו שַׁלֵּם יְשַׁלֵּם שׁוֹר תַּחַת הַשּׁוֹר וְהַמֵּת יִֽהְיֶה־לּֽוֹ ׃ Lematy: אוֹ (176); נוֹדַע (3045); כִּי (3588); שׁוֹר (7794); נַגָּח (5056); הוּא (1931); מִתְּמוֹל (8543); שִׁלְשֹׁם (8032); וְלֹא (3808); יִשְׁמְרֶנּוּ (8104); בְּעָלָיו (1167); שַׁלֵּם (7999); יְשַׁלֵּם (7999); שׁוֹר (7794); תַּחַת (8478); הַשּׁוֹר (7794); וְהַמֵּת (4191); יִֽהְיֶה (1961)."
+    },
+    {
+      "id": "orig.EXO.21.37",
+      "verseNumber": 37,
+      "text": "כִּי יִגְנֹֽב־אִישׁ שׁוֹר אוֹ־שֶׂה וּטְבָחוֹ אוֹ מְכָרוֹ חֲמִשָּׁה בָקָר יְשַׁלֵּם תַּחַת הַשּׁוֹר וְאַרְבַּע־צֹאן תַּחַת הַשֶּֽׂה ׃ Lematy: כִּי (3588); יִגְנֹֽב (1589); אִישׁ (376); שׁוֹר (7794); אוֹ (176); שֶׂה (7716); וּטְבָחוֹ (2873); אוֹ (176); מְכָרוֹ (4376); חֲמִשָּׁה (2568); בָקָר (1241); יְשַׁלֵּם (7999); תַּחַת (8478); הַשּׁוֹר (7794); וְאַרְבַּע (702); צֹאן (6629); תַּחַת (8478); הַשֶּֽׂה (7716)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.EXO.21.1",
+      "title": "Warstwa Głębia",
+      "text": "Porządek rozdziału: prawa o słudze Hebrajczyku i służebnicy → zabójstwo zamierzone i niezamierzone → uderzenie i złorzeczenie rodzicom → porwanie człowieka → uszkodzenie ciała → kobieta brzemienna i miara „życie za życie” → oko i ząb sługi → wół bodliwy → dół, zwierzę bliźniego i kradzież zwierzęcia. הַמִּשְׁפָּטִים oddano jako „prawa”; hebrajskie słowo obejmuje także rozstrzygnięcia sądowe i słuszne orzeczenia — karta decyzji. W wersecie dziewiątym i trzydziestym pierwszym מִשְׁפָּט oddano jako „prawo”. עֶבֶד i אָמָה oddano jako „sługa” i „służebnica” według słowniczka spójności; kontekst kupna, sprzedaży i przynależności do pana pokazuje zależność silniejszą niż współczesne „służba” — karta decyzji o parze „sługa/niewolnik”. אֱלֹהִים w wersecie szóstym oddano jako „do Boga”; w kontekście sędziowskim bywa rozumiane jako „przed sędziów” — karta decyzji. Przekład nie rozstrzyga instytucji, której tekst wprost nie nazywa. Ketiv i qere w wersecie ósmym: zapis לא i odczytanie לוֹ zachowano w warstwie oryginału; przekład idzie za odczytaniem „przeznaczył ją dla siebie”. אָסוֹן i נֶפֶשׁ w wersetach dwudziestym drugim i dwudziestym trzecim oddano jako „krzywda” i „życie”; zakres krzywdy oraz to, czyjego życia dotyczy formuła, pozostawiono bez dopowiedzenia — karta decyzji. מִתְּמֹל שִׁלְשֹׁם to idiom „od wczoraj i przedwczoraj”, oddany jako „od dawna” przy wole bodliwym. Numeracja: werset trzydziesty siódmy tego rozdziału według WLC („Jeśli mężczyzna ukradnie wołu…”) w wielu wydaniach polskich i angielskich otwiera rozdział dwudziesty drugi; draft trzyma się numeracji źródła. חֶסֶד nie występuje w tym rozdziale; אַשְׁרֵי i מַלְאָךְ również nie występują. Karty decyzji הַמִּשְׁפָּטִים (werset pierwszy). A) „prawa” (rekomenduję; zwięzłe i zgodne z dalszym „prawem” w rozdziale) czy B) „rozstrzygnięcia” (bliższe sądowemu odcieniowi słowa)? Status: YELLOW. עֶבֶד (wersety drugi, piąty, siódmy, dwudziesty, dwudziesty szósty, dwudziesty siódmy i trzydziesty drugi). A) „sługa”, a אָמָה „służebnica” (rekomenduję; słowniczek spójności BCC) czy B) „niewolnik” i „niewolnica” (mocniej oddaje kupno, sprzedaż i przynależność do pana)? Status: YELLOW. אֶל־הָאֱלֹהִים (werset szósty). A) „do Boga” (rekomenduję; dosłowne, bez dopisywania urzędu) czy B) „przed sędziów” (rozumienie sędziowskie)? Status: YELLOW. לְעֹלָם (werset szósty). A) „na zawsze” (rekomenduję; dosłowne) czy B) „do końca życia” (zawężenie objaśniające)? Status: YELLOW. שְׁאֵרָהּ כְּסוּתָהּ וְעֹנָתָהּ (werset dziesiąty). A) „jej pożywienia, jej odzienia i jej praw małżeńskich” (rekomenduję) czy B) „jej ciała, jej odzienia i jej współżycia” (bardziej dosłowne, lecz mniej jasne)? Status: YELLOW. נָקֹם יִנָּקֵם i כַּסְפּוֹ (wersety dwudziesty i dwudziesty pierwszy). A) „będzie pomszczony” oraz „jest jego pieniędzmi” (rekomenduję; zachowuje ostrość oryginału) czy B) „poniesie karę” oraz „jest jego własnością nabytą za pieniądze” (łagodniejsze i objaśniające)? Status: YELLOW. אָסוֹן, נֶפֶשׁ תַּחַת נָפֶשׁ i בִּפְלִלִים (wersety dwudziesty drugi i dwudziesty trzeci). A) „krzywda”, „życie za życie” i „według rozstrzygnięcia sędziów” (rekomenduję) czy B) „szkoda”, „dusza za duszę” i „przy sędziach”? Status: YELLOW. Numeracja wersetu trzydziestego siódmego. A) zachować numerację WLC, w której kradzież wołu zamyka rozdział dwudziesty pierwszy (rekomenduję; wierność podstawie tekstualnej, z objaśnieniem w Głębi) czy B) przenieść ten werset na początek rozdziału dwudziestego drugiego, jak w wielu wydaniach polskich? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Exod.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 37; wersety Przekładu: 37; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.EXO.21.1",
+      "title": "Osobiście",
+      "text": "Rozważanie osobiste i modlitwa są odrębne od tekstu biblijnego i nie mają statusu natchnionego Pisma. Materiał refleksyjny, nie tekst Pisma Świętego. Rozdział pokazuje prawo, które ogranicza przemoc i każe ponosić odpowiedzialność za cudze życie, ciało i mienie, choć wiele jego postanowień należy do świata odległego od naszego. Uczy mnie nie przechodzić obojętnie obok krzywdy człowieka słabszego i nie ukrywać własnej winy za przypadkiem. Pytania: Czy chronię ludzi zależnych ode mnie? Czy naprawiam szkodę, którą wyrządziłem, zamiast ją pomniejszać? Czy moje słowa o rodzicach i bliźnich niosą szacunek? Gest na dziś: napraw jedną konkretną szkodę albo przeproś osobę, którą zraniłem słowem. Modlitwa: Boże sprawiedliwy i miłosierny, naucz mnie szanować życie i godność każdego człowieka oraz uczciwie ponosić odpowiedzialność za moje czyny. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

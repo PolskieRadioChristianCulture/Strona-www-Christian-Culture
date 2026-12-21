@@ -1,0 +1,572 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "LEV",
+  "slug": "kaplanska",
+  "bookName": "Trzecia Księga Mojżeszowa",
+  "shortRef": "Kpł 7",
+  "chapter": 7,
+  "chapterTitle": "Trzecia Księga Mojżeszowa — Rozdział 7",
+  "expectedVerseCount": 38,
+  "edition": "bcc-pl",
+  "revision": "0.10.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-EXO-LEV-50"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/3-mojzeszowa/7/) po weryfikacji i rozmieszczeniu śródtytułów. Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Pouczenie o ofierze za winę",
+      "startVerse": 1,
+      "endVerse": 7
+    },
+    {
+      "title": "Dział kapłana z ofiary całopalnej i pokarmowej",
+      "startVerse": 8,
+      "endVerse": 10
+    },
+    {
+      "title": "Pouczenie o ofierze wspólnoty",
+      "startVerse": 11,
+      "endVerse": 21
+    },
+    {
+      "title": "Zakaz tłuszczu i krwi",
+      "startVerse": 22,
+      "endVerse": 27
+    },
+    {
+      "title": "Mostek i prawa łopatka dla kapłanów",
+      "startVerse": 28,
+      "endVerse": 36
+    },
+    {
+      "title": "Podsumowanie pouczeń",
+      "startVerse": 37,
+      "endVerse": 38
+    }
+  ],
+  "verses": [
+    {
+      "id": "LEV.7.1",
+      "number": 1,
+      "text": "A oto pouczenie o ofierze za winę; jest to najświętsze.",
+      "sourceRefs": [
+        "orig.LEV.7.1"
+      ]
+    },
+    {
+      "id": "LEV.7.2",
+      "number": 2,
+      "text": "W miejscu, w którym zarzynają ofiarę całopalną, będą zarzynać ofiarę za winę, a jej krew rozpryśnie dokoła na ołtarzu.",
+      "sourceRefs": [
+        "orig.LEV.7.2"
+      ]
+    },
+    {
+      "id": "LEV.7.3",
+      "number": 3,
+      "text": "Cały jej tłuszcz złoży z niej: ogon tłusty i tłuszcz przykrywający wnętrzności;",
+      "sourceRefs": [
+        "orig.LEV.7.3"
+      ]
+    },
+    {
+      "id": "LEV.7.4",
+      "number": 4,
+      "text": "obie nerki i tłuszcz, który jest na nich, który jest na lędźwiach, oraz płat wątroby przy nerkach — usunie go.",
+      "sourceRefs": [
+        "orig.LEV.7.4"
+      ]
+    },
+    {
+      "id": "LEV.7.5",
+      "number": 5,
+      "text": "Kapłan spali je na ołtarzu jako ofiarę ogniową dla PANA; jest to ofiara za winę.",
+      "sourceRefs": [
+        "orig.LEV.7.5"
+      ]
+    },
+    {
+      "id": "LEV.7.6",
+      "number": 6,
+      "text": "Każdy mężczyzna spośród kapłanów będzie ją spożywał; w miejscu świętym będzie spożywana; jest to najświętsze.",
+      "sourceRefs": [
+        "orig.LEV.7.6"
+      ]
+    },
+    {
+      "id": "LEV.7.7",
+      "number": 7,
+      "text": "Jak ofiara za grzech, tak ofiara za winę: jedno pouczenie dla nich. Kapłan, który dokona przez nią przebłagania, jemu przypadnie.",
+      "sourceRefs": [
+        "orig.LEV.7.7"
+      ]
+    },
+    {
+      "id": "LEV.7.8",
+      "number": 8,
+      "text": "Kapłan składający czyjąś ofiarę całopalną — skóra ofiary całopalnej, którą złożył, przypadnie kapłanowi.",
+      "sourceRefs": [
+        "orig.LEV.7.8"
+      ]
+    },
+    {
+      "id": "LEV.7.9",
+      "number": 9,
+      "text": "Każda ofiara pokarmowa, która będzie upieczona w piecu, i każda przygotowana w rondlu i na patelni przypadnie kapłanowi, który ją składa.",
+      "sourceRefs": [
+        "orig.LEV.7.9"
+      ]
+    },
+    {
+      "id": "LEV.7.10",
+      "number": 10,
+      "text": "Każda ofiara pokarmowa zmieszana z oliwą i sucha przypadnie wszystkim synom Aarona, jednemu tak samo jak drugiemu.",
+      "sourceRefs": [
+        "orig.LEV.7.10"
+      ]
+    },
+    {
+      "id": "LEV.7.11",
+      "number": 11,
+      "text": "A oto pouczenie o ofierze wspólnoty, którą składa się PANU:",
+      "sourceRefs": [
+        "orig.LEV.7.11"
+      ]
+    },
+    {
+      "id": "LEV.7.12",
+      "number": 12,
+      "text": "Jeśli składa ją jako ofiarę dziękczynną, to wraz z ofiarą dziękczynną złoży placki przaśne zmieszane z oliwą, wafle przaśne namaszczone oliwą i najlepszą mąkę pszenną zaparzoną — placki zmieszane z oliwą.",
+      "sourceRefs": [
+        "orig.LEV.7.12"
+      ]
+    },
+    {
+      "id": "LEV.7.13",
+      "number": 13,
+      "text": "Wraz z plackami chleba kwaszonego złoży swój dar ofiarny przy ofierze wspólnoty dziękczynnej.",
+      "sourceRefs": [
+        "orig.LEV.7.13"
+      ]
+    },
+    {
+      "id": "LEV.7.14",
+      "number": 14,
+      "text": "Z tego złoży jeden z każdego daru ofiarnego jako dar podnoszony dla PANA; przypadnie kapłanowi, który rozpryskuje krew ofiary wspólnoty.",
+      "sourceRefs": [
+        "orig.LEV.7.14"
+      ]
+    },
+    {
+      "id": "LEV.7.15",
+      "number": 15,
+      "text": "Mięso ofiary wspólnoty dziękczynnej będzie spożywane w dniu jej złożenia; nie zostawi się z niej nic do rana.",
+      "sourceRefs": [
+        "orig.LEV.7.15"
+      ]
+    },
+    {
+      "id": "LEV.7.16",
+      "number": 16,
+      "text": "Jeśli ofiarą jego daru jest ślub albo dobrowolny dar, będzie spożywana w dniu złożenia jego ofiary, a to, co z niej pozostanie, będzie spożywane nazajutrz.",
+      "sourceRefs": [
+        "orig.LEV.7.16"
+      ]
+    },
+    {
+      "id": "LEV.7.17",
+      "number": 17,
+      "text": "Pozostałość mięsa ofiary trzeciego dnia spali się w ogniu.",
+      "sourceRefs": [
+        "orig.LEV.7.17"
+      ]
+    },
+    {
+      "id": "LEV.7.18",
+      "number": 18,
+      "text": "Jeśli jednak mięso ofiary wspólnoty będzie spożywane trzeciego dnia, składający ją nie zostanie przyjęty; nie będzie mu to policzone. Będzie to odrażające, a osoba spożywająca z niej poniesie swoją winę.",
+      "sourceRefs": [
+        "orig.LEV.7.18"
+      ]
+    },
+    {
+      "id": "LEV.7.19",
+      "number": 19,
+      "text": "Mięso, które dotknie czegokolwiek nieczystego, nie będzie spożywane; spali się w ogniu. Co do mięsa — każdy czysty może spożywać mięso.",
+      "sourceRefs": [
+        "orig.LEV.7.19"
+      ]
+    },
+    {
+      "id": "LEV.7.20",
+      "number": 20,
+      "text": "Osoba, która spożyje mięso ofiary wspólnoty należącej do PANA, mając na sobie swoją nieczystość, zostanie odcięta od swego ludu.",
+      "sourceRefs": [
+        "orig.LEV.7.20"
+      ]
+    },
+    {
+      "id": "LEV.7.21",
+      "number": 21,
+      "text": "Jeśli osoba dotknie czegokolwiek nieczystego — nieczystości człowieka albo nieczystego zwierzęcia, albo jakiegokolwiek nieczystego obrzydlistwa — i spożyje mięso ofiary wspólnoty należącej do PANA, zostanie odcięta od swego ludu.",
+      "sourceRefs": [
+        "orig.LEV.7.21"
+      ]
+    },
+    {
+      "id": "LEV.7.22",
+      "number": 22,
+      "text": "PAN przemówił do Mojżesza, mówiąc:",
+      "sourceRefs": [
+        "orig.LEV.7.22"
+      ]
+    },
+    {
+      "id": "LEV.7.23",
+      "number": 23,
+      "text": "Przemów do synów Izraela, mówiąc: Nie spożywajcie żadnego tłuszczu z wołu, owcy ani kozy.",
+      "sourceRefs": [
+        "orig.LEV.7.23"
+      ]
+    },
+    {
+      "id": "LEV.7.24",
+      "number": 24,
+      "text": "Tłuszcz padliny i tłuszcz zwierzęcia rozszarpanego może być użyty do wszelkiej pracy, lecz spożywać go nie wolno.",
+      "sourceRefs": [
+        "orig.LEV.7.24"
+      ]
+    },
+    {
+      "id": "LEV.7.25",
+      "number": 25,
+      "text": "Kto spożyje tłuszcz zwierzęcia, z którego składa się ofiarę ogniową dla PANA, osoba spożywająca zostanie odcięta od swego ludu.",
+      "sourceRefs": [
+        "orig.LEV.7.25"
+      ]
+    },
+    {
+      "id": "LEV.7.26",
+      "number": 26,
+      "text": "Żadnej krwi nie spożywajcie we wszystkich waszych siedzibach, ani ptaka, ani zwierzęcia.",
+      "sourceRefs": [
+        "orig.LEV.7.26"
+      ]
+    },
+    {
+      "id": "LEV.7.27",
+      "number": 27,
+      "text": "Kto spożyje jakąkolwiek krew, zostanie odcięty od swego ludu.",
+      "sourceRefs": [
+        "orig.LEV.7.27"
+      ]
+    },
+    {
+      "id": "LEV.7.28",
+      "number": 28,
+      "text": "PAN przemówił do Mojżesza, mówiąc:",
+      "sourceRefs": [
+        "orig.LEV.7.28"
+      ]
+    },
+    {
+      "id": "LEV.7.29",
+      "number": 29,
+      "text": "Przemów do synów Izraela, mówiąc: Kto składa PANU swoją ofiarę wspólnoty, przyniesie PANU swój dar ofiarny ze swojej ofiary wspólnoty.",
+      "sourceRefs": [
+        "orig.LEV.7.29"
+      ]
+    },
+    {
+      "id": "LEV.7.30",
+      "number": 30,
+      "text": "Jego ręce przyniosą ofiary ogniowe PANA: tłuszcz wraz z mostkiem przyniesie; mostek — aby kołysać nim jako ofiarą kołysaną przed PANEM.",
+      "sourceRefs": [
+        "orig.LEV.7.30"
+      ]
+    },
+    {
+      "id": "LEV.7.31",
+      "number": 31,
+      "text": "Kapłan spali tłuszcz na ołtarzu, a mostek przypadnie Aaronowi i jego synom.",
+      "sourceRefs": [
+        "orig.LEV.7.31"
+      ]
+    },
+    {
+      "id": "LEV.7.32",
+      "number": 32,
+      "text": "Prawą łopatkę dacie kapłanowi jako dar podnoszony z waszych ofiar wspólnoty.",
+      "sourceRefs": [
+        "orig.LEV.7.32"
+      ]
+    },
+    {
+      "id": "LEV.7.33",
+      "number": 33,
+      "text": "Syn Aarona, który składa krew i tłuszcz ofiary wspólnoty, otrzyma prawą łopatkę jako dział.",
+      "sourceRefs": [
+        "orig.LEV.7.33"
+      ]
+    },
+    {
+      "id": "LEV.7.34",
+      "number": 34,
+      "text": "Bo mostek ofiary kołysanej i łopatkę daru podnoszonego wziąłem od synów Izraela z ich ofiar wspólnoty i dałem je Aaronowi, kapłanowi, i jego synom jako ustawę wieczystą od synów Izraela.",
+      "sourceRefs": [
+        "orig.LEV.7.34"
+      ]
+    },
+    {
+      "id": "LEV.7.35",
+      "number": 35,
+      "text": "To jest dział namaszczenia Aarona i dział namaszczenia jego synów z ofiar ogniowych PANA, od dnia, gdy przyprowadzono ich, aby sprawowali kapłaństwo dla PANA,",
+      "sourceRefs": [
+        "orig.LEV.7.35"
+      ]
+    },
+    {
+      "id": "LEV.7.36",
+      "number": 36,
+      "text": "który PAN nakazał dawać im od synów Izraela w dniu, gdy ich namaścił — jako ustawę wieczystą dla ich pokoleń.",
+      "sourceRefs": [
+        "orig.LEV.7.36"
+      ]
+    },
+    {
+      "id": "LEV.7.37",
+      "number": 37,
+      "text": "To jest pouczenie o ofierze całopalnej, o ofierze pokarmowej, o ofierze za grzech, o ofierze za winę, o ofierze ustanowienia i o ofierze wspólnoty,",
+      "sourceRefs": [
+        "orig.LEV.7.37"
+      ]
+    },
+    {
+      "id": "LEV.7.38",
+      "number": 38,
+      "text": "które PAN nakazał Mojżeszowi na górze Synaj w dniu, gdy nakazał synom Izraela składać ich dary ofiarne PANU na pustyni Synaj.",
+      "sourceRefs": [
+        "orig.LEV.7.38"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.LEV.7.1",
+      "verseNumber": 1,
+      "text": "וְזֹאת תּוֹרַת הָאָשָׁם קֹדֶשׁ קָֽדָשִׁים הֽוּא ׃ Lematy: וְזֹאת (2063); תּוֹרַת (8451); הָאָשָׁם (817); קֹדֶשׁ (6944); קָֽדָשִׁים (6944); הֽוּא (1931)."
+    },
+    {
+      "id": "orig.LEV.7.2",
+      "verseNumber": 2,
+      "text": "בִּמְקוֹם אֲשֶׁר יִשְׁחֲטוּ אֶת־הָעֹלָה יִשְׁחֲטוּ אֶת־הָאָשָׁם וְאֶת־דָּמוֹ יִזְרֹק עַל־הַמִּזְבֵּחַ סָבִֽיב ׃ Lematy: בִּמְקוֹם (4725); אֲשֶׁר (834); יִשְׁחֲטוּ (7819); אֶת (853); הָעֹלָה (5930); יִשְׁחֲטוּ (7819); אֶת (853); הָאָשָׁם (817); וְאֶת (853); דָּמוֹ (1818); יִזְרֹק (2236); עַל (5921); הַמִּזְבֵּחַ (4196); סָבִֽיב (5439)."
+    },
+    {
+      "id": "orig.LEV.7.3",
+      "verseNumber": 3,
+      "text": "וְאֵת כָּל־חֶלְבּוֹ יַקְרִיב מִמֶּנּוּ אֵת הָֽאַלְיָה וְאֶת־הַחֵלֶב הַֽמְכַסֶּה אֶת־הַקֶּֽרֶב ׃ Lematy: וְאֵת (853); כָּל (3605); חֶלְבּוֹ (2459); יַקְרִיב (7126); מִמֶּנּוּ (4480); אֵת (853); הָֽאַלְיָה (451); וְאֶת (853); הַחֵלֶב (2459); הַֽמְכַסֶּה (3680); אֶת (853); הַקֶּֽרֶב (7130)."
+    },
+    {
+      "id": "orig.LEV.7.4",
+      "verseNumber": 4,
+      "text": "וְאֵת שְׁתֵּי הַכְּלָיֹת וְאֶת־הַחֵלֶב אֲשֶׁר עֲלֵיהֶן אֲשֶׁר עַל־הַכְּסָלִים וְאֶת־הַיֹּתֶרֶת עַל־הַכָּבֵד עַל־הַכְּלָיֹת יְסִירֶֽנָּה ׃ Lematy: וְאֵת (853); שְׁתֵּי (8147); הַכְּלָיֹת (3629); וְאֶת (853); הַחֵלֶב (2459); אֲשֶׁר (834); עֲלֵיהֶן (5921); אֲשֶׁר (834); עַל (5921); הַכְּסָלִים (3689); וְאֶת (853); הַיֹּתֶרֶת (3508); עַל (5921); הַכָּבֵד (3516); עַל (5921); הַכְּלָיֹת (3629); יְסִירֶֽנָּה (5493)."
+    },
+    {
+      "id": "orig.LEV.7.5",
+      "verseNumber": 5,
+      "text": "וְהִקְטִיר אֹתָם הַכֹּהֵן הַמִּזְבֵּחָה אִשֶּׁה לַיהוָה אָשָׁם הֽוּא ׃ Lematy: וְהִקְטִיר (6999); אֹתָם (853); הַכֹּהֵן (3548); הַמִּזְבֵּחָה (4196); אִשֶּׁה (801); לַיהוָה (3068); אָשָׁם (817); הֽוּא (1931)."
+    },
+    {
+      "id": "orig.LEV.7.6",
+      "verseNumber": 6,
+      "text": "כָּל־זָכָר בַּכֹּהֲנִים יֹאכְלֶנּוּ בְּמָקוֹם קָדוֹשׁ יֵאָכֵל קֹדֶשׁ קָֽדָשִׁים הֽוּא ׃ Lematy: כָּל (3605); זָכָר (2145); בַּכֹּהֲנִים (3548); יֹאכְלֶנּוּ (398); בְּמָקוֹם (4725); קָדוֹשׁ (6918); יֵאָכֵל (398); קֹדֶשׁ (6944); קָֽדָשִׁים (6944); הֽוּא (1931)."
+    },
+    {
+      "id": "orig.LEV.7.7",
+      "verseNumber": 7,
+      "text": "כַּֽחַטָּאת כָּֽאָשָׁם תּוֹרָה אַחַת לָהֶם הַכֹּהֵן אֲשֶׁר יְכַפֶּר־בּוֹ לוֹ יִהְיֶֽה ׃ Lematy: כַּֽחַטָּאת (2403); כָּֽאָשָׁם (817); תּוֹרָה (8451); אַחַת (259); לָהֶם (l); הַכֹּהֵן (3548); אֲשֶׁר (834); יְכַפֶּר (3722); בּוֹ (b); לוֹ (l); יִהְיֶֽה (1961)."
+    },
+    {
+      "id": "orig.LEV.7.8",
+      "verseNumber": 8,
+      "text": "וְהַכֹּהֵן הַמַּקְרִיב אֶת־עֹלַת אִישׁ עוֹר הָֽעֹלָה אֲשֶׁר הִקְרִיב לַכֹּהֵן לוֹ יִהְיֶֽה ׃ Lematy: וְהַכֹּהֵן (3548); הַמַּקְרִיב (7126); אֶת (853); עֹלַת (5930); אִישׁ (376); עוֹר (5785); הָֽעֹלָה (5930); אֲשֶׁר (834); הִקְרִיב (7126); לַכֹּהֵן (3548); לוֹ (l); יִהְיֶֽה (1961)."
+    },
+    {
+      "id": "orig.LEV.7.9",
+      "verseNumber": 9,
+      "text": "וְכָל־מִנְחָה אֲשֶׁר תֵּֽאָפֶה בַּתַּנּוּר וְכָל־נַעֲשָׂה בַמַּרְחֶשֶׁת וְעַֽל־מַחֲבַת לַכֹּהֵן הַמַּקְרִיב אֹתָהּ לוֹ תִֽהְיֶֽה ׃ Lematy: וְכָל (3605); מִנְחָה (4503); אֲשֶׁר (834); תֵּֽאָפֶה (644); בַּתַּנּוּר (8574); וְכָל (3605); נַעֲשָׂה (6213); בַמַּרְחֶשֶׁת (4802); וְעַֽל (5921); מַחֲבַת (4227); לַכֹּהֵן (3548); הַמַּקְרִיב (7126); אֹתָהּ (853); לוֹ (l); תִֽהְיֶֽה (1961)."
+    },
+    {
+      "id": "orig.LEV.7.10",
+      "verseNumber": 10,
+      "text": "וְכָל־מִנְחָה בְלוּלָֽה־בַשֶּׁמֶן וַחֲרֵבָה לְכָל־בְּנֵי אַהֲרֹן תִּהְיֶה אִישׁ כְּאָחִֽיו ׃ פ Lematy: וְכָל (3605); מִנְחָה (4503); בְלוּלָֽה (1101); בַשֶּׁמֶן (8081); וַחֲרֵבָה (2720); לְכָל (3605); בְּנֵי (1121); אַהֲרֹן (175); תִּהְיֶה (1961); אִישׁ (376); כְּאָחִֽיו (251)."
+    },
+    {
+      "id": "orig.LEV.7.11",
+      "verseNumber": 11,
+      "text": "וְזֹאת תּוֹרַת זֶבַח הַשְּׁלָמִים אֲשֶׁר יַקְרִיב לַיהוָֽה ׃ Lematy: וְזֹאת (2063); תּוֹרַת (8451); זֶבַח (2077); הַשְּׁלָמִים (8002); אֲשֶׁר (834); יַקְרִיב (7126); לַיהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.7.12",
+      "verseNumber": 12,
+      "text": "אִם עַל־תּוֹדָה יַקְרִיבֶנּוּ וְהִקְרִיב ׀ עַל־זֶבַח הַתּוֹדָה חַלּוֹת מַצּוֹת בְּלוּלֹת בַּשֶּׁמֶן וּרְקִיקֵי מַצּוֹת מְשֻׁחִים בַּשָּׁמֶן וְסֹלֶת מֻרְבֶּכֶת חַלֹּת בְּלוּלֹת בַּשָּֽׁמֶן ׃ Lematy: אִם (518); עַל (5921); תּוֹדָה (8426); יַקְרִיבֶנּוּ (7126); וְהִקְרִיב (7126); עַל (5921); זֶבַח (2077); הַתּוֹדָה (8426); חַלּוֹת (2471); מַצּוֹת (4682); בְּלוּלֹת (1101); בַּשֶּׁמֶן (8081); וּרְקִיקֵי (7550); מַצּוֹת (4682); מְשֻׁחִים (4886); בַּשָּׁמֶן (8081); וְסֹלֶת (5560); מֻרְבֶּכֶת (7246); חַלֹּת (2471); בְּלוּלֹת (1101); בַּשָּֽׁמֶן (8081)."
+    },
+    {
+      "id": "orig.LEV.7.13",
+      "verseNumber": 13,
+      "text": "עַל־חַלֹּת לֶחֶם חָמֵץ יַקְרִיב קָרְבָּנוֹ עַל־זֶבַח תּוֹדַת שְׁלָמָֽיו ׃ Lematy: עַל (5921); חַלֹּת (2471); לֶחֶם (3899); חָמֵץ (2557); יַקְרִיב (7126); קָרְבָּנוֹ (7133); עַל (5921); זֶבַח (2077); תּוֹדַת (8426); שְׁלָמָֽיו (8002)."
+    },
+    {
+      "id": "orig.LEV.7.14",
+      "verseNumber": 14,
+      "text": "וְהִקְרִיב מִמֶּנּוּ אֶחָד מִכָּל־קָרְבָּן תְּרוּמָה לַיהוָה לַכֹּהֵן הַזֹּרֵק אֶת־דַּם הַשְּׁלָמִים לוֹ יִהְיֶֽה ׃ Lematy: וְהִקְרִיב (7126); מִמֶּנּוּ (4480); אֶחָד (259); מִכָּל (3605); קָרְבָּן (7133); תְּרוּמָה (8641); לַיהוָה (3068); לַכֹּהֵן (3548); הַזֹּרֵק (2236); אֶת (853); דַּם (1818); הַשְּׁלָמִים (8002); לוֹ (l); יִהְיֶֽה (1961)."
+    },
+    {
+      "id": "orig.LEV.7.15",
+      "verseNumber": 15,
+      "text": "וּבְשַׂר זֶבַח תּוֹדַת שְׁלָמָיו בְּיוֹם קָרְבָּנוֹ יֵאָכֵל לֹֽא־יַנִּיחַ מִמֶּנּוּ עַד־בֹּֽקֶר ׃ Lematy: וּבְשַׂר (1320); זֶבַח (2077); תּוֹדַת (8426); שְׁלָמָיו (8002); בְּיוֹם (3117); קָרְבָּנוֹ (7133); יֵאָכֵל (398); לֹֽא (3808); יַנִּיחַ (3240); מִמֶּנּוּ (4480); עַד (5704); בֹּֽקֶר (1242)."
+    },
+    {
+      "id": "orig.LEV.7.16",
+      "verseNumber": 16,
+      "text": "וְאִם־נֶדֶר ׀ אוֹ נְדָבָה זֶבַח קָרְבָּנוֹ בְּיוֹם הַקְרִיבוֹ אֶת־זִבְחוֹ יֵאָכֵל וּמִֽמָּחֳרָת וְהַנּוֹתָר מִמֶּנּוּ יֵאָכֵֽל ׃ Lematy: וְאִם (518); נֶדֶר (5088); אוֹ (176); נְדָבָה (5071); זֶבַח (2077); קָרְבָּנוֹ (7133); בְּיוֹם (3117); הַקְרִיבוֹ (7126); אֶת (853); זִבְחוֹ (2077); יֵאָכֵל (398); וּמִֽמָּחֳרָת (4283); וְהַנּוֹתָר (3498); מִמֶּנּוּ (4480); יֵאָכֵֽל (398)."
+    },
+    {
+      "id": "orig.LEV.7.17",
+      "verseNumber": 17,
+      "text": "וְהַנּוֹתָר מִבְּשַׂר הַזָּבַח בַּיּוֹם הַשְּׁלִישִׁי בָּאֵשׁ יִשָּׂרֵֽף ׃ Lematy: וְהַנּוֹתָר (3498); מִבְּשַׂר (1320); הַזָּבַח (2077); בַּיּוֹם (3117); הַשְּׁלִישִׁי (7992); בָּאֵשׁ (784); יִשָּׂרֵֽף (8313)."
+    },
+    {
+      "id": "orig.LEV.7.18",
+      "verseNumber": 18,
+      "text": "וְאִם הֵאָכֹל יֵאָכֵל מִבְּשַׂר־זֶבַח שְׁלָמָיו בַּיּוֹם הַשְּׁלִישִׁי לֹא יֵרָצֶה הַמַּקְרִיב אֹתוֹ לֹא יֵחָשֵׁב לוֹ פִּגּוּל יִהְיֶה וְהַנֶּפֶשׁ הָאֹכֶלֶת מִמֶּנּוּ עֲוֺנָהּ תִּשָּֽׂא ׃ Lematy: וְאִם (518); הֵאָכֹל (398); יֵאָכֵל (398); מִבְּשַׂר (1320); זֶבַח (2077); שְׁלָמָיו (8002); בַּיּוֹם (3117); הַשְּׁלִישִׁי (7992); לֹא (3808); יֵרָצֶה (7521); הַמַּקְרִיב (7126); אֹתוֹ (853); לֹא (3808); יֵחָשֵׁב (2803); לוֹ (l); פִּגּוּל (6292); יִהְיֶה (1961); וְהַנֶּפֶשׁ (5315); הָאֹכֶלֶת (398); מִמֶּנּוּ (4480); עֲוֺנָהּ (5771); תִּשָּֽׂא (5375)."
+    },
+    {
+      "id": "orig.LEV.7.19",
+      "verseNumber": 19,
+      "text": "וְהַבָּשָׂר אֲשֶׁר־יִגַּע בְּכָל־טָמֵא לֹא יֵֽאָכֵל בָּאֵשׁ יִשָּׂרֵף וְהַבָּשָׂר כָּל־טָהוֹר יֹאכַל בָּשָֽׂר ׃ Lematy: וְהַבָּשָׂר (1320); אֲשֶׁר (834); יִגַּע (5060); בְּכָל (3605); טָמֵא (2931); לֹא (3808); יֵֽאָכֵל (398); בָּאֵשׁ (784); יִשָּׂרֵף (8313); וְהַבָּשָׂר (1320); כָּל (3605); טָהוֹר (2889); יֹאכַל (398); בָּשָֽׂר (1320)."
+    },
+    {
+      "id": "orig.LEV.7.20",
+      "verseNumber": 20,
+      "text": "וְהַנֶּפֶשׁ אֲשֶׁר־תֹּאכַל בָּשָׂר מִזֶּבַח הַשְּׁלָמִים אֲשֶׁר לַיהוָה וְטֻמְאָתוֹ עָלָיו וְנִכְרְתָה הַנֶּפֶשׁ הַהִוא מֵעַמֶּֽיהָ ׃ Lematy: וְהַנֶּפֶשׁ (5315); אֲשֶׁר (834); תֹּאכַל (398); בָּשָׂר (1320); מִזֶּבַח (2077); הַשְּׁלָמִים (8002); אֲשֶׁר (834); לַיהוָה (3068); וְטֻמְאָתוֹ (2932); עָלָיו (5921); וְנִכְרְתָה (3772); הַנֶּפֶשׁ (5315); הַהִוא (1931); מֵעַמֶּֽיהָ (5971)."
+    },
+    {
+      "id": "orig.LEV.7.21",
+      "verseNumber": 21,
+      "text": "וְנֶפֶשׁ כִּֽי־תִגַּע בְּכָל־טָמֵא בְּטֻמְאַת אָדָם אוֹ ׀ בִּבְהֵמָה טְמֵאָה אוֹ בְּכָל־שֶׁקֶץ טָמֵא וְאָכַל מִבְּשַׂר־זֶבַח הַשְּׁלָמִים אֲשֶׁר לַיהוָה וְנִכְרְתָה הַנֶּפֶשׁ הַהִוא מֵעַמֶּֽיהָ ׃ פ Lematy: וְנֶפֶשׁ (5315); כִּֽי (3588); תִגַּע (5060); בְּכָל (3605); טָמֵא (2931); בְּטֻמְאַת (2932); אָדָם (120); אוֹ (176); בִּבְהֵמָה (929); טְמֵאָה (2931); אוֹ (176); בְּכָל (3605); שֶׁקֶץ (8263); טָמֵא (2931); וְאָכַל (398); מִבְּשַׂר (1320); זֶבַח (2077); הַשְּׁלָמִים (8002); אֲשֶׁר (834); לַיהוָה (3068); וְנִכְרְתָה (3772); הַנֶּפֶשׁ (5315); הַהִוא (1931); מֵעַמֶּֽיהָ (5971)."
+    },
+    {
+      "id": "orig.LEV.7.22",
+      "verseNumber": 22,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); לֵּאמֹֽר (559)."
+    },
+    {
+      "id": "orig.LEV.7.23",
+      "verseNumber": 23,
+      "text": "דַּבֵּר אֶל־בְּנֵי יִשְׂרָאֵל לֵאמֹר כָּל־חֵלֶב שׁוֹר וְכֶשֶׂב וָעֵז לֹא תֹאכֵֽלוּ ׃ Lematy: דַּבֵּר (1696); אֶל (413); בְּנֵי (1121); יִשְׂרָאֵל (3478); לֵאמֹר (559); כָּל (3605); חֵלֶב (2459); שׁוֹר (7794); וְכֶשֶׂב (3775); וָעֵז (5795); לֹא (3808); תֹאכֵֽלוּ (398)."
+    },
+    {
+      "id": "orig.LEV.7.24",
+      "verseNumber": 24,
+      "text": "וְחֵלֶב נְבֵלָה וְחֵלֶב טְרֵפָה יֵעָשֶׂה לְכָל־מְלָאכָה וְאָכֹל לֹא תֹאכְלֻֽהוּ ׃ Lematy: וְחֵלֶב (2459); נְבֵלָה (5038); וְחֵלֶב (2459); טְרֵפָה (2966); יֵעָשֶׂה (6213); לְכָל (3605); מְלָאכָה (4399); וְאָכֹל (398); לֹא (3808); תֹאכְלֻֽהוּ (398)."
+    },
+    {
+      "id": "orig.LEV.7.25",
+      "verseNumber": 25,
+      "text": "כִּי כָּל־אֹכֵל חֵלֶב מִן־הַבְּהֵמָה אֲשֶׁר יַקְרִיב מִמֶּנָּה אִשֶּׁה לַיהוָה וְנִכְרְתָה הַנֶּפֶשׁ הָאֹכֶלֶת מֵֽעַמֶּֽיהָ ׃ Lematy: כִּי (3588); כָּל (3605); אֹכֵל (398); חֵלֶב (2459); מִן (4480); הַבְּהֵמָה (929); אֲשֶׁר (834); יַקְרִיב (7126); מִמֶּנָּה (4480); אִשֶּׁה (801); לַיהוָה (3068); וְנִכְרְתָה (3772); הַנֶּפֶשׁ (5315); הָאֹכֶלֶת (398); מֵֽעַמֶּֽיהָ (5971)."
+    },
+    {
+      "id": "orig.LEV.7.26",
+      "verseNumber": 26,
+      "text": "וְכָל־דָּם לֹא תֹאכְלוּ בְּכֹל מוֹשְׁבֹתֵיכֶם לָעוֹף וְלַבְּהֵמָֽה ׃ Lematy: וְכָל (3605); דָּם (1818); לֹא (3808); תֹאכְלוּ (398); בְּכֹל (3605); מוֹשְׁבֹתֵיכֶם (4186); לָעוֹף (5775); וְלַבְּהֵמָֽה (929)."
+    },
+    {
+      "id": "orig.LEV.7.27",
+      "verseNumber": 27,
+      "text": "כָּל־נֶפֶשׁ אֲשֶׁר־תֹּאכַל כָּל־דָּם וְנִכְרְתָה הַנֶּפֶשׁ הַהִוא מֵֽעַמֶּֽיהָ ׃ פ Lematy: כָּל (3605); נֶפֶשׁ (5315); אֲשֶׁר (834); תֹּאכַל (398); כָּל (3605); דָּם (1818); וְנִכְרְתָה (3772); הַנֶּפֶשׁ (5315); הַהִוא (1931); מֵֽעַמֶּֽיהָ (5971)."
+    },
+    {
+      "id": "orig.LEV.7.28",
+      "verseNumber": 28,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); לֵּאמֹֽר (559)."
+    },
+    {
+      "id": "orig.LEV.7.29",
+      "verseNumber": 29,
+      "text": "דַּבֵּר אֶל־בְּנֵי יִשְׂרָאֵל לֵאמֹר הַמַּקְרִיב אֶת־זֶבַח שְׁלָמָיו לַיהוָה יָבִיא אֶת־קָרְבָּנוֹ לַיהוָה מִזֶּבַח שְׁלָמָֽיו ׃ Lematy: דַּבֵּר (1696); אֶל (413); בְּנֵי (1121); יִשְׂרָאֵל (3478); לֵאמֹר (559); הַמַּקְרִיב (7126); אֶת (853); זֶבַח (2077); שְׁלָמָיו (8002); לַיהוָה (3068); יָבִיא (935); אֶת (853); קָרְבָּנוֹ (7133); לַיהוָה (3068); מִזֶּבַח (2077); שְׁלָמָֽיו (8002)."
+    },
+    {
+      "id": "orig.LEV.7.30",
+      "verseNumber": 30,
+      "text": "יָדָיו תְּבִיאֶינָה אֵת אִשֵּׁי יְהוָה אֶת־הַחֵלֶב עַל־הֶֽחָזֶה יְבִיאֶנּוּ אֵת הֶחָזֶה לְהָנִיף אֹתוֹ תְּנוּפָה לִפְנֵי יְהוָֽה ׃ Lematy: יָדָיו (3027); תְּבִיאֶינָה (935); אֵת (853); אִשֵּׁי (801); יְהוָה (3068); אֶת (853); הַחֵלֶב (2459); עַל (5921); הֶֽחָזֶה (2373); יְבִיאֶנּוּ (935); אֵת (853); הֶחָזֶה (2373); לְהָנִיף (5130); אֹתוֹ (853); תְּנוּפָה (8573); לִפְנֵי (6440); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.7.31",
+      "verseNumber": 31,
+      "text": "וְהִקְטִיר הַכֹּהֵן אֶת־הַחֵלֶב הַמִּזְבֵּחָה וְהָיָה הֶֽחָזֶה לְאַהֲרֹן וּלְבָנָֽיו ׃ Lematy: וְהִקְטִיר (6999); הַכֹּהֵן (3548); אֶת (853); הַחֵלֶב (2459); הַמִּזְבֵּחָה (4196); וְהָיָה (1961); הֶֽחָזֶה (2373); לְאַהֲרֹן (175); וּלְבָנָֽיו (1121)."
+    },
+    {
+      "id": "orig.LEV.7.32",
+      "verseNumber": 32,
+      "text": "וְאֵת שׁוֹק הַיָּמִין תִּתְּנוּ תְרוּמָה לַכֹּהֵן מִזִּבְחֵי שַׁלְמֵיכֶֽם ׃ Lematy: וְאֵת (853); שׁוֹק (7785); הַיָּמִין (3225); תִּתְּנוּ (5414); תְרוּמָה (8641); לַכֹּהֵן (3548); מִזִּבְחֵי (2077); שַׁלְמֵיכֶֽם (8002)."
+    },
+    {
+      "id": "orig.LEV.7.33",
+      "verseNumber": 33,
+      "text": "הַמַּקְרִיב אֶת־דַּם הַשְּׁלָמִים וְאֶת־הַחֵלֶב מִבְּנֵי אַהֲרֹן לוֹ תִהְיֶה שׁוֹק הַיָּמִין לְמָנָֽה ׃ Lematy: הַמַּקְרִיב (7126); אֶת (853); דַּם (1818); הַשְּׁלָמִים (8002); וְאֶת (853); הַחֵלֶב (2459); מִבְּנֵי (1121); אַהֲרֹן (175); לוֹ (l); תִהְיֶה (1961); שׁוֹק (7785); הַיָּמִין (3225); לְמָנָֽה (4490)."
+    },
+    {
+      "id": "orig.LEV.7.34",
+      "verseNumber": 34,
+      "text": "כִּי אֶת־חֲזֵה הַתְּנוּפָה וְאֵת ׀ שׁוֹק הַתְּרוּמָה לָקַחְתִּי מֵאֵת בְּנֵֽי־יִשְׂרָאֵל מִזִּבְחֵי שַׁלְמֵיהֶם וָאֶתֵּן אֹתָם לְאַהֲרֹן הַכֹּהֵן וּלְבָנָיו לְחָק־עוֹלָם מֵאֵת בְּנֵי יִשְׂרָאֵֽל ׃ Lematy: כִּי (3588); אֶת (853); חֲזֵה (2373); הַתְּנוּפָה (8573); וְאֵת (853); שׁוֹק (7785); הַתְּרוּמָה (8641); לָקַחְתִּי (3947); מֵאֵת (854); בְּנֵֽי (1121); יִשְׂרָאֵל (3478); מִזִּבְחֵי (2077); שַׁלְמֵיהֶם (8002); וָאֶתֵּן (5414); אֹתָם (853); לְאַהֲרֹן (175); הַכֹּהֵן (3548); וּלְבָנָיו (1121); לְחָק (2706); עוֹלָם (5769); מֵאֵת (854); בְּנֵי (1121); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.LEV.7.35",
+      "verseNumber": 35,
+      "text": "זֹאת מִשְׁחַת אַהֲרֹן וּמִשְׁחַת בָּנָיו מֵאִשֵּׁי יְהוָה בְּיוֹם הִקְרִיב אֹתָם לְכַהֵן לַיהוָֽה ׃ Lematy: זֹאת (2063); מִשְׁחַת (4888); אַהֲרֹן (175); וּמִשְׁחַת (4888); בָּנָיו (1121); מֵאִשֵּׁי (801); יְהוָה (3068); בְּיוֹם (3117); הִקְרִיב (7126); אֹתָם (853); לְכַהֵן (3547); לַיהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.7.36",
+      "verseNumber": 36,
+      "text": "אֲשֶׁר צִוָּה יְהוָה לָתֵת לָהֶם בְּיוֹם מָשְׁחוֹ אֹתָם מֵאֵת בְּנֵי יִשְׂרָאֵל חֻקַּת עוֹלָם לְדֹרֹתָֽם ׃ Lematy: אֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); לָתֵת (5414); לָהֶם (l); בְּיוֹם (3117); מָשְׁחוֹ (4886); אֹתָם (853); מֵאֵת (854); בְּנֵי (1121); יִשְׂרָאֵל (3478); חֻקַּת (2708); עוֹלָם (5769); לְדֹרֹתָֽם (1755)."
+    },
+    {
+      "id": "orig.LEV.7.37",
+      "verseNumber": 37,
+      "text": "זֹאת הַתּוֹרָה לָֽעֹלָה לַמִּנְחָה וְלַֽחַטָּאת וְלָאָשָׁם וְלַמִּלּוּאִים וּלְזֶבַח הַשְּׁלָמִֽים ׃ Lematy: זֹאת (2063); הַתּוֹרָה (8451); לָֽעֹלָה (5930); לַמִּנְחָה (4503); וְלַֽחַטָּאת (2403); וְלָאָשָׁם (817); וְלַמִּלּוּאִים (4394); וּלְזֶבַח (2077); הַשְּׁלָמִֽים (8002)."
+    },
+    {
+      "id": "orig.LEV.7.38",
+      "verseNumber": 38,
+      "text": "אֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה בְּהַר סִינָי בְּיוֹם צַוֺּתוֹ אֶת־בְּנֵי יִשְׂרָאֵל לְהַקְרִיב אֶת־קָרְבְּנֵיהֶם לַיהוָה בְּמִדְבַּר סִינָֽי ׃ פ Lematy: אֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); אֶת (853); מֹשֶׁה (4872); בְּהַר (2022); סִינָי (5514); בְּיוֹם (3117); צַוֺּתוֹ (6680); אֶת (853); בְּנֵי (1121); יִשְׂרָאֵל (3478); לְהַקְרִיב (7126); אֶת (853); קָרְבְּנֵיהֶם (7133); לַיהוָה (3068); בְּמִדְבַּר (4057); סִינָֽי (5514)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.LEV.7.1",
+      "title": "Warstwa Głębia",
+      "text": "Porządek rozdziału: pouczenie o ofierze za winę → dział kapłana z ofiary całopalnej i pokarmowej → pouczenie o ofierze wspólnoty, w tym ofiara dziękczynna, ślub i dobrowolny dar → zakaz tłuszczu i krwi → mostek i prawa łopatka dla kapłanów → podsumowanie pouczeń danych na górze Synaj. תּוֹרָה oddano konsekwentnie jako „pouczenie”, nie jako nazwę własną; rozdział zbiera pouczenia o poszczególnych ofiarach. קֹדֶשׁ קָדָשִׁים oddano jako „najświętsze”; ofiara za winę spożywana jest przez mężczyzn spośród kapłanów w miejscu świętym. זֶבַח שְׁלָמִים oddano jako „ofiara wspólnoty”; w jej obrębie תּוֹדָה to „ofiara dziękczynna”, נֶדֶר to „ślub”, a נְדָבָה to „dobrowolny dar”, z różnym czasem spożywania mięsa. פִּגּוּל w wersecie osiemnastym oddano jako „odrażające”; zakres terminu — karta decyzji. וְנִכְרְתָה הַנֶּפֶשׁ oddano dosłownie jako „zostanie odcięta od swego ludu”, bez dopisywania sposobu wykonania; karta decyzji. חָזֶה to „mostek”, a שׁוֹק oddano jako „łopatka”; תְּנוּפָה to „ofiara kołysana”, a תְּרוּמָה to „dar podnoszony”. מִשְׁחָה w wersetach trzydziestym piątym i trzydziestym szóstym wiąże dział kapłanów z dniem ich namaszczenia; oddano jako „dział namaszczenia” — karta decyzji. חֶסֶד nie występuje w tym rozdziale; אַשְׁרֵי również nie występuje; מַלְאָךְ również nie występuje. Karty decyzji פִּגּוּל (werset osiemnasty). A) „odrażające” (rekomenduję; zachowuje ocenę mięsa spożywanego trzeciego dnia) czy B) „nieprzyjęte” (podkreśla odrzucenie ofiary) czy C) transkrypcja „piggul” z objaśnieniem? Status: YELLOW. שׁוֹק הַיָּמִין (wersety trzydziesty drugi i następne). A) „prawa łopatka” (rekomenduję; część przednia zwierzęcia ofiarnego) czy B) „prawe udo” (częste w przekładach, anatomicznie mniej precyzyjne)? Status: YELLOW. מִשְׁחַת אַהֲרֹן (werset trzydziesty piąty). A) „dział namaszczenia Aarona” (rekomenduję; dział związany z namaszczeniem) czy B) „namaszczenie Aarona” (dosłowniej, słabiej oddaje sens działu z ofiar) czy C) „część należna z tytułu namaszczenia”? Status: YELLOW. סֹלֶת מֻרְבֶּכֶת (werset dwunasty). A) „najlepsza mąka pszenna zaparzona” (rekomenduję) czy B) „najlepsza mąka pszenna nasączona” czy C) „najlepsza mąka pszenna dobrze wymieszana”? Status: YELLOW. וְנִכְרְתָה הַנֶּפֶשׁ הַהִוא מֵעַמֶּיהָ (wersety dwudziesty, dwudziesty pierwszy, dwudziesty piąty i dwudziesty siódmy). A) „zostanie odcięta od swego ludu” (rekomenduję; dosłownie, bez dopisywania sposobu) czy B) „zostanie wyłączona ze swego ludu” czy C) „zostanie wytępiona spośród swego ludu”? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Lev.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: trzydzieści osiem; wersety Przekładu: trzydzieści osiem; wystąpienia חֶסֶד: zero; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.LEV.7.1",
+      "title": "Osobiście",
+      "text": "Rozważanie osobiste i modlitwa są odrębne od tekstu biblijnego i nie mają statusu natchnionego Pisma. Materiał refleksyjny, nie tekst Pisma Świętego. Rozdział siódmy pokazuje, że bliskość Boga łączy się z porządkiem i odpowiedzialnością: dar ma swój czas, tłuszcz i krew nie są zwyczajnym pokarmem, a dział kapłanów jest darem, nie łupem. Dziękczynienie, ślub i dobrowolny dar mają różne zasady, lecz wszystkie wymagają uważności. Pytania: Czy moje dziękczynienie jest konkretne i terminowe? Czy dotrzymuję ślubów złożonych Bogu? Czy szanuję granice, które chronią świętość? Gest na dziś: podziękuj Bogu za jedną konkretną rzecz i — jeśli możesz — podziel się posiłkiem lub dobrem z kimś jeszcze dziś. Modlitwa: PANIE, naucz mnie składać Ci dziękczynienie z czystym sercem, dotrzymywać słowa i szanować to, co święte. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

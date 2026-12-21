@@ -1,8 +1,19 @@
 {
   "schemaVersion": "1.0.0",
   "project": "Biblia Christian Culture (BCC)",
-  "latestRevision": "0.8.0",
+  "latestRevision": "0.10.0",
   "entries": [
+    {
+      "revision": "0.10.0",
+      "date": "2026-12-21",
+      "scope": "Druga Księga Mojżeszowa (Wyjścia) 1–40 (1213 wersetów) i Trzecia Księga Mojżeszowa (Kapłańska) 1–10 (252 wersetów) — 50 nowych rozdziałów, 1465 wersetów (łącznie 32 księgi, 576 / 1 189 rozdziałów, 14679 wersetów)",
+      "status": "published",
+      "reviewStatus": "pending",
+      "previousReading": "Wersja 0.9.0 (30 ksiąg, 526 / 1 189 rozdziałów, 13 214 wersetów)",
+      "newReading": "Opublikowano 50 nowych rozdziałów Starego Testamentu z hebrajskiego oryginału WLC/OSHB (przekład: Muse.ai / Geniuszek; weryfikacja, korekta 204 śródtytułów, usunięcie artefaktów HTML, kanonizacja 50 plików JSON oraz synchronizacja @w/@m/postepy/llms.txt/sitemap: Antigravity za zgodą Prezesa Christian Culture — Cezarego Rogowskiego). Wszystkie 50 rozdziałów zachowują pełne 4 warstwy oraz status recenzji pending (Konstytucja BCC pkt 25).",
+      "reason": "Publikacja i kanonizacja 50 rozdziałów (2 Mojż 1–40 i 3 Mojż 1–10) zgodnie ze standardem BCC v1.0.",
+      "approvedBy": "Prezes Christian Culture — Cezary Rogowski"
+    },
     {
       "revision": "0.8.0",
       "date": "2026-12-19",

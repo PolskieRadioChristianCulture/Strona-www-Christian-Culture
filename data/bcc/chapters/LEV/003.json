@@ -1,0 +1,289 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "LEV",
+  "slug": "kaplanska",
+  "bookName": "Trzecia Księga Mojżeszowa",
+  "shortRef": "Kpł 3",
+  "chapter": 3,
+  "chapterTitle": "Trzecia Księga Mojżeszowa — Rozdział 3",
+  "expectedVerseCount": 17,
+  "edition": "bcc-pl",
+  "revision": "0.10.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-EXO-LEV-50"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/3-mojzeszowa/3/) po weryfikacji i rozmieszczeniu śródtytułów. Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Ofiara wspólnoty z bydła",
+      "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Ofiara wspólnoty z drobnego bydła — jagnię",
+      "startVerse": 6,
+      "endVerse": 11
+    },
+    {
+      "title": "Ofiara wspólnoty — koza",
+      "startVerse": 12,
+      "endVerse": 16
+    },
+    {
+      "title": "Wieczne postanowienie o tłuszczu i krwi",
+      "startVerse": 17,
+      "endVerse": 17
+    }
+  ],
+  "verses": [
+    {
+      "id": "LEV.3.1",
+      "number": 1,
+      "text": "Jeśli jego darem ofiarnym jest ofiara wspólnoty, jeśli składa z bydła — czy samca, czy samicę — złoży je bez skazy przed PANEM.",
+      "sourceRefs": [
+        "orig.LEV.3.1"
+      ]
+    },
+    {
+      "id": "LEV.3.2",
+      "number": 2,
+      "text": "Położy rękę na głowie swego daru ofiarnego i zarżnie je u wejścia do Namiotu Spotkania, a synowie Aarona, kapłani, rozprysną krew na ołtarz dokoła.",
+      "sourceRefs": [
+        "orig.LEV.3.2"
+      ]
+    },
+    {
+      "id": "LEV.3.3",
+      "number": 3,
+      "text": "Z ofiary wspólnoty złoży jako ofiarę ogniową dla PANA: tłuszcz okrywający wnętrzności i cały tłuszcz, który jest na wnętrznościach,",
+      "sourceRefs": [
+        "orig.LEV.3.3"
+      ]
+    },
+    {
+      "id": "LEV.3.4",
+      "number": 4,
+      "text": "oraz obie nerki i tłuszcz, który jest na nich, który jest na lędźwiach, i płat wątroby; wraz z nerkami go usunie.",
+      "sourceRefs": [
+        "orig.LEV.3.4"
+      ]
+    },
+    {
+      "id": "LEV.3.5",
+      "number": 5,
+      "text": "Synowie Aarona spalą to na ołtarzu, na ofierze całopalnej, która jest na drwach, które są na ogniu; jest to ofiara ogniowa, przyjemna woń dla PANA.",
+      "sourceRefs": [
+        "orig.LEV.3.5"
+      ]
+    },
+    {
+      "id": "LEV.3.6",
+      "number": 6,
+      "text": "Jeśli jego dar ofiarny na ofiarę wspólnoty dla PANA jest z drobnego bydła, złoży samca albo samicę bez skazy.",
+      "sourceRefs": [
+        "orig.LEV.3.6"
+      ]
+    },
+    {
+      "id": "LEV.3.7",
+      "number": 7,
+      "text": "Jeśli składa jagnię jako swój dar ofiarny, złoży je przed PANEM.",
+      "sourceRefs": [
+        "orig.LEV.3.7"
+      ]
+    },
+    {
+      "id": "LEV.3.8",
+      "number": 8,
+      "text": "Położy rękę na głowie swego daru ofiarnego i zarżnie je przed Namiotem Spotkania, a synowie Aarona rozprysną jego krew na ołtarz dokoła.",
+      "sourceRefs": [
+        "orig.LEV.3.8"
+      ]
+    },
+    {
+      "id": "LEV.3.9",
+      "number": 9,
+      "text": "Z ofiary wspólnoty złoży jako ofiarę ogniową dla PANA jego tłuszcz: cały tłuszczowy ogon — przy kości ogonowej go usunie — oraz tłuszcz okrywający wnętrzności i cały tłuszcz, który jest na wnętrznościach,",
+      "sourceRefs": [
+        "orig.LEV.3.9"
+      ]
+    },
+    {
+      "id": "LEV.3.10",
+      "number": 10,
+      "text": "oraz obie nerki i tłuszcz, który jest na nich, który jest na lędźwiach, i płat wątroby; wraz z nerkami go usunie.",
+      "sourceRefs": [
+        "orig.LEV.3.10"
+      ]
+    },
+    {
+      "id": "LEV.3.11",
+      "number": 11,
+      "text": "Kapłan spali to na ołtarzu; jest to pokarm ofiary ogniowej dla PANA.",
+      "sourceRefs": [
+        "orig.LEV.3.11"
+      ]
+    },
+    {
+      "id": "LEV.3.12",
+      "number": 12,
+      "text": "Jeśli jego darem ofiarnym jest koza, złoży ją przed PANEM.",
+      "sourceRefs": [
+        "orig.LEV.3.12"
+      ]
+    },
+    {
+      "id": "LEV.3.13",
+      "number": 13,
+      "text": "Położy rękę na jej głowie i zarżnie ją przed Namiotem Spotkania, a synowie Aarona rozprysną jej krew na ołtarz dokoła.",
+      "sourceRefs": [
+        "orig.LEV.3.13"
+      ]
+    },
+    {
+      "id": "LEV.3.14",
+      "number": 14,
+      "text": "Z niej złoży jako swój dar ofiarny, ofiarę ogniową dla PANA: tłuszcz okrywający wnętrzności i cały tłuszcz, który jest na wnętrznościach,",
+      "sourceRefs": [
+        "orig.LEV.3.14"
+      ]
+    },
+    {
+      "id": "LEV.3.15",
+      "number": 15,
+      "text": "oraz obie nerki i tłuszcz, który jest na nich, który jest na lędźwiach, i płat wątroby; wraz z nerkami go usunie.",
+      "sourceRefs": [
+        "orig.LEV.3.15"
+      ]
+    },
+    {
+      "id": "LEV.3.16",
+      "number": 16,
+      "text": "Kapłan spali je na ołtarzu; jest to pokarm ofiary ogniowej, przyjemna woń. Cały tłuszcz należy do PANA.",
+      "sourceRefs": [
+        "orig.LEV.3.16"
+      ]
+    },
+    {
+      "id": "LEV.3.17",
+      "number": 17,
+      "text": "Wieczne postanowienie dla waszych pokoleń we wszystkich waszych siedzibach: żadnego tłuszczu ani żadnej krwi nie będziecie spożywać.",
+      "sourceRefs": [
+        "orig.LEV.3.17"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.LEV.3.1",
+      "verseNumber": 1,
+      "text": "וְאִם־זֶבַח שְׁלָמִים קָרְבָּנוֹ אִם מִן־הַבָּקָר הוּא מַקְרִיב אִם־זָכָר אִם־נְקֵבָה תָּמִים יַקְרִיבֶנּוּ לִפְנֵי יְהוָֽה ׃ Lematy: וְאִם (518); זֶבַח (2077); שְׁלָמִים (8002); קָרְבָּנוֹ (7133); אִם (518); מִן (4480); הַבָּקָר (1241); הוּא (1931); מַקְרִיב (7126); אִם (518); זָכָר (2145); אִם (518); נְקֵבָה (5347); תָּמִים (8549); יַקְרִיבֶנּוּ (7126); לִפְנֵי (6440); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.3.2",
+      "verseNumber": 2,
+      "text": "וְסָמַךְ יָדוֹ עַל־רֹאשׁ קָרְבָּנוֹ וּשְׁחָטוֹ פֶּתַח אֹהֶל מוֹעֵד וְזָרְקוּ בְּנֵי אַהֲרֹן הַכֹּהֲנִים אֶת־הַדָּם עַל־הַמִּזְבֵּחַ סָבִֽיב ׃ Lematy: וְסָמַךְ (5564); יָדוֹ (3027); עַל (5921); רֹאשׁ (7218); קָרְבָּנוֹ (7133); וּשְׁחָטוֹ (7819); פֶּתַח (6607); אֹהֶל (168); מוֹעֵד (4150); וְזָרְקוּ (2236); בְּנֵי (1121); אַהֲרֹן (175); הַכֹּהֲנִים (3548); אֶת (853); הַדָּם (1818); עַל (5921); הַמִּזְבֵּחַ (4196); סָבִֽיב (5439)."
+    },
+    {
+      "id": "orig.LEV.3.3",
+      "verseNumber": 3,
+      "text": "וְהִקְרִיב מִזֶּבַח הַשְּׁלָמִים אִשֶּׁה לַיהוָה אֶת־הַחֵלֶב הַֽמְכַסֶּה אֶת־הַקֶּרֶב וְאֵת כָּל־הַחֵלֶב אֲשֶׁר עַל־הַקֶּֽרֶב ׃ Lematy: וְהִקְרִיב (7126); מִזֶּבַח (2077); הַשְּׁלָמִים (8002); אִשֶּׁה (801); לַיהוָה (3068); אֶת (853); הַחֵלֶב (2459); הַֽמְכַסֶּה (3680); אֶת (853); הַקֶּרֶב (7130); וְאֵת (853); כָּל (3605); הַחֵלֶב (2459); אֲשֶׁר (834); עַל (5921); הַקֶּֽרֶב (7130)."
+    },
+    {
+      "id": "orig.LEV.3.4",
+      "verseNumber": 4,
+      "text": "וְאֵת שְׁתֵּי הַכְּלָיֹת וְאֶת־הַחֵלֶב אֲשֶׁר עֲלֵהֶן אֲשֶׁר עַל־הַכְּסָלִים וְאֶת־הַיֹּתֶרֶת עַל־הַכָּבֵד עַל־הַכְּלָיוֹת יְסִירֶֽנָּה ׃ Lematy: וְאֵת (853); שְׁתֵּי (8147); הַכְּלָיֹת (3629); וְאֶת (853); הַחֵלֶב (2459); אֲשֶׁר (834); עֲלֵהֶן (5921); אֲשֶׁר (834); עַל (5921); הַכְּסָלִים (3689); וְאֶת (853); הַיֹּתֶרֶת (3508); עַל (5921); הַכָּבֵד (3516); עַל (5921); הַכְּלָיוֹת (3629); יְסִירֶֽנָּה (5493)."
+    },
+    {
+      "id": "orig.LEV.3.5",
+      "verseNumber": 5,
+      "text": "וְהִקְטִירוּ אֹתוֹ בְנֵֽי־אַהֲרֹן הַמִּזְבֵּחָה עַל־הָעֹלָה אֲשֶׁר עַל־הָעֵצִים אֲשֶׁר עַל־הָאֵשׁ אִשֵּׁה רֵיחַ נִיחֹחַ לַֽיהוָֽה ׃ פ Lematy: וְהִקְטִירוּ (6999); אֹתוֹ (853); בְנֵֽי (1121); אַהֲרֹן (175); הַמִּזְבֵּחָה (4196); עַל (5921); הָעֹלָה (5930); אֲשֶׁר (834); עַל (5921); הָעֵצִים (6086); אֲשֶׁר (834); עַל (5921); הָאֵשׁ (784); אִשֵּׁה (801); רֵיחַ (7381); נִיחֹחַ (5207); לַֽיהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.3.6",
+      "verseNumber": 6,
+      "text": "וְאִם־מִן־הַצֹּאן קָרְבָּנוֹ לְזֶבַח שְׁלָמִים לַיהוָה זָכָר אוֹ נְקֵבָה תָּמִים יַקְרִיבֶֽנּוּ ׃ Lematy: וְאִם (518); מִן (4480); הַצֹּאן (6629); קָרְבָּנוֹ (7133); לְזֶבַח (2077); שְׁלָמִים (8002); לַיהוָה (3068); זָכָר (2145); אוֹ (176); נְקֵבָה (5347); תָּמִים (8549); יַקְרִיבֶֽנּוּ (7126)."
+    },
+    {
+      "id": "orig.LEV.3.7",
+      "verseNumber": 7,
+      "text": "אִם־כֶּשֶׂב הֽוּא־מַקְרִיב אֶת־קָרְבָּנוֹ וְהִקְרִיב אֹתוֹ לִפְנֵי יְהוָֽה ׃ Lematy: אִם (518); כֶּשֶׂב (3775); הֽוּא (1931); מַקְרִיב (7126); אֶת (853); קָרְבָּנוֹ (7133); וְהִקְרִיב (7126); אֹתוֹ (853); לִפְנֵי (6440); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.3.8",
+      "verseNumber": 8,
+      "text": "וְסָמַךְ אֶת־יָדוֹ עַל־רֹאשׁ קָרְבָּנוֹ וְשָׁחַט אֹתוֹ לִפְנֵי אֹהֶל מוֹעֵד וְזָרְקוּ בְּנֵי אַהֲרֹן אֶת־דָּמוֹ עַל־הַמִּזְבֵּחַ סָבִֽיב ׃ Lematy: וְסָמַךְ (5564); אֶת (853); יָדוֹ (3027); עַל (5921); רֹאשׁ (7218); קָרְבָּנוֹ (7133); וְשָׁחַט (7819); אֹתוֹ (853); לִפְנֵי (6440); אֹהֶל (168); מוֹעֵד (4150); וְזָרְקוּ (2236); בְּנֵי (1121); אַהֲרֹן (175); אֶת (853); דָּמוֹ (1818); עַל (5921); הַמִּזְבֵּחַ (4196); סָבִֽיב (5439)."
+    },
+    {
+      "id": "orig.LEV.3.9",
+      "verseNumber": 9,
+      "text": "וְהִקְרִיב מִזֶּבַח הַשְּׁלָמִים אִשֶּׁה לַיהוָה חֶלְבּוֹ הָאַלְיָה תְמִימָה לְעֻמַּת הֶעָצֶה יְסִירֶנָּה וְאֶת־הַחֵלֶב הַֽמְכַסֶּה אֶת־הַקֶּרֶב וְאֵת כָּל־הַחֵלֶב אֲשֶׁר עַל־הַקֶּֽרֶב ׃ Lematy: וְהִקְרִיב (7126); מִזֶּבַח (2077); הַשְּׁלָמִים (8002); אִשֶּׁה (801); לַיהוָה (3068); חֶלְבּוֹ (2459); הָאַלְיָה (451); תְמִימָה (8549); לְעֻמַּת (5980); הֶעָצֶה (6096); יְסִירֶנָּה (5493); וְאֶת (853); הַחֵלֶב (2459); הַֽמְכַסֶּה (3680); אֶת (853); הַקֶּרֶב (7130); וְאֵת (853); כָּל (3605); הַחֵלֶב (2459); אֲשֶׁר (834); עַל (5921); הַקֶּֽרֶב (7130)."
+    },
+    {
+      "id": "orig.LEV.3.10",
+      "verseNumber": 10,
+      "text": "וְאֵת שְׁתֵּי הַכְּלָיֹת וְאֶת־הַחֵלֶב אֲשֶׁר עֲלֵהֶן אֲשֶׁר עַל־הַכְּסָלִים וְאֶת־הַיֹּתֶרֶת עַל־הַכָּבֵד עַל־הַכְּלָיֹת יְסִירֶֽנָּה ׃ Lematy: וְאֵת (853); שְׁתֵּי (8147); הַכְּלָיֹת (3629); וְאֶת (853); הַחֵלֶב (2459); אֲשֶׁר (834); עֲלֵהֶן (5921); אֲשֶׁר (834); עַל (5921); הַכְּסָלִים (3689); וְאֶת (853); הַיֹּתֶרֶת (3508); עַל (5921); הַכָּבֵד (3516); עַל (5921); הַכְּלָיֹת (3629); יְסִירֶֽנָּה (5493)."
+    },
+    {
+      "id": "orig.LEV.3.11",
+      "verseNumber": 11,
+      "text": "וְהִקְטִירוֹ הַכֹּהֵן הַמִּזְבֵּחָה לֶחֶם אִשֶּׁה לַיהוָֽה ׃ פ Lematy: וְהִקְטִירוֹ (6999); הַכֹּהֵן (3548); הַמִּזְבֵּחָה (4196); לֶחֶם (3899); אִשֶּׁה (801); לַיהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.3.12",
+      "verseNumber": 12,
+      "text": "וְאִם עֵז קָרְבָּנוֹ וְהִקְרִיבוֹ לִפְנֵי יְהוָֽה ׃ Lematy: וְאִם (518); עֵז (5795); קָרְבָּנוֹ (7133); וְהִקְרִיבוֹ (7126); לִפְנֵי (6440); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.3.13",
+      "verseNumber": 13,
+      "text": "וְסָמַךְ אֶת־יָדוֹ עַל־רֹאשׁוֹ וְשָׁחַט אֹתוֹ לִפְנֵי אֹהֶל מוֹעֵד וְזָרְקוּ בְּנֵי אַהֲרֹן אֶת־דָּמוֹ עַל־הַמִּזְבֵּחַ סָבִֽיב ׃ Lematy: וְסָמַךְ (5564); אֶת (853); יָדוֹ (3027); עַל (5921); רֹאשׁוֹ (7218); וְשָׁחַט (7819); אֹתוֹ (853); לִפְנֵי (6440); אֹהֶל (168); מוֹעֵד (4150); וְזָרְקוּ (2236); בְּנֵי (1121); אַהֲרֹן (175); אֶת (853); דָּמוֹ (1818); עַל (5921); הַמִּזְבֵּחַ (4196); סָבִֽיב (5439)."
+    },
+    {
+      "id": "orig.LEV.3.14",
+      "verseNumber": 14,
+      "text": "וְהִקְרִיב מִמֶּנּוּ קָרְבָּנוֹ אִשֶּׁה לַֽיהוָה אֶת־הַחֵלֶב הַֽמְכַסֶּה אֶת־הַקֶּרֶב וְאֵת כָּל־הַחֵלֶב אֲשֶׁר עַל־הַקֶּֽרֶב ׃ Lematy: וְהִקְרִיב (7126); מִמֶּנּוּ (4480); קָרְבָּנוֹ (7133); אִשֶּׁה (801); לַֽיהוָה (3068); אֶת (853); הַחֵלֶב (2459); הַֽמְכַסֶּה (3680); אֶת (853); הַקֶּרֶב (7130); וְאֵת (853); כָּל (3605); הַחֵלֶב (2459); אֲשֶׁר (834); עַל (5921); הַקֶּֽרֶב (7130)."
+    },
+    {
+      "id": "orig.LEV.3.15",
+      "verseNumber": 15,
+      "text": "וְאֵת שְׁתֵּי הַכְּלָיֹת וְאֶת־הַחֵלֶב אֲשֶׁר עֲלֵהֶן אֲשֶׁר עַל־הַכְּסָלִים וְאֶת־הַיֹּתֶרֶת עַל־הַכָּבֵד עַל־הַכְּלָיֹת יְסִירֶֽנָּה ׃ Lematy: וְאֵת (853); שְׁתֵּי (8147); הַכְּלָיֹת (3629); וְאֶת (853); הַחֵלֶב (2459); אֲשֶׁר (834); עֲלֵהֶן (5921); אֲשֶׁר (834); עַל (5921); הַכְּסָלִים (3689); וְאֶת (853); הַיֹּתֶרֶת (3508); עַל (5921); הַכָּבֵד (3516); עַל (5921); הַכְּלָיֹת (3629); יְסִירֶֽנָּה (5493)."
+    },
+    {
+      "id": "orig.LEV.3.16",
+      "verseNumber": 16,
+      "text": "וְהִקְטִירָם הַכֹּהֵן הַמִּזְבֵּחָה לֶחֶם אִשֶּׁה לְרֵיחַ נִיחֹחַ כָּל־חֵלֶב לַיהוָֽה ׃ Lematy: וְהִקְטִירָם (6999); הַכֹּהֵן (3548); הַמִּזְבֵּחָה (4196); לֶחֶם (3899); אִשֶּׁה (801); לְרֵיחַ (7381); נִיחֹחַ (5207); כָּל (3605); חֵלֶב (2459); לַיהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.3.17",
+      "verseNumber": 17,
+      "text": "חֻקַּת עוֹלָם לְדֹרֹתֵיכֶם בְּכֹל מֽוֹשְׁבֹתֵיכֶם כָּל־חֵלֶב וְכָל־דָּם לֹא תֹאכֵֽלוּ ׃ פ Lematy: חֻקַּת (2708); עוֹלָם (5769); לְדֹרֹתֵיכֶם (1755); בְּכֹל (3605); מֽוֹשְׁבֹתֵיכֶם (4186); כָּל (3605); חֵלֶב (2459); וְכָל (3605); דָּם (1818); לֹא (3808); תֹאכֵֽלוּ (398)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.LEV.3.1",
+      "title": "Warstwa Głębia",
+      "text": "Porządek rozdziału: ofiara wspólnoty z bydła → z drobnego bydła: jagnię → koza → wieczne postanowienie o tłuszczu i krwi. Trzy równoległe przepisy mają tę samą budowę: złożenie zwierzęcia bez skazy, położenie ręki na jego głowie, zarżnięcie, rozpryśnięcie krwi dokoła ołtarza i spalenie tłuszczu jako ofiary ogniowej. זֶבַח שְׁלָמִים oddano według wspólnego słownika jako „ofiara wspólnoty”; hebrajskie שְׁלָמִים wiąże się z pokojem i pełnią, stąd karta decyzji. Samiec i samica: przy zwierzętach זָכָר i נְקֵבָה oddano dosłownie „samiec/samica”; ofiara wspólnoty dopuszcza oboje, inaczej niż ofiara całopalna. חֵלֶב — „tłuszcz”: okrywający wnętrzności, na wnętrznościach, na nerkach i lędźwiach; w wersecie szesnastym „cały tłuszcz należy do PANA”, a werset siedemnasty zakazuje spożywania tłuszczu i krwi we wszystkich siedzibach. אִשֶּׁה i רֵיחַ נִיחֹחַ — „ofiara ogniowa” i „przyjemna woń”; w wersetach jedenastym i szesnastym pojawia się לֶחֶם אִשֶּׁה, „pokarm ofiary ogniowej” — karta decyzji. חֶסֶד nie występuje w tym rozdziale; אַשְׁרֵי również nie występuje; מַלְאָךְ również nie występuje. Karty decyzji זֶבַח שְׁלָמִים (wersety pierwszy, szósty i dalsze). A) „ofiara wspólnoty” (rekomenduję; według wspólnego słownika, podkreśla wspólny posiłek) czy B) „ofiara pokoju” czy C) „ofiara pojednania”? Status: YELLOW. וְסָמַךְ יָדוֹ (wersety drugi, ósmy i trzynasty). A) „położy rękę na głowie” (rekomenduję) czy B) dosłowniej „oprze rękę na głowie”, z odcieniem nacisku? Status: YELLOW. הִקְטִיר (wersety piąty, jedenasty i szesnasty). A) „spali na ołtarzu” (rekomenduję) czy B) „puści z dymem na ołtarzu”, bliżej rdzenia o dymie kadzidła? Status: YELLOW. לֶחֶם אִשֶּׁה (wersety jedenasty i szesnasty). A) „pokarm ofiary ogniowej” (rekomenduję) czy B) dosłownie „chleb ofiary ogniowej”? Status: YELLOW. הָאַלְיָה i הֶעָצֶה (werset dziewiąty). A) „cały tłuszczowy ogon — przy kości ogonowej go usunie” (rekomenduję) czy B) „cały ogon tłuszczowy — usunie go przy kręgosłupie”? Status: YELLOW. חֻקַּת עוֹלָם (werset siedemnasty). A) „wieczne postanowienie” (rekomenduję) czy B) „wieczny przepis” czy C) „ustawa na wieki”? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Lev.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 17; wersety Przekładu: 17; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.LEV.3.1",
+      "title": "Osobiście",
+      "text": "Rozważanie osobiste i modlitwa są odrębne od tekstu biblijnego i nie mają statusu natchnionego Pisma. Materiał refleksyjny, nie tekst Pisma Świętego. Rozdział trzeci pokazuje wspólnotę przy ołtarzu: człowiek przynosi zwierzę bez skazy, kładzie rękę na jego głowie, a to, co najcenniejsze — tłuszcz — należy do PANA. Radość wspólnoty nie usuwa czci; krew i tłuszcz nie są ludzką własnością. Pytania: Czy przynoszę Bogu to, co najlepsze, czy tylko to, co mi zbywa? Czy moja wspólnota z ludźmi rodzi się przy wspólnym stole z Bogiem? Czy szanuję życie, które nie należy do mnie? Gest na dziś: podziel się posiłkiem albo dobrem z jedną osobą, dziękując Bogu jako Dawcy. Modlitwa: PANIE, cały tłuszcz należy do Ciebie; naucz mnie przynosić Ci to, co najlepsze, i żyć we wspólnocie, którą Ty tworzysz. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

@@ -1,0 +1,276 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "LEV",
+  "slug": "kaplanska",
+  "bookName": "Trzecia Księga Mojżeszowa",
+  "shortRef": "Kpł 2",
+  "chapter": 2,
+  "chapterTitle": "Trzecia Księga Mojżeszowa — Rozdział 2",
+  "expectedVerseCount": 16,
+  "edition": "bcc-pl",
+  "revision": "0.10.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-EXO-LEV-50"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/3-mojzeszowa/2/) po weryfikacji i rozmieszczeniu śródtytułów. Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Ofiara pokarmowa z mąki, oliwy i kadzidła",
+      "startVerse": 1,
+      "endVerse": 3
+    },
+    {
+      "title": "Ofiary pokarmowe przygotowane w ogniu",
+      "startVerse": 4,
+      "endVerse": 10
+    },
+    {
+      "title": "Zakwas, miód i sól przymierza",
+      "startVerse": 11,
+      "endVerse": 13
+    },
+    {
+      "title": "Ofiara pokarmowa z pierwocin",
+      "startVerse": 14,
+      "endVerse": 16
+    }
+  ],
+  "verses": [
+    {
+      "id": "LEV.2.1",
+      "number": 1,
+      "text": "„A gdy jakaś osoba będzie przynosiła dar ofiarny — ofiarę pokarmową — dla PANA, jej dar ofiarny będzie z najlepszej mąki pszennej; wyleje na nią oliwę i położy na niej kadzidło.",
+      "sourceRefs": [
+        "orig.LEV.2.1"
+      ]
+    },
+    {
+      "id": "LEV.2.2",
+      "number": 2,
+      "text": "I przyniesie ją do synów Aarona, kapłanów; kapłan weźmie stamtąd pełną garść jej najlepszej mąki pszennej i jej oliwy wraz z całym jej kadzidłem i spali jej część pamiątkową na ołtarzu jako ofiarę ogniową, przyjemną woń dla PANA.",
+      "sourceRefs": [
+        "orig.LEV.2.2"
+      ]
+    },
+    {
+      "id": "LEV.2.3",
+      "number": 3,
+      "text": "A reszta ofiary pokarmowej będzie dla Aarona i jego synów; jest najświętsza spośród ofiar ogniowych PANA.",
+      "sourceRefs": [
+        "orig.LEV.2.3"
+      ]
+    },
+    {
+      "id": "LEV.2.4",
+      "number": 4,
+      "text": "A gdy będziesz przynosił dar ofiarny — ofiarę pokarmową — wypieczoną w piecu, będzie z najlepszej mąki pszennej: przaśne placki zmieszane z oliwą i przaśne wafle posmarowane oliwą.",
+      "sourceRefs": [
+        "orig.LEV.2.4"
+      ]
+    },
+    {
+      "id": "LEV.2.5",
+      "number": 5,
+      "text": "Jeżeli twój dar ofiarny jest ofiarą pokarmową z patelni, będzie z najlepszej mąki pszennej zmieszanej z oliwą, przaśna.",
+      "sourceRefs": [
+        "orig.LEV.2.5"
+      ]
+    },
+    {
+      "id": "LEV.2.6",
+      "number": 6,
+      "text": "Połamiesz ją na kawałki i wylejesz na nią oliwę; jest to ofiara pokarmowa.",
+      "sourceRefs": [
+        "orig.LEV.2.6"
+      ]
+    },
+    {
+      "id": "LEV.2.7",
+      "number": 7,
+      "text": "Jeżeli twój dar ofiarny jest ofiarą pokarmową z rondla, będzie przygotowana z najlepszej mąki pszennej z oliwą.",
+      "sourceRefs": [
+        "orig.LEV.2.7"
+      ]
+    },
+    {
+      "id": "LEV.2.8",
+      "number": 8,
+      "text": "I przyniesiesz ofiarę pokarmową, która zostanie przygotowana z tych rzeczy, dla PANA; zostanie przyniesiona do kapłana, a on zbliży ją do ołtarza.",
+      "sourceRefs": [
+        "orig.LEV.2.8"
+      ]
+    },
+    {
+      "id": "LEV.2.9",
+      "number": 9,
+      "text": "Kapłan odejmie z ofiary pokarmowej jej część pamiątkową i spali na ołtarzu jako ofiarę ogniową, przyjemną woń dla PANA.",
+      "sourceRefs": [
+        "orig.LEV.2.9"
+      ]
+    },
+    {
+      "id": "LEV.2.10",
+      "number": 10,
+      "text": "A reszta ofiary pokarmowej będzie dla Aarona i jego synów; jest najświętsza spośród ofiar ogniowych PANA.",
+      "sourceRefs": [
+        "orig.LEV.2.10"
+      ]
+    },
+    {
+      "id": "LEV.2.11",
+      "number": 11,
+      "text": "Żadna ofiara pokarmowa, którą przyniesiecie dla PANA, nie będzie przygotowana na zakwasie, bo żadnego zakwasu ani żadnego miodu nie spalicie z niej jako ofiary ogniowej dla PANA.",
+      "sourceRefs": [
+        "orig.LEV.2.11"
+      ]
+    },
+    {
+      "id": "LEV.2.12",
+      "number": 12,
+      "text": "Jako dar ofiarny pierwocin przyniesiecie je dla PANA, lecz na ołtarz nie wstąpią jako przyjemna woń.",
+      "sourceRefs": [
+        "orig.LEV.2.12"
+      ]
+    },
+    {
+      "id": "LEV.2.13",
+      "number": 13,
+      "text": "Każdy dar ofiarny — twoją ofiarę pokarmową — posolisz solą i nie pozwolisz, aby zabrakło soli przymierza twego Boga na twojej ofierze pokarmowej; z każdym twoim darem ofiarnym przyniesiesz sól.",
+      "sourceRefs": [
+        "orig.LEV.2.13"
+      ]
+    },
+    {
+      "id": "LEV.2.14",
+      "number": 14,
+      "text": "Jeżeli będziesz przynosił dla PANA ofiarę pokarmową z pierwocin, przyniesiesz jako twoją ofiarę pokarmową z pierwocin świeże kłosy prażone w ogniu, roztarte ziarno ze świeżego zboża.",
+      "sourceRefs": [
+        "orig.LEV.2.14"
+      ]
+    },
+    {
+      "id": "LEV.2.15",
+      "number": 15,
+      "text": "I wlejesz na nią oliwę i położysz na niej kadzidło; jest to ofiara pokarmowa.",
+      "sourceRefs": [
+        "orig.LEV.2.15"
+      ]
+    },
+    {
+      "id": "LEV.2.16",
+      "number": 16,
+      "text": "Kapłan spali jej część pamiątkową z jej roztartego ziarna i jej oliwy wraz z całym jej kadzidłem jako ofiarę ogniową dla PANA”.",
+      "sourceRefs": [
+        "orig.LEV.2.16"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.LEV.2.1",
+      "verseNumber": 1,
+      "text": "וְנֶפֶשׁ כִּֽי־תַקְרִיב קָרְבַּן מִנְחָה לַֽיהוָה סֹלֶת יִהְיֶה קָרְבָּנוֹ וְיָצַק עָלֶיהָ שֶׁמֶן וְנָתַן עָלֶיהָ לְבֹנָֽה ׃ Lematy: וְנֶפֶשׁ (5315); כִּֽי (3588); תַקְרִיב (7126); קָרְבַּן (7133); מִנְחָה (4503); לַֽיהוָה (3068); סֹלֶת (5560); יִהְיֶה (1961); קָרְבָּנוֹ (7133); וְיָצַק (3332); עָלֶיהָ (5921); שֶׁמֶן (8081); וְנָתַן (5414); עָלֶיהָ (5921); לְבֹנָֽה (3828)."
+    },
+    {
+      "id": "orig.LEV.2.2",
+      "verseNumber": 2,
+      "text": "וֶֽהֱבִיאָהּ אֶל־בְּנֵי אַהֲרֹן הַכֹּהֲנִים וְקָמַץ מִשָּׁם מְלֹא קֻמְצוֹ מִסָּלְתָּהּ וּמִשַּׁמְנָהּ עַל כָּל־לְבֹנָתָהּ וְהִקְטִיר הַכֹּהֵן אֶת־אַזְכָּרָתָהּ הַמִּזְבֵּחָה אִשֵּׁה רֵיחַ נִיחֹחַ לַיהוָֽה ׃ Lematy: וֶֽהֱבִיאָהּ (935); אֶל (413); בְּנֵי (1121); אַהֲרֹן (175); הַכֹּהֲנִים (3548); וְקָמַץ (7061); מִשָּׁם (8033); מְלֹא (4393); קֻמְצוֹ (7062); מִסָּלְתָּהּ (5560); וּמִשַּׁמְנָהּ (8081); עַל (5921); כָּל (3605); לְבֹנָתָהּ (3828); וְהִקְטִיר (6999); הַכֹּהֵן (3548); אֶת (853); אַזְכָּרָתָהּ (234); הַמִּזְבֵּחָה (4196); אִשֵּׁה (801); רֵיחַ (7381); נִיחֹחַ (5207); לַיהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.2.3",
+      "verseNumber": 3,
+      "text": "וְהַנּוֹתֶרֶת מִן־הַמִּנְחָה לְאַהֲרֹן וּלְבָנָיו קֹדֶשׁ קָֽדָשִׁים מֵאִשֵּׁי יְהוָֽה ׃ ס Lematy: וְהַנּוֹתֶרֶת (3498); מִן (4480); הַמִּנְחָה (4503); לְאַהֲרֹן (175); וּלְבָנָיו (1121); קֹדֶשׁ (6944); קָֽדָשִׁים (6944); מֵאִשֵּׁי (801); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.2.4",
+      "verseNumber": 4,
+      "text": "וְכִי תַקְרִב קָרְבַּן מִנְחָה מַאֲפֵה תַנּוּר סֹלֶת חַלּוֹת מַצֹּת בְּלוּלֹת בַּשֶּׁמֶן וּרְקִיקֵי מַצּוֹת מְשֻׁחִים בַּשָּֽׁמֶן ׃ ס Lematy: וְכִי (3588); תַקְרִב (7126); קָרְבַּן (7133); מִנְחָה (4503); מַאֲפֵה (3989); תַנּוּר (8574); סֹלֶת (5560); חַלּוֹת (2471); מַצֹּת (4682); בְּלוּלֹת (1101); בַּשֶּׁמֶן (8081); וּרְקִיקֵי (7550); מַצּוֹת (4682); מְשֻׁחִים (4886); בַּשָּֽׁמֶן (8081)."
+    },
+    {
+      "id": "orig.LEV.2.5",
+      "verseNumber": 5,
+      "text": "וְאִם־מִנְחָה עַל־הַֽמַּחֲבַת קָרְבָּנֶךָ סֹלֶת בְּלוּלָה בַשֶּׁמֶן מַצָּה תִהְיֶֽה ׃ Lematy: וְאִם (518); מִנְחָה (4503); עַל (5921); הַֽמַּחֲבַת (4227); קָרְבָּנֶךָ (7133); סֹלֶת (5560); בְּלוּלָה (1101); בַשֶּׁמֶן (8081); מַצָּה (4682); תִהְיֶֽה (1961)."
+    },
+    {
+      "id": "orig.LEV.2.6",
+      "verseNumber": 6,
+      "text": "פָּתוֹת אֹתָהּ פִּתִּים וְיָצַקְתָּ עָלֶיהָ שָׁמֶן מִנְחָה הִֽוא ׃ ס Lematy: פָּתוֹת (6626); אֹתָהּ (853); פִּתִּים (6595); וְיָצַקְתָּ (3332); עָלֶיהָ (5921); שָׁמֶן (8081); מִנְחָה (4503); הִֽוא (1931)."
+    },
+    {
+      "id": "orig.LEV.2.7",
+      "verseNumber": 7,
+      "text": "וְאִם־מִנְחַת מַרְחֶשֶׁת קָרְבָּנֶךָ סֹלֶת בַּשֶּׁמֶן תֵּעָשֶֽׂה ׃ Lematy: וְאִם (518); מִנְחַת (4503); מַרְחֶשֶׁת (4802); קָרְבָּנֶךָ (7133); סֹלֶת (5560); בַּשֶּׁמֶן (8081); תֵּעָשֶֽׂה (6213)."
+    },
+    {
+      "id": "orig.LEV.2.8",
+      "verseNumber": 8,
+      "text": "וְהֵבֵאתָ אֶת־הַמִּנְחָה אֲשֶׁר יֵעָשֶׂה מֵאֵלֶּה לַיהוָה וְהִקְרִיבָהּ אֶל־הַכֹּהֵן וְהִגִּישָׁהּ אֶל־הַמִּזְבֵּֽחַ ׃ Lematy: וְהֵבֵאתָ (935); אֶת (853); הַמִּנְחָה (4503); אֲשֶׁר (834); יֵעָשֶׂה (6213); מֵאֵלֶּה (428); לַיהוָה (3068); וְהִקְרִיבָהּ (7126); אֶל (413); הַכֹּהֵן (3548); וְהִגִּישָׁהּ (5066); אֶל (413); הַמִּזְבֵּֽחַ (4196)."
+    },
+    {
+      "id": "orig.LEV.2.9",
+      "verseNumber": 9,
+      "text": "וְהֵרִים הַכֹּהֵן מִן־הַמִּנְחָה אֶת־אַזְכָּרָתָהּ וְהִקְטִיר הַמִּזְבֵּחָה אִשֵּׁה רֵיחַ נִיחֹחַ לַיהוָֽה ׃ Lematy: וְהֵרִים (7311); הַכֹּהֵן (3548); מִן (4480); הַמִּנְחָה (4503); אֶת (853); אַזְכָּרָתָהּ (234); וְהִקְטִיר (6999); הַמִּזְבֵּחָה (4196); אִשֵּׁה (801); רֵיחַ (7381); נִיחֹחַ (5207); לַיהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.2.10",
+      "verseNumber": 10,
+      "text": "וְהַנּוֹתֶרֶת מִן־הַמִּנְחָה לְאַהֲרֹן וּלְבָנָיו קֹדֶשׁ קָֽדָשִׁים מֵאִשֵּׁי יְהוָֽה ׃ Lematy: וְהַנּוֹתֶרֶת (3498); מִן (4480); הַמִּנְחָה (4503); לְאַהֲרֹן (175); וּלְבָנָיו (1121); קֹדֶשׁ (6944); קָֽדָשִׁים (6944); מֵאִשֵּׁי (801); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.2.11",
+      "verseNumber": 11,
+      "text": "כָּל־הַמִּנְחָה אֲשֶׁר תַּקְרִיבוּ לַיהוָה לֹא תֵעָשֶׂה חָמֵץ כִּי כָל־שְׂאֹר וְכָל־דְּבַשׁ לֹֽא־תַקְטִירוּ מִמֶּנּוּ אִשֶּׁה לַֽיהוָֽה ׃ Lematy: כָּל (3605); הַמִּנְחָה (4503); אֲשֶׁר (834); תַּקְרִיבוּ (7126); לַיהוָה (3068); לֹא (3808); תֵעָשֶׂה (6213); חָמֵץ (2557); כִּי (3588); כָל (3605); שְׂאֹר (7603); וְכָל (3605); דְּבַשׁ (1706); לֹֽא (3808); תַקְטִירוּ (6999); מִמֶּנּוּ (4480); אִשֶּׁה (801); לַֽיהוָֽה (3068)."
+    },
+    {
+      "id": "orig.LEV.2.12",
+      "verseNumber": 12,
+      "text": "קָרְבַּן רֵאשִׁית תַּקְרִיבוּ אֹתָם לַיהוָה וְאֶל־הַמִּזְבֵּחַ לֹא־יַעֲלוּ לְרֵיחַ נִיחֹֽחַ ׃ Lematy: קָרְבַּן (7133); רֵאשִׁית (7225); תַּקְרִיבוּ (7126); אֹתָם (853); לַיהוָה (3068); וְאֶל (413); הַמִּזְבֵּחַ (4196); לֹא (3808); יַעֲלוּ (5927); לְרֵיחַ (7381); נִיחֹֽחַ (5207)."
+    },
+    {
+      "id": "orig.LEV.2.13",
+      "verseNumber": 13,
+      "text": "וְכָל־קָרְבַּן מִנְחָתְךָ בַּמֶּלַח תִּמְלָח וְלֹא תַשְׁבִּית מֶלַח בְּרִית אֱלֹהֶיךָ מֵעַל מִנְחָתֶךָ עַל כָּל־קָרְבָּנְךָ תַּקְרִיב מֶֽלַח ׃ ס Lematy: וְכָל (3605); קָרְבַּן (7133); מִנְחָתְךָ (4503); בַּמֶּלַח (4417); תִּמְלָח (4414); וְלֹא (3808); תַשְׁבִּית (7673); מֶלַח (4417); בְּרִית (1285); אֱלֹהֶיךָ (430); מֵעַל (5921); מִנְחָתֶךָ (4503); עַל (5921); כָּל (3605); קָרְבָּנְךָ (7133); תַּקְרִיב (7126); מֶֽלַח (4417)."
+    },
+    {
+      "id": "orig.LEV.2.14",
+      "verseNumber": 14,
+      "text": "וְאִם־תַּקְרִיב מִנְחַת בִּכּוּרִים לַיהוָה אָבִיב קָלוּי בָּאֵשׁ גֶּרֶשׂ כַּרְמֶל תַּקְרִיב אֵת מִנְחַת בִּכּוּרֶֽיךָ ׃ Lematy: וְאִם (518); תַּקְרִיב (7126); מִנְחַת (4503); בִּכּוּרִים (1061); לַיהוָה (3068); אָבִיב (24); קָלוּי (7033); בָּאֵשׁ (784); גֶּרֶשׂ (1643); כַּרְמֶל (3759); תַּקְרִיב (7126); אֵת (853); מִנְחַת (4503); בִּכּוּרֶֽיךָ (1061)."
+    },
+    {
+      "id": "orig.LEV.2.15",
+      "verseNumber": 15,
+      "text": "וְנָתַתָּ עָלֶיהָ שֶׁמֶן וְשַׂמְתָּ עָלֶיהָ לְבֹנָה מִנְחָה הִֽוא ׃ Lematy: וְנָתַתָּ (5414); עָלֶיהָ (5921); שֶׁמֶן (8081); וְשַׂמְתָּ (7760); עָלֶיהָ (5921); לְבֹנָה (3828); מִנְחָה (4503); הִֽוא (1931)."
+    },
+    {
+      "id": "orig.LEV.2.16",
+      "verseNumber": 16,
+      "text": "וְהִקְטִיר הַכֹּהֵן אֶת־אַזְכָּרָתָהּ מִגִּרְשָׂהּ וּמִשַּׁמְנָהּ עַל כָּל־לְבֹנָתָהּ אִשֶּׁה לַיהוָֽה ׃ פ Lematy: וְהִקְטִיר (6999); הַכֹּהֵן (3548); אֶת (853); אַזְכָּרָתָהּ (234); מִגִּרְשָׂהּ (1643); וּמִשַּׁמְנָהּ (8081); עַל (5921); כָּל (3605); לְבֹנָתָהּ (3828); אִשֶּׁה (801); לַיהוָֽה (3068)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.LEV.2.1",
+      "title": "Warstwa Głębia",
+      "text": "Porządek rozdziału: ofiara pokarmowa z mąki, oliwy i kadzidła → część pamiątkowa spalana na ołtarzu i reszta dla kapłanów → formy wypiekane → zakaz zakwasu i miodu na ołtarzu → sól przymierza → pierwociny. מִנְחָה oddano konsekwentnie jako „ofiara pokarmowa”, סֹלֶת jako „najlepsza mąka pszenna”, שֶׁמֶן jako „oliwa”, לְבֹנָה jako „kadzidło”, zgodnie ze wspólnym słownikiem BCC; zakres słowa מִנְחָה jest przedmiotem karty decyzji. אַזְכָּרָה oddano jako „część pamiątkowa” — garść spalana na ołtarzu, podczas gdy reszta należy do Aarona i jego synów jako קֹדֶשׁ קָדָשִׁים, „najświętsza”. נֶפֶשׁ na początku rozdziału oddano jako „osoba”; hebrajskie słowo znaczy także „dusza, życie” — karta decyzji. מַחֲבַת i מַרְחֶשֶׁת to naczynia do przygotowania ofiary pokarmowej, oddane jako „patelnia” i „rondel”; ich dokładny kształt nie jest pewny — karta decyzji. חָמֵץ i שְׂאֹר oddano obydwa jako „zakwas”, a דְּבַשׁ jako „miód”; rozróżnienie terminów — karta decyzji. מֶלַח בְּרִית oddano jako „sól przymierza”; sól ma towarzyszyć każdemu darowi ofiarnemu. אָבִיב קָלוּי בָּאֵשׁ i גֶּרֶשׂ כַּרְמֶל opisują pierwociny jako świeże kłosy prażone w ogniu i roztarte ziarno — karta decyzji. חֶסֶד nie występuje w tym rozdziale; אַשְׁרֵי również nie występuje; מַלְאָךְ również nie występuje. Karty decyzji מִנְחָה (cały rozdział). A) „ofiara pokarmowa” (rekomenduję; wspólny słownik BCC, odróżnia od ofiary całopalnej) czy B) „ofiara z pokarmów” czy C) „dar pokarmowy”? Status: YELLOW. נֶפֶשׁ (werset pierwszy). A) „jakaś osoba” (rekomenduję; podmiot czynności ofiarnej) czy B) „jakaś dusza” (dosłowniej, mniej naturalne po polsku)? Status: YELLOW. אַזְכָּרָה (wersety drugi, dziewiąty i szesnasty). A) „część pamiątkowa” (rekomenduję; wspólny słownik BCC) czy B) „część przypomnienia” czy C) transkrypcja „azkara” z objaśnieniem? Status: YELLOW. מַחֲבַת / מַרְחֶשֶׁת (wersety piąty i siódmy). A) „patelnia” / „rondel” (rekomenduję; rozróżnia płaskie i głębokie naczynie) czy B) „blacha” / „głęboka patelnia”? Status: YELLOW. חָמֵץ / שְׂאֹר / דְּבַשׁ (werset jedenasty). A) „zakwas” / „zakwas” / „miód” (rekomenduję; prosty odpowiednik) czy B) „to, co kwaszone” / „zaczyn” / „miód” dla rozróżnienia dwóch terminów? Status: YELLOW. אָבִיב i גֶּרֶשׂ כַּרְמֶל (werset czternasty). A) „świeże kłosy prażone w ogniu, roztarte ziarno ze świeżego zboża” (rekomenduję) czy B) „niedojrzałe kłosy prażone w ogniu, śruta ze świeżego ziarna”? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Lev.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 16; wersety Przekładu: 16; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.LEV.2.1",
+      "title": "Osobiście",
+      "text": "Rozważanie osobiste i modlitwa są odrębne od tekstu biblijnego i nie mają statusu natchnionego Pisma. Materiał refleksyjny, nie tekst Pisma Świętego. Rozdział drugi pokazuje, że przed PANEM liczy się także dar z codziennego chleba: najlepsza mąka, oliwa i kadzidło, część spalona na ołtarzu, a reszta święta dla kapłanów. Sól przymierza przypomina, że dar ma być trwały i wierny, a pierwociny uczą oddawać Bogu pierwsze, nie ostatnie. Pytania: Czy oddaję Bogu pierwociny mojego czasu i pracy, czy tylko resztki? Czy w moim darze jest „sól przymierza” — wierność i trwałość? Czy umiem dzielić się tym, co święte, z innymi? Gest na dziś: oddaj Bogu pierwszą część dzisiejszego dnia — czas modlitwy, zanim zaczniesz inne sprawy. Modlitwa: PANIE, przyjmij pierwociny mojego życia; naucz mnie wierności przymierza i wdzięczności za codzienny chleb. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

@@ -1,0 +1,751 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "EXO",
+  "slug": "wyjscia",
+  "bookName": "Druga Księga Mojżeszowa",
+  "shortRef": "Wj 12",
+  "chapter": 12,
+  "chapterTitle": "Druga Księga Mojżeszowa — Rozdział 12",
+  "expectedVerseCount": 51,
+  "edition": "bcc-pl",
+  "revision": "0.10.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-EXO-LEV-50"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/2-mojzeszowa/12/) po weryfikacji i rozmieszczeniu śródtytułów. Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Ten miesiąc będzie początkiem miesięcy",
+      "startVerse": 1,
+      "endVerse": 2
+    },
+    {
+      "title": "Baranek dla domu",
+      "startVerse": 3,
+      "endVerse": 11
+    },
+    {
+      "title": "Tej nocy przejdę przez ziemię egipską",
+      "startVerse": 12,
+      "endVerse": 13
+    },
+    {
+      "title": "Pamiątka i święto przaśników",
+      "startVerse": 14,
+      "endVerse": 20
+    },
+    {
+      "title": "Mojżesz przekazuje polecenie starszym",
+      "startVerse": 21,
+      "endVerse": 28
+    },
+    {
+      "title": "O północy",
+      "startVerse": 29,
+      "endVerse": 36
+    },
+    {
+      "title": "Wyjście z Ramzes do Sukkot",
+      "startVerse": 37,
+      "endVerse": 42
+    },
+    {
+      "title": "Ustawa Paschy",
+      "startVerse": 43,
+      "endVerse": 51
+    }
+  ],
+  "verses": [
+    {
+      "id": "EXO.12.1",
+      "number": 1,
+      "text": "PAN rzekł do Mojżesza i Aarona w ziemi egipskiej, mówiąc:",
+      "sourceRefs": [
+        "orig.EXO.12.1"
+      ]
+    },
+    {
+      "id": "EXO.12.2",
+      "number": 2,
+      "text": "„Ten miesiąc będzie dla was początkiem miesięcy; będzie dla was pierwszym miesiącem roku.",
+      "sourceRefs": [
+        "orig.EXO.12.2"
+      ]
+    },
+    {
+      "id": "EXO.12.3",
+      "number": 3,
+      "text": "Mówcie do całej społeczności Izraela, mówiąc: »Dziesiątego dnia tego miesiąca niech każdy weźmie dla siebie baranka dla domu ojcowskiego, baranka na dom.",
+      "sourceRefs": [
+        "orig.EXO.12.3"
+      ]
+    },
+    {
+      "id": "EXO.12.4",
+      "number": 4,
+      "text": "A jeśli dom jest za mały na baranka, niech on i jego sąsiad najbliższy jego domu wezmą go według liczby dusz; każdego według tego, ile je, macie policzyć na baranka.",
+      "sourceRefs": [
+        "orig.EXO.12.4"
+      ]
+    },
+    {
+      "id": "EXO.12.5",
+      "number": 5,
+      "text": "Baranek będzie dla was bez skazy, samiec roczny; z owiec albo z kóz weźmiecie go.",
+      "sourceRefs": [
+        "orig.EXO.12.5"
+      ]
+    },
+    {
+      "id": "EXO.12.6",
+      "number": 6,
+      "text": "Będziecie go strzec aż do czternastego dnia tego miesiąca, a cała społeczność zgromadzenia Izraela zabije go o zmierzchu.",
+      "sourceRefs": [
+        "orig.EXO.12.6"
+      ]
+    },
+    {
+      "id": "EXO.12.7",
+      "number": 7,
+      "text": "Wezmą z krwi i nałożą na oba odrzwia i na nadproże domów, w których będą go jeść.",
+      "sourceRefs": [
+        "orig.EXO.12.7"
+      ]
+    },
+    {
+      "id": "EXO.12.8",
+      "number": 8,
+      "text": "Tej nocy zjedzą mięso pieczone w ogniu, z przaśnikami; z gorzkimi ziołami będą je jeść.",
+      "sourceRefs": [
+        "orig.EXO.12.8"
+      ]
+    },
+    {
+      "id": "EXO.12.9",
+      "number": 9,
+      "text": "Nie jedzcie go surowego ani gotowanego w wodzie, lecz pieczonego w ogniu: jego głowę z jego nogami i jego wnętrznościami.",
+      "sourceRefs": [
+        "orig.EXO.12.9"
+      ]
+    },
+    {
+      "id": "EXO.12.10",
+      "number": 10,
+      "text": "Nie zostawiajcie z niego nic do rana, a to, co z niego pozostanie do rana, spalcie w ogniu.",
+      "sourceRefs": [
+        "orig.EXO.12.10"
+      ]
+    },
+    {
+      "id": "EXO.12.11",
+      "number": 11,
+      "text": "Tak go jedzcie: wasze biodra przepasane, wasze sandały na waszych nogach, wasza laska w waszej ręce; jedzcie go w pośpiechu. To jest Pascha dla PANA.",
+      "sourceRefs": [
+        "orig.EXO.12.11"
+      ]
+    },
+    {
+      "id": "EXO.12.12",
+      "number": 12,
+      "text": "Tej nocy przejdę przez ziemię egipską i uderzę każdego pierworodnego w ziemi egipskiej, od człowieka aż do bydła, i dokonam sądów nad wszystkimi bogami Egiptu. Ja jestem PAN.",
+      "sourceRefs": [
+        "orig.EXO.12.12"
+      ]
+    },
+    {
+      "id": "EXO.12.13",
+      "number": 13,
+      "text": "Krew będzie dla was znakiem na domach, w których jesteście; zobaczę krew i ominę was, i nie będzie u was plagi niszczącej, gdy uderzę ziemię egipską.",
+      "sourceRefs": [
+        "orig.EXO.12.13"
+      ]
+    },
+    {
+      "id": "EXO.12.14",
+      "number": 14,
+      "text": "Ten dzień będzie dla was pamiątką; będziecie go obchodzić jako święto dla PANA, dla waszych pokoleń; jako ustawę wieczną będziecie go obchodzić.",
+      "sourceRefs": [
+        "orig.EXO.12.14"
+      ]
+    },
+    {
+      "id": "EXO.12.15",
+      "number": 15,
+      "text": "Siedem dni jedzcie przaśniki. Już pierwszego dnia usuńcie zakwas z waszych domów, gdyż każdy, kto je kwaszone, ta dusza zostanie odcięta od Izraela, od pierwszego dnia aż do siódmego dnia.",
+      "sourceRefs": [
+        "orig.EXO.12.15"
+      ]
+    },
+    {
+      "id": "EXO.12.16",
+      "number": 16,
+      "text": "Pierwszego dnia będzie święte zgromadzenie i siódmego dnia będzie dla was święte zgromadzenie. Żadnej pracy nie wolno w nich wykonywać; tylko to, co każda dusza zje, to jedynie może być dla was przygotowane.",
+      "sourceRefs": [
+        "orig.EXO.12.16"
+      ]
+    },
+    {
+      "id": "EXO.12.17",
+      "number": 17,
+      "text": "Strzeżcie przaśników, gdyż w tym właśnie dniu wyprowadziłem wasze zastępy z ziemi egipskiej; strzeżcie tego dnia dla waszych pokoleń jako ustawę wieczną.",
+      "sourceRefs": [
+        "orig.EXO.12.17"
+      ]
+    },
+    {
+      "id": "EXO.12.18",
+      "number": 18,
+      "text": "W pierwszym miesiącu, czternastego dnia miesiąca wieczorem, jedzcie przaśniki aż do dwudziestego pierwszego dnia miesiąca wieczorem.",
+      "sourceRefs": [
+        "orig.EXO.12.18"
+      ]
+    },
+    {
+      "id": "EXO.12.19",
+      "number": 19,
+      "text": "Siedem dni zakwas nie znajdzie się w waszych domach, gdyż każdy, kto je kwaszone, ta dusza zostanie odcięta od społeczności Izraela, czy to przybysz, czy urodzony w kraju.",
+      "sourceRefs": [
+        "orig.EXO.12.19"
+      ]
+    },
+    {
+      "id": "EXO.12.20",
+      "number": 20,
+      "text": "Żadnego kwaszonego nie jedzcie; we wszystkich waszych siedzibach jedzcie przaśniki”.",
+      "sourceRefs": [
+        "orig.EXO.12.20"
+      ]
+    },
+    {
+      "id": "EXO.12.21",
+      "number": 21,
+      "text": "Mojżesz zwołał wszystkich starszych Izraela i rzekł do nich: „Wybierzcie i weźcie dla siebie drobne bydło według waszych rodzin i zabijcie Paschę.",
+      "sourceRefs": [
+        "orig.EXO.12.21"
+      ]
+    },
+    {
+      "id": "EXO.12.22",
+      "number": 22,
+      "text": "Weźcie wiązkę hizopu, zanurzcie we krwi, która jest w misie, i dotknijcie nadproża i obu odrzwi krwią, która jest w misie. Nikt z was niech nie wychodzi z drzwi swego domu aż do rana.",
+      "sourceRefs": [
+        "orig.EXO.12.22"
+      ]
+    },
+    {
+      "id": "EXO.12.23",
+      "number": 23,
+      "text": "PAN przejdzie, aby uderzyć Egipt; zobaczy krew na nadprożu i na obu odrzwiach, PAN ominie drzwi i nie pozwoli Niszczycielowi wejść do waszych domów, aby uderzać.",
+      "sourceRefs": [
+        "orig.EXO.12.23"
+      ]
+    },
+    {
+      "id": "EXO.12.24",
+      "number": 24,
+      "text": "Strzeżcie tego słowa jako ustawy dla ciebie i dla twoich synów aż na wieki.",
+      "sourceRefs": [
+        "orig.EXO.12.24"
+      ]
+    },
+    {
+      "id": "EXO.12.25",
+      "number": 25,
+      "text": "Gdy wejdziecie do ziemi, którą PAN da wam, jak rzekł, strzeżcie tej służby.",
+      "sourceRefs": [
+        "orig.EXO.12.25"
+      ]
+    },
+    {
+      "id": "EXO.12.26",
+      "number": 26,
+      "text": "Gdy wasi synowie powiedzą wam: »Co znaczy dla was ta służba?« —",
+      "sourceRefs": [
+        "orig.EXO.12.26"
+      ]
+    },
+    {
+      "id": "EXO.12.27",
+      "number": 27,
+      "text": "powiecie: »To jest ofiara Paschy dla PANA, który ominął domy synów Izraela w Egipcie, gdy uderzał Egipt, a nasze domy ocalił«”. Lud skłonił się i pokłonił.",
+      "sourceRefs": [
+        "orig.EXO.12.27"
+      ]
+    },
+    {
+      "id": "EXO.12.28",
+      "number": 28,
+      "text": "Synowie Izraela poszli i uczynili; jak PAN nakazał Mojżeszowi i Aaronowi, tak uczynili.",
+      "sourceRefs": [
+        "orig.EXO.12.28"
+      ]
+    },
+    {
+      "id": "EXO.12.29",
+      "number": 29,
+      "text": "O północy PAN uderzył każdego pierworodnego w ziemi egipskiej, od pierworodnego faraona zasiadającego na jego tronie aż do pierworodnego jeńca, który był w domu dołu, oraz każdego pierworodnego bydła.",
+      "sourceRefs": [
+        "orig.EXO.12.29"
+      ]
+    },
+    {
+      "id": "EXO.12.30",
+      "number": 30,
+      "text": "Faraon wstał w nocy, on, wszyscy jego słudzy i cały Egipt; był wielki krzyk w Egipcie, gdyż nie było domu, w którym nie byłoby zmarłego.",
+      "sourceRefs": [
+        "orig.EXO.12.30"
+      ]
+    },
+    {
+      "id": "EXO.12.31",
+      "number": 31,
+      "text": "W nocy zwołał Mojżesza i Aarona i rzekł: „Wstańcie, wyjdźcie spośród mojego ludu, i wy, i synowie Izraela; idźcie, służcie PANU, jak mówiliście.",
+      "sourceRefs": [
+        "orig.EXO.12.31"
+      ]
+    },
+    {
+      "id": "EXO.12.32",
+      "number": 32,
+      "text": "Weźcie także wasze drobne bydło i wasze bydło, jak mówiliście, i idźcie; i błogosławcie także mnie”.",
+      "sourceRefs": [
+        "orig.EXO.12.32"
+      ]
+    },
+    {
+      "id": "EXO.12.33",
+      "number": 33,
+      "text": "Egipcjanie nalegali na lud, aby szybko wyprawić ich z ziemi, gdyż mówili: „Wszyscy pomrzemy”.",
+      "sourceRefs": [
+        "orig.EXO.12.33"
+      ]
+    },
+    {
+      "id": "EXO.12.34",
+      "number": 34,
+      "text": "Lud wziął swoje ciasto, zanim się zakwasiło; ich dzieże były zawinięte w ich szaty na ich ramionach.",
+      "sourceRefs": [
+        "orig.EXO.12.34"
+      ]
+    },
+    {
+      "id": "EXO.12.35",
+      "number": 35,
+      "text": "Synowie Izraela uczynili według słowa Mojżesza i uprosili od Egipcjan naczynia srebrne, naczynia złote i szaty.",
+      "sourceRefs": [
+        "orig.EXO.12.35"
+      ]
+    },
+    {
+      "id": "EXO.12.36",
+      "number": 36,
+      "text": "PAN dał ludowi łaskę w oczach Egipcjan, więc dali im na ich prośbę; i ograbili Egipt.",
+      "sourceRefs": [
+        "orig.EXO.12.36"
+      ]
+    },
+    {
+      "id": "EXO.12.37",
+      "number": 37,
+      "text": "Synowie Izraela wyruszyli z Ramzes do Sukkot, około sześćset tysięcy pieszych mężczyzn, oprócz dzieci.",
+      "sourceRefs": [
+        "orig.EXO.12.37"
+      ]
+    },
+    {
+      "id": "EXO.12.38",
+      "number": 38,
+      "text": "Także liczna mieszanina poszła z nimi, oraz drobne bydło i bydło, bardzo liczny dobytek.",
+      "sourceRefs": [
+        "orig.EXO.12.38"
+      ]
+    },
+    {
+      "id": "EXO.12.39",
+      "number": 39,
+      "text": "Upiekli ciasto, które wynieśli z Egiptu, jako przaśne placki, gdyż nie zakwasiło się; gdyż zostali wypędzeni z Egiptu i nie mogli się ociągać, ani nie przygotowali dla siebie żywności na drogę.",
+      "sourceRefs": [
+        "orig.EXO.12.39"
+      ]
+    },
+    {
+      "id": "EXO.12.40",
+      "number": 40,
+      "text": "Czas przebywania synów Izraela, którzy mieszkali w Egipcie, wynosił czterysta trzydzieści lat.",
+      "sourceRefs": [
+        "orig.EXO.12.40"
+      ]
+    },
+    {
+      "id": "EXO.12.41",
+      "number": 41,
+      "text": "Po upływie czterystu trzydziestu lat, w tym właśnie dniu, wszystkie zastępy PANA wyszły z ziemi egipskiej.",
+      "sourceRefs": [
+        "orig.EXO.12.41"
+      ]
+    },
+    {
+      "id": "EXO.12.42",
+      "number": 42,
+      "text": "To jest noc czuwania dla PANA, aby wyprowadzić ich z ziemi egipskiej; ta noc jest dla PANA nocą czuwania dla wszystkich synów Izraela dla ich pokoleń.",
+      "sourceRefs": [
+        "orig.EXO.12.42"
+      ]
+    },
+    {
+      "id": "EXO.12.43",
+      "number": 43,
+      "text": "PAN rzekł do Mojżesza i Aarona: „Oto ustawa Paschy: żaden obcy nie będzie z niej jadł.",
+      "sourceRefs": [
+        "orig.EXO.12.43"
+      ]
+    },
+    {
+      "id": "EXO.12.44",
+      "number": 44,
+      "text": "Każdy niewolnik kupiony za srebro, gdy go obrzezasz, wtedy będzie z niej jadł.",
+      "sourceRefs": [
+        "orig.EXO.12.44"
+      ]
+    },
+    {
+      "id": "EXO.12.45",
+      "number": 45,
+      "text": "Osadnik i najemnik nie będą z niej jeść.",
+      "sourceRefs": [
+        "orig.EXO.12.45"
+      ]
+    },
+    {
+      "id": "EXO.12.46",
+      "number": 46,
+      "text": "W jednym domu będzie jedzona; nie wyniesiesz mięsa z domu na zewnątrz, ani kości w niej nie złamiecie.",
+      "sourceRefs": [
+        "orig.EXO.12.46"
+      ]
+    },
+    {
+      "id": "EXO.12.47",
+      "number": 47,
+      "text": "Cała społeczność Izraela będzie ją obchodzić.",
+      "sourceRefs": [
+        "orig.EXO.12.47"
+      ]
+    },
+    {
+      "id": "EXO.12.48",
+      "number": 48,
+      "text": "Gdy przybysz będzie mieszkał z tobą i będzie obchodził Paschę dla PANA, każdy mężczyzna u niego niech zostanie obrzezany, a wtedy zbliży się, aby ją obchodzić, i będzie jak urodzony w kraju; żaden nieobrzezany nie będzie z niej jadł.",
+      "sourceRefs": [
+        "orig.EXO.12.48"
+      ]
+    },
+    {
+      "id": "EXO.12.49",
+      "number": 49,
+      "text": "Jedno prawo będzie dla urodzonego w kraju i dla przybysza mieszkającego pośród was”.",
+      "sourceRefs": [
+        "orig.EXO.12.49"
+      ]
+    },
+    {
+      "id": "EXO.12.50",
+      "number": 50,
+      "text": "Wszyscy synowie Izraela uczynili; jak PAN nakazał Mojżeszowi i Aaronowi, tak uczynili.",
+      "sourceRefs": [
+        "orig.EXO.12.50"
+      ]
+    },
+    {
+      "id": "EXO.12.51",
+      "number": 51,
+      "text": "W tym właśnie dniu PAN wyprowadził synów Izraela z ziemi egipskiej według ich zastępów.",
+      "sourceRefs": [
+        "orig.EXO.12.51"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.EXO.12.1",
+      "verseNumber": 1,
+      "text": "וַיֹּאמֶר יְהוָה אֶל־מֹשֶׁה וְאֶֽל־אַהֲרֹן בְּאֶרֶץ מִצְרַיִם לֵאמֹֽר ׃ Lematy: וַיֹּאמֶר (559); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); וְאֶֽל (413); אַהֲרֹן (175); בְּאֶרֶץ (776); מִצְרַיִם (4714); לֵאמֹֽר (559)."
+    },
+    {
+      "id": "orig.EXO.12.2",
+      "verseNumber": 2,
+      "text": "הַחֹדֶשׁ הַזֶּה לָכֶם רֹאשׁ חֳדָשִׁים רִאשׁוֹן הוּא לָכֶם לְחָדְשֵׁי הַשָּׁנָֽה ׃ Lematy: הַחֹדֶשׁ (2320); הַזֶּה (2088); רֹאשׁ (7218); חֳדָשִׁים (2320); רִאשׁוֹן (7223); הוּא (1931); לְחָדְשֵׁי (2320); הַשָּׁנָֽה (8141)."
+    },
+    {
+      "id": "orig.EXO.12.3",
+      "verseNumber": 3,
+      "text": "דַּבְּרוּ אֶֽל־כָּל־עֲדַת יִשְׂרָאֵל לֵאמֹר בֶּעָשֹׂר לַחֹדֶשׁ הַזֶּה וְיִקְחוּ לָהֶם אִישׁ שֶׂה לְבֵית־אָבֹת שֶׂה לַבָּֽיִת ׃ Lematy: דַּבְּרוּ (1696); אֶֽל (413); כָּל (3605); עֲדַת (5712); יִשְׂרָאֵל (3478); לֵאמֹר (559); בֶּעָשֹׂר (6218); לַחֹדֶשׁ (2320); הַזֶּה (2088); וְיִקְחוּ (3947); אִישׁ (376); שֶׂה (7716); לְבֵית (1004); אָבֹת (1); שֶׂה (7716); לַבָּֽיִת (1004)."
+    },
+    {
+      "id": "orig.EXO.12.4",
+      "verseNumber": 4,
+      "text": "וְאִם־יִמְעַט הַבַּיִת מִהְיֹת מִשֶּׂה וְלָקַח הוּא וּשְׁכֵנוֹ הַקָּרֹב אֶל־בֵּיתוֹ בְּמִכְסַת נְפָשֹׁת אִישׁ לְפִי אָכְלוֹ תָּכֹסּוּ עַל־הַשֶּֽׂה ׃ Lematy: וְאִם (518); יִמְעַט (4591); הַבַּיִת (1004); מִהְיֹת (1961); מִשֶּׂה (7716); וְלָקַח (3947); הוּא (1931); וּשְׁכֵנוֹ (7934); הַקָּרֹב (7138); אֶל (413); בֵּיתוֹ (1004); בְּמִכְסַת (4373); נְפָשֹׁת (5315); אִישׁ (376); לְפִי (6310); אָכְלוֹ (400); תָּכֹסּוּ (3699); עַל (5921); הַשֶּֽׂה (7716)."
+    },
+    {
+      "id": "orig.EXO.12.5",
+      "verseNumber": 5,
+      "text": "שֶׂה תָמִים זָכָר בֶּן־שָׁנָה יִהְיֶה לָכֶם מִן־הַכְּבָשִׂים וּמִן־הָעִזִּים תִּקָּֽחוּ ׃ Lematy: שֶׂה (7716); תָמִים (8549); זָכָר (2145); בֶּן (1121); שָׁנָה (8141); יִהְיֶה (1961); מִן (4480); הַכְּבָשִׂים (3532); וּמִן (4480); הָעִזִּים (5795); תִּקָּֽחוּ (3947)."
+    },
+    {
+      "id": "orig.EXO.12.6",
+      "verseNumber": 6,
+      "text": "וְהָיָה לָכֶם לְמִשְׁמֶרֶת עַד אַרְבָּעָה עָשָׂר יוֹם לַחֹדֶשׁ הַזֶּה וְשָׁחֲטוּ אֹתוֹ כֹּל קְהַל עֲדַֽת־יִשְׂרָאֵל בֵּין הָעַרְבָּֽיִם ׃ Lematy: וְהָיָה (1961); לְמִשְׁמֶרֶת (4931); עַד (5704); אַרְבָּעָה (702); עָשָׂר (6240); יוֹם (3117); לַחֹדֶשׁ (2320); הַזֶּה (2088); וְשָׁחֲטוּ (7819); אֹתוֹ (853); כֹּל (3605); קְהַל (6951); עֲדַֽת (5712); יִשְׂרָאֵל (3478); בֵּין (996); הָעַרְבָּֽיִם (6153)."
+    },
+    {
+      "id": "orig.EXO.12.7",
+      "verseNumber": 7,
+      "text": "וְלָֽקְחוּ מִן־הַדָּם וְנָֽתְנוּ עַל־שְׁתֵּי הַמְּזוּזֹת וְעַל־הַמַּשְׁקוֹף עַל הַבָּתִּים אֲשֶׁר־יֹאכְלוּ אֹתוֹ בָּהֶֽם ׃ Lematy: וְלָֽקְחוּ (3947); מִן (4480); הַדָּם (1818); וְנָֽתְנוּ (5414); עַל (5921); שְׁתֵּי (8147); הַמְּזוּזֹת (4201); וְעַל (5921); הַמַּשְׁקוֹף (4947); עַל (5921); הַבָּתִּים (1004); אֲשֶׁר (834); יֹאכְלוּ (398); אֹתוֹ (853)."
+    },
+    {
+      "id": "orig.EXO.12.8",
+      "verseNumber": 8,
+      "text": "וְאָכְלוּ אֶת־הַבָּשָׂר בַּלַּיְלָה הַזֶּה צְלִי־אֵשׁ וּמַצּוֹת עַל־מְרֹרִים יֹאכְלֻֽהוּ ׃ Lematy: וְאָכְלוּ (398); אֶת (853); הַבָּשָׂר (1320); בַּלַּיְלָה (3915); הַזֶּה (2088); צְלִי (6748); אֵשׁ (784); וּמַצּוֹת (4682); עַל (5921); מְרֹרִים (4844); יֹאכְלֻֽהוּ (398)."
+    },
+    {
+      "id": "orig.EXO.12.9",
+      "verseNumber": 9,
+      "text": "אַל־תֹּאכְלוּ מִמֶּנּוּ נָא וּבָשֵׁל מְבֻשָּׁל בַּמָּיִם כִּי אִם־צְלִי־אֵשׁ רֹאשׁוֹ עַל־כְּרָעָיו וְעַל־קִרְבּֽוֹ ׃ Lematy: אַל (408); תֹּאכְלוּ (398); מִמֶּנּוּ (4480); נָא (4995); וּבָשֵׁל (1311); מְבֻשָּׁל (1310); בַּמָּיִם (4325); כִּי (3588); אִם (518); צְלִי (6748); אֵשׁ (784); רֹאשׁוֹ (7218); עַל (5921); כְּרָעָיו (3767); וְעַל (5921); קִרְבּֽוֹ (7130)."
+    },
+    {
+      "id": "orig.EXO.12.10",
+      "verseNumber": 10,
+      "text": "וְלֹא־תוֹתִירוּ מִמֶּנּוּ עַד־בֹּקֶר וְהַנֹּתָר מִמֶּנּוּ עַד־בֹּקֶר בָּאֵשׁ תִּשְׂרֹֽפוּ ׃ Lematy: וְלֹא (3808); תוֹתִירוּ (3498); מִמֶּנּוּ (4480); עַד (5704); בֹּקֶר (1242); וְהַנֹּתָר (3498); מִמֶּנּוּ (4480); עַד (5704); בֹּקֶר (1242); בָּאֵשׁ (784); תִּשְׂרֹֽפוּ (8313)."
+    },
+    {
+      "id": "orig.EXO.12.11",
+      "verseNumber": 11,
+      "text": "וְכָכָה תֹּאכְלוּ אֹתוֹ מָתְנֵיכֶם חֲגֻרִים נַֽעֲלֵיכֶם בְּרַגְלֵיכֶם וּמַקֶּלְכֶם בְּיֶדְכֶם וַאֲכַלְתֶּם אֹתוֹ בְּחִפָּזוֹן פֶּסַח הוּא לַיהוָֽה ׃ Lematy: וְכָכָה (3602); תֹּאכְלוּ (398); אֹתוֹ (853); מָתְנֵיכֶם (4975); חֲגֻרִים (2296); נַֽעֲלֵיכֶם (5275); בְּרַגְלֵיכֶם (7272); וּמַקֶּלְכֶם (4731); בְּיֶדְכֶם (3027); וַאֲכַלְתֶּם (398); אֹתוֹ (853); בְּחִפָּזוֹן (2649); פֶּסַח (6453); הוּא (1931); לַיהוָֽה (3068)."
+    },
+    {
+      "id": "orig.EXO.12.12",
+      "verseNumber": 12,
+      "text": "וְעָבַרְתִּי בְאֶֽרֶץ־מִצְרַיִם בַּלַּיְלָה הַזֶּה וְהִכֵּיתִי כָל־בְּכוֹר בְּאֶרֶץ מִצְרַיִם מֵאָדָם וְעַד־בְּהֵמָה וּבְכָל־אֱלֹהֵי מִצְרַיִם אֶֽעֱשֶׂה שְׁפָטִים אֲנִי יְהוָֽה ׃ Lematy: וְעָבַרְתִּי (5674); בְאֶֽרֶץ (776); מִצְרַיִם (4714); בַּלַּיְלָה (3915); הַזֶּה (2088); וְהִכֵּיתִי (5221); כָל (3605); בְּכוֹר (1060); בְּאֶרֶץ (776); מִצְרַיִם (4714); מֵאָדָם (120); וְעַד (5704); בְּהֵמָה (929); וּבְכָל (3605); אֱלֹהֵי (430); מִצְרַיִם (4714); אֶֽעֱשֶׂה (6213); שְׁפָטִים (8201); אֲנִי (589); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.EXO.12.13",
+      "verseNumber": 13,
+      "text": "וְהָיָה הַדָּם לָכֶם לְאֹת עַל הַבָּתִּים אֲשֶׁר אַתֶּם שָׁם וְרָאִיתִי אֶת־הַדָּם וּפָסַחְתִּי עֲלֵכֶם וְלֹֽא־יִֽהְיֶה בָכֶם נֶגֶף לְמַשְׁחִית בְּהַכֹּתִי בְּאֶרֶץ מִצְרָֽיִם ׃ Lematy: וְהָיָה (1961); הַדָּם (1818); לְאֹת (226); עַל (5921); הַבָּתִּים (1004); אֲשֶׁר (834); אַתֶּם (859); שָׁם (8033); וְרָאִיתִי (7200); אֶת (853); הַדָּם (1818); וּפָסַחְתִּי (6452); עֲלֵכֶם (5921); וְלֹֽא (3808); יִֽהְיֶה (1961); נֶגֶף (5063); לְמַשְׁחִית (4889); בְּהַכֹּתִי (5221); בְּאֶרֶץ (776); מִצְרָֽיִם (4714)."
+    },
+    {
+      "id": "orig.EXO.12.14",
+      "verseNumber": 14,
+      "text": "וְהָיָה הַיּוֹם הַזֶּה לָכֶם לְזִכָּרוֹן וְחַגֹּתֶם אֹתוֹ חַג לַֽיהוָה לְדֹרֹתֵיכֶם חֻקַּת עוֹלָם תְּחָגֻּֽהוּ ׃ Lematy: וְהָיָה (1961); הַיּוֹם (3117); הַזֶּה (2088); לְזִכָּרוֹן (2146); וְחַגֹּתֶם (2287); אֹתוֹ (853); חַג (2282); לַֽיהוָה (3068); לְדֹרֹתֵיכֶם (1755); חֻקַּת (2708); עוֹלָם (5769); תְּחָגֻּֽהוּ (2287)."
+    },
+    {
+      "id": "orig.EXO.12.15",
+      "verseNumber": 15,
+      "text": "שִׁבְעַת יָמִים מַצּוֹת תֹּאכֵלוּ אַךְ בַּיּוֹם הָרִאשׁוֹן תַּשְׁבִּיתוּ שְּׂאֹר מִבָּתֵּיכֶם כִּי ׀ כָּל־אֹכֵל חָמֵץ וְנִכְרְתָה הַנֶּפֶשׁ הַהִוא מִיִּשְׂרָאֵל מִיּוֹם הָרִאשֹׁן עַד־יוֹם הַשְּׁבִעִֽי ׃ Lematy: שִׁבְעַת (7651); יָמִים (3117); מַצּוֹת (4682); תֹּאכֵלוּ (398); אַךְ (389); בַּיּוֹם (3117); הָרִאשׁוֹן (7223); תַּשְׁבִּיתוּ (7673); שְּׂאֹר (7603); מִבָּתֵּיכֶם (1004); כִּי (3588); כָּל (3605); אֹכֵל (398); חָמֵץ (2557); וְנִכְרְתָה (3772); הַנֶּפֶשׁ (5315); הַהִוא (1931); מִיִּשְׂרָאֵל (3478); מִיּוֹם (3117); הָרִאשֹׁן (7223); עַד (5704); יוֹם (3117); הַשְּׁבִעִֽי (7637)."
+    },
+    {
+      "id": "orig.EXO.12.16",
+      "verseNumber": 16,
+      "text": "וּבַיּוֹם הָרִאשׁוֹן מִקְרָא־קֹדֶשׁ וּבַיּוֹם הַשְּׁבִיעִי מִקְרָא־קֹדֶשׁ יִהְיֶה לָכֶם כָּל־מְלָאכָה לֹא־יֵעָשֶׂה בָהֶם אַךְ אֲשֶׁר יֵאָכֵל לְכָל־נֶפֶשׁ הוּא לְבַדּוֹ יֵעָשֶׂה לָכֶֽם ׃ Lematy: וּבַיּוֹם (3117); הָרִאשׁוֹן (7223); מִקְרָא (4744); קֹדֶשׁ (6944); וּבַיּוֹם (3117); הַשְּׁבִיעִי (7637); מִקְרָא (4744); קֹדֶשׁ (6944); יִהְיֶה (1961); כָּל (3605); מְלָאכָה (4399); לֹא (3808); יֵעָשֶׂה (6213); אַךְ (389); אֲשֶׁר (834); יֵאָכֵל (398); לְכָל (3605); נֶפֶשׁ (5315); הוּא (1931); לְבַדּוֹ (905); יֵעָשֶׂה (6213)."
+    },
+    {
+      "id": "orig.EXO.12.17",
+      "verseNumber": 17,
+      "text": "וּשְׁמַרְתֶּם אֶת־הַמַּצּוֹת כִּי בְּעֶצֶם הַיּוֹם הַזֶּה הוֹצֵאתִי אֶת־צִבְאוֹתֵיכֶם מֵאֶרֶץ מִצְרָיִם וּשְׁמַרְתֶּם אֶת־הַיּוֹם הַזֶּה לְדֹרֹתֵיכֶם חֻקַּת עוֹלָֽם ׃ Lematy: וּשְׁמַרְתֶּם (8104); אֶת (853); הַמַּצּוֹת (4682); כִּי (3588); בְּעֶצֶם (6106); הַיּוֹם (3117); הַזֶּה (2088); הוֹצֵאתִי (3318); אֶת (853); צִבְאוֹתֵיכֶם (6635); מֵאֶרֶץ (776); מִצְרָיִם (4714); וּשְׁמַרְתֶּם (8104); אֶת (853); הַיּוֹם (3117); הַזֶּה (2088); לְדֹרֹתֵיכֶם (1755); חֻקַּת (2708); עוֹלָֽם (5769)."
+    },
+    {
+      "id": "orig.EXO.12.18",
+      "verseNumber": 18,
+      "text": "בָּרִאשֹׁן בְּאַרְבָּעָה עָשָׂר יוֹם לַחֹדֶשׁ בָּעֶרֶב תֹּאכְלוּ מַצֹּת עַד יוֹם הָאֶחָד וְעֶשְׂרִים לַחֹדֶשׁ בָּעָֽרֶב ׃ Lematy: בָּרִאשֹׁן (7223); בְּאַרְבָּעָה (702); עָשָׂר (6240); יוֹם (3117); לַחֹדֶשׁ (2320); בָּעֶרֶב (6153); תֹּאכְלוּ (398); מַצֹּת (4682); עַד (5704); יוֹם (3117); הָאֶחָד (259); וְעֶשְׂרִים (6242); לַחֹדֶשׁ (2320); בָּעָֽרֶב (6153)."
+    },
+    {
+      "id": "orig.EXO.12.19",
+      "verseNumber": 19,
+      "text": "שִׁבְעַת יָמִים שְׂאֹר לֹא יִמָּצֵא בְּבָתֵּיכֶם כִּי ׀ כָּל־אֹכֵל מַחְמֶצֶת וְנִכְרְתָה הַנֶּפֶשׁ הַהִוא מֵעֲדַת יִשְׂרָאֵל בַּגֵּר וּבְאֶזְרַח הָאָֽרֶץ ׃ Lematy: שִׁבְעַת (7651); יָמִים (3117); שְׂאֹר (7603); לֹא (3808); יִמָּצֵא (4672); בְּבָתֵּיכֶם (1004); כִּי (3588); כָּל (3605); אֹכֵל (398); מַחְמֶצֶת (2557); וְנִכְרְתָה (3772); הַנֶּפֶשׁ (5315); הַהִוא (1931); מֵעֲדַת (5712); יִשְׂרָאֵל (3478); בַּגֵּר (1616); וּבְאֶזְרַח (249); הָאָֽרֶץ (776)."
+    },
+    {
+      "id": "orig.EXO.12.20",
+      "verseNumber": 20,
+      "text": "כָּל־מַחְמֶצֶת לֹא תֹאכֵלוּ בְּכֹל מוֹשְׁבֹתֵיכֶם תֹּאכְלוּ מַצּֽוֹת ׃ Lematy: כָּל (3605); מַחְמֶצֶת (2557); לֹא (3808); תֹאכֵלוּ (398); בְּכֹל (3605); מוֹשְׁבֹתֵיכֶם (4186); תֹּאכְלוּ (398); מַצּֽוֹת (4682)."
+    },
+    {
+      "id": "orig.EXO.12.21",
+      "verseNumber": 21,
+      "text": "וַיִּקְרָא מֹשֶׁה לְכָל־זִקְנֵי יִשְׂרָאֵל וַיֹּאמֶר אֲלֵהֶם מִֽשְׁכוּ וּקְחוּ לָכֶם צֹאן לְמִשְׁפְּחֹתֵיכֶם וְשַׁחֲטוּ הַפָּֽסַח ׃ Lematy: וַיִּקְרָא (7121); מֹשֶׁה (4872); לְכָל (3605); זִקְנֵי (2205); יִשְׂרָאֵל (3478); וַיֹּאמֶר (559); אֲלֵהֶם (413); מִֽשְׁכוּ (4900); וּקְחוּ (3947); צֹאן (6629); לְמִשְׁפְּחֹתֵיכֶם (4940); וְשַׁחֲטוּ (7819); הַפָּֽסַח (6453)."
+    },
+    {
+      "id": "orig.EXO.12.22",
+      "verseNumber": 22,
+      "text": "וּלְקַחְתֶּם אֲגֻדַּת אֵזוֹב וּטְבַלְתֶּם בַּדָּם אֲשֶׁר־בַּסַּף וְהִגַּעְתֶּם אֶל־הַמַּשְׁקוֹף וְאֶל־שְׁתֵּי הַמְּזוּזֹת מִן־הַדָּם אֲשֶׁר בַּסָּף וְאַתֶּם לֹא תֵצְאוּ אִישׁ מִפֶּֽתַח־בֵּיתוֹ עַד־בֹּֽקֶר ׃ Lematy: וּלְקַחְתֶּם (3947); אֲגֻדַּת (92); אֵזוֹב (231); וּטְבַלְתֶּם (2881); בַּדָּם (1818); אֲשֶׁר (834); בַּסַּף (5592); וְהִגַּעְתֶּם (5060); אֶל (413); הַמַּשְׁקוֹף (4947); וְאֶל (413); שְׁתֵּי (8147); הַמְּזוּזֹת (4201); מִן (4480); הַדָּם (1818); אֲשֶׁר (834); בַּסָּף (5592); וְאַתֶּם (859); לֹא (3808); תֵצְאוּ (3318); אִישׁ (376); מִפֶּֽתַח (6607); בֵּיתוֹ (1004); עַד (5704); בֹּֽקֶר (1242)."
+    },
+    {
+      "id": "orig.EXO.12.23",
+      "verseNumber": 23,
+      "text": "וְעָבַר יְהוָה לִנְגֹּף אֶת־מִצְרַיִם וְרָאָה אֶת־הַדָּם עַל־הַמַּשְׁקוֹף וְעַל שְׁתֵּי הַמְּזוּזֹת וּפָסַח יְהוָה עַל־הַפֶּתַח וְלֹא יִתֵּן הַמַּשְׁחִית לָבֹא אֶל־בָּתֵּיכֶם לִנְגֹּֽף ׃ Lematy: וְעָבַר (5674); יְהוָה (3068); לִנְגֹּף (5062); אֶת (853); מִצְרַיִם (4714); וְרָאָה (7200); אֶת (853); הַדָּם (1818); עַל (5921); הַמַּשְׁקוֹף (4947); וְעַל (5921); שְׁתֵּי (8147); הַמְּזוּזֹת (4201); וּפָסַח (6452); יְהוָה (3068); עַל (5921); הַפֶּתַח (6607); וְלֹא (3808); יִתֵּן (5414); הַמַּשְׁחִית (7843); לָבֹא (935); אֶל (413); בָּתֵּיכֶם (1004); לִנְגֹּֽף (5062)."
+    },
+    {
+      "id": "orig.EXO.12.24",
+      "verseNumber": 24,
+      "text": "וּשְׁמַרְתֶּם אֶת־הַדָּבָר הַזֶּה לְחָק־לְךָ וּלְבָנֶיךָ עַד־עוֹלָֽם ׃ Lematy: וּשְׁמַרְתֶּם (8104); אֶת (853); הַדָּבָר (1697); הַזֶּה (2088); לְחָק (2706); וּלְבָנֶיךָ (1121); עַד (5704); עוֹלָֽם (5769)."
+    },
+    {
+      "id": "orig.EXO.12.25",
+      "verseNumber": 25,
+      "text": "וְהָיָה כִּֽי־תָבֹאוּ אֶל־הָאָרֶץ אֲשֶׁר יִתֵּן יְהוָה לָכֶם כַּאֲשֶׁר דִּבֵּר וּשְׁמַרְתֶּם אֶת־הָעֲבֹדָה הַזֹּֽאת ׃ Lematy: וְהָיָה (1961); כִּֽי (3588); תָבֹאוּ (935); אֶל (413); הָאָרֶץ (776); אֲשֶׁר (834); יִתֵּן (5414); יְהוָה (3068); כַּאֲשֶׁר (834); דִּבֵּר (1696); וּשְׁמַרְתֶּם (8104); אֶת (853); הָעֲבֹדָה (5656); הַזֹּֽאת (2063)."
+    },
+    {
+      "id": "orig.EXO.12.26",
+      "verseNumber": 26,
+      "text": "וְהָיָה כִּֽי־יֹאמְרוּ אֲלֵיכֶם בְּנֵיכֶם מָה הָעֲבֹדָה הַזֹּאת לָכֶֽם ׃ Lematy: וְהָיָה (1961); כִּֽי (3588); יֹאמְרוּ (559); אֲלֵיכֶם (413); בְּנֵיכֶם (1121); מָה (4100); הָעֲבֹדָה (5656); הַזֹּאת (2063)."
+    },
+    {
+      "id": "orig.EXO.12.27",
+      "verseNumber": 27,
+      "text": "וַאֲמַרְתֶּם זֶֽבַח־פֶּסַח הוּא לַֽיהוָה אֲשֶׁר פָּסַח עַל־בָּתֵּי בְנֵֽי־יִשְׂרָאֵל בְּמִצְרַיִם בְּנָגְפּוֹ אֶת־מִצְרַיִם וְאֶת־בָּתֵּינוּ הִצִּיל וַיִּקֹּד הָעָם וַיִּֽשְׁתַּחֲוּֽוּ ׃ Lematy: וַאֲמַרְתֶּם (559); זֶֽבַח (2077); פֶּסַח (6453); הוּא (1931); לַֽיהוָה (3068); אֲשֶׁר (834); פָּסַח (6452); עַל (5921); בָּתֵּי (1004); בְנֵֽי (1121); יִשְׂרָאֵל (3478); בְּמִצְרַיִם (4714); בְּנָגְפּוֹ (5062); אֶת (853); מִצְרַיִם (4714); וְאֶת (853); בָּתֵּינוּ (1004); הִצִּיל (5337); וַיִּקֹּד (6915); הָעָם (5971); וַיִּֽשְׁתַּחֲוּֽוּ (7812)."
+    },
+    {
+      "id": "orig.EXO.12.28",
+      "verseNumber": 28,
+      "text": "וַיֵּלְכוּ וַיַּֽעֲשׂוּ בְּנֵי יִשְׂרָאֵל כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה וְאַהֲרֹן כֵּן עָשֽׂוּ ׃ Lematy: וַיֵּלְכוּ (3212); וַיַּֽעֲשׂוּ (6213); בְּנֵי (1121); יִשְׂרָאֵל (3478); כַּאֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); אֶת (853); מֹשֶׁה (4872); וְאַהֲרֹן (175); כֵּן (3651); עָשֽׂוּ (6213)."
+    },
+    {
+      "id": "orig.EXO.12.29",
+      "verseNumber": 29,
+      "text": "וַיְהִי ׀ בַּחֲצִי הַלַּיְלָה וַֽיהוָה הִכָּה כָל־בְּכוֹר בְּאֶרֶץ מִצְרַיִם מִבְּכֹר פַּרְעֹה הַיֹּשֵׁב עַל־כִּסְאוֹ עַד בְּכוֹר הַשְּׁבִי אֲשֶׁר בְּבֵית הַבּוֹר וְכֹל בְּכוֹר בְּהֵמָֽה ׃ Lematy: וַיְהִי (1961); בַּחֲצִי (2677); הַלַּיְלָה (3915); וַֽיהוָה (3068); הִכָּה (5221); כָל (3605); בְּכוֹר (1060); בְּאֶרֶץ (776); מִצְרַיִם (4714); מִבְּכֹר (1060); פַּרְעֹה (6547); הַיֹּשֵׁב (3427); עַל (5921); כִּסְאוֹ (3678); עַד (5704); בְּכוֹר (1060); הַשְּׁבִי (7628); אֲשֶׁר (834); בְּבֵית (1004); הַבּוֹר (953); וְכֹל (3605); בְּכוֹר (1060); בְּהֵמָֽה (929)."
+    },
+    {
+      "id": "orig.EXO.12.30",
+      "verseNumber": 30,
+      "text": "וַיָּקָם פַּרְעֹה לַיְלָה הוּא וְכָל־עֲבָדָיו וְכָל־מִצְרַיִם וַתְּהִי צְעָקָה גְדֹלָה בְּמִצְרָיִם כִּֽי־אֵין בַּיִת אֲשֶׁר אֵֽין־שָׁם מֵֽת ׃ Lematy: וַיָּקָם (6965); פַּרְעֹה (6547); לַיְלָה (3915); הוּא (1931); וְכָל (3605); עֲבָדָיו (5650); וְכָל (3605); מִצְרַיִם (4714); וַתְּהִי (1961); צְעָקָה (6818); גְדֹלָה (1419); בְּמִצְרָיִם (4714); כִּֽי (3588); אֵין (369); בַּיִת (1004); אֲשֶׁר (834); אֵֽין (369); שָׁם (8033); מֵֽת (4191)."
+    },
+    {
+      "id": "orig.EXO.12.31",
+      "verseNumber": 31,
+      "text": "וַיִּקְרָא לְמֹשֶׁה וּֽלְאַהֲרֹן לַיְלָה וַיֹּאמֶר קוּמוּ צְּאוּ מִתּוֹךְ עַמִּי גַּם־אַתֶּם גַּם־בְּנֵי יִשְׂרָאֵל וּלְכוּ עִבְדוּ אֶת־יְהוָה כְּדַבֶּרְכֶֽם ׃ Lematy: וַיִּקְרָא (7121); לְמֹשֶׁה (4872); וּֽלְאַהֲרֹן (175); לַיְלָה (3915); וַיֹּאמֶר (559); קוּמוּ (6965); צְּאוּ (3318); מִתּוֹךְ (8432); עַמִּי (5971); גַּם (1571); אַתֶּם (859); גַּם (1571); בְּנֵי (1121); יִשְׂרָאֵל (3478); וּלְכוּ (3212); עִבְדוּ (5647); אֶת (853); יְהוָה (3068); כְּדַבֶּרְכֶֽם (1696)."
+    },
+    {
+      "id": "orig.EXO.12.32",
+      "verseNumber": 32,
+      "text": "גַּם־צֹאנְכֶם גַּם־בְּקַרְכֶם קְחוּ כַּאֲשֶׁר דִּבַּרְתֶּם וָלֵכוּ וּבֵֽרַכְתֶּם גַּם־אֹתִֽי ׃ Lematy: גַּם (1571); צֹאנְכֶם (6629); גַּם (1571); בְּקַרְכֶם (1241); קְחוּ (3947); כַּאֲשֶׁר (834); דִּבַּרְתֶּם (1696); וָלֵכוּ (3212); וּבֵֽרַכְתֶּם (1288); גַּם (1571); אֹתִֽי (853)."
+    },
+    {
+      "id": "orig.EXO.12.33",
+      "verseNumber": 33,
+      "text": "וַתֶּחֱזַק מִצְרַיִם עַל־הָעָם לְמַהֵר לְשַׁלְּחָם מִן־הָאָרֶץ כִּי אָמְרוּ כֻּלָּנוּ מֵתִֽים ׃ Lematy: וַתֶּחֱזַק (2388); מִצְרַיִם (4713); עַל (5921); הָעָם (5971); לְמַהֵר (4116); לְשַׁלְּחָם (7971); מִן (4480); הָאָרֶץ (776); כִּי (3588); אָמְרוּ (559); כֻּלָּנוּ (3605); מֵתִֽים (4191)."
+    },
+    {
+      "id": "orig.EXO.12.34",
+      "verseNumber": 34,
+      "text": "וַיִּשָּׂא הָעָם אֶת־בְּצֵקוֹ טֶרֶם יֶחְמָץ מִשְׁאֲרֹתָם צְרֻרֹת בְּשִׂמְלֹתָם עַל־שִׁכְמָֽם ׃ Lematy: וַיִּשָּׂא (5375); הָעָם (5971); אֶת (853); בְּצֵקוֹ (1217); טֶרֶם (2962); יֶחְמָץ (2556); מִשְׁאֲרֹתָם (4863); צְרֻרֹת (6887); בְּשִׂמְלֹתָם (8071); עַל (5921); שִׁכְמָֽם (7926)."
+    },
+    {
+      "id": "orig.EXO.12.35",
+      "verseNumber": 35,
+      "text": "וּבְנֵי־יִשְׂרָאֵל עָשׂוּ כִּדְבַר מֹשֶׁה וַֽיִּשְׁאֲלוּ מִמִּצְרַיִם כְּלֵי־כֶסֶף וּכְלֵי זָהָב וּשְׂמָלֹֽת ׃ Lematy: וּבְנֵי (1121); יִשְׂרָאֵל (3478); עָשׂוּ (6213); כִּדְבַר (1697); מֹשֶׁה (4872); וַֽיִּשְׁאֲלוּ (7592); מִמִּצְרַיִם (4714); כְּלֵי (3627); כֶסֶף (3701); וּכְלֵי (3627); זָהָב (2091); וּשְׂמָלֹֽת (8071)."
+    },
+    {
+      "id": "orig.EXO.12.36",
+      "verseNumber": 36,
+      "text": "וַֽיהוָה נָתַן אֶת־חֵן הָעָם בְּעֵינֵי מִצְרַיִם וַיַּשְׁאִלוּם וַֽיְנַצְּלוּ אֶת־מִצְרָֽיִם ׃ Lematy: וַֽיהוָה (3068); נָתַן (5414); אֶת (853); חֵן (2580); הָעָם (5971); בְּעֵינֵי (5869); מִצְרַיִם (4714); וַיַּשְׁאִלוּם (7592); וַֽיְנַצְּלוּ (5337); אֶת (853); מִצְרָֽיִם (4714)."
+    },
+    {
+      "id": "orig.EXO.12.37",
+      "verseNumber": 37,
+      "text": "וַיִּסְעוּ בְנֵֽי־יִשְׂרָאֵל מֵרַעְמְסֵס סֻכֹּתָה כְּשֵׁשׁ־מֵאוֹת אֶלֶף רַגְלִי הַגְּבָרִים לְבַד מִטָּֽף ׃ Lematy: וַיִּסְעוּ (5265); בְנֵֽי (1121); יִשְׂרָאֵל (3478); מֵרַעְמְסֵס (7486); סֻכֹּתָה (5523); כְּשֵׁשׁ (8337); מֵאוֹת (3967); אֶלֶף (505); רַגְלִי (7273); הַגְּבָרִים (1397); לְבַד (905); מִטָּֽף (2945)."
+    },
+    {
+      "id": "orig.EXO.12.38",
+      "verseNumber": 38,
+      "text": "וְגַם־עֵרֶב רַב עָלָה אִתָּם וְצֹאן וּבָקָר מִקְנֶה כָּבֵד מְאֹֽד ׃ Lematy: וְגַם (1571); עֵרֶב (6154); רַב (7227); עָלָה (5927); אִתָּם (854); וְצֹאן (6629); וּבָקָר (1241); מִקְנֶה (4735); כָּבֵד (3515); מְאֹֽד (3966)."
+    },
+    {
+      "id": "orig.EXO.12.39",
+      "verseNumber": 39,
+      "text": "וַיֹּאפוּ אֶת־הַבָּצֵק אֲשֶׁר הוֹצִיאוּ מִמִּצְרַיִם עֻגֹת מַצּוֹת כִּי לֹא חָמֵץ כִּֽי־גֹרְשׁוּ מִמִּצְרַיִם וְלֹא יָֽכְלוּ לְהִתְמַהְמֵהַּ וְגַם־צֵדָה לֹא־עָשׂוּ לָהֶֽם ׃ Lematy: וַיֹּאפוּ (644); אֶת (853); הַבָּצֵק (1217); אֲשֶׁר (834); הוֹצִיאוּ (3318); מִמִּצְרַיִם (4714); עֻגֹת (5692); מַצּוֹת (4682); כִּי (3588); לֹא (3808); חָמֵץ (2556); כִּֽי (3588); גֹרְשׁוּ (1644); מִמִּצְרַיִם (4714); וְלֹא (3808); יָֽכְלוּ (3201); לְהִתְמַהְמֵהַּ (4102); וְגַם (1571); צֵדָה (6720); לֹא (3808); עָשׂוּ (6213)."
+    },
+    {
+      "id": "orig.EXO.12.40",
+      "verseNumber": 40,
+      "text": "וּמוֹשַׁב בְּנֵי יִשְׂרָאֵל אֲשֶׁר יָשְׁבוּ בְּמִצְרָיִם שְׁלֹשִׁים שָׁנָה וְאַרְבַּע מֵאוֹת שָׁנָֽה ׃ Lematy: וּמוֹשַׁב (4186); בְּנֵי (1121); יִשְׂרָאֵל (3478); אֲשֶׁר (834); יָשְׁבוּ (3427); בְּמִצְרָיִם (4714); שְׁלֹשִׁים (7970); שָׁנָה (8141); וְאַרְבַּע (702); מֵאוֹת (3967); שָׁנָֽה (8141)."
+    },
+    {
+      "id": "orig.EXO.12.41",
+      "verseNumber": 41,
+      "text": "וַיְהִי מִקֵּץ שְׁלֹשִׁים שָׁנָה וְאַרְבַּע מֵאוֹת שָׁנָה וַיְהִי בְּעֶצֶם הַיּוֹם הַזֶּה יָֽצְאוּ כָּל־צִבְאוֹת יְהוָה מֵאֶרֶץ מִצְרָֽיִם ׃ Lematy: וַיְהִי (1961); מִקֵּץ (7093); שְׁלֹשִׁים (7970); שָׁנָה (8141); וְאַרְבַּע (702); מֵאוֹת (3967); שָׁנָה (8141); וַיְהִי (1961); בְּעֶצֶם (6106); הַיּוֹם (3117); הַזֶּה (2088); יָֽצְאוּ (3318); כָּל (3605); צִבְאוֹת (6635); יְהוָה (3068); מֵאֶרֶץ (776); מִצְרָֽיִם (4714)."
+    },
+    {
+      "id": "orig.EXO.12.42",
+      "verseNumber": 42,
+      "text": "לֵיל שִׁמֻּרִים הוּא לַֽיהוָה לְהוֹצִיאָם מֵאֶרֶץ מִצְרָיִם הֽוּא־הַלַּיְלָה הַזֶּה לַֽיהוָה שִׁמֻּרִים לְכָל־בְּנֵי יִשְׂרָאֵל לְדֹרֹתָֽם ׃ Lematy: לֵיל (3915); שִׁמֻּרִים (8107); הוּא (1931); לַֽיהוָה (3068); לְהוֹצִיאָם (3318); מֵאֶרֶץ (776); מִצְרָיִם (4714); הֽוּא (1931); הַלַּיְלָה (3915); הַזֶּה (2088); לַֽיהוָה (3068); שִׁמֻּרִים (8107); לְכָל (3605); בְּנֵי (1121); יִשְׂרָאֵל (3478); לְדֹרֹתָֽם (1755)."
+    },
+    {
+      "id": "orig.EXO.12.43",
+      "verseNumber": 43,
+      "text": "וַיֹּאמֶר יְהוָה אֶל־מֹשֶׁה וְאַהֲרֹן זֹאת חֻקַּת הַפָּסַח כָּל־בֶּן־נֵכָר לֹא־יֹאכַל בּֽוֹ ׃ Lematy: וַיֹּאמֶר (559); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); וְאַהֲרֹן (175); זֹאת (2063); חֻקַּת (2708); הַפָּסַח (6453); כָּל (3605); בֶּן (1121); נֵכָר (5236); לֹא (3808); יֹאכַל (398)."
+    },
+    {
+      "id": "orig.EXO.12.44",
+      "verseNumber": 44,
+      "text": "וְכָל־עֶבֶד אִישׁ מִקְנַת־כָּסֶף וּמַלְתָּה אֹתוֹ אָז יֹאכַל בּֽוֹ ׃ Lematy: וְכָל (3605); עֶבֶד (5650); אִישׁ (376); מִקְנַת (4736); כָּסֶף (3701); וּמַלְתָּה (4135); אֹתוֹ (853); אָז (227); יֹאכַל (398)."
+    },
+    {
+      "id": "orig.EXO.12.45",
+      "verseNumber": 45,
+      "text": "תּוֹשָׁב וְשָׂכִיר לֹא־יֹאכַל־בּֽוֹ ׃ Lematy: תּוֹשָׁב (8453); וְשָׂכִיר (7916); לֹא (3808); יֹאכַל (398)."
+    },
+    {
+      "id": "orig.EXO.12.46",
+      "verseNumber": 46,
+      "text": "בְּבַיִת אֶחָד יֵאָכֵל לֹא־תוֹצִיא מִן־הַבַּיִת מִן־הַבָּשָׂר חוּצָה וְעֶצֶם לֹא תִשְׁבְּרוּ־בֽוֹ ׃ Lematy: בְּבַיִת (1004); אֶחָד (259); יֵאָכֵל (398); לֹא (3808); תוֹצִיא (3318); מִן (4480); הַבַּיִת (1004); מִן (4480); הַבָּשָׂר (1320); חוּצָה (2351); וְעֶצֶם (6106); לֹא (3808); תִשְׁבְּרוּ (7665)."
+    },
+    {
+      "id": "orig.EXO.12.47",
+      "verseNumber": 47,
+      "text": "כָּל־עֲדַת יִשְׂרָאֵל יַעֲשׂוּ אֹתֽוֹ ׃ Lematy: כָּל (3605); עֲדַת (5712); יִשְׂרָאֵל (3478); יַעֲשׂוּ (6213); אֹתֽוֹ (853)."
+    },
+    {
+      "id": "orig.EXO.12.48",
+      "verseNumber": 48,
+      "text": "וְכִֽי־יָגוּר אִתְּךָ גֵּר וְעָשָׂה פֶסַח לַיהוָה הִמּוֹל לוֹ כָל־זָכָר וְאָז יִקְרַב לַעֲשֹׂתוֹ וְהָיָה כְּאֶזְרַח הָאָרֶץ וְכָל־עָרֵל לֹֽא־יֹאכַל בּֽוֹ ׃ Lematy: וְכִֽי (3588); יָגוּר (1481); אִתְּךָ (854); גֵּר (1616); וְעָשָׂה (6213); פֶסַח (6453); לַיהוָה (3068); הִמּוֹל (4135); כָל (3605); זָכָר (2145); וְאָז (227); יִקְרַב (7126); לַעֲשֹׂתוֹ (6213); וְהָיָה (1961); כְּאֶזְרַח (249); הָאָרֶץ (776); וְכָל (3605); עָרֵל (6189); לֹֽא (3808); יֹאכַל (398)."
+    },
+    {
+      "id": "orig.EXO.12.49",
+      "verseNumber": 49,
+      "text": "תּוֹרָה אַחַת יִהְיֶה לָֽאֶזְרָח וְלַגֵּר הַגָּר בְּתוֹכְכֶֽם ׃ Lematy: תּוֹרָה (8451); אַחַת (259); יִהְיֶה (1961); לָֽאֶזְרָח (249); וְלַגֵּר (1616); הַגָּר (1481); בְּתוֹכְכֶֽם (8432)."
+    },
+    {
+      "id": "orig.EXO.12.50",
+      "verseNumber": 50,
+      "text": "וַיַּֽעֲשׂוּ כָּל־בְּנֵי יִשְׂרָאֵל כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה וְאֶֽת־אַהֲרֹן כֵּן עָשֽׂוּ ׃ Lematy: וַיַּֽעֲשׂוּ (6213); כָּל (3605); בְּנֵי (1121); יִשְׂרָאֵל (3478); כַּאֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); אֶת (853); מֹשֶׁה (4872); וְאֶֽת (853); אַהֲרֹן (175); כֵּן (3651); עָשֽׂוּ (6213)."
+    },
+    {
+      "id": "orig.EXO.12.51",
+      "verseNumber": 51,
+      "text": "וַיְהִי בְּעֶצֶם הַיּוֹם הַזֶּה הוֹצִיא יְהוָה אֶת־בְּנֵי יִשְׂרָאֵל מֵאֶרֶץ מִצְרַיִם עַל־צִבְאֹתָֽם ׃ Lematy: וַיְהִי (1961); בְּעֶצֶם (6106); הַיּוֹם (3117); הַזֶּה (2088); הוֹצִיא (3318); יְהוָה (3068); אֶת (853); בְּנֵי (1121); יִשְׂרָאֵל (3478); מֵאֶרֶץ (776); מִצְרַיִם (4714); עַל (5921); צִבְאֹתָֽם (6635)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.EXO.12.1",
+      "title": "Warstwa Głębia",
+      "text": "Porządek rozdziału: pierwszy miesiąc roku → baranek dziesiątego dnia i zabicie go czternastego dnia o zmierzchu → krew na odrzwiach i nadprożu → mięso pieczone w ogniu z przaśnikami i gorzkimi ziołami → PAN przejdzie przez ziemię egipską → pamiątka, święto i przaśniki → Mojżesz przekazuje polecenie starszym → hizop i krew w misie → pytanie synów o służbę → o północy uderzenie pierworodnych → wyjście w pośpiechu → Ramzes i Sukkot, około sześćset tysięcy pieszych mężczyzn → czterysta trzydzieści lat → noc czuwania → ustawa Paschy → wyprowadzenie według zastępów. שֶׂה oddano jako „baranek”, choć słowo obejmuje drobne bydło i werset piąty dopuszcza owce albo kozy — karta decyzji. מַצּוֹת oddano jako „przaśniki”, a שְׂאֹר / חָמֵץ / מַחְמֶצֶת jako „zakwas / kwaszone”, z zachowaniem rozróżnienia między zakwasem a tym, co kwaszone. עֲבֹדָה oddano jako „służba” (wersety dwudziesty piąty–dwudziesty siódmy), także w pytaniu synów; to samo słowo stoi w tle służby PANU w wersecie trzydziestym pierwszym. בְּעֶצֶם הַיּוֹם הַזֶּה oddano jako „w tym właśnie dniu”, z zachowaniem nacisku hebrajskiego zwrotu. צִבְאוֹת oddano jako „zastępy” — zastępy Izraela i zastępy PANA — bez zamiany na współczesne określenie wojskowe. גֵּר oddano jako „przybysz”, a אֶזְרַח jako „urodzony w kraju”; jedno prawo dla obu zachowane wprost w wersecie czterdziestym dziewiątym. חֶסֶד nie występuje w tym rozdziale; אַשְׁרֵי również nie występuje; מַלְאָךְ również nie występuje — w wersecie dwudziestym trzecim występuje הַמַּשְׁחִית, „Niszczyciel”, a nie מַלְאָךְ. Karty decyzji פֶּסַח (wersety jedenasty, dwudziesty pierwszy, dwudziesty siódmy, czterdziesty trzeci i czterdziesty ósmy). A) „Pascha” (rekomenduję; ustalona polska nazwa święta i ofiary, spójna z czasownikiem פָּסַח „ominął”) czy B) transkrypcja „Pesach” z objaśnieniem przy pierwszym wystąpieniu? Status: YELLOW. שֶׂה (wersety trzeci–piąty). A) „baranek” (rekomenduję; polska tradycja, choć werset piąty dopuszcza owce albo kozy) czy B) „sztuka drobnego bydła” (dokładniejsze zakresowo, lecz ciężkie w narracji o krwi i mięsie)? Status: YELLOW. בֵּין הָעַרְבָּיִם (werset szósty). A) „o zmierzchu” (rekomenduję; dosłownie „między wieczorami”) czy B) „między wieczorami” z objaśnieniem w warstwie Głębi? Status: YELLOW. הַמְּזוּזֹת (wersety siódmy, dwudziesty drugi i dwudziesty trzeci). A) „odrzwia” (rekomenduję; pionowe elementy futryny drzwi) czy B) „słupki drzwi” czy C) transkrypcja „mezuzy” (może mylić z późniejszym przedmiotem na drzwiach)? Status: YELLOW. חֻקַּת עוֹלָם (wersety czternasty i siedemnasty). A) „ustawa wieczna” (rekomenduję) czy B) „ustawa na wieki” czy C) „wieczysty przepis”? Status: YELLOW. הַמַּשְׁחִית (werset dwudziesty trzeci; por. לְמַשְׁחִית w wersecie trzynastym). A) „Niszczyciel” wielką literą (rekomenduję; określony wykonawca uderzenia, któremu PAN nie pozwala wejść) czy B) „niszczyciel” małą literą czy C) „plaga niszcząca” także w wersecie dwudziestym trzecim? Status: YELLOW. עֵרֶב רַב (werset trzydziesty ósmy). A) „liczna mieszanina” (rekomenduję; bez rozstrzygania składu tej grupy) czy B) „wielki tłum różnego ludu” czy C) „liczne pospólstwo” (nacechowane ujemnie)? Status: YELLOW. לֵיל שִׁמֻּרִים (werset czterdziesty drugi). A) „noc czuwania” (rekomenduję; שִׁמֻּרִים od strzeżenia/czuwania) czy B) „noc strzeżenia” czy C) „noc, w której PAN czuwał” (dopisuje podmiot wprost)? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Exod.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 51; wersety Przekładu: 51; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.EXO.12.1",
+      "title": "Osobiście",
+      "text": "Rozważanie osobiste i modlitwa są odrębne od tekstu biblijnego i nie mają statusu natchnionego Pisma. Materiał refleksyjny, nie tekst Pisma Świętego. Rozdział dwunasty łączy krew baranka na odrzwiach, pośpiech wyjścia i pamięć przekazywaną synom. Bóg wyprowadza Swój lud w tym właśnie dniu, a noc czuwania staje się pamiątką dla pokoleń. Pytania: Czy jestem gotowy wyjść, gdy Bóg woła, z przepasanymi biodrami i laską w ręce? Czy przekazuję dzieciom i bliskim, co Bóg uczynił? Czy czuwam w noc, w której Bóg działa? Gest na dziś: opowiedz komuś bliskiemu jedno konkretne dzieło Boga w twoim życiu i podziękuj Mu za nie. Modlitwa: PANIE, który wyprowadziłeś Swój lud z ziemi egipskiej, naucz mnie czuwać, pamiętać i iść za Tobą bez ociągania. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

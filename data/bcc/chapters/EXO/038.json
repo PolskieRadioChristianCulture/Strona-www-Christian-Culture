@@ -1,0 +1,471 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "EXO",
+  "slug": "wyjscia",
+  "bookName": "Druga Księga Mojżeszowa",
+  "shortRef": "Wj 38",
+  "chapter": 38,
+  "chapterTitle": "Druga Księga Mojżeszowa — Rozdział 38",
+  "expectedVerseCount": 31,
+  "edition": "bcc-pl",
+  "revision": "0.10.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-EXO-LEV-50"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/2-mojzeszowa/38/) po weryfikacji i rozmieszczeniu śródtytułów. Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Ołtarz całopalenia",
+      "startVerse": 1,
+      "endVerse": 7
+    },
+    {
+      "title": "Kadź",
+      "startVerse": 8,
+      "endVerse": 8
+    },
+    {
+      "title": "Dziedziniec",
+      "startVerse": 9,
+      "endVerse": 20
+    },
+    {
+      "title": "Rachunek przybytku świadectwa",
+      "startVerse": 21,
+      "endVerse": 31
+    }
+  ],
+  "verses": [
+    {
+      "id": "EXO.38.1",
+      "number": 1,
+      "text": "I zrobił ołtarz całopalenia z drewna akacjowego: pięć łokci jego długość i pięć łokci jego szerokość, czworokątny, i trzy łokcie jego wysokość.",
+      "sourceRefs": [
+        "orig.EXO.38.1"
+      ]
+    },
+    {
+      "id": "EXO.38.2",
+      "number": 2,
+      "text": "I zrobił jego rogi na jego czterech narożnikach; z niego samego były jego rogi, i powlókł go miedzią.",
+      "sourceRefs": [
+        "orig.EXO.38.2"
+      ]
+    },
+    {
+      "id": "EXO.38.3",
+      "number": 3,
+      "text": "I zrobił wszystkie naczynia ołtarza: garnki, łopatki, czasze, widełki i naczynia na ogień; wszystkie jego naczynia zrobił z miedzi.",
+      "sourceRefs": [
+        "orig.EXO.38.3"
+      ]
+    },
+    {
+      "id": "EXO.38.4",
+      "number": 4,
+      "text": "I zrobił dla ołtarza kratę, dzieło sieci, z miedzi, poniżej jego listwy od dołu aż do jego połowy.",
+      "sourceRefs": [
+        "orig.EXO.38.4"
+      ]
+    },
+    {
+      "id": "EXO.38.5",
+      "number": 5,
+      "text": "I odlał cztery pierścienie na czterech końcach kraty z miedzi jako uchwyty dla drążków.",
+      "sourceRefs": [
+        "orig.EXO.38.5"
+      ]
+    },
+    {
+      "id": "EXO.38.6",
+      "number": 6,
+      "text": "I zrobił drążki z drewna akacjowego i powlókł je miedzią.",
+      "sourceRefs": [
+        "orig.EXO.38.6"
+      ]
+    },
+    {
+      "id": "EXO.38.7",
+      "number": 7,
+      "text": "I wprowadził drążki w pierścienie po bokach ołtarza, aby go na nich nosić; pusty w środku, z desek, zrobił go.",
+      "sourceRefs": [
+        "orig.EXO.38.7"
+      ]
+    },
+    {
+      "id": "EXO.38.8",
+      "number": 8,
+      "text": "I zrobił kadź z miedzi i jej podstawę z miedzi, ze zwierciadeł służących kobiet, które służyły u wejścia do namiotu spotkania.",
+      "sourceRefs": [
+        "orig.EXO.38.8"
+      ]
+    },
+    {
+      "id": "EXO.38.9",
+      "number": 9,
+      "text": "I zrobił dziedziniec: po stronie południowej, ku południowi, zasłony dziedzińca ze skręconego lnu, sto łokci.",
+      "sourceRefs": [
+        "orig.EXO.38.9"
+      ]
+    },
+    {
+      "id": "EXO.38.10",
+      "number": 10,
+      "text": "Ich słupów było dwadzieścia i ich podstaw dwadzieścia, z miedzi; haczyki słupów i ich obręcze były ze srebra.",
+      "sourceRefs": [
+        "orig.EXO.38.10"
+      ]
+    },
+    {
+      "id": "EXO.38.11",
+      "number": 11,
+      "text": "I po stronie północnej sto łokci; ich słupów było dwadzieścia i ich podstaw dwadzieścia, z miedzi; haczyki słupów i ich obręcze były ze srebra.",
+      "sourceRefs": [
+        "orig.EXO.38.11"
+      ]
+    },
+    {
+      "id": "EXO.38.12",
+      "number": 12,
+      "text": "I po stronie zachodniej zasłony na pięćdziesiąt łokci; ich słupów było dziesięć i ich podstaw dziesięć; haczyki słupów i ich obręcze były ze srebra.",
+      "sourceRefs": [
+        "orig.EXO.38.12"
+      ]
+    },
+    {
+      "id": "EXO.38.13",
+      "number": 13,
+      "text": "I po stronie wschodniej, ku wschodowi, pięćdziesiąt łokci.",
+      "sourceRefs": [
+        "orig.EXO.38.13"
+      ]
+    },
+    {
+      "id": "EXO.38.14",
+      "number": 14,
+      "text": "Zasłony na piętnaście łokci na jednym skrzydle; ich słupów było trzy i ich podstaw trzy.",
+      "sourceRefs": [
+        "orig.EXO.38.14"
+      ]
+    },
+    {
+      "id": "EXO.38.15",
+      "number": 15,
+      "text": "I na drugim skrzydle, z tej strony i z tamtej strony bramy dziedzińca, zasłony na piętnaście łokci; ich słupów było trzy i ich podstaw trzy.",
+      "sourceRefs": [
+        "orig.EXO.38.15"
+      ]
+    },
+    {
+      "id": "EXO.38.16",
+      "number": 16,
+      "text": "Wszystkie zasłony dziedzińca dokoła były ze skręconego lnu.",
+      "sourceRefs": [
+        "orig.EXO.38.16"
+      ]
+    },
+    {
+      "id": "EXO.38.17",
+      "number": 17,
+      "text": "A podstawy słupów były z miedzi, haczyki słupów i ich obręcze ze srebra, i pokrycie ich wierzchołków ze srebra; i one, wszystkie słupy dziedzińca, były połączone obręczami ze srebra.",
+      "sourceRefs": [
+        "orig.EXO.38.17"
+      ]
+    },
+    {
+      "id": "EXO.38.18",
+      "number": 18,
+      "text": "A zasłona wejściowa bramy dziedzińca była robotą hafciarza, z błękitnej purpury, czerwonej purpury, karmazynu i skręconego lnu; dwadzieścia łokci długości i wysokość, w szerokości, pięć łokci, odpowiednio do zasłon dziedzińca.",
+      "sourceRefs": [
+        "orig.EXO.38.18"
+      ]
+    },
+    {
+      "id": "EXO.38.19",
+      "number": 19,
+      "text": "I ich słupów było cztery i ich podstaw cztery, z miedzi; ich haczyki były ze srebra, a pokrycie ich wierzchołków i ich obręcze ze srebra.",
+      "sourceRefs": [
+        "orig.EXO.38.19"
+      ]
+    },
+    {
+      "id": "EXO.38.20",
+      "number": 20,
+      "text": "A wszystkie kołki przybytku i dziedzińca dokoła były z miedzi.",
+      "sourceRefs": [
+        "orig.EXO.38.20"
+      ]
+    },
+    {
+      "id": "EXO.38.21",
+      "number": 21,
+      "text": "Oto spis przybytku, przybytku świadectwa, który został sporządzony na polecenie Mojżesza, jako służba Lewitów, pod ręką Itamara, syna Aarona, kapłana.",
+      "sourceRefs": [
+        "orig.EXO.38.21"
+      ]
+    },
+    {
+      "id": "EXO.38.22",
+      "number": 22,
+      "text": "A Becalel, syn Uriego, syna Chura, z plemienia Judy, zrobił wszystko, co PAN nakazał Mojżeszowi.",
+      "sourceRefs": [
+        "orig.EXO.38.22"
+      ]
+    },
+    {
+      "id": "EXO.38.23",
+      "number": 23,
+      "text": "A z nim był Oholiab, syn Achisamaka, z plemienia Dana, rzemieślnik, artysta i hafciarz w błękitnej purpurze, czerwonej purpurze, karmazynie i lnie.",
+      "sourceRefs": [
+        "orig.EXO.38.23"
+      ]
+    },
+    {
+      "id": "EXO.38.24",
+      "number": 24,
+      "text": "Całe złoto użyte do pracy, we wszelkiej pracy świętej, złoto ofiary kołysanej, wynosiło dwadzieścia dziewięć talentów i siedemset trzydzieści sykli według sykla świątynnego.",
+      "sourceRefs": [
+        "orig.EXO.38.24"
+      ]
+    },
+    {
+      "id": "EXO.38.25",
+      "number": 25,
+      "text": "A srebro spisu zgromadzenia wynosiło sto talentów i tysiąc siedemset siedemdziesiąt pięć sykli według sykla świątynnego:",
+      "sourceRefs": [
+        "orig.EXO.38.25"
+      ]
+    },
+    {
+      "id": "EXO.38.26",
+      "number": 26,
+      "text": "beka na głowę, połowa sykla według sykla świątynnego, od każdego, kto przeszedł do spisu, od dwudziestego roku życia wzwyż, spośród sześćset trzy tysiące pięciuset pięćdziesięciu.",
+      "sourceRefs": [
+        "orig.EXO.38.26"
+      ]
+    },
+    {
+      "id": "EXO.38.27",
+      "number": 27,
+      "text": "I sto talentów srebra poszło na odlanie podstaw świętych i podstaw zasłony: sto podstaw na sto talentów, talent na podstawę.",
+      "sourceRefs": [
+        "orig.EXO.38.27"
+      ]
+    },
+    {
+      "id": "EXO.38.28",
+      "number": 28,
+      "text": "A z tysiąca siedmiuset siedemdziesięciu pięciu zrobił haczyki dla słupów, pokrył ich wierzchołki i połączył je obręczami.",
+      "sourceRefs": [
+        "orig.EXO.38.28"
+      ]
+    },
+    {
+      "id": "EXO.38.29",
+      "number": 29,
+      "text": "A miedź ofiary kołysanej wynosiła siedemdziesiąt talentów i dwa tysiące czterysta sykli.",
+      "sourceRefs": [
+        "orig.EXO.38.29"
+      ]
+    },
+    {
+      "id": "EXO.38.30",
+      "number": 30,
+      "text": "I zrobił z niej podstawy wejścia do namiotu spotkania, ołtarz z miedzi i kratę z miedzi, która do niego należała, oraz wszystkie naczynia ołtarza,",
+      "sourceRefs": [
+        "orig.EXO.38.30"
+      ]
+    },
+    {
+      "id": "EXO.38.31",
+      "number": 31,
+      "text": "i podstawy dziedzińca dokoła, i podstawy bramy dziedzińca, i wszystkie kołki przybytku, i wszystkie kołki dziedzińca dokoła.",
+      "sourceRefs": [
+        "orig.EXO.38.31"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.EXO.38.1",
+      "verseNumber": 1,
+      "text": "וַיַּעַשׂ אֶת־מִזְבַּח הָעֹלָה עֲצֵי שִׁטִּים חָמֵשׁ אַמּוֹת אָרְכּוֹ וְחָֽמֵשׁ־אַמּוֹת רָחְבּוֹ רָבוּעַ וְשָׁלֹשׁ אַמּוֹת קֹמָתֽוֹ ׃ Lematy: וַיַּעַשׂ (6213); אֶת (853); מִזְבַּח (4196); הָעֹלָה (5930); עֲצֵי (6086); שִׁטִּים (7848); חָמֵשׁ (2568); אַמּוֹת (520); אָרְכּוֹ (753); וְחָֽמֵשׁ (2568); אַמּוֹת (520); רָחְבּוֹ (7341); רָבוּעַ (7251); וְשָׁלֹשׁ (7969); אַמּוֹת (520); קֹמָתֽוֹ (6967)."
+    },
+    {
+      "id": "orig.EXO.38.2",
+      "verseNumber": 2,
+      "text": "וַיַּעַשׂ קַרְנֹתָיו עַל אַרְבַּע פִּנֹּתָיו מִמֶּנּוּ הָיוּ קַרְנֹתָיו וַיְצַף אֹתוֹ נְחֹֽשֶׁת ׃ Lematy: וַיַּעַשׂ (6213); קַרְנֹתָיו (7161); עַל (5921); אַרְבַּע (702); פִּנֹּתָיו (6438); מִמֶּנּוּ (4480); הָיוּ (1961); קַרְנֹתָיו (7161); וַיְצַף (6823); אֹתוֹ (853); נְחֹֽשֶׁת (5178)."
+    },
+    {
+      "id": "orig.EXO.38.3",
+      "verseNumber": 3,
+      "text": "וַיַּעַשׂ אֶֽת־כָּל־כְּלֵי הַמִּזְבֵּחַ אֶת־הַסִּירֹת וְאֶת־הַיָּעִים וְאֶת־הַמִּזְרָקֹת אֶת־הַמִּזְלָגֹת וְאֶת־הַמַּחְתֹּת כָּל־כֵּלָיו עָשָׂה נְחֹֽשֶׁת ׃ Lematy: וַיַּעַשׂ (6213); אֶֽת (853); כָּל (3605); כְּלֵי (3627); הַמִּזְבֵּחַ (4196); אֶת (853); הַסִּירֹת (5518); וְאֶת (853); הַיָּעִים (3257); וְאֶת (853); הַמִּזְרָקֹת (4219); אֶת (853); הַמִּזְלָגֹת (4207); וְאֶת (853); הַמַּחְתֹּת (4289); כָּל (3605); כֵּלָיו (3627); עָשָׂה (6213); נְחֹֽשֶׁת (5178)."
+    },
+    {
+      "id": "orig.EXO.38.4",
+      "verseNumber": 4,
+      "text": "וַיַּעַשׂ לַמִּזְבֵּחַ מִכְבָּר מַעֲשֵׂה רֶשֶׁת נְחֹשֶׁת תַּחַת כַּרְכֻּבּוֹ מִלְּמַטָּה עַד־חֶצְיֽוֹ ׃ Lematy: וַיַּעַשׂ (6213); לַמִּזְבֵּחַ (4196); מִכְבָּר (4345); מַעֲשֵׂה (4639); רֶשֶׁת (7568); נְחֹשֶׁת (5178); תַּחַת (8478); כַּרְכֻּבּוֹ (3749); מִלְּמַטָּה (4295); עַד (5704); חֶצְיֽוֹ (2677)."
+    },
+    {
+      "id": "orig.EXO.38.5",
+      "verseNumber": 5,
+      "text": "וַיִּצֹק אַרְבַּע טַבָּעֹת בְּאַרְבַּע הַקְּצָוֺת לְמִכְבַּר הַנְּחֹשֶׁת בָּתִּים לַבַּדִּֽים ׃ Lematy: וַיִּצֹק (3332); אַרְבַּע (702); טַבָּעֹת (2885); בְּאַרְבַּע (702); הַקְּצָוֺת (7117); לְמִכְבַּר (4345); הַנְּחֹשֶׁת (5178); בָּתִּים (1004); לַבַּדִּֽים (905)."
+    },
+    {
+      "id": "orig.EXO.38.6",
+      "verseNumber": 6,
+      "text": "וַיַּעַשׂ אֶת־הַבַּדִּים עֲצֵי שִׁטִּים וַיְצַף אֹתָם נְחֹֽשֶׁת ׃ Lematy: וַיַּעַשׂ (6213); אֶת (853); הַבַּדִּים (905); עֲצֵי (6086); שִׁטִּים (7848); וַיְצַף (6823); אֹתָם (853); נְחֹֽשֶׁת (5178)."
+    },
+    {
+      "id": "orig.EXO.38.7",
+      "verseNumber": 7,
+      "text": "וַיָּבֵא אֶת־הַבַּדִּים בַּטַּבָּעֹת עַל צַלְעֹת הַמִּזְבֵּחַ לָשֵׂאת אֹתוֹ בָּהֶם נְבוּב לֻחֹת עָשָׂה אֹתֽוֹ ׃ ס Lematy: וַיָּבֵא (935); אֶת (853); הַבַּדִּים (905); בַּטַּבָּעֹת (2885); עַל (5921); צַלְעֹת (6763); הַמִּזְבֵּחַ (4196); לָשֵׂאת (5375); אֹתוֹ (853); נְבוּב (5014); לֻחֹת (3871); עָשָׂה (6213); אֹתֽוֹ (853)."
+    },
+    {
+      "id": "orig.EXO.38.8",
+      "verseNumber": 8,
+      "text": "וַיַּעַשׂ אֵת הַכִּיּוֹר נְחֹשֶׁת וְאֵת כַּנּוֹ נְחֹשֶׁת בְּמַרְאֹת הַצֹּבְאֹת אֲשֶׁר צָֽבְאוּ פֶּתַח אֹהֶל מוֹעֵֽד ׃ ס Lematy: וַיַּעַשׂ (6213); אֵת (853); הַכִּיּוֹר (3595); נְחֹשֶׁת (5178); וְאֵת (853); כַּנּוֹ (3653); נְחֹשֶׁת (5178); בְּמַרְאֹת (4759); הַצֹּבְאֹת (6633); אֲשֶׁר (834); צָֽבְאוּ (6633); פֶּתַח (6607); אֹהֶל (168); מוֹעֵֽד (4150)."
+    },
+    {
+      "id": "orig.EXO.38.9",
+      "verseNumber": 9,
+      "text": "וַיַּעַשׂ אֶת־הֶחָצֵר לִפְאַת ׀ נֶגֶב תֵּימָנָה קַלְעֵי הֶֽחָצֵר שֵׁשׁ מָשְׁזָר מֵאָה בָּאַמָּֽה ׃ Lematy: וַיַּעַשׂ (6213); אֶת (853); הֶחָצֵר (2691); לִפְאַת (6285); נֶגֶב (5045); תֵּימָנָה (8486); קַלְעֵי (7050); הֶֽחָצֵר (2691); שֵׁשׁ (8336); מָשְׁזָר (7806); מֵאָה (3967); בָּאַמָּֽה (520)."
+    },
+    {
+      "id": "orig.EXO.38.10",
+      "verseNumber": 10,
+      "text": "עַמּוּדֵיהֶם עֶשְׂרִים וְאַדְנֵיהֶם עֶשְׂרִים נְחֹשֶׁת וָוֵי הָעַמֻּדִים וַחֲשֻׁקֵיהֶם כָּֽסֶף ׃ Lematy: עַמּוּדֵיהֶם (5982); עֶשְׂרִים (6242); וְאַדְנֵיהֶם (134); עֶשְׂרִים (6242); נְחֹשֶׁת (5178); וָוֵי (2053); הָעַמֻּדִים (5982); וַחֲשֻׁקֵיהֶם (2838); כָּֽסֶף (3701)."
+    },
+    {
+      "id": "orig.EXO.38.11",
+      "verseNumber": 11,
+      "text": "וְלִפְאַת צָפוֹן מֵאָה בָֽאַמָּה עַמּוּדֵיהֶם עֶשְׂרִים וְאַדְנֵיהֶם עֶשְׂרִים נְחֹשֶׁת וָוֵי הָֽעַמּוּדִים וַחֲשֻׁקֵיהֶם כָּֽסֶף ׃ Lematy: וְלִפְאַת (6285); צָפוֹן (6828); מֵאָה (3967); בָֽאַמָּה (520); עַמּוּדֵיהֶם (5982); עֶשְׂרִים (6242); וְאַדְנֵיהֶם (134); עֶשְׂרִים (6242); נְחֹשֶׁת (5178); וָוֵי (2053); הָֽעַמּוּדִים (5982); וַחֲשֻׁקֵיהֶם (2838); כָּֽסֶף (3701)."
+    },
+    {
+      "id": "orig.EXO.38.12",
+      "verseNumber": 12,
+      "text": "וְלִפְאַת־יָם קְלָעִים חֲמִשִּׁים בָּֽאַמָּה עַמּוּדֵיהֶם עֲשָׂרָה וְאַדְנֵיהֶם עֲשָׂרָה וָוֵי הָעַמֻּדִים וַחֲשׁוּקֵיהֶם כָּֽסֶף ׃ Lematy: וְלִפְאַת (6285); יָם (3220); קְלָעִים (7050); חֲמִשִּׁים (2572); בָּֽאַמָּה (520); עַמּוּדֵיהֶם (5982); עֲשָׂרָה (6235); וְאַדְנֵיהֶם (134); עֲשָׂרָה (6235); וָוֵי (2053); הָעַמֻּדִים (5982); וַחֲשׁוּקֵיהֶם (2838); כָּֽסֶף (3701)."
+    },
+    {
+      "id": "orig.EXO.38.13",
+      "verseNumber": 13,
+      "text": "וְלִפְאַת קֵדְמָה מִזְרָחָה חֲמִשִּׁים אַמָּֽה ׃ Lematy: וְלִפְאַת (6285); קֵדְמָה (6924); מִזְרָחָה (4217); חֲמִשִּׁים (2572); אַמָּֽה (520)."
+    },
+    {
+      "id": "orig.EXO.38.14",
+      "verseNumber": 14,
+      "text": "קְלָעִים חֲמֵשׁ־עֶשְׂרֵה אַמָּה אֶל־הַכָּתֵף עַמּוּדֵיהֶם שְׁלֹשָׁה וְאַדְנֵיהֶם שְׁלֹשָֽׁה ׃ Lematy: קְלָעִים (7050); חֲמֵשׁ (2568); עֶשְׂרֵה (6240); אַמָּה (520); אֶל (413); הַכָּתֵף (3802); עַמּוּדֵיהֶם (5982); שְׁלֹשָׁה (7969); וְאַדְנֵיהֶם (134); שְׁלֹשָֽׁה (7969)."
+    },
+    {
+      "id": "orig.EXO.38.15",
+      "verseNumber": 15,
+      "text": "וְלַכָּתֵף הַשֵּׁנִית מִזֶּה וּמִזֶּה לְשַׁעַר הֶֽחָצֵר קְלָעִים חֲמֵשׁ עֶשְׂרֵה אַמָּה עַמֻּדֵיהֶם שְׁלֹשָׁה וְאַדְנֵיהֶם שְׁלֹשָֽׁה ׃ Lematy: וְלַכָּתֵף (3802); הַשֵּׁנִית (8145); מִזֶּה (2088); וּמִזֶּה (2088); לְשַׁעַר (8179); הֶֽחָצֵר (2691); קְלָעִים (7050); חֲמֵשׁ (2568); עֶשְׂרֵה (6240); אַמָּה (520); עַמֻּדֵיהֶם (5982); שְׁלֹשָׁה (7969); וְאַדְנֵיהֶם (134); שְׁלֹשָֽׁה (7969)."
+    },
+    {
+      "id": "orig.EXO.38.16",
+      "verseNumber": 16,
+      "text": "כָּל־קַלְעֵי הֶחָצֵר סָבִיב שֵׁשׁ מָשְׁזָֽר ׃ Lematy: כָּל (3605); קַלְעֵי (7050); הֶחָצֵר (2691); סָבִיב (5439); שֵׁשׁ (8336); מָשְׁזָֽר (7806)."
+    },
+    {
+      "id": "orig.EXO.38.17",
+      "verseNumber": 17,
+      "text": "וְהָאֲדָנִים לָֽעַמֻּדִים נְחֹשֶׁת וָוֵי הָֽעַמּוּדִים וַחֲשׁוּקֵיהֶם כֶּסֶף וְצִפּוּי רָאשֵׁיהֶם כָּסֶף וְהֵם מְחֻשָּׁקִים כֶּסֶף כֹּל עַמֻּדֵי הֶחָצֵֽר ׃ Lematy: וְהָאֲדָנִים (134); לָֽעַמֻּדִים (5982); נְחֹשֶׁת (5178); וָוֵי (2053); הָֽעַמּוּדִים (5982); וַחֲשׁוּקֵיהֶם (2838); כֶּסֶף (3701); וְצִפּוּי (6826); רָאשֵׁיהֶם (7218); כָּסֶף (3701); וְהֵם (1992); מְחֻשָּׁקִים (2836); כֶּסֶף (3701); כֹּל (3605); עַמֻּדֵי (5982); הֶחָצֵֽר (2691)."
+    },
+    {
+      "id": "orig.EXO.38.18",
+      "verseNumber": 18,
+      "text": "וּמָסַךְ שַׁעַר הֶחָצֵר מַעֲשֵׂה רֹקֵם תְּכֵלֶת וְאַרְגָּמָן וְתוֹלַעַת שָׁנִי וְשֵׁשׁ מָשְׁזָר וְעֶשְׂרִים אַמָּה אֹרֶךְ וְקוֹמָה בְרֹחַב חָמֵשׁ אַמּוֹת לְעֻמַּת קַלְעֵי הֶחָצֵֽר ׃ Lematy: וּמָסַךְ (4539); שַׁעַר (8179); הֶחָצֵר (2691); מַעֲשֵׂה (4639); רֹקֵם (7551); תְּכֵלֶת (8504); וְאַרְגָּמָן (713); וְתוֹלַעַת (8438); שָׁנִי (8144); וְשֵׁשׁ (8336); מָשְׁזָר (7806); וְעֶשְׂרִים (6242); אַמָּה (520); אֹרֶךְ (753); וְקוֹמָה (6967); בְרֹחַב (7341); חָמֵשׁ (2568); אַמּוֹת (520); לְעֻמַּת (5980); קַלְעֵי (7050); הֶחָצֵֽר (2691)."
+    },
+    {
+      "id": "orig.EXO.38.19",
+      "verseNumber": 19,
+      "text": "וְעַמֻּֽדֵיהֶם אַרְבָּעָה וְאַדְנֵיהֶם אַרְבָּעָה נְחֹשֶׁת וָוֵיהֶם כֶּסֶף וְצִפּוּי רָאשֵׁיהֶם וַחֲשֻׁקֵיהֶם כָּֽסֶף ׃ Lematy: וְעַמֻּֽדֵיהֶם (5982); אַרְבָּעָה (702); וְאַדְנֵיהֶם (134); אַרְבָּעָה (702); נְחֹשֶׁת (5178); וָוֵיהֶם (2053); כֶּסֶף (3701); וְצִפּוּי (6826); רָאשֵׁיהֶם (7218); וַחֲשֻׁקֵיהֶם (2838); כָּֽסֶף (3701)."
+    },
+    {
+      "id": "orig.EXO.38.20",
+      "verseNumber": 20,
+      "text": "וְֽכָל־הַיְתֵדֹת לַמִּשְׁכָּן וְלֶחָצֵר סָבִיב נְחֹֽשֶׁת ׃ ס Lematy: וְֽכָל (3605); הַיְתֵדֹת (3489); לַמִּשְׁכָּן (4908); וְלֶחָצֵר (2691); סָבִיב (5439); נְחֹֽשֶׁת (5178)."
+    },
+    {
+      "id": "orig.EXO.38.21",
+      "verseNumber": 21,
+      "text": "אֵלֶּה פְקוּדֵי הַמִּשְׁכָּן מִשְׁכַּן הָעֵדֻת אֲשֶׁר פֻּקַּד עַל־פִּי מֹשֶׁה עֲבֹדַת הַלְוִיִּם בְּיַד אִֽיתָמָר בֶּֽן־אַהֲרֹן הַכֹּהֵֽן ׃ Lematy: אֵלֶּה (428); פְקוּדֵי (6485); הַמִּשְׁכָּן (4908); מִשְׁכַּן (4908); הָעֵדֻת (5715); אֲשֶׁר (834); פֻּקַּד (6485); עַל (5921); פִּי (6310); מֹשֶׁה (4872); עֲבֹדַת (5656); הַלְוִיִּם (3881); בְּיַד (3027); אִֽיתָמָר (385); בֶּֽן (1121); אַהֲרֹן (175); הַכֹּהֵֽן (3548)."
+    },
+    {
+      "id": "orig.EXO.38.22",
+      "verseNumber": 22,
+      "text": "וּבְצַלְאֵל בֶּן־אוּרִי בֶן־חוּר לְמַטֵּה יְהוּדָה עָשָׂה אֵת כָּל־אֲשֶׁר־צִוָּה יְהוָה אֶת־מֹשֶֽׁה ׃ Lematy: וּבְצַלְאֵל (1212); בֶּן (1121); אוּרִי (221); בֶן (1121); חוּר (2354); לְמַטֵּה (4294); יְהוּדָה (3063); עָשָׂה (6213); אֵת (853); כָּל (3605); אֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); אֶת (853); מֹשֶֽׁה (4872)."
+    },
+    {
+      "id": "orig.EXO.38.23",
+      "verseNumber": 23,
+      "text": "וְאִתּוֹ אָהֳלִיאָב בֶּן־אֲחִיסָמָךְ לְמַטֵּה־דָן חָרָשׁ וְחֹשֵׁב וְרֹקֵם בַּתְּכֵלֶת וּבָֽאַרְגָּמָן וּבְתוֹלַעַת הַשָּׁנִי וּבַשֵּֽׁשׁ ׃ ס Lematy: וְאִתּוֹ (854); אָהֳלִיאָב (171); בֶּן (1121); אֲחִיסָמָךְ (294); לְמַטֵּה (4294); דָן (1835); חָרָשׁ (2796); וְחֹשֵׁב (2803); וְרֹקֵם (7551); בַּתְּכֵלֶת (8504); וּבָֽאַרְגָּמָן (713); וּבְתוֹלַעַת (8438); הַשָּׁנִי (8144); וּבַשֵּֽׁשׁ (8336)."
+    },
+    {
+      "id": "orig.EXO.38.24",
+      "verseNumber": 24,
+      "text": "כָּל־הַזָּהָב הֶֽעָשׂוּי לַמְּלָאכָה בְּכֹל מְלֶאכֶת הַקֹּדֶשׁ וַיְהִי ׀ זְהַב הַתְּנוּפָה תֵּשַׁע וְעֶשְׂרִים כִּכָּר וּשְׁבַע מֵאוֹת וּשְׁלֹשִׁים שֶׁקֶל בְּשֶׁקֶל הַקֹּֽדֶשׁ ׃ Lematy: כָּל (3605); הַזָּהָב (2091); הֶֽעָשׂוּי (6213); לַמְּלָאכָה (4399); בְּכֹל (3605); מְלֶאכֶת (4399); הַקֹּדֶשׁ (6944); וַיְהִי (1961); זְהַב (2091); הַתְּנוּפָה (8573); תֵּשַׁע (8672); וְעֶשְׂרִים (6242); כִּכָּר (3603); וּשְׁבַע (7651); מֵאוֹת (3967); וּשְׁלֹשִׁים (7970); שֶׁקֶל (8255); בְּשֶׁקֶל (8255); הַקֹּֽדֶשׁ (6944)."
+    },
+    {
+      "id": "orig.EXO.38.25",
+      "verseNumber": 25,
+      "text": "וְכֶסֶף פְּקוּדֵי הָעֵדָה מְאַת כִּכָּר וְאֶלֶף וּשְׁבַע מֵאוֹת וַחֲמִשָּׁה וְשִׁבְעִים שֶׁקֶל בְּשֶׁקֶל הַקֹּֽדֶשׁ ׃ Lematy: וְכֶסֶף (3701); פְּקוּדֵי (6485); הָעֵדָה (5712); מְאַת (3967); כִּכָּר (3603); וְאֶלֶף (505); וּשְׁבַע (7651); מֵאוֹת (3967); וַחֲמִשָּׁה (2568); וְשִׁבְעִים (7657); שֶׁקֶל (8255); בְּשֶׁקֶל (8255); הַקֹּֽדֶשׁ (6944)."
+    },
+    {
+      "id": "orig.EXO.38.26",
+      "verseNumber": 26,
+      "text": "בֶּקַע לַגֻּלְגֹּלֶת מַחֲצִית הַשֶּׁקֶל בְּשֶׁקֶל הַקֹּדֶשׁ לְכֹל הָעֹבֵר עַל־הַפְּקֻדִים מִבֶּן עֶשְׂרִים שָׁנָה וָמַעְלָה לְשֵׁשׁ־מֵאוֹת אֶלֶף וּשְׁלֹשֶׁת אֲלָפִים וַחֲמֵשׁ מֵאוֹת וַחֲמִשִּֽׁים ׃ Lematy: בֶּקַע (1235); לַגֻּלְגֹּלֶת (1538); מַחֲצִית (4276); הַשֶּׁקֶל (8255); בְּשֶׁקֶל (8255); הַקֹּדֶשׁ (6944); לְכֹל (3605); הָעֹבֵר (5674); עַל (5921); הַפְּקֻדִים (6485); מִבֶּן (1121); עֶשְׂרִים (6242); שָׁנָה (8141); וָמַעְלָה (4605); לְשֵׁשׁ (8337); מֵאוֹת (3967); אֶלֶף (505); וּשְׁלֹשֶׁת (7969); אֲלָפִים (505); וַחֲמֵשׁ (2568); מֵאוֹת (3967); וַחֲמִשִּֽׁים (2572)."
+    },
+    {
+      "id": "orig.EXO.38.27",
+      "verseNumber": 27,
+      "text": "וַיְהִי מְאַת כִּכַּר הַכֶּסֶף לָצֶקֶת אֵת אַדְנֵי הַקֹּדֶשׁ וְאֵת אַדְנֵי הַפָּרֹכֶת מְאַת אֲדָנִים לִמְאַת הַכִּכָּר כִּכָּר לָאָֽדֶן ׃ Lematy: וַיְהִי (1961); מְאַת (3967); כִּכַּר (3603); הַכֶּסֶף (3701); לָצֶקֶת (3332); אֵת (853); אַדְנֵי (134); הַקֹּדֶשׁ (6944); וְאֵת (853); אַדְנֵי (134); הַפָּרֹכֶת (6532); מְאַת (3967); אֲדָנִים (134); לִמְאַת (3967); הַכִּכָּר (3603); כִּכָּר (3603); לָאָֽדֶן (134)."
+    },
+    {
+      "id": "orig.EXO.38.28",
+      "verseNumber": 28,
+      "text": "וְאֶת־הָאֶלֶף וּשְׁבַע הַמֵּאוֹת וַחֲמִשָּׁה וְשִׁבְעִים עָשָׂה וָוִים לָעַמּוּדִים וְצִפָּה רָאשֵׁיהֶם וְחִשַּׁק אֹתָֽם ׃ Lematy: וְאֶת (853); הָאֶלֶף (505); וּשְׁבַע (7651); הַמֵּאוֹת (3967); וַחֲמִשָּׁה (2568); וְשִׁבְעִים (7657); עָשָׂה (6213); וָוִים (2053); לָעַמּוּדִים (5982); וְצִפָּה (6823); רָאשֵׁיהֶם (7218); וְחִשַּׁק (2836); אֹתָֽם (853)."
+    },
+    {
+      "id": "orig.EXO.38.29",
+      "verseNumber": 29,
+      "text": "וּנְחֹשֶׁת הַתְּנוּפָה שִׁבְעִים כִּכָּר וְאַלְפַּיִם וְאַרְבַּע־מֵאוֹת שָֽׁקֶל ׃ Lematy: וּנְחֹשֶׁת (5178); הַתְּנוּפָה (8573); שִׁבְעִים (7657); כִּכָּר (3603); וְאַלְפַּיִם (505); וְאַרְבַּע (702); מֵאוֹת (3967); שָֽׁקֶל (8255)."
+    },
+    {
+      "id": "orig.EXO.38.30",
+      "verseNumber": 30,
+      "text": "וַיַּעַשׂ בָּהּ אֶת־אַדְנֵי פֶּתַח אֹהֶל מוֹעֵד וְאֵת מִזְבַּח הַנְּחֹשֶׁת וְאֶת־מִכְבַּר הַנְּחֹשֶׁת אֲשֶׁר־לוֹ וְאֵת כָּל־כְּלֵי הַמִּזְבֵּֽחַ ׃ Lematy: וַיַּעַשׂ (6213); אֶת (853); אַדְנֵי (134); פֶּתַח (6607); אֹהֶל (168); מוֹעֵד (4150); וְאֵת (853); מִזְבַּח (4196); הַנְּחֹשֶׁת (5178); וְאֶת (853); מִכְבַּר (4345); הַנְּחֹשֶׁת (5178); אֲשֶׁר (834); וְאֵת (853); כָּל (3605); כְּלֵי (3627); הַמִּזְבֵּֽחַ (4196)."
+    },
+    {
+      "id": "orig.EXO.38.31",
+      "verseNumber": 31,
+      "text": "וְאֶת־אַדְנֵי הֶֽחָצֵר סָבִיב וְאֶת־אַדְנֵי שַׁעַר הֶחָצֵר וְאֵת כָּל־יִתְדֹת הַמִּשְׁכָּן וְאֶת־כָּל־יִתְדֹת הֶחָצֵר סָבִֽיב ׃ Lematy: וְאֶת (853); אַדְנֵי (134); הֶֽחָצֵר (2691); סָבִיב (5439); וְאֶת (853); אַדְנֵי (134); שַׁעַר (8179); הֶחָצֵר (2691); וְאֵת (853); כָּל (3605); יִתְדֹת (3489); הַמִּשְׁכָּן (4908); וְאֶת (853); כָּל (3605); יִתְדֹת (3489); הֶחָצֵר (2691); סָבִֽיב (5439)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.EXO.38.1",
+      "title": "Warstwa Głębia",
+      "text": "מִזְבֵּחַ הָעֹלָה — „ołtarz całopalenia” zachowuje nazwę ołtarza dziedzińca w odróżnieniu od ołtarza kadzidlanego z poprzedniego rozdziału. נְחֹשֶׁת — konsekwentnie „miedź”, choć termin może oznaczać także stop miedzi; decyzja oznaczona kartą. נְבוּב לֻחֹת — „pusty w środku, z desek” oddaje konstrukcję ołtarza bez dopowiadania szczegółów technicznych. מַרְאוֹת הַצֹּבְאוֹת — „zwierciadła służących kobiet”; ten sam rdzeń powraca w „które służyły”, więc zachowano związek między nazwą kobiet a ich służbą. אֹהֶל מוֹעֵד — „namiot spotkania” zachowuje dosłowny sens nazwy, bez zastępowania jej późniejszym określeniem świątyni. חֲשֻׁקִים — „obręcze” słupów; czasownikowa forma w dalszych wersetach oddana jako „połączone obręczami”, aby zachować ten sam obraz. מַעֲשֵׂה רֹקֵם — „robota hafciarza” przy zasłonie wejściowej, zgodnie z ustaloną terminologią. פְּקוּדֵי — „spis” i „rachunek” oddają zarówno spis osób, jak i zestawienie materiałów; w nagłówku sekcji użyto „rachunek”, w tekście zachowano „spis”. תְּנוּפָה — „ofiara kołysana” przy złocie i miedzi zachowuje nazwę sposobu ofiarowania darów. בֶּקַע — „beka” pozostawiono jako nazwę jednostki, z wyjaśnieniem z tekstu, że jest połową sykla. Karty decyzji נְחֹשֶׁת (wersety 2–8 i dalej). A) „miedź” (rekomenduję) czy B) „brąz”? Status: YELLOW. צֹבְאוֹת (werset 8). A) „służące kobiety” (rekomenduję) czy B) „kobiety pełniące służbę”? Status: YELLOW. כָּתֵף (wersety 14–15). A) „skrzydło” dziedzińca (rekomenduję) czy B) „bok” dziedzińca? Status: YELLOW. חָרָשׁ וְחֹשֵׁב (werset 23). A) „rzemieślnik, artysta” (rekomenduję) czy B) „rzemieślnik i projektant”? Status: YELLOW. שֶׁקֶל הַקֹּדֶשׁ (wersety 24–26). A) „sykl świątynny” (rekomenduję) czy B) „sykl święty”? Status: YELLOW. פְּקוּדֵי הַמִּשְׁכָּן (werset 21). A) „spis przybytku” (rekomenduję) czy B) „rachunek przybytku”? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Exod.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 31; wersety Przekładu: 31; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.EXO.38.1",
+      "title": "Osobiście",
+      "text": "Rozważanie osobiste i modlitwa są odrębne od tekstu biblijnego i nie mają statusu natchnionego Pisma. Materiał refleksyjny, nie tekst Pisma Świętego. Rozdział łączy rzemiosło z przejrzystością: obok ołtarza, kadzi i zasłon pojawia się dokładny rachunek darów wspólnoty. To przypomina, że służba Bogu obejmuje także uczciwe rozliczenie tego, co ludzie powierzyli. Nawet zwierciadła kobiet stają się materiałem kadzi, więc ofiarowane rzeczy otrzymują nowe przeznaczenie. Pytania: Czy potrafię rozliczać się przejrzyście z tego, co powierzono mi dla innych? Co z mojego życia może zostać oddane Bogu do nowego użytku? Gest na dziś: Spisz uczciwie jedną sprawę, w której zarządzasz cudzym dobrem, i uporządkuj ją tak, aby wszystko było jasne. Modlitwa: PANIE, daj mi serce hojne i ręce uczciwe w służbie. Przyjmij to, co Ci oddaję, i użyj tego dla dobra innych. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

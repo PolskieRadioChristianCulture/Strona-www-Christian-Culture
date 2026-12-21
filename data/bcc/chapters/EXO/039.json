@@ -1,0 +1,637 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "EXO",
+  "slug": "wyjscia",
+  "bookName": "Druga Księga Mojżeszowa",
+  "shortRef": "Wj 39",
+  "chapter": 39,
+  "chapterTitle": "Druga Księga Mojżeszowa — Rozdział 39",
+  "expectedVerseCount": 43,
+  "edition": "bcc-pl",
+  "revision": "0.10.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-EXO-LEV-50"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON wyekstrahowany z opublikowanego HTML (biblia-christian-culture/2-mojzeszowa/39/) po weryfikacji i rozmieszczeniu śródtytułów. Status recenzji: pending.",
+  "pericopes": [
+    {
+      "title": "Szaty służby i święte szaty Aarona",
+      "startVerse": 1,
+      "endVerse": 1
+    },
+    {
+      "title": "Efod",
+      "startVerse": 2,
+      "endVerse": 7
+    },
+    {
+      "title": "Napierśnik",
+      "startVerse": 8,
+      "endVerse": 21
+    },
+    {
+      "title": "Suknia wierzchnia",
+      "startVerse": 22,
+      "endVerse": 26
+    },
+    {
+      "title": "Pozostałe szaty",
+      "startVerse": 27,
+      "endVerse": 31
+    },
+    {
+      "title": "Ukończenie dzieła i przyniesienie go do Mojżesza",
+      "startVerse": 32,
+      "endVerse": 43
+    }
+  ],
+  "verses": [
+    {
+      "id": "EXO.39.1",
+      "number": 1,
+      "text": "Z błękitnej purpury, czerwonej purpury i karmazynu uczynili szaty służby, aby służyć w miejscu świętym; uczynili też święte szaty, które należą do Aarona, jak PAN rozkazał Mojżeszowi.",
+      "sourceRefs": [
+        "orig.EXO.39.1"
+      ]
+    },
+    {
+      "id": "EXO.39.2",
+      "number": 2,
+      "text": "Uczynił efod ze złota, błękitnej purpury, czerwonej purpury, karmazynu i skręconego lnu.",
+      "sourceRefs": [
+        "orig.EXO.39.2"
+      ]
+    },
+    {
+      "id": "EXO.39.3",
+      "number": 3,
+      "text": "Rozklepali blaszki złota i pocięli je na nici, aby wrabiać je w błękitną purpurę, w czerwoną purpurę, w karmazyn i w len — wzorzysta robota.",
+      "sourceRefs": [
+        "orig.EXO.39.3"
+      ]
+    },
+    {
+      "id": "EXO.39.4",
+      "number": 4,
+      "text": "Uczynili dla niego naramienniki łączące; przy dwóch jego końcach był połączony.",
+      "sourceRefs": [
+        "orig.EXO.39.4"
+      ]
+    },
+    {
+      "id": "EXO.39.5",
+      "number": 5,
+      "text": "Pas efodu, który był na nim, był z niego, tak jak jego robota: ze złota, błękitnej purpury, czerwonej purpury, karmazynu i skręconego lnu, jak PAN rozkazał Mojżeszowi.",
+      "sourceRefs": [
+        "orig.EXO.39.5"
+      ]
+    },
+    {
+      "id": "EXO.39.6",
+      "number": 6,
+      "text": "Uczynili kamienie onyksowe osadzone w złotych oprawach, wyryte rytowaniem pieczęci według imion synów Izraela.",
+      "sourceRefs": [
+        "orig.EXO.39.6"
+      ]
+    },
+    {
+      "id": "EXO.39.7",
+      "number": 7,
+      "text": "Położył je na naramiennikach efodu jako kamienie pamięci dla synów Izraela, jak PAN rozkazał Mojżeszowi.",
+      "sourceRefs": [
+        "orig.EXO.39.7"
+      ]
+    },
+    {
+      "id": "EXO.39.8",
+      "number": 8,
+      "text": "Uczynił napierśnik — wzorzysta robota, jak robota efodu — ze złota, błękitnej purpury, czerwonej purpury, karmazynu i skręconego lnu.",
+      "sourceRefs": [
+        "orig.EXO.39.8"
+      ]
+    },
+    {
+      "id": "EXO.39.9",
+      "number": 9,
+      "text": "Był kwadratowy; podwójny uczynili napierśnik: piędź jego długość i piędź jego szerokość, podwójny.",
+      "sourceRefs": [
+        "orig.EXO.39.9"
+      ]
+    },
+    {
+      "id": "EXO.39.10",
+      "number": 10,
+      "text": "Wypełnili go czterema rzędami kamieni. Rząd: karneol, topaz i szmaragd — rząd pierwszy.",
+      "sourceRefs": [
+        "orig.EXO.39.10"
+      ]
+    },
+    {
+      "id": "EXO.39.11",
+      "number": 11,
+      "text": "Rząd drugi: turkus, szafir i jaspis.",
+      "sourceRefs": [
+        "orig.EXO.39.11"
+      ]
+    },
+    {
+      "id": "EXO.39.12",
+      "number": 12,
+      "text": "Rząd trzeci: opal, agat i ametyst.",
+      "sourceRefs": [
+        "orig.EXO.39.12"
+      ]
+    },
+    {
+      "id": "EXO.39.13",
+      "number": 13,
+      "text": "Rząd czwarty: chryzolit, onyks i jaspis, osadzone w złotych oprawach w swoich osadzeniach.",
+      "sourceRefs": [
+        "orig.EXO.39.13"
+      ]
+    },
+    {
+      "id": "EXO.39.14",
+      "number": 14,
+      "text": "Kamienie były według imion synów Izraela, dwanaście według ich imion, rytowanie pieczęci, każdy według swego imienia, dla dwunastu plemion.",
+      "sourceRefs": [
+        "orig.EXO.39.14"
+      ]
+    },
+    {
+      "id": "EXO.39.15",
+      "number": 15,
+      "text": "Uczynili przy napierśniku skręcone łańcuszki, robotę sznura, ze szczerego złota.",
+      "sourceRefs": [
+        "orig.EXO.39.15"
+      ]
+    },
+    {
+      "id": "EXO.39.16",
+      "number": 16,
+      "text": "Uczynili dwie złote oprawy i dwa złote pierścienie i umieścili dwa pierścienie na dwóch końcach napierśnika.",
+      "sourceRefs": [
+        "orig.EXO.39.16"
+      ]
+    },
+    {
+      "id": "EXO.39.17",
+      "number": 17,
+      "text": "Umieścili dwa złote sznury na dwóch pierścieniach na końcach napierśnika.",
+      "sourceRefs": [
+        "orig.EXO.39.17"
+      ]
+    },
+    {
+      "id": "EXO.39.18",
+      "number": 18,
+      "text": "Dwa końce dwóch sznurów umieścili na dwóch oprawach i umieścili je na naramiennikach efodu, naprzeciw jego przodu.",
+      "sourceRefs": [
+        "orig.EXO.39.18"
+      ]
+    },
+    {
+      "id": "EXO.39.19",
+      "number": 19,
+      "text": "Uczynili dwa złote pierścienie i umieścili je na dwóch końcach napierśnika, na jego brzegu, który był od strony efodu, do wewnątrz.",
+      "sourceRefs": [
+        "orig.EXO.39.19"
+      ]
+    },
+    {
+      "id": "EXO.39.20",
+      "number": 20,
+      "text": "Uczynili dwa złote pierścienie i umieścili je na dwóch naramiennikach efodu u dołu, naprzeciw jego przodu, przy jego połączeniu, powyżej pasa efodu.",
+      "sourceRefs": [
+        "orig.EXO.39.20"
+      ]
+    },
+    {
+      "id": "EXO.39.21",
+      "number": 21,
+      "text": "Przywiązali napierśnik jego pierścieniami do pierścieni efodu błękitnym sznurem, aby był na pasie efodu i aby napierśnik nie odsuwał się od efodu, jak PAN rozkazał Mojżeszowi.",
+      "sourceRefs": [
+        "orig.EXO.39.21"
+      ]
+    },
+    {
+      "id": "EXO.39.22",
+      "number": 22,
+      "text": "Uczynił suknię wierzchnią efodu, robotę tkacza, całą z błękitnej purpury.",
+      "sourceRefs": [
+        "orig.EXO.39.22"
+      ]
+    },
+    {
+      "id": "EXO.39.23",
+      "number": 23,
+      "text": "Otwór sukni wierzchniej był w jej środku, jak otwór pancerza; obszycie przy jego otworze dokoła, aby się nie rozrywał.",
+      "sourceRefs": [
+        "orig.EXO.39.23"
+      ]
+    },
+    {
+      "id": "EXO.39.24",
+      "number": 24,
+      "text": "Uczynili na dolnych brzegach sukni wierzchniej granaty z błękitnej purpury, czerwonej purpury i skręconego karmazynu.",
+      "sourceRefs": [
+        "orig.EXO.39.24"
+      ]
+    },
+    {
+      "id": "EXO.39.25",
+      "number": 25,
+      "text": "Uczynili dzwoneczki ze szczerego złota i umieścili dzwoneczki między granatami na dolnych brzegach sukni wierzchniej dokoła, między granatami.",
+      "sourceRefs": [
+        "orig.EXO.39.25"
+      ]
+    },
+    {
+      "id": "EXO.39.26",
+      "number": 26,
+      "text": "Dzwoneczek i granat, dzwoneczek i granat na dolnych brzegach sukni wierzchniej dokoła, aby służyć, jak PAN rozkazał Mojżeszowi.",
+      "sourceRefs": [
+        "orig.EXO.39.26"
+      ]
+    },
+    {
+      "id": "EXO.39.27",
+      "number": 27,
+      "text": "Uczynili tuniki lniane, robotę tkacza, dla Aarona i jego synów.",
+      "sourceRefs": [
+        "orig.EXO.39.27"
+      ]
+    },
+    {
+      "id": "EXO.39.28",
+      "number": 28,
+      "text": "Zawój lniany, ozdobne czapki lniane i lniane spodnie ze skręconego lnu.",
+      "sourceRefs": [
+        "orig.EXO.39.28"
+      ]
+    },
+    {
+      "id": "EXO.39.29",
+      "number": 29,
+      "text": "Pas ze skręconego lnu, błękitnej purpury, czerwonej purpury i karmazynu, robotę hafciarza, jak PAN rozkazał Mojżeszowi.",
+      "sourceRefs": [
+        "orig.EXO.39.29"
+      ]
+    },
+    {
+      "id": "EXO.39.30",
+      "number": 30,
+      "text": "Uczynili blachę świętego diademu ze szczerego złota i napisali na niej pismem rytowania pieczęci: „Święte dla PANA”.",
+      "sourceRefs": [
+        "orig.EXO.39.30"
+      ]
+    },
+    {
+      "id": "EXO.39.31",
+      "number": 31,
+      "text": "Umieścili na niej błękitny sznur, aby umieścić ją na zawoju u góry, jak PAN rozkazał Mojżeszowi.",
+      "sourceRefs": [
+        "orig.EXO.39.31"
+      ]
+    },
+    {
+      "id": "EXO.39.32",
+      "number": 32,
+      "text": "Ukończona została cała praca przy przybytku namiotu spotkania; synowie Izraela uczynili według wszystkiego, co PAN rozkazał Mojżeszowi — tak uczynili.",
+      "sourceRefs": [
+        "orig.EXO.39.32"
+      ]
+    },
+    {
+      "id": "EXO.39.33",
+      "number": 33,
+      "text": "Przynieśli przybytek do Mojżesza: namiot i wszystkie jego sprzęty, jego klamry, jego deski, jego poprzeczki, jego słupy i jego podstawy;",
+      "sourceRefs": [
+        "orig.EXO.39.33"
+      ]
+    },
+    {
+      "id": "EXO.39.34",
+      "number": 34,
+      "text": "pokrycie z czerwono barwionych skór baranich, pokrycie ze skór tahaszy i zasłonę zasłaniającą;",
+      "sourceRefs": [
+        "orig.EXO.39.34"
+      ]
+    },
+    {
+      "id": "EXO.39.35",
+      "number": 35,
+      "text": "arkę świadectwa, jej drążki i przebłagalnię;",
+      "sourceRefs": [
+        "orig.EXO.39.35"
+      ]
+    },
+    {
+      "id": "EXO.39.36",
+      "number": 36,
+      "text": "stół, wszystkie jego sprzęty i chleb oblicza;",
+      "sourceRefs": [
+        "orig.EXO.39.36"
+      ]
+    },
+    {
+      "id": "EXO.39.37",
+      "number": 37,
+      "text": "czysty świecznik, jego lampy, lampy ustawiane w rzędzie, wszystkie jego sprzęty i oliwę do oświetlenia;",
+      "sourceRefs": [
+        "orig.EXO.39.37"
+      ]
+    },
+    {
+      "id": "EXO.39.38",
+      "number": 38,
+      "text": "złoty ołtarz, oliwę namaszczenia, kadzidło z wonności i zasłonę wejściową do wejścia namiotu;",
+      "sourceRefs": [
+        "orig.EXO.39.38"
+      ]
+    },
+    {
+      "id": "EXO.39.39",
+      "number": 39,
+      "text": "ołtarz z brązu i kratę z brązu, która do niego należała, jego drążki i wszystkie jego sprzęty, kadź i jej podstawę;",
+      "sourceRefs": [
+        "orig.EXO.39.39"
+      ]
+    },
+    {
+      "id": "EXO.39.40",
+      "number": 40,
+      "text": "zasłony dziedzińca, jego słupy i jego podstawy, zasłonę wejściową do bramy dziedzińca, jego sznury i jej kołki oraz wszystkie sprzęty służby przybytku dla namiotu spotkania;",
+      "sourceRefs": [
+        "orig.EXO.39.40"
+      ]
+    },
+    {
+      "id": "EXO.39.41",
+      "number": 41,
+      "text": "szaty służby, aby służyć w miejscu świętym, święte szaty dla Aarona kapłana i szaty jego synów, aby pełnić służbę kapłańską.",
+      "sourceRefs": [
+        "orig.EXO.39.41"
+      ]
+    },
+    {
+      "id": "EXO.39.42",
+      "number": 42,
+      "text": "Według wszystkiego, co PAN rozkazał Mojżeszowi, tak synowie Izraela uczynili całą pracę.",
+      "sourceRefs": [
+        "orig.EXO.39.42"
+      ]
+    },
+    {
+      "id": "EXO.39.43",
+      "number": 43,
+      "text": "Mojżesz obejrzał całą robotę, a oto uczynili ją tak, jak PAN rozkazał — tak uczynili. I Mojżesz im pobłogosławił.",
+      "sourceRefs": [
+        "orig.EXO.39.43"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.EXO.39.1",
+      "verseNumber": 1,
+      "text": "וּמִן־הַתְּכֵלֶת וְהָֽאַרְגָּמָן וְתוֹלַעַת הַשָּׁנִי עָשׂוּ בִגְדֵי־שְׂרָד לְשָׁרֵת בַּקֹּדֶשׁ וַֽיַּעֲשׂוּ אֶת־בִּגְדֵי הַקֹּדֶשׁ אֲשֶׁר לְאַהֲרֹן כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶֽׁה ׃ פ Lematy: וּמִן (4480); הַתְּכֵלֶת (8504); וְהָֽאַרְגָּמָן (713); וְתוֹלַעַת (8438); הַשָּׁנִי (8144); עָשׂוּ (6213); בִגְדֵי (899); שְׂרָד (8278); לְשָׁרֵת (8334); בַּקֹּדֶשׁ (6944); וַֽיַּעֲשׂוּ (6213); אֶת (853); בִּגְדֵי (899); הַקֹּדֶשׁ (6944); אֲשֶׁר (834); לְאַהֲרֹן (175); כַּאֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); אֶת (853); מֹשֶֽׁה (4872)."
+    },
+    {
+      "id": "orig.EXO.39.2",
+      "verseNumber": 2,
+      "text": "וַיַּעַשׂ אֶת־הָאֵפֹד זָהָב תְּכֵלֶת וְאַרְגָּמָן וְתוֹלַעַת שָׁנִי וְשֵׁשׁ מָשְׁזָֽר ׃ Lematy: וַיַּעַשׂ (6213); אֶת (853); הָאֵפֹד (646); זָהָב (2091); תְּכֵלֶת (8504); וְאַרְגָּמָן (713); וְתוֹלַעַת (8438); שָׁנִי (8144); וְשֵׁשׁ (8336); מָשְׁזָֽר (7806)."
+    },
+    {
+      "id": "orig.EXO.39.3",
+      "verseNumber": 3,
+      "text": "וַֽיְרַקְּעוּ אֶת־פַּחֵי הַזָּהָב וְקִצֵּץ פְּתִילִם לַעֲשׂוֹת בְּתוֹךְ הַתְּכֵלֶת וּבְתוֹךְ הָֽאַרְגָּמָן וּבְתוֹךְ תּוֹלַעַת הַשָּׁנִי וּבְתוֹךְ הַשֵּׁשׁ מַעֲשֵׂה חֹשֵֽׁב ׃ Lematy: וַֽיְרַקְּעוּ (7554); אֶת (853); פַּחֵי (6341); הַזָּהָב (2091); וְקִצֵּץ (7112); פְּתִילִם (6616); לַעֲשׂוֹת (6213); בְּתוֹךְ (8432); הַתְּכֵלֶת (8504); וּבְתוֹךְ (8432); הָֽאַרְגָּמָן (713); וּבְתוֹךְ (8432); תּוֹלַעַת (8438); הַשָּׁנִי (8144); וּבְתוֹךְ (8432); הַשֵּׁשׁ (8336); מַעֲשֵׂה (4639); חֹשֵֽׁב (2803)."
+    },
+    {
+      "id": "orig.EXO.39.4",
+      "verseNumber": 4,
+      "text": "כְּתֵפֹת עָֽשׂוּ־לוֹ חֹבְרֹת עַל־שְׁנֵי קצוותו חֻבָּֽר ׃ [qere: קְצוֹתָיו] Lematy: כְּתֵפֹת (3802); עָֽשׂוּ (6213); חֹבְרֹת (2266); עַל (5921); שְׁנֵי (8147); קצוותו (7117); חֻבָּֽר (2266)."
+    },
+    {
+      "id": "orig.EXO.39.5",
+      "verseNumber": 5,
+      "text": "וְחֵשֶׁב אֲפֻדָּתוֹ אֲשֶׁר עָלָיו מִמֶּנּוּ הוּא כְּמַעֲשֵׂהוּ זָהָב תְּכֵלֶת וְאַרְגָּמָן וְתוֹלַעַת שָׁנִי וְשֵׁשׁ מָשְׁזָר כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶֽׁה ׃ Lematy: וְחֵשֶׁב (2805); אֲפֻדָּתוֹ (642); אֲשֶׁר (834); עָלָיו (5921); מִמֶּנּוּ (4480); הוּא (1931); כְּמַעֲשֵׂהוּ (4639); זָהָב (2091); תְּכֵלֶת (8504); וְאַרְגָּמָן (713); וְתוֹלַעַת (8438); שָׁנִי (8144); וְשֵׁשׁ (8336); מָשְׁזָר (7806); כַּאֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); אֶת (853); מֹשֶֽׁה (4872)."
+    },
+    {
+      "id": "orig.EXO.39.6",
+      "verseNumber": 6,
+      "text": "וַֽיַּעֲשׂוּ אֶת־אַבְנֵי הַשֹּׁהַם מֻֽסַבֹּת מִשְׁבְּצֹת זָהָב מְפֻתָּחֹת פִּתּוּחֵי חוֹתָם עַל־שְׁמוֹת בְּנֵי יִשְׂרָאֵֽל ׃ Lematy: וַֽיַּעֲשׂוּ (6213); אֶת (853); אַבְנֵי (68); הַשֹּׁהַם (7718); מֻֽסַבֹּת (4142); מִשְׁבְּצֹת (4865); זָהָב (2091); מְפֻתָּחֹת (6605); פִּתּוּחֵי (6603); חוֹתָם (2368); עַל (5921); שְׁמוֹת (8034); בְּנֵי (1121); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.EXO.39.7",
+      "verseNumber": 7,
+      "text": "וַיָּשֶׂם אֹתָם עַל כִּתְפֹת הָאֵפֹד אַבְנֵי זִכָּרוֹן לִבְנֵי יִשְׂרָאֵל כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶֽׁה ׃ פ Lematy: וַיָּשֶׂם (7760); אֹתָם (853); עַל (5921); כִּתְפֹת (3802); הָאֵפֹד (646); אַבְנֵי (68); זִכָּרוֹן (2146); לִבְנֵי (1121); יִשְׂרָאֵל (3478); כַּאֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); אֶת (853); מֹשֶֽׁה (4872)."
+    },
+    {
+      "id": "orig.EXO.39.8",
+      "verseNumber": 8,
+      "text": "וַיַּעַשׂ אֶת־הַחֹשֶׁן מַעֲשֵׂה חֹשֵׁב כְּמַעֲשֵׂה אֵפֹד זָהָב תְּכֵלֶת וְאַרְגָּמָן וְתוֹלַעַת שָׁנִי וְשֵׁשׁ מָשְׁזָֽר ׃ Lematy: וַיַּעַשׂ (6213); אֶת (853); הַחֹשֶׁן (2833); מַעֲשֵׂה (4639); חֹשֵׁב (2803); כְּמַעֲשֵׂה (4639); אֵפֹד (646); זָהָב (2091); תְּכֵלֶת (8504); וְאַרְגָּמָן (713); וְתוֹלַעַת (8438); שָׁנִי (8144); וְשֵׁשׁ (8336); מָשְׁזָֽר (7806)."
+    },
+    {
+      "id": "orig.EXO.39.9",
+      "verseNumber": 9,
+      "text": "רָבוּעַ הָיָה כָּפוּל עָשׂוּ אֶת־הַחֹשֶׁן זֶרֶת אָרְכּוֹ וְזֶרֶת רָחְבּוֹ כָּפֽוּל ׃ Lematy: רָבוּעַ (7251); הָיָה (1961); כָּפוּל (3717); עָשׂוּ (6213); אֶת (853); הַחֹשֶׁן (2833); זֶרֶת (2239); אָרְכּוֹ (753); וְזֶרֶת (2239); רָחְבּוֹ (7341); כָּפֽוּל (3717)."
+    },
+    {
+      "id": "orig.EXO.39.10",
+      "verseNumber": 10,
+      "text": "וַיְמַלְאוּ־בוֹ אַרְבָּעָה טוּרֵי אָבֶן טוּר אֹדֶם פִּטְדָה וּבָרֶקֶת הַטּוּר הָאֶחָֽד ׃ Lematy: וַיְמַלְאוּ (4390); אַרְבָּעָה (702); טוּרֵי (2905); אָבֶן (68); טוּר (2905); אֹדֶם (124); פִּטְדָה (6357); וּבָרֶקֶת (1304); הַטּוּר (2905); הָאֶחָֽד (259)."
+    },
+    {
+      "id": "orig.EXO.39.11",
+      "verseNumber": 11,
+      "text": "וְהַטּוּר הַשֵּׁנִי נֹפֶךְ סַפִּיר וְיָהֲלֹֽם ׃ Lematy: וְהַטּוּר (2905); הַשֵּׁנִי (8145); נֹפֶךְ (5306); סַפִּיר (5601); וְיָהֲלֹֽם (3095)."
+    },
+    {
+      "id": "orig.EXO.39.12",
+      "verseNumber": 12,
+      "text": "וְהַטּוּר הַשְּׁלִישִׁי לֶשֶׁם שְׁבוֹ וְאַחְלָֽמָה ׃ Lematy: וְהַטּוּר (2905); הַשְּׁלִישִׁי (7992); לֶשֶׁם (3958); שְׁבוֹ (7618); וְאַחְלָֽמָה (306)."
+    },
+    {
+      "id": "orig.EXO.39.13",
+      "verseNumber": 13,
+      "text": "וְהַטּוּר הָֽרְבִיעִי תַּרְשִׁישׁ שֹׁהַם וְיָשְׁפֵה מֽוּסַבֹּת מִשְׁבְּצוֹת זָהָב בְּמִלֻּאֹתָֽם ׃ Lematy: וְהַטּוּר (2905); הָֽרְבִיעִי (7243); תַּרְשִׁישׁ (8658); שֹׁהַם (7718); וְיָשְׁפֵה (3471); מֽוּסַבֹּת (4142); מִשְׁבְּצוֹת (4865); זָהָב (2091); בְּמִלֻּאֹתָֽם (4396)."
+    },
+    {
+      "id": "orig.EXO.39.14",
+      "verseNumber": 14,
+      "text": "וְהָאֲבָנִים עַל־שְׁמֹת בְּנֵי־יִשְׂרָאֵל הֵנָּה שְׁתֵּים עֶשְׂרֵה עַל־שְׁמֹתָם פִּתּוּחֵי חֹתָם אִישׁ עַל־שְׁמוֹ לִשְׁנֵים עָשָׂר שָֽׁבֶט ׃ Lematy: וְהָאֲבָנִים (68); עַל (5921); שְׁמֹת (8034); בְּנֵי (1121); יִשְׂרָאֵל (3478); הֵנָּה (2007); שְׁתֵּים (8147); עֶשְׂרֵה (6240); עַל (5921); שְׁמֹתָם (8034); פִּתּוּחֵי (6603); חֹתָם (2368); אִישׁ (376); עַל (5921); שְׁמוֹ (8034); לִשְׁנֵים (8147); עָשָׂר (6240); שָֽׁבֶט (7626)."
+    },
+    {
+      "id": "orig.EXO.39.15",
+      "verseNumber": 15,
+      "text": "וַיַּעֲשׂוּ עַל־הַחֹשֶׁן שַׁרְשְׁרֹת גַּבְלֻת מַעֲשֵׂה עֲבֹת זָהָב טָהֽוֹר ׃ Lematy: וַיַּעֲשׂוּ (6213); עַל (5921); הַחֹשֶׁן (2833); שַׁרְשְׁרֹת (8333); גַּבְלֻת (1383); מַעֲשֵׂה (4639); עֲבֹת (5688); זָהָב (2091); טָהֽוֹר (2889)."
+    },
+    {
+      "id": "orig.EXO.39.16",
+      "verseNumber": 16,
+      "text": "וַֽיַּעֲשׂוּ שְׁתֵּי מִשְׁבְּצֹת זָהָב וּשְׁתֵּי טַבְּעֹת זָהָב וַֽיִּתְּנוּ אֶת־שְׁתֵּי הַטַּבָּעֹת עַל־שְׁנֵי קְצוֹת הַחֹֽשֶׁן ׃ Lematy: וַֽיַּעֲשׂוּ (6213); שְׁתֵּי (8147); מִשְׁבְּצֹת (4865); זָהָב (2091); וּשְׁתֵּי (8147); טַבְּעֹת (2885); זָהָב (2091); וַֽיִּתְּנוּ (5414); אֶת (853); שְׁתֵּי (8147); הַטַּבָּעֹת (2885); עַל (5921); שְׁנֵי (8147); קְצוֹת (7098); הַחֹֽשֶׁן (2833)."
+    },
+    {
+      "id": "orig.EXO.39.17",
+      "verseNumber": 17,
+      "text": "וַֽיִּתְּנוּ שְׁתֵּי הָעֲבֹתֹת הַזָּהָב עַל־שְׁתֵּי הַטַּבָּעֹת עַל־קְצוֹת הַחֹֽשֶׁן ׃ Lematy: וַֽיִּתְּנוּ (5414); שְׁתֵּי (8147); הָעֲבֹתֹת (5688); הַזָּהָב (2091); עַל (5921); שְׁתֵּי (8147); הַטַּבָּעֹת (2885); עַל (5921); קְצוֹת (7098); הַחֹֽשֶׁן (2833)."
+    },
+    {
+      "id": "orig.EXO.39.18",
+      "verseNumber": 18,
+      "text": "וְאֵת שְׁתֵּי קְצוֹת שְׁתֵּי הָֽעֲבֹתֹת נָתְנוּ עַל־שְׁתֵּי הַֽמִּשְׁבְּצֹת וַֽיִּתְּנֻם עַל־כִּתְפֹת הָאֵפֹד אֶל־מוּל פָּנָֽיו ׃ Lematy: וְאֵת (853); שְׁתֵּי (8147); קְצוֹת (7098); שְׁתֵּי (8147); הָֽעֲבֹתֹת (5688); נָתְנוּ (5414); עַל (5921); שְׁתֵּי (8147); הַֽמִּשְׁבְּצֹת (4865); וַֽיִּתְּנֻם (5414); עַל (5921); כִּתְפֹת (3802); הָאֵפֹד (646); אֶל (413); מוּל (4136); פָּנָֽיו (6440)."
+    },
+    {
+      "id": "orig.EXO.39.19",
+      "verseNumber": 19,
+      "text": "וַֽיַּעֲשׂוּ שְׁתֵּי טַבְּעֹת זָהָב וַיָּשִׂימוּ עַל־שְׁנֵי קְצוֹת הַחֹשֶׁן עַל־שְׂפָתוֹ אֲשֶׁר אֶל־עֵבֶר הָאֵפֹד בָּֽיְתָה ׃ Lematy: וַֽיַּעֲשׂוּ (6213); שְׁתֵּי (8147); טַבְּעֹת (2885); זָהָב (2091); וַיָּשִׂימוּ (7760); עַל (5921); שְׁנֵי (8147); קְצוֹת (7098); הַחֹשֶׁן (2833); עַל (5921); שְׂפָתוֹ (8193); אֲשֶׁר (834); אֶל (413); עֵבֶר (5676); הָאֵפֹד (646); בָּֽיְתָה (1004)."
+    },
+    {
+      "id": "orig.EXO.39.20",
+      "verseNumber": 20,
+      "text": "וַֽיַּעֲשׂוּ שְׁתֵּי טַבְּעֹת זָהָב וַֽיִּתְּנֻם עַל־שְׁתֵּי כִתְפֹת הָאֵפֹד מִלְמַטָּה מִמּוּל פָּנָיו לְעֻמַּת מֶחְבַּרְתּוֹ מִמַּעַל לְחֵשֶׁב הָאֵפֹֽד ׃ Lematy: וַֽיַּעֲשׂוּ (6213); שְׁתֵּי (8147); טַבְּעֹת (2885); זָהָב (2091); וַֽיִּתְּנֻם (5414); עַל (5921); שְׁתֵּי (8147); כִתְפֹת (3802); הָאֵפֹד (646); מִלְמַטָּה (4295); מִמּוּל (4136); פָּנָיו (6440); לְעֻמַּת (5980); מֶחְבַּרְתּוֹ (4225); מִמַּעַל (4605); לְחֵשֶׁב (2805); הָאֵפֹֽד (646)."
+    },
+    {
+      "id": "orig.EXO.39.21",
+      "verseNumber": 21,
+      "text": "וַיִּרְכְּסוּ אֶת־הַחֹשֶׁן מִטַּבְּעֹתָיו אֶל־טַבְּעֹת הָאֵפֹד בִּפְתִיל תְּכֵלֶת לִֽהְיֹת עַל־חֵשֶׁב הָאֵפֹד וְלֹֽא־יִזַּח הַחֹשֶׁן מֵעַל הָאֵפֹד כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶֽׁה ׃ Lematy: וַיִּרְכְּסוּ (7405); אֶת (853); הַחֹשֶׁן (2833); מִטַּבְּעֹתָיו (2885); אֶל (413); טַבְּעֹת (2885); הָאֵפֹד (646); בִּפְתִיל (6616); תְּכֵלֶת (8504); לִֽהְיֹת (1961); עַל (5921); חֵשֶׁב (2805); הָאֵפֹד (646); וְלֹֽא (3808); יִזַּח (2118); הַחֹשֶׁן (2833); מֵעַל (5921); הָאֵפֹד (646); כַּאֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); אֶת (853); מֹשֶֽׁה (4872)."
+    },
+    {
+      "id": "orig.EXO.39.22",
+      "verseNumber": 22,
+      "text": "וַיַּעַשׂ אֶת־מְעִיל הָאֵפֹד מַעֲשֵׂה אֹרֵג כְּלִיל תְּכֵֽלֶת ׃ Lematy: וַיַּעַשׂ (6213); אֶת (853); מְעִיל (4598); הָאֵפֹד (646); מַעֲשֵׂה (4639); אֹרֵג (707); כְּלִיל (3632); תְּכֵֽלֶת (8504)."
+    },
+    {
+      "id": "orig.EXO.39.23",
+      "verseNumber": 23,
+      "text": "וּפִֽי־הַמְּעִיל בְּתוֹכוֹ כְּפִי תַחְרָא שָׂפָה לְפִיו סָבִיב לֹא יִקָּרֵֽעַ ׃ Lematy: וּפִֽי (6310); הַמְּעִיל (4598); בְּתוֹכוֹ (8432); כְּפִי (6310); תַחְרָא (8473); שָׂפָה (8193); לְפִיו (6310); סָבִיב (5439); לֹא (3808); יִקָּרֵֽעַ (7167)."
+    },
+    {
+      "id": "orig.EXO.39.24",
+      "verseNumber": 24,
+      "text": "וַֽיַּעֲשׂוּ עַל־שׁוּלֵי הַמְּעִיל רִמּוֹנֵי תְּכֵלֶת וְאַרְגָּמָן וְתוֹלַעַת שָׁנִי מָשְׁזָֽר ׃ Lematy: וַֽיַּעֲשׂוּ (6213); עַל (5921); שׁוּלֵי (7757); הַמְּעִיל (4598); רִמּוֹנֵי (7416); תְּכֵלֶת (8504); וְאַרְגָּמָן (713); וְתוֹלַעַת (8438); שָׁנִי (8144); מָשְׁזָֽר (7806)."
+    },
+    {
+      "id": "orig.EXO.39.25",
+      "verseNumber": 25,
+      "text": "וַיַּעֲשׂוּ פַעֲמֹנֵי זָהָב טָהוֹר וַיִּתְּנוּ אֶת־הַפַּֽעֲמֹנִים בְּתוֹךְ הָרִמֹּנִים עַל־שׁוּלֵי הַמְּעִיל סָבִיב בְּתוֹךְ הָרִמֹּנִֽים ׃ Lematy: וַיַּעֲשׂוּ (6213); פַעֲמֹנֵי (6472); זָהָב (2091); טָהוֹר (2889); וַיִּתְּנוּ (5414); אֶת (853); הַפַּֽעֲמֹנִים (6472); בְּתוֹךְ (8432); הָרִמֹּנִים (7416); עַל (5921); שׁוּלֵי (7757); הַמְּעִיל (4598); סָבִיב (5439); בְּתוֹךְ (8432); הָרִמֹּנִֽים (7416)."
+    },
+    {
+      "id": "orig.EXO.39.26",
+      "verseNumber": 26,
+      "text": "פַּעֲמֹן וְרִמֹּן פַּעֲמֹן וְרִמֹּן עַל־שׁוּלֵי הַמְּעִיל סָבִיב לְשָׁרֵת כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶֽׁה ׃ ס Lematy: פַּעֲמֹן (6472); וְרִמֹּן (7416); פַּעֲמֹן (6472); וְרִמֹּן (7416); עַל (5921); שׁוּלֵי (7757); הַמְּעִיל (4598); סָבִיב (5439); לְשָׁרֵת (8334); כַּאֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); אֶת (853); מֹשֶֽׁה (4872)."
+    },
+    {
+      "id": "orig.EXO.39.27",
+      "verseNumber": 27,
+      "text": "וַֽיַּעֲשׂוּ אֶת־הַכָּתְנֹת שֵׁשׁ מַעֲשֵׂה אֹרֵג לְאַהֲרֹן וּלְבָנָֽיו ׃ Lematy: וַֽיַּעֲשׂוּ (6213); אֶת (853); הַכָּתְנֹת (3801); שֵׁשׁ (8336); מַעֲשֵׂה (4639); אֹרֵג (707); לְאַהֲרֹן (175); וּלְבָנָֽיו (1121)."
+    },
+    {
+      "id": "orig.EXO.39.28",
+      "verseNumber": 28,
+      "text": "וְאֵת הַמִּצְנֶפֶת שֵׁשׁ וְאֶת־פַּאֲרֵי הַמִּגְבָּעֹת שֵׁשׁ וְאֶת־מִכְנְסֵי הַבָּד שֵׁשׁ מָשְׁזָֽר ׃ Lematy: וְאֵת (853); הַמִּצְנֶפֶת (4701); שֵׁשׁ (8336); וְאֶת (853); פַּאֲרֵי (6287); הַמִּגְבָּעֹת (4021); שֵׁשׁ (8336); וְאֶת (853); מִכְנְסֵי (4370); הַבָּד (906); שֵׁשׁ (8336); מָשְׁזָֽר (7806)."
+    },
+    {
+      "id": "orig.EXO.39.29",
+      "verseNumber": 29,
+      "text": "וְֽאֶת־הָאַבְנֵט שֵׁשׁ מָשְׁזָר וּתְכֵלֶת וְאַרְגָּמָן וְתוֹלַעַת שָׁנִי מַעֲשֵׂה רֹקֵם כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶֽׁה ׃ ס Lematy: וְֽאֶת (853); הָאַבְנֵט (73); שֵׁשׁ (8336); מָשְׁזָר (7806); וּתְכֵלֶת (8504); וְאַרְגָּמָן (713); וְתוֹלַעַת (8438); שָׁנִי (8144); מַעֲשֵׂה (4639); רֹקֵם (7551); כַּאֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); אֶת (853); מֹשֶֽׁה (4872)."
+    },
+    {
+      "id": "orig.EXO.39.30",
+      "verseNumber": 30,
+      "text": "וַֽיַּעֲשׂוּ אֶת־צִיץ נֵֽזֶר־הַקֹּדֶשׁ זָהָב טָהוֹר וַיִּכְתְּבוּ עָלָיו מִכְתַּב פִּתּוּחֵי חוֹתָם קֹדֶשׁ לַיהוָֽה ׃ Lematy: וַֽיַּעֲשׂוּ (6213); אֶת (853); צִיץ (6731); נֵֽזֶר (5145); הַקֹּדֶשׁ (6944); זָהָב (2091); טָהוֹר (2889); וַיִּכְתְּבוּ (3789); עָלָיו (5921); מִכְתַּב (4385); פִּתּוּחֵי (6603); חוֹתָם (2368); קֹדֶשׁ (6944); לַיהוָֽה (3068)."
+    },
+    {
+      "id": "orig.EXO.39.31",
+      "verseNumber": 31,
+      "text": "וַיִּתְּנוּ עָלָיו פְּתִיל תְּכֵלֶת לָתֵת עַל־הַמִּצְנֶפֶת מִלְמָעְלָה כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶֽׁה ׃ ס Lematy: וַיִּתְּנוּ (5414); עָלָיו (5921); פְּתִיל (6616); תְּכֵלֶת (8504); לָתֵת (5414); עַל (5921); הַמִּצְנֶפֶת (4701); מִלְמָעְלָה (4605); כַּאֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); אֶת (853); מֹשֶֽׁה (4872)."
+    },
+    {
+      "id": "orig.EXO.39.32",
+      "verseNumber": 32,
+      "text": "וַתֵּכֶל כָּל־עֲבֹדַת מִשְׁכַּן אֹהֶל מוֹעֵד וַֽיַּעֲשׂוּ בְּנֵי יִשְׂרָאֵל כְּכֹל אֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה כֵּן עָשֽׂוּ ׃ פ Lematy: וַתֵּכֶל (3615); כָּל (3605); עֲבֹדַת (5656); מִשְׁכַּן (4908); אֹהֶל (168); מוֹעֵד (4150); וַֽיַּעֲשׂוּ (6213); בְּנֵי (1121); יִשְׂרָאֵל (3478); כְּכֹל (3605); אֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); אֶת (853); מֹשֶׁה (4872); כֵּן (3651); עָשֽׂוּ (6213)."
+    },
+    {
+      "id": "orig.EXO.39.33",
+      "verseNumber": 33,
+      "text": "וַיָּבִיאוּ אֶת־הַמִּשְׁכָּן אֶל־מֹשֶׁה אֶת־הָאֹהֶל וְאֶת־כָּל־כֵּלָיו קְרָסָיו קְרָשָׁיו בריחו וְעַמֻּדָיו וַאֲדָנָֽיו ׃ [qere: בְּרִיחָיו] Lematy: וַיָּבִיאוּ (935); אֶת (853); הַמִּשְׁכָּן (4908); אֶל (413); מֹשֶׁה (4872); אֶת (853); הָאֹהֶל (168); וְאֶת (853); כָּל (3605); כֵּלָיו (3627); קְרָסָיו (7165); קְרָשָׁיו (7175); בריחו (1280); וְעַמֻּדָיו (5982); וַאֲדָנָֽיו (134)."
+    },
+    {
+      "id": "orig.EXO.39.34",
+      "verseNumber": 34,
+      "text": "וְאֶת־מִכְסֵה עוֹרֹת הָֽאֵילִם הַמְאָדָּמִים וְאֶת־מִכְסֵה עֹרֹת הַתְּחָשִׁים וְאֵת פָּרֹכֶת הַמָּסָֽךְ ׃ Lematy: וְאֶת (853); מִכְסֵה (4372); עוֹרֹת (5785); הָֽאֵילִם (352); הַמְאָדָּמִים (119); וְאֶת (853); מִכְסֵה (4372); עֹרֹת (5785); הַתְּחָשִׁים (8476); וְאֵת (853); פָּרֹכֶת (6532); הַמָּסָֽךְ (4539)."
+    },
+    {
+      "id": "orig.EXO.39.35",
+      "verseNumber": 35,
+      "text": "אֶת־אֲרֹן הָעֵדֻת וְאֶת־בַּדָּיו וְאֵת הַכַּפֹּֽרֶת ׃ Lematy: אֶת (853); אֲרֹן (727); הָעֵדֻת (5715); וְאֶת (853); בַּדָּיו (905); וְאֵת (853); הַכַּפֹּֽרֶת (3727)."
+    },
+    {
+      "id": "orig.EXO.39.36",
+      "verseNumber": 36,
+      "text": "אֶת־הַשֻּׁלְחָן אֶת־כָּל־כֵּלָיו וְאֵת לֶחֶם הַפָּנִֽים ׃ Lematy: אֶת (853); הַשֻּׁלְחָן (7979); אֶת (853); כָּל (3605); כֵּלָיו (3627); וְאֵת (853); לֶחֶם (3899); הַפָּנִֽים (6440)."
+    },
+    {
+      "id": "orig.EXO.39.37",
+      "verseNumber": 37,
+      "text": "אֶת־הַמְּנֹרָה הַטְּהֹרָה אֶת־נֵרֹתֶיהָ נֵרֹת הַמַּֽעֲרָכָה וְאֶת־כָּל־כֵּלֶיהָ וְאֵת שֶׁמֶן הַמָּאֽוֹר ׃ Lematy: אֶת (853); הַמְּנֹרָה (4501); הַטְּהֹרָה (2889); אֶת (853); נֵרֹתֶיהָ (5216); נֵרֹת (5216); הַמַּֽעֲרָכָה (4634); וְאֶת (853); כָּל (3605); כֵּלֶיהָ (3627); וְאֵת (853); שֶׁמֶן (8081); הַמָּאֽוֹר (3974)."
+    },
+    {
+      "id": "orig.EXO.39.38",
+      "verseNumber": 38,
+      "text": "וְאֵת מִזְבַּח הַזָּהָב וְאֵת שֶׁמֶן הַמִּשְׁחָה וְאֵת קְטֹרֶת הַסַּמִּים וְאֵת מָסַךְ פֶּתַח הָאֹֽהֶל ׃ Lematy: וְאֵת (853); מִזְבַּח (4196); הַזָּהָב (2091); וְאֵת (853); שֶׁמֶן (8081); הַמִּשְׁחָה (4888); וְאֵת (853); קְטֹרֶת (7004); הַסַּמִּים (5561); וְאֵת (853); מָסַךְ (4539); פֶּתַח (6607); הָאֹֽהֶל (168)."
+    },
+    {
+      "id": "orig.EXO.39.39",
+      "verseNumber": 39,
+      "text": "אֵת ׀ מִזְבַּח הַנְּחֹשֶׁת וְאֶת־מִכְבַּר הַנְּחֹשֶׁת אֲשֶׁר־לוֹ אֶת־בַּדָּיו וְאֶת־כָּל־כֵּלָיו אֶת־הַכִּיֹּר וְאֶת־כַּנּֽוֹ ׃ Lematy: אֵת (853); מִזְבַּח (4196); הַנְּחֹשֶׁת (5178); וְאֶת (853); מִכְבַּר (4345); הַנְּחֹשֶׁת (5178); אֲשֶׁר (834); אֶת (853); בַּדָּיו (905); וְאֶת (853); כָּל (3605); כֵּלָיו (3627); אֶת (853); הַכִּיֹּר (3595); וְאֶת (853); כַּנּֽוֹ (3653)."
+    },
+    {
+      "id": "orig.EXO.39.40",
+      "verseNumber": 40,
+      "text": "אֵת קַלְעֵי הֶחָצֵר אֶת־עַמֻּדֶיהָ וְאֶת־אֲדָנֶיהָ וְאֶת־הַמָּסָךְ לְשַׁעַר הֶֽחָצֵר אֶת־מֵיתָרָיו וִיתֵדֹתֶיהָ וְאֵת כָּל־כְּלֵי עֲבֹדַת הַמִּשְׁכָּן לְאֹהֶל מוֹעֵֽד ׃ Lematy: אֵת (853); קַלְעֵי (7050); הֶחָצֵר (2691); אֶת (853); עַמֻּדֶיהָ (5982); וְאֶת (853); אֲדָנֶיהָ (134); וְאֶת (853); הַמָּסָךְ (4539); לְשַׁעַר (8179); הֶֽחָצֵר (2691); אֶת (853); מֵיתָרָיו (4340); וִיתֵדֹתֶיהָ (3489); וְאֵת (853); כָּל (3605); כְּלֵי (3627); עֲבֹדַת (5656); הַמִּשְׁכָּן (4908); לְאֹהֶל (168); מוֹעֵֽד (4150)."
+    },
+    {
+      "id": "orig.EXO.39.41",
+      "verseNumber": 41,
+      "text": "אֶת־בִּגְדֵי הַשְּׂרָד לְשָׁרֵת בַּקֹּדֶשׁ אֶת־בִּגְדֵי הַקֹּדֶשׁ לְאַהֲרֹן הַכֹּהֵן וְאֶת־בִּגְדֵי בָנָיו לְכַהֵֽן ׃ Lematy: אֶת (853); בִּגְדֵי (899); הַשְּׂרָד (8278); לְשָׁרֵת (8334); בַּקֹּדֶשׁ (6944); אֶת (853); בִּגְדֵי (899); הַקֹּדֶשׁ (6944); לְאַהֲרֹן (175); הַכֹּהֵן (3548); וְאֶת (853); בִּגְדֵי (899); בָנָיו (1121); לְכַהֵֽן (3547)."
+    },
+    {
+      "id": "orig.EXO.39.42",
+      "verseNumber": 42,
+      "text": "כְּכֹל אֲשֶׁר־צִוָּה יְהוָה אֶת־מֹשֶׁה כֵּן עָשׂוּ בְּנֵי יִשְׂרָאֵל אֵת כָּל־הָעֲבֹדָֽה ׃ Lematy: כְּכֹל (3605); אֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); אֶת (853); מֹשֶׁה (4872); כֵּן (3651); עָשׂוּ (6213); בְּנֵי (1121); יִשְׂרָאֵל (3478); אֵת (853); כָּל (3605); הָעֲבֹדָֽה (5656)."
+    },
+    {
+      "id": "orig.EXO.39.43",
+      "verseNumber": 43,
+      "text": "וַיַּרְא מֹשֶׁה אֶת־כָּל־הַמְּלָאכָה וְהִנֵּה עָשׂוּ אֹתָהּ כַּאֲשֶׁר צִוָּה יְהוָה כֵּן עָשׂוּ וַיְבָרֶךְ אֹתָם מֹשֶֽׁה ׃ פ Lematy: וַיַּרְא (7200); מֹשֶׁה (4872); אֶת (853); כָּל (3605); הַמְּלָאכָה (4399); וְהִנֵּה (2009); עָשׂוּ (6213); אֹתָהּ (853); כַּאֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); כֵּן (3651); עָשׂוּ (6213); וַיְבָרֶךְ (1288); אֹתָם (853); מֹשֶֽׁה (4872)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.EXO.39.1",
+      "title": "Warstwa Głębia",
+      "text": "בִּגְדֵי־שְׂרָד — „szaty służby” oddaje złożenie dosłownie; hebrajski nie precyzuje tu kroju ani materiału tych szat. מַעֲשֵׂה חֹשֵׁב — „wzorzysta robota” zachowuje związek z wymyślaniem wzoru; w wersecie trzecim opisuje wrabianie złotych nici w tkaninę. קצוותו / קְצוֹתָיו (werset 4) — ketiv zapisuje formę bez samogłosek końcówki, qere czyta „jego końce”; przekład idzie za qere, bo naramienniki łączą efod przy dwóch końcach. אַבְנֵי זִכָּרוֹן — „kamienie pamięci” oddaje rzeczownik dosłownie, bez dopowiadania, komu mają przypominać. kamienie napierśnika (wersety 10–13) — nazwy minerałów przyjęto w ustalonej kolejności hebrajskiej; identyfikacja starożytnych nazw kamieni nie jest pewna. תַּחְרָא — „pancerz” w porównaniu otworu sukni wierzchniej; słowo jest rzadkie i jego dokładny rodzaj uzbrojenia pozostaje niepewny. צִיץ — „blacha” zachowuje obraz cienkiej złotej płytki świętego diademu z wyrytym napisem. פָּרֹכֶת הַמָּסָךְ — „zasłona zasłaniająca” odróżnia to złożenie od samej zasłony wejściowej i nie dopowiada jej funkcji. בריחו / בְּרִיחָיו (werset 33) — ketiv ma zapis zbliżony do liczby pojedynczej, qere czyta „jego poprzeczki” w liczbie mnogiej; przekład idzie za qere, zgodnie z listą części przybytku. וַיְבָרֶךְ אֹתָם — „pobłogosławił im” oddaje czasownik z dopełnieniem osobowym, bez dodawania treści błogosławieństwa, której tekst nie przytacza. Karty decyzji kamienie napierśnika (wersety 10–13). A) nazwy minerałów w przyjętej kolejności: karneol, topaz, szmaragd, turkus, szafir, jaspis, opal, agat, ametyst, chryzolit, onyks, jaspis (rekomenduję) czy B) transkrypcja nazw hebrajskich z przypisem o niepewnej identyfikacji? Status: YELLOW. תַּחְרָא (werset 23). A) pancerz (rekomenduję) czy B) kolczuga? Status: YELLOW. בִּגְדֵי־שְׂרָד (wersety 1 i 41). A) szaty służby (rekomenduję) czy B) szaty tkane do służby? Status: YELLOW. נְחֹשֶׁת (werset 39). A) brąz (rekomenduję) czy B) miedź? Status: YELLOW. פָּרֹכֶת הַמָּסָךְ (werset 34). A) zasłona zasłaniająca (rekomenduję) czy B) zasłona oddzielająca? Status: YELLOW. שַׁרְשְׁרֹת גַּבְלֻת (werset 15). A) skręcone łańcuszki (rekomenduję) czy B) plecione łańcuszki? Status: YELLOW. Pozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości. Źródła i stan kontroli WLC/OSHB, lokalny plik źródłowy Exod.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania. Kontrola: wersety hebrajskie: 43; wersety Przekładu: 43; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem. Kontrola rytmu na piśmie; odsłuch oczekuje. Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.EXO.39.1",
+      "title": "Osobiście",
+      "text": "Rozważanie osobiste i modlitwa są odrębne od tekstu biblijnego i nie mają statusu natchnionego Pisma. Materiał refleksyjny, nie tekst Pisma Świętego. Ten rozdział uczy mnie, że wierność składa się także z małych połączeń: pierścieni, sznurów i obszycia, które chronią całość przed rozerwaniem. Imiona plemion wyryte na kamieniach przypominają, że nikt z ludu nie jest pominięty. A na końcu Mojżesz nie tylko sprawdza robotę, lecz błogosławi ludziom, którzy ją wykonali. Pytania: Czy doprowadzam powierzone mi sprawy do końca tak starannie, jak opisano tu szaty i sprzęty? Czy zauważam ludzi i dziękuję im oraz błogosławię im, gdy dzieło jest gotowe? Gest na dziś: Dokończę jedną niedomkniętą sprawę i podziękuję osobie, która pomogła mi ją wykonać. Modlitwa: PANIE, ucz mnie wierności w drobnych rzeczach i wdzięczności wobec ludzi, z którymi pracuję. Niech to, co czynię, będzie święte dla Ciebie. Amen."
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
