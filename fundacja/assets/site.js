@@ -226,7 +226,7 @@
     // Jeden zestaw danych: procent, brakująca kwota i pasek wynikają wyłącznie
     // z raisedPln/goalPln, więc karta nie może pokazać niespójnych liczb.
     const pctRaw = Math.min(100, (data.raisedPln / data.goalPln) * 100);
-    const pctDisplay = Math.floor(pctRaw); /* Patronite pokazuje procent ścięty w dół (600/2550 = 23%, nie 24%) */
+    const pctDisplay = Math.floor(pctRaw); /* Patronite pokazuje procent ścięty w dół (1000/2550 = 39%, nie 40%) */
     const barWidth = data.raisedPln > 0 ? Math.max(2, Math.round(pctRaw * 10) / 10) : 0;
 
     if (raisedEl) raisedEl.textContent = fmt(data.raisedPln);
@@ -440,7 +440,7 @@
   if (copyPostBtn) {
     copyPostBtn.addEventListener('click', async () => {
       const status = $('#copy-fundacja-status');
-      const raisedText = ($('#fund-raised') || {}).textContent || '600 zł';
+      const raisedText = ($('#fund-raised') || {}).textContent || '1 000 zł';
       const postText = [
         'Pomóżmy razem założyć Fundację Christian Culture.',
         '',
