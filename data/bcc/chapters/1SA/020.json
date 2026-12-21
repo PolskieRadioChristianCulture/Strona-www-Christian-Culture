@@ -1,0 +1,629 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "1SA",
+  "slug": "1-samuela",
+  "bookName": "Pierwsza Księga Samuela",
+  "shortRef": "1 Sm 20",
+  "chapter": 20,
+  "chapterTitle": "Pierwsza Księga Samuela — Rozdział 20",
+  "expectedVerseCount": 42,
+  "edition": "bcc-pl",
+  "revision": "0.24.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-1SA15-24"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/1-samuela/20/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Dawid pyta o swoją winę",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Plan nieobecności przy stole nowiu",
+      "startVerse": 5,
+      "endVerse": 11
+    },
+    {
+      "title": "Przysięga Jonatana i wierna łaska dla jego domu",
+      "startVerse": 12,
+      "endVerse": 17
+    },
+    {
+      "title": "Znak trzech strzał",
+      "startVerse": 18,
+      "endVerse": 23
+    },
+    {
+      "title": "Puste miejsce Dawida przy stole",
+      "startVerse": 24,
+      "endVerse": 29
+    },
+    {
+      "title": "Gniew Saula i włócznia rzucona w Jonatana",
+      "startVerse": 30,
+      "endVerse": 34
+    },
+    {
+      "title": "Strzała za chłopcem i pożegnanie",
+      "startVerse": 35,
+      "endVerse": 42
+    }
+  ],
+  "verses": [
+    {
+      "id": "1SA.20.1",
+      "number": 1,
+      "text": "Dawid uciekł z Nawiot w Ramie, przyszedł i rzekł przed Jonatanem: Co uczyniłem? Jaka jest moja wina i jaki mój grzech przed twoim ojcem, że szuka mego życia?",
+      "sourceRefs": [
+        "orig.1SA.20.1"
+      ]
+    },
+    {
+      "id": "1SA.20.2",
+      "number": 2,
+      "text": "Odpowiedział mu: Nie daj Boże! Nie umrzesz. Oto mój ojciec nie czyni nic wielkiego ani małego, nie wyjawiwszy tego moim uszom. Dlaczego mój ojciec miałby ukrywać przede mną tę sprawę? To niemożliwe.",
+      "sourceRefs": [
+        "orig.1SA.20.2"
+      ]
+    },
+    {
+      "id": "1SA.20.3",
+      "number": 3,
+      "text": "Dawid znów przysiągł i rzekł: Twój ojciec dobrze wie, że znalazłem łaskę w twoich oczach, i mówi: Niech Jonatan o tym nie wie, aby się nie zasmucił. Lecz jak żyje PAN i jak żyje twoja dusza, tylko jeden krok dzieli mnie od śmierci.",
+      "sourceRefs": [
+        "orig.1SA.20.3"
+      ]
+    },
+    {
+      "id": "1SA.20.4",
+      "number": 4,
+      "text": "Jonatan rzekł do Dawida: Czego pragnie twoja dusza? Uczynię to dla ciebie.",
+      "sourceRefs": [
+        "orig.1SA.20.4"
+      ]
+    },
+    {
+      "id": "1SA.20.5",
+      "number": 5,
+      "text": "Dawid rzekł do Jonatana: Oto jutro jest nów, a ja powinienem zasiąść z królem do jedzenia. Pozwól mi odejść, a ukryję się na polu aż do wieczora trzeciego dnia.",
+      "sourceRefs": [
+        "orig.1SA.20.5"
+      ]
+    },
+    {
+      "id": "1SA.20.6",
+      "number": 6,
+      "text": "Jeśli twój ojciec zauważy moją nieobecność, powiesz: Dawid usilnie prosił mnie o pozwolenie, aby pobiec do Betlejem, swego miasta, gdyż tam jest doroczna ofiara dla całej rodziny.",
+      "sourceRefs": [
+        "orig.1SA.20.6"
+      ]
+    },
+    {
+      "id": "1SA.20.7",
+      "number": 7,
+      "text": "Jeśli powie: Dobrze, to pokój twemu słudze. Lecz jeśli się bardzo rozgniewa, wiedz, że postanowił zło.",
+      "sourceRefs": [
+        "orig.1SA.20.7"
+      ]
+    },
+    {
+      "id": "1SA.20.8",
+      "number": 8,
+      "text": "Okaż więc swemu słudze wierną łaskę, gdyż wprowadziłeś swego sługę w przymierze PANA z tobą. Jeśli jest we mnie wina, zabij mnie sam; po co miałbyś prowadzić mnie do twego ojca?",
+      "sourceRefs": [
+        "orig.1SA.20.8"
+      ]
+    },
+    {
+      "id": "1SA.20.9",
+      "number": 9,
+      "text": "Jonatan rzekł: Nie daj Boże! Gdybym wiedział, że mój ojciec postanowił sprowadzić na ciebie zło, czyż bym ci tego nie powiedział?",
+      "sourceRefs": [
+        "orig.1SA.20.9"
+      ]
+    },
+    {
+      "id": "1SA.20.10",
+      "number": 10,
+      "text": "Dawid rzekł do Jonatana: Kto mi doniesie, jeśli twój ojciec odpowie ci surowo?",
+      "sourceRefs": [
+        "orig.1SA.20.10"
+      ]
+    },
+    {
+      "id": "1SA.20.11",
+      "number": 11,
+      "text": "Jonatan rzekł do Dawida: Chodź, wyjdźmy na pole. Wyszli obaj na pole.",
+      "sourceRefs": [
+        "orig.1SA.20.11"
+      ]
+    },
+    {
+      "id": "1SA.20.12",
+      "number": 12,
+      "text": "Jonatan rzekł do Dawida: PAN, Bóg Izraela, świadkiem: gdy jutro o tej porze, trzeciego dnia, zbadam nastawienie mego ojca i okaże się, że jest przychylny Dawidowi, czyż wtedy nie poślę do ciebie i nie wyjawię tego twoim uszom?",
+      "sourceRefs": [
+        "orig.1SA.20.12"
+      ]
+    },
+    {
+      "id": "1SA.20.13",
+      "number": 13,
+      "text": "Niech PAN uczyni tak Jonatanowi i jeszcze więcej, jeśli mój ojciec zechce sprowadzić na ciebie zło, a ja nie wyjawię tego twoim uszom i nie wypuszczę cię, abyś odszedł w pokoju. Niech PAN będzie z tobą, jak był z moim ojcem.",
+      "sourceRefs": [
+        "orig.1SA.20.13"
+      ]
+    },
+    {
+      "id": "1SA.20.14",
+      "number": 14,
+      "text": "Jeśli jeszcze będę żył, czyż nie okażesz mi wiernej łaski PANA, abym nie umarł?",
+      "sourceRefs": [
+        "orig.1SA.20.14"
+      ]
+    },
+    {
+      "id": "1SA.20.15",
+      "number": 15,
+      "text": "Nie odcinaj swojej wiernej łaski od mego domu na wieki, także gdy PAN wytępi każdego z wrogów Dawida z powierzchni ziemi.",
+      "sourceRefs": [
+        "orig.1SA.20.15"
+      ]
+    },
+    {
+      "id": "1SA.20.16",
+      "number": 16,
+      "text": "Jonatan zawarł przymierze z domem Dawida, mówiąc: Niech PAN zażąda tego z ręki wrogów Dawida.",
+      "sourceRefs": [
+        "orig.1SA.20.16"
+      ]
+    },
+    {
+      "id": "1SA.20.17",
+      "number": 17,
+      "text": "Jonatan znów kazał Dawidowi przysiąć z powodu miłości, którą go miłował, gdyż miłował go jak własną duszę.",
+      "sourceRefs": [
+        "orig.1SA.20.17"
+      ]
+    },
+    {
+      "id": "1SA.20.18",
+      "number": 18,
+      "text": "Jonatan rzekł do niego: Jutro jest nów i zauważy się twoją nieobecność, gdyż twoje miejsce będzie puste.",
+      "sourceRefs": [
+        "orig.1SA.20.18"
+      ]
+    },
+    {
+      "id": "1SA.20.19",
+      "number": 19,
+      "text": "Trzeciego dnia zejdź szybko i przyjdź na miejsce, gdzie ukryłeś się w dniu tego wydarzenia, i usiądź przy kamieniu Ezel.",
+      "sourceRefs": [
+        "orig.1SA.20.19"
+      ]
+    },
+    {
+      "id": "1SA.20.20",
+      "number": 20,
+      "text": "Ja wystrzelę trzy strzały w bok, jakbym strzelał do celu.",
+      "sourceRefs": [
+        "orig.1SA.20.20"
+      ]
+    },
+    {
+      "id": "1SA.20.21",
+      "number": 21,
+      "text": "Potem poślę chłopca: Idź, znajdź strzały. Jeśli powiem chłopcu: Oto strzały są bliżej ciebie, weź je i przyjdź, gdyż pokój tobie i nic ci nie grozi, jak żyje PAN.",
+      "sourceRefs": [
+        "orig.1SA.20.21"
+      ]
+    },
+    {
+      "id": "1SA.20.22",
+      "number": 22,
+      "text": "Lecz jeśli tak powiem do chłopca: Oto strzały są dalej od ciebie, idź, gdyż PAN cię odsyła.",
+      "sourceRefs": [
+        "orig.1SA.20.22"
+      ]
+    },
+    {
+      "id": "1SA.20.23",
+      "number": 23,
+      "text": "A co do sprawy, o której mówiliśmy, ja i ty, oto PAN jest między mną a tobą na wieki.",
+      "sourceRefs": [
+        "orig.1SA.20.23"
+      ]
+    },
+    {
+      "id": "1SA.20.24",
+      "number": 24,
+      "text": "Dawid ukrył się na polu. Gdy nadszedł nów, król zasiadł do jedzenia chleba.",
+      "sourceRefs": [
+        "orig.1SA.20.24"
+      ]
+    },
+    {
+      "id": "1SA.20.25",
+      "number": 25,
+      "text": "Król usiadł na swoim miejscu, jak zwykle, przy ścianie. Jonatan powstał, Abner usiadł obok Saula, a miejsce Dawida było puste.",
+      "sourceRefs": [
+        "orig.1SA.20.25"
+      ]
+    },
+    {
+      "id": "1SA.20.26",
+      "number": 26,
+      "text": "Saul nic nie powiedział tego dnia, gdyż pomyślał: To przypadek; nie jest czysty, na pewno nie jest czysty.",
+      "sourceRefs": [
+        "orig.1SA.20.26"
+      ]
+    },
+    {
+      "id": "1SA.20.27",
+      "number": 27,
+      "text": "Następnego dnia po nowiu, drugiego dnia, miejsce Dawida znów było puste. Saul rzekł do Jonatana, swego syna: Dlaczego syn Jessego nie przyszedł na posiłek ani wczoraj, ani dziś?",
+      "sourceRefs": [
+        "orig.1SA.20.27"
+      ]
+    },
+    {
+      "id": "1SA.20.28",
+      "number": 28,
+      "text": "Jonatan odpowiedział Saulowi: Dawid usilnie prosił mnie o pozwolenie, aby pójść do Betlejem.",
+      "sourceRefs": [
+        "orig.1SA.20.28"
+      ]
+    },
+    {
+      "id": "1SA.20.29",
+      "number": 29,
+      "text": "Rzekł: Pozwól mi odejść, gdyż mamy w mieście ofiarę rodzinną i mój brat nakazał mi przyjść. Jeśli więc znalazłem łaskę w twoich oczach, pozwól mi odejść i zobaczyć moich braci. Dlatego nie przyszedł do stołu króla.",
+      "sourceRefs": [
+        "orig.1SA.20.29"
+      ]
+    },
+    {
+      "id": "1SA.20.30",
+      "number": 30,
+      "text": "Saul rozgniewał się na Jonatana i rzekł do niego: Synu przewrotnej buntowniczki! Czyż nie wiem, że wybrałeś syna Jessego na własną hańbę i na hańbę nagości twojej matki?",
+      "sourceRefs": [
+        "orig.1SA.20.30"
+      ]
+    },
+    {
+      "id": "1SA.20.31",
+      "number": 31,
+      "text": "Gdyż jak długo syn Jessego żyje na ziemi, nie ostaniesz się ty ani twoje królestwo. Teraz poślij i przyprowadź go do mnie, gdyż jest synem śmierci.",
+      "sourceRefs": [
+        "orig.1SA.20.31"
+      ]
+    },
+    {
+      "id": "1SA.20.32",
+      "number": 32,
+      "text": "Jonatan odpowiedział Saulowi, swemu ojcu: Dlaczego ma zostać zabity? Co uczynił?",
+      "sourceRefs": [
+        "orig.1SA.20.32"
+      ]
+    },
+    {
+      "id": "1SA.20.33",
+      "number": 33,
+      "text": "Saul rzucił w niego włócznią, aby go zabić. Jonatan poznał, że jego ojciec postanowił zabić Dawida.",
+      "sourceRefs": [
+        "orig.1SA.20.33"
+      ]
+    },
+    {
+      "id": "1SA.20.34",
+      "number": 34,
+      "text": "Jonatan powstał od stołu w gniewie i drugiego dnia nowiu nie jadł chleba, gdyż smucił się z powodu Dawida, ponieważ jego ojciec go znieważył.",
+      "sourceRefs": [
+        "orig.1SA.20.34"
+      ]
+    },
+    {
+      "id": "1SA.20.35",
+      "number": 35,
+      "text": "Rano Jonatan wyszedł na pole o umówionej porze z Dawidem, a mały chłopiec był z nim.",
+      "sourceRefs": [
+        "orig.1SA.20.35"
+      ]
+    },
+    {
+      "id": "1SA.20.36",
+      "number": 36,
+      "text": "Rzekł do chłopca: Biegnij, znajdź strzały, które wystrzelę. Chłopiec pobiegł, a on wystrzelił strzałę tak, aby przeleciała za niego.",
+      "sourceRefs": [
+        "orig.1SA.20.36"
+      ]
+    },
+    {
+      "id": "1SA.20.37",
+      "number": 37,
+      "text": "Gdy chłopiec doszedł do miejsca strzały, którą wystrzelił Jonatan, Jonatan zawołał za chłopcem: Czy strzała nie jest dalej od ciebie?",
+      "sourceRefs": [
+        "orig.1SA.20.37"
+      ]
+    },
+    {
+      "id": "1SA.20.38",
+      "number": 38,
+      "text": "Jonatan zawołał za chłopcem: Szybko, śpiesz się, nie zatrzymuj się! Chłopiec Jonatana zebrał strzały i przyszedł do swego pana.",
+      "sourceRefs": [
+        "orig.1SA.20.38"
+      ]
+    },
+    {
+      "id": "1SA.20.39",
+      "number": 39,
+      "text": "Chłopiec nic nie wiedział; tylko Jonatan i Dawid znali tę sprawę.",
+      "sourceRefs": [
+        "orig.1SA.20.39"
+      ]
+    },
+    {
+      "id": "1SA.20.40",
+      "number": 40,
+      "text": "Jonatan oddał swój sprzęt chłopcu, który był z nim, i rzekł do niego: Idź, zanieś to do miasta.",
+      "sourceRefs": [
+        "orig.1SA.20.40"
+      ]
+    },
+    {
+      "id": "1SA.20.41",
+      "number": 41,
+      "text": "Gdy chłopiec odszedł, Dawid powstał z miejsca od południa, upadł twarzą na ziemię i pokłonił się trzy razy. Pocałowali się wzajemnie i płakali wzajemnie, aż Dawid płakał jeszcze bardziej.",
+      "sourceRefs": [
+        "orig.1SA.20.41"
+      ]
+    },
+    {
+      "id": "1SA.20.42",
+      "number": 42,
+      "text": "Jonatan rzekł do Dawida: Idź w pokoju. Co do tego, co obaj przysięgliśmy w imię PANA, mówiąc: PAN będzie między mną a tobą oraz między moim potomstwem a twoim potomstwem na wieki.",
+      "sourceRefs": [
+        "orig.1SA.20.42"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.1SA.20.1",
+      "verseNumber": 1,
+      "text": "וַיִּבְרַח דָּוִד מנוות בָּרָמָה וַיָּבֹא וַיֹּאמֶר ׀ לִפְנֵי יְהוֹנָתָן מֶה עָשִׂיתִי מֶֽה־עֲוֺנִי וּמֶֽה־חַטָּאתִי לִפְנֵי אָבִיךָ כִּי מְבַקֵּשׁ אֶת־נַפְשִֽׁי ׃ Lematy: וַיִּבְרַח (1272); דָּוִד (1732); מנוות (5121); בָּרָמָה (7414); וַיָּבֹא (935); וַיֹּאמֶר (559); לִפְנֵי (6440); יְהוֹנָתָן (3083); מֶה (4100); עָשִׂיתִי (6213); מֶֽה (4100); עֲוֺנִי (5771); וּמֶֽה (4100); חַטָּאתִי (2403); לִפְנֵי (6440); אָבִיךָ (1); כִּי (3588); מְבַקֵּשׁ (1245); אֶת (853); נַפְשִֽׁי (5315)."
+    },
+    {
+      "id": "orig.1SA.20.2",
+      "verseNumber": 2,
+      "text": "וַיֹּאמֶר לוֹ חָלִילָה לֹא תָמוּת הִנֵּה לו־עשה אָבִי דָּבָר גָּדוֹל אוֹ דָּבָר קָטֹן וְלֹא יִגְלֶה אֶת־אָזְנִי וּמַדּוּעַ יַסְתִּיר אָבִי מִמֶּנִּי אֶת־הַדָּבָר הַזֶּה אֵין זֹֽאת ׃ Lematy: וַיֹּאמֶר (559); לוֹ (—); חָלִילָה (2486); לֹא (3808); תָמוּת (4191); הִנֵּה (2009); לו (—); עשה (6213); אָבִי (1); דָּבָר (1697); גָּדוֹל (1419); אוֹ (176); דָּבָר (1697); קָטֹן (6996); וְלֹא (3808); יִגְלֶה (1540); אֶת (853); אָזְנִי (241); וּמַדּוּעַ (4069); יַסְתִּיר (5641); אָבִי (1); מִמֶּנִּי (4480); אֶת (853); הַדָּבָר (1697); הַזֶּה (2088); אֵין (369); זֹֽאת (2063)."
+    },
+    {
+      "id": "orig.1SA.20.3",
+      "verseNumber": 3,
+      "text": "וַיִּשָּׁבַע עוֹד דָּוִד וַיֹּאמֶר יָדֹעַ יָדַע אָבִיךָ כִּֽי־מָצָאתִי חֵן בְּעֵינֶיךָ וַיֹּאמֶר אַל־יֵֽדַע־זֹאת יְהוֹנָתָן פֶּן־יֵֽעָצֵב וְאוּלָם חַי־יְהוָה וְחֵי נַפְשֶׁךָ כִּי כְפֶשַׂע בֵּינִי וּבֵין הַמָּֽוֶת ׃ Lematy: וַיִּשָּׁבַע (7650); עוֹד (5750); דָּוִד (1732); וַיֹּאמֶר (559); יָדֹעַ (3045); יָדַע (3045); אָבִיךָ (1); כִּֽי (3588); מָצָאתִי (4672); חֵן (2580); בְּעֵינֶיךָ (5869); וַיֹּאמֶר (559); אַל (408); יֵֽדַע (3045); זֹאת (2063); יְהוֹנָתָן (3083); פֶּן (6435); יֵֽעָצֵב (6087); וְאוּלָם (199); חַי (2416); יְהוָה (3068); וְחֵי (2416); נַפְשֶׁךָ (5315); כִּי (3588); כְפֶשַׂע (6587); בֵּינִי (996); וּבֵין (996); הַמָּֽוֶת (4194)."
+    },
+    {
+      "id": "orig.1SA.20.4",
+      "verseNumber": 4,
+      "text": "וַיֹּאמֶר יְהוֹנָתָן אֶל־דָּוִד מַה־תֹּאמַר נַפְשְׁךָ וְאֶֽעֱשֶׂה־לָּֽךְ ׃ פ Lematy: וַיֹּאמֶר (559); יְהוֹנָתָן (3083); אֶל (413); דָּוִד (1732); מַה (4100); תֹּאמַר (559); נַפְשְׁךָ (5315); וְאֶֽעֱשֶׂה (6213); לָּֽךְ (—)."
+    },
+    {
+      "id": "orig.1SA.20.5",
+      "verseNumber": 5,
+      "text": "וַיֹּאמֶר דָּוִד אֶל־יְהוֹנָתָן הִֽנֵּה־חֹדֶשׁ מָחָר וְאָנֹכִי יָשֹׁב־אֵשֵׁב עִם־הַמֶּלֶךְ לֶאֱכוֹל וְשִׁלַּחְתַּנִי וְנִסְתַּרְתִּי בַשָּׂדֶה עַד הָעֶרֶב הַשְּׁלִשִֽׁית ׃ Lematy: וַיֹּאמֶר (559); דָּוִד (1732); אֶל (413); יְהוֹנָתָן (3083); הִֽנֵּה (2009); חֹדֶשׁ (2320); מָחָר (4279); וְאָנֹכִי (595); יָשֹׁב (3427); אֵשֵׁב (3427); עִם (5973); הַמֶּלֶךְ (4428); לֶאֱכוֹל (398); וְשִׁלַּחְתַּנִי (7971); וְנִסְתַּרְתִּי (5641); בַשָּׂדֶה (7704); עַד (5704); הָעֶרֶב (6153); הַשְּׁלִשִֽׁית (7992)."
+    },
+    {
+      "id": "orig.1SA.20.6",
+      "verseNumber": 6,
+      "text": "אִם־פָּקֹד יִפְקְדֵנִי אָבִיךָ וְאָמַרְתָּ נִשְׁאֹל נִשְׁאַל מִמֶּנִּי דָוִד לָרוּץ בֵּֽית־לֶחֶם עִירוֹ כִּי זֶבַח הַיָּמִים שָׁם לְכָל־הַמִּשְׁפָּחָֽה ׃ Lematy: אִם (518); פָּקֹד (6485); יִפְקְדֵנִי (6485); אָבִיךָ (1); וְאָמַרְתָּ (559); נִשְׁאֹל (7592); נִשְׁאַל (7592); מִמֶּנִּי (4480); דָוִד (1732); לָרוּץ (7323); בֵּֽית (1035); לֶחֶם (1035); עִירוֹ (5892); כִּי (3588); זֶבַח (2077); הַיָּמִים (3117); שָׁם (8033); לְכָל (3605); הַמִּשְׁפָּחָֽה (4940)."
+    },
+    {
+      "id": "orig.1SA.20.7",
+      "verseNumber": 7,
+      "text": "אִם־כֹּה יֹאמַר טוֹב שָׁלוֹם לְעַבְדֶּךָ וְאִם־חָרֹה יֶֽחֱרֶה לוֹ דַּע כִּֽי־כָלְתָה הָרָעָה מֵעִמּֽוֹ ׃ Lematy: אִם (518); כֹּה (3541); יֹאמַר (559); טוֹב (2896); שָׁלוֹם (7965); לְעַבְדֶּךָ (5650); וְאִם (518); חָרֹה (2734); יֶֽחֱרֶה (2734); לוֹ (—); דַּע (3045); כִּֽי (3588); כָלְתָה (3615); הָרָעָה (7451); מֵעִמּֽוֹ (5973)."
+    },
+    {
+      "id": "orig.1SA.20.8",
+      "verseNumber": 8,
+      "text": "וְעָשִׂיתָ חֶסֶד עַל־עַבְדֶּךָ כִּי בִּבְרִית יְהוָה הֵבֵאתָ אֶֽת־עַבְדְּךָ עִמָּךְ וְאִם־יֶשׁ־בִּי עָוֺן הֲמִיתֵנִי אַתָּה וְעַד־אָבִיךָ לָמָּה־זֶּה תְבִיאֵֽנִי ׃ פ Lematy: וְעָשִׂיתָ (6213); חֶסֶד (2617); עַל (5921); עַבְדֶּךָ (5650); כִּי (3588); בִּבְרִית (1285); יְהוָה (3068); הֵבֵאתָ (935); אֶֽת (853); עַבְדְּךָ (5650); עִמָּךְ (5973); וְאִם (518); יֶשׁ (3426); בִּי (—); עָוֺן (5771); הֲמִיתֵנִי (4191); אַתָּה (859); וְעַד (5704); אָבִיךָ (1); לָמָּה (4100); זֶּה (2088); תְבִיאֵֽנִי (935)."
+    },
+    {
+      "id": "orig.1SA.20.9",
+      "verseNumber": 9,
+      "text": "וַיֹּאמֶר יְהוֹנָתָן חָלִילָה לָּךְ כִּי ׀ אִם־יָדֹעַ אֵדַע כִּֽי־כָלְתָה הָרָעָה מֵעִם אָבִי לָבוֹא עָלֶיךָ וְלֹא אֹתָהּ אַגִּיד לָֽךְ ׃ ס Lematy: וַיֹּאמֶר (559); יְהוֹנָתָן (3083); חָלִילָה (2486); לָּךְ (—); כִּי (3588); אִם (518); יָדֹעַ (3045); אֵדַע (3045); כִּֽי (3588); כָלְתָה (3615); הָרָעָה (7451); מֵעִם (5973); אָבִי (1); לָבוֹא (935); עָלֶיךָ (5921); וְלֹא (3808); אֹתָהּ (853); אַגִּיד (5046); לָֽךְ (—)."
+    },
+    {
+      "id": "orig.1SA.20.10",
+      "verseNumber": 10,
+      "text": "וַיֹּאמֶר דָּוִד אֶל־יְהוֹנָתָן מִי יַגִּיד לִי אוֹ מַה־יַּעַנְךָ אָבִיךָ קָשָֽׁה ׃ ס Lematy: וַיֹּאמֶר (559); דָּוִד (1732); אֶל (413); יְהוֹנָתָן (3083); מִי (4310); יַגִּיד (5046); לִי (—); אוֹ (176); מַה (4100); יַּעַנְךָ (6030); אָבִיךָ (1); קָשָֽׁה (7186)."
+    },
+    {
+      "id": "orig.1SA.20.11",
+      "verseNumber": 11,
+      "text": "וַיֹּאמֶר יְהֽוֹנָתָן אֶל־דָּוִד לְכָה וְנֵצֵא הַשָּׂדֶה וַיֵּצְאוּ שְׁנֵיהֶם הַשָּׂדֶֽה ׃ ס Lematy: וַיֹּאמֶר (559); יְהֽוֹנָתָן (3083); אֶל (413); דָּוִד (1732); לְכָה (3212); וְנֵצֵא (3318); הַשָּׂדֶה (7704); וַיֵּצְאוּ (3318); שְׁנֵיהֶם (8147); הַשָּׂדֶֽה (7704)."
+    },
+    {
+      "id": "orig.1SA.20.12",
+      "verseNumber": 12,
+      "text": "וַיֹּאמֶר יְהוֹנָתָן אֶל־דָּוִד יְהוָה אֱלֹהֵי יִשְׂרָאֵל כִּֽי־אֶחְקֹר אֶת־אָבִי כָּעֵת ׀ מָחָר הַשְּׁלִשִׁית וְהִנֵּה־טוֹב אֶל־דָּוִד וְלֹֽא־אָז אֶשְׁלַח אֵלֶיךָ וְגָלִיתִי אֶת־אָזְנֶֽךָ ׃ Lematy: וַיֹּאמֶר (559); יְהוֹנָתָן (3083); אֶל (413); דָּוִד (1732); יְהוָה (3068); אֱלֹהֵי (430); יִשְׂרָאֵל (3478); כִּֽי (3588); אֶחְקֹר (2713); אֶת (853); אָבִי (1); כָּעֵת (6256); מָחָר (4279); הַשְּׁלִשִׁית (7992); וְהִנֵּה (2009); טוֹב (2896); אֶל (413); דָּוִד (1732); וְלֹֽא (3808); אָז (227); אֶשְׁלַח (7971); אֵלֶיךָ (413); וְגָלִיתִי (1540); אֶת (853); אָזְנֶֽךָ (241)."
+    },
+    {
+      "id": "orig.1SA.20.13",
+      "verseNumber": 13,
+      "text": "כֹּֽה־יַעֲשֶׂה יְהוָה לִֽיהוֹנָתָן וְכֹה יֹסִיף כִּֽי־יֵיטִב אֶל־אָבִי אֶת־הָֽרָעָה עָלֶיךָ וְגָלִיתִי אֶת־אָזְנֶךָ וְשִׁלַּחְתִּיךָ וְהָלַכְתָּ לְשָׁלוֹם וִיהִי יְהוָה עִמָּךְ כַּאֲשֶׁר הָיָה עִם־אָבִֽי ׃ Lematy: כֹּֽה (3541); יַעֲשֶׂה (6213); יְהוָה (3068); לִֽיהוֹנָתָן (3083); וְכֹה (3541); יֹסִיף (3254); כִּֽי (3588); יֵיטִב (3190); אֶל (413); אָבִי (1); אֶת (853); הָֽרָעָה (7451); עָלֶיךָ (5921); וְגָלִיתִי (1540); אֶת (853); אָזְנֶךָ (241); וְשִׁלַּחְתִּיךָ (7971); וְהָלַכְתָּ (1980); לְשָׁלוֹם (7965); וִיהִי (1961); יְהוָה (3068); עִמָּךְ (5973); כַּאֲשֶׁר (834); הָיָה (1961); עִם (5973); אָבִֽי (1)."
+    },
+    {
+      "id": "orig.1SA.20.14",
+      "verseNumber": 14,
+      "text": "וְלֹא אִם־עוֹדֶנִּי חָי וְלֹֽא־תַעֲשֶׂה עִמָּדִי חֶסֶד יְהוָה וְלֹא אָמֽוּת ׃ Lematy: וְלֹא (3808); אִם (518); עוֹדֶנִּי (5750); חָי (2416); וְלֹֽא (3808); תַעֲשֶׂה (6213); עִמָּדִי (5978); חֶסֶד (2617); יְהוָה (3068); וְלֹא (3808); אָמֽוּת (4191)."
+    },
+    {
+      "id": "orig.1SA.20.15",
+      "verseNumber": 15,
+      "text": "וְלֹֽא־תַכְרִת אֶֽת־חַסְדְּךָ מֵעִם בֵּיתִי עַד־עוֹלָם וְלֹא בְּהַכְרִת יְהוָה אֶת־אֹיְבֵי דָוִד אִישׁ מֵעַל פְּנֵי הָאֲדָמָֽה ׃ Lematy: וְלֹֽא (3808); תַכְרִת (3772); אֶֽת (853); חַסְדְּךָ (2617); מֵעִם (5973); בֵּיתִי (1004); עַד (5704); עוֹלָם (5769); וְלֹא (3808); בְּהַכְרִת (3772); יְהוָה (3068); אֶת (853); אֹיְבֵי (341); דָוִד (1732); אִישׁ (376); מֵעַל (5921); פְּנֵי (6440); הָאֲדָמָֽה (127)."
+    },
+    {
+      "id": "orig.1SA.20.16",
+      "verseNumber": 16,
+      "text": "וַיִּכְרֹת יְהוֹנָתָן עִם־בֵּית דָּוִד וּבִקֵּשׁ יְהוָה מִיַּד אֹיְבֵי דָוִֽד ׃ Lematy: וַיִּכְרֹת (3772); יְהוֹנָתָן (3083); עִם (5973); בֵּית (1004); דָּוִד (1732); וּבִקֵּשׁ (1245); יְהוָה (3068); מִיַּד (3027); אֹיְבֵי (341); דָוִֽד (1732)."
+    },
+    {
+      "id": "orig.1SA.20.17",
+      "verseNumber": 17,
+      "text": "וַיּוֹסֶף יְהֽוֹנָתָן לְהַשְׁבִּיעַ אֶת־דָּוִד בְּאַהֲבָתוֹ אֹתוֹ כִּֽי־אַהֲבַת נַפְשׁוֹ אֲהֵבֽוֹ ׃ ס Lematy: וַיּוֹסֶף (3254); יְהֽוֹנָתָן (3083); לְהַשְׁבִּיעַ (7650); אֶת (853); דָּוִד (1732); בְּאַהֲבָתוֹ (160); אֹתוֹ (853); כִּֽי (3588); אַהֲבַת (160); נַפְשׁוֹ (5315); אֲהֵבֽוֹ (157)."
+    },
+    {
+      "id": "orig.1SA.20.18",
+      "verseNumber": 18,
+      "text": "וַיֹּֽאמֶר־לוֹ יְהוֹנָתָן מָחָר חֹדֶשׁ וְנִפְקַדְתָּ כִּי יִפָּקֵד מוֹשָׁבֶֽךָ ׃ Lematy: וַיֹּֽאמֶר (559); לוֹ (—); יְהוֹנָתָן (3083); מָחָר (4279); חֹדֶשׁ (2320); וְנִפְקַדְתָּ (6485); כִּי (3588); יִפָּקֵד (6485); מוֹשָׁבֶֽךָ (4186)."
+    },
+    {
+      "id": "orig.1SA.20.19",
+      "verseNumber": 19,
+      "text": "וְשִׁלַּשְׁתָּ תֵּרֵד מְאֹד וּבָאתָ אֶל־הַמָּקוֹם אֲשֶׁר־נִסְתַּרְתָּ שָּׁם בְּיוֹם הַֽמַּעֲשֶׂה וְיָשַׁבְתָּ אֵצֶל הָאֶבֶן הָאָֽזֶל ׃ Lematy: וְשִׁלַּשְׁתָּ (8027); תֵּרֵד (3381); מְאֹד (3966); וּבָאתָ (935); אֶל (413); הַמָּקוֹם (4725); אֲשֶׁר (834); נִסְתַּרְתָּ (5641); שָּׁם (8033); בְּיוֹם (3117); הַֽמַּעֲשֶׂה (4639); וְיָשַׁבְתָּ (3427); אֵצֶל (681); הָאֶבֶן (68); הָאָֽזֶל (237)."
+    },
+    {
+      "id": "orig.1SA.20.20",
+      "verseNumber": 20,
+      "text": "וַאֲנִי שְׁלֹשֶׁת הַחִצִּים צִדָּה אוֹרֶה לְשַֽׁלַּֽח־לִי לְמַטָּרָֽה ׃ Lematy: וַאֲנִי (589); שְׁלֹשֶׁת (7969); הַחִצִּים (2678); צִדָּה (6654); אוֹרֶה (3384); לְשַֽׁלַּֽח (7971); לִי (—); לְמַטָּרָֽה (4307)."
+    },
+    {
+      "id": "orig.1SA.20.21",
+      "verseNumber": 21,
+      "text": "וְהִנֵּה אֶשְׁלַח אֶת־הַנַּעַר לֵךְ מְצָא אֶת־הַחִצִּים אִם־אָמֹר אֹמַר לַנַּעַר הִנֵּה הַחִצִּים ׀ מִמְּךָ וָהֵנָּה קָחֶנּוּ ׀ וָבֹאָה כִּֽי־שָׁלוֹם לְךָ וְאֵין דָּבָר חַי־יְהוָֽה ׃ Lematy: וְהִנֵּה (2009); אֶשְׁלַח (7971); אֶת (853); הַנַּעַר (5288); לֵךְ (3212); מְצָא (4672); אֶת (853); הַחִצִּים (2678); אִם (518); אָמֹר (559); אֹמַר (559); לַנַּעַר (5288); הִנֵּה (2009); הַחִצִּים (2678); מִמְּךָ (4480); וָהֵנָּה (2008); קָחֶנּוּ (3947); וָבֹאָה (935); כִּֽי (3588); שָׁלוֹם (7965); לְךָ (—); וְאֵין (369); דָּבָר (1697); חַי (2416); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.1SA.20.22",
+      "verseNumber": 22,
+      "text": "וְאִם־כֹּה אֹמַר לָעֶלֶם הִנֵּה הַחִצִּים מִמְּךָ וָהָלְאָה לֵךְ כִּי שִֽׁלַּחֲךָ יְהוָֽה ׃ Lematy: וְאִם (518); כֹּה (3541); אֹמַר (559); לָעֶלֶם (5958); הִנֵּה (2009); הַחִצִּים (2678); מִמְּךָ (4480); וָהָלְאָה (1973); לֵךְ (3212); כִּי (3588); שִֽׁלַּחֲךָ (7971); יְהוָֽה (3068)."
+    },
+    {
+      "id": "orig.1SA.20.23",
+      "verseNumber": 23,
+      "text": "וְהַדָּבָר אֲשֶׁר דִּבַּרְנוּ אֲנִי וָאָתָּה הִנֵּה יְהוָה בֵּינִי וּבֵינְךָ עַד־עוֹלָֽם ׃ ס Lematy: וְהַדָּבָר (1697); אֲשֶׁר (834); דִּבַּרְנוּ (1696); אֲנִי (589); וָאָתָּה (859); הִנֵּה (2009); יְהוָה (3068); בֵּינִי (996); וּבֵינְךָ (996); עַד (5704); עוֹלָֽם (5769)."
+    },
+    {
+      "id": "orig.1SA.20.24",
+      "verseNumber": 24,
+      "text": "וַיִּסָּתֵר דָּוִד בַּשָּׂדֶה וַיְהִי הַחֹדֶשׁ וַיֵּשֶׁב הַמֶּלֶךְ על־הַלֶּחֶם לֶאֱכֽוֹל ׃ Lematy: וַיִּסָּתֵר (5641); דָּוִד (1732); בַּשָּׂדֶה (7704); וַיְהִי (1961); הַחֹדֶשׁ (2320); וַיֵּשֶׁב (3427); הַמֶּלֶךְ (4428); על (5921); הַלֶּחֶם (3899); לֶאֱכֽוֹל (398)."
+    },
+    {
+      "id": "orig.1SA.20.25",
+      "verseNumber": 25,
+      "text": "וַיֵּשֶׁב הַמֶּלֶךְ עַל־מוֹשָׁבוֹ כְּפַעַם ׀ בְּפַעַם אֶל־מוֹשַׁב הַקִּיר וַיָּקָם יְהוֹנָתָן וַיֵּשֶׁב אַבְנֵר מִצַּד שָׁאוּל וַיִּפָּקֵד מְקוֹם דָּוִֽד ׃ Lematy: וַיֵּשֶׁב (3427); הַמֶּלֶךְ (4428); עַל (5921); מוֹשָׁבוֹ (4186); כְּפַעַם (6471); בְּפַעַם (6471); אֶל (413); מוֹשַׁב (4186); הַקִּיר (7023); וַיָּקָם (6965); יְהוֹנָתָן (3083); וַיֵּשֶׁב (3427); אַבְנֵר (74); מִצַּד (6654); שָׁאוּל (7586); וַיִּפָּקֵד (6485); מְקוֹם (4725); דָּוִֽד (1732)."
+    },
+    {
+      "id": "orig.1SA.20.26",
+      "verseNumber": 26,
+      "text": "וְלֹֽא־דִבֶּר שָׁאוּל מְאוּמָה בַּיּוֹם הַהוּא כִּי אָמַר מִקְרֶה הוּא בִּלְתִּי טָהוֹר הוּא כִּֽי־לֹא טָהֽוֹר ׃ ס Lematy: וְלֹֽא (3808); דִבֶּר (1696); שָׁאוּל (7586); מְאוּמָה (3972); בַּיּוֹם (3117); הַהוּא (1931); כִּי (3588); אָמַר (559); מִקְרֶה (4745); הוּא (1931); בִּלְתִּי (1115); טָהוֹר (2889); הוּא (1931); כִּֽי (3588); לֹא (3808); טָהֽוֹר (2889)."
+    },
+    {
+      "id": "orig.1SA.20.27",
+      "verseNumber": 27,
+      "text": "וַיְהִי מִֽמָּחֳרַת הַחֹדֶשׁ הַשֵּׁנִי וַיִּפָּקֵד מְקוֹם דָּוִד ס וַיֹּאמֶר שָׁאוּל אֶל־יְהוֹנָתָן בְּנוֹ מַדּוּעַ לֹא־בָא בֶן־יִשַׁי גַּם־תְּמוֹל גַּם־הַיּוֹם אֶל־הַלָּֽחֶם ׃ Lematy: וַיְהִי (1961); מִֽמָּחֳרַת (4283); הַחֹדֶשׁ (2320); הַשֵּׁנִי (8145); וַיִּפָּקֵד (6485); מְקוֹם (4725); דָּוִד (1732); וַיֹּאמֶר (559); שָׁאוּל (7586); אֶל (413); יְהוֹנָתָן (3083); בְּנוֹ (1121); מַדּוּעַ (4069); לֹא (3808); בָא (935); בֶן (1121); יִשַׁי (3448); גַּם (1571); תְּמוֹל (8543); גַּם (1571); הַיּוֹם (3117); אֶל (413); הַלָּֽחֶם (3899)."
+    },
+    {
+      "id": "orig.1SA.20.28",
+      "verseNumber": 28,
+      "text": "וַיַּעַן יְהוֹנָתָן אֶת־שָׁאוּל נִשְׁאֹל נִשְׁאַל דָּוִד מֵעִמָּדִי עַד־בֵּית לָֽחֶם ׃ Lematy: וַיַּעַן (6030); יְהוֹנָתָן (3083); אֶת (853); שָׁאוּל (7586); נִשְׁאֹל (7592); נִשְׁאַל (7592); דָּוִד (1732); מֵעִמָּדִי (5978); עַד (5704); בֵּית (1035); לָֽחֶם (1035)."
+    },
+    {
+      "id": "orig.1SA.20.29",
+      "verseNumber": 29,
+      "text": "וַיֹּאמֶר שַׁלְּחֵנִי נָא כִּי זֶבַח מִשְׁפָּחָה לָנוּ בָּעִיר וְהוּא צִוָּֽה־לִי אָחִי וְעַתָּה אִם־מָצָאתִי חֵן בְּעֵינֶיךָ אִמָּלְטָה נָּא וְאֶרְאֶה אֶת־אֶחָי עַל־כֵּן לֹא־בָא אֶל־שֻׁלְחַן הַמֶּֽלֶךְ ׃ ס Lematy: וַיֹּאמֶר (559); שַׁלְּחֵנִי (7971); נָא (4994); כִּי (3588); זֶבַח (2077); מִשְׁפָּחָה (4940); לָנוּ (—); בָּעִיר (5892); וְהוּא (1931); צִוָּֽה (6680); לִי (—); אָחִי (251); וְעַתָּה (6258); אִם (518); מָצָאתִי (4672); חֵן (2580); בְּעֵינֶיךָ (5869); אִמָּלְטָה (4422); נָּא (4994); וְאֶרְאֶה (7200); אֶת (853); אֶחָי (251); עַל (5921); כֵּן (3651); לֹא (3808); בָא (935); אֶל (413); שֻׁלְחַן (7979); הַמֶּֽלֶךְ (4428)."
+    },
+    {
+      "id": "orig.1SA.20.30",
+      "verseNumber": 30,
+      "text": "וַיִּֽחַר־אַף שָׁאוּל בִּיהוֹנָתָן וַיֹּאמֶר לוֹ בֶּֽן־נַעֲוַת הַמַּרְדּוּת הֲלוֹא יָדַעְתִּי כִּֽי־בֹחֵר אַתָּה לְבֶן־יִשַׁי לְבָשְׁתְּךָ וּלְבֹשֶׁת עֶרְוַת אִמֶּֽךָ ׃ Lematy: וַיִּֽחַר (2734); אַף (639); שָׁאוּל (7586); בִּיהוֹנָתָן (3083); וַיֹּאמֶר (559); לוֹ (—); בֶּֽן (1121); נַעֲוַת (5753); הַמַּרְדּוּת (4780); הֲלוֹא (3808); יָדַעְתִּי (3045); כִּֽי (3588); בֹחֵר (977); אַתָּה (859); לְבֶן (1121); יִשַׁי (3448); לְבָשְׁתְּךָ (1322); וּלְבֹשֶׁת (1322); עֶרְוַת (6172); אִמֶּֽךָ (517)."
+    },
+    {
+      "id": "orig.1SA.20.31",
+      "verseNumber": 31,
+      "text": "כִּי כָל־הַיָּמִים אֲשֶׁר בֶּן־יִשַׁי חַי עַל־הָאֲדָמָה לֹא תִכּוֹן אַתָּה וּמַלְכוּתֶךָ וְעַתָּה שְׁלַח וְקַח אֹתוֹ אֵלַי כִּי בֶן־מָוֶת הֽוּא ׃ ס Lematy: כִּי (3588); כָל (3605); הַיָּמִים (3117); אֲשֶׁר (834); בֶּן (1121); יִשַׁי (3448); חַי (2425); עַל (5921); הָאֲדָמָה (127); לֹא (3808); תִכּוֹן (3559); אַתָּה (859); וּמַלְכוּתֶךָ (4438); וְעַתָּה (6258); שְׁלַח (7971); וְקַח (3947); אֹתוֹ (853); אֵלַי (413); כִּי (3588); בֶן (1121); מָוֶת (4194); הֽוּא (1931)."
+    },
+    {
+      "id": "orig.1SA.20.32",
+      "verseNumber": 32,
+      "text": "וַיַּעַן יְהוֹנָתָן אֶת־שָׁאוּל אָבִיו וַיֹּאמֶר אֵלָיו לָמָּה יוּמַת מֶה עָשָֽׂה ׃ Lematy: וַיַּעַן (6030); יְהוֹנָתָן (3083); אֶת (853); שָׁאוּל (7586); אָבִיו (1); וַיֹּאמֶר (559); אֵלָיו (413); לָמָּה (4100); יוּמַת (4191); מֶה (4100); עָשָֽׂה (6213)."
+    },
+    {
+      "id": "orig.1SA.20.33",
+      "verseNumber": 33,
+      "text": "וַיָּטֶל שָׁאוּל אֶֽת־הַחֲנִית עָלָיו לְהַכֹּתוֹ וַיֵּדַע יְהוֹנָתָן כִּֽי־כָלָה הִיא מֵעִם אָבִיו לְהָמִית אֶת־דָּוִֽד ׃ ס Lematy: וַיָּטֶל (2904); שָׁאוּל (7586); אֶֽת (853); הַחֲנִית (2595); עָלָיו (5921); לְהַכֹּתוֹ (5221); וַיֵּדַע (3045); יְהוֹנָתָן (3083); כִּֽי (3588); כָלָה (3617); הִיא (1931); מֵעִם (5973); אָבִיו (1); לְהָמִית (4191); אֶת (853); דָּוִֽד (1732)."
+    },
+    {
+      "id": "orig.1SA.20.34",
+      "verseNumber": 34,
+      "text": "וַיָּקָם יְהוֹנָתָן מֵעִם הַשֻּׁלְחָן בָּחֳרִי־אָף וְלֹא־אָכַל בְּיוֹם־הַחֹדֶשׁ הַשֵּׁנִי לֶחֶם כִּי נֶעְצַב אֶל־דָּוִד כִּי הִכְלִמוֹ אָבִֽיו ׃ ס Lematy: וַיָּקָם (6965); יְהוֹנָתָן (3083); מֵעִם (5973); הַשֻּׁלְחָן (7979); בָּחֳרִי (2750); אָף (639); וְלֹא (3808); אָכַל (398); בְּיוֹם (3117); הַחֹדֶשׁ (2320); הַשֵּׁנִי (8145); לֶחֶם (3899); כִּי (3588); נֶעְצַב (6087); אֶל (413); דָּוִד (1732); כִּי (3588); הִכְלִמוֹ (3637); אָבִֽיו (1)."
+    },
+    {
+      "id": "orig.1SA.20.35",
+      "verseNumber": 35,
+      "text": "וַיְהִי בַבֹּקֶר וַיֵּצֵא יְהוֹנָתָן הַשָּׂדֶה לְמוֹעֵד דָּוִד וְנַעַר קָטֹן עִמּֽוֹ ׃ Lematy: וַיְהִי (1961); בַבֹּקֶר (1242); וַיֵּצֵא (3318); יְהוֹנָתָן (3083); הַשָּׂדֶה (7704); לְמוֹעֵד (4150); דָּוִד (1732); וְנַעַר (5288); קָטֹן (6996); עִמּֽוֹ (5973)."
+    },
+    {
+      "id": "orig.1SA.20.36",
+      "verseNumber": 36,
+      "text": "וַיֹּאמֶר לְנַעֲרוֹ רֻץ מְצָא נָא אֶת־הַחִצִּים אֲשֶׁר אָנֹכִי מוֹרֶה הַנַּעַר רָץ וְהֽוּא־יָרָה הַחֵצִי לְהַעֲבִרֽוֹ ׃ Lematy: וַיֹּאמֶר (559); לְנַעֲרוֹ (5288); רֻץ (7323); מְצָא (4672); נָא (4994); אֶת (853); הַחִצִּים (2678); אֲשֶׁר (834); אָנֹכִי (595); מוֹרֶה (3384); הַנַּעַר (5288); רָץ (7323); וְהֽוּא (1931); יָרָה (3384); הַחֵצִי (2678); לְהַעֲבִרֽוֹ (5674)."
+    },
+    {
+      "id": "orig.1SA.20.37",
+      "verseNumber": 37,
+      "text": "וַיָּבֹא הַנַּעַר עַד־מְקוֹם הַחֵצִי אֲשֶׁר יָרָה יְהוֹנָתָן וַיִּקְרָא יְהוֹנָתָן אַחֲרֵי הַנַּעַר וַיֹּאמֶר הֲלוֹא הַחֵצִי מִמְּךָ וָהָֽלְאָה ׃ Lematy: וַיָּבֹא (935); הַנַּעַר (5288); עַד (5704); מְקוֹם (4725); הַחֵצִי (2678); אֲשֶׁר (834); יָרָה (3384); יְהוֹנָתָן (3083); וַיִּקְרָא (7121); יְהוֹנָתָן (3083); אַחֲרֵי (310); הַנַּעַר (5288); וַיֹּאמֶר (559); הֲלוֹא (3808); הַחֵצִי (2678); מִמְּךָ (4480); וָהָֽלְאָה (1973)."
+    },
+    {
+      "id": "orig.1SA.20.38",
+      "verseNumber": 38,
+      "text": "וַיִּקְרָא יְהֽוֹנָתָן אַחֲרֵי הַנַּעַר מְהֵרָה חוּשָׁה אַֽל־תַּעֲמֹד וַיְלַקֵּט נַעַר יְהֽוֹנָתָן אֶת־החצי וַיָּבֹא אֶל־אֲדֹנָֽיו ׃ Lematy: וַיִּקְרָא (7121); יְהֽוֹנָתָן (3083); אַחֲרֵי (310); הַנַּעַר (5288); מְהֵרָה (4120); חוּשָׁה (2363); אַֽל (408); תַּעֲמֹד (5975); וַיְלַקֵּט (3950); נַעַר (5288); יְהֽוֹנָתָן (3083); אֶת (853); החצי (2678); וַיָּבֹא (935); אֶל (413); אֲדֹנָֽיו (113)."
+    },
+    {
+      "id": "orig.1SA.20.39",
+      "verseNumber": 39,
+      "text": "וְהַנַּעַר לֹֽא־יָדַע מְאוּמָה אַךְ יְהֽוֹנָתָן וְדָוִד יָדְעוּ אֶת־הַדָּבָֽר ׃ Lematy: וְהַנַּעַר (5288); לֹֽא (3808); יָדַע (3045); מְאוּמָה (3972); אַךְ (389); יְהֽוֹנָתָן (3083); וְדָוִד (1732); יָדְעוּ (3045); אֶת (853); הַדָּבָֽר (1697)."
+    },
+    {
+      "id": "orig.1SA.20.40",
+      "verseNumber": 40,
+      "text": "וַיִּתֵּן יְהֽוֹנָתָן אֶת־כֵּלָיו אֶל־הַנַּעַר אֲשֶׁר־לוֹ וַיֹּאמֶר לוֹ לֵךְ הָבֵיא הָעִֽיר ׃ Lematy: וַיִּתֵּן (5414); יְהֽוֹנָתָן (3083); אֶת (853); כֵּלָיו (3627); אֶל (413); הַנַּעַר (5288); אֲשֶׁר (834); לוֹ (—); וַיֹּאמֶר (559); לוֹ (—); לֵךְ (3212); הָבֵיא (935); הָעִֽיר (5892)."
+    },
+    {
+      "id": "orig.1SA.20.41",
+      "verseNumber": 41,
+      "text": "הַנַּעַר בָּא וְדָוִד קָם מֵאֵצֶל הַנֶּגֶב וַיִּפֹּל לְאַפָּיו אַרְצָה וַיִּשְׁתַּחוּ שָׁלֹשׁ פְּעָמִים וַֽיִּשְּׁקוּ ׀ אִישׁ אֶת־רֵעֵהוּ וַיִּבְכּוּ אִישׁ אֶת־רֵעֵהוּ עַד־דָּוִד הִגְדִּֽיל ׃ Lematy: הַנַּעַר (5288); בָּא (935); וְדָוִד (1732); קָם (6965); מֵאֵצֶל (681); הַנֶּגֶב (5045); וַיִּפֹּל (5307); לְאַפָּיו (639); אַרְצָה (776); וַיִּשְׁתַּחוּ (7812); שָׁלֹשׁ (7969); פְּעָמִים (6471); וַֽיִּשְּׁקוּ (5401); אִישׁ (376); אֶת (853); רֵעֵהוּ (7453); וַיִּבְכּוּ (1058); אִישׁ (376); אֶת (853); רֵעֵהוּ (7453); עַד (5704); דָּוִד (1732); הִגְדִּֽיל (1431)."
+    },
+    {
+      "id": "orig.1SA.20.42",
+      "verseNumber": 42,
+      "text": "וַיֹּאמֶר יְהוֹנָתָן לְדָוִד לֵךְ לְשָׁלוֹם אֲשֶׁר נִשְׁבַּעְנוּ שְׁנֵינוּ אֲנַחְנוּ בְּשֵׁם יְהוָה לֵאמֹר יְהוָה יִֽהְיֶה ׀ בֵּינִי וּבֵינֶךָ וּבֵין זַרְעִי וּבֵין זַרְעֲךָ עַד־עוֹלָֽם ׃ פ Lematy: וַיֹּאמֶר (559); יְהוֹנָתָן (3083); לְדָוִד (1732); לֵךְ (1980); לְשָׁלוֹם (7965); אֲשֶׁר (834); נִשְׁבַּעְנוּ (7650); שְׁנֵינוּ (8147); אֲנַחְנוּ (587); בְּשֵׁם (8034); יְהוָה (3068); לֵאמֹר (559); יְהוָה (3068); יִֽהְיֶה (1961); בֵּינִי (996); וּבֵינֶךָ (996); וּבֵין (996); זַרְעִי (2233); וּבֵין (996); זַרְעֲךָ (2233); עַד (5704); עוֹלָֽם (5769)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.1SA.20",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: Dawid ucieka z Nawiot i pyta Jonatana o winę i grzech → Jonatan uspokaja: ojciec nic nie czyni bez wyjawienia jego uszom → Dawid przysięga: jeden krok dzieli go od śmierci → „Czego pragnie twoja dusza?” → plan: nów, ukrycie na polu do wieczora trzeciego dnia, wymówka o dorocznej ofierze rodzinnej w Betlejem → odpowiedź króla znakiem pokoju albo postanowionego zła → prośba o wierną łaskę w przymierzu PANA i „zabij mnie sam” → Jonatan przysięga wyjawić postanowione zło → wyjście na pole i przysięga w imię PANA, Boga Izraela → prośba Jonatana o wierną łaskę PANA dla siebie i nieodcinanie wiernej łaski od jego domu na wieki → przymierze z domem Dawida i ponowna przysięga z miłości jak do własnej duszy → znak: puste miejsce, kamień Ezel, trzy strzały bliżej albo dalej → „PAN jest między mną a tobą na wieki” → nów, król przy chlebie, puste miejsce Dawida, milczenie Saula i domysł o nieczystości → drugi dzień, pytanie o syna Jessego, wymówka Jonatana → gniew Saula, obelga, „syn śmierci”, pytanie Jonatana „Co uczynił?”, włócznia w Jonatana → Jonatan odchodzi od stołu w gniewie i nie je → rano pole, chłopiec, strzała za chłopcem, zebranie strzał → chłopiec nic nie wie, Dawid wstaje, pokłon trzy razy, pocałunek i płacz → „Idź w pokoju” i przysięga między potomstwami na wieki.\n- מִנָּיוֹת za qere (werset pierwszy) oddano „z Nawiot” — karta decyzji o ketiw/qere מנוות / מִנָּיוֹת; מֶה עָשִׂיתִי מֶה עֲוֺנִי וּמֶה חַטָּאתִי „Co uczyniłem? Jaka jest moja wina i jaki mój grzech”; מְבַקֵּשׁ אֶת נַפְשִׁי „szuka mego życia” (dosłownie „szuka mojej duszy”).\n- חָלִילָה (wersety drugi i dziewiąty) oddano „Nie daj Boże!” — karta decyzji; לֹא־יַעֲשֶׂה אָבִי דָבָר גָּדוֹל אוֹ דָבָר קָטֹן וְלֹא יִגְלֶה אֶת אָזְנִי za qere „mój ojciec nie czyni nic wielkiego ani małego, nie wyjawiwszy tego moim uszom” — karta decyzji o ketiw/qere לו־עשה / לֹא־יַעֲשֶׂה; אֵין זֹאת „To niemożliwe” (dosłownie „nie ma tego”).\n- יָדֹעַ יָדַע אָבִיךָ (werset trzeci) oddano „Twój ojciec dobrze wie” (konstrukcja bezokolicznika absolutnego); מָצָאתִי חֵן בְּעֵינֶיךָ „znalazłem łaskę w twoich oczach”; חַי יְהוָה וְחֵי נַפְשְׁךָ כִּי כְפֶשַׂע בֵּינִי וּבֵין הַמָּוֶת „jak żyje PAN i jak żyje twoja dusza, tylko jeden krok dzieli mnie od śmierci” — karta decyzji o כְּפֶשַׂע.\n- מַה תֹּאמַר נַפְשְׁךָ וְאֶעֱשֶׂה לָּךְ (werset czwarty) oddano „Czego pragnie twoja dusza? Uczynię to dla ciebie” — dosłownie „Co powie twoja dusza, a uczynię ci”.\n- חֹדֶשׁ (wersety piąty, osiemnasty, dwudziesty czwarty, dwudziesty siódmy i trzydziesty czwarty) oddano „nów” — karta decyzji; וְאָנֹכִי יָשֹׁב אֵשֵׁב עִם הַמֶּלֶךְ לֶאֱכוֹל „a ja powinienem zasiąść z królem do jedzenia”; עַד הָעֶרֶב הַשְּׁלִשִׁית „aż do wieczora trzeciego dnia” — forma żeńska הַשְּׁלִשִׁית przy męskim הָעֶרֶב, składnia eliptyczna — karta decyzji.\n- אִם פָּקֹד יִפְקְדֵנִי אָבִיךָ (werset szósty) oddano „Jeśli twój ojciec zauważy moją nieobecność” (dosłownie „jeśli ojciec twój policzy / sprawdzi mnie”); נִשְׁאֹל נִשְׁאַל מִמֶּנִּי דָוִד „Dawid usilnie prosił mnie o pozwolenie”; זֶבַח הַיָּמִים „doroczna ofiara” — karta decyzji.\n- טוֹב שָׁלוֹם לְעַבְדֶּךָ (werset siódmy) oddano „Dobrze, to pokój twemu słudze”; כָּלְתָה הָרָעָה מֵעִמּוֹ „postanowił zło” — dosłownie „zło dopełniło się / zostało postanowione z jego strony” — karta decyzji; ten sam zwrot w wersecie dziewiątym i pokrewny w wersecie trzydziestym trzecim.\n- וְעָשִׂיתָ חֶסֶד עַל עַבְדֶּךָ (werset ósmy) oddano „Okaż więc swemu słudze wierną łaskę” — osobna karta YELLOW dla tego wystąpienia חֶסֶד; בִּבְרִית יְהוָה הֵבֵאתָ אֶת עַבְדְּךָ עִמָּךְ „wprowadziłeś swego sługę w przymierze PANA z tobą”; וְעַד אָבִיךָ לָמָּה זֶּה תְבִיאֵנִי „po co miałbyś prowadzić mnie do twego ojca?”.\n- כִּי אִם יָדֹעַ אֵדַע כִּי כָלְתָה הָרָעָה מֵעִם אָבִי לָבוֹא עָלֶיךָ וְלֹא אֹתָהּ אַגִּיד לָךְ (werset dziewiąty) oddano „Gdybym wiedział, że mój ojciec postanowił sprowadzić na ciebie zło, czyż bym ci tego nie powiedział?” — składnia przysięgi z domyślnym zaprzeczeniem.\n- מִי יַגִּיד לִי אוֹ מַה יַּעַנְךָ אָבִיךָ קָשָׁה (werset dziesiąty) oddano „Kto mi doniesie, jeśli twój ojciec odpowie ci surowo?” — dosłownie „Kto mi doniesie albo co odpowie ci ojciec twój surowo?” — karta decyzji.\n- יְהוָה אֱלֹהֵי יִשְׂרָאֵל כִּי אֶחְקֹר אֶת אָבִי כָּעֵת מָחָר הַשְּׁלִשִׁית (werset dwunasty) oddano „PAN, Bóg Izraela, świadkiem: gdy jutro o tej porze, trzeciego dnia, zbadam nastawienie mego ojca” — formuła przysięgi bez czasownika, słowo „świadkiem” i „nastawienie” dopowiedziane według sensu — karta decyzji; וְהִנֵּה טוֹב אֶל דָּוִד וְלֹא אָז אֶשְׁלַח אֵלֶיךָ וְגָלִיתִי אֶת אָזְנֶךָ „i okaże się, że jest przychylny Dawidowi, czyż wtedy nie poślę do ciebie i nie wyjawię tego twoim uszom?”.\n- כֹּה יַעֲשֶׂה יְהוָה לִיהוֹנָתָן וְכֹה יֹסִיף (werset trzynasty) oddano „Niech PAN uczyni tak Jonatanowi i jeszcze więcej” — formuła przysięgi bez dopełnienia; כִּי יֵיטִב אֶל אָבִי אֶת הָרָעָה עָלֶיךָ „jeśli mój ojciec zechce sprowadzić na ciebie zło” (dosłownie „jeśli ojcu memu spodoba się zło przeciw tobie”); וִיהִי יְהוָה עִמָּךְ כַּאֲשֶׁר הָיָה עִם אָבִי „Niech PAN będzie z tobą, jak był z moim ojcem”.\n- וְלֹא אִם עוֹדֶנִּי חָי וְלֹא תַעֲשֶׂה עִמָּדִי חֶסֶד יְהוָה וְלֹא אָמוּת (werset czternasty) oddano „Jeśli jeszcze będę żył, czyż nie okażesz mi wiernej łaski PANA, abym nie umarł?” — zdanie eliptyczne z trzykrotnym לֹא, odczytane jako prośba w formie pytania — osobna karta YELLOW dla tego wystąpienia חֶסֶד wraz z kartą składni.\n- וְלֹא תַכְרִת אֶת חַסְדְּךָ מֵעִם בֵּיתִי עַד עוֹלָם (werset piętnasty) oddano „Nie odcinaj swojej wiernej łaski od mego domu na wieki” — osobna karta YELLOW dla tego wystąpienia חֶסֶד; וְלֹא בְּהַכְרִת יְהוָה אֶת אֹיְבֵי דָוִד אִישׁ מֵעַל פְּנֵי הָאֲדָמָה „także gdy PAN wytępi każdego z wrogów Dawida z powierzchni ziemi”.\n- וַיִּכְרֹת יְהוֹנָתָן עִם בֵּית דָּוִד (werset szesnasty) oddano „Jonatan zawarł przymierze z domem Dawida” — słowo „przymierze” dopowiedziane z czasownika כָּרַת w tym związku; וּבִקֵּשׁ יְהוָה מִיַּד אֹיְבֵי דָוִד „Niech PAN zażąda tego z ręki wrogów Dawida” — dopełnienie nie jest nazwane — karta decyzji.\n- כִּי אַהֲבַת נַפְשׁוֹ אֲהֵבוֹ (werset siedemnasty) oddano „gdyż miłował go jak własną duszę”.\n- וְנִפְקַדְתָּ כִּי יִפָּקֵד מוֹשָׁבֶךָ (werset osiemnasty) oddano „zauważy się twoją nieobecność, gdyż twoje miejsce będzie puste”.\n- וְשִׁלַּשְׁתָּ תֵּרֵד מְאֹד (werset dziewiętnasty) oddano „Trzeciego dnia zejdź szybko” — karta decyzji; בְּיוֹם הַמַּעֲשֶׂה „w dniu tego wydarzenia”; הָאֶבֶן הָאָזֶל „kamień Ezel” — karta decyzji o nazwie הָאָזֶל.\n- שְׁלֹשֶׁת הַחִצִּים צִדָּה אוֹרֶה לְשַׁלַּח לִי לְמַטָּרָה (werset dwudziesty) oddano „Ja wystrzelę trzy strzały w bok, jakbym strzelał do celu” — liczba zapisana słownie.\n- הִנֵּה הַחִצִּים מִמְּךָ וָהֵנָּה (werset dwudziesty pierwszy) oddano „Oto strzały są bliżej ciebie” (dosłownie „strzały od ciebie i tutaj”); כִּי שָׁלוֹם לְךָ וְאֵין דָּבָר חַי יְהוָה „gdyż pokój tobie i nic ci nie grozi, jak żyje PAN”.\n- הִנֵּה הַחִצִּים מִמְּךָ וָהָלְאָה (werset dwudziesty drugi) oddano „Oto strzały są dalej od ciebie”; כִּי שִׁלַּחֲךָ יְהוָה „gdyż PAN cię odsyła”.\n- הִנֵּה יְהוָה בֵּינִי וּבֵינְךָ עַד עוֹלָם (werset dwudziesty trzeci) oddano „oto PAN jest między mną a tobą na wieki”.\n- וַיֵּשֶׁב הַמֶּלֶךְ אֶל הַלֶּחֶם לֶאֱכוֹל za qere (werset dwudziesty czwarty) oddano „król zasiadł do jedzenia chleba” — karta decyzji o ketiw/qere על / אֶל.\n- עַל מוֹשָׁבוֹ כְּפַעַם בְּפַעַם אֶל מוֹשַׁב הַקִּיר (werset dwudziesty piąty) oddano „na swoim miejscu, jak zwykle, przy ścianie”; וַיָּקָם יְהוֹנָתָן „Jonatan powstał” dosłownie — karta decyzji; וַיִּפָּקֵד מְקוֹם דָּוִד „a miejsce Dawida było puste”.\n- מִקְרֶה הוּא בִּלְתִּי טָהוֹר הוּא כִּי לֹא טָהוֹר (werset dwudziesty szósty) oddano „To przypadek; nie jest czysty, na pewno nie jest czysty” — karta decyzji; tekst podaje domysł Saula bez rozstrzygania przyczyny nieobecności Dawida.\n- מִמָּחֳרַת הַחֹדֶשׁ הַשֵּׁנִי (werset dwudziesty siódmy) oddano „Następnego dnia po nowiu, drugiego dnia”; מַדּוּעַ לֹא בָא בֶן יִשַׁי גַּם תְּמוֹל גַּם הַיּוֹם אֶל הַלָּחֶם „Dlaczego syn Jessego nie przyszedł na posiłek ani wczoraj, ani dziś?”.\n- זֶבַח מִשְׁפָּחָה לָנוּ בָעִיר וְהוּא צִוָּה לִי אָחִי (werset dwudziesty dziewiąty) oddano „mamy w mieście ofiarę rodzinną i mój brat nakazał mi przyjść” — słowo „przyjść” dopowiedziane według sensu.\n- בֶּן נַעֲוַת הַמַּרְדּוּת (werset trzydziesty) oddano „Synu przewrotnej buntowniczki!” — karta decyzji; לְבָשְׁתְּךָ וּלְבֹשֶׁת עֶרְוַת אִמֶּךָ „na własną hańbę i na hańbę nagości twojej matki”.\n- לֹא תִכּוֹן אַתָּה וּמַלְכוּתֶךָ (werset trzydziesty pierwszy) oddano „nie ostaniesz się ty ani twoje królestwo”; כִּי בֶן מָוֶת הוּא „gdyż jest synem śmierci”.\n- לָמָּה יוּמַת מֶה עָשָׂה (werset trzydziesty drugi) oddano „Dlaczego ma zostać zabity? Co uczynił?”.\n- וַיָּטֶל שָׁאוּל אֶת הַחֲנִית עָלָיו לְהַכֹּתוֹ (werset trzydziesty trzeci) oddano „Saul rzucił w niego włócznią, aby go zabić”; כִּי כָלָה הִיא מֵעִם אָבִיו לְהָמִית אֶת דָּוִד „że jego ojciec postanowił zabić Dawida”.\n- בָּחֳרִי אָף (werset trzydziesty czwarty) oddano „w gniewie” (dosłownie „w paleniu gniewu”); כִּי נֶעְצַב אֶל דָּוִד כִּי הִכְלִמוֹ אָבִיו „gdyż smucił się z powodu Dawida, ponieważ jego ojciec go znieważył” — zaimek w הִכְלִמוֹ odnosi się do Jonatana.\n- לְמוֹעֵד דָּוִד (werset trzydziesty piąty) oddano „o umówionej porze z Dawidem”.\n- וְהוּא יָרָה הַחֵצִי לְהַעֲבִרוֹ (werset trzydziesty szósty) oddano „a on wystrzelił strzałę tak, aby przeleciała za niego”.\n- הֲלוֹא הַחֵצִי מִמְּךָ וָהָלְאָה (werset trzydziesty siódmy) oddano „Czy strzała nie jest dalej od ciebie?”.\n- מְהֵרָה חוּשָׁה אַל תַּעֲמֹד (werset trzydziesty ósmy) oddano „Szybko, śpiesz się, nie zatrzymuj się!”; וַיְלַקֵּט נַעַר יְהוֹנָתָן אֶת הַחִצִּים za qere „Chłopiec Jonatana zebrał strzały” — karta decyzji o ketiw/qere החצי / הַחִצִּים.\n- וְהַנַּעַר לֹא יָדַע מְאוּמָה אַךְ יְהוֹנָתָן וְדָוִד יָדְעוּ אֶת הַדָּבָר (werset trzydziesty dziewiąty) oddano „Chłopiec nic nie wiedział; tylko Jonatan i Dawid znali tę sprawę”.\n- אֶת כֵּלָיו (werset czterdziesty) oddano „swój sprzęt” — karta decyzji o כֵּלִים w tym miejscu.\n- הַנַּעַר בָּא וְדָוִד קָם מֵאֵצֶל הַנֶּגֶב (werset czterdziesty pierwszy) oddano „Gdy chłopiec odszedł, Dawid powstał z miejsca od południa” — dosłownie „chłopiec przyszedł / wszedł, a Dawid powstał od strony południa” — karta decyzji; וַיִּשְׁתַּחוּ שָׁלֹשׁ פְּעָמִים „i pokłonił się trzy razy” — liczba zapisana słownie; עַד דָּוִד הִגְדִּיל „aż Dawid płakał jeszcze bardziej” — karta decyzji.\n- לֵךְ לְשָׁלוֹם (werset czterdziesty drugi) oddano „Idź w pokoju”; אֲשֶׁר נִשְׁבַּעְנוּ שְׁנֵינוּ אֲנַחְנוּ בְּשֵׁם יְהוָה „Co do tego, co obaj przysięgliśmy w imię PANA”; יְהוָה יִהְיֶה בֵּינִי וּבֵינֶךָ וּבֵין זַרְעִי וּבֵין זַרְעֲךָ עַד עוֹלָם „PAN będzie między mną a tobą oraz między moim potomstwem a twoim potomstwem na wieki”.\n- אַשְׁרֵי nie występuje w tym rozdziale; חֶסֶד występuje trzykrotnie: werset ósmy, werset czternasty i werset piętnasty.\n\n---\n\nKarty decyzji\n\n1. Ketiw/qere מנוות / מִנָּיוֹת (werset pierwszy). A) za qere: „z Nawiot” (rekomenduję) czy B) za ketiw z odnotowaniem zapisu? Status: YELLOW.\n2. חָלִילָה (wersety drugi i dziewiąty). A) „Nie daj Boże!” (rekomenduję) czy B) „Uchowaj Boże!” czy C) „Daleko od tego!”? Status: YELLOW.\n3. Ketiw/qere לו־עשה / לֹא־יַעֲשֶׂה (werset drugi). A) za qere: „nie czyni” (rekomenduję) czy B) za ketiw: „czyni dla niego” z odnotowaniem? Status: YELLOW.\n4. כְּפֶשַׂע בֵּינִי וּבֵין הַמָּוֶת (werset trzeci). A) „tylko jeden krok dzieli mnie od śmierci” (rekomenduję) czy B) dosłownie „jak krok między mną a śmiercią”? Status: YELLOW.\n5. חֹדֶשׁ (wersety piąty, osiemnasty, dwudziesty czwarty, dwudziesty siódmy i trzydziesty czwarty). A) „nów” (rekomenduję) czy B) „święto nowiu” czy C) „pierwszy dzień miesiąca”? Status: YELLOW.\n6. הָעֶרֶב הַשְּׁלִשִׁית oraz מָחָר הַשְּׁלִשִׁית (wersety piąty i dwunasty). A) „wieczora trzeciego dnia” / „jutro o tej porze, trzeciego dnia” według sensu (rekomenduję) czy B) dosłownie z zachowaniem eliptycznej składni? Status: YELLOW.\n7. זֶבַח הַיָּמִים (werset szósty). A) „doroczna ofiara” (rekomenduję) czy B) „ofiara w wyznaczonym czasie” czy C) dosłownie „ofiara dni”? Status: YELLOW.\n8. כָּלְתָה הָרָעָה מֵעִמּוֹ (wersety siódmy i dziewiąty; pokrewne w wersecie trzydziestym trzecim). A) „postanowił zło” (rekomenduję) czy B) dosłownie „zło dopełniło się z jego strony” czy C) „zło jest już przesądzone”? Status: YELLOW.\n9. חֶסֶד (werset ósmy: וְעָשִׂיתָ חֶסֶד עַל עַבְדֶּךָ). A) „wierna łaska” (rekomenduję; propozycja w Przekładzie, odpowiednik nieujednolicony) czy B) „łaskawość” czy C) „miłosierdzie” czy D) „wierna miłość przymierza”? Status: YELLOW.\n10. מִי יַגִּיד לִי אוֹ מַה יַּעַנְךָ אָבִיךָ קָשָׁה (werset dziesiąty). A) „Kto mi doniesie, jeśli twój ojciec odpowie ci surowo?” (rekomenduję) czy B) dosłownie „Kto mi doniesie albo co odpowie ci ojciec twój surowo?”? Status: YELLOW.\n11. יְהוָה אֱלֹהֵי יִשְׂרָאֵל כִּי אֶחְקֹר אֶת אָבִי (werset dwunasty). A) „PAN, Bóg Izraela, świadkiem: gdy… zbadam nastawienie mego ojca” z dopowiedzianymi słowami (rekomenduję) czy B) dosłownie bez dopowiedzeń, z urwaną formułą przysięgi? Status: YELLOW.\n12. חֶסֶד (werset czternasty: חֶסֶד יְהוָה). A) „wierna łaska PANA” (rekomenduję; propozycja w Przekładzie, odpowiednik nieujednolicony) czy B) „łaskawość PANA” czy C) „miłosierdzie PANA” czy D) „wierna miłość przymierza PANA”? Status: YELLOW.\n13. Składnia wersetu czternastego z trzykrotnym לֹא. A) prośba w formie pytania: „Jeśli jeszcze będę żył, czyż nie okażesz mi…?” (rekomenduję) czy B) dosłownie z zachowaniem eliptycznych zaprzeczeń? Status: YELLOW.\n14. חֶסֶד (werset piętnasty: אֶת חַסְדְּךָ). A) „swojej wiernej łaski” (rekomenduję; propozycja w Przekładzie, odpowiednik nieujednolicony) czy B) „swojej łaskawości” czy C) „swego miłosierdzia” czy D) „swojej wiernej miłości przymierza”? Status: YELLOW.\n15. וּבִקֵּשׁ יְהוָה מִיַּד אֹיְבֵי דָוִד (werset szesnasty). A) „Niech PAN zażąda tego z ręki wrogów Dawida” z dopowiedzianym dopełnieniem (rekomenduję) czy B) dosłownie „i PAN zażąda z ręki wrogów Dawida” bez dopełnienia? Status: YELLOW.\n16. וְשִׁלַּשְׁתָּ תֵּרֵד מְאֹד (werset dziewiętnasty). A) „Trzeciego dnia zejdź szybko” (rekomenduję) czy B) „Gdy miną trzy dni, zejdź bardzo nisko” czy C) dosłownie „I potroisz, zejdziesz bardzo”? Status: YELLOW.\n17. הָאֶבֶן הָאָזֶל (werset dziewiętnasty). A) „kamień Ezel” jako nazwa (rekomenduję) czy B) „kamień drogowskazu” czy C) „kamień odejścia”? Status: YELLOW.\n18. Ketiw/qere על / אֶל (werset dwudziesty czwarty). A) za qere: „zasiadł do jedzenia chleba” (rekomenduję) czy B) za ketiw: „zasiadł przy chlebie” z odnotowaniem? Status: YELLOW.\n19. וַיָּקָם יְהוֹנָתָן (werset dwudziesty piąty). A) dosłownie „Jonatan powstał” (rekomenduję) czy B) „Jonatan zasiadł naprzeciw” według domysłu z układu stołu? Status: YELLOW.\n20. מִקְרֶה הוּא בִּלְתִּי טָהוֹר הוּא (werset dwudziesty szósty). A) „To przypadek; nie jest czysty, na pewno nie jest czysty” (rekomenduję) czy B) „Coś mu się przydarzyło; jest nieczysty, z pewnością nieczysty”? Status: YELLOW.\n21. בֶּן נַעֲוַת הַמַּרְדּוּת (werset trzydziesty). A) „Synu przewrotnej buntowniczki!” (rekomenduję) czy B) „Synu zbuntowanej przewrotności!” czy C) dosłownie „Synu przewrotności buntu!”? Status: YELLOW.\n22. Ketiw/qere החצי / הַחִצִּים (werset trzydziesty ósmy). A) za qere: „zebrał strzały” (rekomenduję) czy B) za ketiw: „zebrał strzałę” z odnotowaniem? Status: YELLOW.\n23. כֵּלָיו (werset czterdziesty). A) „swój sprzęt” (rekomenduję) czy B) „swoją broń” czy C) „swoje rzeczy”? Status: YELLOW.\n24. הַנַּעַר בָּא (werset czterdziesty pierwszy). A) „Gdy chłopiec odszedł” według sensu sceny (rekomenduję) czy B) dosłownie „Chłopiec przyszedł” z odnotowaniem napięcia w narracji? Status: YELLOW.\n25. עַד דָּוִד הִגְדִּיל (werset czterdziesty pierwszy). A) „aż Dawid płakał jeszcze bardziej” (rekomenduję) czy B) dosłownie „aż Dawid przewyższył” czy C) „aż Dawid płakał najmocniej”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapisy ketiw/qere odnotowane w warstwach Oryginału i Głębi oraz na kartach decyzji.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy 1Sam.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola programowa: wersety hebrajskie: 42; wersety Przekładu: 42; wersety Oryginału: 42; wystąpienia חֶסֶד (lemat Strong 2617): 3 (werset ósmy, werset czternasty i werset piętnasty, każde z osobną kartą YELLOW); wystąpienia אַשְׁרֵי: 0; karty YELLOW: 25; zapisy ketiw/qere w wersetach pierwszym, drugim, dwudziestym czwartym i trzydziestym ósmym sprawdzone w drugim porównaniu ze źródłem.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.1SA.20",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział dwudziesty jest rozdziałem przymierza zawartego pod groźbą śmierci. Dawid prosi o wierną łaskę, a Jonatan odpowiada przysięgą i sam prosi o wierną łaskę dla swego domu na wieki, choć wie, że tron ojca może przez to stracić. Znak strzał chroni Dawida, ale nie usuwa bólu pożegnania: obaj płaczą, a Dawid jeszcze bardziej.\n\nPytania: Czy dotrzymuję słowa danego przyjacielowi, gdy kosztuje mnie to własną pozycję? Czy proszę o wierną łaskę także dla domu drugiego człowieka, a nie tylko dla siebie?\n\nGest na dziś: dotrzymaj dziś jednej obietnicy danej bliskiej osobie i pomódl się za jej dom.\n\nModlitwa: PANIE, bądź między mną a tymi, których miłuję, i naucz mnie wiernej łaski, która nie kończy się na mnie. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
