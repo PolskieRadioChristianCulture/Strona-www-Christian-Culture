@@ -230,12 +230,15 @@ export async function publishApokalipsaEpisodeToSpotify(epNum = 1, { showId = nu
     await publishBtn.click();
     await sleep(7000);
 
-    // 7. Weryfikacja
+    // 7. Weryfikacja (szukamy wiersza dla konkretnego odcinka, bo wersje robocze mogą być nad opublikowanymi)
     await page.goto(episodesUrl, { waitUntil: 'domcontentloaded', timeout: 60000 });
     await sleep(4000);
-    const firstRowText = await page.locator('tr').nth(1).innerText().catch(() => '');
-    if (!firstRowText.includes('Opublikowano') && !firstRowText.includes('Published')) {
-      throw new Error(`Weryfikacja po publikacji nie powiodła się. Wiersz: ${firstRowText.replace(/\s+/g, ' ')}`);
+    const matchingRowText = await page.evaluate((nnn) => {
+      const rows = [...document.querySelectorAll('tr')].map(tr => (tr.innerText || '').replace(/\s+/g, ' ').trim());
+      return rows.find(r => r.includes(`${nnn}.`) && (r.includes('Opublikowano') || r.includes('Published'))) || rows.find(r => r.includes(`${nnn}.`)) || rows[1] || '';
+    }, ep.nnn).catch(() => '');
+    if (!matchingRowText.includes('Opublikowano') && !matchingRowText.includes('Published')) {
+      throw new Error(`Weryfikacja po publikacji nie powiodła się. Wiersz: ${matchingRowText}`);
     }
 
     state.showId = resolvedShowId;
