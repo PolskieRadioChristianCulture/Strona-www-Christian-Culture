@@ -1,0 +1,533 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "JDG",
+  "slug": "sedziow",
+  "bookName": "Księga Sędziów",
+  "shortRef": "Sdz 8",
+  "chapter": 8,
+  "chapterTitle": "Księga Sędziów — Rozdział 8",
+  "expectedVerseCount": 35,
+  "edition": "bcc-pl",
+  "revision": "0.20.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-JOS24-JDG1-9"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/sedziow/8/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Spór mężów Efraima",
+      "startVerse": 1,
+      "endVerse": 3
+    },
+    {
+      "title": "Sukkot i Penuel odmawiają chleba",
+      "startVerse": 4,
+      "endVerse": 9
+    },
+    {
+      "title": "Pojmanie Zebacha i Salmunny",
+      "startVerse": 10,
+      "endVerse": 21
+    },
+    {
+      "title": "PAN będzie panował",
+      "startVerse": 22,
+      "endVerse": 28
+    },
+    {
+      "title": "Synowie i śmierć Gedeona",
+      "startVerse": 29,
+      "endVerse": 32
+    },
+    {
+      "title": "Odstępstwo po śmierci Gedeona",
+      "startVerse": 33,
+      "endVerse": 35
+    }
+  ],
+  "verses": [
+    {
+      "id": "JDG.8.1",
+      "number": 1,
+      "text": "Mężowie Efraima powiedzieli do niego: Co to za rzecz uczyniłeś nam, że nie wezwałeś nas, gdy poszedłeś walczyć z Midianem? I spierali się z nim gwałtownie.",
+      "sourceRefs": [
+        "orig.JDG.8.1"
+      ]
+    },
+    {
+      "id": "JDG.8.2",
+      "number": 2,
+      "text": "Powiedział do nich: Co uczyniłem teraz w porównaniu z wami? Czyż pokłosie Efraima nie jest lepsze niż winobranie Abiezera?",
+      "sourceRefs": [
+        "orig.JDG.8.2"
+      ]
+    },
+    {
+      "id": "JDG.8.3",
+      "number": 3,
+      "text": "W waszą rękę Bóg wydał książąt Midianu, Oreba i Zeeba; a co ja mogłem uczynić w porównaniu z wami? Wtedy ich duch uspokoił się względem niego, gdy wypowiedział tę rzecz.",
+      "sourceRefs": [
+        "orig.JDG.8.3"
+      ]
+    },
+    {
+      "id": "JDG.8.4",
+      "number": 4,
+      "text": "Gedeon przybył nad Jordan i przeprawiał się, on i trzystu mężów, którzy byli z nim, zmęczeni, lecz ścigający.",
+      "sourceRefs": [
+        "orig.JDG.8.4"
+      ]
+    },
+    {
+      "id": "JDG.8.5",
+      "number": 5,
+      "text": "Powiedział do mężów Sukkot: Dajcie, proszę, bochenki chleba ludowi, który idzie za mną, gdyż są zmęczeni, a ja ścigam Zebacha i Salmunnę, królów Midianu.",
+      "sourceRefs": [
+        "orig.JDG.8.5"
+      ]
+    },
+    {
+      "id": "JDG.8.6",
+      "number": 6,
+      "text": "Książęta Sukkot powiedzieli: Czy dłoń Zebacha i Salmunny jest już w twojej ręce, abyśmy dali chleb twojemu wojsku?",
+      "sourceRefs": [
+        "orig.JDG.8.6"
+      ]
+    },
+    {
+      "id": "JDG.8.7",
+      "number": 7,
+      "text": "Gedeon powiedział: Dlatego gdy PAN wyda Zebacha i Salmunnę w moją rękę, wymłócę wasze ciało cierniami pustyni i ostami.",
+      "sourceRefs": [
+        "orig.JDG.8.7"
+      ]
+    },
+    {
+      "id": "JDG.8.8",
+      "number": 8,
+      "text": "Stamtąd poszedł do Penuel i mówił do nich tak samo, a mężowie Penuel odpowiedzieli mu tak, jak odpowiedzieli mężowie Sukkot.",
+      "sourceRefs": [
+        "orig.JDG.8.8"
+      ]
+    },
+    {
+      "id": "JDG.8.9",
+      "number": 9,
+      "text": "Powiedział też do mężów Penuel: Gdy wrócę w pokoju, zburzę tę wieżę.",
+      "sourceRefs": [
+        "orig.JDG.8.9"
+      ]
+    },
+    {
+      "id": "JDG.8.10",
+      "number": 10,
+      "text": "Zebach i Salmunna byli w Karkor, a ich obóz z nimi, około piętnastu tysięcy, wszyscy, którzy pozostali z całego obozu synów Wschodu; poległych zaś było sto dwadzieścia tysięcy mężów dobywających miecza.",
+      "sourceRefs": [
+        "orig.JDG.8.10"
+      ]
+    },
+    {
+      "id": "JDG.8.11",
+      "number": 11,
+      "text": "Gedeon poszedł drogą tych, którzy mieszkają w namiotach, na wschód od Nobach i Jogbohy, i pobił obóz, a obóz czuł się bezpiecznie.",
+      "sourceRefs": [
+        "orig.JDG.8.11"
+      ]
+    },
+    {
+      "id": "JDG.8.12",
+      "number": 12,
+      "text": "Zebach i Salmunna uciekli, a on ścigał ich i pojmał dwóch królów Midianu, Zebacha i Salmunnę, a cały obóz wprawił w przerażenie.",
+      "sourceRefs": [
+        "orig.JDG.8.12"
+      ]
+    },
+    {
+      "id": "JDG.8.13",
+      "number": 13,
+      "text": "Gedeon, syn Joasza, wrócił z wojny od wzniesienia Cheresa.",
+      "sourceRefs": [
+        "orig.JDG.8.13"
+      ]
+    },
+    {
+      "id": "JDG.8.14",
+      "number": 14,
+      "text": "Pojmał młodzieńca spośród mężów Sukkot i wypytał go, a ten spisał dla niego książąt Sukkot i jego starszych, siedemdziesięciu siedmiu mężów.",
+      "sourceRefs": [
+        "orig.JDG.8.14"
+      ]
+    },
+    {
+      "id": "JDG.8.15",
+      "number": 15,
+      "text": "Przyszedł do mężów Sukkot i powiedział: Oto Zebach i Salmunna, z powodu których urągaliście mi, mówiąc: Czy dłoń Zebacha i Salmunny jest już w twojej ręce, abyśmy dali chleb twoim zmęczonym mężom?",
+      "sourceRefs": [
+        "orig.JDG.8.15"
+      ]
+    },
+    {
+      "id": "JDG.8.16",
+      "number": 16,
+      "text": "Wziął starszych miasta oraz ciernie pustyni i osty i dał przez nie poznać mężom Sukkot.",
+      "sourceRefs": [
+        "orig.JDG.8.16"
+      ]
+    },
+    {
+      "id": "JDG.8.17",
+      "number": 17,
+      "text": "Wieżę Penuel zburzył i zabił mężów miasta.",
+      "sourceRefs": [
+        "orig.JDG.8.17"
+      ]
+    },
+    {
+      "id": "JDG.8.18",
+      "number": 18,
+      "text": "Powiedział do Zebacha i Salmunny: Jakimi byli mężowie, których zabiliście na Taborze? Odpowiedzieli: Tacy jak ty, tacy i oni; każdy miał wygląd synów królewskich.",
+      "sourceRefs": [
+        "orig.JDG.8.18"
+      ]
+    },
+    {
+      "id": "JDG.8.19",
+      "number": 19,
+      "text": "Powiedział: To moi bracia, synowie mojej matki. Na życie PANA! Gdybyście zostawili ich przy życiu, nie zabiłbym was.",
+      "sourceRefs": [
+        "orig.JDG.8.19"
+      ]
+    },
+    {
+      "id": "JDG.8.20",
+      "number": 20,
+      "text": "Powiedział do Jetera, swojego pierworodnego: Wstań, zabij ich. Lecz młodzieniec nie dobył miecza, gdyż się bał, bo był jeszcze młodzieńcem.",
+      "sourceRefs": [
+        "orig.JDG.8.20"
+      ]
+    },
+    {
+      "id": "JDG.8.21",
+      "number": 21,
+      "text": "Zebach i Salmunna powiedzieli: Wstań ty i rzuć się na nas, gdyż jaki mąż, taka jego siła. Gedeon wstał i zabił Zebacha i Salmunnę i wziął półksiężyce, które były na szyjach ich wielbłądów.",
+      "sourceRefs": [
+        "orig.JDG.8.21"
+      ]
+    },
+    {
+      "id": "JDG.8.22",
+      "number": 22,
+      "text": "Mężowie Izraela powiedzieli do Gedeona: Panuj nad nami, ty i twój syn, i syn twojego syna, gdyż wybawiłeś nas z ręki Midianu.",
+      "sourceRefs": [
+        "orig.JDG.8.22"
+      ]
+    },
+    {
+      "id": "JDG.8.23",
+      "number": 23,
+      "text": "Gedeon powiedział do nich: Nie ja będę panował nad wami ani mój syn nie będzie panował nad wami; PAN będzie panował nad wami.",
+      "sourceRefs": [
+        "orig.JDG.8.23"
+      ]
+    },
+    {
+      "id": "JDG.8.24",
+      "number": 24,
+      "text": "Gedeon powiedział do nich: Poproszę was o jedną rzecz: dajcie mi każdy kolczyk ze swojego łupu. Mieli bowiem złote kolczyki, gdyż byli Izmaelitami.",
+      "sourceRefs": [
+        "orig.JDG.8.24"
+      ]
+    },
+    {
+      "id": "JDG.8.25",
+      "number": 25,
+      "text": "Powiedzieli: Na pewno damy. Rozpostarli szatę i każdy rzucił na nią kolczyk ze swojego łupu.",
+      "sourceRefs": [
+        "orig.JDG.8.25"
+      ]
+    },
+    {
+      "id": "JDG.8.26",
+      "number": 26,
+      "text": "Waga złotych kolczyków, o które prosił, wyniosła tysiąc siedemset złota, oprócz półksiężyców, wisiorków i purpurowych szat, które były na królach Midianu, i oprócz naszyjników, które były na szyjach ich wielbłądów.",
+      "sourceRefs": [
+        "orig.JDG.8.26"
+      ]
+    },
+    {
+      "id": "JDG.8.27",
+      "number": 27,
+      "text": "Gedeon uczynił z niego efod i ustawił go w swoim mieście, w Ofrze; a cały Izrael uprawiał tam nierząd za nim i stał się sidłem dla Gedeona i jego domu.",
+      "sourceRefs": [
+        "orig.JDG.8.27"
+      ]
+    },
+    {
+      "id": "JDG.8.28",
+      "number": 28,
+      "text": "Midian został upokorzony przed synami Izraela i nie podniósł już głowy; a ziemia miała pokój przez czterdzieści lat za dni Gedeona.",
+      "sourceRefs": [
+        "orig.JDG.8.28"
+      ]
+    },
+    {
+      "id": "JDG.8.29",
+      "number": 29,
+      "text": "Jerubbaal, syn Joasza, poszedł i zamieszkał w swoim domu.",
+      "sourceRefs": [
+        "orig.JDG.8.29"
+      ]
+    },
+    {
+      "id": "JDG.8.30",
+      "number": 30,
+      "text": "Gedeon miał siedemdziesięciu synów, wychodzących z jego biodra, gdyż miał wiele żon.",
+      "sourceRefs": [
+        "orig.JDG.8.30"
+      ]
+    },
+    {
+      "id": "JDG.8.31",
+      "number": 31,
+      "text": "Jego nałożnica, która była w Sychem, także urodziła mu syna, a on nadał mu imię Abimelek.",
+      "sourceRefs": [
+        "orig.JDG.8.31"
+      ]
+    },
+    {
+      "id": "JDG.8.32",
+      "number": 32,
+      "text": "Gedeon, syn Joasza, umarł w dobrej starości i został pochowany w grobie Joasza, swojego ojca, w Ofrze Abiezerytów.",
+      "sourceRefs": [
+        "orig.JDG.8.32"
+      ]
+    },
+    {
+      "id": "JDG.8.33",
+      "number": 33,
+      "text": "Gdy Gedeon umarł, synowie Izraela znów uprawiali nierząd za Baalami i ustanowili sobie Baal-Berita bogiem.",
+      "sourceRefs": [
+        "orig.JDG.8.33"
+      ]
+    },
+    {
+      "id": "JDG.8.34",
+      "number": 34,
+      "text": "Synowie Izraela nie pamiętali PANA, swojego Boga, który wybawiał ich z ręki wszystkich ich wrogów dokoła.",
+      "sourceRefs": [
+        "orig.JDG.8.34"
+      ]
+    },
+    {
+      "id": "JDG.8.35",
+      "number": 35,
+      "text": "I nie okazali wiernej łaski domowi Jerubbaala-Gedeona stosownie do całego dobra, które uczynił Izraelowi.",
+      "sourceRefs": [
+        "orig.JDG.8.35"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.JDG.8.1",
+      "verseNumber": 1,
+      "text": "וַיֹּאמְרוּ אֵלָיו אִישׁ אֶפְרַיִם מָֽה־הַדָּבָר הַזֶּה עָשִׂיתָ לָּנוּ לְבִלְתִּי קְרֹאות לָנוּ כִּי הָלַכְתָּ לְהִלָּחֵם בְּמִדְיָן וַיְרִיבוּן אִתּוֹ בְּחָזְקָֽה ׃ Lematy: וַיֹּאמְרוּ (559); אֵלָיו (413); אִישׁ (376); אֶפְרַיִם (669); מָֽה (4100); הַדָּבָר (1697); הַזֶּה (2088); עָשִׂיתָ (6213); לָּנוּ (—); לְבִלְתִּי (1115); קְרֹאות (7121); לָנוּ (—); כִּי (3588); הָלַכְתָּ (1980); לְהִלָּחֵם (3898); בְּמִדְיָן (4080); וַיְרִיבוּן (7378); אִתּוֹ (854); בְּחָזְקָֽה (2394)."
+    },
+    {
+      "id": "orig.JDG.8.2",
+      "verseNumber": 2,
+      "text": "וַיֹּאמֶר אֲלֵיהֶם מֶה־עָשִׂיתִי עַתָּה כָּכֶם הֲלוֹא טוֹב עֹלְלוֹת אֶפְרַיִם מִבְצִיר אֲבִיעֶֽזֶר ׃ Lematy: וַיֹּאמֶר (559); אֲלֵיהֶם (413); מֶה (4100); עָשִׂיתִי (6213); עַתָּה (6258); כָּכֶם (—); הֲלוֹא (3808); טוֹב (2896); עֹלְלוֹת (5955); אֶפְרַיִם (669); מִבְצִיר (1210); אֲבִיעֶֽזֶר (44)."
+    },
+    {
+      "id": "orig.JDG.8.3",
+      "verseNumber": 3,
+      "text": "בְּיֶדְכֶם נָתַן אֱלֹהִים אֶת־שָׂרֵי מִדְיָן אֶת־עֹרֵב וְאֶת־זְאֵב וּמַה־יָּכֹלְתִּי עֲשׂוֹת כָּכֶם אָז רָפְתָה רוּחָם מֵֽעָלָיו בְּדַבְּרוֹ הַדָּבָר הַזֶּֽה ׃ Lematy: בְּיֶדְכֶם (3027); נָתַן (5414); אֱלֹהִים (430); אֶת (853); שָׂרֵי (8269); מִדְיָן (4080); אֶת (853); עֹרֵב (6159); וְאֶת (853); זְאֵב (2062); וּמַה (4100); יָּכֹלְתִּי (3201); עֲשׂוֹת (6213); כָּכֶם (—); אָז (227); רָפְתָה (7503); רוּחָם (7307); מֵֽעָלָיו (5921); בְּדַבְּרוֹ (1696); הַדָּבָר (1697); הַזֶּֽה (2088)."
+    },
+    {
+      "id": "orig.JDG.8.4",
+      "verseNumber": 4,
+      "text": "וַיָּבֹא גִדְעוֹן הַיַּרְדֵּנָה עֹבֵר הוּא וּשְׁלֹשׁ־מֵאוֹת הָאִישׁ אֲשֶׁר אִתּוֹ עֲיֵפִים וְרֹדְפִֽים ׃ Lematy: וַיָּבֹא (935); גִדְעוֹן (1439); הַיַּרְדֵּנָה (3383); עֹבֵר (5674); הוּא (1931); וּשְׁלֹשׁ (7969); מֵאוֹת (3967); הָאִישׁ (376); אֲשֶׁר (834); אִתּוֹ (854); עֲיֵפִים (5889); וְרֹדְפִֽים (7291)."
+    },
+    {
+      "id": "orig.JDG.8.5",
+      "verseNumber": 5,
+      "text": "וַיֹּאמֶר לְאַנְשֵׁי סֻכּוֹת תְּנוּ־נָא כִּכְּרוֹת לֶחֶם לָעָם אֲשֶׁר בְּרַגְלָי כִּי־עֲיֵפִים הֵם וְאָנֹכִי רֹדֵף אַחֲרֵי זֶבַח וְצַלְמֻנָּע מַלְכֵי מִדְיָֽן ׃ Lematy: וַיֹּאמֶר (559); לְאַנְשֵׁי (376); סֻכּוֹת (5523); תְּנוּ (5414); נָא (4994); כִּכְּרוֹת (3603); לֶחֶם (3899); לָעָם (5971); אֲשֶׁר (834); בְּרַגְלָי (7272); כִּי (3588); עֲיֵפִים (5889); הֵם (1992); וְאָנֹכִי (595); רֹדֵף (7291); אַחֲרֵי (310); זֶבַח (2078); וְצַלְמֻנָּע (6759); מַלְכֵי (4428); מִדְיָֽן (4080)."
+    },
+    {
+      "id": "orig.JDG.8.6",
+      "verseNumber": 6,
+      "text": "וַיֹּאמֶר שָׂרֵי סֻכּוֹת הֲכַף זֶבַח וְצַלְמֻנָּע עַתָּה בְּיָדֶךָ כִּֽי־נִתֵּן לִֽצְבָאֲךָ לָֽחֶם ׃ Lematy: וַיֹּאמֶר (559); שָׂרֵי (8269); סֻכּוֹת (5523); הֲכַף (3709); זֶבַח (2078); וְצַלְמֻנָּע (6759); עַתָּה (6258); בְּיָדֶךָ (3027); כִּֽי (3588); נִתֵּן (5414); לִֽצְבָאֲךָ (6635); לָֽחֶם (3899)."
+    },
+    {
+      "id": "orig.JDG.8.7",
+      "verseNumber": 7,
+      "text": "וַיֹּאמֶר גִּדְעוֹן לָכֵן בְּתֵת יְהוָה אֶת־זֶבַח וְאֶת־צַלְמֻנָּע בְּיָדִי וְדַשְׁתִּי אֶת־בְּשַׂרְכֶם אֶת־קוֹצֵי הַמִּדְבָּר וְאֶת־הַֽבַּרְקֳנִֽים ׃ Lematy: וַיֹּאמֶר (559); גִּדְעוֹן (1439); לָכֵן (3651); בְּתֵת (5414); יְהוָה (3068); אֶת (853); זֶבַח (2078); וְאֶת (853); צַלְמֻנָּע (6759); בְּיָדִי (3027); וְדַשְׁתִּי (1758); אֶת (853); בְּשַׂרְכֶם (1320); אֶת (854); קוֹצֵי (6975); הַמִּדְבָּר (4057); וְאֶת (854); הַֽבַּרְקֳנִֽים (1303)."
+    },
+    {
+      "id": "orig.JDG.8.8",
+      "verseNumber": 8,
+      "text": "וַיַּעַל מִשָּׁם פְּנוּאֵל וַיְדַבֵּר אֲלֵיהֶם כָּזֹאת וַיַּעֲנוּ אוֹתוֹ אַנְשֵׁי פְנוּאֵל כַּאֲשֶׁר עָנוּ אַנְשֵׁי סֻכּֽוֹת ׃ Lematy: וַיַּעַל (5927); מִשָּׁם (8033); פְּנוּאֵל (6439); וַיְדַבֵּר (1696); אֲלֵיהֶם (413); כָּזֹאת (2063); וַיַּעֲנוּ (6030); אוֹתוֹ (853); אַנְשֵׁי (376); פְנוּאֵל (6439); כַּאֲשֶׁר (834); עָנוּ (6030); אַנְשֵׁי (376); סֻכּֽוֹת (5523)."
+    },
+    {
+      "id": "orig.JDG.8.9",
+      "verseNumber": 9,
+      "text": "וַיֹּאמֶר גַּם־לְאַנְשֵׁי פְנוּאֵל לֵאמֹר בְּשׁוּבִי בְשָׁלוֹם אֶתֹּץ אֶת־הַמִּגְדָּל הַזֶּֽה ׃ פ Lematy: וַיֹּאמֶר (559); גַּם (1571); לְאַנְשֵׁי (376); פְנוּאֵל (6439); לֵאמֹר (559); בְּשׁוּבִי (7725); בְשָׁלוֹם (7965); אֶתֹּץ (5422); אֶת (853); הַמִּגְדָּל (4026); הַזֶּֽה (2088)."
+    },
+    {
+      "id": "orig.JDG.8.10",
+      "verseNumber": 10,
+      "text": "וְזֶבַח וְצַלְמֻנָּע בַּקַּרְקֹר וּמַחֲנֵיהֶם עִמָּם כַּחֲמֵשֶׁת עָשָׂר אֶלֶף כֹּל הַנּוֹתָרִים מִכֹּל מַחֲנֵה בְנֵי־קֶדֶם וְהַנֹּפְלִים מֵאָה וְעֶשְׂרִים אֶלֶף אִישׁ שֹׁלֵֽף חָֽרֶב ׃ Lematy: וְזֶבַח (2078); וְצַלְמֻנָּע (6759); בַּקַּרְקֹר (7174); וּמַחֲנֵיהֶם (4264); עִמָּם (5973); כַּחֲמֵשֶׁת (2568); עָשָׂר (6240); אֶלֶף (505); כֹּל (3605); הַנּוֹתָרִים (3498); מִכֹּל (3605); מַחֲנֵה (4264); בְנֵי (1121); קֶדֶם (6924); וְהַנֹּפְלִים (5307); מֵאָה (3967); וְעֶשְׂרִים (6242); אֶלֶף (505); אִישׁ (376); שֹׁלֵֽף (8025); חָֽרֶב (2719)."
+    },
+    {
+      "id": "orig.JDG.8.11",
+      "verseNumber": 11,
+      "text": "וַיַּעַל גִּדְעוֹן דֶּרֶךְ הַשְּׁכוּנֵי בָֽאֳהָלִים מִקֶּדֶם לְנֹבַח וְיָגְבֳּהָה וַיַּךְ אֶת־הַֽמַּחֲנֶה וְהַֽמַּחֲנֶה הָיָה בֶֽטַח ׃ Lematy: וַיַּעַל (5927); גִּדְעוֹן (1439); דֶּרֶךְ (1870); הַשְּׁכוּנֵי (7931); בָֽאֳהָלִים (168); מִקֶּדֶם (6924); לְנֹבַח (5025); וְיָגְבֳּהָה (3011); וַיַּךְ (5221); אֶת (853); הַֽמַּחֲנֶה (4264); וְהַֽמַּחֲנֶה (4264); הָיָה (1961); בֶֽטַח (983)."
+    },
+    {
+      "id": "orig.JDG.8.12",
+      "verseNumber": 12,
+      "text": "וַיָּנוּסוּ זֶבַח וְצַלְמֻנָּע וַיִּרְדֹּף אַחֲרֵיהֶם וַיִּלְכֹּד אֶת־שְׁנֵי ׀ מַלְכֵי מִדְיָן אֶת־זֶבַח וְאֶת־צַלְמֻנָּע וְכָל־הַֽמַּחֲנֶה הֶחֱרִֽיד ׃ Lematy: וַיָּנוּסוּ (5127); זֶבַח (2078); וְצַלְמֻנָּע (6759); וַיִּרְדֹּף (7291); אַחֲרֵיהֶם (310); וַיִּלְכֹּד (3920); אֶת (853); שְׁנֵי (8147); מַלְכֵי (4428); מִדְיָן (4080); אֶת (853); זֶבַח (2078); וְאֶת (853); צַלְמֻנָּע (6759); וְכָל (3605); הַֽמַּחֲנֶה (4264); הֶחֱרִֽיד (2729)."
+    },
+    {
+      "id": "orig.JDG.8.13",
+      "verseNumber": 13,
+      "text": "וַיָּשָׁב גִּדְעוֹן בֶּן־יוֹאָשׁ מִן־הַמִּלְחָמָה מִֽלְמַעֲלֵה הֶחָֽרֶס ׃ Lematy: וַיָּשָׁב (7725); גִּדְעוֹן (1439); בֶּן (1121); יוֹאָשׁ (3101); מִן (4480); הַמִּלְחָמָה (4421); מִֽלְמַעֲלֵה (4608); הֶחָֽרֶס (2775)."
+    },
+    {
+      "id": "orig.JDG.8.14",
+      "verseNumber": 14,
+      "text": "וַיִּלְכָּד־נַעַר מֵאַנְשֵׁי סֻכּוֹת וַיִּשְׁאָלֵהוּ וַיִּכְתֹּב אֵלָיו אֶת־שָׂרֵי סֻכּוֹת וְאֶת־זְקֵנֶיהָ שִׁבְעִים וְשִׁבְעָה אִֽישׁ ׃ Lematy: וַיִּלְכָּד (3920); נַעַר (5288); מֵאַנְשֵׁי (376); סֻכּוֹת (5523); וַיִּשְׁאָלֵהוּ (7592); וַיִּכְתֹּב (3789); אֵלָיו (413); אֶת (853); שָׂרֵי (8269); סֻכּוֹת (5523); וְאֶת (853); זְקֵנֶיהָ (2205); שִׁבְעִים (7657); וְשִׁבְעָה (7651); אִֽישׁ (376)."
+    },
+    {
+      "id": "orig.JDG.8.15",
+      "verseNumber": 15,
+      "text": "וַיָּבֹא אֶל־אַנְשֵׁי סֻכּוֹת וַיֹּאמֶר הִנֵּה זֶבַח וְצַלְמֻנָּע אֲשֶׁר חֵרַפְתֶּם אוֹתִי לֵאמֹר הֲכַף זֶבַח וְצַלְמֻנָּע עַתָּה בְּיָדֶךָ כִּי נִתֵּן לַאֲנָשֶׁיךָ הַיְּעֵפִים לָֽחֶם ׃ Lematy: וַיָּבֹא (935); אֶל (413); אַנְשֵׁי (376); סֻכּוֹת (5523); וַיֹּאמֶר (559); הִנֵּה (2009); זֶבַח (2078); וְצַלְמֻנָּע (6759); אֲשֶׁר (834); חֵרַפְתֶּם (2778); אוֹתִי (853); לֵאמֹר (559); הֲכַף (3709); זֶבַח (2078); וְצַלְמֻנָּע (6759); עַתָּה (6258); בְּיָדֶךָ (3027); כִּי (3588); נִתֵּן (5414); לַאֲנָשֶׁיךָ (376); הַיְּעֵפִים (3286); לָֽחֶם (3899)."
+    },
+    {
+      "id": "orig.JDG.8.16",
+      "verseNumber": 16,
+      "text": "וַיִּקַּח אֶת־זִקְנֵי הָעִיר וְאֶת־קוֹצֵי הַמִּדְבָּר וְאֶת־הַֽבַּרְקֳנִים וַיֹּדַע בָּהֶם אֵת אַנְשֵׁי סֻכּֽוֹת ׃ Lematy: וַיִּקַּח (3947); אֶת (853); זִקְנֵי (2205); הָעִיר (5892); וְאֶת (853); קוֹצֵי (6975); הַמִּדְבָּר (4057); וְאֶת (853); הַֽבַּרְקֳנִים (1303); וַיֹּדַע (3045); בָּהֶם (—); אֵת (853); אַנְשֵׁי (376); סֻכּֽוֹת (5523)."
+    },
+    {
+      "id": "orig.JDG.8.17",
+      "verseNumber": 17,
+      "text": "וְאֶת־מִגְדַּל פְּנוּאֵל נָתָץ וַֽיַּהֲרֹג אֶת־אַנְשֵׁי הָעִֽיר ׃ Lematy: וְאֶת (853); מִגְדַּל (4026); פְּנוּאֵל (6439); נָתָץ (5422); וַֽיַּהֲרֹג (2026); אֶת (853); אַנְשֵׁי (376); הָעִֽיר (5892)."
+    },
+    {
+      "id": "orig.JDG.8.18",
+      "verseNumber": 18,
+      "text": "וַיֹּאמֶר אֶל־זֶבַח וְאֶל־צַלְמֻנָּע אֵיפֹה הָאֲנָשִׁים אֲשֶׁר הֲרַגְתֶּם בְּתָבוֹר וַֽיֹּאמרוּ כָּמוֹךָ כְמוֹהֶם אֶחָד כְּתֹאַר בְּנֵי הַמֶּֽלֶךְ ׃ Lematy: וַיֹּאמֶר (559); אֶל (413); זֶבַח (2078); וְאֶל (413); צַלְמֻנָּע (6759); אֵיפֹה (375); הָאֲנָשִׁים (376); אֲשֶׁר (834); הֲרַגְתֶּם (2026); בְּתָבוֹר (8396); וַֽיֹּאמרוּ (559); כָּמוֹךָ (3644); כְמוֹהֶם (3644); אֶחָד (259); כְּתֹאַר (8389); בְּנֵי (1121); הַמֶּֽלֶךְ (4428)."
+    },
+    {
+      "id": "orig.JDG.8.19",
+      "verseNumber": 19,
+      "text": "וַיֹּאמַר אַחַי בְּנֵֽי־אִמִּי הֵם חַי־יְהוָה לוּ הַחֲיִתֶם אוֹתָם לֹא הָרַגְתִּי אֶתְכֶֽם ׃ Lematy: וַיֹּאמַר (559); אַחַי (251); בְּנֵֽי (1121); אִמִּי (517); הֵם (1992); חַי (2416); יְהוָה (3068); לוּ (3863); הַחֲיִתֶם (2421); אוֹתָם (853); לֹא (3808); הָרַגְתִּי (2026); אֶתְכֶֽם (853)."
+    },
+    {
+      "id": "orig.JDG.8.20",
+      "verseNumber": 20,
+      "text": "וַיֹּאמֶר לְיֶתֶר בְּכוֹרוֹ קוּם הֲרֹג אוֹתָם וְלֹא־שָׁלַף הַנַּעַר חַרְבּוֹ כִּי יָרֵא כִּי עוֹדֶנּוּ נָֽעַר ׃ Lematy: וַיֹּאמֶר (559); לְיֶתֶר (3500); בְּכוֹרוֹ (1060); קוּם (6965); הֲרֹג (2026); אוֹתָם (853); וְלֹא (3808); שָׁלַף (8025); הַנַּעַר (5288); חַרְבּוֹ (2719); כִּי (3588); יָרֵא (3372); כִּי (3588); עוֹדֶנּוּ (5750); נָֽעַר (5288)."
+    },
+    {
+      "id": "orig.JDG.8.21",
+      "verseNumber": 21,
+      "text": "וַיֹּאמֶר זֶבַח וְצַלְמֻנָּע קוּם אַתָּה וּפְגַע־בָּנוּ כִּי כָאִישׁ גְּבוּרָתוֹ וַיָּקָם גִּדְעוֹן וַֽיַּהֲרֹג אֶת־זֶבַח וְאֶת־צַלְמֻנָּע וַיִּקַּח אֶת־הַשַּׂהֲרֹנִים אֲשֶׁר בְּצַוְּארֵי גְמַלֵּיהֶֽם ׃ Lematy: וַיֹּאמֶר (559); זֶבַח (2078); וְצַלְמֻנָּע (6759); קוּם (6965); אַתָּה (859); וּפְגַע (6293); בָּנוּ (—); כִּי (3588); כָאִישׁ (376); גְּבוּרָתוֹ (1369); וַיָּקָם (6965); גִּדְעוֹן (1439); וַֽיַּהֲרֹג (2026); אֶת (853); זֶבַח (2078); וְאֶת (853); צַלְמֻנָּע (6759); וַיִּקַּח (3947); אֶת (853); הַשַּׂהֲרֹנִים (7720); אֲשֶׁר (834); בְּצַוְּארֵי (6677); גְמַלֵּיהֶֽם (1581)."
+    },
+    {
+      "id": "orig.JDG.8.22",
+      "verseNumber": 22,
+      "text": "וַיֹּאמְרוּ אִֽישׁ־יִשְׂרָאֵל אֶל־גִּדְעוֹן מְשָׁל־בָּנוּ גַּם־אַתָּה גַּם־בִּנְךָ גַּם בֶּן־בְּנֶךָ כִּי הוֹשַׁעְתָּנוּ מִיַּד מִדְיָֽן ׃ Lematy: וַיֹּאמְרוּ (559); אִֽישׁ (376); יִשְׂרָאֵל (3478); אֶל (413); גִּדְעוֹן (1439); מְשָׁל (4910); בָּנוּ (—); גַּם (1571); אַתָּה (859); גַּם (1571); בִּנְךָ (1121); גַּם (1571); בֶּן (1121); בְּנֶךָ (1121); כִּי (3588); הוֹשַׁעְתָּנוּ (3467); מִיַּד (3027); מִדְיָֽן (4080)."
+    },
+    {
+      "id": "orig.JDG.8.23",
+      "verseNumber": 23,
+      "text": "וַיֹּאמֶר אֲלֵהֶם גִּדְעוֹן לֹֽא־אֶמְשֹׁל אֲנִי בָּכֶם וְלֹֽא־יִמְשֹׁל בְּנִי בָּכֶם יְהוָה יִמְשֹׁל בָּכֶֽם ׃ Lematy: וַיֹּאמֶר (559); אֲלֵהֶם (413); גִּדְעוֹן (1439); לֹֽא (3808); אֶמְשֹׁל (4910); אֲנִי (589); בָּכֶם (—); וְלֹֽא (3808); יִמְשֹׁל (4910); בְּנִי (1121); בָּכֶם (—); יְהוָה (3068); יִמְשֹׁל (4910); בָּכֶֽם (—)."
+    },
+    {
+      "id": "orig.JDG.8.24",
+      "verseNumber": 24,
+      "text": "וַיֹּאמֶר אֲלֵהֶם גִּדְעוֹן אֶשְׁאֲלָה מִכֶּם שְׁאֵלָה וּתְנוּ־לִי אִישׁ נֶזֶם שְׁלָלוֹ כִּֽי־נִזְמֵי זָהָב לָהֶם כִּי יִשְׁמְעֵאלִים הֵֽם ׃ Lematy: וַיֹּאמֶר (559); אֲלֵהֶם (413); גִּדְעוֹן (1439); אֶשְׁאֲלָה (7592); מִכֶּם (4480); שְׁאֵלָה (7596); וּתְנוּ (5414); לִי (—); אִישׁ (376); נֶזֶם (5141); שְׁלָלוֹ (7998); כִּֽי (3588); נִזְמֵי (5141); זָהָב (2091); לָהֶם (—); כִּי (3588); יִשְׁמְעֵאלִים (3459); הֵֽם (1992)."
+    },
+    {
+      "id": "orig.JDG.8.25",
+      "verseNumber": 25,
+      "text": "וַיֹּאמְרוּ נָתוֹן נִתֵּן וַֽיִּפְרְשׂוּ אֶת־הַשִּׂמְלָה וַיַּשְׁלִיכוּ שָׁמָּה אִישׁ נֶזֶם שְׁלָלֽוֹ ׃ Lematy: וַיֹּאמְרוּ (559); נָתוֹן (5414); נִתֵּן (5414); וַֽיִּפְרְשׂוּ (6566); אֶת (853); הַשִּׂמְלָה (8071); וַיַּשְׁלִיכוּ (7993); שָׁמָּה (8033); אִישׁ (376); נֶזֶם (5141); שְׁלָלֽוֹ (7998)."
+    },
+    {
+      "id": "orig.JDG.8.26",
+      "verseNumber": 26,
+      "text": "וַיְהִי מִשְׁקַל נִזְמֵי הַזָּהָב אֲשֶׁר שָׁאָל אֶלֶף וּשְׁבַע־מֵאוֹת זָהָב לְבַד מִן־הַשַּׂהֲרֹנִים וְהַנְּטִפוֹת וּבִגְדֵי הָאַרְגָּמָן שֶׁעַל מַלְכֵי מִדְיָן וּלְבַד מִן־הָעֲנָקוֹת אֲשֶׁר בְּצַוְּארֵי גְמַלֵּיהֶֽם ׃ Lematy: וַיְהִי (1961); מִשְׁקַל (4948); נִזְמֵי (5141); הַזָּהָב (2091); אֲשֶׁר (834); שָׁאָל (7592); אֶלֶף (505); וּשְׁבַע (7651); מֵאוֹת (3967); זָהָב (2091); לְבַד (905); מִן (4480); הַשַּׂהֲרֹנִים (7720); וְהַנְּטִפוֹת (5188); וּבִגְדֵי (899); הָאַרְגָּמָן (713); שֶׁעַל (5921); מַלְכֵי (4428); מִדְיָן (4080); וּלְבַד (905); מִן (4480); הָעֲנָקוֹת (6060); אֲשֶׁר (834); בְּצַוְּארֵי (6677); גְמַלֵּיהֶֽם (1581)."
+    },
+    {
+      "id": "orig.JDG.8.27",
+      "verseNumber": 27,
+      "text": "וַיַּעַשׂ אוֹתוֹ גִדְעוֹן לְאֵפוֹד וַיַּצֵּג אוֹתוֹ בְעִירוֹ בְּעָפְרָה וַיִּזְנוּ כָֽל־יִשְׂרָאֵל אַחֲרָיו שָׁם וַיְהִי לְגִדְעוֹן וּלְבֵיתוֹ לְמוֹקֵֽשׁ ׃ Lematy: וַיַּעַשׂ (6213); אוֹתוֹ (853); גִדְעוֹן (1439); לְאֵפוֹד (646); וַיַּצֵּג (3322); אוֹתוֹ (853); בְעִירוֹ (5892); בְּעָפְרָה (6084); וַיִּזְנוּ (2181); כָֽל (3605); יִשְׂרָאֵל (3478); אַחֲרָיו (310); שָׁם (8033); וַיְהִי (1961); לְגִדְעוֹן (1439); וּלְבֵיתוֹ (1004); לְמוֹקֵֽשׁ (4170)."
+    },
+    {
+      "id": "orig.JDG.8.28",
+      "verseNumber": 28,
+      "text": "וַיִּכָּנַע מִדְיָן לִפְנֵי בְּנֵי יִשְׂרָאֵל וְלֹא יָסְפוּ לָשֵׂאת רֹאשָׁם וַתִּשְׁקֹט הָאָרֶץ אַרְבָּעִים שָׁנָה בִּימֵי גִדְעֽוֹן ׃ פ Lematy: וַיִּכָּנַע (3665); מִדְיָן (4080); לִפְנֵי (6440); בְּנֵי (1121); יִשְׂרָאֵל (3478); וְלֹא (3808); יָסְפוּ (3254); לָשֵׂאת (5375); רֹאשָׁם (7218); וַתִּשְׁקֹט (8252); הָאָרֶץ (776); אַרְבָּעִים (705); שָׁנָה (8141); בִּימֵי (3117); גִדְעֽוֹן (1439)."
+    },
+    {
+      "id": "orig.JDG.8.29",
+      "verseNumber": 29,
+      "text": "וַיֵּלֶךְ יְרֻבַּעַל בֶּן־יוֹאָשׁ וַיֵּשֶׁב בְּבֵיתֽוֹ ׃ Lematy: וַיֵּלֶךְ (3212); יְרֻבַּעַל (3378); בֶּן (1121); יוֹאָשׁ (3101); וַיֵּשֶׁב (3427); בְּבֵיתֽוֹ (1004)."
+    },
+    {
+      "id": "orig.JDG.8.30",
+      "verseNumber": 30,
+      "text": "וּלְגִדְעוֹן הָיוּ שִׁבְעִים בָּנִים יֹצְאֵי יְרֵכוֹ כִּֽי־נָשִׁים רַבּוֹת הָיוּ לֽוֹ ׃ Lematy: וּלְגִדְעוֹן (1439); הָיוּ (1961); שִׁבְעִים (7657); בָּנִים (1121); יֹצְאֵי (3318); יְרֵכוֹ (3409); כִּֽי (3588); נָשִׁים (802); רַבּוֹת (7227); הָיוּ (1961); לֽוֹ (—)."
+    },
+    {
+      "id": "orig.JDG.8.31",
+      "verseNumber": 31,
+      "text": "וּפִֽילַגְשׁוֹ אֲשֶׁר בִּשְׁכֶם יָֽלְדָה־לּוֹ גַם־הִיא בֵּן וַיָּשֶׂם אֶת־שְׁמוֹ אֲבִימֶֽלֶךְ ׃ Lematy: וּפִֽילַגְשׁוֹ (6370); אֲשֶׁר (834); בִּשְׁכֶם (7927); יָֽלְדָה (3205); לּוֹ (—); גַם (1571); הִיא (1931); בֵּן (1121); וַיָּשֶׂם (7760); אֶת (853); שְׁמוֹ (8034); אֲבִימֶֽלֶךְ (40)."
+    },
+    {
+      "id": "orig.JDG.8.32",
+      "verseNumber": 32,
+      "text": "וַיָּמָת גִּדְעוֹן בֶּן־יוֹאָשׁ בְּשֵׂיבָה טוֹבָה וַיִּקָּבֵר בְּקֶבֶר יוֹאָשׁ אָבִיו בְּעָפְרָה אֲבִי הָֽעֶזְרִֽי ׃ פ Lematy: וַיָּמָת (4191); גִּדְעוֹן (1439); בֶּן (1121); יוֹאָשׁ (3101); בְּשֵׂיבָה (7872); טוֹבָה (2896); וַיִּקָּבֵר (6912); בְּקֶבֶר (6913); יוֹאָשׁ (3101); אָבִיו (1); בְּעָפְרָה (6084); אֲבִי (33); הָֽעֶזְרִֽי (33)."
+    },
+    {
+      "id": "orig.JDG.8.33",
+      "verseNumber": 33,
+      "text": "וַיְהִי כַּֽאֲשֶׁר מֵת גִּדְעוֹן וַיָּשׁוּבוּ בְּנֵי יִשְׂרָאֵל וַיִּזְנוּ אַחֲרֵי הַבְּעָלִים וַיָּשִׂימוּ לָהֶם בַּעַל בְּרִית לֵאלֹהִֽים ׃ Lematy: וַיְהִי (1961); כַּֽאֲשֶׁר (834); מֵת (4191); גִּדְעוֹן (1439); וַיָּשׁוּבוּ (7725); בְּנֵי (1121); יִשְׂרָאֵל (3478); וַיִּזְנוּ (2181); אַחֲרֵי (310); הַבְּעָלִים (1168); וַיָּשִׂימוּ (7760); לָהֶם (—); בַּעַל (1170); בְּרִית (1170); לֵאלֹהִֽים (430)."
+    },
+    {
+      "id": "orig.JDG.8.34",
+      "verseNumber": 34,
+      "text": "וְלֹא זָֽכְרוּ בְּנֵי יִשְׂרָאֵל אֶת־יְהוָה אֱלֹהֵיהֶם הַמַּצִּיל אוֹתָם מִיַּד כָּל־אֹיְבֵיהֶם מִסָּבִֽיב ׃ Lematy: וְלֹא (3808); זָֽכְרוּ (2142); בְּנֵי (1121); יִשְׂרָאֵל (3478); אֶת (853); יְהוָה (3068); אֱלֹהֵיהֶם (430); הַמַּצִּיל (5337); אוֹתָם (853); מִיַּד (3027); כָּל (3605); אֹיְבֵיהֶם (341); מִסָּבִֽיב (5439)."
+    },
+    {
+      "id": "orig.JDG.8.35",
+      "verseNumber": 35,
+      "text": "וְלֹֽא־עָשׂוּ חֶסֶד עִם־בֵּית יְרֻבַּעַל גִּדְעוֹן כְּכָל־הַטּוֹבָה אֲשֶׁר עָשָׂה עִם־יִשְׂרָאֵֽל ׃ פ Lematy: וְלֹֽא (3808); עָשׂוּ (6213); חֶסֶד (2617); עִם (5973); בֵּית (1004); יְרֻבַּעַל (3378); גִּדְעוֹן (1439); כְּכָל (3605); הַטּוֹבָה (2896); אֲשֶׁר (834); עָשָׂה (6213); עִם (5973); יִשְׂרָאֵֽל (3478)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.JDG.8",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: spór Efraima i łagodna odpowiedź Gedeona o pokłosiu i winobraniu → przeprawa przez Jordan z trzystoma zmęczonymi, lecz ścigającymi mężami → odmowa chleba w Sukkot i Penuel oraz zapowiedź kary → obóz w Karkor, około piętnastu tysięcy pozostałych po stu dwudziestu tysiącach poległych → pojmanie Zebacha i Salmunny, spis siedemdziesięciu siedmiu książąt i starszych Sukkot → kara Sukkot cierniami i ostami, zburzenie wieży Penuel i zabicie mężów miasta → bracia zabici na Taborze, przysięga „Na życie PANA”, lęk Jetera i śmierć królów z ręki Gedeona → propozycja panowania Gedeona, jego syna i wnuka oraz odmowa: PAN będzie panował → złote kolczyki Izmaelitów, tysiąc siedemset złota, efod w Ofrze jako sidło → upokorzenie Midianu i czterdzieści lat pokoju ziemi → siedemdziesięciu synów, Abimelek syn nałożnicy z Sychem, śmierć Gedeona w dobrej starości → nierząd za Baalami, Baal-Berith bogiem, niepamięć o PANU i brak wiernej łaski dla domu Jerubbaala-Gedeona.\n- מָה־הַדָּבָר הַזֶּה עָשִׂיתָ לָּנוּ (werset pierwszy) oddano „Co to za rzecz uczyniłeś nam”; וַיְרִיבוּן אִתּוֹ בְּחָזְקָה „i spierali się z nim gwałtownie”.\n- הֲלוֹא טוֹב עֹלְלוֹת אֶפְרַיִם מִבְצִיר אֲבִיעֶזֶר (werset drugi) oddano „Czyż pokłosie Efraima nie jest lepsze niż winobranie Abiezera?” — obraz rolniczy zachowany bez wyjaśniania w Przekładzie.\n- רָפְתָה רוּחָם מֵעָלָיו (werset trzeci) oddano „ich duch uspokoił się względem niego” — karta decyzji.\n- עֲיֵפִים וְרֹדְפִים (werset czwarty) oddano „zmęczeni, lecz ścigający”; liczba trzystu zapisana słownie.\n- לָעָם אֲשֶׁר בְּרַגְלָי (werset piąty) oddano „ludowi, który idzie za mną” — dosłownie „przy moich nogach”, karta decyzji.\n- הֲכַף זֶבַח וְצַלְמֻנָּע עַתָּה בְּיָדֶךָ (wersety szósty i piętnasty) oddano „Czy dłoń Zebacha i Salmunny jest już w twojej ręce” — dłoń jako znak władzy nad pojmanymi królami.\n- וְדַשְׁתִּי אֶת־בְּשַׂרְכֶם אֶת־קוֹצֵי הַמִּדְבָּר וְאֶת־הַבַּרְקֳנִים (werset siódmy) oddano „wymłócę wasze ciało cierniami pustyni i ostami” — karta decyzji o הַבַּרְקֳנִים.\n- בְּשׁוּבִי בְשָׁלוֹם אֶתֹּץ אֶת־הַמִּגְדָּל הַזֶּה (werset dziewiąty) oddano „Gdy wrócę w pokoju, zburzę tę wieżę”.\n- כַּחֲמֵשֶׁת עָשָׂר אֶלֶף oraz מֵאָה וְעֶשְׂרִים אֶלֶף אִישׁ שֹׁלֵף חָרֶב (werset dziesiąty) oddano słownie „około piętnastu tysięcy” i „sto dwadzieścia tysięcy mężów dobywających miecza”; בְּנֵי־קֶדֶם „synów Wschodu”.\n- דֶּרֶךְ הַשְּׁכוּנֵי בָאֳהָלִים (werset jedenasty) oddano „drogą tych, którzy mieszkają w namiotach”; וְהַמַּחֲנֶה הָיָה בֶטַח „a obóz czuł się bezpiecznie” — karta decyzji.\n- וְכָל־הַמַּחֲנֶה הֶחֱרִיד (werset dwunasty) oddano „a cały obóz wprawił w przerażenie”.\n- מִלְמַעֲלֵה הֶחָרֶס (werset trzynasty) oddano „od wzniesienia Cheresa” — karta decyzji, czy הֶחָרֶס jest nazwą własną, czy określeniem związanym ze słońcem.\n- שִׁבְעִים וְשִׁבְעָה אִישׁ (werset czternasty) oddano słownie „siedemdziesięciu siedmiu mężów”.\n- וַיֹּדַע בָּהֶם אֵת אַנְשֵׁי סֻכּוֹת (werset szesnasty) oddano „i dał przez nie poznać mężom Sukkot” — karta decyzji; oryginał nie nazywa wprost sposobu kary poza wzięciem starszych, cierni i ostów.\n- כָּמוֹךָ כְמוֹהֶם אֶחָד כְּתֹאַר בְּנֵי הַמֶּלֶךְ (werset osiemnasty) oddano „Tacy jak ty, tacy i oni; każdy miał wygląd synów królewskich”.\n- חַי־יְהוָה (werset dziewiętnasty) oddano przysięgą „Na życie PANA!” — JHWH jako PAN także w formule przysięgi.\n- כִּי כָאִישׁ גְּבוּרָתוֹ (werset dwudziesty pierwszy) oddano „gdyż jaki mąż, taka jego siła”; הַשַּׂהֲרֹנִים „półksiężyce”.\n- מְשָׁל־בָּנוּ גַּם־אַתָּה גַּם־בִּנְךָ גַּם בֶּן־בְּנֶךָ (werset dwudziesty drugi) oddano „Panuj nad nami, ty i twój syn, i syn twojego syna”; odpowiedź wersetu dwudziestego trzeciego zachowuje trzykrotne „panować”, z PANEM jako podmiotem ostatnim.\n- אִישׁ נֶזֶם שְׁלָלוֹ (wersety dwudziesty czwarty i dwudziesty piąty) oddano „każdy kolczyk ze swojego łupu”; נָתוֹן נִתֵּן „Na pewno damy” (konstrukcja bezokolicznika absolutnego).\n- אֶלֶף וּשְׁבַע־מֵאוֹת זָהָב (werset dwudziesty szósty) oddano słownie „tysiąc siedemset złota” bez dopisywania jednostki wagi, której oryginał nie nazywa — karta decyzji; הַנְּטִפוֹת „wisiorków”, בִּגְדֵי הָאַרְגָּמָן „purpurowych szat”, הָעֲנָקוֹת „naszyjników”.\n- וַיַּעַשׂ אוֹתוֹ גִדְעוֹן לְאֵפוֹד (werset dwudziesty siódmy) oddano „Gedeon uczynił z niego efod” — transliteracja אֵפוֹד; וַיִּזְנוּ כָל־יִשְׂרָאֵל אַחֲרָיו שָׁם „a cały Izrael uprawiał tam nierząd za nim” — karta decyzji; לְמוֹקֵשׁ „sidłem”.\n- וַיִּכָּנַע מִדְיָן (werset dwudziesty ósmy) oddano „Midian został upokorzony”; וַתִּשְׁקֹט הָאָרֶץ אַרְבָּעִים שָׁנָה „a ziemia miała pokój przez czterdzieści lat”.\n- שִׁבְעִים בָּנִים יֹצְאֵי יְרֵכוֹ (werset trzydziesty) oddano „siedemdziesięciu synów, wychodzących z jego biodra” — obraz pochodzenia zachowany.\n- וּפִילַגְשׁוֹ אֲשֶׁר בִּשְׁכֶם (werset trzydziesty pierwszy) oddano „Jego nałożnica, która była w Sychem” — karta decyzji o פִּילֶגֶשׁ.\n- בְּשֵׂיבָה טוֹבָה (werset trzydziesty drugi) oddano „w dobrej starości”; בְּעָפְרָה אֲבִי הָעֶזְרִי „w Ofrze Abiezerytów”.\n- וַיִּזְנוּ אַחֲרֵי הַבְּעָלִים (werset trzydziesty trzeci) oddano „znów uprawiali nierząd za Baalami”; בַּעַל בְּרִית transliterowano „Baal-Berita” jako nazwę własną.\n- וְלֹא זָכְרוּ בְּנֵי יִשְׂרָאֵל אֶת־יְהוָה אֱלֹהֵיהֶם (werset trzydziesty czwarty) oddano „Synowie Izraela nie pamiętali PANA, swojego Boga”.\n- וְלֹא־עָשׂוּ חֶסֶד עִם־בֵּית יְרֻבַּעַל גִּדְעוֹן (werset trzydziesty piąty) oddano „I nie okazali wiernej łaski domowi Jerubbaala-Gedeona” — osobna karta YELLOW dla tego wystąpienia חֶסֶד; כְּכָל־הַטּוֹבָה אֲשֶׁר עָשָׂה עִם־יִשְׂרָאֵל „stosownie do całego dobra, które uczynił Izraelowi”.\n- אַשְׁרֵי nie występuje w tym rozdziale; חֶסֶד występuje jeden raz: werset trzydziesty piąty.\n\n---\n\nKarty decyzji\n\n1. חֶסֶד (werset trzydziesty piąty: וְלֹא־עָשׂוּ חֶסֶד עִם־בֵּית יְרֻבַּעַל גִּדְעוֹן). A) „wierna łaska” (rekomenduję; propozycja w Przekładzie, odpowiednik nieujednolicony) czy B) „łaskawość” czy C) „miłosierdzie” czy D) „wierna życzliwość”? Status: YELLOW.\n2. רָפְתָה רוּחָם מֵעָלָיו (werset trzeci). A) „ich duch uspokoił się względem niego” (rekomenduję) czy B) „ich gniew opadł wobec niego” czy C) dosłownie „ich duch osłabł od niego”? Status: YELLOW.\n3. אֲשֶׁר בְּרַגְלָי (werset piąty). A) „który idzie za mną” (rekomenduję) czy B) dosłownie „który jest przy moich nogach” czy C) „który mi towarzyszy”? Status: YELLOW.\n4. הַבַּרְקֳנִים (wersety siódmy i szesnasty). A) „osty” (rekomenduję) czy B) „ciernie” czy C) transliteracja „barkanim”? Status: YELLOW.\n5. הָיָה בֶטַח (werset jedenasty). A) „czuł się bezpiecznie” (rekomenduję) czy B) „był nieostrożny” czy C) „był spokojny”? Status: YELLOW.\n6. מִלְמַעֲלֵה הֶחָרֶס (werset trzynasty). A) „od wzniesienia Cheresa” jako nazwa własna (rekomenduję) czy B) „od strony wschodu słońca”? Status: YELLOW.\n7. וַיֹּדַע בָּהֶם (werset szesnasty). A) „dał przez nie poznać” (rekomenduję; bez dopisywania sposobu kary) czy B) „ukarał nimi” czy C) „nauczył ich nimi”? Status: YELLOW.\n8. הַשַּׂהֲרֹנִים (wersety dwudziesty pierwszy i dwudziesty szósty). A) „półksiężyce” (rekomenduję) czy B) „ozdoby w kształcie księżyca”? Status: YELLOW.\n9. אֶלֶף וּשְׁבַע־מֵאוֹת זָהָב (werset dwudziesty szósty). A) „tysiąc siedemset złota” bez jednostki (rekomenduję; wierność oryginałowi) czy B) „tysiąc siedemset sykli złota” z dopisaną jednostką w nawiasie? Status: YELLOW.\n10. אֵפוֹד (werset dwudziesty siódmy). A) transliteracja „efod” (rekomenduję) czy B) „szata kapłańska”? Status: YELLOW.\n11. וַיִּזְנוּ אַחֲרָיו / אַחֲרֵי הַבְּעָלִים (wersety dwudziesty siódmy i trzydziesty trzeci). A) „uprawiał/uprawiali nierząd za nim/za Baalami” (rekomenduję) czy B) „chodził/chodzili za nim jak nierządnica” czy C) „był/byli niewierni, idąc za nim/za nimi”? Status: YELLOW.\n12. פִּילֶגֶשׁ (werset trzydziesty pierwszy). A) „nałożnica” (rekomenduję) czy B) „żona drugorzędna” czy C) transliteracja „pilegesz”? Status: YELLOW.\n13. בַּעַל בְּרִית (werset trzydziesty trzeci). A) transliteracja „Baal-Berith” (rekomenduję) czy B) „Baal Przymierza” w przekładzie nazwy? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy Judg.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 35; wersety Przekładu: 35; wersety Oryginału: 35; wystąpienia חֶסֶד: 1 (werset trzydziesty piąty, z osobną kartą YELLOW); אַשְׁרֵי: brak.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.JDG.8",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział ósmy pokazuje dwie strony zwycięstwa: Gedeon umie łagodnie rozbroić gniew Efraima i odmawia panowania, mówiąc, że PAN będzie panował, a zarazem jego efod staje się sidłem, a po jego śmierci lud nie pamięta PANA i nie okazuje wiernej łaski jego domowi.\n\nPytania: Czy potrafię oddać chwałę innym, jak Gedeon wobec Efraima? Czy to, co zbudowałem z dobrych pobudek, nie stało się sidłem?\n\nGest na dziś: podziękuj komuś za jego wkład zamiast bronić własnej zasługi i usuń jedną rzecz, która odciąga cię od Boga.\n\nModlitwa: PANIE, Ty panuj nade mną; strzeż mnie przed sidłem własnych dzieł i naucz mnie pamiętać o Twojej wierności. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
