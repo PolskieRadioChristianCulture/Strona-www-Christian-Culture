@@ -1,0 +1,359 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "DEU",
+  "slug": "powtorzonego-prawa",
+  "bookName": "Piąta Księga Mojżeszowa",
+  "shortRef": "Pwt 16",
+  "chapter": 16,
+  "chapterTitle": "Piąta Księga Mojżeszowa — Rozdział 16",
+  "expectedVerseCount": 22,
+  "edition": "bcc-pl",
+  "revision": "0.15.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-DEU8-17"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/5-mojzeszowa/16/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Miesiąc Abib, Pascha i Przaśniki",
+      "startVerse": 1,
+      "endVerse": 8
+    },
+    {
+      "title": "Święto Tygodni",
+      "startVerse": 9,
+      "endVerse": 12
+    },
+    {
+      "title": "Święto Namiotów i trzy święta w roku",
+      "startVerse": 13,
+      "endVerse": 17
+    },
+    {
+      "title": "Sędziowie, urzędnicy i sprawiedliwość",
+      "startVerse": 18,
+      "endVerse": 20
+    },
+    {
+      "title": "Zakaz aszery i słupa",
+      "startVerse": 21,
+      "endVerse": 22
+    }
+  ],
+  "verses": [
+    {
+      "id": "DEU.16.1",
+      "number": 1,
+      "text": "Strzeż miesiąca Abib i obchodź Paschę dla PANA, twego Boga, gdyż w miesiącu Abib PAN, twój Bóg, wyprowadził cię z Egiptu nocą.",
+      "sourceRefs": [
+        "orig.DEU.16.1"
+      ]
+    },
+    {
+      "id": "DEU.16.2",
+      "number": 2,
+      "text": "I złożysz ofiarę Paschy dla PANA, twego Boga, z trzody i bydła, w miejscu, które PAN wybierze, aby tam umieścić Swoje imię.",
+      "sourceRefs": [
+        "orig.DEU.16.2"
+      ]
+    },
+    {
+      "id": "DEU.16.3",
+      "number": 3,
+      "text": "Nie będziesz jadł przy niej kwaszonego; siedem dni będziesz jadł przy niej przaśniki, chleb udręczenia, gdyż w pośpiechu wyszedłeś z ziemi Egiptu, abyś pamiętał dzień twego wyjścia z ziemi Egiptu przez wszystkie dni twego życia.",
+      "sourceRefs": [
+        "orig.DEU.16.3"
+      ]
+    },
+    {
+      "id": "DEU.16.4",
+      "number": 4,
+      "text": "I nie będzie widać u ciebie zakwasu w całym twoim obszarze przez siedem dni, i nie pozostanie przez noc, aż do rana, nic z mięsa, które złożysz w ofierze wieczorem pierwszego dnia.",
+      "sourceRefs": [
+        "orig.DEU.16.4"
+      ]
+    },
+    {
+      "id": "DEU.16.5",
+      "number": 5,
+      "text": "Nie będziesz mógł złożyć ofiary Paschy w którejkolwiek z twoich bram, które PAN, twój Bóg, daje tobie,",
+      "sourceRefs": [
+        "orig.DEU.16.5"
+      ]
+    },
+    {
+      "id": "DEU.16.6",
+      "number": 6,
+      "text": "lecz tylko w miejscu, które wybierze PAN, twój Bóg, aby tam umieścić Swoje imię, złożysz ofiarę Paschy wieczorem, o zachodzie słońca, w porze twego wyjścia z Egiptu.",
+      "sourceRefs": [
+        "orig.DEU.16.6"
+      ]
+    },
+    {
+      "id": "DEU.16.7",
+      "number": 7,
+      "text": "I ugotujesz i zjesz w miejscu, które wybierze PAN, twój Bóg; i rano zawrócisz i pójdziesz do twoich namiotów.",
+      "sourceRefs": [
+        "orig.DEU.16.7"
+      ]
+    },
+    {
+      "id": "DEU.16.8",
+      "number": 8,
+      "text": "Sześć dni będziesz jadł przaśniki, a siódmego dnia uroczyste zgromadzenie dla PANA, twego Boga; nie będziesz wykonywał pracy.",
+      "sourceRefs": [
+        "orig.DEU.16.8"
+      ]
+    },
+    {
+      "id": "DEU.16.9",
+      "number": 9,
+      "text": "Siedem tygodni odliczysz sobie: od chwili, gdy sierp zacznie ciąć zboże na pniu, zaczniesz liczyć siedem tygodni.",
+      "sourceRefs": [
+        "orig.DEU.16.9"
+      ]
+    },
+    {
+      "id": "DEU.16.10",
+      "number": 10,
+      "text": "I obchodź Święto Tygodni dla PANA, twego Boga, z dobrowolną daniną twojej ręki, którą dasz stosownie do tego, jak pobłogosławił cię PAN, twój Bóg.",
+      "sourceRefs": [
+        "orig.DEU.16.10"
+      ]
+    },
+    {
+      "id": "DEU.16.11",
+      "number": 11,
+      "text": "I będziesz się radował przed PANEM, twoim Bogiem, ty i twój syn, i twoja córka, i twój sługa, i twoja służebnica, i Lewita, który jest w twoich bramach, i przybysz, i sierota, i wdowa, którzy są pośród ciebie, w miejscu, które wybierze PAN, twój Bóg, aby tam umieścić Swoje imię.",
+      "sourceRefs": [
+        "orig.DEU.16.11"
+      ]
+    },
+    {
+      "id": "DEU.16.12",
+      "number": 12,
+      "text": "I będziesz pamiętał, że byłeś niewolnikiem w Egipcie, i będziesz strzegł i czynił te ustawy.",
+      "sourceRefs": [
+        "orig.DEU.16.12"
+      ]
+    },
+    {
+      "id": "DEU.16.13",
+      "number": 13,
+      "text": "Święto Namiotów obchodź sobie przez siedem dni, gdy zbierzesz plon z twego klepiska i z twojej tłoczni.",
+      "sourceRefs": [
+        "orig.DEU.16.13"
+      ]
+    },
+    {
+      "id": "DEU.16.14",
+      "number": 14,
+      "text": "I będziesz się radował w twoje święto, ty i twój syn, i twoja córka, i twój sługa, i twoja służebnica, i Lewita, i przybysz, i sierota, i wdowa, którzy są w twoich bramach.",
+      "sourceRefs": [
+        "orig.DEU.16.14"
+      ]
+    },
+    {
+      "id": "DEU.16.15",
+      "number": 15,
+      "text": "Siedem dni będziesz świętował dla PANA, twego Boga, w miejscu, które wybierze PAN, gdyż PAN, twój Bóg, pobłogosławi cię we wszystkim twoim plonie i we wszystkim dziele twoich rąk, i będziesz całkowicie radosny.",
+      "sourceRefs": [
+        "orig.DEU.16.15"
+      ]
+    },
+    {
+      "id": "DEU.16.16",
+      "number": 16,
+      "text": "Trzy razy w roku każdy twój mężczyzna ukaże się przed obliczem PANA, twego Boga, w miejscu, które On wybierze: w Święto Przaśników, w Święto Tygodni i w Święto Namiotów; i nie ukaże się przed obliczem PANA z pustymi rękami.",
+      "sourceRefs": [
+        "orig.DEU.16.16"
+      ]
+    },
+    {
+      "id": "DEU.16.17",
+      "number": 17,
+      "text": "Każdy według daru swojej ręki, według błogosławieństwa PANA, twego Boga, które ci dał.",
+      "sourceRefs": [
+        "orig.DEU.16.17"
+      ]
+    },
+    {
+      "id": "DEU.16.18",
+      "number": 18,
+      "text": "Sędziów i urzędników ustanowisz sobie we wszystkich twoich bramach, które PAN, twój Bóg, daje tobie, według twoich pokoleń, i będą sądzić lud sprawiedliwym sądem.",
+      "sourceRefs": [
+        "orig.DEU.16.18"
+      ]
+    },
+    {
+      "id": "DEU.16.19",
+      "number": 19,
+      "text": "Nie będziesz naginał prawa, nie będziesz miał względu na osobę i nie przyjmiesz łapówki, gdyż łapówka zaślepia oczy mądrych i przekręca słowa sprawiedliwych.",
+      "sourceRefs": [
+        "orig.DEU.16.19"
+      ]
+    },
+    {
+      "id": "DEU.16.20",
+      "number": 20,
+      "text": "Sprawiedliwość, sprawiedliwość będziesz ścigał, abyś żył i odziedziczył ziemię, którą PAN, twój Bóg, daje tobie.",
+      "sourceRefs": [
+        "orig.DEU.16.20"
+      ]
+    },
+    {
+      "id": "DEU.16.21",
+      "number": 21,
+      "text": "Nie zasadzisz sobie aszery, żadnego drzewa, obok ołtarza PANA, twego Boga, który sobie uczynisz.",
+      "sourceRefs": [
+        "orig.DEU.16.21"
+      ]
+    },
+    {
+      "id": "DEU.16.22",
+      "number": 22,
+      "text": "I nie postawisz sobie słupa, którego nienawidzi PAN, twój Bóg.",
+      "sourceRefs": [
+        "orig.DEU.16.22"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.DEU.16.1",
+      "verseNumber": 1,
+      "text": "שָׁמוֹר אֶת־חֹדֶשׁ הָאָבִיב וְעָשִׂיתָ פֶּסַח לַיהוָה אֱלֹהֶיךָ כִּי בְּחֹדֶשׁ הָֽאָבִיב הוֹצִיאֲךָ יְהוָה אֱלֹהֶיךָ מִמִּצְרַיִם לָֽיְלָה ׃ Lematy: שָׁמוֹר (8104); אֶת (853); חֹדֶשׁ (2320); הָאָבִיב (24); וְעָשִׂיתָ (6213); פֶּסַח (6453); לַיהוָה (3068); אֱלֹהֶיךָ (430); כִּי (3588); בְּחֹדֶשׁ (2320); הָֽאָבִיב (24); הוֹצִיאֲךָ (3318); יְהוָה (3068); אֱלֹהֶיךָ (430); מִמִּצְרַיִם (4714); לָֽיְלָה (3915)."
+    },
+    {
+      "id": "orig.DEU.16.2",
+      "verseNumber": 2,
+      "text": "וְזָבַחְתָּ פֶּסַח לַיהוָה אֱלֹהֶיךָ צֹאן וּבָקָר בַּמָּקוֹם אֲשֶׁר־יִבְחַר יְהוָה לְשַׁכֵּן שְׁמוֹ שָֽׁם ׃ Lematy: וְזָבַחְתָּ (2076); פֶּסַח (6453); לַיהוָה (3068); אֱלֹהֶיךָ (430); צֹאן (6629); וּבָקָר (1241); בַּמָּקוֹם (4725); אֲשֶׁר (834); יִבְחַר (977); יְהוָה (3068); לְשַׁכֵּן (7931); שְׁמוֹ (8034); שָֽׁם (8033)."
+    },
+    {
+      "id": "orig.DEU.16.3",
+      "verseNumber": 3,
+      "text": "לֹא־תֹאכַל עָלָיו חָמֵץ שִׁבְעַת יָמִים תֹּֽאכַל־עָלָיו מַצּוֹת לֶחֶם עֹנִי כִּי בְחִפָּזוֹן יָצָאתָ מֵאֶרֶץ מִצְרַיִם לְמַעַן תִּזְכֹּר אֶת־יוֹם צֵֽאתְךָ מֵאֶרֶץ מִצְרַיִם כֹּל יְמֵי חַיֶּֽיךָ ׃ Lematy: לֹא (3808); תֹאכַל (398); עָלָיו (5921); חָמֵץ (2557); שִׁבְעַת (7651); יָמִים (3117); תֹּֽאכַל (398); עָלָיו (5921); מַצּוֹת (4682); לֶחֶם (3899); עֹנִי (6040); כִּי (3588); בְחִפָּזוֹן (2649); יָצָאתָ (3318); מֵאֶרֶץ (776); מִצְרַיִם (4714); לְמַעַן (4616); תִּזְכֹּר (2142); אֶת (853); יוֹם (3117); צֵֽאתְךָ (3318); מֵאֶרֶץ (776); מִצְרַיִם (4714); כֹּל (3605); יְמֵי (3117); חַיֶּֽיךָ (2416)."
+    },
+    {
+      "id": "orig.DEU.16.4",
+      "verseNumber": 4,
+      "text": "וְלֹֽא־יֵרָאֶה לְךָ שְׂאֹר בְּכָל־גְּבֻלְךָ שִׁבְעַת יָמִים וְלֹא־יָלִין מִן־הַבָּשָׂר אֲשֶׁר תִּזְבַּח בָּעֶרֶב בַּיּוֹם הָרִאשׁוֹן לַבֹּֽקֶר ׃ Lematy: וְלֹֽא (3808); יֵרָאֶה (7200); לְךָ (—); שְׂאֹר (7603); בְּכָל (3605); גְּבֻלְךָ (1366); שִׁבְעַת (7651); יָמִים (3117); וְלֹא (3808); יָלִין (3885); מִן (4480); הַבָּשָׂר (1320); אֲשֶׁר (834); תִּזְבַּח (2076); בָּעֶרֶב (6153); בַּיּוֹם (3117); הָרִאשׁוֹן (7223); לַבֹּֽקֶר (1242)."
+    },
+    {
+      "id": "orig.DEU.16.5",
+      "verseNumber": 5,
+      "text": "לֹא תוּכַל לִזְבֹּחַ אֶת־הַפָּסַח בְּאַחַד שְׁעָרֶיךָ אֲשֶׁר־יְהוָה אֱלֹהֶיךָ נֹתֵן לָֽךְ ׃ Lematy: לֹא (3808); תוּכַל (3201); לִזְבֹּחַ (2076); אֶת (853); הַפָּסַח (6453); בְּאַחַד (259); שְׁעָרֶיךָ (8179); אֲשֶׁר (834); יְהוָה (3068); אֱלֹהֶיךָ (430); נֹתֵן (5414); לָֽךְ (—)."
+    },
+    {
+      "id": "orig.DEU.16.6",
+      "verseNumber": 6,
+      "text": "כִּי אִֽם־אֶל־הַמָּקוֹם אֲשֶׁר־יִבְחַר יְהוָה אֱלֹהֶיךָ לְשַׁכֵּן שְׁמוֹ שָׁם תִּזְבַּח אֶת־הַפֶּסַח בָּעָרֶב כְּבוֹא הַשֶּׁמֶשׁ מוֹעֵד צֵֽאתְךָ מִמִּצְרָֽיִם ׃ Lematy: כִּי (3588); אִֽם (518); אֶל (413); הַמָּקוֹם (4725); אֲשֶׁר (834); יִבְחַר (977); יְהוָה (3068); אֱלֹהֶיךָ (430); לְשַׁכֵּן (7931); שְׁמוֹ (8034); שָׁם (8033); תִּזְבַּח (2076); אֶת (853); הַפֶּסַח (6453); בָּעָרֶב (6153); כְּבוֹא (935); הַשֶּׁמֶשׁ (8121); מוֹעֵד (4150); צֵֽאתְךָ (3318); מִמִּצְרָֽיִם (4714)."
+    },
+    {
+      "id": "orig.DEU.16.7",
+      "verseNumber": 7,
+      "text": "וּבִשַּׁלְתָּ וְאָכַלְתָּ בַּמָּקוֹם אֲשֶׁר יִבְחַר יְהוָה אֱלֹהֶיךָ בּוֹ וּפָנִיתָ בַבֹּקֶר וְהָלַכְתָּ לְאֹהָלֶֽיךָ ׃ Lematy: וּבִשַּׁלְתָּ (1310); וְאָכַלְתָּ (398); בַּמָּקוֹם (4725); אֲשֶׁר (834); יִבְחַר (977); יְהוָה (3068); אֱלֹהֶיךָ (430); בּוֹ (—); וּפָנִיתָ (6437); בַבֹּקֶר (1242); וְהָלַכְתָּ (1980); לְאֹהָלֶֽיךָ (168)."
+    },
+    {
+      "id": "orig.DEU.16.8",
+      "verseNumber": 8,
+      "text": "שֵׁשֶׁת יָמִים תֹּאכַל מַצּוֹת וּבַיּוֹם הַשְּׁבִיעִי עֲצֶרֶת לַיהוָה אֱלֹהֶיךָ לֹא תַעֲשֶׂה מְלָאכָֽה ׃ ס Lematy: שֵׁשֶׁת (8337); יָמִים (3117); תֹּאכַל (398); מַצּוֹת (4682); וּבַיּוֹם (3117); הַשְּׁבִיעִי (7637); עֲצֶרֶת (6116); לַיהוָה (3068); אֱלֹהֶיךָ (430); לֹא (3808); תַעֲשֶׂה (6213); מְלָאכָֽה (4399)."
+    },
+    {
+      "id": "orig.DEU.16.9",
+      "verseNumber": 9,
+      "text": "שִׁבְעָה שָׁבֻעֹת תִּסְפָּר־לָךְ מֵהָחֵל חֶרְמֵשׁ בַּקָּמָה תָּחֵל לִסְפֹּר שִׁבְעָה שָׁבֻעֽוֹת ׃ Lematy: שִׁבְעָה (7651); שָׁבֻעֹת (7620); תִּסְפָּר (5608); לָךְ (—); מֵהָחֵל (2490); חֶרְמֵשׁ (2770); בַּקָּמָה (7054); תָּחֵל (2490); לִסְפֹּר (5608); שִׁבְעָה (7651); שָׁבֻעֽוֹת (7620)."
+    },
+    {
+      "id": "orig.DEU.16.10",
+      "verseNumber": 10,
+      "text": "וְעָשִׂיתָ חַג שָׁבֻעוֹת לַיהוָה אֱלֹהֶיךָ מִסַּת נִדְבַת יָדְךָ אֲשֶׁר תִּתֵּן כַּאֲשֶׁר יְבָרֶכְךָ יְהוָה אֱלֹהֶֽיךָ ׃ Lematy: וְעָשִׂיתָ (6213); חַג (2282); שָׁבֻעוֹת (7620); לַיהוָה (3068); אֱלֹהֶיךָ (430); מִסַּת (4530); נִדְבַת (5071); יָדְךָ (3027); אֲשֶׁר (834); תִּתֵּן (5414); כַּאֲשֶׁר (834); יְבָרֶכְךָ (1288); יְהוָה (3068); אֱלֹהֶֽיךָ (430)."
+    },
+    {
+      "id": "orig.DEU.16.11",
+      "verseNumber": 11,
+      "text": "וְשָׂמַחְתָּ לִפְנֵי ׀ יְהוָה אֱלֹהֶיךָ אַתָּה וּבִנְךָ וּבִתֶּךָ וְעַבְדְּךָ וַאֲמָתֶךָ וְהַלֵּוִי אֲשֶׁר בִּשְׁעָרֶיךָ וְהַגֵּר וְהַיָּתוֹם וְהָאַלְמָנָה אֲשֶׁר בְּקִרְבֶּךָ בַּמָּקוֹם אֲשֶׁר יִבְחַר יְהוָה אֱלֹהֶיךָ לְשַׁכֵּן שְׁמוֹ שָֽׁם ׃ Lematy: וְשָׂמַחְתָּ (8055); לִפְנֵי (6440); יְהוָה (3068); אֱלֹהֶיךָ (430); אַתָּה (859); וּבִנְךָ (1121); וּבִתֶּךָ (1323); וְעַבְדְּךָ (5650); וַאֲמָתֶךָ (519); וְהַלֵּוִי (3881); אֲשֶׁר (834); בִּשְׁעָרֶיךָ (8179); וְהַגֵּר (1616); וְהַיָּתוֹם (3490); וְהָאַלְמָנָה (490); אֲשֶׁר (834); בְּקִרְבֶּךָ (7130); בַּמָּקוֹם (4725); אֲשֶׁר (834); יִבְחַר (977); יְהוָה (3068); אֱלֹהֶיךָ (430); לְשַׁכֵּן (7931); שְׁמוֹ (8034); שָֽׁם (8033)."
+    },
+    {
+      "id": "orig.DEU.16.12",
+      "verseNumber": 12,
+      "text": "וְזָכַרְתָּ כִּי־עֶבֶד הָיִיתָ בְּמִצְרָיִם וְשָׁמַרְתָּ וְעָשִׂיתָ אֶת־הַֽחֻקִּים הָאֵֽלֶּה ׃ פ Lematy: וְזָכַרְתָּ (2142); כִּי (3588); עֶבֶד (5650); הָיִיתָ (1961); בְּמִצְרָיִם (4714); וְשָׁמַרְתָּ (8104); וְעָשִׂיתָ (6213); אֶת (853); הַֽחֻקִּים (2706); הָאֵֽלֶּה (428)."
+    },
+    {
+      "id": "orig.DEU.16.13",
+      "verseNumber": 13,
+      "text": "חַג הַסֻּכֹּת תַּעֲשֶׂה לְךָ שִׁבְעַת יָמִים בְּאָסְפְּךָ מִֽגָּרְנְךָ וּמִיִּקְבֶֽךָ ׃ Lematy: חַג (2282); הַסֻּכֹּת (5521); תַּעֲשֶׂה (6213); לְךָ (—); שִׁבְעַת (7651); יָמִים (3117); בְּאָסְפְּךָ (622); מִֽגָּרְנְךָ (1637); וּמִיִּקְבֶֽךָ (3342)."
+    },
+    {
+      "id": "orig.DEU.16.14",
+      "verseNumber": 14,
+      "text": "וְשָׂמַחְתָּ בְּחַגֶּךָ אַתָּה וּבִנְךָ וּבִתֶּךָ וְעַבְדְּךָ וַאֲמָתֶךָ וְהַלֵּוִי וְהַגֵּר וְהַיָּתוֹם וְהָאַלְמָנָה אֲשֶׁר בִּשְׁעָרֶֽיךָ ׃ Lematy: וְשָׂמַחְתָּ (8055); בְּחַגֶּךָ (2282); אַתָּה (859); וּבִנְךָ (1121); וּבִתֶּךָ (1323); וְעַבְדְּךָ (5650); וַאֲמָתֶךָ (519); וְהַלֵּוִי (3881); וְהַגֵּר (1616); וְהַיָּתוֹם (3490); וְהָאַלְמָנָה (490); אֲשֶׁר (834); בִּשְׁעָרֶֽיךָ (8179)."
+    },
+    {
+      "id": "orig.DEU.16.15",
+      "verseNumber": 15,
+      "text": "שִׁבְעַת יָמִים תָּחֹג לַיהוָה אֱלֹהֶיךָ בַּמָּקוֹם אֲשֶׁר־יִבְחַר יְהוָה כִּי יְבָרֶכְךָ יְהוָה אֱלֹהֶיךָ בְּכֹל תְּבוּאָֽתְךָ וּבְכֹל מַעֲשֵׂה יָדֶיךָ וְהָיִיתָ אַךְ שָׂמֵֽחַ ׃ Lematy: שִׁבְעַת (7651); יָמִים (3117); תָּחֹג (2287); לַיהוָה (3068); אֱלֹהֶיךָ (430); בַּמָּקוֹם (4725); אֲשֶׁר (834); יִבְחַר (977); יְהוָה (3068); כִּי (3588); יְבָרֶכְךָ (1288); יְהוָה (3068); אֱלֹהֶיךָ (430); בְּכֹל (3605); תְּבוּאָֽתְךָ (8393); וּבְכֹל (3605); מַעֲשֵׂה (4639); יָדֶיךָ (3027); וְהָיִיתָ (1961); אַךְ (389); שָׂמֵֽחַ (8056)."
+    },
+    {
+      "id": "orig.DEU.16.16",
+      "verseNumber": 16,
+      "text": "שָׁלוֹשׁ פְּעָמִים ׀ בַּשָּׁנָה יֵרָאֶה כָל־זְכוּרְךָ אֶת־פְּנֵי ׀ יְהוָה אֱלֹהֶיךָ בַּמָּקוֹם אֲשֶׁר יִבְחָר בְּחַג הַמַּצּוֹת וּבְחַג הַשָּׁבֻעוֹת וּבְחַג הַסֻּכּוֹת וְלֹא יֵרָאֶה אֶת־פְּנֵי יְהוָה רֵיקָֽם ׃ Lematy: שָׁלוֹשׁ (7969); פְּעָמִים (6471); בַּשָּׁנָה (8141); יֵרָאֶה (7200); כָל (3605); זְכוּרְךָ (2138); אֶת (853); פְּנֵי (6440); יְהוָה (3068); אֱלֹהֶיךָ (430); בַּמָּקוֹם (4725); אֲשֶׁר (834); יִבְחָר (977); בְּחַג (2282); הַמַּצּוֹת (4682); וּבְחַג (2282); הַשָּׁבֻעוֹת (7620); וּבְחַג (2282); הַסֻּכּוֹת (5521); וְלֹא (3808); יֵרָאֶה (7200); אֶת (853); פְּנֵי (6440); יְהוָה (3068); רֵיקָֽם (7387)."
+    },
+    {
+      "id": "orig.DEU.16.17",
+      "verseNumber": 17,
+      "text": "אִישׁ כְּמַתְּנַת יָדוֹ כְּבִרְכַּת יְהוָה אֱלֹהֶיךָ אֲשֶׁר נָֽתַן־לָֽךְ ׃ ס Lematy: אִישׁ (376); כְּמַתְּנַת (4979); יָדוֹ (3027); כְּבִרְכַּת (1293); יְהוָה (3068); אֱלֹהֶיךָ (430); אֲשֶׁר (834); נָֽתַן (5414); לָֽךְ (—)."
+    },
+    {
+      "id": "orig.DEU.16.18",
+      "verseNumber": 18,
+      "text": "שֹׁפְטִים וְשֹֽׁטְרִים תִּֽתֶּן־לְךָ בְּכָל־שְׁעָרֶיךָ אֲשֶׁר יְהוָה אֱלֹהֶיךָ נֹתֵן לְךָ לִשְׁבָטֶיךָ וְשָׁפְטוּ אֶת־הָעָם מִשְׁפַּט־צֶֽדֶק ׃ Lematy: שֹׁפְטִים (8199); וְשֹֽׁטְרִים (7860); תִּֽתֶּן (5414); לְךָ (—); בְּכָל (3605); שְׁעָרֶיךָ (8179); אֲשֶׁר (834); יְהוָה (3068); אֱלֹהֶיךָ (430); נֹתֵן (5414); לְךָ (—); לִשְׁבָטֶיךָ (7626); וְשָׁפְטוּ (8199); אֶת (853); הָעָם (5971); מִשְׁפַּט (4941); צֶֽדֶק (6664)."
+    },
+    {
+      "id": "orig.DEU.16.19",
+      "verseNumber": 19,
+      "text": "לֹא־תַטֶּה מִשְׁפָּט לֹא תַכִּיר פָּנִים וְלֹא־תִקַּח שֹׁחַד כִּי הַשֹּׁחַד יְעַוֵּר עֵינֵי חֲכָמִים וִֽיסַלֵּף דִּבְרֵי צַדִּיקִֽם ׃ Lematy: לֹא (3808); תַטֶּה (5186); מִשְׁפָּט (4941); לֹא (3808); תַכִּיר (5234); פָּנִים (6440); וְלֹא (3808); תִקַּח (3947); שֹׁחַד (7810); כִּי (3588); הַשֹּׁחַד (7810); יְעַוֵּר (5786); עֵינֵי (5869); חֲכָמִים (2450); וִֽיסַלֵּף (5557); דִּבְרֵי (1697); צַדִּיקִֽם (6662)."
+    },
+    {
+      "id": "orig.DEU.16.20",
+      "verseNumber": 20,
+      "text": "צֶדֶק צֶדֶק תִּרְדֹּף לְמַעַן תִּֽחְיֶה וְיָרַשְׁתָּ אֶת־הָאָרֶץ אֲשֶׁר־יְהוָה אֱלֹהֶיךָ נֹתֵן לָֽךְ ׃ ס Lematy: צֶדֶק (6664); צֶדֶק (6664); תִּרְדֹּף (7291); לְמַעַן (4616); תִּֽחְיֶה (2421); וְיָרַשְׁתָּ (3423); אֶת (853); הָאָרֶץ (776); אֲשֶׁר (834); יְהוָה (3068); אֱלֹהֶיךָ (430); נֹתֵן (5414); לָֽךְ (—)."
+    },
+    {
+      "id": "orig.DEU.16.21",
+      "verseNumber": 21,
+      "text": "לֹֽא־תִטַּע לְךָ אֲשֵׁרָה כָּל־עֵץ אֵצֶל מִזְבַּח יְהוָה אֱלֹהֶיךָ אֲשֶׁר תַּעֲשֶׂה־לָּֽךְ ׃ ס Lematy: לֹֽא (3808); תִטַּע (5193); לְךָ (—); אֲשֵׁרָה (842); כָּל (3605); עֵץ (6086); אֵצֶל (681); מִזְבַּח (4196); יְהוָה (3068); אֱלֹהֶיךָ (430); אֲשֶׁר (834); תַּעֲשֶׂה (6213); לָּֽךְ (—)."
+    },
+    {
+      "id": "orig.DEU.16.22",
+      "verseNumber": 22,
+      "text": "וְלֹֽא־תָקִים לְךָ מַצֵּבָה אֲשֶׁר שָׂנֵא יְהוָה אֱלֹהֶֽיךָ ׃ ס Lematy: וְלֹֽא (3808); תָקִים (6965); לְךָ (—); מַצֵּבָה (4676); אֲשֶׁר (834); שָׂנֵא (8130); יְהוָה (3068); אֱלֹהֶֽיךָ (430)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.DEU.16",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: miesiąc Abib i Pascha na pamiątkę wyjścia z Egiptu nocą → ofiara Paschy z trzody i bydła tylko w miejscu wybranym przez PANA → siedem dni przaśników, chleba udręczenia, bez zakwasu w całym obszarze → ugotowanie i spożycie w wybranym miejscu, rano powrót do namiotów, siódmy dzień uroczystym zgromadzeniem bez pracy → siedem tygodni od przyłożenia sierpa do zboża na pniu i Święto Tygodni z dobrowolną daniną stosownie do błogosławieństwa → radość przed PANEM z synem, córką, sługą, służebnicą, Lewitą, przybyszem, sierotą i wdową oraz pamięć o niewoli w Egipcie → Święto Namiotów przez siedem dni po zebraniu plonu z klepiska i tłoczni, ta sama radość wspólnoty → błogosławieństwo w plonie i dziele rąk, całkowita radość → trzy razy w roku mężczyźni przed obliczem PANA, nie z pustymi rękami, każdy według daru swojej ręki → sędziowie i urzędnicy w bramach, sprawiedliwy sąd, zakaz naginania prawa, względu na osobę i łapówki → sprawiedliwość ścigana, aby żyć i odziedziczyć ziemię → zakaz aszery obok ołtarza i słupa, którego PAN nienawidzi.\n- שָׁמוֹר אֶת־חֹדֶשׁ הָאָבִיב (werset pierwszy) oddano „Strzeż miesiąca Abib” — karta decyzji o אָבִיב; וְעָשִׂיתָ פֶּסַח „i obchodź Paschę”.\n- לְשַׁכֵּן שְׁמוֹ שָׁם (werset drugi, także szósty i jedenasty) oddano „aby tam umieścić Swoje imię” — karta decyzji; צֹאן וּבָקָר „z trzody i bydła”.\n- מַצּוֹת לֶחֶם עֹנִי (werset trzeci) oddano „przaśniki, chleb udręczenia” — karta decyzji o עֹנִי; כִּי בְחִפָּזוֹן יָצָאתָ „gdyż w pośpiechu wyszedłeś”.\n- וְלֹא־יֵרָאֶה לְךָ שְׂאֹר (werset czwarty) oddano „I nie będzie widać u ciebie zakwasu”; וְלֹא־יָלִין „i nie pozostanie przez noc”.\n- בְּאַחַד שְׁעָרֶיךָ (werset piąty) oddano „w którejkolwiek z twoich bram” — karta decyzji o שַׁעַר jako miejscu zamieszkania.\n- כְּבוֹא הַשֶּׁמֶשׁ (werset szósty) oddano „o zachodzie słońca”; מוֹעֵד צֵאתְךָ מִמִּצְרָיִם „w porze twego wyjścia z Egiptu”.\n- וּבִשַּׁלְתָּ וְאָכַלְתָּ (werset siódmy) oddano „I ugotujesz i zjesz” — karta decyzji o בָּשַׁל; וּפָנִיתָ בַבֹּקֶר „i rano zawrócisz”.\n- עֲצֶרֶת לַיהוָה אֱלֹהֶיךָ (werset ósmy) oddano „uroczyste zgromadzenie dla PANA, twego Boga” — karta decyzji o עֲצֶרֶת.\n- מֵהָחֵל חֶרְמֵשׁ בַּקָּמָה (werset dziewiąty) oddano „od chwili, gdy sierp zacznie ciąć zboże na pniu”.\n- מִסַּת נִדְבַת יָדְךָ (werset dziesiąty) oddano „z dobrowolną daniną twojej ręki” — karta decyzji o מִסָּה.\n- וְשָׂמַחְתָּ לִפְנֵי יְהוָה אֱלֹהֶיךָ (werset jedenasty) oddano „I będziesz się radował przed PANEM, twoim Bogiem”; wykaz: syn, córka, sługa, służebnica, Lewita, przybysz, sierota i wdowa — karty decyzji o עֶבֶד i גֵּר.\n- כִּי־עֶבֶד הָיִיתָ בְּמִצְרָיִם (werset dwunasty) oddano „że byłeś niewolnikiem w Egipcie” — karta decyzji o עֶבֶד w tym miejscu.\n- חַג הַסֻּכֹּת (werset trzynasty) oddano „Święto Namiotów”; בְּאָסְפְּךָ מִגָּרְנְךָ וּמִיִּקְבֶךָ „gdy zbierzesz plon z twego klepiska i z twojej tłoczni”.\n- וְהָיִיתָ אַךְ שָׂמֵחַ (werset piętnasty) oddano „i będziesz całkowicie radosny” — karta decyzji o אַךְ.\n- שָׁלוֹשׁ פְּעָמִים בַּשָּׁנָה (werset szesnasty) oddano „Trzy razy w roku” — liczba słownie; כָּל־זְכוּרְךָ „każdy twój mężczyzna” — karta decyzji; וְלֹא יֵרָאֶה אֶת־פְּנֵי יְהוָה רֵיקָם „i nie ukaże się przed obliczem PANA z pustymi rękami”.\n- אִישׁ כְּמַתְּנַת יָדוֹ (werset siedemnasty) oddano „Każdy według daru swojej ręki”.\n- שֹׁפְטִים וְשֹׁטְרִים (werset osiemnasty) oddano „Sędziów i urzędników” — karta decyzji o שֹׁטְרִים; מִשְׁפַּט־צֶדֶק „sprawiedliwym sądem”.\n- לֹא־תַטֶּה מִשְׁפָּט (werset dziewiętnasty) oddano „Nie będziesz naginał prawa”; לֹא תַכִּיר פָּנִים „nie będziesz miał względu na osobę”; הַשֹּׁחַד יְעַוֵּר עֵינֵי חֲכָמִים וִיסַלֵּף דִּבְרֵי צַדִּיקִם „łapówka zaślepia oczy mądrych i przekręca słowa sprawiedliwych”.\n- צֶדֶק צֶדֶק תִּרְדֹּף (werset dwudziesty) oddano „Sprawiedliwość, sprawiedliwość będziesz ścigał” — karta decyzji o podwojeniu i czasowniku.\n- לֹא־תִטַּע לְךָ אֲשֵׁרָה כָּל־עֵץ (werset dwudziesty pierwszy) oddano „Nie zasadzisz sobie aszery, żadnego drzewa” — karta decyzji o אֲשֵׁרָה.\n- מַצֵּבָה אֲשֶׁר שָׂנֵא יְהוָה אֱלֹהֶיךָ (werset dwudziesty drugi) oddano „słupa, którego nienawidzi PAN, twój Bóg”.\n- אַשְׁרֵי nie występuje w tym rozdziale; חֶסֶד nie występuje w tym rozdziale.\n\n---\n\nKarty decyzji\n\n1. אָבִיב (werset pierwszy). A) nazwa własna „miesiąc Abib” (rekomenduję) czy B) „miesiąc kłosów” czy C) „miesiąc Abib (kłosów)”? Status: YELLOW.\n2. לְשַׁכֵּן שְׁמוֹ שָׁם (wersety drugi, szósty, jedenasty). A) „aby tam umieścić Swoje imię” (rekomenduję) czy B) „aby tam zamieszkało Jego imię” czy C) „aby tam przebywało Jego imię”? Status: YELLOW.\n3. לֶחֶם עֹנִי (werset trzeci). A) „chleb udręczenia” (rekomenduję) czy B) „chleb niedoli” czy C) „chleb ucisku”? Status: YELLOW.\n4. שְׁעָרֶיךָ (werset piąty i dalej). A) „twoje bramy” (rekomenduję; obraz miasta) czy B) „twoje miejscowości” czy C) „twoje osady”? Status: YELLOW.\n5. בָּשַׁל (werset siódmy). A) „ugotujesz” (rekomenduję) czy B) „przyrządzisz” czy C) „upieczesz”? Status: YELLOW.\n6. עֲצֶרֶת (werset ósmy). A) „uroczyste zgromadzenie” (rekomenduję) czy B) „zgromadzenie kończące” czy C) „święte zgromadzenie”? Status: YELLOW.\n7. מִסַּת נִדְבַת יָדְךָ (werset dziesiąty). A) „dobrowolna danina twojej ręki” (rekomenduję) czy B) „dobrowolny dar” czy C) „miara dobrowolnego daru”? Status: YELLOW.\n8. עֶבֶד / אָמָה (wersety jedenasty i czternasty). A) „sługa / służebnica” (rekomenduję) czy B) „niewolnik / niewolnica” czy C) „sługa domowy / służebnica domowa”? Status: YELLOW.\n9. גֵּר (wersety jedenasty i czternasty). A) „przybysz” (rekomenduję) czy B) „obcy przybysz” czy C) „cudzoziemiec mieszkający pośród was”? Status: YELLOW.\n10. עֶבֶד w Egipcie (werset dwunasty). A) „niewolnikiem” (rekomenduję) czy B) „sługą” spójnie z wersetem jedenastym? Status: YELLOW.\n11. אַךְ שָׂמֵחַ (werset piętnasty). A) „całkowicie radosny” (rekomenduję) czy B) „tylko radosny” czy C) „w pełni radosny”? Status: YELLOW.\n12. כָּל־זְכוּרְךָ (werset szesnasty). A) „każdy twój mężczyzna” (rekomenduję) czy B) „wszyscy twoi mężczyźni” czy C) „każdy męski członek twego domu”? Status: YELLOW.\n13. רֵיקָם (werset szesnasty). A) „z pustymi rękami” (rekomenduję) czy B) „pusto” dosłownie czy C) „bez daru”? Status: YELLOW.\n14. שֹׁטְרִים (werset osiemnasty). A) „urzędników” (rekomenduję) czy B) „pisarzy” czy C) „nadzorców”? Status: YELLOW.\n15. צֶדֶק צֶדֶק תִּרְדֹּף (werset dwudziesty). A) „Sprawiedliwość, sprawiedliwość będziesz ścigał” (rekomenduję) czy B) „Do sprawiedliwości, tylko do sprawiedliwości dąż” czy C) „Sprawiedliwości będziesz szukał”? Status: YELLOW.\n16. אֲשֵׁרָה (werset dwudziesty pierwszy). A) transliteracja „aszery” (rekomenduję) czy B) „świętego słupa” czy C) „świętego drzewa”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy Deut.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 22; wersety Przekładu: 22; wersety Oryginału: 22; wystąpienia חֶסֶד: 0; אַשְׁרֵי: 0.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.DEU.16",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział szesnasty uczy świętowania z pamięcią: Pascha, Tygodnie i Namioty przypominają wyjście z Egiptu i błogosławieństwo plonu, a radość ma obejmować Lewitę, przybysza, sierotę i wdowę. Ta sama wspólnota ma ścigać sprawiedliwość i nie stawiać obok ołtarza PANA niczego, co z Nim konkuruje.\n\nPytania: Czy moja radość przed PANEM obejmuje tych, którzy mają mniej? Czy ścigam sprawiedliwość, czy tylko ją deklaruję?\n\nGest na dziś: podziel się radością święta z jedną osobą, która zwykle zostaje na uboczu, i daj według błogosławieństwa, które otrzymałeś.\n\nModlitwa: PANIE, dziękuję za Twoje wyprowadzenie i błogosławieństwo; naucz mnie radować się z innymi i ścigać sprawiedliwość. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
