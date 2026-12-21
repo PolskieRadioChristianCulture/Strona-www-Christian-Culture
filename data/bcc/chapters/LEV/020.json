@@ -1,0 +1,419 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "LEV",
+  "slug": "kaplanska",
+  "bookName": "Trzecia Księga Mojżeszowa",
+  "shortRef": "Kpł 20",
+  "chapter": 20,
+  "chapterTitle": "Trzecia Księga Mojżeszowa — Rozdział 20",
+  "expectedVerseCount": 27,
+  "edition": "bcc-pl",
+  "revision": "0.11.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-LEV11-27-NUM1-3"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/3-mojzeszowa/20/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Moloch i odcięcie",
+      "startVerse": 1,
+      "endVerse": 6
+    },
+    {
+      "title": "Uświęcajcie się",
+      "startVerse": 7,
+      "endVerse": 8
+    },
+    {
+      "title": "Kary za zakazane czyny",
+      "startVerse": 9,
+      "endVerse": 21
+    },
+    {
+      "title": "Ziemia, oddzielenie i świętość",
+      "startVerse": 22,
+      "endVerse": 27
+    }
+  ],
+  "verses": [
+    {
+      "id": "LEV.20.1",
+      "number": 1,
+      "text": "PAN przemówił do Mojżesza, mówiąc:",
+      "sourceRefs": [
+        "orig.LEV.20.1"
+      ]
+    },
+    {
+      "id": "LEV.20.2",
+      "number": 2,
+      "text": "„Do synów Izraela powiedz: Każdy mężczyzna spośród synów Izraela i spośród przybyszów mieszkających w Izraelu, który da ze swojego potomstwa Molochowi, bezwzględnie zostanie uśmiercony; lud ziemi ukamienuje go.",
+      "sourceRefs": [
+        "orig.LEV.20.2"
+      ]
+    },
+    {
+      "id": "LEV.20.3",
+      "number": 3,
+      "text": "Ja zwrócę Moje oblicze przeciw temu mężczyźnie i odetnę go spośród jego ludu, gdyż dał ze swojego potomstwa Molochowi, aby uczynić nieczystym Moje miejsce święte i zbezcześcić Moje święte imię.",
+      "sourceRefs": [
+        "orig.LEV.20.3"
+      ]
+    },
+    {
+      "id": "LEV.20.4",
+      "number": 4,
+      "text": "Jeśli lud ziemi rzeczywiście odwróci oczy od tego mężczyzny, gdy da ze swojego potomstwa Molochowi, i go nie uśmierci,",
+      "sourceRefs": [
+        "orig.LEV.20.4"
+      ]
+    },
+    {
+      "id": "LEV.20.5",
+      "number": 5,
+      "text": "to Ja zwrócę Moje oblicze przeciw temu mężczyźnie i przeciw jego rodzinie i odetnę go oraz wszystkich, którzy uprawiają nierząd za nim, uprawiając nierząd za Molochem, spośród ich ludu.",
+      "sourceRefs": [
+        "orig.LEV.20.5"
+      ]
+    },
+    {
+      "id": "LEV.20.6",
+      "number": 6,
+      "text": "Osoba, która zwróci się do duchów zmarłych i do wróżbitów, aby uprawiać za nimi nierząd, przeciw tej osobie zwrócę Moje oblicze i odetnę ją spośród jej ludu.",
+      "sourceRefs": [
+        "orig.LEV.20.6"
+      ]
+    },
+    {
+      "id": "LEV.20.7",
+      "number": 7,
+      "text": "Uświęcajcie się więc i bądźcie święci, gdyż Ja jestem PAN, wasz Bóg.",
+      "sourceRefs": [
+        "orig.LEV.20.7"
+      ]
+    },
+    {
+      "id": "LEV.20.8",
+      "number": 8,
+      "text": "Strzeżcie Moich ustaw i wypełniajcie je. Ja jestem PAN, który was uświęcam.",
+      "sourceRefs": [
+        "orig.LEV.20.8"
+      ]
+    },
+    {
+      "id": "LEV.20.9",
+      "number": 9,
+      "text": "Każdy, kto przeklina swojego ojca albo swoją matkę, bezwzględnie zostanie uśmiercony; przeklął swojego ojca i swoją matkę, jego krew jest na nim.",
+      "sourceRefs": [
+        "orig.LEV.20.9"
+      ]
+    },
+    {
+      "id": "LEV.20.10",
+      "number": 10,
+      "text": "Mężczyzna, który cudzołoży z żoną mężczyzny, który cudzołoży z żoną swojego bliźniego, bezwzględnie zostanie uśmiercony cudzołożnik i cudzołożnica.",
+      "sourceRefs": [
+        "orig.LEV.20.10"
+      ]
+    },
+    {
+      "id": "LEV.20.11",
+      "number": 11,
+      "text": "Mężczyzna, który położy się z żoną swojego ojca, odsłonił nagość swojego ojca; oboje bezwzględnie zostaną uśmierceni, ich krew jest na nich.",
+      "sourceRefs": [
+        "orig.LEV.20.11"
+      ]
+    },
+    {
+      "id": "LEV.20.12",
+      "number": 12,
+      "text": "Mężczyzna, który położy się ze swoją synową, oboje bezwzględnie zostaną uśmierceni; popełnili ohydę, ich krew jest na nich.",
+      "sourceRefs": [
+        "orig.LEV.20.12"
+      ]
+    },
+    {
+      "id": "LEV.20.13",
+      "number": 13,
+      "text": "Mężczyzna, który położy się z mężczyzną tak, jak kładzie się z kobietą, oboje popełnili obrzydliwość; bezwzględnie zostaną uśmierceni, ich krew jest na nich.",
+      "sourceRefs": [
+        "orig.LEV.20.13"
+      ]
+    },
+    {
+      "id": "LEV.20.14",
+      "number": 14,
+      "text": "Mężczyzna, który weźmie kobietę i jej matkę, jest to rozwiązłość; spalą w ogniu jego i je, aby nie było rozwiązłości pośród was.",
+      "sourceRefs": [
+        "orig.LEV.20.14"
+      ]
+    },
+    {
+      "id": "LEV.20.15",
+      "number": 15,
+      "text": "Mężczyzna, który współżyje ze zwierzęciem, bezwzględnie zostanie uśmiercony, a zwierzę zabijecie.",
+      "sourceRefs": [
+        "orig.LEV.20.15"
+      ]
+    },
+    {
+      "id": "LEV.20.16",
+      "number": 16,
+      "text": "Kobieta, która zbliży się do jakiegokolwiek zwierzęcia, aby z nim współżyć, zabijesz kobietę i zwierzę; bezwzględnie zostaną uśmiercone, ich krew jest na nich.",
+      "sourceRefs": [
+        "orig.LEV.20.16"
+      ]
+    },
+    {
+      "id": "LEV.20.17",
+      "number": 17,
+      "text": "Mężczyzna, który weźmie swoją siostrę, córkę swojego ojca albo córkę swojej matki, i zobaczy jej nagość, a ona zobaczy jego nagość, jest to hańba; zostaną odcięci na oczach synów ich ludu. Odsłonił nagość swojej siostry, poniesie swoją winę.",
+      "sourceRefs": [
+        "orig.LEV.20.17"
+      ]
+    },
+    {
+      "id": "LEV.20.18",
+      "number": 18,
+      "text": "Mężczyzna, który położy się z kobietą podczas jej miesięcznej nieczystości i odsłoni jej nagość — odsłonił jej źródło, a ona odsłoniła źródło swojej krwi — oboje zostaną odcięci spośród ich ludu.",
+      "sourceRefs": [
+        "orig.LEV.20.18"
+      ]
+    },
+    {
+      "id": "LEV.20.19",
+      "number": 19,
+      "text": "Nagości siostry twojej matki i siostry twojego ojca nie odsłaniaj, gdyż odsłonił swoją bliską krewną; poniosą swoją winę.",
+      "sourceRefs": [
+        "orig.LEV.20.19"
+      ]
+    },
+    {
+      "id": "LEV.20.20",
+      "number": 20,
+      "text": "Mężczyzna, który położy się z żoną swojego wuja, odsłonił nagość swojego wuja; poniosą swój grzech, umrą bezdzietni.",
+      "sourceRefs": [
+        "orig.LEV.20.20"
+      ]
+    },
+    {
+      "id": "LEV.20.21",
+      "number": 21,
+      "text": "Mężczyzna, który weźmie żonę swojego brata, jest to nieczystość; odsłonił nagość swojego brata, będą bezdzietni.",
+      "sourceRefs": [
+        "orig.LEV.20.21"
+      ]
+    },
+    {
+      "id": "LEV.20.22",
+      "number": 22,
+      "text": "Strzeżcie wszystkich Moich ustaw i wszystkich Moich praw i wypełniajcie je, aby ziemia, do której Ja was wprowadzam, abyście w niej mieszkali, nie wyrzuciła was.",
+      "sourceRefs": [
+        "orig.LEV.20.22"
+      ]
+    },
+    {
+      "id": "LEV.20.23",
+      "number": 23,
+      "text": "Nie chodźcie według ustaw narodu, który Ja wypędzam przed wami, gdyż czynili to wszystko i obrzydziłem ich sobie.",
+      "sourceRefs": [
+        "orig.LEV.20.23"
+      ]
+    },
+    {
+      "id": "LEV.20.24",
+      "number": 24,
+      "text": "Powiedziałem wam: Wy odziedziczycie ich ziemię, a Ja dam ją wam w posiadanie, ziemię opływającą mlekiem i miodem. Ja jestem PAN, wasz Bóg, który oddzieliłem was od ludów.",
+      "sourceRefs": [
+        "orig.LEV.20.24"
+      ]
+    },
+    {
+      "id": "LEV.20.25",
+      "number": 25,
+      "text": "Oddzielajcie więc zwierzę czyste od nieczystego i ptactwo nieczyste od czystego i nie czyńcie waszych osób obrzydliwymi przez zwierzę, ptactwo ani cokolwiek, co pełza po ziemi, co oddzieliłem dla was jako nieczyste.",
+      "sourceRefs": [
+        "orig.LEV.20.25"
+      ]
+    },
+    {
+      "id": "LEV.20.26",
+      "number": 26,
+      "text": "Bądźcie dla Mnie święci, gdyż Ja, PAN, jestem święty i oddzieliłem was od ludów, abyście byli Moi.",
+      "sourceRefs": [
+        "orig.LEV.20.26"
+      ]
+    },
+    {
+      "id": "LEV.20.27",
+      "number": 27,
+      "text": "Mężczyzna albo kobieta, w których będzie duch zmarłego albo wróżbita, bezwzględnie zostaną uśmierceni; ukamienują ich, ich krew jest na nich”.",
+      "sourceRefs": [
+        "orig.LEV.20.27"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.LEV.20.1",
+      "verseNumber": 1,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); לֵּאמֹֽר (559)."
+    },
+    {
+      "id": "orig.LEV.20.2",
+      "verseNumber": 2,
+      "text": "וְאֶל־בְּנֵי יִשְׂרָאֵל תֹּאמַר אִישׁ אִישׁ מִבְּנֵי יִשְׂרָאֵל וּמִן־הַגֵּר הַגָּר בְּיִשְׂרָאֵל אֲשֶׁר יִתֵּן מִזַּרְעוֹ לַמֹּלֶךְ מוֹת יוּמָת עַם הָאָרֶץ יִרְגְּמֻהוּ בָאָֽבֶן ׃ Lematy: וְאֶל (413); בְּנֵי (1121); יִשְׂרָאֵל (3478); תֹּאמַר (559); אִישׁ (376); אִישׁ (376); מִבְּנֵי (1121); יִשְׂרָאֵל (3478); וּמִן (4480); הַגֵּר (1616); הַגָּר (1481); בְּיִשְׂרָאֵל (3478); אֲשֶׁר (834); יִתֵּן (5414); מִזַּרְעוֹ (2233); לַמֹּלֶךְ (4432); מוֹת (4191); יוּמָת (4191); עַם (5971); הָאָרֶץ (776); יִרְגְּמֻהוּ (7275); בָאָֽבֶן (68)."
+    },
+    {
+      "id": "orig.LEV.20.3",
+      "verseNumber": 3,
+      "text": "וַאֲנִי אֶתֵּן אֶת־פָּנַי בָּאִישׁ הַהוּא וְהִכְרַתִּי אֹתוֹ מִקֶּרֶב עַמּוֹ כִּי מִזַּרְעוֹ נָתַן לַמֹּלֶךְ לְמַעַן טַמֵּא אֶת־מִקְדָּשִׁי וּלְחַלֵּל אֶת־שֵׁם קָדְשִֽׁי ׃ Lematy: וַאֲנִי (589); אֶתֵּן (5414); אֶת (853); פָּנַי (6440); בָּאִישׁ (376); הַהוּא (1931); וְהִכְרַתִּי (3772); אֹתוֹ (853); מִקֶּרֶב (7130); עַמּוֹ (5971); כִּי (3588); מִזַּרְעוֹ (2233); נָתַן (5414); לַמֹּלֶךְ (4432); לְמַעַן (4616); טַמֵּא (2930); אֶת (853); מִקְדָּשִׁי (4720); וּלְחַלֵּל (2490); אֶת (853); שֵׁם (8034); קָדְשִֽׁי (6944)."
+    },
+    {
+      "id": "orig.LEV.20.4",
+      "verseNumber": 4,
+      "text": "וְאִם הַעְלֵם יַעְלִימֽוּ עַם הָאָרֶץ אֶת־עֵֽינֵיהֶם מִן־הָאִישׁ הַהוּא בְּתִתּוֹ מִזַּרְעוֹ לַמֹּלֶךְ לְבִלְתִּי הָמִית אֹתֽוֹ ׃ Lematy: וְאִם (518); הַעְלֵם (5956); יַעְלִימֽוּ (5956); עַם (5971); הָאָרֶץ (776); אֶת (853); עֵֽינֵיהֶם (5869); מִן (4480); הָאִישׁ (376); הַהוּא (1931); בְּתִתּוֹ (5414); מִזַּרְעוֹ (2233); לַמֹּלֶךְ (4432); לְבִלְתִּי (1115); הָמִית (4191); אֹתֽוֹ (853)."
+    },
+    {
+      "id": "orig.LEV.20.5",
+      "verseNumber": 5,
+      "text": "וְשַׂמְתִּי אֲנִי אֶת־פָּנַי בָּאִישׁ הַהוּא וּבְמִשְׁפַּחְתּוֹ וְהִכְרַתִּי אֹתוֹ וְאֵת כָּל־הַזֹּנִים אַחֲרָיו לִזְנוֹת אַחֲרֵי הַמֹּלֶךְ מִקֶּרֶב עַמָּֽם ׃ Lematy: וְשַׂמְתִּי (7760); אֲנִי (589); אֶת (853); פָּנַי (6440); בָּאִישׁ (376); הַהוּא (1931); וּבְמִשְׁפַּחְתּוֹ (4940); וְהִכְרַתִּי (3772); אֹתוֹ (853); וְאֵת (853); כָּל (3605); הַזֹּנִים (2181); אַחֲרָיו (310); לִזְנוֹת (2181); אַחֲרֵי (310); הַמֹּלֶךְ (4432); מִקֶּרֶב (7130); עַמָּֽם (5971)."
+    },
+    {
+      "id": "orig.LEV.20.6",
+      "verseNumber": 6,
+      "text": "וְהַנֶּפֶשׁ אֲשֶׁר תִּפְנֶה אֶל־הָֽאֹבֹת וְאֶל־הַיִּדְּעֹנִים לִזְנוֹת אַחֲרֵיהֶם וְנָתַתִּי אֶת־פָּנַי בַּנֶּפֶשׁ הַהִוא וְהִכְרַתִּי אֹתוֹ מִקֶּרֶב עַמּֽוֹ ׃ Lematy: וְהַנֶּפֶשׁ (5315); אֲשֶׁר (834); תִּפְנֶה (6437); אֶל (413); הָֽאֹבֹת (178); וְאֶל (413); הַיִּדְּעֹנִים (3049); לִזְנוֹת (2181); אַחֲרֵיהֶם (310); וְנָתַתִּי (5414); אֶת (853); פָּנַי (6440); בַּנֶּפֶשׁ (5315); הַהִוא (1931); וְהִכְרַתִּי (3772); אֹתוֹ (853); מִקֶּרֶב (7130); עַמּֽוֹ (5971)."
+    },
+    {
+      "id": "orig.LEV.20.7",
+      "verseNumber": 7,
+      "text": "וְהִתְקַדִּשְׁתֶּם וִהְיִיתֶם קְדֹשִׁים כִּי אֲנִי יְהוָה אֱלֹהֵיכֶֽם ׃ Lematy: וְהִתְקַדִּשְׁתֶּם (6942); וִהְיִיתֶם (1961); קְדֹשִׁים (6918); כִּי (3588); אֲנִי (589); יְהוָה (3068); אֱלֹהֵיכֶֽם (430)."
+    },
+    {
+      "id": "orig.LEV.20.8",
+      "verseNumber": 8,
+      "text": "וּשְׁמַרְתֶּם אֶת־חֻקֹּתַי וַעֲשִׂיתֶם אֹתָם אֲנִי יְהוָה מְקַדִּשְׁכֶֽם ׃ Lematy: וּשְׁמַרְתֶּם (8104); אֶת (853); חֻקֹּתַי (2708); וַעֲשִׂיתֶם (6213); אֹתָם (853); אֲנִי (589); יְהוָה (3068); מְקַדִּשְׁכֶֽם (6942)."
+    },
+    {
+      "id": "orig.LEV.20.9",
+      "verseNumber": 9,
+      "text": "כִּֽי־אִישׁ אִישׁ אֲשֶׁר יְקַלֵּל אֶת־אָבִיו וְאֶת־אִמּוֹ מוֹת יוּמָת אָבִיו וְאִמּוֹ קִלֵּל דָּמָיו בּֽוֹ ׃ Lematy: כִּֽי (3588); אִישׁ (376); אִישׁ (376); אֲשֶׁר (834); יְקַלֵּל (7043); אֶת (853); אָבִיו (1); וְאֶת (853); אִמּוֹ (517); מוֹת (4191); יוּמָת (4191); אָבִיו (1); וְאִמּוֹ (517); קִלֵּל (7043); דָּמָיו (1818); בּֽוֹ (—)."
+    },
+    {
+      "id": "orig.LEV.20.10",
+      "verseNumber": 10,
+      "text": "וְאִישׁ אֲשֶׁר יִנְאַף אֶת־אֵשֶׁת אִישׁ אֲשֶׁר יִנְאַף אֶת־אֵשֶׁת רֵעֵהוּ מֽוֹת־יוּמַת הַנֹּאֵף וְהַנֹּאָֽפֶת ׃ Lematy: וְאִישׁ (376); אֲשֶׁר (834); יִנְאַף (5003); אֶת (854); אֵשֶׁת (802); אִישׁ (376); אֲשֶׁר (834); יִנְאַף (5003); אֶת (854); אֵשֶׁת (802); רֵעֵהוּ (7453); מֽוֹת (4191); יוּמַת (4191); הַנֹּאֵף (5003); וְהַנֹּאָֽפֶת (5003)."
+    },
+    {
+      "id": "orig.LEV.20.11",
+      "verseNumber": 11,
+      "text": "וְאִישׁ אֲשֶׁר יִשְׁכַּב אֶת־אֵשֶׁת אָבִיו עֶרְוַת אָבִיו גִּלָּה מֽוֹת־יוּמְתוּ שְׁנֵיהֶם דְּמֵיהֶם בָּֽם ׃ Lematy: וְאִישׁ (376); אֲשֶׁר (834); יִשְׁכַּב (7901); אֶת (854); אֵשֶׁת (802); אָבִיו (1); עֶרְוַת (6172); אָבִיו (1); גִּלָּה (1540); מֽוֹת (4191); יוּמְתוּ (4191); שְׁנֵיהֶם (8147); דְּמֵיהֶם (1818); בָּֽם (—)."
+    },
+    {
+      "id": "orig.LEV.20.12",
+      "verseNumber": 12,
+      "text": "וְאִישׁ אֲשֶׁר יִשְׁכַּב אֶת־כַּלָּתוֹ מוֹת יוּמְתוּ שְׁנֵיהֶם תֶּבֶל עָשׂוּ דְּמֵיהֶם בָּֽם ׃ Lematy: וְאִישׁ (376); אֲשֶׁר (834); יִשְׁכַּב (7901); אֶת (854); כַּלָּתוֹ (3618); מוֹת (4191); יוּמְתוּ (4191); שְׁנֵיהֶם (8147); תֶּבֶל (8397); עָשׂוּ (6213); דְּמֵיהֶם (1818); בָּֽם (—)."
+    },
+    {
+      "id": "orig.LEV.20.13",
+      "verseNumber": 13,
+      "text": "וְאִישׁ אֲשֶׁר יִשְׁכַּב אֶת־זָכָר מִשְׁכְּבֵי אִשָּׁה תּוֹעֵבָה עָשׂוּ שְׁנֵיהֶם מוֹת יוּמָתוּ דְּמֵיהֶם בָּֽם ׃ Lematy: וְאִישׁ (376); אֲשֶׁר (834); יִשְׁכַּב (7901); אֶת (854); זָכָר (2145); מִשְׁכְּבֵי (4904); אִשָּׁה (802); תּוֹעֵבָה (8441); עָשׂוּ (6213); שְׁנֵיהֶם (8147); מוֹת (4191); יוּמָתוּ (4191); דְּמֵיהֶם (1818); בָּֽם (—)."
+    },
+    {
+      "id": "orig.LEV.20.14",
+      "verseNumber": 14,
+      "text": "וְאִישׁ אֲשֶׁר יִקַּח אֶת־אִשָּׁה וְאֶת־אִמָּהּ זִמָּה הִוא בָּאֵשׁ יִשְׂרְפוּ אֹתוֹ וְאֶתְהֶן וְלֹא־תִהְיֶה זִמָּה בְּתוֹכְכֶֽם ׃ Lematy: וְאִישׁ (376); אֲשֶׁר (834); יִקַּח (3947); אֶת (853); אִשָּׁה (802); וְאֶת (853); אִמָּהּ (517); זִמָּה (2154); הִוא (1931); בָּאֵשׁ (784); יִשְׂרְפוּ (8313); אֹתוֹ (853); וְאֶתְהֶן (853); וְלֹא (3808); תִהְיֶה (1961); זִמָּה (2154); בְּתוֹכְכֶֽם (8432)."
+    },
+    {
+      "id": "orig.LEV.20.15",
+      "verseNumber": 15,
+      "text": "וְאִישׁ אֲשֶׁר יִתֵּן שְׁכָבְתּוֹ בִּבְהֵמָה מוֹת יוּמָת וְאֶת־הַבְּהֵמָה תַּהֲרֹֽגוּ ׃ Lematy: וְאִישׁ (376); אֲשֶׁר (834); יִתֵּן (5414); שְׁכָבְתּוֹ (7903); בִּבְהֵמָה (929); מוֹת (4191); יוּמָת (4191); וְאֶת (853); הַבְּהֵמָה (929); תַּהֲרֹֽגוּ (2026)."
+    },
+    {
+      "id": "orig.LEV.20.16",
+      "verseNumber": 16,
+      "text": "וְאִשָּׁה אֲשֶׁר תִּקְרַב אֶל־כָּל־בְּהֵמָה לְרִבְעָה אֹתָהּ וְהָרַגְתָּ אֶת־הָאִשָּׁה וְאֶת־הַבְּהֵמָה מוֹת יוּמָתוּ דְּמֵיהֶם בָּֽם ׃ Lematy: וְאִשָּׁה (802); אֲשֶׁר (834); תִּקְרַב (7126); אֶל (413); כָּל (3605); בְּהֵמָה (929); לְרִבְעָה (7250); אֹתָהּ (854); וְהָרַגְתָּ (2026); אֶת (853); הָאִשָּׁה (802); וְאֶת (853); הַבְּהֵמָה (929); מוֹת (4191); יוּמָתוּ (4191); דְּמֵיהֶם (1818); בָּֽם (—)."
+    },
+    {
+      "id": "orig.LEV.20.17",
+      "verseNumber": 17,
+      "text": "וְאִישׁ אֲשֶׁר־יִקַּח אֶת־אֲחֹתוֹ בַּת־אָבִיו אוֹ בַת־אִמּוֹ וְרָאָה אֶת־עֶרְוָתָהּ וְהִֽיא־תִרְאֶה אֶת־עֶרְוָתוֹ חֶסֶד הוּא וְנִכְרְתוּ לְעֵינֵי בְּנֵי עַמָּם עֶרְוַת אֲחֹתוֹ גִּלָּה עֲוֺנוֹ יִשָּֽׂא ׃ Lematy: וְאִישׁ (376); אֲשֶׁר (834); יִקַּח (3947); אֶת (853); אֲחֹתוֹ (269); בַּת (1323); אָבִיו (1); אוֹ (176); בַת (1323); אִמּוֹ (517); וְרָאָה (7200); אֶת (853); עֶרְוָתָהּ (6172); וְהִֽיא (1931); תִרְאֶה (7200); אֶת (853); עֶרְוָתוֹ (6172); חֶסֶד (2617); הוּא (1931); וְנִכְרְתוּ (3772); לְעֵינֵי (5869); בְּנֵי (1121); עַמָּם (5971); עֶרְוַת (6172); אֲחֹתוֹ (269); גִּלָּה (1540); עֲוֺנוֹ (5771); יִשָּֽׂא (5375)."
+    },
+    {
+      "id": "orig.LEV.20.18",
+      "verseNumber": 18,
+      "text": "וְאִישׁ אֲשֶׁר־יִשְׁכַּב אֶת־אִשָּׁה דָּוָה וְגִלָּה אֶת־עֶרְוָתָהּ אֶת־מְקֹרָהּ הֶֽעֱרָה וְהִיא גִּלְּתָה אֶת־מְקוֹר דָּמֶיהָ וְנִכְרְתוּ שְׁנֵיהֶם מִקֶּרֶב עַמָּֽם ׃ Lematy: וְאִישׁ (376); אֲשֶׁר (834); יִשְׁכַּב (7901); אֶת (854); אִשָּׁה (802); דָּוָה (1739); וְגִלָּה (1540); אֶת (853); עֶרְוָתָהּ (6172); אֶת (853); מְקֹרָהּ (4726); הֶֽעֱרָה (6168); וְהִיא (1931); גִּלְּתָה (1540); אֶת (853); מְקוֹר (4726); דָּמֶיהָ (1818); וְנִכְרְתוּ (3772); שְׁנֵיהֶם (8147); מִקֶּרֶב (7130); עַמָּֽם (5971)."
+    },
+    {
+      "id": "orig.LEV.20.19",
+      "verseNumber": 19,
+      "text": "וְעֶרְוַת אֲחוֹת אִמְּךָ וַאֲחוֹת אָבִיךָ לֹא תְגַלֵּה כִּי אֶת־שְׁאֵרוֹ הֶעֱרָה עֲוֺנָם יִשָּֽׂאוּ ׃ Lematy: וְעֶרְוַת (6172); אֲחוֹת (269); אִמְּךָ (517); וַאֲחוֹת (269); אָבִיךָ (1); לֹא (3808); תְגַלֵּה (1540); כִּי (3588); אֶת (853); שְׁאֵרוֹ (7607); הֶעֱרָה (6168); עֲוֺנָם (5771); יִשָּֽׂאוּ (5375)."
+    },
+    {
+      "id": "orig.LEV.20.20",
+      "verseNumber": 20,
+      "text": "וְאִישׁ אֲשֶׁר יִשְׁכַּב אֶת־דֹּדָתוֹ עֶרְוַת דֹּדוֹ גִּלָּה חֶטְאָם יִשָּׂאוּ עֲרִירִים יָמֻֽתוּ ׃ Lematy: וְאִישׁ (376); אֲשֶׁר (834); יִשְׁכַּב (7901); אֶת (854); דֹּדָתוֹ (1733); עֶרְוַת (6172); דֹּדוֹ (1730); גִּלָּה (1540); חֶטְאָם (2399); יִשָּׂאוּ (5375); עֲרִירִים (6185); יָמֻֽתוּ (4191)."
+    },
+    {
+      "id": "orig.LEV.20.21",
+      "verseNumber": 21,
+      "text": "וְאִישׁ אֲשֶׁר יִקַּח אֶת־אֵשֶׁת אָחִיו נִדָּה הִוא עֶרְוַת אָחִיו גִּלָּה עֲרִירִים יִהְיֽוּ ׃ Lematy: וְאִישׁ (376); אֲשֶׁר (834); יִקַּח (3947); אֶת (853); אֵשֶׁת (802); אָחִיו (251); נִדָּה (5079); הִוא (1931); עֶרְוַת (6172); אָחִיו (251); גִּלָּה (1540); עֲרִירִים (6185); יִהְיֽוּ (1961)."
+    },
+    {
+      "id": "orig.LEV.20.22",
+      "verseNumber": 22,
+      "text": "וּשְׁמַרְתֶּם אֶת־כָּל־חֻקֹּתַי וְאֶת־כָּל־מִשְׁפָּטַי וַעֲשִׂיתֶם אֹתָם וְלֹא־תָקִיא אֶתְכֶם הָאָרֶץ אֲשֶׁר אֲנִי מֵבִיא אֶתְכֶם שָׁמָּה לָשֶׁבֶת בָּֽהּ ׃ Lematy: וּשְׁמַרְתֶּם (8104); אֶת (853); כָּל (3605); חֻקֹּתַי (2708); וְאֶת (853); כָּל (3605); מִשְׁפָּטַי (4941); וַעֲשִׂיתֶם (6213); אֹתָם (853); וְלֹא (3808); תָקִיא (6958); אֶתְכֶם (853); הָאָרֶץ (776); אֲשֶׁר (834); אֲנִי (589); מֵבִיא (935); אֶתְכֶם (853); שָׁמָּה (8033); לָשֶׁבֶת (3427); בָּֽהּ (—)."
+    },
+    {
+      "id": "orig.LEV.20.23",
+      "verseNumber": 23,
+      "text": "וְלֹא תֵֽלְכוּ בְּחֻקֹּת הַגּוֹי אֲשֶׁר־אֲנִי מְשַׁלֵּחַ מִפְּנֵיכֶם כִּי אֶת־כָּל־אֵלֶּה עָשׂוּ וָאָקֻץ בָּֽם ׃ Lematy: וְלֹא (3808); תֵֽלְכוּ (3212); בְּחֻקֹּת (2708); הַגּוֹי (1471); אֲשֶׁר (834); אֲנִי (589); מְשַׁלֵּחַ (7971); מִפְּנֵיכֶם (6440); כִּי (3588); אֶת (853); כָּל (3605); אֵלֶּה (428); עָשׂוּ (6213); וָאָקֻץ (6973); בָּֽם (—)."
+    },
+    {
+      "id": "orig.LEV.20.24",
+      "verseNumber": 24,
+      "text": "וָאֹמַר לָכֶם אַתֶּם תִּֽירְשׁוּ אֶת־אַדְמָתָם וַאֲנִי אֶתְּנֶנָּה לָכֶם לָרֶשֶׁת אֹתָהּ אֶרֶץ זָבַת חָלָב וּדְבָשׁ אֲנִי יְהוָה אֱלֹֽהֵיכֶם אֲשֶׁר־הִבְדַּלְתִּי אֶתְכֶם מִן־הָֽעַמִּֽים ׃ Lematy: וָאֹמַר (559); לָכֶם (—); אַתֶּם (859); תִּֽירְשׁוּ (3423); אֶת (853); אַדְמָתָם (127); וַאֲנִי (589); אֶתְּנֶנָּה (5414); לָכֶם (—); לָרֶשֶׁת (3423); אֹתָהּ (853); אֶרֶץ (776); זָבַת (2100); חָלָב (2461); וּדְבָשׁ (1706); אֲנִי (589); יְהוָה (3068); אֱלֹֽהֵיכֶם (430); אֲשֶׁר (834); הִבְדַּלְתִּי (914); אֶתְכֶם (853); מִן (4480); הָֽעַמִּֽים (5971)."
+    },
+    {
+      "id": "orig.LEV.20.25",
+      "verseNumber": 25,
+      "text": "וְהִבְדַּלְתֶּם בֵּֽין־הַבְּהֵמָה הַטְּהֹרָה לַטְּמֵאָה וּבֵין־הָעוֹף הַטָּמֵא לַטָּהֹר וְלֹֽא־תְשַׁקְּצוּ אֶת־נַפְשֹֽׁתֵיכֶם בַּבְּהֵמָה וּבָעוֹף וּבְכֹל אֲשֶׁר תִּרְמֹשׂ הָֽאֲדָמָה אֲשֶׁר־הִבְדַּלְתִּי לָכֶם לְטַמֵּֽא ׃ Lematy: וְהִבְדַּלְתֶּם (914); בֵּֽין (996); הַבְּהֵמָה (929); הַטְּהֹרָה (2889); לַטְּמֵאָה (2931); וּבֵין (996); הָעוֹף (5775); הַטָּמֵא (2931); לַטָּהֹר (2889); וְלֹֽא (3808); תְשַׁקְּצוּ (8262); אֶת (853); נַפְשֹֽׁתֵיכֶם (5315); בַּבְּהֵמָה (929); וּבָעוֹף (5775); וּבְכֹל (3605); אֲשֶׁר (834); תִּרְמֹשׂ (7430); הָֽאֲדָמָה (127); אֲשֶׁר (834); הִבְדַּלְתִּי (914); לָכֶם (—); לְטַמֵּֽא (2930)."
+    },
+    {
+      "id": "orig.LEV.20.26",
+      "verseNumber": 26,
+      "text": "וִהְיִיתֶם לִי קְדֹשִׁים כִּי קָדוֹשׁ אֲנִי יְהוָה וָאַבְדִּל אֶתְכֶם מִן־הָֽעַמִּים לִהְיוֹת לִֽי ׃ Lematy: וִהְיִיתֶם (1961); לִי (—); קְדֹשִׁים (6918); כִּי (3588); קָדוֹשׁ (6918); אֲנִי (589); יְהוָה (3068); וָאַבְדִּל (914); אֶתְכֶם (853); מִן (4480); הָֽעַמִּים (5971); לִהְיוֹת (1961); לִֽי (—)."
+    },
+    {
+      "id": "orig.LEV.20.27",
+      "verseNumber": 27,
+      "text": "וְאִישׁ אֽוֹ־אִשָּׁה כִּֽי־יִהְיֶה בָהֶם אוֹב אוֹ יִדְּעֹנִי מוֹת יוּמָתוּ בָּאֶבֶן יִרְגְּמוּ אֹתָם דְּמֵיהֶם בָּֽם ׃ פ Lematy: וְאִישׁ (376); אֽוֹ (176); אִשָּׁה (802); כִּֽי (3588); יִהְיֶה (1961); בָהֶם (—); אוֹב (178); אוֹ (176); יִדְּעֹנִי (3049); מוֹת (4191); יוּמָתוּ (4191); בָּאֶבֶן (68); יִרְגְּמוּ (7275); אֹתָם (853); דְּמֵיהֶם (1818); בָּֽם (—)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.LEV.20",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: Moloch i kamienowanie → oblicze PANA i odcięcie → odwrócenie oczu przez lud → duchy zmarłych → uświęcenie → kary za zakazane czyny → ziemia, która wyrzuca → oddzielenie od ludów → czyste i nieczyste → świętość dla PANA → duch zmarłego i wróżbita.\n- מֹלֶךְ oddano jako „Moloch” (nazwa własna w OSHB); מִזַּרְעוֹ — „ze swojego potomstwa”, bez dopisywania sposobu oddania.\n- מוֹת יוּמָת oddano jednolicie „bezwzględnie zostanie uśmiercony” (i w liczbie mnogiej „zostaną uśmierceni”); podwójny czasownik nie został zredukowany — karta decyzji o formule.\n- כָּרַת w formie przyczynowej oddano „odetnę”, a w biernej „zostaną odcięci” — karta decyzji; עַם הָאָרֶץ — „lud ziemi”.\n- הַעְלֵם יַעְלִימוּ (werset czwarty) zachowano jako wzmocnione „rzeczywiście odwróci oczy”; זָנָה אַחֲרֵי — „uprawiać nierząd za”, obraz wierności małżeńskiej zachowany.\n- אֹבֹת i יִדְּעֹנִים oddano „duchy zmarłych” i „wróżbici” (wersety szósty i dwudziesty siódmy) — karta decyzji, spójnie z rozdziałem dziewiętnastym.\n- הִתְקַדֵּשׁ (werset siódmy) oddano „uświęcajcie się”, a מְקַדִּשְׁכֶם (werset ósmy) — „który was uświęcam”.\n- דָּמָיו בּוֹ / דְּמֵיהֶם בָּם oddano dosłownie „jego krew jest na nim” / „ich krew jest na nich” — karta decyzji.\n- עֶרְוָה oddano jako „nagość”, גִּלָּה — „odsłonić”; תֶּבֶל (werset dwunasty) — „ohyda”, תּוֹעֵבָה (werset trzynasty) — „obrzydliwość”, זִמָּה (werset czternasty) — „rozwiązłość”, נִדָּה (werset dwudziesty pierwszy) — „nieczystość”.\n- חֶסֶד w wersecie siedemnastym (Strong 2617, w OSHB oznaczony jako wariant „b”) oddano w tym miejscu jako „hańba” — obowiązkowa własna karta decyzji YELLOW; odpowiednik nie jest ujednolicony i nie przesądza o innych wystąpieniach חֶסֶד.\n- דָּוָה (werset osiemnasty) oddano „miesięczna nieczystość”, a מָקוֹר — „źródło”, obraz oryginału zachowany.\n- שְׁאֵר (werset dziewiętnasty) oddano „bliska krewna” — karta decyzji; דֹּדָה (werset dwudziesty) — „żona wuja”, עֲרִירִים — „bezdzietni”.\n- תָּקִיא הָאָרֶץ (werset dwudziesty drugi) oddano „ziemia nie wyrzuciła was” — karta decyzji; וָאָקֻץ בָּם (werset dwudziesty trzeci) — „obrzydziłem ich sobie”.\n- זָבַת חָלָב וּדְבָשׁ oddano „opływająca mlekiem i miodem”; הִבְדִּיל — „oddzielić” (wersety dwudziesty czwarty, dwudziesty piąty i dwudziesty szósty).\n- אַשְׁרֵי nie występuje w tym rozdziale; מַלְאָךְ nie występuje.\n\n---\n\nKarty decyzji\n\n1. מוֹת יוּמָת (wersety drugi, dziewiąty, dziesiąty, jedenasty, dwunasty, trzynasty, piętnasty, szesnasty i dwudziesty siódmy). A) „bezwzględnie zostanie uśmiercony” (rekomenduję) czy B) „na pewno poniesie śmierć” czy C) „musi umrzeć”? Status: YELLOW.\n2. כָּרַת (wersety trzeci, piąty, szósty, siedemnasty i osiemnasty). A) „odetnę / zostaną odcięci” (rekomenduję) czy B) „wytracę / zostaną wytraceni” czy C) „wyłączę / zostaną wyłączeni”? Status: YELLOW.\n3. אֹבֹת i יִדְּעֹנִים (wersety szósty i dwudziesty siódmy). A) „duchy zmarłych” i „wróżbici” (rekomenduję, spójnie z rozdziałem dziewiętnastym) czy B) „wywoływacze duchów” i „wróżbici” czy C) zostawić hebrajskie terminy z objaśnieniem w warstwie Głębi? Status: YELLOW.\n4. דָּמָיו בּוֹ / דְּמֵיהֶם בָּם (wersety dziewiąty, jedenasty, dwunasty, trzynasty, szesnasty i dwudziesty siódmy). A) dosłownie „jego krew jest na nim / ich krew jest na nich” (rekomenduję) czy B) „sam ponosi winę za swoją śmierć / sami ponoszą winę za swoją śmierć”? Status: YELLOW.\n5. חֶסֶד (werset siedemnasty) — obowiązkowa karta dla tego wystąpienia. A) „hańba” (rekomenduję w tym miejscu; OSHB oznacza tu wariant Stronga 2617b) czy B) „sromota” czy C) „obrzydliwość”? Odpowiednik nieujednolicony, decyzja tylko dla tego wystąpienia. Status: YELLOW.\n6. שְׁאֵר (werset dziewiętnasty). A) „bliska krewna” (rekomenduję) czy B) „własne ciało” czy C) „krewna”? Status: YELLOW.\n7. תָּקִיא הָאָרֶץ (werset dwudziesty drugi). A) „aby ziemia nie wyrzuciła was” (rekomenduję) czy B) dosłownie „aby ziemia was nie zwymiotowała” czy C) „aby ziemia was nie odrzuciła”? Status: YELLOW.\n8. וָאָקֻץ בָּם (werset dwudziesty trzeci). A) „obrzydziłem ich sobie” (rekomenduję) czy B) „poczułem do nich wstręt” czy C) „znienawidziłem ich”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy Lev.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 27; wersety Przekładu: 27; wystąpienia חֶסֶד: 1 (werset siedemnasty, z własną kartą YELLOW); podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.LEV.20",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział dwudziesty jest surowy: pokazuje, jak poważnie Bóg traktuje życie dzieci, wierność małżeńską, granice rodziny i oddzielenie od praktyk, które niszczą człowieka. W środku tej surowości stoi zdanie: „Ja jestem PAN, który was uświęcam” — świętość jest darem i powołaniem, nie tylko zakazem.\n\nPytania: Czy odwracam oczy od krzywdy, którą widzę, licząc, że ktoś inny zareaguje? Co oddaję „Molochowi” naszych czasów kosztem najbliższych? Czy przyjmuję uświęcenie jako dar PANA, a nie tylko własny wysiłek?\n\nGest na dziś: nie odwracaj oczu — wesprzyj konkretnie jedną osobę krzywdzoną albo zagrożoną, choćby rozmową i wskazaniem pomocy.\n\nModlitwa: PANIE, który mnie uświęcasz, oddziel mnie od tego, co niszczy życie, i uczyń mnie świętym dla Ciebie. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

@@ -1,0 +1,507 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "LEV",
+  "slug": "kaplanska",
+  "bookName": "Trzecia Księga Mojżeszowa",
+  "shortRef": "Kpł 15",
+  "chapter": 15,
+  "chapterTitle": "Trzecia Księga Mojżeszowa — Rozdział 15",
+  "expectedVerseCount": 33,
+  "edition": "bcc-pl",
+  "revision": "0.11.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-LEV11-27-NUM1-3"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/3-mojzeszowa/15/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Wypływ u mężczyzny i jego nieczystość",
+      "startVerse": 1,
+      "endVerse": 12
+    },
+    {
+      "title": "Oczyszczenie mężczyzny z wypływu",
+      "startVerse": 13,
+      "endVerse": 15
+    },
+    {
+      "title": "Wylew nasienia",
+      "startVerse": 16,
+      "endVerse": 18
+    },
+    {
+      "title": "Miesięczna nieczystość kobiety",
+      "startVerse": 19,
+      "endVerse": 24
+    },
+    {
+      "title": "Wypływ krwi poza czasem miesięcznej nieczystości",
+      "startVerse": 25,
+      "endVerse": 30
+    },
+    {
+      "title": "Ochrona Przybytku i zakończenie prawa",
+      "startVerse": 31,
+      "endVerse": 33
+    }
+  ],
+  "verses": [
+    {
+      "id": "LEV.15.1",
+      "number": 1,
+      "text": "PAN przemówił do Mojżesza i do Aarona, mówiąc:",
+      "sourceRefs": [
+        "orig.LEV.15.1"
+      ]
+    },
+    {
+      "id": "LEV.15.2",
+      "number": 2,
+      "text": "„Przemówcie do synów Izraela i powiedzcie im: Każdy mężczyzna, gdy z jego ciała będzie płynął wypływ, jego wypływ jest nieczysty.",
+      "sourceRefs": [
+        "orig.LEV.15.2"
+      ]
+    },
+    {
+      "id": "LEV.15.3",
+      "number": 3,
+      "text": "Taka zaś będzie jego nieczystość przy jego wypływie: czy jego ciało sączy swój wypływ, czy jego ciało zatrzymuje swój wypływ, to jest jego nieczystość.",
+      "sourceRefs": [
+        "orig.LEV.15.3"
+      ]
+    },
+    {
+      "id": "LEV.15.4",
+      "number": 4,
+      "text": "Każde posłanie, na którym położy się mający wypływ, będzie nieczyste, i każdy przedmiot, na którym usiądzie, będzie nieczysty.",
+      "sourceRefs": [
+        "orig.LEV.15.4"
+      ]
+    },
+    {
+      "id": "LEV.15.5",
+      "number": 5,
+      "text": "Mężczyzna, który dotknie jego posłania, wypierze swoje szaty, wykąpie się w wodzie i będzie nieczysty aż do wieczora.",
+      "sourceRefs": [
+        "orig.LEV.15.5"
+      ]
+    },
+    {
+      "id": "LEV.15.6",
+      "number": 6,
+      "text": "Kto usiądzie na przedmiocie, na którym siedział mający wypływ, wypierze swoje szaty, wykąpie się w wodzie i będzie nieczysty aż do wieczora.",
+      "sourceRefs": [
+        "orig.LEV.15.6"
+      ]
+    },
+    {
+      "id": "LEV.15.7",
+      "number": 7,
+      "text": "Kto dotknie ciała mającego wypływ, wypierze swoje szaty, wykąpie się w wodzie i będzie nieczysty aż do wieczora.",
+      "sourceRefs": [
+        "orig.LEV.15.7"
+      ]
+    },
+    {
+      "id": "LEV.15.8",
+      "number": 8,
+      "text": "A gdy mający wypływ splunie na czystego, ten wypierze swoje szaty, wykąpie się w wodzie i będzie nieczysty aż do wieczora.",
+      "sourceRefs": [
+        "orig.LEV.15.8"
+      ]
+    },
+    {
+      "id": "LEV.15.9",
+      "number": 9,
+      "text": "Każde siodło, na którym pojedzie mający wypływ, będzie nieczyste.",
+      "sourceRefs": [
+        "orig.LEV.15.9"
+      ]
+    },
+    {
+      "id": "LEV.15.10",
+      "number": 10,
+      "text": "Każdy, kto dotknie czegokolwiek, co było pod nim, będzie nieczysty aż do wieczora, a kto to poniesie, wypierze swoje szaty, wykąpie się w wodzie i będzie nieczysty aż do wieczora.",
+      "sourceRefs": [
+        "orig.LEV.15.10"
+      ]
+    },
+    {
+      "id": "LEV.15.11",
+      "number": 11,
+      "text": "Każdy, kogo dotknie mający wypływ, nie opłukawszy rąk w wodzie, wypierze swoje szaty, wykąpie się w wodzie i będzie nieczysty aż do wieczora.",
+      "sourceRefs": [
+        "orig.LEV.15.11"
+      ]
+    },
+    {
+      "id": "LEV.15.12",
+      "number": 12,
+      "text": "Gliniane naczynie, którego dotknie mający wypływ, zostanie stłuczone, a każde drewniane naczynie zostanie opłukane w wodzie.",
+      "sourceRefs": [
+        "orig.LEV.15.12"
+      ]
+    },
+    {
+      "id": "LEV.15.13",
+      "number": 13,
+      "text": "Gdy mający wypływ oczyści się ze swojego wypływu, odliczy sobie siedem dni na swoje oczyszczenie, wypierze swoje szaty, wykąpie swoje ciało w wodzie żywej i będzie czysty.",
+      "sourceRefs": [
+        "orig.LEV.15.13"
+      ]
+    },
+    {
+      "id": "LEV.15.14",
+      "number": 14,
+      "text": "Ósmego dnia weźmie sobie dwie synogarlice albo dwa młode gołębie, przyjdzie przed PANA do wejścia do Namiotu Spotkania i da je kapłanowi.",
+      "sourceRefs": [
+        "orig.LEV.15.14"
+      ]
+    },
+    {
+      "id": "LEV.15.15",
+      "number": 15,
+      "text": "Kapłan złoży je: jednego jako ofiarę za grzech, a drugiego jako ofiarę całopalną; kapłan dokona za niego przebłagania przed PANEM z powodu jego wypływu.",
+      "sourceRefs": [
+        "orig.LEV.15.15"
+      ]
+    },
+    {
+      "id": "LEV.15.16",
+      "number": 16,
+      "text": "Mężczyzna, gdy wyjdzie z niego wylew nasienia, wykąpie w wodzie całe swoje ciało i będzie nieczysty aż do wieczora.",
+      "sourceRefs": [
+        "orig.LEV.15.16"
+      ]
+    },
+    {
+      "id": "LEV.15.17",
+      "number": 17,
+      "text": "Każda szata i każda skóra, na której będzie wylew nasienia, zostanie wyprana w wodzie i będzie nieczysta aż do wieczora.",
+      "sourceRefs": [
+        "orig.LEV.15.17"
+      ]
+    },
+    {
+      "id": "LEV.15.18",
+      "number": 18,
+      "text": "Kobieta, z którą mężczyzna położy się, mając wylew nasienia — wykąpią się w wodzie i będą nieczyści aż do wieczora.",
+      "sourceRefs": [
+        "orig.LEV.15.18"
+      ]
+    },
+    {
+      "id": "LEV.15.19",
+      "number": 19,
+      "text": "Kobieta, gdy będzie miała wypływ — krwią będzie jej wypływ w jej ciele — siedem dni będzie w swojej miesięcznej nieczystości, a każdy, kto jej dotknie, będzie nieczysty aż do wieczora.",
+      "sourceRefs": [
+        "orig.LEV.15.19"
+      ]
+    },
+    {
+      "id": "LEV.15.20",
+      "number": 20,
+      "text": "Wszystko, na czym się położy w swojej miesięcznej nieczystości, będzie nieczyste, i wszystko, na czym usiądzie, będzie nieczyste.",
+      "sourceRefs": [
+        "orig.LEV.15.20"
+      ]
+    },
+    {
+      "id": "LEV.15.21",
+      "number": 21,
+      "text": "Każdy, kto dotknie jej posłania, wypierze swoje szaty, wykąpie się w wodzie i będzie nieczysty aż do wieczora.",
+      "sourceRefs": [
+        "orig.LEV.15.21"
+      ]
+    },
+    {
+      "id": "LEV.15.22",
+      "number": 22,
+      "text": "Każdy, kto dotknie jakiegokolwiek przedmiotu, na którym ona siedziała, wypierze swoje szaty, wykąpie się w wodzie i będzie nieczysty aż do wieczora.",
+      "sourceRefs": [
+        "orig.LEV.15.22"
+      ]
+    },
+    {
+      "id": "LEV.15.23",
+      "number": 23,
+      "text": "A jeśli jest to na posłaniu albo na przedmiocie, na którym ona siedzi, ten, kto tego dotknie, będzie nieczysty aż do wieczora.",
+      "sourceRefs": [
+        "orig.LEV.15.23"
+      ]
+    },
+    {
+      "id": "LEV.15.24",
+      "number": 24,
+      "text": "A jeśli mężczyzna rzeczywiście położy się z nią i jej miesięczna nieczystość będzie na nim, będzie nieczysty siedem dni, a każde posłanie, na którym się położy, będzie nieczyste.",
+      "sourceRefs": [
+        "orig.LEV.15.24"
+      ]
+    },
+    {
+      "id": "LEV.15.25",
+      "number": 25,
+      "text": "Kobieta, gdy wypływ jej krwi będzie płynął wiele dni poza czasem jej miesięcznej nieczystości albo gdy będzie płynął ponad jej miesięczną nieczystość, przez wszystkie dni wypływu jej nieczystości będzie nieczysta, jak w dniach jej miesięcznej nieczystości.",
+      "sourceRefs": [
+        "orig.LEV.15.25"
+      ]
+    },
+    {
+      "id": "LEV.15.26",
+      "number": 26,
+      "text": "Każde posłanie, na którym się położy przez wszystkie dni swojego wypływu, będzie dla niej jak posłanie jej miesięcznej nieczystości, a każdy przedmiot, na którym usiądzie, będzie nieczysty, jak nieczystość jej miesięcznej nieczystości.",
+      "sourceRefs": [
+        "orig.LEV.15.26"
+      ]
+    },
+    {
+      "id": "LEV.15.27",
+      "number": 27,
+      "text": "Każdy, kto ich dotknie, będzie nieczysty: wypierze swoje szaty, wykąpie się w wodzie i będzie nieczysty aż do wieczora.",
+      "sourceRefs": [
+        "orig.LEV.15.27"
+      ]
+    },
+    {
+      "id": "LEV.15.28",
+      "number": 28,
+      "text": "A jeśli oczyści się ze swojego wypływu, odliczy sobie siedem dni, a potem będzie czysta.",
+      "sourceRefs": [
+        "orig.LEV.15.28"
+      ]
+    },
+    {
+      "id": "LEV.15.29",
+      "number": 29,
+      "text": "Ósmego dnia weźmie sobie dwie synogarlice albo dwa młode gołębie i przyniesie je do kapłana, do wejścia do Namiotu Spotkania.",
+      "sourceRefs": [
+        "orig.LEV.15.29"
+      ]
+    },
+    {
+      "id": "LEV.15.30",
+      "number": 30,
+      "text": "Kapłan złoży jednego jako ofiarę za grzech, a drugiego jako ofiarę całopalną; kapłan dokona za nią przebłagania przed PANEM z powodu wypływu jej nieczystości.",
+      "sourceRefs": [
+        "orig.LEV.15.30"
+      ]
+    },
+    {
+      "id": "LEV.15.31",
+      "number": 31,
+      "text": "Tak oddzielicie synów Izraela od ich nieczystości, aby nie umarli w swojej nieczystości, zanieczyszczając mój Przybytek, który jest pośród nich.",
+      "sourceRefs": [
+        "orig.LEV.15.31"
+      ]
+    },
+    {
+      "id": "LEV.15.32",
+      "number": 32,
+      "text": "To jest prawo o mającym wypływ i o tym, z którego wychodzi wylew nasienia, tak że przez to staje się nieczysty,",
+      "sourceRefs": [
+        "orig.LEV.15.32"
+      ]
+    },
+    {
+      "id": "LEV.15.33",
+      "number": 33,
+      "text": "i o kobiecie chorej w swojej miesięcznej nieczystości, i o mającym wypływ — mężczyźnie i kobiecie — i o mężczyźnie, który położy się z nieczystą”.",
+      "sourceRefs": [
+        "orig.LEV.15.33"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.LEV.15.1",
+      "verseNumber": 1,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה וְאֶֽל־אַהֲרֹן לֵאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); וְאֶֽל (413); אַהֲרֹן (175); לֵאמֹֽר (559)."
+    },
+    {
+      "id": "orig.LEV.15.2",
+      "verseNumber": 2,
+      "text": "דַּבְּרוּ אֶל־בְּנֵי יִשְׂרָאֵל וַאֲמַרְתֶּם אֲלֵהֶם אִישׁ אִישׁ כִּי יִהְיֶה זָב מִבְּשָׂרוֹ זוֹבוֹ טָמֵא הֽוּא ׃ Lematy: דַּבְּרוּ (1696); אֶל (413); בְּנֵי (1121); יִשְׂרָאֵל (3478); וַאֲמַרְתֶּם (559); אֲלֵהֶם (413); אִישׁ (376); אִישׁ (376); כִּי (3588); יִהְיֶה (1961); זָב (2100); מִבְּשָׂרוֹ (1320); זוֹבוֹ (2101); טָמֵא (2931); הֽוּא (1931)."
+    },
+    {
+      "id": "orig.LEV.15.3",
+      "verseNumber": 3,
+      "text": "וְזֹאת תִּהְיֶה טֻמְאָתוֹ בְּזוֹבוֹ רָר בְּשָׂרוֹ אֶת־זוֹבוֹ אֽוֹ־הֶחְתִּים בְּשָׂרוֹ מִזּוֹבוֹ טֻמְאָתוֹ הִֽוא ׃ Lematy: וְזֹאת (2063); תִּהְיֶה (1961); טֻמְאָתוֹ (2932); בְּזוֹבוֹ (2101); רָר (7325); בְּשָׂרוֹ (1320); אֶת (853); זוֹבוֹ (2101); אֽוֹ (176); הֶחְתִּים (2856); בְּשָׂרוֹ (1320); מִזּוֹבוֹ (2101); טֻמְאָתוֹ (2932); הִֽוא (1931)."
+    },
+    {
+      "id": "orig.LEV.15.4",
+      "verseNumber": 4,
+      "text": "כָּל־הַמִּשְׁכָּב אֲשֶׁר יִשְׁכַּב עָלָיו הַזָּב יִטְמָא וְכָֽל־הַכְּלִי אֲשֶׁר־יֵשֵׁב עָלָיו יִטְמָֽא ׃ Lematy: כָּל (3605); הַמִּשְׁכָּב (4904); אֲשֶׁר (834); יִשְׁכַּב (7901); עָלָיו (5921); הַזָּב (2100); יִטְמָא (2930); וְכָֽל (3605); הַכְּלִי (3627); אֲשֶׁר (834); יֵשֵׁב (3427); עָלָיו (5921); יִטְמָֽא (2930)."
+    },
+    {
+      "id": "orig.LEV.15.5",
+      "verseNumber": 5,
+      "text": "וְאִישׁ אֲשֶׁר יִגַּע בְּמִשְׁכָּבוֹ יְכַבֵּס בְּגָדָיו וְרָחַץ בַּמַּיִם וְטָמֵא עַד־הָעָֽרֶב ׃ Lematy: וְאִישׁ (376); אֲשֶׁר (834); יִגַּע (5060); בְּמִשְׁכָּבוֹ (4904); יְכַבֵּס (3526); בְּגָדָיו (899); וְרָחַץ (7364); בַּמַּיִם (4325); וְטָמֵא (2930); עַד (5704); הָעָֽרֶב (6153)."
+    },
+    {
+      "id": "orig.LEV.15.6",
+      "verseNumber": 6,
+      "text": "וְהַיֹּשֵׁב עַֽל־הַכְּלִי אֲשֶׁר־יֵשֵׁב עָלָיו הַזָּב יְכַבֵּס בְּגָדָיו וְרָחַץ בַּמַּיִם וְטָמֵא עַד־הָעָֽרֶב ׃ Lematy: וְהַיֹּשֵׁב (3427); עַֽל (5921); הַכְּלִי (3627); אֲשֶׁר (834); יֵשֵׁב (3427); עָלָיו (5921); הַזָּב (2100); יְכַבֵּס (3526); בְּגָדָיו (899); וְרָחַץ (7364); בַּמַּיִם (4325); וְטָמֵא (2930); עַד (5704); הָעָֽרֶב (6153)."
+    },
+    {
+      "id": "orig.LEV.15.7",
+      "verseNumber": 7,
+      "text": "וְהַנֹּגֵעַ בִּבְשַׂר הַזָּב יְכַבֵּס בְּגָדָיו וְרָחַץ בַּמַּיִם וְטָמֵא עַד־הָעָֽרֶב ׃ Lematy: וְהַנֹּגֵעַ (5060); בִּבְשַׂר (1320); הַזָּב (2100); יְכַבֵּס (3526); בְּגָדָיו (899); וְרָחַץ (7364); בַּמַּיִם (4325); וְטָמֵא (2930); עַד (5704); הָעָֽרֶב (6153)."
+    },
+    {
+      "id": "orig.LEV.15.8",
+      "verseNumber": 8,
+      "text": "וְכִֽי־יָרֹק הַזָּב בַּטָּהוֹר וְכִבֶּס בְּגָדָיו וְרָחַץ בַּמַּיִם וְטָמֵא עַד־הָעָֽרֶב ׃ Lematy: וְכִֽי (3588); יָרֹק (7556); הַזָּב (2100); בַּטָּהוֹר (2889); וְכִבֶּס (3526); בְּגָדָיו (899); וְרָחַץ (7364); בַּמַּיִם (4325); וְטָמֵא (2930); עַד (5704); הָעָֽרֶב (6153)."
+    },
+    {
+      "id": "orig.LEV.15.9",
+      "verseNumber": 9,
+      "text": "וְכָל־הַמֶּרְכָּב אֲשֶׁר יִרְכַּב עָלָיו הַזָּב יִטְמָֽא ׃ Lematy: וְכָל (3605); הַמֶּרְכָּב (4817); אֲשֶׁר (834); יִרְכַּב (7392); עָלָיו (5921); הַזָּב (2100); יִטְמָֽא (2930)."
+    },
+    {
+      "id": "orig.LEV.15.10",
+      "verseNumber": 10,
+      "text": "וְכָל־הַנֹּגֵעַ בְּכֹל אֲשֶׁר יִהְיֶה תַחְתָּיו יִטְמָא עַד־הָעָרֶב וְהַנּוֹשֵׂא אוֹתָם יְכַבֵּס בְּגָדָיו וְרָחַץ בַּמַּיִם וְטָמֵא עַד־הָעָֽרֶב ׃ Lematy: וְכָל (3605); הַנֹּגֵעַ (5060); בְּכֹל (3605); אֲשֶׁר (834); יִהְיֶה (1961); תַחְתָּיו (8478); יִטְמָא (2930); עַד (5704); הָעָרֶב (6153); וְהַנּוֹשֵׂא (5375); אוֹתָם (853); יְכַבֵּס (3526); בְּגָדָיו (899); וְרָחַץ (7364); בַּמַּיִם (4325); וְטָמֵא (2930); עַד (5704); הָעָֽרֶב (6153)."
+    },
+    {
+      "id": "orig.LEV.15.11",
+      "verseNumber": 11,
+      "text": "וְכֹל אֲשֶׁר יִגַּע־בּוֹ הַזָּב וְיָדָיו לֹא־שָׁטַף בַּמָּיִם וְכִבֶּס בְּגָדָיו וְרָחַץ בַּמַּיִם וְטָמֵא עַד־הָעָֽרֶב ׃ Lematy: וְכֹל (3605); אֲשֶׁר (834); יִגַּע (5060); בּוֹ (b); הַזָּב (2100); וְיָדָיו (3027); לֹא (3808); שָׁטַף (7857); בַּמָּיִם (4325); וְכִבֶּס (3526); בְּגָדָיו (899); וְרָחַץ (7364); בַּמַּיִם (4325); וְטָמֵא (2930); עַד (5704); הָעָֽרֶב (6153)."
+    },
+    {
+      "id": "orig.LEV.15.12",
+      "verseNumber": 12,
+      "text": "וּכְלִי־חֶרֶשׂ אֲשֶׁר־יִגַּע־בּוֹ הַזָּב יִשָּׁבֵר וְכָל־כְּלִי־עֵץ יִשָּׁטֵף בַּמָּֽיִם ׃ Lematy: וּכְלִי (3627); חֶרֶשׂ (2789); אֲשֶׁר (834); יִגַּע (5060); בּוֹ (b); הַזָּב (2100); יִשָּׁבֵר (7665); וְכָל (3605); כְּלִי (3627); עֵץ (6086); יִשָּׁטֵף (7857); בַּמָּֽיִם (4325)."
+    },
+    {
+      "id": "orig.LEV.15.13",
+      "verseNumber": 13,
+      "text": "וְכִֽי־יִטְהַר הַזָּב מִזּוֹבוֹ וְסָפַר לוֹ שִׁבְעַת יָמִים לְטָהֳרָתוֹ וְכִבֶּס בְּגָדָיו וְרָחַץ בְּשָׂרוֹ בְּמַיִם חַיִּים וְטָהֵֽר ׃ Lematy: וְכִֽי (3588); יִטְהַר (2891); הַזָּב (2100); מִזּוֹבוֹ (2101); וְסָפַר (5608); לוֹ (l); שִׁבְעַת (7651); יָמִים (3117); לְטָהֳרָתוֹ (2893); וְכִבֶּס (3526); בְּגָדָיו (899); וְרָחַץ (7364); בְּשָׂרוֹ (1320); בְּמַיִם (4325); חַיִּים (2416); וְטָהֵֽר (2891)."
+    },
+    {
+      "id": "orig.LEV.15.14",
+      "verseNumber": 14,
+      "text": "וּבַיּוֹם הַשְּׁמִינִי יִֽקַּֽח־לוֹ שְׁתֵּי תֹרִים אוֹ שְׁנֵי בְּנֵי יוֹנָה וּבָא ׀ לִפְנֵי יְהוָה אֶל־פֶּתַח אֹהֶל מוֹעֵד וּנְתָנָם אֶל־הַכֹּהֵֽן ׃ Lematy: וּבַיּוֹם (3117); הַשְּׁמִינִי (8066); יִֽקַּֽח (3947); לוֹ (l); שְׁתֵּי (8147); תֹרִים (8449); אוֹ (176); שְׁנֵי (8147); בְּנֵי (1121); יוֹנָה (3123); וּבָא (935); לִפְנֵי (6440); יְהוָה (3068); אֶל (413); פֶּתַח (6607); אֹהֶל (168); מוֹעֵד (4150); וּנְתָנָם (5414); אֶל (413); הַכֹּהֵֽן (3548)."
+    },
+    {
+      "id": "orig.LEV.15.15",
+      "verseNumber": 15,
+      "text": "וְעָשָׂה אֹתָם הַכֹּהֵן אֶחָד חַטָּאת וְהָאֶחָד עֹלָה וְכִפֶּר עָלָיו הַכֹּהֵן לִפְנֵי יְהוָה מִזּוֹבֽוֹ ׃ ס Lematy: וְעָשָׂה (6213); אֹתָם (853); הַכֹּהֵן (3548); אֶחָד (259); חַטָּאת (2403); וְהָאֶחָד (259); עֹלָה (5930); וְכִפֶּר (3722); עָלָיו (5921); הַכֹּהֵן (3548); לִפְנֵי (6440); יְהוָה (3068); מִזּוֹבֽוֹ (2101)."
+    },
+    {
+      "id": "orig.LEV.15.16",
+      "verseNumber": 16,
+      "text": "וְאִישׁ כִּֽי־תֵצֵא מִמֶּנּוּ שִׁכְבַת־זָרַע וְרָחַץ בַּמַּיִם אֶת־כָּל־בְּשָׂרוֹ וְטָמֵא עַד־הָעָֽרֶב ׃ Lematy: וְאִישׁ (376); כִּֽי (3588); תֵצֵא (3318); מִמֶּנּוּ (4480); שִׁכְבַת (7902); זָרַע (2233); וְרָחַץ (7364); בַּמַּיִם (4325); אֶת (853); כָּל (3605); בְּשָׂרוֹ (1320); וְטָמֵא (2930); עַד (5704); הָעָֽרֶב (6153)."
+    },
+    {
+      "id": "orig.LEV.15.17",
+      "verseNumber": 17,
+      "text": "וְכָל־בֶּגֶד וְכָל־עוֹר אֲשֶׁר־יִהְיֶה עָלָיו שִׁכְבַת־זָרַע וְכֻבַּס בַּמַּיִם וְטָמֵא עַד־הָעָֽרֶב ׃ פ Lematy: וְכָל (3605); בֶּגֶד (899); וְכָל (3605); עוֹר (5785); אֲשֶׁר (834); יִהְיֶה (1961); עָלָיו (5921); שִׁכְבַת (7902); זָרַע (2233); וְכֻבַּס (3526); בַּמַּיִם (4325); וְטָמֵא (2930); עַד (5704); הָעָֽרֶב (6153)."
+    },
+    {
+      "id": "orig.LEV.15.18",
+      "verseNumber": 18,
+      "text": "וְאִשָּׁה אֲשֶׁר יִשְׁכַּב אִישׁ אֹתָהּ שִׁכְבַת־זָרַע וְרָחֲצוּ בַמַּיִם וְטָמְאוּ עַד־הָעָֽרֶב ׃ Lematy: וְאִשָּׁה (802); אֲשֶׁר (834); יִשְׁכַּב (7901); אִישׁ (376); אֹתָהּ (853); שִׁכְבַת (7902); זָרַע (2233); וְרָחֲצוּ (7364); בַמַּיִם (4325); וְטָמְאוּ (2930); עַד (5704); הָעָֽרֶב (6153)."
+    },
+    {
+      "id": "orig.LEV.15.19",
+      "verseNumber": 19,
+      "text": "וְאִשָּׁה כִּֽי־תִהְיֶה זָבָה דָּם יִהְיֶה זֹבָהּ בִּבְשָׂרָהּ שִׁבְעַת יָמִים תִּהְיֶה בְנִדָּתָהּ וְכָל־הַנֹּגֵעַ בָּהּ יִטְמָא עַד־הָעָֽרֶב ׃ Lematy: וְאִשָּׁה (802); כִּֽי (3588); תִהְיֶה (1961); זָבָה (2101); דָּם (1818); יִהְיֶה (1961); זֹבָהּ (2100); בִּבְשָׂרָהּ (1320); שִׁבְעַת (7651); יָמִים (3117); תִּהְיֶה (1961); בְנִדָּתָהּ (5079); וְכָל (3605); הַנֹּגֵעַ (5060); בָּהּ (b); יִטְמָא (2930); עַד (5704); הָעָֽרֶב (6153)."
+    },
+    {
+      "id": "orig.LEV.15.20",
+      "verseNumber": 20,
+      "text": "וְכֹל אֲשֶׁר תִּשְׁכַּב עָלָיו בְּנִדָּתָהּ יִטְמָא וְכֹל אֲשֶׁר־תֵּשֵׁב עָלָיו יִטְמָֽא ׃ Lematy: וְכֹל (3605); אֲשֶׁר (834); תִּשְׁכַּב (7901); עָלָיו (5921); בְּנִדָּתָהּ (5079); יִטְמָא (2930); וְכֹל (3605); אֲשֶׁר (834); תֵּשֵׁב (3427); עָלָיו (5921); יִטְמָֽא (2930)."
+    },
+    {
+      "id": "orig.LEV.15.21",
+      "verseNumber": 21,
+      "text": "וְכָל־הַנֹּגֵעַ בְּמִשְׁכָּבָהּ יְכַבֵּס בְּגָדָיו וְרָחַץ בַּמַּיִם וְטָמֵא עַד־הָעָֽרֶב ׃ Lematy: וְכָל (3605); הַנֹּגֵעַ (5060); בְּמִשְׁכָּבָהּ (4904); יְכַבֵּס (3526); בְּגָדָיו (899); וְרָחַץ (7364); בַּמַּיִם (4325); וְטָמֵא (2930); עַד (5704); הָעָֽרֶב (6153)."
+    },
+    {
+      "id": "orig.LEV.15.22",
+      "verseNumber": 22,
+      "text": "וְכָל־הַנֹּגֵעַ בְּכָל־כְּלִי אֲשֶׁר־תֵּשֵׁב עָלָיו יְכַבֵּס בְּגָדָיו וְרָחַץ בַּמַּיִם וְטָמֵא עַד־הָעָֽרֶב ׃ Lematy: וְכָל (3605); הַנֹּגֵעַ (5060); בְּכָל (3605); כְּלִי (3627); אֲשֶׁר (834); תֵּשֵׁב (3427); עָלָיו (5921); יְכַבֵּס (3526); בְּגָדָיו (899); וְרָחַץ (7364); בַּמַּיִם (4325); וְטָמֵא (2930); עַד (5704); הָעָֽרֶב (6153)."
+    },
+    {
+      "id": "orig.LEV.15.23",
+      "verseNumber": 23,
+      "text": "וְאִם עַֽל־הַמִּשְׁכָּב הוּא אוֹ עַֽל־הַכְּלִי אֲשֶׁר־הִוא יֹשֶֽׁבֶת־עָלָיו בְּנָגְעוֹ־בוֹ יִטְמָא עַד־הָעָֽרֶב ׃ Lematy: וְאִם (518); עַֽל (5921); הַמִּשְׁכָּב (4904); הוּא (1931); אוֹ (176); עַֽל (5921); הַכְּלִי (3627); אֲשֶׁר (834); הִוא (1931); יֹשֶֽׁבֶת (3427); עָלָיו (5921); בְּנָגְעוֹ (5060); בוֹ (b); יִטְמָא (2930); עַד (5704); הָעָֽרֶב (6153)."
+    },
+    {
+      "id": "orig.LEV.15.24",
+      "verseNumber": 24,
+      "text": "וְאִם שָׁכֹב יִשְׁכַּב אִישׁ אֹתָהּ וּתְהִי נִדָּתָהּ עָלָיו וְטָמֵא שִׁבְעַת יָמִים וְכָל־הַמִּשְׁכָּב אֲשֶׁר־יִשְׁכַּב עָלָיו יִטְמָֽא ׃ פ Lematy: וְאִם (518); שָׁכֹב (7901); יִשְׁכַּב (7901); אִישׁ (376); אֹתָהּ (853); וּתְהִי (1961); נִדָּתָהּ (5079); עָלָיו (5921); וְטָמֵא (2930); שִׁבְעַת (7651); יָמִים (3117); וְכָל (3605); הַמִּשְׁכָּב (4904); אֲשֶׁר (834); יִשְׁכַּב (7901); עָלָיו (5921); יִטְמָֽא (2930)."
+    },
+    {
+      "id": "orig.LEV.15.25",
+      "verseNumber": 25,
+      "text": "וְאִשָּׁה כִּֽי־יָזוּב זוֹב דָּמָהּ יָמִים רַבִּים בְּלֹא עֶת־נִדָּתָהּ אוֹ כִֽי־תָזוּב עַל־נִדָּתָהּ כָּל־יְמֵי זוֹב טֻמְאָתָהּ כִּימֵי נִדָּתָהּ תִּהְיֶה טְמֵאָה הִֽוא ׃ Lematy: וְאִשָּׁה (802); כִּֽי (3588); יָזוּב (2100); זוֹב (2101); דָּמָהּ (1818); יָמִים (3117); רַבִּים (7227); בְּלֹא (3808); עֶת (6256); נִדָּתָהּ (5079); אוֹ (176); כִֽי (3588); תָזוּב (2100); עַל (5921); נִדָּתָהּ (5079); כָּל (3605); יְמֵי (3117); זוֹב (2101); טֻמְאָתָהּ (2932); כִּימֵי (3117); נִדָּתָהּ (5079); תִּהְיֶה (1961); טְמֵאָה (2931); הִֽוא (1931)."
+    },
+    {
+      "id": "orig.LEV.15.26",
+      "verseNumber": 26,
+      "text": "כָּל־הַמִּשְׁכָּב אֲשֶׁר־תִּשְׁכַּב עָלָיו כָּל־יְמֵי זוֹבָהּ כְּמִשְׁכַּב נִדָּתָהּ יִֽהְיֶה־לָּהּ וְכָֽל־הַכְּלִי אֲשֶׁר תֵּשֵׁב עָלָיו טָמֵא יִהְיֶה כְּטֻמְאַת נִדָּתָֽהּ ׃ Lematy: כָּל (3605); הַמִּשְׁכָּב (4904); אֲשֶׁר (834); תִּשְׁכַּב (7901); עָלָיו (5921); כָּל (3605); יְמֵי (3117); זוֹבָהּ (2101); כְּמִשְׁכַּב (4904); נִדָּתָהּ (5079); יִֽהְיֶה (1961); לָּהּ (l); וְכָֽל (3605); הַכְּלִי (3627); אֲשֶׁר (834); תֵּשֵׁב (3427); עָלָיו (5921); טָמֵא (2931); יִהְיֶה (1961); כְּטֻמְאַת (2932); נִדָּתָֽהּ (5079)."
+    },
+    {
+      "id": "orig.LEV.15.27",
+      "verseNumber": 27,
+      "text": "וְכָל־הַנּוֹגֵעַ בָּם יִטְמָא וְכִבֶּס בְּגָדָיו וְרָחַץ בַּמַּיִם וְטָמֵא עַד־הָעָֽרֶב ׃ Lematy: וְכָל (3605); הַנּוֹגֵעַ (5060); בָּם (b); יִטְמָא (2930); וְכִבֶּס (3526); בְּגָדָיו (899); וְרָחַץ (7364); בַּמַּיִם (4325); וְטָמֵא (2930); עַד (5704); הָעָֽרֶב (6153)."
+    },
+    {
+      "id": "orig.LEV.15.28",
+      "verseNumber": 28,
+      "text": "וְאִֽם־טָהֲרָה מִזּוֹבָהּ וְסָפְרָה לָּהּ שִׁבְעַת יָמִים וְאַחַר תִּטְהָֽר ׃ Lematy: וְאִֽם (518); טָהֲרָה (2891); מִזּוֹבָהּ (2101); וְסָפְרָה (5608); לָּהּ (l); שִׁבְעַת (7651); יָמִים (3117); וְאַחַר (310); תִּטְהָֽר (2891)."
+    },
+    {
+      "id": "orig.LEV.15.29",
+      "verseNumber": 29,
+      "text": "וּבַיּוֹם הַשְּׁמִינִי תִּֽקַּֽח־לָהּ שְׁתֵּי תֹרִים אוֹ שְׁנֵי בְּנֵי יוֹנָה וְהֵבִיאָה אוֹתָם אֶל־הַכֹּהֵן אֶל־פֶּתַח אֹהֶל מוֹעֵֽד ׃ Lematy: וּבַיּוֹם (3117); הַשְּׁמִינִי (8066); תִּֽקַּֽח (3947); לָהּ (l); שְׁתֵּי (8147); תֹרִים (8449); אוֹ (176); שְׁנֵי (8147); בְּנֵי (1121); יוֹנָה (3123); וְהֵבִיאָה (935); אוֹתָם (853); אֶל (413); הַכֹּהֵן (3548); אֶל (413); פֶּתַח (6607); אֹהֶל (168); מוֹעֵֽד (4150)."
+    },
+    {
+      "id": "orig.LEV.15.30",
+      "verseNumber": 30,
+      "text": "וְעָשָׂה הַכֹּהֵן אֶת־הָאֶחָד חַטָּאת וְאֶת־הָאֶחָד עֹלָה וְכִפֶּר עָלֶיהָ הַכֹּהֵן לִפְנֵי יְהוָה מִזּוֹב טֻמְאָתָֽהּ ׃ Lematy: וְעָשָׂה (6213); הַכֹּהֵן (3548); אֶת (853); הָאֶחָד (259); חַטָּאת (2403); וְאֶת (853); הָאֶחָד (259); עֹלָה (5930); וְכִפֶּר (3722); עָלֶיהָ (5921); הַכֹּהֵן (3548); לִפְנֵי (6440); יְהוָה (3068); מִזּוֹב (2101); טֻמְאָתָֽהּ (2932)."
+    },
+    {
+      "id": "orig.LEV.15.31",
+      "verseNumber": 31,
+      "text": "וְהִזַּרְתֶּם אֶת־בְּנֵי־יִשְׂרָאֵל מִטֻּמְאָתָם וְלֹא יָמֻתוּ בְּטֻמְאָתָם בְּטַמְּאָם אֶת־מִשְׁכָּנִי אֲשֶׁר בְּתוֹכָֽם ׃ Lematy: וְהִזַּרְתֶּם (5144); אֶת (853); בְּנֵי (1121); יִשְׂרָאֵל (3478); מִטֻּמְאָתָם (2932); וְלֹא (3808); יָמֻתוּ (4191); בְּטֻמְאָתָם (2932); בְּטַמְּאָם (2930); אֶת (853); מִשְׁכָּנִי (4908); אֲשֶׁר (834); בְּתוֹכָֽם (8432)."
+    },
+    {
+      "id": "orig.LEV.15.32",
+      "verseNumber": 32,
+      "text": "זֹאת תּוֹרַת הַזָּב וַאֲשֶׁר תֵּצֵא מִמֶּנּוּ שִׁכְבַת־זֶרַע לְטָמְאָה־בָֽהּ ׃ Lematy: זֹאת (2063); תּוֹרַת (8451); הַזָּב (2100); וַאֲשֶׁר (834); תֵּצֵא (3318); מִמֶּנּוּ (4480); שִׁכְבַת (7902); זֶרַע (2233); לְטָמְאָה (2930); בָֽהּ (b)."
+    },
+    {
+      "id": "orig.LEV.15.33",
+      "verseNumber": 33,
+      "text": "וְהַדָּוָה בְּנִדָּתָהּ וְהַזָּב אֶת־זוֹבוֹ לַזָּכָר וְלַנְּקֵבָה וּלְאִישׁ אֲשֶׁר יִשְׁכַּב עִם־טְמֵאָֽה ׃ פ Lematy: וְהַדָּוָה (1739); בְּנִדָּתָהּ (5079); וְהַזָּב (2100); אֶת (853); זוֹבוֹ (2101); לַזָּכָר (2145); וְלַנְּקֵבָה (5347); וּלְאִישׁ (376); אֲשֶׁר (834); יִשְׁכַּב (7901); עִם (5973); טְמֵאָֽה (2931)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.LEV.15",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: wypływ u mężczyzny → posłanie, przedmiot, dotyk i naczynia → oczyszczenie i ofiary → wylew nasienia → miesięczna nieczystość kobiety → wypływ krwi poza jej czasem → oczyszczenie i ofiary → ochrona Przybytku → zakończenie prawa.\n- זוֹב i זָב oddano jako „wypływ” i „mający wypływ”; hebrajski nie nazywa choroby, więc przekład nie dopisuje rozpoznania — karta decyzji.\n- רָר i הֶחְתִּים (werset trzeci) oddano „sączy” i „zatrzymuje” — karta decyzji.\n- כְּלִי oddano jako „przedmiot” tam, gdzie chodzi o to, na czym się siada, a „naczynie” w wersecie dwunastym przy glinie i drewnie — karta decyzji.\n- מֶרְכָּב (werset dziewiąty) oddano jako „siodło” — karta decyzji.\n- מַיִם חַיִּים (werset trzynasty) oddano jako „woda żywa”, dosłownie; hebrajskie określenie oznacza wodę płynącą — karta decyzji.\n- שִׁכְבַת זֶרַע oddano jako „wylew nasienia”, bez eufemizmu i bez dopisywania okoliczności.\n- נִדָּה oddano jako „miesięczna nieczystość”; hebrajski rzeczownik niesie też sens oddzielenia — karta decyzji, neutralność doktrynalna zachowana.\n- שָׁכֹב יִשְׁכַּב (werset dwudziesty czwarty) zachowano jako wzmocnione „rzeczywiście położy się”; podwójny czasownik nie został zredukowany.\n- וְהִזַּרְתֶּם (werset trzydziesty pierwszy) oddano „oddzielicie” — karta decyzji; מִשְׁכָּנִי — „mój Przybytek”.\n- חֶסֶד nie występuje w tym rozdziale; אַשְׁרֵי również nie występuje; מַלְאָךְ nie występuje.\n\n---\n\nKarty decyzji\n\n1. זוֹב / זָב (wersety drugi–trzynasty i dalsze). A) „wypływ” / „mający wypływ” (rekomenduję) czy B) „upływ” / „cierpiący na upływ” czy C) „wyciek” / „mający wyciek”? Status: YELLOW.\n2. רָר i הֶחְתִּים (werset trzeci). A) „sączy” i „zatrzymuje” (rekomenduję) czy B) „płynie” i „jest zamknięty” czy C) „wycieka” i „zatyka się”? Status: YELLOW.\n3. כְּלִי (wersety czwarty, szósty, dwunasty i dalsze). A) „przedmiot” przy siadaniu i „naczynie” przy glinie i drewnie (rekomenduję) czy B) wszędzie „sprzęt” czy C) wszędzie „naczynie”? Status: YELLOW.\n4. מֶרְכָּב (werset dziewiąty). A) „siodło” (rekomenduję) czy B) „siedzisko do jazdy” czy C) „pojazd”? Status: YELLOW.\n5. מַיִם חַיִּים (werset trzynasty). A) „woda żywa” (rekomenduję, dosłownie) czy B) „woda płynąca” czy C) „woda bieżąca”? Status: YELLOW.\n6. נִדָּה (wersety dziewiętnasty–trzydziesty trzeci). A) „miesięczna nieczystość” (rekomenduję) czy B) „odłączenie miesięczne” czy C) zostawić hebrajskie „niddah” z wyjaśnieniem w warstwie głębi? Status: YELLOW.\n7. Składnia wersetu dwudziestego trzeciego. A) „A jeśli jest to na posłaniu albo na przedmiocie, na którym ona siedzi, ten, kto tego dotknie…” (rekomenduję) czy B) „A jeśli ktoś jest na posłaniu albo na przedmiocie, na którym ona siedzi, gdy go dotknie…”? Status: YELLOW.\n8. וְהִזַּרְתֶּם (werset trzydziesty pierwszy). A) „oddzielicie synów Izraela od ich nieczystości” (rekomenduję) czy B) „ostrzeżecie synów Izraela przed ich nieczystością” czy C) „powstrzymacie synów Izraela od ich nieczystości”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy Lev.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 33; wersety Przekładu: 33; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.LEV.15",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział piętnasty mówi o ciele bez wstydu i bez sensacji: o tym, co płynie, co się zatrzymuje, co wymaga wody, czasu i ofiary. Nieczystość nie jest tu wyrokiem o wartości człowieka, lecz stanem, który ma swój początek i swój koniec — siedem dni, woda żywa i dar przyniesiony przed PANA. Na końcu stoi troska o Przybytek pośród ludu: świętość Boga i codzienność ciała nie są dwoma obcymi światami.\n\nPytania: Czy umiem nazwać własną nieczystość bez ukrywania jej i bez pogardy dla siebie? Czy daję oczyszczeniu czas, którego wymaga, zamiast żądać natychmiastowej czystości? Czy chronię miejsce obecności Boga w moim domu tak, jak chronię własną wygodę?\n\nGest na dziś: wykonaj jedną prostą czynność porządkującą ciało lub dom — pranie, kąpiel, sprzątnięcie miejsca — jako świadomy znak powrotu do czystości.\n\nModlitwa: PANIE, który mieszkasz pośród swojego ludu, oczyść mnie i naucz mnie szanować ciało, czas oczyszczenia i Twoją obecność. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

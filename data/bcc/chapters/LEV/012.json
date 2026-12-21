@@ -1,0 +1,167 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "LEV",
+  "slug": "kaplanska",
+  "bookName": "Trzecia Księga Mojżeszowa",
+  "shortRef": "Kpł 12",
+  "chapter": 12,
+  "chapterTitle": "Trzecia Księga Mojżeszowa — Rozdział 12",
+  "expectedVerseCount": 8,
+  "edition": "bcc-pl",
+  "revision": "0.11.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-LEV11-27-NUM1-3"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/3-mojzeszowa/12/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Po urodzeniu chłopca",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Po urodzeniu dziewczynki",
+      "startVerse": 5,
+      "endVerse": 5
+    },
+    {
+      "title": "Ofiara po dniach oczyszczenia",
+      "startVerse": 6,
+      "endVerse": 8
+    }
+  ],
+  "verses": [
+    {
+      "id": "LEV.12.1",
+      "number": 1,
+      "text": "PAN przemówił do Mojżesza, mówiąc:",
+      "sourceRefs": [
+        "orig.LEV.12.1"
+      ]
+    },
+    {
+      "id": "LEV.12.2",
+      "number": 2,
+      "text": "„Przemów do synów Izraela, mówiąc: Gdy kobieta pocznie i urodzi chłopca, będzie nieczysta siedem dni; jak w dniach jej miesięcznej nieczystości z powodu jej dolegliwości będzie nieczysta.",
+      "sourceRefs": [
+        "orig.LEV.12.2"
+      ]
+    },
+    {
+      "id": "LEV.12.3",
+      "number": 3,
+      "text": "Ósmego dnia ciało jego napletka zostanie obrzezane.",
+      "sourceRefs": [
+        "orig.LEV.12.3"
+      ]
+    },
+    {
+      "id": "LEV.12.4",
+      "number": 4,
+      "text": "Trzydzieści trzy dni pozostanie w krwi oczyszczenia; nie dotknie niczego świętego i nie wejdzie do miejsca świętego, aż wypełnią się dni jej oczyszczenia.",
+      "sourceRefs": [
+        "orig.LEV.12.4"
+      ]
+    },
+    {
+      "id": "LEV.12.5",
+      "number": 5,
+      "text": "Jeśli urodzi dziewczynkę, będzie nieczysta dwa tygodnie, jak w jej miesięcznej nieczystości, a sześćdziesiąt sześć dni pozostanie przy krwi oczyszczenia.",
+      "sourceRefs": [
+        "orig.LEV.12.5"
+      ]
+    },
+    {
+      "id": "LEV.12.6",
+      "number": 6,
+      "text": "Gdy wypełnią się dni jej oczyszczenia za syna albo za córkę, przyniesie rocznego baranka na ofiarę całopalną i młodego gołębia albo synogarlicę na ofiarę za grzech, do wejścia do Namiotu Spotkania, do kapłana.",
+      "sourceRefs": [
+        "orig.LEV.12.6"
+      ]
+    },
+    {
+      "id": "LEV.12.7",
+      "number": 7,
+      "text": "On złoży go przed PANEM i dokona za nią przebłagania, a ona będzie czysta od źródła swojej krwi. To jest pouczenie o rodzącej chłopca albo dziewczynkę.",
+      "sourceRefs": [
+        "orig.LEV.12.7"
+      ]
+    },
+    {
+      "id": "LEV.12.8",
+      "number": 8,
+      "text": "Jeśli zaś jej ręka nie zdobędzie dość na owcę, weźmie dwie synogarlice albo dwa młode gołębie: jednego na ofiarę całopalną i jednego na ofiarę za grzech. Kapłan dokona za nią przebłagania, a ona będzie czysta”.",
+      "sourceRefs": [
+        "orig.LEV.12.8"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.LEV.12.1",
+      "verseNumber": 1,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); לֵּאמֹֽר (559)."
+    },
+    {
+      "id": "orig.LEV.12.2",
+      "verseNumber": 2,
+      "text": "דַּבֵּר אֶל־בְּנֵי יִשְׂרָאֵל לֵאמֹר אִשָּׁה כִּי תַזְרִיעַ וְיָלְדָה זָכָר וְטָֽמְאָה שִׁבְעַת יָמִים כִּימֵי נִדַּת דְּוֺתָהּ תִּטְמָֽא ׃ Lematy: דַּבֵּר (1696); אֶל (413); בְּנֵי (1121); יִשְׂרָאֵל (3478); לֵאמֹר (559); אִשָּׁה (802); כִּי (3588); תַזְרִיעַ (2232); וְיָלְדָה (3205); זָכָר (2145); וְטָֽמְאָה (2930); שִׁבְעַת (7651); יָמִים (3117); כִּימֵי (3117); נִדַּת (5079); דְּוֺתָהּ (1738); תִּטְמָֽא (2930)."
+    },
+    {
+      "id": "orig.LEV.12.3",
+      "verseNumber": 3,
+      "text": "וּבַיּוֹם הַשְּׁמִינִי יִמּוֹל בְּשַׂר עָרְלָתֽוֹ ׃ Lematy: וּבַיּוֹם (3117); הַשְּׁמִינִי (8066); יִמּוֹל (4135); בְּשַׂר (1320); עָרְלָתֽוֹ (6190)."
+    },
+    {
+      "id": "orig.LEV.12.4",
+      "verseNumber": 4,
+      "text": "וּשְׁלֹשִׁים יוֹם וּשְׁלֹשֶׁת יָמִים תֵּשֵׁב בִּדְמֵי טָהֳרָה בְּכָל־קֹדֶשׁ לֹֽא־תִגָּע וְאֶל־הַמִּקְדָּשׁ לֹא תָבֹא עַד־מְלֹאת יְמֵי טָהֳרָֽהּ ׃ Lematy: וּשְׁלֹשִׁים (7970); יוֹם (3117); וּשְׁלֹשֶׁת (7969); יָמִים (3117); תֵּשֵׁב (3427); בִּדְמֵי (1818); טָהֳרָה (2893); בְּכָל (3605); קֹדֶשׁ (6944); לֹֽא (3808); תִגָּע (5060); וְאֶל (413); הַמִּקְדָּשׁ (4720); לֹא (3808); תָבֹא (935); עַד (5704); מְלֹאת (4390); יְמֵי (3117); טָהֳרָֽהּ (2893)."
+    },
+    {
+      "id": "orig.LEV.12.5",
+      "verseNumber": 5,
+      "text": "וְאִם־נְקֵבָה תֵלֵד וְטָמְאָה שְׁבֻעַיִם כְּנִדָּתָהּ וְשִׁשִּׁים יוֹם וְשֵׁשֶׁת יָמִים תֵּשֵׁב עַל־דְּמֵי טָהֳרָֽה ׃ Lematy: וְאִם (518); נְקֵבָה (5347); תֵלֵד (3205); וְטָמְאָה (2930); שְׁבֻעַיִם (7620); כְּנִדָּתָהּ (5079); וְשִׁשִּׁים (8346); יוֹם (3117); וְשֵׁשֶׁת (8337); יָמִים (3117); תֵּשֵׁב (3427); עַל (5921); דְּמֵי (1818); טָהֳרָֽה (2893)."
+    },
+    {
+      "id": "orig.LEV.12.6",
+      "verseNumber": 6,
+      "text": "וּבִמְלֹאת ׀ יְמֵי טָהֳרָהּ לְבֵן אוֹ לְבַת תָּבִיא כֶּבֶשׂ בֶּן־שְׁנָתוֹ לְעֹלָה וּבֶן־יוֹנָה אוֹ־תֹר לְחַטָּאת אֶל־פֶּתַח אֹֽהֶל־מוֹעֵד אֶל־הַכֹּהֵֽן ׃ Lematy: וּבִמְלֹאת (4390); יְמֵי (3117); טָהֳרָהּ (2893); לְבֵן (1121); אוֹ (176); לְבַת (1323); תָּבִיא (935); כֶּבֶשׂ (3532); בֶּן (1121); שְׁנָתוֹ (8141); לְעֹלָה (5930); וּבֶן (1121); יוֹנָה (3123); אוֹ (176); תֹר (8449); לְחַטָּאת (2403); אֶל (413); פֶּתַח (6607); אֹֽהֶל (168); מוֹעֵד (4150); אֶל (413); הַכֹּהֵֽן (3548)."
+    },
+    {
+      "id": "orig.LEV.12.7",
+      "verseNumber": 7,
+      "text": "וְהִקְרִיבוֹ לִפְנֵי יְהוָה וְכִפֶּר עָלֶיהָ וְטָהֲרָה מִמְּקֹר דָּמֶיהָ זֹאת תּוֹרַת הַיֹּלֶדֶת לַזָּכָר אוֹ לַנְּקֵבָֽה ׃ Lematy: וְהִקְרִיבוֹ (7126); לִפְנֵי (6440); יְהוָה (3068); וְכִפֶּר (3722); עָלֶיהָ (5921); וְטָהֲרָה (2891); מִמְּקֹר (4726); דָּמֶיהָ (1818); זֹאת (2063); תּוֹרַת (8451); הַיֹּלֶדֶת (3205); לַזָּכָר (2145); אוֹ (176); לַנְּקֵבָֽה (5347)."
+    },
+    {
+      "id": "orig.LEV.12.8",
+      "verseNumber": 8,
+      "text": "וְאִם־לֹא תִמְצָא יָדָהּ דֵּי שֶׂה וְלָקְחָה שְׁתֵּֽי־תֹרִים אוֹ שְׁנֵי בְּנֵי יוֹנָה אֶחָד לְעֹלָה וְאֶחָד לְחַטָּאת וְכִפֶּר עָלֶיהָ הַכֹּהֵן וְטָהֵֽרָה ׃ פ Lematy: וְאִם (518); לֹא (3808); תִמְצָא (4672); יָדָהּ (3027); דֵּי (1767); שֶׂה (7716); וְלָקְחָה (3947); שְׁתֵּֽי (8147); תֹרִים (8449); אוֹ (176); שְׁנֵי (8147); בְּנֵי (1121); יוֹנָה (3123); אֶחָד (259); לְעֹלָה (5930); וְאֶחָד (259); לְחַטָּאת (2403); וְכִפֶּר (3722); עָלֶיהָ (5921); הַכֹּהֵן (3548); וְטָהֵֽרָה (2891)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.LEV.12",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: urodzenie chłopca i siedem dni nieczystości → obrzezanie ósmego dnia → trzydzieści trzy dni krwi oczyszczenia → urodzenie dziewczynki: dwa tygodnie i sześćdziesiąt sześć dni → ofiara po wypełnieniu dni oczyszczenia → przebłaganie i czystość → uboższa ofiara z ptaków.\n- תַזְרִיעַ (werset drugi) oddano jako „pocznie”; hebrajski czasownik mówi dosłownie o wydaniu nasienia — karta decyzji.\n- נִדָּה oddano jako „miesięczna nieczystość”, a דְּוָה jako „dolegliwość” (werset drugi) — karta decyzji.\n- דְּמֵי טָהֳרָה oddano jako „krew oczyszczenia” (wersety czwarty i piąty); w wersecie czwartym przyimek to בְּ („w”), w piątym עַל („przy / na”) — różnicę zachowano w Przekładzie. Karta decyzji co do samego zwrotu.\n- וְהִקְרִיבוֹ (werset siódmy) ma formę liczby pojedynczej („złoży go”), choć przynoszone są baranek i ptak; Przekład zachowuje liczbę pojedynczą — karta decyzji.\n- מְקוֹר דָּמֶיהָ (werset siódmy) oddano jako „źródło jej krwi” — karta decyzji.\n- לֹא תִמְצָא יָדָהּ דֵּי שֶׂה (werset ósmy) oddano dosłownie: „jej ręka nie zdobędzie dość na owcę”; idiom oznacza brak możliwości materialnej — karta decyzji.\n- תּוֹרָה (werset siódmy) oddano jako „pouczenie”, spójnie z rozdziałami szóstym, siódmym i jedenastym.\n- חֶסֶד nie występuje w tym rozdziale; אַשְׁרֵי również nie występuje; מַלְאָךְ nie występuje.\n\n---\n\nKarty decyzji\n\n1. תַזְרִיעַ (werset drugi). A) „pocznie” (rekomenduję) czy B) dosłownie „wyda nasienie”? Status: YELLOW.\n2. נִדַּת דְּוֹתָהּ (werset drugi). A) „jej miesięczna nieczystość z powodu jej dolegliwości” (rekomenduję) czy B) „jej oddzielenie z powodu jej słabości”? Status: YELLOW.\n3. דְּמֵי טָהֳרָה (wersety czwarty i piąty). A) „krew oczyszczenia” (rekomenduję) czy B) „krew czystości”? Status: YELLOW.\n4. וְהִקְרִיבוֹ (werset siódmy). A) liczba pojedyncza „złoży go” (rekomenduję, wiernie formie) czy B) „złoży je” o baranku i ptaku? Status: YELLOW.\n5. מְקוֹר דָּמֶיהָ (werset siódmy). A) „źródło jej krwi” (rekomenduję) czy B) „wypływ jej krwi”? Status: YELLOW.\n6. לֹא תִמְצָא יָדָהּ דֵּי שֶׂה (werset ósmy). A) dosłownie „jej ręka nie zdobędzie dość na owcę” (rekomenduję) czy B) idiomatycznie „nie będzie jej stać na owcę”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy Lev.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 8; wersety Przekładu: 8; wystąpienia חֶסֶד: 0; podmiot, adresat, negacje, pytania i powtórzenia sprawdzone w drugim porównaniu ze źródłem.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.LEV.12",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział dwunasty stawia obok siebie radość narodzin i drogę oczyszczenia, a na jej końcu — ofiarę dostępną także dla ubogiej matki: dwie synogarlice albo dwa młode gołębie. Nikt nie zostaje poza drogą powrotu do wspólnoty z powodu ubóstwa.\n\nPytania: Czy widzę w początkach życia dar, który wymaga czasu i troski? Czy potrafię przyjąć drogę oczyszczenia zamiast udawać, że nic się nie stało? Komu mogę dziś ułatwić powrót do wspólnoty?\n\nGest na dziś: podziękuj Bogu za jedną matkę i jedno dziecko z twojego otoczenia i okaż im konkretną życzliwość.\n\nModlitwa: PANIE, dziękuję Ci za dar życia; oczyść mnie i przyprowadź blisko Siebie, tak jak przyprowadzasz każdego, kto przychodzi z tym, co ma. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
