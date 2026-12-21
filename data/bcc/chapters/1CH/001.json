@@ -1,0 +1,780 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "1CH",
+  "slug": "1-kronik",
+  "bookName": "Pierwsza Księga Kronik",
+  "shortRef": "1 Krn 1",
+  "chapter": 1,
+  "chapterTitle": "Pierwsza Księga Kronik — Rozdział 1",
+  "expectedVerseCount": 54,
+  "edition": "bcc-pl",
+  "revision": "0.32.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-2KI18-1CH2"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/1-kronik/1/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Od Adama do Noacha",
+      "startVerse": 1,
+      "endVerse": 4
+    },
+    {
+      "title": "Synowie Jafeta i Chama",
+      "startVerse": 5,
+      "endVerse": 16
+    },
+    {
+      "title": "Synowie Szema aż do Abrahama",
+      "startVerse": 17,
+      "endVerse": 27
+    },
+    {
+      "title": "Synowie Abrahama",
+      "startVerse": 28,
+      "endVerse": 34
+    },
+    {
+      "title": "Ezaw i Seir",
+      "startVerse": 35,
+      "endVerse": 42
+    },
+    {
+      "title": "Królowie i naczelnicy Edomu",
+      "startVerse": 43,
+      "endVerse": 54
+    }
+  ],
+  "verses": [
+    {
+      "id": "1CH.1.1",
+      "number": 1,
+      "text": "Adam, Set, Enosz.",
+      "sourceRefs": [
+        "orig.1CH.1.1"
+      ]
+    },
+    {
+      "id": "1CH.1.2",
+      "number": 2,
+      "text": "Kenan, Mahalalel, Jered.",
+      "sourceRefs": [
+        "orig.1CH.1.2"
+      ]
+    },
+    {
+      "id": "1CH.1.3",
+      "number": 3,
+      "text": "Chanoch, Metuszelach, Lamek.",
+      "sourceRefs": [
+        "orig.1CH.1.3"
+      ]
+    },
+    {
+      "id": "1CH.1.4",
+      "number": 4,
+      "text": "Noach, Szem, Cham i Jafet.",
+      "sourceRefs": [
+        "orig.1CH.1.4"
+      ]
+    },
+    {
+      "id": "1CH.1.5",
+      "number": 5,
+      "text": "Synowie Jafeta: Gomer, Magog, Madaj, Jawan, Tubal, Meszech i Tiras.",
+      "sourceRefs": [
+        "orig.1CH.1.5"
+      ]
+    },
+    {
+      "id": "1CH.1.6",
+      "number": 6,
+      "text": "Synowie Gomera: Aszkenaz, Difat i Togarma.",
+      "sourceRefs": [
+        "orig.1CH.1.6"
+      ]
+    },
+    {
+      "id": "1CH.1.7",
+      "number": 7,
+      "text": "Synowie Jawana: Elisza, Tarszisz, Kittim i Rodanim.",
+      "sourceRefs": [
+        "orig.1CH.1.7"
+      ]
+    },
+    {
+      "id": "1CH.1.8",
+      "number": 8,
+      "text": "Synowie Chama: Kusz, Micraim, Put i Kanaan.",
+      "sourceRefs": [
+        "orig.1CH.1.8"
+      ]
+    },
+    {
+      "id": "1CH.1.9",
+      "number": 9,
+      "text": "Synowie Kusza: Seba, Chawila, Sabta, Raama i Sabtecha; a synowie Raamy: Szeba i Dedan.",
+      "sourceRefs": [
+        "orig.1CH.1.9"
+      ]
+    },
+    {
+      "id": "1CH.1.10",
+      "number": 10,
+      "text": "Kusz spłodził Nimroda; on zaczął być mocarzem na ziemi.",
+      "sourceRefs": [
+        "orig.1CH.1.10"
+      ]
+    },
+    {
+      "id": "1CH.1.11",
+      "number": 11,
+      "text": "Micraim spłodził Ludim, Anamim, Lehawim i Naftuchim,",
+      "sourceRefs": [
+        "orig.1CH.1.11"
+      ]
+    },
+    {
+      "id": "1CH.1.12",
+      "number": 12,
+      "text": "Patrusim i Kasluchim, z których wyszli Pelisztim, oraz Kaftorim.",
+      "sourceRefs": [
+        "orig.1CH.1.12"
+      ]
+    },
+    {
+      "id": "1CH.1.13",
+      "number": 13,
+      "text": "Kanaan spłodził Cidona, swojego pierworodnego, i Cheta,",
+      "sourceRefs": [
+        "orig.1CH.1.13"
+      ]
+    },
+    {
+      "id": "1CH.1.14",
+      "number": 14,
+      "text": "Jebusiego, Emoriego i Girgaszego,",
+      "sourceRefs": [
+        "orig.1CH.1.14"
+      ]
+    },
+    {
+      "id": "1CH.1.15",
+      "number": 15,
+      "text": "Chiwiego, Arkiego i Siniego,",
+      "sourceRefs": [
+        "orig.1CH.1.15"
+      ]
+    },
+    {
+      "id": "1CH.1.16",
+      "number": 16,
+      "text": "Arwadiego, Cemarego i Chamathego.",
+      "sourceRefs": [
+        "orig.1CH.1.16"
+      ]
+    },
+    {
+      "id": "1CH.1.17",
+      "number": 17,
+      "text": "Synowie Szema: Elam, Aszszur, Arpachszad, Lud, Aram, Uc, Chul, Geter i Meszech.",
+      "sourceRefs": [
+        "orig.1CH.1.17"
+      ]
+    },
+    {
+      "id": "1CH.1.18",
+      "number": 18,
+      "text": "Arpachszad spłodził Szelacha, a Szelach spłodził Ebera.",
+      "sourceRefs": [
+        "orig.1CH.1.18"
+      ]
+    },
+    {
+      "id": "1CH.1.19",
+      "number": 19,
+      "text": "Eberowi urodzili się dwaj synowie: imię jednego Peleg, bo za jego dni ziemia została podzielona, a imię jego brata Joktan.",
+      "sourceRefs": [
+        "orig.1CH.1.19"
+      ]
+    },
+    {
+      "id": "1CH.1.20",
+      "number": 20,
+      "text": "Joktan spłodził Almodada, Szelefa, Chacar-Maweta i Jeracha,",
+      "sourceRefs": [
+        "orig.1CH.1.20"
+      ]
+    },
+    {
+      "id": "1CH.1.21",
+      "number": 21,
+      "text": "Hadorama, Uzala i Dikle,",
+      "sourceRefs": [
+        "orig.1CH.1.21"
+      ]
+    },
+    {
+      "id": "1CH.1.22",
+      "number": 22,
+      "text": "Eibala, Awimaela i Szebę,",
+      "sourceRefs": [
+        "orig.1CH.1.22"
+      ]
+    },
+    {
+      "id": "1CH.1.23",
+      "number": 23,
+      "text": "Ofira, Chawilę i Jowawa; ci wszyscy byli synami Joktana.",
+      "sourceRefs": [
+        "orig.1CH.1.23"
+      ]
+    },
+    {
+      "id": "1CH.1.24",
+      "number": 24,
+      "text": "Szem, Arpachszad, Szelach,",
+      "sourceRefs": [
+        "orig.1CH.1.24"
+      ]
+    },
+    {
+      "id": "1CH.1.25",
+      "number": 25,
+      "text": "Eber, Peleg, Reu,",
+      "sourceRefs": [
+        "orig.1CH.1.25"
+      ]
+    },
+    {
+      "id": "1CH.1.26",
+      "number": 26,
+      "text": "Serug, Nachor, Terach,",
+      "sourceRefs": [
+        "orig.1CH.1.26"
+      ]
+    },
+    {
+      "id": "1CH.1.27",
+      "number": 27,
+      "text": "Abram, to jest Abraham.",
+      "sourceRefs": [
+        "orig.1CH.1.27"
+      ]
+    },
+    {
+      "id": "1CH.1.28",
+      "number": 28,
+      "text": "Synowie Abrahama: Izaak i Ismael.",
+      "sourceRefs": [
+        "orig.1CH.1.28"
+      ]
+    },
+    {
+      "id": "1CH.1.29",
+      "number": 29,
+      "text": "Oto ich dzieje: pierworodny Ismaela Nebajot, potem Kedar, Adbeel i Mibsam,",
+      "sourceRefs": [
+        "orig.1CH.1.29"
+      ]
+    },
+    {
+      "id": "1CH.1.30",
+      "number": 30,
+      "text": "Miszma, Duma, Massa, Chadad i Tema,",
+      "sourceRefs": [
+        "orig.1CH.1.30"
+      ]
+    },
+    {
+      "id": "1CH.1.31",
+      "number": 31,
+      "text": "Jetur, Nafisz i Kedma. Ci są synami Ismaela.",
+      "sourceRefs": [
+        "orig.1CH.1.31"
+      ]
+    },
+    {
+      "id": "1CH.1.32",
+      "number": 32,
+      "text": "Synowie Ketury, nałożnicy Abrahama: urodziła Zimrana, Jokszana, Medana, Midiana, Jiszbaka i Szuacha; a synowie Jokszana: Szeba i Dedan.",
+      "sourceRefs": [
+        "orig.1CH.1.32"
+      ]
+    },
+    {
+      "id": "1CH.1.33",
+      "number": 33,
+      "text": "Synowie Midiana: Efa, Efer, Chanoch, Abida i Eldaa. Ci wszyscy byli synami Ketury.",
+      "sourceRefs": [
+        "orig.1CH.1.33"
+      ]
+    },
+    {
+      "id": "1CH.1.34",
+      "number": 34,
+      "text": "Abraham spłodził Izaaka. Synowie Izaaka: Ezaw i Izrael.",
+      "sourceRefs": [
+        "orig.1CH.1.34"
+      ]
+    },
+    {
+      "id": "1CH.1.35",
+      "number": 35,
+      "text": "Synowie Ezawa: Elifaz, Reuel, Jeusz, Jalam i Korach.",
+      "sourceRefs": [
+        "orig.1CH.1.35"
+      ]
+    },
+    {
+      "id": "1CH.1.36",
+      "number": 36,
+      "text": "Synowie Elifaza: Teman, Omar, Cefi, Gatam, Kenaz, Timna i Amalek.",
+      "sourceRefs": [
+        "orig.1CH.1.36"
+      ]
+    },
+    {
+      "id": "1CH.1.37",
+      "number": 37,
+      "text": "Synowie Reuela: Nachat, Zerach, Szamma i Mizza.",
+      "sourceRefs": [
+        "orig.1CH.1.37"
+      ]
+    },
+    {
+      "id": "1CH.1.38",
+      "number": 38,
+      "text": "Synowie Seira: Lotan, Szobal, Sybeon, Ana, Diszon, Ecer i Diszan.",
+      "sourceRefs": [
+        "orig.1CH.1.38"
+      ]
+    },
+    {
+      "id": "1CH.1.39",
+      "number": 39,
+      "text": "Synowie Lotana: Chori i Homam; a siostrą Lotana była Timna.",
+      "sourceRefs": [
+        "orig.1CH.1.39"
+      ]
+    },
+    {
+      "id": "1CH.1.40",
+      "number": 40,
+      "text": "Synowie Szobala: Aljan, Manachat, Eibal, Szefi i Onam; a synowie Sybeona: Ajja i Ana.",
+      "sourceRefs": [
+        "orig.1CH.1.40"
+      ]
+    },
+    {
+      "id": "1CH.1.41",
+      "number": 41,
+      "text": "Synowie Any: Diszon; a synowie Diszona: Chamran, Eszban, Jitran i Keran.",
+      "sourceRefs": [
+        "orig.1CH.1.41"
+      ]
+    },
+    {
+      "id": "1CH.1.42",
+      "number": 42,
+      "text": "Synowie Ecera: Bilhan, Zaawan i Jaakan; synowie Diszana: Uc i Aran.",
+      "sourceRefs": [
+        "orig.1CH.1.42"
+      ]
+    },
+    {
+      "id": "1CH.1.43",
+      "number": 43,
+      "text": "Oto królowie, którzy królowali w ziemi Edomu, zanim królował król nad synami Izraela: Bela, syn Beora, a imię jego miasta Dinhaba.",
+      "sourceRefs": [
+        "orig.1CH.1.43"
+      ]
+    },
+    {
+      "id": "1CH.1.44",
+      "number": 44,
+      "text": "Bela umarł, a po nim królował Jobab, syn Zeracha, z Bosry.",
+      "sourceRefs": [
+        "orig.1CH.1.44"
+      ]
+    },
+    {
+      "id": "1CH.1.45",
+      "number": 45,
+      "text": "Jobab umarł, a po nim królował Chuszam z ziemi Temanitów.",
+      "sourceRefs": [
+        "orig.1CH.1.45"
+      ]
+    },
+    {
+      "id": "1CH.1.46",
+      "number": 46,
+      "text": "Chuszam umarł, a po nim królował Hadad, syn Bedada, który pobił Midiana na polu Moabu, a imię jego miasta Awit.",
+      "sourceRefs": [
+        "orig.1CH.1.46"
+      ]
+    },
+    {
+      "id": "1CH.1.47",
+      "number": 47,
+      "text": "Hadad umarł, a po nim królował Samla z Masreki.",
+      "sourceRefs": [
+        "orig.1CH.1.47"
+      ]
+    },
+    {
+      "id": "1CH.1.48",
+      "number": 48,
+      "text": "Samla umarł, a po nim królował Szaul z Rechowot nad Rzeką.",
+      "sourceRefs": [
+        "orig.1CH.1.48"
+      ]
+    },
+    {
+      "id": "1CH.1.49",
+      "number": 49,
+      "text": "Szaul umarł, a po nim królował Baal-Chanan, syn Akbora.",
+      "sourceRefs": [
+        "orig.1CH.1.49"
+      ]
+    },
+    {
+      "id": "1CH.1.50",
+      "number": 50,
+      "text": "Baal-Chanan umarł, a po nim królował Hadad, a imię jego miasta Pai; a imię jego żony Mehetabel, córka Matreda, córki Me-Zahawa.",
+      "sourceRefs": [
+        "orig.1CH.1.50"
+      ]
+    },
+    {
+      "id": "1CH.1.51",
+      "number": 51,
+      "text": "Hadad umarł. Naczelnicy Edomu byli: naczelnik Timna, naczelnik Alwa, naczelnik Jetet,",
+      "sourceRefs": [
+        "orig.1CH.1.51"
+      ]
+    },
+    {
+      "id": "1CH.1.52",
+      "number": 52,
+      "text": "naczelnik Oholibama, naczelnik Ela, naczelnik Pinon,",
+      "sourceRefs": [
+        "orig.1CH.1.52"
+      ]
+    },
+    {
+      "id": "1CH.1.53",
+      "number": 53,
+      "text": "naczelnik Kenaz, naczelnik Teman, naczelnik Mibcar,",
+      "sourceRefs": [
+        "orig.1CH.1.53"
+      ]
+    },
+    {
+      "id": "1CH.1.54",
+      "number": 54,
+      "text": "naczelnik Magdiel, naczelnik Iram. Oto naczelnicy Edomu.",
+      "sourceRefs": [
+        "orig.1CH.1.54"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.1CH.1.1",
+      "verseNumber": 1,
+      "text": "אָדָ֥ם שֵׁ֖ת אֱנֽוֹשׁ ׃ Lematy: אָדָ֥ם (121); שֵׁ֖ת (8352); אֱנֽוֹשׁ (583)."
+    },
+    {
+      "id": "orig.1CH.1.2",
+      "verseNumber": 2,
+      "text": "קֵינָ֥ן מַהֲלַלְאֵ֖ל יָֽרֶד ׃ Lematy: קֵינָ֥ן (7018); מַהֲלַלְאֵ֖ל (4111); יָֽרֶד (3382)."
+    },
+    {
+      "id": "orig.1CH.1.3",
+      "verseNumber": 3,
+      "text": "חֲנ֥וֹךְ מְתוּשֶׁ֖לַח לָֽמֶךְ ׃ Lematy: חֲנ֥וֹךְ (2585); מְתוּשֶׁ֖לַח (4968); לָֽמֶךְ (3929)."
+    },
+    {
+      "id": "orig.1CH.1.4",
+      "verseNumber": 4,
+      "text": "נֹ֥חַ שֵׁ֖ם חָ֥ם וָיָֽפֶת ׃ Lematy: נֹ֥חַ (5146); שֵׁ֖ם (8035); חָ֥ם (2526); וָיָֽפֶת (3315)."
+    },
+    {
+      "id": "orig.1CH.1.5",
+      "verseNumber": 5,
+      "text": "בְּנֵ֣י יֶ֔פֶת גֹּ֣מֶר וּמָג֔וֹג וּמָדַ֖י וְיָוָ֣ן וְתֻבָ֑ל וּמֶ֖שֶׁךְ וְתִירָֽס ׃ Lematy: בְּנֵ֣י (1121); יֶ֔פֶת (3315); גֹּ֣מֶר (1586); וּמָג֔וֹג (4031); וּמָדַ֖י (4074); וְיָוָ֣ן (3120); וְתֻבָ֑ל (8422); וּמֶ֖שֶׁךְ (4902); וְתִירָֽס (8494)."
+    },
+    {
+      "id": "orig.1CH.1.6",
+      "verseNumber": 6,
+      "text": "וּבְנֵ֖י גֹּ֑מֶר אַשְׁכֲּנַ֥ז וְדִיפַ֖ת וְתוֹגַרְמָֽה ׃ Lematy: וּבְנֵ֖י (1121); גֹּ֑מֶר (1586); אַשְׁכֲּנַ֥ז (813); וְדִיפַ֖ת (7384); וְתוֹגַרְמָֽה (8425)."
+    },
+    {
+      "id": "orig.1CH.1.7",
+      "verseNumber": 7,
+      "text": "וּבְנֵ֥י יָוָ֖ן אֱלִישָׁ֣ה וְתַרְשִׁ֑ישָׁה כִּתִּ֖ים וְרוֹדָנִֽים ׃ Lematy: וּבְנֵ֥י (1121); יָוָ֖ן (3120); אֱלִישָׁ֣ה (473); וְתַרְשִׁ֑ישָׁה (8659); כִּתִּ֖ים (3794); וְרוֹדָנִֽים (1721)."
+    },
+    {
+      "id": "orig.1CH.1.8",
+      "verseNumber": 8,
+      "text": "בְּנֵ֖י חָ֑ם כּ֥וּשׁ וּמִצְרַ֖יִם פּ֥וּט וּכְנָֽעַן ׃ Lematy: בְּנֵ֖י (1121); חָ֑ם (2526); כּ֥וּשׁ (3568); וּמִצְרַ֖יִם (4714); פּ֥וּט (6316); וּכְנָֽעַן (3667)."
+    },
+    {
+      "id": "orig.1CH.1.9",
+      "verseNumber": 9,
+      "text": "וּבְנֵ֣י כ֔וּשׁ סְבָא֙ וַחֲוִילָ֔ה וְסַבְתָּ֥א וְרַעְמָ֖א וְסַבְתְּכָ֑א וּבְנֵ֥י רַעְמָ֖א שְׁבָ֥א וּדְדָֽן ׃ Lematy: וּבְנֵ֣י (1121); כ֔וּשׁ (3568); סְבָא֙ (5434); וַחֲוִילָ֔ה (2341); וְסַבְתָּ֥א (5454); וְרַעְמָ֖א (7484); וְסַבְתְּכָ֑א (5455); וּבְנֵ֥י (1121); רַעְמָ֖א (7484); שְׁבָ֥א (7614); וּדְדָֽן (1719)."
+    },
+    {
+      "id": "orig.1CH.1.10",
+      "verseNumber": 10,
+      "text": "וְכ֖וּשׁ יָלַ֣ד אֶת־ נִמְר֑וֹד ה֣וּא הֵחֵ֔ל לִהְי֥וֹת גִּבּ֖וֹר בָּאָֽרֶץ ׃ Lematy: וְכ֖וּשׁ (3568); יָלַ֣ד (3205); אֶת (853); נִמְר֑וֹד (5248); ה֣וּא (1931); הֵחֵ֔ל (2490); לִהְי֥וֹת (1961); גִּבּ֖וֹר (1368); בָּאָֽרֶץ (776)."
+    },
+    {
+      "id": "orig.1CH.1.11",
+      "verseNumber": 11,
+      "text": "וּמִצְרַ֡יִם יָלַ֞ד אֶת־ לודיים וְאֶת־ עֲנָמִ֛ים וְאֶת־ לְהָבִ֖ים וְאֶת־ נַפְתֻּחִֽים ׃ Lematy: וּמִצְרַ֡יִם (4714); יָלַ֞ד (3205); אֶת (853); לודיים (3866); וְאֶת (853); עֲנָמִ֛ים (6047); וְאֶת (853); לְהָבִ֖ים (3853); וְאֶת (853); נַפְתֻּחִֽים (5320)."
+    },
+    {
+      "id": "orig.1CH.1.12",
+      "verseNumber": 12,
+      "text": "וְֽאֶת־ פַּתְרֻסִ֞ים וְאֶת־ כַּסְלֻחִ֗ים אֲשֶׁ֨ר יָצְא֥וּ מִשָּׁ֛ם פְּלִשְׁתִּ֖ים וְאֶת־ כַּפְתֹּרִֽים ׃ Lematy: וְֽאֶת (853); פַּתְרֻסִ֞ים (6625); וְאֶת (853); כַּסְלֻחִ֗ים (3695); אֲשֶׁ֨ר (834); יָצְא֥וּ (3318); מִשָּׁ֛ם (8033); פְּלִשְׁתִּ֖ים (6430); וְאֶת (853); כַּפְתֹּרִֽים (3732)."
+    },
+    {
+      "id": "orig.1CH.1.13",
+      "verseNumber": 13,
+      "text": "וּכְנַ֗עַן יָלַ֛ד אֶת־ צִיד֥וֹן בְּכֹר֖וֹ וְאֶת־ חֵֽת ׃ Lematy: וּכְנַ֗עַן (3667); יָלַ֛ד (3205); אֶת (853); צִיד֥וֹן (6721); בְּכֹר֖וֹ (1060); וְאֶת (853); חֵֽת (2845)."
+    },
+    {
+      "id": "orig.1CH.1.14",
+      "verseNumber": 14,
+      "text": "וְאֶת־ הַיְבוּסִי֙ וְאֶת־ הָ֣אֱמֹרִ֔י וְאֵ֖ת הַגִּרְגָּשִֽׁי ׃ Lematy: וְאֶת (853); הַיְבוּסִי֙ (2983); וְאֶת (853); הָ֣אֱמֹרִ֔י (567); וְאֵ֖ת (853); הַגִּרְגָּשִֽׁי (1622)."
+    },
+    {
+      "id": "orig.1CH.1.15",
+      "verseNumber": 15,
+      "text": "וְאֶת־ הַחִוִּ֥י וְאֶת־ הַֽעַרְקִ֖י וְאֶת־ הַסִּינִֽי ׃ Lematy: וְאֶת (853); הַחִוִּ֥י (2340); וְאֶת (853); הַֽעַרְקִ֖י (6208); וְאֶת (853); הַסִּינִֽי (5513)."
+    },
+    {
+      "id": "orig.1CH.1.16",
+      "verseNumber": 16,
+      "text": "וְאֶת־ הָאַרְוָדִ֥י וְאֶת־ הַצְּמָרִ֖י וְאֶת־ הַֽחֲמָתִֽי ׃ Lematy: וְאֶת (853); הָאַרְוָדִ֥י (721); וְאֶת (853); הַצְּמָרִ֖י (6786); וְאֶת (853); הַֽחֲמָתִֽי (2577)."
+    },
+    {
+      "id": "orig.1CH.1.17",
+      "verseNumber": 17,
+      "text": "בְּנֵ֣י שֵׁ֔ם עֵילָ֣ם וְאַשּׁ֔וּר וְאַרְפַּכְשַׁ֖ד וְל֣וּד וַאֲרָ֑ם וְע֥וּץ וְח֖וּל וְגֶ֥תֶר וָמֶֽשֶׁךְ ׃ Lematy: בְּנֵ֣י (1121); שֵׁ֔ם (8035); עֵילָ֣ם (5867); וְאַשּׁ֔וּר (804); וְאַרְפַּכְשַׁ֖ד (775); וְל֣וּד (3865); וַאֲרָ֑ם (758); וְע֥וּץ (5780); וְח֖וּל (2343); וְגֶ֥תֶר (1666); וָמֶֽשֶׁךְ (4902)."
+    },
+    {
+      "id": "orig.1CH.1.18",
+      "verseNumber": 18,
+      "text": "וְאַרְפַּכְשַׁ֖ד יָלַ֣ד אֶת־ שָׁ֑לַח וְשֶׁ֖לַח יָלַ֥ד אֶת־ עֵֽבֶר ׃ Lematy: וְאַרְפַּכְשַׁ֖ד (775); יָלַ֣ד (3205); אֶת (853); שָׁ֑לַח (7974); וְשֶׁ֖לַח (7974); יָלַ֥ד (3205); אֶת (853); עֵֽבֶר (5677)."
+    },
+    {
+      "id": "orig.1CH.1.19",
+      "verseNumber": 19,
+      "text": "וּלְעֵ֥בֶר יֻלַּ֖ד שְׁנֵ֣י בָנִ֑ים שֵׁ֣ם הָאֶחָ֞ד פֶּ֗לֶג כִּ֤י בְיָמָיו֙ נִפְלְגָ֣ה הָאָ֔רֶץ וְשֵׁ֥ם אָחִ֖יו יָקְטָֽן ׃ Lematy: וּלְעֵ֥בֶר (5677); יֻלַּ֖ד (3205); שְׁנֵ֣י (8147); בָנִ֑ים (1121); שֵׁ֣ם (8034); הָאֶחָ֞ד (259); פֶּ֗לֶג (6389); כִּ֤י (3588); בְיָמָיו֙ (3117); נִפְלְגָ֣ה (6385); הָאָ֔רֶץ (776); וְשֵׁ֥ם (8034); אָחִ֖יו (251); יָקְטָֽן (3355)."
+    },
+    {
+      "id": "orig.1CH.1.20",
+      "verseNumber": 20,
+      "text": "וְיָקְטָ֣ן יָלַ֔ד אֶת־ אַלְמוֹדָ֖ד וְאֶת־ שָׁ֑לֶף וְאֶת־ חֲצַרְמָ֖וֶת וְאֶת־ יָֽרַח ׃ Lematy: וְיָקְטָ֣ן (3355); יָלַ֔ד (3205); אֶת (853); אַלְמוֹדָ֖ד (486); וְאֶת (853); שָׁ֑לֶף (8026); וְאֶת (853); חֲצַרְמָ֖וֶת (2700); וְאֶת (853); יָֽרַח (3392)."
+    },
+    {
+      "id": "orig.1CH.1.21",
+      "verseNumber": 21,
+      "text": "וְאֶת־ הֲדוֹרָ֥ם וְאֶת־ אוּזָ֖ל וְאֶת־ דִּקְלָֽה ׃ Lematy: וְאֶת (853); הֲדוֹרָ֥ם (1913); וְאֶת (853); אוּזָ֖ל (187); וְאֶת (853); דִּקְלָֽה (1853)."
+    },
+    {
+      "id": "orig.1CH.1.22",
+      "verseNumber": 22,
+      "text": "וְאֶת־ עֵיבָ֥ל וְאֶת־ אֲבִימָאֵ֖ל וְאֶת־ שְׁבָֽא ׃ Lematy: וְאֶת (853); עֵיבָ֥ל (5858); וְאֶת (853); אֲבִימָאֵ֖ל (39); וְאֶת (853); שְׁבָֽא (7614)."
+    },
+    {
+      "id": "orig.1CH.1.23",
+      "verseNumber": 23,
+      "text": "וְאֶת־ אוֹפִ֥יר וְאֶת־ חֲוִילָ֖ה וְאֶת־ יוֹבָ֑ב כָּל־ אֵ֖לֶּה בְּנֵ֥י יָקְטָֽן ׃ Lematy: וְאֶת (853); אוֹפִ֥יר (211); וְאֶת (853); חֲוִילָ֖ה (2341); וְאֶת (853); יוֹבָ֑ב (3103); כָּל (3605); אֵ֖לֶּה (428); בְּנֵ֥י (1121); יָקְטָֽן (3355)."
+    },
+    {
+      "id": "orig.1CH.1.24",
+      "verseNumber": 24,
+      "text": "שֵׁ֥ם אַרְפַּכְשַׁ֖ד שָֽׁלַח ׃ Lematy: שֵׁ֥ם (8035); אַרְפַּכְשַׁ֖ד (775); שָֽׁלַח (7974)."
+    },
+    {
+      "id": "orig.1CH.1.25",
+      "verseNumber": 25,
+      "text": "עֵ֥בֶר פֶּ֖לֶג רְעֽוּ ׃ Lematy: עֵ֥בֶר (5677); פֶּ֖לֶג (6389); רְעֽוּ (7466)."
+    },
+    {
+      "id": "orig.1CH.1.26",
+      "verseNumber": 26,
+      "text": "שְׂר֥וּג נָח֖וֹר תָּֽרַח ׃ Lematy: שְׂר֥וּג (8286); נָח֖וֹר (5152); תָּֽרַח (8646)."
+    },
+    {
+      "id": "orig.1CH.1.27",
+      "verseNumber": 27,
+      "text": "אַבְרָ֖ם ה֥וּא אַבְרָהָֽם ׃ Lematy: אַבְרָ֖ם (87); ה֥וּא (1931); אַבְרָהָֽם (85)."
+    },
+    {
+      "id": "orig.1CH.1.28",
+      "verseNumber": 28,
+      "text": "בְּנֵי֙ אַבְרָהָ֔ם יִצְחָ֖ק וְיִשְׁמָעֵֽאל ׃ Lematy: בְּנֵי֙ (1121); אַבְרָהָ֔ם (85); יִצְחָ֖ק (3327); וְיִשְׁמָעֵֽאל (3458)."
+    },
+    {
+      "id": "orig.1CH.1.29",
+      "verseNumber": 29,
+      "text": "אֵ֖לֶּה תֹּלְדוֹתָ֑ם בְּכ֤וֹר יִשְׁמָעֵאל֙ נְבָי֔וֹת וְקֵדָ֥ר וְאַדְבְּאֵ֖ל וּמִבְשָֽׂם ׃ Lematy: אֵ֖לֶּה (428); תֹּלְדוֹתָ֑ם (8435); בְּכ֤וֹר (1060); יִשְׁמָעֵאל֙ (3458); נְבָי֔וֹת (5032); וְקֵדָ֥ר (6938); וְאַדְבְּאֵ֖ל (110); וּמִבְשָֽׂם (4017)."
+    },
+    {
+      "id": "orig.1CH.1.30",
+      "verseNumber": 30,
+      "text": "מִשְׁמָ֣ע וְדוּמָ֔ה מַשָּׂ֖א חֲדַ֥ד וְתֵימָֽא ׃ Lematy: מִשְׁמָ֣ע (4927); וְדוּמָ֔ה (1746); מַשָּׂ֖א (4854); חֲדַ֥ד (2301); וְתֵימָֽא (8485)."
+    },
+    {
+      "id": "orig.1CH.1.31",
+      "verseNumber": 31,
+      "text": "יְט֥וּר נָפִ֖ישׁ וָקֵ֑דְמָה אֵ֥לֶּה הֵ֖ם בְּנֵ֥י יִשְׁמָעֵֽאל ׃ Lematy: יְט֥וּר (3195); נָפִ֖ישׁ (5305); וָקֵ֑דְמָה (6929); אֵ֥לֶּה (428); הֵ֖ם (1992); בְּנֵ֥י (1121); יִשְׁמָעֵֽאל (3458)."
+    },
+    {
+      "id": "orig.1CH.1.32",
+      "verseNumber": 32,
+      "text": "וּבְנֵ֨י קְטוּרָ֜ה פִּילֶ֣גֶשׁ אַבְרָהָ֗ם יָלְדָ֞ה אֶת־ זִמְרָ֧ן וְיָקְשָׁ֛ן וּמְדָ֥ן וּמִדְיָ֖ן וְיִשְׁבָּ֣ק וְשׁ֑וּחַ וּבְנֵ֥י יָקְשָׁ֖ן שְׁבָ֥א וּדְדָֽן ׃ Lematy: וּבְנֵ֨י (1121); קְטוּרָ֜ה (6989); פִּילֶ֣גֶשׁ (6370); אַבְרָהָ֗ם (85); יָלְדָ֞ה (3205); אֶת (853); זִמְרָ֧ן (2175); וְיָקְשָׁ֛ן (3370); וּמְדָ֥ן (4091); וּמִדְיָ֖ן (4080); וְיִשְׁבָּ֣ק (3435); וְשׁ֑וּחַ (7744); וּבְנֵ֥י (1121); יָקְשָׁ֖ן (3370); שְׁבָ֥א (7614); וּדְדָֽן (1719)."
+    },
+    {
+      "id": "orig.1CH.1.33",
+      "verseNumber": 33,
+      "text": "וּבְנֵ֣י מִדְיָ֗ן עֵיפָ֤ה וָעֵ֨פֶר֙ וַחֲנ֔וֹךְ וַאֲבִידָ֖ע וְאֶלְדָּעָ֑ה כָּל־ אֵ֖לֶּה בְּנֵ֥י קְטוּרָֽה ׃ Lematy: וּבְנֵ֣י (1121); מִדְיָ֗ן (4080); עֵיפָ֤ה (5891); וָעֵ֨פֶר֙ (6081); וַחֲנ֔וֹךְ (2585); וַאֲבִידָ֖ע (28); וְאֶלְדָּעָ֑ה (420); כָּל (3605); אֵ֖לֶּה (428); בְּנֵ֥י (1121); קְטוּרָֽה (6989)."
+    },
+    {
+      "id": "orig.1CH.1.34",
+      "verseNumber": 34,
+      "text": "וַיּ֥וֹלֶד אַבְרָהָ֖ם אֶת־ יִצְחָ֑ק בְּנֵ֣י יִצְחָ֔ק עֵשָׂ֖ו וְיִשְׂרָאֵֽל ׃ Lematy: וַיּ֥וֹלֶד (3205); אַבְרָהָ֖ם (85); אֶת (853); יִצְחָ֑ק (3327); בְּנֵ֣י (1121); יִצְחָ֔ק (3327); עֵשָׂ֖ו (6215); וְיִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.1CH.1.35",
+      "verseNumber": 35,
+      "text": "בְּנֵ֖י עֵשָׂ֑ו אֱלִיפַ֛ז רְעוּאֵ֥ל וִיע֖וּשׁ וְיַעְלָ֥ם וְקֹֽרַח ׃ Lematy: בְּנֵ֖י (1121); עֵשָׂ֑ו (6215); אֱלִיפַ֛ז (464); רְעוּאֵ֥ל (7467); וִיע֖וּשׁ (3266); וְיַעְלָ֥ם (3281); וְקֹֽרַח (7141)."
+    },
+    {
+      "id": "orig.1CH.1.36",
+      "verseNumber": 36,
+      "text": "בְּנֵ֖י אֱלִיפָ֑ז תֵּימָ֤ן וְאוֹמָר֙ צְפִ֣י וְגַעְתָּ֔ם קְנַ֖ז וְתִמְנָ֥ע וַעֲמָלֵֽק ׃ Lematy: בְּנֵ֖י (1121); אֱלִיפָ֑ז (464); תֵּימָ֤ן (8487); וְאוֹמָר֙ (201); צְפִ֣י (6825); וְגַעְתָּ֔ם (1609); קְנַ֖ז (7073); וְתִמְנָ֥ע (8555); וַעֲמָלֵֽק (6002)."
+    },
+    {
+      "id": "orig.1CH.1.37",
+      "verseNumber": 37,
+      "text": "בְּנֵ֖י רְעוּאֵ֑ל נַ֥חַת זֶ֖רַח שַׁמָּ֥ה וּמִזָּֽה ׃ Lematy: בְּנֵ֖י (1121); רְעוּאֵ֑ל (7467); נַ֥חַת (5184); זֶ֖רַח (2226); שַׁמָּ֥ה (8048); וּמִזָּֽה (4199)."
+    },
+    {
+      "id": "orig.1CH.1.38",
+      "verseNumber": 38,
+      "text": "וּבְנֵ֣י שֵׂעִ֔יר לוֹטָ֥ן וְשׁוֹבָ֖ל וְצִבְע֣וֹן וַֽעֲנָ֑ה וְדִישֹׁ֥ן וְאֵ֖צֶר וְדִישָֽׁן ׃ Lematy: וּבְנֵ֣י (1121); שֵׂעִ֔יר (8165); לוֹטָ֥ן (3877); וְשׁוֹבָ֖ל (7732); וְצִבְע֣וֹן (6649); וַֽעֲנָ֑ה (6034); וְדִישֹׁ֥ן (1787); וְאֵ֖צֶר (687); וְדִישָֽׁן (1789)."
+    },
+    {
+      "id": "orig.1CH.1.39",
+      "verseNumber": 39,
+      "text": "וּבְנֵ֥י לוֹטָ֖ן חֹרִ֣י וְהוֹמָ֑ם וַאֲח֥וֹת לוֹטָ֖ן תִּמְנָֽע ׃ Lematy: וּבְנֵ֥י (1121); לוֹטָ֖ן (3877); חֹרִ֣י (2753); וְהוֹמָ֑ם (1950); וַאֲח֥וֹת (269); לוֹטָ֖ן (3877); תִּמְנָֽע (8555)."
+    },
+    {
+      "id": "orig.1CH.1.40",
+      "verseNumber": 40,
+      "text": "בְּנֵ֣י שׁוֹבָ֔ל עַלְיָ֧ן וּמָנַ֛חַת וְעֵיבָ֖ל שְׁפִ֣י וְאוֹנָ֑ם וּבְנֵ֥י צִבְע֖וֹן אַיָּ֥ה וַעֲנָֽה ׃ Lematy: בְּנֵ֣י (1121); שׁוֹבָ֔ל (7732); עַלְיָ֧ן (5935); וּמָנַ֛חַת (4506); וְעֵיבָ֖ל (5858); שְׁפִ֣י (8195); וְאוֹנָ֑ם (208); וּבְנֵ֥י (1121); צִבְע֖וֹן (6649); אַיָּ֥ה (345); וַעֲנָֽה (6034)."
+    },
+    {
+      "id": "orig.1CH.1.41",
+      "verseNumber": 41,
+      "text": "בְּנֵ֥י עֲנָ֖ה דִּישׁ֑וֹן וּבְנֵ֣י דִישׁ֔וֹן חַמְרָ֥ן וְאֶשְׁבָּ֖ן וְיִתְרָ֥ן וּכְרָֽן ׃ Lematy: בְּנֵ֥י (1121); עֲנָ֖ה (6034); דִּישׁ֑וֹן (1787); וּבְנֵ֣י (1121); דִישׁ֔וֹן (1787); חַמְרָ֥ן (2566); וְאֶשְׁבָּ֖ן (790); וְיִתְרָ֥ן (3506); וּכְרָֽן (3763)."
+    },
+    {
+      "id": "orig.1CH.1.42",
+      "verseNumber": 42,
+      "text": "בְּֽנֵי־ אֵ֔צֶר בִּלְהָ֥ן וְזַעֲוָ֖ן יַעֲקָ֑ן בְּנֵ֥י דִישׁ֖וֹן ע֥וּץ וַאֲרָֽן ׃ Lematy: בְּֽנֵי (1121); אֵ֔צֶר (687); בִּלְהָ֥ן (1092); וְזַעֲוָ֖ן (2190); יַעֲקָ֑ן (3292); בְּנֵ֥י (1121); דִישׁ֖וֹן (1787); ע֥וּץ (5780); וַאֲרָֽן (765)."
+    },
+    {
+      "id": "orig.1CH.1.43",
+      "verseNumber": 43,
+      "text": "וְאֵ֣לֶּה הַמְּלָכִ֗ים אֲשֶׁ֤ר מָלְכוּ֙ בְּאֶ֣רֶץ אֱד֔וֹם לִפְנֵ֥י מְלָךְ־ מֶ֖לֶךְ לִבְנֵ֣י יִשְׂרָאֵ֑ל בֶּ֚לַע בֶּן־ בְּע֔וֹר וְשֵׁ֥ם עִיר֖וֹ דִּנְהָֽבָה ׃ Lematy: וְאֵ֣לֶּה (428); הַמְּלָכִ֗ים (4428); אֲשֶׁ֤ר (834); מָלְכוּ֙ (4427); בְּאֶ֣רֶץ (776); אֱד֔וֹם (123); לִפְנֵ֥י (6440); מְלָךְ (4427); מֶ֖לֶךְ (4428); לִבְנֵ֣י (1121); יִשְׂרָאֵ֑ל (3478); בֶּ֚לַע (1106); בֶּן (1121); בְּע֔וֹר (1160); וְשֵׁ֥ם (8034); עִיר֖וֹ (5892); דִּנְהָֽבָה (1838)."
+    },
+    {
+      "id": "orig.1CH.1.44",
+      "verseNumber": 44,
+      "text": "וַיָּ֖מָת בָּ֑לַע וַיִּמְלֹ֣ךְ תַּחְתָּ֔יו יוֹבָ֥ב בֶּן־ זֶ֖רַח מִבָּצְרָֽה ׃ Lematy: וַיָּ֖מָת (4191); בָּ֑לַע (1106); וַיִּמְלֹ֣ךְ (4427); תַּחְתָּ֔יו (8478); יוֹבָ֥ב (3103); בֶּן (1121); זֶ֖רַח (2226); מִבָּצְרָֽה (1224)."
+    },
+    {
+      "id": "orig.1CH.1.45",
+      "verseNumber": 45,
+      "text": "וַיָּ֖מָת יוֹבָ֑ב וַיִּמְלֹ֣ךְ תַּחְתָּ֔יו חוּשָׁ֖ם מֵאֶ֥רֶץ הַתֵּימָנִֽי ׃ Lematy: וַיָּ֖מָת (4191); יוֹבָ֑ב (3103); וַיִּמְלֹ֣ךְ (4427); תַּחְתָּ֔יו (8478); חוּשָׁ֖ם (2367); מֵאֶ֥רֶץ (776); הַתֵּימָנִֽי (8489)."
+    },
+    {
+      "id": "orig.1CH.1.46",
+      "verseNumber": 46,
+      "text": "וַיָּ֖מָת חוּשָׁ֑ם וַיִּמְלֹ֨ךְ תַּחְתָּ֜יו הֲדַ֣ד בֶּן־ בְּדַ֗ד הַמַּכֶּ֤ה אֶת־ מִדְיָן֙ בִּשְׂדֵ֣ה מוֹאָ֔ב וְשֵׁ֥ם עִיר֖וֹ עיות ׃ Lematy: וַיָּ֖מָת (4191); חוּשָׁ֑ם (2367); וַיִּמְלֹ֨ךְ (4427); תַּחְתָּ֜יו (8478); הֲדַ֣ד (1908); בֶּן (1121); בְּדַ֗ד (911); הַמַּכֶּ֤ה (5221); אֶת (853); מִדְיָן֙ (4080); בִּשְׂדֵ֣ה (7704); מוֹאָ֔ב (4124); וְשֵׁ֥ם (8034); עִיר֖וֹ (5892); עיות (5762)."
+    },
+    {
+      "id": "orig.1CH.1.47",
+      "verseNumber": 47,
+      "text": "וַיָּ֖מָת הֲדָ֑ד וַיִּמְלֹ֣ךְ תַּחְתָּ֔יו שַׂמְלָ֖ה מִמַּשְׂרֵקָֽה ׃ Lematy: וַיָּ֖מָת (4191); הֲדָ֑ד (1908); וַיִּמְלֹ֣ךְ (4427); תַּחְתָּ֔יו (8478); שַׂמְלָ֖ה (8072); מִמַּשְׂרֵקָֽה (4957)."
+    },
+    {
+      "id": "orig.1CH.1.48",
+      "verseNumber": 48,
+      "text": "וַיָּ֖מָת שַׂמְלָ֑ה וַיִּמְלֹ֣ךְ תַּחְתָּ֔יו שָׁא֖וּל מֵרְחֹב֥וֹת הַנָּהָֽר ׃ Lematy: וַיָּ֖מָת (4191); שַׂמְלָ֑ה (8072); וַיִּמְלֹ֣ךְ (4427); תַּחְתָּ֔יו (8478); שָׁא֖וּל (7586); מֵרְחֹב֥וֹת (7344); הַנָּהָֽר (5104)."
+    },
+    {
+      "id": "orig.1CH.1.49",
+      "verseNumber": 49,
+      "text": "וַיָּ֖מָת שָׁא֑וּל וַיִּמְלֹ֣ךְ תַּחְתָּ֔יו בַּ֥עַל חָנָ֖ן בֶּן־ עַכְבּֽוֹר ׃ Lematy: וַיָּ֖מָת (4191); שָׁא֑וּל (7586); וַיִּמְלֹ֣ךְ (4427); תַּחְתָּ֔יו (8478); בַּ֥עַל (1177); חָנָ֖ן (1177); בֶּן (1121); עַכְבּֽוֹר (5907)."
+    },
+    {
+      "id": "orig.1CH.1.50",
+      "verseNumber": 50,
+      "text": "וַיָּ֨מָת֙ בַּ֣עַל חָנָ֔ן וַיִּמְלֹ֤ךְ תַּחְתָּיו֙ הֲדַ֔ד וְשֵׁ֥ם עִיר֖וֹ פָּ֑עִי וְשֵׁ֨ם אִשְׁתּ֤וֹ מְהֵיטַבְאֵל֙ בַּת־ מַטְרֵ֔ד בַּ֖ת מֵ֥י זָהָֽב ׃ Lematy: וַיָּ֨מָת֙ (4191); בַּ֣עַל (1177); חָנָ֔ן (1177); וַיִּמְלֹ֤ךְ (4427); תַּחְתָּיו֙ (8478); הֲדַ֔ד (1908); וְשֵׁ֥ם (8034); עִיר֖וֹ (5892); פָּ֑עִי (6464); וְשֵׁ֨ם (8034); אִשְׁתּ֤וֹ (802); מְהֵיטַבְאֵל֙ (4105); בַּת (1323); מַטְרֵ֔ד (4308); בַּ֖ת (1323); מֵ֥י (4314); זָהָֽב (4314)."
+    },
+    {
+      "id": "orig.1CH.1.51",
+      "verseNumber": 51,
+      "text": "וַיָּ֖מָת הֲדָ֑ד וַיִּהְיוּ֙ אַלּוּפֵ֣י אֱד֔וֹם אַלּ֥וּף תִּמְנָ֛ע אַלּ֥וּף עליה אַלּ֥וּף יְתֵֽת ׃ Lematy: וַיָּ֖מָת (4191); הֲדָ֑ד (1908); וַיִּהְיוּ֙ (1961); אַלּוּפֵ֣י (441); אֱד֔וֹם (123); אַלּ֥וּף (441); תִּמְנָ֛ע (8555); אַלּ֥וּף (441); עליה (5933); אַלּ֥וּף (441); יְתֵֽת (3509)."
+    },
+    {
+      "id": "orig.1CH.1.52",
+      "verseNumber": 52,
+      "text": "אַלּ֧וּף אָהֳלִיבָמָ֛ה אַלּ֥וּף אֵלָ֖ה אַלּ֥וּף פִּינֹֽן ׃ Lematy: אַלּ֧וּף (441); אָהֳלִיבָמָ֛ה (173); אַלּ֥וּף (441); אֵלָ֖ה (425); אַלּ֥וּף (441); פִּינֹֽן (6373)."
+    },
+    {
+      "id": "orig.1CH.1.53",
+      "verseNumber": 53,
+      "text": "אַלּ֥וּף קְנַ֛ז אַלּ֥וּף תֵּימָ֖ן אַלּ֣וּף מִבְצָֽר ׃ Lematy: אַלּ֥וּף (441); קְנַ֛ז (7073); אַלּ֥וּף (441); תֵּימָ֖ן (8487); אַלּ֣וּף (441); מִבְצָֽר (4014)."
+    },
+    {
+      "id": "orig.1CH.1.54",
+      "verseNumber": 54,
+      "text": "אַלּ֥וּף מַגְדִּיאֵ֖ל אַלּ֣וּף עִירָ֑ם אֵ֖לֶּה אַלּוּפֵ֥י אֱדֽוֹם ׃ Lematy: אַלּ֥וּף (441); מַגְדִּיאֵ֖ל (4025); אַלּ֣וּף (441); עִירָ֑ם (5902); אֵ֖לֶּה (428); אַלּוּפֵ֥י (441); אֱדֽוֹם (123)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.1CH.1",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: Adam, Set i Enosz → Kenan, Mahalalel i Jered → Chanoch, Metuszelach i Lamek → Noach, Szem, Cham i Jafet → synowie Jafeta, Gomera i Jawana → synowie Chama i Kusza → Nimrod, mocarz na ziemi → potomstwo Micraima i Pelisztim → potomstwo Kanaana → synowie Szema → Arpachszad, Szelach i Eber → Peleg i Joktan → synowie Joktana → linia od Szema do Abrama-Abrahama → Izaak i Ismael → dzieje i synowie Ismaela → synowie Ketury, Jokszana i Midiana → Abraham, Izaak, Ezaw i Izrael → synowie Ezawa, Elifaza i Reuela → synowie Seira i jego potomstwo → królowie Edomu: Bela, Jobab, Chuszam, Hadad, Samla, Szaul, Baal-Chanan i Hadad → naczelnicy Edomu.\n- אָדָם שֵׁת אֱנוֹשׁ ׃ (werset pierwszy) oddano „Adam, Set, Enosz.” — karta decyzji.\n- קֵינָן מַהֲלַלְאֵל יָרֶד ׃ (werset drugi) oddano „Kenan, Mahalalel, Jered.” — karta decyzji.\n- חֲנוֹךְ מְתוּשֶׁלַח לָמֶךְ ׃ (werset trzeci) oddano „Chanoch, Metuszelach, Lamek.” — karta decyzji.\n- נֹחַ שֵׁם חָם וָיָפֶת ׃ (werset czwarty) oddano „Noach, Szem, Cham i Jafet.” — karta decyzji.\n- בְּנֵי יֶפֶת גֹּמֶר וּמָגוֹג וּמָדַי וְיָוָן וְתֻבָל וּמֶשֶׁךְ וְתִירָס ׃ (werset piąty) oddano „Synowie Jafeta: Gomer, Magog, Madaj, Jawan, Tubal, Meszech i Tiras.” — karta decyzji.\n- וּבְנֵי גֹּמֶר אַשְׁכֲּנַז וְדִיפַת וְתוֹגַרְמָה ׃ (werset szósty) oddano „Synowie Gomera: Aszkenaz, Difat i Togarma.” — karta decyzji.\n- וּבְנֵי יָוָן אֱלִישָׁה וְתַרְשִׁישָׁה כִּתִּים וְרוֹדָנִים ׃ (werset siódmy) oddano „Synowie Jawana: Elisza, Tarszisz, Kittim i Rodanim.” — karta decyzji.\n- בְּנֵי חָם כּוּשׁ וּמִצְרַיִם פּוּט וּכְנָעַן ׃ (werset ósmy) oddano „Synowie Chama: Kusz, Micraim, Put i Kanaan.” — karta decyzji.\n- וּבְנֵי כוּשׁ סְבָא וַחֲוִילָה וְסַבְתָּא וְרַעְמָא וְסַבְתְּכָא וּבְנֵי רַעְמָא שְׁבָא וּדְדָן ׃ (werset dziewiąty) oddano „Synowie Kusza: Seba, Chawila, Sabta, Raama i Sabtecha; a synowie Raamy: Szeba i Dedan.” — karta decyzji.\n- וְכוּשׁ יָלַד אֶת־ נִמְרוֹד הוּא הֵחֵל לִהְיוֹת גִּבּוֹר בָּאָרֶץ ׃ (werset dziesiąty) oddano „Kusz spłodził Nimroda; on zaczął być mocarzem na ziemi.” — karta decyzji.\n- Ketiw/qere w wersecie jedenasty: ketiw לודיים, qere לוּדִ֧ים („Ludim”); Przekład za qere — karta decyzji. וּמִצְרַיִם יָלַד אֶת־ לודיים וְאֶת־ עֲנָמִים וְאֶת־ לְהָבִים וְאֶת־ נַפְתֻּחִים ׃ (werset jedenasty) oddano „Micraim spłodził Ludim, Anamim, Lehawim i Naftuchim,” — karta decyzji.\n- וְאֶת־ פַּתְרֻסִים וְאֶת־ כַּסְלֻחִים אֲשֶׁר יָצְאוּ מִשָּׁם פְּלִשְׁתִּים וְאֶת־ כַּפְתֹּרִים ׃ (werset dwunasty) oddano „Patrusim i Kasluchim, z których wyszli Pelisztim, oraz Kaftorim.” — karta decyzji.\n- וּכְנַעַן יָלַד אֶת־ צִידוֹן בְּכֹרוֹ וְאֶת־ חֵת ׃ (werset trzynasty) oddano „Kanaan spłodził Cidona, swojego pierworodnego, i Cheta,” — karta decyzji.\n- וְאֶת־ הַיְבוּסִי וְאֶת־ הָאֱמֹרִי וְאֵת הַגִּרְגָּשִׁי ׃ (werset czternasty) oddano „Jebusiego, Emoriego i Girgaszego,” — karta decyzji.\n- וְאֶת־ הַחִוִּי וְאֶת־ הַעַרְקִי וְאֶת־ הַסִּינִי ׃ (werset piętnasty) oddano „Chiwiego, Arkiego i Siniego,” — karta decyzji.\n- וְאֶת־ הָאַרְוָדִי וְאֶת־ הַצְּמָרִי וְאֶת־ הַחֲמָתִי ׃ (werset szesnasty) oddano „Arwadiego, Cemarego i Chamathego.” — karta decyzji.\n- בְּנֵי שֵׁם עֵילָם וְאַשּׁוּר וְאַרְפַּכְשַׁד וְלוּד וַאֲרָם וְעוּץ וְחוּל וְגֶתֶר וָמֶשֶׁךְ ׃ (werset siedemnasty) oddano „Synowie Szema: Elam, Aszszur, Arpachszad, Lud, Aram, Uc, Chul, Geter i Meszech.” — karta decyzji.\n- וְאַרְפַּכְשַׁד יָלַד אֶת־ שָׁלַח וְשֶׁלַח יָלַד אֶת־ עֵבֶר ׃ (werset osiemnasty) oddano „Arpachszad spłodził Szelacha, a Szelach spłodził Ebera.” — karta decyzji.\n- וּלְעֵבֶר יֻלַּד שְׁנֵי בָנִים שֵׁם הָאֶחָד פֶּלֶג כִּי בְיָמָיו נִפְלְגָה הָאָרֶץ וְשֵׁם אָחִיו יָקְטָן ׃ (werset dziewiętnasty) oddano „Eberowi urodzili się dwaj synowie: imię jednego Peleg, bo za jego dni ziemia została podzielona, a imię jego brata Joktan.” — karta decyzji.\n- וְיָקְטָן יָלַד אֶת־ אַלְמוֹדָד וְאֶת־ שָׁלֶף וְאֶת־ חֲצַרְמָוֶת וְאֶת־ יָרַח ׃ (werset dwudziesty) oddano „Joktan spłodził Almodada, Szelefa, Chacar-Maweta i Jeracha,” — karta decyzji.\n- וְאֶת־ הֲדוֹרָם וְאֶת־ אוּזָל וְאֶת־ דִּקְלָה ׃ (werset dwudziesty pierwszy) oddano „Hadorama, Uzala i Dikle,” — karta decyzji.\n- וְאֶת־ עֵיבָל וְאֶת־ אֲבִימָאֵל וְאֶת־ שְׁבָא ׃ (werset dwudziesty drugi) oddano „Eibala, Awimaela i Szebę,” — karta decyzji.\n- וְאֶת־ אוֹפִיר וְאֶת־ חֲוִילָה וְאֶת־ יוֹבָב כָּל־ אֵלֶּה בְּנֵי יָקְטָן ׃ (werset dwudziesty trzeci) oddano „Ofira, Chawilę i Jowawa; ci wszyscy byli synami Joktana.” — karta decyzji.\n- שֵׁם אַרְפַּכְשַׁד שָׁלַח ׃ (werset dwudziesty czwarty) oddano „Szem, Arpachszad, Szelach,” — karta decyzji.\n- עֵבֶר פֶּלֶג רְעוּ ׃ (werset dwudziesty piąty) oddano „Eber, Peleg, Reu,” — karta decyzji.\n- שְׂרוּג נָחוֹר תָּרַח ׃ (werset dwudziesty szósty) oddano „Serug, Nachor, Terach,” — karta decyzji.\n- אַבְרָם הוּא אַבְרָהָם ׃ (werset dwudziesty siódmy) oddano „Abram, to jest Abraham.” — karta decyzji.\n- בְּנֵי אַבְרָהָם יִצְחָק וְיִשְׁמָעֵאל ׃ (werset dwudziesty ósmy) oddano „Synowie Abrahama: Izaak i Ismael.” — karta decyzji.\n- אֵלֶּה תֹּלְדוֹתָם בְּכוֹר יִשְׁמָעֵאל נְבָיוֹת וְקֵדָר וְאַדְבְּאֵל וּמִבְשָׂם ׃ (werset dwudziesty dziewiąty) oddano „Oto ich dzieje: pierworodny Ismaela Nebajot, potem Kedar, Adbeel i Mibsam,” — karta decyzji.\n- מִשְׁמָע וְדוּמָה מַשָּׂא חֲדַד וְתֵימָא ׃ (werset trzydziesty) oddano „Miszma, Duma, Massa, Chadad i Tema,” — karta decyzji.\n- יְטוּר נָפִישׁ וָקֵדְמָה אֵלֶּה הֵם בְּנֵי יִשְׁמָעֵאל ׃ (werset trzydziesty pierwszy) oddano „Jetur, Nafisz i Kedma. Ci są synami Ismaela.” — karta decyzji.\n- וּבְנֵי קְטוּרָה פִּילֶגֶשׁ אַבְרָהָם יָלְדָה אֶת־ זִמְרָן וְיָקְשָׁן וּמְדָן וּמִדְיָן וְיִשְׁבָּק וְשׁוּחַ וּבְנֵי יָקְשָׁן שְׁבָא וּדְדָן ׃ (werset trzydziesty drugi) oddano „Synowie Ketury, nałożnicy Abrahama: urodziła Zimrana, Jokszana, Medana, Midiana, Jiszbaka i Szuacha; a synowie Jokszana: Szeba i Dedan.” — karta decyzji.\n- וּבְנֵי מִדְיָן עֵיפָה וָעֵפֶר וַחֲנוֹךְ וַאֲבִידָע וְאֶלְדָּעָה כָּל־ אֵלֶּה בְּנֵי קְטוּרָה ׃ (werset trzydziesty trzeci) oddano „Synowie Midiana: Efa, Efer, Chanoch, Abida i Eldaa. Ci wszyscy byli synami Ketury.” — karta decyzji.\n- וַיּוֹלֶד אַבְרָהָם אֶת־ יִצְחָק בְּנֵי יִצְחָק עֵשָׂו וְיִשְׂרָאֵל ׃ (werset trzydziesty czwarty) oddano „Abraham spłodził Izaaka. Synowie Izaaka: Ezaw i Izrael.” — karta decyzji.\n- בְּנֵי עֵשָׂו אֱלִיפַז רְעוּאֵל וִיעוּשׁ וְיַעְלָם וְקֹרַח ׃ (werset trzydziesty piąty) oddano „Synowie Ezawa: Elifaz, Reuel, Jeusz, Jalam i Korach.” — karta decyzji.\n- בְּנֵי אֱלִיפָז תֵּימָן וְאוֹמָר צְפִי וְגַעְתָּם קְנַז וְתִמְנָע וַעֲמָלֵק ׃ (werset trzydziesty szósty) oddano „Synowie Elifaza: Teman, Omar, Cefi, Gatam, Kenaz, Timna i Amalek.” — karta decyzji.\n- בְּנֵי רְעוּאֵל נַחַת זֶרַח שַׁמָּה וּמִזָּה ׃ (werset trzydziesty siódmy) oddano „Synowie Reuela: Nachat, Zerach, Szamma i Mizza.” — karta decyzji.\n- וּבְנֵי שֵׂעִיר לוֹטָן וְשׁוֹבָל וְצִבְעוֹן וַעֲנָה וְדִישֹׁן וְאֵצֶר וְדִישָׁן ׃ (werset trzydziesty ósmy) oddano „Synowie Seira: Lotan, Szobal, Sybeon, Ana, Diszon, Ecer i Diszan.” — karta decyzji.\n- וּבְנֵי לוֹטָן חֹרִי וְהוֹמָם וַאֲחוֹת לוֹטָן תִּמְנָע ׃ (werset trzydziesty dziewiąty) oddano „Synowie Lotana: Chori i Homam; a siostrą Lotana była Timna.” — karta decyzji.\n- בְּנֵי שׁוֹבָל עַלְיָן וּמָנַחַת וְעֵיבָל שְׁפִי וְאוֹנָם וּבְנֵי צִבְעוֹן אַיָּה וַעֲנָה ׃ (werset czterdziesty) oddano „Synowie Szobala: Aljan, Manachat, Eibal, Szefi i Onam; a synowie Sybeona: Ajja i Ana.” — karta decyzji.\n- בְּנֵי עֲנָה דִּישׁוֹן וּבְנֵי דִישׁוֹן חַמְרָן וְאֶשְׁבָּן וְיִתְרָן וּכְרָן ׃ (werset czterdziesty pierwszy) oddano „Synowie Any: Diszon; a synowie Diszona: Chamran, Eszban, Jitran i Keran.” — karta decyzji.\n- בְּנֵי־ אֵצֶר בִּלְהָן וְזַעֲוָן יַעֲקָן בְּנֵי דִישׁוֹן עוּץ וַאֲרָן ׃ (werset czterdziesty drugi) oddano „Synowie Ecera: Bilhan, Zaawan i Jaakan; synowie Diszana: Uc i Aran.” — karta decyzji.\n- וְאֵלֶּה הַמְּלָכִים אֲשֶׁר מָלְכוּ בְּאֶרֶץ אֱדוֹם לִפְנֵי מְלָךְ־ מֶלֶךְ לִבְנֵי יִשְׂרָאֵל בֶּלַע בֶּן־ בְּעוֹר וְשֵׁם עִירוֹ דִּנְהָבָה ׃ (werset czterdziesty trzeci) oddano „Oto królowie, którzy królowali w ziemi Edomu, zanim królował król nad synami Izraela: Bela, syn Beora, a imię jego miasta Dinhaba.” — karta decyzji.\n- וַיָּמָת בָּלַע וַיִּמְלֹךְ תַּחְתָּיו יוֹבָב בֶּן־ זֶרַח מִבָּצְרָה ׃ (werset czterdziesty czwarty) oddano „Bela umarł, a po nim królował Jobab, syn Zeracha, z Bosry.” — karta decyzji.\n- וַיָּמָת יוֹבָב וַיִּמְלֹךְ תַּחְתָּיו חוּשָׁם מֵאֶרֶץ הַתֵּימָנִי ׃ (werset czterdziesty piąty) oddano „Jobab umarł, a po nim królował Chuszam z ziemi Temanitów.” — karta decyzji.\n- Ketiw/qere w wersecie czterdziesty szósty: ketiw עיות, qere עֲוִֽית („Awit”); Przekład za qere — karta decyzji. וַיָּמָת חוּשָׁם וַיִּמְלֹךְ תַּחְתָּיו הֲדַד בֶּן־ בְּדַד הַמַּכֶּה אֶת־ מִדְיָן בִּשְׂדֵה מוֹאָב וְשֵׁם עִירוֹ עיות ׃ (werset czterdziesty szósty) oddano „Chuszam umarł, a po nim królował Hadad, syn Bedada, który pobił Midiana na polu Moabu, a imię jego miasta Awit.” — karta decyzji.\n- וַיָּמָת הֲדָד וַיִּמְלֹךְ תַּחְתָּיו שַׂמְלָה מִמַּשְׂרֵקָה ׃ (werset czterdziesty siódmy) oddano „Hadad umarł, a po nim królował Samla z Masreki.” — karta decyzji.\n- וַיָּמָת שַׂמְלָה וַיִּמְלֹךְ תַּחְתָּיו שָׁאוּל מֵרְחֹבוֹת הַנָּהָר ׃ (werset czterdziesty ósmy) oddano „Samla umarł, a po nim królował Szaul z Rechowot nad Rzeką.” — karta decyzji.\n- וַיָּמָת שָׁאוּל וַיִּמְלֹךְ תַּחְתָּיו בַּעַל חָנָן בֶּן־ עַכְבּוֹר ׃ (werset czterdziesty dziewiąty) oddano „Szaul umarł, a po nim królował Baal-Chanan, syn Akbora.” — karta decyzji.\n- וַיָּמָת בַּעַל חָנָן וַיִּמְלֹךְ תַּחְתָּיו הֲדַד וְשֵׁם עִירוֹ פָּעִי וְשֵׁם אִשְׁתּוֹ מְהֵיטַבְאֵל בַּת־ מַטְרֵד בַּת מֵי זָהָב ׃ (werset pięćdziesiąty) oddano „Baal-Chanan umarł, a po nim królował Hadad, a imię jego miasta Pai; a imię jego żony Mehetabel, córka Matreda, córki Me-Zahawa.” — karta decyzji.\n- Ketiw/qere w wersecie pięćdziesiąty pierwszy: ketiw עליה, qere עַֽלְוָ֖ה („Alwa”); Przekład za qere — karta decyzji. וַיָּמָת הֲדָד וַיִּהְיוּ אַלּוּפֵי אֱדוֹם אַלּוּף תִּמְנָע אַלּוּף עליה אַלּוּף יְתֵת ׃ (werset pięćdziesiąty pierwszy) oddano „Hadad umarł. Naczelnicy Edomu byli: naczelnik Timna, naczelnik Alwa, naczelnik Jetet,” — karta decyzji.\n- אַלּוּף אָהֳלִיבָמָה אַלּוּף אֵלָה אַלּוּף פִּינֹן ׃ (werset pięćdziesiąty drugi) oddano „naczelnik Oholibama, naczelnik Ela, naczelnik Pinon,” — karta decyzji.\n- אַלּוּף קְנַז אַלּוּף תֵּימָן אַלּוּף מִבְצָר ׃ (werset pięćdziesiąty trzeci) oddano „naczelnik Kenaz, naczelnik Teman, naczelnik Mibcar,” — karta decyzji.\n- אַלּוּף מַגְדִּיאֵל אַלּוּף עִירָם אֵלֶּה אַלּוּפֵי אֱדוֹם ׃ (werset pięćdziesiąty czwarty) oddano „naczelnik Magdiel, naczelnik Iram. Oto naczelnicy Edomu.” — karta decyzji.\n- חֶסֶד i אַשְׁרֵי nie występują w tym rozdziale.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Adam, Set, Enosz. (werset pierwszy)\nPropozycja: „Adam, Set, Enosz.” (rekomenduję). Alternatywa: „Adam, Set, Enosz (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: אָדָם שֵׁת אֱנוֹשׁ ׃. Status: YELLOW.\n\n### YELLOW 2 — Kenan, Mahalalel, Jered. (werset drugi)\nPropozycja: „Kenan, Mahalalel, Jered.” (rekomenduję). Alternatywa: „Kenan, Mahalalel, Jered (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: קֵינָן מַהֲלַלְאֵל יָרֶד ׃. Status: YELLOW.\n\n### YELLOW 3 — Chanoch, Metuszelach, Lamek. (werset trzeci)\nPropozycja: „Chanoch, Metuszelach, Lamek.” (rekomenduję). Alternatywa: „Chanoch, Metuszelach, Lamek (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: חֲנוֹךְ מְתוּשֶׁלַח לָמֶךְ ׃. Status: YELLOW.\n\n### YELLOW 4 — Noach, Szem, Cham i Jafet. (werset czwarty)\nPropozycja: „Noach, Szem, Cham i Jafet.” (rekomenduję). Alternatywa: „Noach, Szem, Cham i Jafet (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: נֹחַ שֵׁם חָם וָיָפֶת ׃. Status: YELLOW.\n\n### YELLOW 5 — Synowie Jafeta (werset piąty)\nPropozycja: „Synowie Jafeta: Gomer, Magog, Madaj, Jawan, Tubal, Meszech i Tiras.” (rekomenduję). Alternatywa: „A synowie Jafeta: Gomer, Magog, Madaj, Jawan, Tubal, Meszech i Tiras.”. Uzasadnienie: בְּנֵי יֶפֶת גֹּמֶר וּמָגוֹג וּמָדַי וְיָוָן וְתֻבָל וּמֶשֶׁךְ וְתִירָס ׃. Status: YELLOW.\n\n### YELLOW 6 — Synowie Gomera (werset szósty)\nPropozycja: „Synowie Gomera: Aszkenaz, Difat i Togarma.” (rekomenduję). Alternatywa: „A synowie Gomera: Aszkenaz, Difat i Togarma.”. Uzasadnienie: וּבְנֵי גֹּמֶר אַשְׁכֲּנַז וְדִיפַת וְתוֹגַרְמָה ׃. Status: YELLOW.\n\n### YELLOW 7 — Synowie Jawana (werset siódmy)\nPropozycja: „Synowie Jawana: Elisza, Tarszisz, Kittim i Rodanim.” (rekomenduję). Alternatywa: „A synowie Jawana: Elisza, Tarszisz, Kittim i Rodanim.”. Uzasadnienie: וּבְנֵי יָוָן אֱלִישָׁה וְתַרְשִׁישָׁה כִּתִּים וְרוֹדָנִים ׃. Status: YELLOW.\n\n### YELLOW 8 — Synowie Chama (werset ósmy)\nPropozycja: „Synowie Chama: Kusz, Micraim, Put i Kanaan.” (rekomenduję). Alternatywa: „A synowie Chama: Kusz, Micraim, Put i Kanaan.”. Uzasadnienie: בְּנֵי חָם כּוּשׁ וּמִצְרַיִם פּוּט וּכְנָעַן ׃. Status: YELLOW.\n\n### YELLOW 9 — Synowie Kusza (werset dziewiąty)\nPropozycja: „Synowie Kusza: Seba, Chawila, Sabta, Raama i Sabtecha; a synowie Raamy: Szeba i Dedan.” (rekomenduję). Alternatywa: „A synowie Kusza: Seba, Chawila, Sabta, Raama i Sabtecha; a synowie Raamy: Szeba i Dedan.”. Uzasadnienie: וּבְנֵי כוּשׁ סְבָא וַחֲוִילָה וְסַבְתָּא וְרַעְמָא וְסַבְתְּכָא וּבְנֵי רַעְמָא שְׁבָא וּדְדָן ׃. Status: YELLOW.\n\n### YELLOW 10 — Kusz spłodził Nimroda (werset dziesiąty)\nPropozycja: „Kusz spłodził Nimroda; on zaczął być mocarzem na ziemi.” (rekomenduję). Alternatywa: „Kusz był ojcem Nimroda; on zaczął być mocarzem na ziemi.”. Uzasadnienie: וְכוּשׁ יָלַד אֶת־ נִמְרוֹד הוּא הֵחֵל לִהְיוֹת גִּבּוֹר בָּאָרֶץ ׃. Status: YELLOW.\n\n### YELLOW 11 — Ketiw/qere לודיים / לוּדִ֧ים (werset jedenasty)\nPropozycja: za qere „Ludim” (rekomenduję). Alternatywa: za ketiw לודיים w zapisie spółgłoskowym bez samogłosek qere. Uzasadnienie: ketiw לודיים, qere לוּדִ֧ים; Przekład za qere, ketiw zachowane w warstwie Oryginał. Status: YELLOW.\n\n### YELLOW 12 — Micraim spłodził Ludim, Anamim, Lehawim i Naftuchim (werset jedenasty)\nPropozycja: „Micraim spłodził Ludim, Anamim, Lehawim i Naftuchim,” (rekomenduję). Alternatywa: „Micraim był ojcem Ludim, Anamim, Lehawim i Naftuchim,”. Uzasadnienie: וּמִצְרַיִם יָלַד אֶת־ לודיים וְאֶת־ עֲנָמִים וְאֶת־ לְהָבִים וְאֶת־ נַפְתֻּחִים ׃. Status: YELLOW.\n\n### YELLOW 13 — Patrusim i Kasluchim, z których wyszli Pelisztim, oraz Kaftorim. (werset dwunasty)\nPropozycja: „Patrusim i Kasluchim, z których wyszli Pelisztim, oraz Kaftorim.” (rekomenduję). Alternatywa: „Patrusim i Kasluchim, z których wyszli Pelisztim, oraz Kaftorim (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וְאֶת־ פַּתְרֻסִים וְאֶת־ כַּסְלֻחִים אֲשֶׁר יָצְאוּ מִשָּׁם פְּלִשְׁתִּים וְאֶת־ כַּפְתֹּרִים ׃. Status: YELLOW.\n\n### YELLOW 14 — Kanaan spłodził Cidona, swojego pierworodnego, i Cheta (werset trzynasty)\nPropozycja: „Kanaan spłodził Cidona, swojego pierworodnego, i Cheta,” (rekomenduję). Alternatywa: „Kanaan był ojcem Cidona, swojego pierworodnego, i Cheta,”. Uzasadnienie: וּכְנַעַן יָלַד אֶת־ צִידוֹן בְּכֹרוֹ וְאֶת־ חֵת ׃. Status: YELLOW.\n\n### YELLOW 15 — Jebusiego, Emoriego i Girgaszego (werset czternasty)\nPropozycja: „Jebusiego, Emoriego i Girgaszego,” (rekomenduję). Alternatywa: „Jebusiego, Emoriego i Girgaszego (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וְאֶת־ הַיְבוּסִי וְאֶת־ הָאֱמֹרִי וְאֵת הַגִּרְגָּשִׁי ׃. Status: YELLOW.\n\n### YELLOW 16 — Chiwiego, Arkiego i Siniego (werset piętnasty)\nPropozycja: „Chiwiego, Arkiego i Siniego,” (rekomenduję). Alternatywa: „Chiwiego, Arkiego i Siniego (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וְאֶת־ הַחִוִּי וְאֶת־ הַעַרְקִי וְאֶת־ הַסִּינִי ׃. Status: YELLOW.\n\n### YELLOW 17 — Arwadiego, Cemarego i Chamathego. (werset szesnasty)\nPropozycja: „Arwadiego, Cemarego i Chamathego.” (rekomenduję). Alternatywa: „Arwadiego, Cemarego i Chamathego (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וְאֶת־ הָאַרְוָדִי וְאֶת־ הַצְּמָרִי וְאֶת־ הַחֲמָתִי ׃. Status: YELLOW.\n\n### YELLOW 18 — Synowie Szema (werset siedemnasty)\nPropozycja: „Synowie Szema: Elam, Aszszur, Arpachszad, Lud, Aram, Uc, Chul, Geter i Meszech.” (rekomenduję). Alternatywa: „A synowie Szema: Elam, Aszszur, Arpachszad, Lud, Aram, Uc, Chul, Geter i Meszech.”. Uzasadnienie: בְּנֵי שֵׁם עֵילָם וְאַשּׁוּר וְאַרְפַּכְשַׁד וְלוּד וַאֲרָם וְעוּץ וְחוּל וְגֶתֶר וָמֶשֶׁךְ ׃. Status: YELLOW.\n\n### YELLOW 19 — Arpachszad spłodził Szelacha, a Szelach spłodził Ebera. (werset osiemnasty)\nPropozycja: „Arpachszad spłodził Szelacha, a Szelach spłodził Ebera.” (rekomenduję). Alternatywa: „Arpachszad był ojcem Szelacha, a Szelach spłodził Ebera.”. Uzasadnienie: וְאַרְפַּכְשַׁד יָלַד אֶת־ שָׁלַח וְשֶׁלַח יָלַד אֶת־ עֵבֶר ׃. Status: YELLOW.\n\n### YELLOW 20 — Eberowi urodzili się dwaj synowie (werset dziewiętnasty)\nPropozycja: „Eberowi urodzili się dwaj synowie: imię jednego Peleg, bo za jego dni ziemia została podzielona, a imię jego brata Joktan.” (rekomenduję). Alternatywa: „Eberowi urodzili się dwaj synowie: imię jednego Peleg, bo za jego dni krajua została podzielona, a imię jego brata Joktan.”. Uzasadnienie: וּלְעֵבֶר יֻלַּד שְׁנֵי בָנִים שֵׁם הָאֶחָד פֶּלֶג כִּי בְיָמָיו נִפְלְגָה הָאָרֶץ וְשֵׁם אָחִיו יָקְטָן ׃. Status: YELLOW.\n\n### YELLOW 21 — Joktan spłodził Almodada, Szelefa, Chacar-Maweta i Jeracha (werset dwudziesty)\nPropozycja: „Joktan spłodził Almodada, Szelefa, Chacar-Maweta i Jeracha,” (rekomenduję). Alternatywa: „Joktan był ojcem Almodada, Szelefa, Chacar-Maweta i Jeracha,”. Uzasadnienie: וְיָקְטָן יָלַד אֶת־ אַלְמוֹדָד וְאֶת־ שָׁלֶף וְאֶת־ חֲצַרְמָוֶת וְאֶת־ יָרַח ׃. Status: YELLOW.\n\n### YELLOW 22 — Hadorama, Uzala i Dikle (werset dwudziesty pierwszy)\nPropozycja: „Hadorama, Uzala i Dikle,” (rekomenduję). Alternatywa: „Hadorama, Uzala i Dikle (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וְאֶת־ הֲדוֹרָם וְאֶת־ אוּזָל וְאֶת־ דִּקְלָה ׃. Status: YELLOW.\n\n### YELLOW 23 — Eibala, Awimaela i Szebę (werset dwudziesty drugi)\nPropozycja: „Eibala, Awimaela i Szebę,” (rekomenduję). Alternatywa: „Eibala, Awimaela i Szebę (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וְאֶת־ עֵיבָל וְאֶת־ אֲבִימָאֵל וְאֶת־ שְׁבָא ׃. Status: YELLOW.\n\n### YELLOW 24 — Ofira, Chawilę i Jowawa (werset dwudziesty trzeci)\nPropozycja: „Ofira, Chawilę i Jowawa; ci wszyscy byli synami Joktana.” (rekomenduję). Alternatywa: „Ofira, Chawilę i Jowawa; ci wszyscy byli synami Joktana (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וְאֶת־ אוֹפִיר וְאֶת־ חֲוִילָה וְאֶת־ יוֹבָב כָּל־ אֵלֶּה בְּנֵי יָקְטָן ׃. Status: YELLOW.\n\n### YELLOW 25 — Szem, Arpachszad, Szelach (werset dwudziesty czwarty)\nPropozycja: „Szem, Arpachszad, Szelach,” (rekomenduję). Alternatywa: „Szem, Arpachszad, Szelach (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: שֵׁם אַרְפַּכְשַׁד שָׁלַח ׃. Status: YELLOW.\n\n### YELLOW 26 — Eber, Peleg, Reu (werset dwudziesty piąty)\nPropozycja: „Eber, Peleg, Reu,” (rekomenduję). Alternatywa: „Eber, Peleg, Reu (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: עֵבֶר פֶּלֶג רְעוּ ׃. Status: YELLOW.\n\n### YELLOW 27 — Serug, Nachor, Terach (werset dwudziesty szósty)\nPropozycja: „Serug, Nachor, Terach,” (rekomenduję). Alternatywa: „Serug, Nachor, Terach (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: שְׂרוּג נָחוֹר תָּרַח ׃. Status: YELLOW.\n\n### YELLOW 28 — Abram, to jest Abraham. (werset dwudziesty siódmy)\nPropozycja: „Abram, to jest Abraham.” (rekomenduję). Alternatywa: „Abram, czyli Abraham.”. Uzasadnienie: אַבְרָם הוּא אַבְרָהָם ׃. Status: YELLOW.\n\n### YELLOW 29 — Synowie Abrahama (werset dwudziesty ósmy)\nPropozycja: „Synowie Abrahama: Izaak i Ismael.” (rekomenduję). Alternatywa: „A synowie Abrahama: Izaak i Ismael.”. Uzasadnienie: בְּנֵי אַבְרָהָם יִצְחָק וְיִשְׁמָעֵאל ׃. Status: YELLOW.\n\n### YELLOW 30 — Oto ich dzieje (werset dwudziesty dziewiąty)\nPropozycja: „Oto ich dzieje: pierworodny Ismaela Nebajot, potem Kedar, Adbeel i Mibsam,” (rekomenduję). Alternatywa: „A oto ich dzieje: pierworodny Ismaela Nebajot, potem Kedar, Adbeel i Mibsam,”. Uzasadnienie: אֵלֶּה תֹּלְדוֹתָם בְּכוֹר יִשְׁמָעֵאל נְבָיוֹת וְקֵדָר וְאַדְבְּאֵל וּמִבְשָׂם ׃. Status: YELLOW.\n\n### YELLOW 31 — Miszma, Duma, Massa, Chadad i Tema (werset trzydziesty)\nPropozycja: „Miszma, Duma, Massa, Chadad i Tema,” (rekomenduję). Alternatywa: „Miszma, Duma, Massa, Chadad i Tema (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: מִשְׁמָע וְדוּמָה מַשָּׂא חֲדַד וְתֵימָא ׃. Status: YELLOW.\n\n### YELLOW 32 — Jetur, Nafisz i Kedma. Ci są synami Ismaela. (werset trzydziesty pierwszy)\nPropozycja: „Jetur, Nafisz i Kedma. Ci są synami Ismaela.” (rekomenduję). Alternatywa: „Jetur, Nafisz i Kedma. Oni są synami Ismaela.”. Uzasadnienie: יְטוּר נָפִישׁ וָקֵדְמָה אֵלֶּה הֵם בְּנֵי יִשְׁמָעֵאל ׃. Status: YELLOW.\n\n### YELLOW 33 — Synowie Ketury, nałożnicy Abrahama (werset trzydziesty drugi)\nPropozycja: „Synowie Ketury, nałożnicy Abrahama: urodziła Zimrana, Jokszana, Medana, Midiana, Jiszbaka i Szuacha; a synowie Jokszana: Szeba i Dedan.” (rekomenduję). Alternatywa: „Synowie Ketury, nałożnicy Abrahama: powiła Zimrana, Jokszana, Medana, Midiana, Jiszbaka i Szuacha; a synowie Jokszana: Szeba i Dedan.”. Uzasadnienie: וּבְנֵי קְטוּרָה פִּילֶגֶשׁ אַבְרָהָם יָלְדָה אֶת־ זִמְרָן וְיָקְשָׁן וּמְדָן וּמִדְיָן וְיִשְׁבָּק וְשׁוּחַ וּבְנֵי יָקְשָׁן שְׁבָא וּדְדָן ׃. Status: YELLOW.\n\n### YELLOW 34 — Synowie Midiana (werset trzydziesty trzeci)\nPropozycja: „Synowie Midiana: Efa, Efer, Chanoch, Abida i Eldaa. Ci wszyscy byli synami Ketury.” (rekomenduję). Alternatywa: „A synowie Midiana: Efa, Efer, Chanoch, Abida i Eldaa. Ci wszyscy byli synami Ketury.”. Uzasadnienie: וּבְנֵי מִדְיָן עֵיפָה וָעֵפֶר וַחֲנוֹךְ וַאֲבִידָע וְאֶלְדָּעָה כָּל־ אֵלֶּה בְּנֵי קְטוּרָה ׃. Status: YELLOW.\n\n### YELLOW 35 — Abraham spłodził Izaaka. Synowie Izaaka (werset trzydziesty czwarty)\nPropozycja: „Abraham spłodził Izaaka. Synowie Izaaka: Ezaw i Izrael.” (rekomenduję). Alternatywa: „Abraham był ojcem Izaaka. Synowie Izaaka: Ezaw i Izrael.”. Uzasadnienie: וַיּוֹלֶד אַבְרָהָם אֶת־ יִצְחָק בְּנֵי יִצְחָק עֵשָׂו וְיִשְׂרָאֵל ׃. Status: YELLOW.\n\n### YELLOW 36 — Synowie Ezawa (werset trzydziesty piąty)\nPropozycja: „Synowie Ezawa: Elifaz, Reuel, Jeusz, Jalam i Korach.” (rekomenduję). Alternatywa: „A synowie Ezawa: Elifaz, Reuel, Jeusz, Jalam i Korach.”. Uzasadnienie: בְּנֵי עֵשָׂו אֱלִיפַז רְעוּאֵל וִיעוּשׁ וְיַעְלָם וְקֹרַח ׃. Status: YELLOW.\n\n### YELLOW 37 — Synowie Elifaza (werset trzydziesty szósty)\nPropozycja: „Synowie Elifaza: Teman, Omar, Cefi, Gatam, Kenaz, Timna i Amalek.” (rekomenduję). Alternatywa: „A synowie Elifaza: Teman, Omar, Cefi, Gatam, Kenaz, Timna i Amalek.”. Uzasadnienie: בְּנֵי אֱלִיפָז תֵּימָן וְאוֹמָר צְפִי וְגַעְתָּם קְנַז וְתִמְנָע וַעֲמָלֵק ׃. Status: YELLOW.\n\n### YELLOW 38 — Synowie Reuela (werset trzydziesty siódmy)\nPropozycja: „Synowie Reuela: Nachat, Zerach, Szamma i Mizza.” (rekomenduję). Alternatywa: „A synowie Reuela: Nachat, Zerach, Szamma i Mizza.”. Uzasadnienie: בְּנֵי רְעוּאֵל נַחַת זֶרַח שַׁמָּה וּמִזָּה ׃. Status: YELLOW.\n\n### YELLOW 39 — Synowie Seira (werset trzydziesty ósmy)\nPropozycja: „Synowie Seira: Lotan, Szobal, Sybeon, Ana, Diszon, Ecer i Diszan.” (rekomenduję). Alternatywa: „A synowie Seira: Lotan, Szobal, Sybeon, Ana, Diszon, Ecer i Diszan.”. Uzasadnienie: וּבְנֵי שֵׂעִיר לוֹטָן וְשׁוֹבָל וְצִבְעוֹן וַעֲנָה וְדִישֹׁן וְאֵצֶר וְדִישָׁן ׃. Status: YELLOW.\n\n### YELLOW 40 — Synowie Lotana (werset trzydziesty dziewiąty)\nPropozycja: „Synowie Lotana: Chori i Homam; a siostrą Lotana była Timna.” (rekomenduję). Alternatywa: „A synowie Lotana: Chori i Homam; a siostrą Lotana była Timna.”. Uzasadnienie: וּבְנֵי לוֹטָן חֹרִי וְהוֹמָם וַאֲחוֹת לוֹטָן תִּמְנָע ׃. Status: YELLOW.\n\n### YELLOW 41 — Synowie Szobala (werset czterdziesty)\nPropozycja: „Synowie Szobala: Aljan, Manachat, Eibal, Szefi i Onam; a synowie Sybeona: Ajja i Ana.” (rekomenduję). Alternatywa: „A synowie Szobala: Aljan, Manachat, Eibal, Szefi i Onam; a synowie Sybeona: Ajja i Ana.”. Uzasadnienie: בְּנֵי שׁוֹבָל עַלְיָן וּמָנַחַת וְעֵיבָל שְׁפִי וְאוֹנָם וּבְנֵי צִבְעוֹן אַיָּה וַעֲנָה ׃. Status: YELLOW.\n\n### YELLOW 42 — Synowie Any (werset czterdziesty pierwszy)\nPropozycja: „Synowie Any: Diszon; a synowie Diszona: Chamran, Eszban, Jitran i Keran.” (rekomenduję). Alternatywa: „A synowie Any: Diszon; a synowie Diszona: Chamran, Eszban, Jitran i Keran.”. Uzasadnienie: בְּנֵי עֲנָה דִּישׁוֹן וּבְנֵי דִישׁוֹן חַמְרָן וְאֶשְׁבָּן וְיִתְרָן וּכְרָן ׃. Status: YELLOW.\n\n### YELLOW 43 — Synowie Ecera (werset czterdziesty drugi)\nPropozycja: „Synowie Ecera: Bilhan, Zaawan i Jaakan; synowie Diszana: Uc i Aran.” (rekomenduję). Alternatywa: „A synowie Ecera: Bilhan, Zaawan i Jaakan; synowie Diszana: Uc i Aran.”. Uzasadnienie: בְּנֵי־ אֵצֶר בִּלְהָן וְזַעֲוָן יַעֲקָן בְּנֵי דִישׁוֹן עוּץ וַאֲרָן ׃. Status: YELLOW.\n\n### YELLOW 44 — Oto królowie, którzy królowali w ziemi Edomu, zanim królował król… (werset czterdziesty trzeci)\nPropozycja: „Oto królowie, którzy królowali w ziemi Edomu, zanim królował król nad synami Izraela: Bela, syn Beora, a imię jego miasta Dinhaba.” (rekomenduję). Alternatywa: „Oto królowie, którzy królowali w ziemi Edomu, zanim panował jako król król nad synami Izraela: Bela, syn Beora, a imię jego miasta Dinhaba.”. Uzasadnienie: וְאֵלֶּה הַמְּלָכִים אֲשֶׁר מָלְכוּ בְּאֶרֶץ אֱדוֹם לִפְנֵי מְלָךְ־ מֶלֶךְ לִבְנֵי יִשְׂרָאֵל בֶּלַע בֶּן־ בְּעוֹר וְשֵׁם עִירוֹ דִּנְהָבָה ׃. Status: YELLOW.\n\n### YELLOW 45 — Bela umarł, a po nim królował Jobab, syn Zeracha, z Bosry. (werset czterdziesty czwarty)\nPropozycja: „Bela umarł, a po nim królował Jobab, syn Zeracha, z Bosry.” (rekomenduję). Alternatywa: „Bela zmarł, a po nim królował Jobab, syn Zeracha, z Bosry.”. Uzasadnienie: וַיָּמָת בָּלַע וַיִּמְלֹךְ תַּחְתָּיו יוֹבָב בֶּן־ זֶרַח מִבָּצְרָה ׃. Status: YELLOW.\n\n### YELLOW 46 — Jobab umarł, a po nim królował Chuszam z ziemi Temanitów. (werset czterdziesty piąty)\nPropozycja: „Jobab umarł, a po nim królował Chuszam z ziemi Temanitów.” (rekomenduję). Alternatywa: „Jobab zmarł, a po nim królował Chuszam z ziemi Temanitów.”. Uzasadnienie: וַיָּמָת יוֹבָב וַיִּמְלֹךְ תַּחְתָּיו חוּשָׁם מֵאֶרֶץ הַתֵּימָנִי ׃. Status: YELLOW.\n\n### YELLOW 47 — Ketiw/qere עיות / עֲוִֽית (werset czterdziesty szósty)\nPropozycja: za qere „Awit” (rekomenduję). Alternatywa: za ketiw עיות w zapisie spółgłoskowym bez samogłosek qere. Uzasadnienie: ketiw עיות, qere עֲוִֽית; Przekład za qere, ketiw zachowane w warstwie Oryginał. Status: YELLOW.\n\n### YELLOW 48 — Chuszam umarł, a po nim królował Hadad, syn Bedada, który pobił… (werset czterdziesty szósty)\nPropozycja: „Chuszam umarł, a po nim królował Hadad, syn Bedada, który pobił Midiana na polu Moabu, a imię jego miasta Awit.” (rekomenduję). Alternatywa: „Chuszam zmarł, a po nim królował Hadad, syn Bedada, który pobił Midiana na polu Moabu, a imię jego miasta Awit.”. Uzasadnienie: וַיָּמָת חוּשָׁם וַיִּמְלֹךְ תַּחְתָּיו הֲדַד בֶּן־ בְּדַד הַמַּכֶּה אֶת־ מִדְיָן בִּשְׂדֵה מוֹאָב וְשֵׁם עִירוֹ עיות ׃. Status: YELLOW.\n\n### YELLOW 49 — Hadad umarł, a po nim królował Samla z Masreki. (werset czterdziesty siódmy)\nPropozycja: „Hadad umarł, a po nim królował Samla z Masreki.” (rekomenduję). Alternatywa: „Hadad zmarł, a po nim królował Samla z Masreki.”. Uzasadnienie: וַיָּמָת הֲדָד וַיִּמְלֹךְ תַּחְתָּיו שַׂמְלָה מִמַּשְׂרֵקָה ׃. Status: YELLOW.\n\n### YELLOW 50 — Samla umarł, a po nim królował Szaul z Rechowot nad Rzeką. (werset czterdziesty ósmy)\nPropozycja: „Samla umarł, a po nim królował Szaul z Rechowot nad Rzeką.” (rekomenduję). Alternatywa: „Samla zmarł, a po nim królował Szaul z Rechowot nad Rzeką.”. Uzasadnienie: וַיָּמָת שַׂמְלָה וַיִּמְלֹךְ תַּחְתָּיו שָׁאוּל מֵרְחֹבוֹת הַנָּהָר ׃. Status: YELLOW.\n\n### YELLOW 51 — Szaul umarł, a po nim królował Baal-Chanan, syn Akbora. (werset czterdziesty dziewiąty)\nPropozycja: „Szaul umarł, a po nim królował Baal-Chanan, syn Akbora.” (rekomenduję). Alternatywa: „Szaul zmarł, a po nim królował Baal-Chanan, syn Akbora.”. Uzasadnienie: וַיָּמָת שָׁאוּל וַיִּמְלֹךְ תַּחְתָּיו בַּעַל חָנָן בֶּן־ עַכְבּוֹר ׃. Status: YELLOW.\n\n### YELLOW 52 — Baal-Chanan umarł, a po nim królował Hadad, a imię jego miasta Pai (werset pięćdziesiąty)\nPropozycja: „Baal-Chanan umarł, a po nim królował Hadad, a imię jego miasta Pai; a imię jego żony Mehetabel, córka Matreda, córki Me-Zahawa.” (rekomenduję). Alternatywa: „Baal-Chanan zmarł, a po nim królował Hadad, a imię jego miasta Pai; a imię jego żony Mehetabel, córka Matreda, córki Me-Zahawa.”. Uzasadnienie: וַיָּמָת בַּעַל חָנָן וַיִּמְלֹךְ תַּחְתָּיו הֲדַד וְשֵׁם עִירוֹ פָּעִי וְשֵׁם אִשְׁתּוֹ מְהֵיטַבְאֵל בַּת־ מַטְרֵד בַּת מֵי זָהָב ׃. Status: YELLOW.\n\n### YELLOW 53 — Ketiw/qere עליה / עַֽלְוָ֖ה (werset pięćdziesiąty pierwszy)\nPropozycja: za qere „Alwa” (rekomenduję). Alternatywa: za ketiw עליה w zapisie spółgłoskowym bez samogłosek qere. Uzasadnienie: ketiw עליה, qere עַֽלְוָ֖ה; Przekład za qere, ketiw zachowane w warstwie Oryginał. Status: YELLOW.\n\n### YELLOW 54 — Hadad umarł. Naczelnicy Edomu byli (werset pięćdziesiąty pierwszy)\nPropozycja: „Hadad umarł. Naczelnicy Edomu byli: naczelnik Timna, naczelnik Alwa, naczelnik Jetet,” (rekomenduję). Alternatywa: „Hadad zmarł. Naczelnicy Edomu byli: naczelnik Timna, naczelnik Alwa, naczelnik Jetet,”. Uzasadnienie: וַיָּמָת הֲדָד וַיִּהְיוּ אַלּוּפֵי אֱדוֹם אַלּוּף תִּמְנָע אַלּוּף עליה אַלּוּף יְתֵת ׃. Status: YELLOW.\n\n### YELLOW 55 — naczelnik Oholibama, naczelnik Ela, naczelnik Pinon (werset pięćdziesiąty drugi)\nPropozycja: „naczelnik Oholibama, naczelnik Ela, naczelnik Pinon,” (rekomenduję). Alternatywa: „wódz rodu Oholibama, naczelnik Ela, naczelnik Pinon,”. Uzasadnienie: אַלּוּף אָהֳלִיבָמָה אַלּוּף אֵלָה אַלּוּף פִּינֹן ׃. Status: YELLOW.\n\n### YELLOW 56 — naczelnik Kenaz, naczelnik Teman, naczelnik Mibcar (werset pięćdziesiąty trzeci)\nPropozycja: „naczelnik Kenaz, naczelnik Teman, naczelnik Mibcar,” (rekomenduję). Alternatywa: „wódz rodu Kenaz, naczelnik Teman, naczelnik Mibcar,”. Uzasadnienie: אַלּוּף קְנַז אַלּוּף תֵּימָן אַלּוּף מִבְצָר ׃. Status: YELLOW.\n\n### YELLOW 57 — naczelnik Magdiel, naczelnik Iram. Oto naczelnicy Edomu. (werset pięćdziesiąty czwarty)\nPropozycja: „naczelnik Magdiel, naczelnik Iram. Oto naczelnicy Edomu.” (rekomenduję). Alternatywa: „wódz rodu Magdiel, naczelnik Iram. Oto naczelnicy Edomu.”. Uzasadnienie: אַלּוּף מַגְדִּיאֵל אַלּוּף עִירָם אֵלֶּה אַלּוּפֵי אֱדוֹם ׃. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapisy ketiw/qere odnotowane w warstwach Oryginału i Głębi oraz na kartach decyzji."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.1CH.1",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział jest niemal samą listą imion, a jednak prowadzi od Adama aż do Abrahama i dalej, do Ezawa i królów Edomu. Żadne imię nie stoi tu samo: każde jest ogniwem łańcucha, który Bóg prowadzi przez pokolenia.\n\nPytania: Czy widzę swoje życie jako ogniwo dłuższej historii, czy tylko jako osobny epizod? Które imię z własnej rodziny powinienem dziś wypowiedzieć z wdzięcznością?\n\nGest na dziś: zapisz imiona trzech pokoleń swojej rodziny i podziękuj Bogu za każde z nich.\n\nModlitwa: PANIE, Boże Abrahama, dziękuję Ci, że prowadzisz historię przez pokolenia; ucz mnie wiernie nieść swoje ogniwo. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
