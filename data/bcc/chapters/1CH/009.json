@@ -1,0 +1,645 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "1CH",
+  "slug": "1-kronik",
+  "bookName": "Pierwsza Księga Kronik",
+  "shortRef": "1 Krn 9",
+  "chapter": 9,
+  "chapterTitle": "Pierwsza Księga Kronik — Rozdział 9",
+  "expectedVerseCount": 44,
+  "edition": "bcc-pl",
+  "revision": "0.33.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-1CH3-12"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/1-kronik/9/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Spisany Izrael i mieszkańcy Jerozolimy",
+      "startVerse": 1,
+      "endVerse": 9
+    },
+    {
+      "title": "Kapłani",
+      "startVerse": 10,
+      "endVerse": 13
+    },
+    {
+      "title": "Lewici",
+      "startVerse": 14,
+      "endVerse": 16
+    },
+    {
+      "title": "Odźwierni i służba domu Bożego",
+      "startVerse": 17,
+      "endVerse": 34
+    },
+    {
+      "title": "Dom Saula w Gibeonie",
+      "startVerse": 35,
+      "endVerse": 44
+    }
+  ],
+  "verses": [
+    {
+      "id": "1CH.9.1",
+      "number": 1,
+      "text": "Cały Izrael został spisany w rodowodach, a oto są zapisani w Księdze królów Izraela. Juda został uprowadzony do Babilonu z powodu swojego wiarołomstwa.",
+      "sourceRefs": [
+        "orig.1CH.9.1"
+      ]
+    },
+    {
+      "id": "1CH.9.2",
+      "number": 2,
+      "text": "Pierwsi mieszkańcy, którzy osiedli w swojej posiadłości, w swoich miastach: Izrael, kapłani, Lewici i netinici.",
+      "sourceRefs": [
+        "orig.1CH.9.2"
+      ]
+    },
+    {
+      "id": "1CH.9.3",
+      "number": 3,
+      "text": "W Jerozolimie mieszkali spośród synów Judy, spośród synów Beniamina oraz spośród synów Efraima i Manassesa:",
+      "sourceRefs": [
+        "orig.1CH.9.3"
+      ]
+    },
+    {
+      "id": "1CH.9.4",
+      "number": 4,
+      "text": "Utaj, syn Ammihuda, syna Omriego, syna Imriego, syna Baniego, spośród synów Pereca, syna Judy.",
+      "sourceRefs": [
+        "orig.1CH.9.4"
+      ]
+    },
+    {
+      "id": "1CH.9.5",
+      "number": 5,
+      "text": "Spośród Szilonitów: Asajasz, pierworodny, i jego synowie.",
+      "sourceRefs": [
+        "orig.1CH.9.5"
+      ]
+    },
+    {
+      "id": "1CH.9.6",
+      "number": 6,
+      "text": "Spośród synów Zeracha: Jeuel i ich bracia — sześciuset dziewięćdziesięciu.",
+      "sourceRefs": [
+        "orig.1CH.9.6"
+      ]
+    },
+    {
+      "id": "1CH.9.7",
+      "number": 7,
+      "text": "Spośród synów Beniamina: Sallu, syn Meszullama, syna Hodawjasza, syna Hasenuy.",
+      "sourceRefs": [
+        "orig.1CH.9.7"
+      ]
+    },
+    {
+      "id": "1CH.9.8",
+      "number": 8,
+      "text": "Jibnejasz, syn Jerochama; Ela, syn Uzziego, syna Mikriego; i Meszullam, syn Szefatjasza, syna Reuela, syna Jibnijjasza.",
+      "sourceRefs": [
+        "orig.1CH.9.8"
+      ]
+    },
+    {
+      "id": "1CH.9.9",
+      "number": 9,
+      "text": "Ich bracia według ich rodowodów: dziewięciuset pięćdziesięciu sześciu. Ci wszyscy mężowie byli głowami ojców dla domu swoich ojców.",
+      "sourceRefs": [
+        "orig.1CH.9.9"
+      ]
+    },
+    {
+      "id": "1CH.9.10",
+      "number": 10,
+      "text": "Spośród kapłanów: Jedajasz, Jehojarib i Jakin;",
+      "sourceRefs": [
+        "orig.1CH.9.10"
+      ]
+    },
+    {
+      "id": "1CH.9.11",
+      "number": 11,
+      "text": "Azariasz, syn Chilkijjasza, syna Meszullama, syna Cadoka, syna Merajota, syna Achituba, przełożony domu Bożego;",
+      "sourceRefs": [
+        "orig.1CH.9.11"
+      ]
+    },
+    {
+      "id": "1CH.9.12",
+      "number": 12,
+      "text": "Adajasz, syn Jerochama, syna Paszchura, syna Malkijjasza; i Maasaj, syn Adiela, syna Jachzery, syna Meszullama, syna Meszillemita, syna Immera;",
+      "sourceRefs": [
+        "orig.1CH.9.12"
+      ]
+    },
+    {
+      "id": "1CH.9.13",
+      "number": 13,
+      "text": "oraz ich bracia, głowy domu swoich ojców: tysiąc siedmiuset sześćdziesięciu, dzielni mężowie do pracy służby w domu Bożym.",
+      "sourceRefs": [
+        "orig.1CH.9.13"
+      ]
+    },
+    {
+      "id": "1CH.9.14",
+      "number": 14,
+      "text": "Spośród Lewitów: Szemajasz, syn Chaszuba, syna Azrikama, syna Chaszabjasza, spośród synów Merariego;",
+      "sourceRefs": [
+        "orig.1CH.9.14"
+      ]
+    },
+    {
+      "id": "1CH.9.15",
+      "number": 15,
+      "text": "Bakbakkar, Cheresz i Galal; oraz Mattanjasz, syn Miki, syna Zikriego, syna Asafa;",
+      "sourceRefs": [
+        "orig.1CH.9.15"
+      ]
+    },
+    {
+      "id": "1CH.9.16",
+      "number": 16,
+      "text": "Obadiasz, syn Szemajasza, syna Galala, syna Jedutuna; i Berekjasz, syn Asy, syna Elkany, mieszkający w osiedlach Netofatytów.",
+      "sourceRefs": [
+        "orig.1CH.9.16"
+      ]
+    },
+    {
+      "id": "1CH.9.17",
+      "number": 17,
+      "text": "Odźwierni: Szallum, Akkub, Talmon i Achiman oraz ich bracia; Szallum był głową.",
+      "sourceRefs": [
+        "orig.1CH.9.17"
+      ]
+    },
+    {
+      "id": "1CH.9.18",
+      "number": 18,
+      "text": "Aż dotąd przy bramie króla, na wschód; oni byli odźwiernymi obozów synów Lewiego.",
+      "sourceRefs": [
+        "orig.1CH.9.18"
+      ]
+    },
+    {
+      "id": "1CH.9.19",
+      "number": 19,
+      "text": "Szallum, syn Korego, syna Ebjasafa, syna Koracha, i jego bracia z domu jego ojca, Korachyci, byli nad pracą służby, stróżami progów namiotu; a ich ojcowie byli nad obozem PANA, stróżami wejścia.",
+      "sourceRefs": [
+        "orig.1CH.9.19"
+      ]
+    },
+    {
+      "id": "1CH.9.20",
+      "number": 20,
+      "text": "Pinechas, syn Eleazara, był wcześniej przełożonym nad nimi; PAN był z nim.",
+      "sourceRefs": [
+        "orig.1CH.9.20"
+      ]
+    },
+    {
+      "id": "1CH.9.21",
+      "number": 21,
+      "text": "Zachariasz, syn Meszelemjasza, był odźwiernym wejścia do namiotu zgromadzenia.",
+      "sourceRefs": [
+        "orig.1CH.9.21"
+      ]
+    },
+    {
+      "id": "1CH.9.22",
+      "number": 22,
+      "text": "Wszystkich wybranych na odźwiernych progów było dwustu dwunastu; oni w swoich osiedlach byli spisani w rodowodach. Ich ustanowili Dawid i Samuel, widzący, w ich wierności.",
+      "sourceRefs": [
+        "orig.1CH.9.22"
+      ]
+    },
+    {
+      "id": "1CH.9.23",
+      "number": 23,
+      "text": "Oni i ich synowie byli przy bramach domu PANA, domu namiotu, na strażach.",
+      "sourceRefs": [
+        "orig.1CH.9.23"
+      ]
+    },
+    {
+      "id": "1CH.9.24",
+      "number": 24,
+      "text": "Odźwierni byli na czterech stronach: wschód, zachód, północ i południe.",
+      "sourceRefs": [
+        "orig.1CH.9.24"
+      ]
+    },
+    {
+      "id": "1CH.9.25",
+      "number": 25,
+      "text": "Ich bracia w swoich osiedlach mieli przychodzić co siedem dni, od czasu do czasu, wraz z nimi.",
+      "sourceRefs": [
+        "orig.1CH.9.25"
+      ]
+    },
+    {
+      "id": "1CH.9.26",
+      "number": 26,
+      "text": "Bo w wierności byli czterej dzielni odźwierni; oni, Lewici, byli nad komnatami i nad skarbcami domu Bożego.",
+      "sourceRefs": [
+        "orig.1CH.9.26"
+      ]
+    },
+    {
+      "id": "1CH.9.27",
+      "number": 27,
+      "text": "Nocowali wokół domu Bożego, bo na nich spoczywała straż i oni byli nad kluczem, co rano.",
+      "sourceRefs": [
+        "orig.1CH.9.27"
+      ]
+    },
+    {
+      "id": "1CH.9.28",
+      "number": 28,
+      "text": "Niektórzy z nich byli nad naczyniami służby, bo wnoszono je według liczby i wynoszono według liczby.",
+      "sourceRefs": [
+        "orig.1CH.9.28"
+      ]
+    },
+    {
+      "id": "1CH.9.29",
+      "number": 29,
+      "text": "Niektórzy z nich byli wyznaczeni nad naczyniami, nad wszystkimi naczyniami świętymi oraz nad mąką, winem, oliwą, kadzidłem i wonnościami.",
+      "sourceRefs": [
+        "orig.1CH.9.29"
+      ]
+    },
+    {
+      "id": "1CH.9.30",
+      "number": 30,
+      "text": "Niektórzy spośród synów kapłanów sporządzali maść z wonności.",
+      "sourceRefs": [
+        "orig.1CH.9.30"
+      ]
+    },
+    {
+      "id": "1CH.9.31",
+      "number": 31,
+      "text": "Mattitjasz spośród Lewitów, pierworodny Szalluma Korachyty, w wierności był nad wypiekiem placków.",
+      "sourceRefs": [
+        "orig.1CH.9.31"
+      ]
+    },
+    {
+      "id": "1CH.9.32",
+      "number": 32,
+      "text": "Niektórzy spośród synów Kehatytów, spośród ich braci, byli nad chlebem pokładnym, aby przygotowywać go szabat za szabatem.",
+      "sourceRefs": [
+        "orig.1CH.9.32"
+      ]
+    },
+    {
+      "id": "1CH.9.33",
+      "number": 33,
+      "text": "Ci śpiewacy, głowy ojców Lewitów, w komnatach byli wolni od innych zajęć, bo dniem i nocą spoczywała na nich praca.",
+      "sourceRefs": [
+        "orig.1CH.9.33"
+      ]
+    },
+    {
+      "id": "1CH.9.34",
+      "number": 34,
+      "text": "Ci byli głowami ojców Lewitów według swoich rodowodów, głowami; ci mieszkali w Jerozolimie.",
+      "sourceRefs": [
+        "orig.1CH.9.34"
+      ]
+    },
+    {
+      "id": "1CH.9.35",
+      "number": 35,
+      "text": "W Gibeonie mieszkali: ojciec Gibeonu, Jeiel, a imię jego żony — Maaka;",
+      "sourceRefs": [
+        "orig.1CH.9.35"
+      ]
+    },
+    {
+      "id": "1CH.9.36",
+      "number": 36,
+      "text": "jego pierworodny syn Abdon, oraz Cur, Kisz, Baal, Ner i Nadab,",
+      "sourceRefs": [
+        "orig.1CH.9.36"
+      ]
+    },
+    {
+      "id": "1CH.9.37",
+      "number": 37,
+      "text": "Gedor, Achjo, Zachariasz i Miklot.",
+      "sourceRefs": [
+        "orig.1CH.9.37"
+      ]
+    },
+    {
+      "id": "1CH.9.38",
+      "number": 38,
+      "text": "Miklot spłodził Szimeama; oni także mieszkali naprzeciw swoich braci w Jerozolimie wraz ze swoimi braćmi.",
+      "sourceRefs": [
+        "orig.1CH.9.38"
+      ]
+    },
+    {
+      "id": "1CH.9.39",
+      "number": 39,
+      "text": "Ner spłodził Kisza, Kisz spłodził Saula, a Saul spłodził Jonatana, Malkiszue, Abinadaba i Eszbaala.",
+      "sourceRefs": [
+        "orig.1CH.9.39"
+      ]
+    },
+    {
+      "id": "1CH.9.40",
+      "number": 40,
+      "text": "Syn Jonatana: Meribbaal; Meribbaal spłodził Mikę.",
+      "sourceRefs": [
+        "orig.1CH.9.40"
+      ]
+    },
+    {
+      "id": "1CH.9.41",
+      "number": 41,
+      "text": "Synowie Miki: Piton, Melek i Tachrea.",
+      "sourceRefs": [
+        "orig.1CH.9.41"
+      ]
+    },
+    {
+      "id": "1CH.9.42",
+      "number": 42,
+      "text": "Achaz spłodził Jaarę; Jaara spłodził Alemeta, Azmaweta i Zimriego; a Zimri spłodził Moce.",
+      "sourceRefs": [
+        "orig.1CH.9.42"
+      ]
+    },
+    {
+      "id": "1CH.9.43",
+      "number": 43,
+      "text": "Moca spłodził Bineę; Refajasz był jego synem, Eleasa jego synem, Acel jego synem.",
+      "sourceRefs": [
+        "orig.1CH.9.43"
+      ]
+    },
+    {
+      "id": "1CH.9.44",
+      "number": 44,
+      "text": "Acel miał sześciu synów, a oto ich imiona: Azrikam, Bochru, Iszmael, Szearjasz, Obadiasz i Chanan. Ci byli synami Acela.",
+      "sourceRefs": [
+        "orig.1CH.9.44"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.1CH.9.1",
+      "verseNumber": 1,
+      "text": "וְ/כָל־ יִשְׂרָאֵל֙ הִתְיַחְשׂ֔וּ וְ/הִנָּ֣/ם כְּתוּבִ֔ים עַל־ סֵ֖פֶר מַלְכֵ֣י יִשְׂרָאֵ֑ל וִ/יהוּדָ֛ה הָגְל֥וּ לְ/בָבֶ֖ל בְּ/מַעֲלָֽ/ם ׃ Lematy: וְ/כָל (3605); יִשְׂרָאֵל֙ (3478); הִתְיַחְשׂ֔וּ (3187); וְ/הִנָּ֣/ם (2009); כְּתוּבִ֔ים (3789); עַל (5921); סֵ֖פֶר (5612); מַלְכֵ֣י (4428); יִשְׂרָאֵ֑ל (3478); וִ/יהוּדָ֛ה (3063); הָגְל֥וּ (1540); לְ/בָבֶ֖ל (894); בְּ/מַעֲלָֽ/ם (4604)."
+    },
+    {
+      "id": "orig.1CH.9.2",
+      "verseNumber": 2,
+      "text": "וְ/הַ/יּוֹשְׁבִים֙ הָ/רִ֣אשֹׁנִ֔ים אֲשֶׁ֥ר בַּ/אֲחֻזָּתָ֖/ם בְּ/עָרֵי/הֶ֑ם יִשְׂרָאֵל֙ הַ/כֹּ֣הֲנִ֔ים הַ/לְוִיִּ֖ם וְ/הַ/נְּתִינִֽים ׃ Lematy: וְ/הַ/יּוֹשְׁבִים֙ (3427); הָ/רִ֣אשֹׁנִ֔ים (7223); אֲשֶׁ֥ר (834); בַּ/אֲחֻזָּתָ֖/ם (272); בְּ/עָרֵי/הֶ֑ם (5892); יִשְׂרָאֵל֙ (3478); הַ/כֹּ֣הֲנִ֔ים (3548); הַ/לְוִיִּ֖ם (3881); וְ/הַ/נְּתִינִֽים (5411)."
+    },
+    {
+      "id": "orig.1CH.9.3",
+      "verseNumber": 3,
+      "text": "וּ/בִ/ירוּשָׁלִַ֨ם֙ יָשְׁב֔וּ מִן־ בְּנֵ֥י יְהוּדָ֖ה וּ/מִן־ בְּנֵ֣י בִנְיָמִ֑ן וּ/מִן־ בְּנֵ֥י אֶפְרַ֖יִם וּ/מְנַשֶּֽׁה ׃ Lematy: וּ/בִ/ירוּשָׁלִַ֨ם֙ (3389); יָשְׁב֔וּ (3427); מִן (4480); בְּנֵ֥י (1121); יְהוּדָ֖ה (3063); וּ/מִן (4480); בְּנֵ֣י (1121); בִנְיָמִ֑ן (1144); וּ/מִן (4480); בְּנֵ֥י (1121); אֶפְרַ֖יִם (669); וּ/מְנַשֶּֽׁה (4519)."
+    },
+    {
+      "id": "orig.1CH.9.4",
+      "verseNumber": 4,
+      "text": "עוּתַ֨י בֶּן־ עַמִּיה֤וּד בֶּן־ עָמְרִי֙ בֶּן־ אִמְרִ֣י בֶן־ בני/מן־ בְּנֵי־ פֶ֖רֶץ בֶּן־ יְהוּדָֽה ׃ Lematy: עוּתַ֨י (5793); בֶּן (1121); עַמִּיה֤וּד (5989); בֶּן (1121); עָמְרִי֙ (6018); בֶּן (1121); אִמְרִ֣י (566); בֶן (1121); בני/מן (1144); בְּנֵי (1121); פֶ֖רֶץ (6557); בֶּן (1121); יְהוּדָֽה (3063)."
+    },
+    {
+      "id": "orig.1CH.9.5",
+      "verseNumber": 5,
+      "text": "וּ/מִן־ הַ/שִּׁ֣ילוֹנִ֔י עֲשָׂיָ֥ה הַ/בְּכ֖וֹר וּ/בָנָֽי/ו ׃ Lematy: וּ/מִן (4480); הַ/שִּׁ֣ילוֹנִ֔י (7888); עֲשָׂיָ֥ה (6222); הַ/בְּכ֖וֹר (1060); וּ/בָנָֽי/ו (1121)."
+    },
+    {
+      "id": "orig.1CH.9.6",
+      "verseNumber": 6,
+      "text": "וּ/מִן־ בְּנֵי־ זֶ֖רַח יְעוּאֵ֑ל וַ/אֲחֵי/הֶ֖ם שֵׁשׁ־ מֵא֥וֹת וְ/תִשְׁעִֽים ׃ Lematy: וּ/מִן (4480); בְּנֵי (1121); זֶ֖רַח (2226); יְעוּאֵ֑ל (3262); וַ/אֲחֵי/הֶ֖ם (251); שֵׁשׁ (8337); מֵא֥וֹת (3967); וְ/תִשְׁעִֽים (8673)."
+    },
+    {
+      "id": "orig.1CH.9.7",
+      "verseNumber": 7,
+      "text": "וּ/מִן־ בְּנֵ֖י בִּנְיָמִ֑ן סַלּוּא֙ בֶּן־ מְשֻׁלָּ֔ם בֶּן־ הוֹדַוְיָ֖ה בֶּן־ הַ/סְּנֻאָֽה ׃ Lematy: וּ/מִן (4480); בְּנֵ֖י (1121); בִּנְיָמִ֑ן (1144); סַלּוּא֙ (5543); בֶּן (1121); מְשֻׁלָּ֔ם (4918); בֶּן (1121); הוֹדַוְיָ֖ה (1938); בֶּן (1121); הַ/סְּנֻאָֽה (5574)."
+    },
+    {
+      "id": "orig.1CH.9.8",
+      "verseNumber": 8,
+      "text": "וְ/יִבְנְיָה֙ בֶּן־ יְרֹחָ֔ם וְ/אֵלָ֥ה בֶן־ עֻזִּ֖י בֶּן־ מִכְרִ֑י וּ/מְשֻׁלָּם֙ בֶּן־ שְׁפַטְיָ֔ה בֶּן־ רְעוּאֵ֖ל בֶּן־ יִבְנִיָּֽה ׃ Lematy: וְ/יִבְנְיָה֙ (2997); בֶּן (1121); יְרֹחָ֔ם (3395); וְ/אֵלָ֥ה (425); בֶן (1121); עֻזִּ֖י (5813); בֶּן (1121); מִכְרִ֑י (4381); וּ/מְשֻׁלָּם֙ (4918); בֶּן (1121); שְׁפַטְיָ֔ה (8203); בֶּן (1121); רְעוּאֵ֖ל (7467); בֶּן (1121); יִבְנִיָּֽה (2998)."
+    },
+    {
+      "id": "orig.1CH.9.9",
+      "verseNumber": 9,
+      "text": "וַ/אֲחֵי/הֶם֙ לְ/תֹ֣לְדוֹתָ֔/ם תְּשַׁ֥ע מֵא֖וֹת וַ/חֲמִשִּׁ֣ים וְ/שִׁשָּׁ֑ה כָּל־ אֵ֣לֶּה אֲנָשִׁ֔ים רָאשֵׁ֥י אָב֖וֹת לְ/בֵ֥ית אֲבֹתֵי/הֶֽם ׃ Lematy: וַ/אֲחֵי/הֶם֙ (251); לְ/תֹ֣לְדוֹתָ֔/ם (8435); תְּשַׁ֥ע (8672); מֵא֖וֹת (3967); וַ/חֲמִשִּׁ֣ים (2572); וְ/שִׁשָּׁ֑ה (8337); כָּל (3605); אֵ֣לֶּה (428); אֲנָשִׁ֔ים (376); רָאשֵׁ֥י (7218); אָב֖וֹת (1); לְ/בֵ֥ית (1004); אֲבֹתֵי/הֶֽם (1)."
+    },
+    {
+      "id": "orig.1CH.9.10",
+      "verseNumber": 10,
+      "text": "וּ/מִן־ הַֽ/כֹּהֲנִ֑ים יְדַֽעְיָ֥ה וִ/יהוֹיָרִ֖יב וְ/יָכִֽין ׃ Lematy: וּ/מִן (4480); הַֽ/כֹּהֲנִ֑ים (3548); יְדַֽעְיָ֥ה (3048); וִ/יהוֹיָרִ֖יב (3080); וְ/יָכִֽין (3199)."
+    },
+    {
+      "id": "orig.1CH.9.11",
+      "verseNumber": 11,
+      "text": "וַ/עֲזַרְיָ֨ה בֶן־ חִלְקִיָּ֜ה בֶּן־ מְשֻׁלָּ֣ם בֶּן־ צָד֗וֹק בֶּן־ מְרָיוֹת֙ בֶּן־ אֲחִיט֔וּב נְגִ֖יד בֵּ֥ית הָ/אֱלֹהִֽים ׃ Lematy: וַ/עֲזַרְיָ֨ה (5838); בֶן (1121); חִלְקִיָּ֜ה (2518); בֶּן (1121); מְשֻׁלָּ֣ם (4918); בֶּן (1121); צָד֗וֹק (6659); בֶּן (1121); מְרָיוֹת֙ (4812); בֶּן (1121); אֲחִיט֔וּב (285); נְגִ֖יד (5057); בֵּ֥ית (1004); הָ/אֱלֹהִֽים (430)."
+    },
+    {
+      "id": "orig.1CH.9.12",
+      "verseNumber": 12,
+      "text": "וַ/עֲדָיָה֙ בֶּן־ יְרֹחָ֔ם בֶּן־ פַּשְׁח֖וּר בֶּן־ מַלְכִּיָּ֑ה וּ/מַעְשַׂ֨י בֶּן־ עֲדִיאֵ֧ל בֶּן־ יַחְזֵ֛רָה בֶּן־ מְשֻׁלָּ֥ם בֶּן־ מְשִׁלֵּמִ֖ית בֶּן־ אִמֵּֽר ׃ Lematy: וַ/עֲדָיָה֙ (5718); בֶּן (1121); יְרֹחָ֔ם (3395); בֶּן (1121); פַּשְׁח֖וּר (6583); בֶּן (1121); מַלְכִּיָּ֑ה (4441); וּ/מַעְשַׂ֨י (4640); בֶּן (1121); עֲדִיאֵ֧ל (5717); בֶּן (1121); יַחְזֵ֛רָה (3170); בֶּן (1121); מְשֻׁלָּ֥ם (4918); בֶּן (1121); מְשִׁלֵּמִ֖ית (4921); בֶּן (1121); אִמֵּֽר (564)."
+    },
+    {
+      "id": "orig.1CH.9.13",
+      "verseNumber": 13,
+      "text": "וַ/אֲחֵי/הֶ֗ם רָאשִׁים֙ לְ/בֵ֣ית אֲבוֹתָ֔/ם אֶ֕לֶף וּ/שְׁבַ֥ע מֵא֖וֹת וְ/שִׁשִּׁ֑ים גִּבּ֣וֹרֵי חֵ֔יל מְלֶ֖אכֶת עֲבוֹדַ֥ת בֵּית־ הָ/אֱלֹהִֽים ׃ Lematy: וַ/אֲחֵי/הֶ֗ם (251); רָאשִׁים֙ (7218); לְ/בֵ֣ית (1004); אֲבוֹתָ֔/ם (1); אֶ֕לֶף (505); וּ/שְׁבַ֥ע (7651); מֵא֖וֹת (3967); וְ/שִׁשִּׁ֑ים (8346); גִּבּ֣וֹרֵי (1368); חֵ֔יל (2428); מְלֶ֖אכֶת (4399); עֲבוֹדַ֥ת (5656); בֵּית (1004); הָ/אֱלֹהִֽים (430)."
+    },
+    {
+      "id": "orig.1CH.9.14",
+      "verseNumber": 14,
+      "text": "וּ/מִֽן־ הַ/לְוִיִּ֑ם שְׁמַֽעְיָ֧ה בֶן־ חַשּׁ֛וּב בֶּן־ עַזְרִיקָ֥ם בֶּן־ חֲשַׁבְיָ֖ה מִן־ בְּנֵ֥י מְרָרִֽי ׃ Lematy: וּ/מִֽן (4480); הַ/לְוִיִּ֑ם (3881); שְׁמַֽעְיָ֧ה (8098); בֶן (1121); חַשּׁ֛וּב (2815); בֶּן (1121); עַזְרִיקָ֥ם (5840); בֶּן (1121); חֲשַׁבְיָ֖ה (2811); מִן (4480); בְּנֵ֥י (1121); מְרָרִֽי (4847)."
+    },
+    {
+      "id": "orig.1CH.9.15",
+      "verseNumber": 15,
+      "text": "וּ/בַקְבַּקַּ֥ר חֶ֖רֶשׁ וְ/גָלָ֑ל וּ/מַתַּנְיָה֙ בֶּן־ מִיכָ֔א בֶּן־ זִכְרִ֖י בֶּן־ אָסָֽף ׃ Lematy: וּ/בַקְבַּקַּ֥ר (1230); חֶ֖רֶשׁ (2792); וְ/גָלָ֑ל (1559); וּ/מַתַּנְיָה֙ (4983); בֶּן (1121); מִיכָ֔א (4316); בֶּן (1121); זִכְרִ֖י (2147); בֶּן (1121); אָסָֽף (623)."
+    },
+    {
+      "id": "orig.1CH.9.16",
+      "verseNumber": 16,
+      "text": "וְ/עֹבַדְיָה֙ בֶּֽן־ שְׁמַֽעְיָ֔ה בֶּן־ גָּלָ֖ל בֶּן־ יְדוּת֑וּן וּ/בֶרֶכְיָ֤ה בֶן־ אָסָא֙ בֶּן־ אֶלְקָנָ֔ה הַ/יּוֹשֵׁ֖ב בְּ/חַצְרֵ֥י נְטוֹפָתִֽי ׃ Lematy: וְ/עֹבַדְיָה֙ (5662); בֶּֽן (1121); שְׁמַֽעְיָ֔ה (8098); בֶּן (1121); גָּלָ֖ל (1559); בֶּן (1121); יְדוּת֑וּן (3038); וּ/בֶרֶכְיָ֤ה (1296); בֶן (1121); אָסָא֙ (609); בֶּן (1121); אֶלְקָנָ֔ה (511); הַ/יּוֹשֵׁ֖ב (3427); בְּ/חַצְרֵ֥י (2691); נְטוֹפָתִֽי (5200)."
+    },
+    {
+      "id": "orig.1CH.9.17",
+      "verseNumber": 17,
+      "text": "וְ/הַ/שֹּׁעֲרִים֙ שַׁלּ֣וּם וְ/עַקּ֔וּב וְ/טַלְמֹ֖ן וַ/אֲחִימָ֑ן וַ/אֲחִי/הֶ֥ם שַׁלּ֖וּם הָ/רֹֽאשׁ ׃ Lematy: וְ/הַ/שֹּׁעֲרִים֙ (7778); שַׁלּ֣וּם (7967); וְ/עַקּ֔וּב (6126); וְ/טַלְמֹ֖ן (2929); וַ/אֲחִימָ֑ן (289); וַ/אֲחִי/הֶ֥ם (251); שַׁלּ֖וּם (7967); הָ/רֹֽאשׁ (7218)."
+    },
+    {
+      "id": "orig.1CH.9.18",
+      "verseNumber": 18,
+      "text": "וְֽ/עַד־ הֵ֔נָּה בְּ/שַׁ֥עַר הַ/מֶּ֖לֶךְ מִזְרָ֑חָ/ה הֵ֚מָּה הַ/שֹּׁ֣עֲרִ֔ים לְ/מַחֲנ֖וֹת בְּנֵ֥י לֵוִֽי ׃ Lematy: וְֽ/עַד (5704); הֵ֔נָּה (2008); בְּ/שַׁ֥עַר (8179); הַ/מֶּ֖לֶךְ (4428); מִזְרָ֑חָ/ה (4217); הֵ֚מָּה (1992); הַ/שֹּׁ֣עֲרִ֔ים (7778); לְ/מַחֲנ֖וֹת (4264); בְּנֵ֥י (1121); לֵוִֽי (3878)."
+    },
+    {
+      "id": "orig.1CH.9.19",
+      "verseNumber": 19,
+      "text": "וְ/שַׁלּ֣וּם בֶּן־ ק֠וֹרֵא בֶּן־ אֶבְיָסָ֨ף בֶּן־ קֹ֜רַח וְֽ/אֶחָ֧י/ו לְ/בֵית־ אָבִ֣י/ו הַ/קָּרְחִ֗ים עַ֚ל מְלֶ֣אכֶת הָ/עֲבוֹדָ֔ה שֹׁמְרֵ֥י הַ/סִּפִּ֖ים לָ/אֹ֑הֶל וַ/אֲבֹֽתֵי/הֶם֙ עַל־ מַחֲנֵ֣ה יְהוָ֔ה שֹׁמְרֵ֖י הַ/מָּבֽוֹא ׃ Lematy: וְ/שַׁלּ֣וּם (7967); בֶּן (1121); ק֠וֹרֵא (6981); בֶּן (1121); אֶבְיָסָ֨ף (43); בֶּן (1121); קֹ֜רַח (7141); וְֽ/אֶחָ֧י/ו (251); לְ/בֵית (1004); אָבִ֣י/ו (1); הַ/קָּרְחִ֗ים (7145); עַ֚ל (5921); מְלֶ֣אכֶת (4399); הָ/עֲבוֹדָ֔ה (5656); שֹׁמְרֵ֥י (8104); הַ/סִּפִּ֖ים (5592); לָ/אֹ֑הֶל (168); וַ/אֲבֹֽתֵי/הֶם֙ (1); עַל (5921); מַחֲנֵ֣ה (4264); יְהוָ֔ה (3068); שֹׁמְרֵ֖י (8104); הַ/מָּבֽוֹא (3996)."
+    },
+    {
+      "id": "orig.1CH.9.20",
+      "verseNumber": 20,
+      "text": "וּ/פִֽינְחָ֣ס בֶּן־ אֶלְעָזָ֗ר נָגִ֨יד הָיָ֧ה עֲלֵי/הֶ֛ם לְ/פָנִ֖ים יְהוָ֥ה עִמּֽ/וֹ ׃ Lematy: וּ/פִֽינְחָ֣ס (6372); בֶּן (1121); אֶלְעָזָ֗ר (499); נָגִ֨יד (5057); הָיָ֧ה (1961); עֲלֵי/הֶ֛ם (5921); לְ/פָנִ֖ים (6440); יְהוָ֥ה (3068); עִמּֽ/וֹ (5973)."
+    },
+    {
+      "id": "orig.1CH.9.21",
+      "verseNumber": 21,
+      "text": "זְכַרְיָה֙ בֶּ֣ן מְשֶֽׁלֶמְיָ֔ה שֹׁעֵ֥ר פֶּ֖תַח לְ/אֹ֥הֶל מוֹעֵֽד ׃ Lematy: זְכַרְיָה֙ (2148); בֶּ֣ן (1121); מְשֶֽׁלֶמְיָ֔ה (4920); שֹׁעֵ֥ר (7778); פֶּ֖תַח (6607); לְ/אֹ֥הֶל (168); מוֹעֵֽד (4150)."
+    },
+    {
+      "id": "orig.1CH.9.22",
+      "verseNumber": 22,
+      "text": "כֻּלָּ֤/ם הַ/בְּרוּרִים֙ לְ/שֹׁעֲרִ֣ים בַּ/סִּפִּ֔ים מָאתַ֖יִם וּ/שְׁנֵ֣ים עָשָׂ֑ר הֵ֤מָּה בְ/חַצְרֵי/הֶם֙ הִתְיַחְשָׂ֔/ם הֵ֣מָּה יִסַּ֥ד דָּוִ֛יד וּ/שְׁמוּאֵ֥ל הָ/רֹאֶ֖ה בֶּ/אֱמוּנָתָֽ/ם ׃ Lematy: כֻּלָּ֤/ם (3605); הַ/בְּרוּרִים֙ (1305); לְ/שֹׁעֲרִ֣ים (7778); בַּ/סִּפִּ֔ים (5592); מָאתַ֖יִם (3967); וּ/שְׁנֵ֣ים (8147); עָשָׂ֑ר (6240); הֵ֤מָּה (1992); בְ/חַצְרֵי/הֶם֙ (2691); הִתְיַחְשָׂ֔/ם (3187); הֵ֣מָּה (1992); יִסַּ֥ד (3245); דָּוִ֛יד (1732); וּ/שְׁמוּאֵ֥ל (8050); הָ/רֹאֶ֖ה (7200); בֶּ/אֱמוּנָתָֽ/ם (530)."
+    },
+    {
+      "id": "orig.1CH.9.23",
+      "verseNumber": 23,
+      "text": "וְ/הֵ֨ם וּ/בְנֵי/הֶ֜ם עַל־ הַ/שְּׁעָרִ֧ים לְ/בֵית־ יְהוָ֛ה לְ/בֵ֥ית־ הָ/אֹ֖הֶל לְ/מִשְׁמָרֽוֹת ׃ Lematy: וְ/הֵ֨ם (1992); וּ/בְנֵי/הֶ֜ם (1121); עַל (5921); הַ/שְּׁעָרִ֧ים (8179); לְ/בֵית (1004); יְהוָ֛ה (3068); לְ/בֵ֥ית (1004); הָ/אֹ֖הֶל (168); לְ/מִשְׁמָרֽוֹת (4931)."
+    },
+    {
+      "id": "orig.1CH.9.24",
+      "verseNumber": 24,
+      "text": "לְ/אַרְבַּ֣ע רוּח֔וֹת יִהְי֖וּ הַ/שֹּׁעֲרִ֑ים מִזְרָ֥ח יָ֖מָּ/ה צָפ֥וֹנָ/ה וָ/נֶֽגְבָּ/ה ׃ Lematy: לְ/אַרְבַּ֣ע (702); רוּח֔וֹת (7307); יִהְי֖וּ (1961); הַ/שֹּׁעֲרִ֑ים (7778); מִזְרָ֥ח (4217); יָ֖מָּ/ה (3220); צָפ֥וֹנָ/ה (6828); וָ/נֶֽגְבָּ/ה (5045)."
+    },
+    {
+      "id": "orig.1CH.9.25",
+      "verseNumber": 25,
+      "text": "וַ/אֲחֵי/הֶ֨ם בְּ/חַצְרֵי/הֶ֜ם לָ/ב֨וֹא לְ/שִׁבְעַ֧ת הַ/יָּמִ֛ים מֵ/עֵ֥ת אֶל־ עֵ֖ת עִם־ אֵֽלֶּה ׃ Lematy: וַ/אֲחֵי/הֶ֨ם (251); בְּ/חַצְרֵי/הֶ֜ם (2691); לָ/ב֨וֹא (935); לְ/שִׁבְעַ֧ת (7651); הַ/יָּמִ֛ים (3117); מֵ/עֵ֥ת (6256); אֶל (413); עֵ֖ת (6256); עִם (5973); אֵֽלֶּה (428)."
+    },
+    {
+      "id": "orig.1CH.9.26",
+      "verseNumber": 26,
+      "text": "כִּ֣י בֶ/אֱמוּנָ֞ה הֵ֗מָּה אַרְבַּ֨עַת֙ גִּבֹּרֵ֣י הַ/שֹּׁעֲרִ֔ים הֵ֖ם הַ/לְוִיִּ֑ם וְ/הָיוּ֙ עַל־ הַ/לְּשָׁכ֔וֹת וְ/עַ֥ל הָ/אֹצְר֖וֹת בֵּ֥ית הָ/אֱלֹהִֽים ׃ Lematy: כִּ֣י (3588); בֶ/אֱמוּנָ֞ה (530); הֵ֗מָּה (1992); אַרְבַּ֨עַת֙ (702); גִּבֹּרֵ֣י (1368); הַ/שֹּׁעֲרִ֔ים (7778); הֵ֖ם (1992); הַ/לְוִיִּ֑ם (3881); וְ/הָיוּ֙ (1961); עַל (5921); הַ/לְּשָׁכ֔וֹת (3957); וְ/עַ֥ל (5921); הָ/אֹצְר֖וֹת (214); בֵּ֥ית (1004); הָ/אֱלֹהִֽים (430)."
+    },
+    {
+      "id": "orig.1CH.9.27",
+      "verseNumber": 27,
+      "text": "וּ/סְבִיב֥וֹת בֵּית־ הָ/אֱלֹהִ֖ים יָלִ֑ינוּ כִּֽי־ עֲלֵי/הֶ֣ם מִשְׁמֶ֔רֶת וְ/הֵ֥ם עַל־ הַ/מַּפְתֵּ֖חַ וְ/לַ/בֹּ֥קֶר לַ/בֹּֽקֶר ׃ Lematy: וּ/סְבִיב֥וֹת (5439); בֵּית (1004); הָ/אֱלֹהִ֖ים (430); יָלִ֑ינוּ (3885); כִּֽי (3588); עֲלֵי/הֶ֣ם (5921); מִשְׁמֶ֔רֶת (4931); וְ/הֵ֥ם (1992); עַל (5921); הַ/מַּפְתֵּ֖חַ (4669); וְ/לַ/בֹּ֥קֶר (1242); לַ/בֹּֽקֶר (1242)."
+    },
+    {
+      "id": "orig.1CH.9.28",
+      "verseNumber": 28,
+      "text": "וּ/מֵ/הֶ֖ם עַל־ כְּלֵ֣י הָ/עֲבוֹדָ֑ה כִּֽי־ בְ/מִסְפָּ֣ר יְבִיא֔וּ/ם וּ/בְ/מִסְפָּ֖ר יוֹצִיאֽוּ/ם ׃ Lematy: וּ/מֵ/הֶ֖ם (m); עַל (5921); כְּלֵ֣י (3627); הָ/עֲבוֹדָ֑ה (5656); כִּֽי (3588); בְ/מִסְפָּ֣ר (4557); יְבִיא֔וּ/ם (935); וּ/בְ/מִסְפָּ֖ר (4557); יוֹצִיאֽוּ/ם (3318)."
+    },
+    {
+      "id": "orig.1CH.9.29",
+      "verseNumber": 29,
+      "text": "וּ/מֵ/הֶ֗ם מְמֻנִּים֙ עַל־ הַ/כֵּלִ֔ים וְ/עַ֖ל כָּל־ כְּלֵ֣י הַ/קֹּ֑דֶשׁ וְ/עַל־ הַ/סֹּ֨לֶת֙ וְ/הַ/יַּ֣יִן וְ/הַ/שֶּׁ֔מֶן וְ/הַ/לְּבוֹנָ֖ה וְ/הַ/בְּשָׂמִֽים ׃ Lematy: וּ/מֵ/הֶ֗ם (m); מְמֻנִּים֙ (4487); עַל (5921); הַ/כֵּלִ֔ים (3627); וְ/עַ֖ל (5921); כָּל (3605); כְּלֵ֣י (3627); הַ/קֹּ֑דֶשׁ (6944); וְ/עַל (5921); הַ/סֹּ֨לֶת֙ (5560); וְ/הַ/יַּ֣יִן (3196); וְ/הַ/שֶּׁ֔מֶן (8081); וְ/הַ/לְּבוֹנָ֖ה (3828); וְ/הַ/בְּשָׂמִֽים (1314)."
+    },
+    {
+      "id": "orig.1CH.9.30",
+      "verseNumber": 30,
+      "text": "וּ/מִן־ בְּנֵי֙ הַ/כֹּ֣הֲנִ֔ים רֹקְחֵ֥י הַ/מִּרְקַ֖חַת לַ/בְּשָׂמִֽים ׃ Lematy: וּ/מִן (4480); בְּנֵי֙ (1121); הַ/כֹּ֣הֲנִ֔ים (3548); רֹקְחֵ֥י (7543); הַ/מִּרְקַ֖חַת (4842); לַ/בְּשָׂמִֽים (1314)."
+    },
+    {
+      "id": "orig.1CH.9.31",
+      "verseNumber": 31,
+      "text": "וּ/מַתִּתְיָה֙ מִן־ הַ/לְוִיִּ֔ם ה֥וּא הַ/בְּכ֖וֹר לְ/שַׁלֻּ֣ם הַ/קָּרְחִ֑י בֶּ/אֱמוּנָ֕ה עַ֖ל מַעֲשֵׂ֥ה הַ/חֲבִתִּֽים ׃ Lematy: וּ/מַתִּתְיָה֙ (4993); מִן (4480); הַ/לְוִיִּ֔ם (3881); ה֥וּא (1931); הַ/בְּכ֖וֹר (1060); לְ/שַׁלֻּ֣ם (7967); הַ/קָּרְחִ֑י (7145); בֶּ/אֱמוּנָ֕ה (530); עַ֖ל (5921); מַעֲשֵׂ֥ה (4639); הַ/חֲבִתִּֽים (2281)."
+    },
+    {
+      "id": "orig.1CH.9.32",
+      "verseNumber": 32,
+      "text": "וּ/מִן־ בְּנֵ֧י הַ/קְּהָתִ֛י מִן־ אֲחֵי/הֶ֖ם עַל־ לֶ֣חֶם הַֽ/מַּעֲרָ֑כֶת לְ/הָכִ֖ין שַׁבַּ֥ת שַׁבָּֽת ׃ Lematy: וּ/מִן (4480); בְּנֵ֧י (1121); הַ/קְּהָתִ֛י (6956); מִן (4480); אֲחֵי/הֶ֖ם (251); עַל (5921); לֶ֣חֶם (3899); הַֽ/מַּעֲרָ֑כֶת (4635); לְ/הָכִ֖ין (3559); שַׁבַּ֥ת (7676); שַׁבָּֽת (7676)."
+    },
+    {
+      "id": "orig.1CH.9.33",
+      "verseNumber": 33,
+      "text": "וְ/אֵ֣לֶּה הַ֠/מְשֹׁרְרִים רָאשֵׁ֨י אָב֧וֹת לַ/לְוִיִּ֛ם בַּ/לְּשָׁכֹ֖ת פטירים כִּֽי־ יוֹמָ֥ם וָ/לַ֛יְלָה עֲלֵי/הֶ֖ם בַּ/מְּלָאכָֽה ׃ Lematy: וְ/אֵ֣לֶּה (428); הַ֠/מְשֹׁרְרִים (7891); רָאשֵׁ֨י (7218); אָב֧וֹת (1); לַ/לְוִיִּ֛ם (3881); בַּ/לְּשָׁכֹ֖ת (3957); פטירים (6359); כִּֽי (3588); יוֹמָ֥ם (3119); וָ/לַ֛יְלָה (3915); עֲלֵי/הֶ֖ם (5921); בַּ/מְּלָאכָֽה (4399)."
+    },
+    {
+      "id": "orig.1CH.9.34",
+      "verseNumber": 34,
+      "text": "אֵלֶּה֩ רָאשֵׁ֨י הָ/אָב֧וֹת לַ/לְוִיִּ֛ם לְ/תֹלְדוֹתָ֖/ם רָאשִׁ֑ים אֵ֖לֶּה יָשְׁב֥וּ בִ/ירוּשָׁלִָֽם ׃ Lematy: אֵלֶּה֩ (428); רָאשֵׁ֨י (7218); הָ/אָב֧וֹת (1); לַ/לְוִיִּ֛ם (3881); לְ/תֹלְדוֹתָ֖/ם (8435); רָאשִׁ֑ים (7218); אֵ֖לֶּה (428); יָשְׁב֥וּ (3427); בִ/ירוּשָׁלִָֽם (3389)."
+    },
+    {
+      "id": "orig.1CH.9.35",
+      "verseNumber": 35,
+      "text": "וּ/בְ/גִבְע֛וֹן יָשְׁב֥וּ אֲבִֽי־ גִבְע֖וֹן יעואל וְ/שֵׁ֥ם אִשְׁתּ֖/וֹ מַעֲכָֽה ׃ Lematy: וּ/בְ/גִבְע֛וֹן (1391); יָשְׁב֥וּ (3427); אֲבִֽי (1); גִבְע֖וֹן (1391); יעואל (3273); וְ/שֵׁ֥ם (8034); אִשְׁתּ֖/וֹ (802); מַעֲכָֽה (4601)."
+    },
+    {
+      "id": "orig.1CH.9.36",
+      "verseNumber": 36,
+      "text": "וּ/בְנ֥/וֹ הַ/בְּכ֖וֹר עַבְדּ֑וֹן וְ/צ֣וּר וְ/קִ֔ישׁ וּ/בַ֥עַל וְ/נֵ֖ר וְ/נָדָֽב ׃ Lematy: וּ/בְנ֥/וֹ (1121); הַ/בְּכ֖וֹר (1060); עַבְדּ֑וֹן (5658); וְ/צ֣וּר (6698); וְ/קִ֔ישׁ (7027); וּ/בַ֥עַל (1168); וְ/נֵ֖ר (5369); וְ/נָדָֽב (5070)."
+    },
+    {
+      "id": "orig.1CH.9.37",
+      "verseNumber": 37,
+      "text": "וּ/גְד֣וֹר וְ/אַחְי֔וֹ וּ/זְכַרְיָ֖ה וּ/מִקְלֽוֹת ׃ Lematy: וּ/גְד֣וֹר (1446); וְ/אַחְי֔וֹ (283); וּ/זְכַרְיָ֖ה (2148); וּ/מִקְלֽוֹת (4732)."
+    },
+    {
+      "id": "orig.1CH.9.38",
+      "verseNumber": 38,
+      "text": "וּ/מִקְל֖וֹת הוֹלִ֣יד אֶת־ שִׁמְאָ֑ם וְ/אַף־ הֵ֗ם נֶ֧גֶד אֲחֵי/הֶ֛ם יָשְׁב֥וּ בִ/ירֽוּשָׁלִַ֖ם עִם־ אֲחֵי/הֶֽם ׃ Lematy: וּ/מִקְל֖וֹת (4732); הוֹלִ֣יד (3205); אֶת (853); שִׁמְאָ֑ם (8043); וְ/אַף (637); הֵ֗ם (1992); נֶ֧גֶד (5048); אֲחֵי/הֶ֛ם (251); יָשְׁב֥וּ (3427); בִ/ירֽוּשָׁלִַ֖ם (3389); עִם (5973); אֲחֵי/הֶֽם (251)."
+    },
+    {
+      "id": "orig.1CH.9.39",
+      "verseNumber": 39,
+      "text": "וְ/נֵר֙ הוֹלִ֣יד אֶת־ קִ֔ישׁ וְ/קִ֖ישׁ הוֹלִ֣יד אֶת־ שָׁא֑וּל וְ/שָׁא֗וּל הוֹלִ֤יד אֶת־ יְהֽוֹנָתָן֙ וְ/אֶת־ מַלְכִּי־ שׁ֔וּעַ וְ/אֶת־ אֲבִינָדָ֖ב וְ/אֶת־ אֶשְׁבָּֽעַל ׃ Lematy: וְ/נֵר֙ (5369); הוֹלִ֣יד (3205); אֶת (853); קִ֔ישׁ (7027); וְ/קִ֖ישׁ (7027); הוֹלִ֣יד (3205); אֶת (853); שָׁא֑וּל (7586); וְ/שָׁא֗וּל (7586); הוֹלִ֤יד (3205); אֶת (853); יְהֽוֹנָתָן֙ (3083); וְ/אֶת (853); מַלְכִּי (4444); שׁ֔וּעַ (4444); וְ/אֶת (853); אֲבִינָדָ֖ב (41); וְ/אֶת (853); אֶשְׁבָּֽעַל (792)."
+    },
+    {
+      "id": "orig.1CH.9.40",
+      "verseNumber": 40,
+      "text": "וּ/בֶן־ יְהוֹנָתָ֖ן מְרִ֣יב בָּ֑עַל וּ/מְרִי־ בַ֖עַל הוֹלִ֥יד אֶת־ מִיכָֽה ׃ Lematy: וּ/בֶן (1121); יְהוֹנָתָ֖ן (3083); מְרִ֣יב (4807); בָּ֑עַל (4807); וּ/מְרִי (4810); בַ֖עַל (4810); הוֹלִ֥יד (3205); אֶת (853); מִיכָֽה (4318)."
+    },
+    {
+      "id": "orig.1CH.9.41",
+      "verseNumber": 41,
+      "text": "וּ/בְנֵ֖י מִיכָ֑ה פִּית֥וֹן וָ/מֶ֖לֶךְ וְ/תַחְרֵֽעַ ׃ Lematy: וּ/בְנֵ֖י (1121); מִיכָ֑ה (4318); פִּית֥וֹן (6377); וָ/מֶ֖לֶךְ (4429); וְ/תַחְרֵֽעַ (8475)."
+    },
+    {
+      "id": "orig.1CH.9.42",
+      "verseNumber": 42,
+      "text": "וְ/אָחָז֙ הוֹלִ֣יד אֶת־ יַעְרָ֔ה וְ/יַעְרָ֗ה הוֹלִ֛יד אֶת־ עָלֶ֥מֶת וְ/אֶת־ עַזְמָ֖וֶת וְ/אֶת־ זִמְרִ֑י וְ/זִמְרִ֖י הוֹלִ֥יד אֶת־ מוֹצָֽא ׃ Lematy: וְ/אָחָז֙ (271); הוֹלִ֣יד (3205); אֶת (853); יַעְרָ֔ה (3294); וְ/יַעְרָ֗ה (3294); הוֹלִ֛יד (3205); אֶת (853); עָלֶ֥מֶת (5964); וְ/אֶת (853); עַזְמָ֖וֶת (5820); וְ/אֶת (853); זִמְרִ֑י (2174); וְ/זִמְרִ֖י (2174); הוֹלִ֥יד (3205); אֶת (853); מוֹצָֽא (4162)."
+    },
+    {
+      "id": "orig.1CH.9.43",
+      "verseNumber": 43,
+      "text": "וּ/מוֹצָ֖א הוֹלִ֣יד אֶת־ בִּנְעָ֑א וּ/רְפָיָ֥ה בְנ֛/וֹ אֶלְעָשָׂ֥ה בְנ֖/וֹ אָצֵ֥ל בְּנֽ/וֹ ׃ Lematy: וּ/מוֹצָ֖א (4162); הוֹלִ֣יד (3205); אֶת (853); בִּנְעָ֑א (1150); וּ/רְפָיָ֥ה (7509); בְנ֛/וֹ (1121); אֶלְעָשָׂ֥ה (501); בְנ֖/וֹ (1121); אָצֵ֥ל (682); בְּנֽ/וֹ (1121)."
+    },
+    {
+      "id": "orig.1CH.9.44",
+      "verseNumber": 44,
+      "text": "וּ/לְ/אָצֵל֮ שִׁשָּׁ֣ה בָנִים֒ וְ/אֵ֣לֶּה שְׁמוֹתָ֗/ם עַזְרִיקָ֥ם בֹּ֨כְרוּ֙ וְ/יִשְׁמָעֵ֣אל וּ/שְׁעַרְיָ֔ה וְ/עֹבַדְיָ֖ה וְ/חָנָ֑ן אֵ֖לֶּה בְּנֵ֥י אָצַֽל ׃ Lematy: וּ/לְ/אָצֵל֮ (682); שִׁשָּׁ֣ה (8337); בָנִים֒ (1121); וְ/אֵ֣לֶּה (428); שְׁמוֹתָ֗/ם (8034); עַזְרִיקָ֥ם (5840); בֹּ֨כְרוּ֙ (1074); וְ/יִשְׁמָעֵ֣אל (3458); וּ/שְׁעַרְיָ֔ה (8187); וְ/עֹבַדְיָ֖ה (5662); וְ/חָנָ֑ן (2605); אֵ֖לֶּה (428); בְּנֵ֥י (1121); אָצַֽל (682)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.1CH.9",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: spisany Izrael i Juda uprowadzony do Babilonu → pierwsi mieszkańcy → mieszkańcy Jerozolimy z Judy, Beniamina, Efraima i Manassesa → kapłani i Azariasz, przełożony domu Bożego → Lewici → odźwierni i Szallum głową → Pinechas i Zachariasz → dwustu dwunastu odźwiernych ustanowionych przez Dawida i Samuela → straże na czterech stronach → komnaty, skarbce i klucz co rano → naczynia, maść, placki i chleb pokładny → śpiewacy w komnatach → głowy ojców Lewitów w Jerozolimie → dom Saula w Gibeonie aż do synów Acela.\n- וְ/כָל־ יִשְׂרָאֵל הִתְיַחְשׂוּ וְ/הִנָּ/ם כְּתוּבִים עַל־ סֵפֶר מַלְכֵי יִשְׂרָאֵל וִ/יהוּדָה הָגְלוּ לְ/בָבֶל בְּ/מַעֲלָֽ/ם ׃ (werset pierwszy) oddano „Cały Izrael został spisany w rodowodach, a oto są zapisani w Księdze królów Izraela. Juda został uprowadzony do Babilonu z powodu swojego wiarołomstwa.” — karta decyzji.\n- וְ/הַ/יּוֹשְׁבִים הָ/רִאשֹׁנִים אֲשֶׁר בַּ/אֲחֻזָּתָ/ם בְּ/עָרֵי/הֶם יִשְׂרָאֵל הַ/כֹּהֲנִים הַ/לְוִיִּם וְ/הַ/נְּתִינִֽים ׃ (werset drugi) oddano „Pierwsi mieszkańcy, którzy osiedli w swojej posiadłości, w swoich miastach: Izrael, kapłani, Lewici i netinici.” — karta decyzji.\n- וּ/בִ/ירוּשָׁלִַם יָשְׁבוּ מִן־ בְּנֵי יְהוּדָה וּ/מִן־ בְּנֵי בִנְיָמִן וּ/מִן־ בְּנֵי אֶפְרַיִם וּ/מְנַשֶּֽׁה ׃ (werset trzeci) oddano „W Jerozolimie mieszkali spośród synów Judy, spośród synów Beniamina oraz spośród synów Efraima i Manassesa:” — karta decyzji.\n- Ketiw/qere w wersecie czwarty: ketiw בני/מן, qere בָּנִ֔י מִן („Baniego, spośród”); Przekład za qere — karta decyzji.\n- עוּתַי בֶּן־ עַמִּיהוּד בֶּן־ עָמְרִי בֶּן־ אִמְרִי בֶן־ בני/מן־ בְּנֵי־ פֶרֶץ בֶּן־ יְהוּדָֽה ׃ (werset czwarty) oddano „Utaj, syn Ammihuda, syna Omriego, syna Imriego, syna Baniego, spośród synów Pereca, syna Judy.” — karta decyzji.\n- וּ/מִן־ הַ/שִּׁילוֹנִי עֲשָׂיָה הַ/בְּכוֹר וּ/בָנָֽי/ו ׃ (werset piąty) oddano „Spośród Szilonitów: Asajasz, pierworodny, i jego synowie.” — karta decyzji.\n- וּ/מִן־ בְּנֵי־ זֶרַח יְעוּאֵל וַ/אֲחֵי/הֶם שֵׁשׁ־ מֵאוֹת וְ/תִשְׁעִֽים ׃ (werset szósty) oddano „Spośród synów Zeracha: Jeuel i ich bracia — sześciuset dziewięćdziesięciu.” — karta decyzji.\n- וּ/מִן־ בְּנֵי בִּנְיָמִן סַלּוּא בֶּן־ מְשֻׁלָּם בֶּן־ הוֹדַוְיָה בֶּן־ הַ/סְּנֻאָֽה ׃ (werset siódmy) oddano „Spośród synów Beniamina: Sallu, syn Meszullama, syna Hodawjasza, syna Hasenuy.” — karta decyzji.\n- וְ/יִבְנְיָה בֶּן־ יְרֹחָם וְ/אֵלָה בֶן־ עֻזִּי בֶּן־ מִכְרִי וּ/מְשֻׁלָּם בֶּן־ שְׁפַטְיָה בֶּן־ רְעוּאֵל בֶּן־ יִבְנִיָּֽה ׃ (werset ósmy) oddano „Jibnejasz, syn Jerochama; Ela, syn Uzziego, syna Mikriego; i Meszullam, syn Szefatjasza, syna Reuela, syna Jibnijjasza.” — karta decyzji.\n- וַ/אֲחֵי/הֶם לְ/תֹלְדוֹתָ/ם תְּשַׁע מֵאוֹת וַ/חֲמִשִּׁים וְ/שִׁשָּׁה כָּל־ אֵלֶּה אֲנָשִׁים רָאשֵׁי אָבוֹת לְ/בֵית אֲבֹתֵי/הֶֽם ׃ (werset dziewiąty) oddano „Ich bracia według ich rodowodów: dziewięciuset pięćdziesięciu sześciu. Ci wszyscy mężowie byli głowami ojców dla domu swoich ojców.” — karta decyzji.\n- וּ/מִן־ הַֽ/כֹּהֲנִים יְדַֽעְיָה וִ/יהוֹיָרִיב וְ/יָכִֽין ׃ (werset dziesiąty) oddano „Spośród kapłanów: Jedajasz, Jehojarib i Jakin;” — karta decyzji.\n- וַ/עֲזַרְיָה בֶן־ חִלְקִיָּה בֶּן־ מְשֻׁלָּם בֶּן־ צָדוֹק בֶּן־ מְרָיוֹת בֶּן־ אֲחִיטוּב נְגִיד בֵּית הָ/אֱלֹהִֽים ׃ (werset jedenasty) oddano „Azariasz, syn Chilkijjasza, syna Meszullama, syna Cadoka, syna Merajota, syna Achituba, przełożony domu Bożego;” — karta decyzji.\n- וַ/עֲדָיָה בֶּן־ יְרֹחָם בֶּן־ פַּשְׁחוּר בֶּן־ מַלְכִּיָּה וּ/מַעְשַׂי בֶּן־ עֲדִיאֵל בֶּן־ יַחְזֵרָה בֶּן־ מְשֻׁלָּם בֶּן־ מְשִׁלֵּמִית בֶּן־ אִמֵּֽר ׃ (werset dwunasty) oddano „Adajasz, syn Jerochama, syna Paszchura, syna Malkijjasza; i Maasaj, syn Adiela, syna Jachzery, syna Meszullama, syna Meszillemita, syna Immera;” — karta decyzji.\n- וַ/אֲחֵי/הֶם רָאשִׁים לְ/בֵית אֲבוֹתָ/ם אֶלֶף וּ/שְׁבַע מֵאוֹת וְ/שִׁשִּׁים גִּבּוֹרֵי חֵיל מְלֶאכֶת עֲבוֹדַת בֵּית־ הָ/אֱלֹהִֽים ׃ (werset trzynasty) oddano „oraz ich bracia, głowy domu swoich ojców: tysiąc siedmiuset sześćdziesięciu, dzielni mężowie do pracy służby w domu Bożym.” — karta decyzji.\n- וּ/מִֽן־ הַ/לְוִיִּם שְׁמַֽעְיָה בֶן־ חַשּׁוּב בֶּן־ עַזְרִיקָם בֶּן־ חֲשַׁבְיָה מִן־ בְּנֵי מְרָרִֽי ׃ (werset czternasty) oddano „Spośród Lewitów: Szemajasz, syn Chaszuba, syna Azrikama, syna Chaszabjasza, spośród synów Merariego;” — karta decyzji.\n- וּ/בַקְבַּקַּר חֶרֶשׁ וְ/גָלָל וּ/מַתַּנְיָה בֶּן־ מִיכָא בֶּן־ זִכְרִי בֶּן־ אָסָֽף ׃ (werset piętnasty) oddano „Bakbakkar, Cheresz i Galal; oraz Mattanjasz, syn Miki, syna Zikriego, syna Asafa;” — karta decyzji.\n- וְ/עֹבַדְיָה בֶּֽן־ שְׁמַֽעְיָה בֶּן־ גָּלָל בֶּן־ יְדוּתוּן וּ/בֶרֶכְיָה בֶן־ אָסָא בֶּן־ אֶלְקָנָה הַ/יּוֹשֵׁב בְּ/חַצְרֵי נְטוֹפָתִֽי ׃ (werset szesnasty) oddano „Obadiasz, syn Szemajasza, syna Galala, syna Jedutuna; i Berekjasz, syn Asy, syna Elkany, mieszkający w osiedlach Netofatytów.” — karta decyzji.\n- וְ/הַ/שֹּׁעֲרִים שַׁלּוּם וְ/עַקּוּב וְ/טַלְמֹן וַ/אֲחִימָן וַ/אֲחִי/הֶם שַׁלּוּם הָ/רֹֽאשׁ ׃ (werset siedemnasty) oddano „Odźwierni: Szallum, Akkub, Talmon i Achiman oraz ich bracia; Szallum był głową.” — karta decyzji.\n- וְֽ/עַד־ הֵנָּה בְּ/שַׁעַר הַ/מֶּלֶךְ מִזְרָחָ/ה הֵמָּה הַ/שֹּׁעֲרִים לְ/מַחֲנוֹת בְּנֵי לֵוִֽי ׃ (werset osiemnasty) oddano „Aż dotąd przy bramie króla, na wschód; oni byli odźwiernymi obozów synów Lewiego.” — karta decyzji.\n- וְ/שַׁלּוּם בֶּן־ קוֹרֵא בֶּן־ אֶבְיָסָף בֶּן־ קֹרַח וְֽ/אֶחָי/ו לְ/בֵית־ אָבִי/ו הַ/קָּרְחִים עַל מְלֶאכֶת הָ/עֲבוֹדָה שֹׁמְרֵי הַ/סִּפִּים לָ/אֹהֶל וַ/אֲבֹֽתֵי/הֶם עַל־ מַחֲנֵה יְהוָה שֹׁמְרֵי הַ/מָּבֽוֹא ׃ (werset dziewiętnasty) oddano „Szallum, syn Korego, syna Ebjasafa, syna Koracha, i jego bracia z domu jego ojca, Korachyci, byli nad pracą służby, stróżami progów namiotu; a ich ojcowie byli nad obozem PANA, stróżami wejścia.” — karta decyzji.\n- וּ/פִֽינְחָס בֶּן־ אֶלְעָזָר נָגִיד הָיָה עֲלֵי/הֶם לְ/פָנִים יְהוָה עִמּֽ/וֹ ׃ (werset dwudziesty) oddano „Pinechas, syn Eleazara, był wcześniej przełożonym nad nimi; PAN był z nim.” — karta decyzji.\n- זְכַרְיָה בֶּן מְשֶֽׁלֶמְיָה שֹׁעֵר פֶּתַח לְ/אֹהֶל מוֹעֵֽד ׃ (werset dwudziesty pierwszy) oddano „Zachariasz, syn Meszelemjasza, był odźwiernym wejścia do namiotu zgromadzenia.” — karta decyzji.\n- כֻּלָּ/ם הַ/בְּרוּרִים לְ/שֹׁעֲרִים בַּ/סִּפִּים מָאתַיִם וּ/שְׁנֵים עָשָׂר הֵמָּה בְ/חַצְרֵי/הֶם הִתְיַחְשָׂ/ם הֵמָּה יִסַּד דָּוִיד וּ/שְׁמוּאֵל הָ/רֹאֶה בֶּ/אֱמוּנָתָֽ/ם ׃ (werset dwudziesty drugi) oddano „Wszystkich wybranych na odźwiernych progów było dwustu dwunastu; oni w swoich osiedlach byli spisani w rodowodach. Ich ustanowili Dawid i Samuel, widzący, w ich wierności.” — karta decyzji.\n- וְ/הֵם וּ/בְנֵי/הֶם עַל־ הַ/שְּׁעָרִים לְ/בֵית־ יְהוָה לְ/בֵית־ הָ/אֹהֶל לְ/מִשְׁמָרֽוֹת ׃ (werset dwudziesty trzeci) oddano „Oni i ich synowie byli przy bramach domu PANA, domu namiotu, na strażach.” — karta decyzji.\n- לְ/אַרְבַּע רוּחוֹת יִהְיוּ הַ/שֹּׁעֲרִים מִזְרָח יָמָּ/ה צָפוֹנָ/ה וָ/נֶֽגְבָּ/ה ׃ (werset dwudziesty czwarty) oddano „Odźwierni byli na czterech stronach: wschód, zachód, północ i południe.” — karta decyzji.\n- וַ/אֲחֵי/הֶם בְּ/חַצְרֵי/הֶם לָ/בוֹא לְ/שִׁבְעַת הַ/יָּמִים מֵ/עֵת אֶל־ עֵת עִם־ אֵֽלֶּה ׃ (werset dwudziesty piąty) oddano „Ich bracia w swoich osiedlach mieli przychodzić co siedem dni, od czasu do czasu, wraz z nimi.” — karta decyzji.\n- כִּי בֶ/אֱמוּנָה הֵמָּה אַרְבַּעַת גִּבֹּרֵי הַ/שֹּׁעֲרִים הֵם הַ/לְוִיִּם וְ/הָיוּ עַל־ הַ/לְּשָׁכוֹת וְ/עַל הָ/אֹצְרוֹת בֵּית הָ/אֱלֹהִֽים ׃ (werset dwudziesty szósty) oddano „Bo w wierności byli czterej dzielni odźwierni; oni, Lewici, byli nad komnatami i nad skarbcami domu Bożego.” — karta decyzji.\n- וּ/סְבִיבוֹת בֵּית־ הָ/אֱלֹהִים יָלִינוּ כִּֽי־ עֲלֵי/הֶם מִשְׁמֶרֶת וְ/הֵם עַל־ הַ/מַּפְתֵּחַ וְ/לַ/בֹּקֶר לַ/בֹּֽקֶר ׃ (werset dwudziesty siódmy) oddano „Nocowali wokół domu Bożego, bo na nich spoczywała straż i oni byli nad kluczem, co rano.” — karta decyzji.\n- וּ/מֵ/הֶם עַל־ כְּלֵי הָ/עֲבוֹדָה כִּֽי־ בְ/מִסְפָּר יְבִיאוּ/ם וּ/בְ/מִסְפָּר יוֹצִיאֽוּ/ם ׃ (werset dwudziesty ósmy) oddano „Niektórzy z nich byli nad naczyniami służby, bo wnoszono je według liczby i wynoszono według liczby.” — karta decyzji.\n- וּ/מֵ/הֶם מְמֻנִּים עַל־ הַ/כֵּלִים וְ/עַל כָּל־ כְּלֵי הַ/קֹּדֶשׁ וְ/עַל־ הַ/סֹּלֶת וְ/הַ/יַּיִן וְ/הַ/שֶּׁמֶן וְ/הַ/לְּבוֹנָה וְ/הַ/בְּשָׂמִֽים ׃ (werset dwudziesty dziewiąty) oddano „Niektórzy z nich byli wyznaczeni nad naczyniami, nad wszystkimi naczyniami świętymi oraz nad mąką, winem, oliwą, kadzidłem i wonnościami.” — karta decyzji.\n- וּ/מִן־ בְּנֵי הַ/כֹּהֲנִים רֹקְחֵי הַ/מִּרְקַחַת לַ/בְּשָׂמִֽים ׃ (werset trzydziesty) oddano „Niektórzy spośród synów kapłanów sporządzali maść z wonności.” — karta decyzji.\n- וּ/מַתִּתְיָה מִן־ הַ/לְוִיִּם הוּא הַ/בְּכוֹר לְ/שַׁלֻּם הַ/קָּרְחִי בֶּ/אֱמוּנָה עַל מַעֲשֵׂה הַ/חֲבִתִּֽים ׃ (werset trzydziesty pierwszy) oddano „Mattitjasz spośród Lewitów, pierworodny Szalluma Korachyty, w wierności był nad wypiekiem placków.” — karta decyzji.\n- וּ/מִן־ בְּנֵי הַ/קְּהָתִי מִן־ אֲחֵי/הֶם עַל־ לֶחֶם הַֽ/מַּעֲרָכֶת לְ/הָכִין שַׁבַּת שַׁבָּֽת ׃ (werset trzydziesty drugi) oddano „Niektórzy spośród synów Kehatytów, spośród ich braci, byli nad chlebem pokładnym, aby przygotowywać go szabat za szabatem.” — karta decyzji.\n- Ketiw/qere w wersecie trzydziesty trzeci: ketiw פטירים, qere פְּטוּרִ֑ים („wolni od innych zajęć”); Przekład za qere — karta decyzji.\n- וְ/אֵלֶּה הַ/מְשֹׁרְרִים רָאשֵׁי אָבוֹת לַ/לְוִיִּם בַּ/לְּשָׁכֹת פטירים כִּֽי־ יוֹמָם וָ/לַיְלָה עֲלֵי/הֶם בַּ/מְּלָאכָֽה ׃ (werset trzydziesty trzeci) oddano „Ci śpiewacy, głowy ojców Lewitów, w komnatach byli wolni od innych zajęć, bo dniem i nocą spoczywała na nich praca.” — karta decyzji.\n- אֵלֶּה רָאשֵׁי הָ/אָבוֹת לַ/לְוִיִּם לְ/תֹלְדוֹתָ/ם רָאשִׁים אֵלֶּה יָשְׁבוּ בִ/ירוּשָׁלִָֽם ׃ (werset trzydziesty czwarty) oddano „Ci byli głowami ojców Lewitów według swoich rodowodów, głowami; ci mieszkali w Jerozolimie.” — karta decyzji.\n- Ketiw/qere w wersecie trzydziesty piąty: ketiw יעואל, qere יְעִיאֵ֑ל („Jeiel”); Przekład za qere — karta decyzji.\n- וּ/בְ/גִבְעוֹן יָשְׁבוּ אֲבִֽי־ גִבְעוֹן יעואל וְ/שֵׁם אִשְׁתּ/וֹ מַעֲכָֽה ׃ (werset trzydziesty piąty) oddano „W Gibeonie mieszkali: ojciec Gibeonu, Jeiel, a imię jego żony — Maaka;” — karta decyzji.\n- וּ/בְנ/וֹ הַ/בְּכוֹר עַבְדּוֹן וְ/צוּר וְ/קִישׁ וּ/בַעַל וְ/נֵר וְ/נָדָֽב ׃ (werset trzydziesty szósty) oddano „jego pierworodny syn Abdon, oraz Cur, Kisz, Baal, Ner i Nadab,” — karta decyzji.\n- וּ/גְדוֹר וְ/אַחְיוֹ וּ/זְכַרְיָה וּ/מִקְלֽוֹת ׃ (werset trzydziesty siódmy) oddano „Gedor, Achjo, Zachariasz i Miklot.” — karta decyzji.\n- וּ/מִקְלוֹת הוֹלִיד אֶת־ שִׁמְאָם וְ/אַף־ הֵם נֶגֶד אֲחֵי/הֶם יָשְׁבוּ בִ/ירֽוּשָׁלִַם עִם־ אֲחֵי/הֶֽם ׃ (werset trzydziesty ósmy) oddano „Miklot spłodził Szimeama; oni także mieszkali naprzeciw swoich braci w Jerozolimie wraz ze swoimi braćmi.” — karta decyzji.\n- וְ/נֵר הוֹלִיד אֶת־ קִישׁ וְ/קִישׁ הוֹלִיד אֶת־ שָׁאוּל וְ/שָׁאוּל הוֹלִיד אֶת־ יְהֽוֹנָתָן וְ/אֶת־ מַלְכִּי־ שׁוּעַ וְ/אֶת־ אֲבִינָדָב וְ/אֶת־ אֶשְׁבָּֽעַל ׃ (werset trzydziesty dziewiąty) oddano „Ner spłodził Kisza, Kisz spłodził Saula, a Saul spłodził Jonatana, Malkiszue, Abinadaba i Eszbaala.” — karta decyzji.\n- וּ/בֶן־ יְהוֹנָתָן מְרִיב בָּעַל וּ/מְרִי־ בַעַל הוֹלִיד אֶת־ מִיכָֽה ׃ (werset czterdziesty) oddano „Syn Jonatana: Meribbaal; Meribbaal spłodził Mikę.” — karta decyzji.\n- וּ/בְנֵי מִיכָה פִּיתוֹן וָ/מֶלֶךְ וְ/תַחְרֵֽעַ ׃ (werset czterdziesty pierwszy) oddano „Synowie Miki: Piton, Melek i Tachrea.” — karta decyzji.\n- וְ/אָחָז הוֹלִיד אֶת־ יַעְרָה וְ/יַעְרָה הוֹלִיד אֶת־ עָלֶמֶת וְ/אֶת־ עַזְמָוֶת וְ/אֶת־ זִמְרִי וְ/זִמְרִי הוֹלִיד אֶת־ מוֹצָֽא ׃ (werset czterdziesty drugi) oddano „Achaz spłodził Jaarę; Jaara spłodził Alemeta, Azmaweta i Zimriego; a Zimri spłodził Moce.” — karta decyzji.\n- וּ/מוֹצָא הוֹלִיד אֶת־ בִּנְעָא וּ/רְפָיָה בְנ/וֹ אֶלְעָשָׂה בְנ/וֹ אָצֵל בְּנֽ/וֹ ׃ (werset czterdziesty trzeci) oddano „Moca spłodził Bineę; Refajasz był jego synem, Eleasa jego synem, Acel jego synem.” — karta decyzji.\n- וּ/לְ/אָצֵל שִׁשָּׁה בָנִים וְ/אֵלֶּה שְׁמוֹתָ/ם עַזְרִיקָם בֹּכְרוּ וְ/יִשְׁמָעֵאל וּ/שְׁעַרְיָה וְ/עֹבַדְיָה וְ/חָנָן אֵלֶּה בְּנֵי אָצַֽל ׃ (werset czterdziesty czwarty) oddano „Acel miał sześciu synów, a oto ich imiona: Azrikam, Bochru, Iszmael, Szearjasz, Obadiasz i Chanan. Ci byli synami Acela.” — karta decyzji.\n- חֶסֶד i אַשְׁרֵי nie występują w tym rozdziale.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Cały Izrael został spisany w rodowodach, a oto są zapisani w Księdze (werset pierwszy)\nPropozycja: „Cały Izrael został spisany w rodowodach, a oto są zapisani w Księdze królów Izraela. Juda został uprowadzony do Babilonu z powodu swojego wiarołomstwa.” (rekomenduję). Alternatywa: „A cały Izrael został spisany w rodowodach, a oto są zapisani w Księdze królów Izraela. Juda został uprowadzony do Babilonu z powodu swojego wiarołomstwa.”. Uzasadnienie: וְ/כָל־ יִשְׂרָאֵל הִתְיַחְשׂוּ וְ/הִנָּ/ם כְּתוּבִים עַל־ סֵפֶר מַלְכֵי יִשְׂרָאֵל וִ/יהוּדָה הָגְלוּ לְ/בָבֶל בְּ/מַעֲלָֽ/ם ׃. Status: YELLOW.\n\n### YELLOW 2 — Pierwsi mieszkańcy, którzy osiedli w swojej posiadłości, w swoich (werset drugi)\nPropozycja: „Pierwsi mieszkańcy, którzy osiedli w swojej posiadłości, w swoich miastach: Izrael, kapłani, Lewici i netinici.” (rekomenduję). Alternatywa: „A pierwsi mieszkańcy, którzy osiedli w swojej posiadłości, w swoich miastach: Izrael, kapłani, Lewici i netinici.”. Uzasadnienie: וְ/הַ/יּוֹשְׁבִים הָ/רִאשֹׁנִים אֲשֶׁר בַּ/אֲחֻזָּתָ/ם בְּ/עָרֵי/הֶם יִשְׂרָאֵל הַ/כֹּהֲנִים הַ/לְוִיִּם וְ/הַ/נְּתִינִֽים ׃. Status: YELLOW.\n\n### YELLOW 3 — W Jerozolimie mieszkali spośród synów Judy, spośród synów Beniamina (werset trzeci)\nPropozycja: „W Jerozolimie mieszkali spośród synów Judy, spośród synów Beniamina oraz spośród synów Efraima i Manassesa:” (rekomenduję). Alternatywa: „A w Jerozolimie mieszkali spośród synów Judy, spośród synów Beniamina oraz spośród synów Efraima i Manassesa:”. Uzasadnienie: וּ/בִ/ירוּשָׁלִַם יָשְׁבוּ מִן־ בְּנֵי יְהוּדָה וּ/מִן־ בְּנֵי בִנְיָמִן וּ/מִן־ בְּנֵי אֶפְרַיִם וּ/מְנַשֶּֽׁה ׃. Status: YELLOW.\n\n### YELLOW 4 — Ketiw/qere בני/מן / בָּנִ֔י מִן (werset czwarty)\nPropozycja: za qere „Baniego, spośród” (rekomenduję). Alternatywa: za ketiw בני/מן w zapisie spółgłoskowym bez samogłosek qere. Uzasadnienie: ketiw בני/מן, qere בָּנִ֔י מִן; Przekład za qere, ketiw zachowane w warstwie Oryginał. Status: YELLOW.\n\n### YELLOW 5 — Utaj, syn Ammihuda, syna Omriego, syna Imriego, syna Baniego, spośród (werset czwarty)\nPropozycja: „Utaj, syn Ammihuda, syna Omriego, syna Imriego, syna Baniego, spośród synów Pereca, syna Judy.” (rekomenduję). Alternatywa: „A utaj, syn Ammihuda, syna Omriego, syna Imriego, syna Baniego, spośród synów Pereca, syna Judy.”. Uzasadnienie: עוּתַי בֶּן־ עַמִּיהוּד בֶּן־ עָמְרִי בֶּן־ אִמְרִי בֶן־ בני/מן־ בְּנֵי־ פֶרֶץ בֶּן־ יְהוּדָֽה ׃. Status: YELLOW.\n\n### YELLOW 6 — Spośród Szilonitów (werset piąty)\nPropozycja: „Spośród Szilonitów: Asajasz, pierworodny, i jego synowie.” (rekomenduję). Alternatywa: „A spośród Szilonitów: Asajasz, pierworodny, i jego synowie.”. Uzasadnienie: וּ/מִן־ הַ/שִּׁילוֹנִי עֲשָׂיָה הַ/בְּכוֹר וּ/בָנָֽי/ו ׃. Status: YELLOW.\n\n### YELLOW 7 — Spośród synów Zeracha (werset szósty)\nPropozycja: „Spośród synów Zeracha: Jeuel i ich bracia — sześciuset dziewięćdziesięciu.” (rekomenduję). Alternatywa: „A spośród synów Zeracha: Jeuel i ich bracia — sześciuset dziewięćdziesięciu.”. Uzasadnienie: וּ/מִן־ בְּנֵי־ זֶרַח יְעוּאֵל וַ/אֲחֵי/הֶם שֵׁשׁ־ מֵאוֹת וְ/תִשְׁעִֽים ׃. Status: YELLOW.\n\n### YELLOW 8 — Spośród synów Beniamina (werset siódmy)\nPropozycja: „Spośród synów Beniamina: Sallu, syn Meszullama, syna Hodawjasza, syna Hasenuy.” (rekomenduję). Alternatywa: „A spośród synów Beniamina: Sallu, syn Meszullama, syna Hodawjasza, syna Hasenuy.”. Uzasadnienie: וּ/מִן־ בְּנֵי בִּנְיָמִן סַלּוּא בֶּן־ מְשֻׁלָּם בֶּן־ הוֹדַוְיָה בֶּן־ הַ/סְּנֻאָֽה ׃. Status: YELLOW.\n\n### YELLOW 9 — Jibnejasz, syn Jerochama (werset ósmy)\nPropozycja: „Jibnejasz, syn Jerochama; Ela, syn Uzziego, syna Mikriego; i Meszullam, syn Szefatjasza, syna Reuela, syna Jibnijjasza.” (rekomenduję). Alternatywa: „A jibnejasz, syn Jerochama; Ela, syn Uzziego, syna Mikriego; i Meszullam, syn Szefatjasza, syna Reuela, syna Jibnijjasza.”. Uzasadnienie: וְ/יִבְנְיָה בֶּן־ יְרֹחָם וְ/אֵלָה בֶן־ עֻזִּי בֶּן־ מִכְרִי וּ/מְשֻׁלָּם בֶּן־ שְׁפַטְיָה בֶּן־ רְעוּאֵל בֶּן־ יִבְנִיָּֽה ׃. Status: YELLOW.\n\n### YELLOW 10 — Ich bracia według ich rodowodów (werset dziewiąty)\nPropozycja: „Ich bracia według ich rodowodów: dziewięciuset pięćdziesięciu sześciu. Ci wszyscy mężowie byli głowami ojców dla domu swoich ojców.” (rekomenduję). Alternatywa: „A ich bracia według ich rodowodów: dziewięciuset pięćdziesięciu sześciu. Ci wszyscy mężowie byli głowami ojców dla domu swoich ojców.”. Uzasadnienie: וַ/אֲחֵי/הֶם לְ/תֹלְדוֹתָ/ם תְּשַׁע מֵאוֹת וַ/חֲמִשִּׁים וְ/שִׁשָּׁה כָּל־ אֵלֶּה אֲנָשִׁים רָאשֵׁי אָבוֹת לְ/בֵית אֲבֹתֵי/הֶֽם ׃. Status: YELLOW.\n\n### YELLOW 11 — Spośród kapłanów (werset dziesiąty)\nPropozycja: „Spośród kapłanów: Jedajasz, Jehojarib i Jakin;” (rekomenduję). Alternatywa: „A spośród kapłanów: Jedajasz, Jehojarib i Jakin;”. Uzasadnienie: וּ/מִן־ הַֽ/כֹּהֲנִים יְדַֽעְיָה וִ/יהוֹיָרִיב וְ/יָכִֽין ׃. Status: YELLOW.\n\n### YELLOW 12 — Azariasz, syn Chilkijjasza, syna Meszullama, syna Cadoka, syna (werset jedenasty)\nPropozycja: „Azariasz, syn Chilkijjasza, syna Meszullama, syna Cadoka, syna Merajota, syna Achituba, przełożony domu Bożego;” (rekomenduję). Alternatywa: „A azariasz, syn Chilkijjasza, syna Meszullama, syna Cadoka, syna Merajota, syna Achituba, przełożony domu Bożego;”. Uzasadnienie: וַ/עֲזַרְיָה בֶן־ חִלְקִיָּה בֶּן־ מְשֻׁלָּם בֶּן־ צָדוֹק בֶּן־ מְרָיוֹת בֶּן־ אֲחִיטוּב נְגִיד בֵּית הָ/אֱלֹהִֽים ׃. Status: YELLOW.\n\n### YELLOW 13 — Adajasz, syn Jerochama, syna Paszchura, syna Malkijjasza (werset dwunasty)\nPropozycja: „Adajasz, syn Jerochama, syna Paszchura, syna Malkijjasza; i Maasaj, syn Adiela, syna Jachzery, syna Meszullama, syna Meszillemita, syna Immera;” (rekomenduję). Alternatywa: „A adajasz, syn Jerochama, syna Paszchura, syna Malkijjasza; i Maasaj, syn Adiela, syna Jachzery, syna Meszullama, syna Meszillemita, syna Immera;”. Uzasadnienie: וַ/עֲדָיָה בֶּן־ יְרֹחָם בֶּן־ פַּשְׁחוּר בֶּן־ מַלְכִּיָּה וּ/מַעְשַׂי בֶּן־ עֲדִיאֵל בֶּן־ יַחְזֵרָה בֶּן־ מְשֻׁלָּם בֶּן־ מְשִׁלֵּמִית בֶּן־ אִמֵּֽר ׃. Status: YELLOW.\n\n### YELLOW 14 — oraz ich bracia, głowy domu swoich ojców (werset trzynasty)\nPropozycja: „oraz ich bracia, głowy domu swoich ojców: tysiąc siedmiuset sześćdziesięciu, dzielni mężowie do pracy służby w domu Bożym.” (rekomenduję). Alternatywa: „oraz ich bracia, głowy domu swoich ojców: tysiąc siedmiuset sześćdziesięciu, dzielni mężowie do pracy służby w domu Bożym.”. Uzasadnienie: וַ/אֲחֵי/הֶם רָאשִׁים לְ/בֵית אֲבוֹתָ/ם אֶלֶף וּ/שְׁבַע מֵאוֹת וְ/שִׁשִּׁים גִּבּוֹרֵי חֵיל מְלֶאכֶת עֲבוֹדַת בֵּית־ הָ/אֱלֹהִֽים ׃. Status: YELLOW.\n\n### YELLOW 15 — Spośród Lewitów (werset czternasty)\nPropozycja: „Spośród Lewitów: Szemajasz, syn Chaszuba, syna Azrikama, syna Chaszabjasza, spośród synów Merariego;” (rekomenduję). Alternatywa: „A spośród Lewitów: Szemajasz, syn Chaszuba, syna Azrikama, syna Chaszabjasza, spośród synów Merariego;”. Uzasadnienie: וּ/מִֽן־ הַ/לְוִיִּם שְׁמַֽעְיָה בֶן־ חַשּׁוּב בֶּן־ עַזְרִיקָם בֶּן־ חֲשַׁבְיָה מִן־ בְּנֵי מְרָרִֽי ׃. Status: YELLOW.\n\n### YELLOW 16 — Bakbakkar, Cheresz i Galal (werset piętnasty)\nPropozycja: „Bakbakkar, Cheresz i Galal; oraz Mattanjasz, syn Miki, syna Zikriego, syna Asafa;” (rekomenduję). Alternatywa: „A bakbakkar, Cheresz i Galal; oraz Mattanjasz, syn Miki, syna Zikriego, syna Asafa;”. Uzasadnienie: וּ/בַקְבַּקַּר חֶרֶשׁ וְ/גָלָל וּ/מַתַּנְיָה בֶּן־ מִיכָא בֶּן־ זִכְרִי בֶּן־ אָסָֽף ׃. Status: YELLOW.\n\n### YELLOW 17 — Obadiasz, syn Szemajasza, syna Galala, syna Jedutuna (werset szesnasty)\nPropozycja: „Obadiasz, syn Szemajasza, syna Galala, syna Jedutuna; i Berekjasz, syn Asy, syna Elkany, mieszkający w osiedlach Netofatytów.” (rekomenduję). Alternatywa: „A obadiasz, syn Szemajasza, syna Galala, syna Jedutuna; i Berekjasz, syn Asy, syna Elkany, mieszkający w osiedlach Netofatytów.”. Uzasadnienie: וְ/עֹבַדְיָה בֶּֽן־ שְׁמַֽעְיָה בֶּן־ גָּלָל בֶּן־ יְדוּתוּן וּ/בֶרֶכְיָה בֶן־ אָסָא בֶּן־ אֶלְקָנָה הַ/יּוֹשֵׁב בְּ/חַצְרֵי נְטוֹפָתִֽי ׃. Status: YELLOW.\n\n### YELLOW 18 — Odźwierni (werset siedemnasty)\nPropozycja: „Odźwierni: Szallum, Akkub, Talmon i Achiman oraz ich bracia; Szallum był głową.” (rekomenduję). Alternatywa: „A odźwierni: Szallum, Akkub, Talmon i Achiman oraz ich bracia; Szallum był głową.”. Uzasadnienie: וְ/הַ/שֹּׁעֲרִים שַׁלּוּם וְ/עַקּוּב וְ/טַלְמֹן וַ/אֲחִימָן וַ/אֲחִי/הֶם שַׁלּוּם הָ/רֹֽאשׁ ׃. Status: YELLOW.\n\n### YELLOW 19 — Aż dotąd przy bramie króla, na wschód (werset osiemnasty)\nPropozycja: „Aż dotąd przy bramie króla, na wschód; oni byli odźwiernymi obozów synów Lewiego.” (rekomenduję). Alternatywa: „A aż dotąd przy bramie króla, na wschód; oni byli odźwiernymi obozów synów Lewiego.”. Uzasadnienie: וְֽ/עַד־ הֵנָּה בְּ/שַׁעַר הַ/מֶּלֶךְ מִזְרָחָ/ה הֵמָּה הַ/שֹּׁעֲרִים לְ/מַחֲנוֹת בְּנֵי לֵוִֽי ׃. Status: YELLOW.\n\n### YELLOW 20 — Szallum, syn Korego, syna Ebjasafa, syna Koracha, i jego bracia z (werset dziewiętnasty)\nPropozycja: „Szallum, syn Korego, syna Ebjasafa, syna Koracha, i jego bracia z domu jego ojca, Korachyci, byli nad pracą służby, stróżami progów namiotu; a ich ojcowie byli nad obozem PANA, stróżami wejścia.” (rekomenduję). Alternatywa: „A szallum, syn Korego, syna Ebjasafa, syna Koracha, i jego bracia z domu jego ojca, Korachyci, byli nad pracą służby, stróżami progów namiotu; a ich ojcowie byli nad obozem PANA, stróżami wejścia.”. Uzasadnienie: וְ/שַׁלּוּם בֶּן־ קוֹרֵא בֶּן־ אֶבְיָסָף בֶּן־ קֹרַח וְֽ/אֶחָי/ו לְ/בֵית־ אָבִי/ו הַ/קָּרְחִים עַל מְלֶאכֶת הָ/עֲבוֹדָה שֹׁמְרֵי הַ/סִּפִּים לָ/אֹהֶל וַ/אֲבֹֽתֵי/הֶם עַל־ מַחֲנֵה יְהוָה שֹׁמְרֵי הַ/מָּבֽוֹא ׃. Status: YELLOW.\n\n### YELLOW 21 — Pinechas, syn Eleazara, był wcześniej przełożonym nad nimi (werset dwudziesty)\nPropozycja: „Pinechas, syn Eleazara, był wcześniej przełożonym nad nimi; PAN był z nim.” (rekomenduję). Alternatywa: „A pinechas, syn Eleazara, był wcześniej przełożonym nad nimi; PAN był z nim.”. Uzasadnienie: וּ/פִֽינְחָס בֶּן־ אֶלְעָזָר נָגִיד הָיָה עֲלֵי/הֶם לְ/פָנִים יְהוָה עִמּֽ/וֹ ׃. Status: YELLOW.\n\n### YELLOW 22 — Zachariasz, syn Meszelemjasza, był odźwiernym wejścia do namiotu (werset dwudziesty pierwszy)\nPropozycja: „Zachariasz, syn Meszelemjasza, był odźwiernym wejścia do namiotu zgromadzenia.” (rekomenduję). Alternatywa: „A zachariasz, syn Meszelemjasza, był odźwiernym wejścia do namiotu zgromadzenia.”. Uzasadnienie: זְכַרְיָה בֶּן מְשֶֽׁלֶמְיָה שֹׁעֵר פֶּתַח לְ/אֹהֶל מוֹעֵֽד ׃. Status: YELLOW.\n\n### YELLOW 23 — Wszystkich wybranych na odźwiernych progów było dwustu dwunastu (werset dwudziesty drugi)\nPropozycja: „Wszystkich wybranych na odźwiernych progów było dwustu dwunastu; oni w swoich osiedlach byli spisani w rodowodach. Ich ustanowili Dawid i Samuel, widzący, w ich wierności.” (rekomenduję). Alternatywa: „A wszystkich wybranych na odźwiernych progów było dwustu dwunastu; oni w swoich osiedlach byli spisani w rodowodach. Ich ustanowili Dawid i Samuel, widzący, w ich wierności.”. Uzasadnienie: כֻּלָּ/ם הַ/בְּרוּרִים לְ/שֹׁעֲרִים בַּ/סִּפִּים מָאתַיִם וּ/שְׁנֵים עָשָׂר הֵמָּה בְ/חַצְרֵי/הֶם הִתְיַחְשָׂ/ם הֵמָּה יִסַּד דָּוִיד וּ/שְׁמוּאֵל הָ/רֹאֶה בֶּ/אֱמוּנָתָֽ/ם ׃. Status: YELLOW.\n\n### YELLOW 24 — Oni i ich synowie byli przy bramach domu PANA, domu namiotu, na (werset dwudziesty trzeci)\nPropozycja: „Oni i ich synowie byli przy bramach domu PANA, domu namiotu, na strażach.” (rekomenduję). Alternatywa: „A oni i ich synowie byli przy bramach domu PANA, domu namiotu, na strażach.”. Uzasadnienie: וְ/הֵם וּ/בְנֵי/הֶם עַל־ הַ/שְּׁעָרִים לְ/בֵית־ יְהוָה לְ/בֵית־ הָ/אֹהֶל לְ/מִשְׁמָרֽוֹת ׃. Status: YELLOW.\n\n### YELLOW 25 — Odźwierni byli na czterech stronach (werset dwudziesty czwarty)\nPropozycja: „Odźwierni byli na czterech stronach: wschód, zachód, północ i południe.” (rekomenduję). Alternatywa: „A odźwierni byli na czterech stronach: wschód, zachód, północ i południe.”. Uzasadnienie: לְ/אַרְבַּע רוּחוֹת יִהְיוּ הַ/שֹּׁעֲרִים מִזְרָח יָמָּ/ה צָפוֹנָ/ה וָ/נֶֽגְבָּ/ה ׃. Status: YELLOW.\n\n### YELLOW 26 — Ich bracia w swoich osiedlach mieli przychodzić co siedem dni, od (werset dwudziesty piąty)\nPropozycja: „Ich bracia w swoich osiedlach mieli przychodzić co siedem dni, od czasu do czasu, wraz z nimi.” (rekomenduję). Alternatywa: „A ich bracia w swoich osiedlach mieli przychodzić co siedem dni, od czasu do czasu, wraz z nimi.”. Uzasadnienie: וַ/אֲחֵי/הֶם בְּ/חַצְרֵי/הֶם לָ/בוֹא לְ/שִׁבְעַת הַ/יָּמִים מֵ/עֵת אֶל־ עֵת עִם־ אֵֽלֶּה ׃. Status: YELLOW.\n\n### YELLOW 27 — Bo w wierności byli czterej dzielni odźwierni (werset dwudziesty szósty)\nPropozycja: „Bo w wierności byli czterej dzielni odźwierni; oni, Lewici, byli nad komnatami i nad skarbcami domu Bożego.” (rekomenduję). Alternatywa: „A bo w wierności byli czterej dzielni odźwierni; oni, Lewici, byli nad komnatami i nad skarbcami domu Bożego.”. Uzasadnienie: כִּי בֶ/אֱמוּנָה הֵמָּה אַרְבַּעַת גִּבֹּרֵי הַ/שֹּׁעֲרִים הֵם הַ/לְוִיִּם וְ/הָיוּ עַל־ הַ/לְּשָׁכוֹת וְ/עַל הָ/אֹצְרוֹת בֵּית הָ/אֱלֹהִֽים ׃. Status: YELLOW.\n\n### YELLOW 28 — Nocowali wokół domu Bożego, bo na nich spoczywała straż i oni byli (werset dwudziesty siódmy)\nPropozycja: „Nocowali wokół domu Bożego, bo na nich spoczywała straż i oni byli nad kluczem, co rano.” (rekomenduję). Alternatywa: „A nocowali wokół domu Bożego, bo na nich spoczywała straż i oni byli nad kluczem, co rano.”. Uzasadnienie: וּ/סְבִיבוֹת בֵּית־ הָ/אֱלֹהִים יָלִינוּ כִּֽי־ עֲלֵי/הֶם מִשְׁמֶרֶת וְ/הֵם עַל־ הַ/מַּפְתֵּחַ וְ/לַ/בֹּקֶר לַ/בֹּֽקֶר ׃. Status: YELLOW.\n\n### YELLOW 29 — Niektórzy z nich byli nad naczyniami służby, bo wnoszono je według (werset dwudziesty ósmy)\nPropozycja: „Niektórzy z nich byli nad naczyniami służby, bo wnoszono je według liczby i wynoszono według liczby.” (rekomenduję). Alternatywa: „A niektórzy z nich byli nad naczyniami służby, bo wnoszono je według liczby i wynoszono według liczby.”. Uzasadnienie: וּ/מֵ/הֶם עַל־ כְּלֵי הָ/עֲבוֹדָה כִּֽי־ בְ/מִסְפָּר יְבִיאוּ/ם וּ/בְ/מִסְפָּר יוֹצִיאֽוּ/ם ׃. Status: YELLOW.\n\n### YELLOW 30 — Niektórzy z nich byli wyznaczeni nad naczyniami, nad wszystkimi (werset dwudziesty dziewiąty)\nPropozycja: „Niektórzy z nich byli wyznaczeni nad naczyniami, nad wszystkimi naczyniami świętymi oraz nad mąką, winem, oliwą, kadzidłem i wonnościami.” (rekomenduję). Alternatywa: „A niektórzy z nich byli wyznaczeni nad naczyniami, nad wszystkimi naczyniami świętymi oraz nad mąką, winem, oliwą, kadzidłem i wonnościami.”. Uzasadnienie: וּ/מֵ/הֶם מְמֻנִּים עַל־ הַ/כֵּלִים וְ/עַל כָּל־ כְּלֵי הַ/קֹּדֶשׁ וְ/עַל־ הַ/סֹּלֶת וְ/הַ/יַּיִן וְ/הַ/שֶּׁמֶן וְ/הַ/לְּבוֹנָה וְ/הַ/בְּשָׂמִֽים ׃. Status: YELLOW.\n\n### YELLOW 31 — Niektórzy spośród synów kapłanów sporządzali maść z wonności (werset trzydziesty)\nPropozycja: „Niektórzy spośród synów kapłanów sporządzali maść z wonności.” (rekomenduję). Alternatywa: „A niektórzy spośród synów kapłanów sporządzali maść z wonności.”. Uzasadnienie: וּ/מִן־ בְּנֵי הַ/כֹּהֲנִים רֹקְחֵי הַ/מִּרְקַחַת לַ/בְּשָׂמִֽים ׃. Status: YELLOW.\n\n### YELLOW 32 — Mattitjasz spośród Lewitów, pierworodny Szalluma Korachyty, w (werset trzydziesty pierwszy)\nPropozycja: „Mattitjasz spośród Lewitów, pierworodny Szalluma Korachyty, w wierności był nad wypiekiem placków.” (rekomenduję). Alternatywa: „A mattitjasz spośród Lewitów, pierworodny Szalluma Korachyty, w wierności był nad wypiekiem placków.”. Uzasadnienie: וּ/מַתִּתְיָה מִן־ הַ/לְוִיִּם הוּא הַ/בְּכוֹר לְ/שַׁלֻּם הַ/קָּרְחִי בֶּ/אֱמוּנָה עַל מַעֲשֵׂה הַ/חֲבִתִּֽים ׃. Status: YELLOW.\n\n### YELLOW 33 — Niektórzy spośród synów Kehatytów, spośród ich braci, byli nad (werset trzydziesty drugi)\nPropozycja: „Niektórzy spośród synów Kehatytów, spośród ich braci, byli nad chlebem pokładnym, aby przygotowywać go szabat za szabatem.” (rekomenduję). Alternatywa: „A niektórzy spośród synów Kehatytów, spośród ich braci, byli nad chlebem pokładnym, aby przygotowywać go szabat za szabatem.”. Uzasadnienie: וּ/מִן־ בְּנֵי הַ/קְּהָתִי מִן־ אֲחֵי/הֶם עַל־ לֶחֶם הַֽ/מַּעֲרָכֶת לְ/הָכִין שַׁבַּת שַׁבָּֽת ׃. Status: YELLOW.\n\n### YELLOW 34 — Ketiw/qere פטירים / פְּטוּרִ֑ים (werset trzydziesty trzeci)\nPropozycja: za qere „wolni od innych zajęć” (rekomenduję). Alternatywa: za ketiw פטירים w zapisie spółgłoskowym bez samogłosek qere. Uzasadnienie: ketiw פטירים, qere פְּטוּרִ֑ים; Przekład za qere, ketiw zachowane w warstwie Oryginał. Status: YELLOW.\n\n### YELLOW 35 — Ci śpiewacy, głowy ojców Lewitów, w komnatach byli wolni od innych (werset trzydziesty trzeci)\nPropozycja: „Ci śpiewacy, głowy ojców Lewitów, w komnatach byli wolni od innych zajęć, bo dniem i nocą spoczywała na nich praca.” (rekomenduję). Alternatywa: „A ci śpiewacy, głowy ojców Lewitów, w komnatach byli wolni od innych zajęć, bo dniem i nocą spoczywała na nich praca.”. Uzasadnienie: וְ/אֵלֶּה הַ/מְשֹׁרְרִים רָאשֵׁי אָבוֹת לַ/לְוִיִּם בַּ/לְּשָׁכֹת פטירים כִּֽי־ יוֹמָם וָ/לַיְלָה עֲלֵי/הֶם בַּ/מְּלָאכָֽה ׃. Status: YELLOW.\n\n### YELLOW 36 — Ci byli głowami ojców Lewitów według swoich rodowodów, głowami (werset trzydziesty czwarty)\nPropozycja: „Ci byli głowami ojców Lewitów według swoich rodowodów, głowami; ci mieszkali w Jerozolimie.” (rekomenduję). Alternatywa: „A ci byli głowami ojców Lewitów według swoich rodowodów, głowami; ci mieszkali w Jerozolimie.”. Uzasadnienie: אֵלֶּה רָאשֵׁי הָ/אָבוֹת לַ/לְוִיִּם לְ/תֹלְדוֹתָ/ם רָאשִׁים אֵלֶּה יָשְׁבוּ בִ/ירוּשָׁלִָֽם ׃. Status: YELLOW.\n\n### YELLOW 37 — Ketiw/qere יעואל / יְעִיאֵ֑ל (werset trzydziesty piąty)\nPropozycja: za qere „Jeiel” (rekomenduję). Alternatywa: za ketiw יעואל w zapisie spółgłoskowym bez samogłosek qere. Uzasadnienie: ketiw יעואל, qere יְעִיאֵ֑ל; Przekład za qere, ketiw zachowane w warstwie Oryginał. Status: YELLOW.\n\n### YELLOW 38 — W Gibeonie mieszkali (werset trzydziesty piąty)\nPropozycja: „W Gibeonie mieszkali: ojciec Gibeonu, Jeiel, a imię jego żony — Maaka;” (rekomenduję). Alternatywa: „A w Gibeonie mieszkali: ojciec Gibeonu, Jeiel, a imię jego żony — Maaka;”. Uzasadnienie: וּ/בְ/גִבְעוֹן יָשְׁבוּ אֲבִֽי־ גִבְעוֹן יעואל וְ/שֵׁם אִשְׁתּ/וֹ מַעֲכָֽה ׃. Status: YELLOW.\n\n### YELLOW 39 — jego pierworodny syn Abdon, oraz Cur, Kisz, Baal, Ner i Nadab (werset trzydziesty szósty)\nPropozycja: „jego pierworodny syn Abdon, oraz Cur, Kisz, Baal, Ner i Nadab,” (rekomenduję). Alternatywa: „jego pierworodny syn Abdon, oraz Cur, Kisz, Baal, Ner i Nadab,”. Uzasadnienie: וּ/בְנ/וֹ הַ/בְּכוֹר עַבְדּוֹן וְ/צוּר וְ/קִישׁ וּ/בַעַל וְ/נֵר וְ/נָדָֽב ׃. Status: YELLOW.\n\n### YELLOW 40 — Gedor, Achjo, Zachariasz i Miklot (werset trzydziesty siódmy)\nPropozycja: „Gedor, Achjo, Zachariasz i Miklot.” (rekomenduję). Alternatywa: „A gedor, Achjo, Zachariasz i Miklot.”. Uzasadnienie: וּ/גְדוֹר וְ/אַחְיוֹ וּ/זְכַרְיָה וּ/מִקְלֽוֹת ׃. Status: YELLOW.\n\n### YELLOW 41 — Miklot spłodził Szimeama (werset trzydziesty ósmy)\nPropozycja: „Miklot spłodził Szimeama; oni także mieszkali naprzeciw swoich braci w Jerozolimie wraz ze swoimi braćmi.” (rekomenduję). Alternatywa: „A miklot spłodził Szimeama; oni także mieszkali naprzeciw swoich braci w Jerozolimie wraz ze swoimi braćmi.”. Uzasadnienie: וּ/מִקְלוֹת הוֹלִיד אֶת־ שִׁמְאָם וְ/אַף־ הֵם נֶגֶד אֲחֵי/הֶם יָשְׁבוּ בִ/ירֽוּשָׁלִַם עִם־ אֲחֵי/הֶֽם ׃. Status: YELLOW.\n\n### YELLOW 42 — Ner spłodził Kisza, Kisz spłodził Saula, a Saul spłodził Jonatana, (werset trzydziesty dziewiąty)\nPropozycja: „Ner spłodził Kisza, Kisz spłodził Saula, a Saul spłodził Jonatana, Malkiszue, Abinadaba i Eszbaala.” (rekomenduję). Alternatywa: „A ner spłodził Kisza, Kisz spłodził Saula, a Saul spłodził Jonatana, Malkiszue, Abinadaba i Eszbaala.”. Uzasadnienie: וְ/נֵר הוֹלִיד אֶת־ קִישׁ וְ/קִישׁ הוֹלִיד אֶת־ שָׁאוּל וְ/שָׁאוּל הוֹלִיד אֶת־ יְהֽוֹנָתָן וְ/אֶת־ מַלְכִּי־ שׁוּעַ וְ/אֶת־ אֲבִינָדָב וְ/אֶת־ אֶשְׁבָּֽעַל ׃. Status: YELLOW.\n\n### YELLOW 43 — Syn Jonatana (werset czterdziesty)\nPropozycja: „Syn Jonatana: Meribbaal; Meribbaal spłodził Mikę.” (rekomenduję). Alternatywa: „A syn Jonatana: Meribbaal; Meribbaal spłodził Mikę.”. Uzasadnienie: וּ/בֶן־ יְהוֹנָתָן מְרִיב בָּעַל וּ/מְרִי־ בַעַל הוֹלִיד אֶת־ מִיכָֽה ׃. Status: YELLOW.\n\n### YELLOW 44 — Synowie Miki (werset czterdziesty pierwszy)\nPropozycja: „Synowie Miki: Piton, Melek i Tachrea.” (rekomenduję). Alternatywa: „A synowie Miki: Piton, Melek i Tachrea.”. Uzasadnienie: וּ/בְנֵי מִיכָה פִּיתוֹן וָ/מֶלֶךְ וְ/תַחְרֵֽעַ ׃. Status: YELLOW.\n\n### YELLOW 45 — Achaz spłodził Jaarę (werset czterdziesty drugi)\nPropozycja: „Achaz spłodził Jaarę; Jaara spłodził Alemeta, Azmaweta i Zimriego; a Zimri spłodził Moce.” (rekomenduję). Alternatywa: „A achaz spłodził Jaarę; Jaara spłodził Alemeta, Azmaweta i Zimriego; a Zimri spłodził Moce.”. Uzasadnienie: וְ/אָחָז הוֹלִיד אֶת־ יַעְרָה וְ/יַעְרָה הוֹלִיד אֶת־ עָלֶמֶת וְ/אֶת־ עַזְמָוֶת וְ/אֶת־ זִמְרִי וְ/זִמְרִי הוֹלִיד אֶת־ מוֹצָֽא ׃. Status: YELLOW.\n\n### YELLOW 46 — Moca spłodził Bineę (werset czterdziesty trzeci)\nPropozycja: „Moca spłodził Bineę; Refajasz był jego synem, Eleasa jego synem, Acel jego synem.” (rekomenduję). Alternatywa: „A moca spłodził Bineę; Refajasz był jego synem, Eleasa jego synem, Acel jego synem.”. Uzasadnienie: וּ/מוֹצָא הוֹלִיד אֶת־ בִּנְעָא וּ/רְפָיָה בְנ/וֹ אֶלְעָשָׂה בְנ/וֹ אָצֵל בְּנֽ/וֹ ׃. Status: YELLOW.\n\n### YELLOW 47 — Acel miał sześciu synów, a oto ich imiona (werset czterdziesty czwarty)\nPropozycja: „Acel miał sześciu synów, a oto ich imiona: Azrikam, Bochru, Iszmael, Szearjasz, Obadiasz i Chanan. Ci byli synami Acela.” (rekomenduję). Alternatywa: „A acel miał sześciu synów, a oto ich imiona: Azrikam, Bochru, Iszmael, Szearjasz, Obadiasz i Chanan. Ci byli synami Acela.”. Uzasadnienie: וּ/לְ/אָצֵל שִׁשָּׁה בָנִים וְ/אֵלֶּה שְׁמוֹתָ/ם עַזְרִיקָם בֹּכְרוּ וְ/יִשְׁמָעֵאל וּ/שְׁעַרְיָה וְ/עֹבַדְיָה וְ/חָנָן אֵלֶּה בְּנֵי אָצַֽל ׃. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapisy ketiw/qere odnotowane w warstwach Oryginału i Głębi oraz na kartach decyzji."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.1CH.9",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nW tym rozdziale służba Boża to także klucz otwierany co rano, naczynia liczone przy wnoszeniu i wynoszeniu oraz chleb przygotowywany szabat za szabatem. Wierność w małych, powtarzalnych zadaniach jest tu nazwana po imieniu, tak samo jak głowy rodów.\n\nPytania: Czy moje drobne, codzienne obowiązki traktuję jako służbę, czy tylko jako tło? Co dziś mogę wykonać wiernie, choć nikt tego nie zauważy?\n\nGest na dziś: wykonaj jedno małe zadanie dokładnie i do końca, bez rozgłosu.\n\nModlitwa: PANIE, ucz mnie wierności w tym, co powtarzalne i ukryte. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

@@ -1,0 +1,608 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "1CH",
+  "slug": "1-kronik",
+  "bookName": "Pierwsza Księga Kronik",
+  "shortRef": "1 Krn 8",
+  "chapter": 8,
+  "chapterTitle": "Pierwsza Księga Kronik — Rozdział 8",
+  "expectedVerseCount": 40,
+  "edition": "bcc-pl",
+  "revision": "0.33.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-1CH3-12"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/1-kronik/8/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Beniamin i synowie Beli",
+      "startVerse": 1,
+      "endVerse": 5
+    },
+    {
+      "title": "Ehud, Geba i Manachat",
+      "startVerse": 6,
+      "endVerse": 7
+    },
+    {
+      "title": "Szacharajim, Chodesz i Chuszim",
+      "startVerse": 8,
+      "endVerse": 11
+    },
+    {
+      "title": "Elpaal, Beria i Szema",
+      "startVerse": 12,
+      "endVerse": 13
+    },
+    {
+      "title": "Rodziny mieszkające w Jerozolimie",
+      "startVerse": 14,
+      "endVerse": 28
+    },
+    {
+      "title": "Gibeon i ojciec Gibeona",
+      "startVerse": 29,
+      "endVerse": 32
+    },
+    {
+      "title": "Ner, Kisz, Saul i Jonatan",
+      "startVerse": 33,
+      "endVerse": 34
+    },
+    {
+      "title": "Mika, Acel i synowie Ulama",
+      "startVerse": 35,
+      "endVerse": 40
+    }
+  ],
+  "verses": [
+    {
+      "id": "1CH.8.1",
+      "number": 1,
+      "text": "Beniamin spłodził Belę, swojego pierworodnego, Aszbela, drugiego, i Achracha, trzeciego,",
+      "sourceRefs": [
+        "orig.1CH.8.1"
+      ]
+    },
+    {
+      "id": "1CH.8.2",
+      "number": 2,
+      "text": "Nocha, czwartego, i Rafę, piątego.",
+      "sourceRefs": [
+        "orig.1CH.8.2"
+      ]
+    },
+    {
+      "id": "1CH.8.3",
+      "number": 3,
+      "text": "Bela miał synów: Addara, Gerę i Abihuda,",
+      "sourceRefs": [
+        "orig.1CH.8.3"
+      ]
+    },
+    {
+      "id": "1CH.8.4",
+      "number": 4,
+      "text": "Abiszue, Naamana i Achoacha,",
+      "sourceRefs": [
+        "orig.1CH.8.4"
+      ]
+    },
+    {
+      "id": "1CH.8.5",
+      "number": 5,
+      "text": "Gerę, Szefufana i Churama.",
+      "sourceRefs": [
+        "orig.1CH.8.5"
+      ]
+    },
+    {
+      "id": "1CH.8.6",
+      "number": 6,
+      "text": "Ci byli synami Ehuda; ci byli głowami ojców mieszkańców Geby i przesiedlili ich do Manachatu:",
+      "sourceRefs": [
+        "orig.1CH.8.6"
+      ]
+    },
+    {
+      "id": "1CH.8.7",
+      "number": 7,
+      "text": "Naaman, Achijja i Gera; on ich przesiedlił i spłodził Uzzę i Achichuda.",
+      "sourceRefs": [
+        "orig.1CH.8.7"
+      ]
+    },
+    {
+      "id": "1CH.8.8",
+      "number": 8,
+      "text": "Szacharajim spłodził na polu Moabu, po odesłaniu Chuszim i Baary, swoich żon.",
+      "sourceRefs": [
+        "orig.1CH.8.8"
+      ]
+    },
+    {
+      "id": "1CH.8.9",
+      "number": 9,
+      "text": "Spłodził z Chodesz, swojej żony: Jobaba, Cibję, Meszę i Malkama,",
+      "sourceRefs": [
+        "orig.1CH.8.9"
+      ]
+    },
+    {
+      "id": "1CH.8.10",
+      "number": 10,
+      "text": "Jeuca, Sakjasza i Mirmę; ci byli jego synami, głowami ojców.",
+      "sourceRefs": [
+        "orig.1CH.8.10"
+      ]
+    },
+    {
+      "id": "1CH.8.11",
+      "number": 11,
+      "text": "Z Chuszim spłodził Abituba i Elpaala.",
+      "sourceRefs": [
+        "orig.1CH.8.11"
+      ]
+    },
+    {
+      "id": "1CH.8.12",
+      "number": 12,
+      "text": "Synowie Elpaala: Eber, Miszam i Szemed; on zbudował Ono i Lod oraz jego wioski.",
+      "sourceRefs": [
+        "orig.1CH.8.12"
+      ]
+    },
+    {
+      "id": "1CH.8.13",
+      "number": 13,
+      "text": "Beria i Szema; ci byli głowami ojców mieszkańców Ajjalonu; oni odpędzili mieszkańców Gat.",
+      "sourceRefs": [
+        "orig.1CH.8.13"
+      ]
+    },
+    {
+      "id": "1CH.8.14",
+      "number": 14,
+      "text": "Achjo, Szaszak i Jeremot,",
+      "sourceRefs": [
+        "orig.1CH.8.14"
+      ]
+    },
+    {
+      "id": "1CH.8.15",
+      "number": 15,
+      "text": "Zebadiasz, Arad i Eder,",
+      "sourceRefs": [
+        "orig.1CH.8.15"
+      ]
+    },
+    {
+      "id": "1CH.8.16",
+      "number": 16,
+      "text": "Michał, Jiszpa i Jocha, synowie Berii.",
+      "sourceRefs": [
+        "orig.1CH.8.16"
+      ]
+    },
+    {
+      "id": "1CH.8.17",
+      "number": 17,
+      "text": "Zebadiasz, Meszullam, Chizki i Cheber,",
+      "sourceRefs": [
+        "orig.1CH.8.17"
+      ]
+    },
+    {
+      "id": "1CH.8.18",
+      "number": 18,
+      "text": "Jiszmeraj, Jizlijasz i Jobab, synowie Elpaala.",
+      "sourceRefs": [
+        "orig.1CH.8.18"
+      ]
+    },
+    {
+      "id": "1CH.8.19",
+      "number": 19,
+      "text": "Jakim, Zikri i Zabdi,",
+      "sourceRefs": [
+        "orig.1CH.8.19"
+      ]
+    },
+    {
+      "id": "1CH.8.20",
+      "number": 20,
+      "text": "Elienaj, Cilletaj i Eliel,",
+      "sourceRefs": [
+        "orig.1CH.8.20"
+      ]
+    },
+    {
+      "id": "1CH.8.21",
+      "number": 21,
+      "text": "Adajasz, Berajasz i Szimrat, synowie Szimejego.",
+      "sourceRefs": [
+        "orig.1CH.8.21"
+      ]
+    },
+    {
+      "id": "1CH.8.22",
+      "number": 22,
+      "text": "Jiszpan, Eber i Eliel,",
+      "sourceRefs": [
+        "orig.1CH.8.22"
+      ]
+    },
+    {
+      "id": "1CH.8.23",
+      "number": 23,
+      "text": "Abdon, Zikri i Chanan,",
+      "sourceRefs": [
+        "orig.1CH.8.23"
+      ]
+    },
+    {
+      "id": "1CH.8.24",
+      "number": 24,
+      "text": "Chananjasz, Elam i Antotijjasz,",
+      "sourceRefs": [
+        "orig.1CH.8.24"
+      ]
+    },
+    {
+      "id": "1CH.8.25",
+      "number": 25,
+      "text": "Jifdejasz i Penuel, synowie Szaszaka.",
+      "sourceRefs": [
+        "orig.1CH.8.25"
+      ]
+    },
+    {
+      "id": "1CH.8.26",
+      "number": 26,
+      "text": "Szamszeraj, Szecharjasz i Ataljasz,",
+      "sourceRefs": [
+        "orig.1CH.8.26"
+      ]
+    },
+    {
+      "id": "1CH.8.27",
+      "number": 27,
+      "text": "Jaareszjasz, Elijasz i Zikri, synowie Jerochama.",
+      "sourceRefs": [
+        "orig.1CH.8.27"
+      ]
+    },
+    {
+      "id": "1CH.8.28",
+      "number": 28,
+      "text": "Ci byli głowami ojców według swoich pokoleń, głowami; ci mieszkali w Jerozolimie.",
+      "sourceRefs": [
+        "orig.1CH.8.28"
+      ]
+    },
+    {
+      "id": "1CH.8.29",
+      "number": 29,
+      "text": "A w Gibeonie mieszkał ojciec Gibeona, a imię jego żony: Maaka,",
+      "sourceRefs": [
+        "orig.1CH.8.29"
+      ]
+    },
+    {
+      "id": "1CH.8.30",
+      "number": 30,
+      "text": "a jego syn pierworodny: Abdon, oraz Cur, Kisz, Baal i Nadab,",
+      "sourceRefs": [
+        "orig.1CH.8.30"
+      ]
+    },
+    {
+      "id": "1CH.8.31",
+      "number": 31,
+      "text": "Gedor, Achjo i Zeker.",
+      "sourceRefs": [
+        "orig.1CH.8.31"
+      ]
+    },
+    {
+      "id": "1CH.8.32",
+      "number": 32,
+      "text": "Miklot spłodził Szimeę; także oni mieszkali w Jerozolimie naprzeciw swoich braci, wraz ze swoimi braćmi.",
+      "sourceRefs": [
+        "orig.1CH.8.32"
+      ]
+    },
+    {
+      "id": "1CH.8.33",
+      "number": 33,
+      "text": "Ner spłodził Kisza, a Kisz spłodził Saula; Saul spłodził Jonatana, Malkiszue, Abinadaba i Eszbaala.",
+      "sourceRefs": [
+        "orig.1CH.8.33"
+      ]
+    },
+    {
+      "id": "1CH.8.34",
+      "number": 34,
+      "text": "Syn Jonatana: Merib-Baal; a Merib-Baal spłodził Mikę.",
+      "sourceRefs": [
+        "orig.1CH.8.34"
+      ]
+    },
+    {
+      "id": "1CH.8.35",
+      "number": 35,
+      "text": "Synowie Miki: Piton, Melek, Tarea i Achaz.",
+      "sourceRefs": [
+        "orig.1CH.8.35"
+      ]
+    },
+    {
+      "id": "1CH.8.36",
+      "number": 36,
+      "text": "Achaz spłodził Jehoaddę, a Jehoadda spłodził Alemeta, Azmaweta i Zimriego; a Zimri spłodził Moce.",
+      "sourceRefs": [
+        "orig.1CH.8.36"
+      ]
+    },
+    {
+      "id": "1CH.8.37",
+      "number": 37,
+      "text": "Moca spłodził Bineę; Rafa, jego syn, Eleasa, jego syn, Acel, jego syn.",
+      "sourceRefs": [
+        "orig.1CH.8.37"
+      ]
+    },
+    {
+      "id": "1CH.8.38",
+      "number": 38,
+      "text": "Acel miał sześciu synów, a oto ich imiona: Azrikam, Bochru, Iszmael, Szearyjasz, Obadiasz i Chanan; wszyscy ci byli synami Acela.",
+      "sourceRefs": [
+        "orig.1CH.8.38"
+      ]
+    },
+    {
+      "id": "1CH.8.39",
+      "number": 39,
+      "text": "Synowie Eszeka, jego brata: Ulam, jego pierworodny, Jeusz, drugi, i Elifelet, trzeci.",
+      "sourceRefs": [
+        "orig.1CH.8.39"
+      ]
+    },
+    {
+      "id": "1CH.8.40",
+      "number": 40,
+      "text": "Synowie Ulama byli mężczyznami, dzielnymi wojownikami, napinającymi łuk, i mieli wielu synów i wnuków: stu pięćdziesięciu; wszyscy ci byli spośród synów Beniamina.",
+      "sourceRefs": [
+        "orig.1CH.8.40"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.1CH.8.1",
+      "verseNumber": 1,
+      "text": "וּבִ֨נְיָמִ֔ן הוֹלִ֖יד אֶת־ בֶּ֣לַע בְּכֹר֑וֹ אַשְׁבֵּל֙ הַשֵּׁנִ֔י וְאַחְרַ֖ח הַשְּׁלִישִֽׁי ׃ Lematy: וּבִ֨נְיָמִ֔ן (1144); הוֹלִ֖יד (3205); אֶת (853); בֶּ֣לַע (1106); בְּכֹר֑וֹ (1060); אַשְׁבֵּל֙ (788); הַשֵּׁנִ֔י (8145); וְאַחְרַ֖ח (315); הַשְּׁלִישִֽׁי (7992)."
+    },
+    {
+      "id": "orig.1CH.8.2",
+      "verseNumber": 2,
+      "text": "נוֹחָה֙ הָֽרְבִיעִ֔י וְרָפָ֖א הַחֲמִישִֽׁי ׃ Lematy: נוֹחָה֙ (5119); הָֽרְבִיעִ֔י (7243); וְרָפָ֖א (7498); הַחֲמִישִֽׁי (2549)."
+    },
+    {
+      "id": "orig.1CH.8.3",
+      "verseNumber": 3,
+      "text": "וַיִּהְי֥וּ בָנִ֖ים לְבָ֑לַע אַדָּ֥ר וְגֵרָ֖א וַאֲבִיהֽוּד ׃ Lematy: וַיִּהְי֥וּ (1961); בָנִ֖ים (1121); לְבָ֑לַע (1106); אַדָּ֥ר (146); וְגֵרָ֖א (1617); וַאֲבִיהֽוּד (31)."
+    },
+    {
+      "id": "orig.1CH.8.4",
+      "verseNumber": 4,
+      "text": "וַאֲבִישׁ֥וּעַ וְנַעֲמָ֖ן וַאֲחֽוֹחַ ׃ Lematy: וַאֲבִישׁ֥וּעַ (50); וְנַעֲמָ֖ן (5283); וַאֲחֽוֹחַ (265)."
+    },
+    {
+      "id": "orig.1CH.8.5",
+      "verseNumber": 5,
+      "text": "וְגֵרָ֥א וּשְׁפוּפָ֖ן וְחוּרָֽם ׃ Lematy: וְגֵרָ֥א (1617); וּשְׁפוּפָ֖ן (8197); וְחוּרָֽם (2361)."
+    },
+    {
+      "id": "orig.1CH.8.6",
+      "verseNumber": 6,
+      "text": "וְאֵ֖לֶּה בְּנֵ֣י אֵח֑וּד אֵ֣לֶּה הֵ֞ם רָאשֵׁ֤י אָבוֹת֙ לְי֣וֹשְׁבֵי גֶ֔בַע וַיַּגְל֖וּם אֶל־ מָנָֽחַת ׃ Lematy: וְאֵ֖לֶּה (428); בְּנֵ֣י (1121); אֵח֑וּד (261); אֵ֣לֶּה (428); הֵ֞ם (1992); רָאשֵׁ֤י (7218); אָבוֹת֙ (1); לְי֣וֹשְׁבֵי (3427); גֶ֔בַע (1387); וַיַּגְל֖וּם (1540); אֶל (413); מָנָֽחַת (4506)."
+    },
+    {
+      "id": "orig.1CH.8.7",
+      "verseNumber": 7,
+      "text": "וְנַעֲמָ֧ן וַאֲחִיָּ֛ה וְגֵרָ֖א ה֣וּא הֶגְלָ֑ם וְהוֹלִ֥יד אֶת־ עֻזָּ֖א וְאֶת־ אֲחִיחֻֽד ׃ Lematy: וְנַעֲמָ֧ן (5283); וַאֲחִיָּ֛ה (281); וְגֵרָ֖א (1617); ה֣וּא (1931); הֶגְלָ֑ם (1540); וְהוֹלִ֥יד (3205); אֶת (853); עֻזָּ֖א (5798); וְאֶת (853); אֲחִיחֻֽד (284)."
+    },
+    {
+      "id": "orig.1CH.8.8",
+      "verseNumber": 8,
+      "text": "וְשַׁחֲרַ֗יִם הוֹלִיד֙ בִּשְׂדֵ֣ה מוֹאָ֔ב מִן־ שִׁלְח֖וֹ אֹתָ֑ם חוּשִׁ֥ים וְאֶֽת־ בַּעֲרָ֖א נָשָֽׁיו ׃ Lematy: וְשַׁחֲרַ֗יִם (7842); הוֹלִיד֙ (3205); בִּשְׂדֵ֣ה (7704); מוֹאָ֔ב (4124); מִן (4480); שִׁלְח֖וֹ (7971); אֹתָ֑ם (853); חוּשִׁ֥ים (2366); וְאֶֽת (853); בַּעֲרָ֖א (1199); נָשָֽׁיו (802)."
+    },
+    {
+      "id": "orig.1CH.8.9",
+      "verseNumber": 9,
+      "text": "וַיּ֖וֹלֶד מִן־ חֹ֣דֶשׁ אִשְׁתּ֑וֹ אֶת־ יוֹבָב֙ וְאֶת־ צִבְיָ֔א וְאֶת־ מֵישָׁ֖א וְאֶת־ מַלְכָּֽם ׃ Lematy: וַיּ֖וֹלֶד (3205); מִן (4480); חֹ֣דֶשׁ (2321); אִשְׁתּ֑וֹ (802); אֶת (853); יוֹבָב֙ (3103); וְאֶת (853); צִבְיָ֔א (6644); וְאֶת (853); מֵישָׁ֖א (4331); וְאֶת (853); מַלְכָּֽם (4445)."
+    },
+    {
+      "id": "orig.1CH.8.10",
+      "verseNumber": 10,
+      "text": "וְאֶת־ יְע֥וּץ וְאֶת־ שָֽׂכְיָ֖ה וְאֶת־ מִרְמָ֑ה אֵ֥לֶּה בָנָ֖יו רָאשֵׁ֥י אָבֽוֹת ׃ Lematy: וְאֶת (853); יְע֥וּץ (3263); וְאֶת (853); שָֽׂכְיָ֖ה (7634); וְאֶת (853); מִרְמָ֑ה (4821); אֵ֥לֶּה (428); בָנָ֖יו (1121); רָאשֵׁ֥י (7218); אָבֽוֹת (1)."
+    },
+    {
+      "id": "orig.1CH.8.11",
+      "verseNumber": 11,
+      "text": "וּמֵחֻשִׁ֛ים הוֹלִ֥יד אֶת־ אֲבִיט֖וּב וְאֶת־ אֶלְפָּֽעַל ׃ Lematy: וּמֵחֻשִׁ֛ים (2366); הוֹלִ֥יד (3205); אֶת (853); אֲבִיט֖וּב (36); וְאֶת (853); אֶלְפָּֽעַל (508)."
+    },
+    {
+      "id": "orig.1CH.8.12",
+      "verseNumber": 12,
+      "text": "וּבְנֵ֣י אֶלְפַּ֔עַל עֵ֥בֶר וּמִשְׁעָ֖ם וָשָׁ֑מֶד ה֚וּא בָּנָ֣ה אֶת־ אוֹנ֔וֹ וְאֶת־ לֹ֖ד וּבְנֹתֶֽיהָ ׃ Lematy: וּבְנֵ֣י (1121); אֶלְפַּ֔עַל (508); עֵ֥בֶר (5677); וּמִשְׁעָ֖ם (4936); וָשָׁ֑מֶד (8106); ה֚וּא (1931); בָּנָ֣ה (1129); אֶת (853); אוֹנ֔וֹ (207); וְאֶת (853); לֹ֖ד (3850); וּבְנֹתֶֽיהָ (1323)."
+    },
+    {
+      "id": "orig.1CH.8.13",
+      "verseNumber": 13,
+      "text": "וּבְרִעָ֣ה וָשֶׁ֔מַע הֵ֚מָּה רָאשֵׁ֣י הָאָב֔וֹת לְיוֹשְׁבֵ֖י אַיָּל֑וֹן הֵ֥מָּה הִבְרִ֖יחוּ אֶת־ י֥וֹשְׁבֵי גַֽת ׃ Lematy: וּבְרִעָ֣ה (1283); וָשֶׁ֔מַע (8087); הֵ֚מָּה (1992); רָאשֵׁ֣י (7218); הָאָב֔וֹת (1); לְיוֹשְׁבֵ֖י (3427); אַיָּל֑וֹן (357); הֵ֥מָּה (1992); הִבְרִ֖יחוּ (1272); אֶת (853); י֥וֹשְׁבֵי (3427); גַֽת (1661)."
+    },
+    {
+      "id": "orig.1CH.8.14",
+      "verseNumber": 14,
+      "text": "וְאַחְי֥וֹ שָׁשָׁ֖ק וִירֵמֽוֹת ׃ Lematy: וְאַחְי֥וֹ (283); שָׁשָׁ֖ק (8349); וִירֵמֽוֹת (3406)."
+    },
+    {
+      "id": "orig.1CH.8.15",
+      "verseNumber": 15,
+      "text": "וּזְבַדְיָ֥ה וַעֲרָ֖ד וָעָֽדֶר ׃ Lematy: וּזְבַדְיָ֥ה (2069); וַעֲרָ֖ד (6166); וָעָֽדֶר (5738)."
+    },
+    {
+      "id": "orig.1CH.8.16",
+      "verseNumber": 16,
+      "text": "וּמִיכָאֵ֧ל וְיִשְׁפָּ֛ה וְיוֹחָ֖א בְּנֵ֥י בְרִיעָֽה ׃ Lematy: וּמִיכָאֵ֧ל (4317); וְיִשְׁפָּ֛ה (3472); וְיוֹחָ֖א (3109); בְּנֵ֥י (1121); בְרִיעָֽה (1283)."
+    },
+    {
+      "id": "orig.1CH.8.17",
+      "verseNumber": 17,
+      "text": "וּזְבַדְיָ֥ה וּמְשֻׁלָּ֖ם וְחִזְקִ֥י וָחָֽבֶר ׃ Lematy: וּזְבַדְיָ֥ה (2069); וּמְשֻׁלָּ֖ם (4918); וְחִזְקִ֥י (2395); וָחָֽבֶר (2268)."
+    },
+    {
+      "id": "orig.1CH.8.18",
+      "verseNumber": 18,
+      "text": "וְיִשְׁמְרַ֧י וְיִזְלִיאָ֛ה וְיוֹבָ֖ב בְּנֵ֥י אֶלְפָּֽעַל ׃ Lematy: וְיִשְׁמְרַ֧י (3461); וְיִזְלִיאָ֛ה (3152); וְיוֹבָ֖ב (3103); בְּנֵ֥י (1121); אֶלְפָּֽעַל (508)."
+    },
+    {
+      "id": "orig.1CH.8.19",
+      "verseNumber": 19,
+      "text": "וְיָקִ֥ים וְזִכְרִ֖י וְזַבְדִּֽי ׃ Lematy: וְיָקִ֥ים (3356); וְזִכְרִ֖י (2147); וְזַבְדִּֽי (2067)."
+    },
+    {
+      "id": "orig.1CH.8.20",
+      "verseNumber": 20,
+      "text": "וֶאֱלִיעֵנַ֥י וְצִלְּתַ֖י וֶאֱלִיאֵֽל ׃ Lematy: וֶאֱלִיעֵנַ֥י (462); וְצִלְּתַ֖י (6769); וֶאֱלִיאֵֽל (447)."
+    },
+    {
+      "id": "orig.1CH.8.21",
+      "verseNumber": 21,
+      "text": "וַעֲדָיָ֧ה וּבְרָאיָ֛ה וְשִׁמְרָ֖ת בְּנֵ֥י שִׁמְעִֽי ׃ Lematy: וַעֲדָיָ֧ה (5718); וּבְרָאיָ֛ה (1256); וְשִׁמְרָ֖ת (8119); בְּנֵ֥י (1121); שִׁמְעִֽי (8096)."
+    },
+    {
+      "id": "orig.1CH.8.22",
+      "verseNumber": 22,
+      "text": "וְיִשְׁפָּ֥ן וָעֵ֖בֶר וֶאֱלִיאֵֽל ׃ Lematy: וְיִשְׁפָּ֥ן (3473); וָעֵ֖בֶר (5677); וֶאֱלִיאֵֽל (447)."
+    },
+    {
+      "id": "orig.1CH.8.23",
+      "verseNumber": 23,
+      "text": "וְעַבְדּ֥וֹן וְזִכְרִ֖י וְחָנָֽן ׃ Lematy: וְעַבְדּ֥וֹן (5658); וְזִכְרִ֖י (2147); וְחָנָֽן (2605)."
+    },
+    {
+      "id": "orig.1CH.8.24",
+      "verseNumber": 24,
+      "text": "וַחֲנַנְיָ֥ה וְעֵילָ֖ם וְעַנְתֹתִיָּֽה ׃ Lematy: וַחֲנַנְיָ֥ה (2608); וְעֵילָ֖ם (5867); וְעַנְתֹתִיָּֽה (6070)."
+    },
+    {
+      "id": "orig.1CH.8.25",
+      "verseNumber": 25,
+      "text": "וְיִפְדְיָ֥ה ופניאל בְּנֵ֥י שָׁשָֽׁק ׃ Lematy: וְיִפְדְיָ֥ה (3301); ופניאל (6439); בְּנֵ֥י (1121); שָׁשָֽׁק (8349)."
+    },
+    {
+      "id": "orig.1CH.8.26",
+      "verseNumber": 26,
+      "text": "וְשַׁמְשְׁרַ֥י וּשְׁחַרְיָ֖ה וַעֲתַלְיָֽה ׃ Lematy: וְשַׁמְשְׁרַ֥י (8125); וּשְׁחַרְיָ֖ה (7841); וַעֲתַלְיָֽה (6271)."
+    },
+    {
+      "id": "orig.1CH.8.27",
+      "verseNumber": 27,
+      "text": "וְיַעֲרֶשְׁיָ֧ה וְאֵלִיָּ֛ה וְזִכְרִ֖י בְּנֵ֥י יְרֹחָֽם ׃ Lematy: וְיַעֲרֶשְׁיָ֧ה (3298); וְאֵלִיָּ֛ה (452); וְזִכְרִ֖י (2147); בְּנֵ֥י (1121); יְרֹחָֽם (3395)."
+    },
+    {
+      "id": "orig.1CH.8.28",
+      "verseNumber": 28,
+      "text": "אֵ֣לֶּה רָאשֵׁ֥י אָב֛וֹת לְתֹלְדוֹתָ֖ם רָאשִׁ֑ים אֵ֖לֶּה יָשְׁב֥וּ בִירוּשָׁלִָֽם ׃ Lematy: אֵ֣לֶּה (428); רָאשֵׁ֥י (7218); אָב֛וֹת (1); לְתֹלְדוֹתָ֖ם (8435); רָאשִׁ֑ים (7218); אֵ֖לֶּה (428); יָשְׁב֥וּ (3427); בִירוּשָׁלִָֽם (3389)."
+    },
+    {
+      "id": "orig.1CH.8.29",
+      "verseNumber": 29,
+      "text": "וּבְגִבְע֥וֹן יָשְׁב֖וּ אֲבִ֣י גִבְע֑וֹן וְשֵׁ֥ם אִשְׁתּ֖וֹ מַעֲכָֽה ׃ Lematy: וּבְגִבְע֥וֹן (1391); יָשְׁב֖וּ (3427); אֲבִ֣י (1); גִבְע֑וֹן (1391); וְשֵׁ֥ם (8034); אִשְׁתּ֖וֹ (802); מַעֲכָֽה (4601)."
+    },
+    {
+      "id": "orig.1CH.8.30",
+      "verseNumber": 30,
+      "text": "וּבְנ֥וֹ הַבְּכ֖וֹר עַבְדּ֑וֹן וְצ֥וּר וְקִ֖ישׁ וּבַ֥עַל וְנָדָֽב ׃ Lematy: וּבְנ֥וֹ (1121); הַבְּכ֖וֹר (1060); עַבְדּ֑וֹן (5658); וְצ֥וּר (6698); וְקִ֖ישׁ (7027); וּבַ֥עַל (1168); וְנָדָֽב (5070)."
+    },
+    {
+      "id": "orig.1CH.8.31",
+      "verseNumber": 31,
+      "text": "וּגְד֥וֹר וְאַחְי֖וֹ וָזָֽכֶר ׃ Lematy: וּגְד֥וֹר (1446); וְאַחְי֖וֹ (283); וָזָֽכֶר (2144)."
+    },
+    {
+      "id": "orig.1CH.8.32",
+      "verseNumber": 32,
+      "text": "וּמִקְל֖וֹת הוֹלִ֣יד אֶת־ שִׁמְאָ֑ה וְאַף־ הֵ֗מָּה נֶ֧גֶד אֲחֵיהֶ֛ם יָשְׁב֥וּ בִירוּשָׁלִַ֖ם עִם־ אֲחֵיהֶֽם ׃ Lematy: וּמִקְל֖וֹת (4732); הוֹלִ֣יד (3205); אֶת (853); שִׁמְאָ֑ה (8039); וְאַף (637); הֵ֗מָּה (1992); נֶ֧גֶד (5048); אֲחֵיהֶ֛ם (251); יָשְׁב֥וּ (3427); בִירוּשָׁלִַ֖ם (3389); עִם (5973); אֲחֵיהֶֽם (251)."
+    },
+    {
+      "id": "orig.1CH.8.33",
+      "verseNumber": 33,
+      "text": "וְנֵר֙ הוֹלִ֣יד אֶת־ קִ֔ישׁ וְקִ֖ישׁ הוֹלִ֣יד אֶת־ שָׁא֑וּל וְשָׁא֗וּל הוֹלִ֤יד אֶת־ יְהֽוֹנָתָן֙ וְאֶת־ מַלְכִּי־ שׁ֔וּעַ וְאֶת־ אֲבִֽינָדָ֖ב וְאֶת־ אֶשְׁבָּֽעַל ׃ Lematy: וְנֵר֙ (5369); הוֹלִ֣יד (3205); אֶת (853); קִ֔ישׁ (7027); וְקִ֖ישׁ (7027); הוֹלִ֣יד (3205); אֶת (853); שָׁא֑וּל (7586); וְשָׁא֗וּל (7586); הוֹלִ֤יד (3205); אֶת (853); יְהֽוֹנָתָן֙ (3083); וְאֶת (853); מַלְכִּי (4444); שׁ֔וּעַ (4444); וְאֶת (853); אֲבִֽינָדָ֖ב (41); וְאֶת (853); אֶשְׁבָּֽעַל (792)."
+    },
+    {
+      "id": "orig.1CH.8.34",
+      "verseNumber": 34,
+      "text": "וּבֶן־ יְהוֹנָתָ֖ן מְרִ֣יב בָּ֑עַל וּמְרִ֥יב בַּ֖עַל הוֹלִ֥יד אֶת־ מִיכָֽה ׃ Lematy: וּבֶן (1121); יְהוֹנָתָ֖ן (3083); מְרִ֣יב (4807); בָּ֑עַל (4807); וּמְרִ֥יב (4807); בַּ֖עַל (4807); הוֹלִ֥יד (3205); אֶת (853); מִיכָֽה (4318)."
+    },
+    {
+      "id": "orig.1CH.8.35",
+      "verseNumber": 35,
+      "text": "וּבְנֵ֖י מִיכָ֑ה פִּית֥וֹן וָמֶ֖לֶךְ וְתַאְרֵ֥עַ וְאָחָֽז ׃ Lematy: וּבְנֵ֖י (1121); מִיכָ֑ה (4318); פִּית֥וֹן (6377); וָמֶ֖לֶךְ (4429); וְתַאְרֵ֥עַ (8390); וְאָחָֽז (271)."
+    },
+    {
+      "id": "orig.1CH.8.36",
+      "verseNumber": 36,
+      "text": "וְאָחָז֙ הוֹלִ֣יד אֶת־ יְהוֹעַדָּ֔ה וִיהֽוֹעַדָּ֗ה הוֹלִ֛יד אֶת־ עָלֶ֥מֶת וְאֶת־ עַזְמָ֖וֶת וְאֶת־ זִמְרִ֑י וְזִמְרִ֖י הוֹלִ֥יד אֶת־ מוֹצָֽא ׃ Lematy: וְאָחָז֙ (271); הוֹלִ֣יד (3205); אֶת (853); יְהוֹעַדָּ֔ה (3085); וִיהֽוֹעַדָּ֗ה (3085); הוֹלִ֛יד (3205); אֶת (853); עָלֶ֥מֶת (5964); וְאֶת (853); עַזְמָ֖וֶת (5820); וְאֶת (853); זִמְרִ֑י (2174); וְזִמְרִ֖י (2174); הוֹלִ֥יד (3205); אֶת (853); מוֹצָֽא (4162)."
+    },
+    {
+      "id": "orig.1CH.8.37",
+      "verseNumber": 37,
+      "text": "וּמוֹצָ֖א הוֹלִ֣יד אֶת־ בִּנְעָ֑א רָפָ֥ה בְנ֛וֹ אֶלְעָשָׂ֥ה בְנ֖וֹ אָצֵ֥ל בְּנֽוֹ ׃ Lematy: וּמוֹצָ֖א (4162); הוֹלִ֣יד (3205); אֶת (853); בִּנְעָ֑א (1150); רָפָ֥ה (7498); בְנ֛וֹ (1121); אֶלְעָשָׂ֥ה (501); בְנ֖וֹ (1121); אָצֵ֥ל (682); בְּנֽוֹ (1121)."
+    },
+    {
+      "id": "orig.1CH.8.38",
+      "verseNumber": 38,
+      "text": "וּלְאָצֵל֮ שִׁשָּׁ֣ה בָנִים֒ וְאֵ֣לֶּה שְׁמוֹתָ֗ם עַזְרִיקָ֥ם בֹּ֨כְרוּ֙ וְיִשְׁמָעֵ֣אל וּשְׁעַרְיָ֔ה וְעֹבַדְיָ֖ה וְחָנָ֑ן כָּל־ אֵ֖לֶּה בְּנֵ֥י אָצַֽל ׃ Lematy: וּלְאָצֵל֮ (682); שִׁשָּׁ֣ה (8337); בָנִים֒ (1121); וְאֵ֣לֶּה (428); שְׁמוֹתָ֗ם (8034); עַזְרִיקָ֥ם (5840); בֹּ֨כְרוּ֙ (1074); וְיִשְׁמָעֵ֣אל (3458); וּשְׁעַרְיָ֔ה (8187); וְעֹבַדְיָ֖ה (5662); וְחָנָ֑ן (2605); כָּל (3605); אֵ֖לֶּה (428); בְּנֵ֥י (1121); אָצַֽל (682)."
+    },
+    {
+      "id": "orig.1CH.8.39",
+      "verseNumber": 39,
+      "text": "וּבְנֵ֖י עֵ֣שֶׁק אָחִ֑יו אוּלָ֣ם בְּכֹר֔וֹ יְעוּשׁ֙ הַשֵּׁנִ֔י וֶֽאֱלִיפֶ֖לֶט הַשְּׁלִשִֽׁי ׃ Lematy: וּבְנֵ֖י (1121); עֵ֣שֶׁק (6232); אָחִ֑יו (251); אוּלָ֣ם (198); בְּכֹר֔וֹ (1060); יְעוּשׁ֙ (3266); הַשֵּׁנִ֔י (8145); וֶֽאֱלִיפֶ֖לֶט (467); הַשְּׁלִשִֽׁי (7992)."
+    },
+    {
+      "id": "orig.1CH.8.40",
+      "verseNumber": 40,
+      "text": "וַֽיִּהְי֣וּ בְנֵי־ א֠וּלָם אֲנָשִׁ֨ים גִּבֹּרֵי־ חַ֜יִל דֹּ֣רְכֵי קֶ֗שֶׁת וּמַרְבִּ֤ים בָּנִים֙ וּבְנֵ֣י בָנִ֔ים מֵאָ֖ה וַחֲמִשִּׁ֑ים כָּל־ אֵ֖לֶּה מִבְּנֵ֥י בִנְיָמִֽן ׃ Lematy: וַֽיִּהְי֣וּ (1961); בְנֵי (1121); א֠וּלָם (198); אֲנָשִׁ֨ים (376); גִּבֹּרֵי (1368); חַ֜יִל (2428); דֹּ֣רְכֵי (1869); קֶ֗שֶׁת (7198); וּמַרְבִּ֤ים (7235); בָּנִים֙ (1121); וּבְנֵ֣י (1121); בָנִ֔ים (1121); מֵאָ֖ה (3967); וַחֲמִשִּׁ֑ים (2572); כָּל (3605); אֵ֖לֶּה (428); מִבְּנֵ֥י (1121); בִנְיָמִֽן (1144)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.1CH.8",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: Beniamin i jego pięciu synów → synowie Beli → synowie Ehuda, Geba i przesiedlenie do Manachatu → Naaman, Achijja i Gera → Szacharajim na polu Moabu → synowie z Chodesz → Abitub i Elpaal z Chuszim → synowie Elpaala i budowa Ono i Lod → Beria i Szema odpędzający mieszkańców Gat → rodziny mieszkające w Jerozolimie → Gibeon, ojciec Gibeona i Maaka → Miklot i Szimea w Jerozolimie → Ner, Kisz, Saul i Jonatan → Merib-Baal i Mika → Achaz, Jehoadda i Zimri → Moca, Binea, Rafa, Eleasa i Acel → sześciu synów Acela → synowie Eszeka → synowie Ulama napinający łuk.\n- וּבִנְיָמִן הוֹלִיד אֶת־ בֶּלַע בְּכֹרוֹ אַשְׁבֵּל הַשֵּׁנִי וְאַחְרַח הַשְּׁלִישִֽׁי ׃ (werset pierwszy) oddano „Beniamin spłodził Belę, swojego pierworodnego, Aszbela, drugiego, i Achracha, trzeciego,” — karta decyzji.\n- נוֹחָה הָֽרְבִיעִי וְרָפָא הַחֲמִישִֽׁי ׃ (werset drugi) oddano „Nocha, czwartego, i Rafę, piątego.” — karta decyzji.\n- וַיִּהְיוּ בָנִים לְבָלַע אַדָּר וְגֵרָא וַאֲבִיהֽוּד ׃ (werset trzeci) oddano „Bela miał synów: Addara, Gerę i Abihuda,” — karta decyzji.\n- וַאֲבִישׁוּעַ וְנַעֲמָן וַאֲחֽוֹחַ ׃ (werset czwarty) oddano „Abiszue, Naamana i Achoacha,” — karta decyzji.\n- וְגֵרָא וּשְׁפוּפָן וְחוּרָֽם ׃ (werset piąty) oddano „Gerę, Szefufana i Churama.” — karta decyzji.\n- וְאֵלֶּה בְּנֵי אֵחוּד אֵלֶּה הֵם רָאשֵׁי אָבוֹת לְיוֹשְׁבֵי גֶבַע וַיַּגְלוּם אֶל־ מָנָֽחַת ׃ (werset szósty) oddano „Ci byli synami Ehuda; ci byli głowami ojców mieszkańców Geby i przesiedlili ich do Manachatu:” — karta decyzji.\n- וְנַעֲמָן וַאֲחִיָּה וְגֵרָא הוּא הֶגְלָם וְהוֹלִיד אֶת־ עֻזָּא וְאֶת־ אֲחִיחֻֽד ׃ (werset siódmy) oddano „Naaman, Achijja i Gera; on ich przesiedlił i spłodził Uzzę i Achichuda.” — karta decyzji.\n- וְשַׁחֲרַיִם הוֹלִיד בִּשְׂדֵה מוֹאָב מִן־ שִׁלְחוֹ אֹתָם חוּשִׁים וְאֶֽת־ בַּעֲרָא נָשָֽׁיו ׃ (werset ósmy) oddano „Szacharajim spłodził na polu Moabu, po odesłaniu Chuszim i Baary, swoich żon.” — karta decyzji. Składnia מִן־שִׁלְחוֹ אֹתָם חוּשִׁים וְאֶת־בַּעֲרָא נָשָׁיו jest trudna; Przekład oddaje ją jako odesłanie Chuszim i Baary, swoich żon, bez dopisywania przyczyny — karta decyzji.\n- וַיּוֹלֶד מִן־ חֹדֶשׁ אִשְׁתּוֹ אֶת־ יוֹבָב וְאֶת־ צִבְיָא וְאֶת־ מֵישָׁא וְאֶת־ מַלְכָּֽם ׃ (werset dziewiąty) oddano „Spłodził z Chodesz, swojej żony: Jobaba, Cibję, Meszę i Malkama,” — karta decyzji.\n- וְאֶת־ יְעוּץ וְאֶת־ שָֽׂכְיָה וְאֶת־ מִרְמָה אֵלֶּה בָנָיו רָאשֵׁי אָבֽוֹת ׃ (werset dziesiąty) oddano „Jeuca, Sakjasza i Mirmę; ci byli jego synami, głowami ojców.” — karta decyzji.\n- וּמֵחֻשִׁים הוֹלִיד אֶת־ אֲבִיטוּב וְאֶת־ אֶלְפָּֽעַל ׃ (werset jedenasty) oddano „Z Chuszim spłodził Abituba i Elpaala.” — karta decyzji.\n- וּבְנֵי אֶלְפַּעַל עֵבֶר וּמִשְׁעָם וָשָׁמֶד הוּא בָּנָה אֶת־ אוֹנוֹ וְאֶת־ לֹד וּבְנֹתֶֽיהָ ׃ (werset dwunasty) oddano „Synowie Elpaala: Eber, Miszam i Szemed; on zbudował Ono i Lod oraz jego wioski.” — karta decyzji.\n- וּבְרִעָה וָשֶׁמַע הֵמָּה רָאשֵׁי הָאָבוֹת לְיוֹשְׁבֵי אַיָּלוֹן הֵמָּה הִבְרִיחוּ אֶת־ יוֹשְׁבֵי גַֽת ׃ (werset trzynasty) oddano „Beria i Szema; ci byli głowami ojców mieszkańców Ajjalonu; oni odpędzili mieszkańców Gat.” — karta decyzji.\n- וְאַחְיוֹ שָׁשָׁק וִירֵמֽוֹת ׃ (werset czternasty) oddano „Achjo, Szaszak i Jeremot,” — karta decyzji.\n- וּזְבַדְיָה וַעֲרָד וָעָֽדֶר ׃ (werset piętnasty) oddano „Zebadiasz, Arad i Eder,” — karta decyzji.\n- וּמִיכָאֵל וְיִשְׁפָּה וְיוֹחָא בְּנֵי בְרִיעָֽה ׃ (werset szesnasty) oddano „Michał, Jiszpa i Jocha, synowie Berii.” — karta decyzji.\n- וּזְבַדְיָה וּמְשֻׁלָּם וְחִזְקִי וָחָֽבֶר ׃ (werset siedemnasty) oddano „Zebadiasz, Meszullam, Chizki i Cheber,” — karta decyzji.\n- וְיִשְׁמְרַי וְיִזְלִיאָה וְיוֹבָב בְּנֵי אֶלְפָּֽעַל ׃ (werset osiemnasty) oddano „Jiszmeraj, Jizlijasz i Jobab, synowie Elpaala.” — karta decyzji.\n- וְיָקִים וְזִכְרִי וְזַבְדִּֽי ׃ (werset dziewiętnasty) oddano „Jakim, Zikri i Zabdi,” — karta decyzji.\n- וֶאֱלִיעֵנַי וְצִלְּתַי וֶאֱלִיאֵֽל ׃ (werset dwudziesty) oddano „Elienaj, Cilletaj i Eliel,” — karta decyzji.\n- וַעֲדָיָה וּבְרָאיָה וְשִׁמְרָת בְּנֵי שִׁמְעִֽי ׃ (werset dwudziesty pierwszy) oddano „Adajasz, Berajasz i Szimrat, synowie Szimejego.” — karta decyzji.\n- וְיִשְׁפָּן וָעֵבֶר וֶאֱלִיאֵֽל ׃ (werset dwudziesty drugi) oddano „Jiszpan, Eber i Eliel,” — karta decyzji.\n- וְעַבְדּוֹן וְזִכְרִי וְחָנָֽן ׃ (werset dwudziesty trzeci) oddano „Abdon, Zikri i Chanan,” — karta decyzji.\n- וַחֲנַנְיָה וְעֵילָם וְעַנְתֹתִיָּֽה ׃ (werset dwudziesty czwarty) oddano „Chananjasz, Elam i Antotijjasz,” — karta decyzji.\n- Ketiw/qere w wersecie dwudziesty piąty: ketiw ופניאל, qere וּפְנוּאֵ֖ל („i Penuel”); Przekład za qere — karta decyzji.\n- וְיִפְדְיָה ופניאל בְּנֵי שָׁשָֽׁק ׃ (werset dwudziesty piąty) oddano „Jifdejasz i Penuel, synowie Szaszaka.” — karta decyzji.\n- וְשַׁמְשְׁרַי וּשְׁחַרְיָה וַעֲתַלְיָֽה ׃ (werset dwudziesty szósty) oddano „Szamszeraj, Szecharjasz i Ataljasz,” — karta decyzji.\n- וְיַעֲרֶשְׁיָה וְאֵלִיָּה וְזִכְרִי בְּנֵי יְרֹחָֽם ׃ (werset dwudziesty siódmy) oddano „Jaareszjasz, Elijasz i Zikri, synowie Jerochama.” — karta decyzji.\n- אֵלֶּה רָאשֵׁי אָבוֹת לְתֹלְדוֹתָם רָאשִׁים אֵלֶּה יָשְׁבוּ בִירוּשָׁלִָֽם ׃ (werset dwudziesty ósmy) oddano „Ci byli głowami ojców według swoich pokoleń, głowami; ci mieszkali w Jerozolimie.” — karta decyzji.\n- וּבְגִבְעוֹן יָשְׁבוּ אֲבִי גִבְעוֹן וְשֵׁם אִשְׁתּוֹ מַעֲכָֽה ׃ (werset dwudziesty dziewiąty) oddano „A w Gibeonie mieszkał ojciec Gibeona, a imię jego żony: Maaka,” — karta decyzji. Czasownik יָשְׁבוּ stoi w liczbie mnogiej przy אֲבִי גִבְעוֹן; Przekład oddaje sens w liczbie pojedynczej i niczego nie dopisuje — karta decyzji.\n- וּבְנוֹ הַבְּכוֹר עַבְדּוֹן וְצוּר וְקִישׁ וּבַעַל וְנָדָֽב ׃ (werset trzydziesty) oddano „a jego syn pierworodny: Abdon, oraz Cur, Kisz, Baal i Nadab,” — karta decyzji.\n- וּגְדוֹר וְאַחְיוֹ וָזָֽכֶר ׃ (werset trzydziesty pierwszy) oddano „Gedor, Achjo i Zeker.” — karta decyzji.\n- וּמִקְלוֹת הוֹלִיד אֶת־ שִׁמְאָה וְאַף־ הֵמָּה נֶגֶד אֲחֵיהֶם יָשְׁבוּ בִירוּשָׁלִַם עִם־ אֲחֵיהֶֽם ׃ (werset trzydziesty drugi) oddano „Miklot spłodził Szimeę; także oni mieszkali w Jerozolimie naprzeciw swoich braci, wraz ze swoimi braćmi.” — karta decyzji.\n- וְנֵר הוֹלִיד אֶת־ קִישׁ וְקִישׁ הוֹלִיד אֶת־ שָׁאוּל וְשָׁאוּל הוֹלִיד אֶת־ יְהֽוֹנָתָן וְאֶת־ מַלְכִּי־ שׁוּעַ וְאֶת־ אֲבִֽינָדָב וְאֶת־ אֶשְׁבָּֽעַל ׃ (werset trzydziesty trzeci) oddano „Ner spłodził Kisza, a Kisz spłodził Saula; Saul spłodził Jonatana, Malkiszue, Abinadaba i Eszbaala.” — karta decyzji.\n- וּבֶן־ יְהוֹנָתָן מְרִיב בָּעַל וּמְרִיב בַּעַל הוֹלִיד אֶת־ מִיכָֽה ׃ (werset trzydziesty czwarty) oddano „Syn Jonatana: Merib-Baal; a Merib-Baal spłodził Mikę.” — karta decyzji.\n- וּבְנֵי מִיכָה פִּיתוֹן וָמֶלֶךְ וְתַאְרֵעַ וְאָחָֽז ׃ (werset trzydziesty piąty) oddano „Synowie Miki: Piton, Melek, Tarea i Achaz.” — karta decyzji.\n- וְאָחָז הוֹלִיד אֶת־ יְהוֹעַדָּה וִיהֽוֹעַדָּה הוֹלִיד אֶת־ עָלֶמֶת וְאֶת־ עַזְמָוֶת וְאֶת־ זִמְרִי וְזִמְרִי הוֹלִיד אֶת־ מוֹצָֽא ׃ (werset trzydziesty szósty) oddano „Achaz spłodził Jehoaddę, a Jehoadda spłodził Alemeta, Azmaweta i Zimriego; a Zimri spłodził Moce.” — karta decyzji.\n- וּמוֹצָא הוֹלִיד אֶת־ בִּנְעָא רָפָה בְנוֹ אֶלְעָשָׂה בְנוֹ אָצֵל בְּנֽוֹ ׃ (werset trzydziesty siódmy) oddano „Moca spłodził Bineę; Rafa, jego syn, Eleasa, jego syn, Acel, jego syn.” — karta decyzji.\n- וּלְאָצֵל שִׁשָּׁה בָנִים וְאֵלֶּה שְׁמוֹתָם עַזְרִיקָם בֹּכְרוּ וְיִשְׁמָעֵאל וּשְׁעַרְיָה וְעֹבַדְיָה וְחָנָן כָּל־ אֵלֶּה בְּנֵי אָצַֽל ׃ (werset trzydziesty ósmy) oddano „Acel miał sześciu synów, a oto ich imiona: Azrikam, Bochru, Iszmael, Szearyjasz, Obadiasz i Chanan; wszyscy ci byli synami Acela.” — karta decyzji.\n- וּבְנֵי עֵשֶׁק אָחִיו אוּלָם בְּכֹרוֹ יְעוּשׁ הַשֵּׁנִי וֶֽאֱלִיפֶלֶט הַשְּׁלִשִֽׁי ׃ (werset trzydziesty dziewiąty) oddano „Synowie Eszeka, jego brata: Ulam, jego pierworodny, Jeusz, drugi, i Elifelet, trzeci.” — karta decyzji.\n- וַֽיִּהְיוּ בְנֵי־ אוּלָם אֲנָשִׁים גִּבֹּרֵי־ חַיִל דֹּרְכֵי קֶשֶׁת וּמַרְבִּים בָּנִים וּבְנֵי בָנִים מֵאָה וַחֲמִשִּׁים כָּל־ אֵלֶּה מִבְּנֵי בִנְיָמִֽן ׃ (werset czterdziesty) oddano „Synowie Ulama byli mężczyznami, dzielnymi wojownikami, napinającymi łuk, i mieli wielu synów i wnuków: stu pięćdziesięciu; wszyscy ci byli spośród synów Beniamina.” — karta decyzji. דֹּרְכֵי קֶשֶׁת dosłownie „depczący łuk”, idiom napinania łuku; Przekład oddaje idiom, a zapis dosłowny zostaje na karcie decyzji — karta decyzji.\n- חֶסֶד i אַשְׁרֵי nie występują w tym rozdziale.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — Beniamin spłodził Belę, swojego pierworodnego, Aszbela, drugiego, i… (werset pierwszy)\nPropozycja: „Beniamin spłodził Belę, swojego pierworodnego, Aszbela, drugiego, i Achracha, trzeciego,” (rekomenduję). Alternatywa: „Beniamin spłodził Belę, swojego pierworodnego, Aszbela, drugiego, i Achracha, trzeciego (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וּבִנְיָמִן הוֹלִיד אֶת־ בֶּלַע בְּכֹרוֹ אַשְׁבֵּל הַשֵּׁנִי וְאַחְרַח הַשְּׁלִישִֽׁי ׃. Status: YELLOW.\n\n### YELLOW 2 — Nocha, czwartego, i Rafę, piątego. (werset drugi)\nPropozycja: „Nocha, czwartego, i Rafę, piątego.” (rekomenduję). Alternatywa: „Nocha, czwartego, i Rafę, piątego (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: נוֹחָה הָֽרְבִיעִי וְרָפָא הַחֲמִישִֽׁי ׃. Status: YELLOW.\n\n### YELLOW 3 — Bela miał synów (werset trzeci)\nPropozycja: „Bela miał synów: Addara, Gerę i Abihuda,” (rekomenduję). Alternatywa: „Bela miał synów: Addara, Gerę i Abihuda, (zapis imion w transliteracji bliższej hebrajskiej)”. Uzasadnienie: וַיִּהְיוּ בָנִים לְבָלַע אַדָּר וְגֵרָא וַאֲבִיהֽוּד ׃. Status: YELLOW.\n\n### YELLOW 4 — Abiszue, Naamana i Achoacha, (werset czwarty)\nPropozycja: „Abiszue, Naamana i Achoacha,” (rekomenduję). Alternatywa: „Abiszue, Naamana i Achoacha, (zapis imion w transliteracji bliższej hebrajskiej)”. Uzasadnienie: וַאֲבִישׁוּעַ וְנַעֲמָן וַאֲחֽוֹחַ ׃. Status: YELLOW.\n\n### YELLOW 5 — Gerę, Szefufana i Churama. (werset piąty)\nPropozycja: „Gerę, Szefufana i Churama.” (rekomenduję). Alternatywa: „Gerę, Szefufana i Churama (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וְגֵרָא וּשְׁפוּפָן וְחוּרָֽם ׃. Status: YELLOW.\n\n### YELLOW 6 — Ci byli synami Ehuda (werset szósty)\nPropozycja: „Ci byli synami Ehuda; ci byli głowami ojców mieszkańców Geby i przesiedlili ich do Manachatu:” (rekomenduję). Alternatywa: „Ci byli synami Ehuda; ci byli głowami ojców mieszkańców Geby i przesiedlili ich do Manachatu: (zapis imion w transliteracji bliższej hebrajskiej)”. Uzasadnienie: וְאֵלֶּה בְּנֵי אֵחוּד אֵלֶּה הֵם רָאשֵׁי אָבוֹת לְיוֹשְׁבֵי גֶבַע וַיַּגְלוּם אֶל־ מָנָֽחַת ׃. Status: YELLOW.\n\n### YELLOW 7 — Naaman, Achijja i Gera (werset siódmy)\nPropozycja: „Naaman, Achijja i Gera; on ich przesiedlił i spłodził Uzzę i Achichuda.” (rekomenduję). Alternatywa: „Naaman, Achijja i Gera; on ich przesiedlił i spłodził Uzzę i Achichuda (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וְנַעֲמָן וַאֲחִיָּה וְגֵרָא הוּא הֶגְלָם וְהוֹלִיד אֶת־ עֻזָּא וְאֶת־ אֲחִיחֻֽד ׃. Status: YELLOW.\n\n### YELLOW 8 — Szacharajim spłodził na polu Moabu, po odesłaniu Chuszim i Baary, s… (werset ósmy)\nPropozycja: „Szacharajim spłodził na polu Moabu, po odesłaniu Chuszim i Baary, swoich żon.” (rekomenduję). Alternatywa: „Szacharajim spłodził na polu Moabu, po odesłaniu Chuszim i Baary, swoich żon (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וְשַׁחֲרַיִם הוֹלִיד בִּשְׂדֵה מוֹאָב מִן־ שִׁלְחוֹ אֹתָם חוּשִׁים וְאֶֽת־ בַּעֲרָא נָשָֽׁיו ׃. Status: YELLOW.\n\n### YELLOW 9 — Spłodził z Chodesz, swojej żony (werset dziewiąty)\nPropozycja: „Spłodził z Chodesz, swojej żony: Jobaba, Cibję, Meszę i Malkama,” (rekomenduję). Alternatywa: „Spłodził z Chodesz, swojej żony: Jobaba, Cibję, Meszę i Malkama, (zapis imion w transliteracji bliższej hebrajskiej)”. Uzasadnienie: וַיּוֹלֶד מִן־ חֹדֶשׁ אִשְׁתּוֹ אֶת־ יוֹבָב וְאֶת־ צִבְיָא וְאֶת־ מֵישָׁא וְאֶת־ מַלְכָּֽם ׃. Status: YELLOW.\n\n### YELLOW 10 — Jeuca, Sakjasza i Mirmę (werset dziesiąty)\nPropozycja: „Jeuca, Sakjasza i Mirmę; ci byli jego synami, głowami ojców.” (rekomenduję). Alternatywa: „Jeuca, Sakjasza i Mirmę; ci byli jego synami, głowami ojców (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וְאֶת־ יְעוּץ וְאֶת־ שָֽׂכְיָה וְאֶת־ מִרְמָה אֵלֶּה בָנָיו רָאשֵׁי אָבֽוֹת ׃. Status: YELLOW.\n\n### YELLOW 11 — Z Chuszim spłodził Abituba i Elpaala. (werset jedenasty)\nPropozycja: „Z Chuszim spłodził Abituba i Elpaala.” (rekomenduję). Alternatywa: „Z Chuszim spłodził Abituba i Elpaala (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וּמֵחֻשִׁים הוֹלִיד אֶת־ אֲבִיטוּב וְאֶת־ אֶלְפָּֽעַל ׃. Status: YELLOW.\n\n### YELLOW 12 — Synowie Elpaala (werset dwunasty)\nPropozycja: „Synowie Elpaala: Eber, Miszam i Szemed; on zbudował Ono i Lod oraz jego wioski.” (rekomenduję). Alternatywa: „A synowie Elpaala: Eber, Miszam i Szemed; on zbudował Ono i Lod oraz jego wioski.”. Uzasadnienie: וּבְנֵי אֶלְפַּעַל עֵבֶר וּמִשְׁעָם וָשָׁמֶד הוּא בָּנָה אֶת־ אוֹנוֹ וְאֶת־ לֹד וּבְנֹתֶֽיהָ ׃. Status: YELLOW.\n\n### YELLOW 13 — Beria i Szema (werset trzynasty)\nPropozycja: „Beria i Szema; ci byli głowami ojców mieszkańców Ajjalonu; oni odpędzili mieszkańców Gat.” (rekomenduję). Alternatywa: „Beria i Szema; ci byli głowami ojców mieszkańców Ajjalonu; oni odpędzili mieszkańców Gat (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וּבְרִעָה וָשֶׁמַע הֵמָּה רָאשֵׁי הָאָבוֹת לְיוֹשְׁבֵי אַיָּלוֹן הֵמָּה הִבְרִיחוּ אֶת־ יוֹשְׁבֵי גַֽת ׃. Status: YELLOW.\n\n### YELLOW 14 — Achjo, Szaszak i Jeremot, (werset czternasty)\nPropozycja: „Achjo, Szaszak i Jeremot,” (rekomenduję). Alternatywa: „Achjo, Szaszak i Jeremot, (zapis imion w transliteracji bliższej hebrajskiej)”. Uzasadnienie: וְאַחְיוֹ שָׁשָׁק וִירֵמֽוֹת ׃. Status: YELLOW.\n\n### YELLOW 15 — Zebadiasz, Arad i Eder, (werset piętnasty)\nPropozycja: „Zebadiasz, Arad i Eder,” (rekomenduję). Alternatywa: „Zebadiasz, Arad i Eder, (zapis imion w transliteracji bliższej hebrajskiej)”. Uzasadnienie: וּזְבַדְיָה וַעֲרָד וָעָֽדֶר ׃. Status: YELLOW.\n\n### YELLOW 16 — Michał, Jiszpa i Jocha, synowie Berii. (werset szesnasty)\nPropozycja: „Michał, Jiszpa i Jocha, synowie Berii.” (rekomenduję). Alternatywa: „Michał, Jiszpa i Jocha, synowie Berii (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וּמִיכָאֵל וְיִשְׁפָּה וְיוֹחָא בְּנֵי בְרִיעָֽה ׃. Status: YELLOW.\n\n### YELLOW 17 — Zebadiasz, Meszullam, Chizki i Cheber, (werset siedemnasty)\nPropozycja: „Zebadiasz, Meszullam, Chizki i Cheber,” (rekomenduję). Alternatywa: „Zebadiasz, Meszullam, Chizki i Cheber, (zapis imion w transliteracji bliższej hebrajskiej)”. Uzasadnienie: וּזְבַדְיָה וּמְשֻׁלָּם וְחִזְקִי וָחָֽבֶר ׃. Status: YELLOW.\n\n### YELLOW 18 — Jiszmeraj, Jizlijasz i Jobab, synowie Elpaala. (werset osiemnasty)\nPropozycja: „Jiszmeraj, Jizlijasz i Jobab, synowie Elpaala.” (rekomenduję). Alternatywa: „Jiszmeraj, Jizlijasz i Jobab, synowie Elpaala (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וְיִשְׁמְרַי וְיִזְלִיאָה וְיוֹבָב בְּנֵי אֶלְפָּֽעַל ׃. Status: YELLOW.\n\n### YELLOW 19 — Jakim, Zikri i Zabdi, (werset dziewiętnasty)\nPropozycja: „Jakim, Zikri i Zabdi,” (rekomenduję). Alternatywa: „Jakim, Zikri i Zabdi, (zapis imion w transliteracji bliższej hebrajskiej)”. Uzasadnienie: וְיָקִים וְזִכְרִי וְזַבְדִּֽי ׃. Status: YELLOW.\n\n### YELLOW 20 — Elienaj, Cilletaj i Eliel, (werset dwudziesty)\nPropozycja: „Elienaj, Cilletaj i Eliel,” (rekomenduję). Alternatywa: „Elienaj, Cilletaj i Eliel, (zapis imion w transliteracji bliższej hebrajskiej)”. Uzasadnienie: וֶאֱלִיעֵנַי וְצִלְּתַי וֶאֱלִיאֵֽל ׃. Status: YELLOW.\n\n### YELLOW 21 — Adajasz, Berajasz i Szimrat, synowie Szimejego. (werset dwudziesty pierwszy)\nPropozycja: „Adajasz, Berajasz i Szimrat, synowie Szimejego.” (rekomenduję). Alternatywa: „Adajasz, Berajasz i Szimrat, synowie Szimejego (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וַעֲדָיָה וּבְרָאיָה וְשִׁמְרָת בְּנֵי שִׁמְעִֽי ׃. Status: YELLOW.\n\n### YELLOW 22 — Jiszpan, Eber i Eliel, (werset dwudziesty drugi)\nPropozycja: „Jiszpan, Eber i Eliel,” (rekomenduję). Alternatywa: „Jiszpan, Eber i Eliel, (zapis imion w transliteracji bliższej hebrajskiej)”. Uzasadnienie: וְיִשְׁפָּן וָעֵבֶר וֶאֱלִיאֵֽל ׃. Status: YELLOW.\n\n### YELLOW 23 — Abdon, Zikri i Chanan, (werset dwudziesty trzeci)\nPropozycja: „Abdon, Zikri i Chanan,” (rekomenduję). Alternatywa: „Abdon, Zikri i Chanan, (zapis imion w transliteracji bliższej hebrajskiej)”. Uzasadnienie: וְעַבְדּוֹן וְזִכְרִי וְחָנָֽן ׃. Status: YELLOW.\n\n### YELLOW 24 — Chananjasz, Elam i Antotijjasz, (werset dwudziesty czwarty)\nPropozycja: „Chananjasz, Elam i Antotijjasz,” (rekomenduję). Alternatywa: „Chananjasz, Elam i Antotijjasz, (zapis imion w transliteracji bliższej hebrajskiej)”. Uzasadnienie: וַחֲנַנְיָה וְעֵילָם וְעַנְתֹתִיָּֽה ׃. Status: YELLOW.\n\n### YELLOW 25 — Ketiw/qere ופניאל / וּפְנוּאֵ֖ל (werset dwudziesty piąty)\nPropozycja: za qere „i Penuel” (rekomenduję). Alternatywa: za ketiw ופניאל w zapisie spółgłoskowym bez samogłosek qere. Uzasadnienie: ketiw ופניאל, qere וּפְנוּאֵ֖ל; Przekład za qere, ketiw zachowane w warstwie Oryginał. Status: YELLOW.\n\n### YELLOW 26 — Jifdejasz i Penuel, synowie Szaszaka. (werset dwudziesty piąty)\nPropozycja: „Jifdejasz i Penuel, synowie Szaszaka.” (rekomenduję). Alternatywa: „Jifdejasz i Penuel, synowie Szaszaka (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וְיִפְדְיָה ופניאל בְּנֵי שָׁשָֽׁק ׃. Status: YELLOW.\n\n### YELLOW 27 — Szamszeraj, Szecharjasz i Ataljasz, (werset dwudziesty szósty)\nPropozycja: „Szamszeraj, Szecharjasz i Ataljasz,” (rekomenduję). Alternatywa: „Szamszeraj, Szecharjasz i Ataljasz, (zapis imion w transliteracji bliższej hebrajskiej)”. Uzasadnienie: וְשַׁמְשְׁרַי וּשְׁחַרְיָה וַעֲתַלְיָֽה ׃. Status: YELLOW.\n\n### YELLOW 28 — Jaareszjasz, Elijasz i Zikri, synowie Jerochama. (werset dwudziesty siódmy)\nPropozycja: „Jaareszjasz, Elijasz i Zikri, synowie Jerochama.” (rekomenduję). Alternatywa: „Jaareszjasz, Elijasz i Zikri, synowie Jerochama (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וְיַעֲרֶשְׁיָה וְאֵלִיָּה וְזִכְרִי בְּנֵי יְרֹחָֽם ׃. Status: YELLOW.\n\n### YELLOW 29 — Ci byli głowami ojców według swoich pokoleń, głowami (werset dwudziesty ósmy)\nPropozycja: „Ci byli głowami ojców według swoich pokoleń, głowami; ci mieszkali w Jerozolimie.” (rekomenduję). Alternatywa: „Ci byli głowami ojców według swoich pokoleń, głowami; ci mieszkali w Jerozolimie (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: אֵלֶּה רָאשֵׁי אָבוֹת לְתֹלְדוֹתָם רָאשִׁים אֵלֶּה יָשְׁבוּ בִירוּשָׁלִָֽם ׃. Status: YELLOW.\n\n### YELLOW 30 — A w Gibeonie mieszkał ojciec Gibeona, a imię jego żony (werset dwudziesty dziewiąty)\nPropozycja: „A w Gibeonie mieszkał ojciec Gibeona, a imię jego żony: Maaka,” (rekomenduję). Alternatywa: „A w Gibeonie mieszkał ojciec Gibeona, a imię jego żony: Maaka, (zapis imion w transliteracji bliższej hebrajskiej)”. Uzasadnienie: וּבְגִבְעוֹן יָשְׁבוּ אֲבִי גִבְעוֹן וְשֵׁם אִשְׁתּוֹ מַעֲכָֽה ׃. Status: YELLOW.\n\n### YELLOW 31 — a jego syn pierworodny (werset trzydziesty)\nPropozycja: „a jego syn pierworodny: Abdon, oraz Cur, Kisz, Baal i Nadab,” (rekomenduję). Alternatywa: „a jego syn pierworodny: Abdon, oraz Cur, Kisz, Baal i Nadab, (zapis imion w transliteracji bliższej hebrajskiej)”. Uzasadnienie: וּבְנוֹ הַבְּכוֹר עַבְדּוֹן וְצוּר וְקִישׁ וּבַעַל וְנָדָֽב ׃. Status: YELLOW.\n\n### YELLOW 32 — Gedor, Achjo i Zeker. (werset trzydziesty pierwszy)\nPropozycja: „Gedor, Achjo i Zeker.” (rekomenduję). Alternatywa: „Gedor, Achjo i Zeker (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וּגְדוֹר וְאַחְיוֹ וָזָֽכֶר ׃. Status: YELLOW.\n\n### YELLOW 33 — Miklot spłodził Szimeę (werset trzydziesty drugi)\nPropozycja: „Miklot spłodził Szimeę; także oni mieszkali w Jerozolimie naprzeciw swoich braci, wraz ze swoimi braćmi.” (rekomenduję). Alternatywa: „Miklot spłodził Szimeę; także oni mieszkali w Jerozolimie naprzeciw swoich braci, wraz ze swoimi braćmi (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וּמִקְלוֹת הוֹלִיד אֶת־ שִׁמְאָה וְאַף־ הֵמָּה נֶגֶד אֲחֵיהֶם יָשְׁבוּ בִירוּשָׁלִַם עִם־ אֲחֵיהֶֽם ׃. Status: YELLOW.\n\n### YELLOW 34 — Ner spłodził Kisza, a Kisz spłodził Saula (werset trzydziesty trzeci)\nPropozycja: „Ner spłodził Kisza, a Kisz spłodził Saula; Saul spłodził Jonatana, Malkiszue, Abinadaba i Eszbaala.” (rekomenduję). Alternatywa: „Ner spłodził Kisza, a Kisz spłodził Saula; Saul spłodził Jonatana, Malkiszue, Abinadaba i Eszbaala (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וְנֵר הוֹלִיד אֶת־ קִישׁ וְקִישׁ הוֹלִיד אֶת־ שָׁאוּל וְשָׁאוּל הוֹלִיד אֶת־ יְהֽוֹנָתָן וְאֶת־ מַלְכִּי־ שׁוּעַ וְאֶת־ אֲבִֽינָדָב וְאֶת־ אֶשְׁבָּֽעַל ׃. Status: YELLOW.\n\n### YELLOW 35 — Syn Jonatana (werset trzydziesty czwarty)\nPropozycja: „Syn Jonatana: Merib-Baal; a Merib-Baal spłodził Mikę.” (rekomenduję). Alternatywa: „Syn Jonatana: Merib-Baal; a Merib-Baal spłodził Mikę (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וּבֶן־ יְהוֹנָתָן מְרִיב בָּעַל וּמְרִיב בַּעַל הוֹלִיד אֶת־ מִיכָֽה ׃. Status: YELLOW.\n\n### YELLOW 36 — Synowie Miki (werset trzydziesty piąty)\nPropozycja: „Synowie Miki: Piton, Melek, Tarea i Achaz.” (rekomenduję). Alternatywa: „A synowie Miki: Piton, Melek, Tarea i Achaz.”. Uzasadnienie: וּבְנֵי מִיכָה פִּיתוֹן וָמֶלֶךְ וְתַאְרֵעַ וְאָחָֽז ׃. Status: YELLOW.\n\n### YELLOW 37 — Achaz spłodził Jehoaddę, a Jehoadda spłodził Alemeta, Azmaweta i Zi… (werset trzydziesty szósty)\nPropozycja: „Achaz spłodził Jehoaddę, a Jehoadda spłodził Alemeta, Azmaweta i Zimriego; a Zimri spłodził Moce.” (rekomenduję). Alternatywa: „Achaz spłodził Jehoaddę, a Jehoadda spłodził Alemeta, Azmaweta i Zimriego; a Zimri spłodził Moce (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וְאָחָז הוֹלִיד אֶת־ יְהוֹעַדָּה וִיהֽוֹעַדָּה הוֹלִיד אֶת־ עָלֶמֶת וְאֶת־ עַזְמָוֶת וְאֶת־ זִמְרִי וְזִמְרִי הוֹלִיד אֶת־ מוֹצָֽא ׃. Status: YELLOW.\n\n### YELLOW 38 — Moca spłodził Bineę (werset trzydziesty siódmy)\nPropozycja: „Moca spłodził Bineę; Rafa, jego syn, Eleasa, jego syn, Acel, jego syn.” (rekomenduję). Alternatywa: „Moca spłodził Bineę; Rafa, jego syn, Eleasa, jego syn, Acel, jego syn (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וּמוֹצָא הוֹלִיד אֶת־ בִּנְעָא רָפָה בְנוֹ אֶלְעָשָׂה בְנוֹ אָצֵל בְּנֽוֹ ׃. Status: YELLOW.\n\n### YELLOW 39 — Acel miał sześciu synów, a oto ich imiona (werset trzydziesty ósmy)\nPropozycja: „Acel miał sześciu synów, a oto ich imiona: Azrikam, Bochru, Iszmael, Szearyjasz, Obadiasz i Chanan; wszyscy ci byli synami Acela.” (rekomenduję). Alternatywa: „Acel miał sześciu synów, a oto ich imiona: Azrikam, Bochru, Iszmael, Szearyjasz, Obadiasz i Chanan; wszyscy ci byli synami Acela (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וּלְאָצֵל שִׁשָּׁה בָנִים וְאֵלֶּה שְׁמוֹתָם עַזְרִיקָם בֹּכְרוּ וְיִשְׁמָעֵאל וּשְׁעַרְיָה וְעֹבַדְיָה וְחָנָן כָּל־ אֵלֶּה בְּנֵי אָצַֽל ׃. Status: YELLOW.\n\n### YELLOW 40 — Synowie Eszeka, jego brata (werset trzydziesty dziewiąty)\nPropozycja: „Synowie Eszeka, jego brata: Ulam, jego pierworodny, Jeusz, drugi, i Elifelet, trzeci.” (rekomenduję). Alternatywa: „A synowie Eszeka, jego brata: Ulam, jego pierworodny, Jeusz, drugi, i Elifelet, trzeci.”. Uzasadnienie: וּבְנֵי עֵשֶׁק אָחִיו אוּלָם בְּכֹרוֹ יְעוּשׁ הַשֵּׁנִי וֶֽאֱלִיפֶלֶט הַשְּׁלִשִֽׁי ׃. Status: YELLOW.\n\n### YELLOW 41 — Synowie Ulama byli mężczyznami, dzielnymi wojownikami, napinającymi… (werset czterdziesty)\nPropozycja: „Synowie Ulama byli mężczyznami, dzielnymi wojownikami, napinającymi łuk, i mieli wielu synów i wnuków: stu pięćdziesięciu; wszyscy ci byli spośród synów Beniamina.” (rekomenduję). Alternatywa: „A synowie Ulama byli mężczyznami, dzielnymi wojownikami, napinającymi łuk, i mieli wielu synów i wnuków: stu pięćdziesięciu; wszyscy ci byli spośród synów Beniamina.”. Uzasadnienie: וַֽיִּהְיוּ בְנֵי־ אוּלָם אֲנָשִׁים גִּבֹּרֵי־ חַיִל דֹּרְכֵי קֶשֶׁת וּמַרְבִּים בָּנִים וּבְנֵי בָנִים מֵאָה וַחֲמִשִּׁים כָּל־ אֵלֶּה מִבְּנֵי בִנְיָמִֽן ׃. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapisy ketiw/qere odnotowane w warstwach Oryginału i Głębi oraz na kartach decyzji."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.1CH.8",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nTen rozdział prowadzi od przesiedleń i odesłanych żon aż do Saula i Jonatana, a kończy się łucznikami Ulama i stu pięćdziesięcioma potomkami. Bóg widzi zarówno głowy ojców w Jerozolimie, jak i rodziny przesiedlone do Manachatu.\n\nPytania: Czy pamiętam o ludziach przesuniętych na margines mojej historii? Czyje imię powinienem dziś wypowiedzieć z szacunkiem?\n\nGest na dziś: nazwij po imieniu jedną osobę, którą łatwo przeoczyć, i okaż jej wdzięczność.\n\nModlitwa: PANIE, Ty widzisz każdego po imieniu; ucz mnie widzieć ludzi tak, jak Ty ich widzisz. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}

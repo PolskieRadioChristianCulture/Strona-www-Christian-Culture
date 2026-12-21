@@ -1,0 +1,601 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "1CH",
+  "slug": "1-kronik",
+  "bookName": "Pierwsza Księga Kronik",
+  "shortRef": "1 Krn 5",
+  "chapter": 5,
+  "chapterTitle": "Pierwsza Księga Kronik — Rozdział 5",
+  "expectedVerseCount": 41,
+  "edition": "bcc-pl",
+  "revision": "0.33.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-1CH3-12"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/1-kronik/5/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Ruben i utracone pierworodztwo",
+      "startVerse": 1,
+      "endVerse": 10
+    },
+    {
+      "title": "Gad i połowa pokolenia Manassesa",
+      "startVerse": 11,
+      "endVerse": 17
+    },
+    {
+      "title": "Wojna z Hagrytami, wiarołomstwo i wygnanie",
+      "startVerse": 18,
+      "endVerse": 26
+    },
+    {
+      "title": "Lewi i linia kapłanów aż do Jehocadaka",
+      "startVerse": 27,
+      "endVerse": 41
+    }
+  ],
+  "verses": [
+    {
+      "id": "1CH.5.1",
+      "number": 1,
+      "text": "A synowie Rubena, pierworodnego Izraela — bo on był pierworodnym, lecz gdy znieważył łoże swojego ojca, jego pierworodztwo zostało dane synom Józefa, syna Izraela, i nie wpisano go do rodowodu ze względu na pierworodztwo.",
+      "sourceRefs": [
+        "orig.1CH.5.1"
+      ]
+    },
+    {
+      "id": "1CH.5.2",
+      "number": 2,
+      "text": "Bo Juda przeważał nad swoimi braćmi i z niego pochodził wódz, lecz pierworodztwo należało do Józefa.",
+      "sourceRefs": [
+        "orig.1CH.5.2"
+      ]
+    },
+    {
+      "id": "1CH.5.3",
+      "number": 3,
+      "text": "Synowie Rubena, pierworodnego Izraela: Chanok i Pallu, Chesron i Karmi.",
+      "sourceRefs": [
+        "orig.1CH.5.3"
+      ]
+    },
+    {
+      "id": "1CH.5.4",
+      "number": 4,
+      "text": "Synowie Joela: Szemajasz, jego syn; Gog, jego syn; Szimei, jego syn;",
+      "sourceRefs": [
+        "orig.1CH.5.4"
+      ]
+    },
+    {
+      "id": "1CH.5.5",
+      "number": 5,
+      "text": "Micha, jego syn; Reajasz, jego syn; Baal, jego syn;",
+      "sourceRefs": [
+        "orig.1CH.5.5"
+      ]
+    },
+    {
+      "id": "1CH.5.6",
+      "number": 6,
+      "text": "Beera, jego syn, którego uprowadził na wygnanie Tiglat-Pileser, król Asyrii; on był księciem Rubenitów.",
+      "sourceRefs": [
+        "orig.1CH.5.6"
+      ]
+    },
+    {
+      "id": "1CH.5.7",
+      "number": 7,
+      "text": "A jego bracia według swoich rodzin, gdy wpisywano ich do rodowodu według ich pokoleń: głowa Jeiel i Zachariasz,",
+      "sourceRefs": [
+        "orig.1CH.5.7"
+      ]
+    },
+    {
+      "id": "1CH.5.8",
+      "number": 8,
+      "text": "i Bela, syn Azaza, syna Szemy, syna Joela; on mieszkał w Aroerze aż do Nebo i Baal-Meon.",
+      "sourceRefs": [
+        "orig.1CH.5.8"
+      ]
+    },
+    {
+      "id": "1CH.5.9",
+      "number": 9,
+      "text": "Na wschód mieszkał aż do wejścia na pustynię od strony rzeki Eufrat, bo ich trzody rozmnożyły się w ziemi Gilead.",
+      "sourceRefs": [
+        "orig.1CH.5.9"
+      ]
+    },
+    {
+      "id": "1CH.5.10",
+      "number": 10,
+      "text": "Za dni Saula prowadzili wojnę z Hagrytami, którzy padli od ich ręki; i mieszkali w ich namiotach na całej wschodniej stronie Gileadu.",
+      "sourceRefs": [
+        "orig.1CH.5.10"
+      ]
+    },
+    {
+      "id": "1CH.5.11",
+      "number": 11,
+      "text": "Synowie Gada mieszkali naprzeciw nich w ziemi Baszan aż do Salki:",
+      "sourceRefs": [
+        "orig.1CH.5.11"
+      ]
+    },
+    {
+      "id": "1CH.5.12",
+      "number": 12,
+      "text": "Joel był głową, a Szafam drugi, i Janaj, i Szafat w Baszanie.",
+      "sourceRefs": [
+        "orig.1CH.5.12"
+      ]
+    },
+    {
+      "id": "1CH.5.13",
+      "number": 13,
+      "text": "A ich bracia według domu swoich ojców: Michael i Meszullam, i Szeba, i Joraj, i Jakan, i Zia, i Eber — siedmiu.",
+      "sourceRefs": [
+        "orig.1CH.5.13"
+      ]
+    },
+    {
+      "id": "1CH.5.14",
+      "number": 14,
+      "text": "Ci byli synami Abichajila, syna Churiego, syna Jarocha, syna Gileada, syna Michaela, syna Jisziszaja, syna Jachda, syna Buza.",
+      "sourceRefs": [
+        "orig.1CH.5.14"
+      ]
+    },
+    {
+      "id": "1CH.5.15",
+      "number": 15,
+      "text": "Achi, syn Abdiela, syna Guniego, był głową domu ich ojców.",
+      "sourceRefs": [
+        "orig.1CH.5.15"
+      ]
+    },
+    {
+      "id": "1CH.5.16",
+      "number": 16,
+      "text": "Mieszkali w Gileadzie, w Baszanie i w jego wioskach oraz na wszystkich pastwiskach Szaronu aż do ich granic.",
+      "sourceRefs": [
+        "orig.1CH.5.16"
+      ]
+    },
+    {
+      "id": "1CH.5.17",
+      "number": 17,
+      "text": "Wszyscy oni zostali wpisani do rodowodu za dni Jotama, króla Judy, i za dni Jeroboama, króla Izraela.",
+      "sourceRefs": [
+        "orig.1CH.5.17"
+      ]
+    },
+    {
+      "id": "1CH.5.18",
+      "number": 18,
+      "text": "Synowie Rubena, Gadytów i połowy pokolenia Manassesa, spośród dzielnych mężów, noszących tarczę i miecz, napinających łuk i wyćwiczonych w wojnie: czterdzieści cztery tysiące siedmiuset sześćdziesięciu wychodzących do zastępu.",
+      "sourceRefs": [
+        "orig.1CH.5.18"
+      ]
+    },
+    {
+      "id": "1CH.5.19",
+      "number": 19,
+      "text": "Prowadzili wojnę z Hagrytami i z Jeturem, Nafiszem i Nodabem.",
+      "sourceRefs": [
+        "orig.1CH.5.19"
+      ]
+    },
+    {
+      "id": "1CH.5.20",
+      "number": 20,
+      "text": "I otrzymali pomoc przeciwko nim, a Hagryci i wszyscy, którzy byli z nimi, zostali wydani w ich ręce, bo w wojnie wołali do Boga, a On dał się im ubłagać, gdyż Mu ufali.",
+      "sourceRefs": [
+        "orig.1CH.5.20"
+      ]
+    },
+    {
+      "id": "1CH.5.21",
+      "number": 21,
+      "text": "Uprowadzili ich trzody: wielbłądów pięćdziesiąt tysięcy, owiec dwieście pięćdziesiąt tysięcy, osłów dwa tysiące i dusz ludzkich sto tysięcy.",
+      "sourceRefs": [
+        "orig.1CH.5.21"
+      ]
+    },
+    {
+      "id": "1CH.5.22",
+      "number": 22,
+      "text": "Bo wielu poległych padło, gdyż wojna była od Boga; i mieszkali na ich miejscu aż do wygnania.",
+      "sourceRefs": [
+        "orig.1CH.5.22"
+      ]
+    },
+    {
+      "id": "1CH.5.23",
+      "number": 23,
+      "text": "Synowie połowy pokolenia Manassesa mieszkali w ziemi od Baszanu aż do Baal-Chermonu, Seniru i góry Chermon; było ich wielu.",
+      "sourceRefs": [
+        "orig.1CH.5.23"
+      ]
+    },
+    {
+      "id": "1CH.5.24",
+      "number": 24,
+      "text": "A oto głowy domu ich ojców: Efer, Jiszi, Eliel, Azriel, Jeremiasz, Hodawiasz i Jachdiel — mężowie, dzielni wojownicy, mężowie sławni, głowy domu swoich ojców.",
+      "sourceRefs": [
+        "orig.1CH.5.24"
+      ]
+    },
+    {
+      "id": "1CH.5.25",
+      "number": 25,
+      "text": "Lecz dopuścili się wiarołomstwa wobec Boga swoich ojców i uprawiali nierząd za bogami ludów ziemi, które Bóg wytępił przed nimi.",
+      "sourceRefs": [
+        "orig.1CH.5.25"
+      ]
+    },
+    {
+      "id": "1CH.5.26",
+      "number": 26,
+      "text": "Bóg Izraela pobudził ducha Pula, króla Asyrii, i ducha Tiglat-Pilesera, króla Asyrii, i uprowadził Rubenitów, Gadytów i połowę pokolenia Manassesa, i sprowadził ich do Chalachu, Chaboru, Hary i rzeki Gozan — aż do dnia dzisiejszego.",
+      "sourceRefs": [
+        "orig.1CH.5.26"
+      ]
+    },
+    {
+      "id": "1CH.5.27",
+      "number": 27,
+      "text": "Synowie Lewiego: Gerszon, Kehat i Merari.",
+      "sourceRefs": [
+        "orig.1CH.5.27"
+      ]
+    },
+    {
+      "id": "1CH.5.28",
+      "number": 28,
+      "text": "Synowie Kehata: Amram, Jishar, Hebron i Uzziel.",
+      "sourceRefs": [
+        "orig.1CH.5.28"
+      ]
+    },
+    {
+      "id": "1CH.5.29",
+      "number": 29,
+      "text": "Synowie Amrama: Aaron, Mojżesz i Miriam. Synowie Aarona: Nadab, Abihu, Eleazar i Itamar.",
+      "sourceRefs": [
+        "orig.1CH.5.29"
+      ]
+    },
+    {
+      "id": "1CH.5.30",
+      "number": 30,
+      "text": "Eleazar spłodził Pinechasa, a Pinechas spłodził Abiszuę.",
+      "sourceRefs": [
+        "orig.1CH.5.30"
+      ]
+    },
+    {
+      "id": "1CH.5.31",
+      "number": 31,
+      "text": "Abiszua spłodził Bukkiego, a Bukki spłodził Uzziego.",
+      "sourceRefs": [
+        "orig.1CH.5.31"
+      ]
+    },
+    {
+      "id": "1CH.5.32",
+      "number": 32,
+      "text": "Uzzi spłodził Zerachiasza, a Zerachiasz spłodził Merajota.",
+      "sourceRefs": [
+        "orig.1CH.5.32"
+      ]
+    },
+    {
+      "id": "1CH.5.33",
+      "number": 33,
+      "text": "Merajot spłodził Amariasza, a Amariasz spłodził Achituba.",
+      "sourceRefs": [
+        "orig.1CH.5.33"
+      ]
+    },
+    {
+      "id": "1CH.5.34",
+      "number": 34,
+      "text": "Achitub spłodził Sadoka, a Sadok spłodził Achimaaca.",
+      "sourceRefs": [
+        "orig.1CH.5.34"
+      ]
+    },
+    {
+      "id": "1CH.5.35",
+      "number": 35,
+      "text": "Achimaac spłodził Azariasza, a Azariasz spłodził Jochanana.",
+      "sourceRefs": [
+        "orig.1CH.5.35"
+      ]
+    },
+    {
+      "id": "1CH.5.36",
+      "number": 36,
+      "text": "Jochanan spłodził Azariasza; on pełnił służbę kapłańską w domu, który Salomon zbudował w Jerozolimie.",
+      "sourceRefs": [
+        "orig.1CH.5.36"
+      ]
+    },
+    {
+      "id": "1CH.5.37",
+      "number": 37,
+      "text": "Azariasz spłodził Amariasza, a Amariasz spłodził Achituba.",
+      "sourceRefs": [
+        "orig.1CH.5.37"
+      ]
+    },
+    {
+      "id": "1CH.5.38",
+      "number": 38,
+      "text": "Achitub spłodził Sadoka, a Sadok spłodził Szalluma.",
+      "sourceRefs": [
+        "orig.1CH.5.38"
+      ]
+    },
+    {
+      "id": "1CH.5.39",
+      "number": 39,
+      "text": "Szallum spłodził Chilkijjasza, a Chilkijjasz spłodził Azariasza.",
+      "sourceRefs": [
+        "orig.1CH.5.39"
+      ]
+    },
+    {
+      "id": "1CH.5.40",
+      "number": 40,
+      "text": "Azariasz spłodził Serajasza, a Serajasz spłodził Jehocadaka.",
+      "sourceRefs": [
+        "orig.1CH.5.40"
+      ]
+    },
+    {
+      "id": "1CH.5.41",
+      "number": 41,
+      "text": "Jehocadak poszedł, gdy PAN uprowadził Judę i Jerozolimę na wygnanie ręką Nebukadnezara.",
+      "sourceRefs": [
+        "orig.1CH.5.41"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.1CH.5.1",
+      "verseNumber": 1,
+      "text": "וּבְנֵ֨י רְאוּבֵ֥ן בְּכֽוֹר־ יִשְׂרָאֵל֮ כִּ֣י ה֣וּא הַבְּכוֹר֒ וּֽבְחַלְּלוֹ֙ יְצוּעֵ֣י אָבִ֔יו נִתְּנָה֙ בְּכֹ֣רָת֔וֹ לִבְנֵ֥י יוֹסֵ֖ף בֶּן־ יִשְׂרָאֵ֑ל וְלֹ֥א לְהִתְיַחֵ֖שׂ לַבְּכֹרָֽה ׃ Lematy: וּבְנֵ֨י (1121); רְאוּבֵ֥ן (7205); בְּכֽוֹר (1060); יִשְׂרָאֵל֮ (3478); כִּ֣י (3588); ה֣וּא (1931); הַבְּכוֹר֒ (1060); וּֽבְחַלְּלוֹ֙ (2490); יְצוּעֵ֣י (3326); אָבִ֔יו (1); נִתְּנָה֙ (5414); בְּכֹ֣רָת֔וֹ (1062); לִבְנֵ֥י (1121); יוֹסֵ֖ף (3130); בֶּן (1121); יִשְׂרָאֵ֑ל (3478); וְלֹ֥א (3808); לְהִתְיַחֵ֖שׂ (3187); לַבְּכֹרָֽה (1062)."
+    },
+    {
+      "id": "orig.1CH.5.2",
+      "verseNumber": 2,
+      "text": "כִּ֤י יְהוּדָה֙ גָּבַ֣ר בְּאֶחָ֔יו וּלְנָגִ֖יד מִמֶּ֑נּוּ וְהַבְּכֹרָ֖ה לְיוֹסֵֽף ׃ Lematy: כִּ֤י (3588); יְהוּדָה֙ (3063); גָּבַ֣ר (1396); בְּאֶחָ֔יו (251); וּלְנָגִ֖יד (5057); מִמֶּ֑נּוּ (4480); וְהַבְּכֹרָ֖ה (1062); לְיוֹסֵֽף (3130)."
+    },
+    {
+      "id": "orig.1CH.5.3",
+      "verseNumber": 3,
+      "text": "בְּנֵ֥י רְאוּבֵ֖ן בְּכ֣וֹר יִשְׂרָאֵ֑ל חֲנ֥וֹךְ וּפַלּ֖וּא חֶצְר֥וֹן וְכַרְמִֽי ׃ Lematy: בְּנֵ֥י (1121); רְאוּבֵ֖ן (7205); בְּכ֣וֹר (1060); יִשְׂרָאֵ֑ל (3478); חֲנ֥וֹךְ (2585); וּפַלּ֖וּא (6396); חֶצְר֥וֹן (2696); וְכַרְמִֽי (3756)."
+    },
+    {
+      "id": "orig.1CH.5.4",
+      "verseNumber": 4,
+      "text": "בְּנֵ֖י יוֹאֵ֑ל שְׁמַֽעְיָ֥ה בְנ֛וֹ גּ֥וֹג בְּנ֖וֹ שִׁמְעִ֥י בְנֽוֹ ׃ Lematy: בְּנֵ֖י (1121); יוֹאֵ֑ל (3100); שְׁמַֽעְיָ֥ה (8098); בְנ֛וֹ (1121); גּ֥וֹג (1463); בְּנ֖וֹ (1121); שִׁמְעִ֥י (8096); בְנֽוֹ (1121)."
+    },
+    {
+      "id": "orig.1CH.5.5",
+      "verseNumber": 5,
+      "text": "מִיכָ֥ה בְנ֛וֹ רְאָיָ֥ה בְנ֖וֹ בַּ֥עַל בְּנֽוֹ ׃ Lematy: מִיכָ֥ה (4318); בְנ֛וֹ (1121); רְאָיָ֥ה (7211); בְנ֖וֹ (1121); בַּ֥עַל (1168); בְּנֽוֹ (1121)."
+    },
+    {
+      "id": "orig.1CH.5.6",
+      "verseNumber": 6,
+      "text": "בְּאֵרָ֣ה בְנ֔וֹ אֲשֶׁ֣ר הֶגְלָ֔ה תִּלְּגַ֥ת פִּלְנְאֶ֖סֶר מֶ֣לֶךְ אַשֻּׁ֑ר ה֥וּא נָשִׂ֖יא לָרֽאוּבֵנִֽי ׃ Lematy: בְּאֵרָ֣ה (880); בְנ֔וֹ (1121); אֲשֶׁ֣ר (834); הֶגְלָ֔ה (1540); תִּלְּגַ֥ת (8407); פִּלְנְאֶ֖סֶר (8407); מֶ֣לֶךְ (4428); אַשֻּׁ֑ר (804); ה֥וּא (1931); נָשִׂ֖יא (5387); לָרֽאוּבֵנִֽי (7206)."
+    },
+    {
+      "id": "orig.1CH.5.7",
+      "verseNumber": 7,
+      "text": "וְאֶחָיו֙ לְמִשְׁפְּחֹתָ֔יו בְּהִתְיַחֵ֖שׂ לְתֹלְדוֹתָ֑ם הָרֹ֥אשׁ יְעִיאֵ֖ל וּזְכַרְיָֽהוּ ׃ Lematy: וְאֶחָיו֙ (251); לְמִשְׁפְּחֹתָ֔יו (4940); בְּהִתְיַחֵ֖שׂ (3187); לְתֹלְדוֹתָ֑ם (8435); הָרֹ֥אשׁ (7218); יְעִיאֵ֖ל (3273); וּזְכַרְיָֽהוּ (2148)."
+    },
+    {
+      "id": "orig.1CH.5.8",
+      "verseNumber": 8,
+      "text": "וּבֶ֨לַע֙ בֶּן־ עָזָ֔ז בֶּן־ שֶׁ֖מַע בֶּן־ יוֹאֵ֑ל ה֚וּא יוֹשֵׁ֣ב בַּעֲרֹעֵ֔ר וְעַד־ נְב֖וֹ וּבַ֥עַל מְעֽוֹן ׃ Lematy: וּבֶ֨לַע֙ (1106); בֶּן (1121); עָזָ֔ז (5811); בֶּן (1121); שֶׁ֖מַע (8087); בֶּן (1121); יוֹאֵ֑ל (3100); ה֚וּא (1931); יוֹשֵׁ֣ב (3427); בַּעֲרֹעֵ֔ר (6177); וְעַד (5704); נְב֖וֹ (5015); וּבַ֥עַל (1186); מְעֽוֹן (1186)."
+    },
+    {
+      "id": "orig.1CH.5.9",
+      "verseNumber": 9,
+      "text": "וְלַמִּזְרָ֗ח יָשַׁב֙ עַד־ לְב֣וֹא מִדְבָּ֔רָה לְמִן־ הַנָּהָ֖ר פְּרָ֑ת כִּ֧י מִקְנֵיהֶ֛ם רָב֖וּ בְּאֶ֥רֶץ גִּלְעָֽד ׃ Lematy: וְלַמִּזְרָ֗ח (4217); יָשַׁב֙ (3427); עַד (5704); לְב֣וֹא (935); מִדְבָּ֔רָה (4057); לְמִן (4480); הַנָּהָ֖ר (5104); פְּרָ֑ת (6578); כִּ֧י (3588); מִקְנֵיהֶ֛ם (4735); רָב֖וּ (7235); בְּאֶ֥רֶץ (776); גִּלְעָֽד (1568)."
+    },
+    {
+      "id": "orig.1CH.5.10",
+      "verseNumber": 10,
+      "text": "וּבִימֵ֣י שָׁא֗וּל עָשׂ֤וּ מִלְחָמָה֙ עִם־ הַֽהַגְרִאִ֔ים וַֽיִּפְּל֖וּ בְּיָדָ֑ם וַיֵּשְׁבוּ֙ בְּאָ֣הֳלֵיהֶ֔ם עַֽל־ כָּל־ פְּנֵ֖י מִזְרָ֥ח לַגִּלְעָֽד ׃ Lematy: וּבִימֵ֣י (3117); שָׁא֗וּל (7586); עָשׂ֤וּ (6213); מִלְחָמָה֙ (4421); עִם (5973); הַֽהַגְרִאִ֔ים (1905); וַֽיִּפְּל֖וּ (5307); בְּיָדָ֑ם (3027); וַיֵּשְׁבוּ֙ (3427); בְּאָ֣הֳלֵיהֶ֔ם (168); עַֽל (5921); כָּל (3605); פְּנֵ֖י (6440); מִזְרָ֥ח (4217); לַגִּלְעָֽד (1568)."
+    },
+    {
+      "id": "orig.1CH.5.11",
+      "verseNumber": 11,
+      "text": "וּבְנֵי־ גָ֣ד לְנֶגְדָּ֗ם יָֽשְׁב֛וּ בְּאֶ֥רֶץ הַבָּשָׁ֖ן עַד־ סַלְכָֽה ׃ Lematy: וּבְנֵי (1121); גָ֣ד (1410); לְנֶגְדָּ֗ם (5048); יָֽשְׁב֛וּ (3427); בְּאֶ֥רֶץ (776); הַבָּשָׁ֖ן (1316); עַד (5704); סַלְכָֽה (5548)."
+    },
+    {
+      "id": "orig.1CH.5.12",
+      "verseNumber": 12,
+      "text": "יוֹאֵ֣ל הָרֹ֔אשׁ וְשָׁפָ֖ם הַמִּשְׁנֶ֑ה וְיַעְנַ֥י וְשָׁפָ֖ט בַּבָּשָֽׁן ׃ Lematy: יוֹאֵ֣ל (3100); הָרֹ֔אשׁ (7218); וְשָׁפָ֖ם (8223); הַמִּשְׁנֶ֑ה (4932); וְיַעְנַ֥י (3285); וְשָׁפָ֖ט (8202); בַּבָּשָֽׁן (1316)."
+    },
+    {
+      "id": "orig.1CH.5.13",
+      "verseNumber": 13,
+      "text": "וַאֲחֵיהֶ֞ם לְבֵ֣ית אֲבוֹתֵיהֶ֗ם מִֽיכָאֵ֡ל וּמְשֻׁלָּ֡ם וְ֠שֶׁבַע וְיוֹרַ֧י וְיַעְכָּ֛ן וְזִ֥יעַ וָעֵ֖בֶר שִׁבְעָֽה ׃ Lematy: וַאֲחֵיהֶ֞ם (251); לְבֵ֣ית (1004); אֲבוֹתֵיהֶ֗ם (1); מִֽיכָאֵ֡ל (4317); וּמְשֻׁלָּ֡ם (4918); וְ֠שֶׁבַע (7652); וְיוֹרַ֧י (3140); וְיַעְכָּ֛ן (3275); וְזִ֥יעַ (2127); וָעֵ֖בֶר (5677); שִׁבְעָֽה (7651)."
+    },
+    {
+      "id": "orig.1CH.5.14",
+      "verseNumber": 14,
+      "text": "אֵ֣לֶּה ׀ בְּנֵ֣י אֲבִיחַ֗יִל בֶּן־ חוּרִ֡י בֶּן־ יָ֠רוֹחַ בֶּן־ גִּלְעָ֧ד בֶּן־ מִיכָאֵ֛ל בֶּן־ יְשִׁישַׁ֥י בֶּן־ יַחְדּ֖וֹ בֶּן־ בּֽוּז ׃ Lematy: אֵ֣לֶּה (428); בְּנֵ֣י (1121); אֲבִיחַ֗יִל (32); בֶּן (1121); חוּרִ֡י (2359); בֶּן (1121); יָ֠רוֹחַ (3386); בֶּן (1121); גִּלְעָ֧ד (1568); בֶּן (1121); מִיכָאֵ֛ל (4317); בֶּן (1121); יְשִׁישַׁ֥י (3454); בֶּן (1121); יַחְדּ֖וֹ (3163); בֶּן (1121); בּֽוּז (938)."
+    },
+    {
+      "id": "orig.1CH.5.15",
+      "verseNumber": 15,
+      "text": "אֲחִי֙ בֶּן־ עַבְדִּיאֵ֣ל בֶּן־ גּוּנִ֔י רֹ֖אשׁ לְבֵ֥ית אֲבוֹתָֽם ׃ Lematy: אֲחִי֙ (277); בֶּן (1121); עַבְדִּיאֵ֣ל (5661); בֶּן (1121); גּוּנִ֔י (1476); רֹ֖אשׁ (7218); לְבֵ֥ית (1004); אֲבוֹתָֽם (1)."
+    },
+    {
+      "id": "orig.1CH.5.16",
+      "verseNumber": 16,
+      "text": "וַיֵּֽשְׁב֛וּ בַּגִּלְעָ֥ד בַּבָּשָׁ֖ן וּבִבְנֹתֶ֑יהָ וּבְכָֽל־ מִגְרְשֵׁ֥י שָׁר֖וֹן עַל־ תּוֹצְאוֹתָֽם ׃ Lematy: וַיֵּֽשְׁב֛וּ (3427); בַּגִּלְעָ֥ד (1568); בַּבָּשָׁ֖ן (1316); וּבִבְנֹתֶ֑יהָ (1323); וּבְכָֽל (3605); מִגְרְשֵׁ֥י (4054); שָׁר֖וֹן (8289); עַל (5921); תּוֹצְאוֹתָֽם (8444)."
+    },
+    {
+      "id": "orig.1CH.5.17",
+      "verseNumber": 17,
+      "text": "כֻּלָּם֙ הִתְיַחְשׂ֔וּ בִּימֵ֖י יוֹתָ֣ם מֶֽלֶךְ־ יְהוּדָ֑ה וּבִימֵ֖י יָרָבְעָ֥ם מֶֽלֶךְ־ יִשְׂרָאֵֽל ׃ Lematy: כֻּלָּם֙ (3605); הִתְיַחְשׂ֔וּ (3187); בִּימֵ֖י (3117); יוֹתָ֣ם (3147); מֶֽלֶךְ (4428); יְהוּדָ֑ה (3063); וּבִימֵ֖י (3117); יָרָבְעָ֥ם (3379); מֶֽלֶךְ (4428); יִשְׂרָאֵֽל (3478)."
+    },
+    {
+      "id": "orig.1CH.5.18",
+      "verseNumber": 18,
+      "text": "בְּנֵֽי־ רְאוּבֵ֨ן וְגָדִ֜י וַחֲצִ֥י שֵֽׁבֶט־ מְנַשֶּׁה֮ מִן־ בְּנֵי־ חַיִל֒ אֲ֠נָשִׁים נֹשְׂאֵ֨י מָגֵ֤ן וְחֶ֨רֶב֙ וְדֹ֣רְכֵי קֶ֔שֶׁת וּלְמוּדֵ֖י מִלְחָמָ֑ה אַרְבָּעִ֨ים וְאַרְבָּעָ֥ה אֶ֛לֶף וּשְׁבַע־ מֵא֥וֹת וְשִׁשִּׁ֖ים יֹצְאֵ֥י צָבָֽא ׃ Lematy: בְּנֵֽי (1121); רְאוּבֵ֨ן (7205); וְגָדִ֜י (1425); וַחֲצִ֥י (2677); שֵֽׁבֶט (7626); מְנַשֶּׁה֮ (4519); מִן (4480); בְּנֵי (1121); חַיִל֒ (2428); אֲ֠נָשִׁים (376); נֹשְׂאֵ֨י (5375); מָגֵ֤ן (4043); וְחֶ֨רֶב֙ (2719); וְדֹ֣רְכֵי (1869); קֶ֔שֶׁת (7198); וּלְמוּדֵ֖י (3925); מִלְחָמָ֑ה (4421); אַרְבָּעִ֨ים (705); וְאַרְבָּעָ֥ה (702); אֶ֛לֶף (505); וּשְׁבַע (7651); מֵא֥וֹת (3967); וְשִׁשִּׁ֖ים (8346); יֹצְאֵ֥י (3318); צָבָֽא (6635)."
+    },
+    {
+      "id": "orig.1CH.5.19",
+      "verseNumber": 19,
+      "text": "וַיַּעֲשׂ֥וּ מִלְחָמָ֖ה עִם־ הַֽהַגְרִיאִ֑ים וִיט֥וּר וְנָפִ֖ישׁ וְנוֹדָֽב ׃ Lematy: וַיַּעֲשׂ֥וּ (6213); מִלְחָמָ֖ה (4421); עִם (5973); הַֽהַגְרִיאִ֑ים (1905); וִיט֥וּר (3195); וְנָפִ֖ישׁ (5305); וְנוֹדָֽב (5114)."
+    },
+    {
+      "id": "orig.1CH.5.20",
+      "verseNumber": 20,
+      "text": "וַיֵּעָזְר֣וּ עֲלֵיהֶ֔ם וַיִּנָּתְנ֤וּ בְיָדָם֙ הַֽהַגְרִיאִ֔ים וְכֹ֖ל שֶׁ֣עִמָּהֶ֑ם כִּ֠י לֵאלֹהִ֤ים זָעֲקוּ֙ בַּמִּלְחָמָ֔ה וְנַעְתּ֥וֹר לָהֶ֖ם כִּי־ בָ֥טְחוּ בֽוֹ ׃ Lematy: וַיֵּעָזְר֣וּ (5826); עֲלֵיהֶ֔ם (5921); וַיִּנָּתְנ֤וּ (5414); בְיָדָם֙ (3027); הַֽהַגְרִיאִ֔ים (1905); וְכֹ֖ל (3605); שֶׁ֣עִמָּהֶ֑ם (5973); כִּ֠י (3588); לֵאלֹהִ֤ים (430); זָעֲקוּ֙ (2199); בַּמִּלְחָמָ֔ה (4421); וְנַעְתּ֥וֹר (6279); לָהֶ֖ם (l); כִּי (3588); בָ֥טְחוּ (982); בֽוֹ (b)."
+    },
+    {
+      "id": "orig.1CH.5.21",
+      "verseNumber": 21,
+      "text": "וַיִּשְׁבּ֣וּ מִקְנֵיהֶ֗ם גְּֽמַלֵּיהֶ֞ם חֲמִשִּׁ֥ים אֶ֨לֶף֙ וְצֹ֗אן מָאתַ֤יִם וַחֲמִשִּׁים֙ אֶ֔לֶף וַחֲמוֹרִ֖ים אַלְפָּ֑יִם וְנֶ֥פֶשׁ אָדָ֖ם מֵ֥אָה אָֽלֶף ׃ Lematy: וַיִּשְׁבּ֣וּ (7617); מִקְנֵיהֶ֗ם (4735); גְּֽמַלֵּיהֶ֞ם (1581); חֲמִשִּׁ֥ים (2572); אֶ֨לֶף֙ (505); וְצֹ֗אן (6629); מָאתַ֤יִם (3967); וַחֲמִשִּׁים֙ (2572); אֶ֔לֶף (505); וַחֲמוֹרִ֖ים (2543); אַלְפָּ֑יִם (505); וְנֶ֥פֶשׁ (5315); אָדָ֖ם (120); מֵ֥אָה (3967); אָֽלֶף (505)."
+    },
+    {
+      "id": "orig.1CH.5.22",
+      "verseNumber": 22,
+      "text": "כִּֽי־ חֲלָלִ֤ים רַבִּים֙ נָפָ֔לוּ כִּ֥י מֵהָאֱלֹהִ֖ים הַמִּלְחָמָ֑ה וַיֵּשְׁב֥וּ תַחְתֵּיהֶ֖ם עַד־ הַגֹּלָֽה ׃ Lematy: כִּֽי (3588); חֲלָלִ֤ים (2491); רַבִּים֙ (7227); נָפָ֔לוּ (5307); כִּ֥י (3588); מֵהָאֱלֹהִ֖ים (430); הַמִּלְחָמָ֑ה (4421); וַיֵּשְׁב֥וּ (3427); תַחְתֵּיהֶ֖ם (8478); עַד (5704); הַגֹּלָֽה (1473)."
+    },
+    {
+      "id": "orig.1CH.5.23",
+      "verseNumber": 23,
+      "text": "וּבְנֵ֗י חֲצִי֙ שֵׁ֣בֶט מְנַשֶּׁ֔ה יָשְׁב֖וּ בָּאָ֑רֶץ מִבָּשָׁ֞ן עַד־ בַּ֧עַל חֶרְמ֛וֹן וּשְׂנִ֥יר וְהַר־ חֶרְמ֖וֹן הֵ֥מָּה רָבֽוּ ׃ Lematy: וּבְנֵ֗י (1121); חֲצִי֙ (2677); שֵׁ֣בֶט (7626); מְנַשֶּׁ֔ה (4519); יָשְׁב֖וּ (3427); בָּאָ֑רֶץ (776); מִבָּשָׁ֞ן (1316); עַד (5704); בַּ֧עַל (1179); חֶרְמ֛וֹן (1179); וּשְׂנִ֥יר (8149); וְהַר (2022); חֶרְמ֖וֹן (2768); הֵ֥מָּה (1992); רָבֽוּ (7235)."
+    },
+    {
+      "id": "orig.1CH.5.24",
+      "verseNumber": 24,
+      "text": "וְאֵ֖לֶּה רָאשֵׁ֣י בֵית־ אֲבוֹתָ֑ם וְעֵ֡פֶר וְיִשְׁעִ֡י וֶאֱלִיאֵ֡ל וְ֠עַזְרִיאֵל וְיִרְמְיָ֨ה וְהוֹדַוְיָ֜ה וְיַחְדִּיאֵ֗ל אֲנָשִׁים֙ גִּבּ֣וֹרֵי חַ֔יִל אַנְשֵׁ֣י שֵׁמ֔וֹת רָאשִׁ֖ים לְבֵ֥ית אֲבוֹתָֽם ׃ Lematy: וְאֵ֖לֶּה (428); רָאשֵׁ֣י (7218); בֵית (1004); אֲבוֹתָ֑ם (1); וְעֵ֡פֶר (6081); וְיִשְׁעִ֡י (3469); וֶאֱלִיאֵ֡ל (447); וְ֠עַזְרִיאֵל (5837); וְיִרְמְיָ֨ה (3414); וְהוֹדַוְיָ֜ה (1938); וְיַחְדִּיאֵ֗ל (3164); אֲנָשִׁים֙ (376); גִּבּ֣וֹרֵי (1368); חַ֔יִל (2428); אַנְשֵׁ֣י (376); שֵׁמ֔וֹת (8034); רָאשִׁ֖ים (7218); לְבֵ֥ית (1004); אֲבוֹתָֽם (1)."
+    },
+    {
+      "id": "orig.1CH.5.25",
+      "verseNumber": 25,
+      "text": "וַיִּֽמְעֲל֔וּ בֵּאלֹהֵ֖י אֲבוֹתֵיהֶ֑ם וַיִּזְנ֗וּ אַחֲרֵי֙ אֱלֹהֵ֣י עַמֵּי־ הָאָ֔רֶץ אֲשֶׁר־ הִשְׁמִ֥יד אֱלֹהִ֖ים מִפְּנֵיהֶֽם ׃ Lematy: וַיִּֽמְעֲל֔וּ (4603); בֵּאלֹהֵ֖י (430); אֲבוֹתֵיהֶ֑ם (1); וַיִּזְנ֗וּ (2181); אַחֲרֵי֙ (310); אֱלֹהֵ֣י (430); עַמֵּי (5971); הָאָ֔רֶץ (776); אֲשֶׁר (834); הִשְׁמִ֥יד (8045); אֱלֹהִ֖ים (430); מִפְּנֵיהֶֽם (6440)."
+    },
+    {
+      "id": "orig.1CH.5.26",
+      "verseNumber": 26,
+      "text": "וַיָּעַר֩ אֱלֹהֵ֨י יִשְׂרָאֵ֜ל אֶת־ ר֣וּחַ ׀ פּ֣וּל מֶֽלֶךְ־ אַשּׁ֗וּר וְאֶת־ ר֨וּחַ֙ תִּלְּגַ֤ת פִּלְנֶ֨סֶר֙ מֶ֣לֶךְ אַשּׁ֔וּר וַיַּגְלֵם֙ לָראוּבֵנִ֣י וְלַגָּדִ֔י וְלַחֲצִ֖י שֵׁ֣בֶט מְנַשֶּׁ֑ה וַ֠יְבִיאֵם לַחְלַ֨ח וְחָב֤וֹר וְהָרָא֙ וּנְהַ֣ר גּוֹזָ֔ן עַ֖ד הַיּ֥וֹם הַזֶּֽה ׃ Lematy: וַיָּעַר֩ (5782); אֱלֹהֵ֨י (430); יִשְׂרָאֵ֜ל (3478); אֶת (853); ר֣וּחַ (7307); פּ֣וּל (6322); מֶֽלֶךְ (4428); אַשּׁ֗וּר (804); וְאֶת (853); ר֨וּחַ֙ (7307); תִּלְּגַ֤ת (8407); פִּלְנֶ֨סֶר֙ (8407); מֶ֣לֶךְ (4428); אַשּׁ֔וּר (804); וַיַּגְלֵם֙ (1540); לָראוּבֵנִ֣י (7206); וְלַגָּדִ֔י (1425); וְלַחֲצִ֖י (2677); שֵׁ֣בֶט (7626); מְנַשֶּׁ֑ה (4519); וַ֠יְבִיאֵם (935); לַחְלַ֨ח (2477); וְחָב֤וֹר (2249); וְהָרָא֙ (2024); וּנְהַ֣ר (5104); גּוֹזָ֔ן (1470); עַ֖ד (5704); הַיּ֥וֹם (3117); הַזֶּֽה (2088)."
+    },
+    {
+      "id": "orig.1CH.5.27",
+      "verseNumber": 27,
+      "text": "בְּנֵ֖י לֵוִ֑י גֵּרְשׁ֕וֹן קְהָ֖ת וּמְרָרִֽי ׃ Lematy: בְּנֵ֖י (1121); לֵוִ֑י (3878); גֵּרְשׁ֕וֹן (1648); קְהָ֖ת (6955); וּמְרָרִֽי (4847)."
+    },
+    {
+      "id": "orig.1CH.5.28",
+      "verseNumber": 28,
+      "text": "וּבְנֵ֖י קְהָ֑ת עַמְרָ֣ם יִצְהָ֔ר וְחֶבְר֖וֹן וְעֻזִּיאֵֽל ׃ Lematy: וּבְנֵ֖י (1121); קְהָ֑ת (6955); עַמְרָ֣ם (6019); יִצְהָ֔ר (3324); וְחֶבְר֖וֹן (2275); וְעֻזִּיאֵֽל (5816)."
+    },
+    {
+      "id": "orig.1CH.5.29",
+      "verseNumber": 29,
+      "text": "וּבְנֵ֣י עַמְרָ֔ם אַהֲרֹ֥ן וּמֹשֶׁ֖ה וּמִרְיָ֑ם וּבְנֵ֣י אַהֲרֹ֔ן נָדָב֙ וַאֲבִיה֔וּא אֶלְעָזָ֖ר וְאִיתָמָֽר ׃ Lematy: וּבְנֵ֣י (1121); עַמְרָ֔ם (6019); אַהֲרֹ֥ן (175); וּמֹשֶׁ֖ה (4872); וּמִרְיָ֑ם (4813); וּבְנֵ֣י (1121); אַהֲרֹ֔ן (175); נָדָב֙ (5070); וַאֲבִיה֔וּא (30); אֶלְעָזָ֖ר (499); וְאִיתָמָֽר (385)."
+    },
+    {
+      "id": "orig.1CH.5.30",
+      "verseNumber": 30,
+      "text": "אֶלְעָזָר֙ הוֹלִ֣יד אֶת־ פִּֽינְחָ֔ס פִּֽינְחָ֖ס הֹלִ֥יד אֶת־ אֲבִישֽׁוּעַ ׃ Lematy: אֶלְעָזָר֙ (499); הוֹלִ֣יד (3205); אֶת (853); פִּֽינְחָ֔ס (6372); פִּֽינְחָ֖ס (6372); הֹלִ֥יד (3205); אֶת (853); אֲבִישֽׁוּעַ (50)."
+    },
+    {
+      "id": "orig.1CH.5.31",
+      "verseNumber": 31,
+      "text": "וַאֲבִישׁ֨וּעַ֙ הוֹלִ֣יד אֶת־ בֻּקִּ֔י וּבֻקִּ֖י הוֹלִ֥יד אֶת־ עֻזִּֽי ׃ Lematy: וַאֲבִישׁ֨וּעַ֙ (50); הוֹלִ֣יד (3205); אֶת (853); בֻּקִּ֔י (1231); וּבֻקִּ֖י (1231); הוֹלִ֥יד (3205); אֶת (853); עֻזִּֽי (5813)."
+    },
+    {
+      "id": "orig.1CH.5.32",
+      "verseNumber": 32,
+      "text": "וְעֻזִּי֙ הוֹלִ֣יד אֶת־ זְרַֽחְיָ֔ה וּֽזְרַֽחְיָ֖ה הוֹלִ֥יד אֶת־ מְרָיֽוֹת ׃ Lematy: וְעֻזִּי֙ (5813); הוֹלִ֣יד (3205); אֶת (853); זְרַֽחְיָ֔ה (2228); וּֽזְרַֽחְיָ֖ה (2228); הוֹלִ֥יד (3205); אֶת (853); מְרָיֽוֹת (4812)."
+    },
+    {
+      "id": "orig.1CH.5.33",
+      "verseNumber": 33,
+      "text": "מְרָיוֹת֙ הוֹלִ֣יד אֶת־ אֲמַרְיָ֔ה וַאֲמַרְיָ֖ה הוֹלִ֥יד אֶת־ אֲחִיטֽוּב ׃ Lematy: מְרָיוֹת֙ (4812); הוֹלִ֣יד (3205); אֶת (853); אֲמַרְיָ֔ה (568); וַאֲמַרְיָ֖ה (568); הוֹלִ֥יד (3205); אֶת (853); אֲחִיטֽוּב (285)."
+    },
+    {
+      "id": "orig.1CH.5.34",
+      "verseNumber": 34,
+      "text": "וַאֲחִיטוּב֙ הוֹלִ֣יד אֶת־ צָד֔וֹק וְצָד֖וֹק הוֹלִ֥יד אֶת־ אֲחִימָֽעַץ ׃ Lematy: וַאֲחִיטוּב֙ (285); הוֹלִ֣יד (3205); אֶת (853); צָד֔וֹק (6659); וְצָד֖וֹק (6659); הוֹלִ֥יד (3205); אֶת (853); אֲחִימָֽעַץ (290)."
+    },
+    {
+      "id": "orig.1CH.5.35",
+      "verseNumber": 35,
+      "text": "וַאֲחִימַ֨עַץ֙ הוֹלִ֣יד אֶת־ עֲזַרְיָ֔ה וַעֲזַרְיָ֖ה הוֹלִ֥יד אֶת־ יוֹחָנָֽן ׃ Lematy: וַאֲחִימַ֨עַץ֙ (290); הוֹלִ֣יד (3205); אֶת (853); עֲזַרְיָ֔ה (5838); וַעֲזַרְיָ֖ה (5838); הוֹלִ֥יד (3205); אֶת (853); יוֹחָנָֽן (3110)."
+    },
+    {
+      "id": "orig.1CH.5.36",
+      "verseNumber": 36,
+      "text": "וְיוֹחָנָ֖ן הוֹלִ֣יד אֶת־ עֲזַרְיָ֑ה ה֚וּא אֲשֶׁ֣ר כִּהֵ֔ן בַּבַּ֕יִת אֲשֶׁר־ בָּנָ֥ה שְׁלֹמֹ֖ה בִּירוּשָׁלִָֽם ׃ Lematy: וְיוֹחָנָ֖ן (3110); הוֹלִ֣יד (3205); אֶת (853); עֲזַרְיָ֑ה (5838); ה֚וּא (1931); אֲשֶׁ֣ר (834); כִּהֵ֔ן (3547); בַּבַּ֕יִת (1004); אֲשֶׁר (834); בָּנָ֥ה (1129); שְׁלֹמֹ֖ה (8010); בִּירוּשָׁלִָֽם (3389)."
+    },
+    {
+      "id": "orig.1CH.5.37",
+      "verseNumber": 37,
+      "text": "וַיּ֥וֹלֶד עֲזַרְיָ֖ה אֶת־ אֲמַרְיָ֑ה וַאֲמַרְיָ֖ה הוֹלִ֥יד אֶת־ אֲחִיטֽוּב ׃ Lematy: וַיּ֥וֹלֶד (3205); עֲזַרְיָ֖ה (5838); אֶת (853); אֲמַרְיָ֑ה (568); וַאֲמַרְיָ֖ה (568); הוֹלִ֥יד (3205); אֶת (853); אֲחִיטֽוּב (285)."
+    },
+    {
+      "id": "orig.1CH.5.38",
+      "verseNumber": 38,
+      "text": "וַאֲחִיטוּב֙ הוֹלִ֣יד אֶת־ צָד֔וֹק וְצָד֖וֹק הוֹלִ֥יד אֶת־ שַׁלּֽוּם ׃ Lematy: וַאֲחִיטוּב֙ (285); הוֹלִ֣יד (3205); אֶת (853); צָד֔וֹק (6659); וְצָד֖וֹק (6659); הוֹלִ֥יד (3205); אֶת (853); שַׁלּֽוּם (7967)."
+    },
+    {
+      "id": "orig.1CH.5.39",
+      "verseNumber": 39,
+      "text": "וְשַׁלּוּם֙ הוֹלִ֣יד אֶת־ חִלְקִיָּ֔ה וְחִלְקִיָּ֖ה הוֹלִ֥יד אֶת־ עֲזַרְיָֽה ׃ Lematy: וְשַׁלּוּם֙ (7967); הוֹלִ֣יד (3205); אֶת (853); חִלְקִיָּ֔ה (2518); וְחִלְקִיָּ֖ה (2518); הוֹלִ֥יד (3205); אֶת (853); עֲזַרְיָֽה (5838)."
+    },
+    {
+      "id": "orig.1CH.5.40",
+      "verseNumber": 40,
+      "text": "וַעֲזַרְיָה֙ הוֹלִ֣יד אֶת־ שְׂרָיָ֔ה וּשְׂרָיָ֖ה הוֹלִ֥יד אֶת־ יְהוֹצָדָֽק ׃ Lematy: וַעֲזַרְיָה֙ (5838); הוֹלִ֣יד (3205); אֶת (853); שְׂרָיָ֔ה (8304); וּשְׂרָיָ֖ה (8304); הוֹלִ֥יד (3205); אֶת (853); יְהוֹצָדָֽק (3087)."
+    },
+    {
+      "id": "orig.1CH.5.41",
+      "verseNumber": 41,
+      "text": "וִיהוֹצָדָ֣ק הָלַ֔ךְ בְּהַגְל֣וֹת יְהוָ֔ה אֶת־ יְהוּדָ֖ה וִירוּשָׁלִָ֑ם בְּיַ֖ד נְבֻכַדְנֶאצַּֽר ׃ Lematy: וִיהוֹצָדָ֣ק (3087); הָלַ֔ךְ (1980); בְּהַגְל֣וֹת (1540); יְהוָ֔ה (3068); אֶת (853); יְהוּדָ֖ה (3063); וִירוּשָׁלִָ֑ם (3389); בְּיַ֖ד (3027); נְבֻכַדְנֶאצַּֽר (5019)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.1CH.5",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: Ruben i utracone pierworodztwo → wódz z Judy, pierworodztwo Józefa → synowie Rubena i linia Joela aż do Beery → bracia wpisani do rodowodu i Bela w Aroerze → mieszkanie na wschód i wojna z Hagrytami za Saula → Gad w Baszanie, Joel i Szafam → bracia według domu ojców i synowie Abichajila → Achi głowa domu ojców → Gilead, Baszan i pastwiska Szaronu → wpisanie za Jotama i Jeroboama → dzielni mężowie trzech pokoleń → wojna z Hagrytami i pomoc Boża → uprowadzone trzody i dusze → polegli i mieszkanie aż do wygnania → połowa Manassesa i głowy domu ojców → wiarołomstwo i nierząd za bogami → Pul i Tiglat-Pileser, uprowadzenie aż do Gozan → Lewi, Kehat i Amram → Aaron, Mojżesz i Miriam → linia kapłanów od Eleazara aż do Jehocadaka i wygnania ręką Nebukadnezara.\n- וּבְנֵי רְאוּבֵן בְּכוֹר־ יִשְׂרָאֵל כִּי הוּא הַבְּכוֹר וּבְחַלְּלוֹ יְצוּעֵי אָבִיו נִתְּנָה בְּכֹרָתוֹ לִבְנֵי יוֹסֵף בֶּן־ יִשְׂרָאֵל וְלֹא לְהִתְיַחֵשׂ לַבְּכֹרָה ׃ (werset pierwszy) oddano „A synowie Rubena, pierworodnego Izraela — bo on był pierworodnym, lecz gdy znieważył łoże swojego ojca, jego pierworodztwo zostało dane synom Józefa, syna Izraela, i nie wpisano go do rodowodu ze względu na pierworodztwo.” — karta decyzji. Składnia וְלֹא לְהִתְיַחֵשׂ לַבְּכֹרָה jest eliptyczna; Przekład trzyma się zapisu dosłownego — karta decyzji.\n- כִּי יְהוּדָה גָּבַר בְּאֶחָיו וּלְנָגִיד מִמֶּנּוּ וְהַבְּכֹרָה לְיוֹסֵף ׃ (werset drugi) oddano „Bo Juda przeważał nad swoimi braćmi i z niego pochodził wódz, lecz pierworodztwo należało do Józefa.” — karta decyzji.\n- בְּנֵי רְאוּבֵן בְּכוֹר יִשְׂרָאֵל חֲנוֹךְ וּפַלּוּא חֶצְרוֹן וְכַרְמִי ׃ (werset trzeci) oddano „Synowie Rubena, pierworodnego Izraela: Chanok i Pallu, Chesron i Karmi.” — karta decyzji.\n- בְּנֵי יוֹאֵל שְׁמַעְיָה בְנוֹ גּוֹג בְּנוֹ שִׁמְעִי בְנוֹ ׃ (werset czwarty) oddano „Synowie Joela: Szemajasz, jego syn; Gog, jego syn; Szimei, jego syn;” — karta decyzji.\n- מִיכָה בְנוֹ רְאָיָה בְנוֹ בַּעַל בְּנוֹ ׃ (werset piąty) oddano „Micha, jego syn; Reajasz, jego syn; Baal, jego syn;” — karta decyzji.\n- בְּאֵרָה בְנוֹ אֲשֶׁר הֶגְלָה תִּלְּגַת פִּלְנְאֶסֶר מֶלֶךְ אַשֻּׁר הוּא נָשִׂיא לָראוּבֵנִי ׃ (werset szósty) oddano „Beera, jego syn, którego uprowadził na wygnanie Tiglat-Pileser, król Asyrii; on był księciem Rubenitów.” — karta decyzji.\n- וְאֶחָיו לְמִשְׁפְּחֹתָיו בְּהִתְיַחֵשׂ לְתֹלְדוֹתָם הָרֹאשׁ יְעִיאֵל וּזְכַרְיָהוּ ׃ (werset siódmy) oddano „A jego bracia według swoich rodzin, gdy wpisywano ich do rodowodu według ich pokoleń: głowa Jeiel i Zachariasz,” — karta decyzji.\n- וּבֶלַע בֶּן־ עָזָז בֶּן־ שֶׁמַע בֶּן־ יוֹאֵל הוּא יוֹשֵׁב בַּעֲרֹעֵר וְעַד־ נְבוֹ וּבַעַל מְעוֹן ׃ (werset ósmy) oddano „i Bela, syn Azaza, syna Szemy, syna Joela; on mieszkał w Aroerze aż do Nebo i Baal-Meon.” — karta decyzji.\n- וְלַמִּזְרָח יָשַׁב עַד־ לְבוֹא מִדְבָּרָה לְמִן־ הַנָּהָר פְּרָת כִּי מִקְנֵיהֶם רָבוּ בְּאֶרֶץ גִּלְעָד ׃ (werset dziewiąty) oddano „Na wschód mieszkał aż do wejścia na pustynię od strony rzeki Eufrat, bo ich trzody rozmnożyły się w ziemi Gilead.” — karta decyzji. Notatka egzegetyczna źródła przy לְבוֹא odnotowuje podział WLC לְ/בוֹא; nie jest to zapis ketiw/qere.\n- וּבִימֵי שָׁאוּל עָשׂוּ מִלְחָמָה עִם־ הַהַגְרִאִים וַיִּפְּלוּ בְּיָדָם וַיֵּשְׁבוּ בְּאָהֳלֵיהֶם עַל־ כָּל־ פְּנֵי מִזְרָח לַגִּלְעָד ׃ (werset dziesiąty) oddano „Za dni Saula prowadzili wojnę z Hagrytami, którzy padli od ich ręki; i mieszkali w ich namiotach na całej wschodniej stronie Gileadu.” — karta decyzji.\n- וּבְנֵי־ גָד לְנֶגְדָּם יָשְׁבוּ בְּאֶרֶץ הַבָּשָׁן עַד־ סַלְכָה ׃ (werset jedenasty) oddano „Synowie Gada mieszkali naprzeciw nich w ziemi Baszan aż do Salki:” — karta decyzji.\n- יוֹאֵל הָרֹאשׁ וְשָׁפָם הַמִּשְׁנֶה וְיַעְנַי וְשָׁפָט בַּבָּשָׁן ׃ (werset dwunasty) oddano „Joel był głową, a Szafam drugi, i Janaj, i Szafat w Baszanie.” — karta decyzji.\n- וַאֲחֵיהֶם לְבֵית אֲבוֹתֵיהֶם מִיכָאֵל וּמְשֻׁלָּם וְשֶׁבַע וְיוֹרַי וְיַעְכָּן וְזִיעַ וָעֵבֶר שִׁבְעָה ׃ (werset trzynasty) oddano „A ich bracia według domu swoich ojców: Michael i Meszullam, i Szeba, i Joraj, i Jakan, i Zia, i Eber — siedmiu.” — karta decyzji. Forma וְשֶׁבַע zapisana w źródle z akcentem na pierwszej sylabie; oddano imieniem Szeba — karta decyzji.\n- אֵלֶּה ׀ בְּנֵי אֲבִיחַיִל בֶּן־ חוּרִי בֶּן־ יָרוֹחַ בֶּן־ גִּלְעָד בֶּן־ מִיכָאֵל בֶּן־ יְשִׁישַׁי בֶּן־ יַחְדּוֹ בֶּן־ בּוּז ׃ (werset czternasty) oddano „Ci byli synami Abichajila, syna Churiego, syna Jarocha, syna Gileada, syna Michaela, syna Jisziszaja, syna Jachda, syna Buza.” — karta decyzji.\n- אֲחִי בֶּן־ עַבְדִּיאֵל בֶּן־ גּוּנִי רֹאשׁ לְבֵית אֲבוֹתָם ׃ (werset piętnasty) oddano „Achi, syn Abdiela, syna Guniego, był głową domu ich ojców.” — karta decyzji.\n- וַיֵּשְׁבוּ בַּגִּלְעָד בַּבָּשָׁן וּבִבְנֹתֶיהָ וּבְכָל־ מִגְרְשֵׁי שָׁרוֹן עַל־ תּוֹצְאוֹתָם ׃ (werset szesnasty) oddano „Mieszkali w Gileadzie, w Baszanie i w jego wioskach oraz na wszystkich pastwiskach Szaronu aż do ich granic.” — karta decyzji.\n- כֻּלָּם הִתְיַחְשׂוּ בִּימֵי יוֹתָם מֶלֶךְ־ יְהוּדָה וּבִימֵי יָרָבְעָם מֶלֶךְ־ יִשְׂרָאֵל ׃ (werset siedemnasty) oddano „Wszyscy oni zostali wpisani do rodowodu za dni Jotama, króla Judy, i za dni Jeroboama, króla Izraela.” — karta decyzji.\n- בְּנֵי־ רְאוּבֵן וְגָדִי וַחֲצִי שֵׁבֶט־ מְנַשֶּׁה מִן־ בְּנֵי־ חַיִל אֲנָשִׁים נֹשְׂאֵי מָגֵן וְחֶרֶב וְדֹרְכֵי קֶשֶׁת וּלְמוּדֵי מִלְחָמָה אַרְבָּעִים וְאַרְבָּעָה אֶלֶף וּשְׁבַע־ מֵאוֹת וְשִׁשִּׁים יֹצְאֵי צָבָא ׃ (werset osiemnasty) oddano „Synowie Rubena, Gadytów i połowy pokolenia Manassesa, spośród dzielnych mężów, noszących tarczę i miecz, napinających łuk i wyćwiczonych w wojnie: czterdzieści cztery tysiące siedmiuset sześćdziesięciu wychodzących do zastępu.” — karta decyzji.\n- וַיַּעֲשׂוּ מִלְחָמָה עִם־ הַהַגְרִיאִים וִיטוּר וְנָפִישׁ וְנוֹדָב ׃ (werset dziewiętnasty) oddano „Prowadzili wojnę z Hagrytami i z Jeturem, Nafiszem i Nodabem.” — karta decyzji.\n- וַיֵּעָזְרוּ עֲלֵיהֶם וַיִּנָּתְנוּ בְיָדָם הַהַגְרִיאִים וְכֹל שֶׁעִמָּהֶם כִּי לֵאלֹהִים זָעֲקוּ בַּמִּלְחָמָה וְנַעְתּוֹר לָהֶם כִּי־ בָטְחוּ בוֹ ׃ (werset dwudziesty) oddano „I otrzymali pomoc przeciwko nim, a Hagryci i wszyscy, którzy byli z nimi, zostali wydani w ich ręce, bo w wojnie wołali do Boga, a On dał się im ubłagać, gdyż Mu ufali.” — karta decyzji.\n- וַיִּשְׁבּוּ מִקְנֵיהֶם גְּמַלֵּיהֶם חֲמִשִּׁים אֶלֶף וְצֹאן מָאתַיִם וַחֲמִשִּׁים אֶלֶף וַחֲמוֹרִים אַלְפָּיִם וְנֶפֶשׁ אָדָם מֵאָה אָלֶף ׃ (werset dwudziesty pierwszy) oddano „Uprowadzili ich trzody: wielbłądów pięćdziesiąt tysięcy, owiec dwieście pięćdziesiąt tysięcy, osłów dwa tysiące i dusz ludzkich sto tysięcy.” — karta decyzji.\n- כִּי־ חֲלָלִים רַבִּים נָפָלוּ כִּי מֵהָאֱלֹהִים הַמִּלְחָמָה וַיֵּשְׁבוּ תַחְתֵּיהֶם עַד־ הַגֹּלָה ׃ (werset dwudziesty drugi) oddano „Bo wielu poległych padło, gdyż wojna była od Boga; i mieszkali na ich miejscu aż do wygnania.” — karta decyzji.\n- וּבְנֵי חֲצִי שֵׁבֶט מְנַשֶּׁה יָשְׁבוּ בָּאָרֶץ מִבָּשָׁן עַד־ בַּעַל חֶרְמוֹן וּשְׂנִיר וְהַר־ חֶרְמוֹן הֵמָּה רָבוּ ׃ (werset dwudziesty trzeci) oddano „Synowie połowy pokolenia Manassesa mieszkali w ziemi od Baszanu aż do Baal-Chermonu, Seniru i góry Chermon; było ich wielu.” — karta decyzji.\n- וְאֵלֶּה רָאשֵׁי בֵית־ אֲבוֹתָם וְעֵפֶר וְיִשְׁעִי וֶאֱלִיאֵל וְעַזְרִיאֵל וְיִרְמְיָה וְהוֹדַוְיָה וְיַחְדִּיאֵל אֲנָשִׁים גִּבּוֹרֵי חַיִל אַנְשֵׁי שֵׁמוֹת רָאשִׁים לְבֵית אֲבוֹתָם ׃ (werset dwudziesty czwarty) oddano „A oto głowy domu ich ojców: Efer, Jiszi, Eliel, Azriel, Jeremiasz, Hodawiasz i Jachdiel — mężowie, dzielni wojownicy, mężowie sławni, głowy domu swoich ojców.” — karta decyzji. אַנְשֵׁי שֵׁמוֹת dosłownie „mężowie imion”; oddano „mężowie sławni” — karta decyzji.\n- וַיִּמְעֲלוּ בֵּאלֹהֵי אֲבוֹתֵיהֶם וַיִּזְנוּ אַחֲרֵי אֱלֹהֵי עַמֵּי־ הָאָרֶץ אֲשֶׁר־ הִשְׁמִיד אֱלֹהִים מִפְּנֵיהֶם ׃ (werset dwudziesty piąty) oddano „Lecz dopuścili się wiarołomstwa wobec Boga swoich ojców i uprawiali nierząd za bogami ludów ziemi, które Bóg wytępił przed nimi.” — karta decyzji.\n- וַיָּעַר אֱלֹהֵי יִשְׂרָאֵל אֶת־ רוּחַ ׀ פּוּל מֶלֶךְ־ אַשּׁוּר וְאֶת־ רוּחַ תִּלְּגַת פִּלְנֶסֶר מֶלֶךְ אַשּׁוּר וַיַּגְלֵם לָראוּבֵנִי וְלַגָּדִי וְלַחֲצִי שֵׁבֶט מְנַשֶּׁה וַיְבִיאֵם לַחְלַח וְחָבוֹר וְהָרָא וּנְהַר גּוֹזָן עַד הַיּוֹם הַזֶּה ׃ (werset dwudziesty szósty) oddano „Bóg Izraela pobudził ducha Pula, króla Asyrii, i ducha Tiglat-Pilesera, króla Asyrii, i uprowadził Rubenitów, Gadytów i połowę pokolenia Manassesa, i sprowadził ich do Chalachu, Chaboru, Hary i rzeki Gozan — aż do dnia dzisiejszego.” — karta decyzji.\n- בְּנֵי לֵוִי גֵּרְשׁוֹן קְהָת וּמְרָרִי ׃ (werset dwudziesty siódmy) oddano „Synowie Lewiego: Gerszon, Kehat i Merari.” — karta decyzji.\n- וּבְנֵי קְהָת עַמְרָם יִצְהָר וְחֶבְרוֹן וְעֻזִּיאֵל ׃ (werset dwudziesty ósmy) oddano „Synowie Kehata: Amram, Jishar, Hebron i Uzziel.” — karta decyzji.\n- וּבְנֵי עַמְרָם אַהֲרֹן וּמֹשֶׁה וּמִרְיָם וּבְנֵי אַהֲרֹן נָדָב וַאֲבִיהוּא אֶלְעָזָר וְאִיתָמָר ׃ (werset dwudziesty dziewiąty) oddano „Synowie Amrama: Aaron, Mojżesz i Miriam. Synowie Aarona: Nadab, Abihu, Eleazar i Itamar.” — karta decyzji.\n- אֶלְעָזָר הוֹלִיד אֶת־ פִּינְחָס פִּינְחָס הֹלִיד אֶת־ אֲבִישׁוּעַ ׃ (werset trzydziesty) oddano „Eleazar spłodził Pinechasa, a Pinechas spłodził Abiszuę.” — karta decyzji.\n- וַאֲבִישׁוּעַ הוֹלִיד אֶת־ בֻּקִּי וּבֻקִּי הוֹלִיד אֶת־ עֻזִּי ׃ (werset trzydziesty pierwszy) oddano „Abiszua spłodził Bukkiego, a Bukki spłodził Uzziego.” — karta decyzji.\n- וְעֻזִּי הוֹלִיד אֶת־ זְרַחְיָה וּזְרַחְיָה הוֹלִיד אֶת־ מְרָיוֹת ׃ (werset trzydziesty drugi) oddano „Uzzi spłodził Zerachiasza, a Zerachiasz spłodził Merajota.” — karta decyzji.\n- מְרָיוֹת הוֹלִיד אֶת־ אֲמַרְיָה וַאֲמַרְיָה הוֹלִיד אֶת־ אֲחִיטוּב ׃ (werset trzydziesty trzeci) oddano „Merajot spłodził Amariasza, a Amariasz spłodził Achituba.” — karta decyzji.\n- וַאֲחִיטוּב הוֹלִיד אֶת־ צָדוֹק וְצָדוֹק הוֹלִיד אֶת־ אֲחִימָעַץ ׃ (werset trzydziesty czwarty) oddano „Achitub spłodził Sadoka, a Sadok spłodził Achimaaca.” — karta decyzji.\n- וַאֲחִימַעַץ הוֹלִיד אֶת־ עֲזַרְיָה וַעֲזַרְיָה הוֹלִיד אֶת־ יוֹחָנָן ׃ (werset trzydziesty piąty) oddano „Achimaac spłodził Azariasza, a Azariasz spłodził Jochanana.” — karta decyzji.\n- וְיוֹחָנָן הוֹלִיד אֶת־ עֲזַרְיָה הוּא אֲשֶׁר כִּהֵן בַּבַּיִת אֲשֶׁר־ בָּנָה שְׁלֹמֹה בִּירוּשָׁלִָם ׃ (werset trzydziesty szósty) oddano „Jochanan spłodził Azariasza; on pełnił służbę kapłańską w domu, który Salomon zbudował w Jerozolimie.” — karta decyzji.\n- וַיּוֹלֶד עֲזַרְיָה אֶת־ אֲמַרְיָה וַאֲמַרְיָה הוֹלִיד אֶת־ אֲחִיטוּב ׃ (werset trzydziesty siódmy) oddano „Azariasz spłodził Amariasza, a Amariasz spłodził Achituba.” — karta decyzji.\n- וַאֲחִיטוּב הוֹלִיד אֶת־ צָדוֹק וְצָדוֹק הוֹלִיד אֶת־ שַׁלּוּם ׃ (werset trzydziesty ósmy) oddano „Achitub spłodził Sadoka, a Sadok spłodził Szalluma.” — karta decyzji.\n- וְשַׁלּוּם הוֹלִיד אֶת־ חִלְקִיָּה וְחִלְקִיָּה הוֹלִיד אֶת־ עֲזַרְיָה ׃ (werset trzydziesty dziewiąty) oddano „Szallum spłodził Chilkijjasza, a Chilkijjasz spłodził Azariasza.” — karta decyzji.\n- וַעֲזַרְיָה הוֹלִיד אֶת־ שְׂרָיָה וּשְׂרָיָה הוֹלִיד אֶת־ יְהוֹצָדָק ׃ (werset czterdziesty) oddano „Azariasz spłodził Serajasza, a Serajasz spłodził Jehocadaka.” — karta decyzji.\n- וִיהוֹצָדָק הָלַךְ בְּהַגְלוֹת יְהוָה אֶת־ יְהוּדָה וִירוּשָׁלִָם בְּיַד נְבֻכַדְנֶאצַּר ׃ (werset czterdziesty pierwszy) oddano „Jehocadak poszedł, gdy PAN uprowadził Judę i Jerozolimę na wygnanie ręką Nebukadnezara.” — karta decyzji.\n- חֶסֶד i אַשְׁרֵי nie występują w tym rozdziale.\n\n## Karty decyzji Prezesa\n\n### YELLOW 1 — A synowie Rubena, pierworodnego Izraela — bo… (werset pierwszy)\nPropozycja: „A synowie Rubena, pierworodnego Izraela — bo on był pierworodnym, lecz gdy znieważył łoże swojego ojca, jego pierworodztwo zostało dane synom Józefa, syna Izraela, i nie wpisano go do rodowodu ze względu na pierworodztwo.” (rekomenduję). Alternatywa: „A synowie Rubena, pierworodnego Izraela — bo on był pierworodnym, lecz gdy znieważył łoże swojego ojca, jego pierworodztwo zostało dane synom Józefa, syna Izraela, a rodowód nie był prowadzony według pierworodztwa.”. Uzasadnienie: וּבְנֵי רְאוּבֵן בְּכוֹר־ יִשְׂרָאֵל כִּי הוּא הַבְּכוֹר וּבְחַלְּלוֹ יְצוּעֵי אָבִיו נִתְּנָה בְּכֹרָתוֹ לִבְנֵי יוֹסֵף בֶּן־ יִשְׂרָאֵל וְלֹא לְהִתְיַחֵשׂ לַבְּכֹרָה ׃. Status: YELLOW.\n\n### YELLOW 2 — Bo Juda przeważał nad swoimi braćmi i… (werset drugi)\nPropozycja: „Bo Juda przeważał nad swoimi braćmi i z niego pochodził wódz, lecz pierworodztwo należało do Józefa.” (rekomenduję). Alternatywa: „Bo Juda był potężniejszy od swoich braci i z niego pochodził wódz, lecz pierworodztwo należało do Józefa.”. Uzasadnienie: כִּי יְהוּדָה גָּבַר בְּאֶחָיו וּלְנָגִיד מִמֶּנּוּ וְהַבְּכֹרָה לְיוֹסֵף ׃. Status: YELLOW.\n\n### YELLOW 3 — Synowie Rubena, pierworodnego Izraela: Chanok i Pallu… (werset trzeci)\nPropozycja: „Synowie Rubena, pierworodnego Izraela: Chanok i Pallu, Chesron i Karmi.” (rekomenduję). Alternatywa: „A synowie Rubena, pierworodnego Izraela: Chanok i Pallu, Chesron i Karmi.”. Uzasadnienie: בְּנֵי רְאוּבֵן בְּכוֹר יִשְׂרָאֵל חֲנוֹךְ וּפַלּוּא חֶצְרוֹן וְכַרְמִי ׃. Status: YELLOW.\n\n### YELLOW 4 — Synowie Joela: Szemajasz, jego syn; Gog, jego… (werset czwarty)\nPropozycja: „Synowie Joela: Szemajasz, jego syn; Gog, jego syn; Szimei, jego syn;” (rekomenduję). Alternatywa: „A synowie Joela: Szemajasz, jego syn; Gog, jego syn; Szimei, jego syn;”. Uzasadnienie: בְּנֵי יוֹאֵל שְׁמַעְיָה בְנוֹ גּוֹג בְּנוֹ שִׁמְעִי בְנוֹ ׃. Status: YELLOW.\n\n### YELLOW 5 — Micha, jego syn; Reajasz, jego syn; Baal… (werset piąty)\nPropozycja: „Micha, jego syn; Reajasz, jego syn; Baal, jego syn;” (rekomenduję). Alternatywa: „Micha, syn jego; Reajasz, jego syn; Baal, jego syn;”. Uzasadnienie: מִיכָה בְנוֹ רְאָיָה בְנוֹ בַּעַל בְּנוֹ ׃. Status: YELLOW.\n\n### YELLOW 6 — Beera, jego syn, którego uprowadził na wygnanie… (werset szósty)\nPropozycja: „Beera, jego syn, którego uprowadził na wygnanie Tiglat-Pileser, król Asyrii; on był księciem Rubenitów.” (rekomenduję). Alternatywa: „Beera, syn jego, którego uprowadził na wygnanie Tiglat-Pileser, król Asyrii; on był księciem Rubenitów.”. Uzasadnienie: בְּאֵרָה בְנוֹ אֲשֶׁר הֶגְלָה תִּלְּגַת פִּלְנְאֶסֶר מֶלֶךְ אַשֻּׁר הוּא נָשִׂיא לָראוּבֵנִי ׃. Status: YELLOW.\n\n### YELLOW 7 — A jego bracia według swoich rodzin, gdy… (werset siódmy)\nPropozycja: „A jego bracia według swoich rodzin, gdy wpisywano ich do rodowodu według ich pokoleń: głowa Jeiel i Zachariasz,” (rekomenduję). Alternatywa: „A jego bracia według swoich rodzin, gdy wpisywano ich do rodowodu według ich pokoleń: głowa Jeiel i Zachariasz (zapis imion w transliteracji bliższej hebrajskiej),”. Uzasadnienie: וְאֶחָיו לְמִשְׁפְּחֹתָיו בְּהִתְיַחֵשׂ לְתֹלְדוֹתָם הָרֹאשׁ יְעִיאֵל וּזְכַרְיָהוּ ׃. Status: YELLOW.\n\n### YELLOW 8 — i Bela, syn Azaza, syna Szemy, syna… (werset ósmy)\nPropozycja: „i Bela, syn Azaza, syna Szemy, syna Joela; on mieszkał w Aroerze aż do Nebo i Baal-Meon.” (rekomenduję). Alternatywa: „i Bela, syn Azaza, syna Szemy, syna Joela; on mieszkał w Aroerze aż do Nebo i Baal-Meon (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וּבֶלַע בֶּן־ עָזָז בֶּן־ שֶׁמַע בֶּן־ יוֹאֵל הוּא יוֹשֵׁב בַּעֲרֹעֵר וְעַד־ נְבוֹ וּבַעַל מְעוֹן ׃. Status: YELLOW.\n\n### YELLOW 9 — Na wschód mieszkał aż do wejścia na… (werset dziewiąty)\nPropozycja: „Na wschód mieszkał aż do wejścia na pustynię od strony rzeki Eufrat, bo ich trzody rozmnożyły się w ziemi Gilead.” (rekomenduję). Alternatywa: „Na wschód mieszkał aż do wejścia na pustynię, od rzeki Eufrat, bo ich trzody rozmnożyły się w ziemi Gilead.”. Uzasadnienie: וְלַמִּזְרָח יָשַׁב עַד־ לְבוֹא מִדְבָּרָה לְמִן־ הַנָּהָר פְּרָת כִּי מִקְנֵיהֶם רָבוּ בְּאֶרֶץ גִּלְעָד ׃. Status: YELLOW.\n\n### YELLOW 10 — Za dni Saula prowadzili wojnę z Hagrytami… (werset dziesiąty)\nPropozycja: „Za dni Saula prowadzili wojnę z Hagrytami, którzy padli od ich ręki; i mieszkali w ich namiotach na całej wschodniej stronie Gileadu.” (rekomenduję). Alternatywa: „Za dni Saula prowadzili wojnę z Hagrytami, którzy padli od ich ręki; i mieszkali w ich namiotach na całej wschodniej stronie Gileadu (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וּבִימֵי שָׁאוּל עָשׂוּ מִלְחָמָה עִם־ הַהַגְרִאִים וַיִּפְּלוּ בְּיָדָם וַיֵּשְׁבוּ בְּאָהֳלֵיהֶם עַל־ כָּל־ פְּנֵי מִזְרָח לַגִּלְעָד ׃. Status: YELLOW.\n\n### YELLOW 11 — Synowie Gada mieszkali naprzeciw nich w ziemi… (werset jedenasty)\nPropozycja: „Synowie Gada mieszkali naprzeciw nich w ziemi Baszan aż do Salki:” (rekomenduję). Alternatywa: „A synowie Gada mieszkali naprzeciw nich w ziemi Baszan aż do Salki:”. Uzasadnienie: וּבְנֵי־ גָד לְנֶגְדָּם יָשְׁבוּ בְּאֶרֶץ הַבָּשָׁן עַד־ סַלְכָה ׃. Status: YELLOW.\n\n### YELLOW 12 — Joel był głową, a Szafam drugi, i… (werset dwunasty)\nPropozycja: „Joel był głową, a Szafam drugi, i Janaj, i Szafat w Baszanie.” (rekomenduję). Alternatywa: „Joel był głową, a Szafam drugi, i Janaj, i Szafat w Baszanie (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: יוֹאֵל הָרֹאשׁ וְשָׁפָם הַמִּשְׁנֶה וְיַעְנַי וְשָׁפָט בַּבָּשָׁן ׃. Status: YELLOW.\n\n### YELLOW 13 — A ich bracia według domu swoich ojców… (werset trzynasty)\nPropozycja: „A ich bracia według domu swoich ojców: Michael i Meszullam, i Szeba, i Joraj, i Jakan, i Zia, i Eber — siedmiu.” (rekomenduję). Alternatywa: „A ich bracia według domu swoich ojców: Michael i Meszullam, i Szeba, i Joraj, i Jakan, i Zia, i Eber — siedmiu (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וַאֲחֵיהֶם לְבֵית אֲבוֹתֵיהֶם מִיכָאֵל וּמְשֻׁלָּם וְשֶׁבַע וְיוֹרַי וְיַעְכָּן וְזִיעַ וָעֵבֶר שִׁבְעָה ׃. Status: YELLOW.\n\n### YELLOW 14 — Ci byli synami Abichajila, syna Churiego, syna… (werset czternasty)\nPropozycja: „Ci byli synami Abichajila, syna Churiego, syna Jarocha, syna Gileada, syna Michaela, syna Jisziszaja, syna Jachda, syna Buza.” (rekomenduję). Alternatywa: „Ci byli synami Abichajila, syna Churiego, syna Jarocha, syna Gileada, syna Michaela, syna Jisziszaja, syna Jachda, syna Buza (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: אֵלֶּה ׀ בְּנֵי אֲבִיחַיִל בֶּן־ חוּרִי בֶּן־ יָרוֹחַ בֶּן־ גִּלְעָד בֶּן־ מִיכָאֵל בֶּן־ יְשִׁישַׁי בֶּן־ יַחְדּוֹ בֶּן־ בּוּז ׃. Status: YELLOW.\n\n### YELLOW 15 — Achi, syn Abdiela, syna Guniego, był głową… (werset piętnasty)\nPropozycja: „Achi, syn Abdiela, syna Guniego, był głową domu ich ojców.” (rekomenduję). Alternatywa: „Achi, syn Abdiela, syna Guniego, był głową domu ich ojców (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: אֲחִי בֶּן־ עַבְדִּיאֵל בֶּן־ גּוּנִי רֹאשׁ לְבֵית אֲבוֹתָם ׃. Status: YELLOW.\n\n### YELLOW 16 — Mieszkali w Gileadzie, w Baszanie i w… (werset szesnasty)\nPropozycja: „Mieszkali w Gileadzie, w Baszanie i w jego wioskach oraz na wszystkich pastwiskach Szaronu aż do ich granic.” (rekomenduję). Alternatywa: „Mieszkali w Gileadzie, w Baszanie i w jego wioskach oraz na wszystkich łąkich Szaronu aż do ich granic.”. Uzasadnienie: וַיֵּשְׁבוּ בַּגִּלְעָד בַּבָּשָׁן וּבִבְנֹתֶיהָ וּבְכָל־ מִגְרְשֵׁי שָׁרוֹן עַל־ תּוֹצְאוֹתָם ׃. Status: YELLOW.\n\n### YELLOW 17 — Wszyscy oni zostali wpisani do rodowodu za… (werset siedemnasty)\nPropozycja: „Wszyscy oni zostali wpisani do rodowodu za dni Jotama, króla Judy, i za dni Jeroboama, króla Izraela.” (rekomenduję). Alternatywa: „Wszyscy oni zostali wpisani do rodowodu za dni Jotama, króla Judy, i za dni Jeroboama, króla Izraela (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: כֻּלָּם הִתְיַחְשׂוּ בִּימֵי יוֹתָם מֶלֶךְ־ יְהוּדָה וּבִימֵי יָרָבְעָם מֶלֶךְ־ יִשְׂרָאֵל ׃. Status: YELLOW.\n\n### YELLOW 18 — Synowie Rubena, Gadytów i połowy pokolenia Manassesa… (werset osiemnasty)\nPropozycja: „Synowie Rubena, Gadytów i połowy pokolenia Manassesa, spośród dzielnych mężów, noszących tarczę i miecz, napinających łuk i wyćwiczonych w wojnie: czterdzieści cztery tysiące siedmiuset sześćdziesięciu wychodzących do zastępu.” (rekomenduję). Alternatywa: „A synowie Rubena, Gadytów i połowy pokolenia Manassesa, spośród dzielnych mężów, noszących tarczę i miecz, napinających łuk i wyćwiczonych w wojnie: czterdzieści cztery tysiące siedmiuset sześćdziesięciu wychodzących do zastępu.”. Uzasadnienie: בְּנֵי־ רְאוּבֵן וְגָדִי וַחֲצִי שֵׁבֶט־ מְנַשֶּׁה מִן־ בְּנֵי־ חַיִל אֲנָשִׁים נֹשְׂאֵי מָגֵן וְחֶרֶב וְדֹרְכֵי קֶשֶׁת וּלְמוּדֵי מִלְחָמָה אַרְבָּעִים וְאַרְבָּעָה אֶלֶף וּשְׁבַע־ מֵאוֹת וְשִׁשִּׁים יֹצְאֵי צָבָא ׃. Status: YELLOW.\n\n### YELLOW 19 — Prowadzili wojnę z Hagrytami i z Jeturem… (werset dziewiętnasty)\nPropozycja: „Prowadzili wojnę z Hagrytami i z Jeturem, Nafiszem i Nodabem.” (rekomenduję). Alternatywa: „Prowadzili wojnę z Hagrytami i z Jeturem, Nafiszem i Nodabem (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וַיַּעֲשׂוּ מִלְחָמָה עִם־ הַהַגְרִיאִים וִיטוּר וְנָפִישׁ וְנוֹדָב ׃. Status: YELLOW.\n\n### YELLOW 20 — I otrzymali pomoc przeciwko nim, a Hagryci… (werset dwudziesty)\nPropozycja: „I otrzymali pomoc przeciwko nim, a Hagryci i wszyscy, którzy byli z nimi, zostali wydani w ich ręce, bo w wojnie wołali do Boga, a On dał się im ubłagać, gdyż Mu ufali.” (rekomenduję). Alternatywa: „I otrzymali pomoc przeciwko nim, a Hagryci i wszyscy, którzy byli z nimi, zostali wydani w ich ręce, bo w wojnie wołali do Boga, a On wysłuchał ich prośby, gdyż Mu ufali.”. Uzasadnienie: וַיֵּעָזְרוּ עֲלֵיהֶם וַיִּנָּתְנוּ בְיָדָם הַהַגְרִיאִים וְכֹל שֶׁעִמָּהֶם כִּי לֵאלֹהִים זָעֲקוּ בַּמִּלְחָמָה וְנַעְתּוֹר לָהֶם כִּי־ בָטְחוּ בוֹ ׃. Status: YELLOW.\n\n### YELLOW 21 — Uprowadzili ich trzody: wielbłądów pięćdziesiąt tysięcy, owiec… (werset dwudziesty pierwszy)\nPropozycja: „Uprowadzili ich trzody: wielbłądów pięćdziesiąt tysięcy, owiec dwieście pięćdziesiąt tysięcy, osłów dwa tysiące i dusz ludzkich sto tysięcy.” (rekomenduję). Alternatywa: „Uprowadzili ich trzody: wielbłądów pięćdziesiąt tysięcy, owiec dwieście pięćdziesiąt tysięcy, osłów dwa tysiące i dusz ludzkich sto tysięcy (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וַיִּשְׁבּוּ מִקְנֵיהֶם גְּמַלֵּיהֶם חֲמִשִּׁים אֶלֶף וְצֹאן מָאתַיִם וַחֲמִשִּׁים אֶלֶף וַחֲמוֹרִים אַלְפָּיִם וְנֶפֶשׁ אָדָם מֵאָה אָלֶף ׃. Status: YELLOW.\n\n### YELLOW 22 — Bo wielu poległych padło, gdyż wojna była… (werset dwudziesty drugi)\nPropozycja: „Bo wielu poległych padło, gdyż wojna była od Boga; i mieszkali na ich miejscu aż do wygnania.” (rekomenduję). Alternatywa: „Bo wielu poległych padło, gdyż wojna była od Boga; i mieszkali na ich miejscu aż do wygnania (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: כִּי־ חֲלָלִים רַבִּים נָפָלוּ כִּי מֵהָאֱלֹהִים הַמִּלְחָמָה וַיֵּשְׁבוּ תַחְתֵּיהֶם עַד־ הַגֹּלָה ׃. Status: YELLOW.\n\n### YELLOW 23 — Synowie połowy pokolenia Manassesa mieszkali w ziemi… (werset dwudziesty trzeci)\nPropozycja: „Synowie połowy pokolenia Manassesa mieszkali w ziemi od Baszanu aż do Baal-Chermonu, Seniru i góry Chermon; było ich wielu.” (rekomenduję). Alternatywa: „A synowie połowy pokolenia Manassesa mieszkali w ziemi od Baszanu aż do Baal-Chermonu, Seniru i góry Chermon; było ich wielu.”. Uzasadnienie: וּבְנֵי חֲצִי שֵׁבֶט מְנַשֶּׁה יָשְׁבוּ בָּאָרֶץ מִבָּשָׁן עַד־ בַּעַל חֶרְמוֹן וּשְׂנִיר וְהַר־ חֶרְמוֹן הֵמָּה רָבוּ ׃. Status: YELLOW.\n\n### YELLOW 24 — A oto głowy domu ich ojców: Efer… (werset dwudziesty czwarty)\nPropozycja: „A oto głowy domu ich ojców: Efer, Jiszi, Eliel, Azriel, Jeremiasz, Hodawiasz i Jachdiel — mężowie, dzielni wojownicy, mężowie sławni, głowy domu swoich ojców.” (rekomenduję). Alternatywa: „A oto głowy domu ich ojców: Efer, Jiszi, Eliel, Azriel, Jeremiasz, Hodawiasz i Jachdiel — mężowie, dzielni wojownicy, mężowie imion, głowy domu swoich ojców.”. Uzasadnienie: וְאֵלֶּה רָאשֵׁי בֵית־ אֲבוֹתָם וְעֵפֶר וְיִשְׁעִי וֶאֱלִיאֵל וְעַזְרִיאֵל וְיִרְמְיָה וְהוֹדַוְיָה וְיַחְדִּיאֵל אֲנָשִׁים גִּבּוֹרֵי חַיִל אַנְשֵׁי שֵׁמוֹת רָאשִׁים לְבֵית אֲבוֹתָם ׃. Status: YELLOW.\n\n### YELLOW 25 — Lecz dopuścili się wiarołomstwa wobec Boga swoich… (werset dwudziesty piąty)\nPropozycja: „Lecz dopuścili się wiarołomstwa wobec Boga swoich ojców i uprawiali nierząd za bogami ludów ziemi, które Bóg wytępił przed nimi.” (rekomenduję). Alternatywa: „Lecz dopuścili się wiarołomstwa wobec Boga swoich ojców i chodzili w nierządzie za bogami ludów ziemi, które Bóg wytępił przed nimi.”. Uzasadnienie: וַיִּמְעֲלוּ בֵּאלֹהֵי אֲבוֹתֵיהֶם וַיִּזְנוּ אַחֲרֵי אֱלֹהֵי עַמֵּי־ הָאָרֶץ אֲשֶׁר־ הִשְׁמִיד אֱלֹהִים מִפְּנֵיהֶם ׃. Status: YELLOW.\n\n### YELLOW 26 — Bóg Izraela pobudził ducha Pula, króla Asyrii… (werset dwudziesty szósty)\nPropozycja: „Bóg Izraela pobudził ducha Pula, króla Asyrii, i ducha Tiglat-Pilesera, króla Asyrii, i uprowadził Rubenitów, Gadytów i połowę pokolenia Manassesa, i sprowadził ich do Chalachu, Chaboru, Hary i rzeki Gozan — aż do dnia dzisiejszego.” (rekomenduję). Alternatywa: „Bóg Izraela pobudził ducha Pula, króla Asyrii, i ducha Tiglat-Pilesera, króla Asyrii, i uprowadził Rubenitów, Gadytów i połowę pokolenia Manassesa, i sprowadził ich do Chalachu, Chaboru, Hary i rzeki Gozan — aż do dnia dzisiejszego (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וַיָּעַר אֱלֹהֵי יִשְׂרָאֵל אֶת־ רוּחַ ׀ פּוּל מֶלֶךְ־ אַשּׁוּר וְאֶת־ רוּחַ תִּלְּגַת פִּלְנֶסֶר מֶלֶךְ אַשּׁוּר וַיַּגְלֵם לָראוּבֵנִי וְלַגָּדִי וְלַחֲצִי שֵׁבֶט מְנַשֶּׁה וַיְבִיאֵם לַחְלַח וְחָבוֹר וְהָרָא וּנְהַר גּוֹזָן עַד הַיּוֹם הַזֶּה ׃. Status: YELLOW.\n\n### YELLOW 27 — Synowie Lewiego: Gerszon, Kehat i Merari. (werset dwudziesty siódmy)\nPropozycja: „Synowie Lewiego: Gerszon, Kehat i Merari.” (rekomenduję). Alternatywa: „A synowie Lewiego: Gerszon, Kehat i Merari.”. Uzasadnienie: בְּנֵי לֵוִי גֵּרְשׁוֹן קְהָת וּמְרָרִי ׃. Status: YELLOW.\n\n### YELLOW 28 — Synowie Kehata: Amram, Jishar, Hebron i Uzziel. (werset dwudziesty ósmy)\nPropozycja: „Synowie Kehata: Amram, Jishar, Hebron i Uzziel.” (rekomenduję). Alternatywa: „A synowie Kehata: Amram, Jishar, Hebron i Uzziel.”. Uzasadnienie: וּבְנֵי קְהָת עַמְרָם יִצְהָר וְחֶבְרוֹן וְעֻזִּיאֵל ׃. Status: YELLOW.\n\n### YELLOW 29 — Synowie Amrama: Aaron, Mojżesz i Miriam. Synowie… (werset dwudziesty dziewiąty)\nPropozycja: „Synowie Amrama: Aaron, Mojżesz i Miriam. Synowie Aarona: Nadab, Abihu, Eleazar i Itamar.” (rekomenduję). Alternatywa: „A synowie Amrama: Aaron, Mojżesz i Miriam. Synowie Aarona: Nadab, Abihu, Eleazar i Itamar.”. Uzasadnienie: וּבְנֵי עַמְרָם אַהֲרֹן וּמֹשֶׁה וּמִרְיָם וּבְנֵי אַהֲרֹן נָדָב וַאֲבִיהוּא אֶלְעָזָר וְאִיתָמָר ׃. Status: YELLOW.\n\n### YELLOW 30 — Eleazar spłodził Pinechasa, a Pinechas spłodził Abiszuę. (werset trzydziesty)\nPropozycja: „Eleazar spłodził Pinechasa, a Pinechas spłodził Abiszuę.” (rekomenduję). Alternatywa: „Eleazar był ojcem Pinechasa, a Pinechas spłodził Abiszuę.”. Uzasadnienie: אֶלְעָזָר הוֹלִיד אֶת־ פִּינְחָס פִּינְחָס הֹלִיד אֶת־ אֲבִישׁוּעַ ׃. Status: YELLOW.\n\n### YELLOW 31 — Abiszua spłodził Bukkiego, a Bukki spłodził Uzziego. (werset trzydziesty pierwszy)\nPropozycja: „Abiszua spłodził Bukkiego, a Bukki spłodził Uzziego.” (rekomenduję). Alternatywa: „Abiszua był ojcem Bukkiego, a Bukki spłodził Uzziego.”. Uzasadnienie: וַאֲבִישׁוּעַ הוֹלִיד אֶת־ בֻּקִּי וּבֻקִּי הוֹלִיד אֶת־ עֻזִּי ׃. Status: YELLOW.\n\n### YELLOW 32 — Uzzi spłodził Zerachiasza, a Zerachiasz spłodził Merajota. (werset trzydziesty drugi)\nPropozycja: „Uzzi spłodził Zerachiasza, a Zerachiasz spłodził Merajota.” (rekomenduję). Alternatywa: „Uzzi był ojcem Zerachiasza, a Zerachiasz spłodził Merajota.”. Uzasadnienie: וְעֻזִּי הוֹלִיד אֶת־ זְרַחְיָה וּזְרַחְיָה הוֹלִיד אֶת־ מְרָיוֹת ׃. Status: YELLOW.\n\n### YELLOW 33 — Merajot spłodził Amariasza, a Amariasz spłodził Achituba. (werset trzydziesty trzeci)\nPropozycja: „Merajot spłodził Amariasza, a Amariasz spłodził Achituba.” (rekomenduję). Alternatywa: „Merajot był ojcem Amariasza, a Amariasz spłodził Achituba.”. Uzasadnienie: מְרָיוֹת הוֹלִיד אֶת־ אֲמַרְיָה וַאֲמַרְיָה הוֹלִיד אֶת־ אֲחִיטוּב ׃. Status: YELLOW.\n\n### YELLOW 34 — Achitub spłodził Sadoka, a Sadok spłodził Achimaaca. (werset trzydziesty czwarty)\nPropozycja: „Achitub spłodził Sadoka, a Sadok spłodził Achimaaca.” (rekomenduję). Alternatywa: „Achitub był ojcem Sadoka, a Sadok spłodził Achimaaca.”. Uzasadnienie: וַאֲחִיטוּב הוֹלִיד אֶת־ צָדוֹק וְצָדוֹק הוֹלִיד אֶת־ אֲחִימָעַץ ׃. Status: YELLOW.\n\n### YELLOW 35 — Achimaac spłodził Azariasza, a Azariasz spłodził Jochanana. (werset trzydziesty piąty)\nPropozycja: „Achimaac spłodził Azariasza, a Azariasz spłodził Jochanana.” (rekomenduję). Alternatywa: „Achimaac był ojcem Azariasza, a Azariasz spłodził Jochanana.”. Uzasadnienie: וַאֲחִימַעַץ הוֹלִיד אֶת־ עֲזַרְיָה וַעֲזַרְיָה הוֹלִיד אֶת־ יוֹחָנָן ׃. Status: YELLOW.\n\n### YELLOW 36 — Jochanan spłodził Azariasza; on pełnił służbę kapłańską… (werset trzydziesty szósty)\nPropozycja: „Jochanan spłodził Azariasza; on pełnił służbę kapłańską w domu, który Salomon zbudował w Jerozolimie.” (rekomenduję). Alternatywa: „Jochanan był ojcem Azariasza; on pełnił służbę kapłańską w domu, który Salomon zbudował w Jerozolimie.”. Uzasadnienie: וְיוֹחָנָן הוֹלִיד אֶת־ עֲזַרְיָה הוּא אֲשֶׁר כִּהֵן בַּבַּיִת אֲשֶׁר־ בָּנָה שְׁלֹמֹה בִּירוּשָׁלִָם ׃. Status: YELLOW.\n\n### YELLOW 37 — Azariasz spłodził Amariasza, a Amariasz spłodził Achituba. (werset trzydziesty siódmy)\nPropozycja: „Azariasz spłodził Amariasza, a Amariasz spłodził Achituba.” (rekomenduję). Alternatywa: „Azariasz był ojcem Amariasza, a Amariasz spłodził Achituba.”. Uzasadnienie: וַיּוֹלֶד עֲזַרְיָה אֶת־ אֲמַרְיָה וַאֲמַרְיָה הוֹלִיד אֶת־ אֲחִיטוּב ׃. Status: YELLOW.\n\n### YELLOW 38 — Achitub spłodził Sadoka, a Sadok spłodził Szalluma. (werset trzydziesty ósmy)\nPropozycja: „Achitub spłodził Sadoka, a Sadok spłodził Szalluma.” (rekomenduję). Alternatywa: „Achitub był ojcem Sadoka, a Sadok spłodził Szalluma.”. Uzasadnienie: וַאֲחִיטוּב הוֹלִיד אֶת־ צָדוֹק וְצָדוֹק הוֹלִיד אֶת־ שַׁלּוּם ׃. Status: YELLOW.\n\n### YELLOW 39 — Szallum spłodził Chilkijjasza, a Chilkijjasz spłodził Azariasza. (werset trzydziesty dziewiąty)\nPropozycja: „Szallum spłodził Chilkijjasza, a Chilkijjasz spłodził Azariasza.” (rekomenduję). Alternatywa: „Szallum był ojcem Chilkijjasza, a Chilkijjasz spłodził Azariasza.”. Uzasadnienie: וְשַׁלּוּם הוֹלִיד אֶת־ חִלְקִיָּה וְחִלְקִיָּה הוֹלִיד אֶת־ עֲזַרְיָה ׃. Status: YELLOW.\n\n### YELLOW 40 — Azariasz spłodził Serajasza, a Serajasz spłodził Jehocadaka. (werset czterdziesty)\nPropozycja: „Azariasz spłodził Serajasza, a Serajasz spłodził Jehocadaka.” (rekomenduję). Alternatywa: „Azariasz był ojcem Serajasza, a Serajasz spłodził Jehocadaka.”. Uzasadnienie: וַעֲזַרְיָה הוֹלִיד אֶת־ שְׂרָיָה וּשְׂרָיָה הוֹלִיד אֶת־ יְהוֹצָדָק ׃. Status: YELLOW.\n\n### YELLOW 41 — Jehocadak poszedł, gdy PAN uprowadził Judę i… (werset czterdziesty pierwszy)\nPropozycja: „Jehocadak poszedł, gdy PAN uprowadził Judę i Jerozolimę na wygnanie ręką Nebukadnezara.” (rekomenduję). Alternatywa: „Jehocadak poszedł, gdy PAN uprowadził Judę i Jerozolimę na wygnanie ręką Nebukadnezara (zapis imion w transliteracji bliższej hebrajskiej).”. Uzasadnienie: וִיהוֹצָדָק הָלַךְ בְּהַגְלוֹת יְהוָה אֶת־ יְהוּדָה וִירוּשָׁלִָם בְּיַד נְבֻכַדְנֶאצַּר ׃. Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapisów ketiw/qere w tym rozdziale nie ma."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.1CH.5",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRuben był pierworodnym, a jednak pierworodztwo przeszło dalej, a wódz wyszedł z Judy. Rozdział uczy, że miejsce przy stole Boga nie jest własnością z urodzenia, a pokolenia zza Jordanu, które wołały do Boga w wojnie i Mu ufały, otrzymały pomoc — a potem te same pokolenia dopuściły się wiarołomstwa i poszły na wygnanie.\n\nPytania: Czy nie trzymam się przywileju, który Bóg już przesunął dalej? Czy w trudnej sprawie wołam do Boga i Mu ufam, czy tylko liczę własne siły?\n\nGest na dziś: oddaj komuś pierwszeństwo w jednej sprawie i pomódl się za niego po imieniu.\n\nModlitwa: PANIE, Ty rozdzielasz dary i miejsca według swojej mądrości; ucz mnie ufać Tobie i nie chodzić za cudzymi bogami. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
