@@ -1,0 +1,440 @@
+{
+  "schemaVersion": "1.0.0",
+  "bookId": "NUM",
+  "slug": "liczb",
+  "bookName": "Czwarta Księga Mojżeszowa",
+  "shortRef": "Lb 34",
+  "chapter": 34,
+  "chapterTitle": "Czwarta Księga Mojżeszowa — Rozdział 34",
+  "expectedVerseCount": 29,
+  "edition": "bcc-pl",
+  "revision": "0.14.0",
+  "status": "published",
+  "coverage": "complete",
+  "sourceEditionId": "wlc-oshb",
+  "previewAllowed": true,
+  "allowUnreviewedPreview": true,
+  "allowUnreviewedPublication": true,
+  "approval": {
+    "approvedBy": "Prezes Christian Culture — Cezary Rogowski",
+    "approvedAt": "2026-12-21",
+    "decisionId": "BCC-2026-12-21-NUM34-36-DEU1-7"
+  },
+  "reviewStatus": "pending",
+  "updatedAt": "2026-12-21",
+  "editorialNotice": "Kanoniczny zapis JSON rozdziału opublikowanego w HTML (biblia-christian-culture/4-mojzeszowa/34/) w czterech warstwach. Status recenzji: pending, bez niezależnej recenzji.",
+  "pericopes": [
+    {
+      "title": "Granice ziemi Kanaan",
+      "startVerse": 1,
+      "endVerse": 12
+    },
+    {
+      "title": "Dziedzictwo dziewięciu plemion i połowy plemienia",
+      "startVerse": 13,
+      "endVerse": 15
+    },
+    {
+      "title": "Ci, którzy rozdzielą ziemię",
+      "startVerse": 16,
+      "endVerse": 29
+    }
+  ],
+  "verses": [
+    {
+      "id": "NUM.34.1",
+      "number": 1,
+      "text": "PAN rzekł do Mojżesza, mówiąc:",
+      "sourceRefs": [
+        "orig.NUM.34.1"
+      ]
+    },
+    {
+      "id": "NUM.34.2",
+      "number": 2,
+      "text": "„Rozkaż synom Izraela i powiedz im: Gdy wejdziecie do ziemi Kanaan, oto ziemia, która przypadnie wam w dziedzictwie — ziemia Kanaan według jej granic.",
+      "sourceRefs": [
+        "orig.NUM.34.2"
+      ]
+    },
+    {
+      "id": "NUM.34.3",
+      "number": 3,
+      "text": "Strona południowa będzie dla was od pustyni Cin wzdłuż Edomu; południowa granica będzie dla was od krańca Morza Soli ku wschodowi.",
+      "sourceRefs": [
+        "orig.NUM.34.3"
+      ]
+    },
+    {
+      "id": "NUM.34.4",
+      "number": 4,
+      "text": "Granica zwróci się dla was na południe ku wzniesieniu Akrabbim i przejdzie do Cin; jej wyjścia będą na południe od Kadesz-Barnea, wyjdzie do Chacar-Addar i przejdzie do Acmon.",
+      "sourceRefs": [
+        "orig.NUM.34.4"
+      ]
+    },
+    {
+      "id": "NUM.34.5",
+      "number": 5,
+      "text": "Granica zwróci się od Acmon ku potokowi Egiptu, a jej wyjścia będą ku morzu.",
+      "sourceRefs": [
+        "orig.NUM.34.5"
+      ]
+    },
+    {
+      "id": "NUM.34.6",
+      "number": 6,
+      "text": "A granica zachodnia: Wielkie Morze będzie dla was granicą; to będzie dla was granica zachodnia.",
+      "sourceRefs": [
+        "orig.NUM.34.6"
+      ]
+    },
+    {
+      "id": "NUM.34.7",
+      "number": 7,
+      "text": "To będzie dla was granica północna: od Wielkiego Morza wyznaczycie sobie górę Hor.",
+      "sourceRefs": [
+        "orig.NUM.34.7"
+      ]
+    },
+    {
+      "id": "NUM.34.8",
+      "number": 8,
+      "text": "Od góry Hor wyznaczycie do wejścia do Chamat, a wyjścia granicy będą ku Cedad.",
+      "sourceRefs": [
+        "orig.NUM.34.8"
+      ]
+    },
+    {
+      "id": "NUM.34.9",
+      "number": 9,
+      "text": "Granica wyjdzie do Zifron, a jej wyjścia będą w Chacar-Enan; to będzie dla was granica północna.",
+      "sourceRefs": [
+        "orig.NUM.34.9"
+      ]
+    },
+    {
+      "id": "NUM.34.10",
+      "number": 10,
+      "text": "Wyznaczycie sobie granicę wschodnią od Chacar-Enan do Szefam.",
+      "sourceRefs": [
+        "orig.NUM.34.10"
+      ]
+    },
+    {
+      "id": "NUM.34.11",
+      "number": 11,
+      "text": "Granica zejdzie z Szefam do Ribla, na wschód od Ain; granica zejdzie i dotknie zbocza Morza Kinneret ku wschodowi.",
+      "sourceRefs": [
+        "orig.NUM.34.11"
+      ]
+    },
+    {
+      "id": "NUM.34.12",
+      "number": 12,
+      "text": "Granica zejdzie ku Jordanowi, a jej wyjścia będą przy Morzu Soli. Oto ziemia, która będzie dla was według jej granic dokoła”.",
+      "sourceRefs": [
+        "orig.NUM.34.12"
+      ]
+    },
+    {
+      "id": "NUM.34.13",
+      "number": 13,
+      "text": "Mojżesz rozkazał synom Izraela, mówiąc: „Oto ziemia, którą odziedziczycie losem, którą PAN rozkazał dać dziewięciu plemionom i połowie plemienia,",
+      "sourceRefs": [
+        "orig.NUM.34.13"
+      ]
+    },
+    {
+      "id": "NUM.34.14",
+      "number": 14,
+      "text": "bo plemię synów Rubena według domu ich ojców i plemię synów Gada według domu ich ojców wzięły, a połowa plemienia Manassesa wzięła swoje dziedzictwo.",
+      "sourceRefs": [
+        "orig.NUM.34.14"
+      ]
+    },
+    {
+      "id": "NUM.34.15",
+      "number": 15,
+      "text": "Dwa plemiona i połowa plemienia wzięły swoje dziedzictwo po drugiej stronie Jordanu naprzeciw Jerycha, ku wschodowi, ku wschodowi słońca”.",
+      "sourceRefs": [
+        "orig.NUM.34.15"
+      ]
+    },
+    {
+      "id": "NUM.34.16",
+      "number": 16,
+      "text": "PAN rzekł do Mojżesza, mówiąc:",
+      "sourceRefs": [
+        "orig.NUM.34.16"
+      ]
+    },
+    {
+      "id": "NUM.34.17",
+      "number": 17,
+      "text": "„Oto imiona mężów, którzy rozdzielą dla was ziemię w dziedzictwo: Eleazar kapłan i Jozue, syn Nuna.",
+      "sourceRefs": [
+        "orig.NUM.34.17"
+      ]
+    },
+    {
+      "id": "NUM.34.18",
+      "number": 18,
+      "text": "Weźmiecie po jednym księciu z każdego plemienia, aby rozdzielić ziemię w dziedzictwo.",
+      "sourceRefs": [
+        "orig.NUM.34.18"
+      ]
+    },
+    {
+      "id": "NUM.34.19",
+      "number": 19,
+      "text": "Oto imiona mężów: dla plemienia Judy Kaleb, syn Jefunnego.",
+      "sourceRefs": [
+        "orig.NUM.34.19"
+      ]
+    },
+    {
+      "id": "NUM.34.20",
+      "number": 20,
+      "text": "Dla plemienia synów Symeona Samuel, syn Ammihuda.",
+      "sourceRefs": [
+        "orig.NUM.34.20"
+      ]
+    },
+    {
+      "id": "NUM.34.21",
+      "number": 21,
+      "text": "Dla plemienia Beniamina Elidad, syn Kislona.",
+      "sourceRefs": [
+        "orig.NUM.34.21"
+      ]
+    },
+    {
+      "id": "NUM.34.22",
+      "number": 22,
+      "text": "Dla plemienia synów Dana książę Bukki, syn Jogli.",
+      "sourceRefs": [
+        "orig.NUM.34.22"
+      ]
+    },
+    {
+      "id": "NUM.34.23",
+      "number": 23,
+      "text": "Dla synów Józefa: dla plemienia synów Manassesa książę Hanniel, syn Efoda.",
+      "sourceRefs": [
+        "orig.NUM.34.23"
+      ]
+    },
+    {
+      "id": "NUM.34.24",
+      "number": 24,
+      "text": "Dla plemienia synów Efraima książę Kemuel, syn Szyftana.",
+      "sourceRefs": [
+        "orig.NUM.34.24"
+      ]
+    },
+    {
+      "id": "NUM.34.25",
+      "number": 25,
+      "text": "Dla plemienia synów Zebulona książę Elicafan, syn Parnaka.",
+      "sourceRefs": [
+        "orig.NUM.34.25"
+      ]
+    },
+    {
+      "id": "NUM.34.26",
+      "number": 26,
+      "text": "Dla plemienia synów Issachara książę Paltiel, syn Azzana.",
+      "sourceRefs": [
+        "orig.NUM.34.26"
+      ]
+    },
+    {
+      "id": "NUM.34.27",
+      "number": 27,
+      "text": "Dla plemienia synów Asera książę Achihud, syn Szelomiego.",
+      "sourceRefs": [
+        "orig.NUM.34.27"
+      ]
+    },
+    {
+      "id": "NUM.34.28",
+      "number": 28,
+      "text": "Dla plemienia synów Neftalego książę Pedahel, syn Ammihuda”.",
+      "sourceRefs": [
+        "orig.NUM.34.28"
+      ]
+    },
+    {
+      "id": "NUM.34.29",
+      "number": 29,
+      "text": "Oto ci, którym PAN rozkazał rozdzielić synom Izraela dziedzictwo w ziemi Kanaan.",
+      "sourceRefs": [
+        "orig.NUM.34.29"
+      ]
+    }
+  ],
+  "originalLayer": [
+    {
+      "id": "orig.NUM.34.1",
+      "verseNumber": 1,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); לֵּאמֹֽר (559)."
+    },
+    {
+      "id": "orig.NUM.34.2",
+      "verseNumber": 2,
+      "text": "צַו אֶת־בְּנֵי יִשְׂרָאֵל וְאָמַרְתָּ אֲלֵהֶם כִּֽי־אַתֶּם בָּאִים אֶל־הָאָרֶץ כְּנָעַן זֹאת הָאָרֶץ אֲשֶׁר תִּפֹּל לָכֶם בְּֽנַחֲלָה אֶרֶץ כְּנַעַן לִגְבֻלֹתֶֽיהָ ׃ Lematy: צַו (6680); אֶת (853); בְּנֵי (1121); יִשְׂרָאֵל (3478); וְאָמַרְתָּ (559); אֲלֵהֶם (413); כִּֽי (3588); אַתֶּם (859); בָּאִים (935); אֶל (413); הָאָרֶץ (776); כְּנָעַן (3667); זֹאת (2063); הָאָרֶץ (776); אֲשֶׁר (834); תִּפֹּל (5307); לָכֶם (—); בְּֽנַחֲלָה (5159); אֶרֶץ (776); כְּנַעַן (3667); לִגְבֻלֹתֶֽיהָ (1367)."
+    },
+    {
+      "id": "orig.NUM.34.3",
+      "verseNumber": 3,
+      "text": "וְהָיָה לָכֶם פְּאַת־נֶגֶב מִמִּדְבַּר־צִן עַל־יְדֵי אֱדוֹם וְהָיָה לָכֶם גְּבוּל נֶגֶב מִקְצֵה יָם־הַמֶּלַח קֵֽדְמָה ׃ Lematy: וְהָיָה (1961); לָכֶם (—); פְּאַת (6285); נֶגֶב (5045); מִמִּדְבַּר (4057); צִן (6790); עַל (5921); יְדֵי (3027); אֱדוֹם (123); וְהָיָה (1961); לָכֶם (—); גְּבוּל (1366); נֶגֶב (5045); מִקְצֵה (7097); יָם (3220); הַמֶּלַח (4417); קֵֽדְמָה (6924)."
+    },
+    {
+      "id": "orig.NUM.34.4",
+      "verseNumber": 4,
+      "text": "וְנָסַב לָכֶם הַגְּבוּל מִנֶּגֶב לְמַעֲלֵה עַקְרַבִּים וְעָבַר צִנָה והיה תּֽוֹצְאֹתָיו מִנֶּגֶב לְקָדֵשׁ בַּרְנֵעַ וְיָצָא חֲצַר־אַדָּר וְעָבַר עַצְמֹֽנָה ׃ Lematy: וְנָסַב (5437); לָכֶם (—); הַגְּבוּל (1366); מִנֶּגֶב (5045); לְמַעֲלֵה (4610); עַקְרַבִּים (4610); וְעָבַר (5674); צִנָה (6790); והיה (1961); תּֽוֹצְאֹתָיו (8444); מִנֶּגֶב (5045); לְקָדֵשׁ (6947); בַּרְנֵעַ (6947); וְיָצָא (3318); חֲצַר (2692); אַדָּר (2692); וְעָבַר (5674); עַצְמֹֽנָה (6111)."
+    },
+    {
+      "id": "orig.NUM.34.5",
+      "verseNumber": 5,
+      "text": "וְנָסַב הַגְּבוּל מֵעַצְמוֹן נַחְלָה מִצְרָיִם וְהָיוּ תוֹצְאֹתָיו הַיָּֽמָּה ׃ Lematy: וְנָסַב (5437); הַגְּבוּל (1366); מֵעַצְמוֹן (6111); נַחְלָה (5158); מִצְרָיִם (4714); וְהָיוּ (1961); תוֹצְאֹתָיו (8444); הַיָּֽמָּה (3220)."
+    },
+    {
+      "id": "orig.NUM.34.6",
+      "verseNumber": 6,
+      "text": "וּגְבוּל יָם וְהָיָה לָכֶם הַיָּם הַגָּדוֹל וּגְבוּל זֶֽה־יִהְיֶה לָכֶם גְּבוּל יָֽם ׃ Lematy: וּגְבוּל (1366); יָם (3220); וְהָיָה (1961); לָכֶם (—); הַיָּם (3220); הַגָּדוֹל (1419); וּגְבוּל (1366); זֶֽה (2088); יִהְיֶה (1961); לָכֶם (—); גְּבוּל (1366); יָֽם (3220)."
+    },
+    {
+      "id": "orig.NUM.34.7",
+      "verseNumber": 7,
+      "text": "וְזֶֽה־יִהְיֶה לָכֶם גְּבוּל צָפוֹן מִן־הַיָּם הַגָּדֹל תְּתָאוּ לָכֶם הֹר הָהָֽר ׃ Lematy: וְזֶֽה (2088); יִהְיֶה (1961); לָכֶם (—); גְּבוּל (1366); צָפוֹן (6828); מִן (4480); הַיָּם (3220); הַגָּדֹל (1419); תְּתָאוּ (8376); לָכֶם (—); הֹר (2023); הָהָֽר (2022)."
+    },
+    {
+      "id": "orig.NUM.34.8",
+      "verseNumber": 8,
+      "text": "מֵהֹר הָהָר תְּתָאוּ לְבֹא חֲמָת וְהָיוּ תּוֹצְאֹת הַגְּבֻל צְדָֽדָה ׃ Lematy: מֵהֹר (2023); הָהָר (2022); תְּתָאוּ (8376); לְבֹא (935); חֲמָת (2574); וְהָיוּ (1961); תּוֹצְאֹת (8444); הַגְּבֻל (1366); צְדָֽדָה (6657)."
+    },
+    {
+      "id": "orig.NUM.34.9",
+      "verseNumber": 9,
+      "text": "וְיָצָא הַגְּבֻל זִפְרֹנָה וְהָיוּ תוֹצְאֹתָיו חֲצַר עֵינָן זֶֽה־יִהְיֶה לָכֶם גְּבוּל צָפֽוֹן ׃ Lematy: וְיָצָא (3318); הַגְּבֻל (1366); זִפְרֹנָה (2202); וְהָיוּ (1961); תוֹצְאֹתָיו (8444); חֲצַר (2704); עֵינָן (2704); זֶֽה (2088); יִהְיֶה (1961); לָכֶם (—); גְּבוּל (1366); צָפֽוֹן (6828)."
+    },
+    {
+      "id": "orig.NUM.34.10",
+      "verseNumber": 10,
+      "text": "וְהִתְאַוִּיתֶם לָכֶם לִגְבוּל קֵדְמָה מֵחֲצַר עֵינָן שְׁפָֽמָה ׃ Lematy: וְהִתְאַוִּיתֶם (184); לָכֶם (—); לִגְבוּל (1366); קֵדְמָה (6924); מֵחֲצַר (2704); עֵינָן (2704); שְׁפָֽמָה (8221)."
+    },
+    {
+      "id": "orig.NUM.34.11",
+      "verseNumber": 11,
+      "text": "וְיָרַד הַגְּבֻל מִשְּׁפָם הָרִבְלָה מִקֶּדֶם לָעָיִן וְיָרַד הַגְּבוּל וּמָחָה עַל־כֶּתֶף יָם־כִּנֶּרֶת קֵֽדְמָה ׃ Lematy: וְיָרַד (3381); הַגְּבֻל (1366); מִשְּׁפָם (8221); הָרִבְלָה (7247); מִקֶּדֶם (6924); לָעָיִן (5871); וְיָרַד (3381); הַגְּבוּל (1366); וּמָחָה (4229); עַל (5921); כֶּתֶף (3802); יָם (3220); כִּנֶּרֶת (3672); קֵֽדְמָה (6924)."
+    },
+    {
+      "id": "orig.NUM.34.12",
+      "verseNumber": 12,
+      "text": "וְיָרַד הַגְּבוּל הַיַּרְדֵּנָה וְהָיוּ תוֹצְאֹתָיו יָם הַמֶּלַח זֹאת תִּהְיֶה לָכֶם הָאָרֶץ לִגְבֻלֹתֶיהָ סָבִֽיב ׃ Lematy: וְיָרַד (3381); הַגְּבוּל (1366); הַיַּרְדֵּנָה (3383); וְהָיוּ (1961); תוֹצְאֹתָיו (8444); יָם (3220); הַמֶּלַח (4417); זֹאת (2063); תִּהְיֶה (1961); לָכֶם (—); הָאָרֶץ (776); לִגְבֻלֹתֶיהָ (1367); סָבִֽיב (5439)."
+    },
+    {
+      "id": "orig.NUM.34.13",
+      "verseNumber": 13,
+      "text": "וַיְצַו מֹשֶׁה אֶת־בְּנֵי יִשְׂרָאֵל לֵאמֹר זֹאת הָאָרֶץ אֲשֶׁר תִּתְנַחֲלוּ אֹתָהּ בְּגוֹרָל אֲשֶׁר צִוָּה יְהוָה לָתֵת לְתִשְׁעַת הַמַּטּוֹת וַחֲצִי הַמַּטֶּֽה ׃ Lematy: וַיְצַו (6680); מֹשֶׁה (4872); אֶת (853); בְּנֵי (1121); יִשְׂרָאֵל (3478); לֵאמֹר (559); זֹאת (2063); הָאָרֶץ (776); אֲשֶׁר (834); תִּתְנַחֲלוּ (5157); אֹתָהּ (853); בְּגוֹרָל (1486); אֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); לָתֵת (5414); לְתִשְׁעַת (8672); הַמַּטּוֹת (4294); וַחֲצִי (2677); הַמַּטֶּֽה (4294)."
+    },
+    {
+      "id": "orig.NUM.34.14",
+      "verseNumber": 14,
+      "text": "כִּי לָקְחוּ מַטֵּה בְנֵי הָראוּבֵנִי לְבֵית אֲבֹתָם וּמַטֵּה בְנֵֽי־הַגָּדִי לְבֵית אֲבֹתָם וַחֲצִי מַטֵּה מְנַשֶּׁה לָקְחוּ נַחֲלָתָֽם ׃ Lematy: כִּי (3588); לָקְחוּ (3947); מַטֵּה (4294); בְנֵי (1121); הָראוּבֵנִי (7206); לְבֵית (1004); אֲבֹתָם (1); וּמַטֵּה (4294); בְנֵֽי (1121); הַגָּדִי (1425); לְבֵית (1004); אֲבֹתָם (1); וַחֲצִי (2677); מַטֵּה (4294); מְנַשֶּׁה (4519); לָקְחוּ (3947); נַחֲלָתָֽם (5159)."
+    },
+    {
+      "id": "orig.NUM.34.15",
+      "verseNumber": 15,
+      "text": "שְׁנֵי הַמַּטּוֹת וַחֲצִי הַמַּטֶּה לָקְחוּ נַחֲלָתָם מֵעֵבֶר לְיַרְדֵּן יְרֵחוֹ קֵדְמָה מִזְרָֽחָה ׃ פ Lematy: שְׁנֵי (8147); הַמַּטּוֹת (4294); וַחֲצִי (2677); הַמַּטֶּה (4294); לָקְחוּ (3947); נַחֲלָתָם (5159); מֵעֵבֶר (5676); לְיַרְדֵּן (3383); יְרֵחוֹ (3405); קֵדְמָה (6924); מִזְרָֽחָה (4217)."
+    },
+    {
+      "id": "orig.NUM.34.16",
+      "verseNumber": 16,
+      "text": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹֽר ׃ Lematy: וַיְדַבֵּר (1696); יְהוָה (3068); אֶל (413); מֹשֶׁה (4872); לֵּאמֹֽר (559)."
+    },
+    {
+      "id": "orig.NUM.34.17",
+      "verseNumber": 17,
+      "text": "אֵלֶּה שְׁמוֹת הָֽאֲנָשִׁים אֲשֶׁר־יִנְחֲלוּ לָכֶם אֶת־הָאָרֶץ אֶלְעָזָר הַכֹּהֵן וִיהוֹשֻׁעַ בִּן־נֽוּן ׃ Lematy: אֵלֶּה (428); שְׁמוֹת (8034); הָֽאֲנָשִׁים (376); אֲשֶׁר (834); יִנְחֲלוּ (5157); לָכֶם (—); אֶת (853); הָאָרֶץ (776); אֶלְעָזָר (499); הַכֹּהֵן (3548); וִיהוֹשֻׁעַ (3091); בִּן (1121); נֽוּן (5126)."
+    },
+    {
+      "id": "orig.NUM.34.18",
+      "verseNumber": 18,
+      "text": "וְנָשִׂיא אֶחָד נָשִׂיא אֶחָד מִמַּטֶּה תִּקְחוּ לִנְחֹל אֶת־הָאָֽרֶץ ׃ Lematy: וְנָשִׂיא (5387); אֶחָד (259); נָשִׂיא (5387); אֶחָד (259); מִמַּטֶּה (4294); תִּקְחוּ (3947); לִנְחֹל (5157); אֶת (853); הָאָֽרֶץ (776)."
+    },
+    {
+      "id": "orig.NUM.34.19",
+      "verseNumber": 19,
+      "text": "וְאֵלֶּה שְׁמוֹת הָאֲנָשִׁים לְמַטֵּה יְהוּדָה כָּלֵב בֶּן־יְפֻנֶּֽה ׃ Lematy: וְאֵלֶּה (428); שְׁמוֹת (8034); הָאֲנָשִׁים (376); לְמַטֵּה (4294); יְהוּדָה (3063); כָּלֵב (3612); בֶּן (1121); יְפֻנֶּֽה (3312)."
+    },
+    {
+      "id": "orig.NUM.34.20",
+      "verseNumber": 20,
+      "text": "וּלְמַטֵּה בְּנֵי שִׁמְעוֹן שְׁמוּאֵל בֶּן־עַמִּיהֽוּד ׃ Lematy: וּלְמַטֵּה (4294); בְּנֵי (1121); שִׁמְעוֹן (8095); שְׁמוּאֵל (8050); בֶּן (1121); עַמִּיהֽוּד (5989)."
+    },
+    {
+      "id": "orig.NUM.34.21",
+      "verseNumber": 21,
+      "text": "לְמַטֵּה בִנְיָמִן אֱלִידָד בֶּן־כִּסְלֽוֹן ׃ Lematy: לְמַטֵּה (4294); בִנְיָמִן (1144); אֱלִידָד (449); בֶּן (1121); כִּסְלֽוֹן (3692)."
+    },
+    {
+      "id": "orig.NUM.34.22",
+      "verseNumber": 22,
+      "text": "וּלְמַטֵּה בְנֵי־דָן נָשִׂיא בֻּקִּי בֶּן־יָגְלִֽי ׃ Lematy: וּלְמַטֵּה (4294); בְנֵי (1121); דָן (1835); נָשִׂיא (5387); בֻּקִּי (1231); בֶּן (1121); יָגְלִֽי (3020)."
+    },
+    {
+      "id": "orig.NUM.34.23",
+      "verseNumber": 23,
+      "text": "לִבְנֵי יוֹסֵף לְמַטֵּה בְנֵֽי־מְנַשֶּׁה נָשִׂיא חַנִּיאֵל בֶּן־אֵפֹֽד ׃ Lematy: לִבְנֵי (1121); יוֹסֵף (3130); לְמַטֵּה (4294); בְנֵֽי (1121); מְנַשֶּׁה (4519); נָשִׂיא (5387); חַנִּיאֵל (2592); בֶּן (1121); אֵפֹֽד (641)."
+    },
+    {
+      "id": "orig.NUM.34.24",
+      "verseNumber": 24,
+      "text": "וּלְמַטֵּה בְנֵֽי־אֶפְרַיִם נָשִׂיא קְמוּאֵל בֶּן־שִׁפְטָֽן ׃ Lematy: וּלְמַטֵּה (4294); בְנֵֽי (1121); אֶפְרַיִם (669); נָשִׂיא (5387); קְמוּאֵל (7055); בֶּן (1121); שִׁפְטָֽן (8204)."
+    },
+    {
+      "id": "orig.NUM.34.25",
+      "verseNumber": 25,
+      "text": "וּלְמַטֵּה בְנֵֽי־זְבוּלֻן נָשִׂיא אֱלִיצָפָן בֶּן־פַּרְנָֽךְ ׃ Lematy: וּלְמַטֵּה (4294); בְנֵֽי (1121); זְבוּלֻן (2074); נָשִׂיא (5387); אֱלִיצָפָן (469); בֶּן (1121); פַּרְנָֽךְ (6535)."
+    },
+    {
+      "id": "orig.NUM.34.26",
+      "verseNumber": 26,
+      "text": "וּלְמַטֵּה בְנֵֽי־יִשָׂשכָר נָשִׂיא פַּלְטִיאֵל בֶּן־עַזָּֽן ׃ Lematy: וּלְמַטֵּה (4294); בְנֵֽי (1121); יִשָׂשכָר (3485); נָשִׂיא (5387); פַּלְטִיאֵל (6409); בֶּן (1121); עַזָּֽן (5821)."
+    },
+    {
+      "id": "orig.NUM.34.27",
+      "verseNumber": 27,
+      "text": "וּלְמַטֵּה בְנֵי־אָשֵׁר נָשִׂיא אֲחִיהוּד בֶּן־שְׁלֹמִֽי ׃ Lematy: וּלְמַטֵּה (4294); בְנֵי (1121); אָשֵׁר (836); נָשִׂיא (5387); אֲחִיהוּד (282); בֶּן (1121); שְׁלֹמִֽי (8015)."
+    },
+    {
+      "id": "orig.NUM.34.28",
+      "verseNumber": 28,
+      "text": "וּלְמַטֵּה בְנֵֽי־נַפְתָּלִי נָשִׂיא פְּדַהְאֵל בֶּן־עַמִּיהֽוּד ׃ Lematy: וּלְמַטֵּה (4294); בְנֵֽי (1121); נַפְתָּלִי (5321); נָשִׂיא (5387); פְּדַהְאֵל (6300); בֶּן (1121); עַמִּיהֽוּד (5989)."
+    },
+    {
+      "id": "orig.NUM.34.29",
+      "verseNumber": 29,
+      "text": "אֵלֶּה אֲשֶׁר צִוָּה יְהוָה לְנַחֵל אֶת־בְּנֵֽי־יִשְׂרָאֵל בְּאֶרֶץ כְּנָֽעַן ׃ פ Lematy: אֵלֶּה (428); אֲשֶׁר (834); צִוָּה (6680); יְהוָה (3068); לְנַחֵל (5157); אֶת (853); בְּנֵֽי (1121); יִשְׂרָאֵל (3478); בְּאֶרֶץ (776); כְּנָֽעַן (3667)."
+    }
+  ],
+  "studyNotes": [
+    {
+      "id": "study.NUM.34",
+      "title": "Warstwa Głębia",
+      "text": "- Porządek rozdziału: PAN wyznacza granice ziemi Kanaan ze wszystkich czterech stron → Mojżesz ogłasza dziedzictwo dziewięciu plemion i połowy plemienia losem, bo Ruben, Gad i połowa Manassesa wzięły już dziedzictwo za Jordanem → PAN imiennie wyznacza Eleazara, Jozuego i po jednym księciu z każdego plemienia, którzy rozdzielą ziemię.\n- צַו אֶת־בְּנֵי יִשְׂרָאֵל (werset drugi) oddano „Rozkaż synom Izraela”; אֲשֶׁר תִּפֹּל לָכֶם בְּנַחֲלָה „która przypadnie wam w dziedzictwie” — ziemia „spada” losem, nie jest zdobywana własną ręką.\n- פְּאַת־נֶגֶב מִמִּדְבַּר־צִן עַל־יְדֵי אֱדוֹם (werset trzeci) oddano „Strona południowa będzie dla was od pustyni Cin wzdłuż Edomu” — karta decyzji o נֶגֶב; יָם־הַמֶּלַח „Morze Soli” — karta decyzji.\n- לְמַעֲלֵה עַקְרַבִּים (werset czwarty) oddano „ku wzniesieniu Akrabbim”. W tym wersecie występuje zapis ketiw/qere: ketiw וְהָיָה (liczba pojedyncza) / qere וְהָיוּ (liczba mnoga); Przekład idzie za qere „jej wyjścia będą”, zgodnie z liczbą mnogą תּוֹצְאֹתָיו. Nazwy Chacar-Addar i Acmon transliterowano konsekwentnie — karta decyzji o transliteracji.\n- נַחְלָה מִצְרָיִם (werset piąty) oddano „ku potokowi Egiptu” — karta decyzji; וְהָיוּ תוֹצְאֹתָיו הַיָּמָּה „a jej wyjścia będą ku morzu”.\n- וּגְבוּל יָם… הַיָּם הַגָּדוֹל וּגְבוּל (werset szósty) oddano „A granica zachodnia: Wielkie Morze będzie dla was granicą” — יָם znaczy zarazem „morze” i „zachód”; karta decyzji.\n- תְּתָאוּ לָכֶם הֹר הָהָר (werset siódmy) oddano „wyznaczycie sobie górę Hor” — czasownik תָּאָה oznaczania granicy; karta decyzji. Ta góra Hor na północy nie jest górą Hor z rozdziału trzydziestego trzeciego na krańcu Edomu — nazwa powtarza się, miejsca są różne.\n- לְבֹא חֲמָת (werset ósmy) oddano „do wejścia do Chamat” — karta decyzji; וְהָיוּ תּוֹצְאֹת הַגְּבֻל צְדָדָה „a wyjścia granicy będą ku Cedad”.\n- זִפְרֹנָה… חֲצַר עֵינָן (werset dziewiąty) oddano „do Zifron… w Chacar-Enan”, z końcówką kierunkową oddaną przyimkiem.\n- וְהִתְאַוִּיתֶם לָכֶם לִגְבוּל קֵדְמָה (werset dziesiąty) oddano „Wyznaczycie sobie granicę wschodnią”.\n- וּמָחָה עַל־כֶּתֶף יָם־כִּנֶּרֶת קֵדְמָה (werset jedenasty) oddano „i dotknie zbocza Morza Kinneret ku wschodowi” — כֶּתֶף dosłownie „ramię”, tu zbocze brzegu.\n- זֹאת תִּהְיֶה לָכֶם הָאָרֶץ לִגְבֻלֹתֶיהָ סָבִיב (werset dwunasty) oddano „Oto ziemia, która będzie dla was według jej granic dokoła”.\n- אֲשֶׁר תִּתְנַחֲלוּ אֹתָהּ בְּגוֹרָל (werset trzynasty) oddano „którą odziedziczycie losem”; לְתִשְׁעַת הַמַּטּוֹת וַחֲצִי הַמַּטֶּה „dziewięciu plemionom i połowie plemienia” — karta decyzji o מַטֶּה.\n- מַטֵּה בְנֵי הָראוּבֵנִי… וַחֲצִי מַטֵּה מְנַשֶּׁה לָקְחוּ נַחֲלָתָם (werset czternasty) oddano „plemię synów Rubena… a połowa plemienia Manassesa wzięła swoje dziedzictwo”.\n- מֵעֵבֶר לְיַרְדֵּן יְרֵחוֹ קֵדְמָה מִזְרָחָה (werset piętnasty) oddano „po drugiej stronie Jordanu naprzeciw Jerycha, ku wschodowi, ku wschodowi słońca” — podwojone określenie wschodu zachowano.\n- אֵלֶּה שְׁמוֹת הָאֲנָשִׁים אֲשֶׁר־יִנְחֲלוּ לָכֶם אֶת־הָאָרֶץ (werset siedemnasty) oddano „Oto imiona mężów, którzy rozdzielą dla was ziemię w dziedzictwo” — czasownik w osnowie przyczynowej: sprawią, że ziemia stanie się dziedzictwem.\n- וְנָשִׂיא אֶחָד נָשִׂיא אֶחָד מִמַּטֶּה תִּקְחוּ (werset osiemnasty) oddano „Weźmiecie po jednym księciu z każdego plemienia” — powtórzenie oddano konstrukcją „po jednym”; karta decyzji o נָשִׂיא.\n- Imiona książąt (wersety dziewiętnasty–dwudziesty ósmy) transliterowano konsekwentnie: Kaleb syn Jefunnego, Samuel syn Ammihuda, Elidad syn Kislona, Bukki syn Jogli, Hanniel syn Efoda, Kemuel syn Szyftana, Elicafan syn Parnaka, Paltiel syn Azzana, Achihud syn Szelomiego, Pedahel syn Ammihuda; określenie „książę” występuje w oryginale tylko przy części imion i zachowano je dokładnie tam, gdzie stoi.\n- אֵלֶּה אֲשֶׁר צִוָּה יְהוָה לְנַחֵל אֶת־בְּנֵי־יִשְׂרָאֵל בְּאֶרֶץ כְּנָעַן (werset dwudziesty dziewiąty) oddano „Oto ci, którym PAN rozkazał rozdzielić synom Izraela dziedzictwo w ziemi Kanaan”.\n- אַשְׁרֵי nie występuje w tym rozdziale; חֶסֶד nie występuje.\n\n---\n\nKarty decyzji\n\n1. פְּאַת־נֶגֶב / גְּבוּל נֶגֶב (werset trzeci). A) „strona południowa / południowa granica” (rekomenduję) czy B) nazwa własna „Negeb” czy C) „południowa kraina”? Status: YELLOW.\n2. יָם־הַמֶּלַח (wersety trzeci i dwunasty). A) „Morze Soli” dosłownie (rekomenduję) czy B) „Morze Martwe” nazwą utrwaloną? Status: YELLOW.\n3. Zapis ketiw/qere וְהָיָה / וְהָיוּ (werset czwarty). A) iść za qere „jej wyjścia będą”, zgodnie z liczbą mnogą rzeczownika (rekomenduję) czy B) iść za ketiw w liczbie pojedynczej? Status: YELLOW.\n4. Transliteracja nazw geograficznych i imion (wersety czwarty–dwudziesty ósmy). A) transliteracja konsekwentna przyjęta w Przekładzie, np. Akrabbim, Kadesz-Barnea, Chacar-Addar, Acmon, Chamat, Cedad, Zifron, Chacar-Enan, Szefam, Ribla, Ain, Kinneret oraz imiona książąt (rekomenduję) czy B) formy tradycyjne polskie tam, gdzie istnieją? Status: YELLOW.\n5. נַחַל מִצְרַיִם (werset piąty). A) „potok Egiptu” (rekomenduję) czy B) „rzeka Egiptu” czy C) „Wadi Egiptu”? Status: YELLOW.\n6. יָם jako zachód i הַיָּם הַגָּדוֹל (werset szósty). A) „granica zachodnia: Wielkie Morze będzie dla was granicą” (rekomenduję) czy B) dosłownie „granica morza… Wielkie Morze i granica” czy C) „Morze Śródziemne” nazwą współczesną? Status: YELLOW.\n7. תְּתָאוּ / וְהִתְאַוִּיתֶם (wersety siódmy, ósmy i dziesiąty). A) „wyznaczycie (sobie)” (rekomenduję) czy B) „oznaczycie” czy C) „poprowadzicie linię granicy”? Status: YELLOW.\n8. לְבֹא חֲמָת (werset ósmy). A) „do wejścia do Chamat” (rekomenduję) czy B) „do przełęczy Chamat” czy C) „ku Chamat” bez rzeczownika? Status: YELLOW.\n9. מַטֶּה (wersety trzynasty–dwudziesty ósmy). A) „plemię” (rekomenduję) czy B) „pokolenie” czy C) „ród”? Status: YELLOW.\n10. נָשִׂיא (wersety osiemnasty, dwudziesty drugi–dwudziesty ósmy). A) „książę” (rekomenduję) czy B) „naczelnik” czy C) „przywódca”? Status: YELLOW.\n\nPozostałe wersety: GREEN (autokontrola Geniuszka, nie recenzja niezależna). Brak miejsc RED i BLOCKED; źródło odczytane w całości, zapis ketiw/qere w wersecie czwartym odnotowany w warstwach drugiej i trzeciej oraz karcie trzeciej.\n\nŹródła i stan kontroli\n\n- WLC/OSHB, lokalny plik źródłowy Num.xml — wersety tego rozdziału odczytane bezpośrednio wraz z lematami; inne przekłady wyłącznie porównawczo z pamięci ogólnej, bez kopiowania.\n- Kontrola: wersety hebrajskie: 29; wersety Przekładu: 29; wersety Oryginału: 29; wystąpienia חֶסֶד: 0; nazwy geograficzne, imiona książąt i zapis ketiw/qere sprawdzone w drugim porównaniu ze źródłem.\n- Kontrola rytmu na piśmie; odsłuch oczekuje.\n- Status recenzji: pending."
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl.NUM.34",
+      "title": "Osobiście",
+      "text": "Materiał refleksyjny, nie tekst Pisma Świętego.\n\nRozdział trzydziesty czwarty uczy, że dar ma granice wyznaczone przez Dawcę: ziemia przypada losem, a podział powierzono imiennie wskazanym, odpowiedzialnym mężom. Błogosławieństwo nie jest bezkształtne — ma miarę, porządek i ludzi, którzy za nie odpowiadają.\n\nPytania: Czy przyjmuję granice tego, co PAN mi powierzył, zamiast sięgać po więcej? Komu powierzam podział tego, co wspólne?\n\nGest na dziś: nazwij jedną granicę swojego powołania i podziękuj Bogu za to, co jest wewnątrz niej.\n\nModlitwa: PANIE, dziękuję za dziedzictwo, które sam wyznaczasz; naucz mnie wierności w granicach Twojego daru. Amen.\n\n---"
+    }
+  ],
+  "variants": [],
+  "footnotes": []
+}
